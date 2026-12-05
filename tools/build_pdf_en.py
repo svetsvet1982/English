@@ -27,10 +27,10 @@ def render(path):
     nt = "".join(f"<h3>{html.escape(s)}</h3><ul class='notes'>{''.join(v)}</ul>" for s, v in notes.items())
     return title, f'<section class="ep"><div class="ep-head"><div class="kicker">{html.escape(kicker)}</div><h2>{html.escape(title)}</h2></div><div class="info">{info_html}</div>{"".join(out)}{nt}</section>'
 
-eps = [render(p) for p in sorted((ROOT/"en").glob("*/*화_*.md"), key=lambda p: (p.parent.name, b.ep_key(p)))]
+eps = [render(p) for p in sorted((ROOT/"en").glob(__import__("os").environ.get("EN_GLOB","*/*화_*.md")), key=lambda p: (p.parent.name, b.ep_key(p)))]
 toc = "".join(f"<li>{html.escape(t)}</li>" for t, _ in eps)
-doc = f'<html><head><meta charset="utf-8"><style>{CSS}</style></head><body><div class="cover"><div class="series">영어 바이블 + 화별 설계표</div><h1>01_en</h1><div class="sub">1부–5부 1화 시범본 · American English</div><div class="meta">각 화 150턴 · 기초 38 / 중간 37 / 고급 38 / 도전 37</div></div><div class="toc"><h2>목차</h2><ol>{toc}</ol></div>{"".join(h for _, h in eps)}</body></html>'
+doc = f'<html><head><meta charset="utf-8"><style>{CSS}</style></head><body><div class="cover"><div class="series">영어 바이블 + 화별 설계표</div><h1>01_en</h1><div class="sub">{__import__("os").environ.get("EN_SUB","1부–5부 1화 시범본")} · American English</div><div class="meta">각 화 150턴 · 층별 기초·중간·고급·도전</div></div><div class="toc"><h2>목차</h2><ol>{toc}</ol></div>{"".join(h for _, h in eps)}</body></html>'
 tmp = pathlib.Path(tempfile.mkdtemp()) / "en.html"; tmp.write_text(doc, encoding="utf-8")
-out = ROOT/"pdf"/"01_en_1-01_to_5-01.pdf"
+out = ROOT/"pdf"/__import__("os").environ.get("EN_OUT","01_en_1-01_to_5-01.pdf")
 subprocess.run(["node", str(ROOT/"tools"/"render_pdf_en.js"), str(tmp), str(out)], check=True)
 print(out)
