@@ -70,7 +70,7 @@
 017. ANALYST: "Why Pimlico?"
     분석관: "왜 핌리코죠?"
 
-018. TOM: "The rent was low. And the pavement was clean."
+018. TOM: "The rent was low. And the sidewalk was clean."
     톰: "월세가 쌌고 보도가 깨끗했거든요."
 
 019. ANALYST: "Did you enjoy the first year?"

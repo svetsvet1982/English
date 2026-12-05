@@ -451,13 +451,13 @@
 142. TOM: "What's the cat's name?"
     톰: "고양이 이름이 뭐야?"
 
-143. SISTER: "Same as last time. Biscuit."
-    여동생: "지난번이랑 같아. 비스킷."
+143. SISTER: "Same as last time. Cookie."
+    여동생: "지난번이랑 같아. 쿠키."
 
 144. TOM: "I'll bring her something."
     톰: "뭐라도 사다 줄게."
 
-145. SISTER: "Bring me a Scottish shortbread."
+145. SISTER: "Bring me some Scottish shortbread."
     여동생: "스코틀랜드 쇼트브레드 사다 줘."
 
 146. TOM: "Done."
