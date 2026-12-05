@@ -5,12 +5,17 @@
 - flags British spellings/usages; fills '(턴 ?)' with the turn number when run with --fill
 """
 import re, sys, pathlib
-LAYERS = [("기초", 1, 38), ("중간", 39, 75), ("고급", 76, 113), ("도전", 114, 150)]
 BRIT = r"\b(colour|favour|honour|harbour|neighbour|organis\w*|realis\w*|recognis\w*|jumper|lorry|mobile phone|queue|whilst|grey|programme|theatre|centre|metre|kilos?|trousers|biscuit|petrol|flat|lift|rubbish|cheers|fortnight|learnt|spelt|Mr |Mrs |Ms |Dr )\b"
 fill = "--fill" in sys.argv
 bad = 0
 for p in [a for a in sys.argv[1:] if not a.startswith("--")]:
     path = pathlib.Path(p); text = path.read_text(encoding="utf-8"); lines = text.splitlines()
+    hm = re.search(r"B(\d+) M(\d+) A(\d+) C(\d+)", text)
+    sz = [int(x) for x in hm.groups()]
+    if sum(sz) != 150: print(f"{p}: layer sizes {sz} != 150"); bad += 1
+    LAYERS, st = [], 1
+    for nm, n in zip(["기초", "중간", "고급", "도전"], sz):
+        LAYERS.append((nm, st, st + n - 1)); st += n
     turns = {}
     for i, l in enumerate(lines):
         m = re.match(r'^(\d{3})\. [A-Z]+: "(.+)"$', l)

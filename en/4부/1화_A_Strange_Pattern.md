@@ -177,8 +177,8 @@
 052. TOM: "So everything points to seven names."
     톰: "그럼 전부 일곱 명의 이름으로 좁혀지는군요."
 
-053. ANALYST: "Seven names, but I came across something stranger last week. A badge was swiped at the archive at two in the morning, on a day when its owner was in Edinburgh."
-    분석관: "일곱 명이지만, 지난주에 더 이상한 걸 발견했어요. 새벽 2시에 기록 보관소에서 출입 배지가 찍혔는데, 그날 배지 주인은 에든버러에 있었어요."
+053. ANALYST: "Seven names, but I came across something stranger last week. A badge was swiped at the archive at two in the morning, on a day when its owner was out of the country, in Lisbon."
+    분석관: "일곱 명이지만, 지난주에 더 이상한 걸 발견했어요. 새벽 2시에 기록 보관소에서 출입 배지가 찍혔는데, 그날 배지 주인은 해외, 리스본에 있었어요."
 
 054. HANDLER: "That can't have been a mistake either. Whose badge?"
     안내자: "그것도 실수였을 리 없네요. 누구 배지죠?"
