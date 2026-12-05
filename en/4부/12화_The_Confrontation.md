@@ -397,7 +397,7 @@
 124. SUSPECT: "I didn't. You did, by bringing me here at seven in the morning."
     홀럼: "제가 아닙니다. 아침 7시에 저를 여기 불러 모은 당신들이 깨뜨렸죠."
 
-125. HANDLER: "He's good. He turns it round every time."
+125. HANDLER: "He's good. He turns it around every time."
     안내자: "대단하네요. 매번 뒤집어 놓아요."
 
 126. SUSPECT: "I've no intention of falling on my sword for a clerical error."

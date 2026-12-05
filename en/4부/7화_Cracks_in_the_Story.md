@@ -433,7 +433,7 @@
 136. HANDLER: "What about the cups?"
     안내자: "컵이 왜요?"
 
-137. TOM: "He asked about Pimlico. Nobody outside the Service knows Harcourt's gallery is in Pimlico."
+137. TOM: "He asked about Pimlico. Nobody outside the Agency knows Harcourt's gallery is in Pimlico."
     톰: "핌리코를 물었어요. 정보부 밖에서는 아무도 하코트의 갤러리가 핌리코에 있다는 걸 몰라요."
 
 138. HANDLER: "He's the deputy. He'd have read the file."

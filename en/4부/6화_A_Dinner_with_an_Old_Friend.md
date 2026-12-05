@@ -278,7 +278,7 @@
 085. TOM: "Lisbon? I didn't know you went to Lisbon."
     톰: "리스본? 자네가 리스본에 갔는지 몰랐네."
 
-086. PRYCE: "A conference. A dull one. I only went because Graham insisted. He said the Service needed a senior face, and mine was the only one he could spare."
+086. PRYCE: "A conference. A dull one. I only went because Graham insisted. He said the Agency needed a senior face, and mine was the only one he could spare."
     프라이스: "학회였어. 따분한 거. 그레이엄이 하도 우겨서 갔을 뿐이야. 조직에 고위급 얼굴이 필요한데 내 얼굴이 유일하게 뺄 수 있는 얼굴이라더군."
 
 087. TOM: "Graham Hallam?"

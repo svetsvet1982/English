@@ -388,7 +388,7 @@
 121. TOM: "I know. It feels disloyal, even to mention it."
     톰: "알아요. 입에 올리는 것만으로도 불충한 기분이에요."
 
-122. ANALYST: "It's disloyal not to. Loyalty to the Service means checking the Chief, too."
+122. ANALYST: "It's disloyal not to. Loyalty to the Agency means checking the Chief, too."
     분석관: "올리지 않는 게 불충이에요. 조직에 충성한다는 건 국장도 점검한다는 뜻이거든요."
 
 123. TOM: "That's a very Nair way to put it."

@@ -225,7 +225,7 @@
 068. ANALYST: "A private line registered to Keller and Frey."
     분석관: "켈러 앤드 프레이에 등록된 전용 회선입니다."
 
-069. SUSPECT: "Mr. Chairman, I handled Service funds in the nineties. Of course I called Geneva."
+069. SUSPECT: "Mr. Chairman, I handled Agency funds in the nineties. Of course I called Geneva."
     홀럼: "의장님, 저는 90년대에 정보부 자금을 다뤘습니다. 당연히 제네바에 전화했죠."
 
 070. ANALYST: "The calls were made in March, June, September, and last Wednesday."
@@ -293,7 +293,7 @@
 090. ANALYST: "Ms. Kessler states that she did not read it. She is alleged to have a very poor opinion of briefing notes."
     분석관: "케슬러 씨는 읽지 않았다고 진술합니다. 그녀는 브리핑 문서에 대해 아주 안 좋은 견해를 갖고 있다고들 합니다."
 
-091. LIAISON: "Mr. Chairman, I should like to put a question to Mr. Hallam."
+091. LIAISON: "Mr. Chairman, I would like to put a question to Mr. Hallam."
     연락관: "의장님, 홀럼 씨에게 질문을 하고 싶습니다."
 
 092. CHIEF: "Please."
@@ -323,7 +323,7 @@
 100. CHIEF: "Mr. Hallam, you may now respond to the report."
     국장: "홀럼 씨, 이제 보고서에 답변해도 좋습니다."
 
-101. SUSPECT: "Thank you, Mr. Chairman. I shall be brief. I have served this Service for thirty years. In that time, I have never been accused of misconduct."
+101. SUSPECT: "Thank you, Mr. Chairman. I will be brief. I have served this Agency for thirty years. In that time, I have never been accused of misconduct."
     홀럼: "감사합니다, 의장님. 간략히 하겠습니다. 저는 30년간 이 기관에 복무했습니다. 그동안 비행으로 고발당한 적이 한 번도 없습니다."
 
 102. SUSPECT: "What I have heard today is a series of coincidences, arranged by people with an interest in a particular outcome."
@@ -388,7 +388,7 @@
 121. HANDLER: "We haven't spilled any beans, Mr. Hallam. Not a single one."
     안내자: "우리는 아무것도 누설하지 않았습니다, 홀럼 씨. 단 하나도요." 〔관용구: spill the beans = 비밀을 털어놓다〕
 
-122. SUSPECT: "Then how does the entire canteen know?"
+122. SUSPECT: "Then how does the entire cafeteria know?"
     홀럼: "그럼 구내식당 전체가 어떻게 압니까?"
 
 123. HANDLER: "Perhaps because you asked Ms. Whitlock about old slips, in front of two clerks."

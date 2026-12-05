@@ -391,7 +391,7 @@
 122. ANALYST: "A road with only one person on it."
     분석관: "한 사람만 서 있는 도로군요."
 
-123. SUSPECT: "Because the others had the sense to stay on the pavement."
+123. SUSPECT: "Because the others had the sense to stay on the sidewalk."
     홀럼: "다른 사람들은 보도에 머물 분별이 있었으니까요."
 
 124. HANDLER: "Mr. Hallam, you're very good at this."
@@ -403,7 +403,7 @@
 126. HANDLER: "At turning the tables. We invited you here to explain, and somehow we're the ones being questioned."
     안내자: "형세를 뒤집는 일에요. 설명하시라고 모셨는데, 어느새 저희가 심문받고 있네요." 〔관용구: turn the tables = 입장·형세를 역전시키다〕
 
-127. SUSPECT: "Habit. I was a trial lawyer for six years before the Service."
+127. SUSPECT: "Habit. I was a trial lawyer for six years before the Agency."
     홀럼: "습관입니다. 정보부에 오기 전 6년 동안 재판 변호사였거든요."
 
 128. TOM: "You never mentioned that."

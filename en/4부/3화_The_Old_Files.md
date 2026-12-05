@@ -248,7 +248,7 @@
 
 #### 층 A · 고급 (076–113) — 낭독하지 않음
 
-076. TOM: "Ms. Whitlock, I should be grateful if you could confirm the date on this slip. It's the one for the Lisbon file."
+076. TOM: "Ms. Whitlock, I would be grateful if you could confirm the date on this slip. It's the one for the Lisbon file."
     톰: "휘트록 씨, 이 신청서의 날짜를 확인해 주시면 감사하겠습니다. 리스본 파일 건입니다."
 
 077. WHITLOCK: "Requested at 2:04 a.m. on the tenth of May, under the badge of Mr. Hugh Pryce."
@@ -494,7 +494,7 @@
 - **hand over** — 건네주다 (턴 070)
 
 **고급 (5)**
-- **I should be grateful if** — ~해 주시면 감사하겠습니다 (격식 요청) (턴 076)
+- **I would be grateful if** — ~해 주시면 감사하겠습니다 (격식 요청) (턴 076)
 - **would it be possible** — ~할 수 있을까요 (턴 082, 098)
 - **in accordance with** — ~에 따라 (턴 081)
 - **I would be obliged if** — ~해 주시면 고맙겠습니다 (턴 093)

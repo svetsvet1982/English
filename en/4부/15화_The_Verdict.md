@@ -147,7 +147,7 @@
 042. CHIEF: "That sounds like a threat."
     국장: "협박처럼 들리는군."
 
-043. SUSPECT: "It's a business proposal. If you protect me, I'll protect the Service."
+043. SUSPECT: "It's a business proposal. If you protect me, I'll protect the Agency."
     홀럼: "사업 제안일세. 자네가 나를 보호하면 나는 기관을 보호하겠네."
 
 044. ANALYST: "That's not how this works, Mr. Hallam."
@@ -162,7 +162,7 @@
 047. SUSPECT: "I admitted nothing."
     홀럼: "아무것도 인정하지 않았네."
 
-048. TOM: "You said 'protect the Service.' From whom?"
+048. TOM: "You said 'protect the Agency.' From whom?"
     톰: "'기관을 보호하겠다'고 하셨습니다. 누구에게서요?"
 
 049. SUSPECT: "From people who don't care about it."
@@ -248,10 +248,10 @@
 
 #### 층 A · 고급 (076–113) — 낭독하지 않음
 
-076. CHIEF: "The Board has resolved as follows. It is the unanimous finding of the Board that Graham Hallam, Deputy Chief of this Service, did knowingly sign requisition slips in blank, in violation of Procedure Fourteen."
+076. CHIEF: "The Board has resolved as follows. It is the unanimous finding of the Board that Graham Hallam, Deputy Chief of this Agency, did knowingly sign requisition slips in blank, in violation of Procedure Fourteen."
     국장: "이사회는 다음과 같이 의결했습니다. 본 기관 부국장 그레이엄 홀럼이 절차 14항을 위반하여 고의로 백지 신청서에 서명했다는 것이 이사회의 만장일치 판단입니다."
 
-077. SUSPECT: "I should like it recorded that I deny the word 'knowingly.'"
+077. SUSPECT: "I would like it recorded that I deny the word 'knowingly.'"
     홀럼: "'고의로'라는 표현을 부인한다는 점을 기록해 주시길 바랍니다."
 
 078. CHIEF: "It is so recorded. The Board further finds that the said badge was withheld from its owner, and that false statements were made to the review team."
@@ -266,8 +266,8 @@
 081. SUSPECT: "Be that as it may, I would remind you that I have made no admission of treason."
     홀럼: "그렇다 해도, 반역을 인정한 적은 없다는 점을 상기시키고 싶습니다."
 
-082. CHIEF: "The Board makes no finding of treason today. It refers the matter to the Director of Public Prosecutions, and to the Home Secretary."
-    국장: "이사회는 오늘 반역 여부에 대한 판단을 하지 않습니다. 사안을 검찰총장과 내무장관에게 회부합니다."
+082. CHIEF: "The Board makes no finding of treason today. It refers the matter to the Department of Justice, and to the Attorney General."
+    국장: "이사회는 오늘 반역 여부에 대한 판단을 하지 않습니다. 사안을 법무부와 법무장관에게 회부합니다."
 
 083. SUSPECT: "A prosecution. After thirty years."
     홀럼: "기소라. 30년 만에."
@@ -305,7 +305,7 @@
 094. CHIEF: "Briefly."
     국장: "간략하게."
 
-095. TOM: "Mr. Hallam, I should be grateful if you would tell the Board why Mr. Pryce."
+095. TOM: "Mr. Hallam, I would be grateful if you would tell the Board why Mr. Pryce."
     톰: "홀럼 씨, 왜 프라이스 씨였는지 이사회에 말씀해 주시면 고맙겠습니다."
 
 096. SUSPECT: "Because he was available."
@@ -329,7 +329,7 @@
 102. SUSPECT: "I take a great many risks."
     홀럼: "나는 아주 많은 위험을 감수하네."
 
-103. CHIEF: "Dr. Nair, I should be obliged if you would escort Mr. Hallam to the security office."
+103. CHIEF: "Dr. Nair, I would be obliged if you would escort Mr. Hallam to the security office."
     국장: "나이르 박사, 홀럼 씨를 보안실로 동행해 주시면 감사하겠습니다."
 
 104. ANALYST: "Of course, Mr. Chairman."
@@ -497,8 +497,8 @@
 - **has resolved as follows** — 다음과 같이 의결했다 (턴 076)
 - **Regrettably** — 유감스럽게도 (턴 079, 080)
 - **Be that as it may** — 그렇다 해도 (턴 081)
-- **I should be obliged if** — ~해 주시면 감사하겠다 (턴 103)
-- **I should be grateful if** — ~해 주시면 고맙겠다 (턴 095)
+- **I would be obliged if** — ~해 주시면 감사하겠다 (턴 103)
+- **I would be grateful if** — ~해 주시면 고맙겠다 (턴 095)
 
 **도전 (5) — 관용구는 한국어 풀이 병기**
 - **the writing is on the wall** — 불길한 결말이 뻔히 보이다 (턴 114)

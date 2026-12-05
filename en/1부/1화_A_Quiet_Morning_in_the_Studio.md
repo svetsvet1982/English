@@ -6,8 +6,8 @@
 > - 부/화: 1부 1화 · 서사 기능: 일상 도입 (복귀 이전의 평온한 삶, 불길한 징후)
 > - 기능·태그: 일상 묘사와 일과 말하기 · T1(현재·일상) + T5(질문·확인)
 > - 도메인: 일상·작업
-> - 배경: 콘월 해안 마을 폴가로(Polgarrow)의 도자기 공방(옛 그물 창고) → 마을 펍 The Anchor. 10월, 비 오는 화요일.
-> - 등장인물: TOM(톰 엘러리, 도예가·전직 정보 요원, 50대 남성) · WEN(웬, 견습생) · PENHALE(페네일, 우체부) · HOLLOWAY(홀러웨이 부인, 손님) · BRYN(브린, 펍 주인)
+> - 배경: 콘월 해안 마을 폴가로(Polgarrow)의 도자기 공방(옛 그물 창고) → 마을 술집 The Anchor. 10월, 비 오는 화요일.
+> - 등장인물: TOM(톰 엘러리, 도예가·전직 정보 요원, 50대 남성) · WEN(웬, 견습생) · PENHALE(페네일, 우체부) · HOLLOWAY(홀러웨이 부인, 손님) · BRYN(브린, 술집 주인)
 > - 층 배분: B38 M37 A38 C37 = 150턴 (기초 001–038 · 중간 039–075 · 고급 076–113 · 도전 114–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표, Mr./Mrs./Ms.에 마침표 있음
 > - 복선/연결: 회색 차의 낯선 남자, 문 밑 쪽지 "Mr. Ellery"(→1-02 An Unexpected Visitor)
@@ -140,7 +140,7 @@
 040. TOM: "Morning, Mr. Penhale. That's the third time this month."
     톰: "안녕하세요, 페네일 씨. 이번 달에만 벌써 세 번째네요."
 
-041. PENHALE: "The new girl at the post office can't read numbers, I swear. Where shall I put the parcel?"
+041. PENHALE: "The new girl at the post office can't read numbers, I swear. Where should I put the parcel?"
     페네일: "분류소에 새로 온 아가씨는 숫자를 못 읽는 게 틀림없어요. 소포는 어디다 둘까요?"
 
 042. WEN: "Anywhere there's space. Is that the clay? We were running out of white clay yesterday."
@@ -170,7 +170,7 @@
 050. TOM: "Perhaps he likes the view."
     톰: "경치가 마음에 들었나 보죠."
 
-051. PENHALE: "Perhaps. I'm only telling you what I see. I put up with a lot of nonsense on my round, but a man who stares at the sea and never gets out is something new."
+051. PENHALE: "Perhaps. I'm only telling you what I see. I put up with a lot of nonsense on my route, but a man who stares at the sea and never gets out is something new."
     페네일: "그럴 수도요. 난 본 대로 말할 뿐이에요. 배달하다 보면 별의별 황당한 일을 참고 넘기지만, 바다만 쳐다보고 차에서 내리지도 않는 남자는 처음이네요."
 
 052. WEN: "Did you see his face?"
@@ -349,8 +349,8 @@
 109. TOM: "Yes, please, and double-check the back door. The latch has been sticking for weeks."
     톰: "그래, 부탁한다. 뒷문은 한 번 더 확인하고. 걸쇠가 몇 주째 뻑뻑하거든."
 
-110. WEN: "I will. Are you coming to the pub?"
-    웬: "그럴게요. 펍에 가세요?"
+110. WEN: "I will. Are you coming to the bar?"
+    웬: "그럴게요. 술집에 가세요?"
 
 111. TOM: "I might look in for one drink. I wouldn't want Bryn to think I'd died."
     톰: "한 잔쯤 들러 볼까. 브린이 내가 죽은 줄 알면 곤란하니까."
@@ -378,8 +378,8 @@
 118. BRYN: "That's the spirit. One lemonade for the cyclist, one half pint for the hermit."
     브린: "그 정신이 좋지. 자전거 선수에겐 레모네이드, 은둔자에겐 반 파인트."
 
-119. TOM: "I'm not a hermit. A hermit would have said no to the pub."
-    톰: "난 은둔자가 아니야. 은둔자라면 펍에 오는 걸 거절했겠지."
+119. TOM: "I'm not a hermit. A hermit would have said no to the bar."
+    톰: "난 은둔자가 아니야. 은둔자라면 술집에 오는 걸 거절했겠지."
 
 120. BRYN: "A hermit would have drunk at home. So, how was the day?"
     브린: "은둔자라면 집에서 마셨겠지. 그래, 오늘 하루는 어땠어?"
@@ -432,8 +432,8 @@
 136. BRYN: "You say that, but I can see your face. You've gone quiet in the way people do when they smell a rat."
     브린: "그렇게 말하지만 자네 얼굴이 보여. 수상한 낌새를 챘을 때 사람들이 보이는 그 조용함이야." 〔관용구: smell a rat = 뭔가 수상하다고 눈치채다〕
 
-137. TOM: "I haven't smelled anything. It's a pub. Everything smells of something."
-    톰: "난 아무 냄새도 못 맡았어. 펍이잖아. 뭐든 뭔가 냄새가 나지."
+137. TOM: "I haven't smelled anything. It's a bar. Everything smells of something."
+    톰: "난 아무 냄새도 못 맡았어. 술집이잖아. 뭐든 뭔가 냄새가 나지."
 
 138. BRYN: "Smart mouth. That's coming off your tab."
     브린: "건방지긴. 외상값에서 깎아 버린다."
@@ -462,7 +462,7 @@
 146. TOM: "Then let's hope for a sister. Drink up, Wen. The walk back is steep, and the wind has found its second wind."
     톰: "그럼 우리도 여동생이길 바라 보자. 어서 마셔, 웬. 돌아가는 길은 가파르고, 바람은 새 힘을 얻었으니까."
 
-147. BRYN: "Take care, both of you. And Tom, if he comes back, shall I tell him anything?"
+147. BRYN: "Take care, both of you. And Tom, if he comes back, should I tell him anything?"
     브린: "둘 다 조심히 가. 그리고 톰, 그 남자가 다시 오면 뭐라고 전할까?"
 
 148. TOM: "Tell him the potter's out. Tell him the potter is very, very dull."

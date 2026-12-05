@@ -385,7 +385,7 @@
 120. ANALYST: "Marcel only knows he should watch the harbor."
     분석관: "마르셀은 항구를 지켜봐야 한다는 것만 알아요."
 
-121. TOM: "Marcel is the man who told the entire canteen about his airline."
+121. TOM: "Marcel is the man who told the entire cafeteria about his airline."
     톰: "마르셀은 구내식당 전체에 자기 항공사 이야기를 한 사람이에요."
 
 122. HANDLER: "That's true. He is not discreet."

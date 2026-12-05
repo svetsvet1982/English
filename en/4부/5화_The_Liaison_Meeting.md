@@ -138,7 +138,7 @@
 039. LIAISON: "Let me explain how this works. I'm here on behalf of the Border Intelligence Unit, not as a friend."
     연락관: "이 일이 어떻게 돌아가는지 설명하겠습니다. 저는 친구가 아니라 국경 정보부를 대표해서 왔습니다."
 
-040. HANDLER: "We understand. We're here on behalf of the Service."
+040. HANDLER: "We understand. We're here on behalf of the Agency."
     안내자: "이해합니다. 저희는 정보부를 대표해서 왔습니다."
 
 041. LIAISON: "Good. Then we both know our limits."
@@ -278,7 +278,7 @@
 085. HANDLER: "Please."
     안내자: "말씀하세요."
 
-086. LIAISON: "Last week, I received a request from a senior official in your Service. It concerned the travel history of the same individual."
+086. LIAISON: "Last week, I received a request from a senior official in your Agency. It concerned the travel history of the same individual."
     연락관: "지난주에 귀 기관의 고위 인사로부터 요청을 하나 받았습니다. 같은 인물의 출입국 이력에 관한 것이었어요."
 
 087. TOM: "Mr. Pryce?"
@@ -445,7 +445,7 @@
 140. TOM: "Who was that?"
     톰: "누구였습니까?"
 
-141. LIAISON: "Someone who, as it happens, worked for your Service. A man called Dunmore."
+141. LIAISON: "Someone who, as it happens, worked for your Agency. A man called Dunmore."
     연락관: "마침 귀 기관에서 일하던 사람이었습니다. 던모어라는 남자예요."
 
 142. HANDLER: "Dunmore? Our Chief?"
