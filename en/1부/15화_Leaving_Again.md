@@ -147,8 +147,8 @@
 042. HANDLER: "I planned to find you. I didn't plan the rest."
     안내자: "당신을 찾으려고 계획했어요. 나머지는 계획하지 않았죠."
 
-043. TOM: "Next week, I'll be forty-four."
-    톰: "다음 주에 마흔넷이 됩니다."
+043. TOM: "Next week, I'll be fifty-seven."
+    톰: "다음 주에 쉰일곱이 됩니다."
 
 044. HANDLER: "Will you celebrate?"
     안내자: "축하할 건가요?"
