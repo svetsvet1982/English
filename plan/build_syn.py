@@ -5,6 +5,7 @@ from openpyxl.styles import Alignment,Font,PatternFill
 S={};T={}
 for m in (syn_a,syn_b,syn_c): S.update(m.S)
 for m in (ml_a,ml_b,ml_c): T.update(m.D)
+import ov; ov.apply(T,S)
 order=list(T)
 names={k:k for k in order}
 wb=openpyxl.load_workbook('../Multilingual-Series-Plan.xlsx')
