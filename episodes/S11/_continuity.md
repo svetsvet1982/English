@@ -11,3 +11,6 @@
 ## E03 "Volkov's Deal" (Jan 18)
 - Pension Weiss, Ottakring: Misha (15) keeps the plastic king; fears "the man with the voice like old paper". Volkov (71, heart condition, cane) wants Nate's nine Black Ledger pages (2 burned in Brazzaville) naming six of his officers who took Meridian money; he will execute them.
 - Volkov holds Katya's daughter IRINA (16), father = Emil Sartori; kept 11 yrs in Kutuzovsky flat. Deal: Irina to Vienna in 6 days, pages come with her. Katya plans to free Sartori (so he stands in the dock). Volkov: "Tell Misha his father was a better man than I."
+## E04 "Geneva" (Jan 20)
+- Banque Aubert & Fils, Quai du Mont-Blanc (Lacroix); words: Meridian + "Tosca" (Katya). Sartori had asked who visited. Hollow black king hides small steel key -> hidden second chamber: 52 yrs of leather minutes (1969-), tape reels, and THE MAP (hand-drawn, four cells, center circle "Cartwright", dotted line in fresh pencil to "N. Whitlock" as heir -- added by Brandt last year).
+- 1982 dinner minutes list Thorne and Eugene Hollis (State Dept man; Margaret's father). Swiss prosecutor's men arrive; Nate takes 3 tape reels + 1969 volume; Katya the map. Brandvold's driver (green scarf) fetches them: Whitcomb waits at Hotel des Bergues. 1969 reel labelled in a woman's hand: "for N.W. when he is ready."
