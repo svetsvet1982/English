@@ -1,0 +1,18 @@
+# Season 4 — THE ARCHITECTS — Continuity Ledger
+
+## Season plan (Washington · Warsaw · Kyiv · Brussels), starts ~May 26
+1 Homecoming (Nate at DCI desk; reviews Voss's war plan "OPLAN CHALLENGER"?) 2 The Wargame (Voss tabletop in a think-tank basement) 3 Dr. Marsh (media machine selling inevitability) 4 Callum Reyes (offers to talk for a price) 5 Scenario Seven (plan predicts a crisis not yet begun; AI tool SENTINEL trained on Voss scenarios) 6 Warsaw (pipeline security chief PIOTR WASIK silent; Nate beaten in alley; hotel furniture moved) 7 Kyiv (grid strike; ceasefire that wasn't) 8 Pipeline (undersea blast + cable taps, attribution pre-written) 9 The Briefing (President briefed from doctored assessment) 10 SPARROW's Warning (Doronin: scripted by Americans) 11 Chicken Feed (Nate feeds planners false intel to see who acts) 12 Leak (Claire gets Scenario Seven pages + Reyes's diary) 13 Situation Room (real vote) 14 Brink (40 min before mobilization) 15 The Architects (war avoided; Voss walks free; Reyes dead).
+
+## Cast added in S4 (all fictional)
+- GEN. HARLAN VOSS (Army, 4-star, Vice Chairman JCS; author of scenarios).
+- SEC. CARLTON ALDRIDGE (Defense). NSA DR. MIRIAM LOWE (replaced Straub's boss); President unnamed.
+- PIOTR WASIK (security chief, Baltic Bridge gas pipeline, Poland). COL. ANNA KOWAL (Polish counterintelligence).
+- OKSANA MELNYK (Ukrainian deputy energy minister).
+- SENTINEL: AI threat-assessment tool.
+
+## Start state (from S3)
+Nate reinstated unofficially by DCI Alan Whitcomb: tiny desk, reports to Whitcomb only; burn notice stands officially. Reyes is senior fellow at Atlantic Strategy Forum (Marsh). Hollis initial "A.H." on 2017 sharing memo. Misha/Katya in Virginia; Brandt in Alexandria; Priya in Langley basement; Claire at Ledger.
+
+## Established
+- E1 (May 21-22): Nate "consultant to Office of the Director" (smallest desk, ex-janitor closet); Priya assigned as his research assistant; IG closed inquiry with no finding; burn notice officially stands. DCI Whitcomb shows CONPLAN WINTER HARVEST (Baltic: Poland, Lithuania, Suwalki Gap), 1,100 pp by GEN. VOSS, dated Oct last year, predicts events (June 24 Baltic pipeline sabotage attributed to Russian covert unit; Lithuanian grid disinformation; Ukraine cyber event). Nate reads in Pentagon vault w/ MAJ. ELENA CHO (Voss's exec; father retired judge, Honolulu); Annex M gas vulnerabilities; footnote "See Scenario Seven" held off-site at ATLANTIC STRATEGY FORUM (ASF) basement, Prospect St, Georgetown. Misha (9) reunion in Linton: plays black; dislikes Hollis ("he looked at me, not at the board"). Reyes sends message; Priya: Walter BRANDT is a director of ASF, trustee of Lyceum Club, honorary fellow of BRUSSELS SECURITY ROUNDTABLE. Bean lives at Priya's sister's in Alexandria. Hollis in Washington two weeks.
+- E2 (May 23-25): Reyes no-show; napkin: "Monday 10, basement on Prospect St." Wargame (4th iteration): Blue = Alan Pruitt, Halloran, AVA LINDEN, HOLLIS; White cell run by Reyes; Voss runs; Marsh hosts. Injects use real names (Piotr Wasik, Baltic Bridge pipeline security chief). Real pressure anomaly at Baltic Bridge (11% drop near Bornholm) reported 10:15 a.m. during game; Marsh urges to use it live; Voss goes along. Reyes (thin, stooped, gray cardigan, hollow eyes) tells Nate he has an 8-year DIARY (location secret), wants a promise to place his sister's children in a safe country. Hollis invites Nate to dinner Thursday (Alexandria steakhouse). Voss: "Do not confuse a prediction with a plan"; quotes Aeneid "possunt quia posse videntur" ("they can because they think they can"). 
