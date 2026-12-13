@@ -26,7 +26,7 @@ for r in ws.iter_rows(min_row=2):
     if r[0].value=='확정 사항':
         r[1].value='변경: 12개 언어 × 11부(시즌) × 15화 × 대사 130턴 = 1,980화. 영어판과 같은 규모. 시즌 단위로 순차 제작(언어당 시즌 1부터), 시즌 설계는 시즌 설계(132) 시트 참조'
         r[1].alignment=Alignment(wrap_text=True,vertical='top')
-wb['전체 에피소드'].title='S1 에피소드(구 A안 참고)'
+if '전체 에피소드' in wb.sheetnames: wb['전체 에피소드'].title='S1 에피소드(구 A안 참고)'
 # common skeleton
 if '시즌 공통 뼈대' in wb.sheetnames: del wb['시즌 공통 뼈대']
 if '시즌 설계(132)' in wb.sheetnames: del wb['시즌 설계(132)']
