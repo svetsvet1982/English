@@ -1,4 +1,4 @@
-# SERIES BIBLE — "THE MERIDIAN FILES" (v2)
+# SERIES BIBLE — "THE MERIDIAN FILES" (v3)
 Political espionage thriller · English-only dialogue series
 
 ---
@@ -14,7 +14,7 @@ Political espionage thriller · English-only dialogue series
 | Difficulty | Unrestricted: idiom, legal/military/diplomatic jargon, slang and long speeches are all allowed |
 | Turn length | No upper limit. Lower limit: every turn is a real utterance (a full sentence or more). No bare word lists and no vocabulary-list turns |
 | Setting | United States plus many other countries |
-| Fiction rule | All organizations, companies, officials and incidents are fictional. No real company or living public figure appears by name |
+| Fiction rule | All organizations, companies, officials and incidents are fictional. No real company or living public figure appears by name. Borrowed structures (see §4B) are reworked into original characters and scenes; no text or characters from published works are reused |
 
 ### Turn format
 ```
@@ -76,6 +76,10 @@ KATYA: line...
 | **Tessa Gray** | Pentagon procurement auditor and whistleblower |
 | **Kemal Aksoy** | Istanbul–Dubai arms broker |
 | **KESTREL** | Iranian officer Nate runs as a second double agent (S3) |
+| **Dmitri Sokolov** | FSB harassment specialist who designs "domestic pressure" campaigns against foreign officers |
+| **Julia Reyes-Park** | CIA counterintelligence psychologist who debriefs exposed and harassed officers |
+| **Leila Haddad** | Samir Haddad's sister. Seeks the name of whoever sold him; her revenge arc runs S3–S11 |
+| **"THE TAILOR"** | Anonymous contract assassin hired through Meridian's Armory Cell. A professional who prepares patiently |
 
 ---
 
@@ -91,6 +95,25 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 
 ---
 
+## 4B. OVERLAYS (apply across seasons)
+
+**A. THE UNRAVELING — collapse of overseas agent networks.** Foreign assets are rolled up country by country. Causes are layered: an internal mole, a flawed communication channel, foreign counter-surveillance, an allied leak. As sources vanish, intelligence gaps get filled by planners' scenarios (Voss). Priya's pattern analysis traces who was exposed first.
+
+**B. Overseas pressure ladder (always abroad, applied by host-country counterintelligence):**
+1. *Exposure* — cover names printed in local papers, state-TV lists, a hacker site ("OPEN LEDGER") publishing CIA officers in Europe.
+2. *Harassment* — furniture moved a few centimeters, drawers rearranged, slashed tires, night calls, an alley beating by "strangers" who take nothing. The message is: we can enter your life.
+3. *Detention* — interrogations built on sleep deprivation, false information, and demands for source names. Conveyed through dialogue and psychology, not graphic description.
+
+**C. Borrowed structures (after Forsyth's ODESSA novels, reworked as original):**
+- *The Odessa File* — a reporter follows a dead man's diary to a hidden old-guard network; infiltration under a false identity; forged-document workshops. → Claire and Reyes's diary; Brandt's records; Nate's infiltration of the Armory Cell.
+- *Revenge of Odessa* — a revived network targets Western politics and a younger investigator pursues it. → Meridian's second generation; Leila Haddad's revenge; a podcast-style investigation by Claire's protégé.
+- *The Odessa Assassin* — specialists race to stop a plot against a head of state. → THE TAILOR's patient preparation (S2, S5, S10) and a countdown at a public venue.
+- Shared Forsyth method: procedural detail, documents, tradecraft and logistics rendered precisely.
+
+**D. Additional issue threads:** AI-generated threat assessments (S4, S10), undersea cable sabotage and tapping (S4), offshore finance and dollar-bypass settlement (S3, S6, S11), grain and fertilizer as leverage (S8), distrust of intelligence agencies and declassification fights (S5, S9, S11).
+
+---
+
 ## 5. SEASON ARCS AND EPISODE LOGLINES
 
 ### SEASON 1 — COLD HANDOFF (Vienna · Moscow · Washington)
@@ -99,13 +122,13 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 2. **Surveillance Detection** — A six-hour route proves she is real and that he is followed.
 3. **The Page** — Initials of American payees, and one defense contractor's payment code.
 4. **Katya** — Recruitment pitch; her price is safe passage for her son.
-5. **Cutouts** — A Moscow handoff via a chess club.
+5. **Cutouts** — A Moscow handoff via a chess club. Back at the hotel, the furniture has been moved.
 6. **Station Politics** — Aldana wants credit; Hollis wants silence.
 7. **Dead Drop** — A drop goes wrong; a courier vanishes.
 8. **The Hill** — A closed Senate briefing; Nate notices who asks no questions.
 9. **Volkov** — The SVR opens a counter-operation. Her handler, Maxim Doronin, appears.
 10. **Safe House** — Katya is hidden in Salzburg; someone knows the address.
-11. **Leak** — Proof that the address came from inside Langley.
+11. **Leak** — Proof that the address came from inside Langley. A Vienna paper prints Nate's cover name.
 12. **Exfil Route** — Extraction through Bratislava and Budapest.
 13. **Border** — A hostage exchange at the Austrian–Hungarian border. Doronin lets them pass. Why?
 14. **The Ledger** — The full ledger: three senators and a defense prime.
@@ -116,13 +139,13 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 1. **Chips** — Nate is posted to Taipei; the ledger leads to a chip lobbyist.
 2. **Night Market** — First meeting with Lin Wei.
 3. **The Candidate** — A presidential candidate is groomed by foreign money.
-4. **Hong Kong Rain** — A source inside a trading house.
+4. **Hong Kong Rain** — A source inside a trading house; a local paper names a "U.S. diplomat who is really a spy."
 5. **Shell Games** — A payment through eleven shell companies and a crypto mixer.
 6. **Singapore Sling** — A private banker has an ethical crisis.
 7. **Export Control** — A Commerce official is compromised by a defense lobbyist.
 8. **First Report** — SPARROW's first intel arrives. Priya begins to validate him.
 9. **Mirror** — Lin Wei proposes a limited, deniable alliance.
-10. **Poison Pill** — An assassination attempt on the candidate.
+10. **Poison Pill** — A dual procedural: THE TAILOR prepares an attempt on the candidate while Nate pieces together the plot from documents and logistics.
 11. **Straub** — The NSC adviser orders Nate to drop it.
 12. **Blackout** — A cyberattack takes the grid offline on voting day.
 13. **Ballots** — A race to preserve the count.
@@ -135,13 +158,13 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 2. **Tanker** — A ghost tanker off Fujairah.
 3. **Istanbul Bazaar** — Aksoy the broker sells to anyone.
 4. **Dana** — Israeli liaison offers help with strings attached.
-5. **Sanctions** — A Treasury probe is sabotaged from within.
+5. **Sanctions** — A Treasury probe is sabotaged from within; dollar-bypass settlement through gold and shell banks.
 6. **The Engineer** — An echo of Samir: an Iraqi engineer Nate must not lose again.
 7. **Baghdad** — A bomb at a conference.
-8. **Tehran** — Nate enters under a false passport.
-9. **Interrogation** — Forty-eight hours of questioning.
+8. **Tehran** — Nate enters under a passport from an Istanbul forger's workshop.
+9. **Interrogation** — Forty-eight hours of questioning: sleep deprivation, false claims about his colleagues, and one demand: give us your source.
 10. **KESTREL** — An Iranian officer agrees to feed Nate and his own side at once.
-11. **Brandt** — The old trainer hints at the 2017 leak.
+11. **Brandt** — The old trainer hints at the 2017 leak. Leila Haddad appears and demands the name.
 12. **Riyadh** — A prince negotiates in a desert palace.
 13. **Burn Notice** — The CIA disavows Nate.
 14. **Fire on Water** — A chase in the Strait of Hormuz.
@@ -153,14 +176,14 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 2. **The Wargame** — Gen. Voss runs a tabletop in a think tank basement.
 3. **Dr. Marsh** — The media machine that sells inevitability.
 4. **Callum Reyes** — The edited analyst offers to talk, for a price.
-5. **Scenario Seven** — A plan that predicts, in detail, a crisis not yet begun.
-6. **Warsaw** — A pipeline security chief goes silent.
+5. **Scenario Seven** — A plan that predicts, in detail, a crisis not yet begun; an AI threat-assessment tool is trained on Voss's scenarios.
+6. **Warsaw** — A pipeline security chief goes silent; Nate is beaten in an alley by "strangers" who take nothing.
 7. **Kyiv** — A grid strike and a ceasefire that wasn't.
-8. **Pipeline** — A blast under the sea, with the attribution already written.
+8. **Pipeline** — A blast under the sea, undersea cables cut and tapped, with the attribution already written.
 9. **The Briefing** — The President is briefed from a doctored assessment.
 10. **SPARROW's Warning** — Doronin says the crisis was scripted by Americans.
 11. **Chicken Feed** — Nate feeds the planners false intel to see who acts on it.
-12. **Leak** — Claire gets the Scenario Seven pages.
+12. **Leak** — Claire gets the Scenario Seven pages and Reyes's diary.
 13. **Situation Room** — A real vote on a real response.
 14. **Brink** — Forty minutes before a mobilization order.
 15. **The Architects** — War is avoided narrowly. Voss walks free. Reyes is found dead.
@@ -177,9 +200,9 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 8. **Staffer** — A Senate staffer is found dead.
 9. **Straub's Hand** — The NSC adviser covers for a donor.
 10. **Chicken Feed II** — Nate plants a false rumor to trace the leak path.
-11. **Mole Hunt Begins** — Priya's analysis shows a Langley mole.
+11. **Mole Hunt Begins** — Priya maps the Unraveling: every agent collapse follows one path, so there is a mole.
 12. **Wiretap** — Marcus finds Nate is being surveilled by his own agency.
-13. **Election Eve** — A surge of robocalls.
+13. **Election Eve** — A surge of robocalls; THE TAILOR surfaces in a plot against a candidate.
 14. **Count** — A recount race.
 15. **Dead Drop Democracy** — Pruitt wins. Nate learns Pruitt answers to the arbiter.
 
@@ -189,12 +212,12 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 2. **Tessa Gray** — An auditor shows Nate a cost report that makes no sense.
 3. **The Rider** — A last-minute clause hidden in a defense bill.
 4. **Brussels** — A NATO co-development project with ghost subcontractors.
-5. **Ankara** — Aksoy returns, now a licensed broker.
+5. **Ankara** — Aksoy returns, now a licensed broker. Nate infiltrates as a mid-level middleman under a forged identity; a local counterintelligence team moves his furniture.
 6. **Seoul** — A fighter-jet deal and a bribery trail.
 7. **Warsaw Offsets** — Offset agreements that offset nothing.
 8. **Cost Overrun** — Priya shows the overruns match bribe amounts.
 9. **Tessa Vanishes** — The auditor disappears.
-10. **Crypto** — Payments move through a stablecoin bridge.
+10. **Crypto** — Payments move through a stablecoin bridge and offshore trusts.
 11. **SPARROW's Price** — Doronin demands protection for his son.
 12. **Lin Wei** — A tit-for-tat that exposes a spy on each side.
 13. **Hearing** — Sloane testifies; his lawyer is Pruitt's old friend.
@@ -204,7 +227,7 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 ### SEASON 7 — THE QUIET AMERICANS (Miami · Caracas · Bogotá · Mexico City · Havana)
 *Themes: Latin American interference, cartels and politics, fentanyl, black-budget programs.*
 1. **Miami Money** — Laundering through real estate.
-2. **Caracas** — Nate arrives under a journalist cover.
+2. **Caracas** — Nate arrives under a journalist cover; state TV reads out his name.
 3. **General** — A Venezuelan general proposes a coup.
 4. **Cartel** — A cartel banker is a protected U.S. source.
 5. **Bogotá** — A peace process under pressure.
@@ -216,7 +239,7 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 11. **Border Tunnel** — A sting near Nogales.
 12. **Betrayal** — Ashdown sells information to Meridian.
 13. **Coup** — It begins on the wrong day.
-14. **Cost** — An asset dies in Nate's arms.
+14. **Cost** — An asset dies in Nate's arms; the Latin American network collapses behind him.
 15. **The Quiet Americans** — Nate leaks. Hollis has him arrested.
 
 ### SEASON 8 — BLACK LEDGER (Lagos · Kinshasa · Tripoli · Khartoum · Johannesburg)
@@ -225,11 +248,11 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 2. **Lagos** — A banker's confession.
 3. **Cobalt** — Child miners feeding electric cars.
 4. **Mercenaries** — A private military firm with Meridian ties.
-5. **Kinshasa** — A coup in motion.
+5. **Kinshasa** — A coup planned like a business: scouting, equipment, financing, execution.
 6. **Tripoli** — A warlord's price.
-7. **Khartoum** — Gold by air.
+7. **Khartoum** — Gold by air; wheat and fertilizer exports held hostage.
 8. **Johannesburg** — A union leader as an unlikely ally.
-9. **Priya in Danger** — She is arrested abroad.
+9. **Priya in Danger** — She is arrested abroad and interrogated; she refuses to give names.
 10. **Trade-Off** — Her life or the target.
 11. **Volkov Returns** — He offers a surprising deal and says he knows SPARROW.
 12. **Lin Wei** — The alliance renewed under new rules.
@@ -241,13 +264,13 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 *Themes: counterintelligence, mass surveillance, whistleblower law, allied distrust. Mole revealed.*
 1. **Berlin Station** — Nate is posted under Aldana.
 2. **Brandt** — A confrontation on a Wannsee lakeside.
-3. **The Old Man's Story** — Brandt tells part of the truth.
+3. **The Old Man's Story** — Brandt tells part of the truth; a dead officer's diary names the compact's founders.
 4. **Paris** — A French service plays both sides.
 5. **London** — Ashdown is questioned.
 6. **Brussels** — NATO's budget leaks.
 7. **Section 702** — A surveillance program turned on Americans.
 8. **Cyber** — Marcus is framed for a breach.
-9. **Glass** — Everything Nate says is being recorded.
+9. **Glass** — Everything Nate says is being recorded; OPEN LEDGER publishes a list of CIA officers in Europe.
 10. **Straub Falls** — The NSC adviser resigns, scapegoated.
 11. **Aldana** — The station chief is a cutout.
 12. **Trap** — A different false secret to each suspect.
@@ -268,9 +291,9 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 9. **Hollis Testifies** — She cuts a deal.
 10. **Brandt's Last Drop** — A final package arrives.
 11. **The Scenario** — Voss's war game turns real.
-12. **Signal** — A false-flag launch detected by a compromised satellite.
-13. **Countdown** — Forty minutes to a decision.
-14. **SPARROW's Last Word** — Doronin's information is the one fact that can stop it. Is he lying?
+12. **Signal** — A false-flag launch detected by a compromised satellite; an automated assessment system escalates it.
+13. **Countdown** — Forty minutes to a decision; THE TAILOR is in the building.
+14. **SPARROW's Last Word** — Doronin's information is the one fact that can stop it. Is he lying? A captured agent has named someone under interrogation.
 15. **Red Line** — A president chooses. The proof leads home.
 
 ### SEASON 11 — MERIDIAN (Washington · Vienna · Moscow · Geneva)
@@ -286,9 +309,9 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 9. **Fugitive** — Nate is hunted by his own agency.
 10. **Moscow Rules** — An exit through enemy territory.
 11. **SPARROW's Truth** — Doronin finally shows whose side he was on.
-12. **The Cartographer** — Walter Brandt: he founded the compact to prevent wars, and it rotted into a machine for profiting from them.
-13. **Confrontation** — Dialogue in a silent room.
-14. **Hearing Room** — Nate's final testimony.
+12. **The Cartographer** — Walter Brandt: he founded the compact to prevent wars, and it rotted into a machine for profiting from them; its old guard sits in institutions since the Cold War.
+13. **Confrontation** — Dialogue in a silent room; Leila Haddad is waiting too.
+14. **Hearing Room** — Nate's final testimony on secrecy, trust and the agency's future.
 15. **Meridian** — The story ends where it began: a single page and a stranger at an opera intermission.
 
 ---
@@ -305,6 +328,10 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 | Defense corruption (Sloane, Aksoy, Gray) | S1E3 | S6 | S11 |
 | Lin Wei alliance | S2E9 | S6E12, S8E12 | S10E8 (death) |
 | Claire and the press | S2E15 | S4E12, S11E8 | S11 |
+| The Unraveling (agent networks collapse) | S1E11 | S5E11, S7E14 | S9E13 |
+| Exposure and harassment of officers abroad | S1E5 | S3E9, S9E9 | S9E15 |
+| Leila Haddad's revenge | S3E11 | S9, S10 | S11E13 |
+| THE TAILOR (contract assassin) | S2E10 | S5E13 | S10E13 |
 
 ## 7. PRODUCTION WORKFLOW
 1. Write one episode per request, labeled `S#E##`.
