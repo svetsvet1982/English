@@ -8,3 +8,6 @@
 - Remaining 7 members chose Katya to organize the Geneva dinner in 3 weeks; she means to "close the table" -- gather every living member and show them the vault contents. Whitcomb knows. Leila Haddad is invited. Second chamber "behind the king" needs a key only Katya has.
 - Misha at Frau Weiss's pension, Ottakring, 3 more days, then to his father's family in Kiev. Katya: "He is not the only child I have."
 - NAME FIX: Doronin = Maxim, Volkov = Anton (S10E14 corrected from Pavel/Dmitri).
+## E03 "Volkov's Deal" (Jan 18)
+- Pension Weiss, Ottakring: Misha (15) keeps the plastic king; fears "the man with the voice like old paper". Volkov (71, heart condition, cane) wants Nate's nine Black Ledger pages (2 burned in Brazzaville) naming six of his officers who took Meridian money; he will execute them.
+- Volkov holds Katya's daughter IRINA (16), father = Emil Sartori; kept 11 yrs in Kutuzovsky flat. Deal: Irina to Vienna in 6 days, pages come with her. Katya plans to free Sartori (so he stands in the dock). Volkov: "Tell Misha his father was a better man than I."
