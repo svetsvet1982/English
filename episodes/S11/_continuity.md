@@ -3,3 +3,8 @@
 - Vienna station chief INGRID BRANDVOLD (50s, cropped silver hair, replaced Aldana in Nov); driver DAN CHO. Whitcomb wants Nate in Vienna unofficially. Zurich vault found empty: chessboard, wooden king, note "Come and fetch the rest."
 - Burgtheater poster: Dramaturgie K. Orlova; assistant says "If someone American asks, say Tosca." Staatsoper ticket, Tosca, box 11, tonight, with globe card.
 - Jonas calls: Sartori arrested in Geneva last Thursday (Swiss police, AG tip); chair filled after a week; offers Nate to be "the next Cartwright". Nate: "Tell them I'll come."
+## E02 "Katya Reappears" (Jan 17, Tosca, box 11)
+- Katya Orlova alive: was Maxim Doronin's wife (married Kiev 1998, lived apart); MISHA is Doronin's son; she was his agent from the start (first page at the opera was his plan). Volkov (Anton) thinks she is his. Hollis's man took her passport and Misha's records in the spring.
+- Remaining 7 members chose Katya to organize the Geneva dinner in 3 weeks; she means to "close the table" -- gather every living member and show them the vault contents. Whitcomb knows. Leila Haddad is invited. Second chamber "behind the king" needs a key only Katya has.
+- Misha at Frau Weiss's pension, Ottakring, 3 more days, then to his father's family in Kiev. Katya: "He is not the only child I have."
+- NAME FIX: Doronin = Maxim, Volkov = Anton (S10E14 corrected from Pavel/Dmitri).
