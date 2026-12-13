@@ -14,3 +14,11 @@ E8 (Oct 3-4): Pyongyang. Koryo Hotel rooms 1803/1805 (1804 reserved for game). R
 - Pak altered the launch azimuth 11 degrees (a colonel loyal to her); Hwasong-18 fell in the Sea of Japan, no strike; Pruitt said "stand down". Pak's daughter defected to Seoul in 2018. Lin's body flown out on a Y-20.
 - Hart Building hearing: Hollis (counsel Locke) seeks limited immunity in exchange for names of other members. Marcus Bell released, wife Dee.
 - Hollis tells Nate: Brandt dies within a month; go to Wannsee, he has one last thing to give.
+
+## S10E10 "Brandt's Last Drop" (Oct 23)
+- Brandt confesses: 1969 Geneva dinner (Thorne, a Frenchman, a Briton, a Soviet general, a Zurich banker + "Cartwright" = the chair, not a person). Four-cell compact; first fee 1980 (tank engines). He is C-0, paid $77M by "the machine he built".
+- Gives Nate a brass key with globe on blue ribbon: Zurich vault (2019, in Nate's name). Second lock = the word "Meridian" (original name of the compact). Vault holds minutes, cell lists, 14 Round Table names (9 living; Hollis and Voss on it, Marsh not, Pruitt never bought) and the black king.
+- Cartwright since 2014 sells wars. Jonas is Wednesday's half-brother (Swiss judge's second family) and was handled by Brandt. Four men in dark coats arrive at the villa; Nate flees via the garden.
+## S10E11 "The Scenario" (Dec 6)
+- Exercise Granite Shield (Voss, Marsh, red team Halyard Strategic, Zug fund). Real weather data; submarine window off Jeju Dec 11; grid attack on Ulsan substation Dec 7 3am local.
+- Lt. Okafor (Navy, daughter 4) leaks to Nate. Kang to guard Ulsan. Jonas texts Nate an invitation: "The exercise needs a witness." Nate flies to Seoul.
