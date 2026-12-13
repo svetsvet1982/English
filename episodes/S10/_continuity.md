@@ -22,3 +22,8 @@ E8 (Oct 3-4): Pyongyang. Koryo Hotel rooms 1803/1805 (1804 reserved for game). R
 ## S10E11 "The Scenario" (Dec 6)
 - Exercise Granite Shield (Voss, Marsh, red team Halyard Strategic, Zug fund). Real weather data; submarine window off Jeju Dec 11; grid attack on Ulsan substation Dec 7 3am local.
 - Lt. Okafor (Navy, daughter 4) leaks to Nate. Kang to guard Ulsan. Jonas texts Nate an invitation: "The exercise needs a witness." Nate flies to Seoul.
+
+## S10E12 "Signal" (Dec 6-7)
+- Ulsan substation: two contractors with Russian boots plug in a relay; a forged US early-warning launch authenticator (signed with real key) would be sent via a Luxembourg commercial weather satellite at 3:16am; Priya reaches the operator; payload cancelled but pushed to Guam backup; flagged as spurious by watch officer. Prisoner: "the Tailor" in Geneva. Rehearsal; the real one is on the 11th.
+## S10E13 "Countdown" (Dec 9-10)
+- Tailor = Emil Sartori (70, Geneva private banker, tailor's son, black gloves, board of Halyard and Zug fund). Itaewon tailor shop. Says a real sub with a small warhead will fire 12 km off Jeju at 3am Dec 11; the President gets 40 minutes. He lets Nate go (wants an honest witness). Admiral Voss (Undersecretary's brother) signs a Pacific Fleet sensor report: sub left Sinpo -- a generated ghost track; the real boat is different. Nate flies to Washington on a Gulfstream from Osan.
