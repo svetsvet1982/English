@@ -26,3 +26,7 @@ E15 (Aug 3): Andrews AFB; Elena+Anna to witness protection. Whitcomb "has known 
 ### Arousal-misattribution additions (expansion reason: B story detail + A language)
 - S10E04 (+21 turns, 151): Jul 20 Montmartre, Rue Foyatier, 222 steps: Lena climbs unwinded; Nate out of breath; she asks "Is there a name you do not say?" (Misha seed) at the top; EXPR +2.
 - S10E13 (+11 turns, 331): flashback "second lesson" hill path above the school: Madame teaches Elena that a racing heart is credited to the person beside him; one true sentence at the top ("I am afraid of this school"); "learn to say it for free".
+
+### Length-policy expansions (A language / B story detail)
+- S10E05 (+21, 151): vault reading room with Mr. Pargeter: Liechtenstein Stiftung, settlor/protector, beneficial owner, standing order = retainer (hush money), bearer shares; certified copies need court order; "gone to lunch eleven minutes". Language: finance terms.
+- S10E07 (+20, 150): video room: Section 702 explained (tasking, selectors, incidental collection, backdoor search, minimization, FISA Court, standing); 11,200 queries signed A.H.; Marchetti selected from Feb.
