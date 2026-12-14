@@ -39,3 +39,4 @@ E8 (Oct 3-4): Pyongyang. Koryo Hotel rooms 1803/1805 (1804 reserved for game). R
 - S11E07 (+17, 147): Lin Wei teaches diplomatic vocabulary (back-channel, plausible deniability, non-paper, démarche, communiqué). S11E11 (+18, 148): Priya explains Granite Shield scenario in military terms (injects, ROE, DEFCON 3, two-person rule, launch on warning, white cell of 7).
 
 - 확장(길이 정책) E02 Seoul +17 (NSC 복도: NLL·교전규칙·비례적 대응·사전 경고), E04 Delhi +17 (Iyer: 보관 책임·2인 원칙·재고 조사·불일치), E05 Islamabad +18 (검문소: 통행 허가·위장·위조·지휘 계통).
+- 확장(길이 정책) E01 +16 (귀순 절차: 정전협정·신문·정착), E03 +15 (일본 헌법 9조·전수방위), E08 +16 (순차 통역·호칭), E10 +15 (격벽·중간 전달자·비밀 수수), E12 +15 (중계기·페이로드·C2·데드맨 스위치), E13 +15 (소나·수온약층), E14 +15 (정보원/담당관·탈출; 도로닌의 담당관 이름 Andrei), E15 +15 (확전 사다리·레드라인·출구·우발충돌방지).
