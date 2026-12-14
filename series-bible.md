@@ -338,3 +338,6 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 2. Each episode: exactly 130 numbered turns, English only.
 3. After each episode, update the continuity ledger.
 4. Revisit this bible when an arc needs adjustment.
+
+## Season 13 — Endgame (written, 15 episodes)
+Epilogue-season set Oct–following May. Erosion, not destruction: the Salon ledger is sealed, Banque Aubert is cut off from dollars, five of nine partners and three Langley insiders are arrested, a bill loses its "invisible titles" exemption, two partners escape, a successor group (Cedar Row) appears. New characters: Ilse Rainer (walk-in; later witness under protection), Étienne Aubert, Mathilde Cornu, Dr. Franziska Imhof, Gordon Pell, Sen. Tarrant/Alvarez/Delacroix, AUSA Hannah Reyes, Julian Ashdown (dies), Helen Pryce (MI6), Mina Park. Nate declines the DDO job and recommends Ingrid Brandvold. Files: `episodes/S13/`, `ko/S13E*.ko.txt`, `Season-13-bilingual.pdf`, continuity in `episodes/S13/_continuity.md`.
