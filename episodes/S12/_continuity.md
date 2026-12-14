@@ -49,3 +49,5 @@
 - Alderson prison: Hollis (white hair, delphiniums from Greta weekly) reveals her father Eugene was the 1993 Beijing diplomat who traded Dana's mother's freedom for a general's name (why Dana lost memory); Maxim has a granite stone with no dates.
 - Vienna Heldenplatz: Nate gives Lin Wei's letter and umbrella to Mei-Lan (13) and her mother.
 - Staatsoper Tosca, box 11, with Katya, Irina, Misha. Intermission: ILSE, a Treasury employee of Aubert, hands Nate a single folded page: Aubert sold to "Meridian Partners" (nine names on the letterhead); payee list with 11 American codes, 3 in his building. "There were never fewer than two." Nate takes her to tea on Kärntner Strasse: "Good. I have time." END OF SERIES.
+
+- 확장(길이 정책) E14 +15 (청문회 절차·면책)

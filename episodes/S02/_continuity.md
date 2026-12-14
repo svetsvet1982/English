@@ -46,3 +46,5 @@ New people (S2)
 - Open for S3: Tailor escaped (client = voice, Nate suspects Hollis); Marsh/Teague/Vance/Halloran; section-nine clause; Cartographer; Zhou Min safe in Canada; Lin Wei alliance continues; Menon family in Penang; Chan holds Katya's number; Claire exposed as target; Doronin's "second line built of friends."
 
 - 확장(길이 정책) E07 +15 (이중용도·수출 허가·최종 사용자·환적)
+
+- 확장(길이 정책) E05 +14 (페이퍼컴퍼니·명의 이사·무기명 주식)

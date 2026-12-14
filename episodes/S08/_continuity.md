@@ -20,3 +20,5 @@ E14 (Jun 19): President Rodrigo Valdivia (58) hears Nate; Plaza Bolivar fight (H
 E15 (Jun 22): Nate brings Barrios's son Mateo (23) to Dulles. Leaks to Renata Cole (Washington Ledger, 45) at Falls Church diner: OLC memo, $4.1B budget, tracer pills, 31-name list; no names. Gray sedan follows. Whitcomb: figurehead since 8112/Argent; Hollis runs the building. Hollis + FBI Agents Bell, Tolland + Locke (Whitby, Locke and Strand) arrest Nate: Espionage Act 18 USC 793. Cliffhanger: Nate asks Bell a favor. Ashdown's whereabouts after Jun 19 unspecified (alive, in Venezuela/with Pardo).
 
 - 확장(길이 정책) E01 +15 (현금 매입·LLC·쪼개기·의심거래 보고)
+
+- 확장(길이 정책) E07 +16 (비밀 분류·특별접근사업), E08 +15 (위조 약·전구체)
