@@ -22,3 +22,7 @@ E15 (Aug 3): Andrews AFB; Elena+Anna to witness protection. Whitcomb "has known 
 ### Honeytrap review fixes
 - S10E15 (+8 turns): Hollis explains structure: the Directorate owns the school building ("a tenant"); the Round Table funds the girls, the service pays for "use". Elena's old American phone voice = MR. MATTINGLY (manages customers; Madame manages girls; "two doors of one house").
 - S07E09: Elena at the lake: one night each spring she is allowed to come.
+
+### Arousal-misattribution additions (expansion reason: B story detail + A language)
+- S10E04 (+21 turns, 151): Jul 20 Montmartre, Rue Foyatier, 222 steps: Lena climbs unwinded; Nate out of breath; she asks "Is there a name you do not say?" (Misha seed) at the top; EXPR +2.
+- S10E13 (+11 turns, 331): flashback "second lesson" hill path above the school: Madame teaches Elena that a racing heart is credited to the person beside him; one true sentence at the top ("I am afraid of this school"); "learn to say it for free".
