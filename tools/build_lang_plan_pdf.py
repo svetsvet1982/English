@@ -90,6 +90,17 @@ for name,rows in tables.items():
     story.append(para('3. 시즌별 핵심 줄거리',h2))
     data=[['시즌','제목','무대','핵심 줄거리','계열','시즌말 반전']]+[[r[0],r[1],r[2],r[3],r[4],r[5] if len(r)>5 else ''] for r in rows]
     story.append(table(data,[9*mm,28*mm,26*mm,62*mm,9*mm,38*mm]))
+    if name.startswith('스페인어') and '## 스페인어판 중남미' in tb:
+        sec=tb.split('## 스페인어판 중남미 조직 침투 설계 (추가)')[1]
+        story.append(PageBreak());story.append(para('3-1. 중남미 조직 침투 설계',h2))
+        trs=[]
+        for l in sec.split('\n'):
+            if l.startswith('|---'): continue
+            if l.startswith('|'): trs.append(l.strip('|').split('|'))
+            else:
+                x=mdline(l)
+                if x: story.append(para(x))
+        if trs: story.append(table(trs,[18*mm,50*mm,55*mm,49*mm]))
     if name in s2sec:
         story.append(PageBreak());story.append(para('4. 시즌 2 증강안',h2))
         for l in s2text(name).split('\n')[1:]:
