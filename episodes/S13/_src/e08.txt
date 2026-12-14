@@ -1,0 +1,131 @@
+TITLE|Legend|위장 신분
+SCENE|A rented office above a dry cleaner in Georgetown, Washington. Monday, December 15, 10:00 a.m. Bare walls, three desks, two laptops, a whiteboard with the words MARK ELLERY at the top and five columns beneath. Okoye stands at the board with a marker. Marcus sits cross-legged on a desk chair. Priya carries in a tray of coffees. Nate, in shirtsleeves, reads a printed biography.|워싱턴 조지타운의 세탁소 위층에 빌린 사무실. 12월 15일 월요일 오전 10시. 맨벽, 책상 셋, 노트북 둘, 맨 위에 MARK ELLERY라고 쓰이고 그 아래 다섯 칸으로 나뉜 화이트보드. 오코예가 마커를 들고 보드 앞에 서 있다. 마커스가 사무용 의자에 책상다리로 앉아 있다. 프리야가 커피 쟁반을 들고 들어온다. 와이셔츠 차림의 네이트가 출력된 약력을 읽는다.
+OKOYE|A legend is a person, not a name. Five columns: past, paper, presence, people, purpose. If any column is thin, the whole person leans.|위장 신분은 이름이 아니라 사람이에요. 다섯 칸: 과거, 서류, 흔적, 사람들, 목적. 한 칸이라도 얇으면 사람 전체가 기울어요.
+MARCUS|I wrote the first draft. Mark Ellery, forty-six, born in Leeds, raised in Singapore. Former trade-finance analyst, now runs a small advisory firm for banks that want to avoid sanctions trouble.|제가 초안을 썼어요. 마크 엘러리, 46세, 리즈 출생, 싱가포르에서 성장. 전직 무역금융 분석가, 지금은 제재 문제를 피하려는 은행들을 위한 작은 자문회사를 운영해요.
+NATE|That's close to my real job. I understand sanctions.|제 실제 직업과 가까워요. 저는 제재를 이해하니까요.
+OKOYE|It is meant to be close. The first rule of cover is: keep it as near the truth as you can bear. You will be tired and under pressure. A lie that is far from you breaks. A lie that is almost you holds.|일부러 가깝게 한 겁니다. 위장의 제1원칙은 견딜 수 있는 한 진실에 가깝게 두는 거예요. 지치고 압박받을 때 자신과 먼 거짓말은 깨지고, 거의 나 같은 거짓말은 버티죠.
+PRIYA|But not too close. Your face, your voice, and your hands are yours. Mark Ellery has no ex-wife in Ohio.|하지만 너무 가깝진 않게요. 얼굴, 목소리, 손은 당신 거예요. 마크 엘러리에게 오하이오의 전처는 없어요.
+NATE|And no father in Dayton.|그리고 데이턴의 아버지도 없고요.
+OKOYE|Mark's father died when he was nineteen. He sold marine insurance in Leeds. You will find it easy to speak about him, because you have had to learn to speak about a father who is slowly fading.|마크의 아버지는 그가 열아홉 살 때 돌아가셨어요. 리즈에서 해상보험을 팔았고요. 서서히 쇠약해지는 아버지에 대해 말하는 법을 배워 왔으니 쉽게 말할 수 있을 거예요.
+NATE|That's an uncomfortable use of me.|저를 불편하게 쓰시는군요.
+OKOYE|Every legend is. That is why we pay people for it.|모든 위장 신분이 그래요. 그래서 그 일에 돈을 주는 거죠.
+SCENE|The same office. 2:15 p.m. Marcus has pulled down a second screen and is typing. On it, a website for Ellery Strait Advisory Pte. Ltd., with a gray-blue banner and a photograph of the Singapore skyline. Priya and Okoye read over his shoulder.|같은 사무실. 오후 2시 15분. 마커스가 두 번째 화면을 내려 놓고 타자를 친다. 화면에는 회색 도는 파란 배너와 싱가포르 스카이라인 사진이 있는 엘러리 스트레이트 어드바이저리 Pte. Ltd.의 웹사이트. 프리야와 오코예가 어깨너머로 본다.
+MARCUS|The company is real. It was registered in Singapore three years ago by a retired lawyer who sells shelf companies. We bought it as is. Filings, a tax number, even a bank account with two years of small, boring transactions.|회사는 실재해요. 3년 전 싱가포르에서 은퇴한 변호사가 선반 회사를 팔려고 등록한 거예요. 있는 그대로 샀어요. 신고 기록, 세금 번호, 2년치의 작고 지루한 거래가 있는 은행 계좌까지요.
+OKOYE|Marcus, what do you not touch?|마커스, 건드리지 말아야 할 건?
+MARCUS|The past. We can add. We cannot rewrite. A check on the company's history must find what a stranger would find: an old business, a quiet one.|과거요. 더할 수는 있어도 고쳐 쓸 수는 없죠. 회사 이력을 조회하면 낯선 사람이 찾을 것을 찾아야 해요. 오래되고 조용한 사업이라는 걸요.
+PRIYA|And the internet presence?|그리고 인터넷 흔적은요?
+MARCUS|Three conference photographs from last year, two LinkedIn recommendations from people who exist, a short article in a trade magazine about letters of credit. I wrote the article. It's very boring. That's what makes it believable.|작년 학회 사진 세 장, 실존 인물이 쓴 링크드인 추천 두 개, 신용장에 관한 업계 잡지의 짧은 기사요. 기사는 제가 썼어요. 아주 지루한데 그래서 믿을 만하죠.
+OKOYE|A real person leaves ordinary dust. Not a perfect trail. A few typos, a dead link, a photograph where he is out of focus.|진짜 사람은 평범한 먼지를 남겨요. 완벽한 흔적이 아니라요. 오타 몇 개, 죽은 링크, 초점 나간 사진 한 장.
+NATE|Add a bad photograph of me.|제 사진 중 못 나온 걸 하나 넣으세요.
+MARCUS|I did. You're eating a sandwich. It's perfect.|넣었어요. 샌드위치 먹는 사진이에요. 완벽해요.
+PRIYA|The last test is a due diligence check. Zafir Capital's compliance team will run a background check on any consultant before dinner. They'll use a firm.|마지막 시험은 실사예요. 자피르 캐피털 컴플라이언스는 저녁 전에 어떤 컨설턴트든 신원 조사를 해요. 업체를 쓰고요.
+OKOYE|So we hire the same kind of firm. We will check ourselves.|그럼 같은 종류의 업체를 고용해요. 우리가 우리를 조사하는 거죠.
+MARCUS|I already did. The report is on my desk. Mark Ellery has a clean record, a mild credit history, and one speeding ticket in Kuala Lumpur.|이미 했어요. 보고서가 제 책상에 있어요. 마크 엘러리는 깨끗한 기록, 무난한 신용, 쿠알라룸푸르 속도위반 딱지 한 장이 있어요.
+NATE|Speeding ticket?|속도위반이요?
+MARCUS|People trust a man who has made one small mistake.|사람들은 작은 실수 하나를 한 사람을 믿어요.
+SCENE|The same office, evening. 8:40 p.m. The others have gone. Okoye sits across from Nate at a bare table with a desk lamp pointed at his face. A recorder is running. She holds a card. Nate loosens his tie.|같은 사무실, 저녁. 밤 8시 40분. 다른 사람들은 갔다. 오코예가 맨 탁자 건너편에 앉아 있고 스탠드가 네이트의 얼굴을 비춘다. 녹음기가 돌아간다. 그녀가 카드를 들었다. 네이트가 넥타이를 느슨하게 푼다.
+OKOYE|Mr. Ellery, where were you born?|엘러리 씨, 어디서 태어나셨죠?
+NATE|Leeds. Jackson Hospital, in the winter. My mother always said the heating was broken.|리즈요. 겨울에 잭슨 병원에서요. 어머니는 늘 난방이 고장 났었다고 했죠.
+OKOYE|And you moved to Singapore at what age?|싱가포르엔 몇 살에 이주했죠?
+NATE|Eleven. My father took a job with a marine insurer. We lived in a flat in Tiong Bahru. I remember the smell of curry and wet concrete.|열한 살에요. 아버지가 해상 보험사에 취직하셨어요. 퉁바루의 아파트에 살았고, 카레와 젖은 콘크리트 냄새가 기억나요.
+OKOYE|Your school?|학교는요?
+NATE|The Anglo-Chinese School, until sixteen, then back to England for A-levels.|영국계 중국인 학교를 열여섯까지 다니다 영국으로 돌아가 에이레벨을 봤어요.
+OKOYE|Why did you leave banking?|왜 은행을 떠났죠?
+NATE|I got tired of explaining to young men why their clever idea was a crime.|똑똑하다고 생각한 아이디어가 범죄라는 걸 젊은 사람들에게 설명하는 데 지쳤어요.
+OKOYE|That is your line. Do not practice it. If it sounds like a line, it is a line. Say it again, with less shine.|그건 당신의 대사예요. 연습하지 마세요. 대사처럼 들리면 대사예요. 광택 없이 다시 해 봐요.
+NATE|I was a bit bored. And I wasn't very good at the politics.|좀 지루했어요. 그리고 정치엔 그리 능하지 않았고요.
+OKOYE|Better. What do you drink?|좋아요. 뭘 마시죠?
+NATE|Black coffee, no sugar. Whisky, not often.|블랙커피, 설탕 없이. 위스키는 자주는 아니고요.
+OKOYE|When did you last see your father?|아버지는 언제 마지막으로 보셨죠?
+NATE|He died. I was nineteen. It was a Tuesday, in March.|돌아가셨어요. 열아홉 살이었고 3월의 화요일이었어요.
+OKOYE|Your voice changed. A man telling a story does not change. A man remembering does. That is good, and that is dangerous. Remembering gives you away.|목소리가 바뀌었어요. 이야기하는 사람은 안 변해요. 기억하는 사람은 변하죠. 좋은 일이지만 위험하기도 해요. 기억은 사람을 드러내니까요.
+NATE|Which do I do?|어느 쪽을 해야 하죠?
+OKOYE|Remember what is true. Invent only what is necessary.|사실인 건 기억하고, 필요한 것만 지어내세요.
+SCENE|A phone call, Washington to Dubai. Tuesday, December 16, 7:00 a.m. Washington, 4:00 p.m. Dubai. Sami Karam sits in the corner of a hotel lobby in Dubai, a newspaper on his knee. Nate stands at a kitchenette counter with a coffee. Both on prepaid phones.|워싱턴과 두바이를 잇는 전화. 12월 16일 화요일 워싱턴 오전 7시, 두바이 오후 4시. 두바이의 호텔 로비 구석에서 사미 카람이 무릎에 신문을 얹고 앉아 있다. 네이트가 간이 부엌 조리대에서 커피를 들고 서 있다. 둘 다 선불폰이다.
+SAMI|Good morning, my friend. Or good afternoon. Time zones are a way of making you feel guilty in two places.|좋은 아침이에요, 친구. 아니면 좋은 오후. 시차는 두 군데에서 죄책감을 느끼게 하는 방법이죠.
+NATE|Tell me about Zafir.|자피르 얘기를 해 봐요.
+SAMI|Karim Zafir. Fifty-eight. Born in Beirut, raised in London, made his first fortune in shipping, his second in "wealth structures." He keeps an office on the forty-second floor of a tower that looks at the sea. He has three wives and one yacht, and he talks about the yacht more.|카림 자피르. 58세. 베이루트 출생, 런던 성장, 해운으로 첫 재산을 모았고 두 번째는 '자산 구조'로 벌었어요. 바다가 보이는 타워 42층에 사무실이 있고요. 아내가 셋에 요트가 하나인데 요트 얘기를 더 많이 해요.
+NATE|What does he want?|뭘 원하죠?
+SAMI|To be respectable. A man like him, who has done every dirty thing in a clean suit, wants to be told he is a gentleman. That's the door.|존경받는 거요. 깨끗한 정장을 입고 온갖 더러운 짓을 한 사람은 신사라는 말을 듣고 싶어 해요. 그게 문이에요.
+NATE|And the trap?|함정은요?
+SAMI|He is very suspicious of strangers who arrive too neatly. If you are polished, he'll check you three times. If you are a little awkward, he relaxes.|너무 깔끔하게 나타난 낯선 사람을 아주 의심해요. 윤이 나면 세 번 확인하고, 약간 어색하면 긴장을 풀죠.
+NATE|I'll be awkward, then.|그럼 어색하게 있죠.
+SAMI|You've been preparing for that your whole life.|평생 그걸 준비해 오셨잖아요.
+SCENE|A Georgetown row house. Saturday, December 20, 6:00 p.m. A small, warm kitchen with a table set for two. Claire Whitlock, in a gray sweater and reading glasses pushed up into her hair, is stirring a pot. Nate stands in the doorway with a bottle of wine and a paper bag from the bakery.|조지타운의 연립주택. 12월 20일 토요일 저녁 6시. 두 사람 몫이 차려진 작고 따뜻한 부엌. 회색 스웨터에 독서 안경을 머리 위로 올린 클레어 휘틀록이 냄비를 젓고 있다. 네이트가 포도주 한 병과 빵집 종이봉투를 들고 문간에 서 있다.
+CLAIRE|You're late. Dinner's ready, but you're late.|늦었네. 저녁은 됐는데 늦었어.
+NATE|There was a line at the bakery.|빵집에 줄이 있었어.
+CLAIRE|There is always a line at that bakery. You've been in Washington for six days, and you haven't once called me, and you come with bread.|그 빵집엔 늘 줄이 있어. 워싱턴에 엿새째인데 한 번도 전화 안 하더니 빵을 들고 오네.
+NATE|I was working.|일하고 있었어.
+CLAIRE|You are always working. Sit.|넌 늘 일하지. 앉아.
+NATE|Smells good. What is it?|좋은 냄새네. 뭐야?
+CLAIRE|Lentil stew. It's what I make when I'm angry and want to be nice about it.|렌틸콩 스튜. 화났는데 상냥하게 굴고 싶을 때 하는 거야.
+NATE|I came to say I'm sorry.|사과하러 왔어.
+CLAIRE|For what, specifically?|구체적으로 뭐에 대해서?
+NATE|For the Christmas I missed. And the other Christmas. And the one when I told you I'd be gone a week and it was five.|놓친 크리스마스, 또 다른 크리스마스, 일주일이라고 했는데 5주였던 크리스마스.
+CLAIRE|That's good. You've been practicing.|좋네. 연습했구나.
+NATE|A little.|조금.
+CLAIRE|I'm not going to tell you it's okay. It wasn't. But you asked me once why I wrote about you. It wasn't revenge. I wrote about you because you were a story that nobody else was telling. And you never said no.|괜찮다고 말하진 않을 거야. 괜찮지 않았으니까. 하지만 예전에 왜 널 기사로 썼냐고 물었지. 복수가 아니었어. 아무도 얘기하지 않는 이야기였기 때문이야. 그리고 넌 한 번도 안 된다고 하지 않았고.
+NATE|I should have.|그랬어야 했는데.
+CLAIRE|Maybe. Are you going away again?|어쩌면. 또 떠나?
+NATE|January. Dubai.|1월에. 두바이.
+CLAIRE|For how long?|얼마나?
+NATE|Three weeks. Maybe more.|3주. 어쩌면 더.
+CLAIRE|Then eat. And call me from Dubai. Not a text. A call. I want to hear what a desert sounds like.|그럼 먹어. 그리고 두바이에서 전화해. 문자 말고 전화. 사막이 어떤 소리인지 듣고 싶어.
+SCENE|The Georgetown office, Christmas party. Tuesday, December 23, 6:30 p.m. A small fake tree with half its lights burned out. Paper cups, pizza boxes, a bowl of potato chips. Priya wears a Santa hat that doesn't fit. Marcus has made eggnog with an alarming amount of rum.|조지타운 사무실의 크리스마스 파티. 12월 23일 화요일 저녁 6시 30분. 불빛이 반쯤 나간 작은 인조 트리. 종이컵, 피자 상자, 감자칩 그릇. 프리야가 맞지 않는 산타 모자를 썼다. 마커스가 위험할 만큼 럼을 많이 넣은 에그노그를 만들었다.
+MARCUS|Merry Christmas. Please drink responsibly. I haven't.|메리 크리스마스. 책임 있게 드세요. 저는 안 했지만요.
+PRIYA|This tastes like a fire in a bakery.|빵집에서 난 불 맛이 나요.
+OKOYE|It tastes like a good decision made by a bad man.|나쁜 남자가 내린 좋은 결정 같은 맛이에요.
+MARCUS|I'm choosing to take that as a compliment.|칭찬으로 받아들이기로 했어요.
+PRIYA|Secret Santa. Who has Nate?|비밀 산타 해요. 네이트는 누구 담당이죠?
+OKOYE|I do. It is a pen that does not work.|저예요. 안 써지는 펜이에요.
+NATE|A pen that doesn't work?|안 써지는 펜?
+OKOYE|It is a reminder. Not everything you pick up will function. Some of them are only for show.|상기시켜 주는 거예요. 집어 드는 모든 게 작동하진 않죠. 어떤 건 그냥 구색용이에요.
+NATE|That's the most depressing gift I've ever received.|제가 받은 선물 중 제일 우울하네요.
+OKOYE|It is also very useful. Open it.|그리고 아주 유용해요. 열어 보세요.
+NATE|It writes.|써지는데요.
+OKOYE|The pen is a recorder. Forty hours of audio. It does not work as a pen until the fifth click.|펜이 녹음기예요. 40시간 분량. 다섯 번째 클릭 전엔 펜으로 안 써져요.
+PRIYA|So the joke is that the pen works.|그러니까 농담의 요점은 펜이 작동한다는 거네요.
+OKOYE|The joke is always that the thing works.|농담은 늘 물건이 작동한다는 거죠.
+MARCUS|Merry Christmas, everyone. May all your legends hold.|메리 크리스마스, 여러분. 모든 위장 신분이 버티길.
+SCENE|Dubai International Airport, arrivals. Monday, January 12, 11:20 p.m. A glittering hall of marble and glass, even at night. A tired line at passport control. A uniformed officer behind a window. Nate, carrying a worn leather bag and a coat over his arm, steps to the desk.|두바이 국제공항 입국장. 1월 12일 월요일 밤 11시 20분. 밤에도 대리석과 유리로 번쩍이는 홀. 여권 심사대에 선 피곤한 줄. 창구 뒤에 제복 입은 직원. 낡은 가죽 가방과 코트를 팔에 걸친 네이트가 창구로 간다.
+OFFICER|Passport. Purpose of visit?|여권. 방문 목적은요?
+NATE|Business. A conference on trade finance, and a few meetings.|사업이요. 무역금융 학회와 몇 건의 회의입니다.
+OFFICER|How long will you stay?|얼마나 머무시죠?
+NATE|Three weeks, maybe four. It depends on how many meetings turn into dinners.|3주, 어쩌면 4주요. 회의가 저녁 식사로 얼마나 이어지느냐에 달렸죠.
+OFFICER|Where are you staying?|어디 묵으세요?
+NATE|The Marsa Plaza, Business Bay. Here is the confirmation.|비즈니스 베이의 마르사 플라자요. 예약 확인서 여기 있습니다.
+OFFICER|Your first time in Dubai, Mr. Ellery?|두바이는 처음이신가요, 엘러리 씨?
+NATE|Third. The first two were stopovers. I never got out of the airport.|세 번째예요. 앞의 둘은 경유라 공항을 못 벗어났죠.
+OFFICER|Then welcome. Do not miss the Old Souk. Avoid the mall on Fridays.|그럼 환영합니다. 올드 수크는 놓치지 마세요. 금요일엔 쇼핑몰을 피하시고요.
+NATE|Good advice. I'll take it.|좋은 조언이네요. 따르겠습니다.
+SCENE|The Gulf Trade Finance Summit, Dubai. Wednesday, January 14, 7:30 p.m. A reception in a ballroom with glass walls. Waiters in white jackets carry trays of sparkling water and dates. A hundred men and a few women in dark suits cluster in tight, talking groups. Ellen Braithwaite, forties, English, elegant, tall, steps toward Nate with a glass in her hand.|두바이 걸프 무역금융 정상회의. 1월 14일 수요일 저녁 7시 30분. 유리 벽의 연회장에서 열린 리셉션. 흰 재킷의 웨이터들이 탄산수와 대추야자 쟁반을 나른다. 어두운 정장을 입은 백 명의 남자와 몇몇 여자가 촘촘히 모여 이야기한다. 40대 영국인, 키가 크고 우아한 엘런 브레이스웨이트가 잔을 들고 네이트에게 다가온다.
+ELLEN|Mark Ellery? Ellen Braithwaite. We have a mutual friend in Singapore. She says you write the dullest, most useful articles about letters of credit.|마크 엘러리? 엘런 브레이스웨이트예요. 싱가포르의 공통 친구가 있어요. 신용장에 관해 가장 지루하면서 가장 유용한 기사를 쓴다던데요.
+NATE|That's very kind. Or very rude.|아주 친절한 말이거나 아주 무례한 말이네요.
+ELLEN|Both, the way all good compliments are. Come. There's someone I want you to meet.|좋은 칭찬은 다 그렇죠. 가요. 소개하고 싶은 사람이 있어요.
+NATE|Zafir?|자피르요?
+ELLEN|Don't say it so loudly. He hears his name through walls.|그렇게 크게 말하지 마요. 그는 벽 너머로도 자기 이름을 들어요.
+ZAFIR|Ellen. And this is the sanctions man.|엘런. 이분이 제재 담당이군요.
+ELLEN|Karim Zafir, Mark Ellery. Mark advises banks who have forgotten what a sanction is.|카림 자피르, 마크 엘러리. 마크는 제재가 뭔지 잊은 은행들에게 자문해 줘요.
+ZAFIR|I hear that you are very boring. Good. Boring men are the only ones I trust.|아주 지루한 분이라고 들었어요. 좋군요. 제가 신뢰하는 건 지루한 남자들뿐이에요.
+NATE|Then I've come to the right country.|그럼 제대로 된 나라에 왔네요.
+ZAFIR|Singapore. Which part? I had a yacht moored at Sentosa for two years.|싱가포르요. 어느 쪽이죠? 센토사에 2년간 요트를 대 놨었어요.
+NATE|Tiong Bahru. My father worked on Robinson Road. I used to eat at the Hock Lam hawker stall. Nobody remembers it now. It closed.|퉁바루요. 아버지가 로빈슨 로드에서 일하셨어요. 혹 람 노점에서 자주 먹었는데 이제 아무도 기억 못 하죠. 문 닫았어요.
+ZAFIR|Closed in 2009. For a fire.|2009년에 닫았죠. 화재로.
+NATE|I think it was a landlord dispute, actually. The fire was a rumor.|사실 건물주와의 분쟁이었던 것 같아요. 불은 소문이었고요.
+ZAFIR|(smiling) You are right. I wanted to see if you would say yes to a lie. Come to dinner tomorrow. I eat late.|(미소 지으며) 맞아요. 거짓말에 대해 '그렇다'고 하는지 보고 싶었어요. 내일 저녁 드시러 와요. 저는 늦게 먹어요.
+NATE|I'd be honored.|영광입니다.
+ZAFIR|You will be bored. That is how I know it is going well.|지루하실 겁니다. 그래야 잘 되고 있다는 걸 알죠.
+E|a legend|위장 신분|가공 인물의 이름과 이력 전체.
+E|backstopping|신분 뒷받침|가짜 신분을 기록과 증언으로 받쳐 주는 일.
+E|a shelf company|선반 회사|미리 등록해 두었다가 파는 휴면 회사.
+E|due diligence|실사|거래 전에 상대방의 신원과 배경을 조사하는 일.
+E|cover for status|신분 위장|직업과 신분을 숨기는 위장.
+E|a digital footprint|디지털 흔적|인터넷에 남은 기록과 활동 자국.
+E|to be polished|세련되다|너무 매끄럽게 준비된 인상을 주다.
+E|a stopover|경유|목적지로 가는 도중 잠시 머묾.
+E|a trade finance summit|무역금융 정상회의|은행과 기업이 모이는 무역금융 행사.
+E|a letter of credit|신용장|은행이 대금 지급을 보증하는 문서.
+E|a reception|리셉션|행사에서 열리는 사교 모임.
+E|Secret Santa|비밀 산타|서로 모르게 선물을 교환하는 놀이.
+E|to take it as a compliment|칭찬으로 받아들이다|말을 좋은 뜻으로 해석하다.
+E|bait and test|떠보기 시험|거짓 정보를 던져 상대의 반응을 확인하는 기법.

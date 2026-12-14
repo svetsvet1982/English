@@ -1,0 +1,138 @@
+TITLE|Burn the Page|종이를 태우다
+SCENE|A Heuriger wine tavern in Grinzing, on the edge of Vienna. Friday, May 8, 6:30 p.m. A courtyard under a chestnut tree in full bloom, long wooden tables, paper lanterns, a man with an accordion. A buffet of cold cuts, pickles, and bread. Glasses of young white wine in frosted jugs. Brandvold, Cho, Lenka, Bauer, Priya, and Nate sit at a long table. A new face, twenty-four, nervous, in a too-new blazer, sits at the end: Mina Park, the newest junior officer.|빈 외곽 그린칭의 호이리게(와인 선술집). 5월 8일 금요일 저녁 6시 30분. 활짝 핀 마로니에 아래 안뜰, 긴 나무 탁자, 종이 등, 아코디언 연주자. 햄과 피클과 빵이 놓인 뷔페. 서리 낀 주전자에 담긴 어린 백포도주. 브란볼드, 조, 렌카, 바우어, 프리야, 네이트가 긴 탁자에 앉았다. 끝자리에 너무 새것인 블레이저를 입은 24세의 긴장한 새 얼굴, 가장 신입인 미나 박이 앉아 있다.
+CHO|Everybody has a glass? Good. Mina, the first rule of a Heuriger is that nobody leaves until the accordion man has played the song about the donkey.|다들 잔 있죠? 좋아요. 미나, 호이리게의 첫 규칙은 아코디언 아저씨가 당나귀 노래를 부르기 전엔 아무도 못 떠난다는 거예요.
+MINA|Is that in the training manual?|그게 교육 교범에 있나요?
+CHO|It's in the oral tradition.|구전이에요.
+BRANDVOLD|Prost. To the Station. To the people who aren't in the picture.|프로스트. 지부를 위해. 사진에 없는 사람들을 위해.
+EVERYONE|Prost!|프로스트!
+LENKA|Mina, did Dan tell you the thing about the duck?|미나, 댄이 오리 얘기 해 줬어요?
+MINA|I heard it was a rubber duck.|고무 오리라고 들었어요.
+LENKA|It's grown. Every year it grows. By Christmas it'll be a goose.|자라고 있어요. 해마다요. 크리스마스엔 거위가 될 거예요.
+BAUER|I heard it was a swan.|백조라고 들었는데.
+CHO|It was a duck. A rubber duck. I'd like that on the record.|오리였어요. 고무 오리. 기록해 두고 싶어요.
+PRIYA|Mina, what do you want from the first six months?|미나, 첫 6개월에 뭘 원해요?
+MINA|To not make a mistake. A big one.|실수 안 하는 거요. 큰 거요.
+NATE|That's a good goal. And a hopeless one. Make a small mistake on purpose, on your first day, so you'll know what it feels like.|좋은 목표지만 불가능해요. 첫날 일부러 작은 실수를 하세요. 어떤 느낌인지 알게요.
+MINA|On purpose?|일부러요?
+NATE|I once ordered a coffee in Beirut and said "thank you" to the waiter in Greek. Nobody died. It taught me everything about humility.|베이루트에서 커피를 시키고 웨이터에게 그리스어로 감사하다고 말했어요. 아무도 안 죽었죠. 겸손에 대해 다 배웠습니다.
+SCENE|The embassy, the Registry Room in the basement. Monday, May 11, 10:00 a.m. A low, windowless room full of gray metal cabinets, a long table, two scanners, a shredder the size of a refrigerator. A registry officer named Mrs. Haas, sixty, cardigan, glasses on a cord, holds a clipboard. Priya and Nate stand across from her. On the table: a clear plastic folder containing a single sheet of cream paper, folded in thirds.|대사관 지하 문서 보관실. 5월 11일 월요일 오전 10시. 회색 금속 캐비닛, 긴 탁자, 스캐너 둘, 냉장고만 한 파쇄기로 가득한 낮고 창 없는 방. 60세 카디건 차림에 안경 줄을 맨 하스 부인이라는 문서관이 클립보드를 들고 있다. 프리야와 네이트가 맞은편에 서 있다. 탁자 위에는 크림색 종이 한 장을 3등분으로 접어 넣은 투명 비닐 파일이 있다.
+HAAS|Exhibit one. The Folded Page. I have your inventory, your chain-of-custody log, and a letter from the Assistant U.S. Attorney. The letter says the original is, quote, "no longer required for any proceeding, the facts being independently proven."|증거 1호, 접힌 종이입니다. 목록, 증거 연속성 기록, 연방 검사보의 편지가 있어요. 편지는 "독립적으로 사실이 입증되어 어떤 절차에도 원본이 더는 필요하지 않다"고 합니다.
+PRIYA|We have six archival scans, a sealed copy in Langley, and a certified copy in the Eastern District's file. Nothing is lost by destroying the original.|보관용 스캔 여섯 장, 랭글리의 봉인 사본, 동부지방검찰청 파일의 공인 사본이 있어요. 원본을 파기해도 잃는 게 없습니다.
+HAAS|The retention schedule is clear on that point. A document that is a source of a lead, not evidence, and has been fully copied, is to be destroyed within ninety days, by burning or shredding, in the presence of two witnesses, with a signed certificate.|보존 일정표는 그 점에서 명확합니다. 단서의 출처일 뿐 증거가 아니고 완전히 사본이 만들어진 문서는 90일 안에 두 명의 입회하에 소각이나 파쇄로 폐기하고 서명된 증명서를 남깁니다.
+NATE|Why burn rather than shred?|왜 파쇄가 아니라 소각입니까?
+HAAS|Shreds can be reassembled. Ashes cannot. I have seen a team reassemble a Stasi file with tweezers.|조각은 다시 맞출 수 있지만 재는 못 맞춰요. 슈타지 파일을 핀셋으로 복원하는 팀도 봤어요.
+PRIYA|And the retention schedule on the copies?|사본의 보존 일정은요?
+HAAS|Seventy-five years. Then declassification review. Somebody will open that box in 2101 and say, "Who was Ilse Rainer?" and no one will be able to tell them.|75년입니다. 그다음 기밀 해제 심사. 2101년에 누가 상자를 열고 "일세 라이너가 누구였지?"라고 묻겠지만 아무도 답하지 못할 거예요.
+NATE|They'll find her. She'll be in the margins, under a different name.|찾아낼 겁니다. 다른 이름으로 여백에 있을 거예요.
+HAAS|I would like to schedule it for Thursday. At noon, in the courtyard. I'll need a brazier, a fire extinguisher, a witness from Security.|목요일 정오에 안뜰에서 하고 싶습니다. 화로, 소화기, 보안 부서 입회자가 필요해요.
+NATE|And a witness who isn't me.|그리고 저 아닌 입회자도요.
+HAAS|Mrs. Brandvold is my second. Do you have objections?|브란볼드 부인이 제 두 번째 입회자입니다. 이의 있으십니까?
+NATE|None.|없습니다.
+SCENE|The Pension Weiss, Ottakring. Tuesday, May 12, 3:00 p.m. A kitchen with geraniums at the window, a black cat on the radiator, a tray of apple strudel cooling on the table. Frau Weiss, seventy-four, in a flowered apron, pours coffee with a hand that is not quite steady. Nate sits at the clean table, hat on his knee.|오타크링의 바이스 하숙집. 5월 12일 화요일 오후 3시. 창가에 제라늄, 라디에이터 위의 검은 고양이, 식탁에서 식고 있는 사과 슈트루델 쟁반이 있는 부엌. 74세의 바이스 부인이 꽃무늬 앞치마 차림으로 약간 떨리는 손으로 커피를 따른다. 네이트가 깨끗한 식탁에 모자를 무릎에 얹고 앉아 있다.
+WEISS|You came after all. I told myself, he'll come when the strudel is warm.|결국 오셨네요. 슈트루델이 따뜻할 때 오겠지 했어요.
+NATE|I came for the strudel. And I came because you did a very brave thing.|슈트루델 때문에 왔어요. 그리고 아주 용감한 일을 하셨기 때문에요.
+WEISS|I kept a tin in a pantry. It isn't brave. It's housekeeping.|식료품실에 통 하나를 뒀을 뿐이에요. 용감한 게 아니라 집안일이죠.
+NATE|My father would say the same about the things he was proudest of.|아버지도 가장 자랑스러운 일에 대해 똑같이 말씀하셨을 거예요.
+WEISS|A man who says such things is a good man. Eat. You are thin.|그런 말을 하는 사람은 좋은 사람이에요. 드세요. 말랐어요.
+NATE|I will. Frau Weiss, I wanted to say thank you. The Station wouldn't let me bring flowers.|그럴게요. 바이스 부인, 감사하다고 말씀드리고 싶었어요. 지부에서 꽃은 못 가져오게 했어요.
+WEISS|Flowers? They would have been a signal. A man with flowers goes to a woman's kitchen and everyone knows.|꽃요? 신호가 됐겠죠. 꽃 든 남자가 여자 부엌에 가면 다 알아요.
+NATE|That's what they said.|그렇게 말했어요.
+WEISS|I have something for you. A postcard. It came on Saturday, with a stamp from Belgium. I don't know anyone in Belgium.|드릴 게 있어요. 엽서요. 토요일에 왔는데 벨기에 우표가 붙었어요. 벨기에엔 아는 사람이 없는데.
+NATE|(taking it, reading the back) "Dear Mrs. Weiss, thank you for the lovely stay in Vienna. The Kardinalschnitten recipe worked wonderfully. My aunt sends her best. Anna."|(받아 뒷면을 읽으며) "바이스 부인께, 빈에서 즐겁게 머물렀어요. 카르디날슈니텐 레시피가 정말 좋았어요. 숙모도 안부를 전합니다. 안나."
+WEISS|The aunt is the mother?|숙모가 어머니인가요?
+NATE|The aunt is her mother, in a nursing home that will not be in Vienna. They're fine.|숙모는 어머니예요. 빈이 아닌 곳의 요양 시설에 계시고 두 분 다 괜찮습니다.
+WEISS|She said "lovely stay." I think it was not lovely. She said it anyway.|"즐겁게 머물렀다"고 했네요. 즐겁지 않았을 거예요. 그래도 그렇게 썼어요.
+NATE|It was her way of saying she's alive.|살아 있다는 그녀의 방식이었어요.
+WEISS|Then it is the best postcard I have ever received. May I keep it?|그럼 제가 받은 최고의 엽서네요. 제가 가져도 될까요?
+NATE|No. I'm sorry. It has to be destroyed. I wish I could let you.|아니요. 죄송합니다. 파기해야 해요. 허락할 수 있으면 좋겠어요.
+WEISS|Then I'll remember it. At my age, that's what a postcard is.|그럼 기억할게요. 제 나이엔 엽서가 그런 거예요.
+SCENE|A ministry-of-finance building, Vienna, Stubenring. Wednesday, May 13, 8:40 a.m. A gray stone building with a copper roof, a wide pavement, a row of bicycle racks. Across the street, in a café window, Nate and Priya sit with two cups, a plate of rolls, and a newspaper they are not reading. On the third floor of the building opposite, a banner hangs: JOBS & CAREERS. Priya turns her laptop toward him.|빈 슈투벤링 재무부 건물. 5월 13일 수요일 오전 8시 40분. 구리 지붕이 얹힌 회색 석조 건물, 넓은 보도, 자전거 거치대 줄. 길 건너 카페 창가에 네이트와 프리야가 커피 두 잔, 롤빵 접시, 읽지 않는 신문을 놓고 앉아 있다. 맞은편 건물 3층에 'JOBS & CAREERS' 현수막이 걸려 있다. 프리야가 노트북을 그에게 돌린다.
+PRIYA|Look. A job posting. Published four days ago on a banking recruiters' site. "Treasury Operations Analyst. Cedar Row Advisory GmbH, Vienna. Discretion essential. Experience with paper-based systems preferred."|보세요. 채용 공고예요. 4일 전 은행 헤드헌팅 사이트에 올라왔어요. "재무 운영 분석가. 시더 로우 어드바이저리 GmbH, 빈. 신중함 필수. 종이 기반 시스템 경험자 우대."
+NATE|"Paper-based systems." They're hiring someone to keep a ledger.|"종이 기반 시스템." 장부를 쓸 사람을 구하는군요.
+PRIYA|And the address is two blocks from here. A discreet office above a notary.|그리고 주소가 여기서 두 블록이에요. 공증인 사무실 위의 조용한 사무실.
+NATE|They moved the Salon to Vienna. They kept the building. They changed the name on the door.|살롱을 빈으로 옮겼어요. 건물은 그대로 두고 문패만 바꿨네요.
+PRIYA|It's what Pryce said. Nobody ends.|프라이스가 말한 대로예요. 아무도 끝나지 않아요.
+NATE|It's also a very odd choice. They put a want ad in a newspaper. Somebody who is careful has just been careless.|아주 이상한 선택이기도 해요. 신문에 구인 광고를 냈어요. 조심스러운 사람이 방금 부주의했습니다.
+PRIYA|Or they want to be found. Or they want a certain kind of candidate to see it.|아니면 발견되길 바라는 거죠. 아니면 어떤 지원자가 보길 원하거나요.
+NATE|A very specific kind. Somebody with a conscience and a mother in a care home.|아주 특정한 종류요. 양심이 있고 요양원에 어머니가 있는 사람.
+PRIYA|You think it's bait.|미끼라고 보나요?
+NATE|I think every job posting is bait. The only question is who it's for.|모든 구인 공고가 미끼예요. 문제는 누구를 위한 거냐죠.
+PRIYA|(quietly) It's for you. Isn't it?|(조용히) 당신 때문이죠? 그렇지 않나요?
+NATE|It could be. Which is why I'm not going to be the one who walks in. We have Mina.|그럴 수 있어요. 그래서 걸어 들어가는 사람이 제가 아닐 거예요. 미나가 있죠.
+PRIYA|She's twenty-four.|스물네 살이에요.
+NATE|I was twenty-six, the first time. She's ready. We give her a legend and a week.|저는 처음에 스물여섯이었어요. 준비됐어요. 위장 신분과 일주일을 줍니다.
+SCENE|A call, Langley to Vienna. Wednesday, May 13, 2:00 p.m. Vienna. Nate stands on a bench in the Burggarten with the phone against his ear. Behind him, a palm house of glass and iron, a lawn with sunbathers, a statue of Mozart. Whitcomb's voice is thinner than before. A low, wet cough.|랭글리와 빈을 잇는 전화. 5월 13일 수요일 빈 오후 2시. 네이트가 부르크가르텐 벤치에 서서 전화기를 귀에 대고 있다. 뒤에는 유리와 철골의 야자 온실, 일광욕하는 사람들이 있는 잔디밭, 모차르트 동상. 휘트컴의 목소리가 전보다 가늘다. 낮고 축축한 기침.
+WHITCOMB|I'm told you want to speak to me about the fourth floor.|4층 얘기를 하고 싶다고 들었어요.
+NATE|Sir, I've thought about it for two months. The answer is no.|국장님, 두 달 동안 생각했습니다. 답은 아니오입니다.
+WHITCOMB|(a pause) Tell me why.|(잠시 뒤) 이유를 말해 봐요.
+NATE|Because the DDO sits in a room and decides who gets sent. I can't be a man who decides it. I can only be a man who goes. I'd be bad at the first and half-good at the second.|작전부국장은 방에 앉아 누구를 보낼지 결정하죠. 저는 결정하는 사람은 못 됩니다. 가는 사람일 뿐이에요. 앞의 일은 서툴고 뒤의 일은 반쯤 잘해요.
+WHITCOMB|I told you the position is a man who answers the phone at three in the morning.|새벽 3시에 전화를 받는 사람이라고 했죠.
+NATE|I know. I have a suggestion for who should answer.|알아요. 누가 받아야 할지 제안이 있습니다.
+WHITCOMB|I assume you are going to say Brandvold.|브란볼드라고 하겠군요.
+NATE|How did you know?|어떻게 아셨습니까?
+WHITCOMB|Because it's the only name I'd have chosen myself, and I didn't dare. I'm very ill, Nate. A dying man cannot name a successor without it sounding like a will.|제가 직접 고를 유일한 이름이었는데 감히 못 했거든요. 저는 많이 아파요, 네이트. 죽어 가는 사람이 후임을 지명하면 유언처럼 들려요.
+NATE|It's not a will. It's a recommendation.|유언이 아니라 추천입니다.
+WHITCOMB|Then I accept the recommendation. And I'll tell you what I think of your no. I think it's right. I think you will spend the next fifteen years being the man who goes. And one day, a young person will ask you what you did, and you'll say, "I went."|그럼 추천을 받아들이죠. 그리고 당신의 거절에 대해 말하죠. 맞다고 생각해요. 앞으로 15년 동안 가는 사람으로 지낼 거고, 언젠가 젊은 사람이 뭘 했냐고 물으면 "갔어요"라고 말하겠죠.
+NATE|That's a good epitaph.|좋은 묘비명이네요.
+WHITCOMB|It is. I'm stealing it for mine.|그렇죠. 제 묘비에 훔쳐 갈게요.
+SCENE|The Danube Canal promenade, Vienna. Wednesday, May 13, 6:00 p.m. Golden light. A long embankment with young people on blankets, bicycles clicking past, a floating bar on a moored barge. Claire Whitlock, in a light coat and sunglasses pushed up into her hair, sits on a bench with a paper cup of lemonade. Nate arrives with two ice creams.|빈 도나우 운하 산책로. 5월 13일 수요일 저녁 6시. 황금빛 햇살. 담요 위에 앉은 젊은이들, 딸깍이며 지나가는 자전거, 정박한 바지선 위의 떠 있는 바가 있는 긴 둑. 가벼운 코트에 선글라스를 머리 위로 올린 클레어 휘틀록이 종이컵 레모네이드를 들고 벤치에 앉아 있다. 네이트가 아이스크림 둘을 들고 온다.
+CLAIRE|You're late.|늦었네.
+NATE|There was a line.|줄이 있었어.
+CLAIRE|Of course there was. What kind of line?|당연하지. 무슨 줄?
+NATE|A long one. For pistachio. I stood in it for twelve minutes. That's true. Look at the clock.|긴 줄. 피스타치오 때문에. 12분 섰어. 진짜야. 시계 봐.
+CLAIRE|(laughing) I believe you. Thank you.|(웃으며) 믿어. 고마워.
+NATE|You flew a very long way for a lemonade.|레모네이드 때문에 아주 멀리 날아왔네.
+CLAIRE|I flew a long way for a conversation. I'm writing a book. About the invisible titles. Not about you. I want to be clear.|대화하려고 먼 길을 왔어. 책을 쓰고 있어. 보이지 않는 직함에 대해. 너에 대한 건 아니야. 분명히 해 두고 싶어.
+NATE|That's fine.|괜찮아.
+CLAIRE|You are in chapter nine, for six pages. I'll show you before it's printed.|넌 9장에 여섯 쪽 나와. 인쇄 전에 보여 줄게.
+NATE|I'd like to read it.|읽고 싶어.
+CLAIRE|You'll hate the third page.|세 번째 쪽은 싫어할걸.
+NATE|Then it's true.|그럼 사실이겠네.
+CLAIRE|Did you take the job?|그 자리 맡았어?
+NATE|No. I told Whitcomb this afternoon.|아니. 오늘 오후 휘트컴에게 말했어.
+CLAIRE|What are you going to do?|뭘 할 거야?
+NATE|The same thing, just more of it. I'm going to go places and sit with people who don't want to tell me anything.|똑같은 걸, 더 많이. 장소를 찾아가 나에게 아무 말도 하고 싶지 않은 사람들과 앉을 거야.
+CLAIRE|That sounds like the least relaxing job in the world.|세상에서 가장 안 쉬는 일 같아.
+NATE|It is. But the people who do it have good stories.|맞아. 하지만 그 일을 하는 사람들은 좋은 이야기가 있지.
+CLAIRE|Are you going to tell me one?|하나 말해 줄래?
+NATE|In chapter ten. After it's ended. Not before.|10장에서. 끝난 뒤에. 그 전엔 아니야.
+CLAIRE|(smiling) Okay. Chapter ten.|(미소 지으며) 좋아. 10장.
+SCENE|The embassy courtyard, Vienna. Thursday, May 14, noon. A square courtyard of old stone, a single linden tree in leaf, a stone bench, a gravel path swept clean. A small steel brazier sits in the middle on a bed of sand. Mrs. Haas, Brandvold, Nate, Priya, Cho, and Mina stand in a loose circle. Mrs. Haas holds a clipboard and a pen. A fire extinguisher stands beside her.|빈 대사관 안뜰. 5월 14일 목요일 정오. 오래된 돌로 된 정사각형 안뜰, 잎이 오른 보리수 한 그루, 돌 벤치, 깨끗이 쓸린 자갈길. 가운데 모래 위에 작은 강철 화로가 놓여 있다. 하스 부인, 브란볼드, 네이트, 프리야, 조, 미나가 느슨한 원을 이루고 서 있다. 하스 부인이 클립보드와 펜을 들었다. 곁에 소화기가 있다.
+HAAS|We are here to destroy Exhibit One under the retention schedule. Two witnesses are required. Mrs. Brandvold and Mr. Whitlock. The document is a single sheet of paper, cream, folded in thirds, bearing a letterhead, nine names, and eleven codes.|보존 일정표에 따라 증거 1호를 폐기하려 합니다. 입회자 둘이 필요하고 브란볼드 부인과 휘틀록 씨입니다. 문서는 크림색 종이 한 장, 3등분으로 접혔고, 머리글과 이름 아홉, 코드 열한 개가 있습니다.
+BRANDVOLD|Witness one. I confirm that the document is the one logged.|입회자 1. 기록된 문서가 맞음을 확인합니다.
+NATE|Witness two. Confirmed.|입회자 2. 확인합니다.
+MINA|(whispering to Cho) Is there a speech?|(조에게 속삭이며) 연설이 있나요?
+CHO|(whispering) There's always a speech. It's very short. It's usually "Don't."|(속삭이며) 늘 있죠. 아주 짧아요. 보통 "하지 마"예요.
+NATE|I'd like to say one thing. May I?|한 가지 말하고 싶습니다. 괜찮을까요?
+HAAS|The schedule doesn't forbid it.|일정표엔 금지돼 있지 않아요.
+NATE|This page belongs to a woman who copied it with her hands shaking on the night of a performance of Tosca. Her father signed nothing. Her mother thinks her name is Weber. She has not been able to say her own name aloud for six weeks.|이 종이는 토스카 공연 날 밤 떨리는 손으로 베낀 여성의 것입니다. 아버지는 아무것도 서명하지 않았고, 어머니는 자기 이름이 웨버라고 생각합니다. 그녀는 6주 동안 자기 이름을 소리 내어 말하지 못했어요.
+NATE|I don't want us to forget her. But I do want us to burn the page. Because the page is not the woman. The page is the fear she carried so that the rest of us wouldn't have to.|우리가 그녀를 잊지 않았으면 합니다. 하지만 종이는 태우고 싶습니다. 종이는 그 여성이 아니니까요. 종이는 그녀가 우리 대신 짊어졌던 두려움이에요.
+BRANDVOLD|Do it, Nate.|하세요, 네이트.
+HAAS|Mr. Whitlock, you may place the document in the brazier. Mrs. Haas will light it.|휘틀록 씨, 문서를 화로에 놓으세요. 하스 부인이 불을 붙이겠습니다.
+NATE|(placing the folded page in the brazier, stepping back) Goodbye.|(접힌 종이를 화로에 놓고 물러서며) 안녕.
+HAAS|(striking a match) Fire is applied. Time: twelve oh-six p.m.|(성냥을 그으며) 점화합니다. 시각 오후 12시 6분.
+PRIYA|It's taking a long time to catch.|불이 잘 안 붙네요.
+CHO|Paper has opinions.|종이도 의견이 있어요.
+HAAS|Time: twelve ten. Document reduced to ash. I will stir the ash. Witnesses, you may sign.|시각 12시 10분. 문서가 재가 되었습니다. 재를 휘젓겠습니다. 입회자 두 분, 서명하세요.
+BRANDVOLD|Signed. Twelve eleven.|서명했습니다. 12시 11분.
+NATE|Signed.|서명했습니다.
+MINA|That's it?|이게 다인가요?
+NATE|That's it. Nine names, eleven codes, one woman's whole life. And a form.|이게 다예요. 이름 아홉, 코드 열한 개, 한 여자의 인생 전부. 그리고 서식 하나.
+CHO|Coffee?|커피?
+NATE|Coffee. Mina, you're buying.|커피. 미나, 네가 사.
+MINA|It's my first day of being in charge of coffee.|커피 담당 첫날이네요.
+CHO|Then it's a day of great responsibility.|그럼 중대한 책임의 날이군요.
+E|a Heuriger|호이리게|빈 근교의 햇포도주 선술집.
+E|a retention schedule|보존 일정표|문서를 얼마 동안 보관할지 정한 규정.
+E|a certificate of destruction|파기 증명서|문서를 없앴다는 서명된 확인서.
+E|to witness|입회하다|어떤 일이 제대로 이뤄졌는지 직접 지켜보다.
+E|a brazier|화로|불을 피우는 금속 용기.
+E|chain-of-custody|증거 연속성|증거를 누가 언제 다뤘는지 끊김 없이 기록한 이력.
+E|declassification review|기밀 해제 심사|비밀 문서를 공개할지 판단하는 절차.
+E|a postcard|엽서|우표를 붙여 보내는 카드.
+E|a want ad|구인 광고|사람을 구하는 광고.
+E|bait|미끼|상대를 유인하기 위한 것.
+E|a successor|후임자|뒤를 이어 맡을 사람.
+E|an epitaph|묘비명|묘비에 새기는 글.
+E|the oral tradition|구전|글이 아닌 말로 전해지는 관습.
+E|to reduce to ash|재로 만들다|완전히 태워 없애다.

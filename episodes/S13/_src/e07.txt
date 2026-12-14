@@ -1,0 +1,155 @@
+TITLE|Burn Notice|신분 노출 통보
+SCENE|The U.S. Embassy, Vienna, Brandvold's office. Wednesday, December 3, 4:30 p.m. The blinds are half drawn. On the table: a street map of Vienna with three routes in different colored pencil, a thin envelope, and a set of car keys. Brandvold, Nate, Cho, Lenka, and Priya stand around it. Rain taps the window.|빈 미국 대사관, 브란볼드의 사무실. 12월 3일 수요일 오후 4시 30분. 블라인드가 반쯤 내려와 있다. 탁자 위에는 서로 다른 색연필로 경로 세 개가 그어진 빈 시가지도, 얇은 봉투, 자동차 열쇠. 브란볼드, 네이트, 조, 렌카, 프리야가 둘러서 있다. 빗방울이 창을 두드린다.
+BRANDVOLD|Four rules. Never in a hurry, never in a crowd, never in a pattern, never in a color. If she can be described in one sentence, she is not ready.|네 가지 규칙이에요. 서두르지 말 것, 군중 속에 있지 말 것, 패턴을 만들지 말 것, 눈에 띄는 색을 쓰지 말 것. 한 문장으로 묘사할 수 있다면 준비가 안 된 거예요.
+NATE|Exfiltration is just surveillance detection run backward. We're not asking whether she's followed. We're making sure that when they discover she's gone, they are following nobody.|탈출은 감시 탐지를 거꾸로 돌리는 겁니다. 그녀가 미행당하는지 묻는 게 아니라, 그녀가 사라진 걸 알았을 때 그들이 아무도 쫓고 있지 않게 만드는 거죠.
+LENKA|So what do we use?|그럼 뭘 씁니까?
+BRANDVOLD|A decoy and a gray man. The decoy walks out the front, in her coat and her hat, at her time. The gray man is Ilse. She walks out the back, in the clothes of someone nobody has ever looked at.|미끼와 회색 인간이에요. 미끼는 그녀의 코트와 모자 차림으로, 그녀의 시간에 정문으로 걸어 나가요. 회색 인간은 일세고요. 아무도 쳐다본 적 없는 사람의 옷차림으로 뒷문으로 나가죠.
+CHO|The flat has a back door?|집에 뒷문이 있나요?
+PRIYA|A courtyard, shared with the bakery on the ground floor. The bakery has a delivery door to the lane behind it. The baker starts at four every morning.|뒤뜰이 있고 1층 빵집과 같이 써요. 빵집엔 뒤쪽 골목으로 난 배달문이 있고요. 제빵사는 매일 새벽 4시에 시작해요.
+NATE|She can't leave at four. Her watchers sit outside from six in the evening. If she is carrying a bag, the bag is the first thing they see.|4시엔 못 나가요. 감시자들은 저녁 6시부터 밖에 앉아 있죠. 가방을 들면 가방이 제일 먼저 눈에 띕니다.
+BRANDVOLD|No bag. She wears three layers and carries her work satchel, the one she carries every day. A passport, ten thousand euros, a toothbrush, her mother's photograph.|가방은 없어요. 옷을 세 겹 입고 매일 들던 업무용 가방을 들죠. 여권, 만 유로, 칫솔, 어머니 사진만요.
+LENKA|And documents for the road?|이동용 서류는요?
+BRANDVOLD|An Austrian identity card in the name of Anna Keller. Same age, same hair. It's good enough for a police officer, not good enough for a lawyer. We only need it for six hours.|안나 켈러라는 이름의 오스트리아 신분증이에요. 나이도 머리색도 같고요. 경찰에겐 충분하고 변호사에겐 부족하죠. 여섯 시간만 쓰면 돼요.
+NATE|And then she's out of Austria and into a country that has no reason to ask about her.|그러면 오스트리아를 벗어나 그녀에 대해 물을 이유가 없는 나라에 있게 되죠.
+CHO|Slovakia. Bratislava is an hour away. Schengen means no passport check, but there is always a police car somewhere on the road.|슬로바키아요. 브라티슬라바는 한 시간 거리예요. 솅겐이라 여권 검사는 없지만 길 어딘가엔 항상 경찰차가 있어요.
+BRANDVOLD|A woman who looks at the policeman's face will be remembered. A woman who looks at the dashboard will not.|경찰 얼굴을 보는 여자는 기억되고 계기판을 보는 여자는 기억되지 않아요.
+NATE|And she needs a signal that tells her to go. Not a phone call from an unknown number.|그리고 가라고 알리는 신호가 필요해요. 모르는 번호의 전화는 안 됩니다.
+PRIYA|The emergency phone. The one we gave her, sewn in the coat hem. When it rings, someone says "It's raining in Linz." She answers "Is it sunny in Salzburg?" Then she knows the plan is live.|비상 전화예요. 우리가 준, 코트 단에 꿰맨 거요. 울리면 누가 "린츠엔 비가 와요"라고 하고, 그녀는 "잘츠부르크는 맑아요?"라고 답해요. 그러면 작전이 시작됐다는 걸 알죠.
+BRANDVOLD|Tonight, nine o'clock. She'll be home, because she has nowhere else to be. Cho drives. Lenka is the decoy. Nate is on the ground at the bakery.|오늘 밤 9시. 갈 곳이 없으니 집에 있을 거예요. 조가 운전하고 렌카가 미끼, 네이트는 빵집에서 현장을 맡아요.
+SCENE|A café telephone booth, Vienna. 8:55 p.m. A glass booth outside a closing café, steamed with breath. Nate dials from a prepaid phone. In the street, a delivery van idles with its engine off. Ilse's flat is four doors away.|빈의 카페 앞 공중전화 부스. 밤 8시 55분. 문 닫는 카페 앞의 유리 부스가 입김으로 뿌옇다. 네이트가 선불폰으로 건다. 거리에는 시동을 끈 배달 밴이 서 있다. 일세의 집은 네 집 건너다.
+NATE|It's raining in Linz.|린츠엔 비가 와요.
+ILSE|Is it sunny in Salzburg?|잘츠부르크는 맑아요?
+NATE|It will be. You have twenty minutes. Don't turn on the lights.|맑아질 거예요. 20분 있어요. 불은 켜지 마세요.
+ILSE|My hands are shaking.|손이 떨려요.
+NATE|That's fine. The hands know what's coming, the feet don't. Put on the gray sweater, the black coat over it, and the work satchel. The red scarf stays behind on the hook.|괜찮아요. 손은 뭐가 오는지 알아도 발은 몰라요. 회색 스웨터를 입고 그 위에 검은 코트, 업무용 가방을 드세요. 빨간 스카프는 고리에 두고 가요.
+ILSE|The red scarf is the one they know.|빨간 스카프는 그들이 아는 거죠.
+NATE|Exactly. In three minutes a woman will come out the front door wearing it. Don't watch. Go down the back stairs to the courtyard. Knock twice on the bakery door.|맞아요. 3분 뒤 그걸 두른 여자가 정문으로 나갈 거예요. 보지 마세요. 뒷계단으로 뒤뜰에 내려가 빵집 문을 두 번 두드리세요.
+ILSE|And my mother?|어머니는요?
+NATE|Your mother is not forgotten. Tonight we only move you. Tomorrow we move her. I swear it.|어머니를 잊은 게 아닙니다. 오늘 밤엔 당신만 옮겨요. 내일 어머니를 옮깁니다. 맹세해요.
+ILSE|I have never run from anything in my life.|저는 평생 아무것에서도 도망친 적이 없어요.
+NATE|You're not running. You're being retrieved. It's different, and it's what we do.|도망치는 게 아니에요. 회수되는 겁니다. 다르고, 그게 우리 일이에요.
+SCENE|Ilse's building, the front door. 9:05 p.m. A narrow street in the 9th district. Lenka, five feet seven, wearing Ilse's red scarf and her gray hat, steps out from a taxi with a shopping bag. On the opposite sidewalk a woman with a stroller turns her head. A black Audi rolls forward ten meters.|일세의 건물 정문. 밤 9시 5분. 9구의 좁은 길. 키 170센티미터의 렌카가 일세의 빨간 스카프와 회색 모자를 쓰고 쇼핑백을 들고 택시에서 내린다. 맞은편 보도의 유모차 든 여자가 고개를 돌린다. 검은 아우디가 10미터 앞으로 구른다.
+LENKA|Postcard from the edge. Okay, Lenka, you are a tired analyst who bought groceries.|벼랑 끝에서 보내는 엽서네. 좋아, 렌카, 넌 장 보고 온 지친 분석가야.
+CHO|Don't talk to yourself. They have directional microphones.|혼잣말 하지 마요. 지향성 마이크가 있어요.
+LENKA|You're in my ear. You're talking to me.|귀에 있잖아요. 나한테 말하는 거죠.
+CHO|I'm a voice in your head. Nobody can record a voice in your head. Walk slowly. A woman who has nowhere to be walks slowly.|난 머릿속 목소리예요. 머릿속 목소리는 녹음 못 해요. 천천히 걸어요. 갈 곳 없는 여자는 천천히 걸어요.
+LENKA|I'm at the door. The Audi is moving up. The stroller woman is photographing the street, not me. Why would she photograph the street?|문 앞이에요. 아우디가 다가와요. 유모차 여자는 저가 아니라 거리를 찍고 있어요. 왜 거리를 찍죠?
+CHO|Because you're not the one she's been told to watch. She's been told to watch the door.|당신을 감시하라고 한 게 아니라 문을 감시하라고 했으니까요.
+LENKA|Then I'm just a human door handle. Going in.|그럼 난 그냥 사람 문고리군요. 들어갑니다.
+CHO|Lights on in the flat. Lenka, turn on the kitchen lamp, then the one by the window. Make it look like someone is home.|집에 불 켜요. 렌카, 부엌 등 켜고 창가 등도 켜요. 사람이 있는 것처럼 보이게요.
+LENKA|Lights on. I'm going to read a magazine at the window for ten minutes. I want credit for this.|불 켰어요. 창가에서 10분 동안 잡지 읽을 거예요. 이걸로 공을 인정받고 싶네요.
+CHO|You'll get a medal. A small one. In an envelope.|메달 받을 거예요. 작은 걸요. 봉투에 담아서.
+SCENE|The bakery, the back door, the lane. 9:10 p.m. Warm air, sacks of flour, a tray of unbaked rolls under cloth. The baker, a big gray-haired man named Hubert, wipes his hands on an apron and says nothing. Nate waits inside the door. Two soft knocks. Ilse steps in, wearing three layers and her satchel.|빵집 뒷문, 골목. 밤 9시 10분. 따뜻한 공기, 밀가루 포대, 천으로 덮은 굽기 전의 롤빵 쟁반. 회색 머리의 덩치 큰 제빵사 후베르트가 앞치마에 손을 닦으며 말없이 서 있다. 네이트가 문 안쪽에서 기다린다. 가볍게 두 번 노크. 세 겹을 껴입고 가방을 든 일세가 들어선다.
+NATE|You came.|오셨군요.
+ILSE|Nobody saw me. I counted. Four steps, a pause, four steps.|아무도 못 봤어요. 세어 봤어요. 네 걸음, 멈춤, 네 걸음.
+NATE|Good. Hubert, this is the lady I told you about.|좋아요. 후베르트, 이분이 말씀드린 분입니다.
+HUBERT|I know nothing. I've never seen a woman. I bake bread.|전 아무것도 모릅니다. 여자를 본 적도 없어요. 빵을 구울 뿐이죠.
+ILSE|Thank you, Herr Hubert.|감사합니다, 후베르트 씨.
+HUBERT|There are rolls on the tray. For the road. Take two.|쟁반에 롤빵이 있어요. 길에서 드세요. 두 개 가져가요.
+NATE|The car is in the lane. Cho will drive. You sit in the back, behind the driver, where nobody looks.|차는 골목에 있습니다. 조가 운전하고 당신은 뒷자리 운전석 뒤에 앉으세요. 아무도 안 보는 자리죠.
+ILSE|I left the lamp on. The one by the window.|등을 켜 놨어요. 창가 등을요.
+NATE|We know. Someone else is sitting in the lamp's light, in your scarf, reading a magazine.|알아요. 다른 사람이 등불 아래 당신의 스카프를 두르고 잡지를 읽고 있어요.
+ILSE|That is very strange to hear.|그 말을 들으니 정말 이상하네요.
+NATE|It's very strange to do. Come on.|하는 것도 아주 이상하죠. 갑시다.
+SCENE|A dark gray Škoda on the A6 motorway, eastbound. 9:50 p.m. Wipers on. Cho drives at exactly the speed limit. Ilse sits behind him, eating half a roll she does not want. Nate rides in the front passenger seat. Lights of trucks slide by.|동쪽으로 달리는 A6 고속도로 위 짙은 회색 슈코다. 밤 9시 50분. 와이퍼가 돌아간다. 조는 제한속도를 정확히 지켜 운전한다. 일세는 그 뒤에 앉아 원하지도 않는 롤빵 반 개를 먹는다. 네이트가 조수석에 탄다. 트럭 불빛이 미끄러지듯 지나간다.
+CHO|Rule of the gray man. Never have anything interesting in the car. No flags, no stickers, no music that starts a conversation.|회색 인간의 규칙이에요. 차 안에 흥미로운 게 있으면 안 돼요. 깃발도 스티커도 대화를 여는 음악도요.
+ILSE|What music do you play?|무슨 음악을 틀어요?
+CHO|Traffic reports. Nobody has ever been arrested for listening to the traffic report.|교통 방송이요. 교통 방송 들었다고 체포된 사람은 없어요.
+NATE|Dan once drove through four checkpoints in Sarajevo with a duck in the back seat.|댄은 사라예보에서 뒷좌석에 오리를 태우고 검문소 네 개를 통과한 적이 있어요.
+CHO|It was a rubber duck. It belonged to a child in the seat beside me. Nobody asked a single question.|고무 오리였어요. 옆자리 아이 거였고요. 아무도 한마디도 안 물었어요.
+ILSE|Is that why they call you the gray man?|그래서 회색 인간이라고 부르는 건가요?
+CHO|They call me nothing. That's the point. At the end of my career they will not be able to describe me.|저는 아무것도 아니라고 불려요. 그게 핵심이죠. 경력이 끝날 때 아무도 저를 묘사하지 못할 거예요.
+ILSE|Do you ever want to be seen?|보이고 싶었던 적은 없나요?
+CHO|Sometimes. My mother says I should be on the news. I tell her I'm very close.|가끔요. 어머니는 제가 뉴스에 나와야 한다고 하죠. 아주 가깝다고 말씀드려요.
+NATE|Ilse, take off your watch.|일세, 시계를 풀어요.
+ILSE|Why?|왜요?
+NATE|It's an expensive one. A woman named Anna Keller doesn't wear a watch that costs two months of rent.|비싼 거예요. 안나 켈러라는 여자가 두 달 월세짜리 시계를 차진 않죠.
+ILSE|It was my father's. He gave it to me when he was still selling shoes.|아버지 거예요. 구두를 팔던 시절에 주셨어요.
+NATE|Then put it in your sock. It will come back with you.|그럼 양말에 넣으세요. 함께 돌아올 겁니다.
+SCENE|The border, near Berg. 10:35 p.m. Where Austria meets Slovakia the motorway narrows to a two-lane road with an abandoned border post to one side. A blue-and-white police car stands on the shoulder with its hazard lights blinking. An officer in a reflective jacket steps into the road and raises a flashlight.|베르크 인근 국경. 밤 10시 35분. 오스트리아와 슬로바키아가 만나는 곳에서 고속도로는 2차선 도로로 좁아지고, 한쪽에 버려진 국경 초소가 있다. 청백 경찰차가 비상등을 깜빡이며 갓길에 서 있다. 반사 조끼의 경찰관이 도로로 나와 손전등을 든다.
+OFFICER|Good evening. Documents, please.|안녕하세요. 서류 보여 주세요.
+CHO|Good evening, officer. Here you are.|안녕하세요, 경찰관님. 여기요.
+OFFICER|Where are you going tonight?|오늘 밤 어디 가십니까?
+CHO|Bratislava. A cousin's engagement party. We're a bit late, I'm afraid.|브라티슬라바요. 사촌 약혼 파티예요. 좀 늦었네요.
+OFFICER|And the passengers?|동승자분들은요?
+NATE|My wife and I. My wife's friend, in the back.|저와 아내, 그리고 뒤에 아내 친구입니다.
+OFFICER|The lady in the back, may I see your identity card?|뒤에 계신 분, 신분증 볼 수 있을까요?
+ILSE|Yes. Of course.|네. 물론이죠.
+OFFICER|Anna Keller. Born in Graz. You're a long way from Graz.|안나 켈러. 그라츠 출생. 그라츠에서 꽤 멀리 오셨네요.
+ILSE|I work in Vienna. I'm a pastry chef.|빈에서 일해요. 제과사예요.
+OFFICER|Which pastry?|무슨 과자요?
+ILSE|Sachertorte, mostly. Sometimes Kardinalschnitten, if the customers are brave.|주로 자허토르테요. 손님이 용감하면 가끔 카르디날슈니텐도 하고요.
+OFFICER|My grandmother made Kardinalschnitten. She said it was a test of character.|할머니가 카르디날슈니텐을 만드셨어요. 성격 시험이라고 하셨죠.
+ILSE|It still is.|지금도 그래요.
+OFFICER|Safe travels. Congratulations to your cousin.|조심히 가세요. 사촌분께 축하드립니다.
+CHO|Thank you, officer.|감사합니다, 경찰관님.
+NATE|(quietly, after the car moves) A pastry chef.|(차가 움직인 뒤 조용히) 제과사라니.
+ILSE|My grandmother actually did make Kardinalschnitten. It was the only lie I could finish.|제 할머니가 실제로 카르디날슈니텐을 만드셨거든요. 끝까지 해낼 수 있는 유일한 거짓말이었어요.
+SCENE|A safe house in Bratislava, the Petržalka district. 11:50 p.m. A fourth-floor flat in a concrete housing block: two rooms, a kitchenette, a radiator that ticks. A small lamp, a made-up bed, a table with a kettle and two tins of soup. Priya waits at the table with a laptop and a notebook. Ilse takes off the three layers one by one and sits on the bed.|브라티슬라바 페트르잘카 구역의 안가. 밤 11시 50분. 콘크리트 아파트 4층의 방 두 개, 간이 부엌, 똑딱거리는 라디에이터. 작은 등, 정돈된 침대, 주전자와 수프 통조림 두 개가 놓인 탁자. 프리야가 노트북과 공책을 들고 탁자에서 기다린다. 일세가 껴입은 옷을 하나씩 벗고 침대에 앉는다.
+PRIYA|Welcome. It isn't pretty. It's quiet, and the neighbors mind their own business.|환영해요. 예쁘진 않아요. 조용하고 이웃들이 남의 일에 신경 안 써요.
+ILSE|It's warm. That's enough.|따뜻하네요. 그걸로 충분해요.
+PRIYA|Three rules for the next week. No phone, no window, no walks alone. A man named Tomas lives downstairs. He's ours. If you want anything, tell him.|앞으로 일주일 규칙 세 가지예요. 전화 금지, 창가 금지, 혼자 산책 금지. 아래층에 토마스라는 사람이 살아요. 우리 편이고요. 필요한 게 있으면 그에게 말하세요.
+ILSE|And my mother?|어머니는요?
+PRIYA|Nate and Dan are driving to Linz in the morning. Nurse Greta Baumann is on our side. We found out last night that she's been asked, twice, about you.|네이트와 댄이 아침에 린츠로 가요. 간호사 그레타 바우만은 우리 편이에요. 어젯밤에 그녀가 두 번 당신에 대해 질문받았다는 걸 알았어요.
+ILSE|Who asked?|누가 물었죠?
+PRIYA|A man who said he was from a "family trust." He had a very good coat.|"가족 신탁"에서 왔다는 남자예요. 코트가 아주 좋았대요.
+ILSE|They know where my mother is.|어머니가 어디 계신지 아는군요.
+PRIYA|They know where she was. By noon tomorrow they won't.|계셨던 곳은 알죠. 내일 정오엔 모를 거예요.
+ILSE|I never thought it would be this. I thought a document and a signature, and then the Americans would take care of it.|이럴 줄은 몰랐어요. 서류 하나와 서명이면, 그다음은 미국인들이 알아서 해 줄 줄 알았죠.
+PRIYA|Nobody takes care of it. It takes care of all of us, a little at a time.|아무도 알아서 해 주지 않아요. 우리 모두를, 조금씩 해결해 가는 거죠.
+ILSE|You're very young to say that.|그렇게 말하기엔 너무 젊으신데요.
+PRIYA|I was very old at twenty-two.|스물두 살에 이미 아주 늙었어요.
+SCENE|A hotel room, Bratislava. 12:40 a.m. A short phone call. Nate sits by the window with a prepaid phone. The number on the screen is unknown. It is Geneva.|브라티슬라바의 호텔 방. 새벽 12시 40분. 짧은 통화. 네이트가 선불폰을 들고 창가에 앉아 있다. 화면의 번호는 모르는 번호다. 제네바에서 온 전화다.
+IMHOF|Mr. Ellery? I am sorry for the hour.|엘러리 씨? 이런 시간에 죄송합니다.
+NATE|Dr. Imhof. I wasn't expecting you.|임호프 박사님. 예상 못 했습니다.
+IMHOF|I will be brief. A member of the Vienna Treasury staff did not appear at her desk this evening. Her name is Rainer. They went to her flat. The lights were on, but a woman who looked like her was not Rainer. They are very upset.|간단히 말하겠습니다. 빈 재무팀 직원 한 명이 오늘 저녁 책상에 나타나지 않았습니다. 이름은 라이너. 집에 가 봤더니 불은 켜져 있었는데 그녀처럼 보이던 여자는 라이너가 아니었어요. 매우 격앙돼 있습니다.
+NATE|Who's upset?|누가 격앙돼 있죠?
+IMHOF|The Chairman's Office. Mathilde Cornu came down to my floor herself at ten o'clock. In twenty-two years I have never seen her leave the third floor at night.|회장실입니다. 마틸드 코르뉘가 밤 10시에 직접 제 층으로 내려왔어요. 22년간 그녀가 밤에 3층을 떠나는 건 처음 봤습니다.
+NATE|What do they know?|뭘 알고 있죠?
+IMHOF|They know a woman copied something. They don't yet know what. They think the leak is one person, and when they find her, they think it is finished. I would like them to go on thinking that.|한 여자가 뭔가를 복사했다는 건 알아요. 아직 무엇인지는 몰라요. 유출이 한 명이고, 찾으면 끝난다고 생각하고요. 계속 그렇게 믿게 하고 싶습니다.
+NATE|You're protecting her.|그녀를 보호하는 거군요.
+IMHOF|I am protecting the bank from a very bad idea, which is that two people knew. I will say one thing more. Be careful of Sentinel. They have been given her mother's address.|저는 두 사람이 알았다는 아주 나쁜 생각으로부터 은행을 보호하는 겁니다. 한 가지 더. 센티널을 조심하세요. 그들이 그녀 어머니의 주소를 받았습니다.
+NATE|We've already moved on it. Thank you.|이미 조치 중입니다. 고맙습니다.
+IMHOF|Then I was late again. This is becoming a habit.|그럼 또 늦었군요. 습관이 되어 가네요.
+SCENE|The Haus Sonnenhof nursing home, Linz. Thursday, December 4, 6:30 a.m. Fog on the Danube. The care home's side entrance is lit by a single bulb. A white private ambulance idles at the curb. Cho, in a paramedic's jacket, and Lenka, in a nurse's tunic, stand beside a stretcher trolley. Nate waits at the door with a clipboard.|린츠 하우스 존넨호프 요양원. 12월 4일 목요일 아침 6시 30분. 도나우 강 위의 안개. 요양원 옆문이 전구 하나로 밝혀져 있다. 흰색 민간 구급차가 연석에 서 있다. 구급대원 재킷을 입은 조와 간호사 가운을 입은 렌카가 이동식 침대 옆에 서 있다. 네이트가 클립보드를 들고 문 앞에서 기다린다.
+BAUMANN|You have the transfer order?|이송 지시서는 가져오셨나요?
+NATE|Signed by the attending physician in Vienna. A private clinic with a memory care ward. Frau Rainer's daughter requested the move last night.|빈의 담당의가 서명했습니다. 기억 치료 병동이 있는 사립 클리닉이에요. 라이너 씨 따님이 어젯밤 이송을 요청했고요.
+BAUMANN|A man came yesterday. He said he was her cousin. He had flowers. Gerda doesn't have a cousin.|어제 한 남자가 왔어요. 사촌이라고 하며 꽃을 들고 왔어요. 게르다 씨에겐 사촌이 없어요.
+NATE|Did she speak to him?|그녀가 그와 말했나요?
+BAUMANN|She called him Paul. She called everyone Paul yesterday. But he looked very pleased.|그를 파울이라고 불렀어요. 어제는 모두를 파울이라고 불렀죠. 하지만 그는 아주 만족한 표정이었어요.
+NATE|Then we move her now, before he comes back.|그럼 그가 돌아오기 전에 지금 옮기죠.
+BAUMANN|Gerda is awake. She's been asking for the shoe man.|게르다 씨는 깨어 계세요. 구두 가게 아저씨를 찾으세요.
+CHO|Good morning, Frau Rainer. We're going on a short drive. Would you like the blanket?|안녕하세요, 라이너 부인. 잠깐 드라이브 갈 겁니다. 담요 드릴까요?
+GERDA|Are you my Paul?|당신이 내 파울인가요?
+CHO|If you like. I'll be very good at it.|원하신다면요. 아주 잘할게요.
+GERDA|My daughter is a clever girl. She works at the bank. She told me never to sign.|내 딸은 똑똑한 아이예요. 은행에서 일해요. 서명하지 말라고 했어요.
+NATE|She was right, Frau Rainer.|맞는 말이었어요, 라이너 부인.
+GERDA|Of course she was. She takes after her father.|그럼요. 아버지를 닮았으니까요.
+SCENE|The safe house, Bratislava. 11:30 a.m. Ilse sits at the table with her hands around a mug. The door opens. Nate and Priya come in, followed by an orderly pushing a wheelchair. In it, wrapped in a blue blanket, sits Gerda.|브라티슬라바의 안가. 오전 11시 30분. 일세가 머그잔을 두 손으로 감싸고 탁자에 앉아 있다. 문이 열린다. 네이트와 프리야가 들어오고 휠체어를 미는 간병인이 뒤따른다. 휠체어에는 푸른 담요를 두른 게르다가 앉아 있다.
+ILSE|Mama?|엄마?
+GERDA|Ilse. You're here. Why are you in this cold room?|일세. 여기 있었네. 왜 이렇게 추운 방에 있어?
+ILSE|It isn't cold, Mama. It's a holiday. We're going on a holiday.|춥지 않아요, 엄마. 휴일이에요. 휴가 가는 중이에요.
+GERDA|Is Paul coming?|파울도 와요?
+ILSE|Paul is already there. He's waiting for us.|파울은 벌써 거기 있어요. 우릴 기다려요.
+GERDA|He always goes ahead. He likes to see the table.|늘 먼저 가죠. 식탁을 보는 걸 좋아해서.
+NATE|(to Priya, low) I told her we'd move her. I should have told her how many hours it would take.|(프리야에게 낮게) 옮기겠다고 약속했는데, 몇 시간이나 걸릴지도 말했어야 했어요.
+PRIYA|You did it in twenty-five. That's a record.|25시간에 해냈어요. 기록이죠.
+NATE|It doesn't feel like one.|기록처럼 느껴지지 않아요.
+ILSE|Mr. Whitlock. Thank you. I know there will be a bill.|휘틀록 씨. 고마워요. 청구서가 있을 걸 알아요.
+NATE|There is always a bill. It's just not for you.|청구서는 늘 있죠. 다만 당신에게 오진 않아요.
+ILSE|Then for whom?|그럼 누구에게요?
+NATE|For me.|저에게요.
+E|exfiltration|탈출 작전|위험한 사람을 몰래 안전한 곳으로 빼내는 일.
+E|a decoy|미끼|추적자의 주의를 돌리려 대신 내보내는 사람이나 물건.
+E|the gray man|회색 인간|아무에게도 기억되지 않게 평범하게 행동하는 사람.
+E|a safe house|안가|협력자를 숨기는 비밀 거처.
+E|a prepaid phone|선불폰|신원 등록 없이 쓰는 선불 휴대전화.
+E|an emergency phone|비상 전화|위급 상황 신호용으로 숨겨 둔 전화.
+E|a burn notice|신분 노출 통보|정보원이나 요원이 더는 믿을 수 없다고 공식 알리는 통보.
+E|a transfer order|이송 지시서|환자를 다른 시설로 옮기라는 서류.
+E|a checkpoint|검문소|차량과 신분증을 검사하는 지점.
+E|memory care|기억 치료 병동|치매 환자를 위한 돌봄 시설.
+E|on the ground|현장에서|작전 현장에 직접 있는.
+E|she takes after her father|아버지를 닮았다|take after는 성격이나 외모가 닮다.
+E|a long way from|~에서 멀리 떨어진|거리나 출신에서 멀다는 표현.
+E|to be retrieved|회수되다|위험한 곳에서 안전하게 데려와지다.

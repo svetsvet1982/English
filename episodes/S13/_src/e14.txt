@@ -1,0 +1,158 @@
+TITLE|Takedown|일제 검거
+SCENE|A hotel conference room in Como, Italy. Wednesday, April 8, 10:00 a.m. Heavy curtains drawn, a large screen showing a map of Lake Como with nine colored pins. Around a U-shaped table sit Reyes, Nate, Priya, Colonel Anja Vogel of Swiss fedpol, Captain Maria Rossi of the Italian Guardia di Finanza, and Detective Superintendent Paul Hale of the British National Crime Agency. Pryce sits at the end, silent, with a folder.|이탈리아 코모의 호텔 회의실. 4월 8일 수요일 오전 10시. 두꺼운 커튼이 쳐졌고 큰 화면에 코모 호수 지도와 아홉 색 핀이 떠 있다. U자형 탁자에 레예스, 네이트, 프리야, 스위스 연방경찰 안야 포겔 대령, 이탈리아 재정경찰 마리아 로시 대위, 영국 국가범죄수사국 폴 헤일 경정이 앉아 있다. 프라이스가 서류철을 든 채 끝자리에 말없이 앉아 있다.
+REYES|Thank you all for coming. The operation name is LAKESHORE. One rule above the others. Nobody learns the time until the minute it begins. H-hour is thirteen hundred Central European Time, Saturday, April eleventh. That is twelve hundred in London, seven in the morning in Washington.|모두 와 주셔서 감사합니다. 작전명은 레이크쇼어입니다. 다른 모든 것 위의 규칙 하나. 시작되는 분까지 아무도 시각을 알지 못합니다. H시는 4월 11일 토요일 중부유럽시 13시입니다. 런던은 12시, 워싱턴은 아침 7시예요.
+VOGEL|Why that time?|왜 그 시각입니까?
+NATE|They finish breakfast at eleven, vote at eleven-thirty, lunch at twelve. By half past twelve the principals are in their cars. By one, nine vehicles are on nine roads. Nobody can warn anybody else. The cars are in motion, the phones are in a basket by the front door.|11시에 아침을 마치고 11시 30분에 표결, 12시에 점심입니다. 12시 30분이면 주요 인물이 차에 있고 1시엔 아홉 대가 아홉 길에 있어요. 서로 경고할 수 없습니다. 차는 달리고 휴대폰은 현관 바구니에 있죠.
+ROSSI|Italian law allows arrest on an international warrant, if the judge in Milan has countersigned it. I have four countersigned. Aubert and Von Aschen will cross into Switzerland and Liechtenstein, so those are for Colonel Vogel.|이탈리아 법은 밀라노 판사가 부서한 국제 영장이 있으면 체포를 허용합니다. 부서된 영장 넷을 갖고 있어요. 오베르와 폰 아셴은 스위스와 리히텐슈타인으로 넘어가니 포겔 대령 몫이고요.
+HALE|I have Desmond and Marlow, who plan to fly from Linate on a private jet to Farnborough. I will have a team on the apron, and a second at the gate if they change their minds.|저는 데스먼드와 말로를 맡습니다. 리나테에서 전용기로 판버러에 갈 계획이에요. 계류장에 팀을 두고 마음을 바꿀 경우 대비해 게이트에도 한 팀을 두겠습니다.
+REYES|Stroud flies from Malpensa to New York on a commercial flight. FBI will take him at the jet bridge in Newark. That's seven in the evening local. We're not going to hold him up, but his arrest should follow within the hour.|스트로드는 말펜사에서 뉴욕행 상용편을 탑니다. FBI가 뉴어크 탑승교에서 체포합니다. 현지 저녁 7시예요. 지연시키진 않고 한 시간 안에 체포가 따를 겁니다.
+VOGEL|That leaves Kallis, Tan, Zafir, and Hartwell.|그럼 칼리스, 탄, 자피르, 하트웰이 남네요.
+NATE|Hartwell hasn't been seen in six years. He may not come. Zafir will not come. Tan has a diplomatic passport, so we cannot arrest her on Italian soil, only at a destination. Kallis arrives by yacht and will leave by yacht.|하트웰은 6년간 모습이 안 보였어요. 안 올 수도 있어요. 자피르는 안 옵니다. 탄은 외교관 여권이 있어서 이탈리아 땅에선 체포할 수 없고 목적지에서만 가능해요. 칼리스는 요트로 왔다가 요트로 떠납니다.
+VOGEL|You are telling us four of nine will escape.|아홉 중 넷은 놓친다는 말이군요.
+NATE|I'm telling you five of nine will sleep in a cell on Saturday night. That is five more than were in cells last year.|아홉 중 다섯이 토요일 밤 감방에서 잔다는 겁니다. 작년에 감방에 있던 수보다 다섯 명 많아요.
+SCENE|A phone call, the lakeshore at Como. Thursday, April 9, 6:15 p.m. Nate stands on a stone jetty with a prepaid phone, the lake gray and still, the mountains drowned in cloud. An unknown number rings. He answers. It is Zafir.|코모 호숫가에서 받은 전화. 4월 9일 목요일 오후 6시 15분. 네이트가 선불폰을 들고 돌 방파제에 서 있다. 호수는 회색이고 잔잔하며 산은 구름에 잠겼다. 모르는 번호가 울린다. 받으니 자피르다.
+ZAFIR|Do not hang up.|끊지 마요.
+NATE|I won't. I thought you said not to call.|안 끊어요. 전화하지 말라고 하셨는데요.
+ZAFIR|I said I would tell you my conclusion. I have one. I thought about hating you for six weeks. I'm a man of sixty. I do not have the time.|결론이 나오면 알려 준다고 했죠. 결론이 나왔어요. 6주 동안 당신을 증오할까 생각했어요. 저는 예순이라 그럴 시간이 없어요.
+NATE|I am sorry for what I did.|제가 한 일에 대해 죄송합니다.
+ZAFIR|No. Do not be sorry. Be useful. I am not going to Como. I received an invitation, and I declined. I told the Chairman that I have a medical appointment.|아니에요. 죄송해하지 말고 쓸모 있게 굴어요. 코모에 안 가요. 초대를 받았는데 거절했어요. 회장에게 진료 예약이 있다고 했죠.
+NATE|Are you well?|건강하세요?
+ZAFIR|I am sixty. Everything hurts. Listen. Ellen will bring you a box. Four hundred pages. The margin loan, the capital calls, the votes of the partners going back to 2011. They are signed. They are mine.|예순이라 다 아파요. 들어요. 엘런이 상자를 가져갈 거예요. 400쪽. 증거금 대출, 출자 요구, 2011년까지 거슬러 올라가는 파트너 표결. 서명됐고 제 겁니다.
+NATE|You'll be a witness.|증인이 되시겠군요.
+ZAFIR|I will be a very careful witness. I want a lawyer who is not Ellen, because she is too fond of me. And I want something.|아주 조심스러운 증인이 될 겁니다. 엘런이 아닌 변호사를 원해요. 저를 너무 좋아하니까요. 그리고 원하는 게 하나 있어요.
+NATE|Name it.|말씀하세요.
+ZAFIR|My name. On a hospital. Not on a list. Do you remember? You said it was the door.|제 이름요. 제재 명단이 아니라 병원에. 기억하죠? 그게 문이라고 했었잖아요.
+NATE|I remember. I'll tell the prosecutor exactly what you've done. It won't be a promise. It will be a fact.|기억합니다. 검사에게 당신이 한 일을 정확히 말하겠습니다. 약속이 아니라 사실로요.
+ZAFIR|It is the best thing you have ever said to me. Good luck, Mr. Whitlock. That is your name, yes?|당신이 제게 한 말 중 최고예요. 행운을 빕니다, 휘틀록 씨. 이게 당신 이름 맞죠?
+NATE|It is.|맞습니다.
+ZAFIR|I like it better than Ellery.|엘러리보다 낫네요.
+SCENE|A hillside above Bellagio, Lake Como. Friday, April 10, 4:00 p.m. A thicket of chestnut and holly. An observation post made from camouflage netting and a folding stool. Below, through binoculars, the white villa stands on its own promontory, a long drive curling up from the lake road. Cho, in a green jacket, lies on his stomach with a spotting scope. Nate crouches behind him with a thermos.|코모 호수 벨라지오 위 언덕. 4월 10일 금요일 오후 4시. 밤나무와 호랑가시나무 덤불. 위장망과 접이식 의자로 만든 관측 초소. 쌍안경으로 내려다보면 흰 빌라가 곶 위에 홀로 서 있고 긴 진입로가 호숫길에서 휘감아 올라온다. 초록 재킷을 입은 조가 관측 망원경을 들고 엎드려 있다. 네이트가 보온병을 들고 그 뒤에 웅크려 있다.
+CHO|First car. Silver Mercedes. Swiss plates. Two men up front. Rear passenger: older, white hair, a gray scarf.|첫 차량. 은색 메르세데스. 스위스 번호판. 앞에 둘. 뒷좌석은 흰머리 노인, 회색 목도리.
+NATE|Aubert.|오베르.
+CHO|He's looking at the lake. He looks like a man seeing a place for the last time.|호수를 보고 있어요. 마지막으로 어떤 곳을 보는 사람 같아요.
+NATE|He's seen it every April for twenty-two years.|22년 동안 4월마다 봤어요.
+CHO|Second car. Black Range Rover. Liechtenstein plates. A woman in a fur-collared coat.|두 번째 차. 검은 레인지로버. 리히텐슈타인 번호판. 모피 깃 코트의 여자.
+NATE|The Baroness. You'd think she'd travel light.|남작 부인이죠. 가볍게 다닐 줄 알았는데.
+CHO|She has six suitcases. Two men to carry them. No, three.|가방이 여섯 개예요. 짐꾼 둘. 아니, 셋.
+NATE|Count the security. Not the suitcases.|가방 말고 경호를 세요.
+CHO|Three at the gate, two at the east door, one at the lake side. Plus the staff.|정문 셋, 동쪽 문 둘, 호수 쪽 하나. 직원은 따로요.
+NATE|Which of them are Sentinel?|그중 센티널은 누구죠?
+CHO|The ones who don't look at the cars. They look at us.|차를 안 보는 사람들요. 우릴 보죠.
+NATE|(very quietly) Don't move.|(아주 조용히) 움직이지 마요.
+CHO|One of them is on the road above us. A man with a dog. No leash.|위쪽 길에 한 명 있어요. 개를 데리고. 목줄은 없어요.
+NATE|If the dog finds us, the man is a hiker. If the man finds us, he's a professional.|개가 우리를 찾으면 그는 등산객이고 사람이 찾으면 전문가예요.
+CHO|The dog is very interested in my boots.|개가 제 부츠에 엄청 관심 있어요.
+NATE|Think about something boring.|지루한 걸 생각해요.
+CHO|Tax law.|세법요.
+NATE|Good. Keep going.|좋아요. 계속해요.
+SCENE|A diner outside Washington, Virginia. Friday, April 10, 11:30 p.m. Europe. Five-thirty in the afternoon, Virginia. A booth under fluorescent light, a waitress with a coffee pot, a window onto a wet parking lot. Joan Weller, fifty-eight, Counterintelligence, in a trench coat she has not unbuttoned, sits opposite Reyes. A thin man in a gray suit, her lawyer, sits next to her. Brandvold, on a video call from her phone on the table, watches.|버지니아주 워싱턴 외곽의 식당. 4월 10일 금요일 밤 11시 30분(유럽). 버지니아는 오후 5시 30분. 형광등 아래 부스, 커피포트를 든 웨이트리스, 젖은 주차장이 보이는 창. 방첩 담당 조앤 웰러(58세)가 단추를 풀지 않은 트렌치코트 차림으로 레예스 맞은편에 앉아 있다. 곁에 회색 정장을 입은 마른 변호사가 앉았다. 탁자 위 휴대폰의 화상 통화로 브란볼드가 지켜본다.
+WELLER|I've known for three weeks that you were coming. I did not run. I want that written down before we begin.|3주 전부터 당신들이 올 걸 알았어요. 도망치지 않았어요. 시작하기 전에 그걸 적어 주세요.
+REYES|It's written.|적었습니다.
+WELLER|I took money. Not much. Four hundred and twelve thousand dollars in nine years. I told myself it was consulting. In Counterintelligence you learn to tell yourself exactly the lie you'd catch in another man.|돈을 받았어요. 많진 않아요. 9년간 41만 2천 달러. 자문이라고 스스로 말했죠. 방첩에선 다른 사람에게서 잡아낼 바로 그 거짓말을 자신에게 하는 법을 배워요.
+LAWYER|Joan, you don't need to characterize.|조앤, 규정할 필요는 없습니다.
+WELLER|I do, Peter. I've been unable to speak for nine years. I'd like to try.|필요해요, 피터. 9년 동안 말을 못 했어요. 해 보고 싶어요.
+REYES|What do you want from us?|우리에게 원하는 게 뭡니까?
+WELLER|Two things. A cooperation agreement. And permission to say something to Nate Whitlock. In person, after.|두 가지요. 협조 합의. 그리고 네이트 휘틀록에게 직접 말할 허락, 나중에.
+BRANDVOLD|(from the phone) Say it to me and I will say it to him.|(전화기에서) 저에게 말하면 제가 전하죠.
+WELLER|No. It's a thing you do to a man's face.|아니요. 사람 얼굴을 보고 하는 일이에요.
+REYES|What will you tell us tonight?|오늘 밤 우리에게 뭘 말할 건가요?
+WELLER|Where Alcott keeps his second phone. How Lockhart's calendar was edited. And who first suggested to Alcott that he should read the Director's mail. It was not me. But I know who it was.|올콧이 두 번째 휴대폰을 어디 두는지, 록하트 일정표가 어떻게 수정됐는지, 처음 올콧에게 국장 우편을 읽으라고 제안한 사람이 누군지요. 저는 아니지만 누군지 알아요.
+REYES|Who?|누구죠?
+WELLER|Henry Marlow. The ninth partner. Not a banker. A lawyer who has never once sat in a Swiss office. He's the control.|헨리 말로. 아홉 번째 파트너요. 은행가가 아니라 스위스 사무실에 한 번도 앉아 본 적 없는 변호사예요. 통제자예요.
+BRANDVOLD|Which is why they put him in the plane to Farnborough, with Desmond.|그래서 데스먼드와 함께 판버러행 비행기에 태운 거군요.
+REYES|He is on the list. Hale has him.|명단에 있어요. 헤일이 맡고 있습니다.
+WELLER|Then I hope Mr. Hale is very patient. Marlow is the kind of man who will ask what time it is and not tell you what day.|그럼 헤일 씨가 아주 참을성 있길 바라요. 말로는 몇 시냐고 묻고 무슨 요일인지는 말해 주지 않는 사람이에요.
+SCENE|A villa above Bellagio, the covered terrace. Saturday, April 11, 11:45 a.m. A long table covered in a white cloth, nine chairs, eight of them occupied. Bright light off the lake. Étienne Aubert rises, a glass of mineral water in hand. He is stooped, silver-haired, very still. The partners look at him. Behind a column, a waiter in a white jacket, who is actually a Swiss fedpol officer with a small recorder under his tray, pours coffee.|벨라지오 위 빌라의 지붕 덮인 테라스. 4월 11일 토요일 오전 11시 45분. 흰 천이 덮인 긴 식탁에 의자 아홉 개, 여덟 개가 찼다. 호수에서 비치는 밝은 빛. 에티엔 오베르가 광천수 잔을 들고 일어난다. 구부정하고 은발이며 매우 조용하다. 파트너들이 그를 본다. 기둥 뒤에서 흰 재킷의 웨이터가 커피를 따르는데 사실은 쟁반 아래 작은 녹음기를 숨긴 스위스 연방경찰이다.
+AUBERT|Gentlemen. Madame. We are to vote on the future of the Partnership. I will say one thing before the vote, since it is my bank that was struck. There is a way to continue. We change the name. We keep the book. We give the book to someone who has no face.|여러분, 부인. 파트너십의 미래에 대해 표결합니다. 표결 전에 하나만 말하겠습니다. 타격을 입은 건 제 은행이니까요. 계속할 길이 있습니다. 이름을 바꿉니다. 장부는 유지합니다. 얼굴 없는 사람에게 장부를 넘깁니다.
+STROUD|Who has no face?|얼굴 없는 사람이 누굽니까?
+AUBERT|Someone who has never spoken in a room like this.|이런 방에서 한 번도 말한 적 없는 사람이요.
+KALLIS|(a thick, amused voice) A ghost.|(걸걸하고 재미있어하는 목소리) 유령이군요.
+AUBERT|A practical ghost. I propose a name: Cedar Row. Cedar Row Partners, registered in Wyoming, run from Singapore, with a second book in a bank that is not in Switzerland.|실용적인 유령이죠. 이름을 제안합니다. 시더 로우. 시더 로우 파트너스, 와이오밍에 등록하고 싱가포르에서 운영하며 두 번째 장부는 스위스가 아닌 은행에 둡니다.
+TAN|And Mr. Zafir?|그리고 자피르 씨는요?
+AUBERT|Mr. Zafir is unwell.|자피르 씨는 몸이 좋지 않습니다.
+TAN|He is very unwell, I think. He is also on the last page.|매우 안 좋으신 모양이네요. 그리고 마지막 쪽에도 있죠.
+AUBERT|We will deal with that after the vote. All in favor?|그 얘기는 표결 뒤에 합시다. 찬성하시는 분?
+DESMOND|Aye.|찬성.
+STROUD|Aye.|찬성.
+MARLOW|(a precise, dry voice) Aye.|(정확하고 건조한 목소리) 찬성.
+KALLIS|Aye. And lunch.|찬성. 그리고 점심.
+AUBERT|(a faint, tired smile) Carried. Then we are Cedar Row. Thank you. Let us eat.|(희미하고 지친 미소) 가결입니다. 그럼 우린 시더 로우예요. 감사합니다. 식사합시다.
+SCENE|The joint command post, a hotel suite in Como. Saturday, April 11, 12:45 p.m. A long table with eleven laptops, six phones on speaker, a countdown clock on the wall. Nate stands beside Priya at the main console. Reyes, Vogel, Rossi, and Hale sit in a half-circle. A large map of northern Italy is lit with nine moving dots.|코모 호텔 스위트의 합동 지휘소. 4월 11일 토요일 낮 12시 45분. 노트북 열한 대, 스피커폰 여섯, 벽의 카운트다운 시계가 놓인 긴 탁자. 네이트가 프리야 옆 주 콘솔에 서 있다. 레예스, 포겔, 로시, 헤일이 반원으로 앉아 있다. 북부 이탈리아의 큰 지도에 움직이는 점 아홉이 켜져 있다.
+CHO|(over the radio) Charlie One. Aubert is in the Mercedes. Moving on SS36 toward Lecco. Chiasso is forty-five minutes.|(무전으로) 찰리 원. 오베르는 메르세데스 안입니다. SS36으로 레코 방향 이동 중. 키아소까지 45분이에요.
+VOGEL|Fedpol has the border post. Two plain cars, four officers.|연방경찰이 국경 초소를 맡았어요. 사복차 두 대, 요원 넷.
+LENKA|(radio) Delta Two. The Baroness left on the A9. Her Range Rover just passed the Chiasso exit. She has changed route. She is heading for Como Nord.|(무전) 델타 투. 남작 부인이 A9로 떠났어요. 레인지로버가 키아소 출구를 방금 지나쳤어요. 경로를 바꿨어요. 코모 노르드로 갑니다.
+VOGEL|She is going to the border at Ponte Chiasso. Same border. Two roads, one gate.|폰테 키아소 국경으로 가는 거예요. 같은 국경입니다. 길 둘에 문 하나요.
+PRIYA|Delta One. Kallis isn't in the car. His driver's alone. He left through the lake side. He's on the water.|델타 원. 칼리스가 차에 없어요. 운전기사만 있어요. 호수 쪽으로 나갔어요. 물 위에 있어요.
+NATE|The yacht.|요트군요.
+ROSSI|The Guardia has a patrol launch at Lecco. Eight knots slower than his boat. It will not catch him.|재정경찰 순찰정이 레코에 있어요. 그의 배보다 8노트 느립니다. 못 잡아요.
+NATE|Then we let him think he's escaped. Where does the lake end?|그럼 탈출했다고 믿게 두죠. 호수는 어디서 끝나죠?
+ROSSI|He can run to Lecco or to Como. At either end, there is a marina and a road.|레코나 코모로 도망갈 수 있어요. 어느 쪽이든 항구와 도로가 있어요.
+NATE|Then someone sits at each marina with a coffee.|그럼 각 항구에 커피 들고 앉아 있을 사람이 필요하죠.
+ROSSI|Done.|준비됐습니다.
+REYES|Clock.|시계.
+PRIYA|Twelve fifty-seven. Three minutes.|12시 57분. 3분 남았어요.
+HALE|Alpha at Linate has Desmond and Marlow stepping out of the car at the private terminal.|헤일: 리나테의 알파가 데스먼드와 말로가 전용 터미널에서 차에서 내리는 걸 보고 있어요.
+REYES|Hold.|대기.
+PRIYA|Twelve fifty-nine.|12시 59분.
+NATE|Washington. Are you in position?|워싱턴, 위치에 있습니까?
+VOSS|(radio, Virginia) Agent Voss. Lockhart is in his driveway with a coffee mug. Alcott has been in the lobby of his office for forty minutes. We're ready.|(무전, 버지니아) 보스 요원입니다. 록하트는 진입로에서 머그를 들고 있고 올콧은 사무실 로비에 40분째 있어요. 준비됐습니다.
+REYES|(a small breath) Thirteen hundred hours. Go. Go. Go.|(작은 숨) 13시. 실행. 실행. 실행.
+SCENE|The border crossing at Ponte Chiasso. 1:20 p.m. A road narrowing between white barriers, a customs hut, a line of cars. Two plain sedans have pulled across the road ahead of a silver Mercedes. Colonel Vogel in a dark overcoat stands at the driver's door. Aubert sits in the back, a gray scarf at his throat. He looks, through the window, at the lake.|폰테 키아소 국경 검문소. 오후 1시 20분. 흰 차단기 사이로 좁아지는 도로, 세관 초소, 차량 줄. 은색 메르세데스 앞을 사복 세단 두 대가 가로막았다. 짙은 외투를 입은 포겔 대령이 운전석 문 앞에 서 있다. 오베르가 뒷좌석에서 회색 목도리를 두른 채 창밖으로 호수를 본다.
+VOGEL|Monsieur Aubert. Colonel Anja Vogel, Federal Office of Police. I have an arrest warrant issued by the Swiss Federal Criminal Court. You are charged with aggravated money laundering and membership of a criminal organization.|오베르 씨. 연방경찰청 안야 포겔 대령입니다. 스위스 연방형사법원이 발부한 체포 영장이 있습니다. 가중 자금세탁과 범죄 조직 가입 혐의입니다.
+AUBERT|I would like to telephone my assistant.|제 비서에게 전화하고 싶습니다.
+VOGEL|Your assistant is in a Geneva police station, drinking tea.|비서는 제네바 경찰서에서 차를 마시고 있습니다.
+AUBERT|(after a long silence) Of course she is. I wanted to say one thing to her. That she can stop feeding the sparrows.|(긴 침묵 뒤) 그렇겠죠. 한 가지만 말해 주고 싶었어요. 이제 참새에게 모이 안 줘도 된다고요.
+VOGEL|She will not stop. She is a woman who keeps a calendar.|그녀는 그만두지 않을 겁니다. 달력을 지키는 사람이죠.
+AUBERT|You know her better than I do. That is a sad thing to learn at sixty-six.|저보다 그녀를 더 잘 아시네요. 예순여섯에 알게 되기엔 슬픈 일입니다.
+VOGEL|Please step out of the car, Monsieur.|차에서 내리십시오.
+AUBERT|May I take the scarf? It belonged to my father.|목도리를 가져가도 되겠습니까? 아버지 거였어요.
+VOGEL|You may.|좋습니다.
+SCENE|A driveway in Bethesda, Maryland. 7:00 a.m., Saturday. A quiet tree-lined street, a two-story colonial, a golf bag by the garage, a sprinkler ticking on the lawn. Martin Lockhart, in a tennis sweater and khaki trousers, stands at the end of his driveway with a coffee mug. Three black sedans slide to the curb. Agent Karen Voss, forty, steps out in a navy jacket marked FBI.|메릴랜드주 베데스다의 진입로. 토요일 아침 7시. 가로수가 늘어선 조용한 길, 2층 식민지풍 주택, 차고 옆 골프백, 잔디밭에서 똑딱이는 스프링클러. 테니스 스웨터에 카키 바지를 입은 마틴 록하트가 진입로 끝에서 머그를 들고 서 있다. 검은 세단 셋이 연석에 미끄러져 선다. 40세의 카렌 보스 요원이 FBI라고 적힌 남색 재킷 차림으로 내린다.
+VOSS|Martin Lockhart? Karen Voss, FBI. I have a warrant for your arrest on charges of conspiracy to commit honest-services fraud, money laundering, and acceptance of unreported foreign payments.|마틴 록하트? FBI 카렌 보스입니다. 정직한 용역 사기 공모, 자금세탁, 미신고 외국 지급 수수 혐의로 체포 영장이 있습니다.
+LOCKHART|(very calmly) Let me put the cup down. Would that be all right?|(아주 침착하게) 컵을 내려놓겠습니다. 괜찮겠습니까?
+VOSS|Please.|그러세요.
+LOCKHART|Is it Whitcomb? Or the Whitlock boy?|국장입니까? 아니면 그 휘틀록이라는 애입니까?
+VOSS|I can't discuss that, sir.|말씀드릴 수 없습니다.
+LOCKHART|It's always both. Whitcomb has the conscience. Whitlock has the legs. You may put this in your report: a man who spent thirty-four years in the building, and was arrested before he finished his coffee.|언제나 둘이죠. 휘트컴에겐 양심이 있고 휘틀록에겐 다리가 있어요. 보고서에 쓰세요. 34년 건물에서 일한 사람이 커피도 다 못 마시고 체포됐다고.
+VOSS|You have the right to remain silent.|묵비권이 있습니다.
+LOCKHART|I know what rights I have. I wrote the training manual.|내가 무슨 권리가 있는지 압니다. 훈련 교범을 내가 썼어요.
+SCENE|The hotel command post, Como. 3:00 p.m. The laptops have gone quiet. The countdown clock reads zero and has been unplugged. On the table, a hand-drawn list on a legal pad, with nine names in a column. Beside each, a mark: a circle for taken, a square for escaped, a dash for unknown. Priya completes the last one and stands back.|코모 호텔 지휘소. 오후 3시. 노트북들이 조용해졌다. 카운트다운 시계는 0을 가리키다 플러그가 뽑혔다. 탁자에는 메모지에 손으로 쓴 아홉 이름의 목록. 각 이름 옆에 표시가 있다. 체포는 동그라미, 도주는 네모, 미확인은 대시. 프리야가 마지막 표시를 하고 물러선다.
+PRIYA|Aubert, taken at Chiasso. Von Aschen, taken at the same border, five minutes later, shouting. Desmond and Marlow, taken at the Linate apron, hands in pockets. Stroud will be in Newark at seven.|오베르는 키아소에서 체포. 폰 아셴은 같은 국경에서 5분 뒤 체포, 소리를 질렀어요. 데스먼드와 말로는 리나테 계류장에서 주머니에 손을 넣은 채 체포. 스트로드는 7시에 뉴어크에 도착해요.
+NATE|Five.|다섯이군요.
+PRIYA|Kallis, the square. He reached the Lecco marina and went straight to the pier. A fast launch took him from the quay to a freighter off Genoa. Rossi is looking. Tan, the square. She boarded a flight for Singapore at Malpensa on a diplomatic passport. The Singaporeans were notified when the plane left. They said they will "review the matter."|칼리스는 네모예요. 레코 항구에 도착해 곧장 부두로 갔고 쾌속정이 그를 제노바 앞바다 화물선으로 데려갔어요. 로시가 찾는 중입니다. 탄도 네모예요. 외교관 여권으로 말펜사에서 싱가포르행 항공편을 탔어요. 비행기가 뜬 뒤 싱가포르에 통보했고 "사안을 검토하겠다"고 하더군요.
+NATE|And Hartwell?|하트웰은요?
+PRIYA|A dash. He never came. And Zafir, a dash too, because he's not a defendant. He's a witness.|대시예요. 오지 않았고요. 자피르도 대시예요. 피고가 아니라 증인이니까요.
+NATE|And the Americans?|미국 쪽은요?
+PRIYA|Lockhart, taken. Alcott, taken in his lobby. Weller, in a cooperation agreement. Pell, Tarrant called me an hour ago. She said, "I found the Senate chamber quite empty without Gordon." That's all.|록하트 체포, 올콧은 로비에서 체포, 웰러는 협조 합의. 펠은 한 시간 전에 태런트가 전화했어요. "고든이 없으니 상원 회의장이 텅 빈 것 같다"고 하더군요. 그게 전부예요.
+NATE|So we have five of the nine, three of the eleven, and a Senate staff director who is probably in his lawyer's office.|그러니 아홉 중 다섯, 열한 중 셋, 그리고 아마 변호사 사무실에 있을 상원 사무처장이 남았네요.
+PRIYA|Is it a victory?|승리인가요?
+NATE|It's a start. Victories are what you call things after the next war has begun.|시작이에요. 승리는 다음 전쟁이 시작된 뒤에 부르는 이름이죠.
+SCENE|The lakeshore at Como, dusk. 7:45 p.m. A long promenade with plane trees and iron benches. The lake is violet and still. A single ferry crosses with its lights on. Nate sits on a bench. Pryce arrives with two paper cups and sits beside him. A newspaper lies folded between them, open to a page with a hand-drawn villa and the words CEDAR ROW circled.|저녁 노을의 코모 호숫가. 오후 7시 45분. 플라타너스와 철제 벤치가 늘어선 긴 산책로. 호수는 보랏빛으로 잔잔하다. 불을 켠 페리 한 척이 건너간다. 네이트가 벤치에 앉아 있다. 프라이스가 종이컵 둘을 들고 와 옆에 앉는다. 둘 사이에 접힌 신문이 놓여 있고, 손으로 그린 빌라 그림과 동그라미 친 'CEDAR ROW'가 있는 면이 펼쳐져 있다.
+PRYCE|Julian would have liked this lake. He said the Italians were the only people who understood that a thing could be beautiful and useless.|줄리안은 이 호수를 좋아했을 거예요. 이탈리아 사람들만이 아름다우면서 쓸모없을 수 있다는 걸 이해한다고 했죠.
+NATE|He gave us a room. I'd like him to have had a drink at the end of it.|그는 우리에게 방을 줬어요. 끝에 술 한잔이라도 했으면 좋았을 텐데.
+PRYCE|I brought tea. It's the best I could do.|차를 가져왔어요. 제가 할 수 있는 최선이에요.
+NATE|(taking the cup) To Julian.|(컵을 받으며) 줄리안을 위해.
+PRYCE|To Julian. And Nate. They voted in the room. Cedar Row exists. Our people heard it live, and it is already registered in Wyoming.|줄리안을 위해. 그리고 네이트, 그들이 방에서 표결했어요. 시더 로우는 존재해요. 우리 쪽이 실시간으로 들었고 이미 와이오밍에 등록돼 있어요.
+NATE|They had it in a drawer.|서랍에 넣어 두었던 거죠.
+PRYCE|Nobody ends. They change their names.|아무도 끝나지 않아요. 이름을 바꿀 뿐이죠.
+NATE|Then there's a second book.|그럼 두 번째 장부가 있겠군요.
+PRYCE|In a bank that is not in Switzerland. We'll find it. Not this year. Maybe not this decade.|스위스가 아닌 은행에요. 찾겠죠. 올해는 아니고, 어쩌면 이 10년 안에는 못 찾을지도.
+NATE|Then we do it again.|그럼 또 하죠.
+PRYCE|Yes. That's the job. Your Mr. Whitcomb will want you to say yes to the fourth floor, you know.|네. 그게 일이에요. 휘트컴이 4층 자리에 예스라고 하길 바랄 거예요.
+NATE|I know.|알아요.
+PRYCE|And?|그래서요?
+NATE|I think I know the answer. I want to see Vienna in May first.|답은 알 것 같아요. 먼저 5월의 빈을 보고 싶습니다.
+E|H-hour|H시|작전 개시 예정 시각.
+E|a simultaneous takedown|일제 검거|여러 곳에서 동시에 체포하는 작전.
+E|an arrest warrant|체포 영장|법원이 발부한 체포 허가서.
+E|to countersign|부서하다|이미 서명된 서류에 추가로 서명하다.
+E|an observation post|관측 초소|감시를 위해 만든 은밀한 자리.
+E|the control|통제자|조직 전체를 조종하는 사람.
+E|a cooperation agreement|협조 합의|형량 감경 등을 대가로 수사에 협조하는 약정.
+E|to take someone at the jet bridge|탑승교에서 체포하다|탑승 직전 비행기 연결 통로에서 잡다.
+E|diplomatic immunity|외교관 면책|외교관이 받는 체포 면제 특권.
+E|to stand down|철수하다|작전 준비를 풀고 물러나다.
+E|a spotting scope|관측 망원경|먼 곳을 보는 단안 망원경.
+E|honest-services fraud|정직한 용역 사기|공직자가 공익을 저버리고 사익을 얻는 범죄.
+E|go, go, go|실행|작전 개시 구호.
+E|I wrote the training manual|내가 훈련 교범을 썼다|권리와 절차를 누구보다 안다는 뜻.

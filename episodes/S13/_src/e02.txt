@@ -1,0 +1,137 @@
+TITLE|Dangle|미끼
+SCENE|The U.S. Embassy, Vienna, a windowless planning room. Thursday, October 16, 6:45 a.m. A table covered with a city map, a thermos of coffee, four chairs. Brandvold stands at the map with a pencil. Cho, Nate, and two station officers sit: Lenka Hruba, a quiet woman in a navy anorak, and Bauer, a heavyset man who eats a pretzel as if it were evidence.|빈 미국 대사관의 창 없는 작전 회의실. 10월 16일 목요일 아침 6시 45분. 시내 지도가 덮인 탁자, 커피 보온병, 의자 넷. 브란볼드가 연필을 들고 지도 앞에 서 있다. 조, 네이트, 그리고 지부 요원 둘이 앉아 있다. 남색 아노락의 조용한 여자 렌카 흐루바와, 프레첼을 증거물처럼 먹는 덩치 큰 바우어.|
+BRANDVOLD|Today we do not follow Ilse Rainer. We watch who follows her. Those are very different jobs.|오늘 우리는 일세 라이너를 따라가지 않습니다. 그녀를 따라가는 사람이 있는지 봅니다. 완전히 다른 일이에요.
+LENKA|Surveillance detection, from the outside.|바깥에서 하는 감시 탐지군요.
+BRANDVOLD|Exactly. Mr. Whitlock believes a team may be on her. If I am a hostile service and I want to test whether the Americans will bite, what do I do?|맞아요. 휘틀록 씨는 팀이 그녀에게 붙었을지 모른다고 봅니다. 내가 적대 기관이고 미국이 미끼를 무는지 시험하고 싶다면 어떻게 할까요?
+BAUER|You dangle someone. A person with something sweet to offer. You let them walk up to the enemy and wait.|누군가를 미끼로 내놓죠. 달콤한 걸 가진 사람을요. 적에게 걸어가게 하고 기다리는 겁니다.
+BRANDVOLD|A dangle. And the people behind the dangle are watching to see who picks up the bait.|댕글입니다. 그리고 그 뒤의 사람들은 누가 미끼를 집는지 지켜보죠.
+NATE|Which is why I took her to tea and nothing else. If somebody photographed us, they got two people drinking tea.|그래서 차만 마셨던 겁니다. 누가 우리를 찍었어도 차 마시는 두 사람이 전부일 거예요.
+BRANDVOLD|Two people drinking tea at a quarter to ten at night in Vienna. That is the most suspicious photograph in the world.|밤 9시 45분 빈에서 차를 마시는 두 사람이라니. 세상에서 가장 수상한 사진이죠.
+CHO|So what is the plan, Chief?|그래서 계획이 뭡니까, 팀장님?
+BRANDVOLD|A box. Four of us, four sectors, on her route from the tram to the front door of the bank. We take positions before she appears. If the same face shows up in two sectors, that is a follower.|박스입니다. 우리 넷이 네 구역을 맡아, 트램에서 은행 정문까지 그녀의 동선에 미리 자리 잡아요. 같은 얼굴이 두 구역에 나타나면 따라붙은 사람입니다.
+LENKA|Static positions, or mobile?|고정입니까, 이동입니까?
+BRANDVOLD|Static, at first. If we move, we become part of the pattern we are trying to read.|처음엔 고정요. 우리가 움직이면 우리가 읽으려는 패턴의 일부가 되니까요.
+NATE|Radio?|무전은요?
+BRANDVOLD|Earpieces, whisper only, no call signs that sound like a call sign. I want colors. Lenka is Blue, Bauer is Green, Cho is Yellow.|이어피스로 속삭이기만 하고, 호출부호처럼 들리는 호출부호는 쓰지 않습니다. 색깔로 합니다. 렌카는 블루, 바우어는 그린, 조는 옐로.
+NATE|And me?|저는요?
+BRANDVOLD|You are Red, and you are not there. You are in the café with a newspaper reading the reports. Nobody who has met her should be in the box.|당신은 레드이고, 현장엔 없습니다. 카페에서 신문을 들고 보고를 읽어요. 그녀를 만난 사람은 아무도 박스 안에 있으면 안 되니까요.
+NATE|Understood.|알겠습니다.
+BRANDVOLD|One more rule. If anyone thinks they have been seen, they do not react. They keep walking, they check the time, and they go home. Burned eyes help nobody.|규칙이 하나 더 있어요. 누가 노출됐다고 생각하면 반응하지 말 것. 계속 걷고, 시간을 확인하고, 집에 가세요. 노출된 눈은 아무에게도 도움이 안 됩니다.
+SCENE|Schottenring and the Hohenstaufengasse tram stop, Vienna. 7:35 a.m. Cold sun on wet cobbles. A tram arrives, doors hiss. A crowd of commuters in scarves and long coats spills onto the platform. A radio murmurs in Nate's ear. He sits in the window of the café with a newspaper held up.|빈 쇼텐링과 호엔슈타우펜가세 트램 정류장. 아침 7시 35분. 젖은 포석 위에 찬 햇살. 트램이 도착하고 문이 칙 소리를 낸다. 목도리와 긴 코트 차림의 출근 인파가 플랫폼으로 쏟아진다. 네이트의 귀에 무전이 속삭인다. 그는 카페 창가에서 신문을 펴 들고 있다.
+LENKA|Blue in position. Platform clear. Tram two-oh-one arriving.|블루 위치. 플랫폼 이상 없음. 201번 트램 도착.
+BAUER|Green at the corner. I have the bank entrance and a kiosk. Nothing yet.|그린은 모퉁이. 은행 입구와 가판대가 보입니다. 아직 이상 없음.
+CHO|Yellow at the bakery. I have the crossing. Waiting.|옐로, 빵집 앞. 횡단보도 확인 중. 대기합니다.
+LENKA|Subject has stepped off. Gray coat. She is crossing toward the pharmacy.|대상 하차. 회색 코트. 약국 쪽으로 건넙니다.
+NATE|Does she look around?|두리번거립니까?
+LENKA|No. She walks like a woman who does this every day.|아니요. 매일 이러는 사람처럼 걷습니다.
+BAUER|Green. Woman with a stroller coming from the left. Navy hat. She started walking when the subject crossed.|그린. 왼쪽에서 유모차를 끈 여자. 남색 모자. 대상이 건널 때 걷기 시작했습니다.
+LENKA|Blue. I had her at the platform. She did not board the tram. She waited on the platform, and then she walked.|블루. 플랫폼에서 봤어요. 트램을 타지 않았어요. 플랫폼에서 기다리다가 걸었습니다.
+NATE|One sighting is a coincidence. Hold.|한 번 보인 건 우연입니다. 대기하세요.
+CHO|Yellow. Man on a delivery bike, red box on the back, no uniform. He is parked at the crossing. He has been watching the door of the bank, not the road.|옐로. 배달 자전거를 탄 남자, 뒤에 붉은 상자, 제복은 없음. 횡단보도에 서 있는데 도로가 아니라 은행 문을 보고 있습니다.
+BAUER|Green. The woman with the stroller has stopped at the kiosk. She is buying nothing.|그린. 유모차 여자가 가판대에 멈췄습니다. 아무것도 사지 않고 있어요.
+LENKA|Blue. Subject is inside the bank. Eight-oh-one.|블루. 대상 은행 입장. 8시 1분.
+NATE|Hold your places. I want to see them leave.|자리를 지키세요. 떠나는 걸 보고 싶습니다.
+CHO|Yellow. The bike man is writing something on his phone.|옐로. 자전거 남자가 휴대폰에 뭘 적고 있습니다.
+BAUER|Green. Stroller woman is now walking away. Toward the Ring. Fast.|그린. 유모차 여자가 이제 걸어갑니다. 링 쪽으로. 빠르게.
+NATE|Did she look in the stroller?|유모차를 들여다봤나요?
+BAUER|Not once.|한 번도요.
+NATE|There is no baby.|아기가 없군요.
+BAUER|There is a very expensive lens, I think.|아주 비싼 렌즈는 있을 겁니다.
+BRANDVOLD|Everyone stay put. Cho, can you get the bike's plate without touching it?|모두 그대로 있어요. 조, 만지지 않고 자전거 번호판을 얻을 수 있어요?
+CHO|The delivery box has a sticker. Sentinel Corporate Services, Vienna. A phone number.|배달 상자에 스티커가 있습니다. 센티널 기업 서비스, 빈. 전화번호도요.
+NATE|Sentinel.|센티널.
+BRANDVOLD|You know it?|아는 이름이에요?
+NATE|It is a trade name. I've seen it on a Cairn Security brochure in Caracas.|상호예요. 카라카스에서 케언 시큐리티 안내책자에서 본 적 있습니다.
+SCENE|Vienna Station, the secure room. 10:15 a.m. The map is gone; now a laptop, a projector, three photographs pinned to a corkboard: the woman with the stroller, the bike man, and a long-lens shot of a car. Brandvold sits on the edge of the table.|빈 지부 보안실. 오전 10시 15분. 지도는 치워지고 노트북과 프로젝터, 코르크판에 꽂힌 사진 세 장이 있다. 유모차 여자, 자전거 남자, 망원렌즈로 찍은 차. 브란볼드가 탁자 모서리에 걸터앉아 있다.
+BRANDVOLD|Let me tell you what we saw, and then what we did not see.|우리가 본 것과 보지 못한 것을 말해 줄게요.
+LENKA|We saw two watchers. Both dressed as civilians, both working one sector each. They did not communicate by radio that we could detect.|감시자 둘을 봤습니다. 둘 다 민간인 복장이고 각자 한 구역씩 맡았어요. 우리가 탐지할 수 있는 무전은 쓰지 않았습니다.
+CHO|We did not see a second shift. No one replaced them at noon.|교대 조는 못 봤습니다. 정오에도 그들을 대체한 사람이 없었어요.
+BAUER|And we did not see a vehicle team. No car followed the tram.|차량조도 못 봤고요. 트램을 따라온 차는 없었습니다.
+NATE|Which means it is not a state service. A state service has cars, a second shift, and a radio you can almost hear.|국가 기관이 아니라는 뜻이죠. 국가 기관은 차와 교대 조가 있고, 거의 들릴 만한 무전을 씁니다.
+BRANDVOLD|It looks like private security. Hired to protect something, not to catch someone.|사설 경호처럼 보입니다. 누구를 잡으려는 게 아니라 무언가를 지키려고 고용된 쪽이요.
+NATE|The bank's own compliance, then. Monitoring a Treasury employee who handles eleven unnamed payees.|그럼 은행 자체 컴플라이언스군요. 이름 없는 수취인 열한 명을 다루는 자금부 직원을 모니터링하는 거예요.
+BRANDVOLD|Or a Cairn subsidiary working for the bank. Same result.|아니면 은행을 위해 일하는 케언 자회사거나. 결과는 같죠.
+NATE|The result is that she is not a dangle.|결과는 그녀가 미끼가 아니라는 겁니다.
+BRANDVOLD|How can you say that?|어떻게 그렇게 단언하죠?
+NATE|Because a real dangle is protected. The people behind it want it to be seen with us, and they want us to see that nobody is following. Nobody follows a dangle. They follow a leaker.|진짜 미끼는 보호받으니까요. 뒤의 사람들은 그녀가 우리와 함께 보이길 원하고 아무도 따라붙지 않는다는 걸 우리에게 보여 주려 합니다. 미끼는 아무도 안 쫓아요. 유출자를 쫓죠.
+BRANDVOLD|It is a decent argument. It is not proof.|괜찮은 논거네요. 증명은 아니고요.
+NATE|It's also what a clever dangle would arrange. I know. That is why I checked Pelican Ridge.|영리한 미끼가 꾸밀 수도 있는 일이죠. 압니다. 그래서 펠리컨 리지를 확인했습니다.
+BRANDVOLD|And?|그래서요?
+NATE|Priya is on the line. Priya?|프리야가 연결돼 있습니다. 프리야?
+SCENE|The same room, a video link. Priya, in her Langley basement office, holds up a printout with a yellow highlight. Behind her, a cat clock ticks on the wall.|같은 방, 영상 연결. 랭글리 지하 사무실의 프리야가 노란 형광펜 칠한 출력물을 들어 보인다. 뒤 벽에서 고양이 시계가 똑딱거린다.
+PRIYA|Pelican Ridge LLC. Registered in Delaware four years ago, registered agent a service that also handles a long list of shells I recognize. It has no website, no employees, no phone number.|펠리컨 리지 LLC. 4년 전 델라웨어에 등록됐고, 등록 대리인은 제가 아는 가짜 회사 여럿을 같이 처리하는 서비스예요. 웹사이트도 직원도 전화번호도 없습니다.
+NATE|A shell.|껍데기군요.
+PRIYA|A shell that pays on the first Monday of every month. And I found the match. In the black ledger, the 2019 entries in the Armory column have the same rhythm. First Monday, eleven a.m., Geneva time.|매달 첫째 월요일에 지급하는 껍데기예요. 그리고 일치하는 걸 찾았어요. 검은 장부의 2019년 무기 업체 열 항목이 같은 리듬이에요. 첫째 월요일, 제네바 시각 오전 11시.
+BRANDVOLD|Anyone could have studied the ledger and copied that pattern.|누구든 그 장부를 연구해서 패턴을 베낄 수 있죠.
+PRIYA|Only a handful of people have seen the black ledger. And none of them work in a bank in Vienna.|검은 장부를 본 사람은 손에 꼽습니다. 그리고 그중 누구도 빈의 은행에서 일하지 않아요.
+NATE|Which means Ilse really saw a payment schedule that is not public. That is bona fides.|그러니 일세가 공개되지 않은 지급 일정을 실제로 봤다는 뜻입니다. 그게 신뢰 입증이죠.
+BRANDVOLD|Provisional.|잠정적으로요.
+NATE|Provisional. I'll take it.|잠정적으로요. 받아들이죠.
+PRIYA|There's one more thing. HARBOR-seven. I cross-checked against payroll patterns at Langley. If someone gets paid on the first Monday, they probably have a first-Monday habit. A standing coffee, a standing meeting.|한 가지 더 있어요. HARBOR-7. 랭글리의 근무 패턴과 대조해 봤어요. 첫째 월요일에 돈을 받는 사람이라면 첫째 월요일 습관도 있을 거예요. 늘 하는 커피, 늘 하는 회의.
+NATE|Which one?|어떤 거요?
+PRIYA|The Deputy Director chairs the Operations Review. First Monday of every month, eleven a.m. Eastern.|부국장이 주재하는 작전 검토 회의요. 매달 첫째 월요일 동부 시각 오전 11시.
+NATE|Lockhart.|록하트군요.
+PRIYA|I am not saying it is him. I am saying the calendar is very suspicious.|그라고 말하는 건 아니에요. 달력이 아주 수상하다는 거죠.
+BRANDVOLD|Do not say that name outside this room.|그 이름은 이 방 밖에서 말하지 마세요.
+SCENE|The Vienna Westbahnhof, platform seven. Saturday, October 18, 9:00 a.m. A cold bright morning. A regional train to Linz idles at the platform. Nate stands at the newsstand buying a coffee, then turns, as if idly, and starts to walk along the length of the train.|빈 서역 7번 승강장. 10월 18일 토요일 아침 9시. 춥고 밝은 아침이다. 린츠행 지역열차가 승강장에서 공회전한다. 네이트가 가판대에서 커피를 사고, 무심한 듯 돌아서 열차를 따라 걷기 시작한다.
+NATE|Cho. I'm going to ask you to be an idiot for me.|조. 저를 위해 바보 노릇 좀 해 줘요.
+CHO|That is my specialty, sir.|제 전문 분야죠.
+NATE|Stand at the far end of the platform with a map. Look lost. I'm going to board the third car and get off at the last second. If anyone follows me, they'll have to decide fast.|승강장 맨 끝에서 지도를 들고 길 잃은 척하세요. 저는 세 번째 칸에 탔다가 마지막 순간에 내릴 겁니다. 누가 따라오면 빨리 결정해야 하죠.
+CHO|It is an old trick.|오래된 수법이죠.
+NATE|The old ones work because people stop believing in them.|오래된 건 사람들이 믿지 않게 되어서 통합니다.
+CHO|And if nobody follows?|아무도 안 따라오면요?
+NATE|Then I have no one behind me, and I'll take the next train, as a very boring man with a coffee.|그럼 뒤에 아무도 없는 거고, 커피 든 아주 지루한 남자로서 다음 열차를 탑니다.
+CHO|Door closing in thirty seconds.|문이 30초 뒤에 닫힙니다.
+NATE|Watching. Go.|보고 있어요. 가요.
+CHO|A man in a brown cap boarded the car behind you. He has not sat down.|갈색 모자의 남자가 뒤 칸에 탔습니다. 앉지 않았어요.
+NATE|Is he looking at me?|저를 보고 있나요?
+CHO|At his phone. But he is standing close to the door.|휴대폰을요. 하지만 문 가까이 서 있습니다.
+NATE|Closing. I'm stepping off.|닫힙니다. 내리겠습니다.
+CHO|He is not getting off. The doors are shut. He is staring at you through the glass.|그는 안 내립니다. 문이 닫혔어요. 유리 너머로 당신을 쳐다보고 있습니다.
+NATE|Take his picture. And nothing else.|사진을 찍으세요. 그 외엔 아무것도 하지 마시고요.
+CHO|He's on the train to Linz.|그는 린츠행 열차에 있습니다.
+NATE|Then we have a problem, and a destination.|그럼 문제와 목적지가 생겼네요.
+SCENE|A nursing home on the outskirts of Linz. Sunday, October 19, 3:00 p.m. A bright, clean common room, geraniums on the windowsills, a television murmuring. Ilse sits at a small table with her mother, a thin old woman in a cardigan who is knitting nothing. Nate enters with a bunch of chrysanthemums, introduces himself to a nurse as a colleague of Ilse's from the bank, and approaches.|린츠 변두리의 요양원. 10월 19일 일요일 오후 3시. 밝고 깨끗한 공용실, 창턱의 제라늄, 속삭이는 텔레비전. 일세가 작은 탁자에서 어머니와 앉아 있다. 어머니는 카디건 차림의 마른 노인이고, 아무것도 뜨지 않는 뜨개질을 하고 있다. 네이트가 국화 한 다발을 들고 들어와 간호사에게 일세의 은행 동료라고 소개하고 다가간다.
+ILSE|Mr. Whitlock. You came.|휘틀록 씨. 오셨군요.
+NATE|I said I would find you. I did not say where.|찾아가겠다고 했지 어디라고는 안 했습니다.
+ILSE|Mama, this is a friend from the bank. Herr Weiss.|엄마, 은행 친구예요. 바이스 씨.
+GERDA|Weiss. You have a kind face. You look like Paul.|바이스 씨. 얼굴이 착해 보이네. 파울을 닮았어.
+ILSE|Paul was my father.|파울은 우리 아버지였어요.
+NATE|Then I am honored.|그럼 영광이군요.
+GERDA|Paul worked at the bank. He was a very honest man. They made him sign a paper once and he said no. After that he sold shoes.|파울은 은행에 다녔어. 아주 정직한 사람이었지. 한번은 서류에 서명하라고 했는데 싫다고 했어. 그 뒤로는 구두를 팔았지.
+NATE|I'm sorry.|안됐군요.
+GERDA|Don't be. Honest men sell very good shoes.|그럴 것 없어요. 정직한 사람은 구두를 아주 잘 판다우.
+ILSE|She tells that story to everyone. It is the only thing that survives.|누구한테나 그 이야기를 해요. 유일하게 남은 기억이에요.
+NATE|It's a good story to be left with.|남을 만한 좋은 이야기네요.
+ILSE|You did not come for my mother.|어머니 때문에 오신 게 아니죠.
+NATE|No. I came because on Friday a man in a brown cap followed me to the station, and this morning he was on the train to Linz.|네. 금요일에 갈색 모자의 남자가 역까지 저를 따라왔고, 오늘 아침 린츠행 열차에 타고 있었기 때문입니다.
+ILSE|Is he here?|여기 있나요?
+NATE|I don't think so. I lost him at the station. But your bank knows that you come here on Sundays.|그렇진 않아요. 역에서 따돌렸습니다. 하지만 은행은 당신이 일요일마다 여기 온다는 걸 압니다.
+ILSE|Everyone knows. It is on my leave record.|누구나 알죠. 제 휴가 기록에 있어요.
+NATE|Which means they can find you whenever they like. This place is not safe for us to meet.|그럼 원하면 언제든 당신을 찾을 수 있다는 뜻입니다. 여긴 우리가 만나기에 안전하지 않아요.
+ILSE|Then where?|그럼 어디서요?
+NATE|Nowhere you have ever been. And not in a pattern. I will set up a signal. A way for me to say, today, and for you to say, not today, without ever speaking.|당신이 가 본 적 없는 곳에서요. 그리고 패턴 없이요. 신호를 만들 겁니다. 제가 오늘이라고 하고 당신이 오늘은 안 된다고 말할 수 있게요. 한마디 말도 없이.
+ILSE|A signal. Like in films.|신호라니. 영화처럼요.
+NATE|Exactly like in films, only boring and in real life.|영화랑 똑같아요, 다만 지루하고 현실일 뿐.
+GERDA|Ilse, who is this man?|일세, 이 남자는 누구냐?
+ILSE|A friend, Mama.|친구예요, 엄마.
+GERDA|Then he should have tea.|그럼 차라도 마셔야지.
+NATE|I'd be honored.|영광이죠.
+ILSE|Mr. Whitlock. I have decided something.|휘틀록 씨. 제가 결심한 게 있어요.
+NATE|Tell me.|말해 보세요.
+ILSE|I will not be afraid in front of my mother. I will be afraid at home, alone, like a sensible woman.|어머니 앞에서는 두려워하지 않을 거예요. 분별 있는 여자답게 집에서 혼자 있을 때 두려워하겠어요.
+NATE|That's very sensible.|아주 분별 있네요.
+ILSE|It is also exhausting.|동시에 아주 지치는 일이에요.
+NATE|Yes. We'll make it shorter. I promise nothing. But I'll make it shorter.|네. 더 짧게 만들겠습니다. 약속은 아무것도 못 하지만, 짧게는 만들겠습니다.
+E|dangle|미끼(댕글)|상대를 유인하려고 일부러 내놓는 인물.
+E|surveillance detection|감시 탐지|내가 감시당하는지 확인하는 활동.
+E|box|박스 감시·포위|여러 구역에서 대상의 동선을 둘러싸는 방식.
+E|static / mobile|고정·이동|감시 요원이 한곳에 있느냐 따라가느냐.
+E|stay put|그대로 있어라|움직이지 말고 자리를 지키라는 지시.
+E|Burned eyes help nobody.|노출된 눈은 아무에게도 도움이 안 된다.|이미 들킨 감시자는 쓸모없다는 뜻.
+E|one sighting is a coincidence|한 번 본 건 우연이다|두 번 이상 보여야 패턴이 된다는 감시의 원칙.
+E|provisional|잠정적인|확정 전의 임시 판단.
+E|private security|사설 경호·경비|민간 회사가 맡는 보안.
+E|It is not proof.|증명은 아니다.|논리는 되지만 증거는 못 된다는 말.
+E|I promise nothing.|아무것도 약속하지 않는다.|협력자에게 보상을 장담하지 않는 태도.
+E|a signal|신호|말 없이 상황을 전하는 약속된 표시.

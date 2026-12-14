@@ -1,0 +1,118 @@
+TITLE|Aubert|오베르
+SCENE|A hotel suite overlooking Lake Geneva. Monday, November 10, 7:30 a.m. A white tablecloth with room-service coffee, a window full of the jet d'eau fading into mist. Okoye, in a charcoal suit and reading glasses, sits at a laptop. Nate, in shirtsleeves, has a legal pad. Sami Karam, up from Dubai on the night flight, shaves in the bathroom with the door open.|레만 호수를 내려다보는 호텔 스위트룸. 11월 10일 월요일 아침 7시 30분. 룸서비스 커피가 놓인 흰 식탁보, 안개 속에 희미해지는 제도 분수가 가득한 창. 짙은 회색 정장에 안경을 쓴 오코예가 노트북 앞에 앉아 있다. 와이셔츠 차림의 네이트가 메모지를 들고 있다. 밤 비행기로 두바이에서 온 샘 카람이 문을 열어 놓은 채 욕실에서 면도한다.
+NATE|Say it once more from the top. Who are you this morning?|처음부터 다시 말해 봐요. 오늘 아침 당신은 누구죠?
+OKOYE|Dr. Ada Eze. Head of compliance advisory for Niger Delta Commercial Bank in Lagos. A mid-sized bank with an ambition to open a correspondent account in Geneva.|아다 에제 박사. 라고스 니제르 델타 상업은행의 컴플라이언스 자문 책임자예요. 제네바에 환거래 계좌를 열려는 중견 은행이죠.
+NATE|And why Aubert?|그런데 왜 오베르죠?
+OKOYE|Because Aubert has been a private bank for a hundred and forty years and has never been fined. Which means it is either very clean or very good.|오베르는 140년간 개인 은행이었고 한 번도 벌금을 낸 적이 없으니까요. 아주 깨끗하거나 아주 능숙하거나, 둘 중 하나죠.
+SAMI|(from the bathroom) Which is also how my ex-wife describes me.|욕실에서 그건 제 전처가 저를 묘사하는 방식이기도 해요.
+NATE|Sami, you're the second visitor. Say nothing and nod like a man with money.|샘, 당신은 두 번째 방문자입니다. 아무 말도 하지 말고 돈 많은 사람처럼 고개만 끄덕이세요.
+SAMI|I have been practicing in the mirror since Dubai.|두바이에서부터 거울 앞에서 연습했어요.
+OKOYE|There's a distinction I want to be clear about. There are two kinds of cover. Cover for status is who I am. Cover for action is why I am here. If either breaks, both break.|분명히 해 둘 구분이 있어요. 위장에는 두 종류가 있습니다. 신분 위장은 내가 누구냐는 것이고, 행동 위장은 내가 왜 여기 있느냐는 것이죠. 하나가 깨지면 둘 다 깨집니다.
+NATE|Which one is more dangerous?|어느 쪽이 더 위험합니까?
+OKOYE|Action. A man can be anybody. He cannot ask a wrong question without being noticed.|행동요. 사람은 누구든 될 수 있지만 엉뚱한 질문을 하면 바로 눈에 띄죠.
+NATE|So we only ask the questions a real compliance consultant asks.|그러니 진짜 컴플라이언스 컨설턴트가 던질 질문만 하는 겁니다.
+OKOYE|Exactly. And I do not ask for the secret. I ask for the procedure. A procedure is like a path. The secret is the house at the end of it, and nobody guards the path.|맞아요. 그리고 저는 비밀을 묻지 않고 절차를 묻습니다. 절차는 길이고 비밀은 길 끝에 있는 집이죠. 길을 지키는 사람은 없어요.
+NATE|And the backstop?|뒷받침은요?
+OKOYE|Niger Delta Commercial exists. It has a website, a license, and a receptionist in Lagos who thinks she works with me. Sami's friend in Dubai made sure she picks up on the third ring.|니제르 델타 상업은행은 실제로 있어요. 웹사이트도 면허도 있고, 저와 일한다고 믿는 라고스의 접수 직원도 있어요. 샘의 친구가 세 번째 벨에 받도록 해 놨죠.
+SAMI|She is very good. She has already cursed at me in three languages.|아주 능숙해요. 벌써 세 개 언어로 저한테 욕을 했어요.
+NATE|And I'm in a café across the street, drinking coffee and pretending I don't know you.|그리고 저는 길 건너 카페에서 커피를 마시며 당신들을 모르는 척합니다.
+OKOYE|If anything goes wrong, you do nothing. You go for a walk. A man who runs toward a bank is a man the bank remembers.|뭔가 잘못돼도 아무것도 하지 마세요. 산책을 하세요. 은행으로 달려가는 사람은 은행이 기억하는 사람이니까요.
+NATE|I know.|압니다.
+OKOYE|You do not know. You always want to run toward things.|모르시네요. 당신은 늘 달려들고 싶어 하잖아요.
+SCENE|The Banque Aubert & Cie, Rue de la Corraterie, Geneva. 10:00 a.m. A stone façade with iron balconies and a polished brass plate, a hushed hall of marble and walnut. Dr. Franziska Imhof, head of compliance, forties, crisp in a navy suit, receives Okoye and Sami in a glass-walled meeting room. A tray of coffee and small almond biscuits waits on the table.|제네바 코라트리 거리의 오베르 은행. 오전 10시. 철제 발코니가 있는 석조 외관, 반질거리는 놋쇠 명판, 대리석과 호두나무로 꾸민 고요한 홀. 40대의 단정한 남색 정장 차림 컴플라이언스 책임자 프란치스카 임호프 박사가 유리벽 회의실에서 오코예와 샘을 맞는다. 탁자에는 커피와 작은 아몬드 비스킷 쟁반이 있다.
+IMHOF|Dr. Eze, Mr. Karam. Welcome. I confess I rarely meet Nigerian banks. Most of our clients arrive by recommendation.|에제 박사님, 카람 씨. 환영합니다. 솔직히 나이지리아 은행은 거의 만나지 못합니다. 저희 고객은 대부분 추천으로 오시거든요.
+OKOYE|Then I hope our recommendation was good enough. We were told Aubert is the most careful house in Geneva.|그럼 저희 추천이 충분했길 바랍니다. 오베르가 제네바에서 가장 신중한 곳이라고 들었어요.
+IMHOF|Careful is a polite word. We are slow. Slowness is our product.|신중하다는 건 예의 바른 표현이죠. 저희는 느립니다. 느림이 저희 상품이에요.
+OKOYE|Then let me ask about slowness. When a payment arrives for a client, what is the sequence?|그럼 느림에 대해 묻겠습니다. 고객 앞으로 지급이 들어오면 순서가 어떻게 되나요?
+IMHOF|Four stages. Intake, screening, approval, booking. Intake logs the instruction. Screening checks sanctions lists and beneficial ownership. Approval is by two officers, the four-eyes principle. Booking records it in the ledger.|네 단계입니다. 접수, 심사, 승인, 기장. 접수는 지시를 기록하고, 심사는 제재 명단과 실소유자를 확인하며, 승인은 두 명의 담당자가 합니다. 4인의 눈 원칙이죠. 기장은 장부에 기록하는 겁니다.
+OKOYE|Four eyes. And who is the second pair of eyes? Another officer in the same department?|4인의 눈이라. 두 번째 눈은 누구죠? 같은 부서 직원인가요?
+IMHOF|Usually. Though in some cases the second pair is a more senior one.|보통은요. 어떤 경우에는 두 번째가 더 높은 직급일 때도 있고요.
+OKOYE|That is wise. In Lagos, a regulator once told me, the senior eye is the one that sleeps.|현명하네요. 라고스에서는 규제 당국자가 고참의 눈이 잠을 잔다고 하더군요.
+IMHOF|Ha. In Geneva, the senior eye never sleeps. It has an assistant.|하. 제네바에서는 고참의 눈이 절대 안 자요. 비서가 있거든요.
+SAMI|And if the client is, how do you say, very important?|그리고 고객이 매우, 뭐라고 하죠, 중요한 사람이면요?
+IMHOF|Then we have a separate desk. We call it the Salon.|그럼 별도 데스크가 있습니다. 살롱이라고 부르죠.
+OKOYE|The Salon. How lovely. Is that a service, or a room?|살롱이라. 멋지네요. 서비스인가요, 방인가요?
+IMHOF|Both. A room on the third floor with its own staff and its own books. Our compliance procedures apply, of course, but the Chairman's Office oversees it personally.|둘 다입니다. 3층에 전용 직원과 전용 장부가 있는 방이에요. 물론 저희 컴플라이언스 절차가 적용되지만 회장실이 직접 관리합니다.
+OKOYE|Very sensible for a bank of your standing. In our case we would never need such a thing. All our clients are, how to put it, dull.|귀 은행 정도라면 아주 합당하군요. 저희는 그런 게 필요 없을 거예요. 고객이 전부, 뭐랄까, 따분한 사람들이라서요.
+IMHOF|Dull is a gift, Dr. Eze. Treasure it.|따분함은 선물이에요, 에제 박사님. 소중히 하세요.
+OKOYE|May I ask how the Salon is audited? I would need to explain it to my board.|살롱은 어떻게 감사를 받는지 물어도 될까요? 저희 이사회에 설명해야 해서요.
+IMHOF|By an outside firm, once a year. On site, with a sworn confidentiality agreement.|외부 회계 법인이 1년에 한 번 현장에서 합니다. 비밀 유지 서약서를 받고요.
+OKOYE|And the Salon's ledger. Is it digital?|그리고 살롱의 장부는요? 전산화돼 있나요?
+IMHOF|Not entirely. The Chairman prefers paper for certain matters. A relic, but a lovely one.|전부는 아닙니다. 회장님은 어떤 일에는 종이를 선호하세요. 유물이지만 멋진 유물이죠.
+OKOYE|Paper. Lagos has the same problem. We call it the Cabinet.|종이라. 라고스도 같은 문제가 있어요. 저희는 그걸 캐비닛이라고 부르죠.
+IMHOF|A cabinet. Yes. In our case it has a key, and the key has a keeper.|캐비닛이요. 그렇죠. 저희 것에는 열쇠가 있고 열쇠에는 지킴이가 있습니다.
+SCENE|A restaurant on the Rue du Rhône, Geneva. 12:50 p.m. White tablecloths, a waiter in a long apron, a window on a chilly arcade. Imhof has insisted on lunch. She orders a perch fillet; Okoye the soup; Sami, after a long inspection of the menu, an omelet.|제네바 론 거리의 식당. 낮 12시 50분. 흰 식탁보, 긴 앞치마 차림의 웨이터, 쌀쌀한 아케이드로 난 창. 임호프가 점심을 고집했다. 그녀는 농어 필레를, 오코예는 수프를, 샘은 한참 메뉴를 살핀 끝에 오믈렛을 주문한다.
+WAITER|Would you like still or sparkling water?|물은 일반으로 드릴까요, 탄산으로 드릴까요?
+OKOYE|Still, please. And could we have the bill separately for the gentleman? He insists on paying.|일반으로 주세요. 그리고 이분 계산서는 따로 해 주시겠어요? 본인이 내겠다고 고집해서요.
+SAMI|I do not insist. I am being polite and I hope you refuse.|고집하는 게 아니에요. 예의를 차리는 거고 당신이 거절하길 바라죠.
+IMHOF|Mr. Karam, in Switzerland we do not refuse. We say thank you and remember.|카람 씨, 스위스에서는 거절하지 않아요. 고맙다고 하고 기억해 둡니다.
+OKOYE|Dr. Imhof, may I ask something a little more personal? How long have you been here?|임호프 박사님, 좀 더 개인적인 질문을 해도 될까요? 여기 계신 지 얼마나 되셨죠?
+IMHOF|Eleven years. I came from the regulator, FINMA. Which means I know where every body is buried, and I never say so.|11년이요. 금융감독청에서 왔어요. 그러니 시체가 어디 묻혔는지 다 알지만 절대 말하지 않죠.
+OKOYE|I admire that. In Lagos, a woman in compliance is expected to be both a policeman and a priest.|존경스러워요. 라고스에서는 컴플라이언스 일을 하는 여자가 경찰이자 사제가 되길 기대받거든요.
+IMHOF|In Geneva, only a waiter. Smile, listen, say nothing.|제네바에서는 웨이터만요. 웃고 듣고 아무 말도 안 하죠.
+OKOYE|I once heard that Geneva private banks have a rule. No more than eleven clients ever see the same pen.|제네바 개인 은행에는 규칙이 있다고 들은 적 있어요. 같은 펜을 쓰는 고객이 열한 명을 넘지 않는다고.
+IMHOF|A charming legend. No. But the Salon has rules, indeed. Each partner has a single point of contact, a person at the bank who is known to no one else.|매력적인 전설이네요. 아닙니다. 하지만 살롱에는 규칙이 있죠. 파트너마다 단일 연락 창구가 있어요. 다른 누구에게도 알려지지 않은 은행 직원이요.
+OKOYE|A partner? I thought the Salon had clients.|파트너요? 살롱에는 고객이 있다고 생각했는데요.
+IMHOF|Clients, partners. The Chairman likes the word partners. He believes the words of a house should be better than its customers.|고객이나 파트너나요. 회장님은 파트너라는 말을 좋아하세요. 집의 말이 고객보다 나아야 한다고 믿으시죠.
+OKOYE|The Chairman. I would very much like to meet him.|회장님이라니. 꼭 뵙고 싶네요.
+IMHOF|He rarely meets consultants. But there is a reception this evening for the bank's hundred-and-fortieth year. He may say hello if you are standing in a convenient place.|컨설턴트는 거의 안 만나세요. 하지만 오늘 저녁 은행 창립 140주년 리셉션이 있어요. 편한 자리에 서 계시면 인사하실지도 모르죠.
+OKOYE|I would be honored.|영광이겠어요.
+IMHOF|Do not be. He is a man who studies his guests as other men study cards.|그러지 마세요. 그는 다른 사람들이 카드를 보듯 손님을 살피는 사람입니다.
+SCENE|A café on the Place Longemalle, Geneva. 2:30 p.m. A table in the back. Nate, with a newspaper, and Okoye, who has removed her glasses and is rubbing the bridge of her nose. The waiter brings two double espressos without being asked.|제네바 롱말 광장의 카페. 오후 2시 30분. 안쪽 탁자. 신문을 든 네이트와 안경을 벗고 콧등을 문지르는 오코예. 웨이터가 주문하지 않은 더블 에스프레소 둘을 가져온다.
+NATE|Tell me, from memory, everything you can. Quickly. Before it fades.|기억나는 대로 전부 말해요. 빨리. 흐려지기 전에.
+OKOYE|There is a Salon on the third floor. Its own books, partly on paper. A key, and a keeper. The partners each have a single point of contact. The Chairman's Office oversees it personally.|3층에 살롱이 있어요. 전용 장부가 있고 일부는 종이예요. 열쇠가 있고 지킴이가 있고요. 파트너마다 단일 연락 창구가 있고요. 회장실이 직접 관리해요.
+NATE|She used the word partners.|그녀가 파트너라는 단어를 썼군요.
+OKOYE|Unprompted. That was the best moment of the day. People think elicitation is clever questions. It is mostly patience. You wait for them to hand you the word.|누가 묻지도 않았는데요. 오늘 가장 좋은 순간이었어요. 사람들은 유도 질문이 영리한 질문인 줄 알지만 대부분 인내예요. 그들이 단어를 건네줄 때까지 기다리는 거죠.
+NATE|What techniques did you use?|어떤 기법을 썼습니까?
+OKOYE|Three. First, flattery. A bank that is proud of being careful will explain how careful it is. Second, the naive question. How lovely, what is a Salon? A stupid question gets a smart answer. Third, I complained about my own country. People forgive and confide in those who are humble.|세 가지요. 첫째, 칭찬. 신중한 걸 자랑스러워하는 은행은 얼마나 신중한지 설명해요. 둘째, 순진한 질문. 어머, 살롱이 뭐예요? 어리석은 질문에는 똑똑한 대답이 돌아오죠. 셋째, 제 나라 흉을 봤어요. 사람은 겸손한 사람을 용서하고 속내를 털어놓거든요.
+NATE|And a fourth?|네 번째는요?
+OKOYE|A false statement. I said that no more than eleven clients may use the same pen. It was untrue. She corrected me, and the correction told me what the true rule was.|거짓 진술이요. 같은 펜을 쓰는 고객이 열한 명을 넘지 않는다고 했죠. 사실이 아니었는데 그녀가 바로잡아 주면서 진짜 규칙을 알려 줬어요.
+NATE|People can't resist correcting a mistake.|사람은 틀린 걸 바로잡고 싶은 충동을 못 참으니까요.
+OKOYE|It is the weakest muscle in the human body.|인체에서 가장 약한 근육이죠.
+NATE|The reception tonight. Is that wise?|오늘 저녁 리셉션은 괜찮을까요?
+OKOYE|Aubert may recognize you. He has a photograph of every American who has ever sat across from a Genevan banker.|오베르는 당신을 알아볼 수 있어요. 제네바 은행가와 마주 앉은 미국인 전원의 사진을 갖고 있을 거예요.
+NATE|I'll stay out.|전 빠지겠습니다.
+OKOYE|Yes. You will be in the van across the street with a thermos. I will take Sami as my companion.|네. 당신은 길 건너 승합차에서 보온병과 함께 계세요. 샘을 동반자로 데려갈게요.
+SCENE|The Aubert & Cie reception, the main hall. 8:15 p.m. Candlelight, a string quartet, two hundred guests in evening dress. Étienne Aubert, sixty-six, silver-haired in a perfect dinner jacket, with a gold watch chain, circulates with a glass he never drinks from. A tall assistant, Mathilde Cornu, walks half a step behind him with a notebook.|오베르 은행 리셉션, 중앙 홀. 저녁 8시 15분. 촛불, 현악 사중주, 야회복 차림의 손님 이백 명. 은발에 완벽한 디너 재킷, 금 시곗줄을 단 66세의 에티엔 오베르가 마시지 않는 잔을 든 채 돌아다닌다. 키 큰 비서 마틸드 코르뉘가 공책을 들고 반 걸음 뒤에서 걷는다.
+AUBERT|Dr. Eze. I am told you spent the morning with Dr. Imhof and did not once lose your temper. That is rare.|에제 박사님. 오전 내내 임호프 박사와 함께 계셨는데 한 번도 화를 내지 않으셨다던데요. 드문 일입니다.
+OKOYE|Dr. Imhof is the most patient woman in Geneva. Which, I am told, is a competitive field.|임호프 박사님은 제네바에서 가장 참을성 있는 분이에요. 경쟁이 치열한 분야라고 들었지만요.
+AUBERT|A good answer. You have visited Switzerland before?|좋은 대답이군요. 스위스는 전에 와 보셨습니까?
+OKOYE|Twice, for conferences. Never for a bank like yours.|두 번요, 학회 때문에요. 이런 은행은 처음이에요.
+AUBERT|Niger Delta Commercial. I took the liberty of making a call this afternoon. A very pleasant young woman answered on the third ring.|니제르 델타 상업은행. 오늘 오후에 제가 실례를 무릅쓰고 전화를 해 봤습니다. 아주 상냥한 젊은 아가씨가 세 번째 벨에 받더군요.
+OKOYE|Zainab. She is a treasure.|자이납이요. 보물 같은 사람이죠.
+AUBERT|She said you were in Switzerland and unreachable. I appreciate a bank that guards its people.|스위스에 계셔서 연락이 안 된다고 하더군요. 사람을 지키는 은행이 마음에 듭니다.
+MATHILDE|Monsieur, the Ambassador is waiting at the staircase.|회장님, 대사님이 계단에서 기다리십니다.
+AUBERT|One moment. Dr. Eze, you will find Switzerland is a country of two kinds of people. Those who remember and those who are remembered. I recommend you choose the first.|잠깐만. 에제 박사님, 스위스에는 두 종류 사람이 있습니다. 기억하는 사람과 기억되는 사람이죠. 첫 번째를 택하시길 권합니다.
+OKOYE|And which are you?|그럼 회장님은 어느 쪽이신가요?
+AUBERT|Both, Doctor. That is why I am the Chairman.|둘 다입니다, 박사님. 그래서 제가 회장이죠.
+SAMI|Dr. Eze, shall we find the buffet?|에제 박사님, 뷔페를 찾아볼까요?
+OKOYE|Yes. Quickly. My knees are very polite and they are about to buckle.|네. 빨리요. 제 무릎이 아주 예의 바르게 꺾이려고 해요.
+SCENE|The hotel suite, Geneva. 11:40 p.m. The window shows the lake's black glass. Okoye, in a hotel robe, kneels at the door with a penlight. Nate stands behind her, jacket on. A single human hair lies on the threshold carpet. It is not where she left it.|제네바 호텔 스위트룸. 밤 11시 40분. 창에는 호수의 검은 유리 같은 수면이 보인다. 호텔 가운 차림의 오코예가 펜라이트를 들고 문 앞에 무릎을 꿇고 있다. 재킷을 입은 네이트가 그 뒤에 서 있다. 문턱 카펫에 머리카락 한 올이 놓여 있다. 그녀가 놓았던 자리가 아니다.
+OKOYE|I placed it across the hinge at six o'clock. It was at the lower edge. It is now at the upper.|6시에 경첩 위로 걸쳐 놨어요. 아래쪽 가장자리에 있었는데 지금은 위쪽에 있어요.
+NATE|Somebody opened the door.|누가 문을 열었군요.
+OKOYE|Somebody who knew to put it back. Which is the other thing about a tamper indicator. It only works against amateurs.|다시 닫는 법을 아는 사람이요. 침입 감지 표시의 또 다른 면이죠. 아마추어에게만 통해요.
+NATE|They did not touch the laptop.|노트북은 건드리지 않았어요.
+OKOYE|Of course not. It's a blank laptop. Mine and Sami's real phones are with Sami, who is asleep in the next room with his shoes on.|물론이죠. 빈 노트북이니까요. 진짜 휴대폰은 옆방에서 신발을 신은 채 잠든 샘이 갖고 있고요.
+NATE|They searched for a second identity.|두 번째 신분을 찾으려 한 거예요.
+OKOYE|Which means Aubert does not trust me. Which is quite the compliment, in this city.|그러니 오베르는 저를 믿지 않는다는 뜻이죠. 이 도시에서는 꽤 칭찬이에요.
+NATE|It means we got what we came for and we are leaving tomorrow morning.|우리가 얻으러 온 걸 얻었고 내일 아침 떠난다는 뜻입니다.
+OKOYE|The Salon. The paper ledger. The key and its keeper.|살롱. 종이 장부. 열쇠와 그 지킴이.
+NATE|The keeper is Mathilde Cornu.|지킴이는 마틸드 코르뉘군요.
+OKOYE|You think?|그렇게 생각해요?
+NATE|She walked half a step behind him for two hours. The keeper always does. She has the notebook, and she keeps the key on a ribbon around her neck. I saw it when she bent for the Ambassador.|그녀는 두 시간 동안 그의 반 걸음 뒤를 걸었습니다. 지킴이는 늘 그렇죠. 공책을 들고 리본에 열쇠를 걸고 있었어요. 대사에게 몸을 숙일 때 봤습니다.
+OKOYE|Then we know where the paper lives.|그럼 종이가 어디 있는지 아는군요.
+NATE|And who we cannot approach. A woman like that does not sell. She is loyal because she has been chosen.|그리고 누구를 접근하면 안 되는지도요. 그런 여자는 팔리지 않아요. 선택받았기 때문에 충성하죠.
+OKOYE|Then we find the thing she loves more than being chosen.|그럼 선택받는 것보다 그녀가 더 사랑하는 걸 찾아야겠네요.
+NATE|Which is Ilse's department. She may know.|그건 일세의 영역이죠. 그녀가 알지도 모릅니다.
+E|pretext|가장(구실)|질문하는 이유를 그럴듯하게 설명하는 이야기.
+E|cover for status / cover for action|신분 위장·행동 위장|내가 누구인지와 왜 있는지의 위장.
+E|backstop|뒷받침(배경 조작)|위장 신분이 진짜처럼 확인되게 만든 장치.
+E|elicitation|유도 질문(정보 이끌어 내기)|자연스러운 대화로 정보를 얻는 기법.
+E|four-eyes principle|4인의 눈 원칙|두 사람이 승인해야 처리되는 규칙.
+E|correspondent account|환거래 계좌|한 은행이 다른 은행을 대신해 쓰는 계좌.
+E|tamper indicator|침입 감지 표시|누가 열거나 건드렸는지 알려 주는 표식.
+E|single point of contact|단일 연락 창구|한 명만 상대하는 접점.
+E|You wait for them to hand you the word.|그들이 단어를 건네줄 때까지 기다린다.|유도의 핵심은 인내라는 뜻.
+E|I took the liberty of...|제가 실례를 무릅쓰고...|정중하게 선행 행동을 알리는 표현.
+E|Skip the secret; ask for the procedure.|비밀 대신 절차를 묻는다.|민감하지 않은 질문으로 접근하는 요령.
+E|It only works against amateurs.|아마추어에게만 통한다.|전문가에게는 의미 없는 방어 수단이라는 말.

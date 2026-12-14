@@ -1,0 +1,120 @@
+TITLE|Cutout|연락책
+SCENE|The U.S. Embassy, Vienna, Brandvold's office. Monday, November 17, 9:00 a.m. A whiteboard with a hand-drawn grid, four boxes in a row labeled P, A, C, E. Brandvold stands with a marker. Nate sits with his feet on a stool. Priya, arrived on the early flight, has a paper cup and a travel pillow still around her neck.|빈 미국 대사관, 브란볼드의 사무실. 11월 17일 월요일 아침 9시. 손으로 그린 칸이 있는 화이트보드에 P, A, C, E라고 적힌 상자 네 개가 나란히 있다. 브란볼드가 마커를 들고 서 있다. 네이트가 발을 의자에 올리고 앉아 있다. 아침 비행기로 도착한 프리야가 종이컵을 들고 목 베개를 아직 두르고 있다.
+BRANDVOLD|We now have a source who is being watched by a private firm and who sits inside the best-guarded filing room in Europe. How do we talk to her?|이제 사설 업체가 감시하고 유럽에서 가장 경비가 삼엄한 서류실 안에 있는 정보원이 생겼어요. 어떻게 대화합니까?
+PRIYA|With four plans, not one. If the first fails, the second takes over without anyone having to decide.|계획 하나가 아니라 네 개로요. 첫 번째가 실패하면 아무도 결정할 필요 없이 두 번째가 이어받게 하죠.
+BRANDVOLD|PACE. Primary, alternate, contingency, emergency. Each one uses a different method and a different place.|PACE예요. 주, 보조, 비상 대비, 긴급. 각각 방법도 장소도 다릅니다.
+NATE|The primary is the one we use every day. It has to be boring.|주 방식은 매일 쓰는 거니 지루해야 합니다.
+BRANDVOLD|Which is why I propose a signal site. A mark in a public place that tells her, yes, I need you, or no, nothing today.|그래서 신호 장소를 제안합니다. 공공장소에 표시를 해 두고 그녀에게 필요하다, 오늘은 아무것도 없다를 알리는 거죠.
+PRIYA|Not chalk. Chalk is for movies. Something that belongs there. A bicycle rack at the tram stop on Schottenring. A red ribbon on the second bar means, meet me. Nothing means, not today.|분필은 안 돼요. 분필은 영화에서나 쓰죠. 그곳에 원래 있을 법한 걸로요. 쇼텐링 트램 정류장 자전거 거치대. 두 번째 막대에 붉은 리본이 있으면 만나자, 아무것도 없으면 오늘은 아님.
+NATE|And she looks at it on her way to work. She doesn't even have to stop.|그리고 그녀는 출근길에 그걸 봅니다. 멈출 필요도 없어요.
+BRANDVOLD|Alternate. A dead drop. A place where she leaves something and I collect it, with no meeting.|보조. 비밀 수수 장소예요. 그녀가 물건을 두고 가면 제가 만나지 않고 가져옵니다.
+PRIYA|The National Library. She borrows a book, puts a folded note in chapter nine, and returns it. Someone else borrows it the next day.|국립도서관. 그녀가 책을 빌려 아홉 번째 장에 쪽지를 끼우고 반납해요. 다음 날 다른 사람이 그 책을 빌립니다.
+BRANDVOLD|Contingency. Face to face, at a time and place agreed in advance, only if the first two are broken.|비상 대비. 대면이에요. 미리 정한 시간과 장소에서, 앞의 둘이 깨졌을 때만요.
+NATE|And emergency?|긴급은요?
+BRANDVOLD|A single telephone number. She calls, says a sentence about the weather, and hangs up. If she says rain, she is in danger. If she says sunshine, she is safe but wants to leave.|전화번호 하나요. 그녀가 걸어서 날씨에 대한 문장을 말하고 끊습니다. 비가 온다고 하면 위험, 해가 뜬다고 하면 안전하지만 떠나고 싶다는 뜻이에요.
+PRIYA|We need a duress signal as well. Something she does if someone is standing next to her.|협박 신호도 필요해요. 곁에 누가 서 있을 때 할 수 있는 동작요.
+NATE|Touch her scarf. A woman touching a scarf is nobody's emergency.|스카프를 만지는 겁니다. 스카프를 만지는 여자는 누구에게도 비상이 아니죠.
+BRANDVOLD|There is one more thing. We do not do this alone. I want a cutout.|한 가지 더 있어요. 우리끼리만 하지 않습니다. 연락책을 쓰겠어요.
+NATE|A person between us and her.|우리와 그녀 사이에 낀 사람이요.
+BRANDVOLD|Who knows both of us a little, neither of us fully, and who is so ordinary that nobody would ever ask her a question.|우리 둘을 조금씩만 알고 누구도 완전히는 모르면서, 아무도 그 사람에게 질문하지 않을 만큼 평범한 사람이죠.
+NATE|I know exactly who.|딱 한 사람 알고 있습니다.
+SCENE|The Pension Weiss, Ottakring. 12:15 p.m. A narrow house with geraniums on the sills and a brass bell above the door. In the warm kitchen, Frau Weiss, seventy-four, in a flowered apron, rolls dumpling dough on a floured board. A black cat sleeps on the radiator. Nate sits at the scrubbed table with a cup of coffee he has not touched.|오타크링의 바이스 하숙집. 낮 12시 15분. 창턱에 제라늄이 놓이고 문 위에 놋쇠 종이 달린 좁은 집. 따뜻한 부엌에서 74세의 바이스 부인이 꽃무늬 앞치마를 두르고 밀가루 뿌린 판 위에서 경단 반죽을 민다. 검은 고양이가 라디에이터 위에서 잠들어 있다. 네이트가 건드리지 않은 커피잔을 앞에 두고 깨끗이 닦인 식탁에 앉아 있다.
+FRAU WEISS|You look thin, Herr Whitlock. You are eating badly. Men in your trade always eat badly.|휘틀록 씨, 말랐군. 잘 못 먹고 있어. 당신 직업 남자들은 늘 못 먹지.
+NATE|I came to ask you for a favor, Frau Weiss.|부탁이 있어서 왔습니다, 바이스 부인.
+FRAU WEISS|Of course. The last time, it was a boy and his mother. The time before that, a Russian with a limp. What is it this time?|그렇겠지. 지난번엔 아이와 엄마였고 그 전엔 다리를 저는 러시아 사람이었지. 이번엔 뭔가?
+NATE|A woman. She works at a bank. She is afraid, and she is brave, and she does not know yet how to be both. I need someone she can leave a note with.|여자 한 분입니다. 은행에서 일해요. 두려워하면서도 용감한데 둘 다 되는 법을 아직 몰라요. 그녀가 쪽지를 맡길 사람이 필요합니다.
+FRAU WEISS|A note. Where?|쪽지요. 어디에?
+NATE|Here. In the pantry, inside a tin of coffee. She comes every Thursday for breakfast. She says to you, a poached egg, and you say, the eggs are fresh today.|여기요. 식료품 저장실의 커피 깡통 안에. 그녀가 목요일마다 아침을 먹으러 옵니다. 그녀가 수란을 달라고 하면 당신이 오늘 달걀이 싱싱하다고 하세요.
+FRAU WEISS|And that is the whole thing?|그게 전부인가?
+NATE|That is the whole thing. You never read the note. You never ask what it says. If anyone asks, she is a lodger who likes her eggs.|그게 전부입니다. 쪽지는 읽지 마세요. 뭐라고 쓰였는지 묻지도 마시고요. 누가 물으면 달걀을 좋아하는 하숙객입니다.
+FRAU WEISS|In 1971 I fed a Czech colonel who was crossing the border. In 1985, two Poles. You are not the first to ask me to be a pantry.|1971년엔 국경을 넘던 체코 대령을 먹였어. 1985년엔 폴란드 사람 둘. 날 식료품 저장실로 쓰자는 사람이 당신이 처음은 아니야.
+NATE|I know. That is why I came to you.|압니다. 그래서 찾아온 겁니다.
+FRAU WEISS|Why not a young person? A pretty girl from the embassy?|왜 젊은 사람은 안 되나? 대사관의 예쁜 아가씨는?
+NATE|A young person is watched. A pretty girl is noticed. An old woman with a pantry is part of the furniture.|젊은 사람은 감시당하고 예쁜 아가씨는 눈에 띕니다. 식료품 저장실을 가진 노부인은 가구의 일부죠.
+FRAU WEISS|Furniture. You have no idea how rarely I am called that.|가구라니. 그런 소리 듣는 게 얼마나 드문지 모를 거야.
+NATE|I meant it as the highest praise.|최고의 찬사로 한 말입니다.
+FRAU WEISS|I know. I am teasing. I will do it on one condition.|알아. 놀린 거야. 한 가지 조건으로 하지.
+NATE|Name it.|말씀하세요.
+FRAU WEISS|You eat. Every time you come to my kitchen, you eat a full plate. Not a cracker. A plate.|먹는 거야. 내 부엌에 올 때마다 접시를 비우게. 크래커 말고 한 접시.
+NATE|That's the easiest condition I've ever accepted.|제가 받아들인 조건 중 가장 쉽네요.
+FRAU WEISS|Then it is agreed. Now, let me tell you what you do not know about being a cutout. It is not a favor. It is a vow. Once the note is in my tin, it belongs to the tin. If the police come, I know nothing. If you come, I know nothing. Only she comes, and only on Thursday.|그럼 정해졌네. 이제 연락책이 뭔지 당신이 모르는 걸 알려 주지. 호의가 아니라 서약이야. 쪽지가 내 깡통에 들어가면 깡통 것이 돼. 경찰이 와도 난 몰라. 당신이 와도 몰라. 그 사람만 와, 목요일에만.
+NATE|That is the best definition I've ever heard.|제가 들은 최고의 정의입니다.
+FRAU WEISS|I have had fifty years to polish it. Now come, stir this pot, or you will be useless.|50년 동안 다듬은 거지. 자, 이 솥을 저어. 아니면 아무 쓸모가 없어.
+SCENE|The Naturhistorisches Museum, Vienna. Wednesday, November 19, 2:00 p.m. A cathedral of stone and glass with a ceiling painted in gold. Priya and Ilse stand in front of the skeleton of a giant ground sloth, as tourists stream past. Priya wears a museum badge on a lanyard and holds a guidebook.|빈 자연사박물관. 11월 19일 수요일 오후 2시. 금빛으로 칠한 천장이 있는 돌과 유리의 대성당 같은 건물. 프리야와 일세가 거대한 땅늘보 골격 앞에 서 있고 관광객들이 줄지어 지나간다. 프리야가 목걸이 줄에 박물관 명찰을 걸고 안내서를 들고 있다.
+PRIYA|You don't look at me. You look at the sloth. We are two strangers with a mutual interest in extinct animals.|저를 보지 마세요. 땅늘보를 보세요. 우리는 멸종 동물에 공통 관심이 있는 모르는 사람 둘이에요.
+ILSE|I do not know anything about sloths.|땅늘보에 대해선 아는 게 없는데요.
+PRIYA|Neither do I. It makes the conversation easier.|저도요. 그러면 대화가 쉬워지죠.
+ILSE|You are the one who looked at the page.|그 종이를 본 사람이 당신이군요.
+PRIYA|I am the one who looked at the numbers. The man who talked to you is the one who looks at people.|저는 숫자를 본 사람이고, 당신과 얘기한 사람은 사람을 보는 사람이에요.
+ILSE|You are afraid. I can hear it.|당신도 두려워하는군요. 목소리에서 들려요.
+PRIYA|Excuse me?|네?
+ILSE|Your voice is steady but your hands are moving the guidebook around. I have watched very frightened people at the bank. They hold paper.|목소리는 일정한데 손이 안내서를 계속 움직여요. 은행에서 아주 겁먹은 사람들을 봐 왔어요. 그들은 종이를 쥐죠.
+PRIYA|I'm trained to sit in a basement. This is above my pay grade.|저는 지하실에 앉아 있도록 훈련받았어요. 이건 제 급여 수준을 넘어요.
+ILSE|Then we are the same. I am trained to sit in a basement too. Mine just has a better view.|그럼 우리는 같네요. 저도 지하실에 앉도록 훈련받았거든요. 제 쪽이 전망이 조금 나을 뿐.
+PRIYA|Let me teach you three things. The signal. A red ribbon on the second bar of the bicycle rack at Schottenring. You look at it on your way in. If it is there, you do not stop, you do not smile, you do not touch it.|세 가지를 알려 드릴게요. 신호요. 쇼텐링 자전거 거치대 두 번째 막대의 붉은 리본이에요. 출근길에 보세요. 있으면 멈추지 말고 웃지 말고 만지지도 마세요.
+ILSE|And I come where?|그럼 저는 어디로 가나요?
+PRIYA|Thursday, the Pension Weiss. You have breakfast. You leave a note in the coffee tin in the pantry.|목요일에 바이스 하숙집으로요. 아침을 드시고 식료품 저장실의 커피 깡통에 쪽지를 두세요.
+ILSE|A pension. A tin. It sounds like my grandmother's house.|하숙집에 깡통이라니. 할머니 집 같네요.
+PRIYA|That is why it will work. Second thing. The duress signal.|그래서 통할 거예요. 두 번째. 협박 신호.
+ILSE|Duress.|협박.
+PRIYA|If anyone is standing next to you and you cannot speak freely, you touch your scarf. Just once.|옆에 누가 서 있어 자유롭게 말하지 못할 때는 스카프를 한 번만 만지세요.
+ILSE|That is all?|그게 전부예요?
+PRIYA|That's all. And we understand, and we stop.|그게 전부예요. 그럼 우리가 이해하고 멈춥니다.
+ILSE|And the third thing?|세 번째는요?
+PRIYA|If you ever say the word rain on a telephone, we come for you. Within twenty-four hours.|전화로 비라는 단어를 말하면 우리가 데리러 갑니다. 24시간 안에요.
+ILSE|Rain.|비.
+PRIYA|And sunshine means, you are safe but you want to leave.|그리고 해라는 말은 안전하지만 떠나고 싶다는 뜻이에요.
+ILSE|That is a very cheerful system for something so terrible.|그렇게 끔찍한 일치고는 아주 명랑한 체계네요.
+PRIYA|Most things that save your life are cheerful. They have to be. Otherwise nobody remembers them.|생명을 구하는 건 대개 명랑해요. 그래야 하죠. 아니면 아무도 기억하지 못하니까요.
+SCENE|The Naschmarkt, Vienna. Saturday, November 22, 11:10 a.m. A crowded Saturday market, stalls of olives, pickles, spices, sausages. Ilse walks slowly with a canvas bag, a crocheted scarf at her neck. Nate, in a tweed cap, drifts through the crowd forty meters behind. Cho and Lenka spread out among the stalls.|빈 나슈마르크트. 11월 22일 토요일 오전 11시 10분. 북적이는 토요일 장터, 올리브와 피클과 향신료와 소시지 가판대. 일세가 캔버스 가방을 들고 크로셰 목도리를 두르고 천천히 걷는다. 트위드 모자를 쓴 네이트가 40미터 뒤에서 인파 사이를 떠다닌다. 조와 렌카가 가판대 사이에 흩어져 있다.
+LENKA|Subject entering the north end. No tail. I have six people within thirty meters, none familiar.|대상 북쪽 입구 진입. 미행 없음. 30미터 안에 여섯 명, 아는 얼굴 없습니다.
+CHO|Same here. Quiet.|저도 같습니다. 조용해요.
+NATE|Hold. I am going to pass her at the olive stand. It will take half a second. No eye contact.|대기하세요. 올리브 가판대에서 그녀를 스쳐 지나갈 겁니다. 반 초면 끝나요. 눈은 마주치지 않습니다.
+LENKA|The man in the green jacket is back. Third stall from the corner, looking at pickles.|초록 재킷 남자가 돌아왔어요. 모퉁이에서 세 번째 가판대, 피클을 보고 있습니다.
+NATE|The man from the Kärntner Strasse?|케른트너 슈트라세의 그 남자?
+LENKA|The same jacket.|같은 재킷입니다.
+NATE|Hold. Ilse. Did she see him?|대기. 일세, 그를 봤습니까?
+CHO|She has stopped at the olives. She is touching her scarf.|올리브 가판대에 멈췄습니다. 스카프를 만지고 있어요.
+NATE|The abort signal. Good girl. Lenka, cancel the pass. Everyone walk away as normal.|중단 신호군요. 잘했어요. 렌카, 접선 취소. 모두 평소처럼 걸어 나가세요.
+LENKA|The man in green is following her toward the exit.|초록 재킷이 그녀를 따라 출구로 갑니다.
+NATE|Then she takes the tram and goes home. Cho, tail him. Do not engage.|그럼 그녀는 트램을 타고 집에 갑니다. 조, 그를 따라가요. 접촉하지는 마세요.
+CHO|He's buying a coffee. Now he's reading a newspaper.|커피를 사네요. 이제 신문을 읽습니다.
+NATE|He was never following her. He was drinking coffee. Or he was following her, and now he knows we were there.|그는 그녀를 따라간 게 아니었군요. 커피를 마시고 있었어요. 아니면 따라갔고 이제 우리가 거기 있었다는 걸 압니다.
+LENKA|How do we know which?|어느 쪽인지 어떻게 알죠?
+NATE|We don't. That's why the abort signal exists. It prevents the question from ever being answered the hard way.|모릅니다. 그래서 중단 신호가 있는 거예요. 어려운 방식으로 질문의 답을 알게 되는 일을 막아 주죠.
+SCENE|Pension Weiss, the kitchen. Thursday, November 27, 7:45 a.m. Steam from a pot of tea, the radio playing a waltz, the cat on the windowsill. Ilse, in her gray coat, sits at the scrubbed table with a poached egg she is not eating. Frau Weiss butters toast at the counter with her back to her.|바이스 하숙집 부엌. 11월 27일 목요일 아침 7시 45분. 찻주전자의 김, 왈츠를 트는 라디오, 창턱의 고양이. 회색 코트 차림의 일세가 먹지 않는 수란을 앞에 두고 깨끗이 닦인 식탁에 앉아 있다. 바이스 부인은 등을 돌린 채 조리대에서 토스트에 버터를 바른다.
+FRAU WEISS|The eggs are fresh today.|오늘 달걀이 싱싱하군요.
+ILSE|Thank you. I will have another cup of tea.|고마워요. 차 한 잔 더 주세요.
+FRAU WEISS|I put a little honey. You are too thin.|꿀을 조금 넣었어요. 너무 말랐네.
+ILSE|Everyone says so. Frau Weiss, I would like to leave something. In a tin.|다들 그렇게 말해요. 바이스 부인, 맡기고 싶은 게 있어요. 깡통에요.
+FRAU WEISS|I know nothing about tins. The pantry is on your left.|저는 깡통에 대해 아무것도 몰라요. 식료품 저장실은 왼쪽이에요.
+ILSE|Thank you.|고마워요.
+FRAU WEISS|And take a roll for your lunch. Two. A woman who works at a bank should always have a second roll.|점심으로 롤빵도 가져가요. 두 개. 은행 다니는 여자는 늘 롤빵을 하나 더 가져야 하죠.
+ILSE|Why a second?|왜 하나 더요?
+FRAU WEISS|In case somebody is hungry.|누군가 배고플 때를 대비해서.
+SCENE|Vienna Station, a secure room. 9:30 a.m. The cutout tin sits on the table, coffee smell rising from it. Nate opens it with gloved fingers. Beneath the paper filter lies a folded sheet in careful, upright handwriting. Priya photographs it. Brandvold reads over her shoulder.|빈 지부 보안실. 오전 9시 30분. 연락책의 깡통이 탁자에 놓여 커피 냄새가 피어오른다. 네이트가 장갑 낀 손가락으로 연다. 종이 필터 아래에 반듯한 필체의 접힌 종이가 있다. 프리야가 사진을 찍는다. 브란볼드가 어깨너머로 읽는다.
+NATE|It's from Ilse. Short.|일세가 쓴 겁니다. 짧아요.
+BRANDVOLD|Read it.|읽어 봐요.
+NATE|The Chairman's assistant, Mathilde Cornu, eats lunch alone every Thursday on a bench in the Parc des Bastions. She feeds sparrows from a paper bag. She has no other habit. She has been with the bank for twenty-two years and has never been named in an annual report.|회장 비서 마틸드 코르뉘는 목요일마다 바스티옹 공원 벤치에서 혼자 점심을 먹는다. 종이봉투에서 참새에게 모이를 준다. 다른 습관은 없다. 은행에서 22년째지만 연차 보고서에 이름이 한 번도 나온 적이 없다.
+PRIYA|That's the first soft spot we have.|첫 번째 약점이네요.
+NATE|It's not a weakness. It's a sadness. I have never been able to use those cleanly.|약점이 아니라 슬픔이에요. 그걸 깔끔하게 이용한 적은 없습니다.
+BRANDVOLD|There is a second note. Smaller.|두 번째 쪽지도 있어요. 더 작은 거요.
+NATE|Herr Lutz has told the Treasury staff that every employee will undergo a compliance interview before the holidays. December fifth. All of them.|루츠 씨가 자금부 전 직원이 연휴 전에 컴플라이언스 면담을 받는다고 알렸다. 12월 5일. 전원이.
+PRIYA|Interview. Does that include a polygraph?|면담이라니. 거짓말탐지기도 포함되나요?
+NATE|She doesn't say. A routine interview, in the week of the financial close, is when a bank is looking for a leak.|그녀는 말하지 않았어요. 결산 주간의 정례 면담은 은행이 유출자를 찾을 때입니다.
+BRANDVOLD|Then we have eight days.|그럼 8일 남았네요.
+NATE|Eight days to decide whether she stays or whether she goes.|그녀가 남을지 떠날지 결정할 시간이 8일입니다.
+PRIYA|And what does she want?|그녀는 뭘 원하죠?
+NATE|She hasn't asked. That's the problem. People who don't ask are the ones who are about to leave.|묻지 않았어요. 그게 문제입니다. 묻지 않는 사람이 떠나려는 사람이에요.
+E|PACE (primary, alternate, contingency, emergency)|PACE(주·보조·비상 대비·긴급)|통신 수단을 네 단계로 겹쳐 두는 계획.
+E|signal site|신호 장소|표식으로 의사를 전하는 공공 장소.
+E|dead drop|비밀 수수 장소|만나지 않고 물건을 주고받는 장소.
+E|cutout|연락책|두 사람이 서로 직접 알지 않도록 끼는 중간인.
+E|duress signal|협박 신호|위협받는 상황을 몰래 알리는 약속된 동작.
+E|abort signal|중단 신호|작전을 즉시 멈추라는 약속된 표시.
+E|brush pass|접선 스침|스치며 물건을 건네는 방법.
+E|above my pay grade|제 급여 수준을 넘는|내가 감당할 범위가 아니라는 가벼운 표현.
+E|part of the furniture|가구의 일부|눈에 띄지 않고 익숙해서 신경 쓰이지 않는 존재.
+E|It is not a favor. It is a vow.|호의가 아니라 서약이다.|연락책의 비밀 의무를 강조하는 말.
+E|A woman touching a scarf is nobody's emergency.|스카프를 만지는 여자는 누구의 비상도 아니다.|평범해 보이는 몸짓이 가장 좋은 신호.
+E|in case somebody is hungry|누군가 배고플 때를 대비해서|평범한 말에 담은 배려의 표현.

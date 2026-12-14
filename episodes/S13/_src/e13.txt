@@ -1,0 +1,125 @@
+TITLE|Markup|수정 심사
+SCENE|The Hart Senate Office Building, Washington. Tuesday, March 17, 8:30 a.m. A marble atrium with a vast black mobile. Staff in lanyards stream toward the elevators. In the cafeteria alcove, Nate sits at a small table with a coffee. Opposite him is Senator Elena Alvarez, fifty-two, a former federal prosecutor, in a charcoal suit, a stack of folders at her elbow.|워싱턴 하트 상원 의원회관. 3월 17일 화요일 오전 8시 30분. 거대한 검은 모빌이 걸린 대리석 중앙홀. 목걸이 신분증을 단 직원들이 엘리베이터로 몰려간다. 카페테리아 구석 작은 탁자에 네이트가 커피를 두고 앉아 있다. 맞은편에는 52세의 전직 연방검사 엘레나 알바레스 상원의원이 목탄색 정장을 입고 팔꿈치 옆에 서류철 더미를 놓고 앉아 있다.
+ALVAREZ|Mr. Whitlock. I read in the paper that you were a criminal. Then I read in the same paper that you weren't. Which should I believe?|휘틀록 씨. 신문에서 당신이 범죄자라고 읽었어요. 같은 신문에서 아니라고도 읽었고요. 어느 쪽을 믿어야 하죠?
+NATE|The second one. It had a better source.|두 번째요. 출처가 더 나았어요.
+ALVAREZ|Calloway cleared you yesterday. I've seen the letter. So I can have this coffee with you without a staff lawyer.|캘러웨이가 어제 당신 혐의를 풀었어요. 편지를 봤고요. 그러니 참모 변호사 없이 이 커피를 마셔도 되죠.
+NATE|Thank you for coming.|와 주셔서 감사합니다.
+ALVAREZ|You said you wanted to talk about the markup. The committee meets next Wednesday. Let me tell you the count. Fifteen members. We need eight. I have six, I think. Tarrant has seven.|마크업 얘기를 하고 싶다고 했죠. 위원회는 다음 주 수요일에 열려요. 표를 알려 줄게요. 위원 15명, 필요한 건 8표. 제 쪽이 여섯, 태런트 쪽이 일곱일 거예요.
+NATE|Tarrant's with the bill.|태런트는 법안 찬성이죠.
+ALVAREZ|Tarrant is with the bill the way a man is with his wife at a party. She will say the words. But the text that will go to the floor has a clause I don't like. Section seven, paragraph c.|태런트는 파티에서 아내와 함께 있는 남자처럼 법안과 함께 있어요. 말은 하겠죠. 하지만 본회의로 가는 문안에 마음에 안 드는 조항이 있어요. 7조 c항.
+NATE|The exemption for "operational cover arrangements."|"작전상 위장 약정"에 대한 예외 조항이군요.
+ALVAREZ|You've read it. "Nothing in this Act shall apply to a title held in the course of a lawful classified activity." It sounds sensible. And it is a hole large enough to drive a bank through.|읽으셨네요. "이 법의 어떤 것도 합법적 비밀 활동 중에 보유한 직함에는 적용되지 않는다." 합리적으로 들리지만 은행 한 채가 지나갈 만큼 큰 구멍이에요.
+NATE|Who wrote it?|누가 썼습니까?
+ALVAREZ|Tarrant's staff director. Gordon Pell. He told me it was "technical language to avoid compromising sources." I've been a prosecutor for twenty years. When a man says "technical," he is hiding a tool.|태런트의 사무처장 고든 펠이요. "정보원을 위태롭게 하지 않으려는 기술적 문구"라고 하더군요. 검사 20년 하면, 누가 "기술적"이라고 하면 도구를 숨기는 거예요.
+NATE|I can't tell you why he'd want the hole. Not yet. But I can tell you it isn't a mistake.|왜 구멍을 원하는지는 아직 말씀드릴 수 없어요. 하지만 실수가 아니라는 건 말할 수 있습니다.
+ALVAREZ|I'm not asking you for a name. I'm a lawyer. I don't do sentences that begin "I think." I do votes.|이름을 묻는 게 아닙니다. 저는 변호사예요. "제 생각엔"으로 시작하는 문장은 안 해요. 표를 얻죠.
+SCENE|A corridor on the second floor of the Hart Building. 9:40 a.m. A line of tall doors, plaques with senators' names. A long gray hallway where lobbyists in good suits lean against the walls with their phones. Nate and Priya walk down it, two civilians among hundreds. A tall man in a camel coat steps out of the crowd.|하트 의원회관 2층 복도. 오전 9시 40분. 상원의원 이름 명패가 달린 높은 문들이 늘어선 긴 회색 복도. 좋은 정장의 로비스트들이 휴대폰을 들고 벽에 기대 있다. 네이트와 프리야가 수백 명 사이를 평범한 시민처럼 걷는다. 낙타색 코트를 입은 키 큰 남자가 인파에서 나온다.
+DANNER|Nate Whitlock. Gus Danner, Strand Aerospace Government Relations. We haven't met. I wanted to say how sorry I was about that nonsense in the paper.|네이트 휘틀록. 거스 대너, 스트랜드 항공 대관 담당입니다. 처음 뵙죠. 신문에 난 그 어이없는 일에 대해 안타깝다는 말씀을 드리고 싶었어요.
+NATE|Thank you. You are very kind.|감사합니다. 아주 친절하시네요.
+DANNER|It's what we do on the Hill. We're kind to everyone who might be useful.|이 바닥에서 하는 일이죠. 쓸모 있을 사람에게는 모두 친절합니다.
+NATE|And I might be?|제가 그럴 수 있나요?
+DANNER|You're a man with a lot of friends in the intelligence community. And you've been seen talking to Senator Alvarez. I only wonder what a man like you finds so interesting about the committee's work.|정보 공동체에 친구가 많은 분이죠. 알바레스 의원과 얘기하는 모습도 보였고요. 당신 같은 분이 위원회 일에서 뭐가 그리 흥미로운지 궁금할 뿐입니다.
+NATE|Oh, I'm interested in everything. I'm told I'm very boring.|전 다 흥미로워요. 아주 지루한 사람이라고들 하죠.
+DANNER|(a short laugh) I'd heard that. Well. If you need anything. A coffee, a lunch, a seat on a flight. My card.|(짧게 웃으며) 들었어요. 필요하시면 뭐든지요. 커피, 점심, 비행기 좌석. 제 명함입니다.
+NATE|I'll keep it.|간직하겠습니다.
+DANNER|Do. Good luck on Wednesday.|그러세요. 수요일에 행운을 빕니다.
+PRIYA|(when he's gone) He knew the date. The hearing isn't on the public calendar.|(그가 떠나자) 날짜를 알고 있어요. 청문회는 공개 일정에 없는데요.
+NATE|It's on the committee's internal schedule. Which is kept by the staff director.|위원회 내부 일정에 있죠. 그 일정은 사무처장이 관리하고요.
+PRIYA|And he was waiting by this door. He didn't ask for a meeting. He waited.|그리고 이 문 옆에서 기다리고 있었어요. 면담을 요청하지 않고 기다렸죠.
+NATE|A lobbyist who waits has been told where you'll be.|기다리는 로비스트는 당신이 어디 있을지 들은 겁니다.
+SCENE|A suburban kitchen in Arlington, Virginia. Sunday, March 22, 9:00 p.m. A small, bright kitchen with a framed photograph of a sailboat. Senator Margaret Tarrant, sixty-eight, in a cardigan and slippers, fills two mugs from a teapot. Her husband's reading glasses lie on the counter. Nate sits at the table. They are alone.|버지니아 알링턴의 교외 주택 부엌. 3월 22일 일요일 밤 9시. 요트 사진 액자가 걸린 작고 밝은 부엌. 68세의 마거릿 태런트 상원의원이 카디건과 슬리퍼 차림으로 찻주전자에서 머그 두 개를 채운다. 남편의 독서 안경이 조리대에 놓여 있다. 네이트가 식탁에 앉아 있다. 둘뿐이다.
+TARRANT|I am not supposed to be talking to you without counsel. Neither are you. So we'll pretend it's a neighbor's visit.|변호인 없이 당신과 얘기하면 안 돼요. 당신도 마찬가지고요. 이웃이 놀러 온 걸로 합시다.
+NATE|Thank you, Senator.|감사합니다, 의원님.
+TARRANT|What do you want?|원하는 게 뭡니까?
+NATE|I want you to look at one paragraph. Not tonight. Tomorrow, at the markup. Section seven, paragraph c. And I want you to ask, before you vote, who first proposed it.|한 문단만 봐 주세요. 오늘 밤이 아니라 내일 심사 때요. 7조 c항요. 투표 전에 누가 처음 제안했는지 물어봐 주세요.
+TARRANT|My staff director proposed it. Gordon.|사무처장이 제안했어요. 고든이요.
+NATE|And who proposed it to him?|그럼 누가 그에게 제안했죠?
+TARRANT|(very still) Gordon has been with me for eleven years. He wrote my first speech on the floor. He knows my husband's allergies.|(아주 가만히) 고든은 11년간 저와 있었어요. 제 첫 본회의 연설을 썼고 남편의 알레르기도 알아요.
+NATE|I know. That's why I'm asking you to look at the paragraph, not at him.|알아요. 그래서 그가 아니라 문단을 봐 달라는 겁니다.
+TARRANT|You're telling me to be suspicious of the man who knows me best.|저를 가장 잘 아는 사람을 의심하라는 거군요.
+NATE|I'm telling you the paragraph has more friends than it should.|그 문단에 친구가 너무 많다는 겁니다.
+TARRANT|Do you have proof?|증거가 있습니까?
+NATE|Not that I can show you tonight. I have something else. A small test you can run yourself. You have a markup coming. Tell Gordon, and only Gordon, that you intend to take up paragraph c last, after the amendments to section four. Tell no one else. Then watch who is ready for it.|오늘 밤 보여 드릴 건 없어요. 다른 게 있습니다. 직접 해 볼 수 있는 작은 시험요. 심사가 곧 있죠. 고든에게만, 오직 고든에게만 c항을 4조 수정안 뒤 마지막에 다루겠다고 말하세요. 다른 누구에게도 말하지 말고요. 그리고 누가 대비하고 있는지 보세요.
+TARRANT|A test. A canary.|시험. 카나리아로군요.
+NATE|You know the word.|그 말을 아시는군요.
+TARRANT|Senator Tarrant has been in the room when seven Directors of Central Intelligence were sworn in. I know every word you people use. I just never thought you'd use one on me.|태런트 의원은 중앙정보국장 일곱 명이 선서하는 자리에 있었어요. 당신들이 쓰는 말은 다 알아요. 저에게 쓸 줄은 몰랐을 뿐이죠.
+NATE|It's not on you. It's for you.|당신에게 쓰는 게 아니라 당신을 위한 거예요.
+TARRANT|(after a pause) I will do it. And Mr. Whitlock. If it comes back clean, you'll apologize to him in my kitchen.|(잠시 뒤) 해 보죠. 그리고 휘틀록 씨. 깨끗하게 나오면 우리 부엌에서 그에게 사과하세요.
+NATE|If it comes back clean, I'll do it on my knees.|깨끗하게 나오면 무릎 꿇고 하겠습니다.
+SCENE|A US Marshals Service safe site outside Washington. Monday, March 23, 2:00 p.m. A plain brick building in a business park, a camera over the door, a parking lot with six identical white sedans. In a windowless interview room, Ilse sits in a chair with her hands in her lap. Across from her are Deputy U.S. Marshal Dwight Carver, forties, soft-spoken, in a rumpled suit, and Reyes with a legal pad. Nate stands by the wall.|워싱턴 외곽 연방 보안관국 안전 시설. 3월 23일 월요일 오후 2시. 업무 단지 안 평범한 벽돌 건물, 문 위 카메라, 똑같은 흰색 세단 여섯 대가 선 주차장. 창 없는 면담실에서 일세가 무릎에 두 손을 얹고 의자에 앉아 있다. 맞은편에 40대의 부드러운 말투에 구겨진 정장을 입은 드와이트 카버 연방 보안관보와 메모지를 든 레예스가 있다. 네이트는 벽가에 서 있다.
+CARVER|Frau Rainer, I want to be plain. The program I'm about to describe is a one-way door. Once you go through it, there is no coming back to Vienna, or to your name, or to the people who know it.|라이너 씨, 분명히 말씀드리겠습니다. 제가 설명할 프로그램은 일방통행 문이에요. 한번 들어가면 빈으로도, 당신 이름으로도, 그 이름을 아는 사람들에게도 돌아올 수 없습니다.
+ILSE|And my mother?|어머니는요?
+CARVER|Your mother goes with you. She'll have a new name and a new medical record. A nursing facility in a small town. A woman named Mrs. Weber, sixty-nine. Her daughter, Mrs. Weber's niece, visits on Sundays.|어머니는 함께 가십니다. 새 이름과 새 진료 기록을 받고 작은 도시의 요양 시설에 계실 거예요. 예순아홉 살 웨버 부인으로요. 딸은 웨버 부인의 조카가 되어 일요일마다 찾아오고요.
+ILSE|Her niece. Not her daughter.|조카. 딸이 아니라.
+CARVER|It's safer. Someone looking for a daughter won't ask about a niece.|더 안전해요. 딸을 찾는 사람은 조카를 묻지 않아요.
+ILSE|She won't know the difference.|엄마는 차이를 모를 거예요.
+CARVER|No. But you will.|모르죠. 하지만 당신은 알아요.
+REYES|Frau Rainer, we need your testimony on one point. The Salon is real. The paper ledger is real, because you saw it. That is a fact only you can state under oath.|라이너 씨, 한 가지에 증언이 필요합니다. 살롱은 실재하고 종이 장부도 실재해요. 당신이 봤으니까요. 선서하고 말할 수 있는 건 당신뿐입니다.
+ILSE|And after I say it?|말한 뒤에는요?
+REYES|You give your testimony in a closed session. Behind a screen. Your voice altered. A transcript with your name removed. After that, Mr. Carver takes you to a new life.|비공개 세션에서 증언하게 됩니다. 가림막 뒤에서 목소리를 변조하고 이름이 지워진 속기록으로요. 그 뒤 카버 씨가 새 삶으로 데려갑니다.
+ILSE|I did not want a new life. I wanted my old one without the thing in it.|새 삶을 원한 게 아니에요. 그 물건이 없는 옛 삶을 원했죠.
+CARVER|Nobody gets that, ma'am. I've done this for eighteen years. People want their old life with one thing missing. It doesn't exist.|그런 건 아무도 못 얻어요. 18년간 이 일을 했습니다. 다들 한 가지만 빠진 옛 삶을 원하죠. 그런 건 없어요.
+ILSE|(after a very long silence) I will do it. But I want a promise. When my mother dies, I want to be allowed to put her own name on her stone.|(아주 긴 침묵 뒤) 하겠어요. 하지만 약속해 주세요. 어머니가 돌아가시면 어머니의 진짜 이름을 묘비에 새기게 해 주세요.
+CARVER|(softly) I can put it in writing.|(부드럽게) 서면으로 남기겠습니다.
+SCENE|Hearing Room SH-219, the Capitol. Wednesday, March 25, 10:00 a.m. A secure, windowless chamber with a horseshoe table, green leather chairs, brass nameplates. Fifteen senators, staff behind them, a clerk with a gavel. At the back wall a small gallery of reporters. Tarrant presides. At her shoulder sits Pell, fifty-five, silver-haired, a blue pinstripe suit, a legal pad on his knee. Alvarez sits to Tarrant's left. Gus Danner stands at the rear of the room with two other lobbyists. Nate and Priya sit in the front row of the gallery.|캐피톨 SH-219 청문회장. 3월 25일 수요일 오전 10시. 말발굽형 탁자, 녹색 가죽 의자, 놋쇠 명패가 있는 창 없는 보안 회의실. 상원의원 15명과 뒤의 참모들, 의사봉을 든 서기. 뒷벽에 작은 기자석. 태런트가 의장석에 있고 그 어깨 옆에 55세, 은발, 푸른 핀스트라이프 정장에 무릎 위 메모지를 놓은 펠이 앉아 있다. 알바레스는 태런트 왼쪽에 앉았다. 거스 대너가 다른 로비스트 둘과 방 뒤쪽에 서 있다. 네이트와 프리야는 방청석 앞줄에 있다.
+TARRANT|The committee will come to order. Today we take up the markup of the Disclosure of Hidden Titles Act. Mr. Clerk, please read the agenda.|위원회를 개회합니다. 오늘은 '숨은 직함 공개법' 수정 심사를 진행합니다. 서기, 안건을 낭독하세요.
+CLERK|Item one, the amendment to Section Four. Item two, the amendment to Section Six. Item three, the amendment to Section Seven, paragraph c.|안건 1, 4조 수정안. 안건 2, 6조 수정안. 안건 3, 7조 c항 수정안.
+PRIYA|(whispering) Paragraph c is third. The canary said last.|(속삭이며) c항이 세 번째예요. 카나리아는 마지막이라고 했는데요.
+NATE|She changed the order. Watch Danner.|그녀가 순서를 바꿨어요. 대너를 봐요.
+PRIYA|He's left the room. He's already left. Two others went with him.|나갔어요. 벌써 나갔어요. 둘도 같이요.
+NATE|He's been told that c will come last. He's gone to get his people, who are not here yet.|c항이 마지막이라고 들었어요. 아직 안 온 사람들을 데리러 간 거죠.
+PRIYA|And who told him?|누가 말했죠?
+NATE|Only one man had that sentence.|그 문장을 가진 사람은 한 명뿐이었죠.
+ALVAREZ|Madam Chair, I move to strike paragraph c from the bill. I would like to be recognized for three minutes.|위원장님, 7조 c항을 법안에서 삭제하자고 동의합니다. 3분간 발언하고 싶습니다.
+TARRANT|The Senator from California is recognized.|캘리포니아 의원께 발언권을 드립니다.
+ALVAREZ|Colleagues, this paragraph says that a title held in the course of "lawful classified activity" cannot be examined. I have prosecuted bribery cases for twenty years. In none of them did the defendant say, "I was acting lawfully, and it was a secret." They said it in the second trial.|동료 의원 여러분, 이 문단은 "합법적 비밀 활동" 중에 보유한 직함은 조사할 수 없다는 겁니다. 저는 20년간 뇌물 사건을 기소했습니다. 피고가 "합법적으로 했고 비밀이었다"고 말한 건 두 번째 재판에서였어요.
+SENATOR DELACROIX|(old, with a slow Louisiana drawl) The Senator knows the clause has sources to protect.|(느린 루이지애나 억양의 노의원) 의원도 이 조항이 보호할 정보원이 있다는 걸 알고 있죠.
+ALVAREZ|I do, Senator. I also know that "sources to protect" is the oldest phrase in the building.|알고 있습니다, 의원님. 그리고 "보호할 정보원"이 이 건물에서 가장 오래된 문구라는 것도 알아요.
+TARRANT|The question is on the motion to strike. The clerk will call the roll.|삭제 동의안에 대해 표결합니다. 서기가 호명하세요.
+CLERK|Senator Alvarez.|알바레스 의원.
+ALVAREZ|Aye.|찬성.
+CLERK|Senator Delacroix.|들라크루아 의원.
+DELACROIX|(a long pause) I came in here intending to vote against. I've talked to a number of people this week. I'm told the clause was written by someone who stood to gain from it. I don't like it. I vote aye.|(긴 침묵) 반대하려고 왔어요. 이번 주 여러 사람과 얘기했고, 조항을 쓴 사람이 그로 인해 이득을 볼 사람이라고 들었어요. 마음에 들지 않아요. 찬성합니다.
+CLERK|Senator Tarrant.|태런트 의원.
+TARRANT|(looking, for the first time, directly at Pell) Aye.|(처음으로 펠을 똑바로 보며) 찬성.
+CLERK|On the motion, the ayes are nine, the nays are six. The motion carries. Paragraph c is stricken.|동의안은 찬성 9, 반대 6으로 가결되었습니다. c항은 삭제됩니다.
+SCENE|The corridor outside SH-219. 11:35 a.m. The room is emptying. Reporters call out questions to senators. Pell leaves the room fast, a folder under his arm, his phone already at his ear. Nate stands at the wall, ten feet away, in his civilian coat. Danner and two lobbyists hurry in from the far end.|SH-219 밖 복도. 오전 11시 35분. 방이 비고 있다. 기자들이 의원들에게 질문을 외친다. 펠이 서류철을 끼고 이미 전화를 귀에 댄 채 빠르게 나온다. 사복 코트를 입은 네이트가 10피트 떨어진 벽가에 서 있다. 대너와 로비스트 둘이 복도 끝에서 서둘러 들어온다.
+DANNER|(out of breath) Did we miss it?|(숨 가쁘게) 놓쳤나요?
+PELL|(low, sharp) It was reordered. She never said.|(낮고 날카롭게) 순서가 바뀌었어요. 말하지 않았어요.
+DANNER|You told me last.|마지막이라고 하셨잖아요.
+PELL|I know what I told you.|제가 뭐라고 했는지 알아요.
+PRIYA|(close to Nate, murmuring) That's the canary. Both of them. Out of their own mouths.|(네이트 가까이에서 속삭이며) 카나리아예요. 둘 다 자기 입으로요.
+NATE|It's still not proof. It's two men having a bad day in a corridor.|(작게) 아직 증거는 아니에요. 복도에서 힘든 하루를 보내는 두 남자일 뿐이죠.
+PRIYA|But we have a hearing room full of cameras and a clerk's log with the item order. The timestamp of her change.|하지만 카메라가 가득한 청문회장과 안건 순서가 적힌 서기 기록이 있어요. 순서 변경의 시각도요.
+NATE|She told only one person, in her kitchen, on Sunday. If we get a statement from her under oath, it will not be a story. It will be a fact.|그녀는 일요일 부엌에서 한 사람에게만 말했어요. 선서한 진술을 받으면 이야기가 아니라 사실이 됩니다.
+PELL|(turning, seeing Nate for the first time) Mr. Whitlock.|(돌아서서 처음으로 네이트를 보며) 휘틀록 씨.
+NATE|Mr. Pell. Congratulations on a long markup.|펠 씨. 긴 심사를 치르신 걸 축하합니다.
+PELL|A strange place to find you.|여기서 뵙다니 이상하군요.
+NATE|It's a public hearing. I'm a member of the public.|공개 청문회예요. 저는 시민이고요.
+PELL|(smiling thinly) So you are. Excuse me. I have calls.|(희미하게 웃으며) 그렇군요. 실례합니다. 전화할 데가 있어서.
+SCENE|Senator Tarrant's hideaway office, the Capitol, a small windowless room behind a plain door. 1:00 p.m. A desk, a green lamp, a worn sofa. A framed black-and-white photograph of a young woman at a podium. Tarrant sits behind the desk with her glasses off. Nate stands in the doorway.|캐피톨 태런트 의원의 은신처 사무실, 평범한 문 뒤의 작은 창 없는 방. 오후 1시. 책상, 녹색 램프, 닳은 소파. 연단에 선 젊은 여성의 흑백 사진 액자. 태런트가 안경을 벗고 책상 뒤에 앉아 있다. 네이트가 문간에 서 있다.
+TARRANT|You can come in. I said I'd apologize to nobody and I won't. But I owe you a statement.|들어와요. 아무에게도 사과하지 않겠다고 했고 안 할 겁니다. 하지만 진술을 빚졌죠.
+NATE|You don't have to give me one.|저에게 하실 필요는 없습니다.
+TARRANT|I told only Gordon. On Sunday, at six in the evening, in this room. I said, "I'll take c last." Danner walked into the hearing five minutes after the start, with a line of men behind him. Danner planned for last. You understand what that means.|고든에게만 말했어요. 일요일 저녁 6시에 이 방에서요. "c항은 마지막에 하겠다"고요. 대너는 개회 5분 뒤 뒤에 사람을 줄줄이 달고 들어왔죠. 대너는 마지막을 가정하고 있었어요. 무슨 뜻인지 알죠?
+NATE|I do.|네.
+TARRANT|He has worked for me for eleven years. He wrote my first speech. I don't know what he's done, Mr. Whitlock, but I will not remove him until you tell me what you need.|11년을 나와 일했고 내 첫 연설을 썼어요. 그가 뭘 했는지 모르지만 당신이 필요한 걸 말하기 전엔 그를 쫓아내지 않겠어요.
+NATE|Keep him exactly where he is. Don't change a word you say to him. Keep him in the office until April eleventh.|그를 지금 있는 자리에 두세요. 그에게 하는 말을 한마디도 바꾸지 마시고요. 4월 11일까지 사무실에 두세요.
+TARRANT|What happens on April eleventh?|4월 11일에 무슨 일이 있죠?
+NATE|Something ends.|뭔가 끝납니다.
+TARRANT|That is a very poor answer.|아주 부실한 대답이네요.
+NATE|It's the only one I'm allowed to give.|제가 할 수 있는 유일한 대답이에요.
+TARRANT|(after a moment) I trust a man who gives me a poor answer more than one who gives me a good one. Leave me now. I'd like to be alone with my gavel.|(잠시 뒤) 좋은 답을 하는 사람보다 부실하게 답하는 사람을 더 믿어요. 이제 나가 줘요. 의사봉과 단둘이 있고 싶군요.
+E|a markup|수정 심사|위원회가 법안 문안을 조항별로 검토하고 고치는 회의.
+E|to strike a paragraph|문단을 삭제하다|법안의 조항을 빼다.
+E|the roll call|호명 표결|의원 이름을 불러 한 명씩 표를 받는 방식.
+E|to move to|~을 동의하다|회의에서 안건을 공식 제안하다.
+E|the ayes and the nays|찬성과 반대|투표에서 찬성표와 반대표.
+E|to be recognized|발언권을 얻다|의장이 발언을 허락하다.
+E|a lobbyist|로비스트|정치인에게 영향력을 행사하는 전문가.
+E|a closed session|비공개 세션|일반에게 공개되지 않는 회의.
+E|witness protection|증인 보호|위험한 증인의 신분과 거처를 새로 마련해 보호하는 제도.
+E|a one-way door|일방통행 문|돌이킬 수 없는 선택.
+E|a staff director|사무처장|위원회 직원을 총괄하는 책임자.
+E|a hideaway office|은신처 사무실|의원이 쓰는 비공식 작은 사무실.
+E|technical language|기술적 문구|실제 의도를 가릴 수 있는 법률 용어.
+E|a canary trap|카나리아 함정|사람마다 다른 정보를 주어 유출자를 가려내는 기법.
