@@ -43,10 +43,19 @@ def build(season):
     doc=BaseDocTemplate(out,pagesize=A5,leftMargin=13*mm,rightMargin=13*mm,topMargin=13*mm,bottomMargin=14*mm,title=f'Season {int(season[1:])} (English / Korean)')
     doc.addPageTemplates([PageTemplate(frames=Frame(doc.leftMargin,doc.bottomMargin,doc.width,doc.height),onPage=lambda c,dc:(c.setFont('S',7),c.drawCentredString(A5[0]/2,7*mm,str(dc.page))))])
     st=[Paragraph(f'Season {int(season[1:])}',big),Paragraph('영어 원문 + 한글 번역',bigk),PageBreak()]
+    INDEX=[]
     for kp in kos:
         ep=os.path.basename(kp).split('.')[0]
         D,E,T=load(kp)
         md=open(f'/home/user/English/episodes/{season}/{ep}.md').read().split('\n')
+        if E:
+            st.append(Paragraph(escape(md[0][2:]),h1)); st.append(Paragraph(escape(T),h1k))
+            st.append(Paragraph('오늘의 핵심 표현·어휘 · Key Expressions (미리보기)',h2))
+            vr=[[Paragraph(f'<b>{i}.</b> {escape(a)}',ex),Paragraph(escape(b),exk)] for i,(_n,a,b,c) in enumerate(E[:10],1)]
+            vt=Table(vr,colWidths=[doc.width*0.5,doc.width*0.5])
+            vt.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'TOP'),('LINEBELOW',(0,0),(-1,-1),0.3,'#cccccc'),('TOPPADDING',(0,0),(-1,-1),3),('BOTTOMPADDING',(0,0),(-1,-1),3)]))
+            st.append(vt); st.append(PageBreak())
+            INDEX.append((ep,E))
         st.append(Paragraph(escape(md[0][2:]),h1)); st.append(Paragraph(escape(T),h1k))
         si=0
         for ln in md[1:]:
@@ -68,5 +77,12 @@ def build(season):
             t.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'TOP'),('LINEBELOW',(0,0),(-1,-1),0.3,'#cccccc'),('TOPPADDING',(0,0),(-1,-1),4),('BOTTOMPADDING',(0,0),(-1,-1),4)]))
             st.append(t)
         st.append(PageBreak())
+    items=sorted(((a.strip(),b.strip(),ep) for ep,E in INDEX for (_n,a,b,c) in E),key=lambda x:x[0].lower())
+    if items:
+        st.append(Paragraph('시즌 어휘 색인 · Season Index (A–Z)',h2))
+        rows=[[Paragraph(escape(a),ex),Paragraph(escape(b),exk),Paragraph(ep[-3:],ex)] for a,b,ep in items]
+        t=Table(rows,colWidths=[doc.width*0.42,doc.width*0.46,doc.width*0.12],repeatRows=0)
+        t.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'TOP'),('LINEBELOW',(0,0),(-1,-1),0.2,'#dddddd'),('TOPPADDING',(0,0),(-1,-1),2),('BOTTOMPADDING',(0,0),(-1,-1),2)]))
+        st.append(t)
     doc.build(st); print(out)
 for s in sys.argv[1:]: build(s)

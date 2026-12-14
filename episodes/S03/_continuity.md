@@ -36,3 +36,5 @@ Nate reassigned DCOS Dubai after Paper Tigers; Hollis (Vienna COS) arranged it. 
 - Open threads into S4: Danny's killer (American officer w/ hotel key); Brandt's paper in Alexandria safe-deposit box; Lyceum Club / Arthur Pell; Alan Pruitt framed or complicit; Hollis initial; Okoye suspended; Kestrel monthly channel; Aksoy; Turki; Dana/Lerner; Abqaiq planners (Marsh, Halloran, Sen. Pruitt); Leila's deadline now moot but she wants proof/face; Hanno escaped; Voight at Treasury.
 
 - 확장(길이 정책) E05 +16 (제재·지정·동결·2차 제재·위장 회사)
+
+- 추가(신규 소재) E01 탕비실 잡담(+12), E14 무전 교신·농담(+14)

@@ -37,3 +37,5 @@ Reyes gives Nate a white king's-pawn. Doronin's note via courier: battery at Gus
 Call to the Russian President (unnamed); Lt. Park holds the order after Lowe's confirmation call; Cho at NMCC. Colonel arrests globe-pin civilian at Gusev; Volkov's team stopped. Bill delayed. Voss resigns, no charges. Marsh flies to Zurich; Pruitt resigns staff post; Hollis to explain "A.H." Reyes found dead at Mayflower, Dunleavy gone with fake note. Pawn slip: "The fourth volume is not in the table... Ask who wanted you to look there."
 
 - 확장(길이 정책) E02 +15 (워게임 용어), E07 +18 (가스관 용어; 22일 소화 설비 점검 창)
+
+- 추가(신규 소재) E01 임무 후 건강 검진(+15)

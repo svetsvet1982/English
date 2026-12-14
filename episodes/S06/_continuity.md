@@ -26,3 +26,5 @@ Nate resigned Nov 4; Whitcomb refused/ignored (S6E1: becomes off-books contracto
 - 확장(길이 정책) E10 +16 (지갑·블록체인·믹서·현금화), E13 +15 (기준선·비용 초과·수의계약·변경 주문)
 
 - 확장(길이 정책) E08 +15 (계약 유형·간접비), E15 +15 (토론 종결·필리버스터)
+
+- 추가(신규 소재) E04 호텔 체크인(+11)
