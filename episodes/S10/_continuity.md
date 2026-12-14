@@ -30,3 +30,5 @@ E15 (Aug 3): Andrews AFB; Elena+Anna to witness protection. Whitcomb "has known 
 ### Length-policy expansions (A language / B story detail)
 - S10E05 (+21, 151): vault reading room with Mr. Pargeter: Liechtenstein Stiftung, settlor/protector, beneficial owner, standing order = retainer (hush money), bearer shares; certified copies need court order; "gone to lunch eleven minutes". Language: finance terms.
 - S10E07 (+20, 150): video room: Section 702 explained (tasking, selectors, incidental collection, backdoor search, minimization, FISA Court, standing); 11,200 queries signed A.H.; Marchetti selected from Feb.
+- S10E08 (+18, 148): Frieda's forensic walk-through of the deepfake (eye-blink loop, no breaths, UTC+0, Reston VPN exit, wallet named "Round Table"). Language: forensic/crypto terms.
+- S10E11 (+18, 148): document authentication of Aldana's folder (derivative classification, NOFORN, chain of custody, control number CN-4419; plan to get clean copy via Records contact, by mail). Language: classification terms.
