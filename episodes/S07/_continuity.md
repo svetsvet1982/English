@@ -57,3 +57,4 @@ REVISED SCHOOL LOCATION: school is a RUSSIAN intelligence service ('the Director
 
 ### Consistency pass (English)
 - Elapsed-time lines fixed to the Jan 15 start: E9 "eight weeks since introduced, four since first dinner"; E10 "eight weeks"; E11 "two months"; E15 Dana "a month ago"; E17 "eleven weeks"; E18 Julian "six weeks". E9 expanded to 133 turns (Elena Brandl at the frozen shore, Mar 10, 6 a.m.; scenes re-ordered chronologically). Aebi's first name = Gustav (E17); Theo's real name = Theodor Ammann (E18).
+- Low-priority fixes: Aebi's wing 41->37 living (19 well, 10 not, 8 unknown) in S07E09/E18; S12E07 Portland flashback: Penhallow on yearly Western sponsors round.
