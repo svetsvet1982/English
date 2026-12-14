@@ -4,3 +4,5 @@ Start state: Nate is in Washington after S6 Atlas leak (Mar 31 per S6 end), but 
 Rules: adults only; sensual tension, implied relations fade to black; no explicit acts; coercion and its costs critiqued.
 Honeytrap stages: select, design approach, contact/rapport, deepen (absence, chosen, protector), possession (she gives before he asks), manage/close.
 Hints only (no reveal): grey file, silver-haired voice on telephone; "Wednesday" never named.
+
+Contrast rules vs. female strand (S8-S10): Theo = low-tone questions, contractions, echo her last phrase one beat late, observe don't flatter; Lena = formal, ironic, no contractions. Theo trained in listening not body (Aebi rules: ask twice, say once; never ask what you know; do not fill her silence). Evelyn decodes the pattern herself (ep4 unease, ep12 class, ep13-14 counter-play). Control: Aebi's grading + Julian's rivalry (not child leverage). Hints: white-clad woman by the lake in ep3 (Elena, unnamed); Aebi ep7 'the girls of the other wing cannot do this'; Theo ep15 to Nate 'if what I learned is all mirrors, the same room exists on the other side.'
