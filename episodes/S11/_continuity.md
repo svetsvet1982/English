@@ -36,3 +36,4 @@ E8 (Oct 3-4): Pyongyang. Koryo Hotel rooms 1803/1805 (1804 reserved for game). R
 ### Length-policy expansion (A language)
 - S11E09 (+18, 169): hearing procedure at 10:45: oath, 18 USC 1001, perjury, point of order, subpoena (Round Table records, issued 4th), privilege/executive privilege, Fifth Amendment, contempt of Congress, recess; Hollis refuses to be silenced by counsel (Henry Locke) and asks for consult on Round Table Foundation accounts (Vaduz).
 - S11E06 (+18, 148): graveyard Geiger-counter scene: HEU 15 kg, lead shielding, gun-type assembly, IAEA tamper-proof seal plan. Language: nuclear terms.
+- S11E07 (+17, 147): Lin Wei teaches diplomatic vocabulary (back-channel, plausible deniability, non-paper, démarche, communiqué). S11E11 (+18, 148): Priya explains Granite Shield scenario in military terms (injects, ROE, DEFCON 3, two-person rule, launch on warning, white cell of 7).

@@ -32,3 +32,4 @@ E15 (Aug 3): Andrews AFB; Elena+Anna to witness protection. Whitcomb "has known 
 - S10E07 (+20, 150): video room: Section 702 explained (tasking, selectors, incidental collection, backdoor search, minimization, FISA Court, standing); 11,200 queries signed A.H.; Marchetti selected from Feb.
 - S10E08 (+18, 148): Frieda's forensic walk-through of the deepfake (eye-blink loop, no breaths, UTC+0, Reston VPN exit, wallet named "Round Table"). Language: forensic/crypto terms.
 - S10E11 (+18, 148): document authentication of Aldana's folder (derivative classification, NOFORN, chain of custody, control number CN-4419; plan to get clean copy via Records contact, by mail). Language: classification terms.
+- S10E14 (+15, 145): Federal Prosecutor Dr. Linden (BND/GSG-9 raid aftermath): Gefahr im Verzug, after-the-fact warrant by a Konstanz judge at 8 a.m., Zeugenschutz; Anna is French (born Strasbourg).
