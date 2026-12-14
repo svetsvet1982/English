@@ -54,3 +54,6 @@ REVISED SCHOOL LOCATION: school is a RUSSIAN intelligence service ('the Director
 
 ### E18 "Break the Glass" (223)
 - Apr 10 Theo confesses to Evelyn (real name Theodor "Theo" Ammann; Russian school nine years); she had called Nate/Priya/Tucker at four; he hands over names (Vlasov, Pavel, Seliger school, Lake House near Konstanz). Evelyn tells him she met Clara. "May I?" "No." Ostrow lets him flee. Apr 11 Nightjet Zurich→Vienna: attendant Herta misdirects Pavel; Julian in dining car lets him pass (will call Dana, Dana: "write it down, tell Senate security, never call again"). Aebi's last call: 48 letters in Westbahnhof locker 212. Apr 11 Café Sperl: apology to Clara; she won't forgive, will answer letters; second cup. Julian: Colonel withdraws the hunt after Whitlock's call. Nate: Whitcomb reinstating him Apr 12; Theo's line about mirrors; "Welcome to the other side of the glass." Links to S8E01.
+
+### Consistency pass (English)
+- Elapsed-time lines fixed to the Jan 15 start: E9 "eight weeks since introduced, four since first dinner"; E10 "eight weeks"; E11 "two months"; E15 Dana "a month ago"; E17 "eleven weeks"; E18 Julian "six weeks". E9 expanded to 133 turns (Elena Brandl at the frozen shore, Mar 10, 6 a.m.; scenes re-ordered chronologically). Aebi's first name = Gustav (E17); Theo's real name = Theodor Ammann (E18).
