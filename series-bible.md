@@ -55,8 +55,8 @@ KATYA: line...
 
 | Name | Role |
 |---|---|
-| Margaret Hollis | Deputy Director for Operations. Mentor, ambiguous loyalties. Secretly the intelligence faction's mole (revealed S9) |
-| Walter Brandt | Retired legendary case officer, Nate's first trainer. Founder of the original Meridian compact (revealed S11) |
+| Margaret Hollis | Deputy Director for Operations. Mentor, ambiguous loyalties. Secretly the intelligence faction's mole (revealed S10) |
+| Walter Brandt | Retired legendary case officer, Nate's first trainer. Founder of the original Meridian compact (revealed S12) |
 | Victor Aldana | Station chief (Vienna, later Berlin). Ambitious, Hollis's cutout |
 | Priya Nair | CIA analyst, Nate's closest ally, pattern analysis and source validation |
 | Marcus Bell | Technical Operations, cyber and surveillance |
@@ -78,7 +78,7 @@ KATYA: line...
 | **KESTREL** | Iranian officer Nate runs as a second double agent (S3) |
 | **Dmitri Sokolov** | FSB harassment specialist who designs "domestic pressure" campaigns against foreign officers |
 | **Julia Reyes-Park** | CIA counterintelligence psychologist who debriefs exposed and harassed officers |
-| **Leila Haddad** | Samir Haddad's sister. Seeks the name of whoever sold him; her revenge arc runs S3–S11 |
+| **Leila Haddad** | Samir Haddad's sister. Seeks the name of whoever sold him; her revenge arc runs S3–S12 |
 | **"THE TAILOR"** | Anonymous contract assassin hired through Meridian's Armory Cell. A professional who prepares patiently |
 
 ---
@@ -107,10 +107,10 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 **C. Borrowed structures (after Forsyth's ODESSA novels, reworked as original):**
 - *The Odessa File* — a reporter follows a dead man's diary to a hidden old-guard network; infiltration under a false identity; forged-document workshops. → Claire and Reyes's diary; Brandt's records; Nate's infiltration of the Armory Cell.
 - *Revenge of Odessa* — a revived network targets Western politics and a younger investigator pursues it. → Meridian's second generation; Leila Haddad's revenge; a podcast-style investigation by Claire's protégé.
-- *The Odessa Assassin* — specialists race to stop a plot against a head of state. → THE TAILOR's patient preparation (S2, S5, S10) and a countdown at a public venue.
+- *The Odessa Assassin* — specialists race to stop a plot against a head of state. → THE TAILOR's patient preparation (S2, S5, S11) and a countdown at a public venue.
 - Shared Forsyth method: procedural detail, documents, tradecraft and logistics rendered precisely.
 
-**D. Additional issue threads:** AI-generated threat assessments (S4, S10), undersea cable sabotage and tapping (S4), offshore finance and dollar-bypass settlement (S3, S6, S11), grain and fertilizer as leverage (S8), distrust of intelligence agencies and declassification fights (S5, S9, S11).
+**D. Additional issue threads:** AI-generated threat assessments (S4, S11), undersea cable sabotage and tapping (S4), offshore finance and dollar-bypass settlement (S3, S6, S12), grain and fertilizer as leverage (S9), distrust of intelligence agencies and declassification fights (S5, S10, S12).
 
 ---
 
@@ -320,18 +320,18 @@ The **Cartographer** is the arbiter between cells. Outside enemies (Volkov's SVR
 
 | Thread | Seeds | Peak | Resolution |
 |---|---|---|---|
-| Samir Haddad's death (2017 leak) | S1 | S3E15, S9 | S11 |
-| Mole hunt | S1E11 | S5E11, S9E13 | S9E15 (Hollis) |
-| SPARROW (double agent) | S1E13 | S6, S10E14 | S11E11 |
+| Samir Haddad's death (2017 leak) | S1 | S3E15, S10 | S12 |
+| Mole hunt | S1E11 | S5E11, S10E13 | S10E15 (Hollis) |
+| SPARROW (double agent) | S1E13 | S6, S11E14 | S12E11 |
 | KESTREL (Iranian double agent) | S3E10 | S3 | S4 |
-| War planners (Voss, Marsh, Reyes) | S3E15 | S4, S10E11 | S11 |
-| Defense corruption (Sloane, Aksoy, Gray) | S1E3 | S6 | S11 |
-| Lin Wei alliance | S2E9 | S6E12, S8E12 | S10E8 (death) |
-| Claire and the press | S2E15 | S4E12, S11E8 | S11 |
-| The Unraveling (agent networks collapse) | S1E11 | S5E11, S7E14 | S9E13 |
-| Exposure and harassment of officers abroad | S1E5 | S3E9, S9E9 | S9E15 |
-| Leila Haddad's revenge | S3E11 | S9, S10 | S11E13 |
-| THE TAILOR (contract assassin) | S2E10 | S5E13 | S10E13 |
+| War planners (Voss, Marsh, Reyes) | S3E15 | S4, S11E11 | S12 |
+| Defense corruption (Sloane, Aksoy, Gray) | S1E3 | S6 | S12 |
+| Lin Wei alliance | S2E9 | S6E12, S9E12 | S11E8 (death) |
+| Claire and the press | S2E15 | S4E12, S12E8 | S12 |
+| The Unraveling (agent networks collapse) | S1E11 | S5E11, S8E14 | S10E13 |
+| Exposure and harassment of officers abroad | S1E5 | S3E9, S10E9 | S10E15 |
+| Leila Haddad's revenge | S3E11 | S10, S11 | S12E13 |
+| THE TAILOR (contract assassin) | S2E10 | S5E13 | S11E13 |
 
 ## 7. PRODUCTION WORKFLOW
 1. Write one episode per request, labeled `S#E##`.
