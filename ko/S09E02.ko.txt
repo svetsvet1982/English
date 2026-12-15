@@ -160,7 +160,7 @@ S15: 거리. 오후 1시 20분. 경호원, 운전기사, 검은 옷의 사제가
 144: 회색 남자는 아니었어요. 더 작은 사람. 하지만 같은 종류예요. 검은 얇은 가죽.
 145: 그럼 거장의 제자를 보냈군요.
 EXPR:
-1|Everyone is consulting.|다들 컨설팅한다.|누구나 쓰는 직업 위장에 대한 냉소.
+1|You are younger than I expected. The Agency used to send gray men.|생각보다 젊군. 정보국은 회색 남자들을 보내곤 했는데.|핵심 문장 054
 2|A curator without her prints is a priest without a bible.|작품 없는 큐레이터는 성경 없는 사제다.|"X without Y is Z without W" 비유 구조.
 3|In Lagos, they are cousins.|라고스에선 사촌 사이다.|"they are cousins" 약속 시각 농담.
 4|Marked "Valuable. Do not disturb."|"귀중. 건드리지 말 것"이라 표기됨.|"mark + 형용사 + 명령문" 파일 폐쇄의 은어.

@@ -166,7 +166,7 @@ EXPR:
 8|A clerk is a man who gets a wire, checks the number, and presses a button.|서기란 송금을 받아 번호를 확인하고 버튼을 누르는 사람이다.|자기 비하의 정의. "a ... is a man who ..."
 9|A clerk who keeps a ledger is not an accomplice. He's a witness.|장부를 쓴 서기는 공범이 아니라 증인이다.|"is not A. He's B." 정체성 재정의.
 10|It's a boring place. That's the best I can do.|지루한 곳이다. 내가 할 수 있는 최선이다.|"That's the best I can do." 한계를 솔직히 인정.
-11|dark money|다크 머니|기부자가 공개되지 않는 정치 자금.
-12|social welfare group|사회복지단체|기부자 공개 의무가 없는 비영리단체의 한 형태.
-13|pass-through|경유|여러 단체를 거치며 돈의 출처를 흐리는 방식.
-14|bundler|모금책|여러 사람의 기부금을 모아 한꺼번에 전달하는 사람.
+11|Rusk said dark money. Let me teach you what that actually means, because it is less dark than people think.|러스크가 다크 머니라고 했죠. 그게 정확히 무슨 뜻인지 알려 드릴게요. 사람들 생각만큼 어둡지 않거든요.|핵심: dark money = 다크 머니. 기부자가 공개되지 않는 정치 자금.
+12|A nonprofit called a social welfare group does not have to list its donors. It may spend on politics as long as it is not its primary purpose.|사회복지단체라는 비영리단체는 기부자 명단을 낼 필요가 없습니다. 주된 목적이 아니기만 하면 정치에 쓸 수 있어요.|핵심: social welfare group = 사회복지단체. 기부자 공개 의무가 없는 비영리단체의 한 형태.
+13|Now add a pass-through.|이제 경유 단계를 더해 보세요.|핵심: pass-through = 경유. 여러 단체를 거치며 돈의 출처를 흐리는 방식.
+14|I've been holding it for twenty minutes. The woman at the table asks me every five if I'd like to buy it.|20분째 들고 있소. 탁자의 여자가 5분마다 사겠느냐고 묻소.|핵심 문장 086

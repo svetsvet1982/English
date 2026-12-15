@@ -150,4 +150,4 @@ EXPR:
 7|Dayton is a decoy.|데이턴은 미끼다.|"decoy" 속임수 미끼.
 8|If I were taking a woman against her will, I wouldn't put her destination on a form.|강제로 데려간다면 목적지를 서류에 적진 않는다.|가정법 과거 + would.
 9|He walks like a man twenty years younger.|스무 살은 젊은 사람처럼 걷는다.|"like a man X years younger" 비교 묘사.
-10|Welcome home.|집에 온 걸 환영한다.|위협을 담은 반어적 인사.
+10|A purse isn't a carrier. A carrier is a very good place to hide something.|지갑은 케이지가 아니야. 케이지는 뭔가를 숨기기 좋은 곳이지.|핵심 문장 080

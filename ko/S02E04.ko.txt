@@ -164,5 +164,5 @@ EXPR:
 10|It's a very strange kind of kindness.|아주 이상한 종류의 친절이다.|"a kind of + 명사"로 낯선 감정을 정의하는 표현.
 11|Keep the meter on.|미터기는 켜 두세요.|택시 요금을 미터로 계산해 달라는 말.
 12|Do you have change?|잔돈 있어요?|큰 돈을 내기 전에 묻는 일상 표현.
-13|Keep the change.|잔돈은 가지세요.|거스름돈을 팁으로 주는 말.
-14|jet-lagged|시차에 지친|장거리 비행 후 피곤한 상태.
+13|Keep the change, thank you. You've been very patient with two jet-lagged people.|잔돈은 넣어 두세요. 시차에 지친 두 사람을 잘 참아 주셨습니다.|핵심: Keep the change. = 잔돈은 가지세요.. 거스름돈을 팁으로 주는 말.
+14|Call Lindqvist. Use the secure line in the lobby, not the room phone.|린드퀴스트에게 전화해요. 방 전화 말고 로비 보안 전화로.|핵심 문장 086

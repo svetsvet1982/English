@@ -141,7 +141,7 @@ S10: 박물관 계단. 밤 10시 45분. 춥고 맑은 밤, 가는 달. 발레 �
 130: 누구에게요?
 EXPR:
 1|A man who comes in the front and leaves by the back is a man who understands clubs.|정문으로 들어와 뒷문으로 나가는 사람은 클럽을 이해하는 사람이다.|"a man who ... is a man who ..." 습관으로 사람을 읽는 화법.
-2|I'd frame me.|나라도 나를 씌우겠다.|"frame" 누명 씌우다. 자기 입장을 냉정히 평가.
+2|A rather good one. I'd frame me.|꽤 좋은 누명이지. 나라도 나를 씌우겠네.|핵심: I'd frame me. = 나라도 나를 씌우겠다.. "frame" 누명 씌우다. 자기 입장을 냉정히 평가.
 3|You're a man who knows where every body is buried, because you've been at the burials.|묻힌 곳을 다 아는 사람이다. 매장에 있었으니까.|"where the bodies are buried" 숙어를 문자 그대로 비튼 표현.
 4|Everyone's for sale to the right buyer.|누구나 알맞은 구매자에게는 팔린다.|"the right buyer" 냉소적 세계관.
 5|A man who knows he's nervous is half a general.|긴장한 걸 아는 사람은 절반은 장군이다.|격언풍 칭찬. "half a ..." 표현.
@@ -149,4 +149,4 @@ EXPR:
 7|It's the ledger of a system, not of a man.|사람의 장부가 아니라 체제의 장부다.|책임을 체제로 돌리는 변명.
 8|I'm merely a customer.|나는 고객일 뿐이다.|"merely" 책임 회피의 어휘.
 9|A person with a hand on a rope.|밧줄에 손을 얹은 사람.|결단 직전의 사람을 표현하는 이미지.
-10|It's early.|아직 이르다.|짧은 응수. 위험을 가볍게 넘기는 건조한 유머.
+10|Everyone's for sale to the right buyer. The art is knowing what you're worth, and who shouldn't be paying.|누구나 알맞은 구매자에게는 팔리지. 기술은 자기 값이 얼마인지, 누가 지불하면 안 되는지를 아는 것일세.|핵심 문장 054

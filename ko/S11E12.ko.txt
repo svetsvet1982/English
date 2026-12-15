@@ -163,16 +163,16 @@ S17: 안가. 새벽 5시 30분. 새벽빛이 창을 회색으로 물들인다. �
 145: 재단사가 키를 찾기 전에 재단사를 찾아요.
 EXPR:
 1|It is not our clock. It is theirs.|우리 시계가 아니다. 저들의 시계다.|"clock" 으로 주도권 표현.
-2|Take them alive.|산 채로 잡아라.|작전 명령.
+2|I don't know. Take them alive.|몰라요. 산 채로 잡아요.|핵심: Take them alive. = 산 채로 잡아라.. 작전 명령.
 3|Not fake. Forged. Signed with the real key.|가짜가 아니라 위조. 진짜 키로 서명.|"fake vs forged" 구분.
 4|It is hard-coded to the satellite's schedule.|위성 일정에 하드코딩돼 있다.|"hard-coded" IT 용어.
-5|Then wake them.|그럼 깨워라.|밤 시각의 급박함.
+5|A relay. A small machine that listens for one instruction, then repeats it somewhere else.|중계기입니다. 하나의 명령을 듣고 다른 곳에서 그대로 되풀이하는 작은 기계죠.|핵심 문장 046
 6|You are already too late.|이미 너무 늦었다.|"too late" 협박.
 7|A launch alert without a radar track is a lie.|레이더 항적 없는 발사 경보는 거짓이다.|증거 기준 제시.
 8|No launch response until a human confirms.|사람이 확인하기 전에는 발사 대응 금지.|"until a human confirms" 안전장치.
 9|It is the only one I have.|내가 가진 유일한 것이다.|"authority" 에 대한 대꾸.
 10|We find the Tailor before he finds the key.|그가 키를 찾기 전에 재단사를 찾는다.|"before he finds" 시간 경쟁.
-11|relay|중계기|신호를 받아 다른 곳으로 전달하는 장치.
-12|payload|페이로드·실제 공격 코드|악성 프로그램에서 실제 피해를 일으키는 부분.
-13|command-and-control server|명령·통제 서버|공격 장치에 지시를 내리는 서버(C2).
-14|dead man's switch|데드맨 스위치|조종자가 응답하지 않으면 자동으로 작동하는 장치.
+11|A relay. It forwards a message when the countdown ends.|중계기입니다. 카운트다운이 끝나면 메시지를 전달합니다.|핵심: relay = 중계기. 신호를 받아 다른 곳으로 전달하는 장치.
+12|We have no such payload.|그런 페이로드는 없습니다.|핵심: payload = 페이로드·실제 공격 코드. 악성 프로그램에서 실제 피해를 일으키는 부분.
+13|Make them believe a tracking handle with no tracks.|항적 없는 추적 핸들을 믿게 만들어요.|핵심 문장 127
+14|A dead man's switch.|데드맨 스위치군요.|핵심: dead man's switch = 데드맨 스위치. 조종자가 응답하지 않으면 자동으로 작동하는 장치.

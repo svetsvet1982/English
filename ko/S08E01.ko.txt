@@ -167,7 +167,7 @@ EXPR:
 8|Valuable. Do not disturb.|귀중함. 건드리지 말 것.|문서 메모의 짧은 명령형.
 9|I believed her about everything but her motives.|동기를 빼고 전부 믿었다.|"everything but" 제외 표현.
 10|People who don't buy here.|여기서 안 사는 사람들.|규정이 지켜진다는 말을 뒤집는 풍자.
-11|cash purchase|현금 매입|대출 없이 현금으로 사는 것. 자금 출처 확인을 피하기 쉽다.
-12|limited liability company|유한책임회사(LLC)|소유자가 누구인지 가릴 수 있는 회사 형태.
-13|structuring|쪼개기 입금|보고 기준 금액 아래로 나눠 입금하는 불법 행위.
-14|suspicious activity report|의심거래 보고서|이상한 거래를 은행이 당국에 알리는 서류.
+11|There's a federal rule requiring reporting of cash purchases in certain counties. I am told it's very strictly observed.|특정 카운티에서 현금 매수 보고를 요구하는 연방 규정이 있어요. 아주 엄격히 지켜진다고 들었어요.|핵심: cash purchase = 현금 매입. 대출 없이 현금으로 사는 것. 자금 출처 확인을 피하기 쉽다.
+12|The buyer is a limited liability company.|구매자는 유한책임회사예요.|핵심: limited liability company = 유한책임회사(LLC). 소유자가 누구인지 가릴 수 있는 회사 형태.
+13|My analyst does. She's the better half of my marriage.|제 분석관이 했습니다. 제 결혼 생활의 더 나은 쪽이죠.|핵심 문장 101
+14|Paper four is the report itself. A bank files a suspicious activity report when a customer behaves strangely.|네 번째 종이는 보고서 자체예요. 고객이 이상하게 행동하면 은행이 의심거래 보고서를 제출합니다.|핵심: suspicious activity report = 의심거래 보고서. 이상한 거래를 은행이 당국에 알리는 서류.

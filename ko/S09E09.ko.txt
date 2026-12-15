@@ -193,9 +193,9 @@ S14: 지하실. 오후 6시 15분. 탁자 위 위성전화가 울린다. 란두�
 178: 마담. 당신 부모를 안다고 하오.
 179: 그럼 내게서 아무것도 못 얻는다는 것도 알겠죠.
 EXPR:
-1|Reliable things kill.|믿을 만한 것이 사람을 죽인다.|"reliable" 의 반어적 사용.
+1|It is reliable. Reliable things kill.|믿을 만하죠. 믿을 만한 것이 사람을 죽여요.|핵심: Reliable things kill. = 믿을 만한 것이 사람을 죽인다.. "reliable" 의 반어적 사용.
 2|I promise nothing, and I pray for everything.|약속은 하지 않고 모든 걸 기도한다.|"nothing / everything" 대구.
-3|A professional commitment.|직업적 헌신.|악취를 농담으로 정당화.
+3|He kept it so someone might one day read it.|누군가 언젠가 읽을 수 있도록 간직했죠.|핵심 문장 068
 4|She is the daughter of a sergeant major.|부사관장의 딸이다.|"daughter of" 로 성격을 설명.
 5|We hide the score beneath the score.|우린 악보 밑에 악보를 숨긴다.|직업 비유.
 6|He didn't mean well. He meant everything.|선의가 아니라 전부였다.|"mean well / mean everything" 말장난.

@@ -147,4 +147,4 @@ EXPR:
 7|They do not stay when the line goes dead.|선이 끊어지면 그들은 머물지 않는다.|"when the line goes dead" 시간절.
 8|I used her. There is a difference.|이용한 거다. 다르다.|"There is a difference." 구분.
 9|A man who does not have to say it never learns how much it costs.|말할 필요가 없는 남자는 그게 얼마나 드는지 배우지 못한다.|"never learns how much" 간접 의문.
-10|It is quicker.|더 빠르다.|비교급 단문으로 냉소.
+10|It is quicker. Good night, dear.|더 빠르지. 잘 자라, 얘야.|핵심: It is quicker. = 더 빠르다.. 비교급 단문으로 냉소.

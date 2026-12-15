@@ -153,21 +153,21 @@ S9: 빈 슈타츠오퍼 입석 구역. 5월 15일 금요일 밤 9시 15분. 벨�
 143: 살아 있을 거예요. 한동안은 그것만으로 큰일이죠. 그리고 언젠가 햇살 좋은 현관에서 자신이 누군지 모르는 여인을 위해 카르디날슈니텐을 구울 거예요. 그걸로 충분할 거고요.
 144: 쉿. 시작해요.
 EXPR:
-1|a Heuriger|호이리게|빈 근교의 햇포도주 선술집.
-2|a retention schedule|보존 일정표|문서를 얼마 동안 보관할지 정한 규정.
+1|Mina, the first rule of a Heuriger is that nobody leaves until the accordion man has played the song about the donkey.|미나, 호이리게의 첫 규칙은 아코디언 아저씨가 당나귀 노래를 부르기 전엔 아무도 못 떠난다는 거예요.|핵심: a Heuriger = 호이리게. 빈 근교의 햇포도주 선술집.
+2|And the retention schedule on the copies?|사본의 보존 일정은요?|핵심: a retention schedule = 보존 일정표. 문서를 얼마 동안 보관할지 정한 규정.
 3|a certificate of destruction|파기 증명서|문서를 없앴다는 서명된 확인서.
-4|to witness|입회하다|어떤 일이 제대로 이뤄졌는지 직접 지켜보다.
-5|a brazier|화로|불을 피우는 금속 용기.
-6|chain-of-custody|증거 연속성|증거를 누가 언제 다뤘는지 끊김 없이 기록한 이력.
-7|declassification review|기밀 해제 심사|비밀 문서를 공개할지 판단하는 절차.
-8|a postcard|엽서|우표를 붙여 보내는 카드.
-9|a want ad|구인 광고|사람을 구하는 광고.
-10|bait|미끼|상대를 유인하기 위한 것.
-11|a successor|후임자|뒤를 이어 맡을 사람.
-12|an epitaph|묘비명|묘비에 새기는 글.
-13|the oral tradition|구전|글이 아닌 말로 전해지는 관습.
+4|They'll find her. She'll be in the margins, under a different name.|찾아낼 겁니다. 다른 이름으로 여백에 있을 거예요.|핵심 문장 023
+5|Then it is the best postcard I have ever received. May I keep it?|그럼 제가 받은 최고의 엽서네요. 제가 가져도 될까요?|핵심 문장 042
+6|Exhibit one. The Folded Page. I have your inventory, your chain-of-custody log, and a letter from the Assistant U.S. Attorney. The letter says the original is, quote, "no longer required for any proceeding, the facts being independently proven."|증거 1호, 접힌 종이입니다. 목록, 증거 연속성 기록, 연방 검사보의 편지가 있어요. 편지는 "독립적으로 사실이 입증되어 어떤 절차에도 원본이 더는 필요하지 않다"고 합니다.|핵심: chain-of-custody = 증거 연속성. 증거를 누가 언제 다뤘는지 끊김 없이 기록한 이력.
+7|I'm told you want to speak to me about the fourth floor.|4층 얘기를 하고 싶다고 들었어요.|핵심 문장 059
+8|Then I'll remember it. At my age, that's what a postcard is.|그럼 기억할게요. 제 나이엔 엽서가 그런 거예요.|핵심: a postcard = 엽서. 우표를 붙여 보내는 카드.
+9|Mina, what do you want from the first six months?|미나, 첫 6개월에 뭘 원해요?|핵심: a want ad = 구인 광고. 사람을 구하는 광고.
+10|You think it's bait.|미끼라고 보나요?|핵심: bait = 미끼. 상대를 유인하기 위한 것.
+11|A dying man cannot name a successor without it sounding like a will.|죽어 가는 사람이 후임을 지명하면 유언처럼 들려요.|핵심: a successor = 후임자. 뒤를 이어 맡을 사람.
+12|That's a good epitaph.|좋은 묘비명이네요.|핵심: an epitaph = 묘비명. 묘비에 새기는 글.
+13|It's in the oral tradition.|구전이에요.|핵심: the oral tradition = 구전. 글이 아닌 말로 전해지는 관습.
 14|to reduce to ash|재로 만들다|완전히 태워 없애다.
-15|a legend|위장 신분|가공 인물의 이름과 이력 전체.
+15|We give her a legend and a week.|위장 신분과 일주일을 줍니다.|핵심: a legend = 위장 신분. 가공 인물의 이름과 이력 전체.
 16|hiding in plain sight|눈에 보이는 곳에 숨기|너무 평범해서 눈에 띄지 않는 방식.
-17|a one-way mirror|일방 거울|한쪽에서만 보이는 거울.
-18|standing room|입석|좌석 없이 서서 보는 구역.
+17|You flew a very long way for a lemonade.|레모네이드 때문에 아주 멀리 날아왔네.|핵심 문장 077
+18|I'd like to say one thing. May I?|한 가지 말하고 싶습니다. 괜찮을까요?|핵심 문장 098

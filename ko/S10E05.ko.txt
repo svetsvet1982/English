@@ -174,7 +174,7 @@ EXPR:
 8|It is, regrettably, consistent.|유감스럽게도 일관된다.|"regrettably" 삽입부사.
 9|I wish to use his experience. He knows how they think.|그의 경험을 쓰고 싶다. 그들이 어떻게 생각하는지 안다.|"how they think" 간접의문.
 10|I'm going to let her think I'm learning something else.|그녀가 내가 다른 걸 알아내는 줄 알게 두겠다.|"let her think" 역이용 전략.
-11|beneficial owner|실소유주|금융·법률 용어, 명의 뒤의 실제 이익자.
-12|It's a retainer.|선급 보수입니다.|retainer = 선급 보수(입막음 위장에 쓰임).
+11|So the beneficial owner is a layer behind the layer.|그러니 실소유주는 층 뒤의 층에 있다는 거군요.|핵심: beneficial owner = 실소유주. 금융·법률 용어, 명의 뒤의 실제 이익자.
+12|The betrayal of an officer of Her Majesty's Secret Service.|여왕 폐하 비밀정보국 요원에 대한 배신입니다.|핵심 문장 084
 13|I could not possibly comment.|제가 논평할 입장이 아닙니다.|영국식 격식 회피 표현.
-14|a standing order|정기 이체|영국식 은행 용어.
+14|Followed by a standing order of one hundred thousand a quarter. Paid, as you see, to Mrs. Charlotte Ashdown, for the use of this box.|이후 분기별 십만 파운드의 정기이체가 이어집니다. 보시다시피 샬럿 애시다운 부인께 이 금고 사용료로 지급된 거죠.|핵심: a standing order = 정기 이체. 영국식 은행 용어.

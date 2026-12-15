@@ -148,9 +148,9 @@ EXPR:
 2|A technician will fight if you take away his coffee.|기술자는 커피를 뺏으면 싸운다.|전형적 직업 유머.
 3|It's not meant to be comforting. It's meant to be true.|위로하려는 게 아니라 사실을 말하려는 것이다.|"It's not meant to be X. It's meant to be Y."
 4|We go in with a piece of paper signed by a judge and a battering ram. In that order.|판사 서명 종이와 파성퇴를 들고 그 순서로 들어간다.|"In that order" 순서 강조.
-5|Not blind. Sleepy.|맹점이 아니라 졸린 상태다.|"Not X. Y." 정확한 용어 교정.
+5|Not blind. Sleepy. The internal system continues. The sensors will be off, but the doors will not.|맹점이 아니라 졸린 상태야. 내부 시스템은 계속 돌아. 센서는 꺼져도 문은 안 꺼져.|핵심: Not blind. Sleepy. = 맹점이 아니라 졸린 상태다.. "Not X. Y." 정확한 용어 교정.
 6|Then I'll be rude to it.|그럼 무례하게 대하겠다.|"be rude to" 물건을 의인화한 농담.
 7|A very poetic place to hide a war.|전쟁을 숨기기엔 아주 시적인 곳.|"a very poetic place to hide" 이름의 아이러니.
 8|I don't have clearance to be arrested. — You've got one. It's the Fourth Amendment.|체포될 인가가 없다. — 있다. 수정헌법 4조다.|"clearance" 말장난.
-9|Persistent awareness.|지속적 인지.|감시를 완곡하게 부르는 용어.
+9|We call it "persistent awareness."|"지속적 인지"라고 부르죠.|핵심: Persistent awareness. = 지속적 인지.. 감시를 완곡하게 부르는 용어.
 10|Execute it with restraint.|절제해서 집행하라.|"execute a warrant" 영장 집행.

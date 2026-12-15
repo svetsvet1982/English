@@ -168,7 +168,7 @@ EXPR:
 8|Not today, Mr. Whitlock. Not for a swallow.|오늘은 아니다, 휘트록 씨. 제비 때문에 달아나진 않는다.|상황에 안 맞는 유머로 죽음 앞에 의연함을 드러내는 마무리.
 9|I'm only a broker.|저는 중개인일 뿐이다.|책임을 줄이는 "I'm only a ..." 구문.
 10|A man who waits that long is waiting for something he already knows.|그렇게 오래 기다리는 사람은 이미 아는 걸 기다리는 것이다.|관찰에서 결론을 이끌어내는 문장.
-11|designated|지정된|제재 대상 명단에 공식적으로 올라간.
-12|frozen assets|동결 자산|제재로 인해 움직일 수 없게 된 재산.
-13|secondary sanctions|2차 제재|제재 대상과 거래한 제3국 기업·은행에 가하는 제재.
-14|front company|위장 회사|진짜 소유자나 목적을 숨기기 위해 내세우는 회사.
+11|The list is kept by the Treasury. People on it are designated. Their American assets are frozen.|명단은 재무부가 관리합니다. 올라간 사람들은 지정 대상이 되고, 미국 내 자산이 동결돼요.|핵심: designated = 지정된. 제재 대상 명단에 공식적으로 올라간.
+12|And the frozen assets?|동결된 자산은요?|핵심: frozen assets = 동결 자산. 제재로 인해 움직일 수 없게 된 재산.
+13|That is secondary sanctions. If the bank deals with a designated person, the bank itself may be cut off from dollars.|그게 2차 제재예요. 은행이 지정 대상과 거래하면 은행 자체가 달러 거래를 끊길 수 있어요.|핵심: secondary sanctions = 2차 제재. 제재 대상과 거래한 제3국 기업·은행에 가하는 제재.
+14|Which is why a front company is useful.|그래서 위장 회사가 쓸모 있죠.|핵심: front company = 위장 회사. 진짜 소유자나 목적을 숨기기 위해 내세우는 회사.

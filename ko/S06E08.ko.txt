@@ -166,7 +166,7 @@ EXPR:
 8|I'm not running. I'm a woman with groceries.|안 뛴다. 장 본 여자다.|"I'm a X" 침착함을 위장하는 농담.
 9|It doesn't exist. — It does now.|없는 책이에요. — 이제 있습니다.|짧은 반박으로 위협을 암시.
 10|Good. I'd hate to be wrong about that too.|좋아. 그것도 틀리고 싶지 않다.|"I'd hate to be wrong about" 냉소적 대응.
-11|fixed-price contract|정액 계약|실제 비용과 관계없이 정해진 금액만 주는 계약.
-12|cost-plus contract|원가 가산 계약|비용 전부에 일정 이윤을 더해 주는 계약.
-13|overhead|간접비|임대료 등 제품에 직접 들지 않는 공통 비용.
-14|outlier|이상치|다른 값들과 동떨어진 값.
+11|Sometimes. Mostly because of the contract type. A fixed-price contract says: I pay you ten million, whatever it costs you.|가끔은요. 대개는 계약 유형 때문이에요. 정액 계약은 이렇게 말합니다. 얼마가 들든 천만 달러를 주겠다.|핵심: fixed-price contract = 정액 계약. 실제 비용과 관계없이 정해진 금액만 주는 계약.
+12|So the surplus is paying for something else.|그럼 남은 돈이 다른 걸 대고 있는 거네요.|핵심 문장 021
+13|Park's souvenirs. The prosecutor took it to her prosecutor general.|박의 기념품입니다. 검사가 검찰총장에게 가져갔죠.|핵심 문장 062
+14|He's walking back to the car. He's driving away.|차로 돌아가요. 떠나요.|핵심 문장 113

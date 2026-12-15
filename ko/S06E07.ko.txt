@@ -149,5 +149,5 @@ EXPR:
 6|I'd rather not. She thinks I'm a good man.|안 하겠다. 아내는 날 좋은 사람으로 안다.|"I'd rather not" 정중한 거절.
 7|The money does not come from an enemy. It comes from the buyer.|돈은 적에게서 오지 않는다. 구매자에게서 온다.|"does not come from X. It comes from Y" 반전 서술.
 8|It's a stage set for an inspection that never comes.|오지도 않을 감사를 위한 무대 세트.|"a stage set for" 가짜 현장 비유.
-9|He's counting wolves.|늑대를 센다.|"counting sheep" 변형 은유.
+9|He says he's counting wolves.|늑대를 센다고 해요.|핵심: He's counting wolves. = 늑대를 센다.. "counting sheep" 변형 은유.
 10|It's meant to be fair.|공정하자는 거다.|"be meant to be" 의도와 실제의 괴리.

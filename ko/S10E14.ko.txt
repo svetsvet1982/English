@@ -172,7 +172,7 @@ EXPR:
 8|Like a very expensive convent.|아주 비싼 수녀원 같다.|"like a ..." 은유로 묘사.
 9|Anna will not go with a stranger.|안나는 낯선 사람과 가지 않는다.|부모의 조건 제시.
 10|She came twice a year, and brought the girls books.|일 년에 두 번 와서 소녀들에게 책을 가져다줬다.|악의 얼굴에 깃든 친절 디테일.
-11|exigent circumstances|긴급 상황(영장 없이 진입 가능)|법률 용어.
-12|inadmissible|증거능력이 없는|법정 용어, admissible의 반대.
-13|after the fact|사후에|"after the fact" 일이 끝난 뒤.
-14|protective custody|보호 구금|증인 보호 용어.
+11|Mr. Whitlock, I must be clear about the legal footing. This search was conducted under danger in delay, Gefahr im Verzug. An exigent circumstance. A child was in peril. That excuses the absence of a judge's signature for the entry itself.|휘틀록 씨, 법적 근거를 분명히 해야겠습니다. 이번 수색은 지체 시 위험, 즉 긴급 상황 하에서 이루어졌습니다. 아이가 위험에 처해 있었죠. 그것이 진입 자체에 대한 판사 서명 부재를 정당화합니다.|핵심: exigent circumstances = 긴급 상황(영장 없이 진입 가능). 법률 용어.
+12|If he declines, everything in this room is inadmissible.|거부하면 이 방의 모든 건 증거능력이 없습니다.|핵심: inadmissible = 증거능력이 없는. 법정 용어, admissible의 반대.
+13|Because the alternative is being sure about the wrong thing.|대안은 틀린 것에 확신하는 거니까요.|핵심 문장 076
+14|By Tuesday the witness will be under protective custody.|화요일이면 증인은 보호 구금 아래 있을 겁니다.|핵심: protective custody = 보호 구금. 증인 보호 용어.

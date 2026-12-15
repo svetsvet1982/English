@@ -151,7 +151,7 @@ EXPR:
 3|You are younger than I thought.|생각보다 젊다.|"than I thought" 비교.
 4|I have stepped over a great many things in my life.|평생 아주 많은 것을 넘어 왔다.|"step over" 선 넘기의 응수.
 5|I have followed yours with great horror.|큰 공포로 선생님의 경력을 지켜봤다.|"with great pleasure" 되받기.
-6|It is arithmetic.|산수다.|"It is arithmetic" 사실 냉정 강조.
+6|Then you have seen the greatest work of art of the twentieth century.|그럼 20세기 최고의 예술 작품을 본 거요.|핵심 문장 074
 7|One cannot prove a negative.|부정은 증명할 수 없다.|"prove a negative" 논리 격언.
 8|A business sells things. A profession serves a client.|사업은 물건을 팔고, 직업은 의뢰인을 섬긴다.|대구 정의.
 9|You have already accepted. You sat.|이미 수락했다. 앉았으니까.|행동이 곧 동의.

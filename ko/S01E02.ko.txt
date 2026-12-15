@@ -160,7 +160,7 @@ EXPR:
 8|Not "try." Not "do your best." Promise.|'노력'이 아니라 '최선'이 아니라 약속을.|상대에게 모호한 표현을 거부할 때.
 9|It is not a surprise; it is a condition, like weather.|놀랍지 않아요. 날씨 같은 조건이죠.|감시받는 삶을 담담히 표현하는 비유.
 10|put a pin in it|일단 보류해 두다|"Let's put a pin in it" - 지금 결론 내지 말고 나중에 다시 다루자는 관용구.
-11|tail|미행자|몰래 뒤따르는 사람.
-12|choke point|병목 지점|따라오는 사람이 반드시 지나야 해서 드러나는 곳.
-13|dry cleaning|미행 털기|미행을 따돌리거나 확인하려고 일부러 걷는 경로.
-14|boxing|포위 미행|앞·뒤·옆에서 대상을 에워싸는 감시 방식.
+11|Is that a tail?|미행입니까?|핵심: tail = 미행자. 몰래 뒤따르는 사람.
+12|Make a choke point.|병목을 만드세요.|핵심: choke point = 병목 지점. 따라오는 사람이 반드시 지나야 해서 드러나는 곳.
+13|Dry cleaning. You walk a route that cleans your trail of anyone who is dirty.|드라이클리닝입니다. 미행자를 털어 내도록 경로를 걷는 거죠.|핵심: dry cleaning = 미행 털기. 미행을 따돌리거나 확인하려고 일부러 걷는 경로.
+14|Good. That's a second one. They are boxing him, one ahead, one behind, one beside.|좋아요. 두 번째군요. 그가 상자 안에 갇히는 형국입니다. 앞, 뒤, 옆에 하나씩.|핵심: boxing = 포위 미행. 앞·뒤·옆에서 대상을 에워싸는 감시 방식.

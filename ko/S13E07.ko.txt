@@ -140,17 +140,17 @@ S10: 브라티슬라바의 안가. 오전 11시 30분. 일세가 머그잔을 �
 129: 그럼 누구에게요?
 130: 저에게요.
 EXPR:
-1|exfiltration|탈출 작전|위험한 사람을 몰래 안전한 곳으로 빼내는 일.
-2|a decoy|미끼|추적자의 주의를 돌리려 대신 내보내는 사람이나 물건.
-3|the gray man|회색 인간|아무에게도 기억되지 않게 평범하게 행동하는 사람.
-4|a safe house|안가|협력자를 숨기는 비밀 거처.
-5|a prepaid phone|선불폰|신원 등록 없이 쓰는 선불 휴대전화.
-6|an emergency phone|비상 전화|위급 상황 신호용으로 숨겨 둔 전화.
-7|a burn notice|신분 노출 통보|정보원이나 요원이 더는 믿을 수 없다고 공식 알리는 통보.
-8|a transfer order|이송 지시서|환자를 다른 시설로 옮기라는 서류.
-9|a checkpoint|검문소|차량과 신분증을 검사하는 지점.
-10|memory care|기억 치료 병동|치매 환자를 위한 돌봄 시설.
-11|on the ground|현장에서|작전 현장에 직접 있는.
+1|Exfiltration is just surveillance detection run backward. We're not asking whether she's followed. We're making sure that when they discover she's gone, they are following nobody.|탈출은 감시 탐지를 거꾸로 돌리는 겁니다. 그녀가 미행당하는지 묻는 게 아니라, 그녀가 사라진 걸 알았을 때 그들이 아무도 쫓고 있지 않게 만드는 거죠.|핵심: exfiltration = 탈출 작전. 위험한 사람을 몰래 안전한 곳으로 빼내는 일.
+2|Tonight, nine o'clock. She'll be home, because she has nowhere else to be. Cho drives. Lenka is the decoy. Nate is on the ground at the bakery.|오늘 밤 9시. 갈 곳이 없으니 집에 있을 거예요. 조가 운전하고 렌카가 미끼, 네이트는 빵집에서 현장을 맡아요.|핵심: a decoy = 미끼. 추적자의 주의를 돌리려 대신 내보내는 사람이나 물건.
+3|Is that why they call you the gray man?|그래서 회색 인간이라고 부르는 건가요?|핵심: the gray man = 회색 인간. 아무에게도 기억되지 않게 평범하게 행동하는 사람.
+4|I have never run from anything in my life.|저는 평생 아무것에서도 도망친 적이 없어요.|핵심 문장 026
+5|I left the lamp on. The one by the window.|등을 켜 놨어요. 창가 등을요.|핵심 문장 045
+6|The emergency phone. The one we gave her, sewn in the coat hem. When it rings, someone says "It's raining in Linz." She answers "Is it sunny in Salzburg?" Then she knows the plan is live.|비상 전화예요. 우리가 준, 코트 단에 꿰맨 거요. 울리면 누가 "린츠엔 비가 와요"라고 하고, 그녀는 "잘츠부르크는 맑아요?"라고 답해요. 그러면 작전이 시작됐다는 걸 알죠.|핵심: an emergency phone = 비상 전화. 위급 상황 신호용으로 숨겨 둔 전화.
+7|The lady in the back, may I see your identity card?|뒤에 계신 분, 신분증 볼 수 있을까요?|핵심 문장 069
+8|You have the transfer order?|이송 지시서는 가져오셨나요?|핵심: a transfer order = 이송 지시서. 환자를 다른 시설로 옮기라는 서류.
+9|Dan once drove through four checkpoints in Sarajevo with a duck in the back seat.|댄은 사라예보에서 뒷좌석에 오리를 태우고 검문소 네 개를 통과한 적이 있어요.|핵심: a checkpoint = 검문소. 차량과 신분증을 검사하는 지점.
+10|A private clinic with a memory care ward.|기억 치료 병동이 있는 사립 클리닉이에요.|핵심: memory care = 기억 치료 병동. 치매 환자를 위한 돌봄 시설.
+11|I never thought it would be this. I thought a document and a signature, and then the Americans would take care of it.|이럴 줄은 몰랐어요. 서류 하나와 서명이면, 그다음은 미국인들이 알아서 해 줄 줄 알았죠.|핵심 문장 090
 12|she takes after her father|아버지를 닮았다|take after는 성격이나 외모가 닮다.
 13|a long way from|~에서 멀리 떨어진|거리나 출신에서 멀다는 표현.
-14|to be retrieved|회수되다|위험한 곳에서 안전하게 데려와지다.
+14|Of course she was. She takes after her father.|그럼요. 아버지를 닮았으니까요.|핵심 문장 117

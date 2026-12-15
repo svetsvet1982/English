@@ -136,11 +136,11 @@ S6: 대사관 지하실, 늦은 저녁. 화상 속의 프리야.
 129: 카탸의 이름. 새 계좌에 그녀 이름을 넣었어. "넌 우리 거"라는 말이거나, 그녀가 입을 열면 유죄처럼 보이게 하려는 거지. 어느 쪽이든 그녀는 갇혔어.
 130: 아니면 선물일 수도 있어요. 당신에게 종이를 준 대가로 그녀에게 지급한 걸 수도요. 네이트, 두려워해야 할지 감탄해야 할지 모르겠지만, 이 게임을 정확히 아는 누군가가 한 일이에요.
 EXPR:
-1|a worse question|더 나쁜 질문|답은 나왔지만 더 어려운 문제가 생겼을 때. "I have an answer and a worse question."
+1|That's the worse question. Either the Russians scrubbed her to hide who she was, which makes her a defector in trouble, or someone else scrubbed her to protect her, which makes her something else entirely.|그게 더 나쁜 질문이에요. 러시아가 정체를 숨기려고 지웠다면 곤경에 처한 망명자고, 다른 누가 보호하려고 지웠다면 전혀 다른 존재죠.|핵심: a worse question = 더 나쁜 질문. 답은 나왔지만 더 어려운 문제가 생겼을 때. "I have an answer and a worse question."
 2|Deleting a name is what you do when you want a person to be hard to find, not gone.|이름을 지우는 건 사람을 없애려는 게 아니라 찾기 어렵게 만들려는 것이다.|추론 문장 구조: "X is what you do when you want Y."
-3|round-tripping|순환 거래|돈이 해외로 갔다가 투자처럼 돌아오게 하는 세탁 수법.
+3|I have a long memory and a short temper, which makes me a useful friend and a terrible employee. What do you want to know?|기억력은 길고 성질은 급해서 쓸모 있는 친구이자 형편없는 직원이죠. 뭘 알고 싶습니까?|핵심 문장 079
 4|The man who classifies the report controls who sees how much the contract cost.|보고서를 분류하는 사람이 누가 계약 비용을 보는지 통제한다.|분류 권한이 곧 권력이라는 설명.
-5|half-formed reports|덜 된 보고서|홀리스의 취향: "Half-formed reports are my favorite kind."
+5|I didn't want to give you a half-formed report.|덜 된 보고서를 드리고 싶지 않았습니다.|핵심: half-formed reports = 덜 된 보고서. 홀리스의 취향: "Half-formed reports are my favorite kind."
 6|Initials are the cheapest form of accusation.|이니셜은 가장 값싼 고발 형식이다.|증거 없는 암시를 경계하는 날카로운 표현.
 7|Do not fall in love with a source.|정보원과 사랑에 빠지지 마라.|정보 업계의 기본 수칙.
 8|A leak isn't always a person with a plan. Sometimes it's a person with a sandwich.|유출이 꼭 계획 있는 사람의 짓은 아니다. 샌드위치를 든 사람일 때도 있다.|내부 보안 사고의 현실을 유머로 압축.

@@ -165,7 +165,7 @@ EXPR:
 8|They knew before I got out of the car.|차에서 내리기도 전에 알았다.|"before I got out of the car" 시점의 표현.
 9|I'm telling you they were in the alley before we were.|우리보다 먼저 골목에 있었다는 말이다.|"I'm telling you ..." 핵심 결론을 못 박음.
 10|A real man, a dentist in Allentown. The indictment's invented.|처남은 실존하는 앨런타운의 치과의사지만 기소는 지어낸 것이다.|"real vs. invented" 허위 정보 설계 방식.
-11|on the record|공개 발언으로|실명으로 인용되어도 좋다는 조건.
-12|on background|출처 비공개 조건으로|정보는 쓰되 이름은 밝히지 않는 방식.
-13|embargo|엠바고·보도 유예|정해진 시각 전까지 보도를 금지하는 약속.
-14|right of reply|반론권|보도 대상이 자기 입장을 밝힐 권리.
+11|Off the record means nothing printed.|비공개는 아무것도 싣지 않는다는 뜻이고.|핵심: on the record = 공개 발언으로. 실명으로 인용되어도 좋다는 조건.
+12|On background means I can use the information but not your name. I would write, a longtime local editor.|익명 취재는 정보는 쓰되 이름은 쓰지 않는다는 뜻입니다. '오랜 지역 편집자'라고 쓰겠죠.|핵심: on background = 출처 비공개 조건으로. 정보는 쓰되 이름은 밝히지 않는 방식.
+13|And when we publish, there is an embargo.|그리고 보도 때는 엠바고가 있어요.|핵심: embargo = 엠바고·보도 유예. 정해진 시각 전까지 보도를 금지하는 약속.
+14|That is the right of reply.|그게 반론권입니다.|핵심: right of reply = 반론권. 보도 대상이 자기 입장을 밝힐 권리.

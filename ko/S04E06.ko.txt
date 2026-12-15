@@ -151,7 +151,7 @@ S20: 병실. 오후 7시 45분. 코발이 오어를 본다. 오어가 두 손을
 130: 그들이 맞기를 바랍니다.
 EXPR:
 1|I'd deny we've met.|만난 적 없다고 부인하겠다.|"I'd deny ..." 공식 부인(deniability)을 말하는 첩보 어법.
-2|The gentle reminder.|부드러운 상기.|위협을 완곡하게 이름 붙인 표현. 구타 없는 압박도 포함.
+2|A very old one. In the Soviet days, they'd move the furniture in your flat three inches. They called it "the gentle reminder." You'd come home, and the clock was on the wrong shelf.|아주 오래된 거예요. 소련 시절에는 아파트 가구를 3인치 옮겼어요. "부드러운 상기"라고 불렀죠. 돌아오면 시계가 다른 선반에 있어요.|핵심: The gentle reminder. = 부드러운 상기.. 위협을 완곡하게 이름 붙인 표현. 구타 없는 압박도 포함.
 3|We aren't thieves. We don't want your money.|우리는 도둑이 아니다. 돈은 필요 없다.|"We aren't ..., We don't ..." 짧은 부정으로 의도를 밝힘.
 4|A reminder. That you are a guest.|상기다. 당신은 손님이라는 것.|"A reminder. That ..." 문장을 끊어 강조하는 위협의 문체.
 5|We're strangers. It's the best kind of friend.|우리는 낯선 사람이다. 최고의 친구다.|역설적 위트. 정체 부인을 장난으로 포장.

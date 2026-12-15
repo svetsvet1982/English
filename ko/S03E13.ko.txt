@@ -148,7 +148,7 @@ EXPR:
 4|I'd rather be betrayed by strangers who helped than by friends who didn't.|돕지 않은 친구에게 배신당하느니 도운 낯선 사람에게 배신당하겠다.|"would rather A than B" 대비 구조.
 5|They've built a house and given you a key.|집을 지어서 열쇠를 줬다.|누명을 완성된 집에 비유한 표현.
 6|They waited for the disaster, and then they disowned. This time, they disowned in advance.|재앙을 기다렸다가 부인한다. 이번엔 미리 부인했다.|"in advance"로 시점 이상을 짚는 추리 문장.
-7|It's a team.|팀이다.|"That's not a plan." "It's a team." 짧은 맞받아치기.
+7|I don't know what you're talking about. Nate, if there's a cable, I'll find it.|무슨 말인지 모르겠어요. 네이트, 그런 전문이 있다면 찾아내겠어요.|핵심 문장 082
 8|I'm not here. I'm in a staff meeting.|나는 여기 없다. 직원 회의 중이다.|"I'm not here"로 부인 가능성을 만드는 관용 어법.
 9|Treat her badly. She's used to it.|험하게 다뤄라. 익숙하니까.|농담으로 애정을 전하는 반어법.
 10|He sent me the only officer in thirty years who made me want to stay.|30년 만에 내가 남고 싶게 만든 유일한 요원을 보내 줬다.|"made me want to + 동사" 감정을 인정하는 칭찬.

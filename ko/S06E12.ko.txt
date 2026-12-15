@@ -146,7 +146,7 @@ EXPR:
 4|Every system has a weakness. It's built into the schedule, like a flaw in a crystal.|모든 체계에 약점이 있다. 결정의 흠처럼 일정에 새겨져 있다.|"like a flaw in a crystal" 비유.
 5|I have noticed that Americans lie more convincingly after food.|미국인은 먹은 뒤 더 설득력 있게 거짓말한다.|문화 비교 농담.
 6|Tolerated until he isn't.|용인되다 안 되는 순간까지.|"until he isn't" 짧은 반전.
-7|A traitor eats.|반역자도 먹는다.|일상 속 반전의 짧은 논평.
-8|I needed to.|믿어야 했다.|"I needed to" 자기합리화의 속내.
+7|Of course. A traitor eats.|당연하죠. 반역자도 먹으니까요.|핵심: A traitor eats. = 반역자도 먹는다.. 일상 속 반전의 짧은 논평.
+8|Special Agent Collins, FBI. We'd like a word.|FBI 콜린스 특별수사관입니다. 잠시 말씀 좀 하겠습니다.|핵심 문장 087
 9|A spy for a spy.|간첩 대 간첩.|"X for a Y" 교환 구조.
 10|I am the victim of a forgery.|저는 위조의 피해자다.|"the victim of" 변명의 틀.

@@ -167,7 +167,7 @@ EXPR:
 8|It is why I do not wish to be sold another.|그래서 또 팔리고 싶지 않다.|"be sold another" 설득당하기 거부.
 9|It's a joke, or a leash.|농담이거나 목줄이다.|"X, or Y." 두 선택지 압축.
 10|I need to see the chessboard.|체스판을 봐야 한다.|비유로 판 전체 조망.
-11|Self-Defense Forces|자위대|일본의 군대에 해당하는 조직의 공식 명칭.
-12|exclusively defensive posture|전수방위|공격하지 않고 방어만 한다는 일본의 기본 방침.
-13|threatening Japan's survival|일본의 존립을 위협하는|집단적 자위권을 인정하는 법적 조건을 나타내는 표현.
+11|We have Self-Defense Forces. In Japan, the difference is not a joke. It is the whole law.|우리에겐 자위대가 있습니다. 일본에서 그 차이는 농담이 아니라 법 전체입니다.|핵심: Self-Defense Forces = 자위대. 일본의 군대에 해당하는 조직의 공식 명칭.
+12|We call it an exclusively defensive posture.|우리는 이를 전수방위라고 부릅니다.|핵심: exclusively defensive posture = 전수방위. 공격하지 않고 방어만 한다는 일본의 기본 방침.
+13|Then the lawyers meet. A cabinet decision may call it a situation threatening Japan's survival.|그러면 법률가들이 모입니다. 각의 결정으로 일본의 존립을 위협하는 사태라고 볼 수도 있죠.|핵심: threatening Japan's survival = 일본의 존립을 위협하는. 집단적 자위권을 인정하는 법적 조건을 나타내는 표현.
 14|not yet, and not in public|아직은 아니고, 공개적으로는 아니다|거절도 승낙도 아닌 외교적 완곡어법.

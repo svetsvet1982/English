@@ -161,17 +161,17 @@ S16: 상황실. 오후 7시 57분. 화면에 흰 꽃이 핀다. 중국 어뢰가
 144: 아닙니다, 대통령님. 르자오의 요리사에게 감사하십시오.
 145: 그리고 카디건을 입은 남자에게도.
 EXPR:
-1|Let him finish.|끝까지 말하게 둬라.|말을 가로막는 사람에게 쓰는 명령.
+1|By arithmetic, Aldous. Let him finish.|산수였네, 올더스. 끝까지 들어 보지.|핵심: Let him finish. = 끝까지 말하게 둬라.. 말을 가로막는 사람에게 쓰는 명령.
 2|By arithmetic, not luck.|운이 아니라 산수로.|"arithmetic" 시리즈 반복.
 3|It is a description, not an accusation.|비난이 아니라 묘사다.|"It is a description." 방어적 반박.
 4|There is no reason, but there is no harm.|이유는 없지만 해될 것도 없다.|"no ... but no ..." 병렬 부정.
 5|A war priced is a war avoided.|가격이 매겨진 전쟁은 피해진 전쟁이다.|"priced / avoided" 대구.
-6|Then he's overdue.|그럼 실패할 때가 됐다.|"overdue" 도래할 때.
+6|The Chair's. I do not control the Chair.|의장의 것입니다. 저는 의장을 통제하지 못합니다.|핵심 문장 065
 7|Do nothing that looks like a first strike.|선제 타격처럼 보이는 일은 하지 마라.|"look like" 로 신호 관리.
 8|Then we are all wrong together, and it will not matter.|그럼 우리 모두 같이 틀린 거고 상관없다.|"wrong together" 결과의 규모.
 9|We are not firing.|우리는 쏘지 않는다.|짧은 정직한 문장.
 10|Thank a cook in Rizhao.|르자오의 요리사에게 감사하라.|"Thank ..." 의외의 공로자.
-11|escalation|확전·긴장 고조|갈등이 점점 더 큰 단계로 번지는 것.
-12|red line|레드라인|넘으면 보복하겠다고 선언한 한계선.
-13|off-ramp|출구 전략|체면을 지키며 갈등에서 물러날 수 있는 길.
-14|deconfliction|우발 충돌 방지 조율|상대와 위치를 공유해 실수로 충돌하는 일을 피하는 것.
+11|Whitlock, the room keeps saying escalation. I want you to tell me how it works, in words I could say to a farmer in Ohio.|휘틀록, 이 방에선 계속 확전이라는 말을 합니다. 오하이오의 농부에게 할 수 있는 말로 어떻게 돌아가는지 설명해 주세요.|핵심: escalation = 확전·긴장 고조. 갈등이 점점 더 큰 단계로 번지는 것.
+12|So a red line is a promise.|그러니 레드라인은 약속이군요.|핵심: red line = 레드라인. 넘으면 보복하겠다고 선언한 한계선.
+13|An off-ramp. A way for both sides to step back and say they won.|출구입니다. 양쪽이 물러서면서 이겼다고 말할 수 있는 길이죠.|핵심: off-ramp = 출구 전략. 체면을 지키며 갈등에서 물러날 수 있는 길.
+14|Deconfliction. Such a long word for staying out of each other's way.|우발 충돌 방지. 서로 길을 비켜 주는 일에 아주 긴 단어네요.|핵심: deconfliction = 우발 충돌 방지 조율. 상대와 위치를 공유해 실수로 충돌하는 일을 피하는 것.

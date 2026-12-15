@@ -164,7 +164,7 @@ EXPR:
 8|I was going to tell you.|말하려고 했다.|"was going to" 지연한 고백. 변명의 뉘앙스.
 9|The Unraveling began with you.|와해는 당신에서 시작됐다.|"began with you" 충격적 책임 귀속.
 10|Don't hurt her. She's an innocent in every way that matters.|다치게 하지 마라. 중요한 모든 면에서 결백한 사람이다.|"in every way that matters" 핵심적 기준에서 결백함.
-11|polygraph|거짓말탐지기|호흡·맥박·땀의 변화를 재는 검사.
-12|baseline|기준선|정상 반응을 확인하려고 먼저 잡는 기준.
-13|unexplained affluence|설명되지 않는 부유함|수입에 비해 지나치게 많은 지출.
-14|conflict of interest|이해충돌|공적 임무와 사적 이해가 부딪히는 상황.
+11|Nate, you are the business. You just don't know it.|네이트, 당신이 그 일이에요. 모를 뿐이죠.|핵심 문장 061
+12|We ask control questions first, harmless ones, to establish a baseline.|먼저 대조 질문, 무해한 질문을 던져서 기준선을 잡아요.|핵심: baseline = 기준선. 정상 반응을 확인하려고 먼저 잡는 기준.
+13|We call it unexplained affluence.|이를 설명되지 않는 부유함이라고 부릅니다.|핵심: unexplained affluence = 설명되지 않는 부유함. 수입에 비해 지나치게 많은 지출.
+14|And a conflict of interest?|그럼 이해충돌은요?|핵심: conflict of interest = 이해충돌. 공적 임무와 사적 이해가 부딪히는 상황.

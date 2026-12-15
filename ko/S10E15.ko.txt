@@ -155,7 +155,7 @@ EXPR:
 4|Whatever she tells you, will you believe it?|무슨 말을 해도 믿겠나?|"whatever" 양보절로 던지는 질문.
 5|The difference between a weapon and a man who fires it.|무기와 그걸 쏘는 사람의 차이.|책임 회피를 비유로.
 6|It has been enough, for thirty years.|삼십 년 동안 충분했다.|"has been enough" 지속된 합리화.
-7|Within my authority.|내 권한 안이다.|법적 방어의 정형.
+7|She was a very remarkable woman. She believed that if one wished to avoid a war, one must first be willing to commit small crimes.|대단한 분이었어요. 전쟁을 피하려면 먼저 작은 범죄를 저지를 각오가 있어야 한다고 믿었죠.|핵심 문장 061
 8|Inadmissible. He is dead.|증거 능력이 없다. 죽었다.|법정 용어 "inadmissible".
 9|Because I am tired of being the sleeve.|소매 노릇에 지쳤다.|비유를 받아 쓰는 마무리.
 10|You don't. It's what makes you reliable.|안 믿는다. 그래서 믿을 만하다.|역설적 신뢰.

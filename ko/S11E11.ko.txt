@@ -172,7 +172,7 @@ EXPR:
 8|Then Seoul will be annoyed.|그럼 서울이 짜증 내겠다.|위험을 가볍게 넘기는 반응.
 9|Let them reach the door.|문까지 오게 놔둬라.|함정의 표현.
 10|The exercise needs a witness.|훈련에는 증인이 필요하다.|초대장의 서늘한 문구.
-11|rules of engagement|교전규칙|군사 용어, ROE.
-12|the two-person rule|2인 규칙|핵·기밀 취급 절차.
+11|Under the rules of engagement, at DEFCON three, the commander is allowed to authorize a limited response without waiting for the National Command Authority.|교전규칙상 데프콘 3에서는 지휘관이 국가지휘당국을 기다리지 않고 제한적 대응을 승인할 수 있어요.|핵심: rules of engagement = 교전규칙. 군사 용어, ROE.
+12|Without the President, but only with a two-person rule: two officers, two keys, two separate confirmations. It's supposed to make a mistake impossible.|대통령 없이요. 하지만 2인 규칙이 있어요. 장교 둘, 열쇠 둘, 별개의 확인 두 번. 실수가 불가능하게 하려는 거죠.|핵심: the two-person rule = 2인 규칙. 핵·기밀 취급 절차.
 13|If it's not a rule, it's a ritual.|규칙이 아니라 의식이다.|"not A, (but) B" 대조.
-14|launch on warning|경고 즉시 발사|전략 태세 용어.
+14|The word 'launch on warning.'|'경고 즉시 발사'라는 말.|핵심: launch on warning = 경고 즉시 발사. 전략 태세 용어.

@@ -161,16 +161,16 @@ S15: 식물원 업무용 도로. 오후 6시 15분. 경찰 저지선, 황혼 속
 145: 그럼 최소한 추락이 헛되지는 않았네요.
 EXPR:
 1|It's why I'm able to use it.|그래서 쓸 수 있는 거다.|"You have no authority." 에 대한 반전 대답.
-2|It researches us.|우리를 연구한다.|"research arm" 을 비틀어 대꾸.
+2|It is. It researches us.|맞습니다. 우리를 연구하죠.|핵심: It researches us. = 우리를 연구한다.. "research arm" 을 비틀어 대꾸.
 3|Tell your voice the wrong city.|목소리에게 엉뚱한 도시를 말하라.|거짓 정보를 흘려 추적하는 기법.
 4|Then I'll know who comes.|그럼 누가 오는지 알게 된다.|"who comes" 함정 설계.
-5|I'm very persistent.|나는 아주 끈질기다.|"You cannot be everywhere." 에 대한 대답.
+5|Someone with access to personnel files. Not the station.|인사 파일에 접근할 수 있는 누군가입니다. 지국은 아닙니다.|핵심 문장 020
 6|It's always a trap.|늘 함정이다.|"It could be a trap." 에 대한 체념적 대꾸.
 7|The only invitation I've had from someone who is afraid.|겁먹은 사람에게서 받은 유일한 초대.|"the only ... I've had from" 이유 제시.
-8|I sold him.|내가 그를 팔았다.|"sell someone" = 정보를 팔아 넘기다.
+8|Because from above I can see who follows.|위에서는 누가 따라오는지 보이니까요.|핵심 문장 085
 9|He has not decided.|그는 아직 결정하지 않았다.|죽음 앞의 불길한 완곡.
 10|At least the fall was not for nothing.|최소한 추락이 헛되지는 않았다.|"not for nothing" 이중 부정으로 위안.
-11|ordered departure|명령 출국|외교 철수 단계.
-12|persona non grata|기피 인물(외교관 추방 통보)|라틴어에서 온 외교 용어.
+11|Ordered departure, effective at one o'clock.|명령 출국, 오후 한 시 발효입니다.|핵심: ordered departure = 명령 출국. 외교 철수 단계.
+12|What if they declare someone persona non grata?|누가 기피 인물로 선언되면요?|핵심: persona non grata = 기피 인물(외교관 추방 통보). 라틴어에서 온 외교 용어.
 13|It requires no reason and admits no appeal.|이유가 필요 없고 항소도 허용하지 않는다.|"admit" = 허용하다(격식).
-14|a courtesy flight|호의 비행|"courtesy" 형용사적 사용.
+14|Tell them it is a courtesy flight. And that the Vienna Convention entitles us to move our own people.|호의 비행이라고 하세요. 그리고 빈 협약이 자국민 이동 권리를 보장한다고요.|핵심: a courtesy flight = 호의 비행. "courtesy" 형용사적 사용.

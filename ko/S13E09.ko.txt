@@ -167,21 +167,21 @@ S11: 아부다비 코르니시의 벤치. 2월 6일 금요일 아침 7시. 조�
 155: 비쌀 것 같네요.
 156: 제가 팔아 본 것 중 가장 비싼 거예요.
 EXPR:
-1|the recruitment cycle|포섭 주기|발견, 평가, 접근, 포섭, 관리의 순서.
-2|to assess|평가하다|포섭 대상의 동기와 약점을 판단하다.
+1|That is a long road for a short pitch.|짧은 제안치고는 먼 길이네요.|핵심 문장 025
+2|We've done spot. Ellen introduced him. We're in assess.|발견은 했고 엘런이 소개했어요. 지금은 평가 단계입니다.|핵심: to assess = 평가하다. 포섭 대상의 동기와 약점을 판단하다.
 3|to develop (a target)|접근해 관계를 키우다|표적과 신뢰 관계를 쌓는 단계.
-4|the pitch|제안|협력을 요청하는 핵심 대화.
-5|a false flag|가짜 깃발|다른 조직이나 이름을 내세워 접근하는 방식.
-6|a small favor|작은 부탁|사소한 부탁으로 상대와의 유대를 쌓는 기법.
+4|The long road is the pitch.|먼 길이 곧 제안이에요.|핵심: the pitch = 제안. 협력을 요청하는 핵심 대화.
+5|Which is why we use a false flag.|그래서 가짜 깃발을 쓰는 거죠.|핵심: a false flag = 가짜 깃발. 다른 조직이나 이름을 내세워 접근하는 방식.
+6|Ellen will send it tonight. You see, Mr. Ellery? That is how a man becomes a friend. He is asked a small favor, and he says yes.|엘런이 오늘 밤 보낼 거예요. 보세요, 엘러리 씨? 사람은 그렇게 친구가 돼요. 작은 부탁을 받고 그러겠다고 하죠.|핵심: a small favor = 작은 부탁. 사소한 부탁으로 상대와의 유대를 쌓는 기법.
 7|to be the bag-holder|총대를 메다|남들이 빠질 때 책임을 혼자 떠안다.
-8|a defense file|방어용 서류|훗날 책임을 피하려 쌓아 두는 기록.
-9|exposure|위험 노출액|손실을 입을 수 있는 금액.
-10|a periodic review|정기 점검|은행이 고객을 주기적으로 다시 심사하는 절차.
-11|insolent|건방진|무례하고 거리낌 없는.
-12|I don't threaten|협박은 안 합니다|강압 없이 접근한다는 선언.
-13|to wave at|~에게 손을 흔들다|인사하려고 손을 흔들다.
+8|That Aubert is building a defense file. If the regulators ever come, they'll point at Zafir. "He sent the money. He signed. We merely processed it."|오베르가 방어용 서류를 쌓고 있다는 거요. 규제 당국이 오면 자피르를 가리킬 거예요. "송금은 그가 했고 서명도 그가 했다. 우리는 처리만 했다."|핵심: a defense file = 방어용 서류. 훗날 책임을 피하려 쌓아 두는 기록.
+9|Insurers who stand to lose a billion dollars if Banque Aubert collapses with undisclosed exposure.|오베르 은행이 숨은 손실로 무너지면 10억 달러를 잃을 보험사들이요.|핵심: exposure = 위험 노출액. 손실을 입을 수 있는 금액.
+10|That's a periodic review. Many banks do it after a regulator's letter.|정기 점검이에요. 규제 당국 서한 뒤에 많은 은행이 하죠.|핵심: a periodic review = 정기 점검. 은행이 고객을 주기적으로 다시 심사하는 절차.
+11|You are insolent. I like it.|(웃으며) 건방지군요. 마음에 들어요.|핵심: insolent = 건방진. 무례하고 거리낌 없는.
+12|Then you say no, and we have a very pleasant dinner, and I'll still tell you if I hear something that endangers you. I don't threaten.|그럼 아니라고 하시고, 우린 아주 즐거운 저녁을 보내고, 위험한 소식을 들으면 그래도 알려 드리죠. 협박은 안 합니다.|핵심: I don't threaten = 협박은 안 합니다. 강압 없이 접근한다는 선언.
+13|Wave to it. A man who waves is a tourist.|손 흔드세요. 손 흔드는 사람은 관광객이에요.|핵심: to wave at = ~에게 손을 흔들다. 인사하려고 손을 흔들다.
 14|a source of funds|자금 출처|돈이 어디서 왔는지를 가리키는 말.
-15|a canary trap|카나리아 함정|사람마다 다른 정보를 주어 유출자를 가려내는 기법.
-16|a capital call|출자 요구|투자자에게 약정한 자금을 납입하라고 요구하는 통지.
-17|a margin loan|증거금 대출|보유 자산을 담보로 빌리는 대출.
-18|I read people|나는 사람을 읽는다|표정과 말투로 사람을 파악한다는 뜻.
+15|They are making him the one who stays when the others leave. That is the thing he'll understand.|남들이 떠날 때 혼자 남는 사람으로 만드는 거죠. 그가 이해할 대목이에요.|핵심 문장 074
+16|It's a capital call notice. Eleven pages. Nine signatures, one of them Aubert's. A dated schedule. It lists Meridian Partners as the borrower on a margin loan.|(안을 슬쩍 보며) 출자 요구서예요. 11쪽, 서명 아홉 개, 그중 하나는 오베르 거예요. 날짜가 적힌 일정표고요. 메리디안 파트너스가 증거금 대출의 차주로 올라 있어요.|핵심: a capital call = 출자 요구. 투자자에게 약정한 자금을 납입하라고 요구하는 통지.
+17|Sit down, Mark. Or whatever your name is.|앉아요, 마크. 아니면 뭐든 당신 이름이.|핵심 문장 129
+18|I read people the way other people read menus.|남들이 메뉴를 읽듯 사람을 읽죠.|핵심: I read people = 나는 사람을 읽는다. 표정과 말투로 사람을 파악한다는 뜻.

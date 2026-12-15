@@ -140,12 +140,12 @@ S9: 랭글리 7층, 보안 회선. 오후 3시. 대사관 뒷방에서 네이트
 130: 네이트. 내 나이엔 남은 놀라움이라곤 거울 속의 놀라움뿐이네. 베를린을 거쳐 돌아오게.
 EXPR:
 1|Do you want the headline or the book?|헤드라인으로 줄까, 책으로 줄까?|"the book" 상세 버전을 뜻하는 비유.
-2|It only approves.|승인만 한다.|"only" 로 역할을 한정.
+2|The sixth code. The one the compact never explained.|여섯 번째 코드요. 협약이 설명하지 않은 것.|핵심 문장 073
 3|Authorizing is not receiving.|승인은 수령이 아니다.|동명사 주어로 정의를 구분.
 4|I'm saying it so that you know I'm prepared.|각오가 돼 있음을 알리려는 것이다.|"so that" 목적절.
 5|It is not a person. It's a label.|사람이 아니라 표식이다.|"not A. It's B." 정정.
 6|It's a very big family.|아주 큰 가문이다.|small number / big family 대비 위트.
 7|Give them what I promised, and not a line more.|약속한 만큼만 주고 한 줄도 더 주지 마라.|"not a X more" 범위 한정.
-8|He never rounded.|그는 반올림하지 않았다.|"round" 수 처리 습관으로 성격 묘사.
+8|Of course it is. He never rounded.|당연히 그렇겠죠. 아버지는 반올림을 한 적이 없어요.|핵심: He never rounded. = 그는 반올림하지 않았다.. "round" 수 처리 습관으로 성격 묘사.
 9|I should hate to think he died a brave man. He would have been insufferable.|용감한 사람으로 죽었다고 생각하긴 싫다. 참기 힘들었을 것이다.|"I should hate to think" 반어적 애정.
 10|The only surprise left is the one in the mirror.|남은 놀라움은 거울 속의 놀라움뿐이다.|"the one in the mirror" 은유.

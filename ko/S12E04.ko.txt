@@ -147,13 +147,12 @@ S17: 몽블랑 다리 위의 밴. 오전 11시 40분. 네이트가 손에 든 �
 129: 어디서요?
 130: 목소리를 아는 사람과요.
 EXPR:
-1|Planes are watched.|비행기는 감시받는다.|수동태로 일반 사실 진술.
+1|A man came yesterday and asked who had visited.|어제 한 남자가 와서 누가 다녀갔는지 물었습니다.|핵심 문장 034
 2|He is protecting me. From whom? From you, I think.|나를 지키는 거다. 누구에게서? 당신에게서일 거다.|"protect from" 구문.
 3|The room is yours. I will wait at the lift.|방은 선생님 것이다. 승강기에서 기다리겠다.|서비스 정중어.
 4|A man with friends.|친구가 있는 사람.|"a man with friends" 위험한 인맥.
 5|He was an archivist before he was a spy.|스파이이기 전에 기록 보관인이었다.|"before" 로 정체성 소개.
-6|Fifty-two years.|52년.|짧은 감탄 문장.
+6|We took the right things for the right ears.|맞는 귀를 위한 맞는 걸 가져왔어요.|핵심 문장 106
 7|A chart older than I am, with my name on it.|나보다 오래된 도표에 내 이름이 있다.|"older than I am" 비교.
 8|He wanted you to find the page and think it was always so.|그는 당신이 페이지를 발견하고 늘 그랬다고 생각하길 원했다.|"think it was always so" 조작.
-9|We took the right things for the right ears.|우리는 맞는 귀를 위한 맞는 걸 가져왔다.|"for the right ears" 청중 선정.
-10|That is the only way anyone believes a page.|그래야만 누구든 페이지를 믿는다.|"the only way" 설득 원리.
+9|That is the only way anyone believes a page.|그래야만 누구든 페이지를 믿는다.|"the only way" 설득 원리.

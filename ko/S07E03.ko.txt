@@ -139,7 +139,7 @@ EXPR:
 1|Ask twice, say once.|두 번 묻고 한 번 말한다.|명령문과 대구, 청취 규칙.
 2|A man who apologizes at once has told her that he expects to be refused.|즉시 사과하는 남자는 거절당할 줄 안다고 알려주는 셈이다.|"has told her that ..." 현재완료.
 3|Do not fill her silence.|그녀의 침묵을 채우지 마라.|"fill the silence" 관용.
-4|That is manners.|그건 예의다.|"manners" 불가산 명사.
+4|On Saturdays I watch young men I have trained walk into a bookshop. And I hope very much that one day one of them will not go in.|토요일엔 내가 가르친 젊은이들이 서점에 걸어 들어가는 걸 본다. 그리고 언젠가 그중 하나가 들어가지 않기를 아주 간절히 바란다.|핵심 문장 066
 5|She asks me with her whole face.|입으로 묻지 않고 얼굴 전체로 묻는다.|"with her whole face" 수단 전치사구.
 6|A woman does not look for a book that long unless it is not about the book.|책 때문이 아닌 이상 여자가 그렇게 오래 책을 찾지는 않는다.|"unless" 이중부정 효과.
 7|Cruel is a word for what a man does when he has no purpose.|잔인하다는 건 목적 없이 사람이 하는 짓에 쓰는 말이다.|"a word for what ..." 명사절.

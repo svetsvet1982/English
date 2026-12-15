@@ -142,7 +142,7 @@ EXPR:
 3|Frightened people can be left.|겁먹은 사람은 떠날 수 있다.|수동 "can be left".
 4|They are the same thought. Only the order changes.|같은 생각이에요. 순서만 달라요.|"Only + 명사 + 동사" 강조.
 5|I am telling you in advance so that you cannot say you were not warned.|경고받지 못했다고 하지 못하게 미리 말해두는 거예요.|"so that you cannot say" 목적.
-6|Ask me again.|다시 물어봐요.|명령문 부탁.
+6|By someone who said I would be tempted to be kind.|친절해지고 싶을 거라고 말한 사람한테요.|핵심 문장 060
 7|It is the truest thing I have said in this country.|이 나라에서 한 말 중 가장 진실한 말이다.|"the + 최상급 + (that) I have said".
 8|You are the kind of man to whom I would say it.|당신은 내가 말하고 싶은 종류의 남자예요.|"to whom" 격식 관계절.
 9|The bed woke me when it stopped being warm on your side.|당신 쪽이 식자 침대가 나를 깨웠어요.|"stop + -ing" 지속 중단.

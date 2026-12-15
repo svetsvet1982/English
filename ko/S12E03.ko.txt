@@ -168,11 +168,11 @@ EXPR:
 4|A distinction without a difference.|차이 없는 구분.|관용구.
 5|I wish to behave like a general.|장군답게 행동하고 싶다.|"behave like" 품위 선언.
 6|It is an excellent bargain, from a certain point of view.|어떤 관점에서는 훌륭한 거래다.|"from a certain point of view" 한정.
-7|As insurance.|보험으로.|"leverage" 를 "insurance" 로 포장.
+7|Between you and me, it is the whole difference in the world.|당신과 나 사이에서는 세상 전부의 차이요.|핵심 문장 087
 8|A heart like a damaged clock.|망가진 시계 같은 심장.|"like a damaged clock" 은유.
 9|You negotiate like a Russian. I learned from the best.|러시아인처럼 협상한다. 최고에게 배웠다.|"learn from the best" 농담.
 10|Then you are not as bad as I feared.|그럼 걱정한 만큼 나쁘진 않다.|"not as ... as" 비교 부정.
-11|concession|양보|협상에서 포기하거나 내주는 부분.
-12|ultimatum|최후통첩|기한과 조건을 못 박아 요구하는 마지막 통보.
-13|sweetener|덤·보너스 조건|거래를 성사시키려고 얹어 주는 유인책.
-14|walk-away point|협상 결렬선|이 이하면 협상을 접겠다는 한계선.
+11|My silence of forty years. That is a very large concession.|40년의 침묵이지. 아주 큰 양보야.|핵심: concession = 양보. 협상에서 포기하거나 내주는 부분.
+12|But I give you an ultimatum, Mr.|하지만 최후통첩을 하지, 휘틀록 씨.|핵심: ultimatum = 최후통첩. 기한과 조건을 못 박아 요구하는 마지막 통보.
+13|A sweetener, then. You will have a safe house, a doctor, and the boy will have a school.|그럼 보너스를 하나 드리죠. 안가와 의사를 제공하고, 아이는 학교에 다니게 해 드립니다.|핵심: sweetener = 덤·보너스 조건. 거래를 성사시키려고 얹어 주는 유인책.
+14|Then what is your walk-away point?|그럼 협상 결렬선은 어디입니까?|핵심: walk-away point = 협상 결렬선. 이 이하면 협상을 접겠다는 한계선.

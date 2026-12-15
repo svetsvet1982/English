@@ -162,7 +162,6 @@ EXPR:
 8|It isn't a conspiracy. It's an economy.|음모가 아니라 경제다.|"It isn't X. It's Y."로 구조적 부패를 정의하는 말.
 9|A banker who talks too much is a banker who loses his license.|말을 너무 많이 하는 은행가는 면허를 잃는 은행가다.|연쇄 구조로 은근한 협박을 표현. 마지막 문장은 청자가 완성하게 함.
 10|I'd like to know whether you've been paying for it with your own money.|당신 돈으로 내고 있는지 알고 싶다.|상대의 자신만만한 태도에 일격을 가하는 마무리.
-11|shell company|페이퍼컴퍼니|실체 없이 다른 자산을 소유하려고 만든 회사.
-12|nominee director|명의상 이사|실제 소유자를 숨기려고 이름만 빌려준 이사.
-13|bearer shares|무기명 주식|증서를 가진 사람이 주인이 되는 주식.
-14|registered agent|등록 대리인|회사 대신 법적 우편과 서류를 받는 대리인.
+11|A company in Cyprus called Meridian Holdings Limited.|키프로스의 메리디안 홀딩스 리미티드라는 회사예요.|핵심 문장 022
+12|We're tracing a money trail. It runs from a Cypriot shell through Singapore, Hong Kong, and a cryptocurrency mixer, and ends at a hotel suite in Taipei.|돈의 흔적을 쫓고 있습니다. 키프로스 페이퍼컴퍼니에서 싱가포르, 홍콩, 암호화폐 믹서를 거쳐 타이베이 호텔 스위트로 끝납니다.|핵심 문장 060
+13|Hidden. Some islands let you issue bearer shares, which belong to whoever physically holds the paper.|숨겨져 있어요. 어떤 섬들은 무기명 주식을 발행하게 해 줘요. 그 종이를 실제로 쥔 사람이 주인이 되죠.|핵심: bearer shares = 무기명 주식. 증서를 가진 사람이 주인이 되는 주식.

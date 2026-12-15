@@ -139,7 +139,7 @@ S9: 하트 복도. 오전 11시 20분. 린든이 문 앞에서 멈춰 돌아서�
 129: 그럼 누가 컴퓨터를 가져갔죠?
 130: 늘 모든 걸 가져가는 사람이에요. 의원님은 "배관공"이라고 불러요.
 EXPR:
-1|Honest people fidget.|정직한 사람은 안절부절못한다.|"fidget" 초조한 몸짓. 칭찬으로 뒤집은 표현.
+1|Jordan said it was a compliment. He said honest people fidget.|조던은 칭찬이라 했어요. 정직한 사람은 안절부절못한다고요.|핵심: Honest people fidget. = 정직한 사람은 안절부절못한다.. "fidget" 초조한 몸짓. 칭찬으로 뒤집은 표현.
 2|It's cruel to build a theory.|이론을 짓는 건 잔인하다.|"it's cruel to + 동사" 상대의 추리를 막는 완곡한 표현.
 3|If it had been hollowed it would be six.|파여 있었다면 6달러였을 것이다.|혼합 가정법. 가격으로 근거를 대는 재치.
 4|He doesn't talk to customers. He talks to the books.|손님과는 말하지 않고 책과 말한다.|"doesn't ... He ..." 대조 농담.

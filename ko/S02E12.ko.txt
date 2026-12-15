@@ -148,4 +148,4 @@ EXPR:
 7|Mine has real bank statements. Theirs had a faked Swiss account.|제 건 진짜 은행 명세서가 있고 그들 건 가짜 스위스 계좌였다.|"mine vs. theirs" 대비로 정보 작전의 우위를 설명.
 8|It isn't a heartbeat. It's a listener.|하트비트가 아니라 청취기다.|"It isn't X. It's Y."로 정체를 폭로하는 분석 표현.
 9|Whoever built this had a back door into the vendor's certificate.|만든 사람은 업체 인증서에 뒷문이 있었다.|"Whoever + 동사"로 정체 불명의 행위자를 지칭.
-10|There is now.|이제 생겼다.|"Is there such a god?"에 대한 위트 있는 응수. 짧은 반전 답변.
+10|I help the Institute understand the people we meet. Today, I met an admiral who told me about a meeting in Geneva.|협회가 만나는 사람들을 이해하도록 돕습니다. 오늘 제네바 회의에 대해 말해 준 제독을 만났어요.|핵심 문장 054

@@ -185,12 +185,12 @@ S16: 대리석 계단. 오후 1시 30분. 홀리스가 한 계단 더 내려온�
 168: 제가 뭘 하길 원하십니까?
 169: 반제로 가요. 하나 더 줄 게 있고, 죽기 전에 줘야 해요.
 EXPR:
-1|You are fortunate.|운이 좋다.|담담한 단언.
+1|Did you know that the Office of Legal Counsel memo was thin?|법무자문실 메모가 허술하다는 것을 알았습니까?|핵심 문장 085
 2|I have changed the trajectory.|궤도를 바꿨다.|"change the trajectory" 방향 전환.
 3|It is a very stupid thing. If I am discovered, I am dead.|어리석은 일이다. 들키면 죽는다.|"If I am discovered, I am dead." 가정과 결과.
 4|Regret is the only coin I have to pay with.|후회는 지급할 수 있는 유일한 화폐다.|"coin" 비유.
 5|I wrote a memo. To myself.|메모를 썼다. 나 자신에게.|책임 회피의 풍자.
-6|Beyond my knowledge.|제 지식 밖이다.|청문회 상투어.
+6|Beyond your knowledge, or your control?|지식 밖입니까, 통제 밖입니까?|핵심: Beyond my knowledge. = 제 지식 밖이다.. 청문회 상투어.
 7|That is the point.|바로 그게 요점이다.|짧은 반박.
 8|It's the genius of the thing.|그게 이 수법의 천재성이다.|"genius of the thing" 아이러니.
 9|It shows you are still honest.|아직 정직하다는 증거다.|"It shows ..." 구문.
@@ -200,5 +200,5 @@ EXPR:
 13|I was shown a door and I walked through it.|문이 보여서 걸어 나왔다.|수동태+능동 병렬.
 14|on advice of counsel|변호인의 조언에 따라|증언 거부 때 쓰는 정형 표현.
 15|a point of order|의사진행 발언|의회 절차 용어.
-16|contempt of Congress|의회 모욕(죄)|법률 용어.
+16|Then invoke it, question by question, on the record, and the American people can read the pattern. A blanket refusal will be treated as contempt of Congress.|그러면 질문마다 기록에 대고 원용하십시오. 미국 국민이 그 패턴을 읽을 겁니다. 포괄적 거부는 의회 모욕으로 다루겠습니다.|핵심: contempt of Congress = 의회 모욕(죄). 법률 용어.
 17|Let the record show...|기록에 남기십시오|청문회·재판 정형 표현.

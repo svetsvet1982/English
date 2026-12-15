@@ -185,6 +185,6 @@ EXPR:
 5|It was how he said it.|말하는 방식이 그랬다.|"how he said it" 어조의 위협.
 6|Then it is not a lie.|그럼 거짓말이 아니다.|"then" 논리 결론.
 7|I did not do this. I only told him your plans.|내가 한 게 아니다. 당신 계획만 전했다.|"only" 로 책임 축소.
-8|This is bigger.|이건 더 크다.|비교급 짧은 경고.
+8|But this is bigger.|하지만 이건 더 커요.|핵심: This is bigger. = 이건 더 크다.. 비교급 짧은 경고.
 9|He said it was only microphones.|마이크뿐이라고 했다.|"only microphones" 거짓 보증.
 10|We'll get her out. And then we'll get them.|딸을 빼내고 그다음 그들을 잡는다.|"get her out / get them" 두 목표.

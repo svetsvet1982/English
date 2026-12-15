@@ -167,7 +167,7 @@ EXPR:
 8|It's the only honest one.|유일하게 정직한 대답이다.|"the only honest one" 확인 원칙을 옹호.
 9|Like a doctor who tells you the test results aren't good.|검사 결과가 안 좋다고 알리는 의사 같다.|"Like a ... who ..." 비유 문형.
 10|They've been told. — By someone with a window.|연락받았다. — 창이 있는 사람에게.|"someone with a window" 정보 누출의 은유.
-11|wallet|지갑|암호화폐를 움직일 수 있는 열쇠를 보관하는 도구.
-12|blockchain|블록체인|거래 기록을 공개 장부로 공유하는 기술.
-13|mixer|믹서|여러 결제를 섞어 출처를 흐리는 서비스.
-14|cash-out|현금화|암호화폐를 실제 돈으로 바꾸는 단계.
+11|A wallet is not a place.|지갑은 장소가 아닙니다.|핵심: wallet = 지갑. 암호화폐를 움직일 수 있는 열쇠를 보관하는 도구.
+12|That is the blockchain.|그게 블록체인이에요.|핵심: blockchain = 블록체인. 거래 기록을 공개 장부로 공유하는 기술.
+13|Use a mixer. It takes a hundred payments, shakes them together, and returns the same amount in different coins.|믹서를 씁니다. 결제 백 건을 한데 섞어 흔들고 같은 금액을 다른 코인으로 돌려주죠.|핵심: mixer = 믹서. 여러 결제를 섞어 출처를 흐리는 서비스.
+14|That moment is the cash-out. And the cash-out happens at an exchange, where the law requires them to know the customer.|그 순간이 현금화입니다. 현금화는 거래소에서 일어나고, 거기선 법적으로 고객 신원을 확인해야 하죠.|핵심: cash-out = 현금화. 암호화폐를 실제 돈으로 바꾸는 단계.

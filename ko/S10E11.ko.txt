@@ -168,13 +168,13 @@ EXPR:
 2|He never reads past the first page.|그는 첫 장 너머를 읽지 않는다.|"never ... past" 한계.
 3|Everything he signs will have his name on it.|그가 서명하는 건 다 그의 이름이 남는다.|책임 전가의 설계.
 4|It is a gentler word.|더 부드러운 말이다.|완곡어법의 냉혹함.
-5|It's a leash.|그건 목줄이다.|"compliment" 를 "leash" 로 뒤집기.
-6|Frightened versus stupid.|겁먹은 것과 어리석은 것의 차이.|"a small difference, if you've never been frightened".
+5|Nathaniel, I want to tell you something I have not told anyone.|네이선, 아무에게도 안 한 얘기를 하나 하겠소.|핵심 문장 063
+6|We find who in the station is feeding the supplement.|지국에서 별지를 흘려보내는 사람을 찾습니다.|핵심 문장 123
 7|It proves she's a member. Of a table.|일원이라는 증거. 테이블의.|"a table" 비유로 조직.
 8|He was killed because he gave it to us.|우리에게 줬기 때문에 죽었다.|"because" 인과 정정.
 9|To not reading. Not to not reporting.|읽지 않았다는 것만. 보고하지 않았다는 건 아니고.|부정의 범위를 짚는 문장.
 10|I'm going to give every one of them a different secret, and see which one comes back.|각각 다른 비밀을 주고 어느 것이 돌아오는지 본다.|카나리아 트랩의 정의.
-11|derivative classification|파생 분류|기밀 문서에서 파생된 문서의 분류 표시.
-12|chain of custody|증거 인계 기록(보관 연속성)|법률 용어.
+11|A derivative classification must name the source.|파생 분류는 원문서를 명시해야 해요.|핵심: derivative classification = 파생 분류. 기밀 문서에서 파생된 문서의 분류 표시.
+12|Chain of custody matters because...|인계 기록이 중요한 이유는...|핵심: chain of custody = 증거 인계 기록(보관 연속성). 법률 용어.
 13|Useless as evidence. Priceless as a map.|증거로는 쓸모없고, 지도로는 값을 매길 수 없다.|"as + 명사" 자격·용도.
-14|No foreign nationals.|외국 국적자 열람 금지|NOFORN 풀이.
+14|No foreign nationals. This cable authorizes surveillance of a U.S. officer, you, and it's marked so the German partners can't see it and the Inspector General can't ask about it on their behalf.|외국인 열람 금지예요. 이 전문은 미국인 요원, 즉 당신에 대한 감시를 승인하는데, 독일 파트너가 못 보고 감찰관이 그들을 대신해 물을 수도 없도록 표기된 거예요.|핵심: No foreign nationals. = 외국 국적자 열람 금지. NOFORN 풀이.

@@ -147,17 +147,17 @@ S10: 빈의 호텔 방. 밤 11시 40분. 식어 가는 종이컵 차. 신발을 
 136: 이번 주 끝나고, 이번 주 끝나고. 늘 끝나고구나.
 137: 알아요. 전화할게요. 약속해요.
 EXPR:
-1|independent source|독립된 출처|위법하게 얻은 증거와 별개로 같은 사실을 입증하는 합법적 출처.
-2|grand jury subpoena|대배심 소환장|대배심이 문서나 증언을 요구하는 법적 명령.
-3|chain of custody|증거 연속성|증거를 누가 언제 다뤘는지 끊김 없이 기록한 이력.
-4|correspondent account|환거래 계좌|한 은행이 다른 나라 은행을 위해 두는 결제용 계좌.
-5|suspicious activity report|의심거래보고서|은행이 수상한 거래를 당국에 알리는 서류.
-6|registered agent|등록 대리인|회사를 대신해 법적 서류를 받는 지정 대리인.
-7|lead only|단서 전용|증거가 아니라 수사 방향만 주는 정보 표시.
+1|We call it an independent source.|우린 그걸 독립된 출처라고 부릅니다.|핵심: independent source = 독립된 출처. 위법하게 얻은 증거와 별개로 같은 사실을 입증하는 합법적 출처.
+2|Pelican Ridge LLC has a registered agent in Wilmington, and an agent has to answer a grand jury subpoena.|펠리컨 리지 LLC는 윌밍턴에 등록 대리인이 있고, 대리인은 대배심 소환장에 응해야 합니다.|핵심: grand jury subpoena = 대배심 소환장. 대배심이 문서나 증언을 요구하는 법적 명령.
+3|I'll need chain of custody on everything from the start.|처음부터 모든 것의 증거 연속성이 필요합니다.|핵심: chain of custody = 증거 연속성. 증거를 누가 언제 다뤘는지 끊김 없이 기록한 이력.
+4|It goes through a correspondent account at a New York bank, and that bank is American.|뉴욕 은행의 환거래 계좌를 거치는데 그 은행은 미국 은행이에요.|핵심: correspondent account = 환거래 계좌. 한 은행이 다른 나라 은행을 위해 두는 결제용 계좌.
+5|Do people really do these at home? Voluntarily?|사람들이 정말 집에서 이걸 해요? 자발적으로?|핵심 문장 023
+6|The committee that votes in March on the bill to ban invisible titles.|3월에 '보이지 않는 직함 금지법'을 표결할 바로 그 위원회군요.|핵심 문장 066
+7|You mark it "lead only." It goes in a separate box and never touches the clean file. We call it the dirty room and the clean room.|"단서 전용"이라고 표시해요. 별도 상자에 넣고 깨끗한 파일에 절대 닿지 않게 하고요. 우린 더러운 방과 깨끗한 방이라고 불러요.|핵심: lead only = 단서 전용. 증거가 아니라 수사 방향만 주는 정보 표시.
 8|the dirty room and the clean room|더러운 방과 깨끗한 방|오염된 정보와 법정에 쓸 깨끗한 증거를 분리하는 관행.
-9|a revocable trust|취소 가능 신탁|설정자가 언제든 바꾸거나 해지할 수 있는 신탁.
-10|a quiet hold|조용한 보류|겉으로 드러나지 않게 거는 거래 보류.
-11|a signal site|신호 장소|접선 필요 여부를 표시하는 공공장소의 지점.
-12|badge log|출입 기록|출입증으로 드나든 시각과 장소 기록.
-13|mulled wine|뱅쇼|향신료를 넣고 데운 와인.
-14|staff director|사무처장|위원회 직원을 총괄하는 책임자.
+9|A private account at a small bank in Alexandria, Virginia. The account holder is a revocable trust. The trustee is a lawyer, and he is Gordon Pell's brother-in-law.|버지니아 알렉산드리아 소형 은행의 개인 계좌예요. 예금주는 취소 가능 신탁이고 수탁자는 변호사인데 고든 펠의 처남이에요.|핵심: a revocable trust = 취소 가능 신탁. 설정자가 언제든 바꾸거나 해지할 수 있는 신탁.
+10|We keep Tarrant close and Pell away from anything new. And we ask Reyes to put a quiet hold on his bank, nothing that shows.|태런트는 가까이 두고 펠은 새 일에서 떼어 놓아요. 그리고 레예스에게 그의 은행에 눈에 안 띄는 보류를 요청하죠.|핵심: a quiet hold = 조용한 보류. 겉으로 드러나지 않게 거는 거래 보류.
+11|We cannot leave her in the building another night.|그녀를 하루 더 건물에 둘 수는 없어요.|핵심 문장 116
+12|She copied it on the night of the Tosca performance. If the badge log is complete, it shows her entering a floor she normally never enters.|토스카 공연 날 밤에 복사했어요. 출입 기록이 완전하다면 그녀가 평소 가지 않는 층에 들어간 게 찍혀 있을 겁니다.|핵심: badge log = 출입 기록. 출입증으로 드나든 시각과 장소 기록.
+13|It's beautiful and impossible. Every square has a market. Every market has mulled wine. You will drink so much punch that you'll forget your cover name.|아름답고 불가능해요. 광장마다 장이 서고 장마다 뱅쇼가 있어요. 펀치를 너무 마셔서 가명을 잊어버릴걸요.|핵심: mulled wine = 뱅쇼. 향신료를 넣고 데운 와인.
+14|Staff director of the Senate Intelligence Committee. Senator Tarrant's right hand for eleven years.|상원 정보위원회 사무처장. 11년간 태런트 의원의 오른팔이었죠.|핵심: staff director = 사무처장. 위원회 직원을 총괄하는 책임자.

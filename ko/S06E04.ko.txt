@@ -159,12 +159,12 @@ EXPR:
 3|A friend should be watched by friends.|친구는 친구들이 지켜봐야 한다.|"should be watched by" 수동태 농담.
 4|Walk out like you belong.|자기 자리인 듯 걸어 나와.|"like you belong" 침투 요령의 단골 표현.
 5|I've been in this business long enough to be cautious about courtesies.|이 일을 오래 해서 배려를 조심하게 됐다.|"long enough to + 동사" 경력에서 오는 경계심.
-6|A gentle reminder.|부드러운 상기.|협박을 정중하게 포장한 완곡어.
+6|It's Belgian. Which is to say it's legal, subject to interpretation by a committee.|벨기에잖아. 위원회의 해석에 따라 합법이라는 뜻이지.|핵심 문장 035
 7|It's a courtesy, not a threat.|협박이 아니라 배려다.|"courtesy" 의 이중적 뉘앙스.
 8|A rather elegant ghost.|꽤 세련된 유령.|"ghost company" 를 은유로 받는 표현.
 9|He'd call it a tautology.|그는 동어 반복이라 하겠지.|"call it a tautology" 지적인 농담.
 10|I don't have a surname before dinner.|저녁 전에는 성이 없다.|정체를 숨기는 정보원의 재치 있는 말.
-11|make a reservation|예약하다|호텔·식당 자리를 미리 잡다.
-12|wake-up call|모닝콜|정해진 시각에 깨워 주는 전화.
-13|Do Not Disturb|방해하지 마시오|객실 문에 거는 표지.
-14|I travel light.|짐을 가볍게 다닙니다.|짐이 적다는 뜻.
+11|Is there a quiet room? I need to make some calls.|조용한 방이 있습니까? 전화를 몇 통 해야 해서요.|핵심 문장 097
+12|Could I get a wake-up call at six tomorrow?|내일 아침 6시에 모닝콜을 부탁할 수 있을까요?|핵심: wake-up call = 모닝콜. 정해진 시각에 깨워 주는 전화.
+13|Very sensible. Enjoy your stay, monsieur, and please, do not hang the Do Not Disturb sign too long. It worries the maid.|아주 현명하십니다. 편히 머무세요, 손님. 그리고 방해 금지 표지를 너무 오래 걸어 두지는 마세요. 객실 청소부가 걱정합니다.|핵심: Do Not Disturb = 방해하지 마시오. 객실 문에 거는 표지.
+14|No, thanks. I travel light.|아니요, 괜찮습니다. 짐이 가벼워서요.|핵심: I travel light. = 짐을 가볍게 다닙니다.. 짐이 적다는 뜻.

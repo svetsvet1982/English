@@ -171,7 +171,7 @@ EXPR:
 8|A man had many heirs in that company.|그 모임에선 한 사람에게 상속자가 많았다.|"in that company" 집단 안에서.
 9|Do not look for the leader. He is a convenience.|지도자를 찾지 마라. 그는 편의다.|"a convenience" 대리 역할.
 10|Today I was not. And that, I fear, will be noted.|오늘은 그렇지 않았고 그게 기록될 것 같다.|"I fear" 불안한 예감.
-11|placement, layering, integration|투입, 은닉, 통합 (자금세탁 3단계)|금융 범죄 용어.
+11|There was a Frenchman. A banker named Delacroix, with a diamond stud.|프랑스인이 있었소. 다이아몬드 단추를 단 은행가 들라크루아.|핵심 문장 067
 12|It owns nothing and is owned by no one.|아무것도 소유하지 않고 누구의 소유도 아니다.|병렬 수동·능동 대구.
 13|They knew they would never be asked.|그들은 질문받지 않으리라는 걸 알았다.|"knew + 미래수동" 간접 인용.
 14|nobody asks about the plumbing|아무도 배관(구조)은 묻지 않는다|"plumbing" 비유, 시스템의 보이지 않는 구조.

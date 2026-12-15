@@ -161,7 +161,7 @@ EXPR:
 8|Someone who pushes in this business tends to be pushed.|이 업계에서 밀어붙이는 사람은 밀려나는 경향이 있다.|"push"의 능동·수동 대비.
 9|I'm not a journalist. I'm much worse.|기자는 아니다. 훨씬 나쁘다.|자기 정체를 위트 있게 밝히는 도입.
 10|I never give anything for free, which my mother considers a defect of character.|공짜로 주는 법이 없는데 어머니는 성격 결함이라 한다.|"which"로 앞 문장 전체를 받아 농담을 덧붙이는 구문.
-11|Label your food.|음식에 이름표를 붙이세요.|직장 냉장고 규칙에 흔히 쓰는 표현.
-12|lactose intolerant|유당불내증|우유 속 당을 소화하지 못하는 체질.
+11|Label your food or surrender it.|음식에 이름을 쓰거나 포기하거나.|핵심: Label your food. = 음식에 이름표를 붙이세요.. 직장 냉장고 규칙에 흔히 쓰는 표현.
+12|It was not me. I am lactose intolerant, and also afraid of you.|저 아닙니다. 저는 유당불내증이고, 게다가 당신이 무섭습니다.|핵심: lactose intolerant = 유당불내증. 우유 속 당을 소화하지 못하는 체질.
 13|I can't be bothered.|귀찮아서 안 해요.|하기 귀찮다는 구어 표현.
-14|morning briefing|아침 브리핑|하루를 시작하며 하는 업무 보고 회의.
+14|No one steals what they can't be bothered to guess. Come on, the morning briefing starts in five minutes.|귀찮아서 추측도 안 하는 걸 훔치진 않죠. 가요, 아침 브리핑이 5분 뒤에 시작해요.|핵심: morning briefing = 아침 브리핑. 하루를 시작하며 하는 업무 보고 회의.

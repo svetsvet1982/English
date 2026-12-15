@@ -146,7 +146,7 @@ EXPR:
 2|I am too tired.|너무 피곤하다.|"too + 형용사" 거절/한계 표현.
 3|A small disaster, well chosen, saves a great one.|잘 고른 작은 재앙이 큰 재앙을 막는다.|삽입구로 논리 압축.
 4|It's the only sin I recognize: not counting.|내가 인정하는 유일한 죄는 계산하지 않는 것이다.|콜론으로 정의를 제시.
-5|Don't be sentimental.|감상적이 되지 마라.|프리야식 단호함의 표현.
+5|She'd say, "Don't be sentimental."|"감상적이 되지 마요"라고 하겠죠.|핵심: Don't be sentimental. = 감상적이 되지 마라.. 프리야식 단호함의 표현.
 6|You are a poor liar. / I'm an improving one.|거짓말이 서투시군. / 나아지는 중이다.|"an improving one" 대응 위트.
 7|In the middle of the river, I find, people are very polite.|강 한가운데서는 사람들이 아주 정중해진다.|"I find" 삽입 의견.
 8|A man who waits on a quay becomes a parable.|부두에서 기다리는 사람은 비유가 된다.|"become a parable" 격언.

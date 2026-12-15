@@ -164,10 +164,10 @@ EXPR:
 5|He didn't retire. He moved.|은퇴한 게 아니라 이사한 것이다.|"A. B." 짧은 정정.
 6|A distinction without a difference.|차이 없는 구분.|"without a difference" 법률 관용구.
 7|I think nothing. I am a German. We prefer evidence.|아무것도 보지 않는다. 독일인이다. 증거를 좋아한다.|"I think nothing" 으로 판단 유보.
-8|A gentle reminder.|부드러운 상기.|위협의 완곡어법(시리즈 키워드).
+8|It is. And I'm the only one who knows it.|맞아요. 그리고 그걸 아는 건 나뿐이에요.|핵심 문장 030
 9|Someone who wants me to know they've been in.|자기들이 들어왔다는 걸 알리려는 사람.|"been in" 침입의 뉘앙스.
 10|I'm not sure about Berlin. But I'm very sure about Wannsee.|베를린은 확신이 없지만 반제는 아주 확실하다.|"sure about" 양면 확신.
-11|a burned officer|신분이 노출된 요원|정보 은어, burned.
-12|compartmentation|구획화(정보 접근 분리)|정보 보안 용어.
-13|need to know|알 필요가 있는 사람만|"need-to-know" 원칙.
-14|probable cause|상당한 이유(수색·체포 근거)|법률 용어.
+11|First, exposure. Your six officers' names, photographs and home addresses have been published. They are not compromised, because compromise requires that an adversary use the information. They are burned. A burned officer is one whose cover can no longer be defended.|첫째, 노출. 당신 요원 여섯의 이름, 사진, 집 주소가 공개됐습니다. 이건 침해된 게 아니에요. 침해는 적이 정보를 이용해야 성립하니까요. 이들은 신분이 드러났습니다. 드러난 요원은 위장을 더는 방어할 수 없는 사람이죠.|핵심: a burned officer = 신분이 노출된 요원. 정보 은어, burned.
+12|A code name is protected by compartmentation. Only those briefed into the compartment know it. Fourteen people knew HALCYON. It is now in a headline. So the leak is not outside. It is inside the fourteen.|코드명은 구획화로 보호됩니다. 구획에 브리핑된 사람만 알죠. HALCYON을 아는 사람은 열넷이었어요. 지금은 헤드라인에 있고요. 그러니 유출은 밖이 아니라 열넷 안에 있습니다.|핵심: compartmentation = 구획화(정보 접근 분리). 정보 보안 용어.
+13|We believe the leaks come from inside your station.|유출이 귀 지국 내부에서 나온다고 봅니다.|핵심 문장 095
+14|I am telling you I do not have the luxury of suspicion without evidence. It is what you Americans call 'probable cause.' I have none, and an unhelpful lawyer.|증거 없는 의심을 누릴 여유가 없다는 겁니다. 당신네가 '상당한 이유'라 부르는 거죠. 나한텐 그게 없고 도움 안 되는 변호사가 있습니다.|핵심: probable cause = 상당한 이유(수색·체포 근거). 법률 용어.

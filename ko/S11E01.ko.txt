@@ -172,7 +172,7 @@ EXPR:
 8|The silence of a map with fewer cities.|도시가 더 적은 지도의 침묵.|문학적 결말 표현.
 9|Which channel? A phone.|어떤 경로인가? 전화다.|"Through what channel" 질문 형식.
 10|I was hoping that you would find it.|당신이 찾아내길 바라고 있었다.|"I was hoping" 과거 진행형 완곡.
-11|unauthorized|승인 없는|허가 없이 한 행동을 가리키는 공식 표현.
-12|defector|귀순자·망명자|자기 나라를 떠나 다른 나라로 넘어온 사람.
-13|debriefing|사후 신문·보고 청취|정보를 가진 사람에게서 자세히 듣는 절차.
-14|resettlement|정착|새 신분과 거처를 마련해 새로 살게 하는 일.
+11|You're saying the launch is unauthorized.|승인되지 않은 발사라는 말이군요.|핵심: unauthorized = 승인 없는. 허가 없이 한 행동을 가리키는 공식 표현.
+12|Colonel Ri is a defector.|리 대령은 귀순자입니다.|핵심: defector = 귀순자·망명자. 자기 나라를 떠나 다른 나라로 넘어온 사람.
+13|Then the debriefing will be short and loud.|그럼 신문 조사는 짧고 시끄럽겠군요.|핵심: debriefing = 사후 신문·보고 청취. 정보를 가진 사람에게서 자세히 듣는 절차.
+14|Then you know that it is not a comfortable place to be.|그럼 편한 곳이 아니라는 것도 아시겠군요.|핵심 문장 081

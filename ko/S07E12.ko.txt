@@ -142,7 +142,7 @@ EXPR:
 4|I am in a mood.|기분이 좀 그래요.|"in a mood" 관용구.
 5|Gentleness is a technique.|부드러움은 기술이다.|추상명사 정의.
 6|I want a reader who has no stake.|이해관계 없는 독자가 필요하다.|stake = 이해관계.
-7|Sensitive but unclassified.|민감하지만 비분류.|공문서 약어 SBU.
+7|Sensitive but unclassified. SBU. A thing no one would steal and everyone would read. Tom, I have never asked anyone to hold my papers. In twenty years.|민감하지만 비분류. 아무도 훔치지 않지만 모두가 읽을 만한 거. 톰, 이십 년 동안 누구한테도 서류 보관을 부탁한 적 없어요.|핵심: Sensitive but unclassified. = 민감하지만 비분류.. 공문서 약어 SBU.
 8|I want to be read by someone who is not afraid of me.|나를 두려워하지 않는 사람에게 읽히고 싶다.|수동태 "be read by".
 9|Of being worth it.|그럴 만한 가치가 있는 게.|"be worth it" 관용.
 10|It is a very complicated penance.|아주 복잡한 속죄다.|penance = 속죄.

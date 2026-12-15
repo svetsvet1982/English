@@ -151,8 +151,8 @@ S6: 메트로폴 호텔, 네이트의 방. 자정.
 144: V.A. 아무나 될 수 있어. 빈에 V.A.인 사람이 천 명은 될 거야.
 145: 그렇지. 하지만 우리 지부에서 그 이니셜인 사람을 세어 봤어. 딱 한 명이고, 그가 네게 팀 네 명과 총리실 번호판을 단 밴을 줬어.
 EXPR:
-1|Dull is good.|지루한 게 좋다.|위장은 눈에 띄지 않는 게 최고라는 원칙.
-2|demonstrative entry|시위성 침입|흔적은 남기지 않고 '들어왔다'는 사실만 알리는 심리 압박 수법.
+1|Dull is good. Nobody asks a man questions about forms and thresholds. They ask him where the restroom is. Who else is on the delegation?|지루한 게 좋습니다. 양식과 기준치를 아는 사람한테 질문하는 사람은 없고, 화장실이 어딘지나 묻죠. 대표단엔 누가 더 있습니까?|핵심: Dull is good. = 지루한 게 좋다.. 위장은 눈에 띄지 않는 게 최고라는 원칙.
+2|That's a pattern I know. It's an old practice, called "demonstrative entry." They go in, move a few things, and leave. No theft, no damage, no cameras that we can find in the first sweep. The message is just: we can come into your life any time.|그 패턴 압니다. 오래된 관행으로 "시위성 침입"이라 부릅니다. 들어와서 몇 개 옮기고 나가죠. 도난도 파손도 없고 첫 점검에선 카메라도 안 나옵니다. 메시지는 하나예요. 우린 언제든 당신 삶에 들어갈 수 있다.|핵심: demonstrative entry = 시위성 침입. 흔적은 남기지 않고 '들어왔다'는 사실만 알리는 심리 압박 수법.
 3|A man who knows he can be reached makes mistakes.|접근될 수 있다고 아는 사람은 실수한다.|감시 압박의 목적을 요약한 문장.
 4|I'll treat the minibar like a witness for the prosecution.|미니바를 검찰 측 증인처럼 다루겠다.|농담 비유: 믿지 않고 조심하겠다는 뜻.
 5|Never talk with strangers.|낯선 사람과 이야기하지 마라.|『거장과 마르가리타』 첫 문장, 에피소드의 주제.
@@ -160,8 +160,8 @@ EXPR:
 7|intimacy is a form of research|친밀함은 일종의 연구다|소콜로프의 직업관. 감시를 문학적으로 포장한 표현.
 8|The Productive Uses of Discomfort|불편의 생산적 활용|가상의 논문 제목. 심리 압박을 학문처럼 포장한 아이러니.
 9|We are a country of poets and informers, and sometimes they are the same man.|우리는 시인과 밀고자의 나라이고 때론 같은 사람이다.|글레브의 씁쓸한 논평. 대구와 반전 구조.
-10|a cutout|중계자(연락 중개인)|두 당사자가 직접 만나지 않도록 사이에 두는 사람. 이번 화의 제목.
-11|cutout|중간 연락책|두 사람 사이에서 서로를 직접 알지 못하게 이어 주는 사람.
-12|recognition signal|식별 신호|접선 상대를 알아보기 위한 약속된 표시.
-13|brush pass|접선 스침|걸어가며 스치는 순간 물건을 건네는 방법.
-14|abort|중단하다|위험이 보일 때 작전을 멈추다.
+10|A chess clock. I'd have chosen a sandwich.|체스 시계라. 전 샌드위치를 골랐을 텐데요.|핵심 문장 012
+11|I'm astonished too. I thought you'd be less friendly.|저도 놀랍습니다. 덜 친절하실 줄 알았어요.|핵심 문장 057
+12|A recognition signal. You'll hold a green glove in your left hand. He will be playing the white pieces.|식별 신호입니다. 당신은 왼손에 초록색 장갑을 들고, 그는 백을 잡고 두고 있을 겁니다.|핵심: recognition signal = 식별 신호. 접선 상대를 알아보기 위한 약속된 표시.
+13|A brush pass. Two people walk past each other, the envelope changes hands in half a second, and neither breaks stride.|접선 스침입니다. 두 사람이 스쳐 지나가고, 반 초 만에 봉투가 건너가며 걸음은 흐트러지지 않습니다.|핵심: brush pass = 접선 스침. 걸어가며 스치는 순간 물건을 건네는 방법.
+14|That's a rather intimate observation for a stranger.|낯선 사람치고 꽤 친밀한 관찰이군요.|핵심 문장 082

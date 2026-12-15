@@ -166,17 +166,17 @@ S21: 연구선. 새벽 2시 10분. 침묵의 순간. 먼 쿵 소리가 물 위�
 144: 끝났어요. 폭발은 일어났고 아무도 다치지 않았어요.
 145: 그리고 11시간 뒤 성명이 러시아의 소행으로 귀속할 거예요. 네이트, 시계는 이미 돌고 있어요.
 EXPR:
-1|Nobody searches God.|아무도 하느님을 수색하지 않는다.|짧은 반어. "the oldest safe house" 설명에 쓰인 재치.
+1|It's the oldest safe house in Europe. Nobody searches God.|유럽에서 가장 오래된 안전 가옥입니다. 하느님은 아무도 수색하지 않죠.|핵심: Nobody searches God. = 아무도 하느님을 수색하지 않는다.. 짧은 반어. "the oldest safe house" 설명에 쓰인 재치.
 2|A man who announces a crime before it occurs is either a prophet or the criminal.|범죄가 일어나기 전에 발표하는 사람은 예언자이거나 범인이다.|"either A or B" 선택. 이 시리즈의 핵심 주제를 한 문장으로.
 3|In my experience, the two are rarely different.|내 경험으로는 둘이 거의 다르지 않다.|"In my experience, ..." 냉소적 전문가 화법.
 4|I'd rather be a target who's said something.|뭔가 말한 표적이 낫다.|"would rather be ... who's said" 선택의 윤리.
 5|Then they'll have burned an empty stage.|그럼 빈 무대를 태운 것이다.|미래완료로 상대 계획의 헛수고를 표현.
 6|A fire in the wrong place. / At the wrong time, for the right story.|엉뚱한 곳의 화재. / 엉뚱한 때에, 맞는 이야기를 위해.|"wrong ... right" 대비를 이어받는 압축 대화.
-7|It's not ours.|우리 구역이 아니다.|"ours"로 관할을 말하는 짧은 표현.
+7|And Wasik's documents describe a way to cut it.|바시크의 문서는 끊는 방법을 설명하고요.|핵심 문장 097
 8|A bowl without a dog is a bad sign.|개 없는 그릇은 나쁜 징조다.|"a ... without a ... is a bad sign" 관찰형 추론.
 9|The sentence needs no one in particular.|그 문장엔 특정한 누구도 필요 없다.|수동적 서술이 책임을 흐리는 방식 설명.
 10|The clock's already running.|시계는 이미 돌고 있다.|"clock is running" 시간 압박 관용 표현.
-11|compressor station|압축기지|가스에 압력을 가해 계속 흐르게 하는 시설.
-12|valve|밸브|흐름을 열고 닫는 장치.
-13|surge|서지|갑작스러운 압력 변화.
+11|Gas moves because of pressure. A compressor station squeezes it and pushes it along, like a pump in a vein.|가스는 압력 때문에 움직입니다. 압축기지가 가스를 눌러 밀어내죠. 혈관의 펌프처럼요.|핵심: compressor station = 압축기지. 가스에 압력을 가해 계속 흐르게 하는 시설.
+12|Do we have anyone on the valve?|밸브에 사람이 있나요?|핵심: valve = 밸브. 흐름을 열고 닫는 장치.
+13|The sudden change of pressure is called a surge.|갑작스러운 압력 변화를 서지라고 합니다.|핵심: surge = 서지. 갑작스러운 압력 변화.
 14|bcm (billion cubic meters)|십억 세제곱미터|가스 유량을 재는 단위.

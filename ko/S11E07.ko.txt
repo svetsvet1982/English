@@ -171,7 +171,7 @@ EXPR:
 8|That is a low bar. It is the one I have.|낮은 기준이다. 내가 가진 기준이다.|"low bar" 관용구.
 9|Then you will translate silence.|그럼 침묵을 통역하라.|말이 필요 없는 통역의 역설.
 10|It is only that I have been walking for sixty years.|60년을 걸어서 그런 것뿐이다.|"It is only that" 얼버무리기.
-11|a back-channel|비공식 채널|외교 용어.
-12|plausible deniability|그럴듯한 부인 가능성|정보·외교 용어.
-13|a démarche|항의·교섭 통보|외교 용어, 프랑스어에서 온 말.
-14|a non-paper|비공식 문서(논페이퍼)|서명·날짜 없는 제안서.
+11|Because he still has a plan. And the plan doesn't need the uranium.|아직 계획이 있으니까요. 그 계획에 우라늄은 필요 없죠.|핵심 문장 040
+12|Then we have plausible deniability.|그럼 그럴듯한 부인 가능성이 있소.|핵심: plausible deniability = 그럴듯한 부인 가능성. 정보·외교 용어.
+13|That is a démarche.|그게 항의 통보요.|핵심: a démarche = 항의·교섭 통보. 외교 용어, 프랑스어에서 온 말.
+14|Where does this leave us when she comes back?|그녀가 돌아오면 우리는 어디에 닿습니까?|핵심 문장 124

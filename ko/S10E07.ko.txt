@@ -169,10 +169,10 @@ EXPR:
 5|The voice had silver in it.|목소리에 은빛이 있었다.|목소리에 대한 감각적 묘사.
 6|He lies well, when he has a reason.|이유가 있으면 거짓말을 잘한다.|"when he has a reason" 조건 부사절.
 7|A voice from a different century.|다른 세기의 목소리.|사람의 시대감을 말하는 표현.
-8|Incidentally collected.|우연히 수집된.|감시법 용어. 부수적 수집.
+8|But if an American speaks to a foreign target, the conversation is "incidentally" collected. And a query can be run against it.|하지만 미국인이 외국 표적과 말하면 그 대화가 "우연히" 수집돼. 그리고 그것에 대해 조회를 돌릴 수 있어.|핵심: Incidentally collected. = 우연히 수집된.. 감시법 용어. 부수적 수집.
 9|She never signs her name. She believes in discretion.|이름을 서명하지 않는다. 신중함을 믿는다.|"believe in" 가치 신봉.
 10|Or someone sent you.|아니면 누군가 널 보냈거나.|"or" 로 가정 추가.
-11|incidental collection|부수적 수집|법률·정보 용어.
+11|That's the point of the dispute. A U.S. person, meaning a citizen or a green-card holder, can't be targeted. But if you email a tasked foreigner, your message is swept up incidentally. Incidental collection.|그게 논쟁의 핵심이에요. 미국인, 즉 시민이나 영주권자는 대상이 될 수 없어요. 하지만 지정된 외국인에게 메일을 보내면 당신 메시지가 부수적으로 걸려요. 부수적 수집이죠.|핵심: incidental collection = 부수적 수집. 법률·정보 용어.
 12|It's lawful on paper.|서류상으로는 합법이다.|"on paper" 서류상, 이론상.
-13|standing|당사자 적격(소송 자격)|법률 용어.
-14|a selector|선택자(수집 대상 식별자)|이메일·번호 등 감시 지정 단위.
+13|A court would need standing.|법원은 당사자 적격이 필요해요.|핵심: standing = 당사자 적격(소송 자격). 법률 용어.
+14|That's not incidental. That's selected.|그건 부수적이 아니라 선별이에요.|핵심: a selector = 선택자(수집 대상 식별자). 이메일·번호 등 감시 지정 단위.

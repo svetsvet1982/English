@@ -168,7 +168,7 @@ EXPR:
 8|They have it both ways.|양쪽 다 가졌다.|"have it both ways" 관용구.
 9|Nothing is fiction. Everything is fiction, until the man at the end reads it.|허구는 없다. 전부 허구다, 끝에 있는 사람이 읽을 때까지는.|허구와 현실 경계.
 10|A ghost. A generated track.|유령. 생성된 항적.|"ghost track" 거짓 표적.
-11|active sonar|능동 소나|음파를 직접 쏘아 반향으로 물체를 찾는 방식.
-12|passive sonar|수동 소나|소리를 내지 않고 듣기만 하는 방식.
-13|silent running|정숙 항해|잠수함이 소음을 최소화하며 움직이는 상태.
-14|thermocline|수온약층|수온이 급변하는 층. 소리가 꺾여 탐지가 어려워진다.
+11|Active sonar sends a pulse and listens for the echo.|능동 소나는 음파를 쏘고 반향을 듣습니다.|핵심: active sonar = 능동 소나. 음파를 직접 쏘아 반향으로 물체를 찾는 방식.
+12|Silent running. It makes no sound, so passive sonar hears the sea and nothing else.|정숙 항해입니다. 소리를 내지 않으니 수동 소나는 바다 소리만 듣고 다른 건 못 듣습니다.|핵심: passive sonar = 수동 소나. 소리를 내지 않고 듣기만 하는 방식.
+13|To make him a believer. Or to make him afraid of looking weak.|그를 신자로 만들기 위해서. 혹은 약해 보이는 걸 두렵게 만들기 위해서.|핵심 문장 043
+14|And the best sea in the world for hiding one.|그리고 숨기기엔 세상에서 가장 좋은 바다고요.|핵심 문장 113

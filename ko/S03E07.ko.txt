@@ -150,7 +150,7 @@ EXPR:
 3|Better furious than dead.|죽는 것보다 화내는 게 낫다.|"better A than B" 간결한 대비. 결단의 문장.
 4|A man should only fear what he can see.|사람은 보이는 것만 두려워해야 한다.|조언을 뒤집는 반어의 복선.
 5|In my experience, the thing you inspect is never the thing that explodes.|제 경험상 점검한 것은 절대 터지지 않는다.|"In my experience, ..."로 위험의 역설을 말함.
-6|A polite fiction.|정중한 허구.|공식 발표의 거짓을 완곡하게 부르는 표현.
+6|A gas leak. The ministers will be furious.|가스 누출. 장관들이 화낼 겁니다.|핵심 문장 057
 7|Each one is a human being, not a statistic.|각각 통계가 아니라 인간이다.|"not a statistic"은 사람의 가치를 강조하는 연설 표현.
 8|Every signature on that paper has a face behind it. Mine is the first.|종이의 모든 서명 뒤에는 얼굴이 있다. 첫째는 내 것이다.|책임을 스스로 지는 말. "has a face behind it" 은유.
 9|I'm afraid of the person who told you about the car.|차를 말해 준 사람이 무섭다.|"I'm not afraid of X. I'm afraid of Y." 구조의 변형.

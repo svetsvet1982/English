@@ -147,7 +147,7 @@ EXPR:
 4|You can build a perfect lie, and a clerk leaves a stamp on the page.|완벽한 거짓말을 지어도 서기가 도장을 남긴다.|세부가 거짓을 무너뜨린다는 격언.
 5|Clarity — a word that always arrives with a lawyer.|명확성, 늘 변호사와 함께 도착하는 단어.|특정 단어의 속뜻을 꼬집는 문장.
 6|It's one of the pages nobody reads.|아무도 안 읽는 페이지다.|"the pages nobody reads" 관계절 생략 구문.
-7|Technical correction, approved.|기술적 수정, 승인됨.|위장 서류에 쓰이는 관료적 완곡어.
+7|The chairs and their staff directors. And, theoretically, the legislative counsel. But I asked the counsel, and the counsel's office says they received it already drafted, with a note that said "technical correction, approved."|위원장과 직원 실장들요. 이론상으로는 입법 자문관도요. 그런데 자문관에게 물으니 이미 작성된 상태로 받았대요. "기술적 수정, 승인됨"이라는 메모와 함께요.|핵심: Technical correction, approved. = 기술적 수정, 승인됨.. 위장 서류에 쓰이는 관료적 완곡어.
 8|I read everything. It's my vice.|뭐든 읽어요. 제 악덕이죠.|"It's my vice" 겸손한 자기소개 유머.
 9|Then you should read the room.|그럼 분위기도 읽어야지.|"read the room" 분위기 파악하기.
 10|They knew before the clerk called the roll.|서기가 호명하기 전부터 알았다.|"call the roll" 호명 투표하다.

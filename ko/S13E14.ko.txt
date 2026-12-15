@@ -159,19 +159,19 @@ S11: 저녁 노을의 코모 호숫가. 오후 7시 45분. 플라타너스와 �
 147: 그래서요?
 148: 답은 알 것 같아요. 먼저 5월의 빈을 보고 싶습니다.
 EXPR:
-1|H-hour|H시|작전 개시 예정 시각.
-2|a simultaneous takedown|일제 검거|여러 곳에서 동시에 체포하는 작전.
-3|an arrest warrant|체포 영장|법원이 발부한 체포 허가서.
-4|to countersign|부서하다|이미 서명된 서류에 추가로 서명하다.
-5|an observation post|관측 초소|감시를 위해 만든 은밀한 자리.
-6|the control|통제자|조직 전체를 조종하는 사람.
-7|a cooperation agreement|협조 합의|형량 감경 등을 대가로 수사에 협조하는 약정.
+1|I won't. I thought you said not to call.|안 끊어요. 전화하지 말라고 하셨는데요.|핵심 문장 012
+2|The ones who don't look at the cars. They look at us.|차를 안 보는 사람들요. 우릴 보죠.|핵심 문장 036
+3|I have a warrant for your arrest on charges of conspiracy to commit honest-services fraud, money laundering, and acceptance of unreported foreign payments.|정직한 용역 사기 공모, 자금세탁, 미신고 외국 지급 수수 혐의로 체포 영장이 있습니다.|핵심: an arrest warrant = 체포 영장. 법원이 발부한 체포 허가서.
+4|Italian law allows arrest on an international warrant, if the judge in Milan has countersigned it.|이탈리아 법은 밀라노 판사가 부서한 국제 영장이 있으면 체포를 허용합니다.|핵심: to countersign = 부서하다. 이미 서명된 서류에 추가로 서명하다.
+5|He is on the list. Hale has him.|명단에 있어요. 헤일이 맡고 있습니다.|핵심 문장 058
+6|Henry Marlow. The ninth partner. Not a banker. A lawyer who has never once sat in a Swiss office. He's the control.|헨리 말로. 아홉 번째 파트너요. 은행가가 아니라 스위스 사무실에 한 번도 앉아 본 적 없는 변호사예요. 통제자예요.|핵심: the control = 통제자. 조직 전체를 조종하는 사람.
+7|Two things. A cooperation agreement. And permission to say something to Nate Whitlock. In person, after.|두 가지요. 협조 합의. 그리고 네이트 휘틀록에게 직접 말할 허락, 나중에.|핵심: a cooperation agreement = 협조 합의. 형량 감경 등을 대가로 수사에 협조하는 약정.
 8|to take someone at the jet bridge|탑승교에서 체포하다|탑승 직전 비행기 연결 통로에서 잡다.
-9|diplomatic immunity|외교관 면책|외교관이 받는 체포 면제 특권.
-10|to stand down|철수하다|작전 준비를 풀고 물러나다.
-11|a spotting scope|관측 망원경|먼 곳을 보는 단안 망원경.
-12|honest-services fraud|정직한 용역 사기|공직자가 공익을 저버리고 사익을 얻는 범죄.
-13|go, go, go|실행|작전 개시 구호.
+9|Fedpol has the border post. Two plain cars, four officers.|연방경찰이 국경 초소를 맡았어요. 사복차 두 대, 요원 넷.|핵심 문장 075
+10|Alpha at Linate has Desmond and Marlow stepping out of the car at the private terminal.|헤일: 리나테의 알파가 데스먼드와 말로가 전용 터미널에서 차에서 내리는 걸 보고 있어요.|핵심 문장 087
+11|May I take the scarf? It belonged to my father.|목도리를 가져가도 되겠습니까? 아버지 거였어요.|핵심 문장 100
+12|I have been told that my Deputy Director was arrested in his driveway with a coffee mug.|내 부국장이 머그를 든 채 집 앞 진입로에서 체포됐다고 들었어요.|핵심 문장 120
+13|Julian would have liked this lake. He said the Italians were the only people who understood that a thing could be beautiful and useless.|줄리안은 이 호수를 좋아했을 거예요. 이탈리아 사람들만이 아름다우면서 쓸모없을 수 있다는 걸 이해한다고 했죠.|핵심 문장 135
 14|I wrote the training manual|내가 훈련 교범을 썼다|권리와 절차를 누구보다 안다는 뜻.
-15|erosion, not destruction|파괴가 아니라 침식|조직을 한 번에 없애지 않고 지속적으로 약화시킨다는 원칙.
-16|a gym bag|헬스 가방|운동 용품을 담는 가방.
+15|You taught me that. Erosion, not destruction.|국장님께 배웠어요. 파괴가 아니라 침식이라고.|핵심: erosion, not destruction = 파괴가 아니라 침식. 조직을 한 번에 없애지 않고 지속적으로 약화시킨다는 원칙.
+16|Taken. With his second phone. In a gym bag, as Weller said.|체포됐어요. 웰러 말대로 헬스 가방 속 두 번째 휴대폰과 함께요.|핵심: a gym bag = 헬스 가방. 운동 용품을 담는 가방.

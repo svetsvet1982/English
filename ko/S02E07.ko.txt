@@ -164,7 +164,7 @@ EXPR:
 8|In Washington, a coincidence is usually a calendar.|워싱턴에서 우연은 보통 달력이다.|우연처럼 보이는 일이 사실은 일정에 따른 계획이라는 냉소.
 9|If it ends up in a drawer, I will have thrown my life away for a sentence on a page.|서랍에 묻히면 종이 한 장의 문장 때문에 인생을 던진 셈이다.|"will have p.p." 미래완료로 결과를 가정하는 구조.
 10|It's not a threat. It's a forecast. A lobbyist has to know the weather.|협박이 아니라 예보다. 로비스트는 날씨를 알아야 한다.|협박을 정보 제공인 척하는 화법.
-11|dual-use|이중용도|민간과 군사 양쪽에 쓰일 수 있는 물품·기술.
-12|export license|수출 허가|민감한 물품을 해외로 팔기 전에 정부에서 받는 허가.
-13|end user|최종 사용자|물품을 마지막으로 실제 사용하는 사람이나 기관.
-14|transshipment|환적|목적지를 숨기려고 제3국을 거쳐 물건을 보내는 일.
+11|The comment period summaries. You must be a very lonely man.|의견 수렴 요약본을요. 아주 외로운 분이시군요.|핵심 문장 052
+12|That is why every sale needs an export license.|그래서 모든 판매에 수출 허가가 필요합니다.|핵심: export license = 수출 허가. 민감한 물품을 해외로 팔기 전에 정부에서 받는 허가.
+13|And the end user?|최종 사용자는요?|핵심: end user = 최종 사용자. 물품을 마지막으로 실제 사용하는 사람이나 기관.
+14|We call it transshipment.|환적이라고 부르죠.|핵심: transshipment = 환적. 목적지를 숨기려고 제3국을 거쳐 물건을 보내는 일.

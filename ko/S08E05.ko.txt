@@ -142,7 +142,7 @@ EXPR:
 1|It's natural if she's innocent. And natural if she's not.|결백하다면 자연스럽고 아니라도 자연스럽다.|"natural, if ... and natural, if not" 양쪽 해석.
 2|At my age one learns that the truth is seldom helpful.|이 나이엔 사실이 거의 도움이 안 된다는 걸 배운다.|"seldom" 빈도 부사 + 노년의 시선.
 3|I have more theories than dead.|죽은 사람보다 이론이 많다.|"more X than Y" 비교로 쓰는 쓴웃음.
-4|A permanent excuse.|영구적인 구실.|"permanent presence" 를 비꼬는 정정.
+4|I'll ask. Margaret, you'll cooperate with an internal review.|요청하겠네. 마거릿, 내부 검토에 협조하게.|핵심 문장 049
 5|They sell advice on how to keep it. In practice, by keeping troops in it.|유지하는 법을 자문한다. 실제로는 병력을 남겨 두는 방식으로.|"In practice, ..." 현실 폭로.
 6|I know a gentle reminder when I see one.|부드러운 상기는 보면 안다.|"I know X when I see one" 관용 패턴.
 7|Or wants to profit from both.|아니면 둘 다에서 이득을 보려는 것이다.|"or" 로 가정 하나를 덧붙이는 화법.

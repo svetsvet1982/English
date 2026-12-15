@@ -147,7 +147,7 @@ EXPR:
 4|A sign tells people who to follow.|팻말은 누구를 따라갈지 알려 준다.|"tells people who to follow" 보안 감각.
 5|If they decide I'm the problem, I'd like to be a very complicated problem.|날 문제로 결정하면 아주 복잡한 문제이고 싶다.|"a very complicated problem" 생존 전략.
 6|I'm now the nation's leading expert on illegally parked vans.|지금은 불법 주차 밴의 최고 전문가다.|좌천당한 처지를 비꼬는 자조.
-7|The ironies accumulate.|아이러니가 쌓인다.|짧은 건조한 논평.
+7|Do so soon. I'm told my heart is poor, and so, apparently, is my luck.|서두르시오. 내 심장도 내 운도 나쁘다고 들었으니.|핵심 문장 025
 8|We are not savages. We merely have a reputation for hierarchy.|우린 야만인이 아니다. 위계로 유명할 뿐이다.|"merely have a reputation for" 유머로 자국을 소개.
 9|Everyone is a little complicit and no one is guilty.|모두가 조금씩 공범이고 누구도 유죄가 아니다.|"a little complicit / no one is guilty" 구조 비판.
-10|He'll bury it.|묻어 버릴 것이다.|"bury" 증거를 은폐하다.
+10|You're accustomed to a lot of things. They'll change.|많은 게 익숙하셨죠. 바뀔 거예요.|핵심 문장 106

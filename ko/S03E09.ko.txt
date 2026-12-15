@@ -211,5 +211,5 @@ EXPR:
 8|They never ask. They suggest.|요구하지 않는다. 암시한다.|동사 두 개의 대비로 권력의 작동 방식을 표현.
 9|A man who can't be questioned.|심문할 수 없는 사람.|희생양을 만들 때 쓰는 논리. "who can't be + 과거분사."
 10|I'm only trying to be useful.|쓸모 있으려는 것뿐이다.|겸손한 말투 아래 계산이 깔린 말. "only trying to ..."
-11|Politeness at last.|마침내 공손해졌다.|"at last" 늦게 얻은 것.
+11|A man named Frost. He was on the list in January.|프로스트라는 사람. 1월 명단에 있었습니다.|핵심 문장 132
 12|Time is not a rule. Time is a privilege.|시간은 규칙이 아니라 특권이다.|"not X, but Y" 형식 대비.

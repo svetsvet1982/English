@@ -166,7 +166,7 @@ EXPR:
 8|I told myself it was a research instrument.|그걸 연구 도구라고 스스로를 속였다.|"tell oneself" 자기 합리화.
 9|Someone inside is helping you lose.|안에서 누군가 당신이 지는 걸 돕고 있다.|"help + 사람 + 동사" 반전적 표현.
 10|It's worse than bad. It's a relief.|나쁜 것 이상이다. 안도다.|역설적 반전. "worse than bad" 뒤에 정반대 감정.
-11|training data|학습 데이터|인공지능이 배우는 데 쓰인 자료.
-12|confidence score|신뢰도 점수|탐지 결과를 얼마나 확신하는지 나타내는 점수.
-13|false positive|오탐|정상인데 이상으로 잘못 판정하는 것.
-14|watermark|워터마크|진본임을 증명하려고 넣는 표식.
+11|The photos it learned from are the training data. If the training data is a candidate's speeches, the fake candidate sounds convincing.|학습에 쓴 사진은 학습 데이터예요. 학습 데이터가 후보의 연설이면 가짜 후보가 그럴듯하게 들리죠.|핵심: training data = 학습 데이터. 인공지능이 배우는 데 쓰인 자료.
+12|It gives a confidence score.|그리고 신뢰도 점수를 줍니다.|핵심: confidence score = 신뢰도 점수. 탐지 결과를 얼마나 확신하는지 나타내는 점수.
+13|Two kinds of wrong. A false positive means it calls a real video fake. A false negative means it calls a fake real.|틀림에는 두 종류가 있어요. 오탐은 진짜 영상을 가짜라고 하는 거고, 미탐은 가짜를 진짜라고 하는 겁니다.|핵심: false positive = 오탐. 정상인데 이상으로 잘못 판정하는 것.
+14|Then we need a watermark. Some way to prove a video is real.|그럼 워터마크가 필요하겠네요. 영상이 진짜임을 증명할 방법요.|핵심: watermark = 워터마크. 진본임을 증명하려고 넣는 표식.

@@ -143,19 +143,19 @@ S7: 린츠 변두리의 요양원. 10월 19일 일요일 오후 3시. 밝고 깨
 135: 동시에 아주 지치는 일이에요.
 136: 네. 더 짧게 만들겠습니다. 약속은 아무것도 못 하지만, 짧게는 만들겠습니다.
 EXPR:
-1|dangle|미끼(댕글)|상대를 유인하려고 일부러 내놓는 인물.
-2|surveillance detection|감시 탐지|내가 감시당하는지 확인하는 활동.
-3|box|박스 감시·포위|여러 구역에서 대상의 동선을 둘러싸는 방식.
-4|static / mobile|고정·이동|감시 요원이 한곳에 있느냐 따라가느냐.
-5|stay put|그대로 있어라|움직이지 말고 자리를 지키라는 지시.
+1|The result is that she is not a dangle.|결과는 그녀가 미끼가 아니라는 겁니다.|핵심: dangle = 미끼(댕글). 상대를 유인하려고 일부러 내놓는 인물.
+2|Surveillance detection, from the outside.|바깥에서 하는 감시 탐지군요.|핵심: surveillance detection = 감시 탐지. 내가 감시당하는지 확인하는 활동.
+3|The delivery box has a sticker.|배달 상자에 스티커가 있습니다.|핵심: box = 박스 감시·포위. 여러 구역에서 대상의 동선을 둘러싸는 방식.
+4|Static positions, or mobile?|고정입니까, 이동입니까?|핵심: static / mobile = 고정·이동. 감시 요원이 한곳에 있느냐 따라가느냐.
+5|Everyone stay put. Cho, can you get the bike's plate without touching it?|모두 그대로 있어요. 조, 만지지 않고 자전거 번호판을 얻을 수 있어요?|핵심: stay put = 그대로 있어라. 움직이지 말고 자리를 지키라는 지시.
 6|Burned eyes help nobody.|노출된 눈은 아무에게도 도움이 안 된다.|이미 들킨 감시자는 쓸모없다는 뜻.
 7|one sighting is a coincidence|한 번 본 건 우연이다|두 번 이상 보여야 패턴이 된다는 감시의 원칙.
-8|provisional|잠정적인|확정 전의 임시 판단.
-9|private security|사설 경호·경비|민간 회사가 맡는 보안.
+8|We did not see a second shift. No one replaced them at noon.|교대 조는 못 봤습니다. 정오에도 그들을 대체한 사람이 없었어요.|핵심 문장 044
+9|It looks like private security. Hired to protect something, not to catch someone.|사설 경호처럼 보입니다. 누구를 잡으려는 게 아니라 무언가를 지키려고 고용된 쪽이요.|핵심: private security = 사설 경호·경비. 민간 회사가 맡는 보안.
 10|It is not proof.|증명은 아니다.|논리는 되지만 증거는 못 된다는 말.
-11|I promise nothing.|아무것도 약속하지 않는다.|협력자에게 보상을 장담하지 않는 태도.
-12|a signal|신호|말 없이 상황을 전하는 약속된 표시.
-13|surveillance detection route|감시 탐지 경로|미행이 붙었는지 확인하려고 짜는 이동 경로.
+11|Yes. We'll make it shorter. I promise nothing. But I'll make it shorter.|네. 더 짧게 만들겠습니다. 약속은 아무것도 못 하지만, 짧게는 만들겠습니다.|핵심: I promise nothing. = 아무것도 약속하지 않는다.. 협력자에게 보상을 장담하지 않는 태도.
+12|A signal. Like in films.|신호라니. 영화처럼요.|핵심: a signal = 신호. 말 없이 상황을 전하는 약속된 표시.
+13|A surveillance detection route has one purpose.|감시 탐지 경로의 목적은 하나입니다.|핵심: surveillance detection route = 감시 탐지 경로. 미행이 붙었는지 확인하려고 짜는 이동 경로.
 14|reason to show themselves|정체를 드러낼 이유|미행자가 움직이게 만드는 유인.
-15|change speed|속도를 바꾸다|걸음 리듬을 바꿔 미행자를 시험하다.
-16|clean|깨끗한|미행이 붙지 않은 상태.
+15|Stop for no reason, turn around for a reason that looks innocent, and change speed.|이유 없이 멈추고, 순진해 보이는 이유로 돌아서고, 속도를 바꿉니다.|핵심: change speed = 속도를 바꾸다. 걸음 리듬을 바꿔 미행자를 시험하다.
+16|A man in a brown cap boarded the car behind you. He has not sat down.|갈색 모자의 남자가 뒤 칸에 탔습니다. 앉지 않았어요.|핵심 문장 098

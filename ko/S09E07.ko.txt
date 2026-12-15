@@ -145,7 +145,7 @@ S13: 격납고. 새벽 2시 55분. 더 가까운 총성이 다시 터진다. 조
 EXPR:
 1|If there is a code, someone can be made to give it.|코드가 있으면 누군가 내놓게 만들 수 있다.|"be made to" 사역 수동으로 고문을 암시.
 2|A dead man's switch. A live man's.|데드맨 스위치. 라이브맨 스위치.|말장난 정정.
-3|It is time.|그건 시간이다.|"it is X" 짧은 반박.
+3|Then you are down an engineer, and up a friend in Langley.|장군님은 엔지니어를 잃지만 랭글리에 친구를 얻습니다.|핵심 문장 039
 4|You are down an engineer, and up a friend in Langley.|엔지니어를 잃지만 랭글리에 친구를 얻는다.|"down X, up Y" 손익 표현.
 5|You are a spendthrift with other men's property.|남의 물건에 헤프다.|"a spendthrift with" 낭비 성향.
 6|A man who has been in a cell learns to be prepared.|독방에 있어 본 사람은 대비하는 법을 배운다.|"learn to be prepared" 경험담.

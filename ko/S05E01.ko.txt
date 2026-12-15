@@ -168,7 +168,7 @@ EXPR:
 8|You have always had a gift for the line that gets you into trouble.|당신은 늘 곤경에 빠지는 대사에 재능이 있었다.|"a gift for ..." 칭찬으로 가장한 비꼼.
 9|I'm not warning you. I'm informing you. A warning is a favor.|경고가 아니라 알려 주는 것이다. 경고는 호의다.|"not A. B." 책임을 피하는 화법.
 10|A free society cannot survive unlimited leaks.|자유 사회는 무제한의 유출 속에서 존속할 수 없다.|"cannot survive ..." 정치적 수사. 논점 바꾸기의 예.
-11|subpoena|소환장|법적 효력으로 출석이나 자료 제출을 명하는 문서.
-12|under oath|선서하고|진실만 말하겠다고 맹세한 상태에서.
-13|executive session|비공개 회의|언론과 방청객 없이 하는 위원회 회의.
-14|plead the Fifth|수정헌법 5조를 원용하다|자기에게 불리한 진술을 거부하다.
+11|And is it your testimony that Aegis was acting on behalf of the Atlantic Strategy Forum?|그리고 이지스가 애틀랜틱 전략 포럼을 대신해 움직였다는 게 증언입니까?|핵심 문장 068
+12|What you say under oath. If you lie, that is perjury, a crime.|선서하고 하는 말이에요. 거짓말하면 위증이고, 범죄입니다.|핵심: under oath = 선서하고. 진실만 말하겠다고 맹세한 상태에서.
+13|The senator keeps saying executive session.|의원이 계속 비공개 회의라고 하던데요.|핵심: executive session = 비공개 회의. 언론과 방청객 없이 하는 위원회 회의.
+14|And if a witness says, I plead the Fifth?|증인이 수정헌법 5조에 따라 진술을 거부한다고 하면요?|핵심: plead the Fifth = 수정헌법 5조를 원용하다. 자기에게 불리한 진술을 거부하다.

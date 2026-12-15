@@ -160,21 +160,21 @@ S11: 오하이오주 데이턴의 농가 부엌. 3월 1일 일요일 오전 11�
 148: 똑똑한 아이야. 늘 각주까지 읽던 아이였지.
 149: 지금도 그래요.
 EXPR:
-1|kompromat|콤프로마트|상대를 흔들기 위해 모은 약점 자료.
-2|a composite|합성물|여러 영상이나 사진을 합친 것.
-3|a voice clone|음성 복제|AI로 만든 가짜 목소리.
-4|administrative leave|행정 휴직|조사 중 급여를 주며 업무에서 빼는 조치.
-5|to recuse yourself|스스로 빠지다|이해충돌 때문에 사건에서 물러나다.
-6|metadata|메타데이터|파일에 숨은 생성 정보.
-7|provenance|출처 이력|자료가 어디서 어떻게 왔는지의 기록.
-8|room tone|공간 소음|녹음 현장의 배경 소리.
-9|forensic analysis|법의학적 분석|증거의 진위를 과학적으로 검증하는 일.
-10|a throwaway account|일회용 계정|추적을 피하려고 잠깐 쓰는 계정.
-11|off the record|비공식으로|기록에 남기지 않는 조건으로.
-12|above the fold|1면 상단|신문 접힌 선 위쪽의 가장 눈에 띄는 자리.
+1|I know. I saw it twenty minutes ago.|알아요. 20분 전에 봤어요.|핵심 문장 039
+2|A composite. That is your defense.|합성. 그게 변론이군요.|핵심: a composite = 합성물. 여러 영상이나 사진을 합친 것.
+3|We think a voice clone.|음성 복제라고 봐요.|핵심: a voice clone = 음성 복제. AI로 만든 가짜 목소리.
+4|It will be. In the meantime, Mr. Lockhart has recommended, and I concur, that you be placed on administrative leave with pay, with your access suspended, pending the review.|그럴 겁니다. 그동안 록하트 씨가 권고했고 저도 동의하여, 검토가 끝날 때까지 급여는 유지하되 접근 권한을 정지하고 행정 휴직에 들어가야 합니다.|핵심: administrative leave = 행정 휴직. 조사 중 급여를 주며 업무에서 빼는 조치.
+5|You should recuse yourself.|당신은 손을 떼야 해요.|핵심: to recuse yourself = 스스로 빠지다. 이해충돌 때문에 사건에서 물러나다.
+6|If they'd waited a week, I wouldn't have had time to look at the metadata.|일주일 기다렸다면 메타데이터를 볼 시간이 없었을 거예요.|핵심: metadata = 메타데이터. 파일에 숨은 생성 정보.
+7|It's the amount of time between a leak and a mistake.|유출과 실수 사이의 시간이니까.|핵심 문장 075
+8|Lockhart sits on the panel that reviews me.|록하트가 저를 심사하는 위원회에 앉아 있어요.|핵심 문장 096
+9|I told Dennis I'd do it only if it said "forensic," not "exclusive." I wanted it to look like an analysis, not a favor.|데니스에게 '독점'이 아니라 '분석'이라고 쓰는 조건으로만 한다고 했어. 호의가 아니라 분석처럼 보이게 하고 싶었거든.|핵심: forensic analysis = 법의학적 분석. 증거의 진위를 과학적으로 검증하는 일.
+10|An anonymous email to the Inspector General's hotline. Sent from a throwaway account, from a public library in Alexandria.|감찰관 핫라인에 온 익명 이메일이에요. 알렉산드리아 공립 도서관에서 일회용 계정으로 보냈어요.|핵심: a throwaway account = 일회용 계정. 추적을 피하려고 잠깐 쓰는 계정.
+11|I asked you here off the record. I am not supposed to ask you to come off the record.|비공식으로 오시라고 했습니다. 비공식으로 오시라고 하면 안 되는 거예요.|핵심: off the record = 비공식으로. 기록에 남기지 않는 조건으로.
+12|It's the best thing I've read this year.|올해 읽은 중 최고야.|핵심 문장 122
 13|to split a hair|사소한 차이를 따지다|아주 작은 구분을 놓고 논쟁하다.
-14|who benefits?|누가 이득을 보는가|사건의 동기를 찾는 기본 질문.
-15|a farmhouse kitchen|농가 부엌|시골 집의 부엌.
+14|So the question isn't whether it's fake. The question is who benefits.|그럼 문제는 가짜냐가 아니라 누가 이득을 보느냐군요.|핵심: who benefits? = 누가 이득을 보는가. 사건의 동기를 찾는 기본 질문.
+15|He's more like a pharmacist. He gives me the thing I need and tells me not to enjoy it.|친구보다는 약사 같아요. 필요한 걸 주고 즐기지 말라고 하죠.|핵심 문장 143
 16|to be on leave|휴직 중이다|일을 쉬는 상태이다.
 17|to keep your word|약속을 지키다|말한 대로 행동하다.
-18|a cornered man|궁지에 몰린 사람|도망갈 곳이 없는 사람.
+18|That's what a cornered man does. He moves the piece he can reach. He cannot reach the Treasury, or Reyes, or the Swiss. He can reach you.|몰린 사람이 하는 짓이죠. 닿는 말을 움직여요. 재무부도 레예스도 스위스도 못 건드리니 당신을 건드린 겁니다.|핵심: a cornered man = 궁지에 몰린 사람. 도망갈 곳이 없는 사람.

@@ -166,7 +166,7 @@ EXPR:
 8|I do that occasionally.|가끔 그런다.|"occasionally" 가벼운 자기 정정.
 9|Lost thirty percent of our officers in ten years.|10년간 요원 30퍼센트를 잃었다.|"lose X in Y years" 통계 표현.
 10|I'd be very careful, in your shoes.|당신 입장이라면 아주 조심하겠다.|"in your shoes" 상대 입장 가정.
-11|redaction|편집 삭제|문서의 일부를 검게 지우는 것.
-12|special access program|특별접근사업|일반 비밀보다 접근을 더 제한한 비밀 사업.
-13|compartment|구획·칸막이|정보를 나눠 접근을 제한한 영역.
-14|unauthorized disclosure|무단 공개|허가 없이 기밀을 공개하는 행위.
+11|That's called redaction. Someone with a marker decides which words you may know.|편집 삭제라고 합니다. 마커를 든 누군가가 어떤 단어를 알아도 되는지 정하죠.|핵심: redaction = 편집 삭제. 문서의 일부를 검게 지우는 것.
+12|Secret, top secret, or, for the very highest, a special access program.|비밀, 일급 비밀, 그리고 가장 높은 등급은 특별접근사업입니다.|핵심: special access program = 특별접근사업. 일반 비밀보다 접근을 더 제한한 비밀 사업.
+13|That's the compartment I'm not in.|제가 들어가지 못한 칸막이죠.|핵심: compartment = 구획·칸막이. 정보를 나눠 접근을 제한한 영역.
+14|Then it's an unauthorized disclosure. A felony, even if the document is a lie.|무단 공개가 됩니다. 문서가 거짓이어도 중죄예요.|핵심: unauthorized disclosure = 무단 공개. 허가 없이 기밀을 공개하는 행위.

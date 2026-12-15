@@ -169,7 +169,7 @@ EXPR:
 8|He kept them in a shoebox. He reads them in order, every night.|신발 상자에 보관하고 매일 밤 순서대로 읽는다.|아이의 애정을 보여 주는 구체 묘사.
 9|A person who plays badly on purpose thinks you're stupid. Or that you're afraid of winning.|일부러 못 두는 사람은 상대가 바보거나 이기기를 두려워한다고 생각한다.|"on purpose" 일부러. "Or that ..." 병렬로 추론을 확장.
 10|When a man doesn't look at the board, he's playing a different game.|판을 안 보는 사람은 다른 게임을 하고 있다.|"playing a different game" 숨은 의도를 가리키는 은유.
-11|post-assignment physical|임무 후 건강 검진|업무를 마친 뒤 받는 정기 진료.
-12|insomnia|불면증|잠을 이루지 못하거나 일찍 깨는 증상.
-13|blood pressure|혈압|혈관에 가해지는 압력. 140에 90처럼 읽는다.
-14|consent form|동의서|검사나 치료에 동의한다는 서류.
+11|Mr. Whitlock, this is your post-assignment physical. It is mandatory. Please do not make a joke.|휘틀록 씨, 임무 후 건강 검진입니다. 필수예요. 농담은 하지 마세요.|핵심: post-assignment physical = 임무 후 건강 검진. 업무를 마친 뒤 받는 정기 진료.
+12|That is called insomnia, Mr. Whitlock. Four a.m. is when the body remembers what the mind forgot.|그걸 불면증이라고 합니다, 휘틀록 씨. 새벽 네 시는 마음이 잊은 걸 몸이 기억해 내는 시간이죠.|핵심: insomnia = 불면증. 잠을 이루지 못하거나 일찍 깨는 증상.
+13|Your blood pressure is one forty over ninety.|혈압이 140에 90입니다.|핵심: blood pressure = 혈압. 혈관에 가해지는 압력. 140에 90처럼 읽는다.
+14|Then you will have no trouble signing the consent form saying so.|그럼 필요 없다고 적힌 동의서에 서명하는 데 문제가 없겠죠.|핵심: consent form = 동의서. 검사나 치료에 동의한다는 서류.

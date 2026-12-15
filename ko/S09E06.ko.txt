@@ -168,5 +168,5 @@ EXPR:
 6|Do not insult a businessman with moral lectures.|사업가를 도덕 훈계로 모욕하지 마라.|"insult X with Y" 불쾌 표현.
 7|I am describing Libya. I merely add efficiency.|리비아를 설명할 뿐이다. 효율을 더할 뿐.|"merely" 로 책임 축소.
 8|Recognition is what you do with a conversation.|인정은 대화로 하는 일이다.|"what you do with X" 정의 문형.
-9|Funeral parlor.|장례식장.|노인의 전화 응대 농담.
+9|I know everything in Zawiya. A man cannot sneeze without my permission.|자위야의 일은 다 아오. 내 허락 없이는 재채기도 못 하지.|핵심 문장 062
 10|There is no code. I built it so there would be none.|코드는 없다. 없도록 내가 만들었다.|"so that" 목적절. 충격 고백.

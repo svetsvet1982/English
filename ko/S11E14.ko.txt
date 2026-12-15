@@ -170,7 +170,7 @@ EXPR:
 8|How do you feel? Angry. Be angry at the right people.|기분이 어때? 화난다. 맞는 사람들에게 화내라.|감정 방향성에 대한 충고.
 9|I have them memorized.|외우고 있다.|"have it memorized" 암기 상태.
 10|I owe you forty.|마흔 잔을 빚졌다.|"owe someone a drink" 농담.
-11|source|정보원|담당관의 지시 없이 정보를 제공하는 사람.
-12|handler|담당관|정보원이나 요원을 관리하는 정보기관 직원.
-13|asset|자산·협력자|정보기관이 부리는 정보원을 가리키는 은어.
-14|exfiltration|탈출 작전|위험한 곳에서 사람을 몰래 빼내는 일.
+11|Thirty years. Always the same method. I was a source, not a spy.|30년간 늘 같은 방식이었습니다. 저는 스파이가 아니라 정보원이었습니다.|핵심: source = 정보원. 담당관의 지시 없이 정보를 제공하는 사람.
+12|She was my first handler. In Berlin.|베를린에서 내 첫 담당관이었어요.|핵심: handler = 담당관. 정보원이나 요원을 관리하는 정보기관 직원.
+13|And I was never anyone's asset, Volkov. I was a friend of the truth, which is more expensive.|그리고 저는 한 번도 누구의 자산이 아니었습니다, 볼코프. 진실의 친구였고, 그건 더 값비쌉니다.|핵심: asset = 자산·협력자. 정보기관이 부리는 정보원을 가리키는 은어.
+14|And exfiltration? Did anyone offer to get you out?|그럼 탈출은요? 누가 당신을 빼내 주겠다고 한 적 있습니까?|핵심: exfiltration = 탈출 작전. 위험한 곳에서 사람을 몰래 빼내는 일.

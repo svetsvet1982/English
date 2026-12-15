@@ -168,7 +168,7 @@ EXPR:
 8|It's an observation. I observed it about you in December.|관찰이다. 12월에 당신에 대해 관찰했다.|협박을 관찰로 위장하는 화법.
 9|Not clever, Richard. Just late.|영리한 게 아니라 늦었을 뿐이다.|"Not X. Just Y." 간결한 반박.
 10|I'd like to return the courtesy.|답례를 하고 싶다.|"return the courtesy" 반어적 보복 예고.
-11|baseline|기준선|계약 시점에 합의한 원래 가격이나 일정.
-12|cost overrun|비용 초과|당초 합의한 금액보다 비용이 늘어난 것.
-13|sole-source contract|수의계약|경쟁 없이 한 업체와 맺는 계약.
-14|change order|변경 주문|계약 후 범위나 금액을 바꾸기 위한 추가 지시.
+11|The half that matters is one number. The baseline.|중요한 절반은 숫자 하나예요. 기준선이죠.|핵심: baseline = 기준선. 계약 시점에 합의한 원래 가격이나 일정.
+12|The price the Pentagon agreed to when it signed. Any increase after that is a cost overrun.|국방부가 계약할 때 합의한 가격이에요. 그 후의 인상분이 비용 초과입니다.|핵심: cost overrun = 비용 초과. 당초 합의한 금액보다 비용이 늘어난 것.
+13|Often a sole-source contract.|흔히 수의계약이에요.|핵심: sole-source contract = 수의계약. 경쟁 없이 한 업체와 맺는 계약.
+14|And then there are change orders.|그리고 변경 주문이 있어요.|핵심: change order = 변경 주문. 계약 후 범위나 금액을 바꾸기 위한 추가 지시.

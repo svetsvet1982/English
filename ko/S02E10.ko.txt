@@ -143,7 +143,7 @@ S11: 만다린 오리엔탈의 펜트하우스 스위트. 밤 11시. 텔레비�
 EXPR:
 1|It is very strange for a valve to open four turns by itself.|밸브가 저절로 네 바퀴 열리는 건 아주 이상하다.|"by itself"로 인위적 조작을 암시하는 수사 화법.
 2|The warning was more expensive than the attempt.|경고가 시도보다 비쌌다.|"more expensive than"의 비유적 쓰임. 정보의 가치를 말함.
-3|Boring is good.|따분한 게 좋다.|짧은 평서로 상대를 안심시키는 화법. 심사관의 상투적 반응.
+3|Boring is good. Enjoy your stay, Mr. Auvray. Next.|따분한 게 좋죠. 즐거운 체류 되세요, 오브레 씨. 다음.|핵심: Boring is good. = 따분한 게 좋다.. 짧은 평서로 상대를 안심시키는 화법. 심사관의 상투적 반응.
 4|Television is a very good alibi.|텔레비전은 아주 좋은 알리바이다.|알리바이를 비유적으로 확장한 표현.
 5|You don't need a courier. You need a coward.|전달자가 필요한 게 아니라 겁쟁이가 필요하다.|"You don't need A. You need B."로 본질을 찌르는 대비.
 6|I never choose the cloth. I only cut what I'm given.|천은 내가 고르지 않는다. 주어진 걸 자를 뿐이다.|책임을 회피하는 직업적 변명. 은유의 일관성.

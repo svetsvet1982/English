@@ -161,12 +161,12 @@ EXPR:
 3|Try is not a promise. — It's the only honest one I have.|노력은 약속이 아니다. — 제가 가진 유일하게 정직한 것이다.|"the only honest one I have" 정직한 화법.
 4|They kill us whether we leave or not. I prefer to die in the kitchen.|떠나든 안 떠나든 죽일 것이다. 부엌에서 죽는 게 낫다.|"I prefer to + 동사" 의연한 선택.
 5|The more pills, the better the map.|알약이 많을수록 지도가 좋아진다.|"the more X, the better Y" 비례 구문.
-6|Habit.|버릇이다.|"Habit." 간결한 변명.
+6|You want to understand the blue pills. Then I explain, as a man who sold them for eleven years.|파란 알약을 이해하고 싶다고요. 11년간 그걸 판 사람으로서 설명하죠.|핵심 문장 071
 7|They respect the old women.|늙은 여자는 존중한다.|"They respect X" 관습에 대한 믿음.
 8|I do not believe it. But I wish to.|믿지 않는다. 하지만 믿고 싶다.|"But I wish to" 희망과 현실의 괴리.
 9|Tell them what we did, because we also did it.|우리가 한 일도 말해 달라. 우리도 했으니까.|"because we also did it" 자기 책임을 인정.
 10|Tell him what's in the box, and not who's holding it.|상자에 뭐가 있는지는 말하고 누가 들고 있는지는 말하지 마라.|"X, and not Y" 정보 통제.
-11|counterfeit|위조품|진짜처럼 보이게 만든 가짜.
-12|precursor|전구체|다른 물질을 만드는 원료가 되는 화학물질.
-13|distributor|유통업자|물건을 구매자에게 나눠 파는 사람.
-14|overdose|과다 복용|안전한 양을 넘겨 약을 먹는 것.
+11|In Mexico they are called counterfeits. They look like a harmless pill from a pharmacy. They are not.|멕시코에서는 위조 약이라고 부릅니다. 약국의 무해한 알약처럼 보이지만 그렇지 않아요.|핵심: counterfeit = 위조품. 진짜처럼 보이게 만든 가짜.
+12|Where did the precursors come from?|전구체는 어디서 왔습니까?|핵심: precursor = 전구체. 다른 물질을 만드는 원료가 되는 화학물질.
+13|Not in Mexico. Mostly across the border, one small pill at a time, a thousand small distributors, so that no single arrest ends the line.|멕시코에서는 아닙니다. 대부분 국경 너머로, 알약 하나씩, 수천 명의 소규모 유통업자를 통해서요. 한 번의 체포로 사슬이 끊기지 않도록.|핵심: distributor = 유통업자. 물건을 구매자에게 나눠 파는 사람.
+14|That is an overdose.|과다 복용이군요.|핵심: overdose = 과다 복용. 안전한 양을 넘겨 약을 먹는 것.

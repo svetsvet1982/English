@@ -168,9 +168,9 @@ EXPR:
 6|He's not. He's an arrangement.|친구가 아니다. 약정이다.|관계를 한 단어로 재정의하는 부정-정정 구조.
 7|I've a daughter in Varna, and a bill.|바르나에 딸과 청구서가 있다.|"I've a ..."로 사연을 압축. 변명의 정직한 형태.
 8|A very satisfactory ending. I'll sleep well.|아주 만족스러운 결말이다. 잘 자겠다.|"I'll sleep well"은 양심 없는 자의 반어.
-9|Away from everything.|모든 것에서 멀리.|"Which direction?"에 대한 한 문장 답. 간결한 응답의 힘.
+9|That is the worst joke I've heard on a boat.|배에서 들은 농담 중에 가장 형편없네요.|핵심 문장 033
 10|They are guests of mine. Do not fire.|내 손님들이다. 사격하지 마라.|"are guests of mine" 소유 표현. 권위 있는 명령.
-11|Do you copy?|들립니까?|무전 상태를 확인하는 말.
-12|Roger.|알겠습니다.|무전에서 메시지를 받았다는 뜻.
-13|Stand by.|대기하세요.|다음 지시를 기다리라는 뜻.
-14|Over and out.|교신 끝.|무전 대화를 마칠 때 쓰는 말.
+11|Radio check. Khaled, do you copy?|무전 점검. 칼레드, 들립니까?|핵심: Do you copy? = 들립니까?. 무전 상태를 확인하는 말.
+12|He says to call him the Gardener's Boy.|정원사의 소년이라고 부르랍니다.|핵심 문장 075
+13|I'd like to have it back. Will you stand?|돌려받고 싶군. 일어서겠나?|핵심: Stand by. = 대기하세요.. 다음 지시를 기다리라는 뜻.
+14|Good luck, my friend. Over and out.|행운을 빌어요, 친구. 교신 끝.|핵심: Over and out. = 교신 끝.. 무전 대화를 마칠 때 쓰는 말.

@@ -162,14 +162,14 @@ EXPR:
 1|She's a thorough auditor. She'll stay.|꼼꼼한 감사관이다. 남을 것이다.|고양이에게 직업적 성격을 부여하는 농담.
 2|I'd have preferred to be missed less urgently.|덜 급하게 그리워해 주셨으면 했다.|"would have preferred" 아쉬움을 에둘러 표현.
 3|They'll say it's a symptom. I'll say it's a profession.|증상이라고 할 것이다. 나는 직업이라고 하겠다.|"They'll say X. I'll say Y." 반박의 틀.
-4|Barefoot and sarcastic.|맨발에 빈정대는 모습.|"X and Y" 짧은 안부 보고.
+4|I can copy a portion. I have a drive.|일부는 복사할 수 있어요. 드라이브가 있어요.|핵심 문장 053
 5|The most flattering sentence anyone has written about me.|저에 대해 누가 쓴 문장 중 가장 칭찬이다.|"the most ... anyone has written" 최상급 + 현재완료.
 6|Has shed a skin and survives.|허물을 벗고 살아남았다.|"shed a skin" 조직의 변신 은유.
 7|Every old man in this town knows a Cartwright.|이 동네 노인은 다 카트라이트를 안다.|"Every old man ... knows" 일반화로 얼버무림.
 8|The question is which one doesn't know himself.|문제는 어느 쪽이 자신을 모르느냐다.|"The question is which ..." 질문을 비틀기.
 9|I've been a sedentary person for fifty-two years.|쉰두 해를 앉아서 살았다.|"I've been X for ... years" 자조 유머.
 10|They're very honest in their own files.|자기네 파일에선 아주 솔직하다.|"honest in their own files" 아이러니.
-11|cloture|토론 종결|상원에서 토론을 끝내고 표결로 넘어가는 절차.
-12|filibuster|필리버스터|긴 연설 등으로 표결을 막는 행위.
-13|quorum|정족수|회의가 성립하기 위한 최소 출석 인원.
+11|Cloture. It ends debate. Without it, a single senator can talk the bill to death. That's a filibuster.|토론 종결입니다. 없으면 상원의원 한 명이 말로 법안을 죽일 수 있죠. 그게 필리버스터예요.|핵심: cloture = 토론 종결. 상원에서 토론을 끝내고 표결로 넘어가는 절차.
+12|Two from farm states, one from Texas. They don't want to be seen voting against defense spending.|두 명은 농업 주, 한 명은 텍사스예요. 국방비에 반대표를 던졌다고 보이기 싫어하죠.|핵심 문장 115
+13|She leaves the room and hopes the quorum holds. Or she votes present, which is a way of looking brave while doing nothing.|방을 나가서 정족수가 유지되기를 바라죠. 아니면 기권표를 던져요. 아무것도 안 하면서 용감해 보이는 방법이에요.|핵심: quorum = 정족수. 회의가 성립하기 위한 최소 출석 인원.
 14|entered into the record|기록에 올라가다|공식 의사록에 포함되다.

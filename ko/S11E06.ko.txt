@@ -166,13 +166,12 @@ EXPR:
 2|I am Pakistani. We walk.|나는 파키스탄인이다. 우리는 걷는다.|정체성으로 한계 극복.
 3|Because the man who killed him is watching your company.|그를 죽인 자가 중대를 지켜보고 있으니까.|"watching" 감시.
 4|It should be unlit.|꺼져 있어야 한다.|"should be" 추론 기준.
-5|They always are.|늘 그렇다.|"smaller than imagined" 에 대한 짧은 대꾸.
+5|And the lamp is the oil lamp that burns by his tomb.|그리고 등불은 그의 무덤 곁에 타는 기름등입니다.|핵심 문장 029
 6|The arithmetic does not allow it.|산수가 허락하지 않는다.|"arithmetic" 은유.
 7|I am always being used. It is the profession.|나는 늘 이용당한다. 직업이다.|"It is the profession." 체념.
 8|He will always choose neither.|그는 늘 어느 쪽도 택하지 않는다.|"choose neither" 제3의 길.
 9|You'll come as my prisoner. As your guide, with handcuffs.|포로로 오시오. 수갑 찬 안내인으로.|협상의 타협 문구.
 10|We need a miracle.|기적이 필요하다.|"We need X." 상황 요약.
 11|enough for ... not enough to sleep on top of|...에는 충분하고, 위에서 자기엔 부족하다|"enough ... not enough" 대조, 위험 표현.
-12|highly enriched uranium|고농축 우라늄(HEU)|핵 관련 전문 용어.
-13|give or take|대략, 가감해서|근삿값 표현.
-14|a tamper-proof seal|위변조 방지 봉인|tamper = 조작·손대다.
+12|Highly enriched uranium. HEU. Ninety percent U-235, give or take. Fifteen kilograms. Enough, with a competent gun-type assembly, for something the size of the one we used on Hiroshima. Not a refinement. A brute thing.|고농축 우라늄, HEU. U-235가 약 구십 퍼센트. 십오 킬로그램. 숙련된 포신형 조립이면 히로시마에 쓴 것과 같은 규모를 만들기에 충분하죠. 정교한 게 아니라 무식한 물건입니다.|핵심: highly enriched uranium = 고농축 우라늄(HEU). 핵 관련 전문 용어.
+13|Close it. We're moving it in the dark and we'll seal it at a port, under the eyes of a navy.|닫아요. 어둠 속에서 옮기고 항구에서 해군 감시 아래 봉인할 겁니다.|핵심 문장 125

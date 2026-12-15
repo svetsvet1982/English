@@ -157,19 +157,19 @@ S9: 제네바 코르나뱅 역 4번 승강장. 11월 11일 화요일 아침 7시
 147: 왜요?
 148: 살롱이 있는 집에 잠기지 않은 문은 초대이거나 함정이니까요. 어느 쪽인지 알려면 그녀가 다시 노크하길 기다려야 해요.
 EXPR:
-1|pretext|가장(구실)|질문하는 이유를 그럴듯하게 설명하는 이야기.
+1|And I'm in a café across the street, drinking coffee and pretending I don't know you.|그리고 저는 길 건너 카페에서 커피를 마시며 당신들을 모르는 척합니다.|핵심: pretext = 가장(구실). 질문하는 이유를 그럴듯하게 설명하는 이야기.
 2|cover for status / cover for action|신분 위장·행동 위장|내가 누구인지와 왜 있는지의 위장.
-3|backstop|뒷받침(배경 조작)|위장 신분이 진짜처럼 확인되게 만든 장치.
-4|elicitation|유도 질문(정보 이끌어 내기)|자연스러운 대화로 정보를 얻는 기법.
-5|four-eyes principle|4인의 눈 원칙|두 사람이 승인해야 처리되는 규칙.
-6|correspondent account|환거래 계좌|한 은행이 다른 은행을 대신해 쓰는 계좌.
-7|tamper indicator|침입 감지 표시|누가 열거나 건드렸는지 알려 주는 표식.
+3|Do not be. He is a man who studies his guests as other men study cards.|그러지 마세요. 그는 다른 사람들이 카드를 보듯 손님을 살피는 사람입니다.|핵심 문장 056
+4|Unprompted. That was the best moment of the day. People think elicitation is clever questions. It is mostly patience. You wait for them to hand you the word.|누가 묻지도 않았는데요. 오늘 가장 좋은 순간이었어요. 사람들은 유도 질문이 영리한 질문인 줄 알지만 대부분 인내예요. 그들이 단어를 건네줄 때까지 기다리는 거죠.|핵심: elicitation = 유도 질문(정보 이끌어 내기). 자연스러운 대화로 정보를 얻는 기법.
+5|Four stages. Intake, screening, approval, booking. Intake logs the instruction. Screening checks sanctions lists and beneficial ownership. Approval is by two officers, the four-eyes principle. Booking records it in the ledger.|네 단계입니다. 접수, 심사, 승인, 기장. 접수는 지시를 기록하고, 심사는 제재 명단과 실소유자를 확인하며, 승인은 두 명의 담당자가 합니다. 4인의 눈 원칙이죠. 기장은 장부에 기록하는 겁니다.|핵심: four-eyes principle = 4인의 눈 원칙. 두 사람이 승인해야 처리되는 규칙.
+6|Dr. Ada Eze. Head of compliance advisory for Niger Delta Commercial Bank in Lagos. A mid-sized bank with an ambition to open a correspondent account in Geneva.|아다 에제 박사. 라고스 니제르 델타 상업은행의 컴플라이언스 자문 책임자예요. 제네바에 환거래 계좌를 열려는 중견 은행이죠.|핵심: correspondent account = 환거래 계좌. 한 은행이 다른 은행을 대신해 쓰는 계좌.
+7|Which is the other thing about a tamper indicator.|침입 감지 표시의 또 다른 면이죠.|핵심: tamper indicator = 침입 감지 표시. 누가 열거나 건드렸는지 알려 주는 표식.
 8|single point of contact|단일 연락 창구|한 명만 상대하는 접점.
 9|You wait for them to hand you the word.|그들이 단어를 건네줄 때까지 기다린다.|유도의 핵심은 인내라는 뜻.
 10|I took the liberty of...|제가 실례를 무릅쓰고...|정중하게 선행 행동을 알리는 표현.
 11|Skip the secret; ask for the procedure.|비밀 대신 절차를 묻는다.|민감하지 않은 질문으로 접근하는 요령.
 12|It only works against amateurs.|아마추어에게만 통한다.|전문가에게는 의미 없는 방어 수단이라는 말.
-13|debrief|사후 보고·청취|접촉 직후 기억나는 것을 정리해 말하는 일.
-14|recorder|녹음기|송신하지 않고 저장만 하는 장치.
+13|I have rules for everything. Rule one: after a contact, we do not debrief anywhere that has a roof the contact might own.|저는 모든 일에 규칙이 있죠. 첫째, 접촉이 끝나면 상대가 소유했을지도 모르는 지붕 아래에서는 보고하지 않아요.|핵심: debrief = 사후 보고·청취. 접촉 직후 기억나는 것을 정리해 말하는 일.
+14|A recorder is just a pen.|녹음기는 그냥 펜이고요.|핵심: recorder = 녹음기. 송신하지 않고 저장만 하는 장치.
 15|a door left unlocked|잠기지 않은 문|협력 의사를 은근히 알리는 신호의 비유.
-16|candor|솔직함|숨기지 않고 말하는 태도.
+16|That is a very candid piece of advice.|아주 솔직한 조언이네요.|핵심: candor = 솔직함. 숨기지 않고 말하는 태도.

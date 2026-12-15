@@ -140,7 +140,7 @@ S9: 미국재대만협회 복도. 오후 3시. 린드퀴스트가 봉인된 봉�
 130: 고집 센 사람이군.
 EXPR:
 1|I'm describing the two doors available.|선택 가능한 두 문을 설명하는 것이다.|협박을 선택지 제시로 포장하는 화법. "I'm not X. I'm Y-ing."
-2|Noted, and ignored.|기록했고 무시하겠다.|짧은 문장으로 상대의 말을 묵살하는 권위적 표현.
+2|Noted, and ignored. Mr. Whitlock, I'm going to say a number of things in a row, and then I'll ask you to respond. First, I was very sorry to hear about your apartment. A gas leak is a terrible thing. Second, you've been very busy.|기록하고 무시하겠네. 휘트록 씨, 몇 가지를 연달아 말하고 대답을 요청하겠소. 첫째, 아파트 일은 정말 유감이오. 가스 누출은 끔찍하지. 둘째, 아주 바빴더군.|핵심: Noted, and ignored. = 기록했고 무시하겠다.. 짧은 문장으로 상대의 말을 묵살하는 권위적 표현.
 3|A man can be innocent and still follow orders.|무고한 사람도 명령은 따른다.|"can be A and still B" 구조. 양립하는 두 사실.
 4|A man who goes to this much trouble to say "stop" is afraid of what happens if I don't.|이 정도로 수고하며 "중단하라"고 하는 사람은 내가 안 멈추면 어떻게 될지 두려워하는 것이다.|행동에서 심리를 읽는 추론 표현. "go to this much trouble."
 5|I'd like to be able to say that I told you what I thought.|내 생각을 말했다고 말할 수 있고 싶다.|책임 회피와 양심 사이의 미묘한 화법.

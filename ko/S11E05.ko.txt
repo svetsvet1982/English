@@ -172,9 +172,9 @@ EXPR:
 6|If you do, they will know I spoke.|하면 내가 말했다는 걸 알게 된다.|"if you do" 조건 반박.
 7|It is too late for protection. It is time for prayer.|보호하기엔 늦었다. 기도할 때다.|"It is time for ..." 구문.
 8|Because you're about to be brave.|곧 용감해지려는 사람이라서.|"about to" 임박.
-9|Hold on!|붙잡아요!|위기 상황의 짧은 명령.
+9|The man you will meet has no name.|만나실 분은 이름이 없습니다.|핵심 문장 019
 10|I will say a prayer for it.|그걸 위해 기도하겠다.|위기 속 유머.
-11|clearance|통행 허가|특정 구역이나 정보에 접근해도 된다는 공식 허가.
-12|cover|위장|진짜 목적을 감추기 위한 겉모습이나 명목.
-13|forged|위조된|서명이나 문서를 가짜로 만든.
-14|chain of command|지휘 계통|명령이 위에서 아래로 전달되는 체계.
+11|My clearance. And the order that says I am escorting a technical consultant.|제 통행 허가증입니다. 그리고 제가 기술 자문위원을 호송한다고 적힌 명령서요.|핵심: clearance = 통행 허가. 특정 구역이나 정보에 접근해도 된다는 공식 허가.
+12|The General's. But it is not his real order. It is a cover.|장군님 서명입니다. 하지만 진짜 명령서가 아니라 위장용이죠.|핵심: cover = 위장. 진짜 목적을 감추기 위한 겉모습이나 명목.
+13|It is the reason we are still alive. Every Pakistani child is told so.|우리가 아직 살아 있는 이유요. 파키스탄 아이들은 다 그렇게 배우오.|핵심 문장 066
+14|In my country it is called chain of command.|우리나라에선 그걸 지휘 계통이라고 부릅니다.|핵심: chain of command = 지휘 계통. 명령이 위에서 아래로 전달되는 체계.

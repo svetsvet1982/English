@@ -143,7 +143,7 @@ S10: 모스크바 외곽 길가 카페. 3월 10일 월요일 오전 11시. 김 �
 132: 무슨 말씀인지 모르겠습니다.
 133: 좋습니다. 그럼 내가 걱정한 것보다 잘하고 계시군요. 안전한 여행 되십시오.
 EXPR:
-1|Elegance is slow.|우아함은 느리다.|추상명사 단문으로 판단.
+1|What does she do that I do not?|그녀가 하는데 내가 못 하는 게 뭡니까?|핵심 문장 049
 2|It is a thing that occurs in the gap between what happened and what one wishes had happened.|일어난 일과 일어나길 바랐던 일 사이의 틈에서 생기는 일이다.|"what ... wishes had happened" 가정.
 3|She is wanted. You are trusted.|그녀는 원해지고 너는 신뢰받는다.|수동태 대조.
 4|A man will do for a woman he wants what he would never do for one he trusts.|남자는 신뢰하는 여자에게 하지 않을 일을 원하는 여자에게 한다.|"do for ... what ..." 관계대명사.

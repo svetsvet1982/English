@@ -164,8 +164,7 @@ EXPR:
 7|It wasn't heroism. It was a taillight.|영웅적인 게 아니라 미등이었다.|"It wasn't A. It was B." 대조로 쓴 건조한 농담.
 8|The coffee is a coffee. I'm a man who plans for caffeine.|커피는 커피다. 나는 카페인을 계획하는 사람이다.|"I'm a man who ..." 자조적 습관 표현.
 9|They didn't want the tin. They wanted to know where we'd go.|그들은 틴을 원한 게 아니라 우리가 어디로 가는지 알고 싶었다.|동기를 정정하는 구조.
-10|It's a handicap.|핸디캡이다.|골프의 handicap과 장애를 겹친 말장난. 은유냐는 질문에 대한 재치 있는 응수.
-11|drive-through|드라이브스루|차에 탄 채 주문하는 매장.
-12|speed limit|제한 속도|도로에서 허용된 최고 속도.
-13|Pull over.|차를 길가에 세워요.|운전 중 정차를 부탁하는 말.
-14|a professional hazard|직업상 감수해야 할 위험|특정 직업에 늘 따르는 불편이나 위험.
+10|It's a handicap. Nate, can you hold him until Sunday?|핸디캡이지. 네이트, 일요일까지 붙들 수 있겠나?|핵심: It's a handicap. = 핸디캡이다.. 골프의 handicap과 장애를 겹친 말장난. 은유냐는 질문에 대한 재치 있는 응수.
+11|Do you want anything from the drive-through?|드라이브스루에서 뭐 필요해요?|핵심: drive-through = 드라이브스루. 차에 탄 채 주문하는 매장.
+12|I'm driving the speed limit.|제한 속도로 달리는 거예요.|핵심: speed limit = 제한 속도. 도로에서 허용된 최고 속도.
+13|That's not a pleasure. That's a professional hazard.|그건 즐거움이 아니라 직업상 위험이에요.|핵심: a professional hazard = 직업상 감수해야 할 위험. 특정 직업에 늘 따르는 불편이나 위험.

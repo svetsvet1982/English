@@ -154,19 +154,19 @@ S8: 랭글리 작전 검토 회의실. 11월 3일 월요일 오전 10시 55분. 
 145: 안건으로 돌아갑시다, 여러분.
 146: 11시 1분. 마커스, 로그 받고 있나요?
 EXPR:
-1|access control list|접근 통제 목록|파일을 열 수 있는 사람의 명부.
-2|audit trail|감사 기록|누가 무엇을 했는지 남는 시스템 기록.
-3|restricted cell|제한된 소수 조직|극소수만 아는 비밀 작전 팀.
-4|canary trap|카나리 트랩|수신자마다 다른 세부를 넣어 유출자를 가리는 방법.
-5|barium meal|바륨 식사(영국식 표현)|스캔에 나타나게 하는 유인책.
-6|control|대조군|결과 비교를 위해 영향을 주지 않는 대상.
-7|read-only room|읽기 전용 방|보기만 가능하고 복사는 막는 환경.
-8|baseline|기준|평소 행동의 기준선.
+1|Every file in this building has an access control list.|이 건물의 모든 파일에는 접근 통제 목록이 있어요.|핵심: access control list = 접근 통제 목록. 파일을 열 수 있는 사람의 명부.
+2|That is the problem. Anyone who had the review packet.|그게 문제예요. 회의 자료를 가진 사람이라면 누구든요.|핵심 문장 026
+3|A restricted cell. You, Priya, Marcus. Nobody else knows. Not Lockhart, not Weller, not my own chief of staff. Alcott is a charming young man, and I have never once asked him to leave a room, which is how I know I should have.|제한된 소수 조직. 자네, 프리야, 마커스. 아무도 몰라야 해. 록하트도 웰러도 내 비서실장도. 올콧은 매력적인 청년이고 나는 그에게 방을 나가 달라고 한 번도 말한 적이 없어. 그래서 그래야 했다는 걸 알지.|핵심: restricted cell = 제한된 소수 조직. 극소수만 아는 비밀 작전 팀.
+4|Do the fake memos reach the right people without leaving a trail?|가짜 문서가 흔적 없이 맞는 사람들에게 가나요?|핵심 문장 069
+5|The British call it a barium meal. You feed the patient something that shows up on the scan.|영국에서는 바륨 식사라고 불러요. 환자에게 스캔에 나타나는 걸 먹이는 거죠.|핵심: barium meal = 바륨 식사(영국식 표현). 스캔에 나타나게 하는 유인책.
+6|Rhodes is the control. If anything leaks from his version, I will be surprised.|로즈가 대조군입니다. 그의 버전에서 뭐가 새면 놀랄 겁니다.|핵심: control = 대조군. 결과 비교를 위해 영향을 주지 않는 대상.
+7|Each person gets theirs in a read-only room.|각자 읽기 전용 방에서 받아요.|핵심: read-only room = 읽기 전용 방. 보기만 가능하고 복사는 막는 환경.
+8|It's not a proof. But it's a baseline. Everyone has one.|증거는 아니지만 기준이죠. 누구에게나 하나씩 있습니다.|핵심: baseline = 기준. 평소 행동의 기준선.
 9|It's not a proof. But it's a baseline.|증거는 아니지만 기준이다.|판단 근거와 증거의 차이를 말하는 표현.
 10|a creature of habit|습관의 동물|늘 같은 방식으로 행동하는 사람.
-11|Eyes on them.|눈을 떼지 마세요.|감시 대상을 계속 지켜보라는 지시.
-12|hold position|자리를 지키세요|위치를 바꾸지 말라는 지시.
-13|control|대조군|비교의 기준이 되는 대상.
-14|intelligence, not evidence|정보이지 증거가 아니다|법정에서 쓸 수 없는 첩보 수준의 자료.
-15|paper trail|서류 자취|문서로 남는 거래 흔적.
-16|one step removed|한 단계 건너뛴|직접이 아니라 중간 단계를 거친.
+11|Eyes on them. Photograph, no movement.|눈을 떼지 마세요. 사진만 찍고 움직이지는 마세요.|핵심: Eyes on them. = 눈을 떼지 마세요.. 감시 대상을 계속 지켜보라는 지시.
+12|Eleven-ten. Everyone hold position for ten more minutes.|11시 10분. 모두 10분 더 자리를 지키세요.|핵심: hold position = 자리를 지키세요. 위치를 바꾸지 말라는 지시.
+13|The polite ones are the most useful. People tell them things.|예의 바른 사람이 가장 쓸모 있습니다. 사람들이 그들에게 말하거든요.|핵심 문장 119
+14|No. It's intelligence, not evidence. It tells us where to look. It cannot tell a jury anything.|아니요. 정보이지 증거가 아니에요. 어디를 봐야 하는지 알려 줄 뿐 배심원에게 말해 주지는 못합니다.|핵심: intelligence, not evidence = 정보이지 증거가 아니다. 법정에서 쓸 수 없는 첩보 수준의 자료.
+15|We need a paper trail, a bank account, and a witness. Which is why Ilse matters more than any of this.|서류 자취와 계좌와 증인이 필요해요. 그래서 일세가 이 모든 것보다 중요합니다.|핵심: paper trail = 서류 자취. 문서로 남는 거래 흔적.
+16|Then Alcott's leak could be Lockhart's leak, one step removed.|그럼 올콧의 유출이 한 다리 건넌 록하트의 유출일 수도 있네요.|핵심: one step removed = 한 단계 건너뛴. 직접이 아니라 중간 단계를 거친.

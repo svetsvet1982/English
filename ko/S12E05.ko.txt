@@ -152,6 +152,6 @@ EXPR:
 5|Light is the only fire that will not spread.|빛은 번지지 않는 유일한 불이다.|역설적 비유.
 6|He was a coward, but a coward who loved me.|비겁했지만 나를 사랑한 비겁자였다.|"but a coward who" 반복 수식.
 7|What would a clean house look like?|깨끗한 집은 어떤 모습인가?|"look like" 가정 질문.
-8|It is Swiss.|스위스니까.|짧은 정당화 농담.
+8|What would a clean house look like, Nathaniel?|깨끗한 집은 어떤 모습인가, 네이선?|핵심 문장 074
 9|He was never asked. The brother was.|그는 요청받은 적 없다. 형이 요청받았다.|"asked" 의 의미 반전.
 10|Then he will be very angry, and I will be very dead.|그럼 화를 낼 거고 나는 죽어 있겠다.|대칭 구조의 블랙 유머.

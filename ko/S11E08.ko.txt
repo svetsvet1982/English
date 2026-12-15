@@ -171,9 +171,9 @@ EXPR:
 6|I do not move.|나는 움직이지 않는다.|체스와 권력의 중의.
 7|He poisoned the pot.|주전자에 독을 탔다.|"the pot" 차 주전자.
 8|It was poured by a servant.|시종이 따랐다.|수동태로 책임 회피.
-9|Pour me one.|한 잔 따라 달라.|린웨이의 규칙 넷째 암시.
+9|Especially there. A missing title is noticed before a missing verb.|특히 거기서요. 빠진 호칭은 빠진 동사보다 먼저 눈에 띕니다.|핵심 문장 030
 10|It was the only time I was not afraid.|두렵지 않았던 유일한 때였다.|"the only time" 회상.
-11|consecutive interpretation|순차 통역|화자가 말을 끝낸 뒤에 통역하는 방식.
-12|render|옮기다·통역하다|말이나 글을 다른 언어로 충실히 바꾸는 것.
-13|faithfully|충실하게|뜻을 빼지도 보태지도 않고.
-14|title|호칭·직함|상대를 부르는 격식 있는 이름.
+11|You will use consecutive interpretation.|순차 통역을 하게 됩니다.|핵심: consecutive interpretation = 순차 통역. 화자가 말을 끝낸 뒤에 통역하는 방식.
+12|Nathaniel. If anything happens tomorrow, take the notebook.|네이선. 내일 무슨 일이 생기면 공책을 가지시오.|핵심 문장 063
+13|Faithfully, not word for word. If I say something sharp, you may make it round. If I say something round, you must never make it sharp.|충실하게요. 한 마디씩 그대로가 아니라. 제가 날카롭게 말하면 둥글게 옮겨도 됩니다. 제가 둥글게 말하면 절대 날카롭게 만들어선 안 됩니다.|핵심: faithfully = 충실하게. 뜻을 빼지도 보태지도 않고.
+14|Of a conversation I should have had thirty years ago.|30년 전에 나눴어야 할 대화입니다.|핵심 문장 080

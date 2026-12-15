@@ -146,7 +146,7 @@ EXPR:
 4|I'm a professional. It's what a monster calls himself when he is paid.|전문가다. 괴물이 돈을 받을 때 스스로 부르는 이름이다.|"It's what X calls himself when ..." 풍자 정의.
 5|It's a life insurance policy.|생명보험이다.|협박을 보험으로 부르는 완곡어.
 6|If I die, they die with me.|제가 죽으면 같이 죽는다.|"die with me" 정보를 가진 자의 담보.
-7|She's a terror.|무서운 사람이다.|"a terror" 사람의 위압감을 칭찬조로.
+7|She's a terror. Let's go see the vault.|공포예요. 금고 보러 가죠.|핵심: She's a terror. = 무서운 사람이다.. "a terror" 사람의 위압감을 칭찬조로.
 8|Against anyone who wears a better watch than she does.|자기보다 좋은 시계를 찬 사람 모두에게.|"better X than she does" 원한을 풍자.
 9|It's a very believable place to be from.|아주 믿을 만한 출신지다.|"place to be from" 위장 신분 팁.
 10|Watch her face while she does.|설명하는 동안 얼굴을 지켜본다.|"while she does" 동시 동작.

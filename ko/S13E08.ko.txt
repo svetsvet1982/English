@@ -144,21 +144,21 @@ S10: 두바이 정상회의 호텔 앞 검은 택시. 밤 9시 15분. 비에 젖
 133: 명심하죠.
 134: 그러세요. 내일 저녁 전에 뭘 좀 드세요. 양은 아주 작게 내고 정직은 아주 크게 기대하거든요.
 EXPR:
-1|a legend|위장 신분|가공 인물의 이름과 이력 전체.
-2|backstopping|신분 뒷받침|가짜 신분을 기록과 증언으로 받쳐 주는 일.
-3|a shelf company|선반 회사|미리 등록해 두었다가 파는 휴면 회사.
-4|due diligence|실사|거래 전에 상대방의 신원과 배경을 조사하는 일.
-5|cover for status|신분 위장|직업과 신분을 숨기는 위장.
-6|a digital footprint|디지털 흔적|인터넷에 남은 기록과 활동 자국.
-7|to be polished|세련되다|너무 매끄럽게 준비된 인상을 주다.
-8|a stopover|경유|목적지로 가는 도중 잠시 머묾.
+1|Every legend is. That is why we pay people for it.|모든 위장 신분이 그래요. 그래서 그 일에 돈을 주는 거죠.|핵심: a legend = 위장 신분. 가공 인물의 이름과 이력 전체.
+2|And you moved to Singapore at what age?|싱가포르엔 몇 살에 이주했죠?|핵심 문장 025
+3|It was registered in Singapore three years ago by a retired lawyer who sells shelf companies.|3년 전 싱가포르에서 은퇴한 변호사가 선반 회사를 팔려고 등록한 거예요.|핵심: a shelf company = 선반 회사. 미리 등록해 두었다가 파는 휴면 회사.
+4|The last test is a due diligence check.|마지막 시험은 실사예요.|핵심: due diligence = 실사. 거래 전에 상대방의 신원과 배경을 조사하는 일.
+5|Lentil stew. It's what I make when I'm angry and want to be nice about it.|렌틸콩 스튜. 화났는데 상냥하게 굴고 싶을 때 하는 거야.|핵심 문장 055
+6|So the joke is that the pen works.|그러니까 농담의 요점은 펜이 작동한다는 거네요.|핵심 문장 080
+7|He is very suspicious of strangers who arrive too neatly. If you are polished, he'll check you three times. If you are a little awkward, he relaxes.|너무 깔끔하게 나타난 낯선 사람을 아주 의심해요. 윤이 나면 세 번 확인하고, 약간 어색하면 긴장을 풀죠.|핵심: to be polished = 세련되다. 너무 매끄럽게 준비된 인상을 주다.
+8|Third. The first two were stopovers. I never got out of the airport.|세 번째예요. 앞의 둘은 경유라 공항을 못 벗어났죠.|핵심: a stopover = 경유. 목적지로 가는 도중 잠시 머묾.
 9|a trade finance summit|무역금융 정상회의|은행과 기업이 모이는 무역금융 행사.
 10|a letter of credit|신용장|은행이 대금 지급을 보증하는 문서.
-11|a reception|리셉션|행사에서 열리는 사교 모임.
-12|Secret Santa|비밀 산타|서로 모르게 선물을 교환하는 놀이.
+11|In Dubai the hotel staff are polite, discreet, and paid by three different people. Assume everything is read.|두바이에서 호텔 직원들은 공손하고 신중하고 세 군데서 돈을 받아요. 모든 걸 읽힌다고 가정하세요.|핵심 문장 095
+12|Secret Santa. Who has Nate?|비밀 산타 해요. 네이트는 누구 담당이죠?|핵심: Secret Santa = 비밀 산타. 서로 모르게 선물을 교환하는 놀이.
 13|to take it as a compliment|칭찬으로 받아들이다|말을 좋은 뜻으로 해석하다.
-14|bait and test|떠보기 시험|거짓 정보를 던져 상대의 반응을 확인하는 기법.
+14|Karim Zafir, Mark Ellery. Mark advises banks who have forgotten what a sanction is.|카림 자피르, 마크 엘러리. 마크는 제재가 뭔지 잊은 은행들에게 자문해 줘요.|핵심 문장 112
 15|hospitality is a form of intelligence|환대는 정보의 한 형태|손님 접대로 상대에 대한 정보를 얻는다는 뜻.
-16|a trust deed|신탁 증서|신탁의 조건을 정한 법적 문서.
+16|I drafted his trust deeds.|그의 신탁 증서를 작성했어요.|핵심: a trust deed = 신탁 증서. 신탁의 조건을 정한 법적 문서.
 17|to shake the story|이야기를 흔들어 보다|질문 순서를 바꿔 허구가 유지되는지 확인하다.
-18|portion|1인분 양|음식의 한 사람 몫.
+18|He serves very small portions and expects very large honesty.|양은 아주 작게 내고 정직은 아주 크게 기대하거든요.|핵심: portion = 1인분 양. 음식의 한 사람 몫.

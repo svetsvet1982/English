@@ -161,16 +161,15 @@ S13: 연회장. 밤 9시 2분. 웨이터가 고개를 든다. 창백하고 매�
 147: 문 쪽요. 베를린 통로에서 사람을 밀어 죽인 자예요.
 EXPR:
 1|Everyone here prefers someone present. It is a summit.|여기선 다들 누군가 있기를 바란다. 정상회의니까.|"It is a summit." 로 마무리하는 건조한 풍자.
-2|Only news travels.|소문만 이동한다.|"only news travels" 폐쇄적 사회 묘사.
+2|In this country, only news travels.|이 나라에서는 소문만 이동합니다.|핵심: Only news travels. = 소문만 이동한다.. "only news travels" 폐쇄적 사회 묘사.
 3|I think you've lost something, and you can't tell your government.|뭔가를 잃어버렸는데 정부에 말할 수 없는 거다.|추측을 단정으로 쏘는 화법.
-4|Under forged orders.|위조된 명령으로.|"under orders" 명령에 따라.
+4|Removed. Under forged orders.|반출됐소. 위조된 명령으로.|핵심: Under forged orders. = 위조된 명령으로.. "under orders" 명령에 따라.
 5|It is enough for a crude one.|조잡한 것에는 충분하다.|"enough for" 한계 표현.
 6|A man who finds a secret is already a hostage to it.|비밀을 찾아낸 자는 이미 그 비밀의 인질이다.|속담형 문장.
 7|I will deny this conversation.|이 대화를 부인하겠다.|비밀 정보 교환의 표준 약속.
 8|Before the Indians do. Or the Americans do. Or the dead do.|인도가 하기 전에. 미국이 하기 전에. 죽은 자가 하기 전에.|"or ... do" 반복.
 9|I was waiting to see if you would tell me.|당신이 말하는지 보려고 기다렸다.|"wait to see if" 시험 전략.
-10|House policy, sir.|호텔 규정입니다.|"house policy" 변명 표현.
-11|custody|보관 책임|물질을 누가 책임지고 관리하는지를 가리키는 말.
-12|two-person rule|2인 원칙|혼자서는 금고에 접근하지 못하게 하는 안전 규칙.
-13|inventory|재고 조사|보유 물량을 실제로 세어 보는 일.
-14|discrepancy|불일치|장부와 실제 수량이 맞지 않는 상태.
+10|I was expelled from a party with them in July.|7월에 그쪽이 연 파티에서 쫓겨났어요.|핵심 문장 034
+11|First, custody. One officer is responsible for the material. He signs for every gram.|첫째, 보관 책임입니다. 한 장교가 물질을 책임지고, 그램 단위로 서명합니다.|핵심: custody = 보관 책임. 물질을 누가 책임지고 관리하는지를 가리키는 말.
+12|Here, try the lamb. It is the only honest dish in India.|양고기를 먹어 봐요. 인도에서 유일하게 정직한 요리죠.|핵심 문장 129
+13|How long before the discrepancy is noticed?|불일치가 발견되기까지 얼마나 걸립니까?|핵심: discrepancy = 불일치. 장부와 실제 수량이 맞지 않는 상태.

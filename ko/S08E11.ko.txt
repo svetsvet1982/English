@@ -149,4 +149,4 @@ EXPR:
 7|A very pleasant woman has betrayed him.|아주 상냥한 여자에게 배신당했다.|"betrayed by" 수동태.
 8|Those are the same job.|같은 일이다.|"the same job" 직무 논리의 합리화.
 9|Then make it on speaker, so the DEA can hear.|그럼 스피커로 거세요. DEA도 듣게.|"so + 주어 + can" 목적절.
-10|Controlled delivery.|통제된 인도.|마약 수사의 전문 용어.
+10|Of the controlled delivery?|통제된 인도의 표적입니까?|핵심: Controlled delivery. = 통제된 인도.. 마약 수사의 전문 용어.

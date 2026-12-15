@@ -161,7 +161,7 @@ EXPR:
 8|I'm not angry. I'm frightened, and the two feel similar.|화난 게 아니야. 겁이 나는 거고, 둘은 비슷하게 느껴져.|감정을 솔직하게 구분해 말하는 표현.
 9|You're building a very elaborate structure of exceptions.|자네는 아주 정교한 예외의 구조물을 짓고 있어.|규칙을 계속 우회하는 사람에게 던지는 날카로운 경고.
 10|Waiting is how good people die in bad cities.|기다림은 좋은 사람들이 나쁜 도시에서 죽는 방식이다.|"X is how Y" 구조로 짧고 강하게 단언하는 문장.
-11|dead drop|비밀 수수 장소|직접 만나지 않고 물건을 놓고 가져가는 은닉 장소.
-12|signal|신호|물건이 들어 있음을 알리는 표시.
-13|servicing|회수·적재|수수 장소에 물건을 넣거나 꺼내는 행위.
-14|pattern of life|생활 패턴|한 장소나 사람의 일상적인 움직임.
+11|Before noon, you need the grammar of a dead drop.|정오 전에 비밀 수수의 문법을 익혀야 합니다.|핵심: dead drop = 비밀 수수 장소. 직접 만나지 않고 물건을 놓고 가져가는 은닉 장소.
+12|Walker, in the parking lot, watching the gate through a pair of binoculars hidden in a bakery bag. Marcus, can you see Anja yet?|워커, 주차장에서 빵집 봉지에 숨긴 쌍안경으로 정문을 보고 있어요. 마커스, 아직 안야 안 보여?|핵심 문장 036
+13|Anja, did Vance say anything else? Anything at all about what he wanted, or what comes next?|안야, 밴스가 다른 말은 안 했어요? 원하는 게 뭔지, 다음에 뭐가 오는지 조금이라도?|핵심 문장 125
+14|The pattern of life of the place.|그 장소의 생활 패턴입니다.|핵심: pattern of life = 생활 패턴. 한 장소나 사람의 일상적인 움직임.

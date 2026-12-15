@@ -173,6 +173,6 @@ EXPR:
 9|The first attribution is the one that sticks.|처음의 귀속이 굳어진다.|"the one that sticks" 첫 서사의 힘을 말함.
 10|A translation will tell you what they want you to believe.|번역은 그들이 믿게 하려는 것을 말해 줄 것이다.|"tell you what they want you to ..." 원문의 중요성을 강조.
 11|Blue team / Red team|블루팀/레드팀|아군 역할과 적군 역할을 맡아 겨루는 팀.
-12|White cell|화이트 셀|훈련을 진행하고 판정하는 통제 조직.
-13|inject|상황 부여|훈련 중 일부러 던져 넣는 돌발 사건.
-14|adjudication|판정|한 수의 결과를 심판이 결정하는 일.
+12|Let us begin. White cell, the opening scene, please.|시작합시다. 백군, 첫 장면 부탁합니다.|핵심: White cell = 화이트 셀. 훈련을 진행하고 판정하는 통제 조직.
+13|You said you had never watched a wargame. Let me give you the grammar.|워게임을 본 적이 없다고 하셨죠. 문법을 알려 드리겠습니다.|핵심 문장 059
+14|Because in a real wargame, the adjudication is the hardest part.|실제 워게임에서는 판정이 가장 어렵거든요.|핵심: adjudication = 판정. 한 수의 결과를 심판이 결정하는 일.

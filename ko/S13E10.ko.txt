@@ -163,21 +163,21 @@ S12: 제네바와 두바이를 잇는 전화. 2월 12일 목요일 오후 3시. 
 150: 그렇게 해요. 그리고 약속 기억하세요. 거짓말을 하고 있다면 제가 알아내기 전에 말해요.
 151: 기억합니다.
 EXPR:
-1|a special measure|특별 조치|금융 당국이 특정 기관과의 거래를 막는 법적 수단.
+1|We are using a special measure.|특별 조치를 쓰는 거예요.|핵심: a special measure = 특별 조치. 금융 당국이 특정 기관과의 거래를 막는 법적 수단.
 2|primary money laundering concern|주요 자금세탁 우려 대상|이 지정이 되면 미국 은행과의 거래가 끊긴다.
-3|a bank run|뱅크런|고객이 한꺼번에 돈을 인출하려는 사태.
-4|a conservator|관재인|위기 기관의 자산을 보전하러 지정되는 사람.
-5|a preservation order|보전 명령|증거 훼손을 막기 위한 법적 명령.
-6|liquid assets|유동 자산|빨리 현금화할 수 있는 자산.
-7|illiquid assets|비유동 자산|부동산이나 선박처럼 빨리 못 파는 자산.
+3|A private bank runs on trust, and trust needs a bank open to be seen leaving.|프라이빗 뱅크는 신뢰로 움직이고, 신뢰는 은행 문이 열려야 빠져나가는 모습이 보이죠.|핵심: a bank run = 뱅크런. 고객이 한꺼번에 돈을 인출하려는 사태.
+4|It started at nine this morning, Geneva time. Four hundred and eighty million dollars in transfers, out of three Aubert accounts, into banks in Singapore, Dubai, and Panama.|오늘 아침 제네바 시간 9시에 시작됐어요. 오베르의 계좌 세 곳에서 싱가포르, 두바이, 파나마의 은행으로 4억 8천만 달러가 이체됐어요.|핵심 문장 039
+5|A preservation order from FINMA.|FINMA의 보전 명령이요.|핵심: a preservation order = 보전 명령. 증거 훼손을 막기 위한 법적 명령.
+6|At this rate, the liquid assets are gone by tomorrow morning. The illiquid ones, the real estate and the ships, they can't move in a day.|이 속도면 유동 자산은 내일 아침까지 사라져요. 부동산이나 선박 같은 비유동 자산은 하루에 못 옮기고요.|핵심: liquid assets = 유동 자산. 빨리 현금화할 수 있는 자산.
+7|I think I'm being read. And I don't know yet whether it's a microphone or a friend.|읽히고 있다고 생각해요. 마이크인지 친구인지는 아직 모르겠어요.|핵심 문장 113
 8|to freeze an account|계좌를 동결하다|인출과 이체를 막다.
-9|public inspection|공개 열람|공식 공고가 발효 전에 공개되는 절차.
-10|a loading dock|하역장|화물을 싣고 내리는 건물 옆 공간.
-11|a timing canary|시점 카나리아|정보의 내용이 아니라 시점을 달리해 유출을 확인하는 기법.
+9|The Federal Register notice can go on public inspection on Thursday, February 12th at four p.m. Eastern. That's ten p.m. in Geneva, after the markets and the bank have closed.|연방 관보 공고는 2월 12일 목요일 오후 4시(동부)에 공개 열람에 올릴 수 있어요. 제네바는 밤 10시, 시장과 은행이 문 닫은 뒤죠.|핵심: public inspection = 공개 열람. 공식 공고가 발효 전에 공개되는 절차.
+10|I want eyes on the Rue de la Corraterie loading dock.|코라트리 거리 하역장을 지켜봐야 해요.|핵심: a loading dock = 하역장. 화물을 싣고 내리는 건물 옆 공간.
+11|It's another canary. A timing canary.|또 다른 카나리아군요. 시간 카나리아요.|핵심: a timing canary = 시점 카나리아. 정보의 내용이 아니라 시점을 달리해 유출을 확인하는 기법.
 12|to read the wind|바람을 읽다|상황 변화를 감지해 먼저 움직이다.
-13|to hem in|둘러싸 막다|사방에서 가로막다.
+13|Let it go on telling them I'm in Geneva when I'm not.|내가 제네바에 없는데 있다고 계속 말하게 두자는 거죠.|핵심: to hem in = 둘러싸 막다. 사방에서 가로막다.
 14|to place the book on the desk|책을 책상에 놓다|장부를 넘기다는 뜻으로 쓴 표현.
-15|a margin call|추가 증거금 요구|담보 가치가 떨어져 돈을 더 내라는 요구.
-16|a bridge loan|브리지론|자금이 들어올 때까지 잠시 메우는 단기 대출.
-17|a GPS puck|GPS 추적 장치|물건에 숨겨 위치를 알리는 작은 장치.
+15|Tell that to my creditors. I have a margin call at six.|제 채권자들에게 말해 보세요. 6시에 추가 증거금 요구가 있어요.|핵심: a margin call = 추가 증거금 요구. 담보 가치가 떨어져 돈을 더 내라는 요구.
+16|I can speak to the insurers about a bridge loan.|보험사들에게 브리지론 얘기를 해 볼게요.|핵심: a bridge loan = 브리지론. 자금이 들어올 때까지 잠시 메우는 단기 대출.
+17|In your bag. The lining. There's a tag sewn into the seam. A GPS puck, not a microphone. It's been talking to a satellite since Dubai.|가방 안감에요. 솔기에 꿰맨 꼬리표가 있어요. 마이크가 아니라 GPS 장치예요. 두바이부터 위성과 교신했어요.|핵심: a GPS puck = GPS 추적 장치. 물건에 숨겨 위치를 알리는 작은 장치.
 18|to be paid out|지급되다|예금이 인출되어 지급되다.

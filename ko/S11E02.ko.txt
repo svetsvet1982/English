@@ -169,7 +169,7 @@ EXPR:
 8|Do not lie about the dead.|죽은 자에 대해 거짓말하지 마라.|린웨이의 규칙 첫째.
 9|It is never enough. But it is not nothing.|충분한 적은 없다. 하지만 아무것도 아닌 건 아니다.|"not nothing" 이중 부정.
 10|I've run out of other places to stand.|서 있을 다른 자리가 없어졌다.|"run out of" 소진.
-11|Northern Limit Line|북방한계선 (NLL)|서해에서 남북이 다르게 보는 해상 경계선.
-12|rules of engagement|교전규칙|군이 언제 어떻게 발포할 수 있는지 정한 규정.
-13|proportional response|비례적 대응|받은 만큼만 되갚는다는 외교·군사 용어.
-14|advance warning|사전 경고|위협이 아니라 미리 알려 주는 통보라는 뜻의 점잖은 표현.
+11|The first is the Northern Limit Line. The sea border that the North has never accepted.|첫째는 북방한계선입니다. 북한이 한 번도 인정한 적 없는 바다의 경계선이죠.|핵심: Northern Limit Line = 북방한계선 (NLL). 서해에서 남북이 다르게 보는 해상 경계선.
+12|Rules of engagement. The orders that decide when a soldier may fire.|교전규칙입니다. 병사가 언제 발포해도 되는지 정하는 명령이죠.|핵심: rules of engagement = 교전규칙. 군이 언제 어떻게 발포할 수 있는지 정한 규정.
+13|A proportional response. They will use it to sound restrained.|비례적 대응입니다. 절제하는 것처럼 들리게 하려고 쓸 겁니다.|핵심: proportional response = 비례적 대응. 받은 만큼만 되갚는다는 외교·군사 용어.
+14|Advance warning. Thank you, Kang.|사전 경고. 고마워요, 강.|핵심: advance warning = 사전 경고. 위협이 아니라 미리 알려 주는 통보라는 뜻의 점잖은 표현.

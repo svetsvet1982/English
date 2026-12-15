@@ -169,7 +169,7 @@ EXPR:
 8|I'll be a distraction.|내가 미끼가 되겠다.|"distraction" 주의를 끄는 역할.
 9|I'm very bad at planning.|난 계획을 아주 못 세운다.|"bad at -ing" 둘러대는 유머.
 10|A friend in Washington sends his regards.|워싱턴의 친구가 안부를 전한다.|"send regards" 위협을 담은 인사.
-11|artisanal miner|수작업 광부|기계 없이 손으로 채굴하는 소규모 광부.
-12|smelter|제련소|광석을 녹여 순도 높은 금속으로 만드는 공장.
-13|supply chain|공급망|원료에서 최종 제품까지 이어지는 단계.
-14|due diligence|실사|거래 전에 위험과 사실을 꼼꼼히 확인하는 일.
+11|One. The artisanal miner. No machines, no contract, no safety. He sells to the first buyer.|첫째, 수작업 광부. 기계도 계약도 안전장치도 없어요. 처음 온 구매자에게 팝니다.|핵심: artisanal miner = 수작업 광부. 기계 없이 손으로 채굴하는 소규모 광부.
+12|Because after the smelter, nobody can tell which hill it came from.|제련소를 지나면 어느 언덕에서 왔는지 아무도 모르니까.|핵심: smelter = 제련소. 광석을 녹여 순도 높은 금속으로 만드는 공장.
+13|"No child labor in our supply chain." They publish it in a very handsome brochure.|"우리 공급망에 아동 노동은 없다." 아주 멋진 브로셔로 펴내고요.|핵심: supply chain = 공급망. 원료에서 최종 제품까지 이어지는 단계.
+14|That's called due diligence.|그걸 실사라고 하죠.|핵심: due diligence = 실사. 거래 전에 위험과 사실을 꼼꼼히 확인하는 일.

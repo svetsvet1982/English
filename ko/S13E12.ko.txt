@@ -149,21 +149,21 @@ S10: 조지타운 연립주택 현관 계단. 3월 14일 토요일 밤 8시 45�
 138: 무슨 대가?
 139: 지금 이 계단에서 보이는 너. 국수나 먹어.
 EXPR:
-1|a double agent|이중 요원|한쪽에 속한 척하면서 다른 쪽을 위해 일하는 요원.
-2|a handler|담당관|정보원을 관리하는 요원.
-3|duty of care|보호 의무|조직이 요원이나 정보원의 안전을 지킬 책임.
+1|A fearless double agent is a dead one.|두려움 없는 이중 요원은 죽은 요원이에요.|핵심: a double agent = 이중 요원. 한쪽에 속한 척하면서 다른 쪽을 위해 일하는 요원.
+2|Who's your handler now? Is it still Helen Pryce?|지금 담당자는 누구죠? 아직 헬렌 프라이스인가요?|핵심: a handler = 담당관. 정보원을 관리하는 요원.
+3|Don't say it yet. Say it when you're across the border.|아직 말하지 마세요. 국경을 넘은 뒤에 하세요.|핵심 문장 020
 4|to pull (an agent)|철수시키다|위험한 요원을 현장에서 빼내다.
-5|a safe house|안가|위험할 때 숨을 비밀 거처.
-6|the Thames Path|템스 강변길|런던 템스강을 따라 난 산책로.
-7|an inquest|검시 심문|사망 원인을 조사하는 공식 절차.
+5|Look, I need a safe house for Saturday.|토요일에 쓸 안가가 필요해요.|핵심: a safe house = 안가. 위험할 때 숨을 비밀 거처.
+6|The Thames Path, at Putney Bridge.|퍼트니 다리 템스 강변길요.|핵심: the Thames Path = 템스 강변길. 런던 템스강을 따라 난 산책로.
+7|Because if it's in the report, there's an inquest. And if there's an inquest, the first witness is a man named Mark Ellery who was there fifteen minutes late.|보고서에 있으면 검시 심문이 열려요. 열리면 첫 증인은 십오 분 늦게 거기 있던 마크 엘러리가 될 테니까요.|핵심: an inquest = 검시 심문. 사망 원인을 조사하는 공식 절차.
 8|a dead man's post|죽은 사람의 우편|사후에 도착하는 편지.
 9|to hold the scene|현장을 보존하다|증거 보호를 위해 현장을 지키다.
-10|a mourner|조문객|장례식에 온 사람.
-11|a pew|신도석|교회의 긴 의자.
+10|Then we should have been the sort of service he could believe.|그럼 믿을 수 있는 조직이 되었어야죠.|핵심 문장 078
+11|There are people from three agencies in the pews. I can name eleven.|신도석에 세 기관 사람들이 있어요. 열한 명 이름을 댈 수 있어요.|핵심: a pew = 신도석. 교회의 긴 의자.
 12|a private grief is an ego|사적인 비탄은 자존심이다|슬픔을 혼자 독점하면 자기중심이라는 뜻.
-13|retreat|수련회|조용한 곳에서 갖는 모임.
-14|dissolve and disperse|해산 후 분산|조직을 없애고 구성원을 흩어지게 하다.
-15|after-action review|사후 검토|작전 후 무엇이 일어났는지 비난 없이 점검하는 회의.
-16|a check-in|점검 연락|정해진 시간에 안부를 알리는 신호.
-17|a duress word|강압 신호어|위협받을 때 쓰는 비밀 단어.
-18|takeout|포장 음식|가져가서 먹는 음식.
+13|It's their custom, a sort of retreat.|그들의 관례, 일종의 수련회예요.|핵심: retreat = 수련회. 조용한 곳에서 갖는 모임.
+14|"On the future of the Partnership. Dissolve and disperse, or continue under a new name." He's underlined "new name" twice.|(읽으며) "파트너십의 미래. 해산 후 분산할 것인가, 새 이름으로 계속할 것인가." '새 이름'에 두 줄을 그었어요.|핵심: dissolve and disperse = 해산 후 분산. 조직을 없애고 구성원을 흩어지게 하다.
+15|After-action reviews aren't blame.|사후 검토는 비난이 아니에요.|핵심: after-action review = 사후 검토. 작전 후 무엇이 일어났는지 비난 없이 점검하는 회의.
+16|Pulled him on Thursday. Or given him a daily check-in with a duress word.|목요일에 철수시켰어야 해요. 아니면 강압 신호어와 함께 매일 점검하는 걸 줬어야죠.|핵심: a check-in = 점검 연락. 정해진 시간에 안부를 알리는 신호.
+17|You'll be cleared. Calloway's report is nearly finished.|혐의가 풀릴 겁니다. 캘러웨이의 보고서가 거의 끝나 가요.|핵심 문장 109
+18|You're sitting outside. That's either a very good sign or a very bad one.|밖에 앉아 있네. 아주 좋은 신호이거나 아주 나쁜 신호거나.|핵심 문장 125

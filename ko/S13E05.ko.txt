@@ -155,18 +155,18 @@ S9: 빈 지부 보안실. 오전 9시 30분. 연락책의 깡통이 탁자에 �
 145: 묻지 않았어요. 그게 문제입니다. 묻지 않는 사람이 떠나려는 사람이에요.
 EXPR:
 1|PACE (primary, alternate, contingency, emergency)|PACE(주·보조·비상 대비·긴급)|통신 수단을 네 단계로 겹쳐 두는 계획.
-2|signal site|신호 장소|표식으로 의사를 전하는 공공 장소.
-3|dead drop|비밀 수수 장소|만나지 않고 물건을 주고받는 장소.
-4|cutout|연락책|두 사람이 서로 직접 알지 않도록 끼는 중간인.
-5|duress signal|협박 신호|위협받는 상황을 몰래 알리는 약속된 동작.
-6|abort signal|중단 신호|작전을 즉시 멈추라는 약속된 표시.
-7|brush pass|접선 스침|스치며 물건을 건네는 방법.
+2|Which is why I propose a signal site. A mark in a public place that tells her, yes, I need you, or no, nothing today.|그래서 신호 장소를 제안합니다. 공공장소에 표시를 해 두고 그녀에게 필요하다, 오늘은 아무것도 없다를 알리는 거죠.|핵심: signal site = 신호 장소. 표식으로 의사를 전하는 공공 장소.
+3|It's delicious. Is it always this cold in November?|맛있어요. 11월엔 늘 이렇게 춥나요?|핵심 문장 020
+4|I want a cutout.|연락책을 쓰겠어요.|핵심: cutout = 연락책. 두 사람이 서로 직접 알지 않도록 끼는 중간인.
+5|That is the best definition I've ever heard.|제가 들은 최고의 정의입니다.|핵심 문장 051
+6|The man in green is following her toward the exit.|초록 재킷이 그녀를 따라 출구로 갑니다.|핵심 문장 087
+7|Yes, Mama. Shoes are a very good business.|네, 엄마. 구두는 아주 좋은 사업이에요.|핵심 문장 119
 8|above my pay grade|제 급여 수준을 넘는|내가 감당할 범위가 아니라는 가벼운 표현.
 9|part of the furniture|가구의 일부|눈에 띄지 않고 익숙해서 신경 쓰이지 않는 존재.
 10|It is not a favor. It is a vow.|호의가 아니라 서약이다.|연락책의 비밀 의무를 강조하는 말.
 11|A woman touching a scarf is nobody's emergency.|스카프를 만지는 여자는 누구의 비상도 아니다.|평범해 보이는 몸짓이 가장 좋은 신호.
 12|in case somebody is hungry|누군가 배고플 때를 대비해서|평범한 말에 담은 배려의 표현.
-13|validate a ticket|표를 개찰하다|교통권을 기계에 찍어 유효화하다.
-14|a state watcher|국가 감시자|정부 기관 소속의 감시 요원.
-15|technicality|기술적 세부|형식이나 세부 조항에 따른 문제.
-16|routine interview|정례 면담|정기적으로 하는 형식적 면담.
+13|A week ticket is cheapest.|주간권이 제일 싸요.|핵심: validate a ticket = 표를 개찰하다. 교통권을 기계에 찍어 유효화하다.
+14|A state watcher on a day off.|쉬는 날의 국가 감시자라.|핵심: a state watcher = 국가 감시자. 정부 기관 소속의 감시 요원.
+15|You are betting a woman's life on a technicality.|당신은 한 여자의 목숨을 기술적 세부에 걸고 있어요.|핵심: technicality = 기술적 세부. 형식이나 세부 조항에 따른 문제.
+16|It's a routine interview, and routine interviews have no teeth. A polygraph would have been announced.|정례 면담이고 정례 면담에는 이빨이 없죠. 거짓말탐지기였다면 공지했을 겁니다.|핵심: routine interview = 정례 면담. 정기적으로 하는 형식적 면담.
