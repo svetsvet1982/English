@@ -1,17 +1,28 @@
 """Build PDFs for THE QUIET LEDGER: one per part plus a combined full-series PDF.
 
-Usage: python3 tools/build_ql_pdf.py
-Output: The_Quiet_Ledger/pdf/. Reuses the episode renderer from build_pdf.py.
+Usage: python3 tools/build_ql_pdf.py [1|2]   (season, default 1)
+Output: The_Quiet_Ledger/pdf/ (season 1) or The_Quiet_Ledger/pdf/시즌2/.
+Reuses the episode renderer from build_pdf.py.
 """
-import pathlib, subprocess, tempfile
+import pathlib, subprocess, sys, tempfile
 from build_pdf import CSS, ep_key, inline, render_episode
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SERIES = ROOT / "The_Quiet_Ledger"
-SCRIPTS, OUT = SERIES / "대본", SERIES / "pdf"
-LABEL = "THE QUIET LEDGER"
-PARTS = {1: "Dark Money (검은돈)", 2: "The Old Firm (옛 회사)",
-         3: "Southie (사우디)", 4: "The Quiet Ledger (조용한 장부)"}
+SEASONS = {
+    1: dict(scripts=SERIES / "대본", out=SERIES / "pdf", label="THE QUIET LEDGER",
+            parts={1: "Dark Money (검은돈)", 2: "The Old Firm (옛 회사)",
+                   3: "Southie (사우디)", 4: "The Quiet Ledger (조용한 장부)"},
+            meta="워싱턴 D.C. 첩보 스릴러 영어 대화문"),
+    2: dict(scripts=SERIES / "시즌2_Green_Badge" / "대본", out=SERIES / "pdf" / "시즌2",
+            label="THE QUIET LEDGER S2: GREEN BADGE",
+            parts={1: "Green Badge (녹색 배지)", 2: "Polygraph (거짓말 탐지기)",
+                   3: "Vienna (빈)", 4: "Balance (대차)"},
+            meta="CIA 첩보 스릴러 영어 대화문"),
+}
+SEASON = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+CFG = SEASONS[SEASON]
+SCRIPTS, OUT, LABEL, PARTS = CFG["scripts"], CFG["out"], CFG["label"], CFG["parts"]
 CSS_QL = CSS.replace("#8a6d3b", "#2f4f4f")
 
 
@@ -24,7 +35,7 @@ def part_html(n):
         toc.append(f"<li><span>{ep_key(f)}화</span>{inline(title)}</li>")
         eps.append(h)
     cover = (f'<div class="cover"><div class="series">{LABEL}</div><h1>{n}부</h1>'
-             f'<div class="sub">{PARTS[n]}</div><div class="meta">워싱턴 D.C. 첩보 스릴러 영어 대화문 · '
+             f'<div class="sub">{PARTS[n]}</div><div class="meta">{CFG["meta"]} · '
              f'{len(files)}화 · {turns:,}턴 · 영한 대역</div></div>')
     return cover + f'<div class="toc"><h2>차례</h2><ol>{"".join(toc)}</ol></div>' + "".join(eps)
 
@@ -38,15 +49,16 @@ def write(tmp, name, body, dst):
 
 
 def main():
-    OUT.mkdir(exist_ok=True)
+    OUT.mkdir(parents=True, exist_ok=True)
+    stem = "THE_QUIET_LEDGER" if SEASON == 1 else "THE_QUIET_LEDGER_S2"
     with tempfile.TemporaryDirectory() as tmp:
         bodies = {n: part_html(n) for n in PARTS}
         for n, body in bodies.items():
             write(tmp, f"p{n}.html", body,
-                  OUT / f"THE_QUIET_LEDGER_{n}부_{PARTS[n].split(' (')[0].replace(' ', '_')}.pdf")
+                  OUT / f"{stem}_{n}부_{PARTS[n].split(' (')[0].replace(' ', '_')}.pdf")
         title = (f'<div class="cover"><div class="series">{LABEL}</div><h1>전체</h1>'
-                 f'<div class="sub">1부–4부 · 48화</div><div class="meta">워싱턴 D.C. 첩보 스릴러 영어 대화문 · 영한 대역</div></div>')
-        write(tmp, "all.html", title + "".join(bodies.values()), OUT / "THE_QUIET_LEDGER_전체_1-4부.pdf")
+                 f'<div class="sub">1부–4부 · 48화</div><div class="meta">{CFG["meta"]} · 영한 대역</div></div>')
+        write(tmp, "all.html", title + "".join(bodies.values()), OUT / f"{stem}_전체_1-4부.pdf")
 
 
 if __name__ == "__main__":
