@@ -39,7 +39,7 @@
     욜란다: TV 기자 왔어요. 카메라 세 대에, 냉장고만 한 조명 든 남자까지 데리고요.
 
 009. LAUREN: Dr. Reardon, I'm Lauren Pike, and thank you for doing this here. Most people want a hotel suite with good lighting.
-    로런: 레이든 박사님, 로렌 파이크예요. 여기서 해 주셔서 감사해요. 대부분은 조명 좋은 호텔 스위트룸을 원하거든요.
+    로런: 레이든 박사님, 로런 파이크예요. 여기서 해 주셔서 감사해요. 대부분은 조명 좋은 호텔 스위트룸을 원하거든요.
 
 010. ELENA: I said here or nowhere, and you said yes in four minutes. That's why I'm doing it.
     엘레나: 여기 아니면 안 한다고 했고, 4분 만에 좋다고 하셨죠. 그래서 하는 거예요.
@@ -59,7 +59,7 @@
 015. LAUREN: Everything?
     로런: 전부요?
 
-016. ELENA: Everything, because I don't do secrets in front of cameras. It gets confusing.
+016. ELENA: Everything. I don't keep secrets in front of cameras. It gets confusing.
     엘레나: 전부요. 카메라 앞에선 비밀 같은 거 안 해요. 헷갈리거든요.
 
 017. LAUREN: Rule two is that your children are off-limits, which means no questions about Zoe or Sam, their schools or their lives.
@@ -77,20 +77,20 @@
 021. LAUREN: Understood. Rule three is unusual: "I will say what I'm not sure about, and you will air it." Why that one, when most people want us to cut the parts where they sound unsure?
     로런: 알겠습니다. 규칙 셋은 특이하네요. "나는 확신 없는 것을 말할 것이고, 당신은 그걸 방송할 것." 왜 그런 규칙이죠? 대부분은 자신 없어 보이는 부분을 잘라 달라고 하는데.
 
-022. ELENA: Because every candidate's wife goes on TV and says she's sure. I've been a doctor for twenty-four years, I'm almost never sure, and I don't know why I'd start now.
+022. ELENA: Because every candidate's wife goes on TV and says she's sure. I've been a doctor for twenty-four years and I'm almost never sure, so I don't know why I'd start now.
     엘레나: 후보 부인들은 다 TV에 나와서 확신한다고 하잖아요. 전 24년째 의사인데 확신하는 일이 거의 없어요. 이제 와서 시작할 이유가 없죠.
 
 023. LAUREN: Okay, rule four: "Call me Dr. Reardon or Elena, not Mrs. Reardon." That one I've heard before.
     로런: 좋아요, 규칙 넷. "레이든 박사나 엘레나로 불러 달라. 레이든 부인 말고." 그건 들어 본 적 있어요.
 
 024. ELENA: That comes from the hearing, since your network spelled my name wrong twice that day. I kept a list.
-    엘레나: 청문회 때문이에요. 그날 당신네 방송사가 제 이름 철자를 두 번 틀렸거든요. 목록 만들어 뒀어요.
+    엘레나: 청문회 때문이에요. 그날 그쪽 방송사가 제 이름 철자를 두 번 틀렸거든요. 목록 만들어 뒀어요.
 
-025. LAUREN: I saw the list, because your husband's campaign sent it, and it's on my desk. We spell it right now.
+025. LAUREN: I've seen the list. Your husband's campaign sent it, and it's on my desk. We spell it right now.
     로런: 목록 봤어요. 남편분 캠프에서 보냈거든요. 제 책상에 있어요. 이제는 맞게 써요.
 
 026. YOLANDA: Five minutes, Doctor, and then I need this room back, because Mr. Kowalczyk is going to throw up again.
-    욜란다: 5분이에요, 선생님. 그다음엔 이 방 돌려주세요. 코왈칙 씨가 또 토할 거예요.
+    욜란다: 5분이에요, 선생님. 그다음엔 이 방 돌려주세요. 코왈치크 씨가 또 토할 거예요.
 
 027. LAUREN: Five minutes? I was told we had an hour.
     로런: 5분이요? 한 시간이라고 들었는데요.
@@ -98,14 +98,14 @@
 028. ELENA: It's five minutes for the setup. Yolanda gives everybody five minutes, and then she gives you more if she likes you.
     엘레나: 준비에 5분이요. 욜란다는 누구한테나 5분을 줘요. 마음에 들면 더 주고요.
 
-029. LAUREN: Dr. Reardon, Elena, let's begin. Your husband is running for president, so do you want him to win?
+029. LAUREN: Dr. Reardon, Elena, let's begin. Your husband is running for president. Do you want him to win?
     로런: 레이든 박사님, 엘레나, 시작할게요. 남편분이 대선에 나왔는데, 이기길 바라세요?
 
 030. ELENA: Yes and no, but mostly yes. Is that allowed?
     엘레나: 네, 그리고 아니요. 대체로 네요. 그래도 되나요?
 
-031. LAUREN: It's rule three, so tell me about the no.
-    로런: 규칙 셋이니까요. 아니요 쪽을 말해 주세요.
+031. LAUREN: That's exactly what rule three is for. Tell me about the no.
+    로런: 규칙 셋이 바로 그걸 위한 거죠. 아니요 쪽을 말해 주세요.
 
 032. ELENA: The no is selfish. If he wins, I lose my husband to the country for four years, maybe eight, and I've already lost him to Washington for seven. I know what it costs.
     엘레나: 아니요는 이기적인 거예요. 남편이 이기면 4년, 어쩌면 8년 동안 남편을 나라에 뺏겨요. 이미 7년을 워싱턴에 뺏겼고요. 그 대가가 뭔지 알아요.
@@ -159,9 +159,9 @@
     엘레나: 그때 숫자를 위해 싸우겠대요. 전 확인할 거라고 했고요.
 
 049. YOLANDA: You get ten more minutes, because I like her. Mr. Kowalczyk can wait.
-    욜란다: 10분 더 드릴게요. 이분 마음에 들어요. 코왈칙 씨는 기다려도 돼요.
+    욜란다: 10분 더 드릴게요. 이분 마음에 들어요. 코왈치크 씨는 기다려도 돼요.
 
-050. LAUREN: Thank you, Nurse Pierce. Elena, people say you hate politics, so is that true?
+050. LAUREN: Thank you, Nurse Pierce. Elena, people say you hate politics. Is that true?
     로런: 고마워요, 피어스 간호사님. 엘레나, 정치를 싫어하신다던데 사실인가요?
 
 051. ELENA: I hate what politics does to dinner, but I don't hate what it can do for Mr. Alvarez.
@@ -189,7 +189,7 @@
     로런: 이건 그게 아니었고요?
 
 059. ELENA: There were no cameras in that cloakroom, just a man named Wendell with cookies.
-    엘레나: 그 휴게실엔 카메라가 없었어요. 쿠키 든 웬들이라는 분 한 명뿐이었죠.
+    엘레나: 그 휴게실엔 카메라가 없었어요. 쿠키 든 웬델이라는 분 한 명뿐이었죠.
 
 060. LAUREN: Here's my last question: if he loses, what happens?
     로런: 마지막 질문이에요. 남편분이 지면 어떻게 되죠?
@@ -213,7 +213,7 @@
     데스티니: 레이든 선생님? 죄송해요, 6번 침대가 찾으세요. 선생님만 자기 이름을 제대로 부른대요.
 
 067. ELENA: That's Mr. Nguyen, and I'm coming. Lauren, we're done, and thank you for spelling it right.
-    엘레나: 응우옌 씨구나. 갈게. 로렌, 끝났어요. 철자 맞게 써 줘서 고마워요.
+    엘레나: 응우옌 씨구나. 갈게. 로런, 끝났어요. 철자 맞게 써 줘서 고마워요.
 
 068. LAUREN: We didn't get to the White House questions, like redecorating and state dinners. The usual ones.
     로런: 백악관 질문은 못 했는데요. 인테리어, 국빈 만찬 같은 거요. 늘 하는 질문들이요.
@@ -221,8 +221,8 @@
 069. ELENA: Those aren't real questions, but bed six is a real question. Excuse me.
     엘레나: 그건 진짜 질문이 아니에요. 6번 침대가 진짜 질문이죠. 실례할게요.
 
-070. ROSE: Sit down, everybody, because it starts at eight. Kevin, turn it up, since your brother's wife is on television.
-    로즈: 다들 앉아. 여덟 시에 시작해. 케빈, 소리 키워. 네 형수가 TV에 나와.
+070. ROSE: Sit down, everybody, it starts at eight. Kevin, turn it up so the whole street knows your brother's wife is on television.
+    로즈: 다들 앉아, 여덟 시에 시작해. 케빈, 소리 키워. 네 형수가 TV에 나오는 거 온 동네가 알게.
 
 071. KEVIN: Ma, it's already at thirty-eight, and the neighbors can hear it.
     케빈: 엄마, 벌써 38이야. 이웃들 다 들려.
@@ -230,19 +230,19 @@
 072. ROSE: Good, let the neighbors hear it. Where's Elena tonight?
     로즈: 좋아, 이웃들도 들으라고 해. 엘레나는 오늘 밤 어디 있어?
 
-073. DAN: She's working, because she picked up a Sunday shift so she wouldn't have to watch.
+073. DAN: She's working. She picked up a Sunday shift so she wouldn't have to watch.
     댄: 일하고 있어. 안 보려고 일요일 근무를 잡았어.
 
-074. ROSE: Smart girl. I never watched your father either, so when he was on the news in 1980, I went to church and lit a candle for the bus. It wasn't for him, it was for the bus.
+074. ROSE: Smart girl. I never watched your father either. When he was on the news in 1980, I went to church and lit a candle for the bus. It wasn't for him, it was for the bus.
     로즈: 똑똑한 애야. 나도 네 아버지 나오는 건 안 봤어. 1980년에 뉴스에 나왔을 때 성당 가서 버스를 위해 초를 켰지. 그 사람이 아니라 버스를 위해서.
 
 075. SAM: Can we turn it down? I don't want to hear my name.
     샘: 소리 좀 줄이면 안 돼? 내 이름 듣기 싫어.
 
-076. ZOE: Mom made them promise there'd be no Sam and no me, because that's rule two. I read the rules, since Ben sent them to me.
+076. ZOE: Mom made them promise there'd be no Sam and no me. That's rule two, and I've read the rules, since Ben sent them to me.
     조이: 엄마가 약속받았어. 샘도 나도 안 나온다고. 규칙 둘이야. 나 규칙 읽었어. 벤이 보내 줬거든.
 
-077. SAM: Ben sends everybody everything, so he's like Wes but with binders.
+077. SAM: Ben sends everybody everything. He's like Wes, but with binders.
     샘: 벤은 모든 사람한테 모든 걸 보내. 바인더 든 웨스 같아.
 
 078. SAM: If she'd said my name, I would have moved to Ithaca a week early with no forwarding address.
@@ -257,8 +257,8 @@
 081. DAN: I didn't know anything, because I wasn't allowed to help. That's been her rule since the hearing.
     댄: 아무것도 몰랐어. 돕는 게 금지였거든. 청문회 이후로 엘레나 규칙이야.
 
-082. ROSE: Shh, listen, because she's going to say the next part.
-    로즈: 쉿, 들어 봐. 다음 말 할 거야.
+082. ROSE: Shh, listen, everybody. Here comes the part I like.
+    로즈: 쉿, 다들 들어 봐. 내가 좋아하는 부분 나온다.
 
 083. LAUREN: "I'm sure he'd be an honest president. Those are not the same thing."
     로런: "정직한 대통령이 될 거라고는 확신해요. 그 둘은 같은 게 아니에요."
@@ -276,7 +276,7 @@
     조이: 비율 부분이다. 저녁 먹을 때 하는 얘기를 전국 방송에서 하네. 버펄로 간호사 얘기까지.
 
 088. KEVIN: My guys at the precinct are watching too, and Sergeant Mahoney just texted, "Your sister-in-law is tougher than you."
-    케빈: 우리 관할서 애들도 보고 있어. 머호니 경사가 방금 문자 했어. "형수님이 반장님보다 세네요."
+    케빈: 우리 관할서 애들도 보고 있어. 머호니 경사가 방금 문자 했어. "형수님이 경감님보다 세네요."
 
 089. DAN: She is.
     댄: 맞아.
@@ -287,13 +287,13 @@
 091. DAN: Marty's going to call in about forty seconds.
     댄: 마티가 40초쯤 뒤에 전화할 거야.
 
-092. SAM: It took thirty-one seconds, because I counted. He's calling.
-    샘: 31초 걸렸어. 내가 셌어. 전화 온다.
+092. SAM: It took thirty-one seconds, and I counted. He's calling now.
+    샘: 31초 걸렸어. 내가 셌어. 지금 전화 온다.
 
 093. MARTY: Kid, I just watched your wife disagree with you on the nurse thing, on national television, in prime time.
     마티: 얘야, 방금 네 아내가 간호사 문제로 너한테 반대하는 걸 봤어. 전국 방송에서, 황금시간대에.
 
-094. DAN: I know, Marty, because I'm watching too, at my mother's.
+094. DAN: I know, Marty. I'm watching too, at my mother's.
     댄: 알아요, 마티. 나도 보고 있어요. 엄마 집에서.
 
 095. MARTY: In 1988, the consultants would have fired the wife.
@@ -323,7 +323,7 @@
 103. ELENA: Is he angry?
     엘레나: 화났어요?
 
-104. ROSE: He's quiet, and in this family quiet is worse than angry. But it's a good quiet, so talk to him tomorrow, and tonight let him sit in the chair.
+104. ROSE: He's quiet, and in this family quiet is worse than angry. But it's a good quiet. Talk to him tomorrow, and tonight let him sit in the chair.
     로즈: 조용해. 우리 집에선 조용한 게 화난 것보다 나빠. 근데 좋은 조용함이야. 내일 얘기해. 오늘 밤은 그냥 의자에 앉아 있게 둬.
 
 105. JUNE: Okay, so here's the headline, except there are four, and they all fight each other.
@@ -338,8 +338,8 @@
 108. MARTY: That's a good line, and I hate that it's a good line.
     마티: 좋은 대사네. 좋은 대사라서 싫다.
 
-109. JUNE: The third is "Dr. Reardon: 'He Gets Better When the Job Is Heavier,'" and the fourth is "A Candidate's Wife Who Says What She Thinks." That last one is an editorial in Iowa, in the Register.
-    준: 셋, "레이든 박사: '일이 무거울수록 그는 나아진다.'" 넷, "생각을 말하는 후보 부인." 마지막 건 아이오와 레지스터 사설이에요.
+109. JUNE: The third is "Dr. Reardon: 'He Gets Better When the Job Is Heavier,'" and the fourth is "A Candidate's Wife Who Says What She Thinks." That last one is an editorial in the Des Moines Register.
+    준: 셋, "레이든 박사: '일이 무거울수록 그는 나아진다.'" 넷, "생각을 말하는 후보 부인." 마지막 건 디모인 레지스터 사설이에요.
 
 110. DAN: The Register wrote a whole editorial about Elena?
     댄: 레지스터가 엘레나에 대해 사설을 통째로 썼어?
@@ -371,11 +371,11 @@
 119. AISHA: Facts first. The phones started at eight-fifteen last night and didn't stop, and Wes says Iowa called more than New York.
     아이샤: 사실 먼저요. 어젯밤 8시 15분부터 전화가 안 멈췄어요. 웨스 말로는 뉴욕보다 아이오와에서 전화가 더 많이 왔대요.
 
-120. MARTY: In my whole career, I've never seen a candidate's wife move numbers by disagreeing with him, so put that in my obituary.
+120. MARTY: In my whole career, I've never seen a candidate's wife move numbers by disagreeing with him. Put that in my obituary.
     마티: 내 평생 후보 부인이 남편한테 반대해서 숫자를 움직이는 건 처음 봐. 그거 내 부고에 넣어 줘.
 
-121. AISHA: Dev is on, and he ran a quick poll of five hundred voters last night. The margin is bigger, so be careful.
-    아이샤: 데브 연결됐어요. 어젯밤에 유권자 5백 명으로 빠른 조사를 했대요. 오차가 더 크니까 조심하세요.
+121. AISHA: Dev is on, and he ran a quick poll of five hundred voters last night. The margin of error is bigger, so be careful.
+    아이샤: 데브 연결됐어요. 어젯밤에 유권자 5백 명으로 빠른 조사를 했대요. 오차 범위가 더 크니까 조심하세요.
 
 122. DEV: Bad news first: twenty-two percent of people who watched said the interview made them less likely to support you, and most of them were older men.
     데브: 나쁜 소식부터요. 시청자의 22%가 인터뷰 때문에 의원님 지지 가능성이 줄었다고 했어요. 대부분 나이 든 남자들이에요.
@@ -383,13 +383,13 @@
 123. DAN: Twenty-two percent, okay. And what's the good news?
     댄: 22%, 알겠어요. 그럼 좋은 소식은?
 
-124. DEV: Forty-one percent said more likely. And her favorability, which means how many people like her, is sixty-one, while yours is forty-four, so she's more popular than you by a lot.
+124. DEV: Forty-one percent said more likely. And her favorability, which means how many people like her, is sixty-one. Yours is forty-four, which makes her a lot more popular than you.
     데브: 41%는 가능성이 늘었다고 했어요. 그리고 부인의 호감도, 그러니까 좋아하는 사람 비율이 61%예요. 의원님은 44%고요. 부인이 훨씬 인기 많아요.
 
 125. MARTY: Of course she is, because she's a doctor and you're a lawyer.
     마티: 당연하지. 저쪽은 의사고 넌 변호사잖아.
 
-126. DEV: There's one more thing, and this is the important one, which is the debate in Detroit.
+126. DEV: There's one more thing, and it's the important one: the debate in Detroit.
     데브: 하나 더 있어요. 이게 중요한 건데, 디트로이트 토론이요.
 
 127. DAN: That's September nineteenth.
@@ -398,8 +398,8 @@
 128. DEV: September nineteenth, right. Do you know the rules for getting on the stage?
     데브: 9월 19일, 맞아요. 무대에 서는 규칙 아세요?
 
-129. AISHA: There are two tests. The first is one hundred thousand donors, with at least four hundred in twenty states, which we passed in June. The second is two percent or more in four approved national polls.
-    아이샤: 시험이 두 개예요. 하나는 후원자 10만 명, 그리고 20개 주에서 주마다 최소 4백 명. 그건 6월에 통과했어요. 다른 하나는 승인된 전국 여론조사 네 개에서 2% 이상이에요.
+129. AISHA: There are two tests to qualify for the debate. The first is one hundred thousand donors, with at least four hundred in twenty states, which we passed in June. The second is two percent or more in four approved national polls.
+    아이샤: 토론 참가 자격엔 시험이 두 개예요. 하나는 후원자 10만 명, 그리고 20개 주에서 주마다 최소 4백 명. 그건 6월에 통과했어요. 다른 하나는 승인된 전국 여론조사 네 개에서 2% 이상이에요.
 
 130. DEV: You had three polls at two or above and needed a fourth by Friday's deadline. This morning a university poll came out with you at four, and that's your fourth.
     데브: 2% 이상인 조사가 세 개 있었고 금요일 마감까지 하나가 더 필요했어요. 오늘 아침 한 대학 조사가 나왔는데 의원님이 4%예요. 그게 네 번째예요.
@@ -428,14 +428,14 @@
 138. DEV: I'd be lying if I told you she did it, and I don't lie.
     데브: 부인 덕이라고 하면 거짓말이에요. 전 거짓말 안 해요.
 
-139. DAN: Thank you, Dev, because that's exactly why you're expensive.
-    댄: 고마워요, 데브. 그래서 당신이 비싼 거예요.
+139. DAN: Thank you, Dev. That's exactly why you're so expensive, and worth it.
+    댄: 고마워요, 데브. 그래서 당신이 비싼 거고, 그만한 값을 하는 거예요.
 
 140. DEV: But between us, the phones in Iowa were very busy last night, and that part I can prove.
     데브: 근데 우리끼리 얘기지만, 어젯밤 아이오와 전화는 엄청 바빴어요. 그건 증명할 수 있어요.
 
-141. DAN: I have to call her, since she's off at seven.
-    댄: 엘레나한테 전화해야겠어. 일곱 시에 끝나거든.
+141. DAN: I have to call her. She got off at seven.
+    댄: 엘레나한테 전화해야겠어. 일곱 시에 끝났거든.
 
 142. ELENA: I'm on the steps outside the ER, in the sun. Are you angry?
     엘레나: 응급실 밖 계단이야. 햇볕 쬐고 있어. 화났어?
@@ -455,10 +455,10 @@
 147. DAN: And about the nurse ratio, you're right, and you've been right since Buffalo. Next October, I'll fight for the number.
     댄: 그리고 간호사 비율 말인데, 당신이 맞아. 버펄로 때부터 계속 맞았어. 내년 10월에 숫자를 위해 싸울게.
 
-148. ELENA: I'll be checking. Now go, because you're on a stage in Detroit in a month, and you have to learn to answer in sixty seconds, which you can't. Practice on Sam, since he gives you ten seconds.
+148. ELENA: I'll be checking. Now go. You're on a stage in Detroit in a month, and you have to learn to answer in sixty seconds, which you can't. Practice on Sam, who gives you ten seconds.
     엘레나: 확인할 거야. 이제 가. 한 달 뒤에 디트로이트 무대에 서잖아. 60초 안에 대답하는 법 배워야 해. 당신은 못 하잖아. 샘한테 연습해. 샘은 10초 줘.
 
-149. ELENA: And tell June to stop sending me the Register editorial, because Gene already mailed me a paper copy with a stamp.
+149. ELENA: And tell June to stop sending me the Register editorial. Gene already mailed me a paper copy, with a stamp.
     엘레나: 그리고 준한테 레지스터 사설 그만 보내라고 해. 진이 벌써 우표 붙여서 종이로 보내 주셨어.
 
 150. DAN: Let me say it plain. My wife told the whole country she isn't sure I'd be a good president, but she's sure I'm honest. And somehow, that got me onto the debate stage.
