@@ -7,7 +7,7 @@
 > - 배경: 시더래피즈 호텔 방(2035년 6월 9일 토 오후 3시) → 시더래피즈 컨벤션 센터 후보 대기실(저녁 6시 30분) → 같은 센터 대연회장, 호크아이 만찬(밤 9시 10분) → 연회장 로비(밤 9시 40분) → 호텔 방(자정). 초여름.
 > - 등장인물: Dan, Elena, Marty, Aisha, June, Wes Haugland, Gov. Isabel Torres, Sen. Raymond Cole, Jonathan Pierce, Rhonda Kessler(아이오와 당 의장, 새 단역), FOUNDER(발음 못 하는 이름의 테크 창업자, 새 단역), Destiny(연회 서빙 직원·커크우드 간호학생, 새 단역), Duane Ehlers, Gene Lindgren, AUDIENCE, Dev Kapoor(전화), Warren Teague(억만장자, 전화, 새 단역)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "cattle call", "draw the order", "a table captain", "no notes", "cut the mic", "standing ovation", "the room turned", "precinct captain", "Let me say it plain."
+> - 이번 화의 핵심 표현: "cattle call", "draw the order", "bus in", "no notes", "cut the microphone", "give you the bill", "That's time.", "the room turned", "precinct captain", "eight figures", "Let me say it plain."
 > - 복선/연결: 6화 "메모 없이 6분" · 5화 진 린드그렌 "생각해 보겠다" · 3화 '밤에 일하는 사람들' · 8화 슈퍼팩(워런 티그) · 11화 토레스와의 호텔 바
 
 ---
@@ -38,7 +38,7 @@
 008. ELENA: Sam's graduation is June twenty-sixth, and you are not missing it for Iowa.
     엘레나: 샘 졸업식이 6월 26일이야. 아이오와 때문에 빠지면 안 돼.
 
-009. DAN: I'm not missing it, because Aisha blocked the whole day in red.
+009. DAN: I'm not missing it. Aisha blocked the whole day in red.
     댄: 안 빠져. 아이샤가 그날 하루를 통째로 빨간색으로 막아 놨어.
 
 010. AISHA: It's in red ink on three calendars, and Ben has a copy too.
@@ -56,8 +56,8 @@
 014. ELENA: And what do the buyers do while that's happening?
     엘레나: 그럼 그동안 사는 사람들은 뭘 해요?
 
-015. MARTY: The buyers look at the teeth, and tonight they walk ten candidates across a stage.
-    마티: 이빨을 보지. 오늘 밤엔 후보 열 명을 무대에 걷게 하는 거고.
+015. MARTY: The buyers look at the teeth. Tonight, they walk ten candidates across a stage instead.
+    마티: 사는 사람들은 이빨을 보지. 오늘 밤엔 대신 후보 열 명을 무대에 걷게 하는 거고.
 
 016. ELENA: So tonight they'll be looking at your teeth, Danny.
     엘레나: 그러니까 오늘 밤엔 당신 이빨을 본다는 거네, 대니.
@@ -68,7 +68,7 @@
 018. DAN: And there are no notes at all? Why is that the rule?
     댄: 메모가 아예 없어? 그게 왜 규칙이야?
 
-019. WES: It's a party tradition since 1984. The chair says that if you can't talk to Iowa for six minutes without paper, you can't talk to the country for four years.
+019. WES: It's been a party tradition since 1984. The chair says that if you can't talk to Iowa for six minutes without paper, you can't talk to the country for four years.
     웨스: 1984년부터 내려온 당 전통이에요. 의장 말로는, 종이 없이 6분 동안 아이오와에 말 못 하면 4년 동안 나라에 말할 수 없대요.
 
 020. JUNE: Okay, so here's the headline, or really the bad news. We have two tables and Cole has twenty, and Pierce bused in four hundred people from Davenport in matching T-shirts.
@@ -77,20 +77,20 @@
 021. DAN: Is that even allowed, busing people in from another city?
     댄: 그게 허용되긴 해? 다른 도시에서 사람을 버스로 실어 오는 거?
 
-022. WES: It's allowed, since they paid for tickets, and it's loud. Loud isn't the same as Iowa, but it sounds like it on TV.
+022. WES: It's allowed. They paid for their tickets, and they're loud. Loud isn't the same as Iowa, but it sounds like it on TV.
     웨스: 허용돼요. 표를 샀으니까요. 그리고 시끄러워요. 시끄러운 게 아이오와는 아니지만 TV에선 그렇게 들리죠.
 
 023. AISHA: Our two tables hold twenty people. Carrie's not coming because she's neutral, but Wes's mother is coming, and so is Duane from Janesville, who bought his own ticket.
-    아이샤: 우리 테이블 두 개에 20명이에요. 캐리는 중립이라 안 오고, 웨스 어머니가 오세요. 재인즈빌의 듀에인도 와요. 표도 자기 돈으로 샀어요.
+    아이샤: 우리 테이블 두 개에 20명이에요. 캐리는 중립이라 안 오고, 웨스 어머니가 오세요. 재인즈빌의 듀언도 와요. 표도 자기 돈으로 샀어요.
 
 024. DAN: Duane came all the way from Janesville just for this?
-    댄: 듀에인이 이거 하나 보려고 재인즈빌에서 여기까지 왔어?
+    댄: 듀언이 이거 하나 보려고 재인즈빌에서 여기까지 왔어?
 
 025. WES: He drove ninety minutes in the truck, and he said, "Somebody has to clap for the guy who paid for his eggs."
     웨스: 트럭으로 90분 걸려서요. "달걀값 낸 사람한테 누군가는 박수를 쳐 줘야지"라고 하더라고요.
 
 026. ELENA: Duane is my favorite person in this campaign, and I've never even met him.
-    엘레나: 듀에인이 이 선거운동에서 제일 좋아하는 사람이야. 만나 본 적도 없는데.
+    엘레나: 듀언이 이 선거운동에서 제일 좋아하는 사람이야. 만나 본 적도 없는데.
 
 027. MARTY: Everybody's your favorite until they ask you for a job.
     마티: 다들 일자리 달라고 하기 전까진 제일 좋은 사람이지.
@@ -110,22 +110,22 @@
 032. RHONDA: It was tradition until 2019, Senator, but now it's a coffee can. Everybody reaches in, and that includes you.
     론다: 2019년까지는 전통이었죠, 의원님. 이젠 커피 깡통이에요. 모두 손을 넣어요. 의원님도요.
 
-033. TORRES: I like the coffee can, because Arizona likes a fair fight.
+033. TORRES: I like the coffee can. Arizona likes a fair fight.
     토레스: 커피 깡통 좋네요. 애리조나는 공정한 싸움을 좋아하거든요.
 
-034. FOUNDER: Hi, I'm the one nobody can pronounce, and it's fine, because I've made peace with it.
+034. FOUNDER: Hi, I'm the one nobody can pronounce, and that's fine. I've made peace with it.
     창업자: 안녕하세요, 아무도 이름 발음 못 하는 사람이에요. 괜찮아요. 이젠 받아들였어요.
 
 035. DAN: I'm sorry about that, but my communications director says she can pronounce it.
     댄: 그거 미안해요. 근데 우리 홍보국장은 발음할 수 있대요.
 
-036. FOUNDER: Then she's the only one in America, so tell her I said thank you.
+036. FOUNDER: Then she's the only one in America. Tell her I said thank you.
     창업자: 그럼 미국에서 그분 혼자네요. 고맙다고 전해 주세요.
 
 037. DAN: Governor, I've been wanting to thank you for the text in January.
     댄: 주지사님, 1월에 보내 주신 문자 감사하다고 말씀드리고 싶었어요.
 
-038. TORRES: You answered it yourself, while most people's staff answers. Pick a number, Senator, and let's see how lucky Queens is.
+038. TORRES: You answered it yourself, when most people let their staff answer. Pick a number, Senator, and let's see how lucky Queens is.
     토레스: 직접 답장하셨죠. 대부분은 직원이 답하는데. 번호 뽑으세요, 의원님. 퀸즈가 얼마나 운이 좋은지 봅시다.
 
 039. DAN: I got nine.
@@ -134,7 +134,7 @@
 040. COLE: Nine is after dessert, when people will be in the parking lot. I got two, so I'll be done before the salad.
     콜: 9번이면 디저트 다음이야. 사람들은 주차장에 가 있겠지. 난 2번이니까 샐러드 전에 끝나겠군.
 
-041. PIERCE: I'm ten, the last one and the closing act. My people will stay, since they're on a bus that doesn't leave until I do.
+041. PIERCE: I'm ten, the last one and the closing act. My people will stay, because their bus doesn't leave until I do.
     피어스: 전 10번, 마지막이자 피날레예요. 제 사람들은 남아 있을 거예요. 제가 떠나기 전엔 버스가 안 떠나거든요.
 
 042. TORRES: That's one way to keep a crowd.
@@ -143,13 +143,13 @@
 043. DAN: Governor, what number did you get from the coffee can?
     댄: 주지사님, 커피 깡통에서 몇 번 뽑으셨어요?
 
-044. TORRES: I got five, right in the middle, because Arizona always ends up in the middle.
+044. TORRES: I got five, right in the middle. Arizona always ends up in the middle.
     토레스: 5번이요, 딱 중간. 애리조나는 늘 중간에 걸려요.
 
 045. TORRES: Here's a piece of advice from someone who's done six of these: don't look at Cole's tables, because they're paid to look unimpressed.
     토레스: 이런 걸 여섯 번 해 본 사람의 조언 하나요. 콜 테이블은 보지 마세요. 시큰둥해 보이라고 돈 받은 사람들이에요.
 
-046. RHONDA: Here are the rules. You get six minutes, and at six the microphone goes off, and I don't care who you are.
+046. RHONDA: Here are the rules. You get six minutes, and at six the microphone goes off. I don't care who you are.
     론다: 규칙이에요. 6분이고, 6분이 되면 마이크가 꺼져요. 누구든 상관없어요.
 
 047. COLE: Even for a senator who paid for twenty tables, Rhonda?
@@ -158,7 +158,7 @@
 048. RHONDA: Especially for him. I cut a governor in 2007, and he's still mad. There are no notes, and I'll check your pockets.
     론다: 특히 그분이요. 2007년에 주지사 마이크를 껐는데 아직도 화나 있어요. 메모는 없어요. 주머니 검사할 거예요.
 
-049. DAN: My pockets are empty, since my wife took my pen.
+049. DAN: My pockets are empty. My wife took my pen.
     댄: 제 주머니는 비었어요. 아내가 펜을 가져갔거든요.
 
 050. RHONDA: She's a smart woman. Good luck, everybody, and Senator Cole, you're on in fifteen.
@@ -171,13 +171,13 @@
     청중: 우! 힘내, 댄!
 
 053. DAN: Thank you, table forty-one and table forty-two, all twenty of you. Duane, I see you, and since you drove ninety minutes, I owe you eggs.
-    댄: 고마워요, 41번 테이블, 42번 테이블, 스무 분 모두요. 듀에인, 보여요. 90분 운전해 오셨으니 달걀 빚졌네요.
+    댄: 고마워요, 41번 테이블, 42번 테이블, 스무 분 모두요. 듀언, 보여요. 90분 운전해 오셨으니 달걀 빚졌네요.
 
 054. AUDIENCE: Ha!
     청중: 하!
 
-055. DAN: I don't have notes, because Rhonda checked. My father didn't have notes either, since he gave one speech in his life, forty seconds on a bread box, so I'm already five minutes over his record.
-    댄: 메모 없어요. 론다가 검사했거든요. 저희 아버지도 메모가 없었어요. 평생 연설을 딱 한 번, 빵 상자 위에서 40초 하셨죠. 그러니 전 벌써 아버지 기록을 5분 넘겼어요.
+055. DAN: I don't have notes, because Rhonda checked my pockets. My father never had notes either. He gave one speech in his life, forty seconds on a bread box, and tonight I'm going to beat his record by five minutes.
+    댄: 메모 없어요. 론다가 주머니를 검사했거든요. 저희 아버지도 메모가 없었어요. 평생 연설을 딱 한 번, 빵 상자 위에서 40초 하셨죠. 오늘 밤 전 아버지 기록을 5분 넘길 거예요.
 
 056. AUDIENCE: Ha! Ha!
     청중: 하! 하!
@@ -185,7 +185,7 @@
 057. DAN: In March I went to a pancake breakfast in Janesville with thirty-one people. A farmer named Gene asked me a question he's been asking since 1988, and nobody had ever answered it.
     댄: 3월에 재인즈빌 팬케이크 조찬에 갔어요. 31명이 왔죠. 진이라는 농부가 1988년부터 해 온 질문을 했는데, 그때까지 아무도 대답 못 했대요.
 
-058. DAN: He said, "Don't tell me what you're going to do for Iowa. Tell me what it's going to cost us." So tonight I'm going to do something nobody does at a dinner, which is give you the bill.
+058. DAN: He said, "Don't tell me what you're going to do for Iowa. Tell me what it's going to cost us." So tonight I'm going to do something nobody does at a dinner. I'm going to give you the bill.
     댄: 그분이 그랬어요. "아이오와를 위해 뭘 할지 말하지 말고, 우리한테 뭘 치르게 할지 말해 달라." 그래서 오늘 밤엔 만찬에서 아무도 안 하는 걸 할게요. 청구서를 드릴게요.
 
 059. AUDIENCE: Ooh.
@@ -206,7 +206,7 @@
 064. MAN IN AUDIENCE: Damn right we will!
     청중 속 남자: 당연히 싫지!
 
-065. DAN: Thank you, sir, because that's honest, and I'd rather hear it now than read it in February.
+065. DAN: Thank you, sir. That's honest, and I'd rather hear it now than read it in February.
     댄: 고맙습니다, 선생님. 솔직하시네요. 2월에 읽느니 지금 듣는 게 나아요.
 
 066. DAN: And here's the last part of the bill, which costs me too. I'll lose some of you tonight, and that's the price of telling you the truth at a dinner where everybody else is selling dessert.
@@ -230,8 +230,8 @@
 072. AUDIENCE: Her name's Destiny, and she's my niece!
     청중: 이름은 데스티니예요, 제 조카예요!
 
-073. DAN: Thank you, Destiny. Iowa, let me say it plain: this country runs on people like Destiny, and the government doesn't see them, because it sees the tables and the donors.
-    댄: 고마워요, 데스티니. 아이오와, 쉽게 말할게요. 이 나라는 데스티니 같은 사람들 덕에 돌아가는데, 정부는 그들을 못 봐요. 테이블이랑 후원자만 보거든요.
+073. DAN: Thank you, Destiny. Iowa, let me say it plain: this country runs on people like Destiny, and the government doesn't see them. It sees the tables and the donors.
+    댄: 고마워요, 데스티니. 아이오와, 쉽게 말할게요. 이 나라는 데스티니 같은 사람들 덕에 돌아가는데, 정부는 그 사람들을 못 봐요. 테이블이랑 후원자만 보거든요.
 
 074. AUDIENCE: Yeah!
     청중: 맞아!
@@ -266,7 +266,7 @@
 084. MARTY: The room turned, that's what happened. When you said "Destiny," the room turned, and Cole's tables and Pierce's T-shirts stood up, though half of them didn't know why.
     마티: 방이 돌아섰어. 그게 일어난 일이야. 네가 "데스티니"라고 했을 때 분위기가 돌아섰고, 콜 테이블이랑 피어스 티셔츠들까지 일어났어. 절반은 왜 일어나는지도 모르면서.
 
-085. JUNE: Okay, so here's the headline, except I don't need one, because Destiny's aunt filmed it and it's already posted. The mic cuts out, you keep going, and the whole room is standing.
+085. JUNE: Okay, so here's the headline, except I don't need one. Destiny's aunt filmed it and already posted it: the mic cuts out, you keep going, and the whole room is standing.
     준: 자, 헤드라인은요, 사실 필요 없어요. 데스티니 이모가 찍어서 벌써 올렸거든요. 마이크가 꺼지고, 의원님은 계속 말하고, 방 전체가 일어서 있어요.
 
 086. AISHA: It got two hundred thousand views in thirty minutes. Facts first and feelings after, but okay, I'm having a feeling now.
@@ -284,13 +284,13 @@
 090. DAN: Governor, yours was very good, and the water line was excellent.
     댄: 주지사님 것도 아주 좋았어요. 물 얘기는 훌륭했고요.
 
-091. TORRES: Mine was good, but yours was different. You gave them a bill and they stood up, which in Arizona would be a miracle. Be careful, because now they'll expect it every time.
+091. TORRES: Mine was good, but yours was different. You gave them a bill and they stood up, which in Arizona would be a miracle. Be careful. Now they'll expect it every time.
     토레스: 제 건 좋았죠. 근데 의원님 건 달랐어요. 청구서를 줬는데 사람들이 일어섰잖아요. 애리조나에선 기적이에요. 조심하세요. 이제 매번 그걸 기대할 거예요.
 
 092. DAN: Thank you, I think.
     댄: 고맙습니다. 아마도요.
 
-093. TORRES: It was a compliment and a warning, since Arizona does both at once. We should get a drink sometime, but not tonight, because tonight they want you, not me.
+093. TORRES: It was a compliment and a warning, and Arizona does both at once. We should get a drink sometime, just not tonight. Tonight they want you, not me.
     토레스: 칭찬이자 경고였어요. 애리조나는 둘을 한 번에 하거든요. 언제 한잔해요. 오늘 밤은 말고요. 오늘 밤 사람들은 제가 아니라 의원님을 원하니까.
 
 094. DESTINY: Senator? Excuse me, I'm Destiny, from the kitchen door, and my aunt made me come out.
@@ -299,7 +299,7 @@
 095. DAN: Destiny, thank you for letting me say your name in there.
     댄: 데스티니, 안에서 이름 부르게 해 줘서 고마워요.
 
-096. DESTINY: Nobody's ever said my name into a microphone, since I just work banquets on weekends.
+096. DESTINY: Nobody's ever said my name into a microphone. I just work banquets on weekends.
     데스티니: 마이크에 대고 제 이름을 부른 사람은 처음이에요. 주말에 연회장에서 일할 뿐이거든요.
 
 097. DAN: And during the week? What do you do when you're not carrying trays?
@@ -318,7 +318,7 @@
     데스티니: 하나만요, 의원님. 영상은 괜찮은데, 저를 광고엔 넣지 말아 주세요.
 
 102. DAN: Nobody's putting you in an ad, I promise, and you can hold me to it.
-    댄: 아무도 당신을 광고에 안 넣어요. 약속해요. 꼭 지키게 할게요.
+    댄: 아무도 데스티니를 광고에 안 넣어요. 약속해요. 안 지키면 따지세요.
 
 103. COLE: Dan, that was a nice speech, very moving. You know they're going to cut the waitress part into an ad.
     콜: 댄, 좋은 연설이었어. 아주 감동적이었고. 그 웨이트리스 부분은 광고로 잘라 쓸 거라는 거 알지.
@@ -326,16 +326,16 @@
 104. DAN: Who's going to do that, Ray?
     댄: 누가 그런다는 거예요, 레이?
 
-105. COLE: Your people will, and everyone's people, because that's how it works. A moment becomes a commercial by Tuesday. Experience matters, Dan, and experience is knowing that.
+105. COLE: Your people will, and everyone's people. That's how it works. A moment becomes a commercial by Tuesday. Experience matters, Dan, and experience is knowing that.
     콜: 자네 사람들이지. 모두의 사람들. 원래 그렇게 돌아가. 한순간이 화요일이면 광고가 돼. 경험이 중요해, 댄. 그걸 아는 게 경험이야.
 
 106. DAN: Not my people. Destiny didn't ask to be in an ad, so nobody's cutting her into anything.
-    댄: 우리 사람들은 아니에요. 데스티니는 광고에 나오겠다고 한 적 없어요. 그러니 아무도 그녀를 잘라 쓰지 않아요.
+    댄: 우리 사람들은 아니에요. 데스티니는 광고에 나오겠다고 한 적 없어요. 그러니 아무도 데스티니를 잘라 쓰지 않아요.
 
 107. COLE: Then you're new. Good night, and Rhonda says you owe Duane eggs.
-    콜: 그럼 자넨 신참이군. 잘 자게. 론다 말로는 듀에인한테 달걀 빚졌다던데.
+    콜: 그럼 자넨 신참이군. 잘 자게. 론다 말로는 듀언한테 달걀 빚졌다던데.
 
-108. JUNE: Cole's right about one thing, since two consultants already asked me for the raw video.
+108. JUNE: Cole's right about one thing. Two consultants have already asked me for the raw video.
     준: 콜 말이 하나는 맞아요. 컨설턴트 두 명이 벌써 원본 영상을 달라고 했어요.
 
 109. DAN: Tell them no, and tell them Destiny said no and I said no.
@@ -350,8 +350,8 @@
 112. DAN: Gene, you're here? You drove all the way to Cedar Rapids?
     댄: 진, 여기 계셨어요? 시더래피즈까지 운전해 오셨어요?
 
-113. GENE: My grandson drove, since I don't drive at night anymore. I've been thinking about it on the tractor since March, for three months.
-    진: 손자가 운전했소. 난 이제 밤 운전 안 해. 3월부터 석 달 동안 트랙터 위에서 생각해 왔지.
+113. GENE: My grandson drove. I don't drive at night anymore. I've been thinking about you on the tractor for three months now.
+    진: 손자가 운전했소. 난 이제 밤 운전 안 해. 석 달째 트랙터 위에서 당신 생각을 했지.
 
 114. DAN: And what did you decide after three months on the tractor?
     댄: 트랙터 위에서 석 달 생각하시고 어떻게 정하셨어요?
@@ -362,8 +362,8 @@
 116. DAN: I promised you I'd tell everybody first.
     댄: 모두에게 먼저 말하겠다고 약속드렸잖아요.
 
-117. GENE: You did, so here's mine. Marcy says you have zero precinct captains in Janesville, but now you have one, and it's me.
-    진: 그랬지. 그러니 이건 내 몫이오. 마시 말로는 재인즈빌에 선거구 책임자가 0명이라던데, 이제 한 명 생겼소. 나요.
+117. GENE: You did. Now here's my part. Marcy says you have zero precinct captains in Janesville, but now you have one, and it's me.
+    진: 그랬지. 이제 내 몫이오. 마시 말로는 재인즈빌에 선거구 책임자가 0명이라던데, 이제 한 명 생겼소. 나요.
 
 118. DAN: Gene, with respect, you're eighty-one years old.
     댄: 진, 외람되지만 여든한 살이시잖아요.
@@ -386,14 +386,14 @@
 124. DAN: I'll take that as a compliment, Gene.
     댄: 칭찬으로 받을게요, 진.
 
-125. GENE: Wes talks too much. Get some sleep, Senator, because you look like a man who flipped a hundred and fifty pancakes.
+125. GENE: Wes talks too much. Get some sleep, Senator. You look like a man who flipped a hundred and fifty pancakes.
     진: 웨스는 말이 너무 많아. 좀 자요, 의원. 팬케이크 150개 뒤집은 사람 같은 얼굴이오.
 
 126. DUANE: Senator, you owe me eggs! I drove ninety minutes, and I'm collecting in July.
     듀언: 의원님, 저한테 달걀 빚지셨어요! 90분 운전했으니 7월에 받으러 갈게요.
 
 127. DAN: In July in Janesville, I'll flip them myself, Duane, when the bubbles stop.
-    댄: 7월에 재인즈빌에서 제가 직접 뒤집을게요, 듀에인. 거품이 멈추면요.
+    댄: 7월에 재인즈빌에서 제가 직접 뒤집을게요, 듀언. 거품이 멈추면요.
 
 128. ELENA: You found me at the end, and you looked right at table forty-one.
     엘레나: 마지막에 나를 찾았네. 41번 테이블을 똑바로 봤어.
@@ -410,14 +410,14 @@
 132. DAN: Did I explain too much?
     댄: 내가 너무 많이 설명했어?
 
-133. ELENA: You didn't explain the farm bill, and Marty almost cried. Your phone is buzzing at midnight, but it's not your mother, since she called at ten and I answered.
+133. ELENA: You didn't explain the farm bill, and Marty almost cried. Your phone is buzzing at midnight, but it's not your mother. She called at ten, and I answered.
     엘레나: 농업 법안은 설명 안 했어. 마티가 거의 울 뻔했어. 자정에 전화 울리네. 어머니는 아니야. 열 시에 전화하셨고 내가 받았어.
 
 134. DAN: What did she say?
     댄: 뭐라셨어?
 
-135. ELENA: She said, "He yelled at the end, so tell him not to yell." Then she said, "Tell him his father would have liked the girl with the tray."
-    엘레나: "마지막에 소리 질렀으니 소리 지르지 말라고 해." 그러고는 "쟁반 든 그 아가씨를 네 아버지가 좋아했을 거라고 전해"라고 하셨어.
+135. ELENA: She said, "Tell him not to yell at the end." Then she said, "Tell him his father would have liked the girl with the tray."
+    엘레나: "마지막에 소리 지르지 말라고 해." 그러고는 "쟁반 든 그 아가씨를 네 아버지가 좋아했을 거라고 전해"라고 하셨어.
 
 136. DEV: Senator, it's Dev, with the bad news first. One speech does not move a poll in a week, and maybe not in a month, so don't let anybody tell you tonight changed the numbers.
     데브: 의원님, 데브예요. 나쁜 소식부터요. 연설 하나로 일주일 만에 여론조사가 움직이진 않아요. 한 달이 지나도 아닐 수 있고요. 누가 오늘 밤 숫자가 바뀌었다고 해도 믿지 마세요.
@@ -425,13 +425,13 @@
 137. DAN: Okay, I can take that. And what's the good news?
     댄: 알았어요, 그건 받아들일게요. 그럼 좋은 소식은?
 
-138. DEV: Since nine-fifteen there have been four thousand two hundred new donors, averaging twenty-two dollars, and eleven hundred of them are from Iowa. That's not a poll but something else, because people are paying to be part of it.
-    데브: 9시 15분 이후로 신규 후원자 4,200명, 평균 22달러예요. 그중 1,100명이 아이오와 사람이에요. 그건 여론조사가 아니라 다른 거예요. 사람들이 일부가 되려고 돈을 내는 거죠.
+138. DEV: Since nine-fifteen there have been four thousand two hundred new donors, averaging twenty-two dollars, and eleven hundred of them are from Iowa. That's not a poll. That's people paying to be part of something.
+    데브: 9시 15분 이후로 신규 후원자 4,200명, 평균 22달러예요. 그중 1,100명이 아이오와 사람이에요. 그건 여론조사가 아니에요. 뭔가의 일부가 되려고 사람들이 돈을 내는 거죠.
 
 139. DAN: Eleven hundred Iowans, at twenty-two dollars each.
     댄: 아이오와 사람 1,100명이 22달러씩.
 
-140. DEV: Don't celebrate yet. I'll have a real Iowa number in three weeks, so go to sleep.
+140. DEV: Don't celebrate yet. I'll have a real Iowa number in three weeks. Go to sleep.
     데브: 아직 축하하지 마세요. 3주 뒤면 진짜 아이오와 숫자가 나와요. 주무세요.
 
 141. ELENA: There's another one from an unknown number with a Texas area code, at midnight.
@@ -449,7 +449,7 @@
 145. DAN: Mr. Teague, what can I do for you?
     댄: 티그 씨, 뭘 도와드릴까요?
 
-146. TEAGUE: It's what I can do for you, because I'd like to help, and I'm serious. I'm talking about eight figures, and I'll call your people Monday. Good night, Senator, and get some sleep.
+146. TEAGUE: It's what I can do for you. I'd like to help, and I'm serious. I'm talking about eight figures, and I'll call your people Monday. Good night, Senator, and get some sleep.
     티그: 제가 뭘 해 드릴 수 있느냐죠. 돕고 싶어요, 진심으로요. 여덟 자리 숫자 얘기예요. 월요일에 캠프에 전화할게요. 안녕히 주무세요, 의원님.
 
 147. ELENA: Eight figures? What does that mean?
