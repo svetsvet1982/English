@@ -245,8 +245,8 @@
 077. MARTY: Booth three is twenty minutes away, and I came for the first meeting. I'm unpaid, with no badge and no form, and I checked with Simon and Nina. I'm allowed to sit on a box.
     마티: 3번 부스는 20분 거리야. 첫 회의라서 왔어. 무급에 출입증도, 서류도 없어. 사이먼이랑 니나한테 확인했어. 상자에 앉는 건 허락받았어.
 
-078. FRANK: And I'm allowed to stand. I'm Frank DeLuca, seventy-three, and I flew up from Florida because Aisha called, even though I hate the cold and I hate airplanes.
-    프랭크: 난 서 있는 건 허락받았지. 프랭크 들루카, 일흔셋. 아이샤가 전화해서 플로리다에서 날아왔어. 추운 것도 싫고 비행기도 싫은데.
+078. FRANK: And I'm allowed to stand. I'm Frank DeLuca, seventy-four, and I flew up from Florida because Aisha called, even though I hate the cold and I hate airplanes.
+    프랭크: 난 서 있는 건 허락받았지. 프랭크 들루카, 일흔넷. 아이샤가 전화해서 플로리다에서 날아왔어. 추운 것도 싫고 비행기도 싫은데.
 
 079. AISHA: Frank, you came.
     아이샤: 프랭크, 와 줬네요.
@@ -335,14 +335,14 @@
 107. CHUY: It's sixty-two, because I learned two on the bus: who wrote the Declaration of Independence, and what the longest river is.
     추이: 62개야. 버스에서 두 개 배웠어. 독립선언서를 누가 썼는지, 제일 긴 강이 뭔지.
 
-108. FRANK: Huh, I was a detective for forty years, and I don't know the longest river.
-    프랭크: 허, 40년 형사 했는데 제일 긴 강이 뭔지 모르네.
+108. FRANK: Huh, I was a cop for thirty-three years, and I don't know the longest river.
+    프랭크: 허, 33년 경찰 했는데 제일 긴 강이 뭔지 모르네.
 
 109. CHUY: It's the Missouri, sir. Were you born here?
     추이: 미주리강이에요, 선생님. 여기서 태어나셨어요?
 
-110. FRANK: I was born in the Bronx in 1966, so don't tell anybody I didn't know.
-    프랭크: 1966년 브롱크스에서. 내가 몰랐다고 아무한테도 말하지 마.
+110. FRANK: I was born in the Bronx in 1965, so don't tell anybody I didn't know.
+    프랭크: 1965년 브롱크스에서. 내가 몰랐다고 아무한테도 말하지 마.
 
 111. AISHA: Fourth fact is the candidate. Sir, you're on speaker. Are you listening?
     아이샤: 네 번째 사실은 후보예요. 대통령님, 스피커폰으로 연결돼 있죠. 듣고 계세요?

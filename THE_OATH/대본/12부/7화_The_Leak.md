@@ -407,8 +407,8 @@
 131. OKONJO: I know, and that's why I said it first. Good night, Mr. President.
     오콘조: 알아요. 그래서 먼저 말씀드린 거예요. 안녕히 주무세요, 대통령님.
 
-132. FRANK: Danny, Aisha said you wanted me, but I'm seventy-one and I'm in Florida, so this better be good.
-    프랭크: 대니, 아이샤가 네가 날 찾는다더라. 근데 나 일흔하나에 플로리다에 있으니까, 좋은 일이어야 할 거야.
+132. FRANK: Danny, Aisha said you wanted me, but I'm seventy-two and I'm in Florida, so this better be good.
+    프랭크: 대니, 아이샤가 네가 날 찾는다더라. 근데 나 일흔둘에 플로리다에 있으니까, 좋은 일이어야 할 거야.
 
 133. DAN: Thirty people knew, and one talked. How would you find the one?
     댄: 서른 명이 알았고 한 명이 말했어요. 그 한 명을 어떻게 찾겠어요?
