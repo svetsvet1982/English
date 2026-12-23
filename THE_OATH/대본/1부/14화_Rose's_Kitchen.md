@@ -218,8 +218,8 @@
 068. DAN: Then tell me. I've got a whole stack of pots and nowhere to be.
     댄: 그럼 말해 줘. 냄비가 한가득이고 갈 데도 없어.
 
-069. ROSE: We weren't in this house yet. We were renting two rooms over the bakery on Thirty-First Street. Your father was twenty-five, and I was twenty-six, and we'd been married two years.
-    로즈: 그땐 이 집에 없었어. 31번가 빵집 위 방 두 칸에 세 들어 살았지. 네 아버지가 스물다섯, 내가 스물여섯. 결혼한 지 2년이었어.
+069. ROSE: We weren't in this house yet. We were renting two rooms over the bakery on Thirty-First Street. Your father was twenty-four, and I was twenty-five, and we'd been married two years.
+    로즈: 그땐 이 집에 없었어. 31번가 빵집 위 방 두 칸에 세 들어 살았지. 네 아버지가 스물넷, 내가 스물다섯. 결혼한 지 2년이었어.
 
 070. DAN: You were older than him, Ma?
     댄: 엄마가 아빠보다 나이가 많았어?
