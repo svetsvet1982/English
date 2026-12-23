@@ -7,7 +7,7 @@
 > - 배경: 브롱크스 그랜드 콩코스, 애버내시 센터 건물 1층 로비와 계단(오후 3시) → 3층 루스의 사무실, 난방 고장(오후 3시 15분~5시) → 건물 앞 인도, 해 질 녘(오후 5시 10분). 2026년 12월 2일 수요일, 첫 추위.
 > - 등장인물: Dan, Marisol(애버내시 센터 패럴리걸 11년차, 새 단역), Ruth Abernathy, Aisha(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "Is the heat on?" / "The heat is a concept.", "meet and confer", "notice a deposition", "opposing counsel", "Don't tell me.", "taint the evidence", "the one thing you control", "your own signature", "You'll be back in a year.", "Then do the one thing you can do."
+> - 이번 화의 핵심 표현: "Is the heat on?" / "The heat is a concept.", "meet and confer", "notice a deposition", "subpoena", "Don't tell me.", "tainted evidence", "stand behind something", "You'll be back in a year.", "Then do the one thing you can do."
 > - 복선/연결: 난방 개그 첫 등장(→2부 1화, 11부 6화) · 루스는 1989~1994년 Whitmore Crane 어소시에이트, 하워드가 지도 파트너 — 1993년 집주인 의뢰인의 수리 기록 조작 발견 → 하워드가 제출시킴 → 의뢰인 해임 → 루스 퇴사, 하워드 "1년이면 돌아올 거야"(→1부 17화, 11부 4화) · 하워드와 루스는 해마다 한 번 저녁 — 갈색 정장 이야기의 출처 · 루스가 1월 베스 캐로 증언 녹취 통지 예정 · 루스: 유출된 정보는 증거를 '오염'시킨다 · 댄: "확인서 초안 가져와"(→1부 16화)
 
 ---
@@ -17,7 +17,7 @@
 001. MARISOL: You must be Mr. Reardon, and I'm sorry, but the elevator's been broken since Labor Day. We had a sign, but the sign fell off, so now it's just broken without a sign.
     마리솔: 레이든 변호사님이시죠. 죄송한데 엘리베이터가 노동절부터 고장이에요. 안내문이 있었는데 떨어져서, 이제 안내문도 없이 그냥 고장이에요.
 
-002. DAN: That's fine, because I can walk, so what floor are you on?
+002. DAN: That's fine, I can walk. What floor are you on?
     댄: 괜찮아요. 걸어가면 되죠. 몇 층이에요?
 
 003. MARISOL: We're on the third, which is only three floors. But the second floor smells like the dentist's office, so hold your breath on the landing.
@@ -35,7 +35,7 @@
 007. MARISOL: It's a small office, so everybody does everything. Last week Ruth fixed the copier with a butter knife.
     마리솔: 작은 사무실이라 다들 다 해요. 지난주엔 루스가 버터나이프로 복사기를 고쳤어요.
 
-008. DAN: Is the heat on, because it's colder in here than it is outside?
+008. DAN: Is the heat on? It's colder in here than it is outside.
     댄: 난방 켜져 있어요? 여기가 밖보다 추운데요.
 
 009. MARISOL: The heat is a concept.
@@ -44,7 +44,7 @@
 010. DAN: A concept.
     댄: 개념.
 
-011. MARISOL: We know it exists, and we believe in it. We just haven't seen it since Monday, because the super says the boiler is "thinking about it."
+011. MARISOL: We know it exists, and we believe in it. We just haven't seen it since Monday. The super says the boiler is "thinking about it."
     마리솔: 존재한다는 건 알아요. 믿기도 하고요. 그냥 월요일 이후로 본 적이 없을 뿐이에요. 관리인 말로는 보일러가 "생각 중"이래요.
 
 012. DAN: How long have you worked here, if you don't mind me asking?
@@ -62,16 +62,16 @@
 016. DAN: Your office is in a building whose heat doesn't work, and you sue landlords whose heat doesn't work.
     댄: 난방이 안 되는 건물에 사무실이 있으면서, 난방 안 되는 집주인들을 고소하시는군요.
 
-017. MARISOL: It's called research. Okay, this is us, so watch the radiator, because it's not hot, but it bites. Ruth, the lawyer from Park Avenue is here!
+017. MARISOL: It's called research. Okay, this is us. Watch the radiator—it's not hot, but it bites. Ruth, the lawyer from Park Avenue is here!
     마리솔: 연구라고 하죠. 자, 여기예요. 라디에이터 조심하세요. 뜨겁진 않은데 물어요. 루스, 파크 애비뉴 변호사님 오셨어요!
 
-018. RUTH: I heard, and everybody on the Grand Concourse heard. Come in, Dan, but don't take your coat off. That's not an invitation to leave, it's medical advice.
+018. RUTH: I heard, and everybody on the Grand Concourse heard. Come in, Dan, but don't take your coat off. That's not an invitation to leave. It's medical advice.
     루스: 들었어. 그랜드 콩코스 전체가 들었을걸. 들어와, 댄. 코트 벗지 마. 나가라는 뜻이 아니라 의학적 조언이야.
 
 019. DAN: Thank you for seeing me, Ms. Abernathy, on such short notice.
     댄: 갑자기 연락드렸는데 만나 주셔서 감사합니다, 애버내시 변호사님.
 
-020. RUTH: Call me Ruth, because you've been calling me Ms. Abernathy for two months, and in this office, in this temperature, nobody has the energy for last names. Tea?
+020. RUTH: Call me Ruth. You've been calling me Ms. Abernathy for two months, and in this office, in this temperature, nobody has the energy for last names. Tea?
     루스: 루스라고 해. 두 달째 애버내시 변호사님이라고 부르잖아. 이 사무실에서, 이 온도에선 아무도 성으로 부를 기운이 없어. 차 마실래?
 
 021. DAN: Please.
@@ -83,7 +83,7 @@
 023. DAN: My mother has an understanding with a bucket under her roof.
     댄: 우리 엄마는 지붕 밑 양동이랑 서로 이해하는 사이예요.
 
-024. RUTH: Then your mother and I would get along. Sit, because that chair is the good chair. The other one has a spring that will introduce itself to you.
+024. RUTH: Then your mother and I would get along. Sit—that chair is the good chair. The other one has a spring that will introduce itself to you.
     루스: 그럼 너희 어머니랑 나랑 잘 맞겠다. 앉아. 그 의자가 좋은 의자야. 다른 건 용수철이 자기소개를 할 거야.
 
 025. DAN: Everyone in New York has a good chair, it turns out.
@@ -92,7 +92,7 @@
 026. RUTH: And everyone knows exactly who deserves it. So you called yesterday and said you wanted to meet and confer about the deposition calendar for January. You wanted to do it in person, in the Bronx.
     루스: 그리고 누가 거기 앉을 자격이 있는지 다들 정확히 알지. 그래서, 어제 전화해서 1월 증언 녹취 일정을 사전 협의하고 싶다고 했지. 직접. 브롱크스에서.
 
-027. DAN: Yes, because I thought it would be easier to do it face to face.
+027. DAN: Yes. I thought it would be easier to do it face to face.
     댄: 네. 직접 만나는 게 더 쉬울 것 같아서요.
 
 028. RUTH: Dan, I've been practicing for thirty-seven years. Nobody from a Park Avenue firm has ever come to this building to meet and confer about a calendar. They send an email. Then they send a second email complaining that I didn't answer the first one.
@@ -105,7 +105,7 @@
     루스: 자, 봤지. 춥지. 일정부터 하자. 그게 공식적인 이유니까. 근무 기록에 거짓말 쓰게 하고 싶진 않아.
 
 031. DAN: That's fair. We'd like to depose your other two named plaintiffs in early January, the Nowak and Mensah families.
-    댄: 맞아요. 1월 초에 나머지 대표 원고 두 분을 증언 녹취하고 싶어요. 노왁 가족과 멘사 가족이요.
+    댄: 맞아요. 1월 초에 나머지 대표 원고 두 분을 증언 녹취하고 싶어요. 노박 가족과 멘사 가족이요.
 
 032. RUTH: That's fine, on January sixth and seventh. But Mrs. Mensah only speaks Twi when she's upset, so you'll want an interpreter, just in case.
     루스: 좋아. 1월 6일하고 7일. 근데 멘사 부인은 속상하면 트위어만 써. 그러니 혹시 모르니 통역사를 부르는 게 좋을 거야.
@@ -120,7 +120,7 @@
     댄: 누구요? 예상한 사람은 이미 다 말씀하셨는데요.
 
 036. RUTH: It's Beth Carrow, the regional director for the Northeast.
-    루스: 베스 캐로우. 북동부 지역 책임자.
+    루스: 베스 캐로. 북동부 지역 책임자.
 
 037. DAN: She doesn't work for Castellan anymore, Ruth.
     댄: 그 사람 이제 Castellan에서 일 안 해요, 루스.
@@ -137,10 +137,10 @@
 041. DAN: I don't mean it that way, Ruth, I promise.
     댄: 그런 뜻 아니에요, 루스. 정말이에요.
 
-042. RUTH: I know you don't, and that's what's interesting. Drink your tea, because your hands are shaking, and I'd like to believe it's the cold.
+042. RUTH: I know you don't, and that's what's interesting. Drink your tea. Your hands are shaking, and I'd like to believe it's the cold.
     루스: 알아. 그래서 흥미로운 거야. 차 마셔. 손이 떨리네. 추워서라고 믿고 싶어.
 
-043. DAN: It's the cold, because your building is very good at being cold.
+043. DAN: It's the cold. Your building is very good at being cold.
     댄: 추워서예요. 이 건물은 추운 걸 아주 잘하네요.
 
 044. RUTH: Okay, the calendar is done, and that took four minutes. You have fifty-six minutes left, if you want them. After that, Marisol locks the front door and goes to yell at someone.
@@ -149,16 +149,16 @@
 045. DAN: Ruth, I can't tell you anything about my client or about the case. I want you to know that before we talk, because anything I say is—
     댄: 루스, 제 의뢰인이나 사건에 대해선 아무것도 말할 수 없어요. 얘기하기 전에 그걸 알아 두셨으면 해요. 제가 하는 말은 뭐든—
 
-046. RUTH: Stop, and don't tell me, because I mean it, Dan. Don't tell me anything.
+046. RUTH: Stop. Don't tell me—I mean it, Dan. Don't tell me anything.
     루스: 그만. 말하지 마. 진심이야, 댄. 아무것도 말하지 마.
 
 047. DAN: I wasn't going to tell you, Ruth.
     댄: 말하려던 거 아니었어요, 루스.
 
-048. RUTH: Good, because I want you to understand why. It's not only about your license. If you told me something you learned from your client, you'd lose your license, yes, but I'd lose too.
+048. RUTH: Good. I want you to understand why. It's not only about your license. If you told me something you learned from your client, you'd lose your license, yes, but I'd lose too.
     루스: 좋아. 왜 그런지 이해했으면 해서. 네 자격증 때문만은 아니야. 의뢰인한테서 알게 된 걸 나한테 말하면 넌 자격증을 잃겠지. 근데 나도 잃어.
 
-049. DAN: How would you lose, when you'd have whatever I told you?
+049. DAN: How would you lose? You'd have whatever I told you.
     댄: 어떻게 잃어요? 제가 말한 걸 갖게 되시는데.
 
 050. RUTH: If a defense lawyer leaks something to me, any evidence I get from it is tainted. A judge could throw it out. Castellan's next lawyers would spend a year saying my case grew out of your betrayal, and Carmen would wait another year.
@@ -242,7 +242,7 @@
 076. RUTH: He fired the firm and took his forty buildings to another firm. Howard lost the biggest client he'd ever brought in himself. He was thirty-five, and people said it would end his career.
     루스: 그 사람은 회사를 잘랐어. 건물 40채를 다른 회사로 가져갔지. 하워드는 자기가 직접 데려온 최대 고객을 잃었어. 서른다섯이었고, 사람들은 그걸로 경력 끝났다고 했지.
 
-077. DAN: It didn't, because he's been running the firm for as long as I've been there.
+077. DAN: It didn't. He's been running the firm for as long as I've been there.
     댄: 안 끝났죠. 제가 있는 동안 내내 회사를 운영하셨으니까요.
 
 078. RUTH: The next year, he was on the executive committee, the youngest in the firm's history. The other partners had made a decision. A man who would give up his biggest client rather than hide a document was the man they wanted running the place.
@@ -281,7 +281,7 @@
 089. DAN: So that's how you knew about the brown suit.
     댄: 그래서 갈색 정장을 아셨던 거군요.
 
-090. RUTH: That's how I knew about the brown suit, because he's mentioned you every December for fifteen years. He's proud of you, and I want you to know that, too.
+090. RUTH: That's how I knew about the brown suit. He's mentioned you every December for fifteen years. He's proud of you, and I want you to know that, too.
     루스: 그래서 갈색 정장을 알았지. 15년 동안 매년 12월마다 네 얘기를 했어. 널 자랑스러워해. 그것도 알아 뒀으면 해.
 
 091. DAN: Why are you telling me all of this, Ruth?
@@ -293,7 +293,7 @@
 093. DAN: Ruth, I don't know what to do.
     댄: 루스, 어떻게 해야 할지 모르겠어요.
 
-094. RUTH: Yes, you do, because you know exactly what to do. You came here because you wanted someone to say it out loud. You couldn't say it yourself, because then you'd have heard it.
+094. RUTH: Yes, you do. You know exactly what to do. You came here because you wanted someone to say it out loud. You couldn't say it yourself, since then you'd have heard it.
     루스: 알아. 넌 뭘 해야 할지 정확히 알아. 누가 소리 내서 말해 주길 바라서 온 거야. 네가 직접 말하면 그 말을 듣게 되니까 못 한 거고.
 
 095. DAN: People keep telling me that this month.
@@ -308,7 +308,7 @@
 098. RUTH: In every case, a lawyer controls almost nothing. The facts happened before you arrived. You don't control your client, or the judge, or the jury, or the other side.
     루스: 어떤 사건에서든 변호사가 통제하는 건 거의 없어. 사실은 네가 오기 전에 일어났어. 의뢰인도, 판사도, 배심원도, 상대방도 통제 못 해.
 
-099. DAN: That's true, because most days, I don't even control my own calendar.
+099. DAN: That's true. Most days, I don't even control my own calendar.
     댄: 맞아요. 대부분은 제 일정조차 통제 못 해요.
 
 100. RUTH: There's only one thing in any case that belongs to you completely, and that's your name, your signature. Every time you sign something, you're saying, "I, personally, stand behind this." Nobody can sign your name but you.
@@ -323,7 +323,7 @@
 103. DAN: 3.3.
     댄: 3.3.
 
-104. RUTH: I didn't say a number, you did, because I'm a careful woman.
+104. RUTH: I didn't say a number. You did, and I'm a careful woman.
     루스: 난 숫자 말 안 했어. 네가 했지. 난 조심스러운 여자야.
 
 105. DAN: Ruth, if I do what I think I have to do, I'll lose everything I've built for fifteen years.
@@ -335,25 +335,25 @@
 107. DAN: My wife says "come home" too, all the time.
     댄: 우리 아내도 늘 "집에 와"라고 해요.
 
-108. RUTH: She sounds like a smart woman, so is she a lawyer?
+108. RUTH: She sounds like a smart woman. Is she a lawyer?
     루스: 똑똑한 여자네. 변호사야?
 
 109. DAN: She's an ER doctor.
     댄: 응급실 의사예요.
 
-110. RUTH: Even better, because doctors know the difference between pain and damage, and lawyers almost never do.
+110. RUTH: Even better. Doctors know the difference between pain and damage, and lawyers almost never do.
     루스: 더 좋네. 의사들은 통증과 손상의 차이를 알거든. 변호사들은 거의 몰라.
 
 111. DAN: What's the difference? To a lawyer, they sound like the same thing.
     댄: 차이가 뭔데요? 변호사한텐 같은 말처럼 들려요.
 
-112. RUTH: Pain is what you feel when you do the hard thing, and damage is what happens to you when you don't. Pain goes away, but damage stays. Ask your wife, because she'll say it better.
+112. RUTH: Pain is what you feel when you do the hard thing, and damage is what happens to you when you don't. Pain goes away, but damage stays. Ask your wife. She'll say it better.
     루스: 통증은 어려운 일을 할 때 느끼는 거야. 손상은 안 할 때 생기는 거고. 통증은 사라지는데 손상은 남아. 아내한테 물어봐. 더 잘 말해 줄 거야.
 
 113. DAN: Can I ask you one more thing before I go?
     댄: 가기 전에 하나만 더 여쭤봐도 될까요?
 
-114. RUTH: You can ask, but I may not answer, because I'm cold and the tea's gone.
+114. RUTH: You can ask, but I may not answer. I'm cold, and the tea's gone.
     루스: 물어봐도 돼. 대답은 안 할 수도 있고. 춥고, 차도 다 떨어졌어.
 
 115. DAN: Do you ever regret leaving, with the money, the warm building, and Howard's very small food?
@@ -365,10 +365,10 @@
 117. DAN: Who's Gladys Moore? Is she one of your clients?
     댄: 글래디스 무어가 누구예요? 의뢰인 중 한 분이에요?
 
-118. RUTH: She's a tenant in a building on Walton Avenue whose landlord hides behind a company with no name. You'd like her, because she's tougher than both of us, and maybe someday you'll meet her.
+118. RUTH: She's a tenant in a building on Walton Avenue whose landlord hides behind a company with no name. You'd like her. She's tougher than both of us, and maybe someday you'll meet her.
     루스: 월턴 애비뉴 건물 세입자야. 집주인이 이름 없는 회사 뒤에 숨어 있지. 너도 좋아할 거야. 우리 둘보다 억세. 언젠가 만나게 될지도.
 
-119. DAN: Maybe, because I'm starting to think anything's possible this year.
+119. DAN: Maybe. I'm starting to think anything's possible this year.
     댄: 그럴지도요. 올해는 뭐든 가능할 것 같기 시작했어요.
 
 120. RUTH: Come on, I'll walk you down. Marisol locks the door at five, and if you're inside, she'll make you help with the copier.
@@ -380,31 +380,31 @@
 122. DAN: Not yet, but I think she fixed something of mine instead.
     댄: 아직요. 대신 루스가 제 걸 하나 고친 것 같아요.
 
-123. MARISOL: She does that, and it's annoying, so watch the dentist's floor.
+123. MARISOL: She does that, and it's annoying. Watch the dentist's floor.
     마리솔: 원래 그래요. 짜증 나죠. 치과 층 조심하세요.
 
-124. RUTH: It's dark already, at four-thirty in December. The Grand Concourse looks better at night, because you can't see what needs fixing.
-    루스: 벌써 어둡네. 12월 네 시 반인데. 그랜드 콩코스는 밤이 더 나아. 고칠 데가 안 보이거든.
+124. RUTH: It's dark already, and it's barely five. The Grand Concourse looks better at night, because you can't see what needs fixing.
+    루스: 벌써 어둡네. 이제 겨우 다섯 시인데. 그랜드 콩코스는 밤이 더 나아. 고칠 데가 안 보이거든.
 
-125. DAN: It looks like Paris, because somebody told me it was built to look like Paris.
+125. DAN: It looks like Paris. Somebody told me it was built to look like Paris.
     댄: 파리 같네요. 파리처럼 보이게 지어졌다고 누가 그랬어요.
 
 126. RUTH: It was, in 1909. But then everybody who could afford Paris moved to Westchester, and the rest of us stayed and kept the boulevard. Where's your car?
     루스: 맞아, 1909년에. 그러다 파리를 감당할 수 있는 사람들은 다 웨스트체스터로 이사 갔고, 나머지는 남아서 이 대로를 지켰지. 차는 어디 있어?
 
-127. DAN: I took the D train, because a car felt wrong today.
+127. DAN: I took the D train. A car felt wrong today.
     댄: D선 탔어요. 오늘은 차가 좀 아닌 것 같아서요.
 
 128. RUTH: That's a good instinct. Dan, I'm going to say one more thing, and then I'm going back upstairs to argue with a radiator.
     루스: 좋은 직감이야. 댄, 하나만 더 말할게. 그러고 위로 올라가서 라디에이터랑 싸울 거야.
 
-129. DAN: Okay, I'm listening, because I've been listening for an hour.
+129. DAN: Okay, I'm listening. I've been listening for an hour.
     댄: 네, 듣고 있어요. 한 시간째 듣고 있었어요.
 
 130. RUTH: Whatever is in your client's files, whatever you can't tell me, I'm going to find it anyway. Maybe it'll be in January, maybe in a deposition, maybe in a year. That's my job, and I'm good at it.
     루스: 네 의뢰인 파일에 뭐가 있든, 네가 나한테 말 못 하는 게 뭐든, 난 어쨌든 찾아낼 거야. 1월일 수도, 증언 녹취에서일 수도, 1년 뒤일 수도 있지. 그게 내 일이고, 난 잘하거든.
 
-131. DAN: I know you will, because I've watched you work for two months.
+131. DAN: I know you will. I've watched you work for two months.
     댄: 찾으시겠죠. 두 달 동안 일하시는 거 봤어요.
 
 132. RUTH: So the question isn't whether it comes out. It's who brings it out, and when, and whether you're standing on the right side of the door when it opens.
@@ -428,25 +428,25 @@
 138. RUTH: On the twenty-second, at the same restaurant, and he'll ask if I'm ready to come back. This year, I think I'll ask him the same question.
     루스: 22일. 같은 식당. 돌아올 준비가 됐냐고 묻겠지. 올해는 나도 같은 질문을 해 볼까 해.
 
-139. AISHA: Dan, I've been calling, so where are you? Bev said you went to the Bronx, and I told her that wasn't funny.
+139. AISHA: Dan, I've been calling. Where are you? Bev said you went to the Bronx, and I told her that wasn't funny.
     아이샤: 댄, 계속 전화했어요. 어디예요? 베브가 브롱크스 가셨다길래 안 웃기다고 했어요.
 
 140. DAN: I'm on the Grand Concourse, and it looks like Paris.
     댄: 그랜드 콩코스야. 파리 같아.
 
-141. AISHA: Are you okay, Dan, because you sound different tonight?
+141. AISHA: Are you okay, Dan? You sound different tonight.
     아이샤: 괜찮으세요, 댄? 오늘 밤 목소리가 달라요.
 
 142. DAN: I'm cold, but Aisha, I need you to do two things tonight.
     댄: 추워. 근데 아이샤, 오늘 밤에 두 가지 해 줘.
 
-143. AISHA: Okay, I've got my pad right here, so go ahead.
+143. AISHA: Okay, I've got my pad right here. Go ahead.
     아이샤: 네, 리걸 패드 여기 있어요. 말씀하세요.
 
 144. DAN: First, pull the certification for December eleventh, the draft Kessler's office sent over. I want to read every word on it, slowly, tomorrow morning.
     댄: 첫째, 12월 11일 확인서 꺼내 줘. 케슬러 사무실이 보낸 초안. 내일 아침에 한 단어도 빼지 않고 천천히 읽고 싶어.
 
-145. AISHA: Done, and I'll have it on your desk by eight, so what's the second thing?
+145. AISHA: Done. I'll have it on your desk by eight. What's the second thing?
     아이샤: 알겠어요. 여덟 시까지 책상에 둘게요. 두 번째는요?
 
 146. DAN: Draft a second version, a true one. It lists every document we're producing, including tabs one through five from Thursday's binder.
@@ -455,13 +455,13 @@
 147. AISHA: Dan, they haven't agreed to produce those documents yet.
     아이샤: 댄, 그쪽은 아직 그 문서들 제출하는 데 동의 안 했어요.
 
-148. DAN: I know, and that's why I need two versions, one I can sign, and one I can't.
+148. DAN: I know. That's why I need two versions: one I can sign, and one I can't.
     댄: 알아. 그래서 버전이 두 개 필요한 거야. 서명할 수 있는 거 하나, 못 하는 거 하나.
 
 149. AISHA: Which one are you going to sign?
     아이샤: 어느 걸 서명하실 거예요?
 
-150. DAN: The one with my name on it, Aisha, so let me say it plain. On December eleventh, my name only goes on the truth.
+150. DAN: The one with my name on it, Aisha. Let me say it plain: on December eleventh, my name only goes on the truth.
     댄: 내 이름이 들어가는 거, 아이샤. 쉽게 말할게. 12월 11일에, 내 이름은 진실 위에만 올라가.
 
 ---
