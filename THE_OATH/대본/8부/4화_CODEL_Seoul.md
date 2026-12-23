@@ -7,7 +7,7 @@
 > - 배경: 서울 용산 호텔 회의실(2033년 4월 10일 일 밤 10시, 도착 직후) → 외교부 청사 회의실, 한미 동맹 회담(4월 11일 월 오전 10시) → 전주 한옥마을 근처 할머니 집(4월 13일 수 정오) → 서울행 KTX(같은 날 밤 8시). 봄, 벚꽃 끝물.
 > - 등장인물: Dan, June, Hank Pruitt, Chairman Lionel Ashby, Senator Corinne Haldane, Ben(전화), Aisha(문자), Lee Da-eun(이다은, 주한 미국대사관 대표단 담당관, 새 단역), Foreign Minister Baek Seung-ho(백승호 외교부 장관, 가상, 새 단역), Kim Sun-rye(김순례, 준의 외할머니, 84, 새 단역)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "CODEL", "control officer", "the alliance", "cost-sharing", "Katchi kapshida (We go together)", "predictability", "jet lag", "Jal meokgesseumnida", "Halmeoni", "next time, without June"
+> - 이번 화의 핵심 표현: "control officer", "the alliance", "cost-sharing", "Katchi kapshida (We go together)", "predictability", "jet lag", "Jal meokgesseumnida", "Halmeoni", "half for it", "jeong"
 > - 복선/연결: 2화 애슈비의 초청·준 할머니 · 2부 4화 플러싱 '전주 만두집'·럭키 네일스 · 7부 5화 래커워너 철강(덤핑과 동맹국 철강 구분) · 5화 판문점·매캘리스터 장군 · 13부 3화 "Halmeoni"(통역 없는 대화)
 
 ---
@@ -29,7 +29,7 @@
 005. JUNE: We've been up twenty-six hours, and fourteen of them were on the plane. Seoul is thirteen hours ahead of Washington, so your body thinks it's nine in the morning yesterday.
     준: 26시간 깨어 있었고, 그중 14시간은 비행기였어요. 서울이 워싱턴보다 13시간 빨라서, 몸은 지금이 어제 아침 아홉 시인 줄 알아요.
 
-006. DAN: My body has never been to yesterday, so it doesn't know the way.
+006. DAN: My body has never been to yesterday. It doesn't know the way.
     댄: 내 몸은 어제에 가 본 적이 없어요. 길을 모른다고요.
 
 007. LEE: That's jet lag, sir. Don't sleep before ten, drink water, and walk outside in the morning, and do not, under any circumstances, take a nap at three.
@@ -62,20 +62,20 @@
 016. JUNE: That's not bad, but make it sound less like a question. You're not asking if I'm okay, you're telling me hello.
     준: 나쁘지 않아요. 근데 질문처럼 말고요. 제가 괜찮냐고 묻는 게 아니라 인사하는 거예요.
 
-017. HANK: Annyeonghaseyo. How was that, because I said it like Montana?
+017. HANK: Annyeonghaseyo. How was that? I said it the Montana way.
     행크: 안녕하세요. 어땠어? 몬태나식으로 해 봤는데.
 
 018. JUNE: You said it like a cowboy who's lost, but it was very sweet.
     준: 길 잃은 카우보이처럼 하셨어요. 그래도 아주 귀여웠어요.
 
-019. JUNE: The second one is "Gamsahamnida," which means a very polite thank you. The third one is for my grandmother, because before you eat, you say "Jal meokgesseumnida."
-    준: 두 번째는 "감사합니다"예요. 아주 공손한 고맙다는 말이에요. 세 번째는 할머니용인데, 먹기 전에 "잘 먹겠습니다"라고 하는 거예요.
+019. JUNE: The second one is "Gamsahamnida," which means a very polite thank you. The third one is for my grandmother: before you eat, you say "Jal meokgesseumnida."
+    준: 두 번째는 "감사합니다"예요. 아주 공손한 고맙다는 말이에요. 세 번째는 할머니용이에요. 먹기 전에 "잘 먹겠습니다"라고 하는 거예요.
 
 020. DAN: What does it mean exactly? I want to know what I'm promising.
     댄: 정확히 무슨 뜻이에요? 내가 뭘 약속하는 건지 알고 싶어요.
 
 021. JUNE: It means something like "I will eat well," and it's a thank-you to the person who cooked. If you say it to my grandmother, she'll cry, and then she'll feed you more.
-    준: "잘 먹겠습니다" 비슷한 뜻이에요. 요리한 사람한테 하는 감사 인사죠. 할머니한테 그렇게 하시면 우실 거예요. 그다음엔 더 먹이실 거고요.
+    준: 말 그대로 "잘 먹겠다"는 뜻인데, 요리한 사람한테 하는 감사 인사예요. 할머니한테 그렇게 하시면 우실 거예요. 그다음엔 더 먹이실 거고요.
 
 022. DAN: Jal mok-ge-sum-ni-da, did I get that right, or was it terrible?
     댄: 잘 먹-게-슴-니-다, 제대로 했어요, 아니면 엉망이었어요?
@@ -92,13 +92,13 @@
 026. DAN: Annyeonghaseyo, Minister, and that's about half of my Korean. I'm saving the other half for lunch.
     댄: 안녕하세요, 장관님. 그게 제 한국어의 절반쯤 됩니다. 나머지 절반은 점심 때 쓰려고 아껴 뒀어요.
 
-027. BAEK: Then you already speak more Korean than most of my American friends, so please sit down.
+027. BAEK: Then you already speak more Korean than most of my American friends. Please, sit down.
     백승호: 그럼 벌써 제 미국 친구들 대부분보다 한국어를 더 하시네요. 앉으시죠.
 
 028. ASHBY: Minister, thank you for seeing us. We're here to listen, which isn't what senators usually say, but I mean it this time.
     애슈비: 장관님, 만나 주셔서 감사합니다. 저희는 들으러 왔습니다. 상원의원들이 흔히 하는 말은 아니지만, 이번엔 진심입니다.
 
-029. BAEK: Then let me be direct, Mr. Chairman. Our alliance turns seventy this year, since it began in 1953, and it's the reason my country is what it is.
+029. BAEK: Then let me be direct, Mr. Chairman. Our alliance began in 1953 and turns seventy this year, and it's the reason my country is what it is.
     백승호: 그럼 솔직하게 말씀드리겠습니다, 위원장님. 우리 동맹은 1953년에 시작돼 올해로 70년이 됩니다. 우리나라가 지금의 모습인 건 그 덕분입니다.
 
 030. BAEK: About twenty-eight thousand American soldiers are here, and their motto is "Katchi kapshida," which means "We go together." We say it at dinners, and we mean it more than people think.
@@ -119,7 +119,7 @@
 035. HANK: Montana's gym is a barn with a pull-up bar, so I'll take your word for it.
     행크: 몬태나 헬스장은 턱걸이 봉 하나 달린 헛간이에요. 말씀 믿을게요.
 
-036. BAEK: Senator Pruitt, you're on the Armed Services Committee, so you'll see it on Thursday, and then you can decide about the gym.
+036. BAEK: Senator Pruitt, you're on the Armed Services Committee and will see it on Thursday. You can decide about the gym then.
     백승호: 프루잇 의원님은 군사위원회시죠. 목요일에 직접 보실 테니, 헬스장은 그때 판단하세요.
 
 037. DAN: Minister, can I ask something that isn't in the briefing book?
@@ -134,10 +134,10 @@
 040. ASHBY: Dan, that's a bit much for a first meeting.
     애슈비: 댄, 첫 만남에 그건 좀 지나치네요.
 
-041. BAEK: No, Mr. Chairman, it's a good question, a lawyer's question, so I'll answer it. The answer is predictability.
+041. BAEK: No, Mr. Chairman, it's a good question, a lawyer's question, and I'll answer it. The answer is predictability.
     백승호: 아닙니다, 위원장님. 좋은 질문입니다. 변호사다운 질문이죠. 답하겠습니다. 답은 예측 가능성입니다.
 
-042. DAN: Predictability means what, exactly, for a man from Queens?
+042. DAN: What does predictability mean, exactly, for a man from Queens?
     댄: 예측 가능성이 정확히 무슨 뜻이에요? 퀸즈 출신한테 쉽게요.
 
 043. BAEK: It means we can survive an American president we disagree with, but what we can't survive is an American promise that changes every four years. We plan in decades, Senator, while Washington plans in news cycles.
@@ -146,7 +146,7 @@
 044. DAN: So you need a promise that doesn't change, which is what the soldiers' motto is supposed to mean.
     댄: 그러니까 변하지 않는 약속이 필요하다는 거군요. 그 군인들 구호도 원래 그런 뜻이고요.
 
-045. BAEK: Exactly, because "We go together" only works if we know where we're going, and that we'll still be going there next year.
+045. BAEK: Exactly. "We go together" only works if we know where we're going, and that we'll still be going there next year.
     백승호: 바로 그겁니다. "같이 갑시다"는 우리가 어디로 가는지 알 때만 통합니다. 그리고 내년에도 거기로 가고 있을 거라는 걸 알 때요.
 
 046. DAN: I have one more question, about steel. My state makes steel in Buffalo and you make steel too, but some of my voters want tariffs on all foreign steel, including yours.
@@ -164,16 +164,16 @@
 050. HALDANE: We'd better stop him, Minister, or he'll ask you about cows next.
     핼데인: 이분 그만 말려야겠어요, 장관님. 안 그러면 다음엔 소 얘기 물을 거예요.
 
-051. BAEK: Please let him, Senator, because my grandfather had two cows in Gangwon Province, and both were named after American generals.
-    백승호: 물으시게 두세요, 의원님. 제 할아버지가 강원도에서 소 두 마리를 키우셨는데, 둘 다 미국 장군 이름을 붙이셨거든요.
+051. BAEK: Please let him, Senator. My grandfather had two cows in Gangwon Province, and both were named after American generals.
+    백승호: 물으시게 두세요, 의원님. 제 할아버지가 강원도에서 소 두 마리를 키우셨는데, 둘 다 미국 장군 이름을 붙이셨습니다.
 
 052. HANK: Now I really like this man, Minister.
     행크: 이제 이분 진짜 마음에 드네요, 장관님.
 
-053. LEE: Senator Reardon, here's a note before you leave: the Minister liked you. He said "predictability" to you, which he doesn't say to everyone, because he usually says "partnership."
+053. LEE: Senator Reardon, here's a note before you leave: the Minister liked you. He said "predictability" to you, which he doesn't say to everyone. He usually says "partnership."
     이다은: 레이든 의원님, 떠나시기 전에 하나만요. 장관님이 의원님을 마음에 들어 하셨어요. "예측 가능성"이라고 하셨잖아요. 아무한테나 안 하시는 말이에요. 보통은 "동반자 관계"라고 하시거든요.
 
-054. DAN: What's the difference, because they sound the same to me?
+054. DAN: What's the difference? They sound the same to me.
     댄: 무슨 차이예요? 제 귀엔 똑같이 들리는데요.
 
 055. LEE: "Partnership" is what you say to be polite, but "predictability" is what you say when you're worried, and he's worried, sir.
@@ -188,7 +188,7 @@
 058. JUNE: You can't, so she sent the same word nine times, which is Korean capital letters.
     준: 못 해요. 그래서 같은 단어를 아홉 번 보냈어요. 그게 한국식 대문자예요.
 
-059. HANK: I'm coming too, because I'm not a senator today. I'm just a man who wants lunch.
+059. HANK: I'm coming too. I'm not a senator today, just a man who wants lunch.
     행크: 나도 갈래. 오늘은 상원의원 아니야. 그냥 점심 먹고 싶은 남자지.
 
 060. JUNE: My grandmother will love you, because she loves anyone who eats, and that's her only rule. Here's the street, and it's that blue gate.
@@ -221,7 +221,7 @@
 069. HALMEONI: Montana? Ige mwoya, eodi itneun geoya?
     할머니: 몬태나? 이게 뭐야, 어디 있는 거야?
 
-070. JUNE: She's asking what Montana is, so I'm going to say it's a place with a lot of cows.
+070. JUNE: She's asking what Montana is. I'll tell her it's a place with a lot of cows.
     준: 몬태나가 뭐냐고 물으세요. 소가 많은 곳이라고 할게요.
 
 071. HALMEONI: So-ga mani itdago? Joa, geureom eolleun anja, anja, bap meogeo!
@@ -239,8 +239,8 @@
 075. JUNE: Those aren't really dishes, they're banchan, side dishes that come with everything. The real food hasn't even come yet, and that's bibimbap, which Jeonju is famous for.
     준: 그건 요리가 아니라 반찬이에요. 뭘 먹든 같이 나오는 곁들이 음식이요. 진짜 음식은 아직 안 나왔어요. 그게 비빔밥인데, 전주가 비빔밥으로 유명하거든요.
 
-076. DAN: Okay, here goes nothing, so everybody listen. Jal meokgesseumnida.
-    댄: 좋아요, 해 볼게요. 다들 들어요. 잘 먹겠습니다.
+076. DAN: Okay, here goes nothing. Everybody listen, because I'm only doing this once. Jal meokgesseumnida.
+    댄: 좋아요, 해 볼게요. 다들 들어요. 딱 한 번만 할 거예요. 잘 먹겠습니다.
 
 077. HALMEONI: Aigo, aigo, i saram-i jal meokgesseumnida-reul hane!
     할머니: 아이고, 아이고, 이 사람이 잘 먹겠습니다를 하네!
@@ -266,7 +266,7 @@
 084. JUNE: She says she's been here since 1971, and before that she lived three streets away. She ran a restaurant near the market for forty years, serving kongnamul gukbap, which is bean sprout soup.
     준: 1971년부터 여기 사셨대요. 그 전엔 세 블록 떨어진 데 사셨고요. 시장 근처에서 40년 동안 콩나물국밥집을 하셨어요. 콩나물국 말이에요.
 
-085. DAN: That's 1971, the same year the Athena Diner opened in Astoria, which is my diner.
+085. DAN: 1971? That's the same year the Athena Diner opened in Astoria, and that's my diner.
     댄: 1971년이요? 애스토리아에 아테나 다이너가 문 연 해예요. 내 단골 다이너요.
 
 086. JUNE: I'll tell her, and she'll ask if your diner is any good.
@@ -284,7 +284,7 @@
 090. HALMEONI: Hahaha, majo, majo, urido geurae, kkeumjjikhan ge baro jeong-iya!
     할머니: 하하하, 맞아, 맞아, 우리도 그래, 끔찍한 게 바로 정이야!
 
-091. JUNE: She says, "That's right, it's the same for us, because terrible is jeong." Jeong is hard to translate, but it's like love, only stickier, the love you have for things that drive you crazy.
+091. JUNE: She says, "That's right, it's the same for us. Terrible is jeong." Jeong is hard to translate, but it's like love, only stickier, the love you have for things that drive you crazy.
     준: "맞아. 우리도 그래. 끔찍한 게 정이야." 하세요. 정은 번역하기 어려워요. 사랑 같은데 더 끈적해요. 사람을 미치게 하는 것들에 대한 사랑이요.
 
 092. DAN: Jeong is the Athena Diner, and it's my whole family.
@@ -293,7 +293,7 @@
 093. HANK: That's also the United States Senate, if you ask me.
     행크: 내가 보기엔 미국 상원도 딱 그래.
 
-094. JUNE: Wait, she's saying something about my mother, so give me a second.
+094. JUNE: Wait, she's saying something about my mother. Give me a second.
     준: 잠깐만요, 우리 엄마 얘기를 하시네요. 잠깐만요.
 
 095. JUNE: She says my mother left for America in 2005 with my father and me, when I was eight. She went to Incheon to say goodbye, and she didn't cry at the airport, but she cried on the bus home.
@@ -302,10 +302,10 @@
 096. DAN: Ask her why she never came to visit, but only if she wants to answer.
     댄: 왜 한 번도 안 오셨는지 여쭤봐 줘요. 대답하고 싶으시면요.
 
-097. JUNE: She says, "Jeonju doesn't go to Flushing, because Flushing comes to Jeonju." Then she says she was afraid of the fourteen-hour flight, which is the real answer.
+097. JUNE: She says, "Jeonju doesn't go to Flushing. Flushing comes to Jeonju." Then she says she was afraid of the fourteen-hour flight, which is the real answer.
     준: "전주는 플러싱에 안 가. 플러싱이 전주에 오지." 하세요. 그러고는 14시간 비행이 무서웠다고 하세요. 그게 진짜 대답이에요.
 
-098. DAN: My mother has never been on a plane either, not once, because she says Astoria has everything.
+098. DAN: My mother has never been on a plane either, not once. She says Astoria has everything.
     댄: 우리 엄마도 비행기를 한 번도 안 타 봤어요. 애스토리아에 다 있다면서요.
 
 099. HALMEONI: Geureom ne eomma-neun jigeum eodi sara?
@@ -320,7 +320,7 @@
 102. HALMEONI: Geuchi, eomma-deul-eun an tteona, jasik-deul-i tteonaji.
     할머니: 그치, 엄마들은 안 떠나, 자식들이 떠나지.
 
-103. JUNE: She says, "Mothers don't leave, children leave." She's looking at me when she says it, because she's been saying it to me since I was eight.
+103. JUNE: She says, "Mothers don't leave, children leave." She's looking at me when she says it, since she's been saying it to me since I was eight.
     준: "엄마들은 안 떠나. 자식들이 떠나지." 하세요. 저를 보면서 하시는 말이에요. 제가 여덟 살 때부터 하신 말이거든요.
 
 104. HANK: Ask her about the war, if that's okay. My father fought in Korea in 1951, and he never talked about it, not once.
@@ -344,7 +344,7 @@
 110. DAN: Hank.
     댄: 행크.
 
-111. HANK: It's not him, because there were a thousand medics and a thousand rivers, and I know that. I just wanted to say it out loud once, in this house.
+111. HANK: It's not him. There were a thousand medics and a thousand rivers, and I know that. I just wanted to say it out loud once, in this house.
     행크: 그 사람 아니야. 위생병도 천 명, 강도 천 개였어. 나도 알아. 그냥 한 번쯤 이 집에서 소리 내서 말하고 싶었어.
 
 112. HALMEONI: Mwo-rae, wae ureo, eodi apa?
@@ -353,7 +353,7 @@
 113. JUNE: She's asking why the cowboy is crying at her table.
     준: 카우보이가 왜 자기 밥상에서 우냐고 물으세요.
 
-114. HANK: Tell her it's the kimchi, because it's very spicy.
+114. HANK: Tell her it's the kimchi, which is very spicy.
     행크: 김치 때문이라고 해 줘. 엄청 맵다고.
 
 115. JUNE: I told her the truth, and she just put more food on your plate. That's her answer to everything, whether it's grief, joy, or senators.
@@ -371,7 +371,7 @@
 119. DAN: Without you, and without a translator? I've only got about eleven words.
     댄: 준 없이요? 통역 없이요? 나 아는 단어가 열한 개쯤인데요.
 
-120. JUNE: That's what she said, because she says translators make everything polite. She doesn't want polite, she wants to hear the man.
+120. JUNE: That's what she said. She says translators make everything polite, and she doesn't want polite. She wants to hear the man.
     준: 할머니가 그렇게 말씀하셨어요. 통역은 모든 걸 예의 바르게 만든대요. 할머니는 예의 바른 거 말고 그 사람 목소리를 듣고 싶으시대요.
 
 121. DAN: Tell her yes, and tell her I'll learn, however long it takes.
@@ -383,14 +383,14 @@
 123. JUNE: She's asking, "Promise?" and she's holding up her little finger. In Korea you hook pinkies and then press your thumbs together, like a stamp.
     준: "약속?" 하고 새끼손가락을 내미세요. 한국에선 새끼손가락을 걸고 엄지를 맞대요. 도장처럼요.
 
-124. DAN: Yaksok, which makes it a promise with a stamp on it.
+124. DAN: Yaksok. So it's a promise with a stamp on it.
     댄: 약속. 도장 찍힌 약속이네요.
 
 125. HALMEONI: Joa, ije du beon meogeo, neoneun neomu mallasseo.
     할머니: 좋아, 이제 두 번 먹어, 너는 너무 말랐어.
 
-126. JUNE: She says, "Good, now eat twice, because you're skinny."
-    준: "좋아. 이제 두 번 먹어. 말랐어." 하세요.
+126. JUNE: She says, "Good, now eat twice. You're too skinny."
+    준: "좋아. 이제 두 번 먹어. 너무 말랐어." 하세요.
 
 127. DAN: I'm not skinny, and nobody has ever said I'm skinny.
     댄: 저 안 말랐어요. 저더러 말랐다고 한 사람은 한 명도 없어요.
@@ -398,7 +398,7 @@
 128. JUNE: In Jeonju everyone is skinny, like I told you, so eat.
     준: 전주에선 다 말랐다니까요. 말씀드렸잖아요. 드세요.
 
-129. HANK: I've had three bowls, so I'll never leave this house. I'm moving to Jeonju, and Jolene will understand.
+129. HANK: I've had three bowls, and I'm never leaving this house. I'm moving to Jeonju, and Jolene will understand.
     행크: 세 그릇 먹었어. 이 집에서 절대 안 나갈래. 전주로 이사 올 거야. 졸린은 이해해 줄 거야.
 
 130. DAN: You fell asleep on the train with your mouth open for an hour.
@@ -422,7 +422,7 @@
 136. DAN: June.
     댄: 준.
 
-137. JUNE: Don't make it weird, because that's Sam's rule. I'm just saying it out loud once, like Hank did.
+137. JUNE: Don't make it weird. That's Sam's rule. I'm just saying it out loud once, like Hank did.
     준: 이상하게 만들지 마세요. 샘의 규칙이에요. 그냥 한 번 소리 내서 말하는 거예요. 행크처럼요.
 
 138. DAN: I'll learn, June, even though I don't know how yet. Maybe I'll do one word a day on the yellow pad.
@@ -434,7 +434,7 @@
 140. HANK: What was the word she said at the end, at the gate, before we left?
     행크: 우리 떠나기 전에 대문 앞에서 마지막에 하신 말이 뭐였어?
 
-141. JUNE: It was "jeong," because she said, "Now you have jeong." It's sticky love that you can't get rid of, which is the bad news.
+141. JUNE: It was about jeong. She said, "Now you have jeong." It's sticky love that you can't get rid of, which is the bad news.
     준: "정"이에요. "이제 정이 들었네" 하셨어요. 떼어 낼 수 없는 끈적한 사랑이요. 그게 나쁜 소식이죠.
 
 142. JUNE: Okay, Ben texted, and then Aisha, and then Ben again, in that order.
