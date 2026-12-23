@@ -17,7 +17,7 @@
 001. YVONNE: Seven hundred and fifty thousand dollars — I read it four times, and it doesn't change.
     이본: 75만 달러. 네 번 읽었어요. 안 바뀌네요.
 
-002. DAN: It doesn't change, because that's what the city is offering. But you have to read the whole page, not just the number, Mrs. Hayes.
+002. DAN: It won't change. That's what the city is offering. But you have to read the whole page, not just the number, Mrs. Hayes.
     댄: 안 바뀌어요. 그게 시의 제안이에요. 근데 헤이스 부인, 숫자만 말고 페이지 전체를 읽으셔야 해요.
 
 003. YVONNE: I read the whole page, including paragraph six, and they want us to be quiet forever.
@@ -41,10 +41,10 @@
 009. DAN: Under this agreement, you couldn't say it publicly, post it, or say it in an interview, but you could say it to your mother in this kitchen.
     댄: 이 계약대로면 공개적으로 못 해. 올리지도 못하고 인터뷰에서도 못 해. 이 부엌에서 엄마한테는 할 수 있지만.
 
-010. YVONNE: I'll be honest, because seven hundred fifty thousand is more than I'll make in twenty years, and my knees are going.
+010. YVONNE: I'll be honest. Seven hundred and fifty thousand is more than I'll make in twenty years, and my knees are going.
     이본: 솔직히 말할게요. 75만 달러는 제가 20년 동안 버는 것보다 많아요. 무릎도 나가고 있고요.
 
-011. DAN: I know, Mrs. Hayes, and that's real, and it matters, so nobody should pretend it doesn't.
+011. DAN: I know, Mrs. Hayes. That's real, and it matters. Nobody should pretend it doesn't.
     댄: 알아요, 헤이스 부인. 그건 진짜고 중요해요. 아무도 아닌 척하면 안 돼요.
 
 012. YVONNE: I've been lifting old men out of bathtubs since I was twenty-four. My kids could go to college without loans. Brianna wouldn't have to work two jobs.
@@ -68,8 +68,8 @@
 018. DAN: I'll give you facts first. Then you can ask me for my opinion, and I'll give it. But you have to promise me you'll decide for yourselves.
     댄: 먼저 사실을 말해 줄게. 그다음 내 의견을 물으면 말해 줄게. 근데 너희가 스스로 결정하겠다고 약속해야 해.
 
-019. YVONNE: We promise, so please give us the facts first.
-    이본: 약속할게요. 그러니 사실부터 먼저 말해 줘요.
+019. YVONNE: We promise. Give us the facts first.
+    이본: 약속할게요. 사실부터 먼저 말해 줘요.
 
 020. DAN: The first fact is that Darnell is seventeen, so any settlement for a minor has to be approved by the judge, and the money goes into a protected account until he turns eighteen.
     댄: 첫 번째 사실. 대널은 열일곱이에요. 미성년자 합의는 판사 승인을 받아야 하고, 돈은 열여덟이 될 때까지 보호 계좌에 들어가요.
@@ -81,7 +81,7 @@
     아이샤: 그럼 오래 안 남았네요. 근데 판사는 6항을 포함해서 합의 전체를 볼 거예요. 판사들은 미성년자에 관심이 많아요.
 
 023. DAN: The second fact is that if you say no, the case goes forward with more depositions, Officer Coyle and Officer Duffy, and then maybe a trial in 2028, or maybe later.
-    댄: 두 번째 사실. 거절하면 사건은 계속 가요. 증언 녹취가 더 있고요, 코일 경관, 더피 경관. 그다음엔 아마 재판, 2028년에, 아니면 더 늦게요.
+    댄: 두 번째 사실. 거절하면 사건은 계속 가요. 증언 녹취가 더 있고요, 코일 순경, 더피 순경. 그다음엔 아마 재판, 2028년에, 아니면 더 늦게요.
 
 024. YVONNE: 2028? He'll be in college by then, maybe a sophomore.
     이본: 2028년이요? 그땐 대학 다니고 있겠네요. 2학년쯤.
@@ -101,14 +101,14 @@
 029. DARNELL: Who would want it that quiet?
     대널: 누가 그렇게까지 조용히 하고 싶어 하는데요?
 
-030. AISHA: We don't know yet, but we're finding out, so give us two days.
+030. AISHA: We don't know yet, but we're finding out. Give us two days.
     아이샤: 아직 몰라요. 알아보는 중이에요. 이틀만 주세요.
 
-031. YVONNE: Okay, those are the facts, so now give us your opinion, as a lawyer and as a father.
+031. YVONNE: Okay, those are the facts. Now give us your opinion, as a lawyer and as a father.
     이본: 좋아요, 사실은 들었어요. 이제 의견을 말해 줘요. 변호사로서, 그리고 아버지로서.
 
-032. DAN: As a lawyer, it's a good number. It's a fair offer for the money. If the only question were money, I'd tell you to think very hard about saying no.
-    댄: 변호사로서, 좋은 액수예요. 돈만 놓고 보면 공정한 제안이에요. 돈만이 문제라면 거절하는 건 아주 신중하게 생각해 보시라고 하겠어요.
+032. DAN: As a lawyer, I'd say it's a good number and a fair offer. If the only question were money, I'd tell you to think very hard about saying no.
+    댄: 변호사로서는 좋은 액수고 공정한 제안이에요. 돈만이 문제라면 거절하는 건 아주 신중하게 생각해 보시라고 하겠어요.
 
 033. YVONNE: And what would you tell us as a father?
     이본: 그럼 아버지로서는 뭐라고 하실 거예요?
@@ -125,13 +125,13 @@
 037. DARNELL: I don't know, and I need to think. Can I think, Mom?
     대널: 모르겠어요. 생각 좀 해야겠어요. 생각해도 돼, 엄마?
 
-038. YVONNE: We all need to think, so how long do we have, Mr. Reardon?
+038. YVONNE: We all need to think. How long do we have, Mr. Reardon?
     이본: 우리 다 생각해야 돼. 레이든 씨, 시간이 얼마나 있어요?
 
 039. DAN: The offer's open until Wednesday at five, so talk to each other, and not the internet.
     댄: 제안은 수요일 5시까지 유효해요. 서로 얘기하세요. 인터넷 말고요.
 
-040. BRIANNA: It's too late, because my cousin already posted that we settled, with no number, and I yelled at her.
+040. BRIANNA: It's too late. My cousin already posted that we settled, with no number, and I yelled at her.
     브리아나: 이미 늦었어요. 사촌이 벌써 합의했다고 올렸어요. 금액은 없이요. 제가 소리 질렀어요.
 
 041. YVONNE: That's my sister's girl. She posts what she eats for breakfast.
@@ -155,7 +155,7 @@
 047. RUTH: Seven hundred and fifty thousand, with a gag. What did the family say?
     루스: 재갈 물린 75만 달러. 가족은 뭐래?
 
-048. DAN: They didn't say anything yet, because they're thinking. The mother wants the money, the son wants his sentence, and the sister wants everybody to stop fighting.
+048. DAN: They haven't said anything yet. They're thinking. The mother wants the money, the son wants his sentence, and the sister wants everybody to stop fighting.
     댄: 아직 아무 말 없어요. 생각 중이에요. 어머니는 돈을 원하고, 아들은 자기 문장을 원하고, 누나는 다들 그만 싸우길 원해요.
 
 049. RUTH: Every family is that family. Aisha, why is the city asking for silence now?
@@ -185,7 +185,7 @@
 057. JUNE: Can I tell you something else about the video? It's not just views anymore.
     준: 영상에 대해 하나 더 말해도 돼요? 이제 조회수만의 문제가 아니에요.
 
-058. RUTH: Go ahead, June, because we're all listening.
+058. RUTH: Go ahead, June. We're all listening.
     루스: 말해 봐, 준. 다들 듣고 있어.
 
 059. JUNE: Two hundred and forty messages from other families. New York, Chicago, Phoenix. "My son was stopped too." They're sending their own videos.
@@ -206,13 +206,13 @@
 064. RUTH: You always do, Frank.
     루스: 넌 늘 하잖아, 프랭크.
 
-065. FRANK: An NDA in a case like this doesn't protect the kid, it protects Coyle, because if nobody can talk, Coyle stays in plainclothes somewhere else, with a different kid.
+065. FRANK: An NDA in a case like this doesn't protect the kid. It protects Coyle, because if nobody can talk, Coyle stays in plainclothes somewhere else, with a different kid.
     프랭크: 이런 사건에서 NDA는 애를 보호하는 게 아니야. 코일을 보호하지. 아무도 말 못 하면 코일은 다른 데서 사복 근무 계속해. 다른 애한테.
 
-066. DAN: But it's still their choice, Frank, not ours, and the mother needs the money. That's not a weakness, it's a fact.
+066. DAN: But it's still their choice, Frank, not ours, and the mother needs the money. That's not a weakness. It's a fact.
     댄: 그래도 그 사람들 선택이에요, 프랭크. 우리 게 아니라. 어머니는 돈이 필요해요. 그건 약점이 아니라 사실이에요.
 
-067. RUTH: Dan's right, because we don't get to spend Darnell's sentence for him, but we can make sure he knows what it's worth.
+067. RUTH: Dan's right. We don't get to spend Darnell's sentence for him, but we can make sure he knows what it's worth.
     루스: 댄 말이 맞아. 대널의 문장을 우리가 대신 써 버릴 순 없어. 하지만 그게 얼마나 가치 있는지는 알게 해 줄 수 있지.
 
 068. AISHA: What if there's a third option? Not silence, and not a trial in 2028?
@@ -224,7 +224,7 @@
 070. AISHA: Less money and no paragraph six, but also something Darnell asked for in February: an answer.
     아이샤: 돈은 적게, 6항은 없이. 그리고 하나 더. 대널이 2월에 요구했던 거요. 대답.
 
-071. RUTH: The city won't apologize, because they never apologize, and it's practically a religion at the Law Department.
+071. RUTH: The city won't apologize. It never apologizes. At the Law Department, that's practically a religion.
     루스: 시는 사과 안 해. 절대 사과 안 하지. 법무국에선 거의 종교야.
 
 072. AISHA: It wouldn't be an apology, but an acknowledgment, one sentence, something like, "The City acknowledges that Mr. Hayes had every right to ask why he was being stopped."
@@ -278,8 +278,8 @@
 088. DARNELL: The city would say that, on paper?
     대널: 시가 그렇게 말한다고요? 서면으로?
 
-089. DAN: Maybe, because they need the video gone before a hearing in July, and they won't get that. But they might want this whole thing to end quickly, and that gives you power.
-    댄: 아마도요. 7월 청문회 전에 영상을 없애고 싶어 하는데, 그건 못 얻을 거예요. 그래도 이 일 전체를 빨리 끝내고 싶어 할 수 있어요. 그게 여러분 힘이에요.
+089. DAN: Maybe. They wanted the video gone before a hearing in July, and they won't get that. But they might want this whole thing to end quickly, and that gives you power.
+    댄: 아마도요. 7월 청문회 전에 영상을 없애고 싶어 했는데, 그건 못 얻을 거예요. 그래도 이 일 전체를 빨리 끝내고 싶어 할 수 있어요. 그게 여러분 힘이에요.
 
 090. YVONNE: And how much less money are we talking about?
     이본: 그럼 돈은 얼마나 적게 얘기하는 거예요?
@@ -293,13 +293,13 @@
 093. BRIANNA: Mom, are you sure? That's two hundred and fifty thousand dollars less.
     브리아나: 엄마, 진짜야? 25만 달러나 적은 거야.
 
-094. YVONNE: I'm sure, because two hundred and fifty thousand for his sentence is a good price.
+094. YVONNE: I'm sure. Two hundred and fifty thousand for his sentence is a good price.
     이본: 확실해. 그 애 문장에 25만 달러. 좋은 가격이야.
 
 095. DARNELL: Call them now, Mr. Reardon, before I change my mind.
     대널: 지금 전화해 주세요, 레이든 씨. 제 마음 바뀌기 전에.
 
-096. DAN: Are you all agreed? I need to hear it from each of you, so Mrs. Hayes?
+096. DAN: Are you all agreed? I need to hear it from each of you. Mrs. Hayes?
     댄: 다들 동의하세요? 한 분씩 직접 들어야 해요. 헤이스 부인?
 
 097. YVONNE: Yes.
@@ -329,7 +329,7 @@
 105. BRODY: Five hundred? You're asking for less money? Dan, are you feeling okay?
     브로디: 50만이요? 돈을 적게 달라고요? 댄, 괜찮아요?
 
-106. DAN: We're asking for less money and one sentence. In writing, signed by the Law Department. "The City acknowledges that Darnell Hayes had every right to ask why he was being stopped."
+106. DAN: We're asking for less money and one sentence, in writing, signed by the Law Department: "The City acknowledges that Darnell Hayes had every right to ask why he was being stopped."
     댄: 돈은 덜, 그리고 문장 하나. 서면으로, 법무국 서명으로. "시는 대널 헤이스가 왜 검문당하는지 물을 권리가 충분히 있었음을 인정한다."
 
 107. BRODY: Dan, the city doesn't admit—
@@ -359,17 +359,17 @@
 115. BRODY: Give me an hour to talk to my boss.
     브로디: 상사랑 얘기할 시간 한 시간만 줘요.
 
-116. YVONNE: An hour, okay, so I'm going to go make some coffee.
+116. YVONNE: An hour. Okay, I'm going to go make some coffee.
     이본: 한 시간. 알았어요. 커피 좀 내리러 갈게요.
 
-117. BRIANNA: You make coffee when you're nervous, just like Tasha.
-    브리아나: 엄마는 긴장하면 커피 내리잖아. 타샤처럼.
+117. BRIANNA: You make coffee when you're nervous, Mom. You always have.
+    브리아나: 엄마는 긴장하면 커피 내리잖아. 늘 그랬어.
 
-118. DAN: Wait a second, who told you about Tasha?
-    댄: 잠깐만요, 타샤 얘긴 누가 해 줬어요?
+118. DAN: Funny, I know a woman in Parkchester who does the exact same thing.
+    댄: 재밌네요. 파크체스터에도 똑같이 그러는 분이 있는데.
 
-119. BRIANNA: Nobody. I just know a lot of women who make coffee when they're nervous. It's a Bronx thing.
-    브리아나: 아무도요. 그냥 긴장하면 커피 만드는 여자들을 많이 알아요. 브롱크스 특징이에요.
+119. BRIANNA: Every woman I know makes coffee when she's nervous. It's a Bronx thing.
+    브리아나: 제가 아는 여자들은 다 긴장하면 커피 만들어요. 브롱크스 특징이에요.
 
 120. DARNELL: Mr. Reardon, if they say no, are you going to be mad that we turned down seven fifty?
     대널: 레이든 씨, 거절당하면 화나실 거예요? 우리가 75만을 거절해서요?
@@ -383,7 +383,7 @@
 123. DAN: My boss told me not to let my face choose for you. So I've been trying very hard not to have a face for two hours.
     댄: 우리 상사가 내 표정이 너희 대신 고르게 하지 말라고 했거든. 그래서 두 시간째 표정 없으려고 엄청 애쓰는 중이야.
 
-124. DARNELL: It's not working, because you look happy.
+124. DARNELL: It's not working. You look happy.
     대널: 안 되고 있어요. 행복해 보여요.
 
 125. YVONNE: Your phone's ringing, and it's been forty-one minutes.
@@ -425,20 +425,20 @@
 137. DARNELL: Mr. Reardon, can I tell you something? When I said yes tonight, I was scared. Two hundred fifty thousand is a lot of money. My mom's knees are real.
     대널: 레이든 변호사님, 하나 말해도 돼요? 오늘 밤 네라고 할 때 무서웠어요. 25만 달러는 큰돈이잖아요. 엄마 무릎은 진짜고요.
 
-138. DAN: I know, and it was a real cost, so don't let anybody tell you it wasn't.
+138. DAN: I know. It was a real cost, and don't let anybody tell you it wasn't.
     댄: 알아. 진짜 대가였어. 아니라고 하는 사람 있으면 듣지 마.
 
 139. DARNELL: But that girl, the six-year-old: if she gets stopped someday and she asks why, I want her to know somebody asked first and didn't stop.
     대널: 근데 그 여자애, 여섯 살짜리요. 언젠가 걔가 정지당해서 왜냐고 물으면, 누군가 먼저 물었고 멈추지 않았다는 걸 알았으면 좋겠어요.
 
-140. DAN: She'll know, because it's on a wall now.
+140. DAN: She'll know. It's on a wall now.
     댄: 알 거야. 이제 벽에 있잖아.
 
 141. DARNELL: What happens to the money before August thirtieth?
     대널: 8월 30일 전까진 돈은 어떻게 돼요?
 
-142. DAN: The judge puts it in a protected account. On your eighteenth birthday, it's yours. Your mother wants a chunk for Lehman. For both of you.
-    댄: 판사가 보호 계좌에 넣어. 열여덟 번째 생일에 네 거가 되고. 어머니는 리먼 대학 학비로 일부 떼어 두길 원하셔. 너희 둘 다.
+142. DAN: The judge puts it in a protected account. On your eighteenth birthday, it's yours. Your mother wants a chunk for Lehman, for both of you.
+    댄: 판사가 보호 계좌에 넣어. 열여덟 번째 생일에 네 거가 되고. 어머니는 너희 둘 리먼 대학 학비로 일부 떼어 두길 원하셔.
 
 143. DARNELL: And a new mattress for her. With the special back thing. She's been sleeping on that mattress since I was born.
     대널: 그리고 엄마 새 매트리스요. 허리 잡아 주는 특수한 거. 제가 태어날 때부터 그 매트리스에서 주무셨어요.
@@ -449,13 +449,13 @@
 145. DARNELL: Mr. Reardon, thank you for not choosing for us.
     대널: 레이든 씨, 우리 대신 고르지 않아 주셔서 고마워요.
 
-146. DAN: Thank you for choosing, because that's the hard part, and I just talked.
+146. DAN: Thank you for choosing. That's the hard part. I just talked.
     댄: 골라 줘서 고마워. 그게 어려운 부분이야. 난 말만 했어.
 
 147. DARNELL: You talked better than you did on TV.
     대널: TV에서보다 말 잘하셨어요.
 
-148. DAN: Everybody keeps saying that. That's my phone again, and it's Frank. Frank, it's nine at night.
+148. DAN: Everybody keeps saying that. There's my phone again, and it's Frank. Frank, it's nine at night.
     댄: 다들 그 말 하네. 또 전화다. 프랭크야. 프랭크, 밤 9시예요.
 
 149. FRANK: I know what time it is, kid. I've been sitting in a car on Third Avenue since noon. I found M. Ostrander.
@@ -476,7 +476,7 @@
 - **That's the tell.** — 그게 '텔'이야(무심코 드러난 약점) / (053)
 - **leverage** — 지렛대, 협상력 / (056)
 - **a gag (gag order)** — 재갈, 함구 조건 / (047, 085)
-- **counteroffer** — 역제안 / (068, 102)
+- **counteroffer** — 역제안 / (085, 102)
 - **acknowledgment vs. admission of liability** — 인정(사실·권리) vs. 책임 인정 / (072, 074, 108)
 - **non-disparagement** — 비방 금지 조항 / (104)
 - **letterhead** — 공식 서한지 / (128, 132)
