@@ -4,10 +4,10 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 12부 15화 · 서사 기능: 엘레나의 화 — 영부인이 아니라 의사로 보낸 밤, '손으로' 버틴 응급실
-> - 배경: 엘름허스트 병원 응급실(2038년 1월 19일 화 저녁 7시) → 같은 병원 지하 발전기실 앞과 원장실(밤 11시 20분) → 중환자실, 발전기가 멈춘 4분(1월 20일 수 새벽 1시 40분~2시 31분) → 응급실 주차장(새벽 5시 50분). 한겨울.
+> - 배경: 엘름허스트 병원 응급실(2038년 1월 19일 화 저녁 7시) → 같은 병원 지하 발전기실 앞과 원장실(밤 11시 20분) → 중환자실, 발전기가 멈춘 51분(1월 20일 수 새벽 1시 40분~2시 31분) → 응급실 주차장(새벽 5시 50분). 한겨울.
 > - 등장인물: Elena, Yolanda Pierce(엘름허스트 응급실 야간 수간호사), Agent Marcus Webb(영부인 경호 담당, 새 단역), Dr. Raymond Osei(엘름허스트 병원장, 새 단역), Tomás Rivera(일산화탄소 중독 환자의 아버지, 새 단역), Dan(전화·마지막 장면), FEMA Administrator Rosa Delgado(전화), Kevin(전화), Nicky, Agent Dana Whitfield, Aisha(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "triage", "carbon monoxide poisoning", "frostbite", "a charge nurse", "a backup generator", "a transfer switch", "on battery", "bag a patient", "evacuate the ICU", "the nurse-to-patient ratio", "I'm not asking permission.", "Come home."
+> - 이번 화의 핵심 표현: "triage", "carbon monoxide poisoning", "frostbite", "a charge nurse", "a backup generator", "Come work one night in January.", "on battery", "bag a patient", "evacuate the ICU", "the nurse-to-patient ratio", "I'm not asking permission.", "Come home."
 > - 복선/연결: 14화 엘레나의 전화·연료 트럭 · 11부 3화 엘레나의 마지막 야간 근무와 간호사 넷("우리가 확인하겠다") · 11부 7화·18화 간호사 규칙 의견 수렴 · 8부 11화 욜란다 피어스 · 13화 '손으로' 복구 · 16화 공격 주체 규명
 
 ---
@@ -17,20 +17,20 @@
 001. YOLANDA: Dr. Reardon, you came back, even though they said you'd never be allowed in an ER again.
     욜란다: 레이든 박사님, 돌아오셨네요. 다시는 응급실에 못 들어오실 거라던데요.
 
-002. ELENA: They were wrong, Yolanda, so tell me everything you have.
+002. ELENA: They were wrong, Yolanda. Tell me everything you've got.
     엘레나: 틀렸네, 욜란다. 뭐가 있는지 전부 말해 줘.
 
 003. YOLANDA: Here's everything: forty-one patients in a department built for twenty-eight, with six cold injuries, four carbon monoxide, and one heart attack. And two of our doctors are stuck in Brooklyn.
     욜란다: 전부 말씀드릴게요. 스물여덟 명용으로 지은 응급실에 환자 마흔하나예요. 한랭 손상 여섯, 일산화탄소 넷, 심장마비 하나. 그리고 의사 둘은 브루클린에 갇혀 있어요.
 
-004. ELENA: We'll take the carbon monoxide first, so who is it?
+004. ELENA: We'll take the carbon monoxide first. Who is it?
     엘레나: 일산화탄소부터 보자. 누구야?
 
 005. YOLANDA: A family from Corona. Father, mother, two kids. They used the oven for heat with the windows shut. The little girl is the worst. She's seven.
     욜란다: 코로나에서 온 가족이요. 아빠, 엄마, 아이 둘. 창문 닫고 오븐으로 난방했대요. 막내딸이 제일 심해요. 일곱 살이에요.
 
-006. WEBB: Ma'am, Dr. Reardon, I have to say this for the record: you cannot treat patients, because you're the First Lady.
-    웹: 여사님, 레이든 박사님, 기록을 위해 이 말씀은 드려야 합니다. 영부인이시니까 환자를 치료하시면 안 됩니다.
+006. WEBB: Ma'am, Dr. Reardon, I have to say this for the record: as the First Lady, you cannot treat patients.
+    웹: 여사님, 레이든 박사님, 기록을 위해 이 말씀은 드려야 합니다. 영부인으로서 환자를 치료하시면 안 됩니다.
 
 007. ELENA: Agent Webb, I'm also a licensed emergency physician in the State of New York, and I checked this morning that it's valid until 2039.
     엘레나: 웹 요원, 난 뉴욕주 응급의학과 면허를 가진 의사이기도 해요. 오늘 아침에 확인했는데 2039년까지 유효해요.
@@ -38,7 +38,7 @@
 008. WEBB: Ma'am, the protocol—
     웹: 여사님, 규정이—
 
-009. ELENA: Write it down, and then stand by the door, because you're very good at standing by doors. Tonight, that's the most useful thing you can do.
+009. ELENA: Write it down, and then stand by the door. You're very good at standing by doors, and tonight that's the most useful thing you can do.
     엘레나: 적어 두고, 문 옆에 서 있어요. 문 옆에 서 있는 거 아주 잘하잖아요. 오늘 밤엔 그게 당신이 할 수 있는 제일 쓸모 있는 일이에요.
 
 010. YOLANDA: She's been like this since 2015, Agent Webb, so don't take it personally.
@@ -56,19 +56,19 @@
 014. ELENA: Hi, Lucía, sweetheart, I'm Dr. Elena. This mask has oxygen in it, and it smells funny, but it's going to make your headache go away.
     엘레나: 안녕, 루시아, 아가. 난 엘레나 선생님이야. 이 마스크엔 산소가 들어 있는데, 냄새는 좀 이상해도 머리 아픈 게 없어질 거야.
 
-015. RIVERA: Doctor, is she going to be okay? It's my fault, because I turned on the oven, and I didn't know. It was so cold, and the kids were crying.
+015. RIVERA: Doctor, is she going to be okay? It's my fault. I turned on the oven, and I didn't know. It was so cold, and the kids were crying.
     리베라: 선생님, 괜찮을까요? 제 잘못이에요. 제가 오븐을 켰는데 몰랐어요. 너무 추웠고, 애들이 울었어요.
 
-016. ELENA: Mr. Rivera, look at me. You were trying to keep your children warm, which isn't a crime, it's being a father. Carbon monoxide has no smell, so you couldn't have known.
+016. ELENA: Mr. Rivera, look at me. You were trying to keep your children warm. That isn't a crime; that's being a father. Carbon monoxide has no smell, so you couldn't have known.
     엘레나: 리베라 씨, 저 보세요. 아이들을 따뜻하게 해 주려고 하신 거잖아요. 그건 범죄가 아니라 아빠인 거죠. 일산화탄소는 냄새가 없어서 아실 수가 없었어요.
 
 017. RIVERA: Will she be okay?
     리베라: 괜찮을까요?
 
-018. ELENA: Her levels are coming down, and she's talking. She told the nurse her favorite color is purple, which is a good sign, so sit with her and hold her hand.
+018. ELENA: Her levels are coming down, and she's talking. She told the nurse her favorite color is purple, which is a good sign. Sit with her and hold her hand.
     엘레나: 수치가 내려가고 있고 말도 하고 있어요. 간호사한테 제일 좋아하는 색이 보라색이라고 했대요. 좋은 신호예요. 옆에 앉아서 손 잡아 주세요.
 
-019. RIVERA: You're the President's wife from TV, so why are you here?
+019. RIVERA: You're the President's wife from TV. Why are you here?
     리베라: TV에 나오는 대통령 부인이시잖아요. 왜 여기 계세요?
 
 020. ELENA: Because this is my hospital, where I worked for sixteen years, and Lucía is my patient now. The President has his job, and this is mine.
@@ -86,7 +86,7 @@
 024. ELENA: Then we put the shoes in a bag with his name on it, and we put the bag where he can see it, and then he'll let us look.
     엘레나: 그럼 신발을 이름 적은 봉투에 넣고, 그 봉투를 그분이 볼 수 있는 데 둬. 그럼 보여 줄 거야.
 
-025. YOLANDA: You remember, because that's what you did in 2019, with the woman in the red coat.
+025. YOLANDA: You remember. That's what you did in 2019, with the woman in the red coat.
     욜란다: 기억하시네요. 2019년에 빨간 코트 입은 그 여자분한테 그렇게 하셨잖아요.
 
 026. ELENA: Some things you don't forget. Yolanda, how many nurses do we have tonight?
@@ -113,7 +113,7 @@
 033. YOLANDA: You actually read them yourself, every one of them?
     욜란다: 그걸 하나하나 직접 다 읽으셨어요?
 
-034. ELENA: I read them every night in the residence, because my husband reads names and I read nurses.
+034. ELENA: I read them every night in the residence. My husband reads names, and I read nurses.
     엘레나: 관저에서 매일 밤 읽어. 남편은 이름을 읽고, 난 간호사들을 읽어.
 
 035. YOLANDA: Then tonight, you're living one of them.
@@ -131,7 +131,7 @@
 039. ELENA: It's very loud in here, louder than I remember.
     엘레나: 여기 엄청 시끄럽네요. 기억보다 더요.
 
-040. OSEI: That's the backup, because the main one failed at midnight last night when a part cracked in the cold. The backup has fuel until about three a.m., maybe four.
+040. OSEI: That's the backup. The main one failed at midnight last night when a part cracked in the cold. The backup has fuel until about three a.m., maybe four.
     오세이: 그게 예비 발전기예요. 주 발전기는 어젯밤 자정에 추위에 부품이 갈라져서 고장 났어요. 예비 발전기 연료는 새벽 세 시쯤, 길어야 네 시까지예요.
 
 041. ELENA: And what about the fuel truck you were promised?
@@ -164,8 +164,8 @@
 050. OSEI: And losing power with fourteen patients on battery is fourteen risks too, which is what my board says, and they're not wrong.
     오세이: 그리고 배터리에 의지한 환자 열넷을 두고 전기가 나가는 것도 위험 열네 개죠. 이사회는 그렇게 말하고, 틀린 말도 아니에요.
 
-051. ELENA: No, they're not wrong, because two things can be true, even in a hospital.
-    엘레나: 아니죠, 틀리진 않았죠. 병원에서도 두 가지가 다 사실일 수 있으니까요.
+051. ELENA: No, they're not wrong. Two things can be true, even in a hospital.
+    엘레나: 아니죠, 틀리진 않았죠. 병원에서도 두 가지가 다 사실일 수 있어요.
 
 052. OSEI: You've been listening to your husband, I see.
     오세이: 남편분 말을 듣고 계셨군요.
@@ -176,8 +176,8 @@
 054. OSEI: You're calling the President of the United States about this?
     오세이: 이 일로 미국 대통령한테 전화하시게요?
 
-055. ELENA: I'm calling the President, but not for a favor, for information, because there's a difference. He taught me that too.
-    엘레나: 대통령한테요. 하지만 부탁이 아니라 정보를 얻으려는 거예요. 차이가 있거든요. 그것도 남편한테 배웠어요.
+055. ELENA: I'm calling the President for information, not for a favor. There's a difference, and he taught me that too.
+    엘레나: 대통령한테 부탁이 아니라 정보를 얻으려고 전화하는 거예요. 차이가 있거든요. 그것도 남편한테 배웠어요.
 
 056. DAN: Elena, are you okay?
     댄: 엘레나, 괜찮아?
@@ -185,8 +185,8 @@
 057. ELENA: I'm working, and Danny, I'm not calling for a favor. I need one fact: when does the fuel truck on the BQE really get here? I don't want the FEMA answer, I want the real one.
     엘레나: 일하는 중이야. 대니, 부탁하려고 전화한 거 아니야. 사실 하나가 필요해. BQE에 있는 연료 트럭이 진짜로 언제 와? FEMA 대답 말고 진짜 대답.
 
-058. DAN: Hold on, because I have Rosa on the other line. Rosa, Elena's asking for the real answer.
-    댄: 잠깐, 다른 선에 로사가 있어. 로사, 엘레나가 진짜 대답을 묻고 있어요.
+058. DAN: Hold on a second. I have Rosa on the other line. Rosa, Elena's asking for the real answer.
+    댄: 잠깐만. 다른 선에 로사가 있어. 로사, 엘레나가 진짜 대답을 묻고 있어요.
 
 059. DELGADO: Dr. Reardon. Rosa Delgado. The honest answer is that the truck is behind a jackknifed tractor-trailer. The road crews are salting now. Two a.m. is my hope. Two-thirty is my real number.
     델가도: 레이든 박사님. 로사 델가도예요. 솔직한 대답은, 트럭이 꺾여 넘어진 트레일러 뒤에 있어요. 도로 작업반이 지금 소금을 뿌리고 있고요. 두 시는 제 희망이고. 두 시 반이 진짜 숫자예요.
@@ -230,11 +230,11 @@
 072. KEVIN: Nothing for you, and he was very clear: "Not for my wife, for every truck." So I've got two cars clearing the BQE ramps for all the fuel trucks in Queens, yours too, but not first.
     케빈: 형수님 위해서는 아무것도요. 아주 분명하게 "내 아내 말고, 모든 트럭을 위해서"라고 했어요. 그래서 퀸즈의 모든 연료 트럭을 위해 BQE 진입로를 정리하는 순찰차 두 대를 보냈어요. 형수님 쪽도요, 하지만 먼저는 아니고요.
 
-073. ELENA: Good, because that's exactly right. Who's in the cars?
+073. ELENA: Good. That's exactly right. Who's in the cars?
     엘레나: 좋아요, 그게 딱 맞아요. 순찰차엔 누가 타요?
 
-074. KEVIN: One of them is Nicky, because he asked. He said, "Aunt Elena once told me a cop's job is to make sure the ambulance gets through," so he remembered.
-    케빈: 하나엔 니키가 타요, 자기가 하겠대요. "엘레나 숙모가 예전에 경찰의 일은 구급차가 지나가게 하는 거라고 했어요"라던데, 기억하고 있었어요.
+074. KEVIN: Nicky's in one of them, and he asked to be. He said, "Aunt Elena once told me a cop's job is to make sure the ambulance gets through." He remembered.
+    케빈: 하나엔 니키가 타요. 자기가 하겠대요. "엘레나 숙모가 예전에 경찰의 일은 구급차가 지나가게 하는 거라고 했어요"라던데, 기억하고 있었어요.
 
 075. ELENA: I said that at his sixth birthday party, when he wanted to be a fire truck.
     엘레나: 그 애 여섯 살 생일 파티 때 한 말이에요. 소방차가 되고 싶어 했을 때요.
@@ -242,16 +242,16 @@
 076. KEVIN: Now he's a cop doing a fire truck's job tonight. Stay warm, Elena.
     케빈: 이제 오늘 밤 소방차 일을 하는 경찰이 됐네요. 따뜻하게 계세요, 형수님.
 
-077. ELENA: It's seventy-four degrees in this ER, Kevin, which makes it the warmest room in Queens, and that's the problem.
-    엘레나: 이 응급실은 74도예요, 케빈. 퀸즈에서 제일 따뜻한 방이고, 그게 문제예요.
+077. ELENA: It's seventy-four degrees in this ER, Kevin. It's the warmest room in Queens, which is why it's full.
+    엘레나: 이 응급실은 74도예요, 케빈. 퀸즈에서 제일 따뜻한 방이라서 꽉 찬 거예요.
 
 078. YOLANDA: Dr. Reardon, it's one-thirty, and Lucía is asleep with her levels almost normal. Her father hasn't let go of her hand.
     욜란다: 레이든 박사님, 한 시 반이에요. 루시아는 수치가 거의 정상으로 돌아와서 자고 있어요. 아빠가 손을 안 놓고 있어요.
 
-079. ELENA: Good, so let him hold it all night.
+079. ELENA: Good, let him hold it all night.
     엘레나: 좋아. 밤새 잡게 둬.
 
-080. YOLANDA: And the man in bed nine let us see his feet, because his shoes are in a bag with his name, and he watches it.
+080. YOLANDA: And the man in bed nine let us see his feet. His shoes are in a bag with his name on it, and he's watching it.
     욜란다: 그리고 9번 침대 분이 발을 보여 줬어요. 신발은 이름 적은 봉투에 있는데, 계속 지켜보고 있어요.
 
 081. ELENA: What's his name? Did anybody ask him?
@@ -260,7 +260,7 @@
 082. YOLANDA: It's Walter, and he says nobody has asked him his name in two years.
     욜란다: 월터요. 2년 동안 아무도 자기 이름을 안 물어봤대요.
 
-083. ELENA: Another Walter, so tell him his shoes are safe.
+083. ELENA: That makes another Walter. Tell him his shoes are safe.
     엘레나: 또 월터네. 신발은 안전하다고 전해 줘.
 
 084. OSEI: Dr. Reardon, it's one-forty, and you need to listen.
@@ -269,8 +269,8 @@
 085. ELENA: The generator is coughing.
     엘레나: 발전기가 콜록거리네요.
 
-086. OSEI: It's early, because it shouldn't run out until three, so something's wrong with the fuel line from the cold.
-    오세이: 이르네요. 세 시까진 안 떨어져야 하는데. 추위 때문에 연료관에 문제가 생겼어요.
+086. OSEI: It's too early. It shouldn't run out until three, which means the cold has done something to the fuel line.
+    오세이: 너무 일러요. 세 시까진 안 떨어져야 하는데, 추위 때문에 연료관에 문제가 생긴 거예요.
 
 087. YOLANDA: The lights are flickering, Dr. Reardon—
     욜란다: 불이 깜빡거려요, 레이든 박사님—
@@ -278,10 +278,10 @@
 088. ELENA: Everyone, listen: if the power goes, the ventilators switch to battery, and you'll hear alarms, but don't panic. You have about thirty minutes, and then we breathe for them.
     엘레나: 다들 들어요. 전기가 나가면 인공호흡기는 배터리로 전환되고 경보가 울릴 텐데, 당황하지 마요. 30분 정도 있고, 그다음엔 우리가 대신 숨 쉬게 하는 거예요.
 
-089. YOLANDA: It's out, so it's emergency lights only, and the ventilators are on battery, with fourteen alarms.
-    욜란다: 나갔어요. 비상등만 켜졌고, 인공호흡기는 배터리로 돌아가요. 경보가 열네 개예요.
+089. YOLANDA: The power is out now. We're on emergency lights only, and the ventilators are on battery, with fourteen alarms.
+    욜란다: 전기 나갔어요. 비상등만 켜졌고, 인공호흡기는 배터리로 돌아가요. 경보가 열네 개예요.
 
-090. ELENA: Okay, we have fourteen patients, so how many of us are there?
+090. ELENA: Okay, we have fourteen patients. How many of us are there?
     엘레나: 좋아, 환자가 열넷이야. 우리는 몇 명이야?
 
 091. YOLANDA: In the ICU, nine nurses and two doctors. Counting you.
@@ -293,13 +293,13 @@
 093. WEBB: Ma'am?
     웹: 여사님?
 
-094. ELENA: You're a trained EMT, because it's in your file, and every Secret Service agent on a protective detail is. Am I right?
+094. ELENA: You're a trained EMT. It's in your file, and every agent on a protective detail is trained. Am I right?
     엘레나: 응급구조사 훈련받았죠. 파일에 있어요. 경호팀 요원은 다 받잖아요. 맞죠?
 
 095. WEBB: Yes, ma'am, in basic life support, but I've never—
     웹: 네, 여사님. 기본 생명 유지술이요. 하지만 해 본 적은—
 
-096. ELENA: You're about to, so come here. This is a bag valve mask, which is a bag you squeeze to push air into the lungs, once every five seconds, so count with me.
+096. ELENA: You're about to, so come here. This is a bag valve mask, a bag you squeeze to push air into the lungs. It's once every five seconds. Count with me.
     엘레나: 이제 해 볼 거예요. 이리 와요. 이건 백 밸브 마스크예요. 짜면 폐로 공기가 들어가는 주머니죠. 5초에 한 번이에요. 나랑 같이 세요.
 
 097. WEBB: One, two, three, four, squeeze.
@@ -320,8 +320,8 @@
 102. ELENA: Yolanda, you asked the United States Secret Service for help? Just like that?
     엘레나: 욜란다, 미국 비밀경호국한테 도와 달라고 했어? 그냥 그렇게?
 
-103. YOLANDA: I'm a charge nurse, so I ask everybody for help, because that's the job.
-    욜란다: 전 수간호사라서 모두한테 도와 달라고 해요. 그게 일이에요.
+103. YOLANDA: I'm a charge nurse, and asking everybody for help is the job.
+    욜란다: 전 수간호사예요. 모두한테 도와 달라고 하는 게 제 일이에요.
 
 104. ELENA: Do a battery check, and tell me how long we have.
     엘레나: 배터리 확인해. 얼마나 남았는지 말해 줘.
@@ -329,8 +329,8 @@
 105. YOLANDA: Bed three, twelve minutes. Bed seven, eight minutes. Bed eleven is already out. Agent Webb is on bed eleven.
     욜란다: 3번 침대 12분. 7번 침대 8분. 11번 침대는 이미 떨어졌어요. 웹 요원이 11번 침대에 있어요.
 
-106. WEBB: One, two, three, four, squeeze. Ma'am, the patient is looking at me, because her eyes are open.
-    웹: 하나, 둘, 셋, 넷, 짜고. 여사님, 환자가 저를 보고 있어요. 눈을 떴어요.
+106. WEBB: One, two, three, four, squeeze. Ma'am, her eyes are open, and she's looking at me.
+    웹: 하나, 둘, 셋, 넷, 짜고. 여사님, 환자가 눈을 떴어요. 저를 보고 있어요.
 
 107. ELENA: Then talk to her. Tell her your name. Tell her you're from the government and you're here to help.
     엘레나: 그럼 말 걸어요. 이름을 말해 줘요. 정부에서 왔고 도우러 왔다고 해요.
@@ -338,8 +338,8 @@
 108. WEBB: Ma'am, with respect, that's the most frightening sentence in America.
     웹: 여사님, 외람되지만 그건 미국에서 제일 무서운 문장입니다.
 
-109. ELENA: Not tonight, because tonight it's true, so say it.
-    엘레나: 오늘 밤은 아니에요. 오늘 밤은 사실이니까 말해요.
+109. ELENA: Not tonight, Agent Webb. Tonight it's true, so say it.
+    엘레나: 오늘 밤은 아니에요, 웹 요원. 오늘 밤은 사실이니까 말해요.
 
 110. WEBB: Ma'am, I'm Marcus, I'm from the government, and I'm here to help. One, two, three, four, squeeze.
     웹: 부인, 전 마커스예요. 정부에서 왔고, 도우러 왔어요. 하나, 둘, 셋, 넷, 짜고.
@@ -347,7 +347,7 @@
 111. YOLANDA: Dr. Reardon, it's two-oh-eight, and we have fourteen patients and fourteen people squeezing bags, and nobody is down.
     욜란다: 레이든 박사님, 두 시 팔 분이에요. 환자 열넷에 주머니 짜는 사람 열넷, 아무도 쓰러지지 않았어요.
 
-112. ELENA: We're doing it by hand, because the whole city is running by hand tonight, and now we are too.
+112. ELENA: We're doing it by hand. The whole city is running by hand tonight, and now we are too.
     엘레나: 손으로 하고 있어. 오늘 밤엔 도시 전체가 손으로 돌아가는데, 이제 우리도 그래.
 
 113. OSEI: Dr. Reardon, the truck is at the loading dock, and there's a police car in front of it with its lights on!
@@ -383,13 +383,13 @@
 123. WEBB: Ma'am, my hands are shaking.
     웹: 여사님, 손이 떨려요.
 
-124. ELENA: That's normal, Agent Webb, and they'll shake for an hour. Then you'll want to call your mother, so do it, because that's also normal.
+124. ELENA: That's normal, Agent Webb, and they'll shake for an hour. Then you'll want to call your mother, and you should, because that's normal too.
     엘레나: 정상이에요, 웹 요원. 한 시간은 떨릴 거예요. 그다음엔 어머니한테 전화하고 싶어질 텐데, 하세요. 그것도 정상이에요.
 
 125. WEBB: Ma'am, for the record, I'm going to write all of this down.
     웹: 여사님, 기록을 위해 이거 전부 적겠습니다.
 
-126. ELENA: Good, so write down that you held a patient's life in your hands for twenty minutes, and you didn't drop it.
+126. ELENA: Good. Write down that you held a patient's life in your hands for twenty minutes, and you didn't drop it.
     엘레나: 좋아요. 20분 동안 환자의 생명을 손에 쥐고 있었고, 떨어뜨리지 않았다고 적어요.
 
 127. YOLANDA: Dr. Reardon, can I say something, now that it's quiet?
@@ -401,13 +401,13 @@
 129. YOLANDA: In December 2036, at your last shift, four of us said, "We'll check on you." To see if you meant it about the nurses. About four.
     욜란다: 2036년 12월, 박사님 마지막 근무 때 우리 넷이 "우리가 확인하겠다"고 했잖아요. 간호사에 관해, 넷에 관해 진심인지 보려고요.
 
-130. ELENA: I remember, because I was scared of all four of you.
-    엘레나: 기억해. 너희 넷 다 무서웠거든.
+130. ELENA: I remember that night. I was scared of all four of you.
+    엘레나: 그날 밤 기억해. 너희 넷 다 무서웠거든.
 
 131. YOLANDA: Tonight, we checked. You came back, and you squeezed a bag with your own hands, and you read eleven thousand comments, so you meant it.
     욜란다: 오늘 밤 확인했어요. 돌아오셨고, 직접 손으로 주머니를 짜셨고, 의견 만 천 개를 읽으셨죠. 진심이셨네요.
 
-132. ELENA: The rule isn't finished, Yolanda, because it'll take years, maybe three.
+132. ELENA: The rule isn't finished, Yolanda. It'll take years, maybe three.
     엘레나: 규칙은 아직 안 끝났어, 욜란다. 몇 년, 3년쯤 걸릴 거야.
 
 133. YOLANDA: I know, but now I know who's carrying it, and that's enough for one night.
@@ -419,8 +419,8 @@
 135. ELENA: He came from Washington, in the middle of all this?
     엘레나: 이 와중에 워싱턴에서 왔어요?
 
-136. WHITFIELD: He came at four, ma'am, and he's been sitting in the car for two hours, because he wouldn't come in. He said, "It's her ER, and I'm a visitor."
-    휘트필드: 네 시에 오셨습니다, 여사님. 안 들어오시겠다며 두 시간째 차에 앉아 계세요. "그 사람 응급실이야. 난 방문객이고"라고 하셨어요.
+136. WHITFIELD: He came at four, ma'am, and he's been sitting in the car for two hours. He wouldn't come in. He said, "It's her ER, and I'm a visitor."
+    휘트필드: 네 시에 오셨습니다, 여사님. 두 시간째 차에 앉아 계세요. 안 들어오시겠답니다. "그 사람 응급실이야. 난 방문객이고"라고 하셨어요.
 
 137. ELENA: Danny.
     엘레나: 대니.
@@ -428,8 +428,8 @@
 138. DAN: Elena, you look terrible.
     댄: 엘레나, 몰골이 엉망이네.
 
-139. ELENA: You look worse, because you haven't slept in two days.
-    엘레나: 당신이 더해. 이틀째 못 잤잖아.
+139. ELENA: You look worse than I do. You haven't slept in two days.
+    엘레나: 당신이 나보다 더해. 이틀째 못 잤잖아.
 
 140. DAN: Rosa told me about the generator, and about Nicky, and about fourteen people squeezing bags, and about Agent Webb.
     댄: 로사가 발전기 얘기랑, 니키 얘기, 주머니 짜던 열네 명, 웹 요원 얘기까지 해 줬어.
@@ -462,7 +462,7 @@
     댄: 26년 동안 당신은 내가 어딘가에서 집에 오길 기다렸잖아. 오늘 밤엔 내가 주차장에서 두 시간 동안 당신을 기다렸어. 이제 그게 어떤 기분인지 알아.
 
 150. DAN: Let me say it plain. The city came back by hand, and so did fourteen people in that ICU, and the best doctor in Queens is coming home with me.
-    댄: 쉽게 말할게. 도시는 손으로 돌아왔고, 저 중환자실의 열네 명도 그랬어. 그리고 퀸즈 최고의 의사가 나랑 같이 집에 가.
+    댄: 쉽게 말할게요. 도시는 손으로 돌아왔고, 저 중환자실의 열네 명도 그랬어. 그리고 퀸즈 최고의 의사가 나랑 같이 집에 가.
 
 ---
 
