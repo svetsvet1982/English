@@ -39,7 +39,7 @@
 008. SAM: Same news, two faces. Okay, before we talk about Washington, what spins today?
     샘: 같은 뉴스, 두 얼굴. 좋아, 워싱턴 얘기 하기 전에, 오늘 뭐 돌리지?
 
-009. EARL: The last four thousand Ironjaw motors, which Wen says ship tonight, two days early, and Helix pumps with the new cold-weather settings, because Betsy's been in a freezer box since Monday.
+009. EARL: The last four thousand Ironjaw motors, which Wen says ship tonight, two days early, and Helix pumps with the new cold-weather settings. Betsy's been in a freezer box since Monday.
     얼: 아이언조 모터 마지막 사천 개, 웬 말로는 이틀 앞당겨서 오늘 밤 출하래. 그리고 새 한랭 설정 적용한 헬릭스 펌프. 베치는 월요일부터 냉동 박스 안에 있어.
 
 010. WEN: It's minus thirty Fahrenheit in there, and Betsy doesn't like it, but she's passing everything.
@@ -66,10 +66,10 @@
 017. EARL: Both of us, because we're old.
     얼: 둘 다. 우리 늙었잖아.
 
-018. GLORIA: One more thing for the board, which is that Saturday is the tenth.
+018. GLORIA: One more thing for the board: Saturday is the tenth.
     글로리아: 칠판에 하나 더 있는데, 토요일이 10일이야.
 
-019. TYLER: The rare earth thing again, the new two-month deadline?
+019. TYLER: The rare-earth thing again, the new two-month deadline?
     타일러: 또 희토류 건이요? 두 달짜리 새 마감?
 
 020. GLORIA: "Our advantage expires: January tenth, 2027, question mark." Four days. And this time, I'm not changing my plans for it. I'm not even changing the marker.
@@ -126,7 +126,7 @@
 037. KAYLA: The agenda, meaning which bills get looked at and which ones die in a drawer, which hearings happen, and who gets invited to testify. In plain English, the chair holds the pen.
     케일라: 의제요. 어떤 법안을 다루고 어떤 법안을 서랍 속에서 죽일지, 어떤 청문회를 열고 누구를 증인으로 부를지요. 쉽게 말하면 위원장이 펜을 쥐고 있는 거예요.
 
-038. GLORIA: And what about the other party, do they just sit there?
+038. GLORIA: And what about the other party? Do they just sit there?
     글로리아: 그럼 다른 정당은? 그냥 앉아만 있어?
 
 039. KAYLA: The top member of the minority party is called the ranking member. They don't hold the pen, but they get to ask questions, and they usually get to invite one witness. They're the loudest person in the room who doesn't decide anything.
@@ -165,7 +165,7 @@
 050. SAM: Okay, so why are you really here, Kayla? You didn't fly to Dayton to teach civics.
     샘: 좋아요, 그래서 진짜 왜 왔어요, 케일라? 사회 수업 하려고 데이턴까지 날아온 건 아니잖아요.
 
-051. KAYLA: No, I flew to Dayton to tell you about this box, Senate Commerce, and under it, a subcommittee on manufacturing and supply chains. It has a new chair as of Sunday, and my boss just got a seat on it.
+051. KAYLA: No, I flew to Dayton to tell you about this box: Senate Commerce. Under it is a subcommittee on manufacturing and supply chains. It has a new chair as of Sunday, and my boss just got a seat on it.
     케일라: 아니죠, 이 상자 얘기하러 왔어요. 상원 상무위원회, 그 밑에 제조업·공급망 소위원회가 있어요. 일요일부로 위원장이 새로 왔고, 저희 의원님이 방금 거기 자리를 얻었어요.
 
 052. TYLER: That's good for us, right, a seat at the table?
@@ -174,8 +174,8 @@
 053. KAYLA: For Ohio, it's very good. The new chair has already announced the subcommittee's first priority. Critical minerals and the supply chain for motors, magnets, and batteries.
     케일라: 오하이오엔 아주 좋아요. 새 위원장이 벌써 소위원회 첫 우선순위를 발표했어요. 핵심 광물, 그리고 모터·자석·배터리 공급망.
 
-054. GLORIA: Motors, they actually said motors.
-    글로리아: 모터, 진짜 모터라고 했네.
+054. GLORIA: Motors? They actually said motors?
+    글로리아: 모터? 진짜 모터라고 했어?
 
 055. KAYLA: They said motors, in the third paragraph of the press release, and I underlined it twice.
     케일라: 모터라고 했어요. 보도자료 세 번째 문단에서요. 두 번 밑줄 쳤어요.
@@ -195,19 +195,19 @@
 060. LILY: And who's the somebody else?
     릴리: 그럼 그 한 명 더는 누구예요?
 
-061. KAYLA: That's the interesting part. A staffer told me, and I'm quoting, "We're tired of hearing from lobbyists and professors. They want a witness who builds things."
+061. KAYLA: That's the interesting part. A staffer told me, and I'm quoting, "We're tired of hearing from lobbyists and professors. We want a witness who builds things."
     케일라: 그게 흥미로운 부분이에요. 한 보좌관이 이렇게 말했어요. 그대로 옮길게요. "로비스트랑 교수 얘기는 지겹다. 실제로 뭔가 만드는 증인을 원한다."
 
 062. SAM: Kayla.
     샘: 케일라.
 
-063. KAYLA: I didn't give them your name, Sam, I promise, because they found you. Megan's article was on the chair's desk on December tenth, and somebody printed it and circled the word "Moraine."
+063. KAYLA: I didn't give them your name, Sam, I promise. They found you. Megan's article was on the chair's desk on December tenth, and somebody printed it and circled the word "Moraine."
     케일라: 당신 이름 안 줬어요, 샘, 약속해요. 그쪽이 찾아낸 거예요. 메건 기사가 12월 10일에 위원장 책상에 있었는데, 누가 출력해서 '모레인'이라는 단어에 동그라미를 쳤대요.
 
 064. DARNELL: So they want Sam to go to Washington and talk to the Senate?
     대넬: 그러니까 샘이 워싱턴에 가서 상원한테 말하길 원한다는 거예요?
 
-065. KAYLA: They want Sam to sit at a table with a microphone, read a five-minute statement, and answer questions for about an hour, and he'd also submit written testimony, which is usually ten pages.
+065. KAYLA: They want Sam to sit at a table with a microphone, read a five-minute statement, and answer questions for about an hour. He'd also submit written testimony, which is usually about ten pages.
     케일라: 샘이 마이크 있는 테이블에 앉아서 5분짜리 진술문을 읽고 한 시간쯤 질문에 답하길 원해요. 그리고 보통 열 쪽쯤 되는 서면 증언도 내야 하고요.
 
 066. TYLER: Ten pages, when Sam's emails are three lines?
@@ -261,7 +261,7 @@
 082. SAM: I won't be. I'll say what I said to the Army two years ago. If they want us, they get all of us.
     샘: 안 놀랄 거예요. 2년 전 육군한테 했던 말을 할게요. 우릴 원하면 우리 전부를 가져가는 거라고.
 
-083. KAYLA: That's a good answer, so write it down and don't change a word.
+083. KAYLA: That's a good answer. Write it down and don't change a word.
     케일라: 좋은 대답이에요. 적어 두고 한 단어도 바꾸지 마요.
 
 084. TYLER: When do they decide who's on the list?
@@ -279,7 +279,7 @@
 088. SAM: Did you give it to him?
     샘: 줬어요?
 
-089. KAYLA: I told him I'd ask you first, because that's the rule. In this town, you don't give away someone's number, you give away their trust, so can I?
+089. KAYLA: I told him I'd ask you first, because that's the rule. In this town, you don't give away someone's number, you give away their trust. So, can I?
     케일라: 먼저 당신한테 물어보겠다고 했어요, 그게 규칙이니까. 이 동네에선 남의 번호를 주는 게 아니라 그 사람의 신뢰를 주는 거거든요. 그래서, 줘도 돼요?
 
 090. SAM: Let me talk to my people first.
@@ -315,10 +315,10 @@
 100. DARNELL: He gave it to both candidates, and now he could give it to the whole Senate.
     대넬: 그걸 두 후보 모두한테 줬잖아요. 이제 상원 전체한테 줄 수 있는 거죠.
 
-101. GLORIA: My worry is different, because it's money and risk. A hearing means weeks of preparation, with lawyers reading every word, and our case is still in front of the Commission, so one wrong sentence on camera, and Calloway's lawyers play it on a loop.
+101. GLORIA: My worry is money and risk. A hearing means weeks of preparation, with lawyers reading every word. Our case is still in front of the Commission, so one wrong sentence on camera, and Calloway's lawyers will play it on a loop.
     글로리아: 내 걱정은 달라, 돈이랑 위험이야. 청문회는 변호사들이 단어 하나하나 읽는 몇 주짜리 준비를 뜻해. 그리고 우리 사건은 아직 위원회에 걸려 있으니까, 카메라 앞에서 문장 하나 잘못하면 캘러웨이 변호사들이 그걸 무한 반복으로 틀 거야.
 
-102. SAM: Ben's on the phone, so Ben, what do you think?
+102. SAM: Ben's on the phone. Ben, what do you think?
     샘: 벤이 전화 연결돼 있어요. 벤, 어떻게 생각해요?
 
 103. BEN: First, the Commission's final determination is due in March. If the hearing is in late May, the Commission will have already ruled. That helps.
@@ -342,7 +342,7 @@
 109. BEN: You can talk about what's public. The judge's finding is public. Megan's article is public. You don't talk about anything under the protective order, and you never say "stole." You say "the judge found."
     벤: 공개된 건 얘기할 수 있어. 판사 판단은 공개야. 메건 기사도 공개고. 보호명령에 걸린 건 아무것도 얘기하지 말고, 절대 '훔쳤다'고 하지 마. "판사가 판단했다"고 해.
 
-110. WEN: "The judge found," I like that, because it's very boring.
+110. WEN: "The judge found." I like that, because it's very boring.
     웬: "판사가 판단했다", 좋네요. 아주 지루해서요.
 
 111. BEN: Boring is safe, and it's your best friend in a hearing. And Sam, here's the most important rule: a hearing isn't a trial, but lying to Congress is a crime, so if you don't know, you say "I don't know, I'll get back to you."
@@ -378,7 +378,7 @@
 121. PATTY: That's a babe to me, sweetie.
     패티: 나한텐 애기지, 얘.
 
-122. WEN: I'll say mine, which is that I want you to go, not for me, but for the next Wen, somebody at a university right now, writing a paper that forty-one people will download, wondering if America wants her.
+122. WEN: Here's mine. I want you to go, not for me, but for the next Wen: somebody at a university right now, writing a paper that forty-one people will download, wondering if America wants her.
     웬: 제 생각 말할게요. 가셨으면 해요. 저를 위해서가 아니라 다음 웬을 위해서요. 지금 어느 대학에서 마흔한 명이 다운로드할 논문을 쓰면서 미국이 자기를 원하는지 궁금해하는 누군가요.
 
 123. SAM: Forty-one downloads, and I was one of them.
@@ -396,10 +396,10 @@
 127. THEO: Mr. Kowalski? This is Theo Marsh from the Senate subcommittee on manufacturing and supply chains, and thank you for calling back. Kayla said you'd want to talk to your team first.
     테오: 코월스키 씨? 상원 제조업·공급망 소위원회의 테오 마시입니다. 다시 전화 주셔서 감사합니다. 케일라 씨가 먼저 팀이랑 얘기하고 싶어 하실 거라고 하더군요.
 
-128. SAM: I did, and they had a lot of opinions, so call me Sam.
-    샘: 했어요, 의견이 많더라고요. 샘이라고 불러요.
+128. SAM: I did, and they had a lot of opinions. And please, call me Sam.
+    샘: 했어요, 의견이 많더라고요. 그리고 샘이라고 불러요.
 
-129. THEO: Sam, I'll be quick. This isn't a formal invitation, because that comes later from the chair, on paper, so this is just me asking: if you were invited, would you say yes?
+129. THEO: Sam, I'll be quick. This isn't a formal invitation. That comes later from the chair, on paper, so this is just me asking: if you were invited, would you say yes?
     테오: 샘, 빨리 말씀드릴게요. 이건 정식 초청이 아니에요. 그건 나중에 위원장 명의로 서면으로 가고, 이건 그냥 제가 여쭤보는 거예요. 초청받으시면 응하실 건가요?
 
 130. SAM: What exactly would you want me to talk about?
@@ -423,7 +423,7 @@
 136. SAM: And who did the ranking member pick as their witness?
     샘: 그럼 간사 측은 누굴 증인으로 골랐어요?
 
-137. THEO: You've talked to Kayla, okay. I'll be honest, because you'll find out anyway: the ranking member has invited Bradley Stroud, and he accepted this morning.
+137. THEO: So you've talked to Kayla. Okay, I'll be honest, because you'll find out anyway: the ranking member has invited Bradley Stroud, and he accepted this morning.
     테오: 케일라 씨랑 얘기하셨군요. 어차피 아시게 될 테니 솔직히 말씀드릴게요. 간사님이 브래들리 스트라우드를 초청했고, 오늘 아침에 수락했어요.
 
 138. SAM: He accepted this morning?
@@ -450,13 +450,13 @@
 145. THEO: So that's a yes, then?
     테오: 그럼 응하시는 거죠?
 
-146. SAM: That's a yes, on one condition, which is that I don't wear a hard hat.
+146. SAM: That's a yes, on one condition: I don't wear a hard hat.
     샘: 응해요, 조건 하나만요. 안전모는 안 써요.
 
 147. THEO: I'm not sure what that means, but I'll write it down. The formal letter will come in the spring. Sam, one more thing. The chair asked me to tell you something.
     테오: 무슨 뜻인지 모르겠지만 적어 둘게요. 정식 서한은 봄에 갈 거예요. 샘, 하나 더요. 위원장님이 전해 달라고 하신 말이 있어요.
 
-148. SAM: What's that, and is it good news or bad news?
+148. SAM: What is it? Is it good news or bad news?
     샘: 뭔데요? 좋은 소식이에요, 나쁜 소식이에요?
 
 149. THEO: The chair grew up in a town where a plant closed. Different state, same story. The message was, "Tell him we read the part about the memo."

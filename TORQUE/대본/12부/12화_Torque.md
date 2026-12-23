@@ -15,7 +15,7 @@
 
 ## 대본
 
-001. SAM: It's four-fifty in the morning. Hi, Betsy, you made it, although Earl says you complained the whole two miles.
+001. SAM: It's four-fifty in the morning. Hi, Betsy. You made it, even though Earl says you complained the whole two miles.
     샘: 새벽 네 시 50분. 안녕, 베치. 무사히 왔네. 얼 말로는 2마일 내내 투덜댔다지만.
 
 002. SAM: Eleven years in one spot, and now you're on a new floor. I know, I'm nervous too, with a new building and a new boss, but it's the same question.
@@ -69,8 +69,8 @@
 018. DONNA: It's five forty-five and the lights are on, just like I knew they would be. Sam Kowalski, you've never let a building wake up by itself.
     도나: 다섯 시 45분인데 불이 켜져 있네. 그럴 줄 알았어. 샘 코왈스키, 넌 건물이 혼자 깨어나게 둔 적이 없어.
 
-019. SAM: Donna, what are you doing here when Lou's opens at six?
-    샘: 도나, Lou's 여섯 시에 여는데 여기서 뭐 해요?
+019. SAM: Donna, what are you doing here? Lou's opens at six.
+    샘: 도나, 여기서 뭐 해요? Lou's 여섯 시에 열잖아요.
 
 020. DONNA: My nephew's opening Lou's today. I've got four pies in the car and two pots of coffee from the goose. I drove to plant one first and made Earl's crew fill them.
     도나: 오늘은 조카가 Lou's 열어. 차에 파이 네 개랑 거위 커피 두 주전자 있어. 1공장 먼저 들러서 얼네 사람들한테 채우라고 했거든.
@@ -102,7 +102,7 @@
 029. SAM: That's a good answer, Donna, better than anything Gloria could print.
     샘: 좋은 대답이네요, 도나. 글로리아가 출력할 수 있는 어떤 것보다 나아요.
 
-030. DONNA: It's the only one I've got. Now go put on a clean shirt, you've got grease on your collar.
+030. DONNA: It's the only one I've got. Now go put on a clean shirt. You've got grease on your collar.
     도나: 내가 가진 유일한 대답이야. 이제 가서 깨끗한 셔츠로 갈아입어. 깃에 기름 묻었어.
 
 031. SAM: That's on purpose. Erin likes me with a little grease on me.
@@ -111,7 +111,7 @@
 032. DONNA: Then leave it. A man should come to work looking like he works.
     도나: 그럼 그대로 둬. 남자는 일하는 사람처럼 하고 출근해야지.
 
-033. STAN: Who's talking about grease, when I smell coconut cream?
+033. STAN: Who's talking about grease? I smell coconut cream.
     스탠: 누가 기름 얘기 하냐? 코코넛 크림 냄새가 나는데.
 
 034. SAM: Dad? It's six in the morning. How did you even get here?
@@ -123,8 +123,8 @@
 036. SAM: You came to the first huddle at plant one too, back in 2016, and you sat on a paint can.
     샘: 2016년 1공장 첫 허들에도 오셨잖아요. 페인트 통 위에 앉으셨고요.
 
-037. STAN: The paint can was the only seat, with eleven people and a paint can. Now look at this.
-    스탠: 앉을 데가 페인트 통뿐이었어. 열한 명이랑 페인트 통 하나. 지금 이거 봐라.
+037. STAN: The paint can was the only seat back then. It was eleven people and a paint can. Now look at this.
+    스탠: 그땐 앉을 데가 페인트 통뿐이었어. 열한 명이랑 페인트 통 하나. 지금 이거 봐라.
 
 038. SAM: Three hundred and fifty-two people, and a bucket that Gladys is sitting on.
     샘: 삼백쉰두 명. 그리고 글래디스가 앉아 있는 양동이 하나.
@@ -150,14 +150,14 @@
 045. EARL: Smarter than me, Stan. Sam, the tug motor's on the stand and it's ready. Wen and Minjun were here till two.
     얼: 저보다 똑똑하죠, 스탠. 샘, 예인선 모터는 시험대에 올라가 있고 준비됐어. 웬이랑 민준이 두 시까지 여기 있었거든.
 
-046. PATTY: Sam! Did you hear, or did anybody tell you?
-    패티: 샘! 들었어? 누가 말해 줬어?
+046. PATTY: Sam! Has anybody told you yet?
+    패티: 샘! 누가 말해 줬어?
 
 047. SAM: Tell me what, Patty? Nobody tells me anything around here anymore.
     샘: 뭘요, 패티? 이젠 아무도 나한테 말을 안 해 줘요.
 
-048. PATTY: The employee seat on the board. The vote closed Friday at midnight, and Earl nominated me, but I didn't even know until Wednesday.
-    패티: 이사회 직원 자리. 투표가 금요일 자정에 마감됐는데, 얼이 나를 추천했대. 수요일까지 나도 몰랐어.
+048. PATTY: The employee seat on the board. Earl nominated me, and I didn't even know until Wednesday. The vote closed Friday at midnight.
+    패티: 이사회 직원 자리. 얼이 나를 추천했는데, 수요일까지 나도 몰랐어. 투표는 금요일 자정에 마감됐고.
 
 049. EARL: You'd have said no if I'd told you.
     얼: 말했으면 거절했을 거잖아.
@@ -360,8 +360,8 @@
 115. EARL: N/a? What does that mean?
     얼: 해당 없음? 그게 무슨 뜻이야?
 
-116. GLORIA: It means "not applicable," Earl. In plain English? A runway is for a plane that hasn't taken off yet, and underneath, I'm writing the rest. "We're flying."
-    글로리아: '적용 안 됨'이라는 뜻이야, 얼. 쉬운 말로? 런웨이는 아직 이륙 안 한 비행기한테 필요한 거야. 그 밑에 나머지를 쓴다. "우린 날고 있다."
+116. GLORIA: It means "not applicable," Earl. In plain English? A runway is for a plane that hasn't taken off yet. And underneath, I'm writing the rest. "We're flying."
+    글로리아: '적용 안 됨'이라는 뜻이야, 얼. 쉬운 말로? 런웨이는 아직 이륙 안 한 비행기한테 필요한 거야. 그리고 그 밑에 나머지를 쓴다. "우린 날고 있다."
 
 117. STAN: Two bike mechanics from Dayton, you know.
     스탠: 데이턴의 자전거 수리공 둘이라니까.
@@ -438,7 +438,7 @@
 141. MARCUS: Winding A is off, and winding B is carrying it alone. It's still turning, with torque at sixty-one percent, and it's holding.
     마커스: A 권선 꺼졌고 B 권선 혼자 버팁니다. 토크 61퍼센트로 계속 돌고, 버티고 있어요.
 
-142. MINJUN: Two hearts in one body. One stopped, and the ship still gets home, and Mr. Park is clapping in bed.
+142. MINJUN: Two hearts in one body. One stops, and the ship still gets home, and Mr. Park is clapping in bed.
     민준: 한 몸에 심장 두 개. 하나가 멈춰도 배는 집에 가요. 대표님이 침대에서 박수 치세요.
 
 143. EARL: And Betsy says yes.

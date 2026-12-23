@@ -16,7 +16,7 @@
 ## 대본
 
 001. EARL: There's a black car with government plates out there. I think it's the same driver as last time, since he's got the same sunglasses.
-    얼: 정부 번호판 단 검은 차야. 지난번이랑 같은 기사 같아, 선글라스가 똑같거든.
+    얼: 밖에 정부 번호판 단 검은 차가 왔어. 지난번이랑 같은 기사 같아, 선글라스가 똑같거든.
 
 002. GLORIA: November 2025. I remember that car, and I didn't sleep for a week after it came.
     글로리아: 2025년 11월. 저 차 기억나. 저 차 왔다 간 뒤로 일주일 못 잤거든.
@@ -34,7 +34,7 @@
     스탠: 나 그 사람 보러 왔다. 아직도 그 넥타이 매는지 보려고.
 
 007. SAM: Dad, you just got your driving back, and you drove here to look at a tie?
-    샘: 아버지, 이제 막 운전 허가 받으셨는데, 넥타이 보려고 운전해서 오셨어요?
+    샘: 아버지, 이제 막 운전해도 된다는 허락 받으셨는데, 넥타이 보려고 운전해서 오셨어요?
 
 008. STAN: I drove here to look at a man from Washington who came back. They usually don't come back. The man with the pamphlet never did.
     스탠: 다시 돌아온 워싱턴 사람을 보러 운전해서 왔다, 그런 사람들은 보통 안 돌아오니까. 팸플릿 준 그 사람도 다시는 안 왔어.
@@ -51,7 +51,7 @@
 012. STAN: You wore that tie in my son's office in November of 2025, the blue one with little anchors. I saw a picture. Gloria keeps everything.
     스탠: 2025년 11월에 우리 아들 사무실에서 그 넥타이 맸잖아, 작은 닻 무늬 있는 파란 거. 사진 봤어, 글로리아는 뭐든 다 간직하거든.
 
-013. WYATT: It's my lucky tie, which my daughter gave me, and I wear it to meetings I think will be difficult.
+013. WYATT: It's my lucky tie. My daughter gave it to me, and I wear it to meetings I think will be difficult.
     와이엇: 딸이 준 제 행운의 넥타이예요. 어려울 것 같은 회의 때 매요.
 
 014. STAN: Then you're smarter than last time.
@@ -70,7 +70,7 @@
     글로리아: 커피 드릴까요, 와이엇 씨? 기계가 두 대인데, 하나는 우리가 좋아하는 손님용이에요.
 
 019. WYATT: I'll take the other one. I'd like to earn the first one.
-    와이엇: 다른 걸로 할게요, 첫 번째 건 자격을 얻고 싶네요.
+    와이엇: 다른 걸로 할게요. 첫 번째 건 자격을 얻은 다음에 마시고 싶네요.
 
 020. EARL: Huh, that's a good answer.
     얼: 허, 그거 좋은 대답이네.
@@ -82,7 +82,7 @@
     타일러: 축하드려요, 맞나요? 그거 승진이에요, 벌이에요?
 
 023. WYATT: Thank you, though it mostly means more paperwork and less sleep. The office uses a law from 1950, the Defense Production Act. Mr. Adler, are you on the line?
-    와이엇: 고마워요, 서류는 늘고 잠은 줄었다는 뜻이죠. 사무소는 1950년에 만든 국방생산법을 쓰는데, 애들러 변호사, 연결돼 있나요?
+    와이엇: 고마워요. 근데 대체로 서류는 늘고 잠은 줄었다는 뜻이에요. 사무소는 1950년에 만든 국방생산법을 쓰는데, 애들러 변호사, 연결돼 있나요?
 
 024. BEN: I'm here. I've been reading about your law since Tuesday, and my daughter thinks I'm studying for a test.
     벤: 있어요. 화요일부터 당신네 법 읽고 있어서 딸은 내가 시험공부 하는 줄 알아요.
@@ -96,11 +96,11 @@
 027. WYATT: That's a very good summary. The second part is called Title Three, and that's why I'm here.
     와이엇: 아주 좋은 요약이네요. 두 번째가 제3장이라는 건데, 그래서 제가 온 겁니다.
 
-028. STAN: The Korean War, when I was a kid, and my father built bomber engines in Dayton in the war before that.
-    스탠: 한국전쟁이라, 난 어렸지. 우리 아버지는 그 전 전쟁 때 데이턴에서 폭격기 엔진을 만들었어.
+028. STAN: The Korean War. I was a kid then, and my father built bomber engines in Dayton in the war before that.
+    스탠: 한국전쟁이라, 난 그때 어렸지. 우리 아버지는 그 전 전쟁 때 데이턴에서 폭격기 엔진을 만들었어.
 
 029. WYATT: Then your family has done this before, sir.
-    와이엇: 그럼 댁 가족은 이걸 해 본 적이 있으시네요, 어르신.
+    와이엇: 그럼 어르신 댁은 이 일을 해 보신 적이 있으시네요.
 
 030. STAN: My family built things before, and Washington paid for them, but that's not the same as Washington owning them.
     스탠: 우리 가족은 물건을 만들어 봤고 워싱턴은 돈을 냈지. 근데 그건 워싱턴이 소유하는 거랑 다르다.
@@ -126,7 +126,7 @@
 037. EARL: Sam, before we go in, you know he said "no strings" in a text, and you know what my father used to say about men who promise no strings.
     얼: 샘, 들어가기 전에. 문자에 "조건 없음"이라고 했잖아. 조건 없다고 약속하는 남자들에 대해 우리 아버지가 뭐라 했는지 알지.
 
-038. SAM: What did he say, since your father never said anything nice?
+038. SAM: What did he say? Your father never said anything nice.
     샘: 뭐라고 하셨는데요? 아버님은 좋은 말 하신 적 없잖아요.
 
 039. EARL: "Check the puppet for a hand."
@@ -189,8 +189,8 @@
 058. WEN: A conversation that lasts sixty days, with a chair in the corner listening.
     웬: 구석 의자에서 듣는 사람이랑 60일 동안 하는 대화네요.
 
-059. WYATT: And six is that your current warrant goes from three percent to five, as a small thank-you for the taxpayer.
-    와이엇: 그리고 여섯은 현재 워런트를 3퍼센트에서 5퍼센트로 올리는 건데, 납세자에 대한 작은 감사 표시죠.
+059. WYATT: And six is that your current warrant goes from three percent to five, as a small thank-you to the taxpayer.
+    와이엇: 그리고 여섯은 현재 워런트를 3퍼센트에서 5퍼센트로 올리는 건데, 납세자에게 드리는 작은 감사 표시죠.
 
 060. EARL: And there's the hand.
     얼: 그리고 손 나왔네.
@@ -201,8 +201,8 @@
 062. EARL: Nothing, it's just an old saying.
     얼: 아무것도 아니에요, 그냥 옛날 속담이에요.
 
-063. SAM: Mr. Wyatt, your text said "no strings," but I count three strings on this page, four, five, and six.
-    샘: 와이엇 씨, 문자엔 "조건 없음"이라고 했는데, 이 페이지에 끈이 넷, 다섯, 여섯, 세 개 보여요.
+063. SAM: Mr. Wyatt, your text said "no strings," but I count three strings on this page: four, five, and six.
+    샘: 와이엇 씨, 문자엔 "조건 없음"이라고 했는데, 이 페이지에 끈이 세 개 보이네요. 넷, 다섯, 여섯.
 
 064. WYATT: Those are very light strings, Mr. Kowalski, and compared to 2025, they're dental floss.
     와이엇: 아주 가벼운 끈들이에요, 코왈스키 씨. 2025년에 비하면 치실이죠.
@@ -217,7 +217,7 @@
     샘: 잠깐 실례할게요.
 
 068. GLORIA: I want to tell you something you already know, so you hear it from somebody else. In 2025 he had all the leverage, and today you do.
-    글로리아: 너도 아는 걸 다른 사람한테서 듣게 말해 줄게. 2025년엔 저 사람이 레버리지를 다 쥐고 있었는데, 오늘은 네가 쥐고 있어.
+    글로리아: 너도 아는 얘기지만, 다른 사람 입으로 한번 들어 보라고 말해 줄게. 2025년엔 저 사람이 레버리지를 다 쥐고 있었는데, 오늘은 네가 쥐고 있어.
 
 069. SAM: Say why, out loud, like you do with the numbers.
     샘: 왜 그런지 숫자처럼 소리 내서 말해 줘요.
@@ -234,7 +234,7 @@
 073. SAM: And what's three?
     샘: 그리고 셋은요?
 
-074. GLORIA: Three, without his money plant two is smaller and slower, but with it, it's twice the size and a year sooner. The country wants the bigger one more than we do. That's leverage, baby, so don't waste it on being polite.
+074. GLORIA: Three, without his money, plant two is smaller and slower, but with it, it's twice the size and a year sooner. The country wants the bigger one more than we do. That's leverage, baby, so don't waste it on being polite.
     글로리아: 셋, 저 사람 돈 없으면 2공장은 더 작고 더 늦지만, 있으면 두 배 크기에 1년 빨라. 나라가 우리보다 큰 공장을 더 원하고. 그게 레버리지야, 얘, 예의 차리는 데 낭비하지 마.
 
 075. SAM: Thank you, Gloria. I needed to hear it out loud.
@@ -273,7 +273,7 @@
 086. WYATT: Dr. Liu, with respect, a foreign license of this technology is a national security question.
     와이엇: 리우 박사님, 외람되지만 이 기술의 해외 라이선스는 국가안보 문제입니다.
 
-087. WEN: Then use the export control laws, which already exist and already apply to us, and I've read them more carefully than anyone in your office. I'm not giving you a second lock on the same door.
+087. WEN: Then use the export control laws. They already exist and already apply to us, and I've read them more carefully than anyone in your office. I'm not giving you a second lock on the same door.
     웬: 그럼 수출통제법을 쓰세요. 이미 있고 이미 우리한테 적용되는데, 그 법은 당신 사무소 누구보다 제가 꼼꼼히 읽었어요. 같은 문에 자물쇠를 하나 더 드리진 않을 거예요.
 
 088. BEN: She's right, Preston. Export rules cover the national security part. Your consultation clause would cover everything else, and that's the part we're refusing.
@@ -289,24 +289,24 @@
     와이엇: 그랬죠, 네.
 
 092. SAM: Today I'm the last person still talking, and I'm saying the middle is no new strings.
-    샘: 오늘은 내가 마지막까지 말하는 사람인데, 중간은 새 끈 없음이라고 말하는 거예요.
+    샘: 오늘은 내가 마지막까지 말하는 사람이고, 중간은 '새 끈 없음'이라고 말하고 있는 거예요.
 
 093. WYATT: Mr. Kowalski, my boss will ask what the taxpayer gets for forty-five million dollars.
     와이엇: 코왈스키 씨, 제 상사가 4,500만 달러로 납세자가 뭘 얻느냐고 물을 겁니다.
 
-094. SAM: He gets a factory in Ohio for fifteen years, with defense orders first in line and two hundred new jobs, and a second source for every motor in the hearing title. That's what the taxpayer gets.
+094. SAM: He gets a factory in Ohio for fifteen years with defense orders first in line, two hundred new jobs, and a second source for every motor in the hearing title. That's what the taxpayer gets.
     샘: 15년 동안 오하이오에 국방 주문이 맨 앞에 서는 공장, 새 일자리 이백 개, 그리고 청문회 제목에 나온 모든 모터의 두 번째 공급처를 얻죠. 그게 납세자가 얻는 거예요.
 
 095. WYATT: And what if I say no, or my boss says no?
     와이엇: 제가 거절하거나 제 상사가 거절하면요?
 
 096. SAM: Then we build plant two anyway, smaller and slower, with Julian's money and Calloway's. And next year, when the Senate asks why the government's motor office didn't fund the only company that testified, you tell them about the chair in the corner.
-    샘: 그럼 어쨌든 줄리언 돈이랑 캘러웨이 돈으로 더 작고 더 늦게 2공장은 지어요. 그리고 내년에 상원이 왜 정부 모터 사무소가 증언한 유일한 회사에 돈을 안 댔냐고 물으면, 구석 의자 얘기를 해요.
+    샘: 그럼 줄리언 돈이랑 캘러웨이 돈으로 어쨌든 2공장은 지어요, 더 작고 더 늦게요. 그리고 내년에 상원이 왜 정부 모터 사무소가 증언한 유일한 회사에 돈을 안 댔냐고 물으면, 구석 의자 얘기를 해요.
 
 097. WYATT: That sounds like a threat.
     와이엇: 그건 협박처럼 들리네요.
 
-098. SAM: It's a fact, and facts and threats are often neighbors, which Wen taught me.
+098. SAM: It's a fact, and facts and threats are often neighbors. Wen taught me that.
     샘: 사실이에요. 사실이랑 협박은 자주 이웃이죠, 웬이 가르쳐 줬어요.
 
 099. WEN: I said harsh and accurate, but yes, it's the same street.
@@ -318,11 +318,11 @@
 101. TYLER: Last time he stepped outside, it was eighteen degrees and his ears froze.
     타일러: 지난번에 나갔을 땐 영하 8도라서 귀가 얼었잖아요.
 
-102. EARL: Washington always makes its calls in bad weather, have you noticed?
+102. EARL: Washington always makes its calls in bad weather. Have you noticed?
     얼: 워싱턴은 꼭 날씨 나쁠 때 전화하더라, 눈치챘어?
 
 103. LINDA: Sam, it's Linda Farrow, and Preston just called me from your parking lot, sounding hot.
-    린다: 샘, 린다 패로예요. 프레스턴이 방금 당신네 주차장에서 전화했는데, 더워 보이던데요.
+    린다: 샘, 린다 패로예요. 프레스턴이 방금 당신네 주차장에서 전화했는데, 목소리가 더위 먹은 것 같던데요.
 
 104. SAM: Linda, it's good to hear your voice. Are you calling to help him or me?
     샘: 린다, 목소리 들으니 좋네요. 저 사람 도우려고 전화한 거예요, 날 도우려고 한 거예요?
@@ -381,8 +381,8 @@
 122. WYATT: He did, faster this time. Sir, can I ask you something? Your son said you kept a pamphlet from the man who came to Moraine.
     와이엇: 했죠, 이번엔 더 빨리. 어르신, 하나 여쭤봐도 될까요? 아드님이 그러던데, 모레인에 왔던 사람한테서 받은 팸플릿을 간직하셨다고요.
 
-123. STAN: It's in the kitchen drawer with the takeout menus, for nineteen years.
-    스탠: 부엌 서랍에 배달 메뉴판이랑 같이 19년 있어.
+123. STAN: It's been in the kitchen drawer with the takeout menus for nineteen years.
+    스탠: 부엌 서랍에 배달 메뉴판이랑 같이 19년째 있어.
 
 124. WYATT: What would you have wanted him to bring instead?
     와이엇: 그 사람이 대신 뭘 가져왔으면 좋으셨겠어요?
@@ -396,7 +396,7 @@
 127. STAN: You're better than the pamphlet man. He never came back at all.
     스탠: 팸플릿 그 사람보단 낫네, 그 사람은 아예 안 왔으니까.
 
-128. WYATT: My father was a lobbyist, sir, and I grew up in Virginia, and I'd never been inside a factory until I took this job. I've been inside sixty-one since, and this is the only one I came back to.
+128. WYATT: My father was a lobbyist, sir. I grew up in Virginia, and I'd never been inside a factory until I took this job. I've been inside sixty-one since, and this is the only one I came back to.
     와이엇: 제 아버지는 로비스트였어요, 어르신. 버지니아에서 자랐고, 이 일 맡기 전까진 공장 안에 들어가 본 적이 없었어요. 그 뒤로 예순한 곳에 들어가 봤는데, 다시 온 건 여기뿐이에요.
 
 129. STAN: And why is that?
@@ -448,7 +448,7 @@
     스탠: 나중에, 워싱턴 앞에선 말고.
 
 145. WYATT: Mr. Kowalski, shall we shake on it? The paper will take three weeks. Washington paper always does.
-    와이엇: 코왈스키 씨, 악수할까요? 워싱턴 서류는 늘 그래서, 서류는 3주 걸릴 거예요.
+    와이엇: 코왈스키 씨, 악수할까요? 서류는 3주 걸릴 거예요. 워싱턴 서류는 늘 그렇거든요.
 
 146. SAM: Yes, we'll shake on it.
     샘: 네, 악수하죠.

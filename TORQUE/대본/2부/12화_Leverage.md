@@ -58,7 +58,7 @@
     샘: 그럴지도. 근데 다들 그 사람을 존중해 줬으면 해. 우리 적이 아니야. 상사 있고, 대출 있고, 자석 없는 사람일 뿐이야.
 
 015. EARL: No magnets, huh? That's a hard way to live.
-    얼: 자석이 없다라. 그거 힘든 삶이지.
+    얼: 자석이 없다라. 그렇게 사는 거 힘들지.
 
 016. SAM: Okay, let's see if it spins.
     샘: 좋아, 돌아가나 보자.
@@ -100,10 +100,10 @@
     글로리아: 개리, 앉아요. 커피? 끔찍한데 뜨겁긴 해요.
 
 029. GARY: That's what I said to you in February, and you remembered.
-    개리: 2월에 제가 한 말이네요. 기억하셨네.
+    개리: 2월에 제가 한 말이네요. 기억하셨네요.
 
 030. GLORIA: I remember everything, Gary. It's my job.
-    글로리아: 난 다 기억해요, 개리. 그게 내 일이에요.
+    글로리아: 전 다 기억해요, 개리. 그게 제 일이에요.
 
 031. GARY: Okay, I'm going to be honest, because that's the only thing I have left. Can I tell you where we are?
     개리: 좋아요. 솔직하게 말할게요. 그게 저한테 남은 유일한 거라서요. 우리가 어떤 상황인지 말해도 될까요?
@@ -213,7 +213,7 @@
 066. GLORIA: In plain English, you're buying the machines that make your motors, which is faster and safer for both of us.
     글로리아: 쉬운 말로 하면, 그쪽 모터 만들 기계를 그쪽이 사는 거예요. 양쪽 다 더 빠르고 안전하죠.
 
-067. GARY: Nine hundred thousand. Let me write that down, and keep going.
+067. GARY: Nine hundred thousand. Let me write that down. Keep going.
     개리: 90만. 적어 둘게요. 계속하세요.
 
 068. GLORIA: Page eleven, the three percent price-down, is gone. There are no automatic price-downs for two years, and after that the price follows the cost of steel and copper, up or down. That's Tyler's index.
@@ -286,7 +286,7 @@
     샘: 안 돼요.
 
 091. GARY: Sam, hear me out—
-    개리: 샘, 끝까지 들어—
+    개리: 샘, 끝까지 들어 봐요—
 
 092. SAM: Gary, I'll be very clear so nobody wastes time. I was flexible on price, and Gloria on payment terms, but the source code is my walk-away point. If escrow is in the contract, I walk today, and I'll still wish you luck.
     샘: 개리, 아무도 시간 낭비 안 하게 아주 분명하게 말할게요. 가격은 제가, 지급 조건은 글로리아가 유연했지만, 소스코드는 제가 걸어 나가는 선이에요. 계약서에 에스크로가 들어가면 오늘 나가요. 그래도 행운은 빌어 드릴 거고요.
@@ -303,7 +303,7 @@
 096. SAM: Well, it's a good line.
     샘: 뭐, 좋은 대사잖아요.
 
-097. GARY: Let me call my CEO, and give me ten minutes.
+097. GARY: Let me call my CEO. Give me ten minutes.
     개리: CEO한테 전화 좀 할게요. 10분만 줘요.
 
 098. TYLER: Is he going to say yes? He has to say yes, right?
@@ -318,10 +318,10 @@
 101. SAM: No, it has to be non-exclusive. We sell to anybody who needs us. That's what keeps us alive, and honestly, it's also what keeps our price honest for you.
     샘: 안 돼요, 비독점이어야 해요. 우린 필요로 하는 누구에게든 팔아요. 그게 우리를 살아 있게 하고, 솔직히 그쪽한테 우리 가격을 정직하게 유지시키는 것도 그거예요.
 
-102. GARY: He said you'd say that, and he told me to try once.
-    개리: 그렇게 말할 거라고 하셨어요. 한 번만 시도해 보라고.
+102. GARY: He said you'd say that, and he told me to try once anyway.
+    개리: 그렇게 말할 거라고 하셨어요. 그래도 한 번은 시도해 보라고요.
 
-103. SAM: Then you tried, and tell him I respect that. There's one more thing from my side: put the ten-year motor warranty on the box. "Ten years on the motor. Made in Ohio."
+103. SAM: Then you tried. Tell him I respect that. There's one more thing from my side: put the ten-year motor warranty on the box. "Ten years on the motor. Made in Ohio."
     샘: 그럼 시도하신 거예요. 존중한다고 전해 주세요. 우리 쪽에서 하나 더요. 모터 10년 보증을 상자에 넣으세요. "모터 10년 보증. 메이드 인 오하이오."
 
 104. GARY: That's Harold's idea.
@@ -334,7 +334,7 @@
     개리: 코트니가 좋아하겠네요. 월요일에 "내 조용한 세탁기 어디 있어요?"라고 전화 왔어요. 5월에 시연을 원해요.
 
 107. SAM: She'll have it. So are we done? That's sixty-one dollars, no price-down for two years, then Tyler's index, net sixty, and a nine hundred thousand tooling advance. Plus joint inspection, eight weeks of safety stock, no escrow, non-exclusive, and the warranty.
-    샘: 해 드려야죠. 그럼 다 된 거예요? 61달러, 2년간 단가 인하 없고 그다음엔 타일러 지수, 60일 지급, 설비 선급금 90만. 공동 검사, 라인 정지 벌금 대신 안전 재고 8주, 에스크로 없음, 비독점, 10년 보증.
+    샘: 해 드려야죠. 그럼 다 된 거예요? 61달러, 2년간 단가 인하 없고 그다음엔 타일러 지수, 60일 지급, 설비 선급금 90만. 그리고 공동 검사, 안전 재고 8주, 에스크로 없음, 비독점, 10년 보증.
 
 108. GARY: And eighty thousand motors starting in July, and then the Pro. My CEO will sign off today, and I have the purchase order for the first twenty thousand in my bag.
     개리: 그리고 7월부터 모터 8만 개, 그다음엔 프로. CEO가 오늘 최종 승인할 거예요. 첫 2만 개 발주서는 제 가방에 있어요.
@@ -367,7 +367,7 @@
     스탠: 내 사촌 에디가 당신네 공장에서 30년 일했어. 제일 좋은 날은 늘 새 라인이 시작하는 날이었대. 다들 둘러서서 첫 번째 제품이 나오는 걸 지켜봤다더군.
 
 118. GARY: Eddie, Marcy's Eddie, with the truck horn laugh! Sir, when the first Ferrox motor goes into a Haverford washer, I'll call you, and you can come stand around and watch.
-    개리: 에디, 트럭 경적 웃음의 마시네 에디! 선생님, 첫 번째 페록스 모터가 해버퍼드 세탁기에 들어갈 때 전화드릴게요. 오셔서 둘러서서 보세요.
+    개리: 에디, 트럭 경적처럼 웃는 마시네 에디요! 선생님, 첫 번째 페록스 모터가 해버퍼드 세탁기에 들어갈 때 전화드릴게요. 오셔서 둘러서서 보세요.
 
 119. STAN: I'll bring Eddie, and he'll laugh the whole time.
     스탠: 에디 데려가지. 내내 웃을 거야.
