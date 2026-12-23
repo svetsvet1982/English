@@ -21,7 +21,7 @@
     댄: 서류 폭탄이네요. 증언 녹취 직전에 상대를 서류에 파묻어서 제때 아무것도 못 찾게 하는 거예요.
 
 003. AISHA: You know who taught me that phrase? You did, in 2025, when we did it to a plaintiff in Connecticut.
-    아이샤: 그 말 누가 가르쳐 줬는지 알아요? 당신이요. 2025년에 코네티컷 원고한테 우리가 그렇게 했잖아요.
+    아이샤: 그 말 누가 가르쳐 줬는지 알아요? 댄이요. 2025년에 코네티컷 원고한테 우리가 그렇게 했잖아요.
 
 004. DAN: I remember, and I'm not proud of it. Did you get any sleep?
     댄: 기억나요. 자랑스럽진 않아요. 잠은 좀 잤어요?
@@ -36,7 +36,7 @@
     아이샤: 그래서 일요일 새벽 세 시에 이걸 찾았어요. 1만 1,004쪽. 아래쪽 칸 읽어 보세요.
 
 008. DAN: It says, "Supervisor's Review, Body-Worn Camera Activation, Incident 02-15-27. Officer Coyle: activated, yes. Officer Duffy: activated, yes. Sergeant Brennan: activated, yes." And it's signed by M. Brennan.
-    댄: "감독자 검토, 바디캠 작동 여부. 사건 02-15-27. 코일 경관: 작동, 예. 더피 경관: 작동, 예. 브레넌 경사: 작동, 예." 서명은 M. 브레넌.
+    댄: "감독자 검토, 바디캠 작동 여부. 사건 02-15-27. 코일 순경: 작동, 예. 더피 순경: 작동, 예. 브레넌 경사: 작동, 예." 서명은 M. 브레넌.
 
 009. AISHA: That's three yeses, but in the video, there are no red lights on Coyle or Duffy, none at all.
     아이샤: 예가 세 개예요. 근데 영상에선 코일이랑 더피한테 빨간불이 없어요. 하나도요.
@@ -47,16 +47,16 @@
 011. AISHA: Facts first, feelings after. The fact is that it's one checkbox, and the feeling is that I want to scream.
     아이샤: 사실 먼저, 감정은 나중에. 사실은 체크박스 하나라는 거고, 감정은 소리 지르고 싶다는 거예요.
 
-012. BRODY: Dan, Aisha, welcome to the Law Department! Sorry about the coffee, because it's terrible, and you'd think the biggest city in America could afford better beans, but apparently it can't. Sit anywhere you like.
+012. BRODY: Dan, Aisha, welcome to the Law Department! Sorry about the coffee, which is terrible. You'd think the biggest city in America could afford better beans, but apparently it can't. Sit anywhere you like.
     브로디: 댄! 아이샤! 법무국에 오신 걸 환영해요. 커피는 미안해요, 끔찍하거든요. 미국 최대 도시면 더 좋은 원두 살 수 있을 것 같은데, 못 하나 봐요. 아무 데나 앉으세요.
 
-013. DAN: Nate, you got the big conference room, with the view too.
+013. DAN: Nate, you got the big conference room, and the view too.
     댄: 네이트, 큰 회의실 잡았네. 전망까지.
 
 014. BRODY: I learned from the best. Always take the big room. Make the other side feel small. You said that to me in 2021.
     브로디: 최고한테 배웠죠. 항상 큰 방을 잡아라. 상대가 작게 느껴지게. 2021년에 그러셨잖아요.
 
-015. AISHA: He did say that, because I was sitting right next to him.
+015. AISHA: He did say that, and I was sitting right next to him.
     아이샤: 그 말 하셨어요. 제가 바로 옆에 앉아 있었거든요.
 
 016. BRODY: This is Priya Raman, a first-year who's taking notes, and this is Ms. Pell, our court reporter.
@@ -69,19 +69,19 @@
     댄: 칭찬이었으면 좋겠네요. 네이트는 도통 알 수가 없어서.
 
 019. BRODY: It's complicated, like everything with you. Did you get our production on Friday?
-    브로디: 복잡하죠. 당신 관련된 건 다 그래요. 금요일에 제출 서류 받았어요?
+    브로디: 복잡하죠. 선배님 관련된 건 다 그래요. 금요일에 제출 서류 받았어요?
 
 020. DAN: I got all fourteen thousand pages at eleven fifty-eight, which was very thoughtful timing.
     댄: 만 사천 쪽 전부 11시 58분에 받았지. 아주 사려 깊은 타이밍이더라.
 
-021. BRODY: We produce on time, because that's all the rules require. You know the strategy: delay and exhaust.
-    브로디: 우린 기한 내에 제출해요. 규칙은 그것만 요구하니까. 전략 아시잖아요. 지연시키고 지치게 하라.
+021. BRODY: We produced on time, and that's all the rules require. You know the strategy: delay and exhaust.
+    브로디: 우린 기한 내에 제출했어요. 규칙이 요구하는 건 그게 다고요. 전략 아시잖아요. 지연시키고 지치게 하라.
 
-022. DAN: I know the strategy. I know who invented it. And I know how it ends.
+022. DAN: I know the strategy, I know who invented it, and I know how it ends.
     댄: 전략 알지. 누가 만들었는지도 알고. 어떻게 끝나는지도 알아.
 
-023. BRODY: How does it end, then? Tell me, because I'm genuinely curious, Dan.
-    브로디: 그럼 어떻게 끝나는데요? 말해 줘요. 진짜 궁금해요, 댄.
+023. BRODY: How does it end, then? Tell me, since I'm genuinely curious.
+    브로디: 그럼 어떻게 끝나는데요? 말해 줘요. 진짜 궁금해서 그래요.
 
 024. DAN: With somebody on the other side who reads every page anyway. Is your witness here?
     댄: 상대편 누군가가 그래도 한 장도 빠짐없이 읽는 걸로. 증인은 왔어?
@@ -93,7 +93,7 @@
     댄: 너 예전에 상대 변호사 파묻기 직전에 "살살 해 주세요" 하곤 했지. 그것도 내가 가르쳤어.
 
 027. BRODY: Ha, then you know I don't mean it. Ms. Pell, are we ready?
-    브로디: 하, 그럼 내가 진심 아닌 거 알겠네요. 펠 씨, 준비됐어요?
+    브로디: 하, 그럼 제가 진심 아닌 거 아시겠네요. 펠 씨, 준비됐어요?
 
 028. PELL: We're ready. Sergeant, please raise your right hand. Do you swear to tell the truth, the whole truth, and nothing but the truth?
     펠: 준비됐습니다. 경사님, 오른손 드세요. 진실만을, 모든 진실을, 오직 진실만을 말할 것을 맹세합니까?
@@ -116,7 +116,7 @@
 034. DAN: Then let me explain the rules. I ask questions. You answer them under oath, just like in a courtroom. If you don't understand a question, tell me, and I'll ask it a different way. Okay?
     댄: 그럼 규칙을 설명드릴게요. 제가 질문하면 선서한 상태로 답하시는 거예요. 법정과 똑같이요. 질문을 이해 못 하시면 말씀하세요. 다르게 여쭤볼게요. 괜찮으세요?
 
-035. BRENNAN: Okay, I understand, so you'll ask it a different way if I don't get it.
+035. BRENNAN: Okay. If I don't get it, you'll ask it a different way.
     브레넌: 알겠습니다. 이해 못 하면 다르게 물어보신다는 거죠.
 
 036. DAN: If you need a break, ask. But not while a question is waiting for an answer. Okay?
@@ -134,13 +134,13 @@
 040. DAN: It's a deposition, Nate, so relevance objections are preserved for trial, and he can answer.
     댄: 증언 녹취야, 네이트. 관련성 이의는 재판까지 유보되니까 답할 수 있어.
 
-041. BRENNAN: I know Kevin. We were in the academy together, 2011. Same company. He was in my wedding, and I was in his. I held the rings. He dropped his speech cards.
+041. BRENNAN: I know Kevin. We were in the academy together in 2011, in the same company. He was in my wedding, and I was in his. I held the rings, and he dropped his speech cards.
     브레넌: 케빈 알아요. 2011년 경찰학교 동기예요. 같은 중대. 걔가 제 결혼식에 왔고 저도 걔 결혼식에 갔어요. 제가 반지를 들었고요. 걔는 연설 카드를 떨어뜨렸죠.
 
 042. DAN: Have you spoken to him since February? Even once, even briefly?
     댄: 2월 이후로 그 친구랑 얘기해 보셨어요? 한 번이라도, 잠깐이라도?
 
-043. BRENNAN: I called him three times in February. Then he stopped picking up. He hasn't talked to me since.
+043. BRENNAN: I called him three times in February, and then he stopped picking up. He hasn't talked to me since.
     브레넌: 2월에 세 번 전화했어요. 그러다 안 받더라고요. 그 뒤로 저랑 말을 안 해요.
 
 044. DAN: Thank you. Let's go to February fifteenth: where were you at nine forty p.m.?
@@ -156,22 +156,22 @@
     브레넌: 사복 팀이 크로토나 강도 사건 인상착의와 일치하는 남성을 세운다는 거였어요. 그러고 두 번째 호출이 왔어요. "저항 중."
 
 048. DAN: Who was the officer who said "resisting" on the radio?
-    댄: 무전으로 "저항 중"이라고 한 경관은 누구였습니까?
+    댄: 무전으로 "저항 중"이라고 한 순경은 누구였습니까?
 
-049. BRENNAN: It was Officer Coyle, Ryan Coyle, because it was his voice on the radio.
-    브레넌: 코일 경관이요. 라이언 코일. 무전에서 그 사람 목소리였어요.
+049. BRENNAN: It was Officer Coyle, Ryan Coyle. I knew his voice.
+    브레넌: 코일 순경이요. 라이언 코일. 목소리를 알아요.
 
 050. DAN: How long did it take you to get there?
     댄: 거기 도착하는 데 얼마나 걸렸어요?
 
-051. BRENNAN: It took less than a minute, maybe forty seconds, because I drove fast.
+051. BRENNAN: It took less than a minute, maybe forty seconds, since I drove fast.
     브레넌: 1분도 안 걸렸어요. 40초쯤. 빨리 몰았거든요.
 
 052. DAN: When you arrived on Tremont, what did you see? Please describe it.
     댄: 트레몬트에 도착했을 때 뭘 봤습니까? 묘사해 주세요.
 
-053. BRENNAN: The subject was on the ground. Officer Coyle was on top of him. Officer Duffy had his legs.
-    브레넌: 대상자가 바닥에 있었어요. 코일 순경이 그 위에 있었고요. 더피 순경이 다리를 잡고 있었어요.
+053. BRENNAN: The subject was on the ground, with Officer Coyle on top of him and Officer Duffy holding his legs.
+    브레넌: 대상자가 바닥에 있었어요. 코일 순경이 그 위에 있었고, 더피 순경이 다리를 잡고 있었어요.
 
 054. DAN: Was the subject moving at the moment you arrived?
     댄: 도착한 순간 대상자가 움직이고 있었습니까?
@@ -180,7 +180,7 @@
     브레넌: 정확히는 기억나지 않습니다. 어두웠고 빨리 일어났어요.
 
 056. DAN: Aisha, Exhibit Twelve, please. Sergeant, this is a still image from the bystander video, at one minute and twenty seconds. That's the moment you walk into the frame. Do you see yourself?
-    댄: 아이샤, 증거 12번 부탁해. 경사님, 이건 목격자 영상의 1분 20초 정지 화면이에요. 경사님이 화면에 들어오는 순간이죠. 본인 보이세요?
+    댄: 아이샤, 증거 12번 부탁해요. 경사님, 이건 목격자 영상의 1분 20초 정지 화면이에요. 경사님이 화면에 들어오는 순간이죠. 본인 보이세요?
 
 057. BRENNAN: Yes, that's me, and that's my car behind me, too.
     브레넌: 네, 저예요. 뒤에 있는 게 제 차고요.
@@ -200,14 +200,14 @@
 062. DAN: Are they cuffed at this point in the video?
     댄: 영상의 이 시점에 수갑이 채워져 있습니까?
 
-063. BRENNAN: It looks like it, yes, because Coyle had his cuffs out already.
-    브레넌: 그런 것 같습니다, 네. 코일이 이미 수갑을 꺼냈었어요.
+063. BRENNAN: It looks like it, yes. Coyle already had his cuffs out.
+    브레넌: 그런 것 같습니다, 네. 코일이 이미 수갑을 꺼내 들고 있었어요.
 
 064. DAN: Is he moving at all in this picture?
     댄: 이 사진에서 조금이라도 움직이고 있습니까?
 
-065. BRENNAN: Not in this picture. He's not moving in this picture.
-    브레넌: 이 사진에선 아니요. 이 사진에선 안 움직여요.
+065. BRENNAN: He's not moving in this picture, no.
+    브레넌: 이 사진에선 안 움직여요.
 
 066. DAN: Is he resisting anyone in this picture?
     댄: 이 사진에서 누구한테 저항하고 있습니까?
@@ -215,7 +215,7 @@
 067. BRODY: Objection. Calls for a conclusion. And Sergeant, you can only answer from what you saw that night, not from a picture taken by someone else, from a different angle, months later, under very different—
     브로디: 이의 있습니다. 결론을 요구하는 질문이에요. 그리고 경사님, 다른 사람이 다른 각도에서 몇 달 뒤에 아주 다른 상황에서 찍은 사진 말고, 그날 밤 본 것만으로 답하시면—
 
-068. DAN: Nate, that's a speaking objection, and you're coaching the witness on the record. State your objection in a few words and let him answer, because you know the rule.
+068. DAN: Nate, that's a speaking objection, and you're coaching the witness on the record. State your objection in a few words and let him answer. You know the rule.
     댄: 네이트, 그건 발언형 이의야. 기록상으로 증인을 코치하고 있잖아. 이의는 몇 마디로 하고 답하게 해. 규칙 알잖아.
 
 069. BRODY: Objection, form.
@@ -230,8 +230,8 @@
 072. DAN: What happened next, after you got out of the car?
     댄: 차에서 내린 다음엔 무슨 일이 있었습니까?
 
-073. BRENNAN: I told Coyle to get him up. We put him in the back of my car. Coyle said the kid reached for something and fought them. I believed him. I had no reason not to.
-    브레넌: 코일한테 일으켜 세우라고 했어요. 제 차 뒷자리에 태웠고요. 코일이 그 애가 뭘 꺼내려 했고 몸싸움을 했다고 했어요. 믿었어요. 안 믿을 이유가 없었으니까요.
+073. BRENNAN: I told Coyle to get him up, and we put him in the back of my car. Coyle said the kid reached for something and fought them. I believed him, because I had no reason not to.
+    브레넌: 코일한테 일으켜 세우라고 했고, 제 차 뒷자리에 태웠어요. 코일이 그 애가 뭘 꺼내려 했고 몸싸움을 했다고 했어요. 믿었어요. 안 믿을 이유가 없었으니까요.
 
 074. DAN: Did you see the punches? At second fifty and second fifty-two?
     댄: 주먹 보셨어요? 50초와 52초에?
@@ -242,7 +242,7 @@
 076. DAN: Then everything in your report about what happened before you arrived came from Officer Coyle.
     댄: 그럼 경사님이 도착하기 전 일에 관한 보고서 내용은 전부 코일 순경한테서 나온 거네요.
 
-077. BRENNAN: It came from Coyle and Duffy, but mostly Coyle, because Duffy didn't say much that night.
+077. BRENNAN: It came from Coyle and Duffy, but mostly Coyle. Duffy didn't say much that night.
     브레넌: 코일이랑 더피한테서요. 주로 코일이요. 더피는 그날 밤 말이 별로 없었어요.
 
 078. DAN: Your report says, "Subject resisted and was brought to the ground. Minimal force was used. Subject sustained injury to the face during the fall." Did you see him fall?
@@ -272,16 +272,16 @@
 086. DAN: It's just a sentence, and I'm asking if he's heard it.
     댄: 그냥 문장이야. 들어 본 적 있는지 묻는 거고.
 
-087. BRENNAN: I've heard it, because Kevin wrote it last year in a report, and everybody at the precinct heard about it.
+087. BRENNAN: I've heard it. Kevin wrote it in a report last year, and everybody at the precinct heard about it.
     브레넌: 들어 봤습니다. 케빈이 작년에 보고서에 썼어요. 관할서 사람들 다 그 얘기 들었어요.
 
 088. DAN: Why didn't you write that sentence, Sergeant? You knew the words.
     댄: 왜 그 문장을 안 쓰셨어요, 경사님? 그 말을 알고 계셨잖아요.
 
-089. BRENNAN: Because Coyle was my officer. Because I believed him. Because it was one in the morning, I'd been on for fourteen hours, and I wanted to go home to my kids.
-    브레넌: 코일이 제 부하였으니까요. 그를 믿었으니까요. 새벽 한 시였고, 열네 시간째 근무 중이었고, 애들한테 집에 가고 싶었으니까요.
+089. BRENNAN: Because Coyle was my officer, and I believed him. It was one in the morning, I'd been on for fourteen hours, and I wanted to go home to my kids.
+    브레넌: 코일이 제 부하였고, 그 친구를 믿었으니까요. 새벽 한 시였고, 열네 시간째 근무 중이었고, 집에 가서 애들 보고 싶었어요.
 
-090. DAN: Thank you, Sergeant, because that's an honest answer, and I appreciate it.
+090. DAN: Thank you, Sergeant. That's an honest answer, and I appreciate it.
     댄: 감사합니다, 경사님. 정직한 답이네요. 고맙습니다.
 
 091. DAN: Let's talk about cameras. You're the supervisor, so is it your job to make sure your officers' body-worn cameras are activated during a stop?
@@ -309,7 +309,7 @@
     브레넌: 그런 것 같습니다. 바로 켰다고 생각했는데 틀렸네요. 그 거리에서 5초는 긴 시간이에요.
 
 099. DAN: Now look at Officer Coyle's chest, and Officer Duffy's. Is there any light?
-    댄: 이제 코일 경관이랑 더피 경관 가슴을 보세요. 불이 있습니까?
+    댄: 이제 코일 순경이랑 더피 순경 가슴을 보세요. 불이 있습니까?
 
 100. BRENNAN: No, there's no light on either of them.
     브레넌: 아니요, 둘 다 불이 없습니다.
@@ -374,7 +374,7 @@
 120. BRODY: Objection, form.
     브로디: 이의, 형식.
 
-121. BRENNAN: Everybody knew, because he had three complaints in four years, and two of them were substantiated. He got a warning letter in his file, and six months later, they put him back in plainclothes.
+121. BRENNAN: Everybody knew it. He had three complaints in four years, and two of them were substantiated. He got a warning letter in his file, and six months later, they put him back in plainclothes.
     브레넌: 다들 알았어요. 4년간 민원 세 건, 그중 두 건이 사실로 확인됐어요. 경고장이 파일에 들어갔고, 여섯 달 뒤에 다시 사복 팀에 넣었어요.
 
 122. AISHA: "Substantiated" means the review board found the complaint was true.
@@ -383,7 +383,7 @@
 123. DAN: And who was it that put him back in plainclothes?
     댄: 그 사람을 다시 사복 팀에 넣은 건 누구였습니까?
 
-124. BRENNAN: The precinct and the department did, not me. I asked for him to be moved in December, in writing, to my lieutenant, and nobody answered, so I asked again in January, and it was the same thing.
+124. BRENNAN: The precinct and the department did, not me. I asked my lieutenant in writing to move him in December. Nobody answered, so I asked again in January, and it was the same thing.
     브레넌: 관할서요. 경찰청이요. 제가 아니라. 12월에 서면으로 경위한테 그 사람 옮겨 달라고 했어요. 아무도 답이 없었어요. 1월에 또 했는데 마찬가지였어요.
 
 125. DAN: You asked in writing. Do you have a copy?
@@ -431,7 +431,7 @@
 139. BRENNAN: Because when I was nineteen, a cop said it to me on Fordham Road. I asked why he stopped me, and he put me against a car and said, "Next time, don't ask why." I never forgot.
     브레넌: 열아홉 살 때 포덤 로드에서 어떤 경찰이 저한테 그렇게 말했거든요. 왜 세웠냐고 물었더니 저를 차에 밀어붙이고 "다음엔 왜냐고 묻지 마." 했어요. 한 번도 안 잊었어요.
 
-140. DAN: And then, years later, you became a cop yourself. Even after a cop said that to you on Fordham Road.
+140. DAN: And then, years later, you became a cop yourself, even after a cop said that to you on Fordham Road.
     댄: 그리고 몇 년 뒤 본인이 경찰이 되셨죠. 포덤 로드에서 경찰한테 그런 말을 듣고도요.
 
 141. BRENNAN: I became a cop so nobody would say it to a kid again. And then I said it. I heard myself say it, and I sounded exactly like him. That's the truth. Put it in your record.
@@ -452,8 +452,8 @@
 146. DAN: In 2021, I didn't know you get slower when you're angry. My father used to do that. I'm learning it late.
     댄: 2021년엔 화날수록 느려진다는 걸 몰랐어. 우리 아버지가 그러셨지. 늦게 배우는 중이야.
 
-147. BRODY: Off the record? My boss watched your press conference, and the video, probably four million times, and he wants to talk numbers soon. And he'll want it quiet and confidential.
-    브로디: 비공식으로요? 제 상사가 기자회견 봤어요. 영상도요, 아마 4백만 번은. 곧 액수 얘기 하고 싶대요. 조용히, 비밀로 하길 원할 거예요.
+147. BRODY: Off the record? My boss watched your press conference and the video, like four million other people, and he wants to talk numbers soon. He'll want it quiet and confidential.
+    브로디: 비공식으로요? 제 상사가 기자회견이랑 영상을 봤어요. 다른 4백만 명처럼요. 곧 액수 얘기 하고 싶대요. 조용히, 비밀로 하길 원할 거예요.
 
 148. DAN: It's not my decision, Nate. It's the family's. They'll decide what they want to sell and what they won't.
     댄: 그건 내가 정할 게 아니야, 네이트. 가족이 정해. 뭘 팔고 뭘 안 팔지는 그분들이 결정할 거야.
