@@ -36,7 +36,7 @@
     니나: 아무도요. 그게 우리 방식이에요.
 
 008. GRACE: Nina, while he's in there, did the library call back?
-    그레이스: 니나, 저분이 저 안에 있는 동안 물어볼게. 도서관에서 연락 왔어?
+    그레이스: 니나, 저분이 저거 들여다보는 동안 물어볼게. 도서관에서 연락 왔어?
 
 009. NINA: They did. You can have the small room on Saturday mornings, as long as you put the chairs back.
     니나: 왔어요. 의자만 제자리에 돌려놓으면 토요일 오전에 작은 방을 써도 된대요.
@@ -227,7 +227,7 @@
     그레이스: 왜 그렇게 생각하시나요?
 
 071. JAE: My friends have houses and children and opinions about kitchen floors. I have a box of washing machine parts.
-    재: 친구들은 집도 있고 아이도 있고 부엌 바닥재에 대한 견해도 있어요. 저는 세탁기 부품 한 상자가 있고요.
+    재: 친구들은 집도 있고 아이도 있고 부엌 바닥재에 대한 견해도 있어요. 저한테는 세탁기 부품 한 상자가 있고요.
 
 072. GRACE: And yet you're going ahead. Why try a third time?
     그레이스: 그런데도 밀고 나가시는군요. 왜 세 번째 도전을 하십니까?

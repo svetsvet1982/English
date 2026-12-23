@@ -76,7 +76,7 @@
 
 ## ② 본방송
 
-021. GRACE: Good evening, and welcome to Second Act. Tonight's guest is a little unusual, and I should confess at once that I have known her far too well to be impartial.
+021. GRACE: Good evening, and welcome to Second Act. Tonight's guest is a little unusual, and I should confess at once that I know her far too well to be impartial.
     그레이스: 안녕하십니까, 〈세컨드 액트〉입니다. 오늘의 손님은 조금 특별합니다. 먼저 고백하자면, 저는 이분을 너무 잘 알아서 도저히 공정할 수가 없습니다.
 
 022. GRACE: She is a graphic designer, she is twenty-four years old, and she is my daughter. Lily Miller, welcome.
@@ -107,7 +107,7 @@
     그레이스: 지금도 그러고 있네요. 제 방송에서, 모두가 보는 앞에서요.
 
 031. LILY: So are you.
-    릴리: 그쪽도요.
+    릴리: 밀러 씨도요.
 
 032. GRACE: Let us move on. When you were small, whom did you look up to?
     그레이스: 다음으로 넘어가죠. 어릴 때는 누구를 우러러봤습니까?
@@ -146,7 +146,7 @@
     그레이스: 티가 났나요?
 
 044. LILY: Never, not for a second. That was the really frightening part.
-    릴리: 한 번도, 단 일 초도요. 그게 정말 무서운 부분이었어요.
+    릴리: 한 번도, 단 일 초도요. 그게 정말 무서웠어요.
 
 045. GRACE: You've rather caught me off guard. I think the usual thing now is to go to a break.
     그레이스: 완전히 허를 찔렸네요. 보통 이럴 때는 광고를 보고 오는데요.
@@ -164,7 +164,7 @@
     그레이스: 제가 제대로 못 따라가겠는데요. 또 무엇을 지켰다는 겁니까?
 
 050. LILY: I started recording your shows. I wanted to be able to check, every single week, that you were still all right and that the smile hadn't slipped.
-    릴리: 엄마 방송을 녹화하기 시작했어요. 엄마가 아직 괜찮은지, 그 웃음이 흘러내리지 않았는지 매주 빠짐없이 확인할 수 있었으면 했어요.
+    릴리: 엄마 방송을 녹화하기 시작했어요. 엄마가 아직 괜찮은지, 그 웃음이 무너지지 않았는지 매주 빠짐없이 확인할 수 있었으면 했어요.
 
 051. GRACE: And for how long did you go on doing that?
     그레이스: 그럼 그걸 얼마 동안이나 계속했습니까?
@@ -227,7 +227,7 @@
     릴리: 너무 완벽해서요. 그렇게까지 할 수 있으면, 엄마가 진심일 때를 제가 어떻게 알겠어요?
 
 071. GRACE: That's a question I can't answer well. Some days you have a job to do and people who are counting on you, so you put your face on and you go in.
-    그레이스: 제가 제대로 답하기 어려운 질문이네요. 어떤 날은 해야 할 일이 있고 나를 믿고 있는 사람들이 있으니, 얼굴을 꾸며 쓰고 들어가는 거죠.
+    그레이스: 제가 제대로 답하기 어려운 질문이네요. 어떤 날은 해야 할 일이 있고 나를 믿고 있는 사람들이 있으니, 웃는 얼굴을 만들어 쓰고 들어가는 거죠.
 
 072. LILY: And some years?
     릴리: 어떤 해는요?
@@ -244,7 +244,7 @@
 076. LILY: If you let go of this chair, what are you afraid will happen?
     릴리: 이 의자를 내려놓으면, 무슨 일이 생길까 봐 겁나요?
 
-077. GRACE: That people will leave quietly, one after another, and I won't be on a screen any more where they can find me if they ever want to come back.
+077. GRACE: That people will leave quietly, one after another, and I won't be on a screen anymore where they can find me if they ever want to come back.
     그레이스: 사람들이 하나둘 조용히 떠나 버리고, 혹시 돌아오고 싶어져도 저를 찾을 수 있는 화면 위에 제가 더는 없게 될까 봐요.
 
 078. LILY: I waited in a parking lot, and later I used to wait up for you on election nights. I don't need a screen.
@@ -263,7 +263,7 @@
     릴리: 토요일마다 하면 되잖아요.
 
 083. GRACE: Lily Miller, thank you. I shan't say it was a pleasure, but I wouldn't have missed it.
-    그레이스: 릴리 밀러 씨, 감사합니다. 즐거웠다고는 못 하겠지만, 놓쳤더라면 안 될 시간이었습니다.
+    그레이스: 릴리 밀러 씨, 감사합니다. 즐거웠다고는 못 하겠지만, 놓치지 않아 다행입니다.
 
 084. GRACE: If someone at your table has been quiet for a long time, you might ask them one more question. And then wait.
     그레이스: 여러분의 식탁에 오랫동안 말이 없던 사람이 있다면, 질문을 하나만 더 건네 보십시오. 그리고 기다려 주십시오.
@@ -347,7 +347,7 @@
 
 | 형태 | 예문 | 턴 |
 |---|---|---|
-| 과거진행 (그때 하고 있던 일) | Twenty minutes later you were on a screen in the lobby, laughing with Ben. | 042 |
+| 과거진행 (그때 하고 있던 일) | You were holding the sandwich wrong. | 007 |
 | have not p.p. (지금까지 계속) | I haven't stopped. | 052 |
 | used to + 동사원형 (과거의 반복) | Children used to pick on me at school. | 056 |
 | had not p.p. (그전까지 안 한 일) | People telling you things they hadn't told anyone. | 064 |

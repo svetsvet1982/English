@@ -50,7 +50,7 @@
 012. SAM: Put them back. Those are the good ones.
     샘: 다시 살려 놓으세요. 그게 좋은 질문들이에요.
 
-013. NINA: Grace, you've had your dinner booking again. It popped up on the shared calendar. "Table, one, Fridays."
+013. NINA: Grace, you've made your dinner reservation again. It popped up on the shared calendar. "Table, one, Fridays."
     니나: 그레이스, 저녁 예약 또 잡으셨던데요. 공유 달력에 떴어요. "1인석, 매주 금요일."
 
 014. GRACE: Is nothing private in this place?
@@ -106,7 +106,7 @@
 030. SAM: So I fetched a blanket and covered them.
     샘: 그래서 담요를 가져다 덮어 드렸습니다.
 
-031. SAM: She thanked me as if I'd saved him. When we landed, I knew I wanted to do that and not the trolley.
+031. SAM: She thanked me as if I'd saved him. When we landed, I knew I wanted to do that and not push a drink cart.
     샘: 남편을 살려 주기라도 한 것처럼 고마워하셨어요. 착륙할 때는, 내가 할 일은 기내 카트가 아니라 이거라는 걸 알았죠.
 
 032. GRACE: What did your family make of it?
@@ -167,12 +167,12 @@
     그레이스: 대신 뭐라고 하면 좋을까요?
 
 051. SAM: Say his name. "Tell me about George." People are so afraid of reminding her, as if she might have forgotten.
-    샘: 그분 이름을 부르세요. "조지 얘기 좀 해 주세요." 다들 생각나게 할까 봐 겁내는데, 마치 잊고 있었을까 봐 그러는 것 같아요.
+    샘: 그분 이름을 부르세요. "조지 얘기 좀 해 주세요." 다들 생각나게 할까 봐 겁내는데, 부인이 잊기라도 했다는 듯이 말이죠.
 
 052. GRACE: And if she breaks down?
     그레이스: 그러다 무너져 우시면요?
 
-053. SAM: Then she breaks down with someone else in the room, which is better than the other way. You don't have to stop it or tidy it up. You haven't come round to repair a leak.
+053. SAM: Then she breaks down with someone else in the room, which is better than the other way. You don't have to stop it or tidy it up. You haven't come over to repair a leak.
     샘: 그럼 곁에 누가 있는 상태에서 우시는 거죠. 혼자 우는 것보다는 낫고요. 멈추게 하거나 수습할 필요 없어요. 누수 고치러 간 게 아니잖아요.
 
 054. GRACE: Do you ever have to hold back your own tears?
@@ -206,7 +206,7 @@
     그레이스: 끝내 하지 못한 작별은 어떻게 받아들이게 됩니까?
 
 064. SAM: Slowly, and not by pretending they had it. Some write it down. Some can't put it into words and just keep the coat.
-    샘: 천천히요. 작별한 셈 치면서는 안 돼요. 어떤 분은 글로 쓰고, 어떤 분은 말로 못 해서 그냥 외투를 간직합니다.
+    샘: 천천히요. 작별을 한 척해서 되는 일은 아니고요. 어떤 분은 글로 쓰고, 어떤 분은 말로 못 해서 그냥 외투를 간직합니다.
 
 065. GRACE: Or a mug.
     그레이스: 아니면 머그컵이나요.
@@ -224,7 +224,7 @@
     그레이스: 그 서류철은 어디서 어긋납니까?
 
 070. SAM: They're full of things: flowers, photographs, the order of the speeches. Then I ask, "Is there anything you want to have said, and to whom?" and there's usually nothing in the folder about that.
-    샘: 물건은 꽉 차 있어요. 꽃, 사진, 추도사 순서까지요. 그런데 "누구한테 꼭 해 두고 싶은 말이 있으세요?" 하고 물으면, 서류철에 그에 관한 건 대개 아무것도 없어요.
+    샘: 서류철에는 이것저것 잔뜩 들어 있어요. 꽃, 사진, 추도사 순서까지요. 그런데 "누구한테 꼭 해 두고 싶은 말이 있으세요?" 하고 물으면, 서류철에 그에 관한 건 대개 아무것도 없어요.
 
 071. GRACE: Couldn't the flowers say it?
     그레이스: 꽃이 대신 말해 줄 수는 없을까요?
@@ -247,7 +247,7 @@
 077. GRACE: Has this work changed the way you say it, on an ordinary morning?
     그레이스: 이 일을 하면서, 여느 아침의 인사 방식도 달라졌습니까?
 
-078. SAM: My husband says I've become unbearable. I can't let him walk out of the door to buy a pint of milk without stopping what I'm doing and looking at him properly.
+078. SAM: My husband says I've become unbearable. I can't let him walk out the door to buy a carton of milk without stopping what I'm doing and looking at him properly.
     샘: 남편은 제가 못 봐주겠대요. 우유 하나 사러 나가는 사람도 하던 일을 멈추고 얼굴을 제대로 보고 보내야 직성이 풀리거든요.
 
 079. GRACE: Is that fear?
@@ -259,7 +259,7 @@
 081. GRACE: What would you like people to do after watching tonight?
     그레이스: 오늘 방송을 본 분들이 무엇을 해 주길 바라십니까?
 
-082. SAM: Please don't go home and rehearse anybody's funeral. Just ring one person while it can still be a dull phone call, about the weather, or a bus, or what they're having for supper.
+082. SAM: Please don't go home and rehearse anybody's funeral. Just call one person while it can still be a dull phone call, about the weather, or a bus, or what they're having for supper.
     샘: 집에 가서 누구 장례식을 미리 연습하진 마세요. 그냥 아직 별일 없는 통화가 가능할 때 한 사람에게 전화하세요. 날씨 얘기든, 버스 얘기든, 저녁에 뭐 먹느냐는 얘기든요.
 
 083. GRACE: A dull one?
@@ -273,7 +273,7 @@
 
 ## ③ 방송 후
 
-086. NINA: That's us done. Sam, one of the camera guys is asking for your card, and he looks perfectly healthy.
+086. NINA: And that's a wrap. Sam, one of the camera guys is asking for your card, and he looks perfectly healthy.
     니나: 다 끝났습니다. 샘, 카메라 감독 한 분이 명함을 달라는데, 아주 멀쩡해 보이거든요.
 
 087. SAM: The healthy ones are my favorite. Grace, you asked me how long lilies last.
@@ -298,7 +298,7 @@
     니나: 케이블 내려놓을 수 있는데요.
 
 094. GRACE: Hold on to it. I haven't got the words yet. I only know I don't want to say them over lilies.
-    그레이스: 그냥 들고 있어. 아직 말이 안 만들어졌어. 백합에 둘러싸여서 하고 싶진 않다는 것만 알겠어.
+    그레이스: 그냥 들고 있어. 아직 할 말을 못 찾았어. 백합에 둘러싸여서 하고 싶진 않다는 것만 알겠어.
 
 095. SAM: Then you're ahead of most folders.
     샘: 그럼 웬만한 서류철보다 앞서 계시네요.
@@ -312,7 +312,7 @@
 098. SAM: I'll wash these cups and get out of your way.
     샘: 저는 이 컵들 씻고 빠져 드릴게요.
 
-099. GRACE: Leave them. That one's Ben's, and I'm going to ring him about it.
+099. GRACE: Leave them. That one's Ben's, and I'm going to call him about it.
     그레이스: 두세요. 그건 벤 컵이에요. 그걸 핑계로 전화하려고요.
 
 100. GRACE: Ben? No, nothing's happened. Nobody's died. I just wanted to ask what you're having for supper.

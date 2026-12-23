@@ -63,7 +63,7 @@
     벤: 종이컵으로 할게요.
 
 017. GRACE: Before we go in, let's agree on something. We talk about your students, your classes, and the old days. Nothing about how you left.
-    그레이스: 들어가기 전에 약속 하나 해요. 학생들, 수업, 옛날 얘기는 해요. 어떻게 떠났는지는 꺼내지 말고요.
+    그레이스: 들어가기 전에 약속 하나 해요. 학생들, 수업, 옛날 얘기를 하는 거예요. 어떻게 떠났는지는 꺼내지 말고요.
 
 018. BEN: You're the host. But you used to say the interesting question is always the one people agree not to ask.
     벤: 진행자 마음이죠. 그런데 당신이 그랬잖아요. 흥미로운 질문은 늘 안 묻기로 약속한 질문이라고.
@@ -199,14 +199,14 @@
 061. GRACE: What happened after that week?
     그레이스: 그 일주일 뒤에는 어땠습니까?
 
-062. BEN: I stopped watching. On Wednesday nights I used to take the dog out, and he became the fittest dog in the county.
+062. BEN: I stopped watching. On Wednesday nights I started taking the dog out, and he became the fittest dog in the county.
     벤: 방송을 끊었어요. 수요일 밤마다 개를 데리고 나갔는데, 덕분에 우리 개가 군에서 제일 튼튼한 개가 됐죠.
 
 063. GRACE: When did you start watching again?
     그레이스: 다시 보기 시작한 건 언제였습니까?
 
-064. BEN: This year. One of my students played a clip in class without knowing anything about us, a baker, and at the end he asked you whether you'd ever thought of doing something else.
-    벤: 올해요. 우리 일은 전혀 모르는 학생이 수업 시간에 영상을 하나 틀었는데, 어떤 제빵사가 나왔고 끝에 당신한테 다른 일을 생각해 본 적 있느냐고 묻더군요.
+064. BEN: This year. A student of mine who knew nothing about us played a clip of a baker in class, and at the end the baker asked you whether you'd ever thought of doing something else.
+    벤: 올해요. 우리 일은 전혀 모르는 학생이 수업 시간에 어떤 제빵사가 나온 영상을 틀었는데, 끝에 그 제빵사가 당신한테 다른 일을 생각해 본 적 있느냐고 묻더군요.
 
 065. BEN: You said you asked the questions here. You've always said that when someone gets close.
     벤: 당신은 여기선 질문은 내가 한다고 했죠. 누가 정곡에 가까이 오면 늘 그 말을 해요.
@@ -233,12 +233,12 @@
     그레이스: 다시 말씀드릴게요. 사실은 벤 씨에게 묻는 말이 아니었습니다. 저만 그랬던 건지 알고 싶었던 것 같아요.
 
 073. BEN: You weren't.
-    벤: 당신만이 아니었어요.
+    벤: 당신만 그런 게 아니었어요.
 
 074. GRACE: There may be someone watching who has lost a friend this way, without ever really knowing why. What would you tell them?
     그레이스: 오늘 시청자 중에도 이렇게, 이유도 제대로 모른 채 친구를 잃은 분이 계실지 모릅니다. 그분께 뭐라고 하시겠습니까?
 
-075. BEN: Check the story. You don't have to settle the whole history between you, or decide who was right. Just ring the person and ask one thing: "Did you really say that?"
+075. BEN: Check the story. You don't have to settle the whole history between you, or decide who was right. Just call the person and ask one thing: "Did you really say that?"
     벤: 들은 얘기를 확인하세요. 두 사람 사이의 지난 일을 전부 정리하거나 누가 옳았는지 가릴 필요는 없어요. 그냥 전화해서 하나만 물으세요. "정말 그렇게 말했어?"
 
 076. GRACE: And if the answer is yes?
@@ -348,6 +348,6 @@
 | 형태 | 예문 | 턴 |
 |---|---|---|
 | haven't p.p. + in + 기간 | The face beside me is one you haven't seen here in seven years. | 021 |
-| have been p.p.-ing + for | They've been watching for seven years. | 040 |
+| have been -ing + for | They've been watching for seven years. | 040 |
 | told + 사람 + that + 과거/과거완료 | He told me you'd had a better offer. | 044 |
 | have p.p. + every week for | I've worried about you every week for seven years. | 089 |

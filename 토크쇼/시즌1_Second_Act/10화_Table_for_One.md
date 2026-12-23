@@ -17,7 +17,7 @@
 001. GRACE: Nina, there's an enormous green suitcase in the hallway, and it's just tried to trip me.
     그레이스: 니나, 복도에 어마어마한 초록색 여행 가방이 있는데, 방금 내 발을 걸려고 했어.
 
-002. DIANE: That's mine, sorry. I'm catching a night train straight after this.
+002. DIANE: That's mine, sorry. I'm catching a night train right after this.
     다이앤: 제 거예요, 죄송해요. 끝나자마자 밤 기차를 타야 해서요.
 
 003. NINA: Tonight? Where are you off to?
@@ -65,10 +65,10 @@
 017. GRACE: Well, it is. Diane, my notes say you're a dental receptionist. Do I call you that on air, or "traveler"?
     그레이스: 효율적이긴 하잖아. 다이앤, 메모에는 치과 접수원이라고 돼 있어요. 방송에서 그렇게 부를까요, 아니면 '여행가'라고 할까요?
 
-018. DIANE: Receptionist. I want people to know you can do this on three weeks' holiday and a very ordinary salary.
+018. DIANE: Receptionist. I want people to know you can do this on three weeks of vacation and a very ordinary salary.
     다이앤: 접수원이요. 삼 주 휴가에 아주 평범한 월급으로도 할 수 있다는 걸 알리고 싶어요.
 
-019. NINA: Speaking of ordinary people, I've sent Grace the second part of my grandmother. She actually listened.
+019. NINA: Speaking of ordinary people, I've sent Grace the second part of my grandmother's recording. She actually listened.
     니나: 평범한 사람 얘기가 나와서 말인데, 할머니 녹음 2부를 그레이스한테 보냈거든요. 진짜로 들으셨어요.
 
 020. GRACE: On the bus. I missed my stop at the bit about the wedding. Right, is that our cue?
@@ -119,10 +119,10 @@
     그레이스: 무엇이 두려우셨나요? 길을 잃는 것이었나요, 아니면 다른 것이었나요?
 
 035. DIANE: Not of anything sensible like thieves or missed connections. I was afraid that people would look at me, sitting there with my big bag, and think that nobody had wanted to come.
-    다이앤: 도둑이나 열차 갈아타기 같은 말이 되는 걱정은 아니었어요. 커다란 가방을 끼고 앉아 있는 저를 보고 사람들이 '같이 가겠다는 사람이 아무도 없었나 봐' 할까 봐 겁났어요.
+    다이앤: 도둑이나 환승 열차를 놓치는 것 같은 그럴듯한 걱정은 아니었어요. 커다란 가방을 끼고 앉아 있는 저를 보고 사람들이 '같이 가겠다는 사람이 아무도 없었나 봐' 할까 봐 겁났어요.
 
 036. GRACE: If I may, let me take you to the first evening. What had you planned?
-    그레이스: 괜찮으시다면 첫날 저녁으로 모시겠습니다. 어떤 계획이었습니까?
+    그레이스: 괜찮으시다면 첫날 저녁 이야기로 가 보겠습니다. 어떤 계획이었습니까?
 
 037. DIANE: A real dinner. I wanted to treat myself, so I put on earrings and picked the restaurant with the tablecloths.
     다이앤: 제대로 된 저녁이요. 저한테 한턱 내고 싶어서 귀걸이를 하고 식탁보 깔린 식당을 골랐죠.
@@ -273,7 +273,7 @@
 
 ## ③ 방송 후
 
-086. NINA: Off air. Diane, your taxi's in eight minutes, and I've rescued your suitcase from the weather man.
+086. NINA: Off air. Diane, your taxi's in eight minutes, and I've rescued your suitcase from the weatherman.
     니나: 방송 끝. 다이앤, 택시는 팔 분 뒤에 와요. 가방은 기상 캐스터한테서 구해 놨고요.
 
 087. DIANE: Thank you. Grace, you said "sit down" at the end. Was that meant for somebody?
@@ -294,7 +294,7 @@
 092. GRACE: That's rude. It's accurate, but it's rude.
     그레이스: 무례하시네. 정확하긴 한데 무례해요.
 
-093. NINA: The place by the station takes bookings until ten. I'm only mentioning it. I can't come, I've got my grandmother.
+093. NINA: The place by the station takes reservations until ten. I'm only mentioning it. I can't come, I've got my grandmother.
     니나: 역 옆 그 식당, 예약 열 시까지 받아요. 그냥 말씀드리는 거예요. 저는 할머니한테 가야 해서 같이 못 가요.
 
 094. DIANE: And I'll be on the platform. So you'd be on your own.

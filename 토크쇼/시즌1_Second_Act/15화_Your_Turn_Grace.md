@@ -224,12 +224,12 @@
     니나: 저 이럴 때 입을 셔츠가 아닌데요.
 
 070. GRACE: Nobody ever is. A banker once spent twenty minutes ironing one.
-    그레이스: 그런 셔츠를 입은 사람은 없어. 어떤 은행원은 셔츠를 이십 분이나 다렸고.
+    그레이스: 딱 맞는 셔츠를 입고 있는 사람은 아무도 없어. 어떤 은행원은 셔츠를 이십 분이나 다렸고.
 
 071. BEN: Nina, is there anything you'd like to say before she changes her mind?
     벤: 니나, 이분 마음이 바뀌기 전에 하고 싶은 말씀 있나요?
 
-072. NINA: Only that I'm terrified, and that I've already moved the guest chair up two inches.
+072. NINA: Only that I'm terrified, and that I've already raised the guest chair two inches.
     니나: 너무 무섭다는 것, 그리고 손님 의자를 벌써 오 센티 올려놨다는 것뿐이에요.
 
 073. BEN: Grace, what will you hand over to her, apart from the chair?

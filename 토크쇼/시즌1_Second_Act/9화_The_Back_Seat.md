@@ -27,7 +27,7 @@
     루이스: 미안합니다. 이십육 년을 무전기 들고 살았더니 마이크만 보면 가만있질 못해요.
 
 005. NINA: Can you do the turtle? My nephew is five, and if I don't ask, he'll never speak to me again.
-    니나: 거북이 목소리 해 주실 수 있어요? 조카가 다섯 살인데, 안 부탁드렸다간 저랑 평생 말 안 할 거예요.
+    니나: 거북이 목소리 해 주실 수 있어요? 조카가 다섯 살인데, 부탁 안 드렸다간 저랑 평생 말 안 할 거예요.
 
 006. LUIS: "Slow down, little crab. The sea isn't going anywhere, and neither are my knees."
     루이스: "천천히 가라, 꼬마 게야. 바다는 어디 안 가고, 내 무릎도 마찬가지란다."
@@ -38,8 +38,8 @@
 008. GRACE: You don't sound anything like that when you're just talking.
     그레이스: 그냥 말씀하실 때는 전혀 그런 목소리가 아니신데요.
 
-009. LUIS: Nobody does. My wife says Pickle is much more patient than I am, and she'd have married him if he had legs that worked.
-    루이스: 누구나 그렇죠. 아내 말로는 피클이 저보다 훨씬 참을성이 많대요. 다리만 멀쩡했으면 걔랑 결혼했을 거라고요.
+009. LUIS: Nobody does. My wife says Pickle is much more patient than I am, and she'd marry him if he had legs that worked.
+    루이스: 누구나 그렇죠. 아내 말로는 피클이 저보다 훨씬 참을성이 많대요. 다리만 멀쩡하면 걔랑 결혼할 거래요.
 
 010. GRACE: Luis, I've got you down as starting on the night shift in your thirties. Is that right, or did somebody copy it wrong?
     그레이스: 루이스, 여기엔 삼십 대에 야간 근무를 시작하셨다고 돼 있어요. 맞나요, 아니면 누가 잘못 옮겨 적었나요?
@@ -124,7 +124,7 @@
 036. GRACE: Do you learn to pick up on things from the front seat?
     그레이스: 앞자리에 앉아 있으면 눈치채는 법을 배우게 됩니까?
 
-037. LUIS: You learn it by ear. If someone says "I'm fine" and then gives you the longer route home, they're not fine.
+037. LUIS: You learn it by ear. If someone says "I'm fine" and then asks you to take the long way home, they're not fine.
     루이스: 귀로 배우죠. 누가 "괜찮아요" 해 놓고 집에 더 먼 길로 가 달라고 하면, 안 괜찮은 거예요.
 
 038. GRACE: You had to read between the lines.

@@ -85,7 +85,7 @@
     그레이스: 클레어 던 씨는 도시에서 십칠 년 동안 광고 캠페인을 기획하셨습니다. 지난 삼 년은 팰로크리크 근처에서 작은 농장을 꾸려 오셨고요. 어서 오세요.
 
 023. CLAIRE: Thank you. It's lovely to sit on a chair that nothing has slept on.
-    클레어: 감사합니다. 아무것도 자고 간 적 없는 의자에 앉으니 좋네요.
+    클레어: 감사합니다. 아무것도 올라와 잔 적 없는 의자에 앉으니 좋네요.
 
 024. GRACE: What were you selling, before you were selling eggs?
     그레이스: 달걀을 팔기 전에는 무엇을 파셨습니까?
@@ -151,7 +151,7 @@
     그레이스: 할 아저씨는 어떤 분입니까?
 
 045. CLAIRE: He's seventy-six, he's farmed there all his life, and he had given me until Christmas.
-    클레어: 일흔여섯이고 평생 거기서 농사를 지은 분인데, 저는 크리스마스까지나 버틸 거라고 보셨대요.
+    클레어: 일흔여섯이고 평생 거기서 농사를 지은 분인데, 제가 크리스마스까지밖에 못 버틸 거라고 보셨대요.
 
 046. GRACE: Did he fix the pump?
     그레이스: 양수기는 고쳐 주셨나요?
@@ -192,8 +192,8 @@
 058. GRACE: What have you had to give up?
     그레이스: 무엇을 포기해야 했습니까?
 
-059. CLAIRE: I've cut back on nearly everything that comes in a paper cup. Restaurants, taxis, haircuts. Hal's wife cuts my hair on the porch.
-    클레어: 종이컵에 담겨 나오는 건 거의 다 줄였어요. 외식, 택시, 미용실. 머리는 할 아저씨 부인이 현관에서 잘라 주세요.
+059. CLAIRE: I've cut back on nearly everything. Anything that comes in a paper cup, restaurants, taxis, haircuts. Hal's wife cuts my hair on the porch.
+    클레어: 거의 다 줄였어요. 종이컵에 담겨 나오는 건 뭐든, 외식, 택시, 미용실. 머리는 할 아저씨 부인이 현관에서 잘라 주세요.
 
 060. GRACE: How do people there treat newcomers?
     그레이스: 그곳 사람들은 새로 온 사람을 어떻게 대합니까?
@@ -217,7 +217,7 @@
     그레이스: 그곳 사람이 됐다고 느낀 날이 있었습니까?
 
 067. CLAIRE: Last fall a woman at the feed store asked me how to treat a goat with a bad foot. I answered, and halfway to the truck I had to sit down.
-    클레어: 지난가을에 사료 가게에서 어떤 분이 염소 발 아픈 건 어떻게 치료하냐고 저한테 물었어요. 대답해 드리고, 트럭으로 가다가 중간에 주저앉아야 했어요.
+    클레어: 지난가을에 사료 가게에서 어떤 분이 염소 발 아픈 건 어떻게 치료하냐고 저한테 물었어요. 대답해 드리고, 트럭으로 가다 말고 주저앉고 말았어요.
 
 068. GRACE: Let me ask you the question our viewers sent in most often. When do you miss the city most?
     그레이스: 시청자분들이 가장 많이 보내 주신 질문을 드리겠습니다. 도시가 가장 그리운 순간은 언제입니까?
@@ -234,7 +234,7 @@
 072. GRACE: Did something happen?
     그레이스: 무슨 일이 있었나요?
 
-073. CLAIRE: Nothing did. That's the awful part. She cancelled a visit, I didn't suggest another date, and we've just drifted apart.
+073. CLAIRE: Nothing did. That's the awful part. She canceled a visit, I didn't suggest another date, and we've just drifted apart.
     클레어: 아무 일도 없었어요. 그게 제일 끔찍한 부분이에요. 걔가 방문을 취소했고, 제가 다른 날짜를 말 안 했고, 그렇게 그냥 멀어졌어요.
 
 074. GRACE: Have you thought about calling her?
@@ -264,7 +264,7 @@
 082. GRACE: Which was it for you?
     그레이스: 선생님은 어느 쪽이었습니까?
 
-083. CLAIRE: Away, at first. It became toward somewhere around the second lambing, although I don't keep sheep. I was helping Hal.
+083. CLAIRE: Away, at first. It became "toward" somewhere around the second lambing, although I don't keep sheep. I was helping Hal.
     클레어: 처음엔 벗어나는 쪽이었어요. 두 번째 양 출산철쯤에 '향해' 가는 것이 됐어요. 양은 안 키우지만, 할 아저씨를 돕고 있었거든요.
 
 084. GRACE: Claire Dunn, thank you. I hope Margaret keeps up the good work.
@@ -280,7 +280,7 @@
 086. NINA: We're clear. Claire, your phone's been lighting up in your coat for ten minutes.
     니나: 끝났습니다. 클레어, 외투 속 휴대전화가 십 분째 번쩍거렸어요.
 
-087. CLAIRE: It'll be Hal. The goats have got out.
+087. CLAIRE: It'll be Hal. The goats have gotten out.
     클레어: 할 아저씨일 거예요. 염소들이 탈출했겠죠.
 
 088. CLAIRE: Oh. It's not Hal. It says, "Did I just hear my name on television?"
@@ -295,8 +295,8 @@
 091. GRACE: It's my job.
     그레이스: 그게 내 직업이야.
 
-092. NINA: It's also Wednesday. Mark wants a yes or a no, and it's two days away.
-    니나: 그리고 오늘은 수요일이에요. 마크는 '한다, 안 한다'를 원하고, 이틀 남았어요.
+092. NINA: It's also Wednesday. Mark wants a yes or a no, and the deadline's in two days.
+    니나: 그리고 오늘은 수요일이에요. 마크는 '한다, 안 한다'를 원하고, 마감은 이틀 남았어요.
 
 093. GRACE: What if it's neither?
     그레이스: 둘 다 아니면?
@@ -308,7 +308,7 @@
     그레이스: 알았어. "마크, 아직 모르겠어. 예의 차리는 것도 아니고 시간 끄는 것도 아니야. 정말 모르겠어."
 
 096. NINA: That's the first true thing you've sent him all year. Shall I remind you who's coming next week, while you're being brave?
-    니나: 올해 마크한테 보낸 첫 번째 진짜 말이네요. 용감하신 김에, 다음 주에 누가 오는지 다시 알려 드릴까요?
+    니나: 올해 마크한테 보낸 처음으로 솔직한 말이네요. 용감하신 김에, 다음 주에 누가 오는지 다시 알려 드릴까요?
 
 097. GRACE: I know who's coming.
     그레이스: 누가 오는지 알아.

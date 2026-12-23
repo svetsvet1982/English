@@ -304,7 +304,7 @@
 094. GRACE: I've got a conflict.
     그레이스: 일정이 겹쳐.
 
-095. NINA: You haven't got a conflict. I do your calendar.
+095. NINA: You don't have a conflict. I do your calendar.
     니나: 안 겹쳐요. 일정은 제가 관리하잖아요.
 
 096. GRACE: I didn't like it, Nina. I sat there with mud up to my wrists while a mechanic told me I was doing fine.
@@ -313,8 +313,8 @@
 097. HELEN: That sounds about right for a first week. I'd have quit too, if I hadn't been so annoyed at that box.
     헬렌: 첫 주에는 그럴 만해요. 저도 그 상자가 그렇게까지 약 오르지 않았으면 그만뒀을 거예요.
 
-098. NINA: Lily's answered the photo you sent her. It's on your screen, I can't help seeing it.
-    니나: 따님이 보내신 사진에 답장했어요. 화면에 떠서 안 볼 수가 없네요.
+098. NINA: Lily's replied to the photo you sent her. It's on your screen, I can't help seeing it.
+    니나: 아까 보내신 사진에 따님 답장이 왔어요. 화면에 떠서 안 볼 수가 없네요.
 
 099. GRACE: "Can I have it? I need somewhere to put my keys." She wants it. Why would she want it?
     그레이스: "나 가져도 돼? 열쇠 둘 데가 필요해." 이걸 갖고 싶대. 왜 이런 걸 갖고 싶어 할까?

@@ -59,7 +59,7 @@
 015. GRACE: You didn't hear anything. Scaphoid, lunate, and then what?
     그레이스: 아무것도 못 들으신 거예요. 주상골, 월상골, 그다음은요?
 
-016. MARJORIE: Triquetrum. See, I can do it when nobody's looking at me. In class my mind just goes white.
+016. MARJORIE: Triquetrum. See, I can do it when nobody's looking at me. In class my mind just goes blank.
     마저리: 삼각골. 거봐요, 아무도 안 볼 때는 된다니까요. 수업 시간엔 머릿속이 하얘져요.
 
 017. NINA: Your phone's buzzing, Grace. It says Lily.
@@ -95,7 +95,7 @@
     그레이스: 그럼 그 친구들은 선생님을 뭐라고 부릅니까?
 
 027. MARJORIE: That's changed. In September it was "ma'am." By October it was "Mom," and someone tried "Grandma" exactly once.
-    마저리: 그게 변해 왔어요. 구월에는 "마담"이었어요. 시월쯤엔 "엄마"였고, 누가 "할머니"를 딱 한 번 시도했죠.
+    마저리: 그게 계속 바뀌었어요. 구월에는 "여사님"이었어요. 시월쯤엔 "엄마"였고, 누가 "할머니"를 딱 한 번 시도했죠.
 
 028. GRACE: What happened to that person?
     그레이스: 그 학생은 어떻게 됐나요?
@@ -131,7 +131,7 @@
     그레이스: 정말 유감입니다. 너무 개인적인 질문이 아니면 좋겠는데, 남편분은 선생님이 간호사가 되고 싶어 하신 걸 아셨나요?
 
 039. MARJORIE: He knew before I did. A night nurse used to visit us, and I'd follow her around the house asking questions until she ran out of patience.
-    마저리: 저보다 먼저 알았어요. 밤에 방문 간호사가 오곤 했는데, 제가 인내심이 바닥날 때까지 집 안을 따라다니며 질문을 해 댔거든요.
+    마저리: 저보다 먼저 알았어요. 밤에 방문 간호사가 오곤 했는데, 그분 인내심이 바닥날 때까지 제가 집 안을 졸졸 따라다니며 질문을 해 댔거든요.
 
 040. GRACE: Just so I understand, you were looking after him and studying her at the same time?
     그레이스: 제가 제대로 이해했는지 확인하자면, 남편을 돌보면서 동시에 그 간호사를 관찰하고 계셨다는 거네요?
@@ -178,7 +178,7 @@
 054. GRACE: What did she do?
     그레이스: 그 학생은 어떻게 했나요?
 
-055. MARJORIE: She said she'd got thirty-eight. We've studied together every Tuesday and Friday since then.
+055. MARJORIE: She said she'd gotten thirty-eight. We've studied together every Tuesday and Friday since then.
     마저리: 자기는 삼십팔 점이라고 하더군요. 그 뒤로 매주 화요일과 금요일에 같이 공부해요.
 
 056. GRACE: So she teaches you chemistry. What do you teach her?
@@ -208,7 +208,7 @@
 064. GRACE: Is that difficult for you?
     그레이스: 그게 힘들지는 않으신가요?
 
-065. MARJORIE: It was at first. I've raised two children and buried a husband, and suddenly I needed permission to move a pillow.
+065. MARJORIE: It was at first. I'd raised two children and buried a husband, and suddenly I needed permission to move a pillow.
     마저리: 처음엔 그랬죠. 자식 둘을 키우고 남편을 떠나보낸 사람이, 갑자기 베개 하나 옮기는 데도 허락이 필요해졌으니까요.
 
 066. GRACE: Could you say a bit more about that?
@@ -286,7 +286,7 @@
     마저리: 별거 아니에요. 지난주에 실습 지도 선생님이 "벨 씨는 아주 꼼꼼하시네요" 하시더라고요. 너무 기뻐서 적어 놨어요.
 
 090. GRACE: That isn't silly at all.
-    그레이스: 전혀 별거 아닌 게 아닌데요.
+    그레이스: 별거 아니긴요.
 
 091. MARJORIE: Priya explained it to me. I'd spent twenty-five minutes on one patient, and there were six more waiting.
     마저리: 프리야가 무슨 뜻인지 설명해 줬어요. 환자 한 명한테 이십오 분을 썼는데, 여섯 명이 더 기다리고 있었거든요.
@@ -312,7 +312,7 @@
 098. GRACE: The new one. I'm not sure I remember how.
     그레이스: 새내기라. 어떻게 하는 건지 기억이 날지 모르겠네요.
 
-099. MARJORIE: Start small. Your daughter's still waiting about Sunday.
+099. MARJORIE: Start small. Your daughter's still waiting to hear about Sunday.
     마저리: 작게 시작해요. 따님이 아직 일요일 일로 기다리고 있잖아요.
 
 100. GRACE: "Yes, I'm free. What did you have in mind?" There, sent. Now open that book, Marge. We've still got five bones to go.

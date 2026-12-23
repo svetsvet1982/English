@@ -90,7 +90,7 @@
 024. GRACE: I promise it gets better. Tell us about the first Russo's.
     그레이스: 점점 나아질 거라고 약속드립니다. 첫 번째 '루소'는 어떤 곳이었습니까?
 
-025. TONY: It was on Canal Street. We had twelve tables, red walls, and a waiting line on Fridays for almost six years.
+025. TONY: It was on Canal Street. We had twelve tables, red walls, and a line on Fridays for almost six years.
     토니: 커낼 거리에 있었습니다. 테이블 열두 개에 빨간 벽, 금요일이면 줄을 서는 가게였고, 그게 거의 육 년 갔어요.
 
 026. GRACE: So what happened?
@@ -208,7 +208,7 @@
     토니: 결심이랄 게 없었어요. 교회에서 어떤 분이 딸 약혼식 음식을 부탁했는데, 거절하기도 전에 하겠다고 해 버렸죠.
 
 064. GRACE: And that led to the food cart.
-    그레이스: 그 일이 음식 노점 수레로 이어졌군요.
+    그레이스: 그 일이 푸드 카트로 이어졌군요.
 
 065. TONY: A very small one. I sold sandwiches outside a bus station for two winters, and I wore a hat pulled low in case anyone recognized me.
     토니: 아주 작은 수레였죠. 버스 터미널 앞에서 두 번의 겨울 동안 샌드위치를 팔았는데, 누가 알아볼까 봐 모자를 푹 눌러썼어요.
@@ -298,14 +298,14 @@
 092. GRACE: I've got a very full week next week.
     그레이스: 다음 주는 일정이 꽉 찼어.
 
-093. MARK: The week after, then. I've already asked the art department to draw up a banner, just in case.
+093. MARK: The week after, then. I've already asked the art department to mock up a banner, just in case.
     마크: 그럼 그다음 주. 혹시 몰라서 미술팀에 현수막 시안은 벌써 부탁해 뒀어.
 
 094. TONY: Was that all the time you need?
     토니: 저게 '필요한 만큼'인가요?
 
 095. GRACE: About two weeks of it.
-    그레이스: 한 두 주 치쯤 되네요.
+    그레이스: 이 주 치쯤 되네요.
 
 096. TONY: You know, you've been hanging on to that thing like it's my flour bin. Sooner or later, you should tell somebody what's in it.
     토니: 그거 아까부터 제 밀가루 통처럼 꼭 끌어안고 계시네요. 언젠가는 누구한테 안에 뭐가 들었는지 말씀하셔야죠.
@@ -338,7 +338,7 @@
 | 7 | pay off | (빚을) 다 갚다 | 077 |
 | 8 | Would you mind if I asked | 여쭤봐도 괜찮겠습니까 | 034 |
 | 9 | If I'm hearing you right | 제가 제대로 들었다면 | 052 |
-| 10 | In what way? | 어떤 점에서요? | 070 |
+| 10 | In what way | 어떤 점에서요? | 070 |
 
 ### 겉뜻과 속뜻 (090)
 

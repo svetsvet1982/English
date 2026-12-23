@@ -66,7 +66,7 @@
     오언: 형편없었어요. 선택을 잘했다고 확신한 게 그때였을지도 몰라요.
 
 018. GRACE: Oh, save that for the show. Actually, no, don't save anything. I like to hear it fresh, so just stop talking to me.
-    그레이스: 어머, 그건 방송에서 해 주세요. 아니, 아무것도 아끼지 마세요. 저는 처음 듣는 게 좋으니까 이제 저한테 말 걸지 마세요.
+    그레이스: 어머, 그건 방송 때를 위해 아껴 두세요. 아니, 아껴 둘 생각도 하지 마세요. 저는 처음 듣는 게 좋으니까 이제 저한테 말 걸지 마세요.
 
 019. OWEN: Is she always like this?
     오언: 원래 늘 이러세요?
@@ -224,7 +224,7 @@
     오언: 두 번 있습니다. 두 번 다 일월이었어요.
 
 070. GRACE: Your bakery is called Second Rise. Is that a nod to our program's title?
-    그레이스: 빵집 이름이 '세컨드 라이즈'입니다. 저희 프로그램 제목에 대한 인사인가요?
+    그레이스: 빵집 이름이 '세컨드 라이즈'입니다. 저희 프로그램 제목을 의식한 건가요?
 
 071. OWEN: I wish I could say yes. It's a baking term. After you've shaped the dough, you leave it alone, and it rises a second time.
     오언: 그렇다고 하고 싶네요. 제빵 용어입니다. 반죽을 성형한 뒤 가만히 두면 두 번째로 부풀어 오르거든요.
@@ -260,7 +260,7 @@
     오언: 뭐, 은행원이었으니까요. 저도 하나 여쭤봐도 될까요? 이 일을 삼십 년 하셨는데, 다른 일을 해 볼까 생각하신 적은 없나요?
 
 082. GRACE: I'm afraid I ask the questions here.
-    그레이스: 여기서는 질문은 제가 한답니다.
+    그레이스: 여기서 질문은 제가 한답니다.
 
 083. OWEN: Of course. But that wasn't a no.
     오언: 그럼요. 하지만 "없다"는 대답은 아니었네요.
@@ -294,8 +294,8 @@
 092. GRACE: And did they notice?
     그레이스: 그래서, 알아챘나요?
 
-093. OWEN: They filled my desk in nine days. It hurt for about a week, and then it turned out to be the most freeing thing that had ever happened to me.
-    오언: 아흐레 만에 제 자리를 채우더군요. 일주일쯤 아팠는데, 알고 보니 살면서 겪은 일 중에 가장 홀가분한 일이었어요.
+093. OWEN: They had someone else at my desk in nine days. It hurt for about a week, and then it turned out to be the most freeing thing that had ever happened to me.
+    오언: 아흐레 만에 제 자리에 다른 사람이 앉아 있더군요. 일주일쯤 아팠는데, 알고 보니 살면서 겪은 일 중에 가장 홀가분한 일이었어요.
 
 094. NINA: Grace, sorry. Mark sent another message. He says, "No pressure. We just want Grace to have more time for herself."
     니나: 그레이스, 미안해요. 마크가 또 메시지를 보냈어요. "부담 갖지 마세요. 그레이스가 자기 시간을 더 가졌으면 하는 것뿐이에요."
@@ -306,7 +306,7 @@
 096. GRACE: It's lovely. In this building, it means they'd like my chair by spring.
     그레이스: 참 다정하지요. 이 건물에서는 봄까지 내 자리를 비워 달라는 뜻이에요.
 
-097. OWEN: Oh. I'm sorry. What would you do, if you don't mind my asking?
+097. OWEN: Oh. I'm sorry. What will you do, if you don't mind my asking?
     오언: 아. 유감입니다. 여쭤봐도 된다면, 그럼 뭘 하실 건가요?
 
 098. GRACE: That's the thing. I've asked hundreds of people about their second act, and when I try to picture mine, I just see an empty room.

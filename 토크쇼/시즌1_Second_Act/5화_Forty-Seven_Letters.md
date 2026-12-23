@@ -14,13 +14,13 @@
 
 ## ① 대기실
 
-001. ARTHUR: Young lady, is there anywhere in this building that sells a decent pencil? I've left mine on the bus.
+001. ARTHUR: Young lady, is there anywhere in this building that sells a decent pencil? I left mine on the bus.
     아서: 젊은 분, 이 건물에 쓸 만한 연필 파는 데가 있나요? 내 건 버스에 두고 내렸어요.
 
 002. NINA: I've got a pen.
     니나: 볼펜은 있는데요.
 
-003. ARTHUR: That's kind, but I don't trust anything I can't rub out.
+003. ARTHUR: That's kind, but I don't trust anything I can't erase.
     아서: 고맙지만, 지울 수 없는 건 못 믿겠어요.
 
 004. NINA: There's a pencil holding up Grace's hair.
@@ -175,13 +175,13 @@
     그레이스: 자꾸 여쭤서 죄송하지만, 실제로 펜을 놓으셨던 건가요?
 
 053. ARTHUR: For eleven months. I put the pages in a shoebox and told everyone that I was enjoying my retirement.
-    아서: 열한 달 동안요. 원고를 신발 상자에 넣고, 다들에게 은퇴 생활을 즐기고 있다고 말했죠.
+    아서: 열한 달 동안요. 원고를 신발 상자에 넣고, 모두에게 은퇴 생활을 즐기고 있다고 말했죠.
 
 054. GRACE: Were you enjoying it?
     그레이스: 즐거우셨나요?
 
 055. ARTHUR: I was unbearable. I reorganized the garage twice, and Bea offered to mail the thing herself.
-    아서: 나는 차마 눈 뜨고 못 볼 지경이었어요. 차고를 두 번이나 다시 정리했고, 비는 자기가 원고를 부치겠다고 나섰죠.
+    아서: 저는 옆에서 봐 주기 힘든 인간이었어요. 차고를 두 번이나 다시 정리했고, 비는 자기가 원고를 부치겠다고 나섰죠.
 
 056. GRACE: What brought you back?
     그레이스: 무엇이 다시 돌아오게 했습니까?
@@ -217,13 +217,13 @@
     그레이스: 왜요? 저 같으면 상대 마음이 바뀌기 전에 서명했을 것 같은데요.
 
 067. ARTHUR: She doesn't get married. She gets off the boat and walks into a town where nobody knows her, and that's the whole point.
-    아서: 그 여자는 결혼하지 않아요. 배에서 내려 아무도 자기를 모르는 마을로 걸어 들어가죠. 그게 이 이야기의 전부예요.
+    아서: 그 여자는 결혼하지 않아요. 배에서 내려 아무도 자기를 모르는 마을로 걸어 들어가죠. 그게 이 이야기의 핵심이에요.
 
 068. GRACE: Does she regret it?
     그레이스: 그 여자는 후회합니까?
 
 069. ARTHUR: I don't know. I stopped writing before she found out, and I rather like not knowing.
-    아서: 모르죠. 그녀가 알게 되기 전에 펜을 놓았고, 나는 모르는 게 오히려 좋아요.
+    아서: 모르죠. 그녀가 알게 되기 전에 펜을 놓았고, 저는 모르는 게 오히려 좋아요.
 
 070. GRACE: What did the second publisher offer?
     그레이스: 두 번째 출판사는 무엇을 제안했습니까?
@@ -241,7 +241,7 @@
     그레이스: 첫 책이 도착했을 때 부인께서는 어떻게 하셨나요?
 
 075. ARTHUR: She turned straight to the back to see whether I'd thanked her. Then she read the thank-you twice and went out to water the plants.
-    아서: 내가 고맙다는 말을 썼나 보려고 곧장 맨 뒷장을 펴더군요. 그 인사말을 두 번 읽고는 화분에 물을 주러 나갔어요.
+    아서: 제가 고맙다는 말을 썼나 보려고 곧장 맨 뒷장을 펴더군요. 그 인사말을 두 번 읽고는 화분에 물을 주러 나갔어요.
 
 076. GRACE: When you look back on those letters now, what do you see?
     그레이스: 이제 그 편지들을 돌아보면 무엇이 보입니까?
@@ -253,7 +253,7 @@
     그레이스: 두 번째 소설도 나올까요?
 
 079. ARTHUR: I've got eight pages and a man who repairs umbrellas. I expect he'll be turned down until I'm ninety, and I've bought a bigger shoebox.
-    아서: 여덟 쪽과 우산 고치는 남자 하나가 있어요. 내가 아흔이 될 때까지 거절당하겠지 싶어서 더 큰 신발 상자를 사 뒀어요.
+    아서: 여덟 쪽과 우산 고치는 남자 하나가 있어요. 제가 아흔이 될 때까지 거절당하겠지 싶어서 더 큰 신발 상자를 사 뒀어요.
 
 080. GRACE: Some of our viewers have a manuscript, or a song, or an idea in a drawer. What should they do tonight?
     그레이스: 시청자 가운데에는 서랍 속에 원고나 노래, 혹은 어떤 구상을 넣어 둔 분들도 있습니다. 오늘 밤 무엇을 하면 좋을까요?
@@ -277,7 +277,7 @@
 
 ## ③ 방송 후
 
-086. NINA: And we're off. Arthur, three people have called to ask where they can buy it.
+086. NINA: And we're off the air. Arthur, three people have called to ask where they can buy it.
     니나: 끝났습니다. 아서, 책을 어디서 살 수 있냐는 전화가 세 통 왔어요.
 
 087. ARTHUR: Three! Bea will want their names.
@@ -319,7 +319,7 @@
 099. GRACE: It's my pencil, Arthur.
     그레이스: 그건 제 연필이에요, 아서.
 
-100. ARTHUR: Then you've no excuse at all.
+100. ARTHUR: Then you have no excuse at all.
     아서: 그럼 핑계 댈 것도 전혀 없겠네요.
 ---
 

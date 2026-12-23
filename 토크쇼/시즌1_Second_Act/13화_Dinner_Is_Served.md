@@ -79,7 +79,7 @@
 021. GRACE: Good evening, and welcome to Second Act. We often suppose that a person who is confident in one room will be confident in every room.
     그레이스: 안녕하십니까, 〈세컨드 액트〉입니다. 우리는 흔히 한 곳에서 자신 있는 사람은 어디서나 자신 있을 거라고 생각합니다.
 
-022. GRACE: My guest has been a dentist for twenty-seven years, and two years ago he joined an amateur theatre company. Dr. Peter Novak, welcome.
+022. GRACE: My guest has been a dentist for twenty-seven years, and two years ago he joined an amateur theater company. Dr. Peter Novak, welcome.
     그레이스: 오늘의 손님은 이십칠 년째 치과의사이고, 이 년 전에 아마추어 극단에 들어갔습니다. 피터 노박 선생님, 어서 오세요.
 
 023. PETER: Thank you. Please call me Peter. "Doctor" makes people close their mouths.
@@ -103,7 +103,7 @@
 029. PETER: I once spoke about gum disease for half an hour at a wedding.
     피터: 결혼식에서 삼십 분 동안 잇몸병 얘기를 한 적이 있습니다.
 
-030. GRACE: I take it that the theatre was her idea.
+030. GRACE: I take it that the theater was her idea.
     그레이스: 그렇다면 연극은 아내분의 아이디어였겠군요.
 
 031. PETER: Her idea, my money, and a director called Mrs. Abbott who doesn't care how many degrees I have.
@@ -130,7 +130,7 @@
 038. GRACE: So why should four words be harder than a wisdom tooth?
     그레이스: 그런데 어째서 네 마디가 사랑니보다 어려울까요?
 
-039. PETER: Because in surgery, nobody is looking at me. They're looking at the ceiling, and they're hoping I'm good.
+039. PETER: Because at work, nobody is looking at me. They're looking at the ceiling, and they're hoping I'm good.
     피터: 진료할 때는 아무도 저를 안 보니까요. 천장을 보면서 제가 실력이 좋기를 바랄 뿐이죠.
 
 040. GRACE: Whereas on stage?
@@ -160,14 +160,14 @@
 048. GRACE: How do you prepare now, before you go on?
     그레이스: 지금은 무대에 오르기 전에 어떻게 준비하십니까?
 
-049. PETER: I psych myself up in the broom cupboard, where nobody can see me. I tell myself that I've faced much angrier audiences than this one, although most of them were aged six.
+049. PETER: I psych myself up in the broom closet, where nobody can see me. I tell myself that I've faced much angrier audiences than this one, although most of them were aged six.
     피터: 아무도 안 보이는 청소 도구함 안에서 스스로 기운을 북돋웁니다. 이보다 훨씬 성난 관객도 상대해 봤다고 되뇌죠. 대부분 여섯 살이었지만요.
 
 050. GRACE: Does it work?
     그레이스: 효과가 있나요?
 
 051. PETER: Not on the stage fright. That doesn't go away. It just becomes something I've met before.
-    피터: 무대 공포에는 없습니다. 그건 안 사라져요. 다만 전에 만나 본 녀석이 되는 거죠.
+    피터: 무대 공포한테는 안 통합니다. 그건 안 사라져요. 다만 전에 만나 본 녀석이 되는 거죠.
 
 052. GRACE: Have you ever seen it go badly since that audition?
     그레이스: 그 오디션 이후에도 일이 크게 잘못된 적이 있었습니까?
@@ -193,7 +193,7 @@
 059. PETER: I'd have loved to show off. You need to be able to do something first.
     피터: 저도 뽐내고 싶었죠. 그러려면 일단 뭘 할 줄 알아야 하는데요.
 
-060. GRACE: Has the theatre changed anything in your surgery?
+060. GRACE: Has the theater changed anything in your office?
     그레이스: 연극이 진료실에서도 뭔가를 바꿔 놓았습니까?
 
 061. PETER: It has. I used to say, "Just relax," which is the most useless sentence in the English language.
@@ -273,7 +273,7 @@
 
 ## ③ 방송 후
 
-086. NINA: And we're off. Lily's at the front desk, by the way. She says she'll wait.
+086. NINA: And we're off the air. Lily's at the front desk, by the way. She says she'll wait.
     니나: 끝났습니다. 참, 릴리가 안내 데스크에 와 있어요. 기다리겠대요.
 
 087. GRACE: Tell her ten minutes. Peter, would you listen to something? It's two minutes from Saturday.
@@ -298,10 +298,10 @@
     그레이스: 그게 내가 하는 일인걸요. 텔레비전에서 이 초 침묵은 대형 사고예요.
 
 094. PETER: Is Mr. Finch on television?
-    피터: 핀치 씨가 텔레비전에 나오고 있었나요?
+    피터: 핀치 씨는 텔레비전에 나오는 분인가요?
 
 095. GRACE: No. He was on a cushion.
-    그레이스: 아뇨. 방석 위에 있었죠.
+    그레이스: 아뇨. 방석에 앉아 계셨죠.
 
 096. NINA: Did you really freeze? You said on the phone that you'd frozen.
     니나: 진짜 얼어붙었어요? 전화로는 얼었다고 하셨잖아요.

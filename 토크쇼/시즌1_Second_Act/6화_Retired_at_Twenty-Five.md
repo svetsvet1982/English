@@ -57,7 +57,7 @@
     그레이스: 무슨 목소리요?
 
 015. LILY: The one you used for my entire childhood, every time I closed my bedroom door.
-    릴리: 내 방문이 닫힐 때마다, 어린 시절 내내 쓰던 그 목소리요.
+    릴리: 내가 방문 닫을 때마다, 어린 시절 내내 엄마가 쓰던 그 목소리.
 
 016. GRACE: I don't have a voice. All right, I'll call it a sport, and Lily, you can stay if you're quiet.
     그레이스: 그런 목소리 없어. 알았어, 스포츠라고 부를게. 릴리, 조용히 있으면 남아도 돼.
@@ -66,20 +66,20 @@
     릴리: 진짜? 한 번도 남으라고 한 적 없잖아.
 
 018. GRACE: You've never brought my glasses.
-    그레이스: 네가 한 번도 안경을 가져다준 적이 없잖아.
+    그레이스: 너도 안경 가져다준 건 처음이잖아.
 
 019. NINA: Grace, nine days, by the way. Mark's counting.
     니나: 그레이스, 참고로 아흐레 남았어요. 마크가 세고 있어요.
 
 020. NINA: And we're on in five. Lily, take the chair by camera two, and don't cheer.
-    니나: 그리고 오 분 전이에요. 릴리, 이 번 카메라 옆 의자에 앉고, 환호하지 말아요.
+    니나: 그리고 오 분 전이에요. 릴리, 2번 카메라 옆 의자에 앉고, 환호하지 말아요.
 
 ---
 
 ## ② 본방송
 
-021. GRACE: Good evening, and welcome to Second Act. Most of my guests began theirs after fifty. Tonight's guest had finished his first career at twenty-five.
-    그레이스: 안녕하십니까, 〈세컨드 액트〉입니다. 제 손님들은 대부분 쉰이 넘어 2막을 시작하셨습니다. 오늘의 손님은 스물다섯에 첫 번째 경력을 마쳤습니다.
+021. GRACE: Good evening, and welcome to Second Act. Most of my guests began theirs after fifty. Tonight's guest had finished his first career by twenty-five.
+    그레이스: 안녕하십니까, 〈세컨드 액트〉입니다. 제 손님들은 대부분 쉰이 넘어 2막을 시작하셨습니다. 오늘의 손님은 스물다섯에 이미 첫 번째 경력을 마쳤습니다.
 
 022. GRACE: Kevin Ahn played professionally for eight years under the name Kestrel. He now teaches mathematics at a public high school. Welcome.
     그레이스: 케빈 안 씨는 '케스트렐'이라는 이름으로 팔 년 동안 프로 선수로 뛰었습니다. 지금은 공립 고등학교에서 수학을 가르칩니다. 어서 오세요.
@@ -103,7 +103,7 @@
     그레이스: 그 시절에 다들 어디에서 지내셨나요?
 
 029. KEVIN: In a house with five other boys and one refrigerator. We weren't friends exactly, but I could recognize any of them by the way he typed.
-    케빈: 남자애 다섯 명, 냉장고 하나와 한집에 살았어요. 딱히 친구라고 하긴 그랬지만, 타자 소리만 들어도 누군지 알았죠.
+    케빈: 남자애 다섯 명, 냉장고 하나와 한집에 살았어요. 딱히 친구라고 하긴 뭐했지만, 타자 소리만 들어도 누군지 알았죠.
 
 030. GRACE: What did your parents make of it?
     그레이스: 부모님은 어떻게 생각하셨습니까?
@@ -133,7 +133,7 @@
     그레이스: 무슨 일이 벌어지고 있는지 팀의 누구에게 말씀하셨나요?
 
 039. KEVIN: No. I practiced more. I was doing sixteen hours a day, and I burned through two wrists and most of my patience.
-    케빈: 아뇨. 연습을 더 했어요. 하루 열여섯 시간을 했고, 양쪽 손목과 인내심 대부분을 다 써 버렸죠.
+    케빈: 아뇨. 연습을 더 했어요. 하루 열여섯 시간을 했고, 양쪽 손목을 망가뜨리고 인내심도 거의 바닥냈죠.
 
 040. GRACE: Would it be fair to say that the harder you worked, the further you fell behind?
     그레이스: 열심히 할수록 더 뒤처졌다고 하면 맞는 표현일까요?
@@ -145,7 +145,7 @@
     그레이스: 캐물으려는 건 아닙니다만, 팀에서 나가 달라고 하던가요?
 
 043. KEVIN: Not asked. They moved me to the bench, very kindly, and gave me the new boy to train.
-    케빈: 나가라고 하지는 않았어요. 아주 친절하게 저를 후보로 돌리고, 그 신입을 가르치라고 맡겼죠.
+    케빈: 나가라고 하지는 않았어요. 아주 친절하게 저를 후보로 돌리고, 그 신입을 가르치는 일을 맡겼죠.
 
 044. GRACE: And did you actually train the person who'd taken your seat?
     그레이스: 그래서 자기 자리를 차지한 사람을 정말 가르치셨습니까?
@@ -159,7 +159,7 @@
 047. KEVIN: The moment when he stopped copying me and did something I hadn't thought of. It felt better than winning, and that annoyed me too.
     케빈: 그 애가 저를 따라 하기를 멈추고 제가 생각 못 한 걸 해내는 순간이요. 이기는 것보다 기분이 좋았는데, 그것도 약이 올랐어요.
 
-048. GRACE: What was the day you announced that you'd retire like?
+048. GRACE: What was the day you announced your retirement like?
     그레이스: 은퇴를 발표하던 날은 어땠습니까?
 
 049. KEVIN: I decided to step down on a Monday, I posted three sentences, and I turned off my phone. Then I cried on the bathroom floor.
@@ -199,7 +199,7 @@
     그레이스: 교직은 어떻게 시작하게 됐습니까?
 
 061. KEVIN: I went back to get my degree, and I was older than the other students and much worse at getting up in the morning.
-    케빈: 학위를 마치러 다시 학교에 갔는데, 다른 학생들보다 나이는 많고 아침에 일어나는 건 훨씬 못했어요.
+    케빈: 학위를 따러 다시 학교에 갔는데, 다른 학생들보다 나이는 많고 아침에 일어나는 건 훨씬 못했어요.
 
 062. GRACE: Did you find it easy to fit in with them?
     그레이스: 그 학생들과 쉽게 어울리셨습니까?
@@ -296,7 +296,7 @@
     그레이스: 나 왜 떨어지는 거야? 아직 아무것도 안 건드렸는데.
 
 092. LILY: You walked off the roof. Go left. Your other left.
-    릴리: 지붕에서 걸어 나갔어. 왼쪽으로 가. 그쪽 말고 진짜 왼쪽.
+    릴리: 지붕 밖으로 걸어 나갔잖아. 왼쪽으로 가. 그쪽 말고 진짜 왼쪽.
 
 093. KEVIN: For a first game, that was almost thirty seconds.
     케빈: 첫판치고는 거의 삼십 초나 버티셨네요.
@@ -305,7 +305,7 @@
     그레이스: 친절하게 말하지 마요. 방금 그게 뭔지 배웠으니까.
 
 095. LILY: Okay, you were terrible. Do you want to go again?
-    릴리: 알았어, 엄마 진짜 못해. 한 번 더 할래?
+    릴리: 알았어, 엄마 진짜 못했어. 한 번 더 할래?
 
 096. GRACE: Yes. Why are you looking at me like that?
     그레이스: 그래. 왜 그런 눈으로 봐?
@@ -350,7 +350,7 @@
 
 | 형태 | 예문 | 턴 |
 |---|---|---|
-| had + p.p. (그때 이미 끝난 일) | Tonight's guest had finished his first career at twenty-five. | 021 |
+| had + p.p. (그때 이미 끝난 일) | Tonight's guest had finished his first career by twenty-five. | 021 |
 | what had taken me + 기간 | he did in an afternoon what had taken me a month. | 041 |
 | have never + p.p. | I've never seen you do something badly and ask for more. | 097 |
 | have been -ing + for | I've been dropping it off for forty minutes. | 008 |
