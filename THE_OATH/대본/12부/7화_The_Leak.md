@@ -7,7 +7,7 @@
 > - 배경: 오벌 오피스, 레베카 스톤과 편집국장과의 통화(2037년 8월 17일 월 밤 9시) → 같은 방, 기사가 나간 아침(8월 18일 화 오전 6시 30분) → 브레이디 브리핑룸과 뒤 복도(오후 1시) → 오벌 오피스, 법무장관과 FBI 국장(밤 8시 30분). 늦여름.
 > - 등장인물: Dan, Aisha, June, Rebecca Stone, Nathan Pryor(<The Capitol Ledger> 편집국장, 새 단역), Attorney General Patricia Okonjo, Ambassador Clare Whitlock, Secretary of Defense Graham Pell, Gloria Teng(AP), Chet Dawson(하트랜드 레코드), FBI Director Helen Cho(새 단역), Frank DeLuca(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a leak / a leaker", "a source", "hold a story", "prior restraint", "the Espionage Act", "classified", "We don't comment on diplomatic conversations.", "a free press", "subpoena a reporter", "the news media guidelines", "go dark"
+> - 이번 화의 핵심 표현: "a leak / a leaker", "a source", "hold a story", "off the record", "the Espionage Act", "classified", "We don't comment on diplomatic conversations.", "a free press", "subpoena a reporter", "as a last resort", "go dark"
 > - 복선/연결: 5화 사란의 조건("신문에 나면 문이 닫힌다")·서른 명 · 6화 레베카의 전화 · 11부 9화 준의 브리핑 규칙·텡·도슨 · 8화 내부자 · 11부 17화 레베카와 "Before, not after." · 8부 15화 레베카가 파헤친 후원금
 
 ---
@@ -71,8 +71,8 @@
 019. PRYOR: Mr. President, if we take out the name, the date, and the house, we still run the story tomorrow, because the back channel, the talks, and the license are the news.
     프라이어: 대통령님, 이름이랑 날짜랑 집을 빼도 기사는 내일 나갑니다. 뒷 채널, 대화, 허가, 그게 뉴스니까요.
 
-020. DAN: I understand, and if it runs, the talks may end. That's my fear on the record, if you want one, because talks that end can't bring anyone home.
-    댄: 알겠어요. 그리고 기사가 나가면 대화가 끝날 수도 있어요. 공개적인 두려움이 필요하시다면 그거예요. 끝난 대화로는 아무도 집에 못 데려오니까요.
+020. DAN: I understand, and if it runs, the talks may end. If you want my fear on the record, that's it. Talks that end can't bring anyone home.
+    댄: 알겠어요. 그리고 기사가 나가면 대화가 끝날 수도 있어요. 공개적으로 말할 두려움이 필요하시다면 그거예요. 끝난 대화로는 아무도 집에 못 데려와요.
 
 021. REBECCA: Mr. President, can I ask you something, not as a reporter?
     레베카: 대통령님, 기자로서 말고 하나 물어봐도 될까요?
@@ -83,8 +83,8 @@
 023. REBECCA: Fine, then as a reporter who's known you since the Bronx. If somebody inside your government thought this deal was wrong, and the only way to stop it was to tell the public, what should they do?
     레베카: 좋아요, 그럼 브롱크스 때부터 대통령님을 알아 온 기자로서요. 정부 안의 누군가가 이 거래가 틀렸다고 생각하고, 그걸 막을 유일한 방법이 대중에게 알리는 거라면, 그 사람은 어떻게 해야 하죠?
 
-024. DAN: They should go to their boss, or to an inspector general, or to Congress, because there are legal ways. They chose a newspaper.
-    댄: 상사한테 가거나 감찰관이나 의회에 가야죠. 합법적인 방법이 있으니까요. 그 사람은 신문을 골랐고요.
+024. DAN: They should go to their boss, an inspector general, or Congress. There are legal ways, and they chose a newspaper.
+    댄: 상사나 감찰관이나 의회에 가야죠. 합법적인 방법이 있는데, 그 사람은 신문을 골랐어요.
 
 025. REBECCA: Sometimes the legal ways are slower than the deal.
     레베카: 가끔은 합법적인 방법이 거래보다 느리죠.
@@ -95,7 +95,7 @@
 027. PRYOR: We'll take out the name, the date, and the house, and everything that points to the man. The rest runs tomorrow at six.
     프라이어: 이름, 날짜, 집, 그 사람을 가리키는 건 전부 빼겠습니다. 나머지는 내일 여섯 시에 나갑니다.
 
-028. DAN: Thank you, Mr. Pryor, because that's more than I expected, even if it's less than I wanted.
+028. DAN: Thank you, Mr. Pryor. That's more than I expected, even if it's less than I wanted.
     댄: 감사합니다, 프라이어 씨. 원한 것보단 적지만, 기대보단 많네요.
 
 029. PRYOR: That's usually how I know I got it right, Mr. President.
@@ -113,14 +113,14 @@
 033. DAN: I didn't ask for your source, Rebecca, and I won't. Good night.
     댄: 취재원은 묻지 않았어요, 레베카. 앞으로도 안 물을 거고요. 잘 자요.
 
-034. JUNE: Sir, that went better than I thought it would, because I was ready for them to say no to everything.
+034. JUNE: Sir, that went better than I thought it would. I was ready for them to say no to everything.
     준: 대통령님, 생각보다 잘됐어요. 전부 거절할 줄 알고 마음의 준비를 하고 있었거든요.
 
 035. DAN: It was a disaster, June, just a smaller disaster.
     댄: 재앙이었어요, 준. 좀 작은 재앙이었을 뿐이에요.
 
-036. AISHA: It's six-thirty, and it's out on the front page. Facts first, so do you want the headline?
-    아이샤: 여섯 시 반이에요. 1면에 나왔어요. 사실부터 말씀드리면, 헤드라인 들으실래요?
+036. AISHA: It's six-thirty, and it's out on the front page. Facts first: do you want the headline?
+    아이샤: 여섯 시 반이에요. 1면에 나왔어요. 사실부터요. 헤드라인 들으실래요?
 
 037. DAN: Read it to me.
     댄: 읽어 줘요.
@@ -134,7 +134,7 @@
 040. AISHA: He's not in it, except as "a Valdorian official," and there's nothing else.
     아이샤: 안 나와요. "발도리아 관리"라고만 돼 있고, 그 외엔 아무것도 없어요.
 
-041. DAN: Good, so what else is in it?
+041. DAN: Good. What else is in it?
     댄: 좋아요. 그럼 또 뭐가 있어요?
 
 042. AISHA: Paragraph six says, "According to two officials who have read the plan," so it's two, not one.
@@ -146,14 +146,14 @@
 044. AISHA: That's exactly what Frank said when I called him in Florida at five this morning. Word for word.
     아이샤: 오늘 새벽 다섯 시에 플로리다에 있는 프랭크한테 전화했더니 딱 그렇게 말했어요. 토씨 하나 안 틀리고.
 
-045. PELL: Mr. President, with respect, this is exactly what I warned you about, because now the whole world knows we were going to pay.
+045. PELL: Mr. President, with respect, this is exactly what I warned you about. Now the whole world knows we were going to pay.
     펠: 대통령님, 외람되지만 제가 경고한 게 바로 이겁니다. 이제 온 세상이 우리가 대가를 치르려 했다는 걸 알아요.
 
 046. DAN: Secretary, did you talk to Rebecca Stone?
     댄: 장관, 레베카 스톤이랑 얘기했어요?
 
-047. PELL: No, sir, I never would. I disagreed with you in the room, and I said it for the record, because that's where I say things.
-    펠: 아닙니다, 대통령님. 절대 그러지 않습니다. 전 그 방에서 반대했고 기록에 남겼습니다. 전 거기서 말합니다.
+047. PELL: No, sir, I never would. I disagreed with you in the room and said so for the record. That's where I say things.
+    펠: 아닙니다, 대통령님. 절대 그러지 않습니다. 전 그 방에서 반대했고 기록에 남겼습니다. 할 말은 거기서 합니다.
 
 048. DAN: I believe you, but I had to ask, and I'll be asking a lot of people today.
     댄: 믿어요. 하지만 물어봐야 했어요. 오늘 많은 사람한테 물어볼 거예요.
@@ -167,8 +167,8 @@
 051. WHITLOCK: He held up the newspaper and said the Americans are trying to buy Valdoria. He said there are traitors in Darovo who talk to Washington, and that they will be found.
     휘틀록: 신문을 들어 보이면서 미국인들이 발도리아를 사려 한다고 했어요. 다로보에 워싱턴과 얘기하는 배신자들이 있고, 찾아낼 거라고 했고요.
 
-052. DAN: He said traitors, plural, so what about Saran?
-    댄: 배신자들이라고 복수형을 썼네요. 그럼 사란은요?
+052. DAN: He said "traitors," plural. What about Saran?
+    댄: 배신자들이라고 복수형을 썼네요. 사란은요?
 
 053. WHITLOCK: There's nothing from him. I messaged through the Swiss at four, and there's no answer, so the door has gone dark.
     휘틀록: 아무 연락도 없어요. 네 시에 스위스 통해 메시지 보냈는데 답이 없어요. 문이 꺼져 버렸어요.
@@ -179,7 +179,7 @@
 055. WHITLOCK: Meaning nobody's home, Mr. President. Or somebody's home and can't answer.
     휘틀록: 아무도 집에 없다는 뜻이에요, 대통령님. 아니면 누군가 집에 있는데 대답을 못 하거나.
 
-056. JUNE: Sir, I brief at one, so what can I say?
+056. JUNE: Sir, I brief at one. What can I say?
     준: 대통령님, 한 시에 브리핑인데, 뭘 말할 수 있어요?
 
 057. DAN: You can't confirm the talks, and you can't deny them either, because you don't lie. So you don't comment.
@@ -191,7 +191,7 @@
 059. DAN: It is hiding, but it's honest hiding. You'll say it, and they'll know what it means, and you won't have lied.
     댄: 숨기는 거 맞아요, 정직하게 숨기는 거죠. 그렇게 말하면 다들 무슨 뜻인지 알 거고, 준은 거짓말을 안 한 거예요.
 
-060. JUNE: And the ransom question? Because Chet Dawson is going to ask it in the first minute.
+060. JUNE: And the ransom question? Chet Dawson is going to ask it in the first minute.
     준: 그리고 몸값 질문은요? 쳇 도슨이 첫 1분 안에 물을 거예요.
 
 061. DAN: That one you can answer: the United States does not pay ransom. That's true, it was true yesterday, and it'll be true tomorrow.
@@ -248,14 +248,14 @@
 078. DAWSON: You just described it, June.
     도슨: 방금 묘사했네요, 준.
 
-079. JUNE: I described medicine in general, because I'm a big fan of medicine, Chet.
+079. JUNE: I described medicine in general. I'm a big fan of medicine, Chet.
     준: 약을 일반적으로 묘사했죠. 전 약을 아주 좋아하거든요, 쳇.
 
 080. TENG: June, about the leak: will the administration investigate who talked to the Ledger, and will it go after the Ledger itself?
     텡: 준, 유출에 관해서요. 행정부는 누가 레저에 말했는지 조사할 건가요? 그리고 레저 자체를 상대로 조치할 건가요?
 
-081. JUNE: Those are two different questions, and I'll answer them in order, because the President asked me to.
-    준: 서로 다른 두 질문이네요. 대통령이 그렇게 하라고 했으니 순서대로 답할게요.
+081. JUNE: Those are two different questions, and the President asked me to answer them in order.
+    준: 서로 다른 두 질문이네요. 대통령이 순서대로 답하라고 했어요.
 
 082. JUNE: First, if classified information was shared without permission, that's a matter for the Justice Department, not for me and not for the President.
     준: 첫째, 기밀 정보가 허가 없이 공유됐다면 그건 법무부의 문제입니다. 제 문제도, 대통령 문제도 아니에요.
@@ -266,7 +266,7 @@
 084. DAWSON: Is today one of those days?
     도슨: 오늘이 그런 날인가요?
 
-085. JUNE: Chet, every day is one of those days, so next question.
+085. JUNE: Chet, every day is one of those days. Next question.
     준: 쳇, 매일이 그런 날이에요. 다음 질문요.
 
 086. REPORTER: June, a question for Rebecca, actually. She's sitting right there. Rebecca, who's your source?
@@ -284,10 +284,10 @@
 090. JUNE: I don't know, Gloria, and that's the honest answer. I wish I knew, and I'll get back to you on that when I do.
     준: 모르겠어요, 글로리아. 그게 솔직한 대답이에요. 알면 좋겠고, 알게 되면 다시 말씀드릴게요.
 
-091. TENG: Thank you, because that's the first "I don't know" from that podium in nine years.
+091. TENG: Thank you. That's the first "I don't know" I've heard from that podium in nine years.
     텡: 고마워요. 그 연단에서 9년 만에 처음 듣는 "모르겠다"예요.
 
-092. JUNE: Then I'll count that as a record, so thank you, everyone.
+092. JUNE: Then I'll count that as a record. Thank you, everyone.
     준: 그럼 기록으로 칠게요. 감사합니다, 여러분.
 
 093. REBECCA: June, wait, can I have two minutes behind the door?
@@ -299,14 +299,14 @@
 095. REBECCA: You were very good up there, June.
     레베카: 아까 아주 잘했어요, 준.
 
-096. JUNE: Don't flatter me, Rebecca, because you broke my whole week.
+096. JUNE: Don't flatter me, Rebecca. You wrecked my whole week.
     준: 띄워 주지 마세요, 레베카. 제 한 주를 통째로 망쳤잖아요.
 
 097. REBECCA: I know, and I'm sorry about your week, but I'm not sorry about the story.
     레베카: 알아요. 한 주는 미안하지만, 기사는 안 미안해요.
 
-098. JUNE: Rebecca, people could die, and you heard him last night.
-    준: 레베카, 사람들이 죽을 수도 있어요. 어젯밤 들었잖아요.
+098. JUNE: Rebecca, people could die. You heard him say so last night.
+    준: 레베카, 사람들이 죽을 수도 있어요. 어젯밤 그 말 들었잖아요.
 
 099. REBECCA: I heard him. That's why there's no name, no house, and no date. I took out every word that could hurt a person. What's left is what your government is doing with our money.
     레베카: 들었어요. 그래서 이름도, 집도, 날짜도 없잖아요. 사람을 다치게 할 수 있는 단어는 전부 뺐어요. 남은 건 정부가 우리 돈으로 뭘 하고 있는지예요.
@@ -320,14 +320,14 @@
 102. JUNE: Before, not after? They used Dee's line on you?
     준: 나중 말고, 먼저? 디의 대사를 레베카한테 썼어요?
 
-103. REBECCA: Everybody in town uses Dee's line now, because it was a good line.
-    레베카: 이제 이 동네 사람들은 다 디의 대사를 써요. 좋은 대사였으니까요.
+103. REBECCA: Everybody in town uses Dee's line now. It was a good line.
+    레베카: 이제 이 동네 사람들은 다 디의 대사를 써요. 좋은 대사였거든요.
 
 104. JUNE: Will the Justice Department come after you?
     준: 법무부가 레베카를 쫓을까요?
 
-105. REBECCA: Maybe, because there's a law from 1917 called the Espionage Act. It was written for spies in the First World War, and now it's used against people who talk to reporters.
-    레베카: 아마도요. 1917년에 만든 방첩법이라는 게 있거든요. 1차 대전 때 스파이용으로 만든 법인데, 지금은 기자한테 말하는 사람들한테 써요.
+105. REBECCA: Maybe. There's a law from 1917 called the Espionage Act. It was written for spies in the First World War, and now it's used against people who talk to reporters.
+    레베카: 아마도요. 1917년에 만든 방첩법이라는 게 있어요. 1차 대전 때 스파이 잡으려고 만든 법인데, 지금은 기자한테 말하는 사람들한테 써요.
 
 106. JUNE: It's used against the people who talk, but not the reporters?
     준: 말하는 사람들한테 쓰고, 기자한텐 안 써요?
@@ -338,14 +338,14 @@
 108. JUNE: And you'd say no.
     준: 그리고 레베카는 거절하겠죠.
 
-109. REBECCA: I'd say no, because I've packed a bag before, June, in 2031. The bag is still in my closet, with three books and a toothbrush.
+109. REBECCA: I'd say no. I've packed a bag before, June, back in 2031. The bag is still in my closet, with three books and a toothbrush.
     레베카: 거절하죠. 전에 가방 싼 적 있어요, 준. 2031년에요. 그 가방 아직 옷장에 있어요. 책 세 권이랑 칫솔이 들어 있죠.
 
 110. JUNE: Which three books did you pack in that bag?
     준: 그 가방에 무슨 책 세 권을 넣었어요?
 
-111. REBECCA: That's off the record, so go throw up, because you earned it.
-    레베카: 그건 비보도예요. 가서 토해요. 그럴 자격 있어요.
+111. REBECCA: That's off the record. Now go throw up. You've earned it.
+    레베카: 그건 비보도예요. 이제 가서 토해요. 그럴 자격 있어요.
 
 112. OKONJO: Mr. President, this is Helen Cho, Director of the FBI. I asked her to come because I want you to hear it from both of us at once.
     오콘조: 대통령님, 이쪽은 FBI 국장 헬렌 조예요. 우리 둘한테서 동시에 들으시길 원해서 같이 오자고 했어요.
@@ -362,8 +362,8 @@
 116. DAN: Pat, I want to say something, and I want you to stop me if I'm wrong to say it.
     댄: 팻, 할 말이 있어요. 제가 그 말을 하는 게 잘못이면 멈춰 줘요.
 
-117. OKONJO: I always do, because it's the first thing I said to you in December.
-    오콘조: 늘 그러죠. 12월에 처음 드린 말이 그거였잖아요.
+117. OKONJO: I always do. It's the first thing I promised you in December.
+    오콘조: 늘 그러죠. 12월에 처음 약속드린 게 그거였잖아요.
 
 118. DAN: I don't want Rebecca Stone subpoenaed, and I don't want her phone records or her in front of a grand jury. Find the leak inside the government, not inside the newspaper.
     댄: 레베카 스톤한테 소환장 보내는 건 원하지 않아요. 통화 기록도, 대배심 앞에 세우는 것도요. 유출은 정부 안에서 찾아요, 신문사 안에서 말고.
@@ -374,8 +374,8 @@
 120. DAN: Am I wrong to say it?
     댄: 그 말 하는 게 잘못이에요?
 
-121. OKONJO: You're right about the law, but you're wrong to say it to me. If you tell me how to run a criminal case, I've told you what I'll do, which is hang up, politely.
-    오콘조: 법에 관해선 맞지만, 저한테 그 말을 하는 게 잘못이에요. 형사 사건을 어떻게 하라고 말씀하시면, 제가 뭘 할지 말씀드렸잖아요. 정중하게 끊을 거예요.
+121. OKONJO: You're right about the law, but you're wrong to say it to me. If you tell me how to run a criminal case, you know what I'll do: hang up, politely.
+    오콘조: 법에 관해선 맞지만, 저한테 그 말을 하는 게 잘못이에요. 형사 사건을 어떻게 하라고 말씀하시면 제가 뭘 할지 아시잖아요. 정중하게 끊을 거예요.
 
 122. DAN: We're in the same room, so you can't hang up.
     댄: 같은 방에 있으니까 못 끊잖아요.
@@ -395,7 +395,7 @@
 127. CHO: Your wife is right, sir, and with thirty, it usually takes us a few weeks.
     조: 부인 말씀이 맞습니다, 대통령님. 서른 명이면 보통 몇 주 걸립니다.
 
-128. DAN: A few weeks, and what happens when you find the person?
+128. DAN: A few weeks. And what happens when you find the person?
     댄: 몇 주라. 그럼 그 사람을 찾으면요?
 
 129. OKONJO: Then I decide whether to charge them. Not you. And before you ask, I'll decide the same way whether the person agrees with you or disagrees with you.
@@ -410,11 +410,11 @@
 132. FRANK: Danny, Aisha said you wanted me, but I'm seventy-one and I'm in Florida, so this better be good.
     프랭크: 대니, 아이샤가 네가 날 찾는다더라. 근데 나 일흔하나에 플로리다에 있으니까, 좋은 일이어야 할 거야.
 
-133. DAN: Thirty people knew, and one talked, so how would you find the one?
+133. DAN: Thirty people knew, and one talked. How would you find the one?
     댄: 서른 명이 알았고 한 명이 말했어요. 그 한 명을 어떻게 찾겠어요?
 
-134. FRANK: I wouldn't, because the FBI would. I'm retired, and I'm fishing, badly.
-    프랭크: 난 안 찾아, FBI가 찾지. 난 은퇴해서 낚시 중이야. 못하지만.
+134. FRANK: I wouldn't. The FBI would. I'm retired, and I'm fishing, badly.
+    프랭크: 난 안 찾아. FBI가 찾지. 난 은퇴해서 낚시 중이야. 잘 못하지만.
 
 135. DAN: Hypothetically, Frank.
     댄: 가정으로요, 프랭크.
@@ -428,8 +428,8 @@
 138. FRANK: Then it's probably not Pell, because people who say it for the record already got it out of their system. Look for the one who nodded.
     프랭크: 그럼 아마 펠은 아니야. 기록에 남기는 사람은 이미 속에서 털어 낸 거거든. 고개를 끄덕인 사람을 찾아.
 
-139. DAN: You mean the one who nodded.
-    댄: 고개를 끄덕인 사람이라고요.
+139. DAN: The one who nodded? What do you mean?
+    댄: 고개를 끄덕인 사람이요? 무슨 뜻이에요?
 
 140. FRANK: The one who agreed with you in the meeting and went home angry. I've been lied to by better, but that kind is the worst. They smile at you.
     프랭크: 회의에선 너한테 동의하고 집에 가서 화낸 사람. 나한테 거짓말한 놈들은 더 고수였지만, 그런 부류가 최악이야. 너한테 웃어 주거든.
@@ -443,8 +443,8 @@
 143. DAN: Of course it was a church. Is he alive?
     댄: 당연히 성당이겠죠. 살아 있어요?
 
-144. WHITLOCK: He's alive, but he's being watched, and he can't travel. He says his knee is suddenly much better, which is a joke, so he's still making jokes.
-    휘틀록: 살아 있지만 감시당하고 있고, 이동은 못 해요. 무릎이 갑자기 많이 좋아졌다는데, 농담이에요. 아직 농담을 하네요.
+144. WHITLOCK: He's alive, but he's being watched, and he can't travel. He says his knee is suddenly much better. That's a joke, so he's still making jokes.
+    휘틀록: 살아 있지만 감시당하고 있고, 이동은 못 해요. 무릎이 갑자기 많이 좋아졌대요. 농담이죠. 아직 농담을 한다는 거예요.
 
 145. DAN: What did he say, exactly?
     댄: 정확히 뭐라고 했어요?
