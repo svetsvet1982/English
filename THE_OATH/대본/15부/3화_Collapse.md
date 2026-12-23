@@ -7,14 +7,14 @@
 > - 배경: 상황실(2041년 1월 26일 토 새벽 1시 40분 — 다로보 오전 8시 40분) → 오벌 오피스, 연쇄 통화(오전 8시) → 브리핑 룸, 준의 브리핑(정오) → 상황실, 원자로 통화(오후 4시 30분) → 관저 부엌(밤 11시)
 > - 등장인물: Dan, Gen. Anne McAllister, Secretary Miriam Adler, Secretary Graham Pell, Ben, June, Speaker Carl Mabry(전화), Ambassador Hugh Barlow(전화, 신규), Director General Ingrid Solberg(국제원자력기구, 전화, 신규), Dr. Teodor Lenko(원자로 소장, 전화, 신규), Rebecca Stone, Gloria Teng(AP), Elena, Viktor Saran(문자)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a coup", "seize power", "a state of emergency", "ordered departure", "shelter in place", "nuclear safeguards", "a seal", "highly enriched uranium", "recognize a government", "a transitional council", "verify"
+> - 이번 화의 핵심 표현: "a coup", "seize power", "relieved of his duties", "shelter in place", "nuclear safeguards", "a seal", "highly enriched uranium", "recognize a government", "on the record", "a logbook"
 > - 복선/연결: 2화 미로프 충성파 기갑 부대·연구용 원자로 · 1화 사란의 경고 · 13부 2·5화 미로프·드라벤 어머니의 꿀 · 12부 16화 확신 수준 3단계 · 2화 마브리 "카메라보다 먼저 전화" · 4화 사란의 과도정부
 
 ---
 
 ## 대본
 
-001. MCALLISTER: It's Saturday, one-forty a.m. here, which is eight-forty in the morning in Darovo. Sir, it's happening, because state television switched to music twenty minutes ago.
+001. MCALLISTER: It's Saturday, one-forty a.m. here, which is eight-forty in the morning in Darovo. Sir, it's happening. State television switched to music twenty minutes ago.
     매캘리스터: 여기는 토요일 새벽 1시 40분, 다로보는 오전 8시 40분입니다. 대통령님, 벌어지고 있습니다. 20분 전에 국영 방송이 음악으로 바뀌었어요.
 
 002. DAN: Music?
@@ -59,7 +59,7 @@
 015. DAN: And what about our people over at the embassy, Anne?
     댄: 그럼 대사관에 있는 우리 사람들은요, 앤?
 
-016. BARLOW: Mr. President, this is Hugh Barlow in Darovo, and all forty-one of us are inside. We moved to minimum staff on Thursday because of your order, and it was the best order I've had all year.
+016. BARLOW: Mr. President, this is Hugh Barlow in Darovo, and all forty-one of us are inside. We moved to minimum staff on Thursday on your order, and it was the best order I've had all year.
     발로: 대통령님, 다로보의 휴 발로입니다. 마흔한 명 전원 안에 있습니다. 목요일에 대통령님 명령으로 최소 인원 체제로 바꿨는데, 올해 받은 명령 중 최고였어요.
 
 017. DAN: Hugh, what can you see from your window right now?
@@ -71,7 +71,7 @@
 019. DAN: Did the guard wave back at him?
     댄: 경비도 손 흔들어 줬어요?
 
-020. BARLOW: He's a Marine, sir, so he nodded, because Marines don't wave.
+020. BARLOW: He's a Marine, sir, so he just nodded. Marines don't wave.
     발로: 해병대원이라 고개만 끄덕였습니다. 해병대는 손을 안 흔들거든요.
 
 021. ADLER: About six hundred American citizens are still there, including students, aid workers, and a church choir from Ohio that's on tour.
@@ -98,7 +98,7 @@
 028. DAN: Went dark how? Were they turned off, or are they broken?
     댄: 어떻게 꺼졌다는 거예요? 누가 끈 거예요, 고장 난 거예요?
 
-029. MCALLISTER: We don't know, because the power in that district went out at the same time. It could be the coup, it could be a storm, or it could be someone who wants us blind.
+029. MCALLISTER: We don't know. The power in that district went out at the same time. It could be the coup, it could be a storm, or it could be someone who wants us blind.
     매캘리스터: 모릅니다. 그 구역 전기가 같은 시각에 나갔거든요. 쿠데타일 수도, 폭풍일 수도, 우리 눈을 가리고 싶은 누군가일 수도 있습니다.
 
 030. DAN: How much material is in there?
@@ -149,8 +149,8 @@
 045. MABRY: I don't write things down, I count. Call me when you find the uranium.
     마브리: 전 안 적고 셉니다. 우라늄 찾으면 전화 주세요.
 
-046. ADLER: It's eight a.m. in the Oval Office, sir. The British Prime Minister is in five minutes and the Koreans in twenty, and the International Atomic Energy Agency in Vienna is on the line now.
-    애들러: 오전 8시, 오벌 오피스입니다. 대통령님, 5분 뒤 영국 총리, 20분 뒤 한국이고, 빈의 국제원자력기구는 지금 연결돼 있어요.
+046. ADLER: It's eight a.m. in the Oval Office, sir. You have the British Prime Minister in five minutes and the Koreans in twenty, and the International Atomic Energy Agency in Vienna is on the line now.
+    애들러: 오전 8시, 오벌 오피스입니다. 대통령님, 5분 뒤 영국 총리, 20분 뒤 한국과 통화가 있고, 빈의 국제원자력기구는 지금 연결돼 있어요.
 
 047. SOLBERG: Mr. President, this is Ingrid Solberg, the Director General. We met once in Seoul, where you asked me what my inspectors eat, which nobody had ever asked.
     솔베르그: 대통령님, 잉그리드 솔베르그 사무총장입니다. 서울에서 한 번 뵀죠. 제 사찰관들이 뭘 먹는지 물으셨는데, 그런 걸 물은 사람은 처음이었어요.
@@ -179,8 +179,8 @@
 055. DAN: Everything in Darovo is near a tank this morning.
     댄: 오늘 아침 다로보의 모든 게 탱크 근처네요.
 
-056. SOLBERG: I've asked the Salvation Council to let my two inspectors drive the sixty miles to the site. They haven't answered, because they're busy being a government.
-    솔베르그: 구원위원회에 사찰관 둘이 현장까지 60마일을 차로 가게 해 달라고 요청했어요. 정부 노릇 하느라 바쁜지 답이 없어요.
+056. SOLBERG: I've asked the Salvation Council to let my two inspectors drive the sixty miles to the site. They haven't answered. I suppose they're busy being a government.
+    솔베르그: 구원위원회에 사찰관 둘이 현장까지 60마일을 차로 가게 해 달라고 요청했어요. 아직 답이 없어요. 정부 노릇 하느라 바쁜가 봐요.
 
 057. DAN: And what would it take to make them answer you?
     댄: 그럼 그 사람들이 답하게 하려면 뭐가 필요할까요?
@@ -224,7 +224,7 @@
 070. JUNE: Here's what we know: officers in Valdoria have seized power, and Draven's location is unknown.
     준: 우리가 아는 건 이렇습니다. 발도리아 장교들이 권력을 장악했고, 드라벤의 행방은 알려지지 않았습니다.
 
-071. JUNE: As for how sure we are, we have high confidence on the first point and low on the second. On the embassy being safe it's very high, because I talked to the ambassador twenty minutes ago and he was eating a granola bar.
+071. JUNE: As for how sure we are, we have high confidence on the first point and low confidence on the second. On the embassy's safety, it's very high. I talked to the ambassador twenty minutes ago, and he was eating a granola bar.
     준: 확신 정도로 말하면, 첫 번째는 높고 두 번째는 낮아요. 대사관이 안전하다는 건 아주 높고요. 20분 전에 대사님이랑 통화했는데 그래놀라 바를 드시고 계셨거든요.
 
 072. TENG: Gloria Teng, AP. June, is the administration calling this a coup?
@@ -248,8 +248,8 @@
 078. REBECCA: And are U.S. forces moving toward Valdoria right now?
     레베카: 그럼 지금 미군이 발도리아 쪽으로 움직이고 있나요?
 
-079. JUNE: No U.S. forces are entering Valdoria, although some experts are ready to help if they're asked. That's the whole answer, and I'm not hiding a bigger one.
-    준: 발도리아로 들어가는 미군은 없어요. 요청받으면 도울 준비가 된 전문가들은 있고요. 그게 대답 전부고, 더 큰 대답을 숨기고 있지 않아요.
+079. JUNE: No U.S. forces are entering Valdoria. Some experts are standing by in case they're asked to help. That's the whole answer, and I'm not hiding a bigger one.
+    준: 발도리아로 들어가는 미군은 없어요. 요청이 오면 도울 수 있게 대기 중인 전문가들은 있고요. 그게 대답 전부고, 더 큰 대답을 숨기고 있지 않아요.
 
 080. REBECCA: Is all of that on the record, June, including the part about experts?
     레베카: 전문가 얘기까지 전부 공식 발언인가요, 준?
@@ -266,8 +266,8 @@
 084. LENKO: Hello? Is this really the American president? Or is this a joke by my nephew?
     렌코: 여보세요? 정말 미국 대통령입니까? 아니면 우리 조카 장난입니까?
 
-085. DAN: It's really me, Dr. Lenko, so your nephew is safe from blame. How are you holding up?
-    댄: 정말 저예요, 렌코 박사님. 조카분은 누명 안 씁니다. 어떻게 버티고 계세요?
+085. DAN: It's really me, Dr. Lenko, and your nephew is off the hook. How are you holding up?
+    댄: 정말 저예요, 렌코 박사님. 조카분은 죄 없어요. 어떻게 버티고 계세요?
 
 086. LENKO: I'm cold, because the power is off and we're on a backup generator that's older than I am. My English is slow, so please forgive me.
     렌코: 춥습니다. 전기가 나가서 저보다 나이 많은 비상 발전기로 버티고 있어요. 제 영어가 느리니 양해해 주세요.
@@ -287,7 +287,7 @@
 091. DAN: Dr. Lenko, what about the vault? Is the uranium still there?
     댄: 렌코 박사님, 금고는요? 우라늄은 아직 거기 있어요?
 
-092. LENKO: It is there. When the soldiers left, I went down and locked the inner door. There are two keys, and one is in the Defense Ministry, and the other one is in my sock.
+092. LENKO: It is there. When the soldiers left, I went down and locked the inner door. There are two keys. One is at the Defense Ministry, and the other one is in my sock.
     렌코: 있습니다. 군인들이 떠났을 때 내려가서 안쪽 문을 잠갔어요. 열쇠가 두 개 있는데, 하나는 국방부에, 하나는 제 양말 속에 있어요.
 
 093. DAN: In your sock.
@@ -302,8 +302,8 @@
 096. DAN: Dr. Lenko, have you seen the seals on the containers?
     댄: 렌코 박사님, 용기 봉인은 보셨어요?
 
-097. LENKO: I counted them this morning with a flashlight, because of the power, and all forty-four seals are whole. I wrote it in the logbook, since the inspectors like a logbook.
-    렌코: 오늘 아침에 전기가 없어서 손전등으로 셌는데, 봉인 마흔네 개가 모두 온전합니다. 사찰관들이 일지를 좋아해서 일지에 적었어요.
+097. LENKO: I counted them this morning by flashlight, and all forty-four seals are whole. I wrote it in the logbook, because the inspectors like a logbook.
+    렌코: 오늘 아침에 손전등으로 셌는데, 봉인 마흔네 개가 모두 온전합니다. 사찰관들이 일지를 좋아해서 일지에 적었어요.
 
 098. SOLBERG: That's very good, Teodor, and it's exactly what we would have asked you to do.
     솔베르그: 아주 잘하셨어요, 테오도르. 저희가 부탁했을 바로 그거예요.
@@ -356,8 +356,8 @@
 114. DAN: Call me whatever time it is. And Director General, send them good sandwiches this time.
     댄: 몇 시든 전화 주세요. 그리고 사무총장님, 이번엔 맛있는 샌드위치 보내 주세요.
 
-115. SOLBERG: I'll send Olga's soup instead, because I think it's better.
-    솔베르그: 대신 올가의 수프를 보낼게요. 그게 더 나을 것 같아요.
+115. SOLBERG: I'll send Olga's soup instead. I hear it's better.
+    솔베르그: 대신 올가의 수프를 보낼게요. 그게 더 낫다던데요.
 
 116. ELENA: It's eleven p.m., Danny, and you've been awake for twenty-one hours.
     엘레나: 밤 11시야, 대니. 스물한 시간째 깨어 있어.
@@ -377,7 +377,7 @@
 121. DAN: And did you ever sit down?
     댄: 그래서 당신은 앉았어?
 
-122. ELENA: Never, and that's why I'm telling you to. Sit down and eat, because the eggs are cold, which means it went well.
+122. ELENA: Never, and that's why I'm telling you to. Sit down and eat. The eggs are cold, which means it went well.
     엘레나: 절대 안 앉았지. 그래서 당신한테 앉으라는 거야. 앉아서 먹어. 달걀이 식었네. 잘됐다는 뜻이지.
 
 123. DAN: It went well for one door. Everything else is still music on the television.
@@ -425,8 +425,8 @@
 137. ELENA: With the bees?
     엘레나: 벌들과 함께?
 
-138. DAN: Rose sent his mother honey in 2038 from Despina's cousin, and he'll never admit it helped.
-    댄: 엄마가 2038년에 데스피나 사촌네 꿀을 그 어머니한테 보냈어. 그게 도움이 됐다고 그는 절대 인정 안 할 거야.
+138. DAN: In 2038, Ma sent his mother honey from Despina's cousin, and he'll never admit it helped.
+    댄: 엄마가 2038년에 데스피나 사촌네 꿀을 그 어머니한테 보냈어. 그게 도움이 됐다고 드라벤은 절대 인정 안 할 거야.
 
 139. MCALLISTER: And here's the last line, sir: "Tomorrow the generals will learn that television is not a country. When they learn it, I will call you, and not before."
     매캘리스터: 그리고 마지막 줄입니다. "내일 장군들은 방송국이 나라가 아니라는 걸 알게 될 것이다. 그걸 알게 되면 전화하겠다. 그 전엔 안 한다."
@@ -434,8 +434,8 @@
 140. DAN: Anne, what does he mean when he says the army isn't all theirs?
     댄: 앤, 군대가 전부 그쪽 게 아니라는 게 무슨 뜻이에요?
 
-141. MCALLISTER: It means some units didn't follow Mirov, maybe the navy or the officers in the south. If that's true, this isn't over, and it's a fight inside the fight.
-    매캘리스터: 일부 부대가 미로프를 안 따랐다는 뜻입니다. 해군이나 남부 장교들일 수도 있고요. 그게 사실이면 끝난 게 아니라 싸움 안의 싸움입니다.
+141. MCALLISTER: It means some units didn't follow Mirov, maybe the navy or the officers in the south. If that's true, this isn't over. It's a fight inside the fight.
+    매캘리스터: 일부 부대가 미로프를 안 따랐다는 뜻입니다. 해군이나 남부 장교들일 수도 있고요. 그게 사실이면 끝난 게 아닙니다. 싸움 안의 싸움이죠.
 
 142. DAN: And what about the people watching music at home?
     댄: 그럼 집에서 음악 보는 국민들은요?
@@ -458,11 +458,11 @@
 148. ELENA: Danny, eat the cold eggs, and then sleep four hours. Then you can save the world, in that order.
     엘레나: 대니, 식은 달걀 먹고 네 시간 자. 그다음에 세상 구해. 그 순서대로.
 
-149. DAN: In that order, because those are the doctor's orders.
+149. DAN: In that order. Those are the doctor's orders.
     댄: 그 순서대로. 의사 지시니까.
 
 150. DAN: Let me say it plain. Today a bad government fell, and a seventy-year-old man locked a door and put the key in his sock. Somewhere in Darovo, people are deciding whether to pack, and tomorrow, we start there.
-    댄: 쉽게 말할게. 오늘 나쁜 정부 하나가 무너졌고, 일흔 살 노인이 문을 잠그고 열쇠를 양말에 넣었어. 다로보 어딘가에서 사람들이 짐을 쌀지 고민하고 있고, 내일은 거기서 시작하는 거야.
+    댄: 쉽게 말할게요. 오늘 나쁜 정부 하나가 무너졌고, 일흔 살 노인이 문을 잠그고 열쇠를 양말에 넣었어요. 다로보 어딘가에서 사람들이 짐을 쌀지 고민하고 있고, 내일은 거기서 시작해요.
 
 ---
 
