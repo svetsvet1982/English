@@ -159,7 +159,7 @@
     일라이: 댄이 아홉 시 사십 분에 전화했고, 우린 열한 시 십오 분에 왔어요. 로레인이 안부 전하래요. 그리고 "스테이플러 돌려줘"라고도 하셨어요.
 
 049. DAN: Aisha took the stapler. Mrs. Mejía, this is Eli Ward, and this is Frank DeLuca.
-    댄: 스테이플러는 아이샤가 가져갔어. 메히아 부인, 이쪽은 일라이 워드, 이쪽은 프랭크 들루카예요.
+    댄: 스테이플러는 아이샤가 가져갔어. 메히아 부인, 이쪽은 일라이 워드, 이쪽은 프랭크 데루카예요.
 
 050. FRANK: I'm the investigator, and I'm a retired cop, so don't hold it against me.
     프랭크: 조사관이오. 은퇴한 경찰이고. 그걸로 미워하진 마쇼.
@@ -222,7 +222,7 @@
     댄: 진지한 각오네. 어머니가 스크랩북을 새로 하나 시작하시겠다.
 
 070. ELI: There's one more thing. Last Wednesday, Sutton pleaded guilty to second-degree murder for Tony Vasquez. Marisa was there, sitting in the front row like she promised.
-    일라이: 하나 더 있어요. 지난 수요일에 서튼이 토니 바스케스 건으로 2급 살인 유죄를 인정했어요. 마리사도 거기 있었어요. 약속대로 맨 앞줄에 앉아서요.
+    일라이: 하나 더 있어요. 지난 수요일에 서턴이 토니 바스케스 건으로 2급 살인 유죄를 인정했어요. 마리사도 거기 있었어요. 약속대로 맨 앞줄에 앉아서요.
 
 071. DAN: How did you feel about that?
     댄: 기분이 어땠어?
@@ -369,7 +369,7 @@
     댄: 정말요?
 
 119. DOYLE: I have two hundred and forty employees, and some of them have mothers who need aides. I'm not doing it for you. I'm doing it for Mrs. Kowalczyk in accounting, whose mother is ninety-one.
-    도일: 직원이 240명이에요. 그중엔 어머니한테 간병인이 필요한 사람도 있어요. 의원님 때문에 하는 거 아니에요. 회계팀 코발치크 부인 때문이에요. 그분 어머니가 아흔한 살이거든요.
+    도일: 직원이 240명이에요. 그중엔 어머니한테 간병인이 필요한 사람도 있어요. 의원님 때문에 하는 거 아니에요. 회계팀 코왈치크 부인 때문이에요. 그분 어머니가 아흔한 살이거든요.
 
 120. DAN: That's a good reason. Actually, it's the best reason.
     댄: 좋은 이유네요. 사실 최고의 이유예요.

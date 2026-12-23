@@ -36,7 +36,7 @@
     두란: 다음 분. 변호인 접견이에요? 이름이랑 변호사 등록번호, 그리고 만나러 온 수용자 이름 주세요.
 
 008. DAN: Dan Reardon from the Abernathy Center, and this is Aisha Bellamy. We're here for Amara Diallo.
-    댄: 애버내시 센터의 댄 레이든이고, 이쪽은 아이샤 벨라미예요. 아마라 디알로를 만나러 왔습니다.
+    댄: 애버내시 센터의 댄 레이든이고, 이쪽은 아이샤 벨러미예요. 아마라 디알로를 만나러 왔습니다.
 
 009. DURAN: Reardon, you were here in October with the suits from the company. You stood right there and asked about the camera angles.
     두란: 레이든. 10월에 회사 양복쟁이들이랑 왔었죠. 바로 저기 서서 카메라 각도를 물어봤잖아요.
@@ -81,7 +81,7 @@
     아마라: 변호사분들이세요? 사촌이 변호사가 올 거라고 했어요. 안 믿었어요. 6월부터 여러 번 그렇게 말했거든요.
 
 023. DAN: We're the lawyers. I'm Dan Reardon, and this is Aisha Bellamy. Can I ask you something first? How do you say your name?
-    댄: 저희가 변호사예요. 저는 댄 레이든이고, 이쪽은 아이샤 벨라미예요. 먼저 하나 여쭤봐도 될까요? 성함을 어떻게 발음하세요?
+    댄: 저희가 변호사예요. 저는 댄 레이든이고, 이쪽은 아이샤 벨러미예요. 먼저 하나 여쭤봐도 될까요? 성함을 어떻게 발음하세요?
 
 024. AMARA: My name? It's Ah-MAH-rah Jah-LO, but why do you ask?
     아마라: 제 이름이요? 아-마-라 자-로예요. 근데 왜 물어요?

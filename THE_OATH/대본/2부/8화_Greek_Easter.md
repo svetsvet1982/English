@@ -33,7 +33,7 @@
     샘: 흐리스토스 아네스티, 할머니.
 
 007. ROSE: Alithos Anesti. When somebody says "He is risen," you answer, "Truly, he is risen." That's my good boy. Now go find the red eggs in the bowl on the windowsill.
-    로즈: 알리소스 아네스티. 누가 "부활하셨다" 하면 "참으로 부활하셨다" 하는 거야. 우리 착한 강아지. 이제 창턱 그릇에 있는 빨간 달걀 찾아와.
+    로즈: 알리토스 아네스티. 누가 "부활하셨다" 하면 "참으로 부활하셨다" 하는 거야. 우리 착한 강아지. 이제 창턱 그릇에 있는 빨간 달걀 찾아와.
 
 008. ZOE: Yiayia, can I keep recording? Mr. Okafor gave me extra credit last time, so this time I'm doing Easter.
     조이: 할머니, 계속 녹화해도 돼? 오카포 선생님이 지난번에 가산점 줬거든. 이번엔 부활절로 할 거야.
@@ -57,7 +57,7 @@
     엘레나: 다들 좋은 아침, 흐리스토스 아네스티. 늦어서 미안해요. 일곱 시에 끝나서 로즈 소파에서 세 시간 잤어요.
 
 015. ROSE: Alithos Anesti, my doctor. Sit down and eat a piece of bread. You're the only one who works harder than me.
-    로즈: 알리소스 아네스티, 우리 의사 선생. 앉아서 빵 한 조각 먹어. 나보다 일 많이 하는 사람은 너뿐이야.
+    로즈: 알리토스 아네스티, 우리 의사 선생. 앉아서 빵 한 조각 먹어. 나보다 일 많이 하는 사람은 너뿐이야.
 
 016. ELENA: How many night shifts do I have left, Dan? I lost count somewhere in April, around the full moon.
     엘레나: 댄, 나 야간 몇 번 남았지? 4월 보름달쯤에서 세다가 잊어버렸어.
@@ -84,7 +84,7 @@
     거스: 흐리스토스 아네스티! 로즈, 갈락토부레코 가져왔어. 두 쟁반. 하나는 식탁용, 하나는 숨겨 둘 거.
 
 024. ROSE: Alithos Anesti, Gus. Put them in the kitchen, but not that one — that one I'm hiding.
-    로즈: 알리소스 아네스티, 거스. 부엌에 둬. 그거 말고, 그건 내가 숨길 거야.
+    로즈: 알리토스 아네스티, 거스. 부엌에 둬. 그거 말고, 그건 내가 숨길 거야.
 
 025. GUS: Counselor, you're turning the lamb! Is it the usual, Counselor, two red eggs, cracked?
     거스: 변호사님! 양 돌리고 있네. 늘 먹던 걸로, 변호사님? 빨간 달걀 두 개, 깨서?
@@ -123,13 +123,13 @@
     스타티스: 로즈! 흐리스토스 아네스티! 양 돌리는 게 존 아들이야? 똑바로 서라, 얘야. 네 아버진 한 손으로 돌리고 다른 손엔 담배 들었어.
 
 037. DAN: Alithos Anesti, Mr. Stathis, but my father quit smoking in 1999.
-    댄: 알리소스 아네스티, 스타시스 아저씨. 근데 아버지는 1999년에 담배 끊으셨어요.
+    댄: 알리토스 아네스티, 스타티스 아저씨. 근데 아버지는 1999년에 담배 끊으셨어요.
 
 038. STATHIS: He quit on paper, but in the garage he smoked until 2003, and I know, because I gave him the matches.
     스타티스: 서류상으로는. 차고에선 2003년까지 피웠어. 내가 알지, 성냥을 내가 줬으니까.
 
 039. ROSE: Stathis, don't tell my grandchildren lies about their grandfather!
-    로즈: 스타시스! 우리 손주들한테 할아버지 거짓말 하지 마!
+    로즈: 스타티스! 우리 손주들한테 할아버지 거짓말 하지 마!
 
 040. STATHIS: It's not a lie, Rose. It's history, and since Zoe's recording, history has to be accurate.
     스타티스: 거짓말 아니야, 로즈. 역사지. 조이가 녹화하니까 역사는 정확해야지.
@@ -144,7 +144,7 @@
     니키: 흐리스토스 아네스티, 할머니! 아빠가 한 시간만 있을 수 있대요. 일하러 가야 한대요.
 
 044. ROSE: Alithos Anesti, my angel. One hour, we'll see about that. Kevin, come over here to me.
-    로즈: 알리소스 아네스티, 우리 천사. 한 시간이라, 두고 보자. 케빈, 이리 와.
+    로즈: 알리토스 아네스티, 우리 천사. 한 시간이라, 두고 보자. 케빈, 이리 와.
 
 045. KEVIN: Christos Anesti, Ma, but I can't stay long. I'm on at four.
     케빈: 흐리스토스 아네스티, 엄마. 근데 오래 못 있어. 네 시 근무야.
@@ -180,7 +180,7 @@
     케빈: 난 항상 이겨, 새미. 이렇게 뾰족한 데를 아래로 들어. 그럼 내가 쳐. 준비됐어? 흐리스토스 아네스티.
 
 056. SAM: Alithos Anesti. Oh no, mine cracked!
-    샘: 알리소스 아네스티. 아, 안 돼, 내 거 깨졌어!
+    샘: 알리토스 아네스티. 아, 안 돼, 내 거 깨졌어!
 
 057. KEVIN: See that? I've been undefeated since 1994.
     케빈: 봤지? 1994년부터 무패야.
@@ -225,10 +225,10 @@
     스타티스: 써. 월시는 죽었으니 고소 안 할 거다. 네 아버지는 할지도 모르지만. 변호사잖아.
 
 071. DAN: I'm not going to sue my own daughter, Mr. Stathis, I promise you that.
-    댄: 제 딸을 고소하진 않아요, 스타시스 아저씨. 약속해요.
+    댄: 제 딸을 고소하진 않아요, 스타티스 아저씨. 약속해요.
 
 072. KEVIN: Don't be so sure. He sues everybody these days, Mr. Stathis.
-    케빈: 장담하지 마세요, 스타시스 아저씨. 형은 요즘 다 고소해요.
+    케빈: 장담하지 마세요, 스타티스 아저씨. 형은 요즘 다 고소해요.
 
 073. ROSE: Kevin, we're still eating, so not yet.
     로즈: 케빈, 아직 먹는 중이야. 아직 아니야.
@@ -393,7 +393,7 @@
     케빈: 흐리스토스 아네스티.
 
 127. DAN: Alithos Anesti — and mine cracked again.
-    댄: 알리소스 아네스티. 내 거 또 깨졌네.
+    댄: 알리토스 아네스티. 내 거 또 깨졌네.
 
 128. KEVIN: I've been undefeated since 1994, except for 2006.
     케빈: 1994년부터 무패야. 2006년만 빼고.

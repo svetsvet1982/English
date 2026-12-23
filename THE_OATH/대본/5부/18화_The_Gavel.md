@@ -78,7 +78,7 @@
     로사: 여기서도 맞는 말이에요. 디 의원님도 똑같이 하셨어요.
 
 022. HINES: My buddy is Eddie Santos. Tell him the coffee on the Saratoga was terrible.
-    하인스: 내 전우는 에디 산토스요. 사라토가호 커피가 형편없었다고 전해 주세요.
+    하인스: 내 전우는 에디 산토스요. 새러토가호 커피가 형편없었다고 전해 주세요.
 
 023. DAN: Why should I tell him something like that?
     댄: 그런 걸 왜 전해 드려야 해요?

@@ -198,7 +198,7 @@
     준: 댄, 레베카가 2번 라인으로 전화했어요. 늘 2번이에요.
 
 062. REBECCA: Congressman, this is background only, not for quotes. The lawyer who registered all three LLCs has an office in Hudson Yards, on the fifty-first floor.
-    레베카: 의원님, 배경 설명용이고 인용은 안 돼요. LLC 세 개를 다 등록한 변호사 사무실이 허드슨 야드에 있어요. 51층이요.
+    레베카: 의원님, 배경 설명용이고 인용은 안 돼요. LLC 세 개를 다 등록한 변호사 사무실이 허드슨 야즈에 있어요. 51층이요.
 
 063. DAN: Is it the same lawyer who set up Ridgeline last year?
     댄: 작년에 리지라인을 만든 그 변호사랑 같은 사람이에요?
@@ -237,7 +237,7 @@
     댄: 좋아요. 명단에서 첫 번째가 누구예요?
 
 075. AISHA: Brent Halvorsen runs a hedge fund in Greenwich, but he votes in Manhattan, and he's a bundler. Let me explain before you ask.
-    아이샤: 브렌트 할보슨이요. 그리니치에서 헤지펀드를 하는데 투표는 맨해튼에서 해요. 번들러예요. 묻기 전에 설명할게요.
+    아이샤: 브렌트 핼버슨이요. 그리니치에서 헤지펀드를 하는데 투표는 맨해튼에서 해요. 번들러예요. 묻기 전에 설명할게요.
 
 076. DAN: Thank you. I was about to.
     댄: 고마워요. 막 물어보려던 참이었어요.
@@ -252,19 +252,19 @@
     아이샤: 직접 물어봐요. 그게 늘 핵심 질문이에요. 지금 걸어요.
 
 080. HALVORSEN: Congressman, Brent Halvorsen here, and I'm a big fan, a huge one! "Name one" was classic, and my kids made it a ringtone.
-    할보슨: 의원님! 브렌트 할보슨입니다. 완전 팬이에요, 왕팬! "한 명만 대 보세요"는 명장면이었죠. 애들이 그걸 벨소리로 해 놨어요.
+    핼버슨: 의원님! 브렌트 핼버슨입니다. 완전 팬이에요, 왕팬! "한 명만 대 보세요"는 명장면이었죠. 애들이 그걸 벨소리로 해 놨어요.
 
 081. DAN: Thank you, Mr. Halvorsen, and I appreciate you taking my call.
-    댄: 감사합니다, 할보슨 씨. 전화 받아 주셔서 고맙습니다.
+    댄: 감사합니다, 핼버슨 씨. 전화 받아 주셔서 고맙습니다.
 
 082. HALVORSEN: Call me Brent. Look, I can do four hundred easily, maybe five, because my guys love an outsider. There's just one small thing first.
-    할보슨: 브렌트라고 부르세요. 저기, 40만은 쉽게 돼요. 50만도 될지 모르고요. 우리 친구들이 아웃사이더를 좋아하거든요. 먼저 작은 거 하나만요.
+    핼버슨: 브렌트라고 부르세요. 저기, 40만은 쉽게 돼요. 50만도 될지 모르고요. 우리 친구들이 아웃사이더를 좋아하거든요. 먼저 작은 거 하나만요.
 
 083. DAN: And what's the small thing?
     댄: 그 작은 게 뭔데요?
 
 084. HALVORSEN: There's a very technical tax provision called carried interest that nobody cares about. We just want you to stay quiet on it, not vote for it, just stay quiet.
-    할보슨: 성과보수라는 아주 기술적인 세금 조항이 있어요. 아무도 신경 안 쓰는 거죠. 그냥 거기에 대해 조용히 있어 주시면 돼요. 찬성하란 게 아니라 그냥 조용히요.
+    핼버슨: 성과보수라는 아주 기술적인 세금 조항이 있어요. 아무도 신경 안 쓰는 거죠. 그냥 거기에 대해 조용히 있어 주시면 돼요. 찬성하란 게 아니라 그냥 조용히요.
 
 085. LEILA: Carried interest, in English, means hedge fund managers pay a lower tax rate than nurses, because of one sentence in the tax code.
     레일라: 성과보수, 쉽게 말하면 헤지펀드 매니저가 간호사보다 세율을 낮게 내는 거예요. 세법 문장 하나 때문에요.
@@ -273,13 +273,13 @@
     댄: 브렌트, 제 아내가 응급실 의사예요. 간호사들 상사죠. 제가 그걸로 조용히 있으면 차에서 자야 해요.
 
 087. HALVORSEN: Ha, okay, so that's a no?
-    할보슨: 하, 알겠어요. 그럼 거절이에요?
+    핼버슨: 하, 알겠어요. 그럼 거절이에요?
 
 088. DAN: That's a no. I'll take your money if you want to give it, but I can't give you my silence. Silence isn't for sale, and it's the only thing I've got that isn't.
     댄: 거절입니다. 주고 싶으시면 돈은 받겠어요. 하지만 제 침묵은 못 드려요. 침묵은 팔지 않아요. 제가 가진 것 중에 안 파는 건 그거 하나예요.
 
 089. HALVORSEN: Then I'm out. No hard feelings, though, and good luck, Congressman. Seriously, you'll need it.
-    할보슨: 그럼 전 빠질게요. 악감정은 없어요. 행운을 빌어요, 의원님. 진심으로요. 필요하실 거예요.
+    핼버슨: 그럼 전 빠질게요. 악감정은 없어요. 행운을 빌어요, 의원님. 진심으로요. 필요하실 거예요.
 
 090. AISHA: That was four hundred thousand dollars, Dan.
     아이샤: 그게 40만 달러였어요, 댄.

@@ -51,7 +51,7 @@
     레일라: 그건 대통령님 상한선이 아니에요. 제 거예요.
 
 013. HACKETT: Then I'm not sorry to you either, ma'am.
-    해킷: 그럼 해더드 씨한테도 안 미안합니다.
+    해킷: 그럼 하다드 씨한테도 안 미안합니다.
 
 014. TORRES: Before we start, let me introduce two people who live on the border.
     토레스: 시작하기 전에 국경에 사는 두 분을 소개할게요.
@@ -129,7 +129,7 @@
     해킷: 베트남어도요. 제 지역구에 베트남계 새우잡이가 1만 1천 명 있어요. 그분들을 지키고 싶어요.
 
 039. ROURKE: Dwayne just agreed with Leila Haddad. Write that down, Ben.
-    루크: 드웨인이 방금 레일라 해더드랑 의견이 같았어요. 벤, 적어 둬요.
+    루크: 드웨인이 방금 레일라 하다드랑 의견이 같았어요. 벤, 적어 둬요.
 
 040. BEN: I write everything down, Senator. It's my one joy.
     벤: 전 뭐든 다 적어요, 의원님. 그게 제 유일한 낙이에요.
@@ -249,7 +249,7 @@
     레일라: 안 돼요. 4만이요. 지금 숫자요. 침상 하나도 더는 안 돼요.
 
 079. HACKETT: Then there's no bill, ma'am, and I'm sorry. Actually, this time I am sorry.
-    해킷: 그럼 법안은 없어요, 해더드 씨. 미안해요. 이번엔 진짜 미안합니다.
+    해킷: 그럼 법안은 없어요, 하다드 씨. 미안해요. 이번엔 진짜 미안합니다.
 
 080. LEILA: I'm going outside. I need air. Nobody follow me, especially not the President.
     레일라: 밖에 나갈게요. 바람 좀 쐬야겠어요. 아무도 따라오지 마세요. 특히 대통령님은요.
@@ -264,7 +264,7 @@
     행크: 나는 특히 안 된다고 안 했어. 계단에 가서 좀 앉을래. 몬태나 남자들은 계단에 앉아. 전통이야.
 
 084. HANK: It's one-thirty in the morning. Do you mind if I sit, Ms. Haddad? These are good steps, better than mine, which have a dog on them.
-    행크: 새벽 1시 반이네요. 앉아도 될까요, 해더드 씨? 좋은 계단이네요. 우리 집 계단보다 나아요. 우리 집 계단엔 개가 있거든요.
+    행크: 새벽 1시 반이네요. 앉아도 될까요, 하다드 씨? 좋은 계단이네요. 우리 집 계단보다 나아요. 우리 집 계단엔 개가 있거든요.
 
 085. LEILA: Senator, I said nobody.
     레일라: 의원님, 아무도 오지 말라고 했는데요.
@@ -342,7 +342,7 @@
     레일라: 의장님, 따로 얘기할 수 있을까요? 대통령님 말고 의장님이랑요.
 
 110. MABRY: Ms. Haddad, in twenty years no one from your side has ever asked to talk to me alone. Yes, of course.
-    마브리: 해더드 씨, 20년 동안 그쪽 편에서 저랑 따로 얘기하자고 한 사람은 한 명도 없었어요. 좋아요, 그러죠.
+    마브리: 하다드 씨, 20년 동안 그쪽 편에서 저랑 따로 얘기하자고 한 사람은 한 명도 없었어요. 좋아요, 그러죠.
 
 111. AISHA: Sir, she went to Carl and not to you. Do you know what Hank told her?
     아이샤: 대통령님, 레일라가 대통령님 말고 칼한테 갔어요. 행크가 뭐라고 했는지 아세요?
@@ -363,7 +363,7 @@
     벤: 토요일 새벽 5시 40분이에요, 대통령님. 레일라랑 의장님이 도서실에서 40분 있다가 돌아왔어요. 아무도 못 들었어요.
 
 117. MABRY: Mr. President, Ms. Haddad has made me an offer, and I want to say first that she made it, not you, because my members will ask.
-    마브리: 대통령님, 해더드 씨가 제안을 했어요. 먼저 말해 두는데, 대통령님이 아니라 해더드 씨가 한 거예요. 우리 의원들이 물어볼 테니까요.
+    마브리: 대통령님, 하다드 씨가 제안을 했어요. 먼저 말해 두는데, 대통령님이 아니라 하다드 씨가 한 거예요. 우리 의원들이 물어볼 테니까요.
 
 118. DAN: Understood. What's the offer?
     댄: 알겠어요. 제안이 뭐예요?

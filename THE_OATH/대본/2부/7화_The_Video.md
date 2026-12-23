@@ -18,7 +18,7 @@
     이본: 들어오세요. 신발은 벗어 주세요. 이 카펫이 우리 집에서 유일하게 새 물건이라서요.
 
 002. DAN: Of course, Mrs. Hayes. I'm Dan Reardon, and this is my colleague, Aisha Bellamy.
-    댄: 물론이죠, 헤이스 부인. 댄 레이든입니다. 이쪽은 제 동료 아이샤 벨라미고요.
+    댄: 물론이죠, 헤이스 부인. 댄 레이든입니다. 이쪽은 제 동료 아이샤 벨러미고요.
 
 003. BRIANNA: I'm Brianna, and I'm the one who sent the video. Sorry I sent it to a stranger online, but I didn't know who else to send it to.
     브리아나: 전 브리아나예요. 영상 보낸 사람이요. 인터넷에서 모르는 사람한테 보내서 죄송해요. 누구한테 보내야 할지 몰랐어요.

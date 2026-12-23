@@ -63,7 +63,7 @@
     아이샤: 좋은 아침이에요! 저 안 늦었죠? 올라오면서 계단을 세어 봤는데 쉰네 개예요.
 
 017. DAN: You're not late. Marisol, this is Aisha Bellamy, and you should know right away that she writes everything down.
-    댄: 안 늦었어요. 마리솔, 이쪽은 아이샤 벨라미예요. 미리 말해 두는데, 이 사람은 뭐든 다 받아 적어요.
+    댄: 안 늦었어요. 마리솔, 이쪽은 아이샤 벨러미예요. 미리 말해 두는데, 이 사람은 뭐든 다 받아 적어요.
 
 018. MARISOL: Ruth told me about you. You're the one who found the document that ended a very big case, right? Welcome aboard.
     마리솔: 루스한테 얘기 들었어요. 아주 큰 사건을 끝낸 문서를 찾아낸 분이죠? 잘 오셨어요.

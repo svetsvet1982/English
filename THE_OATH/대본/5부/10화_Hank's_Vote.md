@@ -420,7 +420,7 @@
     댄: 어떤 로비스트가 60으로 낮추면 7만 달러를 주겠다고 했어요. 거절했어요. 6조는 여전히 80퍼센트예요. 그리고 대신 여러분이 11달러씩 2만 6천 달러를 보내 주셨죠.
 
 136. YVONNE: I gave eleven dollars, and Darnell gave twenty-three. He said that was the number in the email.
-    이본: 전 11달러 냈어요. 대넬은 23달러 냈고요. 메일에 있던 숫자래요.
+    이본: 전 11달러 냈어요. 대널은 23달러 냈고요. 메일에 있던 숫자래요.
 
 137. DAN: Then let me say it plain: last year I promised you day one, and this year I'm giving you the truth about the calendar.
     댄: 그럼 쉽게 말할게요. 작년엔 첫날을 약속했죠. 올해는 달력에 대한 진실을 드릴게요.
@@ -435,7 +435,7 @@
     댄: 그 말 어디서 들으셨어요?
 
 141. YVONNE: I heard it from your policy lady, Leila, who told Darnell. Darnell told me, so everybody in the Bronx knows your rules now.
-    이본: 의원님 정책 담당, 레일라한테요. 레일라가 대넬한테 말했고, 대넬이 저한테 말했어요. 이제 브롱크스 사람들은 다 의원님 규칙을 알아요.
+    이본: 의원님 정책 담당, 레일라한테요. 레일라가 대널한테 말했고, 대널이 저한테 말했어요. 이제 브롱크스 사람들은 다 의원님 규칙을 알아요.
 
 142. MARISELA: That was nine minutes and forty seconds, Congressman. You finished twenty seconds early.
     마리셀라: 9분 40초예요, 의원님. 20초 일찍 끝내셨네요.

@@ -15,13 +15,13 @@
 ## 대본
 
 001. ASHBY: Mrs. Reardon, welcome back, and merry Christmas. The bus is very punctual, and so is the snow.
-    애시비: 레이든 여사님, 다시 오신 걸 환영합니다. 메리 크리스마스. 버스가 아주 정확하네요, 눈도 그렇고요.
+    애슈비: 레이든 여사님, 다시 오신 걸 환영합니다. 메리 크리스마스. 버스가 아주 정확하네요, 눈도 그렇고요.
 
 002. ROSE: Mr. Ashby, careful with this. It's christopsomo, Christmas bread from my mother's recipe on Ikaria. There's a cross on top, so don't put anything on it, not even a napkin.
-    로즈: 애시비 씨, 이거 조심해요. 이카리아 우리 엄마 레시피로 만든 크리스마스 빵 크리스토프소모예요. 위에 십자가가 있으니까 냅킨 하나라도 올리지 마요.
+    로즈: 애슈비 씨, 이거 조심해요. 이카리아 우리 엄마 레시피로 만든 크리스마스 빵 크리스토프소모예요. 위에 십자가가 있으니까 냅킨 하나라도 올리지 마요.
 
 003. ASHBY: Nothing goes on top of the bread, ma'am. I'll tell the kitchen myself.
-    애시비: 빵 위엔 아무것도 안 올리겠습니다, 여사님. 제가 직접 주방에 말하겠습니다.
+    애슈비: 빵 위엔 아무것도 안 올리겠습니다, 여사님. 제가 직접 주방에 말하겠습니다.
 
 004. KEVIN: Danny, I spent four hours on a bus with Ma, and she told the driver how to drive, and he thanked her.
     케빈: 형, 엄마랑 버스로 네 시간 왔는데, 엄마가 기사한테 운전하는 법을 가르쳤어. 기사가 고맙다더라.

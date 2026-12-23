@@ -357,7 +357,7 @@
     페기: 저 은퇴했어요. 이제 말할 수 있어요. 그게 제일 좋은 부분이에요.
 
 115. GUS: Okay, it's nine-thirty and I'm closing, but you two stay and lock the door when you leave. Mr. Whitmore, it's fourteen dollars tonight, and I'm taking fourteen.
-    거스: 자, 아홉 시 반이라 문 닫을게. 둘은 있다가 나갈 때 문 잠가. 화이트모어 씨, 오늘은 14달러고, 14달러 다 받을게요.
+    거스: 자, 아홉 시 반이라 문 닫을게. 둘은 있다가 나갈 때 문 잠가. 휘트모어 씨, 오늘은 14달러고, 14달러 다 받을게요.
 
 116. HOWARD: Why tonight, after all these years?
     하워드: 이 오랜 세월 끝에 왜 오늘은?

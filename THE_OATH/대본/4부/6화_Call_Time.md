@@ -453,7 +453,7 @@
     댄: 라치몬트면 겨울 내내 글래디스를 얼게 만든 펀드잖아요.
 
 147. FRANK: And Castellan, and Halvorsen, and a payday lender you defended in 2017. Russo's people made a list of every client, with your name next to each one.
-    프랭크: 그리고 Castellan, 할보슨, 자네가 2017년에 변호한 고리대금 업체까지. 루소 쪽이 목록을 만들었어. 의뢰인 하나하나 옆에 자네 이름을 붙여서.
+    프랭크: 그리고 Castellan, 핼버슨, 자네가 2017년에 변호한 고리대금 업체까지. 루소 쪽이 목록을 만들었어. 의뢰인 하나하나 옆에 자네 이름을 붙여서.
 
 148. MARTY: When?
     마티: 언제?

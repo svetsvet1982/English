@@ -390,13 +390,13 @@
     댄: 누굴 위한 건지 잊을까 봐 무서울 때 첫 줄에 적고 매일 아침 읽어. 내가 줄 수 있는 건 그게 다야. 종이에 적은 할머니의 질문.
 
 126. ZOE: Okay, but wait. I have something for you too, for the drive home. Don't open it until Toledo.
-    조이: 좋아. 근데 잠깐, 나도 줄 게 있어. 집에 가는 길에 보는 거야. 털리도 전까진 열지 마.
+    조이: 좋아. 근데 잠깐, 나도 줄 게 있어. 집에 가는 길에 보는 거야. 톨리도 전까진 열지 마.
 
 127. DAN: Why Toledo, of all places?
-    댄: 하필 왜 털리도야?
+    댄: 하필 왜 톨리도야?
 
 128. ZOE: Because by Toledo, you'll be sad enough to read it, and not too sad to drive.
-    조이: 털리도쯤이면 읽을 만큼 슬프고, 운전 못 할 만큼 슬프진 않을 테니까.
+    조이: 톨리도쯤이면 읽을 만큼 슬프고, 운전 못 할 만큼 슬프진 않을 테니까.
 
 129. ELENA: She's been planning this since Pennsylvania.
     엘레나: 얘 펜실베이니아부터 계획한 거야.
@@ -447,7 +447,7 @@
     엘레나: 당신은 핸드폰이 없었고 난 있었잖아. 약속이 그런 거야.
 
 145. DAN: We're at Toledo, so it's time to open it. She said, "Don't open it until Toledo."
-    댄: 털리도야. 이제 열어 볼 때네. "털리도 전까진 열지 마"랬으니까.
+    댄: 톨리도야. 이제 열어 볼 때네. "톨리도 전까진 열지 마"랬으니까.
 
 146. ELENA: Read it out loud. I want to hear it.
     엘레나: 소리 내서 읽어 줘. 듣고 싶어.

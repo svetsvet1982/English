@@ -90,7 +90,7 @@
     듀언: 줄 안 서 있으면요?
 
 026. PAM: Then you're watching on TV, Duane. I'm Pam Lutz, and I'm your precinct chair.
-    팸: 그럼 TV로 보는 거죠, 듀언. 전 팸 러츠예요. 선거구 의장이고요.
+    팸: 그럼 TV로 보는 거죠, 듀언. 전 팸 루츠예요. 선거구 의장이고요.
 
 027. DUANE: Pam's been precinct chair since 2004. She's the school librarian, so she shushes.
     듀언: 팸은 2004년부터 선거구 의장이에요. 학교 사서라서 쉿 소리를 잘 내요.

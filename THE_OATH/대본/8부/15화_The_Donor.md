@@ -291,7 +291,7 @@
     레베카: 허드슨 메리디언 유한회사요.
 
 093. FRANK: That's the fifty-first floor at Hudson Yards, the same floor as Callum Pryce, with the same lawyer who registered the super PAC in 2032.
-    프랭크: 허드슨 야드 51층이야. 캘럼 프라이스랑 같은 층. 2032년에 슈퍼팩 등록한 그 변호사도 같고.
+    프랭크: 허드슨 야즈 51층이야. 캘럼 프라이스랑 같은 층. 2032년에 슈퍼팩 등록한 그 변호사도 같고.
 
 094. DAN: So it's Callum Pryce, again, after all this time.
     댄: 그럼 또 캘럼 프라이스네요. 이렇게 오래 지났는데도.

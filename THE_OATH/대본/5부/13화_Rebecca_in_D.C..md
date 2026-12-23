@@ -132,7 +132,7 @@
     레베카: 캘럼 프라이스의 패밀리 오피스가 그 건물 51층에 있어요. 그런데 다른 회사 네 곳도 같은 층이에요. 같은 층이 같은 사람은 아니죠. 두 번째 취재원이 필요해요.
 
 040. DAN: Pryce hates me because of what happened with Darnell and the cameras.
-    댄: 프라이스는 날 싫어해요. 대넬 일이랑 카메라 건 때문에.
+    댄: 프라이스는 날 싫어해요. 대널 일이랑 카메라 건 때문에.
 
 041. REBECCA: Frank told me what Pryce said: "Billionaires don't hold grudges, they fund them." It's a good line, but it's not evidence.
     레베카: 프랭크가 프라이스가 한 말을 알려 줬어요. "억만장자는 원한을 품지 않는다. 원한에 돈을 댄다." 좋은 대사죠. 그래도 증거는 아니에요.

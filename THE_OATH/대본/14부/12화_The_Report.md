@@ -258,7 +258,7 @@
     댄: 마티, 1만 5천 달러는 왜 받았어요?
 
 082. MARTY: Good, now you're finally asking. Sal's son needed help with a zoning board in Queens about a parking lot, nothing federal. He sent a check at Christmas, and I cashed it without thinking.
-    마티: 좋아, 이제야 묻네. 살 아들이 퀸즈 용도 지역 위원회 일로 도움이 필요했어. 주차장 건이야. 연방 일 아니고. 크리스마스에 수표를 보냈는데 아무 생각 없이 현금으로 바꿨어.
+    마티: 좋아, 이제야 묻네. 샐 아들이 퀸즈 용도 지역 위원회 일로 도움이 필요했어. 주차장 건이야. 연방 일 아니고. 크리스마스에 수표를 보냈는데 아무 생각 없이 현금으로 바꿨어.
 
 083. DAN: You didn't think.
     댄: 생각을 안 했다고요.

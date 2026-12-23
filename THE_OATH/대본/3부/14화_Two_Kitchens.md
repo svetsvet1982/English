@@ -420,7 +420,7 @@
     나바로: 우리는 일라이 워드를 재기소하지 않습니다. 사건은 끝났어요. 델가도 판사가 12월 2일 목요일 오전 10시로 기일을 잡았어요. 워드 씨는 할로에서 출정할 거고, 판사가 서명하면 그날 걸어 나가요.
 
 136. DAN: And what's going to happen to Andre Sutton now?
-    댄: 그럼 이제 앤드리 서턴은 어떻게 돼요?
+    댄: 그럼 이제 앙드레 서턴은 어떻게 돼요?
 
 137. NAVARRO: That's a new investigation in a different file. I can't say anything about it, and you know why. Mr. Reardon, there's one more thing, off the record.
     나바로: 그건 새 수사예요. 다른 파일이죠. 아무것도 말씀 못 드려요. 이유는 아시잖아요. 하나 더 있어요. 비공식으로요.

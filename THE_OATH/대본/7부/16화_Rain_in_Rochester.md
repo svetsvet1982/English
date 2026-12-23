@@ -114,7 +114,7 @@
     청중: 하! 짧게 해요, 의원님. 양말 다 젖었어요!
 
 034. DAN: So instead I want to hear from two people. Leila Haddad used to work for me, and she left in May, loudly, but she's here with friends. Leila?
-    댄: 그래서 대신 두 분 말씀을 듣고 싶습니다. 레일라 해더드는 저와 일하다 5월에 떠났습니다. 시끄럽게요. 오늘 친구들이랑 왔네요. 레일라?
+    댄: 그래서 대신 두 분 말씀을 듣고 싶습니다. 레일라 하다드는 저와 일하다 5월에 떠났습니다. 시끄럽게요. 오늘 친구들이랑 왔네요. 레일라?
 
 035. LEILA: I'm not on the campaign, and I want to be clear that I'm still not. I'm here because twelve people from the worker center asked me to bring them, and they have a question.
     레일라: 전 캠프 사람이 아니에요. 분명히 해 둘게요. 지금도 아니에요. 노동자 센터 사람 열두 명이 데려가 달래서 왔어요. 질문이 있대요.
@@ -174,7 +174,7 @@
     댄: 그러세요. 필요한 만큼 하세요.
 
 054. MONIQUE: I'm Monique Baptiste, and I've been a home care aide for eleven years. I take care of old people in their houses, so they don't have to go to a nursing home, with bathing, pills, and groceries.
-    모니크: 모니크 밥티스트예요. 11년째 재가 요양 보호사예요. 어르신들 댁에서 돌봐 드려요. 요양원에 안 가셔도 되게요. 목욕, 약, 장보기요.
+    모니크: 모니크 뱁티스트예요. 11년째 재가 요양 보호사예요. 어르신들 댁에서 돌봐 드려요. 요양원에 안 가셔도 되게요. 목욕, 약, 장보기요.
 
 055. MONIQUE: In Rochester there are four thousand home care jobs nobody's filling, because they pay fourteen dollars an hour. People leave for Wegmans, which pays more.
     모니크: 로체스터엔 아무도 안 채우는 재가 요양 일자리가 4천 개예요. 시급이 14달러거든요. 사람들이 웨그먼스로 가요. 웨그먼스가 더 주니까요.
@@ -183,7 +183,7 @@
     모니크: 제 고객 펠드먼 씨는 여든아홉이신데 목욕하려고 사흘을 기다리세요. 그건 존엄이 아니에요. 기다림이죠.
 
 057. DAN: There's a bill called the Home Care Workforce Act, written by a congresswoman from Michigan, Maxine Odom. I've been a cosponsor since 2029, and it raises the Medicaid rate for aides.
-    댄: 재가 요양 인력법이라는 법안이 있습니다. 미시간의 맥신 오덤 의원이 썼죠. 저는 2029년부터 공동 발의자고요. 보호사들의 메디케이드 수가를 올리는 법안입니다.
+    댄: 재가 돌봄 인력법이라는 법안이 있습니다. 미시간의 맥신 오덤 의원이 썼죠. 저는 2029년부터 공동 발의자고요. 보호사들의 메디케이드 수가를 올리는 법안입니다.
 
 058. MONIQUE: I know all about it. My union told me, but it's been stuck for three years.
     모니크: 알아요. 노조에서 말해 줬어요. 그런데 3년째 묶여 있잖아요.
@@ -381,7 +381,7 @@
     조이: 마지막 부분이 중요한 부분이야. 늘 그래. 우리 교수님이 그러셨어. 아니, 그 글이 그러더라.
 
 123. ZOE: Dad, do you remember the note in Toledo, on your yellow pad?
-    조이: 아빠, 그 쪽지 기억나? 털리도에서, 아빠 노란 패드에 쓴 거.
+    조이: 아빠, 그 쪽지 기억나? 톨리도에서, 아빠 노란 패드에 쓴 거.
 
 124. DAN: "If you run for the Senate, I'll knock on doors in Michigan. Michigan doesn't vote in New York. I'll knock anyway."
     댄: "아빠가 상원에 출마하면 난 미시간에서 문을 두드릴게. 미시간은 뉴욕에서 투표 안 하지만. 그래도 두드릴게."

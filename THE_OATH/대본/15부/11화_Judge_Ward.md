@@ -15,7 +15,7 @@
 ## 대본
 
 001. OKONJO: It's Monday, September sixteenth, at five p.m. Mr. President, Judge Halloran of the Southern District of New York is retiring in January.
-    오콘조: 9월 16일 월요일 오후 5시입니다. 대통령님, 뉴욕 남부 지방법원의 핼러런 판사가 1월에 은퇴합니다.
+    오콘조: 9월 16일 월요일 오후 5시입니다. 대통령님, 뉴욕 남부 지방법원의 할로런 판사가 1월에 은퇴합니다.
 
 002. DAN: And I'm guessing you have a name for me, Patricia.
     댄: 그리고 나한테 줄 이름이 있는 것 같군요, 퍼트리샤.
@@ -222,7 +222,7 @@
     에이버리: 하세요.
 
 070. ELI: Detective Kowalski is in the back row next to Frank DeLuca, and I'd like to say something to him directly, if the committee allows it.
-    일라이: 코왈스키 형사님이 프랭크 들루카 옆 뒷줄에 계세요. 위원회가 허락한다면 직접 말씀드리고 싶은 게 있어요.
+    일라이: 코왈스키 형사님이 프랭크 데루카 옆 뒷줄에 계세요. 위원회가 허락한다면 직접 말씀드리고 싶은 게 있어요.
 
 071. AVERY: The committee allows it, but please be brief.
     에이버리: 위원회가 허락합니다. 다만 짧게 해 주세요.
@@ -321,7 +321,7 @@
     로레타: 이제 법정에 큰 새 의자가 있어요. 그러니 앉으세요.
 
 103. ELI: Ma, I'm not sworn in yet. That's tomorrow at the courthouse, and Judge Halloran is doing it.
-    일라이: 엄마, 아직 선서 안 했어. 내일 법원에서 해. 핼러런 판사님이 하셔.
+    일라이: 엄마, 아직 선서 안 했어. 내일 법원에서 해. 할로런 판사님이 하셔.
 
 104. LORETTA: Tomorrow is official, but tonight is the kitchen, and in this house, the kitchen comes first.
     로레타: 내일은 공식이고, 오늘 밤은 부엌이야. 이 집에선 부엌이 먼저야.

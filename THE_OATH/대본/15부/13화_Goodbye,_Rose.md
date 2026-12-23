@@ -231,7 +231,7 @@
     마브리: 기록을 위해 말하면, 전 제 싱크대를 직접 고칩니다, 대통령님.
 
 073. DAN: She never moved, even though everyone asked her to move to Washington, to the White House, or even to Forest Hills. She always said Astoria, because you don't leave the place where people know your soup.
-    댄: 어머니는 절대 이사하지 않았습니다. 다들 워싱턴으로, 백악관으로, 포레스트 힐스로라도 오시라고 했지만요. 늘 애스토리아라고 하셨죠. 사람들이 내 수프를 아는 곳은 떠나는 게 아니라고요.
+    댄: 어머니는 절대 이사하지 않았습니다. 다들 워싱턴으로, 백악관으로, 포리스트 힐스로라도 오시라고 했지만요. 늘 애스토리아라고 하셨죠. 사람들이 내 수프를 아는 곳은 떠나는 게 아니라고요.
 
 074. DAN: She didn't care that I was President, but she cared that I ate and that I wore a coat. In January, she made me wear my father's.
     댄: 어머니는 제가 대통령인 건 신경 쓰지 않았지만, 제가 먹는지, 외투를 입는지는 신경 썼습니다. 1월에는 저한테 아버지 외투를 입히셨죠.

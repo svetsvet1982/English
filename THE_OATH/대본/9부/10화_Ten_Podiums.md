@@ -165,7 +165,7 @@
     창업자: 아직도 그분밖에 없다고 전해 주세요. 진행자들도 못 해요. 그래서 저를 "그리고 또"라고 부를 거예요.
 
 051. LUND: Good evening from the Fox Theatre in Detroit. I'm Jessica Lund.
-    런드: 디트로이트 폭스 극장에서 인사드립니다. 제시카 런드입니다.
+    룬드: 디트로이트 폭스 극장에서 인사드립니다. 제시카 룬드입니다.
 
 052. BELL: And I'm Marcus Bell. We have ten candidates and two hours, so let's get started. Senator Cole, you're the frontrunner, and the economy is slowing. What would you do in your first hundred days?
     벨: 저는 마커스 벨입니다. 후보 열 명, 두 시간, 시작하겠습니다. 콜 의원님, 선두 주자시고 경제가 둔화되고 있습니다. 첫 100일에 무엇을 하시겠습니까?
@@ -177,7 +177,7 @@
     청중: 와, 저게 우리 사람이야!
 
 055. LUND: Governor Torres, same question, with sixty seconds.
-    런드: 토레스 주지사님, 같은 질문입니다. 60초입니다.
+    룬드: 토레스 주지사님, 같은 질문입니다. 60초입니다.
 
 056. TORRES: In Arizona, we don't wait a hundred days. On day one I'd sign an order on water, because if the Colorado River keeps dropping, there won't be an economy to fix. Arizona doesn't do easy.
     토레스: 애리조나에선 100일을 기다리지 않습니다. 첫날 물에 관한 행정명령에 서명하겠습니다. 콜로라도강 수위가 계속 떨어지면 고칠 경제가 남지 않을 테니까요. 애리조나는 쉬운 걸 안 합니다.
@@ -213,7 +213,7 @@
     조이: 29초. 시간 안이야. 좋아.
 
 067. LUND: Mr. Pierce, on trade: should we put tariffs on Valdorian steel after their crackdown?
-    런드: 피어스 씨, 무역 문제입니다. 발도리아의 탄압 이후 발도리아산 철강에 관세를 매겨야 합니까?
+    룬드: 피어스 씨, 무역 문제입니다. 발도리아의 탄압 이후 발도리아산 철강에 관세를 매겨야 합니까?
 
 068. PIERCE: Absolutely, and I'll say this. Some people on this stage have spent their careers making excuses for companies that hurt people. Senator Reardon defended Castellan, while I built ships.
     피어스: 당연합니다. 그리고 이 말은 하겠습니다. 이 무대의 어떤 사람들은 사람을 해친 회사들을 변명해 주며 경력을 쌓았죠. 레이든 의원은 캐슬런을 변호했고, 저는 배를 만들었습니다.
@@ -222,7 +222,7 @@
     마티: 나왔다. 방금 네 이름 불렀어. 30초 생겼다.
 
 070. LUND: Senator Reardon, you were named, so you have thirty seconds to respond.
-    런드: 레이든 의원님, 이름이 언급됐습니다. 30초 반론 시간입니다.
+    룬드: 레이든 의원님, 이름이 언급됐습니다. 30초 반론 시간입니다.
 
 071. DAN: He's right that I defended Castellan in 2026. Then I found the memos and quit.
     댄: 맞습니다. 2026년에 캐슬런을 변호했죠. 그러다 메모를 찾아내고 그만뒀습니다.
@@ -255,7 +255,7 @@
     댄: 그 해협의 함정들에 계획이 있는지 확인하겠습니다. 그리고 다로보로 통하는 문 하나를 조용히 열어 두겠습니다. 아직 그곳 감옥에 사람들이 있으니까요.
 
 081. LUND: Senator Reardon, a quick follow-up: are you saying you'd talk to Draven directly?
-    런드: 레이든 의원님, 간단한 추가 질문입니다. 드라벤과 직접 대화하겠다는 말씀입니까?
+    룬드: 레이든 의원님, 간단한 추가 질문입니다. 드라벤과 직접 대화하겠다는 말씀입니까?
 
 082. DAN: I'm saying I'd let the right people talk to the right people, quietly.
     댄: 적절한 사람들이 적절한 사람들과 조용히 대화하게 하겠다는 겁니다.
@@ -264,7 +264,7 @@
     콜: 마커스, 한마디 하자면, "문을 열어 둔다"는 정책이 아니라 희망입니다. 저는 드라벤 같은 자들과 마주 앉아 봤습니다. 문을 여는 게 아니라 선을 지켜야 합니다.
 
 084. LUND: Senator Reardon, you were named indirectly, so you have thirty seconds.
-    런드: 레이든 의원님, 간접적으로 언급되셨습니다. 30초입니다.
+    룬드: 레이든 의원님, 간접적으로 언급되셨습니다. 30초입니다.
 
 085. DAN: Senator Cole's right that hoping isn't enough, which is why I said it first. But last year an American reporter came home from Darovo after three hundred and eighty-six days, because somebody kept a door open. That's all I'll say.
     댄: 희망만으론 부족하다는 콜 의원 말이 맞습니다. 그래서 제가 먼저 말했죠. 하지만 작년에 미국인 기자가 386일 만에 다로보에서 돌아왔습니다. 누군가 문을 열어 뒀기 때문이죠. 제가 할 말은 그게 전부입니다.
@@ -276,7 +276,7 @@
     마티: 자기라고 안 했고, 제네바라고도 안 했어. 좋아, 아주 좋아. 아는 사람은 알거든.
 
 088. LUND: It's time for the lightning round, by show of hands. Please keep your hands up until I say so. Would you sign a bill to raise the federal minimum wage to twenty dollars?
-    런드: 번개 라운드입니다. 손 들기로 하겠습니다. 제가 말할 때까지 손을 들고 계세요. 연방 최저임금을 20달러로 올리는 법안에 서명하시겠습니까?
+    룬드: 번개 라운드입니다. 손 들기로 하겠습니다. 제가 말할 때까지 손을 들고 계세요. 연방 최저임금을 20달러로 올리는 법안에 서명하시겠습니까?
 
 089. BELL: That's seven hands, with no hand from Senator Cole or Mr. Pierce. Senator Reardon, your hand is halfway up. What does that mean?
     벨: 일곱 명이 손을 드셨습니다. 콜 의원님과 피어스 씨는 안 드셨고요. 레이든 의원님, 손이 반쯤 올라가 있는데, 무슨 뜻입니까?
@@ -297,7 +297,7 @@
     조이: 전국 방송에서 반쯤 든 손이라니. 벤이 액자에 넣겠다.
 
 095. LUND: Here's the second question, by show of hands: who on this stage has worked a minimum-wage job for at least one year? Keep your hands up, and Mr. Pierce, that includes summer jobs.
-    런드: 두 번째 질문, 손 들기입니다. 이 무대에서 최저임금 일자리에서 최소 1년 일해 본 분? 손을 들고 계세요. 피어스 씨, 여름 아르바이트도 포함입니다.
+    룬드: 두 번째 질문, 손 들기입니다. 이 무대에서 최저임금 일자리에서 최소 1년 일해 본 분? 손을 들고 계세요. 피어스 씨, 여름 아르바이트도 포함입니다.
 
 096. BELL: That's four hands: Senator Reardon, Governor Torres and two others. Senator Cole?
     벨: 네 분입니다. 레이든 의원님, 토레스 주지사님, 그리고 두 분 더. 콜 의원님?
@@ -315,7 +315,7 @@
     댄: 애스토리아의 아테나 다이너요. 여름 네 번을 시급 3달러 10센트 받고 테이블 정리했어요. 거스는 아직도 제가 퀸즈 최악의 버스보이였대요. 지금은 제 아들이 그 타이틀을 갖고 있죠.
 
 101. LUND: It's time for closing statements, thirty seconds each, going from the edges to the center. Senator Reardon, you're second.
-    런드: 마무리 발언입니다. 각자 30초, 가장자리부터 중앙 순서입니다. 레이든 의원님은 두 번째입니다.
+    룬드: 마무리 발언입니다. 각자 30초, 가장자리부터 중앙 순서입니다. 레이든 의원님은 두 번째입니다.
 
 102. FOUNDER: Thank you. I'm the one nobody can pronounce, and that's okay with me. You'll learn it, the same way people learned to say "Google." Good night, Detroit.
     창업자: 고맙습니다. 전 아무도 발음 못 하는 사람이에요. 전 괜찮아요. 배우게 될 거예요. 다들 "구글"도 배웠잖아요. 안녕히 주무세요, 디트로이트.

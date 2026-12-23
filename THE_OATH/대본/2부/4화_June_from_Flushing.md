@@ -15,7 +15,7 @@
 ## 대본
 
 001. JUNE: Mr. Reardon? Ms. Bellamy? Over here! I already ordered, and I hope that's okay. If you wait for a menu here, you'll be waiting until Lunar New Year.
-    준: 레이든 씨? 벨라미 씨? 여기요! 제가 벌써 주문했어요, 괜찮으시면 좋겠어요. 여기서 메뉴 기다리다간 설날까지 기다리셔야 하거든요.
+    준: 레이든 씨? 벨러미 씨? 여기요! 제가 벌써 주문했어요, 괜찮으시면 좋겠어요. 여기서 메뉴 기다리다간 설날까지 기다리셔야 하거든요.
 
 002. DAN: You must be June. Lunar New Year is next week, isn't it?
     댄: 준 씨군요. 설날이 다음 주 아니에요?

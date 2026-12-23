@@ -105,7 +105,7 @@
     사회자: 후보들은 답변 2분, 반론 1분이고, 첫 질문은 레이든 의원님께 갑니다. 선생님, 질문하세요.
 
 031. DENISE: Senator, I'm a teacher in Ferguson, and my rent went up four hundred dollars this year. What are you going to do about it? Keep it short, please, since I watched Denver.
-    드니즈: 의원님, 전 퍼거슨의 교사인데 올해 월세가 4백 달러 올랐어요. 어떻게 하실 거예요? 덴버 봤으니까 짧게 부탁해요.
+    데니스: 의원님, 전 퍼거슨의 교사인데 올해 월세가 4백 달러 올랐어요. 어떻게 하실 거예요? 덴버 봤으니까 짧게 부탁해요.
 
 032. AUDIENCE: Ha, she watched Denver!
     청중: 하, 덴버 봤대!
@@ -114,10 +114,10 @@
     댄: 공정하네요. 짧게 할게요, 약속해요. 성함이 어떻게 되세요?
 
 034. DENISE: Denise.
-    드니즈: 드니즈요.
+    데니스: 데니스요.
 
 035. DAN: Denise, the president can't set your rent, and anybody who says he can is lying. What I can do is help your city build more apartments, because more apartments means lower rent, but it takes a few years.
-    댄: 드니즈, 대통령은 월세를 정할 수 없고, 정할 수 있다는 사람은 거짓말하는 거예요. 제가 할 수 있는 건 도시가 아파트를 더 짓도록 돕는 거예요. 아파트가 많아지면 월세가 내려가지만, 몇 년 걸려요.
+    댄: 데니스, 대통령은 월세를 정할 수 없고, 정할 수 있다는 사람은 거짓말하는 거예요. 제가 할 수 있는 건 도시가 아파트를 더 짓도록 돕는 거예요. 아파트가 많아지면 월세가 내려가지만, 몇 년 걸려요.
 
 036. DAN: That's not what you want to hear. You want it next month. I can't give you next month, but I can give you the truth, and the truth is a few years.
     댄: 듣고 싶은 말은 아니죠. 다음 달을 원하시니까요. 다음 달은 못 드리지만 진실은 드릴 수 있고, 진실은 몇 년이에요.
@@ -132,7 +132,7 @@
     브랜트: 여러분, 의원님 말대로 시간이 걸리죠. 하지만 저는 건축 비용을 올리는 연방 규제를 줄이겠습니다. 오하이오에선 허가 기간을 절반으로 줄였는데, 간단했어요.
 
 040. DENISE: That's actually a good idea, Governor, I have to admit.
-    드니즈: 그거 사실 좋은 생각이네요, 주지사님. 인정해야겠어요.
+    데니스: 그거 사실 좋은 생각이네요, 주지사님. 인정해야겠어요.
 
 041. BRANDT: Thank you, ma'am, I appreciate that.
     브랜트: 감사합니다, 선생님. 고맙네요.

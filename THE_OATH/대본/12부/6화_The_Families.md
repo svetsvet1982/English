@@ -144,31 +144,31 @@
     댄: 그럼 가 보도록 할게요. 하지만 약속이 아니라 희망이에요.
 
 044. DENISE: I'm Denise Brooks, Tyler's mom, from Norfolk. He's nineteen, and it was his first trip, and I didn't want him to go.
-    드니스: 노퍽에서 온 타일러 엄마 드니스 브룩스예요. 열아홉 살이고, 첫 항해였는데, 전 안 보내고 싶었어요.
+    데니스: 노퍽에서 온 타일러 엄마 데니스 브룩스예요. 열아홉 살이고, 첫 항해였는데, 전 안 보내고 싶었어요.
 
 045. DAN: Mrs. Brooks, is his wrist okay?
     댄: 브룩스 부인, 손목은 괜찮대요?
 
 046. DENISE: He says it's fine, but he spent the whole phone call asking about the dog, a beagle named Biscuit. Here, this is Biscuit.
-    드니스: 괜찮대요. 근데 통화 내내 개 얘기만 했어요, 비스킷이라는 비글이요. 여기, 이게 비스킷이에요.
+    데니스: 괜찮대요. 근데 통화 내내 개 얘기만 했어요, 비스킷이라는 비글이요. 여기, 이게 비스킷이에요.
 
 047. DAN: That's a very good-looking beagle.
     댄: 아주 잘생긴 비글이네요.
 
 048. DENISE: He doesn't know Tyler's gone, so he sits by the door every evening at six, because that's when Tyler used to come home from work.
-    드니스: 타일러가 없는 걸 몰라서 매일 저녁 여섯 시에 문 옆에 앉아 있어요. 타일러가 일하고 집에 오던 시간이거든요.
+    데니스: 타일러가 없는 걸 몰라서 매일 저녁 여섯 시에 문 옆에 앉아 있어요. 타일러가 일하고 집에 오던 시간이거든요.
 
 049. DAN: Same time, same stop — my father used to say that about his bus.
     댄: 같은 시간, 같은 정류장. 우리 아버지가 버스에 대해 그렇게 말씀하셨어요.
 
 050. DENISE: Mr. President, everyone wants to ask when they're coming home.
-    드니스: 대통령님, 다들 언제 집에 오는지 묻고 싶어 해요.
+    데니스: 대통령님, 다들 언제 집에 오는지 묻고 싶어 해요.
 
 051. DAN: I don't know, Mrs. Brooks. I wish I could tell you a date. But if I gave you one right now, I'd be making it up, and you'd plan your whole life around a number I invented.
     댄: 모르겠어요, 브룩스 부인. 날짜를 말씀드릴 수 있으면 좋겠어요. 하지만 지금 날짜를 드리면 지어내는 거고, 부인은 제가 만든 숫자에 맞춰 삶 전체를 계획하시겠죠.
 
 052. DENISE: But are you doing anything at all? On TV, you just say please.
-    드니스: 그래도 뭐라도 하고 계세요? TV에선 부탁만 하시던데.
+    데니스: 그래도 뭐라도 하고 계세요? TV에선 부탁만 하시던데.
 
 053. DAN: I'm doing a lot of things, ma'am, but I can't go into details, because some of them only work if nobody talks about them.
     댄: 많은 걸 하고 있어요, 부인. 하지만 자세히는 말씀 못 드려요. 어떤 건 아무도 그 얘기를 안 해야만 통하거든요.
@@ -276,13 +276,13 @@
     댄: 아무도 몰라요. 남편분이 제가 매일 밤 듣는 스물세 이름 중 하나라고, 이제 마리솔 이름도 말할 거라고 전해 주세요.
 
 088. DENISE: Mr. President, there's one more thing about the man on TV who keeps saying you're weak. Can you make him stop, for Biscuit? Biscuit watches TV with me.
-    드니스: 대통령님, 하나 더요. TV에서 계속 대통령님이 약하다고 하는 남자요. 비스킷을 위해서 그만하게 할 수 있어요? 비스킷이 저랑 TV를 봐요.
+    데니스: 대통령님, 하나 더요. TV에서 계속 대통령님이 약하다고 하는 남자요. 비스킷을 위해서 그만하게 할 수 있어요? 비스킷이 저랑 TV를 봐요.
 
 089. DAN: I can't, Mrs. Brooks, because it's a free country, and he has a right to call me weak.
     댄: 못 해요, 브룩스 부인. 자유로운 나라잖아요. 그 사람은 절 약하다고 부를 권리가 있어요.
 
 090. DENISE: Even if it's not true?
-    드니스: 사실이 아니어도요?
+    데니스: 사실이 아니어도요?
 
 091. DAN: Especially if it's not true. That's the part of the Constitution that's most annoying to presidents.
     댄: 사실이 아니라면 더더욱이요. 그게 헌법에서 대통령들을 제일 짜증 나게 하는 부분이죠.

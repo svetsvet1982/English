@@ -222,7 +222,7 @@
     댄: 오르티스 부인, 또 와 주셔서 고맙습니다.
 
 070. CARMEN: The cap is forty thousand, with no new contracts for the companies. Mateo died in one of those buildings in 2025, at Ridgefield, which was a Castellan building and is now a Bastion building.
-    카르멘: 상한선 4만, 회사들한텐 새 계약 없음. 마테오는 2025년에 그런 건물 중 하나에서 죽었어요. 리지필드요. 캐스텔런 건물이었는데 지금은 배스천 건물이죠.
+    카르멘: 상한선 4만, 회사들한텐 새 계약 없음. 마테오는 2025년에 그런 건물 중 하나에서 죽었어요. 리지필드요. 캐슬런 건물이었는데 지금은 배스천 건물이죠.
 
 071. DAN: In four years it won't be anybody's building, because the contract ends in 2043 with no renewal.
     댄: 4년 뒤면 누구의 건물도 아닐 거예요. 계약이 2043년에 끝나고 갱신이 없으니까요.

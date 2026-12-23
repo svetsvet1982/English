@@ -174,7 +174,7 @@
     댄: 그땐 방에 또 누가 있었어요, 아이샤?
 
 054. AISHA: Your district came by the busload, from Astoria and the South Bronx: Gladys Moore, Marisol, Darnell Hayes and his mother, and Loretta Ward with a scrapbook. They took four buses.
-    아이샤: 지역구 사람들이 버스로 왔어요. 애스토리아랑 사우스 브롱크스에서요. 글래디스 무어, 마리솔, 대넬 헤이스와 어머니, 스크랩북 든 로레타 워드. 버스 네 대로 왔어요.
+    아이샤: 지역구 사람들이 버스로 왔어요. 애스토리아랑 사우스 브롱크스에서요. 글래디스 무어, 마리솔, 대널 헤이스와 어머니, 스크랩북 든 로레타 워드. 버스 네 대로 왔어요.
 
 055. OWEN: So oath two was a gallery full of people from home.
     오언: 그러니까 선서 둘은 고향 사람들로 꽉 찬 방청석이네요.
@@ -183,7 +183,7 @@
     댄: 세 번째는 2033년 상원이에요. 처음으로 아빠 성경을 썼고, 전도서 3장이 접혀 있었어요. "잠잠할 때가 있고 말할 때가 있으며."
 
 057. JUNE: I remember that one. Upstate came, the dairy farmers. Walt Duquette brought cheese for the Vice President, but security took it, and Walt never forgave them.
-    준: 그건 기억나요. 업스테이트 낙농업자들이 왔거든요. 월트 듀케트가 부통령한테 치즈를 가져왔는데 경호원이 가져가 버렸어요. 월트는 절대 용서 안 했죠.
+    준: 그건 기억나요. 업스테이트 낙농업자들이 왔거든요. 월트 듀켓이 부통령한테 치즈를 가져왔는데 경호원이 가져가 버렸어요. 월트는 절대 용서 안 했죠.
 
 058. DAN: Then there was President, twice: in 2037, outside at twenty-four degrees, with Ma in section four, and in 2041, a Sunday in the Blue Room, and then the steps in Pop's coat.
     댄: 그다음엔 대통령, 두 번이요. 2037년엔 영하의 바깥에서, 엄마는 4구역에 있었고요. 2041년엔 일요일 블루 룸, 그다음 아빠 외투 입고 계단에서요.

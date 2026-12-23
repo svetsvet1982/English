@@ -93,7 +93,7 @@
     댄: 1,100만이면 내가 평생 모은 것보다 많네요.
 
 027. REBECCA: And there's one more thing: the fifty-first floor at Hudson Yards has been quiet since July, but they won't stay quiet. Think about that before you answer me next time.
-    레베카: 그리고 하나 더요. 허드슨 야드 51층이 7월부터 조용했는데, 계속 조용하진 않을 거예요. 다음에 대답하시기 전에 그걸 생각해 보세요.
+    레베카: 그리고 하나 더요. 허드슨 야즈 51층이 7월부터 조용했는데, 계속 조용하진 않을 거예요. 다음에 대답하시기 전에 그걸 생각해 보세요.
 
 028. LEILA: Dan, I'm going to ask it now, before anybody else gets in the room.
     레일라: 댄, 지금 물어볼게요. 다른 사람이 들어오기 전에.
@@ -240,7 +240,7 @@
     엘레나: 2028년에도 그렇게 말하고 절반쯤 지켰어. 난 의사고, 셌어.
 
 076. ZOE: I'll knock on doors in Michigan. I already told him in writing, in Toledo.
-    조이: 난 미시간에서 문 두드릴 거야. 벌써 말했어. 털리도에서 서면으로.
+    조이: 난 미시간에서 문 두드릴 거야. 벌써 말했어. 톨리도에서 서면으로.
 
 077. KEVIN: But Michigan doesn't vote in New York.
     케빈: 근데 미시간은 뉴욕 선거 안 하잖아.

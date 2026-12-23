@@ -66,7 +66,7 @@
     아이샤: 그건 거짓말이에요. 아주 똑똑해요. 기억력은 똑똑한 사람이 안 똑똑한 척하는 방법이에요.
 
 018. HARTLEY: And you're Aisha Bellamy from Harlem and Whitmore Crane, who found a document in 2026. I read about it, and it was good work. I'd hire you.
-    하틀리: 그리고 당신은 아이샤 벨라미. 할렘, 휘트모어 크레인. 2026년에 문서를 찾아냈죠. 기사 읽었어요. 잘했어요. 채용하고 싶네요.
+    하틀리: 그리고 당신은 아이샤 벨러미. 할렘, 휘트모어 크레인. 2026년에 문서를 찾아냈죠. 기사 읽었어요. 잘했어요. 채용하고 싶네요.
 
 019. AISHA: You can't afford me, Governor.
     아이샤: 저를 감당 못 하세요, 주지사님.

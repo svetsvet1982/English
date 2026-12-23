@@ -291,7 +291,7 @@
     댄: 아직 몰라. 그게 솔직한 대답이야. 이제 네 차례야. 가정 속 경사는 경위한테 어떻게 할 건데?
 
 093. KEVIN: I called Frank Deluca last night. I didn't know who else to call.
-    케빈: 어젯밤에 프랭크 델루카한테 전화했어. 달리 전화할 사람이 없더라고.
+    케빈: 어젯밤에 프랭크 데루카한테 전화했어. 달리 전화할 사람이 없더라고.
 
 094. DAN: You mean your old sergeant, the one who fishes off City Island?
     댄: 네 옛날 경사 말이야? 시티 아일랜드에서 낚시한다는?

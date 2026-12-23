@@ -348,7 +348,7 @@
     벤: 여기요. 991쪽, 뉴욕 브롱크스 사업 목록이에요. 모트 헤이븐이 있던 자리를 보세요.
 
 112. DAN: It's not there. The list skips from Morrisania to Parkchester.
-    댄: 없네요. 목록이 모리사니아에서 파크체스터로 건너뛰어요.
+    댄: 없네요. 목록이 모리세니아에서 파크체스터로 건너뛰어요.
 
 113. BEN: It was struck, sir, removed, all two million four hundred thousand dollars. Every other project in the Bronx survived, every single one.
     벤: 삭제됐습니다, 의원님. 240만 달러 전부요. 브롱크스의 다른 사업은 전부 살아남았어요. 하나도 빠짐없이.

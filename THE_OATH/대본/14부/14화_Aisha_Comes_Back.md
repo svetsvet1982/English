@@ -246,7 +246,7 @@
     마티: 3번 부스는 20분 거리야. 첫 회의라서 왔어. 무급에 출입증도, 서류도 없어. 사이먼이랑 니나한테 확인했어. 상자에 앉는 건 허락받았어.
 
 078. FRANK: And I'm allowed to stand. I'm Frank DeLuca, seventy-four, and I flew up from Florida because Aisha called, even though I hate the cold and I hate airplanes.
-    프랭크: 난 서 있는 건 허락받았지. 프랭크 들루카, 일흔넷. 아이샤가 전화해서 플로리다에서 날아왔어. 추운 것도 싫고 비행기도 싫은데.
+    프랭크: 난 서 있는 건 허락받았지. 프랭크 데루카, 일흔넷. 아이샤가 전화해서 플로리다에서 날아왔어. 추운 것도 싫고 비행기도 싫은데.
 
 079. AISHA: Frank, you came.
     아이샤: 프랭크, 와 줬네요.

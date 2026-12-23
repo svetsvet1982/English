@@ -192,7 +192,7 @@
     엘레나: 몰라. 그게 요점이야. 늘 집에 있는 사람의 서명은 아무도 안 세. 빠진 서명 하나만 눈에 띄지.
 
 060. ZOE: Am I on? I'm in the library, and Hannah says I look like a hostage.
-    조이: 연결됐어? 나 도서관이야. 해나가 나 인질 같대.
+    조이: 연결됐어? 나 도서관이야. 한나가 나 인질 같대.
 
 061. ELENA: Zoe, I called you since you're the only one in this family who's been sixteen recently.
     엘레나: 조이, 너한테 전화한 건 이 집에서 최근에 열여섯 살이었던 게 너뿐이라서야.

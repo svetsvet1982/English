@@ -21,7 +21,7 @@
     트랜: 검찰 측 필립 트랜입니다, 재판장님.
 
 003. DAN: Daniel Reardon and Aisha Bellamy, from the Abernathy Center, appearing for Mr. Ward.
-    댄: 애버내시 센터의 대니얼 레이든과 아이샤 벨라미, 워드 씨를 대리합니다.
+    댄: 애버내시 센터의 대니얼 레이든과 아이샤 벨러미, 워드 씨를 대리합니다.
 
 004. DELGADO: I see that Ms. Abernathy is sitting in the back row. It's been a while, Ruth.
     델가도: 애버내시 변호사가 뒷줄에 앉아 계시네요. 오랜만이에요, 루스.
@@ -234,7 +234,7 @@
     멀베이니: 40만 점 정도요. 총, 마약, 자전거, 카누 하나. 카누가 왜 있는지는 아무도 몰라요.
 
 074. PAGAN: I'm Luis Pagán, the DA's investigator, and Mr. Tran sent me. He told me to write everything down and not to argue with DeLuca.
-    파간: 검찰 조사관 루이스 파간입니다. 트랜 검사님이 보냈어요. 전부 적고, 델루카랑 다투지 말라고 하셨어요.
+    파간: 검찰 조사관 루이스 파간입니다. 트랜 검사님이 보냈어요. 전부 적고, 데루카랑 다투지 말라고 하셨어요.
 
 075. FRANK: He's a smart man. Sergeant, the invoice number from the trial transcript is four-four-one-zero-two-seven-one. What does your screen say?
     프랭크: 똑똑한 사람이네. 경사님, 재판 녹취록에 있는 압수 번호가 4410271이에요. 화면엔 뭐라고 나와요?
@@ -285,7 +285,7 @@
     댄: 그럼 관광객처럼 손을 주머니에 넣고 있을게요.
 
 091. AISHA: On the top of row J, I've got 2011 homicides from the four-six: Rivera, Okafor, and Lindqvist. But there's no Ward and no Vasquez.
-    아이샤: J열 맨 윗줄은 46구역 2011년 살인 사건이에요. 리베라, 오카포, 린드크비스트. 워드도 바스케스도 없어요.
+    아이샤: J열 맨 윗줄은 46구역 2011년 살인 사건이에요. 리베라, 오카포, 린드퀴스트. 워드도 바스케스도 없어요.
 
 092. PAGAN: In the middle row I see Washington, Diaz, Diaz again, and Thompson, but nothing for us.
     파간: 가운데 줄엔 워싱턴, 디아스, 또 디아스, 톰프슨이 있는데 우리 건 없어요.
@@ -321,7 +321,7 @@
     멀베이니: 여기선 아무도 안 열어요. 테이블로 가져갈게요. 장갑 끼고, 카메라 켜고요.
 
 103. AISHA: We're recording. Today is July twenty-seventh, 2027, and present are Sergeant Mulvaney, Investigator Pagán, Frank DeLuca, Dan Reardon, and me, Aisha Bellamy.
-    아이샤: 녹화 중입니다. 오늘은 2027년 7월 27일이고, 참석자는 멀베이니 경사, 파간 조사관, 프랭크 델루카, 댄 레이든, 그리고 저 아이샤 벨라미입니다.
+    아이샤: 녹화 중입니다. 오늘은 2027년 7월 27일이고, 참석자는 멀베이니 경사, 파간 조사관, 프랭크 데루카, 댄 레이든, 그리고 저 아이샤 벨러미입니다.
 
 104. MULVANEY: The box is cardboard with a water stain on the bottom third, and inside there's one brown paper evidence bag, sealed with red evidence tape.
     멀베이니: 상자는 판지이고 아래쪽 3분의 1에 물 얼룩이 있어요. 안에는 갈색 종이 증거물 봉투 하나가 빨간 증거 테이프로 봉인돼 있어요.

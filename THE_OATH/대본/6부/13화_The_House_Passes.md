@@ -231,7 +231,7 @@
     댄: 스물, 스물넷, 스물일곱. 행크, 당신 쪽에서 스물일곱이에요.
 
 073. HANK: Lindqvist called every one of them with his two hundred sheriffs, and Tessa Wolcott sent her report again, first page and all.
-    행크: 린드퀴스트가 보안관 2백 명이랑 한 명 한 명 다 전화했어. 테사 월컷도 첫 장까지 붙여서 보고서를 또 보냈고.
+    행크: 린드퀴스트가 보안관 2백 명이랑 한 명 한 명 다 전화했어. 테사 울콧도 첫 장까지 붙여서 보고서를 또 보냈고.
 
 074. TEAGUE: Are there any members who wish to vote or change their vote? The Speaker votes aye.
     티그: 투표하거나 표를 바꾸실 의원 계십니까? 의장은 찬성합니다.

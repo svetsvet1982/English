@@ -438,7 +438,7 @@
     댄: 댄 레이든입니다.
 
 142. BRODY: Dan, it's Nate Brody, remember me? I was your second-year on the Halvorsen document review at Whitmore Crane in 2021, and you yelled at me about a privilege log.
-    브로디: 댄! 네이트 브로디예요, 기억나요? 2021년 휘트모어 크레인에서 할보슨 문서 검토 때 2년차였잖아요. 특권 목록 때문에 저한테 소리 지르셨죠.
+    브로디: 댄! 네이트 브로디예요, 기억나요? 2021년 휘트모어 크레인에서 핼버슨 문서 검토 때 2년차였잖아요. 특권 목록 때문에 저한테 소리 지르셨죠.
 
 143. DAN: Nate, I remember. You're the one who put a coffee cup on a box of original documents.
     댄: 네이트, 기억나. 원본 서류 상자 위에 커피잔 올려놨던 게 너잖아.

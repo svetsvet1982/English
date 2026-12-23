@@ -8,7 +8,7 @@
 > - 등장인물: Dr. Nadia Petrovic, ADA Philip Tran, Dan, Aisha, Investigator Pagán, Celia Navarro(지검 유죄판결 재검토팀장, 새 단역), Frank, Hector Ruiz(전화, 새 단역), Ruth, June, Marisol, Loretta(전화), Eli(전화), Rebecca Stone(전화)
 > - 난이도: B1–B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "single-source profile", "excluded", "match", "hit", "confirmation sample", "one in a quadrillion", "reinvestigation", "file jointly", "dorsal", "We were wrong.", "I owe you a letter."
-> - 복선/연결: 모자 땀받이·머리카락 = 같은 남성, 일라이·레이 배제 · 주 데이터베이스 일치 — 앤드리 서턴(→3부 15화) · 교정국 기록: 오른손 별 문신 · CIU 재수사 착수, 동의 여부 수 주 내(→3부 14·15화) · 프랭크가 헥터 루이스에게 전화 · 레베카 스톤의 첫 전화(→3부 13화)
+> - 복선/연결: 모자 땀받이·머리카락 = 같은 남성, 일라이·레이 배제 · 주 데이터베이스 일치 — 앙드레 서턴(→3부 15화) · 교정국 기록: 오른손 별 문신 · CIU 재수사 착수, 동의 여부 수 주 내(→3부 14·15화) · 프랭크가 헥터 루이스에게 전화 · 레베카 스톤의 첫 전화(→3부 13화)
 
 ---
 
@@ -78,10 +78,10 @@
     아이샤: 일치라는 건 컴퓨터가 맞는 사람을 찾았다는 거예요. 실존 인물이요.
 
 022. PETROVIC: Exactly. The name is Andre Sutton, born in 1982, currently at Eastfield Correctional Facility.
-    페트로비치: 맞아요. 이름은 앤드리 서턴. 1982년생. 현재 이스트필드 교도소에 있어요.
+    페트로비치: 맞아요. 이름은 앙드레 서턴. 1982년생. 현재 이스트필드 교도소에 있어요.
 
 023. DAN: Andre Sutton.
-    댄: 앤드리 서턴.
+    댄: 앙드레 서턴.
 
 024. TRAN: You don't sound surprised, Mr. Reardon, not even a little.
     트랜: 안 놀라시네요, 레이든 변호사님. 조금도요.
@@ -99,7 +99,7 @@
     트랜: 그랬겠죠. 똑똑한 규칙이네요. 짜증 나지만 똑똑해요.
 
 029. NAVARRO: There's more. Mrs. Ward wrote to this office about Andre Sutton in April 2012, before the trial.
-    나바로: 더 있어요. 워드 부인이 2012년 4월, 재판 전에 앤드리 서턴에 대해 우리 검찰청에 편지를 썼어요.
+    나바로: 더 있어요. 워드 부인이 2012년 4월, 재판 전에 앙드레 서턴에 대해 우리 검찰청에 편지를 썼어요.
 
 030. DAN: And got a form letter back. "Thank you for your interest."
     댄: 그리고 양식 편지를 받았죠. "관심 가져 주셔서 감사합니다."
@@ -180,7 +180,7 @@
     댄: 저희 조사관이 아래층에 있어요. 벌써 그걸 알아보고 있어요.
 
 056. NAVARRO: That must be the famous investigator, Frank DeLuca, Ray Kowalski's old partner.
-    나바로: 그 유명한 조사관이군요. 프랭크 델루카. 레이 코왈스키의 옛 파트너.
+    나바로: 그 유명한 조사관이군요. 프랭크 데루카. 레이 코왈스키의 옛 파트너.
 
 057. DAN: You already know about that? About Frank and Ray in 1991?
     댄: 그것까지 벌써 아세요? 1991년의 프랭크랑 레이 얘기까지요?
@@ -234,7 +234,7 @@
     프랭크: 그냥 쉽게 말해.
 
 074. DAN: One man wore the hat, not Eli and not Ray, and the databank found a match on Monday. The lab said the name first, and it's Andre Sutton.
-    댄: 모자는 한 남자가 썼어요. 일라이도 레이도 아니에요. 월요일에 데이터베이스에서 일치가 나왔어요. 감식실이 이름을 먼저 말했어요. 앤드리 서턴이에요.
+    댄: 모자는 한 남자가 썼어요. 일라이도 레이도 아니에요. 월요일에 데이터베이스에서 일치가 나왔어요. 감식실이 이름을 먼저 말했어요. 앙드레 서턴이에요.
 
 075. FRANK: The lab said it first. Not us, not Loretta, but the lab.
     프랭크: 감식실이 먼저 말했다. 우리도 아니고 로레타도 아니고, 감식실이.
@@ -297,7 +297,7 @@
     헥터: 루이스 정비소, 헥터입니다.
 
 095. FRANK: Mr. Ruiz, my name is Frank DeLuca, and I was a detective in the Bronx. In 1991, I was one of the two detectives on a robbery case on Hunts Point Avenue.
-    프랭크: 루이스 씨, 프랭크 델루카라고 합니다. 브롱크스에서 형사였어요. 1991년 헌츠 포인트 애비뉴 강도 사건을 맡은 형사 둘 중 하나였습니다.
+    프랭크: 루이스 씨, 프랭크 데루카라고 합니다. 브롱크스에서 형사였어요. 1991년 헌츠 포인트 애비뉴 강도 사건을 맡은 형사 둘 중 하나였습니다.
 
 096. HECTOR: ...
     헥터: ...
@@ -357,7 +357,7 @@
     루스: 그래서? 쉽게 말해. 나 이제 뜸 들일 시간 없어.
 
 115. DAN: The hat isn't Eli's. One man wore it, and the databank matched him to Andre Sutton, who has a five-point star on his right hand. The DA's opening a full reinvestigation, and Celia Navarro, your old intern, says hello.
-    댄: 모자는 일라이 것이 아니에요. 한 남자가 썼고, 데이터베이스에서 앤드리 서턴으로 일치했어요. 오른손에 꼭짓점 다섯 개짜리 별이 있대요. 검찰이 전면 재수사를 시작하고, 루스 인턴이었던 셀리아 나바로가 안부 전하래요.
+    댄: 모자는 일라이 것이 아니에요. 한 남자가 썼고, 데이터베이스에서 앙드레 서턴으로 일치했어요. 오른손에 꼭짓점 다섯 개짜리 별이 있대요. 검찰이 전면 재수사를 시작하고, 루스 인턴이었던 셀리아 나바로가 안부 전하래요.
 
 116. RUTH: Celia, from 2004. She was terrible at filing and wonderful at arguing, so I told her to go be a prosecutor, because someone had to.
     루스: 셀리아. 2004년. 서류 정리는 끔찍하고 논쟁은 훌륭했지. 그래서 검사가 되라고 했어. 누군가는 해야 하니까.
@@ -402,7 +402,7 @@
     로레타: 가져올 필요 없어요. 22쪽에 뭐가 있는지 알아요. 2012년 3월 14일. 그 이름을 말해 줘요. 공식적인 누군가가 그 이름을 말해야 해요.
 
 130. DAN: The lab said it today: Andre Sutton. His DNA is on the hat, not Eli's.
-    댄: 오늘 감식실이 말했어요. 앤드리 서턴. 모자에 있는 건 그 사람 DNA예요. 일라이가 아니라요.
+    댄: 오늘 감식실이 말했어요. 앙드레 서턴. 모자에 있는 건 그 사람 DNA예요. 일라이가 아니라요.
 
 131. LORETTA: It took sixteen years, fifteen books, and one red circle.
     로레타: 16년. 열다섯 권. 빨간 동그라미 하나.
@@ -444,7 +444,7 @@
     일라이: 축하 안 해요. 세고 있어요. 열아홉 살 때부터 세 왔어요. 이제 어디까지 세야 하는지 알겠네요.
 
 144. DAN: Eli, did you know him at all, this Andre Sutton?
-    댄: 일라이, 그 앤드리 서턴이라는 사람 조금이라도 알았어요?
+    댄: 일라이, 그 앙드레 서턴이라는 사람 조금이라도 알았어요?
 
 145. ELI: Everybody knew of him. He was an older guy from Morrisania, and he was scary, so we used to cross the street. I never talked to him once, but I guess I didn't have to. He talked for me.
     일라이: 다들 그 사람 얘긴 알았어요. 모리세니아 출신 나이 많은 형이었는데 무서웠어요. 길을 건너서 피해 다녔죠. 한 번도 말 섞은 적 없어요. 그럴 필요도 없었나 봐요. 그 사람이 나 대신 말했으니까.

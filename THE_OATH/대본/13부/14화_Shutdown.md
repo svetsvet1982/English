@@ -183,7 +183,7 @@
     댄: 입구에서 누가 줬어요. 선반에 올려야 할 것 같은데 어느 선반인지 모르겠어요.
 
 057. BRIGGS: Beans go on the left. I'm Hannah Briggs, a park ranger at the Lincoln Memorial, or I was until Thursday.
-    브릭스: 콩은 왼쪽이에요. 전 해나 브릭스예요. 링컨 기념관 공원 관리인이에요. 목요일까진요.
+    브릭스: 콩은 왼쪽이에요. 전 한나 브릭스예요. 링컨 기념관 공원 관리인이에요. 목요일까진요.
 
 058. DAN: You're furloughed.
     댄: 일시 해고되셨군요.

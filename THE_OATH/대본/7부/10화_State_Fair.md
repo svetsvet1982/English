@@ -417,7 +417,7 @@
     아이샤: 그건 칭찬이 아니에요, 준. 보험이죠. 이제 아무도 저 사람이 캐슬런한테 물렀다고 못 해요.
 
 135. HARTLEY: Ms. Bellamy's right about that. It's both, and it's always both. See you in Albany on October thirteenth, Congressman.
-    하틀리: 벨라미 씨 말이 맞아요. 둘 다예요. 늘 둘 다죠. 10월 13일에 올버니에서 봬요, 의원님.
+    하틀리: 벨러미 씨 말이 맞아요. 둘 다예요. 늘 둘 다죠. 10월 13일에 올버니에서 봬요, 의원님.
 
 136. GIL: Okay, we're at the parking lot. Danny, the bus smells like a cow, and it's your boots.
     길: 자, 주차장이야. 대니, 버스에서 소 냄새 나. 네 장화야.

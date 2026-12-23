@@ -168,7 +168,7 @@
     아이샤: 식별 보고서도 있나요? 312쪽에 나온 거요?
 
 052. TRAN: No, we didn't find a lineup report, and I'll put that in writing for the judge. I'm not hiding anything, Ms. Bellamy. It's just not there.
-    트랜: 아니요, 식별 보고서는 못 찾았고, 그건 판사님께 서면으로 밝히겠습니다. 숨기는 거 없어요, 벨라미 씨. 그냥 없는 거예요.
+    트랜: 아니요, 식별 보고서는 못 찾았고, 그건 판사님께 서면으로 밝히겠습니다. 숨기는 거 없어요, 벨러미 씨. 그냥 없는 거예요.
 
 053. DAN: Then where did it go?
     댄: 그럼 어디로 갔을까요?
@@ -207,7 +207,7 @@
     트랜: 아니면 정확히 있어야 할 자리에 있는데, 아직 아무도 제대로 안 찾아봤을 수도 있죠. 제대로 찾아 달라고 요청했습니다.
 
 065. DAN: Can our investigator go with them? His name is Frank DeLuca. He worked Bronx homicide for twenty years, and he knows exactly what an old voucher looks like.
-    댄: 저희 조사관이 같이 가도 될까요? 프랭크 델루카라고, 브롱크스 강력계에서 20년 일했어요. 옛날 압수 전표가 어떻게 생겼는지 정확히 알아요.
+    댄: 저희 조사관이 같이 가도 될까요? 프랭크 데루카라고, 브롱크스 강력계에서 20년 일했어요. 옛날 압수 전표가 어떻게 생겼는지 정확히 알아요.
 
 066. TRAN: I'll ask. But I should warn you: the property clerk doesn't love visitors.
     트랜: 물어보긴 할게요. 그런데 미리 말씀드리면, 증거물 관리과는 손님을 별로 안 좋아해요.
@@ -267,7 +267,7 @@
     아이샤: 검찰청 안에서 옛 유죄 판결을 다시 검토하는 부서예요. 사건이 잘못됐다고 판단하면 판결 취소에 동의할 수 있어요.
 
 085. TRAN: I know what it is, Ms. Bellamy, because I applied there twice.
-    트랜: 그게 뭔지 압니다, 벨라미 씨. 제가 거기 두 번이나 지원했거든요.
+    트랜: 그게 뭔지 압니다, 벨러미 씨. 제가 거기 두 번이나 지원했거든요.
 
 086. DAN: Then send them the file. Two sets of eyes.
     댄: 그럼 그쪽에 파일을 보내세요. 눈이 두 쌍이면 좋잖아요.

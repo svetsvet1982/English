@@ -42,7 +42,7 @@
     버니스: 질문은 몇 개 할 수 있어요? 오늘 아침에 질문 엄청 하셨잖아요.
 
 010. RUTH: As few as possible. The best redirect I ever saw was two questions long. That was in Judge Harlan's courtroom in 1997, when the witness cried on cross, and then, after two questions, she won.
-    루스: 가능한 한 적게. 내가 본 최고의 재주신문은 질문 두 개짜리였어. 1997년 할런 판사 법정. 증인이 반대신문에서 울었는데, 질문 두 개 만에 이겼지.
+    루스: 가능한 한 적게. 내가 본 최고의 재주신문은 질문 두 개짜리였어. 1997년 하를런 판사 법정. 증인이 반대신문에서 울었는데, 질문 두 개 만에 이겼지.
 
 011. DAN: Which two questions, Ruth? I've been practicing for weeks, and I have nineteen.
     댄: 어떤 질문 두 개요, 루스? 몇 주째 연습했는데 전 열아홉 개나 있어요.
@@ -117,7 +117,7 @@
     트랜: 그 부엌에 또 누가 있었습니까?
 
 035. TASHA: My lawyer was there, and Mr. Reardon, and Ms. Bellamy with the stamp, and Mrs. Ward, who was making coffee.
-    타샤: 제 변호사, 레이든 변호사님, 도장 든 벨라미 씨, 그리고 커피 끓이던 워드 부인이요.
+    타샤: 제 변호사, 레이든 변호사님, 도장 든 벨러미 씨, 그리고 커피 끓이던 워드 부인이요.
 
 036. TRAN: Has anyone from the Ward family ever given you anything? Money, gifts, anything of value?
     트랜: 워드 가족 중 누구라도 증인에게 뭔가를 준 적이 있습니까? 돈, 선물, 가치 있는 거라면 뭐든요?

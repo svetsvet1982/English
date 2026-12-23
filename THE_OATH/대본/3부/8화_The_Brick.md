@@ -417,10 +417,10 @@
     케빈: 긴 밤?
 
 135. DAN: It's 1980, the story Mr. Stathis told at Easter about the strike, when a cop named Walsh brought the drivers coffee on the picket line. He said he was there to keep order, and nobody told him not to keep them warm.
-    댄: 1980년이야. 스타시스 씨가 부활절에 해 준 파업 얘기. 월시라는 경찰이 피켓 라인에 있던 기사들한테 커피를 가져다줬대. 질서 유지하러 왔다고 했는데, 따뜻하게 해 주지 말라는 말은 아무도 안 했다고.
+    댄: 1980년이야. 스타티스 씨가 부활절에 해 준 파업 얘기. 월시라는 경찰이 피켓 라인에 있던 기사들한테 커피를 가져다줬대. 질서 유지하러 왔다고 했는데, 따뜻하게 해 주지 말라는 말은 아무도 안 했다고.
 
 136. KEVIN: That was Walsh, whose father drove the Q32. Mr. Stathis tells that story every year.
-    케빈: 월시. 그 사람 아버지가 Q32 몰았지. 스타시스 씨는 그 얘길 매년 해.
+    케빈: 월시. 그 사람 아버지가 Q32 몰았지. 스타티스 씨는 그 얘길 매년 해.
 
 137. DAN: Dad loved that story. He said it was the only time a cop and a driver were on the same side.
     댄: 아빠가 그 얘기 좋아했어. 경찰이랑 기사가 같은 편이었던 유일한 때라고.

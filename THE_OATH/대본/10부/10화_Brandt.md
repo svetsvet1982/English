@@ -243,7 +243,7 @@
     댄: 커피는 형편없었으니 공짜였어야 했죠.
 
 077. BRANDT: Ha, okay. I'll keep my two minutes simple. My college roommate, Jimmy Kowal, worked on the ninety-first floor of the North Tower, and I'm reading his name this morning.
-    브랜트: 하, 좋아요. 2분 간단하게 하죠. 대학 룸메이트 지미 코월이 북쪽 타워 91층에서 일했는데, 오늘 아침 그 이름을 읽어요.
+    브랜트: 하, 좋아요. 2분 간단하게 하죠. 대학 룸메이트 지미 코왈이 북쪽 타워 91층에서 일했는데, 오늘 아침 그 이름을 읽어요.
 
 078. DAN: I'm sorry, Governor. I had no idea, and nobody ever mentioned it.
     댄: 유감입니다, 주지사님. 아무도 말한 적이 없어서 전혀 몰랐어요.
@@ -327,7 +327,7 @@
     댄: 알았어, 케빈. 서 있어.
 
 105. BRANDT: James Michael Kowal.
-    브랜트: 제임스 마이클 코월.
+    브랜트: 제임스 마이클 코왈.
 
 106. KEVIN: He read it slowly, like he meant it, so he'll be hard to beat.
     케빈: 진심인 것처럼 천천히 읽었어. 이기기 어렵겠다.

@@ -18,7 +18,7 @@
     오델: 레이든. 삼세번이면 된다더니. 오늘은 봉쇄도 없고 인력 부족도 없어요. 비만 와요.
 
 002. DAN: Good morning, Sergeant. I brought a colleague this time, Aisha Bellamy, who's handling the paperwork.
-    댄: 안녕하세요, 경사님. 이번엔 동료를 데려왔어요. 서류 담당 아이샤 벨라미예요.
+    댄: 안녕하세요, 경사님. 이번엔 동료를 데려왔어요. 서류 담당 아이샤 벨러미예요.
 
 003. ODELL: Bar cards, please, and phones go in the locker. No gum, no metal pens, and no cash over twenty dollars. All of that is contraband. Legal papers only, and I have to look at them.
     오델: 변호사 카드 주세요. 휴대폰은 사물함에. 껌, 금속 펜, 20달러 넘는 현금 안 돼요. 그런 건 다 반입 금지품이에요. 법률 서류만 되고, 제가 봐야 해요.
@@ -75,7 +75,7 @@
     일라이: 아뇨. 변호사님은 맨해튼에서 변론했고 난 클린턴 교도소에 있었죠. 진 건 두 장짜리 편지로 알았어요. 판사가 내 중간 이름 철자를 틀렸더라고요.
 
 021. AISHA: Hi, Eli, I'm Aisha Bellamy, and I work with Dan. I read your letter many times.
-    아이샤: 안녕하세요, 일라이. 댄이랑 일하는 아이샤 벨라미예요. 일라이 씨 편지 여러 번 읽었어요.
+    아이샤: 안녕하세요, 일라이. 댄이랑 일하는 아이샤 벨러미예요. 일라이 씨 편지 여러 번 읽었어요.
 
 022. ELI: Then you know more about me than most people here. Sit down. The chairs are bolted to the floor. I found that out when I tried to move one in 2014.
     일라이: 그럼 여기 있는 대부분보다 날 더 잘 아시네요. 앉아요. 의자는 바닥에 고정돼 있어요. 2014년에 하나 옮기려다 알았죠.

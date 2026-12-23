@@ -111,7 +111,7 @@
     준: 아무한테도 말하지 마요, 제발. 지켜야 할 체면이 있어요.
 
 033. FRANK: Howard Whitmore said almost the same thing to Ruth in December. You two should start a club.
-    프랭크: 하워드 화이트모어가 12월에 루스한테 거의 똑같이 말했어. 둘이 모임이라도 만들어.
+    프랭크: 하워드 휘트모어가 12월에 루스한테 거의 똑같이 말했어. 둘이 모임이라도 만들어.
 
 034. HOWARD: That was a good eulogy, Daniel, though it was one paragraph too long, the carpenter paragraph, but she'd have kept it.
     하워드: 좋은 추도사였네, 대니얼. 한 단락 길었어. 목수 단락. 하지만 루스라면 남겨 뒀을 거야.
@@ -279,7 +279,7 @@
     댄: 1980년에 진짜 그 버스 차고에 계셨다고요?
 
 089. MARTY: Everybody who's anybody in Queens politics was at that garage in 1980, or says they were, but I really was. Ask Mr. Stathis. He threw a coffee at me, which was a misunderstanding.
-    마티: 퀸즈 정치판에서 좀 한다는 사람은 다 1980년에 그 차고에 있었지. 아니면 있었다고 하거나. 난 진짜 있었어. 스타시스 씨한테 물어봐. 나한테 커피를 던졌거든. 오해였어.
+    마티: 퀸즈 정치판에서 좀 한다는 사람은 다 1980년에 그 차고에 있었지. 아니면 있었다고 하거나. 난 진짜 있었어. 스타티스 씨한테 물어봐. 나한테 커피를 던졌거든. 오해였어.
 
 090. DAN: I'll ask him the next time I see him.
     댄: 다음에 뵈면 여쭤볼게요.

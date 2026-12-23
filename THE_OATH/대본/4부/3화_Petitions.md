@@ -234,7 +234,7 @@
     댄: 그분이 토니 거에 서명한 건 어떻게 알아요?
 
 074. LEILA: Because Tony has twelve people at this station who get paid by the hour, and I have Wilmer and nine nurses on their break from Lincoln Hospital, and we all talk.
-    레일라: 토니는 이 역에 시급 받는 사람이 열두 명 있거든요. 전 윌머랑 쉬는 시간에 나온 링컨 병원 간호사 아홉 명이 있고요. 다들 서로 얘기해요.
+    레일라: 토니는 이 역에 시급 받는 사람이 열두 명 있거든요. 전 윌메르랑 쉬는 시간에 나온 링컨 병원 간호사 아홉 명이 있고요. 다들 서로 얘기해요.
 
 075. JUNE: They're paid petitioners? Is that even allowed?
     준: 돈 받는 서명원이요? 그게 허용돼요?

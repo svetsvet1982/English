@@ -282,7 +282,7 @@
     댄: 민간 구금 확대는 절대 못 줘요. 영리 시설에 침상 하나도 더는 안 돼요. 그런 곳을 운영하던 회사 하나랑 평생 싸웠거든요.
 
 090. MABRY: You mean Castellan. I sat in on your hearing in 2031, in the third row, and you were very rude to a CEO, which I enjoyed.
-    마브리: 캐스텔런 말이죠. 2031년에 청문회를 셋째 줄에서 지켜봤어요. CEO한테 아주 무례하시던데, 전 재밌게 봤어요.
+    마브리: 캐슬런 말이죠. 2031년에 청문회를 셋째 줄에서 지켜봤어요. CEO한테 아주 무례하시던데, 전 재밌게 봤어요.
 
 091. DAN: Now it's your turn, Mr. Speaker. Tell me what you need.
     댄: 이제 의장님 차례예요. 뭐가 필요하신지 말씀해 보세요.

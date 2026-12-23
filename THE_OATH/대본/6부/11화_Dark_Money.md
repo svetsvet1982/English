@@ -186,7 +186,7 @@
     피니: 홀리스 씨는 누구입니까?
 
 058. MARLOW: He's the chief financial officer of the Pryce Family Office, on the fifty-first floor at Hudson Yards.
-    말로: 프라이스 패밀리 오피스의 최고재무책임자입니다. 허드슨 야드 51층이요.
+    말로: 프라이스 패밀리 오피스의 최고재무책임자입니다. 허드슨 야즈 51층이요.
 
 059. FRANK: The fifty-first floor, just like we thought it would be.
     프랭크: 51층. 우리가 생각한 대로네.
@@ -228,7 +228,7 @@
     프랭크: 그럼 '안전한 거리를 위한 이웃들' 광고는?
 
 072. REBECCA: This morning, the Delaware company that funds Neighbors for Safe Streets filed a change of address. Its new address is the fifty-first floor at Hudson Yards, so somebody got careless.
-    레베카: 오늘 아침 그 단체에 돈 대는 델라웨어 회사가 주소 변경을 신고했는데, 새 주소가 허드슨 야드 51층이에요. 누가 방심했죠.
+    레베카: 오늘 아침 그 단체에 돈 대는 델라웨어 회사가 주소 변경을 신고했는데, 새 주소가 허드슨 야즈 51층이에요. 누가 방심했죠.
 
 073. FRANK: Or somebody got lazy. Money always gets lazy, and that's how you catch it.
     프랭크: 아니면 게을러졌거나. 돈은 늘 게을러지거든. 그래서 잡히는 거야.

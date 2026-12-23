@@ -138,7 +138,7 @@
     나바로: 검찰 측, 유죄판결 재검토팀장 셀리아 나바로와 필립 트랜입니다.
 
 042. DAN: Daniel Reardon and Aisha Bellamy, from the Abernathy Center, for Mr. Ward, who is present, Your Honor.
-    댄: 애버내시 센터의 대니얼 레이든과 아이샤 벨라미, 워드 씨를 대리합니다. 워드 씨는 출석해 있습니다, 재판장님.
+    댄: 애버내시 센터의 대니얼 레이든과 아이샤 벨러미, 워드 씨를 대리합니다. 워드 씨는 출석해 있습니다, 재판장님.
 
 043. DELGADO: I understand the People have a position on the defendant's motion, Ms. Navarro.
     델가도: 검찰이 피고인 신청에 대해 입장이 있다고 들었습니다, 나바로 검사.

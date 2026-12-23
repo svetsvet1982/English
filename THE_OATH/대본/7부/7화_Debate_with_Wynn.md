@@ -54,7 +54,7 @@
     마티: 자기 보좌진도 못 믿는데 유권자들이 왜 믿어야 합니까?
 
 014. DAN: Leila Haddad left my campaign, and she told me first, to my face. She was right to leave by her own rule, and I'd hire her again tomorrow.
-    댄: 레일라 해더드는 제 캠프를 떠났습니다. 먼저 제 얼굴 보고 말해 줬고요. 자기 규칙대로라면 떠나는 게 맞았습니다. 내일이라도 다시 채용하겠습니다.
+    댄: 레일라 하다드는 제 캠프를 떠났습니다. 먼저 제 얼굴 보고 말해 줬고요. 자기 규칙대로라면 떠나는 게 맞았습니다. 내일이라도 다시 채용하겠습니다.
 
 015. DAN: A campaign where nobody ever leaves over principle is a campaign where nobody has any. I made a deal that gets a farmworker named Tomás a legal card, and she thought the price was too high.
     댄: 원칙 때문에 떠나는 사람이 하나도 없는 캠프는 원칙 있는 사람이 하나도 없는 캠프입니다. 저는 토마스라는 농장 노동자가 합법 카드를 받게 하는 거래를 했고, 레일라는 그 대가가 너무 크다고 봤습니다.
@@ -153,7 +153,7 @@
     진행자: 첫 질문입니다. 의원님, 지난달 정책 담당자가 캠프를 떠났습니다. 유권자들이 왜 의원님의 선택을 믿어야 합니까?
 
 047. DAN: Leila Haddad left my campaign, but she told me first, and I'd hire her again tomorrow.
-    댄: 레일라 해더드는 제 캠프를 떠났지만 먼저 저한테 말해 줬습니다. 내일이라도 다시 채용하겠습니다.
+    댄: 레일라 하다드는 제 캠프를 떠났지만 먼저 저한테 말해 줬습니다. 내일이라도 다시 채용하겠습니다.
 
 048. DAN: I made a deal that gets a dairy worker in Canton a legal card for the first time in nine years. She thought the price was too high, and maybe she's right, but Tomás thinks it's worth it.
     댄: 저는 캔턴의 낙농 노동자가 9년 만에 처음으로 합법 카드를 받게 하는 거래를 했습니다. 레일라는 대가가 너무 크다고 봤죠. 그 사람이 맞을지도 모릅니다. 하지만 토마스는 그럴 가치가 있다고 합니다.
@@ -162,7 +162,7 @@
     진행자: 법무장관님, 반론하시겠습니까? 30초입니다.
 
 050. WYNN: Briefly, yes. I respect Ms. Haddad, and I respect the Congressman for saying her name. But he took a sentence off his website to get an endorsement.
-    윈: 짧게 하겠습니다. 저는 해더드 씨를 존중하고, 그 이름을 직접 말한 의원님도 존중합니다. 하지만 의원님은 지지를 얻으려고 웹사이트에서 문장 하나를 지웠습니다.
+    윈: 짧게 하겠습니다. 저는 하다드 씨를 존중하고, 그 이름을 직접 말한 의원님도 존중합니다. 하지만 의원님은 지지를 얻으려고 웹사이트에서 문장 하나를 지웠습니다.
 
 051. WYNN: So my question is simple: which sentence will he take off in Washington, and for whom?
     윈: 그러니 제 질문은 간단합니다. 워싱턴에선 어떤 문장을 지울 겁니까? 그리고 누구를 위해서요?

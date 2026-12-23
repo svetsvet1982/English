@@ -18,7 +18,7 @@
     글래디스: 들어와요. 코트는 입고 있어요. 실례가 아니라, 여기 8도예요.
 
 002. DAN: Good morning, Mrs. Moore, I'm Dan Reardon, and this is Aisha Bellamy and June Park.
-    댄: 안녕하세요, 무어 부인. 댄 레이든입니다. 이쪽은 아이샤 벨라미, 그리고 준 박이에요.
+    댄: 안녕하세요, 무어 부인. 댄 레이든입니다. 이쪽은 아이샤 벨러미, 그리고 준 박이에요.
 
 003. GLADYS: I know who you are. You're Ruth's new man from Park Avenue, and you're taller than I expected. Sit on the couch — it's the warmest spot.
     글래디스: 누군지 알아요. 파크 애비뉴에서 온 루스의 새 사람이죠. 생각보다 키가 크네. 소파에 앉아요, 거기가 제일 따뜻해요.

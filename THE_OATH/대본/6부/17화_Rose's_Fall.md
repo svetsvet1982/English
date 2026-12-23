@@ -369,7 +369,7 @@
     로즈: 냉장고 규칙 또 하나네. 좋아. "로즈는 앉는다." 케빈, 지금 적어. 자, 이제 투표.
 
 119. ZOE: Grandma, I'm here in Ann Arbor, and I'm voting yes. I've been voting yes since Toledo.
-    조이: 할머니, 나 앤아버에 있어. 찬성이야. 털리도 때부터 찬성이었어.
+    조이: 할머니, 나 앤아버에 있어. 찬성이야. 톨리도 때부터 찬성이었어.
 
 120. ROSE: Zoe votes yes. Nicky, what about you?
     로즈: 조이는 찬성. 니키는?

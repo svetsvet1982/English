@@ -369,7 +369,7 @@
     댄: 엘레나, 오늘 밤 한 말 있잖아. 잠으로 안 풀리는 피곤함. 뭐가 그걸 고쳐 줄까?
 
 119. ELENA: Honestly? Three things: finishing these shifts, a week at Rockaway in August with no phones, and Sundays.
-    엘레나: 솔직히? 세 가지. 이 근무 끝내는 거, 8월에 휴대폰 없이 록어웨이에서 일주일, 그리고 일요일.
+    엘레나: 솔직히? 세 가지. 이 근무 끝내는 거, 8월에 휴대폰 없이 로커웨이에서 일주일, 그리고 일요일.
 
 120. DAN: Sundays? What about them?
     댄: 일요일? 일요일이 왜?

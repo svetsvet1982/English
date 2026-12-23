@@ -123,10 +123,10 @@
     브레넌: 그럴 줄 알았어. 너희 레이든 집안은 오르막길에서만 진짜 얘기를 하더라.
 
 037. DARNELL: Mr. President, I'm Darnell Hayes, and I don't know if you remember me from 2027, in the snow, when I was seventeen.
-    대널: 대통령님, 대넬 헤이스예요. 기억하실지 모르겠는데, 2027년 눈 속에서 열일곱 살이던 저요.
+    대널: 대통령님, 대널 헤이스예요. 기억하실지 모르겠는데, 2027년 눈 속에서 열일곱 살이던 저요.
 
 038. DAN: Darnell, I remember everything about that case, the snow and the video.
-    댄: 대넬, 그 사건은 다 기억해요. 눈도, 영상도.
+    댄: 대널, 그 사건은 다 기억해요. 눈도, 영상도.
 
 039. DARNELL: I'm thirty-two, and I coach basketball at the Y on Thirty-sixth Street. Two of my kids are in the line as cops now, and I told them to write down what actually happened.
     대널: 전 서른둘이고, 36번가 YMCA에서 농구를 가르쳐요. 제 아이들 둘이 경찰이 돼서 저 줄에 있어요. 실제로 일어난 일을 적으라고 가르쳤죠.

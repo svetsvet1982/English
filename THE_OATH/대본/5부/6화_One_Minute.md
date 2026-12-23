@@ -321,7 +321,7 @@
     나디아: 의장님은 안 믿으세요. 저도요. 좋은 오후 보내세요, 의원님.
 
 103. YVONNE: Congressman, it's Yvonne, Yvonne Hayes. Darnell showed me the video. I'm whispering from a client's kitchen, because Mrs. Feldstein is sleeping.
-    이본: 의원님? 저 이본이에요, 이본 헤이스. 대넬이 영상 보여 줬어요. 지금 고객 집 부엌이라 속삭이는 거예요. 펠드스타인 부인이 주무시거든요.
+    이본: 의원님? 저 이본이에요, 이본 헤이스. 대널이 영상 보여 줬어요. 지금 고객 집 부엌이라 속삭이는 거예요. 펠드스타인 부인이 주무시거든요.
 
 104. DAN: Yvonne, I'm sorry I said your name on the floor without asking you first. I should have called.
     댄: 이본, 먼저 여쭤보지도 않고 본회의장에서 성함을 말해서 죄송해요. 전화를 드렸어야 했는데.
@@ -351,7 +351,7 @@
     준: 그거 올려도 돼요? 본인 허락 받고요. "이본이 문장을 끝내다."
 
 113. AISHA: From the official account? It's about a bill, so it's official business, and yes, you can do it from here. But ask her in writing first, and Darnell can help her.
-    아이샤: 공식 계정으로요? 법안 얘기니까 공무예요. 네, 여기서 해도 돼요. 그래도 먼저 서면으로 허락받아요. 대넬이 도와줄 수 있을 거예요.
+    아이샤: 공식 계정으로요? 법안 얘기니까 공무예요. 네, 여기서 해도 돼요. 그래도 먼저 서면으로 허락받아요. 대널이 도와줄 수 있을 거예요.
 
 114. JUNE: In writing, with two hats. I know, and I'm learning.
     준: 서면으로, 모자 두 개. 알아요. 배우는 중이에요.

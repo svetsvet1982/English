@@ -198,7 +198,7 @@
     앤지: 당신이 그 변호사구나. 이이가 말한 것보다 키가 크네. "중간"이라고 했거든.
 
 062. DAN: It's nice to meet you, Mrs. DeLuca, and thank you for having me on the boat.
-    댄: 만나서 반갑습니다, 델루카 부인. 배로 초대해 주셔서 감사해요.
+    댄: 만나서 반갑습니다, 데루카 부인. 배로 초대해 주셔서 감사해요.
 
 063. ANGIE: Call me Angie, and sit there. Not there, that's where he keeps the bait. Do you want turkey or ham?
     앤지: 앤지라고 불러요. 저기 앉아요. 거기 말고, 거긴 이이가 미끼 두는 데야. 칠면조 할래요, 햄 할래요?

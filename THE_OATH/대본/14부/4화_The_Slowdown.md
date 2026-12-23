@@ -147,7 +147,7 @@
     댄: 공개 서류는 공개예요, 마티. 누구나 읽을 수 있어요. 그게 핵심이고요.
 
 045. MARTY: She read it all the way to page nineteen, which covers 1996 and a client named Corrado Concrete in Queens. She asked if I still talk to Sal Corrado's son.
-    마티: 19쪽까지 다 읽었더라. 1996년, 퀸즈의 코라도 콘크리트라는 의뢰인이 나오는 데야. 아직 살 코라도 아들이랑 얘기하냐고 묻더라고.
+    마티: 19쪽까지 다 읽었더라. 1996년, 퀸즈의 코라도 콘크리트라는 의뢰인이 나오는 데야. 아직 샐 코라도 아들이랑 얘기하냐고 묻더라고.
 
 046. DAN: Do you still talk to him?
     댄: 아직 얘기해요?

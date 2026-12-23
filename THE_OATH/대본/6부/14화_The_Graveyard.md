@@ -291,7 +291,7 @@
     행크: 운하 얘기야. 가서 자, 카를로스. "판사가 지은 운하"라고 불러.
 
 093. GUS: Chairman, it's December, the fourth year, in the same booth! And this year Mr. Whitmore is retired, so he came at six, and he's been complaining about the coffee for an hour, for practice.
-    거스: 위원장님! 12월이야! 4년째! 같은 자리! 올해는 화이트모어 씨가 은퇴하셔서 여섯 시에 오셨어. 한 시간째 커피 불평 중이야. 연습한대.
+    거스: 위원장님! 12월이야! 4년째! 같은 자리! 올해는 휘트모어 씨가 은퇴하셔서 여섯 시에 오셨어. 한 시간째 커피 불평 중이야. 연습한대.
 
 094. HOWARD: I have more time now, Daniel, so I can complain longer. Sit down. You look like a man who visited a graveyard.
     하워드: 이제 시간이 많아, 대니얼. 불평을 더 오래 할 수 있지. 앉게. 무덤에 다녀온 사람 같군.
@@ -321,7 +321,7 @@
     하워드: 일라이도 그렇게 말했어. 그러고는 루스가 늘 그 말을 했다더군. 난 조용해졌지.
 
 103. GUS: Mr. Whitmore, here are your eggs. Chairman, here are yours, with coffee. Go ahead and complain.
-    거스: 화이트모어 씨, 달걀 나왔어요. 위원장님도요. 커피도. 어디 불평해 봐.
+    거스: 휘트모어 씨, 달걀 나왔어요. 위원장님도요. 커피도. 어디 불평해 봐.
 
 104. DAN: It's terrible, Gus, as always, and I'll be back next year.
     댄: 끔찍해요, 거스. 늘 그렇듯이. 내년에도 올게요.
@@ -390,7 +390,7 @@
     하워드: 그럼 자넨 이미 할 프레스콧 생각보다 상원을 잘 아는 거야.
 
 126. ROSE: Danny, Mr. Whitmore, I'm not staying long. I just brought a new tin of koulourakia with four in it. Mr. Whitmore, count them.
-    로즈: 대니, 화이트모어 씨, 난 오래 안 있을 거야. 쿨루라키아 새 통 가져왔어. 네 개야. 화이트모어 씨, 세어 봐요.
+    로즈: 대니, 휘트모어 씨, 난 오래 안 있을 거야. 쿨루라키아 새 통 가져왔어. 네 개야. 휘트모어 씨, 세어 봐요.
 
 127. HOWARD: There are four, Mrs. Reardon, under oath. I'm retired, so I can testify now.
     하워드: 네 개입니다, 레이든 부인. 선서하고요. 은퇴했으니 이제 증언할 수 있거든요.
@@ -435,7 +435,7 @@
     로즈: 상원 얘기 하는 거 아니에요. 버스 얘기지. 달걀이나 먹어요.
 
 141. GUS: Chairman, it's separate checks at eleven dollars each, the same price for the fourth year. Mr. Whitmore, you're retired, so do you want the senior discount?
-    거스: 위원장님, 따로 계산, 각각 11달러. 4년째 같은 가격이야. 화이트모어 씨, 은퇴하셨는데 경로 할인 해 드릴까?
+    거스: 위원장님, 따로 계산, 각각 11달러. 4년째 같은 가격이야. 휘트모어 씨, 은퇴하셨는데 경로 할인 해 드릴까?
 
 142. HOWARD: Absolutely not, I'd like to pay full price for something honest. It's my new hobby.
     하워드: 절대 안 돼. 정직한 것엔 제값을 내고 싶어. 새 취미거든.

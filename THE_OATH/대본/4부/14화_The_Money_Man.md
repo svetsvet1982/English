@@ -249,7 +249,7 @@
     레일라: 당신 너무 조심스러워서 언젠가 나 죽겠어요.
 
 079. DAN: It's the same careful that made you bring Wilmer to my office.
-    댄: 레일라 씨가 윌머를 제 사무실로 데려오게 한 것도 그 조심성이에요.
+    댄: 레일라 씨가 윌메르를 제 사무실로 데려오게 한 것도 그 조심성이에요.
 
 080. LEILA: Fine, that's fair, and I'll admit it.
     레일라: 좋아요. 정당하네요. 인정할게요.
@@ -297,7 +297,7 @@
     댄: 기자님이 정하세요. 아침 먹자고 한 건 기자님이잖아요.
 
 095. REBECCA: Then it's on background, which means you can use what I tell you, but you don't say it came from me. Here's what I have: Callum Pryce is hosting a fundraiser for Patrick Doyle on Thursday at his apartment in Hudson Yards.
-    레베카: 그럼 배경 정보로요. 제가 하는 말을 써도 되지만 저한테서 나왔다고는 하지 않는 거예요. 제가 가진 건 이거예요. 캘럼 프라이스가 목요일에 허드슨 야드 자기 아파트에서 패트릭 도일 후원 행사를 열어요.
+    레베카: 그럼 배경 정보로요. 제가 하는 말을 써도 되지만 저한테서 나왔다고는 하지 않는 거예요. 제가 가진 건 이거예요. 캘럼 프라이스가 목요일에 허드슨 야즈 자기 아파트에서 패트릭 도일 후원 행사를 열어요.
 
 096. DAN: Callum Pryce, from Lumen Vision.
     댄: 캘럼 프라이스. 루멘 비전.

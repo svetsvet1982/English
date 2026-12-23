@@ -405,7 +405,7 @@
     캐리: 그럼 혹시 모르니 파이 하나 남겨 둘게요. 다수당 지키신 거 축하드려요. 겨우지만요. 안녕히 주무세요, 의원님.
 
 131. ZOE: Dad, you said it on TV: "My daughter said 'I don't know' in Rochester." I was in the library, and Hannah screamed, even though she's not even here. She called from Michigan to scream.
-    조이: 아빠, TV에서 그 말 했잖아. "우리 딸이 로체스터에서 '모르겠다'고 했다." 나 도서관에 있었는데 해나가 소리 질렀어. 여기 있지도 않은데. 미시간에서 소리 지르려고 전화했어.
+    조이: 아빠, TV에서 그 말 했잖아. "우리 딸이 로체스터에서 '모르겠다'고 했다." 나 도서관에 있었는데 한나가 소리 질렀어. 여기 있지도 않은데. 미시간에서 소리 지르려고 전화했어.
 
 132. DAN: I'm sorry, Zoe. I should have asked you first, before I said it on TV.
     댄: 미안해, 조이. TV에서 말하기 전에 너한테 먼저 물어봤어야 했는데.

@@ -369,7 +369,7 @@
     린다: 그리고 전 케이크를 가져왔어요. 레몬. 아직 얼어 있는데, 상관없어요. 기자들보다 먼저, 이 나라의 다른 무엇보다 먼저 이걸 보게 할 거예요.
 
 119. DENISE: And I brought the real Biscuit. The Secret Service checked him twice, and he didn't like it.
-    드니스: 그리고 전 진짜 비스킷을 데려왔어요. 비밀경호국이 두 번 검사했는데, 싫어하더라고요.
+    데니스: 그리고 전 진짜 비스킷을 데려왔어요. 비밀경호국이 두 번 검사했는데, 싫어하더라고요.
 
 120. YESENIA: I brought a Mets hat for Daniel, because his old one is on the ship in Valdoria, and I'm not waiting for the ship.
     예세니아: 전 대니얼 줄 메츠 모자 가져왔어요. 옛날 건 발도리아의 배에 있는데, 배를 기다리진 않을 거예요.
@@ -402,7 +402,7 @@
     타일러: 엄마, 저거—비스킷! 비스킷, 어딘가는 지금 여섯 시야!
 
 130. DENISE: He knew you were on that plane, look at him. He's been sitting by the door of the hangar since four this morning, and he wouldn't let anybody move him.
-    드니스: 네가 그 비행기에 탄 걸 알았어, 봐. 오늘 새벽 네 시부터 격납고 문 옆에 앉아 있었는데, 아무도 못 움직이게 했어.
+    데니스: 네가 그 비행기에 탄 걸 알았어, 봐. 오늘 새벽 네 시부터 격납고 문 옆에 앉아 있었는데, 아무도 못 움직이게 했어.
 
 131. RUIZ: Yesenia, you came to an Air Force base in a Mets hat.
     루이스: 예세니아, 공군 기지에 메츠 모자를 쓰고 왔네.

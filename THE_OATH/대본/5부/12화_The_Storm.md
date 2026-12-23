@@ -126,7 +126,7 @@
     에이다: 좋은 말은 하지 마세요. 뭘 좀 해 주세요. 아버지가 거기 안 살았다고 할 거예요. 전 알아요. 계약서가 없다고 할 거예요.
 
 038. BENNING: Congressman Reardon? I'm Carla Benning from FEMA, the federal coordinating officer for New York. My team is doing the preliminary damage assessment with the state today.
-    베닝: 레이든 의원님? 연방재난관리청의 칼라 베닝입니다. 뉴욕 담당 연방 조정관이에요. 오늘 저희 팀이 주 정부와 사전 피해 조사를 해요.
+    베닝: 레이든 의원님? 연방재난관리청의 카를라 베닝입니다. 뉴욕 담당 연방 조정관이에요. 오늘 저희 팀이 주 정부와 사전 피해 조사를 해요.
 
 039. DAN: A preliminary damage assessment? Explain it to me simply, and to Ms. Feliciano.
     댄: 사전 피해 조사라고요? 쉽게 설명해 주세요. 저한테도, 펠리시아노 씨한테도요.

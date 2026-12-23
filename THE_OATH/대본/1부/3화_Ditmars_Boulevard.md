@@ -147,7 +147,7 @@
     댄: 그럼 아는 것만 정확히 쓰고 모르는 건 하나도 쓰지 마. 좋은 변호사를 버텨 내는 보고서는 그것뿐이야.
 
 045. KEVIN: That's what Frank Deluca used to say when he was my first sergeant: "Write it like it's going to be read out loud in court, because it will be."
-    케빈: 프랭크 델루카가 그랬어. 내 첫 경사였거든. "법정에서 소리 내서 읽힐 것처럼 써라. 실제로 그렇게 될 테니까."
+    케빈: 프랭크 데루카가 그랬어. 내 첫 경사였거든. "법정에서 소리 내서 읽힐 것처럼 써라. 실제로 그렇게 될 테니까."
 
 046. DAN: He sounds like a smart guy, so what happened to him?
     댄: 똑똑한 사람이네. 그 사람은 어떻게 됐어?

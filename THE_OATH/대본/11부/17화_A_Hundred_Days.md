@@ -444,7 +444,7 @@
     댄: 엄마가 이 발코니에 의자 하나 원하셔. 제일 좋은 거 말고. "네 아버지 같은 거, 아무도 안 원하는 거"래.
 
 144. ELENA: Mr. Ashby will find it. He found Truman's lamp.
-    엘레나: 애시비 씨가 찾을 거야. 트루먼 스탠드도 찾았잖아.
+    엘레나: 애슈비 씨가 찾을 거야. 트루먼 스탠드도 찾았잖아.
 
 145. DAN: Elena, after a hundred days, do you think I've done okay?
     댄: 엘레나, 100일 지났는데, 내가 잘한 것 같아?

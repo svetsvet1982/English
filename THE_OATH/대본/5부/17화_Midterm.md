@@ -309,7 +309,7 @@
     로즈: 대니, 투표했어?
 
 099. DAN: Ma, I still live in Forest Hills, so I voted for somebody else again.
-    댄: 엄마, 난 아직 포레스트 힐스 살잖아. 그래서 또 다른 사람 찍었어.
+    댄: 엄마, 난 아직 포리스트 힐스 살잖아. 그래서 또 다른 사람 찍었어.
 
 100. ROSE: I voted for you twice, once for me and once for your father, in my head, but the machine only took one.
     로즈: 난 너 두 번 찍었어. 한 번은 나, 한 번은 네 아버지 몫으로. 머릿속으로. 기계는 한 표만 받더라.

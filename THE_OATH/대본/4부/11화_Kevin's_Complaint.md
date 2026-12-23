@@ -291,7 +291,7 @@
     댄: 알았어요.
 
 093. LEILA: Wilmer is my volunteer, and he has my signs in his building. What he saw helps you, eight days before the primary, and I hate that it helps you.
-    레일라: 윌머는 제 자원봉사자예요. 자기 건물에 제 팻말도 붙여 놨고요. 근데 윌머가 본 게 경선 8일 전에 당신한테 도움이 돼요. 그게 싫어요.
+    레일라: 윌메르는 제 자원봉사자예요. 자기 건물에 제 팻말도 붙여 놨고요. 근데 윌메르가 본 게 경선 8일 전에 당신한테 도움이 돼요. 그게 싫어요.
 
 094. DAN: Then why bring him, when you could've just sent him to the CCRB?
     댄: 그럼 왜 데려왔어요? 그냥 CCRB에 보내면 됐잖아요.
@@ -324,7 +324,7 @@
     윌메르: 하나 더요. 경사님한테 제가 고맙다고 전해 줄래요? 그리고 스쿠터 괜찮아요. 거울만 깨졌어요.
 
 104. DAN: I can't talk to him about the case, Wilmer. But I can tell him the scooter's fine, because that's not about the case; it's about a scooter.
-    댄: 사건 얘기는 걔랑 못 해요, 윌머. 근데 스쿠터 괜찮다는 건 말할 수 있어요. 그건 사건이 아니라 스쿠터 얘기니까요.
+    댄: 사건 얘기는 걔랑 못 해요, 윌메르. 근데 스쿠터 괜찮다는 건 말할 수 있어요. 그건 사건이 아니라 스쿠터 얘기니까요.
 
 105. AISHA: That's technically correct. I'll allow it.
     아이샤: 엄밀히 말하면 맞네요. 허락할게요.

@@ -294,7 +294,7 @@
     댄: 마거릿, 와 주셔서 감사해요. 2026년에 약식 판결로 제가 이겼는데도요.
 
 094. MARGARET: You did, in Halvorsen, with Exhibit Fourteen, and I was very gracious about it. Ruth was my classmate at law school. She told me if you ever needed an ethics lawyer, I should say yes before you finished asking.
-    마거릿: 이겼죠. 할보슨 사건, 증거 14번. 난 아주 품위 있게 졌고요. 루스가 로스쿨 동기였어요. 당신이 윤리 변호사가 필요하면 부탁을 끝내기도 전에 수락하라고 했어요.
+    마거릿: 이겼죠. 핼버슨 사건, 증거 14번. 난 아주 품위 있게 졌고요. 루스가 로스쿨 동기였어요. 당신이 윤리 변호사가 필요하면 부탁을 끝내기도 전에 수락하라고 했어요.
 
 095. AISHA: Ruth told everybody about him.
     아이샤: 루스는 여기저기 댄 얘기를 하고 다녔네요.
@@ -450,7 +450,7 @@
     댄: 하워드는 한 시 전엔 안 자요. 밤에 책 읽어요. 루스 말로는 40년 동안 그랬대요.
 
 146. MARTY: If he says no, it's over, you understand that? If Howard Whitmore refuses, the story becomes "Even his old boss won't defend him."
-    마티: 거절하면 끝이야. 알지? 하워드 화이트모어가 거절하면 기사가 "옛 상사마저 그를 변호하지 않는다"가 돼.
+    마티: 거절하면 끝이야. 알지? 하워드 휘트모어가 거절하면 기사가 "옛 상사마저 그를 변호하지 않는다"가 돼.
 
 147. DAN: Then he can refuse. He's allowed. I'm not asking him to lie; I'm asking him to read.
     댄: 그럼 거절해도 돼요. 그럴 권리 있어요. 거짓말해 달라는 게 아니에요. 읽어 달라는 거예요.
@@ -485,4 +485,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 4부 17화. 이례적으로 빠른 징계위원회의 기각, 그리고 40년 동안 누구를 위해서도 성명을 내지 않았던 하워드 화이트모어가 카메라 앞에 선다. "그는 모든 단계에서 적법하게 행동했다."
+- 4부 17화. 이례적으로 빠른 징계위원회의 기각, 그리고 40년 동안 누구를 위해서도 성명을 내지 않았던 하워드 휘트모어가 카메라 앞에 선다. "그는 모든 단계에서 적법하게 행동했다."

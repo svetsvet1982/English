@@ -30,7 +30,7 @@
     토레스: 좋아요. 애리조나는 쉬운 걸 안 하거든요. 루세로 소장님, 안내 좀 해 주시겠어요?
 
 006. LUCERO: Mr. President and Senator, I'm Ana Lucero, and I've run this port of entry for six of my twenty-two years with Customs and Border Protection. Please mind the trucks.
-    루세로: 대통령님, 상원의원님, 애나 루세로입니다. 세관국경보호청에서 22년 일했고, 그중 6년을 이 입국항 책임자로 있었어요. 트럭 조심하세요.
+    루세로: 대통령님, 상원의원님, 아나 루세로입니다. 세관국경보호청에서 22년 일했고, 그중 6년을 이 입국항 책임자로 있었어요. 트럭 조심하세요.
 
 007. ROURKE: Director, could you explain what a port of entry is for the people at home?
     루크: 국장님, 집에 있는 분들을 위해 입국항이 뭔지 설명해 주시겠어요?

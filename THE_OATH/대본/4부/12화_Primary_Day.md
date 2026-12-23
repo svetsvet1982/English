@@ -417,7 +417,7 @@
     레일라: 그 유명한 인도. 루스의 복도 같은 거죠? 얘기 들었어요. 좋아요.
 
 135. DAN: You got thirty-one percent with no money, nurses on their break, and Wilmer, and that's the best organizing I've ever seen.
-    댄: 돈도 없이 쉬는 시간 간호사들이랑 윌머로 31퍼센트를 얻었어요. 제가 본 중에 최고의 조직이에요.
+    댄: 돈도 없이 쉬는 시간 간호사들이랑 윌메르로 31퍼센트를 얻었어요. 제가 본 중에 최고의 조직이에요.
 
 136. LEILA: It was thirty point eight. Don't round up; I'll know.
     레일라: 30.8이에요. 반올림하지 마요. 다 알아요.
@@ -429,13 +429,13 @@
     레일라: 마흔둘에 양심을 찾았다고 한 사람을 원한다고요?
 
 139. DAN: I want the person who brought Wilmer to my office when it would've been easier not to.
-    댄: 안 데려오는 게 더 쉬웠을 때 윌머를 제 사무실로 데려온 사람을 원해요.
+    댄: 안 데려오는 게 더 쉬웠을 때 윌메르를 제 사무실로 데려온 사람을 원해요.
 
 140. LEILA: Who does this actually help? Tell me honestly, not the campaign, but who?
     레일라: 이게 실제로 누구한테 도움이 되죠? 솔직하게 말해 봐요. 캠프 말고, 누구요?
 
 141. DAN: It helps Gladys, Wilmer, your father, and the people who don't vote for me, especially them.
-    댄: 글래디스, 윌머, 레일라 아버지, 그리고 저를 안 찍는 사람들이요. 특히 그 사람들.
+    댄: 글래디스, 윌메르, 레일라 아버지, 그리고 저를 안 찍는 사람들이요. 특히 그 사람들.
 
 142. LEILA: I have conditions. One is that I write the housing plan, and you don't water it down for donors. Two is that if you ever trade something I care about for a deal, I walk. Publicly.
     레일라: 조건이 있어요. 하나, 주거 공약은 제가 쓰고 후원자들 때문에 물타기 하지 않는다. 둘, 제가 아끼는 걸 거래에 팔아넘기면 전 나가요. 공개적으로.

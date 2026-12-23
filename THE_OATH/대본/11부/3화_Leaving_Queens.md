@@ -81,43 +81,43 @@
     휘트필드: 당선인님, 백악관에서 전화입니다. 수석 안내관인데, 토요일에 전화드려 죄송하다고 합니다.
 
 023. ASHBY: Mr. President-elect, this is Vernon Ashby, the chief usher. I've worked in the Residence for twenty-six years and served four families. I'm calling with a few questions that are small, but they matter to us.
-    애시비: 대통령 당선인님, 수석 안내관 버넌 애시비입니다. 관저에서 26년 일하며 네 가족을 모셨습니다. 몇 가지 여쭤보려고 전화드렸습니다. 사소하지만 저희한텐 중요한 것들입니다.
+    애슈비: 대통령 당선인님, 수석 안내관 버넌 애슈비입니다. 관저에서 26년 일하며 네 가족을 모셨습니다. 몇 가지 여쭤보려고 전화드렸습니다. 사소하지만 저희한텐 중요한 것들입니다.
 
 024. DAN: Chief usher? What does that mean, exactly? I'm sorry, I should probably know that.
     댄: 수석 안내관이요? 정확히 무슨 일을 하세요? 죄송해요, 알아야 하는 건데.
 
 025. ASHBY: Nobody knows, sir. It's a strange title. I run the house, which means the kitchen, the cleaning, the flowers and the engineers, about ninety people. You'll live upstairs, and we work everywhere else.
-    애시비: 아무도 모르십니다. 이상한 직함이니까요. 제가 집을 운영합니다. 주방, 청소, 꽃, 기술자들까지 약 아흔 명입니다. 대통령님 가족은 위층에 사시고, 저희는 나머지 모든 곳에서 일합니다.
+    애슈비: 아무도 모르십니다. 이상한 직함이니까요. 제가 집을 운영합니다. 주방, 청소, 꽃, 기술자들까지 약 아흔 명입니다. 대통령님 가족은 위층에 사시고, 저희는 나머지 모든 곳에서 일합니다.
 
 026. ELENA: So you're the charge nurse of the White House.
     엘레나: 그러니까 백악관의 수간호사시네요.
 
 027. ASHBY: I've never heard it put that way, ma'am, and I think I like it. My first question is about pillows: do you want them firm or soft?
-    애시비: 그렇게 표현하신 건 처음 듣습니다. 마음에 드는 것 같네요. 첫 질문은 베개입니다. 단단한 거요, 부드러운 거요?
+    애슈비: 그렇게 표현하신 건 처음 듣습니다. 마음에 드는 것 같네요. 첫 질문은 베개입니다. 단단한 거요, 부드러운 거요?
 
 028. DAN: Firm for me, but Elena likes soft. She'll steal mine anyway. She always does.
     댄: 전 단단한 거요. 엘레나는 부드러운 걸 좋아하는데, 어차피 제 걸 훔쳐 가요. 늘 그러거든요.
 
 029. ASHBY: Noted, sir. We'll put both kinds on the bed. My second question is about your favorite breakfast.
-    애시비: 기록했습니다. 두 가지 다 침대에 두겠습니다. 두 번째 질문은 좋아하시는 아침 식사입니다.
+    애슈비: 기록했습니다. 두 가지 다 침대에 두겠습니다. 두 번째 질문은 좋아하시는 아침 식사입니다.
 
 030. DAN: Two eggs over easy and rye toast, with coffee I can complain about.
     댄: 달걀 두 개 반숙에 호밀 토스트, 그리고 불평할 수 있는 커피요.
 
 031. ASHBY: I'm sorry, sir, did you say you want coffee you can complain about?
-    애시비: 죄송합니다만, 불평할 수 있는 커피를 원하신다고 하셨습니까?
+    애슈비: 죄송합니다만, 불평할 수 있는 커피를 원하신다고 하셨습니까?
 
 032. ELENA: Mr. Ashby, there's a diner in Astoria, and the owner's name is Gus. Call him and he'll explain, but it'll take an hour.
-    엘레나: 애시비 씨, 애스토리아에 다이너가 있는데 주인 이름이 거스예요. 전화하시면 설명해 줄 거예요. 한 시간은 걸리겠지만요.
+    엘레나: 애슈비 씨, 애스토리아에 다이너가 있는데 주인 이름이 거스예요. 전화하시면 설명해 줄 거예요. 한 시간은 걸리겠지만요.
 
 033. ASHBY: I'll call him on Monday, ma'am. My last question is whether there's anything from home you'd like in the bedroom on the first night. Families usually ask for one thing.
-    애시비: 월요일에 전화하겠습니다. 마지막 질문은 첫날 밤 침실에 두고 싶은 집 물건이 있으신지입니다. 가족분들은 보통 하나를 부탁하십니다.
+    애슈비: 월요일에 전화하겠습니다. 마지막 질문은 첫날 밤 침실에 두고 싶은 집 물건이 있으신지입니다. 가족분들은 보통 하나를 부탁하십니다.
 
 034. DAN: Can I think about it for a while and call you back?
     댄: 좀 생각해 보고 다시 전화드려도 될까요?
 
 035. ASHBY: Of course. Most people take a month. One president asked for his dog's bed, even though the dog had died, and we put it there anyway.
-    애시비: 물론입니다. 대부분 한 달 걸리십니다. 어떤 대통령님은 개가 이미 죽었는데도 개 침대를 부탁하셨고, 저희는 그래도 거기 놔 드렸습니다.
+    애슈비: 물론입니다. 대부분 한 달 걸리십니다. 어떤 대통령님은 개가 이미 죽었는데도 개 침대를 부탁하셨고, 저희는 그래도 거기 놔 드렸습니다.
 
 036. ZOE: Dad, I found something in your desk that says "Say It Plain. Draft Four."
     조이: 아빠, 책상에서 "쉽게 말할게요. 초고 4"라고 쓰인 걸 찾았어.

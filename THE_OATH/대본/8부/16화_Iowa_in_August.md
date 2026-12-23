@@ -291,7 +291,7 @@
     댄: 캔턴에서 그것까지 벌써 봤어요?
 
 093. MARIE: Everybody saw that, since Ana showed me. She's thirteen now and wants to go to vet school, and she says Iowa has a good one in Ames, so she's been looking at it all night.
-    마리: 다들 봤어요. 애나가 보여 줬어요. 이제 열세 살인데 수의대에 가고 싶대요. 아이오와 에임스에 좋은 데가 있다면서 밤새 그것만 보고 있어요.
+    마리: 다들 봤어요. 아나가 보여 줬어요. 이제 열세 살인데 수의대에 가고 싶대요. 아이오와 에임스에 좋은 데가 있다면서 밤새 그것만 보고 있어요.
 
 094. DAN: And what about Tomás? The visa bill passed the Senate, but the House still has to pass it, and Section 7 is still in it.
     댄: 토마스는요? 비자 법안이 상원은 통과했지만 하원이 아직 남았어요. 7조도 아직 들어 있고요.

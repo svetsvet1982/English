@@ -120,7 +120,7 @@
     프랭크: 규칙 하나, 패드 금지. 다 왔다. 무화과나무 있는 하얀 집. 표정 관리해.
 
 036. DOTTIE: Frankie DeLuca, look at you! You got old!
-    도티: 프랭키 델루카! 이게 누구야! 늙었네!
+    도티: 프랭키 데루카! 이게 누구야! 늙었네!
 
 037. FRANK: Dottie, you didn't get old at all. You look exactly the same, which isn't fair.
     프랭크: 도티, 당신은 하나도 안 늙었네. 그대로야. 불공평하게.
@@ -423,7 +423,7 @@
     댄: 포트 워즈워스에서 다리 보고 있어. 왜?
 
 137. KEVIN: Because at roll call this morning, somebody said Frank DeLuca is helping a lawyer go after a retired detective. And somebody else said "rat" out loud in my precinct.
-    케빈: 오늘 아침 점호 때 누가 프랭크 델루카가 은퇴한 형사 잡으려는 변호사를 돕고 있다고 했어. 그리고 다른 놈이 "배신자"라고 했어. 우리 서에서, 대놓고.
+    케빈: 오늘 아침 점호 때 누가 프랭크 데루카가 은퇴한 형사 잡으려는 변호사를 돕고 있다고 했어. 그리고 다른 놈이 "배신자"라고 했어. 우리 서에서, 대놓고.
 
 138. FRANK: Already? That was fast, even for cops.
     프랭크: 벌써? 경찰치고도 빠르네.

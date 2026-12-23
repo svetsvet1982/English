@@ -15,25 +15,25 @@
 ## 대본
 
 001. ASHBY: Mr. President, Dr. Reardon, welcome home. I'm Vernon Ashby, and we spoke in December about pillows.
-    애시비: 대통령님, 레이든 박사님, 집에 오신 걸 환영합니다. 버넌 애시비입니다. 12월에 베개 얘기를 나눴죠.
+    애슈비: 대통령님, 레이든 박사님, 집에 오신 걸 환영합니다. 버넌 애슈비입니다. 12월에 베개 얘기를 나눴죠.
 
 002. DAN: Mr. Ashby, I remember. You asked me about firm and soft.
-    댄: 애시비 씨, 기억해요. 단단한 거랑 부드러운 거 물어보셨죠.
+    댄: 애슈비 씨, 기억해요. 단단한 거랑 부드러운 거 물어보셨죠.
 
 003. ASHBY: Both are on the bed, sir. The staff would like to say hello, but it won't take long, because they know you have three balls tonight.
-    애시비: 둘 다 침대에 있습니다. 직원들이 인사드리고 싶어 하는데, 오래 안 걸립니다. 오늘 밤 무도회가 세 개인 걸 알고 있거든요.
+    애슈비: 둘 다 침대에 있습니다. 직원들이 인사드리고 싶어 하는데, 오래 안 걸립니다. 오늘 밤 무도회가 세 개인 걸 알고 있거든요.
 
 004. ELENA: How many people are standing in this hall right now?
     엘레나: 지금 이 홀에 몇 명이나 서 있어요?
 
 005. ASHBY: Ninety-one, ma'am, including butlers, cooks, florists, housekeepers, engineers, carpenters and one calligrapher. Most of them were here before you, and most of them will be here after.
-    애시비: 아흔한 명입니다. 집사, 요리사, 플로리스트, 청소 담당, 기술자, 목수, 그리고 서예가 한 명까지요. 대부분 대통령님보다 먼저 여기 있었고, 대부분 대통령님 이후에도 있을 겁니다.
+    애슈비: 아흔한 명입니다. 집사, 요리사, 플로리스트, 청소 담당, 기술자, 목수, 그리고 서예가 한 명까지요. 대부분 대통령님보다 먼저 여기 있었고, 대부분 대통령님 이후에도 있을 겁니다.
 
 006. DAN: That's the most honest thing anyone's said to me today.
     댄: 오늘 누가 나한테 한 말 중에 제일 정직한 말이네요.
 
 007. ASHBY: It's the first thing we tell every family, sir, and we don't mean to be rude. We say it so you'll know the house belongs to the country. You're living in it, and we're keeping it.
-    애시비: 모든 가족분께 제일 먼저 드리는 말씀입니다. 무례하려는 게 아니라, 이 집이 나라의 것이라는 걸 아시라고요. 대통령님은 여기 사시는 거고, 저희는 지키는 겁니다.
+    애슈비: 모든 가족분께 제일 먼저 드리는 말씀입니다. 무례하려는 게 아니라, 이 집이 나라의 것이라는 걸 아시라고요. 대통령님은 여기 사시는 거고, 저희는 지키는 겁니다.
 
 008. RUFFIN: Mr. President, I'm Henry Ruffin, and I've been a butler here for thirty-one years, under six presidents. If you need anything after midnight, there's a button by the bed that rings in my pantry.
     러핀: 대통령님, 헨리 러핀입니다. 여기서 31년째 집사로 일하며 대통령 여섯 분을 모셨습니다. 자정 넘어 필요하신 게 있으면 침대 옆 버튼을 누르세요. 제 식료품실에서 울립니다.
@@ -72,13 +72,13 @@
     휘트필드: 일정표에 있는 단어입니다. 제가 고른 게 아닙니다.
 
 020. ASHBY: There's one more thing before you go, sir. You asked for one thing from home in the bedroom, and it's there: a lamp by your side of the bed. Your brother sent the bulb.
-    애시비: 가시기 전에 하나 더 있습니다. 침실에 둘 집 물건 하나를 부탁하셨는데, 거기 있습니다. 대통령님 쪽 침대 옆에 스탠드요. 동생분이 전구를 보내셨습니다.
+    애슈비: 가시기 전에 하나 더 있습니다. 침실에 둘 집 물건 하나를 부탁하셨는데, 거기 있습니다. 대통령님 쪽 침대 옆에 스탠드요. 동생분이 전구를 보내셨습니다.
 
 021. DAN: Kevin actually sent it himself, all the way from Queens?
     댄: 케빈이 퀸즈에서 직접 보냈다고요?
 
 022. ASHBY: By overnight mail, sir, and it was screened, of course. It came with a note: "Old kind, from Steinway Street. Don't let them change it to an LED. K."
-    애시비: 익일 특급으로요. 물론 검사를 거쳤습니다. 쪽지가 함께 왔습니다. "옛날 거, 스타인웨이 스트리트. LED로 바꾸게 두지 마. K."
+    애슈비: 익일 특급으로요. 물론 검사를 거쳤습니다. 쪽지가 함께 왔습니다. "옛날 거, 스타인웨이 스트리트. LED로 바꾸게 두지 마. K."
 
 023. ELENA: That's Kevin, exactly. Nobody else would write that.
     엘레나: 딱 케빈이야. 그렇게 쓸 사람은 케빈밖에 없어.
@@ -168,7 +168,7 @@
     댄: 알아요. 늘 진지하죠. 조이 목록에 있는 네 번 빼고요.
 
 052. ELENA: There you are. Okay, we're exploring, and I have a map. Mr. Ashby gave me a map of my own house, which is a first.
-    엘레나: 왔네. 자, 탐험하자. 지도 있어. 애시비 씨가 내 집 지도를 줬어. 이런 건 처음이야.
+    엘레나: 왔네. 자, 탐험하자. 지도 있어. 애슈비 씨가 내 집 지도를 줬어. 이런 건 처음이야.
 
 053. DAN: So where do we start, with a map this big?
     댄: 지도가 이렇게 큰데 어디서부터 시작해?
@@ -198,7 +198,7 @@
     댄: 어떤 대통령들은 웨스트 윙이랑 카메라에서 떨어진 위층 사무실로 여길 썼대. 난 차라리 부엌 식탁이 좋아. 우리 엄마는 식탁 하나로 가족을 운영했거든.
 
 062. ELENA: There's a family kitchen upstairs, and Mr. Ashby said nobody uses it. The real kitchen is in the basement with forty people.
-    엘레나: 위층에 가족 부엌이 있는데, 애시비 씨 말로는 아무도 안 쓴대. 진짜 부엌은 지하에 마흔 명이랑 있고.
+    엘레나: 위층에 가족 부엌이 있는데, 애슈비 씨 말로는 아무도 안 쓴대. 진짜 부엌은 지하에 마흔 명이랑 있고.
 
 063. DAN: Then we'll use it. Important things happen in kitchens nobody uses.
     댄: 그럼 우리가 쓰자. 중요한 일은 아무도 안 쓰는 부엌에서 일어나.
@@ -228,7 +228,7 @@
     엘레나: 트루먼이 이 발코니를 지었는데, 사람들이 집을 망쳤다고 했대. 그래도 지었대.
 
 072. DAN: That sounds like him. Ashby told me that on the Fourth of July, presidents watch the fireworks from here.
-    댄: 그 사람답다. 애시비 씨 말로는 7월 4일엔 대통령들이 여기서 불꽃놀이를 본대.
+    댄: 그 사람답다. 애슈비 씨 말로는 7월 4일엔 대통령들이 여기서 불꽃놀이를 본대.
 
 073. ELENA: Then we'll watch them here in July with your mother, and she'll complain that the fireworks in Astoria are better.
     엘레나: 그럼 7월에 어머님이랑 여기서 보자. 애스토리아 불꽃놀이가 더 좋다고 불평하시겠지.
@@ -255,28 +255,28 @@
     엘레나: 뭔데? 어서 보여 줘.
 
 081. DAN: It's a coffee can with a note: "Mr. President, from Gus, via Mr. Ashby. This is for when you miss complaining. Don't make it right, or you'll ruin it."
-    댄: 쪽지 붙은 커피 깡통이야. "대통령님, 거스가 애시비 씨를 통해. 불평이 그리울 때 마셔. 제대로 끓이지 마. 망칠 거야."
+    댄: 쪽지 붙은 커피 깡통이야. "대통령님, 거스가 애슈비 씨를 통해. 불평이 그리울 때 마셔. 제대로 끓이지 마. 망칠 거야."
 
 082. ELENA: Ashby actually called Gus. I told him to, but I didn't think he would.
-    엘레나: 애시비 씨가 진짜로 거스한테 전화했구나. 내가 하라고 했지만, 할 줄은 몰랐어.
+    엘레나: 애슈비 씨가 진짜로 거스한테 전화했구나. 내가 하라고 했지만, 할 줄은 몰랐어.
 
 083. DAN: I bet they talked for an hour, because Gus loves a phone.
     댄: 한 시간은 통화했을 거야. 거스는 전화 좋아하거든.
 
 084. ASHBY: It was two hours and ten minutes, sir. Excuse me, I was walking by. He explained the coffee, and then he explained your father, and I took notes.
-    애시비: 두 시간 10분이었습니다. 실례합니다, 지나가던 길이었습니다. 커피를 설명해 주시고, 그다음 아버님을 설명해 주셨는데, 메모했습니다.
+    애슈비: 두 시간 10분이었습니다. 실례합니다, 지나가던 길이었습니다. 커피를 설명해 주시고, 그다음 아버님을 설명해 주셨는데, 메모했습니다.
 
 085. DAN: What did he say about my father, Mr. Ashby?
-    댄: 우리 아버지에 대해 뭐라고 했어요, 애시비 씨?
+    댄: 우리 아버지에 대해 뭐라고 했어요, 애슈비 씨?
 
 086. ASHBY: He said your father was never rude to a cook in forty years. He said that if you're ever rude to my cooks, he'll know, and I believe him.
-    애시비: 아버님이 40년 동안 요리사한테 한 번도 무례하지 않으셨다고요. 대통령님이 혹시 제 요리사들한테 무례하게 굴면 자기가 알게 될 거라고 하셨는데, 믿습니다.
+    애슈비: 아버님이 40년 동안 요리사한테 한 번도 무례하지 않으셨다고요. 대통령님이 혹시 제 요리사들한테 무례하게 굴면 자기가 알게 될 거라고 하셨는데, 믿습니다.
 
 087. DAN: He has sources everywhere. Mr. Ashby, it's after one, so why are you still here?
-    댄: 사방에 정보원이 있거든요. 애시비 씨, 한 시 넘었는데 왜 아직 계세요?
+    댄: 사방에 정보원이 있거든요. 애슈비 씨, 한 시 넘었는데 왜 아직 계세요?
 
 088. ASHBY: The first night, the chief usher stays until the family is asleep. That's been true for a hundred years. Good night, Mr. President.
-    애시비: 첫날 밤엔 수석 안내관이 가족분들이 주무실 때까지 남습니다. 100년 동안 그래 왔습니다. 안녕히 주무십시오, 대통령님.
+    애슈비: 첫날 밤엔 수석 안내관이 가족분들이 주무실 때까지 남습니다. 100년 동안 그래 왔습니다. 안녕히 주무십시오, 대통령님.
 
 089. ELENA: Danny, it's one-fifteen, so come to bed.
     엘레나: 대니, 한 시 십오 분이야. 자러 가자.
@@ -288,7 +288,7 @@
     엘레나: 못생겼는데 완벽해. 어디서 찾았대?
 
 092. DAN: Ashby said it's from the storage warehouse in Maryland, where they keep every lamp from every president. This one was Truman's.
-    댄: 애시비 씨 말로는 역대 대통령 스탠드를 다 보관하는 메릴랜드 창고에서 왔대. 이건 트루먼 거래.
+    댄: 애슈비 씨 말로는 역대 대통령 스탠드를 다 보관하는 메릴랜드 창고에서 왔대. 이건 트루먼 거래.
 
 093. ELENA: So it's Truman's lamp, Kevin's bulb and your mother's idea. That's a coalition.
     엘레나: 그러니까 트루먼 스탠드에 케빈 전구에 어머님 아이디어네. 연합이네.

@@ -204,7 +204,7 @@
     행크: 하나는 소 셈법이야. 호텔 영수증을 안 보여 주는 회사는 호텔 영수증이 있는 거지. 둘은 흡입기를 나흘 기다린 카를로스 사촌 남편.
 
 064. HANK: The third is Gary Lindqvist and two hundred sheriffs who signed a letter because I asked them to. If I vote no on a subpoena, I'm telling them their letter was decoration.
-    행크: 셋은 개리 린드퀴스트랑 내가 부탁해서 편지에 서명한 보안관 2백 명이야. 소환장에 반대하면 그 사람들 편지가 장식이었다고 말하는 거지.
+    행크: 셋은 게리 린드퀴스트랑 내가 부탁해서 편지에 서명한 보안관 2백 명이야. 소환장에 반대하면 그 사람들 편지가 장식이었다고 말하는 거지.
 
 065. DAN: And what's the fourth reason, if there is one?
     댄: 그럼 넷째 이유는요, 있다면요?
@@ -444,7 +444,7 @@
     댄: 가면서 말해 줘요. 오래된 212 번호로 전화 왔어요.
 
 144. PEGGY: Daniel? It's Peggy from the forty-seventh floor. I've worked for Mr. Whitmore for twenty-four years, and I'm calling on his behalf.
-    페기: 대니얼? 47층 페기예요. 화이트모어 씨 밑에서 24년째 일하고 있는데, 그분 대신 전화했어요.
+    페기: 대니얼? 47층 페기예요. 휘트모어 씨 밑에서 24년째 일하고 있는데, 그분 대신 전화했어요.
 
 145. DAN: Peggy, is he all right?
     댄: 페기, 그분 괜찮으세요?

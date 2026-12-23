@@ -288,13 +288,13 @@
     버니스: 수요일 저녁 일곱 시, 할렘이에요. 대통령님, 앉으세요. 거기 말고요, 그건 아이샤 아버지 의자예요. 창가에 앉으세요. 거기 빛이 얼굴에 더 좋아요.
 
 092. DAN: Mrs. Bellamy, I called yesterday, and you told me to come in person.
-    댄: 벨라미 부인, 어제 전화드렸더니 직접 오라고 하셨죠.
+    댄: 벨러미 부인, 어제 전화드렸더니 직접 오라고 하셨죠.
 
 093. BERNICE: A man doesn't tell a mother on the telephone that her daughter is tired. He comes to the kitchen. I made greens, so eat first.
     버니스: 남자는 엄마한테 딸이 지쳤다는 말을 전화로 하는 게 아니에요. 부엌으로 오는 거죠. 나물 했으니까 먼저 드세요.
 
 094. DAN: Everybody's mother says that to me, Mrs. Bellamy.
-    댄: 엄마들은 다들 저한테 그렇게 말씀하시네요, 벨라미 부인.
+    댄: 엄마들은 다들 저한테 그렇게 말씀하시네요, 벨러미 부인.
 
 095. BERNICE: That's because everybody's mother is right. Agent Whitfield, you sit too. You've been standing in my hallway for two years, and you look hungry.
     버니스: 엄마들은 다 맞으니까요. 휘트필드 요원, 당신도 앉아요. 2년째 우리 복도에 서 있었잖아요. 배고파 보여요.
@@ -309,7 +309,7 @@
     휘트필드: 네, 부인, 감사합니다. 그럼 근무 중에 먹겠습니다.
 
 099. DAN: Mrs. Bellamy, Aisha's coming on Sunday, and she asked me to tell you. She said that if she called, you'd hear it in her voice.
-    댄: 벨라미 부인, 아이샤가 일요일에 온대요. 저한테 말씀드려 달라고 했어요. 자기가 전화하면 목소리로 아실 거라고요.
+    댄: 벨러미 부인, 아이샤가 일요일에 온대요. 저한테 말씀드려 달라고 했어요. 자기가 전화하면 목소리로 아실 거라고요.
 
 100. BERNICE: I heard it in May on the phone, before Seoul, when she said "I'm fine" four times. Aisha only says "I'm fine" once when she's fine.
     버니스: 5월에 전화로 들었어요, 서울 전에. "괜찮아"를 네 번 하더군요. 아이샤는 괜찮을 땐 "괜찮아"를 한 번만 해요.
@@ -345,7 +345,7 @@
     버니스: 아무한테도 안 해요. 걔는 뭘 운영하는 사람이고, 그게 할 줄 아는 거예요. 이 집을 운영했고, 그다음 대통령님을 운영했고, 이제 나라를 조금 운영하죠.
 
 111. DAN: More than a little, Mrs. Bellamy.
-    댄: 조금보다 훨씬 많이요, 벨라미 부인.
+    댄: 조금보다 훨씬 많이요, 벨러미 부인.
 
 112. BERNICE: I know, because I watch. Here's what I want, Mr. President: when she leaves, and she will leave, don't let her feel like she failed. She's never failed at anything, so she doesn't know how to do it gently.
     버니스: 알아요, 보고 있으니까. 내가 바라는 건 이거예요, 대통령님. 걔가 떠날 때, 떠나긴 할 거예요, 실패했다고 느끼게 하지 마세요. 걔는 뭘 실패해 본 적이 없어서 그걸 부드럽게 하는 법을 몰라요.
@@ -357,7 +357,7 @@
     버니스: 그리고 하나 더, 내 고관절이요. 7월에 넘어졌어요. 내가 말했다고 하지 마세요. 걔도 알긴 아는데 두 번째였다는 건 몰라요.
 
 115. DAN: Mrs. Bellamy, you're asking me to keep a secret from my chief of staff.
-    댄: 벨라미 부인, 제 비서실장한테 비밀을 지키라는 말씀이시네요.
+    댄: 벨러미 부인, 제 비서실장한테 비밀을 지키라는 말씀이시네요.
 
 116. BERNICE: I'm asking you to know something, which is different. Someday she'll want to come home, and when she does, it won't be because she's weak, but because I'm old.
     버니스: 뭘 알아 두시라는 거예요. 그건 달라요. 언젠가 걔가 집에 오고 싶어 할 거예요. 그때는 걔가 약해서가 아니라 내가 늙어서일 거예요.

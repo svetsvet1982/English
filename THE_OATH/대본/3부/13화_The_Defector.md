@@ -8,7 +8,7 @@
 > - 등장인물: Rebecca Stone, Dan, Gus, Amara Diallo, Aisha, Immigration Judge Denise Farrow(이민 판사, 새 단역), Glenn Hadley(국토안보부 측 변호사, 새 단역), Elena, Kevin(전화), Victoria(전화)
 > - 난이도: B1–B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "ground rules", "on the record / off the record", "confirm or deny", "confidentiality", "former client", "privilege log", "asylum", "credible", "waive appeal", "persecution", "well-founded fear", "Asylum is granted.", "Your halo is showing."
-> - 복선/연결: 레베카 스톤 첫 등장(→5부 워싱턴) · 특권 목록 1,412번 설명 문구를 쓴 사람이 댄 · 카르멘 오르티스 녹취에 대한 질문 · 아마라 망명 인정 · 벽돌 범인 체포(욘커스의 61세 남성) · 기사 출처 — 빅토리아(→4부 7·16화) · 확인 시료 일치, CIU 결정은 추수감사절 뒤(→3부 14화)
+> - 복선/연결: 레베카 스톤 첫 등장(→5부 워싱턴) · 특권 목록 1,412번 설명 문구를 쓴 사람이 댄 · 카르멘 오르티스 녹취에 대한 질문 · 아마라 망명 인정 · 벽돌 범인 체포(용커스의 61세 남성) · 기사 출처 — 빅토리아(→4부 7·16화) · 확인 시료 일치, CIU 결정은 추수감사절 뒤(→3부 14화)
 
 ---
 
@@ -42,7 +42,7 @@
     댄: 알겠습니다. 그럼 처음부터 공식이네요, 스톤 기자님.
 
 010. REBECCA: You were a partner at Whitmore Crane. Over a million a year. Now it's sixty-eight thousand, and the heat is "a concept."
-    레베카: 화이트모어 크레인 파트너셨죠. 연봉 백만 달러 넘게. 지금은 6만 8천 달러에, 난방은 "개념"이고요.
+    레베카: 휘트모어 크레인 파트너셨죠. 연봉 백만 달러 넘게. 지금은 6만 8천 달러에, 난방은 "개념"이고요.
 
 011. DAN: Marisol said that? She's going to want credit in the article.
     댄: 마리솔이 그랬어요? 기사에 자기 이름 넣어 달라고 할 거예요.
@@ -198,7 +198,7 @@
     아마라: 아니요. 보게 두세요. 기니에선 공개 발언했다고 저를 체포했어요. 여기선 공책 든 여자가 제 말을 듣고 싶어 해요. 그게 이미 일종의 대답이에요.
 
 062. FARROW: We're on the record in the matter of Amara Diallo, for a merits hearing on her application for asylum, with Mr. Hadley for the Department of Homeland Security and Mr. Reardon and Ms. Bellamy for the respondent.
-    패로: 아마라 디알로 건 기록을 시작합니다. 망명 신청에 대한 본안 심리입니다. 국토안보부 측 해들리 변호사, 신청인 측 레이든 변호사와 벨라미 변호사입니다.
+    패로: 아마라 디알로 건 기록을 시작합니다. 망명 신청에 대한 본안 심리입니다. 국토안보부 측 해들리 변호사, 신청인 측 레이든 변호사와 벨러미 변호사입니다.
 
 063. AISHA: "Respondent" means Amara. In immigration court she's not the defendant; she's the respondent.
     아이샤: "신청인"은 아마라예요. 이민 법정에선 피고인이 아니라 신청인이거든요.
@@ -384,7 +384,7 @@
     엘레나: 그 사람이 왜 그러겠어?
 
 124. DAN: Because she's on the management committee now. Whitmore Crane looks bad every time I look good. And she told me, twice, that my halo was showing.
-    댄: 이제 경영위원회에 있으니까. 내가 좋아 보일 때마다 화이트모어 크레인은 나빠 보이고. 그리고 나한테 두 번이나 후광이 보인다고 했잖아.
+    댄: 이제 경영위원회에 있으니까. 내가 좋아 보일 때마다 휘트모어 크레인은 나빠 보이고. 그리고 나한테 두 번이나 후광이 보인다고 했잖아.
 
 125. ELENA: Your phone's ringing again, and this time it's Kevin.
     엘레나: 전화 또 와. 이번엔 케빈이야.
@@ -396,7 +396,7 @@
     댄: 누군데, 케브?
 
 128. KEVIN: He's sixty-one, from Yonkers, retired, with no connection to anybody: not a cop, not Tony's family. He told Ocampo he read the comments and got angry, so he drove forty minutes at four in the morning.
-    케빈: 예순한 살, 욘커스 사람, 은퇴자. 아무랑도 관계없어. 경찰도 아니고 토니 가족도 아니야. 댓글 읽고 화가 났대. 그래서 새벽 4시에 40분을 운전했대.
+    케빈: 예순한 살, 용커스 사람, 은퇴자. 아무랑도 관계없어. 경찰도 아니고 토니 가족도 아니야. 댓글 읽고 화가 났대. 그래서 새벽 4시에 40분을 운전했대.
 
 129. DAN: That's it? He did all that over a few comments?
     댄: 그게 다야? 그냥 댓글 몇 개 때문에 그걸 다 했다고?

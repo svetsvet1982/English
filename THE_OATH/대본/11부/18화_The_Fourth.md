@@ -141,31 +141,31 @@
     니키: 똑바로 서 있어요. 이 집안 사람들이 다 그러라고 하잖아요.
 
 043. ASHBY: Mrs. Reardon, welcome back. You asked for a chair on the balcony, not the best one, but the one nobody else wants.
-    애시비: 레이든 여사님, 다시 오신 걸 환영합니다. 발코니 의자를 부탁하셨죠. 제일 좋은 것 말고, 아무도 안 원하는 걸로요.
+    애슈비: 레이든 여사님, 다시 오신 걸 환영합니다. 발코니 의자를 부탁하셨죠. 제일 좋은 것 말고, 아무도 안 원하는 걸로요.
 
 044. ROSE: You found one already, in this whole big house?
     로즈: 이 큰 집에서 벌써 하나 찾았어요?
 
 045. ASHBY: It took me two months, ma'am. It's a wooden kitchen chair from 1952 that was in the old staff kitchen in the basement. It has one short leg, so it rocks a little, and nobody has sat in it for thirty years.
-    애시비: 두 달 걸렸습니다, 여사님. 지하 옛 직원 주방에 있던 1952년 나무 부엌 의자예요. 다리 하나가 짧아서 조금 흔들리고, 30년 동안 아무도 안 앉았습니다.
+    애슈비: 두 달 걸렸습니다, 여사님. 지하 옛 직원 주방에 있던 1952년 나무 부엌 의자예요. 다리 하나가 짧아서 조금 흔들리고, 30년 동안 아무도 안 앉았습니다.
 
 046. ROSE: So it's a staff chair, for the people who work here, not for the people who live here.
     로즈: 그러니까 여기 사는 사람이 아니라 여기서 일하는 사람들을 위한 의자네요.
 
 047. ASHBY: Yes, ma'am, the cooks sat in it between shifts. Mr. Ruffin says his first boss used to eat his lunch in it, although mostly standing up.
-    애시비: 네, 여사님. 요리사들이 근무 사이에 앉던 의자입니다. 러핀 씨 말로는 첫 상사가 거기서 점심을 드셨대요. 주로 서서 드셨지만요.
+    애슈비: 네, 여사님. 요리사들이 근무 사이에 앉던 의자입니다. 러핀 씨 말로는 첫 상사가 거기서 점심을 드셨대요. 주로 서서 드셨지만요.
 
 048. ROSE: That's the one. That's my husband's chair. He'd have sat in it and complained about the leg, and then he'd have fixed it with a folded bus transfer.
     로즈: 그게 맞아. 그게 우리 남편 의자야. 거기 앉아서 다리 불평하다가, 접은 버스 환승권으로 고쳤을 거야.
 
 049. ASHBY: I took the liberty, ma'am, and there's a folded paper under the short leg. It's a Metro card from 2019 that Mr. Ocasio had in his wallet.
-    애시비: 제가 알아서 해 두었습니다, 여사님. 짧은 다리 밑에 접은 종이가 있어요. 오카시오 씨 지갑에 있던 2019년 메트로 카드입니다.
+    애슈비: 제가 알아서 해 두었습니다, 여사님. 짧은 다리 밑에 접은 종이가 있어요. 오카시오 씨 지갑에 있던 2019년 메트로 카드입니다.
 
 050. ROSE: Mr. Ashby, admit it. You've been talking to Gus.
-    로즈: 애시비 씨, 인정해요. 거스랑 얘기했죠.
+    로즈: 애슈비 씨, 인정해요. 거스랑 얘기했죠.
 
 051. ASHBY: Every Tuesday, ma'am. He calls about the coffee, and we've become friends. He says I'm the only American who understands a chair.
-    애시비: 매주 화요일이요, 여사님. 커피 때문에 전화하시는데, 친구가 됐습니다. 의자를 이해하는 미국인은 저뿐이라고 하세요.
+    애슈비: 매주 화요일이요, 여사님. 커피 때문에 전화하시는데, 친구가 됐습니다. 의자를 이해하는 미국인은 저뿐이라고 하세요.
 
 052. SAM: Dad, I'm home for the weekend, and I called first. Did you notice?
     샘: 아빠, 주말이라 집에 왔어. 먼저 전화했는데, 알아챘어?

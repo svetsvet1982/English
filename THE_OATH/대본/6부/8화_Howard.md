@@ -15,7 +15,7 @@
 ## 대본
 
 001. DAN: Mr. Tate, I have one more one-line question. Howard Whitmore asked me to dinner tomorrow.
-    댄: 테이트 씨, 한 줄짜리 질문 하나 더요. 하워드 화이트모어가 내일 저녁을 먹자고 했어요.
+    댄: 테이트 씨, 한 줄짜리 질문 하나 더요. 하워드 휘트모어가 내일 저녁을 먹자고 했어요.
 
 002. TATE: That's your old boss, the chairman of the firm that represented Castellan.
     테이트: 옛 상사군요. Castellan을 대리했던 로펌 대표.
@@ -45,7 +45,7 @@
     테이트: 의원님, 다이너는 다 알아요. 그 주인이 벽에 쪽지를 붙이잖아요.
 
 011. PRIYA: I'll log it now as "May thirteenth, dinner with Howard Whitmore, purpose personal." Is that true?
-    프리야: 지금 기록할게요. "5월 13일, 하워드 화이트모어와 저녁, 목적: 개인적." 맞아요?
+    프리야: 지금 기록할게요. "5월 13일, 하워드 휘트모어와 저녁, 목적: 개인적." 맞아요?
 
 012. DAN: It's true until he says something that isn't personal. Then it's not true anymore.
     댄: 그분이 개인적이지 않은 말을 할 때까진 맞아요. 그다음엔 더 이상 안 맞고요.
@@ -78,28 +78,28 @@
     준: 자, 헤드라인은 이거예요. 농담이에요. 헤드라인 안 쓰는 연습 중이거든요.
 
 022. SAL: Mr. Whitmore, here's your table, and you must be Daniel. He's been here since six-thirty, and he ordered water and complained about it.
-    살: 화이트모어 씨, 늘 앉으시는 테이블이요. 그리고 대니얼이시죠. 여섯 시 반부터 와 계셨는데 물을 시키고 불평하셨어요.
+    샐: 휘트모어 씨, 늘 앉으시는 테이블이요. 그리고 대니얼이시죠. 여섯 시 반부터 와 계셨는데 물을 시키고 불평하셨어요.
 
 023. HOWARD: The water was too cold, Sal. Ruth always said it was too cold, so I'm keeping her complaints alive. Sit down, Daniel.
-    하워드: 물이 너무 차가웠네, 살. 루스가 늘 너무 차갑다고 했지. 그 사람 불평을 이어 가는 거야. 앉게, 대니얼.
+    하워드: 물이 너무 차가웠네, 샐. 루스가 늘 너무 차갑다고 했지. 그 사람 불평을 이어 가는 거야. 앉게, 대니얼.
 
 024. DAN: So this is the table of thirty-two Decembers. It's smaller than I imagined.
     댄: 이게 서른두 번의 12월을 보낸 그 테이블이네요. 생각보다 작아요.
 
 025. HOWARD: For thirty-two Decembers, she ordered the fish every time and complained every time, and I never once saw her finish it, because she said the bones were a moral issue. Sal, he'll have the fish too.
-    하워드: 서른두 번의 12월 동안 그 사람은 매번 생선을 시키고 매번 불평했지. 가시가 도덕적 문제라면서 다 먹는 걸 한 번도 못 봤어. 살, 이 친구도 생선으로.
+    하워드: 서른두 번의 12월 동안 그 사람은 매번 생선을 시키고 매번 불평했지. 가시가 도덕적 문제라면서 다 먹는 걸 한 번도 못 봤어. 샐, 이 친구도 생선으로.
 
 026. SAL: She always said the fish was "fine, considering."
-    살: 그분은 늘 생선이 "그럭저럭이네, 감안하면"이라고 하셨죠.
+    샐: 그분은 늘 생선이 "그럭저럭이네, 감안하면"이라고 하셨죠.
 
 027. HOWARD: Considering what, Sal?
-    하워드: 뭘 감안하면, 살?
+    하워드: 뭘 감안하면, 샐?
 
 028. SAL: Considering it was you paying, sir, every year for thirty-two years.
-    살: 화이트모어 씨가 32년 동안 매년 계산하신다는 걸 감안하면요.
+    샐: 휘트모어 씨가 32년 동안 매년 계산하신다는 걸 감안하면요.
 
 029. HOWARD: Tonight I'm not paying, Sal, because Daniel has rules, very annoying rules.
-    하워드: 오늘은 내가 안 내네, 살. 대니얼한테 아주 성가신 규칙이 있거든.
+    하워드: 오늘은 내가 안 내네, 샐. 대니얼한테 아주 성가신 규칙이 있거든.
 
 030. DAN: I pay for mine and you pay for yours, like at Gus's.
     댄: 제 건 제가, 선생님 건 선생님이 내요. 거스네서처럼요.
@@ -144,7 +144,7 @@
     하워드: 그럼 일라이 워드가 부통령이 앉았던 의자에 앉는 거군. 루스가 한 시간은 웃었을 거야. 좋아, 그건 정리됐네.
 
 044. SAL: Here's the fish, gentlemen, which is fine, considering.
-    살: 생선 나왔습니다, 두 분. 그럭저럭이에요, 감안하면.
+    샐: 생선 나왔습니다, 두 분. 그럭저럭이에요, 감안하면.
 
 045. HOWARD: Now, Daniel, I'm going to say the rules out loud, so we both hear them: I will not tell you one word I learned as Castellan's lawyer, not tonight and not ever.
     하워드: 자, 대니얼. 규칙을 소리 내서 말하겠네, 둘 다 듣게. Castellan 변호사로서 알게 된 건 오늘 밤도, 앞으로도 한마디도 말하지 않을 거야.
@@ -294,10 +294,10 @@
     하워드: "생선값. 드디어. 루스." 32년 저녁을 먹고 25달러를 갚은 거지. 절대 안 바꿀 거야. 그러면 논쟁이 끝나 버리니까.
 
 094. SAL: Gentlemen, here are the checks, separate as requested, at thirty-eight each. And Mr. Whitmore, she'd say the fish was fine.
-    살: 두 분, 계산서요. 요청하신 대로 따로, 각각 38달러예요. 그리고 화이트모어 씨, 그분이라면 생선이 괜찮았다고 하셨을 거예요.
+    샐: 두 분, 계산서요. 요청하신 대로 따로, 각각 38달러예요. 그리고 휘트모어 씨, 그분이라면 생선이 괜찮았다고 하셨을 거예요.
 
 095. HOWARD: Considering, Sal. With her, it was always "considering."
-    하워드: 감안하면, 살. 그 사람한텐 늘 "감안하면"이었지.
+    하워드: 감안하면, 샐. 그 사람한텐 늘 "감안하면"이었지.
 
 096. DAN: Howard, thank you for tonight, and for the address.
     댄: 하워드, 오늘 밤 감사합니다. 주소도요.
@@ -312,7 +312,7 @@
     하워드: 주소까지. 잘 가게, 대니얼. 12월 17일 거스네서 11달러짜리로 보세. 늦지 말게. 난 일찍 갈 거니까.
 
 100. PRIYA: "Source: Howard Whitmore, dinner, May thirteenth. Public record only: docket entry 367, Appendix C, page forty-one." It's logged at nine-oh-two.
-    프리야: "출처: 하워드 화이트모어, 저녁, 5월 13일. 공개 기록만: 사건 기록 367번, 부록 C, 41쪽." 아홉 시 2분에 기록했어요.
+    프리야: "출처: 하워드 휘트모어, 저녁, 5월 13일. 공개 기록만: 사건 기록 367번, 부록 C, 41쪽." 아홉 시 2분에 기록했어요.
 
 101. DAN: And I haven't read it, so write that down too.
     댄: 그리고 난 안 읽었어요. 그것도 적어요.

@@ -57,10 +57,10 @@
     레일라: 정부는 아니에요. 그렇게 빨리 못 지으니까요. 그래서 민간 회사들과 계약을 맺죠. 어느 회사들인지 아시잖아요, 대통령님.
 
 015. AISHA: Castellan is gone, Leila, and Holloway is in prison.
-    아이샤: 캐스텔런은 없어졌어요, 레일라. 홀러웨이는 감옥에 있고요.
+    아이샤: 캐슬런은 없어졌어요, 레일라. 홀러웨이는 감옥에 있고요.
 
 016. LEILA: Castellan is gone, but its centers aren't. In 2035 a company called Bastion bought fourteen of them, with the same buildings, the same fences, and a new logo.
-    레일라: 캐스텔런은 없어졌지만 그 시설들은 그대로예요. 2035년에 배스천이라는 회사가 그중 열네 곳을 샀어요. 건물도 같고, 울타리도 같고, 로고만 새것이죠.
+    레일라: 캐슬런은 없어졌지만 그 시설들은 그대로예요. 2035년에 배스천이라는 회사가 그중 열네 곳을 샀어요. 건물도 같고, 울타리도 같고, 로고만 새것이죠.
 
 017. DAN: I've seen the name Bastion in a memo, but I didn't read it closely.
     댄: 배스천이라는 이름은 메모에서 봤어요. 자세히 읽진 않았지만요.
@@ -375,13 +375,13 @@
     댄: 역제안은 의원님 문구에 찬성이나 반대를 하는 게 아니라 다른 문구를 쓰는 거예요. 레일라가 썼으니 레일라가 읽을 거예요.
 
 121. ROURKE: Ms. Haddad, you're the woman with the letter. I read about you this morning.
-    루크: 해더드 씨, 편지 쓰신 분이군요. 오늘 아침에 기사 읽었어요.
+    루크: 하다드 씨, 편지 쓰신 분이군요. 오늘 아침에 기사 읽었어요.
 
 122. LEILA: Senator, there are four parts. The first is no net increase in detention beds above today's number, which is forty thousand, and not one more.
     레일라: 상원의원님, 네 부분이에요. 첫째, 구금 침상은 지금 숫자에서 순증가 없음. 4만 개, 하나도 더는 안 돼요.
 
 123. ROURKE: Explain "no net increase" in English, Ms. Haddad.
-    루크: "순증가 없음"을 쉬운 말로 설명해 주세요, 해더드 씨.
+    루크: "순증가 없음"을 쉬운 말로 설명해 주세요, 하다드 씨.
 
 124. LEILA: You can close old beds and open new ones, but the total never goes up. The second is that any new beds are run by the government, not by a contractor like Bastion.
     레일라: 옛 침상을 닫고 새 침상을 열 순 있지만 총수는 절대 안 늘어요. 둘째, 새 침상은 정부가 운영해요. 배스천 같은 계약 업체가 아니라요.
@@ -426,7 +426,7 @@
     레일라: 상원의원님, 직접 와 주셔서 고마워요. 대부분은 안 된다는 말 하려고 보좌관을 보내거든요.
 
 138. ROURKE: I came to see your face, Ms. Haddad, because Carl told me to. He said it would tell me whether you were bluffing.
-    루크: 해더드 씨 얼굴 보러 온 겁니다. 칼이 그러라고 했어요. 얼굴 보면 허세인지 알 거라고요.
+    루크: 하다드 씨 얼굴 보러 온 겁니다. 칼이 그러라고 했어요. 얼굴 보면 허세인지 알 거라고요.
 
 139. LEILA: And?
     레일라: 그래서요?

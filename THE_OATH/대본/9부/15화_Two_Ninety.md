@@ -237,7 +237,7 @@
     빅토리아: 1장이 나거든. 2026년에 "하지 마"라고 속삭였는데 넌 못 들었어. 더 크게 말했어야 했어. 이제 그렇게 했고.
 
 075. MARTY: Ms. Ashford, in 1988 I would have hired you, but now I'm just going to say thank you.
-    마티: 애시포드 씨, 1988년이었으면 당신을 고용했을 거요. 지금은 그냥 고맙다고 할게.
+    마티: 애시퍼드 씨, 1988년이었으면 당신을 고용했을 거요. 지금은 그냥 고맙다고 할게.
 
 076. VICTORIA: Don't thank me, Marty, just buy the book. It's twenty-eight dollars, not two ninety.
     빅토리아: 고마워하지 마요, 마티. 책이나 사요. 28달러예요. 2달러 90센트 아니고.

@@ -234,7 +234,7 @@
     타샤: "아마도요." 했더니 "생각해 봐." 하더라고요. 그러고는 우리 오빠 얘길 꺼냈어요.
 
 074. BERNICE: That's Darius, my grandson. He was on probation back then for getting caught with something.
-    버니스: 다리우스, 내 손자. 그때 보호관찰 중이었어요. 뭘 갖고 있다 걸려서.
+    버니스: 대리어스, 내 손자. 그때 보호관찰 중이었어요. 뭘 갖고 있다 걸려서.
 
 075. TASHA: The detective said, "Your brother's on probation, right? It would be a shame if he violated." He said it like he was talking about the weather.
     타샤: 그 형사가 "너희 오빠 보호관찰 중이지? 위반하면 안타깝겠다." 했어요. 날씨 얘기하듯이 말했어요.
@@ -243,7 +243,7 @@
     댄: 보호관찰 위반이면 오빠가 다시 감옥에 갈 수 있었다는 뜻이죠.
 
 077. TASHA: I was fifteen, so I didn't know exactly what it meant, but I knew it meant Darius, and I knew it meant my grandmother crying.
-    타샤: 난 열다섯이라 정확히 무슨 뜻인지 몰랐어요. 그냥 다리우스 얘기라는 거, 할머니가 울게 된다는 거만 알았어요.
+    타샤: 난 열다섯이라 정확히 무슨 뜻인지 몰랐어요. 그냥 대리어스 얘기라는 거, 할머니가 울게 된다는 거만 알았어요.
 
 078. FRANK: What happened at the lineup? Tell it slow, with every detail.
     프랭크: 식별 절차에선 어땠어요? 천천히, 하나도 빼지 말고.
