@@ -50,8 +50,8 @@
 012. ELENA: It's the same weight. You told me that in 2037. "Thirty years of weight."
     엘레나: 무게는 같아요. 2037년에 그렇게 말씀하셨잖아요. "30년의 무게."
 
-013. ROSE: Now it's thirty-four years. Books get heavier when nobody reads them, and your father read that one on the bus at every red light.
-    로즈: 이젠 34년이지. 책은 아무도 안 읽으면 무거워지는 거야. 네 아버지는 저걸 버스에서 빨간불마다 읽었어.
+013. ROSE: Now it's thirty-four years. Your father read that one on the bus at every red light, and books get heavier when nobody reads them anymore.
+    로즈: 이젠 34년이지. 네 아버지는 저걸 버스에서 빨간불마다 읽었어. 책은 아무도 안 읽으면 무거워지는 법이야.
 
 014. KEVIN: Ma, he's the president now, so I'm sure he'll find time to read it at red lights.
     케빈: 엄마, 형은 이제 대통령이야. 빨간불마다 읽을 시간쯤은 내겠지.
@@ -77,11 +77,11 @@
 021. SAM: Can we just do it and get pizza? It's Sunday, and there's a football game at one.
     샘: 그냥 하고 피자 먹으면 안 돼? 일요일이고, 한 시에 미식축구 경기 있단 말이야.
 
-022. ELENA: Sam, you're twenty-four years old, so you can wait one hour for pizza.
+022. ELENA: Sam, you're twenty-four years old. You can wait one hour for pizza.
     엘레나: 샘, 너 스물네 살이야. 피자 한 시간쯤은 기다릴 수 있어.
 
-023. SAM: The grid can wait too. That's what I built it for.
-    샘: 전력망도 기다릴 수 있어. 그러라고 내가 만든 거야.
+023. SAM: Fine, but only because the grid can run without me for a day. That's what I built it to do.
+    샘: 알았어. 전력망도 하루쯤은 나 없이 돌아가니까 참는 거야. 그렇게 돌아가라고 내가 만든 거고.
 
 024. MCALLISTER: Sir, may I have a word with you? I only need ninety seconds.
     매캘리스터: 대통령님, 잠깐 말씀 좀 드려도 될까요? 90초면 됩니다.
@@ -110,8 +110,8 @@
 032. DAN: I'm ready to promise it better. I know what it costs now.
     댄: 더 잘 약속할 준비가 됐습니다. 이제 그게 얼마나 비싼지 아니까요.
 
-033. ADAIR: Four years ago, you said it was twelve-oh-three. You were three minutes late to your own presidency.
-    애데어: 4년 전엔 12시 3분이었죠. 본인 대통령 임기에 3분 늦으셨어요.
+033. ADAIR: Four years ago, we started at twelve-oh-three. You were three minutes late to your own presidency.
+    애데어: 4년 전엔 12시 3분에 시작했죠. 본인 대통령 임기에 3분 늦으셨어요.
 
 034. DAN: My daughter still says I was president for three minutes before I promised anything.
     댄: 딸은 아직도 제가 약속도 하기 전에 3분 동안 대통령이었다고 해요.
@@ -146,14 +146,14 @@
 044. DAN: —and will to the best of my ability, preserve, protect and defend the Constitution of the United States. So help me God.
     댄: —능력의 최선을 다해 미합중국 헌법을 보존하고, 보호하고, 수호할 것을 엄숙히 선서합니다. 신이여 도우소서.
 
-045. ADAIR: Congratulations, Mr. President. It's twelve-oh-one, so you were only one minute late this time, which is a real improvement.
+045. ADAIR: Congratulations, Mr. President. It's twelve-oh-one, which means you were only one minute late this time. That's a real improvement.
     애데어: 축하드립니다, 대통령님. 12시 1분이니까 이번엔 1분밖에 안 늦으셨네요. 확실히 나아지셨어요.
 
 046. ZOE: He didn't improve the words, though. I was listening, and I counted exactly thirty-five.
     조이: 그래도 말은 안 고쳤어. 듣고 있었는데, 정확히 서른다섯 개 셌어.
 
-047. ROSE: Good, now that it's done, you can eat. Henry made soup for everybody.
-    로즈: 좋아, 끝났으니 이제 먹어. 헨리가 다 같이 먹으라고 수프 만들었어.
+047. ROSE: Good. Now that it's done, you can eat. Henry made soup for everybody.
+    로즈: 좋아. 끝났으니 이제 먹어. 헨리가 다 같이 먹으라고 수프 만들었어.
 
 048. RUFFIN: It's avgolemono, Mrs. Reardon, made from your own recipe, and I've been practicing it since November.
     러핀: 아브골레모노입니다, 레이든 여사님. 여사님 조리법 그대로고, 11월부터 연습했습니다.
@@ -185,8 +185,8 @@
 057. DAN: Owen, four years ago it was twelve minutes. Now you want eight?
     댄: 오언, 4년 전엔 12분이었어요. 이제 8분을 원해요?
 
-058. OWEN: Second inaugurals are shorter because nobody remembers them, and the only way to be remembered is to be short. Shorter, always shorter.
-    오언: 두 번째 취임 연설은 아무도 기억 못 해서 더 짧아요. 기억되는 유일한 방법은 짧은 거고요. 더 짧게, 언제나 더 짧게.
+058. OWEN: Nobody remembers a second inaugural unless it's short, sir. Being short is the only way to be remembered. Shorter, always shorter.
+    오언: 두 번째 취임 연설은 짧지 않으면 아무도 기억 못 해요, 대통령님. 기억되는 유일한 방법은 짧은 거예요. 더 짧게, 언제나 더 짧게.
 
 059. DAN: That's the saddest pitch I've ever heard for a speech.
     댄: 연설에 대해 들어 본 제안 중에 제일 슬프네요.
@@ -233,14 +233,14 @@
 073. DAN: Nobody was ever afraid of me. I'm from Astoria.
     댄: 날 무서워한 사람은 원래 없었어. 난 애스토리아 출신이야.
 
-074. ZOE: Victoria was afraid of you, and so was Grant Holloway, back in the forty-seventh floor days. Opposing counsel stopped eating when you walked in.
-    조이: 빅토리아는 아빠를 무서워했어. 그랜트 홀러웨이도 그랬고, 47층 시절에 말이야. 아빠가 들어가면 상대 변호사들이 밥을 못 먹었다잖아.
+074. ZOE: Victoria was afraid of you, and so was Grant Holloway, back when you were on the forty-seventh floor. Opposing counsel stopped eating when you walked in.
+    조이: 빅토리아는 아빠를 무서워했어. 그랜트 홀러웨이도 그랬고. 아빠가 47층에 있던 시절에 말이야. 아빠가 들어가면 상대 변호사들이 밥을 못 먹었다잖아.
 
 075. DAN: Who told you that?
     댄: 누가 그래?
 
 076. ZOE: Aisha told me in 2031, and she said it like a warning.
-    조이: 아이샤 이모가 2031년에 말해 줬어. 경고하듯이.
+    조이: 아이샤 언니가 2031년에 말해 줬어. 경고하듯이.
 
 077. MARTY: Danny, it's Marty, and I'm sitting in booth three at the Athena. Gus says you're writing, and I swear I can hear the pen from here.
     마티: 대니, 마티야. 아테나 3번 부스에 앉아 있어. 거스가 너 글 쓰는 중이라는데, 진짜 여기서도 펜 소리가 들려.
@@ -257,14 +257,14 @@
 081. MARTY: Don't say "last time" tomorrow. A man who says "last time" on the first day has already lost his first year.
     마티: 내일 '마지막'이라고 하지 마. 첫날 '마지막'이라고 말하는 사람은 이미 첫해를 잃은 거야.
 
-082. GUS: Mr. President, it's Gus, and he's right. Also, the coffee tomorrow is on the house for everyone watching the TV, but not for you, because you pay.
+082. GUS: Mr. President, it's Gus, and he's right. Also, the coffee tomorrow is on the house for everyone watching the TV, but not for you. You pay.
     거스: 대통령님, 거스야. 마티 말이 맞아. 그리고 내일 커피는 TV 보는 사람들한테 공짜야. 너 말고. 넌 돈 내.
 
 083. DAN: I'm not even there, Gus.
     댄: 나 거기 있지도 않잖아, 거스.
 
-084. GUS: Then you'll pay later, because I've kept a list since 1971.
-    거스: 그럼 나중에 내. 1971년부터 장부를 쓰고 있거든.
+084. GUS: Then you'll pay later. I've kept a tab for you since 1971.
+    거스: 그럼 나중에 내. 1971년부터 외상 장부 적고 있으니까.
 
 085. ELENA: Then don't say "last time." Say what the clock is for.
     엘레나: 그럼 '마지막'이라고 하지 마. 시계가 뭘 위해 있는지 말해.
@@ -275,7 +275,7 @@
 087. ELENA: In the ER, the clock on the wall is the most important thing in the room. Not because we're leaving. Because it tells us how much we can still do.
     엘레나: 응급실에선 벽에 걸린 시계가 방에서 제일 중요한 거야. 우리가 떠나서가 아니라, 아직 얼마나 할 수 있는지 알려 주니까.
 
-088. OWEN: Sir, write that down. No, actually, don't, because she said it better than either of us ever will.
+088. OWEN: Sir, write that down. No, actually, don't. She said it better than either of us ever will.
     오언: 대통령님, 그거 적으세요. 아니, 적지 마세요. 우리 둘이 아무리 써도 사모님 말씀보다 못할 거예요.
 
 089. ROSE: Danny, tomorrow it's going to be nineteen degrees. I checked on Kevin's phone.
@@ -305,8 +305,8 @@
 097. ROSE: Kevin, give him the bag.
     로즈: 케빈, 그 가방 줘.
 
-098. KEVIN: She brought one. From the house on Thirty-first Street. Danny, it's Pop's winter coat. The one from the bus depot. It still has the union patch on the sleeve.
-    케빈: 엄마가 하나 가져왔어. 31번가 집에서. 형, 아빠 겨울 외투야. 버스 차고에서 입던 거. 소매에 아직 노조 패치도 붙어 있어.
+098. KEVIN: She brought one from the house on Thirty-first Street. Danny, it's Pop's winter coat from the bus depot, and it still has the union patch on the sleeve.
+    케빈: 엄마가 31번가 집에서 하나 가져왔어. 형, 아빠가 버스 차고에서 입던 겨울 외투야. 소매에 아직 노조 패치도 붙어 있어.
 
 099. DAN: Ma, that coat is forty years old, and it still smells like the depot.
     댄: 엄마, 그 외투 40년 된 거잖아. 아직도 차고 냄새 나.
@@ -335,11 +335,11 @@
 107. ADAIR: Ladies and gentlemen, the President of the United States.
     애데어: 신사 숙녀 여러분, 미합중국 대통령입니다.
 
-108. DAN: Thank you, and please sit down, because it's nineteen degrees. My mother says I have eight minutes before you all freeze, and in eighty-six years she has never once been wrong about cold.
-    댄: 고맙습니다. 화씨 19도니까 앉으세요. 어머니 말씀으로는 여러분이 다 얼기 전까지 8분 남았답니다. 어머니는 여든여섯 해 동안 추위에 관해서는 한 번도 틀린 적이 없습니다.
+108. DAN: Thank you, and please sit down. It's nineteen degrees, and my mother says I have eight minutes before you all freeze. In eighty-six years, she has never once been wrong about cold.
+    댄: 고맙습니다. 앉으세요. 화씨 19도인데, 어머니 말씀으로는 여러분이 다 얼기 전까지 8분 남았답니다. 어머니는 여든여섯 해 동안 추위에 관해서는 한 번도 틀린 적이 없습니다.
 
-109. AUDIENCE: Ha! Listen to your mother, Danny, because my feet are frozen!
-    청중: 하! 어머니 말씀 들어요, 대니. 내 발 다 얼었어요!
+109. AUDIENCE: Ha! Listen to your mother, Danny! My feet are already frozen!
+    청중: 하! 어머니 말씀 들어요, 대니! 내 발은 벌써 다 얼었어요!
 
 110. DAN: Four years ago, I stood here and told you what a president can't do. I can't set your rent or call the Fed, and I can't pass a law alone.
     댄: 4년 전 저는 여기 서서 대통령이 못 하는 일을 말씀드렸습니다. 여러분의 월세를 정할 수도, 연준에 전화할 수도 없고, 혼자 법을 통과시킬 수도 없다고요.
@@ -368,11 +368,11 @@
 118. DAN: So here is what I'll do with the clock: I'll finish what we started. That means the judges at the border, the nurses, the bus drivers, and the plants that closed in Ohio.
     댄: 그래서 이 시계로 제가 할 일은, 우리가 시작한 걸 끝내는 겁니다. 국경의 판사들, 간호사들, 버스 기사들, 그리고 오하이오에서 문 닫은 공장들 말입니다.
 
-119. DAN: The Speaker's party kept the House, so I'll do it the slow way, with Carl Mabry, one narrow space at a time. Divided government is slow, but slow lasts.
-    댄: 의장님의 당이 하원을 지켰으니, 칼 마브리 의장과 함께 좁은 공간을 하나씩 찾아가는 느린 방법으로 하겠습니다. 분열 정부는 느리지만, 느린 건 오래갑니다.
+119. DAN: The Speaker's party kept the House, so I'll do it the slow way, with Carl Mabry, one narrow deal at a time. Divided government is slow, but slow lasts.
+    댄: 의장님의 당이 하원을 지켰으니, 칼 마브리 의장과 함께 좁은 합의를 하나씩 쌓는 느린 방법으로 하겠습니다. 분열 정부는 느리지만, 느린 건 오래갑니다.
 
-120. AUDIENCE: Slow lasts! That's right, so take your time and do it right!
-    청중: 느린 게 오래가죠! 맞아요. 천천히 제대로 해요!
+120. AUDIENCE: Slow lasts! That's right! Take your time and get it right!
+    청중: 느린 게 오래가죠! 맞아요! 천천히 제대로 해요!
 
 121. DAN: And there will be things I can't see yet. There always are. Four years ago, nobody here had heard of a ship called the Hudson Star.
     댄: 그리고 제가 아직 보지 못하는 일들이 있을 겁니다. 늘 그렇습니다. 4년 전 여기 있는 누구도 허드슨 스타라는 배 이름을 들어 본 적이 없었습니다.
@@ -393,7 +393,7 @@
     댄: 아버지는 교대마다 규칙이 하나 있었습니다. "교대 시간 전에 떠나지 마라." 지금은 제 교대의 후반부이고, 저는 이걸 끝까지 다 마칠 생각입니다.
 
 127. DAN: Let me say it plain. I'm not counting down. I'm counting what's left. Thank you all, and now please go get warm.
-    댄: 쉽게 말하겠습니다. 저는 카운트다운을 하는 게 아닙니다. 남은 걸 세는 겁니다. 모두 고맙습니다. 이제 가서 몸 녹이세요.
+    댄: 쉽게 말할게요. 저는 카운트다운을 하는 게 아닙니다. 남은 걸 세는 겁니다. 모두 고맙습니다. 이제 가서 몸 녹이세요.
 
 128. AUDIENCE: Four more years, Dan, four more years!
     청중: 4년 더, 댄, 4년 더!
@@ -431,11 +431,11 @@
 139. DAN: Only twice? In 2037, she dropped it three times.
     댄: 두 번밖에? 2037년엔 세 번 떨어뜨렸는데.
 
-140. GUS: She's eighty-nine now, so she saves her strength. Also, I saw the collar, and that's John's coat. I'd know it anywhere, because he spilled my coffee on it in 1994.
+140. GUS: She's eighty-nine now, so she saves her strength. Also, I saw the collar, and that's John's coat. I'd know it anywhere. He spilled my coffee on it in 1994.
     거스: 이제 여든아홉이라 힘을 아끼는 거지. 그리고 옷깃 봤는데, 그거 존의 외투잖아. 어디서든 알아봐. 1994년에 내 커피를 거기 쏟았거든.
 
-141. DAN: He complained about that stain all morning, every morning.
-    댄: 그 얼룩 가지고 매일 아침 내내 불평했었지.
+141. DAN: He complained about that stain every morning for years.
+    댄: 그 얼룩 가지고 몇 년을 매일 아침 불평했었지.
 
 142. GUS: Then he asked for another cup, just like you do. Come home sometime.
     거스: 그러고는 한 잔 더 달라고 했지. 너처럼. 언제 한번 집에 와.
@@ -461,8 +461,8 @@
 149. DAN: Then we watch the generals. Anne, Wednesday just became tonight.
     댄: 그럼 장군들을 지켜보죠. 앤, 수요일이 방금 오늘 밤이 됐어요.
 
-150. DAN: Let me say it plain. I have the same Bible, the same words, my father's coat, and a clock that everybody can see. Fine, let them watch it, because I'm going to use every minute.
-    댄: 쉽게 말할게. 같은 성경, 같은 말, 아버지의 외투, 그리고 모두가 볼 수 있는 시계가 있어. 좋아, 보라고 해. 난 1분도 남김없이 쓸 거니까.
+150. DAN: Let me say it plain. I have the same Bible, the same words, my father's coat, and a clock that everybody can see. Fine, let them watch it. I'm going to use every minute.
+    댄: 쉽게 말할게요. 같은 성경, 같은 말, 아버지의 외투, 그리고 모두가 볼 수 있는 시계가 있어요. 좋아요, 다들 보라고 하죠. 전 1분도 남김없이 쓸 거예요.
 
 ---
 
