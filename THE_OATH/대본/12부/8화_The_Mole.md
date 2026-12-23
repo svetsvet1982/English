@@ -7,7 +7,7 @@
 > - 배경: 오벌 오피스, 법무장관과 FBI 국장의 보고(2037년 10월 2일 금 밤 9시 10분) → 같은 방, 처리 방식을 둘러싼 논쟁(10월 3일 토 오전 9시) → 루스벨트 룸, 유출자와의 대면(10월 4일 일 오후 4시) → 오벌 오피스와 관저 부엌(10월 6일 화 오후 5시~밤 11시). 초가을.
 > - 등장인물: Dan, Attorney General Patricia Okonjo, FBI Director Helen Cho, Secretary Miriam Adler, Secretary of Defense Graham Pell, Aisha, June, Leila Haddad, Meredith Sato(국무부 유럽·유라시아 담당 차관보, 8부 2화의 브리핑 담당), Alan Freer(사토의 변호사, 새 단역), Ambassador Clare Whitlock, Elena
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a mole", "confess / a confession", "a security clearance", "resign for personal reasons", "a referral", "a pardon", "nod along", "put it in a drawer", "the end justifies the means", "make an example of someone", "It's not my call. It's hers."
+> - 이번 화의 핵심 표현: "a mole", "confess / a confession", "a security clearance", "resign for personal reasons", "Frank called it.", "a pardon", "nod along", "put it in a drawer", "the end justifies the means", "Hope is a terrible lawyer.", "Three things can be true."
 > - 복선/연결: 7화 프랭크 "고개를 끄덕인 사람" · 사란 "누가 배가 남아 있길 원하나" · 8부 2화 메러디스 사토의 기밀 브리핑("patience is a weapon"을 처음 들려준 사람) · 1부 7·16화 '서랍 속 문서'와 하워드의 "모르기로 선택했다" · 11부 2화 레일라의 조건("개인 사정" 금지) · 5화 10월 15일 재판 · 9화 추수감사절 영상 메시지
 
 ---
@@ -41,8 +41,8 @@
 009. CHO: No, sir, we looked at the coffee shop's cameras, and Ms. Stone was on them, but her phone was not part of it. We followed the guidelines.
     조: 아닙니다, 대통령님. 커피숍 카메라를 봤고 거기 스톤 기자가 찍혀 있었지만, 기자 휴대폰은 조사 대상이 아니었습니다. 지침을 따랐습니다.
 
-010. OKONJO: Give the President the second thing, Helen, because it matters most.
-    오콘조: 대통령님께 두 번째를 말씀드려요, 헬렌. 그게 제일 중요하니까요.
+010. OKONJO: Give the President the second thing, Helen. It's the one that matters most.
+    오콘조: 대통령님께 두 번째를 말씀드려요, 헬렌. 그게 제일 중요해요.
 
 011. CHO: Second, she printed the Treasury plan on August eighth, and she was the only one of thirty who did.
     조: 둘째, 8월 8일에 재무부 계획을 출력했는데, 서른 명 중 그런 사람은 그 사람뿐이었습니다.
@@ -59,11 +59,11 @@
 015. CHO: Those were her words, sir: "I knew you'd come, and I'm surprised it took seven weeks."
     조: 그 사람 말입니다, 대통령님. "올 줄 알았어요. 7주나 걸린 게 놀랍네요."
 
-016. DAN: The story said two officials, so was there a second one?
+016. DAN: The story said two officials. Was there a second one?
     댄: 기사엔 관리 두 명이라고 돼 있었는데, 두 번째 사람이 있었어요?
 
-017. CHO: She told Ms. Stone a colleague had also read it, but the colleague didn't know, so there was one source.
-    조: 동료도 읽었다고 스톤 기자한테 말했지만, 그 동료는 몰랐습니다. 취재원은 한 명이었어요.
+017. CHO: She told Ms. Stone that a colleague had also read it, but the colleague knew nothing about it. There was only one source.
+    조: 동료도 읽었다고 스톤 기자한테 말했지만, 그 동료는 전혀 몰랐습니다. 취재원은 한 명뿐이었습니다.
 
 018. DAN: So it was one person who wanted us to think it was two, and Frank called it.
     댄: 그러니까 두 명이라고 생각하게 하려던 한 명이었네요. 프랭크가 맞혔어요.
@@ -71,7 +71,7 @@
 019. OKONJO: Now, Mr. President, here's what's yours and what's mine. Her job and her security clearance are yours, but whether she's charged with a crime is mine.
     오콘조: 자, 대통령님, 뭐가 대통령님 몫이고 뭐가 제 몫인지요. 그 사람 직위와 보안 인가는 대통령님 몫이지만, 범죄로 기소할지는 제 몫이에요.
 
-020. DAN: Understood, so when will you decide, roughly? I won't hold you to it.
+020. DAN: Understood. Roughly when will you decide? I won't hold you to it.
     댄: 알겠어요. 대략 언제 결정해요? 그걸로 붙잡진 않을게요.
 
 021. OKONJO: Not this week, and I won't tell you before I tell her lawyer. You'll read it in the paper, like everyone else.
@@ -80,8 +80,8 @@
 022. DAN: Probably in the Ledger, I'd guess, with Rebecca's name on it.
     댄: 아마 레저에서겠죠, 레베카 이름이 붙어서요.
 
-023. OKONJO: Probably. And one more thing: she asked to see you, because her lawyer says she wants to explain. I can't stop you, but I'd advise you very strongly not to discuss the case.
-    오콘조: 아마도요. 그리고 하나 더요. 대통령님을 뵙고 싶대요, 변호사 말로는 설명하고 싶대요. 막을 순 없지만, 사건 얘기는 절대 하지 마시라고 아주 강하게 권해요.
+023. OKONJO: Probably. And one more thing: she's asked to see you. Her lawyer says she wants to explain. I can't stop you, but I'd advise you very strongly not to discuss the case.
+    오콘조: 아마도요. 그리고 하나 더요. 대통령님을 뵙고 싶대요. 변호사 말로는 설명하고 싶대요. 막을 순 없지만, 사건 얘기는 절대 하지 마시라고 아주 강하게 권해요.
 
 024. DAN: Then what would we talk about, if not the case?
     댄: 사건이 아니면 그럼 무슨 얘길 하죠?
@@ -89,16 +89,16 @@
 025. OKONJO: That's the question, Mr. President, and if you can't answer it, don't go.
     오콘조: 그게 질문이에요, 대통령님. 대답 못 하시면 가지 마세요.
 
-026. ADLER: I've known Meredith for nineteen years, because I hired her into my office in 2018, and I went to her wedding. I'm the one who put her in that room in July.
+026. ADLER: I've known Meredith for nineteen years. I hired her into my office in 2018, and I went to her wedding. I'm the one who put her in that room in July.
     애들러: 메러디스를 19년 알았어요. 2018년에 제 사무실로 데려왔고, 결혼식에도 갔어요. 7월에 그 방에 그 사람을 앉힌 게 저예요.
 
 027. DAN: I know, Miriam, and I'm sorry it's someone you brought here.
-    댄: 알아요, 미리엄. 당신이 데려온 사람이라 유감이에요.
+    댄: 알아요, 미리엄. 장관이 데려온 사람이라 유감이에요.
 
-028. ADLER: Don't be sorry for me, just let her resign quietly, for personal reasons, so the department can heal.
-    애들러: 저 때문에 유감스러워하지 마시고, 개인 사정으로 조용히 사임하게 해 주세요. 그래야 부처가 회복하죠.
+028. ADLER: Don't be sorry for me. Just let her resign quietly, for personal reasons, so the department can heal.
+    애들러: 저 때문에 유감스러워하지 마세요. 그냥 개인 사정으로 조용히 사임하게 해 주세요. 그래야 부처가 회복하죠.
 
-029. PELL: With respect, Miriam, that's exactly the wrong lesson. She put twenty-three Americans in more danger, and a man in Darovo may be in prison because of her, so she should be prosecuted publicly.
+029. PELL: With respect, Miriam, that's exactly the wrong lesson. She put twenty-three Americans in more danger, and a man in Darovo may be in prison because of her. She should be prosecuted publicly.
     펠: 외람되지만, 미리엄, 그건 정확히 잘못된 교훈이에요. 미국인 스물세 명을 더 위험에 빠뜨렸고, 다로보의 한 남자가 그 사람 때문에 감옥에 있을지도 몰라요. 공개적으로 기소돼야 해요.
 
 030. ADLER: Graham, you wanted to bomb a radar site in July. Forgive me if I don't take lessons from you about danger.
@@ -107,13 +107,13 @@
 031. PELL: I said it in the room, but she said it to a newspaper.
     펠: 전 방에서 말했지만, 그 사람은 신문에 말했어요.
 
-032. DAN: He's right about that, Miriam, because that is the difference.
-    댄: 그건 펠 장관 말이 맞아요, 미리엄. 그게 차이니까요.
+032. DAN: He's right about that, Miriam. That's the difference.
+    댄: 그건 펠 장관 말이 맞아요, 미리엄. 그게 차이예요.
 
-033. AISHA: And prosecution isn't ours, Secretary Pell, because the Attorney General was clear about that last night.
+033. AISHA: And prosecution isn't ours, Secretary Pell. The Attorney General was clear about that last night.
     아이샤: 그리고 기소는 우리 몫이 아니에요, 펠 장관님. 법무장관이 어젯밤 분명히 했잖아요.
 
-034. PELL: Then the President can say publicly what should happen, because presidents do that all the time.
+034. PELL: Then the President can say publicly what should happen. Presidents do that all the time.
     펠: 그럼 대통령님이 어떻게 돼야 하는지 공개적으로 말씀하시면 되죠. 대통령들은 늘 그러잖아요.
 
 035. DAN: I know they do, but I'm not going to. If I say she should go to prison, every juror in the country hears it, and that's not fair to her, even if she was wrong.
@@ -122,13 +122,13 @@
 036. LEILA: Can I say something, since I have a rule about this?
     레일라: 한마디 해도 될까요? 이것에 관한 제 규칙이 있거든요.
 
-037. DAN: This is Leila's famous rule, so go ahead and tell us.
-    댄: 레일라의 그 유명한 규칙이네요. 말해 봐요.
+037. DAN: Here comes Leila's famous rule. Go ahead and tell us.
+    댄: 레일라의 그 유명한 규칙이 나오네요. 말해 봐요.
 
 038. LEILA: When I came here in December, I said that if I ever leave, I'll say why in public, with no "personal reasons," because "personal reasons" is how Washington hides things.
     레일라: 12월에 여기 올 때, 떠나게 되면 공개적으로 이유를 말하겠다고 했어요. "개인 사정" 같은 거 없이요. "개인 사정"은 워싱턴이 뭘 숨기는 방식이니까요.
 
-039. ADLER: This isn't about you or your rule, Leila, so please don't make it that.
+039. ADLER: This isn't about you or your rule, Leila. Please don't make it about that.
     애들러: 이건 레일라나 레일라 규칙에 관한 얘기가 아니에요. 그렇게 만들지 말아 줘요.
 
 040. LEILA: No, it's about whether the public is told the truth about why a senior official left, and that's every one of us.
@@ -161,8 +161,8 @@
 049. PELL: That's not prosecution, sir.
     펠: 그건 기소가 아니잖아요, 대통령님.
 
-050. DAN: It's not a drawer either, because it's the truth. Then the law does what the law does, without me pushing it.
-    댄: 서랍도 아니죠, 진실이니까요. 그다음 법이 법의 일을 하는 거예요, 제가 밀지 않아도.
+050. DAN: It's not a drawer either. It's the truth, and then the law does what the law does, without me pushing it.
+    댄: 서랍도 아니죠. 진실이에요. 그다음엔 제가 밀지 않아도 법이 법의 일을 하는 거고요.
 
 051. ADLER: She'll be ruined, with twenty-six years of work gone in one paragraph.
     애들러: 망가질 거예요. 26년의 일이 한 문단에 사라지는 거예요.
@@ -170,8 +170,8 @@
 052. DAN: She chose the paragraph, Miriam, on August ninth, in a coffee shop.
     댄: 그 문단은 그 사람이 골랐어요, 미리엄. 8월 9일 커피숍에서요.
 
-053. ADLER: Then let me be the one to tell her before she reads it, because I owe her that much.
-    애들러: 그럼 그 사람이 읽기 전에 제가 말할게요. 그 정도는 빚졌으니까요.
+053. ADLER: Then let me be the one to tell her before she reads it. I owe her that much.
+    애들러: 그럼 그 사람이 읽기 전에 제가 말할게요. 그 정도는 빚졌어요.
 
 054. DAN: Tell her, and I'll see her tomorrow, if she wants.
     댄: 말해 줘요. 그리고 원하면 내일 만날게요.
@@ -191,10 +191,10 @@
 059. FREER: Mr. President, I'm Alan Freer, and I represent Ms. Sato. Before we start, I have to say that my client won't discuss the facts of the case, and neither should you.
     프리어: 대통령님, 사토 씨를 대리하는 앨런 프리어입니다. 시작하기 전에 말씀드리면, 제 의뢰인은 사건의 사실관계는 논하지 않을 겁니다. 대통령님도 그러셔야 하고요.
 
-060. DAN: Agreed, Mr. Freer, because I was a lawyer for a long time, and I'd tell my client the same thing. You're doing your job.
+060. DAN: Agreed, Mr. Freer. I was a lawyer for a long time, and I'd tell my client the same thing. You're doing your job.
     댄: 동의해요, 프리어 씨. 저도 오래 변호사였고, 제 의뢰인한테도 똑같이 말했을 거예요. 일 잘하고 계시네요.
 
-061. SATO: Mr. President, thank you for seeing me, because I didn't think you would.
+061. SATO: Mr. President, thank you for seeing me. I didn't think you would.
     사토: 대통령님, 만나 주셔서 감사합니다. 안 만나 주실 줄 알았어요.
 
 062. DAN: Ms. Sato, I remember your briefing in the Senate SCIF in 2033. You told a room of senators that Draven says patience is a weapon, and you were the first person who told me that.
@@ -230,8 +230,8 @@
 072. DAN: And a license from Treasury would take the pressure off.
     댄: 그리고 재무부 허가가 그 압박을 덜어 줄 거고요.
 
-073. SATO: It would save him, because he would stand in front of that children's hospital and take the credit. And the students in the snow would learn the lesson again.
-    사토: 그 사람을 구해 주는 거죠. 그 어린이 병원 앞에 서서 공을 가로챌 테니까요. 그리고 눈 속의 학생들은 그 교훈을 또 배우겠죠.
+073. SATO: It would save him. He would stand in front of that children's hospital and take the credit, and the students in the snow would learn the lesson again.
+    사토: 그 사람을 구해 주는 거죠. 그 어린이 병원 앞에 서서 공을 가로챌 거고, 눈 속의 학생들은 그 교훈을 또 배우겠죠.
 
 074. DAN: So you wanted the ship to stay.
     댄: 그러니까 배가 남아 있길 원했군요.
@@ -242,7 +242,7 @@
 076. DAN: The pressure has twenty-three people in it, Ms. Sato: a nineteen-year-old with a broken wrist, a man whose cake is in a freezer in Mobile, and a woman who sleeps with her crew.
     댄: 그 압박 안에 스물세 명이 있어요, 사토 씨. 손목 부러진 열아홉 살, 모빌 냉동실에 케이크가 있는 남자, 선원들이랑 같이 자는 여자요.
 
-077. SATO: I know their names, because I read them every morning too.
+077. SATO: I know their names. I read them every morning too.
     사토: 그 이름들 알아요. 저도 매일 아침 읽거든요.
 
 078. DAN: Then you decided they should stay in that barracks a little longer so your theory about Draven could be tested.
@@ -254,10 +254,10 @@
 080. FREER: Meredith.
     프리어: 메러디스.
 
-081. SATO: It's true, Alan, and I'm not going to lie to him, because I'm done with that. Yes, Mr. President, I decided that, because I thought the end was worth it.
-    사토: 사실이에요, 앨런. 이분한테 거짓말 안 할 거예요, 그건 끝났어요. 네, 대통령님, 제가 그렇게 결정했어요. 목적이 그만한 가치가 있다고 생각했거든요.
+081. SATO: It's true, Alan, and I'm done lying. Yes, Mr. President, I decided that, because I thought the end was worth it.
+    사토: 사실이에요, 앨런. 거짓말은 이제 끝이에요. 네, 대통령님, 제가 그렇게 결정했어요. 목적이 그만한 가치가 있다고 생각했거든요.
 
-082. DAN: You mean the end justifies the means, and my mother has a saying about that.
+082. DAN: You mean the end justifies the means. My mother has a saying about that.
     댄: 목적이 수단을 정당화한다는 거군요. 우리 엄마한테 그것에 관한 말이 있어요.
 
 083. SATO: What does your mother say about it, Mr. President?
@@ -269,7 +269,7 @@
 085. SATO: Your mother would have been good at the State Department, sir.
     사토: 어머님이 국무부에서 일 잘하셨겠네요, 대통령님.
 
-086. DAN: She'd have been terrible, because she tells everyone the truth before breakfast.
+086. DAN: She'd have been terrible. She tells everyone the truth before breakfast.
     댄: 형편없었을 거예요. 아침 먹기 전에 모두한테 진실을 말하거든요.
 
 087. SATO: Can I ask why you didn't let me resign quietly? Miriam told me she asked, and I'd have gone, and nobody would have known.
@@ -281,8 +281,8 @@
 089. SATO: In this building, nodding is how you survive meetings.
     사토: 이 건물에선 고개를 끄덕이는 게 회의에서 살아남는 방법이에요.
 
-090. DAN: I know, and that's why I'm doing the opposite with you, so I won't be quiet about it. If I'm quiet about you, I'm nodding too.
-    댄: 알아요. 그래서 당신한텐 반대로 하는 거예요. 조용히 있지 않을 거예요. 당신에 대해 조용히 있으면, 저도 끄덕이는 거니까요.
+090. DAN: I know, and that's why I'm doing the opposite with you. If I'm quiet about you, I'm nodding too.
+    댄: 알아요. 그래서 당신한텐 반대로 하는 거예요. 당신에 대해 조용히 있으면, 저도 끄덕이는 거니까요.
 
 091. SATO: That's fair.
     사토: 공정하네요.
@@ -293,8 +293,8 @@
 093. SATO: If I had said it in the room, would it have changed anything?
     사토: 제가 방에서 말했다면 뭔가 달라졌을까요?
 
-094. DAN: Maybe not the decision, but you'd still have your job. And I would have heard about the trolleybus driver, which I'd have wanted to hear.
-    댄: 결정은 아닐 수도 있죠. 하지만 아직 일자리가 있었을 거예요. 그리고 전 그 트롤리버스 기사 얘기를 들었을 거고요. 듣고 싶었을 거예요.
+094. DAN: Maybe not the decision, but you'd still have your job. And I would have heard about that trolleybus driver, which I wish I had.
+    댄: 결정은 아닐 수도 있죠. 하지만 아직 일자리가 있었을 거예요. 그리고 전 그 트롤리버스 기사 얘기를 들었겠죠. 듣고 싶었어요.
 
 095. SATO: I have one more question, and then I'll go, even though Alan won't like it.
     사토: 질문 하나만 더 하고 갈게요. 앨런이 싫어하겠지만요.
@@ -311,10 +311,10 @@
 099. SATO: Just no?
     사토: 그냥 아니요?
 
-100. DAN: Just no, and I'm telling you now, today, so you don't spend a year hoping. Hope is a terrible lawyer, Ms. Sato, and someone wrote that to me once.
-    댄: 그냥 아니요. 그리고 1년 동안 희망하며 보내지 않게 지금, 오늘 말하는 거예요. 희망은 형편없는 변호사예요, 사토 씨. 누가 저한테 그렇게 써 보낸 적이 있어요.
+100. DAN: Just no, and I'm telling you now, today, so you don't spend a year hoping. Hope is a terrible lawyer, Ms. Sato. Someone wrote that to me once.
+    댄: 그냥 아니요. 1년 동안 희망하며 보내지 않게 지금, 오늘 말하는 거예요. 희망은 형편없는 변호사예요, 사토 씨. 누가 저한테 그렇게 써 보낸 적이 있어요.
 
-101. SATO: Thank you, because that's kinder than you think it is.
+101. SATO: Thank you. That's kinder than you think it is.
     사토: 감사합니다. 생각하시는 것보다 친절한 말이에요.
 
 102. DAN: And Ms. Sato, for twenty-six years you did good work. In 2033, you told a room of senators the truth about a dangerous man before anyone else did, and I haven't forgotten that.
@@ -356,7 +356,7 @@
 114. JUNE: "Her security clearance has been revoked. Any decision about charges belongs to the Justice Department alone. The President will not comment on that question, now or later."
     준: "보안 인가는 취소되었습니다. 기소에 관한 모든 결정은 오직 법무부에 속합니다. 대통령은 그 문제에 대해 지금도, 나중에도 논평하지 않을 것입니다."
 
-115. DAN: Good, and keep "now or later," because that's the part that protects her trial.
+115. DAN: Good. Keep "now or later." That's the part that protects her trial.
     댄: 좋아요. "지금도, 나중에도"는 살려요. 그게 그 사람 재판을 지키는 부분이에요.
 
 116. JUNE: Rebecca called, and I told her she'd get it at five, with everyone else.
@@ -380,7 +380,7 @@
 122. DAN: Will you keep it for her, Miriam?
     댄: 그 사람 대신 그걸 맡아 줄 거예요, 미리엄?
 
-123. ADLER: Of course I'll keep it, because I'm a diplomat, and we keep everything, especially the things nobody else wants.
+123. ADLER: Of course I'll keep it. I'm a diplomat, and we keep everything, especially the things nobody else wants.
     애들러: 당연히 맡죠. 전 외교관이고, 우린 뭐든 간직해요. 특히 아무도 원하지 않는 것들을요.
 
 124. DAN: Miriam, you were right that it would hurt the department, and I was right that we couldn't hide it. That happens in this room.
@@ -413,11 +413,11 @@
 133. DAN: Ten years.
     댄: 10년.
 
-134. ELENA: Yes, ten years, so eat the soup. Mr. Ruffin made it, because he says Gus told him you skip dinner when you're sad.
-    엘레나: 응, 10년. 그러니까 수프 먹어. 러핀 씨가 만들었어. 거스가 당신은 슬플 때 저녁을 거른다고 했대.
+134. ELENA: Yes, ten years. Now eat the soup. Mr. Ruffin made it after Gus told him you skip dinner when you're sad.
+    엘레나: 응, 10년. 이제 수프 먹어. 러핀 씨가 만들었어. 거스가 당신은 슬플 때 저녁을 거른다고 했대.
 
-135. DAN: Gus and Mr. Ruffin talk too much, every Tuesday, apparently.
-    댄: 거스랑 러핀 씨는 말이 너무 많아. 매주 화요일마다 그런가 봐.
+135. DAN: Apparently Gus and Mr. Ruffin talk every Tuesday. They both talk too much.
+    댄: 거스랑 러핀 씨가 매주 화요일마다 얘기하나 봐. 둘 다 말이 너무 많아.
 
 136. ELENA: Everyone who loves you talks too much, Danny, and that's the price.
     엘레나: 당신을 사랑하는 사람들은 다 말이 너무 많아, 대니. 그게 대가야.
@@ -455,7 +455,7 @@
 147. WHITLOCK: There's one last line: "Your Thanksgiving is in November, and the crew will be allowed to send a message home, with pictures, all twenty-three."
     휘틀록: 마지막 한 줄이요. "당신네 추수감사절은 11월이다. 선원들이 사진과 함께 집에 메시지를 보낼 수 있게 될 것이다. 스물셋 전원."
 
-148. DAN: Thanksgiving, so he knows our calendar as well as his own.
+148. DAN: Thanksgiving. He knows our calendar as well as his own.
     댄: 추수감사절이라. 자기 달력만큼 우리 달력도 잘 아네요.
 
 149. WHITLOCK: He always has, Mr. President, and this time he's using it for us.
