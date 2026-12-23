@@ -7,7 +7,7 @@
 > - 배경: 관저 침실과 복도(2038년 1월 18일 월 마틴 루서 킹 데이 새벽 4시 31분) → 상황실, 첫 대응 회의(새벽 5시 30분~8시) → 브레이디 브리핑룸 대국민 발표와 샘의 전화(오전 11시) → 오벌 오피스, 첫날 밤(밤 9시 40분). 한겨울, 화씨 9도.
 > - 등장인물: Dan, Elena, Aisha, Kevin(문자·전화), Director Priya Raman(사이버보안·기반시설보안국 CISA 국장, 새 단역), Gordon Hale(애틀랜틱 노스이스트 파워 CEO, 새 단역), Director Marcus Fenn, Secretary Robert Liang, FEMA Administrator Rosa Delgado, FBI Director Helen Cho, Ben Whitaker, June, Sam(전화), Gus(공중전화), Agent Dana Whitfield
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "ransomware", "encrypt", "a ransom note", "the control system", "go dark", "CISA", "FERC", "NERC", "mutual aid", "run it by hand", "a rolling blackout", "a warming center", "We will not pay criminals."
+> - 이번 화의 핵심 표현: "ransomware", "low confidence", "a ransom note", "the control system", "Alphabet soup.", "CISA", "FERC", "NERC", "mutual aid", "by hand", "a pay phone", "a warming center", "We will not pay criminals."
 > - 복선/연결: 11부 1화 '매트 밑 열쇠'·로즈의 현관 불 · 12화 펜의 크리스마스 전화·샘의 포스트잇 · 5·10화 OFAC 일반 허가 14호 · 11부 10화 델가도·스태퍼드법 · 14화 애스토리아 · 15화 엘름허스트 발전기 · 16화 공격 주체 규명
 
 ---
@@ -29,14 +29,14 @@
 005. AISHA: About eleven million, and it's nine degrees in Manhattan, the coldest night of the winter.
     아이샤: 약 1,100만 명이요. 그리고 맨해튼은 화씨 9도예요, 올겨울 가장 추운 밤이에요.
 
-006. DAN: Nine degrees on Martin Luther King Day — nobody planned that by accident.
-    댄: 마틴 루서 킹 데이에 9도라니, 우연히 그렇게 정한 사람은 없겠죠.
+006. DAN: Nine degrees, on Martin Luther King Day. Nobody picks a day like this by accident.
+    댄: 9도에, 마틴 루서 킹 데이라. 이런 날을 우연히 고르는 사람은 없죠.
 
 007. ELENA: Danny, Elmhurst is in that area, and so are my old patients.
     엘레나: 대니, 엘름허스트도 그 지역이야. 내 옛 환자들도.
 
-008. AISHA: The hospitals switched to generators automatically, because that's the law, and they all have them running.
-    아이샤: 병원들은 자동으로 발전기로 전환됐어요. 법이 그렇고, 다들 돌아가고 있어요.
+008. AISHA: The hospitals switched to generators automatically, as the law requires, and they're all running.
+    아이샤: 병원들은 법에 따라 자동으로 발전기로 전환됐고, 다 돌아가고 있어요.
 
 009. ELENA: For how long? Generators run on diesel, and diesel runs out.
     엘레나: 얼마나? 발전기는 경유로 돌아가고, 경유는 떨어져.
@@ -65,7 +65,7 @@
 017. RAMAN: Mr. President, I'm Priya Raman from CISA, which protects the systems that keep the country running.
     라만: 대통령님, CISA의 프리야 라만입니다. 나라를 돌아가게 하는 시스템을 지키는 곳이죠.
 
-018. DAN: And tonight somebody got in, so tell me in plain English, Director, what happened?
+018. DAN: And tonight somebody got in. Tell me in plain English, Director: what happened?
     댄: 그리고 오늘 밤 누가 들어왔네요. 쉬운 영어로 말해 줘요, 국장님. 무슨 일이에요?
 
 019. RAMAN: It's ransomware, sir, which is a program that locks your computers. It scrambles everything so you can't read your own files, and then they ask for money to unlock it.
@@ -110,14 +110,14 @@
 032. FENN: They're a criminal group, sir, and we've seen them twice before with hospitals in Europe. Some of them may have worked for Valdorian intelligence.
     펜: 범죄 조직입니다, 대통령님. 전에 유럽 병원 건으로 두 번 봤어요. 일부는 발도리아 정보기관에서 일했을 수도 있습니다.
 
-033. DAN: You say they may have, so how sure are you?
+033. DAN: You said "may have." How sure are you?
     댄: 일했을 수도 있다고 하셨는데, 얼마나 확신해요?
 
-034. FENN: It's low confidence for now, sir, because it's too early, and I'll tell you when it changes.
-    펜: 지금은 낮은 확신입니다, 대통령님. 너무 이르거든요. 바뀌면 말씀드리겠습니다.
+034. FENN: It's low confidence for now, sir. It's too early, and I'll tell you when that changes.
+    펜: 지금은 낮은 확신입니다, 대통령님. 너무 이릅니다. 바뀌면 말씀드리겠습니다.
 
-035. DAN: Low confidence is a juror who hasn't heard the evidence yet, which is good. Don't let anybody in this room say Valdoria out loud until it's higher.
-    댄: 낮은 확신이면 아직 증거를 못 들은 배심원이네요. 좋아요. 확신이 더 높아질 때까지 이 방에서 아무도 발도리아라는 말을 소리 내서 하지 마요.
+035. DAN: So low confidence is a juror who hasn't heard the evidence yet. Good. Don't let anybody in this room say Valdoria out loud until it's higher.
+    댄: 그러니까 낮은 확신이면 아직 증거를 못 들은 배심원이네요. 좋아요. 확신이 더 높아질 때까지 이 방에서 아무도 발도리아라는 말을 소리 내서 하지 마요.
 
 036. HALE: Mr. President, I'm Gordon Hale, CEO of Atlantic Northeast Power, and I'm sorry to meet you like this. I'm in our control room in Newark, and our screens are black.
     헤일: 대통령님, 애틀랜틱 노스이스트 파워 CEO 고든 헤일입니다. 이렇게 뵙게 돼 죄송합니다. 뉴어크 통제실에 있는데, 화면이 전부 까맣습니다.
@@ -140,7 +140,7 @@
 042. HALE: I think if we pay, they'll come back next winter and ask for eight hundred.
     헤일: 내면 내년 겨울에 또 와서 8억을 달라고 할 거라고 생각합니다.
 
-043. DAN: Mr. Hale, I have some short questions, because I used to do this for a living.
+043. DAN: Mr. Hale, I have some short questions. I used to do this for a living.
     댄: 헤일 씨, 짧은 질문 몇 개 할게요. 예전에 이걸로 먹고살았거든요.
 
 044. HALE: I've seen the videos of your hearings, sir, so I'm ready.
@@ -149,10 +149,10 @@
 045. DAN: If you pay, do the lights come back?
     댄: 돈을 내면 불이 돌아와요?
 
-046. HALE: Probably, because they'll send a key to unlock our files.
-    헤일: 아마도요. 파일을 푸는 열쇠를 보내 줄 테니까요.
+046. HALE: Probably. They're supposed to send a key that unlocks our files.
+    헤일: 아마도요. 파일을 푸는 열쇠를 보내 주기로 돼 있으니까요.
 
-047. DAN: You said probably, so have they ever sent a key that didn't work?
+047. DAN: You said "probably." Have they ever sent a key that didn't work?
     댄: 아마도라고 하셨는데, 작동 안 하는 열쇠를 보낸 적이 있어요?
 
 048. RAMAN: Twice, sir. One hospital in Belgium paid and got a key that unlocked half its files. They asked for more for the other half.
@@ -182,10 +182,10 @@
 056. DAN: You mean OFAC, the office that runs our sanctions.
     댄: 우리 제재를 운영하는 OFAC 말씀이군요.
 
-057. LIANG: Yes, OFAC, because if this group is tied to a sanctioned country, paying them may be illegal, even to turn the lights on.
-    량: 네, OFAC요. 이 조직이 제재 대상국과 연결돼 있으면 돈을 내는 게 불법일 수 있습니다. 불을 켜기 위해서라도요.
+057. LIANG: Yes, OFAC. If this group is tied to a sanctioned country, paying them may be illegal, even to turn the lights back on.
+    량: 네, OFAC요. 이 조직이 제재 대상국과 연결돼 있으면 돈을 내는 게 불법일 수 있습니다. 불을 다시 켜기 위해서라도요.
 
-058. DAN: In December, we wrote a permission slip for insulin, so in January, do we write one for ransom?
+058. DAN: In December, we wrote a permission slip for insulin. In January, do we write one for ransom?
     댄: 12월엔 인슐린 허가증을 썼는데, 1월엔 몸값 허가증을 쓰는 거예요?
 
 059. LIANG: I would not recommend that, sir, because medicine for a hospital is not money for a criminal. You said that yourself, and June said it at the podium.
@@ -206,7 +206,7 @@
 064. BEN: Sir, there's one more piece: companies run the grid, not the government. But you'll hear about FERC and NERC all day.
     벤: 대통령님, 하나 더요. 전력망은 정부가 아니라 기업들이 운영해요. 하지만 오늘 하루 종일 FERC와 NERC 얘기를 들으실 거예요.
 
-065. DAN: That's alphabet soup, so go ahead, Ben.
+065. DAN: That's alphabet soup. Go ahead, Ben.
     댄: 약어 수프네요. 해 봐요, 벤.
 
 066. BEN: FERC regulates power that crosses state lines, and NERC writes the grid's safety rules, like a referee who also writes the rule book.
@@ -221,17 +221,17 @@
 069. DAN: My son said that at Christmas, in my kitchen. He said the weak point isn't the wires, it's a password on a sticky note.
     댄: 우리 아들이 크리스마스에 우리 부엌에서 그 말을 했어요. 약한 고리는 전선이 아니라 포스트잇에 적힌 비밀번호라고요.
 
-070. RAMAN: Your son is right, because it started with a contractor's password from 2011.
-    라만: 아드님 말이 맞습니다. 2011년 하청업체 비밀번호에서 시작됐거든요.
+070. RAMAN: Your son is right. It started with a contractor's password from 2011.
+    라만: 아드님 말이 맞습니다. 2011년 하청업체 비밀번호에서 시작됐어요.
 
 071. HALE: That's my company's fault, Mr. President, and I'll say it in public today, not after.
     헤일: 그건 저희 회사 잘못입니다, 대통령님. 나중 말고 오늘 공개적으로 말하겠습니다.
 
-072. DAN: Thank you, Mr. Hale, because that's the second time someone in a crisis has said that to me, and it never gets less surprising.
+072. DAN: Thank you, Mr. Hale. That's the second time someone in a crisis has said that to me, and it never gets less surprising.
     댄: 고마워요, 헤일 씨. 위기 때 누가 저한테 그 말을 한 게 두 번째인데, 매번 놀라워요.
 
-073. DAN: Rosa, you're FEMA, so what do people need in the next twelve hours?
-    댄: 로사, FEMA잖아요. 앞으로 12시간 동안 사람들한테 뭐가 필요해요?
+073. DAN: Rosa, what do people need in the next twelve hours?
+    댄: 로사, 앞으로 12시간 동안 사람들한테 뭐가 필요해요?
 
 074. DELGADO: They need heat and fuel, sir, because nine degrees is dangerous for old people in apartments. We need warming centers in schools, churches, and subway stations with backup power.
     델가도: 난방과 연료요, 대통령님. 9도면 아파트에 사는 노인들한텐 위험하거든요. 학교, 성당, 예비 전력 있는 지하철역에 대피용 난방소가 필요해요.
@@ -254,7 +254,7 @@
 080. DELGADO: The requests came in at five, sir, from four governors in New York, New Jersey, Connecticut, and Pennsylvania, and two of them are from the other side.
     델가도: 다섯 시에 요청이 들어왔습니다, 대통령님. 뉴욕, 뉴저지, 코네티컷, 펜실베이니아 주지사 넷인데, 둘은 반대편이에요.
 
-081. DAN: Sign all four, because I don't want to know which two.
+081. DAN: Sign all four. I don't want to know which two.
     댄: 넷 다 서명해요. 어느 둘인지 알고 싶지 않아요.
 
 082. DELGADO: You signed Harmon in eight minutes, sir, and I'm timing you.
@@ -275,7 +275,7 @@
 087. BEN: Sir, Ohio means Governor Brandt, who ran against you.
     벤: 대통령님, 오하이오면 대통령님과 맞붙었던 브랜트 주지사예요.
 
-088. DAN: Then call Brandt first, because he'll keep it simple.
+088. DAN: Then call Brandt first. He'll keep it simple.
     댄: 그럼 브랜트한테 먼저 전화해요. 간단하게 할 거예요.
 
 089. HALE: Mr. President, what do I tell my board about paying?
@@ -293,7 +293,7 @@
 093. RAMAN: Sir, one honest warning: without their key, some of the data may be gone forever, like billing and maintenance records, and it will be messy for months.
     라만: 대통령님, 솔직한 경고 하나요. 그쪽 열쇠가 없으면 요금 기록이나 정비 기록 같은 일부 데이터는 영원히 사라질 수 있어요. 몇 달 동안 엉망일 거예요.
 
-094. DAN: It's messy for months, or paying for the next attack, so I'll take messy.
+094. DAN: If it's messy for months or paying for the next attack, I'll take messy.
     댄: 몇 달 동안 엉망이거나 다음 공격 자금을 대 주거나라면, 엉망을 고를게요.
 
 095. FENN: Sir, ten minutes ago, Draven's office said Valdoria has nothing to do with this, and sent its sympathy.
@@ -311,8 +311,8 @@
 099. AISHA: I've written it down.
     아이샤: 적었어요.
 
-100. DAN: And we still don't say his name today, because low confidence means low confidence.
-    댄: 그리고 오늘은 여전히 그 이름을 말하지 않아요. 낮은 확신은 낮은 확신이니까요.
+100. DAN: And we still don't say his name today. Low confidence means low confidence.
+    댄: 그리고 오늘은 여전히 그 이름을 말하지 않아요. 낮은 확신은 낮은 확신이에요.
 
 101. JUNE: It's eleven a.m., and you're giving the headline yourself, in ninety seconds.
     준: 오전 열한 시예요. 헤드라인은 대통령님이 직접 90초로 하세요.
@@ -347,7 +347,7 @@
 111. DAN: I don't know that either. I'd rather say "I don't know" twice than say something on Monday I have to take back on Tuesday.
     댄: 그것도 모릅니다. 월요일에 한 말을 화요일에 거둬들이느니 "모른다"고 두 번 말하겠습니다.
 
-112. JUNE: That's it, and thank you, everyone, because we'll have updates every three hours.
+112. JUNE: That's all for now. Thank you, everyone. We'll have updates every three hours.
     준: 여기까지입니다. 감사합니다, 여러분. 세 시간마다 업데이트 드리겠습니다.
 
 113. AISHA: Mr. President, your son is on your personal phone, and he called first.
@@ -392,7 +392,7 @@
 126. RAMAN: He found them in public records, sir, which means anyone could have, and which means we should have. I'd like to hire him this summer, as a student.
     라만: 공개 기록에서 찾았어요, 대통령님. 누구든 찾을 수 있었고, 우리가 찾았어야 했다는 뜻이죠. 이번 여름에 학생으로 채용하고 싶어요.
 
-127. DAN: Ask him yourself, not me, because he'll say yes faster.
+127. DAN: Ask him yourself, not me. He'll say yes faster.
     댄: 저 말고 직접 물어보세요. 그게 더 빨리 예라고 할 거예요.
 
 128. WHITFIELD: It's nine-forty p.m., sir, and fourteen percent of the power is back.
@@ -401,7 +401,7 @@
 129. DAN: And what about Queens?
     댄: 그리고 퀸즈는요?
 
-130. WHITFIELD: Not yet, sir, because Astoria is still dark.
+130. WHITFIELD: Not yet, sir. Astoria is still dark.
     휘트필드: 아직입니다, 대통령님. 애스토리아는 아직 깜깜합니다.
 
 131. AISHA: Dan, there's a call that's not on any list. It came through the switchboard from a pay phone in Queens, and the operator didn't know what to do.
@@ -413,7 +413,7 @@
 133. AISHA: There's one on Ditmars that works when nothing else does, and he says he's Gus.
     아이샤: 디트마스에 하나 있는데, 다른 게 다 안 될 때도 돼요. 거스래요.
 
-134. GUS: Mr. President, Danny, it's Gus. I'm at the pay phone outside the station at the last stop, because my cell phone is dead and the diner is dark.
+134. GUS: Mr. President, Danny, it's Gus. I'm at the pay phone outside the station at the last stop. My cell phone is dead, and the diner is dark.
     거스: 대통령님, 대니, 거스야. 종점 역 밖 공중전화에 있어. 휴대폰은 죽었고 다이너는 깜깜해.
 
 135. DAN: Gus, are you okay? Is Ma okay, and where is she?
@@ -431,7 +431,7 @@
 139. DAN: Free coffee. Gus, you've never given anyone free coffee.
     댄: 공짜 커피. 거스, 아무한테도 커피 공짜로 준 적 없잖아요.
 
-140. GUS: Tonight it's free, and tomorrow I'll charge double, because that's the Greek rule. Danny, there are forty people in here with candles on every table, and it's the warmest place on the street.
+140. GUS: Tonight it's free, and tomorrow I charge double. That's the Greek rule. Danny, there are forty people in here with candles on every table, and it's the warmest place on the street.
     거스: 오늘 밤은 공짜고, 내일은 두 배로 받을 거야. 그게 그리스 규칙이야. 대니, 여기 마흔 명이 있고 탁자마다 촛불이야. 이 거리에서 제일 따뜻한 곳이야.
 
 141. DAN: Is Ma warm?
@@ -446,7 +446,7 @@
 144. GUS: You're coming here, in the dark? The Secret Service will have a heart attack.
     거스: 깜깜한데 여기로 온다고? 비밀경호국이 심장마비 걸리겠다.
 
-145. WHITFIELD: Sir, I heard that, and he's right, because I will.
+145. WHITFIELD: Sir, I heard that, and he's right. I will.
     휘트필드: 대통령님, 들었습니다. 저분 말이 맞습니다. 정말 걸릴 겁니다.
 
 146. DAN: Agent Whitfield, plan a trip to Astoria for tomorrow morning, as small as you can.
