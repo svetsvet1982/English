@@ -36,7 +36,7 @@
 007. SAM: Okay, I'm here, I've got coffee, and I've got Gloria's runway face, so tell me.
     샘: 자, 왔어요. 커피도 있고, 글로리아의 런웨이 얼굴도 챙겨 왔어요. 말해 봐요.
 
-008. WEN: Where should I start, when there's a lot, and most of it is not funny?
+008. WEN: Where should I start? There's a lot, and most of it is not funny.
     웬: 어디서부터 시작해야 할까요? 할 얘기가 많은데, 대부분 웃기지 않아요.
 
 009. SAM: At the beginning. I've known you nine years, and all I know is that you were born in Shenzhen and your father's a teacher, which is embarrassing, actually.
@@ -45,17 +45,17 @@
 010. WEN: It's not embarrassing. I never told you. Okay, I was born in 1983, when Shenzhen was fishing villages and rice fields and a lot of construction cranes, and my father says the cranes came before the buildings.
     웬: 창피한 거 아니에요. 제가 말을 안 했으니까요. 좋아요, 전 1983년에 태어났어요. 그때 선전은 어촌이랑 논이랑 공사 크레인뿐이었어요. 아버지 말로는 건물보다 크레인이 먼저 왔대요.
 
-011. SAM: Fishing villages, when Shenzhen has, what, seventeen million people now?
+011. SAM: Fishing villages? Shenzhen has, what, seventeen million people now?
     샘: 어촌이요? 선전이 지금 인구 천칠백만쯤 되지 않아요?
 
 012. WEN: More. It grew up with me, and every year the city was taller. My mother worked in an electronics factory, assembling tiny motors for cassette players, Walkmans, thousands a day.
     웬: 더 돼요. 저랑 같이 자랐어요. 해마다 도시가 높아졌죠. 어머니는 전자 공장에서 일하셨어요. 카세트 플레이어, 워크맨에 들어가는 작은 모터를 조립하셨어요. 하루에 수천 개씩요.
 
-013. SAM: Your mother built motors, and I never knew that.
+013. SAM: Your mother built motors? I never knew that.
     샘: 어머님이 모터를 만드셨구나. 전혀 몰랐어요.
 
-014. WEN: My mother built motors and brought broken ones home in her pocket, and I took them apart on the kitchen table, while my father was angry because I used his good screwdriver.
-    웬: 어머니는 모터를 만드셨고, 고장 난 걸 주머니에 넣어 집에 가져오셨어요. 전 그걸 부엌 식탁에서 분해했고요. 아버지는 제가 아끼는 드라이버를 썼다고 화내셨죠.
+014. WEN: My mother built motors and brought broken ones home in her pocket, and I took them apart on the kitchen table. My father got angry because I used his good screwdriver.
+    웬: 어머니는 모터를 만드셨고, 고장 난 걸 주머니에 넣어 집에 가져오셨어요. 전 그걸 부엌 식탁에서 분해했고요. 아버지는 제가 아끼시는 드라이버를 썼다고 화내셨죠.
 
 015. SAM: That sounds like me and my dad, except it was a carburetor and a hammer.
     샘: 저랑 우리 아버지 같네요. 우린 카뷰레터랑 망치였지만요.
@@ -99,10 +99,10 @@
 028. SAM: What was Ohio like that first year?
     샘: 첫해에 오하이오는 어땠어요?
 
-029. WEN: Cold. I arrived in August, and everybody said, "Wait until January," and I didn't understand. In Shenzhen, January is fifteen degrees, but in Columbus, January was minus fifteen, so I bought my first coat at a thrift store for seven dollars.
+029. WEN: Cold. I arrived in August, and everybody said, "Wait until January," and I didn't understand. In Shenzhen, January is fifteen degrees, but in Columbus, January was minus fifteen. I bought my first coat at a thrift store for seven dollars.
     웬: 추웠어요. 8월에 왔는데 다들 '1월까지 기다려 봐'라고 했어요. 무슨 말인지 몰랐죠. 선전은 1월에 15도인데, 콜럼버스는 1월에 영하 15도였어요. 중고 가게에서 첫 코트를 샀어요. 7달러짜리요.
 
-030. SAM: A seven-dollar coat in a Columbus January, and I'm so sorry.
+030. SAM: A seven-dollar coat in a Columbus January? I'm so sorry.
     샘: 콜럼버스 1월에 7달러짜리 코트라니. 정말 안됐어요.
 
 031. WEN: It was a very ugly brown man's coat, and I wore it for four winters, so my labmates called me "Professor Grizzly."
@@ -114,7 +114,7 @@
 033. WEN: Minjun came in 2010, and he called me "sunbae" and was afraid of me, which he was right to be.
     웬: 민준 씨는 2010년에 왔어요. 절 '선배'라고 부르면서 무서워했죠. 그럴 만했어요.
 
-034. SAM: So when did the rare earth thing start, since you said you began on the other side?
+034. SAM: So when did the rare earth thing start? You said you began on the other side.
     샘: 그럼 희토류 일은 언제 시작됐어요? 반대편에서 시작했다고 했잖아요.
 
 035. WEN: In September 2010, there was a fight between China and Japan over a fishing boat and some islands, and suddenly China stopped selling rare earths to Japan, just stopped, overnight.
@@ -138,25 +138,25 @@
 041. WEN: He let me, grudgingly, and that's where the flux stacking idea came from, the four-seventeen. I drew the first version on a napkin in the student union at two a.m.
     웬: 마지못해 허락하셨어요. 자속 적층 아이디어가 거기서 나왔어요. 특허 '417이요. 첫 버전은 새벽 두 시에 학생회관 냅킨에 그렸어요.
 
-042. SAM: A napkin, and Ben is going to love that.
+042. SAM: A napkin? Ben is going to love that.
     샘: 냅킨이라니. 벤이 아주 좋아하겠네요.
 
 043. WEN: Ben already asked for it, but I don't have it. Somebody threw it away, probably me.
     웬: 벤이 벌써 달라고 했어요. 근데 없어요. 누가 버렸어요. 아마 제가요.
 
-044. SAM: What happened with your mother. You said she cried for three days when you left, and you've never mentioned her, not once?
+044. SAM: What happened with your mother? You said she cried for three days when you left, but you've never mentioned her, not once.
     샘: 어머님은 어떻게 되셨어요? 떠날 때 사흘을 우셨다면서, 어머님 얘기는 한 번도 안 했잖아요.
 
-045. WEN: She got sick in my second year with liver cancer, very fast, and my father called in February 2010 and said, "Come home now."
+045. WEN: She got sick in my second year. It was liver cancer, very fast, and my father called in February 2010 and said, "Come home now."
     웬: 제가 2년 차일 때 편찮아지셨어요. 간암이요. 아주 빨랐어요. 2010년 2월에 아버지가 전화해서 '지금 당장 와라' 하셨어요.
 
-046. SAM: Did you go, and did you make it home in time?
+046. SAM: Did you go? Did you make it home in time?
     샘: 갔어요? 제때 도착했어요?
 
 047. WEN: I didn't, and that's the part I've never told anyone here.
     웬: 못 갔어요. 여기서 아무한테도 말 안 한 부분이 그거예요.
 
-048. SAM: Why not, and what could possibly stop you?
+048. SAM: Why not? What could possibly stop you?
     샘: 왜요? 뭐가 막을 수 있었는데요?
 
 049. WEN: Because I was on a student visa. At that time, Chinese students in science, especially in some fields, got stuck in what they call administrative processing when they tried to come back. It took months, sometimes a year, and some never came back.
@@ -204,7 +204,7 @@
 063. SAM: And then I found you in 2015.
     샘: 그리고 2015년에 내가 웬을 찾았죠.
 
-064. WEN: You found my paper, the ferrite paper, which nobody read, with forty-one downloads, and one of them was you.
+064. WEN: You found my paper, the ferrite paper, which nobody read. It had forty-one downloads, and one of them was you.
     웬: 제 논문을 찾으셨죠. 페라이트 논문이요. 아무도 안 읽었어요. 다운로드 마흔한 번, 그중 하나가 샘이었어요.
 
 065. SAM: I read it four times in my truck, and I didn't understand half of it, but I understood that you'd done something everybody said was impossible.
@@ -246,7 +246,7 @@
 077. SAM: That's the nicest thing anyone has ever said about my garage.
     샘: 누가 내 차고에 대해 한 말 중에 제일 다정한 말이네요.
 
-078. WEN: It's also because of Ohio, which I don't say often. People here are honest about what they think, even when they're wrong, while in Shenzhen everyone is polite, and you never know.
+078. WEN: It's also because of Ohio, which I don't say often. People here are honest about what they think, even when they're wrong. In Shenzhen everyone is polite, and you never know what they really think.
     웬: 오하이오 때문이기도 해요. 자주 하는 말은 아닌데요. 여기 사람들은 틀렸을 때조차 자기 생각을 솔직하게 말해요. 선전에선 다들 예의 바른데, 속은 절대 몰라요.
 
 079. SAM: You mean like Jayden's uncle.
@@ -255,10 +255,10 @@
 080. WEN: Like Jayden's uncle, who thinks I'm a problem, but he says it to my face, through Jayden, and I can respect that. The blog, I can't respect. The blog has no face.
     웬: 제이든 삼촌처럼요. 절 문제라고 생각하지만, 제이든을 통해서라도 면전에서 말하잖아요. 그건 존중할 수 있어요. 블로그는 존중 못 해요. 블로그엔 얼굴이 없으니까요.
 
-081. SAM: Second question, honestly, do you feel like you belong here?
+081. SAM: Second question, and be honest. Do you feel like you belong here?
     샘: 두 번째 질문이요. 솔직히, 여기 속해 있다고 느껴요?
 
-082. WEN: At the factory, yes, and at Lou's, yes. Donna gives me pie, but at the airport, no. Every time I come back from China, I stand in the green card line and wait for the officer to look at my passport too long.
+082. WEN: At the factory, yes. At Lou's, yes, because Donna gives me pie. But at the airport, no. Every time I come back from China, I stand in the green card line and wait for the officer to look at my passport too long.
     웬: 공장에선 네. 루스에서도 네, 도나가 파이를 주니까요. 공항에선 아니에요. 중국에서 돌아올 때마다 영주권자 줄에 서서 심사관이 제 여권을 너무 오래 보기를 기다려요.
 
 083. SAM: And does that actually happen?
@@ -270,7 +270,7 @@
 085. SAM: You never told me any of that.
     샘: 그런 얘기 한 번도 안 했잖아요.
 
-086. WEN: You were busy with the Haverford deal, and it's normal. For people like me it's normal, and being under suspicion is like the weather, so you bring an umbrella.
+086. WEN: You were busy with the Haverford deal, and besides, it's normal. For people like me it's normal, and being under suspicion is like the weather, so you bring an umbrella.
     웬: 해버퍼드 거래로 바쁘셨잖아요. 그리고 그건 흔한 일이에요. 저 같은 사람들한텐 정상이에요. 의심받는 건 날씨 같은 거예요. 우산을 챙기면 돼요.
 
 087. SAM: Third question, and you can tell me it's none of my business, but have you thought about becoming a citizen?
@@ -279,7 +279,7 @@
 088. WEN: Every year, for eight years.
     웬: 매년이요. 8년 동안.
 
-089. SAM: What stops you, is it the paperwork, or something else?
+089. SAM: What stops you? Is it the paperwork, or something else?
     샘: 뭐가 막아요? 서류예요, 아니면 다른 거예요?
 
 090. WEN: China doesn't allow two citizenships, so if I become American, I stop being Chinese and need a visa to visit my own country. My father is seventy, so if he gets sick and the visa is slow, I could miss another funeral.
@@ -288,13 +288,13 @@
 091. SAM: So either way, you could lose something.
     샘: 그러니까 어느 쪽이든 뭔가를 잃을 수 있네요.
 
-092. WEN: Either way, and that's the immigrant math, which Gloria would understand. Every choice has a cost that doesn't show up on the board.
+092. WEN: Either way. That's the immigrant math, and Gloria would understand it. Every choice has a cost that doesn't show up on the board.
     웬: 어느 쪽이든요. 그게 이민자의 계산이에요. 글로리아는 이해할 거예요. 모든 선택엔 칠판에 안 나타나는 비용이 있으니까요.
 
-093. SAM: Would a passport stop the blog, if you were a citizen?
+093. SAM: If you were a citizen, would an American passport stop the blog?
     샘: 시민권자가 되면 여권이 그 블로그를 막아 줄까요?
 
-094. WEN: No. They'd say, "She only became a citizen for the lawsuit," and people who want to suspect you will always find a reason.
+094. WEN: No. They'd say, "She only became a citizen for the lawsuit." People who want to suspect you will always find a reason.
     웬: 아니요. '소송 때문에 시민권을 딴 것뿐'이라고 하겠죠. 의심하고 싶은 사람은 늘 이유를 찾아요.
 
 095. SAM: Then here's my answer. Whatever you decide, citizen or not, I've got your back. If the Army calls someday and says they want us but not you, I'll tell them to call somebody else.
@@ -351,7 +351,7 @@
 112. TYLER: Aw, man, that's a shame.
     타일러: 아, 아쉽다.
 
-113. SAM: Morning, everybody. Before "What spins today," Wen wants to say something, so Wen?
+113. SAM: Morning, everybody. Before "What spins today," Wen wants to say something. Wen?
     샘: 다들 좋은 아침. '오늘은 뭐 돌려' 하기 전에 웬이 할 말이 있대요. 웬?
 
 114. WEN: Good morning. I'm not good at speeches, I'm better at firmware, so I'll keep it short, like good code.
@@ -369,13 +369,13 @@
 118. PATTY: Oh, honey.
     패티: 아이고, 얘.
 
-119. WEN: I'm not telling you this so you feel sorry for me, but because the blog told you three true facts and one big lie, and the lie is that I'm not one of you. I am, and you signed the banner, so you know.
+119. WEN: I'm not telling you this for sympathy. I'm telling you because the blog told you three true facts and one big lie, and the lie is that I'm not one of you. I am, and you signed the banner, so you know.
     웬: 불쌍히 여겨 달라고 하는 얘기가 아니에요. 블로그가 여러분한테 사실 세 개랑 큰 거짓말 하나를 말했기 때문이에요. 그 거짓말은 제가 여러분과 한편이 아니라는 거예요. 전 한편이에요. 현수막에 서명하셨으니 아시잖아요.
 
 120. DARNELL: We know, Doc, we know.
     대넬: 알아요, 박사님. 알아요.
 
-121. JAYDEN: Can I say something? My uncle read the article in the paper on Monday, Megan's article, with your dad and the phone call.
+121. JAYDEN: Can I say something? My uncle read the article in the paper on Monday, Megan's article, the one about your dad and the phone call.
     제이든: 한마디 해도 돼요? 우리 삼촌이 월요일에 신문 기사 읽었어요. 메건 기자 기사요. 박사님 아버님이랑 전화 얘기 나온 거요.
 
 122. WEN: And what did he say about it?
@@ -417,7 +417,7 @@
 134. BEN: Calloway's lawyers filed their first discovery requests this morning. They want everything about Wen: immigration records, travel records, and communications with anyone in China for ten years.
     벤: 캘러웨이 변호사들이 오늘 아침 첫 증거개시 요청을 냈어. 웬에 관한 걸 전부 달래. 이민 기록, 여행 기록, 10년 동안 중국에 있는 누구랑이든 주고받은 연락, 전부 다.
 
-135. SAM: That's the blog, just the blog in a legal costume.
+135. SAM: That's the blog. It's just the blog in a legal costume.
     샘: 그거 블로그잖아. 법의 옷만 입힌 블로그.
 
 136. BEN: That's exactly what it is. Their theory will be that if any technology moved, it moved from Ferrox to China, not from Ferrox to Calloway. It's garbage, but it's legal garbage, and we have to answer it.
@@ -429,7 +429,7 @@
 138. SAM: Wen, are you sure?
     샘: 웬, 정말요?
 
-139. WEN: Give them everything, my two pages, my boring life, and my father's tomatoes, and if they want to read it, let them read it. Nothing in there is a secret except my mother's funeral, and I just told ninety-four people.
+139. WEN: Give them everything: my two pages, my boring life, and my father's tomatoes. If they want to read it, let them read it. Nothing in there is a secret except my mother's funeral, and I just told ninety-four people.
     웬: 전부 주세요. 두 페이지, 제 지루한 인생, 아버지 토마토까지요. 읽고 싶으면 읽으라고 하세요. 거기 비밀은 하나도 없어요. 어머니 장례식 빼고요. 그것도 방금 아흔네 명한테 말했고요.
 
 140. BEN: Dr. Liu, you're going to be a terrible witness for them, and I love it. Okay, now the good news.
@@ -438,13 +438,13 @@
 141. SAM: Please, we need it.
     샘: 제발. 그게 필요해.
 
-142. BEN: The ITC voted, and they're officially opening an investigation, Ferrox versus Calloway, which has a number now, so it's real.
+142. BEN: The ITC voted, and they're officially opening an investigation, Ferrox versus Calloway. It has a case number now, so it's real.
     벤: ITC가 표결했어. 공식적으로 조사를 개시한대. 페록스 대 캘러웨이. 사건 번호도 생겼어. 진짜야.
 
 143. SAM: It's real! Earl, the ITC voted to open the case.
     샘: 진짜다! 얼, ITC가 사건 개시하기로 표결했대요.
 
-144. EARL: Is that good. It sounds like a lot of paperwork?
+144. EARL: Is that good? It sounds like a lot of paperwork.
     얼: 그게 좋은 거냐? 서류만 잔뜩 늘어날 것 같은데.
 
 145. BEN: Tell Earl it's very good, and tell him the judge has set a target date about eighteen months from now. The clock starts today.

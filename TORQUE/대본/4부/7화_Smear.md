@@ -15,13 +15,13 @@
 
 ## 대본
 
-001. EARL: Morning, everybody, so gather around.
+001. EARL: Morning, everybody. Come on and gather around.
     얼: 좋은 아침. 다들 모여.
 
 002. SAM: Morning, everybody. Okay, what spins today?
     샘: 다들 좋은 아침. 자, 오늘은 뭐 돌려?
 
-003. EARL: Five hundred Atlas seat motors, three hundred for Haverford, and batch two of Nina's hubs, and that's the list.
+003. EARL: Five hundred Atlas seat motors, three hundred for Haverford, and batch two of Nina's hubs. That's the list.
     얼: 아틀라스 시트 모터 500개, 해버퍼드 300개, 니나 허브 2차 물량. 그게 목록이야.
 
 004. SAM: Good. Wen, is the version five update for the Haverford motors ready?
@@ -30,7 +30,7 @@
 005. WEN: It's ready. Testing finished last night.
     웬: 준비됐어요. 어젯밤에 테스트 끝났어요.
 
-006. SAM: Great, so anything else, Tyler, since you usually have something?
+006. SAM: Great. Anything else? Tyler, you usually have something.
     샘: 좋아요. 다른 건? 타일러, 너 보통 뭐 하나씩 있잖아.
 
 007. TYLER: Nope, nothing, it's all good.
@@ -63,8 +63,8 @@
 016. TYLER: Sam, you haven't seen it? It went up Wednesday night, and somebody posted it in the parking lot group. Now it's everywhere, on industry forums and a couple of news sites.
     타일러: 샘, 못 봤어요? 수요일 밤에 올라왔어요. 누가 주차장 단톡방에 올렸고, 지금은 어디에나 있어요. 업계 포럼이랑 뉴스 사이트 몇 군데까지요.
 
-017. SAM: I was in a detention center in Georgia until Wednesday and then on the phone with Korea all night, so show me.
-    샘: 난 수요일까지 조지아 구금 시설에 있었고, 그 뒤엔 밤새 한국이랑 통화했어. 보여 줘.
+017. SAM: I was at a detention center in Georgia until Wednesday and then on the phone with Korea all night, so show me.
+    샘: 난 수요일까지 조지아 구금 시설에 가 있었고, 그 뒤엔 밤새 한국이랑 통화했어. 보여 줘.
 
 018. TYLER: Okay, the site is called "Industrial Integrity Watch," and the headline is, "Who's Really Behind America's Rare-Earth-Free Motor?"
     타일러: 네. 사이트 이름은 '산업 청렴성 감시'고, 제목은 '미국의 희토류 프리 모터 뒤에는 진짜 누가 있나?'예요.
@@ -87,13 +87,13 @@
 024. GLORIA: That's enough, Tyler, thank you.
     글로리아: 그만하면 됐어, 타일러.
 
-025. SAM: Who wrote it, and is there a name anywhere on the page?
+025. SAM: Who wrote it? Is there a name anywhere on the page?
     샘: 누가 썼어? 어디 이름이라도 있어?
 
 026. TYLER: Nobody. It's anonymous, with no name anywhere, and the site was created three weeks ago with four articles, all about us.
     타일러: 아무도요. 익명이에요. 이름이 어디에도 없어요. 사이트는 3주 전에 만들어졌고, 글이 네 개인데 전부 우리 얘기예요.
 
-027. SAM: Three weeks ago, which was the week we filed.
+027. SAM: Three weeks ago. That was the week we filed.
     샘: 3주 전이면 우리가 제소한 주네.
 
 028. DARNELL: Sam, can I say something? I'm not saying I believe it, but my buddy from the Army sent it to me and asked if I'm okay working at "the Chinese company."
@@ -123,7 +123,7 @@
 036. SAM: Right, there's some good news. The charter flight from Atlanta landed in Korea this morning, so Mr. Oh, Jihoon, and the other seven are home with their families. They got the cards, and Jayden, Mr. Oh kept yours.
     샘: 맞다, 좋은 소식이 있어요. 애틀랜타에서 출발한 전세기가 오늘 아침 한국에 도착했어요. 오 기사님, 지훈 씨, 나머지 일곱 명이 가족 품으로 돌아갔어요. 카드도 받았고요. 제이든, 오 기사님이 네 카드는 간직하셨대.
 
-037. JAYDEN: He did, he kept mine, when I wrote it really fast?
+037. JAYDEN: He really kept mine? I wrote it really fast.
     제이든: 정말요? 제 걸 간직하셨어요? 엄청 급하게 썼는데.
 
 038. SAM: He said, "Young man, good handwriting," which is a big compliment from Mr. Oh.
@@ -132,8 +132,8 @@
 039. PATTY: And what about Minjun?
     패티: 민준 씨는요?
 
-040. SAM: Minjun's still in Savannah, released, but he has to leave by the twenty-second, and I'll tell you more later. Okay, let's see if it spins.
-    샘: 민준은 아직 서배너에 있어요. 풀려났는데 22일까지 출국해야 해요. 자세한 건 나중에 얘기할게요. 자, 일단 돌려 보자.
+040. SAM: Minjun's been released and he's still in Savannah, but he has to leave by the twenty-second. I'll tell you more later. Okay, let's see if it spins.
+    샘: 민준은 풀려났고 아직 서배너에 있어요. 근데 22일까지 출국해야 해요. 자세한 건 나중에 얘기할게요. 자, 일단 돌려 보자.
 
 041. SAM: Wen, can I come in?
     샘: 웬, 들어가도 돼요?
@@ -141,7 +141,7 @@
 042. WEN: It's your building, Sam.
     웬: 샘 건물이잖아요.
 
-043. SAM: It's your lab, though, so how bad is it? I don't mean the blog, I mean you.
+043. SAM: It's your lab, though. How bad is it? I don't mean the blog, I mean you.
     샘: 그래도 웬 실험실이죠. 얼마나 안 좋아요? 블로그 말고, 웬 말이에요.
 
 044. WEN: Look at my phone. There are sixty-three messages since Wednesday, mostly from numbers I don't know.
@@ -165,7 +165,7 @@
 050. WEN: The police will say it's just a picture of a car.
     웬: 경찰은 그냥 차 사진이라고 할 거예요.
 
-051. SAM: Then they'll say it, and it'll be on record. Ben says everything goes on record. And I'm getting a camera at the fence, and Earl is going to walk you to your car.
+051. SAM: Then let them say it, and it'll be on the record. Ben says everything goes on the record. And I'm getting a camera at the fence, and Earl is going to walk you to your car.
     샘: 그럼 그렇게 말하라고 하죠. 그래도 기록에 남아요. 벤이 모든 건 기록에 남긴다고 했잖아요. 그리고 울타리에 카메라 달고, 얼이 차까지 같이 걸어갈 거예요.
 
 052. WEN: I don't need a bodyguard, Sam.
@@ -186,13 +186,13 @@
 057. SAM: And they make it sound like he's a spy chief.
     샘: 근데 그걸 무슨 스파이 두목처럼 써 놨네요.
 
-058. WEN: That's the trick, Sam. Every sentence is true, my birthplace, my father, my trips, but they put the true things next to each other so you see something false. It's called guilt by association.
+058. WEN: That's the trick, Sam. Every sentence is true: my birthplace, my father, my trips. But they put the true things next to each other so you see something false. It's called guilt by association.
     웬: 그게 수법이에요, 샘. 문장 하나하나는 다 사실이에요. 출생지, 아버지, 여행. 근데 사실들을 나란히 놓아서 거짓을 보게 만드는 거죠. 그걸 연좌의 오류라고 해요.
 
 059. SAM: Guilt by association, you said?
     샘: 연좌의 오류라고요?
 
-060. WEN: In plain English, you're guilty because of who you're connected to, not because of anything you did. In China, during the Cultural Revolution, my grandfather was punished because his brother owned a shop, and I didn't think I'd see it here.
+060. WEN: In plain English, you're guilty because of who you're connected to, not because of anything you did. In China, during the Cultural Revolution, my grandfather was punished because his brother owned a shop. I didn't think I'd see it here.
     웬: 쉬운 말로, 내가 한 일 때문이 아니라 누구랑 연결돼 있느냐 때문에 유죄가 되는 거예요. 중국 문화대혁명 때 우리 할아버지는 형님이 가게를 했다는 이유로 처벌받으셨어요. 여기서 그걸 보게 될 줄은 몰랐어요.
 
 061. SAM: Wen, I'm so sorry.
@@ -252,7 +252,7 @@
 079. WEN: Tyler is right, and I would ask those questions too. If I were Atlas, I would want to know.
     웬: 타일러 말이 맞아요. 저라도 그 질문 할 거예요. 제가 아틀라스라면 알고 싶을 테니까요.
 
-080. GLORIA: Then we answer every question honestly and completely, and Wen already wrote her list for Ben, didn't you?
+080. GLORIA: Then we answer every question honestly and completely. Wen, you already wrote your list for Ben, didn't you?
     글로리아: 그럼 모든 질문에 정직하게, 빠짐없이 답하자. 웬, 벤한테 줄 목록 벌써 썼지?
 
 081. WEN: Every trip, every person, and every bank account, in two pages. My life is very boring on paper.
@@ -273,7 +273,7 @@
 086. MEGAN: You called me, which is a first. Usually CEOs run from me.
     메건: 저한테 전화를 다 하시고, 처음이네요. 보통 CEO들은 절 피해 다니거든요.
 
-087. SAM: I'm not a usual CEO, and thanks for coming down from Columbus.
+087. SAM: I'm not a typical CEO, and thanks for coming down from Columbus.
     샘: 전 보통 CEO가 아니라서요. 콜럼버스에서 와 줘서 고마워요.
 
 088. MEGAN: I was coming anyway. Let's set the rules. This is on the record, which means everything you say, I can print. If you want something off the record, you say so first, not after.
@@ -285,13 +285,13 @@
 090. MEGAN: First question. The blog says your CTO's father is a member of the Communist Party. Is that true?
     메건: 첫 질문이요. 블로그에 따르면 CTO의 아버지가 공산당원이라는데, 사실입니까?
 
-091. SAM: Yes. He joined in 1979, as a twenty-four-year-old schoolteacher. His principal told him to, and he's seventy now and retired, and he tutors neighborhood kids in physics and grows tomatoes.
+091. SAM: Yes. He joined in 1979, as a twenty-four-year-old schoolteacher, because his principal told him to. He's seventy now and retired, and he tutors neighborhood kids in physics and grows tomatoes.
     샘: 네. 1979년에 스물네 살 교사였을 때 교장이 시켜서 입당했습니다. 지금은 일흔이고 은퇴하셨어요. 동네 아이들한테 물리를 가르치고 토마토를 키우십니다.
 
 092. MEGAN: So you're confirming it, on the record.
     메건: 그럼 공식적으로 확인해 주시는 거네요.
 
-093. SAM: I'm confirming the truth. There are tens of millions of Party members in China, Megan, teachers, nurses, and factory managers. If that's the test, half the people who make our phones fail it.
+093. SAM: I'm confirming the truth. There are tens of millions of Party members in China, Megan: teachers, nurses, and factory managers. If that's the test, half the people who make our phones fail it.
     샘: 사실을 확인하는 겁니다. 중국엔 당원이 수천만 명이에요, 메건. 교사, 간호사, 공장 관리자. 그게 기준이면 우리 휴대폰 만드는 사람 절반이 탈락이에요.
 
 094. MEGAN: Some people would say that's exactly the problem.
@@ -303,7 +303,7 @@
 096. MEGAN: Second question. Does Dr. Liu have access to everything at Ferrox?
     메건: 두 번째 질문이요. 리우 박사가 페록스의 모든 것에 접근할 수 있나요?
 
-097. SAM: She wrote everything at Ferrox, so that's like asking if the author has access to the book.
+097. SAM: She wrote everything at Ferrox, so that's like asking if the author has access to her own book.
     샘: 페록스의 모든 걸 웬이 썼어요. 그건 작가가 자기 책에 접근할 수 있냐고 묻는 거랑 같아요.
 
 098. MEGAN: That's a good line, and you practiced it.
@@ -327,7 +327,7 @@
 104. MEGAN: Okay, we're off the record now, so can I tell you something?
     메건: 좋아요. 이제 비공식이에요. 말씀드릴 게 있는데요.
 
-105. SAM: Off the record, so go ahead, I'm listening.
+105. SAM: Off the record, then. Go ahead, I'm listening.
     샘: 비공식이요. 말해요, 듣고 있어요.
 
 106. MEGAN: I looked up who registered "Industrial Integrity Watch," and it's hidden behind a privacy service, but the site uses the same web designer as a public relations firm in Washington, the same firm that called me in August.
@@ -336,7 +336,7 @@
 107. SAM: And who hired the firm?
     샘: 그 회사는 누가 고용했는데요?
 
-108. MEGAN: That, I don't know. PR firms don't publish their clients, and I have a guess, but guesses don't go in my paper.
+108. MEGAN: That, I don't know. PR firms don't publish their clients. I have a guess, but guesses don't go in my paper.
     메건: 그건 몰라요. 홍보 회사는 고객을 공개 안 하거든요. 짐작은 가지만, 짐작은 기사에 안 들어가요.
 
 109. SAM: Could Ben find out in discovery?
@@ -363,7 +363,7 @@
 116. WEN: I'm doing badly. Someone took a photo of my car. Someone called my father's number in Shenzhen from an American phone and hung up. I'm sleeping three hours, and those are the facts.
     웬: 안 좋아요. 누가 제 차 사진을 찍었고, 누가 미국 번호로 선전에 계신 아버지한테 전화했다가 끊었어요. 전 세 시간 자요. 그게 사실이에요.
 
-117. MEGAN: Your father, someone called your father?
+117. MEGAN: Your father? Someone called your father?
     메건: 아버님이요? 누가 아버님한테 전화를 했다고요?
 
 118. WEN: Yesterday. He thought it was me, and he said, "Wen, are you in trouble?" I said no, and that was the first time I've lied to him in ten years.
@@ -381,10 +381,10 @@
 122. WEN: Earl, I told Sam I don't need a bodyguard.
     웬: 얼, 샘한테 경호원 필요 없다고 했어요.
 
-123. EARL: I'm not a bodyguard, I'm a witness. Sam said so, so come on.
+123. EARL: I'm not a bodyguard, I'm a witness. Sam said so himself, so come on.
     얼: 난 경호원 아니야, 증인이야. 샘이 그랬잖아. 어서 와.
 
-124. WEN: Why is everyone standing by Betsy, when second shift should be working?
+124. WEN: Why is everyone standing by Betsy? Second shift should be working.
     웬: 왜 다들 베치 옆에 서 있어요? 2교대는 일하고 있어야 하잖아요.
 
 125. PATTY: We are working. We worked on this during lunch, both shifts. Darnell, unroll it.
@@ -411,7 +411,7 @@
 132. JAYDEN: I signed it too, and my uncle doesn't have to know.
     제이든: 저도 서명했어요. 삼촌은 몰라도 돼요.
 
-133. DARNELL: My Army buddy texted again, and I told him, "I work at the American company that doesn't need Chinese magnets. Of her."
+133. DARNELL: My Army buddy texted again, and I told him, "I work at the American company that doesn't need Chinese magnets, because of her."
     대넬: 군대 동기가 또 문자 했길래 말했어요. '난 중국 자석이 필요 없는 미국 회사에서 일해. 저 사람 덕분에.'
 
 134. PATTY: And I took the printout from my church group and wrote on the back, "This is my friend, she's a good person, come meet her," and I put it back on the table.
@@ -441,7 +441,7 @@
 142. WEN: They said something anyway, so perfect and quiet doesn't work.
     웬: 그런데도 말을 했죠. 그러니까 완벽하고 조용한 건 안 통하는 거예요.
 
-143. SAM: Wen, Megan's article comes out Monday with your words in it, so are you sure about that?
+143. SAM: Wen, Megan's article comes out Monday with your words in it. Are you sure about that?
     샘: 웬, 메건 기사가 월요일에 나와요. 웬이 한 말이 들어가고요. 괜찮겠어요?
 
 144. WEN: I'm sure. And Sam, I want to tell you something, but not here in the lab, somewhere with pie.
@@ -456,7 +456,7 @@
 147. SAM: I know you make terrible coffee.
     샘: 커피 형편없이 타는 건 알죠.
 
-148. WEN: That's the first thing you'll learn is wrong. My coffee is excellent, and your coffee machine is the problem.
+148. WEN: That's the first thing you'll find out you were wrong about. My coffee is excellent, and your coffee machine is the problem.
     웬: 그게 틀렸다는 걸 제일 먼저 알게 되실 거예요. 제 커피는 훌륭해요. 문제는 샘 커피 머신이에요.
 
 149. EARL: She's right about that. The machine honks like a goose.

@@ -54,7 +54,7 @@
 013. LILY: Dad, please don't do the speech before the result. That's bad luck, like saying "good game" before the game.
     릴리: 아빠, 결과 나오기 전에 연설하지 마. 경기 전에 "좋은 경기였어" 하는 거랑 같아서 재수 없어.
 
-014. SAM: Okay, no speech, so the speech is canceled.
+014. SAM: Okay, no speech. Consider the speech canceled.
     샘: 알았어, 연설 없음. 연설 취소.
 
 015. ERIN: It's six fifty-eight, everybody.
@@ -69,7 +69,7 @@
 018. LILY: She told me my essay was the best one she'd read this year. Then she gave me an A-minus.
     릴리: 내 에세이가 올해 읽은 것 중에 최고래. 그러고 A마이너스 줬어.
 
-019. SAM: What essay, when you never told me there was an essay?
+019. SAM: What essay? You never told me there was an essay.
     샘: 무슨 에세이? 에세이 있다는 말 한 번도 안 했잖아.
 
 020. LILY: My personal essay for Purdue, which you never asked to read.
@@ -78,8 +78,8 @@
 021. SAM: I didn't know you wanted me to. I thought college essays were private, like a diary, but with a word limit.
     샘: 네가 원하는 줄 몰랐지. 대학 에세이는 비밀인 줄 알았어. 일기 같은 건데 글자 수 제한이 있는 거.
 
-022. LILY: I didn't want you to, which is why I didn't tell you, but it's seven, oh my God, it's seven.
-    릴리: 원하지 않았어. 그래서 말 안 한 거야. 근데 일곱 시다, 맙소사, 일곱 시야.
+022. LILY: I didn't want you to, which is why I didn't tell you. But it's seven! Oh my God, it's seven!
+    릴리: 원하지 않았어. 그래서 말 안 한 거야. 근데 일곱 시다, 맙소사, 일곱 시야!
 
 023. STAN: Go ahead and click it, sweetheart.
     스탠: 어서 눌러, 아가.
@@ -90,8 +90,8 @@
 025. ERIN: It's your letter, honey, so you click it.
     에린: 네 편지잖아, 얘. 네가 눌러.
 
-026. LILY: Okay, okay, one, two. There's confetti, so why is there confetti?
-    릴리: 알았어, 알았어. 하나, 둘. 종이 꽃가루가 나와. 왜 꽃가루가 나와?
+026. LILY: Okay, okay, one, two. Wait, why is there confetti all over the screen?
+    릴리: 알았어, 알았어. 하나, 둘. 잠깐, 화면에 왜 꽃가루가 막 날려?
 
 027. SAM: Read it, and tell us what it says!
     샘: 읽어 봐! 뭐라고 써 있어?
@@ -108,8 +108,8 @@
 031. SAM: You told the mailman? Dad, you don't even like the mailman.
     샘: 집배원한테 말씀하셨다고요? 아버지, 집배원 좋아하지도 않으시잖아요.
 
-032. STAN: I did last week, when I said my granddaughter is going to be an engineer like her father, and he said, "Get a hobby."
-    스탠: 지난주에 우리 손녀가 지 아비처럼 엔지니어가 될 거라고 했더니 "취미 좀 가지세요" 하더라.
+032. STAN: I told him last week. I said my granddaughter is going to be an engineer like her father, and he said, "Get a hobby."
+    스탠: 지난주에 말했지. 우리 손녀가 지 아비처럼 엔지니어가 될 거라고 했더니 "취미 좀 가지세요" 하더라.
 
 033. LILY: Was it the same mailman as before?
     릴리: 옛날 그 집배원이랑 같은 사람이야?
@@ -117,7 +117,7 @@
 034. STAN: It was a different mailman with the same advice.
     스탠: 다른 집배원인데 충고는 같더라.
 
-035. SAM: Lil, I'm so proud of you, so can I do the speech now?
+035. SAM: Lil, I'm so proud of you. Can I do the speech now?
     샘: 릴, 너무 자랑스럽다. 이제 연설해도 돼?
 
 036. LILY: You can do the speech now, as long as you keep it short.
@@ -132,7 +132,7 @@
 039. LILY: I'm over the moon, I'm actually over the moon. I have to text Priya, because she got into Michigan this morning.
     릴리: 날아갈 것 같아. 진짜 하늘을 나는 기분이야. 프리야한테 문자해야 해. 걔는 오늘 아침에 미시간 붙었어.
 
-040. STAN: Over the moon is good, so now let's eat the apple pie Erin made.
+040. STAN: Over the moon is good. Now let's eat the apple pie Erin made.
     스탠: 하늘을 난다니 좋다. 이제 에린이 만든 사과 파이 먹자.
 
 041. ERIN: Okay, now comes the part nobody likes. Lily, sit, and Sam, sit. Dad, you can stay, but you're not allowed to offer anybody money.
@@ -141,7 +141,7 @@
 042. STAN: I wasn't going to.
     스탠: 안 하려고 했다.
 
-043. ERIN: You were, I saw your hand on your wallet.
+043. ERIN: You were. I saw your hand on your wallet.
     에린: 하려고 하셨잖아요. 지갑에 손 올리셨어요.
 
 044. LILY: Is this the money talk?
@@ -174,13 +174,13 @@
 053. LILY: Mom.
     릴리: 엄마.
 
-054. ERIN: I'm just saying the numbers, honey, not the answer, so okay, second number: what do we have?
+054. ERIN: I'm just saying the numbers, honey, not the answer. Okay, second number: what do we have?
     에린: 숫자만 말하는 거야, 얘. 답을 말하는 게 아니라. 좋아, 두 번째 숫자. 우리한테 뭐가 있지?
 
 055. SAM: We have the college fund, the five twenty-nine.
     샘: 대학 자금, 529 플랜이 있지.
 
-056. ERIN: I started it the week Lily was born with fifty dollars a month, then a hundred when I got the night differential, and it's sixty-one thousand dollars today.
+056. ERIN: I started it the week Lily was born, with fifty dollars a month, then a hundred when I got the night differential. It's sixty-one thousand dollars today.
     에린: 릴리 태어난 주에 한 달 50달러로 시작해서, 야간 수당 받고부턴 100달러씩 넣었어. 오늘 기준으로 6만 1천 달러야.
 
 057. LILY: Sixty-one thousand, Mom? I had no idea about that.
@@ -195,10 +195,10 @@
 060. ERIN: You never look at the fridge calendar either, Sam, where I put a note every year: "College fund, check."
     에린: 냉장고 달력도 안 보잖아, 샘. 매년 거기 메모해 놨어. "대학 자금, 확인."
 
-061. LILY: There's a scholarship too, so look: "Merit scholarship, twelve thousand dollars per year, renewable for four years with a three point oh."
+061. LILY: There's a scholarship too. Look: "Merit scholarship, twelve thousand dollars per year, renewable for four years with a three point oh."
     릴리: 장학금도 있어, 봐. "성적 장학금, 연 1만 2천 달러, 평점 3.0 유지 시 4년간 갱신."
 
-062. ERIN: Twelve thousand a year, Lily, that's amazing!
+062. ERIN: Twelve thousand a year? Lily, that's amazing!
     에린: 1년에 1만 2천? 릴리, 대단하다!
 
 063. STAN: That's my girl, right there.
@@ -228,7 +228,7 @@
 071. SAM: I don't want her starting life with loans. I started Ferrox with a credit card and a used dynamometer, and I still remember how heavy that felt every single morning.
     샘: 얘가 대출 끼고 인생 시작하는 거 싫어. 난 신용카드랑 중고 다이너모미터로 페록스를 시작했는데, 그게 매일 아침 얼마나 무거웠는지 아직도 기억해.
 
-072. LILY: Dad, everybody starts with loans, like Priya's whole family, so it's normal.
+072. LILY: Dad, everybody starts with loans. Priya's whole family has them, and it's normal.
     릴리: 아빠, 다들 대출로 시작해. 프리야네 가족도 다 대출 있어. 정상이야.
 
 073. SAM: We can cover the rest. I'll talk to Doug at the bank. We could add to the line of credit on the house.
@@ -276,23 +276,23 @@
 087. GLORIA: Lily! Oh, baby, congratulations, put her on! No, wait, you called me for money, I can hear it in your voice. What's the question?
     글로리아: 릴리! 아이고, 축하해! 바꿔 줘. 아니, 잠깐, 너 돈 때문에 전화했지. 목소리에서 들려. 질문이 뭐야?
 
-088. SAM: It's about my salary, and whether I can take a raise this year that's enough to help with eighteen thousand a year.
+088. SAM: It's about my salary. Can I take a raise this year that's big enough to cover eighteen thousand a year?
     샘: 제 월급이요. 올해 1년에 1만 8천 보탤 만큼 인상받아도 돼요?
 
 089. GLORIA: Sam, you've paid yourself less than Earl for nine years. So yes, you can take a raise, not because you need it but because you've earned it. And because I'll sleep better.
     글로리아: 샘, 넌 9년 동안 얼보다 월급을 적게 받았어. 그러니까 올려도 돼. 필요해서가 아니라 받을 자격이 있으니까. 그리고 내가 잠을 더 잘 잘 거니까.
 
-090. ERIN: Gloria, thank you. And Sam, no house, so promise me.
-    에린: 글로리아, 고마워요. 그리고 샘, 집은 안 돼. 약속해.
+090. ERIN: Gloria, thank you. And Sam, promise me: no house.
+    에린: 글로리아, 고마워요. 그리고 샘, 약속해. 집은 안 돼.
 
-091. SAM: I promise there'll be no house, so Lily, can I read your essay now?
+091. SAM: I promise, no house. Lily, can I read your essay now?
     샘: 약속해, 집은 안 걸어. 릴리, 이제 에세이 읽어도 돼?
 
 092. LILY: No, I'm going to bed. Mom has a copy, so you can read it after I'm upstairs. I don't want to see your face.
     릴리: 안 돼, 나 잘 거야. 엄마한테 한 부 있으니까 내가 위층 올라간 다음에 읽어. 아빠 얼굴 보기 싫어.
 
-093. STAN: I'll read it too, since I'm staying on the couch while it's still raining.
-    스탠: 나도 읽을 거다. 아직 비 오니까 소파에서 잘 거야.
+093. STAN: I'll read it too. I'm staying on the couch until the rain stops.
+    스탠: 나도 읽을 거다. 비 그칠 때까지 소파에 있을 거니까.
 
 094. ERIN: Here it is, three pages with Mrs. Patterson's red pen still on it.
     에린: 여기 있어. 패터슨 선생님 빨간 펜 자국이 아직 있는 세 장.
@@ -306,7 +306,7 @@
 097. SAM: "I learned to walk at a factory. My father says I held on to the steel frame of a machine called Old Betsy and took my first steps toward a box of motors."
     샘: "나는 공장에서 걸음마를 배웠다. 아빠 말로는 내가 올드 베치라는 기계의 강철 프레임을 붙잡고 모터 상자를 향해 첫걸음을 뗐다고 한다."
 
-098. STAN: That's true, because Earl saw it with his own eyes. He still tells it at Lou's.
+098. STAN: That's true. Earl saw it with his own eyes. He still tells it at Lou's.
     스탠: 그거 사실이야. 얼이 제 눈으로 봤는데, 아직도 루네 식당에서 그 얘기 해.
 
 099. SAM: "My father is not home a lot. He missed my robot semifinal because he was in Findlay. He was late to my award ceremony because he was in Chicago."
@@ -345,7 +345,7 @@
 110. ERIN: She wrote that in November, before Iowa and before the open port.
     에린: 이거 아이오와 전, 열린 포트 전인 11월에 쓴 거야.
 
-111. SAM: In November, she wrote "someone can fix it" in November?
+111. SAM: She wrote "someone can fix it" in November?
     샘: 11월에? "누군가 고칠 수 있다"를 11월에 썼다고?
 
 112. ERIN: She got it from you. She got it from watching you before you even said it out loud.
@@ -384,8 +384,8 @@
 123. STAN: Your mother never could keep a secret. She told the whole church I cried at your graduation, but I didn't cry. I just had something in my eye for about an hour.
     스탠: 네 엄마는 비밀을 못 지켰지. 네 졸업식 때 내가 울었다고 교회 사람들한테 다 말했어. 난 안 울었다. 눈에 뭐가 들어가서 한 시간쯤 그랬던 거지.
 
-124. ERIN: It runs in the family. Lily kept this one from you for five months.
-    에린: 집안 내력이에요. 릴리는 이걸 다섯 달 동안 당신한테 숨겼잖아.
+124. ERIN: It runs in the family. Lily kept this one from Sam for five months.
+    에린: 집안 내력이에요. 릴리는 이걸 다섯 달 동안 샘한테 숨겼잖아요.
 
 125. STAN: That's the Kowalski half. The Kowalski men keep secrets, and the women just make you read them out loud.
     스탠: 그건 코왈스키 쪽 피야. 코왈스키 남자들은 비밀을 지키고, 여자들은 그걸 소리 내서 읽게 만들지.
@@ -393,31 +393,31 @@
 126. LILY: Dad, you're still up at two in the morning?
     릴리: 아빠? 새벽 두 시인데 아직 안 잤어?
 
-127. SAM: I couldn't sleep, because your grandpa snores like a diesel engine.
+127. SAM: I couldn't sleep. Your grandpa snores like a diesel engine.
     샘: 잠이 안 와서. 할아버지가 디젤 엔진처럼 코를 고셔.
 
 128. LILY: So you finally read it, didn't you?
     릴리: 결국 읽었구나, 그치?
 
-129. SAM: I read it twice, and once out loud for Grandpa.
+129. SAM: I read it twice, once out loud for Grandpa.
     샘: 두 번 읽었어. 한 번은 할아버지 위해서 소리 내서.
 
 130. LILY: Was it okay? Mrs. Patterson said the ending was unfair to you.
     릴리: 괜찮았어? 패터슨 선생님은 결말이 불공평하대.
 
-131. SAM: The ending was fair, because I'm not home enough. You're right.
+131. SAM: The ending was fair. I'm not home enough, and you're right about that.
     샘: 결말은 공평했어. 나 집에 충분히 안 있잖아. 네 말이 맞아.
 
 132. LILY: But you're getting better, and I wrote that too.
     릴리: 근데 나아지고 있잖아. 그것도 썼어.
 
-133. SAM: You did, and Mrs. Patterson gave you an A-minus for it, but Lil, why can't you sleep?
+133. SAM: You did, and Mrs. Patterson gave you an A-minus for it. But Lil, why can't you sleep?
     샘: 그랬지. 그리고 패터슨 선생님이 A마이너스 줬고. 근데 릴, 넌 왜 못 자?
 
-134. LILY: Because I'm happy and I'm scared, both, since West Lafayette is three hours away and I've never lived anywhere but here.
+134. LILY: Because I'm happy and scared at the same time. West Lafayette is three hours away, and I've never lived anywhere but here.
     릴리: 행복하면서 무서워서, 둘 다. 웨스트라피엣은 세 시간 거리인데, 여기 말고 다른 데서 살아 본 적이 없잖아.
 
-135. SAM: Three hours is nothing, when I drove nine hours to Iowa last month.
+135. SAM: Three hours is nothing. I drove nine hours to Iowa last month.
     샘: 세 시간은 아무것도 아니야. 지난달엔 아이오와까지 아홉 시간 운전했는데.
 
 136. LILY: That's what scares me. If you'll drive nine hours to Iowa for a farmer, will you drive three hours to Indiana for me?
@@ -429,7 +429,7 @@
 138. LILY: Don't quote my own essay at me, that's cheating.
     릴리: 내 에세이 나한테 인용하지 마. 반칙이야.
 
-139. SAM: Can I ask you about the line about building things that keep their promises, and what made you write that?
+139. SAM: Can I ask about the line about building things that keep their promises? What made you write that?
     샘: 약속을 지키는 물건을 만들고 싶다는 그 줄, 왜 그렇게 썼는지 물어봐도 돼?
 
 140. LILY: It was Ray, the mechanic in Brooklyn. You told me he made you promise our motors would open with normal tools, and I thought that was the coolest thing a customer ever asked for.
@@ -444,16 +444,16 @@
 143. SAM: Last week, we decided every Ferrox motor will have an open port. Anybody can read the codes and fix it. It cost us a big customer.
     샘: 지난주에 모든 페록스 모터에 열린 포트를 달기로 했어. 누구나 코드를 읽고 고칠 수 있게. 그것 때문에 큰 고객 하나를 잃었어.
 
-144. LILY: Mom told me, after Gloria told Mom, that it was twelve million dollars.
+144. LILY: Mom told me it was twelve million dollars. Gloria told her.
     릴리: 엄마가 말해 줬어. 글로리아가 엄마한테 말했대. 1,200만 달러라고.
 
 145. SAM: Does everybody in this family talk to Gloria? Is there a group chat I'm not in?
     샘: 이 집 사람들은 다 글로리아랑 얘기해? 나만 빠진 단톡방 있어?
 
-146. LILY: Everybody talks to Gloria, Dad, but was it the right call?
+146. LILY: Everybody talks to Gloria, Dad. But was it the right call?
     릴리: 다들 글로리아랑 얘기해, 아빠. 근데 옳은 결정이었어?
 
-147. SAM: I think so, but ask me in a year, and what do you think?
+147. SAM: I think so, but ask me in a year. What do you think?
     샘: 그런 것 같아. 1년 뒤에 물어봐. 넌 어떻게 생각해?
 
 148. LILY: I think I want to build things people can fix, like you, so I'm going to say yes to Purdue tomorrow, before May first.
@@ -462,7 +462,7 @@
 149. SAM: Tomorrow is good. And Lil, there's an email on my phone from a woman in Michigan who builds electric tractors, and she says the mud is perfect. Do you want to see a prototype someday?
     샘: 내일, 좋아. 그리고 릴, 미시간에서 전기 트랙터 만드는 사람한테서 진흙이 완벽하다는 이메일이 왔어. 언젠가 시제품 보러 갈래?
 
-150. LILY: Dad, go to bed, and you can tell me about the tractor at dinner, when you're there.
+150. LILY: Dad, go to bed. You can tell me about the tractor at dinner, when you're there.
     릴리: 아빠, 가서 자. 트랙터 얘기는 저녁 먹을 때 해 줘. 아빠가 있을 때.
 
 ---

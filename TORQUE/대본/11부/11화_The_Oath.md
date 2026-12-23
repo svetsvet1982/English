@@ -16,7 +16,7 @@
 ## 대본
 
 001. LILY: There are seventy-three chairs. I counted, and the program says there are forty-one countries.
-    릴리: 의자가 일흔세 개예요, 세어 봤어요. 그리고 프로그램에 마흔한 개 나라라고 써 있어요.
+    릴리: 의자가 일흔세 개예요, 세어 봤어요. 그리고 프로그램에 마흔한 개 나라라고 쓰여 있어요.
 
 002. ERIN: You count everything now, and Wen did that to you.
     에린: 너 이제 뭐든 다 세는구나. 웬이 그렇게 만들었네.
@@ -27,8 +27,8 @@
 004. STAN: Is that the building, the one with the Wright brothers' airplane?
     스탠: 저 건물이냐? 라이트 형제 비행기 있는 데?
 
-005. SAM: It's the 1905 Flyer, the real one, which they fixed up in the forties, and Orville helped before he died.
-    샘: 진짜 1905년 플라이어예요. 40년대에 복원했는데, 오빌이 죽기 전에 도왔어요.
+005. SAM: It's the 1905 Flyer, the real one. They restored it in the forties, and Orville helped before he died.
+    샘: 진짜 1905년 플라이어예요. 40년대에 복원했는데, 오빌이 세상 뜨기 전에 직접 도왔대요.
 
 006. STAN: Two bike mechanics from Dayton taught the world to fly, and now a girl from Shenzhen becomes an American next to their airplane. I'd like to see somebody write a better memo than that.
     스탠: 데이턴의 자전거 정비공 둘이 세상에 나는 법을 가르쳤는데, 이제 선전에서 온 아가씨가 그 사람들 비행기 옆에서 미국인이 된다. 그보다 나은 메모 쓸 사람 있으면 보고 싶다.
@@ -84,7 +84,7 @@
 023. JUDGE: Good morning, everyone, and please be seated. My name is Harriet Okonkwo, and I'm a United States magistrate judge for the Southern District of Ohio. Happy Fourth of July.
     판사: 좋은 아침입니다, 여러분, 앉으십시오. 저는 오하이오 남부 지방법원 연방 치안판사 해리엇 오콩코입니다. 독립기념일을 축하합니다.
 
-024. JUDGE: Today is a naturalization ceremony. In plain English, it's the day the law catches up with what your hearts decided a long time ago, and some of you have waited two years, while some have waited twenty.
+024. JUDGE: Today is a naturalization ceremony. In plain English, it's the day the law catches up with what your hearts decided a long time ago. Some of you have waited two years, and some have waited twenty.
     판사: 오늘은 귀화 선서식입니다. 쉬운 말로 하면, 여러분의 마음이 오래전에 정한 것을 법이 따라잡는 날입니다. 어떤 분은 2년을, 어떤 분은 20년을 기다렸습니다.
 
 025. ERIN: She's good, isn't she?
@@ -144,8 +144,8 @@
 043. WEN: I know, Patty told me. Can we sit here on this bench for a minute, just you and me, before the pie?
     웬: 알아요, 패티가 말해 줬어요. 파이 먹기 전에 이 벤치에 대표님이랑 저만 잠깐 앉아도 돼요?
 
-044. SAM: Of course, since everybody else is fighting over Darnell's cooler.
-    샘: 물론이죠, 다른 사람들은 대넬 아이스박스 놓고 싸우고 있으니까요.
+044. SAM: Of course. Everybody else is fighting over Darnell's cooler anyway.
+    샘: 물론이죠, 어차피 다른 사람들은 대넬 아이스박스 놓고 싸우고 있으니까요.
 
 045. WEN: I gave them my green card, and the officer put it in a plastic box with seventy-two others. That card was in my wallet for twelve years, and it was the only thing in my wallet I never lost.
     웬: 영주권 카드를 냈는데, 담당관이 다른 일흔두 장이랑 같이 플라스틱 상자에 넣더라고요. 그 카드가 12년 동안 제 지갑에 있었는데, 지갑에서 한 번도 안 잃어버린 건 그거 하나였어요.
@@ -166,7 +166,7 @@
     샘: 그 동료가 민준이었어요?
 
 051. WEN: Min-jun came in 2010, and he broke four samples in his first month but told me three. He still thinks I don't know about the fourth.
-    웬: 민준은 2010년에 왔는데, 첫 달에 샘플 네 개를 깨뜨리고 저한텐 세 개라고 했어요. 네 번째는 제가 모르는 줄 아직도 알아요.
+    웬: 민준은 2010년에 왔는데, 첫 달에 샘플 네 개를 깨뜨리고 저한텐 세 개라고 했어요. 네 번째는 아직도 제가 모르는 줄 알아요.
 
 052. SAM: Do you remember the first time we met?
     샘: 우리 처음 만났을 때 기억나요?
@@ -213,7 +213,7 @@
 066. SAM: She meant the motor.
     샘: 모터 말씀이셨군요.
 
-067. WEN: The motor without rare earths, which I had told her about on the phone, although she didn't understand any of it. She said, "Good. Then the factories won't need to dig up the mountains back home."
+067. WEN: The motor without rare earths. I'd told her about it on the phone, although she didn't understand any of it. She said, "Good. Then the factories won't need to dig up the mountains back home."
     웬: 희토류 없는 모터요. 전화로 말씀드린 적이 있었는데 하나도 이해 못 하셨죠. "잘됐다. 그럼 공장들이 고향 산을 안 파헤쳐도 되겠네" 하셨어요.
 
 068. SAM: She sounds like an engineer.
@@ -222,8 +222,8 @@
 069. WEN: She put tiny motors into Walkmans, thousands a day for twenty years, so she knew what was important and what could wait. She decided her funeral could wait, forever.
     웬: 어머니는 20년 동안 하루 수천 개씩 워크맨에 작은 모터를 넣으셔서, 뭐가 중요하고 뭐가 기다려도 되는지 아셨어요. 자기 장례식은 영원히 기다려도 된다고 정하셨죠.
 
-070. SAM: Why were you ashamed, when she told you to stay?
-    샘: 어머니가 남으라고 하셨는데 왜 부끄러웠어요?
+070. SAM: Why were you ashamed? She told you to stay.
+    샘: 왜 부끄러웠어요? 어머니가 남으라고 하셨잖아요.
 
 071. WEN: Because when she said it, part of me was relieved. I was afraid to go home, afraid I'd never come back, and she knew that, too. She gave me permission so I wouldn't have to choose.
     웬: 그 말을 들었을 때 제 일부가 안도했으니까요. 집에 가는 게, 다시는 못 돌아올까 봐 무서웠는데, 어머니도 그걸 아셨어요. 그래서 제가 고르지 않아도 되게 허락해 주신 거예요.
@@ -234,16 +234,16 @@
 073. WEN: Erin said the same thing in the hallway at the hospital in February, when your father was in surgery. I told her first, not Megan.
     웬: 에린도 2월에 아버님 수술하실 때 병원 복도에서 똑같이 말했어요. 메건 말고 에린한테 먼저 말했거든요.
 
-074. SAM: Erin knew, since February?
-    샘: 에린이 2월부터 알았어요?
+074. SAM: Erin's known since February?
+    샘: 에린이 2월부터 알았다고요?
 
 075. WEN: Erin knows a lot of things, Sam. She doesn't tell you, because you'd try to fix them in ten seconds.
-    웬: 에린은 많은 걸 알아요, 대표님. 근데 대표님한테 말 안 하는 건 10초 만에 고치려고 들 테니까요.
+    웬: 에린은 많은 걸 알아요, 대표님. 대표님한테 말 안 하는 건, 10초 만에 고치려고 들 테니까요.
 
 076. SAM: That's fair, that's very fair.
     샘: 맞는 말이에요, 아주 맞는 말이에요.
 
-077. WEN: Today, when I said "renounce," I wasn't renouncing her, or my father, or Shenzhen, I was renouncing a passport. Somebody in Washington thinks those are the same thing, but they aren't.
+077. WEN: Today, when I said "renounce," I wasn't renouncing her, or my father, or Shenzhen. I was renouncing a passport. Somebody in Washington thinks those are the same thing, but they aren't.
     웬: 오늘 "포기한다"고 말했을 때, 어머니도, 아버지도, 선전도 포기한 게 아니라 여권을 포기한 거예요. 워싱턴의 누군가는 그게 같은 거라고 생각하지만, 아니에요.
 
 078. SAM: And what will you tell your father?
@@ -255,8 +255,8 @@
 080. SAM: Do you want me there with you?
     샘: 내가 옆에 있을까요?
 
-081. WEN: Yes, but in the back seat, quietly. He'll want to see you. He watched the clip with Chinese subtitles somebody made, but he won't tell me who sent it to him.
-    웬: 네, 근데 뒷자리에서 조용히요, 대표님 보고 싶어 하실 테니까. 누가 만든 중국어 자막으로 그 영상 보셨는데, 누가 보내 줬는지는 말 안 하세요.
+081. WEN: Yes, but in the back seat, quietly. He'll want to see you. He watched the clip with Chinese subtitles that somebody made, but he won't tell me who sent it to him.
+    웬: 네, 근데 뒷자리에서 조용히요. 대표님 보고 싶어 하실 거예요. 누가 만든 중국어 자막으로 그 영상 보셨는데, 누가 보내 줬는지는 말 안 하세요.
 
 082. SAM: Is it dangerous for him, watching it?
     샘: 그걸 보시는 게 아버님한테 위험한 거 아니에요?
@@ -273,7 +273,7 @@
 086. LILY: It's not Friday yet, and you said if I called you Wen before Friday, I'd have to start over.
     릴리: 아직 금요일 아닌데요. 금요일 전에 웬이라고 부르면 처음부터 다시라고 하셨잖아요.
 
-087. WEN: That was seven weeks ago, and you passed a long time ago, but I just never told you.
+087. WEN: That was seven weeks ago, and you passed a long time ago. I just never told you.
     웬: 그건 7주 전이에요. 오래전에 통과했는데, 말을 안 했을 뿐이에요.
 
 088. LILY: Okay, Wen, then congratulations, Wen.
@@ -315,10 +315,10 @@
 100. SAM: Because the answer wasn't on it, sir.
     샘: 답이 거기 없었으니까요, 선생님.
 
-101. MR. LIU: Good answer. I tell my students the same thing, that the answer is never on the paper you brought with you. It's in the problem.
+101. MR. LIU: Good answer. I tell my students the same thing: the answer is never on the paper you brought with you. It's in the problem.
     리우 선생: 좋은 대답이네요. 나도 학생들한테 똑같이 말해요. 답은 가져온 종이에 있지 않다고. 문제 안에 있다고.
 
-102. WEN: Baba, you know what this means, that I can't use my Chinese passport anymore. When I come to see you, I need a visa, like a stranger.
+102. WEN: Baba, you know what this means. I can't use my Chinese passport anymore. When I come to see you, I need a visa, like a stranger.
     웬: 아빠, 이게 무슨 뜻인지 아시죠. 이제 중국 여권 못 써요. 아빠 보러 가려면 남처럼 비자가 필요해요.
 
 103. MR. LIU: Xiaowen, a passport is a piece of paper. I taught physics for thirty-eight years, and I know the difference between paper and mass.
@@ -393,7 +393,7 @@
 126. EARL: Never, son. That's what a factory is. Everybody remembers your worst day forever, and they love you anyway.
     얼: 평생이지, 젊은이, 공장이 원래 그래. 다들 네 최악의 날을 영원히 기억하는데, 그래도 널 아껴.
 
-127. GLORIA: Wen, before you cut it, I have something for you from the mail, which came to the plant on Friday with a Washington postmark.
+127. GLORIA: Wen, before you cut it, I have something for you that came to the plant in Friday's mail, with a Washington postmark.
     글로리아: 웬, 자르기 전에 줄 게 있어. 금요일에 워싱턴 소인 찍혀서 공장으로 온 우편이야.
 
 128. WEN: Who is it from?
@@ -411,7 +411,7 @@
 132. WEN: He did, and I'm going to keep it next to Earl's card in the drawer, with the napkin from 2017.
     웬: 보냈어요. 서랍에 얼 카드 옆에, 2017년 냅킨이랑 같이 둘 거예요.
 
-133. GLORIA: The napkin with the steel spec, and you still have that?
+133. GLORIA: The napkin with the steel spec? You still have that?
     글로리아: 강판 사양 적은 그 냅킨? 아직도 갖고 있어?
 
 134. WEN: I keep everything that matters, and I just pretend I threw it away.
@@ -450,10 +450,10 @@
 145. STAN: Sammy, come outside with me to the truck for a minute, and bring your coffee.
     스탠: 새미, 잠깐 나랑 트럭으로 나가자. 커피 가져와.
 
-146. SAM: Are you okay, Dad, is it your chest?
-    샘: 괜찮으세요, 아버지, 가슴이세요?
+146. SAM: Are you okay, Dad? Is it your chest?
+    샘: 괜찮으세요, 아버지? 가슴이세요?
 
-147. STAN: My chest is fine, since it has three new pipes. I want to tell you something I didn't want to say in front of Washington.
+147. STAN: My chest is fine. It's got three new pipes. I want to tell you something I didn't want to say in front of Washington.
     스탠: 가슴은 괜찮아, 새 파이프가 세 개나 있잖냐. 워싱턴 앞에선 말하기 싫었던 걸 말해 주려고.
 
 148. SAM: You mean the site for plant two.

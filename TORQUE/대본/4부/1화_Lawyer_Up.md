@@ -63,7 +63,7 @@
 016. BEN: Sit, sit, everybody. Before we look at a single document, I want to tell you what I told Sam on the phone last Thursday night, when he called me at ten-thirty sounding like a man who'd just been robbed.
     벤: 앉아, 앉아요. 서류 한 장 보기 전에, 지난 목요일 밤 열 시 반에 샘이 방금 강도당한 사람 목소리로 전화했을 때 내가 한 말을 먼저 할게요.
 
-017. SAM: I had just been robbed, Ben, I just didn't know it for eight months.
+017. SAM: I had been robbed, Ben. I just didn't know it for eight months.
     샘: 진짜로 강도당한 거였어. 여덟 달 동안 몰랐을 뿐이지.
 
 018. BEN: Here's what I told him. You have something most people who walk into my office don't have: a story a jury can understand in thirty seconds.
@@ -102,7 +102,7 @@
 029. MARCY: They're already in the conference room, and I also put out the good chairs, the ones that don't squeak.
     마시: 벌써 회의실에 갖다 놨어요. 좋은 의자도 꺼내 놨어요, 삐걱거리지 않는 걸로요.
 
-030. BEN: You see what I mean, small firm but big service.
+030. BEN: You see what I mean? Small firm, but big service.
     벤: 봤죠? 작은 로펌, 큰 서비스.
 
 031. SAM: Funny. You said "big mouth" in March.
@@ -159,8 +159,8 @@
 048. WEN: It means something personal to Sam's father, but for the court, it means that I wrote it.
     웬: 샘의 아버님께 의미가 있는 거예요. 하지만 법원에는, 제가 썼다는 뜻이고요.
 
-049. BEN: That's a good answer, so keep that answer. Now I'm going to ask you the question Calloway's lawyers will ask. Could another engineer, by accident, write those same six characters in that same place?
-    벤: 좋은 대답이에요, 그 대답 그대로 가져가세요. 이제 캘러웨이 변호사들이 할 질문을 할게요. 다른 엔지니어가 우연히 그 여섯 글자를 그 자리에 똑같이 쓸 수 있을까요?
+049. BEN: That's a good answer, and I want you to keep it. Now I'm going to ask you the question Calloway's lawyers will ask. Could another engineer, by accident, write those same six characters in that same place?
+    벤: 좋은 대답이에요. 그 대답 그대로 가져가세요. 이제 캘러웨이 변호사들이 할 질문을 할게요. 다른 엔지니어가 우연히 그 여섯 글자를 그 자리에 똑같이 쓸 수 있을까요?
 
 050. WEN: No. The chance is smaller than winning the lottery twice in one week.
     웬: 아니요. 그 확률은 한 주에 복권에 두 번 당첨될 확률보다 낮아요.
@@ -207,7 +207,7 @@
 064. WEN: But Calloway is an American company, so why would the border matter at all?
     웬: 근데 캘러웨이는 미국 회사잖아요. 국경이 왜 중요해요?
 
-065. BEN: That's a great question, and it's where Sam did some good homework, so Sam, tell them where Calloway builds that new motor.
+065. BEN: That's a great question, and it's where Sam did his homework. Sam, tell them where Calloway builds that new motor.
     벤: 좋은 질문이에요. 여기서 샘이 숙제를 잘해 왔거든요. 샘, 캘러웨이가 그 신형 모터를 어디서 만드는지 말해 줘.
 
 066. SAM: They build it in Saltillo, Mexico, where their plant assembles the whole motor before it comes across the border at Laredo, and the box we bought says "Ensamblado en México."
@@ -228,10 +228,10 @@
 071. BEN: We do both, and we file the ITC complaint for trade secrets and for your patent, the four-seventeen. Calloway's rotor looks a lot like yours, Dr. Liu.
     벤: 둘 다. ITC 제소장에는 영업비밀이랑 특허 '417 둘 다 넣어. 캘러웨이 로터가 박사님 거랑 아주 닮았거든요.
 
-072. WEN: It doesn't look like mine, it is mine, just with a different paint.
+072. WEN: It doesn't look like mine, it is mine, just with a different paint job.
     웬: 닮은 게 아니에요. 제 거에 페인트만 다르게 칠한 거예요.
 
-073. BEN: Write that down, Marcy, "a different paint." Okay, now here comes the part nobody likes. After we file, there's something called discovery.
+073. BEN: Write that down, Marcy, "a different paint job." Okay, now here comes the part nobody likes. After we file, there's something called discovery.
     벤: 마시, 그거 적어 둬. "페인트만 다르게." 자, 이제 다들 싫어하는 부분이 나와요. 제소하고 나면 증거개시라는 게 있거든요.
 
 074. SAM: Discovery, as in we discover what they did?
@@ -249,7 +249,7 @@
 078. SAM: I don't remember exactly, but it was something about a snake in a nice suit.
     샘: 정확히는 기억 안 나는데, 좋은 정장 입은 뱀이 어쩌고 했던 것 같아요.
 
-079. BEN: That's honestly fine. Juries understand anger, and what they don't understand is hiding. So starting today, nobody deletes anything, not one email, not one text, and not even the snake.
+079. BEN: That's honestly fine. Juries understand anger, and what they don't understand is hiding. So starting today, nobody deletes anything, not one email, not one text, not even the snake.
     벤: 진짜로 괜찮아. 배심원은 화난 건 이해하고, 이해 못 하는 건 숨기는 거야. 그러니까 오늘부터 아무도 아무것도 지우지 마. 이메일 하나, 문자 하나, 뱀 문자도.
 
 080. WEN: And what about Calloway, do you think they'll delete things?
@@ -303,16 +303,16 @@
 096. MARCY: That's ten, if you count me as a lawyer, which you really should.
     마시: 저까지 변호사로 치면 열 명이죠. 그렇게 치셔야 하고요.
 
-097. BEN: Ten, fine. But there are companies that invest in lawsuits, so they pay the bills, and if you win, they take a piece. I know some of them, and some are decent, while some are sharks in nicer suits than your snake.
-    벤: 열 명, 그래. 근데 다른 방법이 있어. 소송에 투자하는 회사들이 비용을 대고, 이기면 한몫 떼어 가는 거야. 몇 군데 아는데, 괜찮은 데도 있고 당신 뱀보다 좋은 정장 입은 상어들도 있어.
+097. BEN: Ten, fine. But there are companies that invest in lawsuits. They pay the bills, and if you win, they take a piece. I know some of them, and some are decent, but some are sharks in nicer suits than your snake wears.
+    벤: 열 명, 그래. 근데 소송에 투자하는 회사들이 있어. 비용을 대 주고, 이기면 한몫 떼어 가지. 몇 군데 아는데, 괜찮은 데도 있지만 당신 뱀보다 좋은 정장 입은 상어들도 있어.
 
 098. GLORIA: And how big a piece are we talking about?
     글로리아: 한몫이 얼마나 큰 건데요?
 
-099. BEN: That depends on how good your case is, and since yours is good, the piece should be smaller, so I'll make some calls this week.
+099. BEN: That depends on how good your case is. Yours is good, so the piece should be smaller, and I'll make some calls this week.
     벤: 사건이 얼마나 좋으냐에 달렸죠. 당신들 건 좋으니까 몫도 작아야죠. 이번 주에 전화 좀 돌려 볼게요.
 
-100. SAM: Thank you, Ben, I really mean it, and just give us one night to talk it over.
+100. SAM: Thank you, Ben, I really mean it. Just give us one night to talk it over.
     샘: 고마워, 벤, 진심이야. 하룻밤만 얘기해 볼 시간을 줘.
 
 101. GLORIA: Don't take the exit for the outlet mall, Sam. I'm not in the mood for shoes.
@@ -321,7 +321,7 @@
 102. SAM: I wasn't going to, but you've been quiet since Columbus, and that's never a good sign.
     샘: 안 빠질 거였어요. 근데 콜럼버스부터 조용하시네요. 그건 절대 좋은 신호가 아닌데.
 
-103. GLORIA: I'm quiet because I'm doing math, and the math is screaming at me, so can I say what I think, all of it?
+103. GLORIA: I'm quiet because I'm doing math, and the math is screaming at me. Can I tell you what I think, all of it?
     글로리아: 계산하느라 조용한 거야. 계산이 나한테 비명을 지르고 있어. 내 생각 전부 말해도 돼?
 
 104. SAM: You're going to say it anyway, aren't you?
@@ -393,7 +393,7 @@
 126. EARL: You're back late, and I figured the lawyer either took all your money or talked you to death.
     얼: 늦게 왔네. 변호사가 돈을 다 뺏었거나 말로 죽였거나 둘 중 하나인 줄 알았지.
 
-127. SAM: A little of both, honestly, but is anybody else still here?
+127. SAM: A little of both, honestly. Is anybody else still here?
     샘: 솔직히 둘 다 조금씩요. 아직 누구 있어요?
 
 128. EARL: It's just me and Betsy. Second shift went home at eleven, and I was running a test on the Atlas seat motors. Temperature's looking good.
@@ -429,7 +429,7 @@
 138. EARL: Then you've already decided, and you just came here so Betsy could hear it first.
     얼: 그럼 이미 정했네. 베치한테 먼저 들려주려고 온 거지.
 
-139. SAM: Maybe I did, but is that crazy?
+139. SAM: Maybe I have, but is that crazy?
     샘: 그런가 봐요. 근데 그거 미친 거예요?
 
 140. EARL: Kid, you named a dynamometer after your aunt, so crazy left the building a long time ago.
@@ -447,7 +447,7 @@
 144. SAM: Nobody died, so file it, Ben, both doors, federal court and the ITC.
     샘: 아무도 안 죽었어. 제소해, 벤. 문 두 개 다, 연방법원이랑 ITC.
 
-145. BEN: Are you sure. Once the complaint is public, Calloway's lawyers will be all over you, and so will the press, and your life gets very loud?
+145. BEN: Are you sure? Once the complaint is public, Calloway's lawyers will be all over you, and so will the press, and your life gets very loud.
     벤: 확실해? 제소장이 공개되면 캘러웨이 변호사들이 달려들 거고 언론도 그럴 거야. 인생이 아주 시끄러워진다고.
 
 146. SAM: I'm sure, but Gloria has a condition. Nobody signs with an investor until she reads every page.

@@ -42,13 +42,13 @@
 009. GLORIA: Lawyers bill by the hour, so they like to start early.
     글로리아: 변호사는 시간당 돈을 받잖아. 그러니 일찍 시작하는 걸 좋아하지.
 
-010. BEN: I heard that, Gloria. Good morning, everybody, and this is Priya Natarajan, who's the one who found Kevin's one-twelve a.m. copy.
+010. BEN: I heard that, Gloria. Good morning, everybody. This is Priya Natarajan, the one who found Kevin's one-twelve a.m. copy.
     벤: 다 들었어요, 글로리아. 다들 좋은 아침. 이쪽은 프리야 나타라잔, 케빈의 새벽 1시 12분 복사를 찾아낸 사람이에요.
 
 011. PRIYA: Nice to meet you all. Before we talk to the money people this afternoon, Ben wants me to walk you through how we protect the evidence, which is boring, but it's also the whole case.
     프리야: 다들 반가워요. 오후에 돈 대는 사람들 만나기 전에, 벤이 증거를 어떻게 보호하는지 설명해 드리라고 했어요. 지루하지만 그게 사건의 전부예요.
 
-012. SAM: Boring is fine. We like boring here, so come on, it's in Gloria's office.
+012. SAM: Boring is fine, because we like boring here. Come on, it's in Gloria's office.
     샘: 지루한 거 좋아요, 우린 지루한 거 좋아하거든요. 이리 오세요, 글로리아 사무실에 있어요.
 
 013. GLORIA: Kevin's laptop has been locked in that cabinet since December, and I have the only key, which I wear around my neck like a grandmother.
@@ -75,19 +75,19 @@
 020. PRIYA: They'll say you put the one-twelve copy there yourself to frame him. That's their job. So we make a perfect copy of the drive, we lock the original, and we only ever work on the copy.
     프리야: 그 1시 12분 복사를 당신들이 직접 넣어서 누명을 씌웠다고 할 거예요. 그게 그 사람들 일이니까. 그래서 드라이브를 완벽하게 복제하고, 원본은 잠가 두고, 작업은 복제본으로만 해요.
 
-021. WEN: So it's like a master copy of firmware, which you never touch.
+021. WEN: So it's like the master copy of our firmware, the one you never touch.
     웬: 펌웨어 마스터 사본 같은 거네요. 마스터는 절대 안 건드리는.
 
 022. PRIYA: Exactly like that. Every copy gets a digital fingerprint, a long number that changes if even one letter changes. That way we can prove nothing was touched.
     프리야: 딱 그거예요. 사본마다 디지털 지문, 긴 숫자가 붙는데, 글자 하나만 바뀌어도 그 숫자가 바뀌어요. 그래서 아무것도 안 건드렸다는 걸 증명할 수 있죠.
 
-023. BEN: And the canary gets the same treatment, so Wen, where is the Calloway motor you took apart in July right now?
+023. BEN: And the canary gets the same treatment. Wen, where is the Calloway motor you took apart in July right now?
     벤: 카나리아도 똑같이 다뤄요. 웬, 7월에 분해한 캘러웨이 모터 지금 어디 있어요?
 
 024. WEN: The opened one is in a labeled box in my lab with the receipt from Indiana, and the two sealed ones are in Gloria's cabinet with Gloria's and Earl's signatures on the tape.
     웬: 뜯은 건 라벨 붙여서 인디애나 영수증이랑 같이 제 실험실 상자에 있어요. 봉인된 두 개는 글로리아 캐비닛에 있고, 테이프에 글로리아랑 얼이 서명했어요.
 
-025. PRIYA: Perfect, so keep them sealed, and later I'll open one in front of a camera, with Calloway's experts watching if they want.
+025. PRIYA: Perfect. Keep them sealed, and later I'll open one in front of a camera, with Calloway's experts watching if they want.
     프리야: 완벽해요. 봉인 유지하세요. 나중에 카메라 앞에서 하나를 열 거예요. 원하면 캘러웨이 전문가들도 보게 하고요.
 
 026. WEN: You actually want them to watch?
@@ -111,16 +111,16 @@
 032. TYLER: I was. He said he was going to do factory automation, and he said it like three times, even though nobody asked him three times.
     타일러: 있었어요. 공장 자동화 하러 간다고 했는데, 세 번이나 말하더라고요. 아무도 세 번 안 물어봤는데요.
 
-033. BEN: That's useful, so write that down, Priya. People who lie usually explain too much.
+033. BEN: That's useful, Priya, so write that down. People who lie usually explain too much.
     벤: 그거 쓸모 있네. 프리야, 적어 둬요. 거짓말하는 사람은 보통 설명이 너무 많거든.
 
 034. SAM: Ben, I have a question. Do we have to prove everything, or do they have to prove they didn't do it?
     샘: 벤, 질문 있어. 우리가 다 증명해야 해, 아니면 그쪽이 안 했다는 걸 증명해야 해?
 
-035. BEN: Good question. The burden of proof is on us. We're the ones saying they did something wrong, but it's not beyond any doubt like a murder trial, it's just more likely than not.
-    벤: 좋은 질문이야. 입증 책임은 우리한테 있어. 잘못했다고 주장하는 쪽이 우리니까. 근데 살인 재판처럼 의심의 여지가 없어야 하는 건 아니고, 그럴 가능성이 더 높기만 하면 돼.
+035. BEN: Good question. The burden of proof is on us, because we're the ones saying they did something wrong. But it's not "beyond a reasonable doubt" like a murder trial, just "more likely than not."
+    벤: 좋은 질문이야. 입증 책임은 우리한테 있어. 잘못했다고 주장하는 쪽이 우리니까. 근데 살인 재판처럼 합리적 의심이 없어야 하는 건 아니고, 그럴 가능성이 더 높기만 하면 돼.
 
-036. GLORIA: More likely than not, so that means fifty-one percent.
+036. GLORIA: "More likely than not," so that means fifty-one percent.
     글로리아: 가능성이 더 높으면, 그러니까 51퍼센트네요.
 
 037. BEN: Fifty-one percent, and with a USB drive at one a.m. and a canary in their firmware, I think we're well above that. But the money people this afternoon will want to hear a number.
@@ -156,7 +156,7 @@
 047. EARL: We already have one about lunch, and it's called Earl's Chili.
     얼: 점심 단톡방은 이미 있어. 이름이 '얼의 칠리'야.
 
-048. PRIYA: Perfect, so stay right there.
+048. PRIYA: Perfect, so keep it right there.
     프리야: 완벽해요. 거기서만 노세요.
 
 049. BEN: Okay, at two o'clock we have the investor, Dana Whitcombe from Northgate Legal Capital out of Chicago, and she's smart and fair, but she will not smile once.
@@ -165,8 +165,8 @@
 050. GLORIA: Good. Neither will I.
     글로리아: 좋아요. 나도 안 웃을 거니까.
 
-051. DANA: Thank you for having me, and I'll be direct. I think you prefer that. Northgate does litigation funding, which means we invest in lawsuits, and out of forty-one cases we've funded, we've lost seven, and we don't like losing.
-    데이나: 불러 주셔서 감사합니다. 직설적으로 말씀드릴게요, 그걸 좋아하실 것 같아서요. 노스게이트는 소송 자금 투자, 그러니까 소송에 투자하는 회사예요. 마흔한 건을 지원해서 일곱 건 졌고, 저흰 지는 걸 싫어해요.
+051. DANA: Thank you for having me, and I'll be direct, since I think you prefer that. Northgate does litigation funding, which means we invest in lawsuits. Out of the forty-one cases we've funded, we've lost seven, and we don't like losing.
+    데이나: 불러 주셔서 감사합니다. 직설적으로 말씀드릴게요, 그걸 좋아하실 것 같아서요. 노스게이트는 소송 자금 투자, 그러니까 소송에 투자하는 회사예요. 지원한 마흔한 건 중에 일곱 건 졌고, 저흰 지는 걸 싫어해요.
 
 052. SAM: Well, nobody likes losing.
     샘: 지는 거 좋아하는 사람은 없죠.
@@ -180,7 +180,7 @@
 055. DANA: I thought it was the cleanest trade secret case I've seen this year, which is why I flew here instead of sending an email.
     데이나: 올해 본 영업비밀 사건 중 가장 깔끔하다고 생각했어요. 그래서 이메일 대신 직접 날아온 거고요.
 
-056. GLORIA: That's flattering, so now tell us what it costs.
+056. GLORIA: That's flattering. Now tell us what it costs.
     글로리아: 듣기 좋네요. 이제 얼마인지 말해 봐요.
 
 057. DANA: Here's the offer. Northgate pays all legal costs through the ITC hearing, up to six million dollars, including Ben's firm, the experts, the Washington firm, and Priya. You pay nothing out of pocket.
@@ -189,7 +189,7 @@
 058. SAM: We'd pay nothing at all?
     샘: 하나도 안 낸다고요?
 
-059. DANA: Nothing, and in return, if you win money in court or in a settlement, Northgate receives forty percent of the total recovery, while if you lose, you owe us nothing. We take the risk.
+059. DANA: Nothing. In return, if you win money in court or in a settlement, Northgate receives forty percent of the total recovery, and if you lose, you owe us nothing. We take the risk.
     데이나: 하나도요. 대신 법원이든 합의든 돈을 받으시면 노스게이트가 총 회수액의 40퍼센트를 받습니다. 지시면 저희한테 빚지실 건 없어요. 위험은 저희가 지니까요.
 
 060. GLORIA: Forty percent of everything, you're saying.
@@ -198,7 +198,7 @@
 061. DANA: Forty percent of the recovery, not of your company. We don't want your company, we want a piece of the action.
     데이나: 회수액의 40퍼센트예요, 회사가 아니라. 회사는 원하지 않아요. 저희가 원하는 건 이익의 한몫이죠.
 
-062. SAM: But Ben said the ITC doesn't pay any money, and it only stops products at the border.
+062. SAM: But Ben said the ITC doesn't pay any money, that it only stops products at the border.
     샘: 근데 벤이 ITC는 돈을 안 준다고 했잖아요. 국경에서 제품만 막는다고.
 
 063. DANA: Correct, the ITC is the hammer. If Calloway's motors can't enter the country, Calloway's customers panic and Calloway settles. The settlement is the payday, and the hammer is what makes the payday happen.
@@ -309,7 +309,7 @@
 098. SAM: Okay, shift change is in ten minutes, and I want to tell everybody what's going on, not the numbers, just the decision.
     샘: 자, 10분 뒤에 교대예요. 다들한테 무슨 일인지 말하고 싶어요. 숫자 말고, 결정만요.
 
-099. BEN: Do it without details, Sam, and remember what Priya said. Every word in this building could end up in a courtroom.
+099. BEN: Skip the details, Sam, and remember what Priya said. Every word in this building could end up in a courtroom.
     벤: 세부 사항은 빼, 샘. 프리야 말 기억하고. 이 건물에서 한 말은 전부 법정에 갈 수 있어.
 
 100. SAM: No details, I promise, just the truth.
@@ -342,7 +342,7 @@
 109. GLORIA: Yes, I'm working on it.
     글로리아: 그래, 손보는 중이야.
 
-110. JAYDEN: Is Calloway going to come after us with layoffs or something. My mom says big companies crush little ones?
+110. JAYDEN: Is Calloway going to come after us with layoffs or something? My mom says big companies crush little ones.
     제이든: 캘러웨이가 우리한테 보복해서 정리해고 같은 거 생기는 거예요? 엄마가 큰 회사는 작은 회사를 짓밟는대요.
 
 111. SAM: Jayden, nobody is getting laid off because of this. Calloway will probably say bad things about us and might try to scare our customers. That's what big companies do when they're nervous.
@@ -393,7 +393,7 @@
 126. SAM: Okay, it's nine-thirty and Dana said Monday, so why are we calling her tonight?
     샘: 자, 아홉 시 반이고 데이나는 월요일이라고 했잖아요. 왜 오늘 밤에 전화해요?
 
-127. GLORIA: Because tonight she's in a hotel in Dayton, eating room service and thinking about us, while on Monday she'll be in Chicago thinking about forty other cases, so tonight is our moment.
+127. GLORIA: Because tonight she's in a hotel in Dayton, eating room service and thinking about us. On Monday she'll be in Chicago thinking about forty other cases, so tonight is our moment.
     글로리아: 오늘 밤엔 데이턴 호텔에서 룸서비스 먹으면서 우리 생각을 하고 있거든. 월요일엔 시카고에서 다른 사건 마흔 개를 생각하고 있을 거고. 그러니까 오늘 밤이 우리 때야.
 
 128. SAM: Pick your moment, right?
@@ -453,7 +453,7 @@
 146. DANA: I'm sure you will, and Ms. Banks, if you ever want a job in Chicago, call me.
     데이나: 그러실 거라 믿어요. 뱅크스 씨, 혹시 시카고에서 일하고 싶으시면 전화 주세요.
 
-147. GLORIA: Thank you, but I hate Chicago winters, so goodnight.
+147. GLORIA: Thank you, but I hate Chicago winters too much. Goodnight, Ms. Whitcombe.
     글로리아: 고마워요. 근데 시카고 겨울은 질색이라서요. 안녕히 주무세요.
 
 148. SAM: Gloria, you just negotiated them down fifteen points in four minutes.

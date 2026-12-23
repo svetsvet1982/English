@@ -15,10 +15,10 @@
 
 ## 대본
 
-001. GRACE: Mr. Kowalski, I'm Grace Holloway from supplier quality at Halcyon Aerial, and before the Army accepts the final delivery, I check where every part came from, and I mean every part.
+001. GRACE: Mr. Kowalski, I'm Grace Holloway from supplier quality at Halcyon Aerial. Before the Army accepts the final delivery, I check where every part came from, and I mean every part.
     그레이스: 코왈스키 씨, 할시온 에어리얼 공급업체 품질 담당 그레이스 할로웨이예요. 육군이 최종 납품을 받기 전에 모든 부품의 출처를 확인해요. 정말 모든 부품이요.
 
-002. SAM: Welcome, and did you really drive from Huntsville in this snow?
+002. SAM: Welcome. Did you really drive from Huntsville in this snow?
     샘: 어서 오세요. 이 눈에 헌츠빌에서 운전해 오셨어요?
 
 003. GRACE: I flew to Columbus and then drove, and my rental car spun twice. I'm in a great mood.
@@ -45,8 +45,8 @@
 010. EARL: Why the microscope, when they're the same bearing?
     얼: 현미경은 왜? 같은 베어링인데.
 
-011. GRACE: Maybe, but look here. On the side of the outer ring, there's a laser mark where the real manufacturer puts a factory code and a date, and on the Cincinnati one, the code is three letters and four numbers.
-    그레이스: 그럴 수도요. 근데 여기 보세요. 바깥 링 옆면에 레이저 각인이 있어요. 진짜 제조사는 공장 코드랑 날짜를 넣죠. 신시내티 건 코드가 문자 세 개, 숫자 네 개예요.
+011. GRACE: Maybe, but look here. On the side of the outer ring, there's a laser mark where the real manufacturer puts a factory code and a date. On the Cincinnati one, the code is three letters and four numbers.
+    그레이스: 그럴 수도요. 근데 여기 보세요. 바깥 링 옆면에 레이저 각인이 있어요. 진짜 제조사는 거기에 공장 코드랑 날짜를 넣죠. 신시내티 건 코드가 문자 세 개, 숫자 네 개예요.
 
 012. EARL: Okay, I see it.
     얼: 그래, 보여.
@@ -54,8 +54,8 @@
 013. GRACE: Now look at the Kentucky one. It also has three letters and four numbers, but look at the font. The "R" is different, and the date says 2026, week thirty.
     그레이스: 이제 켄터키 거요. 이것도 문자 세 개, 숫자 네 개예요. 근데 글꼴 보세요. "R"이 달라요. 그리고 날짜가 2026년 30주 차예요.
 
-014. WEN: Week thirty of 2026 is July, and it's January.
-    웬: 2026년 30주 차면 7월이에요. 지금은 1월이고요.
+014. WEN: Week thirty of 2026 is July, and it's only January.
+    웬: 2026년 30주 차면 7월이에요. 지금은 아직 1월이고요.
 
 015. GRACE: This bearing says it was made six months in the future.
     그레이스: 이 베어링은 6개월 뒤에 만들어졌다고 써 있네요.
@@ -75,7 +75,7 @@
 020. EARL: You mean like over a ridge.
     얼: 능선 너머처럼 말이지.
 
-021. GRACE: Like over a ridge, yes. Okay, on the hardness test, Cincinnati is sixty-two and Kentucky is fifty-one, and if you look at the inside, see those little dark spots? That's dirt in the steel.
+021. GRACE: Like over a ridge, yes. Okay, on the hardness test, Cincinnati is sixty-two and Kentucky is fifty-one. And if you look at the inside, see those little dark spots? That's dirt in the steel.
     그레이스: 네, 능선 너머처럼요. 자, 경도 시험 결과 신시내티 62, 켄터키 51. 안쪽 보세요. 작고 검은 점들 보이죠? 강철 속 불순물이에요.
 
 022. SAM: So they're fake, then.
@@ -114,8 +114,8 @@
 033. GRACE: Patty, are you sure about every one?
     그레이스: 패티 씨, 하나하나 다 확실해요?
 
-034. PATTY: Every one. I double-check at the end of the shift, it's an old warehouse habit.
-    패티: 하나하나 다요. 교대 끝날 때 두 번 확인해요. 창고 시절 버릇이에요.
+034. PATTY: Every one. I double-check at the end of every shift, because it's an old warehouse habit.
+    패티: 하나하나 다요. 교대 끝날 때마다 두 번 확인해요. 창고 시절 버릇이에요.
 
 035. GRACE: Then you just saved most of your delivery. Most companies can't do this. Okay, quarantine those three hundred and twelve motors, and nobody touches them.
     그레이스: 그럼 방금 납품 대부분을 살리신 거예요. 대부분 회사는 이걸 못 해요. 좋아요, 모터 312개 격리하세요. 아무도 손대지 말고요.
@@ -132,8 +132,8 @@
 039. EARL: Twelve hundred and ninety, built with Cincinnati bearings, tested and packed.
     얼: 1,290개. 신시내티 베어링으로 만들었고, 시험 끝내고 포장까지 했어.
 
-040. GLORIA: So if we throw away three hundred and twelve, we're at twelve hundred and ninety, plus the twenty first articles in Huntsville, when we need two thousand by February eleventh.
-    글로리아: 그럼 312개 버리면 1,290개, 거기에 헌츠빌에 있는 초도품 20개. 2월 11일까지 2,000개가 필요한데.
+040. GLORIA: So if we throw away three hundred and twelve, we're at twelve hundred and ninety, plus the twenty first articles in Huntsville. And we need two thousand by February eleventh.
+    글로리아: 그럼 312개 버리면 1,290개, 거기에 헌츠빌에 있는 초도품 20개. 근데 2월 11일까지 2,000개가 필요해.
 
 041. EARL: We don't throw them away, we take them apart. The motor's fine, the magnets are fine, and the copper's fine. It's the bearing, so we pull the bearing and put a real one in.
     얼: 안 버려. 분해하는 거야. 모터도, 자석도, 구리도 멀쩡해. 문제는 베어링이니까, 베어링 빼고 진짜를 넣으면 돼.
@@ -171,8 +171,8 @@
 052. SAM: And what about Bluegrass, the supplier?
     샘: 그럼 블루그래스, 그 공급업체는요?
 
-053. BEN: Don't call them yourself, not today. Gloria writes a letter asking for their paperwork, the certificate of conformance, where they bought it, and the invoices, in writing, and let's see what they say.
-    벤: 직접 전화하지 마. 오늘은. 글로리아가 서류 요청 편지를 써. 적합성 증명서, 구입처, 송장까지 서면으로. 뭐라고 하는지 보자.
+053. BEN: Don't call them yourself, not today. Gloria writes a letter asking for their paperwork in writing: the certificate of conformance, where they bought the bearings, and the invoices. Then we see what they say.
+    벤: 직접 전화하지 마. 오늘은. 글로리아가 서류를 서면으로 요청하는 편지를 써. 적합성 증명서, 베어링 구입처, 송장까지. 그다음에 뭐라고 하는지 보자.
 
 054. GLORIA: I already called them, sorry, Ben.
     글로리아: 벌써 전화했어. 미안, 벤.
@@ -204,7 +204,7 @@
 063. GRACE: You've seen this supplier before?
     그레이스: 이 공급처를 전에 보셨어요?
 
-064. SAM: Twice, once last Christmas in white boxes, and once in a competitor's motor at the Huntsville show, and we already sent a letter to the Army about that one.
+064. SAM: Twice. Once last Christmas in white boxes, and once in a competitor's motor at the Huntsville show. We already sent a letter to the Army about that one.
     샘: 두 번이요. 작년 크리스마스에 흰 상자로 한 번, 헌츠빌 박람회에서 경쟁사 모터 안에서 한 번. 그건 이미 육군에 편지 보냈어요.
 
 065. GRACE: Then send them this too, on the same day, and I'll sign my part.
@@ -258,7 +258,7 @@
 081. SAM: Forty is a start, but we need six hundred and sixty more.
     샘: 40개면 시작이야. 근데 660개 더 필요해.
 
-082. GLORIA: Doug says the bank can wire money anywhere in the world tonight, but the problem isn't money, the problem is there are no bearings to buy.
+082. GLORIA: Doug says the bank can wire money anywhere in the world tonight. But the problem isn't money. The problem is there are no bearings to buy.
     글로리아: 더그 말로는 오늘 밤 세계 어디든 송금할 수 있대. 근데 문제는 돈이 아니야. 살 베어링이 없다는 거지.
 
 083. MARCUS: What about going to Japan directly, to the real manufacturer?
@@ -297,7 +297,7 @@
 094. MINJUN: What size? Tell me the part number slowly, I'm writing.
     민준: 사이즈가 뭐예요? 부품 번호 천천히 불러 주세요. 적고 있어요.
 
-095. WEN: I'm sending you the drawing now, and it's the six-oh-oh-one series, double seal.
+095. WEN: I'm sending you the drawing now. It's the six-oh-oh-one series, double seal.
     웬: 지금 도면 보낼게요. 6001 시리즈, 양면 실이에요.
 
 096. MINJUN: Okay, okay, our spindle motors in Georgia use the same size, and we keep spare parts for the installation, maybe five hundred. They're from Hanil Bearing in Changwon, with Korean steel and full papers.
@@ -315,7 +315,7 @@
 100. MINJUN: Don't thank me yet. There's a lot of snow between Georgia and Ohio.
     민준: 아직 고마워하지 마세요. 조지아랑 오하이오 사이에 눈이 엄청 많아요.
 
-101. WEN: How will they get here, when shipping is at least two days?
+101. WEN: How will they get here? Shipping takes at least two days.
     웬: 어떻게 가져와요? 배송은 최소 이틀인데.
 
 102. MINJUN: Sunbae, I'll drive them myself. Atlanta to Dayton is nine hours, or maybe eleven with snow, and I'll stop in Alabama on the way for the other hundred and sixty.
@@ -345,8 +345,8 @@
 110. LINDA: Mr. Kowalski, it's eight p.m. I'm guessing this isn't good news.
     린다: 코왈스키 씨, 밤 여덟 시네요. 좋은 소식은 아닌가 보군요.
 
-111. SAM: No, ma'am. This morning, Halcyon's auditor found counterfeit bearings in our stock in three hundred and twelve motors, but none of them shipped, and they're quarantined.
-    샘: 아닙니다. 오늘 아침 할시온 감사관이 저희 재고에서 위조 베어링을 찾았어요. 모터 312개요. 출고된 건 없고, 격리해 뒀습니다.
+111. SAM: No, ma'am. This morning, Halcyon's auditor found counterfeit bearings in three hundred and twelve of our motors. None of them shipped, and they're quarantined.
+    샘: 아닙니다. 오늘 아침 할시온 감사관이 저희 모터 312개에서 위조 베어링을 찾았어요. 출고된 건 없고, 격리해 뒀습니다.
 
 112. LINDA: How do you know which three hundred and twelve?
     린다: 어느 312개인지는 어떻게 아세요?
@@ -357,8 +357,8 @@
 114. LINDA: Mr. Pruitt will be happy. He cleared your timekeeping on Tuesday, and your first payment's released. Now, what's your plan?
     린다: 프루잇 씨가 좋아하겠네요. 화요일에 근태 기록 통과시켰거든요. 첫 대금도 풀렸고요. 자, 계획이 뭐죠?
 
-115. SAM: We replace every bearing tonight with Korean bearings with full papers from our partner Daesung, and we retest every motor on our test stands, and Grace Holloway checks the results tomorrow before she flies home.
-    샘: 오늘 밤 베어링을 전부 교체합니다. 파트너사 대성에서 서류 완비된 한국산 베어링으로요. 모든 모터를 시험대에서 재시험하고, 그레이스 할로웨이가 내일 귀국 전에 결과를 확인해요.
+115. SAM: We replace every bearing tonight with Korean bearings, with full papers, from our partner Daesung. We retest every motor on our test stands, and Grace Holloway checks the results tomorrow before she flies home.
+    샘: 오늘 밤 베어링을 전부 교체합니다. 파트너사 대성에서 받은, 서류 완비된 한국산 베어링으로요. 모든 모터를 시험대에서 재시험하고, 그레이스 할로웨이가 내일 돌아가기 전에 결과를 확인해요.
 
 116. LINDA: And what about the supplier who sold you the fakes?
     린다: 가짜를 판 공급업체는요?
@@ -372,11 +372,11 @@
 119. SAM: Yes, ma'am. Ms. Farrow, I'm sorry. I should have checked the new supplier more carefully, but I was in a hurry.
     샘: 알겠습니다. 패로 씨, 죄송해요. 새 공급업체를 더 꼼꼼히 확인했어야 했는데, 급했어요.
 
-120. LINDA: Mr. Kowalski, everybody's in a hurry, and the difference is who calls me at eight p.m. and who waits until I find out. Thank you for not surprising me.
+120. LINDA: Mr. Kowalski, everybody's in a hurry. The difference is who calls me at eight p.m. and who waits until I find out. Thank you for not surprising me.
     린다: 코왈스키 씨, 다들 급해요. 차이는 밤 여덟 시에 저한테 전화하느냐, 제가 알아낼 때까지 기다리느냐죠. 놀라게 하지 않아 주셔서 고마워요.
 
 121. EARL: Okay, it's midnight, and Walt's forty are in. Jayden, Darnell, Patty, and Marcus, you're on the presses. Wen's on Bonnie, I'm on Betsy, and Sam, you're on coffee.
-    얼: 좋아, 자정이다. 월트의 40개 들어왔어. 제이든, 다넬, 패티, 마커스는 프레스. 박사는 보니. 나는 베치. 샘, 넌 커피 담당.
+    얼: 좋아, 자정이다. 월트의 40개 들어왔어. 제이든, 대넬, 패티, 마커스는 프레스. 박사는 보니. 나는 베치. 샘, 넌 커피 담당.
 
 122. SAM: But I'm the CEO, Earl.
     샘: 나 CEO인데요, 형님.
@@ -399,7 +399,7 @@
 128. PATTY: Number fourteen-oh-one, old bearing out, bagged and labeled "counterfeit," because Ben says to keep every single one for evidence.
     패티: 1401번, 옛 베어링 뺐어요. 봉투에 넣고 "위조품" 라벨 붙였어요. 벤이 증거로 하나도 빠짐없이 보관하래요.
 
-129. MARCUS: Fourteen-oh-two is out. You know, in the Air Force we did this on aircraft, where a bad part is found, everything stops, and everybody works through the night.
+129. MARCUS: Fourteen-oh-two is out. You know, in the Air Force we did this on aircraft. A bad part turns up, everything stops, and everybody works through the night.
     마커스: 1402번 뺐어요. 공군에서도 항공기에 이렇게 했어요. 불량 부품 나오면 다 멈추고 다 같이 밤새 일했죠.
 
 130. WEN: Marcus, the first forty from Walt are in. Send them to me, Bonnie's ready.
@@ -417,7 +417,7 @@
 134. MINJUN: Ferrox, delivery! Six hundred and sixty bearings from Hanil Bearing in Changwon, Korea, with certificates of conformance for every lot, and snow in my shoes.
     민준: 페록스, 배달 왔어요! 베어링 660개요. 한국 창원 한일베어링. 로트마다 적합성 증명서 있어요. 그리고 신발엔 눈이 가득해요.
 
-135. GLORIA: Oh, thank God, come here and give me those papers.
+135. GLORIA: Oh, thank God. Come here and give me those papers.
     글로리아: 아, 다행이다. 이리 와. 그 서류 줘.
 
 136. EARL: Kid, you drove eleven hours in a snowstorm.
@@ -429,7 +429,7 @@
 138. SAM: Min-jun, you're a lunatic, and thank you.
     샘: 민준 씨, 미쳤어요. 고마워요.
 
-139. MINJUN: In Korea, we have a word, jeong. It's like friendship, but stickier. You don't choose it, it just grows, and Ferrox and Daesung have jeong now. That's all.
+139. MINJUN: In Korea, we have a word, jeong. It's like friendship, but stickier. You don't choose it. It just grows, and Ferrox and Daesung have jeong now. That's all.
     민준: 한국에 '정'이라는 말이 있어요. 우정 같은데 더 끈끈해요. 고르는 게 아니라 그냥 자라요. 이제 페록스랑 대성 사이엔 정이 있어요. 그게 다예요.
 
 140. EARL: Jeong, I like that. Okay, everybody, get these bearings to the presses.
@@ -441,11 +441,11 @@
 142. EARL: Betsy, final check on fourteen-oh-one, and it's a pass.
     얼: 베치, 최종 점검. 1401번. 통과.
 
-143. PATTY: That's three hundred and twelve, with the last one, seventeen-twelve, bearing replaced and lot number written down, and I wrote "Jeong" in my notebook too.
-    패티: 312개 다 했어요. 마지막 1712번, 베어링 교체, 로트 번호 기록 완료. 공책에 "정"이라고도 적었어요.
+143. PATTY: That's three hundred and twelve. The last one, seventeen-twelve, has its bearing replaced and its lot number written down, and I wrote "Jeong" in my notebook too.
+    패티: 312개 다 했어요. 마지막 1712번, 베어링 교체하고 로트 번호 기록했어요. 공책에 "정"이라고도 적었어요.
 
 144. EARL: Seventeen-twelve on Betsy, with vibration and temperature normal. It's a pass, and that's all of them.
-    얼: 1712번 베치에. 진동 정상, 온도 정상. 통과. 이걸로 전부다.
+    얼: 1712번 베치에. 진동 정상, 온도 정상. 통과. 이걸로 전부야.
 
 145. SAM: It's five oh eight, and all three hundred and twelve are replaced and passed.
     샘: 5시 8분이야. 312개 전부 교체하고 통과했어.

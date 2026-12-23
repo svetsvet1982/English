@@ -18,13 +18,13 @@
 001. TYLER: Okay, Marty, I'm here. Sam sent me to watch, so what's it like in here?
     타일러: 자, 마티, 왔어요. 샘이 구경하고 오래서요. 여기 분위기 어때요?
 
-002. MARTY: Like Black Friday and the last day of school had a baby. Look at that line, which is for paperwork, not for cars, just paperwork.
+002. MARTY: Like Black Friday and the last day of school had a baby. Look at that line. It's not for cars, it's for paperwork, just paperwork.
     마티: 블랙프라이데이랑 종업식이 애를 낳은 것 같지. 저 줄 좀 봐. 차 사려는 줄이 아니라 서류 줄이야. 서류.
 
-003. TYLER: How many have you sold today. It looks like a hundred?
+003. TYLER: How many have you sold today? It looks like a hundred.
     타일러: 오늘 몇 대나 팔았어요? 백 대는 판 것 같은데.
 
-004. MARTY: Me, nine, and the whole store, thirty-one, when on a normal Tuesday we sell four. Every electric Summit on the lot is gone, so we're selling the demo cars, and we even sold the one with the dent.
+004. MARTY: Me, nine. The whole store, thirty-one, and on a normal Tuesday we sell four. Every electric Summit on the lot is gone, so we're selling the demo cars, and we even sold the one with the dent.
     마티: 나는 아홉 대, 매장 전체로는 서른한 대. 평소 화요일엔 네 대 팔아. 매장에 있던 전기 서밋은 다 나갔고, 이제 시승차까지 팔고 있어. 찌그러진 것도 팔았다니까.
 
 005. TYLER: You sold the one with the dent?
@@ -48,16 +48,16 @@
 011. TYLER: Wait, Shonda, Shonda Price? Do you work with Erin Kowalski in the ER?
     타일러: 잠깐, 숀다? 숀다 프라이스? 응급실에서 에린 코왈스키랑 일하세요?
 
-012. SHONDA: I do, but how do you know Erin?
+012. SHONDA: I do! How do you know Erin?
     숀다: 네! 에린을 어떻게 아세요?
 
-013. TYLER: I work for her husband at Ferrox, and I'm Tyler Novak.
+013. TYLER: I work for her husband at Ferrox. I'm Tyler Novak.
     타일러: 에린 남편 회사, 페록스에서 일해요. 타일러 노박이에요.
 
 014. SHONDA: The motor company! Erin talks about you, and she says you're the one who brings donuts and talks too fast.
     숀다: 그 모터 회사! 에린이 당신 얘기 해요. 도넛 사 오고 말 엄청 빠른 사람이라던데.
 
-015. TYLER: That's accurate. So why tonight, were you planning to buy an EV anyway?
+015. TYLER: That's accurate. So why tonight? Were you planning to buy an EV anyway?
     타일러: 정확하네요. 근데 왜 오늘 밤이에요? 원래 전기차 사려고 했어요?
 
 016. SHONDA: Honestly, I was planning to buy one next spring. My old car has two hundred thousand miles. But seventy-five hundred dollars is three months of my rent, so spring became tonight.
@@ -69,7 +69,7 @@
 018. TYLER: That's pull forward demand. Gloria explained it to me at lunch. In plain English, people buy now what they would have bought later, so sales look amazing today and terrible tomorrow.
     타일러: 그게 수요 당겨쓰기예요. 점심때 글로리아가 설명해 줬어요. 쉬운 말로, 나중에 살 걸 지금 사는 거라서 오늘은 매출이 끝내주고 내일은 끔찍해 보이는 거죠.
 
-019. MARTY: Your Gloria is right. I've been selling cars for twenty-two years, and I've seen this before with the "cash for clunkers" thing in '09, where there was a big party and then a hangover.
+019. MARTY: Your Gloria is right. I've been selling cars for twenty-two years, and I saw this before with the "cash for clunkers" thing in '09. There was a big party and then a hangover.
     마티: 그 글로리아라는 분 말이 맞아. 22년 차를 팔았는데 이런 거 전에도 봤어. 09년 '중고차 보상 프로그램' 때. 큰 잔치 뒤에 숙취.
 
 020. TYLER: How bad is the hangover, like, for you personally?
@@ -81,7 +81,7 @@
 022. TYLER: Fewer electric Summits, you mean?
     타일러: 전기 서밋을 줄인다고요?
 
-023. MARTY: Fewer electric everything. But here's the funny part. The hybrid lot is empty too, even though hybrids don't get the credit, and people are buying them anyway. Of gas prices, I guess, or people who want electric but are scared of charging.
+023. MARTY: Fewer electric everything. But here's the funny part. The hybrid lot is empty too, even though hybrids don't get the credit, and people are buying them anyway. It's because of gas prices, I guess, or people who want electric but are scared of charging.
     마티: 전기차는 다 줄여. 근데 웃긴 게 뭔지 알아? 하이브리드 주차장도 텅 비었어. 하이브리드는 공제도 없는데 사람들이 사. 기름값 때문인가 봐. 아니면 전기차는 원하는데 충전이 무서운 사람들이거나.
 
 024. TYLER: The hybrid lot is empty, with no credit at all?
@@ -93,7 +93,7 @@
 026. TYLER: I'm writing that down. Sam is going to want to hear that.
     타일러: 그거 적어 둘게요. 샘이 듣고 싶어 할 거예요.
 
-027. SHONDA: Is my car ready. I'm getting nervous, and it's ten-forty?
+027. SHONDA: Is my car ready? I'm getting nervous, and it's ten-forty.
     숀다: 제 차 준비됐어요? 초조해지네요. 열 시 사십 분이에요.
 
 028. MARTY: Ms. Price, sign here, here, and here, and initial there. Congratulations. You just saved seventy-five hundred dollars with an hour and nineteen minutes to spare.
@@ -108,7 +108,7 @@
 031. SHONDA: And tell her husband thank you from me.
     숀다: 그리고 남편분한테 고맙다고 전해 줘요.
 
-032. TYLER: For what, when we didn't make your car?
+032. TYLER: For what? We didn't make your car.
     타일러: 뭘요? 우리가 차를 만든 것도 아닌데.
 
 033. SHONDA: Erin says your company makes the little motor in the seat, the one that moves it up and down, and that's the part I tested first. I'm five foot one.
@@ -132,10 +132,10 @@
 039. MARTY: Everybody says that, and then it affects them.
     마티: 다들 그렇게 말하지. 그러다 영향받고.
 
-040. TYLER: It's eleven fifty-nine, so okay, I'm going home, and thanks, Marty.
+040. TYLER: It's eleven fifty-nine, so I'm going home. Thanks for everything, Marty.
     타일러: 열한 시 오십구 분. 저 갈게요. 고마워요, 마티.
 
-041. SAM: Frank, good morning, and you're calling early.
+041. SAM: Frank, good morning. You're calling early.
     샘: 프랭크, 좋은 아침. 일찍 전화했네.
 
 042. FRANK: Sam, it's seven-fifteen in Detroit, and I've been in a meeting since five-thirty, so you know what that means.
@@ -171,10 +171,10 @@
 052. FRANK: That's the problem. Your pump goes in the battery cooling loop of both Summits, the electric and the hybrid, and we planned sixty thousand next year, most of them for the EV, but now it's twenty-four thousand.
     프랭크: 그게 문제야. 당신네 펌프는 전기 서밋이랑 하이브리드 서밋 둘 다 배터리 냉각 회로에 들어가. 내년에 6만 개 잡았는데 대부분 EV용이었어. 이제 2만 4천 개야.
 
-053. SAM: Sixty to twenty-four, Frank, when I hired forty people for the pump line and bought a second winding machine, and Earl's already training them.
+053. SAM: Sixty to twenty-four, Frank? I hired forty people for the pump line and bought a second winding machine, and Earl's already training them.
     샘: 6만에서 2만 4천이라니, 프랭크. 펌프 라인에 마흔 명 뽑았고 권선기도 한 대 더 샀어. 얼이 벌써 교육 중이야.
 
-054. FRANK: I know, and I'm sorry, Sam. I fought for you in that room, while Helen wanted to move the whole pump program back to the old supplier, the one with Chinese magnets. It's cheaper at low volume.
+054. FRANK: I know, and I'm sorry, Sam. I fought for you in that room. Helen wanted to move the whole pump program back to the old supplier, the one with Chinese magnets, because it's cheaper at low volume.
     프랭크: 알아. 미안해, 샘. 그 회의실에서 당신 편 들었어. 헬렌은 소량이면 더 싸다고 펌프 프로그램 전체를 중국 자석 쓰는 예전 공급사로 돌리려고 했어.
 
 055. SAM: But our contract says three years.
@@ -183,7 +183,7 @@
 056. FRANK: Your contract says three years of being our supplier, but it doesn't say how many units, so read it again. It's a requirements contract.
     프랭크: 당신 계약은 3년 동안 우리 공급사라는 거지, 수량은 안 써 있어. 다시 읽어 봐. 소요량 계약이야.
 
-057. SAM: A requirements contract, so explain it to me like I'm Earl.
+057. SAM: A requirements contract? Explain it to me like I'm Earl.
     샘: 소요량 계약? 얼한테 설명하듯이 해 줘.
 
 058. FRANK: In plain English, we promise to buy all the pumps we need from you, but we don't promise how many we'll need. If we need sixty thousand, you get sixty, and if we need zero, you get zero. In Detroit, that's normal.
@@ -192,7 +192,7 @@
 059. SAM: So it's a promise with no number in it.
     샘: 그러니까 숫자 없는 약속이네.
 
-060. FRANK: It's a promise with no number. In Detroit, we measure loyalty in cents per unit, but we never promise the units, so you should have had Ben read that page.
+060. FRANK: It's a promise with no number. In Detroit, we measure loyalty in cents per unit, but we never promise the units. You should have had Ben read that page.
     프랭크: 숫자 없는 약속이지. 디트로이트에선 의리를 개당 센트로 재거든. 근데 개수는 절대 약속 안 해. 그 페이지는 벤한테 읽혔어야 했어.
 
 061. SAM: Ben was busy with Calloway, and I was busy with everything else.
@@ -207,7 +207,7 @@
 064. FRANK: It's less than half, and I'm not going to pretend it isn't. One more thing before I go to another meeting, and this is off the record. Calloway called Helen last week.
     프랭크: 절반도 안 되지. 아닌 척 안 할게. 하나만 더 하고 다른 회의 가야 해. 비공식인데, 지난주에 캘러웨이가 헬렌한테 전화했어.
 
-065. SAM: Calloway, of course, but what did they want with Helen?
+065. SAM: Calloway, of course. What did they want with Helen?
     샘: 캘러웨이, 당연하지. 헬렌한테 뭘 원했대?
 
 066. FRANK: They talked about "supply chain risk," about the lawsuit, the blog, and your CTO. They told her a supplier fighting a big lawsuit is a "distracted supplier," and Helen asked me about it.
@@ -222,7 +222,7 @@
 069. SAM: Thank you, Frank, I mean it. You didn't have to do that.
     샘: 고마워, 프랭크. 진심이야. 그렇게까지 안 해도 됐는데.
 
-070. FRANK: Don't thank me, give me a reason to keep fighting for you, a new product, something that isn't tied to EVs, and bring me something by Christmas.
+070. FRANK: Don't thank me. Give me a reason to keep fighting for you, a new product, something that isn't tied to EVs, and bring me something by Christmas.
     프랭크: 고마워하지 말고, 계속 당신 편 들 이유를 줘. 신제품. EV에 안 묶인 거. 크리스마스까지 뭐라도 가져와.
 
 071. SAM: Something by Christmas, okay.
@@ -258,7 +258,7 @@
 081. SAM: Twelve hundred in sixty days, okay.
     샘: 1,200개, 60일. 알았어.
 
-082. NINA: That's it, and you're not going to argue?
+082. NINA: That's it? You're not going to argue?
     니나: 그게 다야? 따지지도 않아?
 
 083. SAM: Nina, you threw a ZipTorque salesman out of your shop for me, so I'm not going to argue about sixty days.
@@ -291,13 +291,13 @@
 092. SAM: How bad is it? Just give me the number first.
     샘: 얼마나 안 좋아요? 숫자부터 말해 줘요.
 
-093. GLORIA: Seven weeks, when it was twelve in August, so today it's seven.
+093. GLORIA: Seven weeks. It was twelve in August, and today it's seven.
     글로리아: 7주. 8월엔 12주였는데, 오늘은 7주야.
 
-094. WEN: Seven. Of the pumps?
+094. WEN: Seven? Because of the pumps?
     웬: 7주요? 펌프 때문에요?
 
-095. GLORIA: Because of a lot of things, so let me walk you through it. Nobody's leaving this room until they understand. First, the forecast. Before today, we expected to sell about twenty-four million dollars next year, and a lot more in 2027.
+095. GLORIA: Because of a lot of things, so let me walk you through it, and nobody's leaving this room until they understand. First, the forecast. Before today, we expected to sell about twenty-four million dollars next year, and a lot more in 2027.
     글로리아: 여러 가지 때문이야. 차근차근 설명할게. 이해하기 전엔 아무도 이 방 못 나가. 먼저 전망. 오늘 전까지 내년 매출을 2,400만 달러쯤으로 봤어. 2027년엔 훨씬 더 많이.
 
 096. SAM: Because of the electric pickup, which Frank asked us to quote in July, at a hundred and fifty thousand pumps a year.
@@ -331,7 +331,7 @@
     글로리아: 옳은 결정이었지. 근데 옳은 결정도 돈이 들어. 아무도 그 얘긴 안 해 주지.
 
 106. EARL: What about the new SBA bank loan for the Atlas line?
-    얼: 은행 대출은요? 아틀라스 라인용 새 SBA 대출이요?
+    얼: 은행 대출은? 아틀라스 라인용 새 SBA 대출 말이야.
 
 107. GLORIA: That's the last piece, a two-million-dollar SBA 7(a) expansion loan. Carmen and I finished the paperwork in August, and Doug approved it on the bank's side. It just needed the final signature from the SBA.
     글로리아: 그게 마지막 조각이야. 200만 달러짜리 SBA 7(a) 확장 대출. 카먼이랑 8월에 서류 다 끝냈고, 은행 쪽에선 더그가 승인했어. SBA 최종 서명만 남았었지.
@@ -339,10 +339,10 @@
 108. SAM: What do you mean, "needed"?
     샘: '남았었다'는 게 무슨 뜻이에요?
 
-109. GLORIA: Doug called me at eight-thirty this morning. The SBA stopped processing new loans at midnight. Of the shutdown, so there's no final signature until Washington opens again.
+109. GLORIA: Doug called me at eight-thirty this morning. The SBA stopped processing new loans at midnight because of the shutdown, so there's no final signature until Washington opens again.
     글로리아: 더그가 오늘 아침 여덟 시 반에 전화했어. SBA가 셧다운 때문에 자정부터 신규 대출 처리를 멈췄대. 워싱턴이 다시 문 열 때까지 최종 서명은 없어.
 
-110. EARL: How long will it be shut, and did anybody say?
+110. EARL: How long will it be shut? Did anybody say?
     얼: 얼마나 닫혀 있대? 누가 말해 준 사람 있어?
 
 111. GLORIA: Nobody knows, but the last long one was thirty-five days, in 2018, so if this one is longer, we're in real trouble.
@@ -354,7 +354,7 @@
 113. GLORIA: Seven weeks assumes nothing. Seven weeks is with no loan. If the loan comes, it's twenty weeks, and if it doesn't and something else goes wrong, it's less than seven.
     글로리아: 7주는 아무 가정도 안 한 거야. 대출 없이 7주야. 대출이 나오면 20주고, 안 나오고 다른 게 또 틀어지면 7주도 안 돼.
 
-114. EARL: Gloria, be straight with me, are you going to tell Sam to lay off the forty?
+114. EARL: Gloria, be straight with me. Are you going to tell Sam to lay off the forty?
     얼: 글로리아, 솔직하게 말해 줘. 샘한테 그 마흔 명 자르라고 할 거야?
 
 115. GLORIA: Earl, I've laid people off before, at the bank in 2009, and I hated it. I'll never tell Sam to do it unless it's that or close the doors, and we're not there.
@@ -366,7 +366,7 @@
 117. GLORIA: Yet, and I won't lie to you about that.
     글로리아: 아직은. 그건 거짓말 안 할게.
 
-118. SAM: Then we find work for them, so if the pump line is at forty percent, we fill the other sixty with something else.
+118. SAM: Then we find work for them. If the pump line is at forty percent, we fill the other sixty with something else.
     샘: 그럼 그 사람들 일거리를 찾아요. 펌프 라인이 40퍼센트면 나머지 60을 다른 걸로 채우는 거예요.
 
 119. GLORIA: With what, baby?
@@ -387,13 +387,13 @@
 124. WEN: Then we're asking the wrong question, so give me tonight.
     웬: 그럼 우리가 질문을 잘못하고 있는 거예요. 오늘 밤만 주세요.
 
-125. GLORIA: Wen, what are you thinking. I know that face?
+125. GLORIA: Wen, what are you thinking? I know that face.
     글로리아: 웬, 무슨 생각 해? 그 표정 알아.
 
-126. SAM: Wen, it's eleven, and Erin's been calling, so what's all over the whiteboard?
+126. SAM: Wen, it's eleven, and Erin's been calling. What's all this on the whiteboard?
     샘: 웬? 열한 시예요. 에린이 계속 전화해요. 화이트보드에 이게 다 뭐예요?
 
-127. WEN: A hybrid, Sam, so look. A hybrid has a gas engine and a battery, and our pump already cools the battery, but the engine is still cooled the old way, with a mechanical water pump driven by a belt.
+127. WEN: A hybrid, Sam. Look. A hybrid has a gas engine and a battery, and our pump already cools the battery, but the engine is still cooled the old way, with a mechanical water pump driven by a belt.
     웬: 하이브리드예요, 샘. 보세요. 하이브리드엔 휘발유 엔진이랑 배터리가 있어요. 배터리는 이미 우리 펌프가 식히죠. 근데 엔진은 아직 옛날 방식으로 식혀요. 벨트로 돌리는 기계식 워터펌프요.
 
 128. SAM: Right, like the one in my truck.
@@ -423,7 +423,7 @@
 136. SAM: And who makes the engine pump for the hybrid now?
     샘: 지금 하이브리드 엔진 펌프는 누가 만들어요?
 
-137. WEN: The old supplier, with a belt pump today, and their electric version for next year uses Chinese magnets, from the same people Helen wanted to go back to.
+137. WEN: The old supplier. Today it's a belt pump, and their electric version for next year uses Chinese magnets. It's the same company Helen wanted to go back to.
     웬: 예전 공급사요. 지금은 벨트 펌프고, 내년에 내는 전동 버전엔 중국 자석이 들어가요. 헬렌이 돌아가려던 바로 그 회사요.
 
 138. SAM: So we take our pump, make it bigger, change the flow, and offer Frank an electric engine pump for the hybrid with no Chinese magnets.

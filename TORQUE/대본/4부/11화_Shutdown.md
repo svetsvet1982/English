@@ -156,7 +156,7 @@
 047. BEN: Not today, so sit down. Are you sitting? Get Wen and Gloria in the room, because I want to hear their faces.
     벤: 오늘은 아니야. 앉아. 앉았어? 웬이랑 글로리아도 불러. 두 사람 표정을 듣고 싶어.
 
-048. SAM: You can't hear faces, Ben, because that's not how phones work.
+048. SAM: You can't hear faces, Ben. That's not how phones work.
     샘: 표정은 못 들어, 벤. 전화는 그렇게 안 돼.
 
 049. BEN: I can hear Gloria's, so are they there?
@@ -219,19 +219,19 @@
 068. WEN: Can they appeal, or try again some other way?
     웬: 항소할 수 있어요? 다른 방법으로 다시 시도한다든지?
 
-069. BEN: Not a denial of institution, almost never. They can ask for a rehearing, but it almost never works, so this door is closed for them.
-    벤: 심판 개시 거부는 거의 불가능해요. 재심리를 요청할 순 있지만 거의 안 통해요. 이 문은 그쪽한텐 닫힌 거예요.
+069. BEN: Not on a denial of institution. They can ask for a rehearing, but that almost never works, so this door is closed for them.
+    벤: 심판 개시 거부는 항소가 거의 안 돼요. 재심리를 요청할 순 있지만 거의 안 통해요. 이 문은 그쪽한텐 닫힌 거예요.
 
 070. GLORIA: How much did we spend on this IPR fight?
     글로리아: 이 IPR 싸움에 우리가 얼마 썼어요?
 
-071. BEN: About a hundred and eighty thousand since March. Northgate didn't cover it, since it started before the funding deal.
+071. BEN: About a hundred and eighty thousand since March. Northgate didn't cover it, because it started before the funding deal.
     벤: 3월부터 18만 달러쯤이요. 투자 계약 전에 시작된 거라 노스게이트가 안 냈어요.
 
 072. GLORIA: A hundred and eighty thousand for a "no," and I'll take it.
     글로리아: 18만 달러짜리 '안 돼'라. 기꺼이 받을게요.
 
-073. BEN: It's the most expensive "no" you'll ever love. One more thing, Megan Cho is going to call you. The decision is public, and she wants a comment.
+073. BEN: It's the most expensive "no" you'll ever love. One more thing: Megan Cho is going to call you. The decision is public, and she wants a comment.
     벤: 당신이 사랑하게 될 제일 비싼 '안 돼'죠. 하나 더, 메건 조가 전화할 거야. 결정이 공개됐으니 코멘트를 원할 거야.
 
 074. SAM: What do I say? You know I'm terrible at this.
@@ -276,7 +276,7 @@
 087. SAM: I heard. We're pleased the patent office agreed that our patent is strong. We look forward to the ITC case.
     샘: 들었어요. 특허청이 우리 특허가 탄탄하다는 데 동의해 줘서 기쁩니다. ITC 사건을 기대합니다.
 
-088. MEGAN: That was very boring, and Ben wrote it, didn't he?
+088. MEGAN: That was very boring. Ben wrote it, didn't he?
     메건: 엄청 지루하네요. 벤이 써 줬죠?
 
 089. SAM: Can I quote you on that?
@@ -390,7 +390,7 @@
 125. EARL: It's four, and Betsy's waiting for Wen's ugly pump.
     얼: 네 시다. 베치가 웬의 못생긴 펌프를 기다리고 있어.
 
-126. WEN: It spins, with a flow rate at ninety-four percent of target and the temperature fine. It's loud, because the plastic housing vibrates, but a metal housing will fix that.
+126. WEN: It spins. The flow rate is ninety-four percent of target, and the temperature is fine. It's loud, because the plastic housing vibrates, but a metal housing will fix that.
     웬: 돌아가요. 유량은 목표치의 94퍼센트, 온도는 괜찮아요. 플라스틱 하우징이 떨려서 시끄러운데, 금속 하우징으로 바꾸면 해결돼요.
 
 127. SAM: Ninety-four percent, on the first try.
@@ -414,7 +414,7 @@
 133. GLORIA: I know, and now look at the board.
     글로리아: 알아. 그리고 칠판 좀 봐.
 
-134. SAM: It says "four weeks," when it was seven last week. Gloria, how is it four on the best day in months?
+134. SAM: It says "four weeks," and it was seven last week. Gloria, how is it four on the best day in months?
     샘: '4주.' 지난주엔 7주였잖아요. 글로리아, 몇 달 만에 최고의 날에 어떻게 4주예요?
 
 135. GLORIA: Because Wen called Indiana. Tell him, honey.
@@ -423,7 +423,7 @@
 136. WEN: The magnet company in Indiana got forty calls today too, because everybody wants ferrite now. They said, "We'll give Ferrox its allocation for the next six months, because you're loyal. But we need payment up front. Today."
     웬: 인디애나 자석 회사도 오늘 전화를 마흔 통 받았대요. 이제 다들 페라이트를 원하니까요. 그쪽에서 '페록스는 충실한 고객이니 앞으로 6개월 배정 물량을 드리겠다. 대신 선결제가 필요하다. 오늘.'이래요.
 
-137. SAM: Prepayment, so how much are we talking about?
+137. SAM: Prepayment? How much are we talking about?
     샘: 선결제라. 얼마나요?
 
 138. GLORIA: Four hundred and thirty thousand dollars for six months of magnets. If we don't pay by Monday, they sell our allocation to the next company in line, and there's a long line.
@@ -459,7 +459,7 @@
 148. SAM: The week Minjun comes back. Gloria, I won't miss payroll, because I've never missed payroll, not once in nine years.
     샘: 민준이 돌아오는 주. 글로리아, 월급 못 주는 일은 없을 거예요. 9년 동안 한 번도 안 밀렸어요.
 
-149. GLORIA: I know, baby, since I've been here for most of those years. That's why I'm writing it in red.
+149. GLORIA: I know, baby, because I've been here for most of those years. That's why I'm writing it in red.
     글로리아: 알아, 얘. 그 세월 대부분을 내가 여기 있었잖아. 그래서 빨간색으로 쓰는 거야.
 
 150. SAM: Then write it in red, and tomorrow, we sell. Let's see if it spins.

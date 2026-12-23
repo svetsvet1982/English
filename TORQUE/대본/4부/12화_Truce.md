@@ -27,13 +27,13 @@
 004. DARNELL: Mine says the same thing, with a picture of two guys shaking hands.
     대넬: 내 것도 똑같아. 두 사람이 악수하는 사진이랑.
 
-005. JAYDEN: Is that good? It sounds good, because a deal is good, right?
+005. JAYDEN: Is that good? It sounds good, and a deal is good, right?
     제이든: 그거 좋은 거예요? 좋은 것 같은데. 합의면 좋은 거잖아요, 그렇죠?
 
 006. EARL: That depends on who you are, kid, so ask Wen.
     얼: 누구냐에 따라 다르지, 얘야. 웬한테 물어봐.
 
-007. SAM: Morning, everybody, gather around. I see you've all read the news, so Wen, walk us through the short version.
+007. SAM: Morning, everybody, gather around. I see you've all read the news. Wen, walk us through the short version.
     샘: 다들 좋은 아침, 모여요. 다들 뉴스 본 것 같네요. 웬, 짧게 정리해 줘요.
 
 008. WEN: Here's the short version. The big rules China announced on October ninth, the five new elements and the rule about foreign products, are all paused for one year.
@@ -58,7 +58,7 @@
     웬: 그건 그대로예요. 근데 중국이 허가를 쉽게 해 주겠대요. 자석이 더 풀릴 거예요. 전부는 아니지만 올여름보다는 많이요.
 
 015. DARNELL: And what did we give them? Nobody gives something for nothing.
-    대넬: 그럼 우린 뭘 줬어? 공짜로 주는 사람은 없잖아.
+    대넬: 그럼 우린 뭘 줬어요? 공짜로 주는 사람은 없잖아요.
 
 016. WEN: Washington cut some tariffs on Chinese goods and paused some rules of its own, and China promised to buy American soybeans again. Everybody gave a little.
     웬: 워싱턴은 중국산 관세 일부를 내리고 자기 규칙 몇 개를 유예했어요. 중국은 미국 콩을 다시 사겠다고 약속했고요. 다들 조금씩 양보한 거예요.
@@ -75,7 +75,7 @@
 020. WEN: Almost everybody, yes.
     웬: 거의 다요.
 
-021. JAYDEN: Who isn't, when everybody I know is smiling at their phone?
+021. JAYDEN: Who isn't? Everybody I know is smiling at their phone.
     제이든: 누가 안 행복한데요? 제가 아는 사람은 다 휴대폰 보면서 웃고 있는데.
 
 022. WEN: Us.
@@ -126,7 +126,7 @@
 037. GLORIA: Twenty-five years at a bank did, baby, so I'm fluent.
     글로리아: 은행 25년이 가르쳐 줬지, 얘. 원어민 수준이야.
 
-038. SAM: Who's it from, one of the October ninth people?
+038. SAM: Who's it from? One of the October ninth people?
     샘: 누구한테서 온 거야? 10월 9일에 연락 온 데 중 하나?
 
 039. TYLER: It's the pump company in Indiana that called on October ninth, and they hadn't even signed anything yet.
@@ -177,7 +177,7 @@
 054. TYLER: Sam, the robotics startup in Pittsburgh is "pausing the conversation," in their words.
     타일러: 샘, 피츠버그 로봇 스타트업이 '대화를 잠시 멈추겠대요.' 그쪽 표현이에요.
 
-055. SAM: Everybody's pausing today, so it's the word of the day.
+055. SAM: Everybody's pausing today, so that's the word of the day.
     샘: 오늘은 다들 멈추네. 오늘의 단어다.
 
 056. TYLER: And the farm pump guy said, "Let's revisit in the spring," but I don't think he means it.
@@ -222,7 +222,7 @@
 069. SAM: You did. So what do I bring you by Christmas?
     샘: 그랬지. 그럼 크리스마스까지 뭘 가져가면 돼?
 
-070. FRANK: The same as before, a pump that works, but now bring a price too, a real price, not a scared-customer price.
+070. FRANK: The same as before: a pump that works. But now bring a price too, a real price, not a scared-customer price.
     프랭크: 전이랑 똑같아. 작동하는 펌프. 근데 이번엔 가격도 가져와. 진짜 가격. 겁먹은 고객용 가격 말고.
 
 071. SAM: I hear you, Frank. A real price, by Christmas.
@@ -252,7 +252,7 @@
 079. GLORIA: Okay, that's survivable. It's not good, but it's survivable.
     글로리아: 알았어. 버틸 만하네. 좋진 않지만 버틸 만해.
 
-080. TYLER: Sam, one more email, because Calloway put out a press release twenty minutes ago.
+080. TYLER: Sam, one more email. Calloway put out a press release twenty minutes ago.
     타일러: 샘, 이메일 하나 더요. 캘러웨이가 20분 전에 보도자료를 냈어요.
 
 081. SAM: Read it to us.
@@ -270,7 +270,7 @@
 085. WEN: Big companies can afford to hedge, because they have money for two bets. We have money for one.
     웬: 대기업은 분산할 여유가 있어요. 두 군데 걸 돈이 있으니까요. 우린 한 군데 걸 돈밖에 없어요.
 
-086. GLORIA: Less than one, so look at the board.
+086. GLORIA: Less than one, so take a look at the board.
     글로리아: 한 군데도 안 돼. 칠판 봐.
 
 087. SAM: Still four weeks, even after Atlas paid?
@@ -291,8 +291,8 @@
 092. GLORIA: Thank you. I'll start with a question. Since April fourth, how much of our new business came because people were scared of China?
     글로리아: 고마워. 질문으로 시작할게. 4월 4일 이후로 새로 들어온 일 중에 사람들이 중국을 무서워해서 들어온 게 얼마나 돼?
 
-093. TYLER: Honestly, most of it. Haverford came back in April because their magnets stopped, Atlas called because their plant stopped, and everybody on October ninth.
-    타일러: 솔직히 대부분이요. 해버퍼드는 4월에 자석이 끊겨서 돌아왔고, 아틀라스는 공장이 멈춰서 전화했고, 10월 9일엔 다들 그랬고요.
+093. TYLER: Honestly, most of it. Haverford came back in April because their magnets stopped, Atlas called because their plant stopped, and on October ninth, everybody called.
+    타일러: 솔직히 대부분이요. 해버퍼드는 4월에 자석이 끊겨서 돌아왔고, 아틀라스는 공장이 멈춰서 전화했고, 10월 9일엔 다들 전화했고요.
 
 094. GLORIA: Right, so we've been growing on fear. Fear is a great customer, because fear pays fast and doesn't argue about price. But fear has an expiration date, and today we found out what it is.
     글로리아: 맞아. 그러니까 우린 두려움을 먹고 컸어. 두려움은 훌륭한 고객이야. 돈도 빨리 주고 가격 갖고 안 따지지. 근데 두려움엔 유효기간이 있어. 오늘 그게 언젠지 알게 됐고.
@@ -309,7 +309,7 @@
 098. WEN: That's the question you wrote on the whiteboard in April, and nobody erased it.
     웬: 그거 샘이 4월에 화이트보드에 쓴 질문이에요. 아무도 안 지웠어요.
 
-099. SAM: Then let's answer it, and Wen, you go first.
+099. SAM: Then let's answer it. Wen, you go first.
     샘: 그럼 답해 봐요. 웬부터.
 
 100. WEN: Efficiency. Thanks to the Governor, our motors use less power than most rare earth motors doing the same job, and version five runs twelve percent cooler. Haverford's machines pass the efficiency rules more easily with our motor, and none of that is about China.
@@ -330,7 +330,7 @@
 105. SAM: Efficiency, because every watt saved is money for the customer. Over ten years, a washing machine with our motor saves the family electricity, and Haverford can put that on the box.
     샘: 효율이요. 아끼는 전력 1와트가 다 고객 돈이에요. 우리 모터 들어간 세탁기는 10년 동안 가정 전기료를 아껴 줘요. 해버퍼드가 그걸 상자에 써 붙일 수 있어요.
 
-106. GLORIA: That's one, efficiency is money. Write it down, Tyler.
+106. GLORIA: That's one: efficiency is money. Write it down, Tyler.
     글로리아: 그게 하나. 효율은 돈이다. 적어, 타일러.
 
 107. WEN: And insurance, because a Ferrox motor is an insurance policy. If China closes the tap again in November 2026, the customer who already uses our motor doesn't stop. Insurance has a price, and people pay for it every month, even when nothing happens.
@@ -348,7 +348,7 @@
 111. SAM: So here's what I'm hearing. We stop selling fear, and we sell three things: efficiency that saves money, speed nobody else has, and insurance for the day the truce ends.
     샘: 그러니까 정리하면 이거네요. 두려움 파는 건 그만하고, 세 가지를 판다. 돈을 아껴 주는 효율, 아무도 못 따라오는 속도, 그리고 휴전이 끝나는 날을 위한 보험.
 
-112. GLORIA: And price, so don't forget price. Frank wants three dollars, and we have to find three dollars, Sam.
+112. GLORIA: And price, so don't you forget price. Frank wants three dollars, and we have to find three dollars, Sam.
     글로리아: 그리고 가격. 가격 잊지 마. 프랭크가 3달러를 원해. 3달러를 찾아내야 해, 샘.
 
 113. WEN: I can find a dollar in the design, with fewer laminations and a smaller magnet, and the Governor does the rest.
@@ -373,9 +373,9 @@
     샘: 소리 내서 읽어 봐.
 
 120. TYLER: "Sam! L-1A approved this morning. Embassy interview November 12. Mr. Park says the board voted to stay in Georgia. Also, Seoul and Washington signed a big deal yesterday. Proper turkey soon."
-    타일러: "샘! 오늘 아침 L-1A 승인됐어요. 대사관 인터뷰 11월 12일. 박 대표님이 이사회가 조지아에 남기로 의결했대요. 그리고 어제 서울이랑 워싱턴이 큰 합의에 서명했어요. 곧 제대로 된 칠면조."
+    타일러: "샘! 오늘 아침 L-1A 승인됐어. 대사관 인터뷰 11월 12일. 박 사장님이 이사회가 조지아에 남기로 의결했대. 그리고 어제 서울이랑 워싱턴이 큰 합의에 서명했어. 곧 제대로 된 칠면조."
 
-121. EARL: Proper turkey, what does that mean? Is that Korean?
+121. EARL: Proper turkey? What does that mean? Is that Korean?
     얼: 제대로 된 칠면조? 그게 무슨 뜻이야? 한국말이야?
 
 122. SAM: It means he's coming back for Thanksgiving, the right way.
@@ -420,7 +420,7 @@
 135. SAM: Sorry, it was a long day, with the truce, the customers, and the board.
     샘: 미안. 긴 하루였어. 휴전, 고객들, 칠판.
 
-136. LILY: Dad, I submitted it to Purdue, early action, two days before the deadline. I decided on our visit in August.
+136. LILY: Dad, I submitted my Purdue application, early action, two days before the deadline. I decided on our visit in August.
     릴리: 아빠, 나 제출했어요. 퍼듀, 조기 지원. 마감 이틀 전에요. 8월에 갔을 때 정했어요.
 
 137. SAM: You submitted it? Lil, that's huge. Is it mechanical engineering?
@@ -442,7 +442,7 @@
     에린: 샘, 노트북 알림 울렸다. 저녁 먹는데 열기만 해 봐.
 
 143. SAM: I won't. I'll just look at who it's from. "Linda Farrow, Contracting Officer, Army Contracting Command, Redstone Arsenal."
-    샘: 안 열어. 누가 보냈는지만 볼게. "린다 패로, 계약관, 육군 계약사령부, 레드스톤 아병창."
+    샘: 안 열어. 누가 보냈는지만 볼게. "린다 패로, 계약관, 육군 계약사령부, 레드스톤 병기창."
 
 144. ERIN: The Army, really?
     에린: 육군이라고?

@@ -19,7 +19,7 @@
     타일러: 소리 키워요. 곧 시작해요. 저것 봐요. 밖이 너무 추워서 행사를 통째로 실내로 옮겼대요.
 
 002. EARL: It's eleven degrees in Washington and six degrees here, and nobody's moving our factory indoors.
-    얼: 워싱턴이 영하 11도래. 여긴 영하 14도고. 우리 공장은 아무도 실내로 안 옮겨 주잖아.
+    얼: 워싱턴이 영하 12도래. 여긴 영하 14도고. 우리 공장은 아무도 실내로 안 옮겨 주잖아.
 
 003. PATTY: Our factory is already indoors, Earl, in case you didn't notice.
     패티: 우리 공장은 이미 실내에 있잖아요, 얼. 혹시 모르셨을까 봐요.
@@ -39,7 +39,7 @@
 008. SAM: That's very diplomatic of you, Patty.
     샘: 아주 외교적이네요, 패티.
 
-009. PATTY: I raised three teenagers in one small house, and you learn to keep the peace.
+009. PATTY: I raised three teenagers in one small house. You learn to keep the peace.
     패티: 작은 집에서 10대 애 셋을 키웠거든요. 평화 유지하는 법을 배우게 돼요.
 
 010. TYLER: Shh, he's talking. Listen to that, he just said tariffs again.
@@ -51,7 +51,7 @@
 012. WEN: You'll see it on a bill, probably soon. The question is which bill and how big.
     웬: 청구서에 찍힐 거예요. 아마 곧요. 문제는 어느 청구서에, 얼마나 크게냐죠.
 
-013. SAM: Okay, everybody can watch for twenty more minutes. But at one o'clock we have something more important, because motor number two thousand goes on Betsy.
+013. SAM: Okay, everybody can watch for twenty more minutes. But at one o'clock we have something more important: motor number two thousand goes on Betsy.
     샘: 좋아, 다들 20분 더 봐도 돼. 근데 한 시엔 더 중요한 일이 있어. 2,000번째 모터가 베치에 올라가.
 
 014. DARNELL: Two thousand already? We were only at seven hundred on Christmas.
@@ -111,10 +111,10 @@
 032. SAM: Then it must be true. That's two thousand motors on schedule, and Nina's second shipment goes out on Friday. Thank you all, really, from the bottom of my heart.
     샘: 그럼 맞는 말이겠네. 모터 2,000개, 일정대로야. 니나 두 번째 출하는 금요일에 나가. 다들 진심으로 고마워.
 
-033. GLORIA: And I have one more announcement. Darnell and Patty, Sam signed the paperwork this morning. You're not trainees anymore, you're full-time employees with benefits, starting today.
+033. GLORIA: And I have one more announcement. Darnell and Patty, Sam signed the paperwork this morning. You're not trainees anymore. You're full-time employees with benefits, starting today.
     글로리아: 그리고 하나 더 발표할게. 대넬, 패티, 오늘 아침에 샘이 서류에 서명했어. 이제 수습이 아니야. 오늘부터 복리후생 있는 정규직이야.
 
-034. PATTY: Full-time, really, with health insurance and everything?
+034. PATTY: Full-time, really? With health insurance and everything?
     패티: 정규직이요? 진짜요? 건강보험이랑 다요?
 
 035. GLORIA: With health insurance and everything, honey.
@@ -160,7 +160,7 @@
     샘: 톨레도 일은 어떻게 아세요?
 
 049. VICTORIA: I told you, Sam, it's a small industry. Mr. Brezinski has been very loud about the fake bearings, and he's been warning everybody. He called our purchasing department too.
-    빅토리아: 말했잖아요, 샘. 작은 업계라고. 브레진스키 씨가 가짜 베어링 얘기를 아주 크게 하고 다녀요. 다들한테 경고하고 있죠. 저희 구매팀에도 전화했어요.
+    빅토리아: 말했잖아요, 샘. 작은 업계라고. 브레진스키 씨가 가짜 베어링 얘기를 아주 크게 하고 다녀요. 모두한테 경고하고 있죠. 저희 구매팀에도 전화했어요.
 
 050. SAM: Good, that's exactly what he should do. Somebody has to warn people.
     샘: 잘됐네요. 딱 그래야죠. 누군가는 사람들한테 경고해야 하니까.
@@ -168,7 +168,7 @@
 051. VICTORIA: I agree, but I'm not calling to talk about bearings. My board meets on Thursday, and I promised them I would try one more time.
     빅토리아: 동의해요. 근데 베어링 얘기하려고 전화한 건 아니에요. 목요일에 이사회가 열리는데, 한 번 더 시도해 보겠다고 약속했거든요.
 
-052. SAM: Try what, exactly, when I thought my answer in November was pretty clear?
+052. SAM: Try what, exactly? I thought my answer in November was pretty clear.
     샘: 뭘 시도해요? 11월 제 대답이 꽤 분명했던 것 같은데요.
 
 053. VICTORIA: Thirty-five million dollars in cash, for one hundred percent of Ferrox. Your people keep their jobs for three years instead of two, and production stays in Ohio for at least eighteen months.
@@ -201,7 +201,7 @@
 062. SAM: Martin runs motor development, not automation. I looked it up myself.
     샘: 마틴은 모터 개발 책임자예요. 자동화가 아니라. 제가 직접 찾아봤어요.
 
-063. VICTORIA: Martin runs several things. Sam, I didn't call to talk about personnel, I called with thirty-five million dollars, and I'd like your answer.
+063. VICTORIA: Martin runs several things. Sam, I didn't call to talk about personnel. I called with thirty-five million dollars, and I'd like your answer.
     빅토리아: 마틴은 여러 가지를 맡고 있어요. 샘, 인사 얘기하려고 전화한 게 아니에요. 3,500만 달러를 들고 전화한 거고, 대답을 듣고 싶어요.
 
 064. SAM: Can I think about it until Thursday? I want to talk to my wife.
@@ -258,7 +258,7 @@
 081. DONNA: Thirty-six people on a Monday night in January? Sam Kowalski, did you rob a bank?
     도나: 1월 월요일 밤에 서른여섯 명? 샘 코왈스키, 은행 털었니?
 
-082. SAM: Something like that, Donna, or the opposite, actually, since the bank robbed me. Pie for everybody, please, all kinds.
+082. SAM: Something like that, Donna. Actually, it's the opposite, since the bank robbed me. Pie for everybody, please, all kinds.
     샘: 비슷해요, 도나. 사실 반대죠. 은행이 절 털었거든요. 다들 파이 주세요. 종류별로요.
 
 083. DONNA: All kinds? Honey, I'll have to call my sister to come in and help.
@@ -339,16 +339,16 @@
 108. TYLER: Yes!
     타일러: 좋았어!
 
-109. SAM: But I want everybody to understand what that means. It means a hard spring, and Calloway will try to beat us with money, with lawyers, and with their size. Some days you'll wonder if I was crazy.
+109. SAM: But I want everybody to understand what that means. It means a hard spring. Calloway will try to beat us with money, with lawyers, and with their size, and some days you'll wonder if I was crazy.
     샘: 근데 그게 무슨 뜻인지 다들 알았으면 해. 힘든 봄이 온다는 거야. 캘러웨이는 돈으로, 변호사로, 덩치로 우릴 이기려 할 거고. 어떤 날은 내가 미쳤었나 싶을 거야.
 
 110. EARL: Some days? Kid, I wonder about that every single day.
     얼: 어떤 날? 꼬마야, 난 매일 그 생각 해.
 
-111. SAM: That's fair enough. Okay, that's the speech, so Donna, where's the pie?
+111. SAM: That's fair enough. Okay, that's the speech. Donna, where's the pie?
     샘: 인정. 자, 연설 끝. 도나, 파이 어디 있어요?
 
-112. DONNA: Right here, honey, apple, cherry, pecan, and coconut cream. And I heard all of that, and for the record, I wouldn't sell either.
+112. DONNA: Right here, honey: apple, cherry, pecan, and coconut cream. And I heard all of that, and for the record, I wouldn't sell either.
     도나: 여기 있어, 얘. 사과, 체리, 피칸, 코코넛 크림. 그리고 다 들었는데, 분명히 말해 두자면 나라도 안 팔아.
 
 113. GLORIA: Sam, sit with me for a second.
@@ -358,12 +358,12 @@
     샘: CFO 대화예요, 친구 대화예요?
 
 115. GLORIA: It's an Erin conversation. Call her before Thursday, not after. She should hear the number from you, and she should agree.
-    글로리아: 에린 대화야. 목요일 전에 전화해. 후 말고. 그 숫자는 너한테 직접 들어야 하고, 에린도 동의해야 해.
+    글로리아: 에린 대화야. 목요일 전에 전화해. 그 뒤에 말고. 그 숫자는 너한테 직접 들어야 하고, 에린도 동의해야 해.
 
 116. SAM: You're right, Gloria. I'll call her tonight, before I talk to anybody else.
     샘: 맞아요, 글로리아. 오늘 밤 다른 누구보다 먼저 전화할게요.
 
-117. GLORIA: Good boy, now go eat your pie.
+117. GLORIA: Good boy. Now go eat your pie.
     글로리아: 착하다. 이제 가서 파이 먹어.
 
 118. WEN: Sam, there's one more thing I keep thinking about. Victoria said they're launching something in the spring.
@@ -408,8 +408,8 @@
 131. STAN: Because it's true four hundred times. Sit down, I saved you the newspaper. Did you get to watch the swearing-in?
     스탠: 사백 번 다 맞는 말이니까. 앉아라. 신문 남겨 뒀다. 취임 선서는 봤냐?
 
-132. SAM: Some of it, on the break room TV. Half the factory cheered, and half of them ate cookies quietly, but nobody threw anything.
-    샘: 조금요. 휴게실 TV로요. 공장 절반은 환호하고, 절반은 조용히 쿠키 먹었어요. 아무도 뭘 던지진 않았어요.
+132. SAM: Some of it, on the break room TV. Half the factory cheered, and the other half ate cookies quietly, but nobody threw anything.
+    샘: 조금요. 휴게실 TV로요. 공장 절반은 환호하고, 나머지 절반은 조용히 쿠키 먹었어요. 아무도 뭘 던지진 않았어요.
 
 133. STAN: Good, that's how it should be. When I was at Moraine, guys on my line voted every different way, and we still built the same cars together.
     스탠: 잘됐다. 그래야지. 모레인 있을 때 우리 라인 사람들은 다 다르게 투표했어도 같은 차를 같이 만들었다.
@@ -441,7 +441,7 @@
 142. SAM: I'm saying no on Thursday. Dad, are you proud of me, or do you think I'm crazy?
     샘: 목요일에 거절할 거예요. 아버지, 제가 자랑스러우세요, 아니면 미쳤다고 생각하세요?
 
-143. STAN: Both, because that's what being a father is. Your phone's buzzing again, and you should get a quieter phone.
+143. STAN: Both, because that's what being a father is. Your phone's buzzing again. You should get a quieter phone.
     스탠: 둘 다. 아버지란 게 그런 거다. 또 전화 울린다. 좀 조용한 전화 사라.
 
 144. SAM: It's an email from Haverford Appliance, the washing machine company in Findlay.

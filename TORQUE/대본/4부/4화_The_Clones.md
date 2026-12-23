@@ -21,8 +21,8 @@
 002. SAM: Thanks, Earl, and morning, everybody. What spins today?
     샘: 고마워요, 얼. 다들 좋은 아침. 오늘은 뭐 돌려?
 
-003. EARL: Four hundred Atlas seat motors, three hundred Haverford washers, and the last batch of Rivet hubs before Labor Day, all on Betsy by noon.
-    얼: 아틀라스 시트 모터 400개, 해버퍼드 세탁기 300개, 그리고 노동절 전 마지막 리벳 허브 물량. 전부 정오까지 베치에 올린다.
+003. EARL: Four hundred Atlas seat motors, three hundred Haverford washer motors, and the last batch of Rivet hubs before Labor Day, all on Betsy by noon.
+    얼: 아틀라스 시트 모터 400개, 해버퍼드 세탁기 모터 300개, 그리고 노동절 전 마지막 리벳 허브 물량. 전부 정오까지 베치에 올린다.
 
 004. SAM: Good. Tyler, you said you had news, and you've been bouncing around since six-thirty.
     샘: 좋아요. 타일러, 소식 있다며? 여섯 시 반부터 계속 들떠 있던데.
@@ -36,7 +36,7 @@
 007. TYLER: VoltMax is gone, the fake Ferrox motor that smoked on Betsy in forty-one minutes! I checked at five a.m., and every one of them says "Currently unavailable."
     타일러: 볼트맥스가 사라졌어요! 베치에서 41분 만에 연기 났던 그 가짜 페록스 모터요. 새벽 다섯 시에 확인했는데 전부 '현재 구매 불가'예요!
 
-008. PATTY: You mean the one with the fake reviews, that said "rare-earth-free" and had a neodymium magnet inside?
+008. PATTY: You mean the one with the fake reviews that said "rare-earth-free" but had a neodymium magnet inside?
     패티: 가짜 리뷰 달린 그거? '희토류 없음'이라면서 안에 네오디뮴 자석 들어 있던 거?
 
 009. TYLER: That one, gone, poof, like it was never there.
@@ -120,10 +120,10 @@
 035. GLORIA: Are those real reviews or fake reviews?
     글로리아: 진짜 리뷰야, 가짜 리뷰야?
 
-036. TYLER: Real, I think, and that's the worst part. People like it, since it works. It's ours.
-    타일러: 진짜 같아요. 그게 제일 최악이에요. 사람들이 좋아해요. 잘 돌아가니까요. 우리 거니까요.
+036. TYLER: Real, I think, and that's the worst part. People like it because it works, since it's ours.
+    타일러: 진짜 같아요. 그게 최악이에요. 사람들이 좋아해요. 잘 돌아가니까요. 우리 거니까요.
 
-037. SAM: Okay, Tyler, you're on this today, so every listing that uses our name or our photos or claims anything false, we report. Wen, can you help him tell the real claims from the false ones?
+037. SAM: Okay, Tyler, you're on this today. Every listing that uses our name or our photos, or claims anything false, we report. Wen, can you help him tell the real claims from the false ones?
     샘: 좋아. 타일러, 오늘은 이거 맡아. 우리 이름이나 사진을 쓰거나 거짓 주장 하는 판매 글은 전부 신고해. 웬, 진짜 주장이랑 거짓 주장 구분하는 거 도와줄 수 있어요?
 
 038. WEN: I can, but Sam, you know we can't take down the Calloway kits yet, not until the ITC.
@@ -177,7 +177,7 @@
 054. LILY: Done, but what about this one, "Ferox Motion Compatible," with one R?
     릴리: 됐어요. 근데 이건요? 'Ferox Motion 호환', R이 하나예요.
 
-055. TYLER: Ugh, that's the trademark game, where they use a name that's almost ours so people get confused, so we report it as a trademark issue.
+055. TYLER: Ugh, that's the trademark game. They use a name that's almost ours so people get confused, and we report that as a trademark issue.
     타일러: 으, 그게 상표 게임이야. 사람들 헷갈리게 우리랑 거의 같은 이름을 쓰는 거. 상표 문제로 신고해.
 
 056. LILY: Is our name actually a trademark?
@@ -189,13 +189,13 @@
 058. LILY: What's the brand registry?
     릴리: 브랜드 등록제는 뭔데요?
 
-059. TYLER: In plain English, it's a special list on the big shopping site, where if you prove you own a trademark, they give you better tools to find copycats and report them faster, usually.
-    타일러: 쉬운 말로, 큰 쇼핑 사이트에 있는 특별 명단이야. 상표 주인이라는 걸 증명하면 따라쟁이를 찾아서 신고하는 더 좋은 도구를 줘. 더 빨리. 보통은.
+059. TYLER: In plain English, it's a special program on the big shopping site. If you prove you own a trademark, they give you better tools to find copycats and report them faster, usually.
+    타일러: 쉬운 말로, 큰 쇼핑 사이트에 있는 특별 제도야. 상표 주인이라는 걸 증명하면 따라쟁이를 찾아서 신고하는 더 좋은 도구를 줘. 더 빨리. 보통은.
 
 060. LILY: "Usually," you said.
     릴리: '보통은'이라고요.
 
-061. TYLER: Usually. Okay, report it, and then next.
+061. TYLER: Usually. Okay, report it, and then on to the next one.
     타일러: 보통은. 자, 신고하고 다음 거.
 
 062. LILY: This one's weird. It's a ZipTorque kit, but the description says "Designed in Dayton, Ohio."
@@ -228,11 +228,11 @@
 071. LILY: Okay, that's twelve reported and twenty-eight left. Wait, this one is new. It wasn't here an hour ago.
     릴리: 좋아요, 열두 개 신고했고 스물여덟 개 남았어요. 잠깐, 이건 새 거예요. 한 시간 전엔 없었어요.
 
-072. TYLER: Let me see. "VoltMaxx," with two X's, the same photo and the same box, but two hundred and nine dollars now. Of the duty.
+072. TYLER: Let me see. "VoltMaxx," with two X's, the same photo and the same box, but it's two hundred and nine dollars now because of the duty.
     타일러: 보자. 'VoltMaxx', X가 두 개. 사진도 같고 상자도 같은데, 관세 때문에 이제 209달러네.
 
-073. LILY: They came back in one morning?
-    릴리: 하루 아침에 다시 나타났다고요?
+073. LILY: They came back in a single morning?
+    릴리: 하루아침에 다시 나타났다고요?
 
 074. TYLER: With an extra X, yeah. This is the whack-a-mole game, where you hit one and another one pops up.
     타일러: X 하나 더 붙여서. 이게 두더지 잡기야. 하나 때리면 다른 게 튀어나와.
@@ -255,7 +255,7 @@
 080. PATTY: Look at this, a customer in Indiana sent it back and says his Ferrox motor died after two weeks, but this isn't ours.
     패티: 이거 봐. 인디애나 고객이 반품한 건데 페록스 모터가 2주 만에 죽었대. 근데 이거 우리 거 아니야.
 
-081. TYLER: How can you tell, when it looks exactly like ours to me?
+081. TYLER: How can you tell? It looks exactly like ours to me.
     타일러: 어떻게 알아요? 제 눈엔 우리 거랑 똑같은데.
 
 082. PATTY: Our serial numbers are laser-etched, but this one is a sticker, and the screws are the wrong color, silver instead of our black.
@@ -279,7 +279,7 @@
 088. PATTY: You'd really do that for us?
     패티: 정말 해 줄래?
 
-089. LILY: Sure. Hi, this is Lily from Ferrox Motion, and I'm calling about the motor you returned, so could you tell me where you bought it? Uh-huh, uh-huh, the link from a video? Okay, can you send it? Thank you so much.
+089. LILY: Sure. Hi, this is Lily from Ferrox Motion. I'm calling about the motor you returned, and could you tell me where you bought it? Uh-huh, uh-huh, the link from a video? Okay, can you send it? Thank you so much.
     릴리: 그럼요. 안녕하세요, 페록스 모션의 릴리인데요, 반품하신 모터 때문에 전화드렸어요. 어디서 사셨는지 알려 주실 수 있을까요? 네, 네, 영상에 있는 링크요? 그거 보내 주실 수 있으세요? 정말 감사합니다.
 
 090. TYLER: She's better at this than I am.
@@ -297,7 +297,7 @@
 094. WEN: So the fake is not only selling our name, it's selling our reputation, and when it breaks, we get the blame.
     웬: 그러니까 가짜가 우리 이름만 파는 게 아니라 우리 평판을 팔고 있는 거네요. 고장 나면 욕은 우리가 먹고요.
 
-095. TYLER: Exactly, and I need Ben for this, so Lily, keep reporting. You're doing great.
+095. TYLER: Exactly, and I need Ben for this. Lily, keep reporting, because you're doing great.
     타일러: 바로 그거예요. 이건 벤이 필요해요. 릴리, 계속 신고해. 아주 잘하고 있어.
 
 096. BEN: Tyler, it's the Friday before Labor Day, and I'm in my car with a cooler full of hot dogs, so this had better be good.
@@ -318,7 +318,7 @@
 101. SAM: Then why didn't we do that months ago?
     샘: 그럼 왜 몇 달 전에 안 했지?
 
-102. BEN: Because months ago, nobody wanted to fake you, and being copied is a compliment, Sam, just an expensive one. The fee is about one hundred ninety dollars per class, which Gloria will like.
+102. BEN: Because months ago, nobody wanted to fake you. Being copied is a compliment, Sam, just an expensive one. The fee is about one hundred ninety dollars per class, which Gloria will like.
     벤: 몇 달 전엔 아무도 당신을 베끼고 싶어 하지 않았으니까. 베낀다는 건 칭찬이야, 샘. 비싼 칭찬이지. 수수료는 분류당 190달러쯤인데, 글로리아가 좋아할 거야.
 
 103. GLORIA: Gloria does like that, and Gloria is right here.
@@ -330,7 +330,7 @@
 105. WEN: Why not, when a copy is a copy?
     웬: 왜요? 복제품은 복제품인데.
 
-106. BEN: Because a customs officer can look at a logo and see it's fake in two seconds, but nobody at the port in Laredo can open a motor and decide if it infringes the four-seventeen, since that needs a judge.
+106. BEN: Because a customs officer can look at a logo and see it's fake in two seconds. But nobody at the port in Laredo can open a motor and decide if it infringes the four-seventeen, because that takes a judge.
     벤: 세관 직원은 로고를 보면 2초 만에 가짜인지 알아요. 근데 라레도 항구에서 모터를 열어 보고 특허 '417을 침해했는지 판단할 수 있는 사람은 없죠. 그건 판사가 해야 해요.
 
 107. WEN: So the ZipTorque kits keep coming in.
@@ -345,13 +345,13 @@
 110. BEN: Until then, it's whack-a-mole, but whack the liars. Every one you take down is one less person who buys a fake, has it break, and blames you.
     벤: 그때까진 두더지 잡기야. 근데 거짓말쟁이는 때려. 하나 내릴 때마다 가짜 사서 고장 나고 당신네 탓하는 사람이 한 명 줄어드니까.
 
-111. LILY: Mr. Adler, it's Lily, and can I ask something?
+111. LILY: Mr. Adler, it's Lily. Can I ask you something?
     릴리: 애들러 변호사님, 릴리예요. 하나 여쭤봐도 돼요?
 
 112. BEN: Lily Kowalski, the robot girl? Of course you can.
     벤: 릴리 코왈스키? 그 로봇 소녀? 물론이지.
 
-113. LILY: If someone makes a video saying "this is basically Ferrox," is that illegal. A guy bought a fake from a video like that?
+113. LILY: If someone makes a video saying "this is basically Ferrox," is that illegal? A guy bought a fake from a video like that.
     릴리: 누가 '이거 사실상 페록스'라고 영상을 만들면 그거 불법이에요? 어떤 분이 그런 영상 보고 가짜를 샀거든요.
 
 114. BEN: Good question, and it depends. If he's paid by the seller and doesn't say so, that's a problem with the Federal Trade Commission, since influencers are supposed to say when they get paid.
@@ -396,10 +396,10 @@
 127. SAM: Nina, how's Brooklyn?
     샘: 니나! 브루클린은 어때?
 
-128. NINA: It's hot, loud, and smelling like garbage, so a normal August. Sam, I have to tell you something, and I want you to sit down.
+128. NINA: It's hot, it's loud, and it smells like garbage, so a normal August. Sam, I have to tell you something, and I want you to sit down.
     니나: 덥고, 시끄럽고, 쓰레기 냄새 나. 평범한 8월이지. 샘, 할 말이 있는데 일단 앉아.
 
-129. SAM: I'm on the loading dock, so I'll sit on a pallet, but is it bad?
+129. SAM: I'm on the loading dock, so I'll sit on a pallet. Is it bad?
     샘: 하역장인데, 팔레트에 앉을게. 나쁜 소식이야?
 
 130. NINA: My sales just doubled, Sam, this week compared to last August, doubled.
@@ -409,7 +409,7 @@
     샘: 두 배? 어떻게? 8월에 매출 두 배 되는 데는 없잖아.
 
 132. NINA: The cheap e-bikes, the ones from overseas that used to ship straight to people's apartments for nothing? Since this morning, they're more expensive, or they're stuck, or they're just gone. Delivery guys are walking into my shop.
-    니나: 싼 전기자전거들, 해외에서 사람들 아파트로 공짜로 바로 배송되던 거요? 오늘 아침부터 더 비싸지거나, 묶여 있거나, 그냥 사라졌어요. 배달 기사들이 우리 가게로 걸어 들어와요.
+    니나: 싼 전기자전거들 있잖아, 해외에서 사람들 아파트로 공짜로 바로 배송되던 거. 오늘 아침부터 더 비싸지거나, 묶여 있거나, 그냥 사라졌어. 배달 기사들이 우리 가게로 걸어 들어와.
 
 133. SAM: That's amazing, Nina, really.
     샘: 진짜 대단하다, 니나.
@@ -421,7 +421,7 @@
     샘: 2,000개라. 얼이 날 죽이겠지만, 할게.
 
 136. NINA: You said yes before you asked anyone, didn't you?
-    니나: 아무한테도 안 물어보고 할게라고 한 거지?
+    니나: 아무한테도 안 물어보고 한다고 한 거지?
 
 137. SAM: Well, Wen is standing right here, looking at me.
     샘: 웬이 지금 바로 옆에서 날 보고 있어.
@@ -432,7 +432,7 @@
 139. NINA: Ha, hi, Wen! One more thing, Sam. A sales rep came into my shop on Tuesday with a ZipTorque kit and said, "Why pay Ohio prices when you can get the same motor for less?"
     니나: 하! 안녕, 웬. 샘, 하나 더. 화요일에 영업사원이 집토크 키트를 들고 우리 가게에 와서는 '똑같은 모터를 싸게 살 수 있는데 왜 오하이오 가격을 내요?' 그러더라.
 
-140. SAM: What did you say to him, and please tell me you were nice?
+140. SAM: What did you say to him? Please tell me you were nice.
     샘: 뭐라고 했어? 제발 착하게 했다고 해 줘.
 
 141. NINA: I said, "Because Ohio answered the phone on Christmas Eve," and then I threw him out, politely, or mostly politely.
@@ -441,7 +441,7 @@
 142. SAM: Thank you, Nina, that means a lot to me.
     샘: 고마워, 니나. 그 말 정말 큰 힘이 된다.
 
-143. NINA: Cash is late, love is on time. Two thousand motors, and talk soon.
+143. NINA: Cash is late, love is on time. Two thousand motors, Sam, and we'll talk soon.
     니나: 현금은 늦어도 사랑은 제때 와. 모터 2,000개. 또 통화하자.
 
 144. EARL: Did I just hear "two thousand by November"?

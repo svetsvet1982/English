@@ -330,8 +330,8 @@
 105. TYLER: Why not? His Chinese magnets just got cut off, and Calloway's motor uses the same magnets. Gary must be panicking.
     타일러: 왜요? 개리네 중국 자석이 방금 끊겼고, 캘러웨이 모터도 같은 자석을 쓰잖아요. 개리 지금 패닉일 텐데요.
 
-106. SAM: He probably is, and that's why I'm not calling. I told him on Wednesday, "You have my number," and if I call him now, it looks like I'm dancing on his grave.
-    샘: 아마 그렇겠지. 그래서 전화 안 하는 거야. 수요일에 "제 번호 있잖아요"라고 했는데, 지금 전화하면 남의 불행 위에서 춤추는 것처럼 보여.
+106. SAM: He probably is, and that's why I'm not calling. I told him on Wednesday, "You have my number," and if I call him now, it looks like I'm gloating.
+    샘: 아마 그렇겠지. 그래서 전화 안 하는 거야. 수요일에 "제 번호 있잖아요"라고 했는데, 지금 전화하면 고소해하는 것처럼 보이잖아.
 
 107. GLORIA: And if you wait, he comes to you, and when he comes to you, the conversation is different.
     글로리아: 그리고 기다리면 그 사람이 너한테 와. 그 사람이 너한테 오면 대화가 달라지고.

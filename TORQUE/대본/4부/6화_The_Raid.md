@@ -84,7 +84,7 @@
 023. SAM: I don't know, but he's saying it over and over, something like "gwaenchana."
     샘: 모르겠어요. 계속 똑같은 말을 해요. '괜찮아' 같은 거요.
 
-024. WEN: "It's okay," so he's telling the young ones it's okay.
+024. WEN: It means "It's okay." He's telling the young ones it's okay.
     웬: '괜찮아'요. 젊은 사람들한테 괜찮다고 하시는 거예요.
 
 025. SAM: Now someone is asking for passports, and Minjun is answering, "We are installing equipment, we are employees of Daesung Precision, and I am the manager."
@@ -96,7 +96,7 @@
 027. SAM: Wait, someone found the phone, and he's saying, "Who is this? Who's on the line?"
     샘: 잠깐, 누가 전화를 찾았어요. '누구야? 누가 통화 중이야?'
 
-028. SAM: This is Sam Kowalski, a business partner of Daesung from Ohio, and these men are installing a machine, so I'm getting them a lawyer.
+028. SAM: This is Sam Kowalski, a business partner of Daesung from Ohio. These men are installing a machine, and I'm getting them a lawyer.
     샘: 샘 코왈스키입니다. 오하이오에서 온 대성의 사업 파트너예요. 이 사람들은 기계를 설치하는 중이고, 제가 변호사를 구하고 있습니다.
 
 029. SAM: He hung up.
@@ -105,13 +105,13 @@
 030. GLORIA: Lord have mercy on them.
     글로리아: 주여, 저들을 불쌍히 여기소서.
 
-031. SAM: Okay, okay, I need to think, so Gloria, who do we know in immigration law?
+031. SAM: Okay, okay, I need to think. Gloria, who do we know in immigration law?
     샘: 좋아, 좋아. 생각 좀 해야겠어요. 글로리아, 우리가 아는 이민법 쪽 사람 있어요?
 
 032. GLORIA: Nobody. Ben does patents, Doug at the bank does mortgages, and I do math.
     글로리아: 아무도 없어. 벤은 특허, 은행의 더그는 주택담보대출, 난 계산.
 
-033. WEN: Sam, on Tuesday night you asked Minjun for the visa list, so did he send it?
+033. WEN: Sam, on Tuesday night you asked Minjun for the visa list. Did he send it?
     웬: 샘, 화요일 밤에 민준 씨한테 비자 명단 달라고 했잖아요. 보냈어요?
 
 034. SAM: He sent it Wednesday, and I forwarded it to Ben, who gave me a name, Hannah Lowe in Atlanta. I had a call with her scheduled for Monday.
@@ -129,7 +129,7 @@
 038. HANNAH: Is this about Bryan County?
     해나: 브라이언 카운티 건이죠?
 
-039. SAM: How did you know, when I haven't told you anything yet?
+039. SAM: How did you know? I haven't told you anything yet.
     샘: 어떻게 아셨어요? 아직 아무 말도 안 했는데.
 
 040. HANNAH: Because my phone has rung forty-one times since yesterday afternoon, and every call is about Bryan County, so tell me exactly what happened, fast.
@@ -147,7 +147,7 @@
 044. HANNAH: Send it to me right now. Here's what's going to happen, Mr. Kowalski. They will probably all be detained and taken to a processing center, most likely Folkston, near the Florida line.
     해나: 지금 바로 보내 주세요. 코왈스키 씨, 앞으로 어떻게 되냐면요, 아마 전원 구금될 거예요. 처리 시설로 옮겨질 거고, 플로리다 경계 근처 포크스턴일 가능성이 제일 커요.
 
-045. SAM: A processing center, so is that a jail?
+045. SAM: A processing center? Is that a jail?
     샘: 처리 시설이요? 그게 감옥이에요?
 
 046. HANNAH: In plain English, it's a detention facility for immigration cases. It's not a criminal jail, but it looks like one and it feels like one, with fences, uniforms, and no phones.
@@ -162,13 +162,13 @@
 049. SAM: What do you mean by scope of work?
     샘: 업무 범위가 무슨 뜻이에요?
 
-050. HANNAH: I mean what exactly they were doing with their hands. A B-1 lets you install equipment your company sold, in some cases, and train people, but it doesn't let you build the building. ESTA is even narrower, meetings, not work.
+050. HANNAH: I mean what exactly they were doing with their hands. A B-1 lets you install equipment your company sold, in some cases, and train people, but it doesn't let you build the building. ESTA is even narrower: meetings, not work.
     해나: 정확히 손으로 뭘 하고 있었냐는 거예요. B-1은 경우에 따라 자기 회사가 판 장비를 설치하고 사람을 교육하는 건 되지만, 건물을 짓는 건 안 돼요. ESTA는 더 좁아요. 회의는 되고, 일은 안 돼요.
 
 051. WEN: They were installing the press, their own company's press, and Mr. Oh doesn't build buildings, he builds presses.
     웬: 그 사람들은 프레스를 설치하고 있었어요. 자기 회사 프레스요. 오 기사님은 건물 안 지어요. 프레스를 짓죠.
 
-052. HANNAH: Good, that helps, so write that down, and get me contracts, invoices for the press, and anything showing what they were hired to do. I'll need all of it by tonight.
+052. HANNAH: Good, that helps. Write that down, and get me contracts, invoices for the press, and anything showing what they were hired to do. I'll need all of it by tonight.
     해나: 좋아요, 도움이 돼요. 적어 두세요. 계약서, 프레스 송장, 무슨 일로 고용됐는지 보여 주는 건 뭐든지요. 오늘 밤까지 전부 필요해요.
 
 053. SAM: What can you do for them right now?
@@ -198,7 +198,7 @@
 061. GLORIA: I heard the number, and I'm not a monster, Sam.
     글로리아: 금액 들었어. 나 괴물 아니야, 샘.
 
-062. HANNAH: There's one more call you need to make, to the Korean consulate in Atlanta. They'll send consular officers to Folkston, who can visit, check that people are okay, and talk to their families.
+062. HANNAH: There's one more call you need to make, to the Korean consulate in Atlanta. They'll send consular officers to Folkston to visit, check that people are okay, and talk to their families.
     해나: 전화 한 통 더 하셔야 해요. 애틀랜타 한국 영사관이요. 포크스턴에 영사를 보낼 거예요. 면회하고, 다들 괜찮은지 확인하고, 가족들이랑 얘기할 수 있어요.
 
 063. SAM: The consulate, okay, thank you, Ms. Lowe.
@@ -213,7 +213,7 @@
 066. SAM: Wade, tell me what you saw.
     샘: 웨이드, 본 대로 말해 줘요.
 
-067. WADE: They took all ten Koreans with zip ties on the wrists, and Mr. Oh didn't fight, he just kept telling the young ones it's okay. They also took fourteen of my subcontractor's guys.
+067. WADE: They took all ten Koreans with zip ties on their wrists, and Mr. Oh didn't fight. He just kept telling the young ones it was okay. They also took fourteen of my subcontractor's guys.
     웨이드: 한국 사람 열 명 전부 데려갔소. 손목에 케이블 타이 채워서. 오 기사님은 저항 안 했어요. 젊은 사람들한테 괜찮다고만 계속 하더이다. 우리 하청업체 사람도 열네 명 데려갔고.
 
 068. SAM: Zip ties, on men who came here to install a machine.
@@ -243,7 +243,7 @@
 076. YOON: Consulate General of the Republic of Korea in Atlanta, this is Consul Yoon speaking.
     윤: 주애틀랜타 대한민국 총영사관, 윤 영사입니다.
 
-077. SAM: Consul Yoon, my name is Sam Kowalski, the American partner of Daesung Precision in Georgia, and ten of their employees were just detained, including the manager, Han Min-jun.
+077. SAM: Consul Yoon, my name is Sam Kowalski, and I'm the American partner of Daesung Precision in Georgia. Ten of their employees were just detained, including the manager, Han Min-jun.
     샘: 윤 영사님, 저는 샘 코왈스키입니다. 조지아에서 대성정밀의 미국 측 파트너예요. 방금 대성 직원 열 명이 구금됐어요. 관리자 한민준 씨도요.
 
 078. YOON: Mr. Kowalski, thank you for calling. We have more than three hundred Korean citizens from yesterday, and now ten more. Please send me the names and passport numbers, and we'll add them to our list.
@@ -261,7 +261,7 @@
 082. TYLER: They keep showing the same video of the guys in a line with chains around their waists, and it's hard to watch.
     타일러: 똑같은 영상만 계속 틀어요. 허리에 쇠사슬 찬 사람들이 줄 서 있는 거요. 보기 힘들어요.
 
-083. JAYDEN: My uncle says good. If you work here without papers, you should go home, and it's not fair to people who wait in line.
+083. JAYDEN: My uncle says good. If you work here without papers, you should go home, because it's not fair to people who wait in line.
     제이든: 우리 삼촌은 잘됐대요. 서류 없이 여기서 일하면 집에 가야 한다고요. 줄 서서 기다리는 사람들한테 불공평하대요.
 
 084. DARNELL: That's not crazy, Jayden. My brother's wife is from the Philippines, and they waited six years for her green card, with lawyers and fees. They did it the right way.
@@ -270,7 +270,7 @@
 085. PATTY: But Minjun's people aren't sneaking across a border. They came on a plane with passports to install a machine that nobody in America knows how to install, and that's different.
     패티: 근데 민준 씨 사람들은 국경을 몰래 넘은 게 아니잖아. 여권 들고 비행기 타고 와서, 미국에선 아무도 설치할 줄 모르는 기계를 설치하러 온 거야. 그건 다르지.
 
-086. JAYDEN: Is it, though, when the news said they were on the wrong visa?
+086. JAYDEN: Is it, though? The news said they were on the wrong visa.
     제이든: 그래요? 뉴스에선 비자가 틀렸다던데요.
 
 087. PATTY: The news also said they were in chains for installing a press. Honey, I've seen people arrested for less, but I've never seen chains for a wrench.
@@ -291,7 +291,7 @@
 092. EARL: That's exactly it. It's like inviting a guy to fix your roof and then calling the cops because he's on a ladder.
     얼: 바로 그거야. 지붕 고치라고 사람 불러 놓고 사다리에 올라갔다고 경찰 부르는 거랑 같아.
 
-093. JAYDEN: My uncle would say, then get the right visa first.
+093. JAYDEN: My uncle would say, "Then get the right visa first."
     제이든: 우리 삼촌은 그럼 맞는 비자부터 받으라고 할 거예요.
 
 094. EARL: And your uncle's not wrong, so your uncle and Patty should have lunch.
@@ -306,8 +306,8 @@
 097. DARNELL: Because the rules changed, or the people enforcing them changed, with a different administration and different priorities.
     대넬: 규칙이 바뀌었거나, 규칙을 집행하는 사람들이 바뀌었으니까. 정부가 바뀌면 우선순위도 바뀌지.
 
-098. JAYDEN: My uncle voted for this, and he says this is what he voted for.
-    제이든: 우리 삼촌은 이거 찍었어요. 이러라고 찍은 거래요.
+098. JAYDEN: My uncle voted for this, and he says it's exactly what he voted for.
+    제이든: 우리 삼촌은 이거 찍었어요. 딱 이러라고 찍은 거래요.
 
 099. PATTY: And my sister voted for it too, and she's sick about it. She said, "I wanted them to stop the cartels, not a guy with a wrench."
     패티: 우리 언니도 찍었는데 속상해서 죽으려고 해. '난 마약 카르텔을 막으라고 했지, 렌치 든 사람을 막으라고 한 게 아니야'라더라.
@@ -315,7 +315,7 @@
 100. EARL: That's the thing about votes. You vote for a direction, but you don't get to pick every turn.
     얼: 투표라는 게 그래. 방향에 표를 주는 거지, 모퉁이 하나하나를 고르는 게 아니야.
 
-101. GLORIA: Okay, everybody, lunch is over, and I have one thing to say, and then we go back to work.
+101. GLORIA: Okay, everybody, lunch is over. I have one thing to say, and then we go back to work.
     글로리아: 자, 다들. 점심시간 끝. 한마디만 하고 일하러 가자.
 
 102. TYLER: Is it going to be "both of you are right"?
@@ -402,13 +402,13 @@
 129. ERIN: Good investment, but how are you really?
     에린: 좋은 투자네. 근데 진짜 괜찮아?
 
-130. SAM: I keep hearing Mr. Oh's voice saying "gwaenchana," because he was telling the young guys it's okay while he was getting zip-tied, and he's fifty-four, Erin.
+130. SAM: I keep hearing Mr. Oh's voice saying "gwaenchana." He was telling the young guys it was okay while he was getting zip-tied, and he's fifty-four, Erin.
     샘: 오 기사님 목소리가 계속 들려. '괜찮아.' 자기가 케이블 타이에 묶이면서 젊은 친구들한테 괜찮다고 하셨대. 쉰네 살이야, 에린.
 
 131. ERIN: At the hospital, the older patients always do that. They comfort the young ones, even when they're the ones who are hurt.
     에린: 병원에서도 나이 든 환자들이 늘 그래. 자기가 다친 사람인데도 젊은 사람들을 달래 줘.
 
-132. SAM: What am I supposed to do when I get there, when I'm a motor guy who doesn't know anything about immigration?
+132. SAM: What am I supposed to do when I get there? I'm a motor guy who doesn't know anything about immigration.
     샘: 거기 가서 난 뭘 해야 돼? 난 모터 하는 사람이고 이민은 하나도 모르는데.
 
 133. ERIN: You don't have to know anything. Hannah knows. Your job is to show up and be the American guy in the waiting room who says, "These men are with me."
@@ -432,23 +432,23 @@
 139. ERIN: That's my girl, and she gets it from me, so call me when you land.
     에린: 역시 내 딸이지. 나 닮았거든. 도착하면 전화해.
 
-140. SAM: Hannah, I just landed in Atlanta, so is there any news?
+140. SAM: Hannah, I just landed in Atlanta. Is there any news?
     샘: 해나, 방금 애틀랜타 도착했어요. 소식 있어요?
 
 141. HANNAH: Some. They're all at Folkston, all ten, and they've been processed. The consulate saw Mr. Han at five o'clock, and he's okay, just tired, and he asked about you.
     해나: 조금요. 열 명 다 포크스턴에 있고, 처리 절차를 마쳤어요. 영사관이 다섯 시에 한 팀장님을 만났는데, 괜찮대요. 피곤할 뿐이고요. 샘 씨 안부를 물었대요.
 
-142. SAM: What did he say, and did he say anything about the others?
+142. SAM: What did he say? Did he say anything about the others?
     샘: 뭐라고 했어요? 다른 사람들 얘기는요?
 
-143. HANNAH: He said, "Tell Sam I'm sorry about the schedule," and that was the first thing he said.
+143. HANNAH: He said, "Tell Sam I'm sorry about the schedule," and that was the first thing out of his mouth.
     해나: '샘한테 일정 늦어서 미안하다고 전해 주세요.' 그게 첫마디였대요.
 
-144. SAM: About the schedule, so he's in a detention center, and he's apologizing about the schedule.
+144. SAM: About the schedule? He's in a detention center, and he's apologizing about the schedule.
     샘: 일정이라니. 구금 시설에 있으면서 일정 때문에 사과를 하네요.
 
-145. HANNAH: Korean managers, I've had three of them today say the exact same thing. Now, the hard news is that officers are already offering some of the detainees something called voluntary departure.
-    해나: 한국 관리자들이요. 오늘만 세 명이 똑같은 말을 했어요. 이제 어려운 소식인데, 직원들이 벌써 일부 구금자들한테 자진 출국이라는 걸 제안하고 있어요.
+145. HANNAH: That's Korean managers for you. I've had three of them say the exact same thing today. Now, the hard news is that officers are already offering some of the detainees something called voluntary departure.
+    해나: 한국 관리자들이 그래요. 오늘만 세 명이 똑같은 말을 했어요. 이제 어려운 소식인데, 직원들이 벌써 일부 구금자들한테 자진 출국이라는 걸 제안하고 있어요.
 
 146. SAM: Voluntary departure, meaning they just go home?
     샘: 자진 출국이요? 그냥 집에 간다는 거예요?
@@ -462,7 +462,7 @@
 149. HANNAH: He wants to talk to you first, so I got you a visit for tomorrow at ten. Bring your ID and wear something boring, and Mr. Kowalski, don't bring anything in your pockets, not even a note.
     해나: 먼저 샘 씨랑 얘기하고 싶대요. 내일 열 시 면회 잡아 뒀어요. 신분증 챙기고 수수한 옷 입으세요. 그리고 코왈스키 씨, 주머니엔 아무것도 넣지 마세요. 쪽지 하나도요.
 
-150. SAM: Not even a note, so then I'll have to remember all of them.
+150. SAM: Not even a note? Then I'll have to memorize all of them.
     샘: 쪽지 하나도요. 그럼 전부 외워 가야겠네요.
 
 ---

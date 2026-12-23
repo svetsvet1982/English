@@ -15,7 +15,7 @@
 
 ## 대본
 
-001. BEN: Okay, Sam, pretend I'm a reporter and you just walked up to the microphone, so go.
+001. BEN: Okay, Sam, pretend I'm a reporter and you just walked up to the microphone. Go.
     벤: 자, 샘, 내가 기자고 당신이 방금 마이크 앞에 섰다고 쳐. 시작해.
 
 002. SAM: Good morning. My name is Sam Kowalski. I'm the founder of Ferrox Motion. Today, we filed, uh, we filed two, um. Sorry. Can I start again?
@@ -42,7 +42,7 @@
 009. BEN: Perfect, and notice that you said "we believe," not "they stole," because until a judge says it, it's an allegation.
     벤: 완벽해. 당신이 '훔쳤다'가 아니라 '우리는 본다'고 한 거 봐. 판사가 말하기 전까진 그건 주장이니까.
 
-010. WEN: An allegation, so we are not allowed to say the truth?
+010. WEN: An allegation? So we are not allowed to tell the truth?
     웬: 주장이라고요? 그럼 진실을 말하면 안 된다는 거예요?
 
 011. BEN: In plain English, an allegation is something you say is true but haven't proven yet. If Sam says "they stole" and we lose, Calloway can sue him for saying it. So we say "we believe."
@@ -90,19 +90,19 @@
 025. SAM: Got it, boring is my friend.
     샘: 알았어, 지루한 게 내 친구다.
 
-026. STAN: Is this the room. Earl told me to come to the room with the doughnuts?
+026. STAN: Is this the room? Earl told me to come to the room with the donuts.
     스탠: 여기가 그 방이냐? 얼이 도넛 있는 방으로 오라더라.
 
 027. SAM: Dad, what are you doing here?
     샘: 아버지? 여긴 웬일이세요?
 
-028. STAN: My son is going on television to fight a company from Charlotte, so you think I'm going to watch that from my couch? I even wore my good shirt.
+028. STAN: My son is going on television to fight a company from Charlotte, and you think I'm going to watch that from my couch? I even wore my good shirt.
     스탠: 내 아들이 샬럿 회사랑 싸우러 텔레비전에 나간다는데, 내가 소파에서 보고 있을 줄 알았냐? 좋은 셔츠까지 입고 왔다.
 
 029. EARL: And his union pin. I told him to wear it.
     얼: 노조 배지도 달았어. 내가 달라고 했지.
 
-030. BEN: Mr. Kowalski, it's an honor, so stand right behind Sam, on the left, next to Dr. Liu, and don't say anything, just look like Ohio.
+030. BEN: Mr. Kowalski, it's an honor. Stand right behind Sam, on the left, next to Dr. Liu, and don't say anything, just look like Ohio.
     벤: 코왈스키 씨, 영광입니다. 샘 바로 뒤 왼쪽, 리우 박사님 옆에 서 주세요. 아무 말도 하지 마시고, 그냥 오하이오처럼 보이시면 돼요.
 
 031. STAN: I've looked like Ohio for seventy-seven years, so I think I can manage that.
@@ -144,7 +144,7 @@
 043. SAM: This morning, we filed a complaint with the International Trade Commission and a lawsuit in federal court here in Dayton. We believe Calloway Dynamics took our technology and is now selling it as their own.
     샘: 오늘 아침 저희는 국제무역위원회에 제소장을, 그리고 이곳 데이턴 연방법원에 소송을 냈습니다. 저희는 캘러웨이 다이내믹스가 저희 기술을 가져가 지금 자기 것처럼 팔고 있다고 봅니다.
 
-044. SAM: We're asking the courts to make them stop, and that's all I have, so I'll take a few questions.
+044. SAM: We're asking the courts to make them stop. That's all I have, and now I'll take a few questions.
     샘: 저희는 법원에 그걸 멈추게 해 달라고 요청하고 있습니다. 제 말씀은 여기까지고, 질문 몇 개 받겠습니다.
 
 045. LANCE: Lance Pruett, Channel Seven. Mr. Kowalski, Calloway is one of the biggest companies in America. Aren't you worried they'll just outspend you?
@@ -165,7 +165,7 @@
 050. SAM: The complaint names a former employee, and I'd ask you to read it, but I'm not going to talk about him by name today.
     샘: 제소장에 전직 직원 한 명이 지명돼 있습니다. 읽어 보시길 부탁드리고, 오늘 그 사람 이름을 거론하진 않겠습니다.
 
-051. MEGAN: Megan Cho, and we spoke on the phone in July. Mr. Kowalski, your chief technology officer, Dr. Liu, is standing behind you, and she's a Chinese national, correct?
+051. MEGAN: Megan Cho. We spoke on the phone in July. Mr. Kowalski, your chief technology officer, Dr. Liu, is standing behind you, and she's a Chinese national, correct?
     메건: 메건 조입니다. 7월에 통화했었죠. 코왈스키 씨, 뒤에 최고기술책임자 리우 박사님이 서 계신데, 중국 국적이시죠, 맞습니까?
 
 052. SAM: Dr. Liu is a permanent resident of the United States who has lived in Ohio for seventeen years.
@@ -180,7 +180,7 @@
 055. MEGAN: I can't tell you my sources, but I'm not the only reporter who got the call.
     메건: 취재원은 밝힐 수 없어요. 근데 그 전화 받은 기자가 저만은 아니에요.
 
-056. SAM: The call, so somebody is calling reporters today about my CTO.
+056. SAM: "The call." So somebody is calling reporters today about my CTO.
     샘: 그 전화라. 그러니까 누가 오늘 기자들한테 우리 CTO 얘기로 전화를 돌린다는 거네요.
 
 057. BEN: Sam.
@@ -213,7 +213,7 @@
 066. STAN: I worked thirty-two years at the GM plant down the road. They closed it with a memo. My son builds things here. I came to see him not get closed with a memo.
     스탠: 저 아래 GM 공장에서 32년 일했소. 그 사람들은 메모 한 장으로 공장을 닫았지. 내 아들은 여기서 물건을 만들어. 메모 한 장에 문 닫지 않는 걸 보러 왔소.
 
-067. BEN: Okay, thank you all, and that's all for today. The complaint is public, and my office will send copies to anyone who asks, so thank you.
+067. BEN: Okay, thank you all, and that's all for today. The complaint is public, and my office will send copies to anyone who asks. Thank you.
     벤: 네, 다들 감사합니다. 오늘은 여기까지입니다. 제소장은 공개돼 있고, 요청하시면 저희 사무실에서 사본을 보내 드립니다. 감사합니다.
 
 068. LANCE: Mr. Kowalski, one last thing. Has Calloway contacted you yet?
@@ -240,7 +240,7 @@
 075. SAM: And what reason would that be?
     샘: 그게 무슨 이유인데요?
 
-076. MEGAN: The story was coming either way, so it's better that Dr. Liu answers it today, in her own words, than reads it next month in some anonymous blog.
+076. MEGAN: The story was coming either way, so it's better for Dr. Liu to answer it today, in her own words, than to read about it next month on some anonymous blog.
     메건: 그 얘기는 어차피 나올 거였거든요. 다음 달 어느 익명 블로그에서 읽게 되느니, 오늘 리우 박사님이 자기 말로 답하는 게 낫죠.
 
 077. SAM: Was that you being nice to us?
@@ -249,10 +249,10 @@
 078. MEGAN: That was me being fair, which is different. Nice is for friends, and I'm not your friend, Mr. Kowalski, I'm a reporter.
     메건: 공정했던 거예요. 그건 달라요. 친절은 친구한테 하는 거고, 전 코왈스키 씨 친구가 아니라 기자예요.
 
-079. SAM: Then I'll take fair, gladly.
+079. SAM: Then I'll gladly take fair.
     샘: 그럼 공정한 걸로 기꺼이 받을게요.
 
-080. MEGAN: Good, and one more thing on background, not for quotes. Watch what happens online over the next three weeks. These things usually start small.
+080. MEGAN: Good, and one more thing on background, not for quoting. Watch what happens online over the next three weeks, because these things usually start small.
     메건: 좋아요. 하나 더, 배경 설명으로요. 인용은 안 돼요. 앞으로 3주 동안 온라인에서 무슨 일이 일어나는지 지켜보세요. 이런 건 보통 작게 시작하거든요.
 
 081. SAM: On background means I can't say you told me.
@@ -264,8 +264,8 @@
 083. SAM: Megan, why did you call me in July, right after the Calloway event?
     샘: 메건, 7월에 캘러웨이 행사 끝나자마자 왜 저한테 전화했어요?
 
-084. MEGAN: Because nobody builds a motor like that in six months. I covered motors for six years, and when something is too fast to be true, it usually is.
-    메건: 그런 모터를 6개월 만에 만드는 사람은 없으니까요. 모터를 6년 취재했는데, 사실이라기엔 너무 빠른 건 보통 사실이 아니더라고요.
+084. MEGAN: Because nobody builds a motor like that in six months. I've covered motors for six years, and when something seems too fast to be true, it usually is.
+    메건: 그런 모터를 6개월 만에 만드는 사람은 없으니까요. 모터를 6년 취재했는데, 사실이라기엔 너무 빨라 보이는 건 보통 사실이 아니더라고요.
 
 085. SAM: So you knew before we did.
     샘: 그럼 우리보다 먼저 알았던 거네요.
@@ -291,7 +291,7 @@
 092. GLORIA: That's it, just two sentences, when we spent a month on our complaint?
     글로리아: 그게 다야? 두 문장? 우린 제소장에 한 달을 썼는데?
 
-093. BEN: That's normal. Every big company says the same two sentences, where "without merit" means "we disagree," and "vigorously defend" means "we have a lot of lawyers."
+093. BEN: That's normal. Every big company says the same two sentences. "Without merit" means "we disagree," and "vigorously defend" means "we have a lot of lawyers."
     벤: 그게 정상이에요. 대기업은 다 똑같은 두 문장을 말해요. '근거 없다'는 '동의 안 한다'는 뜻이고, '강력히 방어한다'는 '변호사가 많다'는 뜻이죠.
 
 094. WEN: "Our innovation," so they called my code their innovation.
@@ -306,10 +306,10 @@
 097. TYLER: Channel Seven is running it at noon, and I've got it on my laptop here, so everybody shut up.
     타일러: 채널 7이 정오에 내보내요. 제 노트북에 띄웠어요. 다들 조용!
 
-098. LANCE: In Moraine today, a small motor company took on one of the biggest names in American industry, as Ferrox Motion says Calloway Dynamics took its technology, while Calloway calls the claims without merit.
+098. LANCE: In Moraine today, a small motor company took on one of the biggest names in American industry. Ferrox Motion says Calloway Dynamics took its technology, and Calloway calls the claims without merit.
     랜스: 오늘 모레인에서 작은 모터 회사가 미국 산업계 최대 기업 중 하나에 맞섰습니다. 페록스 모션은 캘러웨이 다이내믹스가 자사 기술을 가져갔다고 주장했고, 캘러웨이는 근거 없는 주장이라고 일축했습니다.
 
-099. GLORIA: "Took on," and I really like "took on."
+099. GLORIA: "Took on." I really like "took on."
     글로리아: '맞섰다.' 그 표현 맘에 드네.
 
 100. LANCE: And one of the most memorable moments came from Stan Kowalski, the founder's father, who is a retired GM worker.
@@ -327,7 +327,7 @@
 104. SAM: Dad, honestly, you were the best part of the whole thing.
     샘: 아버지, 솔직히 아버지가 제일 좋았어요.
 
-105. BEN: He was. Juries love a garage, and they love a father even more. Sam, you were good too, since you lost your list once, but you got it back.
+105. BEN: He was. Juries love a garage, and they love a father even more. Sam, you were good too. You lost your list once, but you got it back.
     벤: 맞아요. 배심원은 차고를 좋아하고, 아버지는 더 좋아하거든. 샘, 당신도 잘했어. 한 번 요점을 놓쳤지만 다시 찾았으니까.
 
 106. SAM: I didn't plan for the Wen question at all.
@@ -337,7 +337,7 @@
     벤: 아무도 못 했지. 근데 당신 말은 사실이었고 진심이었어. 그게 메시지 지키는 것보다 나을 때도 있어. 가끔은. 버릇 들이진 마.
 
 108. WEN: Can I say something about that?
-    웬: 그것에 대해 한마디 해도 돼요?
+    웬: 그거 관련해서 한마디 해도 돼요?
 
 109. SAM: Of course you can, Wen.
     샘: 당연하지, 웬.
@@ -357,7 +357,7 @@
 114. TYLER: But that's crazy. Wen hates China more than I do. Well, not hates, but she hates the Chinese magnet monopoly, and she talks about it every lunch.
     타일러: 근데 말도 안 돼요. 웬은 저보다 중국을 더 싫어하는데. 아, 싫어하는 건 아니고, 중국 자석 독점을 싫어하죠. 점심때마다 그 얘기 해요.
 
-115. WEN: I don't hate China, Tyler. My father lives there, but I hate monopolies, and that's different.
+115. WEN: I don't hate China, Tyler. My father lives there. What I hate is monopolies, and that's different.
     웬: 중국을 싫어하진 않아요, 타일러. 우리 아버지가 거기 사세요. 제가 싫어하는 건 독점이에요. 그건 달라요.
 
 116. TYLER: Right, sorry, that's what I meant to say.
@@ -381,7 +381,7 @@
 122. GLORIA: And what about the rest of us, what do we do?
     글로리아: 그럼 나머지 우리는? 우린 뭘 해?
 
-123. SAM: We make motors, Atlas seat motors, Haverford, and Rivet, so Earl, how many today?
+123. SAM: We make motors: Atlas seat motors, Haverford, and Rivet. Earl, how many today?
     샘: 우린 모터 만들어요. 아틀라스 시트 모터, 해버퍼드, 리벳. 얼, 오늘 몇 개예요?
 
 124. EARL: Six hundred, if nobody else goes on TV.
@@ -411,10 +411,10 @@
 132. SAM: Victoria, in January you said you wouldn't call again.
     샘: 빅토리아, 1월에 다시는 전화 안 한다고 했잖아요.
 
-133. VICTORIA: In January, you hadn't sued my company, so things change. I'm not calling as Calloway. Our lawyers would kill me, I'm calling as someone who used to like you.
+133. VICTORIA: In January, you hadn't sued my company yet, and things change. I'm not calling as Calloway, because our lawyers would kill me. I'm calling as someone who used to like you.
     빅토리아: 1월엔 당신이 우리 회사를 고소하지 않았죠. 상황이 바뀌었어요. 캘러웨이로서 전화한 건 아니에요, 우리 변호사들이 날 죽일 테니까. 한때 당신을 좋아했던 사람으로서 거는 거예요.
 
-134. SAM: Used to, which is an interesting way to put it.
+134. SAM: "Used to." That's an interesting way to put it.
     샘: 한때라. 재미있는 표현이네요.
 
 135. VICTORIA: Used to, yes. You could have called me first, Sam, before the cameras, and we could have talked. Now it's public, and public fights only end one way, badly, for everyone.
@@ -450,10 +450,10 @@
 145. VICTORIA: That's not how the world works, Sam.
     빅토리아: 세상은 그렇게 돌아가지 않아요, 샘.
 
-146. SAM: It's how my factory works, so goodnight, Victoria.
+146. SAM: It's how my factory works. Goodnight, Victoria.
     샘: 우리 공장은 그렇게 돌아가요. 잘 자요, 빅토리아.
 
-147. STAN: Who was that. You look like you bit a lemon?
+147. STAN: Who was that? You look like you just bit into a lemon.
     스탠: 누구냐? 레몬 씹은 얼굴이다.
 
 148. SAM: The snake in the nice suit, who called to tell me they're coming after Wen, without actually saying it.

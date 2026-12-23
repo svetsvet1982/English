@@ -18,7 +18,7 @@
 001. WADE: Y'all must be the Ohio folks. I'm Wade Purcell, the superintendent on this job. Put these hard hats on, drink a bottle of water every hour, and don't touch anything that's orange.
     웨이드: 오하이오에서 오신 분들이구먼. 이 현장 감독 웨이드 퍼셀이오. 안전모 쓰시고, 한 시간마다 물 한 병씩 마시고, 주황색인 건 아무것도 만지지 마쇼.
 
-002. SAM: I'm Sam Kowalski, and this is Dr. Wen Liu, but why not orange?
+002. SAM: I'm Sam Kowalski, and this is Dr. Wen Liu. Why not orange, though?
     샘: 샘 코왈스키입니다. 이쪽은 웬 리우 박사고요. 근데 주황색은 왜요?
 
 003. WADE: Orange means it's live, it's hot, or it belongs to the electrician, and he bites. Mr. Han is waiting for y'all in the main building.
@@ -75,7 +75,7 @@
 020. MINJUN: Wade's name is better, but don't tell my boss.
     민준: 웨이드 이름이 더 낫다. 우리 사장님한텐 말하지 마.
 
-021. SAM: So where's the press now. I don't see it anywhere?
+021. SAM: So where's the press now? I don't see it anywhere.
     샘: 그래서 프레스는 지금 어디 있어? 아무 데도 안 보이는데.
 
 022. MINJUN: It's at the port in Savannah, in three big pieces. It came on a ship from Busan last week, and customs released it yesterday.
@@ -85,7 +85,7 @@
     웬: 그럼 조립은 누가 해요?
 
 024. MINJUN: Mr. Oh, so come and I'll introduce you. Mr. Oh! This is Oh Sang-chul, who has worked on this exact press for thirty years in Ulsan, and nobody in America knows it like he does.
-    민준: 오 기사님이요. 와, 소개해 줄게. 오 기사님! 오상철 기사님이야. 울산에서 30년 동안 바로 이 프레스를 만지신 분이야. 미국에서 이분만큼 아는 사람 없어.
+    민준: 오 기사님. 와, 소개해 줄게. 오 기사님! 오상철 기사님이야. 울산에서 30년 동안 바로 이 프레스를 만지신 분이야. 미국에서 이분만큼 아는 사람 없어.
 
 025. OH: Hello, nice to meet you, my English is little bit only.
     오: 안녕하세요. 반갑습니다. 영어는 조금만.
@@ -105,7 +105,7 @@
 030. MINJUN: Ha, okay, he said good. And this is Kim Ji-hoon, our young engineer, who speaks English, speaks Korean, and speaks press.
     민준: 하, 알았어요, 잘한다고 하셨대. 그리고 이쪽은 김지훈, 우리 젊은 엔지니어. 영어도 하고, 한국어도 하고, 프레스 말도 해.
 
-031. JIHOON: Nice to meet you, Mr. Kowalski, and I watched your press conference on YouTube, where your father was very cool.
+031. JIHOON: Nice to meet you, Mr. Kowalski. I watched your press conference on YouTube, and your father was very cool.
     지훈: 만나서 반갑습니다, 코왈스키 대표님. 유튜브로 기자회견 봤어요. 아버님 정말 멋지셨어요.
 
 032. SAM: Everybody likes my father better than me, and it's becoming a pattern.
@@ -141,7 +141,7 @@
 042. SAM: Five weeks is a lot, so what happened down here?
     샘: 5주면 많이 늦은 건데, 여기서 무슨 일이 있었어?
 
-043. MINJUN: Three things. First, the steel for the crane rails was late. With the fifty percent tariff, the supplier had to find new steel, and second, the summer storms. Third was the electrical transformer, since everybody in Georgia wants transformers now.
+043. MINJUN: Three things. First, the steel for the crane rails was late, because with the fifty percent tariff, the supplier had to find new steel. Second, the summer storms. Third, the electrical transformer, because everybody in Georgia wants transformers now.
     민준: 세 가지야. 하나, 크레인 레일용 철강이 늦었어. 관세 50퍼센트 때문에 공급사가 새 철강을 찾아야 했거든. 둘, 여름 폭풍. 셋, 변압기. 지금 조지아에선 다들 변압기를 원해.
 
 044. WADE: That's the truth. Every battery plant, data center, and solar farm from here to Atlanta wants one. I've got a guy who's been waiting fourteen months for a transformer.
@@ -186,10 +186,10 @@
 057. MINJUN: More hands. My nine technicians are working six days a week, so I asked Ulsan for twelve more in October, to install the stacking line at the same time as the press.
     민준: 사람이 더 있어야 해. 기술자 아홉 명이 주 6일 일하고 있어. 그래서 울산에 10월에 열두 명 더 보내 달라고 했어. 프레스랑 적층 라인을 동시에 설치하려고.
 
-058. SAM: Twelve more from Korea, but can we hire Americans instead?
+058. SAM: Twelve more from Korea? Can't we hire Americans instead?
     샘: 한국에서 열두 명 더? 대신 미국 사람 쓰면 안 돼?
 
-059. MINJUN: For the building, yes, since Wade has eighty Americans here, and for running the factory, yes. We're hiring sixty people from around here. But for installing this press, nobody in America has done it.
+059. MINJUN: For the building, yes, because Wade has eighty Americans here. For running the factory, yes, and we're hiring sixty people from around here. But for installing this press, nobody in America has done it.
     민준: 건물은 돼. 웨이드가 여기 미국 사람 여든 명 데리고 있어. 공장 운영도 돼. 이 근처에서 예순 명 뽑고 있어. 근데 이 프레스 설치는 미국에서 해 본 사람이 없어.
 
 060. WADE: He's right. I asked around, and the closest guy who knows that machine is in Ulsan, or he's standing outside, eating a hard-boiled egg.
@@ -216,7 +216,7 @@
 067. WEN: Did he say "okay," or "probably okay"?
     웬: '괜찮다'예요, 아니면 '아마 괜찮다'예요?
 
-068. MINJUN: He said, "This is how every Korean company does it," the big groups, the battery companies, everybody. There's no visa for "come for ten weeks and install a machine," and it just doesn't exist.
+068. MINJUN: He said, "This is how every Korean company does it," the big groups, the battery companies, everybody. There's no visa for "come for ten weeks and install a machine," because it just doesn't exist.
     민준: '한국 회사는 다 이렇게 한다'고 했어. 대기업도, 배터리 회사도, 전부 다. '10주 와서 기계 설치하기' 비자는 없거든. 그런 건 존재하지 않아.
 
 069. SAM: That doesn't really sound like a yes.
@@ -297,16 +297,16 @@
 094. OH: Every Friday, true, every Friday very good.
     오: 금요일마다, 맞아요. 금요일마다 맛있어.
 
-095. SAM: Wade, this is incredible, so do you do this for every crew?
+095. SAM: Wade, this is incredible. Do you do this for every crew?
     샘: 웨이드, 이거 대단하네요. 작업반마다 이렇게 해 주세요?
 
-096. WADE: Every crew that works in my heat. That's Southern hospitality, Sam, where you feed people first and then you ask them questions.
+096. WADE: Every crew that works in my heat. That's Southern hospitality, Sam. You feed people first, and then you ask them questions.
     웨이드: 내 더위 속에서 일하는 작업반이면 다 해 주지. 그게 남부식 환대요, 샘. 먼저 먹이고, 그다음에 질문하는 거.
 
 097. WEN: What kind of questions do you ask?
     웬: 무슨 질문을 하시는데요?
 
-098. WADE: Where's your mama from, what church, who do you root for in football, and all the important stuff.
+098. WADE: Where's your mama from, what church, who do you root for in football, all the important stuff.
     웨이드: 어머니 고향이 어디냐, 무슨 교회 다니냐, 미식축구는 어디 응원하냐. 중요한 것들이요.
 
 099. JIHOON: I root for Georgia now, so go Dawgs!
@@ -333,7 +333,7 @@
 106. SAM: That's honest, more honest than most people would be.
     샘: 솔직하시네요. 대부분 사람들보다 훨씬요.
 
-107. WADE: I'm too old to be anything else. Let me say this, though, that every man on my site works harder than half the people on TV yelling about them.
+107. WADE: I'm too old to be anything else. Let me say this, though. Every man on my site works harder than half the people on TV yelling about them.
     웨이드: 다른 식으로 살기엔 너무 늙었소. 근데 이건 말하겠소. 우리 현장 사람들은 텔레비전에서 그 사람들 욕하는 사람 절반보다 더 열심히 일해요.
 
 108. MINJUN: In Korea, the news says Georgia is the new Detroit. All the Korean companies are coming, with batteries, cars, and solar, and people in Ulsan are learning the word "y'all."
@@ -390,7 +390,7 @@
 125. WEN: Details are where problems live, Minjun.
     웬: 문제는 디테일에 사니까요.
 
-126. MINJUN: Sam, do you mind. It's ten-thirty in the morning in Ulsan, and my daughter calls every day before her school? Seo-yeon! Look, Appa has friends here.
+126. MINJUN: Sam, do you mind? It's ten-thirty in the morning in Ulsan, and my daughter calls every day before her school. Seo-yeon! Look, Appa has friends here.
     민준: 샘, 괜찮지? 울산은 지금 오전 열 시 반이야. 딸이 매일 학교 가기 전에 전화하거든. 서연아! 봐, 아빠 친구들 왔어.
 
 127. SEOYEON: Hello, I'm Seo-yeon, and I am seven, almost.
@@ -438,10 +438,10 @@
 141. WADE: Hey, before y'all go, there's one thing, and it's probably nothing.
     웨이드: 저기, 가기 전에 하나만. 아마 별거 아닐 거요.
 
-142. SAM: What is it, Wade. You look worried?
+142. SAM: What is it, Wade? You look worried.
     샘: 뭔데요, 웨이드? 걱정스러운 얼굴인데요.
 
-143. WADE: My nephew at the battery plant says there have been men in suits around the site the last couple weeks, who aren't inspectors, asking about contractors and who works where.
+143. WADE: My nephew at the battery plant says there've been men in suits around the site the last couple weeks. They aren't inspectors, and they're asking about contractors and who works where.
     웨이드: 배터리 공장 다니는 조카 말이, 지난 두어 주 동안 현장 주변에 양복 입은 남자들이 돌아다녔대요. 검사관은 아니고, 하청업체랑 누가 어디서 일하는지 묻더래요.
 
 144. MINJUN: Suits, in this heat?

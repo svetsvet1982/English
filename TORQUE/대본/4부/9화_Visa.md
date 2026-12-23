@@ -18,7 +18,7 @@
 001. HANNAH: You must be Mr. Kowalski and Dr. Liu, and I'm Hannah Lowe, finally in person. I know, I'm shorter than I sound on the phone.
     해나: 코왈스키 씨, 리우 박사님이시죠? 해나 로예요. 드디어 직접 뵙네요. 알아요, 전화 목소리보다 키가 작죠.
 
-002. SAM: You sound about ten feet tall on the phone, so thank you for everything, Hannah, really.
+002. SAM: You sound about ten feet tall on the phone. Thank you for everything, Hannah, really.
     샘: 전화로는 키가 3미터는 돼 보이던데요. 정말 다 고마워요, 해나.
 
 003. HANNAH: Don't thank me yet. Minjun's driving up from Savannah with Wade, and they'll be here at eleven-thirty, which gives us an hour. Sit and order something. This is going to be a lot of alphabet.
@@ -27,13 +27,13 @@
 004. WEN: What do you mean, alphabet?
     웬: 알파벳이 무슨 뜻이에요?
 
-005. HANNAH: Visas, Dr. Liu, like B, E, H, L, and O, where every letter is a door and every door has a different lock. But first, the weekend, so did you see the news on Friday night?
+005. HANNAH: Visas, Dr. Liu: B, E, H, L, and O. Every letter is a door, and every door has a different lock. But first, the weekend. Did you see the news on Friday night?
     해나: 비자요, 리우 박사님. B, E, H, L, O. 글자 하나하나가 문이고, 문마다 자물쇠가 달라요. 근데 그 전에 주말 얘기부터요. 금요일 밤 뉴스 보셨어요?
 
 006. SAM: You mean the H-1B thing, a hundred thousand dollars?
     샘: H-1B 그거요? 10만 달러?
 
-007. HANNAH: A new fee of one hundred thousand dollars on new H-1B petitions, announced Friday evening and effective Sunday, and my phone didn't stop all weekend.
+007. HANNAH: A new fee of one hundred thousand dollars on new H-1B petitions, announced Friday evening and effective Sunday. My phone didn't stop ringing all weekend.
     해나: 새 H-1B 신청서에 10만 달러 수수료를 새로 매긴다는 거요. 금요일 저녁에 발표하고 일요일에 발효됐어요. 주말 내내 전화가 안 멈췄어요.
 
 008. WEN: The H-1B is the visa I had, after my PhD and before my green card.
@@ -57,7 +57,7 @@
 014. HANNAH: People who support the fee would say that's the point. They say big companies use H-1B to hire cheaper foreign workers instead of Americans, so if you make it expensive, companies will train Americans.
     해나: 수수료를 지지하는 사람들은 바로 그게 핵심이라고 할 거예요. 대기업이 미국인 대신 더 싼 외국인을 쓰려고 H-1B를 이용한다는 거죠. 비싸게 만들면 기업들이 미국인을 교육할 거라고요.
 
-015. SAM: Is that true, do big companies really do that?
+015. SAM: Is that true? Do big companies really do that?
     샘: 그게 사실이에요? 대기업이 정말 그래요?
 
 016. HANNAH: Sometimes. Some outsourcing firms abused it, and I've seen it. But a small company that needs one brilliant engineer from Shenzhen gets hit just as hard. The rule doesn't know the difference.
@@ -99,7 +99,7 @@
 028. HANNAH: Because he asked to stay. He's the manager, and he wanted to hand the site over properly to Wade, sign the paperwork for the press, and talk to the Georgia lawyers. He got eleven extra days.
     해나: 본인이 남겠다고 했어요. 관리자니까요. 현장을 웨이드한테 제대로 인계하고, 프레스 서류에 서명하고, 조지아 변호사들이랑 얘기하고 싶어 했어요. 그래서 11일을 더 받았죠.
 
-029. SAM: That sounds exactly like Minjun, who'd apologize to a hurricane.
+029. SAM: That sounds exactly like Minjun. He'd apologize to a hurricane.
     샘: 딱 민준답네요. 허리케인한테도 사과할 사람이에요.
 
 030. HANNAH: "Very fast, very careful," he kept saying. Okay, now, what can he become? This is the important part. Daesung still has a forty-million-dollar building sitting in Georgia.
@@ -141,7 +141,7 @@
 042. HANNAH: That's exactly the argument, and Wade's letter helps. He wrote that he asked around and couldn't find anyone, and a local American contractor saying that is worth a lot.
     해나: 바로 그 논리예요. 웨이드 편지도 도움이 돼요. 수소문했는데 아무도 못 찾았다고 썼거든요. 현지 미국 시공업자가 그렇게 말하는 건 무게가 커요.
 
-043. SAM: And how long for the E-2. Mr. Oh isn't young?
+043. SAM: And how long for the E-2? Mr. Oh isn't young.
     샘: E-2는 얼마나 걸려요? 오 기사님이 젊은 분이 아니라서요.
 
 044. HANNAH: Two to four months. Embassy interviews in Seoul are backed up. But I'm hearing that Seoul and Washington are talking about a special desk at the embassy just for workers at these American plants. After the raid, both sides are embarrassed.
@@ -150,8 +150,8 @@
 045. WEN: Embarrassed enough to fix it?
     웬: 고칠 만큼 창피해하고 있어요?
 
-046. HANNAH: Embarrassed enough to talk about fixing it, but fixing it takes longer, and that's the red tape, Dr. Liu.
-    해나: 고치는 얘기를 할 만큼은요. 고치는 건 더 오래 걸려요. 그게 관료주의예요, 리우 박사님.
+046. HANNAH: Embarrassed enough to talk about fixing it, but actually fixing it takes longer. That's red tape, Dr. Liu.
+    해나: 고치는 얘기를 할 만큼은요. 실제로 고치는 건 더 오래 걸려요. 그게 관료주의예요, 리우 박사님.
 
 047. SAM: Red tape, huh.
     샘: 관료주의라.
@@ -183,7 +183,7 @@
 056. WEN: You came to say goodbye, so I'll be kind today, and tomorrow I'll be scary again.
     웬: 작별 인사하러 왔으니까 오늘은 다정할게요. 내일부터 다시 무서워질게요.
 
-057. SAM: Where's Wade. I thought he was driving you?
+057. SAM: Where's Wade? I thought he was driving you.
     샘: 웨이드는 어디 있어? 너 태워다 준다고 하지 않았어?
 
 058. MINJUN: He's parking. He said he needs to find a spot big enough for his truck. He drove me four hours and played country music the whole way, so I know all the words now.
@@ -246,7 +246,7 @@
 077. MINJUN: Sam, I have to tell you something serious. Mr. Park called me last night. The board in Ulsan is meeting on Thursday, and some of them want to stop the Georgia project.
     민준: 샘, 진지한 얘기 하나 해야 해. 어젯밤에 박 사장님이 전화하셨어. 목요일에 울산 이사회가 열리는데, 조지아 프로젝트를 접자는 사람들이 있대.
 
-078. SAM: Stop it, after forty million dollars?
+078. SAM: Stop it? After forty million dollars?
     샘: 접는다고? 4천만 달러를 쓰고?
 
 079. MINJUN: They say, "Better to lose forty million than lose more." They think America is too risky, with visas, tariffs, and rules changing every week. Some want to move the project to Monterrey in Mexico, close to the border.
@@ -258,7 +258,7 @@
 081. MINJUN: I know. I'm fighting it, and Mr. Park is fighting it, but Mr. Park needs something to bring to the board, a reason to stay.
     민준: 알아. 나도 싸우고 있고, 박 사장님도 싸우고 계셔. 근데 박 사장님이 이사회에 가져갈 게 필요해. 남을 이유가.
 
-082. SAM: What kind of reason, money or a new contract?
+082. SAM: What kind of reason? Money, or a new contract?
     샘: 어떤 이유? 돈? 새 계약?
 
 083. MINJUN: A promise from the American partner that next time, we do it right, with proper visas and a proper American company, and that Ferrox will stand with Daesung, not hide behind the contract.
@@ -273,10 +273,10 @@
 086. SAM: Then we split it.
     샘: 그럼 반씩 내자.
 
-087. MINJUN: Split it, you mean?
+087. MINJUN: Split it? You mean half and half?
     민준: 반씩?
 
-088. SAM: Ferrox pays half the immigration costs for this round, and Gloria will scream, but she'll understand. Seventy-five thousand dollars is cheaper than a lamination plant in Monterrey.
+088. SAM: Ferrox pays half the immigration costs this round. Gloria will scream, but she'll understand, because seventy-five thousand dollars is cheaper than a lamination plant in Monterrey.
     샘: 이번엔 이민 비용 절반을 페록스가 낼게. 글로리아가 비명을 지르겠지만 이해할 거야. 7만 5천 달러가 몬테레이 적층판 공장보다 싸니까.
 
 089. WEN: It's also the right thing to do.
@@ -285,10 +285,10 @@
 090. SAM: It's also the right thing, but I'll lead with the math for Gloria.
     샘: 옳은 일이기도 하죠. 근데 글로리아한텐 계산부터 들이밀 거예요.
 
-091. MINJUN: Sam, are you sure, when you have the lawsuit, and Atlas pays in ninety days? I know your runway.
+091. MINJUN: Sam, are you sure? You have the lawsuit, and Atlas pays in ninety days. I know your runway.
     민준: 샘, 확실해? 소송도 있고, 아틀라스는 90일 뒤에 돈 주잖아. 너희 런웨이 나도 알아.
 
-092. SAM: Everybody knows my runway. Gloria tells everybody, but I'm sure.
+092. SAM: Everybody knows my runway, because Gloria tells everybody. But I'm sure.
     샘: 내 런웨이는 다들 알지. 글로리아가 다 말하고 다니니까. 근데 확실해.
 
 093. MINJUN: Then can you tell Mr. Park yourself, today? He'll be awake in two hours, at six a.m. in Ulsan. He goes to the office early.
@@ -315,13 +315,13 @@
 100. SAM: Nobody ever knows how it happens. That's her gift.
     샘: 다들 어떻게 된 건지 몰라요. 그게 그분 재능이에요.
 
-101. HANNAH: Okay, it's twelve-fifty, so Minjun, you need to go through security now. International lines are long today.
+101. HANNAH: Okay, it's twelve-fifty. Minjun, you need to go through security now, because international lines are long today.
     해나: 자, 열두 시 오십 분이에요. 민준 씨, 이제 보안 검색 들어가야 해요. 오늘 국제선 줄이 길어요.
 
 102. MINJUN: Already? Okay, okay.
     민준: 벌써요? 알겠어요, 알겠어요.
 
-103. HANNAH: Here's your folder with the voluntary departure papers, so keep them in your hand, not your bag, and if anyone asks, you show them. When you land in Seoul, send me a photo of your passport stamp. That's your proof.
+103. HANNAH: Here's your folder with the voluntary departure papers. Keep them in your hand, not your bag, and if anyone asks, you show them. When you land in Seoul, send me a photo of your passport stamp. That's your proof.
     해나: 여기 자진 출국 서류 든 폴더예요. 가방 말고 손에 들고 계세요. 누가 물으면 보여 주시고요. 서울 도착하면 여권 도장 사진을 보내 주세요. 그게 증거예요.
 
 104. MINJUN: Proof that I left.
@@ -339,7 +339,7 @@
 108. MINJUN: Liu sunbae.
     민준: 리우 선배.
 
-109. WEN: Han Min-jun, listen to me. You did nothing wrong, so say it.
+109. WEN: Han Min-jun, listen to me. You did nothing wrong, and I want you to say it.
     웬: 한민준 씨, 내 말 들어요. 당신은 아무 잘못 안 했어요. 말해 봐요.
 
 110. MINJUN: Sunbae.
@@ -360,7 +360,7 @@
 115. SAM: Minjun, before you go, I have something for you from Seo-yeon's picture wall.
     샘: 민준, 가기 전에 줄 게 있어. 서연이 그림 벽에서 가져온 거.
 
-116. MINJUN: What picture? You mean the ones from my office?
+116. MINJUN: What pictures? You mean the ones from my office?
     민준: 무슨 그림? 내 사무실에 있던 거?
 
 117. SAM: Wade took the drawings off your office wall, all three, and I put them in this envelope. Lily drew a fourth one, Ohio with Betsy, so Seo-yeon knows where you're going next time.
@@ -384,7 +384,7 @@
 123. SAM: Nobody likes turkey, but we eat it anyway, and that's America.
     샘: 칠면조 좋아하는 사람 없어. 그래도 먹어. 그게 미국이야.
 
-124. MINJUN: Okay, proper visa and proper turkey, but go now, before I break the Korean rule.
+124. MINJUN: Okay, proper visa and proper turkey. Now you go, before I break the Korean rule.
     민준: 알았어. 제대로 된 비자, 제대로 된 칠면조. 이제 가. 한국 규칙 깨기 전에.
 
 125. WADE: He made it through, and he waved, and now he's gone.
@@ -420,29 +420,29 @@
 135. PARK: Mr. Kowalski, in 1988 I washed dishes in Los Angeles for one year, for a boss from Toledo, Ohio, who paid me in cash and taught me baseball. He said, "America is complicated, but it keeps its promises." Is it still true?
     박: 코왈스키 씨, 1988년에 저는 LA에서 1년 동안 설거지를 했습니다. 사장이 오하이오 털리도 사람이었어요. 현금으로 월급 주고 야구를 가르쳐 줬죠. 그분이 '미국은 복잡하지만 약속은 지킨다'고 했습니다. 아직도 그렇습니까?
 
-136. SAM: I can't promise for America, Mr. Park. America is three hundred and forty million people arguing, but I can promise for Ferrox.
+136. SAM: I can't make promises for America, Mr. Park, because America is three hundred and forty million people arguing. But I can make promises for Ferrox.
     샘: 미국을 대신해서는 약속 못 드립니다, 박 사장님. 미국은 3억 4천만 명이 말다툼하는 나라니까요. 하지만 페록스를 대신해서는 약속드릴 수 있습니다.
 
-137. PARK: Then promise for Ferrox.
+137. PARK: Then make a promise for Ferrox.
     박: 그럼 페록스를 대신해 약속하세요.
 
 138. SAM: Proper visas, whatever it costs, and a proper American company for Daesung, with Hannah Lowe doing every page. Ferrox pays half the immigration costs for this round, and if anybody tries to stop your people again, I'll be there in the waiting room.
     샘: 비용이 얼마가 들든 제대로 된 비자. 해나 로가 모든 서류를 맡아서 대성의 제대로 된 미국 법인. 이번엔 이민 비용 절반을 페록스가 냅니다. 그리고 누가 또 사장님 직원들을 막으면, 제가 대기실에 가 있겠습니다.
 
-139. PARK: Half the costs, and your CFO knows this?
+139. PARK: Half the costs? And your CFO knows this?
     박: 비용 절반이라. 재무 책임자도 압니까?
 
 140. SAM: She will in about four minutes.
     샘: 4분 뒤쯤이면 알게 될 겁니다.
 
-141. PARK: Ha, Ms. Banks, who asked me about payment terms during dessert, I remember.
+141. PARK: Ha, Ms. Banks. She asked me about payment terms during dessert, I remember.
     박: 하, 뱅크스 씨. 디저트 먹다가 결제 조건을 물으셨죠. 기억합니다.
 
 142. SAM: That's her, and she hasn't changed one bit.
     샘: 그 사람 맞습니다. 하나도 안 변했어요.
 
-143. PARK: Mr. Kowalski, I will tell the board what you said, that the American partner said "That's on me," because in Korea, a partner who takes the blame is a partner you keep.
-    박: 코왈스키 씨, 이사회에 말씀하신 대로 전하겠습니다. 미국 파트너가 '제 책임입니다'라고 했다고요. 한국에선 책임지는 파트너는 끝까지 함께 가는 파트너입니다.
+143. PARK: Mr. Kowalski, I will tell the board that the American partner said, "That's on me." In Korea, a partner who takes the blame is a partner you keep.
+    박: 코왈스키 씨, 이사회에 전하겠습니다. 미국 파트너가 '제 책임입니다'라고 했다고요. 한국에선 책임지는 파트너는 끝까지 함께 가는 파트너입니다.
 
 144. SAM: I give you my word, Mr. Park.
     샘: 약속드립니다, 박 사장님.
@@ -453,7 +453,7 @@
 146. GLORIA: Seventy-five thousand dollars? Sam, did you just promise a Korean company seventy-five thousand dollars from a parking garage in Atlanta?
     글로리아: 7만 5천 달러? 샘, 너 방금 애틀랜타 주차장에서 한국 회사한테 7만 5천 달러를 약속한 거야?
 
-147. SAM: Third floor, next to Wade's truck. Gloria, if they move to Monterrey, our lamination costs go up for ten years, so seventy-five thousand is cheaper, and I did the math.
+147. SAM: Third floor, next to Wade's truck. Gloria, if they move to Monterrey, our lamination costs go up for ten years. Seventy-five thousand is cheaper, and I did the math.
     샘: 3층, 웨이드 트럭 옆에서요. 글로리아, 그쪽이 몬테레이로 가면 우리 적층판 비용이 10년 동안 올라요. 7만 5천이 더 싸요. 계산해 봤어요.
 
 148. GLORIA: You did the math, in a parking garage.
@@ -462,7 +462,7 @@
 149. SAM: You taught me. Runway, Gloria. Say it with me.
     샘: 글로리아가 가르쳐 줬잖아요. 런웨이, 글로리아. 따라 해 봐요.
 
-150. GLORIA: Don't you dare, baby, just come home and we'll talk. And Sam, it was the right call, but don't tell anybody I said that.
+150. GLORIA: Don't you dare, baby. Just come home and we'll talk. And Sam, it was the right call, but don't tell anybody I said that.
     글로리아: 감히 그 말을, 얘. 그냥 집에 와. 얘기하자. 그리고 샘, 옳은 결정이었어. 내가 그랬다고 아무한테도 말하지 마.
 
 ---
