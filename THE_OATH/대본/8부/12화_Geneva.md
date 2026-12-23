@@ -7,7 +7,7 @@
 > - 배경: 포리스트 힐스 부엌(2034년 4월 9일 일 밤 11시) → 제네바 호숫가 스위스 재단 별장, 사전 브리핑(4월 11일 화 오전 8시) → 같은 별장 서재, 비공개 면담(오전 10시~오후 1시) → 레만 호숫가 산책로(오후 2시) → 제네바 호텔 방, 로즈와의 전화(밤 10시 — 뉴욕 오후 4시). 봄.
 > - 등장인물: Dan, Elena, Aisha, Ambassador Clare Whitlock, Deputy Foreign Minister Viktor Saran(발도리아 외무차관), Andreas Keller(스위스 외교부 주선관, 새 단역), Rose(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "back channel", "an observer", "in principle", "humanitarian grounds", "a gesture, not a price", "export license", "expedite", "the Logan Act", "What do you need to be able to say when you go home?", "Patience is only waiting."
+> - 이번 화의 핵심 표현: "an observer", "in principle", "humanitarian grounds", "Two gestures. Not one trade.", "export license", "Answer, but don't promise.", "expedite", "the Logan Act", "What do you need to be able to say when you go home?", "Patience is only waiting."
 > - 복선/연결: 6화 휘틀록 "One voice"·로건법·사란이 '조용한 상원의원'을 알아챔 · 9화 하를런의 서면 허가 · 11화 "아내에게도 비밀" · 4화 "공개적으로 말 못 하는 필요" · 13화 귀환 · 12부 5화 백채널
 
 ---
@@ -32,7 +32,7 @@
 006. DAN: Okay? That's it again, and you're not going to ask?
     댄: 알았다고? 또 그게 다야? 안 물어봐?
 
-007. ELENA: I know the face, because it's the January face. I asked you one question in 2033, and I'll ask it again: is the room too full?
+007. ELENA: I know that face. It's the January face. I asked you one question in 2033, and I'll ask it again: is the room too full?
     엘레나: 그 표정 알아. 1월 표정이잖아. 2033년에 질문 하나 했지. 다시 물을게. 방이 너무 찼어?
 
 008. DAN: It's not too full, but there's somebody else's son in it, and somebody else's mother.
@@ -41,28 +41,28 @@
 009. ELENA: Then go, and bring him back if you can. If you can't, come back anyway.
     엘레나: 그럼 가. 데려올 수 있으면 데려와. 못 데려와도 너는 돌아와.
 
-010. DAN: How do you know it's a him, when I didn't say anything?
+010. DAN: How do you know it's a him? I didn't say anything.
     댄: 남자인 줄 어떻게 알아? 난 아무 말도 안 했는데.
 
-011. ELENA: You packed the Mets hat, which you never pack, so go to sleep.
+011. ELENA: You packed the Mets hat, which you never pack. Go to sleep.
     엘레나: 메츠 모자 쌌잖아. 절대 안 싸는 걸. 자.
 
 012. KELLER: Senator Reardon and Ambassador Whitlock, welcome to Geneva. I'm Andreas Keller from the Swiss Foreign Ministry, and this house belongs to a foundation, so officially nobody is here today.
     켈러: 레이든 상원의원님, 휘틀록 특사님, 제네바에 오신 걸 환영합니다. 스위스 외무부의 안드레아스 켈러입니다. 이 집은 한 재단 소유라, 공식적으로 오늘 여긴 아무도 없습니다.
 
-013. DAN: If nobody is here, that's a big house for nobody.
-    댄: 아무도 없다니, 아무도 없는 사람치곤 집이 크네요.
+013. DAN: Well, that's a very big house for nobody, Mr. Keller.
+    댄: 켈러 씨, 아무도 없는 것치곤 집이 꽤 크네요.
 
-014. KELLER: Switzerland has many big houses for nobody, because it's one of our main exports, after cheese and chocolate and silence.
+014. KELLER: Switzerland has many big houses for nobody. It's one of our main exports, after cheese, chocolate, and silence.
     켈러: 스위스엔 아무도 없는 큰 집이 많습니다. 저희 주요 수출품이죠. 치즈, 초콜릿, 침묵 다음으로요.
 
-015. WHITLOCK: Here are the rules one last time: you're an observer, so no offers and no accepting offers. If he asks something, answer, but don't promise.
+015. WHITLOCK: Here are the rules one last time. You're an observer: no offers, and no accepting offers. If he asks something, answer, but don't promise.
     휘틀록: 마지막으로 규칙이에요. 의원님은 참관인이에요. 제안도 하지 마시고, 제안을 받아들이지도 마세요. 뭘 물어보면 답하시되, 약속은 하지 마세요.
 
 016. DAN: Answer, but don't promise, and I've got it.
     댄: 답하되 약속하지 마라. 알겠어요.
 
-017. WHITLOCK: If he asks for you alone, the answer is no, because I'm always in the room. That's the Logan Act, and it protects him too.
+017. WHITLOCK: If he asks to see you alone, the answer is no. I'm always in the room, and that's the Logan Act, which protects him too.
     휘틀록: 그쪽이 의원님만 따로 보자고 하면 안 된다고 하세요. 전 늘 같은 방에 있어요. 그게 로건법이고, 그쪽도 보호해 주는 거예요.
 
 018. DAN: What does he want? Give me your best guess before he walks in.
@@ -80,23 +80,23 @@
 022. DAN: Are those papers sitting there on purpose, Ambassador?
     댄: 그 서류들, 일부러 거기 앉혀 둔 거예요, 특사님?
 
-023. WHITLOCK: Nobody wrote "slow down," and nobody had to, because nobody wants to sign first.
+023. WHITLOCK: Nobody wrote "slow down," and nobody had to. Nobody wants to sign first.
     휘틀록: 아무도 "천천히 해"라고 쓰지 않았어요. 그럴 필요도 없었죠. 아무도 먼저 서명하고 싶어 하지 않으니까요.
 
 024. DAN: Some men don't have to ask, which is what a reporter said about a man in New York.
     댄: 어떤 사람들은 부탁할 필요가 없다. 한 기자가 뉴욕의 어떤 남자에 대해 그렇게 말했어요.
 
-025. WHITLOCK: Here he comes, and he'll offer his hand, so shake it, but not too long.
+025. WHITLOCK: Here he comes. He'll offer his hand, so shake it, but not for too long.
     휘틀록: 저기 오네요. 악수를 청할 거예요. 잡으세요. 너무 오래는 말고요.
 
-026. SARAN: Ambassador Whitlock, we meet again. And Senator Reardon, I'm Viktor Saran, and thank you for coming so far, because I'm told you don't travel much.
-    사란: 휘틀록 특사님, 또 뵙네요. 그리고 레이든 상원의원님, 빅토르 사란입니다. 먼 길 와 주셔서 감사합니다. 여행을 잘 안 하신다고 들었거든요.
+026. SARAN: Ambassador Whitlock, we meet again. And Senator Reardon, I'm Viktor Saran. Thank you for coming so far, since I'm told you don't travel much.
+    사란: 휘틀록 특사님, 또 뵙네요. 그리고 레이든 상원의원님, 빅토르 사란입니다. 먼 길 와 주셔서 감사합니다. 여행을 잘 안 하신다고 들었습니다.
 
 027. DAN: I've been to Toronto twice and Seoul once, and now Geneva, so I'm becoming international, Minister.
     댄: 토론토 두 번, 서울 한 번, 이제 제네바예요. 저도 국제적이 돼 가네요, 장관님.
 
-028. SARAN: Please call me Deputy Minister, because my boss likes "Minister." Sit down, and the tea tastes like an apology.
-    사란: 차관이라고 불러 주십시오. "장관"은 제 상관이 좋아하는 호칭이라서요. 앉으시죠. 차는 사과 같은 맛이 납니다.
+028. SARAN: Please call me Deputy Minister, since my boss prefers "Minister." Sit down, and try the tea, which tastes like an apology.
+    사란: 차관이라고 불러 주십시오. "장관"은 제 상관이 좋아하는 호칭이라서요. 앉으시죠. 차 드셔 보세요. 사과 같은 맛이 납니다.
 
 029. KELLER: I'll leave you now, and I'll be in the next room with the door closed and no ears. Switzerland has no ears, which is also an export.
     켈러: 이제 자리를 비켜 드리겠습니다. 옆방에 문 닫고 귀 없이 있겠습니다. 스위스는 귀가 없습니다. 그것도 수출품이죠.
@@ -107,7 +107,7 @@
 031. SARAN: Mr. Pelton was convicted under Valdorian law after a trial, and he confessed. He was sentenced to twelve years, and my President considers the matter closed.
     사란: 펠턴 씨는 재판을 거쳐 발도리아 법에 따라 유죄 판결을 받았고, 자백했습니다. 12년형을 선고받았고, 저희 대통령께선 이 문제가 끝났다고 보십니다.
 
-032. WHITLOCK: For the notes, here's our position. Mr. Pelton is wrongfully detained, because his confession was read from paper, he had no lawyer of his choice, and he saw no consul for nine months.
+032. WHITLOCK: For the notes, here's our position. Mr. Pelton is wrongfully detained. His confession was read from paper, he had no lawyer of his choice, and he saw no consul for nine months.
     휘틀록: 기록을 위해 저희 입장을 말씀드리죠. 펠턴 씨는 부당하게 억류돼 있습니다. 자백은 종이를 읽은 것이었고, 본인이 고른 변호사도 없었고, 9개월 동안 영사도 못 만났습니다.
 
 033. SARAN: Since January your consul sees him monthly, and he's lost weight, and his kidneys are a problem. I'll be honest that our doctors are not your doctors.
@@ -116,13 +116,13 @@
 034. WHITLOCK: Then release him on humanitarian grounds, without admitting anything.
     휘틀록: 그럼 인도적 이유로 석방하세요. 아무것도 인정하지 않고요.
 
-035. SARAN: He can, but he won't, not for nothing, because here giving something for nothing means you were weak, or that you were paid in secret.
-    사란: 그분은 할 수 있지만 안 하실 겁니다. 아무 대가 없이는요. 여기선 대가 없이 주면 약했다는 뜻이거나, 몰래 돈을 받았다는 뜻이니까요.
+035. SARAN: My President can, but he won't, not for nothing. Here, giving something for nothing means you were weak, or that you were paid in secret.
+    사란: 저희 대통령께선 하실 수 있지만 안 하실 겁니다. 아무 대가 없이는요. 저희 나라에선 대가 없이 주면 약했다는 뜻이거나, 몰래 돈을 받았다는 뜻이거든요.
 
 036. WHITLOCK: We don't pay for people, and we never will, not for one person.
     휘틀록: 저희는 사람값을 내지 않습니다. 앞으로도 절대 안 낼 겁니다. 단 한 사람에게도요.
 
-037. SARAN: I didn't ask for money, because we're not that kind of country. We're a worse kind, because we ask for respect, which is more expensive.
+037. SARAN: I didn't ask for money. We're not that kind of country. We're a worse kind: we ask for respect, which is more expensive.
     사란: 돈을 달라는 게 아닙니다. 저흰 그런 나라가 아닙니다. 더 나쁜 나라죠. 존중을 달라고 하니까요. 그게 더 비쌉니다.
 
 038. WHITLOCK: Respect means what, exactly, when it comes to one man in a cell?
@@ -134,13 +134,13 @@
 040. WHITLOCK: Those licenses are a separate matter, and they're under review.
     휘틀록: 그 허가는 별개 문제입니다. 검토 중이고요.
 
-041. SARAN: Everything is under review, just as Mr. Pelton was under investigation for nine months. We learned that phrase from you, because we're good students.
+041. SARAN: Everything is under review, just as Mr. Pelton was under investigation for nine months. We learned that phrase from you, and we're good students.
     사란: 다 검토 중이죠. 펠턴 씨가 9개월 동안 수사 중이었던 것처럼요. 그 표현은 귀국한테서 배웠습니다. 저흰 좋은 학생이거든요.
 
 042. WHITLOCK: Deputy Minister, I can't trade medicine for a man, because if I do, every American in every country becomes a price, and you know that.
     휘틀록: 차관님, 저는 약과 사람을 맞바꿀 수 없습니다. 그러면 모든 나라에 있는 모든 미국인에게 값이 매겨집니다. 아시잖아요.
 
-043. SARAN: I know, and I can't release him for nothing, which we've said since November.
+043. SARAN: I know. And I can't release him for nothing, as we've said since November.
     사란: 압니다. 그리고 저는 대가 없이 그를 풀어 줄 수 없습니다. 11월부터 말씀드린 대로요.
 
 044. DAN: May I ask something? It's not an offer, just a question.
@@ -155,7 +155,7 @@
 047. WHITLOCK: Go ahead, Senator, but do it carefully.
     휘틀록: 하세요, 의원님. 하지만 조심해서요.
 
-048. SARAN: Please do, because I asked for you since I was told you ask short questions.
+048. SARAN: Please do. I asked for you since I was told you ask short questions.
     사란: 하십시오. 짧은 질문을 하신다고 들어서 의원님을 부탁드린 겁니다.
 
 049. DAN: Deputy Minister, what do you need to be able to say when you go home?
@@ -170,7 +170,7 @@
 052. SARAN: That's an unusual question to ask in a room like this.
     사란: 이런 방에서 하기엔 특이한 질문이군요.
 
-053. DAN: A Korean minister said "predictability," and a general said a phone number, so everyone has one.
+053. DAN: A Korean minister said "predictability," and a general said a phone number. Everyone has one.
     댄: 한국의 한 장관은 "예측 가능성"이라고 했고, 한 장군은 전화번호라고 했어요. 다들 하나씩은 있죠.
 
 054. SARAN: You're cross-examining me, Senator, aren't you?
@@ -185,22 +185,22 @@
 057. SARAN: All right, I'll tell you the sentence I need, because it's a good question, and because nobody has asked it in eleven months.
     사란: 좋습니다. 제게 필요한 문장을 말씀드리죠. 좋은 질문이고, 11개월 동안 아무도 안 물었으니까요.
 
-058. SARAN: I need to say, "The Americans made a humanitarian gesture, and so did we." That's two gestures, not one trade, because a trade makes me weak.
+058. SARAN: I need to say, "The Americans made a humanitarian gesture, and so did we." That's two gestures, not one trade. A trade makes me weak.
     사란: 이렇게 말할 수 있어야 합니다. "미국이 인도적 조치를 했고, 우리도 했다." 두 개의 조치입니다. 하나의 거래가 아니라요. 거래면 제가 약해집니다.
 
 059. DAN: Two gestures, not one trade.
     댄: 두 개의 조치. 하나의 거래가 아니라.
 
-060. SARAN: And the gestures can't happen on the same day, because then everyone will know. My President reads calendars too.
-    사란: 그리고 그 조치들은 같은 날 일어나면 안 됩니다. 같은 날이면 다들 알 테니까요. 저희 대통령도 달력을 읽으십니다.
+060. SARAN: And the gestures can't happen on the same day, or everyone will know. My President reads calendars too.
+    사란: 그리고 그 조치들은 같은 날 일어나면 안 됩니다. 그러면 다들 알 테니까요. 저희 대통령도 달력을 읽으십니다.
 
-061. DAN: Thank you, Deputy Minister, because that's all I wanted to ask. Ambassador, I'm done, and I'll be quiet now.
+061. DAN: Thank you, Deputy Minister. That's all I wanted to ask. Ambassador, I'm done, and I'll be quiet now.
     댄: 감사합니다, 차관님. 여쭤보고 싶었던 건 그게 다예요. 특사님, 끝났어요. 이제 조용히 있을게요.
 
 062. WHITLOCK: Deputy Minister, may I take five minutes with my notes in the next room, with Mr. Keller and his no ears?
     휘틀록: 차관님, 5분만 시간 주시겠습니까? 옆방에서 메모 좀 보려고요. 켈러 씨와 그 없는 귀와 함께요.
 
-063. SARAN: Take ten, and I'll drink the apology tea. Senator, will you stay? You don't have to talk, because I know the rules, and the Ambassador's door stays open.
+063. SARAN: Take ten, and I'll drink the apology tea. Senator, will you stay? You don't have to talk. I know the rules, and the Ambassador's door stays open.
     사란: 10분 쓰십시오. 전 사과 맛 차를 마시겠습니다. 상원의원님은 계시겠습니까? 말씀 안 하셔도 됩니다. 규칙은 압니다. 특사님 방 문은 열어 두시죠.
 
 064. WHITLOCK: The door stays open, Deputy Minister, and I can hear everything.
@@ -227,7 +227,7 @@
 071. SARAN: The Ambassador's door is open, so go ahead and ask.
     사란: 특사님 방 문이 열려 있으니, 어서 물어보십시오.
 
-072. DAN: Your President says patience is a weapon, so do you agree with him?
+072. DAN: Your President says patience is a weapon. Do you agree with him?
     댄: 대통령께서 인내가 무기라고 하시던데, 동의하십니까?
 
 073. SARAN: Patience is a weapon for the man who holds the key, but for the man in the cell, patience is only waiting. I've been on both sides of that door once, a long time ago, and I don't talk about it.
@@ -236,7 +236,7 @@
 074. DAN: Then I won't ask about it.
     댄: 그럼 묻지 않겠습니다.
 
-075. SARAN: Thank you, because that's rare in your profession, in both of your professions.
+075. SARAN: Thank you. That's rare in your profession, in both of your professions.
     사란: 감사합니다. 의원님 직업에선 드문 일이죠. 두 직업 모두에서요.
 
 076. WHITLOCK: Deputy Minister, I'm back, and I've spoken to Washington on a phone that also has no ears.
@@ -260,19 +260,19 @@
 082. SARAN: So it's two gestures on two days, with two thank-yous.
     사란: 그러니까 두 개의 조치, 두 개의 날, 두 번의 감사로군요.
 
-083. WHITLOCK: It's one thank-you, because we're not that grateful.
+083. WHITLOCK: Just one thank-you. We're not that grateful.
     휘틀록: 감사는 한 번이에요. 저희가 그렇게까지 고맙진 않거든요.
 
-084. SARAN: Ha, that's fair. This is in principle, Ambassador, because I have to take it to Darovo. My President will want to wait, to show he's patient.
+084. SARAN: Ha, that's fair. This is in principle, Ambassador, since I have to take it to Darovo. My President will want to wait, to show he's patient.
     사란: 하, 공정하군요. 이건 원칙적인 합의입니다, 특사님. 다로보에 가져가야 하니까요. 저희 대통령은 참을성을 보여 주려고 기다리고 싶어 하실 겁니다.
 
 085. WHITLOCK: How long do you think he'll make us wait?
     휘틀록: 그분이 저희를 얼마나 기다리게 할 것 같습니까?
 
-086. SARAN: If I'm good at my job, it's three weeks, and if I'm bad at it, a year. I'm usually good, because I answer the phone, which is my only talent.
+086. SARAN: If I'm good at my job, it's three weeks, and if I'm bad at it, a year. I'm usually good. I answer the phone, and it's my only talent.
     사란: 제가 일을 잘하면 3주, 못하면 1년입니다. 보통은 잘합니다. 전화를 받거든요. 그게 제 유일한 재주입니다.
 
-087. DAN: Mine is short questions, because a man in Washington told me that's my only talent.
+087. DAN: Mine is short questions. A man in Washington told me that's my only talent.
     댄: 제 재주는 짧은 질문이에요. 워싱턴의 한 남자가 그게 제 유일한 재주라고 했죠.
 
 088. SARAN: Then we've both been insulted by men who were right. Shall we walk? Ambassador, you can stay two steps behind.
@@ -284,10 +284,10 @@
 090. SARAN: People have been negotiating next to this lake, Lake Geneva, for a hundred years, from the League of Nations to the Red Cross to arms treaties, and most of them failed.
     사란: 사람들은 이 호수, 레만 호숫가에서 백 년 동안 협상해 왔습니다. 국제연맹, 적십자, 군축 조약까지요. 대부분 실패했죠.
 
-091. DAN: Most of them failed, but not all of them, because some worked.
+091. DAN: Most of them failed, but not all. Some of them worked.
     댄: 대부분 실패했지만 전부는 아니에요. 몇 개는 성공했잖아요.
 
-092. SARAN: Not all of them. The Red Cross worked, because the Red Cross is about small things like letters to prisoners, blankets, and visits. The big things fail, but the small things sometimes work.
+092. SARAN: Not all of them. The Red Cross worked, since it's about small things like letters to prisoners, blankets, and visits. The big things fail, but the small things sometimes work.
     사란: 전부는 아니죠. 적십자는 성공했습니다. 적십자는 작은 일들에 관한 거니까요. 포로에게 보내는 편지, 담요, 방문 같은 거요. 큰일은 실패하지만, 작은 일은 가끔 성공합니다.
 
 093. DAN: Like a nurse at night, a hat in a video, and a paper off a desk.
@@ -308,8 +308,8 @@
 098. SARAN: Because my country changes records often, after deaths, and I'm not proud of it. Someday I'd like a law like that in Darovo, not now, but someday.
     사란: 저희 나라는 기록을 자주 바꾸니까요. 사망 뒤에요. 자랑스럽지 않습니다. 언젠가 다로보에도 그런 법이 있었으면 합니다. 지금은 아니지만, 언젠가는요.
 
-099. WHITLOCK: Deputy Minister, careful, because I have ears.
-    휘틀록: 차관님, 조심하세요. 전 귀가 있어요.
+099. WHITLOCK: Careful, Deputy Minister, since I'm the one in this room with ears.
+    휘틀록: 조심하세요, 차관님. 이 방에서 귀가 있는 사람은 저예요.
 
 100. SARAN: I know, Ambassador, and I said it in front of you on purpose, so it's on the record. "Someday" is also a word I learned from Americans.
     사란: 압니다, 특사님. 일부러 특사님 앞에서 말한 겁니다. 기록에 남으라고요. "언젠가"도 미국인들한테 배운 말입니다.
@@ -320,7 +320,7 @@
 102. DAN: I hope we meet again either way, Deputy Minister, and I mean that.
     댄: 어떻게 되든 다시 뵙기를 바랍니다, 차관님. 진심이에요.
 
-103. SARAN: Hope is not a plan, Senator, as your general says, because I read her too. Goodbye, and thank you for the question, because nobody asks what I need to say. They only ask what I'll give.
+103. SARAN: Hope is not a plan, Senator, as your general says. I read her too. Goodbye, and thank you for the question. Nobody asks what I need to say; they only ask what I'll give.
     사란: 희망은 계획이 아니죠, 상원의원님. 의원님의 장군이 그렇게 말하더군요. 그 사람 것도 읽었습니다. 안녕히 가십시오. 질문 감사합니다. 아무도 제가 무슨 말을 해야 하는지 묻지 않습니다. 뭘 줄 거냐고만 묻죠.
 
 104. WHITLOCK: Well.
@@ -329,8 +329,8 @@
 105. DAN: Did I break the rules?
     댄: 제가 규칙을 어겼어요?
 
-106. WHITLOCK: You asked one question, and you didn't offer or promise anything. You were quiet for two hours and fifty-one minutes, because I timed it, so no, you didn't break the rules.
-    휘틀록: 질문 하나 하셨고, 아무것도 제안하거나 약속하지 않으셨어요. 2시간 51분 동안 조용히 계셨어요. 제가 쟀거든요. 아뇨, 규칙 안 어기셨어요.
+106. WHITLOCK: You asked one question, and you didn't offer or promise anything. I timed it: you were quiet for two hours and fifty-one minutes. So no, you didn't break the rules.
+    휘틀록: 질문 하나 하셨고, 아무것도 제안하거나 약속하지 않으셨어요. 제가 쟀는데, 2시간 51분 동안 조용히 계셨어요. 그러니까 아뇨, 규칙 안 어기셨어요.
 
 107. DAN: Then why do you look like you've seen something?
     댄: 그럼 왜 뭘 본 사람 같은 표정이에요?
@@ -341,19 +341,19 @@
 109. DAN: A man in Washington told me never to say what I want, so I guess I never ask it either.
     댄: 워싱턴의 한 남자가 원하는 건 절대 말하지 말라고 했어요. 그래서 저도 남한테 안 묻게 된 것 같아요.
 
-110. WHITLOCK: That's Howard Whitmore, because Hal told me. Everyone in Washington knows that advice now, but nobody follows it but you.
+110. WHITLOCK: That's Howard Whitmore. Hal told me. Everyone in Washington knows that advice now, but nobody follows it except you.
     휘틀록: 하워드 휘트모어군요. 할이 말해 줬어요. 워싱턴 사람들은 이제 다 그 조언을 알아요. 근데 따르는 건 의원님뿐이에요.
 
 111. DAN: Is it going to work, Ambassador? Tell me honestly, not for the notes.
     댄: 잘될까요, 특사님? 솔직하게 말해 줘요. 기록용 말고요.
 
-112. WHITLOCK: Honestly, I don't know. Draven might wait a year to show he can, or he might do it next week to show he can, because patient men are unpredictable, and that's their weapon.
+112. WHITLOCK: Honestly, I don't know. Draven might wait a year to show he can, or he might do it next week to show he can. Patient men are unpredictable, and that's their weapon.
     휘틀록: 솔직히 모르겠어요. 드라벤은 그럴 수 있다는 걸 보여 주려고 1년을 기다릴 수도 있고, 그럴 수 있다는 걸 보여 주려고 다음 주에 할 수도 있어요. 참을성 있는 사람은 예측이 안 돼요. 그게 그들의 무기죠.
 
 113. DAN: Can I tell Diane, his mother? She deserves to know something.
     댄: 다이앤한테 말해도 돼요? 그 어머니요. 뭐라도 알 자격이 있잖아요.
 
-114. WHITLOCK: No, not until he's on a plane, because if you tell her and it fails, you've given her a second loss. I've seen it, and it's worse than the first one.
+114. WHITLOCK: No, not until he's on a plane. If you tell her and it fails, you've given her a second loss. I've seen it, and it's worse than the first one.
     휘틀록: 안 돼요. 비행기에 탈 때까진요. 말했다가 실패하면 두 번째 상실을 안기는 거예요. 제가 봤어요. 첫 번째보다 더 나빠요.
 
 115. DAN: She calls my office every Sunday at ten-fifteen.
@@ -371,7 +371,7 @@
 119. AISHA: Dan, it's Aisha, and I know it's ten at night there. Did it go okay? Don't tell me what happened, just tell me yes or no.
     아이샤: 댄, 아이샤예요. 거기 밤 열 시인 거 알아요. 잘됐어요? 무슨 일 있었는지는 말하지 마세요. 그냥 네, 아니오로만요.
 
-120. DAN: I don't know yet, because it could be three weeks or a year.
+120. DAN: I don't know yet. It could be three weeks, or it could be a year.
     댄: 아직 몰라요. 3주일 수도 있고 1년일 수도 있어요.
 
 121. AISHA: That's not a yes or a no.
@@ -392,11 +392,11 @@
 126. DAN: Then I'll call her now, at her four.
     댄: 그럼 내가 지금 걸게요. 엄마 시간 네 시에.
 
-127. ROSE: Danny? It's four o'clock, so why are you calling at four? Something happened, so who died?
+127. ROSE: Danny? It's four o'clock. Why are you calling at four? Something happened. Who died?
     로즈: 대니? 네 시인데 왜 네 시에 전화해? 무슨 일 있구나. 누가 죽었어?
 
-128. DAN: Nobody died, Ma, because it's ten o'clock where I am.
-    댄: 아무도 안 죽었어, 엄마. 여긴 열 시야.
+128. DAN: Nobody died, Ma. It's just ten o'clock where I am.
+    댄: 아무도 안 죽었어, 엄마. 여기가 열 시일 뿐이야.
 
 129. ROSE: Where are you?
     로즈: 어디야?
@@ -407,8 +407,8 @@
 131. ROSE: You can't tell your mother where you are? What kind of job is that?
     로즈: 엄마한테 어디 있는지도 말 못 해? 무슨 직업이 그래?
 
-132. DAN: It's a good one, Ma, and tonight it's a good one, I promise you.
-    댄: 좋은 직업이야, 엄마. 오늘 밤은 좋은 직업이야. 약속해.
+132. DAN: It's a good job, Ma. Tonight especially, I promise.
+    댄: 좋은 직업이야, 엄마. 특히 오늘 밤은. 약속해.
 
 133. ROSE: Is it cold there?
     로즈: 거기 추워?
@@ -422,8 +422,8 @@
 136. DAN: Why did he go all the way to Rockaway on a strike day?
     댄: 아버지는 파업하는 날 왜 로커웨이까지 갔는데?
 
-137. ROSE: I found out in 1993, when a woman at the union hall told me. He drove her sick mother to the hospital, because there were no ambulances.
-    로즈: 1993년에 알았어. 노조 회관에서 어떤 여자가 말해 주더라. 구급차가 없어서 그 여자의 아픈 어머니를 병원에 태워다 줬대.
+137. ROSE: I found out in 1993, when a woman at the union hall told me. He drove her sick mother to the hospital when there were no ambulances.
+    로즈: 1993년에 알았어. 노조 회관에서 어떤 여자가 말해 주더라. 구급차가 없을 때 그 여자의 아픈 어머니를 병원에 태워다 줬대.
 
 138. DAN: He never told you, not in all those years?
     댄: 그 오랜 세월 동안 한 번도 말 안 했어?
@@ -434,7 +434,7 @@
 140. DAN: Ma, I love you.
     댄: 엄마, 사랑해.
 
-141. ROSE: At four o'clock in the afternoon? Now I know something happened. Good night, Danny, wherever you are, and I'll say good night at ten too, because two good nights are allowed.
+141. ROSE: At four o'clock in the afternoon? Now I know something happened. Good night, Danny, wherever you are. I'll say good night at ten too, since two good nights are allowed.
     로즈: 오후 네 시에? 이제 무슨 일 있는 거 확실하네. 잘 자, 대니. 어디 있든. 열 시에도 잘 자라고 할게. 잘 자 두 번은 괜찮아.
 
 142. WHITLOCK: Senator, there's one more thing before you sleep. A message came through the Swiss ten minutes ago.
@@ -446,7 +446,7 @@
 144. WHITLOCK: It's three words: "Tell the mother." That's all it says.
     휘틀록: 세 단어예요. "어머니에게 말하라." 그게 전부예요.
 
-145. DAN: "Tell the mother"? What does that mean, when you said not until he's on a plane?
+145. DAN: "Tell the mother"? What does that mean? You said not until he's on a plane.
     댄: "어머니에게 말하라"요? 무슨 뜻이에요? 비행기에 탈 때까진 안 된다고 하셨잖아요.
 
 146. WHITLOCK: I think it means he's good at his job, and it means three weeks, not a year. But I'm not sure, and when I'm not sure, I wait.
