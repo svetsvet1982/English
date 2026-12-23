@@ -7,7 +7,7 @@
 > - 배경: Athena Diner 창가 부스, 하워드와의 두 번째 12월 저녁(2029년 12월 18일 화 저녁 7시) → 애스토리아 31번가 로즈의 부엌, 크리스마스이브(12월 24일 월 저녁 6시) → 포리스트 힐스 부엌, 크리스마스 밤(12월 25일 화 밤 10시) → 31번가 로즈의 부엌, 약통과 냉장고(12월 26일 수 오전 9시). 한겨울.
 > - 등장인물: Dan, Howard Whitmore, Gus, Rose, Kevin, Nicky, Elena, Zoe, Sam, Altagracia Báez(엘레나의 어머니), Ben(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "recess", "adjourn for the year", "blood pressure", "skip your medication", "dizzy spell", "turn down an offer", "a weekend daughter", "take a step back", "what's on page three"
+> - 이번 화의 핵심 표현: "recess", "hang up on someone", "step down", "of counsel", "blood pressure", "skip your pills", "the room moved", "turn down a job", "a weekend daughter", "letter of assurance"
 > - 복선/연결: 하워드와의 매년 12월 저녁(4부 18화) · 루스의 미현금 25달러 수표 · 빅토리아 "30일 답변을 꼼꼼히 읽어라"(13화) · 거스의 폭풍 커피(12화) · FEMA로 고친 로즈의 지하실 · 로즈의 혈압(→6부 17화 쓰러짐) · 엘레나의 포토맥 종합병원 제안 거절 · 조이의 미시간 지망(→6부 12화) · 냉장고 규칙
 
 ---
