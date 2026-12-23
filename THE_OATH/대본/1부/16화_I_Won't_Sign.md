@@ -7,8 +7,8 @@
 > - 배경: 댄의 사무실(오전 8시 반) → 하워드의 사무실, 피스크·빅토리아 배석, 케슬러 스피커폰(오전 11시) → 하워드의 사무실, 그랜트와의 통화(오후 3시 반~4시 58분) → 밤의 댄의 사무실(밤 10시). 2026년 12월 11일 금요일, 증거개시 완료 확인서 마감일(오후 5시).
 > - 등장인물: Dan, Aisha, Bev, Victoria, Howard, Leonard Fisk, Martin Kessler(전화), Grant Holloway(전화), Peggy, Elena(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "I won't sign.", "certify", "after a reasonable inquiry", "take remedial measures", "move to withdraw", "file on ECF", "under protest", "preserve an objection", "sanctions", "I'm ambitious, not stupid.", "resign", "Come home."
-> - 복선/연결: 케슬러 측 확인서 초안은 7월 이메일을 특권 목록에도 올리지 않음(완전 누락) · 댄의 선언: 허위 확인서가 제출되면 3.3 시정 조치(파이크 판사에게 고지)와 사임 신청 · 빅토리아의 서명 거부 "I'm ambitious, not stupid." · 하워드가 그랜트에게 '선택지'를 보여 주는 방식("make it his idea") · 오후 4시 52분 제출, 4시 58분 댄의 진짜 확인서 전자 제출 · 그랜트: "1월까지 다른 로펌을 찾아요" · 노란 리걸 패드의 사직서(→1부 17화)
+> - 이번 화의 핵심 표현: "I won't sign.", "certify", "after a reasonable inquiry", "take remedial measures", "move to withdraw", "file on ECF", "under protest", "reserve all objections", "sanctions", "I'm ambitious, but I'm not stupid.", "resign", "Come home."
+> - 복선/연결: 케슬러 측 확인서 초안은 7월 이메일을 특권 목록에도 올리지 않음(완전 누락) · 댄의 선언: 허위 확인서가 제출되면 3.3 시정 조치(파이크 판사에게 고지)와 사임 신청 · 빅토리아의 서명 거부 "I'm ambitious, but I'm not stupid." · 하워드가 그랜트에게 '선택지'를 보여 주는 방식("make it his idea") · 오후 4시 52분 제출, 4시 58분 댄의 진짜 확인서 전자 제출 · 그랜트: "1월까지 다른 로펌을 찾아요" · 노란 리걸 패드의 사직서(→1부 17화)
 
 ---
 
@@ -20,7 +20,7 @@
 002. DAN: Thank you, Bev, and send her in. And Bev, today, if anyone from Castellan calls, put them through. I don't want you to protect me today.
     댄: 고마워요, 베브. 들여보내 줘요. 그리고 베브, 오늘 Castellan에서 누가 전화하면 연결해 줘요. 오늘은 저 보호하지 마세요.
 
-003. BEV: I always protect you, because it's in my job description, and I wrote my job description.
+003. BEV: I always protect you. It's in my job description, and I wrote my job description.
     베브: 전 항상 보호해요. 제 직무 설명서에 있거든요. 그 설명서는 제가 썼고요.
 
 004. AISHA: There are two folders, blue for Kessler's version and red for ours. I read both of them out loud to my cat at three in the morning. My cat left the room.
@@ -42,7 +42,7 @@
     댄: 그래서?
 
 010. AISHA: It's not there. It's not logged as privileged or anywhere else, and neither are Beth Carrow's folder or the original reports. They've just disappeared from the list.
-    아이샤: 없어요. 특권으로도 안 올라 있고, 어디에도 없어요. 베스 캐로우 폴더도, 원본 보고서도요. 목록에서 그냥 사라졌어요.
+    아이샤: 없어요. 특권으로도 안 올라 있고, 어디에도 없어요. 베스 캐로 폴더도, 원본 보고서도요. 목록에서 그냥 사라졌어요.
 
 011. DAN: They're not even on the log?
     댄: 목록에도 없다고?
@@ -53,14 +53,14 @@
 013. DAN: The same argument Victoria said wouldn't last ten minutes in front of Judge Pike.
     댄: 빅토리아가 파이크 판사 앞에서 10분도 못 버틴다고 한 바로 그 논리네.
 
-014. AISHA: The production universe, and I didn't know a production had a universe.
+014. AISHA: The production universe. I didn't know a production had a universe.
     아이샤: 제출 우주래요. 제출에 우주가 있는 줄 몰랐어요.
 
 015. DAN: It does now, and Castellan decided which planets are in it. Okay, now let's do red.
     댄: 이제 있지. 그리고 Castellan이 어떤 행성을 넣을지 정했고. 좋아, 이제 빨간 거.
 
 016. AISHA: It has the same certification language, word for word. But the production includes a supplemental volume with the July email, Grant's reply, the Carrow folder, and all three original reports. Those are tabs one through five.
-    아이샤: 확인서 문구는 토씨 하나 안 틀리고 똑같아요. 근데 제출분에 추가 묶음이 있어요. 7월 이메일, 그랜트 답장, 캐로우 폴더, 원본 보고서 세 건. 1번부터 5번 탭이요.
+    아이샤: 확인서 문구는 토씨 하나 안 틀리고 똑같아요. 근데 제출분에 추가 묶음이 있어요. 7월 이메일, 그랜트 답장, 캐로 폴더, 원본 보고서 세 건. 1번부터 5번 탭이요.
 
 017. DAN: And the cover letter?
     댄: 송부 서한은?
@@ -68,7 +68,7 @@
 018. AISHA: It's two sentences: "Enclosed please find Defendant's final production volume. Defendant reserves all objections to the admissibility of these materials at trial."
     아이샤: 두 문장이에요. "피고의 최종 제출분을 동봉합니다. 피고는 재판에서 본 자료의 증거능력에 대한 모든 이의를 유보합니다."
 
-019. DAN: "Reserves all objections" is good, because that gives Castellan something to argue about later, without hiding anything now.
+019. DAN: "Reserves all objections" is good. It gives Castellan something to argue about later, without hiding anything now.
     댄: '모든 이의를 유보'라. 좋아. 지금 아무것도 숨기지 않으면서 Castellan한테 나중에 다툴 거리를 주는 거지.
 
 020. AISHA: I thought it might help them say yes, if they still had something to fight.
@@ -77,14 +77,14 @@
 021. DAN: You've been watching Howard very closely these past few weeks, haven't you?
     댄: 요 몇 주 동안 하워드를 아주 유심히 봤구나, 그렇지?
 
-022. AISHA: "Make it his idea," and I wrote it down in the meeting.
+022. AISHA: "Make it his idea." I wrote it down in the meeting.
     아이샤: "그 사람 아이디어로 만들어라." 회의 때 적어 뒀어요.
 
 023. DAN: What time is it?
     댄: 몇 시야?
 
-024. AISHA: It's eight forty-one. The certification has to be filed on ECF by five, and that's the court's electronic filing system. If it's not on the docket by five, Judge Pike will want to know why.
-    아이샤: 8시 41분이요. 확인서는 다섯 시까지 ECF에 제출해야 해요. 법원 전자 제출 시스템이요. 다섯 시까지 사건 기록에 안 올라가면 파이크 판사가 이유를 묻겠죠.
+024. AISHA: It's eight forty-one. The certification has to be filed on ECF, the court's electronic filing system, by five. If it's not on the docket by five, Judge Pike will want to know why.
+    아이샤: 8시 41분이요. 확인서는 다섯 시까지 법원 전자 제출 시스템인 ECF에 제출해야 해요. 다섯 시까지 사건 기록에 안 올라가면 파이크 판사가 이유를 묻겠죠.
 
 025. VICTORIA: Knock knock. Howard asked me to "review the certification," so I'm here to review it. But which one am I reviewing? I see two folders, and that's never a good sign.
     빅토리아: 똑똑. 하워드가 "확인서 검토하라"고 해서 검토하러 왔어. 근데 어느 걸 검토하면 돼? 폴더가 두 개네. 좋은 징조였던 적이 없지.
@@ -92,7 +92,7 @@
 026. DAN: Blue is the one that leaves out the July email, and red is the one that includes it.
     댄: 파란 건 7월 이메일을 뺀 거고, 빨간 건 넣은 거야.
 
-027. VICTORIA: Blue, of course, because Martin's favorite color is the color of a lie.
+027. VICTORIA: Blue, of course. Martin's favorite color is the color of a lie.
     빅토리아: 파란 거. 당연하지. 마틴이 제일 좋아하는 색은 거짓말 색이니까.
 
 028. DAN: Did Howard tell you why he wants you to review it?
@@ -116,7 +116,7 @@
 034. AISHA: She didn't answer your question, Dan, did you notice?
     아이샤: 빅토리아가 질문에 대답 안 했어요, 댄. 보셨어요?
 
-035. DAN: She answered, Aisha, but she just didn't say it yet.
+035. DAN: She answered, Aisha. She just didn't say it yet.
     댄: 대답했어, 아이샤. 아직 말로 안 했을 뿐이지.
 
 036. HOWARD: Sit down, everyone. Leonard, thank you for coming up, and Martin, can you hear us?
@@ -132,13 +132,13 @@
     댄: 서명하지 않겠습니다.
 
 040. KESSLER: Dan, you're making a privilege judgment that belongs to the client, not to you.
-    케슬러: 댄, 당신은 의뢰인이 해야 할 특권 판단을 하고 있어요. 당신 몫이 아니라.
+    케슬러: 댄, 의뢰인이 해야 할 특권 판단을 댄이 하고 있어요. 댄 몫이 아니라.
 
 041. DAN: No, Martin, I'm making a judgment about my own signature, which belongs to me. The certification says I made a reasonable inquiry and the production is complete. I made the inquiry, but it's not complete.
     댄: 아니요, 마틴. 전 제 서명에 대한 판단을 하는 거예요. 그건 제 거고요. 확인서엔 합리적인 조사를 했고 제출이 완료됐다고 써 있죠. 조사는 했어요. 근데 완료되지 않았어요.
 
-042. KESSLER: Fine, then you don't sign it. Victoria signs it, because she's been on the matter for two years.
-    케슬러: 좋아요. 그럼 당신은 서명하지 마요. 빅토리아가 하면 돼요. 2년 동안 이 사건 맡았잖아요.
+042. KESSLER: Fine, then you don't sign it. Victoria signs it. She's been on the matter for two years.
+    케슬러: 좋아요. 그럼 댄은 서명하지 마요. 빅토리아가 하면 돼요. 2년 동안 이 사건 맡았잖아요.
 
 043. HOWARD: Victoria?
     하워드: 빅토리아?
@@ -149,7 +149,7 @@
 045. DAN: Leonard, correct me if I'm wrong about any of this.
     댄: 레너드, 제가 틀린 데 있으면 바로잡아 주세요.
 
-046. FISK: I will, Dan, because I always do, as you know.
+046. FISK: I will, Dan. I always do, as you know.
     피스크: 그럴게요, 댄. 알다시피 늘 그러잖아요.
 
 047. DAN: Say any lawyer at this firm files a certification saying the production is complete, and I know that it isn't. Then a false statement has been made to the court, in a case where I'm counsel of record.
@@ -161,7 +161,7 @@
 049. KESSLER: You'd report your own client to the judge, Dan?
     케슬러: 자기 의뢰인을 판사한테 신고하겠다고요, 댄?
 
-050. DAN: I'd correct a false statement to a court, but I wouldn't tell her what the documents say. I'd tell her the certification is wrong, and let her ask the questions.
+050. DAN: I'd correct a false statement to a court. I wouldn't tell her what the documents say. I'd tell her the certification is wrong and let her ask the questions.
     댄: 법원에 한 거짓 진술을 바로잡는 거예요. 문서 내용은 말 안 해요. 확인서가 틀렸다고만 말하고, 질문은 판사가 하게 둘 거예요.
 
 051. KESSLER: Leonard, is he right, and is that really what the rule requires?
@@ -176,7 +176,7 @@
 054. FISK: No, Martin, the firm's general counsel is telling everyone on this call what the law is. What you do with that is your business.
     피스크: 아니요, 마틴. 회사 법무총괄은 이 통화의 모두에게 법이 뭔지 말하는 거예요. 그걸로 뭘 할지는 당신 몫이고요.
 
-055. HOWARD: Victoria, you've heard it, so what's your answer?
+055. HOWARD: Victoria, you've heard it. What's your answer?
     하워드: 빅토리아, 들었지. 대답은?
 
 056. VICTORIA: Howard, I've worked for you for nineteen years. I've signed things at two in the morning that I'd only skimmed, because you asked. I'd sign almost anything you asked me to sign.
@@ -188,7 +188,7 @@
 058. VICTORIA: Not this one. I was in the room on the nineteenth, and I saw the originals and "the original drafts should not be retained." If I sign the blue folder, I'm not a partner protecting a client. I'm a co-conspirator with a nice office.
     빅토리아: 이건 아니에요. 19일에 그 방에 있었어요. 원본도 봤고, "원안은 보관하지 말 것"도 봤어요. 파란 폴더에 서명하면 난 고객을 보호하는 파트너가 아니에요. 좋은 사무실 가진 공범이죠.
 
-059. KESSLER: Victoria, you've been our counsel for two years, so this is a surprise.
+059. KESSLER: Victoria, you've been our counsel for two years. This is a surprise.
     케슬러: 빅토리아, 2년 동안 우리 변호인이었잖아요. 이건 의외네요.
 
 060. VICTORIA: And for two years, Martin, you told me Project Thrift was "an internal matter." I'm ambitious, but I'm not stupid, and those are different things. Today I'd like everyone to notice the difference.
@@ -197,7 +197,7 @@
 061. DAN: Thank you, Victoria, for saying that out loud in front of Martin.
     댄: 고마워, 빅토리아. 마틴 앞에서 소리 내서 말해 줘서.
 
-062. VICTORIA: Stop thanking me, because it's becoming a habit, and it's bad for my reputation.
+062. VICTORIA: Stop thanking me. It's becoming a habit, and it's bad for my reputation.
     빅토리아: 고맙다는 말 그만해. 버릇 되겠어. 내 평판에 안 좋아.
 
 063. HOWARD: Martin, you've heard the firm's position. No partner at Whitmore Crane will sign the blue certification. I'd like to speak with Grant, now, please.
@@ -221,7 +221,7 @@
 069. HOWARD: Leonard, Victoria, would you give Daniel and me a minute?
     하워드: 레너드, 빅토리아, 대니얼이랑 잠깐 둘이 있게 해 주겠나?
 
-070. VICTORIA: Take two, because I'll be in my office, updating my résumé, just for fun.
+070. VICTORIA: Take two. I'll be in my office, updating my résumé, just for fun.
     빅토리아: 2분 가져요. 난 내 사무실에서 이력서 업데이트할게요. 그냥 재미로.
 
 071. HOWARD: You said you'd tell Judge Pike, and you said it in front of Martin.
@@ -248,7 +248,7 @@
 078. DAN: I know, because Ruth told me.
     댄: 알아요. 루스가 말해 줬어요.
 
-079. HOWARD: Of course she did, because you went to the Bronx.
+079. HOWARD: Of course she did, since you went to the Bronx.
     하워드: 당연히 그랬겠지. 브롱크스에 갔으니까.
 
 080. DAN: I went to meet and confer about a calendar, Howard.
@@ -257,7 +257,7 @@
 081. HOWARD: Daniel, please, did you tell her anything at all?
     하워드: 대니얼, 제발. 그 사람한테 뭐라도 말했나?
 
-082. DAN: Nothing, because she wouldn't let me. She told me a story instead, about you and the landlord with forty buildings.
+082. DAN: Nothing. She wouldn't let me. She told me a story instead, about you and the landlord with forty buildings.
     댄: 아무것도요. 루스가 못 하게 했어요. 대신 이야기를 해 줬어요. 하워드랑 건물 40채 가진 집주인 이야기요.
 
 083. HOWARD: She's told that story to every young lawyer in New York who's ever been in trouble. She thinks it makes me look good.
@@ -269,8 +269,8 @@
 085. HOWARD: It makes me look like a man who was thirty-five and had nothing to lose but one client. But I'm sixty-eight, Daniel, with nine hundred lawyers, and sixty of them are going to lose their work by January.
     하워드: 그건 서른다섯에 고객 하나 말고는 잃을 게 없던 남자로 보이게 하지. 난 예순여덟이야, 대니얼. 변호사가 9백 명이고, 그중 60명이 1월까지 일을 잃을 거야.
 
-086. DAN: Not because of me, but because of a memo that says "the original drafts should not be retained."
-    댄: 저 때문이 아니에요. "원안은 보관하지 말 것"이라고 쓴 메모 때문이죠.
+086. DAN: That's not me, Howard. That's a memo that says "the original drafts should not be retained."
+    댄: 저 때문이 아니에요, 하워드. "원안은 보관하지 말 것"이라고 쓴 메모 때문이죠.
 
 087. HOWARD: The memo didn't stand up in a conference room and call a client disgusting.
     하워드: 그 메모가 회의실에서 일어나서 고객한테 역겹다고 하진 않았지.
@@ -278,8 +278,8 @@
 088. DAN: That's fair, Howard, and I'll give you that one.
     댄: 맞는 말이에요, 하워드. 그건 인정할게요.
 
-089. HOWARD: It's at three-thirty. When Grant calls, you let me talk, all of it, and you don't say a word unless I ask you. Can you do that?
-    하워드: 세 시 반이야. 그랜트가 전화하면 내가 말하게 둬. 전부. 내가 묻지 않으면 한마디도 하지 마. 할 수 있겠어?
+089. HOWARD: The call is at three-thirty. When Grant calls, you let me talk, all of it, and you don't say a word unless I ask you. Can you do that?
+    하워드: 통화는 세 시 반이야. 그랜트가 전화하면 내가 말하게 둬. 전부. 내가 묻지 않으면 한마디도 하지 마. 할 수 있겠어?
 
 090. DAN: Can you really get him to yes, though, Howard, after this morning?
     댄: 오늘 아침 일이 있었는데도 진짜 그 사람이 승낙하게 할 수 있어요, 하워드?
@@ -296,7 +296,7 @@
 094. GRANT: I hear your partners have grown consciences, Howard, all at once. It must be something in the water on Park Avenue.
     그랜트: 당신 파트너들이 한꺼번에 양심이 생겼다면서요, 하워드. 파크 애비뉴 물에 뭐가 들었나 보네요.
 
-095. HOWARD: Grant, I'm going to tell you where you are, because you deserve to know it plainly. Then you'll decide, because it's your decision, as it always has been.
+095. HOWARD: Grant, I'm going to tell you where you are, because you deserve to know it plainly. Then you'll decide. It's your decision, as it always has been.
     하워드: 그랜트, 지금 상황을 말해 줄게요. 분명히 알 자격이 있으니까. 그다음엔 당신이 결정해요. 당신 결정이에요. 늘 그랬듯이.
 
 096. GRANT: Go on, Howard.
@@ -329,10 +329,10 @@
 105. HOWARD: In option one, you lose, and the judge thinks you're a liar. In option two, you lose, and the judge thinks you're a company that followed the rules when it mattered. Judges remember the second kind when they decide what a case is worth.
     하워드: 첫 번째는, 지고 판사가 당신을 거짓말쟁이로 봐요. 두 번째는, 지되 판사가 중요할 때 규칙을 지킨 회사로 봐요. 판사들은 사건의 가치를 정할 때 두 번째를 기억하죠.
 
-106. GRANT: You're very good, Howard, because you always make it sound like it was my idea.
+106. GRANT: You're very good, Howard. You always make it sound like it was my idea.
     그랜트: 당신 참 잘해요, 하워드. 늘 내 아이디어였던 것처럼 들리게 하네요.
 
-107. HOWARD: It's always your idea, Grant, and I just describe the room.
+107. HOWARD: It's always your idea, Grant. I just describe the room.
     하워드: 늘 당신 아이디어예요, 그랜트. 난 방을 묘사할 뿐이죠.
 
 108. GRANT: Is Reardon there with you?
@@ -350,13 +350,13 @@
 112. HOWARD: Daniel.
     하워드: 대니얼.
 
-113. GRANT: It's all right, Howard, he's allowed one line, because I write one line too. Produce it, all of it, the email, the folder, and the reports, and Martin will send the letter.
+113. GRANT: It's all right, Howard. He's allowed one line, because I write one line too. Produce it, all of it: the email, the folder, and the reports. Martin will send the letter.
     그랜트: 괜찮아요, 하워드. 한 줄은 허락하죠. 나도 한 줄 쓰니까. 제출해요. 전부. 이메일, 폴더, 보고서. 서신은 마틴이 보낼 거예요.
 
 114. HOWARD: Thank you, Grant, truly, and I won't forget it.
     하워드: 고마워요, 그랜트. 진심으로. 잊지 않을게요.
 
-115. GRANT: Don't thank me. And Howard, I'd like you to find me another firm by January. It's not because of the documents, but because I don't like the water on Park Avenue anymore.
+115. GRANT: Don't thank me. And Howard, I'd like you to find me another firm by January. It's not the documents. I just don't like the water on Park Avenue anymore.
     그랜트: 고마워하지 마요. 그리고 하워드, 1월까지 다른 로펌 찾아 줘요. 문서 때문이 아니라, 파크 애비뉴 물이 더는 마음에 안 들어서요.
 
 116. HOWARD: I'll make some calls for you, Grant, starting on Monday.
@@ -368,7 +368,7 @@
 118. AISHA: It's four forty-seven, and Kessler's letter just came in. It's the same as our draft, except he added "under protest" in the first sentence.
     아이샤: 4시 47분이에요. 케슬러 서신이 방금 왔어요. 우리 초안이랑 똑같은데, 첫 문장에 '이의를 제기하며'를 넣었어요.
 
-119. DAN: "Under protest," because he needed one phrase of his own, and that's fine, so upload the production.
+119. DAN: "Under protest." He needed one phrase of his own, and that's fine. Upload the production.
     댄: '이의를 제기하며.' 자기 문구 하나는 필요했나 보지. 괜찮아. 제출분 올려.
 
 120. AISHA: I'm uploading to the plaintiffs' file site, volume twenty-three, supplemental, six hundred and twelve pages, and it's going, it's going.
@@ -380,10 +380,10 @@
 122. AISHA: It's up at four fifty-two, and the Abernathy Center has it.
     아이샤: 4시 52분. 올라갔어요. 애버내시 센터가 받았어요.
 
-123. DAN: Now the certification, the red one, so give me a pen.
+123. DAN: Now the certification, the red one. Give me a pen.
     댄: 이제 확인서. 빨간 거. 펜 줘.
 
-124. AISHA: It's electronic, so you don't need a pen, because you need your bar number and a password.
+124. AISHA: It's electronic, so you don't need a pen. You need your bar number and a password.
     아이샤: 전자 제출이라 펜 필요 없어요. 변호사 번호랑 비밀번호만 있으면 돼요.
 
 125. DAN: I'm signing it with a pen first, on paper. Then you can file it however the court wants. My father read the back of everything he signed, and I want to feel this one.
@@ -392,25 +392,25 @@
 126. BEV: Here, it's the good pen, and you never use the good pen.
     베브: 여기요. 좋은 펜이에요. 좋은 펜은 한 번도 안 쓰셨잖아요.
 
-127. DAN: "Daniel J. Reardon, lead counsel for Defendant," at four fifty-six, so file it.
+127. DAN: "Daniel J. Reardon, lead counsel for Defendant," at four fifty-six. File it.
     댄: "대니얼 J. 레이든, 피고 측 수석 변호인." 4시 56분. 제출해.
 
-128. AISHA: I'm filing on ECF, entering the bar number, and uploading, and at four fifty-eight, it's on the docket as entry two-forty-one.
+128. AISHA: I'm filing on ECF, entering the bar number, and uploading. At four fifty-eight, it's on the docket as entry two-forty-one.
     아이샤: ECF에 제출 중. 변호사 번호 입력. 업로드. 4시 58분, 사건 기록에 올라갔어요. 241번 항목이요.
 
 129. BEV: That's two minutes to spare. You've never filed anything with two minutes to spare in nine years. You always file at four fifty-nine and a half.
     베브: 2분 여유. 9년 동안 2분 여유 두고 제출하신 적이 한 번도 없어요. 항상 4시 59분 30초에 내셨죠.
 
-130. DAN: I'm a new man, Bev, starting today, so get used to it.
+130. DAN: I'm a new man starting today, Bev, so get used to it.
     댄: 오늘부터 새사람이에요, 베브. 익숙해지세요.
 
-131. ELENA: It's ten o'clock, and you're still at the office. Aisha texted me at five and said, "He did it, so tell him to go home." She's been texting me for two weeks, Dan.
+131. ELENA: It's ten o'clock, and you're still at the office. Aisha texted me at five and said, "He did it. Tell him to go home." She's been texting me for two weeks, Dan.
     엘레나: 열 시야. 아직 사무실이네. 아이샤가 다섯 시에 문자했어. "해냈어요. 집에 가라고 해 주세요." 2주째 나한테 문자하고 있어, 댄.
 
 132. DAN: She has your number, El? Since when do you two talk?
     댄: 아이샤가 당신 번호를 알아, 엘? 둘이 언제부터 연락했어?
 
-133. ELENA: She got it from Bev, because Bev has everyone's number. What are you doing?
+133. ELENA: She got it from Bev. Bev has everyone's number. What are you doing?
     엘레나: 베브한테서 받았대. 베브는 모두의 번호를 갖고 있잖아. 뭐 하고 있어?
 
 134. DAN: I'm writing something by hand, on a legal pad.
@@ -419,7 +419,7 @@
 135. ELENA: What are you writing at ten o'clock on a Friday night, after you just won?
     엘레나: 방금 이겨 놓고 금요일 밤 열 시에 뭘 쓰는데?
 
-136. DAN: I didn't win, El, because nobody won today. The documents came out, and that was supposed to happen anyway. That's not winning, that's the floor.
+136. DAN: I didn't win, El. Nobody won today. The documents came out, and that was supposed to happen anyway. That's not winning. That's the floor.
     댄: 안 이겼어, 엘. 오늘 아무도 안 이겼어. 문서가 나왔을 뿐이야. 원래 그렇게 돼야 했던 거고. 그건 이긴 게 아니라 최소한이야.
 
 137. ELENA: Then what are you writing?
@@ -461,7 +461,7 @@
 149. ELENA: Come home, Dan.
     엘레나: 집에 와, 댄.
 
-150. DAN: I'm coming home, and I'll leave the letter on his chair, the good chair.
+150. DAN: I'm coming home. I'll leave the letter on his chair, the good chair.
     댄: 집에 갈게. 편지는 그 사람 의자에 두고 갈게. 좋은 의자에.
 
 ---
