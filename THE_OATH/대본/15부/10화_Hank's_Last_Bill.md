@@ -398,8 +398,8 @@
 128. HANK: One sentence, Montana length.
     행크: 한 문장. 몬태나 길이로.
 
-129. DAN: In 2029, you were the only person in Washington who let me sleep on his couch and told me I was wrong in the same week, and you've done both ever since.
-    댄: 2029년에 넌 워싱턴에서 나를 소파에서 재워 주고 같은 주에 내가 틀렸다고 말해 준 유일한 사람이었고, 그 뒤로 계속 둘 다 해 줬어.
+129. DAN: In 2029, you were the only person in Washington who slept on my couch and told me I was wrong in the same week, and you've done both ever since.
+    댄: 2029년에 넌 워싱턴에서 내 소파에서 자면서 같은 주에 내가 틀렸다고 말해 준 유일한 사람이었고, 그 뒤로 계속 둘 다 해 왔어.
 
 130. HANK: That's a long sentence for Montana, Danny.
     행크: 몬태나 치곤 긴 문장이네, 대니.
