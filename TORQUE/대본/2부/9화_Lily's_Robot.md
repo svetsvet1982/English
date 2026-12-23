@@ -394,10 +394,10 @@
     샘: 좋아, 이제 우리 둘이야. 엄마는 할아버지 모셔다드리고 얼 아저씨는 로봇을 학교에 갖다 놓는대. 어디서 먹고 싶어? 어디든, 네가 골라.
 
 127. LILY: Lou's, because I want cherry pie.
-    릴리: 루스. 체리 파이 먹고 싶어.
+    릴리: 루네. 체리 파이 먹고 싶어.
 
 128. SAM: Then Lou's it is.
-    샘: 그럼 루스로 가자.
+    샘: 그럼 루네로 가자.
 
 129. LILY: Dad, can I ask you something, if you promise to tell me the truth?
     릴리: 아빠, 뭐 하나 물어봐도 돼? 진실을 말해 준다고 약속하면.
@@ -463,7 +463,7 @@
     릴리: 아빠, 글러브박스에서 진동 울려. 폰 거기 넣었나 봐.
 
 150. SAM: Let it buzz. We're going to Lou's for cherry pie first, and the world can wait for one night.
-    샘: 울리게 둬. 우린 루스 가서 체리 파이부터 먹을 거야. 세상은 하룻밤쯤 기다려도 돼.
+    샘: 울리게 둬. 우린 루네 가서 체리 파이부터 먹을 거야. 세상은 하룻밤쯤 기다려도 돼.
 
 ---
 

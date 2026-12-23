@@ -154,7 +154,7 @@
     테레사: 안녕하세요, 브레너 오토모티브 협력사 품질팀 테레사 응우옌입니다. 책상 하나, 의자 하나, 공장 배치도, 그리고 추측하지 않고 질문에 답할 수 있는 사람이 필요해요.
 
 047. SAM: Welcome to Ferrox, I'm Sam Kowalski. Dr. Wen Liu will answer your technical questions, and Earl Washington runs production.
-    샘: Ferrox에 오신 걸 환영합니다, 샘 코왈스키예요. 기술 질문은 웬 리우 박사가 답할 거고, 생산은 얼 워싱턴이 맡고 있어요.
+    샘: 페록스에 오신 걸 환영합니다, 샘 코왈스키예요. 기술 질문은 웬 리우 박사가 답할 거고, 생산은 얼 워싱턴이 맡고 있어요.
 
 048. TERESA: Good. Mr. Washington, let's start on the floor. I like to see things before I read about them.
     테레사: 좋아요. 워싱턴 씨, 현장부터 시작하죠. 전 읽기 전에 직접 보는 걸 좋아해요.

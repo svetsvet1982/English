@@ -325,10 +325,10 @@
     글로리아: 알아, 참을 수가 없었어. 샘, 10년에 3퍼센트, 거기에 안 갚아도 되는 보조금. 난 1년 내내 주 단위로 셌는데, 어떤 남자가 걸어 들어와서 몇 년을 주겠대.
 
 104. TYLER: I'll say it, I think we should take it. A second line, a second plant, Army production, that's the dream. It's exactly what we talked about at Lou's.
-    타일러: 제가 말할게요. 받아야 한다고 봐요. 두 번째 라인, 두 번째 공장, 육군 생산, 이게 꿈이잖아요. 루네 가게에서 얘기한 바로 그거예요.
+    타일러: 제가 말할게요. 받아야 한다고 봐요. 두 번째 라인, 두 번째 공장, 육군 생산, 이게 꿈이잖아요. 루네에서 얘기한 바로 그거예요.
 
 105. WEN: At Lou's, we talked about building things. Nobody said, "And then someone in Washington decides if we can sell."
-    웬: 루네 가게에서는 뭔가 만드는 얘기를 했죠. "그리고 워싱턴의 누군가가 우리가 팔 수 있는지 결정한다"고 한 사람은 없었어요.
+    웬: 루네에서는 뭔가 만드는 얘기를 했죠. "그리고 워싱턴의 누군가가 우리가 팔 수 있는지 결정한다"고 한 사람은 없었어요.
 
 106. TYLER: We don't want to sell. You said so, and Sam said so. So who cares if they can stop us?
     타일러: 우린 팔 생각 없잖아요. 박사님도 샘도 그랬고요. 그럼 그쪽이 막을 수 있든 말든 무슨 상관이에요?

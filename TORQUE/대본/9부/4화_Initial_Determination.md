@@ -316,7 +316,7 @@
     글로리아: 가 봐, 얘. 2분 써도 돼.
 
 101. SAM: She hasn't cried in front of us since the Lou's Diner day.
-    샘: 루스 다이너 그날 이후로 우리 앞에서 운 적이 없어요.
+    샘: 루네 다이너 그날 이후로 우리 앞에서 운 적이 없어요.
 
 102. GLORIA: She's not crying in front of us, which is why she left the room. Ben, what's this going to cost from here?
     글로리아: 우리 앞에서 우는 게 아니잖아, 그래서 방을 나간 거지. 벤, 여기서부터 비용이 얼마나 들어?
@@ -352,7 +352,7 @@
     얼: 파이 가져오라고 했더니 다이너를 통째로 가져왔어.
 
 113. DONNA: Lou's is closed tonight for the first time since the blizzard of '78, because Lou says this counts.
-    도나: 오늘 밤 루스는 78년 눈보라 이후 처음으로 문 닫았어요. 루가 이건 그럴 만하대요.
+    도나: 오늘 밤 루네는 78년 눈보라 이후 처음으로 문 닫았어요. 루가 이건 그럴 만하대요.
 
 114. PATTY: Sam, look at what we wrote on the board for you!
     패티: 샘, 우리가 칠판에 써 놓은 거 봐요!

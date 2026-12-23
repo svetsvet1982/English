@@ -34,7 +34,7 @@
     패티: 그건 휴가가 아니라 인질극이지.
 
 007. EARL: Half of Dayton works at that base, or for somebody who sells to that base. Lou's was empty at lunch yesterday, and Donna said she hasn't seen it that empty since the blizzard of '78.
-    얼: 데이턴 절반이 그 기지에서 일하거나, 그 기지에 뭘 파는 사람 밑에서 일해. 어제 점심때 루스가 텅 비었더라. 도나 말이 78년 눈보라 이후로 그렇게 빈 건 처음이래.
+    얼: 데이턴 절반이 그 기지에서 일하거나, 그 기지에 뭘 파는 사람 밑에서 일해. 어제 점심때 루네가 텅 비었더라. 도나 말이 78년 눈보라 이후로 그렇게 빈 건 처음이래.
 
 008. DARNELL: My wife says the soldiers are still working, they're just not sure when they'll get paid. She's lucky I have this job.
     대넬: 아내 말로는 군인들은 계속 일한대요. 월급이 언제 나올지 모를 뿐이고요. 제가 이 직장이 있어서 다행이에요.
@@ -49,7 +49,7 @@
     얼: 양쪽이 똑같은 말을 하면 중간에 있는 사람들이 값을 치러. 모레인 때부터 그랬어.
 
 012. SAM: Morning, everybody, gather around. Darnell, how's your wife holding up with all this?
-    샘: 다들 좋은 아침, 모여요. 대널, 아내분은 이 상황 잘 버티고 계세요?
+    샘: 다들 좋은 아침, 모여요. 대넬, 아내분은 이 상황 잘 버티고 계세요?
 
 013. DARNELL: She's climbing the walls, and she's already reorganized our garage twice.
     대넬: 미치기 일보 직전이에요. 벌써 차고를 두 번이나 정리했어요.
@@ -91,7 +91,7 @@
     글로리아: 두 가지야. 하나, SBA 200만 달러 확장 대출이 묶였어. 문 닫은 정부 사무실 서명을 기다리고 있지. 둘, ITC 사건이 멈췄어. 판사들도 집에 있거든.
 
 026. PATTY: The judges for our lawsuit are furloughed too, like Darnell's wife?
-    패티: 우리 소송 판사들도 무급휴직이야? 대널 아내처럼?
+    패티: 우리 소송 판사들도 무급휴직이야? 대넬 아내처럼?
 
 027. GLORIA: The whole ITC shut its doors on October first, with no filings, no hearings, and no deadlines. Ben says the clock on our case just stops.
     글로리아: ITC 전체가 10월 1일에 문을 닫았어. 서류 제출도, 심리도, 기한도 없어. 벤 말로는 우리 사건 시계가 그냥 멈춘대.
@@ -109,7 +109,7 @@
     글로리아: 해 봐, 얘. 근데 거기도 문 닫았어.
 
 032. SAM: Okay, that's the news. It's not great, but we've had worse. Earl, Darnell's wife starts in the warehouse at nine. Let's see if it spins.
-    샘: 자, 소식은 그거예요. 좋진 않지만 더 나쁜 때도 있었어요. 얼, 대널 아내분은 아홉 시부터 창고에서 일하세요. 일단 돌려 보자.
+    샘: 자, 소식은 그거예요. 좋진 않지만 더 나쁜 때도 있었어요. 얼, 대넬 아내분은 아홉 시부터 창고에서 일하세요. 일단 돌려 보자.
 
 033. WEN: Sam, before you go, can I see you for a minute?
     웬: 샘, 가기 전에 잠깐 얘기 좀 할 수 있어요?

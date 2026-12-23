@@ -172,7 +172,7 @@
     샘: 뭘 시도해요? 11월 제 대답이 꽤 분명했던 것 같은데요.
 
 053. VICTORIA: Thirty-five million dollars in cash, for one hundred percent of Ferrox. Your people keep their jobs for three years instead of two, and production stays in Ohio for at least eighteen months.
-    빅토리아: 3,500만 달러. Ferrox 지분 100퍼센트에 대해서요. 현금으로요. 직원들은 2년이 아니라 3년 동안 고용을 유지하고, 생산은 최소 18개월 동안 오하이오에 남아요.
+    빅토리아: 3,500만 달러. 페록스 지분 100퍼센트에 대해서요. 현금으로요. 직원들은 2년이 아니라 3년 동안 고용을 유지하고, 생산은 최소 18개월 동안 오하이오에 남아요.
 
 054. SAM: Thirty-five is thirteen million more than November.
     샘: 3,500만이면 11월보다 1,300만 더 많네요.
@@ -250,7 +250,7 @@
     글로리아: 그래서 어떻게 할 거야, 얘? 솔직하게 말해.
 
 079. SAM: I'm going to buy everybody dinner at Lou's, and then I'm going to tell all of them. They deserve to know what I'm turning down, and why.
-    샘: 다들 루스 식당에서 저녁 살 거예요. 그리고 다 말할 거예요. 전원한테요. 제가 뭘 거절하는지, 왜 그러는지 알 권리가 있잖아요.
+    샘: 다들 루네 식당에서 저녁 살 거예요. 그리고 다 말할 거예요. 전원한테요. 제가 뭘 거절하는지, 왜 그러는지 알 권리가 있잖아요.
 
 080. GLORIA: So you've already decided. I can see it all over your face.
     글로리아: 벌써 결정했구나. 얼굴에 다 쓰여 있어.
@@ -274,7 +274,7 @@
     얼: 조금 나아졌다고 했지, 잘한다곤 안 했다.
 
 087. SAM: I'll take slightly. This afternoon, Calloway Dynamics called and offered thirty-five million dollars to buy all of Ferrox. Your jobs would be safe for three years.
-    샘: 조금이면 됐어요. 오늘 오후에 캘러웨이 다이내믹스가 전화했어. Ferrox 전체를 3,500만 달러에 사겠대. 여러분 일자리는 3년 동안 보장되고.
+    샘: 조금이면 됐어요. 오늘 오후에 캘러웨이 다이내믹스가 전화했어. 페록스 전체를 3,500만 달러에 사겠대. 여러분 일자리는 3년 동안 보장되고.
 
 088. PATTY: Thirty-five million dollars, for this place?
     패티: 3,500만 달러요? 여기를요?
@@ -334,7 +334,7 @@
     대넬: 저도요. 딱 패티 말대로예요.
 
 107. SAM: Okay, then here's my answer. On Thursday I'm going to call Victoria Lang and tell her, politely, that Ferrox is not for sale.
-    샘: 좋아. 그럼 내 대답은 이거야. 목요일에 빅토리아 랭한테 전화해서 정중하게 말할 거야. Ferrox는 팔 물건이 아니라고.
+    샘: 좋아. 그럼 내 대답은 이거야. 목요일에 빅토리아 랭한테 전화해서 정중하게 말할 거야. 페록스는 팔 물건이 아니라고.
 
 108. TYLER: Yes!
     타일러: 좋았어!
@@ -391,7 +391,7 @@
     스탠: 또 늦었구나. 아홉 시다. 파티 간다더니.
 
 126. SAM: I went to a party at Lou's, with thirty-six people and four kinds of pie. Then I called Erin, and now I'm here.
-    샘: 파티 갔었어요. 루스 식당에서요. 서른여섯 명에 파이 네 종류. 그다음에 에린한테 전화했고, 이제 여기 왔어요.
+    샘: 파티 갔었어요. 루네 식당에서요. 서른여섯 명에 파이 네 종류. 그다음에 에린한테 전화했고, 이제 여기 왔어요.
 
 127. STAN: So what did Erin say when you told her? Did she yell?
     스탠: 그래서 에린한테 말했더니 뭐래? 소리 질렀냐?

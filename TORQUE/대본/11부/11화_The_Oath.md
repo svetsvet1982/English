@@ -265,7 +265,7 @@
     웬: 일흔둘에 은퇴하셨고, 그 동네 사람 절반한테 물리를 가르치셨어요. 누가 물으면 딸 문법 검사하는 중이라고 하시겠대요.
 
 084. LILY: Dr. Liu? Sorry, but Gloria says everybody's leaving for Lou's in twenty minutes, and Donna made something she won't name. She just said "red, white, and blue, and don't be late."
-    릴리: 리우 박사님? 죄송한데, 글로리아가 20분 뒤에 다들 루스로 출발한대요. 그리고 도나가 뭔지 말 안 하는 걸 만들었는데, 그냥 "빨강, 하양, 파랑, 그리고 늦지 마"래요.
+    릴리: 리우 박사님? 죄송한데, 글로리아가 20분 뒤에 다들 루네로 출발한대요. 그리고 도나가 뭔지 말 안 하는 걸 만들었는데, 그냥 "빨강, 하양, 파랑, 그리고 늦지 마"래요.
 
 085. WEN: Lily, you can call me Wen today, just today.
     웬: 릴리, 오늘은 웬이라고 불러도 돼요, 오늘만요.

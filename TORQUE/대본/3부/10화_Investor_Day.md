@@ -118,7 +118,7 @@
     웬: 제발 꺼 주세요. 들을 만큼 들었어요.
 
 035. SAM: Okay, Patty, turn it off, and everybody, back to work. I know how this looks and that some of you are scared, but we have orders, we have customers, and we have Betsy, and nothing changed at Ferrox in the last fifteen minutes.
-    샘: 그래, 패티, 꺼 줘. 다들 일하러 가자. 이게 어떻게 보이는지, 몇몇은 겁나는 것도 알아. 근데 우린 주문도 고객도 베치도 있고, 지난 15분 동안 Ferrox에선 아무것도 안 바뀌었어.
+    샘: 그래, 패티, 꺼 줘. 다들 일하러 가자. 이게 어떻게 보이는지, 몇몇은 겁나는 것도 알아. 근데 우린 주문도 고객도 베치도 있고, 지난 15분 동안 페록스에선 아무것도 안 바뀌었어.
 
 036. EARL: Except that our competitor got five billion dollars richer.
     얼: 경쟁사가 50억 달러 부자가 된 것만 빼고.
@@ -205,7 +205,7 @@
     샘: 바꿔요? 사실대로 말해 줘요, 프랭크. 감당할 수 있어요.
 
 064. FRANK: Here's what I told her. Ferrox has a PPAP and Calloway's EverSpin doesn't, not for our seats, not yet. You passed a test they haven't even taken, and that's worth a lot in this building.
-    프랭크: 내가 이렇게 말했어요. Ferrox는 PPAP가 있고 캘러웨이 에버스핀은 우리 시트용으로 아직 없다고요. 그쪽은 저쪽이 치르지도 않은 시험을 통과한 거고, 이 건물에선 그게 큰 가치예요.
+    프랭크: 내가 이렇게 말했어요. 페록스는 PPAP가 있고 캘러웨이 에버스핀은 우리 시트용으로 아직 없다고요. 그쪽은 저쪽이 치르지도 않은 시험을 통과한 거고, 이 건물에선 그게 큰 가치예요.
 
 065. SAM: And what did Helen say to that?
     샘: 그래서 헬렌은 뭐래요?
@@ -268,7 +268,7 @@
     샘: 누가 우리 회사 이름을 꺼내는데요? 우린 홍보실 같은 것도 없는데요.
 
 085. MEGAN: It's from people who know the industry, analysts and a couple of suppliers. They say Ferrox is the only other company in America that makes motors like EverSpin, and that you've been doing it since twenty sixteen.
-    메건: 업계를 아는 사람들, 애널리스트랑 협력사 두어 곳이요. Ferrox가 미국에서 에버스핀 같은 모터를 만드는 유일한 다른 회사고, 2016년부터 해 오셨다고 하더라고요.
+    메건: 업계를 아는 사람들, 애널리스트랑 협력사 두어 곳이요. 페록스가 미국에서 에버스핀 같은 모터를 만드는 유일한 다른 회사고, 2016년부터 해 오셨다고 하더라고요.
 
 086. SAM: That's true. We've been doing it for nine years.
     샘: 사실이에요. 9년째 하고 있어요.
@@ -286,7 +286,7 @@
     샘: 아직 못 봤어요. 시험해 보지 않은 제품에 대해선 말할 수 없어요.
 
 091. MEGAN: That's fair, but here's the thing. One of the people I talked to said Calloway hired two engineers from Ferrox last December. Is that true?
-    메건: 그렇죠. 근데 문제는 이거예요. 제가 얘기해 본 사람 중 한 명이 캘러웨이가 작년 12월에 Ferrox 엔지니어 두 명을 데려갔다고 하던데, 사실이에요?
+    메건: 그렇죠. 근데 문제는 이거예요. 제가 얘기해 본 사람 중 한 명이 캘러웨이가 작년 12월에 페록스 엔지니어 두 명을 데려갔다고 하던데, 사실이에요?
 
 092. SAM: I don't want to talk about former employees, and I wish them well.
     샘: 전 직원 얘기는 하고 싶지 않아요. 잘되길 바라고요.
@@ -328,7 +328,7 @@
     샘: 뭐라고 했는데요? 차라리 지금 말해 주세요.
 
 105. MEGAN: It says "Ferrox Outflanked," which means Calloway went around you. It's like an army that doesn't attack you from the front, it just goes around the side and gets there first.
-    메건: "Ferrox, 측면을 찔리다"래요. 캘러웨이가 그쪽을 돌아서 갔다는 뜻이에요. 정면으로 공격하지 않고 옆으로 돌아서 먼저 도착하는 군대처럼요.
+    메건: "페록스, 측면을 찔리다"래요. 캘러웨이가 그쪽을 돌아서 갔다는 뜻이에요. 정면으로 공격하지 않고 옆으로 돌아서 먼저 도착하는 군대처럼요.
 
 106. TYLER: I know that word from the Army, and it's never good when it happens to you.
     타일러: 그 단어 군대에서 배웠어요. 자기가 당하면 절대 좋은 일이 아니죠.

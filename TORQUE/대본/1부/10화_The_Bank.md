@@ -79,7 +79,7 @@
     에린: 계속해. 15년 동안 듣길 기다린 게 이 부분인 것 같아.
 
 022. SAM: When Moraine closed, I watched my dad sit in his kitchen chair for six months, doing nothing, and I was thirty and so angry, but I didn't know who to be angry at. I started Ferrox so I'd never send that memo.
-    샘: 모레인이 문 닫았을 때, 아버지가 여섯 달 동안 부엌 의자에 아무것도 안 하고 앉아 계신 걸 봤어. 난 서른이었고 너무 화가 났는데, 누구한테 화를 내야 할지 몰랐어. 그런 메모를 절대 안 보내려고 Ferrox를 시작했어.
+    샘: 모레인이 문 닫았을 때, 아버지가 여섯 달 동안 부엌 의자에 아무것도 안 하고 앉아 계신 걸 봤어. 난 서른이었고 너무 화가 났는데, 누구한테 화를 내야 할지 몰랐어. 그런 메모를 절대 안 보내려고 페록스를 시작했어.
 
 023. ERIN: I remember that year. You barely slept for months.
     에린: 그해 기억나. 당신 거의 못 잤잖아.
@@ -160,7 +160,7 @@
     더그: 하. 솔직하시네요. 앉으세요. 커피 드릴까요?
 
 049. GLORIA: Doug, we'll skip the coffee. You know why we're here. Ferrox needs a line of credit of about one point two million to get through the spring.
-    글로리아: 더그, 커피는 됐어요. 왜 왔는지 알잖아요. Ferrox가 봄을 넘기려면 120만 달러쯤 신용한도가 필요해요.
+    글로리아: 더그, 커피는 됐어요. 왜 왔는지 알잖아요. 페록스가 봄을 넘기려면 120만 달러쯤 신용한도가 필요해요.
 
 050. DOUG: I read the package you sent, and thank you. It was very complete, as always.
     더그: 보내 주신 서류 읽었어요. 고마워요. 언제나처럼 아주 꼼꼼하더군요.
@@ -259,7 +259,7 @@
     에린: 분명하게 말씀해 주셔서 고마워요. 아무도 그렇게 안 해 주거든요.
 
 082. DOUG: And one more thing, Sam: for the SBA loan, you'll have to sign a personal guarantee. That means if Ferrox can't pay, you're personally responsible. Not just the company, you.
-    더그: 그리고 하나 더요, 샘. SBA 대출엔 개인 보증에 서명하셔야 해요. Ferrox가 못 갚으면 개인적으로 책임진다는 뜻이에요. 회사만이 아니라, 당신이요.
+    더그: 그리고 하나 더요, 샘. SBA 대출엔 개인 보증에 서명하셔야 해요. 페록스가 못 갚으면 개인적으로 책임진다는 뜻이에요. 회사만이 아니라, 당신이요.
 
 083. SAM: I understand. I've thought about it every night this week.
     샘: 알아요. 이번 주 내내 매일 밤 생각했어요.

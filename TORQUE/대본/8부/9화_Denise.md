@@ -445,13 +445,13 @@
     샘: 그럼 찬성표가 나오면요?
 
 144. STAN: Then you sit across from Denise, bargain hard, be fair, and go to Lou's after.
-    스탠: 그럼 드니즈 맞은편에 앉아서 세게 협상하고, 공정하게 하고, 끝나면 루스에 가는 거다.
+    스탠: 그럼 드니즈 맞은편에 앉아서 세게 협상하고, 공정하게 하고, 끝나면 루네에 가는 거다.
 
 145. SAM: And what about the bad days?
     샘: 나쁜 날엔요?
 
 146. STAN: On the bad days, somebody yelled, and then we went to Lou's anyway, back when Donna's mother poured the coffee.
-    스탠: 나쁜 날엔 누가 소리를 질렀지. 그래도 루스에 갔어. 도나 엄마가 커피를 따르던 시절에.
+    스탠: 나쁜 날엔 누가 소리를 질렀지. 그래도 루네에 갔어. 도나 엄마가 커피를 따르던 시절에.
 
 147. SAM: Dad, whose side are you on, theirs or mine?
     샘: 아버지, 누구 편이세요? 그 사람들이에요, 저예요?

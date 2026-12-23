@@ -43,7 +43,7 @@
     글로리아: 런웨이는 그대로야. 월요일에 업데이트할게.
 
 010. SAM: Okay, Patty, Darnell, anybody at all?
-    샘: 알았어요. 패티? 대널? 아무도 없어요?
+    샘: 알았어요. 패티? 대넬? 아무도 없어요?
 
 011. PATTY: No, nothing from me.
     패티: 아니, 난 없어.
@@ -388,7 +388,7 @@
     웬: 왜 다들 베치 옆에 서 있어요? 2교대는 일하고 있어야 하잖아요.
 
 125. PATTY: We are working. We worked on this during lunch, both shifts. Darnell, unroll it.
-    패티: 일하고 있어. 점심시간에 이거 만들었거든. 두 교대 다. 대널, 펼쳐.
+    패티: 일하고 있어. 점심시간에 이거 만들었거든. 두 교대 다. 대넬, 펼쳐.
 
 126. DARNELL: Okay, Jayden, grab the other end and lift it higher, higher, okay.
     대넬: 좋아. 제이든, 반대쪽 잡아. 더 높이, 더 높이. 됐다.
@@ -448,10 +448,10 @@
     웬: 괜찮아요. 그리고 샘, 할 얘기가 있어요. 여기 실험실 말고, 파이 있는 데서요.
 
 145. SAM: You mean Lou's?
-    샘: 루스 말이에요?
+    샘: 루네 말이에요?
 
 146. WEN: Lou's, Tuesday morning, before the huddle, and I'll tell you everything, where I came from and why I stayed. You've known me nine years, and you don't know any of it.
-    웬: 루스요. 화요일 아침, 회의 전에요. 다 말해 드릴게요. 어디서 왔고, 왜 남았는지. 절 9년이나 아셨는데 그건 하나도 모르시잖아요.
+    웬: 루네요. 화요일 아침, 회의 전에요. 다 말해 드릴게요. 어디서 왔고, 왜 남았는지. 절 9년이나 아셨는데 그건 하나도 모르시잖아요.
 
 147. SAM: I know you make terrible coffee.
     샘: 커피 형편없이 타는 건 알죠.

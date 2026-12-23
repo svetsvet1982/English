@@ -229,7 +229,7 @@
     샘: 잠깐, 웬이 당신이랑 얘기했어요?
 
 072. MEGAN: For three hours on Thursday at Lou's, on one condition, which was that I had to eat a whole slice of pie before she answered the first question.
-    메건: 목요일에 루스에서 세 시간이요. 조건이 하나 있었는데, 첫 질문에 답하기 전에 파이 한 조각을 다 먹어야 한다는 거였어요.
+    메건: 목요일에 루네에서 세 시간이요. 조건이 하나 있었는데, 첫 질문에 답하기 전에 파이 한 조각을 다 먹어야 한다는 거였어요.
 
 073. SAM: That's a Donna rule, not a Wen rule.
     샘: 그건 도나 규칙이지, 웬 규칙이 아닌데.

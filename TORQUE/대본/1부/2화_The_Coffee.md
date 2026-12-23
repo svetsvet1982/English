@@ -103,7 +103,7 @@
     샘: 솔직한 대답이네요.
 
 030. VICTORIA: I try to be honest with people I respect, and I have to tell you, I've been reading about Ferrox for months. What you've built in that old warehouse is genuinely remarkable.
-    빅토리아: 존중하는 사람한텐 솔직하려고 해요. 그리고 꼭 말씀드리고 싶은데, 몇 달째 Ferrox에 관한 자료를 읽고 있어요. 그 낡은 창고에서 당신이 만든 건 정말 대단해요.
+    빅토리아: 존중하는 사람한텐 솔직하려고 해요. 그리고 꼭 말씀드리고 싶은데, 몇 달째 페록스에 관한 자료를 읽고 있어요. 그 낡은 창고에서 당신이 만든 건 정말 대단해요.
 
 031. SAM: Thank you, that's kind of you to say.
     샘: 고마워요, 그렇게 말해 주시니.
@@ -166,10 +166,10 @@
     빅토리아: 중국이 언젠가 그 자석을 안 팔겠다고 하면, 이 나라 공장 상당수는 느려지는 게 아니라 멈춰요. 캘러웨이에서 제 일은 저희가 그중 하나가 되지 않게 하는 거예요.
 
 051. SAM: And that's where Ferrox comes in.
-    샘: 그래서 Ferrox가 등장하는 거군요.
+    샘: 그래서 페록스가 등장하는 거군요.
 
 052. VICTORIA: That's where you come in. We'd like to bring Ferrox into the Calloway family.
-    빅토리아: 바로 그 지점에서 당신이 등장하는 거죠. 저희는 Ferrox를 캘러웨이 가족으로 맞이하고 싶어요.
+    빅토리아: 바로 그 지점에서 당신이 등장하는 거죠. 저희는 페록스를 캘러웨이 가족으로 맞이하고 싶어요.
 
 053. SAM: The Calloway family.
     샘: 캘러웨이 가족이요.
@@ -274,7 +274,7 @@
     빅토리아: 사양하신다. 이유를 물어봐도 될까요? 숫자 때문이라면, 숫자는 움직일 수 있어요.
 
 087. SAM: It's not the number, it's that Ferrox isn't for sale, not to you and not to anybody. We're going to build these motors in Ohio, with the people who already build them.
-    샘: 숫자 때문이 아니에요. Ferrox는 팔 물건이 아니에요. 당신한테도, 누구한테도요. 우린 이 모터를 오하이오에서, 지금 만들고 있는 사람들이랑 만들 거예요.
+    샘: 숫자 때문이 아니에요. 페록스는 팔 물건이 아니에요. 당신한테도, 누구한테도요. 우린 이 모터를 오하이오에서, 지금 만들고 있는 사람들이랑 만들 거예요.
 
 088. VICTORIA: That's a beautiful sentence, and I mean that. I hope you can afford it.
     빅토리아: 아름다운 문장이네요. 진심이에요. 감당하실 수 있으면 좋겠네요.

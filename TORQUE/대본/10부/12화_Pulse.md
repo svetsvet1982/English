@@ -43,7 +43,7 @@
     얼: 형님 쓰러진 날 도나 접시야. 씻어서 두 달 동안 베치 선반에서 형님 기다리고 있었지.
 
 010. STAN: Give it here. I'm taking it to Lou's for lunch, since I still owe that woman a whole pie. I'm going to pay her in installments, one bite at a time.
-    스탠: 이리 줘라. 점심에 루스에 가져간다. 그 여자한테 파이 한 판 빚졌는데, 한 입씩 할부로 갚을 거다.
+    스탠: 이리 줘라. 점심에 루네에 가져간다. 그 여자한테 파이 한 판 빚졌는데, 한 입씩 할부로 갚을 거다.
 
 011. GLORIA: That's not how paying back works, Stan.
     글로리아: 빚은 그렇게 갚는 게 아니에요, 스탠.

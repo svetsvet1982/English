@@ -28,7 +28,7 @@
     스탠: 나 닮은 거다. 샘도 나 닮았고. 한 사람도 안 빼먹고 내려왔지.
 
 005. GLORIA: Okay, Ferrox families, listen up! Potato salad is on the left, Loretta's famous beans are in the middle, and Earl is not allowed near the grill.
-    글로리아: 자, Ferrox 가족 여러분, 잘 들어요! 감자 샐러드는 왼쪽, 로레타의 유명한 콩 요리는 가운데, 그리고 얼은 그릴 근처 금지예요.
+    글로리아: 자, 페록스 가족 여러분, 잘 들어요! 감자 샐러드는 왼쪽, 로레타의 유명한 콩 요리는 가운데, 그리고 얼은 그릴 근처 금지예요.
 
 006. EARL: I burned one batch of burgers one time, back in two thousand nineteen.
     얼: 2019년에 햄버거 한 판 태운 거 딱 한 번이야.

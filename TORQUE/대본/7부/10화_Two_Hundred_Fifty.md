@@ -43,7 +43,7 @@
     로레타: 세 번이었지, 여보. 세 번 다 내가 옆에 있었어.
 
 010. DONNA: Pie! Lou's Diner brought two hundred and fifty pies, one for every year. Stan, the coconut cream is under the table. I hid it from Tyler.
-    도나: 파이요! 루스 다이너가 파이 250개 가져왔어요. 1년에 하나씩. 스탠, 코코넛 크림은 테이블 밑에 있어요. 타일러 몰래 숨겨 놨어요.
+    도나: 파이요! 루네 다이너가 파이 250개 가져왔어요. 1년에 하나씩. 스탠, 코코넛 크림은 테이블 밑에 있어요. 타일러 몰래 숨겨 놨어요.
 
 011. TYLER: I saw that, Donna. I see everything that involves pie.
     타일러: 다 봤어요, 도나. 파이 관련된 건 전부 보여요.
@@ -61,7 +61,7 @@
     샘: 그 얘기요. 얼이 힌트를 줬어요. 1976년 7월이요.
 
 016. WEN: Earl talks too much, especially at Lou's.
-    웬: 얼은 말이 너무 많아요. 특히 루스에서요.
+    웬: 얼은 말이 너무 많아요. 특히 루네에서요.
 
 017. EARL: I only said one sentence!
     얼: 한 문장밖에 안 했어!

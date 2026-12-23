@@ -403,7 +403,7 @@
     스탠: 샘, 이리 와서 테이프를 어디 걸었는지 봐. 1979년부터 울타리 구멍 있던 자리에 새 문을 달았어. 표지판 읽어 봐.
 
 130. SAM: "To Lou's." Dad, you got your sign. You hold one side, and I'll hold the other.
-    샘: "Lou's 가는 길." 아버지, 표지판 생겼네요. 한쪽 잡으세요. 제가 다른 쪽 잡을게요.
+    샘: "루네 가는 길." 아버지, 표지판 생겼네요. 한쪽 잡으세요. 제가 다른 쪽 잡을게요.
 
 131. STAN: One side each? No. I'm eighty, and I don't follow programs. Earl, put your hand on it too. And where's Wen? Get over here, because you're in this.
     스탠: 한쪽씩? 아니. 난 여든이라 순서 같은 거 안 따라. 얼, 너도 손 대. 그리고 웬 어디 있어? 이리 와. 너도 같이야.

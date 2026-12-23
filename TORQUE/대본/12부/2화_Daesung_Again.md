@@ -355,7 +355,7 @@
     빅토리아: 누군가는 늘 시도해요, 샘. 저도 두 번이나 했잖아요.
 
 114. BEN: She's right, it's a fair clause, and I'd want it too. Okay, on page twenty-three you sign here and initial there. And try not to use your Lou's pen; it skips.
-    벤: 맞는 말이야. 공정한 조항이고, 나라도 원하겠어. 좋아, 23쪽에 여기 서명, 저기 이니셜. 그리고 Lou's 펜은 쓰지 마. 잉크가 끊기니까.
+    벤: 맞는 말이야. 공정한 조항이고, 나라도 원하겠어. 좋아, 23쪽에 여기 서명, 저기 이니셜. 그리고 루네 펜은 쓰지 마. 잉크가 끊기니까.
 
 115. EARL: Black pen, not red, remember? Lily, you're on pen patrol.
     얼: 검은 펜이야, 빨간 거 말고. 기억나지? 릴리, 네가 펜 감시 담당이다.

@@ -292,13 +292,13 @@
     웬: 방금 있었어요. 샘, 두 번째 얘기는 그 사람 말이 맞아요. 효율 규정은 무기 하나지만, 희토류는 전쟁 전체가 될 수 있어요.
 
 093. SAM: Let's win the small fight first. Tonight at Lou's, you, me, Gloria, and Tyler write the letter.
-    샘: 작은 싸움부터 이기죠. 오늘 밤 루스에서 웬, 나, 글로리아, 타일러가 편지 써요.
+    샘: 작은 싸움부터 이기죠. 오늘 밤 루네에서 웬, 나, 글로리아, 타일러가 편지 써요.
 
 094. WEN: We're writing it at a diner?
     웬: 다이너에서 쓴다고요?
 
 095. SAM: Every good idea in this company was written on a napkin at Lou's, and you know that.
-    샘: 이 회사의 좋은 아이디어는 다 루스 냅킨에 쓰였어요. 알잖아요.
+    샘: 이 회사의 좋은 아이디어는 다 루네 냅킨에 쓰였어요. 알잖아요.
 
 096. DONNA: Four coffees, one tea for the doctor, and one slice of cherry pie with four forks, because I know how you people share.
     도나: 커피 넷, 박사님 차 하나, 그리고 체리 파이 한 조각에 포크 넷. 너희가 어떻게 나눠 먹는지 아니까.

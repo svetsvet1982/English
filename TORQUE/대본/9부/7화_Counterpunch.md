@@ -286,10 +286,10 @@
     샘: 고마워요, 벤, 전부 다 진심으로.
 
 091. BEN: Don't thank me, read the budget. And Sam, about the ad, don't answer it, not on TV, not on the internet, not at Lou's, because if you fight in their arena, you're fighting with their weapons.
-    벤: 고마워하지 말고 예산안이나 읽어. 그리고 샘, 광고엔 대응하지 마. TV에서도 인터넷에서도 루스에서도. 그쪽 경기장에서 싸우면 그쪽 무기로 싸우는 거니까.
+    벤: 고마워하지 말고 예산안이나 읽어. 그리고 샘, 광고엔 대응하지 마. TV에서도 인터넷에서도 루네에서도. 그쪽 경기장에서 싸우면 그쪽 무기로 싸우는 거니까.
 
 092. EARL: Now I'm not allowed to talk at Lou's? That's my second office.
-    얼: 이제 루스에서 말도 못 해? 거기가 내 두 번째 사무실인데?
+    얼: 이제 루네에서 말도 못 해? 거기가 내 두 번째 사무실인데?
 
 093. BEN: You can talk about the Bengals, Earl.
     벤: 벵골스 얘기는 해도 돼, 얼.
@@ -304,7 +304,7 @@
     케일라: 좋은 아침이에요. 상원 지하 구내식당인데, 미국 최악의 커피와 최고의 소문이 있는 곳이에요. 광고 봤어요?
 
 097. SAM: We saw it at Lou's, and Donna gave us free pie because she was mad.
-    샘: 루스에서 봤어요. 도나가 화나서 파이를 공짜로 줬어요.
+    샘: 루네에서 봤어요. 도나가 화나서 파이를 공짜로 줬어요.
 
 098. KAYLA: Then the ad cost them at least one diner, which is good. Okay, I have three things, two bad and one interesting.
     케일라: 그럼 그 광고로 최소한 다이너 하나는 잃은 거네요, 좋아요. 자, 세 가지 있어요. 나쁜 거 두 개, 흥미로운 거 하나.

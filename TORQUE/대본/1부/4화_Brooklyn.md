@@ -415,7 +415,7 @@
     샘: 뭐 같은 거? 더 싼 모터? 더 싸게는 못 해.
 
 134. TYLER: A promise. If a Ferrox motor dies, the shop swaps it in twenty-four hours, and Ray can fix the old one himself, with normal tools. There's no shipping and no three weeks.
-    타일러: 약속이요. Ferrox 모터가 죽으면 가게에서 24시간 안에 바꿔 주고, 레이가 보통 공구로 옛 걸 직접 고치는 거예요. 배송도 없고, 3주도 없고요.
+    타일러: 약속이요. 페록스 모터가 죽으면 가게에서 24시간 안에 바꿔 주고, 레이가 보통 공구로 옛 걸 직접 고치는 거예요. 배송도 없고, 3주도 없고요.
 
 135. SAM: That means Nina keeps spare motors in the shop.
     샘: 그럼 니나가 가게에 예비 모터를 두어야겠네.

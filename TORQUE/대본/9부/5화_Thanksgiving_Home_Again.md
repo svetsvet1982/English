@@ -229,7 +229,7 @@
     스탠: 됐다, 그만하자. 칠면조 식고 나는 늙어 간다. 에린, 이거 정말 근사하구나.
 
 072. ERIN: Thank you, Stan. It's twenty-two pounds, the same as the one at Lou's last year.
-    에린: 고마워요, 아버님. 22파운드예요, 작년 루스에서 먹은 거랑 똑같아요.
+    에린: 고마워요, 아버님. 22파운드예요, 작년 루네에서 먹은 거랑 똑같아요.
 
 073. WEN: Lily, how is your physics professor? Is he good at explaining?
     웬: 릴리, 물리 교수님은 어때요? 설명 잘하세요?

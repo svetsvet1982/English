@@ -163,7 +163,7 @@
     케빈: 네.
 
 050. SAM: When you started here, you signed a confidentiality agreement, which says that the code, the designs, and anything you created for Ferrox belong to Ferrox, and that doesn't change when you leave.
-    샘: 여기 처음 왔을 때 비밀유지 약정에 서명했지. 코드, 설계, Ferrox를 위해 만든 건 전부 Ferrox 소유라고 돼 있어. 네가 떠나도 그건 안 바뀌어.
+    샘: 여기 처음 왔을 때 비밀유지 약정에 서명했지. 코드, 설계, 페록스를 위해 만든 건 전부 페록스 소유라고 돼 있어. 네가 떠나도 그건 안 바뀌어.
 
 051. KEVIN: I know. I read it when I started, and I remember.
     케빈: 알아요. 처음 왔을 때 읽었어요. 기억해요.

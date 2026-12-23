@@ -388,7 +388,7 @@
     샘: 대충 그런 거지. 론다가 그게 옛날 기준이라더라.
 
 125. LILY: So people pick something like "Ferrox1!" and then "Ferrox2!" and then write it on a sticky note. That isn't Earl's fault, it's the rule's fault.
-    릴리: 그러니까 사람들이 "Ferrox1!", 그다음 "Ferrox2!" 이렇게 정하고 포스트잇에 적는 거야. 그건 얼 아저씨 잘못이 아니라 규칙 잘못이야.
+    릴리: 그러니까 사람들이 "페록스1!", 그다음 "페록스2!" 이렇게 정하고 포스트잇에 적는 거야. 그건 얼 아저씨 잘못이 아니라 규칙 잘못이야.
 
 126. ERIN: She's right. At the hospital they made us change our password every sixty days, and half the nurses have it written inside their badge holders.
     에린: 얘 말이 맞아. 병원에서 60일마다 비밀번호 바꾸게 했더니, 간호사 절반이 사원증 케이스 안에 적어 놨어.

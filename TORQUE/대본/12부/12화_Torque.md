@@ -70,10 +70,10 @@
     도나: 다섯 시 45분인데 불이 켜져 있네. 그럴 줄 알았어. 샘 코왈스키, 넌 건물이 혼자 깨어나게 둔 적이 없어.
 
 019. SAM: Donna, what are you doing here? Lou's opens at six.
-    샘: 도나, 여기서 뭐 해요? Lou's 여섯 시에 열잖아요.
+    샘: 도나, 여기서 뭐 해요? 루네 여섯 시에 열잖아요.
 
 020. DONNA: My nephew's opening Lou's today. I've got four pies in the car and two pots of coffee from the goose. I drove to plant one first and made Earl's crew fill them.
-    도나: 오늘은 조카가 Lou's 열어. 차에 파이 네 개랑 거위 커피 두 주전자 있어. 1공장 먼저 들러서 얼네 사람들한테 채우라고 했거든.
+    도나: 오늘은 조카가 루네 열어. 차에 파이 네 개랑 거위 커피 두 주전자 있어. 1공장 먼저 들러서 얼네 사람들한테 채우라고 했거든.
 
 021. SAM: Pie at six in the morning, Donna? That's early, even for you.
     샘: 아침 여섯 시에 파이라니요, 도나? 도나치고도 이른데요.

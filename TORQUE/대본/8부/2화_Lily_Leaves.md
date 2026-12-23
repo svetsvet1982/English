@@ -430,7 +430,7 @@
     에린: 뭐 같은 거?
 
 139. SAM: Saturday mornings with no phones, breakfast at Lou's, and then we drive somewhere we've never been, even if it's just Xenia.
-    샘: 토요일 아침엔 폰 없이 루스에서 아침 먹고, 한 번도 안 가 본 데로 드라이브하는 거야. 그게 그냥 제니아라도.
+    샘: 토요일 아침엔 폰 없이 루네에서 아침 먹고, 한 번도 안 가 본 데로 드라이브하는 거야. 그게 그냥 제니아라도.
 
 140. ERIN: Xenia, wow, you're so romantic.
     에린: 제니아라, 와, 정말 로맨틱하다.

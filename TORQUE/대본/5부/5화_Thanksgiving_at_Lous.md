@@ -124,7 +124,7 @@
     민준: 얼 씨는요? 오늘 밤에 와요?
 
 037. TYLER: Earl's been at Lou's since noon guarding the turkey.
-    타일러: 얼은 정오부터 루네 가게에 있어요. 칠면조 지키는 중이에요.
+    타일러: 얼은 정오부터 루네에 있어요. 칠면조 지키는 중이에요.
 
 038. MINJUN: Guarding it from who?
     민준: 누구로부터요?

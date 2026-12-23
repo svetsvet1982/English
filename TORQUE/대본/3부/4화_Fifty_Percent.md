@@ -355,7 +355,7 @@
     웬: 정확히 어떤 파트너요? 무슨 돈으로요? 우린 공장 지을 돈이 없는데요.
 
 114. MINJUN: A joint venture, where Daesung puts in most of the money and the machines, and Ferrox puts in a small share plus your rotor know-how and a long-term order. It's fifty-fifty in name and seventy-thirty in money, and we can discuss.
-    민준: 합작 투자요. 대성이 돈이랑 기계 대부분을 대고, Ferrox는 작은 지분에 로터 노하우랑 장기 주문을 대는 거예요. 이름은 반반, 돈은 7 대 3이고, 협의할 수 있어요.
+    민준: 합작 투자요. 대성이 돈이랑 기계 대부분을 대고, 페록스는 작은 지분에 로터 노하우랑 장기 주문을 대는 거예요. 이름은 반반, 돈은 7 대 3이고, 협의할 수 있어요.
 
 115. GLORIA: Minjun, honey, I love you, but we don't have money for a plant in Georgia. We barely have money for steel in Ohio.
     글로리아: 민준, 얘, 사랑하지만 우린 조지아에 공장 지을 돈이 없어. 오하이오에서 강판 살 돈도 겨우 있는데.

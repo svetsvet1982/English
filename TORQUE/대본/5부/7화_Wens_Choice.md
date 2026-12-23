@@ -106,7 +106,7 @@
     릴리: 아니요! 그러니까, 말하고 싶진 않은데 제가 비밀을 못 지켜요. 제 얼굴은 박사님 얼굴이랑 반대거든요.
 
 031. WEN: Then I'll tell him myself, today at Lou's. Can you give him a message?
-    웬: 그럼 제가 직접 말할게요. 오늘 루네 가게에서. 메시지 좀 전해 줄래요?
+    웬: 그럼 제가 직접 말할게요. 오늘 루네에서. 메시지 좀 전해 줄래요?
 
 032. LILY: Sure, what's the message?
     릴리: 네, 뭐라고요?
@@ -439,7 +439,7 @@
     글로리아: 안 울어. 안경이 더러워서 그래.
 
 142. SAM: Wen, are you sure, after what you said at Lou's about your father and about being Chinese?
-    샘: 웬, 확실해? 루네 가게에서 아버지 얘기, 중국인이라는 얘기 했잖아.
+    샘: 웬, 확실해? 루네에서 아버지 얘기, 중국인이라는 얘기 했잖아.
 
 143. WEN: I talked to my father, and he gave me his blessing. He also told me to eat real food, so tomorrow I'm eating real food.
     웬: 아버지랑 얘기했어요. 축복해 주셨어요. 진짜 밥 먹으라고도 하셔서, 내일은 진짜 밥 먹을 거예요.

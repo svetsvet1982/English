@@ -100,13 +100,13 @@
     샘: 3주라. 2년 반이 결국 3주로 남았네요.
 
 029. GLORIA: And then sixty days after that, and then whatever Calloway does next. Baby, it never comes down to anything. It just keeps going.
-    글로리아: 그다음엔 또 60일, 그다음엔 Calloway가 뭘 하든 그거. 얘, 결국 뭘로 결판나는 건 없어. 그냥 계속 가는 거야.
+    글로리아: 그다음엔 또 60일, 그다음엔 캘러웨이가 뭘 하든 그거. 얘, 결국 뭘로 결판나는 건 없어. 그냥 계속 가는 거야.
 
 030. SAM: Well, that's comforting, Gloria.
     샘: 참 위로가 되네요, 글로리아.
 
 031. GLORIA: I'm not here to comfort you about Calloway, I'm here for your father. Drink your coffee.
-    글로리아: Calloway 문제로 널 위로하러 온 거 아니야. 네 아버지 때문에 온 거지. 커피나 마셔.
+    글로리아: 캘러웨이 문제로 널 위로하러 온 거 아니야. 네 아버지 때문에 온 거지. 커피나 마셔.
 
 032. WEN: Four-four-one-seven just changed on the screen, and it's blue now.
     웬: 화면 바뀌었어요. 4417이 이제 파란색이에요.
@@ -220,7 +220,7 @@
     샘: 듣고 있어요. 다른 데 갈 데도 없어요.
 
 069. STAN: I've watched you with this Calloway business for two years, with the lawyers, the hearings, and the woman in the suits. You're winning, son, I can see you're winning.
-    스탠: 2년 동안 이 Calloway 일 하는 너를 지켜봤다. 변호사들, 심리들, 정장 입은 그 여자까지. 그리고 넌 이기고 있다, 얘야. 이기고 있는 게 보여.
+    스탠: 2년 동안 이 캘러웨이 일 하는 너를 지켜봤다. 변호사들, 심리들, 정장 입은 그 여자까지. 그리고 넌 이기고 있다, 얘야. 이기고 있는 게 보여.
 
 070. SAM: We might be, and we'll know on the seventeenth.
     샘: 그럴지도요. 17일에 알게 돼요.
@@ -418,7 +418,7 @@
     글로리아: 집에 갈 리가 있니, 얘. 말도 안 되는 소리 하지 마.
 
 135. SAM: Before Earl tells us what spins, I want to change something. For two and a half years, every morning, I've stood here and thought about one thing: beating Calloway.
-    샘: 얼이 뭐 돌릴지 말하기 전에 하나 바꾸고 싶어. 2년 반 동안 매일 아침 여기 서서 Calloway를 이기는 거 한 가지만 생각했거든.
+    샘: 얼이 뭐 돌릴지 말하기 전에 하나 바꾸고 싶어. 2년 반 동안 매일 아침 여기 서서 캘러웨이를 이기는 거 한 가지만 생각했거든.
 
 136. EARL: Believe me, we've noticed.
     얼: 다 알고 있었어, 진짜로.

@@ -28,7 +28,7 @@
     샘: 프랭크, 스피커예요. 아침 허들 인원 전부, 마흔 명쯤이랑 다이너모미터 하나가 여기 있어요.
 
 005. FRANK: Good, then I'll only say this once. Good morning, Ferrox, this is Frank DeLuca from Atlas Motors, and last night our sourcing committee voted.
-    프랭크: 좋아요, 그럼 한 번만 말할게요. 좋은 아침이에요, Ferrox. 애틀러스 모터스의 프랭크 디루카예요. 어젯밤 우리 소싱 위원회가 투표했어요.
+    프랭크: 좋아요, 그럼 한 번만 말할게요. 좋은 아침이에요, 페록스. 애틀러스 모터스의 프랭크 디루카예요. 어젯밤 우리 소싱 위원회가 투표했어요.
 
 006. TYLER: And what did they decide?
     타일러: 그래서 뭐로 정했어요?
@@ -40,7 +40,7 @@
     얼: 저 사람은 즐기고, 우린 죽어 가는구먼.
 
 009. FRANK: Atlas Motors is awarding Ferrox Motion a three-year production contract for two seat motors on the upper trims of the Summit and the electric coolant pump motor, with start of production on October first.
-    프랭크: 애틀러스 모터스는 Ferrox 모션에 서밋 상위 트림의 시트 모터 두 종과 전동 냉각수 펌프 모터에 대한 3년 양산 계약을 발주합니다. 양산 개시는 10월 1일입니다.
+    프랭크: 애틀러스 모터스는 페록스 모션에 서밋 상위 트림의 시트 모터 두 종과 전동 냉각수 펌프 모터에 대한 3년 양산 계약을 발주합니다. 양산 개시는 10월 1일입니다.
 
 010. PATTY: Oh my goodness, I can't believe it.
     패티: 세상에, 믿을 수가 없어요.
@@ -100,7 +100,7 @@
     얼: 베치는 술 안 마신다고 전해. 전기랑 존중으로 돌아가.
 
 029. FRANK: I heard that, and I'll bring respect. Goodbye, Ferrox.
-    프랭크: 들었어요. 존중 챙겨 갈게요. 끊을게요, Ferrox.
+    프랭크: 들었어요. 존중 챙겨 갈게요. 끊을게요, 페록스.
 
 030. SAM: Okay, everybody, quiet for one second. Ten months ago there were thirty-eight of us, and today there are ninety, and this morning a car company in Detroit said yes to a shop in Moraine.
     샘: 좋아, 다들 잠깐만 조용히. 열 달 전엔 우리가 서른여덟 명이었는데 오늘은 아흔 명이야. 그리고 오늘 아침 디트로이트의 자동차 회사가 모레인의 작은 공장한테 좋다고 했어.
@@ -112,7 +112,7 @@
     얼: 스탠 형님은 울 거야. 벌써 전화했는데, 도나 데리고 오는 중이래.
 
 033. SAM: Donna from Lou's left the diner on a Thursday?
-    샘: Lou's의 도나가 목요일에 가게를 비웠다고요?
+    샘: 루네의 도나가 목요일에 가게를 비웠다고요?
 
 034. EARL: He said, "If it's a real celebration, it needs real pie."
     얼: "진짜 축하라면 진짜 파이가 있어야지"라더라.
@@ -142,7 +142,7 @@
     스탠: 안 울었다. 알레르기였어.
 
 043. DONNA: Allergies in July? Honey, you cried from Lou's to the factory gate, and I had to give you my napkins.
-    도나: 7월에 알레르기? 아이고, Lou's에서 공장 정문까지 울어서 내 냅킨까지 줬잖아.
+    도나: 7월에 알레르기? 아이고, 루네에서 공장 정문까지 울어서 내 냅킨까지 줬잖아.
 
 044. STAN: Sam, come here and let me look at you. A car company, a real car company.
     스탠: 샘, 이리 와서 얼굴 좀 보자. 자동차 회사다, 진짜 자동차 회사.
@@ -289,7 +289,7 @@
     샘: 그러니까 USB 드라이브를 썼네요.
 
 092. GLORIA: "The device's serial number was recorded by the operating system. The device was never registered with Ferrox IT. It is not a company device."
-    글로리아: "운영체제에 장치의 일련번호가 기록됨. 해당 장치는 Ferrox IT에 등록된 적이 없음. 회사 장치가 아님."
+    글로리아: "운영체제에 장치의 일련번호가 기록됨. 해당 장치는 페록스 IT에 등록된 적이 없음. 회사 장치가 아님."
 
 093. WEN: It's his own drive, something he brought from home.
     웬: 본인 거, 집에서 가져온 개인 드라이브네요.
@@ -433,7 +433,7 @@
     벤: 벤 애들러입니다. 판사님이면 깨어 있고, 우리 엄마면 자고 있어요.
 
 140. SAM: Ben, it's Sam Kowalski from Ferrox in Dayton, and we met in March about the patent challenge.
-    샘: 벤, 데이턴 Ferrox의 샘 코왈스키예요. 3월에 특허 무효 심판 건으로 만났죠.
+    샘: 벤, 데이턴 페록스의 샘 코왈스키예요. 3월에 특허 무효 심판 건으로 만났죠.
 
 141. BEN: Of course, the motor guy with the CFO who wouldn't let me buy her a donut. It's ten thirty, Sam, what's going on?
     벤: 당연히 기억하지, 도넛 하나 사 주겠다는 것도 마다한 CFO 데리고 온 모터 사장님. 열 시 반이에요, 샘. 무슨 일이에요?

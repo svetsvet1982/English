@@ -247,10 +247,10 @@
     스탠: 저 구멍은 1979년 거야. 2교대 애들이 길 건너 식당에 파이 먹으러 몰래 나갈 때 썼지. 회사가 열한 번 막고 우리가 열한 번 잘랐는데, 결국 회사가 포기했어.
 
 078. LILY: The diner across the road, was that Lou's?
-    릴리: 길 건너 식당이요, 그게 루스였어요?
+    릴리: 길 건너 식당이요, 그게 루네였어요?
 
 079. STAN: It was, before Lou's moved. It was the same pie in a different building, and Donna's mother made it then.
-    스탠: 루스가 이사 가기 전이지. 파이는 같고 건물만 달랐어. 그땐 도나 어머니가 만들었다.
+    스탠: 루네가 이사 가기 전이지. 파이는 같고 건물만 달랐어. 그땐 도나 어머니가 만들었다.
 
 080. EARL: I went through that hole in 1985, the week the robots came. You took me to get pie, Stan, and you said, "The robots don't eat pie. That's how you know we'll win."
     얼: 나도 1985년 로봇 들어온 그 주에 저 구멍으로 나갔어. 형님이 파이 먹으러 데려가서 "로봇은 파이를 안 먹는다. 그래서 우리가 이긴다는 거야" 하셨잖아요.
@@ -388,7 +388,7 @@
     말라: 표지판엔 뭐라고 쓸까요, 어르신?
 
 125. STAN: "To Lou's," that's all, and everybody will know.
-    스탠: "루스 가는 길." 그거면 돼, 다들 알 거야.
+    스탠: "루네 가는 길." 그거면 돼, 다들 알 거야.
 
 126. SAM: Then we have a deal, pending the paper. Ben will hate me for saying yes before he reads it.
     샘: 그럼 합의예요, 서류는 남았지만요. 벤이 읽기 전에 좋다고 했다고 날 미워할 거예요.
@@ -418,7 +418,7 @@
     에린: 아버님이 32년 동안 차 대시던 데네.
 
 135. SAM: That's where he parked, and now the building goes where his truck used to be. He wants the gate in the fence to say "To Lou's."
-    샘: 차 대시던 데. 이제 아버님 트럭 있던 자리에 건물이 들어가. 울타리 문에 "루스 가는 길"이라고 써 달래.
+    샘: 차 대시던 데. 이제 아버님 트럭 있던 자리에 건물이 들어가. 울타리 문에 "루네 가는 길"이라고 써 달래.
 
 136. ERIN: That's full circle, honey.
     에린: 한 바퀴 돌아온 거네, 여보.

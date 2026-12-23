@@ -172,7 +172,7 @@
     샘: 에린.
 
 053. ERIN: I never called them back. I sat in my car in the parking lot for forty minutes, drove to Lou's, and ate a piece of cherry pie, and Donna didn't ask me a thing. Then I came home.
-    에린: 다시 전화는 안 했어. 주차장 차 안에 40분 앉아 있다가 Lou's 가서 체리 파이 한 조각 먹었는데, 도나는 아무것도 안 물었어. 그러고 집에 왔지.
+    에린: 다시 전화는 안 했어. 주차장 차 안에 40분 앉아 있다가 루네 가서 체리 파이 한 조각 먹었는데, 도나는 아무것도 안 물었어. 그러고 집에 왔지.
 
 054. SAM: Why didn't you tell me back then?
     샘: 왜 그때 말 안 했어?

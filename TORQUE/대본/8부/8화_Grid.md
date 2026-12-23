@@ -76,10 +76,10 @@
     르네: 쉽게 말하면 차량국 대기 줄이에요. 전력망에 뭔가 큰 걸 꽂고 싶은 사람은 다 번호표를 뽑아요. 그다음에 그걸 들였을 때 무슨 일이 생기는지 연구하고, 필요한 걸 짓고, 그다음에 꽂는 거죠.
 
 021. EARL: That sounds like Lou's on a Sunday after church.
-    얼: 일요일 예배 끝나고 루스 같네.
+    얼: 일요일 예배 끝나고 루네 같네.
 
 022. RENEE: It's like Lou's, if every customer wanted to eat a whole cow.
-    르네: 손님마다 소 한 마리를 통째로 먹고 싶어 하는 루스라면요.
+    르네: 손님마다 소 한 마리를 통째로 먹고 싶어 하는 루네라면요.
 
 023. WEN: How big is the Helix request?
     웬: 헬릭스 요청 규모가 얼마나 돼요?

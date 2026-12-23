@@ -106,7 +106,7 @@
     샘: 내 말은 이거야. 3년 동안 모든 시장이 같은 문제를 다른 모양으로 들고 왔어. 자전거든, 세탁기든, 자동차, 드론, 트랙터, 히트펌프, 데이터센터, 드릴, 수술, 로봇이든.
 
 031. EARL: Ten markets. I counted them on a napkin at Lou's once, and Donna made me pay for the napkin.
-    얼: 시장 열 개야. Lou's에서 냅킨에 한 번 세 봤거든. 도나가 냅킨값 내라더라.
+    얼: 시장 열 개야. 루네에서 냅킨에 한 번 세 봤거든. 도나가 냅킨값 내라더라.
 
 032. SAM: And every time, what did they actually buy? Not copper or steel, because anybody can buy copper. They bought the rotor, the firmware, and the way we switch a line in a day.
     샘: 그리고 매번 그 사람들이 실제로 산 게 뭐였어? 구리도 강판도 아니야. 구리는 누구나 살 수 있으니까. 그 사람들이 산 건 로터, 펌웨어, 그리고 우리가 하루 만에 라인을 바꾸는 방식이었어.

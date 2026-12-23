@@ -406,7 +406,7 @@
     릴리: 아빠 시험하려고. 떨어졌어. 근데 뭐 쓰는 거야? 엄마가 엄청 크다던 그 데이터센터 거야?
 
 131. SAM: It's a pilot proposal for forty pump motors. If they work, it could be thousands, and if they don't, it's a nice story I tell at Lou's.
-    샘: 펌프 모터 40대짜리 시범사업 제안서야. 잘되면 수천 대가 될 수도 있고, 안 되면 루스에서 하는 재밌는 얘기가 되겠지.
+    샘: 펌프 모터 40대짜리 시범사업 제안서야. 잘되면 수천 대가 될 수도 있고, 안 되면 루네에서 하는 재밌는 얘기가 되겠지.
 
 132. LILY: Can I see it? I'm good at proposals, because I wrote three scholarship essays this year.
     릴리: 봐도 돼? 나 제안서 잘 써. 올해 장학금 에세이를 세 개나 썼거든.

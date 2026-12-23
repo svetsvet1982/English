@@ -118,10 +118,10 @@
     벤: 그건 돼, 공식 발언으로. 대신 토씨 하나 안 틀리게, 부탁해.
 
 035. MEGAN: Word for word, I always do. Sam, I'd like to talk to you in person tonight, not for the story. I'm in Dayton, at Lou's.
-    메건: 토씨 하나 안 틀리게, 늘 그래요. 샘, 오늘 밤 직접 얘기하고 싶어요. 기사 때문이 아니라요. 저 데이턴의 루스에 있어요.
+    메건: 토씨 하나 안 틀리게, 늘 그래요. 샘, 오늘 밤 직접 얘기하고 싶어요. 기사 때문이 아니라요. 저 데이턴의 루네에 있어요.
 
 036. EARL: She's at Lou's at this hour, when Donna closes at ten thirty on weeknights?
-    얼: 이 시간에 루스에 있다고? 도나는 평일엔 열 시 반에 문 닫는데?
+    얼: 이 시간에 루네에 있다고? 도나는 평일엔 열 시 반에 문 닫는데?
 
 037. MEGAN: Donna said she'd stay open if Sam came. She said, and I'm quoting, "for that boy, I'd stay open till Easter."
     메건: 도나가 샘이 오면 문 열어 두겠대요. 그대로 옮기면, "그 애를 위해서라면 부활절까지도 열어 둘 거야"래요.

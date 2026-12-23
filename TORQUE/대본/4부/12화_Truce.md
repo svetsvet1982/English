@@ -343,7 +343,7 @@
     대넬: 그리고 육군이요. 타일러네 드론 회사. 육군은 올해 중국이 우호적인지 신경 안 써요. 나쁜 해를 대비해서 계획하니까요.
 
 110. TYLER: Darnell's right. In the Army, you don't plan for the truce, you plan for the end of the truce.
-    타일러: 대널 말이 맞아요. 군대에선 휴전을 대비하는 게 아니라 휴전이 끝나는 걸 대비해요.
+    타일러: 대넬 말이 맞아요. 군대에선 휴전을 대비하는 게 아니라 휴전이 끝나는 걸 대비해요.
 
 111. SAM: So here's what I'm hearing. We stop selling fear, and we sell three things: efficiency that saves money, speed nobody else has, and insurance for the day the truce ends.
     샘: 그러니까 정리하면 이거네요. 두려움 파는 건 그만하고, 세 가지를 판다. 돈을 아껴 주는 효율, 아무도 못 따라오는 속도, 그리고 휴전이 끝나는 날을 위한 보험.

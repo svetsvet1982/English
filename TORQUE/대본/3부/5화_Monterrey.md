@@ -145,7 +145,7 @@
     타일러: 얼, 이거 진짜 끝내줘요. 그냥 드셔 봐요.
 
 044. EARL: Okay, okay. Huh, that's good, that's very good, but don't tell Donna at Lou's.
-    얼: 알았어, 알았어. 허, 맛있네, 아주 맛있어. 근데 Lou's의 도나한텐 말하지 마.
+    얼: 알았어, 알았어. 허, 맛있네, 아주 맛있어. 근데 루네의 도나한텐 말하지 마.
 
 045. NATE: Alejandro, tell Sam the numbers. He likes numbers, and he likes them honest.
     네이트: 알레한드로, 샘한테 숫자 말해 줘요. 숫자 좋아하는데, 정직한 숫자를 좋아해요.

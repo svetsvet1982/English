@@ -259,7 +259,7 @@
     샘: 두 번째 질문이요. 솔직히, 여기 속해 있다고 느껴요?
 
 082. WEN: At the factory, yes. At Lou's, yes, because Donna gives me pie. But at the airport, no. Every time I come back from China, I stand in the green card line and wait for the officer to look at my passport too long.
-    웬: 공장에선 네. 루스에서도 네, 도나가 파이를 주니까요. 공항에선 아니에요. 중국에서 돌아올 때마다 영주권자 줄에 서서 심사관이 제 여권을 너무 오래 보기를 기다려요.
+    웬: 공장에선 네. 루네에서도 네, 도나가 파이를 주니까요. 공항에선 아니에요. 중국에서 돌아올 때마다 영주권자 줄에 서서 심사관이 제 여권을 너무 오래 보기를 기다려요.
 
 083. SAM: And does that actually happen?
     샘: 그게 정말 그래요?

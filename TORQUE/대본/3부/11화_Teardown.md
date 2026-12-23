@@ -28,7 +28,7 @@
     글로리아: 아무도 상자 만지지 마. 그냥 테이블에 올려. 릴리, 녹화하고 있어?
 
 005. LILY: I'm recording, and the time is nine oh four a.m., July twenty-fourth. I'm Lily Kowalski, and this is Ferrox Motion in Moraine, Ohio.
-    릴리: 녹화 중이에요. 시간은 7월 24일 오전 9시 4분이고, 저는 릴리 코왈스키, 여기는 오하이오주 모레인의 Ferrox 모션이에요.
+    릴리: 녹화 중이에요. 시간은 7월 24일 오전 9시 4분이고, 저는 릴리 코왈스키, 여기는 오하이오주 모레인의 페록스 모션이에요.
 
 006. SAM: Lil, you sound like a news anchor on Channel Seven.
     샘: 릴, 7번 채널 뉴스 앵커 같다.

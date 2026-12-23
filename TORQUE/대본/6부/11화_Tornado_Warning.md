@@ -27,7 +27,7 @@
 004. TYLER: And the G-340 is running, the big one.
     타일러: 그리고 그 큰 G-340이 돌아가네요.
 
-005. DALE: Randy came March ninth like he said, and he spent ten minutes with a laptop for nine hundred and twelve dollars. I paid it and smiled, and then I went to the barn and kicked a bucket.
+005. DALE: Randy came March ninth like he said, spent ten minutes with a laptop, and charged me nine hundred and twelve dollars. I paid it and smiled, and then I went to the barn and kicked a bucket.
     데일: 랜디가 말한 대로 3월 9일에 와서 노트북으로 10분 만에 912달러 받아 갔어요. 웃으면서 냈고, 그러고 헛간 가서 양동이를 걷어찼죠.
 
 006. SAM: And how's our guest doing, the little one from Michigan?
@@ -36,7 +36,7 @@
 007. DALE: Jo's little tractor? Come and see for yourself. Ruth's been driving it all morning, hauling seed bags from the shed to the planter, and she won't give me a turn.
     데일: 조의 작은 트랙터요? 와서 봐요. 루스가 아침 내내 몰고 다니면서 창고에서 파종기까지 씨앗 포대를 나르는데, 나한테 차례를 안 줘요.
 
-008. RUTH: Because you'd drive it like Marge, hard and grumpy, when this one likes to be treated nicely.
+008. RUTH: Because you'd drive it like Marge, hard and grumpy, and this one likes to be treated nicely.
     루스: 당신은 마지처럼 거칠고 투덜대면서 몰 거잖아. 이건 다정하게 대해 줘야 좋아해.
 
 009. TYLER: Ruth, how's it handling, honestly? Jo's going to want a full report.
@@ -49,7 +49,7 @@
     샘: 화면에 코드 뜬 거 있어요?
 
 012. DALE: That's the strange thing. I plugged my phone into that little port on the motor like you showed me, and now the app tells me things in plain English.
-    데일: 그게 이상한 거예요. 당신이 보여 준 대로 모터의 그 작은 포트에 폰을 꽂았더니 앱이 영어로 이것저것 알려 줘요.
+    데일: 그게 이상한 거예요. 당신이 보여 준 대로 모터의 그 작은 포트에 폰을 꽂았더니 앱이 쉬운 영어로 이것저것 알려 줘요.
 
 013. TYLER: What does it say?
     타일러: 뭐라고 해요?
@@ -72,10 +72,10 @@
 019. TYLER: Hey, is it me, or did it get warm really fast? It was cold at lunch.
     타일러: 저만 그래요, 아니면 갑자기 엄청 따뜻해졌어요? 점심땐 추웠는데.
 
-020. RUTH: It's not just you, because it's seventy-eight degrees in April, with the wind coming from the south.
+020. RUTH: It's not just you. It's seventy-eight degrees in April, and the wind's coming from the south.
     루스: 당신만 그런 거 아니에요. 4월에 남풍까지 불면서 화씨 78도예요.
 
-021. DALE: I don't like that sky, so look west.
+021. DALE: I don't like that sky. Look over there to the west.
     데일: 저 하늘 마음에 안 들어. 서쪽 봐.
 
 022. SAM: It's really dark over there, and kind of green?
@@ -90,11 +90,11 @@
 025. DALE: That's a warning, not a watch, which means it's real. Somebody saw one, or the radar did.
     데일: 주의보가 아니라 경보야. 진짜라는 거지. 누가 봤거나 레이더가 잡은 거야.
 
-026. SAM: What's the difference, since I'm from Ohio, where we just have snow days?
+026. SAM: What's the difference? I'm from Ohio, where we just have snow days.
     샘: 차이가 뭐예요? 전 눈 때문에 휴교하는 날만 있는 오하이오 출신이라서요.
 
 027. RUTH: A watch means it could happen, and a warning means it is happening. Dale, listen to the siren.
-    루스: 주의보는 일어날 수도 있다는 거고, 경보는 지금 일어나고 있다는 거예요. 데일, 사이렌.
+    루스: 주의보는 일어날 수도 있다는 거고, 경보는 지금 일어나고 있다는 거예요. 데일, 사이렌 들어 봐.
 
 028. TYLER: Is that the siren from town?
     타일러: 저게 마을에서 나는 사이렌이에요?
@@ -114,7 +114,7 @@
 033. TYLER: Copy that.
     타일러: 접수.
 
-034. DALE: This way, under the house, where my grandfather dug this cellar in nineteen twenty-two for potatoes and tornadoes.
+034. DALE: This way, under the house. My grandfather dug this cellar in nineteen twenty-two for potatoes and tornadoes.
     데일: 이쪽이요, 집 밑으로. 할아버지가 1922년에 감자랑 토네이도 때문에 판 저장고예요.
 
 035. SAM: Potatoes and tornadoes is the most Iowa sentence I've ever heard.
@@ -183,7 +183,7 @@
 056. RUTH: You ramble when you're calm, too, dear.
     루스: 당신은 차분할 때도 늘어놔, 여보.
 
-057. SAM: Honestly, why do you keep farming, with low prices, the bank, the dealer, and storms, instead of selling the land and retiring somewhere warm?
+057. SAM: Honestly, why do you keep farming? There are low prices, the bank, the dealer, and storms. Why not sell the land and retire somewhere warm?
     샘: 솔직히 왜 계속 농사지으세요? 낮은 가격, 은행, 딜러, 폭풍까지 있는데, 왜 땅 팔고 따뜻한 데서 은퇴 안 하세요?
 
 058. DALE: You want the long answer or the short one?
@@ -198,8 +198,8 @@
 061. TYLER: At nine years old, I was playing video games.
     타일러: 아홉 살 때 전 비디오 게임 했는데.
 
-062. DALE: Everybody did. My father taught me engines before he taught me to drive. He'd take one apart on a Saturday and make me put it back together on Sunday, and if it ran, I got pie.
-    데일: 다들 그랬어요. 아버지는 운전보다 엔진을 먼저 가르쳤는데, 토요일에 하나를 분해해 놓고 일요일에 나보고 다시 조립하라고 했죠. 돌아가면 파이를 받았어요.
+062. DALE: Every farm kid drove back then. My father taught me engines before he taught me to drive. He'd take one apart on a Saturday and make me put it back together on Sunday, and if it ran, I got pie.
+    데일: 그땐 농장 애들은 다 몰았어요. 아버지는 운전보다 엔진을 먼저 가르쳤는데, 토요일에 하나를 분해해 놓고 일요일에 나보고 다시 조립하라고 했죠. 돌아가면 파이를 받았어요.
 
 063. SAM: My dad did the same thing with a lawnmower.
     샘: 우리 아버지도 잔디 깎는 기계로 똑같이 하셨어요.
@@ -210,8 +210,8 @@
 065. RUTH: At those farm auctions, families sold everything, the tractor, the furniture, and the kids' bikes.
     루스: 그 농장 경매에서 가족들이 트랙터, 가구, 애들 자전거까지 전부 팔았어요.
 
-066. DALE: It was Jimmy Petersen's older brother, my best friend from school, and his family lost the whole farm. He stood in the yard while strangers bought his dad's tools for a dollar each. Then he moved to Des Moines and never came back to church.
-    데일: 학교 때 제일 친한 친구였던 지미 피터슨의 형네가 농장을 통째로 잃었어요. 모르는 사람들이 아버지 공구를 하나에 1달러씩 사 가는 동안 마당에 서 있다가, 디모인으로 이사 가서 다시는 교회에 안 나왔죠.
+066. DALE: Jimmy Petersen's older brother was my best friend from school, and his family lost the whole farm. He stood in the yard while strangers bought his dad's tools for a dollar each. Then he moved to Des Moines and never came back to church.
+    데일: 학교 때 제일 친한 친구가 지미 피터슨의 형이었는데, 그 집이 농장을 통째로 잃었어요. 모르는 사람들이 아버지 공구를 하나에 1달러씩 사 가는 동안 마당에 서 있다가, 디모인으로 이사 가서 다시는 교회에 안 나왔죠.
 
 067. SAM: I'm so sorry, Dale.
     샘: 정말 유감이에요, 데일.
@@ -225,7 +225,7 @@
 070. DALE: The north eighty is my grandfather's war money and my father's cattle. If I sell it to pay for a trade war, I'm the one standing in the yard.
     데일: 북쪽 80은 할아버지의 전쟁 돈이고 아버지의 소예요. 그걸 무역 전쟁 값으로 팔면, 마당에 서 있는 사람이 내가 되는 거예요.
 
-071. RUTH: Dale, I have to tell you something, since we're in the cellar and nobody can leave.
+071. RUTH: Dale, I have to tell you something, and since we're in the cellar, nobody can leave.
     루스: 데일, 할 말이 있어. 지하 저장고라 아무도 못 나가니까.
 
 072. DALE: That's not fair, Ruth.
@@ -258,7 +258,7 @@
 081. RUTH: You can be mad at me later. Right now there's a tornado.
     루스: 화는 나중에 내. 지금은 토네이도가 있잖아.
 
-082. SAM: Dale, for what it's worth, Ruth asked me the same thing in February that she's asking you now. She asked whether I'd let farmers fix their own machines, and I said I'd try. She doesn't take "no" easily.
+082. SAM: Dale, for what it's worth, back in February Ruth asked me what she's asking you now. She asked whether I'd let farmers fix their own machines, and I said I'd try. She doesn't take "no" easily.
     샘: 데일, 말씀드리자면, 루스는 2월에 지금 데일한테 묻는 거랑 같은 걸 저한테도 물었어요. 농부가 자기 기계를 고치게 해 주겠냐고요. 전 노력하겠다고 했죠. 루스는 '안 돼'를 쉽게 받아들이지 않으니까요.
 
 083. DALE: She never has, not since nineteen seventy-eight.
@@ -270,7 +270,7 @@
 085. DALE: The train stopped.
     데일: 기차가 멈췄어.
 
-086. SAM: Is it over, and can we go up and look?
+086. SAM: Is it over? Can we go up and look?
     샘: 끝났어요? 올라가서 봐도 돼요?
 
 087. DALE: Not yet. Sometimes it goes quiet in the middle, the calm before the storm, or the calm inside it. We wait for the radio.
@@ -282,7 +282,7 @@
 089. RUTH: It's five more minutes, so eat your pie, Tyler.
     루스: 5분만 더예요. 파이 먹어요, 타일러.
 
-090. TYLER: Ma'am, this is the best pie I've ever had, so please don't tell Donna.
+090. TYLER: Ma'am, this is the best pie I've ever had. Please don't tell Donna.
     타일러: 부인, 이거 제가 먹어 본 파이 중에 최고예요. 도나한테는 말하지 말아 주세요.
 
 091. SAM: There's a pie war going on, Ruth. Donna in Dayton says her cherry beats your anything.
@@ -294,10 +294,10 @@
 093. DALE: Sam, can I ask you one now?
     데일: 샘, 이번엔 내가 하나 물어봐도 돼요?
 
-094. SAM: Of course, since it's only fair after you answered mine.
+094. SAM: Of course. It's only fair, since you answered mine.
     샘: 그럼요. 제 질문에 대답해 주셨으니 공평하죠.
 
-095. DALE: Same question: why do you keep building motors, with Calloway, the lawsuit, Washington, and Greaves, instead of selling to the big guys and retiring somewhere warm?
+095. DALE: Same question. Why do you keep building motors, with Calloway, the lawsuit, Washington, and Greaves? Why not sell to the big guys and retire somewhere warm?
     데일: 같은 질문이에요. 캘러웨이, 소송, 워싱턴, 그리브스까지 있는데 왜 계속 모터를 만들어요? 왜 큰 회사에 팔고 따뜻한 데서 은퇴 안 해요?
 
 096. SAM: Because my dad stood in the yard too. It wasn't at an auction, it was the parking lot at Moraine in two thousand eight, with a box of his things. I was there, and I promised myself the same thing you did.
@@ -327,10 +327,10 @@
 104. DALE: We lost some panels on the east side. Let's look inside, but be careful, because there's glass everywhere.
     데일: 동쪽 패널 몇 장이 날아갔네. 안을 보자. 유리 있으니까 조심해요.
 
-105. TYLER: Jo's little tractor is fine, and it's wet, but it's fine.
+105. TYLER: Jo's little tractor is fine. It's wet, but it's fine.
     타일러: 조의 작은 트랙터는 괜찮아요. 젖긴 했는데 괜찮아요.
 
-106. DALE: And Marge, tell me Marge is okay.
+106. DALE: And Marge? Tell me Marge is okay.
     데일: 마지는? 마지는 괜찮다고 해 줘.
 
 107. TYLER: Marge is fine under her tarp, without a scratch.
@@ -351,7 +351,7 @@
 112. TYLER: The utility app says the power outage covers most of the north county, with restoration estimated in two to three days.
     타일러: 전력 회사 앱에 정전 지역이 북쪽 카운티 대부분이고, 복구는 2~3일 예상이래요.
 
-113. RUTH: Two or three days, but we have a small generator for the house that'll keep the fridge and the well pump going.
+113. RUTH: Two or three days. But we have a small generator for the house that'll keep the fridge and the well pump going.
     루스: 2~3일이라. 그래도 집에 냉장고랑 우물 펌프 정도는 돌릴 작은 발전기가 있어요.
 
 114. DALE: We'll be fine, because the beans in the bins can sit for three days and it's cool tonight.
@@ -363,10 +363,10 @@
 116. DALE: Marlene, are you okay, is everybody okay?
     데일: 말린, 괜찮아? 다들 괜찮아?
 
-117. MARLENE: We're okay, Dale, everybody's okay, Roy, the kids, and the hired men. But it touched down in the south pasture. It took the calf barn and half the milking parlor roof.
+117. MARLENE: We're okay, Dale. Everybody's okay: Roy, the kids, and the hired men. But it touched down in the south pasture. It took the calf barn and half the milking parlor roof.
     말린: 우리 괜찮아, 데일. 로이도, 애들도, 일꾼들도 다 무사해. 근데 남쪽 목초지에 내려앉아서 송아지 축사랑 착유장 지붕 반을 가져갔어.
 
-118. RUTH: Oh, Marlene, and what about the cows?
+118. RUTH: Oh, Marlene. What about the cows?
     루스: 아이고, 말린. 소들은?
 
 119. MARLENE: We lost a few heifers. But the generator flooded and won't start, and I have a hundred and eighty cows to milk in three hours, a milk tank that has to stay cold, and an electric well pump.
@@ -384,13 +384,13 @@
 123. TYLER: The rental store in Ames will have generators. But the roads are full of trees, and everybody in the county is calling them right now.
     타일러: 에임스 장비 대여점에 발전기가 있을 거예요. 근데 길은 나무로 막혀 있고, 지금 카운티 사람들이 다 거기 전화하고 있을 거예요.
 
-124. SAM: Dale, Jo's tractor has a battery that runs ten hours and a Ferrox motor on the PTO, so do you have a PTO generator?
+124. SAM: Dale, Jo's tractor has a battery that runs ten hours and a Ferrox motor on the PTO. Do you have a PTO generator?
     샘: 데일, 조의 트랙터엔 열 시간 가는 배터리랑 PTO에 페록스 모터가 달려 있어요. PTO 발전기 있어요?
 
 125. DALE: I've got my father's old PTO generator from nineteen ninety in the back of the shed, and we used it for the derecho. Marlene, we're coming.
     데일: 창고 뒤에 아버지가 쓰던 1990년식 PTO 발전기가 있어요. 데레초 때 썼죠. 말린, 우리가 갈게.
 
-126. MARLENE: Dale, over here, by the milk house! Watch the wires, because Roy says they're dead, but don't trust Roy.
+126. MARLENE: Dale, over here, by the milk house! Watch the wires. Roy says they're dead, but don't trust Roy.
     말린: 데일! 이쪽, 우유 저장실 옆이야. 전선 조심해. 로이는 전기 안 통한대지만 로이 말 믿지 마.
 
 127. DALE: Marlene, this is Sam and Tyler, from Ohio. And this little thing is a tractor, so don't laugh.
@@ -432,10 +432,10 @@
 139. GENE: Ohio, that's four points, maybe five.
     진: 오하이오, 4점이야. 어쩌면 5점.
 
-140. DALE: Sam, look at your app. The motor's been pulling for twenty minutes, so is it okay?
+140. DALE: Sam, look at your app. The motor's been pulling for twenty minutes. Is it okay?
     데일: 샘, 앱 좀 봐요. 모터가 20분째 끌고 있는데 괜찮아요?
 
-141. SAM: You look yourself, so plug in your phone.
+141. SAM: Check it yourself. Just plug in your phone.
     샘: 직접 보세요. 폰 꽂아요.
 
 142. DALE: It says, "Motor temperature: normal. Load: sixty-two percent. Estimated run time on battery: eight hours, forty minutes." I can read it in the dark, in the mud. I can read it.
@@ -444,8 +444,8 @@
 143. MARLENE: Eight hours gets us through the night and the morning milking, and by then Gene's nephew can bring a generator from the dealer.
     말린: 여덟 시간이면 밤이랑 아침 착유까지 버텨. 그때쯤이면 진 조카가 딜러에서 발전기를 가져올 수 있어.
 
-144. GENE: Kyle's already loading one, since the dealer opened up at midnight, and Randy's driving it himself.
-    진: 카일이 벌써 하나 싣고 있어. 딜러가 자정에 문 열었고, 랜디가 직접 몰고 온대.
+144. GENE: Kyle's already loading one. The dealer opened up for the storm, and Randy's driving it over himself at midnight.
+    진: 카일이 벌써 하나 싣고 있어. 딜러가 폭풍 때문에 문을 열었고, 랜디가 자정에 직접 몰고 온대.
 
 145. SAM: Randy's coming at midnight, after everything?
     샘: 그 일이 다 있었는데 랜디가 자정에 온다고요?
@@ -456,11 +456,11 @@
 147. TYLER: Sam, your phone, and it's Jo.
     타일러: 샘, 폰이요. 조예요.
 
-148. JO: Sam, I just saw the news about Story County! Is everybody okay, and is my tractor okay?
+148. JO: Sam, I just saw the news about Story County! Is everybody okay? Is my tractor okay?
     조: 샘! 스토리 카운티 뉴스 봤어요. 다들 괜찮아요? 제 트랙터는요?
 
-149. SAM: Everybody's okay and your tractor's fine, and right now it's keeping a hundred and eighty cows cold and watered.
-    샘: 다들 괜찮고 트랙터도 괜찮아요. 지금은 소 백팔십 마리를 시원하게 하고 물을 먹이고 있어요.
+149. SAM: Everybody's okay, and your tractor's fine. Right now it's keeping a hundred and eighty cows watered and their milk cold.
+    샘: 다들 괜찮고 트랙터도 괜찮아요. 지금은 소 백팔십 마리한테 물을 대고 우유를 차갑게 지키고 있어요.
 
 150. JO: It's doing what? Sam, I need a picture of that for my investors, and for my dad's grave.
     조: 뭘 하고 있다고요? 샘, 그 사진 좀 줘요. 투자자들한테 보여 주게요. 그리고 우리 아빠 묘에도요.

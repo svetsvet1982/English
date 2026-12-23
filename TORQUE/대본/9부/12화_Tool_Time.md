@@ -382,7 +382,7 @@
     에린: 그리고 아무도 그걸 잊게 두지 않으셨죠, 아버님. 추수감사절에도, 크리스마스에도, 릴리 졸업식에도, 우리 결혼식에도요.
 
 123. STAN: Why would I? Two bike mechanics from Dayton taught the world to fly, so a guy from Moraine can mention his thirty-two years now and then, especially at Lou's, with pie on the table.
-    스탠: 왜 잊게 둬? 데이턴의 자전거 정비공 둘이 세상에 나는 법을 가르쳤는데, 모레인 출신 남자가 가끔 자기 32년 얘기 좀 해도 되지. 특히 루스에서, 식탁에 파이가 있을 땐.
+    스탠: 왜 잊게 둬? 데이턴의 자전거 정비공 둘이 세상에 나는 법을 가르쳤는데, 모레인 출신 남자가 가끔 자기 32년 얘기 좀 해도 되지. 특히 루네에서, 식탁에 파이가 있을 땐.
 
 124. TYLER: Okay, last thing before pie: I made mugs, one for everybody. Don't be mad, Gloria, because I paid for them myself.
     타일러: 좋아요, 파이 전에 마지막으로, 다들 하나씩 머그컵 만들었어요. 화내지 마세요, 글로리아, 제 돈으로 냈어요.

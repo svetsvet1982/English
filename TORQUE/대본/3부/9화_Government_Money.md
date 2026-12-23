@@ -268,7 +268,7 @@
     샘: 그럼 우린 2년 늦은 거네요.
 
 085. KAYLA: You're not late, you're just not in the movie yet. Right now nobody in the Defense Department has heard of Ferrox, and you need to get on their radar.
-    케일라: 늦은 게 아니라 아직 영화에 안 나왔을 뿐이에요. 지금 국방부에선 아무도 Ferrox를 몰라요. 그쪽 레이더에 잡혀야 해요.
+    케일라: 늦은 게 아니라 아직 영화에 안 나왔을 뿐이에요. 지금 국방부에선 아무도 페록스를 몰라요. 그쪽 레이더에 잡혀야 해요.
 
 086. GLORIA: On the radar. But what does that mean, practically? Do we call someone, or do we buy an ad?
     글로리아: 레이더에 잡힌다라. 근데 실제로는 무슨 뜻이야? 누구한테 전화해, 아니면 광고를 사?
@@ -352,7 +352,7 @@
     샘: 네, 케일라?
 
 113. KAYLA: Congratulations on Atlas. Frank DeLuca's company has an office in Washington too, and they called my office last week to ask if Ferrox was "real," and I said yes.
-    케일라: 애틀러스 축하해요. 프랭크 디루카네 회사도 워싱턴에 사무실이 있는데, 지난주에 우리 사무실에 Ferrox가 '진짜냐'고 물어봐서 그렇다고 했어요.
+    케일라: 애틀러스 축하해요. 프랭크 디루카네 회사도 워싱턴에 사무실이 있는데, 지난주에 우리 사무실에 페록스가 '진짜냐'고 물어봐서 그렇다고 했어요.
 
 114. SAM: Thank you so much, Kayla.
     샘: 정말 고마워요, 케일라.

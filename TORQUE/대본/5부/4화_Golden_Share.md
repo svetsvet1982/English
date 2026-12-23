@@ -328,7 +328,7 @@
     스탠: 맘에 안 드는 게 많았지. 샘, 앉아. 파이는 가져왔냐?
 
 105. SAM: Pumpkin, from Lou's. Donna says it's practice for Thursday.
-    샘: 호박 파이요, 루네 가게에서요. 도나가 목요일 연습용이래요.
+    샘: 호박 파이요, 루네에서요. 도나가 목요일 연습용이래요.
 
 106. STAN: Good. Now listen, I read this four times. I'm not a lawyer, but I was a union steward for eleven years, and I've read a lot of contracts written by people who wanted something from me.
     스탠: 좋아. 이제 들어 봐. 이거 네 번 읽었다. 변호사는 아니지만 노조 대의원을 11년 했어. 나한테서 뭘 원하는 사람들이 쓴 계약서를 많이 읽어 봤지.

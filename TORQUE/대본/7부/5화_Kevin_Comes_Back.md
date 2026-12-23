@@ -100,13 +100,13 @@
     샘: 케빈, 여기 춥고 나 화나 있어. 어디 앉을 데 없어?
 
 029. EARL: Lou's closes at ten, but Donna will let us in the back. She's let me in for worse.
-    얼: 루스는 열 시에 닫는데, 도나가 뒤로 들여보내 줄 거야. 더한 일로도 들여보내 준 적 있어.
+    얼: 루네는 열 시에 닫는데, 도나가 뒤로 들여보내 줄 거야. 더한 일로도 들여보내 준 적 있어.
 
 030. KEVIN: Lou's? Earl, people know me at Lou's, everybody does.
-    케빈: 루스요? 얼, 루스엔 절 아는 사람들 있잖아요. 다 알아요.
+    케빈: 루네요? 얼, 루스엔 절 아는 사람들 있잖아요. 다 알아요.
 
 031. SAM: At ten o'clock on a Tuesday, the only person at Lou's is Donna, and Donna doesn't talk.
-    샘: 화요일 밤 열 시에 루스에 있는 건 도나뿐이야. 그리고 도나는 말 안 해.
+    샘: 화요일 밤 열 시에 루네에 있는 건 도나뿐이야. 그리고 도나는 말 안 해.
 
 032. EARL: Donna talks all day, she just doesn't talk about anything that matters.
     얼: 도나는 하루 종일 말해. 중요한 얘기를 안 할 뿐이지.
@@ -133,7 +133,7 @@
     샘: 릴리가 전교생 앞에서 평생 창피하게 만들었대요.
 
 040. EARL: That's how you know you did it right. Come on, let's go to Lou's.
-    얼: 그게 제대로 했다는 증거야. 가자, 루스로.
+    얼: 그게 제대로 했다는 증거야. 가자, 루네로.
 
 041. DONNA: Back booth, and I'll turn the sign around. Kevin Doyle, I haven't seen you in a year and a half. You want pie?
     도나: 안쪽 자리로 가. 간판 뒤집어 놓을게. 케빈 도일, 1년 반 만이네. 파이 먹을래?

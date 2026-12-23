@@ -40,7 +40,7 @@
     웬: 그게 더 나빠요, 샘. 알잖아요.
 
 009. MARK: Good morning, you must be the Ferrox team. I'm Mark Ellison, and I'll be running your system test today.
-    마크: 안녕하세요. Ferrox 팀이시죠. 마크 엘리슨입니다. 오늘 시스템 시험을 진행할 거예요.
+    마크: 안녕하세요. 페록스 팀이시죠. 마크 엘리슨입니다. 오늘 시스템 시험을 진행할 거예요.
 
 010. SAM: I'm Sam Kowalski, and this is Dr. Wen Liu, our CTO. Thanks for fitting us in.
     샘: 샘 코왈스키예요. 이쪽은 우리 CTO 웬 리우 박사고요. 끼워 주셔서 고마워요.
@@ -334,7 +334,7 @@
     재닛: 일정 관리팀, 재닛입니다.
 
 107. SAM: Hi, Janet, my name is Sam Kowalski, from Ferrox Motion in Ohio, and Mark gave me— I mean, I found your number. I'm calling about a retest slot.
-    샘: 안녕하세요, 재닛. 오하이오 Ferrox 모션의 샘 코왈스키예요. 마크가 줬— 아니, 번호를 찾았어요. 재시험 자리 때문에 전화했어요.
+    샘: 안녕하세요, 재닛. 오하이오 페록스 모션의 샘 코왈스키예요. 마크가 줬— 아니, 번호를 찾았어요. 재시험 자리 때문에 전화했어요.
 
 108. JANET: Everyone is calling about a retest slot, Mr. Kowalski, and I've had nine calls today already. The next open one is January twenty-ninth.
     재닛: 다들 재시험 자리 때문에 전화하세요, 코왈스키 씨. 오늘만 벌써 아홉 통째예요. 다음 빈자리는 1월 29일이에요.

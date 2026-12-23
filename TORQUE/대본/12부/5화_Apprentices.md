@@ -43,7 +43,7 @@
     드니즈: 걱정 마세요. 두 배 수당 유급이에요. 단체협약은 아직 교섭 중이지만, 이건 샘이 서면으로 약속했고 제가 확인했어요.
 
 010. SAM: Denise reminded me about that twice, once in writing and once at Lou's.
-    샘: 드니즈가 그거 두 번 상기시켜 줬어요. 한 번은 서면으로, 한 번은 Lou's에서.
+    샘: 드니즈가 그거 두 번 상기시켜 줬어요. 한 번은 서면으로, 한 번은 루네에서.
 
 011. DENISE: Three times, actually. Now, for the families, here's what your son, your daughter, your husband, or your mom signed up for.
     드니즈: 사실 세 번이요. 자, 가족분들께 여러분의 아들, 딸, 남편, 또는 어머니가 뭘 신청했는지 말씀드릴게요.

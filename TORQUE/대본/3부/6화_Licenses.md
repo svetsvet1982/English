@@ -436,7 +436,7 @@
     프랭크: 못 들은 걸로 할게요. 비 맞고 있잖아요. 샘, 할 수 있어요? CFO 대답 말고 진짜 대답 해 봐요.
 
 141. SAM: I don't know. I've never done a PPAP, and nobody at Ferrox has. But I know we'll try harder than anybody you've ever hired.
-    샘: 모르겠어요. PPAP 해 본 적이 없고, Ferrox엔 해 본 사람이 아무도 없어요. 근데 이사님이 써 본 누구보다 열심히 할 거라는 건 알아요.
+    샘: 모르겠어요. PPAP 해 본 적이 없고, 페록스엔 해 본 사람이 아무도 없어요. 근데 이사님이 써 본 누구보다 열심히 할 거라는 건 알아요.
 
 142. FRANK: "I don't know." Helen would like that answer. You learn fast.
     프랭크: "모르겠다." 헬렌이 좋아할 대답이네. 빨리 배우네요.
