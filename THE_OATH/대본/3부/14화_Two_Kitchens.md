@@ -7,30 +7,30 @@
 > - 배경: 애스토리아 로즈의 부엌, 두 개의 오븐 전쟁(11월 25일 목 추수감사절 오전 11시) → 식탁(오후 3시) → 같은 식탁, 디저트와 전화들(오후 5시~7시). 2027년 추수감사절.
 > - 등장인물: Rose, Altagracia Báez(엘레나의 어머니, 워싱턴 하이츠, 새 단역), Elena, Dan, Kevin, Nicky, Zoe, Sam, Eli(전화), Celia Navarro(전화), Loretta(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "Thanksgiving", "a truce", "the guest of honor", "say grace", "an empty place setting", "I owe you an apology.", "all the way", "move to vacate and dismiss", "consent", "the People will not retry"
+> - 이번 화의 핵심 표현: "Thanksgiving", "a truce", "as a courtesy", "say grace", "an empty place setting", "Don't be a politician.", "all the way", "move to vacate and dismiss", "sign off", "consent", "the People will not retry"
 > - 복선/연결: 로즈와 알타그라시아의 첫 대결 · 이카리아의 '바다에 나간 사람 몫 접시' 전통 — 일라이의 빈자리 · 샘이 학교에서 들은 기사 얘기 · 형제 '끝까지' 화해 · 조이 SHSAT 결과는 3월(→4부) · 나바로: 검찰이 취소·기각에 동의, 12월 2일 목 오전 10시(→3부 15화)
 
 ---
 
 ## 대본
 
-001. ROSE: That oven on the left is mine, and yours is the one on the right, which runs hot, so I'm telling you as a courtesy.
+001. ROSE: That oven on the left is mine, and yours is the one on the right, which runs hot. I'm telling you as a courtesy.
     로즈: 왼쪽 오븐이 내 거야. 당신 건 오른쪽. 오른쪽은 온도가 높아. 예의상 알려 주는 거야.
 
-002. ALTAGRACIA: Thank you, Rose, but my pork likes it hot, because pernil is not shy like turkey.
+002. ALTAGRACIA: Thank you, Rose, but my pork likes it hot. Pernil is not shy like turkey.
     알타그라시아: 고마워요, 로즈. 근데 우리 돼지고기는 뜨거운 걸 좋아해요. 페르닐은 칠면조처럼 수줍지 않거든요.
 
 003. ROSE: My turkey is not shy. My turkey is dignified.
     로즈: 우리 칠면조는 수줍은 게 아니야. 품위가 있는 거지.
 
-004. ELENA: Mami, Rose, it's eleven in the morning, so please don't start a war before noon.
+004. ELENA: Mami, Rose, it's eleven in the morning. Please don't start a war before noon.
     엘레나: 엄마, 로즈 어머님, 아직 오전 11시예요. 제발 정오 전엔 전쟁 시작하지 마세요.
 
-005. ALTAGRACIA: Who's starting a war? We're cooking, because in Washington Heights, this is how women say hello.
+005. ALTAGRACIA: Who's starting a war? We're cooking. In Washington Heights, this is how women say hello.
     알타그라시아: 누가 전쟁을 해? 요리하는 거야. 워싱턴 하이츠에선 여자들이 이렇게 인사해.
 
-006. ROSE: It's the same in Astoria, because my mother and Mrs. Papadakis didn't speak for six years over a spanakopita, and then they were best friends until they died.
-    로즈: 애스토리아도 똑같아. 우리 엄마랑 파파다키스 부인은 시금치 파이 하나 때문에 6년 동안 말을 안 했어. 그러고는 죽을 때까지 단짝이었지.
+006. ROSE: It's the same in Astoria. My mother and Mrs. Papadakis didn't speak for six years over a spanakopita, and then they were best friends until they died.
+    로즈: 애스토리아도 똑같아. 우리 엄마랑 파파다키스 부인은 스파나코피타 하나 때문에 6년 동안 말을 안 했어. 그러고는 죽을 때까지 단짝이었지.
 
 007. DAN: Ma, Doña Altagracia is our guest. She took the train from 181st Street.
     댄: 엄마, 알타그라시아 어머님은 손님이셔. 181번가에서 기차 타고 오셨어.
@@ -38,16 +38,16 @@
 008. ROSE: Guests are the most dangerous people in a kitchen, Danny. They have opinions and no responsibility.
     로즈: 손님이 부엌에서 제일 위험한 사람이야, 대니. 의견은 있는데 책임은 없거든.
 
-009. ALTAGRACIA: She's right, because I have many opinions about turkey, about Astoria, and about her son's shoes.
+009. ALTAGRACIA: She's right. I have many opinions: about turkey, about Astoria, and about her son's shoes.
     알타그라시아: 맞는 말이에요. 난 의견이 많아요. 칠면조, 애스토리아, 그리고 이 집 아들 신발에 대해서.
 
-010. KEVIN: Okay, listen, everyone, because I'm the judge today. I'm a sergeant, so I'm trained to be neutral, mostly.
+010. KEVIN: Okay, listen, everyone. I'm the judge today, and I'm a sergeant, so I'm trained to be neutral, mostly.
     케빈: 자, 다들 들어 봐. 오늘은 내가 판사야. 난 경사라서 중립 훈련을 받았어. 대체로.
 
 011. ELENA: Kevin, you told Dan in September that my pernil was better.
     엘레나: 케빈, 9월에 댄한테 내 페르닐이 더 맛있다고 했잖아.
 
-012. KEVIN: That was off the record, because I was tired, and it was the middle of the night, in a car.
+012. KEVIN: That was off the record. I was tired, it was the middle of the night, and we were in a car.
     케빈: 그건 비공식이었어. 피곤했고, 한밤중이었고, 차 안이었잖아.
 
 013. DAN: You didn't say "off the record" before you said it, and under Rebecca Stone's rules, it counts.
@@ -56,7 +56,7 @@
 014. ROSE: Who is Rebecca Stone? Is she the reporter? The one who was right?
     로즈: 레베카 스톤이 누구야? 그 기자? 맞는 말 한 그 여자?
 
-015. DAN: She's the one who was right, Ma, about some things anyway.
+015. DAN: She's the one who was right, Ma. About some things, anyway.
     댄: 맞힌 그 기자예요, 엄마. 어쨌든 몇 가지는요.
 
 016. ROSE: She was right about all of it, and I read it twice. You were a big shot defending a bad company, and then you stopped. Both things are true, and I'm proud of the second one.
@@ -68,7 +68,7 @@
 018. NICKY: Uncle Danny, why are you in the newspaper? Does that mean you're famous?
     니키: 대니 삼촌, 왜 신문에 나와요? 유명해진 거예요?
 
-019. DAN: I'm a little famous, and it's the bad kind this week, but next week, maybe the good kind.
+019. DAN: I'm a little famous, and it's the bad kind this week. Next week, maybe the good kind.
     댄: 조금 유명해. 이번 주엔 나쁜 쪽으로. 다음 주엔 좋은 쪽일지도 몰라.
 
 020. NICKY: Is there a good kind of famous? Like on TV, with a cape?
@@ -77,7 +77,7 @@
 021. KEVIN: There's a good kind, buddy, but it's rare, like a good turkey.
     케빈: 좋은 쪽도 있어, 꼬마야. 드물지. 맛있는 칠면조처럼.
 
-022. ROSE: I heard that, Kevin, every single word of it, from the stove.
+022. ROSE: I heard that, Kevin. Every single word of it, from the stove.
     로즈: 다 들었다, 케빈. 레인지 앞에서 한 마디도 안 빼고.
 
 023. ZOE: Grandma, where's the extra plate going? You put out eleven plates. There are ten of us.
@@ -86,20 +86,20 @@
 024. ROSE: The eleventh plate goes at the end of the table, next to John's chair, where nobody sits.
     로즈: 열한 번째 접시는 식탁 끝에 놓는 거야. 존 의자 옆에. 아무도 안 앉는 자리.
 
-025. ZOE: Is it for Grandpa? Because he already has a chair that nobody sits in.
+025. ZOE: Is it for Grandpa? He already has a chair that nobody sits in.
     조이: 할아버지 거야? 할아버지는 아무도 안 앉는 의자가 벌써 있잖아.
 
-026. ROSE: No, because Grandpa has his chair. The plate is for the one who's not home, like my mother did on Ikaria, where you set a plate for the men out on the boats, so the sea would know they were expected.
+026. ROSE: No. Grandpa has his chair. The plate is for the one who's not home, like my mother did on Ikaria: you set a plate for the men out on the boats, so the sea would know they were expected.
     로즈: 아니. 할아버지는 할아버지 의자가 있지. 이 접시는 집에 없는 사람 거야. 우리 엄마가 이카리아에서 그랬어. 남자들이 배 타고 나가면 접시를 놨지. 바다가 그 사람들을 기다리는 줄 알게.
 
-027. ZOE: And who is it that's not home this year, Grandma?
-    조이: 그럼 올해 집에 없는 사람은 누구예요, 할머니?
+027. ZOE: So who's not home this year, Grandma?
+    조이: 그럼 올해 집에 없는 사람은 누구야, 할머니?
 
-028. ROSE: It's your father's client, the young man with the hat, Eli. Write his name on the card, Zoe, because you have the nicest handwriting.
+028. ROSE: It's your father's client, the young man with the hat, Eli. Write his name on the card, Zoe. You have the nicest handwriting.
     로즈: 네 아빠 의뢰인. 모자 사건의 그 젊은이, 일라이. 카드에 이름 써, 조이. 네 글씨가 제일 예뻐.
 
-029. ZOE: Grandma, he's not really a young man, because he's thirty-four.
-    조이: 할머니, 그 사람 젊은이 아니에요. 서른넷이에요.
+029. ZOE: Grandma, he's not really a young man. He's thirty-four.
+    조이: 할머니, 그 사람 젊은이 아니야. 서른넷이야.
 
 030. ROSE: Everyone under fifty is a young man, so write it.
     로즈: 쉰 아래는 다 젊은이야. 써.
@@ -110,7 +110,7 @@
 032. ROSE: Did he come home, your father? After all that coffee by the door?
     로즈: 돌아오셨어요, 아버님? 문 옆에 커피를 그렇게 놔뒀는데?
 
-033. ALTAGRACIA: No, we came to him in 1979, the same year your husband was driving a bus with no heat.
+033. ALTAGRACIA: No. We came to him in 1979, the same year your husband was driving a bus with no heat.
     알타그라시아: 아니요. 우리가 아버지한테 갔어요. 1979년에. 남편분이 난방 없는 버스 몰던 그해예요.
 
 034. ROSE: Then you know. Sit down, Altagracia, and have some of my coffee.
@@ -119,13 +119,13 @@
 035. ALTAGRACIA: Is this a truce, Rose?
     알타그라시아: 이거 휴전이에요, 로즈?
 
-036. ROSE: It's just coffee, because the truce is at three, when we see whose plate is empty first.
+036. ROSE: It's just coffee. The truce is at three, when we see whose plate is empty first.
     로즈: 그냥 커피야. 휴전은 3시에 해. 누구 접시가 먼저 비는지 보고.
 
 037. SAM: Dad, can I ask you something away from the grandmas?
     샘: 아빠, 할머니들 없는 데서 뭐 좀 물어봐도 돼?
 
-038. DAN: Everything in this house is near the grandmas, Sam, so go ahead, but quietly.
+038. DAN: Everything in this house is near the grandmas, Sam. Go ahead, but quietly.
     댄: 이 집에선 다 할머니들 근처야, 샘. 말해 봐. 조용히.
 
 039. SAM: Tyler's dad read the article, and Tyler said in the cafeteria that you were a bad lawyer for bad people, and everybody heard.
@@ -134,10 +134,10 @@
 040. DAN: The same Tyler who walks six batters in two innings? The one whose dad yells at the umpire?
     댄: 두 이닝에 볼넷 여섯 개 주는 그 타일러? 아빠가 심판한테 소리 지르는 그 애?
 
-041. SAM: Dad, that's not an answer, because that's what Zoe would say.
-    샘: 아빠, 그건 대답이 아니잖아. 조이 누나가 할 말이야.
+041. SAM: Dad, that's not an answer. Zoe would say that too.
+    샘: 아빠, 그건 대답이 아니잖아. 조이 누나도 그렇게 말할걸.
 
-042. DAN: You're right, so here's the answer. For three months last year, I was a good lawyer for a bad company, so Tyler's half right. Then I found out what they did, and I stopped.
+042. DAN: You're right, so here's the answer. For three months last year, I was a good lawyer for a bad company, which makes Tyler half right. Then I found out what they did, and I stopped.
     댄: 네 말이 맞다. 대답은 이거야. 작년에 석 달 동안 아빠는 나쁜 회사의 좋은 변호사였어. 타일러 말이 반은 맞아. 그러다 그 회사가 뭘 했는지 알게 됐고, 그만뒀어.
 
 043. SAM: Why didn't you stop sooner, Dad? If you're so good at seeing things now?
@@ -155,17 +155,17 @@
 047. SAM: That's kind of mean, Dad, even for a guy like Tyler.
     샘: 그거 좀 못됐다, 아빠. 타일러 같은 애한테라도.
 
-048. DAN: It's a little mean. But it's Astoria, Sam.
+048. DAN: It's a little mean, but it's Astoria, Sam.
     댄: 조금 못됐지. 근데 여긴 애스토리아잖아, 샘.
 
-049. ELENA: Dan, you have ten minutes, because your mother says if you're not at the table by then, she'll say grace without you, and it'll be long.
+049. ELENA: Dan, you have ten minutes. Your mother says if you're not at the table by then, she'll say grace without you, and it'll be long.
     엘레나: 댄, 10분 남았어. 어머님이 그때까지 식탁에 안 오면 당신 빼고 식전 기도 하신대. 길게.
 
 050. DAN: How long?
     댄: 얼마나 길게?
 
-051. ROSE: Everybody sit. Kevin, take off the hat, because it's not the precinct. Altagracia, sit next to me, so I can watch you eat my turkey.
-    로즈: 다들 앉아. 케빈, 모자 벗어. 여기 분서 아니야. 알타그라시아, 내 옆에. 내 칠면조 먹는 거 보게.
+051. ROSE: Everybody sit. Kevin, take off the hat; this isn't the precinct. Altagracia, sit next to me, so I can watch you eat my turkey.
+    로즈: 다들 앉아. 케빈, 모자 벗어. 여기 경찰서 아니야. 알타그라시아, 내 옆에. 내 칠면조 먹는 거 보게.
 
 052. ALTAGRACIA: And I'll be watching you eat my pernil, Rose, very closely.
     알타그라시아: 그럼 난 당신이 내 페르닐 먹는 거 아주 자세히 볼게요, 로즈.
@@ -188,13 +188,13 @@
 058. DAN: Yet. Thank you for Kevin, who sat in a car outside my house all night in September, for Elena, who decides what's an emergency, and for Zoe and Sam, who ask questions I can't answer.
     댄: 아직은요. 9월에 밤새 우리 집 앞 차에 앉아 있던 케빈에게 감사합니다. 뭐가 비상인지 정해 주는 엘레나에게 감사합니다. 제가 대답 못 할 질문을 하는 조이와 샘에게 감사합니다.
 
-059. DAN: And thank you for the plate at the end of the table, for the one who's not home, so let him be home soon. Amen.
+059. DAN: And thank you for the plate at the end of the table, for the one who's not home. Let him be home soon. Amen.
     댄: 그리고 식탁 끝 접시에 감사합니다. 집에 없는 사람을 위한 접시요. 그가 곧 집에 오게 해 주세요. 아멘.
 
 060. EVERYONE: Amen.
     모두: 아멘.
 
-061. ROSE: That was short, which is good, because your father's prayers were short too. Eat.
+061. ROSE: That was short, which is good. Your father's prayers were short too. Eat.
     로즈: 짧네. 좋아. 네 아빠 기도도 짧았지. 먹어.
 
 062. KEVIN: Ma, this turkey is great.
@@ -233,7 +233,7 @@
 073. DAN: It's better, Ma, and I'm sorry. I've been saying the turkey is better for fifteen years because I was afraid of you, and Kevin made me promise.
     댄: 더 맛있어요, 엄마. 미안해요. 15년 동안 칠면조가 더 맛있다고 한 건 엄마가 무서워서였어요. 케빈이 약속하게 만들었어요.
 
-074. ALTAGRACIA: Thank you, Daniel, because you're a good son-in-law, a bad son, but a good son-in-law.
+074. ALTAGRACIA: Thank you, Daniel. You're a good son-in-law. A bad son, but a good son-in-law.
     알타그라시아: 고마워, 대니얼. 좋은 사위야. 나쁜 아들이지만 좋은 사위.
 
 075. ROSE: Fifteen years, he lied to me. In my own kitchen.
@@ -242,7 +242,7 @@
 076. KEVIN: And now he's telling the truth in your kitchen, Ma. That's the whole family business now.
     케빈: 그리고 이제 엄마 부엌에서 사실을 말하잖아, 엄마. 그게 이제 우리 집 가업이야.
 
-077. ROSE: Fine, the pork is better, and I knew in 2012, but I wasn't going to say it in front of the turkey.
+077. ROSE: Fine, the pork is better. I knew in 2012, but I wasn't going to say it in front of the turkey.
     로즈: 알았어. 돼지고기가 더 맛있어. 2012년에 알았어. 칠면조 앞에서 말 안 했을 뿐이지.
 
 078. ALTAGRACIA: Ha! Rose, you knew it all along, and you said nothing!
@@ -251,7 +251,7 @@
 079. ROSE: I'm Greek, so I know everything, but I choose when to say it. Altagracia, give me the recipe, and I'll make it wrong on purpose.
     로즈: 난 그리스 사람이야. 다 알아. 언제 말할지 고를 뿐이지. 알타그라시아, 레시피 줘. 일부러 틀리게 만들 거야.
 
-080. KEVIN: Danny, that's all the way, so we're done, but don't get used to it.
+080. KEVIN: Danny, that's all the way, so we're done. But don't get used to it.
     케빈: 형, 이걸로 끝까지 온 거야. 끝났어. 익숙해지진 마.
 
 081. DAN: All the way, and I won't get used to it.
@@ -263,13 +263,13 @@
 083. ELENA: You said it went fine. You said "fine" four times.
     엘레나: 괜찮았다며. "괜찮았어"를 네 번이나 했잖아.
 
-084. ZOE: It went fine, and the results don't come until March, but there was a reading passage about a man who was wrongly convicted in the 1930s, and I knew all the words, even "exculpatory."
+084. ZOE: It went fine, and the results don't come until March. But there was a reading passage about a man who was wrongly convicted in the 1930s, and I knew all the words, even "exculpatory."
     조이: 괜찮았어. 결과는 3월에 나와. 근데 1930년대에 억울하게 유죄 판결 받은 남자에 대한 독해 지문이 나왔어. 단어 다 알았어. "exculpatory"까지.
 
 085. DAN: It was on the test? The word "exculpatory," on the SHSAT? Your mother said it wasn't.
     댄: 그게 시험에 나왔어? "exculpatory"라는 단어가 SHSAT에? 엄마는 안 나온다던데.
 
-086. ZOE: No, but I would have known it if it had been, and that's the point. I was ready for the wrong test, because that's what working at the center does.
+086. ZOE: No, but I would have known it if it had been, and that's the point. I was ready for the wrong test. That's what working at the center does.
     조이: 아니. 근데 나왔어도 알았을 거야. 그게 요점이야. 엉뚱한 시험까지 준비가 돼 있었다는 거. 센터에서 일하면 그렇게 돼.
 
 087. ELENA: Is the scrapbook timeline done, all of it? You told me you had six books left in October.
@@ -281,7 +281,7 @@
 089. ALTAGRACIA: Your granddaughter works for free in the Bronx, and she's proud of it?
     알타그라시아: 손녀가 브롱크스에서 공짜로 일하는데, 그걸 자랑스러워한다고요?
 
-090. ROSE: She's our granddaughter, because she's half yours, but the proud half is mine.
+090. ROSE: She's our granddaughter. She's half yours, but the proud half is mine.
     로즈: 우리 손녀지. 반은 당신 거야. 자랑스러워하는 반은 내 거고.
 
 091. ALTAGRACIA: The proud half is Dominican, and everyone knows that.
@@ -302,64 +302,64 @@
 096. ELENA: The same kind of family as yours, Rose. Loud, proud, and always cooking for someone who isn't here.
     엘레나: 어머님 집안이랑 같은 종류요, 로즈. 시끄럽고, 자존심 세고, 늘 여기 없는 누군가를 위해 요리하는.
 
-097. ROSE: Fine, then give me the beans, but just a small spoon.
+097. ROSE: Fine, give me the beans, but just a small spoon.
     로즈: 알았어, 그럼 콩 줘. 작은 숟가락으로만.
 
-098. DAN: That's my phone, and it's Harlow, a collect call, because they let them call on holidays.
+098. DAN: That's my phone. It's Harlow, a collect call, since they let them call on holidays.
     댄: 내 전화야. 할로에서 온 수신자 부담 전화. 명절엔 전화하게 해 주거든.
 
 099. ROSE: Put it on the speaker in the middle of the table, next to his plate.
     로즈: 스피커로 해. 식탁 가운데. 그 사람 접시 옆에.
 
-100. ELI: Is that you, Dan? Happy Thanksgiving, and I can hear a lot of people, so am I interrupting a deposition?
+100. ELI: Is that you, Dan? Happy Thanksgiving. I can hear a lot of people, so am I interrupting a deposition?
     일라이: 댄이에요? 추수감사절 잘 보내요. 사람 소리가 많이 들리네요. 증언 녹취 중이에요?
 
-101. DAN: It's worse, a Greek mother and a Dominican mother. Eli, you're on speaker at my mother's table, and there's a plate here for you.
+101. DAN: It's worse: a Greek mother and a Dominican mother. Eli, you're on speaker at my mother's table, and there's a plate here for you.
     댄: 더 심해요. 그리스 엄마랑 도미니카 엄마. 일라이, 지금 우리 엄마 식탁에서 스피커로 듣고 있어요. 여기 일라이 접시도 있어요.
 
 102. ELI: There's a plate for me?
     일라이: 제 접시가 있다고요?
 
-103. ROSE: Mr. Ward, this is Rose Reardon, Dan's mother. On my island, when someone's away, we set a plate, so the sea knows they're expected, and you're expected.
-    로즈: 난 로즈 레이든, 댄 엄마예요. 우리 섬에선 누가 멀리 가 있으면 접시를 놔요. 바다가 그 사람을 기다리는 줄 알게. 당신을 기다리고 있어요.
+103. ROSE: Mr. Ward, this is Rose Reardon, Dan's mother. On my island, when someone's away, we set a plate, so the sea knows they're expected. And you're expected.
+    로즈: 난 로즈 레이든, 댄 엄마예요. 우리 섬에선 누가 멀리 가 있으면 접시를 놔요. 바다가 그 사람을 기다리는 줄 알게. 일라이를 기다리고 있어요.
 
-104. ELI: Thank you, Mrs. Reardon, and I don't know what to say.
+104. ELI: Thank you, Mrs. Reardon. I don't know what to say.
     일라이: 감사합니다, 레이든 부인. 뭐라고 해야 할지 모르겠어요.
 
 105. ROSE: Say what's on the plate. My granddaughter wrote your name. She has very good handwriting.
-    로즈: 접시에 뭐가 있는지 말해 봐요. 우리 손녀가 당신 이름을 썼어요. 글씨를 아주 잘 써요.
+    로즈: 접시에 뭐가 있는지 말해 봐요. 우리 손녀가 일라이 이름을 썼어요. 글씨를 아주 잘 써요.
 
 106. ZOE: Hi, I'm Zoe, and I did your timeline from your mom's scrapbooks, with four hundred and twelve entries, and you're entry one.
-    조이: 안녕하세요, 조이예요. 어머님 스크랩북으로 연대표 만들었어요. 항목 412개. 당신이 1번이에요.
+    조이: 안녕하세요, 조이예요. 어머님 스크랩북으로 연대표 만들었어요. 항목 412개. 일라이 씨가 1번이에요.
 
-107. ELI: Zoe, you're the one who reads everything, because June told my mother. You have a lot of people in that house, Dan.
+107. ELI: Zoe, you're the one who reads everything; June told my mother. You have a lot of people in that house, Dan.
     일라이: 조이. 뭐든 다 읽는다는 그 아이구나. 준이 우리 엄마한테 말했대요. 그 집에 사람이 많네요, 댄.
 
 108. DAN: There are too many. What did they serve you today?
     댄: 너무 많아요. 오늘 뭐 나왔어요?
 
-109. ELI: Turkey roll, which is turkey that's been pressed into the shape of a log, with instant potatoes and a cranberry thing that keeps the shape of the can. It's been sixteen years with the same can.
+109. ELI: Turkey roll, which is turkey that's been pressed into the shape of a log, with instant potatoes and a cranberry thing that keeps the shape of the can. Sixteen years, same can.
     일라이: 칠면조 롤이요. 칠면조를 통나무 모양으로 눌러 놓은 거예요. 인스턴트 감자랑, 캔 모양 그대로인 크랜베리 같은 거. 16년째 같은 캔이에요.
 
 110. ALTAGRACIA: Mijo, that's a crime.
     알타그라시아: 얘야, 그건 범죄야.
 
-111. ELI: Ma'am, I've been convicted of a lot of things I didn't do, but that one I'm not guilty of, because the kitchen is.
+111. ELI: Ma'am, I've been convicted of a lot of things I didn't do, but that one I'm not guilty of. The kitchen is.
     일라이: 부인, 저 안 한 일로 유죄 판결 많이 받았지만 그건 제 죄가 아니에요. 주방 죄죠.
 
 112. KEVIN: Eli, this is Kevin, Dan's brother, the cop in the family.
     케빈: 일라이, 케빈이에요. 댄 동생. 집안의 경찰이요.
 
-113. ELI: You're the one who sent good luck in May, and I counted it, so you were number one this year.
+113. ELI: You're the one who said good luck in May. I counted it, so you were number one this year.
     일라이: 5월에 행운을 빌어 준 분이네요. 그거 셌어요. 올해 1번이었어요.
 
-114. KEVIN: Then I'll say it again, good luck, from a cop, and that's two.
+114. KEVIN: Then I'll say it again: good luck, from a cop. That's two.
     케빈: 그럼 다시 말할게요. 행운을 빌어요. 경찰이 하는 말로. 그게 두 번째.
 
-115. ELI: It's three, because a nurse said it in July, and I'm keeping a list.
+115. ELI: It's three. A nurse said it in July, and I'm keeping a list.
     일라이: 세 번째예요. 7월에 간호사가 했거든요. 목록을 만들고 있어요.
 
-116. ELENA: Eli, this is Elena, Dan's wife, and I'm a doctor, so are you eating enough and sleeping?
+116. ELENA: Eli, this is Elena, Dan's wife. I'm a doctor, so tell me, are you eating and sleeping enough?
     엘레나: 일라이, 엘레나예요. 댄 아내. 의사예요. 잘 먹고 잘 자요?
 
 117. ELI: Since the hat, I don't sleep much. I lie on my bunk and count, not days anymore, but the people who've helped, and I'm at thirty-one.
@@ -374,16 +374,16 @@
 120. ELI: Dan, the phone's going to cut off in a minute. Holiday calls are ten minutes. Thank you for the plate. Tell your mother to eat my portion. It's a shame to waste it.
     일라이: 댄, 1분 뒤면 전화 끊겨요. 명절 통화는 10분이거든요. 접시 고마워요. 어머님께 제 몫 드시라고 전해 줘요. 버리면 아깝잖아요.
 
-121. ROSE: Nobody eats your portion, because it stays there until you come and eat it yourself, next year.
-    로즈: 아무도 네 몫 안 먹어. 네가 와서 직접 먹을 때까지 거기 그대로 있을 거야. 내년에.
+121. ROSE: Nobody eats your portion. It stays there until you come and eat it yourself, next year.
+    로즈: 아무도 일라이 몫은 안 먹어요. 직접 와서 먹을 때까지 거기 그대로 있을 거예요. 내년에.
 
-122. ELI: Next year, okay, and I'll bring the cranberry can as a souvenir.
+122. ELI: Next year, okay. I'll bring the cranberry can as a souvenir.
     일라이: 내년이요. 좋아요. 크랜베리 캔을 기념품으로 가져갈게요.
 
 123. ZOE: Grandma, you're crying.
     조이: 할머니, 울어요?
 
-124. ROSE: It's the onions, because I chopped onions this morning, and they're still in the air.
+124. ROSE: It's the onions. I chopped onions this morning, and they're still in the air.
     로즈: 양파 때문이야. 아침에 양파를 썰었거든. 아직 공기 중에 있어.
 
 125. ALTAGRACIA: There were no onions in the turkey, Rose.
@@ -404,7 +404,7 @@
 130. NAVARRO: I'm sorry to call on a holiday, Mr. Reardon. I'm at my sister's in Riverdale, where there's a lot of noise too, but I made a decision on Tuesday, and I couldn't make myself wait until Monday.
     나바로: 명절에 전화해서 죄송해요, 레이든 변호사님. 리버데일 언니네 있는데 여기도 시끄러워요. 화요일에 결정을 내렸는데 월요일까지 기다릴 수가 없더라고요.
 
-131. DAN: Go ahead, Ms. Navarro, because I'm listening to every word.
+131. DAN: Go ahead, Ms. Navarro. I'm listening to every word.
     댄: 말씀하세요, 나바로 팀장님. 한 마디도 안 놓치고 듣고 있어요.
 
 132. NAVARRO: The Conviction Integrity Unit has completed its review. The DNA, the confirmation sample, the tattoo records, DD5 number nine, the missing lineup report, Ms. Greene's testimony, and the detective's.
@@ -413,16 +413,16 @@
 133. NAVARRO: The District Attorney has signed off. The People will consent to your motion. We'll move to vacate the conviction and dismiss the indictment. We will not retry Eli Ward.
     나바로: 지방검사님이 승인하셨어요. 검찰은 변호사님 신청에 동의합니다. 유죄 판결 취소와 기소 기각을 신청하겠습니다. 일라이 워드를 재기소하지 않을 겁니다.
 
-134. DAN: Say that one more time, slowly, because I want to remember the words.
+134. DAN: Say that one more time, slowly. I want to remember the words.
     댄: 한 번만 더 말씀해 주세요. 천천히요. 그 말을 기억하고 싶어요.
 
-135. NAVARRO: We will not retry Eli Ward, and the case is over. Judge Delgado has set it down for Thursday, December second, at ten a.m., and Mr. Ward will be produced from Harlow, so if the judge signs, he walks out that day.
+135. NAVARRO: We will not retry Eli Ward, and the case is over. Judge Delgado has set it down for Thursday, December second, at ten a.m., and Mr. Ward will be produced from Harlow. If the judge signs, he walks out that day.
     나바로: 우리는 일라이 워드를 재기소하지 않습니다. 사건은 끝났어요. 델가도 판사가 12월 2일 목요일 오전 10시로 기일을 잡았어요. 워드 씨는 할로에서 출정할 거고, 판사가 서명하면 그날 걸어 나가요.
 
 136. DAN: And what's going to happen to Andre Sutton now?
-    댄: 그럼 이제 앤드레 서튼은 어떻게 돼요?
+    댄: 그럼 이제 앤드리 서턴은 어떻게 돼요?
 
-137. NAVARRO: That's a new investigation in a different file, and I can't say anything about it, and you know why. Mr. Reardon, there's one more thing, off the record.
+137. NAVARRO: That's a new investigation in a different file. I can't say anything about it, and you know why. Mr. Reardon, there's one more thing, off the record.
     나바로: 그건 새 수사예요. 다른 파일이죠. 아무것도 말씀 못 드려요. 이유는 아시잖아요. 하나 더 있어요. 비공식으로요.
 
 138. DAN: Off the record, then.
@@ -437,10 +437,10 @@
 141. NAVARRO: Happy Thanksgiving, Counselor, and give my best to Ruth.
     나바로: 추수감사절 잘 보내세요, 변호사님. 루스께 안부 전해 주세요.
 
-142. ELENA: Dan, look at your face, so tell us and say it plain.
+142. ELENA: Dan, look at your face. Tell us, and say it plain.
     엘레나: 댄, 당신 표정 좀 봐. 말해 줘. 쉽게.
 
-143. DAN: The DA is consenting, so they'll vacate the conviction and dismiss the case, and they're not going to try him again. Eli walks out on December second.
+143. DAN: The DA is consenting. They'll vacate the conviction and dismiss the case, and they're not going to try him again. Eli walks out on December second.
     댄: 검찰이 동의한대. 유죄 판결을 취소하고 사건을 기각한대. 다시 재판하지 않을 거래. 일라이는 12월 2일에 걸어 나와.
 
 144. KEVIN: Danny.
@@ -452,16 +452,16 @@
 146. DAN: That's the Mets winning the World Series, Sam.
     댄: 그건 메츠가 월드 시리즈 우승하는 거야, 샘.
 
-147. ROSE: Then call his mother now, because it's mothers first, so what are you waiting for?
+147. ROSE: Then call his mother now. It's mothers first, so what are you waiting for?
     로즈: 그럼 그 엄마한테 전화해. 지금. 엄마가 먼저야. 뭘 기다려?
 
-148. LORETTA: Is that you, Mr. Reardon? It's Thanksgiving, and I'm at Mae's eating ham, so why are you calling, and is it bad?
+148. LORETTA: Is that you, Mr. Reardon? It's Thanksgiving, and I'm at Mae's eating ham. Why are you calling? Is it bad?
     로레타: 레이든 씨예요? 추수감사절인데요. 나 메이네서 햄 먹고 있어요. 왜 전화했어요? 안 좋은 일이에요?
 
-149. DAN: It's good, Mrs. Ward, because the DA is consenting, and on December second at ten a.m., Eli's coming home. Can you tell him on Sunday at four, because I want him to hear it from you first?
+149. DAN: It's good, Mrs. Ward. The DA is consenting, and on December second at ten a.m., Eli's coming home. Can you tell him on Sunday at four? I want him to hear it from you first.
     댄: 좋은 일이에요, 워드 부인. 검찰이 동의했어요. 12월 2일 오전 10시, 일라이가 집에 와요. 일요일 4시에 직접 말해 주실래요? 부인께 먼저 듣게 하고 싶어요.
 
-150. LORETTA: It's been sixteen Thanksgivings, and on the seventeenth, a lawyer calls me at Mae's. I'm going to put the phone down now, Mr. Reardon, because I have to tell a whole room of Baptists not to clap.
+150. LORETTA: It's been sixteen Thanksgivings, and on the seventeenth, a lawyer calls me at Mae's. I'm going to put the phone down now, Mr. Reardon. I have to tell a whole room of Baptists not to clap.
     로레타: 추수감사절이 열여섯 번이었어요. 그리고 열일곱 번째에 변호사가 메이네로 전화를 하네요. 레이든 씨, 이제 전화 내려놓을게요. 침례교인들 한 방 가득한테 박수 치지 말라고 해야 하거든요.
 
 ---
