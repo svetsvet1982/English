@@ -17,11 +17,11 @@
 001. BEN: It's Monday, January third, sir, and the Speaker vote is about to start.
     벤: 1월 3일 월요일이에요, 대통령님. 하원의장 표결이 곧 시작돼요.
 
-002. DAN: Ben, I know how this ends, because I've known since the night of the election in November.
-    댄: 벤, 어떻게 끝나는지 알아요. 11월 선거 날 밤부터 알고 있었으니까요.
+002. DAN: Ben, I've known how this ends since election night in November.
+    댄: 벤, 어떻게 끝날지는 11월 선거 날 밤부터 알고 있었어요.
 
-003. AISHA: We're watching anyway, sir, the way you'd go to a funeral for a gavel.
-    아이샤: 그래도 보는 거예요, 대통령님. 의사봉 장례식에 가듯이요.
+003. AISHA: We're watching anyway, sir. Think of it as a funeral for our gavel.
+    아이샤: 그래도 봐야죠, 대통령님. 우리 의사봉 장례식이라고 생각하세요.
 
 004. JUNE: Okay, so here's the headline: "Mabry Takes the Gavel as Divided Government Begins." I wrote it back in November, and now I'm just changing the date.
     준: 자, 헤드라인은 이거예요. "마브리, 의사봉을 잡다 — 분열 정부 시작." 11월에 써 놨고, 지금은 날짜만 바꾸는 거예요.
@@ -41,10 +41,10 @@
 009. DAN: Ben, that's the most hopeful thing you've said since 2029.
     댄: 벤, 2029년 이후로 한 말 중에 제일 희망적인 말이네요.
 
-010. BEN: I've been saving it, sir. Look over there, because the clerk has started reading the names.
-    벤: 아껴 두고 있었어요, 대통령님. 저기 보세요, 서기가 이름을 읽기 시작했어요.
+010. BEN: I've been saving it, sir. Look, the clerk has started calling the names.
+    벤: 아껴 두고 있었어요, 대통령님. 보세요, 서기가 이름을 부르기 시작했어요.
 
-011. AISHA: It's two hundred twenty-three for Mabry and two hundred twelve for Vance. Not one vote was lost on either side, which is what discipline looks like.
+011. AISHA: It's two hundred twenty-three for Mabry and two hundred twelve for Vance. Nobody crossed over on either side, and that's what discipline looks like.
     아이샤: 마브리 223표, 밴스 212표예요. 양쪽 다 한 표도 이탈하지 않았어요. 저게 규율이라는 거예요.
 
 012. JUNE: Look, Vance is handing him the gavel herself.
@@ -59,8 +59,8 @@
 015. LEILA: Before we cry about the gavel, can we talk about the money? The government runs out of money again on February eighteenth.
     레일라: 의사봉 때문에 울기 전에 돈 얘기 좀 할까요? 2월 18일에 정부 돈이 또 떨어져요.
 
-016. BEN: It's the lame-duck CR, sir, which the old Congress passed in December as a short one. It buys us seven weeks, and after that it's Mabry's House or nothing.
-    벤: 레임덕 CR이에요, 대통령님. 12월에 이전 의회가 짧게 통과시킨 거죠. 7주를 벌어 줬고, 그다음엔 마브리의 하원이 정하거나 아무것도 안 되거나예요.
+016. BEN: It's the lame-duck CR, sir, the short-term funding bill the old Congress passed in December. It buys us seven weeks, and after that it's Mabry's House or nothing.
+    벤: 레임덕 CR이에요, 대통령님. 이전 의회가 12월에 통과시킨 단기 예산안이죠. 7주를 벌어 줬고, 그다음엔 마브리의 하원이 정하거나 아무것도 안 되거나예요.
 
 017. DAN: Then I need to sit down with him. When does he want to meet?
     댄: 그럼 그분이랑 앉아야겠네요. 언제 만나고 싶대요?
@@ -71,16 +71,16 @@
 019. DAN: Why wouldn't he want the Oval, when everybody who walks in here wants the Oval?
     댄: 왜 오벌을 싫어하죠? 여기 들어오는 사람은 다 오벌을 원하잖아요.
 
-020. AISHA: That's exactly why, sir, because he says the Oval is a stage and he wants a table. He asked for the small dining room, the one with the bad painting.
+020. AISHA: That's exactly why, sir. He says the Oval is a stage, and he wants a table. He asked for the small dining room, the one with the bad painting.
     아이샤: 바로 그래서래요, 대통령님. 오벌은 무대고 자기는 탁자를 원한대요. 작은 식당을 요청했어요, 그림 별로인 방이요.
 
-021. DAN: The painting's not bad, because it's a boat, and it's just a very sad boat.
+021. DAN: The painting's not bad. It's a boat, just a very sad one.
     댄: 그림이 나쁜 게 아니에요. 배 그림인데, 그냥 아주 슬픈 배일 뿐이에요.
 
 022. MARTY: Danny, I came in here with a sandwich and a problem.
     마티: 대니, 샌드위치 하나랑 문제 하나 들고 왔어.
 
-023. DAN: Sit down, Marty, and tell me the problem. Did the pickle fail to pass security?
+023. DAN: Sit down, Marty, and tell me the problem. Did the pickle get stopped at security?
     댄: 앉아요, 마티. 문제가 뭔지 말해 봐요. 피클이 보안 검색에 걸렸어요?
 
 024. MARTY: The pickle is fine. The problem is this form Ben gave me, which is forty-one pages long and wants to know every job I've had since 1974.
@@ -107,7 +107,7 @@
 031. AISHA: Marty, somebody will read it. Somebody always does.
     아이샤: 마티, 누군가 읽을 거예요. 늘 누군가 읽어요.
 
-032. MARTY: Let them read it, because I'm eighty-two and I've got nothing left to hide except my cholesterol.
+032. MARTY: Let them. I'm eighty-two, and I've got nothing left to hide except my cholesterol.
     마티: 읽으라지. 난 여든둘이고 콜레스테롤 말고는 숨길 게 없어.
 
 033. DAN: Write it down, Marty, all of it. If you write it down, somebody has to honor it.
@@ -119,8 +119,8 @@
 035. HANK: Welcome to the Mansfield Room on a Thursday night, Danny. You came, and Hal bet me twenty dollars you'd send a letter instead.
     행크: 목요일 밤 맨스필드 룸에 온 걸 환영해, 대니. 네가 왔네. 할이 네가 편지만 보낼 거라고 나한테 20달러 걸었거든.
 
-036. DAN: Then Hal owes you twenty dollars, so tell me how the room is tonight.
-    댄: 그럼 할이 너한테 20달러 빚졌네. 오늘 분위기는 어때?
+036. DAN: Then Hal owes you twenty bucks. So tell me, how's the room tonight?
+    댄: 그럼 할이 너한테 20달러 빚졌네. 그래, 오늘 분위기는 어때?
 
 037. HANK: We've got ninety senators, twelve former senators, and two widows of senators who still scare everybody, plus Wendell, who's pretending he isn't crying.
     행크: 상원의원 아흔 명, 전직 상원의원 열두 명, 아직도 다들 무서워하는 상원의원 미망인 두 분이 있어. 그리고 안 우는 척하는 웬델도 있고.
@@ -134,7 +134,7 @@
 040. DAN: It was five months late, but you told me that counted as on time in Montana.
     댄: 다섯 달 늦었지만, 몬태나에선 그게 제시간이라며.
 
-041. HANK: In Montana, that's early. Here comes Hal, and look at him, because he's counting the chairs.
+041. HANK: In Montana, that's early. Here comes Hal, and look at him counting the chairs.
     행크: 몬태나에선 이른 거야. 할 온다. 저것 좀 봐, 의자 세고 있어.
 
 042. PRESCOTT: Mr. President, there are ninety-four chairs and ninety-three people, which means somebody didn't come, and I'll find out who by morning.
@@ -143,7 +143,7 @@
 043. DAN: Leader Prescott, you've served twenty-four years, and you're still counting on your last night.
     댄: 프레스콧 원내대표님, 24년을 일하셨는데 마지막 밤에도 세고 계시네요.
 
-044. PRESCOTT: I'm not "Leader" anymore, because as of noon Monday I'm just Hal from the third floor, and Lionel has the job now. Lionel, come here and meet your problem.
+044. PRESCOTT: I'm not "Leader" anymore. As of noon Monday I'm just Hal from the third floor, and Lionel has the job now. Lionel, come here and meet your problem.
     프레스콧: 이제 "원내대표" 아니에요. 월요일 정오부로 그냥 3층의 할이고, 이제 라이어널이 그 자리예요. 라이어널, 이리 와서 당신 골칫거리랑 인사해요.
 
 045. ASHBY: Mr. President, I'm Lionel Ashby, and after running the treaty hearings I now run the floor. It's fifty to fifty with the Vice President breaking ties, which Hal says isn't a majority but a mood.
@@ -158,7 +158,7 @@
 048. PRESCOTT: You owe me something tonight, Mr. President, and I haven't forgotten.
     프레스콧: 오늘 밤 저한테 빚진 게 있어요, 대통령님. 전 안 잊었어요.
 
-049. DAN: You asked for one true sentence about you, not a paragraph, and I remember.
+049. DAN: You asked for one true sentence about you, not a paragraph. I remember.
     댄: 원내대표님에 관한 진실한 문장 하나, 문단 말고요. 기억하고 있어요.
 
 050. PRESCOTT: Good. Everybody else tonight is giving long, warm, mostly false paragraphs, and I want one sentence I can take home to my wife.
@@ -170,10 +170,10 @@
 052. DAN: Hal Prescott is the only man in Washington who always told me the price before he sold me anything, and he never once lied to me about the count.
     댄: 할 프레스콧은 워싱턴에서 무언가를 팔기 전에 늘 값을 먼저 말해 준 유일한 사람이고, 표 계산에 대해선 단 한 번도 저한테 거짓말을 하지 않았습니다.
 
-053. HANK: That was one sentence, because I counted the periods and there's only one.
+053. HANK: That was one sentence. I counted the periods, and there's only one.
     행크: 한 문장이었어. 마침표를 셌는데 하나밖에 없어.
 
-054. PRESCOTT: Thank you, because that one I would sign.
+054. PRESCOTT: Thank you. That one I would sign.
     프레스콧: 감사합니다. 그 문장엔 서명하겠어요.
 
 055. DORN: For the record, he lied to me constantly.
@@ -185,10 +185,10 @@
 057. DAN: I thought nothing in this building was free, Hal.
     댄: 이 건물엔 공짜가 없는 줄 알았어요, 할.
 
-058. PRESCOTT: It isn't, but I'm retiring, so I'm not really in the building anymore. You're meeting Carl Mabry on Tuesday, which everyone knows, so here's what you need to know.
-    프레스콧: 없죠. 하지만 전 은퇴하니까 이제 건물 안에 있는 게 아니에요. 화요일에 칼 마브리를 만나시는 건 다들 알아요. 그러니 아셔야 할 걸 말씀드릴게요.
+058. PRESCOTT: It isn't, but I'm retiring, so I'm barely in the building anymore. Everybody knows you're meeting Carl Mabry on Tuesday, so here's what nobody's telling you.
+    프레스콧: 없죠. 하지만 전 은퇴하니 이제 이 건물 사람이라고 하기도 뭐해요. 화요일에 칼 마브리를 만나시는 건 다들 알아요. 그러니 아무도 말 안 해 주는 걸 말씀드리죠.
 
-059. DAN: Go ahead, because I'm listening, and my wife says I'm getting better at it.
+059. DAN: Go ahead. I'm listening, and my wife says I'm getting better at it.
     댄: 말씀하세요, 듣고 있어요. 아내 말로는 제가 점점 나아지고 있대요.
 
 060. PRESCOTT: Carl has a rule that he won't bring any bill to the floor unless most of his own members support it. That means most of his side, not most of the House.
@@ -224,8 +224,8 @@
 070. MABRY: Mr. President, I'm Carl Mabry, and I promise you nobody saw me come in.
     마브리: 대통령님, 칼 마브리입니다. 아무도 저 들어오는 거 못 봤어요, 약속해요.
 
-071. DAN: Congratulations, Mr. Speaker, and please sit down. That's the sad boat over there, so don't look at it too long.
-    댄: 축하드려요, 의장님, 앉으세요. 저게 그 슬픈 배인데, 너무 오래 보진 마세요.
+071. DAN: Congratulations, Mr. Speaker, and please sit down. That's the sad boat over there. Don't look at it too long.
+    댄: 축하드려요, 의장님, 앉으세요. 저게 그 슬픈 배예요. 너무 오래 보진 마세요.
 
 072. MABRY: I like it. It reminds me of the House.
     마브리: 전 좋은데요. 하원 생각이 나요.
@@ -233,7 +233,7 @@
 073. DAN: You brought a binder. Of course you did.
     댄: 바인더를 가져오셨네요. 당연히 그러셨겠죠.
 
-074. MABRY: I read everything, sir, which is my one bad habit. Let's not waste the coffee, which is terrible, and thank you for that.
+074. MABRY: I read everything, sir. It's my one bad habit. Let's not waste the coffee, which is terrible, and thank you for that.
     마브리: 전 뭐든 다 읽어요, 대통령님. 제 유일한 나쁜 버릇이죠. 커피 낭비하지 맙시다. 끔찍하네요, 고마워요.
 
 075. DAN: Then let me say it plain. We have two years. You can block everything I want while I veto everything you want, or we can find one big thing.
@@ -248,8 +248,8 @@
 078. MABRY: It means each side gives up something it really cares about, in the same bill, on the same day. So nobody can take the gift and run.
     마브리: 양쪽이 정말 아끼는 걸 하나씩 내주는 거예요. 같은 법안에서, 같은 날에요. 그래야 아무도 선물만 받고 도망을 못 가죠.
 
-079. DAN: I have an idea that my father used to try before a union meeting, and it uses index cards.
-    댄: 아버지가 노조 회의 전에 쓰시던 방법이 하나 있어요. 색인 카드를 쓰는 거예요.
+079. DAN: My father used to do something before union meetings, and it involves index cards.
+    댄: 아버지가 노조 회의 전에 쓰시던 방법이 하나 있어요. 메모 카드를 쓰는 거예요.
 
 080. MABRY: Cards, like on a game show?
     마브리: 카드요? 퀴즈쇼처럼요?
@@ -269,13 +269,13 @@
 085. DAN: Here's one from a bank in Queens, and I promise it doesn't mean anything.
     댄: 여기요, 퀸즈에 있는 은행 펜이에요. 아무 의미 없는 거예요, 약속해요.
 
-086. MABRY: I'm done, so you go first, sir, because you're the host, and in Indiana the host goes first.
+086. MABRY: I'm done. You go first, sir. You're the host, and in Indiana the host goes first.
     마브리: 다 썼어요. 대통령님 먼저 하세요. 주인이시잖아요. 인디애나에선 주인이 먼저 해요.
 
 087. DAN: What I need is a way for the people who are already here to stop hiding. There are millions of them working, paying taxes, and raising kids with no papers.
     댄: 제가 필요한 건 이미 여기 사는 사람들이 숨지 않아도 되는 길이에요. 서류 없이 일하고, 세금 내고, 아이 키우는 사람이 수백만 명이에요.
 
-088. MABRY: That's what I thought you'd write, so what can you never give?
+088. MABRY: That's what I thought you'd write. And what can you never give?
     마브리: 그렇게 쓰실 줄 알았어요. 그럼 절대 줄 수 없는 건요?
 
 089. DAN: I can never give more private detention, meaning no new beds in for-profit centers. I spent my whole career fighting one company that ran those places.
@@ -284,11 +284,11 @@
 090. MABRY: You mean Castellan. I sat in on your hearing in 2031, in the third row, and you were very rude to a CEO, which I enjoyed.
     마브리: 캐스텔런 말이죠. 2031년에 청문회를 셋째 줄에서 지켜봤어요. CEO한테 아주 무례하시던데, 전 재밌게 봤어요.
 
-091. DAN: Now it's your turn, Mr. Speaker, so tell me what you need.
+091. DAN: Now it's your turn, Mr. Speaker. Tell me what you need.
     댄: 이제 의장님 차례예요. 뭐가 필요하신지 말씀해 보세요.
 
 092. MABRY: I need the border, with real money for officers, judges, and technology at the ports of entry. My members have promised it for ten years and never delivered. They need to bring something home.
-    마브리: 국경이요. 요원, 판사, 입국 항구 기술에 진짜 돈이 들어가야 해요. 우리 의원들이 10년 동안 약속만 하고 못 지켰어요. 뭔가 집에 가져가야 해요.
+    마브리: 국경이요. 요원, 판사, 입국항 장비에 진짜 돈이 들어가야 해요. 우리 의원들이 10년 동안 약속만 하고 못 지켰어요. 뭔가 들고 지역구에 가야 해요.
 
 093. DAN: You wrote judges on your card? I really didn't expect that from you.
     댄: 카드에 판사를 쓰셨어요? 정말 의장님한테서 그건 예상 못 했네요.
@@ -302,20 +302,20 @@
 096. MABRY: Amnesty, that word. If my members go home and someone says "amnesty," they lose. Citizenship tomorrow for everybody is a deal-breaker, which means the deal dies right there.
     마브리: 사면이요, 그 단어요. 우리 의원들이 지역구에 갔는데 누가 "사면"이라고 하면 지는 거예요. 모두에게 내일 당장 시민권은 협상 결렬 사유예요. 그 자리에서 협상이 죽는다는 뜻이죠.
 
-097. DAN: I didn't write "tomorrow," and I didn't write "everybody," because what I wrote was "a way to stop hiding."
+097. DAN: I didn't write "tomorrow," and I didn't write "everybody." What I wrote was "a way to stop hiding."
     댄: 전 "내일"이라고 안 썼고 "모두"라고도 안 썼어요. 제가 쓴 건 "숨지 않아도 되는 길"이에요.
 
-098. MABRY: I noticed, because you're a lawyer and you chose your words carefully. So did I, which is why I wrote "amnesty" and not "legal status."
+098. MABRY: I noticed. You're a lawyer, and you chose your words carefully. So did I, which is why I wrote "amnesty" and not "legal status."
     마브리: 알아챘어요. 변호사시니까 단어를 신중하게 고르셨죠. 저도 그랬어요. 그래서 "법적 지위"가 아니라 "사면"이라고 쓴 거예요.
 
 099. DAN: Then there's a space between your card and mine, and that's where the bill lives.
     댄: 그럼 의장님 카드랑 제 카드 사이에 공간이 있네요. 법안은 거기서 사는 거예요.
 
-100. MABRY: Maybe, although it's a narrow one, and I want to tell you something about my district, sir.
-    마브리: 그럴지도요, 좁긴 하지만요. 제 지역구에 대해 말씀드리고 싶은 게 있어요, 대통령님.
+100. MABRY: Maybe, although it's a narrow one. Now I want to tell you something about my district, sir.
+    마브리: 그럴지도요, 좁긴 하지만요. 이제 제 지역구에 대해 말씀드리고 싶은 게 있어요, 대통령님.
 
 101. DAN: Everything tonight is off the record except the coffee, because I'm telling everybody about the coffee.
-    댄: 오늘 밤은 전부 비공개예요, 커피만 빼고요. 커피 얘긴 다들한테 할 거예요.
+    댄: 오늘 밤은 전부 비공개예요, 커피만 빼고요. 커피 얘긴 여기저기 다 할 거니까요.
 
 102. MABRY: Southern Indiana has hogs, corn, and a few big dairies, and the dairies can't find workers. The ones they find are mostly from Mexico and Guatemala, and half of them have no papers.
     마브리: 남부 인디애나엔 돼지, 옥수수, 큰 낙농장 몇 곳이 있어요. 낙농장들은 일손을 못 구해요. 구한 사람들은 대부분 멕시코랑 과테말라 출신이고, 절반은 서류가 없어요.
@@ -323,14 +323,14 @@
 103. DAN: And the farmers who vote for you need those workers.
     댄: 그리고 의장님을 찍는 농부들한텐 그 일꾼들이 필요하고요.
 
-104. MABRY: Every farmer in my district has called me about it quietly. None of them will say it on television, because they only say it in the church parking lot.
+104. MABRY: Every farmer in my district has called me about it quietly. None of them will say it on television. They only say it in the church parking lot.
     마브리: 제 지역구 농부들은 전부 조용히 전화했어요. 하지만 아무도 텔레비전에선 말 안 해요. 교회 주차장에서만 말하죠.
 
 105. DAN: I tried to fix that in 2034 with a dairy visa, but Section 7 said the workers could never become citizens. When I tried to take it out, I lost forty-six to fifty-four.
     댄: 2034년에 낙농 비자로 그걸 고치려고 했어요. 그런데 7조에 일꾼들은 절대 시민이 될 수 없다고 돼 있었죠. 그걸 빼려다가 46 대 54로 졌어요.
 
-106. MABRY: I remember, because I voted against it too.
-    마브리: 기억해요. 저도 반대표를 던졌거든요.
+106. MABRY: I remember. I was against it in the House, too.
+    마브리: 기억해요. 저도 하원에서 반대했으니까요.
 
 107. DAN: You did it because of the rule, the majority of the majority.
     댄: 그 규칙 때문이었죠, 다수당의 다수.
@@ -341,8 +341,8 @@
 109. DAN: Then help me write a bill that a hundred and twelve of your members can vote for. It also has to be one I can still look my side in the eye about.
     댄: 그럼 의장님 쪽 백열두 명이 찬성할 수 있는 법안을 같이 써 주세요. 저도 우리 쪽 눈을 똑바로 볼 수 있는 법안이어야 하고요.
 
-110. MABRY: That's two different bills, Mr. President, and that's the problem with you, because you always want the same bill to be two things.
-    마브리: 그건 서로 다른 법안 두 개예요, 대통령님. 그게 대통령님 문제예요. 늘 법안 하나가 두 가지이길 바라시잖아요.
+110. MABRY: That's two different bills, Mr. President. That's always been your problem: you want the same bill to be two things.
+    마브리: 그건 서로 다른 법안 두 개예요, 대통령님. 그게 늘 대통령님 문제예요. 법안 하나가 두 가지이길 바라시잖아요.
 
 111. DAN: Two things can be true, although a friend of mine hates that sentence.
     댄: 두 가지가 다 사실일 수 있어요. 제 친구 하나는 그 말을 싫어하지만요.
@@ -350,7 +350,7 @@
 112. MABRY: That would be Hal, who told me he hates it because it's usually right. Here's my offer, and it's small, so don't be disappointed.
     마브리: 할이겠죠. 대개 맞는 말이라서 싫다고 하더라고요. 제 제안은 이거예요. 작은 거니까 실망하지 마세요.
 
-113. DAN: I've been disappointed by bigger offers than yours, so go ahead.
+113. DAN: I've been disappointed by bigger offers than yours. Go ahead.
     댄: 더 큰 제안에도 실망해 봤어요. 말씀하세요.
 
 114. MABRY: Send me Isabel Torres, who was governor of a border state and knows it better than both of us. I'll send someone from my side who hates this idea, a man from Texas.
@@ -362,14 +362,14 @@
 116. MABRY: Because if he can agree on one page with her, I can get a hundred and twelve. If he can't, we save two years and a lot of bad coffee.
     마브리: 그 사람이 부통령이랑 한 쪽짜리라도 합의할 수 있으면, 제가 112명을 데려올 수 있으니까요. 못 하면 2년이랑 맛없는 커피를 많이 아끼는 거고요.
 
-117. DAN: So both things have to fit on the same single page.
+117. DAN: So both things have to fit on one page.
     댄: 그러니까 두 가지가 한 쪽에 같이 들어가야 한다는 거네요.
 
-118. MABRY: They have to be on the same page. And sir, the budget too, because February eighteenth is coming and I don't want to walk anywhere at midnight again.
+118. MABRY: They have to be on the same page. And sir, the budget too. February eighteenth is coming, and I don't want to walk anywhere at midnight again.
     마브리: 같은 쪽에 있어야죠. 그리고 대통령님, 예산도요. 2월 18일이 다가오는데 또 자정에 어디로 걸어가고 싶진 않아요.
 
-119. DAN: Agreed, and that's one thing we can agree on tonight. Should I write it on a card?
-    댄: 동의해요. 오늘 밤 합의할 수 있는 게 하나는 있네요. 카드에 적을까요?
+119. DAN: Agreed. So there's one thing we can settle tonight. Should I write it on a card?
+    댄: 동의해요. 그럼 오늘 밤 합의할 게 하나는 있네요. 카드에 적을까요?
 
 120. MABRY: No, we'll use a handshake with no photo. Ruffin, could you take the cards and put them in the fire, please?
     마브리: 아뇨, 사진 없이 악수로 하죠. 러핀, 카드 가져다가 불에 넣어 주시겠어요?
@@ -377,8 +377,8 @@
 121. RUFFIN: Yes, Mr. Speaker, all four cards. I didn't read them, and I'm burning them face down.
     러핀: 네, 의장님, 네 장 전부요. 안 읽었고, 뒤집은 채로 태우겠습니다.
 
-122. MABRY: One more thing, Mr. President. Your mother asked you a question in December that was on the news: "Two more years, or four?"
-    마브리: 하나 더요, 대통령님. 12월에 어머님이 뉴스에 나온 질문을 하셨죠. "2년 더냐, 4년이냐?"
+122. MABRY: One more thing, Mr. President. In December your mother asked you a question, and it made the news: "Two more years, or four?"
+    마브리: 하나 더요, 대통령님. 12월에 어머님이 질문을 하셨고 뉴스에도 나왔죠. "2년 더냐, 4년이냐?"
 
 123. DAN: She did, and everybody in America heard it while I complained about the coffee.
     댄: 하셨죠. 제가 커피 불평하는 동안 온 미국이 들었어요.
@@ -389,13 +389,13 @@
 125. DAN: And meanwhile three million people keep waiting.
     댄: 그동안 3백만 명은 계속 기다리고요.
 
-126. MABRY: Yes, two things can be true, and now I hate it too. Good night, sir, and I'll go out past the man with the light.
-    마브리: 네, 두 가지가 다 사실일 수 있죠. 이제 저도 그 말이 싫네요. 안녕히 주무세요, 대통령님. 불 든 분 옆으로 나갈게요.
+126. MABRY: Yes, two things can be true, and now I hate it too. Good night, sir. I'll go out past the man fixing the light bulb.
+    마브리: 네, 두 가지가 다 사실일 수 있죠. 이제 저도 그 말이 싫네요. 안녕히 주무세요, 대통령님. 전구 고치는 분 옆으로 나갈게요.
 
-127. ELENA: Cold eggs. It went well or very badly.
+127. ELENA: Cold eggs. Either it went well or it went very badly.
     엘레나: 달걀이 식었네. 잘됐거나 아주 망했거나.
 
-128. DAN: It was both, because he said no to almost everything and then said yes to one page.
+128. DAN: Both. He said no to almost everything, and then he said yes to one page.
     댄: 둘 다야. 거의 다 안 된다고 하더니, 한 쪽에는 된다고 했어.
 
 129. ELENA: One page from a man who reads everything is a lot.
@@ -413,13 +413,13 @@
 133. ELENA: Your phone. It's Gus's fax number.
     엘레나: 전화 왔어. 거스네 팩스 번호야.
 
-134. DAN: Ma, it's eleven at night, so is everything okay, and why are you at the diner?
+134. DAN: Ma, it's eleven at night. Is everything okay? Why are you at the diner?
     댄: 엄마, 밤 열한 시인데 무슨 일 있어? 왜 다이너에 있어?
 
-135. ROSE: Everything is fine, because Gus is closing and I'm helping him count the pie. I saw the new Speaker on TV this week, the one with the gavel.
+135. ROSE: Everything's fine. Gus is closing up, and I'm helping him count the pies. I saw the new Speaker on TV this week, the one with the gavel.
     로즈: 아무 일 없어. 거스가 문 닫는 중이라 파이 세는 거 도와주고 있어. 이번 주에 텔레비전에서 새 의장 봤다, 의사봉 든 사람.
 
-136. DAN: That's Carl Mabry, Ma, and I just had dinner with him, although really it was just terrible coffee.
+136. DAN: That's Carl Mabry, Ma. I just had dinner with him, except it was really just terrible coffee.
     댄: 칼 마브리야, 엄마. 방금 같이 저녁 먹었어. 사실은 끔찍한 커피만 마셨지만.
 
 137. ROSE: He has a good face. Did you fight?
@@ -432,7 +432,7 @@
     로즈: 대니, 12월에 너 대답 안 했다.
 
 140. DAN: I know, Ma, and everybody keeps reminding me, even the Speaker of the House.
-    댄: 알아, 엄마. 다들 계속 상기시켜 줘. 하원의장까지도.
+    댄: 알아, 엄마. 다들 계속 그 얘기야. 하원의장까지.
 
 141. ROSE: Good, then I don't have to, and I'm not asking again. I'm just telling you I'm still waiting, like the porch light.
     로즈: 잘됐네, 그럼 난 안 해도 되겠다. 다시 묻진 않을게. 그냥 아직 기다리고 있다고 말하는 거야, 현관 불처럼.
@@ -440,20 +440,20 @@
 142. DAN: Same time, same light. I'll tell you first, Ma, before Aisha and before anybody else.
     댄: 같은 시간, 같은 불. 엄마한테 제일 먼저 말할게. 아이샤보다도, 누구보다도 먼저.
 
-143. ROSE: Tell me before Gus, because he's listening right now. Go to bed.
+143. ROSE: Tell me before Gus, too. He's listening right now. Go to bed.
     로즈: 거스보다도 먼저 해. 지금 듣고 있거든. 가서 자.
 
 144. ELENA: What did she say? Your face did something just now.
-    엘레나: 어머님이 뭐라셔? 방금 네 얼굴이 뭔가 변했어.
+    엘레나: 어머님이 뭐라셔? 방금 당신 얼굴이 뭔가 변했어.
 
 145. DAN: She said she's not asking and she's just waiting like the porch light, which is worse than asking.
     댄: 안 묻겠대. 현관 불처럼 그냥 기다린대. 묻는 것보다 더 무섭지.
 
-146. ELENA: Much worse. So, two more years or four? I'm allowed to ask, because I'm your wife.
-    엘레나: 훨씬 무섭지. 그래서, 2년 더야 4년이야? 난 물어봐도 돼. 네 아내니까.
+146. ELENA: Much worse. So, two more years or four? I'm your wife, so I'm allowed to ask.
+    엘레나: 훨씬 무섭지. 그래서, 2년 더야 4년이야? 난 당신 아내니까 물어봐도 돼.
 
-147. DAN: Ask me again after the one page. If a man from Texas and Isabel can agree on one page, maybe four years is worth something.
-    댄: 그 한 쪽 다음에 다시 물어봐. 텍사스 사람이랑 이사벨이 한 쪽에 합의할 수 있으면, 4년이 뭔가 의미가 있을지도 몰라.
+147. DAN: Ask me again after the one page. If Isabel and a man from Texas can agree on one page, maybe four years is worth something.
+    댄: 그 한 쪽 다음에 다시 물어봐. 이사벨이랑 텍사스 사람이 한 쪽에 합의할 수 있으면, 4년이 뭔가 의미가 있을지도 몰라.
 
 148. ELENA: And what happens if they can't?
     엘레나: 그런데 둘이 합의 못 하면?
@@ -478,7 +478,7 @@
 - **the majority of the majority** — 다수당의 다수(자기 당 과반이 지지해야 법안을 올리는 관행) / (060–063, 107)
 - **a grand bargain** — 대타협 / (076–078)
 - **a deal-breaker** — 협상 결렬 사유 / (096)
-- **off the record** — 비공개로, 기록에 남기지 않고 / (083, 100–101, 124)
+- **off the record** — 비공개로, 기록에 남기지 않고 / (083, 101, 124)
 - **a waiting room** — 대기실(끝없이 기다리는 제도에 대한 비유) / (094)
 - **Two things can be true.** — 두 가지가 다 사실일 수 있다 / (111, 126)
 - **Same time, same light.** — 같은 시간, 같은 불 / (142)
