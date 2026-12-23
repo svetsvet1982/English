@@ -272,8 +272,8 @@
 086. ELENA: Sam, not tonight, okay?
     엘레나: 샘, 오늘 밤은 그러지 마, 응?
 
-087. GUS: Counselor, I brought food. I closed the diner at eight, for the first time since my father's funeral. It's spanakopita, rice pudding, and coffee you'll complain about.
-    거스: 변호사님, 음식 가져왔어. 다이너 여덟 시에 닫았어. 우리 아버지 장례식 이후 처음이야. 스파나코피타, 라이스 푸딩, 그리고 자네가 투덜댈 커피.
+087. GUS: Counselor, I brought food. I closed the diner at eight, for the first time since your father's funeral. It's spanakopita, rice pudding, and coffee you'll complain about.
+    거스: 변호사님, 음식 가져왔어. 다이너 여덟 시에 닫았어. 자네 아버지 장례식 이후 처음이야. 스파나코피타, 라이스 푸딩, 그리고 자네가 투덜댈 커피.
 
 088. DAN: Gus, you closed the Athena?
     댄: 거스, 아테나를 닫았어요?

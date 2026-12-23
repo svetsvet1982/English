@@ -68,8 +68,8 @@
 018. NIKOS: Rose told me to keep it short. As she put it, "Nikos, people have dinner."
     니코스: 로즈가 짧게 하라고 했어요. "니코스, 사람들 저녁 먹어야 해요"라고요.
 
-019. GUS: Mr. President, I'm sorry. I closed for the fifth time in sixty years, and the sign says "Closed. Rose." Everybody knows what it means.
-    거스: 대통령님, 유감이야. 60년 만에 다섯 번째로 문 닫았어. 팻말엔 "휴업. 로즈."라고 썼어. 다들 무슨 뜻인지 알아.
+019. GUS: Mr. President, I'm sorry. I closed for the eleventh time in seventy years, and the sign says "Closed. Rose." Everybody knows what it means.
+    거스: 대통령님, 유감이야. 70년 만에 열한 번째로 문 닫았어. 팻말엔 "휴업. 로즈."라고 썼어. 다들 무슨 뜻인지 알아.
 
 020. DAN: Gus, thank you for closing the diner for her.
     댄: 거스, 엄마를 위해 다이너 닫아 줘서 고마워.

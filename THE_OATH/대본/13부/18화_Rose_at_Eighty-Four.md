@@ -221,8 +221,8 @@
 069. GUS: I'm standing right here, Rose, with the coffee pot, listening.
     거스: 나 바로 여기 서 있어, 로즈. 커피 주전자 들고 듣고 있다고.
 
-070. ROSE: I know. That's why I said it, Gus, after sixty years of practice.
-    로즈: 알아. 그래서 말한 거야, 거스. 60년 연습했잖아.
+070. ROSE: I know. That's why I said it, Gus, after almost seventy years of practice.
+    로즈: 알아. 그래서 말한 거야, 거스. 70년 가까이 연습했잖아.
 
 071. HALMEONI: Dongsaeng, nae-ga gidarilteni Jeonju-e honja wa, honja-seo kkok wa-ya dwae.
     할머니: 동생, 내가 기다릴 테니 전주에 혼자 와. 꼭 혼자서 와야 돼.

@@ -209,8 +209,8 @@
 065. WHITFIELD: It's four p.m. in Astoria, sir, and Mr. Goldstein is inside the diner in booth three. Gus put a sign on the door that says, "Closed for a Private Matter."
     휘트필드: 오후 4시, 애스토리아입니다, 대통령님. 골드스타인 씨는 다이너 안 3번 부스에 있습니다. 거스가 문에 "개인 사정으로 휴업"이라고 써 붙였어요.
 
-066. DAN: Gus has closed twice in sixty years, and both times it was for us.
-    댄: 거스는 60년 동안 두 번 문을 닫았어요. 두 번 다 우리 때문이었죠.
+066. DAN: Gus almost never closes, and when he does, it's usually for us.
+    댄: 거스는 문을 거의 안 닫아요. 닫으면 대개 우리 때문이죠.
 
 067. GUS: Come in. He's been in booth three since noon, reading the report.
     거스: 들어와요. 정오부터 3번 부스에서 보고서를 읽고 있어요.

@@ -176,8 +176,8 @@
 054. ROSE: I hear it. The lemon makes a sound on hot potatoes. Your grandfather never heard it once in forty years, and he said I was making it up, but I wasn't.
     로즈: 소리가 들려. 레몬이 뜨거운 감자에 닿으면 소리가 나거든. 네 할아버지는 40년 동안 한 번도 못 듣고 내가 지어낸다고 했지만, 아니었어.
 
-055. GUS: Rose, I brought the coffee from the diner in the big 1971 urn. I closed for two hours, which makes it the fourth time in sixty years.
-    거스: 로즈, 다이너에서 1971년 큰 커피 통으로 커피 가져왔어. 두 시간 닫았으니 60년 만에 네 번째야.
+055. GUS: Rose, I brought the coffee from the diner in the big 1971 urn. I closed for two hours, which makes it the tenth time in seventy years.
+    거스: 로즈, 다이너에서 1971년 큰 커피 통으로 커피 가져왔어. 두 시간 닫았으니 70년 만에 열 번째야.
 
 056. ROSE: Gus, two hours doesn't count. You closed for ten days last year.
     로즈: 거스, 두 시간은 안 쳐. 작년엔 열흘 닫았잖아.

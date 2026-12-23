@@ -206,8 +206,8 @@
 064. OCAMPO: Sir, it's only for forty minutes during the senator's drop-by. We clear the location, he has breakfast, and we leave.
     오캄포: 사장님, 의원님 잠깐 방문하시는 40분 동안만입니다. 장소를 비우고, 의원님 아침 드시고, 떠납니다.
 
-065. GUS: I've closed this diner twice in forty-four years, once for my wedding in 1992 and once for John Reardon's funeral. Both times it was for somebody I loved, and you're not on the list.
-    거스: 44년 동안 이 다이너 두 번 닫았어. 한 번은 1992년 내 결혼식, 한 번은 존 레이든 장례식. 둘 다 사랑하는 사람 때문이었고, 당신은 그 명단에 없어.
+065. GUS: I've run this diner for forty-four years, since my father gave me the keys in 1992. I closed it for his funeral, for John Reardon's, and for his son's election nights. Every time it was for somebody I loved, and you're not on the list.
+    거스: 1992년에 아버지한테 열쇠를 받고 44년 동안 이 다이너를 했어. 문 닫은 건 아버지 장례식, 존 레이든 장례식, 그리고 그 아들 선거 날 밤뿐이야. 매번 사랑하는 사람 때문이었고, 당신은 그 명단에 없어.
 
 066. DAN: Good morning, Gus. I could hear the yelling from the car.
     댄: 좋은 아침이에요, 거스. 차에서부터 소리 들렸어요.

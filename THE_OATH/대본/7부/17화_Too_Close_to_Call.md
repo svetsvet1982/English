@@ -20,8 +20,8 @@
 002. DAN: Gus, you actually closed the diner, on a Tuesday night?
     댄: 거스, 진짜 다이너 문 닫았어요? 화요일 밤에?
 
-003. GUS: It's the first time since the 2003 blackout, and the sign says "Closed for Democracy."
-    거스: 2003년 정전 이후 처음이야. 간판에 "민주주의로 휴업"이라고 써 놨어.
+003. GUS: It's the first time since your primary in 2028, and the sign says "Closed for Democracy" again.
+    거스: 2028년 자네 예비선거 이후 처음이야. 간판에 또 "민주주의로 휴업"이라고 써 놨어.
 
 004. ROSE: Danny, sit and eat. The polls close at nine, and you can't change anything now, so eat.
     로즈: 대니, 앉아서 먹어. 투표는 아홉 시에 끝나. 이제 네가 바꿀 수 있는 건 없어. 그러니 먹어.

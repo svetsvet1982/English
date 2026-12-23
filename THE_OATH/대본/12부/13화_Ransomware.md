@@ -425,8 +425,8 @@
 137. DAN: She's at the diner? Why?
     댄: 다이너에요? 왜요?
 
-138. GUS: Because I have a gas stove, the old one from 1979, which your father helped me carry in. It doesn't need electricity, so I'm making coffee for everybody, free.
-    거스: 나한텐 1979년 옛날 가스레인지가 있으니까. 네 아버지가 들여놓는 걸 도와준 거. 전기가 필요 없어서, 모두한테 공짜로 커피 끓이고 있어.
+138. GUS: Because I have a gas stove, the old one from 1979, which your father helped my father carry in. It doesn't need electricity, so I'm making coffee for everybody, free.
+    거스: 나한텐 1979년 옛날 가스레인지가 있으니까. 네 아버지가 우리 아버지랑 같이 들여놓은 거. 전기가 필요 없어서, 모두한테 공짜로 커피 끓이고 있어.
 
 139. DAN: Free coffee. Gus, you've never given anyone free coffee.
     댄: 공짜 커피. 거스, 아무한테도 커피 공짜로 준 적 없잖아요.

@@ -314,8 +314,8 @@
 100. DAN: Gus, you came all the way to Washington for this?
     댄: 거스, 이거 보러 워싱턴까지 오셨어요?
 
-101. GUS: It's my first time, and I closed the diner, which is the third time since the blackout. The sign says "Closed for the Senate," and Mrs. Kalogeropoulos is very upset.
-    거스: 처음이야. 다이너 문 닫았어. 정전 이후 세 번째지. 간판에 "상원으로 휴업"이라고 써 놨어. 칼로게로풀로스 부인이 엄청 화났어.
+101. GUS: It's my first time here, and I closed the diner, which is the third time for you. The sign says "Closed for the Senate," and Mrs. Kalogeropoulos is very upset.
+    거스: 여긴 처음이야. 다이너 문 닫았어. 자네 때문에 세 번째지. 간판에 "상원으로 휴업"이라고 써 놨어. 칼로게로풀로스 부인이 엄청 화났어.
 
 102. AISHA: It's two minutes, so facts first: you hold the Bible in your left hand and raise your right hand. The Vice President reads the oath, you say "I do," and then you sign the book.
     아이샤: 2분 남았어요. 사실 먼저. 성경은 왼손에 들고 오른손을 들어요. 부통령이 선서문을 읽으면 "I do"라고 하고, 그다음 명부에 서명해요.

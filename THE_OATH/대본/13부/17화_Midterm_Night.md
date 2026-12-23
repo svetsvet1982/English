@@ -449,8 +449,8 @@
 145. DAN: It's your birthday, Ma, your eighty-fourth.
     댄: 엄마 생신이지. 여든네 번째.
 
-146. ROSE: It's at the diner, and Gus already put up a sign that says "Closed for a private party." He's never closed for anybody, not even in the blackout. Bring Elena, bring the kids, and bring Aisha.
-    로즈: 다이너에서 해. 거스가 벌써 "개인 파티로 휴업" 팻말을 붙였어. 아무 때도, 정전 때도 안 닫던 사람이. 엘레나 데려오고, 애들 데려오고, 아이샤도 데려와.
+146. ROSE: It's at the diner, and Gus already put up a sign that says "Closed for a private party." He almost never closes, and he stayed open even in the blackout. Bring Elena, bring the kids, and bring Aisha.
+    로즈: 다이너에서 해. 거스가 벌써 "개인 파티로 휴업" 팻말을 붙였어. 문을 거의 안 닫는 사람이야. 정전 때도 열었잖아. 엘레나 데려오고, 애들 데려오고, 아이샤도 데려와.
 
 147. DAN: The Secret Service will want to bring forty agents, Ma.
     댄: 경호국은 요원 마흔 명을 데려가고 싶어 할 거야, 엄마.

@@ -341,8 +341,8 @@
 109. SAL: Shh, Eleni, just let him talk for once in his life.
     샐: 쉿, 엘레니. 평생 한 번이니 그냥 말하게 둬.
 
-110. GUS: In 1979, John Reardon earned a word from me, "Mister," by coming in every morning at four for six years and never once being rude to my cook.
-    거스: 1979년에 존 레이든이 6년 동안 매일 새벽 네 시에 와서 우리 요리사한테 한 번도 무례하게 군 적이 없어서 나한테서 "미스터"라는 단어를 벌었어.
+110. GUS: In 1979, John Reardon earned a word in this diner, "Mister," from my father, by coming in every morning at four for six years and never once being rude to the cook.
+    거스: 1979년에 존 레이든은 이 다이너에서 우리 아버지한테 "미스터"라는 단어를 벌었어. 6년 동안 매일 새벽 네 시에 와서 요리사한테 한 번도 무례하게 군 적이 없었거든.
 
 111. GUS: His son earned "Counselor" the day he passed the bar, "Congressman" in 2029, and "Senator" in 2033. He earned every word, because in this diner, words cost more than eggs.
     거스: 그 아들은 변호사 시험에 붙은 날 "카운슬러", 2029년엔 "하원의원", 2033년엔 "상원의원"을 벌었어. 단어마다 다 벌었지. 이 다이너에선 단어가 달걀보다 비싸거든.

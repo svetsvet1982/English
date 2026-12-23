@@ -278,8 +278,8 @@
 088. DAN: Gus, be nice. The man was a cabinet secretary.
     댄: 거스, 친절하게 대해. 장관이었던 사람이야.
 
-089. GUS: I fed a cabinet secretary in 1979, and he ate the toast. This one's in booth four, and he's been waiting nine minutes, checking his watch like it owes him money.
-    거스: 1979년에 장관한테 밥을 해 준 적 있는데, 그 사람은 토스트를 먹었어. 이 사람은 4번 부스에서 9분째 기다리면서 시계가 돈이라도 빌린 것처럼 계속 들여다보고 있어.
+089. GUS: My father fed a cabinet secretary in 1979, and he ate the toast. This one's in booth four, and he's been waiting nine minutes, checking his watch like it owes him money.
+    거스: 우리 아버지가 1979년에 장관한테 밥을 해 준 적 있는데, 그 사람은 토스트를 먹었어. 이 사람은 4번 부스에서 9분째 기다리면서 시계가 돈이라도 빌린 것처럼 계속 들여다보고 있어.
 
 090. PIERCE: Senator Reardon, I'm Jonathan Pierce, and thank you for seeing me. I know it's Saturday, but I wanted to meet you on your ground.
     피어스: 레이든 상원의원님, 조너선 피어스입니다. 만나 주셔서 감사해요. 토요일인 건 알지만 의원님 홈그라운드에서 뵙고 싶었어요.

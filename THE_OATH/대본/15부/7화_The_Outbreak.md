@@ -293,8 +293,8 @@
 093. VOSS: Then Gus is a contact, sir, so we'll call him and ask him to stay home for ten days.
     보스: 그럼 거스 씨는 접촉자예요, 대통령님. 전화해서 열흘 동안 집에 있어 달라고 부탁할게요.
 
-094. DAN: Helen, Gus hasn't closed that diner for ten days since 1971. He's closed it twice in sixty years, and both times were for my family.
-    댄: 헬렌, 거스는 1971년 이후로 그 다이너를 열흘이나 닫은 적이 없어요. 60년 동안 두 번 닫았는데, 두 번 다 우리 가족 때문이었어요.
+094. DAN: Helen, Gus hasn't closed that diner for ten days since 1971. He keeps count: eight times in seventy years, and most of them were for my family.
+    댄: 헬렌, 거스는 1971년 이후로 그 다이너를 열흘이나 닫은 적이 없어요. 거스가 세고 있는데, 70년 동안 여덟 번 닫았고, 대부분 우리 가족 때문이었어요.
 
 095. VOSS: Then this will be the third time, and it won't be for your family. It'll be for everybody else's.
     보스: 그럼 이번이 세 번째가 되겠네요. 대통령님 가족 때문이 아니라, 다른 모든 가족 때문일 거예요.
@@ -329,8 +329,8 @@
 105. ROSE: On Sunday I was at church, and then I went home and made soup. Mrs. Kalogeropoulos was at the diner, but she was in booth two, far from six.
     로즈: 일요일엔 성당에 있다가 집에 가서 수프를 만들었어. 칼로게로풀로스 부인이 다이너에 있었는데, 6번이랑 먼 2번 부스였어.
 
-106. GUS: Rose, give me the phone. Mr. President, they want me to close for ten days, and I've never closed for ten minutes without a funeral.
-    거스: 로즈, 전화 줘. 대통령님, 열흘 동안 닫으래. 장례식 없이는 10분도 닫은 적 없는데.
+106. GUS: Rose, give me the phone. Mr. President, they want me to close for ten days, and I've never closed for ten days, not even for a funeral.
+    거스: 로즈, 전화 줘. 대통령님, 열흘 동안 닫으래. 장례식 때도 열흘은 닫은 적 없는데.
 
 107. DAN: Gus, you talked to the man for twenty minutes about a mug, and you were close to him.
     댄: 거스, 그 남자랑 머그잔 얘기로 20분 동안 가까이서 얘기했잖아.
@@ -368,8 +368,8 @@
 118. GUS: "Closed ten days on doctor's orders. Not sick, but not happy."
     거스: "의사 지시로 열흘 휴업. 아프지 않음, 하지만 기분 나쁨."
 
-119. ROSE: It's the third time in sixty years, and this time it's not our fault.
-    로즈: 60년 만에 세 번째네. 이번엔 우리 탓도 아니고.
+119. ROSE: It's the ninth time in seventy years, and this time it's not our fault.
+    로즈: 70년 만에 아홉 번째네. 이번엔 우리 탓도 아니고.
 
 120. DAN: Ma, you too, please stay home for ten days, just in case.
     댄: 엄마, 엄마도 혹시 모르니까 열흘 동안 집에 있어.
@@ -461,8 +461,8 @@
 149. DAN: And will you be in scrubs or in a suit?
     댄: 그럼 수술복이야, 정장이야?
 
-150. DAN: Let me say it plain. My wife read the numbers first, and Gus closed for the third time in sixty years. Tomorrow I decide if the person who saw it first gets a chair, and that's not a medical question.
-    댄: 쉽게 말할게요. 제 아내가 숫자를 먼저 읽었고, 거스는 60년 만에 세 번째로 문을 닫았어요. 내일 저는 그걸 제일 먼저 본 사람이 의자를 가질지 결정해요. 그건 의학적인 질문이 아니에요.
+150. DAN: Let me say it plain. My wife read the numbers first, and Gus closed for the ninth time in seventy years. Tomorrow I decide if the person who saw it first gets a chair, and that's not a medical question.
+    댄: 쉽게 말할게요. 제 아내가 숫자를 먼저 읽었고, 거스는 70년 만에 아홉 번째로 문을 닫았어요. 내일 저는 그걸 제일 먼저 본 사람이 의자를 가질지 결정해요. 그건 의학적인 질문이 아니에요.
 
 ---
 

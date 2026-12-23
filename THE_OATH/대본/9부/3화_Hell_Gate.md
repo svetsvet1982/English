@@ -305,8 +305,8 @@
 097. MARTY: Still "Senator," Gus? He just announced, so say the other word.
     마티: 아직도 "상원의원"이야, 거스? 방금 출마 선언 했잖아. 다른 단어로 불러 줘.
 
-098. GUS: I don't say the other word until somebody else says it first, in January, after an election. In my diner, words are earned, and your father earned "Mister" from me in 1979.
-    거스: 난 다른 단어는 안 써. 다른 누가 먼저 말할 때까지는. 선거 끝나고 1월에. 내 식당에선 말은 벌어서 얻는 거야. 네 아버지는 1979년에 나한테 "미스터"를 얻었어.
+098. GUS: I don't say the other word until somebody else says it first, in January, after an election. In my diner, words are earned, and your father earned "Mister" from my father in 1979.
+    거스: 난 다른 단어는 안 써. 다른 누가 먼저 말할 때까지는. 선거 끝나고 1월에. 내 식당에선 말은 벌어서 얻는 거야. 네 아버지는 1979년에 우리 아버지한테 "미스터"를 얻었어.
 
 099. DAN: That's fair enough. I'll have two eggs over easy, rye toast and coffee I'll complain about.
     댄: 그거 공평하네. 반숙 달걀 두 개, 호밀 토스트, 그리고 불평할 커피 줘.

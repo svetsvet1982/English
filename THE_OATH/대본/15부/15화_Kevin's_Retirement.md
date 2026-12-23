@@ -89,8 +89,8 @@
 025. ELENA: Danny, look at the line on both sides of the street, with officers from four precincts. Gus closed for an hour, and the sign says "Closed. Kevin."
     엘레나: 대니, 길 양쪽 줄 좀 봐. 네 개 관할서 경찰들이야. 거스는 한 시간 문을 닫았는데, 팻말에 "휴업. 케빈."이라고 써 있어.
 
-026. GUS: It's the sixth time in sixty years, with two for Rose and now one for Kevin, so your family is bad for business.
-    거스: 60년 만에 여섯 번째야. 로즈 때문에 두 번, 이번엔 케빈 때문에 한 번. 너희 집안은 장사에 안 좋아.
+026. GUS: It's the twelfth time in seventy years, with three for Rose and now one for Kevin, so your family is bad for business.
+    거스: 70년 만에 열두 번째야. 로즈 때문에 세 번, 이번엔 케빈 때문에 한 번. 너희 집안은 장사에 안 좋아.
 
 027. ZOE: Grandma would have stood right here, in the chair, in the front row.
     조이: 할머니라면 바로 여기, 맨 앞줄 의자에 계셨을 거야.
