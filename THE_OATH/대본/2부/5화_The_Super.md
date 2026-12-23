@@ -14,23 +14,23 @@
 
 ## 대본
 
-001. GLADYS: Come in, but keep your coats on, because I'm being practical, and it's forty-seven degrees in here.
-    글래디스: 들어와요. 코트는 입고 있어요. 현실적으로 말하는 거예요. 여기 8도예요.
+001. GLADYS: Come in, but keep your coats on. I'm not being rude. It's forty-seven degrees in here.
+    글래디스: 들어와요. 코트는 입고 있어요. 실례가 아니라, 여기 8도예요.
 
 002. DAN: Good morning, Mrs. Moore, I'm Dan Reardon, and this is Aisha Bellamy and June Park.
     댄: 안녕하세요, 무어 부인. 댄 레이든입니다. 이쪽은 아이샤 벨라미, 그리고 준 박이에요.
 
-003. GLADYS: I know who you are, you're Ruth's new man from Park Avenue, and you're taller than I expected. Sit on the couch, because it's the warmest spot.
+003. GLADYS: I know who you are. You're Ruth's new man from Park Avenue, and you're taller than I expected. Sit on the couch — it's the warmest spot.
     글래디스: 누군지 알아요. 파크 애비뉴에서 온 루스의 새 사람이죠. 생각보다 키가 크네. 소파에 앉아요, 거기가 제일 따뜻해요.
 
-004. JUNE: Your thermometer says forty-seven degrees, so is that normal for this apartment?
+004. JUNE: Your thermometer says forty-seven degrees. Is that normal for this apartment?
     준: 온도계가 8도인데, 이 집에선 이게 평소예요?
 
 005. GLADYS: Normal is sixty-two in the daytime, if we're lucky. The law says sixty-eight. Since Friday night, it's been a refrigerator with curtains.
-    글래디스: 보통은 운 좋으면 낮에 62도예요. 법으로는 68도고. 금요일 밤부터는 커튼 달린 냉장고예요.
+    글래디스: 보통은 운 좋으면 낮에 17도예요. 법으로는 20도고. 금요일 밤부터는 커튼 달린 냉장고예요.
 
 006. AISHA: The law says sixty-eight during the day and sixty-two at night, right?
-    아이샤: 법적으로는 낮엔 68도, 밤엔 62도죠?
+    아이샤: 법적으로는 낮엔 20도, 밤엔 17도죠?
 
 007. GLADYS: You've done your reading, good. I've lived in this apartment since 1979, which is forty-eight years, and I've outlived four landlords, so I intend to outlive this one.
     글래디스: 공부 좀 해 왔네, 좋아요. 1979년부터 이 집에 살았어요. 48년이에요. 집주인 넷보다 오래 살았으니 이번 놈보다도 오래 살 작정이에요.
@@ -38,8 +38,8 @@
 008. DAN: Who's the landlord here, Mrs. Moore, if you don't mind me asking?
     댄: 무어 부인, 실례지만 여기 집주인이 누구예요?
 
-009. GLADYS: Call me Gladys, please, and that's the question, because nobody knows. The building was sold in 2021, and since then the landlord is just a name on paper.
-    글래디스: 글래디스라고 불러요. 그리고 그게 문제예요. 아무도 몰라요. 2021년에 건물이 팔렸는데, 그 뒤로 집주인은 서류상 이름일 뿐이에요.
+009. GLADYS: Call me Gladys, please. And that's the question, isn't it? Nobody knows. The building was sold in 2021, and since then the landlord is just a name on paper.
+    글래디스: 글래디스라고 불러요. 그리고 그게 문제죠. 아무도 몰라요. 2021년에 건물이 팔렸는데, 그 뒤로 집주인은 서류상 이름일 뿐이에요.
 
 010. JUNE: Is that Walton Holdings, the name on the voicemail?
     준: 음성사서함에 나오는 월턴 홀딩스요?
@@ -53,16 +53,16 @@
 013. GLADYS: So it's a mask, then, with nobody behind it that I can yell at.
     글래디스: 그럼 가면이네. 내가 소리 지를 사람도 뒤에 없는.
 
-014. DAN: Sometimes it's a mask, and sometimes it's just paperwork, so we'll find out which one this is.
+014. DAN: Sometimes it's a mask, and sometimes it's just paperwork. We'll find out which one this is.
     댄: 가면일 때도 있고, 그냥 서류일 때도 있어요. 이건 어느 쪽인지 알아낼 거예요.
 
-015. GLADYS: Sit, all of you, because Keisha's coming down with the baby, and my oven works.
-    글래디스: 다들 앉아요. 키샤가 아기 데리고 내려올 거예요. 우리 오븐은 되거든.
+015. GLADYS: Sit, all of you. Keisha's bringing the baby down, because my oven works.
+    글래디스: 다들 앉아요. 키샤가 아기 데리고 내려올 거예요. 우리 집 오븐은 되거든.
 
 016. DAN: Wait, you're heating the apartment with the oven?
     댄: 잠깐만요, 오븐으로 집을 데우세요?
 
-017. GLADYS: Don't lecture me, because I know about carbon monoxide and I have a detector. I was a school secretary for thirty-one years.
+017. GLADYS: Don't lecture me. I know about carbon monoxide, and I have a detector. I was a school secretary for thirty-one years.
     글래디스: 훈계하지 마요. 일산화탄소 알아요, 감지기도 있고. 31년 동안 학교 서무로 일했어요.
 
 018. AISHA: Which school was that, if you don't mind me asking?
@@ -71,7 +71,7 @@
 019. GLADYS: It was P.S. 64, on Walton, and half the people in this neighborhood had to come through my office to get a late pass, including the mailman and two cops.
     글래디스: 월턴에 있는 64초등학교. 이 동네 사람 절반은 지각증 받으러 내 사무실을 거쳐 갔어요. 집배원도, 경찰 둘도.
 
-020. KEISHA: Miss Gladys? Can I bring Jayden in, because his hands are so cold?
+020. KEISHA: Miss Gladys? Can I bring Jayden in? His hands are so cold.
     키샤: 글래디스 할머니? 제이든 데리고 들어가도 돼요? 손이 너무 차가워서요.
 
 021. GLADYS: Bring him to the kitchen, baby. By the stove, not too close.
@@ -89,7 +89,7 @@
 025. DAN: Can we have a copy too? A doctor's note turns a complaint into evidence.
     댄: 저희도 사본 받을 수 있을까요? 의사 소견서는 민원을 증거로 바꿔 줘요.
 
-026. KEISHA: Sure, I have twenty copies, because I've given it to everybody, but nobody does anything with it.
+026. KEISHA: Sure, I have twenty copies. I've given it to everybody, but nobody does anything with it.
     키샤: 그럼요, 스무 장 있어요. 다들한테 줬거든요. 근데 아무도 그걸로 뭘 안 해요.
 
 027. GLADYS: That's the story of this building: everybody has a copy, and nobody has heat.
@@ -116,8 +116,8 @@
 034. AISHA: That's called the warranty of habitability, but the landlord can still sue them for the rent, and then a judge decides.
     아이샤: 그걸 거주 적합성 보증이라고 해요. 그래도 집주인은 임대료 소송을 낼 수 있고, 그럼 판사가 결정해요.
 
-035. GLADYS: Let him sue, because I've been sued before, in 1994, by landlord number two, and I won. I baked the judge a pound cake afterward, but she didn't eat it, because of ethics.
-    글래디스: 고소하라 그래요. 전에도 당해 봤어요. 1994년에 두 번째 집주인한테. 내가 이겼지. 끝나고 판사한테 파운드케이크 구워 줬는데 안 먹더라고. 윤리 때문에.
+035. GLADYS: Let him sue. I've been sued before, in 1994, by landlord number two, and I won. I baked the judge a pound cake afterward, but she couldn't eat it because of ethics.
+    글래디스: 고소하라 그래요. 전에도 당해 봤어요. 1994년에 두 번째 집주인한테. 내가 이겼지. 끝나고 판사한테 파운드케이크 구워 줬는데 윤리 때문에 못 먹는대.
 
 036. JUNE: Can I film you? It's not for posting, just to remember, and only if you say yes.
     준: 촬영해도 될까요? 올리려는 거 아니고 기억하려고요. 허락하실 때만요.
@@ -128,7 +128,7 @@
 038. DAN: Gladys, who can really tell us about the boiler, if it's not the recording?
     댄: 글래디스, 녹음 말고 보일러에 대해 진짜 말해 줄 수 있는 사람은 누구예요?
 
-039. GLADYS: That's Luis, the super, and he's in the basement. He's a good man, but he's scared, so go gently, because he lives down there with his wife and his daughter.
+039. GLADYS: That's Luis, the super, and he's in the basement. He's a good man, but he's scared, so go gently. He lives down there with his wife and daughter.
     글래디스: 루이스, 관리인이에요. 지하에 있어요. 좋은 사람인데 겁먹었어요. 살살 해요. 아내랑 딸이랑 저 아래서 살거든.
 
 040. DAN: Why is he scared?
@@ -137,8 +137,8 @@
 041. GLADYS: His apartment comes with his job, so if he loses the job, he loses the apartment, and the paycheck stopped in December.
     글래디스: 집이 일자리에 딸려 있어요. 일 잃으면 집도 잃는 거죠. 그리고 12월부터 월급이 끊겼어요.
 
-042. LUIS: You're the lawyers, because Gladys texted me, but I'm not supposed to talk to you.
-    루이스: 변호사분들이죠. 글래디스가 문자 했어요. 근데 저 당신들이랑 얘기하면 안 돼요.
+042. LUIS: You're the lawyers. Gladys texted me. But I'm not supposed to talk to you.
+    루이스: 변호사분들이죠. 글래디스가 문자 했어요. 근데 저 변호사님들이랑 얘기하면 안 돼요.
 
 043. DAN: Who told you that?
     댄: 누가 그래요?
@@ -149,14 +149,14 @@
 045. DAN: Mr. Ocasio, you don't have to tell us anything, and if you want us to leave, we'll leave. But can we look at the boiler? Just look.
     댄: 오카시오 씨, 아무 말 안 하셔도 돼요. 가라고 하시면 갈게요. 근데 보일러만 좀 봐도 될까요? 보기만요.
 
-046. LUIS: Looking is free, so come on down, but watch your head, because the pipe is low.
+046. LUIS: Looking is free. Come on down, but watch your head — the pipe is low.
     루이스: 보는 건 공짜예요. 내려와요. 머리 조심하고요, 배관이 낮아요.
 
 047. AISHA: It's actually warmer down here than it is upstairs.
     아이샤: 여기가 위층보다 오히려 따뜻하네요.
 
-048. LUIS: That's my space heater, which I bought for my daughter. She does her homework next to the boiler, because it used to be warm, but now it's just big.
-    루이스: 그건 제 난로예요, 딸 주려고 샀어요. 딸이 보일러 옆에서 숙제를 해요. 예전엔 따뜻했거든요. 지금은 그냥 크기만 하죠.
+048. LUIS: That's my space heater. I bought it for my daughter. She does her homework next to the boiler. It used to be warm there, but now it's just big.
+    루이스: 그건 제 난로예요, 딸 주려고 샀어요. 딸이 보일러 옆에서 숙제를 해요. 예전엔 거기가 따뜻했거든요. 지금은 그냥 크기만 하죠.
 
 049. DAN: How old is the boiler, would you say?
     댄: 보일러는 얼마나 됐다고 보세요?
@@ -168,7 +168,7 @@
     준: 보일러를 "그녀"라고 불러요?
 
 052. LUIS: After eleven years, you'd call her "her" too.
-    루이스: 11년이면 당신도 "그녀"라고 부를 거예요.
+    루이스: 11년이면 누구라도 "그녀"라고 부를 거예요.
 
 053. DAN: What did you tell the management company this year?
     댄: 올해는 관리 회사에 뭐라고 했어요?
@@ -179,11 +179,11 @@
 055. AISHA: Do you have the quotes, and their answer, in writing?
     아이샤: 견적서 있어요? 그쪽 답변도요? 서면으로?
 
-056. LUIS: Everything's on my phone, because I keep everything. My father was a super in Hunts Point, and he said, "Luis, the landlord forgets. The super remembers."
+056. LUIS: Everything's on my phone. I keep everything. My father was a super in Hunts Point, and he said, "Luis, the landlord forgets. The super remembers."
     루이스: 다 폰에 있어요. 전 다 보관해요. 아버지가 헌츠 포인트 관리인이었는데 이러셨어요. "루이스, 집주인은 잊고, 관리인은 기억한다."
 
 057. DAN: Your father and my father would have gotten along well.
-    댄: 당신 아버지랑 우리 아버지 잘 맞으셨을 거예요.
+    댄: 오카시오 씨 아버지랑 저희 아버지는 잘 맞으셨을 거예요.
 
 058. LUIS: There's something else, but if they find out I showed you, I'm finished.
     루이스: 하나 더 있어요. 근데 제가 보여 준 거 알면 전 끝이에요.
@@ -201,7 +201,7 @@
     루이스: 결국 어머니는 어떻게 됐어요?
 
 063. JUNE: It took two years, but she got the money back, and now she owns her own shop. The man who fired her had to pay three women, so he lost.
-    준: 2년 걸렸어요. 근데 돈 돌려받았고, 지금은 자기 가게 사장이에요. 해고한 사람은 여자 셋한테 돈을 물어줘야 했어요. 걔가 진 거예요.
+    준: 2년 걸렸어요. 근데 돈 돌려받았고, 지금은 자기 가게 사장이에요. 해고한 사람은 여자 셋한테 돈을 물어줘야 했어요. 그 사람이 진 거예요.
 
 064. LUIS: Two years is a long time when you have a daughter.
     루이스: 딸이 있으면 2년은 긴 시간이에요.
@@ -209,7 +209,7 @@
 065. JUNE: My mom says that was the slow way. These guys are the fast way. I've only known them for one day, but they're fast.
     준: 엄마는 그게 느린 방법이었대요. 이분들은 빠른 방법이에요. 안 지 하루밖에 안 됐지만 빨라요.
 
-066. LUIS: Okay, look at this text from November, because I don't want to say it out loud.
+066. LUIS: Okay. Look at this text from November. I don't want to say it out loud.
     루이스: 알았어요. 11월에 온 문자 보세요. 소리 내서 말하고 싶지 않아요.
 
 067. AISHA: It says, "Vacant units on floors five and six: no heat needed. Long-term units: repairs low priority. Don't rush." And it's signed "T.S., Bronx Prime."
@@ -227,7 +227,7 @@
 071. LUIS: I didn't do it on purpose. I patched everything they let me patch. I bought parts with my own money.
     루이스: 일부러 그런 거 아니에요. 때울 수 있게 해 준 건 다 때웠어요. 제 돈으로 부품도 샀어요.
 
-072. DAN: We know, because that's in the texts too, and you keep everything.
+072. DAN: We know. That's in the texts too, and you keep everything.
     댄: 알아요. 그것도 문자에 있어요. 다 보관하시잖아요.
 
 073. LUIS: Friday night, I was here until three in the morning. She made a sound like a gunshot, and then nothing. I sat on that bucket and cried. My daughter found me.
@@ -258,10 +258,10 @@
     준: 부인이랑 우리 엄마 꼭 만나셔야 돼요.
 
 082. DAN: Everybody's mother should meet. That's going to be this office's motto.
-    댄: 모든 사람 엄마들이 만나야 돼. 그게 우리 사무실 표어가 될 거야.
+    댄: 모든 사람 엄마들이 만나야 돼요. 그게 우리 사무실 표어가 되겠네요.
 
-083. MARISOL: Welcome to your first day, June. That's your desk, which used to be a closet and still is, a little. Is the heat on? Don't ask, because it's a concept.
-    마리솔: 첫 출근 환영해요, 준. 저게 준 자리예요. 원래 벽장이었고 지금도 좀 그래요. 난방이요? 묻지 마요, 개념이에요.
+083. MARISOL: Welcome to your first day, June. That's your desk. It used to be a closet, and it still is, a little. Is the heat on? Don't even ask — it's a concept.
+    마리솔: 첫 출근 환영해요, 준. 저게 준 자리예요. 원래 벽장이었고 지금도 좀 그래요. 난방이요? 묻지도 마요, 개념이에요.
 
 084. JUNE: I heard about that, so I brought a heated blanket that plugs into the wall. Is that allowed?
     준: 들었어요. 그래서 벽에 꽂는 전기담요 가져왔어요. 괜찮아요?
@@ -269,13 +269,13 @@
 085. MARISOL: If you plug that in, the copier dies, so you have to choose between the copier and the blanket.
     마리솔: 그거 꽂으면 복사기가 죽어요. 골라야 돼요. 복사기냐 담요냐.
 
-086. RUTH: The copier, always the copier. Everybody sit, because Frank's been in since seven, and he has the face he makes when he's found something.
+086. RUTH: The copier, always the copier. Everybody sit. Frank's been in since seven, and he has the face he makes when he's found something.
     루스: 복사기. 언제나 복사기. 다들 앉아. 프랭크가 일곱 시부터 와 있었는데, 뭔가 찾았을 때 짓는 얼굴을 하고 있어.
 
 087. FRANK: I don't have a face, Ruth.
     프랭크: 나 그런 얼굴 없어, 루스.
 
-088. RUTH: You have one face, and that's the one, so go ahead.
+088. RUTH: You have one face, and that's the one. Go ahead.
     루스: 넌 얼굴이 하나뿐인데, 그게 그 얼굴이야. 말해 봐.
 
 089. FRANK: Walton Holdings 1147 LLC. I pulled the state filing and the deed. The LLC was formed in Delaware in 2021, two weeks before it bought the building.
@@ -302,20 +302,20 @@
 096. DAN: What about the city's records? Every landlord has to register the building with HPD.
     댄: 시 기록은요? 집주인은 다 HPD에 건물을 등록해야 하잖아요.
 
-097. FRANK: HPD is the city's housing agency. The registration lists Walton Holdings as owner, and another LLC as "head officer." Walton Holdings Manager LLC.
-    프랭크: HPD는 시 주택 기관이야. 등록부엔 소유주가 월턴 홀딩스, '대표 임원'은 또 다른 LLC야. 월턴 홀딩스 매니저 LLC.
+097. FRANK: HPD is the city's housing agency. The registration lists Walton Holdings as owner, and another LLC, Walton Holdings Manager LLC, as "head officer."
+    프랭크: HPD는 시 주택 기관이야. 등록부엔 소유주가 월턴 홀딩스, '대표 임원'은 또 다른 LLC인 월턴 홀딩스 매니저 LLC로 돼 있어.
 
 098. RUTH: An LLC run by an LLC. It's like a Russian doll.
     루스: LLC가 운영하는 LLC. 러시아 인형이네.
 
-099. FRANK: Both LLCs use the same address, a private mailbox in Suite 1400 on Third Avenue, but there's no fourteenth floor, because it's a box in a shop.
-    프랭크: 두 LLC 다 주소가 같아. 3번가 1400호 사설 우편함. 근데 14층이 없어. 가게 안에 있는 상자야.
+099. FRANK: Both LLCs use the same address, "Suite 1400" on Third Avenue. It's a private mailbox. There's no fourteenth floor, just a box in a shop.
+    프랭크: 두 LLC 다 주소가 같아. 3번가 '1400호'. 사설 우편함이야. 14층 같은 건 없고, 가게 안에 있는 상자야.
 
 100. AISHA: What about the mortgage? Somebody lent them money to buy the building.
     아이샤: 대출은요? 누군가 건물 사라고 돈을 빌려줬을 텐데요.
 
-101. FRANK: That's where it gets interesting, because the mortgage was signed by an "authorized signatory" with one name, M. Ostrander, and no first name. So now I'm looking for M. Ostrander.
-    프랭크: 여기서부터 재밌어져. 대출 서류에 "권한 있는 서명인"이 서명했는데, 이름이 M. 오스트랜더 하나야. 이름은 없어. 그래서 지금 M. 오스트랜더를 찾고 있어.
+101. FRANK: That's where it gets interesting. The mortgage was signed by an "authorized signatory," M. Ostrander, with no first name. So now I'm looking for M. Ostrander.
+    프랭크: 여기서부터 재밌어져. 대출 서류에 "권한 있는 서명인"이 서명했는데, M. 오스트랜더야. 이름은 이니셜뿐이고. 그래서 지금 M. 오스트랜더를 찾고 있어.
 
 102. DAN: How long do you think that will take you?
     댄: 그거 얼마나 걸릴 것 같아요?
@@ -359,7 +359,7 @@
 115. MARISOL: She can have it between two and three, when the copier rests.
     마리솔: 2시부터 3시까지요. 복사기 쉬는 시간에.
 
-116. JUNE: Can I post Gladys? She said yes, on camera, because I asked first.
+116. JUNE: Can I post Gladys? She said yes on camera. I asked first.
     준: 글래디스 올려도 돼요? 카메라 앞에서 허락했어요. 먼저 물어봤어요.
 
 117. RUTH: What exactly would you post?
@@ -392,8 +392,8 @@
 126. DAN: How did they come so fast, when it's only been one day?
     댄: 어떻게 이렇게 빨리 왔죠? 겨우 하루 지났는데.
 
-127. GLADYS: Ask your little Korean girl. Her video has two hundred thousand views. My grandniece in Atlanta called me. My pastor called me. A city councilwoman's office called me. The councilwoman called HPD.
-    글래디스: 그 한국 아가씨한테 물어봐요. 그 영상 조회수가 20만이래. 애틀랜타 사는 종손녀가 전화했어요. 목사님도 전화했고. 시의원 사무실도 전화했어요. 그 시의원이 HPD에 전화했고.
+127. GLADYS: Ask your young lady with the camera. Her video has two hundred thousand views. My grandniece in Atlanta called me. My pastor called me. A city councilwoman's office called me. The councilwoman called HPD.
+    글래디스: 카메라 든 그 아가씨한테 물어봐요. 그 영상 조회수가 20만이래. 애틀랜타 사는 종손녀가 전화했어요. 목사님도 전화했고. 시의원 사무실도 전화했어요. 그 시의원이 HPD에 전화했고.
 
 128. DAN: So June made the building the loudest one.
     댄: 그러니까 준이 이 건물을 제일 시끄러운 건물로 만들었네요.
@@ -408,7 +408,7 @@
     댄: 수리 명령 소송은 목요일에 들어가요. 판사한테 영구 보일러를 명령하고, 진짜 주인이 얼굴을 드러내게 해 달라고 할 거예요.
 
 132. GLADYS: He doesn't have a face. You said so yourself. He has a mask.
-    글래디스: 그 사람 얼굴 없어요. 당신이 그랬잖아. 가면이 있다고.
+    글래디스: 그 사람 얼굴 없어요. 변호사님이 그랬잖아요. 가면이 있다고.
 
 133. LUIS: Mr. Reardon, there's a gray BMW across the street, and it's been sitting there for twenty minutes now.
     루이스: 레이든 씨, 길 건너에 회색 BMW가 있어요. 벌써 20분째 서 있어요.
@@ -416,8 +416,8 @@
 134. DAN: Do you know who it is?
     댄: 누군지 알아요?
 
-135. LUIS: I know the car, because it's Bronx Prime. That's the man who sends the texts, T.S.
-    루이스: 차는 알아요. 브롱크스 프라임이에요. 문자 보내는 그 사람, T.S.요.
+135. LUIS: I know that car. It's Bronx Prime. That's the man who sends the texts, T.S.
+    루이스: 저 차 알아요. 브롱크스 프라임이에요. 문자 보내는 그 사람, T.S.요.
 
 136. SAYER: Good afternoon, I'm Trent Sayer from Bronx Prime Management, and I represent the owner's interests at this property. Which one of you is Gladys Moore?
     세이어: 안녕하세요, 브롱크스 프라임 관리의 트렌트 세이어입니다. 이 건물에서 소유주의 이익을 대리하고 있어요. 어느 분이 글래디스 무어 씨죠?
@@ -426,7 +426,7 @@
     글래디스: 내가 누군지 아주 잘 알잖아, 젊은이. 메시지를 마흔한 개 남겼는데.
 
 138. SAYER: Then these are for you, and there are thirty more in my car for the others on the rent strike list. Have a good afternoon.
-    세이어: 그럼 이건 당신 거예요. 차에 임대료 파업 명단에 있는 다른 분들 것도 서른 개 더 있어요. 좋은 오후 보내세요.
+    세이어: 그럼 이건 무어 씨 거예요. 차에 임대료 파업 명단에 있는 다른 분들 것도 서른 개 더 있어요. 좋은 오후 보내세요.
 
 139. DAN: Mr. Sayer, I'm Dan Reardon, and I represent the tenants' association. What are these?
     댄: 세이어 씨, 댄 레이든입니다. 세입자 협회를 대리하고 있어요. 이게 뭡니까?
@@ -449,11 +449,11 @@
 145. DAN: That's a name, but I asked you who.
     댄: 그건 이름이고요. 전 누구냐고 물었어요.
 
-146. SAYER: And I answered, so I'll see you in court. Bring a coat, Counselor.
+146. SAYER: And I answered. I'll see you in court. Bring a coat, Counselor.
     세이어: 그리고 전 대답했어요. 법정에서 뵙죠. 코트 챙기세요, 변호사님.
 
-147. KEISHA: He's suing us for rent, when we didn't even have heat?
-    키샤: 우리를 고소한다고요? 난방도 없었는데 임대료 때문에?
+147. KEISHA: He's suing us for rent when we don't even have heat?
+    키샤: 난방도 없는데 우리한테 임대료 소송을 건다고요?
 
 148. GLADYS: Of course he is, baby. That's what they do when they're losing. They make you come downtown and stand in a line. They think we'll get tired.
     글래디스: 당연하지, 아가. 질 때 하는 짓이 그거야. 시내로 불러내서 줄 세우는 거. 우리가 지칠 줄 아는 거지.
