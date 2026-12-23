@@ -20,10 +20,10 @@
 002. MARTY: It's the red jacket, which Frank found in an Ohio thrift store.
     마티: 빨간 재킷이야. 프랭크가 오하이오 중고 가게에서 찾았어.
 
-003. FRANK: It's the fourth red, because I checked. The man at the store said Brandt's team bought ten and gave one back, and this is that one.
+003. FRANK: It's the fourth red, and I checked. The man at the store said Brandt's team bought ten and gave one back, and this is that one.
     프랭크: 네 번째 빨간색이야. 확인했어. 가게 주인 말로는 브랜트 캠프가 열 벌 사고 한 벌 돌려줬대. 이게 그거야.
 
-004. DEV: Two debates are done, and Brandt won the first while you won the second. This is the last one.
+004. DEV: Two debates are done. Brandt won the first, and you won the second. This is the last one.
     데브: 토론 두 번 끝났어요. 첫 번째는 브랜트가, 두 번째는 대통령님이 이겼죠. 이게 마지막이에요.
 
 005. DAN: And where exactly are we in the polls tonight, Dev?
@@ -38,8 +38,8 @@
 008. DAN: One story, but what if he asks about five things?
     댄: 이야기 하나라. 그런데 다섯 가지를 물으면요?
 
-009. AISHA: He will, because he'll do the list: the ship, the blackout, the shutdown, the recession, and Marty. He'll say "weak" after each one.
-    아이샤: 물을 거예요. 목록을 읊겠죠. 화물선, 정전, 셧다운, 침체, 마티. 하나 끝날 때마다 "약하다"고 할 거예요.
+009. AISHA: He'll ask about all five. He'll do the list: the ship, the blackout, the shutdown, the recession, and Marty. He'll say "weak" after each one.
+    아이샤: 다섯 가지 다 물을 거예요. 목록을 읊겠죠. 화물선, 정전, 셧다운, 침체, 마티. 하나 끝날 때마다 "약하다"고 할 거예요.
 
 010. MARTY: Folks, let's keep it simple. A dictator took our sailors, and he paid in medicine, which is weak.
     마티: 여러분, 간단하게 갑시다. 독재자가 우리 선원들을 잡아갔는데 이 사람은 약으로 대가를 치렀어요. 약한 거죠.
@@ -47,10 +47,10 @@
 011. MARTY: The government shut down, and he took a walk, which is weak. And then there's his own friend, which is me, and that's weak too.
     마티: 정부는 셧다운됐는데 이 사람은 산책을 했어요. 약하죠. 그리고 자기 친구, 그게 나야. 그것도 약하고.
 
-012. OWEN: Marty, you're not supposed to say you're the friend, because you're Brandt.
-    오언: 마티, 자기가 그 친구라고 하면 안 돼요. 브랜트잖아요.
+012. OWEN: Marty, you're playing Brandt. You're not supposed to say you're the friend.
+    오언: 마티, 지금 브랜트잖아요. 자기가 그 친구라고 하면 안 돼요.
 
-013. MARTY: I'm method acting, Owen. Kid, you have ninety seconds to answer, so go.
+013. MARTY: I'm method acting, Owen. Kid, you have ninety seconds to answer, starting now.
     마티: 메소드 연기야, 오언. 꼬마, 90초 안에 대답해. 시작.
 
 014. DAN: Governor Brandt read you a list, and every item on it is true, because I was there for all of it. Here's the difference between us: he has a promise and I have a record, and a promise is always cleaner than a record.
@@ -62,13 +62,13 @@
 016. AISHA: Stop there, and cut the hardware store line now, sir.
     아이샤: 거기서 멈춰요. 철물점 대사는 지금 빼세요, 대통령님.
 
-017. DAN: Why would I cut it, when it's one of the best lines I have?
+017. DAN: Why would I cut it? It's one of the best lines I have.
     댄: 내 대사 중에 제일 좋은 건데 왜 빼요?
 
 018. AISHA: Because Gene works in that hardware store and gets your check, so you'd insult Gene in Ohio, where Tess is four points behind.
     아이샤: 진이 그 철물점에서 일하고 대통령님 수표를 받잖아요. 진을 모욕하게 돼요. 테스가 4포인트 뒤지고 있는 오하이오에서요.
 
-019. OWEN: She's right, so make it shorter: "I was in the room." Stop there, because that's the line.
+019. OWEN: She's right, so make it shorter: "I was in the room." Stop there. That's the whole line.
     오언: 맞는 말이에요. 더 짧게요. "저는 그 방에 있었습니다." 거기서 멈추세요. 그게 대사예요.
 
 020. DAN: "I was in the room."
@@ -77,20 +77,20 @@
 021. MARTY: And what do you say when I say "weak"?
     마티: 그럼 내가 "약하다"고 하면 뭐라고 할 거야?
 
-022. DAN: I used my father's line in 2038: "Weak is when you won't stand next to the people you work with." Should I use it again?
-    댄: 2038년엔 아버지 대사를 썼어요. "함께 일하는 사람들 옆에 서지 않는 게 약한 거다." 또 쓸까요?
+022. DAN: I used my father's line last October: "Weak is when you won't stand next to the people you work with." Should I use it again?
+    댄: 작년 10월엔 아버지 대사를 썼어요. "함께 일하는 사람들 옆에 서지 않는 게 약한 거다." 또 쓸까요?
 
-023. AISHA: No, because Brandt knows it now and he'll be ready. Frank, tell him what you found.
-    아이샤: 아뇨. 브랜트가 이제 알아서 대비할 거예요. 프랭크, 찾은 거 말해 줘요.
+023. AISHA: No, don't use it again. Brandt knows it now, and he'll be ready. Frank, tell him what you found.
+    아이샤: 아뇨, 다시 쓰지 마세요. 브랜트가 이제 알아서 대비할 거예요. 프랭크, 찾은 거 말해 줘요.
 
 024. FRANK: He's bringing a real nail from his store on stage for the closing.
     프랭크: 마무리 발언 때 자기 가게에서 진짜 못을 가져온대.
 
-025. DAN: How do you know that, Frank, and who on earth told you?
+025. DAN: Frank, how do you know that? Who on earth told you?
     댄: 그걸 어떻게 알아요, 프랭크? 대체 누가 말해 줬어요?
 
-026. FRANK: Gene told me, because he sold them the box with no wage insurance discount.
-    프랭크: 진이 말해 줬어. 걔가 그 상자를 팔았거든. 임금 보험 할인 없이.
+026. FRANK: Gene told me himself. He sold them the box himself, with no wage insurance discount.
+    프랭크: 진이 말해 줬어. 걔가 직접 그 상자를 팔았거든. 임금 보험 할인 없이.
 
 027. MARTY: There's no such thing as a wage insurance discount.
     마티: 임금 보험 할인 같은 건 없어.
@@ -98,11 +98,11 @@
 028. FRANK: Gene invented one for people he likes, and Brandt's people didn't ask.
     프랭크: 진이 자기가 좋아하는 사람들한테 해 주려고 만든 거야. 브랜트 쪽 사람들은 안 물어봤고.
 
-029. DAN: Then I'll bring the yellow pad, because he told me to in December.
+029. DAN: Then I'll bring the yellow pad. He told me to, back in December.
     댄: 그럼 난 노란 패드를 가져갈게요. 12월에 그 사람이 그러라고 했거든요.
 
-030. AISHA: Bring it, but don't read from it, just hold it, the way your father kept the Bible on the bus. You don't read it, because it's just there.
-    아이샤: 가져가세요. 그런데 읽진 마시고 그냥 들고 계세요. 아버님이 버스에 성경을 두셨던 것처럼요. 읽는 게 아니라 그냥 거기 있는 거예요.
+030. AISHA: Bring it, but don't read from it. Just hold it, the way your father kept the Bible on the bus. Nobody read it; it was just there.
+    아이샤: 가져가세요. 그런데 읽진 마시고 그냥 들고 계세요. 아버님이 버스에 성경을 두셨던 것처럼요. 아무도 안 읽었지만 그냥 거기 있었죠.
 
 031. SHORE: It's Tuesday, October sixteenth, nine p.m. in Pittsburgh. Good evening, I'm Ellen Shore, and this is the third and final presidential debate.
     쇼어: 10월 16일 화요일 밤 9시, 피츠버그입니다. 안녕하십니까, 엘렌 쇼어입니다. 세 번째이자 마지막 대선 토론입니다.
@@ -116,7 +116,7 @@
 034. SHORE: Mr. President, the economy shrank last year, so why should voters give you four more years?
     쇼어: 대통령님, 작년에 경제가 줄었습니다. 유권자들이 왜 4년을 더 드려야 합니까?
 
-035. DAN: Because the economy is growing again, slowly, two quarters in a row now. In the hard months I didn't pretend, because I said it was shrinking and it hurt, and then we did something.
+035. DAN: Because the economy is growing again, slowly, two quarters in a row now. In the hard months I didn't pretend. I said it was shrinking and it hurt, and then we did something.
     댄: 경제가 다시 성장하고 있기 때문입니다. 천천히, 이제 두 분기 연속이요. 힘든 달에도 저는 아닌 척하지 않았습니다. 줄어들고 있고 아프다고 말했고, 그다음에 행동했죠.
 
 036. DAN: It was a small, fast bill with Speaker Mabry from the other side: thirteen more weeks of unemployment checks, pay while you train for a new job, and help with the difference if you're over fifty and the new job pays less.
@@ -143,10 +143,10 @@
 043. SHORE: Please, the audience will stay quiet. Mr. President, you have one minute for a rebuttal.
     쇼어: 청중 여러분, 조용히 해 주십시오. 대통령님, 반박 1분입니다.
 
-044. DAN: Governor, you're right that it shrank on my watch, because I was there. But a man's job is the biggest thing in his life, and when we help him keep it, that isn't small. It only looks small from far away.
-    댄: 주지사님, 제 임기 중에 경제가 줄어든 건 맞습니다. 제가 거기 있었으니까요. 하지만 한 사람의 일자리는 그 사람 인생에서 가장 큰 것입니다. 그걸 지키도록 돕는 건 작은 일이 아닙니다. 멀리서 보면 작아 보일 뿐이죠.
+044. DAN: Governor, you're right that it shrank on my watch. I was there, after all. But a man's job is the biggest thing in his life, and when we help him keep it, that isn't small. It only looks small from far away.
+    댄: 주지사님, 제 임기 중에 경제가 줄어든 건 맞습니다. 제가 거기 있었죠. 하지만 한 사람의 일자리는 그 사람 인생에서 가장 큰 것입니다. 그걸 지키도록 돕는 건 작은 일이 아닙니다. 멀리서 보면 작아 보일 뿐이죠.
 
-045. SHORE: Next topic is foreign policy. Governor, you've said the President paid a dictator for American sailors, so please explain.
+045. SHORE: Next topic is foreign policy. Governor, you've said the President paid a dictator for American sailors. Can you explain that?
     쇼어: 다음 주제는 외교 정책입니다. 주지사님, 대통령이 미국 선원들을 위해 독재자에게 대가를 치렀다고 하셨는데, 설명해 주십시오.
 
 046. BRANDT: In 2037 Valdoria took the Hudson Star with twenty-three sailors. The President let medicine go to Valdoria, and then they let the sailors go. Folks, in my house, when someone takes your stuff, you don't send them a gift.
@@ -179,7 +179,7 @@
 055. KOSTAS: Yes! That's right!
     코스타스: 그렇죠! 맞아요!
 
-056. SHORE: Captain, please, because the audience must stay quiet during the answers.
+056. SHORE: Captain, please. The audience must stay quiet during the answers.
     쇼어: 선장님, 제발요. 답변하는 동안 청중은 조용히 해 주셔야 합니다.
 
 057. KOSTAS: Sorry, I'm Greek, and we can't help it.
@@ -188,7 +188,7 @@
 058. AUDIENCE: Ha! She's Greek, so let her talk!
     청중: 하하! 그리스 사람이래, 말하게 둬!
 
-059. OWEN: He said "I was in the room" once and then stopped, so I might cry.
+059. OWEN: He said "I was in the room" once and then stopped. I think I might cry.
     오언: "저는 그 방에 있었습니다." 한 번 말하고 멈췄어요. 울 것 같아요.
 
 060. DEV: The instant dial from Pennsylvania undecideds gave Kostas a seventy-eight and Brandt's "gift" a sixty-one.
@@ -197,22 +197,22 @@
 061. SHORE: Governor, let's talk about the shutdown. In October 2038 the government closed for six days, and you've called the President's walk to the Capitol a stunt.
     쇼어: 주지사님, 셧다운 얘기를 하죠. 2038년 10월 정부가 6일 동안 문을 닫았습니다. 대통령의 의사당 도보 행진을 쇼라고 하셨죠.
 
-062. BRANDT: Folks, walking isn't leading, because a man with a plan takes a car.
+062. BRANDT: Folks, walking isn't leading. A man with a plan takes a car.
     브랜트: 여러분, 걷는 건 이끄는 게 아닙니다. 계획이 있는 사람은 차를 타죠.
 
-063. AUDIENCE: Ha! That's a good one, Lucas, so give him another!
+063. AUDIENCE: Ha! That's a good one, Lucas! Give him another!
     청중: 하하! 그거 좋다, 루커스! 한 방 더 날려!
 
 064. MARTY: That's good, really good, and I didn't think of that one.
     마티: 그거 좋다. 진짜 좋아. 그건 생각 못 했네.
 
-065. AISHA: Marty, you're on our side, so please remember that tonight.
+065. AISHA: Marty, you're on our side. Please remember that tonight.
     아이샤: 마티, 우리 편이잖아요. 오늘 밤은 그거 좀 기억해 줘요.
 
-066. MARTY: I can admire the enemy, because it's free.
-    마티: 적을 감탄할 순 있지. 공짜잖아.
+066. MARTY: Admiring the enemy is free, Aisha.
+    마티: 적한테 감탄하는 건 공짜야, 아이샤.
 
-067. DAN: Governor, the Speaker asked me to walk. Speaker Vance, from my side, said, "If I call at midnight, walk over," and I promised her that in 2037. So I walked, because I keep promises, even the ones that look silly.
+067. DAN: Governor, the Speaker asked me to walk. Speaker Vance, from my side, said, "If I call at midnight, walk over," and I promised her that in 2037. So that night I walked. I keep my promises, even the ones that look silly.
     댄: 주지사님, 의장이 걸어오라고 했습니다. 우리 쪽 밴스 의장이 "자정에 전화하면 걸어오세요"라고 했고, 2037년에 그렇게 약속했습니다. 그래서 걸었습니다. 저는 약속을 지킵니다. 우스워 보이는 약속까지도요.
 
 068. DAN: Two hundred people walked with me, and one of them was an unpaid TSA officer named Keith Lomax, who carried his four-year-old daughter on his shoulders. He wasn't walking for a stunt, and neither was I.
@@ -227,13 +227,13 @@
 071. SHORE: Next is ethics. Mr. President, your adviser Martin Goldstein was investigated by a special counsel, with no charges but serious ethical lapses. Governor, you go first.
     쇼어: 다음은 윤리입니다. 대통령님, 고문 마틴 골드스타인이 특별검사 수사를 받았습니다. 기소는 없었지만 심각한 윤리적 과실이 있었죠. 주지사님 먼저 하시죠.
 
-072. BRANDT: Folks, I'll be fair, because the man wasn't charged. But he took money from an old client and called Congress, and the President hired him without asking, as the report says. That's his own friend, and that's weak.
+072. BRANDT: Folks, I'll be fair: the man wasn't charged. But he took money from an old client and called Congress, and the President hired him without asking, as the report says. That's his own friend, and that's weak.
     브랜트: 여러분, 공정하게 말하죠. 그 사람은 기소되지 않았습니다. 하지만 옛 의뢰인한테 돈을 받았고 의회에 전화했어요. 그리고 대통령은 묻지도 않고 그를 고용했죠. 보고서에 그렇게 나와 있습니다. 자기 친구예요. 약한 겁니다.
 
 073. MARTY: I'm being discussed on national television in Pittsburgh, so I'm going to need soup.
     마티: 피츠버그에서 전국 방송으로 내 얘길 하네. 수프가 필요하겠어.
 
-074. DAN: Governor Brandt is right, and everything he just said is true. Marty Goldstein is my friend, and he made mistakes, and I made one too, because I didn't ask him the next question.
+074. DAN: Governor Brandt is right, and everything he just said is true. Marty Goldstein is my friend, and he made mistakes. I made one too: I didn't ask him the next question.
     댄: 브랜트 주지사 말이 맞습니다. 방금 하신 말은 전부 사실입니다. 마티 골드스타인은 제 친구이고, 실수를 했습니다. 저도 하나 했죠. 다음 질문을 하지 않았습니다.
 
 075. DAN: I said so on television in December, and nobody made me. Now every adviser goes through the counsel's office first, including my friends, and especially my friends.
@@ -242,13 +242,13 @@
 076. DAN: And I didn't touch the investigation or call the Attorney General or the special counsel, as she said herself on camera. That's what a president is supposed to do when it's his friend, which is nothing.
     댄: 그리고 저는 수사에 손대지 않았습니다. 법무장관에게도, 특별검사에게도 전화하지 않았습니다. 특별검사가 카메라 앞에서 직접 그렇게 말했죠. 친구 일일 때 대통령이 해야 할 일은 그겁니다. 아무것도 안 하는 것.
 
-077. FRANK: Good, because that's the oppo, and he used it first, before Brandt could.
-    프랭크: 좋아. 그게 우리 상대 조사야. 브랜트보다 먼저 써먹었어.
+077. FRANK: That was very good. It was our oppo, and he used it before Brandt could.
+    프랭크: 아주 좋았어. 그게 우리 상대 조사였는데, 브랜트보다 먼저 써먹었어.
 
-078. SHORE: We're near the end, so it's time for two-minute closing statements, and Governor Brandt goes first by coin toss.
+078. SHORE: We're near the end. It's time for two-minute closing statements, and Governor Brandt goes first by coin toss.
     쇼어: 거의 끝났습니다. 2분씩 마무리 발언 시간입니다. 동전 던지기에 따라 브랜트 주지사가 먼저 하십니다.
 
-079. BRANDT: Folks, I'm going to keep it simple, because I brought something from my store in Mansfield. This is a nail.
+079. BRANDT: Folks, I'm going to keep it simple. I brought something from my store in Mansfield. This is a nail.
     브랜트: 여러분, 간단하게 하겠습니다. 맨스필드에 있는 제 가게에서 뭘 가져왔어요. 이건 못입니다.
 
 080. AISHA: Frank, you were right about the nail after all.
@@ -257,7 +257,7 @@
 081. FRANK: I'm always right about hardware.
     프랭크: 철물에 관해선 난 늘 맞아.
 
-082. BRANDT: My great-grandfather sold these in 1931. A nail doesn't need a speech or a story, because it holds two things together, and that's all. Folks, a nail is a nail.
+082. BRANDT: My great-grandfather sold these in 1931. A nail doesn't need a speech or a story. It holds two things together, and that's all. Folks, a nail is a nail.
     브랜트: 우리 증조할아버지가 1931년에 이걸 파셨습니다. 못은 연설도, 이야기도 필요 없어요. 두 개를 붙잡아 줄 뿐이죠. 그게 전부입니다. 여러분, 못은 못입니다.
 
 083. BRANDT: For four years you've had a president with a lot of stories, and I'm offering you a nail that's simple and strong. Four years is plenty. Thank you.
@@ -302,7 +302,7 @@
 096. DAN: Was that higher than the nail got?
     댄: 못보다 높게 나왔어요?
 
-097. DEV: The nail got seventy-four, because it was a very good nail.
+097. DEV: The nail got seventy-four. It was a very good nail.
     데브: 못은 74였어요. 아주 좋은 못이었거든요.
 
 098. AISHA: Facts first: we won the debate, which is one night. Feelings after: I'm proud of you.
@@ -311,13 +311,13 @@
 099. DAN: That's a feeling with no fact in it, Aisha, so that's cheating.
     댄: 그건 사실 없는 감정이에요, 아이샤. 반칙이죠.
 
-100. AISHA: I learned from the best. Now go to the spin room for ten minutes, and then the plane, because you're in Michigan at seven a.m.
+100. AISHA: I learned from the best. Now go to the spin room for ten minutes, and then the plane. You're in Michigan at seven a.m.
     아이샤: 최고한테서 배웠죠. 이제 스핀 룸에 10분 가세요. 그다음엔 비행기요. 아침 7시에 미시간이에요.
 
 101. OWEN: The spin room is next to the stage, where afterward everybody's people tell reporters their side won.
     오언: 스핀 룸은 무대 옆에 있어요. 끝나고 나면 양쪽 사람들이 기자들한테 자기 편이 이겼다고 말하는 데예요.
 
-102. MARTY: It's called spinning, like a top, so don't use any of my old tricks, kid.
+102. MARTY: It's called spinning, like a top. Don't use any of my old tricks, kid.
     마티: 팽이처럼 돌린다고 스핀이야. 꼬마, 내 옛날 수법은 하나도 쓰지 마.
 
 103. DAN: What should I say, then?
@@ -332,7 +332,7 @@
 106. DAN: Captain Kostas, you yelled "yes" on national television tonight.
     댄: 코스타스 선장님, 오늘 밤 전국 방송에서 "그렇죠!"라고 외치셨어요.
 
-107. KOSTAS: I'm Greek. My crew watched in Baltimore, and all twenty-three called in twelve minutes to say, "Captain, sit down."
+107. KOSTAS: Like I said, I'm Greek. My crew watched in Baltimore, and all twenty-three called in twelve minutes to say, "Captain, sit down."
     코스타스: 그리스 사람이잖아요. 우리 선원들이 볼티모어에서 봤는데, 스물세 명 전원이 12분 안에 전화해서 "선장님, 앉으세요"라고 했어요.
 
 108. DAN: You never sit down, Captain, not even on a ship.
@@ -344,7 +344,7 @@
 110. DAN: That's the Ikaria test for husbands.
     댄: 그게 이카리아의 남편 시험이죠.
 
-111. KOSTAS: She says it's for presidents too, because it's the same test. Good night, sir. My crew first. Then me. Then the cargo.
+111. KOSTAS: She says it works for presidents too, since it's the same test. Good night, sir. My crew first. Then me. Then the cargo.
     코스타스: 대통령한테도 그렇대요. 같은 시험이래요. 안녕히 주무세요, 대통령님. 내 선원 먼저, 그다음 나, 그다음 화물.
 
 112. ELENA: Danny, give me one minute. You looked tired at minute sixty-two, at the car line.
@@ -366,12 +366,12 @@
     준: 밤 11시 10분, 기내예요. 대통령님, 어머님이 거스네 팩스 번호로 전화하셨어요. 마무리 발언 끝나고 5분마다 거셨어요.
 
 118. ROSE: Danny, you finally answered. I watched at Gus's on the big TV with forty people, and Mrs. Kalogeropoulos dropped her fork three times.
-    로즈: 대니, 드디어 받네. 거스네 큰 텔레비전으로 40명이랑 봤어. 칼로예로풀로스 부인이 포크를 세 번 떨어뜨렸어.
+    로즈: 대니, 드디어 받네. 거스네 큰 텔레비전으로 40명이랑 봤어. 칼로게로풀로스 부인이 포크를 세 번 떨어뜨렸어.
 
 119. DAN: Three times is a record.
     댄: 세 번이면 신기록이네.
 
-120. ROSE: She dropped it once for the captain, once for "finish my shift," and once for the nail, because she liked the nail. She says Brandt is handsome.
+120. ROSE: She dropped it once for the captain, once for "finish my shift," and once for the nail. She liked the nail, and she says Brandt is handsome.
     로즈: 선장 때 한 번, "교대를 마치고 싶다" 때 한 번, 못 때 한 번. 못이 마음에 들었대. 브랜트가 잘생겼대.
 
 121. DAN: Ma, please tell her she can't vote for him.
@@ -401,8 +401,8 @@
 129. DAN: I promise I'll be there on November seventh, the morning after.
     댄: 11월 7일, 다음 날 아침에 갈게. 약속해.
 
-130. ROSE: Write it on the pad. Good night, you were good, and it's three more weeks.
-    로즈: 패드에 적어. 잘 자. 잘했어. 3주 남았다.
+130. ROSE: Write it on the pad. Good night. You were good, and now it's three more weeks.
+    로즈: 패드에 적어. 잘 자. 잘했어. 이제 3주 남았다.
 
 131. DAN: June, who else called while I was on stage?
     댄: 준, 내가 무대에 있는 동안 또 누가 전화했어요?
@@ -413,8 +413,8 @@
 133. DAN: What was the word?
     댄: 무슨 단어요?
 
-134. JUNE: It was "Counted," and that's all, just "counted."
-    준: "셌음." 그게 다예요. 그냥 "셌음."
+134. JUNE: Just one word: "Counted."
+    준: 딱 한 단어요. "셌음."
 
 135. DAN: Carl watched it, probably with the sound off.
     댄: 칼이 봤네요. 아마 소리 끄고요.
@@ -434,7 +434,7 @@
 140. DAN: Did Isabel know they'd do it tonight?
     댄: 이사벨은 오늘 밤 그럴 걸 알았을까요?
 
-141. JUNE: I don't know, because her phone is off. Lupe sent the church group the website with a question mark.
+141. JUNE: I don't know yet. Her phone is off. Lupe sent the church group the website with a question mark.
     준: 모르겠어요. 전화기가 꺼져 있어요. 루페 여사님이 교회 모임에 웹사이트 링크를 물음표랑 같이 보냈어요.
 
 142. MARTY: Kid, that's not an accident, because nothing launches during a debate by accident. Somebody wanted it seen.
@@ -446,23 +446,23 @@
 144. DAN: Then I need to talk to Isabel, not tomorrow but tonight.
     댄: 그럼 이사벨이랑 얘기해야겠어요. 내일 말고 오늘 밤에요.
 
-145. AISHA: Her phone is off, sir, so you can't reach her.
+145. AISHA: Her phone is off, sir. You can't reach her.
     아이샤: 전화기가 꺼져 있어요, 대통령님. 연락이 안 돼요.
 
-146. DAN: Then call Lupe, because Lupe's phone is always on.
+146. DAN: Then call Lupe instead. Lupe's phone is always on.
     댄: 그럼 루페 여사님한테 전화해요. 루페 여사님 전화는 늘 켜져 있으니까.
 
 147. JUNE: Lupe called us, sir, and she said, "She's not hiding. She's ashamed. There's a difference."
     준: 루페 여사님이 먼저 전화하셨어요, 대통령님. "숨는 게 아니야. 부끄러운 거야. 그건 달라"라고 하셨어요.
 
-148. DAN: Ashamed of what?
+148. DAN: What's she ashamed of?
     댄: 뭐가 부끄럽대요?
 
 149. JUNE: She said, "Ask her yourself, in person. Come to Yuma, and bring an appetite."
     준: "직접 물어봐. 얼굴 보고. 유마로 와. 배고프게 해서 와"라고 하셨어요.
 
-150. DAN: Let me say it plain. Tonight I defended a record with dirt on it, and the dirt held, while a man with a nail was very good. And in the middle of it, someone started building 2044, so I'm going to Yuma.
-    댄: 쉽게 말할게요. 오늘 밤 저는 흙 묻은 기록을 방어했고, 그 흙은 버텼어요. 못을 든 남자는 아주 잘했고요. 그런데 그 와중에 누군가 2044년을 짓기 시작했어요. 그래서 저는 유마에 갑니다.
+150. DAN: Let me say it plain. Tonight I defended a record with dirt on it, and the dirt held. A man with a nail was very good, too. And in the middle of it, someone started building 2044, so I'm going to Yuma.
+    댄: 쉽게 말할게요. 오늘 밤 저는 흙 묻은 기록을 방어했고, 그 흙은 버텼어요. 못을 든 남자도 아주 잘했고요. 그런데 그 와중에 누군가 2044년을 짓기 시작했어요. 그래서 저는 유마에 갑니다.
 
 ---
 
@@ -473,7 +473,7 @@
 - **I was in the room.** — 저는 그 방에 있었습니다 / (015, 019–020, 054, 090)
 - **a rebuttal** — 반박 / (032, 043, 069)
 - **a closing statement** — 마무리 발언 / (078–092)
-- **on his watch** — 그의 임기(책임) 중에 / (041, 062)
+- **on his watch** — 그의 임기(책임) 중에 / (041, 044)
 - **It only looks small from far away.** — 멀리서 보면 작아 보일 뿐이다 / (044)
 - **My crew first. Then me. Then the cargo.** — 내 선원 먼저, 그다음 나, 그다음 화물 / (054, 111)
 - **an instant poll / a dial** — 실시간 조사 / 다이얼 반응 / (060, 095)
