@@ -7,14 +7,14 @@
 > - 배경: Athena Diner, 선거의 밤(2032년 11월 2일 화 밤 8시 45분~새벽 1시 30분) → 같은 다이너, 새벽 4시 → 퀸즈 선거관리위원회 개표실 참관석(11월 5일 금 오후 6시). 11월 초.
 > - 등장인물: Dan, Elena, Sam, Zoe, Rose, Kevin, Nicky, Gus, Aisha, June, Marty, Gil, Frank, Ben(전화), Hank(전화), Terrence, Anchor, Douglas Hartley(전화), Ira Feld(선거 담당 변호사, 새 단역), BOE Clerk(선관위 개표 직원, 새 단역), Audience
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "too close to call", "precincts reporting", "outstanding ballots", "absentee / mail ballot", "postmarked", "affidavit ballot", "cure", "automatic recount", "concede", "Count every vote."
+> - 이번 화의 핵심 표현: "too close to call", "precincts reporting", "a rounding error", "absentee / mail ballot", "postmarked", "affidavit ballot", "cure", "automatic recount", "concede", "Count every vote."
 > - 복선/연결: 16화 "선거의 밤은 다이너에서"·거스의 단어 · 8화 경선의 밤(9시 20분) · 7화·8화 "진 사람이 먼저 전화한다" · 행크의 몬태나 · 테런스 · 아버지의 성경(→18화)
 
 ---
 
 ## 대본
 
-001. GUS: Chairman, sit in the window booth, because I moved the tables for fifty-one people.
+001. GUS: Chairman, sit in the window booth. I moved the tables for fifty-one people.
     거스: 위원장님, 창가 부스에 앉아. 쉰한 명 앉게 테이블 옮겼어.
 
 002. DAN: Gus, you actually closed the diner, on a Tuesday night?
@@ -23,7 +23,7 @@
 003. GUS: It's the first time since the 2003 blackout, and the sign says "Closed for Democracy."
     거스: 2003년 정전 이후 처음이야. 간판에 "민주주의로 휴업"이라고 써 놨어.
 
-004. ROSE: Danny, sit and eat, because the polls close at nine and you can't change anything now. So eat.
+004. ROSE: Danny, sit and eat. The polls close at nine, and you can't change anything now, so eat.
     로즈: 대니, 앉아서 먹어. 투표는 아홉 시에 끝나. 이제 네가 바꿀 수 있는 건 없어. 그러니 먹어.
 
 005. DAN: Ma, I'm really not hungry tonight, not even a little.
@@ -71,7 +71,7 @@
 019. KEVIN: We're winning!
     케빈: 우리가 이기고 있어!
 
-020. MARTY: We're not winning, so sit down, Lieutenant. Early vote and mail is city-heavy this year, so it's ours, and when Election Day comes in from upstate, it moves.
+020. MARTY: We're not winning, so sit down, Lieutenant. Early vote and mail are city-heavy this year, which makes them ours, and when Election Day comes in from upstate, it moves.
     마티: 이기는 거 아니야. 앉아, 경위님. 올해 사전 투표랑 우편은 도시 비중이 커. 우리 표지. 업스테이트 선거 당일 표가 들어오면 움직여.
 
 021. NICKY: How much does it move, Marty?
@@ -80,7 +80,7 @@
 022. MARTY: Nobody knows, Nicky. That's why they call it an election, not math.
     마티: 아무도 몰라, 니키. 그래서 선거라고 부르는 거야. 수학이 아니라.
 
-023. ROSE: It's nine-twenty, Danny, so look at the clock. Last time, at nine-twenty, you were losing.
+023. ROSE: It's nine-twenty, Danny. Look at the clock. Last time, at nine-twenty, you were losing.
     로즈: 9시 20분이야, 대니. 시계 봐. 지난번 9시 20분엔 네가 지고 있었어.
 
 024. DAN: And now I'm winning at nine-twenty.
@@ -89,10 +89,10 @@
 025. ROSE: That's what worries me, because I like you losing at nine-twenty. It means you win later.
     로즈: 그게 걱정이야. 난 네가 9시 20분에 지고 있는 게 좋아. 그래야 나중에 이기거든.
 
-026. GUS: Don't say anything, nobody say anything, because it's bad luck. I'm wiping the counter.
+026. GUS: Don't say anything, nobody say anything. It's bad luck, and I'm wiping the counter.
     거스: 아무 말도 하지 마. 아무도. 재수 없어. 난 카운터 닦는다.
 
-027. AISHA: It's ten-fifteen with forty-four percent of precincts, and it's Reardon fifty-one, Hartley forty-nine, because upstate is coming in.
+027. AISHA: It's ten-fifteen with forty-four percent of precincts, and it's Reardon fifty-one, Hartley forty-nine, with upstate coming in.
     아이샤: 10시 15분, 개표구 44%. 레이든 51, 하틀리 49. 업스테이트가 들어오고 있어요.
 
 028. JUNE: In St. Lawrence County it's Hartley fifty-four, Reardon forty-six.
@@ -116,40 +116,40 @@
 034. ZOE: What does that mean? Did he vote for you?
     조이: 그게 무슨 뜻이야? 아빠 찍었대?
 
-035. DAN: It means he thought about it in the booth, and that's all I need to know, because the booth is the booth.
+035. DAN: It means he thought about it in the booth, and that's all I need to know. The booth is the booth.
     댄: 기표소에서 고민했다는 뜻이야. 내가 알아야 할 건 그게 다야. 기표소는 기표소니까.
 
 036. JUNE: In Erie County, which is Buffalo, it's Reardon fifty-five, Hartley forty-five. Stan sent wings to the diner again, and a delivery guy is outside.
     준: 이리 카운티, 버펄로요. 레이든 55, 하틀리 45. 스탠이 또 다이너로 윙을 보냈어요. 배달원이 밖에 있어요.
 
-037. GUS: Wings, in my diner, from Buffalo? Fine, tonight only, so put them in the back.
+037. GUS: Wings, in my diner, from Buffalo? Fine, tonight only. Put them in the back.
     거스: 윙? 내 다이너에? 버펄로에서? 좋아, 오늘 밤만이야. 뒤에 갖다 놔.
 
-038. AISHA: It's eleven o'clock with seventy-two percent, and it's Reardon fifty point four, Hartley forty-nine point six, so it's getting closer.
+038. AISHA: It's eleven o'clock with seventy-two percent, and it's Reardon fifty point four, Hartley forty-nine point six. It's getting closer.
     아이샤: 열한 시, 72%. 레이든 50.4, 하틀리 49.6. 점점 좁혀져요.
 
 039. TERRENCE: Congressman, sorry, Congressman! They called the twenty-seventh, and I won with seventy-one percent.
     테런스: 의원님! 죄송해요, 의원님! 27선거구 발표됐어요. 저 이겼어요. 71%요.
 
-040. DAN: Terrence, congratulations, really, because you're a congressman.
+040. DAN: Terrence, congratulations, really. You're a congressman.
     댄: 테런스! 축하해요, 진심으로. 이제 하원의원이네요.
 
-041. TERRENCE: I'm Congressman-elect, because Ben says I have to say "elect" until January. Aunt Dee called and said, "Now buy a better coat, because Washington is cold in a different way."
+041. TERRENCE: I'm Congressman-elect. Ben says I have to say "elect" until January. Aunt Dee called and said, "Now buy a better coat. Washington is cold in a different way."
     테런스: 하원의원 당선인이요. 벤이 1월까진 "당선인"이라고 해야 한대요. 디 이모가 전화해서 "이제 더 좋은 코트 사. 워싱턴은 다른 식으로 추워"라고 했어요.
 
-042. DAN: She's right, because it is.
+042. DAN: She's right about that. It is.
     댄: 그분 말이 맞아요. 진짜 그래요.
 
 043. TERRENCE: And the case list is coming on January third, Rosa says, and it's four hundred and six now.
     테런스: 그리고 민원 목록은 로사가 1월 3일에 넘겨준대요. 이제 406건이에요.
 
-044. AISHA: It's eleven-forty with eighty-five percent, and it's Hartley fifty point one, Reardon forty-nine point nine, so he's ahead.
+044. AISHA: It's eleven-forty with eighty-five percent, and it's Hartley fifty point one, Reardon forty-nine point nine. He's ahead.
     아이샤: 11시 40분, 85%. 하틀리 50.1, 레이든 49.9. 저쪽이 앞서요.
 
 045. KEVIN: He's ahead now? How did that happen so fast, Aisha?
     케빈: 이제 저쪽이 앞선다고? 어떻게 그렇게 빨리, 아이샤?
 
-046. AISHA: It's Long Island and Westchester, because the suburbs came in late, like they always do. Big counties count slowly.
+046. AISHA: It's Long Island and Westchester. The suburbs came in late, like they always do, since big counties count slowly.
     아이샤: 롱아일랜드랑 웨스트체스터요. 교외가 늦게 들어왔어요. 늘 그래요. 큰 카운티는 개표가 느려요.
 
 047. ROSE: Now he's losing, good, so now I can relax.
@@ -158,19 +158,19 @@
 048. ELENA: Rose, that's really not how it works, you know.
     엘레나: 로즈, 그런 식으로 되는 게 아닌 거 아시잖아요.
 
-049. ROSE: In this family, that's exactly how it works, so ask John, every card game.
+049. ROSE: In this family, that's exactly how it works. Ask John, every card game.
     로즈: 우리 집에선 딱 그렇게 돼. 존한테 물어봐. 카드 판마다 그랬어.
 
-050. JUNE: Your phone says Montana, so it's Hank.
+050. JUNE: Your phone says Montana. It's Hank.
     준: 전화요. 몬태나예요. 행크요.
 
-051. HANK: Reardon, they called it! It's ten o'clock here and midnight there, and I got fifty-two percent! The rancher from Missoula called me first, because she's very classy, with more cows and more class.
+051. HANK: Reardon, they called it! It's ten o'clock here and midnight there, and I got fifty-two percent! The rancher from Missoula called me first. She's very classy, with more cows and more class.
     행크: 레이든! 발표됐어! 여긴 열 시, 거긴 자정이지. 52%야! 미줄라 목장주가 먼저 전화했어. 아주 품위 있어. 소도 더 많고 품위도 더 있고.
 
 052. DAN: Hank, Senator Pruitt, congratulations.
     댄: 행크, 프루잇 상원의원님, 축하해요.
 
-053. HANK: It's Senator-elect, because Jolene says "elect," and Jolene's the campaign manager. What about you?
+053. HANK: It's Senator-elect. Jolene says "elect," and Jolene's the campaign manager. What about you?
     행크: 상원의원 당선인이야. 졸린이 "당선인"이래. 졸린이 선거본부장이잖아. 당신은?
 
 054. DAN: I'm behind by two-tenths of a point, with fifteen percent left.
@@ -224,13 +224,13 @@
 070. GUS: I know, and I'll find a way.
     거스: 알아. 방법을 찾을 거야.
 
-071. BEN: And there's one more thing: if the final margin is half a percent or less, there's an automatic hand recount, because that's state law. Half a percent is about thirty-five thousand votes.
+071. BEN: And there's one more thing: if the final margin is half a percent or less, there's an automatic hand recount. That's state law, and half a percent is about thirty-five thousand votes.
     벤: 그리고 하나 더요. 최종 격차가 0.5% 이하면 자동으로 수작업 재검표를 해요. 주법이에요. 0.5%면 약 3만 5천 표예요.
 
 072. DAN: So if I win by less than thirty-five thousand, we count everything again, by hand.
     댄: 그러니까 3만 5천 표 미만으로 이기면 전부 다시 세는 거네요. 손으로.
 
-073. BEN: Every paper ballot, all seven million, by hand, would take until December. I've already made a second spreadsheet for that.
+073. BEN: Every paper ballot, all seven million of them, counted by hand. It would take until December, and I've already made a second spreadsheet for that.
     벤: 종이 투표지 7백만 장 전부를 손으로요. 12월까지 걸릴 거예요. 그것용 스프레드시트도 벌써 하나 더 만들었어요.
 
 074. JUNE: Dan, your phone says Hartley.
@@ -248,7 +248,7 @@
 078. DAN: It's rule four, which Catherine Wynn made up: whoever loses calls first.
     댄: 규칙 넷이요. 캐서린 윈이 만들었죠. 진 사람이 먼저 전화하기.
 
-079. HARTLEY: That's a good rule, because Catherine always makes good rules. And Congressman, my people want me to go on TV and say I won, but I'm not going to.
+079. HARTLEY: That's a good rule. Catherine always makes good rules. And Congressman, my people want me to go on TV and say I won, but I'm not going to.
     하틀리: 좋은 규칙이네요. 캐서린은 늘 좋은 규칙을 만들어요. 그리고 의원님, 우리 쪽 사람들은 내가 TV에 나가서 이겼다고 말하길 원해요. 그런데 안 할 거예요.
 
 080. DAN: Why not, Governor, when you're the one who's ahead?
@@ -257,7 +257,7 @@
 081. HARTLEY: Because I don't know if I won, and I don't say things I don't know. I learned that from a guard in Hollow, and from a man who said "I don't know" on a highway in Ohio. Your daughter told a reporter.
     하틀리: 내가 이겼는지 모르니까요. 모르는 건 말 안 해요. 할로의 교도관한테 배웠어요. 그리고 오하이오 고속도로에서 "모르겠다"고 한 남자한테서요. 따님이 기자한테 말했더군요.
 
-082. ZOE: I did, in Rochester, and I'm sorry, but he was nice.
+082. ZOE: I did, in Rochester. I'm sorry, but he was nice.
     조이: 제가 그랬어요. 로체스터에서요. 죄송해요. 기자가 친절해서요.
 
 083. HARTLEY: Good night, Congressman, and count everything. I'll be up, and my wife says I'm a terrible loser and a worse winner, so we'll find out which.
@@ -266,11 +266,11 @@
 084. AISHA: Dan, there are forty reporters outside on Ditmars, and they want something, anything. You don't have to, though.
     아이샤: 댄, 디트마스 거리에 기자 마흔 명이 있어요. 뭐라도 듣고 싶어 해요. 안 하셔도 되지만요.
 
-085. DAN: I'll say four words, and that's it.
-    댄: 네 단어만 말할게요. 그게 다예요.
+085. DAN: I'll say three words, and that's it.
+    댄: 세 단어만 말할게요. 그게 다예요.
 
-086. MARTY: Four words, not five, boychik, four.
-    마티: 네 단어. 다섯 개 말고. 보이칙, 넷.
+086. MARTY: Three words, not four, boychik, three.
+    마티: 세 단어. 네 개 말고. 보이칙, 셋.
 
 087. DAN: Thank you all for waiting so late, and I'm going to say one thing: count every vote.
     댄: 늦게까지 기다려 주셔서 감사합니다. 하나만 말씀드리겠습니다. 모든 표를 세 주십시오.
@@ -281,7 +281,7 @@
 089. DAN: That's it: count every vote, and then we'll know. Good night.
     댄: 그게 다입니다. 모든 표를 세 주십시오. 그러면 알게 됩니다. 안녕히 주무십시오.
 
-090. GUS: Inside, everybody inside, because it's cold, and I'm making more terrible coffee, the worst I've ever made, on purpose.
+090. GUS: Inside, everybody inside. It's cold, and I'm making more terrible coffee, the worst I've ever made, on purpose.
     거스: 들어와. 다들 들어와. 춥다. 커피 더 탈게. 끔찍한 커피. 내 평생 제일 끔찍하게. 일부러.
 
 091. ELENA: It's four a.m., Danny, and everybody went home. Marty's asleep in booth six, and Sam's asleep in booth two, with his glove.
@@ -302,7 +302,7 @@
 096. ROSE: I'm not going home. Your father waited for the first bus every morning for twenty-six years, at four-thirty, in the cold, so I can wait at four in the morning in a warm diner.
     로즈: 안 가. 네 아버지는 26년 동안 매일 새벽 네 시 반에 추운 데서 첫차를 기다렸어. 난 새벽 네 시에 따뜻한 다이너에서 기다릴 수 있어.
 
-097. GUS: She's been here since seven, and she ate three times, because I counted.
+097. GUS: She's been here since seven, and she ate three times. I counted.
     거스: 일곱 시부터 여기 있었어. 세 번 먹었어. 내가 셌지.
 
 098. ROSE: I eat when I'm nervous, you talk, and Gus wipes. Everybody has a thing.
@@ -320,7 +320,7 @@
 102. GUS: Then I say "Chairman" until January, and then I say "Danny," like when you were seven. That's not so bad.
     거스: 그럼 1월까진 "위원장님"이라고 하고, 그다음엔 "대니"라고 하지. 네가 일곱 살 때처럼. 그것도 나쁘지 않아.
 
-103. ROSE: Danny, come here and sit, because I brought something in my bag, just in case.
+103. ROSE: Danny, come here and sit. I brought something in my bag, just in case.
     로즈: 대니, 이리 와서 앉아. 가방에 뭘 가져왔어. 혹시 몰라서.
 
 104. DAN: What is it?
@@ -344,7 +344,7 @@
 110. ELENA: Rose, can I hold it for a minute, please?
     엘레나: 로즈, 잠깐만 들어 봐도 될까요?
 
-111. ROSE: Hold it, because it's not fragile. It was on a bus for twenty-six years, and nothing is more fragile than a bus driver's back, and he was fine.
+111. ROSE: Hold it. It's not fragile. It was on a bus for twenty-six years, and nothing is more fragile than a bus driver's back, and he was fine.
     로즈: 들어 봐. 안 깨져. 26년을 버스에 있었어. 버스 기사 허리보다 약한 건 없는데 그 사람은 멀쩡했어.
 
 112. ELENA: There's a page folded, right here.
@@ -359,16 +359,16 @@
 115. ROSE: You know that verse, Danny, by heart, after all these years?
     로즈: 그 구절을 아는구나, 대니? 이렇게 세월이 지났는데 외워서?
 
-116. DAN: Father Elias read it at Dad's funeral in 2019, because you asked him. You said, "He talks the most, so he should read about silence."
+116. DAN: Father Elias read it at Dad's funeral in 2019, after you asked him to. You said, "He talks the most, so he should read about silence."
     댄: 2019년 아버지 장례식 때 엘리아스 신부님이 읽으셨잖아요. 엄마가 부탁했죠. "말이 제일 많은 분이니 침묵에 대해 읽으셔야죠"라고요.
 
-117. ROSE: I said that about a priest? That's very funny, because I'm very funny when I'm sad.
+117. ROSE: I said that about a priest? That's very funny. I'm very funny when I'm sad.
     로즈: 내가 신부님한테 그런 말을 했어? 웃기네. 난 슬플 때 아주 웃기거든.
 
 118. ELENA: Danny, if you win, you'll use it in January, for the oath.
     엘레나: 대니, 이기면 1월에 그걸 쓰게 될 거야. 선서할 때.
 
-119. DAN: Let's not say "if you win," because it's four a.m., and Gus will throw us out.
+119. DAN: Let's not say "if you win." It's four a.m., and Gus will throw us out.
     댄: "이기면"이라고 하지 말자. 새벽 네 시야. 거스가 쫓아낼 거야.
 
 120. GUS: I won't throw you out, I'll throw out the word "if," and that's different.
@@ -383,7 +383,7 @@
 123. ROSE: It's a long night, and long nights are not bad, they're long. Your father drove the night shift for six years, and he said long is just long. It isn't bad until somebody makes it bad.
     로즈: 긴 밤이야. 긴 밤은 나쁜 게 아니야. 긴 거지. 네 아버지는 6년 동안 야간 운행을 했어. 긴 건 그냥 긴 거래. 누가 나쁘게 만들기 전까진 나쁜 게 아니라고.
 
-124. MARTY: She's right, and I'm awake, because old men don't sleep. We just listen.
+124. MARTY: She's right, and I'm awake. Old men don't sleep. We just listen.
     마티: 맞는 말이야. 나 깨어 있어. 늙은이는 안 자. 그냥 듣지.
 
 125. SAM: Me too, I'm awake. Can we get pizza at four a.m.? Is that allowed?
@@ -402,18 +402,18 @@
     아이라: 화요일 밤엔 그쪽이 1만 8천 앞섰고, 수요일엔 9,100, 목요일엔 2,300이었어요. 도시 우편투표가 들어오고 있어요. 천천히요.
 
 130. ZOE: I'm on video from the library in Ann Arbor, where I'm supposed to be writing a paper. So what's the number?
-    조이: 앤아버 도서관에서 영상통화 중이야. 리포트 써야 하는데. 숫자 뭐야?
+    조이: 앤아버 도서관에서 영상 통화 중이야. 리포트 써야 하는데. 숫자 뭐야?
 
 131. DAN: We're two thousand three hundred behind, as of Thursday.
     댄: 목요일 기준으로 2,300표 뒤져.
 
-132. IRA: There's also something called curing, because some mail ballots have a problem, like a missing signature or the wrong envelope. The voter gets a letter and a few days to fix it, and that's curing.
+132. IRA: There's also something called curing. Some mail ballots have a problem, like a missing signature or the wrong envelope, and the voter gets a letter and a few days to fix it. That's curing.
     아이라: 보정이라는 것도 있어요. 어떤 우편투표엔 문제가 있거든요. 서명이 빠졌다든지 봉투가 잘못됐다든지요. 그럼 유권자한테 편지가 가고 며칠 안에 고칠 수 있어요. 그게 보정이에요.
 
 133. JUNE: Local 540 is calling every voter with a cure letter, and Yvonne has had forty people on phones in the union hall since Wednesday.
     준: 540지부가 보정 편지 받은 유권자한테 다 전화하고 있어요. 이본이 수요일부터 노조 회관에서 마흔 명을 전화에 붙여 놨어요.
 
-134. FRANK: And I've been sitting here since Wednesday, watching, on my own time. I'm good at watching people count, because it's like a stakeout, but with envelopes.
+134. FRANK: And I've been sitting here since Wednesday, watching, on my own time. I'm good at watching people count. It's like a stakeout, but with envelopes.
     프랭크: 그리고 난 수요일부터 여기 앉아서 보고 있어. 내 시간에. 사람들 세는 거 지켜보는 건 잘해. 잠복근무 같은 거야. 봉투랑 하는 거지.
 
 135. DAN: Frank, you really don't have to be here all week.
@@ -428,13 +428,13 @@
 138. GIL: Four thousand one hundred twelve, Danny, is that number again. Mrs. Ortiz's envelopes were four hundred twelve, and the House bill was twenty-two fourteen, so everything is twelves and fours.
     길: 4,112. 대니, 또 그 숫자야. 오르티스 부인 봉투가 412개였고, 하원 법안은 2214였잖아. 전부 12랑 4야.
 
-139. FRANK: Don't start, Gil, because numbers are numbers.
+139. FRANK: Don't start, Gil. Numbers are numbers.
     프랭크: 시작하지 마, 길. 숫자는 숫자야.
 
-140. IRA: Here it comes, because the state website updates in two minutes. Every county reports at six-fifteen on Fridays.
+140. IRA: Here it comes. The state website updates in two minutes, and every county reports at six-fifteen on Fridays.
     아이라: 이제 나와요. 주 웹사이트가 2분 뒤에 업데이트돼요. 금요일엔 모든 카운티가 6시 15분에 보고해요.
 
-141. AISHA: Nobody say anything, because that's Gus's rule, even here.
+141. AISHA: Nobody say anything. That's Gus's rule, even here.
     아이샤: 아무도 말하지 마요. 거스 규칙이에요. 여기서도요.
 
 142. ELENA: Danny, hold my hand, not for luck, just to hold it.
@@ -443,13 +443,13 @@
 143. IRA: It's six-fifteen, statewide. Okay, okay: Reardon three million, six hundred eighty-one thousand, two hundred four. Hartley three million, six hundred eighty-one thousand, nine hundred—no, wait.
     아이라: 6시 15분, 주 전체. 자, 자. 레이든 368만 1,204. 하틀리 368만 1,9—아니, 잠깐만요.
 
-144. IRA: I read it wrong, so let me read it again, slowly. Reardon three million, six hundred eighty-one thousand, two hundred four. Hartley three million, six hundred eighty, nine hundred ninety-two.
+144. IRA: I read it wrong, so let me read it again, slowly. Reardon three million, six hundred eighty-one thousand, two hundred four. Hartley three million, six hundred eighty thousand, nine hundred ninety-two.
     아이라: 잘못 읽었어요. 다시 천천히 읽을게요. 레이든 368만 1,204. 하틀리 368만 992.
 
 145. JUNE: That's—that's two hundred and twelve, two hundred twelve votes, so we're ahead by two hundred and twelve.
     준: 그럼—그럼 212표예요. 212표. 우리가 212표 앞서요.
 
-146. MARTY: Don't say "ahead," don't say anything, because there are still a hundred and forty thousand ballots out there. Boychik, two hundred twelve is a rounding error.
+146. MARTY: Don't say "ahead," and don't say anything. There are still a hundred and forty thousand ballots out there. Boychik, two hundred twelve is a rounding error.
     마티: "앞선다"고 하지 마. 아무 말도 하지 마. 아직 14만 표가 남았어. 보이칙, 212표는 반올림 오차야.
 
 147. ZOE: Sam would round it up to three hundred. Dad, it's two hundred twelve, so text Sam. It's not three a.m., but text him anyway.
@@ -461,7 +461,7 @@
 149. DAN: It's in my inside pocket, next to Ruth's check, and it has been since Tuesday.
     댄: 안주머니에 있어요. 루스 수표 옆에요. 화요일부터요.
 
-150. DAN: Let me say it plain: two hundred twelve votes, with a hundred and forty thousand left, and my father's Bible in my pocket. Nobody says the word, so count every vote.
+150. DAN: Let me say it plain: two hundred twelve votes, with a hundred and forty thousand left, and my father's Bible in my pocket. Nobody says the word. Count every vote.
     댄: 쉽게 말할게요. 212표. 14만 표 남았고. 아버지 성경은 내 주머니에 있어요. 아무도 그 단어는 말하지 않기. 모든 표를 세세요.
 
 ---
