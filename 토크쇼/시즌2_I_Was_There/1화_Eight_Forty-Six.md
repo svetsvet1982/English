@@ -98,7 +98,7 @@
     대니얼: 그 벽을 지켜보는 게 일이었습니까?
 
 028. SAMUEL: To keep an eye on it, and to act when something changed. Most shifts, nothing changes that the system can't handle by itself.
-    새뮤얼: 계속 살피다가 뭔가 달라지면 조치하는 거였죠. 대부분의 근무 때는 시스템이 알아서 처리 못 할 변화는 없습니다.
+    새뮤얼: 계속 살피다가 뭔가 달라지면 조치하는 거였죠. 대부분의 근무에서는 시스템이 알아서 처리하지 못할 변화가 생기지 않습니다.
 
 029. DANIEL: How long had you been doing the job by that summer?
     대니얼: 그해 여름까지 그 일을 얼마나 하셨습니까?
@@ -170,7 +170,7 @@
     대니얼: 선생님은 무엇을 하셨습니까?
 
 052. SAMUEL: I picked up the phone to Northgate and started to shed load. That means cutting off some neighborhoods on purpose to save the rest.
-    새뮤얼: 노스게이트로 전화를 들고 부하를 차단하기 시작했습니다. 나머지를 살리려고 일부 동네를 일부러 끊는 거예요.
+    새뮤얼: 노스게이트와 연결된 수화기를 들고 부하를 차단하기 시작했습니다. 나머지를 살리려고 일부 동네를 일부러 끊는 거예요.
 
 053. DANIEL: Did it work?
     대니얼: 효과가 있었습니까?
@@ -188,7 +188,7 @@
     대니얼: 관제실도 전기가 나갔습니까? 거긴 보호되는 줄 알았는데요.
 
 058. SAMUEL: We were. The backup took about eight seconds to kick in. Eight seconds is very long when you're sitting in the dark, holding a phone.
-    새뮤얼: 보호되죠. 비상 전원이 들어오는 데 팔 초쯤 걸렸습니다. 어둠 속에서 수화기를 들고 앉아 있으면 팔 초는 아주 깁니다.
+    새뮤얼: 보호됐죠. 비상 전원이 들어오는 데 팔 초쯤 걸렸습니다. 어둠 속에서 수화기를 들고 앉아 있으면 팔 초는 아주 깁니다.
 
 059. DANIEL: What went through your mind during those eight seconds?
     대니얼: 그 팔 초 동안 무슨 생각이 드셨습니까?
@@ -224,7 +224,7 @@
     대니얼: 그럼 거기까지 하겠습니다. 그날 밤 선생님의 일에 대해 사람들이 아직 오해하는 게 있습니까?
 
 070. SAMUEL: They imagine a big switch. They think someone should have flipped it back on. In fact, you have to rebuild the grid piece by piece, very carefully.
-    새뮤얼: 커다란 스위치를 상상하세요. 누군가 다시 올렸어야 했다고 생각하죠. 실제로는 전력망을 한 조각씩 아주 조심스럽게 다시 세워야 합니다.
+    새뮤얼: 사람들은 커다란 스위치를 떠올려요. 누군가 다시 올렸어야 했다고 생각하죠. 실제로는 전력망을 한 조각씩 아주 조심스럽게 다시 세워야 합니다.
 
 071. DANIEL: Which is why it took until eight fifty-two the following evening.
     대니얼: 그래서 이튿날 저녁 8시 52분까지 걸렸군요.
@@ -254,7 +254,7 @@
     새뮤얼: 효자시네요.
 
 080. DANIEL: It was just what you do. You'd have done the same for your daughter.
-    대니얼: 누구나 그랬을 일입니다. 선생님도 따님을 위해 그렇게 하셨을 거예요.
+    대니얼: 누구라도 그렇게 했을 겁니다. 선생님도 따님을 위해 그렇게 하셨을 거예요.
 
 081. SAMUEL: I didn't, though. I stayed at my desk. So I suppose we each had somewhere we thought we had to be.
     새뮤얼: 하지만 저는 그러지 않았죠. 책상을 지켰어요. 각자 꼭 있어야 한다고 생각한 곳이 있었던 모양입니다.
@@ -285,10 +285,10 @@
 089. DANIEL: Can I ask about the log? "Nothing unusual to report." You said it as if it tasted bad.
     대니얼: 근무일지 얘기 여쭤봐도 될까요? "특이 사항 없음." 쓴 걸 삼킨 것처럼 말씀하시던데요.
 
-090. SAMUEL: In a control room, that sentence doesn't mean nothing's happening. It means nothing's happening that we haven't got used to.
+090. SAMUEL: In a control room, that sentence doesn't mean nothing's happening. It means nothing's happening that we haven't gotten used to.
     새뮤얼: 관제실에서 그 문장은 아무 일도 없다는 뜻이 아닙니다. 우리에게 익숙해지지 않은 일은 없다는 뜻이죠.
 
-091. DANIEL: And what had you got used to?
+091. DANIEL: And what had you gotten used to?
     대니얼: 그럼 뭐에 익숙해져 계셨습니까?
 
 092. SAMUEL: Ask me another time.
@@ -334,7 +334,7 @@
 | 6 | I distinctly remember | 똑똑히 기억한다 | 074 |
 | 7 | It must have been | ~였음에 틀림없다, ~였을 것이다 | 056 |
 | 8 | on duty | 근무 중인 | 023 |
-| 9 | trip (a line) | (선로를) 차단시키다 | 032, 046 |
+| 9 | trip (a line) | (선로를) 차단시키다, (선로가) 차단되다 | 032, 046 |
 | 10 | as far as I knew | 내가 아는 한(당시에는) | 036 |
 
 ### 겉뜻과 속뜻 (040)
@@ -347,7 +347,7 @@
 
 | 형태 | 예문 | 턴 |
 |---|---|---|
-| had been + p.p./형용사 (과거 시점까지의 상태) | It had been over ninety-five degrees for six days. | 034 |
+| had been + 보어 (과거 시점까지의 상태) | It had been over ninety-five degrees for six days. | 034 |
 | had + p.p. (앞서 일어난 일) | The line had tripped. | 046 |
 | must have + p.p. (과거에 대한 강한 추정) | From a kitchen window, it must have looked that way. | 064 |
 | should have + p.p. (했어야 했다) | They think someone should have flipped it back on. | 070 |

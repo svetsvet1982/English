@@ -51,10 +51,10 @@
     미셸: 제 판본에서는 그 애가 뛰었어요. 몇 년째 저녁 모임에서 "뛰었다"고 말해 왔죠.
 
 013. THEO: Do you want to start there tonight, or work up to it?
-    테오: 오늘은 그 얘기부터 하시겠어요, 아니면 천천히 가시겠어요?
+    테오: 오늘은 그 얘기부터 하시겠어요, 아니면 차근차근 들어가시겠어요?
 
 014. MICHELLE: Don't let me work up to anything. I'm very good at it, and we'd run out of time.
-    미셸: 천천히 가게 두지 마세요. 제가 그걸 아주 잘해서 시간이 모자랄 거예요.
+    미셸: 뜸 들이게 두지 마세요. 제가 뜸 들이기를 워낙 잘해서 시간이 모자랄 거예요.
 
 015. DANIEL: Noted. Excuse me, my sister again.
     대니얼: 기억해 둘게요. 실례합니다, 또 동생이네요.
@@ -62,7 +62,7 @@
 016. THEO: Didn't you call her back?
     테오: 다시 전화 안 했어요?
 
-017. DANIEL: I texted. Now she says, "I rang you at eleven that night. I remember music."
+017. DANIEL: I texted. Now she says, "I called you at eleven that night. I remember music."
     대니얼: 문자는 했어. 이번엔 이러네. "그날 밤 열한 시에 내가 전화했잖아. 음악 소리 났던 거 기억해."
 
 018. THEO: Music? On your six-mile walk?
@@ -94,7 +94,7 @@
 026. DANIEL: Were there armed men?
     대니얼: 무장한 사람들이 정말 있었습니까?
 
-027. MICHELLE: Not one that we ever found. But you don't know that at ten thirty on a black street.
+027. MICHELLE: Not one that we ever found. But you don't know that at ten thirty on a pitch-black street.
     미셸: 한 명도 확인되지 않았어요. 하지만 캄캄한 거리의 밤 열 시 반에는 그걸 알 수가 없죠.
 
 028. DANIEL: What did you see when your flashlight found him?
@@ -221,7 +221,7 @@
     대니얼: 이제는 다른 체포들도 되짚어 보십니까?
 
 069. MICHELLE: Some. I train new officers, and I make them write what the body did before they write what they think it meant.
-    미셸: 몇 건은요. 저는 신임 경찰을 가르치는데, 상대가 어떤 의도였는지 쓰기 전에 몸이 무엇을 했는지부터 쓰게 합니다.
+    미셸: 몇 건은요. 저는 신임 경찰을 가르치는데, 그게 무슨 뜻이었다고 생각하는지 쓰기 전에 몸이 무엇을 했는지부터 쓰게 합니다.
 
 070. DANIEL: Can anyone be certain of what they saw in the dark?
     대니얼: 어둠 속에서 본 것을 누가 확신할 수 있을까요?
@@ -273,7 +273,7 @@
 
 ## ③ 방송 후
 
-086. THEO: And we're off. Sergeant, can I get that coffee machine arrested now?
+086. THEO: And we're off the air. Sergeant, can I get that coffee machine arrested now?
     테오: 끝났습니다. 경사님, 이제 저 커피 머신 체포해 주실 수 있어요?
 
 087. MICHELLE: Not without evidence. I've learned my lesson.

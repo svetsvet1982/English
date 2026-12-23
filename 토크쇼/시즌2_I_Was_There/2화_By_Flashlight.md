@@ -143,7 +143,7 @@
     대니얼: 의사는 어디 있었습니까?
 
 043. ANA: In surgery, two floors down, with a patient who couldn't be left. He said he'd come as soon as he could, which in hospitals can mean anything.
-    애나: 두 층 아래 수술실에서, 자리를 비울 수 없는 환자를 보고 있었어요. 가능한 한 빨리 오겠다고 했는데, 병원에서 그 말은 언제든 될 수 있다는 뜻이죠.
+    애나: 두 층 아래 수술실에서, 자리를 비울 수 없는 환자를 보고 있었어요. 가능한 한 빨리 오겠다고 했는데, 병원에서 그 말은 언제가 될지 아무도 모른다는 뜻이죠.
 
 044. DANIEL: So it was you.
     대니얼: 그러니까 선생님 혼자였군요.

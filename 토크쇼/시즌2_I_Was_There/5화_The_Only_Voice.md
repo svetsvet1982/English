@@ -21,7 +21,7 @@
     대니얼: 그건 제 의자예요. 선생님 자리는 맞은편이고요.
 
 003. ROSIE: I haven't sat on the guest side of a microphone in twenty years, and I don't care for it at all, because from here I can't reach a single button.
-    로지: 마이크의 손님 쪽에 앉아 본 지 이십 년 됐는데 영 마음에 안 들어요. 여기서는 버튼 하나도 손이 안 닿잖아.
+    로지: 마이크의 손님 쪽에 앉아 본 지 이십 년 됐는데 영 마음에 안 들어요. 여기서는 버튼 하나도 손이 안 닿잖아요.
 
 004. THEO: We could swap, and you could interview him.
     테오: 자리를 바꿔서 이분을 인터뷰하셔도 돼요.
@@ -33,7 +33,7 @@
     대니얼: 아무도요. 원래 이렇게 말해요.
 
 007. ROSIE: It's how you talk when you want people to think you're sure.
-    로지: 사람들이 당신이 확신한다고 믿길 바랄 때 그렇게 말하는 거예요.
+    로지: 사람들한테 확신에 차 보이고 싶을 때 그렇게 말하는 거예요.
 
 008. THEO: Oh, I like her. Can she come every week?
     테오: 와, 저분 마음에 들어요. 매주 오시면 안 돼요?
@@ -42,7 +42,7 @@
     대니얼: 그거 신발 상자예요?
 
 010. ROSIE: Fifteen cassettes and a handwritten list. I had the calls running through an old tape deck in the corner, and whatever happened to me afterward, I never taped over them.
-    로지: 카세트 열다섯 개랑 손으로 쓴 목록이에요. 구석의 낡은 녹음기로 전화를 돌려 놨었는데, 그 뒤로 무슨 일이 있어도 한 번도 덮어쓰지 않았죠.
+    로지: 카세트 열다섯 개랑 손으로 쓴 목록이에요. 구석의 낡은 녹음기로 전화를 돌려 놨었는데, 그 뒤로 무슨 일을 겪었어도 한 번도 덮어쓰지 않았죠.
 
 011. THEO: Cassettes? Even then?
     테오: 카세트요? 그때도요?
@@ -107,7 +107,7 @@
     대니얼: 왜 그렇게 하셨습니까?
 
 031. ROSIE: Because each of them was sitting there thinking it might just be their own fuse. Once they knew it was everyone, they stopped poking around in their cellars in the dark and breaking their ankles.
-    로지: 다들 자기 집 퓨즈만 나갔나 하고 있었을 테니까요. 모두가 그렇다는 걸 알고 나면 캄캄한 지하실을 뒤지다 발목을 삐는 일이 없거든요.
+    로지: 다들 자기 집 퓨즈만 나갔나 하고 있었을 테니까요. 모두가 그렇다는 걸 알고 나면 캄캄한 지하실을 뒤지다 발목을 부러뜨리는 일이 없어지거든요.
 
 032. DANIEL: At that stage, did you have any official information to work with?
     대니얼: 그 시점에 참고할 만한 공식 정보는 있었습니까?
@@ -142,7 +142,7 @@
 042. DANIEL: Such as?
     대니얼: 이를테면요?
 
-043. ROSIE: Plenty. A woman rang in a terrible state to say that the bridge had collapsed. She said she had been told by a police officer, and I very nearly read it out.
+043. ROSIE: Plenty. A woman called in a terrible state to say that the bridge had collapsed. She said she had been told by a police officer, and I very nearly read it out.
     로지: 많았죠. 한 여자분이 거의 넋이 나가서 다리가 무너졌다고 전화했어요. 경찰한테 들었다고 하더군요. 하마터면 그대로 읽을 뻔했어요.
 
 044. DANIEL: What stopped you?
@@ -277,7 +277,7 @@
     테오: 끝. 두 분 삼 분 넘겼는데, 하나도 안 자를 거예요.
 
 087. ROSIE: Not bad, Brooks. You only lowered your voice twice.
-    로지: 나쁘지 않았어요, 브룩스. 목소리 깐 건 두 번뿐이었어.
+    로지: 나쁘지 않았어요, 브룩스. 목소리 깐 건 두 번뿐이었어요.
 
 088. DANIEL: I'll work on it. Do you ever think about the boy?
     대니얼: 고쳐 보겠습니다. 그 아이 생각을 가끔 하세요?
@@ -294,7 +294,7 @@
 092. THEO: What happens to the shoebox? Because our archive would look after it beautifully.
     테오: 그 신발 상자는 어떻게 하실 거예요? 저희 자료실에서 아주 잘 모실 수 있는데.
 
-093. ROSIE: Your archive can wait. I'm having them copied, and I've got people to ring first.
+093. ROSIE: Your archive can wait. I'm having them copied, and I've got people to call first.
     로지: 자료실은 좀 기다려요. 복사를 맡길 거고, 먼저 전화 돌릴 사람들이 있어요.
 
 094. DANIEL: Take all the time you need. It's a long list.
@@ -304,10 +304,10 @@
     로지: 몇 명은 영영 못 찾을 거예요. 이름이랑 전화한 시각, 가진 게 그게 다니까.
 
 096. DANIEL: If a few copies would help us prepare, send whatever you're allowed to.
-    대니얼: 저희 준비에 도움이 될 만한 게 있으면, 허락된 건 뭐든 보내 주세요.
+    대니얼: 사본 몇 개라도 있으면 저희 준비에 도움이 될 겁니다. 허락되는 건 뭐든 보내 주세요.
 
-097. ROSIE: I'll pick you out some good ones. Get some sleep, you look grey.
-    로지: 괜찮은 걸로 골라 보낼게. 잠 좀 자요, 얼굴이 흙빛이야.
+097. ROSIE: I'll pick you out some good ones. Get some sleep, you look gray.
+    로지: 괜찮은 걸로 골라 보낼게요. 잠 좀 자요, 얼굴이 흙빛이에요.
 
 098. THEO: She's right, you do. Are you coming down with something?
     테오: 맞아요, 진짜 그래요. 어디 아픈 거 아니에요?

@@ -47,7 +47,7 @@
 011. NADIA: Is it? You must break it all the time.
     나디아: 그래요? 시도 때도 없이 어기실 것 같은데.
 
-012. THEO: He does it before breakfast. Daniel, your sister's at reception.
+012. THEO: He does it before breakfast. Daniel, your sister's at the front desk.
     테오: 아침도 먹기 전에 어기죠. 대니얼, 여동생이 안내 데스크에 와 있어요.
 
 013. DANIEL: She's here? In the building?
@@ -65,8 +65,8 @@
 017. DANIEL: My sister. We disagree about a time of day.
     대니얼: 여동생이요. 하루 중 어느 때였는지를 두고 생각이 달라요.
 
-018. NADIA: People can go years on less than that. I have, over a great deal more.
-    나디아: 그보다 작은 일로도 몇 년씩 가죠. 저는 훨씬 큰 일로 그랬고요.
+018. NADIA: People can go years without speaking over less than that. I have, over a great deal more.
+    나디아: 그보다 작은 일로도 몇 년씩 말을 안 하고 지내죠. 저는 훨씬 큰 일로 그랬고요.
 
 019. THEO: Two minutes, you two. Nadia, do you want the lights down a little?
     테오: 두 분, 이 분 남았어요. 나디아, 조명 좀 낮춰 드릴까요?
@@ -94,7 +94,7 @@
 026. DANIEL: How did you come to have it?
     대니얼: 어떻게 갖게 되셨습니까?
 
-027. NADIA: Printing it was part of my job. On the Monday after, I was told to print it, file it and close the folder.
+027. NADIA: Printing it was part of my job. The following Monday, I was told to print it, file it and close the folder.
     나디아: 출력하는 게 제 업무였어요. 그다음 월요일에, 출력해서 철하고 폴더를 닫으라는 지시를 받았어요.
 
 028. DANIEL: And you did?
@@ -206,7 +206,7 @@
     대니얼: 그게 다였습니까? 고생도 보고서도 아니고, 그 말이었다고요?
 
 064. NADIA: Ten years, and "at this time" was still going. I realized they could wait much longer than the people involved. I'd been telling myself that somebody would force it out of them eventually.
-    나디아: 십 년이 지났는데도 '현재'가 계속되고 있더라고요. 회사는 당사자들보다 훨씬 오래 기다릴 수 있다는 걸 깨달았어요. 언젠가는 누가 억지로라도 받아 낼 거라고 스스로에게 말해 왔는데 말이죠.
+    나디아: 십 년이 지났는데도 '현재로서는'이 계속되고 있더라고요. 회사는 당사자들보다 훨씬 오래 기다릴 수 있다는 걸 깨달았어요. 언젠가는 누가 억지로라도 받아 낼 거라고 스스로에게 말해 왔는데 말이죠.
 
 065. DANIEL: Some will ask why you didn't come forward when it could have made a difference.
     대니얼: 뭔가 달라질 수 있었을 때는 왜 나서지 않았느냐고 묻는 분들이 있을 겁니다.
@@ -229,7 +229,7 @@
 071. DANIEL: You said you'd explain why you won't read it tonight.
     대니얼: 오늘 읽지 않는 이유를 설명하겠다고 하셨죠.
 
-072. NADIA: There's a person behind one of those lines. He should hear it from someone who'll look at him, not from a television.
+072. NADIA: There's a person behind one of those lines. He should hear it from someone who'll look at him, not from the TV.
     나디아: 그 줄 중 하나 뒤에는 사람이 있어요. 텔레비전이 아니라, 얼굴을 마주 보는 사람에게서 들어야 해요.
 
 073. DANIEL: Have you contacted him?

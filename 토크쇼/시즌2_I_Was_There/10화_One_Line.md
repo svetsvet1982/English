@@ -143,7 +143,7 @@
     대니얼: 월시 씨도 포함해서요?
 
 043. EDDIE: Including me. It was never a relay, I want to be clear about that. But I had once initialed a visual inspection from the window of my truck, so I'm in no position to act shocked.
-    에디: 저도요. 계전기는 한 번도 아니었다는 건 분명히 해 두죠. 하지만 트럭 창문으로 보고 육안 점검란에 서명한 적이 있으니, 놀란 척할 자격은 없습니다.
+    에디: 저도요. 계전기를 그런 식으로 넘긴 적은 한 번도 없다는 건 분명히 해 두죠. 하지만 트럭 창문으로 보고 육안 점검란에 서명한 적이 있으니, 놀란 척할 자격은 없습니다.
 
 044. DANIEL: So you wrote your draft. What did it say?
     대니얼: 그래서 초안을 쓰셨죠. 뭐라고 쓰셨습니까?
@@ -203,7 +203,7 @@
     대니얼: 상사가 잘못을 은폐했고 당신은 따랐을 뿐이라고 볼 수도 있습니다. 맞는 말입니까?
 
 063. EDDIE: It's half fair. He turned a blind eye in June, and I looked the other way in August.
-    에디: 절반만 맞아요. 그 사람은 유월에 눈감았고, 저는 팔월에 눈감았습니다.
+    에디: 절반만 맞아요. 그 사람은 유월에 눈감았고, 저는 팔월에 모르는 척 외면했습니다.
 
 064. DANIEL: His signature caused harm. Did your deletion?
     대니얼: 그분의 서명은 피해를 낳았습니다. 월시 씨가 지운 것도 그랬습니까?
@@ -283,7 +283,7 @@
     대니얼: 좋은 소식 같은데요.
 
 089. EDDIE: The best she's got. Listen, whatever's on that tape, you're allowed to feel sick about it.
-    에디: 아내로서는 최고의 표현이죠. 있잖아요, 그 테이프에 뭐가 들었든 속이 메스꺼운 건 당연한 거예요.
+    에디: 아내로서는 최고의 표현이죠. 있잖아요, 그 테이프에 뭐가 들었든 속이 뒤집혀도 이상할 거 없어요.
 
 090. DANIEL: Who said it had anything to do with me?
     대니얼: 그게 저랑 상관있다고 누가 그랬어요?
@@ -294,7 +294,7 @@
 092. THEO: Daniel, the editor wants notes for the online version. Anything to cut?
     테오: 대니얼, 온라인판 때문에 편집자가 의견을 달래요. 잘라 낼 부분 있어요?
 
-093. DANIEL: Cut the part where I say I set off the minute the lights went. No, wait, that's from the first show.
+093. DANIEL: Cut the part where I say I set off the minute the lights went out. No, wait, that's from the first show.
     대니얼: 불 나가자마자 출발했다고 한 부분 잘라 줘. 아니, 잠깐, 그건 첫 방송이었지.
 
 094. THEO: You want something cut from the first episode? It's been online for weeks.

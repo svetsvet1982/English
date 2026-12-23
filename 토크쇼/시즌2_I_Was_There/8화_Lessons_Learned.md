@@ -107,7 +107,7 @@
     대니얼: 사람들은 이미 겁에 질려 있지 않았습니까?
 
 031. HELEN: They were, but I couldn't see them. I was in a basement operations room with its own generator, a great deal of cold coffee, and excellent lighting, surrounded by people whose job was to sound calm.
-    헬렌: 그랬죠. 하지만 제 눈에는 보이지 않았어요. 저는 자체 발전기가 있는 지하 상황실에서 잔뜩 쌓인 식은 커피와 훌륭한 조명, 차분하게 말하는 게 일인 사람들에게 둘러싸여 있었으니까요.
+    헬렌: 그랬죠. 하지만 제 눈에는 보이지 않았어요. 저는 자체 발전기가 있는 지하 상황실에 있었으니까요. 식은 커피는 넘쳐 나고 조명은 훌륭했고, 차분하게 말하는 게 일인 사람들에게 둘러싸여 있었죠.
 
 032. DANIEL: So the one place that wasn't dark was where the decisions were made.
     대니얼: 그러니까 유일하게 어둡지 않은 곳에서 결정이 내려졌군요.
@@ -125,7 +125,7 @@
     대니얼: 뭐라고 답하셨습니까?
 
 037. HELEN: "Give it an hour." I've heard those four words in my sleep.
-    헬렌: "한 시간만 보죠." 그 말이 꿈에도 들려요.
+    헬렌: "한 시간만 지켜보죠." 그 말이 꿈에도 들려요.
 
 038. DANIEL: When midnight came and nothing changed, what happened?
     대니얼: 자정이 되었는데 아무것도 달라지지 않자 어떻게 됐습니까?
@@ -149,7 +149,7 @@
     대니얼: 시민들은 말 그대로도, 비유적으로도 깜깜한 상태였군요.
 
 045. HELEN: They were. And in the gap, they made their own news: armed gangs on the east side, poisoned water, a fire at the port that never happened. By one o'clock we were being asked to deny things we had never imagined.
-    헬렌: 그랬습니다. 그 공백을 시민들이 자기들의 뉴스로 채웠어요. 동쪽의 무장 강도, 오염된 수돗물, 있지도 않았던 항구 화재까지요. 한 시쯤 되니 상상도 못 한 일들을 부인해 달라는 요청이 들어오더군요.
+    헬렌: 그랬습니다. 시민들은 직접 뉴스를 만들어 그 공백을 채웠어요. 동쪽의 무장 강도, 오염된 수돗물, 있지도 않았던 항구 화재까지요. 한 시쯤 되니 상상도 못 한 일들을 부인해 달라는 요청이 들어오더군요.
 
 046. DANIEL: Who finally made you step up to the microphone?
     대니얼: 결국 누가 마이크 앞에 서게 만들었습니까?
@@ -197,7 +197,7 @@
     대니얼: 어떤 교훈이었습니까?
 
 061. HELEN: If you have to ask, the sentence did its job. It doesn't say who learned them, or what, or whether anyone had been wrong.
-    헬렌: 물으셔야 할 정도라면 그 문장이 제 몫을 한 겁니다. 누가 무엇을 배웠는지, 누가 잘못했는지 아무 말도 없으니까요.
+    헬렌: 물으셔야 할 정도라면 그 문장이 제 몫을 한 겁니다. 누가 배웠는지, 뭘 배웠는지, 누가 잘못하긴 했는지조차 말하지 않으니까요.
 
 062. DANIEL: It closes the subject.
     대니얼: 문제를 덮는 문장이군요.
@@ -214,7 +214,7 @@
 066. DANIEL: What do you mean, the number you preferred?
     대니얼: 마음에 드는 숫자라니, 무슨 뜻입니까?
 
-067. HELEN: One engineer on a call said it could be a full day. I weighed that up against "midnight" for perhaps thirty seconds.
+067. HELEN: One engineer on a call said it could be a full day. I weighed that against "midnight" for perhaps thirty seconds.
     헬렌: 통화 중에 어느 기술자가 하루가 꼬박 걸릴 수도 있다고 했어요. 저는 그 말을 "자정"과 견줘 봤는데, 아마 삼십 초쯤이었을 겁니다.
 
 068. DANIEL: And it took twenty-four hours.
@@ -273,7 +273,7 @@
 
 ## ③ 방송 후
 
-086. THEO: That's us. Mayor, your car's on its way, going the legal direction this time.
+086. THEO: That's a wrap. Mayor, your car's on its way, going the legal direction this time.
     테오: 끝났습니다. 시장님, 차 오고 있어요. 이번엔 법대로 된 방향으로요.
 
 087. HELEN: Thank you both. I feel as though I've put down something heavy, and I'm not sure where.
@@ -335,7 +335,7 @@
 | 7 | ought to have p.p. | ~했어야 했다 | 051 |
 | 8 | the buck stops (with me) | 최종 책임은 (나에게) 있다 | 071 |
 | 9 | play down | 축소해서 말하다 | 065 |
-| 10 | weigh up | 비교해 따져 보다 | 067 |
+| 10 | weigh ~ against | ~을 …와 견주어 따져 보다 | 067 |
 
 ### 겉뜻과 속뜻 (059)
 

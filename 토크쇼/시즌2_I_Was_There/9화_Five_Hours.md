@@ -14,7 +14,7 @@
 
 ## ① 대기실
 
-001. JUNE: Omar, you've done your buttons up wrong.
+001. JUNE: Omar, you've buttoned your shirt wrong.
     준: 오마르, 단추 잘못 채웠어요.
 
 002. OMAR: I have not. Oh. I have.
@@ -56,7 +56,7 @@
 014. JUNE: Listen to what?
     준: 뭘 들어요?
 
-015. DANIEL: Some old radio audio. Nothing that concerns today.
+015. DANIEL: Some old radio audio. Nothing to do with today.
     대니얼: 옛날 라디오 녹음이요. 오늘 일과는 상관없어요.
 
 016. THEO: Also, Beth called the office. Twice.
@@ -91,7 +91,7 @@
 025. JUNE: Not at all, and we didn't hit it off at once. I'd been visiting my lawyer, who works far too late, and this man got in on the ninth floor.
     준: 전혀요. 처음부터 죽이 맞은 것도 아니었고요. 저는 야근이 지나치게 잦은 변호사를 만나고 오는 길이었고, 이 사람이 구 층에서 탔어요.
 
-026. OMAR: I held the door for her. That's the sum of what I'd done in her life.
+026. OMAR: I held the door for her. That was the sum total of my role in her life.
     오마르: 제가 문을 잡아 드렸죠. 이분 인생에서 제가 한 일은 그게 전부였어요.
 
 027. DANIEL: And then?
@@ -115,7 +115,7 @@
 033. DANIEL: How did you pass the time?
     대니얼: 시간은 어떻게 보냈습니까?
 
-034. OMAR: Badly, at first. I paced up and down, which in a space that size means turning around on the spot.
+034. OMAR: Badly, at first. I paced up and down, which in a space that size means turning around in place.
     오마르: 처음엔 형편없이 보냈죠. 왔다 갔다 서성였는데, 그만한 공간에서는 제자리에서 빙빙 도는 거예요.
 
 035. JUNE: I told him to sit down before he used up all the air. That broke the ice.
@@ -187,7 +187,7 @@
 057. DANIEL: You're both quite sure?
     대니얼: 두 분 다 확신하십니까?
 
-058. OMAR: She swears that it was me. I can still hear her, very small, saying she didn't want to die in her good shoes.
+058. OMAR: She swears that it was me. I can still hear her tiny voice saying she didn't want to die in her good shoes.
     오마르: 이분은 저였다고 맹세해요. 하지만 좋은 구두를 신은 채 죽기 싫다던 아주 작은 목소리가 아직도 들려요.
 
 059. JUNE: I did say that about the shoes. I was perfectly calm when I said it.
@@ -247,7 +247,7 @@
 077. DANIEL: And later?
     대니얼: 나중에는요?
 
-078. OMAR: In November. She asked me about it at lunch three times running, in exactly the same words, and after the third time I rang him from the table before the soup had arrived.
+078. OMAR: In November. She asked me about it at lunch three times running, in exactly the same words, and after the third time I called him from the table before the soup had arrived.
     오마르: 십일월에요. 이분이 점심때마다 똑같은 말로 세 번 연달아 물으셨고, 세 번째에는 수프가 나오기도 전에 식탁에서 전화를 걸었어요.
 
 079. DANIEL: You'd have gone on putting it off?
@@ -260,7 +260,7 @@
     대니얼: 무슨 일이 있었는지 합의도 못 하면서, 어떻게 십 년을 연락하며 지내셨습니까?
 
 082. JUNE: We agree that he was there. That's the part I needed.
-    준: 이 사람이 거기 있었다는 데에는 합의해요. 내게 필요한 건 그 부분이었어요.
+    준: 이 사람이 거기 있었다는 건 둘 다 인정해요. 내게 필요한 건 그 부분이었어요.
 
 083. DANIEL: Mrs. Porter, Mr. Haddad, thank you both.
     대니얼: 포터 부인, 하다드 씨, 두 분 모두 감사합니다.
@@ -274,7 +274,7 @@
 ## ③ 방송 후
 
 086. THEO: Lovely. Omar, your taxi's waiting. June, yours is right behind it.
-    테오: 좋았어요. 오마르, 택시 대기 중이고요. 준, 바로 뒤에 타실 차가 있어요.
+    테오: 좋았어요. 오마르, 택시 대기 중이고요. 준, 택시는 바로 뒤에 있어요.
 
 087. OMAR: We'll share one. She only lives twenty minutes past me.
     오마르: 같이 탈게요. 우리 집에서 이십 분만 더 가면 이분 댁이에요.

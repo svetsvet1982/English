@@ -21,7 +21,7 @@
     새뮤얼: 이리 주세요. 저랑은 오랜 친구예요.
 
 003. ROSIE: I brought the tape player. It's older than the girl in the corner, so nobody breathe on it.
-    로지: 카세트 플레이어 가져왔어. 저기 구석에 있는 아가씨보다 나이가 많으니까, 아무도 입김도 불지 마.
+    로지: 카세트 플레이어 가져왔어. 저기 구석에 있는 아가씨보다 나이가 많으니까, 아무도 거기다 입김 불지 마.
 
 004. SOPHIE: I'm nineteen. Is that a thing you wind with a pencil?
     소피: 저 열아홉인데요. 그거 연필로 감는 거예요?
@@ -65,7 +65,7 @@
 017. DANIEL: Very. Any advice?
     대니얼: 아주 많이. 조언 있어요?
 
-018. SOPHIE: Don't swear blind about anything.
+018. SOPHIE: Don't swear up and down about anything.
     소피: 뭐든 맹세까지 하면서 우기지는 마세요.
 
 019. TYLER: And say it fast. The slow ones give you time to make it nicer.
@@ -142,7 +142,7 @@
 042. TYLER: And "Sure it is"? You told me that you'd heard me, so what did you think you said back?
     타일러: 그럼 "어련하시겠어"는요? 제 말을 들었다고 하셨잖아요. 뭐라고 대꾸했다고 생각하세요?
 
-043. MICHELLE: If you've got it, I probably said it. That doesn't square with what I told myself about being careful. I'd been telling people for ten years that I check everything twice.
+043. MICHELLE: If you've got it, I probably said it. That doesn't square with what I told myself about being careful. I've been telling people for ten years that I check everything twice.
     미셸: 그쪽 기억에 있다면 아마 말했겠죠. 조심스럽게 일했다고 스스로 말해 온 것과는 맞지 않네요. 저는 십 년 동안 뭐든 두 번 확인하는 사람이라고 말하고 다녔거든요.
 
 044. TYLER: I took two chocolate bars as well. I said it last time, and I want it counted tonight.
@@ -163,7 +163,7 @@
 049. MICHELLE: I was scared. I've never put that in any report.
     미셸: 무서웠어요. 어떤 보고서에도 그건 쓴 적이 없어요.
 
-050. DANIEL: Then on the speed, will you two agree to differ?
+050. DANIEL: Then on the speed, will you two agree to disagree?
     대니얼: 그럼 속도에 관해서는 서로 다르다는 것으로 합의하시겠습니까?
 
 051. TYLER: On the speed, fine. Not on the word.
@@ -191,7 +191,7 @@
     대니얼: (녹음) 대니예요. 앵커 바에 있어요. 아버지랑 연락이 안 돼요. 오 층에 사시는데.
 
 059. DANIEL: That's me. She asked if I could get over there, and I said, "Soon. I'll just wait till it cools down a bit."
-    대니얼: 저 사람이 접니다. 가 볼 수 있겠냐고 묻자 저는 "곧요. 조금만 선선해지면 갈게요"라고 했습니다.
+    대니얼: 저 사람이 접니다. 가 볼 수 있겠냐고 묻자 저는 "좀 있다가요. 조금만 선선해지면 갈게요"라고 했습니다.
 
 060. DANIEL: I told you I was at his door before eleven. I stayed at the Anchor until three, and got there after six. A neighbor had gone up long before me.
     대니얼: 저는 열한 시 전에 아버지 문 앞에 있었다고 말씀드렸습니다. 실은 세 시까지 앵커 바에 있다가 여섯 시가 넘어 도착했습니다. 이웃이 저보다 한참 먼저 올라가 보셨고요.
@@ -242,7 +242,7 @@
     대니얼: 인정합니다. 제 것은 실수라고 부를 수 없을 것 같아요.
 
 076. SAMUEL: Then let me ask what you'd ask me. If we can all be this wrong, is any of it worth keeping?
-    새뮤얼: 그럼 대니얼이라면 저한테 물었을 걸 묻죠. 우리 모두 이렇게까지 틀릴 수 있다면, 간직할 가치가 있는 게 있나요?
+    새뮤얼: 그럼 대니얼이 저한테 했을 법한 질문을 할게요. 우리 모두 이렇게까지 틀릴 수 있다면, 간직할 가치가 있는 게 있나요?
 
 077. DANIEL: I've thought about that all week. Alone, none of us had the whole night. I certainly didn't. Samuel had a screen, Michelle had a flashlight, and I had a version I liked.
     대니얼: 일주일 내내 그 생각을 했습니다. 혼자서는 누구도 그 밤 전체를 갖고 있지 않았어요. 저는 더더욱 그랬고요. 새뮤얼에게는 화면이, 미셸에게는 손전등이, 저에게는 마음에 드는 이야기가 있었죠.
@@ -266,7 +266,7 @@
     대니얼: 그날 거기 계셨고 저희와 다르게 기억하신다면, 프로그램에 편지를 주십시오. 파일은 닫지 않겠습니다.
 
 084. DANIEL: Samuel, Tyler, Michelle, Rosie, Sophie, thank you. And Dad, I'm sorry I was late.
-    대니얼: 새뮤얼, 타일러, 미셸, 로지, 소피, 감사합니다. 그리고 아버지, 늦어서 죄송했어요.
+    대니얼: 새뮤얼, 타일러, 미셸, 로지, 소피, 감사합니다. 그리고 아버지, 늦어서 죄송해요.
 
 085. DANIEL: My name is Daniel Brooks. I was there, from about six in the morning. Good night.
     대니얼: 저는 대니얼 브룩스입니다. 저는 거기 있었습니다. 아침 여섯 시쯤부터요. 안녕히 계십시오.
@@ -300,7 +300,7 @@
 094. DANIEL: What?
     대니얼: 뭘요?
 
-095. WALTER: You had blisters on both feet. You left those good brown shoes by the door and fell asleep on my kitchen floor. I didn't have the nerve to wake you.
+095. WALTER: You had blisters on both feet. You left those good brown shoes by the door and fell asleep on my kitchen floor. I didn't have the heart to wake you.
     월터: 두 발에 다 물집이 잡혀 있었어. 그 좋은 갈색 구두를 문 옆에 벗어 놓고 부엌 바닥에서 그대로 잠들었지. 차마 못 깨우겠더라.
 
 096. BETH: That's not how I heard it. You told me that he slept on the couch.
@@ -329,7 +329,7 @@
 | 1 | see eye to eye | 의견이 일치하다 | 029 |
 | 2 | square with | ~와 들어맞다 | 043 |
 | 3 | stand corrected | 지적을 받아들여 바로잡다 | 041 |
-| 4 | agree to differ | 서로 다름을 인정하기로 하다 | 050 |
+| 4 | agree to disagree | 서로 다름을 인정하기로 하다 | 050 |
 | 5 | hold water | 이치에 맞다, 빈틈이 없다 | 046 |
 | 6 | You told me that | 당신이 저에게 ~라고 했잖아요 | 042, 061, 096 |
 | 7 | must have wanted to believe | 믿고 싶었던 게 틀림없다 | 028, 073 |

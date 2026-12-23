@@ -48,10 +48,10 @@
     타일러: 네, 소포 서른두 개, 개 두 마리, 그리고 정원 난쟁이 인형은 절대 주문한 적 없다고 우기는 아저씨 한 분을 거쳐서요.
 
 012. THEO: And had he, or was the gnome a mystery?
-    테오: 주문한 거 맞았어요, 아니면 난쟁이의 미스터리예요?
+    테오: 주문한 거 맞았어요, 아니면 난쟁이는 수수께끼로 남았어요?
 
 013. TYLER: His wife had. I left before the trial.
-    타일러: 부인이 했더라고요. 재판 시작되기 전에 빠져나왔죠.
+    타일러: 부인이 주문했더라고요. 재판 시작되기 전에 빠져나왔죠.
 
 014. DANIEL: Sorry, give me a second. My sister's texting.
     대니얼: 잠깐만요. 동생한테서 문자가 와서요.
@@ -190,14 +190,14 @@
 058. DANIEL: You had an apprenticeship then, I understand.
     대니얼: 당시 견습 자리가 있었다고 들었습니다.
 
-059. TYLER: At a garage, where I was seven months in. The owner told my mother, "He seemed like such a nice boy." Then he said he'd call.
+059. TYLER: At a garage. I was seven months in. The owner told my mother, "He seemed like such a nice boy." Then he said he'd call.
     타일러: 정비소였고 일곱 달째였어요. 사장님이 어머니한테 "착한 애 같아 보였는데 말이죠" 하시더니 연락하겠다고 했어요.
 
 060. DANIEL: Did he call?
     대니얼: 연락이 왔습니까?
 
 061. TYLER: He did not. "Seemed" was doing all the work in that sentence.
-    타일러: 안 왔어요. 그 문장은 "보였다"는 말이 할 일을 다 한 거예요.
+    타일러: 안 왔어요. 그 문장에선 "보였다"라는 말 하나가 다 말해 준 거죠.
 
 062. DANIEL: When did the case end?
     대니얼: 사건은 언제 끝났습니까?
@@ -209,7 +209,7 @@
     대니얼: 그걸로 누명이 벗겨졌습니까?
 
 065. TYLER: Legally, maybe. But the arrest got a photo, and the dropped charges got nothing. You can't clear your name in a letter nobody else sees.
-    타일러: 법적으로는 그럴지도요. 하지만 체포는 사진까지 실렸고, 취하는 아무것도 안 실렸어요. 남은 아무도 못 보는 편지 한 통으로는 누명을 못 벗어요.
+    타일러: 법적으로는 그럴지도요. 하지만 체포는 사진까지 실렸고, 취하는 아무것도 안 실렸어요. 다른 사람은 아무도 안 보는 편지 한 통으로는 누명을 못 벗어요.
 
 066. DANIEL: Some people will say you were still in a store that wasn't open, taking things that weren't yours.
     대니얼: 그래도 영업하지 않는 가게에 들어가 남의 물건을 가져간 것 아니냐고 말하는 분들도 있을 겁니다.
@@ -233,7 +233,7 @@
     대니얼: 사람들이 어떻게 달리 해 줬으면 했습니까?
 
 073. TYLER: Given me the benefit of the doubt for about ninety seconds. That's how long it takes to open a bag and read a label.
-    타일러: 구십 초만 저를 믿어 볼 여지를 줬으면요. 봉투를 열고 라벨을 읽는 데 그 정도면 되거든요.
+    타일러: 구십 초만이라도 일단 저를 믿어 줬으면 좋았겠죠. 봉투를 열고 라벨을 읽는 데 그 정도면 되거든요.
 
 074. DANIEL: And what would you say to someone who remembers seeing your photo and believing it?
     대니얼: 그 사진을 보고 믿었던 기억이 있는 분께는 뭐라고 하시겠습니까?

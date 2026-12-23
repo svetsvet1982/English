@@ -48,7 +48,7 @@
     대니얼: 거의 문장 하나예요. 어떤 건지 아시죠.
 
 012. LAURA: I've known it by heart for ten years. It's the only thing I've ever said that people quote back to me.
-    로라: 십 년째 외우고 있어요. 제가 한 말 중에 사람들이 저한테 되돌려 인용하는 건 그것뿐이거든요.
+    로라: 십 년째 외우고 있어요. 제가 한 말 중에 사람들이 저한테 도로 읊어 주는 건 그것뿐이거든요.
 
 013. DANIEL: Do you want to see the questions first?
     대니얼: 질문지를 먼저 보시겠어요?
@@ -72,7 +72,7 @@
     로라: "나중에 처리하겠습니다." 그런 문장 참 많이 써 줬죠.
 
 020. THEO: Well, later's going to have to wait. Places, please. We're on in five.
-    테오: 그 '나중'은 더 기다려야겠네. 자리 잡아 주세요. 오 분 뒤에 들어갑니다.
+    테오: 그 '나중'은 더 기다려야겠네요. 자리 잡아 주세요. 오 분 뒤에 들어갑니다.
 
 ## ② 본방송
 
@@ -97,7 +97,7 @@
 027. DANIEL: When did you realize it wasn't your fuse?
     대니얼: 댁의 퓨즈 문제가 아니라는 건 언제 아셨나요?
 
-028. LAURA: When I looked out of the window and couldn't find the bridge. Then my phone rang, and it didn't stop until Sunday. I remember standing there holding the pizza box.
+028. LAURA: When I looked out the window and couldn't find the bridge. Then my phone rang, and it didn't stop until Sunday. I remember standing there holding the pizza box.
     로라: 창밖을 봤는데 다리가 안 보였을 때요. 그러고는 전화가 울렸고, 일요일까지 멈추지 않았어요. 피자 상자를 든 채 서 있던 게 기억나요.
 
 029. DANIEL: Your job was to speak for the company. What did you actually know at that point?
@@ -169,7 +169,7 @@
 051. DANIEL: So the company accepted your sentence as its own.
     대니얼: 그러니까 회사가 당신의 문장을 자기 것으로 받아들였군요.
 
-052. LAURA: Within an hour it was on our website. By Monday, Legal advised that we should use it in every answer and add nothing.
+052. LAURA: Within an hour it was on our website. On Monday, Legal advised that we should use it in every answer and add nothing.
     로라: 한 시간도 안 돼 홈페이지에 올라갔어요. 월요일에는 법무팀이 모든 답변에 그 문장을 쓰고 아무것도 덧붙이지 말라고 권고했고요.
 
 053. DANIEL: And you followed that advice?
@@ -266,7 +266,7 @@
     대니얼: 마음 한구석에서는 언젠가 털어놓을 생각이었는지도 모르죠.
 
 084. LAURA: Perhaps. Or perhaps I wanted to be able to prove that somebody else wrote the first version. I can't tell you which. I've asked myself that on a lot of nights, and the answer keeps changing.
-    로라: 그럴지도요. 아니면 초안은 다른 사람이 썼다는 걸 증명할 수 있기를 바랐는지도 몰라요. 어느 쪽인지는 말씀 못 드리겠네요. 잠 못 드는 밤마다 물어봤는데, 답이 자꾸 바뀌어요.
+    로라: 그럴지도요. 아니면 초안은 다른 사람이 썼다는 걸 증명할 수 있기를 바랐는지도 몰라요. 어느 쪽인지는 말씀 못 드리겠네요. 숱한 밤 스스로에게 물어봤는데, 답이 자꾸 바뀌어요.
 
 085. DANIEL: Laura Kent, thank you. We've asked the company to respond, and we'll tell you what they say. Good night.
     대니얼: 로라 켄트 씨, 감사합니다. 회사 측에 답변을 요청해 두었고, 답이 오면 알려 드리겠습니다. 안녕히 계십시오.
@@ -303,7 +303,7 @@
 095. DANIEL: Yes. It must be.
     대니얼: 네. 그렇겠죠.
 
-096. LAURA: You've got a face on. Is it the tape?
+096. LAURA: You've got a look on your face. Is it the tape?
     로라: 표정이 안 좋네요. 그 테이프 때문이에요?
 
 097. DANIEL: It's just something I've been saying the same way for a long time.
@@ -316,7 +316,7 @@
     테오: 대니얼, 또 베스예요. 받을래요?
 
 100. DANIEL: Tell her... no. Tell her I've got no comment. At this time.
-    대니얼: 뭐라고 하냐면… 아니다. 드릴 말씀 없다고 해. 현재로서는.
+    대니얼: 이렇게 전해… 아니다. 드릴 말씀 없다고 해. 현재로서는.
 
 ---
 

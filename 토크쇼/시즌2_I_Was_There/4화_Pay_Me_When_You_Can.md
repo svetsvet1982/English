@@ -32,7 +32,7 @@
 006. DANIEL: It's four in the afternoon.
     대니얼: 지금 오후 네 시인데.
 
-007. BETH: You've cancelled on me twice, so I came early. Don't mind me, I'll just sit.
+007. BETH: You've canceled on me twice, so I came early. Don't mind me, I'll just sit.
     베스: 두 번이나 약속 깼으니까 일찍 왔지. 신경 쓰지 마, 그냥 앉아 있을게.
 
 008. DANIEL: Jin, this is Beth. She's very quiet, as you can see.
@@ -94,7 +94,7 @@
 026. DANIEL: Once the lights went out, what was the very first thing people bought?
     대니얼: 불이 나간 뒤 사람들이 맨 처음 산 건 무엇이었습니까?
 
-027. JIN: Ice. Everybody had a refrigerator full of food and a temperature outside of ninety degrees.
+027. JIN: Ice. Everybody had a refrigerator full of food, and it was ninety degrees outside.
     진: 얼음이요. 다들 냉장고에는 음식이 가득했고 바깥은 화씨 90도였으니까요.
 
 028. DANIEL: Not candles?
@@ -169,10 +169,10 @@
 051. JIN: I was making nine dollars an hour. I wasn't going to charge ten for frozen water to people I'd have to face on Monday.
     진: 저는 시급 9달러를 받고 있었어요. 월요일에 얼굴 볼 사람들한테 얼린 물을 10달러에 팔 생각은 없었죠.
 
-052. DANIEL: Then the card machine would've been a problem too.
+052. DANIEL: Then the card reader would've been a problem too.
     대니얼: 카드 단말기도 문제였겠군요.
 
-053. JIN: That was the real problem. No power meant no card machine, and the cash machines were dead too, so people were standing there holding perfectly good cards and looking embarrassed.
+053. JIN: That was the real problem. No power meant no card reader, and the ATMs were dead too, so people were standing there holding perfectly good cards and looking embarrassed.
     진: 진짜 문제는 그거였어요. 전기가 없으니 카드 단말기가 안 되고 현금 인출기도 죽어서, 사람들이 멀쩡한 카드를 들고 민망한 얼굴로 서 있었죠.
 
 054. DANIEL: So you opened the notebook.
@@ -260,7 +260,7 @@
     진: 같은 사람이 열 시에는 물 아홉 상자를 움켜쥐고, 자정에는 생판 모르는 사람을 위해 그중 두 상자를 육 층까지 나를 수 있다는 거요. 둘 다 제 눈으로 봤어요.
 
 082. DANIEL: The man with the water?
-    대니얼: 그 물 남자분이요?
+    대니얼: 그 물 아홉 상자 손님이요?
 
 083. JIN: The same one. If you'd asked me at ten, I'd have told you exactly what kind of person he was.
     진: 바로 그 사람이요. 열 시에 물어보셨다면 어떤 인간인지 딱 잘라 말했을 거예요.

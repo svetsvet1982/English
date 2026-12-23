@@ -47,7 +47,7 @@
 011. SOPHIE: All of it. We had the worst dinner of our lives about it, and then quite a good one.
     소피: 전부요. 그 일로 인생 최악의 저녁 식사를 했고, 그다음엔 꽤 괜찮은 저녁을 먹었어요.
 
-012. THEO: I'm putting that in the running order. "Two dinners."
+012. THEO: I'm putting that in the rundown. "Two dinners."
     테오: 그거 큐시트에 넣을게요. "저녁 식사 두 번."
 
 013. SOPHIE: Mr. Brooks, can I ask one thing? Please don't make me sound like a silly kid.
@@ -104,7 +104,7 @@
     대니얼: 아름답네요. 얼마나 자주 그 얘기를 했습니까?
 
 030. SOPHIE: Constantly. School essays, job interviews, first dates. It was the story that explained why I liked my father. If someone asked about my childhood, that was what came out first.
-    소피: 입버릇처럼요. 학교 작문, 아르바이트 면접, 첫 데이트까지. 제가 왜 아빠를 좋아하는지 설명해 주는 이야기였거든요. 누가 어린 시절을 물으면 제일 먼저 튀어나오는 게 그 얘기였어요.
+    소피: 입버릇처럼요. 학교 작문, 면접, 첫 데이트까지. 제가 왜 아빠를 좋아하는지 설명해 주는 이야기였거든요. 누가 어린 시절을 물으면 제일 먼저 튀어나오는 게 그 얘기였어요.
 
 031. DANIEL: And what actually happened?
     대니얼: 실제로는 무슨 일이 있었나요?
@@ -133,13 +133,13 @@
 039. DANIEL: What was your first reaction?
     대니얼: 처음 반응은 어땠습니까?
 
-040. SOPHIE: I told him he was wrong. I swore blind that I remembered the smell of his work shirt.
+040. SOPHIE: I told him he was wrong. I swore up and down that I remembered the smell of his work shirt.
     소피: 아빠가 틀렸다고 했어요. 아빠 작업복 냄새까지 기억난다고 끝까지 우겼죠.
 
 041. DANIEL: Could you have smelled it?
     대니얼: 그 냄새를 맡았을 수 있습니까?
 
-042. SOPHIE: Not that night. I suppose a hundred other nights had started to blur, and I sewed one in.
+042. SOPHIE: Not that night. I suppose a hundred other nights had started to blur, and I stitched one of them in.
     소피: 그날 밤은 아니죠. 다른 수많은 밤이 뒤섞이기 시작했고, 그중 하나를 끼워 넣었나 봐요.
 
 043. DANIEL: Where did your mother come into this?
@@ -170,7 +170,7 @@
     대니얼: 아버님은요? 아버님도 들으셨을 텐데요.
 
 052. SOPHIE: Every time. That's what the bad dinner was about.
-    소피: 매번요. 그 최악의 저녁 식사가 그 문제였어요.
+    소피: 매번요. 그 최악의 저녁 식사 때 다툰 게 바로 그거였어요.
 
 053. DANIEL: If you're comfortable, what did he say?
     대니얼: 괜찮으시다면, 아버님은 뭐라고 하셨습니까?
@@ -182,7 +182,7 @@
     대니얼: 그럼 아버님도 믿게 되신 겁니까?
 
 056. SOPHIE: No. He always knew. He just wanted it more each time, which is different.
-    소피: 아뇨. 늘 알고 계셨어요. 들을 때마다 더 그랬으면 하고 바라게 된 것뿐이고, 그건 다른 거죠.
+    소피: 아뇨. 늘 알고 계셨어요. 들을 때마다 사실이었으면 하는 마음이 커졌을 뿐이고, 그건 다른 거죠.
 
 057. DANIEL: It is different. Yes.
     대니얼: 다르죠. 네.
@@ -254,7 +254,7 @@
     대니얼: 그게 가장 중요한 부분이라고 말할 사람도 있을 텐데요.
 
 080. SOPHIE: It is, for Mr. Bell. He climbed back up those stairs on that hip, and for ten years someone else got thanked. He never mentioned it to anyone, and nobody in my family asked him.
-    소피: 벨 아저씨에게는 그렇죠. 그 아픈 다리로 계단을 다시 올라가셨는데, 십 년 동안 감사 인사는 다른 사람이 받았으니까요. 아저씨는 누구에게도 말하지 않으셨고, 우리 가족 누구도 묻지 않았어요.
+    소피: 벨 아저씨에게는 그렇죠. 그 안 좋은 고관절로 계단을 다시 올라가셨는데, 십 년 동안 감사 인사는 다른 사람이 받았으니까요. 아저씨는 누구에게도 말하지 않으셨고, 우리 가족 누구도 묻지 않았어요.
 
 081. DANIEL: Did he mind?
     대니얼: 서운해하시던가요?
@@ -283,7 +283,7 @@
     대니얼: 딴생각을 했어요. 가끔 그래요.
 
 089. SOPHIE: It was when I said he just wanted it more each time.
-    소피: 아빠가 들을 때마다 더 바라게 됐다고 했을 때였어요.
+    소피: 아빠가 들을 때마다 사실이었으면 하는 마음이 커졌다고 했을 때였어요.
 
 090. DANIEL: You do notice everything.
     대니얼: 정말 뭐든 다 알아차리는군요.
@@ -303,7 +303,7 @@
 095. SOPHIE: He told me where he'd really been. I'd never once asked. He'd had a whole night of his own, stuck in a depot with forty dead buses.
     소피: 그날 진짜로 어디 있었는지 얘기해 주셨어요. 저는 한 번도 물어본 적이 없었더라고요. 아빠한테도 아빠의 밤이 있었어요. 멈춘 버스 마흔 대랑 차고지에 갇혀 있었대요.
 
-096. THEO: Your phone's gone off, Daniel. It's your sister. She's found mine.
+096. THEO: Phone for you, Daniel. It's your sister. She's found my number.
     테오: 대니얼, 전화요. 동생이에요. 결국 제 번호를 알아냈어요.
 
 097. DANIEL: Give it here. Beth? No, don't hang up. It's me.
@@ -329,7 +329,7 @@
 | 1 | piece together | 조각을 맞추다 | 074 |
 | 2 | fill in the gaps | 빈틈을 채우다 | 074 |
 | 3 | stick in one's mind | 기억에 박히다 | 076 |
-| 4 | swear blind | 맹세코 그렇다고 우기다 | 040 |
+| 4 | swear up and down | 맹세코 그렇다고 우기다 | 040 |
 | 5 | My mother always said that | 어머니는 늘 ~라고 하셨다 | 044 |
 | 6 | may have imagined | ~라고 상상했는지도 모른다 | 064 |
 | 7 | ring true | 진실하게 들리다 | 084 |

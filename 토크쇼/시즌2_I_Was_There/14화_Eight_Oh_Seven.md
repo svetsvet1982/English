@@ -112,7 +112,7 @@
 032. DANIEL: What did you do when you saw it?
     대니얼: 경보를 보고 무엇을 하셨습니까?
 
-033. SAMUEL: I switched off the sound. We'd had false alarms from that site all month, and the noise was driving us mad. I did it with one click, and nobody in the room even turned round.
+033. SAMUEL: I switched off the sound. We'd had false alarms from that site all month, and the noise was driving us mad. I did it with one click, and nobody in the room even turned around.
     새뮤얼: 소리를 껐습니다. 그달 내내 거기서 오경보가 울렸고, 그 소리에 다들 미칠 지경이었어요. 클릭 한 번이었고, 방 안의 누구도 돌아보지 않았어요.
 
 034. DANIEL: Did you do anything else?
@@ -148,8 +148,8 @@
 044. DANIEL: Some people would say it does. You were given a warning system that cried wolf.
     대니얼: 없어진다고 할 사람도 있을 겁니다. 늑대가 나타났다고 거짓으로 외치는 경보 장치를 받으신 거니까요.
 
-045. SAMUEL: People have been very kind with that. My wife said it. I said it to myself for about a year.
-    새뮤얼: 그 말로 다들 잘해 주셨어요. 아내도 그랬고, 저도 일 년쯤은 스스로에게 그랬죠.
+045. SAMUEL: People have been very kind about it. My wife said it. I said it to myself for about a year.
+    새뮤얼: 다들 고맙게도 그렇게 말해 주셨어요. 아내도 그랬고, 저도 일 년쯤은 스스로에게 그랬죠.
 
 046. DANIEL: And then?
     대니얼: 그러고는요?
@@ -178,7 +178,7 @@
 054. DANIEL: At eight thirty that night, after the yellow warning, you wrote in your log, "Nothing unusual to report."
     대니얼: 그날 여덟 시 반, 노란 경보가 뜬 뒤에 근무 기록에 "특이 사항 없음"이라고 적으셨죠.
 
-055. SAMUEL: I did. By then, a yellow light from Northgate was the most usual thing in the room. I couldn't tell you that the first time.
+055. SAMUEL: I did. By then, a yellow light from Northgate was the most ordinary thing in the room. I couldn't tell you that the first time.
     새뮤얼: 적었습니다. 그때는 노스게이트의 노란불이 그 방에서 제일 흔한 일이었어요. 처음 나왔을 때는 그 말을 못 했고요.
 
 056. DANIEL: Going back to your manager: did you take the hint?
@@ -190,8 +190,8 @@
 058. DANIEL: So when the company said there had been no indication of any fault, what did you think?
     대니얼: 그래서 회사가 어떤 고장 징후도 없었다고 했을 때, 무슨 생각을 하셨습니까?
 
-059. SAMUEL: I thought, "There was one, and I turned it down." And I went on eating my breakfast.
-    새뮤얼: "하나 있었고, 내가 그 소리를 줄였지." 그렇게 생각하고는 아침을 마저 먹었어요.
+059. SAMUEL: I thought, "There was one, and I turned it off." And I went on eating my breakfast.
+    새뮤얼: "하나 있었고, 내가 그걸 꺼 버렸지." 그렇게 생각하고는 아침을 마저 먹었어요.
 
 060. DANIEL: You could have left it at eight forty-six for the rest of your life. You were on this program and you did.
     대니얼: 평생 여덟 시 사십육 분으로 두실 수도 있었습니다. 이 프로그램에 나와서도 그러셨고요.
@@ -203,7 +203,7 @@
     대니얼: 제 말은, 두 번째로 말할 때 그걸 숨기기가 더 어려웠느냐는 겁니다.
 
 063. SAMUEL: Easier. Each time it gets smoother. That's what frightened me.
-    새뮤얼: 더 쉬워요. 할수록 매끄러워지죠. 그게 무서웠습니다.
+    새뮤얼: 더 쉬웠어요. 할수록 매끄러워지죠. 그게 무서웠습니다.
 
 064. DANIEL: Yes. It does.
     대니얼: 네. 그렇죠.
@@ -223,7 +223,7 @@
 069. DANIEL: Was there anything you told yourself to make it smaller?
     대니얼: 그 일을 작게 만들려고 스스로에게 한 말이 있었나요?
 
-070. SAMUEL: That nobody died of it. I'm not sure I've any right to that sentence. A lot of people had a terrible night. Somebody's grandmother sat alone in that heat all day, and I had a part in it.
+070. SAMUEL: That nobody died of it. I'm not sure I have any right to that sentence. A lot of people had a terrible night. Somebody's grandmother sat alone in that heat all day, and I had a part in it.
     새뮤얼: 그 일로 죽은 사람은 없다고요. 제가 그 말을 쓸 자격이 있는지 모르겠어요. 많은 분이 끔찍한 밤을 보냈으니까요. 어느 집 할머니는 그 더위 속에 온종일 혼자 앉아 계셨을 텐데, 거기에 제 몫이 있어요.
 
 071. DANIEL: We've met some of them. A woman gave birth by flashlight. Two hundred people sat in a tunnel.
@@ -242,12 +242,12 @@
     대니얼: "하지만 계전기가"도 없이요?
 
 076. SAMUEL: Somebody else can say that part. It's true, but it isn't mine to say in the same breath.
-    새뮤얼: 그 부분은 다른 사람이 말하면 돼요. 사실이지만, 제가 같은 입에서 이어 붙일 말은 아니에요.
+    새뮤얼: 그 부분은 다른 사람이 말하면 돼요. 사실이지만, 제가 곧바로 이어 붙일 말은 아니에요.
 
 077. DANIEL: You're setting the record straight. What do you expect to happen now?
     대니얼: 기록을 바로잡고 계신 겁니다. 이제 무슨 일이 있을 거라고 보십니까?
 
-078. SAMUEL: The review office may want to question me. Some neighbors may stop waving. I can't gloss over either of those. I've also got to tell my old crew, who are hearing it from a television.
+078. SAMUEL: The review office may want to question me. Some neighbors may stop waving. I can't gloss over either of those. I've also got to tell my old crew, who are hearing it on TV.
     새뮤얼: 감사실에서 저를 조사하려 할 수 있고, 어떤 이웃은 손 인사를 안 하겠죠. 어느 쪽도 대충 넘길 수는 없어요. 지금 텔레비전으로 듣고 있을 옛 동료들에게도 말해야 하고요.
 
 079. DANIEL: Is it worth it?
@@ -285,8 +285,8 @@
 089. SAMUEL: What did your father say, after he said he liked your version?
     새뮤얼: 아버님이 그 얘기가 마음에 든다고 하신 다음에는 뭐라고 하셨어요?
 
-090. DANIEL: He said the neighbor downstairs came up with water and a candle around ten. He was all right. He was also waiting. They played cards until the candle burned down, and he kept looking at the door.
-    대니얼: 열 시쯤 아래층 이웃이 물이랑 초를 들고 올라왔대요. 괜찮으셨대요. 그리고 기다리셨대요. 초가 다 탈 때까지 카드를 치셨는데, 자꾸 문 쪽을 보셨대요.
+090. DANIEL: He said the neighbor downstairs came up with water and a candle around ten. Dad was all right. He was also waiting. They played cards until the candle burned down, and he kept looking at the door.
+    대니얼: 열 시쯤 아래층 이웃이 물이랑 초를 들고 올라왔대요. 아버지는 괜찮으셨대요. 그리고 기다리셨대요. 초가 다 탈 때까지 카드를 치셨는데, 자꾸 문 쪽을 보셨대요.
 
 091. SAMUEL: For you.
     새뮤얼: 대니얼을 기다리신 거네요.
