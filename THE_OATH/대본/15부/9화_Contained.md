@@ -7,7 +7,7 @@
 > - 배경: 오벌 오피스, 최종 숫자(2041년 4월 23일 화 오전 8시) → 브리핑 룸, 준의 브리핑(정오) → 하원의장 집무실(오후 4시) → 관저 2층 노란 타원형 방, 포트 콜든에서 온 의사(밤 8시)
 > - 등장인물: Dan, Elena, Dr. Helen Voss, Dr. Lucy Amari, June, Owen, Ben, Rebecca Stone, Gloria Teng, Chet Dawson(하트랜드 레코드), Speaker Carl Mabry, Rep. Dwayne Hackett, Sen. Hank Pruitt, Dr. Anja Marek(포트 콜든 병원 의사, 신규), Gus(전화), Agent Dana Whitfield
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "contained", "the prevention paradox", "an overreaction", "a counterfactual", "If we hadn't…, it would have…", "an emergency supplemental", "idle", "standing capacity", "Nothing happened. That's the point."
+> - 이번 화의 핵심 표현: "contained", "the prevention paradox", "an overreaction", "on standby", "If we hadn't…, it would have…", "an emergency supplemental", "idle", "standing capacity", "Nothing happened. That's the point."
 > - 복선/연결: 7·8화 NRV-41·접촉자 추적·엘레나의 두 숫자 · 6화 '작은 병원 의사의 게시물' · 2화 마브리의 국선 변호 청문회 약속(→10화) · 7화 거스 휴업
 
 ---
@@ -17,7 +17,7 @@
 001. VOSS: It's Tuesday, April twenty-third, at eight a.m. Mr. President, I'll give you the last numbers, and then I'm going to sleep for a week.
     보스: 4월 23일 화요일 오전 8시입니다. 대통령님, 마지막 숫자를 드리고 나면 일주일 동안 잘 거예요.
 
-002. DAN: You've earned it, Helen, so go ahead and give me the numbers.
+002. DAN: You've earned it, Helen. Go ahead and give me the numbers.
     댄: 그럴 자격 있어요, 헬렌. 어서 숫자 주세요.
 
 003. VOSS: Port Calden has had no new cases for fourteen days, which is two full incubation periods. WHO calls that contained.
@@ -80,8 +80,8 @@
 022. JUNE: It's noon in the Briefing Room. Okay, the headline I wanted was "NRV-41 Contained, with Fourteen Cases and Zero Deaths." Here's the headline I got.
     준: 정오, 브리핑 룸입니다. 좋아요, 제가 원했던 헤드라인은 "NRV-41 봉쇄, 확진 14명, 사망 0명"이었어요. 제가 받은 헤드라인은 이거고요.
 
-023. JUNE: "Two Billion Dollars for Fourteen People: Was It an Overreaction?" That's from the Heartland Record, so Chet, you're in the second row, go ahead.
-    준: "열네 명에 20억 달러: 과잉 대응이었나?" 하트랜드 레코드 거예요. 쳇, 둘째 줄에 계시니 질문하세요.
+023. JUNE: "Two Billion Dollars for Fourteen People: Was It an Overreaction?" That's from the Heartland Record. Chet, you're in the second row. Go ahead.
+    준: "열네 명에 20억 달러: 과잉 대응이었나?" 하트랜드 레코드 거예요. 쳇, 둘째 줄에 계시네요. 질문하세요.
 
 024. DAWSON: Chet Dawson, Heartland Record. June, Representative Hackett says this was the pandemic that wasn't. He says the tracers are sitting idle and should be fired by Friday.
     도슨: 하트랜드 레코드의 쳇 도슨입니다. 준, 해킷 의원은 이걸 '오지 않은 팬데믹'이라고 해요. 추적 인력이 놀고 있으니 금요일까지 해고해야 한다고요.
@@ -111,12 +111,12 @@
     텡: AP의 글로리아 텡입니다. 거기가 대통령 어머니가 다니는 다이너인가요?
 
 033. JUNE: It's everybody's diner, Gloria, and that's the point. If the owner hadn't stayed home for ten days, a lot of people would have been exposed, many of them old. That's not proof, but it's a fact.
-    준: 모두의 다이너예요, 글로리아. 그게 요점이에요. 주인이 열흘 동안 집에 있지 않았다면 많은 사람이, 그것도 노인들이 노출됐을 거예요. 그건 증거가 아니라 사실이에요.
+    준: 모두의 다이너예요, 글로리아. 그게 요점이에요. 주인이 열흘 동안 집에 있지 않았다면 많은 사람이, 그것도 노인들이 노출됐을 거예요. 증거는 아니지만, 사실이에요.
 
 034. OWEN: June, that was a third conditional on live television, and I'm proud of you.
     오언: 준, 그거 생방송에서 3형식 가정법이었어요. 자랑스러워요.
 
-035. JUNE: Owen, I'm in the middle of a live briefing, so please stop.
+035. JUNE: Owen, I'm in the middle of a live briefing. Please stop.
     준: 오언, 저 생방송 브리핑 중이에요. 제발 그만해요.
 
 036. DAWSON: June, one more question: will the President apologize for scaring people?
@@ -125,8 +125,8 @@
 037. JUNE: No, but he'll explain why he did it at three, so bring your division.
     준: 아뇨. 하지만 세 시에 왜 그랬는지 설명하실 거예요. 나눗셈 갖고 오세요.
 
-038. BEN: Sir, there's a change of plan for three p.m. The Speaker called, and he wants you at the Capitol instead, because Hackett has an amendment.
-    벤: 대통령님, 오후 3시 계획이 바뀌었어요. 의장님이 전화하셔서 대신 의사당으로 오시래요. 해킷이 수정안을 냈거든요.
+038. BEN: Sir, there's a change of plan for three p.m. The Speaker called and wants you at the Capitol instead. Hackett has an amendment.
+    벤: 대통령님, 오후 3시 계획이 바뀌었어요. 의장님이 전화하셔서 대신 의사당으로 오시래요. 해킷이 수정안을 냈어요.
 
 039. DAN: What kind of amendment is he pushing now?
     댄: 이번엔 무슨 수정안을 밀어붙이는 거예요?
@@ -137,14 +137,14 @@
 041. JUNE: An emergency supplemental is a bill that adds money in the middle of the year because something unexpected happened, like a virus.
     준: 긴급 추가 예산은 바이러스처럼 예상 못 한 일이 생겨서 한 해 중간에 돈을 더하는 법안이에요.
 
-042. MABRY: It's four p.m. in my office, Mr. President, and the coffee is bad. Dwayne is on the couch, because he came early to sit in the good spot.
-    마브리: 오후 4시, 제 집무실입니다, 대통령님. 커피는 맛없어요. 드웨인은 좋은 자리 앉으려고 일찍 와서 소파에 있어요.
+042. MABRY: It's four p.m. in my office, Mr. President, and the coffee is bad. Dwayne came early to get the good spot on the couch.
+    마브리: 오후 4시, 제 집무실입니다, 대통령님. 커피는 맛없어요. 드웨인은 소파 좋은 자리 차지하려고 일찍 왔어요.
 
-043. HACKETT: Mr. President, my grandmother said to warm up the engine, so consider it warm. I'm cutting the tracers, because that's four hundred million dollars for people who sit by phones.
-    해킷: 대통령님, 할머니가 엔진부터 데우라고 하셨으니 데웠다고 치죠. 추적 인력 예산 자를 거예요. 전화기 옆에 앉아 있는 사람들한테 4억 달러거든요.
+043. HACKETT: Mr. President, my grandmother said to warm up the engine, so consider it warm. I'm cutting the tracers. That's four hundred million dollars for people who sit by phones.
+    해킷: 대통령님, 할머니가 엔진부터 데우라고 하셨으니 데웠다고 치죠. 추적 인력 예산 자를 거예요. 전화기 옆에 앉아 있는 사람들한테 4억 달러라니요.
 
 044. DAN: Dwayne, how many of them are in your district?
-    댄: 드웨인, 그중 몇 명이 당신 지역구에 있어요?
+    댄: 드웨인, 그중 몇 명이 드웨인 지역구에 있어요?
 
 045. HACKETT: That's not the question.
     해킷: 그게 질문이 아니잖아요.
@@ -159,7 +159,7 @@
     해킷: 서배너.
 
 049. DAN: There was a traveler on that ship, one of the six. The tracers in your district found his contacts in two days, in Vietnamese.
-    댄: 그 배에 여섯 명 중 하나인 여행객이 있었어요. 당신 지역구 추적 인력이 베트남어로 이틀 만에 접촉자들을 찾았어요.
+    댄: 그 배에 여섯 명 중 하나인 여행객이 있었어요. 드웨인 지역구 추적 인력이 베트남어로 이틀 만에 접촉자들을 찾았어요.
 
 050. HACKETT: Nobody ever told me about that ship, Mr. President.
     해킷: 아무도 그 배 얘기를 안 해 줬어요, 대통령님.
@@ -168,12 +168,12 @@
     마브리: 일어나지 않은 일은 아무도 아무한테 말 안 해요, 드웨인. 이 일 전체의 문제가 그거예요.
 
 052. DAN: Dwayne, here's what I think. If those thirty-one people hadn't been sitting by their phones, that ship's crew would have gone home to their families, and some of them live in your district.
-    댄: 드웨인, 내 생각은 이래요. 그 서른한 명이 전화기 옆에 앉아 있지 않았다면, 그 배 선원들은 가족들한테 돌아갔을 거예요. 그중 몇은 당신 지역구에 살아요.
+    댄: 드웨인, 내 생각은 이래요. 그 서른한 명이 전화기 옆에 앉아 있지 않았다면, 그 배 선원들은 그대로 가족들한테 돌아갔을 거예요. 그중 몇은 드웨인 지역구에 살아요.
 
 053. HACKETT: You can't prove that.
     해킷: 증명 못 하잖아요.
 
-054. DAN: No, because nobody can prove a fire that didn't start, but we still pay for fire stations.
+054. DAN: No. Nobody can prove a fire that didn't start, but we still pay for fire stations.
     댄: 못 하죠. 일어나지 않은 불은 아무도 증명 못 해요. 그래도 소방서엔 돈을 내요.
 
 055. HACKETT: But a fire station is a building that you can see.
@@ -185,7 +185,7 @@
 057. DAN: What exactly do you mean by that, Carl?
     댄: 그게 정확히 무슨 뜻이에요, 칼?
 
-058. MABRY: Don't call it "tracers on standby," because that sounds like a couch. Call it a fire station for germs, in every state.
+058. MABRY: Don't call it "tracers on standby." That sounds like a couch. Call it a fire station for germs, in every state.
     마브리: '대기 중인 추적 인력'이라고 하지 마세요. 소파처럼 들려요. 모든 주에 있는 세균을 위한 소방서라고 하세요.
 
 059. BEN: The technical term is standing capacity, sir. It's a small team that's always ready, so you don't have to hire two thousand people in a panic next time.
@@ -194,8 +194,8 @@
 060. HACKETT: And how small are we talking about?
     해킷: 그럼 얼마나 작게 하자는 거예요?
 
-061. DAN: You tell me, because you're the chairman. Cut it in half if you want, but don't cut it to zero, since zero means we start from zero.
-    댄: 당신이 말해요. 위원장이잖아요. 원하면 반으로 잘라요. 하지만 0으로는 자르지 마요. 0은 다시 0에서 시작한다는 뜻이니까.
+061. DAN: You tell me. You're the chairman. Cut it in half if you want, but don't cut it to zero, because then next time we start from zero.
+    댄: 드웨인이 말해요. 위원장이잖아요. 원하면 반으로 잘라요. 하지만 0으로는 자르지 마요. 그러면 다음번엔 0에서 시작하니까.
 
 062. HACKETT: Half, then, two hundred million, and every state keeps a team. I want them working on something like flu or measles when nothing is happening, instead of sitting.
     해킷: 그럼 반, 2억 달러로 하고 모든 주가 팀을 유지하죠. 아무 일도 없을 땐 앉아 있지 말고 독감이나 홍역 같은 걸 하고 있었으면 해요.
@@ -206,8 +206,8 @@
 064. HACKETT: Don't say that in public, or I'll lose my primary.
     해킷: 공개적으로 그 말 하지 마세요. 경선에서 져요.
 
-065. MABRY: Dwayne votes no and his amendment passes, which is Georgia for you. Counted.
-    마브리: 드웨인은 반대하고 자기 수정안은 통과시키죠. 그게 조지아예요. 셌습니다.
+065. MABRY: Dwayne will vote no, and his amendment will pass. That's Georgia for you. Counted.
+    마브리: 드웨인은 반대표를 던지고 자기 수정안은 통과시키겠죠. 그게 조지아예요. 셌습니다.
 
 066. HANK: Danny, I heard you were here, and my knees hate this building.
     행크: 대니, 여기 왔다길래 왔어. 내 무릎은 이 건물을 싫어해.
@@ -227,8 +227,8 @@
 071. HACKETT: My grandmother would want me to be fair to a man from Montana who never asked for anything. So I'll be fair, and then I'll ask hard questions.
     해킷: 우리 할머니라면 뭘 부탁한 적 없는 몬태나 남자한테 공정하라고 하셨겠죠. 그러니 공정할 거고, 그다음에 어려운 질문을 할 거예요.
 
-072. HANK: Good, because my first witness is tougher than both of us, and you've met her father.
-    행크: 좋아. 내 첫 증인은 우리 둘보다 세거든. 그 아버지를 만나 봤잖아.
+072. HANK: Good. My first witness is tougher than both of us, and you've met her father.
+    행크: 좋아. 내 첫 증인은 우리 둘보다 세. 그 아버지를 만나 봤잖아.
 
 073. HACKETT: Zoe Reardon.
     해킷: 조이 레이든.
@@ -302,13 +302,13 @@
 096. MAREK: In my country we'd say that's a very Lusenian solution.
     마렉: 우리나라에선 그걸 아주 루세니아다운 해결책이라고 할 거예요.
 
-097. JUNE: Sir, I'm sorry, I'm just in the doorway. I'm not using place names, but Dr. Marek just did, which is allowed because it's her country.
+097. JUNE: Sir, I'm sorry, I'm just in the doorway. I'm not using place names, but Dr. Marek just did, and that's allowed, since it's her country.
     준: 대통령님, 죄송해요. 문간에 있어요. 전 지명 안 쓰는데, 마렉 박사님이 방금 쓰셨죠. 그분 나라니까 괜찮아요.
 
 098. DAN: June, why are you standing in the doorway like that?
     댄: 준, 왜 그렇게 문간에 서 있어요?
 
-099. JUNE: Because Owen wrote you a statement for tomorrow, and it's one line, and he won't let me read it to you. He says you have to hear it in this room.
+099. JUNE: Owen wrote you a statement for tomorrow, and it's one line, but he won't let me read it to you. He says you have to hear it in this room.
     준: 오언이 내일용 성명을 썼는데 한 줄이거든요. 그런데 저보고 읽어 드리면 안 된대요. 이 방에서 들으셔야 한대요.
 
 100. OWEN: Sir, here's the line I wrote for tomorrow: "Nothing happened. That's the point."
@@ -335,10 +335,10 @@
 107. OWEN: It's too long, and it's perfect, so I'm not cutting it.
     오언: 너무 길어요. 그리고 완벽해요. 안 자를 거예요.
 
-108. JUNE: Owen didn't cut something, so somebody write that in the history books.
+108. JUNE: Owen didn't cut something. Somebody write that in the history books.
     준: 오언이 뭘 안 잘랐어요. 누가 역사책에 적어요.
 
-109. ELENA: Anja, you'll stay for dinner, because Henry made lots of soup. It's what we do after outbreaks in this house.
+109. ELENA: Anja, stay for dinner. Henry made a lot of soup, and that's what we do after outbreaks in this house.
     엘레나: 안야, 저녁 먹고 가요. 헨리가 수프를 많이 끓였어요. 이 집에선 발병 끝나면 그렇게 해요.
 
 110. MAREK: In my hospital, we eat very bad cake from the vending machine.
@@ -353,8 +353,8 @@
 113. DAN: Gus, how do you even know Lucy now?
     댄: 거스, 이젠 루시를 대체 어떻게 알아?
 
-114. GUS: She calls on Tuesdays now to talk about mugs. She says she misses the job, because nobody talks about mugs at the CDC.
-    거스: 이제 화요일마다 머그잔 얘기하려고 전화해. 그 일이 그립대. 질병통제예방센터에선 아무도 머그잔 얘기를 안 한대.
+114. GUS: She calls on Tuesdays now to talk about mugs. She says nobody at the CDC talks about mugs, and she misses it.
+    거스: 이제 화요일마다 머그잔 얘기하려고 전화해. 질병통제예방센터에선 아무도 머그잔 얘기를 안 해서 그립대.
 
 115. MAREK: Is that the diner man you told me about?
     마렉: 저분이 말씀하신 그 다이너 아저씨예요?
@@ -368,8 +368,8 @@
 118. MAREK: I'll send one from the gift shop, and it has a spelling mistake.
     마렉: 기념품점에서 하나 보내 드릴게요. 철자가 틀린 거예요.
 
-119. GUS: That's even better, because mistakes are honest, like my coffee.
-    거스: 더 좋네. 실수는 정직하니까. 내 커피처럼.
+119. GUS: That's even better. Mistakes are honest, like my coffee.
+    거스: 더 좋네요. 실수는 정직하거든요. 내 커피처럼.
 
 120. DAN: Gus, your coffee isn't a mistake, it's a decision.
     댄: 거스, 네 커피는 실수가 아니야. 결정이지.
@@ -428,7 +428,7 @@
 138. DAN: That sounds like the prevention paradox for marriages, I guess.
     댄: 그게 결혼의 예방 역설처럼 들리네.
 
-139. ELENA: Don't make it a speech, because it's a hallway.
+139. ELENA: Don't make it a speech. It's a hallway.
     엘레나: 연설로 만들지 마. 여긴 복도야.
 
 140. DAN: I have one question, and it isn't a decision question. Are you going to Elmhurst this month?
@@ -437,8 +437,8 @@
 141. ELENA: I'm going Saturday for the night shift, and Bev already put me on the board in marker. Dana has nine agents in scrubs.
     엘레나: 토요일 야간 근무로 가. 베브가 벌써 근무표에 매직으로 날 올렸어. 데이나는 요원 아홉 명한테 수술복 입혔고.
 
-142. WHITFIELD: It's eight, ma'am, because one refused. He says green isn't his color.
-    휘트필드: 여덟 명입니다, 여사님. 한 명이 거부했거든요. 초록색이 안 어울린대요.
+142. WHITFIELD: It's eight, ma'am. One refused, and he says green isn't his color.
+    휘트필드: 여덟 명입니다, 여사님. 한 명이 거부했는데, 초록색이 안 어울린대요.
 
 143. DAN: Dana, did you just make a joke?
     댄: 데이나, 방금 농담한 거예요?
@@ -455,14 +455,14 @@
 147. ELENA: Say her name when you read it, not mine.
     엘레나: 읽을 때 내 이름 말고 그분 이름을 말해.
 
-148. DAN: That's rule two, though, because you're not supposed to tell me what to decide.
+148. DAN: That breaks rule two, though. You're not supposed to tell me what to decide.
     댄: 그거 2번 규칙 위반인데. 나한테 뭘 결정하라고 말하면 안 되잖아.
 
 149. ELENA: That's not a decision, Danny, that's just manners.
     엘레나: 그건 결정이 아니야, 대니. 그냥 예의지.
 
 150. DAN: Let me say it plain. Nothing happened. That's the point. Nothing happened here because something happened somewhere else, and a doctor named Anja Marek wrote it down at two in the morning. She's the one I'll thank tomorrow.
-    댄: 쉽게 말할게. 아무 일도 없었어. 그게 요점이야. 여기서 아무 일도 없었던 건 다른 곳에서 무슨 일이 있었고, 안야 마렉이라는 의사가 새벽 두 시에 그걸 적었기 때문이야. 내일 내가 감사할 사람은 그분이야.
+    댄: 쉽게 말할게요. 아무 일도 없었어요. 그게 요점이에요. 여기서 아무 일도 없었던 건 다른 곳에서 무슨 일이 있었고, 안야 마렉이라는 의사가 새벽 두 시에 그걸 적었기 때문이에요. 내일 제가 감사할 사람은 그분이에요.
 
 ---
 
