@@ -384,8 +384,8 @@
 123. WEN: Come in, and close the door behind you.
     웬: 들어와요. 문 닫고요.
 
-124. SAM: You've been in here for nine hours, Wen.
-    샘: 여기 아홉 시간째 있었어요, 웬.
+124. SAM: You've been in here for almost fourteen hours, Wen.
+    샘: 여기 거의 열네 시간째 있었어요, 웬.
 
 125. WEN: I watched the presentation four more times and paused it on every slide. Look at this one, the efficiency curve for EverSpin. Look at the shape, how it bends here at low speed.
     웬: 발표를 네 번 더 보면서 슬라이드마다 멈췄어요. 이거 봐요, 에버스핀 효율 곡선이요. 모양을 봐요. 여기 저속에서 휘는 거요.
@@ -435,8 +435,8 @@
 140. SAM: I'm thinking like a man who doesn't want to be outflanked twice.
     샘: 두 번 측면 찔리고 싶지 않은 사람처럼 생각하는 거예요.
 
-141. WEN: There's a distributor in Indiana that sells Calloway industrial motors, and I'll call them first thing tomorrow. If EverSpin arrives next week, I'll have it on my bench by the twenty-fourth.
-    웬: 인디애나에 캘러웨이 산업용 모터를 파는 유통사가 있는데, 내일 아침 일찍 전화할게요. 에버스핀이 다음 주에 나오면 24일까지는 제 작업대에 올려놓을 수 있어요.
+141. WEN: There's a distributor in Indiana that sells Calloway industrial motors, and I'll call them first thing tomorrow to make sure my order ships first. If EverSpin arrives next week, I'll have it on my bench by the twenty-fourth.
+    웬: 인디애나에 캘러웨이 산업용 모터를 파는 유통사가 있는데, 제 주문이 제일 먼저 나가게 내일 아침 일찍 전화할게요. 에버스핀이 다음 주에 나오면 24일까지는 제 작업대에 올려놓을 수 있어요.
 
 142. SAM: And then what exactly are you looking for inside?
     샘: 그다음엔 안에서 정확히 뭘 찾는 건데요?
@@ -459,8 +459,8 @@
 148. SAM: Go home and sleep, Wen. You can't buy a motor at midnight.
     샘: 집에 가서 자요, 웬. 자정에 모터를 살 순 없잖아요.
 
-149. WEN: I already ordered three online. They won't ship until next week, but I'm number one on the list.
-    웬: 벌써 온라인으로 세 개 주문했어요. 다음 주나 돼야 배송되지만, 제가 대기 명단 1번이에요.
+149. WEN: I already ordered three on their website tonight. They won't ship until next week, but I'm number one on the list.
+    웬: 벌써 오늘 밤에 그 유통사 웹사이트에서 세 개 주문했어요. 다음 주나 돼야 배송되지만, 제가 대기 명단 1번이에요.
 
 150. SAM: Of course you are, Wen. Let's see if it spins.
     샘: 당연히 그렇겠죠, 웬. 일단 돌려 보죠.

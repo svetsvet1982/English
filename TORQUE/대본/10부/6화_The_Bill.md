@@ -141,7 +141,7 @@
 042. ERIN: Thirty-six is what Dr. Rao ordered, but the plan approved twelve. And the home physical therapy that would teach him to climb stairs again, they denied completely as "not medically necessary."
     에린: 라오 선생님은 서른여섯 번 처방했는데 보험사는 열두 번만 승인했어. 다시 계단 오르는 법 배우는 방문 물리치료는 "의학적으로 필요하지 않음"이라고 아예 거부했고.
 
-043. STAN: Not necessary? Who said that? Was it a doctor?
+043. STAN: Not necessary? Who said that, and was it even a doctor?
     스탠: 필요하지 않다고? 누가 그래? 의사가 그랬냐?
 
 044. ERIN: That's my question too, Stan, and that's exactly what I'm going to ask them.
@@ -168,7 +168,7 @@
 051. STAN: I don't, but the rep yelled, and that's what we paid him for.
     스탠: 난 안 지르지. 간부가 질렀지. 그러라고 회비 낸 거고.
 
-052. DEVIN: Thank you for holding. My name is Devin. Can I have the member's ID number and date of birth?
+052. DEVIN: Thank you for holding, my name is Devin. Can I have the member's ID number and date of birth?
     데빈: 기다려 주셔서 감사합니다. 저는 데빈인데요, 가입자 번호와 생년월일 말씀해 주시겠어요?
 
 053. ERIN: Hi, Devin, I'm Erin Kowalski. I'm calling for my father-in-law, Stanley Kowalski, who's right here and will give you permission to talk to me.

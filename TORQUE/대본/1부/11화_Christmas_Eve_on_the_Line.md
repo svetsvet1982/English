@@ -24,7 +24,7 @@
 003. EARL: It's vibration, way over the limit, and that's the fourth one in a row from this batch. Darnell, pull the next one off the cart and put it on the stand.
     얼: 진동. 한계를 한참 넘었어. 이 배치에서 연속 네 번째야. 대넬, 카트에서 다음 거 꺼내서 시험대에 올려.
 
-004. DARNELL: Yes, sir. This one's number one-oh-five.
+004. DARNELL: Yes, sir, and this one is number one-oh-five.
     대넬: 네, 알겠습니다. 이건 105번이에요.
 
 005. EARL: Don't call me sir. I worked for a living. Now run it.
@@ -54,8 +54,8 @@
 013. SAM: That's one in five. If one in five fails from the whole batch, that's two hundred bad motors out of a thousand, and the first Rivet shipment goes out on January sixth.
     샘: 다섯 개 중 하나네. 배치 전체에서 다섯 중 하나가 불량이면 천 개 중 이백 개가 불량이야. 그리고 첫 리벳 출하가 1월 6일이고.
 
-014. TYLER: And today is Christmas Eve. Everybody's supposed to go home at noon.
-    타일러: 그리고 오늘은 크리스마스이브고, 다들 정오에 퇴근하기로 했잖아요.
+014. TYLER: And it's Christmas Eve today, so everybody's supposed to go home at noon.
+    타일러: 그리고 오늘은 크리스마스이브라서 다들 정오에 퇴근하기로 했잖아요.
 
 015. SAM: I know what day it is, Tyler.
     샘: 오늘이 무슨 날인지 알아, 타일러.
@@ -219,13 +219,13 @@
 068. EARL: Toledo? Wait, what's the name of the warehouse?
     얼: 톨레도라. 잠깐, 창고 이름이 뭐야?
 
-069. PATTY: It's Brezinski Supply, a family business. An old guy runs it.
+069. PATTY: It's Brezinski Supply, a family business run by an old guy.
     패티: 브레진스키 서플라이요. 가족 회사예요. 할아버지가 운영해요.
 
 070. EARL: Walt Brezinski! I know Walt. Walt sold bearings to Moraine for twenty years, and he was at Stan's retirement party, where he cried during the toast.
     얼: 월트 브레진스키. 월트 알아. 20년 동안 모레인에 베어링 팔았어. 스탠 형님 은퇴 파티에도 왔지. 건배사 할 때 울었어.
 
-071. SAM: Do you have his number? Please say you have his number.
+071. SAM: Do you have his number? Please tell me you have his number somewhere.
     샘: 번호 있어요? 있다고 말해 줘요.
 
 072. EARL: No, but Stan does. Stan has everybody's number, in a little book, with a pencil.
@@ -306,8 +306,8 @@
 097. WALT: You must be Stan's boy. You look like him, with the same worried face.
     월트: 스탠 아들이구먼. 닮았어. 걱정하는 얼굴이 똑같아.
 
-098. SAM: Mr. Brezinski, thank you for opening up. I know it's Christmas Eve. This is for you. My dad said rye.
-    샘: 브레진스키 씨, 문 열어 주셔서 고마워요. 크리스마스이브인 거 알아요. 이거 드리려고요. 아버지가 라이라고 하셔서요.
+098. SAM: Mr. Brezinski, thank you for opening up on Christmas Eve. This is for you, because my dad said you drink rye.
+    샘: 브레진스키 씨, 크리스마스이브에 문 열어 주셔서 고마워요. 이거 드리려고요. 아버지가 라이 드신다고 하셔서요.
 
 099. WALT: Your dad is a smart man. Come in, the bearings are on the cart, two thousand, and I counted them twice. Let me see one of the fakes.
     월트: 네 아버지 똑똑한 양반이야. 들어와. 베어링은 카트에 있어. 이천 개. 두 번 셌어. 가짜 하나 보여 줘 봐.
@@ -393,7 +393,7 @@
 126. WEN: It's four forty-five in the morning. Six hundred and eighty-one are rebuilt, with nineteen to go, and Lily rebuilt sixty-two by herself.
     웬: 새벽 4시 45분이에요. 육백팔십한 개 다시 조립했고 열아홉 개 남았어요. 릴리가 혼자 예순두 개 했어요.
 
-127. SAM: Sixty-two by herself? Lil, really?
+127. SAM: She did sixty-two by herself? Lil, is that really true?
     샘: 혼자서 예순두 개? 릴, 진짜?
 
 128. LILY: Patty yelled at me twice, and it worked.
@@ -426,7 +426,7 @@
 137. EARL: I can't sing.
     얼: 나 노래 못 해.
 
-138. LILY: Nobody can sing at five in the morning, Earl. That's the rule.
+138. LILY: Nobody can sing at five in the morning, Earl, and that's the rule.
     릴리: 새벽 다섯 시엔 아무도 노래 못 해요, 아저씨. 그게 규칙이에요.
 
 139. STAN: Is this the factory where they buy cheap bearings?

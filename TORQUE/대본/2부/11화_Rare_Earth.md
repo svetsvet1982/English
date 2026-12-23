@@ -476,7 +476,7 @@
 - **magnet shortage** — 자석 부족 / 035, 100
 - **up front** — 선불로 / 043, 046
 - **be in line** — 줄을 서 있다, 순번이 있다 / 043
-- **plan B** — 대안, 차선책 / 057
+- **backup** — 대비책, 백업 공급처 / 050
 - **license the design** — 설계를 라이선스로 주다 / 054, 133
 - **on hold** — (전화) 대기 중인 / 063, 083
 - **Be careful who you say yes to.** — 누구에게 '네'라고 할지 조심하라 / 080

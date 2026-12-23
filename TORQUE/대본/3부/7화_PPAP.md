@@ -84,8 +84,8 @@
 023. WEN: I don't like the car business.
     웬: 자동차 업계 싫어요.
 
-024. SAM: What else isn't done? Tell me the bad news now, while I still have coffee in my hand and twenty-one hours before she leaves. I don't want to hear about it from Teresa at three o'clock.
-    샘: 또 안 끝난 게 뭐예요? 손에 커피 들려 있고 그 사람 갈 때까지 스물한 시간 남았을 때 나쁜 소식 말해 줘요. 세 시에 테레사한테 듣고 싶진 않아요.
+024. SAM: What else isn't done? Tell me the bad news now, while I still have coffee in my hand and twelve hours before she leaves. I don't want to hear about it from Teresa at three o'clock.
+    샘: 또 안 끝난 게 뭐예요? 손에 커피 들려 있고 그 사람 갈 때까지 열두 시간 남았을 때 나쁜 소식 말해 줘요. 세 시에 테레사한테 듣고 싶진 않아요.
 
 025. LILY: Red binder number four is the supplier certificates, and Tyler's been chasing them for three weeks.
     릴리: 빨간 바인더 4번이 공급사 증명서인데, 타일러 아저씨가 3주째 쫓아다니고 있어요.

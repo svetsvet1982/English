@@ -111,8 +111,8 @@
 032. DONNA: Then leave it. A man should come to work looking like he works.
     도나: 그럼 그대로 둬. 남자는 일하는 사람처럼 하고 출근해야지.
 
-033. STAN: Who's talking about grease? I smell coconut cream.
-    스탠: 누가 기름 얘기 하냐? 코코넛 크림 냄새가 나는데.
+033. STAN: Who's talking about grease when I can smell coconut cream from the door?
+    스탠: 누가 기름 얘기 하냐? 문간에서부터 코코넛 크림 냄새가 나는데.
 
 034. SAM: Dad? It's six in the morning. How did you even get here?
     샘: 아버지? 아침 여섯 시인데 어떻게 오셨어요?
@@ -150,8 +150,8 @@
 045. EARL: Smarter than me, Stan. Sam, the tug motor's on the stand and it's ready. Wen and Minjun were here till two.
     얼: 저보다 똑똑하죠, 스탠. 샘, 예인선 모터는 시험대에 올라가 있고 준비됐어. 웬이랑 민준이 두 시까지 여기 있었거든.
 
-046. PATTY: Sam! Has anybody told you yet?
-    패티: 샘! 누가 말해 줬어?
+046. PATTY: Sam, has anybody told you the news yet?
+    패티: 샘! 소식 누가 말해 줬어?
 
 047. SAM: Tell me what, Patty? Nobody tells me anything around here anymore.
     샘: 뭘요, 패티? 이젠 아무도 나한테 말을 안 해 줘요.
