@@ -17,11 +17,11 @@
 001. AISHA: It's Thursday, May nineteenth, nine a.m. on Air Force One. Sir, the bill came in a folder last night, and nobody has taken a picture of it.
     아이샤: 5월 19일 목요일 오전 9시, 에어포스원이에요. 대통령님, 법안이 어젯밤 서류철로 왔어요. 아무도 사진 안 찍었어요.
 
-002. DAN: Good, because Mabry made me promise it would be small, fast, and kept away from cameras.
+002. DAN: Good. Mabry made me promise it would be small, fast, and kept away from cameras.
     댄: 잘됐네요. 마브리가 작고 빠르게, 카메라 없이 하겠다고 약속하게 했거든요.
 
 003. BEN: It's the Working Bridge Act, sir. The House passed it last Wednesday three hundred and one to one hundred thirty, and the Senate passed it on Tuesday seventy-one to twenty-nine.
-    벤: 근로자 다리법입니다, 대통령님. 하원이 지난 수요일에 301 대 130으로, 상원이 화요일에 71 대 29로 통과시켰어요.
+    벤: 근로 다리법입니다, 대통령님. 하원이 지난 수요일에 301 대 130으로, 상원이 화요일에 71 대 29로 통과시켰어요.
 
 004. JUNE: It took five weeks, sir, from the phone call to your desk.
     준: 5주 걸렸어요, 대통령님. 전화 한 통부터 책상까지요.
@@ -38,8 +38,8 @@
 008. BEN: The second is earn while you learn. If you go back to a community college to train for a new job, you get a weekly check while you train, for up to eighteen months.
     벤: 둘째는 배우면서 벌기예요. 새 일을 배우려고 커뮤니티 칼리지에 다시 다니면, 훈련받는 동안 최대 18개월까지 매주 수당을 받아요.
 
-009. AISHA: Mabry added nursing, because his sister needs nurses' aides, so factory workers can move to hospitals.
-    아이샤: 마브리가 간호를 넣었어요. 누나가 간호조무사가 필요하대요. 공장 노동자가 병원으로 옮겨 갈 수 있게요.
+009. AISHA: Mabry added nursing. His sister's hospital needs nurses' aides, and this way factory workers can move into hospital jobs.
+    아이샤: 마브리가 간호를 넣었어요. 누나네 병원에 간호조무사가 필요하대요. 이렇게 하면 공장 노동자가 병원 일자리로 옮겨 갈 수 있죠.
 
 010. DAN: And what's the third?
     댄: 셋째는요?
@@ -65,14 +65,14 @@
 017. JUNE: Then what do I tell the reporters you're going there for?
     준: 그럼 기자들한테 뭐 하러 가신다고 해요?
 
-018. DAN: Tell them I'm going to listen, and that I'm bringing something, because those are my wife's orders.
+018. DAN: Tell them I'm going to listen, and that I'm bringing something. Those are my wife's orders.
     댄: 들으러 간다고 해요. 그리고 뭔가 가져간다고요. 아내 명령이에요.
 
 019. AISHA: Then sign it. Are you using the 2026 pen?
     아이샤: 그럼 서명하세요. 2026년 펜으로 하실 거예요?
 
-020. DAN: The 2026 pen, there. D.R. That makes thirty-two initials on that pen now.
-    댄: 2026년 펜으로, 자. D.R. 이제 그 펜으로 이니셜 서른두 번째예요.
+020. DAN: I'll use the 2026 pen. There, D.R. That makes thirty-two sets of initials from that pen.
+    댄: 2026년 펜으로 할게요. 자, D.R. 이제 그 펜으로 쓴 이니셜이 서른두 번째예요.
 
 021. WHITFIELD: We land in forty minutes, sir, and you should know Mansfield is Brandt's hometown.
     휘트필드: 40분 뒤 착륙입니다, 대통령님. 맨스필드가 브랜트의 고향이라는 걸 아셔야 합니다.
@@ -80,28 +80,28 @@
 022. DAN: Of course it is. Is he coming to the plant?
     댄: 당연히 그렇겠죠. 그 사람 공장에 와요?
 
-023. WHITFIELD: He'll be in the parking lot, sir, because he wasn't invited inside.
+023. WHITFIELD: He'll be in the parking lot, sir. He wasn't invited inside.
     휘트필드: 주차장에 있을 겁니다, 대통령님. 안으로는 초대받지 못했어요.
 
-024. AISHA: That's not a small thing, sir, in a county Brandt won by thirty points.
-    아이샤: 그거 작은 일 아니에요, 대통령님. 브랜트가 30포인트 차로 이긴 카운티에서요.
+024. AISHA: That's not a small thing, sir, in Brandt's own backyard, a county he won by thirty points.
+    아이샤: 그거 작은 일 아니에요, 대통령님. 브랜트의 텃밭, 30포인트 차로 이긴 카운티에서요.
 
 025. BEV: It's noon in the break room. Mr. President, I'm Bev Toomey, president of the local, with thirty-one years on the line. Welcome to Hollin Axle, for about three more weeks.
     베브: 정오, 휴게실이에요. 대통령님, 지부장 베브 투미입니다. 생산 라인에서 31년 일했어요. 홀린 액슬에 오신 걸 환영해요. 앞으로 3주 정도 남았지만요.
 
-026. DAN: Thank you for inviting me, Ms. Toomey, because I know it wasn't easy.
+026. DAN: Thank you for inviting me, Ms. Toomey. I know it wasn't easy.
     댄: 초대해 주셔서 고마워요, 투미 씨. 쉽지 않았다는 거 알아요.
 
-027. BEV: It was a close vote, eleven to nine on the board, and what did it was a call from Ray.
+027. BEV: It was close, eleven to nine on the board, and what tipped it was a call from Ray.
     베브: 아슬아슬한 표결이었어요. 집행부에서 11 대 9요. 결정적이었던 건 레이 전화였어요.
 
 028. DOMBROWSKI: Mr. President, I'm Ray Dombrowski, and I drove seventy miles down from Lorain this morning. I told Bev your father snored and told the truth.
     돔브로스키: 대통령님, 레이 돔브로스키입니다. 오늘 아침 로레인에서 70마일 운전해 왔어요. 베브한테 아버님이 코를 골고 진실을 말하는 분이었다고 했어요.
 
-029. DAN: He did both very loudly. Thank you, Ray, and how's Tess?
-    댄: 둘 다 아주 크게 하셨죠. 고마워요, 레이. 테스는 잘 지내요?
+029. DAN: He did both very loudly. Thank you, Ray. How's Tess doing these days?
+    댄: 둘 다 아주 크게 하셨죠. 고마워요, 레이. 테스는 요즘 잘 지내요?
 
-030. DOMBROWSKI: Tess Quinlan is running again in Ohio's Ninth, and she announced from her classroom. The kids made the signs, and although the spelling is bad, she left it.
+030. DOMBROWSKI: Tess Quinlan is running again in Ohio's Ninth, and she announced from her classroom. The kids made the signs, and the spelling's terrible, but she left it alone.
     돔브로스키: 테스 퀸런이 오하이오 9선거구에 또 나와요. 자기 교실에서 출마 선언을 했어요. 애들이 피켓을 만들었는데 철자가 엉망이에요. 그래도 그냥 뒀대요.
 
 031. BEV: Sit down, Mr. President, and have some coffee. It's terrible, but we were told you like that.
@@ -117,10 +117,10 @@
     드와이트: 그게 저예요. 드와이트 피스, 차축 하우징 22년이요. 브랜트한테 주지사 선거 두 번, 대선 한 번 찍었고, 또 찍을 거예요.
 
 035. DAN: That's your right, Mr. Pease, and I didn't come to change your vote.
-    댄: 그건 당신 권리예요, 피스 씨. 표를 바꾸러 온 거 아니에요.
+    댄: 그건 피스 씨 권리예요. 표를 바꾸러 온 거 아니에요.
 
-036. DWIGHT: Then honestly, why did you come? Is it because Brandt is outside, or because it looks good? You got here three weeks before the end, so where were you three years ago?
-    드와이트: 그럼 솔직히 왜 왔어요? 브랜트가 밖에 있어서? 보기 좋아서? 끝나기 3주 전에 왔잖아요. 3년 전엔 어디 있었어요?
+036. DWIGHT: Then honestly, why did you come? To get one over on Brandt, or for the pictures? You show up three weeks before the end. Where were you three years ago?
+    드와이트: 그럼 솔직히 왜 왔어요? 브랜트 한 방 먹이려고? 사진 찍으려고? 끝나기 3주 전에 나타났잖아요. 3년 전엔 어디 있었어요?
 
 037. DAN: Three years ago I was running for president, and I came to Ohio fourteen times without coming here. That was a mistake.
     댄: 3년 전엔 대선에 나왔어요. 오하이오에 열네 번 왔는데 여긴 안 왔죠. 그건 실수였어요.
@@ -143,22 +143,22 @@
 043. DAN: Four-thirty on a Friday means nobody could call anybody.
     댄: 금요일 4시 반이면 아무도 누구한테 전화를 못 하죠.
 
-044. DWIGHT: Nobody could call anybody. My wife found it first on my phone while I was in the shower, so that's how I found out, still wet.
+044. DWIGHT: Nobody could call anybody. My wife saw it on my phone while I was in the shower, and that's how I found out, dripping wet.
     드와이트: 아무도 전화를 못 했죠. 제가 샤워하는 동안 아내가 제 폰에서 먼저 봤어요. 그렇게 알았어요. 물 뚝뚝 흘리면서요.
 
 045. DAN: I'm sorry, Mr. Pease.
-    댄: 유감이에요, 피스 씨.
+    댄: 미안해요, 피스 씨.
 
 046. DWIGHT: Don't be sorry. Be useful. That's what my dad said.
-    드와이트: 유감스러워하지 말고 쓸모 있어요. 우리 아버지가 그랬어요.
+    드와이트: 미안해하지 말고 쓸모 있게 굴어요. 우리 아버지가 그랬어요.
 
 047. DAN: My father, who was a bus driver, said, "Don't feel bad. Do something."
     댄: 버스 기사였던 우리 아버지는 "속상해하지 말고 뭐라도 해"라고 하셨어요.
 
-048. GENE: I know, because Ray told everybody. I'm Gene Mott, and I've been here thirty-four years. I'm fifty-eight and was going to retire at sixty, so I'm two years short of the full pension.
-    진: 알아요. 레이가 다들한테 말했거든요. 진 모트예요. 여기서 34년 일했어요. 쉰여덟이고 예순에 은퇴하려고 했으니까 연금을 다 받기까지 2년이 모자라요.
+048. GENE: I know, since Ray told everybody. I'm Gene Mott, and I've been here thirty-four years. I'm fifty-eight and was going to retire at sixty, so I'm two years short of the full pension.
+    진: 알아요. 레이가 모두한테 말했거든요. 진 모트예요. 여기서 34년 일했어요. 쉰여덟이고 예순에 은퇴하려고 했으니까 연금을 다 받기까지 2년이 모자라요.
 
-049. DAN: Two years short, so what happens to the pension?
+049. DAN: If you're two years short, what happens to the pension?
     댄: 2년 모자라면 연금은 어떻게 돼요?
 
 050. BEV: He gets most of it but not all, because the union fought for that in 2029 when the company wanted to give less.
@@ -224,11 +224,11 @@
 070. BEV: You're going to say it anyway, Dwight.
     베브: 어차피 할 거잖아, 드와이트.
 
-071. DWIGHT: Bridges and retraining are nice, but nobody here wanted a bridge, because we wanted the plant. You people in Washington always bring us a bridge to somewhere we didn't want to go.
+071. DWIGHT: Bridges and retraining are nice, but nobody here wanted a bridge. We wanted the plant. You people in Washington always bring us a bridge to somewhere we didn't want to go.
     드와이트: 다리랑 재교육 좋죠. 그런데 여기서 다리를 원한 사람은 없어요. 우린 공장을 원했어요. 워싱턴 사람들은 늘 우리가 가고 싶지 않은 데로 가는 다리를 갖다줘요.
 
-072. DAN: That's fair. Can I tell you a story about my father? It's short, mostly.
-    댄: 맞는 말이에요. 아버지 얘기 하나 해도 될까요? 짧아요, 대체로.
+072. DAN: That's fair. Can I tell you a story about my father? I promise it's short, mostly.
+    댄: 맞는 말이에요. 아버지 얘기 하나 해도 될까요? 짧아요, 대체로는요.
 
 073. DOMBROWSKI: His stories are short and mine are long, which is how you know he's from Queens.
     돔브로스키: 이 사람 얘긴 짧고 내 얘긴 길어요. 그래서 이 사람이 퀸즈 출신인 걸 알죠.
@@ -245,7 +245,7 @@
 077. BEV: That sounds a lot like this break room.
     베브: 이 휴게실이랑 아주 비슷하네요.
 
-078. DAN: My father said something at that meeting that I didn't understand until I was forty, although I was ten. He said, "We don't save the building. We save the people in it."
+078. DAN: My father said something at that meeting. I was ten, and I didn't understand it until I was forty. He said, "We don't save the building. We save the people in it."
     댄: 아버지가 그 회의에서 한 말이 있어요. 전 열 살이었는데 마흔이 돼서야 이해했죠. "우린 건물을 구하는 게 아니야. 그 안에 있는 사람들을 구하는 거야."
 
 079. DWIGHT: And did he save the people?
@@ -263,7 +263,7 @@
 083. DAN: I can't give you your seniority back, Mr. Mott, but I can give you two years of the difference, and that's what's in my hand.
     댄: 근속 연수는 돌려드릴 수 없어요, 모트 씨. 하지만 2년 치 차액은 드릴 수 있어요. 그게 제 손에 있는 거예요.
 
-084. GENE: That's more than Brandt brought, because Brandt brought a speech.
+084. GENE: That's more than Brandt brought. Brandt brought a speech.
     진: 브랜트가 가져온 것보단 많네요. 브랜트는 연설만 가져왔거든요.
 
 085. DWIGHT: I'm still voting for Brandt.
@@ -281,7 +281,7 @@
 089. DAN: Do you want me to be there?
     댄: 제가 거기 있길 바라세요?
 
-090. BEV: No, sir, and no offense, but that walk is ours. Send a letter on paper, because Ray says your father liked paper.
+090. BEV: No, sir, and no offense, but that walk is ours. Send a letter on paper. Ray says your father liked paper.
     베브: 아뇨, 대통령님. 기분 나빠하지 마세요. 그 걸음은 우리 거예요. 종이 편지를 보내 주세요. 레이가 아버님이 종이를 좋아하셨대요.
 
 091. DAN: You'll have a letter on paper for June tenth.
@@ -290,7 +290,7 @@
 092. WHITFIELD: It's two p.m., sir. Governor Brandt is by his car in the parking lot, and he asked for five minutes with no press.
     휘트필드: 오후 2시입니다, 대통령님. 브랜트 주지사가 주차장 자기 차 옆에 있습니다. 기자 없이 5분만 달라고 합니다.
 
-093. AISHA: Don't, sir, because it's a trap. Everything with him is a trap with a nice smile.
+093. AISHA: Don't, sir. It's a trap, and everything with him is a trap with a nice smile.
     아이샤: 하지 마세요, 대통령님. 함정이에요. 그 사람이랑은 다 웃는 얼굴의 함정이에요.
 
 094. DAN: It's five minutes in his hometown, so I'd be rude not to.
@@ -305,8 +305,8 @@
 097. BRANDT: It's former governor, and folks call me Lucas now. But you didn't come to see the sign.
     브랜트: 전 주지사죠. 이제 다들 루커스라고 불러요. 그런데 간판 보러 오신 건 아니잖아요.
 
-098. DAN: I came to see the workers, because they invited me, and you weren't invited inside, Lucas.
-    댄: 노동자들을 만나러 왔어요. 그분들이 초대했거든요. 당신은 안에 초대받지 못했죠, 루커스.
+098. DAN: I came to see the workers. They invited me, Lucas, and they didn't invite you inside.
+    댄: 노동자들을 만나러 왔어요. 그분들이 절 초대했죠, 루커스. 당신은 안으로 초대 안 했고요.
 
 099. BRANDT: No, because Bev Toomey hasn't forgiven me for not signing the pension bill she wanted in 2033. Union people remember everything.
     브랜트: 못 받았죠. 베브 투미가 2033년에 원하던 연금 법안에 제가 서명 안 한 걸 아직 용서 안 했거든요. 노조 사람들은 다 기억해요.
@@ -314,10 +314,10 @@
 100. DAN: My father remembered too. Why did you want five minutes?
     댄: 우리 아버지도 그랬어요. 5분은 왜 달라고 했어요?
 
-101. BRANDT: I wanted to say this to your face, because I'll say it on TV tonight. You can't save this plant, no president can, and Washington can't save Mansfield, so you shouldn't pretend.
-    브랜트: 면전에서 말하고 싶었어요. 오늘 밤 텔레비전에서도 말할 거니까요. 이 공장은 못 살려요. 어떤 대통령도 못 해요. 워싱턴은 맨스필드를 못 구해요. 그러니 아닌 척하지 마세요.
+101. BRANDT: I wanted to say this to your face before I say it on TV tonight. You can't save this plant, no president can, and Washington can't save Mansfield, so you shouldn't pretend.
+    브랜트: 오늘 밤 텔레비전에서 말하기 전에 면전에서 먼저 말하고 싶었어요. 이 공장은 못 살려요. 어떤 대통령도 못 해요. 워싱턴은 맨스필드를 못 구해요. 그러니 아닌 척하지 마세요.
 
-102. DAN: I didn't pretend, because I told them that in the first ten minutes. Ask Dwight Pease, who's voting for you.
+102. DAN: I didn't pretend. I told them that in the first ten minutes. Ask Dwight Pease, who's voting for you.
     댄: 아닌 척 안 했어요. 처음 10분 안에 말했거든요. 드와이트 피스한테 물어봐요. 당신 찍는다던데요.
 
 103. BRANDT: Dwight votes for me because I don't make parking-lot promises.
@@ -332,14 +332,14 @@
 106. DAN: You're doing the "folks" thing, but there's nobody here except Dana and Aisha.
     댄: "여러분" 하고 있네요. 여기 데이나랑 아이샤밖에 없는데요.
 
-107. BRANDT: It's a habit, like your "Let me say it plain," because we both have one line we can't stop saying.
+107. BRANDT: It's a habit, like your "Let me say it plain." We both have one line we can't stop saying.
     브랜트: 버릇이에요. 당신의 "쉽게 말할게요"처럼요. 우리 둘 다 멈출 수 없는 대사가 하나씩 있죠.
 
-108. DAN: Mine came from my father, so whose is yours?
-    댄: 내 건 아버지한테서 왔어요. 당신 건 누구 거예요?
+108. DAN: Mine came from my father. Where did yours come from?
+    댄: 내 건 아버지한테서 왔어요. 당신 건 어디서 왔어요?
 
-109. BRANDT: It's my grandfather's, who sold nails and said, "Folks, a nail is a nail." He meant don't make things complicated.
-    브랜트: 할아버지 거예요. 못을 파셨는데 "여러분, 못은 못입니다"라고 하셨죠. 일을 복잡하게 만들지 말라는 뜻이었어요.
+109. BRANDT: From my grandfather. He sold nails and used to say, "Folks, a nail is a nail." He meant don't make things complicated.
+    브랜트: 할아버지요. 못을 파셨는데 "여러분, 못은 못입니다"라고 하셨죠. 일을 복잡하게 만들지 말라는 뜻이었어요.
 
 110. DAN: That's a good line, and I'm sorry it's going to be used against me.
     댄: 좋은 대사네요. 그게 나를 공격하는 데 쓰일 거라니 유감이에요.
@@ -350,13 +350,13 @@
 112. DAN: Are you running, Lucas?
     댄: 당신은 나와요, 루커스?
 
-113. BRANDT: I'll tell you when you tell me, which is fair. Your mother asked you on TV, "Two more years, or four?" and my wife Carol cried, because she liked your mother.
+113. BRANDT: I'll tell you when you tell me, which is fair. Your mother asked you on TV, "Two more years, or four?" and my wife Carol cried. She liked your mother.
     브랜트: 당신이 말하면 저도 말하죠. 그게 공평하잖아요. 어머님이 텔레비전에서 "2년 더냐, 4년이냐?" 하고 물으셨을 때 제 아내 캐럴이 울었어요. 어머님을 좋아했거든요.
 
 114. DAN: Everybody likes my mother, which is very inconvenient.
     댄: 다들 우리 어머니를 좋아해요. 아주 곤란하죠.
 
-115. BRANDT: That's my five minutes, so thank you, Mr. President. Tonight on TV I'll say you came here and couldn't save the plant, and it'll be true.
+115. BRANDT: That's my five minutes. Thank you, Mr. President. Tonight on TV I'll say you came here and couldn't save the plant, and it'll be true.
     브랜트: 5분 다 됐네요. 감사합니다, 대통령님. 오늘 밤 텔레비전에서 당신이 여기 와서 공장을 못 살렸다고 말할 거예요. 사실이겠죠.
 
 116. DAN: Then mention Gene's two years too.
@@ -365,10 +365,10 @@
 117. BRANDT: I'll tell them what I tell them. Have a safe flight.
     브랜트: 하고 싶은 말을 하겠죠. 안전한 비행 되세요.
 
-118. AISHA: That wasn't a trap, because it was worse: it was a rehearsal.
+118. AISHA: That wasn't a trap. It was worse: it was a rehearsal.
     아이샤: 함정이 아니었어요. 더 나빴어요. 리허설이었어요.
 
-119. DAN: He's very good, Aisha, and he's right about one thing, because everybody is waiting.
+119. DAN: He's very good, Aisha, and he's right about one thing: everybody is waiting.
     댄: 아주 잘하는 사람이에요, 아이샤. 그리고 한 가지는 맞아요. 다들 기다리고 있다는 거.
 
 120. WHITFIELD: It's five p.m., sir, and we're wheels up over Pennsylvania.
@@ -392,7 +392,7 @@
 126. DAN: You'll hear it second, Aisha, in two minutes.
     댄: 아이샤는 두 번째로 들을 거예요. 2분 뒤에요.
 
-127. AISHA: Second, after your mother. I've been waiting since 2028 to come second to Rose, so fine.
+127. AISHA: Second, after your mother. I've been waiting since 2028 to come second to Rose. Fine.
     아이샤: 두 번째, 어머님 다음이네요. 2028년부터 로즈 다음 두 번째가 되길 기다렸어요. 좋아요.
 
 128. ROSE: Hello? Gus, it's ringing. Hello? Danny, is that you? Your voice sounds like an airplane.
@@ -401,10 +401,10 @@
 129. DAN: It is an airplane, Ma, coming back from a plant in Ohio that's closing.
     댄: 비행기 맞아, 엄마. 오하이오에 문 닫는 공장 갔다 오는 길이야.
 
-130. ROSE: I saw, because Gus has the big TV on. The man with the nails, Brandt, was talking, and he said you couldn't save it.
+130. ROSE: I saw it. Gus has the big TV on. The man with the nails, Brandt, was talking, and he said you couldn't save it.
     로즈: 봤어. 거스가 큰 텔레비전 켜 놨거든. 못 파는 그 남자, 브랜트가 나와서 네가 못 살렸다고 하더라.
 
-131. DAN: He's right, Ma, and I told them about the depot.
+131. DAN: He's right, Ma. And I told them about the depot.
     댄: 그 사람 말이 맞아, 엄마. 그리고 거기서 차고 얘기 했어.
 
 132. ROSE: The depot means two hundred men yelling in my kitchen. I made pastitsio for two hundred men, and your father didn't sleep for four months.
@@ -425,8 +425,8 @@
 137. DAN: Ma? Are you there?
     댄: 엄마? 듣고 있어?
 
-138. ROSE: I'm here, and I'm sitting down, because Gus brought me a chair. Why today? Tell me why today, and not the TV reason, the real one.
-    로즈: 여기 있어. 앉았어. 거스가 의자 갖다줬어. 왜 오늘이야? 왜 오늘인지 말해 봐. 텔레비전용 이유 말고 진짜 이유.
+138. ROSE: I'm here, and I'm sitting down now that Gus brought me a chair. Why today? Tell me the real reason, not the TV reason.
+    로즈: 여기 있어. 거스가 의자 갖다줘서 앉았어. 왜 오늘이야? 진짜 이유를 말해 봐. 텔레비전용 이유 말고.
 
 139. DAN: Because a man named Gene asked who's going to hire him at fifty-eight, and I had a small answer in my hand. I want four more years of small answers in my hand.
     댄: 진이라는 사람이 쉰여덟인 자기를 누가 고용하냐고 물었는데, 내 손에 작은 대답이 있었어. 4년 더 그런 작은 대답들을 손에 쥐고 싶어.
@@ -437,26 +437,26 @@
 141. DAN: And also because Brandt said I'm weak, which I'm not proud of.
     댄: 그리고 브랜트가 나보고 약하다고 해서. 그건 자랑스럽지 않아.
 
-142. ROSE: Be proud of it, because your father hated losing to men who talked too much. Danny, your father would say one thing now, and you know what it is.
+142. ROSE: Be proud of it. Your father hated losing to men who talked too much. Danny, your father would say one thing now, and you know what it is.
     로즈: 자랑스러워해. 네 아버지는 말 많은 놈들한테 지는 걸 싫어했어. 대니, 네 아버지라면 지금 딱 한마디 하셨을 거야. 뭔지 알지.
 
 143. DAN: "You don't leave a shift early."
     댄: "교대 시간 전에 떠나지 않는다."
 
-144. ROSE: You don't leave a shift early. Gus is crying and says it's onions, but there are no onions. Go tell Aisha, because she's waited long enough.
+144. ROSE: You don't leave a shift early. Gus is crying and says it's onions, but there are no onions. Go tell Aisha. She's waited long enough.
     로즈: 교대 시간 전에 떠나지 않는다. 거스가 울고 있어. 양파 때문이래. 양파 없는데. 가서 아이샤한테 말해. 오래 기다렸잖아.
 
-145. DAN: Aisha, you can come back now, because you're second.
+145. DAN: Aisha, you can come back now. You're second.
     댄: 아이샤, 이제 와도 돼요. 두 번째예요.
 
 146. AISHA: I heard "four" from the back of the plane, sir, and so did the whole plane. Dana heard it too, and she almost smiled.
     아이샤: 비행기 뒤쪽에서 "4년" 들었어요, 대통령님. 비행기 전체가 들었어요. 데이나도 들었고요. 거의 웃을 뻔했어요.
 
-147. WHITFIELD: I did not almost smile, ma'am, because I was adjusting my earpiece.
+147. WHITFIELD: I did not almost smile, ma'am. I was adjusting my earpiece.
     휘트필드: 거의 웃지 않았습니다. 이어피스를 조정했을 뿐입니다.
 
-148. JUNE: There's no headline yet, so when do we tell the country, sir?
-    준: 아직 헤드라인은 없어요. 언제 국민한테 말해요, 대통령님?
+148. JUNE: I'm holding the headline, sir. When do we tell the country?
+    준: 헤드라인은 아껴 둘게요, 대통령님. 국민한테는 언제 말해요?
 
 149. DAN: We tell them after the immigration bill and not before, because I don't want Carl's members to think the bill is for my campaign.
     댄: 이민 법안 뒤에요, 그 전엔 안 돼요. 칼 쪽 의원들이 법안이 내 선거용이라고 생각하는 건 싫어요.
@@ -469,11 +469,12 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **a plant closing** — 공장 폐쇄 / (015, 101)
+- **a backyard** — (정치인의) 텃밭, 안방 / (024)
 - **earn while you learn** — 배우면서 벌기(훈련 중 수당) / (008, 062)
 - **a community college** — 커뮤니티 칼리지(지역 2년제 대학) / (008, 062)
 - **wage insurance** — 임금 보험(낮은 임금의 새 일자리에 차액 일부 보전) / (011–013, 054)
 - **the WARN notice** — 대규모 해고 60일 전 사전 통지 / (042)
-- **Don't be sorry. Be useful.** — 유감스러워하지 말고 쓸모 있어라 / (046–047)
+- **Don't be sorry. Be useful.** — 미안해하지 말고 쓸모 있게 굴어라 / (046–047)
 - **a pension** — 연금 / (048–050)
 - **Who's going to hire me at fifty-eight?** — 쉰여덟인 나를 누가 고용하나? / (051)
 - **seniority** — 근속 연수(오래 일한 만큼의 보호) / (080–083)
