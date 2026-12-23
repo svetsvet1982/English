@@ -14,7 +14,7 @@
 
 ## 대본
 
-001. LIANG: Mr. President, I need ten minutes right now, because it's a bank.
+001. LIANG: Mr. President, I need ten minutes right now. It's a bank.
     량: 대통령님, 지금 당장 10분 필요합니다. 은행 문제입니다.
 
 002. DAN: Sit down, Robert. Which bank is it, and how big is it?
@@ -32,17 +32,17 @@
 006. AISHA: A bank run, like in old movies, with people lined up outside?
     아이샤: 뱅크런이요? 옛날 영화처럼 사람들이 밖에 줄 서는 거요?
 
-007. LIANG: There are no lines, because it's all phones. A finance officer pushes a button, and fifty million leaves in four seconds, so you only see the number.
-    량: 줄은 없어요. 다 휴대폰이니까요. 재무 담당자가 버튼을 누르면 5천만 달러가 4초 만에 빠져나가서, 숫자만 보이죠.
+007. LIANG: There are no lines. It's all phones now. A finance officer pushes a button, and fifty million leaves in four seconds. All you see is the number.
+    량: 줄은 없어요. 이젠 다 휴대폰이에요. 재무 담당자가 버튼을 누르면 5천만 달러가 4초 만에 빠져나가요. 보이는 건 숫자뿐이죠.
 
 008. DAN: Why are they running from this bank in particular?
     댄: 왜 하필 이 은행에서 빼는 거예요?
 
-009. LIANG: There are two reasons. It bought bonds when rates were low, and they're worth less now, and it lent heavily on empty office buildings.
-    량: 이유는 두 가지예요. 금리가 낮을 때 채권을 샀는데 지금은 가치가 떨어졌고, 텅 빈 사무실 건물에 돈을 많이 빌려줬어요.
+009. LIANG: There are two reasons. First, it bought bonds when rates were low, and they're worth less now. Second, it lent heavily on empty office buildings.
+    량: 이유는 두 가지예요. 첫째, 금리가 낮을 때 채권을 샀는데 지금은 가치가 떨어졌어요. 둘째, 텅 빈 사무실 건물에 돈을 많이 빌려줬어요.
 
-010. DAN: And somebody noticed, because in Washington somebody always notices eventually.
-    댄: 그리고 누가 알아챘군요. 워싱턴에선 결국 누군가 꼭 알아채니까요.
+010. DAN: And somebody noticed. Somebody always notices, eventually.
+    댄: 그리고 누가 알아챘군요. 결국엔 꼭 누군가 알아채죠.
 
 011. LIANG: A short seller posted about it Wednesday night, and by Thursday morning every company with money there was moving it. Fear moves faster than facts.
     량: 공매도 투자자가 수요일 밤에 그걸 올렸고, 목요일 아침엔 거기 돈 있는 회사들이 전부 옮기고 있었죠. 두려움이 사실보다 빨라요.
@@ -74,8 +74,8 @@
 020. AISHA: Contagion, like a disease spreading from one patient to the next?
     아이샤: 전염이요? 환자에서 환자로 번지는 병처럼요?
 
-021. LIANG: Exactly like a disease, because when one bank sneezes, ten banks catch cold.
-    량: 딱 병 같아요. 은행 하나가 재채기하면 열 곳이 감기에 걸리거든요.
+021. LIANG: Exactly like a disease. When one bank sneezes, ten banks catch cold.
+    량: 딱 병 같아요. 은행 하나가 재채기하면 열 곳이 감기에 걸려요.
 
 022. DAN: How long do we have before this spreads? Be honest with me.
     댄: 이게 번지기 전까지 시간이 얼마나 있어요? 솔직하게 말해 줘요.
@@ -86,7 +86,7 @@
 024. DAN: Then we have a weekend. Clear my schedule, Aisha, all of it.
     댄: 그럼 주말이 있네요. 내 일정 전부 비워 줘요, 아이샤.
 
-025. AISHA: It's already done, because I cleared it while he was saying "bank."
+025. AISHA: It's already done. I cleared it while he was saying "bank."
     아이샤: 벌써 했어요. 장관님이 "은행"이라고 할 때 비웠어요.
 
 026. OYELARAN: Mr. President, I'm Martin Oyelaran, the FDIC chairman. We took over Great Lakes Midland at four-oh-two yesterday, and it opens Monday under our name.
@@ -95,8 +95,8 @@
 027. DAN: And what happens to the uninsured money, the sixty-four percent?
     댄: 그럼 무보험 돈, 그 64%는 어떻게 돼요?
 
-028. OYELARAN: Normally, they get a certificate, which is a piece of paper, for maybe seventy cents on the dollar, maybe in a year.
-    오옐라란: 보통은 증서, 그러니까 종이 한 장을 받습니다. 1달러당 70센트쯤, 1년쯤 뒤에요.
+028. OYELARAN: Normally, they get a certificate, which is a piece of paper, worth maybe seventy cents on the dollar and paid maybe a year later.
+    오옐라란: 보통은 증서, 그러니까 종이 한 장을 받습니다. 1달러당 70센트쯤 되는 걸, 1년쯤 뒤에 받죠.
 
 029. LEILA: In a year? And what about the workers whose paychecks are in there?
     레일라: 1년 뒤요? 그럼 거기 월급이 들어 있는 노동자들은요?
@@ -107,8 +107,8 @@
 031. LIANG: There's one exception, called the systemic risk exception. If the failure could damage the whole system, we can protect every deposit.
     량: 예외가 하나 있습니다. 시스템 리스크 예외라고 하죠. 파산이 시스템 전체를 망가뜨릴 수 있으면 모든 예금을 보호할 수 있어요.
 
-032. BEN: It's not easy, sir, because it needs three keys: two-thirds of the FDIC board, two-thirds of the Federal Reserve Board, and the Treasury secretary, in consultation with you.
-    벤: 쉽지 않습니다, 대통령님. 열쇠 세 개가 필요하거든요. 예금보험공사 이사회 3분의 2, 연방준비제도 이사회 3분의 2, 그리고 대통령님과 협의한 재무장관이요.
+032. BEN: It's not easy, sir. It needs three keys: two-thirds of the FDIC board, two-thirds of the Federal Reserve Board, and the Treasury secretary, in consultation with you.
+    벤: 쉽지 않습니다, 대통령님. 열쇠 세 개가 필요해요. 예금보험공사 이사회 3분의 2, 연방준비제도 이사회 3분의 2, 그리고 대통령님과 협의한 재무장관이요.
 
 033. DAN: Three keys, like a nuclear launch.
     댄: 열쇠 세 개라니, 핵 발사처럼.
@@ -116,14 +116,14 @@
 034. BEN: Bankers would say it's more serious, sir.
     벤: 은행가들은 그보다 심각하다고 할 겁니다.
 
-035. LEILA: Wait, stop, because I have to ask: who does this actually help?
+035. LEILA: Wait, stop. I have to ask: who does this actually help?
     레일라: 잠깐만요, 멈춰요. 물어봐야겠어요. 이게 실제로 누구한테 도움이 되죠?
 
 036. LIANG: It helps the depositors.
     량: 예금자들한테요.
 
-037. LEILA: Above two-fifty, that's not a nurse in Columbus, it's a tech company or a hedge fund. Why do we protect them?
-    레일라: 25만 달러 넘는 건 콜럼버스의 간호사가 아니라 테크 회사나 헤지펀드예요. 왜 그 사람들을 보호해요?
+037. LEILA: Above two-fifty, that's not a nurse in Columbus. It's a tech company or a hedge fund. Why do we protect them?
+    레일라: 25만 달러 넘는 건 콜럼버스의 간호사가 아니에요. 테크 회사나 헤지펀드죠. 왜 그 사람들을 보호해요?
 
 038. DAN: That's a fair question, and I want a real answer to it.
     댄: 정당한 질문이에요. 진짜 대답이 필요해요.
@@ -158,8 +158,8 @@
 048. DAN: Put him on the line, Governor, and I'll talk to him.
     댄: 그분 연결해 주세요, 주지사님. 제가 얘기할게요.
 
-049. SZABO: Mr. President, this is Joe Szabo, and I'm sorry, because I make tractor parts, not speeches.
-    서보: 대통령님, 조 서보입니다. 죄송해요. 전 연설 말고 트랙터 부품을 만들거든요.
+049. SZABO: Mr. President, this is Joe Szabo. I'm sorry, I make tractor parts, not speeches.
+    서보: 대통령님, 조 서보입니다. 죄송해요, 전 연설 말고 트랙터 부품을 만드는 사람이라서요.
 
 050. DAN: Talk to me like I'm a customer, Mr. Szabo. What's happening?
     댄: 고객한테 하듯이 얘기하세요, 서보 씨. 무슨 일이에요?
@@ -167,8 +167,8 @@
 051. SZABO: I have four point one million dollars there for payroll, in an account my grandfather opened in 1961. I never thought to move it.
     서보: 거기 급여용으로 410만 달러가 있어요. 할아버지가 1961년에 연 계좌예요. 옮길 생각을 한 번도 안 했어요.
 
-052. DAN: Why would you? It was your bank for sixty years.
-    댄: 왜 옮기겠어요? 60년 동안 당신 은행이었는데.
+052. DAN: Why would you? It's been your bank for over seventy years.
+    댄: 왜 옮기겠어요? 70년 넘게 거래한 은행인데.
 
 053. SZABO: My people get paid every other Friday, and the next one is the twentieth, so I have to make payroll by then. Some have worked for me twenty years, and their fathers worked for mine.
     서보: 우리 직원들은 격주 금요일에 월급 받는데 다음이 20일이라, 그때까지 급여를 줘야 해요. 20년 일한 사람들도 있고, 그 사람들 아버지가 우리 아버지 밑에서 일했어요.
@@ -176,10 +176,10 @@
 054. DAN: Mr. Szabo, I can't promise you anything tonight, but I can promise you that I know your name, and I know the twentieth.
     댄: 서보 씨, 오늘 밤 아무것도 약속드릴 순 없지만, 당신 이름을 알고 20일을 안다는 건 약속드릴 수 있어요.
 
-055. SZABO: That's more than the bank said, because the bank said, "Please hold."
+055. SZABO: That's more than the bank said. The bank said, "Please hold."
     서보: 은행보다 낫네요. 은행은 "잠시만 기다려 주세요"라고 했거든요.
 
-056. BRANDT: That's all I wanted, for him to hear a voice. And sir, don't bail out the bank, bail out Joe, because there's a difference.
+056. BRANDT: That's all I wanted, for him to hear a voice. And sir, don't bail out the bank. Bail out Joe. There's a difference.
     브랜트: 그게 내가 원한 전부예요. 그 사람이 목소리를 듣는 거. 그리고 은행 말고 조를 구제하세요. 차이가 있어요.
 
 057. DAN: I know the difference, Governor. I've known it since Rockaway.
@@ -191,8 +191,8 @@
 059. LEILA: The governor of Ohio just made my argument better than I did.
     레일라: 오하이오 주지사가 방금 제 주장을 저보다 더 잘했네요.
 
-060. DAN: Brandt and you would get along, but don't tell either of you I said that.
-    댄: 브랜트랑 당신은 잘 맞을 거예요. 근데 내가 그랬다고 둘 다한테 말하지 마요.
+060. DAN: You and Brandt would get along, but don't tell him I said that.
+    댄: 당신이랑 브랜트는 잘 맞을 거예요. 근데 내가 그랬다고 그 사람한테 말하지 마요.
 
 061. DAN: Robert, if we use the exception, what happens to the bank itself and its owners?
     댄: 로버트, 예외를 쓰면 은행 자체랑 주인들은 어떻게 돼요?
@@ -269,17 +269,17 @@
 085. LIANG: Your father would have been a good central banker, sir.
     량: 아버님은 좋은 중앙은행가가 되셨을 겁니다.
 
-086. DAN: He'd have hated it, because there are no passengers.
+086. DAN: He'd have hated it. There are no passengers.
     댄: 싫어하셨을 거예요. 승객이 없잖아요.
 
 087. DAN: Robert, tell her one thing for me, through you, and not as a request. Tell her the President respects her independence, and then don't tell me what she says.
     댄: 로버트, 나 대신 하나만 전해 줘요. 당신을 통해서, 요청 말고요. 대통령이 그분의 독립성을 존중한다고 전하고, 그분이 뭐라고 했는지는 나한테 말하지 마요.
 
-088. LIANG: That I can do, because that's my job.
-    량: 그건 할 수 있습니다. 그게 제 일이니까요.
+088. LIANG: That I can do. That's my job.
+    량: 그건 할 수 있습니다. 그게 제 일입니다.
 
-089. AISHA: It's Sunday, five p.m., and facts first. The FDIC board voted at two, five to zero, and the Fed board voted at three-thirty, six to zero, because one governor was on a plane.
-    아이샤: 일요일 오후 다섯 시예요. 사실 먼저. 예금보험공사 이사회가 두 시에 5 대 0으로 투표했고, 연준 이사회는 세 시 반에 6 대 0이었어요. 이사 한 명이 비행기 안이었거든요.
+089. AISHA: It's Sunday, five p.m., and facts first. The FDIC board voted at two, five to zero, and the Fed board voted at three-thirty, six to zero, with one governor on a plane.
+    아이샤: 일요일 오후 다섯 시예요. 사실 먼저. 예금보험공사 이사회가 두 시에 5 대 0으로 투표했고, 연준 이사회는 세 시 반에 6 대 0이었어요. 이사 한 명은 비행기 안이었고요.
 
 090. BEN: Two keys have turned, sir. The third key is Secretary Liang, and by law he has to consult you first.
     벤: 열쇠 두 개가 돌아갔습니다. 세 번째 열쇠는 량 장관이고, 법에 따라 먼저 대통령님과 협의해야 해요.
@@ -329,8 +329,8 @@
 105. DAN: Good evening, and I'll be brief. On Friday, a bank in Ohio failed, and many of you use banks like it, so I have three things to say.
     댄: 안녕하십니까. 짧게 하겠습니다. 금요일, 오하이오의 은행 하나가 파산했습니다. 많은 분들이 그런 은행을 쓰시니까, 세 가지를 말씀드리겠습니다.
 
-106. DAN: One: if you had money in that bank, all of it is safe, every dollar. On Monday morning you can take it out or leave it there, and it's your choice, because it's there.
-    댄: 하나, 그 은행에 돈이 있으셨다면, 1달러까지 전부 안전합니다. 월요일 아침에 찾으셔도 되고 두셔도 됩니다. 여러분 선택입니다. 거기 있으니까요.
+106. DAN: One: if you had money in that bank, all of it is safe, every dollar. On Monday morning you can take it out or leave it there. Either way, it's your choice, and the money will be there.
+    댄: 하나, 그 은행에 돈이 있으셨다면, 1달러까지 전부 안전합니다. 월요일 아침에 찾으셔도 되고 두셔도 됩니다. 어느 쪽이든 여러분 선택이고, 돈은 거기 있을 겁니다.
 
 107. DAN: Two: the bank's owners are not protected, so they lose their investment, and the people who ran the bank lose their jobs. We're protecting the people who trusted it, not the people who ran it.
     댄: 둘, 은행 주인들은 보호받지 못해서 투자금을 잃고, 은행을 운영한 사람들은 일자리를 잃습니다. 우리는 은행을 운영한 사람들이 아니라 은행을 믿은 사람들을 보호합니다.
@@ -341,7 +341,7 @@
 109. REPORTER: Mr. President, did you speak to the Fed chair this weekend?
     기자: 대통령님, 이번 주말에 연준 의장과 통화하셨습니까?
 
-110. DAN: No, I didn't, and I won't, because the Federal Reserve is independent. That's not a weakness, it's why your dollar is worth a dollar.
+110. DAN: No, I didn't, and I won't, because the Federal Reserve is independent. That's not a weakness. It's why your dollar is worth a dollar.
     댄: 아니요, 안 했고 하지도 않을 겁니다. 연방준비제도는 독립적이니까요. 그건 약점이 아니라, 여러분의 1달러가 1달러의 가치가 있는 이유입니다.
 
 111. REPORTER: Mr. President, isn't this just another bailout?
@@ -353,11 +353,11 @@
 113. REPORTER: Ha! A funeral for the bank!
     기자: 하! 은행 장례식이래!
 
-114. DAN: Thank you, and go to sleep, everybody, because your money will be there in the morning.
+114. DAN: Thank you, and go to sleep, everybody. Your money will be there in the morning.
     댄: 감사합니다. 다들 주무세요. 아침에도 돈은 거기 있을 겁니다.
 
-115. JUNE: That was three minutes and ten seconds, and "It's a funeral" is the clip. Tokyo opens in forty minutes.
-    준: 3분 10초였어요. "장례식입니다"가 클립이에요. 도쿄 개장 40분 전이에요.
+115. JUNE: That was three minutes and ten seconds, and "It's a funeral" is the clip. Tokyo opens in less than half an hour.
+    준: 3분 10초였어요. "장례식입니다"가 클립이에요. 도쿄 개장까지 30분도 안 남았어요.
 
 116. ELENA: Danny, it's Monday at four p.m., and you haven't sat down since Friday. What happened in Tokyo?
     엘레나: 대니, 월요일 오후 네 시야. 금요일부터 안 앉았잖아. 도쿄는 어떻게 됐어?
@@ -374,8 +374,8 @@
 120. ELENA: So you really didn't call her.
     엘레나: 그러니까 진짜 전화 안 했구나.
 
-121. DAN: I picked up the phone twice, on Saturday at midnight and on Sunday at six a.m., and I put it down both times. Robert was right, because it was the hardest thing I did all weekend.
-    댄: 토요일 자정이랑 일요일 아침 여섯 시에 두 번 수화기를 들었는데, 두 번 다 내려놨어. 로버트 말이 맞았어. 주말 동안 한 일 중에 제일 어려웠거든.
+121. DAN: I picked up the phone twice, on Saturday at midnight and on Sunday at six a.m., and I put it down both times. Robert was right. It was the hardest thing I did all weekend.
+    댄: 토요일 자정이랑 일요일 아침 여섯 시에 두 번 수화기를 들었는데, 두 번 다 내려놨어. 로버트 말이 맞았어. 주말 동안 한 일 중에 제일 어려웠어.
 
 122. ELENA: Was it harder than writing and giving the statement?
     엘레나: 성명 쓰고 발표하는 것보다 어려웠어?
@@ -404,8 +404,8 @@
 130. SZABO: It's stubbornness, but in Mansfield they're the same thing. On Friday everybody gets paid, all three hundred people. I told them at seven a.m., and one of my machinists cried. He's sixty-two, and he's never cried at work.
     서보: 고집이죠. 근데 맨스필드에선 같은 거예요. 금요일에 3백 명 다 월급 받아요. 아침 일곱 시에 말했더니 기계공 하나가 울었어요. 예순둘인데 일하다 운 적이 없는 사람이에요.
 
-131. DAN: Tell him the President cried a little too, on Saturday at midnight, when I put down the phone.
-    댄: 대통령도 토요일 자정에 전화기를 내려놨을 때 조금 울었다고 전해 주세요.
+131. DAN: Tell him the President got a little emotional too, at midnight on Saturday, when he put down the phone.
+    댄: 대통령도 토요일 자정에 전화기를 내려놓으면서 좀 울컥했다고 전해 주세요.
 
 132. SZABO: I'll tell him, but he won't believe me, because he didn't vote for you.
     서보: 전할게요. 근데 안 믿을 거예요. 대통령님 안 찍었거든요.
