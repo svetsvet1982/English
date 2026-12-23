@@ -29,7 +29,7 @@
 005. DEV: Yes, sir. Seventy-eight percent of people are glad they're home, but fifty-one percent say the deal made America look weak, and both numbers are true.
     데브: 네, 대통령님. 78%는 그들이 집에 와서 기뻐하지만, 51%는 그 거래 때문에 미국이 약해 보였다고 해요. 둘 다 사실이에요.
 
-006. MARTY: "Two things can be true" — I hate that phrase now, because it used to be cute.
+006. MARTY: "Two things can be true" — I hate that phrase now. It used to be cute.
     마티: "두 가지가 다 사실일 수 있다" — 이젠 그 말이 싫어. 예전엔 귀여웠는데.
 
 007. DAN: Marty, what happened to the rally effect? People usually come together in a crisis. Dev told me that in 2036.
@@ -41,8 +41,8 @@
 009. JUNE: And there's a lot of yelling, sir. Okay, so here's the headline from last night. "Reardon Negotiated With Terrorists."
     준: 그리고 소리 지르는 사람이 많아요, 대통령님. 자, 어젯밤 헤드라인은 이거예요. "레이든, 테러리스트와 협상하다."
 
-010. DAN: Valdoria isn't a terrorist group, it's a country, and a bad one, but still a country.
-    댄: 발도리아는 테러 단체가 아니라 나라예요. 나쁜 나라지만, 그래도 나라죠.
+010. DAN: Valdoria isn't a terrorist group. It's a country, and a bad one, but it's still a country.
+    댄: 발도리아는 테러 단체가 아니에요. 나라예요. 나쁜 나라지만, 그래도 나라죠.
 
 011. JUNE: I know, sir, but headlines don't do footnotes, and they never have.
     준: 알아요, 대통령님. 하지만 헤드라인엔 각주가 없어요, 늘 그랬죠.
@@ -65,8 +65,8 @@
 017. DEV: Sir, nobody in Ohio is thinking about kids in Darovo.
     데브: 대통령님, 오하이오에서 다로보 아이들 생각하는 사람은 없어요.
 
-018. DAN: I know, Dev, but I'm asking it so I can sleep.
-    댄: 알아요, 데브. 하지만 잠 좀 자려고 묻는 거예요.
+018. DAN: I know, Dev. I asked about those kids so I could sleep at night.
+    댄: 알아요, 데브. 밤에 잠 좀 자려고 그 아이들 얘기를 물은 거예요.
 
 019. MARTY: Then here's my advice, free of charge: don't defend the deal on television, because every time you defend it, they play the clip of you saying please.
     마티: 그럼 내 조언은 이거야, 공짜로. TV에서 거래를 변호하지 마. 변호할 때마다 네가 부탁한다고 하는 클립을 틀 거니까.
@@ -74,7 +74,7 @@
 020. DAN: So what do I do instead, if I don't defend it?
     댄: 변호하지 않으면 대신 뭘 해요?
 
-021. MARTY: You go to work, and you let the twenty-three families talk, because families are better on television than presidents. Nobody argues with a lemon cake.
+021. MARTY: You go to work, and you let the twenty-three families talk. Families are better on television than presidents, and nobody argues with a lemon cake.
     마티: 일하러 가. 그리고 스물세 가족이 말하게 해. TV에선 가족들이 대통령보다 나아. 레몬 케이크한테 따지는 사람은 없어.
 
 022. AISHA: Mr. President, before the next meeting, can I say something that's not a fact?
@@ -83,7 +83,7 @@
 023. DAN: Is this feelings after?
     댄: 감정은 나중에예요?
 
-024. AISHA: It's feelings now, just this once, because I'm tired, Dan.
+024. AISHA: It's feelings now, just this once. I'm tired, Dan.
     아이샤: 감정은 지금요, 이번 한 번만. 지쳤어요, 댄.
 
 025. DAN: I believe you.
@@ -98,13 +98,13 @@
 028. AISHA: You still have that note in your wallet, after a year?
     아이샤: 1년이 지났는데 아직 그 쪽지를 지갑에 갖고 계세요?
 
-029. DAN: It's next to my father's union card. Go home and take tomorrow off, because Ben runs the morning.
-    댄: 아버지 노조 카드 옆에요. 집에 가서 내일 쉬어요, 아침은 벤이 맡으니까.
+029. DAN: It's next to my father's union card. Go home and take tomorrow off. Ben can run the morning.
+    댄: 아버지 노조 카드 옆에요. 집에 가서 내일 쉬어요. 아침은 벤이 맡으면 돼요.
 
 030. AISHA: Ben will schedule you in fifteen-minute blocks with no lunch.
     아이샤: 벤은 점심 없이 15분 단위로 일정을 잡을 거예요.
 
-031. DAN: Then I'll eat at my desk like a lawyer. Go home, Aisha, because your mother is waiting with eleven plates.
+031. DAN: Then I'll eat at my desk like a lawyer. Go home, Aisha. Your mother is waiting with eleven plates.
     댄: 그럼 변호사처럼 책상에서 먹죠. 집에 가요, 아이샤. 어머님이 접시 열한 개 차려 놓고 기다리세요.
 
 032. AISHA: Thank you, but I'm not quitting, and I want that clear. I'm just tired.
@@ -140,8 +140,8 @@
 042. REBECCA: Then, Senator, about the deal: twenty-three Americans are home, and Valdoria got sanctions relief. Was it the right decision?
     레베카: 그럼, 의원님, 그 거래에 관해서요. 미국인 스물세 명이 집에 왔고, 발도리아는 제재 완화를 얻었어요. 옳은 결정이었나요?
 
-043. HANK: I'm glad they're home, and I've watched that video of the captain on the stairs maybe twenty times. My wife cried, but I didn't, because I'm from Montana.
-    행크: 집에 와서 기뻐요. 계단 위의 선장 영상을 스무 번쯤 봤어요. 아내는 울었지만 난 안 울었어요, 몬태나 사람이니까.
+043. HANK: I'm glad they're home, and I've watched that video of the captain on the stairs maybe twenty times. My wife cried, and I didn't, since I'm from Montana.
+    행크: 집에 와서 기뻐요. 계단 위의 선장 영상을 스무 번쯤 봤어요. 아내는 울었고 난 안 울었어요. 몬태나 사람이니까요.
 
 044. REBECCA: But what, Senator? There's always a but.
     레베카: 하지만 뭐요, 의원님? 늘 '하지만'이 있잖아요.
@@ -149,8 +149,8 @@
 045. HANK: But a dictator took Americans, and a dictator got something for it. You can call it medicine or a license, but he calls it a payment.
     행크: 하지만 독재자가 미국인들을 잡았고, 그걸로 뭔가를 얻었어요. 의약품이라고 부르든 허가라고 부르든, 그 사람은 대가라고 불러요.
 
-046. HANK: And every other dictator watching now knows what an American is worth, because we put a price on the head of every American overseas, whether it's a sailor, a student, or a reporter. That's the precedent.
-    행크: 그리고 지금 보고 있는 다른 모든 독재자들이 미국인 하나가 얼마짜리인지 알게 됐어요. 선원이든 학생이든 기자든, 해외에 있는 모든 미국인 머리에 가격을 매긴 거니까요. 그게 선례예요.
+046. HANK: And every other dictator watching now knows what an American is worth. We put a price on the head of every American overseas, whether it's a sailor, a student, or a reporter. That's the precedent.
+    행크: 그리고 지금 보고 있는 다른 모든 독재자들이 미국인 하나가 얼마짜리인지 알게 됐어요. 선원이든 학생이든 기자든, 해외에 있는 모든 미국인 머리에 가격을 매긴 거예요. 그게 선례예요.
 
 047. MARTY: Ouch.
     마티: 아야.
@@ -161,7 +161,7 @@
 049. REBECCA: Senator, are you calling the President of the United States weak?
     레베카: 의원님, 미국 대통령을 약하다고 하시는 건가요?
 
-050. HANK: No, because I've known weak men in Washington, and he isn't one. He's a good man who made a bad deal, which is different, and the second one is more dangerous.
+050. HANK: No. I've known weak men in Washington, and he isn't one. He's a good man who made a bad deal, which is different, and the second one is more dangerous.
     행크: 아니요. 워싱턴에서 약한 사람들을 알지만, 그 사람은 아니에요. 나쁜 거래를 한 좋은 사람이죠. 그건 다르고, 후자가 더 위험해요.
 
 051. REBECCA: Why would a good man be more dangerous than a weak one?
@@ -203,7 +203,7 @@
 063. ELENA: You're not angry at him after all that?
     엘레나: 그렇게 말했는데 그 사람한테 화 안 나?
 
-064. DAN: I'm angry, but he's also right about Congress, because we didn't tell them, and they read it in the Ledger. If it had been the other way around, I'd have been on the same show saying the same thing.
+064. DAN: I'm angry, but he's also right about Congress. We didn't tell them, and they read it in the Ledger. If it had been the other way around, I'd have been on the same show saying the same thing.
     댄: 화나. 근데 의회에 관해선 그 사람 말도 맞아. 우리가 안 알려서 레저로 알았잖아. 입장이 반대였다면, 나도 같은 방송에 나가서 같은 말을 했을 거야.
 
 065. ELENA: Two things can be true.
@@ -227,7 +227,7 @@
 071. DAN: Is it worse than Gus's coffee in Astoria?
     댄: 애스토리아 거스네 커피보다 나빠요?
 
-072. HANK: It's much worse, and I'm proud of it. Sit in your old chair, because nobody's sat in it since you moved out.
+072. HANK: It's much worse, and I'm proud of it. Sit in your old chair. Nobody's sat in it since you moved out.
     행크: 훨씬 나빠, 자랑스러워. 네 옛날 의자에 앉아. 네가 나간 뒤로 아무도 안 앉았어.
 
 073. DAN: "A good man who made a bad deal."
@@ -242,8 +242,8 @@
 076. HANK: Marty always wants to. Listen, I'm not going to say sorry, because I meant every word.
     행크: 마티는 늘 하고 싶어 하지. 들어, 미안하다고 안 할 거야. 한 마디 한 마디 진심이었거든.
 
-077. DAN: I know you did, and that's why I came, not to argue.
-    댄: 알아요. 그래서 온 거예요, 따지러 온 게 아니라.
+077. DAN: I know you did. That's why I came, and it wasn't to argue.
+    댄: 알아요. 그래서 온 거예요. 따지러 온 게 아니라요.
 
 078. HANK: Then why did you come all the way out here?
     행크: 그럼 왜 여기까지 왔어?
@@ -257,8 +257,8 @@
 081. DAN: That's a terrible saying, Hank.
     댄: 끔찍한 속담이네요, 행크.
 
-082. HANK: It's a terrible state for sayings, because it's good for rivers but bad for sayings.
-    행크: 속담엔 끔찍한 주야. 강은 좋은데 속담은 나빠.
+082. HANK: Montana's a great state for rivers and a terrible state for sayings.
+    행크: 몬태나는 강은 좋은데 속담은 형편없는 주야.
 
 083. DAN: Hank, can I tell you something that's not for the record?
     댄: 행크, 기록에 안 남을 얘기 하나 해도 돼요?
@@ -266,7 +266,7 @@
 084. HANK: In this house, nothing is for the record. The boiler knows too much.
     행크: 이 집에선 아무것도 기록에 안 남아. 보일러가 너무 많이 알아.
 
-085. DAN: You're right about Congress, because we should have told the Gang of Eight in August, before the Ledger. I was so afraid of the leak that I forgot the law.
+085. DAN: You're right about Congress. We should have told the Gang of Eight in August, before the Ledger. I was so afraid of the leak that I forgot the law.
     댄: 의회에 관해선 당신 말이 맞아요. 8월에 레저보다 먼저 8인방한테 말했어야 했어요. 유출이 너무 무서워서 법을 잊었어요.
 
 086. HANK: You didn't forget the law, you chose the twenty-three over the law for a few weeks. I understand it, but I still have to fight it.
@@ -320,8 +320,8 @@
 102. DAN: You're using that phrase now too, Hank?
     댄: 이제 당신도 그 말을 써요, 행크?
 
-103. HANK: Everybody does, Dan, because it's like a cold. Drink your coffee.
-    행크: 다들 그래, 댄. 감기 같은 거야. 커피 마셔.
+103. HANK: Everybody does, Dan. It's catching, like a cold. Drink your coffee.
+    행크: 다들 그래, 댄. 감기처럼 옮아. 커피 마셔.
 
 104. DAN: It's terrible.
     댄: 끔찍하네요.
@@ -332,7 +332,7 @@
 106. DAN: And what about the gun bill? You said next year, but do you mean it?
     댄: 그리고 총기 법안은요? 내년이라고 했는데, 진심이에요?
 
-107. HANK: I mean it, because Dowd is up for reelection and needs a win, and I need two more on my side. I'm working on a man from Wyoming who hates me.
+107. HANK: I mean it. Dowd is up for reelection and needs a win, and I need two more on my side. I'm working on a man from Wyoming who hates me.
     행크: 진심이야. 다우드가 재선을 앞두고 있어서 승리가 필요하고, 난 우리 쪽에서 두 명이 더 필요해. 날 싫어하는 와이오밍 사람을 공략하는 중이야.
 
 108. DAN: Is that Voigt, the man from Wyoming who took your subcommittee?
@@ -350,20 +350,20 @@
 112. DAN: Hank, thank you for calling on Saturday, and for tonight.
     댄: 행크, 토요일에 전화해 준 것도, 오늘 밤도 고마워요.
 
-113. HANK: Don't thank me, because that was the deal in January. You don't thank me in public, and you don't thank me in private either, because it ruins my reputation.
-    행크: 고마워하지 마, 1월에 그렇게 약속했잖아. 공개적으로도 고마워하지 말고, 사적으로도 하지 마. 내 평판 망가지니까.
+113. HANK: Don't thank me. That was the deal in January: you don't thank me in public, and you don't thank me in private either. It ruins my reputation.
+    행크: 고마워하지 마. 1월에 그렇게 약속했잖아. 공개적으로도 고마워하지 말고, 사적으로도 하지 마. 내 평판 망가져.
 
 114. DAN: "Hank Pruitt is owed nothing" — it's in my desk.
     댄: "행크 프루잇에겐 아무 빚도 없다" — 제 책상에 있어요.
 
-115. HANK: Good, keep it there. Now go home, because your agent is freezing on my porch, and she's too polite to knock.
+115. HANK: Good, keep it there. Now go home. Your agent is freezing on my porch, and she's too polite to knock.
     행크: 좋아, 거기 둬. 이제 집에 가. 네 요원이 내 현관에서 얼고 있는데, 너무 예의 발라서 노크를 못 해.
 
 116. WHITFIELD: Sir, I can hear you.
     휘트필드: 대통령님, 다 들립니다.
 
-117. HANK: She can hear everything, and I like her, because she'd do well in Montana.
-    행크: 다 들어. 마음에 들어, 몬태나에서 잘 지낼 거야.
+117. HANK: She hears everything, and I like that. She'd do well in Montana.
+    행크: 다 듣는구먼. 마음에 들어. 몬태나에서 잘 지낼 거야.
 
 118. WHITFIELD: I've been to Montana, Senator, and it was very cold.
     휘트필드: 몬태나 가 봤습니다, 의원님. 아주 추웠습니다.
@@ -374,14 +374,14 @@
 120. BEN: Mr. President, it's Wednesday at six p.m., and there are two things: a video from Mobile, Alabama, and Governor Brandt on line one, who says he'll wait.
     벤: 대통령님, 수요일 오후 여섯 시예요. 두 가지가 있어요. 앨라배마 모빌에서 온 영상, 그리고 1번 라인의 브랜트 주지사인데 기다리겠대요.
 
-121. DAN: Mobile goes first, and Brandt can wait, because he's from Ohio.
-    댄: 모빌 먼저 하고, 브랜트는 기다려도 돼요. 오하이오 사람이니까.
+121. DAN: Mobile goes first. Brandt can wait, since he's from Ohio and they're patient there.
+    댄: 모빌 먼저 해요. 브랜트는 기다려도 돼요. 오하이오 사람들은 참을성이 있거든요.
 
 122. HAYNES: Mr. President, this is Walter Haynes, chief engineer, retired as of tonight. I'm at the union hall in Mobile, and everybody's here.
     헤인스: 대통령님, 오늘 밤부로 은퇴한 기관장 월터 헤인스입니다. 모빌 노조 회관에 있는데, 다들 여기 있어요.
 
-123. LINDA: We finally defrosted the cake, Mr. President, and it took two days, because it was frozen for a hundred and thirty-five days.
-    린다: 드디어 케이크 해동했어요, 대통령님. 135일 동안 얼어 있어서 이틀 걸렸어요.
+123. LINDA: We finally defrosted the cake, Mr. President. After a hundred and thirty-five days in the freezer, it took two days to thaw.
+    린다: 드디어 케이크 해동했어요, 대통령님. 135일 동안 냉동실에 있어서 녹는 데 이틀 걸렸어요.
 
 124. HAYNES: I want to say something, sir, in front of my union. They all know I voted for the other guy, and I'll probably do it again.
     헤인스: 한마디 하고 싶어요, 대통령님, 우리 노조 앞에서요. 다들 제가 상대 후보 찍은 거 알고, 아마 또 그럴 거예요.
@@ -401,7 +401,7 @@
 129. HAYNES: I'm sixty-four and retired, so I can cry wherever I want. Mr. President, you're invited to Mobile any time, and the cake is gone, but we'll make another one.
     헤인스: 난 예순넷에 은퇴했으니까 아무 데서나 울어도 돼. 대통령님, 언제든 모빌에 오세요. 케이크는 다 먹었지만 또 만들게요.
 
-130. DAN: Thank you, Walter, because lemon keeps, and you kept.
+130. DAN: Thank you, Walter. Lemon keeps, and you kept.
     댄: 고마워요, 월터. 레몬은 오래가고, 당신도 버텼네요.
 
 131. BEN: Sir, June wants to know if she can release that video.
@@ -434,7 +434,7 @@
 140. DAN: That's very generous, Governor, coming from you of all people.
     댄: 주지사님, 다른 사람도 아니고 주지사님한테서 나온 말치곤 아주 너그럽네요.
 
-141. BRANDT: Don't get used to it, because in 2040 I'll use the word "weak" in every speech, and Carol already wrote it down.
+141. BRANDT: Don't get used to it. In 2040 I'll use the word "weak" in every speech, and Carol already wrote it down.
     브랜트: 익숙해지지 마세요. 2040년엔 연설마다 "약하다"는 말을 쓸 거고, 캐럴이 벌써 적어 놨어요.
 
 142. DAN: I'd expect nothing less.
@@ -452,13 +452,13 @@
 146. DAN: Ma, the Secret Service would rather send a car.
     댄: 엄마, 비밀경호국은 차를 보내고 싶어 해.
 
-147. ROSE: The Secret Service can ride the bus with me, because Agent Whitfield likes the bus. She told me. Also, Danny, I saw your friend Hank on television.
+147. ROSE: The Secret Service can ride the bus with me. Agent Whitfield likes the bus, and she told me so. Also, Danny, I saw your friend Hank on television.
     로즈: 비밀경호국도 나랑 버스 타면 돼. 휘트필드 요원은 버스 좋아해, 나한테 그랬어. 그리고 대니, 네 친구 행크를 텔레비전에서 봤어.
 
 148. DAN: And what did you think of him, Ma?
     댄: 그래서 그 사람 어땠어, 엄마?
 
-149. ROSE: And he's right about Congress, and he's wrong about you. Invite him for Christmas Eve. A friend who tells you the truth on television should eat at your table.
+149. ROSE: He's right about Congress, and he's wrong about you. Invite him for Christmas Eve. A friend who tells you the truth on television should eat at your table.
     로즈: 의회에 관해선 그 사람이 맞고, 너에 관해선 틀렸어. 크리스마스이브에 초대해. 텔레비전에서 너한테 진실을 말하는 친구는 네 식탁에서 먹어야 해.
 
 150. DAN: Let me say it plain. My numbers are down, and my best friend called me a bad dealmaker on television, and my mother just invited him to Christmas. That's a pretty good week.
