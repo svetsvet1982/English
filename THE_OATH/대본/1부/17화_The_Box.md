@@ -7,7 +7,7 @@
 > - 배경: 47층 댄의 사무실, 짐 싸기(오전 8시) → 하워드의 사무실(오전 11시) → 47층 복도(오후 4시) → 댄의 사무실과 엘리베이터, 1층 로비(오후 6시). 2026년 12월 14일 월요일.
 > - 등장인물: Dan, Bev, Aisha, Howard, Victoria, Peggy, Teddy
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "pack up", "hand in one's notice", "two weeks' notice", "talk someone out of something", "capital account", "substitution of counsel", "You'll be back in a year.", "No hard feelings.", "Your halo is showing.", "for the record", "Going down?"
+> - 이번 화의 핵심 표현: "hand in one's notice", "talk someone out of something", "staff someone on a case", "binding", "capital account", "substitution of counsel", "You'll be back in a year.", "No hard feelings?", "Your halo is showing.", "for the record", "Going down?"
 > - 복선/연결: 아이샤의 사직("Facts first. Feelings after. Then I quit.")(→2부 공동 대표) · 하워드 "You'll be back in a year."(루스에게 했던 말, 15화) · 파이크 판사가 댄의 사임과 빅토리아로의 대리인 교체 승인 · 하워드가 처음으로 댄을 '좋은 의자'에 앉힘 · 빅토리아 "Your halo is showing." · 일라이의 편지를 서랍에서 상자로(→2부 9화) · 변호사 자격증 액자를 상자에(→2부 사무실, 5부, 11부) · 테디와 로비
 
 ---
@@ -20,10 +20,10 @@
 002. DAN: You're right that one's enough. Most of this office belongs to the firm: the books, the chairs, the art, even the plant.
     댄: 맞아요, 하나면 돼요. 이 사무실 대부분이 회사 거니까요. 책, 의자, 그림. 화분까지.
 
-003. BEV: The plant is mine, because I've been watering it for nine years, and you've never watered it once.
+003. BEV: The plant is mine. I've been watering it for nine years, and you've never watered it once.
     베브: 화분은 제 거예요. 9년 동안 제가 물 줬어요. 변호사님은 한 번도 안 줬고요.
 
-004. DAN: I didn't know it was alive, because I thought it was plastic.
+004. DAN: I didn't know it was alive. I thought it was plastic.
     댄: 살아 있는 줄 몰랐어요. 플라스틱인 줄 알았어요.
 
 005. BEV: That's the most honest thing you've ever said to me, so I'm keeping the plant.
@@ -32,7 +32,7 @@
 006. DAN: Bev, I want to say something before the day gets crazy.
     댄: 베브, 하루가 정신없어지기 전에 하고 싶은 말이 있어요.
 
-007. BEV: Don't, because if you say something nice, I'll cry, and I have mascara on. I also have a nine-thirty with the office manager about who gets you next.
+007. BEV: Don't. If you say something nice, I'll cry, and I have mascara on. I also have a nine-thirty with the office manager about who gets me next.
     베브: 하지 마세요. 좋은 말 하시면 울 거예요. 마스카라 했어요. 그리고 아홉 시 반에 사무장이랑 다음에 누가 저를 데려갈지 회의 있어요.
 
 008. DAN: And who gets you next, Bev, after I'm gone from here?
@@ -44,7 +44,7 @@
 010. DAN: He doesn't know what's coming. I almost feel sorry for him.
     댄: 그분은 뭐가 닥칠지 모르겠네요. 좀 불쌍할 지경이에요.
 
-011. BEV: Nobody ever does, and that's why it works. Okay, what's going in the box? Tell me, and I'll pack, because you pack like a man.
+011. BEV: Nobody ever does, and that's why it works. Okay, what's going in the box? Tell me, and I'll pack. You pack like a man.
     베브: 아무도 몰라요. 그래서 통하는 거죠. 자, 상자에 뭐 넣어요? 말씀하시면 제가 쌀게요. 변호사님은 남자처럼 싸시잖아요.
 
 012. DAN: What does that mean? How does a man pack?
@@ -59,13 +59,13 @@
 015. BEV: She was eleven in that one, and she's going to hate that you kept it, so keep it anyway.
     베브: 그 사진에서 열한 살이었죠. 그거 갖고 계신 거 싫어할 거예요. 그래도 갖고 계세요.
 
-016. AISHA: Good morning, and can I come in? I brought coffee, and something else.
+016. AISHA: Good morning. Can I come in? I brought coffee, and something else.
     아이샤: 좋은 아침이에요. 들어가도 돼요? 커피 가져왔어요. 다른 것도요.
 
 017. DAN: You brought an envelope.
     댄: 봉투를 가져왔구나.
 
-018. AISHA: I brought an envelope, because I'm handing in my notice today. I wanted you to hear it from me before you heard it from HR.
+018. AISHA: I brought an envelope. I'm handing in my notice today, and I wanted you to hear it from me before you heard it from HR.
     아이샤: 봉투 가져왔어요. 오늘 사직서 내요. 인사팀보다 저한테서 먼저 들으셨으면 해서요.
 
 019. DAN: Aisha, no, please don't do this just because of me.
@@ -83,7 +83,7 @@
 023. DAN: Aisha, listen to me. You're a third-year associate at one of the best firms in the country, with law school loans and a future here. What happened on Friday was my decision, so you don't have to pay for it.
     댄: 아이샤, 내 말 들어. 넌 이 나라 최고의 로펌 중 하나의 3년 차 어소시에이트야. 학자금 대출도 있고, 여기서 미래도 있어. 금요일 일은 내 결정이었어. 네가 대가를 치를 필요 없어.
 
-024. AISHA: I'm not paying for anything, I'm choosing something, and those are different.
+024. AISHA: I'm not paying for anything. I'm choosing something, and those are different.
     아이샤: 대가를 치르는 게 아니에요. 뭔가를 선택하는 거예요. 그 둘은 달라요.
 
 025. DAN: What are you choosing? Tell me in plain words.
@@ -110,7 +110,7 @@
 032. AISHA: Feelings after, so here's the feeling. I don't want to work for a place where the right thing only happens because one partner was willing to blow himself up. I want to work somewhere it's just the job.
     아이샤: 감정은 나중에. 감정은 이거예요. 파트너 한 명이 자폭할 각오를 해야만 옳은 일이 일어나는 곳에서 일하고 싶지 않아요. 그게 그냥 일인 곳에서 일하고 싶어요.
 
-033. DAN: Where would that be, because I'd honestly like to know?
+033. DAN: Where would that be? I'd honestly like to know.
     댄: 그게 어딘데? 진심으로 알고 싶어.
 
 034. AISHA: I don't know yet. Where are you going?
@@ -119,10 +119,10 @@
 035. DAN: I don't know yet either.
     댄: 나도 아직 몰라.
 
-036. AISHA: Then I'll go there too, because it's facts first, feelings after, and then I quit, and that's the whole plan.
+036. AISHA: Then I'll go there too. Facts first, feelings after, and then I quit—that's the whole plan.
     아이샤: 그럼 저도 거기로 갈게요. 사실 먼저, 감정은 나중에, 그다음에 사직. 그게 계획 전부예요.
 
-037. DAN: That's not a plan, Aisha, that's a leap off a building.
+037. DAN: That's not a plan, Aisha. That's a leap off a building.
     댄: 그건 계획이 아니야, 아이샤. 건물에서 뛰어내리는 거지.
 
 038. AISHA: You jumped first, so I'm just following the person who checked the parachute.
@@ -131,10 +131,10 @@
 039. DAN: I didn't check any parachute.
     댄: 나 낙하산 확인 안 했어.
 
-040. AISHA: I know, because I'm the parachute, and somebody has to be, since you can't even pack a box.
+040. AISHA: I know. I'm the parachute, and somebody has to be, since you can't even pack a box.
     아이샤: 알아요. 제가 낙하산이에요. 누군가는 해야죠. 상자 하나도 못 싸시잖아요.
 
-041. DAN: What about your loans, because you can't pay those with principles?
+041. DAN: What about your loans? You can't pay those with principles.
     댄: 대출은? 원칙으로 갚을 순 없잖아.
 
 042. AISHA: It's a hundred and sixty thousand dollars, and I've paid off forty. My mother says I can move back to Harlem if I need to. She has a fold-out couch and opinions.
@@ -152,31 +152,31 @@
 046. AISHA: She was quiet for a while, and then she said, "Was it a chart?" I said, "Kind of," and she said, "Good, then come home for dinner on Sunday."
     아이샤: 한동안 조용하더니 "차트였니?" 하더라고요. "비슷해"라고 했더니 "잘했다. 그럼 일요일에 저녁 먹으러 와" 하셨어요.
 
-047. DAN: "Was it a chart," so your mother is a very smart woman.
+047. DAN: "Was it a chart?" Your mother is a very smart woman.
     댄: "차트였니." 어머니 정말 현명하시다.
 
-048. AISHA: She's a night nurse, and they always know what happened before the doctors do.
-    아이샤: 밤 간호사예요. 늘 의사들보다 먼저 무슨 일인지 알아요.
+048. AISHA: She's a night nurse, and night nurses always know what happened before the doctors do.
+    아이샤: 밤 간호사예요. 밤 간호사들은 늘 의사들보다 먼저 무슨 일인지 알아요.
 
 049. DAN: Aisha, I can't promise you anything. I don't have a job or an office, and I might not have a salary for a while.
     댄: 아이샤, 아무것도 약속 못 해. 직장도 없고 사무실도 없어. 한동안 월급이 없을 수도 있어.
 
-050. AISHA: I didn't ask for a promise, because I'm a lawyer, and I only trust things in writing.
+050. AISHA: I didn't ask for a promise. I'm a lawyer, and I only trust things in writing.
     아이샤: 약속해 달라고 안 했어요. 전 변호사예요. 문서로 된 것만 믿어요.
 
 051. DAN: My daughter said that about me in September: "Lawyers only keep promises that are in writing."
     댄: 우리 딸이 9월에 나한테 그 말 했어. "변호사는 문서로 된 약속만 지킨다."
 
-052. AISHA: Then put it in writing that wherever you go, you call me first, so here, sign.
+052. AISHA: Then put it in writing: wherever you go, you call me first. Here, sign.
     아이샤: 그럼 문서로 남기세요. 어디로 가시든 저한테 먼저 전화하신다고. 여기요, 서명하세요.
 
 053. DAN: You wrote it on a sticky note.
     댄: 포스트잇에 썼네.
 
-054. AISHA: It's binding, because I checked.
+054. AISHA: It's binding. I checked.
     아이샤: 구속력 있어요. 확인했어요.
 
-055. DAN: "I, Dan Reardon, will call Aisha Bellamy first." Fine, it's signed, but don't tell Bev, because she'll want one too.
+055. DAN: "I, Dan Reardon, will call Aisha Bellamy first." Fine, it's signed. Don't tell Bev, or she'll want one too.
     댄: "나 댄 레이든은 아이샤 벨러미에게 먼저 전화한다." 좋아, 서명했어. 베브한텐 말하지 마. 자기도 하나 달라고 할 거야.
 
 056. PEGGY: Go right in, Mr. Reardon. He's been sitting very still since nine. I've worked for him nineteen years and never seen him sit still.
@@ -185,10 +185,10 @@
 057. DAN: Is he in a good mood or a Howard mood today?
     댄: 오늘 기분 좋으세요, 아니면 하워드 기분이세요?
 
-058. PEGGY: Neither, because I think it's a third kind, and I don't have a name for it yet.
+058. PEGGY: Neither. I think it's a third kind, and I don't have a name for it yet.
     페기: 둘 다 아니에요. 세 번째 종류 같은데, 아직 이름을 못 붙였어요.
 
-059. HOWARD: Daniel, come in and sit down, because we need to talk.
+059. HOWARD: Daniel, come in and sit down. We need to talk.
     하워드: 대니얼, 들어와서 앉아. 얘기 좀 하자.
 
 060. DAN: Which chair?
@@ -206,13 +206,13 @@
 064. DAN: So you read my letter, Howard, the one I left on your chair.
     댄: 제 편지 읽으셨네요, 하워드. 의자에 두고 간 거요.
 
-065. HOWARD: I read your letter four times. It's the shortest letter anyone has ever written me, because lawyers usually write too much when they're leaving.
+065. HOWARD: I read your letter four times. It's the shortest letter anyone has ever written me. Lawyers usually write too much when they're leaving.
     하워드: 네 번 읽었어. 누가 나한테 쓴 편지 중에 제일 짧더군. 변호사들은 떠날 때 보통 너무 많이 쓰는데.
 
 066. DAN: I wrote it four times, and the first three were too long.
     댄: 네 번 썼어요. 처음 세 개는 너무 길었고요.
 
-067. HOWARD: I'd have liked to read the first three, but never mind. Business first, because you'll want to know, and I'd rather you heard it from me.
+067. HOWARD: I'd have liked to read the first three, but never mind. Business first. You'll want to know, and I'd rather you heard it from me.
     하워드: 처음 세 개도 읽어 보고 싶었는데. 됐어. 업무부터. 알고 싶을 테고, 나한테서 듣는 게 나을 테니까.
 
 068. DAN: Go ahead.
@@ -254,14 +254,14 @@
 080. DAN: Thank you, Howard.
     댄: 고마워요, 하워드.
 
-081. HOWARD: Don't thank me, because it's your money, and I'm just not stealing it slowly. The third piece of business isn't business: where are you going?
+081. HOWARD: Don't thank me. It's your money, and I'm just not stealing it slowly. The third piece of business isn't business: where are you going?
     하워드: 고마워하지 마. 자네 돈이야. 천천히 훔치지 않을 뿐이지. 세 번째는 업무가 아니야. 어디로 가나?
 
 082. DAN: I don't know yet, Howard, and I really mean that.
     댄: 아직 몰라요, 하워드. 진짜로요.
 
-083. HOWARD: You have a few offers already, I can tell, because your phone has been ringing since Saturday. Two firms called me to ask if you were "available." I told them you were never available, and that's what made you good.
-    하워드: 벌써 제안 몇 개 받았겠지. 토요일부터 전화가 울렸을 거야. 두 회사가 나한테 자네가 '시간이 되냐'고 묻더군. 자네는 시간 된 적이 없다고 했어. 그래서 잘했던 거고.
+083. HOWARD: You have a few offers already. Two firms called me to ask if you were "available." I told them you were never available, and that's what made you good.
+    하워드: 벌써 제안 몇 개 받았겠지. 두 회사가 나한테 자네가 '시간이 되냐'고 묻더군. 자네는 시간 된 적이 없다고 했어. 그래서 잘했던 거고.
 
 084. DAN: I'm not going to another firm.
     댄: 다른 로펌엔 안 가요.
@@ -272,7 +272,7 @@
 086. DAN: She hasn't offered me anything yet, Howard, not a single word.
     댄: 루스는 아직 아무것도 제안 안 했어요, 하워드. 한마디도요.
 
-087. HOWARD: She will, but she'll make you wait for it and make you feel like you asked, because that's how she does it.
+087. HOWARD: She will. But she'll make you wait for it and make you feel like you asked. That's how she does it.
     하워드: 할 거야. 기다리게 하겠지. 자네가 부탁한 것처럼 느끼게 할 거고. 그게 그 사람 방식이야.
 
 088. DAN: Howard, can I ask you something before I go?
@@ -329,10 +329,10 @@
 105. HOWARD: I've never complained about coffee in my life, but I'll start. Go, Daniel, before Peggy sees me sitting still.
     하워드: 평생 커피 불평은 해 본 적이 없는데, 시작해 보지. 가, 대니얼. 페기가 내가 가만히 앉아 있는 거 보기 전에.
 
-106. VICTORIA: So it's true that you're actually leaving, and I thought it was a rumor started by your associate.
+106. VICTORIA: So it's true. You're actually leaving, and I thought it was a rumor started by your associate.
     빅토리아: 진짜였네. 정말 떠나는구나. 네 어소시에이트가 퍼뜨린 소문인 줄 알았어.
 
-107. DAN: My associate is leaving too, because she handed in her notice this morning.
+107. DAN: My associate is leaving too. She handed in her notice this morning.
     댄: 내 어소시에이트도 떠나. 오늘 아침에 사직서 냈어.
 
 108. VICTORIA: Of course she is. She looked at you on the nineteenth the way people look at a lifeboat. I'm lead counsel on Castellan now, by the way, for three weeks, until they move to the firm Grant likes better.
@@ -365,13 +365,13 @@
 117. DAN: He's having a lot of new experiences this month, Victoria.
     댄: 이번 달에 하워드가 새로운 경험을 많이 하시네.
 
-118. VICTORIA: Good, because it keeps him young. Careful out there, Dan. People in the Bronx don't have expensive chairs, but they have very long memories.
+118. VICTORIA: Good. It keeps him young. Careful out there, Dan. People in the Bronx don't have expensive chairs, but they have very long memories.
     빅토리아: 좋네. 젊어지시겠지. 밖에서 조심해, 댄. 브롱크스 사람들은 비싼 의자는 없어도 기억력은 아주 길어.
 
 119. DAN: How do you know I'm going to the Bronx, Victoria?
     댄: 내가 브롱크스 가는 거 어떻게 알아, 빅토리아?
 
-120. VICTORIA: Everybody knows, Dan, because you're the least mysterious man in Manhattan. Careful, Dan. Your halo is showing.
+120. VICTORIA: Everybody knows, Dan. You're the least mysterious man in Manhattan. Careful, Dan. Your halo is showing.
     빅토리아: 다들 알아, 댄. 넌 맨해튼에서 제일 안 미스터리한 남자야. 조심해, 댄. 후광 보인다.
 
 121. DAN: You said that at the dinner, too, on Howard's terrace.
@@ -392,7 +392,7 @@
 126. DAN: How does he know about that mug, Peggy, or about Gus?
     댄: 그 머그는, 거스는 어떻게 아시는 거예요, 페기?
 
-127. PEGGY: He didn't say, and he just said, "Daniel will know." I've worked for him nineteen years, and I've never once seen him buy a mug.
+127. PEGGY: He didn't say. He just said, "Daniel will know." I've worked for him nineteen years, and I've never once seen him buy a mug.
     페기: 말씀 안 하셨어요. 그냥 "대니얼은 알 거야"라고만 하셨어요. 19년 모셨는데 머그 사시는 건 한 번도 못 봤어요.
 
 128. AISHA: It's six o'clock, and the box is ready. Bev packed it with the heavy things on the bottom and wrote "FRAGILE, LIKE HIM" on the side.
@@ -401,7 +401,7 @@
 129. DAN: That's fair.
     댄: 맞는 말이네.
 
-130. AISHA: There's one thing she didn't pack, because she said you had to do it yourself. The drawer is yours too, and she said you'd know what that meant.
+130. AISHA: There's one thing she didn't pack. She said you had to do it yourself. The drawer is yours too, and she said you'd know what that meant.
     아이샤: 베브가 안 싼 게 하나 있어요. 직접 하셔야 한대요. 그리고 서랍도요. 무슨 뜻인지 아실 거래요.
 
 131. DAN: It's the top right drawer, with a letter from Harlow Correctional Facility, and two lines I wrote in October.
@@ -410,7 +410,7 @@
 132. AISHA: Are you going to send it now, the two lines?
     아이샤: 이제 보내실 거예요? 그 두 줄?
 
-133. DAN: Not yet, because now I can write the third line, "Here's what I'm going to do." I'll write it when I know where I'll be, because I want to be able to keep it.
+133. DAN: Not yet. Now I can write the third line, "Here's what I'm going to do." I'll write it when I know where I'll be, because I want to be able to keep it.
     댄: 아직은. 이제 세 번째 줄을 쓸 수 있어. "제가 할 일은 이겁니다." 내가 어디 있을지 알게 되면 쓸 거야. 지킬 수 있는 약속이어야 하니까.
 
 134. AISHA: And what about the other thing, the one Bev wouldn't pack?
@@ -423,7 +423,7 @@
     아이샤: 변호사 자격증이요.
 
 137. DAN: It's from January 2012, a courtroom in Brooklyn, with my father in his union jacket telling a court officer that the law allows a jacket.
-    댄: 2012년 1월. 브루클린의 법정. 노조 재킷 입은 아버지가 법원 직원한테 법은 재킷을 허락한다고 말하던 날.
+    댄: 2012년 1월. 브루클린의 법정. 노조 점퍼 입은 아버지가 법원 경위한테 법은 점퍼 정도는 허용한다고 말하던 날.
 
 138. AISHA: It's heavier than it looks, isn't it, with the glass?
     아이샤: 유리까지 있어서 보기보다 무겁네요, 그렇죠?
@@ -431,10 +431,10 @@
 139. DAN: The glass is heavy, but the paper is light, and that's the whole thing, isn't it? The paper's light, and the promise is heavy.
     댄: 유리는 무겁고, 종이는 가볍지. 그게 전부야, 안 그래? 종이는 가볍고, 약속은 무거워.
 
-140. AISHA: Put it on top, not on the bottom, because you don't put that on the bottom.
+140. AISHA: Put it on top, not on the bottom. You don't put that on the bottom.
     아이샤: 맨 위에 두세요. 아래 말고요. 그건 아래에 두는 게 아니에요.
 
-141. DAN: It goes on top, okay, and that's it: fifteen years in one box.
+141. DAN: It goes on top. Okay, that's it: fifteen years in one box.
     댄: 맨 위에. 알았어. 끝이야. 15년이 상자 하나.
 
 142. AISHA: Going down?
@@ -446,22 +446,22 @@
 144. TEDDY: You're leaving at six o'clock with a box, Mr. Reardon? I've been here eleven years, and I've never seen you leave before midnight.
     테디: 레이든 변호사님, 여섯 시에 상자 들고 퇴근하세요? 여기 11년 있었는데 자정 전에 퇴근하시는 건 처음 봐요.
 
-145. DAN: Teddy, I'm not coming back, because today was my last day.
+145. DAN: Teddy, I'm not coming back. Today was my last day.
     댄: 테디, 다시 안 와요. 오늘이 마지막 날이었어요.
 
-146. TEDDY: Oh, I'm sorry, or congratulations, because I can never tell with lawyers.
-    테디: 아, 유감이에요. 아니면 축하드려요. 변호사님들은 어느 쪽인지 도통 모르겠어요.
+146. TEDDY: Oh, I'm sorry. Or congratulations? I can never tell with lawyers.
+    테디: 아, 유감이에요. 아니면 축하드려요? 변호사님들은 어느 쪽인지 도통 모르겠어요.
 
 147. DAN: Congratulations, I think. Teddy, the woman I told you about, the one who kept a copy, somebody finally asked her.
     댄: 축하 쪽인 것 같아요. 테디, 내가 말한 그 여자, 사본 보관한 사람이요. 드디어 누가 물어봤어요.
 
-148. TEDDY: Good, because I told you that paper doesn't go anywhere. How's your mother, Mr. Reardon? I never asked.
+148. TEDDY: Good. I told you paper doesn't go anywhere. How's your mother, Mr. Reardon? I never asked.
     테디: 잘됐네요. 제가 그랬잖아요, 종이는 어디 안 간다고. 어머님은 어떠세요, 레이든 변호사님? 한 번도 안 여쭤봤네요.
 
-149. DAN: She has a bucket under her roof and an opinion about everything, so how's yours?
+149. DAN: She has a bucket under her roof and an opinion about everything. How's yours?
     댄: 지붕 밑엔 양동이, 모든 일엔 의견이 있으세요. 테디 어머님은요?
 
-150. TEDDY: The night nurse says she slept well. Go home, Mr. Reardon, and take the box and take the train, because it's last stop, everybody off.
+150. TEDDY: The night nurse says she slept well. Go home, Mr. Reardon. Take the box and take the train. Last stop, everybody off.
     테디: 야간 간호사가 잘 주무셨대요. 집에 가세요, 레이든 변호사님. 상자 들고, 지하철 타고요. 종점입니다, 모두 내리세요.
 
 ---
@@ -473,7 +473,7 @@
 - **staff someone on a case** — (사건에) 인력으로 배치하다 / "They'll just never staff me on anything that matters again." (028)
 - **blow oneself up** — 자폭하다 / (032)
 - **That's a leap off a building.** — 건물에서 뛰어내리는 거나 마찬가지야 / (037)
-- **binding** — 법적 구속력이 있는 / "It's binding, because I checked." (054)
+- **binding** — 법적 구속력이 있는 / "It's binding. I checked." (054)
 - **motion to withdraw / substitution of counsel** — 사임 신청 / 대리인 교체 / (069)
 - **capital account** — (파트너의) 출자금 계정 / (077)
 - **spare someone** — ~가 (고통을) 겪지 않게 해 주다 / "I wanted to spare you." (093)
