@@ -7,7 +7,7 @@
 > - 배경: 루스벨트 룸, 중간선거 2주 전 여론조사와 취소된 일정(2038년 10월 18일 월 오전 8시) → 오벌 오피스, 파스트라미를 든 마티(10월 19일 화 오후 1시) → 오하이오 로레인의 철강 노조 회관, 질 걸 아는 후보의 유세(10월 23일 토 저녁 6시) → 백악관 남쪽 잔디밭과 관저, 핼러윈 밤(10월 31일 일 밤 8시)
 > - 등장인물: Dan, Aisha, June, Dev Kapoor, Ben Whitaker, Sen. Martin Dowd(전화), Marty, Tess Quinlan(신규, 오하이오 하원 후보·우리 쪽), Ray Dombrowski(신규, 철강 노조 지부장), Gov. Lucas Brandt(TV), Elena, Zoe, Agent Dana Whitfield
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "an approval rating", "underwater", "a drag on the ticket", "keep your distance", "a stump speech", "a lost cause", "turnout", "the sixty-day rule", "Individual One", "a long shot", "weak"
+> - 이번 화의 핵심 표현: "an approval rating", "underwater", "a drag on the ticket", "unopposed", "underwater but floating", "a lost cause", "turnout", "the sixty-day rule", "Individual One", "a long shot", "weak"
 > - 복선/연결: 15화 돈 "칼 쪽이 하원을 이긴다" · 11부 9화·8화 '개인 1'·홀러웨이 · 12부 11화 브랜트 "2040엔 연설마다 'weak'" · 10화 다우드 재선 · 14부 5화 오하이오 공장·아버지의 노조 · 14부 6화 마티 특검 · 17화 중간선거의 밤
 
 ---
@@ -23,7 +23,7 @@
 003. DEV: The treaty helped you by two points, and the shutdown cost you three, although people liked the walk.
     데브: 조약으로 2포인트 올랐고, 셧다운으로 3포인트 잃었어요. 걸어간 건 다들 좋아했지만요.
 
-004. AISHA: Sir, Dev's going to say "underwater" next, so explain it for the people at home, Dev.
+004. AISHA: Sir, Dev's going to say "underwater" next. Explain it for the people at home, Dev.
     아이샤: 대통령님, 데브가 다음엔 "물속"이라고 할 거예요. 집에 있는 사람들을 위해 설명해 줘요, 데브.
 
 005. DEV: It means more people disapprove than approve, like a house worth less than its mortgage, and you're fourteen points underwater.
@@ -41,7 +41,7 @@
 009. DEV: We're nine short, sir, because midterms almost always go against the President's party, and they have for a hundred years.
     데브: 아홉 석 모자라요, 대통령님. 중간선거는 거의 언제나 대통령 쪽에 불리했어요. 백 년 동안 그랬죠.
 
-010. DAN: "Almost always"? So there are exceptions, so tell me about them.
+010. DAN: "Almost always"? Then there are exceptions. Tell me about them.
     댄: "거의 언제나"요? 그럼 예외가 있다는 거네요. 말해 봐요.
 
 011. DEV: There are three exceptions, and all three had a president above sixty. You're at forty, and I can't make forty into sixty, sir, because I'm a pollster, not a priest.
@@ -53,13 +53,13 @@
 013. DAN: June, everything this morning is something I'm not going to like.
     댄: 준, 오늘 아침엔 다 마음에 안 드는 것뿐이에요.
 
-014. JUNE: Seven events were canceled this week, because seven candidates all asked you not to come.
+014. JUNE: Seven events were canceled this week. Seven candidates all asked you not to come.
     준: 이번 주에 행사 일곱 개가 취소됐어요. 후보 일곱 명이 다 오지 말아 달래요.
 
 015. DAN: All of them our side? Not one from the other side?
     댄: 전부 우리 쪽이에요? 반대편은 하나도 없고요?
 
-016. JUNE: They're all ours, sir, and they say you're a drag on the ticket, so if you stand next to them, they lose votes. One said "nothing personal."
+016. JUNE: They're all ours, sir, and they say you're a drag on the ticket: if you stand next to them, they lose votes. One said "nothing personal."
     준: 전부 우리 쪽이에요, 대통령님. 대통령님이 후보들한테 짐이 된대요. 옆에 서시면 표를 잃는다고요. 한 명은 "개인적인 감정은 없다"고 했어요.
 
 017. DAN: It's always nothing personal. Until it is.
@@ -68,8 +68,8 @@
 018. AISHA: Sir, Senator Dowd of Pennsylvania is on line one, and he asked to talk to you directly, not to June.
     아이샤: 대통령님, 1번에 펜실베이니아의 다우드 의원님이에요. 준 말고 대통령님이랑 직접 통화하고 싶대요.
 
-019. DOWD: Mr. President, it's Martin Dowd, and I'll be honest, because my father was a cop. I love you, but please don't come to Pennsylvania.
-    다우드: 대통령님, 마틴 다우드입니다. 솔직히 말씀드릴게요, 아버지가 경찰이셨으니까요. 대통령님을 좋아해요. 하지만 제발 펜실베이니아엔 오지 마세요.
+019. DOWD: Mr. President, it's Martin Dowd, and I'll be honest; my father was a cop. I love you, but please don't come to Pennsylvania.
+    다우드: 대통령님, 마틴 다우드입니다. 솔직히 말씀드릴게요. 아버지가 경찰이셨거든요. 대통령님을 좋아해요. 하지만 제발 펜실베이니아엔 오지 마세요.
 
 020. DAN: Martin, you and Hank wrote the gun bill, and I fought for it.
     댄: 마틴, 당신이랑 행크가 총기 법안을 썼고, 난 그걸 위해 싸웠어요.
@@ -80,19 +80,19 @@
 022. DAN: Then I won't come, Martin, and Pennsylvania is all yours.
     댄: 그럼 안 갈게요, 마틴. 펜실베이니아는 당신 거예요.
 
-023. DOWD: That's it? There's no argument, and no speech about loyalty at all?
+023. DOWD: That's it? No argument, and no speech about loyalty?
     다우드: 그게 다예요? 반박도, 의리에 관한 연설도 없어요?
 
 024. DAN: Martin, if I came and you lost, I'd lose a senator and a friend. I'd rather be missing than be the reason.
     댄: 마틴, 제가 가서 당신이 지면 상원의원 한 명이랑 친구 한 명을 잃어요. 이유가 되느니 빠지는 게 나아요.
 
-025. DOWD: You sound like my father, because he used to say, "Some days, the best thing a cop can do is stay in the car."
+025. DOWD: You sound like my father. He used to say, "Some days, the best thing a cop can do is stay in the car."
     다우드: 우리 아버지 같으시네요. "어떤 날은 경찰이 할 수 있는 최선이 차에 있는 거다"라고 하셨거든요.
 
-026. DAN: Win, Martin, and then come in December with Hank, because we have a gun bill to finish.
+026. DAN: Win, Martin, and then come in December with Hank. We have a gun bill to finish.
     댄: 이기세요, 마틴. 그리고 12월에 행크랑 와요. 끝낼 총기 법안이 있잖아요.
 
-027. DOWD: Prescott told me about December and the lame duck, so I'll be there, if I win.
+027. DOWD: Prescott told me about December and the lame duck. I'll be there, if I win.
     다우드: 프레스콧이 12월 레임덕 회기 얘기를 해 줬어요. 이기면 갈게요.
 
 028. BEN: Sir, eighty-one of our House candidates asked you to stay away, while eleven asked you to come.
@@ -113,16 +113,16 @@
 033. DAN: That's a lost cause, eleven points down with two weeks left.
     댄: 가망 없는 싸움이네요. 2주 남았는데 11포인트 차라니.
 
-034. AISHA: It's a long shot, sir, and you used to like those, because you were at two percent in Iowa in 2035.
+034. AISHA: It's a long shot, sir, and you used to like those. You were at two percent in Iowa in 2035.
     아이샤: 가능성 낮은 도전이죠, 대통령님. 예전엔 그런 거 좋아하셨잖아요. 2035년 아이오와에서 2퍼센트였으니까요.
 
 035. DAN: Put Ohio on the schedule for Saturday, and tell her campaign manager yes.
     댄: 오하이오를 토요일 일정에 넣어요. 선거본부장한테 간다고 전하고요.
 
-036. MARTY: It's Tuesday at one p.m. in the Oval, kid, and I brought pastrami from Katz's. The pickle passed this time, so the Secret Service is getting soft.
+036. MARTY: It's Tuesday at one p.m. in the Oval, kid, and I brought pastrami from Katz's. The pickle passed this time. The Secret Service is getting soft.
     마티: 화요일 오후 한 시, 오벌이야, 얘야. 카츠 파스트라미 가져왔어. 이번엔 피클도 통과했어. 경호국이 물러지고 있네.
 
-037. DAN: Marty, you don't come to Washington without a reason, so what's the reason?
+037. DAN: Marty, you don't come to Washington without a reason. What's the reason?
     댄: 마티, 이유 없이 워싱턴에 오실 분이 아니잖아요. 이유가 뭐예요?
 
 038. MARTY: The reason is that I'm eighty-two and I want a sandwich with the President. The other reason is Individual One.
@@ -143,7 +143,7 @@
 043. DAN: And you want me to call Patricia Okonjo tonight, I assume.
     댄: 그리고 오늘 밤 퍼트리샤 오콘조한테 전화하라는 거겠죠.
 
-044. MARTY: I want you to ask her how it's going, which is just a friendly question.
+044. MARTY: I want you to ask her how it's going. It's just a friendly question.
     마티: 어떻게 돼 가냐고 물어보라는 거야. 그냥 친근한 질문이지.
 
 045. DAN: Marty, there's no such thing as a friendly question from a President to an Attorney General about a case. I told her that in 2036.
@@ -164,16 +164,16 @@
 050. MARTY: But your opponents used a fake video to try to win one.
     마티: 근데 네 상대들은 가짜 영상으로 선거를 이기려고 했잖아.
 
-051. DAN: Then we don't do what they did, which is the whole point, Marty, because if I make that call, I'm Individual Two.
-    댄: 그러니까 우린 그 사람들처럼 안 하는 거예요. 그게 핵심이에요, 마티. 제가 그 전화를 하면 제가 "개인 2"가 되는 거니까요.
+051. DAN: Then we don't do what they did; that's the whole point, Marty. If I make that call, I'm Individual Two.
+    댄: 그러니까 우린 그 사람들처럼 안 하는 거예요. 그게 핵심이에요, 마티. 제가 그 전화를 하면 제가 "개인 2"가 되는 거예요.
 
-052. MARTY: "Individual Two" is a good line, maybe too good, so Owen will want it.
+052. MARTY: "Individual Two" is a good line, maybe too good. Owen will want it.
     마티: "개인 2"라, 좋은 대사네. 너무 좋아. 오언이 탐내겠다.
 
-053. DAN: Owen can't have it, and nobody can, because I'm never saying it in public.
-    댄: 오언도 못 가져요. 아무도요. 공개적으로는 절대 안 할 말이니까요.
+053. DAN: Owen can't have it, and nobody can. I'm never saying it in public.
+    댄: 오언도 못 가져요. 아무도요. 공개적으로는 절대 안 할 말이에요.
 
-054. MARTY: Kid, in 1996, between campaigns, I did two years at a lobbying firm, because I needed money, and I'm not proud of it. Do you know what I learned there?
+054. MARTY: Kid, in 1996, between campaigns, I did two years at a lobbying firm. I needed money, and I'm not proud of it. Do you know what I learned there?
     마티: 얘야, 1996년에 선거 사이에 로비 회사에서 2년 일했어. 돈이 필요했거든. 자랑스럽진 않아. 거기서 뭘 배웠는지 알아?
 
 055. DAN: You never told me that.
@@ -185,7 +185,7 @@
 057. DAN: Marty, is there something about those calls that I should know?
     댄: 마티, 그 전화들에 대해 제가 알아야 할 게 있어요?
 
-058. MARTY: Not today, because today you eat your sandwich. You're right about Okonjo, and I knew you'd say no, but I wanted to hear you say it, because old men need to hear things.
+058. MARTY: Not today. Today you eat your sandwich. You're right about Okonjo. I knew you'd say no, but I wanted to hear you say it. Old men need to hear things.
     마티: 오늘은 아니야. 오늘은 샌드위치 먹어. 오콘조 문제는 네 말이 맞아. 거절할 줄 알았어. 그냥 네 입으로 듣고 싶었어. 늙은이들은 뭘 들어야 하거든.
 
 059. DAN: Then why did you come all this way, Marty?
@@ -209,7 +209,7 @@
 065. DAN: That's my father.
     댄: 우리 아버지 맞네요.
 
-066. QUINLAN: Mr. President, I'm Tess Quinlan, and thank you for coming. I know I'm going to lose, and so do my mother and my students, because I'm eleven points down.
+066. QUINLAN: Mr. President, I'm Tess Quinlan, and thank you for coming. I know I'm going to lose, and so do my mother and my students. I'm eleven points down.
     퀸런: 대통령님, 테스 퀸런입니다. 와 주셔서 감사해요. 질 거 알아요. 엄마도 학생들도 알아요. 11포인트 뒤지고 있거든요.
 
 067. DAN: Then why are you running?
@@ -233,7 +233,7 @@
 073. DAN: Ninth graders cheered for the Senate?
     댄: 9학년들이 상원을 응원했다고요?
 
-074. QUINLAN: They cheered for the math, sir, because they'd been counting along. One of them said it was better than a football game, because nobody got hurt.
+074. QUINLAN: They cheered for the math, sir; they'd been counting along. One of them said it was better than a football game, since nobody got hurt.
     퀸런: 수학을 응원한 거예요, 대통령님. 같이 세고 있었거든요. 한 명은 아무도 안 다치니까 미식축구보다 낫대요.
 
 075. DOMBROWSKI: Mr. President, they're ready, all four hundred people. A lot of them voted for Brandt in 2036, but they came anyway.
@@ -242,25 +242,25 @@
 076. DAN: Why?
     댄: 왜요?
 
-077. DOMBROWSKI: Because you walked to the Capitol, and my guys work nights, so they know what walking to work feels like. And because Tess is my daughter's teacher.
+077. DOMBROWSKI: Because you walked to the Capitol, and my guys work nights, so they know what walking to work feels like. And Tess is my daughter's teacher.
     돔브로스키: 의사당까지 걸어가셨잖아요. 우리 사람들은 밤에 일하니까 걸어서 출근하는 게 어떤지 알아요. 그리고 테스가 제 딸 선생님이에요.
 
-078. JUNE: Sir, Brandt is on TV right now in Columbus, campaigning for the other side's candidates, so turn around and look at the TV over the bar.
+078. JUNE: Sir, Brandt is on TV right now in Columbus, campaigning for the other side's candidates. Turn around and look at the TV over the bar.
     준: 대통령님, 브랜트가 지금 콜럼버스에서 저쪽 후보들 지원 유세하는 게 TV에 나와요. 돌아서 바 위 TV 보세요.
 
 079. BRANDT: Folks, let's keep it simple. Last year, a dictator took our sailors and got medicine for it, and this year, the President signed a paper with him. In my house, we have a word for that: weak.
     브랜트: 여러분, 간단하게 갑시다. 작년에 독재자가 우리 선원들을 잡아가고 그 대가로 약을 받았죠. 올해 대통령은 그와 종이에 서명했고요. 우리 집에선 그걸 한 단어로 말합니다. 약하다.
 
-080. BRANDT: And then he shut down the government and walked around in the middle of the night so you'd forget. Folks, walking isn't leading, so it's weak.
+080. BRANDT: And then he shut down the government and walked around in the middle of the night so you'd forget. Folks, walking isn't leading. That's weak.
     브랜트: 그러고는 정부를 셧다운시키고, 여러분이 잊도록 한밤중에 걸어 다녔죠. 여러분, 걷는 건 이끄는 게 아닙니다. 약한 거죠.
 
-081. AISHA: That's twice in one minute, because he's counting them, like Hal counts votes.
+081. AISHA: That's twice in one minute. He's counting them, like Hal counts votes.
     아이샤: 1분에 두 번이네요. 할이 표 세듯이 세고 있어요.
 
 082. DOMBROWSKI: Mr. President, half this hall agrees with him, and I'm telling you so you're not surprised.
     돔브로스키: 대통령님, 이 강당 절반은 저 사람 말에 동의해요. 놀라시지 않게 말씀드리는 거예요.
 
-083. DAN: Thank you, and then I'll talk to that half too.
+083. DAN: Thank you. Then I'll talk to that half too.
     댄: 고마워요. 그럼 그 절반한테도 말할게요.
 
 084. QUINLAN: Ladies and gentlemen of Local twelve-oh-four, please welcome the President of the United States.
@@ -272,14 +272,14 @@
 086. DAN: Thank you, and please sit down. I know some of you voted for Governor Brandt, and some of you just heard him on that TV, but I'm not going to change the channel.
     댄: 감사합니다. 앉아 주세요. 여러분 중 몇은 브랜트 주지사를 찍었고, 몇은 방금 저 TV에서 그 사람 말을 들었다는 거 압니다. 채널을 돌리진 않겠습니다.
 
-087. AUDIENCE: Ha! Good, because that channel only gets worse after six!
+087. AUDIENCE: Ha! Good, that channel only gets worse after six!
     청중: 하! 잘됐네요. 그 채널은 여섯 시 넘으면 더 나빠지거든요!
 
 088. DAN: He said I'm weak, so I want to tell you what my father said about weak. He drove a bus in Queens for thirty years, and in 1980, he walked a picket line for eleven days in the cold.
     댄: 그 사람은 제가 약하다고 했죠. 그럼 제 아버지가 약함에 대해 한 말을 들려드리겠습니다. 아버지는 퀸즈에서 30년 버스를 모셨고, 1980년엔 추위 속에 열하루 동안 피켓 라인을 걸으셨습니다.
 
-089. DAN: People called the strikers weak and selfish. My father said, "Weak is when you won't stand next to the people you work with," and that's all, because he never explained it twice.
-    댄: 사람들은 파업 노동자들을 약하고 이기적이라고 했습니다. 아버지는 "약하다는 건 같이 일하는 사람들 옆에 서지 않는 거다"라고 하셨죠. 그게 다였습니다. 두 번 설명하신 적이 없거든요.
+089. DAN: People called the strikers weak and selfish. My father said, "Weak is when you won't stand next to the people you work with," and that was all. He never explained anything twice.
+    댄: 사람들은 파업 노동자들을 약하고 이기적이라고 했습니다. 아버지는 "약하다는 건 같이 일하는 사람들 옆에 서지 않는 거다"라고 하셨죠. 그게 다였습니다. 뭐든 두 번 설명하신 적이 없거든요.
 
 090. AUDIENCE: My father walked that same line in 1980, I swear.
     청중: 우리 아버지도 1980년에 그 피켓 라인에 섰어요. 진짜로요.
@@ -302,20 +302,20 @@
 096. DAN: I'm not going to tell you she'll win, because the numbers say she won't, and I don't lie to people in union halls. My father wouldn't let me.
     댄: 그분이 이길 거라고 말하진 않겠습니다. 숫자는 질 거라고 하고, 저는 노조 강당에서 거짓말을 안 합니다. 아버지가 허락 안 하셨을 거예요.
 
-097. AUDIENCE: Ha! Smart man, because your father sounds like my father!
+097. AUDIENCE: Ha! Smart man! Your father sounds like my father!
     청중: 하! 현명하네요. 아버님이 우리 아버지랑 똑같네요!
 
 098. DAN: But here's what I know about turnout, which is the number of people who actually show up. In midterms, it's low, sometimes four out of ten, and that's why one hall like this can matter.
     댄: 하지만 투표율에 대해 아는 게 있습니다. 실제로 투표하러 오는 사람의 수죠. 중간선거엔 낮습니다. 열 명 중 넷일 때도 있어요. 그래서 이런 강당 하나가 중요할 수 있습니다.
 
-099. DAN: If you don't like me, fine, and vote against me in 2040. But on November second, vote for the teacher who showed up when nobody else would, because that's not weak. It's the opposite.
+099. DAN: If you don't like me, fine, and vote against me in 2040. But on November second, vote for the teacher who showed up when nobody else would. That's not weak. It's the opposite.
     댄: 제가 싫으시면 괜찮습니다. 2040년에 반대표 던지세요. 하지만 11월 2일엔 아무도 안 나설 때 나선 선생님을 찍어 주세요. 그건 약한 게 아닙니다. 그 반대죠.
 
 100. AUDIENCE: We'll show up, Mr. President! We'll all be there for Tess!
     청중: 우리 갈게요, 대통령님! 다 같이 테스를 위해 갈게요!
 
 101. DAN: Let me say it plain. My father's word for it was simple: show up. Tess showed up, and now it's your turn.
-    댄: 쉽게 말하겠습니다. 아버지의 말은 간단했습니다. 나타나라. 테스는 나타났습니다. 이제 여러분 차례입니다.
+    댄: 쉽게 말할게요. 아버지의 말은 간단했습니다. 나타나라. 테스는 나타났습니다. 이제 여러분 차례입니다.
 
 102. QUINLAN: Mr. President, that was... I'm still going to lose, though.
     퀸런: 대통령님, 방금 그건... 그래도 전 질 거예요.
@@ -326,11 +326,11 @@
 104. QUINLAN: Is that what happened to you, back when you started, Mr. President?
     퀸런: 대통령님도 처음 시작하실 때 그러셨어요?
 
-105. DAN: Ask my chief of staff, because in 2028, we were behind by nineteen in August.
-    댄: 우리 비서실장한테 물어봐요. 2028년 8월에 19포인트 뒤졌었거든요.
+105. DAN: Ask my chief of staff. In 2028, we were behind by nineteen in August.
+    댄: 우리 비서실장한테 물어봐요. 2028년 8월에 19포인트 뒤졌었어요.
 
-106. AISHA: It was twenty-one, sir, because you always round down.
-    아이샤: 21이었어요, 대통령님. 늘 내림하시잖아요.
+106. AISHA: It was twenty-one, sir. You always round down.
+    아이샤: 21이었어요, 대통령님. 늘 깎아서 말씀하시잖아요.
 
 107. DOMBROWSKI: Mr. President, before you go, the guys took a collection for the food bank in Washington, the one from the news. It's two thousand one hundred dollars, mostly in tens.
     돔브로스키: 대통령님, 가시기 전에요. 우리 사람들이 뉴스에 나온 워싱턴 푸드 뱅크를 위해 모금했어요. 2,100달러예요. 대부분 10달러짜리요.
@@ -344,7 +344,7 @@
 110. DAN: My father would have liked your father, Mr. Dombrowski.
     댄: 우리 아버지가 당신 아버지를 좋아하셨을 거예요, 돔브로스키 씨.
 
-111. DOMBROWSKI: He did, sir, because they wrote each other Christmas cards until 2019, and I found them in a drawer.
+111. DOMBROWSKI: He did, sir. They wrote each other Christmas cards until 2019, and I found them in a drawer.
     돔브로스키: 좋아하셨어요, 대통령님. 2019년까지 서로 크리스마스카드를 주고받으셨거든요. 서랍에서 찾았어요.
 
 112. WHITFIELD: It's Sunday, October thirty-first, at eight p.m. on the South Lawn, sir, with eleven hundred children in costumes, and four hundred and twelve of them are dressed as you.
@@ -353,8 +353,8 @@
 113. DAN: As me? What does that look like?
     댄: 저로요? 그게 어떤 모습이에요?
 
-114. WHITFIELD: It's a blue tie, a yellow legal pad, and sneakers, sir, ever since the walk.
-    휘트필드: 파란 넥타이, 노란 리걸 패드, 운동화요, 대통령님. 걸어가신 뒤로요.
+114. WHITFIELD: It's a blue tie, a yellow legal pad, and sneakers, sir. The sneakers started after the walk.
+    휘트필드: 파란 넥타이, 노란 리걸 패드, 운동화요, 대통령님. 운동화는 걸어가신 뒤로 생겼어요.
 
 115. ELENA: There's one dressed as Gus, with a coffee pot, and his mother says he's from Astoria.
     엘레나: 거스 분장한 애도 있어. 커피 주전자 들고. 엄마 말로는 애스토리아에서 왔대.
@@ -362,22 +362,22 @@
 116. DAN: Of course he is.
     댄: 당연하지.
 
-117. ZOE: Dad, hi, I'm here, because I came down from the Bronx for the candy. Don't tell my supervisor, because I told her it was a family emergency.
+117. ZOE: Dad, hi, I'm here. I came down from the Bronx for the candy. Don't tell my supervisor; I told her it was a family emergency.
     조이: 아빠, 안녕. 나 왔어. 사탕 때문에 브롱크스에서 내려왔어. 내 상사한테 말하지 마. 가족 비상사태라고 했거든.
 
 118. DAN: Zoe, did you actually lie to your supervisor just for candy?
     댄: 조이, 사탕 때문에 진짜 상사한테 거짓말했어?
 
-119. ZOE: It's not a lie, because you're at forty percent, and that's a family emergency.
+119. ZOE: It's not a lie. You're at forty percent, and that's a family emergency.
     조이: 거짓말 아니야. 아빠가 40퍼센트잖아. 그게 가족 비상사태지.
 
 120. ELENA: She's been reading Dev's polls on her phone, Danny.
     엘레나: 휴대폰으로 데브 여론조사 읽고 있었대, 대니.
 
-121. ZOE: Everybody's reading Dev's polls, Mom, because my clients read them in the holding cells. One of them told me you're "underwater but floating," and he's eighteen and very smart.
+121. ZOE: Everybody's reading Dev's polls, Mom. My clients read them in the holding cells. One of them told me you're "underwater but floating," and he's eighteen and very smart.
     조이: 다들 데브 여론조사 읽어, 엄마. 내 의뢰인들은 유치장에서 읽어. 한 명은 아빠가 "물속이지만 떠 있다"래. 열여덟 살인데 아주 똑똑해.
 
-122. DAN: Underwater but floating, and I'll take that from an eighteen-year-old.
+122. DAN: Underwater but floating. I'll take that from an eighteen-year-old.
     댄: 물속이지만 떠 있다. 열여덟 살한테서 나온 거면 받을게.
 
 123. ZOE: Dad, can I ask you something, not as your daughter, but as a public defender?
@@ -386,8 +386,8 @@
 124. DAN: Let me guess, you're going to say, "That's not an answer, Dad," right?
     댄: 맞혀 볼게. "그건 대답이 아니잖아, 아빠"라고 할 거지?
 
-125. ZOE: Not yet, so let me ask first. Marty called me and said you said no to something, although he didn't tell me what. He said, "Your father did the right thing, and it might cost him the House."
-    조이: 아직 아니야, 먼저 물어볼게. 마티가 전화했는데, 아빠가 뭔가를 거절했대. 뭔지는 말 안 했어. "네 아버지가 옳은 일을 했고, 그게 하원을 잃게 할지도 모른다"고 했어.
+125. ZOE: Not yet. Let me ask first. Marty called me and said you said no to something, although he didn't tell me what. He said, "Your father did the right thing, and it might cost him the House."
+    조이: 아직 아니야. 먼저 물어볼게. 마티가 전화했는데, 아빠가 뭔가를 거절했대. 뭔지는 말 안 했어. "네 아버지가 옳은 일을 했고, 그게 하원을 잃게 할지도 모른다"고 했어.
 
 126. DAN: Marty talks too much, Zoe, and especially to you.
     댄: 마티는 말이 너무 많아, 조이. 특히 너한테.
@@ -404,10 +404,10 @@
 130. DAN: That's the first time you've ever said that to me.
     댄: 네가 그 말을 나한테 한 건 처음이다.
 
-131. ZOE: Don't get used to it, because it's Halloween, and I'm in a good mood, since I have candy.
+131. ZOE: Don't get used to it. It's Halloween, and I'm in a good mood, since I have candy.
     조이: 익숙해지지 마. 핼러윈이라 기분이 좋은 거야. 사탕이 있으니까.
 
-132. ELENA: Danny, look at the kid dressed as Gus, because he's coming over.
+132. ELENA: Danny, look at the kid dressed as Gus. He's coming over.
     엘레나: 대니, 거스 분장한 애 봐. 이리 오고 있어.
 
 133. DAN: Hi there, and who are you supposed to be?
@@ -419,23 +419,23 @@
 135. DAN: Two eggs over easy, rye toast, and coffee I'll complain about.
     댄: 달걀 두 개 오버 이지, 호밀 토스트, 그리고 불평할 커피.
 
-136. ZOE: He's laughing, Dad, because he knows the line. A seven-year-old knows your diner order.
+136. ZOE: He's laughing, Dad. He knows the line. A seven-year-old knows your diner order.
     조이: 웃는다, 아빠. 그 대사를 알아. 일곱 살짜리가 아빠 다이너 주문을 안다고.
 
-137. ELENA: Everybody in Astoria knows your diner order, Danny, because Gus tells it to every tourist.
+137. ELENA: Everybody in Astoria knows your diner order, Danny. Gus tells it to every tourist.
     엘레나: 애스토리아 사람은 다 당신 주문을 알아, 대니. 거스가 관광객마다 말해 주거든.
 
 138. AISHA: Sir, I'm sorry, but it's nine p.m., and Dev wants two minutes for the final numbers before Tuesday.
     아이샤: 대통령님, 죄송한데 밤 아홉 시예요. 데브가 화요일 전 최종 숫자로 2분만 달래요.
 
-139. DEV: Sir, I'll be fast: you're at forty-one, up one since the Ohio speech. The clip has six million views, because people shared the line about your father.
+139. DEV: Sir, I'll be fast: you're at forty-one, up one since the Ohio speech. The clip has six million views. People shared the line about your father.
     데브: 대통령님, 빨리 할게요. 41이에요, 오하이오 연설 뒤로 1 올랐어요. 영상 조회수가 6백만이에요. 아버님에 관한 대사를 사람들이 공유했어요.
 
 140. DAN: And what about the House, Dev, after all of that?
     댄: 그럼 그 모든 걸 거친 뒤에 하원은요, 데브?
 
-141. DEV: It's still two-ten, sir, maybe two-thirteen, but not two-eighteen. A speech can move a hall, but it can't move nine seats in nine days.
-    데브: 아직 210석이에요, 대통령님. 213석일 수도 있지만 218석은 아니에요. 연설은 강당 하나는 움직여도 아흐레 만에 아홉 석은 못 움직여요.
+141. DEV: It's still two-ten, sir, maybe two-thirteen, but not two-eighteen. A speech can move a hall, but it can't move eight seats in two days.
+    데브: 아직 210석이에요, 대통령님. 213석일 수도 있지만 218석은 아니에요. 연설은 강당 하나는 움직여도 이틀 만에 여덟 석은 못 움직여요.
 
 142. DAN: And what about Ohio's ninth district and Tess, Dev?
     댄: 그럼 오하이오 9선거구랑 테스는요, 데브?
@@ -462,7 +462,7 @@
     댄: 그래도 47층 커피가 이것보단 훨씬 나았어.
 
 150. DAN: Let me say it plain. I'm at forty-one, eighty-one candidates don't want me, and one teacher did. On Tuesday we'll probably lose the House, and I'll lose it with my coat on.
-    댄: 쉽게 말할게. 난 41이고, 후보 81명은 날 원하지 않았고, 선생님 한 명은 원했어. 화요일에 아마 하원을 잃을 거고, 난 코트 입고 잃을 거야.
+    댄: 쉽게 말할게요. 난 41이고, 후보 81명은 날 원하지 않았고, 선생님 한 명은 원했어. 화요일에 아마 하원을 잃을 거고, 난 코트 입고 잃을 거야.
 
 ---
 
@@ -477,7 +477,7 @@
 - **the sixty-day rule** — (법무부의) 선거 전 60일 관행 / (048–049)
 - **Individual One / Individual Two** — 개인 1 / 개인 2(그 전화를 하면 나도 같은 사람이 된다) / (040, 051–053)
 - **unopposed** — 무투표 당선(맞선 후보 없음) / (068–070)
-- **a stump speech** — 유세 연설 / (086–101)
+- **show up** — 나타나다(투표하러 가다, 나서다) / (099–101)
 - **Weak is when you won't stand next to the people you work with.** — 약하다는 건 같이 일하는 사람들 옆에 서지 않는 것 / (089)
 - **turnout** — 투표율 / (098)
 - **underwater but floating** — 물속이지만 떠 있는 / (121–122)
