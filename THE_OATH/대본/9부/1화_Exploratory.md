@@ -17,8 +17,8 @@
 001. AISHA: Is the heat on? Tell me the heat is on. It's seven in the morning and it's nine degrees outside.
     아이샤: 난방 들어와요? 들어온다고 해 주세요. 아침 일곱 시고 밖은 화씨 9도예요.
 
-002. MARISOL: The heat is a fact, and it has been since December, so take your coat off before the boiler gets offended.
-    마리솔: 난방은 사실이에요. 12월부터 계속요. 그러니까 보일러가 삐지기 전에 코트 벗어요.
+002. MARISOL: The heat is a fact, and it has been since December. Take your coat off before the boiler gets offended.
+    마리솔: 난방은 사실이에요. 12월부터 계속요. 보일러가 삐지기 전에 코트 벗어요.
 
 003. DAN: Twelve years in this building, and I've never taken my coat off in January.
     댄: 이 건물에서 12년인데, 1월에 코트를 벗어 본 적이 없어.
@@ -41,11 +41,11 @@
 009. MARISOL: Look into something, with a pollster's number on the whiteboard and the word "Iowa" underlined twice?
     마리솔: 뭘 좀 알아본다고요? 화이트보드에 여론조사원 번호를 적어 놓고 "아이오와"에 밑줄을 두 번 그어 놓고요?
 
-010. AISHA: That was June, because June underlines everything she gets excited about.
+010. AISHA: That was June. She underlines everything she gets excited about.
     아이샤: 그건 준이에요. 준은 신나는 건 전부 밑줄을 치거든요.
 
 011. MARISOL: I love you all, but you have to get out right now. This is a 501(c)(3), and we do not plan campaigns in here, not for you and not for anybody.
-    마리솔: 다 사랑하지만 지금 당장 나가요. 여긴 501(c)(3)이고, 여기선 선거운동 계획 안 해요. 댄을 위해서도, 누구를 위해서도요.
+    마리솔: 다 사랑하지만 지금 당장 나가요. 여긴 501(c)(3)이고, 여기선 선거운동 계획 안 해요. 여러분이든 다른 누구든요.
 
 012. SAM: Wait, what's a five-oh-one-c-three? It sounds like a robot.
     샘: 잠깐, 501(c)(3)이 뭐야? 로봇 이름 같아.
@@ -53,10 +53,10 @@
 013. DAN: Sam, how are you even here this early on a Saturday?
     댄: 샘, 넌 토요일 이렇게 이른 시간에 여기 어떻게 왔어?
 
-014. SAM: Mom has a shift, and you said I could come if I didn't talk. I'm talking right now, so sorry about that.
+014. SAM: Mom has a shift, and you said I could come if I didn't talk. I'm talking right now, though, and I'm sorry about that.
     샘: 엄마가 근무야. 그리고 말 안 하면 와도 된다며. 근데 지금 말하고 있네, 미안.
 
-015. MARISOL: It's a charity, Sam, so the government doesn't tax us because we help people. In return, we stay completely out of elections, and one flyer could cost us everything.
+015. MARISOL: It means we're a charity, Sam. The government doesn't tax us because we help people. In return, we stay completely out of elections, and one flyer could cost us everything.
     마리솔: 자선 단체라는 뜻이야, 샘. 우리가 사람들을 도우니까 정부가 세금을 안 매겨. 대신 우린 선거에서 완전히 빠져 있어야 하고, 전단 한 장으로 다 잃을 수도 있어.
 
 016. SAM: So it's basically a deal where you pay no taxes and you don't pick sides.
@@ -68,10 +68,10 @@
 018. DAN: She's right, and Ruth would have thrown me out even faster than this.
     댄: 마리솔 말이 맞아. 루스였으면 이것보다 더 빨리 쫓아냈을 거야.
 
-019. MARISOL: Ruth would have thrown you out and then called you tonight to ask how it went. Go, and take your coffee with you, because it's terrible.
-    마리솔: 루스였으면 쫓아내고 오늘 밤에 전화해서 어떻게 됐냐고 물었겠죠. 가요. 커피도 가져가요, 맛없으니까.
+019. MARISOL: Ruth would have thrown you out and then called you tonight to ask how it went. Go, and take your coffee with you. It's terrible anyway.
+    마리솔: 루스였으면 쫓아내고 오늘 밤에 전화해서 어떻게 됐냐고 물었겠죠. 가요. 커피도 가져가요, 어차피 맛없어요.
 
-020. JUNE: I'm erasing it now, and I have to say that erasing Iowa hurts a little.
+020. JUNE: I'm erasing it now, and I have to say, erasing Iowa hurts a little.
     준: 지금 지울게요. 근데 아이오와를 지우는 건 좀 아프네요.
 
 021. MARTY: Where are we going, then? I'm seventy-eight years old, and I don't do field trips.
@@ -80,44 +80,44 @@
 022. DAN: Where else would we go? Gus has a back room.
     댄: 어디긴 어디야. 거스네 뒷방 있잖아.
 
-023. GUS: The back room is for christenings and funerals, so which one is this?
-    거스: 뒷방은 세례식이랑 장례식용이야. 그래서 이건 둘 중 뭐야?
+023. GUS: The back room is for christenings and funerals. Which one is this?
+    거스: 뒷방은 세례식이랑 장례식용이야. 이건 둘 중 뭐야?
 
 024. MARTY: That depends on how the poll comes out this morning.
     마티: 그건 오늘 아침 여론조사 결과에 달렸지.
 
-025. GUS: Then I'll bring coffee for both. Senator, sit down, because you look cold, and Sam, you look hungry like always.
-    거스: 그럼 둘 다에 맞는 커피를 가져올게. 상원의원님, 앉아. 추워 보여. 그리고 샘, 넌 늘 그렇듯 배고파 보이고.
+025. GUS: Then I'll bring coffee that works for both. Senator, sit down, you look cold. And Sam, you look hungry, like always.
+    거스: 그럼 어느 쪽이든 되는 커피로 가져올게. 상원의원님, 앉아. 추워 보여. 그리고 샘, 넌 늘 그렇듯 배고파 보이고.
 
-026. SAM: I'm turning eighteen next Sunday, and eighteen-year-olds are always hungry because it's biology.
-    샘: 나 다음 주 일요일에 열여덟 살 돼. 열여덟 살은 늘 배고파, 생물학이니까.
+026. SAM: I'm turning eighteen next Sunday, and eighteen-year-olds are always hungry. It's biology.
+    샘: 나 다음 주 일요일에 열여덟 살 돼. 열여덟 살은 늘 배고파. 생물학이야.
 
 027. GUS: Everything is biology with you. The pancakes are free, but don't tell your grandmother I gave them to you.
     거스: 너한텐 다 생물학이지. 팬케이크는 공짜야. 근데 내가 줬다고 할머니한텐 말하지 마.
 
-028. AISHA: Okay, facts first and feelings after. Ira is on the speaker, so Ira, can you hear us?
+028. AISHA: Okay, facts first and feelings after. Ira is on speaker. Ira, can you hear us?
     아이샤: 좋아요, 사실 먼저 감정은 나중에. 아이라가 스피커로 연결돼 있어요. 아이라, 들려요?
 
-029. IRA: I can hear a dishwasher and a Greek man, so is this a diner?
+029. IRA: I can hear a dishwasher and a Greek man. Is this a diner?
     아이라: 식기세척기 소리랑 그리스 남자 목소리가 들리는데, 여기 식당이에요?
 
-030. DAN: It's a diner, because the charity threw us out. Ira, tell us plainly what we can do and what we can't, since Sam is listening.
-    댄: 식당이에요. 자선 단체에서 쫓겨났거든요. 아이라, 우리가 할 수 있는 것과 없는 걸 쉽게 말해 줘요. 샘이 듣고 있어요.
+030. DAN: It's a diner. The charity threw us out. Ira, tell us plainly what we can and can't do, since Sam is listening.
+    댄: 식당이에요. 자선 단체에서 쫓겨났거든요. 아이라, 우리가 할 수 있는 것과 없는 걸 쉽게 말해 줘요. 샘이 듣고 있으니까요.
 
-031. IRA: Fine, here are thirty years of election law in plain English. The federal rules have a phrase for what you're doing, and it's called "testing the waters."
-    아이라: 좋아요, 선거법 30년을 쉬운 영어로 말씀드리죠. 연방 규정에 지금 하시는 일을 가리키는 표현이 있는데, "물을 테스트한다"고 해요.
+031. IRA: Fine, here's thirty years of election law in plain English. The federal rules have a phrase for what you're doing, and it's called "testing the waters."
+    아이라: 좋아요, 선거법 30년을 쉬운 영어로 말씀드리죠. 연방 규정에 지금 하시는 일을 가리키는 표현이 있는데, "물을 시험해 본다"고 해요.
 
 032. SAM: You mean like putting your toe in the pool first?
     샘: 수영장에 먼저 발가락 넣어 보는 것처럼?
 
-033. IRA: Exactly like that. Before you decide to run, you're allowed to spend money finding out whether you should, on polls, travel, phone calls and a few staff. That's the toe.
-    아이라: 딱 그거예요. 출마를 결정하기 전에, 출마해야 할지 알아보는 데 돈을 쓸 수 있어요. 여론조사, 이동, 전화, 직원 몇 명에요. 그게 발가락이에요.
+033. IRA: Exactly like that. Before you decide to run, you're allowed to spend money on polls, travel, phone calls and a few staff to find out whether you should. That's the toe.
+    아이라: 딱 그거예요. 출마를 결정하기 전에, 출마해야 할지 알아보려고 여론조사, 이동, 전화, 직원 몇 명에 돈을 쓸 수 있어요. 그게 발가락이에요.
 
 034. DAN: And what about the rest of the body?
     댄: 그럼 나머지 몸은요?
 
-035. IRA: The rest of the body is a candidate. The moment you jump in, every dollar you raised and spent while testing gets reported backwards, so keep receipts like your life depends on it.
-    아이라: 나머지 몸은 후보예요. 뛰어드는 순간 테스트하면서 모으고 쓴 돈이 1달러까지 거꾸로 전부 보고돼요. 그러니까 목숨 걸고 영수증 챙기세요.
+035. IRA: The rest of the body is a candidate. The moment you jump in, every dollar you raised and spent while testing gets reported after the fact. Keep your receipts like your life depends on it.
+    아이라: 나머지 몸은 후보예요. 뛰어드는 순간 테스트하면서 모으고 쓴 돈이 1달러까지 소급해서 전부 보고돼요. 목숨 걸고 영수증 챙기세요.
 
 036. AISHA: What makes him "jump in," legally? I want the whole list, and I want it on paper.
     아이샤: 법적으로 뭘 하면 "뛰어든" 게 돼요? 전체 목록을 주세요, 종이로요.
@@ -125,13 +125,13 @@
 037. IRA: There are four big ones: he calls himself a candidate, he raises far more than he'd need just to decide, he runs ads asking for votes, or he starts getting on ballots.
     아이라: 큰 거 네 가지예요. 스스로를 후보라고 부를 때, 결정하는 데 필요한 것보다 훨씬 많이 모을 때, 표를 달라는 광고를 낼 때, 아니면 투표용지에 이름을 올리기 시작할 때요.
 
-038. MARTY: So he can't say "I'm running," and he has to say "I'm thinking about running" for months.
+038. MARTY: So he can't say "I'm running." He has to say "I'm thinking about running" for months.
     마티: 그러니까 "출마합니다"라고 못 하고, 몇 달 동안 "출마를 생각 중입니다"라고 해야 한다는 거지.
 
 039. IRA: That's correct, and once he says it, he has only fifteen days to register as a candidate.
     아이라: 맞아요. 그리고 그 말을 하는 순간, 후보 등록까지 딱 15일밖에 없어요.
 
-040. JUNE: Can we tell people out loud that we're testing? Because keeping secrets is not my best skill.
+040. JUNE: Can we tell people out loud that we're testing? Keeping secrets is not my best skill.
     준: 테스트 중이라고 사람들한테 대놓고 말해도 돼요? 비밀 지키는 건 제 특기가 아니거든요.
 
 041. IRA: You can, and lots of people announce an exploratory committee. It's still testing the waters, but it means you're testing with the lights on.
@@ -143,17 +143,17 @@
 043. IRA: Good, then here's the rule people forget: even the testing money follows the limits. That means no corporations, no foreign money, and nobody over the individual maximum, just like a real campaign.
     아이라: 좋아요, 그럼 사람들이 잊는 규칙 하나요. 테스트 자금도 한도를 따라요. 기업 돈, 외국 돈 안 되고, 개인 최고 한도 넘으면 안 돼요. 진짜 선거운동이랑 똑같이요.
 
-044. DAN: You said it all gets reported when I jump in, so what if I report it now? I mean every month, before anyone even asks.
+044. DAN: You said it all gets reported when I jump in. What if I report it now, every month, before anyone even asks?
     댄: 뛰어들면 다 보고된다고 했죠. 그럼 지금 보고하면요? 누가 묻기도 전에 매달요.
 
 045. IRA: You don't have to, and honestly nobody does that.
     아이라: 그럴 필요 없어요. 솔직히 아무도 안 해요.
 
-046. DAN: That's not a reason. I took a hundred and sixty thousand dollars that I didn't check, and it's never happening again, so we post every donor every month from day one.
-    댄: 그건 이유가 안 돼요. 확인 안 한 16만 달러를 받은 적이 있는데, 다시는 그런 일 없을 거예요. 그러니까 첫날부터 매달 후원자 전원을 공개합니다.
+046. DAN: That's not a reason. I once took a hundred and sixty thousand dollars that I didn't check. It's never happening again, so we post every donor every month from day one.
+    댄: 그건 이유가 안 돼요. 확인 안 한 16만 달러를 받은 적이 있어요. 다시는 그런 일 없을 거예요. 그러니까 첫날부터 매달 후원자 전원을 공개합니다.
 
-047. IRA: Then you'll be the most boring exploratory committee in American history, so congratulations, because boring is safe.
-    아이라: 그럼 미국 역사상 가장 지루한 탐색 위원회가 되시겠네요. 축하해요, 지루한 게 안전한 거니까.
+047. IRA: Then you'll be the most boring exploratory committee in American history, and in my business, boring means safe. Congratulations.
+    아이라: 그럼 미국 역사상 가장 지루한 탐색 위원회가 되시겠네요. 제 업계에선 지루한 게 안전한 거예요. 축하해요.
 
 048. AISHA: Thank you, Ira, and please send me that list. The next item is staff, and this one is about me.
     아이샤: 고마워요, 아이라. 그 목록 보내 주세요. 다음 안건은 직원인데, 이건 제 얘기예요.
@@ -173,11 +173,11 @@
 053. AISHA: So on Monday I resign as chief of staff, and on Tuesday, if you'll have me, I run the exploratory committee. I'll be campaign manager if it becomes a campaign.
     아이샤: 그래서 월요일에 비서실장을 사임하고, 화요일엔 써 주신다면 탐색 위원회를 맡을게요. 선거운동이 되면 선대본부장을 하고요.
 
-054. DAN: You'd take a big pay cut just for a toe in a pool.
-    댄: 수영장 발가락 하나 때문에 월급이 크게 깎일 거야.
+054. DAN: You'd take a big pay cut just to put a toe in a pool.
+    댄: 발가락 하나 담가 보자고 월급이 크게 깎이는 거야.
 
-055. AISHA: I took a pay cut in 2026 for a box and a Bronx office with no heat, so this is actually a promotion.
-    아이샤: 2026년엔 상자 하나랑 난방 없는 브롱크스 사무실 때문에 월급이 깎였어요. 그러니까 이건 사실 승진이에요.
+055. AISHA: In 2026 I took a pay cut for a box and a Bronx office with no heat. Compared to that, this is a promotion.
+    아이샤: 2026년엔 상자 하나랑 난방 없는 브롱크스 사무실 때문에 월급이 깎였어요. 그거에 비하면 이건 승진이에요.
 
 056. DAN: Then who runs the Senate office? New York is still going to write letters about potholes.
     댄: 그럼 상원 사무실은 누가 맡아? 뉴욕은 여전히 도로 구멍 민원을 보낼 텐데.
@@ -185,20 +185,20 @@
 057. AISHA: Ben does. I asked him on Thursday, and he said no twice before he printed out the job description.
     아이샤: 벤이요. 목요일에 물어봤는데, 두 번 싫다고 하더니 직무 설명서를 출력하더라고요.
 
-058. BEN: Senator, I'm sorry, but I'm on video. I was told to stay out of the diner because I'm Senate staff and this is a political meeting.
-    벤: 상원의원님, 죄송한데 영상으로 연결됐습니다. 전 상원 직원이고 이건 정치 회의라서 식당엔 오지 말라고 들었어요.
+058. BEN: Senator, sorry, I'm on video. I was told to stay out of the diner because I'm Senate staff and this is a political meeting.
+    벤: 상원의원님, 죄송한데 영상으로 연결했습니다. 전 상원 직원이고 이건 정치 회의라서 식당엔 오지 말라고 들었어요.
 
-059. DAN: Ben, you're on a phone in a diner, so that still counts as the diner.
-    댄: 벤, 너 식당에서 전화로 연결돼 있잖아. 그것도 식당이야.
+059. DAN: Ben, your face is on a phone in a diner. I think that still counts as the diner.
+    댄: 벤, 네 얼굴이 식당 안 전화기에 떠 있잖아. 그것도 식당에 온 거야.
 
 060. BEN: I'm on my personal phone, on a Saturday, on my own time, and I checked the rules. I'm only here to say yes, and then I'm hanging up.
-    벤: 개인 전화로, 토요일에, 제 시간에 하는 거고 규칙도 확인했어요. 그렇다고 말하려고만 온 거고, 그다음엔 끊을 거예요.
+    벤: 개인 전화로, 토요일에, 제 시간에 하는 거고 규칙도 확인했어요. 하겠다고 말하려고만 온 거고, 그다음엔 끊을 거예요.
 
 061. DAN: Yes to chief of staff?
     댄: 비서실장 하겠다고?
 
-062. BEN: Yes, but on one condition. When you're in Iowa and there's a vote, I call you, and you come back every time. That's how a Senate works, sir.
-    벤: 네, 근데 조건 하나 있어요. 의원님이 아이오와에 계실 때 표결이 있으면 제가 전화할 테니 매번 돌아오세요. 상원은 그렇게 돌아가요, 의원님.
+062. BEN: Yes, but on one condition. When you're in Iowa and there's a vote, I call you, and you come back every time. That's how the Senate works, sir.
+    벤: 네, 근데 조건 하나 있어요. 의원님이 아이오와에 계실 때 표결이 있으면 제가 전화할 테니 매번 돌아오세요. 상원은 그렇게 돌아갑니다, 의원님.
 
 063. DAN: That's a deal, and I promise I'll come back every time.
     댄: 좋아, 약속할게. 매번 돌아올게.
@@ -215,7 +215,7 @@
 067. JUNE: My mother said, and I'm translating politely, "Go, or don't come to dinner." She's been watching you on Korean news with subtitles.
     준: 엄마가 그랬어요. 공손하게 통역하면요, "가든지, 아니면 저녁 먹으러 오지 마." 한국 뉴스에서 자막 달고 의원님을 보고 계세요.
 
-068. MARTY: And there's me, as senior adviser, unpaid. I'll take sandwiches.
+068. MARTY: And then there's me, senior adviser, unpaid. I'll take sandwiches.
     마티: 그리고 나도 있지. 수석 고문, 무급. 샌드위치로 받을게.
 
 069. GUS: He'll take my sandwiches and complain about every single one.
@@ -224,7 +224,7 @@
 070. MARTY: That's the arrangement, Gus, and it has been since 1988.
     마티: 그게 계약이야, 거스. 1988년부터 쭉.
 
-071. AISHA: Frank stays at the Senate, because he's chief investigator and he's not leaving Kemp alone with the fifty-first floor.
+071. AISHA: Frank stays at the Senate. He's chief investigator, and he's not leaving Kemp alone with the fifty-first floor.
     아이샤: 프랭크는 상원에 남아요. 수석 조사관이고, 켐프 혼자 51층을 상대하게 두지 않겠대요.
 
 072. FRANK: I'm also on the phone on my own time, and I'll say this once. Kemp has a grand jury, and Hudson Meridian got a subpoena in December.
@@ -239,8 +239,8 @@
 075. DAN: Thank you, Frank, but hang up before Ben finds out you called.
     댄: 고마워, 프랭크. 근데 벤이 알기 전에 끊어.
 
-076. FRANK: Ben already knows, because Ben knows everything, so goodbye.
-    프랭크: 벤은 벌써 알아. 벤은 다 알거든. 끊는다.
+076. FRANK: Ben already knows. He knows everything. I'm hanging up now.
+    프랭크: 벤은 벌써 알아. 벤은 다 알거든. 이제 끊는다.
 
 077. AISHA: Now let's talk about money. The testing budget for six months is one point two million dollars, if we're careful.
     아이샤: 이제 돈 얘기 해요. 6개월 테스트 예산은 아껴 쓰면 120만 달러예요.
@@ -248,8 +248,8 @@
 078. SAM: One point two million just to find out? Not to win, but just to find out?
     샘: 알아보는 데만 120만? 이기는 것도 아니고 그냥 알아보는 데?
 
-079. AISHA: Polling is about a third, and travel is another third. Then there are six staff, a lawyer and a phone bill, so our burn rate is about two hundred thousand a month.
-    아이샤: 여론조사가 3분의 1쯤이고 이동비가 또 3분의 1이에요. 그리고 직원 여섯, 변호사 하나, 전화 요금이 있어서 소진율이 한 달에 20만 달러 정도예요.
+079. AISHA: Polling is about a third, and travel is another third. Then there are six staff, a lawyer and a phone bill, which puts our burn rate at about two hundred thousand a month.
+    아이샤: 여론조사가 3분의 1쯤이고 이동비가 또 3분의 1이에요. 그리고 직원 여섯, 변호사 하나, 전화 요금까지 하면 소진율이 한 달에 20만 달러 정도예요.
 
 080. DAN: Burn rate? In English, please.
     댄: 소진율? 쉬운 말로 해 줘.
@@ -260,8 +260,8 @@
 082. MARTY: In 1988 we tested the waters with a phone and a pastrami sandwich. And the sandwich was the bigger expense.
     마티: 1988년엔 전화 한 대랑 파스트라미 샌드위치 하나로 물을 테스트했어. 샌드위치가 더 큰 지출이었고.
 
-083. DAN: Where does the first dollar come from? It can't be the Senate account, because that stays for 2038, so we start at zero.
-    댄: 첫 1달러는 어디서 와? 상원 계좌는 안 돼. 그건 2038년용이니까 우린 0에서 시작해.
+083. DAN: Where does the first dollar come from? It can't be the Senate account. That money stays put for 2038, which means we start at zero.
+    댄: 첫 1달러는 어디서 와? 상원 계좌는 안 돼. 그 돈은 2038년용으로 묶어 두니까, 우린 0에서 시작하는 거야.
 
 084. GUS: Somebody's here, a young man with snow on his head, and he says he's "the numbers."
     거스: 누가 왔어. 머리에 눈 쌓인 젊은 남자인데, 자기가 "숫자"래.
@@ -272,11 +272,11 @@
 086. MARTY: Sit, sit. Gus, bring a coffee for the numbers.
     마티: 앉아, 앉아. 거스, 숫자한테 커피 갖다 줘.
 
-087. DEV: Senator, before you spend one dollar, I want to tell you the truth. Some pollsters tell a client what he wants to hear, and I'm expensive because I don't.
-    데브: 상원의원님, 1달러라도 쓰시기 전에 진실을 말씀드리고 싶어요. 어떤 여론조사가들은 고객이 듣고 싶은 걸 말해요. 저는 안 그래서 비싼 거예요.
+087. DEV: Senator, before you spend one dollar, I want to tell you the truth. Some pollsters tell clients what they want to hear, and I'm expensive because I don't.
+    데브: 상원의원님, 1달러라도 쓰시기 전에 진실을 말씀드리고 싶어요. 어떤 여론조사가들은 고객이 듣고 싶은 말을 해 줘요. 저는 안 그래서 비싼 거예요.
 
-088. DAN: Good, because I've had enough people tell me what I want. Go ahead.
-    댄: 좋아요. 내가 원하는 걸 말해 주는 사람은 충분히 겪었거든요. 말해 봐요.
+088. DAN: Good, because I've had plenty of people telling me what I want to hear. Go ahead.
+    댄: 좋아요. 듣고 싶은 말만 해 주는 사람은 충분히 겪었거든요. 말해 봐요.
 
 089. DEV: I ran a national poll of fifteen hundred people in December. I didn't put your name in the question, and when I asked who they'd support for the nomination, you got one percent.
     데브: 12월에 1,500명을 대상으로 전국 여론조사를 했어요. 질문에 의원님 이름은 안 넣었는데, 후보 지명에 누굴 지지하냐고 물었더니 1%가 나왔어요.
@@ -290,7 +290,7 @@
 092. SAM: Wait, could it be minus two? Can you actually have negative people?
     샘: 잠깐, 마이너스 2일 수도 있어? 사람이 진짜 마이너스일 수 있어?
 
-093. DEV: No, because zero is the floor, and your dad is somewhere on the first floor.
+093. DEV: No. Zero is the floor, and your dad is somewhere on the first floor.
     데브: 아니. 0이 바닥이고, 너희 아빠는 1층 어딘가에 있어.
 
 094. MARTY: Explain the margin thing to the kid slowly, because I want to hear it too. I've been nodding at it for forty years.
@@ -335,10 +335,10 @@
 107. DEV: Last summer in Iowa, four percent named you without being asked, and in December it was six. That's inside the margin, so I won't promise you it's growing.
     데브: 작년 여름 아이오와에선 묻지도 않았는데 4%가 의원님 이름을 댔고, 12월엔 6%였어요. 그건 오차 범위 안이라서 오르고 있다고 약속은 못 드려요.
 
-108. JUNE: Inside the margin, so it might just be a saltier spoon.
+108. JUNE: Inside the margin. So it might just be a saltier spoon.
     준: 오차 범위 안이라니, 그냥 좀 더 짠 숟가락일 수도 있다는 거네요.
 
-109. DEV: You learn fast, but I'll be honest with you. In twenty years I've never seen a senator move in Iowa before he'd visited, and although it's small, it's strange.
+109. DEV: You learn fast, but I'll be honest with you. In twenty years I've never seen a senator move in Iowa before he'd even visited. It's small, but it's strange.
     데브: 빨리 배우시네요. 그래도 솔직히 말할게요. 20년 동안 방문도 하기 전에 아이오와에서 움직인 상원의원은 본 적이 없어요. 작긴 해도 이상한 일이에요.
 
 110. DAN: Dev, if you work for us, I need one promise. You tell me the bad numbers first, before the good ones, every single time.
@@ -356,8 +356,8 @@
 114. DAN: Gus told you, didn't he? Of course Gus told you.
     댄: 거스가 말했구나? 당연히 거스가 말했겠지.
 
-115. ELENA: Gus sent me a photo of Marty eating your pancakes, so I knew everything.
-    엘레나: 거스가 마티가 당신 팬케이크 먹는 사진을 보냈어. 그래서 다 알았지.
+115. ELENA: Gus sent me a photo of Marty eating Sam's pancakes. That told me everything.
+    엘레나: 거스가 마티가 샘 팬케이크 먹는 사진을 보냈어. 그걸로 다 알았지.
 
 116. DAN: I'm at one percent with a margin of error of three, and thirty-one percent know who I am. Aisha resigns Monday, Ben's chief of staff, and June is happily out of a job.
     댄: 난 1%고 오차 범위는 3이야. 31%가 날 알고. 아이샤는 월요일에 사임하고, 벤이 비서실장이 되고, 준은 기쁘게 실업자가 됐어.
@@ -368,7 +368,7 @@
 118. DAN: I feel like a man who just paid a lot of money to hear he's on the first floor.
     댄: 1층에 있다는 말을 들으려고 돈을 많이 낸 남자 같은 기분이야.
 
-119. ELENA: The first floor's not bad, because most people start in the basement.
+119. ELENA: The first floor's not bad. Most people start in the basement.
     엘레나: 1층이면 나쁘지 않아. 대부분은 지하에서 시작하거든.
 
 120. SAM: Can I tell him now? Mom said I could tell him tonight.
@@ -377,7 +377,7 @@
 121. DAN: Tell me what?
     댄: 뭘 말해?
 
-122. SAM: I got into Cornell early, for engineering, on December twelfth. I told Zoe first, then Grandma, then Mom, because I wanted to tell you when you weren't busy, and you were never not busy.
+122. SAM: I got into Cornell early, for engineering, on December twelfth. I told Zoe first, then Grandma, then Mom. I wanted to tell you when you weren't busy, but you were never not busy.
     샘: 나 12월 12일에 코넬 공대 조기 전형으로 붙었어. 조이한테 먼저 말하고, 그다음 할머니, 그다음 엄마한테 말했어. 아빠 안 바쁠 때 말하고 싶었는데, 아빠는 안 바쁜 적이 없었어.
 
 123. DAN: Sam, December twelfth was almost a month ago. You held that in for a whole month?
@@ -395,7 +395,7 @@
 127. ELENA: Tell him the other part, Sam.
     엘레나: 다른 얘기도 해, 샘.
 
-128. SAM: Cornell is in Ithaca, so if you run, nobody there knows me. Nobody's going to put me on a website, and that's kind of the dream.
+128. SAM: Cornell is in Ithaca, and if you run, nobody there will know me. Nobody's going to put me on a website, and that's kind of the dream.
     샘: 코넬은 이타카에 있어서, 아빠가 출마해도 거기선 아무도 날 몰라. 아무도 날 웹사이트에 안 올릴 거고, 그게 좀 꿈이야.
 
 129. DAN: Then Ithaca is off-limits, just like the roof.
@@ -404,20 +404,20 @@
 130. ELENA: Your phone is ringing, and it's ten o'clock, so you know who it is.
     엘레나: 전화 온다. 열 시니까 누군지 알잖아.
 
-131. ROSE: So you're at one percent. Gus called me, because Gus calls everybody.
-    로즈: 그래서 1%라며. 거스가 전화했어. 거스는 모두한테 전화하거든.
+131. ROSE: So you're at one percent. Gus called me, the way he calls everybody.
+    로즈: 그래서 1%라며. 거스가 전화했어. 거스는 모두한테 전화하잖아.
 
 132. DAN: Ma, it's plus or minus three.
     댄: 엄마, 플러스마이너스 3이야.
 
-133. ROSE: I don't know what that means. I know your father started on the night route, which had only four people on it, and he said good morning to every one of them.
-    로즈: 그게 무슨 말인지 몰라. 내가 아는 건, 네 아버지가 야간 노선에서 시작했고 거긴 겨우 네 명이 탔는데, 그 사람은 한 명 한 명한테 다 좋은 아침이라고 했다는 거야.
+133. ROSE: I don't know what that means. I know your father started on the night route with only four people on it, and he said good morning to every one of them.
+    로즈: 그게 무슨 말인지 몰라. 내가 아는 건, 네 아버지가 겨우 네 명 타는 야간 노선에서 시작했는데, 한 명 한 명한테 다 좋은 아침이라고 했다는 거야.
 
 134. DAN: Four people back then, and one percent now.
     댄: 그땐 네 명, 지금은 1%.
 
-135. ROSE: It's a start, so eat something, because you sound thin. Good night.
-    로즈: 시작이야. 그러니까 뭐라도 먹어, 목소리가 말랐어. 잘 자.
+135. ROSE: It's a start. Now go eat something, because you sound thin on the phone.
+    로즈: 시작이야. 이제 가서 뭐라도 먹어, 전화로 들어도 목소리가 말랐어.
 
 136. ELENA: Did you do your word today? June's grandmother asks June about it every Sunday.
     엘레나: 오늘 단어 했어? 준 할머니가 일요일마다 준한테 물어보신대.
@@ -443,8 +443,8 @@
 143. DAN: He said, "When you file, I'll write you a check for the maximum, and then you'll have to decide whether you can afford it."
     댄: 이렇게 말했어. "등록하면 최고 한도로 수표를 써 주겠다. 그다음엔 네가 그걸 감당할 수 있는지 정해야 할 거다."
 
-144. ELENA: That's Howard's money, so he means the Castellan years and the ads you'll see in October.
-    엘레나: 하워드의 돈이니까, 캐슬런 시절이랑 10월에 보게 될 광고들 얘기구나.
+144. ELENA: That's Howard's money. He means the Castellan years, and the ads you'll see in October.
+    엘레나: 하워드 돈이잖아. 캐슬런 시절이랑 10월에 보게 될 광고들 얘기구나.
 
 145. DAN: He means he loves me and he's still a lawyer, and both are true. I just haven't decided yet.
     댄: 날 아끼지만 여전히 변호사라는 뜻이야. 둘 다 사실이고. 난 아직 못 정했을 뿐이야.
@@ -461,8 +461,8 @@
 149. ELENA: Then use the spoon, and come to bed, Danny.
     엘레나: 그럼 숟가락을 써. 그리고 자러 와, 대니.
 
-150. DAN: Let me say it plain. I'm at one percent, my son got into Cornell, and somebody's bringing a marching band. That's good, because tomorrow I start finding out.
-    댄: 쉽게 말할게요. 전 1%고, 아들은 코넬에 붙었고, 누군가는 악대를 데려온대요. 좋아요, 내일부터 알아보기 시작하니까요.
+150. DAN: Let me say it plain. I'm at one percent, my son got into Cornell, and somebody's bringing a marching band. Good. Tomorrow I start finding out.
+    댄: 쉽게 말할게요. 전 1%고, 아들은 코넬에 붙었고, 누군가는 악대를 데려온대요. 좋아요. 내일부터 알아보기 시작합니다.
 
 ---
 ## 핵심 표현 정리 (낭독하지 않음)
@@ -473,7 +473,7 @@
 - **with the lights on** — 불을 켜고, 공개적으로 / (041)
 - **exploratory committee** — 탐색 위원회 / (041)
 - **on the Senate's dime** — 상원 돈으로, 공금으로 / (050)
-- **That's how a Senate works, sir.** — 상원은 그렇게 돌아갑니다(벤 말버릇 변주) / (062)
+- **That's how the Senate works, sir.** — 상원은 그렇게 돌아갑니다(벤 말버릇 변주) / (062)
 - **burn rate** — (자금) 소진율, 돈을 쓰는 속도 / (079~081)
 - **the margin of error** — 오차 범위 / (091~097)
 - **name recognition** — 인지도 / (101)
