@@ -7,7 +7,7 @@
 > - 배경: 로체스터로 들어가는 선거 버스, 히터 고장(2032년 10월 30일 토 오전 8시) → 라이엘 애비뉴 주유소 차양 아래 소규모 유세(정오, 비) → 같은 자리, 하틀리의 우산(오후 1시) → 남쪽으로 가는 버스 안, 조이와 댄(밤 10시). 늦가을 비.
 > - 등장인물: Dan, Zoe, Hannah Szymanski, Gil, Aisha, June, Marty, Leila, Monique Baptiste(로체스터 재가 요양 보호사, 새 단역), Lalo Hernández(웨인 카운티 낙농 노동자, 새 단역), Douglas Hartley, Rebecca Stone, Frank(전화), Elena(전화), Audience
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the final push", "get out the vote", "canvass", "turf", "rain or shine", "a small crowd", "the ground game", "Is the heat on?", "The heat is a campaign promise.", "This time it counts."
+> - 이번 화의 핵심 표현: "canvass", "turf", "the air war", "That's a lawyer's answer.", "That's not dignity. That's waiting.", "I owed him one.", "the ground game", "Is the heat on?", "The heat is a campaign promise.", "This time it counts."
 > - 복선/연결: 15화 하틀리의 "우산 챙겨라"·조이의 합류 · 6화 레일라의 로체스터 노동자 센터 · 6부 12화 조이의 쪽지·노란 패드 · 재가 돌봄 인력법(5부) · 6부 11화 홀리스 · 난방 개그 · 17화 선거의 밤
 
 ---
@@ -20,13 +20,13 @@
 002. DAN: Is the heat on in here, Gil, even a little bit?
     댄: 여기 난방 켜져 있어요, 길? 조금이라도요?
 
-003. GIL: The heat is a campaign promise, because it says it'll come, but it doesn't come.
+003. GIL: The heat is a campaign promise. It says it'll come, but it doesn't come.
     길: 난방은 선거 공약이야. 온다고 하는데 안 와.
 
 004. JUNE: Oh, that's good, Gil, that's really good. Can I use that?
     준: 아, 그거 좋다. 길, 진짜 좋아요. 그거 써도 돼요?
 
-005. GIL: Use it, because I got it from Danny's mentor, Ruth. She said "the heat is a concept," and I made it worse on purpose.
+005. GIL: Use it. I got it from Danny's mentor, Ruth. She said "the heat is a concept," and I made it worse on purpose.
     길: 써. 대니 스승 루스한테 얻은 거야. "난방은 개념이다"라고 했대. 내가 일부러 더 나쁘게 만들었지.
 
 006. AISHA: Okay, facts first: it's going to rain all day, seventy percent until three and then a hundred percent. We have an outdoor event at noon at a gas station on Lyell Avenue.
@@ -42,7 +42,7 @@
     마티: 우린 주유소, 마흔 명, 그리고 길이 있지. 보이칙, 내가 본 선거 중 제일 아름다워. 그리고 제일 가난해.
 
 010. ZOE: Dad, we drove all night through Canada, and Hannah drove the Canadian part!
-    조이: 아빠! 밤새 캐나다 거쳐서 왔어. 캐나다 구간은 해나가 운전했어.
+    조이: 아빠! 밤새 캐나다 거쳐서 왔어. 캐나다 구간은 한나가 운전했어.
 
 011. DAN: Zoe! You came through Canada? Is that actually faster from Michigan?
     댄: 조이! 캐나다로 왔다고? 미시간에선 그게 진짜 더 빨라?
@@ -50,7 +50,7 @@
 012. HANNAH: It's faster if your friend's passport isn't in her other jacket.
     한나: 친구 여권이 다른 재킷에 들어 있지만 않으면 빨라요.
 
-013. ZOE: It was in the jacket in the trunk, so it was fine. The border guard was very nice, and he said, "Good luck to your dad."
+013. ZOE: It was in the jacket in the trunk, and it was fine. The border guard was very nice, and he said, "Good luck to your dad."
     조이: 트렁크 안 재킷에 있었어. 괜찮았어. 국경 경비원이 엄청 친절했어. "아버지께 행운을" 그러더라.
 
 014. DAN: A Canadian border guard knows who I am? Since when?
@@ -59,7 +59,7 @@
 015. ZOE: He knows the coffee video, and he said, "He pours like a Canadian."
     조이: 커피 영상을 봤대. "캐나다 사람처럼 따르네" 그러더라.
 
-016. HANNAH: I don't think that was a compliment, Zoe, because Canadians pour carefully.
+016. HANNAH: I don't think that was a compliment, Zoe. Canadians pour carefully.
     한나: 그거 칭찬 아닌 것 같아, 조이. 캐나다 사람들은 조심해서 따르거든.
 
 017. ZOE: Dad, we're here to knock doors today, in the rain, and Aisha gave us turf.
@@ -74,7 +74,7 @@
 020. ZOE: Michigan doesn't vote in New York, but Rochester does, so this time it counts. I've been waiting two years for it to count.
     조이: 미시간은 뉴욕에서 투표 안 하지만 로체스터는 하잖아. 이번엔 쳐 주는 거야. 쳐 주길 2년 기다렸어.
 
-021. DAN: Two hundred doors in the rain, Zoe, so you'll get soaked.
+021. DAN: Two hundred doors in the rain, Zoe? You'll get soaked.
     댄: 비 오는데 2백 집이라니, 조이. 흠뻑 젖을 거야.
 
 022. ZOE: Dad, I'm twenty, and I've knocked on two thousand doors in Michigan for people I've never met. I can get wet for you.
@@ -98,8 +98,8 @@
 028. AISHA: It's noon under the canopy, with forty-three people, fourteen umbrellas, and one cheap speaker.
     아이샤: 정오, 차양 아래. 마흔세 명, 우산 열네 개, 싸구려 스피커 하나.
 
-029. JUNE: It cost twenty-nine dollars, and it works, mostly, so stay away from the ice machine.
-    준: 29달러짜리예요. 작동은 해요. 대체로요. 제빙기 근처엔 가지 마요.
+029. JUNE: It cost twenty-nine dollars, and it works, mostly, but stay away from the ice machine.
+    준: 29달러짜리예요. 작동은 해요. 대체로요. 근데 제빙기 근처엔 가지 마요.
 
 030. DAN: Thank you for standing in the rain, under a gas station, on a Saturday. I know Governor Hartley has a band downtown, and we have an ice machine.
     댄: 비 오는 토요일에 주유소 아래 서 계셔 주셔서 감사합니다. 하틀리 주지사님은 시내에 밴드가 있다는 거 압니다. 우린 제빙기가 있죠.
@@ -107,10 +107,10 @@
 031. AUDIENCE: Ha! We'll take the ice machine over the band any day!
     청중: 하! 밴드보다 제빙기가 백번 낫지!
 
-032. DAN: Three days from now you'll vote, but I'm not going to give you a speech, because it's raining. Short speeches in the rain, as a governor taught me.
-    댄: 사흘 뒤면 투표하십니다. 연설은 안 하겠습니다. 비가 오니까요. 비 올 땐 짧게. 어느 주지사님한테 배웠습니다.
+032. DAN: Three days from now you'll vote, but I won't give you a speech in the rain. Short speeches in the rain, as a governor taught me.
+    댄: 사흘 뒤면 투표하십니다. 빗속에서 연설은 안 하겠습니다. 비 올 땐 짧게. 어느 주지사님한테 배웠습니다.
 
-033. AUDIENCE: Ha! Keep it short, Congressman, because my socks are soaked!
+033. AUDIENCE: Ha! Keep it short, Congressman, my socks are soaked!
     청중: 하! 짧게 해요, 의원님. 양말 다 젖었어요!
 
 034. DAN: So instead I want to hear from two people. Leila Haddad used to work for me, and she left in May, loudly, but she's here with friends. Leila?
@@ -119,7 +119,7 @@
 035. LEILA: I'm not on the campaign, and I want to be clear that I'm still not. I'm here because twelve people from the worker center asked me to bring them, and they have a question.
     레일라: 전 캠프 사람이 아니에요. 분명히 해 둘게요. 지금도 아니에요. 노동자 센터 사람 열두 명이 데려가 달래서 왔어요. 질문이 있대요.
 
-036. LALO: Good afternoon, my name is Lalo Hernández, and I've milked cows in Wayne County for six years. I know Tomás from Canton, because we talk on the phone about cows, and about you.
+036. LALO: Good afternoon, my name is Lalo Hernández, and I've milked cows in Wayne County for six years. I know Tomás from Canton. We talk on the phone about cows, and about you.
     랄로: 안녕하세요, 랄로 에르난데스예요. 웨인 카운티에서 6년째 소젖을 짜요. 캔턴의 토마스를 알아요. 전화로 소 얘기를 하죠. 그리고 당신 얘기도요.
 
 037. DAN: What does Tomás say about me? Please be honest with me.
@@ -131,11 +131,11 @@
 039. LALO: Here's my question about section seven, "never a citizen": what will you do?
     랄로: 제 질문이요. 7조, "절대 시민이 될 수 없음." 어떻게 할 거예요?
 
-040. AUDIENCE: That's the question we all came here to ask, so answer it.
+040. AUDIENCE: That's the question we all came here to ask. Go ahead and answer it.
     청중: 우리 다 그 질문 하러 온 거예요. 대답해 봐요.
 
 041. DAN: Here's the honest answer: the Farm Bureau won't support the bill without section seven, and I agreed to support the bill with it, because ninety days of portability is better than what you have now.
-    댄: 솔직하게 답하겠습니다. 농민연맹은 7조 없이는 법안을 지지하지 않습니다. 저는 7조가 있는 채로 법안을 지지하기로 했습니다. 90일 이동성이 지금 여러분이 가진 것보다 나으니까요.
+    댄: 솔직하게 답하겠습니다. 농업인 연맹은 7조 없이는 법안을 지지하지 않습니다. 저는 7조가 있는 채로 법안을 지지하기로 했습니다. 90일 이동성이 지금 여러분이 가진 것보다 나으니까요.
 
 042. DAN: But when I'm in the Senate, I'll vote for a path to citizenship every time it comes up. I said that in May, and I'm saying it again, in the rain, out loud.
     댄: 하지만 상원에 가면 시민권 경로 법안이 올라올 때마다 찬성표를 던지겠습니다. 매번요. 5월에도 말했고, 지금 빗속에서 다시 소리 내서 말합니다.
@@ -143,7 +143,7 @@
 043. LEILA: You took that sentence off your website in May.
     레일라: 그 문장 5월에 웹사이트에서 지웠잖아요.
 
-044. DAN: I did, so I'm saying it here instead, in front of you. Carol Hutchins can be angry, because I told her I'd vote for it, but I never told her I wouldn't say it to Lalo.
+044. DAN: I did, so I'm saying it here instead, in front of you. Carol Hutchins can be angry if she wants. I told her I'd vote for it, but I never told her I wouldn't say it to Lalo.
     댄: 지웠죠. 그래서 대신 여기서, 여러분 앞에서 말하는 겁니다. 캐럴 허친스가 화낼 수도 있죠. 하지만 찬성표 던지겠다고 했지, 랄로한테 말 안 하겠다고 한 적은 없습니다.
 
 045. LEILA: Hm, that's a lawyer's answer.
@@ -164,10 +164,10 @@
 050. DAN: It's three days before the election, and if I said "me," you'd leave again. But you're not on the campaign, so you can't leave.
     댄: 선거 사흘 전이잖아요. "나"라고 하면 또 떠날 거 아니에요. 그런데 캠프 사람이 아니니까 떠날 수도 없죠.
 
-051. LEILA: Ha, okay, that's actually funny, so I'm writing it down.
+051. LEILA: Ha, okay, that's actually funny. I'm writing it down.
     레일라: 하, 알았어요. 그거 진짜 웃기네요. 적어 둘게요.
 
-052. MONIQUE: Can I go next, because it's raining harder and I have a client at two?
+052. MONIQUE: Can I go next? It's raining harder, and I have a client at two.
     모니크: 다음은 제가 해도 될까요? 비가 더 세지고 두 시에 고객이 있어서요.
 
 053. DAN: Please, go ahead, and take as long as you need.
@@ -176,7 +176,7 @@
 054. MONIQUE: I'm Monique Baptiste, and I've been a home care aide for eleven years. I take care of old people in their houses, so they don't have to go to a nursing home, with bathing, pills, and groceries.
     모니크: 모니크 밥티스트예요. 11년째 재가 요양 보호사예요. 어르신들 댁에서 돌봐 드려요. 요양원에 안 가셔도 되게요. 목욕, 약, 장보기요.
 
-055. MONIQUE: In Rochester there are four thousand home care jobs nobody's filling, because they pay fourteen dollars an hour. People leave for Wegmans, because Wegmans pays more.
+055. MONIQUE: In Rochester there are four thousand home care jobs nobody's filling, because they pay fourteen dollars an hour. People leave for Wegmans, which pays more.
     모니크: 로체스터엔 아무도 안 채우는 재가 요양 일자리가 4천 개예요. 시급이 14달러거든요. 사람들이 웨그먼스로 가요. 웨그먼스가 더 주니까요.
 
 056. MONIQUE: My client, Mr. Feldman, is eighty-nine, and he waits three days for a bath. That's not dignity. That's waiting.
@@ -185,7 +185,7 @@
 057. DAN: There's a bill called the Home Care Workforce Act, written by a congresswoman from Michigan, Maxine Odom. I've been a cosponsor since 2029, and it raises the Medicaid rate for aides.
     댄: 재가 요양 인력법이라는 법안이 있습니다. 미시간의 맥신 오덤 의원이 썼죠. 저는 2029년부터 공동 발의자고요. 보호사들의 메디케이드 수가를 올리는 법안입니다.
 
-058. MONIQUE: I know, because my union told me, but it's been stuck for three years.
+058. MONIQUE: I know all about it. My union told me, but it's been stuck for three years.
     모니크: 알아요. 노조에서 말해 줬어요. 그런데 3년째 묶여 있잖아요.
 
 059. DAN: It finally passed the Energy and Commerce Committee in September, and it's on the House floor in December. If it passes, it goes to the Senate.
@@ -206,7 +206,7 @@
 064. MONIQUE: Governor Hartley said that too, in the debate.
     모니크: 하틀리 주지사도 토론에서 그 말 했잖아요.
 
-065. DAN: He did, and he's right, because we both learned it from Bernadette.
+065. DAN: He did, and he's right. We both learned it from Bernadette.
     댄: 했죠. 그분 말이 맞아요. 우리 둘 다 버나뎃한테 배웠거든요.
 
 066. MONIQUE: Then whoever wins, Mr. Feldman gets a bath? That's the first time two politicians agreed on something I need.
@@ -215,7 +215,7 @@
 067. AUDIENCE: Ha! Give the man a bath, Monique, and give her a medal!
     청중: 하! 펠드먼 씨 목욕시켜 드리고, 모니크한텐 메달 줘요!
 
-068. JUNE: Dan, don't turn around, because there's a black car at pump four. A man is getting out with an umbrella, a big one.
+068. JUNE: Dan, don't turn around. There's a black car at pump four, and a man is getting out with an umbrella, a big one.
     준: 댄, 돌아보지 마요. 4번 주유기에 검은 차가 있어요. 남자가 내리고 있어요. 우산 들고요. 큰 거요.
 
 069. AISHA: It's Hartley.
@@ -224,7 +224,7 @@
 070. MARTY: In fifty years I've never seen this, the other candidate at your event.
     마티: 50년 동안 이런 건 처음 봐. 상대 후보가 네 행사에 왔어.
 
-071. HARTLEY: Don't stop on my account, because I'm just getting gas.
+071. HARTLEY: Don't stop on my account. I'm just getting gas.
     하틀리: 나 때문에 멈추지 마요. 그냥 기름 넣으러 왔어요.
 
 072. DAN: Governor, you came to a gas station on Lyell Avenue, during my rally, to get gas.
@@ -248,7 +248,7 @@
 078. REBECCA: Governor, Rebecca Stone from the Capitol Ledger, on the record. Why did you give your opponent your umbrella, three days before the election?
     레베카: 주지사님, 캐피톨 레저의 레베카 스톤이에요. 공식 질문이요. 선거 사흘 전에 왜 상대 후보한테 우산을 주셨어요?
 
-079. HARTLEY: Rebecca, you're everywhere. On the record, I owed him one from 2029, and I pay my debts, because that's an upstate thing.
+079. HARTLEY: Rebecca, you're everywhere. On the record, I owed him one from 2029, and I pay my debts. That's an upstate thing.
     하틀리: 레베카, 어디든 있네요. 공식적으로요. 2029년부터 그분한테 빚이 하나 있었어요. 난 빚은 갚아요. 업스테이트 방식이죠.
 
 080. REBECCA: And off the record?
@@ -266,10 +266,10 @@
 084. LEILA: That just happened, and in eight years in politics I've never seen it.
     레일라: 진짜 있었던 일이에요. 정치판 8년에 처음 봐요.
 
-085. JUNE: I'm not writing it down, because somebody's already filming, a guy in a Bills hat by the air pump, and it's up.
+085. JUNE: I'm not writing it down. Somebody's already filming, a guy in a Bills hat by the air pump, and it's up.
     준: 안 적을래요. 벌써 누가 찍었어요. 공기 주입기 옆 빌스 모자 쓴 남자요. 올라갔어요.
 
-086. DAN: Rebecca, before you go, what's the other news, because you always have other news?
+086. DAN: Rebecca, before you go, what's the other news? You always have other news.
     댄: 레베카, 가기 전에요. 다른 소식은 뭐예요? 늘 다른 소식이 있잖아요.
 
 087. REBECCA: Graham Hollis's jury came back yesterday: guilty on two counts of falsifying business records, for the 2028 forgery, with sentencing in January.
@@ -287,25 +287,25 @@
 091. REBECCA: Some men don't have to ask. They just say what they want at dinner, and somebody else does it. That's not a crime, it's just how money works.
     레베카: 어떤 남자들은 부탁할 필요가 없어요. 저녁 먹으면서 원하는 걸 말하면 다른 사람이 해 주죠. 그건 범죄가 아니에요. 그냥 돈이 굴러가는 방식이죠.
 
-092. FRANK: That's what I'd say if I were there, which I'm not, because I'm on a phone in a bar on City Island. Priya says hi.
+092. FRANK: That's what I'd say if I were there, but I'm not. I'm on a phone in a bar on City Island. Priya says hi.
     프랭크: 내가 거기 있었으면 나도 그렇게 말했을 거야. 난 거기 없지만. 시티 아일랜드 술집에서 전화하는 중이야. 프리야가 안부 전한대.
 
 093. DAN: Frank? Who called you about this, all the way out there?
     댄: 프랭크? 거기까지 누가 이 일로 전화했어요?
 
-094. FRANK: June did, because she said you'd ask about Pryce and I'd want to hear your face. I can't hear a face, but I can hear the rain, so go back to your gas station.
+094. FRANK: June did. She said you'd ask about Pryce and I'd want to hear your face. I can't hear a face, but I can hear the rain, so go back to your gas station.
     프랭크: 준이. 네가 프라이스 얘기 물을 거라고, 내가 네 얼굴을 듣고 싶을 거라더라. 얼굴은 못 듣지. 빗소리는 들리네. 주유소로 돌아가.
 
-095. GIL: Okay, everybody back on the bus, because it's freezing. The heater's still broken, so the heat is a campaign promise.
+095. GIL: Okay, everybody back on the bus. It's freezing, and the heater's still broken, so the heat is a campaign promise.
     길: 자, 다들 버스 타. 얼어 죽겠다. 히터 아직 고장이야. 난방은 선거 공약이라니까.
 
 096. ZOE: I did two hundred and four doors, and Hannah did two hundred eleven.
-    조이: 난 204집 했어. 해나는 211집 했고.
+    조이: 난 204집 했어. 한나는 211집 했고.
 
 097. HANNAH: I'm from Flint, and we count.
     한나: 전 플린트 출신이에요. 우린 세거든요.
 
-098. DAN: You're soaked, both of you, so here, take the Governor's umbrella, because it's very big.
+098. DAN: You're soaked, both of you. Here, take the Governor's umbrella. It's a very big one.
     댄: 둘 다 흠뻑 젖었네. 자, 주지사 우산 써. 엄청 커.
 
 099. ZOE: The Governor's umbrella? Hartley gave you his umbrella?
@@ -341,7 +341,7 @@
 109. ZOE: That's the second true one. The first one was in Ohio: "I don't know if I'm running." Now it's "I don't know what I'd do."
     조이: 그게 두 번째 진짜 대답이야. 첫 번째는 오하이오에서였지. "출마할지 모르겠다." 이번엔 "뭘 할지 모르겠다."
 
-110. DAN: Maybe I'll go to Ruth's center with Eli, because he'll need somebody to fix the printer when he graduates.
+110. DAN: Maybe I'll go to Ruth's center with Eli, since he'll need somebody to fix the printer when he graduates.
     댄: 어쩌면 루스 센터에 갈지도 몰라. 일라이랑. 졸업하면 프린터 고칠 사람이 필요할 테니까.
 
 111. ZOE: You can't fix printers.
@@ -353,7 +353,7 @@
 113. ZOE: That's a good thing to find out before the Senate, not after.
     조이: 그건 알아 두면 좋은 거야. 상원 가기 전에. 가고 나서 말고.
 
-114. DAN: Before, not after, so you sound like Dee Washington.
+114. DAN: Before, not after—you sound like Dee Washington.
     댄: 나중이 아니라 먼저. 너 꼭 디 워싱턴 같다.
 
 115. ZOE: I sound like Grandma, and Grandma sounds like Dee. Everybody sounds like somebody, and that's how families work.
@@ -377,7 +377,7 @@
 121. DAN: She told me that in June at the diner, but not the last part.
     댄: 6월에 다이너에서 그 얘기 했어. 마지막 부분은 빼고.
 
-122. ZOE: The last part is the important part, because it always is. That's what my professor says, well, what the article says.
+122. ZOE: The last part is the important part. It always is. That's what my professor says, well, what the article says.
     조이: 마지막 부분이 중요한 부분이야. 늘 그래. 우리 교수님이 그러셨어. 아니, 그 글이 그러더라.
 
 123. ZOE: Dad, do you remember the note in Toledo, on your yellow pad?
@@ -399,12 +399,12 @@
     댄: 이번 선거 통틀어서 누가 나한테 한 말 중에 그게 제일 좋다.
 
 129. ZOE: Better than the Farm Bureau?
-    조이: 농민연맹보다?
+    조이: 농업인 연맹보다?
 
 130. DAN: Much better, because nobody left over it.
     댄: 훨씬. 이걸로 떠난 사람은 없잖아.
 
-131. ZOE: That's Hank's line, so you stole it.
+131. ZOE: That's Hank's line, and you stole it.
     조이: 그거 행크 아저씨 대사잖아. 훔쳤네.
 
 132. DAN: Everybody steals lines in this family.
@@ -416,10 +416,10 @@
 134. ELENA: Danny, is Zoe with you, and is she dry?
     엘레나: 대니, 조이 같이 있어? 안 젖었어?
 
-135. DAN: She's soaked, because she knocked two hundred and four doors in Rochester, in the rain.
+135. DAN: She's completely soaked through. She knocked on two hundred and four doors in Rochester, in the rain.
     댄: 흠뻑 젖었어. 로체스터에서 빗속에 204집 문 두드렸어.
 
-136. ELENA: Of course she did, because she's yours. Danny, is the heat on in the bus?
+136. ELENA: Of course she did, since she's yours. Danny, is the heat on in the bus?
     엘레나: 당연하지. 당신 딸인데. 대니, 버스 난방은 켜져 있어?
 
 137. DAN: The heat is a campaign promise.
@@ -434,7 +434,7 @@
 140. DAN: Election night is at the bakery, and then I'll come home, I promise.
     댄: 선거일 밤엔 빵집에 있다가 집에 갈게. 약속해.
 
-141. ELENA: Not the bakery, because Rose says election night is at the diner, and Gus already moved the tables. She says the bakery has bad luck, because you were behind there in June.
+141. ELENA: Not the bakery. Rose says election night is at the diner, and Gus already moved the tables. She says the bakery has bad luck, because you were behind there in June.
     엘레나: 빵집 말고. 로즈가 선거일 밤은 다이너래. 거스가 벌써 테이블 옮겼어. 빵집은 재수가 없대. 6월에 거기서 지고 있었잖아.
 
 142. DAN: But we won in June, Elena, by six points.
@@ -446,19 +446,19 @@
 144. DAN: Gus will be impossible on Tuesday night, you know.
     댄: 화요일 밤에 거스는 감당이 안 될 텐데.
 
-145. ELENA: Gus is already impossible, because he's been saying a word to himself in the kitchen, over and over, and he won't tell anyone what it is.
+145. ELENA: Gus is already impossible. He's been saying a word to himself in the kitchen, over and over, and he won't tell anyone what it is.
     엘레나: 거스는 벌써 감당이 안 돼. 주방에서 혼자 어떤 단어를 계속 중얼거려. 그게 뭔지 아무한테도 안 알려 줘.
 
 146. DAN: I know what it is.
     댄: 그게 뭔지 알아.
 
-147. ELENA: So do I, so don't say it, because it's bad luck. Come home.
+147. ELENA: I know it too, so don't say it. It's bad luck, and you should come home.
     엘레나: 나도 알아. 말하지 마. 재수 없어. 집에 와.
 
 148. AISHA: Okay, facts first: the last poll before the election just came in, and it's Hartley forty-seven, Reardon forty-seven. We're tied.
     아이샤: 자, 사실 먼저. 선거 전 마지막 여론조사가 방금 나왔어요. 하틀리 47, 레이든 47. 동률이에요.
 
-149. MARTY: Tied, with three days left, after a gas station, an umbrella, and two hundred and four doors. Boychik, I'm too old for this, so I'm going to sleep on the bus, and wake me on Tuesday.
+149. MARTY: Tied, with three days left, after a gas station, an umbrella, and two hundred and four doors. Boychik, I'm too old for this. I'm going to sleep on the bus. Wake me on Tuesday.
     마티: 동률. 사흘 남았어. 주유소, 우산, 그리고 204집. 보이칙, 난 이러기엔 너무 늙었어. 버스에서 잘 테니 화요일에 깨워.
 
 150. DAN: Let me say it plain: we're tied with three days left, the heat is a campaign promise, and my daughter knocked where it counts. Gil, take us home.
