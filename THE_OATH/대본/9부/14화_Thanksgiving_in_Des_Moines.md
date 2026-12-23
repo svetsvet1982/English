@@ -7,20 +7,20 @@
 > - 배경: 디모인 그레이하운드 버스 터미널(2035년 11월 21일 수 밤 11시 40분) → 디모인 비버데일 임대 주택 부엌(11월 22일 목 오전 9시) → 같은 집 거실(오후 2시) → 저녁 식탁(오후 5시) → 현관 앞 계단(밤 10시). 추수감사절, 첫 함박눈.
 > - 등장인물: Dan, Rose, Sam, Zoe, Elena, Aisha, June, Marty, Wes Haugland, Lily Tran, Gene Lindgren, HALMEONI(김순례, 영상 통화), Dev Kapoor(전화), Earl(버스 기사, 새 단역), Barb(옆집 이웃, 새 단역), Dennis(바브의 남편·콜 지지자, 새 단역)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a rented house", "Eat first. Then we fight.", "one true thing", "precinct captains", "third place", "burnout", "I'm not going anywhere.", "the heat is a landlord", "Let me say it plain."
+> - 이번 화의 핵심 표현: "The math doesn't work.", "realignment", "Eat first. Then we fight.", "one true thing", "precinct captains", "third place", "burnout", "I'm not going anywhere.", "the heat is a landlord", "Let me say it plain."
 > - 복선/연결: 13화 "로즈가 버스로 온다" · 8부 18화 '진실 하나' · 8부 4화 할머니와의 약속(하루 한 단어) · 7화 진의 아내 매리언 · 15화 "$2.90 for Dan" · 14부 아이샤의 이탈과 귀환
 
 ---
 
 ## 대본
 
-001. EARL: Last stop, Des Moines. Everybody off. Mrs. Reardon, take your time, because you've been the best passenger I've had in eleven years.
+001. EARL: Last stop, Des Moines. Everybody off. Mrs. Reardon, take your time. You've been the best passenger I've had in eleven years.
     얼: 종점, 디모인입니다. 다들 내리세요. 레이든 부인, 천천히 내리세요. 11년 동안 태운 승객 중 최고셨어요.
 
 002. ROSE: Earl, you drove me six hours from Chicago, and I told you about my husband the whole way, so you're being polite.
     로즈: 얼, 시카고에서 여섯 시간 태워 줬잖아. 그동안 내내 우리 남편 얘기만 했는데. 예의상 하는 말이지.
 
-003. EARL: No, ma'am. My father drove for the CTA in Chicago, and your John sounds like my father, so they'd have been friends.
+003. EARL: No, ma'am. My father drove for the CTA in Chicago, and your John sounds like him. They'd have been friends.
     얼: 아닙니다, 부인. 저희 아버지가 시카고 교통국에서 운전하셨어요. 부인의 존이 우리 아버지 같아요. 두 분은 친구가 됐을 거예요.
 
 004. DAN: Ma, you did it, eighteen hours! How are your knees?
@@ -29,7 +29,7 @@
 005. ROSE: My knees are eighty-one, and they've been to Iowa, so now they want to sit down. Where's the car?
     로즈: 내 무릎은 여든하나야. 아이오와까지 왔으니 이제 좀 앉고 싶대. 차는 어디 있어?
 
-006. SAM: I drove, Grandma, and it's a rental, because Dad's not allowed to drive at night. That's Aisha's rule.
+006. SAM: I drove us here, Grandma, in a rental. Dad's not allowed to drive at night, and that's Aisha's rule.
     샘: 내가 운전했어, 할머니. 렌터카야. 아빠는 밤에 운전 금지거든. 아이샤 규칙이야.
 
 007. ROSE: That's a good rule, because your father drives like he talks: too long and in the middle of the road.
@@ -62,10 +62,10 @@
 016. ROSE: Who on earth bought a twenty-two-pound turkey for one oven?
     로즈: 도대체 누가 오븐 하나에 22파운드짜리 칠면조를 샀어?
 
-017. WES: That was me, because in Iowa we buy the big one. It's a matter of pride.
+017. WES: That was me. In Iowa we buy the big one, and it's a matter of pride.
     웨스: 저요. 아이오와에선 큰 걸 사요. 자존심 문제예요.
 
-018. ROSE: Pride doesn't fit in the oven, so give me a knife and we'll cut it in half. Half goes in the oven today and half on the grill outside, the way your father did it.
+018. ROSE: Pride doesn't fit in the oven. Give me a knife, and we'll cut it in half. Half goes in the oven today and half on the grill outside, the way your father did it.
     로즈: 자존심은 오븐에 안 들어가. 칼 줘. 반으로 자를 거야. 반은 오늘 오븐에, 반은 밖에 그릴에. 네 아버지가 그렇게 했어.
 
 019. WES: Mrs. Reardon, it's snowing out there, and it's only nineteen degrees.
@@ -98,13 +98,13 @@
 028. ELENA: Rose, about the stuffing, do we do it your way or my mother's way?
     엘레나: 어머니, 스터핑은요? 어머니 방식으로 해요, 우리 엄마 방식으로 해요?
 
-029. ROSE: We do both, half and half, like the turkey, because today everything is half.
+029. ROSE: We do both, half and half, like the turkey. Today everything is half.
     로즈: 둘 다. 반반. 칠면조처럼. 오늘은 전부 반이야.
 
 030. ZOE: Half and half, just like Dad's hand in Detroit.
     조이: 반반. 디트로이트에서 아빠 손이랑 똑같네.
 
-031. ROSE: Elena knows, because Elena grew up in a real kitchen. Now everybody out except Elena and Sam, because there are too many cooks.
+031. ROSE: Elena knows. She grew up in a real kitchen. Now everybody out except Elena and Sam, since there are too many cooks in here.
     로즈: 엘레나는 알아. 진짜 부엌에서 자랐으니까. 자, 엘레나랑 샘 빼고 다 나가. 요리사가 너무 많아.
 
 032. JUNE: Wait, before everybody leaves, my grandmother is calling from Jeonju. It's eleven at night there, but she stayed up because she wants to see Dan, and she made my aunt set up the computer.
@@ -131,7 +131,7 @@
 039. HALMEONI: Seup, seup, joa, ttokttokhae! Igeo mwoya, teokki?
     할머니: 습, 습, 좋아, 똑똑해! 이거 뭐야, 터키?
 
-040. JUNE: She's asking about the turkey, because she's never seen one this big. She says it looks like a small cow.
+040. JUNE: She's asking about the turkey. She's never seen one this big, and she says it looks like a small cow.
     준: 칠면조 물어보세요. 이렇게 큰 건 처음 보신대요. 작은 소 같대요.
 
 041. DAN: Tell her it's called "chilmyeonjo," since I learned it yesterday as word nine hundred and forty-eight.
@@ -146,7 +146,7 @@
 044. DAN: Tell her I have a whole sentence, which I practiced on the plane for a week.
     댄: 문장 하나 통째로 준비했다고 전해 줘. 비행기에서 일주일 동안 연습했어.
 
-045. JUNE: Go ahead, because she's waiting, wearing her reading glasses so she can see your mouth.
+045. JUNE: Go ahead. She's waiting, and she put on her reading glasses so she can see your mouth.
     준: 하세요. 기다리고 계세요. 의원님 입 모양 보려고 돋보기까지 쓰셨어요.
 
 046. DAN: Halmeoni, gamsahamnida, Ajun-i eopseumyeon jeo-neun amugeotdo motaeyo.
@@ -176,10 +176,10 @@
 054. ROSE: Then she and I agree. Mothers don't leave. Children leave.
     로즈: 그럼 우리 둘은 같은 생각이네. 엄마들은 안 떠나. 자식들이 떠나지.
 
-055. SAM: Grandma, the grill won't light, because the propane is frozen.
+055. SAM: Grandma, the grill won't light. The propane is frozen.
     샘: 할머니, 그릴에 불이 안 붙어. 프로판이 얼었어.
 
-056. ROSE: Propane doesn't freeze, men give up. Give me the matches.
+056. ROSE: Propane doesn't freeze, Sam, but men give up. Hand me the matches.
     로즈: 프로판은 안 얼어. 남자들이 포기하는 거지. 성냥 줘.
 
 057. WES: Mrs. Reardon, I've lived in Iowa for forty-one years, and I've never grilled in November.
@@ -191,8 +191,8 @@
 059. BARB: Excuse me, hi there! I'm Barb from next door, and I wanted to check that everything's okay, because there's a lot of smoke coming over the fence.
     바브: 실례합니다, 안녕하세요! 옆집 바브예요. 괜찮으신지 확인하고 싶었어요. 담장 너머로 연기가 엄청 넘어와서요.
 
-060. ROSE: Everything's fine, because we're grilling a turkey in half.
-    로즈: 다 괜찮아요. 칠면조 반쪽을 굽고 있어요.
+060. ROSE: Everything's fine. We're just grilling half a turkey.
+    로즈: 다 괜찮아요. 칠면조 반쪽을 굽고 있을 뿐이에요.
 
 061. BARB: In the snow, on Thanksgiving? Are you from New York?
     바브: 눈 오는데? 추수감사절에? 뉴욕에서 오셨어요?
@@ -206,17 +206,17 @@
 064. DAN: Hi, Barb, and happy Thanksgiving. I'm sorry about the smoke.
     댄: 안녕하세요, 바브. 즐거운 추수감사절요. 연기는 죄송해요.
 
-065. BARB: My husband said you rented the Kowalski house, but he didn't believe me. He's caucusing for Cole.
-    바브: 남편이 코왈스키네 집 빌리셨다고 해도 안 믿더라고요. 남편은 콜 지지자예요.
+065. BARB: I told my husband you rented the Kowalski house, but he didn't believe me. He's caucusing for Cole.
+    바브: 남편한테 코왈스키네 집 빌리셨다고 해도 안 믿더라고요. 남편은 콜 지지자예요.
 
-066. DAN: That's okay, so tell him Cole is a good man, and invite him over for pie.
+066. DAN: That's okay. Tell him Cole is a good man, and invite him over for pie.
     댄: 괜찮아요. 콜은 좋은 사람이라고 전해 주세요. 그리고 파이 드시러 오시라고 하세요.
 
 067. BARB: You want me to bring a Cole voter to your Thanksgiving dinner?
     바브: 콜 지지자를 추수감사절 저녁에 데려오라고요?
 
-068. ROSE: Bring him, because we have two pies and a farmer, and nobody fights before dessert. That's my rule.
-    로즈: 데려와요. 파이 두 개에 농부도 한 명 있어요. 디저트 전엔 아무도 안 싸워. 그게 내 규칙이야.
+068. ROSE: Bring him with you. We have two pies and a farmer, and nobody fights before dessert. That's my rule.
+    로즈: 데려와요. 파이 두 개에 농부도 한 명 있어요. 디저트 전엔 아무도 안 싸워요. 그게 내 규칙이에요.
 
 069. BARB: Okay, I'll bring Dennis and my green bean casserole, which is famous on this street.
     바브: 좋아요, 데니스 데려올게요. 그린빈 캐서롤도요. 이 동네에서 유명해요.
@@ -251,7 +251,7 @@
 079. GENE: In March you burned nine pancakes. Mrs. Reardon, your son is a terrible cook.
     진: 3월엔 팬케이크 아홉 개를 태웠지. 레이든 부인, 아드님 요리 솜씨가 형편없소.
 
-080. ROSE: I know, because I raised him, and he only learned eggs. Sit down, Mr. Lindgren, and your pie goes next to mine. We'll see.
+080. ROSE: I know, since I raised him, and he only learned eggs. Sit down, Mr. Lindgren, and your pie goes next to mine. We'll see.
     로즈: 알아요. 내가 키웠으니까. 달걀밖에 못 배웠어요. 앉으세요, 린드그렌 씨. 파이는 내 거 옆에 두고요. 두고 봅시다.
 
 081. GENE: Marian would have liked you, because she liked people who said "we'll see."
@@ -287,7 +287,7 @@
 091. GENE: That's realignment. When the little corners close, people walk to their second choice, and I've watched it for fifty years.
     진: 그게 재정렬이오. 작은 구석들이 닫히면 사람들이 두 번째 선택으로 걸어가지. 50년 동안 봐 왔소.
 
-092. ROSE: Okay, everybody sit, because the food's on, with no phones and no numbers. Dev, goodbye, and happy Thanksgiving.
+092. ROSE: Okay, everybody sit. The food's on the table, and there are no phones and no numbers. Dev, goodbye, and happy Thanksgiving.
     로즈: 자, 다들 앉아. 음식 나왔어. 휴대폰도 숫자도 금지. 데브, 끊어. 즐거운 추수감사절.
 
 093. DEV: Happy Thanksgiving, Mrs. Reardon. Yes, ma'am, I'm hanging up.
@@ -299,8 +299,8 @@
 095. DENNIS: Senator, it's nice to meet you, but I'm still not voting for you.
     데니스: 의원님, 만나서 반가워요. 그래도 의원님 안 찍을 거예요.
 
-096. DAN: That's fine, Dennis, so have some pie anyway, because Rose made it.
-    댄: 괜찮아요, 데니스. 그래도 파이 드세요. 로즈가 만들었어요.
+096. DAN: That's fine, Dennis. Have some pie anyway. My mother made it.
+    댄: 괜찮아요, 데니스. 그래도 파이 드세요. 저희 어머니가 만들었어요.
 
 097. ROSE: In my house we have a rule: on holidays everybody says one true thing. It's not a speech but one true thing, youngest first.
     로즈: 우리 집엔 규칙이 있어. 명절엔 다들 진실 하나를 말해. 연설 말고, 진실 하나. 막내부터.
@@ -308,7 +308,7 @@
 098. LILY: That's me, since I'm twenty-six. Okay, one true thing: in February I thought we weren't real, and now my mother tells her friends I work for the next president.
     릴리: 저네요. 스물여섯이니까. 좋아요, 진실 하나. 2월엔 우리가 진짜가 아닌 줄 알았어요. 이젠 엄마가 친구들한테 제가 차기 대통령 밑에서 일한다고 해요.
 
-099. MARTY: Don't say "next president" out loud, because it's bad luck.
+099. MARTY: Don't say "next president" out loud. It's bad luck.
     마티: "차기 대통령"이라고 소리 내서 말하지 마. 재수 없어.
 
 100. LILY: She says it, not me, and I just smile.
@@ -332,17 +332,17 @@
 106. JUNE: One true thing: my grandmother has never told me she's proud of me, but she just told Dan she has jeong, which is the same thing in Korean.
     준: 진실 하나요. 할머니는 저한테 자랑스럽다고 한 번도 안 하셨어요. 근데 방금 댄한테 정 들었다고 하셨죠. 한국어로는 그게 같은 말이에요.
 
-107. GENE: I'm a guest, so do I have to?
+107. GENE: I'm a guest here. Do I have to do it too?
     진: 난 손님인데, 나도 해야 하오?
 
-108. ROSE: Guests too, because it's a rule.
-    로즈: 손님도요. 규칙이에요.
+108. ROSE: Guests have to do it too. It's a house rule.
+    로즈: 손님도 해야 해요. 이 집 규칙이에요.
 
 109. GENE: Then here's one true thing: this is the first Thanksgiving since Marian that I didn't eat alone. Thank you, Mrs. Reardon.
     진: 그럼 진실 하나요. 매리언 가고 나서 혼자 안 먹은 추수감사절은 이번이 처음이오. 고맙소, 레이든 부인.
 
-110. ROSE: Call me Rose, and eat more, because you're thin.
-    로즈: 로즈라고 불러요. 더 드세요. 말랐어요.
+110. ROSE: Call me Rose, please, and eat some more. You're too thin.
+    로즈: 로즈라고 불러요. 더 드세요. 너무 말랐어요.
 
 111. DENNIS: I'm a guest too? Okay, one true thing: I'm still caucusing for Cole, but I'll tell everybody the pie was good.
     데니스: 저도 손님이죠? 좋아요, 진실 하나. 전 여전히 콜 찍을 거예요. 그래도 파이 맛있었다고 다들한테 말할게요.
@@ -356,7 +356,7 @@
 114. DENNIS: Pass the pie, please.
     데니스: 파이 좀 건네주세요.
 
-115. MARTY: It's my turn, so here's one true thing: I've been doing this for forty-seven years, and this is the first campaign where I'd be fine losing. Don't tell anybody, because it'll ruin my reputation.
+115. MARTY: My turn. Here's one true thing: I've been doing this for forty-seven years, and this is the first campaign where I'd be fine losing. Don't tell anybody, or it'll ruin my reputation.
     마티: 내 차례. 진실 하나. 이 일을 47년 했는데, 져도 괜찮은 선거운동은 이번이 처음이야. 아무한테도 말하지 마. 평판 망가져.
 
 116. AISHA: Now it's my turn. One true thing: I haven't been home to Harlem for Thanksgiving in three years, and this morning my mother called to say she's proud of me and I should come home sometime.
@@ -404,7 +404,7 @@
 130. AISHA: Because there was always something, a trial or a hearing or a race, and because I'm good at it. When you're good at something, nobody tells you to stop, least of all you.
     아이샤: 늘 뭔가 있었으니까요. 재판, 청문회, 선거. 그리고 제가 잘하니까요. 뭔가를 잘하면 아무도 멈추라고 안 해요. 의원님은 더더욱요.
 
-131. DAN: Elena calls that burnout. She says it isn't being tired, it's being ashamed every night that you didn't do enough.
+131. DAN: Elena calls that burnout. She says it isn't being tired. It's being ashamed every night that you didn't do enough.
     댄: 엘레나는 그걸 번아웃이라고 불러. 피곤한 게 아니라 매일 밤 충분히 못 했다고 부끄러워하는 거래.
 
 132. AISHA: She said that in the hearing, and I wrote it down. I've been reading it every night for a year.
@@ -428,7 +428,7 @@
 138. AISHA: Lily has bad news about money, but she didn't want to ruin dinner.
     아이샤: 릴리가 돈 문제로 나쁜 소식이 있어요. 저녁 망치기 싫어서 말을 안 했대요.
 
-139. LILY: Sorry, but I waited until after the pie. The Carmen ad and the Iowa staff cost more than we planned, so we have one point one million, and we spend six hundred thousand a month now.
+139. LILY: Sorry, but I waited until after the pie. The Carmen ad and the Iowa staff cost more than we planned. We have one point one million, and we're spending six hundred thousand a month now.
     릴리: 죄송해요, 파이 먹을 때까지 기다렸어요. 카르멘 광고랑 아이오와 인력에 예상보다 돈이 더 들었어요. 지금 110만 달러 있는데, 한 달에 60만씩 써요.
 
 140. DAN: So by January we're out.
@@ -441,7 +441,7 @@
     댄: 5주에 3백만. 34달러씩 내는 사람들한테서.
 
 143. LILY: There's one weird thing I keep seeing: since Hell Gate, four hundred and twelve people have given exactly two dollars and ninety cents.
-    릴리: 이상한 게 하나 계속 보여요. 헬게이트 이후로 412명이 정확히 2달러 90센트를 냈어요.
+    릴리: 이상한 게 하나 계속 보여요. 헬 게이트 이후로 412명이 정확히 2달러 90센트를 냈어요.
 
 144. DAN: Two ninety? That's the subway fare.
     댄: 2달러 90센트? 그거 지하철 요금이야.
@@ -462,7 +462,7 @@
     릴리: 다 똑같아요. "한 번 타기", "댄을 위한 요금." 하나는 "당신 아버지라면 버스를 탔겠죠. 전 지하철을 탈게요"래요. 그중 열아홉 명이 버스 기사예요.
 
 150. DAN: Let me say it plain. Today my mother rode a bus for eighteen hours, and a farmer brought his wife's pie. Aisha told me she's tired and she's staying, and four hundred and twelve people paid my subway fare.
-    댄: 쉽게 말할게. 오늘 어머니가 열여덟 시간 버스를 타셨고, 한 농부가 아내의 파이를 가져왔어. 아이샤는 지쳤지만 남겠다고 했고, 412명이 내 지하철 요금을 내 줬어.
+    댄: 쉽게 말할게요. 오늘 어머니가 열여덟 시간 버스를 타셨고, 한 농부가 아내의 파이를 가져왔어요. 아이샤는 지쳤지만 남겠다고 했고, 412명이 제 지하철 요금을 내 줬어요.
 
 ---
 ## 핵심 표현 정리 (낭독하지 않음)
