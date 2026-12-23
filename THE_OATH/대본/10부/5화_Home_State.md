@@ -7,7 +7,7 @@
 > - 배경: 애스토리아 정교회 마당, 부활절 자정 예배(2036년 4월 19일 토 밤 11시 50분) → 31번가 로즈의 뒷마당, 부활절 양고기(4월 20일 일 오후 2시) → Athena Diner, 경호 소동(4월 21일 월 오전 7시) → 애스토리아 파크 집회(같은 날 오후 6시) → 애스토리아 교통 노동자 회관, 뉴욕 프라이머리의 밤(4월 22일 화 밤 10시). 봄.
 > - 등장인물: Dan, Elena, Rose, Kevin, Nicky, Father Nikos, Mrs. Kalogeropoulos, Sal Benedetto, Gus, Agent Dana Whitfield, Agent Ocampo, Frank, Aisha, June, Dev Kapoor, Marty, Owen Gallagher, Zoe, Gov. Isabel Torres(전화), AUDIENCE
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a home-state primary", "a must-win", "a drop-by", "clear a location", "a compromise", "the statute of limitations", "a grand jury", "suspend a campaign", "endorse", "release delegates"
+> - 이번 화의 핵심 표현: "a must-win", "a drop-by", "clear a location", "a hand wand", "on the house", "the statute of limitations", "a grand jury", "the frontrunner", "suspend a campaign", "release delegates"
 > - 복선/연결: 1화 6번 테이블 식탁보(그리스 부활절)·부활절 양고기·'커피' · 9부 3화 니키 트럼펫(앞부분만) · 홀러웨이 공소시효 6월 12일(→6화) · 토레스 사퇴·지지(→7·8화)
 
 ---
@@ -20,25 +20,25 @@
 002. AUDIENCE: Alithos Anesti!
     청중: 참으로 부활하셨네!
 
-003. ROSE: Danny, hold your candle up higher, because your father always held his higher than everybody.
+003. ROSE: Danny, hold your candle higher. Your father always held his higher than everybody else.
     로즈: 대니, 초 더 높이 들어. 네 아버지는 늘 누구보다 높이 들었어.
 
 004. DAN: Ma, if I hold it any higher, I'll set Mrs. Kalogeropoulos's hat on fire.
     댄: 엄마, 더 높이 들면 칼로게로풀로스 부인 모자에 불붙어.
 
-005. MRS. KALOGEROPOULOS: It's a good hat that survived 1974, so it will survive you too.
-    칼로게로풀로스 부인: 1974년도 견딘 좋은 모자야. 너도 견딜 거야.
+005. MRS. KALOGEROPOULOS: It's a good hat. It survived 1974, and it'll survive you too.
+    칼로게로풀로스 부인: 좋은 모자야. 1974년도 견뎠으니 너도 견딜 거야.
 
 006. WHITFIELD: Sir, I'd like to note that we have six hundred people with six hundred open flames and only one courtyard gate.
     휘트필드: 의원님, 6백 명이 불꽃 6백 개를 들고 있는데 마당 문은 하나뿐이라는 걸 기록해 두고 싶습니다.
 
-007. DAN: Noted, Agent Whitfield, although I see you're holding a candle too.
-    댄: 기록했어요, 휘트필드 요원. 근데 보니까 당신도 초를 들고 있네요.
+007. DAN: Noted, Agent Whitfield. I see you're holding a candle too, though.
+    댄: 기록했어요, 휘트필드 요원. 근데 보니까 요원님도 초를 들고 있네요.
 
 008. WHITFIELD: Father Nikos handed it to me without asking, sir, and I didn't know the protocol for refusing a priest.
     휘트필드: 니코스 신부님이 묻지도 않고 주셨습니다. 신부님을 거절하는 절차는 모릅니다.
 
-009. FATHER NIKOS: There is no protocol, because in this church at midnight everybody holds the light, even the government. Christos Anesti, Agent.
+009. FATHER NIKOS: There is no protocol. In this church at midnight, everybody holds the light, even the government. Christos Anesti, Agent.
     니코스 신부: 절차 같은 건 없어요. 이 교회에선 자정에 모두가 빛을 들어요, 정부도요. 그리스도 부활하셨네, 요원님.
 
 010. WHITFIELD: I'm told that I'm supposed to say "Alithos Anesti," Father.
@@ -53,7 +53,7 @@
 013. WHITFIELD: Captain, firecrackers sound like gunfire, and every agent here will turn around at once.
     휘트필드: 경감님, 폭죽은 총소리 같아서 여기 요원 전원이 한꺼번에 뒤돌 겁니다.
 
-014. KEVIN: I know, and that's why I told you at 11:58, because two minutes is plenty for professionals.
+014. KEVIN: I know, and that's why I told you at 11:58. Two minutes is plenty for professionals.
     케빈: 알아요. 그래서 11시 58분에 말한 거예요. 전문가들한텐 2분이면 충분하잖아요.
 
 015. WHITFIELD: Two minutes, then. All units on Ditmars Boulevard, firecrackers are expected at midnight because they're Greek, and you do not react.
@@ -71,8 +71,8 @@
 019. DAN: Nobody turned around, and your agents didn't move an inch.
     댄: 아무도 안 돌아봤네요. 요원들이 꿈쩍도 안 했어요.
 
-020. WHITFIELD: Two of them moved, sir, and I'll speak to them respectfully.
-    휘트필드: 두 명이 움직였습니다. 정중하게 얘기하겠습니다.
+020. WHITFIELD: Two of them moved, sir, and I'll be speaking to them.
+    휘트필드: 두 명이 움직였습니다, 의원님. 따로 얘기하겠습니다.
 
 021. ROSE: Now we walk home with the candle, because if it goes out, it's bad luck all year. Your father carried his from here to the house in a snowstorm in 1987, and it didn't go out.
     로즈: 이제 초 들고 집까지 걸어가. 꺼지면 1년 내내 재수 없거든. 네 아버지는 1987년 눈보라 속에 여기서 집까지 들고 갔는데 안 꺼졌어.
@@ -101,7 +101,7 @@
 029. ROSE: Kevin, turn the lamb slowly, the way your father turned it.
     로즈: 케빈, 양 천천히 돌려. 네 아버지처럼.
 
-030. KEVIN: Ma, I've been turning this lamb since six a.m., so my arm is Greek now.
+030. KEVIN: Ma, I've been turning this lamb since six a.m. My arm is Greek now.
     케빈: 엄마, 새벽 여섯 시부터 이 양 돌리고 있어. 내 팔이 이제 그리스 사람이야.
 
 031. ROSE: Good, then it's finally useful. Danny, give the agents the red eggs, one each.
@@ -122,7 +122,7 @@
 036. WHITFIELD: Alithos Anesti.
     휘트필드: 참으로 부활하셨네.
 
-037. ELENA: Oh! Danny, yours cracked and hers didn't, so she won fair and square.
+037. ELENA: Oh! Danny, yours cracked and hers didn't. She won fair and square.
     엘레나: 오! 대니, 당신 건 깨졌고 저 사람 건 안 깨졌어. 정정당당하게 이겼네.
 
 038. WHITFIELD: I won, sir.
@@ -137,11 +137,11 @@
 041. ZOE: It was a smile, and I'm a witness. I'm in law school, so I'm putting it in my notes.
     조이: 웃었어. 내가 증인이야. 나 로스쿨생이니까 노트에 적을게.
 
-042. FRANK: It's Frank, and I brought wine even though your mother told me not to. I need five minutes, and it's not about lamb, because it's important.
+042. FRANK: It's Frank, and I brought wine even though your mother told me not to. I need five minutes, and it's not about lamb. It's something important.
     프랭크: 프랭크야. 네 엄마가 가져오지 말라는데도 와인 가져왔어. 5분만 줘. 양고기 얘기 아니고 중요한 거야.
 
-043. DAN: Frank, sit down and tell me what it is, because you look worried.
-    댄: 프랭크, 앉아서 뭔지 말해 봐요. 걱정스러운 얼굴이네.
+043. DAN: Frank, sit down and tell me what it is. You look worried about something.
+    댄: 프랭크, 앉아서 뭔지 말해 봐요. 뭔가 걱정스러운 얼굴이네.
 
 044. FRANK: It's Holloway, and you remember the date. June twelfth will be five years since he lied to your committee under oath, and after that, the statute of limitations runs out.
     프랭크: 홀러웨이야. 날짜 기억하지. 6월 12일이면 그놈이 네 위원회에서 선서하고 거짓말한 지 5년이고, 그다음엔 공소시효가 끝나.
@@ -161,8 +161,8 @@
 049. DAN: And what about Kemp and the Hudson Meridian case?
     댄: 그리고 켐프랑 허드슨 메리디언 사건은요?
 
-050. FRANK: Joanne Kemp says May, because it's the same LLC, the same floor, and the same mistake twice. She waited four years for the second one, because she's patient.
-    프랭크: 조앤 켐프는 5월이래. 같은 LLC, 같은 층, 같은 실수 두 번이래. 두 번째 실수를 4년 기다렸대. 참을성 있는 사람이거든.
+050. FRANK: Joanne Kemp says May. It's the same LLC, the same floor, and the same mistake twice. She waited four years for the second one, and she's patient.
+    프랭크: 조앤 켐프는 5월이래. 같은 LLC, 같은 층, 같은 실수 두 번. 두 번째 실수를 4년 기다렸대. 참을성 있는 사람이거든.
 
 051. DAN: Frank, I'm a candidate, so I can't call the Justice Department about Holloway right now. If I do, it becomes politics, even if it isn't.
     댄: 프랭크, 난 후보라서 지금 홀러웨이 일로 법무부에 전화 못 해요. 하면 정치가 아니더라도 정치가 돼요.
@@ -170,8 +170,8 @@
 052. FRANK: I know, and I'm not asking you to call. I'm telling you so you're not surprised, because either way, somebody will ask you about it on television in June.
     프랭크: 알아. 전화하라는 거 아니야. 놀라지 말라고 말해 주는 거야. 어느 쪽이든 6월엔 누군가 TV에서 그걸 물어볼 테니까.
 
-053. ROSE: Frank, there's no business at Easter, so eat, because the lamb is ready.
-    로즈: 프랭크, 부활절엔 일 얘기 금지야. 양고기 다 됐으니 먹어.
+053. ROSE: Frank, there's no business at Easter. Sit down and eat while the lamb is hot.
+    로즈: 프랭크, 부활절엔 일 얘기 금지야. 양고기 따뜻할 때 앉아서 먹어.
 
 054. FRANK: Rose, I've been lied to by better, but never by a lamb that smells like this.
     프랭크: 로즈, 나한테 거짓말한 놈들은 더 고수였어. 근데 이런 냄새 나는 양고기한텐 처음이야.
@@ -188,7 +188,7 @@
 058. DEV: Sorry, I've got one number and then I'll eat. Tomorrow's poll in New York has us at sixty, Cole at twenty-eight, and Torres at twelve.
     데브: 죄송해요, 숫자 하나만 말하고 먹을게요. 내일 뉴욕 조사는 우리 60, 콜 28, 토레스 12예요.
 
-059. MARTY: Sixty in your home state? Kid, that's not a must-win anymore, it's a must-win-big.
+059. MARTY: Sixty in your home state? Kid, that's not a must-win anymore; it's a must-win-big.
     마티: 고향 주에서 60? 얘야, 이제 반드시 이겨야 하는 게 아니라 반드시 크게 이겨야 하는 거야.
 
 060. DAN: In English, please, Marty.
@@ -200,8 +200,8 @@
 062. ROSE: No headlines at Easter, so everybody sit down and eat.
     로즈: 부활절엔 헤드라인 금지야. 다들 앉아서 먹어.
 
-063. GUS: No, absolutely not, because I don't close.
-    거스: 안 돼, 절대 안 돼. 난 문 안 닫아.
+063. GUS: No, absolutely not, and I don't close for anybody.
+    거스: 안 돼, 절대 안 돼. 난 누구 때문에도 문 안 닫아.
 
 064. OCAMPO: Sir, it's only for forty minutes during the senator's drop-by. We clear the location, he has breakfast, and we leave.
     오캄포: 사장님, 의원님 잠깐 방문하시는 40분 동안만입니다. 장소를 비우고, 의원님 아침 드시고, 떠납니다.
@@ -227,7 +227,7 @@
 071. GUS: Then you're Coffee.
     거스: 그럼 '커피'야.
 
-072. WHITFIELD: Good morning, Mr. Gus. I'm Agent Whitfield, and I'm in charge, so please tell me all of your concerns.
+072. WHITFIELD: Good morning, Mr. Gus. I'm Agent Whitfield, and I'm in charge. Please tell me all of your concerns.
     휘트필드: 좋은 아침입니다, 거스 사장님. 책임자 휘트필드 요원입니다. 걱정하시는 걸 전부 말씀해 주십시오.
 
 073. GUS: One, you want to close, and two, you want a metal machine at my door. Three, your boy wants to take the knives off my counter, and four, you want to move the senator from booth four.
@@ -237,9 +237,9 @@
     휘트필드: 4번 부스는 번잡한 길가의 유리창 옆입니다.
 
 075. GUS: Booth four has been his since 1994, and his father sat there before him. If you move him, the eggs don't taste right.
-    거스: 4번 부스는 1994년부터 그 사람 자리고, 그 전엔 아버지 자리였어. 옮기면 달걀 맛이 안 나.
+    거스: 4번 부스는 1994년부터 그 사람 자리고, 그 전엔 아버지 자리였어. 옮기면 달걀이 제맛이 안 나.
 
-076. DAN: That's true, because I tried booth five once in 2009 and complained for a week.
+076. DAN: It's true: I tried booth five once in 2009 and complained for a week.
     댄: 사실이에요. 2009년에 한 번 5번 부스에 앉아 봤는데 일주일 동안 불평했어요.
 
 077. GUS: You complain anyway, but it was a different complaint.
@@ -248,8 +248,8 @@
 078. WHITFIELD: Okay, let's take them one at a time. If we don't close, can I have a list of who comes in at this hour?
     휘트필드: 좋습니다, 하나씩 하죠. 문을 안 닫는다면 이 시간에 오는 분들 명단을 받을 수 있겠습니까?
 
-079. GUS: You have the list, because I gave it to you in February with thirty-eight names. Now it's thirty-seven, since Mr. Demos moved to Florida, but he'll be back, because nobody likes Florida.
-    거스: 명단 있잖아. 2월에 서른여덟 명 줬어. 데모스 씨가 플로리다로 이사 가서 이제 서른일곱인데, 돌아올 거야. 아무도 플로리다 안 좋아해.
+079. GUS: You have the list. I gave it to you in February with thirty-eight names. Now it's thirty-seven, since Mr. Demos moved to Florida, but he'll be back because nobody likes Florida.
+    거스: 명단 있잖아. 2월에 서른여덟 명 줬어. 데모스 씨가 플로리다로 이사 가서 이제 서른일곱인데, 돌아올 거야. 아무도 플로리다 안 좋아하거든.
 
 080. WHITFIELD: Then the thirty-seven people on the list come in through the front, and everyone else waits outside for forty minutes while the diner stays open. Does that work?
     휘트필드: 그럼 명단의 서른일곱 분은 정문으로 들어오시고, 나머지 분들은 40분 동안 밖에서 기다리시며, 다이너는 영업합니다. 괜찮으십니까?
@@ -275,8 +275,8 @@
 087. GUS: The blinds? I haven't closed those blinds since the blackout of 2003.
     거스: 블라인드? 2003년 대정전 이후로 저 블라인드 내린 적 없어.
 
-088. DAN: Gus, please, it's only for forty minutes, and that's all I'm asking.
-    댄: 거스, 부탁해요. 40분만이고, 그거면 돼요.
+088. DAN: Please, Gus, it's only for forty minutes, and that's all I'm asking.
+    댄: 거스, 부탁해요. 40분만이에요. 그거면 돼요.
 
 089. GUS: Okay, for forty minutes, but I'm putting the Easter tablecloth over them, because it's still Easter week. If the window has to be ugly, it can be ugly and holy.
     거스: 좋아, 40분만. 근데 아직 부활절 주간이니까 그 위에 부활절 식탁보를 덮을 거야. 창문이 못생겨야 한다면 못생기고 거룩하게 하자.
@@ -287,8 +287,8 @@
 091. MRS. KALOGEROPOULOS: Why is there a tablecloth on the window? Gus, did somebody die?
     칼로게로풀로스 부인: 창문에 왜 식탁보가 있어? 거스, 누가 죽었어?
 
-092. GUS: Nobody died, but the senator is in booth four and the government is nervous. Sit down, because your eggs are coming, and they'll be cold.
-    거스: 아무도 안 죽었어. 상원의원이 4번 부스에 있고 정부가 긴장했을 뿐이야. 앉아. 달걀 나오는데 식었을 거야.
+092. GUS: Nobody died, but the senator is in booth four and the government is nervous. Sit down and wait for your eggs, which will be cold.
+    거스: 아무도 안 죽었어. 상원의원이 4번 부스에 있고 정부가 긴장했을 뿐이야. 앉아서 기다려. 달걀은 식어서 나올 거야.
 
 093. MRS. KALOGEROPOULOS: At least you finally admit it, after fifty-five years.
     칼로게로풀로스 부인: 55년 만에 이제야 인정하는구나.
@@ -299,16 +299,16 @@
 095. MRS. KALOGEROPOULOS: You can check my cane, but if you take it, I'll fall on you, and you'll have to explain that to your mother.
     칼로게로풀로스 부인: 지팡이 확인해도 돼. 근데 가져가면 내가 당신 위로 넘어질 거고, 당신 엄마한테 그걸 설명해야 할 거야.
 
-096. OCAMPO: It's cleared, ma'am, so thank you, and enjoy your eggs.
-    오캄포: 확인 끝났습니다, 부인. 감사합니다. 맛있게 드세요.
+096. OCAMPO: Your cane is cleared, ma'am. Thank you, and enjoy your eggs.
+    오캄포: 지팡이 확인 끝났습니다, 부인. 감사합니다. 맛있게 드세요.
 
-097. GUS: Agent Whitfield, you sit at the counter and I'll give you coffee on the house. You don't have to drink it, just hold it so people stop staring.
+097. GUS: Agent Whitfield, you sit at the counter and I'll give you coffee on the house. You don't have to drink it. Just hold it so people stop staring.
     거스: 휘트필드 요원, 카운터에 앉아. 커피 공짜로 줄게. 안 마셔도 되니까 사람들이 그만 쳐다보게 그냥 들고만 있어.
 
 098. WHITFIELD: Thank you, sir. I'll hold it, but I won't drink it.
     휘트필드: 감사합니다. 들고는 있겠지만 마시진 않겠습니다.
 
-099. GUS: What do I call you? Not "Agent," because agent is a job, so what does your mother call you?
+099. GUS: What do I call you? Not "Agent," since agent is a job. What does your mother call you?
     거스: 뭐라고 불러? "요원"은 직업이니까 말고. 엄마는 뭐라고 불러?
 
 100. WHITFIELD: My mother calls me Dana.
@@ -317,8 +317,8 @@
 101. GUS: Dana, good. Here's your coffee, Dana.
     거스: 데이나, 좋아. 커피 여기, 데이나.
 
-102. DAN: Wait, she told me I could call her Dana, and nobody does, but you just did it in four seconds.
-    댄: 잠깐, 나한테도 데이나라고 불러도 된댔는데 아무도 안 불러요. 근데 거스는 4초 만에 했네.
+102. DAN: Wait a second. She told me I could call her Dana but that nobody does, and you just did it in four seconds.
+    댄: 잠깐만요. 나한테는 데이나라고 불러도 되지만 다들 안 부른다고 했는데, 거스는 4초 만에 불렀네.
 
 103. GUS: You asked like a senator and I asked like a diner, which is a big difference. Here's two eggs over easy, rye toast, and coffee you'll complain about, Senator.
     거스: 넌 상원의원처럼 물었고 난 다이너처럼 물었지. 큰 차이야. 달걀 두 개 반숙, 호밀 토스트, 그리고 불평할 커피요, 상원의원님.
@@ -350,7 +350,7 @@
 112. AUDIENCE: Whoa! Go, Nicky, play it all the way!
     청중: 와! 잘한다, 니키, 끝까지 불어!
 
-113. ROSE: He played the whole thing, Danny, and John would be crying. I'm not crying, because it's the wind.
+113. ROSE: He played the whole thing, Danny, and John would be crying. I'm not crying; it's just the wind.
     로즈: 끝까지 불었어, 대니. 존이 있었으면 울었을 거야. 난 안 울어. 바람 때문이야.
 
 114. DAN: Thank you, Nicky, and thank you, Astoria! Fourteen months ago, under the Hell Gate Bridge, this kid could only play half a song.
@@ -368,8 +368,8 @@
 118. AUDIENCE: Ha!
     청중: 하!
 
-119. DAN: I'm asking New York for something tomorrow, and it's not a favor, it's a fare. It's two ninety for one ride, so take me to the next stop.
-    댄: 내일 뉴욕에 부탁드려요. 호의가 아니라 요금이요. 한 번 타는 데 2달러 90센트니까, 다음 정류장까지 데려다주세요.
+119. DAN: I'm asking New York for something tomorrow, and it's not a favor. It's a fare: two ninety for one ride. Take me to the next stop.
+    댄: 내일 뉴욕에 부탁드립니다. 호의가 아니라 요금이에요. 한 번 타는 데 2달러 90센트. 다음 정류장까지 데려다주세요.
 
 120. AUDIENCE: Take us to the next stop, Danny! Next stop!
     청중: 다음 정류장으로 데려가, 대니! 다음 정류장!
@@ -383,10 +383,10 @@
 123. OWEN: Then I'll write Nicky in next time, but a shorter Nicky.
     오언: 그럼 다음엔 니키를 넣을게요. 더 짧은 니키로요.
 
-124. DEV: Polls closed at nine, and the networks called it at fifteen seconds after nine, which is even faster than South Carolina.
-    데브: 아홉 시 투표 마감인데, 방송사들이 9시 15초에 판정했어요. 사우스캐롤라이나보다도 빨라요.
+124. DEV: Polls closed at nine, and the networks called it fifteen seconds later, which is even faster than South Carolina.
+    데브: 아홉 시에 투표가 마감됐는데, 방송사들이 15초 만에 판정했어요. 사우스캐롤라이나보다도 빨라요.
 
-125. JUNE: This time it's not a doorbell, it's a starting gun.
+125. JUNE: This time it's not a doorbell. It's a starting gun.
     준: 이번엔 초인종이 아니라 출발 총소리예요.
 
 126. DEV: With ninety percent counted, it's Reardon sixty-one, Cole twenty-seven, and Torres twelve. She's under fifteen, so she gets no delegates here.
@@ -398,11 +398,11 @@
 128. DEV: Which means that for the first time this year, we're ahead, with eleven sixty-five for us, ten ninety-eight for Cole, and six forty for Torres.
     데브: 그 말은 올해 처음으로 우리가 앞선다는 거예요. 우리 1,165, 콜 1,098, 토레스 640이에요.
 
-129. MARTY: We're ahead, kid, so you're the frontrunner. Congratulations, because now everybody hates you.
-    마티: 앞섰어, 얘야. 이제 선두 주자야. 축하해. 이제 다들 널 싫어하거든.
+129. MARTY: We're ahead, kid, which makes you the frontrunner. Congratulations: now everybody hates you.
+    마티: 앞섰어, 얘야. 이제 선두 주자야. 축하해. 이제 다들 널 싫어할 거야.
 
-130. DAN: Everybody already hated me, because Cole's T-shirts sold four thousand.
-    댄: 다들 이미 날 싫어했어요. 콜 티셔츠가 4천 장 팔렸잖아요.
+130. DAN: Everybody already hated me after Cole's T-shirts sold four thousand.
+    댄: 콜 티셔츠가 4천 장 팔렸을 때부터 다들 날 싫어했어요.
 
 131. MARTY: That was dislike, but this is hate, and hate is a promotion.
     마티: 그건 비호감이었고 이건 미움이야. 미움은 승진이지.
@@ -416,8 +416,8 @@
 134. DAN: Thank you, Governor, and congratulations again on Arizona, which you won by four.
     댄: 고마워요, 주지사님. 4포인트로 이기신 애리조나도 다시 축하해요.
 
-135. TORRES: It was four in my home state and sixty-one in yours, and that's the difference, Dan. You can do the math, and I've been doing it since Tuesday.
-    토레스: 내 고향에서 4, 당신 고향에서 61. 그게 차이예요, 댄. 계산할 줄 알잖아요. 난 화요일부터 계산했어요.
+135. TORRES: It was four in my home state and sixty-one in yours, and that's the difference, Dan. You can do the math, and I've been doing it since March.
+    토레스: 내 고향에서 4, 당신 고향에서 61. 그게 차이예요, 댄. 계산할 줄 알잖아요. 난 3월부터 계산했어요.
 
 136. DAN: Isabel, what are you saying?
     댄: 이사벨, 무슨 말이에요?
@@ -428,14 +428,14 @@
 138. DAN: You're suspending, not ending it?
     댄: 중단이요? 끝내는 게 아니고요?
 
-139. TORRES: Suspending means I keep my delegates' names on paper and my campaign can still pay its bills, so it's a lawyer word, which you'd know. In practice, it means I'm done.
+139. TORRES: Suspending means I keep my delegates' names on paper and my campaign can still pay its bills. It's a lawyer word, so you'd know it. In practice, it means I'm done.
     토레스: 중단은 대의원들 이름을 서류상 유지하고 캠프가 계속 청구서를 낼 수 있다는 뜻이에요. 변호사 단어니까 당신은 알 거예요. 실제로는 끝났다는 뜻이고요.
 
 140. AISHA: Governor, what happens to your six hundred and forty delegates?
     아이샤: 주지사님, 640명의 대의원은 어떻게 되나요?
 
-141. TORRES: Under our rules, when I suspend, I can release them, because they're not mine anymore, they're people. Most of them will follow me, but some won't, because some of them really like Ray.
-    토레스: 우리 규칙상 중단하면 그들을 풀어 줄 수 있어요. 더는 내 것이 아니라 사람들이니까요. 대부분은 날 따르겠지만, 레이를 정말 좋아하는 사람들은 안 그럴 거예요.
+141. TORRES: Under our rules, when I suspend, I can release them. They aren't my property; they're people. Most of them will follow me, but some won't, because some of them really like Ray.
+    토레스: 우리 규칙상 중단하면 그들을 풀어 줄 수 있어요. 내 소유물이 아니라 사람들이니까요. 대부분은 날 따르겠지만, 레이를 정말 좋아하는 사람들은 안 그럴 거예요.
 
 142. DEV: If most of them come to us and we keep winning in May and June, we get to 1,981 before the convention, with no second ballot and no lunch.
     데브: 그 사람들 대부분이 우리한테 오고 5월, 6월에 계속 이기면, 2차 투표도 점심도 없이 전당대회 전에 1,981에 가요.
@@ -449,8 +449,8 @@
 145. DAN: I honestly don't know what to say to that, Isabel.
     댄: 솔직히 뭐라고 해야 할지 모르겠어요, 이사벨.
 
-146. TORRES: Say thank you, and then go win June. And Dan, don't call me in the summer unless you mean it, because you know what I'm talking about.
-    토레스: 고맙다고 하고, 6월을 이겨요. 그리고 댄, 진심 아니면 여름에 전화하지 마요. 무슨 얘긴지 알죠.
+146. TORRES: Say thank you, and then go win June. And Dan, don't call me this summer unless you mean it. You know what I'm talking about.
+    토레스: 고맙다고 하고, 가서 6월을 이겨요. 그리고 댄, 진심 아니면 여름에 전화하지 마요. 무슨 얘긴지 알죠.
 
 147. DAN: Thank you, Isabel, and yes, I know what you're talking about.
     댄: 고마워요, 이사벨. 네, 무슨 얘긴지 알아요.
