@@ -17,7 +17,7 @@
 001. AISHA: It's Wednesday, July sixth, eight a.m., and I have three things for you, sir: one good, one bad, and one about Marty.
     아이샤: 7월 6일 수요일 아침 8시예요. 세 가지 있어요, 대통령님. 좋은 거 하나, 나쁜 거 하나, 마티 거 하나요.
 
-002. DAN: Give me the good one first, because I've had a long weekend.
+002. DAN: Give me the good one first. I've had a long weekend.
     댄: 좋은 것부터 줘요. 주말이 길었거든요.
 
 003. JUNE: Okay, so here's the good one. Bev Toomey sent a photo from June tenth at two-thirty p.m., the last shift at Hollin, with nineteen hundred people walking out the gate together.
@@ -29,10 +29,10 @@
 005. JUNE: Kayla Brooks read it out loud at the gate. Bev says nobody clapped, and she says that's how you know they listened.
     준: 케일라 브룩스가 정문에서 소리 내 읽었대요. 아무도 박수를 안 쳤대요. 베브 말로는 그게 다들 들었다는 증거래요.
 
-006. AISHA: And Gene Mott got a job last Monday, so guess where.
+006. AISHA: And Gene Mott got a job last Monday. Guess where.
     아이샤: 그리고 진 모트가 지난 월요일에 일자리를 구했어요. 어딘지 맞혀 보세요.
 
-007. DAN: Don't make me guess, Aisha, and just tell me where.
+007. DAN: Don't make me guess, Aisha. Just tell me where.
     댄: 맞히게 하지 말고 그냥 말해 줘요, 아이샤. 어디예요?
 
 008. AISHA: It's Brandt Hardware on Main Street in Mansfield, at nineteen dollars an hour. The wage insurance pays him half the difference, and he's the first person in Ohio to get the check.
@@ -45,7 +45,7 @@
     준: 진이 메시지를 보냈어요. "대통령님께 브랜트는 모른다고 전해 주세요. 제발 말하지 마시고요."
 
 011. DAN: Tell Gene my lips are sealed. What's the bad one?
-    댄: 진한테 내 입은 꼭 다물었다고 전해요. 나쁜 건 뭐예요?
+    댄: 진한테 입 꾹 다물고 있겠다고 전해요. 나쁜 건 뭐예요?
 
 012. BEN: It's the House, sir. The Senate passed the bill sixty-four to thirty-six on June twenty-ninth, with Leila's cap, the judges, Chuy's part, and Rourke's line about bidding, all of it.
     벤: 하원이에요, 대통령님. 상원은 6월 29일에 64 대 36으로 통과시켰어요. 레일라의 상한선, 판사, 추이 부분, 루크의 입찰 문구까지 전부 들어간 채로요.
@@ -62,7 +62,7 @@
 016. BEN: A markup is when a committee goes through a bill line by line and changes it. In the old days they marked it up with a pen, and now they do it with lawyers.
     벤: 축조 심사는 위원회가 법안을 한 줄씩 보면서 고치는 거예요. 옛날엔 펜으로 표시했고, 요즘은 변호사들이 하죠.
 
-017. DAN: And what are they going to mark, if Mabry's people have their way?
+017. DAN: And what are they going to change, if Mabry's people get their way?
     댄: 마브리 쪽 뜻대로 되면 뭘 고칠 건데요?
 
 018. BEN: Their version takes out the cap on detention beds and the line saying new beds must be run by the government. Mabry's chairman wrote it, and Mabry hasn't said a word.
@@ -77,7 +77,7 @@
 021. BEN: She knew before I did, sir, and she's in her office. She said she won't do anything until the House votes, because she's "a patient person with a dated letter."
     벤: 저보다 먼저 알았어요, 대통령님. 지금 자기 사무실에 있어요. 하원 표결 전까진 아무것도 안 하겠대요. "날짜 적힌 편지를 가진 참을성 있는 사람"이라나요.
 
-022. DAN: If the House passes one version and the Senate passed another, what happens next?
+022. DAN: If the House passes one version and the Senate has passed another, what happens next?
     댄: 하원이 한 버전을 통과시키고 상원이 다른 버전을 통과시켰으면 다음엔 어떻게 돼요?
 
 023. BEN: Then there's a conference committee, sir, where a few members from each side sit in a room and write one bill both houses can pass. It's where bills go to be born again, or to die quietly.
@@ -89,14 +89,14 @@
 025. AISHA: The third thing is Simon, sir, who's been waiting outside because he doesn't like to interrupt.
     아이샤: 세 번째는 사이먼이에요, 대통령님. 밖에서 기다리고 있어요. 끼어드는 걸 싫어해서요.
 
-026. ACHTERBERG: Mr. President, Mr. Goldstein's lawyer called at seven to say he's formally resigning today, which is not stepping back but resigning. I've read the letter, which is short and not about the case.
+026. ACHTERBERG: Mr. President, Mr. Goldstein's lawyer called at seven to say he's formally resigning today. This isn't stepping back; it's resigning. I've read the letter. It's short, and it's not about the case.
     악터버그: 대통령님, 골드스타인 씨 변호사가 7시에 전화했어요. 오늘 공식적으로 사직한답니다. 물러나는 게 아니라 사직이요. 편지를 읽어 봤는데 짧고, 사건 얘기는 없어요.
 
 027. DAN: Read it to me, Simon.
     댄: 읽어 줘요, 사이먼.
 
 028. ACHTERBERG: "Mr. President, I resign as senior adviser, effective today. Thank you for the badge. Martin Goldstein." Ms. Rabinowitz wanted only two sentences, but he fought for the badge.
-    악터버그: "대통령님, 오늘부로 선임 고문직을 사직합니다. 출입증 고마웠습니다. 마틴 골드스타인." 래비노위츠 씨는 두 문장만 원했는데, 그분이 출입증 문장을 넣겠다고 싸웠대요.
+    악터버그: "대통령님, 오늘부로 선임 고문직을 사직합니다. 출입증 고마웠습니다. 마틴 골드스타인." 라비노위츠 씨는 두 문장만 원했는데, 그분이 출입증 문장을 넣겠다고 싸웠대요.
 
 029. DAN: Of course he did. Can I see him before he goes?
     댄: 당연히 그랬겠죠. 떠나기 전에 만날 수 있어요?
@@ -104,32 +104,32 @@
 030. ACHTERBERG: He asked the same thing. He wants to clean out his office in Room two-seventy-four of the Eisenhower building tomorrow, and he asked if you would come.
     악터버그: 그분도 같은 걸 물었어요. 내일 아이젠하워 빌딩 274호 사무실을 비우고 싶대요. 대통령님이 와 주실 수 있냐고 하셨어요.
 
-031. DAN: I'll come, Simon, so what are the rules this time?
+031. DAN: I'll come, Simon. What are the rules this time?
     댄: 갈게요, 사이먼. 이번엔 규칙이 뭐예요?
 
 032. ACHTERBERG: Both lawyers will be in the room, Ms. Rabinowitz and me, and there will be no facts. If either of us says "stop," you stop, even in the middle of a word.
-    악터버그: 저랑 래비노위츠 씨, 변호사 둘 다 방에 있을 거예요. 사실관계는 없고요. 둘 중 누구라도 "그만"이라고 하면 멈추세요. 단어 중간이라도요.
+    악터버그: 저랑 라비노위츠 씨, 변호사 둘 다 방에 있을 거예요. 사실관계는 없고요. 둘 중 누구라도 "그만"이라고 하면 멈추세요. 단어 중간이라도요.
 
 033. DAN: Even in the middle of a word? Marty has never stopped in the middle of a word in his life.
     댄: 단어 중간이라도요? 마티는 평생 단어 중간에 멈춰 본 적이 없어요.
 
 034. ACHTERBERG: Ms. Rabinowitz is aware of that, sir, so she's bringing a bell.
-    악터버그: 래비노위츠 씨도 알고 있어요, 대통령님. 그래서 종을 가져온대요.
+    악터버그: 라비노위츠 씨도 알고 있어요, 대통령님. 그래서 종을 가져온대요.
 
-035. MARTY: It's Thursday at two p.m., so come in, kid, and watch the boxes. In six months I collected two boxes, and in 1974 all I had was one coat.
-    마티: 목요일 오후 2시야. 들어와, 꼬마. 상자 조심해. 6개월 만에 상자가 두 개 생겼어. 1974년엔 외투 한 벌이 전부였는데.
+035. MARTY: It's Thursday, two o'clock, moving day. Come in, kid, and watch the boxes. In six months I collected two of them, and in 1974 all I had was one coat.
+    마티: 목요일 오후 2시, 이삿날이야. 들어와, 꼬마. 상자 조심해. 6개월 만에 상자가 두 개 생겼어. 1974년엔 외투 한 벌이 전부였는데.
 
 036. DAN: Marty, this office is even smaller than my closet upstairs.
     댄: 마티, 이 사무실 위층 내 옷장보다도 작네요.
 
-037. MARTY: It's the size of a deli booth, which is why I liked it. Nina and Simon, sit on the boxes, because they're strong.
+037. MARTY: It's the size of a deli booth, which is why I liked it. Nina, Simon, sit on the boxes. They're strong.
     마티: 델리 부스만 하지. 그래서 좋았어. 니나, 사이먼, 상자에 앉아. 튼튼해.
 
-038. RABINOWITZ: I'll stand, Marty, because I have a bell.
-    라비노위츠: 전 서 있을게요, 마티. 종이 있거든요.
+038. RABINOWITZ: I'll stand, Marty. I'm the one with the bell.
+    라비노위츠: 전 서 있을게요, 마티. 종 든 사람이 저니까요.
 
-039. MARTY: She actually brought a hotel desk bell, so ring it once so the President knows what it sounds like.
-    마티: 진짜로 호텔 데스크 종을 가져왔네. 대통령이 소리를 알게 한 번 쳐 봐.
+039. MARTY: She actually brought a hotel desk bell. Ring it once, Nina, so the President knows what it sounds like.
+    마티: 진짜로 호텔 데스크 종을 가져왔네. 니나, 대통령이 소리를 알게 한 번 쳐 봐.
 
 040. RABINOWITZ: Ding. That's the sound of you stopping.
     라비노위츠: 딩. 이게 멈추라는 소리예요.
@@ -137,7 +137,7 @@
 041. DAN: Understood. Marty, what's in the boxes?
     댄: 알겠어요. 마티, 상자엔 뭐가 들었어요?
 
-042. MARTY: Box one is paper, which Nina says goes to her office first. Box two is my junk, so do you want to see my junk?
+042. MARTY: Box one is paper, which Nina says goes to her office first. Box two is my junk. You want to see my junk?
     마티: 1번 상자는 서류야. 니나가 먼저 자기 사무실로 가져간대. 2번 상자는 내 잡동사니. 잡동사니 보고 싶어?
 
 043. DAN: I want to see your junk, Marty.
@@ -161,25 +161,25 @@
 049. RABINOWITZ: Ding.
     라비노위츠: 딩.
 
-050. MARTY: That's a feeling, Nina, not a fact, because I'm talking about feelings.
+050. MARTY: That's a feeling, Nina, not a fact. I'm talking about feelings.
     마티: 그건 감정이야, 니나. 사실이 아니라. 난 감정 얘기 하는 거야.
 
 051. RABINOWITZ: It was becoming a fact, Marty, and I could hear it coming.
     라비노위츠: 사실이 돼 가고 있었어요, 마티. 오는 소리가 들렸어요.
 
-052. ACHTERBERG: I agree with Ms. Rabinowitz, because it was about three words from a fact.
-    악터버그: 래비노위츠 씨 말에 동의합니다. 사실까지 세 단어쯤 남았었어요.
+052. ACHTERBERG: I agree with Ms. Rabinowitz. It was about three words away from a fact.
+    악터버그: 라비노위츠 씨 말에 동의합니다. 사실까지 세 단어쯤 남았었어요.
 
 053. MARTY: Two lawyers agreeing in my office is a first in history.
     마티: 내 사무실에서 변호사 둘이 동의하다니, 역사상 처음이네.
 
-054. DAN: Marty, take the button and keep it, because it's yours.
-    댄: 마티, 그 배지 가져가요. 당신 거잖아요.
+054. DAN: Marty, you should keep the button. It belongs to you.
+    댄: 마티, 그 배지는 가져가요. 당신 거잖아요.
 
 055. MARTY: No, it's yours now, so put it next to your certificate and Ruth's chair. When you win in November, look at it, and when you lose, look at it harder.
     마티: 아니, 이제 네 거야. 자격증이랑 루스 의자 옆에 둬. 11월에 이기면 그걸 봐. 지면 더 열심히 봐.
 
-056. DAN: Who said I'm running, Marty, when I haven't told anyone?
+056. DAN: Who said I'm running, Marty? I haven't told anyone.
     댄: 누가 나 출마한대요, 마티? 아무한테도 말 안 했는데.
 
 057. MARTY: Your mother did, through Gus, through all of Ditmars Boulevard. Kid, everybody in Astoria knows, and Gus has a sign in the back that just says "FOUR" in red.
@@ -194,7 +194,7 @@
 060. DAN: Marty, can I ask you something that's not about the case?
     댄: 마티, 사건 얘기 말고 하나 물어봐도 돼요?
 
-061. RABINOWITZ: Carefully, Mr. President, because my hand is on the bell.
+061. RABINOWITZ: Carefully, Mr. President. My hand is on the bell.
     라비노위츠: 조심하세요, 대통령님. 제 손이 종 위에 있어요.
 
 062. DAN: Why did you stay through everything for eleven years? You could have gone home after the House, after the Senate, or after 2036.
@@ -206,17 +206,17 @@
 064. DAN: You heard about the box, all the way out in Queens?
     댄: 퀸즈에서까지 그 상자 얘길 들었어요?
 
-065. MARTY: Everybody heard about the box. Ruth told me in a diner, "Marty, I found one, so don't ruin him." Then she died, so I had to stay to make sure I didn't ruin you.
+065. MARTY: Everybody heard about the box. Ruth told me in a diner, "Marty, I found one. Don't ruin him." Then she died, and I had to stay to make sure I didn't.
     마티: 그 상자 얘긴 다 들었어. 루스가 다이너에서 그러더라. "마티, 하나 찾았어. 망치지 마." 그러고 세상을 떠났지. 그래서 남아야 했어. 너를 망치지 않으려고.
 
 066. DAN: You didn't ruin me, Marty.
     댄: 날 망치지 않았어요, 마티.
 
-067. MARTY: Not yet, so ask me again when the lady from Chicago is done.
+067. MARTY: Not yet. Ask me again when the lady from Chicago is done.
     마티: 아직은. 시카고에서 온 그 여자가 끝나면 다시 물어봐.
 
-068. RABINOWITZ: Ding. That's close enough.
-    라비노위츠: 딩. 거기까지요.
+068. RABINOWITZ: Ding. That's close enough, Marty.
+    라비노위츠: 딩. 거기까지요, 마티.
 
 069. MARTY: Fine, Nina, you're a terrible audience. Kid, I've got one more thing to say, a line I've been saying since 1974, and I want to say it right once.
     마티: 좋아, 니나, 최악의 관객이야. 꼬마, 하나만 더 말할게. 1974년부터 해 온 대사야. 한 번은 제대로 말하고 싶어.
@@ -225,7 +225,7 @@
     댄: 해요, 마티.
 
 071. MARTY: In politics, there's no free lunch, kid. I paid for mine.
-    마티: 정치에 공짜 점심은 없어, 얘야. 난 내 점심값을 냈어.
+    마티: 정치에 공짜 점심은 없어, 꼬마. 난 내 점심값을 냈어.
 
 072. RABINOWITZ: Marty, that's—
     라비노위츠: 마티, 그건—
@@ -234,7 +234,7 @@
     마티: 비유야, 니나. 비유는 공짜야. 나머진 다 시간당 600달러고.
 
 074. ACHTERBERG: I'll allow the metaphor, Ms. Rabinowitz, if you will.
-    악터버그: 래비노위츠 씨가 허락하시면 저도 그 비유는 허락하겠습니다.
+    악터버그: 라비노위츠 씨가 허락하시면 저도 그 비유는 허락하겠습니다.
 
 075. RABINOWITZ: I'll allow it once, but don't explain it, Marty.
     라비노위츠: 한 번만 허락할게요. 설명은 하지 마세요, 마티.
@@ -245,13 +245,13 @@
 077. DAN: I know what it means, and I won't explain it either.
     댄: 무슨 뜻인지 알아요. 나도 설명 안 할게요.
 
-078. MARTY: Good, then we understand each other. Pick up box two, because box one goes with Nina, and I'm not carrying anything at eighty-two.
+078. MARTY: Good, then we understand each other. Pick up box two. Box one goes with Nina, and at eighty-two I don't carry anything.
     마티: 좋아, 그럼 서로 통한 거야. 2번 상자 들어. 1번은 니나가 가져가. 난 여든둘이라 아무것도 안 들어.
 
 079. WHITFIELD: It's three-thirty on West Executive Avenue, sir, and the car is ready to take Mr. Goldstein to Union Station for the four-ten train to New York.
     휘트필드: 웨스트 이그제큐티브 애비뉴, 3시 반입니다, 대통령님. 골드스타인 씨를 유니언역까지 모실 차가 준비됐습니다. 4시 10분 뉴욕행 기차예요.
 
-080. MARTY: I don't want the car, Dana, because I'll walk to the gate and get a cab on Pennsylvania Avenue like a normal person.
+080. MARTY: I don't want the car, Dana. I'll walk to the gate and get a cab on Pennsylvania Avenue like a normal person.
     마티: 차 필요 없어, 데이나. 정문까지 걸어가서 펜실베이니아 애비뉴에서 택시 잡을게. 보통 사람처럼.
 
 081. WHITFIELD: Sir, there are about forty reporters at the gate, and they know you're leaving.
@@ -275,29 +275,29 @@
 087. DAN: Then I'll have a bad idea, and I won't say anything at the gate, not one word. I promise.
     댄: 그럼 나쁜 생각 좀 할게요. 정문에선 아무 말도 안 할게요. 한마디도요. 약속해요.
 
-088. MARTY: He won't say anything, Simon, because he'll just carry my junk, which is a fact I'll allow.
+088. MARTY: He won't say anything, Simon. He'll just carry my junk, and that's one fact I'll allow.
     마티: 아무 말 안 할 거야, 사이먼. 내 잡동사니만 들 거야. 그건 내가 허락하는 사실이고.
 
 089. JUNE: Sir, wait. If you're doing this, carry the box with both hands, and don't wave, smile, or look at the cameras. Just walk.
     준: 대통령님, 잠깐만요. 하실 거면 상자를 두 손으로 드세요. 손 흔들지 말고, 웃지 말고, 카메라 보지 마세요. 그냥 걸으세요.
 
-090. DAN: I can just walk, June, because I walked to the Capitol.
+090. DAN: I can just walk, June. I walked all the way to the Capitol, remember?
     댄: 그냥 걷는 건 할 수 있어요, 준. 의사당까지도 걸었잖아요.
 
 091. MARTY: You walked to the Capitol at midnight with two hundred people, but this is a hundred yards with a box, so don't make it a parade.
     마티: 넌 자정에 200명이랑 의사당까지 걸었지. 이건 상자 들고 100야드야. 퍼레이드로 만들지 마.
 
-092. REPORTER: Mr. Goldstein! Mr. Goldstein! Is this a resignation?
-    기자: 골드스타인 씨! 골드스타인 씨! 사임입니까?
+092. REPORTER: Mr. Goldstein, is this a resignation?
+    기자: 골드스타인 씨, 사임입니까?
 
-093. MARTY: It's a retirement, because I'm eighty-two. Look it up.
+093. MARTY: It's a retirement, since I'm eighty-two. Look it up.
     마티: 은퇴야. 나 여든둘이야. 찾아봐.
 
 094. REPORTER: Mr. President! Do you still trust Marty Goldstein?
     기자: 대통령님! 아직도 마티 골드스타인을 신뢰하십니까?
 
-095. MARTY: He's not talking, because he promised, and he's carrying my junk. Ask the junk.
-    마티: 이 사람 말 안 해. 약속했거든. 내 잡동사니 들고 있잖아. 잡동사니한테 물어봐.
+095. MARTY: He promised not to talk, and he's carrying my junk. Go ask the junk.
+    마티: 이 사람 말 안 하기로 약속했어. 내 잡동사니 들고 있잖아. 잡동사니한테 물어봐.
 
 096. REPORTER: Mr. Goldstein, did you call Congress for Corrado?
     기자: 골드스타인 씨, 코라도를 위해 의회에 전화했습니까?
@@ -305,14 +305,14 @@
 097. MARTY: My lawyer says I'm not allowed to talk about facts, so I can only talk about sandwiches. The sandwiches in there are terrible, and that's on the record.
     마티: 내 변호사가 사실관계는 말하면 안 된대. 샌드위치 얘기만 할 수 있어. 저 안 샌드위치는 끔찍해. 그건 공식 발언이야.
 
-098. WHITFIELD: Here's the gate, sir, and the cab is here, because I called it and checked the driver.
-    휘트필드: 정문입니다, 선생님. 택시 왔습니다. 제가 불렀고 기사 신원도 확인했습니다.
+098. WHITFIELD: Here's the gate, sir. The cab is waiting; I called it myself and checked the driver.
+    휘트필드: 정문입니다, 선생님. 택시 왔습니다. 제가 직접 불렀고 기사 신원도 확인했습니다.
 
 099. MARTY: Dana, you called me a cab. For three years you never smiled at me, and now you call me a cab.
     마티: 데이나, 나한테 택시를 불러 줬네. 3년 동안 한 번도 안 웃더니 이제 택시를 불러 주네.
 
-100. WHITFIELD: I'm not smiling now, Mr. Goldstein, because I'm adjusting my earpiece.
-    휘트필드: 지금도 웃는 거 아닙니다, 골드스타인 씨. 이어피스를 조정하는 겁니다.
+100. WHITFIELD: I'm not smiling, Mr. Goldstein. I'm adjusting my earpiece.
+    휘트필드: 웃는 거 아닙니다, 골드스타인 씨. 이어피스를 조정하는 겁니다.
 
 101. MARTY: She's smiling. Kid, put the box in the trunk. Okay, here's the part where I'm supposed to say something wise.
     마티: 웃고 있네. 꼬마, 상자 트렁크에 넣어. 좋아, 이제 내가 뭔가 현명한 말을 해야 하는 부분이지.
@@ -326,13 +326,13 @@
 104. DAN: Hold my own coat.
     댄: 내 외투는 내가 든다.
 
-105. MARTY: Nobody should hold your coat anymore, kid. Go back inside, because they're taking pictures of your face, and your face is doing something.
+105. MARTY: Nobody should hold your coat anymore, kid. Go back inside. They're taking pictures of your face, and your face is doing something.
     마티: 이제 아무도 네 외투를 들면 안 돼, 꼬마. 들어가. 네 얼굴 찍고 있어. 얼굴이 뭔가 하고 있다고.
 
 106. DAN: I promised I wouldn't say anything.
     댄: 아무 말 안 하기로 약속했어요.
 
-107. MARTY: You didn't say anything, but your face did. Faces aren't facts, so ask Nina.
+107. MARTY: You didn't say anything, but your face did. Faces aren't facts, and you can ask Nina.
     마티: 넌 안 했어. 네 얼굴이 했지. 얼굴은 사실관계가 아니야. 니나한테 물어봐.
 
 108. RABINOWITZ: Faces aren't facts, Mr. President. Goodbye, and thank you for carrying the box.
@@ -350,13 +350,13 @@
 112. ELENA: Some people are angry, some are crying, and most are both. Your phone is ringing, and it's Zoe.
     엘레나: 화난 사람도 있고 우는 사람도 있어. 대부분은 둘 다고. 전화 왔다. 조이야.
 
-113. ZOE: Dad, I saw it in the break room at work, along with everybody else, because my boss turned the TV up.
-    조이: 아빠, 봤어. 회사 휴게실에서 다들 봤어. 상사가 텔레비전 소리를 키웠거든.
+113. ZOE: Dad, I saw it in the break room at work. My boss turned the TV up so everybody could watch.
+    조이: 아빠, 봤어. 회사 휴게실에서. 상사가 다들 보라고 텔레비전 소리를 키웠어.
 
 114. DAN: Zoe, how are you, and how's the Bronx this summer?
     댄: 조이, 잘 지내? 이번 여름 브롱크스는 어때?
 
-115. ZOE: It's hot, because the office air conditioner is a concept, which Eli says it's been since 2031. Dad, are you okay?
+115. ZOE: It's hot. The office air conditioner is a concept, and Eli says it's been one since 2031. Dad, are you okay?
     조이: 더워. 사무실 에어컨은 개념이야. 일라이 말로는 2031년부터 개념이었대. 아빠, 괜찮아?
 
 116. DAN: I carried a box that was light, but it was the heaviest thing I've carried in this job.
@@ -365,8 +365,8 @@
 117. ZOE: Dad, can I say something as a lawyer and not as your daughter, just for one minute?
     조이: 아빠, 딸 말고 변호사로서 한마디 해도 돼? 1분만.
 
-118. DAN: You have one minute, so go.
-    댄: 1분이야. 해.
+118. DAN: You've got one minute starting now.
+    댄: 지금부터 1분이야.
 
 119. ZOE: Marty is presumed innocent right now, tonight, until somebody proves otherwise, and that's not a feeling but the law. You walking him to the gate didn't say he's innocent. It said he's a person.
     조이: 마티는 지금, 오늘 밤, 누가 반대로 증명하기 전까진 무죄로 추정돼. 그건 감정이 아니라 법이야. 아빠가 정문까지 데려다준 건 그 사람이 무죄라는 뜻이 아니었어. 사람이라는 뜻이었지.
@@ -374,13 +374,13 @@
 120. DAN: Presumed innocent. You sound just like Ruth.
     댄: 무죄 추정이라. 꼭 루스 같네.
 
-121. ZOE: I sound like a public defender, because every day I stand next to people the whole world has already decided about. Everybody gets a lawyer, Dad, which Howard Whitmore said to you in 2026. You told me.
-    조이: 난 국선변호사 같은 거야. 매일 온 세상이 이미 판단해 버린 사람들 옆에 서니까. 누구에게나 변호사는 있어, 아빠. 2026년에 하워드 휘트모어가 아빠한테 한 말이잖아. 아빠가 말해 줬어.
+121. ZOE: I sound like a public defender, because every day I stand next to people the whole world has already decided about. Everybody gets a lawyer, Dad. Howard Whitmore said that to you in 2026, and you told me.
+    조이: 국선변호사라서 그래. 매일 온 세상이 이미 판단해 버린 사람들 옆에 서니까. 누구에게나 변호사는 있어, 아빠. 2026년에 하워드 휘트모어가 아빠한테 한 말이잖아. 아빠가 말해 줬어.
 
 122. DAN: I hated that sentence in 2026, when he said it to me.
     댄: 2026년에 그 사람이 그 말 했을 때 난 그 문장이 싫었어.
 
-123. ZOE: I know, because you told me that too. I love that sentence, and it's why I go to work.
+123. ZOE: I know. You told me that too. I love that sentence, and it's why I go to work.
     조이: 알아. 그것도 말해 줬잖아. 난 그 문장이 좋아. 그래서 출근하는 거야.
 
 124. ELENA: That's a minute, and I have to say she used it well.
@@ -395,7 +395,7 @@
 127. ZOE: Maybe, although most cases settle. But Dad, if it goes to trial, you can't come, so promise me now.
     조이: 그럴지도. 대부분은 합의로 끝나지만. 그런데 아빠, 재판까지 가면 오면 안 돼. 지금 약속해.
 
-128. DAN: Why can't I come, when I'm your father?
+128. DAN: Why can't I come? I'm your father.
     댄: 왜 못 가? 난 네 아빠잖아.
 
 129. ZOE: Because you're the President. If you walk into a courtroom in the Bronx, twenty agents walk in with you, and the jury looks at you instead of my client. He deserves to be looked at.
@@ -410,16 +410,16 @@
 132. DAN: I don't remember that.
     댄: 기억 안 나는데.
 
-133. ZOE: You were complaining about a judge, but it counts, so promise.
+133. ZOE: You were complaining about a judge, but it still counts. Promise.
     조이: 판사 욕하는 중이었어. 그래도 그건 쳐줘. 약속해.
 
 134. DAN: I promise, Zoe, that I won't come. I'll be somewhere else, wishing I was there.
     댄: 약속할게, 조이. 안 갈게. 다른 데서 거기 있고 싶어 하고 있을게.
 
-135. ZOE: That's the right answer, Dad, finally. It's not "That's not an answer," because that's an answer.
-    조이: 그게 맞는 대답이야, 아빠. 드디어. "그건 대답이 아니잖아"가 아니야. 그건 대답이야.
+135. ZOE: That's the right answer, Dad, finally. This time I can't say "That's not an answer," because it is one.
+    조이: 그게 맞는 대답이야, 아빠. 드디어. 이번엔 "그건 대답이 아니잖아"라고 못 하겠네. 대답이니까.
 
-136. ELENA: Zoe, drink water and eat something, because the air conditioner isn't coming back.
+136. ELENA: Zoe, drink water and eat something. That air conditioner isn't coming back.
     엘레나: 조이, 물 마시고 뭐 좀 먹어. 에어컨은 안 돌아올 거야.
 
 137. ZOE: Eli brought a fan from 2031, which is also a concept. Love you, bye.
@@ -431,11 +431,11 @@
 139. ELENA: She already is, because she just told the President of the United States where he can't sit, and he said yes.
     엘레나: 이미 잘해. 방금 미국 대통령한테 어디 앉으면 안 되는지 말했는데 대통령이 알겠다고 했잖아.
 
-140. DAN: Elena, Marty told me to hold my own coat, so what did he mean?
+140. DAN: Elena, Marty told me to hold my own coat. What did he mean?
     댄: 엘레나, 마티가 내 외투는 내가 들라던데, 무슨 뜻이었을까?
 
 141. ELENA: You know what he meant. You're running in November without the man who held your coat for eleven years, so you have to carry it yourself now.
-    엘레나: 무슨 뜻인지 알잖아. 11년 동안 네 외투를 들어 준 사람 없이 11월 선거에 나가는 거야. 이제 네가 직접 들어야 해.
+    엘레나: 무슨 뜻인지 알잖아. 11년 동안 당신 외투를 들어 준 사람 없이 11월 선거에 나가는 거야. 이제 당신이 직접 들어야 해.
 
 142. DAN: It's July and ninety degrees, so I don't even have a coat.
     댄: 7월이고 90도야. 외투도 없어.
@@ -443,10 +443,10 @@
 143. ELENA: You will in November, because your mother will make sure.
     엘레나: 11월엔 생길 거야. 어머님이 챙기실 테니까.
 
-144. DAN: My phone is going again, with a text from a number I don't know.
+144. DAN: My phone's going again. It's a text from a number I don't know.
     댄: 또 전화가 왔어. 모르는 번호에서 문자가.
 
-145. ELENA: Don't open texts from numbers you don't know, because Sam says so.
+145. ELENA: Sam says never open texts from numbers you don't know.
     엘레나: 모르는 번호 문자는 열지 마. 샘이 그랬어.
 
 146. DAN: It's a photo of booth three, with a half-eaten pastrami sandwich and a coffee mug that says "World's Okayest Customer," and no words at all.
@@ -461,7 +461,7 @@
 149. ELENA: Then that's a text from your mother, and it says, "He's home."
     엘레나: 그럼 그게 어머님 문자야. "집에 왔어"라고 써 있는 거지.
 
-150. DAN: Let me say it plain. Marty left the White House today with two boxes and a metaphor, and I carried his junk to the gate without saying a word. He's home, and he's presumed innocent, so now I hold my own coat.
+150. DAN: Let me say it plain. Marty left the White House today with two boxes and a metaphor, and I carried his junk to the gate without saying a word. He's home, and he's presumed innocent. Now I hold my own coat.
     댄: 쉽게 말할게요. 마티는 오늘 상자 두 개와 비유 하나를 들고 백악관을 떠났고, 저는 한마디 없이 그 잡동사니를 정문까지 들어 줬어요. 그는 집에 갔고, 무죄로 추정돼요. 이제 제 외투는 제가 듭니다.
 
 ---
