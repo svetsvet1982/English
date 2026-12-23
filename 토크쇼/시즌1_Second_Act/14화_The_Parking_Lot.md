@@ -312,11 +312,11 @@
 098. NINA: Mark's still in the booth. He hasn't touched his crackers. He wants to know about May.
     니나: 마크가 아직 조정실에 있어요. 크래커에 손도 안 댔고요. 오월은 어떻게 할 거냐는데요.
 
-099. GRACE: Tell him no flowers and no old clips. One ordinary show. And ask whether he has Ben's new number.
-    그레이스: 꽃도, 옛날 영상도 필요 없다고 해. 평소 같은 방송 한 번이면 돼. 그리고 벤의 새 번호 있냐고 물어봐.
+099. GRACE: Tell him no flowers and no old clips. One ordinary show. And tell him I'm going to ask Ben to run it.
+    그레이스: 꽃도, 옛날 영상도 필요 없다고 해. 평소 같은 방송 한 번이면 돼. 그리고 그 방송 진행은 벤한테 부탁할 거라고 전해.
 
-100. NINA: Ben? What do you want Ben for?
-    니나: 벤이요? 벤은 왜요?
+100. NINA: Ben's running it? Then where exactly are you planning to sit?
+    니나: 벤이 진행한다고요? 그럼 선배는 대체 어디에 앉으시려고요?
 
 ---
 
