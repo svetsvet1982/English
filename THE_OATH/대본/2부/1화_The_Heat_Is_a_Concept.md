@@ -7,7 +7,7 @@
 > - 배경: 그랜드 콩코스 애버내시 센터 계단과 3층 사무실(오전 8시 40분) → 루스의 사무실, 첫 회의(오전 10시) → 포리스트 힐스 자택 부엌(저녁 7시) → 같은 집 현관, 엘레나의 야간 출근(밤 10시 50분). 2027년 1월 4일 월요일, 한겨울.
 > - 등장인물: Dan, Marisol, Aisha, Mr. Fekete(2층 아코디언 수리공, 새 단역), Ruth, Elena, Zoe, Sam
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "The heat is a concept.", "caseload", "intake", "conflict check", "ethical wall", "pro bono", "tuition", "pick up extra shifts", "habeas corpus", "Let me say it plain."
+> - 이번 화의 핵심 표현: "The heat is a concept.", "caseload", "intake", "conflict check", "ethical wall", "rent-stabilized", "tuition", "pick up extra shifts", "habeas corpus", "Let me say it plain."
 > - 복선/연결: 변호사 자격증 액자가 브롱크스 사무실 창가 벽에 걸림(→5부·11부) · 루스의 다섯 가지 규칙(→2부 전체, 3부 17화 "도구") · Castellan 합의 파일은 잠긴 캐비닛, 댄은 차단벽 밖(→6부 3화 이해충돌) · 할로 법률 면회 1월 28일 신청(→2부 9화) · 글래디스 무어의 월턴 애비뉴 건물 파일(→2부 5화) · 조이가 10월 특목고 시험(SHSAT)을 보겠다고 함 · 엘레나의 야간 근무 추가(→2부 14화) · 아마라 디알로의 전화(→2부 2화)
 
 ---
@@ -20,11 +20,11 @@
 002. DAN: "Out of order. Like everything else." I have to say, that's the most honest sign I've seen in this whole city.
     댄: "고장. 다른 모든 것처럼." 솔직히, 이 도시에서 본 안내문 중에 제일 정직하네요.
 
-003. MARISOL: We're an honest office, and you're early, because Ruth told me you'd be here at nine.
-    마리솔: 여긴 정직한 사무실이에요. 그리고 일찍 오셨네요. 루스는 아홉 시에 오신다고 했거든요.
+003. MARISOL: We're an honest office. You're early, though. Ruth told me you'd be here at nine.
+    마리솔: 여긴 정직한 사무실이에요. 근데 일찍 오셨네요. 루스는 아홉 시에 오신다고 했거든요.
 
-004. DAN: I took the D train because I didn't know how long it would take from Queens. Is the heat on?
-    댄: 퀸즈에서 얼마나 걸릴지 몰라서 D선을 탔어요. 난방 들어와요?
+004. DAN: I left early because I didn't know how long the D train would take from Queens. Is the heat on?
+    댄: 퀸즈에서 D선으로 얼마나 걸릴지 몰라서 일찍 나왔어요. 난방 들어와요?
 
 005. MARISOL: The heat is a concept.
     마리솔: 난방은 개념일 뿐이에요.
@@ -35,7 +35,7 @@
 007. MARISOL: It's a very stable concept. The super came on Saturday, hit the boiler with a wrench, and said, "Monday, maybe," and since it's Monday, I'd say maybe.
     마리솔: 아주 안정적인 개념이죠. 관리인이 토요일에 와서 렌치로 보일러를 치더니 "월요일, 아마도." 하더라고요. 오늘이 월요일이니까, 아마도요.
 
-008. DAN: I brought a sweater, because Ruth warned me that the third floor is colder than the street.
+008. DAN: I brought a sweater. Ruth warned me that the third floor is colder than the street.
     댄: 스웨터 가져왔어요. 루스가 3층이 길거리보다 춥다고 경고했거든요.
 
 009. MARISOL: One sweater? That's cute, Mr. Reardon. And what's in the box you're carrying like a baby?
@@ -53,8 +53,8 @@
 013. MARISOL: I like him already. Your desk is by the window, but be careful, because if you open the window, it won't close again.
     마리솔: 벌써 그분이 좋네요. 자리는 창가예요. 근데 조심하세요, 창문을 열면 다시 안 닫혀요.
 
-014. DAN: So it's a window with opinions, which is fine, because I've worked with partners like that for fifteen years.
-    댄: 그러니까 자기 주장이 있는 창문이네요. 괜찮아요, 그런 파트너들이랑 15년을 일했거든요.
+014. DAN: So it's a window with opinions. That's fine with me. I've worked with partners like that for fifteen years.
+    댄: 그러니까 자기 주장이 있는 창문이네요. 전 괜찮아요. 그런 파트너들이랑 15년을 일했거든요.
 
 015. MARISOL: Everything in this building has opinions, and the radiator has the loudest ones, especially at night.
     마리솔: 이 건물은 모든 게 자기 주장이 있어요. 라디에이터가 제일 시끄럽고요, 특히 밤에.
@@ -65,8 +65,8 @@
 017. DAN: You're not late. Marisol, this is Aisha Bellamy, and you should know right away that she writes everything down.
     댄: 안 늦었어요. 마리솔, 이쪽은 아이샤 벨라미예요. 미리 말해 두는데, 이 사람은 뭐든 다 받아 적어요.
 
-018. MARISOL: Ruth told me about you, because you're the one who found the document that ended a very big case, so welcome.
-    마리솔: 루스한테 얘기 들었어요. 아주 큰 사건을 끝낸 문서를 찾아낸 분이죠. 환영해요.
+018. MARISOL: Ruth told me about you. You're the one who found the document that ended a very big case, right? Welcome aboard.
+    마리솔: 루스한테 얘기 들었어요. 아주 큰 사건을 끝낸 문서를 찾아낸 분이죠? 잘 오셨어요.
 
 019. AISHA: Thank you. Is that desk by the copier mine, and is it a good desk or a bad desk?
     아이샤: 고마워요. 복사기 옆 저 책상이 제 자리예요? 좋은 자리예요, 나쁜 자리예요?
@@ -74,53 +74,53 @@
 020. MARISOL: The copier gets warm, so in January it's the best desk here, but in July, I'm sorry, you're going to cook.
     마리솔: 복사기가 따뜻해져서 1월엔 여기서 제일 좋은 자리예요. 근데 7월엔, 미안하지만, 익으실 거예요.
 
-021. AISHA: My mother sent me with a hat, because she said, "The Bronx in January is not a fashion show."
-    아이샤: 엄마가 모자를 챙겨 주셨어요. "1월의 브롱크스는 패션쇼가 아니야."라면서요.
+021. AISHA: My mother made me bring a hat. She said, "The Bronx in January is not a fashion show."
+    아이샤: 엄마가 모자를 챙겨 가라고 하셨어요. "1월의 브롱크스는 패션쇼가 아니야."라면서요.
 
 022. DAN: Your mother and my mother should meet. They'd run the city in a week.
-    댄: 너희 어머니랑 우리 엄마랑 만나야 돼. 일주일이면 이 도시를 접수하실 거야.
+    댄: 아이샤 어머니랑 우리 엄마랑 만나셔야겠어요. 일주일이면 이 도시를 접수하실 거예요.
 
 023. DAN: Marisol, do you have a hammer? I want to get this up on the wall before Ruth gets here.
     댄: 마리솔, 망치 있어요? 루스 오기 전에 이걸 벽에 걸고 싶어서요.
 
-024. MARISOL: We have a butter knife, because Ruth fixes everything with a butter knife, but for a real hammer you have to ask Mr. Fekete on the second floor.
+024. MARISOL: We have a butter knife. Ruth fixes everything with a butter knife. For a real hammer, you have to ask Mr. Fekete on the second floor.
     마리솔: 버터나이프는 있어요. 루스는 뭐든 버터나이프로 고치거든요. 진짜 망치는 2층 페케테 씨한테 빌려야 해요.
 
 025. DAN: The accordion man?
     댄: 아코디언 아저씨요?
 
-026. FEKETE: You need a hammer? I heard you through the floor, and I have a small one that I use for accordions, which is very gentle.
-    페케테: 망치 필요해요? 바닥 너머로 들었어요. 아코디언 고칠 때 쓰는 작은 게 있는데, 아주 순해요.
+026. FEKETE: You need a hammer? I heard you through the floor. I have a small one that I use for accordions, and it's very gentle.
+    페케테: 망치 필요해요? 바닥 너머로 다 들렸어요. 아코디언 고칠 때 쓰는 작은 게 있는데, 아주 순해요.
 
 027. DAN: A gentle hammer is perfect, thank you. I'm Dan, and I'm the new lawyer upstairs.
     댄: 순한 망치면 딱이에요, 고마워요. 전 댄이고, 위층에 새로 온 변호사예요.
 
-028. FEKETE: I know, you're the Park Avenue lawyer, and the dentist down the hall thinks you're hiding from the police.
-    페케테: 알아요, 파크 애비뉴 변호사죠. 복도 끝 치과 의사는 당신이 경찰을 피해 숨어 있다고 생각해요.
+028. FEKETE: I know, you're the Park Avenue lawyer. The dentist down the hall thinks you're hiding from the police.
+    페케테: 알아요, 파크 애비뉴 변호사죠. 복도 끝 치과 의사는 변호사님이 경찰을 피해 숨어 있는 줄 알아요.
 
 029. DAN: Why does everyone in this building think I was arrested? I just changed jobs.
     댄: 왜 이 건물 사람들은 다 제가 체포됐다고 생각하죠? 그냥 직장을 옮긴 건데요.
 
 030. FEKETE: Because nobody comes from Park Avenue to the Grand Concourse for a happy reason. What is it? A picture of your wife?
-    페케테: 파크 애비뉴에서 그랜드 콩코스로 오는 사람이 좋은 이유로 오는 법은 없으니까. 그게 뭐요? 아내 사진?
+    페케테: 파크 애비뉴에서 그랜드 콩코스로 좋은 일 때문에 오는 사람은 없으니까요. 그게 뭐예요? 아내 사진?
 
 031. DAN: It's my law license. I want it by the window, where I can see it.
     댄: 제 변호사 자격증이에요. 제 눈에 보이게 창가에 걸고 싶어서요.
 
-032. FEKETE: Hold it straight, a little to the left, because if you hang a thing crooked, you look at it crooked every day. There, now that is straight.
+032. FEKETE: Hold it straight, a little to the left. If you hang a thing crooked, you look at it crooked every day. There, now it's straight.
     페케테: 똑바로 들어요, 왼쪽으로 조금. 삐뚤게 걸면 매일 삐뚤게 보게 되거든요. 됐다, 이제 똑바르네요.
 
-033. AISHA: It looks good there, Dan, as if it has always belonged in this room.
+033. AISHA: It looks good there, Dan, like it's always belonged in this room.
     아이샤: 거기 잘 어울려요, 댄. 원래부터 이 방에 있던 것처럼요.
 
 034. DAN: On Park Avenue it had a view of the whole city, and here it looks out on a laundromat and a bus stop.
     댄: 파크 애비뉴에선 도시 전체가 내려다보였는데, 여기선 빨래방이랑 버스 정류장이 보이네요.
 
-035. FEKETE: The bus stop is better, because on a bus you see real people. Keep the hammer until Friday, and welcome to the building, Counselor.
-    페케테: 버스 정류장이 더 나아요. 버스에선 진짜 사람들을 보거든요. 망치는 금요일까지 갖고 계세요. 건물에 온 걸 환영해요, 변호사님.
+035. FEKETE: The bus stop is better. On a bus, you see real people. Keep the hammer until Friday, and welcome to the building, Counselor.
+    페케테: 버스 정류장이 더 나아요. 버스에선 진짜 사람들을 보거든요. 망치는 금요일까지 갖고 계세요. 우리 건물에 온 걸 환영해요, 변호사님.
 
 036. DAN: My father drove a bus for twenty-six years. He would have liked you.
-    댄: 저희 아버지가 26년 동안 버스를 모셨어요. 아저씨를 좋아하셨을 거예요.
+    댄: 저희 아버지가 26년 동안 버스를 운전하셨어요. 아저씨를 좋아하셨을 거예요.
 
 037. RUTH: Who's using a hammer in my office before nine in the morning?
     루스: 아침 아홉 시도 안 됐는데 누가 내 사무실에서 망치질이야?
@@ -143,8 +143,8 @@
 043. AISHA: Thank you for having me, Ms. Abernathy.
     아이샤: 받아 주셔서 감사합니다, 애버내시 변호사님.
 
-044. RUTH: Call me Ruth, because nobody here is Ms. anything, and only the judge gets a title.
-    루스: 루스라고 불러. 여기선 아무도 무슨 '씨'가 아니야. 직함은 판사만 받아.
+044. RUTH: Call me Ruth. Nobody here is "Ms." anything, and only the judge gets a title.
+    루스: 루스라고 불러. 여기선 아무도 '무슨 씨'가 아니야. 직함은 판사만 붙여.
 
 045. AISHA: Ruth, okay, but after three years at a law firm, that's going to take some practice.
     아이샤: 루스, 알겠어요. 근데 로펌에서 3년 있었더니 연습 좀 해야겠어요.
@@ -174,7 +174,7 @@
     마리솔: 평생이요.
 
 054. RUTH: Rule one is that every call gets returned the same day. The people who call us have usually been ignored by everyone else, and we will not be the last office that ignores them.
-    루스: 규칙 하나, 모든 전화는 그날 안에 다시 건다. 우리한테 전화하는 사람들은 대개 다른 모든 곳에서 무시당했어. 그들을 무시하는 마지막 사무실이 우리가 되진 않을 거야.
+    루스: 규칙 하나, 모든 전화는 그날 안에 다시 건다. 우리한테 전화하는 사람들은 대개 다른 데서 다 무시당했어. 우리가 그 사람들을 무시하는 마지막 사무실이 되진 않을 거야.
 
 055. DAN: Even if the call comes in at eleven at night?
     댄: 밤 열한 시에 걸려 온 전화라도요?
@@ -209,7 +209,7 @@
 065. DAN: Even if the lawsuit would be a lot more fun to write?
     댄: 소송이 쓰기엔 훨씬 더 재밌어도요?
 
-066. RUTH: Especially then, because fun is for you and heat is for the client. Now, caseloads: Dan, you get three files to start, and Aisha, you'll work with him on all three and take intake with Marisol on Tuesdays.
+066. RUTH: Especially then. Fun is for you, and heat is for the client. Now, caseloads: Dan, you get three files to start, and Aisha, you'll work with him on all three and do intake with Marisol on Tuesdays.
     루스: 그럴수록 더. 재미는 너 좋자고 하는 거고, 난방은 의뢰인을 위한 거야. 자, 담당 사건. 댄, 처음엔 세 건이야. 아이샤는 세 건 다 같이 하고, 화요일엔 마리솔이랑 신규 접수를 맡아.
 
 067. AISHA: Intake meaning new clients walking in?
@@ -224,7 +224,7 @@
 070. DAN: Rent-stabilized meaning the rent can only go up by a set amount each year?
     댄: 임대료 안정화라는 건 매년 정해진 만큼만 임대료를 올릴 수 있다는 거죠?
 
-071. RUTH: Meaning the rent goes up a little, the tenants can renew, and the landlord can't just throw them out. Which is why some landlords prefer the cold. Cold is a very quiet way to empty a building.
+071. RUTH: Meaning the rent goes up a little, the tenants can renew, and the landlord can't just throw them out. That's why some landlords prefer the cold. Cold is a very quiet way to empty a building.
     루스: 임대료가 조금씩만 오르고, 세입자는 계약을 갱신할 수 있고, 집주인은 그냥 내쫓을 수가 없다는 뜻이야. 그래서 어떤 집주인들은 추위를 좋아해. 추위는 건물을 비우는 아주 조용한 방법이거든.
 
 072. AISHA: That's horrible — sorry, facts first, feelings after. How many complaints are on record?
@@ -255,9 +255,9 @@
     댄: Castellan 합의 건이군요. 어디 두셨나 궁금했어요.
 
 081. RUTH: The settlement still needs the judge's approval, and the papers are in that cabinet. Because you were Castellan's lawyer, you can't touch it, read it, or help me with it, not even by accident.
-    루스: 합의는 아직 판사 승인이 필요하고, 서류는 저 캐비닛에 있어. 넌 Castellan의 변호사였으니까 만지지도, 읽지도, 나를 돕지도 마. 실수로라도.
+    루스: 합의는 아직 판사 승인이 필요하고, 서류는 저 캐비닛에 있어. 넌 Castellan 변호사였으니까 만져도, 읽어도, 날 도와도 안 돼. 실수로라도.
 
-082. AISHA: That's an ethical wall, and we had them at the firm. In English, it means one part of the office can't share information with another part.
+082. AISHA: That's an ethical wall. We had those at the firm. In English, it means one part of the office can't share information with another part.
     아이샤: 윤리 차단벽이네요. 회사에도 있었어요. 쉽게 말하면 사무실 한쪽이 다른 쪽과 정보를 공유하면 안 된다는 거예요.
 
 083. RUTH: At your firm, the wall was a memo. Here, it's a gray cabinet and Marisol. Marisol is much harder to get past than a memo.
@@ -269,13 +269,13 @@
 085. DAN: My old assistant did that to a partner. You two would get along.
     댄: 제 예전 비서도 파트너한테 그랬어요. 두 분 잘 맞으실 거예요.
 
-086. ELENA: You're home, and it's only seven o'clock, so I can't remember the last time that happened.
+086. ELENA: You're home, and it's only seven o'clock. I can't remember the last time that happened.
     엘레나: 왔네. 이제 겨우 일곱 시인데. 이런 게 마지막으로 언제였는지 기억도 안 나.
 
 087. SAM: Is something wrong? Did you quit again?
     샘: 무슨 일 있어? 또 그만뒀어?
 
-088. DAN: Nothing's wrong, buddy, this is just my new life. The office closes at six, because Ruth says that after six the building gets too cold to think.
+088. DAN: Nothing's wrong, buddy. This is just my new life. The office closes at six. Ruth says that after six, the building gets too cold to think.
     댄: 아무 일 없어, 꼬마야. 이게 아빠 새 생활이야. 사무실이 여섯 시에 닫아. 루스 말로는 여섯 시 넘으면 건물이 너무 추워서 생각을 못 한대.
 
 089. ZOE: So how was the first day? Did you fight anybody, or are you saving that for tomorrow?
@@ -290,8 +290,8 @@
 092. DAN: It's a good kind of weird. Ruth gave us five rules, and not one of them was about money.
     댄: 좋은 쪽으로 이상한 거야. 루스가 규칙 다섯 개를 줬는데, 돈 얘기는 하나도 없었어.
 
-093. ELENA: Speaking of money, sit down, because the chicken's in the oven and I have a spreadsheet.
-    엘레나: 돈 얘기가 나와서 말인데, 앉아. 닭은 오븐에 있고, 나 스프레드시트 있어.
+093. ELENA: Speaking of money, sit down. The chicken's in the oven, and I have a spreadsheet.
+    엘레나: 돈 얘기가 나와서 말인데, 앉아. 닭은 오븐에 있고, 나 스프레드시트 만들었어.
 
 094. DAN: You made a spreadsheet? You hate spreadsheets.
     댄: 스프레드시트를 만들었어? 당신 스프레드시트 싫어하잖아.
@@ -305,8 +305,8 @@
 097. ELENA: The mortgage is eight thousand nine hundred a month, Dan, which means the house alone costs more in a year than your salary.
     엘레나: 주택 대출이 한 달에 8천9백이야, 댄. 집 하나만으로 1년에 당신 연봉보다 많이 나간다는 뜻이야.
 
-098. DAN: Howard said the firm would return my partner capital by March, and that's one point four million, so we're not poor, we're just waiting.
-    댄: 하워드가 3월까지 내 파트너 출자금을 돌려준다고 했어. 140만 달러야. 그러니까 우리 가난한 거 아니야, 기다리는 중일 뿐이지.
+098. DAN: Howard said the firm would return my partner capital by March, and that's one point four million dollars. We're not poor. We're just waiting.
+    댄: 하워드가 3월까지 내 파트너 출자금을 돌려준다고 했어. 140만 달러야. 우리 가난한 거 아니야. 기다리는 중일 뿐이지.
 
 099. ELENA: Waiting, with Zoe's tuition due on the fifteenth and property tax on the thirty-first. Waiting costs money.
     엘레나: 15일엔 조이 학비, 31일엔 재산세가 나오는데 기다리는 거지. 기다리는 것도 돈이 들어.
@@ -317,7 +317,7 @@
 101. ELENA: It's twenty-six thousand dollars for the spring semester alone.
     엘레나: 봄 학기 하나에만 2만 6천 달러야.
 
-102. ZOE: One semester? I could go public, you know, because ninth graders can take the specialized high school test in October.
+102. ZOE: One semester? I could go to public school, you know. Ninth graders can take the specialized high school test in October.
     조이: 한 학기에? 나 공립 가도 돼. 9학년도 10월에 특목고 시험 볼 수 있대.
 
 103. DAN: Zo, you don't have to do that. This isn't your problem to fix.
@@ -350,8 +350,8 @@
 112. DAN: Elena, no, you already work too much. I'm the one who quit, so I should be the one who pays for it.
     댄: 엘레나, 안 돼. 당신 이미 너무 많이 일해. 그만둔 건 나니까, 대가도 내가 치러야지.
 
-113. ELENA: That's very noble, and it's very stupid. You didn't quit alone, because I told you to come home, remember? This is what coming home costs, and we pay it together.
-    엘레나: 아주 고귀하고, 아주 멍청한 말이야. 당신 혼자 그만둔 거 아니야. 내가 집에 오라고 했잖아, 기억나? 이게 집에 오는 값이고, 같이 내는 거야.
+113. ELENA: That's very noble, and it's very stupid. You didn't quit alone. I'm the one who told you to come home, remember? This is what coming home costs, and we pay it together.
+    엘레나: 아주 고귀하고, 아주 멍청한 말이야. 당신 혼자 그만둔 거 아니야. 집에 오라고 한 게 나잖아, 기억나? 이게 집에 오는 값이고, 같이 내는 거야.
 
 114. DAN: For fifteen years, you waited for me. Now I come home, and you leave.
     댄: 15년 동안 당신이 날 기다렸어. 이제 내가 오니까 당신이 나가네.
@@ -362,11 +362,11 @@
 116. SAM: Does that mean Dad makes dinner? Because then we should definitely get pizza.
     샘: 그럼 아빠가 저녁 하는 거야? 그럼 진짜 피자 시켜야 돼.
 
-117. DAN: I can cook, Sam, because I can make eggs, and I make them pretty well.
+117. DAN: I can cook, Sam. I make eggs, and I make them pretty well.
     댄: 아빠 요리할 줄 알아, 샘. 달걀 할 줄 알고, 꽤 잘해.
 
-118. ZOE: You make them over easy and then complain about the coffee, Dad, and that's not cooking, that's ordering.
-    조이: 아빠는 달걀 반숙 하나 해 놓고 커피 불평하잖아. 그건 요리가 아니라 주문이야.
+118. ZOE: You fry two eggs and then complain about the coffee for an hour, Dad. That's not cooking. That's a restaurant review.
+    조이: 아빠는 달걀 두 개 부쳐 놓고 커피 불평을 한 시간 하잖아. 그건 요리가 아니라 맛집 리뷰야.
 
 119. ELENA: I start tomorrow night. Tonight is my last normal Monday, so eat my crispy chicken and tell me about your rules. All five.
     엘레나: 내일 밤부터 시작이야. 오늘이 마지막 평범한 월요일이니까, 내 바삭한 닭 먹으면서 규칙 얘기해 줘. 다섯 개 다.
@@ -377,35 +377,35 @@
 121. ELENA: I like her already. But who's calling you at ten fifty at night?
     엘레나: 벌써 그 사람 좋다. 근데 밤 10시 50분에 누가 당신한테 전화해?
 
-122. DAN: It's Ruth, so hold on — go, and I'll walk you out after. Hello, Ruth?
-    댄: 루스야, 잠깐만. 가, 끝나고 배웅할게. 여보세요, 루스?
+122. DAN: It's Ruth. Hold on — no, go get your coat, and I'll walk you out in a minute. Hello, Ruth?
+    댄: 루스야. 잠깐만, 아니, 코트 챙겨. 금방 배웅할게. 여보세요, 루스?
 
-123. RUTH: It's rule one, Dan. A woman called the office at four fifty this afternoon, and Marisol wrote it down, but I only just got home and read the note, so we're returning it together. Are you awake?
-    루스: 규칙 하나야, 댄. 오늘 오후 4시 50분에 사무실로 어떤 여자가 전화했어. 마리솔이 받아 적었는데, 난 방금 집에 와서 쪽지를 읽었어. 그러니까 지금 같이 다시 거는 거야. 깨어 있지?
+123. RUTH: It's rule one, Dan. A woman called the office at four fifty this afternoon, and Marisol wrote it down. I only just got home and read the note, so we're returning it together. Are you awake?
+    루스: 규칙 하나야, 댄. 오늘 오후 4시 50분에 어떤 여자가 사무실로 전화했고, 마리솔이 받아 적었어. 난 방금 집에 와서 쪽지를 읽었어. 그러니까 지금 같이 다시 거는 거야. 깨어 있지?
 
 124. DAN: I'm awake, and so is everybody else in this house. Who called?
     댄: 깨어 있어요. 이 집 사람들 다 깨어 있어요. 누가 전화했어요?
 
-125. RUTH: Her cousin, Fatoumata Diallo, called from Morris Avenue, because Amara, the cousin, has been in immigration detention for seven months now.
-    루스: 모리스 애비뉴의 파투마타 디알로라는 사촌이 전화했어. 그 사촌 아마라가 이민 구금 시설에 있은 지 벌써 7개월째야.
+125. RUTH: The caller was Fatoumata Diallo, from Morris Avenue. Her cousin Amara has been in immigration detention for seven months now.
+    루스: 전화한 사람은 모리스 애비뉴의 파투마타 디알로야. 사촌 아마라가 이민 구금 시설에 있은 지 벌써 7개월째래.
 
 126. DAN: Seven months is a long time. Has she even had a bond hearing?
     댄: 7개월이면 긴 시간인데요. 보석 심리는 받기라도 했대요?
 
-127. RUTH: No, and that's the problem. A bond hearing is where a judge decides if you can wait for your case at home instead of in a cell, and she's never had one, because nobody even asked.
-    루스: 아니, 그게 문제야. 보석 심리는 판사가 네가 감방 대신 집에서 재판을 기다려도 되는지 정하는 자리야. 그녀는 한 번도 못 받았어. 누구도 물어보지 않았으니까.
+127. RUTH: No, and that's the problem. A bond hearing is where a judge decides if you can wait for your case at home instead of in a cell. She's never had one, because nobody even asked for it.
+    루스: 아니, 그게 문제야. 보석 심리는 감방 대신 집에서 재판을 기다려도 되는지 판사가 정하는 자리야. 그 사람은 한 번도 못 받았어. 아무도 신청조차 안 했거든.
 
 128. DAN: Is she seeking asylum?
     댄: 망명 신청자예요?
 
 129. RUTH: She came from Guinea last spring. She asked for asylum at the border, which is the legal way to do it, and they've held her ever since. Dan, I need to tell you where she's being held.
-    루스: 작년 봄에 기니에서 왔어. 국경에서 망명을 신청했어. 그게 합법적인 방법이고. 그 뒤로 계속 구금돼 있어. 댄, 그녀가 어디 있는지 말해야겠다.
+    루스: 작년 봄에 기니에서 왔어. 국경에서 망명을 신청했어. 그게 합법적인 방법이고. 그 뒤로 계속 구금돼 있어. 댄, 그 사람이 어디 있는지 말해 줘야겠다.
 
 130. DAN: You sound like you're about to give me bad news.
     댄: 나쁜 소식 전하려는 목소리네요.
 
-131. RUTH: It's not bad news, it's complicated news, because she's at Ridgefield in Orange County.
-    루스: 나쁜 소식은 아니야, 복잡한 소식이지. 오렌지 카운티의 리지필드에 있거든.
+131. RUTH: It's not bad news. It's complicated news. She's at Ridgefield, in Orange County.
+    루스: 나쁜 소식은 아니야. 복잡한 소식이지. 오렌지 카운티의 리지필드에 있어.
 
 132. DAN: Ridgefield is a Castellan facility, Ruth, and that's where Mateo Ortiz died.
     댄: 리지필드는 Castellan 시설이잖아요, 루스. 마테오 오르티스가 죽은 곳이요.
@@ -413,11 +413,11 @@
 133. ELENA: Dan, who's at Ridgefield?
     엘레나: 댄, 리지필드에 누가 있어?
 
-134. DAN: A woman who's been waiting seven months for someone to ask a question. Ruth, I represented Castellan three weeks ago. Can I even take this?
+134. DAN: A woman who's been waiting seven months for someone to ask a question. Ruth, I was Castellan's lawyer three weeks ago. Can I even take this?
     댄: 7개월 동안 누군가 질문 하나 해 주길 기다린 여자. 루스, 저 3주 전까지 Castellan 변호사였어요. 제가 이걸 맡아도 돼요?
 
-135. RUTH: I asked myself that on the drive home, so I already ran the conflict check. A conflict check is when we make sure we're not working against an old client on the same matter.
-    루스: 집에 오는 차 안에서 나도 그걸 물어봤어. 그래서 이미 이해충돌 확인을 해 봤지. 이해충돌 확인은 같은 사안으로 옛 의뢰인한테 맞서는 게 아닌지 확인하는 거야.
+135. RUTH: I asked myself the same thing the second I read the note, so I already ran the conflict check. A conflict check is when we make sure we're not working against an old client on the same matter.
+    루스: 쪽지 읽자마자 나도 그걸 물었어. 그래서 이해충돌 확인은 벌써 해 봤지. 이해충돌 확인은 같은 사안으로 옛 의뢰인한테 맞서는 게 아닌지 확인하는 거야.
 
 136. DAN: I know what a conflict check is, Ruth.
     댄: 이해충돌 확인이 뭔지는 알아요, 루스.
@@ -425,8 +425,8 @@
 137. RUTH: I know you know. I'm practicing for when you explain it to a judge. Here's the answer. We wouldn't be suing Castellan. We'd be filing a habeas petition against the government.
     루스: 아는 거 알아. 네가 판사한테 설명할 때를 위해 연습하는 거야. 답은 이거야. 우린 Castellan을 고소하는 게 아니야. 정부를 상대로 인신보호 청원을 내는 거지.
 
-138. ELENA: Habeas what? In English, please, because I have to leave in two minutes.
-    엘레나: 해비어스 뭐? 쉽게 말해 줘, 2분 뒤에 나가야 하니까.
+138. ELENA: Habeas what? In English, please. I have to leave in two minutes.
+    엘레나: 해비어스 뭐? 쉽게 말해 줘. 나 2분 뒤에 나가야 해.
 
 139. DAN: It's called habeas corpus, which is Latin for "you have the body." Let me say it plain: it's a way to ask a federal judge, "Why is the government holding this person? Show me the reason."
     댄: 해비어스 코퍼스라고, "네가 그 몸을 가지고 있다"는 라틴어야. 쉽게 말할게. 연방 판사한테 "정부가 왜 이 사람을 붙잡고 있죠? 이유를 보여 주세요." 하고 묻는 방법이야.
@@ -434,8 +434,8 @@
 140. ELENA: And if there's no good reason?
     엘레나: 좋은 이유가 없으면?
 
-141. DAN: Then the judge can order a hearing, or even order her released, and it's one of the oldest rules we have, older than the Constitution.
-    댄: 그럼 판사가 심리를 명령하거나 석방까지 명령할 수 있어. 우리가 가진 제일 오래된 규칙 중 하나야, 헌법보다 오래됐어.
+141. DAN: Then the judge can order a hearing, or even order her released. It's one of the oldest rules we have, older than the Constitution.
+    댄: 그럼 판사가 심리를 명령하거나 석방까지 명령할 수 있어. 우리가 가진 제일 오래된 규칙 중 하나야. 헌법보다 오래됐어.
 
 142. RUTH: Your wife asks good questions. The petition names the government, not Castellan, but you'll still have to walk into that building.
     루스: 네 아내 질문 잘하네. 청원서엔 Castellan이 아니라 정부 이름이 들어가. 하지만 넌 그래도 그 건물로 걸어 들어가야 해.
@@ -461,7 +461,7 @@
 149. ELENA: Then wear two sweaters. Good night, and now go get her.
     엘레나: 그럼 스웨터 두 개 입어. 잘 자. 이제 가서 그 사람 데려와.
 
-150. DAN: Ruth, I'm in, so call the cousin back. Tell her my name, and tell her the office opens at nine, but I'll be there at eight.
+150. DAN: Ruth, I'm in. Call the cousin back. Tell her my name, and tell her the office opens at nine, but I'll be there at eight.
     댄: 루스, 할게요. 사촌한테 다시 전화하세요. 제 이름 알려 주시고, 사무실은 아홉 시에 열지만 전 여덟 시에 가 있을 거라고 해 주세요.
 
 ---
@@ -485,4 +485,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 1월 6일 새벽, 리지필드 면회실. 아마라 디알로는 7개월 만에 처음으로 이름을 묻는 변호사를 만난다. 댄과 아이샤의 첫 인신보호 청원, 그리고 펄 스트리트 연방법원의 판사.
+- 1월 6일 오전, 리지필드 면회실. 아마라 디알로는 7개월 만에 처음으로 이름을 묻는 변호사를 만난다. 댄과 아이샤의 첫 인신보호 청원, 그리고 펄 스트리트 연방법원의 판사.
