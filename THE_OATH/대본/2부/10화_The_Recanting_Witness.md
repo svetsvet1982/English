@@ -17,17 +17,17 @@
 001. HWANG: Mister, it's three nights in a row now, and your socks are very clean. Are you a cop?
     황 사장: 아저씨, 벌써 사흘 밤 연속이에요. 양말이 아주 깨끗하네요. 경찰이에요?
 
-002. FRANK: I'm retired, Mr. Hwang, so I'm just a man with a lot of socks.
+002. FRANK: I'm retired, Mr. Hwang. I'm just a man with a lot of socks.
     프랭크: 은퇴했어요, 황 사장님. 그냥 양말 많은 사람이에요.
 
 003. HWANG: Nobody has that many socks. Tasha, this man's waiting for you, so be careful.
     황 사장: 그렇게 양말 많은 사람은 없어요. 타샤, 이 사람이 너 기다려. 조심해.
 
-004. TASHA: I know, because I saw him Wednesday and Thursday, and he folds his socks like a soldier. What do you want, mister?
+004. TASHA: I know. I saw him Wednesday and Thursday, and he folds his socks like a soldier. What do you want, mister?
     타샤: 알아요. 수요일에도 목요일에도 봤어요. 군인처럼 양말을 개더라고요. 뭘 원해요, 아저씨?
 
 005. FRANK: I brought you coffee with milk and two sugars, because Mr. Hwang says that's how you take it.
-    프랭크: 커피 가져왔어요. 우유에 설탕 두 개. 황 사장님이 당신은 그렇게 마신다고 해서요.
+    프랭크: 커피 가져왔어요. 우유에 설탕 두 개. 황 사장님이 타샤 씨는 그렇게 마신다고 해서요.
 
 006. HWANG: I said that before I knew he was suspicious.
     황 사장: 그건 수상한 사람인 줄 알기 전에 한 말이에요.
@@ -47,23 +47,23 @@
 011. TASHA: How do you know about that? Nobody knows about that letter.
     타샤: 그걸 어떻게 알아요? 그 편지는 아무도 모르는데.
 
-012. FRANK: Because Mrs. Ward kept it, since she keeps everything. And because the postmark led me to St. Helena's, and St. Helena's led me to your grandmother.
-    프랭크: 워드 부인이 갖고 있었으니까. 뭐든 다 보관하시거든. 그리고 소인 따라 세인트 헬레나 성당에 갔고, 성당에서 할머니한테 갔지.
+012. FRANK: Mrs. Ward kept it. She keeps everything. And the postmark led me to St. Helena's, and St. Helena's led me to your grandmother.
+    프랭크: 워드 부인이 갖고 계셨어요. 뭐든 다 보관하시거든요. 그리고 소인을 따라 세인트 헬레나 성당에 갔고, 성당에서 할머니한테 갔어요.
 
 013. TASHA: You talked to my grandmother about me?
     타샤: 우리 할머니랑 내 얘기를 했어요?
 
 014. FRANK: I sat in the back of her church for three Sundays. On the third, she came up and said, "You're looking for my Tasha."
-    프랭크: 할머니 성당 뒷자리에 일요일마다 3주를 앉아 있었어. 세 번째 일요일에 오셔서 그러더라. "우리 타샤 찾으시는구먼."
+    프랭크: 할머니 성당 뒷자리에 일요일마다 3주를 앉아 있었어요. 세 번째 일요일에 오셔서 그러시더라고요. "우리 타샤 찾으시는구먼."
 
-015. TASHA: That sounds like her, because she sees everything.
+015. TASHA: That sounds like her. She sees everything.
     타샤: 딱 할머니네요. 뭐든 다 보세요.
 
 016. FRANK: She told me where you work, and she said, "If you scare her, I'll find you."
-    프랭크: 당신 일하는 데를 알려 주셨어. 그러면서 "우리 애 겁주면 내가 당신 찾아낼 거야." 하셨지.
+    프랭크: 타샤 씨 일하는 데를 알려 주셨어요. 그러면서 "우리 애 겁주면 내가 당신 찾아낼 거야." 하셨죠.
 
-017. TASHA: She would, too, because she's seventy-nine and she would.
-    타샤: 진짜 그러실 거예요. 일흔아홉이신데 진짜 그러실 거예요.
+017. TASHA: She would, too. She's seventy-nine, and she'd still find you.
+    타샤: 진짜 그러실 거예요. 일흔아홉이신데도 찾아내실 거예요.
 
 018. FRANK: So I won't scare you. Finish your shift, and I'll fold sheets, and if you want to talk at six, I'm here. If not, I'm gone.
     프랭크: 그러니까 겁 안 줄게요. 일 마저 해요. 난 시트 갤게. 6시에 얘기하고 싶으면 여기 있고, 아니면 갈게요.
@@ -72,9 +72,9 @@
     타샤: 시트를 갠다고요? 고무줄 시트를? 새벽 두 시에?
 
 020. FRANK: Nobody can fold fitted sheets, but I'll try anyway.
-    프랭크: 고무줄 시트는 아무도 못 개. 그래도 해 볼게요.
+    프랭크: 고무줄 시트는 아무도 못 개요. 그래도 해 볼게요.
 
-021. HWANG: He's terrible at it, look, because that's a ball, not a sheet.
+021. HWANG: Look, he's terrible at it. That's a ball, not a sheet.
     황 사장: 진짜 못하네. 봐요, 저건 시트가 아니라 공이에요.
 
 022. TASHA: Give it here. You find the corners first, and then you tuck them inside each other.
@@ -86,56 +86,56 @@
 024. TASHA: Mister, why does Eli Ward have a cop looking for me?
     타샤: 아저씨, 왜 일라이 워드가 경찰을 시켜서 저를 찾아요?
 
-025. FRANK: Because his lawyer wanted somebody who knows how cops talk to witnesses, and because I promised I wouldn't push you. That's the truth.
-    프랭크: 그 사람 변호사가 경찰이 증인한테 어떻게 말하는지 아는 사람을 원했으니까. 그리고 난 당신을 밀어붙이지 않겠다고 약속했어요. 그게 진실이에요.
+025. FRANK: Because his lawyer wanted somebody who knows how cops talk to witnesses. And I promised I wouldn't push you. That's the truth.
+    프랭크: 그 사람 변호사가 경찰이 증인한테 어떻게 말하는지 아는 사람을 원했으니까요. 그리고 난 타샤 씨를 밀어붙이지 않겠다고 약속했어요. 그게 진실이에요.
 
 026. TASHA: The last cop who asked me about Eli Ward pushed me, and I was fifteen.
     타샤: 마지막으로 일라이 워드에 대해 물었던 경찰은 날 밀어붙였어요. 난 열다섯이었고요.
 
 027. FRANK: I know, and that's why I'm folding your sheets.
-    프랭크: 알아요. 그래서 내가 당신 시트를 개고 있는 거예요.
+    프랭크: 알아요. 그래서 내가 타샤 씨 시트를 개고 있는 거예요.
 
-028. TASHA: Okay, but not here at six. Come to my grandmother's tomorrow at ten, and bring the lawyer, because I want to see his face.
+028. TASHA: Okay, but not here at six. Come to my grandmother's tomorrow at ten. Bring the lawyer. I want to see his face.
     타샤: 좋아요. 근데 6시에 여기 말고요. 내일 10시에 할머니 집으로 와요. 변호사도 데려와요. 그 사람 얼굴 보고 싶어요.
 
 029. FRANK: I'll bring him, and another one who writes everything down.
     프랭크: 데려올게요. 뭐든 다 받아 적는 사람도 하나 더.
 
-030. TASHA: And mister, don't tell me the cop's name, the detective's. I don't say his name, and I haven't said it in fifteen years.
-    타샤: 그리고 아저씨, 그 경찰 이름 말하지 마요. 그 형사요. 전 그 사람 이름 안 불러요. 15년 동안 안 불렀어요.
+030. TASHA: And mister, don't tell me the detective's name. I don't say his name, and I haven't said it in fifteen years.
+    타샤: 그리고 아저씨, 그 형사 이름 말하지 마요. 전 그 사람 이름 안 불러요. 15년 동안 안 불렀어요.
 
-031. FRANK: That's fine, because I don't know it.
+031. FRANK: That's fine. I don't know it.
     프랭크: 괜찮아요. 나도 몰라요.
 
 032. TASHA: You don't know it? You're working on the case.
     타샤: 모른다고요? 그 사건 일하면서요?
 
 033. FRANK: I asked them not to tell me. I wanted to hear you first.
-    프랭크: 말하지 말라고 부탁했어. 당신 얘기를 먼저 듣고 싶어서.
+    프랭크: 말하지 말라고 부탁했어요. 타샤 씨 얘기를 먼저 듣고 싶어서요.
 
-034. TASHA: That's weird, and it's the weirdest thing a cop ever said to me. Okay, ten o'clock.
-    타샤: 이상하네요. 경찰한테 들은 말 중에 제일 이상해요. 알았어요, 10시.
+034. TASHA: That's the weirdest thing a cop ever said to me. Okay, ten o'clock.
+    타샤: 경찰한테 들은 말 중에 제일 이상하네요. 알았어요, 10시.
 
-035. BERNICE: Come in, and keep your shoes on, because I'm not fancy. You're the lawyer, the one who lost the appeal.
+035. BERNICE: Come in, and keep your shoes on. I'm not fancy. You're the lawyer, the one who lost the appeal.
     버니스: 들어와요. 신발은 신어도 돼요, 난 유난 안 떨어. 당신이 변호사구나. 항소에서 진 사람.
 
 036. DAN: Yes, ma'am, I'm Dan Reardon, and I lost it in 2013.
     댄: 네, 부인. 댄 레이든입니다. 2013년에 졌어요.
 
-037. BERNICE: At least you say it. Sit down, because the boys are watching cartoons in the bedroom, and I told them the people coming are from church.
+037. BERNICE: At least you say it. Sit down. The boys are watching cartoons in the bedroom, and I told them the people coming are from church.
     버니스: 적어도 인정은 하네. 앉아요. 애들은 안방에서 만화 봐요. 오는 사람들 교회 사람이라고 해 뒀어요.
 
 038. AISHA: Thank you for having us, Mrs. Greene. I'm Aisha.
     아이샤: 불러 주셔서 감사해요, 그린 부인. 전 아이샤예요.
 
-039. BERNICE: Frank, you didn't scare her, good. Tasha's in the kitchen, and she's been making coffee for an hour, because she makes coffee when she's nervous.
-    버니스: 프랭크, 우리 애 겁 안 줬네, 잘했어. 타샤는 부엌에 있어요. 한 시간째 커피 내리고 있어요. 긴장하면 커피를 내리거든.
+039. BERNICE: Frank, you didn't scare her, good. Tasha's in the kitchen, and she's been making coffee for an hour. She always makes coffee when she's nervous.
+    버니스: 프랭크, 우리 애 겁 안 줬네, 잘했어. 타샤는 부엌에 있어요. 한 시간째 커피 내리고 있어요. 긴장하면 늘 커피를 내리거든.
 
 040. TASHA: I made too much, so everybody take a cup. Mr. Reardon, you look tired.
     타샤: 너무 많이 만들었어요. 다들 한 잔씩 드세요. 레이든 씨, 피곤해 보이시네요.
 
 041. DAN: Everybody says that lately. Ms. Greene, before you say anything, I need to explain something important, and it's about you, not about Eli.
-    댄: 요즘 다들 그래요. 그린 씨, 말씀하시기 전에 중요한 걸 설명드려야 해요. 일라이가 아니라 당신에 관한 거예요.
+    댄: 요즘 다들 그래요. 그린 씨, 말씀하시기 전에 중요한 걸 설명드려야 해요. 일라이가 아니라 그린 씨에 관한 거예요.
 
 042. TASHA: Okay.
     타샤: 네.
@@ -143,7 +143,7 @@
 043. DAN: I'm Eli's lawyer, not yours. I may use what you tell me to help Eli. So you need your own lawyer, just for you.
     댄: 전 일라이의 변호사지 그린 씨 변호사가 아니에요. 말씀하신 걸 일라이를 위해 쓸 수 있어요. 그러니까 그린 씨만을 위한 변호사가 필요해요.
 
-044. TASHA: Why would I need a lawyer? I didn't do anything, because I was fifteen.
+044. TASHA: Why would I need a lawyer? I didn't do anything. I was fifteen.
     타샤: 내가 왜 변호사가 필요해요? 난 아무것도 안 했어요. 열다섯이었는데.
 
 045. AISHA: Because you testified under oath in 2012. If you now say that testimony wasn't true, some people might say you lied in court. That's called perjury.
@@ -159,7 +159,7 @@
     타샤: 5년이요?
 
 049. DAN: Your testimony was in 2012, fifteen years ago, so nobody can charge you for it now. It's over, and you were a child.
-    댄: 당신 증언은 2012년이었어요. 15년 전이죠. 이제 그걸로 기소할 사람은 없어요. 끝났어요. 그리고 당신은 아이였어요.
+    댄: 그린 씨 증언은 2012년이었어요. 15년 전이죠. 이제 그걸로 기소할 사람은 없어요. 끝났어요. 그리고 그린 씨는 아이였고요.
 
 050. BERNICE: You hear that, baby? It's five years, and it's been fifteen.
     버니스: 들었지, 아가? 5년이래. 벌써 15년이야.
@@ -167,20 +167,20 @@
 051. TASHA: But if I sign something now, and it's wrong, that's new, right?
     타샤: 근데 지금 뭘 서명했는데 그게 틀리면, 그건 새 거잖아요, 그렇죠?
 
-052. AISHA: That's right, because a new affidavit is a new oath, so it has to be the truth, only what you remember and nothing more.
+052. AISHA: That's right. A new affidavit is a new oath, so it has to be the truth: only what you remember, and nothing more.
     아이샤: 맞아요. 새 진술서는 새 선서예요. 그러니까 진실이어야 해요. 기억하는 것만, 그 이상은 말고요.
 
-053. TASHA: That's the thing, because I remember a lot. I've been remembering it every night for fifteen years in the laundromat, and the dryers are loud, but they're not loud enough.
+053. TASHA: That's the thing. I remember a lot. I've been remembering it every night for fifteen years in the laundromat, and the dryers are loud, but they're not loud enough.
     타샤: 그게 문제예요. 많이 기억나거든요. 15년 동안 매일 밤 빨래방에서 떠올렸어요. 건조기가 시끄러운데, 그만큼 시끄럽진 않아요.
 
-054. FRANK: Tell it the way you remember it, and take your time, because nobody here is going to tell you what you saw.
-    프랭크: 기억나는 대로 말해요. 천천히 해요. 여기서 당신이 뭘 봤는지 정해 줄 사람은 아무도 없어요.
+054. FRANK: Tell it the way you remember it, and take your time. Nobody here is going to tell you what you saw.
+    프랭크: 기억나는 대로 말해요. 천천히 해요. 여기서 타샤 씨가 뭘 봤는지 정해 줄 사람은 아무도 없어요.
 
-055. TASHA: "Take your time" — that's funny, because he said that too. The detective said, "Take your time."
+055. TASHA: "Take your time" — that's funny. He said that too. The detective said, "Take your time."
     타샤: "천천히 하세요." 웃기네요. 그 사람도 그 말 했어요. 그 형사요. "천천히 해."
 
 056. FRANK: Then I'll say something else. Start wherever you want.
-    프랭크: 그럼 다른 말 할게. 어디서든 시작해.
+    프랭크: 그럼 다른 말 할게요. 어디서든 시작해요.
 
 057. TASHA: It was October sixth, 2011, and I was at the bus stop across from Tony's with my friend Keyonna. It was late, and my grandmother didn't know.
     타샤: 2011년 10월 6일이었어요. 친구 키요나랑 토니네 가게 건너편 버스 정류장에 있었어요. 늦은 시간이었고 할머니는 몰랐어요.
@@ -206,7 +206,7 @@
 064. FRANK: Did you tell the police about the star that night?
     프랭크: 그날 밤 경찰한테 별 얘기 했어요?
 
-065. TASHA: That night, a uniform cop wrote it down and asked if I'd recognize the man, and I said, "Maybe, because I only saw him for a second."
+065. TASHA: That night, a uniform cop wrote it down and asked if I'd recognize the man, and I said, "Maybe. I only saw him for a second."
     타샤: 그날 밤 제복 경찰이 받아 적고, 그 남자를 알아볼 수 있겠냐고 물었어요. "아마도요. 1초밖에 못 봤어요."라고 했어요.
 
 066. DAN: When did you first see the detective? How many days later?
@@ -218,22 +218,22 @@
 068. DAN: Did he show you any photographs? Before the lineup, I mean?
     댄: 사진을 보여 줬어요? 식별 절차 전에요?
 
-069. TASHA: He showed me one photo, put it on the table, and said, "Is this the guy?" It was Eli, and I knew him, because he sold weed by the handball courts.
+069. TASHA: He showed me one photo, put it on the table, and said, "Is this the guy?" It was Eli. I knew him from the handball courts, where he sold weed.
     타샤: 사진 한 장이요. 탁자에 놓고 "이 사람이야?" 했어요. 일라이였어요. 아는 애였어요. 핸드볼장 옆에서 대마 팔았거든요.
 
 070. AISHA: He showed you one photo by itself, before any lineup?
     아이샤: 사진 한 장만 따로 보여 줬다고요? 식별 절차도 하기 전에?
 
-071. TASHA: Yes, he did, but is that bad?
-    타샤: 네, 그랬어요. 근데 그게 나쁜 거예요?
+071. TASHA: Yes, he did. Is that bad?
+    타샤: 네, 그랬어요. 그게 나쁜 거예요?
 
-072. DAN: It's called a suggestive procedure. When police show a witness one person, the witness starts to remember that face. Even if it's the wrong face. It's not your fault. It's how memory works.
+072. DAN: It's called a suggestive procedure. When police show a witness one person, the witness starts to remember that face, even if it's the wrong one. It's not your fault. It's how memory works.
     댄: 암시적인 절차라고 해요. 경찰이 증인한테 한 사람만 보여 주면 증인은 그 얼굴을 기억하기 시작해요. 그게 틀린 얼굴이라도요. 그린 씨 잘못이 아니에요. 기억이 원래 그렇게 작동해요.
 
 073. TASHA: I said, "Maybe," and he said, "Think about it." Then he asked about my brother.
     타샤: "아마도요." 했더니 "생각해 봐." 하더라고요. 그러고는 우리 오빠 얘길 꺼냈어요.
 
-074. BERNICE: That's Darius, my grandson, who was on probation back then, because he got caught with something.
+074. BERNICE: That's Darius, my grandson. He was on probation back then for getting caught with something.
     버니스: 다리우스, 내 손자. 그때 보호관찰 중이었어요. 뭘 갖고 있다 걸려서.
 
 075. TASHA: The detective said, "Your brother's on probation, right? It would be a shame if he violated." He said it like he was talking about the weather.
@@ -254,7 +254,7 @@
 080. AISHA: Why were you looking at number two?
     아이샤: 2번은 왜 보고 있었어요?
 
-081. TASHA: Number two was older. Like the man I saw. But I couldn't see his hands. They told everybody to keep their hands at their sides.
+081. TASHA: Number two was older, like the man I saw. But I couldn't see his hands. They told everybody to keep their hands at their sides.
     타샤: 2번이 나이가 많았어요. 제가 본 남자처럼요. 근데 손을 볼 수가 없었어요. 다들 손을 옆에 붙이라고 했거든요.
 
 082. DAN: What did the detective say to you in the room?
@@ -281,7 +281,7 @@
 089. TASHA: Why do you look like that? Did I say something wrong?
     타샤: 왜 그런 표정이에요? 제가 뭐 잘못 말했어요?
 
-090. DAN: No, it's because Eli heard the same four words in the car, and he's been thinking about them for fifteen years.
+090. DAN: No. Eli heard the same four words in the car, and he's been thinking about them for fifteen years.
     댄: 아뇨. 일라이가 차 안에서 똑같은 말을 들었어요. 15년 동안 그 말을 생각해 왔고요.
 
 091. TASHA: Oh God, oh God, he heard that?
@@ -320,7 +320,7 @@
 102. FRANK: Has anybody threatened you since you sent the letter?
     프랭크: 편지 보낸 뒤로 누가 협박한 적 있어요?
 
-103. TASHA: No, because nobody knows about the letter except Mrs. Ward and Ruth Abernathy, and now you.
+103. TASHA: No. Nobody knows about the letter except Mrs. Ward, Ruth Abernathy, and now you.
     타샤: 아뇨. 워드 부인이랑 루스 애버내시 말곤 편지 아는 사람 없어요. 이제 여러분도요.
 
 104. DAN: We'll keep it that way until you're ready. And you'll have your own lawyer before you sign anything. That's a promise. It's the kind I'm allowed to make.
@@ -329,7 +329,7 @@
 105. RUTH: So she'll talk, but she won't sign yet.
     루스: 그러니까 말은 하는데, 아직 서명은 안 한다는 거네.
 
-106. DAN: Not yet, because she wants her own lawyer, which is right, and she wants time.
+106. DAN: Not yet. She wants her own lawyer, which is right, and she wants time.
     댄: 아직은요. 자기 변호사를 원해요. 그게 맞고요. 시간도 원해요.
 
 107. RUTH: I called Lorraine Pitts this morning. Thirty years as a public defender. Retired last year. She'll represent Tasha for free. She owes me a favor from 1996.
@@ -377,10 +377,10 @@
 121. JUNE: I'm suggesting she doesn't have to tell the whole world. She has to tell three people. Her sons, Tony's daughter, and Eli's mother. If she tells them first, the rest is just noise.
     준: 온 세상에 말할 필요는 없다는 거예요. 세 사람한테만 말하면 돼요. 아들들, 토니 딸, 그리고 일라이 어머니. 그 셋한테 먼저 말하면 나머진 그냥 소음이에요.
 
-122. RUTH: That's not dumb, it's wise. Where did you learn that?
+122. RUTH: That's not dumb. It's wise. Where did you learn that?
     루스: 멍청한 게 아니라 현명하네. 어디서 배웠어?
 
-123. JUNE: From my mom, because when she filed the wage complaint, she told the two other women at the salon first, before the state, so they wouldn't hear it from the boss.
+123. JUNE: From my mom. When she filed the wage complaint, she told the two other women at the salon first, before the state, so they wouldn't hear it from the boss.
     준: 엄마한테서요. 임금 진정 낼 때 가게 다른 두 여자한테 먼저 말했어요. 주정부보다 먼저요. 사장한테서 듣지 않게요.
 
 124. DAN: Everybody's mother should meet, I keep saying.
@@ -393,12 +393,12 @@
     루스: 댄, 현실적으로 여기서부터 일정이 어떻게 돼?
 
 127. DAN: If Tasha signs by June, we can file the 440 motion by the end of June. Her affidavit, the missing lineup report, the single photo, and a request to test the hat.
-    댄: 타샤가 6월까지 서명하면 6월 말까지 440 신청서를 낼 수 있어요. 그녀의 진술서, 사라진 식별 보고서, 사진 한 장, 그리고 모자 감정 요청.
+    댄: 타샤가 6월까지 서명하면 6월 말까지 440 신청서를 낼 수 있어요. 타샤 진술서, 사라진 식별 보고서, 사진 한 장, 그리고 모자 감정 요청.
 
 128. RUTH: And what if she doesn't sign?
     루스: 그럼 서명 안 하면?
 
-129. DAN: Then Eli waits, and I don't push her, because I promised Frank, and Frank promised her grandmother.
+129. DAN: Then Eli waits, and I don't push her. I promised Frank, and Frank promised her grandmother.
     댄: 그럼 일라이는 기다려요. 전 안 밀어붙이고요. 프랭크한테 약속했고, 프랭크는 그 할머니한테 약속했어요.
 
 130. RUTH: Then we wait. The law is a tool, Dan, but a scared witness is not a tool, she's a person.
@@ -419,11 +419,11 @@
 135. TASHA: I talked to Ms. Pitts today, the lawyer, and she's tough. She said the same thing you said about five years, but she said it slower.
     타샤: 오늘 피츠 변호사님이랑 얘기했어요. 깐깐하세요. 5년 얘기 똑같이 하셨는데, 더 천천히 말하셨어요.
 
-136. DAN: Good, because I talk too fast, and everybody tells me.
+136. DAN: Good. I talk too fast. Everybody tells me so.
     댄: 잘됐네요. 제가 말이 너무 빨라요. 다들 그래요.
 
-137. TASHA: I'm going to sign, because I decided, but I need two things first.
-    타샤: 서명할게요. 결심했어요. 근데 먼저 두 가지가 필요해요.
+137. TASHA: I've decided to sign, but I need two things first.
+    타샤: 서명하기로 했어요. 근데 먼저 두 가지가 필요해요.
 
 138. DAN: Tell me what you need.
     댄: 뭐가 필요한지 말해요.
@@ -434,7 +434,7 @@
 140. DAN: That's right, and it's brave. What's the second thing?
     댄: 맞아요. 용감하고요. 두 번째는요?
 
-141. TASHA: I want to see Mrs. Ward, Eli's mother, face to face before I sign anything, because I wrote her a letter, but a letter is easy, and I want to say it to her face.
+141. TASHA: I want to see Mrs. Ward, Eli's mother, face to face before I sign anything. I wrote her a letter, but a letter is easy. I want to say it to her face.
     타샤: 서명하기 전에 일라이 어머니, 워드 부인을 직접 만나고 싶어요. 편지는 썼지만 편지는 쉬워요. 얼굴 보고 말하고 싶어요.
 
 142. DAN: Say what to her?
@@ -452,17 +452,17 @@
 146. DAN: I didn't know that.
     댄: 그건 몰랐어요.
 
-147. TASHA: Nobody knows, because I keep it in my locker at the laundromat, next to my apron.
+147. TASHA: Nobody knows. I keep it in my locker at the laundromat, next to my apron.
     타샤: 아무도 몰라요. 빨래방 사물함에 앞치마 옆에 넣어 뒀거든요.
 
-148. DAN: Ms. Greene, I'll call Mrs. Ward tomorrow, because Ruth knows her best, and we'll set it up wherever you want, her church, your grandmother's, anywhere.
-    댄: 그린 씨, 내일 워드 부인께 전화할게요. 루스가 제일 잘 알아요. 원하는 곳으로 잡을게요. 그분 교회든, 할머니 댁이든, 어디든.
+148. DAN: Ms. Greene, Ruth and I will call Mrs. Ward tomorrow, since Ruth knows her best. We'll set it up wherever you want: her church, your grandmother's, anywhere.
+    댄: 그린 씨, 내일 루스랑 같이 워드 부인께 전화할게요. 루스가 그분을 제일 잘 알거든요. 원하는 곳으로 잡을게요. 그분 교회든, 할머니 댁이든, 어디든.
 
-149. TASHA: Not a church, and not a lawyer's office, but her kitchen, because I want to sit in her kitchen.
-    타샤: 교회 말고요. 변호사 사무실도 말고요. 그분 부엌이요. 그분 부엌에 앉고 싶어요.
+149. TASHA: Not a church, and not a lawyer's office. Her kitchen. I want to sit at her kitchen table.
+    타샤: 교회 말고요. 변호사 사무실도 말고요. 그분 부엌이요. 그분 부엌 식탁에 앉고 싶어요.
 
 150. DAN: Her kitchen, then, and I'll tell her. And Tasha, I found the other sentence: "When you're ready." That one's yours, because nobody ruined it.
-    댄: 그분 부엌이요. 전할게요. 그리고 타샤, 다른 말 찾았어요. "준비되면." 그건 당신 거예요. 아무도 망치지 않았으니까.
+    댄: 그분 부엌이요. 전할게요. 그리고 타샤, 다른 말 찾았어요. "준비되면." 그건 타샤 씨 거예요. 아무도 망치지 않았으니까.
 
 ---
 
