@@ -7,7 +7,7 @@
 > - 배경: 오벌 오피스, 토네이도 직후(2037년 3월 3일 화 저녁 7시 40분) → 같은 곳, 주지사와의 통화와 재난 선포(3월 4일 수 새벽 2시 50분) → 오클라호마 하먼, 무너진 마을과 학교(3월 5일 목 오전 11시) → 하먼 소방서 앞 공동 기자회견(오후 2시) → 에어포스 원, 귀환 비행(밤 8시). 초봄.
 > - 등장인물: Dan, Aisha, June, Ben, Rosa Delgado(연방재난관리청장, 신규), Gov. Curtis Boone(오클라호마 주지사, 반대편, 신규), Agent Dana Whitfield, Darlene Sykes(하먼 주민, 신규), Tom Yates(하먼 초등학교 교장, 신규), REPORTER, Elena(전화), Gov. Lucas Brandt(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a major disaster declaration", "the Stafford Act", "the governor has to request it", "a damage assessment", "FEMA", "individual assistance", "public assistance", "the cost share", "debris removal", "a photo op", "first responders", "the other side of the aisle"
+> - 이번 화의 핵심 표현: "a major disaster declaration", "the Stafford Act", "the governor has to request it", "a damage assessment", "FEMA", "individual assistance", "public assistance", "the cost share", "debris removal", "leverage", "first responders", "the other side of the aisle"
 > - 복선/연결: 5부 12화 로커웨이 폭풍과 연방재난관리청 서류 · 5화 취임 연설 "카메라보다 먼저, 카메라가 떠난 뒤에도" · 소방서 모델(대기 지급금) · 10부 18화 브랜트 "틀리면 간단하게 말하겠다" · 12화 주거·인프라 법안
 
 ---
@@ -50,8 +50,8 @@
 012. BEN: The states aren't branches of the federal government, sir, so you can't walk in uninvited.
     벤: 주는 연방 정부의 지점이 아닙니다, 대통령님. 그러니 초대 없이 들어가실 수 없어요.
 
-013. DAN: I know, because I fought FEMA for six weeks after Rockaway. I filled out the forms twice, since they lost the first set.
-    댄: 알아요. 로커웨이 뒤에 6주 동안 연방재난관리청이랑 싸웠으니까요. 첫 번째 서류를 잃어버려서 두 번 썼어요.
+013. DAN: I know. I fought FEMA for six weeks after Rockaway, and I filled out the forms twice, since they lost the first set.
+    댄: 알아요. 로커웨이 뒤에 6주 동안 연방재난관리청이랑 싸웠어요. 첫 번째 서류를 잃어버려서 두 번 썼고요.
 
 014. DELGADO: I read about that, and it's in our training, under "what not to do."
     델가도: 그 얘기 읽었습니다. 저희 교육 자료의 "하지 말아야 할 것" 항목에 있어요.
@@ -62,8 +62,8 @@
 016. AISHA: Governor Curtis Boone is from the other side of the aisle, and he once called you "a lawyer who's never fixed a roof."
     아이샤: 커티스 분 주지사는 반대편 사람이에요. 대통령님을 "지붕 한 번 안 고쳐 본 변호사"라고 부른 적도 있어요.
 
-017. DAN: He's right, because I've never fixed a roof. Howard paid for my mother's.
-    댄: 맞는 말이에요. 지붕 고쳐 본 적 없거든요. 우리 엄마 지붕은 하워드가 고쳐 줬죠.
+017. DAN: He's right. I've never fixed a roof. Howard paid for my mother's.
+    댄: 맞는 말이에요. 지붕 고쳐 본 적 없어요. 우리 엄마 지붕은 하워드가 고쳐 줬죠.
 
 018. JUNE: He said tonight, "Oklahoma takes care of its own," which means he won't beg Washington.
     준: 오늘 밤 "오클라호마는 자기 사람은 자기가 챙긴다"고 했어요. 워싱턴에 구걸 안 하겠다는 거죠.
@@ -176,8 +176,8 @@
 054. JUNE: You're giving away the headline, just like that, to the other side?
     준: 헤드라인을 그냥 그렇게 반대편한테 주시는 거예요?
 
-055. DAN: I'm giving it back, because it was never mine.
-    댄: 돌려주는 거예요. 원래 내 게 아니었으니까.
+055. DAN: I'm giving it back. It was never mine.
+    댄: 돌려주는 거예요. 원래 내 게 아니었어요.
 
 056. WHITFIELD: Mr. President, we're on the ground, and the governor is waiting at the runway. There are no cameras at the plane.
     휘트필드: 대통령님, 도착했습니다. 주지사가 활주로에서 기다리고 있고, 비행기 앞엔 카메라 없습니다.
@@ -239,8 +239,8 @@
 075. DAN: Mrs. Sykes, I didn't vote—I mean, I know this county didn't vote for me. I want you to know that doesn't change anything, not one truck.
     댄: 사이크스 부인, 전 투표—아니, 이 카운티가 저를 안 찍은 거 알아요. 그게 아무것도, 트럭 하나도 안 바꾼다는 걸 알아 주셨으면 해요.
 
-076. SYKES: Mr. President, I voted for the other fellow, and I'd do it again, and I'm glad you came. Those are both true, because I taught fourth grade for forty years. Two things can be true.
-    사이크스: 대통령님, 전 다른 사람 찍었고 또 그럴 거예요. 그리고 와 주셔서 기뻐요. 둘 다 사실이에요. 40년 동안 4학년을 가르쳤거든요. 두 가지가 다 사실일 수 있어요.
+076. SYKES: Mr. President, I voted for the other fellow, and I'd do it again, and I'm glad you came. I taught fourth grade for forty years, so trust me on this: two things can be true.
+    사이크스: 대통령님, 전 다른 사람 찍었고 또 그럴 거예요. 그리고 와 주셔서 기뻐요. 40년 동안 4학년을 가르친 사람 말이니 믿으세요. 두 가지가 다 사실일 수 있어요.
 
 077. DAN: My mother would like you very much.
     댄: 우리 엄마가 부인을 아주 좋아하실 거예요.
@@ -317,8 +317,8 @@
 101. DAN: I know, and that's why I'm doing it.
     댄: 알아요. 그래서 하는 거예요.
 
-102. BOONE: Ben Whitaker is going to tell you that's a mistake, because of leverage.
-    분: 벤 휘태커가 지렛대 때문에 그건 실수라고 할 거예요.
+102. BOONE: Ben Whitaker is going to tell you that's a mistake. He'll call it leverage.
+    분: 벤 휘태커가 그건 실수라고 할 거예요. 지렛대라고 하겠죠.
 
 103. DAN: He already did, on Wednesday at three in the morning, and he was right too. Two things can be true, and I learned that from your fourth grade teacher.
     댄: 이미 했어요. 수요일 새벽 세 시에요. 그 사람 말도 맞았고요. 두 가지가 다 사실일 수 있어요. 주지사님 4학년 선생님한테 배웠어요.
@@ -329,7 +329,7 @@
 105. REPORTER: Governor Boone! You called the President "a lawyer who's never fixed a roof." Do you still believe that?
     기자: 분 주지사님! 대통령을 "지붕 한 번 안 고쳐 본 변호사"라고 하셨죠. 아직도 그렇게 생각하세요?
 
-106. BOONE: I do, because he's never fixed a roof, and he told me so himself. But he signed my request in eight minutes at three in the morning, and today he's paying for the whole roof. I'll take the lawyer.
+106. BOONE: I do. He's never fixed a roof, and he told me so himself. But he signed my request in eight minutes at three in the morning, and today he's paying for the whole roof. I'll take the lawyer.
     분: 그렇습니다. 지붕 고쳐 본 적 없다고 본인이 직접 그러셨어요. 하지만 새벽 세 시에 제 요청서에 8분 만에 서명하셨고, 오늘은 지붕값 전부를 내시네요. 그 변호사, 받겠습니다.
 
 107. REPORTER: Ha! He'll take the lawyer!
@@ -338,7 +338,7 @@
 108. REPORTER: Mr. President, will you be giving a speech or any remarks today?
     기자: 대통령님, 오늘 연설이나 발언 하십니까?
 
-109. DAN: No, because the governor asked me not to. His father was a pastor and mine was a bus driver, and neither of them liked long speeches at hard times. I'll say three things and get out of the way.
+109. DAN: No. The governor asked me not to. His father was a pastor and mine was a bus driver, and neither of them liked long speeches at hard times. I'll say three things and get out of the way.
     댄: 아니요. 주지사님이 하지 말라고 하셨어요. 그분 아버지는 목사셨고 제 아버지는 버스 기사셨는데, 두 분 다 힘든 때에 긴 연설을 싫어하셨죠. 세 가지만 말하고 비키겠습니다.
 
 110. DAN: One: the federal government will pay one hundred percent of the costs for the first thirty days, all of it, and the governor will tell you how to apply.
@@ -350,10 +350,10 @@
 112. BOONE: I will be, Mr. President.
     분: 함께하겠습니다, 대통령님.
 
-113. DAN: Three: fourteen people died in Harmon, and their names were read this morning. I won't read them again, because that belongs to their families and their pastors. I'll just say we know they had names.
-    댄: 셋, 하먼에서 열네 분이 돌아가셨고, 오늘 아침 이름이 낭독됐습니다. 다시 읽지 않겠습니다. 그건 가족과 목사님들의 몫이니까요. 다만 그분들에게 이름이 있었다는 걸 우리가 안다고만 말씀드리겠습니다.
+113. DAN: Three: fourteen people died in Harmon, and their names were released yesterday. I won't read them again, because that belongs to their families and their pastors. I'll just say we know they had names.
+    댄: 셋, 하먼에서 열네 분이 돌아가셨고, 어제 이름이 발표됐습니다. 다시 읽지 않겠습니다. 그건 가족과 목사님들의 몫이니까요. 다만 그분들에게 이름이 있었다는 걸 우리가 안다고만 말씀드리겠습니다.
 
-114. DAN: That's it, thank you. The governor will take your questions, because it's his state.
+114. DAN: That's it, thank you. The governor will take your questions. It's his state.
     댄: 이상입니다. 감사합니다. 질문은 주지사님이 받으실 겁니다. 그분 주니까요.
 
 115. JUNE: That was fifty-eight seconds, under a minute, by your mother's rule.
@@ -365,26 +365,26 @@
 117. DAN: What is it that he wants to give me?
     댄: 나한테 주고 싶다는 게 뭔데요?
 
-118. WHITFIELD: It's a brick from the station wall, sir. He says every president who comes gets one, and you're the third, because the other two came after floods.
+118. WHITFIELD: It's a brick from the station wall, sir. He says every president who comes gets one, and you're the third. The other two came after floods.
     휘트필드: 소방서 벽에서 나온 벽돌입니다. 오는 대통령마다 하나씩 받는다는데, 대통령님이 세 번째랍니다. 다른 두 분은 홍수 뒤에 왔대요.
 
 119. DAN: A brick. I'll put it next to my bar certificate.
     댄: 벽돌이라. 변호사 자격증 옆에 둘게요.
 
-120. ELENA: Danny, I watched, and it was fifty-eight seconds. You didn't read the names, so why not?
+120. ELENA: Danny, I watched, and it was fifty-eight seconds. You didn't read the names. Why not?
     엘레나: 대니, 봤어. 58초였어. 이름을 안 읽었던데, 왜?
 
 121. DAN: Because the governor's father said a man who talks at a funeral should be family or a preacher, and in Harmon I'm neither.
     댄: 주지사 아버님이 장례식에서 말하는 사람은 가족이거나 목사여야 한다고 하셨대. 하먼에선 난 둘 다 아니야.
 
-122. ELENA: That's right, and that was right. Did you see the hospital?
-    엘레나: 맞아. 그게 맞았어. 병원은 봤어?
+122. ELENA: That's right, and it was the right call. Did you see the hospital?
+    엘레나: 맞아. 잘한 거야. 병원은 봤어?
 
 123. DAN: I saw it from the car, and the roof is gone. They moved the patients forty miles to Oklahoma City.
     댄: 차에서 봤는데 지붕이 없어. 환자들은 40마일 떨어진 오클라호마시티로 옮겼대.
 
-124. ELENA: Forty miles is like the woman in South Carolina, who was fifty-one miles from the nearest place to have a baby.
-    엘레나: 40마일이면 사우스캐롤라이나의 그 여자분 같네. 아기 낳을 가장 가까운 곳까지 51마일이었잖아.
+124. ELENA: Forty miles reminds me of the woman in South Carolina who was fifty-one miles from the nearest place to have a baby.
+    엘레나: 40마일이면 사우스캐롤라이나의 그 여자분 생각나네. 아기 낳을 가장 가까운 곳까지 51마일이었잖아.
 
 125. DAN: That's the fire station model, with hospitals paid to be ready, and Harmon's hospital would have been one of them.
     댄: 그게 소방서 모델이야. 준비된 것만으로 돈 받는 병원. 하먼 병원도 그중 하나였을 거야.
@@ -395,7 +395,7 @@
 127. DAN: The housing and infrastructure bill is going to the Hill in two weeks, Ben says, and Hank's already fighting it.
     댄: 벤 말로는 주거·인프라 법안이 2주 뒤에 의회로 간대. 행크는 벌써 맞서고 있고.
 
-128. ELENA: Then put a hallway in it too, and a fire station door, because Hank can't fight a door.
+128. ELENA: Then put a hallway in it too, and a fire station door. Hank can't fight a door.
     엘레나: 그럼 거기 복도도 넣고 소방서 문도 넣어. 행크가 문하고는 못 싸우지.
 
 129. AISHA: Sir, there's a call from Ohio. It's Governor Brandt.
@@ -437,8 +437,8 @@
 141. DAN: Three hundred already? Are the forms simple enough for people to fill out?
     댄: 벌써 3백이요? 서류가 사람들이 채우기에 충분히 간단해요?
 
-142. AISHA: She says they're simpler than the ones in Rockaway, because she made them shorter in 2033 because of you. She says you're in the training under "what not to do," and also under "why we changed."
-    아이샤: 로커웨이 때보다 간단하대요. 대통령님 때문에 2033년에 줄였대요. 교육 자료에 "하지 말아야 할 것"에도 있고 "우리가 바뀐 이유"에도 있대요.
+142. AISHA: She says they're simpler than the ones in Rockaway. She made them shorter in 2033, after what happened to you. She says you're in the training under "what not to do," and also under "why we changed."
+    아이샤: 로커웨이 때보다 간단하대요. 대통령님 일 때문에 2033년에 줄였대요. 교육 자료에 "하지 말아야 할 것"에도 있고 "우리가 바뀐 이유"에도 있대요.
 
 143. DAN: Both, then. Two things can be true.
     댄: 그럼 둘 다네요. 두 가지가 다 사실일 수 있죠.
@@ -446,8 +446,8 @@
 144. AISHA: You're going to say that for a month now, aren't you?
     아이샤: 이제 한 달 내내 그 말 하실 거죠?
 
-145. DAN: At least a month, because Mrs. Sykes taught fourth grade for forty years, and it sticks.
-    댄: 최소 한 달은요. 사이크스 부인은 40년 동안 4학년을 가르쳤으니까 오래 남아요.
+145. DAN: At least a month. Mrs. Sykes taught fourth grade for forty years, and it sticks.
+    댄: 최소 한 달은요. 사이크스 부인은 40년 동안 4학년을 가르치셨으니 오래 남아요.
 
 146. ELENA: Danny, before you sleep on the plane, what did the brick say? Was there anything written on it?
     엘레나: 대니, 비행기에서 자기 전에, 벽돌에 뭐라고 쓰여 있었어? 뭐라도 적혀 있었어?
