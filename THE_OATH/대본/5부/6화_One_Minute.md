@@ -7,7 +7,7 @@
 > - 배경: 캐넌 지하 B-19호, 연설 준비(2029년 3월 27일 화 오전 7시) → 하원 본회의장, 1분 연설 시간(오전 10시 10분) → B-19호, 퍼져 나가는 영상(오후 1시~6시) → 로우하우스 부엌과 통화(밤 10시). 이른 봄.
 > - 등장인물: Dan, Ben, Aisha, June, Leila, Louis Petrakis, Carlos Mendez, Hank Pruitt, Rep. Marion Teague(의장 대행, 단역), Nadia Ferris(전화), Yvonne Hayes(전화), Elena·Zoe(전화), Dee Washington(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "one-minute speech", "seek recognition", "address the House", "revise and extend", "address the Chair", "Speaker pro tempore", "The gentleman's time has expired.", "the Congressional Record", "go viral", "sign on as a cosponsor"
+> - 이번 화의 핵심 표현: "one-minute speech", "seek recognition", "address the House", "revise and extend", "address the Chair", "Without objection", "I yield back", "The gentleman's time has expired.", "the Congressional Record", "sign on to a bill", "district work week"
 > - 복선/연결: 캐넌 지하 증기관(2화 '아이오와 법안') · 노란 리걸 패드 · 이본 헤이스와 24시간 근무 13시간 임금(4부 8화) · 재가 돌봄 인력법 공동발의자 수 · 행크의 투 포크스 운하 1분 연설 · 디 "이제 지켜본다"(→7화 지역구 민원)
 
 ---
@@ -23,8 +23,8 @@
 003. BEN: That's exactly why I'm worried, sir.
     벤: 바로 그래서 걱정입니다, 의원님.
 
-004. AISHA: Let him go through it, Dan, because it's facts first, and then feelings.
-    아이샤: 벤 말 들어 보세요, 댄. 사실 먼저, 감정은 그다음이에요.
+004. AISHA: Let him go through it, Dan. Facts first, feelings after.
+    아이샤: 벤 말 들어 보세요, 댄. 사실 먼저, 감정은 나중이에요.
 
 005. BEN: Thank you. At the start of the day, after the prayer and the Pledge, members can give one-minute speeches about anything, first come, first served, so you sit in the front row and wait.
     벤: 감사합니다. 하루 일정 시작 때 기도와 국기에 대한 맹세가 끝나면, 의원들이 아무 주제로나 1분 연설을 할 수 있어요. 선착순이라 맨 앞줄에 앉아서 기다리시면 됩니다.
@@ -38,7 +38,7 @@
 008. DAN: "Revise and extend"? What does that mean?
     댄: "수정·보완"이요? 그게 무슨 뜻이에요?
 
-009. BEN: It means you can add to your speech later, in writing, in the Congressional Record, so you can fix a word or add a chart. Most people use it to sound smarter than they did.
+009. BEN: It means you can add to your speech later, in writing, in the Congressional Record. You can fix a word or add a chart. Most people use it to sound smarter than they actually were.
     벤: 나중에 의회 회의록에 글로 연설을 보탤 수 있다는 뜻이에요. 단어를 고치거나 도표를 넣을 수 있죠. 대부분은 실제보다 똑똑하게 들리려고 써요.
 
 010. LEILA: So the official record ends up better than what actually happened.
@@ -56,16 +56,16 @@
 014. DAN: Why would I ever call her a judge, Ben? I know where I am.
     댄: 내가 왜 판사라고 부르겠어요, 벤? 내가 어디 있는지는 알아요.
 
-015. BEN: I don't know, sir, I just have a feeling.
+015. BEN: I don't know, sir. I just have a feeling.
     벤: 모르겠습니다, 의원님. 그냥 예감이 들어서요.
 
-016. JUNE: Okay, so here's the headline: home care and the 24-hour shift, with one story and one number.
-    준: 자, 헤드라인은 이거예요. 재가돌봄, 그리고 24시간 근무. 이야기 하나, 숫자 하나.
+016. JUNE: Okay, so here's the headline: home care and the twenty-four-hour shift, with one story and one number.
+    준: 자, 헤드라인은 이거예요. 재가 돌봄, 그리고 24시간 근무. 이야기 하나, 숫자 하나.
 
-017. LEILA: The number is thirteen, because they work twenty-four hours and get paid for thirteen. Say "thirteen" slowly, because people need to hear it twice.
-    레일라: 숫자는 13이에요. 24시간 일하고 13시간 치만 받거든요. "13"은 천천히 말하세요. 사람들은 두 번 들어야 해요.
+017. LEILA: The number is thirteen, because they work twenty-four hours and get paid for thirteen. Say "thirteen" slowly, and say it twice so people really hear it.
+    레일라: 숫자는 13이에요. 24시간 일하고 13시간 치만 받거든요. "13"은 천천히, 두 번 말하세요. 그래야 사람들 귀에 들어가요.
 
-018. DAN: It's all on the yellow pad, which I wrote last night and left on my desk.
+018. DAN: It's all on the yellow pad. I wrote it last night and left it on my desk.
     댄: 전부 노란 패드에 있어요. 어젯밤에 써서 책상에 뒀거든요.
 
 019. AISHA: Which desk did you leave it on, exactly?
@@ -74,35 +74,35 @@
 020. DAN: That desk, by the... oh, no.
     댄: 저 책상, 그 옆에... 아, 안 돼.
 
-021. LOUIS: Good morning, Congressman. The pipe over your desk leaked last night, so your desk is... wet.
+021. LOUIS: Good morning, Congressman. The pipe over your desk leaked last night, and your desk is... wet.
     루이스: 안녕하세요, 의원님. 어젯밤에 책상 위 관이 샜어요. 그래서 책상이... 젖었어요.
 
 022. DAN: My speech was on that desk, and now it's under a pipe.
     댄: 내 연설문이 저 책상 위에 있었는데, 이제 관 밑에 있네.
 
-023. LOUIS: I'm sorry about the yellow paper, because it's very yellow now, and very blue, since the ink ran.
-    루이스: 노란 종이는 죄송하게 됐어요. 지금 아주 노랗고 아주 파래요. 잉크가 번졌거든요.
+023. LOUIS: I'm sorry about your yellow paper. It's not very yellow anymore. It's mostly blue, since the ink ran.
+    루이스: 노란 종이는 죄송하게 됐어요. 이제 별로 노랗지도 않아요. 잉크가 번져서 거의 파래요.
 
-024. JUNE: It happened, it's the pipe, and it's the Iowa bill all over again!
-    준: 일어났어요! 그 관이에요! 아이오와 법안 사태 재현이에요!
+024. JUNE: It finally happened! It's the Iowa bill all over again!
+    준: 결국 일어났어요! 아이오와 법안 사태 재현이에요!
 
 025. BEN: I told you about the pipe, sir, on my very first day.
     벤: 제가 말씀드렸잖아요, 의원님. 첫날에 그 관 얘기 했잖아요.
 
-026. LOUIS: In fairness, the Iowa bill was much longer, and this is just one page, so it's a small loss.
+026. LOUIS: In fairness, the Iowa bill was much longer, and this is just one page. It's a small loss.
     루이스: 공정하게 말하면 아이오와 법안은 훨씬 길었어요. 이건 한 장이니까 작은 손실이죠.
 
-027. AISHA: June has the draft on her phone, so we can print it, and we have twelve minutes.
-    아이샤: 준 폰에 초안 있어요. 출력하면 돼요. 12분 남았어요.
+027. AISHA: June has the draft on her phone. We can print it, and we still have twelve minutes.
+    아이샤: 준 폰에 초안 있어요. 출력하면 돼요. 아직 12분 남았어요.
 
-028. DAN: No, don't print it, because I'll do it without the paper.
+028. DAN: No, don't print it. I'm going to do it without paper.
     댄: 아니, 출력하지 마. 종이 없이 할게.
 
-029. BEN: Sir, with respect, freshmen don't do one-minutes without notes, because it's the House floor, and if you freeze, it's on television forever.
-    벤: 의원님, 외람되지만 초선은 메모 없이 1분 연설 안 합니다. 하원 본회의장이에요. 얼어붙으면 영원히 방송에 남아요.
+029. BEN: Sir, with respect, freshmen don't do one-minutes without notes. This is the House floor, and if you freeze, it's on television forever.
+    벤: 의원님, 외람되지만 초선은 메모 없이 1분 연설 안 합니다. 여긴 하원 본회의장이에요. 얼어붙으면 영원히 방송에 남아요.
 
-030. DAN: Ben, I know Yvonne, I know her knees, and I know the number, because I sat in her union hall for nine minutes and forty seconds. I don't need the paper, because the paper needed me.
-    댄: 벤, 난 이본을 알아요. 그분 무릎도 알고 숫자도 알아요. 그분 노조 회관에 9분 40초 동안 앉아 있었거든요. 난 종이가 필요 없어요. 종이가 날 필요로 했지.
+030. DAN: Ben, I know Yvonne, I know her knees, and I know the number, because I sat in her union hall for nine minutes and forty seconds. I don't need the paper. The paper needed me.
+    댄: 벤, 난 이본을 알아요. 그분 무릎도 알고 숫자도 알아요. 그분 노조 회관에 9분 40초 동안 있었거든요. 난 종이가 필요 없어요. 종이가 날 필요로 했지.
 
 031. LEILA: That's a very good line, but don't say it on the floor.
     레일라: 아주 좋은 대사네요. 본회의장에선 하지 마세요.
@@ -110,22 +110,22 @@
 032. DAN: I wasn't going to say it there, I promise.
     댄: 거기서 할 생각 없었어요. 약속해요.
 
-033. LEILA: You were going to, because I saw your face.
+033. LEILA: You were going to. I saw your face.
     레일라: 하려고 했잖아요. 얼굴 다 봤어요.
 
-034. LOUIS: Congressman, take a dry pad from my cart, because I keep extras. Everybody down here learns eventually.
-    루이스: 의원님, 제 카트에서 마른 패드 가져가세요. 여분 두거든요. 여기 사람들은 결국 다 배워요.
+034. LOUIS: Congressman, take a dry pad from my cart. I keep extras. Everybody down here learns eventually.
+    루이스: 의원님, 제 카트에서 마른 패드 가져가세요. 여분이 있어요. 여기 사람들은 결국 다 배워요.
 
-035. DAN: Thank you, Louis, and blank is fine, because I'll just hold it. It helps my hands.
-    댄: 고마워요, 루이스. 빈 거면 돼요. 그냥 들고 있을 거예요. 손이 편하거든요.
+035. DAN: Thank you, Louis. Blank is fine, since I just need something to hold in my hands.
+    댄: 고마워요, 루이스. 빈 거면 돼요. 손에 뭘 좀 들고 있으면 되거든요.
 
-036. CARLOS: Reardon, sit in the front row, because I'm third and you're fifth. I'm doing pecans again.
-    카를로스: 레이든, 맨 앞줄에 앉아요. 난 세 번째, 당신은 다섯 번째예요. 난 또 피칸 얘기 해요.
+036. CARLOS: Reardon, sit in the front row with me. I'm third, and you're fifth. I'm doing pecans again.
+    카를로스: 레이든, 나랑 맨 앞줄에 앉아요. 난 세 번째, 당신은 다섯 번째예요. 난 또 피칸 얘기 해요.
 
-037. DAN: You already did pecans last week, Carlos, so what's left to say?
+037. DAN: You already did pecans last week, Carlos. What's left to say?
     댄: 피칸은 지난주에 했잖아요, 카를로스. 더 할 말이 남았어요?
 
-038. CARLOS: Last week was prices, and this week is weevils, which is a bug, and it's a crisis.
+038. CARLOS: Last week was prices, and this week is weevils. That's a bug, and it's a crisis.
     카를로스: 지난주는 가격이었고 이번 주는 바구미예요. 벌레죠. 위기라고요.
 
 039. TEAGUE: For what purpose does the gentleman from Montana seek recognition?
@@ -170,20 +170,20 @@
 052. DAN: Madam Speaker, I'm sorry, Madam Speaker. I spent seventeen years in court, and my mouth hasn't heard the news yet.
     댄: 의장님, 죄송합니다, 의장님. 법정에서 17년을 있었더니 입이 아직 소식을 못 들었네요.
 
-053. TEAGUE: The chair has been called worse, Congressman, so please proceed.
+053. TEAGUE: The chair has been called worse, Congressman. Please proceed.
     티그: 의장석은 더한 소리도 들어 봤습니다, 의원님. 계속하세요.
 
-054. DAN: Madam Speaker, in the Bronx there's a woman named Yvonne Hayes, who is a home care worker. Every week, she spends a full day and night inside a stranger's home, taking care of someone who can't take care of themselves.
-    댄: 의장님, 브롱크스에 이본 헤이스라는 재가돌봄 노동자가 있습니다. 매주 그분은 낯선 사람의 집에서 꼬박 하루를 보내며, 스스로를 돌볼 수 없는 사람을 돌봅니다.
+054. DAN: Madam Speaker, in the Bronx there's a home care worker named Yvonne Hayes. Every week, she spends a full day and night inside a stranger's home, taking care of someone who can't take care of themselves.
+    댄: 의장님, 브롱크스에 이본 헤이스라는 재가 돌봄 노동자가 있습니다. 매주 그분은 낯선 사람의 집에서 꼬박 하루를 보내며, 스스로를 돌볼 수 없는 사람을 돌봅니다.
 
-055. DAN: She works twenty-four hours, and she gets paid for thirteen. Thirteen. That's not because she sleeps for eleven, because she doesn't, but because a rule says the night doesn't count.
-    댄: 24시간 일하고, 13시간 치를 받습니다. 13시간. 11시간을 자서가 아닙니다. 그분은 자지 않습니다. 규정이 밤은 셈에 넣지 않는다고 하기 때문입니다.
+055. DAN: She works twenty-four hours, and she gets paid for thirteen. Thirteen. It's not because she sleeps for eleven hours. She doesn't. It's because a rule says the night doesn't count.
+    댄: 24시간 일하고, 13시간 치를 받습니다. 13시간. 11시간을 자서가 아닙니다. 그분은 자지 않습니다. 밤은 근무로 치지 않는다는 규정 때문입니다.
 
 056. DAN: Her knees are sixty-one years old, and they lift a grown man out of bed twice a night. I've seen those knees climb three flights of stairs in the Bronx in August, and those knees count.
     댄: 그분 무릎은 예순한 살입니다. 그 무릎으로 밤마다 두 번씩 성인 남자를 침대에서 일으킵니다. 8월 브롱크스에서 그 무릎이 3층 계단을 오르는 걸 봤습니다. 그 무릎은 셈에 들어가야 합니다.
 
 057. DAN: There's a bill called the Home Care Workforce Act that fixes the rate and fixes the rule. Forty-one members have signed it, and we need more, so let me say it—
-    댄: 재가돌봄 인력법이라는 법안이 있습니다. 수가를 바로잡고 규정을 바로잡습니다. 의원 41명이 서명했고, 더 필요합니다. 그러니 쉽게 말—
+    댄: 재가 돌봄 인력법이라는 법안이 있습니다. 수가를 바로잡고 규정을 바로잡습니다. 의원 41명이 서명했고, 더 필요합니다. 그러니 쉽게 말—
 
 058. TEAGUE: The gentleman's time has expired.
     티그: 의원님의 발언 시간이 끝났습니다.
@@ -197,8 +197,8 @@
 061. CARLOS: She cut you off on "say it," so you didn't get to say "plain."
     카를로스: "말"에서 끊겼어요. "쉽게"는 말도 못 했어요.
 
-062. DAN: I know, because I counted wrong after spending five seconds on "Your Honor."
-    댄: 알아요. 계산을 잘못했어요. "재판장님"에 5초를 썼거든요.
+062. DAN: I know. I lost five seconds on "Your Honor," and that threw off my count.
+    댄: 알아요. "재판장님"에 5초를 날려서 계산이 꼬였어요.
 
 063. HANK: That was the best one-minute I've seen in two years, and you didn't even finish it. Imagine if you'd finished it.
     행크: 2년 동안 본 1분 연설 중에 최고였어. 끝맺지도 못했는데. 끝까지 했으면 어땠을지 상상해 봐.
@@ -206,7 +206,7 @@
 064. DAN: Hank, I called the presiding officer "Your Honor" on the floor of the House of Representatives.
     댄: 행크, 난 하원 본회의장에서 의장 대행을 "재판장님"이라고 불렀어요.
 
-065. HANK: Marion Teague was a county judge for twenty years, so trust me, she liked it.
+065. HANK: Marion Teague was a county judge for twenty years. Trust me, she liked it.
     행크: 매리언 티그는 20년 동안 카운티 판사였어. 믿어, 좋아했을 거야.
 
 066. DAN: That's exactly what I'm afraid of, because now she'll remember me.
@@ -218,7 +218,7 @@
 068. DAN: Is it bad? Please tell me it's not "Your Honor."
     댄: 안 좋아? 제발 "재판장님" 아니라고 해 줘.
 
-069. JUNE: It's not "Your Honor," well, it's a little "Your Honor," but it's mostly the end. Somebody clipped the last five seconds, so it's "So let me say it—" and then the gavel goes bang.
+069. JUNE: It's not "Your Honor." Well, it's a little bit "Your Honor," but it's mostly the end. Somebody clipped the last five seconds, so it's "So let me say it—" and then the gavel goes bang.
     준: "재판장님" 아니에요. 음, 조금은 "재판장님"이고요. 근데 대부분은 마지막 부분이에요. 누가 마지막 5초를 잘라 냈어요. "그러니 쉽게 말—" 하고 의사봉이 쾅.
 
 070. DAN: And what happened next?
@@ -233,11 +233,11 @@
 073. DAN: I know that, Ben, and I'll say that if anybody asks.
     댄: 알아요, 벤. 누가 물으면 그렇게 말할게요.
 
-074. LEILA: Nobody's going to ask, because the internet doesn't care about the rule. The internet cares about the bang.
+074. LEILA: Nobody's going to ask. The internet doesn't care about the rule. The internet cares about the bang.
     레일라: 아무도 안 물어볼 거예요. 인터넷은 규칙엔 관심 없어요. 쾅 소리에 관심 있죠.
 
-075. JUNE: And it gets better, look, because people are finishing your sentence for you. Home care workers all over the country are making their own videos.
-    준: 그리고 더 좋은 게 있어요. 보세요. 사람들이 의원님 문장을 대신 끝내 주고 있어요. 전국의 재가돌봄 노동자들이 자기 영상을 만들고 있어요.
+075. JUNE: And it gets better. Look, people are finishing your sentence for you. Home care workers all over the country are making their own videos.
+    준: 그리고 더 좋은 게 있어요. 보세요, 사람들이 의원님 문장을 대신 끝내 주고 있어요. 전국의 재가 돌봄 노동자들이 자기 영상을 만들고 있어요.
 
 076. DAN: What are they saying in all those videos?
     댄: 그 영상들에서 다들 뭐라고 하는데?
@@ -248,17 +248,17 @@
 078. DAN: Is there anybody from Montana in there yet?
     댄: 거기 몬태나 사람도 벌써 있어?
 
-079. JUNE: There's a woman in Billings who's seventy and takes care of her neighbor, and she says, "Hank, I'm watching you."
-    준: 빌링스에 일흔 살 할머니가 있어요. 이웃을 돌보시는데, "행크, 지켜보고 있다"래요.
+079. JUNE: There's a woman in Billings in her eighties who takes care of her neighbor, and she says, "Hank, I'm watching you."
+    준: 빌링스에 여든 넘은 할머니가 있는데, 이웃을 돌보신대요. 그분이 "행크, 지켜보고 있다"래요.
 
 080. AISHA: Okay, facts first, feelings after: the phones haven't stopped, and we've had two hundred and six calls since eleven. Most of them are home care workers, and some of them are crying.
-    아이샤: 자, 사실 먼저, 감정은 나중에요. 전화가 멈추질 않아요. 열한 시부터 206통이 왔어요. 대부분 재가돌봄 노동자고, 우는 분들도 있어요.
+    아이샤: 자, 사실 먼저, 감정은 나중에요. 전화가 멈추질 않아요. 열한 시부터 206통이 왔어요. 대부분 재가 돌봄 노동자고, 우는 분들도 있어요.
 
 081. DAN: Who's answering all of them while we sit here?
     댄: 우리가 여기 있는 동안 그걸 다 누가 받고 있어요?
 
-082. AISHA: Everybody is, from the interns to Ben to me, and Leila took forty by herself. We're writing down every name, because that's Dee's rule: answer your mail.
-    아이샤: 다 받고 있어요. 인턴들, 벤, 저. 레일라는 혼자 마흔 통 받았어요. 이름을 하나하나 적고 있어요. 디의 규칙이니까요. 편지에 답하라.
+082. AISHA: Everybody is, from the interns to Ben to me, and Leila took forty by herself. We're writing down every name. That's Dee's rule: answer your mail.
+    아이샤: 다 받고 있어요. 인턴들, 벤, 저. 레일라는 혼자 마흔 통 받았어요. 이름을 하나하나 적고 있어요. 디의 규칙이죠. 편지에 답하라.
 
 083. LEILA: One of them was a man from Hunts Point whose mother's aide works the twenty-four-hour shifts. He wanted to say thank you, but I told him not to thank you yet, because we haven't done anything.
     레일라: 그중 하나는 헌츠 포인트 남자였어요. 어머니 간병인이 24시간 근무를 한대요. 감사하다고 하길래, 아직 감사하지 말라고 했어요. 우린 아직 한 게 없으니까요.
@@ -266,8 +266,8 @@
 084. DAN: That's very you, Leila.
     댄: 정말 레일라답네요.
 
-085. LEILA: Somebody in this office has to say it, and it's going to be me, because a video isn't a law.
-    레일라: 이 사무실 누군가는 그 말을 해야 해요. 그게 저일 거고요. 영상은 법이 아니니까요.
+085. LEILA: Somebody in this office has to say it, and it's going to be me. A video isn't a law.
+    레일라: 이 사무실 누군가는 그 말을 해야 해요. 그게 저일 거고요. 영상은 법이 아니에요.
 
 086. BEN: She's right, but look, Odom's office just emailed, and nine new members have signed on to the bill since this morning.
     벤: 맞는 말이에요. 그래도 보세요. 오덤 의원실에서 방금 메일이 왔는데, 오늘 아침 이후로 아홉 명이 새로 법안에 서명했대요.
@@ -296,16 +296,16 @@
 094. DAN: Is she angry?
     댄: 화났어요?
 
-095. AISHA: Nadia always sounds the same, which is her talent, so just take it.
+095. AISHA: Nadia always sounds the same, and that's her talent. Just take the call.
     아이샤: 나디아는 늘 똑같은 목소리예요. 그게 그 사람 재능이죠. 받으세요.
 
-096. NADIA: Congressman, the Speaker asked me to call, because she has one question. She'd like to know why you called Judge Teague "Your Honor."
-    나디아: 의원님, 의장님이 전화하라고 하셨어요. 질문이 하나 있으시대요. 왜 티그 판사님을 "재판장님"이라고 부르셨는지 알고 싶으시대요.
+096. NADIA: Congressman, the Speaker asked me to call with one question. She'd like to know why you called Judge Teague "Your Honor."
+    나디아: 의원님, 의장님이 질문 하나 여쭤보라고 하셨어요. 왜 티그 판사님을 "재판장님"이라고 부르셨는지 알고 싶으시대요.
 
 097. DAN: Honestly, it was seventeen years of habit, and I panicked. I'm sorry, and I'll write her a note.
     댄: 솔직히 17년 습관이에요. 당황했어요. 죄송합니다. 그분께 쪽지 쓸게요.
 
-098. NADIA: Judge Teague doesn't need a note, because she told the whole cloakroom at lunch that it was the first time in four years anybody called her by her real title. She's thrilled.
+098. NADIA: Judge Teague doesn't need a note. She told the whole cloakroom at lunch that it was the first time in four years anybody called her by her real title. She's thrilled.
     나디아: 티그 판사님은 쪽지 필요 없으세요. 점심때 휴게실에서 4년 만에 처음으로 누가 진짜 직함으로 불러 줬다고 다 말씀하셨어요. 아주 좋아하세요.
 
 099. DAN: Then what does the Speaker actually want from me?
@@ -320,10 +320,10 @@
 102. NADIA: She doesn't believe you, and neither do I. Good afternoon, Congressman.
     나디아: 의장님은 안 믿으세요. 저도요. 좋은 오후 보내세요, 의원님.
 
-103. YVONNE: Congressman, it's Yvonne, Yvonne Hayes, because Darnell showed me. I'm in a client's kitchen, so I have to whisper, because Mrs. Feldstein is sleeping.
-    이본: 의원님? 저 이본이에요, 이본 헤이스. 대넬이 보여 줬어요. 지금 고객 집 부엌이라 속삭여야 해요. 펠드스타인 부인이 주무시거든요.
+103. YVONNE: Congressman, it's Yvonne, Yvonne Hayes. Darnell showed me the video. I'm whispering from a client's kitchen, because Mrs. Feldstein is sleeping.
+    이본: 의원님? 저 이본이에요, 이본 헤이스. 대넬이 영상 보여 줬어요. 지금 고객 집 부엌이라 속삭이는 거예요. 펠드스타인 부인이 주무시거든요.
 
-104. DAN: Yvonne, I'm sorry I said your name on the floor without asking you first, because I should have called.
+104. DAN: Yvonne, I'm sorry I said your name on the floor without asking you first. I should have called.
     댄: 이본, 먼저 여쭤보지도 않고 본회의장에서 성함을 말해서 죄송해요. 전화를 드렸어야 했는데.
 
 105. YVONNE: You said my knees on television, so my knees are famous now. My sister in Charlotte called me and said, "Your knees are on the news."
@@ -344,8 +344,8 @@
 110. DAN: I'm listening, Yvonne.
     댄: 듣고 있어요, 이본.
 
-111. YVONNE: Let me say it plain: pass the bill, and that's it, that's the whole sentence. Now I have to go, because Mrs. Feldstein's awake and she wants her tea.
-    이본: 쉽게 말할게요. 법안을 통과시키세요. 그게 다예요. 그게 문장 전부예요. 이제 가야 해요. 펠드스타인 부인이 깨셔서 차를 찾으세요.
+111. YVONNE: Let me say it plain: pass the bill. That's the whole sentence. Now I have to go. Mrs. Feldstein's awake, and she wants her tea.
+    이본: 쉽게 말할게요. 법안을 통과시키세요. 그게 문장 전부예요. 이제 가야 해요. 펠드스타인 부인이 깨셔서 차를 찾으세요.
 
 112. JUNE: Can I post that with her permission? I'd call it "Yvonne finishes the sentence."
     준: 그거 올려도 돼요? 본인 허락 받고요. "이본이 문장을 끝내다."
@@ -353,8 +353,8 @@
 113. AISHA: From the official account? It's about a bill, so it's official business, and yes, you can do it from here. But ask her in writing first, and Darnell can help her.
     아이샤: 공식 계정으로요? 법안 얘기니까 공무예요. 네, 여기서 해도 돼요. 그래도 먼저 서면으로 허락받아요. 대넬이 도와줄 수 있을 거예요.
 
-114. JUNE: In writing, two hats, I know, because I'm learning.
-    준: 서면으로. 모자 두 개. 알아요. 배우는 중이에요.
+114. JUNE: In writing, with two hats. I know, and I'm learning.
+    준: 서면으로, 모자 두 개. 알아요. 배우는 중이에요.
 
 115. BEN: And sir, for the Congressional Record, I can add the full sentence under "revise and extend," with the last two words, "say it plain," so it'll be in the official record forever.
     벤: 그리고 의원님, 의회 회의록에 "수정·보완"으로 문장 전체를 넣을 수 있습니다. 마지막 단어 "쉽게 말할게요"까지요. 공식 기록에 영원히 남을 거예요.
@@ -365,8 +365,8 @@
 117. DAN: I heard, and the Speaker's office says she's thrilled.
     댄: 들었어요. 의장실 말로는 아주 좋아하신대요.
 
-118. HANK: My one-minute on the canal got two hundred and twelve views, and Jolene watched it four times, so that's most of them.
-    행크: 운하 1분 연설은 조회수 212였어. 졸린이 네 번 봤으니까 그게 대부분이지.
+118. HANK: My one-minute on the canal got two hundred and twelve views, and four of those were Jolene.
+    행크: 운하 1분 연설은 조회수 212였어. 그중 넷이 졸린이야.
 
 119. CARLOS: My pecan weevils got ninety-one views, and my mother watched it ninety times.
     카를로스: 제 피칸 바구미는 91회였어요. 엄마가 90번 봤어요.
@@ -374,8 +374,8 @@
 120. HANK: And how many did yours get, Mr. Four Million?
     행크: 그래서 당신 건 몇 번이야, 4백만 양반?
 
-121. DAN: June says four million, but I don't believe her, because she rounds up.
-    댄: 준은 4백만이래요. 근데 안 믿어요. 반올림하는 애라서.
+121. DAN: June says four million, but she rounds up.
+    댄: 준은 4백만이래요. 근데 걔는 반올림을 해요.
 
 122. HANK: Four million, for getting cut off. Reardon, the gavel did you a favor, because if you'd finished your sentence, it would've been a nice speech. Instead, it's a question everybody wants to answer.
     행크: 말 끊기고 4백만이라. 레이든, 의사봉이 당신 도와준 거야. 문장을 끝냈으면 괜찮은 연설로 끝났겠지. 대신 다들 답하고 싶은 질문이 됐잖아.
@@ -383,34 +383,34 @@
 123. DAN: There's a woman from Billings in it who says, "Hank, I'm watching you."
     댄: 거기 빌링스 할머니가 나와요. "행크, 지켜보고 있다"고 하시던데요.
 
-124. HANK: I know, because her name is Doris Lund. She taught me fourth grade, and she's been watching me since 1987.
-    행크: 알아. 도리스 런드 선생님이야. 4학년 때 내 담임이셨어. 1987년부터 날 지켜보고 계시지.
+124. HANK: I know who that is: Doris Lund. She taught me fourth grade, and she's been watching me since 1987.
+    행크: 누군지 알아. 도리스 룬드 선생님이야. 4학년 때 내 담임이셨어. 1987년부터 날 지켜보고 계시지.
 
 125. CARLOS: So are you going to sign the bill?
     카를로스: 그래서 법안에 서명할 거예요?
 
 126. HANK: I'm going to read all of it, and then I'll vote my conscience. My conscience had Mrs. Lund for fourth grade, though, so it might be in trouble.
-    행크: 전부 읽어 볼 거야. 그다음에 양심대로 투표하지. 근데 내 양심이 4학년 때 런드 선생님 반이었거든. 곤란해질지도 몰라.
+    행크: 전부 읽어 볼 거야. 그다음에 양심대로 투표하지. 근데 내 양심이 4학년 때 룬드 선생님 반이었거든. 곤란해질지도 몰라.
 
-127. ELENA: Dan, I saw it at work, because Marisol showed everybody at the nurses' station. You said "Your Honor" in front of the whole country.
+127. ELENA: Dan, I saw it at work. Marisol showed everybody at the nurses' station. You said "Your Honor" in front of the whole country.
     엘레나: 댄, 나 직장에서 봤어. 마리솔이 간호사실에서 다 보여 줬어. 온 나라 앞에서 "재판장님"이라니.
 
-128. DAN: I know, I know, it's my mouth, which hasn't caught up with my job.
+128. DAN: I know, I know. My mouth hasn't caught up with my job yet.
     댄: 알아, 알아. 내 입이 아직 직업을 못 따라왔어.
 
-129. ELENA: The rest was good, with the knees and the thirteen. You talked like you talk at home instead of like a man on TV, and that's rare.
+129. ELENA: The rest was good: the knees and the thirteen. You talked the way you talk at home instead of like a man on TV, and that's rare.
     엘레나: 나머진 좋았어. 무릎, 13. 텔레비전 속 남자처럼이 아니라 집에서처럼 말했어. 그거 흔치 않아.
 
 130. ZOE: Dad, it's me, and I have notes.
     조이: 아빠, 나야. 피드백 있어.
 
-131. DAN: Of course you have notes, because you're the city champion.
+131. DAN: Of course you have notes. You're the city champion.
     댄: 당연히 있겠지. 시 챔피언이니까.
 
 132. ZOE: One, you said "um" zero times, which is good. Two, you looked at the chair and not the camera, which is also good. Three, you wasted five seconds on "Your Honor," which is eight percent of your time.
     조이: 하나, "음"을 한 번도 안 했어. 좋아. 둘, 카메라 말고 의장석을 봤어. 그것도 좋아. 셋, "재판장님"에 5초 날렸어. 시간의 8퍼센트야.
 
-133. DAN: You did the math, of course you did the math.
+133. DAN: You did the math. Of course you did the math.
     댄: 계산했구나. 당연히 계산했겠지.
 
 134. ZOE: Mr. Castro showed it in class as a perfect example of not timing your opening.
@@ -425,7 +425,7 @@
 137. ELENA: Sam wants you to know that he told everybody at school, and he says now everybody knows what a gavel is.
     엘레나: 샘이 학교에서 다 말했대. 이제 다들 의사봉이 뭔지 안대.
 
-138. DAN: Good, so tell him it's a hammer for people who talk too long.
+138. DAN: Good. Tell him it's a hammer for people who talk too long.
     댄: 잘됐네. 말 너무 오래 하는 사람한테 쓰는 망치라고 전해 줘.
 
 139. DEE: Daniel, honey, it's late, so I'll be quick. I saw it, and everybody saw it, from Alexander Avenue to my cardiologist.
@@ -446,17 +446,17 @@
 144. DAN: So what do I do now?
     댄: 그럼 이제 전 뭘 해야 해요?
 
-145. DEE: Now they're watching you: the Speaker, the lobbyists, and the people who write checks. Last week you were a freshman in the basement, and tonight you're a freshman with four million views, so somebody's going to want something.
+145. DEE: Now they're watching you: the Speaker, the lobbyists, and the people who write checks. Last week you were a freshman in the basement, and tonight you're a freshman with four million views. Somebody's going to want something.
     디: 이제 다들 당신을 지켜봐요. 의장, 로비스트들, 수표 쓰는 사람들. 지난주엔 지하실 초선이었는데, 오늘 밤엔 조회수 4백만 초선이에요. 누군가는 뭘 원하게 될 거예요.
 
 146. DAN: The Speaker told me to be boring this month.
     댄: 의장님이 이번 달은 지루하게 지내래요.
 
-147. DEE: Eleanor's right, because next week is a district work week. Go home, sit in your district office, and answer the boring calls about lost checks and visa letters, because that's where you find out if four million views means anything.
-    디: 엘리너 말이 맞아요. 다음 주는 지역구 활동 주간이잖아요. 집에 가서 지역 사무실에 앉아 지루한 전화를 받아요. 분실 수표, 비자 서한 같은 거요. 4백만 조회수가 의미가 있는지는 거기서 알게 돼요.
+147. DEE: Eleanor's right. Next week is a district work week. Go home, sit in your district office, and answer the boring calls about lost checks and visa letters, because that's where you find out if four million views means anything.
+    디: 엘리너 말이 맞아요. 다음 주는 지역구 활동 주간이잖아요. 집에 가서 지역 사무실에 앉아 지루한 전화를 받아요. 분실 수표, 비자 서한 같은 거요. 4백만 조회수가 의미가 있는지는 거기서 알게 되거든요.
 
 148. DAN: Terrence already texted me about Monday in Mott Haven at nine a.m.
-    댄: 테렌스가 벌써 문자 보냈어요. 월요일 오전 아홉 시, 모트 헤이븐.
+    댄: 테런스가 벌써 문자 보냈어요. 월요일 오전 아홉 시, 모트 헤이븐.
 
 149. DEE: And what did he say?
     디: 뭐라고 했어요?
