@@ -99,8 +99,8 @@
 028. WEN: And what do you tell her when she asks?
     웬: 그럼 넌 뭐라고 해?
 
-029. MINJUN: I tell her about the man who drove four and a half hours to sit in the waiting room, and the old man who wrote me letters in capital letters like he was shouting.
-    민준: 대기실에 앉아 있으려고 네 시간 반을 운전해 온 사람 얘기랑, 소리 지르는 것처럼 대문자로 편지 써 준 할아버지 얘기를 해요.
+029. MINJUN: I tell her about the man who drove four and a half hours through the night to sit in the waiting room, and the old man who wrote me letters in capital letters like he was shouting.
+    민준: 밤새 네 시간 반을 운전해 와서 대기실에 앉아 있던 사람 얘기랑, 소리 지르는 것처럼 대문자로 편지 써 준 할아버지 얘기를 해요.
 
 030. SAM: Come on, Earl's not that old.
     샘: 에이, 얼은 그렇게 늙진 않았어.
@@ -453,8 +453,8 @@
 146. SAM: Then let's go build some ships.
     샘: 그럼 배를 짓자.
 
-147. WEN: Sam, your phone is buzzing on the table. It's four in the morning in Dayton, so who is awake?
-    웬: 샘, 테이블에서 휴대폰 울려요. 데이턴은 새벽 네 시인데 누가 깨어 있어요?
+147. WEN: Sam, your phone is buzzing on the table. It's nine in the morning in Dayton, so it's probably the office.
+    웬: 샘, 테이블에서 휴대폰 울려요. 데이턴은 아침 아홉 시니까 아마 회사일 거예요.
 
 148. SAM: Tyler. Of course. "Boss. Since the hearing video, forty-one new requests. A space company, an air-taxi company, Atlas wants EV pickups again. Call me. Everyone wants a yes."
     샘: 타일러. 당연히. "보스. 청문회 영상 이후로 새 요청 마흔한 건이요. 우주 회사, 에어택시 회사, 아틀라스는 전기 픽업 다시 하자고 하고요. 전화 주세요. 다들 '예스'를 원해요."

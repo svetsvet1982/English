@@ -426,8 +426,8 @@
 137. EARL: I'm definitely not on sale, kid.
     얼: 난 확실히 세일 안 한다, 얘야.
 
-138. GLORIA: Write that one down, Lily. That's going in your Purdue essay next year.
-    글로리아: 그거 적어 둬, 릴리. 내년 퍼듀 에세이에 넣어.
+138. GLORIA: Write that one down, Lily. That belongs in an essay, like the one that got you into Purdue.
+    글로리아: 그거 적어 둬, 릴리. 퍼듀 붙게 해 준 그 에세이처럼, 그건 에세이감이야.
 
 139. SAM: Okay, one more thing. Gloria, give me the marker.
     샘: 좋아, 하나만 더. 글로리아, 마커 줘요.

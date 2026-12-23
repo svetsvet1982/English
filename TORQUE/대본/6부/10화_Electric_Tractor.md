@@ -21,8 +21,8 @@
 002. TYLER: It ate mine already. My left foot is wet up to the ankle.
     타일러: 벌써 제 거 먹었어요. 왼발이 발목까지 젖었어요.
 
-003. JO: Then you're officially a farmer. Dr. Liu, Sam, this is Hal Duncan, whose orchard this is, with four generations of cherries.
-    조: 그럼 공식적으로 농부가 되신 거예요. 리우 박사님, 샘, 이분이 4대째 체리 농사를 짓는 이 과수원 주인 할 던컨이에요.
+003. JO: Then you're officially a farmer. Dr. Liu, Sam, this is Hal Duncan. It's his orchard, and his family has grown cherries here for four generations.
+    조: 그럼 공식적으로 농부가 되신 거예요. 리우 박사님, 샘, 이분이 이 과수원 주인 할 던컨이에요. 4대째 여기서 체리 농사를 짓고 계세요.
 
 004. HAL: Five, if you count my grandmother. She did the real work. My grandfather mostly talked to the horses.
     할: 우리 할머니까지 치면 다섯이지. 진짜 일은 할머니가 했어. 할아버지는 주로 말들한테 말이나 걸었고.
@@ -45,7 +45,7 @@
 010. SAM: I'm sorry to hear that, Jo.
     샘: 그 얘긴 유감이에요, 조.
 
-011. JO: Thank you. Here she is, the Furrow F1, electric and forty-five horsepower equivalent. She's narrow enough for orchard rows, and the battery runs ten hours.
+011. JO: Thank you. Here she is, the Furrow F1, all electric, the equivalent of forty-five horsepower. She's narrow enough for orchard rows, and the battery runs ten hours.
     조: 고마워요. 여기 있어요, 퍼로 F1. 45마력급 전기 트랙터인데, 과수원 줄 사이에 들어갈 만큼 좁고 배터리는 열 시간 가요.
 
 012. TYLER: It's tiny, and it looks like a golf cart that joined the Army.
@@ -66,8 +66,8 @@
 017. SAM: She's slowing down about halfway up.
     샘: 중간쯤에서 느려지네요.
 
-018. WEN: Listen to how the motor pitch just changed, because it's derating.
-    웬: 모터 소리 바뀐 거 들어 봐요. 출력을 줄이고 있어요.
+018. WEN: Hear how the motor pitch just changed? It's derating.
+    웬: 모터 소리 바뀐 거 들려요? 출력을 줄이고 있어요.
 
 019. TYLER: What does derating mean in plain English?
     타일러: 출력을 줄인다는 게 쉬운 말로 뭐예요?
@@ -75,7 +75,7 @@
 020. WEN: The motor is getting hot, so the computer is cutting power to protect it, just like Dale's tractor in December. The machine is saying, "I'm tired."
     웬: 모터가 뜨거워지니까 컴퓨터가 보호하려고 출력을 줄이는 거예요. 12월에 데일 트랙터처럼, 기계가 "나 지쳤어"라고 하는 거죠.
 
-021. JO: And there it is, she made it, but slowly, and ten more minutes like that and she'd stop.
+021. JO: And there she is. She made it, but slowly. Ten more minutes like that, and she'd stop.
     조: 저기 있다, 올라갔어요. 근데 천천히요. 저렇게 10분만 더 가면 멈출 거예요.
 
 022. HAL: That's the problem. I love it, but I can't have it stop halfway up a hill in June with a full tank of spray.
@@ -93,13 +93,13 @@
 026. JO: And the bigger problem is I can't get them. In October, my lead time went to twenty-six weeks. Now it's back to ten. But my investors keep asking about November.
     조: 그리고 더 큰 문제는 구할 수가 없다는 거예요. 10월엔 납기가 26주까지 갔어요. 지금은 10주로 돌아왔고요. 근데 투자자들이 계속 11월을 물어봐요.
 
-027. TYLER: Everybody's asking about November, Greaves, Hank, and now you.
+027. TYLER: Everybody's asking about November: Greaves, Hank, and now you.
     타일러: 그리브스, 행크, 이젠 조까지, 다들 11월을 물어보네요.
 
 028. JO: Because nobody knows. If the pause ends and the controls come back, I have eight prototypes and zero production tractors, and that's a dead company.
     조: 아무도 모르니까요. 유예가 끝나고 통제가 돌아오면 저한텐 시제품 여덟 대에 양산 트랙터 0대가 남는데, 그건 죽은 회사죠.
 
-029. HAL: Jo's a good kid who's stubborn, with stubborn tractors, and I want her to make it.
+029. HAL: Jo's a good kid. She's stubborn, and so are her tractors, and I want her to make it.
     할: 조는 고집 센 좋은 애야. 트랙터도 고집이 세고. 잘됐으면 좋겠어.
 
 030. JO: Hal, I'm thirty-six years old.
@@ -120,7 +120,7 @@
 035. HAL: For the right price I'd buy three, and I'd sell my diesels to a guy in Ohio, no offense.
     할: 값만 맞으면 세 대 사고, 내 디젤은 오하이오 사람한테 팔지. 기분 나빠하지 말고.
 
-036. SAM: None taken, so what's the right price for a man like you?
+036. SAM: None taken. So what's the right price for a man like you?
     샘: 괜찮아요. 그럼 할 같은 분한테 맞는 값은 얼마예요?
 
 037. HAL: A diesel this size is about forty thousand. If the electric is fifty-five, and I save eighteen thousand a year on fuel, I'll do the math. It's not hard math.
@@ -186,7 +186,7 @@
 057. WEN: In deep cold, ferrite magnets can be damaged if you push too much current through them at once. A cold March morning in Michigan, with a heavy load at start-up, is our danger.
     웬: 혹한에선 한꺼번에 전류를 너무 많이 밀어 넣으면 페라이트 자석이 손상될 수 있어요. 그래서 미시간의 추운 3월 아침, 시동할 때 무거운 부하가 우리 위험이에요.
 
-058. JO: So what happens then, we can't farm in March?
+058. JO: So what happens then? We can't farm in March?
     조: 그럼 어떻게 돼요? 3월엔 농사 못 지어요?
 
 059. WEN: You can. Our firmware watches the magnet temperature every millisecond. On a cold start, it warms the motor gently and limits the current for the first few minutes, so the farmer won't notice, but the motor will.
@@ -201,19 +201,19 @@
 062. HAL: I like her, because she talks like my grandmother.
     할: 이 사람 마음에 드네. 우리 할머니처럼 말해.
 
-063. WEN: Thank you, I think, and since I never met your grandmother, I'll take it as a compliment.
+063. WEN: Thank you, I think. I never met your grandmother, but I'll take it as a compliment.
     웬: 감사합니다, 아마도요. 할머님을 뵌 적은 없지만 칭찬으로 받을게요.
 
-064. SOFIA: What about water, since our current motor is rated for splashing, not for sitting in a puddle?
+064. SOFIA: What about water? Our current motor is rated for splashing, not for sitting in a puddle.
     소피아: 물은요? 지금 모터는 물 튀는 정도까지만 견디고 웅덩이에 잠기는 건 안 돼요.
 
 065. WEN: We'd seal it to the standard for full submersion, which is one meter of water for thirty minutes. Our drone motors already pass that, in fog, rain, mud, and creek crossings.
     웬: 수심 1미터에서 30분, 완전 침수 기준으로 밀봉할 거예요. 우리 드론 모터는 안개, 비, 진흙, 개울 건너기까지 이미 그걸 통과해요.
 
-066. TYLER: Those are the Army ones, which fly in places worse than this.
+066. TYLER: Those are the Army ones. They fly in places worse than this.
     타일러: 육군 거요. 이보다 더 험한 데서 날아요.
 
-067. JO: That's the word I want on my brochure, rugged, not fast and not fancy, but rugged.
+067. JO: That's the word I want on my brochure: rugged. Not fast, not fancy, but rugged.
     조: 그게 제 안내 책자에 넣고 싶은 단어예요. 빠르다도 화려하다도 아니고, 튼튼하다.
 
 068. SAM: And stubborn, don't forget.
@@ -228,13 +228,13 @@
 071. WEN: Ours has an open port, like every Ferrox motor since two weeks ago. It has a standard plug, published codes, and a free app, so your service people can fix it, and so can your farmers.
     웬: 우리 건 열린 포트가 있어요. 2주 전부터 모든 페록스 모터가 표준 플러그, 공개 코드, 무료 앱을 갖췄으니 그쪽 서비스 직원도, 농부도 고칠 수 있어요.
 
-072. JO: Wait, seriously? I read something about that from a reporter in Iowa, so that was you?
+072. JO: Wait, seriously? I read something about that from a reporter in Iowa. That was you?
     조: 잠깐, 진짜요? 아이오와 기자 기사에서 그거 읽었는데, 그게 그쪽이었어요?
 
 073. SAM: That was us, after Ruth Amundsen invited the reporter to a church basement.
     샘: 저희였어요. 루스 아먼슨이 교회 지하실로 기자를 불렀거든요.
 
-074. JO: Hal, did you hear that, an open port?
+074. JO: Hal, did you hear that? An open port!
     조: 할 아저씨, 들었어요? 열린 포트래요.
 
 075. HAL: I heard, and I don't know what it is. But I heard "farmers can fix it," and nobody has said that to me since nineteen ninety.
@@ -252,7 +252,7 @@
 079. SAM: Can we do something faster for a field test?
     샘: 현장 시험용으로 더 빨리 할 방법 있어요?
 
-080. WEN: For a field test, I can adapt a motor we already make in two weeks. It won't be perfect, and it'll be heavier than it needs to be. Then the real prototype comes in eight.
+080. WEN: For a field test, in two weeks I can adapt a motor we already make. It won't be perfect, and it'll be heavier than it needs to be. Then the real prototype comes in eight.
     웬: 현장 시험용이면 이미 만드는 모터를 2주 만에 개조할 수 있어요. 완벽하지도 않고 필요 이상으로 무겁겠지만요. 진짜 시제품은 8주 뒤고요.
 
 081. JO: Two weeks means that by mid-April, one of my tractors has a Ferrox motor in it.
@@ -276,8 +276,8 @@
 087. DALE: Sam, it's Thursday, so shouldn't you be in a meeting about money?
     데일: 샘, 목요일인데 돈 얘기하는 회의에 있어야 하는 거 아니에요?
 
-088. SAM: I'm in Michigan with an electric tractor, Dale. Would you test one on your farm during planting? It'd do chores, not the big planter, like hauling seed, running a pump, and moving things around the yard.
-    샘: 미시간에서 전기 트랙터랑 있어요. 데일, 파종철에 농장에서 한 대 시험해 주실래요? 큰 파종기 말고 씨앗 나르기, 펌프 돌리기, 마당에서 물건 옮기기 같은 잡일이요.
+088. SAM: I'm in Michigan with an electric tractor, Dale. Would you test one on your farm during planting? It'd do chores, not the big planting, things like hauling seed, running a pump, and moving things around the yard.
+    샘: 미시간에서 전기 트랙터랑 있어요. 데일, 파종철에 농장에서 한 대 시험해 주실래요? 큰 파종 말고 씨앗 나르기, 펌프 돌리기, 마당에서 물건 옮기기 같은 잡일이요.
 
 089. DALE: An electric tractor, on my farm?
     데일: 전기 트랙터를, 내 농장에서?
@@ -306,7 +306,7 @@
 097. SAM: Tyler, you start, since you've been waiting all day.
     샘: 타일러, 네가 시작해. 하루 종일 기다렸잖아.
 
-098. TYLER: Thank you, so Jo, what do you pay for your current traction motor?
+098. TYLER: Thank you. So, Jo, what do you pay for your current traction motor?
     타일러: 감사합니다. 조, 지금 구동 모터에 얼마 내요?
 
 099. JO: Nineteen hundred dollars landed in Michigan, including the tariff.
@@ -327,13 +327,13 @@
 104. SAM: Jo, can I be honest about our costs? The motor is heavier, so there's more steel and more copper. And we make it in Ohio, with people who get paid a real wage. We can't get to twenty-one hundred on day one.
     샘: 조, 원가 얘기 솔직하게 해도 돼요? 모터가 무거우니까 강철이랑 구리가 더 들어요. 그리고 오하이오에서 제대로 된 임금 받는 사람들이 만들어요. 첫날부터 2,100달러는 안 돼요.
 
-105. JO: Then when, so give me a date I can show my investors.
+105. JO: Then when? Give me a date I can show my investors.
     조: 그럼 언제요? 투자자들한테 보여 줄 날짜를 줘요.
 
 106. SAM: At volume. If you build a thousand tractors a year, our cost drops, and that's the same story as every motor we make.
     샘: 물량이 되면요. 1년에 트랙터 천 대를 만들면 원가가 떨어져요. 우리가 만드는 모든 모터가 그랬어요.
 
-107. JO: A thousand tractors, when I've built eight.
+107. JO: A thousand tractors? I've built eight.
     조: 천 대요? 전 여덟 대 만들었는데.
 
 108. SAM: We built six hundred motors a month when Nina found us. Now we build twelve hundred drone motors a month on one line alone. You start somewhere.
@@ -348,7 +348,7 @@
 111. GLORIA: There are two steps, and step one is the prototype. That's twenty motors for ten tractors at twenty-nine hundred each, because prototypes are expensive, plus a hundred and twenty thousand in NRE.
     글로리아: 두 단계예요. 1단계는 시제품이고, 트랙터 열 대용 모터 스무 개를 개당 2,900달러에 해요. 시제품은 비싸니까요. 거기에 NRE 12만 달러가 붙어요.
 
-112. TYLER: NRE, is that another one of those letters I'm supposed to know?
+112. TYLER: NRE? Is that another one of those abbreviations I'm supposed to know?
     타일러: NRE요? 제가 알아야 하는 또 다른 약자예요?
 
 113. GLORIA: It's non-recurring engineering. In plain English, it's the one-time cost of designing something new, like Wen's time, the tooling, and the testing. You pay it once and never again.
@@ -396,7 +396,7 @@
 127. SAM: On the hood of a tractor, with the sun going down behind a cherry orchard.
     샘: 체리 과수원 뒤로 해가 지는데 트랙터 보닛 위에서라니.
 
-128. TYLER: Somebody take a picture, this is a brochure.
+128. TYLER: Somebody take a picture, because that's a brochure right there.
     타일러: 누가 사진 좀 찍어요. 이거 안내 책자감이에요.
 
 129. HAL: My grandfather planted these trees with a horse in nineteen twenty-six, and I'm going to tell him at the cemetery that we're finally getting rid of the diesel.
@@ -408,13 +408,13 @@
 131. HAL: First the test, and then the cemetery.
     할: 먼저 시험, 그다음에 묘지.
 
-132. WEN: Jo, may I ask why you chose us, when you could have waited for the pause to continue like many companies will?
-    웬: 조, 왜 우리를 골랐는지 물어봐도 돼요? 많은 회사처럼 유예가 계속되길 기다릴 수도 있었잖아요.
+132. WEN: Jo, may I ask why you chose us? You could have waited and hoped the pause would continue, like many companies will.
+    웬: 조, 왜 우리를 골랐는지 물어봐도 돼요? 많은 회사처럼 유예가 계속되길 바라면서 기다릴 수도 있었잖아요.
 
 133. JO: Because hope isn't a supply chain. My dad told me that. He ran a parts store in Flint for thirty years. He watched a lot of factories hope.
     조: 희망은 공급망이 아니니까요. 아빠가 해 준 말이에요. 플린트에서 30년 동안 부품 가게를 했어요. 공장들이 희망만 품는 걸 많이 봤죠.
 
-134. SAM: Flint, huh, my dad would like your dad.
+134. SAM: Flint, huh? My dad would like your dad.
     샘: 플린트라. 우리 아버지가 그쪽 아버지를 좋아하시겠네요.
 
 135. JO: Everybody's dad would like my dad. He's dead, but they would.
@@ -423,8 +423,8 @@
 136. SAM: I'm sorry, Jo. He sounds like a man who would've liked Betsy.
     샘: 유감이에요, 조. 베치를 좋아하셨을 분 같네요.
 
-137. JO: Don't be. He'd be happy about today, because he hated Ningbo, not the people, but the waiting.
-    조: 그러지 마요. 오늘 일을 기뻐하셨을 거예요. 닝보를, 사람들 말고 기다리는 걸 싫어했거든요.
+137. JO: Don't be. He'd be happy about today. He hated Ningbo, not the people but the waiting.
+    조: 그러지 마요. 오늘 일을 기뻐하셨을 거예요. 닝보를 싫어했거든요. 사람들 말고 기다리는 걸요.
 
 138. TYLER: Sam, quick update. Patty says the four test motors for Hank's spraying drones shipped to Nebraska this morning, on time.
     타일러: 샘, 짧게 보고요. 패티 말로는 행크 방제 드론용 시험 모터 네 개가 오늘 아침 네브래스카로 제때 출하됐대요.
@@ -435,7 +435,7 @@
 140. TYLER: And Earl says the hundred and forty FX-A7 fan motors for the co-op are on Betsy, and they ship the thirteenth.
     타일러: 그리고 얼 말로는 협동조합 FX-A7 팬 모터 백사십 개가 베치에 올라가 있고 13일에 출하된대요.
 
-141. JO: Fan motors, drone motors, and tractor motors mean you're everywhere in farm country now.
+141. JO: Fan motors, drone motors, and now tractor motors. You're everywhere in farm country now.
     조: 팬 모터, 드론 모터, 트랙터 모터까지, 이제 농촌 어디에나 계시네요.
 
 142. SAM: Two months ago, I didn't know anybody in Iowa.
@@ -453,7 +453,7 @@
 146. WEN: I have some idea. I used to test things in my apartment freezer in graduate school.
     웬: 조금은 알아요. 대학원 때 제 아파트 냉동실에서 이것저것 시험했거든요.
 
-147. JO: Sam, one last thing about the back of my card, so do you remember what it says?
+147. JO: Sam, one last thing. Do you remember what it says on the back of my card?
     조: 샘, 마지막으로 제 명함 뒷면 말인데, 뭐라고 써 있는지 기억해요?
 
 148. SAM: It says, "Tractors don't need to be fast. They need to be stubborn."

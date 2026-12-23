@@ -27,7 +27,7 @@
 004. RENATA: The last thing we signed under it was the lease for our Mexico warehouse. Gene cried a little.
     레나타: 마지막으로 이 밑에서 서명한 건 멕시코 창고 임대 계약이었어요. 진이 좀 울었어요.
 
-005. GENE: I did not cry, I had something in my eye, a small piece of Mexico.
+005. GENE: I did not cry. I had something in my eye, a small piece of Mexico.
     진: 안 울었어요. 눈에 뭐가 들어갔지, 멕시코 한 조각이.
 
 006. TYLER: Is that what's happening to your eye right now?
@@ -39,13 +39,13 @@
 008. RENATA: Supply agreement, Ironjaw Tools and Ferrox Motion. Three years. Year one, four hundred thousand motors, with an option for two hundred thousand more if the spring goes well.
     레나타: 공급 계약, 아이언조 툴스와 페록스 모션. 3년. 첫해 모터 40만 개, 봄 장사가 잘되면 20만 개 추가 옵션.
 
-009. SAM: It's ten forty a motor, fixed for two years, at net forty-five, with priority supply and Wen's team in Canton for the launch month.
-    샘: 모터당 10달러 40센트에 2년 고정, 45일 지급, 우선 공급, 그리고 출시 첫 달엔 웬 팀이 캔턴에 상주하고요.
+009. SAM: It's ten forty a motor, fixed for two years, on net forty-five terms, with priority supply and Wen's team in Canton for the launch month.
+    샘: 모터당 10달러 40센트에 2년 고정, 45일 지급 조건, 우선 공급, 그리고 출시 첫 달엔 웬 팀이 캔턴에 상주하고요.
 
 010. WEN: And no exclusivity, on page eleven, which I checked twice.
     웬: 그리고 독점 없음, 11쪽에 있어요. 두 번 확인했어요.
 
-011. GENE: She checked it four times, because our lawyer counted, and he said he's never been read so carefully.
+011. GENE: She checked it four times. Our lawyer counted, and he said he's never been read so carefully.
     진: 네 번 확인했어요. 우리 변호사가 셌는데, 그렇게 꼼꼼하게 읽힌 건 처음이래요.
 
 012. WEN: He had a comma in the wrong place on page six.
@@ -54,7 +54,7 @@
 013. RENATA: And she was right, because it changed who pays for freight.
     레나타: 그리고 그 말이 맞았어요. 그것 때문에 운송비를 누가 내느냐가 바뀌더라고요.
 
-014. SAM: Ben's on the phone, so Ben, is there anything before we sign?
+014. SAM: Ben's on the phone. Ben, is there anything before we sign?
     샘: 벤이 전화 연결돼 있어요. 벤, 서명 전에 할 말 있어요?
 
 015. BEN: Just the box. Renata, can you read me exactly what's printed on the drill box, word for word?
@@ -96,13 +96,13 @@
 027. GLORIA: You'll wear green if we win. If we lose, you'll wear whatever Loretta puts out.
     글로리아: 이기면 초록 입어. 지면 로레타가 꺼내 주는 거 입고.
 
-028. GENE: Okay, enough lawyers, because Sam, this is the part where we sign on the dotted line. This is my grandfather's pen, and it leaks, so hold it straight up.
+028. GENE: Okay, enough lawyers. Sam, this is the part where we sign on the dotted line. This is my grandfather's pen, and it leaks, so hold it straight up.
     진: 좋아요, 변호사 얘긴 그만. 샘, 이제 점선 위에 서명할 차례예요. 할아버지 펜인데 새니까, 똑바로 세워서 잡아요.
 
 029. SAM: Straight up, okay, and there it is, Samuel J. Kowalski.
     샘: 똑바로, 좋아요. 됐다, 새뮤얼 J. 코월스키.
 
-030. GENE: And Eugene R. Hollister, so there, now we're married.
+030. GENE: And Eugene R. Hollister. There, now we're married.
     진: 그리고 유진 R. 홀리스터. 됐어요, 이제 우리 결혼한 거예요.
 
 031. WEN: We're not married, we're non-exclusive.
@@ -111,8 +111,8 @@
 032. GENE: Then we're engaged, with an option.
     진: 그럼 옵션 포함해서 약혼한 걸로 하죠.
 
-033. RENATA: Sam, before we go to the plant. Something I've been meaning to say since November. When I called you, I didn't know if you were real. Everybody in this industry promises things.
-    레나타: 샘, 공장 가기 전에. 11월부터 하고 싶었던 말이 있어요. 전화했을 때 당신이 진짜인지 몰랐어요. 이 업계는 다들 약속을 하거든요.
+033. RENATA: Sam, before we go to the plant, there's something I've been meaning to say since November. When I called you, I didn't know if you were real. Everybody in this industry promises things.
+    레나타: 샘, 공장 가기 전에, 11월부터 하고 싶었던 말이 있어요. 전화했을 때 당신이 진짜인지 몰랐어요. 이 업계는 다들 약속을 하거든요.
 
 034. SAM: And now? What changed your mind about us?
     샘: 그럼 지금은요? 뭐가 우리에 대한 생각을 바꿨어요?
@@ -129,7 +129,7 @@
 038. EARL: That's the real deal, because metal don't lie.
     얼: 그게 진짜배기지. 쇠는 거짓말 안 하거든.
 
-039. GENE: Neither does my grandfather's pen, because look at my hand, with ink everywhere. Come on, the truck's waiting.
+039. GENE: Neither does my grandfather's pen. Look at my hand, there's ink everywhere. Come on, the truck's waiting.
     진: 우리 할아버지 펜도 거짓말 안 하죠. 내 손 좀 봐요, 잉크 범벅이에요. 가요, 트럭이 기다려요.
 
 040. WEN: Gene, you should wash that before you shake hands with anyone.
@@ -141,7 +141,7 @@
 042. SAM: Dwayne, this is Earl, our production manager, who makes sure every motor passes Betsy.
     샘: 드웨인, 이쪽은 얼, 우리 생산 반장이에요. 모든 모터가 베치를 통과하는지 챙기는 사람이죠.
 
-043. DWAYNE: Earl, I've heard about you, because they say you can hear a bad bearing from across the room.
+043. DWAYNE: Earl, I've heard about you. They say you can hear a bad bearing from across the room.
     드웨인: 얼, 얘기 들었어요. 방 건너편에서도 나쁜 베어링 소리를 듣는다면서요.
 
 044. EARL: From across the parking lot, on a good day.
@@ -174,16 +174,16 @@
 053. RUSTY: So do contractors, believe me.
     러스티: 시공업자도 그래, 진짜로.
 
-054. GENE: Okay, everybody, gather around, because this is the first pallet, two hundred and forty Ironjaw FX20 drills going to the Hammerline distribution center in Indianapolis, and then to stores in the Midwest.
+054. GENE: Okay, everybody, gather around. This is the first pallet: two hundred and forty Ironjaw FX20 drills, going to the Hammerline distribution center in Indianapolis and then to stores across the Midwest.
     진: 자, 여러분, 모여 봐요. 이게 첫 팰릿이에요. 아이언조 FX20 드릴 240대가 인디애나폴리스 해머라인 물류센터로 갔다가 중서부 매장들로 나가요.
 
-055. TYLER: Kim Duffy's on the phone, because she wants to hear the truck leave.
+055. TYLER: Kim Duffy's on the phone. She wants to hear the truck leave.
     타일러: 킴 더피가 전화 연결돼 있어요. 트럭 떠나는 소리 듣고 싶대요.
 
-056. KIM: I want to hear it, and I want a picture. My district manager doesn't believe me. He thinks I made Ohio drills up.
+056. KIM: I want to hear it, and I want a picture. My district manager doesn't believe me. He thinks I made up the Ohio drills.
     킴: 소리도 듣고 사진도 원해요. 지역 관리자가 안 믿어요. 제가 오하이오산 드릴을 지어낸 줄 알아요.
 
-057. SAM: Kim, thank you, because you started this, you know, in a back office, in four minutes.
+057. SAM: Kim, thank you. You started this, you know, in a back office, in four minutes.
     샘: 킴, 고마워요. 이거 당신이 뒤쪽 사무실에서 4분 만에 시작한 거 알죠.
 
 058. KIM: I didn't start anything. I made a request. Six stores, two endcaps each, starting February fifteenth. If the return rate stays under three percent for eight weeks, corporate expands it to forty stores across the Midwest.
@@ -228,7 +228,7 @@
 071. TYLER: You've been saying it for ten years, so it's public domain now.
     타일러: 10년째 하시잖아요. 이제 공공재예요.
 
-072. DWAYNE: Before the truck goes, somebody has to drill the first hole, because that's a tradition, which I just made up.
+072. DWAYNE: Before the truck goes, somebody has to drill the first hole. It's a tradition, and I just made it up.
     드웨인: 트럭 떠나기 전에 누가 첫 구멍을 뚫어야 해. 그게 전통이거든, 방금 만들었지만.
 
 073. GENE: Sam, you should do it.
@@ -240,16 +240,16 @@
 075. WEN: I've never used a drill, not once, because I only test them.
     웬: 저 드릴 한 번도 써 본 적 없어요. 시험만 해 봤거든요.
 
-076. DWAYNE: Then it's time, lady, so hold it like this, with both hands, and don't push, just let the motor do the work.
+076. DWAYNE: Then it's time, lady. Hold it like this, with both hands, and don't push. Just let the motor do the work.
     드웨인: 그럼 때가 됐네, 아가씨. 이렇게 두 손으로 잡고, 밀지 말고 모터가 일하게 둬요.
 
-077. WEN: Let the motor do the work, which is exactly what I'd tell a customer.
-    웬: 모터가 일하게 둬라, 제가 고객한테 할 말이랑 똑같네요.
+077. WEN: "Let the motor do the work." That's exactly what I'd tell a customer.
+    웬: "모터가 일하게 둬라." 제가 고객한테 할 말이랑 똑같네요.
 
-078. RUSTY: Go on, because it won't bite.
+078. RUSTY: Go on, it won't bite.
     러스티: 해 봐, 안 물어.
 
-079. WEN: Okay, it's through, and that was… very easy, because it didn't hiccup and it didn't kick.
+079. WEN: Okay, it's through, and that was… very easy. It didn't hiccup, and it didn't kick.
     웬: 좋아요, 뚫렸어요. 그거… 아주 쉬웠어요. 딸꾹질도 안 하고 튀지도 않았어요.
 
 080. DWAYNE: That's the Governor, so tell it I said hi.
@@ -276,7 +276,7 @@
 087. EARL: A small piece of Canton.
     얼: 캔턴 한 조각이요.
 
-088. GLORIA: Sam, Gene's accounts payable just emailed me, because they want to know where to send the first invoice payment, and they're paying early.
+088. GLORIA: Sam, Gene's accounts payable people just emailed me. They want to know where to send the first payment, and they're paying early.
     글로리아: 샘, 진네 회사 미지급금 담당이 방금 메일 보냈어. 첫 대금을 어디로 보내면 되냐는데, 일찍 낸대.
 
 089. SAM: Early? Nobody pays early. In ten years, I've had customers pay late, pay half, and pay in cash in a paper bag, but nobody has ever paid early.
@@ -292,10 +292,10 @@
     스탠: 도나, 나 여기 40년 다녔는데, 파이 먹기 전에 나간 적 한 번도 없다.
 
 093. DONNA: That's why you're my favorite, Stan.
-    도나: 그래서 할아버님이 제일 좋아요, 스탠.
+    도나: 그래서 제가 스탠을 제일 좋아하잖아요.
 
 094. ERIN: Sam, your daughter's on video, and she wants to say hi to everybody.
-    에린: 샘, 딸이 영상통화로 들어왔어. 다들한테 인사하고 싶대.
+    에린: 샘, 딸이 영상통화로 들어왔어. 모두한테 인사하고 싶대.
 
 095. LILY: Hi, everybody! I'm in the engineering library, and I'm whispering, because a guy across the table is giving me a look.
     릴리: 안녕하세요, 여러분! 저 공대 도서관인데, 맞은편 남자가 쳐다봐서 속삭이는 거예요.
@@ -318,7 +318,7 @@
 101. LILY: Good. Also, I submitted my co-op application on Monday through the Purdue system, like everybody else.
     릴리: 좋아요. 그리고 월요일에 다른 사람들처럼 퍼듀 시스템으로 코업 지원서 냈어요.
 
-102. WEN: I saw it, because it came into the system with forty-three others, and Earl and I interview the top ten in February.
+102. WEN: I saw it. It came into the system with forty-three others, and Earl and I interview the top ten in February.
     웬: 봤어요. 다른 마흔세 명이랑 같이 시스템에 들어왔는데, 2월에 얼이랑 제가 상위 열 명 면접 봐요.
 
 103. LILY: Am I in the top ten?
@@ -339,13 +339,13 @@
 108. LILY: I have to go, because the guy is giving me a bigger look. Love you all, and save me a slice of the coconut.
     릴리: 가야 해요, 그 남자가 더 크게 쳐다봐요. 다들 사랑해요, 코코넛 한 조각 남겨 줘요.
 
-109. GLORIA: Okay, everybody, before the pie, I brought the board from the plant. Tyler, hold it up higher, because you're tall, so use it.
+109. GLORIA: Okay, everybody, before the pie, I brought the board from the plant. Tyler, hold it up higher. You're tall, so use it.
     글로리아: 좋아, 다들, 파이 전에 공장에서 칠판 가져왔어. 타일러, 더 높이 들어 봐. 키 크잖아, 써먹어.
 
 110. TYLER: This thing weighs forty pounds, Gloria. You made me carry it in from the truck, through the snow, past the pie case.
     타일러: 이거 40파운드 나가요, 글로리아. 트럭에서 눈 속을 지나 파이 진열장 옆으로 저보고 들고 오게 하셨잖아요.
 
-111. GLORIA: Then hold it with both hands, and listen: "Customers who don't expire: one hundred thirteen," because Ironjaw makes a hundred and thirteen.
+111. GLORIA: Then hold it with both hands, and listen: "Customers who don't expire: one hundred thirteen." With Ironjaw, that makes a hundred and thirteen.
     글로리아: 그럼 두 손으로 들어. 들어 봐. "만료되지 않는 고객: 113." 아이언조로 113이 됐어.
 
 112. PATTY: And it's in green!
@@ -357,7 +357,7 @@
 114. DARNELL: And what about the other line, the one at the bottom?
     대넬: 그럼 맨 밑에 있는 다른 줄은요?
 
-115. GLORIA: "Our advantage expires: January tenth, 2027, question mark." January tenth came and went while I watched the news all weekend, so did anybody in this building change a single order because of it?
+115. GLORIA: "Our advantage expires: January tenth, 2027, question mark." January tenth came and went while I watched the news all weekend. Did anybody in this building change a single order because of it?
     글로리아: "우리 우위는 만료된다: 2027년 1월 10일, 물음표." 1월 10일은 내가 주말 내내 뉴스 보는 사이에 왔다 갔어. 그거 때문에 이 건물에서 주문 하나라도 바꾼 사람 있어?
 
 116. EARL: Not one order, Gloria.
@@ -366,7 +366,7 @@
 117. GLORIA: Not one, so I'm erasing it after two years and three months. Jayden, you do it, because you're the youngest.
     글로리아: 하나도. 그래서 2년 3개월 만에 지울 거야. 제이든, 네가 해. 네가 제일 어리잖아.
 
-118. JAYDEN: Me? Are you sure, because the night cleaners are going to be so confused?
+118. JAYDEN: Me? Are you sure? The night cleaners are going to be so confused.
     제이든: 제가요? 확실해요? 야간 청소팀 엄청 헷갈려하겠는데.
 
 119. GLORIA: Let them be confused, and wipe it.
@@ -384,7 +384,7 @@
 123. STAN: Why would I? Two bike mechanics from Dayton taught the world to fly, so a guy from Moraine can mention his thirty-two years now and then, especially at Lou's, with pie on the table.
     스탠: 왜 잊게 둬? 데이턴의 자전거 정비공 둘이 세상에 나는 법을 가르쳤는데, 모레인 출신 남자가 가끔 자기 32년 얘기 좀 해도 되지. 특히 루스에서, 식탁에 파이가 있을 땐.
 
-124. TYLER: Okay, last thing before pie, I made mugs, one for everybody. Don't be mad, Gloria, because I paid for them myself.
+124. TYLER: Okay, last thing before pie: I made mugs, one for everybody. Don't be mad, Gloria, because I paid for them myself.
     타일러: 좋아요, 파이 전에 마지막으로, 다들 하나씩 머그컵 만들었어요. 화내지 마세요, 글로리아, 제 돈으로 냈어요.
 
 125. GLORIA: And what do they say?
@@ -441,7 +441,7 @@
 142. ERIN: "Precision is a form of kindness." Sam. That's an ER nurse sentence. That's a surgeon who's had to tell a family bad news.
     에린: "정밀함은 친절의 한 형태입니다." 샘. 그건 응급실 간호사가 하는 문장이야. 가족한테 나쁜 소식을 전해 본 외과의가 하는 말이지.
 
-143. GLORIA: Medical devices, Sam, and do you know what that means? It means the FDA, quality systems, audits, and paperwork you've never seen in your life, and I've seen you sign a forty-page contract without reading page six.
+143. GLORIA: Medical devices, Sam. Do you know what that means? It means the FDA, quality systems, audits, and paperwork you've never seen in your life, and I've seen you sign a forty-page contract without reading page six.
     글로리아: 의료기기라니, 샘, 그게 무슨 뜻인지 알아? FDA, 품질 시스템, 감사, 평생 본 적 없는 서류야. 그리고 난 네가 6쪽도 안 읽고 40쪽짜리 계약서에 서명하는 걸 봤어.
 
 144. WEN: Small motors that run very slow and very smooth, with no magnetic noise near the patient. Gloria, that's exactly what we're best at, and nobody has asked us for it until now.
@@ -462,7 +462,7 @@
 149. SAM: "Dear Dr. Karim. Tuesday works. I'll bring my CTO, and she'll bring questions. Sam Kowalski." Sent.
     샘: "카림 박사님께. 화요일 좋습니다. CTO를 데려가겠습니다. 그 사람은 질문을 가져갈 거고요. 샘 코월스키." 보냄.
 
-150. WEN: Sam, you said yes before you finished your pie, again, so what spins on Tuesday?
+150. WEN: Sam, you said yes before you finished your pie, again. So what spins on Tuesday?
     웬: 샘, 파이 다 먹기도 전에 또 '네'라고 했어요. 그럼 화요일엔 뭐가 돌아가죠?
 
 ---

@@ -189,8 +189,8 @@
 058. SAM: I'm sorry. I'm so sorry. I didn't see it, because I was looking at everything except you.
     샘: 미안해, 정말 미안해. 당신 빼고 다 보고 있느라 못 봤어.
 
-059. ERIN: You saw it in February in the hospital, when your dad was on the table and I was working the floor, and you watched me triage eleven people with two nurses out sick. You said, "You never did," remember?
-    에린: 2월에 병원에서 봤잖아. 아버님이 수술대에 계시고 내가 응급실에서 일할 때, 간호사 둘이 병가 낸 상태로 열한 명 트리아지하는 걸 봤지. "당신 한 번도 그런 말 안 했잖아" 했잖아, 기억나?
+059. ERIN: You saw it in February in the hospital, when your dad was on the table and I was working the floor, and you watched me triage eleven people with two nurses out sick. Afterward you said, "I'd never seen you do this," remember?
+    에린: 2월에 병원에서 봤잖아. 아버님이 수술대에 계시고 내가 응급실에서 일할 때, 간호사 둘이 병가 낸 상태로 열한 명 트리아지하는 걸 봤지. 끝나고 당신이 "당신이 이러는 거 한 번도 본 적 없었어" 했잖아, 기억나?
 
 060. SAM: I'd never watched you work, not once in twenty-two years.
     샘: 22년 동안 한 번도 당신 일하는 걸 본 적이 없었어.

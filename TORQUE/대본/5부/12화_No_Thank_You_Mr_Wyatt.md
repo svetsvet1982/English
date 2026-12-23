@@ -15,13 +15,13 @@
 
 ## 대본
 
-001. LINDA: This is box forty, the last one, with serial numbers nineteen-sixty-one to two thousand, so open it, please, Mr. Novak.
+001. LINDA: This is box forty, the last one, serial numbers nineteen sixty-one to two thousand. Please open it, Mr. Novak.
     린다: 40번 상자, 마지막 거예요. 일련번호 1961번부터 2000번까지. 노박 씨, 열어 주세요.
 
 002. TYLER: Opening box forty, with forty motors in foam inserts, test certificates on top, and lot numbers on every certificate.
     타일러: 40번 상자 엽니다. 모터 40개, 폼 완충재에 들어 있고, 위에 시험 성적서가 있어요. 성적서마다 로트 번호가 있고요.
 
-003. LINDA: I'm going to pick three at random, and don't tell me which ones are your favorites.
+003. LINDA: I'm going to pick three at random. Don't tell me which ones are your favorites.
     린다: 무작위로 세 개 고를게요. 어느 게 제일 아끼는 건지 말하지 마세요.
 
 004. EARL: They're all my favorites, ma'am.
@@ -39,10 +39,10 @@
 008. PATTY: No, it isn't.
     패티: 아니요, 없어요.
 
-009. LINDA: Then I didn't see it. Mr. Washington, put them on your test stand for the full acceptance test, thermal, vibration, and endurance, and I'll watch the whole thing.
+009. LINDA: Then I didn't see it. Mr. Washington, put them on your test stand for the full acceptance test: thermal, vibration, and endurance. I'll watch the whole thing.
     린다: 그럼 전 못 본 거예요. 워싱턴 씨, 시험대에 올려 주세요. 열, 진동, 내구 전체 수락 시험이요. 처음부터 끝까지 지켜볼게요.
 
-010. EARL: Betsy, you heard the lady, now show her what you've got.
+010. EARL: Betsy, you heard the lady. Now show her what you've got.
     얼: 베치, 이분 말 들었지. 실력 보여 드려.
 
 011. LINDA: You talk to your equipment, I see.
@@ -54,13 +54,13 @@
 013. WEN: Motor nineteen sixty-four is at full power in forty-five degrees ambient, to simulate a hot day in the desert.
     웬: 1964번 모터, 주변 온도 45도에서 최대 출력이에요. 사막의 더운 날을 재현하는 거예요.
 
-014. MARCUS: Winding temperature is ninety-one, then ninety-three, and now it's holding at ninety-four, when the limit is one-twenty.
+014. MARCUS: Winding temperature is ninety-one, then ninety-three, and now it's holding at ninety-four. The limit is one-twenty.
     마커스: 권선 온도 91, 93, 이제 94에서 유지 중이에요. 한계는 120이고요.
 
 015. LINDA: And what about the vibration test with the new Korean bearings?
     린다: 진동 시험은요? 새 한국산 베어링으로요.
 
-016. EARL: It's smooth as butter, you could balance a coin on her.
+016. EARL: It's smooth as butter. You could balance a coin on her.
     얼: 버터처럼 부드러워. 동전 세워도 돼.
 
 017. TYLER: Can I try? I've always wanted to do the coin thing.
@@ -72,7 +72,7 @@
 019. LINDA: Number two thousand, Patty's motor. This is the endurance test, thirty minutes at eighty percent and then a stop-start cycle, like a soldier flying it hard all night.
     린다: 2000번, 패티 씨 모터예요. 내구 시험이에요. 80퍼센트로 30분, 그다음 정지·시동 반복이요. 병사가 밤새 거칠게 날리는 것처럼요.
 
-020. PATTY: I can't watch, just tell me when it's over.
+020. PATTY: I can't watch. Just tell me when it's over.
     패티: 못 보겠어요. 끝나면 말해 주세요.
 
 021. GLORIA: Patty, you assembled a motor that's about to go to the Army, so watch it. You earned it.
@@ -81,7 +81,7 @@
 022. WEN: After thirty minutes, the temperature is flat, and after two hundred stop-start cycles, there are no faults and no drift.
     웬: 30분 지났어요. 온도 평탄해요. 정지·시동 200회, 오류 없음, 편차 없음.
 
-023. LINDA: All three pass, and I've seen your data for every serial number, your auditor's report, your counterfeit report, and Halcyon's flight test report.
+023. LINDA: All three pass. And I've seen your data for every serial number, your auditor's report, your counterfeit report, and Halcyon's flight test report.
     린다: 세 개 다 통과예요. 일련번호별 데이터, 감사관 보고서, 위조품 보고서, 할시온 비행 시험 보고서까지 다 봤어요.
 
 024. SAM: And? Please tell me that's a good face, Linda.
@@ -93,7 +93,7 @@
 026. TYLER: Yes! Yes, yes, yes, we did it!
     타일러: 예스! 예스, 예스, 예스, 해냈어요!
 
-027. LINDA: Mr. Novak, please don't hug me, it's not in the agreement.
+027. LINDA: Mr. Novak, please don't hug me. It's not in the agreement.
     린다: 노박 씨, 안지 마세요. 협약서에 없는 내용이에요.
 
 028. TYLER: Copy that, I'll hug Earl instead.
@@ -108,8 +108,8 @@
 031. SAM: Thank you, Linda, for everything, even for the rules.
     샘: 고마워요, 린다. 전부 다요. 규정까지도요.
 
-032. LINDA: Don't thank me for the rules, nobody does. Now for the bad news, which comes with congratulations. Now the real paperwork starts.
-    린다: 규정 때문에 고마워하지 마세요. 아무도 안 그래요. 이제 나쁜 소식이에요, 축하와 함께 오는. 이제 진짜 서류 작업이 시작됩니다.
+032. LINDA: Don't thank me for the rules. Nobody does. Here's the bad news that comes with the congratulations. Now the real paperwork starts.
+    린다: 규정 때문에 고마워하지 마세요. 아무도 안 그래요. 이제 축하와 함께 오는 나쁜 소식이요. 이제 진짜 서류 작업이 시작됩니다.
 
 033. GLORIA: If that's the real paperwork, what was the last three months?
     글로리아: 진짜 서류 작업이라니. 그럼 지난 석 달은 뭐였는데?
@@ -123,7 +123,7 @@
 036. LINDA: Then get in line today. Mr. Kowalski, one more thing about Dr. Liu's waiver. I asked this morning, and it's still under review.
     린다: 그럼 오늘 줄 서세요. 코왈스키 씨, 하나 더요. 리우 박사님 웨이버, 오늘 아침에 물어봤는데 아직 검토 중이에요.
 
-037. WEN: Still under review is better than "no" in government, right?
+037. WEN: "Still under review" is better than "no" in government, right?
     웬: 아직 검토 중이라. 정부에선 그게 "안 된다"보단 낫죠?
 
 038. LINDA: In government, "under review" can last longer than some marriages, but it's not "no." And Dr. Liu, I wrote a note in your file saying the firewall plan worked, and that the person outside the fence wrote page forty-one.
@@ -150,14 +150,14 @@
 045. SAM: I'll tell you where we are, and I'll be honest, since you were honest with me in November.
     샘: 어디까지 왔는지 말씀드릴게요. 솔직하게요. 11월에 저한테 솔직하셨으니까요.
 
-046. WYATT: I appreciate that, honesty saves everybody a lot of time.
+046. WYATT: I appreciate that. Honesty saves everybody a lot of time.
     와이엇: 감사합니다. 솔직함은 모두의 시간을 아껴 주죠.
 
 047. SAM: We're grateful for the offer. The money is real, and the country needs what we build, but we won't accept the golden share in any form. That's our walk-away point.
     샘: 제안은 감사해요. 돈은 진짜고, 나라엔 우리가 만드는 게 필요하죠. 하지만 황금주는 어떤 형태로도 받지 않겠습니다. 그게 우리가 물러설 수 없는 선이에요.
 
 048. WYATT: You said walk-away point, so you've been talking to lawyers.
-    와이엇: 결렬 기준점이라. 변호사들이랑 얘기하셨군요.
+    와이엇: 물러설 수 없는 선이라. 변호사들이랑 얘기하셨군요.
 
 049. BEN: Just one, but a very expensive one.
     벤: 한 명이요. 아주 비싼 한 명.
@@ -195,7 +195,7 @@
 060. WYATT: So what you're saying is no.
     와이엇: 그러니까 거절하신다는 거군요.
 
-061. SAM: I'm saying no to the golden share, but not to you, because we have a counterproposal.
+061. SAM: I'm saying no to the golden share, not to you. We have a counterproposal.
     샘: 황금주를 거절하는 거지, 당신을 거절하는 게 아니에요. 역제안이 있어요.
 
 062. WYATT: I'm listening. Show me what you've got, Mr. Kowalski.
@@ -208,12 +208,12 @@
     와이엇: 2,500만이라. 제가 제안한 것의 절반이네요.
 
 065. GLORIA: Half, because we don't need fifty right now. We need twenty-five, and we can pay it back. Mr. Wyatt, I was a banker for twenty-five years, and I don't borrow what I don't need.
-    글로리아: 절반이요. 지금은 5천만이 필요 없거든요. 2,500만이 필요하고, 갚을 수 있어요. 와이엇 씨, 나 25년 은행원이었어요. 필요 없는 돈은 안 빌려요.
+    글로리아: 절반이요. 지금은 5천만이 필요 없거든요. 2,500만이 필요하고, 갚을 수 있어요. 와이엇 씨, 저 25년 은행원이었어요. 필요 없는 돈은 안 빌려요.
 
 066. WYATT: And what about the grant, the fifteen million?
     와이엇: 보조금은요? 1,500만 달러.
 
-067. GLORIA: We don't want it, free money always has the most strings.
+067. GLORIA: We don't want it. Free money always has the most strings.
     글로리아: 안 받아요. 공짜 돈에 끈이 제일 많이 달려 있거든요.
 
 068. WYATT: That's a very unusual thing to hear in my office.
@@ -237,7 +237,7 @@
 074. WYATT: So the government would know, it just couldn't say no.
     와이엇: 그러니까 정부는 알게 되지만 안 된다고는 못 한다는 거군요.
 
-075. BEN: The government can always say no through the normal process, Mr. Wyatt. A foreign buyer still goes through security review. We're not asking you to give up the law, we're asking you not to add a private key on top of it.
+075. BEN: The government can always say no through the normal process, Mr. Wyatt. A foreign buyer still goes through security review. We're not asking you to give up the law. We're asking you not to add a private key on top of it.
     벤: 정부는 언제든 정상 절차로 안 된다고 할 수 있어요, 와이엇 씨. 외국 구매자는 여전히 안보 심사를 거치니까. 법을 포기하라는 게 아니라, 그 위에 개인 열쇠를 하나 더 얹지 말라는 거예요.
 
 076. WYATT: Mr. Kowalski, if I take this back to my boss, he's going to ask me one question: what does the country get?
@@ -252,7 +252,7 @@
 079. SAM: After the Covered List, a man in Nebraska told me somebody should have built the American version before they banned the Chinese one. We're going to build it, spraying drones and maybe tractors.
     샘: 대상 목록 발표 후에 네브래스카의 어떤 분이, 중국산을 금지하기 전에 누가 미국판을 만들어 놨어야 했다고 하더군요. 우리가 만들 거예요. 방제 드론, 어쩌면 트랙터도요.
 
-080. WYATT: That's a good line, mind if I use it?
+080. WYATT: That's a good line. Mind if I use it?
     와이엇: 좋은 말이네요. 써도 될까요?
 
 081. SAM: It's not mine, it's Hank's, but sure.
@@ -264,7 +264,7 @@
 083. SAM: Gloria says there's no off the record with you people.
     샘: 글로리아는 당신네 사람들한텐 비공식이 없다던데요.
 
-084. WYATT: She's mostly right, but here's my honest view. Most companies I visit say yes in the first meeting. They're scared, they need money, and I'm the man in the black car. You didn't say yes, you asked seven questions.
+084. WYATT: She's mostly right, but here's my honest view. Most companies I visit say yes in the first meeting. They're scared, they need money, and I'm the man in the black car. You didn't say yes. You asked seven questions.
     와이엇: 대체로 맞는 말씀이죠. 제 솔직한 생각은 이래요. 제가 찾아가는 회사 대부분은 첫 만남에서 예스 해요. 겁나고, 돈이 필요하고, 제가 검은 차 탄 사람이니까요. 근데 여러분은 예스 대신 질문 일곱 개를 했죠.
 
 085. BEN: Seven good ones, since nine looks nervous.
@@ -282,13 +282,13 @@
 089. BEN: The middle of three and five is four.
     벤: 3이랑 5의 중간은 4인데요.
 
-090. WYATT: The middle in Washington is wherever the last person who's still talking says it is. Let me make one call, I'll step outside.
+090. WYATT: The middle in Washington is wherever the last person who's still talking says it is. Let me make one call. I'll step outside.
     와이엇: 워싱턴의 중간은 마지막까지 말하는 사람이 정하는 곳이에요. 전화 한 통 할게요. 잠깐 나가 있겠습니다.
 
-091. TYLER: He's been outside for twenty minutes in minus twelve, is he okay?
+091. TYLER: He's been outside for twenty minutes in minus twelve. Is he okay?
     타일러: 밖에 20분째 있어요. 영하 12도에. 괜찮은 거예요?
 
-092. EARL: He's a Washington guy, and they're warm-blooded, living on coffee and power.
+092. EARL: He's a Washington guy. They're warm-blooded, and they live on coffee and power.
     얼: 워싱턴 사람이잖아. 피가 뜨거워. 커피랑 권력으로 사니까.
 
 093. GLORIA: Sam, if he comes back with no, what do we do?
@@ -300,7 +300,7 @@
 095. WEN: You mean Julian, "Speed is a strategy."
     웬: 줄리언 말이죠. "속도는 전략이다."
 
-096. SAM: And slow is a strategy too, it's just a cheaper one.
+096. SAM: And slow is a strategy too. It's just a cheaper one.
     샘: 느린 것도 전략이야. 더 싸게 먹힐 뿐이지.
 
 097. WYATT: Okay, I'm back, and my ears are frozen, but here's what I can do.
@@ -333,13 +333,13 @@
 106. WYATT: You've already said that, Mr. Kowalski.
     와이엇: 이미 말씀하셨잖아요, 코왈스키 씨.
 
-107. SAM: I know, I just wanted to say it politely one more time, because my father would want me to.
+107. SAM: I know. I just wanted to say it politely one more time, because my father would want me to.
     샘: 알아요. 그냥 한 번 더 정중하게 말하고 싶었어요. 아버지가 그러길 바라실 테니까요.
 
 108. WYATT: Then tell your father he won, and tell him he'd be welcome in Washington if he ever wants to negotiate for us.
     와이엇: 그럼 아버님께 이기셨다고 전해 주세요. 그리고 저희 쪽 협상가로 나서고 싶으시면 워싱턴에서 언제든 환영한다고요.
 
-109. SAM: He'd say no, he doesn't like Washington.
+109. SAM: He'd say no, because he doesn't like Washington.
     샘: 거절하실 거예요. 워싱턴 안 좋아하시거든요.
 
 110. WYATT: Nobody likes Washington, Mr. Kowalski, and that's how you know it's working.
@@ -348,7 +348,7 @@
 111. TYLER: The truck's backing up! Everybody, the Halcyon truck's at the dock for forty boxes!
     타일러: 트럭 후진해요! 다들, 할시온 트럭이 하역장에 왔어요! 상자 40개요!
 
-112. EARL: Patty, you load the last box, number forty, you earned it.
+112. EARL: Patty, you load the last box, number forty. You earned it.
     얼: 패티, 마지막 상자 40번은 네가 실어. 그럴 자격 있어.
 
 113. PATTY: Me? Earl, I'm going to cry.
@@ -360,7 +360,7 @@
 115. STAN: Did I miss it? Erin said three o'clock, so I took the bus.
     스탠: 내가 놓쳤냐? 에린이 세 시라길래 버스 타고 왔다.
 
-116. SAM: Dad! You didn't miss it, the truck's still here, so come stand next to me.
+116. SAM: Dad! You didn't miss it. The truck's still here, so come stand next to me.
     샘: 아버지! 안 놓치셨어요. 트럭 아직 있어요. 제 옆에 서세요.
 
 117. STAN: Two thousand motors for the Army, made in Moraine. In the war, before my time, GM built a lot of things for the Army, and my father was one of the guys who built them.
@@ -381,7 +381,7 @@
 122. GLORIA: Everybody, before the truck leaves, look at my board!
     글로리아: 다들! 트럭 떠나기 전에 내 칠판 봐!
 
-123. TYLER: It still says "Our advantage expires: November 2026," so you still didn't erase it.
+123. TYLER: It still says "Our advantage expires: November 2026." You still haven't erased it.
     타일러: "우리 우위의 유효기간: 2026년 11월." 아직도 안 지우셨네요.
 
 124. GLORIA: I'm never erasing it. But look under it at the new line in green, "Customers who don't expire: one." And runway is fourteen weeks.
@@ -390,13 +390,13 @@
 125. EARL: Fourteen weeks, and one customer who doesn't expire. Metal don't lie, Gloria, and neither does your board.
     얼: 14주. 유효기간 없는 고객 하나. 쇠는 거짓말 안 해, 글로리아. 네 칠판도 그렇고.
 
-126. ERIN: You're home before nine on a Tuesday, should I call a doctor?
+126. ERIN: You're home before nine on a Tuesday? Should I call a doctor?
     에린: 화요일인데 아홉 시 전에 집에 왔네. 의사 불러야 해?
 
 127. SAM: Call the whole emergency room. We delivered two thousand motors fifteen days early, and I said no to the golden share, and the government said okay.
     샘: 응급실 통째로 불러. 모터 2,000개 15일 일찍 납품했어. 그리고 황금주 거절했는데 정부가 좋다고 했어.
 
-128. ERIN: Sam, that's amazing, come here. I'm proud of you, and I'm proud that you're home.
+128. ERIN: Sam, that's amazing. Come here. I'm proud of you, and I'm proud that you're home.
     에린: 샘, 대단하다. 이리 와. 자랑스러워. 그리고 집에 와 줘서 그것도 자랑스러워.
 
 129. LILY: Dad! Grandpa texted me a picture of the truck with a thumbs up, and he's never sent me a thumbs up before.
@@ -405,7 +405,7 @@
 130. SAM: Grandpa's learning. How about you, Lil, any news from Purdue?
     샘: 할아버지도 배우시네. 넌 어때, 릴? 퍼듀에서 소식 있어?
 
-131. LILY: I got deferred, they want to see my grades from this semester and they'll decide in March.
+131. LILY: I got deferred. They want to see my grades from this semester, and they'll decide in March.
     릴리: 보류됐어. 이번 학기 성적을 보고 싶대. 3월에 결정한대.
 
 132. SAM: Deferred, but that's not a no.
@@ -420,7 +420,7 @@
 135. SAM: Iowa? I don't know anybody in Iowa.
     샘: 아이오와? 아이오와에 아는 사람 없는데.
 
-136. LILY: Open it! Nobody sends real letters anymore, it's like a letter out of the blue from the eighteen hundreds!
+136. LILY: Open it! Nobody sends real letters anymore. It's like a letter out of the blue from the eighteen hundreds!
     릴리: 열어 봐! 요즘 진짜 편지 보내는 사람 없잖아. 1800년대에서 난데없이 날아온 편지 같아!
 
 137. SAM: "Dear Mr. Kowalski. My name is Dale Amundsen. I farm corn and soybeans in Story County, Iowa, with my wife, Ruth. Same land my grandfather farmed."
@@ -430,7 +430,7 @@
     에린: 계속 읽어. 거기서 멈추지 마. 듣고 싶어.
 
 139. SAM: "I got your name from Hank Lindqvist in Nebraska. Hank says you're the only motor man in America who answered the phone on the worst day of his year and didn't hang up."
-    샘: "네브래스카의 행크 린드퀴스트한테서 성함을 들었습니다. 행크 말로는 자기 인생 최악의 날 전화를 받고 끊지 않은 모터쟁이는 미국에서 당신뿐이랍니다."
+    샘: "네브래스카의 행크 린드크비스트한테서 성함을 들었습니다. 행크 말로는 자기 1년 중 최악의 날 전화를 받고 끊지 않은 모터쟁이는 미국에서 당신뿐이랍니다."
 
 140. LILY: Hank, the drone guy you told me about!
     릴리: 행크! 그 드론 아저씨! 아빠가 얘기해 줬잖아.

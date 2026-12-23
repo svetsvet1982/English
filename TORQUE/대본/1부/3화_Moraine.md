@@ -246,8 +246,8 @@
 077. STAN: What I'm telling you is, know what you're selling. If you sell a company, fine, but if you sell Earl, and Gloria, and that Chinese lady who's smarter than all of us—
     스탠: 내가 하는 말은, 네가 뭘 파는지 알라는 거다. 회사를 파는 거면 괜찮아. 근데 얼이랑 글로리아랑, 우리 모두보다 똑똑한 그 중국 아가씨를 파는 거라면—
 
-078. SAM: Her name is Wen, Dad, and she's been American longer than she was anything else.
-    샘: 웬이에요, 아버지. 이름이 웬이고, 이제는 다른 어디 사람으로 산 세월보다 미국 사람으로 산 세월이 더 길어요.
+078. SAM: Her name is Wen, Dad. She's lived in Ohio for sixteen years, and this is her home now.
+    샘: 웬이에요, 아버지. 이름이 웬이고, 오하이오에서 산 지 16년이에요. 이제 여기가 그 사람 집이고요.
 
 079. STAN: Wen, I'm sorry. If you sell them, then you'd better be able to look them in the eye at the grocery store for the next twenty years, and that's all.
     스탠: 웬. 미안하다. 그 사람들을 파는 거라면, 앞으로 20년 동안 장 보러 가서 그 사람들 눈을 똑바로 볼 수 있어야 한다. 그게 다야.
