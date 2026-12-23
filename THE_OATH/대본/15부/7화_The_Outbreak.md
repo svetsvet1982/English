@@ -7,7 +7,7 @@
 > - 배경: 관저 부엌(2041년 3월 1일 금 새벽 5시 40분) → 상황실, 첫 보건 회의(오전 9시) → 오벌 오피스, 엘름허스트에서 온 전화(오후 3시 10분) → 관저 침실(밤 11시 30분)
 > - 등장인물: Dan, Elena, Dr. Lucy Amari(질병통제예방센터 역학자, 전화, 신규), Dr. Helen Voss(질병통제예방센터장, 신규), Dr. Tomás Ferreira(세계보건기구 긴급 대응 책임자, 화상, 신규), Gen. Anne McAllister, Secretary Miriam Adler, Ben, June, Owen, Dr. Raymond Osei(엘름허스트 병원장, 전화), Rose(전화), Agent Dana Whitfield
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "an outbreak", "a cluster", "human-to-human transmission", "incubation period", "doubling time", "the International Health Regulations", "a public health emergency of international concern", "contact tracing", "quarantine vs. isolation", "travel screening", "stigma"
+> - 이번 화의 핵심 표현: "an outbreak", "a cluster", "human-to-human transmission", "an epidemiologist", "doubling time", "the International Health Regulations", "a public health emergency of international concern", "contact tracing", "quarantine vs. isolation", "travel screening", "stigma"
 > - 복선/연결: 6화 포트 콜든 22건 · 12부 15화 엘름허스트·오세이 병원장 · 3화 확신 수준 · 8화 엘레나와 상황실의 경계 · 9화 '아무 일도 없었다'
 
 ---
@@ -29,11 +29,11 @@
 005. ELENA: She's on speaker now. Lucy, this is my husband, and he's mostly awake.
     엘레나: 지금 스피커폰이야. 루시, 우리 남편이야. 거의 깼어.
 
-006. AMARI: Good morning, Mr. President, and I'm sorry about the hour. I'm an epidemiologist, so we don't sleep, we just count.
-    아마리: 안녕하세요, 대통령님. 이른 시간에 죄송해요. 전 역학자라서 잠을 안 자요. 그냥 세죠.
+006. AMARI: Good morning, Mr. President, and I'm sorry about the hour. I'm an epidemiologist. We don't sleep, we just count.
+    아마리: 안녕하세요, 대통령님. 이른 시간에 죄송해요. 전 역학자예요. 저희는 잠을 안 자요. 그냥 세죠.
 
-007. DAN: An epidemiologist? Remind me what that is, because I haven't had coffee.
-    댄: 역학자요? 그게 뭔지 다시 알려 줘요. 아직 커피를 못 마셔서요.
+007. DAN: An epidemiologist? Remind me what that is. I haven't had coffee yet.
+    댄: 역학자요? 그게 뭔지 다시 알려 줘요. 아직 커피를 못 마셨어요.
 
 008. AMARI: It's a disease detective. We figure out who got sick, when, where, and from whom, and then we try to stop the next person.
     아마리: 질병 탐정이요. 누가, 언제, 어디서, 누구한테서 병에 걸렸는지 알아내고, 다음 사람을 막으려고 하죠.
@@ -44,8 +44,8 @@
 010. AMARI: On Monday, Port Calden had twenty-two cases. Today it has sixty-one. And Lusenia reported it to the World Health Organization on Wednesday.
     아마리: 월요일에 포트 콜든은 22건이었어요. 오늘은 61건이에요. 그리고 루세니아가 수요일에 세계보건기구에 보고했어요.
 
-011. ELENA: That's sixty-one in five days, which is the first thing, Danny. Write it down.
-    엘레나: 닷새 만에 61건, 그게 첫 번째야, 대니. 적어 둬.
+011. ELENA: That's sixty-one in five days, and that's the first thing, Danny. Write it down.
+    엘레나: 닷새 만에 61건. 그게 첫 번째야, 대니. 적어 둬.
 
 012. DAN: Okay, sixty-one. What's the second thing? With you there's always a second.
     댄: 알았어, 61. 두 번째는 뭔데? 당신은 늘 두 번째가 있잖아.
@@ -56,8 +56,8 @@
 014. DAN: Why does that one matter so much? Explain it to me.
     댄: 그게 왜 그렇게 중요해? 설명해 줘.
 
-015. ELENA: Because nurses don't drink the same water as fishermen or eat the same food. They just stood next to sick people, so it spreads person to person.
-    엘레나: 간호사들은 어부들이랑 같은 물을 마시지도, 같은 음식을 먹지도 않으니까. 그냥 아픈 사람들 옆에 서 있었을 뿐이야. 그러니까 사람에서 사람으로 퍼지는 거야.
+015. ELENA: Because nurses don't drink the same water as fishermen or eat the same food. They just stood next to sick people, which means it spreads person to person.
+    엘레나: 간호사들은 어부들이랑 같은 물을 마시지도, 같은 음식을 먹지도 않으니까. 그냥 아픈 사람들 옆에 서 있었을 뿐이야. 사람에서 사람으로 퍼진다는 뜻이지.
 
 016. AMARI: That's human-to-human transmission, the phrase we always hope never to say.
     아마리: 사람 간 전파예요. 늘 절대 안 하길 바라는 말이죠.
@@ -74,16 +74,16 @@
 020. AMARI: Countries are afraid to report outbreaks, sir, because they lose tourists and trade, and people start using their name for a disease. Lusenia reported anyway.
     아마리: 나라들은 집단 발병을 보고하길 두려워해요, 대통령님. 관광객과 무역을 잃고, 사람들이 병에 나라 이름을 붙이기 시작하니까요. 그래도 루세니아는 보고했어요.
 
-021. DAN: Elena, what's the third thing? I know you have one, because you have the face.
+021. DAN: Elena, what's the third thing? I know you have one. You have the face.
     댄: 엘레나, 세 번째는 뭐야? 하나 있는 거 알아. 그 얼굴이잖아.
 
-022. ELENA: It's the doubling time, because the number of cases doubles about every four days. If nothing changes, sixty-one becomes a hundred and twenty by Tuesday.
-    엘레나: 배가 시간이야. 확진자 수가 대략 나흘마다 두 배가 되거든. 아무것도 안 바뀌면 61명이 화요일엔 120명이 돼.
+022. ELENA: It's the doubling time. The number of cases doubles about every four days, and if nothing changes, sixty-one becomes a hundred and twenty by Tuesday.
+    엘레나: 배가 시간이야. 확진자 수가 대략 나흘마다 두 배가 돼. 아무것도 안 바뀌면 61명이 화요일엔 120명이 되는 거지.
 
 023. DAN: And then it's two-forty, and then five hundred, and then a thousand.
     댄: 그다음 240, 그다음 5백, 그다음 천이겠네.
 
-024. ELENA: And then you stop counting in your head, because no one's head does it right. That's why we write it down.
+024. ELENA: And then you stop counting in your head. Nobody's head does it right, and that's why we write it down.
     엘레나: 그다음엔 머릿속으로 세는 걸 멈추게 돼. 누구 머리도 그걸 제대로 못 세거든. 그래서 적어 두는 거야.
 
 025. DAN: How sick do people actually get from it, Lucy?
@@ -134,8 +134,8 @@
 040. ADLER: So if we punish Lusenia, we teach every other country to hide.
     애들러: 그러니까 루세니아를 벌하면 다른 모든 나라한테 숨으라고 가르치는 거네요.
 
-041. FERREIRA: Exactly, because the next outbreak will be hidden based on what we do with this one.
-    페헤이라: 정확해요. 다음 발병은 우리가 이번 걸 어떻게 다루느냐에 따라 숨겨질 거예요.
+041. FERREIRA: Exactly. Whether the next outbreak gets hidden depends on what we do with this one.
+    페헤이라: 정확해요. 다음 발병이 숨겨질지는 우리가 이번 걸 어떻게 다루느냐에 달렸어요.
 
 042. DAN: Is WHO going to declare an emergency this week?
     댄: 세계보건기구가 이번 주에 비상사태를 선언할 거예요?
@@ -293,8 +293,8 @@
 093. VOSS: Then Gus is a contact, sir, so we'll call him and ask him to stay home for ten days.
     보스: 그럼 거스 씨는 접촉자예요, 대통령님. 전화해서 열흘 동안 집에 있어 달라고 부탁할게요.
 
-094. DAN: Helen. Gus hasn't closed that diner for ten days since 1971. He closed it twice in sixty years, and both times were for my family.
-    댄: 헬렌. 거스는 1971년 이후로 그 다이너를 열흘이나 닫은 적이 없어요. 60년 동안 두 번 닫았는데, 두 번 다 우리 가족 때문이었어요.
+094. DAN: Helen, Gus hasn't closed that diner for ten days since 1971. He's closed it twice in sixty years, and both times were for my family.
+    댄: 헬렌, 거스는 1971년 이후로 그 다이너를 열흘이나 닫은 적이 없어요. 60년 동안 두 번 닫았는데, 두 번 다 우리 가족 때문이었어요.
 
 095. VOSS: Then this will be the third time, and it won't be for your family. It'll be for everybody else's.
     보스: 그럼 이번이 세 번째가 되겠네요. 대통령님 가족 때문이 아니라, 다른 모든 가족 때문일 거예요.
@@ -302,14 +302,14 @@
 096. DAN: That's what you call quarantine, isn't it?
     댄: 그걸 자가 격리라고 하는 거죠?
 
-097. VOSS: For Gus, it's quarantine, because he's not sick and he stays home in case he gets sick. Isolation is for people who are sick, like the engineer, so those are two different words.
-    보스: 거스 씨는 자가 격리예요. 아프지 않은데 혹시 아플까 봐 집에 머무는 거죠. 격리 치료는 기관사처럼 아픈 사람한테 하는 거라, 두 단어가 달라요.
+097. VOSS: For Gus, it's quarantine, because he's not sick and he's staying home in case he gets sick. Isolation is for people who are sick, like the engineer. They're two different words.
+    보스: 거스 씨는 자가 격리예요. 아프지 않은데 혹시 아플까 봐 집에 머무는 거죠. 격리 치료는 기관사처럼 아픈 사람한테 하는 거고요. 두 단어가 달라요.
 
 098. DAN: Can I call him first, before your people do?
     댄: 그쪽 사람들보다 내가 먼저 전화해도 돼요?
 
-099. VOSS: Sir, you're the president, so is that really a good idea?
-    보스: 대통령님, 대통령이시잖아요. 그게 정말 좋은 생각일까요?
+099. VOSS: Sir, with respect, is it a good idea for the president to make that call?
+    보스: 대통령님, 외람되지만 대통령이 직접 그 전화를 하는 게 좋은 생각일까요?
 
 100. DAN: It's the only idea that works. If a stranger calls Gus and tells him to close, he'll hang up. If I call, he'll yell at me and then close.
     댄: 그게 통하는 유일한 생각이에요. 낯선 사람이 거스한테 전화해서 닫으라고 하면 끊을 거예요. 내가 걸면 나한테 소리 지르고 나서 닫을 거고요.
@@ -329,8 +329,8 @@
 105. ROSE: On Sunday I was at church, and then I went home and made soup. Mrs. Kalogeropoulos was at the diner, but she was in booth two, far from six.
     로즈: 일요일엔 성당에 있다가 집에 가서 수프를 만들었어. 칼로게로풀로스 부인이 다이너에 있었는데, 6번이랑 먼 2번 부스였어.
 
-106. GUS: Mr. President, give me the phone, Rose. They want me to close for ten days, and I've never closed for ten minutes without a funeral.
-    거스: 대통령님. 로즈, 전화 줘. 열흘 동안 닫으래. 장례식 없이는 10분도 닫은 적 없는데.
+106. GUS: Rose, give me the phone. Mr. President, they want me to close for ten days, and I've never closed for ten minutes without a funeral.
+    거스: 로즈, 전화 줘. 대통령님, 열흘 동안 닫으래. 장례식 없이는 10분도 닫은 적 없는데.
 
 107. DAN: Gus, you talked to the man for twenty minutes about a mug, and you were close to him.
     댄: 거스, 그 남자랑 머그잔 얘기로 20분 동안 가까이서 얘기했잖아.
@@ -377,7 +377,7 @@
 121. ROSE: I wasn't anywhere near booth six, Danny.
     로즈: 난 6번 부스 근처에도 안 갔어, 대니.
 
-122. DAN: Ma, you're eighty-six, so please just humor me this once.
+122. DAN: Ma, you're eighty-six. Please, just humor me this once.
     댄: 엄마, 여든여섯이잖아. 제발 이번 한 번만 내 말 들어 줘.
 
 123. ROSE: Fine, I'll stay home, and Kevin will bring the wrong bread.
@@ -416,8 +416,8 @@
 134. DAN: Dana, why are you standing in the bedroom doorway?
     댄: 데이나, 왜 침실 문간에 서 있어요?
 
-135. WHITFIELD: I'm in the hallway, sir, and the door is open, so I'll close it.
-    휘트필드: 복도에 있습니다, 대통령님. 문이 열려 있어서요. 닫겠습니다.
+135. WHITFIELD: I'm in the hallway, sir. The door was open, but I'll close it now.
+    휘트필드: 복도에 있습니다, 대통령님. 문이 열려 있었는데, 지금 닫겠습니다.
 
 136. ELENA: Danny, here's my question. Tomorrow at nine, WHO decides if it's an emergency, and you'll be in the Situation Room. I want to be in the room.
     엘레나: 대니, 내 질문은 이거야. 내일 아홉 시에 세계보건기구가 비상사태인지 결정하고, 당신은 상황실에 있겠지. 나도 그 방에 있고 싶어.
@@ -425,8 +425,8 @@
 137. DAN: In the Situation Room?
     댄: 상황실에?
 
-138. ELENA: Not to decide, but to read, because I read it first. I know where the numbers lie, since I've watched numbers lie in an ER for twenty-five years.
-    엘레나: 결정하려는 게 아니라 읽으려는 거야. 내가 먼저 읽었잖아. 응급실에서 25년 동안 숫자가 거짓말하는 걸 봤으니, 어디서 거짓말하는지 알아.
+138. ELENA: Not to decide, just to read. I read it first, and after twenty-five years in an ER, I know where numbers lie.
+    엘레나: 결정하려는 게 아니라 읽으려는 거야. 내가 먼저 읽었잖아. 응급실에서 25년을 보냈으니, 숫자가 어디서 거짓말하는지 알아.
 
 139. DAN: Elena, you're the First Lady. Nobody elected you to that room.
     댄: 엘레나, 당신은 영부인이야. 그 방에 들어가라고 당신을 뽑은 사람은 없어.
@@ -462,7 +462,7 @@
     댄: 그럼 수술복이야, 정장이야?
 
 150. DAN: Let me say it plain. My wife read the numbers first, and Gus closed for the third time in sixty years. Tomorrow I decide if the person who saw it first gets a chair, and that's not a medical question.
-    댄: 쉽게 말할게. 내 아내가 숫자를 먼저 읽었고, 거스는 60년 만에 세 번째로 문을 닫았어. 내일 나는 그걸 제일 먼저 본 사람이 의자를 가질지 결정해. 그건 의학적인 질문이 아니야.
+    댄: 쉽게 말할게요. 제 아내가 숫자를 먼저 읽었고, 거스는 60년 만에 세 번째로 문을 닫았어요. 내일 저는 그걸 제일 먼저 본 사람이 의자를 가질지 결정해요. 그건 의학적인 질문이 아니에요.
 
 ---
 
