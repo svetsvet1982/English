@@ -7,7 +7,7 @@
 > - 배경: 오벌 오피스, 첫 소식(2037년 4월 22일 수 밤 8시 50분) → 미시간 브룩데일(가상) 고등학교 체육관의 가족 지원 센터(4월 23일 목 오후 2시) → 오벌 오피스, 대국민 연설 / Athena Diner / 브룩데일 체육관(4월 24일 금 밤 8시) → 루스벨트 룸, 초당적 법안(4월 27일 월 오전 10시). 봄.
 > - 등장인물: Dan, Aisha, June, Owen Gallagher, Chief Donna Kerr(브룩데일 경찰서장, 전화·신규), Elena, Ines Moreau(브룩데일 주민회관 관장, 신규), Yolanda Price(희생자 어머니, 신규), Theo Marsh(16세 생존자, 신규), Agent Dana Whitfield, Rose, Gus, Mrs. Kalogeropoulos, Sen. Hank Pruitt, Sen. Martin Dowd, Leila, Ben
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a mass shooting", "the families of the victims", "a family assistance center", "thoughts and prayers", "an Oval Office address", "a background check", "a private sale", "an extreme risk protection order", "due process", "bipartisan", "co-sponsor", "a moment of silence"
+> - 이번 화의 핵심 표현: "in custody", "thoughts and prayers", "a family assistance center", "an Oval Office address", "a background check", "a private sale", "an extreme risk order", "due process", "a moment of silence", "It's not enough. It's something."
 > - 복선/연결: 10화 하먼 "장례식에서 말하는 사람은 가족이나 목사" · 5화 취임 연설 "카메라가 떠난 뒤에도" · 8화 행크·다우드 · 14화 뱁티스트 위원회 표결 연기 · 17화 100일 인터뷰 · 13부 비준 연설의 행크
 
 ---
@@ -15,7 +15,7 @@
 ## 대본
 
 001. AISHA: Mr. President, there's been a shooting at a community center in Brookdale, Michigan, forty minutes ago.
-    아이샤: 대통령님, 40분 전에 미시간 브룩데일의 주민센터에서 총격 사건이 있었어요.
+    아이샤: 대통령님, 40분 전에 미시간 브룩데일의 주민회관에서 총격 사건이 있었어요.
 
 002. DAN: How many people were hurt?
     댄: 몇 명이나 다쳤어요?
@@ -33,7 +33,7 @@
     아이샤: 끝났어요. 범인은 구금됐고, 열아홉 살이에요. FBI가 확인한 건 그게 전부예요.
 
 007. DAN: What was happening at the community center on a Wednesday night?
-    댄: 수요일 밤에 주민센터에서 무슨 일이 있었던 거예요?
+    댄: 수요일 밤에 주민회관에서 무슨 일이 있었던 거예요?
 
 008. AISHA: There was teen basketball in the gym and a citizenship class next door, with twenty-two adults.
     아이샤: 체육관에선 청소년 농구를, 옆방에선 성인 스물두 명이 시민권 수업을 하고 있었어요.
@@ -47,14 +47,14 @@
 011. DAN: Chief, I won't take even one. Whatever you need is yours, and you don't have to ask twice.
     댄: 서장님, 저는 1분도 안 쓸게요. 필요한 건 뭐든 드릴 테니 두 번 요청 안 하셔도 돼요.
 
-012. KERR: I have one request, sir: come on Thursday, because the families need a day first.
+012. KERR: I have one request, sir: come on Thursday. The families need a day first.
     커: 요청 하나 있습니다. 목요일에 와 주세요. 가족들한테 먼저 하루가 필요해요.
 
 013. DAN: Thursday, then. I've already learned that lesson in Oklahoma, Chief.
     댄: 그럼 목요일이요. 그건 오클라호마에서 이미 배웠어요, 서장님.
 
-014. KERR: I heard, because Boone told every chief in the country. Excuse me, sir.
-    커: 들었어요. 분이 전국 서장들한테 다 말했거든요. 실례하겠습니다.
+014. KERR: I heard about that. Boone told every chief in the country, and now I have to go, sir.
+    커: 들었어요. 분이 전국 서장들한테 다 말했거든요. 이제 가 봐야겠습니다.
 
 015. JUNE: It's ten-oh-four. Seven people died and eleven are in the hospital, and four of the dead were teenagers.
     준: 10시 4분이에요. 일곱 명이 숨졌고 열한 명이 병원에 있어요. 사망자 중 넷이 십 대였어요.
@@ -77,20 +77,20 @@
 021. OWEN: That's it, sir? You only want two sentences tonight?
     오언: 그게 다예요? 오늘 밤 두 문장만 원하세요?
 
-022. DAN: That's it, because tonight belongs to them, not to me.
-    댄: 그게 다예요. 오늘 밤은 제 게 아니라 그분들 거니까요.
+022. DAN: That's it. Tonight belongs to them, not to me.
+    댄: 그게 다예요. 오늘 밤은 제 게 아니라 그분들 거예요.
 
 023. MOREAU: Mr. President, I'm Ines Moreau, and I've run the community center for nineteen years.
-    모로: 대통령님, 이네스 모로입니다. 19년째 주민센터를 운영하고 있어요.
+    모로: 대통령님, 이네스 모로입니다. 19년째 주민회관을 운영하고 있어요.
 
 024. DAN: Ms. Moreau, I'm so sorry for what happened to your center.
-    댄: 모로 씨, 센터에 일어난 일 정말 유감입니다.
+    댄: 모로 씨, 회관에 일어난 일 정말 유감입니다.
 
 025. MOREAU: The families are in the high school gym. Some want to see you and some don't, and I told them both are fine.
     모로: 가족들은 고등학교 체육관에 있어요. 대통령님을 만나고 싶어 하는 분도, 아닌 분도 있는데, 둘 다 괜찮다고 했어요.
 
-026. DAN: How do I do this? Tell me, because you know them.
-    댄: 이걸 어떻게 해야 하죠? 말씀해 주세요. 그분들을 아시잖아요.
+026. DAN: How do I do this? You know them, so tell me.
+    댄: 이걸 어떻게 해야 하죠? 그분들을 아시잖아요. 말씀해 주세요.
 
 027. MOREAU: Don't make a speech, and don't tell them it will be okay, because it won't. Sit down when they sit, ask their names and the names of the people they lost, and then listen.
     모로: 연설하지 마세요. 괜찮아질 거라고도 하지 마세요. 안 괜찮을 테니까요. 그분들이 앉으면 앉고, 이름과 잃은 사람의 이름을 묻고, 그다음엔 들으세요.
@@ -107,13 +107,13 @@
 031. DAN: Yes, ma'am, I'm Dan Reardon. May I sit down with you?
     댄: 네, 댄 레이든입니다. 같이 앉아도 될까요?
 
-032. PRICE: Sit down. I'm Yolanda Price, and my son was Andre. He was fifteen, playing basketball.
+032. PRICE: Sit down. I'm Yolanda Price, and my son was Andre. He was fifteen, and he was playing basketball.
     프라이스: 앉으세요. 욜란다 프라이스예요. 제 아들은 앙드레였어요. 열다섯 살이었고, 농구하고 있었어요.
 
 033. DAN: Tell me about Andre, please, whatever you want to tell me.
     댄: 앙드레 얘기를 들려주세요. 하고 싶은 얘기 뭐든지요.
 
-034. PRICE: He was terrible at basketball, and he knew it, but he went anyway every Wednesday, because his friends were there. He said, "Mom, I'm the guy who passes," and he always passed.
+034. PRICE: He was terrible at basketball, and he knew it, but he went every Wednesday anyway, since his friends were there. He said, "Mom, I'm the guy who passes," and he always passed.
     프라이스: 농구를 엄청 못했고, 본인도 알았어요. 그래도 친구들이 있으니까 매주 수요일 갔어요. "엄마, 난 패스하는 애야"라고 했어요. 늘 패스했죠.
 
 035. DAN: The guy who passes.
@@ -140,10 +140,10 @@
 042. PRICE: I want you to say his name, not "a victim" and not "one of seven." It's Andre Price, fifteen, the guy who passes, so if you're going to talk on TV, say his name.
     프라이스: 그 애 이름을 말해 주세요. "희생자"도 "일곱 명 중 하나"도 말고요. 앙드레 프라이스, 열다섯, 패스하는 애. TV에서 말할 거면 그 애 이름을 말해 주세요.
 
-043. DAN: I will say it, if you're sure about it.
+043. DAN: I'll say it, if you're sure.
     댄: 말할게요. 확실하시다면요.
 
-044. PRICE: I'm sure. And Mr. President, don't tell me nothing can be done, because I'm a nurse, and I don't believe in nothing. There's always something, even when it's small.
+044. PRICE: I'm sure. And Mr. President, don't tell me nothing can be done. I'm a nurse, and I don't believe in nothing. There's always something, even when it's small.
     프라이스: 확실해요. 그리고 대통령님, 아무것도 할 수 없다고 하지 마세요. 전 간호사라서 '아무것도'를 안 믿어요. 작더라도 늘 뭔가는 있어요.
 
 045. MARSH: Excuse me, sir, I'm Theo Marsh, and I was there in the gym. I'm sixteen.
@@ -152,13 +152,13 @@
 046. DAN: Theo, come sit with us. Are you hurt anywhere? Tell me.
     댄: 테오, 이리 와서 앉아. 어디 다쳤니? 말해 봐.
 
-047. MARSH: No, because Andre pushed me behind the bleachers. He passed me, because that's what he did. He passed me behind the bleachers, and then he didn't—he didn't come.
-    마시: 아니요. 앙드레가 저를 관중석 뒤로 밀었어요. 저를 패스한 거예요. 늘 그랬던 것처럼요. 관중석 뒤로 패스했는데, 그다음에 걔는—걔는 안 왔어요.
+047. MARSH: No. Andre pushed me behind the bleachers. He passed me, the way he always did, and then he didn't—he didn't come.
+    마시: 아니요. 앙드레가 저를 관중석 뒤로 밀었어요. 늘 그랬던 것처럼 저를 패스한 거예요. 그런데 걔는—걔는 안 왔어요.
 
 048. PRICE: Theo, baby, come here to me.
     프라이스: 테오, 아가, 이리 와.
 
-049. MARSH: I'm sorry, Mrs. Price, I'm so sorry, because I should have been faster.
+049. MARSH: I'm sorry, Mrs. Price, I'm so sorry. I should have been faster.
     마시: 죄송해요, 프라이스 아줌마, 정말 죄송해요. 제가 더 빨랐어야 했는데.
 
 050. PRICE: Don't you say sorry. He passed to you, and you caught it, and that's all.
@@ -170,8 +170,8 @@
 052. MARSH: My dad hunts, and he'll vote against you forever. But last night he said, "That kid should never have had that gun," and he cried.
     마시: 우리 아빠는 사냥을 하는데, 평생 대통령님 반대표 찍을 거예요. 근데 어젯밤에 "그 애는 절대 그 총을 갖고 있으면 안 됐어"라면서 울었어요.
 
-053. DAN: Your dad's right twice: he can vote against me, and he's right about the gun.
-    댄: 네 아빠는 두 번 맞아. 나한테 반대표를 던져도 되고, 총에 대해서도 맞아.
+053. DAN: Your dad is right two ways. He has every right to vote against me, and he's right about the gun.
+    댄: 네 아빠는 두 가지로 옳아. 나한테 반대표를 던질 권리가 있고, 총에 대해서도 맞아.
 
 054. MARSH: Can you fix it, though, if you're the president?
     마시: 그래도 대통령이면 고칠 수 있잖아요?
@@ -179,13 +179,13 @@
 055. DAN: I can't fix it alone, but I can try to find people from both sides who'll fix it with me, your dad's side and mine. Will you tell him I said that?
     댄: 혼자서는 못 고쳐. 하지만 네 아빠 쪽이랑 내 쪽, 양쪽에서 같이 고칠 사람들을 찾아볼 순 있어. 내가 그랬다고 아빠한테 전해 줄래?
 
-056. MARSH: He won't believe you, though, because my dad doesn't believe politicians.
+056. MARSH: He won't believe you, though. My dad doesn't believe politicians.
     마시: 근데 안 믿을 거예요. 우리 아빠는 정치인을 안 믿거든요.
 
-057. DAN: That's okay, so tell him anyway. Same time, same stop, and I'll keep showing up until he does.
+057. DAN: That's okay, but tell him anyway. Same time, same stop, and I'll keep showing up until he does.
     댄: 괜찮아. 그래도 전해 줘. 같은 시간, 같은 정류장. 아빠가 믿을 때까지 계속 나타날게.
 
-058. WHITFIELD: Excuse me, sir. We've been here three hours and ten minutes, and the schedule said forty minutes. I'm not asking you to leave, I'm telling you the time.
+058. WHITFIELD: Excuse me, sir. We've been here three hours and ten minutes, and the schedule said forty minutes. I'm not asking you to leave. I'm telling you the time.
     휘트필드: 실례합니다. 여기 온 지 세 시간 10분 됐습니다. 일정엔 40분이었고요. 떠나시라는 게 아니라 시간을 알려 드리는 겁니다.
 
 059. DAN: Thank you, Agent Whitfield. There's one more family, the one by the door, and they've been waiting.
@@ -194,7 +194,7 @@
 060. WHITFIELD: Yes, sir, take the time, and I'll hold the cars.
     휘트필드: 알겠습니다. 시간 쓰십시오. 차량은 대기시키겠습니다.
 
-061. OWEN: Sir, it's Friday at seven-thirty, and the address is at eight. You wrote it on the yellow pad on the plane last night, and I didn't change anything, because I couldn't.
+061. OWEN: Sir, it's Friday at seven-thirty, and the address is at eight. You wrote it on the yellow pad on the plane last night, and I didn't change anything. I couldn't.
     오언: 대통령님, 금요일 일곱 시 반이고 연설은 여덟 시예요. 어젯밤 비행기에서 노란 패드에 쓰셨는데, 하나도 안 고쳤어요. 고칠 수가 없었어요.
 
 062. DAN: Is it short enough for tonight, Owen, or should I cut more?
@@ -206,7 +206,7 @@
 064. JUNE: It's your first Oval Office address, from the desk, on every network. And sir, Mrs. Price called this morning and said yes again: say his name.
     준: 첫 오벌 오피스 연설이에요. 책상에서, 전 방송사로요. 그리고 대통령님, 프라이스 부인이 오늘 아침 전화해서 다시 그러라고 하셨어요. 그 애 이름을 말해 달라고.
 
-065. GUS: Rose, sit down, because it's starting. Everybody quiet, and Eleni, put down the fork.
+065. GUS: Rose, sit down, it's starting. Everybody quiet, and Eleni, put down the fork.
     거스: 로즈, 앉아. 시작한다. 다들 조용히 하고, 엘레니, 포크 내려놔.
 
 066. MRS. KALOGEROPOULOS: I'm not eating, Gus, I'm only holding it, and that's different.
@@ -245,8 +245,8 @@
 077. ROSE: Shh, I know he is.
     로즈: 쉿, 알아.
 
-078. DAN: Here's what we know. The person was nineteen, and three weeks ago his own family called the police, because they were scared.
-    댄: 우리가 아는 건 이렇습니다. 범인은 열아홉 살이었고, 3주 전 그의 가족이 겁이 나서 경찰에 신고했습니다.
+078. DAN: Here's what we know. The person was nineteen, and three weeks ago his own family called the police. They were scared.
+    댄: 우리가 아는 건 이렇습니다. 범인은 열아홉 살이었고, 3주 전 그의 가족이 경찰에 신고했습니다. 겁이 났던 겁니다.
 
 079. DAN: In Michigan, police can ask a judge to take someone's guns for a while, and he gets a hearing. That's called an extreme risk order.
     댄: 미시간에서는 경찰이 판사에게 누군가의 총기를 일정 기간 압수해 달라고 요청할 수 있고, 당사자는 심리를 받습니다. 그걸 극단적 위험 명령이라고 합니다.
@@ -266,8 +266,8 @@
 084. DAN: Theo's father is a hunter, and he'll vote against me forever, which is his right. He also said that young man should never have had that gun.
     댄: 테오의 아버지는 사냥꾼이고, 평생 저에게 반대표를 던질 겁니다. 그건 그분의 권리입니다. 그분은 또 그 청년이 절대 그 총을 갖고 있으면 안 됐다고 말했습니다.
 
-085. DAN: Tonight I'm asking two senators, one from each side, to write a bill together. It will be theirs, not mine, and one that a hunter and a nurse both call fair.
-    댄: 오늘 밤 저는 양쪽에서 한 명씩 두 상원의원에게 함께 법안을 써 달라고 요청합니다. 제 법안이 아니라 그분들의 법안, 사냥꾼과 간호사가 모두 공정하다고 할 법안입니다.
+085. DAN: Tonight I'm asking two senators, one from each side, to write a bill together. It will be their bill, not mine, and I hope it's one a hunter and a nurse can both call fair.
+    댄: 오늘 밤 저는 양쪽에서 한 명씩 두 상원의원에게 함께 법안을 써 달라고 요청합니다. 제 법안이 아니라 그분들의 법안이 될 것이고, 사냥꾼과 간호사가 모두 공정하다고 할 법안이길 바랍니다.
 
 086. DAN: I won't tell you their names tonight, because they haven't said yes yet. They'll tell you themselves, and that's how it should be.
     댄: 오늘 밤 그분들의 이름은 말씀드리지 않겠습니다. 아직 수락하지 않았으니까요. 직접 말씀하실 겁니다. 그게 맞는 방식입니다.
@@ -281,7 +281,7 @@
 089. MRS. KALOGEROPOULOS: I'm standing, Gus, I'm already standing.
     칼로게로풀로스 부인: 일어났어, 거스. 벌써 일어났어.
 
-090. DAN: Thank you, and good night. And tomorrow morning, to everyone in Brookdale and everywhere else: good morning, because we'll keep showing up.
+090. DAN: Thank you, and good night. And tomorrow morning, to everyone in Brookdale and everywhere else: good morning. We'll keep showing up.
     댄: 감사합니다. 안녕히 주무십시오. 그리고 내일 아침, 브룩데일과 그 밖의 모든 곳의 여러분께, 좋은 아침입니다. 우리는 계속 나타나겠습니다.
 
 091. ROSE: Gus, turn it off, please, and give me a minute alone.
@@ -290,10 +290,10 @@
 092. GUS: Take ten minutes, and I'll make coffee. Nobody complains tonight, not even Eleni.
     거스: 10분 있어. 커피 끓일게. 오늘 밤엔 아무도 불평하지 마. 엘레니도.
 
-093. MRS. KALOGEROPOULOS: I won't complain tonight, because tonight the eggs can be cold.
+093. MRS. KALOGEROPOULOS: No complaints from me tonight. Tonight the eggs can be cold.
     칼로게로풀로스 부인: 오늘 밤엔 불평 안 해. 오늘 밤은 달걀이 식어도 돼.
 
-094. HANK: You didn't say my name, and that's good, because I'd have hung up on you.
+094. HANK: You didn't say my name, and that's good. I'd have hung up on you.
     행크: 내 이름 안 말했네. 잘했어. 말했으면 전화 끊었을 거야.
 
 095. DAN: You hadn't said yes yet, Hank.
@@ -305,7 +305,7 @@
 097. DAN: I know it does, and thank you for coming anyway.
     댄: 알아. 그래도 와 줘서 고마워.
 
-098. HANK: Don't thank me, because that's the deal, and you know the deal.
+098. HANK: Don't thank me. That's the deal, and you know the deal.
     행크: 고마워하지 마. 그게 약속이잖아. 알잖아.
 
 099. DOWD: Mr. President, Senator, I'm here too, in case anyone noticed.
@@ -323,8 +323,8 @@
 103. DOWD: Because in Pittsburgh, if a cop's son talks about guns, everyone assumes they know what he'll say, and I didn't want to be assumed.
     다우드: 피츠버그에선 경찰 아들이 총 얘기를 하면, 다들 무슨 말 할지 안다고 생각하거든요. 그렇게 짐작당하기 싫었어요.
 
-104. HANK: Montana's the same. I own eleven guns and I hunt elk, because my grandfather taught me to shoot. He also taught me who shouldn't.
-    행크: 몬태나도 똑같아. 난 총이 열한 자루고 엘크 사냥을 해. 할아버지가 총 쏘는 법을 가르쳐 주셨거든. 누가 쏘면 안 되는지도 가르쳐 주셨고.
+104. HANK: Montana's the same. I own eleven guns and I hunt elk. My grandfather taught me to shoot, and he also taught me who shouldn't.
+    행크: 몬태나도 똑같아. 난 총이 열한 자루고 엘크 사냥을 해. 할아버지가 총 쏘는 법을 가르쳐 주셨고, 누가 쏘면 안 되는지도 가르쳐 주셨지.
 
 105. LEILA: Then let's start there: who exactly shouldn't have a gun?
     레일라: 그럼 거기서 시작하죠. 정확히 누가 총을 가지면 안 되죠?
@@ -332,28 +332,28 @@
 106. HANK: A man whose own family calls the police on him. In Montana, if your brother calls the sheriff, the sheriff comes by, and that's a neighbor.
     행크: 자기 가족이 경찰에 신고하는 사람. 몬태나에선 형제가 보안관한테 전화하면 보안관이 들러. 그게 이웃이지.
 
-107. BEN: Those are extreme risk orders, sir, and twenty-four states have them, including Michigan. The problem in Brookdale wasn't the law, it was that nobody knew how to use it.
+107. BEN: Those are extreme risk orders, sir, and twenty-four states have them, including Michigan. The problem in Brookdale wasn't the law. It was that nobody knew how to use it.
     벤: 그게 극단적 위험 명령입니다. 미시간을 포함해 스물네 개 주에 있어요. 브룩데일의 문제는 법이 아니라, 아무도 그걸 쓸 줄 몰랐다는 거예요.
 
 108. DOWD: Then the bill pays for training. States with the law get money to train officers, and states without it get money to write one, if they want.
     다우드: 그럼 법안이 교육비를 대면 되죠. 그 법이 있는 주는 경찰 교육비를, 없는 주는 원하면 법을 만들 돈을 받는 거예요.
 
-109. HANK: If it wants to, so it's voluntary, like the zoning, a carrot.
-    행크: 원하면. 그러니까 자율이지. 용도 지역처럼. 당근.
+109. HANK: If they want to. So it's voluntary, like the zoning. It's a carrot.
+    행크: 원하면. 그러니까 자율이지. 용도 지역처럼. 당근이야.
 
 110. DAN: You and your carrots, Hank, every single time.
     댄: 너랑 네 당근은 정말, 행크. 매번이야.
 
-111. HANK: And due process, with a hearing and a lawyer, before a judge keeps his guns past two weeks, because everybody gets a lawyer.
-    행크: 그리고 적법 절차. 판사가 2주 넘게 총을 보관하기 전에 변호사가 함께하는 심리를 열어. 누구에게나 변호사는 있으니까.
+111. HANK: And due process, with a hearing and a lawyer, before a judge keeps his guns past two weeks. Everybody gets a lawyer.
+    행크: 그리고 적법 절차. 판사가 2주 넘게 총을 보관하기 전에 변호사가 함께하는 심리를 열어. 누구에게나 변호사는 있어.
 
 112. DAN: Howard Whitmore taught me that, and I just repeat it.
-    댄: 하워드 화이트모어한테 배운 거야. 난 따라 할 뿐이고.
+    댄: 하워드 휘트모어한테 배운 거야. 난 따라 할 뿐이고.
 
 113. LEILA: And what about the private sale, the rifle from a stranger online?
     레일라: 그럼 개인 간 거래는요? 온라인에서 모르는 사람한테 산 소총은요?
 
-114. HANK: That's harder, because in Montana, I sell my old rifle to my neighbor, and I don't want the government at my kitchen table.
+114. HANK: That's harder. In Montana, I sell my old rifle to my neighbor, and I don't want the government at my kitchen table.
     행크: 그건 더 어려워. 몬태나에선 내 헌 소총을 이웃한테 팔거든. 정부가 내 부엌 식탁에 앉는 건 싫어.
 
 115. DOWD: Then keep it off the kitchen table. Online sales between strangers get a background check, but your neighbor isn't a stranger, and a website is.
@@ -365,13 +365,13 @@
 117. DOWD: It's strangers online, and gun shows, where you've never met the man.
     다우드: 온라인의 모르는 사람, 그리고 처음 보는 사람한테 사는 총기 박람회요.
 
-118. HANK: Gun shows, hm. Dale Kittredge will hate that, because he sells there.
+118. HANK: Gun shows, hm. Dale Kittredge will hate that, since he sells there.
     행크: 총기 박람회라, 흠. 데일 키트리지가 싫어하겠군. 거기서 팔거든.
 
 119. LEILA: So who does this actually help?
     레일라: 그래서 이게 실제로 누구한테 도움이 되죠?
 
-120. HANK: Ms. Haddad, that's your question, so answer it yourself, because I'm tired.
+120. HANK: Ms. Haddad, that's your question, so answer it yourself. I'm tired.
     행크: 하다드 씨, 그건 당신 질문이잖아요. 직접 대답해요. 난 피곤해.
 
 121. LEILA: It helps a family who calls and gets a cop who knows what to do, and a careful seller. It's not enough. It's something.
@@ -392,14 +392,14 @@
 126. DOWD: So is it Pruitt-Dowd, or Dowd-Pruitt?
     다우드: 그럼 프루잇-다우드예요, 다우드-프루잇이에요?
 
-127. HANK: It's alphabetical, so you're D and I'm P, and you go first. You need it more, because you're up for reelection.
-    행크: 알파벳순이지. 자넨 D, 난 P니까 자네가 먼저야. 자네가 더 필요하잖아. 재선 앞두고 있으니까.
+127. HANK: It's alphabetical. You're D and I'm P, so you go first. Besides, you need it more, since you're up for reelection.
+    행크: 알파벳순이지. 자넨 D, 난 P니까 자네가 먼저야. 게다가 재선을 앞두고 있으니 자네한테 더 필요하잖아.
 
 128. DOWD: That's very generous of you, Hank, thank you.
     다우드: 정말 관대하시네요, 행크. 고마워요.
 
-129. HANK: It's not generous, it's Montana, because we let the man with the harder race go first.
-    행크: 관대한 게 아니라 몬태나식이야. 선거가 더 힘든 사람을 먼저 보내 주거든.
+129. HANK: It's not generous, Martin. It's how we do it in Montana, where the man with the harder race goes first.
+    행크: 관대한 게 아니야, 마틴. 몬태나식이지. 선거가 더 힘든 사람이 먼저 가는 거야.
 
 130. JUNE: Okay, here's the headline: the two of them are going out to the cameras together, with no president. It's their bill, like you said on Friday.
     준: 자, 헤드라인이에요. 두 분이 같이 카메라 앞에 나가요. 대통령 없이요. 금요일에 말씀하신 대로 그분들 법안이에요.
@@ -413,22 +413,22 @@
 133. JUNE: The thirtieth is day one hundred, and Rebecca Stone's interview is that morning. She's going to ask about all of it.
     준: 30일이 취임 백 일째예요. 그날 아침 레베카 스톤 인터뷰가 있는데, 전부 다 물어볼 거예요.
 
-134. DAN: Good, because she should.
+134. DAN: Good, she should ask.
     댄: 좋아요. 물어봐야죠.
 
 135. ELENA: Danny, you haven't really slept since Wednesday, not even one night.
     엘레나: 대니, 수요일부터 제대로 못 잤잖아. 하룻밤도.
 
-136. DAN: Mrs. Price called this morning, after the senators, because she watched them on TV. She said she has one thing to tell me.
-    댄: 프라이스 부인이 오늘 아침 상원의원들 다음에 전화했어. TV로 봤대. 나한테 할 말이 하나 있다더라.
+136. DAN: Mrs. Price called this afternoon, after she watched the senators on TV. She said she had one thing to tell me.
+    댄: 프라이스 부인이 오늘 오후에 전화했어. TV로 상원의원들을 봤대. 나한테 할 말이 하나 있다더라.
 
-137. ELENA: What did she want to tell you this morning, Danny?
-    엘레나: 오늘 아침에 뭘 말하고 싶었대, 대니?
+137. ELENA: What did she want to tell you, Danny?
+    엘레나: 뭘 말하고 싶었대, 대니?
 
 138. DAN: She said, "That was something. It was small, and Andre would have passed it." Then she said she's going back to work on Thursday, on nights.
     댄: "그건 뭔가였어요. 작았지만, 앙드레라면 그걸 패스했을 거예요"라고 했어. 그리고 목요일에 야간 근무로 복귀한대.
 
-139. ELENA: Of course she is, because that's what nurses do. They go back.
+139. ELENA: Of course she is. That's what nurses do. They go back.
     엘레나: 당연하지. 간호사들은 그래. 돌아가.
 
 140. DAN: And Theo's father, the hunter, sent a handwritten letter to the White House. Ocampo brought it up from screening this afternoon, and it only took three days.
@@ -452,14 +452,14 @@
 146. DAN: I don't know, and I'm not sure. A doctor told twenty million people that's the most honest thing you can say.
     댄: 모르겠어. 확실하지 않아. 어떤 의사가 2천만 명한테 그게 할 수 있는 가장 정직한 말이라고 했잖아.
 
-147. ELENA: She was right, because she usually is, and you know it.
+147. ELENA: She was right. She usually is, and you know it.
     엘레나: 그 의사 말이 맞았어. 보통 맞거든. 당신도 알잖아.
 
 148. DAN: Seven people died, and I said one name, because the other six families asked us to keep theirs quiet. I keep thinking about the six.
     댄: 일곱 명이 죽었는데 난 이름 하나만 말했어. 다른 여섯 가족은 조용히 해 달라고 했거든. 계속 그 여섯 명 생각이 나.
 
-149. ELENA: Then think about them quietly, because that's what they asked for, and that's the job tonight.
-    엘레나: 그럼 조용히 생각해. 그분들이 원한 게 그거니까. 그게 오늘 밤의 일이야.
+149. ELENA: Then think about them quietly. That's what they asked for, and that's the job tonight.
+    엘레나: 그럼 조용히 생각해. 그분들이 원한 게 그거야. 그게 오늘 밤의 일이야.
 
 150. DAN: Let me say it plain: a boy passed the ball, and two men from different sides finally caught it. It's small, but it's something.
     댄: 쉽게 말할게. 한 소년이 공을 패스했고, 서로 다른 편의 두 남자가 마침내 그걸 받았어. 작지만, 뭔가는 돼.
