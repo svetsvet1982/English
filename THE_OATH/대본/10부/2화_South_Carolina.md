@@ -320,8 +320,8 @@
 102. DAN: Did Cole offer you anything in return, maybe attorney general?
     댄: 콜이 대가로 뭐 제안했어요? 법무장관이라든가?
 
-103. PIERCE: Ha, you remember that. Your chief of staff wrote it down, didn't she? No, Cole offered me nothing because he's too careful. He just said, "Thank you, Jonathan," which is the most expensive thank-you in history.
-    피어스: 하, 그걸 기억하네. 자네 비서실장이 적어 뒀지? 아니, 콜은 너무 신중해서 아무것도 제안 안 했어. 그냥 "고맙네, 조너선" 했지. 역사상 가장 비싼 감사 인사야.
+103. PIERCE: Ha, you remember that. Your campaign manager wrote it down, didn't she? No, Cole offered me nothing because he's too careful. He just said, "Thank you, Jonathan," which is the most expensive thank-you in history.
+    피어스: 하, 그걸 기억하네. 자네 선거본부장이 적어 뒀지? 아니, 콜은 너무 신중해서 아무것도 제안 안 했어. 그냥 "고맙네, 조너선" 했지. 역사상 가장 비싼 감사 인사야.
 
 104. AISHA: I did write it down, with the date, the booth, and the exact words, and I'm keeping the binder.
     아이샤: 적어 뒀어요. 날짜, 부스, 정확한 말까지요. 바인더는 계속 갖고 있을 거예요.
