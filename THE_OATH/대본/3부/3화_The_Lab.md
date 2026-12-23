@@ -7,14 +7,14 @@
 > - 배경: 브롱크스 카운티 대법원 형사부 델가도 판사 법정(7월 22일 목 오전 10시) → 퀸즈의 NYPD 증거물 관리과 창고(7월 27일 화 오전 8시) → 맨해튼 이스트 26번가 시 검시관실(OCME) 법의생물학과 접수실(같은 날 오후 4시). 2027년 7월 말.
 > - 등장인물: Dan, Aisha, Ruth, Loretta, Justice Delgado, ADA Philip Tran, Frank, Sgt. Doreen Mulvaney(증거물 관리과 경사, 새 단역), Investigator Luis Pagán(검찰 수사관, 새 단역), Dr. Nadia Petrovic(OCME 감식관, 새 단역), Loretta(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "reasonable probability", "speculative", "I'll allow it", "granted", "chain of custody", "invoice number", "disposed of", "seal", "tamper", "reference sample", "STR profile", "databank"
+> - 이번 화의 핵심 표현: "reasonable probability", "speculative", "I'll allow it", "granted", "chain of custody", "invoice number", "disposed of", "seal", "rule out", "reference sample", "STR profile", "databank"
 > - 복선/연결: DNA 감정 명령 인용(→3부 12화) · 전산상 '2013년 침수 폐기' 기록, 그러나 폐기 승인서 없음 · 피해자 이름 오기 'VASQUES' 상자와 숫자 뒤바뀐 압수 번호 · 봉인 위 레이의 서명과 줄 그은 7 · 모자 뜨개에 걸린 모근 있는 머리카락 · 결과는 10월 전후(→3부 12화) · 로레타의 초대(→3부 4화)
 
 ---
 
 ## 대본
 
-001. DELGADO: Good morning. We're here on People versus Ward, the defendant's motion for DNA testing, and Mr. Ward's appearance is waived for today, so counsel, please state your appearances.
+001. DELGADO: Good morning. We're here on People versus Ward, the defendant's motion for DNA testing, and Mr. Ward's appearance is waived for today. Counsel, please state your appearances.
     델가도: 좋은 아침입니다. 피플 대 워드 사건, 피고인의 DNA 감정 신청 건입니다. 오늘 워드 씨의 출석은 면제됐습니다. 변호인, 출석 확인해 주세요.
 
 002. TRAN: Philip Tran for the People, Your Honor.
@@ -23,7 +23,7 @@
 003. DAN: Daniel Reardon and Aisha Bellamy, from the Abernathy Center, appearing for Mr. Ward.
     댄: 애버내시 센터의 대니얼 레이든과 아이샤 벨라미, 워드 씨를 대리합니다.
 
-004. DELGADO: I see that Ms. Abernathy is sitting in the back row, and it's been a while, Ruth.
+004. DELGADO: I see that Ms. Abernathy is sitting in the back row. It's been a while, Ruth.
     델가도: 애버내시 변호사가 뒷줄에 앉아 계시네요. 오랜만이에요, 루스.
 
 005. RUTH: It's been nineteen years, Judge, back when you were a Legal Aid lawyer and had more hair.
@@ -35,7 +35,7 @@
 007. DAN: Your Honor, there's a man in this case nobody ever looked for. He was older than Eli Ward. He had a star tattooed on his hand. And he lost his hat on Webster Avenue.
     댄: 재판장님, 이 사건에는 아무도 찾아본 적 없는 남자가 있습니다. 일라이 워드보다 나이가 많았습니다. 손에 별 문신이 있었습니다. 그리고 웹스터 애비뉴에서 모자를 잃어버렸습니다.
 
-008. DAN: That hat was vouchered by the police on October sixth, 2011, and it has never been tested, not even once. We're asking the court for one simple thing, which is to find out whose hat it is.
+008. DAN: That hat was vouchered by the police on October sixth, 2011, and it has never been tested, not even once. We're asking the court for one simple thing: to find out whose hat it is.
     댄: 그 모자는 2011년 10월 6일에 경찰이 압수 등록했고, 단 한 번도 감정된 적이 없습니다. 저희가 법원에 요청하는 건 하나입니다. 그게 누구 모자인지 알아내자는 것입니다.
 
 009. DELGADO: The statute doesn't ask whose hat it is. It asks about a reasonable probability. Tell me why the verdict would have been different.
@@ -47,16 +47,16 @@
 011. DELGADO: You keep saying "the shooter's hat," but the People say nobody connected the hat to the shooter.
     델가도: 계속 "총격범의 모자"라고 하시는데, 검찰은 아무도 그 모자를 총격범과 연결하지 않았다고 합니다.
 
-012. DAN: Nobody did at trial, but Ms. Greene does now, in paragraph six, where she says she saw it fall from his head under the streetlight.
+012. DAN: Nobody did at trial. But Ms. Greene does now, in paragraph six, where she says she saw it fall from his head under the streetlight.
     댄: 재판에서는 아무도 안 했습니다. 하지만 지금은 그린 씨가 합니다. 6항에서 가로등 아래서 그 남자 머리에서 모자가 떨어지는 걸 봤다고 했습니다.
 
 013. DELGADO: And the People say Ms. Greene's new statement isn't worth much.
     델가도: 그리고 검찰은 그린 씨의 새 진술이 별 가치가 없다고 하고요.
 
 014. DAN: Then test the hat, Your Honor. If she's lying, the hat will tell you. The hat doesn't need anybody to believe it.
-    댄: 그럼 모자를 감정해 주십시오, 재판장님. 그녀가 거짓말을 한다면 모자가 말해 줄 겁니다. 모자는 누가 믿어 줄 필요가 없습니다.
+    댄: 그럼 모자를 감정해 주십시오, 재판장님. 증인이 거짓말을 한다면 모자가 말해 줄 겁니다. 모자는 누가 믿어 줄 필요가 없습니다.
 
-015. DELGADO: That's a good line, Mr. Reardon, so did you write it yourself?
+015. DELGADO: That's a good line, Mr. Reardon. Did you write it yourself?
     델가도: 좋은 문장이군요, 레이든 변호사. 직접 쓰신 겁니까?
 
 016. DAN: My paralegal did, Your Honor, on a sticky note.
@@ -68,16 +68,16 @@
 018. AISHA: One thing, Your Honor. On July twelfth, we filed a supplemental affirmation. It concerns a police report the People produced under your June thirtieth order.
     아이샤: 하나 있습니다, 재판장님. 7월 12일에 보충 확인서를 제출했습니다. 재판장님의 6월 30일 명령에 따라 검찰이 제출한 경찰 보고서에 관한 것입니다.
 
-019. DELGADO: You mean the DD5, number nine, which I read last night, twice, so go on.
+019. DELGADO: You mean DD5 number nine. I read it last night, twice. Go on.
     델가도: DD5 9번 말이군요. 어젯밤에 두 번 읽었습니다. 계속하세요.
 
-020. AISHA: Three days after the shooting, the detective showed the witness a single photograph of Mr. Ward, and she said, "That might be him," but that report was never given to the defense.
+020. AISHA: Three days after the shooting, the detective showed the witness a single photograph of Mr. Ward, and she said, "That might be him." That report was never given to the defense.
     아이샤: 총격 사흘 뒤 형사가 증인에게 워드 씨 사진 한 장만 보여 줬고, 증인은 "저 사람일지도 몰라요"라고 했습니다. 그런데 그 보고서는 변호인 측에 한 번도 전달되지 않았습니다.
 
 021. AISHA: The discovery receipt from March 2012 lists DD5s one through eight and ten through fourteen. Number nine is missing. That goes to the weight of the identification, and to whether the hat matters.
     아이샤: 2012년 3월 증거 인도 확인서에는 DD5 1번부터 8번, 10번부터 14번이 있습니다. 9번이 빠져 있습니다. 이건 식별의 신빙성, 그리고 모자가 중요한지와 직결됩니다.
 
-022. DELGADO: That's noted, and now I'd like to hear from the People, Mr. Tran.
+022. DELGADO: So noted. Now I'd like to hear from the People, Mr. Tran.
     델가도: 알겠습니다. 이제 검찰 측 얘기를 듣겠습니다, 트랜 검사.
 
 023. TRAN: Your Honor, the People take the DD5 seriously. We'll address it fully in our August response. But it doesn't change the DNA question.
@@ -96,7 +96,7 @@
     트랜: 네, 재판장님. 과학으로 포장한 짐작입니다.
 
 028. DELGADO: Let me ask you a hypothetical, Mr. Tran. Suppose the hat comes back with a single male profile, and it isn't Mr. Ward's.
-    델가도: 가정을 하나 해 보죠, 검사. 모자에서 남성 단일 프로필이 나왔는데, 그게 워드 씨 것이 아니라고 합시다.
+    델가도: 가정을 하나 해 보죠, 트랜 검사. 모자에서 남성 단일 프로필이 나왔는데, 그게 워드 씨 것이 아니라고 합시다.
 
 029. TRAN: Yes.
     트랜: 네.
@@ -122,13 +122,13 @@
 036. DELGADO: Ma'am in the second row, I appreciate the support, but this isn't church.
     델가도: 둘째 줄 부인, 응원은 고맙지만 여긴 교회가 아닙니다.
 
-037. LORETTA: I'm sorry, Judge, it just slipped out, because it's been sixteen years.
+037. LORETTA: I'm sorry, Judge. It just slipped out. It's been sixteen years.
     로레타: 죄송해요, 판사님. 그냥 튀어나왔어요. 16년이나 됐거든요.
 
 038. DELGADO: I understand, ma'am, and I'll allow it once. Mr. Tran, is there anything else from the People?
     델가도: 이해합니다, 부인. 한 번은 넘어가죠. 검찰 측 더 있습니까?
 
-039. TRAN: There's only the practical problem, Your Honor, because as of this morning, the property clerk's database shows the hat as disposed of, due to water damage in 2013.
+039. TRAN: There's only the practical problem, Your Honor. As of this morning, the property clerk's database shows the hat as disposed of, due to water damage in 2013.
     트랜: 실무적인 문제 하나뿐입니다, 재판장님. 오늘 아침 기준으로 증거물 관리과 데이터베이스에는 모자가 2013년 수해로 폐기된 것으로 나옵니다.
 
 040. DAN: Disposed of?
@@ -141,7 +141,7 @@
     트랜: 저도 오늘 아침 8시 15분에 알았습니다. 법원에 10시 20분에 말씀드리는 겁니다. 그게 제가 정직할 수 있는 최대한 빠른 속도였습니다.
 
 043. DELGADO: I believe you, Mr. Tran. Does the defense have a response to that?
-    델가도: 믿습니다, 검사. 변호인 측 답변 있습니까?
+    델가도: 믿습니다, 트랜 검사. 변호인 측 답변 있습니까?
 
 044. DAN: Your Honor, evidence in a homicide case can't be destroyed without a written release from the District Attorney. If there's no release form, I don't believe the hat was destroyed. I believe it was mislabeled.
     댄: 재판장님, 살인 사건 증거는 지방검사의 서면 승인 없이 폐기할 수 없습니다. 폐기 승인서가 없다면 저는 모자가 폐기됐다고 믿지 않습니다. 라벨이 잘못 붙었다고 믿습니다.
@@ -161,7 +161,7 @@
 049. DELGADO: Second, the NYPD property clerk will conduct a physical search, not a computer search, within fourteen days, and both the defense investigator and an investigator from the DA's office may attend.
     델가도: 둘째, 뉴욕경찰 증거물 관리과는 14일 이내에 컴퓨터 검색이 아닌 실물 수색을 실시합니다. 변호인 측 조사관과 검찰 조사관 모두 입회할 수 있습니다.
 
-050. DELGADO: Third, if the hat is found, it goes to the Office of Chief Medical Examiner, and every hand that touches it gets written down, because I want a chain of custody I could read to a child.
+050. DELGADO: Third, if the hat is found, it goes to the Office of Chief Medical Examiner, and every hand that touches it gets written down. I want a chain of custody I could read to a child.
     델가도: 셋째, 모자를 찾으면 수석 검시관실로 보냅니다. 모자에 닿는 모든 손은 기록합니다. 아이한테 읽어 줘도 될 만큼 분명한 증거물 관리 기록을 원합니다.
 
 051. DELGADO: Fourth, part of every sample stays untested in case either side wants its own expert later. Is there anything else?
@@ -173,25 +173,25 @@
 053. DAN: Thank you, Your Honor.
     댄: 감사합니다, 재판장님.
 
-054. DELGADO: Don't thank me, just find the hat, because a test without a hat is only a very expensive order.
+054. DELGADO: Don't thank me. Just find the hat. A test without a hat is only a very expensive order.
     델가도: 고마워하지 말고 모자나 찾으세요. 모자 없는 감정은 그냥 아주 비싼 명령서일 뿐입니다.
 
 055. LORETTA: Did he say yes? I couldn't hear the end. He talks into his chest.
     로레타: 판사가 된다고 했어요? 끝을 못 들었어요. 가슴에 대고 말하더라고.
 
-056. AISHA: He said yes, Mrs. Ward, so they have to test the hat, as long as they can find it.
+056. AISHA: He said yes, Mrs. Ward. They have to test the hat, as long as they can find it.
     아이샤: 허락하셨어요, 워드 부인. 모자를 감정해야 해요. 찾기만 하면요.
 
-057. LORETTA: They'll find it, because things don't disappear, people just stop looking.
+057. LORETTA: They'll find it. Things don't disappear. People just stop looking.
     로레타: 찾을 거예요. 물건은 안 사라져요. 사람들이 찾기를 그만둘 뿐이지.
 
-058. RUTH: You did fine, because you made him curious, and he asked the robbery question himself, which is how you know a judge is hooked.
+058. RUTH: You did fine. You made him curious, and he asked the robbery question himself. That's how you know a judge is hooked.
     루스: 잘했어. 그 사람을 궁금하게 만들었잖아. 강도 질문을 스스로 했어. 그게 판사가 걸려들었다는 증거야.
 
 059. DAN: I didn't tell him about robberies. Where did he get check-cashing stores?
     댄: 강도 얘기는 안 했는데요. 수표 환전소는 어디서 나왔을까요?
 
-060. RUTH: He got it from the crime, because Tony's store was a check-cashing store, and Delgado did fifteen years of Legal Aid in the Bronx, so he knows that men who rob those stores have usually done it before.
+060. RUTH: He got it from the crime. Tony's store was a check-cashing store, and Delgado did fifteen years of Legal Aid in the Bronx. He knows that men who rob those stores have usually done it before.
     루스: 사건에서 알아낸 거지. 토니 가게가 수표 환전소였잖아. 델가도는 브롱크스에서 15년 동안 리걸 에이드를 했어. 그런 가게를 터는 놈들은 대개 전에도 해 본 놈들이라는 걸 알아.
 
 061. DAN: Ruth, are you okay? You've been holding the bench like it's moving.
@@ -203,7 +203,7 @@
 063. DAN: Did the biopsy results come back?
     댄: 조직 검사 결과 나왔어요?
 
-064. RUTH: They came back, but we'll talk in August, after Gladys and her thermometer, because order matters, Dan, and don't make me say it twice in a courthouse.
+064. RUTH: They came back, but we'll talk in August, after Gladys and her thermometer. Order matters, Dan, and don't make me say it twice in a courthouse.
     루스: 나왔어. 그래도 8월에 얘기하자. 글래디스랑 그 온도계 일 끝나고. 순서가 중요해, 댄. 법원에서 두 번 말하게 하지 마.
 
 065. DAN: Okay, August, then.
@@ -212,22 +212,22 @@
 066. RUTH: Now go call Frank, and tell him a judge just gave him permission to be stubborn.
     루스: 이제 가서 프랭크한테 전화해. 판사가 방금 고집부려도 된다고 허락했다고 전해.
 
-067. FRANK: They gave me fourteen days, but I'll only need two.
+067. FRANK: Fourteen days? I'll only need two.
     프랭크: 14일 줬다고? 난 이틀이면 돼.
 
 068. DAN: But the database says the hat was destroyed back in 2013.
     댄: 그런데 데이터베이스엔 모자가 2013년에 폐기됐다고 나와요.
 
-069. FRANK: Databases say a lot of things, and in 2013 I saw one that said my car was a boat. We go Tuesday at eight a.m., so wear old shoes.
-    프랭크: 데이터베이스는 별말을 다 해. 2013년엔 내 차가 보트라고 나온 것도 봤어. 화요일 아침 8시에 가. 헌 신발 신고 와.
+069. FRANK: Databases say a lot of things. In 2013 I saw one that said my car was a boat. We go Tuesday at eight a.m., so wear old shoes.
+    프랭크: 데이터베이스는 별말을 다 해. 2013년엔 내 차가 보트라고 나온 것도 봤어. 화요일 아침 8시에 가니까 헌 신발 신고 와.
 
 070. DAN: Why do I need old shoes?
     댄: 헌 신발은 왜요?
 
 071. MULVANEY: Because the floor's still wet in some places, fourteen years after Sandy. I'm Sergeant Doreen Mulvaney from the property clerk, and welcome to the warehouse.
-    멀베이니: 샌디 이후 14년이 지났는데도 바닥이 군데군데 젖어 있거든요. 증거물 관리과 도린 멀배니 경사예요. 창고에 오신 걸 환영해요.
+    멀베이니: 샌디 이후 14년이 지났는데도 바닥이 군데군데 젖어 있거든요. 증거물 관리과 도린 멀베이니 경사예요. 창고에 오신 걸 환영해요.
 
-072. AISHA: It's enormous in here, Sergeant, so how many items do you have?
+072. AISHA: It's enormous in here, Sergeant. How many items do you have?
     아이샤: 여기 엄청 넓네요, 경사님. 물건이 몇 개나 있어요?
 
 073. MULVANEY: About four hundred thousand. Guns, drugs, bicycles, one canoe. Nobody knows why there's a canoe.
@@ -236,7 +236,7 @@
 074. PAGAN: I'm Luis Pagán, the DA's investigator, and Mr. Tran sent me. He told me to write everything down and not to argue with DeLuca.
     파간: 검찰 조사관 루이스 파간입니다. 트랜 검사님이 보냈어요. 전부 적고, 델루카랑 다투지 말라고 하셨어요.
 
-075. FRANK: He's a smart man. Sergeant, the invoice number from the trial transcript is four-four-one-zero-two-seven-one, so what does your screen say?
+075. FRANK: He's a smart man. Sergeant, the invoice number from the trial transcript is four-four-one-zero-two-seven-one. What does your screen say?
     프랭크: 똑똑한 사람이네. 경사님, 재판 녹취록에 있는 압수 번호가 4410271이에요. 화면엔 뭐라고 나와요?
 
 076. MULVANEY: It says "Disposed, water damage, Erie Basin remediation, March 2013," and there's no release form attached.
@@ -245,7 +245,7 @@
 077. FRANK: Who typed that entry into the system?
     프랭크: 그 기록 누가 시스템에 입력했어요?
 
-078. MULVANEY: A temp did, because in 2013 we had forty temps entering data from wet paper, and some of them typed "disposed" when the paper was too wet to read.
+078. MULVANEY: A temp did. In 2013 we had forty temps entering data from wet paper, and some of them typed "disposed" when the paper was too wet to read.
     멀베이니: 임시직이요. 2013년에 젖은 서류로 데이터를 입력하는 임시직이 40명이었는데, 서류가 너무 젖어서 못 읽으면 "폐기"라고 친 사람들도 있었어요.
 
 079. AISHA: So "disposed" might just mean "we couldn't read the label."
@@ -254,14 +254,14 @@
 080. MULVANEY: Off the record, that's what it means about a third of the time.
     멀베이니: 비공식으로 말하면, 세 번에 한 번쯤은 그런 뜻이에요.
 
-081. PAGAN: I'm writing that down, not the "off the record" part, just the part about a third.
+081. PAGAN: I'm writing that down. Not the "off the record" part, just the part about a third.
     파간: 그거 적을게요. "비공식" 부분 말고 3분의 1이라는 부분만요.
 
 082. FRANK: How were the boxes sorted after Sandy?
     프랭크: 샌디 이후에 상자는 어떻게 분류됐어요?
 
-083. MULVANEY: They went by precinct, then by year, then by case type, so a 2011 homicide from the four-six would be on pallet row J, if it survived.
-    멀베이니: 분서별로, 그다음 연도별로, 그다음 사건 유형별로요. 그러니까 46분서 2011년 살인 사건이면 J열 팔레트에 있을 거예요. 살아남았다면요.
+083. MULVANEY: They went by precinct, then by year, then by case type. So a 2011 homicide from the four-six would be on pallet row J, if it survived.
+    멀베이니: 관할 구역별로, 그다음 연도별로, 그다음 사건 유형별로요. 그러니까 46구역 2011년 살인 사건이면 J열 팔레트에 있을 거예요. 살아남았다면요.
 
 084. FRANK: Then let's go find row J before my knees change their mind.
     프랭크: 그럼 내 무릎이 마음 바꾸기 전에 J열 찾으러 가자.
@@ -269,23 +269,23 @@
 085. AISHA: Frank, there are maybe two hundred boxes on these pallets.
     아이샤: 프랭크, 이 팔레트들에 상자가 2백 개는 있어요.
 
-086. FRANK: Then we read two hundred labels. You take the top row, Pagán takes the middle, and I take the bottom, because my knees are already ruined.
+086. FRANK: Then we read two hundred labels. You take the top row, Pagán takes the middle, and I take the bottom, since my knees are already ruined.
     프랭크: 그럼 라벨 200개를 읽는 거지. 넌 맨 윗줄, 파간은 가운데, 난 맨 아래. 내 무릎은 이미 망가졌으니까.
 
 087. DAN: And what do I take?
     댄: 그럼 저는요?
 
-088. FRANK: You take notes, and you don't touch anything, because lawyers who touch evidence end up as witnesses.
+088. FRANK: You take notes, and you don't touch anything. Lawyers who touch evidence end up as witnesses.
     프랭크: 넌 메모해. 그리고 아무것도 만지지 마. 증거 만진 변호사는 결국 증인이 되거든.
 
-089. MULVANEY: He's right, because anything you touch, I have to log your name next to it.
+089. MULVANEY: He's right. If you touch anything, I have to log your name next to it.
     멀베이니: 맞는 말이에요. 뭐든 만지시면 그 옆에 성함을 기록해야 해요.
 
 090. DAN: I'll keep my hands in my pockets like a tourist, then.
     댄: 그럼 관광객처럼 손을 주머니에 넣고 있을게요.
 
-091. AISHA: On the top of row J, I've got 2011 homicides from the four-six, which are Rivera, Okafor, and Lindqvist, but there's no Ward and no Vasquez.
-    아이샤: J열 맨 윗줄은 46분서 2011년 살인 사건이에요. 리베라, 오카포, 린드크비스트. 워드도 바스케스도 없어요.
+091. AISHA: On the top of row J, I've got 2011 homicides from the four-six: Rivera, Okafor, and Lindqvist. But there's no Ward and no Vasquez.
+    아이샤: J열 맨 윗줄은 46구역 2011년 살인 사건이에요. 리베라, 오카포, 린드크비스트. 워드도 바스케스도 없어요.
 
 092. PAGAN: In the middle row I see Washington, Diaz, Diaz again, and Thompson, but nothing for us.
     파간: 가운데 줄엔 워싱턴, 디아스, 또 디아스, 톰프슨이 있는데 우리 건 없어요.
@@ -293,10 +293,10 @@
 093. FRANK: On the bottom row there's Torres and Bell, then something wet, and then something even wetter.
     프랭크: 맨 아랫줄엔 토레스, 벨, 그다음 젖은 거, 그다음 더 젖은 거.
 
-094. DAN: Frank, what exactly are you looking for, the number?
+094. DAN: Frank, what exactly are you looking for? The number?
     댄: 프랭크, 정확히 뭘 찾는 거예요? 번호요?
 
-095. FRANK: The number's no good, because if the paper was wet, the temp could have typed the number wrong too. I'm looking for the victim's name, because cops always write the victim's name big.
+095. FRANK: The number's no good. If the paper was wet, the temp could have typed the number wrong too. I'm looking for the victim's name, because cops always write the victim's name big.
     프랭크: 번호는 소용없어. 서류가 젖었으면 임시직이 번호도 잘못 쳤을 수 있거든. 피해자 이름을 찾는 거야. 경찰은 피해자 이름을 항상 크게 쓰니까.
 
 096. AISHA: The victim was Tony Vasquez, spelled V-A-S-Q-U-E-Z.
@@ -305,11 +305,11 @@
 097. FRANK: Unless somebody spelled it the way it sounds.
     프랭크: 누가 들리는 대로 썼으면 몰라도.
 
-098. FRANK: Here it is, on the bottom row behind Torres, and it says "VASQUES, T.," with an S at the end. The invoice number is four-four-one-zero-two-one-seven.
+098. FRANK: Here it is, on the bottom row behind Torres. It says "VASQUES, T.," with an S at the end. The invoice number is four-four-one-zero-two-one-seven.
     프랭크: 여기 있다. 맨 아랫줄 토레스 뒤에. "VASQUES, T." 끝이 S야. 압수 번호는 4410217이고.
 
-099. AISHA: It's two-one-seven, not two-seven-one, so the last two digits are flipped.
-    아이샤: 217이네요, 271이 아니라. 마지막 두 자리가 뒤집혔어요.
+099. AISHA: It's two-one-seven, not two-seven-one. The last two digits are flipped.
+    아이샤: 217이네요, 271이 아니라. 마지막 두 자리가 뒤바뀌었어요.
 
 100. MULVANEY: So a temp in 2013 was working from wet paper and typed the number backward and the name the way somebody said it.
     멀베이니: 2013년에 젖은 서류로 일하던 임시직이 번호는 거꾸로, 이름은 누가 말한 소리대로 쳤던 거네요.
@@ -317,11 +317,11 @@
 101. PAGAN: I'm writing it down: box located at nine fifty-two a.m. on row J, bottom shelf, with a label that reads "VASQUES, T." and invoice four-four-one-zero-two-one-seven.
     파간: 적을게요. 상자 발견, 오전 9시 52분, J열 맨 아래 선반, 라벨 "VASQUES, T.", 압수 번호 4410217.
 
-102. MULVANEY: Nobody opens it here, so I'll bring it to the table, and I want gloves on and the camera on.
+102. MULVANEY: Nobody opens it here. I'll bring it to the table, and I want gloves on and the camera on.
     멀베이니: 여기선 아무도 안 열어요. 테이블로 가져갈게요. 장갑 끼고, 카메라 켜고요.
 
 103. AISHA: We're recording. Today is July twenty-seventh, 2027, and present are Sergeant Mulvaney, Investigator Pagán, Frank DeLuca, Dan Reardon, and me, Aisha Bellamy.
-    아이샤: 녹화 중입니다. 오늘은 2027년 7월 27일이고, 참석자는 멀배니 경사, 파간 조사관, 프랭크 델루카, 댄 레이든, 그리고 저 아이샤 벨라미입니다.
+    아이샤: 녹화 중입니다. 오늘은 2027년 7월 27일이고, 참석자는 멀베이니 경사, 파간 조사관, 프랭크 델루카, 댄 레이든, 그리고 저 아이샤 벨라미입니다.
 
 104. MULVANEY: The box is cardboard with a water stain on the bottom third, and inside there's one brown paper evidence bag, sealed with red evidence tape.
     멀베이니: 상자는 판지이고 아래쪽 3분의 1에 물 얼룩이 있어요. 안에는 갈색 종이 증거물 봉투 하나가 빨간 증거 테이프로 봉인돼 있어요.
@@ -341,13 +341,13 @@
 109. DAN: For the record, that's the chain of custody, every link from the sidewalk to this table.
     댄: 기록을 위해 말하면, 그게 증거물 관리 연속성이에요. 보도에서 이 테이블까지 모든 연결 고리요.
 
-110. FRANK: Let me see the tape, but don't touch it, just hold it up for me.
+110. FRANK: Let me see the tape. Don't touch it, just hold it up for me.
     프랭크: 테이프 좀 보자. 만지진 말고 그냥 들어 올려 줘.
 
 111. MULVANEY: There's handwriting across the seal. Initials and a date.
     멀베이니: 봉인 위에 손글씨가 있어요. 이니셜하고 날짜요.
 
-112. FRANK: It says "R.K., ten, slash, seven, slash, eleven," and if you look at the seven, there's a line through it.
+112. FRANK: It says "R.K., ten, slash, seven, slash, eleven." Look at the seven. There's a line through it.
     프랭크: "R.K. 10/7/11"이라고 돼 있어. 7을 봐. 가로줄이 그어져 있어.
 
 113. AISHA: Like a European.
@@ -368,7 +368,7 @@
 118. MULVANEY: I'll seal the box in a new evidence bag, sign it, and drive it to the Medical Examiner myself, with Investigator Pagán riding with me and the defense following.
     멀베이니: 상자를 새 증거물 봉투에 봉인하고 서명해서 제가 직접 검시관실로 몰고 갈게요. 파간 조사관이 같이 타고, 변호인 측은 뒤따라오세요.
 
-119. FRANK: Sergeant, thank you, and I mean it, because most people would've printed out "disposed" and gone to lunch.
+119. FRANK: Sergeant, thank you, and I mean it. Most people would've printed out "disposed" and gone to lunch.
     프랭크: 경사님, 고마워요. 진심이에요. 대부분은 "폐기"라고 출력하고 점심 먹으러 갔을 거예요.
 
 120. MULVANEY: My father was a cop for thirty years. He used to say, "Evidence is a promise to somebody you'll never meet." I don't break other people's promises.
@@ -383,22 +383,22 @@
 123. AISHA: Dan, I just got a text from Tran, and it's only three words: "Is it there?"
     아이샤: 댄, 방금 트랜한테 문자 왔어요. 딱 세 단어예요. "거기 있어요?"
 
-124. DAN: Tell him yes, and tell him the seven has a line through it, because he'll understand by October.
+124. DAN: Tell him yes. And tell him the seven has a line through it. He'll understand by October.
     댄: 있다고 해요. 그리고 7에 가로줄이 있다고도 전해요. 10월이면 무슨 말인지 알 거예요.
 
 125. FRANK: Tell him one more thing. The hat's been waiting in the dark for fourteen years. It's in a hurry now.
     프랭크: 하나 더 전해. 모자가 14년 동안 어둠 속에서 기다렸어. 이제 급하대.
 
 126. PETROVIC: I'm Dr. Nadia Petrovic from Forensic Biology, and I'll be the criminalist on this case. Sergeant, I'm signing for receipt at four-oh-six p.m.
-    페트로비치: 법생물학과 나디아 페트로비치 박사예요. 이 사건 감정을 맡을 거예요. 경사님, 오후 4시 6분 수령으로 서명할게요.
+    페트로비치: 법의생물학과 나디아 페트로비치 박사예요. 이 사건 감정을 맡을 거예요. 경사님, 오후 4시 6분 수령으로 서명할게요.
 
-127. MULVANEY: It's received, and that's my last link in the chain, so good luck, Doctor.
+127. MULVANEY: Received. That's my last link in the chain. Good luck, Doctor.
     멀베이니: 인계 완료. 이게 제 마지막 연결 고리예요. 행운을 빌어요, 박사님.
 
-128. DAN: Dr. Petrovic, can you explain what happens now in plain English, because my client's mother is going to ask me tonight?
+128. DAN: Dr. Petrovic, can you explain what happens now in plain English? My client's mother is going to ask me tonight.
     댄: 페트로비치 박사님, 이제 어떻게 되는지 쉬운 말로 설명해 주실 수 있어요? 오늘 밤 의뢰인 어머니가 물어보실 거라서요.
 
-129. PETROVIC: Of course. In step one, we open the bag in a clean room and photograph everything, and in step two, we swab the inside of the hat, especially the sweatband.
+129. PETROVIC: Of course. Step one, we open the bag in a clean room and photograph everything. Step two, we swab the inside of the hat, especially the sweatband.
     페트로비치: 물론이죠. 1단계로 청정실에서 봉투를 열고 전부 사진을 찍어요. 2단계로 모자 안쪽, 특히 땀받이를 면봉으로 채취해요.
 
 130. DAN: Why the sweatband?
@@ -416,7 +416,7 @@
 134. DAN: And you compare it to Eli.
     댄: 그리고 일라이랑 비교하고요.
 
-135. PETROVIC: That's step four, so we'll need a reference sample from Mr. Ward, which is a cheek swab from the prison, and one from the detective too, if he licked the tape.
+135. PETROVIC: That's step four. We'll need a reference sample from Mr. Ward, a cheek swab taken at the prison, and one from the detective too, if he licked the tape.
     페트로비치: 그게 4단계예요. 워드 씨의 대조용 시료가 필요해요. 교도소에서 구강 면봉으로 채취하죠. 테이프를 핥았다면 형사 것도요.
 
 136. FRANK: He licked the tape.
@@ -428,35 +428,35 @@
 138. DAN: How long will all of that take?
     댄: 그게 다 얼마나 걸려요?
 
-139. PETROVIC: Normally it takes five or six months because we have a backlog, but Judge Delgado's order says "priority," underlined twice, so maybe October.
-    페트로비치: 보통은 대기 물량 때문에 5~6개월 걸려요. 그런데 델가도 판사님 명령서에 "우선"이라고 두 번 밑줄이 그어져 있어서, 아마 10월쯤요.
+139. PETROVIC: Normally it takes five or six months because of the backlog. But Judge Delgado's order says "priority," underlined twice, so maybe October.
+    페트로비치: 보통은 밀린 감정 때문에 5~6개월 걸려요. 그런데 델가도 판사님 명령서에 "우선"이라고 쓰고 밑줄을 두 번 그어 놨으니까, 아마 10월쯤요.
 
 140. DAN: The hearing is October eighteenth, so we don't have much room.
     댄: 심리가 10월 18일이라 여유가 별로 없어요.
 
-141. PETROVIC: Then I'll try to be early, but I can't promise, because science doesn't care about court dates.
+141. PETROVIC: Then I'll try to be early, but I can't promise. Science doesn't care about court dates.
     페트로비치: 그럼 일찍 해 보도록 할게요. 약속은 못 해요. 과학은 재판 날짜를 신경 안 쓰거든요.
 
-142. PETROVIC: There's one more thing I can see through the bag window, which is a hair caught in the knit near the brim, and it looks like it has a root.
+142. PETROVIC: There's one more thing I can see through the bag window: a hair caught in the knit near the brim. It looks like it has a root.
     페트로비치: 봉투 창으로 하나 더 보여요. 챙 근처 뜨개 사이에 머리카락이 걸려 있는데, 모근이 있는 것 같아요.
 
 143. AISHA: Is that a good thing?
     아이샤: 그게 좋은 거예요?
 
-144. PETROVIC: A hair with a root is very good. It's a whole person in one strand. Good for you, or bad for you. Depending on whose it is.
+144. PETROVIC: A hair with a root is very good. It's a whole person in one strand. Good for you or bad for you, depending on whose it is.
     페트로비치: 모근 있는 머리카락은 아주 좋아요. 한 가닥에 한 사람이 통째로 들어 있는 거죠. 그쪽에 좋을 수도, 나쁠 수도 있어요. 누구 거냐에 따라서요.
 
-145. DAN: That's what everybody keeps saying about this hat, that it's either good or bad.
+145. DAN: That's what everybody keeps saying about this hat: it's either good or bad.
     댄: 다들 이 모자에 대해 계속 그 말이에요. 좋거나 나쁘거나.
 
-146. FRANK: Your phone's ringing, and it's the Bronx, your client's mother, who has timing like a cop.
+146. FRANK: Your phone's ringing. It's the Bronx, your client's mother. She has timing like a cop.
     프랭크: 전화 온다. 브롱크스야. 의뢰인 어머니. 타이밍이 경찰 같으시네.
 
-147. LORETTA: Mr. Reardon, Aisha texted me "We found it," and that's all she said, so is it true?
+147. LORETTA: Mr. Reardon, Aisha texted me "We found it," and that's all she said. Is it true?
     로레타: 레이든 변호사님, 아이샤가 "찾았어요"라고 문자 보냈어요. 그게 다예요. 정말이에요?
 
-148. DAN: It's true, Mrs. Ward, the hat is at the lab, and it's in good hands, literally, because they're wearing gloves.
-    댄: 정말이에요, 워드 부인. 모자는 연구소에 있고 좋은 손에 있어요. 말 그대로요. 다들 장갑을 끼고 있거든요.
+148. DAN: It's true, Mrs. Ward. The hat is at the lab, and it's in good hands. Literally, since they're wearing gloves.
+    댄: 정말이에요, 워드 부인. 모자는 감식실에 있고 좋은 손에 있어요. 말 그대로요. 다들 장갑을 끼고 있거든요.
 
 149. LORETTA: Good. Now you come to church on Sunday at Greater Hope on a Hundred Forty-First, at eleven o'clock, and wear a tie.
     로레타: 좋아요. 그럼 일요일에 교회 와요. 141번가 그레이터 호프 교회, 11시예요. 넥타이 매고요.
