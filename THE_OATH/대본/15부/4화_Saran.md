@@ -7,7 +7,7 @@
 > - 배경: 관저 침실 전화(2041년 1월 27일 일 새벽 4시 10분) → 상황실, 일주일 정리(1월 31일 목 오전 7시) → 오벌 오피스, 사란과의 첫 통화(오전 9시 — 다로보 오후 4시) → 루스벨트 룸, 결정 회의(오후 2시) → 관저 부엌, 로즈의 전화(밤 10시)
 > - 등장인물: Dan, Elena, Director General Ingrid Solberg(전화), Dr. Teodor Lenko(전화), Gen. Anne McAllister, Secretary Miriam Adler, Secretary Graham Pell, Leila, Ben, June, Owen, Viktor Saran(전화), Sen. Wade Rourke(전화), Speaker Carl Mabry(전화), Rose(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a transitional government", "an interim leader", "free and fair elections", "humanitarian aid", "down-blend", "lecture someone", "strings attached", "a friend, not a lecture", "What do you need to be able to say when you go home?"
+> - 이번 화의 핵심 표현: "a transitional government", "an interim government", "free and fair elections", "humanitarian aid", "down-blend", "lecture someone", "without strings", "a friend, not a lecture", "What do you need to be able to say when you go home?"
 > - 복선/연결: 3화 렌코의 양말 열쇠·사란의 쪽지 · 8부 제네바 질문 · 12부 5화 "Patience is only waiting." · 13부 서울 협정·부속 서한 40명 · 5화 난민(UNHCR 숫자)
 
 ---
@@ -38,7 +38,7 @@
 008. DAN: Congratulations, Doctor. How long has it been since you slept?
     댄: 축하해요, 박사님. 마지막으로 주무신 지 얼마나 됐어요?
 
-009. LENKO: It's been fifty hours, and Olga says I'm going to sleep now. Thank you for not sending soldiers, because soldiers make me nervous.
+009. LENKO: It's been fifty hours, and Olga says I'm going to sleep now. Thank you for not sending soldiers. Soldiers make me nervous.
     렌코: 쉰 시간이요. 올가가 이제 자라고 합니다. 군인을 보내지 않으셔서 감사해요. 군인은 절 불안하게 하거든요.
 
 010. DAN: Especially ours, I'd guess. Go to sleep, Dr. Lenko, and consider that an order from a bus driver's son.
@@ -89,8 +89,8 @@
 025. LEILA: Every leader says twelve months. Some of them mean twelve years.
     레일라: 지도자들은 다 열두 달이라고 해요. 그중 몇은 열두 해를 뜻하죠.
 
-026. ADLER: Saran isn't every leader, and I've eaten cup noodles with him for thirty hours.
-    애들러: 사란은 그냥 지도자가 아니에요. 그 사람이랑 서른 시간 동안 컵라면을 먹었다고요.
+026. ADLER: Saran isn't every leader. I spent thirty hours eating cup noodles with him.
+    애들러: 사란은 그런 지도자들이랑 달라요. 제가 그 사람이랑 서른 시간 동안 컵라면을 먹었다고요.
 
 027. LEILA: People change in the big chair, and I've seen it happen in this building.
     레일라: 큰 의자에 앉으면 사람은 변해요. 이 건물에서도 봤어요.
@@ -138,9 +138,9 @@
     사란: 목록이 오죠. 선거, 신문, 죄수, 인권. 하나하나 다 맞는 말이고, 하나하나 다 따뜻한 사무실에 있는 사람이 월요일에 사무실에 총알이 날아든 사람한테 전하는 거예요.
 
 042. DAN: Wait, someone actually shot at your office this week?
-    댄: 잠깐, 이번 주에 누가 진짜 당신 사무실에 총을 쐈어요?
+    댄: 잠깐, 이번 주에 누가 진짜 사무실에 총을 쐈어요?
 
-043. SARAN: They hit the window while I was under the desk, which is old and very solid, and I'm grateful to whoever built it. Mr. President, I need a friend, not a lecture.
+043. SARAN: They hit the window while I was under my desk. It's old and very solid, and I'm grateful to whoever built it. Mr. President, I need a friend, not a lecture.
     사란: 제가 책상 밑에 있을 때 창문에 맞았어요. 오래되고 아주 튼튼한 책상이라 만든 사람한테 고맙네요. 대통령님, 저는 설교가 아니라 친구가 필요합니다.
 
 044. OWEN: Sir, you should start with page one, item one.
@@ -155,8 +155,8 @@
 047. DAN: Then I'm asking again. What do you need to be able to say when you go home tonight?
     댄: 그럼 다시 물을게요. 오늘 밤 집에 가서 무슨 말을 할 수 있어야 해요?
 
-048. SARAN: Tonight I'm not going home, because I sleep on the couch here. But if I went home, I would need to say three things to my wife and to my nephew, who is fifteen now and asks too many questions.
-    사란: 오늘 밤엔 여기 소파에서 자니까 집에 안 가요. 하지만 집에 간다면 아내한테, 그리고 이제 열다섯 살이고 질문이 너무 많은 조카한테 세 가지를 말할 수 있어야 해요.
+048. SARAN: I'm not going home tonight. I'm sleeping on the couch here. But if I went home, I would need to say three things to my wife and to my nephew, who is fifteen now and asks too many questions.
+    사란: 오늘 밤엔 집에 안 가요. 여기 소파에서 자거든요. 하지만 집에 간다면 아내한테, 그리고 이제 열다섯 살이고 질문이 너무 많은 조카한테 세 가지를 말할 수 있어야 해요.
 
 049. DAN: Tell me the three.
     댄: 그 세 가지를 말해 줘요.
@@ -168,7 +168,7 @@
     펠: 대통령님, 우리가 묻기도 전에 그걸 포기하겠다는 겁니다.
 
 052. SARAN: I'm not offering, General, I'm asking. I need your experts and the IAEA to take it out safely, with my permission in writing, so nobody can say the Americans stole it.
-    사란: 제안하는 게 아니라 부탁하는 겁니다, 장군. 당신들 전문가랑 국제원자력기구가 제 서면 허가를 받고 안전하게 빼내 줘야 해요. 미국이 훔쳤다고 아무도 말 못 하게요.
+    사란: 제안하는 게 아니라 부탁하는 겁니다, 장군. 그쪽 전문가들이랑 국제원자력기구가 제 서면 허가를 받고 안전하게 빼내 줘야 해요. 미국이 훔쳤다고 아무도 말 못 하게요.
 
 053. DAN: And where would the uranium go after it leaves?
     댄: 그럼 우라늄은 나간 다음 어디로 가요?
@@ -185,8 +185,8 @@
 057. DAN: Yes, that one's easy for us. What's the second thing?
     댄: 좋아요, 그건 우리한테 쉬워요. 두 번째는요?
 
-058. SARAN: The second is that my people will be warm. The gas pipeline is closed, so hospitals have two weeks of fuel, and bakeries have less.
-    사란: 둘째, 우리 국민이 따뜻할 것이다. 가스관이 막혀서 병원 연료는 2주치고, 빵집은 그보다 적어요.
+058. SARAN: The second is that my people will be warm. The gas pipeline is closed. Hospitals have two weeks of fuel left, and bakeries have less.
+    사란: 둘째, 우리 국민이 따뜻할 것이다. 가스관이 막혔어요. 병원 연료는 2주치 남았고, 빵집은 그보다 적어요.
 
 059. ADLER: That's humanitarian aid: fuel, food, and medicine, through the UN and the Red Cross. The British have already called.
     애들러: 그건 인도적 지원이에요. 유엔과 적십자를 통한 연료, 식량, 의약품이요. 영국이 벌써 전화했어요.
@@ -194,7 +194,7 @@
 060. SARAN: It has to come without strings. If I sign promises to get bread, my people will say I sold them for bread.
     사란: 조건 없이 와야 해요. 빵을 받으려고 약속에 서명하면, 국민들은 제가 빵 때문에 그들을 팔았다고 할 거예요.
 
-061. JUNE: "Without strings" means help with no conditions attached, so there's no "do this first."
+061. JUNE: "Without strings" means help with no conditions attached. Nobody says, "Do this first."
     준: '조건 없이'는 아무 조건도 안 붙은 도움이라는 뜻이에요. "먼저 이걸 해라"가 없는 거죠.
 
 062. DAN: Food and fuel don't come with strings when people are cold. What's the third thing?
@@ -216,7 +216,7 @@
     사란: 레일라 하다드군요. 다들 무서워하는 걸 묻는 사람이죠. 하세요.
 
 068. LEILA: Who does this actually help, recognizing you? Is it the people in the square with the bread, or you in the chair?
-    레일라: 당신을 승인하는 게 실제로 누구한테 도움이 되죠? 빵 들고 광장에 있던 사람들이요, 아니면 의자에 앉은 당신이요?
+    레일라: 사란 씨를 승인하는 게 실제로 누구한테 도움이 되죠? 빵 들고 광장에 있던 사람들이요, 아니면 의자에 앉은 사란 씨요?
 
 069. SARAN: It helps both, Ms. Haddad. It helps me sit in the chair for twelve months, and after that, the chair is theirs.
     사란: 둘 다입니다, 하다드 씨. 열두 달 동안 의자에 앉게 도와주고, 그다음엔 의자가 그들 거예요.
@@ -224,13 +224,13 @@
 070. LEILA: And if you break that promise, Mr. Saran?
     레일라: 그 약속을 어기면요, 사란 씨?
 
-071. SARAN: Then you'll write a letter, Ms. Haddad, since I've heard about your letters. You'll tear it in half and keep one half, and the other half will be my problem.
-    사란: 그럼 편지를 쓰시겠죠, 하다드 씨. 당신 편지 얘기 들었어요. 반으로 찢어서 반쪽은 갖고 계실 거고, 나머지 반쪽은 제 문제가 되겠죠.
+071. SARAN: Then you'll write a letter, Ms. Haddad. I've heard about your letters. You'll tear it in half and keep one half, and the other half will be my problem.
+    사란: 그럼 편지를 쓰시겠죠, 하다드 씨. 하다드 씨 편지 얘기 들었어요. 반으로 찢어서 반쪽은 갖고 계실 거고, 나머지 반쪽은 제 문제가 되겠죠.
 
 072. LEILA: And who told you about the letter?
     레일라: 그런데 누가 편지 얘기를 했어요?
 
-073. SARAN: A church group in Yuma told me, because my wife joined it in 2039. It's very hard to keep secrets from the mothers on that list.
+073. SARAN: A church group in Yuma did. My wife joined it in 2039, and it's very hard to keep secrets from the mothers on that list.
     사란: 유마의 교회 모임이요. 제 아내가 2039년에 가입했거든요. 그 명단의 엄마들한테서 비밀을 지키는 건 아주 어려워요.
 
 074. DAN: Lupe's list really is everywhere.
@@ -240,10 +240,10 @@
     사란: 루페 명단은 제가 본 가장 강력한 조직이에요. 이번 주에 발도리아 군대도 봤는데 말이죠. 대통령님, 그게 제 세 가지예요.
 
 076. DAN: Viktor, here's what I can say. On the first, yes, the uranium goes, with your permission and in writing. On the second, yes, fuel and food will come with no strings, starting this week.
-    댄: 빅토르, 내가 말할 수 있는 건 이거예요. 첫째는 예, 우라늄은 당신의 서면 허가로 나갑니다. 둘째도 예, 연료와 식량은 이번 주부터 조건 없이 갑니다.
+    댄: 빅토르, 내가 말할 수 있는 건 이거예요. 첫째는 예, 우라늄은 빅토르의 서면 허가를 받고 나갑니다. 둘째도 예, 연료와 식량은 이번 주부터 조건 없이 갑니다.
 
 077. DAN: On the third, I want to say yes, and I'll give you my answer by tonight. It's not because I don't trust you, but because I promised someone in Indiana that I'd call him first.
-    댄: 셋째는 예라고 하고 싶고, 오늘 밤까지 답을 줄게요. 당신을 못 믿어서가 아니라, 인디애나의 누군가한테 먼저 전화하겠다고 약속했거든요.
+    댄: 셋째는 예라고 하고 싶고, 오늘 밤까지 답을 줄게요. 빅토르를 못 믿어서가 아니라, 인디애나의 누군가한테 먼저 전화하겠다고 약속했거든요.
 
 078. SARAN: That's the Speaker, Mabry, whom I've read about. He doesn't do photo ops.
     사란: 하원의장 마브리군요. 그 사람 얘기 읽었어요. 사진 행사를 안 하는 사람이죠.
@@ -251,7 +251,7 @@
 079. DAN: He does votes.
     댄: 표를 하죠.
 
-080. SARAN: Then call him, because I can wait until tonight. I've waited eight years for a government I didn't have to be afraid of, so tonight is short.
+080. SARAN: Then call him. I can wait until tonight. I've waited eight years for a government I didn't have to be afraid of, so tonight is short.
     사란: 그럼 전화하세요. 오늘 밤까진 기다릴 수 있어요. 두려워하지 않아도 되는 정부를 8년 기다렸으니, 오늘 밤은 짧죠.
 
 081. DAN: Viktor, there's one more thing, and it isn't a lecture, just a friend's sentence. Can I say it once?
@@ -260,8 +260,8 @@
 082. SARAN: Once.
     사란: 한 번만요.
 
-083. DAN: It's about the forty names in the side letter, the ones you read at every commission meeting. Some of them are still in prison, so let them go home, not for us, but because you read their names.
-    댄: 부속 서한의 마흔 명 이름 얘기예요. 위원회 회의 때마다 당신이 읽은 이름들이요. 그중 몇은 아직 감옥에 있으니 집에 보내 줘요. 우리를 위해서가 아니라, 당신이 그 이름들을 읽었으니까.
+083. DAN: It's about the forty names in the side letter, the ones you read at every commission meeting. Some of them are still in prison. Let them go home, not for us, but because you read their names.
+    댄: 부속 서한의 마흔 명 이름 얘기예요. 위원회 회의 때마다 빅토르가 읽은 이름들이요. 그중 몇은 아직 감옥에 있어요. 집에 보내 줘요. 우리를 위해서가 아니라, 빅토르가 그 이름들을 읽었으니까.
 
 084. SARAN: That's a lecture, Mr. President.
     사란: 그건 설교네요, 대통령님.
@@ -269,19 +269,19 @@
 085. DAN: It's a lecture with soup.
     댄: 수프 곁들인 설교예요.
 
-086. SARAN: Then I accept the soup. Eleven of the forty are still inside, because Draven never let them out, and I signed the papers on Wednesday night at my desk, before the window was fixed.
-    사란: 그럼 수프는 받겠습니다. 마흔 명 중 열한 명이 아직 안에 있었어요. 드라벤이 절대 안 내보냈거든요. 수요일 밤에, 창문 고치기도 전에 제 책상에서 서류에 서명했어요.
+086. SARAN: Then I accept the soup. Eleven of the forty were still inside, since Draven never let them out. I signed their release papers on Wednesday night at my desk, before the window was fixed.
+    사란: 그럼 수프는 받겠습니다. 마흔 명 중 열한 명이 아직 안에 있었어요. 드라벤이 절대 안 내보냈거든요. 수요일 밤에, 창문 고치기도 전에 제 책상에서 석방 서류에 서명했어요.
 
 087. DAN: So you'd already done it before I even asked you.
     댄: 그러니까 내가 묻기도 전에 벌써 했군요.
 
-088. SARAN: The number-one bus driver from the side letter is home with his wife since yesterday. He drove the trolleybus past the Parliament this morning and honked twice. That was for me.
+088. SARAN: The number-one bus driver from the side letter has been home with his wife since yesterday. He drove the trolleybus past the Parliament this morning and honked twice. That was for me.
     사란: 부속 서한 1번, 트롤리버스 기사는 어제부터 아내랑 집에 있어요. 오늘 아침 트롤리버스를 몰고 의사당 앞을 지나면서 경적을 두 번 울렸어요. 저를 위한 거였죠.
 
 089. DAN: That's exactly what bus drivers do when they're happy.
     댄: 버스 기사들은 기분 좋을 때 딱 그렇게 해요.
 
-090. SARAN: You see, you didn't need a lecture, because you only needed to ask. Call me tonight, Mr. President.
+090. SARAN: You see, you didn't need to lecture me. You only needed to ask. Call me tonight, Mr. President.
     사란: 보세요, 설교는 필요 없었어요. 물어보기만 하면 됐죠. 오늘 밤에 전화 주세요, 대통령님.
 
 091. OWEN: Sir, I'm tearing up my two pages. It's not because they were wrong, but because he answered all of them before you asked.
@@ -296,8 +296,8 @@
 094. DAN: I don't know yet, Wade. I know he gave up the uranium before anyone asked.
     댄: 아직 몰라요, 웨이드. 아무도 묻기 전에 우라늄을 포기했다는 건 알아요.
 
-095. ROURKE: That's a good start, because my grandmother said to judge a man by what he gives away.
-    루크: 시작은 좋네요. 우리 할머니가 뭘 내주는지로 사람을 판단하라고 했거든요.
+095. ROURKE: That's a good start. My grandmother always said to judge a man by what he gives away.
+    루크: 시작은 좋네요. 우리 할머니가 늘 뭘 내주는지로 사람을 판단하라고 했거든요.
 
 096. MCALLISTER: Senator, with respect, somebody's always watching in Darovo. That's why he did it in writing.
     매캘리스터: 의원님, 실례지만 다로보에선 늘 누군가 보고 있습니다. 그래서 서면으로 한 거예요.
@@ -308,7 +308,7 @@
 098. LEILA: I said the same thing this morning, Senator. That's twice in one day we've agreed.
     레일라: 저도 오늘 아침 같은 말을 했어요, 의원님. 하루에 두 번이나 의견이 같네요.
 
-099. ROURKE: Don't tell my wife, or Lupe Torres either, because she'd grade it.
+099. ROURKE: Don't tell my wife. Don't tell Lupe Torres either, or she'll grade it.
     루크: 우리 아내한테 말하지 마요. 루페 토레스한테도요. 점수 매길 거예요.
 
 100. DAN: Then let's write the year down. We recognize the Transitional Council as the interim government of Valdoria until the free and fair elections it promised for January 2042, and we put that in the statement.
@@ -323,7 +323,7 @@
 103. ROURKE: That's your daddy's line. All right, I can live with a date, and I'll say I made you put it there.
     루크: 그거 아버님 대사죠. 좋아요, 날짜면 받아들일 수 있어요. 제가 넣게 했다고 말할게요.
 
-104. DAN: Go ahead and say it, because it's true enough.
+104. DAN: Go ahead and say it. It's true enough.
     댄: 그렇게 말해요. 그 정도면 사실이니까요.
 
 105. MABRY: Mr. President, you called before the cameras again, which makes it twice.
@@ -368,7 +368,7 @@
 118. LEILA: Because they don't know it's over, sir, and nobody believes a government that's four days old. When you've watched music on the television, you pack.
     레일라: 끝났다는 걸 모르니까요, 대통령님. 나흘 된 정부를 믿는 사람은 없어요. TV에서 음악을 보고 나면 짐을 싸는 거예요.
 
-119. MCALLISTER: And the neighbors' camps were built for ten thousand people, not ninety.
+119. MCALLISTER: And the camps in the neighboring countries were built for ten thousand people, not ninety.
     매캘리스터: 그리고 이웃 나라 수용소는 9만 명이 아니라 만 명용으로 지어졌습니다.
 
 120. DAN: Leila, I want you and Anne in here tomorrow morning. I want to know what we can do, and what we can't.
@@ -386,7 +386,7 @@
 124. DAN: Ma, how do you even know about the bees?
     댄: 엄마, 벌 얘기는 대체 어떻게 알아?
 
-125. ROSE: I know from Lupe's list, because Viktor's wife wrote this afternoon. She said her husband had a good call with my son, and that he called you a friend.
+125. ROSE: I know from Lupe's list. Viktor's wife wrote this afternoon and said her husband had a good call with my son, and that he called you a friend.
     로즈: 루페 명단으로 알지. 빅토르 부인이 오늘 오후에 썼어. 남편이 우리 아들이랑 좋은 통화를 했고, 너를 친구라고 불렀대.
 
 126. DAN: Saran's wife is on the list with you?
@@ -401,7 +401,7 @@
 129. ROSE: He sounds like Zoe. Danny, put the insulin in the boxes with the food, and don't make it a lecture. Just put it in.
     로즈: 조이 같네. 대니, 인슐린을 식량 상자에 같이 넣어. 설교로 만들지 말고 그냥 넣어.
 
-130. DAN: It's already in, Ma, because Adler put medicine on the list this morning.
+130. DAN: It's already in, Ma. Adler put medicine on the list this morning.
     댄: 벌써 들어갔어, 엄마. 애들러가 오늘 아침에 의약품을 목록에 넣었어.
 
 131. ROSE: Good. And think about Draven's mother, who's ninety-three, with her son under guard in her house. That's a hard thing for a mother.
@@ -462,7 +462,7 @@
     댄: 연료 갈 거예요. 약속해요.
 
 150. DAN: Let me say it plain. He didn't need a lecture. He needed someone to ask what he had to say when he went home, and someone to put the insulin in the box, which my mother knew before I did.
-    댄: 쉽게 말할게. 그 사람한텐 설교가 필요 없었어. 집에 가서 무슨 말을 해야 하는지 물어 줄 사람, 그리고 상자에 인슐린을 넣어 줄 사람이 필요했지. 우리 엄마는 나보다 먼저 알았어.
+    댄: 쉽게 말할게요. 그 사람한텐 설교가 필요 없었어요. 집에 가서 무슨 말을 해야 하는지 물어 줄 사람, 그리고 상자에 인슐린을 넣어 줄 사람이 필요했죠. 우리 엄마는 저보다 먼저 알았어요.
 
 ---
 
