@@ -7,7 +7,7 @@
 > - 배경: 오벌 오피스, 지명 제안(2041년 9월 16일 월 오후 5시) → 하트 상원 빌딩 216호, 상원 법사위 인준 청문회(10월 15일 화 오전 10시) → 같은 건물 복도(정오) → 브롱크스 로레타 워드의 부엌, 선서식 전날 밤(11월 14일 목 밤 8시)
 > - 등장인물: Dan, Eli Ward, Mrs. Loretta Ward, Attorney General Patricia Okonjo, Simon Achterberg, Sen. Douglas Avery(법사위원장), Sen. Wade Garrison(간사), Sen. Wade Rourke, Sen. Nathan Byrne(뉴욕), Frank, Ray Kowalski, Zoe, June, Elena
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a federal district judge", "a lifetime appointment", "nominate / confirm", "a blue slip", "a confirmation hearing", "exonerated", "recuse", "impartial", "for the record", "a swearing-in"
+> - 이번 화의 핵심 표현: "a federal district judge", "a lifetime appointment", "nominate / confirm", "a blue slip", "a confirmation hearing", "the ranking member", "impartial", "enter into the record", "a swearing-in"
 > - 복선/연결: 3부 일라이 석방·코왈스키 반대신문 · 11부 14화 일라이의 대법관 청문회 증언 · 14부 15화 일라이의 감독 · 10화 연필과 기디언 · 12화 로즈
 
 ---
@@ -38,13 +38,13 @@
 008. SIMON: He was on the defendant's side for fifteen years, and that's the part that will be in every headline.
     사이먼: 15년 동안 피고인 쪽이었죠. 그게 모든 헤드라인에 들어갈 부분이에요.
 
-009. DAN: Good, because it should be in every headline. Send him in.
+009. DAN: Good. It should be in every headline. Send him in.
     댄: 좋아요. 모든 헤드라인에 들어가야죠. 들여보내요.
 
-010. ELI: Mr. President, Attorney General, I brought the caseload numbers, because Zoe made me bring a chart.
+010. ELI: Mr. President, Attorney General, I brought the caseload numbers. Zoe made me bring a chart.
     일라이: 대통령님, 장관님, 사건 수 숫자 가져왔어요. 조이가 도표를 가져가라고 해서요.
 
-011. DAN: Eli, sit down, please, because this isn't about caseloads today.
+011. DAN: Eli, please sit down. This isn't about caseloads today.
     댄: 일라이, 앉아요. 오늘은 사건 수 얘기가 아니에요.
 
 012. ELI: Then what is it? You have the face from 2027, when you told me the DNA came back.
@@ -65,14 +65,14 @@
 017. DAN: That's exactly why I want you to wear it.
     댄: 바로 그래서 입었으면 하는 거예요.
 
-018. ELI: Or it's exactly why not, because a man who's been hurt by the system shouldn't run it. People will say I'll let everybody go.
-    일라이: 아니면 바로 그래서 안 되는 거죠. 제도에 다친 사람이 제도를 운영하면 안 되니까요. 사람들은 제가 다 풀어 줄 거라고 할 거예요.
+018. ELI: Or it's exactly why not. People will say a man who's been hurt by the system shouldn't run it, and that I'll let everybody go.
+    일라이: 아니면 바로 그래서 안 되는 거죠. 사람들은 제도에 다친 사람이 제도를 운영하면 안 된다고, 제가 다 풀어 줄 거라고 할 거예요.
 
 019. OKONJO: Will you?
     오콘조: 그러실 거예요?
 
-020. ELI: No. I'll make the prosecutors prove it, which is different, because that's the law.
-    일라이: 아뇨. 검사들한테 증명하게 할 거예요. 그건 달라요. 그게 법이니까요.
+020. ELI: No. I'll make the prosecutors prove it. That's different, and it's the law.
+    일라이: 아뇨. 검사들한테 증명하게 할 거예요. 그건 다르고, 그게 법이에요.
 
 021. DAN: Then say exactly that to the United States Senate.
     댄: 그럼 바로 그 말을 미국 상원에 해요.
@@ -89,8 +89,8 @@
 025. SIMON: Mr. Ward, there's a part of the hearing you should know about. They'll ask about 2011 and the detective, Ray Kowalski.
     사이먼: 워드 변호사님, 청문회에서 아셔야 할 부분이 있어요. 2011년과 그 형사, 레이 코왈스키에 대해 물을 거예요.
 
-026. ELI: I know, because I've been answering questions about Ray Kowalski since I was nineteen.
-    일라이: 알아요. 열아홉 살 때부터 레이 코왈스키에 관한 질문에 답해 왔으니까요.
+026. ELI: I know. I've been answering questions about Ray Kowalski since I was nineteen.
+    일라이: 알아요. 열아홉 살 때부터 레이 코왈스키에 관한 질문에 답해 왔어요.
 
 027. AVERY: It's Tuesday, October fifteenth, in Hart 216, and the Senate Judiciary Committee will come to order for the nomination of Eli Jerome Ward.
     에이버리: 10월 15일 화요일, 하트 216호입니다. 상원 법사위원회는 일라이 제롬 워드 지명 건으로 개회합니다.
@@ -155,7 +155,7 @@
 047. AVERY: The chair now recognizes Senator Rourke of Texas for his questions.
     에이버리: 이제 텍사스의 루크 의원님 질의하시죠.
 
-048. ROURKE: Mr. Ward, I'm Wade Rourke from Texas, and I'll be quick, because I talk slow. Did the President promise you this job back in 2027?
+048. ROURKE: Mr. Ward, I'm Wade Rourke from Texas, and I talk slow, so I'll be quick. Did the President promise you this job back in 2027?
     루크: 워드 지명자, 텍사스의 웨이드 루크입니다. 말이 느리니 빨리 하겠습니다. 2027년에 대통령이 이 자리를 약속했습니까?
 
 049. ELI: In 2027, the President was a lawyer in an office with no heat, and he promised me he'd read every page of my file. That's all he promised, and he kept it.
@@ -164,13 +164,13 @@
 050. ROURKE: Wait, there was no heat at all in his office?
     루크: 잠깐, 그 사무실에 난방이 아예 없었다고요?
 
-051. ELI: The heat was a concept then, Senator, but it's a fact now, because I bought the boiler in 2034 out of my compensation from the state. It was the best money I ever spent.
-    일라이: 그땐 난방이 개념이었지만 지금은 사실이에요, 의원님. 2034년에 주에서 받은 보상금으로 제가 보일러를 샀거든요. 제 인생 최고의 지출이었죠.
+051. ELI: The heat was a concept then, Senator. It's a fact now, since I bought the boiler in 2034 with my compensation from the state. It was the best money I ever spent.
+    일라이: 그땐 난방이 개념이었어요, 의원님. 지금은 사실이에요. 2034년에 주에서 받은 보상금으로 제가 보일러를 샀거든요. 제 인생 최고의 지출이었죠.
 
 052. ROURKE: Here's my second question. Some people on my side think every defendant is guilty, and some people on yours think every defendant is innocent. Which are you?
     루크: 두 번째 질문입니다. 우리 쪽 어떤 사람들은 모든 피고인이 유죄라고 생각하고, 그쪽 어떤 사람들은 모두 무죄라고 생각해요. 지명자는 어느 쪽이에요?
 
-053. ELI: Neither, Senator, because I think every defendant is a person. Some did it and some didn't, and the trial is how we find out. My job would be to make the trial fair, not to decide before it starts.
+053. ELI: Neither, Senator. I think every defendant is a person. Some did it and some didn't, and the trial is how we find out. My job would be to make the trial fair, not to decide before it starts.
     일라이: 둘 다 아니에요, 의원님. 모든 피고인은 사람이라고 생각해요. 한 사람도 있고 안 한 사람도 있고, 재판은 그걸 알아내는 방법이죠. 제 일은 재판을 공정하게 만드는 거지, 시작 전에 결정하는 게 아니에요.
 
 054. ROURKE: My grandmother would grade that answer a B-plus, but Lupe Torres would give you an A, and I've learned to trust Lupe.
@@ -206,8 +206,8 @@
 064. GARRISON: "In 2027, Eli Ward's lawyer questioned me on the stand for two hours, and I hated him. Today I'm grateful to him, which is a strange thing to write at eighty-one."
     개리슨: "2027년에 일라이 워드의 변호사가 증인석에서 두 시간 동안 저를 신문했고, 저는 그가 미웠습니다. 오늘은 그에게 고마운데, 여든한 살에 쓰기엔 이상한 문장입니다."
 
-065. GARRISON: "My son is a sergeant on Staten Island. If he ever testifies in front of Judge Ward, I know he'll be treated fairly. Because Eli Ward knows what it costs when he isn't."
-    개리슨: "제 아들은 스태튼 아일랜드의 경사입니다. 그 애가 워드 판사 앞에서 증언하게 된다면 공정하게 대우받을 거라는 걸 압니다. 일라이 워드는 공정하지 않을 때 무엇을 치르는지 아니까요."
+065. GARRISON: "My son is a sergeant on Staten Island. If he ever testifies in front of Judge Ward, I know he'll be treated fairly, because Eli Ward knows what it costs when he isn't."
+    개리슨: "제 아들은 스태튼 아일랜드의 경사입니다. 그 애가 워드 판사 앞에서 증언하게 된다면 공정하게 대우받을 거라는 걸 압니다. 공정하지 않을 때 무엇을 치르는지 일라이 워드는 아니까요."
 
 066. GARRISON: "Please confirm him. Signed, Ray Kowalski. P.S. Dotty says the offer of cutlets is still open to the whole family."
     개리슨: "그를 인준해 주십시오. 레이 코왈스키. 추신. 도티가 커틀릿 제안은 가족 모두에게 아직 유효하답니다."
@@ -236,7 +236,7 @@
 074. KOWALSKI: Thank you, Eli, I mean Mr. Ward. I mean, thank you.
     코왈스키: 고맙네, 일라이, 아니 워드 변호사님. 그러니까, 고맙습니다.
 
-075. AVERY: Order, please, although I'm going to allow that too. Senator Garrison, do you have your second round?
+075. AVERY: Order, please. I'll allow that too, though. Senator Garrison, do you have your second round?
     에이버리: 정숙해 주세요. 그것도 허락하겠지만요. 개리슨 의원님, 두 번째 질의 하시겠어요?
 
 076. GARRISON: I don't have a second round, Mr. Chairman. I had one question, and I think it's been answered by the only person who could answer it.
@@ -248,7 +248,7 @@
 078. DAN: Let them figure it out, June, and don't let anybody film it.
     댄: 둘이 알아서 하게 둬요, 준. 아무도 찍지 못하게 하고요.
 
-079. JUNE: Nobody's filming, because Frank is standing in front of the cameras with his arms out. He looks like a very old crossing guard.
+079. JUNE: Nobody's filming. Frank is standing in front of the cameras with his arms out, and he looks like a very old crossing guard.
     준: 아무도 안 찍어요. 프랭크가 팔 벌리고 카메라 앞에 서 있거든요. 아주 나이 든 건널목 도우미 같아요.
 
 080. FRANK: Ray, this is the part where you say something, not to the Senate, but to him.
@@ -260,7 +260,7 @@
 082. ELI: Then don't say something right. Say something true.
     일라이: 그럼 맞는 말 하지 마세요. 사실을 말하세요.
 
-083. KOWALSKI: Something true, okay. In 2011, I stood on your mother's mat and wiped my feet very politely, when I'd already decided. I think about that mat every week.
+083. KOWALSKI: Something true, okay. In 2011, I stood on your mother's mat and wiped my feet very politely, even though I'd already decided. I think about that mat every week.
     코왈스키: 사실, 알았네. 2011년에 자네 어머니 집 매트에 서서 아주 예의 바르게 발을 닦았지. 이미 결정해 놓고서. 매주 그 매트 생각을 해.
 
 084. ELI: She still keeps that same mat by the front door.
@@ -281,11 +281,11 @@
 089. ELI: October ninth was only a week ago, Ray, as you know.
     일라이: 10월 9일은 겨우 일주일 전이었죠, 레이. 아시다시피.
 
-090. KOWALSKI: I know, and I didn't stop this year either. I came here instead, because I thought it would be easier, but it wasn't.
-    코왈스키: 알아. 올해도 안 멈췄어. 더 쉬울 줄 알고 대신 여기로 왔는데, 아니더군.
+090. KOWALSKI: I know, and I didn't stop this year either. I came here instead. I thought it would be easier, but it wasn't.
+    코왈스키: 알아. 올해도 안 멈췄어. 대신 여기로 왔지. 더 쉬울 줄 알았는데, 아니더군.
 
-091. ELI: If they confirm me, the swearing-in will be in my mother's kitchen before the official one, because she asked for that. You can come, if you wipe your feet.
-    일라이: 인준되면 엄마가 원하셔서 공식 선서식 전에 엄마 부엌에서 선서식을 할 거예요. 발 닦고 오시면 오셔도 돼요.
+091. ELI: If they confirm me, my mother wants a swearing-in in her kitchen before the official one. You can come, if you wipe your feet.
+    일라이: 인준되면 엄마가 공식 선서식 전에 엄마 부엌에서 선서식을 하고 싶어 하세요. 발 닦고 오시면 오셔도 돼요.
 
 092. KOWALSKI: On the mat?
     코왈스키: 그 매트에?
@@ -299,8 +299,8 @@
 095. DAN: How are you doing, Zoe? Tell me honestly, not as a lawyer.
     댄: 넌 괜찮아, 조이? 변호사로서 말고 솔직히 말해 봐.
 
-096. ZOE: I'm crying in a Senate hallway, and I'm blaming the Senate, because the Senate is very dusty.
-    조이: 상원 복도에서 울고 있어. 상원 탓으로 할 거야. 상원이 아주 먼지가 많거든.
+096. ZOE: I'm crying in a Senate hallway, and I'm blaming the dust. The Senate is very dusty.
+    조이: 상원 복도에서 울고 있어. 먼지 탓으로 할 거야. 상원은 먼지가 아주 많거든.
 
 097. DAN: That's a family tradition, so you're in good company.
     댄: 그건 집안 전통이야. 그러니 넌 좋은 무리에 있는 거지.
@@ -311,7 +311,7 @@
 099. ELENA: It's Thursday, November fourteenth, eight p.m., in Loretta's kitchen in the Bronx. Danny, the Senate voted this afternoon, sixty-one to thirty-eight, and he's confirmed.
     엘레나: 11월 14일 목요일 밤 8시, 브롱크스 로레타 부엌이야. 대니, 상원이 오늘 오후 61 대 38로 표결했고, 인준됐어.
 
-100. LORETTA: Mr. President, please sit in that chair, because it's the good chair. Nobody sat in it from 2011 to 2027, because it was Eli's.
+100. LORETTA: Mr. President, please sit in that chair. It's the good chair, and nobody sat in it from 2011 to 2027, since it was Eli's.
     로레타: 대통령님, 그 의자에 앉으세요. 좋은 의자예요. 2011년부터 2027년까지 아무도 안 앉았어요. 일라이 거였거든요.
 
 101. DAN: Mrs. Ward, I can't sit in Eli's chair, not tonight.
@@ -320,7 +320,7 @@
 102. LORETTA: He has a new chair now, a big one in a courtroom, so sit.
     로레타: 이제 법정에 큰 새 의자가 있어요. 그러니 앉으세요.
 
-103. ELI: Ma, I'm not sworn in yet, because that's tomorrow at the courthouse. Judge Halloran is doing it.
+103. ELI: Ma, I'm not sworn in yet. That's tomorrow at the courthouse, and Judge Halloran is doing it.
     일라이: 엄마, 아직 선서 안 했어. 내일 법원에서 해. 핼러런 판사님이 하셔.
 
 104. LORETTA: Tomorrow is official, but tonight is the kitchen, and in this house, the kitchen comes first.
@@ -329,13 +329,13 @@
 105. DAN: My mother says the same thing, word for word.
     댄: 우리 엄마도 토씨 하나 안 틀리고 똑같은 말 해요.
 
-106. LORETTA: Your mother taught me avgolemono in 2029, and she said the kitchen is where you decide, while the courthouse is where you announce it.
+106. LORETTA: Your mother taught me avgolemono in 2029, and she said the kitchen is where you decide, and the courthouse is where you announce it.
     로레타: 어머님이 2029년에 아브골레모노를 가르쳐 주셨는데, 부엌은 결정하는 곳이고 법원은 그걸 알리는 곳이래요.
 
 107. FRANK: Loretta, there's someone at the door who's been standing there for ten minutes.
     프랭크: 로레타, 문 앞에 누가 10분째 서 있어.
 
-108. LORETTA: I know, because I saw him from the window. Is he wiping his feet?
+108. LORETTA: I know. I saw him from the window. Is he wiping his feet?
     로레타: 알아요. 창문으로 봤어요. 발 닦고 있어요?
 
 109. FRANK: He's been wiping his feet for ten minutes, so the mat's going to wear out.
@@ -356,7 +356,7 @@
 114. LORETTA: You were a detective on this mat, so on this mat, you're a detective. Say what you came to say.
     로레타: 이 매트 위에선 형사였죠. 그러니 이 매트 위에선 형사예요. 하러 온 말을 하세요.
 
-115. KOWALSKI: I'm sorry, Mrs. Ward, because I was wrong about your son. I knew it in 2027 and said it to the Senate, but I should have said it to you first, on this mat, fourteen years ago.
+115. KOWALSKI: I'm sorry, Mrs. Ward. I was wrong about your son. I knew it in 2027 and said it to the Senate, but I should have said it to you first, on this mat, fourteen years ago.
     코왈스키: 죄송합니다, 워드 부인. 아드님에 대해 틀렸습니다. 2027년에 알았고 상원에도 말했지만, 14년 전에 이 매트 위에서 부인께 먼저 말했어야 했어요.
 
 116. LORETTA: Thirty years.
@@ -377,7 +377,7 @@
 121. KOWALSKI: Ma'am?
     코왈스키: 네?
 
-122. LORETTA: Step off the mat and into the kitchen. Eli, get the scissors, because half goes in the garbage and half goes in my scrapbook.
+122. LORETTA: Step off the mat and into the kitchen. Eli, get the scissors. Half goes in the garbage, and half goes in my scrapbook.
     로레타: 매트에서 내려와 부엌으로 와요. 일라이, 가위 가져와. 반은 쓰레기통에, 반은 내 스크랩북에 들어갈 거야.
 
 123. ELI: Ma, a whole mat won't fit in the scrapbook, you know.
@@ -389,13 +389,13 @@
 125. DAN: Mrs. Ward, Leila Haddad tore a letter in half once, and she kept one half.
     댄: 워드 여사님, 레일라 하다드가 편지를 반으로 찢은 적이 있는데, 반쪽은 간직했어요.
 
-126. LORETTA: Then she's a smart woman, because you keep half of a hard thing. That way you remember it, but you don't have to carry all of it.
+126. LORETTA: Then she's a smart woman. You keep half of a hard thing. That way you remember it, but you don't have to carry all of it.
     로레타: 그럼 똑똑한 여자네요. 힘든 건 반만 간직하는 거예요. 그래야 기억은 하되 전부 짊어지지 않아도 되죠.
 
 127. KOWALSKI: Mrs. Ward, is this what forgiveness looks like in your house?
     코왈스키: 워드 부인, 이 집에선 이게 용서인가요?
 
-128. LORETTA: This is a mat cut in half, and forgiveness is between me and God, so He'll tell you and I won't. Sit down and eat, because Dotty's cutlets aren't the only food in New York.
+128. LORETTA: This is a mat cut in half, and forgiveness is between me and God, so He'll tell you and I won't. Sit down and eat. Dotty's cutlets aren't the only food in New York.
     로레타: 이건 반으로 자른 매트예요. 용서는 저와 하느님 사이의 일이라, 하느님이 말해 주실 거고 저는 안 해요. 앉아서 드세요. 도티의 커틀릿만 뉴욕 음식이 아니에요.
 
 129. FRANK: She just said "eat," Ray, and that's as good as it gets.
@@ -404,8 +404,8 @@
 130. KOWALSKI: Thank you, Frank, for the car and for everything since 1991.
     코왈스키: 고맙네, 프랭크. 차 태워 준 거, 그리고 1991년부터 전부 다.
 
-131. FRANK: Don't thank me, thank 1991, because we were partners. I should have done this sooner.
-    프랭크: 나한테 고마워하지 마. 1991년한테 고마워해. 우린 파트너였잖아. 내가 더 일찍 했어야 했어.
+131. FRANK: Don't thank me. Thank 1991, when we were partners. I should have done this sooner.
+    프랭크: 나한테 고마워하지 마. 우리가 파트너였던 1991년한테 고마워해. 내가 더 일찍 했어야 했어.
 
 132. ELI: Mr. President, will you come to the courthouse tomorrow at ten?
     일라이: 대통령님, 내일 열 시에 법원에 오실 거예요?
@@ -417,7 +417,7 @@
     일라이: 안 오세요?
 
 135. DAN: If I come, it becomes my day, with twenty agents and forty cameras. Tomorrow is yours, so I'll watch it on Zoe's phone, like her trial.
-    댄: 내가 가면 요원 스무 명, 카메라 마흔 대가 따라와서 내 날이 돼요. 내일은 당신 날이니까, 조이 재판처럼 조이 휴대폰으로 볼게요.
+    댄: 내가 가면 요원 스무 명, 카메라 마흔 대가 따라와서 내 날이 돼요. 내일은 일라이 날이니까, 조이 재판처럼 조이 휴대폰으로 볼게요.
 
 136. ZOE: He's learning, Eli, slowly but surely, after all these years.
     조이: 배우고 있어, 일라이. 이 오랜 세월 끝에 느리지만 확실하게.
@@ -428,16 +428,16 @@
 138. DAN: Eli, I'm not a judge, so it won't count legally.
     댄: 일라이, 난 판사가 아니라서 법적으로 효력이 없어요.
 
-139. ELI: It doesn't need to count, because tomorrow counts and tonight is the promise. The clock is the law, which Zoe told me.
+139. ELI: It doesn't need to count, because tomorrow counts and tonight is the promise. Zoe told me the clock is the law.
     일라이: 효력이 없어도 돼요. 내일이 효력 있는 거고 오늘 밤은 약속이니까요. 시계가 곧 법이라고 조이가 말해 줬어요.
 
-140. LORETTA: Hold it with both hands, Mr. President, because it's heavy with thirty years.
-    로레타: 두 손으로 드세요, 대통령님. 30년이라 무거워요.
+140. LORETTA: Hold it with both hands, Mr. President. It's carrying thirty years.
+    로레타: 두 손으로 드세요, 대통령님. 30년이 담겨 있어요.
 
 141. ELENA: Rose said the same thing about John's Bible: thirty years of weight.
     엘레나: 어머님도 존의 성경에 대해 같은 말씀 하셨어요. 30년의 무게.
 
-142. LORETTA: All the mothers say the same thing, because we're on the same list.
+142. LORETTA: All the mothers say the same thing. We're on the same list.
     로레타: 엄마들은 다 같은 말 해요. 같은 명단에 있거든요.
 
 143. ELI: I, Eli Jerome Ward, promise my mother that I'll be fair to everyone who walks into my courtroom, even the ones who wipe their feet and have already decided.
@@ -462,7 +462,7 @@
     댄: 같은 얼굴이야, 조이. 다 끝나는 데 14년이 걸렸을 뿐이야.
 
 150. DAN: Let me say it plain. Tonight, in a Bronx kitchen, a man who lost fifteen years made a promise to his mother, and the detective who took them said sorry on the mat. That's the whole system.
-    댄: 쉽게 말할게. 오늘 밤 브롱크스의 한 부엌에서, 15년을 잃은 남자가 엄마에게 약속을 했고, 그 15년을 가져간 형사는 매트 위에서 미안하다고 했어. 그게 제도 전부야.
+    댄: 쉽게 말할게요. 오늘 밤 브롱크스의 한 부엌에서, 15년을 잃은 남자가 엄마에게 약속을 했고, 그 15년을 가져간 형사는 매트 위에서 미안하다고 했어요. 그게 제도 전부예요.
 
 ---
 
