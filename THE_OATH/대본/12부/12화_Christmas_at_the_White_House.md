@@ -7,7 +7,7 @@
 > - 배경: 백악관 북쪽 현관, 로즈의 버스 도착(2037년 12월 23일 수 오후 6시 30분) → 관저 가족 식당, 크리스마스이브 만찬(12월 24일 목 저녁 7시) → 관저 가족 부엌, 새벽의 대화(12월 25일 금 새벽 1시 10분) → 오벌 오피스 옆 작은 서재(크리스마스 아침 9시 30분). 한겨울.
 > - 등장인물: Dan, Elena, Rose, Kevin, Lisa Reardon, Nicky, Zoe, Sam, Vernon Ashby, Luis Ocasio, Agent Dana Whitfield, Sen. Hank Pruitt, Jolene Pruitt, Henry Ruffin, Aisha(전화), Howard Whitmore(전화), Director Marcus Fenn(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the thermostat", "christopsomo", "set a place for the one still out there", "a power grid", "an operating system from 1998", "the weak point", "I'm proud of you. Stop calling my supervisor.", "a manuscript", "give permission to quote", "a confession", "Merry Christmas."
+> - 이번 화의 핵심 표현: "the thermostat", "christopsomo", "set a place for the one still out there", "a power grid", "software from 1998", "the weak point", "I'm proud of you. Stop calling my supervisor.", "a manuscript", "give permission to quote", "willful blindness", "Chew first, then talk."
 > - 복선/연결: 11화 로즈의 초대와 행크 · 11부 6화 오카시오·"very much on" · 5부 17화 행크의 말 '비스킷' · 6부 16화 샘의 괴롭힘 · 11부 4화 하워드 편지·빅토리아 세 번째 권 4장 · 11부 1화 전력망의 '매트 밑 열쇠' → 13화 랜섬웨어 · 다로보의 캐나다인
 
 ---
@@ -17,8 +17,8 @@
 001. ASHBY: Mrs. Reardon, welcome back, and merry Christmas. The bus is very punctual, and so is the snow.
     애시비: 레이든 여사님, 다시 오신 걸 환영합니다. 메리 크리스마스. 버스가 아주 정확하네요, 눈도 그렇고요.
 
-002. ROSE: Mr. Ashby, take this carefully, because it's christopsomo, Christmas bread from my mother's recipe on Ikaria. It has a cross on top, so don't put anything on it, not even a napkin.
-    로즈: 애시비 씨, 이거 조심해서 받아요. 이카리아 우리 엄마 레시피로 만든 크리스마스 빵 크리스토프소모예요. 위에 십자가가 있으니까 냅킨 하나라도 올리지 마요.
+002. ROSE: Mr. Ashby, careful with this. It's christopsomo, Christmas bread from my mother's recipe on Ikaria. There's a cross on top, so don't put anything on it, not even a napkin.
+    로즈: 애시비 씨, 이거 조심해요. 이카리아 우리 엄마 레시피로 만든 크리스마스 빵 크리스토프소모예요. 위에 십자가가 있으니까 냅킨 하나라도 올리지 마요.
 
 003. ASHBY: Nothing goes on top of the bread, ma'am. I'll tell the kitchen myself.
     애시비: 빵 위엔 아무것도 안 올리겠습니다, 여사님. 제가 직접 주방에 말하겠습니다.
@@ -38,14 +38,14 @@
 008. DAN: Nicky, I'll watch it live, and I'll follow your grandmother's rules, with my elbows off the table.
     댄: 니키, 생중계로 볼게. 할머니 규칙대로 팔꿈치는 식탁에서 내리고.
 
-009. ROSE: Danny, it's cold in here again, so where is Mr. Ocasio?
+009. ROSE: Danny, it's cold in here again. Where's Mr. Ocasio?
     로즈: 대니, 여기 또 추워. 오카시오 씨 어디 있어?
 
 010. OCASIO: Right here, Mrs. Reardon. I heard you were coming. I've been standing by the thermostat since four.
     오카시오: 여기 있습니다, 레이든 여사님. 오신다고 들었어요. 네 시부터 온도 조절기 옆에 서 있었습니다.
 
-011. ROSE: You're a good man, so what is it set to now?
-    로즈: 좋은 사람이네요. 지금 몇 도로 돼 있어요?
+011. ROSE: You're a good man, Mr. Ocasio. What's it set to now?
+    로즈: 좋은 사람이네요, 오카시오 씨. 지금 몇 도로 돼 있어요?
 
 012. OCASIO: It's seventy-two, ma'am, which is Dr. Reardon's number from the compromise.
     오카시오: 72도입니다, 여사님. 레이든 박사님이 타협해서 정한 숫자예요.
@@ -53,8 +53,8 @@
 013. ROSE: It's Christmas, and Christmas doesn't compromise, so make it seventy-eight.
     로즈: 크리스마스야. 크리스마스는 타협 안 해. 78도로 해.
 
-014. ELENA: Rose, seventy-five is my final offer, because I'm a doctor.
-    엘레나: 어머님, 75도가 제 마지막 제안이에요. 전 의사니까요.
+014. ELENA: Rose, seventy-five is my final offer, and I'm a doctor.
+    엘레나: 어머님, 75도가 제 마지막 제안이에요. 전 의사고요.
 
 015. ROSE: Seventy-six, and I'll make the coffee tomorrow myself, not Mr. Ruffin.
     로즈: 76도. 그리고 내일 커피는 러핀 씨 말고 내가 끓일게.
@@ -65,13 +65,13 @@
 017. OCASIO: Seventy-six, ma'am. My mother set ours to seventy-six this morning in Silver Spring. She'll be happy we match.
     오카시오: 76도입니다, 여사님. 우리 어머니도 오늘 아침 실버 스프링에서 76도로 맞추셨어요. 같다고 좋아하실 거예요.
 
-018. DAN: Elena, in 2027 you asked me on the phone if the heat was on, so what should I say now?
+018. DAN: Elena, in 2027 you asked me on the phone if the heat was on. What do I say now?
     댄: 엘레나, 2027년에 당신이 전화로 난방 켜져 있냐고 물었잖아. 지금은 뭐라고 해야 돼?
 
-019. ELENA: Ask your mother, because she's the one who runs it now.
-    엘레나: 어머님께 여쭤봐. 이제 운영하시는 분이잖아.
+019. ELENA: Ask your mother. She's the one in charge of it now.
+    엘레나: 어머님께 여쭤봐. 이제 어머님이 맡고 계시잖아.
 
-020. ROSE: The heat is Christmas. Now go wash your hands, because they're cold, and I can tell from here.
+020. ROSE: The heat is Christmas. Now go wash your hands. They're cold, and I can tell from here.
     로즈: 난방은 크리스마스야. 이제 가서 손 씻어. 손이 찬 게 여기서도 보여.
 
 021. AISHA: Mr. President, sorry, but there's just one thing from Harlem, and it's not work.
@@ -98,7 +98,7 @@
 028. DAN: Victoria still knows me far too well, even after all these years.
     댄: 빅토리아는 이렇게 오랜 세월이 지나도 저를 너무 잘 알아요.
 
-029. AISHA: Careful, Dan, because her halo is showing.
+029. AISHA: Careful, Dan. Her halo is showing.
     아이샤: 조심해요, 댄. 그 사람 후광 보여요.
 
 030. DAN: That's her line, Aisha, not yours.
@@ -131,7 +131,7 @@
 039. SAM: Grandma, can I help with the bread tomorrow? I want to learn how to make the cross on top.
     샘: 할머니, 내일 빵 만드는 거 도와도 돼? 위에 십자가 만드는 거 배우고 싶어.
 
-040. ROSE: Of course, Sam, because you're the only one in this family who asks. Everyone else just eats.
+040. ROSE: Of course, Sam. You're the only one in this family who asks. Everyone else just eats.
     로즈: 당연하지, 샘. 이 집에서 물어보는 건 너뿐이야. 다른 사람들은 그냥 먹기만 해.
 
 041. HANK: Mrs. Reardon, merry Christmas, and thank you for the invitation. I brought huckleberry jam from Montana, which Jolene made.
@@ -146,7 +146,7 @@
 044. HANK: Yes, ma'am.
     행크: 네, 여사님.
 
-045. ROSE: You were right about Congress on the television, because Congress should know things. My son is a lawyer, so he knows that.
+045. ROSE: What you said about Congress on the television was right. Congress should know things, and my son is a lawyer, so he knows that.
     로즈: 텔레비전에서 의회에 관해 한 말은 맞았어요. 의회는 알아야죠. 우리 아들은 변호사니까 그건 알아요.
 
 046. HANK: Thank you, ma'am.
@@ -158,7 +158,7 @@
 048. HANK: Ma'am, I—
     행크: 여사님, 저—
 
-049. ROSE: Chew first, then talk, because that's the rule at my table.
+049. ROSE: Chew first, then talk. That's the rule at my table.
     로즈: 먼저 씹고, 그다음 말해요. 그게 내 식탁의 규칙이에요.
 
 050. JOLENE: Mrs. Reardon, I've been trying to get him to listen for thirty-one years, and you did it in two minutes.
@@ -176,8 +176,8 @@
 054. HANK: The second one I'll say here, once, at your table: he brought them home, and I watched it twenty times.
     행크: 두 번째는 여기, 여사님 식탁에서 한 번만 말할게요. 이 사람이 그들을 집에 데려왔고, 전 그걸 스무 번 봤어요.
 
-055. ROSE: Once is enough, because at my table, once is a promise.
-    로즈: 한 번이면 충분해요. 내 식탁에선 한 번이 약속이니까요.
+055. ROSE: Once is enough. At my table, once is a promise.
+    로즈: 한 번이면 충분해요. 내 식탁에선 한 번이 약속이에요.
 
 056. SAM: Senator Pruitt, is your horse Biscuit still alive?
     샘: 프루잇 의원님, 의원님 말 비스킷 아직 살아 있어요?
@@ -197,8 +197,8 @@
 061. HANK: Jolene. A turkey in Virginia is named after Biscuit, and the President of the United States pardoned it. That's the best thing that's ever happened to that horse, and he doesn't even know.
     행크: 졸린. 버지니아의 칠면조가 비스킷 이름을 땄고, 미국 대통령이 그걸 사면했대. 그 말한테 일어난 일 중 최고인데, 그 녀석은 알지도 못해.
 
-062. JOLENE: Don't tell him, because he'll be unbearable.
-    졸린: 말한테 말하지 마. 못 견디게 굴 테니까.
+062. JOLENE: Don't tell him, or he'll be unbearable.
+    졸린: 말한테 말하지 마. 안 그러면 못 견디게 굴 거야.
 
 063. ELENA: Rose, before dessert, you said you wanted to set a plate.
     엘레나: 어머님, 디저트 전에 접시 하나 차리고 싶다고 하셨죠.
@@ -209,13 +209,13 @@
 065. DAN: Ma, the twenty-three are home now, all of them.
     댄: 엄마, 스물셋은 이제 다 집에 왔어. 한 명도 빠짐없이.
 
-066. ROSE: I know, but this one is for whoever is still out there. I don't need to know who, because you do, and that's enough.
+066. ROSE: I know, but this one is for whoever is still out there. I don't need to know who. You know, and that's enough.
     로즈: 알아. 근데 이건 아직 저 밖에 있는 누군가를 위한 거야. 누군지 난 몰라도 돼. 넌 아니까, 그거면 돼.
 
-067. HANK: She knows something, Dan, so look at your face.
-    행크: 어머님이 뭔가 아셔, 댄. 네 얼굴 봐.
+067. HANK: She knows something, Dan, and I can see it on your face.
+    행크: 어머님이 뭔가 아셔, 댄. 네 얼굴에 다 보여.
 
-068. DAN: She doesn't know anything, Hank, because she just knows me.
+068. DAN: She doesn't know anything, Hank. She just knows me.
     댄: 엄마는 아무것도 몰라요, 행크. 그냥 저를 알 뿐이에요.
 
 069. ROSE: That's the same thing, Danny, and it always was.
@@ -227,25 +227,25 @@
 071. LISA: Kevin, that's not the same thing at all, and you know it.
     리사: 케빈, 그건 전혀 다르잖아. 당신도 알면서.
 
-072. KEVIN: It's exactly the same, because Ma's plates work, so ask Eli.
-    케빈: 완전 똑같아. 엄마 접시는 효과가 있어. 일라이한테 물어봐.
+072. KEVIN: It's exactly the same. Ma's plates work, and if you don't believe me, ask Eli.
+    케빈: 완전 똑같아. 엄마 접시는 효과가 있어. 못 믿겠으면 일라이한테 물어봐.
 
 073. RUFFIN: Here's dessert, Mrs. Reardon, the christopsomo, and nothing was put on top of it.
     러핀: 디저트입니다, 레이든 여사님. 크리스토프소모고, 위에 아무것도 안 올렸습니다.
 
-074. ROSE: Mr. Ruffin, you're a good man, so sit down. You sat at Thanksgiving, so you can sit at Christmas.
-    로즈: 러핀 씨, 좋은 사람이네요. 앉아요. 추수감사절에 앉았으니 크리스마스에도 앉아도 돼요.
+074. ROSE: Mr. Ruffin, you're a good man. Sit down. If you sat at Thanksgiving, you can sit at Christmas.
+    로즈: 러핀 씨, 좋은 사람이네요. 앉아요. 추수감사절에 앉았으면 크리스마스에도 앉아도 돼요.
 
 075. RUFFIN: Ma'am, if I sit two holidays in a row, people will talk.
     러핀: 여사님, 명절 두 번 연속 앉으면 사람들이 말할 겁니다.
 
-076. ROSE: Let them talk, and then feed them, because that's how you stop people talking.
+076. ROSE: Let them talk, and then feed them. That's how you stop people talking.
     로즈: 말하게 둬요. 그다음 먹여요. 사람들 입 다물게 하는 방법이 그거예요.
 
 077. HANK: Mrs. Reardon, can I take that sentence to the Senate?
     행크: 레이든 여사님, 그 문장 상원에 가져가도 될까요?
 
-078. ROSE: No, because it won't work there, since nobody in the Senate is ever hungry.
+078. ROSE: No. It won't work there, since nobody in the Senate is ever hungry.
     로즈: 안 돼요. 거기선 안 통해요. 상원엔 배고픈 사람이 없잖아요.
 
 079. NICKY: Uncle Danny, can I say something, not as a cadet?
@@ -284,23 +284,23 @@
 090. ROSE: Eat your bread, Senator, before it gets cold.
     로즈: 식기 전에 빵 드세요, 의원님.
 
-091. ZOE: Dad, it's one in the morning, so why are you in the kitchen?
+091. ZOE: Dad, it's one in the morning. Why are you in the kitchen?
     조이: 아빠, 새벽 한 시야. 왜 부엌에 있어?
 
 092. DAN: I could ask you the same thing.
     댄: 나도 같은 걸 물을 수 있는데.
 
-093. ZOE: I'm a public defender, so I don't sleep, because it's in the job description.
-    조이: 난 국선변호인이라 안 자. 직무 설명서에 있거든.
+093. ZOE: I'm a public defender. Not sleeping is in the job description.
+    조이: 난 국선변호인이야. 안 자는 게 직무 설명서에 있어.
 
-094. SAM: And I'm twenty, so I don't sleep either, because it's in the age description.
-    샘: 그리고 난 스무 살이라 나도 안 자. 나이 설명서에 있거든.
+094. SAM: And I'm twenty. Not sleeping is in the age description.
+    샘: 그리고 난 스무 살이야. 안 자는 게 나이 설명서에 있어.
 
-095. DAN: Sit down, both of you, because there's bread and Hank's jam. Your grandmother made coffee for tomorrow and told me not to touch it.
+095. DAN: Sit down, both of you. There's bread and Hank's jam. Your grandmother made coffee for tomorrow and told me not to touch it.
     댄: 둘 다 앉아. 빵이랑 행크 잼 있어. 할머니가 내일 커피 만들어 놓고 건드리지 말라고 하셨어.
 
-096. ZOE: So you made your own, and it's terrible, because I can smell it.
-    조이: 그래서 아빠가 직접 탔구나. 끔찍하다, 냄새 나.
+096. ZOE: So you made your own, and I can smell from here that it's terrible.
+    조이: 그래서 아빠가 직접 탔구나. 여기서도 끔찍한 냄새가 나.
 
 097. DAN: It's a family tradition. Zoe, can I ask you something? How is the job, really?
     댄: 집안 전통이야. 조이, 하나 물어봐도 돼? 일은 진짜로 어때?
@@ -317,10 +317,10 @@
 101. DAN: I only called him once, and it was about the weather.
     댄: 딱 한 번 했어. 그것도 날씨 얘기였어.
 
-102. ZOE: You called him three times, because Eli told me. Eli thinks it's funny, but my supervisor thinks the Secret Service is investigating him.
-    조이: 세 번 했잖아, 일라이가 말해 줬어. 일라이는 웃기다는데, 내 상사는 비밀경호국이 자기를 조사하는 줄 알아.
+102. ZOE: You called him three times. Eli told me. Eli thinks it's funny, but my supervisor thinks the Secret Service is investigating him.
+    조이: 세 번 했잖아. 일라이가 말해 줬어. 일라이는 웃기다는데, 내 상사는 비밀경호국이 자기를 조사하는 줄 알아.
 
-103. DAN: I'll stop, and I promise, not with a promise that has a clock on it, but a real one.
+103. DAN: I'll stop. I promise, and it's a real promise, not one with a clock on it.
     댄: 그만할게. 약속해. 시계 달린 약속 말고 진짜 약속.
 
 104. SAM: Dad, can I ask you something too? It's about my work, and you're going to do the face.
@@ -344,7 +344,7 @@
 110. SAM: A lot of the computers that control the grid are really old, and some of them run on software from 1998, which is older than me and older than Zoe.
     샘: 전력망을 제어하는 컴퓨터 상당수가 정말 오래됐어. 1998년 소프트웨어로 돌아가는 것도 있는데, 나보다도, 누나보다도 오래됐어.
 
-111. ZOE: Nothing is older than me, because I'm very old inside.
+111. ZOE: Nothing is older than me. I'm very old inside.
     조이: 나보다 오래된 건 없어. 난 속이 아주 늙었거든.
 
 112. SAM: And they're connected to the internet now, because it's cheaper. My professor says the weak point isn't the wires, it's a password somebody wrote on a sticky note in 2009.
@@ -365,8 +365,8 @@
 117. SAM: That's the scariest thing you've ever said to me.
     샘: 그게 아빠가 나한테 한 말 중에 제일 무서운 말이야.
 
-118. DAN: I know, and I'm sorry, but it's weight, not contents, which is your mother's rule.
-    댄: 알아, 미안해. 하지만 내용 말고 무게만, 그게 엄마 규칙이야.
+118. DAN: I know, and I'm sorry. It's weight, not contents, which is your mother's rule.
+    댄: 알아, 미안해. 내용 말고 무게만. 그게 엄마 규칙이야.
 
 119. SAM: Okay, I'll send it. Dad, can I say one more thing that's not about the grid?
     샘: 알았어, 보낼게. 아빠, 전력망 얘기 아닌 거 하나만 더 말해도 돼?
@@ -386,14 +386,14 @@
 124. ZOE: He's right that it counts, and I'm a lawyer, so I'm making it official.
     조이: 샘 말이 맞아, 쳐줘. 난 변호사니까 공식으로 해 줄게.
 
-125. DAN: Thank you, both of you, and now go to bed, because it's Christmas.
-    댄: 둘 다 고마워. 이제 자러 가. 크리스마스잖아.
+125. DAN: Thank you, both of you. Now go to bed before Christmas morning gets here.
+    댄: 둘 다 고마워. 이제 크리스마스 아침이 오기 전에 자러 가.
 
 126. ZOE: You go first, Dad, and we'll watch you go, like Grandma does.
     조이: 아빠 먼저 가. 할머니처럼 아빠 가는 거 보고 있을게.
 
-127. SAM: And don't touch Grandma's coffee, because she'll know.
-    샘: 그리고 할머니 커피 건드리지 마. 할머니는 알아.
+127. SAM: And don't touch Grandma's coffee, or she'll know.
+    샘: 그리고 할머니 커피 건드리지 마. 할머니는 다 알아.
 
 128. ELENA: You read chapter four, and I can tell. You've been sitting in this little room with your bar certificate for an hour, and you haven't opened a single present.
     엘레나: 4장 읽었구나, 보면 알아. 자격증 액자 있는 이 작은 방에 한 시간째 앉아서 선물 하나도 안 열었잖아.
@@ -437,8 +437,8 @@
 141. HOWARD: Thank you. And Daniel, about the cups in my kitchen: I still have the one you used at Christmas in 2024, and I never washed the coffee ring out, so don't tell Peggy.
     하워드: 고맙네. 그리고 대니얼, 내 부엌의 그 컵들 말인데, 2024년 크리스마스에 자네가 쓴 컵 아직 있어. 커피 자국을 한 번도 안 씻었으니 페기한텐 말하지 마.
 
-142. DAN: Peggy knows, Howard, because Peggy knows everything.
-    댄: 페기는 알아요, 하워드. 페기는 다 알아요.
+142. DAN: Peggy knows, Howard, since Peggy knows everything.
+    댄: 페기는 알아요, 하워드. 페기는 다 알거든요.
 
 143. HOWARD: Then she's been kind for thirteen years. Merry Christmas, Mr. President. Go open your presents.
     하워드: 그럼 13년 동안 친절했던 거군. 메리 크리스마스, 대통령. 가서 선물 열어.
@@ -458,8 +458,8 @@
 148. DAN: On Christmas Eve, like a man checking his pocket before he walks into a room.
     댄: 크리스마스이브에, 방에 들어가기 전에 주머니를 확인하는 사람처럼요.
 
-149. FENN: That's how we read it too, sir, and we'll brief you tomorrow. I'm sorry, because I know what day it is.
-    펜: 저희도 그렇게 읽고 있습니다, 대통령님. 내일 보고드리겠습니다. 오늘이 무슨 날인지 알아서 죄송합니다.
+149. FENN: That's how we read it too, sir, and we'll brief you tomorrow. I'm sorry to call today of all days.
+    펜: 저희도 그렇게 읽고 있습니다, 대통령님. 내일 보고드리겠습니다. 하필 오늘 전화드려 죄송합니다.
 
 150. DAN: Let me say it plain. My son found the weak point with a sticky note, and somebody else found it with a key, and it's the middle of winter.
     댄: 쉽게 말할게요. 우리 아들은 포스트잇으로 약한 고리를 찾았고, 다른 누군가는 열쇠로 찾았어요. 그리고 지금은 한겨울이에요.
