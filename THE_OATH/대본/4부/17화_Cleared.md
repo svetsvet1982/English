@@ -7,7 +7,7 @@
 > - 배경: 31번가 선거 사무실 뒷방, 하워드와의 통화(2028년 10월 18일 수 밤 11시 34분, 16화에서 이어짐) → 매디슨 애비뉴 25번가 근처 마거릿 캐츠의 사무실, 징계위원회의 서한(10월 26일 목 오후 4시) → 매디슨 스퀘어 파크, 항소법원 제1부 청사 앞 계단(10월 27일 금 오전 10시) → Athena Diner(같은 날 저녁 7시). 늦가을.
 > - 등장인물: Dan, Howard Whitmore, Aisha, Marty, Margaret Katz, Frank, Leila, June, Marcus Bell, Rebecca Stone, Patrick Doyle(전화), Tony Russo, Gus, Rose, Carmen Ortiz(음성 메시지)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "dismissed", "not authentic", "waive confidentiality", "sworn affirmation", "letterhead", "on the record", "no comment on the client", "He acted properly at every stage.", "take it down", "endorse", "I stand corrected."
+> - 이번 화의 핵심 표현: "dismissed", "not authentic", "waive confidentiality", "sworn affirmation", "letterhead", "on the record", "correct the record", "He acted properly at every stage.", "take it down", "endorse", "I stand corrected."
 > - 복선/연결: 하워드 라인(1부 17화 "1년이면 돌아올 거야", 3부 17화 생선 저녁, 25달러 수표) — 4부 17화 성명 → 6부 8화·11부 4화 · 2027년 3월 로펌 로고 변경이라는 두 번째 시대착오 · 도일의 사과와 퀸즈 포워드 광고 중단 요구(→4부 18화 승복 전화) · 루소의 늦은 지지 · 카르멘 오르티스의 음성 메시지(1부 5화 흡입기 → 6부 6화) · 12월 아테나 다이너 저녁 약속
 
 ---
@@ -17,16 +17,16 @@
 001. HOWARD: Why didn't I call? A lawyer doesn't call a former partner about a former client's matter unless he's asked, and I wanted to see if you'd ask.
     하워드: 왜 전화 안 했냐고? 변호사는 부탁받지 않는 한 예전 의뢰인 일로 예전 파트너한테 전화하지 않아. 그리고 네가 부탁하는지 보고 싶었어.
 
-002. DAN: I'm asking, Howard, please, because I need your help with this.
+002. DAN: I'm asking, Howard, please. I need your help with this.
     댄: 부탁드려요, 하워드. 제발요. 이 일에 도움이 필요해요.
 
-003. HOWARD: I know, because I heard it before you said it. You sound like December 2026, tired and certain.
+003. HOWARD: I know, since I heard it before you said it. You sound like December 2026: tired and certain.
     하워드: 알아. 네가 말하기 전에 들었어. 2026년 12월 같은 목소리야. 지쳤고, 확신에 차 있고.
 
 004. DAN: Howard, I'm not asking you to say anything about Castellan, and I'd never ask you that.
     댄: 하워드, Castellan에 대해 뭘 말해 달라는 게 아니에요. 절대 그런 부탁은 안 해요.
 
-005. HOWARD: I know, so here's what I've done in six hours, and tell me if it's enough.
+005. HOWARD: I know. So here's what I've done in the last six hours. Tell me if it's enough.
     하워드: 알아. 여섯 시간 동안 내가 한 걸 말해 줄게. 충분한지 말해 봐.
 
 006. HOWARD: At six, I had records search every system, including email, documents, paper, and the New Jersey archive.
@@ -38,13 +38,13 @@
 008. DAN: That's the firm's own record, so it's about the firm, not about the client.
     댄: 그건 로펌 자체 기록이네요. 로펌에 관한 거지 의뢰인에 관한 게 아니고요.
 
-009. HOWARD: Exactly, and look at the footer, the little gray line with our name.
+009. HOWARD: Exactly. And look at the footer, the little gray line with our name.
     하워드: 바로 그거야. 그리고 바닥글을 봐. 우리 이름 적힌 작은 회색 줄.
 
 010. AISHA: It says "Whitmore Crane LLP, Park Avenue," with the new logo, the square one.
     아이샤: "휘트모어 크레인 LLP, 파크 애비뉴." 새 로고네요. 네모난 거.
 
-011. HOWARD: Ms. Bellamy? Good evening, and yes, the square logo. We introduced it in March 2027 with a press release, because the old logo was round.
+011. HOWARD: Ms. Bellamy? Good evening, and yes, the square logo. We introduced it in March 2027 with a press release. The old logo was round.
     하워드: 벨러미 씨? 안녕하신가. 그래, 네모난 로고. 2027년 3월에 보도자료까지 내고 도입했지. 예전 로고는 동그랬어.
 
 012. AISHA: So a memo from October 2026 has a logo from March 2027.
@@ -53,13 +53,13 @@
 013. HOWARD: That's two things from the future: your volume twenty-three, and my logo.
     하워드: 미래에서 온 게 두 개야. 자네의 23권, 그리고 내 로고.
 
-014. AISHA: We found that an hour ago, so how did you know? We didn't tell anyone.
-    아이샤: 그거 한 시간 전에 찾았는데 어떻게 아셨어요? 아무한테도 말 안 했는데.
+014. AISHA: We found the volume number an hour ago. How did you know about that? We didn't tell anyone.
+    아이샤: 권 번호는 한 시간 전에 찾았는데 그건 어떻게 아셨어요? 아무한테도 말 안 했는데.
 
-015. HOWARD: Because you found the second memo in 2026, at three in the morning, in a backup nobody had opened. So I know you read things twice.
-    하워드: 자네가 2026년에 새벽 세 시에 아무도 안 연 백업에서 두 번째 메모를 찾았잖나. 그래서 자네가 뭐든 두 번 읽는다는 걸 알지.
+015. HOWARD: I guessed. In 2026, you found the second memo at three in the morning, in a backup nobody had opened. So I know you read things twice.
+    하워드: 짐작했지. 자네가 2026년에 새벽 세 시에 아무도 안 연 백업에서 두 번째 메모를 찾았잖나. 그래서 자네가 뭐든 두 번 읽는다는 걸 알지.
 
-016. AISHA: My mother taught me that, because she's a night nurse, and she reads every chart twice.
+016. AISHA: My mother taught me that. She's a night nurse, and she reads every chart twice.
     아이샤: 엄마가 가르쳐 주셨어요. 야간 간호사세요. 차트를 다 두 번씩 읽으세요.
 
 017. HOWARD: Then your mother and I should have dinner.
@@ -80,7 +80,7 @@
 022. HOWARD: Third, when the committee is finished, I'll stand in front of a camera, which I have not done for anybody in forty-two years.
     하워드: 셋째, 위원회가 끝나면 카메라 앞에 설 거야. 42년 동안 누구를 위해서도 안 한 일이지.
 
-023. MARTY: Howard, it's Marty, and I'm in the room, so did you say camera?
+023. MARTY: Howard, it's Marty, and I'm in the room. Did you say camera?
     마티: 하워드, 마티야. 나 같은 방에 있어. 카메라라고 했어?
 
 024. HOWARD: Marty Goldstein, of course you're in the room. Yes, I said camera, but don't bring rye.
@@ -89,19 +89,19 @@
 025. MARTY: I'd never bring rye bread to a press conference, Howard.
     마티: 기자회견에 호밀빵을 가져갈 리가 없잖아, 하워드.
 
-026. HOWARD: You brought rye bread to Ruth's memorial, Marty, I remember it.
+026. HOWARD: You brought rye bread to Ruth's memorial, Marty, and I remember it.
     하워드: 루스 추도식엔 호밀빵 가져왔잖아, 마티. 기억해.
 
-027. MARTY: That was a memorial, but a press conference is serious.
+027. MARTY: That was a memorial, and a press conference is serious.
     마티: 그건 추도식이었고. 기자회견은 진지한 자리야.
 
-028. DAN: Howard, why, when you've never done this? You told me in 2026, "Everybody gets a lawyer, and that's the whole system," so you never take sides.
-    댄: 하워드, 왜요? 한 번도 안 하셨잖아요. 2026년에 "누구에게나 변호사는 있어. 그게 제도 전부야"라고 하셨잖아요. 절대 편 안 드시고요.
+028. DAN: Howard, why? You've never done this. You told me in 2026, "Everybody gets a lawyer, Daniel. That's the whole system." You never take sides.
+    댄: 하워드, 왜요? 한 번도 안 하셨잖아요. 2026년에 "누구에게나 변호사는 있어, 대니얼. 그게 제도 전부야"라고 하셨잖아요. 절대 편 안 드시고요.
 
-029. HOWARD: I'm not taking a side, Daniel; I'm correcting a record. Somebody put my firm's name on a lie, and that's not politics, that's forgery, and forgery is my business too.
+029. HOWARD: I'm not taking a side, Daniel; I'm correcting a record. Somebody put my firm's name on a lie. That's not politics; that's forgery, and forgery is my business too.
     하워드: 편드는 게 아니야, 대니얼. 기록을 바로잡는 거지. 누가 우리 로펌 이름을 거짓말에 붙였어. 그건 정치가 아니라 위조야. 위조는 내 일이기도 하고.
 
-030. DAN: That's the reason you'll give the cameras, so what's the real reason?
+030. DAN: That's the reason you'll give the cameras. What's the real reason?
     댄: 그건 카메라 앞에서 하실 이유고요. 진짜 이유는 뭐예요?
 
 031. HOWARD: The real reason is that the one person who should be saying this died in December. She left you my check, and she's not here to make me do it. So I'll have to make myself.
@@ -110,13 +110,13 @@
 032. DAN: Howard.
     댄: 하워드.
 
-033. HOWARD: Don't, Daniel, and don't thank me. Buy me dinner in December at your terrible diner, like you promised. I'll complain about the coffee, because that's our arrangement.
+033. HOWARD: Don't, Daniel, and don't thank me. Buy me dinner in December at your terrible diner, like you promised. I'll complain about the coffee; that's our arrangement.
     하워드: 하지 마, 대니얼. 고맙다고 하지 마. 약속대로 12월에 그 끔찍한 다이너에서 저녁이나 사. 난 커피 불평할 거고. 그게 우리 약속이야.
 
 034. DAN: That's our arrangement.
     댄: 그게 우리 약속이죠.
 
-035. HOWARD: Have Ms. Katz call me in the morning, lawyer to lawyer, because it's cleaner.
+035. HOWARD: Have Ms. Katz call me in the morning, lawyer to lawyer. It's cleaner.
     하워드: 캐츠 변호사더러 아침에 전화하라고 해. 변호사 대 변호사로. 그게 깔끔해.
 
 036. AISHA: He knows Margaret?
@@ -134,7 +134,7 @@
 040. FRANK: Huh, I've been lied to by better, but I've never been surprised by better.
     프랭크: 허. 나한테 거짓말한 놈들 중엔 고수가 많았지. 근데 이렇게 놀라게 한 고수는 처음이야.
 
-041. MARGARET: Sit, both of you, because a letter came by messenger an hour ago. I haven't opened it, since I wanted you here.
+041. MARGARET: Sit, both of you. A letter came by messenger an hour ago, and I haven't opened it, since I wanted you here.
     마거릿: 둘 다 앉아요. 한 시간 전에 퀵으로 편지가 왔어요. 아직 안 뜯었어요. 두 사람이 있을 때 뜯고 싶어서요.
 
 042. DAN: From the committee, already? It's only been eight days, Margaret.
@@ -149,8 +149,8 @@
 045. MARGARET: We sent our twelve-page answer and Dan's own sworn statement. We sent the public docket entry two forty-one showing volume twenty-three was produced on December eleventh. We also sent the firm's press release about the new logo.
     마거릿: 12쪽짜리 답변서랑 댄 본인의 선서 진술서를 보냈어요. 23권이 12월 11일에 제출됐다는 공개 사건 기록 241번도요. 그리고 새 로고에 관한 로펌 보도자료도 보냈어요.
 
-046. MARGARET: And there was Howard Whitmore's sworn affirmation, four paragraphs that he wrote himself. I didn't change a word, because when I tried to change one, he wouldn't let me.
-    마거릿: 그리고 하워드 화이트모어의 선서 진술서. 네 문단. 본인이 직접 썼어요. 한 단어도 안 바꿨어요. 하나 바꾸려고 했는데 못 하게 하더라고요.
+046. MARGARET: And there was Howard Whitmore's sworn affirmation, four paragraphs that he wrote himself. I didn't change a word. When I tried to change one, he wouldn't let me.
+    마거릿: 그리고 하워드 휘트모어의 선서 진술서. 네 문단. 본인이 직접 썼어요. 한 단어도 안 바꿨어요. 하나 바꾸려고 했는데 못 하게 하더라고요.
 
 047. DAN: Which word?
     댄: 어떤 단어요?
@@ -170,7 +170,7 @@
 052. DAN: Dismissed.
     댄: 기각.
 
-053. MARGARET: There's more, so listen: "The document on which the complaint is based is not authentic. The Committee has referred the matter of its creation to the appropriate authorities."
+053. MARGARET: There's more. Listen: "The document on which the complaint is based is not authentic. The Committee has referred the matter of its creation to the appropriate authorities."
     마거릿: 더 있어요. 들어 봐요. "진정의 근거가 된 문서는 진본이 아니다. 본 위원회는 그 작성 경위를 관계 당국에 회부했다."
 
 054. AISHA: Referred means they sent it to prosecutors to find out who made it.
@@ -179,16 +179,16 @@
 055. MARGARET: In forty years, I've seen "not authentic" twice, and this is the second.
     마거릿: 40년 동안 "진본이 아니다"는 두 번 봤어요. 이게 두 번째예요.
 
-056. DAN: Can I make this public, since the proceedings are confidential?
+056. DAN: Can I make this public? The proceedings are confidential.
     댄: 이걸 공개해도 돼요? 절차가 비공개잖아요.
 
-057. MARGARET: The confidentiality protects you, the respondent, so you can waive it in writing, and then the letter is yours to share.
+057. MARGARET: The confidentiality protects you, the respondent. You can waive it in writing, and then the letter is yours to share.
     마거릿: 비공개는 피진정인인 당신을 보호하려는 거예요. 서면으로 포기할 수 있어요. 그럼 편지는 당신 거니까 공유해도 돼요.
 
 058. DAN: I'll sign it.
     댄: 서명할게요.
 
-059. MARGARET: Use a good pen, because Ruth said a good pen makes you read first.
+059. MARGARET: Use a good pen. Ruth said a good pen makes you read first.
     마거릿: 좋은 펜으로 해요. 루스가 좋은 펜을 쓰면 먼저 읽게 된다고 했어요.
 
 060. DAN: Bev said the same thing in 2026, when she gave me her good pen.
@@ -197,10 +197,10 @@
 061. MARGARET: Ruth and your secretary would have gotten along very well.
     마거릿: 루스랑 당신 비서는 아주 잘 맞았겠네요.
 
-062. AISHA: Dan, your phone is ringing, and it's Patrick Doyle calling directly.
+062. AISHA: Dan, your phone is ringing. It's Patrick Doyle, calling directly.
     아이샤: 댄, 전화 와요. 패트릭 도일이 직접 걸었어요.
 
-063. DOYLE: Dan, it's Pat Doyle. I heard about the committee, because somebody at the courthouse talks, and I wanted to call before TV did.
+063. DOYLE: Dan, it's Pat Doyle. I heard about the committee, since somebody at the courthouse talks, and I wanted to call before TV did.
     도일: 댄, 팻 도일이에요. 위원회 얘기 들었어요. 법원에 입 가벼운 사람이 있어서요. TV보다 먼저 전화하고 싶었어요.
 
 064. DAN: Pat.
@@ -215,31 +215,31 @@
 067. DAN: That's the right thing, Pat.
     댄: 그게 옳은 일이에요, 팻.
 
-068. DOYLE: It's also smart, because forged memos are bad for business. But mostly it's right, and my wife hasn't spoken to me since Tuesday.
-    도일: 똑똑한 일이기도 하죠. 위조 메모는 장사에 안 좋아요. 근데 대부분은 옳아서 하는 거예요. 아내가 화요일부터 말을 안 해요.
+068. DOYLE: It's also smart. Forged memos are bad for business. But mostly, it's right. And my wife hasn't spoken to me since Tuesday.
+    도일: 똑똑한 일이기도 하죠. 위조 메모는 장사에 안 좋아요. 근데 대부분은 옳아서 하는 거예요. 그리고 아내가 화요일부터 말을 안 해요.
 
 069. DAN: My wife has a rule about that: you don't use your family as an answer.
     댄: 우리 아내한테 그거에 관한 규칙이 있어요. 가족을 대답으로 쓰지 않는다.
 
-070. DOYLE: Your wife's smart, and "Health care is a shift" was great, because my mother was a nurse at St. John's. I'll still beat you, though, honestly.
-    도일: 부인 똑똑하시네요. "의료는 근무다." 우리 어머니가 세인트존스 간호사였어요. 그래도 내가 이길 거예요. 정직하게.
+070. DOYLE: Your wife's smart. "Health care is a shift" was great; my mother was a nurse at St. John's for thirty years. I'll still beat you, though, honestly.
+    도일: 부인 똑똑하시네요. "의료는 근무다." 훌륭했어요. 우리 어머니가 세인트존스에서 30년 간호사였거든요. 그래도 내가 이길 거예요. 정직하게.
 
 071. DAN: Everybody wants to beat me honestly this year, so it's a good year for honesty.
     댄: 올해는 다들 저를 정직하게 이기고 싶어 하네요. 정직하기 좋은 해예요.
 
-072. DOYLE: It's an expensive year for me, at six million dollars, so I'll see you on November seventh.
+072. DOYLE: It's an expensive year for me: six million dollars. I'll see you on November seventh.
     도일: 나한텐 비싼 해예요. 6백만 달러. 11월 7일에 봐요.
 
 073. MARTY: He apologized? A candidate with six million dollars apologized? In forty-eight years—
     마티: 사과했어? 6백만 달러 가진 후보가 사과를 해? 48년 동안—
 
-074. AISHA: You've never seen it, Marty, and we know that already.
+074. AISHA: You've never seen it, Marty, and we know.
     아이샤: 한 번도 못 봤죠, 마티. 우리 다 알아요.
 
 075. MARTY: I've seen it once, with Koch in 1977, when he apologized to a deli owner, and then he won.
     마티: 한 번 봤어. 1977년 코크. 델리 주인한테 사과했지. 그리고 이겼어.
 
-076. FRANK: It's Friday at ten a.m. on the Appellate Division steps, with every camera in New York.
+076. FRANK: It's Friday at ten a.m. on the Appellate Division steps, and every camera in New York is here.
     프랭크: 금요일 오전 열 시, 항소법원 계단. 뉴욕의 모든 카메라가 와 있어.
 
 077. LEILA: Why are we doing it here, on these steps?
@@ -248,26 +248,26 @@
 078. MARGARET: Because this building is where the court supervises lawyers. The grievance committee works for the judges inside. So Howard wanted to stand in front of the court, not in front of a campaign sign.
     마거릿: 이 건물이 법원이 변호사를 감독하는 곳이니까요. 징계위원회는 안에 있는 판사들 밑에서 일해요. 하워드는 선거 팻말 앞이 아니라 법원 앞에 서고 싶어 했어요.
 
-079. JUNE: There are no campaign signs, because I told everybody, and nobody brought one, not even Mrs. Kalogeropoulos, who's disappointed.
-    준: 선거 팻말 없어요. 다들한테 말했어요. 아무도 안 가져왔어요. 칼로게로풀로스 부인도요. 실망하셨어요.
+079. JUNE: There are no campaign signs. I told everybody, and nobody brought one, not even Mrs. Kalogeropoulos, who's very disappointed.
+    준: 선거 팻말 없어요. 다들한테 말했어요. 아무도 안 가져왔어요. 칼로게로풀로스 부인도요. 많이 실망하셨어요.
 
 080. DAN: Where is Howard?
     댄: 하워드는 어디 계세요?
 
-081. HOWARD: I'm here, because I took the N train. Peggy said it would be faster than a car, and she's been right for twenty-one years.
+081. HOWARD: I'm here. I took the N train. Peggy said it would be faster than a car, and she's been right for twenty-one years.
     하워드: 여기 있어. N선 타고 왔어. 페기가 차보다 빠를 거라더군. 21년째 맞는 말만 해.
 
 082. DAN: You took the N train?
     댄: N선을 타셨어요?
 
-083. HOWARD: I'm told it's a good train that goes to the last stop. Shall we? I'll speak, and you'll stand next to me, but you won't speak.
+083. HOWARD: I'm told it's a good train, and it goes to the last stop. Shall we? I'll speak, and you'll stand next to me, but you won't speak.
     하워드: 좋은 열차라더군. 종점까지 가고. 갈까? 내가 말할게. 넌 옆에 서 있어. 말은 하지 말고.
 
 084. DAN: That's what Aisha told me at the Board of Elections.
     댄: 선관위에서 아이샤가 했던 말이네요.
 
-085. HOWARD: Ms. Bellamy is a wise woman. Good morning, my name is Howard Whitmore, and I was the managing partner of Whitmore Crane for twenty-two years. I'll read a short statement, and then I'll take three questions.
-    하워드: 벨러미 씨는 현명한 사람이지. 안녕하십니까. 하워드 화이트모어입니다. 22년간 휘트모어 크레인 대표 파트너였습니다. 짧은 성명을 읽고 질문 세 개 받겠습니다.
+085. HOWARD: Ms. Bellamy is a wise woman. Good morning. My name is Howard Whitmore, and I was the managing partner of Whitmore Crane for twenty-two years. I'll read a short statement, and then I'll take three questions.
+    하워드: 벨러미 씨는 현명한 사람이지. 안녕하십니까. 하워드 휘트모어입니다. 22년간 휘트모어 크레인 대표 파트너였습니다. 짧은 성명을 읽고 질문 세 개 받겠습니다.
 
 086. HOWARD: Ten days ago, a document appeared on the internet. It claimed to be a memo written by Daniel Reardon on my firm's letterhead in October 2026.
     하워드: 열흘 전 인터넷에 문서 하나가 올라왔습니다. 2026년 10월 대니얼 레이든이 우리 로펌 공식 서식으로 쓴 메모라고 주장하는 문서입니다.
@@ -287,46 +287,46 @@
 091. AUDIENCE: ...
     청중: ...
 
-092. MARCUS: Mr. Whitmore, Marcus Bell from Metro Nine. You've never made a political statement in forty years, so why now, and why for him?
-    마커스: 화이트모어 씨! 메트로 나인 마커스 벨입니다. 40년 동안 정치적 성명을 낸 적이 없으시죠. 왜 지금, 왜 이 사람을 위해서입니까?
+092. MARCUS: Mr. Whitmore, Marcus Bell from Metro Nine. You've never made a political statement in forty years. Why now, and why for him?
+    마커스: 휘트모어 씨! 메트로 나인 마커스 벨입니다. 40년 동안 정치적 성명을 낸 적이 없으시죠. 왜 지금, 왜 이 사람을 위해서입니까?
 
-093. HOWARD: It's not a political statement, Mr. Bell, but a correction. Somebody put my firm's name on a lie, and I'd say the same thing if he were running for dogcatcher.
+093. HOWARD: It's not a political statement, Mr. Bell. It's a correction. Somebody put my firm's name on a lie, and I'd say the same thing if he were running for dogcatcher.
     하워드: 정치적 성명이 아닙니다, 벨 기자. 정정입니다. 누가 우리 로펌 이름을 거짓말에 붙였어요. 그가 개 단속원에 출마했더라도 똑같이 말했을 겁니다.
 
-094. MARCUS: Are you endorsing him, Mr. Whitmore, just yes or no?
-    마커스: 지지하시는 겁니까, 화이트모어 씨? 예, 아니요로만요.
+094. MARCUS: Are you endorsing him, Mr. Whitmore? Just yes or no.
+    마커스: 지지하시는 겁니까, 휘트모어 씨? 예, 아니요로만요.
 
-095. HOWARD: No, because I don't endorse, and I don't vote in his district, since I live on East Seventy-Fourth Street. I'm a lawyer correcting the record about another lawyer, and that's all.
+095. HOWARD: No. I don't endorse, and I don't vote in his district; I live on East Seventy-Fourth Street. I'm a lawyer correcting the record about another lawyer, and that's all.
     하워드: 아니요. 전 지지하지 않습니다. 그의 지역구에서 투표하지도 않고요. 이스트 74번가에 삽니다. 저는 다른 변호사에 대한 기록을 바로잡는 변호사일 뿐입니다.
 
-096. REBECCA: Rebecca Stone from the Courier. You said he kept his duty under great pressure, so can you say what that duty protected?
+096. REBECCA: Rebecca Stone from the Courier. You said he kept his duty under great pressure. Can you say what that duty protected?
     레베카: 쿠리어의 레베카 스톤입니다. 그가 큰 압박 속에서 의무를 지켰다고 하셨는데, 그 의무가 무엇을 보호했는지 말씀해 주실 수 있나요?
 
-097. HOWARD: No, Ms. Stone, and that's exactly the point, because if I could tell you, it wouldn't be a duty. Last question, please.
+097. HOWARD: No, Ms. Stone, and that's exactly the point. If I could tell you, it wouldn't be a duty. Last question, please.
     하워드: 아니요, 스톤 기자. 바로 그게 핵심입니다. 말할 수 있다면 의무가 아니겠죠. 마지막 질문 받겠습니다.
 
 098. MARCUS: Mr. Reardon, do you have anything to say?
     마커스: 레이든 씨! 하실 말씀 있으십니까?
 
-099. HOWARD: He doesn't, because I told him not to, and for once, he's listening to me.
+099. HOWARD: He doesn't, since I told him not to, and for once, he's listening to me.
     하워드: 없습니다. 제가 하지 말라고 했거든요. 이번엔 웬일로 제 말을 듣는군요.
 
 100. AUDIENCE: Ha!
     청중: 하!
 
-101. HOWARD: Thank you, and good morning, because I have lunch at one, and it's the N train back.
+101. HOWARD: Thank you, and good morning. I have lunch at one, and it's the N train back.
     하워드: 감사합니다. 좋은 아침 되십시오. 한 시에 점심 약속이 있어서요. N선 타고 돌아갑니다.
 
 102. DAN: Howard, wait, please, just give me a minute.
     댄: 하워드, 잠깐만요. 1분만 주세요.
 
-103. HOWARD: Not here, Daniel, because of the cameras, so walk with me to the corner.
-    하워드: 여기선 안 돼, 대니얼. 카메라가 있잖아. 모퉁이까지 같이 걷자.
+103. HOWARD: Not here, Daniel, not in front of the cameras. Walk with me to the corner.
+    하워드: 여기선 안 돼, 대니얼. 카메라 앞에선. 모퉁이까지 같이 걷자.
 
 104. DAN: You said "every stage," in front of everybody, Howard.
     댄: "모든 단계"라고 하셨어요. 모두 앞에서요, 하워드.
 
-105. HOWARD: Because it's true, even the stage where you told me no in my own office, and especially that one.
+105. HOWARD: Because it's true, even the stage where you told me no in my own office. Especially that one.
     하워드: 사실이니까. 네가 내 사무실에서 나한테 거절한 그 단계까지도. 특히 그 단계.
 
 106. DAN: When did you start thinking that way about me, Howard?
@@ -350,35 +350,35 @@
 112. DAN: It's December at the Athena, Howard, and I'm buying.
     댄: 12월에 아테나예요, 하워드. 제가 살게요.
 
-113. HOWARD: By then you'll be congressman-elect, or a lawyer again, but either way, the coffee will be terrible. Go, because your mother is waving at me.
+113. HOWARD: By then you'll be congressman-elect, or a lawyer again, but either way, the coffee will be terrible. Now go, since your mother is waving at me.
     하워드: 그때쯤이면 넌 당선인이거나 다시 변호사겠지. 어느 쪽이든 커피는 끔찍할 거고. 가 봐. 네 어머님이 나한테 손 흔드신다.
 
-114. ROSE: Mr. Whitmore, I made koulourakia for the train, because you paid for my roof, and you never let me thank you.
-    로즈: 화이트모어 씨! 쿨루라키아 만들었어요. 기차에서 드세요. 우리 지붕 값 내 주셨잖아요. 고맙다는 말도 못 하게 하시고.
+114. ROSE: Mr. Whitmore, I made koulourakia for the train. You paid for my roof, and you never let me thank you.
+    로즈: 휘트모어 씨! 쿨루라키아 만들었어요. 기차에서 드세요. 우리 지붕 값 내 주셨잖아요. 고맙다는 말도 못 하게 하시고.
 
 115. HOWARD: Mrs. Reardon, your cookies in 2027 were the best I'd had since 1975, and I've been wondering for a year who taught you.
     하워드: 레이든 부인, 2027년에 주신 쿠키는 1975년 이후 먹어 본 것 중 최고였습니다. 1년 동안 누구한테 배우셨는지 궁금했어요.
 
-116. ROSE: My mother taught me, from Ikaria, so who did you have in 1975?
+116. ROSE: My mother taught me. She was from Ikaria. Who did you have in 1975?
     로즈: 우리 엄마요. 이카리아 출신. 1975년엔 누구 쿠키를 드셨어요?
 
 117. HOWARD: It was a Greek woman on Ninth Avenue, near my high school. I was seventeen and broke, and she gave me the broken ones free.
     하워드: 9번 애비뉴, 우리 고등학교 근처 그리스 아주머니요. 전 열일곱에 빈털터리였죠. 부서진 걸 공짜로 주셨어요.
 
-118. ROSE: Then these are for her too, so take the bag, and don't argue with me, because I'm Greek.
+118. ROSE: Then these are for her too. Take the bag, and don't argue with me, because I'm Greek.
     로즈: 그럼 이건 그분 몫이기도 해요. 봉지 받아요. 나랑 싸우지 말고요. 난 그리스 사람이에요.
 
-119. HOWARD: I would never argue with a Greek woman holding cookies, so good morning, Mrs. Reardon.
+119. HOWARD: I would never argue with a Greek woman holding cookies. Good morning, Mrs. Reardon.
     하워드: 쿠키 든 그리스 여인과는 절대 싸우지 않습니다. 좋은 아침 되세요, 레이든 부인.
 
 120. JUNE: It's everywhere: "Former Boss: 'He Acted Properly at Every Stage.'" And Doyle's statement at nine said, "I call on Queens Forward to take down its advertisement." Queens Forward took it down at noon.
     준: 사방에 퍼졌어요. "옛 상사: '그는 모든 단계에서 적법하게 행동했다.'" 그리고 아홉 시 도일 성명. "퀸즈 포워드에 광고를 내릴 것을 요구한다." 퀸즈 포워드는 정오에 광고를 내렸어요.
 
-121. GUS: Counselor, sit, everybody, because it's only your people tonight. Tony Russo's here, because he ordered pie an hour ago and didn't eat it.
+121. GUS: Counselor, sit, everybody. It's only your people tonight. Tony Russo's here too. He ordered pie an hour ago and didn't eat it.
     거스: 변호사님! 다들 앉아! 오늘 밤은 자네 사람들만이야. 토니 루소도 와 있어. 한 시간 전에 파이 시키고 안 먹었어.
 
 122. RUSSO: Dan, sit down, because I'll be fast. I watched Howard Whitmore on TV. My father always said Howard Whitmore was the only Park Avenue lawyer who never lied to a judge.
-    루소: 댄, 앉아요. 빨리 할게요. TV에서 하워드 화이트모어 봤어요. 우리 아버지가 늘 그랬어요. 판사한테 한 번도 거짓말 안 한 파크 애비뉴 변호사는 하워드 화이트모어뿐이라고.
+    루소: 댄, 앉아요. 빨리 할게요. TV에서 하워드 휘트모어 봤어요. 우리 아버지가 늘 그랬어요. 판사한테 한 번도 거짓말 안 한 파크 애비뉴 변호사는 하워드 휘트모어뿐이라고.
 
 123. DAN: Your father knew Howard?
     댄: 아버님이 하워드를 아셨어요?
@@ -389,7 +389,7 @@
 125. GUS: Everybody in this city keeps the wrong things, I swear.
     거스: 이 도시 사람들은 다 엉뚱한 걸 간직해. 정말이야.
 
-126. RUSSO: Here's why I'm here: tomorrow, I'm endorsing you on my father's stoop on Twenty-Ninth Street at ten a.m., so bring your mother.
+126. RUSSO: Here's why I'm here: tomorrow, I'm endorsing you on my father's stoop on Twenty-Ninth Street at ten a.m. Bring your mother.
     루소: 내가 온 이유는 이거예요. 내일 당신을 지지할 거예요. 29번가 우리 아버지 집 현관 계단에서. 오전 열 시. 어머님 모시고 와요.
 
 127. DAN: Tony, why are you doing this now, after all this?
@@ -428,7 +428,7 @@
 138. DAN: Highbridge, so that's—
     댄: 하이브리지면, 그건—
 
-139. CARMEN: Mr. Reardon, this is Carmen Ortiz, Mateo's mother. I saw the advertisement with my face, and nobody asked me, so I want you to know I didn't say yes.
+139. CARMEN: Mr. Reardon, this is Carmen Ortiz, Mateo's mother. I saw the advertisement with my face, and nobody asked me. I want you to know I didn't say yes.
     카르멘: 레이든 씨, 카르멘 오르티스예요. 마테오 엄마요. 제 얼굴 나온 광고 봤어요. 아무도 저한테 묻지 않았어요. 제가 허락하지 않았다는 걸 알아 주셨으면 해요.
 
 140. CARMEN: I also want you to know something else. In the deposition, you asked me about the inhaler, the orange one. Nobody else asked me that, not the other lawyers, only you.
@@ -437,7 +437,7 @@
 141. CARMEN: You were working for them, but you asked the question that told the truth, and I've thought about that for two years. I'm not saying I forgive you; I'm saying I remember the question.
     카르멘: 그때 당신은 그쪽 편이었죠. 근데 진실을 드러낸 질문을 했어요. 2년 동안 그걸 생각했어요. 용서한다는 말은 아니에요. 그 질문을 기억한다는 거예요.
 
-142. CARMEN: That's all, so don't call me back, not yet, but maybe someday. Goodbye, Mr. Reardon.
+142. CARMEN: That's all, so don't call me back, not yet. Maybe someday. Goodbye, Mr. Reardon.
     카르멘: 그게 다예요. 다시 전화하지 마세요. 아직은요. 언젠가는 몰라도. 안녕히 계세요, 레이든 씨.
 
 143. ROSE: Danny, who was it? You look like you did at the funeral.
@@ -446,10 +446,10 @@
 144. DAN: It was Mrs. Ortiz, from the deposition in 2026, and she said she remembers the question.
     댄: 오르티스 부인이었어. 2026년 증언 녹취 때. 그 질문을 기억한대.
 
-145. ROSE: Good, then you asked the right one, because one right question is enough, so eat.
+145. ROSE: Good, then you asked the right one, and one right question is enough. Now eat.
     로즈: 좋아. 그럼 맞는 질문을 한 거야. 맞는 질문 하나면 충분해. 먹어.
 
-146. GUS: Counselor, in eleven days, you're something else, so what do I call you then?
+146. GUS: Counselor, in eleven days you'll be something else. What do I call you then?
     거스: 변호사님, 11일 뒤면 다른 사람이 되잖아. 그땐 뭐라고 불러?
 
 147. DAN: Let's wait and see, Gus.
@@ -458,10 +458,10 @@
 148. GUS: I've been calling you "Counselor" since you were twenty-seven and came in with your mother crying about the bar exam. You passed, and I said, "Counselor," and it stuck.
     거스: 자네가 스물일곱에 변호사 시험 때문에 엄마랑 울면서 들어왔을 때부터 "변호사님"이라고 불렀어. 붙었길래 "변호사님" 했더니 그게 굳었지.
 
-149. ROSE: He wasn't the one crying, Gus, because I was crying.
+149. ROSE: He wasn't the one crying, Gus, because I was.
     로즈: 우는 건 쟤가 아니었어, 거스. 내가 울었지.
 
-150. GUS: Both of you cried, because I remember everything that happens at my counter. Eleven days, Counselor, and then I'll practice a new word.
+150. GUS: Both of you cried. I remember everything that happens at my counter. Eleven days, Counselor, and then I'll practice a new word.
     거스: 둘 다 울었어. 내 카운터에서 일어난 일은 다 기억해. 11일 남았어, 변호사님. 그다음엔 새 단어 연습할게.
 
 ---
