@@ -23,8 +23,8 @@
 003. RUFFIN: A Mr. Gus did, sir, by phone at five this morning. He wanted to know if you'd complained yet.
     러핀: 거스 씨라는 분이요, 오늘 아침 다섯 시에 전화로요. 대통령님이 벌써 불평하셨는지 알고 싶어 하셨습니다.
 
-004. DAN: Tell him I complained, because it's terrible.
-    댄: 불평했다고 전해 주세요. 형편없거든요.
+004. DAN: Tell him I complained. It's terrible.
+    댄: 불평했다고 전해 주세요. 형편없어요.
 
 005. RUFFIN: I'll tell him, sir, and he'll be very relieved.
     러핀: 전하겠습니다. 아주 안심하실 겁니다.
@@ -32,13 +32,13 @@
 006. ZOE: Dad, before I go back, I have a legal question for you as a law student.
     조이: 아빠, 돌아가기 전에 로스쿨생으로서 법률 질문 하나 할게.
 
-007. DAN: Go ahead, because I have twelve minutes.
+007. DAN: Go ahead. I have twelve minutes.
     댄: 해 봐. 12분 있어.
 
 008. ZOE: It's about Article Two and the Take Care Clause, which says, "He shall take care that the laws be faithfully executed." Which laws does that mean?
     조이: 헌법 2조 테이크 케어 조항 말이야. "대통령은 법이 충실히 집행되도록 유의해야 한다"잖아. 어떤 법을 말하는 거야?
 
-009. DAN: All of them, because that's the job. Congress writes the laws and I carry them out, and I don't get to pick.
+009. DAN: All of them. That's the job. Congress writes the laws and I carry them out, and I don't get to pick.
     댄: 전부. 그게 일이야. 의회가 법을 쓰고 나는 집행해. 내가 고를 수 없어.
 
 010. SAM: So you're like a bus driver. Somebody else draws the route, and you just drive it.
@@ -62,7 +62,7 @@
 016. DAN: Not yet, anyway, but I'm working on it, believe me.
     댄: 아직은 그렇지. 노력 중이야, 진짜로.
 
-017. ELENA: Danny, Leila's bringing a long list today, because she called me last night.
+017. ELENA: Danny, Leila's bringing a long list today. She called me last night.
     엘레나: 대니, 레일라가 오늘 긴 목록 들고 올 거야. 어젯밤에 나한테 전화했어.
 
 018. DAN: What did you tell her when she called you?
@@ -77,7 +77,7 @@
 021. DAN: Call me when you get there, okay?
     댄: 도착하면 전화해, 알았지?
 
-022. SAM: I'll call first, because I always call first now. It's my thing.
+022. SAM: I'll call first. I always call first now, and it's kind of my thing.
     샘: 먼저 전화할게. 이젠 늘 먼저 하잖아. 그게 내 거야.
 
 023. LEILA: Mr. President, I have twelve pages with forty-one executive orders for day one. I've been writing this list since 2028.
@@ -143,7 +143,7 @@
 043. LEILA: Number seventeen is to end federal contracts with private prison companies, every one of them, including immigration detention.
     레일라: 17번은 민간 교도소 회사와의 연방 계약 종료예요. 이민 구금까지 포함해서 전부요.
 
-044. DAN: That one is different, because that one I can do.
+044. DAN: That one is different. That one I can do.
     댄: 그건 달라요. 그건 할 수 있어요.
 
 045. LEILA: You can actually do it? Really?
@@ -155,13 +155,13 @@
 047. BEN: That's federal procurement, sir, which means contracts, and it's within your authority. The president controls how the government buys things.
     벤: 그건 연방 조달, 즉 계약이라서 대통령님 권한 안입니다. 정부가 물건을 어떻게 사는지는 대통령이 통제하죠.
 
-048. LEILA: Then sign it today, because Castellan's contracts are up in June.
+048. LEILA: Then sign it today. Castellan's contracts are up in June.
     레일라: 그럼 오늘 서명하세요. 캐슬런 계약이 6월에 끝나요.
 
 049. DAN: Leila, let me ask you your own question: who does this actually help?
     댄: 레일라, 당신 질문을 당신한테 해 볼게요. 이게 실제로 누구한테 도움이 되죠?
 
-050. LEILA: That's not fair, because that's my question.
+050. LEILA: That's not fair. That's my question.
     레일라: 그건 불공평해요. 그건 제 질문이잖아요.
 
 051. DAN: It's a good question, and that's why I stole it. If we end the contracts in June, where do eleven thousand people go on July first?
@@ -176,7 +176,7 @@
 054. LEILA: Okay, that's... a real answer, and I hate it. Keep going.
     레일라: 좋아요, 그건… 진짜 대답이네요. 싫지만요. 계속하세요.
 
-055. DAN: So we phase them out, with no new contracts and no renewals. Every person who's moved goes closer to family, not farther. And until the last contract ends, every one of them follows a rule.
+055. DAN: So we phase them out, with no new contracts and no renewals. Every person who's moved goes closer to family, not farther. And until the last contract ends, every one of them follows one rule.
     댄: 그러니까 단계적으로 없애요. 새 계약도 갱신도 없이요. 옮기는 사람은 전부 가족한테서 더 멀리가 아니라 더 가까이 가고요. 그리고 마지막 계약이 끝날 때까지 모든 계약이 규칙 하나를 따라요.
 
 056. LEILA: What rule are you talking about?
@@ -209,8 +209,8 @@
 065. DAN: Good. I used to tell clients that, and one of them fired me.
     댄: 좋아요. 저도 의뢰인들한테 그렇게 말했는데, 한 명은 절 잘랐죠.
 
-066. WHITCOMB: I know, sir, because it's in your file. Now, order one, the contracts, is legal and strong, with one change: don't name a company. If you name Castellan, their lawyers will say you're punishing them, not running a program.
-    휘트컴: 압니다. 파일에 있으니까요. 자, 명령 1, 계약 건은 합법이고 탄탄합니다. 하나만 고치시죠. 회사 이름을 쓰지 마십시오. 캐슬런을 지목하면 그쪽 변호사들이 프로그램 운영이 아니라 처벌이라고 주장할 겁니다.
+066. WHITCOMB: I know, sir. It's in your file. Now, order one, the contracts, is legal and strong, with one change: don't name a company. If you name Castellan, their lawyers will say you're punishing them, not running a program.
+    휘트컴: 압니다. 파일에 있습니다. 자, 명령 1, 계약 건은 합법이고 탄탄합니다. 하나만 고치시죠. 회사 이름을 쓰지 마십시오. 캐슬런을 지목하면 그쪽 변호사들이 프로그램 운영이 아니라 처벌이라고 주장할 겁니다.
 
 067. DAN: I wasn't going to name them, because I've been their lawyer and I know what they'd say.
     댄: 이름 쓸 생각 없었어요. 그 회사 변호사였으니까 뭐라고 할지 알아요.
@@ -236,7 +236,7 @@
 074. WHITCOMB: Exactly, but the department writes the rule, not the president, under the Administrative Procedure Act.
     휘트컴: 정확합니다. 하지만 행정절차법에 따라 규칙은 대통령이 아니라 부처가 씁니다.
 
-075. LEILA: Say that in English, please, because I'm begging you.
+075. LEILA: Say that in English, please. I'm begging you.
     레일라: 쉬운 말로 해 주세요, 제발요. 빌게요.
 
 076. WHITCOMB: It's called notice and comment. The agency writes a draft rule and publishes it, and then anyone in the country can comment, including hospitals, nurses and patients, usually for sixty days. Then the agency reads every comment and writes the final rule.
@@ -275,13 +275,13 @@
 087. ELENA: Three years means Keisha works nights for three more years with eight patients.
     엘레나: 3년이면 키샤는 3년 더 환자 여덟 명이랑 야간 근무를 하는 거네요.
 
-088. DAN: That's true unless Congress passes a law, because then it's faster and nobody can call it arbitrary.
-    댄: 의회가 법을 통과시키지 않는 한 그렇죠. 그럼 더 빠르고, 아무도 자의적이라고 못 하니까요.
+088. DAN: That's true unless Congress passes a law. Then it's faster, and nobody can call it arbitrary.
+    댄: 의회가 법을 통과시키지 않는 한 그렇죠. 법이 생기면 더 빠르고, 아무도 자의적이라고 못 해요.
 
 089. BEN: And Congress, sir, is not faster, and I'm sorry, but I have to say it. That's not how a bill works.
     벤: 그리고 의회는, 대통령님, 더 빠르지 않습니다. 죄송하지만 말씀드려야 해서요. 법안은 그렇게 안 굴러갑니다.
 
-090. ELENA: Then start the clock today. Sign the order that tells them to write the draft, because if it takes three years, I want the three years to start this afternoon and not in June.
+090. ELENA: Then start the clock today. Sign the order that tells them to write the draft. If it takes three years, I want the three years to start this afternoon and not in June.
     엘레나: 그럼 오늘 시계를 시작해요. 초안을 쓰라고 지시하는 명령에 서명해요. 3년이 걸린다면, 그 3년이 6월이 아니라 오늘 오후에 시작했으면 해요.
 
 091. DAN: Mr. Whitcomb, can I do that? Can I direct the department to begin a rulemaking?
@@ -299,7 +299,7 @@
 095. ELENA: I read all two hundred and twelve pages twice, on a night shift.
     엘레나: 212쪽 전부 야간 근무 중에 두 번 읽었어요.
 
-096. WHITCOMB: Then you know the order doesn't need to say four, because the evidence will say it for you, and under the law, that's stronger.
+096. WHITCOMB: Then you know the order doesn't need to say four. The evidence will say it for you, and under the law, that's stronger.
     휘트컴: 그럼 명령에 넷이라고 쓸 필요가 없다는 걸 아시겠죠. 근거가 대신 말해 줄 테고, 법적으론 그게 더 강합니다.
 
 097. LEILA: That's... annoyingly smart, Mr. Whitcomb.
@@ -344,7 +344,7 @@
 110. DAN: No, I'll use one pen, my own, the one from Aisha's sticky notes.
     댄: 아니요, 펜 하나만 쓸 거예요. 내 거, 아이샤 포스트잇 펜.
 
-111. JUNE: The press is going to be so disappointed, because they love pens.
+111. JUNE: The press is going to be so disappointed. They love pens.
     준: 기자들 엄청 실망할 거예요. 펜 좋아하거든요.
 
 112. WHITFIELD: Mr. President, it's three p.m., and the press is ready. Your guest came by train from Alexandria.
@@ -374,8 +374,8 @@
 120. JUNE: We're live in three, two—
     준: 셋, 둘 뒤에 생방송입니다—
 
-121. DAN: Good afternoon. Today I'm signing three executive orders, not forty, and I want to be honest about why.
-    댄: 안녕하십니까. 오늘 마흔 건이 아니라 세 건의 행정명령에 서명합니다. 이유를 솔직히 말씀드리고 싶습니다.
+121. DAN: Good afternoon. Today I'm signing three executive orders, not forty-one, and I want to be honest about why.
+    댄: 안녕하십니까. 오늘 마흔한 건이 아니라 세 건의 행정명령에 서명합니다. 이유를 솔직히 말씀드리고 싶습니다.
 
 122. DAN: A president's pen is powerful, but it's not a law. If I sign something I don't have the power to do, a judge will undo it, and the people I promised will be the ones who pay.
     댄: 대통령의 펜은 강력하지만, 법은 아닙니다. 제게 권한이 없는 걸 서명하면 판사가 되돌릴 거고, 그 대가는 제가 약속한 사람들이 치르게 됩니다.
@@ -395,7 +395,7 @@
 127. DAN: I know they did. I'd rather disappoint you today than in March. Thank you.
     댄: 압니다. 3월에 실망시키느니 오늘 실망시키는 게 낫습니다. 감사합니다.
 
-128. JUNE: That's the headline, and he just gave it to me: "Rather Disappoint You Today." I'm crying again, because it's been a long week.
+128. JUNE: That's the headline, and he just gave it to me: "Rather Disappoint You Today." I'm crying again. It's been a long week.
     준: 그게 헤드라인이에요. 방금 주셨어요. "오늘 실망시키는 게 낫다." 또 울어요. 긴 한 주였거든요.
 
 129. ELENA: You're home, and Mr. Ruffin made soup, because Gus told him you skip dinner when you're nervous.
@@ -434,7 +434,7 @@
 140. DAN: "Three out of forty-one, and I'm still angry. I'm keeping my list, with thirty-eight more, and when Congress is ready, so am I. Who does this actually help? Today, it helps real people in three ways. L."
     댄: "마흔한 개 중 세 개. 아직 화났어요. 서른여덟 개가 더 있는 목록은 계속 갖고 있을 거고, 의회가 준비되면 저도 준비돼요. 이게 실제로 누구한테 도움이 되죠? 오늘은 진짜 사람들한테 세 가지로요. L."
 
-141. ELENA: She's going to be good at this, because she hates it, and that's how you know.
+141. ELENA: She's going to be good at this. She hates it, and that's how you know.
     엘레나: 레일라는 이 일을 잘할 거야. 싫어하잖아. 그래서 아는 거야.
 
 142. DAN: Zoe texted that her professor used my press conference in class today.
@@ -458,8 +458,8 @@
 148. DAN: Okonjo's vote is Wednesday, and the committee is split eleven to eleven. Without her, nobody defends the three.
     댄: 오콘조 표결이 수요일인데, 위원회가 11 대 11이야. 그 사람 없으면 그 셋을 지켜 줄 사람이 없어.
 
-149. ELENA: Then go to sleep, because tomorrow you count votes.
-    엘레나: 그럼 자. 내일은 표를 세야 하니까.
+149. ELENA: Then go to sleep. Tomorrow you count votes.
+    엘레나: 그럼 자. 내일은 표를 세야 하잖아.
 
 150. DAN: Let me say it plain: a pen is a promise, and I only sign the ones I can keep.
     댄: 쉽게 말할게. 펜은 약속이야. 난 지킬 수 있는 것에만 서명해.
