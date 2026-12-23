@@ -7,7 +7,7 @@
 > - 배경: 웨스트윙 비서실장실, 새벽의 레저 기사(2039년 6월 2일 목 오전 5시 50분) → 오벌 오피스, 백악관 법률고문과 마티의 변호사(같은 날 오전 9시) → 오벌 오피스와 TV, 법무장관의 발표(6월 3일 금 오전 10시 50분~11시 30분) → 관저 부엌, 사건 얘기를 할 수 없는 두 사람(같은 날 밤 10시)
 > - 등장인물: Dan, Aisha, June, Ben, Marty, Simon Achterberg(신규, 백악관 법률고문), Nina Rabinowitz(신규, 마티의 변호사), Attorney General Patricia Okonjo, Reporter, Rebecca Stone, Sen. Wade Rourke(전화), Elena
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a special counsel", "a conflict of interest", "unregistered lobbying", "a false statement", "a potential witness", "preserve documents", "attorney-client privilege", "the White House counsel", "recuse", "cooperate fully", "No comment", "step back"
+> - 이번 화의 핵심 표현: "a special counsel", "a conflict of interest", "unregistered lobbying", "a false statement", "a potential witness", "preserve documents", "outside the chain", "the White House counsel", "recuse", "cooperate fully", "a free press", "step back"
 > - 복선/연결: 1화 마티의 41쪽 서류 · 4화 19쪽·코라도·"레베카가 묻는 건 영수증이 아니다" · 13부 16화 "그 전화를 하면 난 개인 2" · 13부 18화 홀러웨이 기소 · 7화 마티의 퇴장 · 12화 보고서
 
 ---
@@ -20,10 +20,10 @@
 002. DAN: Read me the headline first, June, and just the headline.
     댄: 헤드라인부터 읽어 줘요, 준. 헤드라인만요.
 
-003. JUNE: It says, "Reardon Adviser's Old Client Seeks Border Contracts in Immigration Bill." Then there's a picture of Marty with a pastrami sandwich, which is not a flattering picture.
+003. JUNE: It says, "Reardon Adviser's Old Client Seeks Border Contracts in Immigration Bill." Then there's a picture of Marty with a pastrami sandwich, and it's not a flattering picture.
     준: "레이든 고문의 옛 의뢰인, 이민 법안 국경 계약 노려." 그리고 파스트라미 샌드위치 든 마티 사진이 있어요. 잘 나온 사진은 아니에요.
 
-004. AISHA: Facts first, so read the first three paragraphs slowly. Ben, write everything down.
+004. AISHA: Facts first. Read the first three paragraphs slowly. Ben, write everything down.
     아이샤: 사실 먼저. 앞 세 문단을 천천히 읽어 줘요. 벤, 전부 받아 적어요.
 
 005. JUNE: In 1996 Marty's firm had a client called Corrado Concrete, and a city official helped Corrado win a bridge contract.
@@ -47,10 +47,10 @@
 011. JUNE: Paragraph three is the bad one. In March, someone called a staffer on the House Homeland Security Committee to ask when the port language would be final, and the call came from Marty's phone.
     준: 세 번째 문단이 나빠요. 3월에 누가 하원 국토안보위원회 직원한테 전화해서 입국항 문구가 언제 확정되냐고 물었는데, 그 전화가 마티 폰에서 왔대요.
 
-012. DAN: It was a question, just a question, which is what he always calls them.
-    댄: 질문이었겠죠. 그냥 질문. 그 사람은 늘 그렇게 불러요.
+012. DAN: Then it was a question, just a question. That's what he always calls them.
+    댄: 그럼 질문이었겠죠. 그냥 질문. 그 사람은 늘 그렇게 불러요.
 
-013. JUNE: There's a fourth paragraph, sir, which says Marty's disclosure form doesn't list a fifteen-thousand-dollar payment from Corrado in December 2038 for "advice."
+013. JUNE: There's a fourth paragraph, sir. It says Marty's disclosure form leaves out a fifteen-thousand-dollar payment from Corrado in December 2038 for "advice."
     준: 네 번째 문단도 있어요, 대통령님. 마티 공개 서류에 2038년 12월 코라도가 "자문" 명목으로 준 1만 5천 달러가 빠져 있대요.
 
 014. BEN: Sir, that's two problems, maybe three. Calling Congress for a client is lobbying, so if he didn't register, it's unregistered lobbying. Leaving money off the form could be a false statement, which is a crime.
@@ -71,10 +71,10 @@
 019. DAN: Call Marty. No, don't call Marty.
     댄: 마티한테 전화해요. 아니, 하지 마요.
 
-020. AISHA: Thank you, sir, because that was the right second sentence. Call the counsel's office instead, and Simon will be here by eight.
+020. AISHA: Thank you, sir. That was the right second sentence. Call the counsel's office instead, and Simon will be here by eight.
     아이샤: 감사해요, 대통령님. 두 번째 문장이 맞았어요. 대신 법률고문실에 전화하세요. 사이먼이 8시까지 올 거예요.
 
-021. JUNE: What do I say at the briefing, when they'll all have read it by seven?
+021. JUNE: What do I say at the briefing? They'll all have read it by seven.
     준: 브리핑에선 뭐라고 해요? 7시면 다들 읽었을 텐데요.
 
 022. DAN: Say we read it too and that we're taking it seriously, but don't say anything about Marty, not one adjective.
@@ -83,10 +83,10 @@
 023. JUNE: Not one adjective is the hardest thing you've ever asked me.
     준: 형용사 하나도 안 된다니, 지금까지 시키신 것 중에 제일 어려워요.
 
-024. ACHTERBERG: It's nine a.m., Mr. President. I'm Simon Achterberg, White House counsel, and before Mr. Goldstein comes in, I need five minutes in which you listen like a lawyer.
-    악터버그: 오전 9시입니다, 대통령님. 백악관 법률고문 사이먼 액터버그입니다. 골드스타인 씨가 들어오기 전에 5분이 필요합니다. 변호사처럼 들어 주세요.
+024. ACHTERBERG: It's nine a.m., Mr. President. I'm Simon Achterberg, White House counsel. Before Mr. Goldstein comes in, I need five minutes, and I need you to listen like a lawyer.
+    악터버그: 오전 9시입니다, 대통령님. 백악관 법률고문 사이먼 악터버그입니다. 골드스타인 씨가 들어오기 전에 5분이 필요합니다. 변호사처럼 들어 주세요.
 
-025. DAN: I am a lawyer, Simon, and I have a certificate on the wall to prove it.
+025. DAN: I am a lawyer, Simon, and I have a law license on the wall to prove it.
     댄: 난 변호사예요, 사이먼. 벽에 자격증도 걸려 있어요.
 
 026. ACHTERBERG: Rule one is that I represent the presidency, not you personally and not Mr. Goldstein.
@@ -107,8 +107,8 @@
 031. DAN: So I'm a potential witness myself, in a case about my own adviser.
     댄: 그러니까 내 고문 사건에서 나도 잠재적 증인이라는 거네요.
 
-032. ACHTERBERG: He worked for you, sir, because you signed his appointment in January. Rule three is that nobody in this building deletes anything, including emails, texts, notes, or calendars, because we preserve every document.
-    악터버그: 그분은 대통령님 밑에서 일했어요. 1월에 임명장에 서명하셨잖아요. 셋째 규칙, 이 건물에선 아무도 아무것도 지우지 않습니다. 이메일, 문자, 메모, 일정 전부요. 모든 문서를 보존합니다.
+032. ACHTERBERG: He works for you, sir. You signed his appointment in January. Rule three is that nobody in this building deletes anything, including emails, texts, notes, or calendars. We preserve every document.
+    악터버그: 그분은 대통령님 밑에서 일해요. 1월에 임명장에 서명하셨잖아요. 셋째 규칙, 이 건물에선 아무도 아무것도 지우지 않습니다. 이메일, 문자, 메모, 일정 전부요. 모든 문서를 보존합니다.
 
 033. BEN: That includes the yellow legal pads, sir, every single page of them.
     벤: 노란 리걸 패드도 포함이에요, 대통령님. 한 장도 빠짐없이요.
@@ -138,9 +138,9 @@
     악터버그: 다들 싫어하세요, 대통령님. 그래서 맞는 규칙인 걸 알죠.
 
 042. RABINOWITZ: Mr. President, I'm Nina Rabinowitz, and I represent Mr. Goldstein. I'll do most of the talking, which he's agreed to, barely.
-    라비노위츠: 대통령님, 골드스타인 씨를 대리하는 니나 래비노위츠입니다. 말은 주로 제가 할 거예요. 본인도 동의했어요. 겨우요.
+    라비노위츠: 대통령님, 골드스타인 씨를 대리하는 니나 라비노위츠입니다. 말은 주로 제가 할 거예요. 본인도 동의했어요. 겨우요.
 
-043. MARTY: Barely is right, because she charges six hundred an hour and I'm not allowed to talk. It's the most expensive silence of my life.
+043. MARTY: Barely is right. She charges six hundred an hour, and I'm not allowed to talk. It's the most expensive silence of my life.
     마티: 겨우 맞아. 시간당 600달러 받는데 난 말도 못 해. 평생 제일 비싼 침묵이야.
 
 044. DAN: Marty, you look tired.
@@ -150,7 +150,7 @@
     마티: 난 여든둘이고 샌드위치 들고 신문에 났어. 어떻게 보여야 하는데?
 
 046. RABINOWITZ: Marty, we agreed. Mr. President, I won't discuss the facts with you, and I'd ask you not to discuss them with my client, which I'm sure Mr. Achterberg told you too.
-    라비노위츠: 마티, 약속했잖아요. 대통령님, 저는 사실관계를 논의하지 않을 거고, 제 의뢰인과도 논의하지 말아 주세요. 액터버그 씨도 같은 말씀 하셨을 거예요.
+    라비노위츠: 마티, 약속했잖아요. 대통령님, 저는 사실관계를 논의하지 않을 거고, 제 의뢰인과도 논의하지 말아 주세요. 악터버그 씨도 같은 말씀 하셨을 거예요.
 
 047. ACHTERBERG: I did, sir, and I used almost exactly those words.
     악터버그: 했습니다, 대통령님. 거의 그 말 그대로요.
@@ -158,13 +158,13 @@
 048. RABINOWITZ: Here's what I can say. Mr. Goldstein will cooperate fully with any investigation, and he'll correct his disclosure form today. He also wants to say one thing in his own words, which I've approved.
     라비노위츠: 말씀드릴 수 있는 건 이거예요. 골드스타인 씨는 어떤 수사에도 전적으로 협조할 거고, 오늘 공개 서류를 정정할 거예요. 그리고 본인 말로 하고 싶은 게 하나 있는데, 제가 승인했어요.
 
-049. MARTY: Danny, I'll step back from everything today. I'll give back the badge and stay home in Queens, because you don't need me in the building while this goes on.
+049. MARTY: Danny, I'll step back from everything today. I'll give back the badge and stay home in Queens. You don't need me in the building while this goes on.
     마티: 대니, 오늘부로 전부 물러날게. 출입증 반납하고 퀸즈 집에 있을게. 이게 진행되는 동안 내가 건물 안에 있을 필요 없어.
 
 050. DAN: You said you'd step back, Marty, but you didn't say resign.
     댄: 물러난다고 했지, 마티, 사임한다곤 안 했네요.
 
-051. MARTY: Step back, because resign is a bigger word, and Nina says to save the bigger words.
+051. MARTY: Step back. Resign is a bigger word, and Nina says to save the bigger words.
     마티: 물러난다. 사임은 더 큰 단어야. 니나가 큰 단어는 아껴 두래.
 
 052. DAN: Marty, I'm not asking you to do anything.
@@ -200,7 +200,7 @@
 062. DAN: The Mets are in first place, Marty.
     댄: 메츠 1위예요, 마티.
 
-063. MARTY: Then definitely don't call, because it won't last.
+063. MARTY: Then definitely don't call. It won't last.
     마티: 그럼 더더욱 전화하지 마. 오래 안 가.
 
 064. AISHA: It's Friday at ten-fifty a.m., sir, and the Attorney General is on line one. She says she has ten minutes before she goes in front of the cameras.
@@ -209,8 +209,8 @@
 065. OKONJO: Mr. President, I'm calling as a courtesy and not for permission, and I want that clear before I say anything else.
     오콘조: 대통령님, 허락받으려는 게 아니라 예의상 전화드리는 겁니다. 다른 말 하기 전에 그걸 분명히 해 두고 싶어요.
 
-066. DAN: It's clear, Patricia, so go ahead.
-    댄: 분명해요, 퍼트리샤. 말씀하세요.
+066. DAN: Understood, Patricia. Go ahead.
+    댄: 알겠어요, 퍼트리샤. 말씀하세요.
 
 067. OKONJO: At eleven I'm appointing a special counsel to investigate Mr. Goldstein's contacts with Congress, his disclosure form, and anything that comes from them.
     오콘조: 11시에 특별검사를 임명합니다. 골드스타인 씨의 의회 접촉, 공개 서류, 그리고 거기서 나오는 모든 걸 수사할 거예요.
@@ -230,14 +230,14 @@
 072. DAN: Who is she?
     댄: 그게 누구예요?
 
-073. OKONJO: She's Judith Kerrigan, who was U.S. Attorney in Chicago for twelve years and has prosecuted people from both parties. She told me she didn't vote for you.
+073. OKONJO: Judith Kerrigan. She was U.S. Attorney in Chicago for twelve years and has prosecuted people from both parties. She told me she didn't vote for you.
     오콘조: 주디스 케리건이에요. 시카고 연방 검사장을 12년 했고, 양쪽 당 사람들을 다 기소했어요. 대통령님을 안 찍었다고 하더군요.
 
 074. DAN: Good, that's the right answer. Patricia, thank you for not asking me.
     댄: 좋네요. 그게 맞는 대답이에요. 퍼트리샤, 나한테 묻지 않아 줘서 고마워요.
 
-075. OKONJO: You would have said yes, sir, which is why I didn't ask, because asking would have made it look like you could have said no.
-    오콘조: 대통령님은 그러라고 하셨겠죠. 그래서 안 여쭤봤어요. 여쭤보면 대통령님이 안 된다고 할 수도 있었던 것처럼 보이니까요.
+075. OKONJO: You would have said yes, sir. But asking would have made it look like you could have said no.
+    오콘조: 대통령님은 그러라고 하셨겠죠. 하지만 여쭤보면 대통령님이 안 된다고 할 수도 있었던 것처럼 보이니까요.
 
 076. DAN: In 2036, before you were confirmed, I promised you there would never be friendly questions.
     댄: 2036년에 인준받기 전에 약속했죠. 친근한 질문은 절대 없다고.
@@ -245,8 +245,8 @@
 077. OKONJO: I remember, and this is where the promise gets tested, sir. I'll see you on television, and you'll hear the rest like everyone else.
     오콘조: 기억해요. 이제 그 약속이 시험받는 거예요, 대통령님. 텔레비전에서 뵐게요. 나머지는 다른 사람들처럼 들으시게 될 거예요.
 
-078. JUNE: It's eleven a.m., and she's on all channels, so sit down, sir.
-    준: 오전 11시예요. 전 채널에 나와요. 앉으세요, 대통령님.
+078. JUNE: It's eleven a.m., sir, and she's on every channel. You should sit down.
+    준: 오전 11시예요, 대통령님. 전 채널에 나와요. 앉으세요.
 
 079. OKONJO: Good morning. Today I am appointing Judith Kerrigan as special counsel to investigate contacts between Mr. Martin Goldstein, an adviser to the President, and members or staff of Congress.
     오콘조: 안녕하십니까. 오늘 주디스 케리건을 특별검사로 임명합니다. 대통령 고문인 마틴 골드스타인 씨와 의회 의원 및 직원 간의 접촉을 수사할 것입니다.
@@ -254,7 +254,7 @@
 080. OKONJO: She will also investigate his financial disclosure, and she has full independence.
     오콘조: 또한 그의 재산 공개도 수사할 것이며, 완전한 독립성을 갖습니다.
 
-081. OKONJO: I did not consult the President before this decision, but informed him ten minutes ago, which is how it should be. I will take two questions.
+081. OKONJO: I did not consult the President before this decision. I informed him ten minutes ago, which is how it should be. I will take two questions.
     오콘조: 이 결정 전에 대통령과 상의하지 않았고, 10분 전에 알렸습니다. 그래야 마땅합니다. 질문 두 개 받겠습니다.
 
 082. REBECCA: Rebecca Stone from the Ledger. Will the special counsel investigate the President?
@@ -293,14 +293,14 @@
 093. REBECCA: Mr. President, did you know about the fifteen thousand dollars?
     레베카: 대통령님, 1만 5천 달러에 대해 알고 계셨습니까?
 
-094. DAN: Rebecca, that's a fact, and I'm not answering facts. You'll understand why, because you've covered me since 2027.
-    댄: 레베카, 그건 사실관계예요. 사실관계엔 대답하지 않아요. 이유는 아실 거예요. 2027년부터 저를 취재하셨으니까.
+094. DAN: Rebecca, that's a fact, and I'm not answering facts. You've covered me since 2027, so you'll understand why.
+    댄: 레베카, 그건 사실관계예요. 사실관계엔 대답하지 않아요. 2027년부터 저를 취재하셨으니 이유는 아실 거예요.
 
-095. REBECCA: I understand, sir, but I had to ask, because it's my job.
+095. REBECCA: I understand, sir, but I had to ask. It's my job.
     레베카: 이해합니다, 대통령님. 그래도 물어야 했어요. 제 일이니까요.
 
-096. DAN: I know, and you did it well, because you found it before anyone. That's what a free press is for, even when it hurts.
-    댄: 알아요. 잘하셨어요. 누구보다 먼저 찾아냈으니까요. 자유 언론이 그러라고 있는 거죠. 아플 때조차도요.
+096. DAN: I know, and you did it well. You found it before anyone else did. That's what a free press is for, even when it hurts.
+    댄: 알아요. 잘하셨어요. 누구보다 먼저 찾아냈잖아요. 자유 언론이 그러라고 있는 거죠. 아플 때조차도요.
 
 097. JUNE: Sir, you just praised Rebecca on camera in the middle of all this.
     준: 대통령님, 방금 이 와중에 카메라 앞에서 레베카를 칭찬하셨어요.
@@ -317,14 +317,14 @@
 101. ROURKE: Mr. President, I'll say it fast: if Title one smells like a favor, the whole bill smells. My members are already calling it "Reardon's friend's roads."
     루크: 대통령님, 빨리 말할게요. 1편에서 특혜 냄새가 나면 법안 전체에서 냄새가 나요. 우리 의원들은 벌써 "레이든 친구의 도로"라고 부르고 있어요.
 
-102. DAN: The bill doesn't name any company, Senator, because the roads go out for bid and anybody can bid.
+102. DAN: The bill doesn't name any company, Senator. The roads go out for bid, and anybody can bid.
     댄: 법안엔 어떤 회사 이름도 없어요, 의원님. 도로는 입찰에 부쳐지고 누구나 입찰할 수 있어요.
 
 103. ROURKE: Anybody, including Corrado, is the problem. I want a line saying that any company that contacted the White House or Congress about this bill outside the official process can't bid on Title one for five years.
     루크: 그 누구나에 코라도도 들어가는 게 문제예요. 한 줄을 원합니다. 공식 절차 밖에서 이 법안에 대해 백악관이나 의회에 접촉한 회사는 5년 동안 1편 입찰을 못 한다고요.
 
-104. BEN: Sir, that line would probably keep Corrado, Marty's old client, out because of Marty's call.
-    벤: 대통령님, 그 문구면 아마 코라도가 빠질 거예요. 마티의 옛 의뢰인이요. 마티의 전화 때문에요.
+104. BEN: Sir, because of Marty's call, that line would probably keep Corrado out.
+    벤: 대통령님, 그 문구면 마티의 전화 때문에 코라도가 아마 빠질 거예요.
 
 105. DAN: I know what it would do, Ben.
     댄: 그게 어떻게 될지 알아요, 벤.
@@ -335,7 +335,7 @@
 107. DAN: Put it in, Senator, every word, and make it apply to anyone who calls me too.
     댄: 넣으세요, 의원님. 한 글자도 빼지 말고요. 저한테 전화하는 사람한테도 적용되게 해 주세요.
 
-108. ROURKE: Are you sure, when it hurts your friend?
+108. ROURKE: Are you sure? It hurts your friend.
     루크: 정말요? 친구분이 다칠 텐데요.
 
 109. DAN: It hurts a company, and my friend can take care of himself, because he has a lawyer who charges six hundred an hour.
@@ -344,29 +344,29 @@
 110. ROURKE: Huh. Carl said you'd say yes, and he bet me lunch. I'll pay for my own lunch, by the way, given the week.
     루크: 허. 칼이 대통령님이 찬성할 거라고 점심 내기를 걸었어요. 참고로 제 점심값은 제가 낼게요. 이번 주 분위기도 있으니까.
 
-111. AISHA: He made a joke, because Rourke actually made a joke. Write that down, Ben.
-    아이샤: 농담했어요. 루크가 진짜로 농담을 했어요. 벤, 그거 적어 둬요.
+111. AISHA: He made a joke. Wade Rourke actually made a joke. Write that down, Ben.
+    아이샤: 농담했어요. 웨이드 루크가 진짜로 농담을 했어요. 벤, 그거 적어 둬요.
 
 112. ELENA: It's ten p.m., and you haven't eaten. You're sitting in the kitchen with the lights off, because you're not allowed to call him.
     엘레나: 밤 10시야. 아무것도 안 먹었지. 불 끄고 부엌에 앉아 있네. 그 사람한테 전화 못 하니까.
 
-113. DAN: I can't call him or ask him anything, because Simon says I could hurt him.
+113. DAN: I can't call him or ask him anything. Simon says I could hurt him.
     댄: 전화도 못 하고 아무것도 못 물어. 사이먼이 내가 그 사람을 다치게 할 수 있대.
 
-114. ELENA: Then don't, because that's how you help him, by doing nothing.
-    엘레나: 그럼 하지 마. 그게 그 사람을 돕는 거야. 아무것도 안 하는 게.
+114. ELENA: Then don't. Doing nothing is how you help him.
+    엘레나: 그럼 하지 마. 아무것도 안 하는 게 그 사람을 돕는 거야.
 
 115. DAN: In twenty-two years of practicing law, I never once helped a client by doing nothing.
     댄: 22년 동안 변호사 하면서 아무것도 안 해서 의뢰인을 도운 적은 한 번도 없어.
 
 116. ELENA: You're not his lawyer, you're his friend, and friends sometimes help by sitting in a dark kitchen.
-    엘레나: 넌 그 사람 변호사가 아니라 친구야. 친구는 가끔 어두운 부엌에 앉아 있는 걸로 도와.
+    엘레나: 당신은 그 사람 변호사가 아니라 친구야. 친구는 가끔 어두운 부엌에 앉아 있는 걸로 도와.
 
 117. DAN: Elena, what if he did it, the call and the money?
     댄: 엘레나, 만약 그 사람이 했으면? 그 전화랑 그 돈.
 
-118. ELENA: Then he did it, and you'll still have to read the report like everyone else, because that's the job you asked for.
-    엘레나: 그럼 한 거지. 그래도 넌 다른 사람들처럼 보고서를 읽어야 해. 그게 네가 원한 일이야.
+118. ELENA: Then he did it, and you'll still read the report like everyone else. That's the job you asked for.
+    엘레나: 그럼 한 거지. 그래도 당신은 다른 사람들처럼 보고서를 읽어야 해. 그게 당신이 원한 일이야.
 
 119. DAN: Ruth used to say the law is a tool. Don't fall in love with the tool. Tonight I hate the tool.
     댄: 루스가 그랬어. 법은 도구야. 도구랑 사랑에 빠지지 마. 오늘 밤엔 그 도구가 싫어.
@@ -374,13 +374,13 @@
 120. ELENA: You're allowed to hate it, but you're not allowed to break it, and there's a difference.
     엘레나: 싫어해도 돼. 부수면 안 될 뿐이지. 그건 달라.
 
-121. DAN: Your phone is ringing, so who calls you at ten p.m.?
+121. DAN: Your phone's ringing. Who calls you at ten p.m.?
     댄: 네 전화 울린다. 밤 10시에 누가 전화해?
 
 122. ELENA: It's your mother. Hello, Rose. Yes, he's here, sitting in the dark, just like his father.
     엘레나: 어머님이야. 여보세요, 로즈. 네, 여기 있어요. 어둠 속에 앉아 있어요. 네, 아버님처럼요.
 
-123. ELENA: She says Marty came to the diner tonight and sat in booth three, where he ate soup and didn't talk about anything.
+123. ELENA: She says Marty came to the diner tonight and sat in booth three. He ate soup and didn't talk about anything.
     엘레나: 어머님 말씀이 마티가 오늘 밤 다이너에 와서 3번 부스에 앉았대. 수프를 먹고 아무 얘기도 안 했대.
 
 124. DAN: He's never sat in booth three before, not once in all these years.
@@ -392,7 +392,7 @@
 126. DAN: Can she tell him something from me that isn't about the case?
     댄: 사건 얘기 말고 나 대신 뭐 좀 전해 줄 수 있을까?
 
-127. ELENA: She heard you, and she says, "What? I'll tell him. Nothing about the case, because I don't know anything about cases."
+127. ELENA: She heard you, and she says, "What? I'll tell him. Nothing about the case, though. I don't know anything about cases."
     엘레나: 들으셨대. "뭔데? 전해 줄게. 사건 얘긴 빼고. 난 사건 같은 거 아무것도 몰라" 하셔.
 
 128. DAN: Tell him the Mets won tonight seven to two, and tell him it won't last.
@@ -401,11 +401,11 @@
 129. ELENA: She's laughing, and she says Marty's laughing too in booth three. He says, "Tell the kid I'm not calling him."
     엘레나: 어머님 웃으셔. 3번 부스에서 마티도 웃는대. "꼬마한테 나 전화 안 한다고 전해" 그런대.
 
-130. DAN: Good, because Simon would be proud of both of us.
+130. DAN: Good. Simon would be proud of both of us.
     댄: 잘됐네. 사이먼이 우리 둘 다 자랑스러워하겠어.
 
-131. ELENA: There's one more, because your mother says she has a question for you that's not about Marty.
-    엘레나: 하나 더. 어머님이 너한테 물어볼 게 있대. 마티 얘긴 아니래.
+131. ELENA: One more thing. Your mother has a question for you, and it's not about Marty.
+    엘레나: 하나 더. 어머님이 당신한테 물어볼 게 있대. 마티 얘긴 아니래.
 
 132. DAN: Put her on speaker. Ma?
     댄: 스피커로 해 줘. 엄마?
@@ -413,7 +413,7 @@
 133. ROSE: Danny, when are you telling the country about the four years? Gus wants to put a sign up, but I told him to wait.
     로즈: 대니, 4년 얘기 언제 나라에 말할 거야? 거스가 간판 걸고 싶어 하는데 기다리라고 했어.
 
-134. DAN: After the bill, Ma, if there is a bill, so tell Gus to wait.
+134. DAN: After the bill, Ma, if there is a bill. Tell Gus to wait.
     댄: 법안 다음에, 엄마. 법안이 된다면. 거스한테 기다리라고 해.
 
 135. ROSE: He's been waiting since 1971, so he can wait some more. Danny, Marty paid for his soup, although Gus tried to give it to him free. Marty said no, "Not this week."
@@ -422,8 +422,8 @@
 136. DAN: Not this week. Okay, Ma, thank you.
     댄: 이번 주는 안 된다. 알았어, 엄마. 고마워.
 
-137. ROSE: Eat something in the light, so turn on a light, Danny. Your father sat in the dark too, and I never liked it.
-    로즈: 불 켜고 뭐 좀 먹어. 불 켜, 대니. 네 아버지도 어둠 속에 앉아 있곤 했는데, 난 그게 늘 싫었어.
+137. ROSE: Turn on a light, Danny, and eat something. Your father sat in the dark too, and I never liked it.
+    로즈: 불 켜고 뭐 좀 먹어, 대니. 네 아버지도 어둠 속에 앉아 있곤 했는데, 난 그게 늘 싫었어.
 
 138. ELENA: There's the light. Do you want eggs or soup?
     엘레나: 자, 불. 달걀이야, 수프야?
@@ -452,7 +452,7 @@
 146. DAN: What does it say?
     댄: 뭐라고 써 있어요?
 
-147. AISHA: It says, "Kid, the badge was nice and the sandwiches were terrible. I'll see you when the lady from Chicago is finished, so don't win anything without me. M."
+147. AISHA: It says, "Kid, the badge was nice and the sandwiches were terrible. I'll see you when the lady from Chicago is finished. Don't win anything without me. M."
     아이샤: "꼬마, 출입증은 좋았고 샌드위치는 끔찍했어. 시카고에서 온 그 여자가 끝나면 보자. 나 없이 아무것도 이기지 마. M."
 
 148. ELENA: He'll be back, Danny.
