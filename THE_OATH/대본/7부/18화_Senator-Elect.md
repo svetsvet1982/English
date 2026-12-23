@@ -95,8 +95,8 @@
 027. MARTY: Boychik, now somebody can say it. Gus has been waiting since April.
     마티: 보이칙, 이제 누가 말해도 돼. 거스는 4월부터 기다렸어.
 
-028. GUS: I've been waiting since 1980, since your father ate those eggs. Danny, sit at the counter, not the booth. Probation is over, forever.
-    거스: 1980년부터 기다렸어. 네 아버지가 그 달걀 먹었을 때부터. 대니, 카운터에 앉아. 부스 말고 카운터. 근신 끝이야. 영원히.
+028. GUS: I've been waiting since 1980, since your father ate those eggs. Senator, sit at the counter, not the booth. Probation is over, forever.
+    거스: 1980년부터 기다렸어. 네 아버지가 그 달걀 먹었을 때부터. 상원의원님, 카운터에 앉아. 부스 말고 카운터. 근신 끝이야. 영원히.
 
 029. DAN: The counter, finally, after all those Sundays in the booth.
     댄: 드디어 카운터네요. 부스에서 보낸 그 많은 일요일 끝에.

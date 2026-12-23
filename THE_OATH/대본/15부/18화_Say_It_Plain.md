@@ -371,8 +371,8 @@
 119. DAN: Here, Gus, it's two dollars and ninety cents in exact change. Count it.
     댄: 여기, 거스. 정확히 2달러 90센트야. 세어 봐.
 
-120. GUS: It's the same coffee, Danny, the same since 1971.
-    거스: 같은 커피야, 대니. 1971년부터 똑같아.
+120. GUS: It's the same coffee, Mr. President, the same since 1971.
+    거스: 같은 커피야, 대통령님. 1971년부터 똑같아.
 
 121. DAN: Gus, this coffee is terrible.
     댄: 거스, 이 커피 형편없어.

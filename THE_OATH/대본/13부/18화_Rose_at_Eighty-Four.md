@@ -374,14 +374,14 @@
 120. DAN: Gus.
     댄: 거스.
 
-121. GUS: Yeah, Danny?
-    거스: 응, 대니?
+121. GUS: Yeah, Mr. President?
+    거스: 응, 대통령님?
 
 122. DAN: This coffee is terrible.
     댄: 이 커피 맛없어요.
 
-123. GUS: It's the same coffee since 1971, Danny, and you know it.
-    거스: 1971년부터 똑같은 커피야, 대니. 너도 알잖아.
+123. GUS: It's the same coffee since 1971, Mr. President, and you know it.
+    거스: 1971년부터 똑같은 커피야, 대통령님. 알잖아.
 
 124. DAN: Then it's been terrible since 1971. Can I have another cup?
     댄: 그럼 1971년부터 맛없었네요. 한 잔 더 주실래요?
