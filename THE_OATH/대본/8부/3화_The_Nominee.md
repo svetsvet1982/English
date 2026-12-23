@@ -7,7 +7,7 @@
 > - 배경: 브롱크스 그랜드 콩코스 애버내시 센터 3층(2033년 2월 11일 금 오후 4시) → 더크슨 지하 SD-B40(2월 14일 월 오전 8시) → 더크슨 226호 법사위 청문회장(3월 2일 수 오전 10시) → 청문회장 밖 복도(같은 날 오후 12시 40분) → 하트 빌딩 앞, 하틀리의 첫 봄 전화(3월 20일 일 아침). 늦겨울에서 이른 봄.
 > - 등장인물: Dan, Eli Ward, Lorraine Pitts, Marisol, Aisha, June, Ben, Frank, Justice Margaret Whelan(지명자, 새 단역), Chairwoman Gloria Antonelli(법사위원장, 우리 쪽, 새 단역), Senator Royce Tillman(법사위, 반대편, 새 단역), Douglas Hartley(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "blue slip", "confirmation hearing", "nominee", "on the record before us", "affirm", "eyewitness identification", "recuse", "the question the lawyer didn't ask", "advance a nomination", "both things are true"
+> - 이번 화의 핵심 표현: "blue slip", "confirmation hearing", "nominee", "on the record before us", "affirm", "eyewitness identification", "recuse", "a judgment call", "ask the next question", "I yield back.", "both things are true"
 > - 복선/연결: 1부 8화 휠런 판사 2쪽 판결문·댄의 노란 메모("아직, 시간 없음") · 2부 9화 "판사가 가운데 이름을 틀렸다" · 2화 블루 슬립·"둘 다 사실" · 7부 13화 일라이의 판사 꿈 · 7부 18화 하틀리의 매년 봄 전화 · 4화 CODEL 서울
 
 ---
@@ -59,10 +59,10 @@
 015. ELI: Here it is, and it says "Eli Jerrome Ward" with two r's, but my middle name only has one. It's Jerome.
     일라이: 여기 있네요. "일라이 제롬 워드"라고 r이 두 개예요. 근데 제 가운데 이름엔 r이 하나뿐이에요. 제롬이요.
 
-016. DAN: I remember, because you told me at Clinton in 2027 that the judge misspelled your middle name.
+016. DAN: I remember. You told me at Clinton in 2027 that the judge had misspelled your middle name.
     댄: 기억나요. 2027년에 클린턴 교도소에서 말해 줬잖아요. 판사가 가운데 이름 철자를 틀렸다고요.
 
-017. ELI: I was angry about the r for fourteen years, not about the decision. That's how prison works, because you can't be angry at the big thing every day, so you pick a small thing.
+017. ELI: I was angry about the r for fourteen years, not about the decision. That's how prison works. You can't be angry at the big thing every day, so you pick a small thing.
     일라이: 14년 동안 그 r 때문에 화가 났어요. 판결이 아니라요. 감옥은 그렇게 돌아가요. 큰일에 매일 화낼 순 없으니까 작은 걸 하나 고르는 거죠.
 
 018. LORRAINE: I appeared in front of her many times in the nineties, when I was at Legal Aid.
@@ -80,7 +80,7 @@
 022. DAN: Yes, like the one on your appeal. I had two weeks, and I didn't read the identification report or ask why it was missing.
     댄: 맞아요, 그 항소 때 변호사처럼요. 2주밖에 없었는데, 식별 보고서를 안 읽었고 왜 없는지도 안 물었어요.
 
-023. ELI: I know, because you wrote it on the yellow paper: "Not yet. No time." I've forgiven that part, but I'm still deciding about the r.
+023. ELI: I know. You wrote it on the yellow paper: "Not yet. No time." I've forgiven that part, but I'm still deciding about the r.
     일라이: 알아요. 노란 종이에 쓰셨잖아요. "아직. 시간 없음." 그 부분은 용서했어요. r은 아직 고민 중이지만요.
 
 024. DAN: So tell me what I should do with the blue slip.
@@ -92,8 +92,8 @@
 026. DAN: No?
     댄: 싫다고요?
 
-027. ELI: You're a senator, so it's your piece of paper. If I tell you to keep it, then you're keeping it for me, and that's revenge with a stamp on it. Ruth would come back and yell at both of us.
-    일라이: 상원의원이시잖아요. 그건 의원님 종이예요. 제가 갖고 계시라고 하면 저 때문에 갖고 계시는 거고, 그건 도장 찍힌 복수예요. 루스가 돌아와서 우리 둘 다한테 소리 지를 거예요.
+027. ELI: You're the senator, and it's your piece of paper. If I tell you to keep it, then you're keeping it for me, and that's revenge with a stamp on it. Ruth would come back and yell at both of us.
+    일라이: 상원의원은 의원님이시고, 그건 의원님 종이예요. 제가 갖고 계시라고 하면 저 때문에 갖고 계시는 거고, 그건 도장 찍힌 복수예요. 루스가 돌아와서 우리 둘 다한테 소리 지를 거예요.
 
 028. LORRAINE: She would, and she'd stand right there by the radiator that doesn't work.
     로레인: 그럴 거예요. 바로 저기, 안 되는 라디에이터 옆에 서서요.
@@ -104,13 +104,13 @@
 030. DAN: Do you want me to ask it in public?
     댄: 공개적으로 물어보라고요?
 
-031. ELI: Ask it under oath, in a room with cameras. I spent fifteen years with nobody asking anybody anything, so I'd like to hear one question out loud.
-    일라이: 선서한 자리에서요. 카메라 있는 방에서요. 15년 동안 아무도 아무것도 묻지 않았어요. 질문 하나는 소리 내서 듣고 싶어요.
+031. ELI: Ask it under oath, in a room with cameras. I spent sixteen years in a place where nobody asked anybody anything, and I'd like to hear one question asked out loud.
+    일라이: 선서한 자리에서요. 카메라 있는 방에서요. 16년 동안 아무도 아무것도 묻지 않는 곳에 있었어요. 질문 하나는 소리 내서 하는 걸 듣고 싶어요.
 
 032. DAN: Will you come to the hearing? You don't have to.
     댄: 청문회에 올래요? 안 와도 돼요.
 
-033. ELI: Eli decides about Eli, like it says on your mother's refrigerator, so I'll decide on the train.
+033. ELI: Eli decides about Eli, like it says on your mother's refrigerator. I'll decide on the train.
     일라이: 일라이 일은 일라이가 정해요. 어머님 냉장고에 붙어 있는 말처럼요. 기차에서 정할게요.
 
 034. AISHA: Facts first: Senator Byrne sent his blue slip back on Friday for both nominees.
@@ -140,7 +140,7 @@
 042. DAN: So what happened in 2017? Something must have happened that year.
     댄: 그럼 2017년에 무슨 일이 있었던 거예요? 그해에 뭔가 있었을 텐데요.
 
-043. FRANK: I don't know, because there's nothing public. But people don't change their minds for no reason.
+043. FRANK: I don't know. There's nothing public about it, but people don't change their minds for no reason.
     프랭크: 몰라. 공개된 게 없어. 근데 사람은 이유 없이 마음 안 바꿔.
 
 044. BEN: Sir, there's one procedural point. You'll question her and vote on her in committee, so some people would say you should recuse.
@@ -149,8 +149,8 @@
 045. DAN: Recusing means I step aside because I'm too close to it.
     댄: 기피란 너무 가까운 관계라서 빠진다는 거죠.
 
-046. BEN: Yes, sir, but senators almost never recuse, so it's a judgment call.
-    벤: 네, 상원의원님. 하지만 상원의원은 거의 기피 안 해요. 그러니까 판단의 문제예요.
+046. BEN: Yes, sir, but senators almost never recuse. It's a judgment call.
+    벤: 네, 상원의원님. 하지만 상원의원은 거의 기피 안 해요. 판단의 문제예요.
 
 047. DAN: Then here's my judgment: I'm sending it back. A blue slip isn't a weapon for my old cases, and if she's qualified, she gets a hearing.
     댄: 그럼 내 판단은 이거예요. 돌려보낼게요. 블루 슬립은 내 옛 사건들을 위한 무기가 아니에요. 자격이 있으면 청문회를 받아야죠.
@@ -161,7 +161,7 @@
 049. DAN: And at the hearing I'll ask my five minutes of questions out loud, like everyone else. Eli asked for one question, so he gets one question.
     댄: 그리고 청문회에서 다른 사람들처럼 5분 동안 소리 내서 질문할 거예요. 일라이가 질문 하나를 부탁했으니까, 하나 해 줄 거예요.
 
-050. AISHA: That's the right call, and I hate it, because it'll be a long five minutes.
+050. AISHA: That's the right call, and I hate it. It's going to be a long five minutes.
     아이샤: 맞는 판단이에요. 싫지만요. 긴 5분이 될 거예요.
 
 051. ANTONELLI: The committee will come to order, and we will consider the nomination of Justice Margaret Whelan.
@@ -177,18 +177,18 @@
     안토넬리: 앉으십시오, 판사님. 모두 발언을 하셔도 좋습니다.
 
 055. WHELAN: Thank you, Madam Chair. I grew up on Staten Island, where my father drove a garbage truck for the city and my mother counted change at a bank. Neither of them went to college.
-    휠런: 감사합니다, 위원장님. 저는 스태튼아일랜드에서 자랐습니다. 아버지는 시청 쓰레기 수거차를 모셨고, 어머니는 은행에서 잔돈을 세셨습니다. 두 분 다 대학을 안 나오셨죠.
+    휠런: 감사합니다, 위원장님. 저는 스태튼아일랜드에서 자랐습니다. 아버지는 시 쓰레기 수거차를 운전하셨고, 어머니는 은행에서 잔돈을 세셨습니다. 두 분 다 대학을 안 나오셨죠.
 
 056. WHELAN: My father used to say a judge is a person who's paid to be careful. I've tried to be careful for thirty-one years, although I haven't always succeeded, and I'm happy to answer your questions.
     휠런: 아버지는 판사란 신중하라고 돈 받는 사람이라고 하셨습니다. 31년 동안 신중하려고 애썼지만 늘 성공하진 못했습니다. 기꺼이 질문에 답하겠습니다.
 
-057. JUNE: Dan, look at the second row, because Eli came in a suit, and Lorraine's sitting next to him.
+057. JUNE: Dan, look at the second row. Eli came in a suit, and Lorraine's sitting next to him.
     준: 댄, 둘째 줄 보세요. 일라이가 정장 입고 왔어요. 로레인이 옆에 앉아 있고요.
 
 058. ANTONELLI: Senator Tillman, you are recognized for five minutes.
     안토넬리: 틸먼 의원님, 5분 동안 발언하십시오.
 
-059. TILLMAN: Justice Whelan, since 2017 you've voted to throw out two murder convictions in New York City. Families waited years for those verdicts, so why should anyone trust you to be tough on crime?
+059. TILLMAN: Justice Whelan, since 2017 you've voted to throw out two murder convictions in New York City. Families waited years for those verdicts. Why should anyone trust you to be tough on crime?
     틸먼: 휠런 판사님, 2017년 이후 뉴욕시 살인 유죄 판결 두 건을 무효로 하는 데 찬성하셨습니다. 가족들은 그 평결을 몇 년이나 기다렸어요. 판사님이 범죄에 엄격할 거라고 누가 믿겠습니까?
 
 060. WHELAN: Senator, in both of those cases the only evidence was a stranger who saw someone for a few seconds at night and was later shown a single photograph. That's not tough, that's a coin toss.
@@ -209,8 +209,8 @@
 065. DAN: Thank you, Madam Chair, and I'll put it on the record first so nobody has to dig. In 2013 I argued an appeal in front of Justice Whelan in People versus Ward, and I lost five to nothing.
     댄: 감사합니다, 위원장님. 아무도 파헤칠 필요 없게 먼저 공식 기록에 남기겠습니다. 2013년 저는 휠런 판사님 앞에서 피플 대 워드 사건 항소를 변론했고, 5 대 0으로 졌습니다.
 
-066. DAN: My client spent fourteen more years in prison until DNA exonerated him in 2027. He's sitting in the second row in a suit, and he asked me to ask one question, so I'm going to ask it.
-    댄: 제 의뢰인은 2027년 DNA로 무죄가 밝혀질 때까지 14년을 더 감옥에 있었습니다. 지금 정장 차림으로 둘째 줄에 앉아 있습니다. 그가 질문 하나를 부탁했고, 저는 그걸 묻겠습니다.
+066. DAN: My client spent fourteen more years in prison until DNA exonerated him in 2027. He's sitting in the second row in a suit, and he asked me to ask one question. I'm going to ask it now.
+    댄: 제 의뢰인은 2027년 DNA로 무죄가 밝혀질 때까지 14년을 더 감옥에 있었습니다. 지금 정장 차림으로 둘째 줄에 앉아 있습니다. 그가 질문 하나를 부탁했고, 이제 그걸 묻겠습니다.
 
 067. DAN: Justice Whelan, you wrote the decision in People versus Ward.
     댄: 휠런 판사님, 피플 대 워드 사건 판결문을 쓰셨습니다.
@@ -222,7 +222,7 @@
     댄: 그리고 두 쪽짜리였죠.
 
 070. WHELAN: Two pages.
-    휠런: 두 장.
+    휠런: 두 쪽입니다.
 
 071. DAN: Did you get it right?
     댄: 제대로 판단하셨습니까?
@@ -236,19 +236,19 @@
 074. WHELAN: On the record before us, the law was applied correctly. The identification was challenged, and there was no evidence in the file that the detective had said anything to the witness.
     휠런: 우리 앞에 놓인 기록상으로는 법이 올바르게 적용됐습니다. 식별에 이의가 제기됐고, 형사가 증인에게 무슨 말을 했다는 증거는 파일에 없었습니다.
 
-075. WHELAN: And Mr. Ward was innocent, so both of those things are true. I've thought about that case more than any other in thirty-one years.
+075. WHELAN: And Mr. Ward was innocent. Both of those things are true. I've thought about that case more than any other in thirty-one years.
     휠런: 그리고 워드 씨는 무고했습니다. 둘 다 사실입니다. 31년 동안 그 어떤 사건보다 그 사건을 많이 생각했습니다.
 
 076. DAN: Why that one in particular?
     댄: 왜 하필 그 사건이에요?
 
-077. WHELAN: Because I asked the young lawyer the right question when I asked what evidence he had. He didn't have any, and I stopped there, but I should have asked the next question.
+077. WHELAN: Because I asked the young lawyer the right question, which was what evidence he had. He didn't have any, and I stopped there. I should have asked the next question.
     휠런: 그 젊은 변호사에게 옳은 질문을 했기 때문입니다. 무슨 증거가 있냐고요. 그는 없었고, 저는 거기서 멈췄습니다. 다음 질문을 했어야 했는데요.
 
 078. DAN: What was the next question?
     댄: 다음 질문이 뭐였어요?
 
-079. WHELAN: It was why there wasn't an identification report in the file, because every case has one and that one didn't. I noticed it and wrote it in the margin of my copy, but I didn't ask.
+079. WHELAN: It was why there was no identification report in the file. Every case has one, and that one didn't. I noticed it and wrote it in the margin of my copy, but I didn't ask.
     휠런: 왜 파일에 식별 보고서가 없느냐는 거였습니다. 모든 사건에 있는데 그 사건엔 없었거든요. 저는 그걸 알아채고 제 사본 여백에 적었습니다. 그런데 묻지 않았습니다.
 
 080. DAN: Neither did I, Justice. I didn't read it because it wasn't there, and I didn't ask why it wasn't there. My note says, "Not yet. No time," and that's on me.
@@ -260,7 +260,7 @@
 082. ANTONELLI: Senator, you have two minutes remaining.
     안토넬리: 의원님, 2분 남았습니다.
 
-083. DAN: Justice Whelan, Senator Tillman asked about 2017, so tell us what happened that year.
+083. DAN: Justice Whelan, Senator Tillman asked about 2017. Please tell us what happened that year.
     댄: 휠런 판사님, 틸먼 의원님이 2017년에 대해 물었습니다. 그해에 무슨 일이 있었는지 말씀해 주십시오.
 
 084. WHELAN: I went to a conference on eyewitness memory, where a psychologist showed two hundred judges a video and asked us to pick the man from a lineup. Most of us picked the wrong man, and so did I.
@@ -275,8 +275,8 @@
 087. TILLMAN: Madam Chair, this is highly unusual for a confirmation hearing.
     틸먼: 위원장님, 이건 인준 청문회로선 매우 이례적입니다.
 
-088. ANTONELLI: It is, Senator Tillman, but the nominee may answer or not, because it's her choice.
-    안토넬리: 그렇습니다, 틸먼 의원님. 하지만 지명자가 답할지 말지는 본인 선택입니다.
+088. ANTONELLI: It is, Senator Tillman, but whether to answer is the nominee's choice.
+    안토넬리: 그렇습니다, 틸먼 의원님. 하지만 답할지 말지는 지명자의 선택입니다.
 
 089. WHELAN: Mr. Ward, I spelled your middle name wrong with two r's. I noticed in 2027 when I read about your release, and I wrote you a letter that I never sent.
     휠런: 워드 씨, 제가 당신 가운데 이름을 r 두 개로 잘못 썼습니다. 2027년에 석방 기사를 읽고 알았습니다. 편지를 썼지만 보내지 못했습니다.
@@ -284,7 +284,7 @@
 090. WHELAN: I thought a letter from me was the last thing you'd want, but maybe I was wrong about that too. I'm sorry for the r, and for the next question.
     휠런: 제 편지는 당신이 제일 원치 않을 거라 생각했습니다. 어쩌면 그것도 틀렸겠죠. 미안합니다. r에 대해서도, 그리고 다음 질문에 대해서도요.
 
-091. AUDIENCE: He wrote him a letter and never sent it? After all those years?
+091. AUDIENCE: She wrote him a letter and never sent it? After all those years?
     청중: 편지를 써 놓고 안 보냈다고? 그 오랜 세월 동안?
 
 092. DAN: I yield back the rest of my time, Madam Chair.
@@ -293,11 +293,11 @@
 093. ANTONELLI: Thank you, Senator, and the committee will take a short recess.
     안토넬리: 감사합니다, 의원님. 위원회는 잠시 정회하겠습니다.
 
-094. AISHA: You took four minutes and fifty seconds, so you had ten seconds left and didn't use them. I've never seen you not use ten seconds.
-    아이샤: 4분 50초 쓰셨어요. 10초 남았는데 안 쓰셨고요. 의원님이 10초를 안 쓰시는 건 처음 봐요.
+094. AISHA: You took four minutes and fifty seconds and left ten seconds on the clock. I've never seen you not use ten seconds.
+    아이샤: 4분 50초 쓰셨어요. 10초를 남기셨고요. 의원님이 10초를 안 쓰시는 건 처음 봐요.
 
-095. JUNE: The clip is already everywhere, with "Did you get it right?" in four words and then her answer. Nobody's cutting her answer, because it's too good to cut.
-    준: 영상이 벌써 쫙 퍼졌어요. "옳게 판단하셨습니까?" 네 단어, 그리고 그 판사 대답이요. 아무도 대답을 안 잘라요. 자르기엔 너무 좋거든요.
+095. JUNE: The clip is already everywhere: "Did you get it right?" in five words, and then her answer. Nobody's cutting her answer. It's too good to cut.
+    준: 영상이 벌써 쫙 퍼졌어요. "제대로 판단하셨습니까?" 다섯 단어, 그리고 그 판사 대답이요. 아무도 대답을 안 잘라요. 자르기엔 너무 좋거든요.
 
 096. FRANK: I couldn't find the 2017 conference because she never talked about it. People change their minds for a reason, like I told you.
     프랭크: 2017년 학회를 못 찾은 건 그 판사가 한 번도 얘기 안 해서였어. 사람은 이유가 있어서 마음을 바꾼다고 했잖아.
@@ -311,13 +311,13 @@
 099. ELI: I decided on the train at 125th Street. Lorraine bought me coffee that was worse than Gus's, which I didn't think was possible.
     일라이: 기차에서 125번가쯤에서 정했어요. 로레인이 커피를 사 줬는데 거스네 커피보다 맛없었어요. 그게 가능한 줄 몰랐어요.
 
-100. LORRAINE: It was train coffee, so it's not supposed to be good. It's supposed to be hot.
+100. LORRAINE: It's train coffee. It's not supposed to be good; it's supposed to be hot.
     로레인: 기차 커피잖아. 맛있으라고 있는 게 아니야. 뜨거우라고 있는 거지.
 
 101. WHELAN: Mr. Ward, I'm sorry to interrupt, but my clerk told me you were out here. I don't know if this is allowed.
     휠런: 워드 씨, 방해해서 미안합니다. 서기가 여기 계신다고 해서요. 이래도 되는지 모르겠네요.
 
-102. BEN: It's allowed, Justice, because it's a hallway, and there's no rule about hallways. I checked.
+102. BEN: It's allowed, Justice. This is a hallway, and there's no rule about hallways. I checked.
     벤: 괜찮습니다, 판사님. 여긴 복도고, 복도에 관한 규칙은 없어요. 제가 확인했어요.
 
 103. ELI: Justice Whelan.
@@ -329,13 +329,13 @@
 105. ELI: Did you spell it right this time on the envelope?
     일라이: 이번엔 봉투에 제대로 쓰셨어요?
 
-106. WHELAN: I used one r, and I checked it four times, once in 2027 and again this morning.
-    휠런: r 하나로요. 네 번 확인했어요. 2027년에, 그리고 오늘 아침에 다시.
+106. WHELAN: I used one r, and I checked it four times, twice in 2027 and twice this morning.
+    휠런: r 하나로요. 네 번 확인했어요. 2027년에 두 번, 오늘 아침에 두 번.
 
-107. ELI: Then I'll take it and read it on the train. Eli decides about Eli, so I'll decide about the r after that.
+107. ELI: Then I'll take it and read it on the train. Eli decides about Eli, and I'll decide about the r after that.
     일라이: 그럼 받을게요. 기차에서 읽을게요. 일라이 일은 일라이가 정해요. r은 그다음에 정할게요.
 
-108. WHELAN: That's fair, Mr. Ward, and it's more than fair.
+108. WHELAN: That's fair, Mr. Ward. It's more than fair.
     휠런: 공정하네요, 워드 씨. 공정한 것 이상이에요.
 
 109. ELI: Can I ask you something that isn't a hearing question? It's a law student question.
@@ -377,7 +377,7 @@
 121. DAN: She made it unusual, Madam Chair, and I just asked the question out loud.
     댄: 이례적으로 만든 건 그분이에요, 위원장님. 전 그냥 소리 내서 질문했을 뿐이고요.
 
-122. ANTONELLI: That's what lawyers always say. The committee votes on the seventeenth, so how will you vote?
+122. ANTONELLI: That's what lawyers always say. The committee votes on the seventeenth. How will you vote?
     안토넬리: 변호사들은 늘 그렇게 말하죠. 위원회 표결은 17일이에요. 어떻게 투표할 거예요?
 
 123. DAN: I'll vote yes, because she asked herself the next question in 2017. Most people never do, and that included me for a long time.
@@ -398,8 +398,8 @@
 128. DAN: So he had serious concerns and cast a yes vote.
     댄: 심각한 우려를 표하고 찬성표를 던졌다는 거네요.
 
-129. AISHA: It's the most common vote in the Senate, and Ben says it has a name. He wouldn't tell me what it is, because he said it's rude.
-    아이샤: 상원에서 제일 흔한 표예요. 벤 말로는 그걸 부르는 이름이 있대요. 무례한 말이라고 안 알려 주더라고요.
+129. AISHA: It's the most common vote in the Senate, and Ben says it has a name. He wouldn't tell me what it is. He says it's rude.
+    아이샤: 상원에서 제일 흔한 표예요. 벤 말로는 그걸 부르는 이름이 있대요. 근데 안 알려 주더라고요. 무례한 말이래요.
 
 130. JUNE: Dan, your phone's ringing at eight-fifteen on your personal number, and it's a Glens Falls area code.
     준: 댄, 여덟 시 15분에 개인 번호로 전화 왔어요. 글렌스폴스 지역 번호예요.
@@ -407,22 +407,22 @@
 131. DAN: It must be the Governor.
     댄: 주지사님이겠네요.
 
-132. HARTLEY: Senator, it's the first day of spring, and I said I'd call every spring. I'm a man of my word, and my wife reminded me twice, so where is Bernadette's bill?
-    하틀리: 상원의원, 봄의 첫날이오. 매년 봄에 전화한다고 했지. 난 약속 지키는 사람이고, 아내가 두 번이나 상기시켜 줬소. 버나뎃 법안은 어디 있소?
+132. HARTLEY: Senator, it's the first day of spring, and I said I'd call every spring. I'm a man of my word, and my wife reminded me twice. Now, where is Bernadette's bill?
+    하틀리: 상원의원, 봄의 첫날이오. 매년 봄에 전화한다고 했지. 난 약속 지키는 사람이고, 아내가 두 번이나 상기시켜 줬소. 자, 버나뎃 법안은 어디 있소?
 
 133. DAN: Maxine Odom reintroduced it in the House in January, and it passed her committee again. In the Senate it needs a lead sponsor on the health committee, but I'm not on that committee.
     댄: 맥신 오덤이 1월에 하원에서 다시 발의했고, 그 위원회를 또 통과했어요. 상원에선 보건위원회에 대표 발의자가 필요한데, 전 그 위원회가 아니에요.
 
-134. HARTLEY: So find somebody who is. That's not an answer, Senator, that's a map, because I asked where the bill is and you told me where it isn't.
-    하틀리: 그럼 그 위원회 사람을 찾으시오. 그건 대답이 아니라 지도요, 상원의원. 법안이 어디 있냐고 물었더니 어디 없는지를 말해 주는군.
+134. HARTLEY: So find somebody who is. That's not an answer, Senator. That's a map. I asked where the bill is, and you told me where it isn't.
+    하틀리: 그럼 그 위원회 사람을 찾으시오. 그건 대답이 아니오, 상원의원. 지도지. 법안이 어디 있냐고 물었더니 어디 없는지를 말해 주는군.
 
 135. DAN: You sound exactly like my daughter, Governor, and she usually wins.
     댄: 꼭 우리 딸처럼 말씀하시네요, 주지사님. 보통 걔가 이겨요.
 
-136. HARTLEY: Your daughter is right. I watched your hearing, and it was very good, so now ask yourself the next question: who on that health committee owes you something?
-    하틀리: 따님이 옳소. 청문회 봤소. 아주 좋았지. 그러니 이제 스스로 다음 질문을 하시오. 그 보건위원회에서 누가 당신한테 빚이 있소?
+136. HARTLEY: Your daughter is right. I watched your hearing, and it was very good. Now ask yourself the next question: who on that health committee owes you something?
+    하틀리: 따님이 옳소. 청문회 봤소. 아주 좋았지. 이제 스스로 다음 질문을 하시오. 그 보건위원회에서 누가 당신한테 빚이 있소?
 
-137. DAN: Nobody does, Governor, because I've been here eleven weeks, and nobody owes me anything yet.
+137. DAN: Nobody does, Governor. I've been here eleven weeks, and nobody owes me anything yet.
     댄: 아무도 없어요, 주지사님. 온 지 11주밖에 안 돼서 아직 누구도 저한테 빚진 게 없어요.
 
 138. HARTLEY: Then who owes Hank Pruitt something? Hank's from Montana, and in Montana people owe each other things from the first day.
@@ -431,19 +431,19 @@
 139. DAN: I'll ask Hank about it.
     댄: 행크한테 물어볼게요.
 
-140. HARTLEY: Ask him before, not after. I'll call again next spring, because I'm writing it on my calendar, the fishing calendar, which is the important one.
-    하틀리: 나중 말고 미리 물으시오. 내년 봄에 또 전화하겠소. 달력에 적어 둘 거요. 낚시 달력에. 그게 중요한 달력이거든.
+140. HARTLEY: Ask him before, not after. I'll call again next spring. I'm writing it on my calendar right now, the fishing calendar, which is the important one.
+    하틀리: 나중 말고 미리 물으시오. 내년 봄에 또 전화하겠소. 지금 달력에 적고 있소. 낚시 달력에. 그게 중요한 달력이거든.
 
 141. DAN: Governor, did you ever send the letter to Eli Ward?
     댄: 주지사님, 일라이 워드한테 편지는 보내셨어요?
 
-142. HARTLEY: I sent it in November on paper with a stamp, and he wrote back two lines in December. I'm not telling you what they said, because some things a man keeps. Goodbye, Senator.
+142. HARTLEY: I sent it in November, on paper with a stamp, and he wrote back two lines in December. I'm not telling you what they said. Some things a man keeps. Goodbye, Senator.
     하틀리: 11월에 종이에 우표 붙여서 보냈소. 12월에 두 줄짜리 답장이 왔지. 뭐라고 썼는지는 말 안 하겠소. 남자가 간직하는 것도 있는 법이오. 잘 있으시오, 상원의원.
 
 143. JUNE: Okay, so here's the next headline, and it's mine: my mom called my grandmother, and my grandmother answered.
     준: 자, 다음 헤드라인은 이거예요. 제 거예요. 엄마가 할머니한테 전화했는데 할머니가 받으셨어요.
 
-144. DAN: She answered? I thought she doesn't answer.
+144. DAN: She answered? I thought she didn't answer.
     댄: 받으셨다고요? 안 받으시는 줄 알았는데요.
 
 145. JUNE: She answered because my mom said "senator" in Korean, "Sangwon-uiwon," and she thinks senators can't be selling anything.
@@ -458,8 +458,8 @@
 148. AISHA: He's not skinny.
     아이샤: 안 마르셨는데요.
 
-149. JUNE: In Jeonju everybody is skinny, according to my grandmother, because nobody has ever eaten enough in Jeonju.
-    준: 할머니 말로는 전주에선 다들 말랐대요. 전주에선 아무도 충분히 먹어 본 적이 없다고요.
+149. JUNE: In Jeonju everybody is skinny, according to my grandmother. Nobody there has ever eaten enough.
+    준: 할머니 말로는 전주에선 다들 말랐대요. 거기선 아무도 충분히 먹어 본 적이 없대요.
 
 150. DAN: Let me say it plain. I sent back a blue piece of paper and asked one question, and a judge apologized for one letter. In three weeks, a woman in Jeonju is going to feed me twice.
     댄: 쉽게 말할게요. 파란 종이를 돌려보냈고, 질문 하나를 했고, 판사 한 명이 편지 한 통에 대해 사과했어요. 그리고 3주 뒤엔 전주의 한 할머니가 저를 두 번 먹이실 거예요.
@@ -482,6 +482,7 @@
 - **That's on me.** — 그건 내 책임이다 / (080)
 - **serious concerns and a yes vote** — 심각한 우려를 표하며 찬성표 / (127~128)
 - **That's not an answer. That's a map.** — 그건 대답이 아니라 지도다 / (134)
+- **affirm** — (상급심이) 원심을 확정하다 / (041)
 
 ## 다음 화 예고 (낭독하지 않음)
 
