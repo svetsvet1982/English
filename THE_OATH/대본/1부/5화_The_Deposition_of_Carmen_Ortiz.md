@@ -14,7 +14,7 @@
 
 ## 대본
 
-001. AISHA: The videographer is setting up. The court reporter's name is Linda, and she's asked everyone to please speak one at a time, because she's done this for twenty-two years and she's tired of people talking over each other.
+001. AISHA: The videographer is setting up. The court reporter's name is Linda. She's done this for twenty-two years, she's tired of people talking over each other, and she's asked everyone to please speak one at a time.
     아이샤: 촬영 기사가 준비 중이에요. 속기사 이름은 린다고요. 22년째 이 일 하는데 사람들이 서로 말 끊는 거에 지쳤다고, 한 번에 한 명씩만 말해 달래요.
 
 002. DAN: Linda and I agree on that. Is the witness here?
@@ -35,8 +35,8 @@
 007. AISHA: That's cold.
     아이샤: 차갑네요.
 
-008. DAN: It's not cold, it's Tuesday. Okay, here's a quick lesson, because you'll be taking depositions yourself next year, so what's the first rule?
-    댄: 냉정한 게 아니라 화요일인 거야. 자, 짧게 수업하자. 내년엔 너도 직접 증언 녹취를 할 테니까. 첫 번째 규칙이 뭐지?
+008. DAN: It's not cold, it's Tuesday. Okay, here's a quick lesson, since you'll be taking depositions yourself next year. What's the first rule?
+    댄: 냉정한 게 아니라 그냥 화요일인 거야. 자, 짧게 수업하자. 내년엔 너도 직접 증언 녹취를 할 테니까. 첫 번째 규칙이 뭐지?
 
 009. AISHA: Prepare.
     아이샤: 준비하라.
@@ -59,8 +59,8 @@
 015. AISHA: And what do you do if she starts crying on camera?
     아이샤: 카메라 앞에서 우시기 시작하면요?
 
-016. DAN: Then I stop, offer her a break, and I'm very kind on camera, and then I ask the next question, kindly.
-    댄: 그럼 멈추고, 쉬는 시간을 권하고, 카메라 앞에서 아주 친절하게 굴지. 그리고 다음 질문을 해. 친절하게.
+016. DAN: Then I stop and offer her a break. I'm very kind on camera, and then I ask the next question, kindly.
+    댄: 그럼 멈추고 쉬는 시간을 권하지. 카메라 앞에서 아주 친절하게. 그리고 다음 질문을 해. 친절하게.
 
 017. AISHA: Did you hear back from Kessler about the Thrift memo?
     아이샤: 케슬러한테 스리프트 메모 답 들으셨어요?
@@ -68,7 +68,7 @@
 018. DAN: I called him Friday. He says it's legal advice he gave the company, so it's privileged, and his team is still reviewing it. He'll "walk me through it" in a couple of weeks.
     댄: 금요일에 전화했어. 자기가 회사에 준 법률 자문이라 특권 대상이고, 자기 팀이 아직 검토 중이래. 2주쯤 뒤에 "하나씩 설명해 주겠대."
 
-019. AISHA: You're lead counsel, so you're allowed to see it, aren't you?
+019. AISHA: You're lead counsel. You're allowed to see it, aren't you?
     아이샤: 수석 변호인이시잖아요. 보실 권한 있으시죠?
 
 020. DAN: I am, and I will. But not this morning. This morning is about one witness. Focus is a muscle, Aisha.
@@ -77,22 +77,22 @@
 021. RAJ: We're ready when you are, Counsel. Camera's on the witness chair, and I've got a wide shot of the table.
     라즈: 준비되시면 시작하겠습니다. 카메라는 증인석에 맞췄고, 테이블 전체 화면도 잡아 뒀습니다.
 
-022. DAN: Thank you, Raj, and Aisha, please bring them in.
-    댄: 고마워요, 라지. 아이샤, 모시고 와.
+022. DAN: Thank you, Raj. Aisha, please bring them in.
+    댄: 고마워요, 라즈. 아이샤, 모시고 와.
 
-023. RUTH: I see you wore a better suit today, Mr. Reardon, a navy one that your mother would approve of.
-    루스: 오늘은 더 나은 정장 입었네요, 레이든 변호사. 남색이라, 어머니가 좋아하시겠어.
+023. RUTH: I see you wore a better suit today, Mr. Reardon, a navy one your mother would approve of.
+    루스: 오늘은 더 나은 정장 입었네, 레이든 변호사. 남색이라니, 어머님이 좋아하시겠어.
 
-024. DAN: My mother would say it's too expensive. Good morning, Ms. Abernathy, and good morning, Mrs. Ortiz, and thank you for coming.
+024. DAN: My mother would say it's too expensive. Good morning, Ms. Abernathy. Good morning, Mrs. Ortiz, and thank you for coming.
     댄: 저희 어머니는 너무 비싸다고 하실 거예요. 안녕하세요, 애버내시 변호사님. 안녕하세요, 오르티스 부인. 와 주셔서 감사합니다.
 
-025. CARMEN: Good morning, sir, and thank you for the water.
-    카르멘: 안녕하세요. 물 주셔서 고마워요.
+025. CARMEN: Good morning, sir. This is a very big room for so few people.
+    카르멘: 안녕하세요. 사람도 몇 없는데 방이 아주 크네요.
 
 026. DAN: Can I get you anything before we start, like water or coffee?
     댄: 시작하기 전에 뭐 좀 드릴까요? 물이나 커피요?
 
-027. CARMEN: Water, please, only water, because coffee makes my hands shake.
+027. CARMEN: Water, please, only water. Coffee makes my hands shake.
     카르멘: 물 주세요. 물만요. 커피 마시면 손이 떨려서요.
 
 028. LINDA: Mrs. Ortiz, please raise your right hand. Do you swear or affirm that the testimony you're about to give will be the truth, the whole truth, and nothing but the truth?
@@ -116,11 +116,11 @@
 034. CARMEN: Yes, I understand that I have to answer with words.
     카르멘: 네, 알겠어요. 말로 대답해야 하는 거죠.
 
-035. DAN: Thank you, Mrs. Ortiz, so where do you live?
-    댄: 감사합니다, 오르티스 부인. 어디 사세요?
+035. DAN: Thank you, Mrs. Ortiz. Can you tell us where you live?
+    댄: 감사합니다, 오르티스 부인. 어디 사시는지 말씀해 주시겠어요?
 
-036. CARMEN: I live in the Bronx, in Highbridge, in the same apartment for nineteen years.
-    카르멘: 브롱크스요. 하이브리지. 같은 아파트에서 19년째요.
+036. CARMEN: I live in the Bronx, in Highbridge. I've been in the same apartment for nineteen years.
+    카르멘: 브롱크스요. 하이브리지. 같은 아파트에서 19년째 살아요.
 
 037. DAN: And what do you do for work these days?
     댄: 요즘 무슨 일을 하세요?
@@ -173,7 +173,7 @@
 053. DAN: You can answer the question, Mrs. Ortiz, even with the objection.
     댄: 대답하셔도 됩니다, 오르티스 부인. 이의가 있어도요.
 
-054. CARMEN: I don't understand, because she said objection, so do I answer or not?
+054. CARMEN: I don't understand. She said objection, so do I answer or not?
     카르멘: 모르겠어요. 이의라고 했잖아요. 대답해요, 말아요?
 
 055. RUTH: Carmen, in a deposition, I can object to the way a question is asked, so the judge can look at it later. But there's no judge here, so you still answer. Unless I tell you not to.
@@ -191,7 +191,7 @@
 059. DAN: So it's fair to say that, before he was ever detained, Mateo's asthma was serious, and he didn't always take care of it the way his doctors wanted.
     댄: 그러니까 구금되기 전부터 마테오의 천식은 심각했고, 의사들이 원하는 방식으로 늘 관리하지는 않았다고 말씀드려도 되겠죠.
 
-060. RUTH: Objection to form, Counsel, because that's a compound question with two parts.
+060. RUTH: Objection to form, Counsel. That's a compound question with two parts.
     루스: 질문 형식에 이의 있습니다, 변호사님. 두 가지를 한 번에 묻는 복합 질문이에요.
 
 061. DAN: I'll break it up. Before he was detained, was Mateo's asthma serious?
@@ -206,7 +206,7 @@
 064. CARMEN: No, not always, but he was like every boy his age.
     카르멘: 아니요, 늘은 아니었어요. 그 나이 애들이 다 그렇듯이요.
 
-065. DAN: I'd like to move to the night of March ninth, 2025, Mrs. Ortiz, so can you tell us where you were that night?
+065. DAN: I'd like to move to the night of March ninth, 2025, Mrs. Ortiz. Can you tell us where you were that night?
     댄: 2025년 3월 9일 밤으로 넘어가겠습니다, 오르티스 부인. 그날 밤 어디 계셨는지 말씀해 주시겠어요?
 
 066. CARMEN: I was at work on Fifty-Second Street, on the fourteenth floor, and I was vacuuming.
@@ -215,7 +215,7 @@
 067. DAN: So you weren't at the Ridgefield facility that night.
     댄: 그러니까 그날 밤 리지필드 시설에는 안 계셨네요.
 
-068. CARMEN: No, because they don't let mothers in at night.
+068. CARMEN: No. They don't let mothers in at night.
     카르멘: 네. 밤에는 엄마들을 못 들어가게 해요.
 
 069. DAN: I understand. So you didn't see what happened to Mateo that night.
@@ -239,7 +239,7 @@
 075. DAN: Everything you know about that night, you learned later, from other people. Is that right?
     댄: 그날 밤에 대해 아시는 건 전부 나중에 다른 사람들한테 들으신 거죠. 맞나요?
 
-076. CARMEN: From a man who was in the next bed, who called me, and from the paper they gave me.
+076. CARMEN: From the man in the next bed, who called me, and from the paper they gave me.
     카르멘: 옆 침대에 있던 남자요. 그 사람이 전화했어요. 그리고 그 사람들이 준 서류요.
 
 077. DAN: What's the name of the man in the next bed?
@@ -269,7 +269,7 @@
 085. DAN: Did you ever call the facility and ask to speak with a nurse or a doctor about him?
     댄: 시설에 전화해서 아드님 일로 간호사나 의사와 통화하게 해 달라고 하신 적은요?
 
-086. CARMEN: I called, but they said they can't talk about the medical things because of privacy.
+086. CARMEN: I called, but they said they can't talk about the medical things for privacy reasons.
     카르멘: 전화했어요. 근데 의료 문제는 얘기 못 한대요. 사생활 때문이라고요.
 
 087. DAN: So the answer is that you didn't file anything in writing.
@@ -281,7 +281,7 @@
 089. DAN: Thank you, Mrs. Ortiz, that's very helpful, and that's the third brick.
     댄: 감사합니다, 오르티스 부인. 아주 도움이 됐어요. 그게 세 번째 벽돌이고요.
 
-090. RUTH: The third what, Counsel, did I just hear you say brick?
+090. RUTH: The third what, Counsel? Did I just hear you say brick?
     루스: 세 번째 뭐라고요, 변호사님? 방금 벽돌이라고 했어요?
 
 091. DAN: Sorry, I meant the third topic. Let's take a ten-minute break and go off the record.
@@ -305,7 +305,7 @@
 097. AISHA: Because the patient was awake the whole time. Are you done?
     아이샤: 환자가 내내 깨어 있었으니까요. 다 끝나셨어요?
 
-098. DAN: Almost, because I need fifteen more minutes on damages, things like how much he earned fixing phones, and then we're done.
+098. DAN: Almost. I need fifteen more minutes on damages, things like how much he earned fixing phones, and then we're done.
     댄: 거의. 손해배상 관련해서 15분만 더. 휴대폰 고쳐서 얼마 벌었는지 같은 거. 그러고 끝이야.
 
 099. RAJ: We're back on the record at eleven-fifty-three, and the witness is still under oath.
@@ -314,7 +314,7 @@
 100. DAN: Mrs. Ortiz, I just have a few more questions. Mateo repaired phones, is that right?
     댄: 오르티스 부인, 몇 가지만 더 여쭙겠습니다. 마테오가 휴대폰을 수리했죠, 맞나요?
 
-101. CARMEN: At a store on Fordham Road. He could fix anything with a screen. He fixed the screen in my phone four times, because I drop it.
+101. CARMEN: At a store on Fordham Road. He could fix anything with a screen. He fixed the screen on my phone four times, since I keep dropping it.
     카르멘: 포덤 로드에 있는 가게에서요. 화면 달린 건 뭐든 고쳤어요. 제가 자꾸 떨어뜨려서 제 휴대폰 화면도 네 번이나 고쳐 줬어요.
 
 102. DAN: Did he earn a regular salary at that store?
@@ -335,10 +335,10 @@
 107. AISHA: Dan.
     아이샤: 댄.
 
-108. RUTH: Go ahead, Carmen, because you can answer that if you want to.
+108. RUTH: Go ahead, Carmen. You can answer that if you want to.
     루스: 괜찮아요, 카르멘. 원하면 대답해도 돼요.
 
-109. CARMEN: It was March ninth, the same night, when he called at nine-forty from the phone on the wall in his unit, because they let them call until ten.
+109. CARMEN: It was March ninth, the same night. He called at nine-forty from the phone on the wall in his unit. They let them call until ten.
     카르멘: 3월 9일이요. 바로 그날 밤. 9시 40분에 전화했어요. 수용동 벽에 있는 전화로요. 열 시까지 통화하게 해 주거든요.
 
 110. DAN: What did he say?
@@ -362,7 +362,7 @@
 116. RUTH: Do you need a minute, Carmen?
     루스: 잠깐 쉴까요, 카르멘?
 
-117. CARMEN: No, I don't need a minute, because I've had eighteen months of minutes.
+117. CARMEN: No, I don't need a minute. I've had eighteen months of minutes.
     카르멘: 아니요, 잠깐은 필요 없어요. 18개월 동안 잠깐을 보냈으니까요.
 
 118. DAN: Thank you for your time, Mrs. Ortiz, and I have no further questions.
@@ -374,14 +374,14 @@
 120. RAJ: This concludes the deposition, and we're off the record at twelve-oh-nine p.m.
     라즈: 증언 녹취를 마칩니다. 오후 12시 9분, 기록 중단합니다.
 
-121. RUTH: Walk me to the elevator, Mr. Reardon. Carmen is with your associate. She asked Ms. Bellamy where the ladies' room is, and I think Ms. Bellamy needs to walk her there.
-    루스: 엘리베이터까지 같이 가 줘, 레이든 변호사. 카르멘은 그쪽 어소시에이트랑 있어. 벨라미 변호사한테 화장실이 어디냐고 물었는데, 벨라미 변호사가 데려다줘야 할 것 같더라.
+121. RUTH: Walk me to the elevator, Mr. Reardon. Carmen asked Ms. Bellamy where the ladies' room is, and Ms. Bellamy is walking her there.
+    루스: 엘리베이터까지 같이 가 줘, 레이든 변호사. 카르멘이 벨러미 변호사한테 화장실이 어디냐고 물어서, 벨러미 변호사가 데려다주는 중이야.
 
 122. DAN: Of course.
     댄: 물론이죠.
 
 123. RUTH: You broke your own rule in there, you know.
-    루스: 당신, 저 안에서 자기 규칙 깼어요.
+    루스: 저 안에서 자기 규칙 깼더라.
 
 124. DAN: Which rule?
     댄: 무슨 규칙이요?
@@ -405,25 +405,25 @@
     댄: 네. 계획 안 했어요.
 
 131. RUTH: Then why did you ask her about the last call?
-    루스: 그럼 마지막 통화는 왜 물어봤어요?
+    루스: 그럼 마지막 통화는 왜 물어봤어?
 
 132. DAN: I don't know. She said "a joke on every envelope," and I wanted to know what the last joke was. That's not a legal reason.
     댄: 모르겠어요. "봉투마다 농담 하나"라고 하셨잖아요. 마지막 농담이 뭐였는지 알고 싶었어요. 법적인 이유는 아니죠.
 
-133. RUTH: No, it's a human one, and you should be careful with those in this building, because they don't bill well.
-    루스: 아니지. 인간적인 이유지. 이 건물에선 그런 거 조심해요. 청구가 잘 안 되니까.
+133. RUTH: No, it's a human one. Be careful with those in this building. They don't bill well.
+    루스: 아니지. 인간적인 이유지. 이 건물에선 그런 거 조심해. 청구가 잘 안 되니까.
 
 134. DAN: For what it's worth, Ms. Abernathy, you're very good. You let me take the bricks, and you kept the one that mattered.
     댄: 참고로, 애버내시 변호사님, 정말 잘하세요. 저한테 벽돌은 가져가게 두고, 중요한 하나는 지키셨네요.
 
-135. RUTH: Is that what you call them, bricks? Listen to me, Dan, and can I call you Dan?
-    루스: 그걸 벽돌이라고 불러요? 내 말 들어요, 댄. 댄이라고 불러도 되죠?
+135. RUTH: Is that what you call them, bricks? Listen to me, Dan—can I call you Dan?
+    루스: 그걸 벽돌이라고 불러? 내 말 들어, 댄. 댄이라고 불러도 되지?
 
 136. DAN: Please.
     댄: 그러세요.
 
-137. RUTH: I watched you for two hours, and you're good at this, very, very good at this, and that's what scares me.
-    루스: 두 시간 동안 지켜봤어. 당신 이거 잘해. 아주, 아주 잘해. 그게 날 무섭게 해.
+137. RUTH: I watched you for two hours. You're good at this, very, very good at this, and that's what scares me.
+    루스: 두 시간 동안 지켜봤어. 너 이거 잘해. 아주, 아주 잘해. 그게 무서운 거야.
 
 138. DAN: Why would that scare you? I'm the other side. You're supposed to be scared of me.
     댄: 그게 왜 무서우세요? 전 상대편이잖아요. 절 무서워하시는 게 당연하죠.
@@ -431,10 +431,10 @@
 139. RUTH: I'm not scared of you. I'm scared for you. People who are this good at something stop asking whether they should be doing it. Your elevator's here.
     루스: 네가 무서운 게 아니야. 네가 걱정되는 거지. 뭔가를 이만큼 잘하는 사람들은 그걸 해야 하는지 묻는 걸 멈추거든. 엘리베이터 왔다.
 
-140. DAN: It's your elevator, Ms. Abernathy, because you're the one going down.
+140. DAN: It's your elevator, Ms. Abernathy. You're the one going down.
     댄: 애버내시 변호사님 엘리베이터죠. 내려가시는 분이니까요.
 
-141. RUTH: It's the same elevator, Dan, and it goes up and down, because that's the only thing it knows how to do.
+141. RUTH: It's the same elevator, Dan. It goes up and down, and that's the only thing it knows how to do.
     루스: 같은 엘리베이터야, 댄. 올라갔다 내려갔다 하지. 그게 할 줄 아는 전부야.
 
 142. AISHA: Raj sent the video file. Do you want to watch the last part again?
@@ -458,7 +458,7 @@
 148. AISHA: She never told you the last joke.
     아이샤: 마지막 농담은 안 알려 주셨잖아요.
 
-149. DAN: No, she didn't. Is that my phone? It's Kevin, and he says, "Thursday, Mets, don't you dare cancel."
+149. DAN: No, she didn't. Is that my phone? It's Kevin. He says, "Thursday, Mets, don't you dare cancel."
     댄: 응, 안 했어. 내 폰인가? 케빈이네. "목요일. 메츠. 취소하기만 해 봐."
 
 150. DAN: Tell Kessler I'll call him tomorrow. Tonight I'm going to go home and not be good at anything.
@@ -479,7 +479,7 @@
 - **Let the record reflect…** — ~을 기록에 남겨 주십시오 / (081, 082)
 - **It's fair to say that…** — ~라고 말해도 되겠죠 / (059)
 - **redirect** — 재주신문(자기 측 증인에게 다시 묻는 것) / (128)
-- **damages** — 손해배상(액) / "Fifteen more minutes on damages." (098)
+- **damages** — 손해배상(액) / "I need fifteen more minutes on damages." (098)
 - **play dumb** — 모르는 척하다 / (125)
 - **I'm not scared of you. I'm scared for you.** — 네가 무서운 게 아니라 네가 걱정되는 거야 / (139)
 
