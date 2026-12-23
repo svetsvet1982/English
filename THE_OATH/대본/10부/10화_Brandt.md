@@ -7,14 +7,14 @@
 > - 배경: 애스토리아 빵집 본부, 상대 연구(2036년 9월 1일 월 노동절 오전 7시) → 피츠버그 노동절 행진 뒤 노조 회관 피크닉(같은 날 오후 2시) → 로어 맨해튼 9·11 추모식장 대기실(9월 11일 목 오전 7시 30분) → Athena Diner(같은 날 밤 9시). 늦여름에서 초가을로.
 > - 등장인물: Dan, Aisha, June, Marty, Dev Kapoor, Owen Gallagher, Lily Tran, Dale Mrozek(새 단역, 피츠버그 철강 노동자), Agent Dana Whitfield, Gov. Lucas Brandt, Sen. Hank Pruitt, Kevin, Gus, Elena, Ben(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the general election", "the opponent", "a convention bounce", "a battleground state", "270 to win", "a tie in the polls", "a truce", "the Debate Commission", "a coin toss", "Folks, let's keep it simple."
+> - 이번 화의 핵심 표현: "the general election", "bill by the hour", "a convention bounce", "a tie in the polls", "270 electoral votes", "battleground states", "a holding room", "the Debate Commission", "a coin toss", "Folks, let's keep it simple."
 > - 복선/연결: 9화 수락 연설 · 행크 프루잇(반대편 평생 친구) · 11화 토론 캠프(마티가 브랜트 역) · 12화 1차 토론 · 14부 브랜트와의 재대결
 
 ---
 
 ## 대본
 
-001. DEV: Okay, it's seven a.m. on Labor Day, so welcome to the general election, and meet the opponent.
+001. DEV: Okay, it's seven a.m. on Labor Day. Welcome to the general election, and meet the opponent.
     데브: 좋아요, 노동절 아침 일곱 시예요. 본선에 오신 걸 환영하고, 상대를 소개합니다.
 
 002. BRANDT: Folks, let's keep it simple. You work hard and you pay your bills, and that's it.
@@ -26,22 +26,22 @@
 004. DAN: He said "That's it," and then he talked for forty more minutes.
     댄: "그게 다예요"라고 해 놓고 40분을 더 했죠.
 
-005. OWEN: But nobody remembers the forty minutes, they remember the eleven seconds, which is what I've been trying to tell you since March.
+005. OWEN: But nobody remembers the forty minutes. They remember the eleven seconds, which is what I've been trying to tell you since March.
     오언: 근데 아무도 40분은 기억 못 하고 11초를 기억해요. 3월부터 제가 말하려던 게 그거예요.
 
-006. AISHA: Facts first. Governor Lucas Brandt is sixty-one and has served two terms in Ohio. Before that he ran the family business, Brandt Hardware, which has fourteen stores and four generations behind it.
-    아이샤: 사실 먼저. 루커스 브랜트 주지사는 61세고 오하이오에서 재선했어요. 그 전엔 매장 열네 곳에 4대째인 가업, 브랜트 하드웨어를 운영했어요.
+006. AISHA: Facts first. Governor Lucas Brandt is sixty-one and in his second term in Ohio. Before that he ran the family business, Brandt Hardware, which has fourteen stores and four generations behind it.
+    아이샤: 사실 먼저. 루커스 브랜트 주지사는 61세고 오하이오 재선 주지사예요. 그 전엔 매장 열네 곳에 4대째인 가업, 브랜트 하드웨어를 운영했어요.
 
 007. MARTY: A hardware store, kid, is the most dangerous résumé in America, because everybody trusts the guy who knows which screw you need.
     마티: 얘야, 철물점이 미국에서 제일 위험한 이력서야. 어떤 나사가 필요한지 아는 사람은 다들 믿거든.
 
-008. DAN: I know which screw I need, because I've been to a hardware store.
+008. DAN: I know which screw I need. I've been to a hardware store.
     댄: 나도 어떤 나사 필요한지 알아요. 철물점 가 봤거든요.
 
 009. MARTY: You know the history of the screw, and you'd tell them about the patent, but he just hands it to them.
     마티: 넌 나사의 역사를 알아서 특허 얘기부터 할 거야. 근데 그 사람은 그냥 건네줘.
 
-010. JUNE: Okay, so here's the headline: Brandt's ad from last night is thirty seconds long, so watch.
+010. JUNE: Okay, so here's the headline: Brandt's ad from last night is thirty seconds long. Watch.
     준: 자, 헤드라인은 이거예요. 어젯밤 나온 브랜트 광고인데 30초짜리예요. 보세요.
 
 011. BRANDT: Dan Reardon is a lawyer, and lawyers bill by the hour. Folks, you've been paying for Washington by the hour for a long time. I'm Lucas Brandt, and I approve this message.
@@ -71,10 +71,10 @@
 019. MARTY: A tie on Labor Day is the worst kind of tie, because it means everything matters for nine weeks.
     마티: 노동절에 동률은 최악의 동률이야. 9주 동안 모든 게 중요하다는 뜻이거든.
 
-020. DEV: But nobody wins a national poll, because you win states. You need two hundred seventy electoral votes, which is the magic number in November.
+020. DEV: But nobody wins a national poll. You win states, and you need two hundred seventy electoral votes, which is the magic number in November.
     데브: 근데 전국 여론조사로 이기는 사람은 없어요. 주를 이겨야 하죠. 선거인단 270표가 필요한데, 그게 11월의 매직 넘버예요.
 
-021. LILY: Please explain it like I'm Sam, because Sam hates explanations, and so do I.
+021. LILY: Please explain it like I'm Sam. Sam hates explanations, and so do I.
     릴리: 샘한테 하듯 설명해 줘요. 샘은 설명을 싫어하는데, 나도 그래요.
 
 022. DEV: Each state has electoral votes based on population, and if you win the state, you usually get all of them.
@@ -89,7 +89,7 @@
 025. DAN: So New York isn't on the list at all?
     댄: 그럼 뉴욕은 명단에 아예 없어요?
 
-026. MARTY: New York votes for you even if you die in October. Don't take that personally, because it's a compliment and a warning.
+026. MARTY: New York votes for you even if you die in October. Don't take that personally. It's a compliment and a warning.
     마티: 넌 10월에 죽어도 뉴욕은 널 찍어. 기분 나쁘게 듣지 마. 칭찬이자 경고니까.
 
 027. DEV: Pennsylvania is the big one with nineteen votes, and Arizona is Isabel's with eleven. If I had to bet today, it all comes down to those two.
@@ -104,16 +104,16 @@
 030. DAN: At the steelworkers' picnic? He's against everything they want.
     댄: 철강 노동자 피크닉에? 그 사람들이 원하는 건 다 반대하잖아요.
 
-031. MARTY: He went anyway, flipped burgers, and told them his grandfather sold them their first lawn mowers. Kid, he's not running on policy, he's running on being somebody's neighbor.
+031. MARTY: He went anyway, flipped burgers, and told them his grandfather sold them their first lawn mowers. Kid, he's not running on policy. He's running on being somebody's neighbor.
     마티: 그래도 가서 햄버거를 뒤집고, 자기 할아버지가 그 사람들 첫 잔디 깎는 기계를 팔았다고 했어. 얘야, 그 사람은 정책이 아니라 누군가의 이웃이라는 걸로 뛰는 거야.
 
 032. DALE: Senator, I'm Dale Mrozek from Local 1219, with thirty-one years in the mill. Before you say anything, I'm going to tell you something you won't like.
     데일: 상원의원, 1219지부 데일 므로젝이오. 제철소 31년이지. 무슨 말 하기 전에, 당신이 싫어할 말을 하나 하겠소.
 
-033. DAN: Go ahead, because I've always liked hearing the bad part first.
+033. DAN: Go ahead. I've always liked hearing the bad part first.
     댄: 말씀하세요. 전 늘 나쁜 부분을 먼저 듣는 게 좋았어요.
 
-034. DALE: Half the guys here vote Brandt, and it's not for his ideas, it's because he talks like my father.
+034. DALE: Half the guys here vote Brandt, and it's not for his ideas. It's because he talks like my father.
     데일: 여기 사람 절반이 브랜트 찍을 거요. 생각 때문이 아니라 우리 아버지처럼 말해서.
 
 035. DAN: And how did your father talk, Mr. Mrozek?
@@ -128,7 +128,7 @@
 038. DALE: Then why do you talk so long every time I see you?
     데일: 그럼 당신은 왜 볼 때마다 그렇게 길게 말하쇼?
 
-039. OWEN: Thank you, sir, thank you, because I've been asking him that since March.
+039. OWEN: Thank you, sir. I've been asking him that since March.
     오언: 감사합니다, 선생님. 3월부터 제가 묻던 거예요.
 
 040. DAN: Because I went to law school, Mr. Mrozek, where they pay you by the word, and it took me years to stop.
@@ -176,7 +176,7 @@
 054. DAN: It's shorter than yours, Marty.
     댄: 마티 것보다 짧아요.
 
-055. DALE: I'm not saying I'm voting for you, I'm saying I'll watch the debate. My father watched every debate and yelled at both of them.
+055. DALE: I'm not saying I'm voting for you. I'm saying I'll watch the debate. My father watched every debate and yelled at both of them.
     데일: 당신 찍겠다는 게 아니라 토론은 보겠다는 거요. 우리 아버지는 토론을 다 보면서 둘 다한테 소리 질렀소.
 
 056. DAN: So did mine, sometimes in Greek, when my mother was yelling too.
@@ -188,7 +188,7 @@
 058. DAN: She's from Astoria, which is mostly Greek, and she'd like you. She'd feed you and then argue with you about steel.
     댄: 대부분 그리스 동네인 애스토리아 출신이에요. 좋아하실 거예요. 밥 먹이고 철강 얘기로 싸우실 거예요.
 
-059. DALE: My wife's Polish, so it's the same thing. Okay, have one burger and then go, because you've got six more picnics.
+059. DALE: My wife's Polish, so it's the same thing. Okay, have one burger and then go. You've got six more picnics.
     데일: 우리 마누라는 폴란드계니까 똑같지. 좋아, 햄버거 하나 먹고 가쇼. 피크닉 여섯 개 더 남았잖소.
 
 060. DAN: How do you know exactly how many I have?
@@ -209,7 +209,7 @@
 065. KEVIN: Danny, it's seven-thirty and the families are coming in. There's a rule today that nobody campaigns, with no buttons and no ads, and it's been the rule since 2002.
     케빈: 형, 7시 반이고 유가족들이 들어오고 있어. 오늘은 아무도 선거운동 안 하고, 배지도 광고도 없다는 규칙이 있어. 2002년부터 그랬어.
 
-066. DAN: I know, Kevin, because I was seventeen and I watched from Ma's roof.
+066. DAN: I know, Kevin. I was seventeen, and I watched from Ma's roof.
     댄: 알아, 케빈. 열일곱 살 때 엄마네 옥상에서 봤잖아.
 
 067. KEVIN: I was fourteen, and you said, "Don't look, Kevin. Go help Ma." I looked anyway.
@@ -218,7 +218,7 @@
 068. DAN: Dad drove that week, remember? The transit authority sent buses to bring volunteers downtown, and he drove for four days and never told us anything about it.
     댄: 아빠가 그 주에 운전하셨잖아, 기억나? 교통국이 자원봉사자들을 시내로 실어 나르려고 버스를 보냈는데, 나흘 동안 운전하시고 그 얘기는 한 마디도 안 하셨어.
 
-069. KEVIN: He told Ma, and Ma told me in 2019, after the funeral. He said the men on his bus didn't talk, they just held their helmets.
+069. KEVIN: He told Ma, and Ma told me in 2019, after the funeral. He said the men on his bus didn't talk; they just held their helmets.
     케빈: 엄마한텐 말했대. 엄마가 2019년 장례식 끝나고 나한테 말해 줬어. 아빠 버스에 탄 사람들이 아무 말도 안 하고 헬멧만 들고 있었대.
 
 070. WHITFIELD: Sir, Governor Brandt is in the next holding room, and his detail asked if you'd be open to two minutes, privately, with no staff.
@@ -245,10 +245,10 @@
 077. BRANDT: Ha, okay. I'll keep my two minutes simple. My college roommate, Jimmy Kowal, worked on the ninety-first floor of the North Tower, and I'm reading his name this morning.
     브랜트: 하, 좋아요. 2분 간단하게 하죠. 대학 룸메이트 지미 코월이 북쪽 타워 91층에서 일했는데, 오늘 아침 그 이름을 읽어요.
 
-078. DAN: I'm sorry, Governor, I didn't know, because nobody ever mentioned it.
-    댄: 유감입니다, 주지사님. 아무도 말한 적이 없어서 몰랐어요.
+078. DAN: I'm sorry, Governor. I had no idea, and nobody ever mentioned it.
+    댄: 유감입니다, 주지사님. 아무도 말한 적이 없어서 전혀 몰랐어요.
 
-079. BRANDT: Nobody knows, because I don't put it in ads. I'm telling you because for the next fifty-four days I'm going to try very hard to beat you, and I wanted you to know one true thing about me first.
+079. BRANDT: Nobody knows. I don't put it in ads. I'm telling you because for the next fifty-four days I'm going to try very hard to beat you, and I wanted you to know one true thing about me first.
     브랜트: 광고엔 안 넣으니까 아무도 몰라요. 앞으로 54일 동안 당신을 이기려고 아주 열심히 할 거라서, 그 전에 나에 대한 진짜 한 가지를 알아 두셨으면 해서 말하는 거예요.
 
 080. DAN: Then here's one about me. My father drove a bus that week, bringing ironworkers downtown for four days, and he never talked about it. I found out from my mother after he died.
@@ -266,7 +266,7 @@
 084. DAN: My speechwriter agrees with you completely, Governor.
     댄: 제 연설문 작가도 완전히 동의해요, 주지사님.
 
-085. BRANDT: Then listen to him, because I'd rather beat you at your best, and it'll feel better. "Folks, let's keep it simple" isn't a slogan, Senator, it's how my grandfather sold hammers.
+085. BRANDT: Then listen to him. I'd rather beat you at your best, and it'll feel better. "Folks, let's keep it simple" isn't a slogan, Senator. It's how my grandfather sold hammers.
     브랜트: 그럼 그 사람 말 들어요. 난 최고 상태의 당신을 이기고 싶어요. 그게 기분이 더 좋을 거예요. "여러분, 간단하게 갑시다"는 슬로건이 아니에요, 상원의원. 우리 할아버지가 망치 팔던 방식이에요.
 
 086. WHITFIELD: Sir, that's two minutes, and the families are seated.
@@ -275,8 +275,8 @@
 087. BRANDT: After you, Senator.
     브랜트: 먼저 가시죠, 상원의원님.
 
-088. DAN: No, after you, Governor, because you're reading a name.
-    댄: 아니요, 먼저 가세요, 주지사님. 이름을 읽으시잖아요.
+088. DAN: No, after you, Governor. You're the one reading a name today.
+    댄: 아니요, 먼저 가세요, 주지사님. 오늘 이름을 읽으시는 분이잖아요.
 
 089. HANK: Well, look at this: two men who want the same job, holding doors for each other. Montana would be confused.
     행크: 이것 봐라. 같은 자리 원하는 두 남자가 서로 문을 잡아 주네. 몬태나 사람들이 헷갈리겠어.
@@ -305,22 +305,22 @@
 097. DAN: You have thirty seconds.
     댄: 30초 줄게.
 
-098. HANK: He's good, better than your people think, because he means the simple stuff and he's not acting. You can't beat him by being smarter, because you'll lose that way.
-    행크: 저 사람 잘해. 네 사람들 생각보다 잘해. 간단한 말을 진심으로 하고, 연기가 아니야. 더 똑똑한 걸로는 못 이겨. 그렇게 하면 져.
+098. HANK: He's good, better than your people think. He means the simple stuff, and he's not acting. If you try to beat him by being smarter, you'll lose.
+    행크: 저 사람 잘해. 네 사람들 생각보다 잘해. 간단한 말을 진심으로 하고, 연기가 아니야. 더 똑똑한 걸로 이기려고 하면 져.
 
 099. DAN: Then tell me, how do I beat him?
     댄: 그럼 말해 봐, 어떻게 이겨?
 
-100. HANK: You didn't hear this from me, because I'm on his side. But if I were on yours, I'd stop answering the question you wish they'd asked, and answer the one they asked, in fewer words than him.
+100. HANK: You didn't hear this from me, since I'm on his side. But if I were on yours, I'd stop answering the question you wish they'd asked, and answer the one they asked, in fewer words than him.
     행크: 이건 나한테서 들은 거 아니야. 난 저쪽 편이니까. 근데 내가 네 편이라면, 물어봐 줬으면 하는 질문 말고 실제로 물은 질문에 대답하겠어. 저 사람보다 짧게.
 
 101. DAN: That's thirty seconds.
     댄: 30초 됐네.
 
-102. HANK: It was twenty-eight, because I'm from Montana and we don't waste seconds. Go.
+102. HANK: It was twenty-eight. I'm from Montana, and we don't waste seconds. Go.
     행크: 28초야. 난 몬태나 출신이라 초를 낭비 안 해. 가.
 
-103. KEVIN: Danny, the reading is starting, so stand with me, because Dad would have stood.
+103. KEVIN: Danny, the reading is starting. Stand with me, the way Dad would have stood.
     케빈: 형, 낭독 시작한다. 나랑 같이 서. 아빠도 섰을 거야.
 
 104. DAN: Okay, Kevin, I'm standing.
@@ -332,7 +332,7 @@
 106. KEVIN: He read it slowly, like he meant it, so he'll be hard to beat.
     케빈: 진심인 것처럼 천천히 읽었어. 이기기 어렵겠다.
 
-107. DAN: I know, Kevin, but today isn't for that, because today is for them.
+107. DAN: I know, Kevin, but today isn't for that. Today is for them.
     댄: 알아, 케빈. 근데 오늘은 그런 날이 아니야. 오늘은 저분들 날이야.
 
 108. KEVIN: Not everything's a case, Danny.
@@ -353,8 +353,8 @@
 113. DAN: Yes, and that's the problem. I wanted him to be a cartoon, but he's a man who sold hammers and read a name slowly.
     댄: 응, 그게 문제야. 만화 캐릭터였으면 했는데, 망치를 팔고 이름을 천천히 읽는 남자야.
 
-114. GUS: Senator, you look like a man who met somebody he likes and has to beat him. I know that face, because I had it in 1989 with the Greek diner on Broadway.
-    거스: 상원의원님, 마음에 드는 사람을 만났는데 이겨야 하는 사람 얼굴이네. 그 얼굴 알아. 1989년에 브로드웨이 그리스 다이너랑 그랬거든.
+114. GUS: Senator, you look like a man who met somebody he likes and has to beat him. I know that face. I had it in 1999, with the Greek diner on Broadway.
+    거스: 상원의원님, 마음에 드는 사람을 만났는데 이겨야 하는 사람 얼굴이네. 그 얼굴 알아. 1999년에 브로드웨이 그리스 다이너랑 그랬거든.
 
 115. DAN: So what happened with that diner on Broadway, Gus?
     댄: 그래서 브로드웨이 그 다이너는 어떻게 됐어요, 거스?
@@ -368,7 +368,7 @@
 118. GUS: Honestly, he talks like my customers, short. A man comes in, says "Coffee," and sits down, but you come in and tell me the history of the coffee bean.
     거스: 솔직히 우리 손님들처럼 짧게 말해. 남자가 들어와서 "커피" 하고 앉는데, 넌 들어와서 커피콩의 역사를 말하지.
 
-119. ELENA: He does, because he told me the history of the coffee bean on our first date.
+119. ELENA: He does. He told me the history of the coffee bean on our first date.
     엘레나: 맞아요. 첫 데이트 때 커피콩의 역사를 말했어요.
 
 120. DAN: That was the history of the Greek diner, which is different.
@@ -404,14 +404,14 @@
 130. BEN: It's for the first question, sir, because the presidency is decided by Pennsylvania.
     벤: 첫 질문을 두고요, 의원님. 대통령직은 펜실베이니아가 정하죠.
 
-131. MARTY: Okay, debate camp starts Monday at a hotel outside Philadelphia, and I need two things, a podium and a Brandt.
+131. MARTY: Okay, debate camp starts Monday at a hotel outside Philadelphia, and I need two things: a podium and a Brandt.
     마티: 좋아, 토론 캠프는 월요일에 필라델피아 외곽 호텔에서 시작해. 두 가지가 필요해. 연단 하나, 그리고 브랜트 하나.
 
 132. AISHA: We have a list of people to play Brandt, including a congressman from Ohio, a former governor, and an actor who did a hardware commercial.
     아이샤: 브랜트 역 후보 명단 있어요. 오하이오 하원의원, 전직 주지사, 철물점 광고 찍은 배우요.
 
-133. MARTY: No, forget the list, because I'll play Brandt myself.
-    마티: 아니, 명단은 잊어. 내가 직접 브랜트 할게.
+133. MARTY: No, forget the list. I'll play Brandt myself, and I'll play him better.
+    마티: 아니, 명단은 잊어. 내가 직접 브랜트 할게. 더 잘할 거야.
 
 134. JUNE: Marty, you're eighty and you're from the Bronx, and you've never been inside a hardware store.
     준: 마티, 여든이시고 브롱크스 출신이고, 철물점에 들어가 본 적도 없으시잖아요.
@@ -428,7 +428,7 @@
 138. OWEN: Can I at least write Marty's lines for him?
     오언: 최소한 마티 대사는 제가 써도 돼요?
 
-139. MARTY: No, because Brandt doesn't use a writer for the good stuff, his wife Carol does it. I'll channel Carol.
+139. MARTY: No. Brandt doesn't use a writer for the good stuff; his wife Carol does it. I'll channel Carol.
     마티: 안 돼. 브랜트는 좋은 대사엔 작가 안 쓰고 아내 캐럴이 쓰거든. 내가 캐럴로 빙의할 거야.
 
 140. GUS: Senator, you're doing debates on TV with the hardware man?
@@ -446,8 +446,8 @@
 144. GUS: A real one, like Mrs. Kalogeropoulos, or Sal, or the man at the picnic. "Folks" is nobody, but a name is somebody, and that's how I've kept this diner for forty-four years.
     거스: 진짜 이름. 칼로게로풀로스 부인이나, 샐이나, 피크닉에서 만난 남자 같은. "여러분"은 아무도 아니지만 이름은 누군가야. 그래서 내가 44년 동안 이 다이너를 지켰어.
 
-145. ELENA: He's right, Danny, because you do it in the ER without thinking. You ask the name.
-    엘레나: 맞는 말이야, 대니. 당신 응급실에선 생각 안 하고도 이름을 묻잖아.
+145. ELENA: He's right, Danny. In the ER we do it without thinking: we ask the name.
+    엘레나: 맞는 말이야, 대니. 응급실에선 생각할 것도 없이 이름부터 물어.
 
 146. DAN: Dale Mrozek worked thirty-one years in the mill, and his wife clapped.
     댄: 데일 므로젝은 제철소에서 31년 일했고, 부인이 박수 쳤지.
