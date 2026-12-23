@@ -75,8 +75,8 @@
 015. MAYA: It is, Mom. I only saw it myself a little while ago. Nobody's been to the door.
     마야: 맞아요, 엄마. 저도 방금 전에야 봤어요. 문 앞에 온 사람은 없고요.
 
-016. MOM: Come stay with us. Your father's already clearing the sewing room, and he's doing it badly.
-    엄마: 집에 와 있어. 아버지가 벌써 재봉방 치우고 있는데 엉망으로 치우는 중이야.
+016. MOM: Come stay with us. Your aunt's already clearing the sewing room, and she's doing it badly.
+    엄마: 집에 와 있어. 이모가 벌써 재봉방 치우고 있는데 엉망으로 치우는 중이야.
 
 017. MAYA: I've got work. It's a long drive for a few angry strangers.
     마야: 일이 있어요. 화난 모르는 사람 몇 명 때문에 가기엔 멀어요.
@@ -87,10 +87,10 @@
 019. MAYA: All right, more than a few. I'll call you tonight, once I know what the police say.
     마야: 알았어요, 몇 명보단 많아요. 경찰 얘기 듣고 밤에 전화할게요.
 
-020. MOM: So there are police. Good. Call before nine, or your father will drive up there in his slippers.
-    엄마: 경찰은 부르는구나. 됐다. 9시 전에 전화해. 안 그러면 아버지가 슬리퍼 신고 올라가신다.
+020. MOM: So there are police. Good. Call before nine, or your aunt will drive up there in her slippers.
+    엄마: 경찰은 부르는구나. 됐다. 9시 전에 전화해. 안 그러면 이모가 슬리퍼 신고 올라간다.
 
-## Scene 2 — 분류 작업 (뉴스룸)
+## Scene 3 — 분류 작업 (뉴스룸)
 
 021. JAMAL: Okay, so, I've been in your mentions since five. I'm sorting them so you don't have to read them.
     자말: 자, 다섯 시부터 선배 멘션을 들여다봤어요. 선배가 안 읽어도 되게 분류하는 중이에요.
@@ -140,7 +140,7 @@
 036. MAYA: It's the only face I brought. Give me one minute.
     마야: 가져온 얼굴이 그것뿐인데요. 1분만 주세요.
 
-## Scene 3 — 괜찮다는 말 (국장실)
+## Scene 4 — 괜찮다는 말 (국장실)
 
 037. FRANK: How are you? And I mean the question, so don't give me a headline.
     프랭크: 어때? 진짜 묻는 거니까 헤드라인으로 답하지 마.
@@ -169,7 +169,7 @@
 045. FRANK: We'll talk about the air tonight. Right now you're a person with a problem, not a voice with a time slot.
     프랭크: 방송 얘긴 밤에 해. 지금 넌 문제가 생긴 사람이지 시간대를 가진 목소리가 아니야.
 
-## Scene 4 — 사실, 영향, 필요 (옴부즈맨실)
+## Scene 5 — 사실, 영향, 필요 (옴부즈맨실)
 
 046. ANN MARIE: Sit wherever you like. Tell me what's happened, any way it comes out.
     앤 마리: 편한 데 앉아요. 무슨 일이 있었는지 나오는 대로 말해 봐요.
@@ -210,7 +210,7 @@
 058. ANN MARIE: Those I gave to somebody whose job it was. I waited three weeks the first time, and I regret all three.
     앤 마리: 그건 그 일이 직업인 사람에게 넘겼어요. 처음엔 3주를 버텼는데 그 3주가 전부 후회돼요.
 
-## Scene 5 — 접수 창구 (Port Calder 경찰서)
+## Scene 6 — 접수 창구 (Port Calder 경찰서)
 
 > (오전 10시 15분. 플라스틱 의자와 번호표 기계. 마야와 데니즈 앞에 두 사람이 있다.)
 
@@ -244,7 +244,7 @@
 068. DENISE: You did. You've got ten minutes on that bench. Facts, effect, need. Write the times on the back of the form.
     데니즈: 그랬어. 벤치에서 10분 있잖아. 사실, 영향, 필요. 서식 뒷면에 시간부터 적어.
 
-## Scene 6 — 진술 (경찰서 상담실)
+## Scene 7 — 진술 (경찰서 상담실)
 
 069. OFFICER PARK: Take your time. Start wherever it starts, and tell me if you need water or a break.
     박 경관: 천천히 하세요. 시작된 지점부터 말씀하시고, 물이나 휴식이 필요하면 알려 주세요.
@@ -294,7 +294,7 @@
 084. DENISE: It's me and a young man who labels everything. You'll have it by three.
     데니즈: 저하고, 뭐든지 라벨을 붙이는 젊은 친구요. 3시까지 받으실 거예요.
 
-## Scene 7 — 여섯 자리 (Night Heron 식당, 금요일 저녁)
+## Scene 8 — 여섯 자리 (Night Heron 식당, 금요일 저녁)
 
 085. JAMAL: Do you have a table for six? Preferably one where nobody's back is to the window.
     자말: 6명 자리 있나요? 가능하면 아무도 창을 등지지 않는 자리로요.
@@ -338,7 +338,7 @@
 098. DENISE: Try that again. You had it at the police station.
     데니즈: 다시 해 봐. 경찰서에선 잘했잖아.
 
-## Scene 8 — 다시 말하기 (식당 부스)
+## Scene 9 — 다시 말하기 (식당 부스)
 
 099. MAYA: All right. Facts: my address is out, and two copies are still up tonight. Effect: I jumped when the server set down the water.
     마야: 알겠어요. 사실: 주소가 퍼졌고 오늘 밤에도 두 개가 떠 있어요. 영향: 종업원이 물 내려놓을 때 깜짝 놀랐어요.
@@ -379,7 +379,7 @@
 111. MARCUS: I'll read it beautifully, and I'll say whose reporting it is.
     마커스: 아름답게 읽어 주지. 누가 취재했는지도 밝히고.
 
-## Scene 9 — 문 앞 (조앤의 차, 마야의 아파트 앞)
+## Scene 10 — 문 앞 (조앤의 차, 마야의 아파트 앞)
 
 112. JOANNE: Grab what you need and Dana's charger. I'll sit here with the engine running and the doors locked.
     조앤: 필요한 것들이랑 데이나 충전기 챙겨. 난 시동 걸고 문 잠그고 여기 있을게.
@@ -408,7 +408,7 @@
 120. JOANNE: No. You get better at asking for a ride.
     조앤: 아니. 태워 달라는 말을 더 잘하게 될 뿐이야.
 
-## Scene 10 — 한 문장 (월요일 뉴스룸)
+## Scene 11 — 한 문장 (월요일 뉴스룸)
 
 > (1월 24일 월요일. 주소 게시물 대부분이 내려갔다. 새 메시지는 줄었지만 끊기지는 않았다.)
 

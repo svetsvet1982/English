@@ -244,8 +244,8 @@
 
 > (마야가 가방에서 수첩 세 권을 꺼낸다. 오스트랜더는 손대지 않고 표지만 본다.)
 
-067. MAYA: Three notebooks. There are pages where I wrote down what a source said, and some of it would tell you who they are.
-    마야: 수첩 세 권이에요. 취재원이 한 말을 적은 페이지가 있고, 그중 일부는 누군지 알 수 있어요.
+067. MAYA: Three notebooks. There are pages where I wrote down what a source said, and some of it would tell a stranger who they are.
+    마야: 수첩 세 권이에요. 취재원이 한 말을 적은 페이지가 있고, 그중 일부는 남이 봐도 누군지 알 수 있어요.
 
 068. OSTRANDER: Then those pages are collected, copied under seal of my office, and withheld. Request number seven asks for anything identifying any source.
     오스트랜더: 그럼 그 페이지들은 수거해 제 사무실에서 밀봉 복사하고 제출을 보류합니다. 7번 요청이 취재원을 식별할 수 있는 모든 것입니다.

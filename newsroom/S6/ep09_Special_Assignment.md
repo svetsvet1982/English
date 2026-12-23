@@ -103,8 +103,8 @@
 032. MOM: Your money?
     엄마: 네 돈?
 
-033. MAYA: The station's lawyers and insurance are handling it. The part that's mine is my name.
-    마야: 방송국 변호사랑 보험이 처리해요. 제 몫은 제 이름이고요.
+033. MAYA: The station's owner and insurance are paying the lawyers. The part that's mine is my name.
+    마야: 변호사 비용은 방송국 소유주랑 보험이 대요. 제 몫은 제 이름이고요.
 034. MOM: Are you sleeping? Are you eating something that didn't come out of a machine?
     엄마: 잠은 자니? 자판기에서 안 나온 음식도 먹고?
 035. MAYA: Dana makes noodles and watches me until I finish them.

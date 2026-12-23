@@ -7,7 +7,7 @@
 @skill 결과에 반응하기: 솔직한 감정 한 문장, 정확히 결정된 것, 아직 열려 있는 것
 @daily 카페에서 아침 주문, 저녁 카페에서 파이와 계산
 @level C1
-@summary (2028년 1월 20일 목요일) 배심은 원고가 허위도 actual malice도 입증하지 못했다고 평결한다. 마야는 이겼다는 말 대신 무엇이 결정되었고 무엇이 결정되지 않았는지를 말하는 법을 익힌다. 항소 기한 30일과 끝나지 않은 수도 문제가 남는다.
+@summary (2028년 1월 20일 목요일) 배심은 원고가 허위도 현실적 악의도 입증하지 못했다고 평결한다. 마야는 이겼다는 말 대신 무엇이 결정되었고 무엇이 결정되지 않았는지를 말하는 법을 익힌다. 항소 기한 30일과 끝나지 않은 수도 문제가 남는다.
 @expressions
 - [C1][일상] The jury is still out. — 배심원단은 아직 평의 중이에요.
 - [B2][일상] Could I get that to go? — 포장해 주시겠어요?
@@ -61,8 +61,8 @@
 011. MAYA: Something like that. Have you heard anything from the people coming across the street?
     마야: 비슷해요. 길 건너에서 오는 분들한테 뭐 들은 거 있으세요?
 
-012. SERVER: Only that the jury is still out. A bailiff ordered twelve turkey clubs yesterday, if that tells you anything.
-    종업원: 배심원단이 아직 평의 중이라는 것만요. 어제 법정 경위가 터키 클럽 열두 개를 주문했는데, 그게 무슨 뜻일지는 모르겠네요.
+012. SERVER: Only that the jury is still out. A bailiff ordered eight turkey clubs yesterday, if that tells you anything.
+    종업원: 배심원단이 아직 평의 중이라는 것만요. 어제 법정 경위가 터키 클럽 여덟 개를 주문했는데, 그게 무슨 뜻일지는 모르겠네요.
 
 013. CAROL ANN: It tells us they were hungry. Don't read sandwiches, Maya. I once lost a whole afternoon that way.
     캐럴 앤: 배가 고팠다는 뜻이지. 샌드위치로 점치지 마라, 마야. 난 그러다 오후를 통째로 날린 적이 있어.
@@ -81,8 +81,8 @@
 017. CAROL ANN: Now. Whatever they say in there, somebody will put a microphone in front of you and ask, "How does it feel?" What's your answer?
     캐럴 앤: 자. 안에서 뭐라고 하든, 누군가 네 앞에 마이크를 들이대고 "기분이 어떠세요?" 할 거야. 뭐라고 할래?
 
-018. MAYA: If we win? That we told the truth from the first day, and now twelve people have finally confirmed it.
-    마야: 이기면요? 첫날부터 사실을 말했고, 이제 열두 분이 마침내 확인해 줬다고요.
+018. MAYA: If we win? That we told the truth from the first day, and now eight people have finally confirmed it.
+    마야: 이기면요? 첫날부터 사실을 말했고, 이제 여덟 분이 마침내 확인해 줬다고요.
 
 019. CAROL ANN: That's not what they decided. Nobody asked them to certify your story. They're deciding whether Mr. Vance proved his.
     캐럴 앤: 그렇게 결정하는 게 아니야. 네 기사를 인증해 달라고 한 사람은 없어. 밴스 씨가 자기 주장을 입증했는지를 판단하는 거지.
@@ -178,31 +178,31 @@
 ## Scene 4 — 법정 앞 복도
 
 048. OSTRANDER: Before we go in, one request. Whatever you hear, your face does nothing. The jurors are still people in the room.
-    오스트랜더: 들어가기 전에 부탁 하나만 하죠. 무슨 말을 들어도 표정은 그대로. 배심원들도 여전히 같은 방에 있는 사람들이에요.
+    오스트랜더: 들어가기 전에 부탁 하나만 하겠습니다. 무슨 말을 들어도 표정은 그대로 두십시오. 배심원들도 여전히 같은 방에 있는 사람들입니다.
 
 049. MAYA: I can manage my face. My hands are another matter. Can you tell me the order they'll read it in?
     마야: 표정은 어떻게 해 볼게요. 손은 별개지만요. 어떤 순서로 읽는지 알려 주실 수 있어요?
 
 050. OSTRANDER: There's a form with questions. First, did the plaintiff prove the statements were false. Second, did he prove actual malice.
-    오스트랜더: 질문이 적힌 양식이 있어요. 첫째, 원고가 그 진술이 허위임을 입증했는가. 둘째, actual malice를 입증했는가.
+    오스트랜더: 질문이 적힌 양식이 있습니다. 첫째, 원고가 그 진술이 허위임을 입증했는가. 둘째, 현실적 악의를 입증했는가.
 
 051. MAYA: Meaning we knew it was false, or recklessly didn't care whether it was.
     마야: 우리가 허위인 걸 알았거나, 허위인지 아닌지 무모하게 무시했다는 뜻이죠.
 
 052. OSTRANDER: Right. He needs both. One "no" is enough for us, and two would make an appeal considerably harder for them.
-    오스트랜더: 맞아요. 저쪽은 둘 다 필요해요. 우리는 "아니오" 하나면 되고, 두 개면 저쪽의 항소가 훨씬 어려워지죠.
+    오스트랜더: 맞습니다. 저쪽은 둘 다 필요합니다. 우리는 "아니오" 하나면 되고, 두 개면 저쪽의 항소가 훨씬 어려워집니다.
 
 053. MAYA: And if it goes the other way?
     마야: 반대로 나오면요?
 
 054. OSTRANDER: Then you still don't react. We'd have motions, then an appeal, and your expression helps with neither.
-    오스트랜더: 그래도 반응하지 마세요. 신청 절차가 있고 항소가 있는데, 표정은 어느 쪽에도 도움이 안 됩니다.
+    오스트랜더: 그래도 반응하지 마십시오. 신청 절차가 있고 항소가 있는데, 표정은 어느 쪽에도 도움이 안 됩니다.
 
 055. MAYA: Would an appeal mean a second trial?
     마야: 항소하면 재판을 다시 하는 건가요?
 
 056. OSTRANDER: Not usually. A higher court looks at whether the law was applied properly. It doesn't bring the witnesses back to perform again.
-    오스트랜더: 보통은 아니에요. 상급 법원은 법이 제대로 적용됐는지를 봅니다. 증인들을 다시 불러 연기를 시키진 않아요.
+    오스트랜더: 보통은 아닙니다. 상급 법원은 법이 제대로 적용됐는지를 봅니다. 증인들을 다시 불러 연기를 시키진 않습니다.
 
 057. MAYA: That helps. Would you say you're optimistic?
     마야: 도움이 되네요. 낙관적이라고 봐도 될까요?
@@ -230,7 +230,7 @@
     배심장: 감사합니다, 재판장님. 첫 번째 질문, 원고가 요구되는 기준에 따라 진술의 허위를 입증했는지에 대하여, 저희의 답은 "아니오"입니다.
 
 064. JUDGE IMANI: And on the second question, concerning actual malice?
-    이마니 판사: 두 번째 질문, actual malice에 관해서는 어떻습니까?
+    이마니 판사: 두 번째 질문, 현실적 악의에 관해서는 어떻습니까?
 
 065. FOREPERSON: Also no, Your Honor. We find in favor of the defendants, Lantern Radio and Ms. Collins.
     배심장: 그것도 "아니오"입니다, 재판장님. 피고인 랜턴 라디오와 콜린스 씨의 승소로 평결합니다.
@@ -238,19 +238,21 @@
 > (Maya, 속으로) 얼굴은 그대로. 숨만 쉬자.
 
 066. MS. WHITAKER: Your Honor, the plaintiff respectfully asks that the jury be polled.
-    휘태커: 재판장님, 원고 측은 배심원 개별 확인을 정중히 요청합니다.
+    휘태커 변호사: 재판장님, 원고 측은 배심원 개별 확인을 정중히 요청합니다.
 
 067. JUDGE IMANI: You're entitled to that. Members of the jury, I'll ask each of you whether this is your verdict.
     이마니 판사: 요청하실 권리가 있습니다. 배심원 여러분, 이것이 본인의 평결인지 한 분씩 묻겠습니다.
 
-068. FOREPERSON: It is mine, Your Honor, and I believe you'll hear the same down the row.
-    배심장: 저의 평결이 맞습니다, 재판장님. 다음 분들도 같은 답을 하실 겁니다.
+068. FOREPERSON: Yes, Your Honor, that is my verdict.
+    배심장: 네, 재판장님, 저의 평결이 맞습니다.
+
+> (나머지 배심원 일곱 명도 한 명씩 '네'라고 답한다.)
 
 069. JUDGE IMANI: So recorded. The court finds that the plaintiff has not met that burden. Judgment will be entered accordingly.
     이마니 판사: 기록하겠습니다. 본 법정은 원고가 그 입증 책임을 다하지 못했음을 확인합니다. 이에 따라 판결을 등록하겠습니다.
 
 070. MS. WHITAKER: We reserve all post-trial motions, Your Honor, and our client's right to appeal.
-    휘태커: 재판장님, 원고 측은 평결 후 신청과 의뢰인의 항소권 일체를 유보합니다.
+    휘태커 변호사: 재판장님, 원고 측은 평결 후 신청과 의뢰인의 항소권 일체를 유보합니다.
 
 071. JUDGE IMANI: Understood. You have thirty days to file an appeal. The jury is excused, with the thanks of this court.
     이마니 판사: 알겠습니다. 항소장은 30일 안에 제출하셔야 합니다. 배심원 여러분은 돌아가셔도 좋습니다. 법정을 대표해 감사드립니다.
@@ -277,17 +279,17 @@
 
 > (리처드 밴스가 외투를 팔에 걸고 나오다 마야 앞에서 잠깐 멈춘다.)
 
-078. MR. VANCE: Ms. Collins. I still think people heard something in that broadcast that wasn't so. I want you to know that.
+078. VANCE: Ms. Collins. I still think people heard something in that broadcast that wasn't so. I want you to know that.
     밴스: 콜린스 씨. 저는 사람들이 그 방송에서 사실이 아닌 걸 들었다고 여전히 생각합니다. 그건 알아 두셨으면 합니다.
 
 079. MAYA: I understand that you do, Mr. Vance. If there's something new about the water, my door's open, and your answer goes on in full.
     마야: 그렇게 생각하시는 건 이해합니다, 밴스 씨. 수도에 관해 새로운 내용이 있으면 언제든 오세요. 답변은 전문 그대로 내보내겠습니다.
 
-080. MR. VANCE: Three sentences, the first time. You did run all three. My daughter pointed that out to me.
+080. VANCE: Three sentences, the first time. You did run all three. My daughter pointed that out to me.
     밴스: 처음엔 세 문장이었죠. 세 문장 다 내보내긴 했더군요. 딸아이가 짚어 줬습니다.
 
 081. MS. WHITAKER: Richard, the car's here. Ms. Collins, you were a careful witness. That's not a concession.
-    휘태커: 리처드, 차가 왔어요. 콜린스 씨, 신중한 증인이셨어요. 그렇다고 인정한다는 뜻은 아닙니다.
+    휘태커 변호사: 리처드, 차가 왔어요. 콜린스 씨, 신중한 증인이셨어요. 그렇다고 인정한다는 뜻은 아닙니다.
 
 082. MAYA: I didn't take it as one, Ms. Whitaker. You were careful too.
     마야: 인정으로 듣지 않았어요, 휘태커 변호사님. 변호사님도 신중하셨어요.
@@ -310,7 +312,7 @@
     채널 9 기자: 그럼 배심이 수도 회사에 당신 기사가 처음부터 맞았다고 말한 거네요?
 
 088. MAYA: Here's what the jury decided, and here's what it didn't. It decided Mr. Vance hadn't proved the report false, or proved actual malice.
-    마야: 배심이 결정한 것과 결정하지 않은 것을 말씀드릴게요. 밴스 씨가 보도의 허위도, actual malice도 입증하지 못했다고 결정했습니다.
+    마야: 배심이 결정한 것과 결정하지 않은 것을 말씀드릴게요. 밴스 씨가 보도의 허위도, 현실적 악의도 입증하지 못했다고 결정했습니다.
 
 089. REPORTER: And what it didn't?
     채널 9 기자: 결정하지 않은 건요?
@@ -376,7 +378,7 @@
     조앤: 좋아요. 부풀리지 마요. 다음 줄.
 
 108. MARCUS: Jurors found that the company's chief executive had not proved our 2026 report false, or that it was aired with actual malice.
-    마커스: 배심원단은 회사 최고경영자가 저희의 2026년 보도가 허위라는 것도, actual malice를 가지고 방송됐다는 것도 입증하지 못했다고 판단했습니다.
+    마커스: 배심원단은 회사 최고경영자가 저희의 2026년 보도가 허위라는 것도, 현실적 악의로 방송됐다는 것도 입증하지 못했다고 판단했습니다.
 
 109. TOMMY: Rolling Maya's clip in three, two... and I left the wind in. It sounds like an honest afternoon.
     토미: 마야 녹음 들어가요, 셋, 둘... 바람 소리는 살렸어요. 정직한 오후처럼 들리거든요.
@@ -415,8 +417,8 @@
 119. FRANK: I have one. It doesn't serve pie. You did well on those steps. Who gave you the three pieces?
     프랭크: 있지. 파이를 안 팔아. 계단에서 잘했어. 세 조각은 누가 줬어?
 
-120. MAYA: Carol Ann. My first draft had twelve people certifying us as right.
-    마야: 캐럴 앤요. 제 초안에서는 열두 명이 우리가 옳다고 인증해 줬었거든요.
+120. MAYA: Carol Ann. My first draft had eight people certifying us as right.
+    마야: 캐럴 앤요. 제 초안에서는 여덟 명이 우리가 옳다고 인증해 줬었거든요.
 
 121. FRANK: Everybody's first draft does. Mine had a marching band. That's why we don't broadcast first drafts, colleague.
     프랭크: 누구 초안이든 그래. 내 건 악대까지 있었어. 그래서 초안은 방송 안 하는 거야, 동료.

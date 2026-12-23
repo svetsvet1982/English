@@ -3,7 +3,7 @@
 @title Voir Dire (배심원 선정)
 @season 6
 @ep 6
-@place Calder County Courthouse 보안검색대·4B 법정·복도·구내식당·앞 계단
+@place Calder County Courthouse 보안검색대·3호 법정·복도·구내식당·앞 계단
 @skill 격식체 진술
 @daily 법원 보안검색, 법원 구내식당 주문
 @level C1
@@ -62,7 +62,7 @@
 011. GUARD: Paper's fine. No recording, no photos past this line, press or not.
     보안요원: 종이는 괜찮아요. 이 선 너머는 기자든 아니든 녹음, 촬영 금지입니다.
 
-## Scene 2 — 네 마디 (4층 복도)
+## Scene 2 — 네 마디 (3층 복도)
 
 > (긴 나무 의자. 오스트랜더가 마야의 깃을 한 번 보고 고개를 끄덕인다.)
 
@@ -90,7 +90,7 @@
 019. FRANK: And no smiling at the jury like it's a pledge drive.
     프랭크: 배심원한테 후원 모금 방송처럼 웃지도 마.
 
-## Scene 3 — 첫 기립 (4B 법정, 9시)
+## Scene 3 — 첫 기립 (3호 법정, 9시)
 
 > (이마니 판사가 들어오고 모두 일어선다. 원고석에 리처드 밴스와 로런 휘태커가 앉아 있다. 방청석에는 배심원 후보들이 있다.)
 
@@ -155,17 +155,17 @@
 038. OSTRANDER: Because the belief you just heard is one you didn't report. I don't want it in the jury room with our name on it.
     오스트랜더: 방금 들은 그 생각은 당신이 보도하지 않은 것이니까요. 우리 이름을 단 채로 배심원실에 들어가길 원치 않습니다.
 
-039. JUDGE IMANI: Juror Twelve. You indicated on your form that you have feelings about the news media.
-    이마니 판사: 12번 후보님. 설문지에 언론에 대해 생각하는 바가 있다고 쓰셨군요.
+039. JUDGE IMANI: Juror Two. You indicated on your form that you have feelings about the news media.
+    이마니 판사: 2번 후보님. 설문지에 언론에 대해 생각하는 바가 있다고 쓰셨군요.
 
-040. JUROR TWELVE: Yes, sir. They pick a side and then go looking for facts. Both kinds do it, the ones my brother likes too.
-    12번 후보: 네. 편부터 정해 놓고 사실을 찾으러 다니죠. 양쪽 다요. 우리 형이 좋아하는 쪽도요.
+040. JUROR TWO: Yes, sir. They pick a side and then go looking for facts. Both kinds do it, the ones my brother likes too.
+    2번 후보: 네. 편부터 정해 놓고 사실을 찾으러 다니죠. 양쪽 다요. 우리 형이 좋아하는 쪽도요.
 
 041. OSTRANDER: That's a view many people hold. If a reporter showed you documents, would you look at them?
     오스트랜더: 많은 분이 가진 생각입니다. 기자가 문서를 보여 드리면, 들여다보시겠습니까?
 
-042. JUROR TWELVE: I'd look. I'd look at what they left out, too.
-    12번 후보: 보긴 보죠. 뭘 뺐는지도 볼 겁니다.
+042. JUROR TWO: I'd look. I'd look at what they left out, too.
+    2번 후보: 보긴 보죠. 뭘 뺐는지도 볼 겁니다.
 
 043. MAYA: Keep that one. I'd hire that one.
     마야: 저분은 남겨요. 저라면 채용하겠어요.
@@ -194,7 +194,7 @@
 051. FRANK: There goes your audience share.
     프랭크: 네 청취율이 저기 가네.
 
-> (두 시간 뒤. 열두 명과 예비 두 명이 선서한다.)
+> (두 시간 뒤. 여덟 명과 예비 두 명이 선서한다.)
 
 ## Scene 5 — 배심원 지시 (같은 법정, 11시 40분)
 
@@ -211,7 +211,7 @@
     4번 배심원: "합리적 의심의 여지 없이" 그건가요?
 
 056. JUDGE IMANI: No, that's criminal court. Here, Mr. Vance must prove the broadcast was false and defamatory, and also what the law calls actual malice.
-    이마니 판사: 아닙니다, 그건 형사 법정입니다. 여기서는 밴스 씨가 방송이 허위이고 명예를 훼손했다는 것, 그리고 법에서 말하는 '실질적 악의'를 입증해야 합니다.
+    이마니 판사: 아닙니다, 그건 형사 법정입니다. 여기서는 밴스 씨가 방송이 허위이고 명예를 훼손했다는 것, 그리고 법에서 말하는 '현실적 악의'를 입증해야 합니다.
 
 057. JUROR FOUR: Malice, like they didn't like him?
     4번 배심원: 악의라면, 그 사람을 싫어했다는 건가요?
@@ -278,7 +278,7 @@
 075. MAYA: Then the next fact. Don't ask me how it went. I can't be in your story twice.
     마야: 그다음 사실로 가. 어땠느냐고 나한테 묻지 말고. 네 기사에 두 번 들어갈 순 없어.
 
-## Scene 7 — 원고 측 모두변론 (4B 법정, 1시)
+## Scene 7 — 원고 측 모두변론 (3호 법정, 1시)
 
 > (휘태커가 원고 없이 배심원석 앞에 선다. 목소리를 높이지 않는다.)
 
@@ -296,8 +296,8 @@
 
 > (마야가 펜을 꽉 쥔다. 오스트랜더는 고개를 들지 않고 한 줄을 적는다.)
 
-080. JUROR TWELVE: Excuse me, Judge. Could the lady say that again? Fourteen what?
-    12번 배심원: 실례합니다, 판사님. 방금 그 말 다시 해 주시겠어요? 뭐가 14개라고요?
+080. JUROR TWO: Excuse me, Judge. Could the lady say that again? Fourteen what?
+    2번 배심원: 실례합니다, 판사님. 방금 그 말 다시 해 주시겠어요? 뭐가 14개라고요?
 
 081. JUDGE IMANI: No questions during openings, sir. Ms. Whitaker, you may repeat the number.
     이마니 판사: 모두변론 중에는 질문하실 수 없습니다. 휘태커 변호사, 숫자는 다시 말해도 좋습니다.
@@ -305,8 +305,8 @@
 082. MS. WHITAKER: Fourteen water samples, excluded or retaken. My client says that was done under accepted procedures.
     휘태커 변호사: 수질 시료 14개가 제외되거나 재채취됐습니다. 제 의뢰인은 인정된 절차에 따른 것이라고 말합니다.
 
-083. JUROR TWELVE: Got it. Thank you, ma'am.
-    12번 배심원: 알겠습니다. 감사합니다.
+083. JUROR TWO: Got it. Thank you, ma'am.
+    2번 배심원: 알겠습니다. 감사합니다.
 
 084. MS. WHITAKER: The evidence will show a reporter with an unhappy source, a gap she knew about, and a story that implied my client cheated.
     휘태커 변호사: 증거가 보여 드릴 것은, 불만을 품은 취재원, 기자 본인도 알고 있던 빈틈, 그리고 제 의뢰인이 속였다고 암시한 기사입니다.
@@ -406,8 +406,8 @@
 
 > (자말이 계단 옆에서 이어폰을 꽂고 조앤의 신호를 기다린다.)
 
-112. JAMAL: "A jury of twelve was sworn today. Ms. Whitaker said the broadcast implied cheating. Lantern's lawyer said it did not." How's that, Joanne?
-    자말: "오늘 배심원 12명이 선서했습니다. 휘태커 변호사는 방송이 속임수를 암시했다고 했고, 랜턴 측 변호사는 아니라고 했습니다." 어때요, 조앤?
+112. JAMAL: "A jury of eight was sworn today. Ms. Whitaker said the broadcast implied cheating. Lantern's lawyer said it did not." How's that, Joanne?
+    자말: "오늘 배심원 8명이 선서했습니다. 휘태커 변호사는 방송이 속임수를 암시했다고 했고, 랜턴 측 변호사는 아니라고 했습니다." 어때요, 조앤?
 
 113. JOANNE: Balanced, sourced, and you didn't say "drama." Add that you work here and we'll run it.
     조앤: 균형 있고, 출처 있고, '대박' 소리도 없네. 여기 직원이라는 말 넣으면 나간다.
@@ -443,8 +443,8 @@
 122. DANA: Did you?
     데이나: 그랬어?
 
-123. MAYA: The next thing I said was that we didn't know why. I listened to the tape in November, twice.
-    마야: 바로 다음에 한 말이 이유는 모른다는 거였어. 11월에 녹음을 두 번 들었어.
+123. MAYA: The very same answer said we didn't know why. I listened to the tape in November, twice.
+    마야: 바로 그 답변에서 이유는 모른다고 했어. 11월에 녹음을 두 번 들었어.
 
 124. DANA: Then that's your answer, and you don't have to give it to me. Eat. What's Wednesday?
     데이나: 그럼 그게 네 답이고, 나한테는 안 해도 돼. 먹어. 수요일엔 뭐가 있어?

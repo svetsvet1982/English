@@ -1,4 +1,4 @@
-"""Build newsroom/pdf/Newsroom_S<n>.pdf: python3 newsroom/tools/build_pdf.py [season]"""
+"""Build newsroom/pdf/Newsroom_S<n>.pdf: python3 newsroom/tools/build_pdf.py [season|all]"""
 import html, pathlib, re, subprocess, sys, tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -46,11 +46,18 @@ def episode(path):
 
 
 season = sys.argv[1] if len(sys.argv) > 1 else "1"
-eps = [episode(p) for p in sorted((ROOT / f"S{season}").glob("ep*.md"))]
+seasons = [str(n) for n in range(1, 7)] if season == "all" else [season]
+toc, body, count = [], [], 0
+for n in seasons:
+    eps = [episode(p) for p in sorted((ROOT / f"S{n}").glob("ep*.md"))]
+    count += len(eps)
+    toc.append(f"<h3>시즌 {n}</h3>" + "".join(f"<p>{e(t)}</p>" for t, _ in eps))
+    body += [b for _, b in eps]
+label = "전체 시즌 1–6" if season == "all" else f"시즌 {season}"
 doc = (f'<!doctype html><meta charset="utf-8"><style>{CSS}</style><div class="cover">'
-       f'<h1>The Newsroom at Lantern Radio</h1><div>랜턴 라디오 뉴스룸 · 시즌 {season} · {len(eps)}화 · 영한 대역</div></div>'
-       f'<section><h2>차례</h2>{"".join(f"<p>{e(t)}</p>" for t, _ in eps)}</section>{"".join(b for _, b in eps)}')
-out = ROOT / "pdf" / f"Newsroom_S{season}.pdf"
+       f'<h1>The Newsroom at Lantern Radio</h1><div>랜턴 라디오 뉴스룸 · {label} · {count}화 · 영한 대역</div></div>'
+       f'<section><h2>차례</h2>{"".join(toc)}</section>{"".join(body)}')
+out = ROOT / "pdf" / ("Newsroom_S1-S6.pdf" if season == "all" else f"Newsroom_S{season}.pdf")
 out.parent.mkdir(exist_ok=True)
 js = """const {chromium}=require('playwright');(async()=>{const [s,d]=process.argv.slice(1);const b=await chromium.launch();
 const p=await b.newPage();await p.goto('file://'+s);await p.pdf({path:d,preferCSSPageSize:true,displayHeaderFooter:true,

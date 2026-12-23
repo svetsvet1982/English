@@ -251,8 +251,8 @@
 066. OSTRANDER: What else did you tell this person?
     오스트랜더: 그 사람에게 또 뭘 말했습니까?
 
-067. MAYA: I don't recall the exact words. I wrote down what I could that day, and the station reported the calls to police.
-    마야: 정확한 표현은 기억나지 않습니다. 그날 적을 수 있는 건 적었고, 방송국이 그 전화들을 경찰에 신고했습니다.
+067. MAYA: I don't recall the exact words. I wrote down what I could that day, and I reported the calls to the police.
+    마야: 정확한 표현은 기억나지 않습니다. 그날 적을 수 있는 건 적었고, 그 전화들은 제가 경찰에 신고했습니다.
 
 068. OSTRANDER: When you aired this story, did you know your source had been passed over for a promotion?
     오스트랜더: 이 기사를 방송할 때, 취재원이 승진에서 밀렸다는 걸 알았습니까?

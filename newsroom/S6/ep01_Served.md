@@ -131,7 +131,7 @@
     마야: 소장이요. 리처드 밴스가 우리를 고소했어요. 방송국하고 저를요. 명예훼손으로.
 
 031. DENISE: There it is. Thirteen words. Why did it take you forty seconds to reach them?
-    데니즈: 그거야. 몇 마디면 되잖아. 거기까지 왜 40초가 걸렸어?
+    데니즈: 그거야. 열세 단어. 거기까지 왜 40초가 걸렸어?
 
 032. MAYA: Because it hasn't sunk in yet. My mouth is running ahead of me.
     마야: 아직 실감이 안 나서요. 입이 저보다 먼저 달려요.
@@ -180,7 +180,7 @@
     마야: 몰라. 어쩌면. 배심원이 우리를 싫어하면 큰돈이 될 수도 있겠지.
 
 046. TOMMY: So should I stop unpacking the new microphones, or is that a personal decision?
-    토미: 그럼 새 마이크 포장 뜯는 거 멈춰? 아니면 그건 개인 선택이야?
+    토미: 그럼 새 마이크 포장 뜯는 거 멈춰요? 아니면 그건 개인 선택이에요?
 
 047. MAYA: Don't stop. I mean, I can't tell you that. They might take the microphones. Do they take microphones?
     마야: 멈추지 마요. 아니, 그건 제가 말 못 해요. 마이크를 가져갈 수도 있고. 마이크도 가져가요?
@@ -309,8 +309,8 @@
 085. MAYA: A complaint arrived this morning. Mr. Vance alleges our water story was false and defamatory. We haven't answered, and we don't know the schedule beyond that.
     마야: 오늘 아침 소장이 왔습니다. 밴스 씨는 저희 수돗물 보도가 허위이고 명예훼손이라고 주장합니다. 아직 답변 전이고 그 이후 일정은 모릅니다.
 
-086. DANIEL: Thank you. Aldridge will pay for the defense. We'll stand behind you.
-    대니얼: 고맙습니다. 방어 비용은 올드리지가 냅니다. 우리가 뒤를 받쳐 주겠습니다.
+086. DANIEL: Thank you. Aldridge will pay for the defense, along with our insurer. We'll stand behind you.
+    대니얼: 고맙습니다. 방어 비용은 올드리지가 보험사와 함께 냅니다. 우리가 뒤를 받쳐 주겠습니다.
 
 087. BERNIE: I'd like that engraved somewhere.
     버니: 그 말 어디 새겨 놓고 싶네.
@@ -417,8 +417,8 @@
 119. DANA: Both easy. Now the other box.
     데이나: 둘 다 쉽네. 이제 그 다른 칸.
 
-120. MAYA: I'm scared I got something wrong that I can't see. And that twelve people will see it. And that my mother will hear about it from a cousin.
-    마야: 내 눈에 안 보이는 뭔가를 틀렸을까 봐 무서워. 배심원 열두 명 눈에는 보일까 봐. 엄마가 사촌한테서 듣게 될까 봐.
+120. MAYA: I'm scared I got something wrong that I can't see. And that a jury will see it. And that my mother will hear about it from a cousin.
+    마야: 내 눈에 안 보이는 뭔가를 틀렸을까 봐 무서워. 배심원들 눈에는 보일까 봐. 엄마가 사촌한테서 듣게 될까 봐.
 
 121. DANA: The third one you can fix tonight. Call her.
     데이나: 세 번째는 오늘 밤에 해결할 수 있어. 전화해.
@@ -440,34 +440,34 @@
     엄마: 월요일에 전화를 다 하네. 누가 아프니?
 
 126. MAYA: Nobody. Something happened, and I want you to get it from me in the right order.
-    마야: 아무도 안 아파. 일이 하나 생겼는데, 엄마가 나한테서 순서대로 들었으면 해서.
+    마야: 아무도 안 아파요. 일이 하나 생겼는데, 엄마가 저한테서 순서대로 들었으면 해서요.
 
 127. MOM: Now I'm sitting down. Go ahead.
     엄마: 지금 앉았다. 말해 봐.
 
 128. MAYA: I got court papers this morning. The head of the water company says our story damaged his reputation. It's a civil case, not a criminal one.
-    마야: 오늘 아침에 법원 서류를 받았어. 수도 회사 사장이 우리 보도 때문에 명예가 훼손됐대. 형사가 아니라 민사 사건이야.
+    마야: 오늘 아침에 법원 서류를 받았어요. 수도 회사 사장이 우리 보도 때문에 명예가 훼손됐대요. 형사가 아니라 민사 사건이에요.
 
 129. MOM: So nobody's coming to take you away?
     엄마: 그럼 누가 널 잡아가는 건 아니지?
 
 130. MAYA: No. It's about money and about whether we were careful. I don't know how it ends. The station has a lawyer.
-    마야: 아니야. 돈 문제고, 우리가 조심했느냐의 문제야. 어떻게 끝날지는 몰라. 방송국에 변호사가 있어.
+    마야: 아니에요. 돈 문제고, 우리가 조심했느냐의 문제예요. 어떻게 끝날지는 몰라요. 방송국에 변호사가 있어요.
 
 131. MOM: Were you careful?
     엄마: 조심했니?
 
 132. MAYA: I think we were. A lot of people are going to check that now, very slowly.
-    마야: 그랬다고 생각해. 이제 많은 사람이 그걸 아주 천천히 확인하겠지.
+    마야: 그랬다고 생각해요. 이제 많은 사람이 그걸 아주 천천히 확인하겠죠.
 
 133. MOM: Do you need money?
     엄마: 돈 필요하니?
 
 134. MAYA: No. I need you not to read the comments.
-    마야: 아니. 엄마가 댓글을 안 읽었으면 좋겠어.
+    마야: 아니요. 엄마가 댓글을 안 읽었으면 좋겠어요.
 
 135. MOM: I don't know where they keep them.
     엄마: 그게 어디 있는지도 모른다.
 
 136. MAYA: Wonderful. Please never find out.
-    마야: 훌륭해. 제발 영원히 알아내지 마.
+    마야: 훌륭해요. 제발 영원히 알아내지 마세요.

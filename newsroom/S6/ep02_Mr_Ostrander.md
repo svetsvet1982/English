@@ -115,8 +115,8 @@
 027. MAYA: Okay, but we told the truth. So we win. That's the summary, right?
     마야: 네, 그래도 우린 진실을 말했잖아요. 그러니까 이기는 거죠. 그게 요약 맞죠?
 
-028. OSTRANDER: It is a summary. It is not mine. You've dropped the implication, the harm, the standard and the twelve strangers.
-    오스트랜더: 요약이긴 합니다. 제 말의 요약은 아니군요. 암시도, 피해도, 입증 기준도, 낯선 사람 열두 명도 빠졌습니다.
+028. OSTRANDER: It is a summary. It is not mine. You've dropped the implication, the harm, the standard and the eight strangers.
+    오스트랜더: 요약이긴 합니다. 제 말의 요약은 아니군요. 암시도, 피해도, 입증 기준도, 낯선 사람 여덟 명도 빠졌습니다.
 
 029. FRANK: You ran to the end of the movie. Sit through the middle.
     프랭크: 영화 끝으로 뛰어갔군. 중간도 앉아서 봐.
@@ -318,8 +318,8 @@
 090. OSTRANDER: And when did you learn about the promotion?
     오스트랜더: 승진 건은 언제 알았습니까?
 
-091. MAYA: In early September. Frank found it on the company's own website. I asked the source directly, and they admitted it.
-    마야: 9월 초에요. 프랭크가 회사 홈페이지에서 찾았어요. 제가 취재원에게 직접 물었고 인정했어요.
+091. MAYA: In late August. Frank found it on the company's own website. I asked the source directly, and they admitted it.
+    마야: 8월 말에요. 프랭크가 회사 홈페이지에서 찾았어요. 제가 취재원에게 직접 물었고 인정했어요.
 
 092. OSTRANDER: And they admitted it easily?
     오스트랜더: 순순히 인정했습니까?
@@ -393,7 +393,7 @@
     버니: 돈은 자기 결정이고 우리 말은 프랭크 결정이래요. 둘 다 걸린 합의는 둘 다 필요하고.
 
 115. FRANK: Then tell Whitaker we'll talk about anything that doesn't require us to say something we don't believe.
-    프랭크: 그럼 휘태커한테 전해. 우리가 믿지 않는 말을 하라는 것만 아니면 뭐든 얘기하겠다고.
+    프랭크: 그럼 휘태커한테 전해 주세요. 우리가 믿지 않는 말을 하라는 것만 아니면 뭐든 얘기하겠다고요.
 
 116. OSTRANDER: I will phrase that with somewhat more upholstery.
     오스트랜더: 거기에 쿠션을 좀 더 대서 전하겠습니다.

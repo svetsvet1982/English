@@ -95,7 +95,7 @@
 026. OSTRANDER: Then that is my problem, and I have a word for it. Your job is not to win. Your job is to be accurate.
     오스트랜더: 그건 제 문제이고, 거기엔 제가 쓰는 말이 있습니다. 당신 일은 이기는 게 아닙니다. 정확한 겁니다.
 027. DENISE: And if she builds something false into the question, don't swallow it to be polite.
-    데니즈: 질문에 틀린 전제를 끼워 넣으면 예의 차린다고 삼키지 마요.
+    데니즈: 질문에 틀린 전제를 끼워 넣으면 예의 차린다고 삼키지 마.
 028. MAYA: "I wouldn't put it that way."
     마야: "저는 그렇게 표현하지 않겠습니다."
 029. OSTRANDER: Precisely. One sentence of correction, if needed. No speech about the public interest.
@@ -111,14 +111,14 @@
 034. MAYA: I still would.
     마야: 지금도 같아요.
 035. DENISE: Here's your water. Small sips. It buys you the pause, too.
-    데니즈: 물 받아요. 조금씩 마셔. 그게 한 박자도 벌어 줘.
+    데니즈: 물 받아. 조금씩 마셔. 그게 한 박자도 벌어 줘.
 
 ## Scene 4 — 주신문 (3호 법정, 9시)
 
-> (배심원 여덟 명이 자리를 잡는다. 리처드 밴스는 원고석에서 메모지를 가지런히 놓는다.)
+> (전날 원고 측이 입증을 마쳤고, 피고 측 첫 증인은 마야다. 배심원 여덟 명과 예비 두 명이 자리를 잡는다. 리처드 밴스는 원고석에서 메모지를 가지런히 놓는다.)
 
-036. JUDGE IMANI: Ms. Collins, you understand you remain under oath until you are excused?
-    이마니 판사: 콜린스 씨, 증인석에서 내려와도 좋다고 할 때까지 선서가 유효한 것을 이해하십니까?
+036. JUDGE IMANI: Ms. Collins, you understand you are under oath until you are excused?
+    이마니 판사: 콜린스 씨, 증인석에서 내려와도 좋다고 할 때까지 선서가 유효하다는 것을 이해하십니까?
 037. MAYA: I do, Your Honor.
     마야: 네, 재판장님.
 038. OSTRANDER: When you went on the air on September eighteenth, did you believe what you said was true?
@@ -146,7 +146,13 @@
     오스트랜더: 보도하지 않고 남겨 둔 자료가 있었습니까?
 049. MAYA: Yes. An email, and several details about people. The story didn't need them, and some of them could have hurt someone.
     마야: 네. 이메일 한 통과 사람들에 관한 몇 가지 세부 사항입니다. 기사에 필요 없었고, 일부는 누군가에게 해가 될 수 있었습니다.
-050. OSTRANDER: Nothing further at this time.
+050. OSTRANDER: One more. Is there anything you did that summer that you regret?
+    오스트랜더: 하나 더 묻겠습니다. 그해 여름에 한 일 중 후회하는 것이 있습니까?
+
+051. MAYA: Yes. A caller pushed me, and I told him we had lab sheets. I reported the calls to police, case twenty-six, forty-four eighteen.
+    마야: 네. 전화를 건 사람이 저를 몰아붙였고, 저는 실험실 결과지가 있다고 말했습니다. 그 전화들은 경찰에 신고했고, 접수 번호는 26-4418입니다.
+
+052. OSTRANDER: Nothing further at this time.
     오스트랜더: 지금은 더 묻지 않겠습니다.
 
 
@@ -154,206 +160,206 @@
 
 > (로런 휘태커가 천천히 일어난다. 목소리는 부드럽고, 손에는 서류 한 장뿐이다.)
 
-051. WHITAKER: Good morning, Ms. Collins. That summer, you filed a police report about a phone call. Is that right?
-    휘태커: 좋은 아침입니다, 콜린스 씨. 그해 여름에 전화 한 통에 관해 경찰에 신고하셨지요. 맞습니까?
-052. MAYA: Yes. A man called my desk. He knew which bus I took, and it frightened me, and I reported it the same day after talking to my editor.
+053. MS. WHITAKER: Good morning, Ms. Collins. That summer, you filed a police report about a phone call. Is that right?
+    휘태커 변호사: 좋은 아침입니다, 콜린스 씨. 그해 여름에 전화 한 통에 관해 경찰에 신고하셨지요. 맞습니까?
+054. MAYA: Yes. A man called my desk. He knew which bus I took, and it frightened me, and I reported it the same day after talking to my editor.
     마야: 네. 어떤 남자가 제 자리로 전화했습니다. 제가 타는 버스를 알고 있었고, 무서웠고, 편집장과 상의한 뒤 그날 바로 신고했습니다.
-053. WHITAKER: I'm sorry that happened. Did you tell that caller, "We've got lab sheets"?
-    휘태커: 그런 일을 겪으셨다니 유감입니다. 그 전화 건 사람에게 "우리한테 실험실 결과지가 있다"고 말했습니까?
-054. MAYA: Well, you have to understand, he was trying to get me to react. I'd had maybe four hours of sleep, and I was new to calls like that.
+055. MS. WHITAKER: I'm sorry that happened. Did you tell that caller, "We've got lab sheets"?
+    휘태커 변호사: 그런 일을 겪으셨다니 유감입니다. 그 전화 건 사람에게 "우리한테 실험실 결과지가 있다"고 말했습니까?
+056. MAYA: Well, you have to understand, he was trying to get me to react. I'd had maybe four hours of sleep, and I was new to calls like that.
     마야: 그게, 이해하셔야 하는 게, 그 사람은 제 반응을 끌어내려 했습니다. 저는 네 시간쯤밖에 못 잤고, 그런 전화는 처음이라...
-055. WHITAKER: I understand. Did you say it?
-    휘태커: 이해합니다. 그 말을 했습니까?
-056. MAYA: I said it, but I hadn't said from whom, and nothing had aired, and honestly anyone could guess a water story involves a lab.
+057. MS. WHITAKER: I understand. Did you say it?
+    휘태커 변호사: 이해합니다. 그 말을 했습니까?
+058. MAYA: I said it, but I hadn't said from whom, and nothing had aired, and honestly anyone could guess a water story involves a lab.
     마야: 했지만 누구한테서 받았는지는 말하지 않았고, 방송도 전이었고, 솔직히 수돗물 기사에 실험실이 나올 거라는 건 누구나 짐작할 수 있고요.
-057. JUDGE IMANI: Ms. Collins. Counsel asked whether you said it. Please answer the question you are asked.
+059. JUDGE IMANI: Ms. Collins. Counsel asked whether you said it. Please answer the question you are asked.
     이마니 판사: 콜린스 씨. 대리인은 그 말을 했는지 물었습니다. 받은 질문에 답해 주십시오.
-058. MAYA: I'm sorry, Your Honor. Yes.
+060. MAYA: I'm sorry, Your Honor. Yes.
     마야: 죄송합니다, 재판장님. 네, 했습니다.
-059. WHITAKER: So a reporter who says she checks everything told an anonymous man what she had before she'd finished checking it. Careless, wasn't it?
-    휘태커: 그러니까 모든 걸 확인한다는 기자가, 확인이 끝나기도 전에 익명의 남자에게 뭘 갖고 있는지 말한 거군요. 부주의했지요?
-060. MAYA: I don't think it's fair to call a person careless when someone's threatening her on the phone and—
+061. MS. WHITAKER: So a reporter who says she checks everything told an anonymous man what she had before she'd finished checking it. Careless, wasn't it?
+    휘태커 변호사: 그러니까 모든 걸 확인한다는 기자가, 확인이 끝나기도 전에 익명의 남자에게 뭘 갖고 있는지 말한 거군요. 부주의했지요?
+062. MAYA: I don't think it's fair to call a person careless when someone's threatening her on the phone and—
     마야: 전화로 협박당하는 사람한테 부주의하다고 하는 건 공정하지 않다고 생각합니다, 게다가...
-061. OSTRANDER: Objection. Argumentative.
+063. OSTRANDER: Objection. Argumentative.
     오스트랜더: 이의 있습니다. 논쟁적인 질문입니다.
-062. JUDGE IMANI: Sustained. We will take ten minutes. Ms. Collins, you are not to discuss your testimony during the break.
+064. JUDGE IMANI: Sustained. We will take ten minutes. Ms. Collins, you are not to discuss your testimony during the break.
     이마니 판사: 인정합니다. 10분 휴정합니다. 콜린스 씨, 휴정 중에 증언 내용을 상의해서는 안 됩니다.
 
 ## Scene 6 — 휴정 (법정 앞 창가)
 
 > (마야가 창틀을 붙잡고 선다. 데니즈가 옆에 서지만 증언 얘기는 꺼내지 않는다.)
 
-063. MAYA: I could use a minute. My chest is tight.
+065. MAYA: I could use a minute. My chest is tight.
     마야: 잠깐만 숨 좀 돌려야겠어요. 가슴이 답답해요.
-064. DENISE: Take it. Inhaler first. I'm not allowed to talk about in there, so I'll talk about soup.
-    데니즈: 돌려요. 흡입기부터. 법정 안 얘기는 못 하니까 수프 얘기를 할게.
-065. MAYA: Please. Talk about soup.
+066. DENISE: Take it. Inhaler first. I'm not allowed to talk about in there, so I'll talk about soup.
+    데니즈: 돌려. 흡입기부터. 법정 안 얘기는 못 하니까 수프 얘기를 할게.
+067. MAYA: Please. Talk about soup.
     마야: 제발요. 수프 얘기 해 주세요.
-066. DENISE: Lentil. I make it on Sundays. I put in one thing at a time and wait before I add the next.
-    데니즈: 렌틸 수프. 일요일마다 끓여요. 한 번에 하나만 넣고, 다음 걸 넣기 전에 기다려.
-067. MAYA: That's not really about soup, is it?
+068. DENISE: Lentil. I make it on Sundays. I put in one thing at a time and wait before I add the next.
+    데니즈: 렌틸 수프. 일요일마다 끓여. 한 번에 하나만 넣고, 다음 걸 넣기 전에 기다려.
+069. MAYA: That's not really about soup, is it?
     마야: 그거 수프 얘기 아니죠?
 
-068. DENISE: It's entirely about soup. If you hear something else, that's between you and your lungs.
-    데니즈: 순전히 수프 얘기예요. 다르게 들리면 그건 본인 폐하고 상의할 일이고.
-069. MAYA: And if the soup gets argued with?
+070. DENISE: It's entirely about soup. If you hear something else, that's between you and your lungs.
+    데니즈: 순전히 수프 얘기야. 다르게 들리면 그건 네 폐하고 상의할 일이고.
+071. MAYA: And if the soup gets argued with?
     마야: 수프가 시비를 걸면요?
-070. DENISE: The soup doesn't argue back. It stays soup, and it lets somebody else do the stirring.
+072. DENISE: The soup doesn't argue back. It stays soup, and it lets somebody else do the stirring.
     데니즈: 수프는 말대꾸를 안 해. 그냥 수프로 있으면서 젓는 건 다른 사람한테 맡기지.
 
 > (Maya, 속으로) 질문 하나에 답 하나. 그리고 멈추기. 내가 길게 말할 때마다 저쪽은 다음 질문거리를 얻었다.
 
-071. CLERK: Court's resuming. Everyone on this case, please come back in.
+073. CLERK: Court's resuming. Everyone on this case, please come back in.
     법원 서기: 재판 재개합니다. 이 사건 관계자분들은 들어와 주세요.
 
 ## Scene 7 — 반대신문, 두 번째 (3호 법정)
 
 > (마야가 증인석에 다시 앉는다. 물컵을 한 모금 마시고 컵을 내려놓는다.)
 
-072. WHITAKER: Before September eighteenth, did you know your source had a personal grievance against the company?
-    휘태커: 9월 18일 전에, 취재원이 회사에 개인적인 불만이 있다는 걸 알았습니까?
-073. OSTRANDER: Your Honor, we ask that the witness be allowed to answer without any detail that would identify a person.
+074. MS. WHITAKER: Before September eighteenth, did you know your source had a personal grievance against the company?
+    휘태커 변호사: 9월 18일 전에, 취재원이 회사에 개인적인 불만이 있다는 걸 알았습니까?
+075. OSTRANDER: Your Honor, we ask that the witness be allowed to answer without any detail that would identify a person.
     오스트랜더: 재판장님, 사람이 특정될 만한 세부 사항 없이 답할 수 있게 해 주시기 바랍니다.
-074. JUDGE IMANI: So ordered. Yes or no to begin with, Ms. Collins.
+076. JUDGE IMANI: So ordered. Yes or no to begin with, Ms. Collins.
     이마니 판사: 그렇게 하겠습니다. 콜린스 씨, 우선 예, 아니요로 답하십시오.
-075. MAYA: Yes.
+077. MAYA: Yes.
     마야: 네.
-076. WHITAKER: A grievance serious enough that you questioned the person about it?
-    휘태커: 당사자에게 따져 물을 만큼 심각한 불만이었습니까?
-077. MAYA: Yes. I asked directly, and the person admitted it.
+078. MS. WHITAKER: A grievance serious enough that you questioned the person about it?
+    휘태커 변호사: 당사자에게 따져 물을 만큼 심각한 불만이었습니까?
+079. MAYA: Yes. I asked directly, and the person admitted it.
     마야: 네. 직접 물었고, 그 사람이 인정했습니다.
-078. WHITAKER: Had that person also let you believe something about the samples that turned out to be incomplete?
-    휘태커: 그 사람은 시료에 관해, 나중에 보니 불완전했던 것을 당신이 믿게 두기도 했지요?
-079. MAYA: Yes. About two samples.
+080. MS. WHITAKER: Had that person also let you believe something about the samples that turned out to be incomplete?
+    휘태커 변호사: 그 사람은 시료에 관해, 나중에 보니 불완전했던 것을 당신이 믿게 두기도 했지요?
+081. MAYA: Yes. About two samples.
     마야: 네. 시료 두 개에 관해서였습니다.
-080. WHITAKER: And knowing that, you went on the air anyway.
-    휘태커: 그걸 알고도 방송에 나간 거군요.
-081. MAYA: We went on the air after we tested the documents without relying on that person's word.
+082. MS. WHITAKER: And knowing that, you went on the air anyway.
+    휘태커 변호사: 그걸 알고도 방송에 나간 거군요.
+083. MAYA: We went on the air after we tested the documents without relying on that person's word.
     마야: 그 사람 말에 기대지 않고 문서를 검증한 뒤에 방송했습니다.
-082. WHITAKER: Meaning what, in practice?
-    휘태커: 실제로 무슨 뜻입니까?
-083. MAYA: We removed the two disputed samples and ran it again. The result was still over the legal limit.
+084. MS. WHITAKER: Meaning what, in practice?
+    휘태커 변호사: 실제로 무슨 뜻입니까?
+085. MAYA: We removed the two disputed samples and ran it again. The result was still over the legal limit.
     마야: 문제 된 두 개를 빼고 다시 계산했습니다. 결과는 여전히 법정 기준 초과였습니다.
-084. WHITAKER: You told listeners the figure was twenty-four. That isn't a number any laboratory or agency published, is it?
-    휘태커: 청취자에게 수치가 24라고 하셨지요. 어떤 실험실이나 기관도 발표한 적 없는 숫자 아닙니까?
-085. MAYA: No. It's our calculation from the original results.
+086. MS. WHITAKER: You told listeners the figure was twenty-four. That isn't a number any laboratory or agency published, is it?
+    휘태커 변호사: 청취자에게 수치가 24라고 하셨지요. 어떤 실험실이나 기관도 발표한 적 없는 숫자 아닙니까?
+087. MAYA: No. It's our calculation from the original results.
     마야: 아닙니다, 발표된 적 없습니다. 원본 결과로 저희가 계산한 값입니다.
-086. WHITAKER: Your calculation. How does a reporter with no science degree arrive at it?
-    휘태커: 당신들의 계산. 이공계 학위도 없는 기자가 어떻게 그 값에 도달합니까?
-087. MAYA: You line up all sixty results from lowest to highest and take the fifty-fourth. That's the ninetieth percentile, the measure the company itself reports.
+088. MS. WHITAKER: Your calculation. How does a reporter with no science degree arrive at it?
+    휘태커 변호사: 당신들의 계산. 이공계 학위도 없는 기자가 어떻게 그 값에 도달합니까?
+089. MAYA: You line up all sixty results from lowest to highest and take the fifty-fourth. That's the ninetieth percentile, the measure the company itself reports.
     마야: 결과 60개를 낮은 것부터 줄 세우고 54번째를 봅니다. 그게 90번째 백분위수이고, 회사가 발표하는 것과 같은 지표입니다.
-088. WHITAKER: And your broadcast said, and I quote, "With all sixty original results, the figure is twenty-four." So the company's number was false.
-    휘태커: 방송에서 이렇게 말했지요. "원본 결과 60개를 모두 넣으면 24입니다." 그러니까 회사 숫자가 거짓이라는 거군요.
-089. MAYA: I wouldn't put it that way. The company's nine leaves fourteen results out or redone. Our figure puts the originals back. We said which was which.
+090. MS. WHITAKER: And your broadcast said, and I quote, "With all sixty original results, the figure is twenty-four." So the company's number was false.
+    휘태커 변호사: 방송에서 이렇게 말했지요. "원본 결과 60개를 모두 넣으면 24입니다." 그러니까 회사 숫자가 거짓이라는 거군요.
+091. MAYA: I wouldn't put it that way. The company's nine leaves fourteen results out or redone. Our figure puts the originals back. We said which was which.
     마야: 저는 그렇게 표현하지 않겠습니다. 회사의 9는 결과 14개를 빼거나 다시 뜬 것이고, 저희 수치는 원본을 다시 넣은 것입니다. 어느 쪽인지 밝혔습니다.
-090. WHITAKER: You put the two numbers side by side so people would think someone had cooked the books.
-    휘태커: 사람들이 누가 장부를 조작했다고 생각하도록 두 숫자를 나란히 놓은 겁니다.
-091. MAYA: I put them side by side so people could compare them.
+092. MS. WHITAKER: You put the two numbers side by side so people would think someone had cooked the books.
+    휘태커 변호사: 사람들이 누가 장부를 조작했다고 생각하도록 두 숫자를 나란히 놓은 겁니다.
+093. MAYA: I put them side by side so people could compare them.
     마야: 비교할 수 있도록 나란히 놓았습니다.
-092. WHITAKER: Surely you knew what a mother at her kitchen sink would conclude.
-    휘태커: 부엌 싱크대 앞의 어머니가 어떤 결론을 내릴지는 분명 아셨겠지요.
-093. MAYA: I knew she might have questions. We told her we didn't know why the samples were excluded.
+094. MS. WHITAKER: Surely you knew what a mother at her kitchen sink would conclude.
+    휘태커 변호사: 부엌 싱크대 앞의 어머니가 어떤 결론을 내릴지는 분명 아셨겠지요.
+095. MAYA: I knew she might have questions. We told her we didn't know why the samples were excluded.
     마야: 궁금한 점이 생길 수는 있다고 봤습니다. 시료가 왜 제외됐는지는 저희도 모른다고 말했습니다.
-094. WHITAKER: Isn't that the oldest trick there is? Raise the suspicion, then say you don't know?
-    휘태커: 그건 가장 오래된 수법 아닙니까? 의심을 일으켜 놓고 모른다고 하는 것 말입니다.
-095. MAYA: No. We didn't say why, because we didn't know why.
+096. MS. WHITAKER: Isn't that the oldest trick there is? Raise the suspicion, then say you don't know?
+    휘태커 변호사: 그건 가장 오래된 수법 아닙니까? 의심을 일으켜 놓고 모른다고 하는 것 말입니다.
+097. MAYA: No. We didn't say why, because we didn't know why.
     마야: 아닙니다. 이유를 몰랐기 때문에 이유를 말하지 않았습니다.
-096. WHITAKER: But you had suspicions of your own, didn't you? You said so to your editor.
-    휘태커: 하지만 본인은 의심이 있었지요? 편집자에게 그렇게 말했고요.
-097. MAYA: Would you repeat the question, please? I want to be sure which conversation you mean.
+098. MS. WHITAKER: But you had suspicions of your own, didn't you? You said so to your editor.
+    휘태커 변호사: 하지만 본인은 의심이 있었지요? 편집자에게 그렇게 말했고요.
+099. MAYA: Would you repeat the question, please? I want to be sure which conversation you mean.
     마야: 질문을 다시 말씀해 주시겠습니까? 어느 대화를 말씀하시는지 확실히 하고 싶습니다.
-098. WHITAKER: Your notes of September fourteenth. Exhibit twenty-two. "Looks deliberate?" In your handwriting, with a question mark.
-    휘태커: 9월 14일 취재 메모입니다. 증거 22호. "의도적으로 보이나?" 본인 글씨이고, 물음표가 있습니다.
+100. MS. WHITAKER: Your notes of September fourteenth. Exhibit twenty-two. "Looks deliberate?" In your handwriting, with a question mark.
+    휘태커 변호사: 9월 14일 취재 메모입니다. 증거 22호. "의도적으로 보이나?" 본인 글씨이고, 물음표가 있습니다.
 
 > (화면에 수첩 한 장이 뜬다. 배심원 두 명이 몸을 앞으로 기울인다. 마야는 속으로 둘을 센다.)
 
-099. MAYA: Yes, that's mine. To the best of my recollection, I wrote it after reading the spreadsheet for the third time.
+101. MAYA: Yes, that's mine. To the best of my recollection, I wrote it after reading the spreadsheet for the third time.
     마야: 네, 제 글씨입니다. 제 기억으로는 스프레드시트를 세 번째 읽고 나서 쓴 겁니다.
-100. WHITAKER: So you thought it was deliberate.
-    휘태커: 그러니까 의도적이라고 생각했군요.
-101. MAYA: That's not quite what I said. It's a question I wrote to myself, and we couldn't answer it.
+102. MS. WHITAKER: So you thought it was deliberate.
+    휘태커 변호사: 그러니까 의도적이라고 생각했군요.
+103. MAYA: That's not quite what I said. It's a question I wrote to myself, and we couldn't answer it.
     마야: 제가 한 말과는 조금 다릅니다. 저 자신에게 던진 질문이었고, 답을 찾지 못했습니다.
-102. WHITAKER: And because you couldn't answer it, you let the audience answer it for you.
-    휘태커: 답을 못 찾으니 청취자가 대신 답하게 둔 거고요.
-103. MAYA: Because we couldn't answer it, we left it out.
+104. MS. WHITAKER: And because you couldn't answer it, you let the audience answer it for you.
+    휘태커 변호사: 답을 못 찾으니 청취자가 대신 답하게 둔 거고요.
+105. MAYA: Because we couldn't answer it, we left it out.
     마야: 답을 못 찾았기 때문에 뺐습니다.
-104. WHITAKER: Left it out, or left it hanging? When you said the company hadn't explained the samples one by one—
-    휘태커: 뺀 겁니까, 매달아 둔 겁니까? 회사가 시료를 하나하나 설명하지 않았다고 했을 때...
-105. MAYA: May I finish my answer? I hadn't quite got to the end of the last one.
+106. MS. WHITAKER: Left it out, or left it hanging? When you said the company hadn't explained the samples one by one—
+    휘태커 변호사: 뺀 겁니까, 매달아 둔 겁니까? 회사가 시료를 하나하나 설명하지 않았다고 했을 때...
+107. MAYA: May I finish my answer? I hadn't quite got to the end of the last one.
     마야: 답변을 마저 해도 되겠습니까? 앞 답변이 다 끝나지 않았습니다.
-106. JUDGE IMANI: You may.
+108. JUDGE IMANI: You may.
     이마니 판사: 하십시오.
-107. MAYA: Nothing about intent went into the script. Not as a statement, and not as a question.
+109. MAYA: Nothing about intent went into the script. Not as a statement, and not as a question.
     마야: 의도에 관한 것은 원고에 하나도 넣지 않았습니다. 단정으로도, 질문으로도요.
 
 ## Scene 8 — 이름 (3호 법정)
 
 > (휘태커가 서류를 내려놓고 배심원석 쪽으로 반걸음 옮긴다.)
 
-108. WHITAKER: This jury is being asked to trust a person it has heard nothing about. Who gave you those documents, Ms. Collins?
-    휘태커: 배심원단은 아무것도 들은 바 없는 사람을 믿으라는 요청을 받고 있습니다. 그 문서를 누가 줬습니까, 콜린스 씨?
-109. MAYA: I respectfully decline to identify my source.
+110. MS. WHITAKER: This jury is being asked to trust a person it has heard nothing about. Who gave you those documents, Ms. Collins?
+    휘태커 변호사: 배심원단은 아무것도 들은 바 없는 사람을 믿으라는 요청을 받고 있습니다. 그 문서를 누가 줬습니까, 콜린스 씨?
+111. MAYA: I respectfully decline to identify my source.
     마야: 죄송하지만 취재원 공개는 거부합니다.
-110. WHITAKER: Your Honor, she's defending the story with a witness we can't examine. We ask that she be directed to answer.
-    휘태커: 재판장님, 증인은 저희가 신문할 수 없는 사람을 내세워 기사를 방어하고 있습니다. 답하도록 명령해 주십시오.
-111. OSTRANDER: The documents have been examined, produced and tested, Your Honor. The privilege exists for precisely this question.
+112. MS. WHITAKER: Your Honor, she's defending the story with a witness we can't examine. We ask that she be directed to answer.
+    휘태커 변호사: 재판장님, 증인은 저희가 신문할 수 없는 사람을 내세워 기사를 방어하고 있습니다. 답하도록 명령해 주십시오.
+113. OSTRANDER: The documents have been examined, produced and tested, Your Honor. The privilege exists for precisely this question.
     오스트랜더: 문서는 검토되고, 제출되고, 검증됐습니다, 재판장님. 취재원 특권은 바로 이런 질문을 위해 있습니다.
-112. JUDGE IMANI: Ms. Whitaker, can you show that the name is necessary and that you cannot get the information any other way?
+114. JUDGE IMANI: Ms. Whitaker, can you show that the name is necessary and that you cannot get the information any other way?
     이마니 판사: 휘태커 대리인, 그 이름이 꼭 필요하고 다른 방법으로는 정보를 얻을 수 없다는 점을 보일 수 있습니까?
-113. WHITAKER: Not beyond what's in our motion, Your Honor.
-    휘태커: 신청서에 적은 것 이상은 없습니다, 재판장님.
-114. JUDGE IMANI: Then the court recognizes the reporter's privilege. The witness will not be required to answer.
+115. MS. WHITAKER: Not beyond what's in our motion, Your Honor.
+    휘태커 변호사: 신청서에 적은 것 이상은 없습니다, 재판장님.
+116. JUDGE IMANI: Then the court recognizes the reporter's privilege. The witness will not be required to answer.
     이마니 판사: 그렇다면 본 법정은 기자의 취재원 보호 특권을 인정합니다. 증인은 답할 의무가 없습니다.
 
 > (마야는 숨을 내쉬지 않으려 애쓴다. 배심원 앞에서 안도한 얼굴을 보이고 싶지 않다.)
 
-115. WHITAKER: One last thing. You told the police you'd said "lab sheets" to that caller. Looking back, was that a mistake?
-    휘태커: 마지막으로 하나만. 그 전화 건 사람에게 "실험실 결과지"를 말했다고 경찰에 진술했지요. 돌이켜 보면 실수였습니까?
-116. MAYA: Yes, and I should not have.
+117. MS. WHITAKER: One last thing. You told the police you'd said "lab sheets" to that caller. Looking back, was that a mistake?
+    휘태커 변호사: 마지막으로 하나만. 그 전화 건 사람에게 "실험실 결과지"를 말했다고 경찰에 진술했지요. 돌이켜 보면 실수였습니까?
+118. MAYA: Yes, and I should not have.
     마야: 네, 그러지 말았어야 했습니다.
 
-117. WHITAKER: No further questions.
-    휘태커: 더 묻지 않겠습니다.
-118. JUDGE IMANI: Redirect, Mr. Ostrander?
+119. MS. WHITAKER: No further questions.
+    휘태커 변호사: 더 묻지 않겠습니다.
+120. JUDGE IMANI: Redirect, Mr. Ostrander?
     이마니 판사: 재신문하시겠습니까, 오스트랜더 대리인?
-119. OSTRANDER: Briefly. Ms. Collins, after that telephone call, did you change one figure in your story?
+121. OSTRANDER: Briefly. Ms. Collins, after that telephone call, did you change one figure in your story?
     오스트랜더: 짧게 하겠습니다. 콜린스 씨, 그 전화 이후에 기사의 수치를 하나라도 바꿨습니까?
-120. MAYA: No. We checked them again, and they held.
+122. MAYA: No. We checked them again, and they held.
     마야: 아닙니다. 다시 확인했고, 그대로였습니다.
-121. OSTRANDER: The question mark in your notes. What did you do with it?
+123. OSTRANDER: The question mark in your notes. What did you do with it?
     오스트랜더: 메모의 그 물음표는 어떻게 했습니까?
-122. MAYA: I took it to my editors. We couldn't answer it, so it never got near the script.
+124. MAYA: I took it to my editors. We couldn't answer it, so it never got near the script.
     마야: 편집자들에게 가져갔습니다. 답할 수 없어서 원고 근처에도 가지 않았습니다.
-123. OSTRANDER: Thank you. That is all.
+125. OSTRANDER: Thank you. That is all.
     오스트랜더: 감사합니다. 이상입니다.
-124. MAYA: Your Honor, let me correct something I said a moment ago. I said four hours of sleep. I don't actually know the number.
+126. MAYA: Your Honor, let me correct something I said a moment ago. I said four hours of sleep. I don't actually know the number.
     마야: 재판장님, 방금 한 말을 하나 바로잡겠습니다. 네 시간 잤다고 했는데, 사실 정확히 몇 시간인지는 모릅니다.
-125. JUDGE IMANI: So noted. You may step down.
+127. JUDGE IMANI: So noted. You may step down.
     이마니 판사: 기록하겠습니다. 내려가도 좋습니다.
 
 ## Scene 9 — 돌아가는 열차 (라이트레일, 저녁 6시)
 
 > (프랭크가 손잡이를 잡고 마야 옆에 서 있다. 차창에 성에가 끼었다.)
 
-126. FRANK: I've been told you're not allowed to hear how you did. So I'll just stand here.
+128. FRANK: I've been told you're not allowed to hear how you did. So I'll just stand here.
     프랭크: 잘했는지 말해 주면 안 된다더군. 그러니 그냥 서 있겠어.
-127. MAYA: The judge excused me. You can talk. Carefully.
+129. MAYA: The judge excused me. You can talk. Carefully.
     마야: 판사가 내려가라고 했어요. 말하셔도 돼요. 조심스럽게.
-128. FRANK: The morning was bad. The afternoon was good. You stopped trying to get them to like you.
+130. FRANK: The morning was bad. The afternoon was good. You stopped trying to get them to like you.
     프랭크: 오전은 엉망이었어. 오후는 좋았고. 사람들 마음에 들려는 걸 그만두더라.
-129. MAYA: That question mark is going to follow me around.
+131. MAYA: That question mark is going to follow me around.
     마야: 그 물음표는 한참 저를 따라다닐 거예요.
-130. FRANK: Maybe. A reporter's allowed to wonder. She's just not allowed to broadcast the wondering.
+132. FRANK: Maybe. A reporter's allowed to wonder. She's just not allowed to broadcast the wondering.
     프랭크: 그럴지도. 기자는 궁금해해도 돼. 그 궁금증을 방송하면 안 될 뿐이지.
-131. MAYA: Did Mr. Vance look at you at all?
+133. MAYA: Did Mr. Vance look at you at all?
     마야: 밴스 씨가 그쪽을 한 번이라도 봤어요?
-132. FRANK: Once. He looked tired. It's his name on that complaint, and I expect he thinks he's right.
+134. FRANK: Once. He looked tired. It's his name on that complaint, and I expect he thinks he's right.
     프랭크: 한 번. 피곤해 보이더군. 소장에 이름을 올린 건 그 사람이고, 본인이 옳다고 생각할 거야.
-133. MAYA: He probably does. That's the part I can't argue him out of.
+135. MAYA: He probably does. That's the part I can't argue him out of.
     마야: 아마 그럴 거예요. 그건 제가 말로 바꿀 수 없는 부분이고요.
-134. FRANK: Text your roommate. You've checked your phone three times.
+136. FRANK: Text your roommate. You've checked your phone three times.
     프랭크: 룸메이트한테 문자 보내. 전화를 세 번이나 들여다봤어.
-135. MAYA: She asked for one word. I'm trying to choose it.
+137. MAYA: She asked for one word. I'm trying to choose it.
     마야: 한 단어만 보내라고 했거든요. 고르는 중이에요.
-136. FRANK: Try "home." It's accurate, and you can stop there.
+138. FRANK: Try "home." It's accurate, and you can stop there.
     프랭크: "집"으로 해. 정확하고, 거기서 멈추면 되니까.

@@ -81,10 +81,10 @@
     오스트랜더: 이름을 대지 않겠다고 약속하셨죠. 제가 쓰는 소환장은 마야 씨가 누군가의 이름을 대는 게 아닙니다.
 
 017. FRANK: It's her source walking into a courthouse with our envelope in his hand, Paul.
-    프랭크: 우리 봉투를 손에 든 취재원이 법원에 걸어 들어가게 되는 거야, 폴.
+    프랭크: 우리 봉투를 손에 든 취재원이 법원에 걸어 들어가게 되는 겁니다, 폴.
 
-018. OSTRANDER: And without him, Ms. Whitaker will tell twelve people your documents fell out of the sky.
-    오스트랜더: 그분이 없으면 휘태커 변호사는 열두 사람에게 당신들 문서가 하늘에서 떨어졌다고 할 겁니다.
+018. OSTRANDER: And without him, Ms. Whitaker will tell eight people your documents fell out of the sky.
+    오스트랜더: 그분이 없으면 휘태커 변호사는 여덟 사람에게 당신들 문서가 하늘에서 떨어졌다고 할 겁니다.
 
 019. MAYA: Hear me out. We checked sixty samples against the lab's own log. The documents can stand up without a face.
     마야: 끝까지 들어 봐 주세요. 시료 60개를 실험실 장부와 대조했어요. 문서는 얼굴 없이도 설 수 있어요.

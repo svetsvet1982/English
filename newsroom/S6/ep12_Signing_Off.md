@@ -78,8 +78,8 @@
 016. FRANK: He told you. You've got the face of somebody who's been handed a very large dog.
     프랭크: 말했구나. 엄청 큰 개를 떠맡은 사람 얼굴이야.
 
-017. MAYA: I'd like to say yes. But I owe Margaret Soto an answer on the Ashby job, and it's due Friday.
-    마야: 하겠다고 하고 싶어요. 그런데 마거릿 소토 대표한테 애슈비 자리 답을 줘야 하고, 기한이 금요일이에요.
+017. MAYA: I'd like to say yes. But I owe Margaret Soto an answer on the Ashby job, and I've promised it by Friday.
+    마야: 하겠다고 하고 싶어요. 그런데 마거릿 소토 대표한테 애슈비 자리 답을 줘야 하고, 금요일까지 주겠다고 했어요.
 
 018. FRANK: Which answer do you want to give? Not the one that's polite to me.
     프랭크: 어떤 답을 주고 싶은데? 나한테 예의 차리는 답 말고.
@@ -155,8 +155,8 @@
 041. MARGARET: One more thing. Did you win that case, or did you just not lose it?
     마거릿: 하나만 더. 그 재판, 이긴 거예요, 안 진 거예요?
 
-042. MAYA: A jury found for us. The company has until the nineteenth to appeal. Ask me on the twentieth.
-    마야: 배심이 우리 손을 들어 줬어요. 회사는 19일까지 항소할 수 있고요. 20일에 물어봐 주세요.
+042. MAYA: A jury found for us. The company has until the twenty-second to appeal. Ask me on the twenty-third.
+    마야: 배심이 우리 손을 들어 줬어요. 회사는 22일까지 항소할 수 있고요. 23일에 물어봐 주세요.
 
 ## Scene 4 — 마지막 30초 (A 스튜디오 리허설)
 
@@ -250,8 +250,8 @@
 070. MAYA: We're doing it. I slept, I saw Carol Ann, and I read the rundown eleven times.
     마야: 해요. 잤고, 캐럴 앤 만났고, 큐시트를 열한 번 읽었어요.
 
-071. JOANNE: Then you know it better than I do. One change. Overnight, the water department posted its replacement schedule.
-    조앤: 그럼 나보다 잘 알겠네. 변경 하나. 밤사이에 수도 당국이 교체 일정을 올렸어.
+071. JOANNE: Then you know it better than I do. One change. Overnight, the water department posted the full schedule, street by street.
+    조앤: 그럼 나보다 잘 알겠네. 변경 하나. 밤사이에 수도 당국이 거리별 전체 일정을 올렸어.
 
 072. MAYA: For Maple Street? Which season does it say?
     마야: 메이플 스트리트요? 어느 계절이라고 돼 있어요?
@@ -279,7 +279,7 @@
     조앤: 10초. 어깨 내리고. 이 건물 사람은 다 아는 사람이고 대부분 자고 있어. 시작.
 
 079. MAYA: Good morning. It's six thirty on Monday, February seventh, and this is Lantern Radio. It's nine degrees at the lakefront.
-    마야: 좋은 아침입니다. 2월 7일 월요일 6시 30분, 랜턴 라디오입니다. 호숫가 기온은 9도입니다.
+    마야: 좋은 아침입니다. 2월 7일 월요일 6시 30분, 랜턴 라디오입니다. 호숫가 기온은 화씨 9도입니다.
 
 080. JOANNE: Good. Maple Street next, then Angela's on line one. She's on tape if the line drops.
     조앤: 좋아. 다음은 메이플 스트리트, 그다음 1번 회선에 앤절라. 끊기면 녹음이 있어.
@@ -371,8 +371,8 @@
 107. MAYA: It hurt a little. Any sign from the company about an appeal?
     마야: 조금 아팠어. 회사 쪽에서 항소 얘기는 있어?
 
-108. JAMAL: Nothing filed. Ostrander says they've got until the nineteenth, and he's not guessing.
-    자말: 접수된 건 없어요. 오스트랜더 변호사님 말로는 19일까지고, 추측은 안 하신대요.
+108. JAMAL: Nothing filed. Ostrander says they've got until the twenty-second, and he's not guessing.
+    자말: 접수된 건 없어요. 오스트랜더 변호사님 말로는 22일까지고, 추측은 안 하신대요.
 
 109. MAYA: Then we don't say it's over. What's on tomorrow?
     마야: 그럼 끝났다고 말하면 안 되지. 내일 아이템은 뭐야?
@@ -396,7 +396,7 @@
     트럭 주인: 여기 있어요. 수프 뜨거우니까 1분은 방송하지 마세요.
 
 116. DENISE: Eat fast. You've got a water department that owes you a call, and I've got a script of yours with "nine degrees" in it.
-    데니즈: 빨리 먹어. 수도 당국한테 받을 전화가 있잖아. 난 "9도"라고 적힌 네 원고를 들고 있고.
+    데니즈: 빨리 먹어. 수도 당국한테 받을 전화가 있잖아. 난 "화씨 9도"라고 적힌 네 원고를 들고 있고.
 
 117. MAYA: Was that wrong too?
     마야: 그것도 틀렸어요?
@@ -438,8 +438,8 @@
 128. MAYA: I fixed it.
     마야: 바로잡았어요.
 
-129. ATTENDANT: You did. That's why I left it on. What should I call you, anyway? I never got your name right. Mara?
-    역무원: 그러셨죠. 그래서 안 끄고 들었어요. 그런데 뭐라고 불러야 해요? 이름을 제대로 못 들어서. 마라?
+129. ATTENDANT: You did. That's why I left it on. What should I call you, anyway? I've only caught your name over the static. Mara?
+    역무원: 그러셨죠. 그래서 안 끄고 들었어요. 그런데 뭐라고 불러야 해요? 이름은 지직거리는 소리 너머로만 들어서. 마라?
 
 130. MAYA: It's Maya, actually. M, A, Y, A.
     마야: 사실 '마야'예요. M, A, Y, A요.
