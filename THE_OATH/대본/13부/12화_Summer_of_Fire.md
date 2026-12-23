@@ -8,7 +8,7 @@
 > - 등장인물: Dan, Aisha, June, Rosa Delgado(FEMA 청장), Agent Dana Whitfield, Incident Commander Teresa Galvan(신규, 현장 지휘관), Gov. Martin Ochoa(신규, 캘리포니아 주지사·반대편), Sam, Darnell Pike(신규, 전력 회사 작업반장), Mrs. Edith Lowe(신규, 이재민)
 > - 난이도: B1–B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "containment", "an evacuation order vs. a warning", "a red flag warning", "a hotshot crew", "a fire line", "a burnout", "a microgrid", "a major disaster declaration", "personal funds", "You take the thing that builds.", "Can we just get pizza?"
-> - 복선/연결: 1화·9화 샘 새크라멘토 CISA 인턴·적색 경보 · 12부 13화 2011년 비밀번호·12부 17화 전력망 보안법 · 11화 비준 → 발효 · 11부 10화 반대편 주지사와 함께 서는 대통령 · 13화 아이샤의 피로
+> - 복선/연결: 1화·9화 샘 새크라멘토 CISA 인턴·적색 경보 · 12부 13화 2011년 비밀번호(이번엔 다른 2016년 비밀번호)·12부 17화 전력망 보안법 · 11화 비준 → 발효 · 11부 10화 반대편 주지사와 함께 서는 대통령 · 13화 아이샤의 피로
 
 ---
 
@@ -242,8 +242,8 @@
 076. DAN: Has anything looked weird on that screen lately, Sam?
     댄: 최근에 그 화면에서 이상한 거 있었어, 샘?
 
-077. SAM: Last Tuesday, someone tried to log in to the switch computer from outside the country, using an old password from 2016.
-    샘: 지난 화요일에 누가 해외에서 스위치 컴퓨터에 로그인하려고 했어. 2016년에 쓰던 옛날 비밀번호로.
+077. SAM: Last Tuesday, someone tried to log in to the switch computer from outside the country, using a different old password, this one from 2016.
+    샘: 지난 화요일에 누가 해외에서 스위치 컴퓨터에 로그인하려고 했어. 이번엔 다른 옛날 비밀번호, 2016년 거로.
 
 078. DAN: Sam.
     댄: 샘.
