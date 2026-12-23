@@ -7,7 +7,7 @@
 > - 배경: 오벌 오피스, 은퇴 서한(2037년 3월 27일 금 오전 9시) → 루스벨트 룸, 후보 명단(같은 날 오후 3시) → 오벌 오피스 옆 작은 서재, 후보 면접 세 건(3월 28일 토 오전 9시~오후 4시) → 관저 가족 부엌, 일라이와의 통화(3월 29일 일 밤 10시). 봄.
 > - 등장인물: Dan, Aisha, Justice Margaret Delaney(은퇴하는 대법관, 전화·신규), Leila, Ben, June, Sen. Hal Prescott(전화), Judge Calvin Mercer(D.C. 연방 항소법원 판사, 신규), Justice Ana Villalobos(캘리포니아 대법관, 신규), Judge Lorraine Baptiste(제2 연방 항소법원 판사, 신규), Elena, Eli Ward(전화), Rose(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a vacancy", "retire upon the confirmation of a successor", "a lifetime appointment", "the shortlist", "a litmus test", "judicial temperament", "precedent", "a confirmable nominee", "a public defender", "an appellate brief", "change your mind", "I was wrong."
+> - 이번 화의 핵심 표현: "a vacancy", "effective upon the confirmation of a successor", "a lifetime appointment", "the shortlist", "confirmable", "a litmus test", "precedent", "I've been outvoted.", "a public defender", "an appellate brief", "change your mind", "I was wrong."
 > - 복선/연결: 3화·4화 변호사 자격증 액자(작은 서재) · 4화 하워드 "서류를 읽게" · 3부 일라이 워드의 무죄(루스와 댄) · 8화 법사위 11 대 11 · 14화 지명과 청문회(일라이 증언) · 15부 11화 워드 판사
 
 ---
@@ -35,7 +35,7 @@
 007. DAN: Justice, I argued before you once, in 2024, and I lost.
     댄: 대법관님, 2024년에 한 번 대법관님 앞에서 변론했는데 졌죠.
 
-008. DELANEY: I remember, because you were right on the facts and wrong on the law. Most good lawyers are, at least once. Here's my one minute.
+008. DELANEY: I remember. You were right on the facts and wrong on the law. Most good lawyers are, at least once. Here's my one minute.
     들레이니: 기억해요. 사실관계는 맞았고 법리는 틀렸죠. 좋은 변호사들은 적어도 한 번은 다 그래요. 제 1분은 이거예요.
 
 009. DAN: Please go ahead, Justice.
@@ -44,8 +44,8 @@
 010. DELANEY: Don't pick someone who agrees with you, because you'll be gone in four years or eight, and she'll be there for thirty. Pick someone who reads the whole record, even the boring parts, especially those.
     들레이니: 대통령님이랑 의견이 같은 사람을 고르지 마세요. 대통령님은 4년이나 8년 뒤면 없지만, 그 사람은 30년 있을 거예요. 기록 전체를, 지루한 부분까지, 특히 거기를 읽는 사람을 고르세요.
 
-011. DAN: That's what a man named Howard Whitmore told me in December. "Read the file."
-    댄: 하워드 화이트모어라는 분이 12월에 저한테 그렇게 말씀하셨어요. "서류를 읽게."
+011. DAN: That's what a man named Howard Whitmore told me in December: "Read the file."
+    댄: 하워드 휘트모어라는 분이 12월에 저한테 그렇게 말씀하셨어요. "서류를 읽게."
 
 012. DELANEY: Howard argued in front of me eleven times and won seven. He always read the file, but he didn't always like what was in it.
     들레이니: 하워드는 제 앞에서 열한 번 변론해서 일곱 번 이겼어요. 늘 서류를 읽었지만, 거기 있는 게 늘 마음에 들진 않았죠.
@@ -59,7 +59,7 @@
 015. DAN: Thank you for your service, Justice, all twenty-seven years of it.
     댄: 27년 동안 봉사해 주셔서 감사합니다, 대법관님.
 
-016. DELANEY: Don't thank me, just choose well, because that's the thank-you I want. Good morning, Mr. President.
+016. DELANEY: Don't thank me. Just choose well. That's the thank-you I want. Good morning, Mr. President.
     들레이니: 고마워하지 말고 잘 고르세요. 그게 제가 원하는 감사예요. 좋은 아침이에요, 대통령님.
 
 017. LEILA: A Supreme Court seat in our first year means thirty years, and that's everything.
@@ -71,7 +71,7 @@
 019. DAN: Twenty-eight years means Sam will be forty-seven when it's over.
     댄: 28년이면 그게 끝날 때 샘이 마흔일곱 살이겠네.
 
-020. AISHA: Facts first. The counsel's office has had a shortlist of three names since November, because every president-elect gets one. We've done FBI checks on all three, quietly.
+020. AISHA: Facts first. The counsel's office has had a shortlist of three names since November. Every president-elect gets one, and we've done FBI checks on all three, quietly.
     아이샤: 사실 먼저. 법률 고문실에 11월부터 이름 셋짜리 최종 명단이 있었어요. 모든 당선인이 하나씩 받거든요. 셋 다 FBI 조사도 조용히 했어요.
 
 021. DAN: Read the three names to me, one at a time, please.
@@ -80,8 +80,8 @@
 022. AISHA: First is Judge Calvin Mercer of the D.C. Circuit, who's fifty-four. He's a former solicitor general with thirty-one Supreme Court arguments.
     아이샤: 첫째는 D.C. 연방 항소법원의 캘빈 머서 판사, 쉰넷이에요. 전 법무차관이고 대법원 변론을 서른한 번 했어요.
 
-023. BEN: He's the safe choice, sir, because he was confirmed to his court ninety to eight.
-    벤: 안전한 선택입니다, 대통령님. 지금 법원 인준 때 90 대 8이었거든요.
+023. BEN: He's the safe choice, sir. He was confirmed to his court ninety to eight.
+    벤: 안전한 선택입니다, 대통령님. 지금 법원 인준 때 90 대 8이었어요.
 
 024. AISHA: Second is Justice Ana Villalobos of the California Supreme Court, who's forty-nine. She's brilliant, and she's both loved and hated.
     아이샤: 둘째는 캘리포니아 대법원의 아나 비야로보스 대법관, 마흔아홉이에요. 뛰어나고, 사랑도 미움도 받죠.
@@ -110,8 +110,8 @@
 032. DAN: Why Mercer, of the three names on the list?
     댄: 명단의 세 명 중에 왜 머서예요?
 
-033. PRESCOTT: He's confirmable, because Lindahl and six others on their side voted for him last time, so he'd pass in May.
-    프레스콧: 인준될 수 있으니까요. 지난번에 린달이랑 저쪽 여섯 명이 찬성했으니 5월에 통과할 거예요.
+033. PRESCOTT: He's confirmable. Lindahl and six others on their side voted for him last time, so he'd pass in May.
+    프레스콧: 인준될 수 있어요. 지난번에 린달이랑 저쪽 여섯 명이 찬성했으니 5월에 통과할 거예요.
 
 034. DAN: And what about Villalobos, Hal? What happens with her?
     댄: 그럼 비야로보스는요, 할? 그분은 어떻게 돼요?
@@ -140,14 +140,14 @@
 042. LEILA: What question are you going to ask all three of them?
     레일라: 셋 다한테 무슨 질문을 하실 건데요?
 
-043. DAN: You'll hear it tomorrow, like everybody else, because Hank taught me that.
-    댄: 내일 다른 사람들처럼 들어요. 행크한테 배웠거든요.
+043. DAN: You'll hear it tomorrow, like everybody else. Hank taught me that.
+    댄: 내일 다른 사람들처럼 들어요. 행크한테 배웠어요.
 
 044. MERCER: Mr. President, I'm Calvin Mercer, and thank you. Is that your bar certificate on the wall?
     머서: 대통령님, 캘빈 머서입니다. 감사합니다. 벽에 있는 게 대통령님 변호사 자격증인가요?
 
-045. DAN: It's from New York in 2011, and it's been in a box, a basement and two Senate offices, and now it's here.
-    댄: 2011년 뉴욕 거예요. 상자, 지하실, 상원 사무실 두 곳을 거쳐 이제 여기 있어요.
+045. DAN: It's from New York in 2011. It's been in a box, the Bronx, a House office and a Senate office, and now it's here.
+    댄: 2011년 뉴욕 거예요. 상자, 브롱크스, 하원 사무실, 상원 사무실을 거쳐 이제 여기 있어요.
 
 046. MERCER: Mine's in my mother's living room in Richmond, and she won't give it back.
     머서: 제 건 리치먼드의 어머니 거실에 있는데, 안 돌려주세요.
@@ -179,8 +179,8 @@
 055. DAN: On the Supreme Court, there's no one above you.
     댄: 대법원에선 위에 아무도 없어요.
 
-056. MERCER: That's true, so I'd follow precedent, meaning the Court's earlier decisions, because that's what keeps the law stable.
-    머서: 맞습니다. 그래서 선례, 그러니까 법원의 이전 결정들을 따르겠습니다. 그게 법을 안정되게 하니까요.
+056. MERCER: That's true. I'd follow precedent, meaning the Court's earlier decisions. That's what keeps the law stable.
+    머서: 맞습니다. 저는 선례, 그러니까 법원의 이전 결정들을 따르겠습니다. 그게 법을 안정되게 하니까요.
 
 057. DAN: And what happens when the precedent itself is wrong?
     댄: 그럼 선례 자체가 틀렸을 땐 어떻게 돼요?
@@ -197,7 +197,7 @@
 061. DAN: Then you're the only person who has. Justice, I have one question: tell me about the last time you were wrong about something important, and how you found out.
     댄: 그럼 그걸 다 읽은 유일한 사람이네요. 대법관님, 질문 하나요. 중요한 일에 대해 마지막으로 틀렸던 때와, 그걸 어떻게 알게 됐는지 말해 주세요.
 
-062. VILLALOBOS: That's a clever question, because it's designed to see if I'm honest or if I'm a politician.
+062. VILLALOBOS: That's a clever question. It's designed to see if I'm honest or if I'm a politician.
     비야로보스: 영리한 질문이네요. 제가 정직한지, 아니면 정치인인지 보려고 만든 거죠.
 
 063. DAN: It's designed to see if you'll answer it at all.
@@ -218,7 +218,7 @@
 068. VILLALOBOS: A justice isn't a president, Mr. President.
     비야로보스: 대법관은 대통령이 아니에요, 대통령님.
 
-069. DAN: No, a justice is there for thirty years, and that's why it matters more.
+069. DAN: No. A justice is there for thirty years, and that's why it matters more.
     댄: 아니죠. 대법관은 30년 있어요. 그래서 더 중요해요.
 
 070. VILLALOBOS: Then I think we've answered each other's questions, Mr. President. Thank you for your time.
@@ -227,7 +227,7 @@
 071. LEILA: She was magnificent, but she didn't answer the question.
     레일라: 훌륭했어요. 근데 질문에 대답은 안 했어요.
 
-072. DAN: She answered, because she said no, and she said it honestly. I respect that, but I can't nominate it.
+072. DAN: She answered. She said no, and she said it honestly. I respect that, but I can't nominate it.
     댄: 대답했어요. 아니라고, 정직하게요. 그건 존중하지만, 지명은 못 해요.
 
 073. LEILA: But she agrees with everything I believe in, Mr. President.
@@ -251,13 +251,13 @@
 079. DAN: The forty-seventh floor? Which building did she clean?
     댄: 47층이요? 어느 건물을 청소하셨어요?
 
-080. BAPTISTE: I don't know, because she never said. She said all the forty-seventh floors look the same at night, with empty desks and good chairs.
-    뱁티스트: 몰라요. 말씀 안 하셨거든요. 밤엔 47층은 다 똑같아 보인다고 하셨어요. 빈 책상에 좋은 의자.
+080. BAPTISTE: I don't know. She never said. She said all the forty-seventh floors look the same at night, with empty desks and good chairs.
+    뱁티스트: 몰라요. 말씀 안 하셨어요. 밤엔 47층은 다 똑같아 보인다고 하셨어요. 빈 책상에 좋은 의자.
 
 081. DAN: I sat in one of those chairs for fifteen years. I never once thought about who cleaned it.
     댄: 저도 그런 의자에 15년 앉아 있었어요. 누가 그걸 청소하는지 한 번도 생각 안 했어요.
 
-082. BAPTISTE: Most people don't, and that's not a criticism, it's a fact. Facts first, because your chief of staff told me that's the rule here.
+082. BAPTISTE: Most people don't, and that's not a criticism. It's a fact. Facts first, as your chief of staff tells me is the rule here.
     뱁티스트: 대부분 안 해요. 비판이 아니라 사실이에요. 사실 먼저. 비서실장님이 여기 규칙이 그거라고 하더라고요.
 
 083. DAN: Judge, I have one question, the same one I've asked everyone today. Tell me about the last time you were wrong about something important, and how you found out.
@@ -287,8 +287,8 @@
 091. DAN: And it didn't exist.
     댄: 그리고 그건 존재하지 않았죠.
 
-092. BAPTISTE: Ruth and a lawyer who'd just quit a big firm found that out in 2027, because they asked for the file. I had a hundred and ten cases.
-    뱁티스트: 루스와 대형 로펌을 막 그만둔 변호사가 서류를 요청해서 2027년에 그걸 알아냈죠. 저는 사건이 110건이었고요.
+092. BAPTISTE: Ruth and a lawyer who'd just quit a big firm found that out in 2027. They asked for the file, and I never did. I had a hundred and ten cases.
+    뱁티스트: 루스와 대형 로펌을 막 그만둔 변호사가 2027년에 그걸 알아냈죠. 그분들은 서류를 요청했고, 저는 한 번도 안 했어요. 저는 사건이 110건이었고요.
 
 093. DAN: A hundred and ten cases is a real reason, Judge.
     댄: 110건은 진짜 이유예요, 판사님.
@@ -323,7 +323,7 @@
 103. DAN: Judge, you know the Senate will ask about that brief, and about the man you lost.
     댄: 판사님, 상원이 그 이유서와 판사님이 진 그 사람에 대해 물을 거라는 거 아시죠.
 
-104. BAPTISTE: I hope they do, because I'll tell them the same thing. I was wrong, I found out from the man I was wrong about, and I've read the whole file ever since.
+104. BAPTISTE: I hope they do. I'll tell them the same thing: I was wrong, I found out from the man I was wrong about, and I've read the whole file ever since.
     뱁티스트: 물어봤으면 좋겠어요. 똑같이 말할 거예요. 제가 틀렸고, 제가 잘못한 그 사람한테서 알게 됐고, 그 뒤로 늘 서류 전체를 읽었다고요.
 
 105. DAN: Have you talked to Eli since then, in person?
@@ -338,7 +338,7 @@
 108. BAPTISTE: The train back is at four-fifty, and I'll be early.
     뱁티스트: 돌아가는 기차는 4시 50분이에요. 일찍 가 있을게요.
 
-109. AISHA: That was forty-one minutes, while Mercer was twelve and Villalobos was nine. You didn't look at your watch once with her.
+109. AISHA: That was forty-one minutes. Mercer got twelve, and Villalobos got nine. You didn't look at your watch once with her.
     아이샤: 41분이었어요. 머서는 12분, 비야로보스는 9분이었는데. 그분이랑 있을 땐 시계를 한 번도 안 보셨어요.
 
 110. DAN: That's because she answered the question.
@@ -356,8 +356,8 @@
 114. BEN: Sir, Prescott will say she's not confirmable, and Dowd will say she was a defense lawyer. The other side will say she let a murderer go.
     벤: 대통령님, 프레스콧은 인준 불가라고 하고, 다우드는 변호인 출신이라고 할 거예요. 반대편은 살인자를 풀어 줬다고 할 거고요.
 
-115. DAN: She didn't let anyone go, because she lost. And the man wasn't a murderer, and that's the whole story.
-    댄: 아무도 안 풀어 줬어요. 졌으니까요. 그리고 그 사람은 살인자가 아니었어요. 그게 이야기 전부예요.
+115. DAN: She didn't let anyone go. She lost. And the man wasn't a murderer, and that's the whole story.
+    댄: 아무도 안 풀어 줬어요. 졌다니까요. 그리고 그 사람은 살인자가 아니었어요. 그게 이야기 전부예요.
 
 116. BEN: Then you have to make the Senate hear the whole story, and senators don't read the whole file, sir.
     벤: 그럼 상원이 이야기 전부를 듣게 하셔야 해요. 그리고 상원의원들은 서류 전체를 안 읽어요, 대통령님.
@@ -368,7 +368,7 @@
 118. ELENA: You've been sitting here since nine with the phone in your hand. Who are you going to call?
     엘레나: 아홉 시부터 전화기 손에 들고 여기 앉아 있었잖아. 누구한테 전화하려고?
 
-119. DAN: I'm calling Eli, because I need to ask him about her before I decide, and I'm afraid of what he'll say.
+119. DAN: I'm calling Eli. I need to ask him about her before I decide, and I'm afraid of what he'll say.
     댄: 일라이. 결정하기 전에 그 사람한테 판사님에 대해 물어봐야 해. 근데 뭐라고 할지 무서워.
 
 120. ELENA: Why are you afraid of that? He loves you, Danny.
@@ -380,8 +380,8 @@
 122. ELENA: Then call him and ask him your question. Let him answer it about himself.
     엘레나: 그럼 전화해서 당신 질문을 해. 그 사람이 자기 얘기로 대답하게 해.
 
-123. ELI: Mr. President, it's ten at night, and I'm in the office, because I have a nineteen-year-old client at nine tomorrow. Is this about Judge Baptiste?
-    일라이: 대통령님, 밤 열 시라 사무실이에요. 내일 아홉 시에 열아홉 살 의뢰인이 있거든요. 뱁티스트 판사님 일이에요?
+123. ELI: Mr. President, it's ten at night, and I'm still at the office. I have a nineteen-year-old client at nine tomorrow. Is this about Judge Baptiste?
+    일라이: 대통령님, 밤 열 시인데 아직 사무실이에요. 내일 아홉 시에 열아홉 살 의뢰인이 있거든요. 뱁티스트 판사님 일이에요?
 
 124. DAN: How did you know that already?
     댄: 그걸 벌써 어떻게 알았어요?
@@ -404,8 +404,8 @@
 130. DAN: And had she really given up on you, like you thought?
     댄: 그래서 생각한 대로 정말 포기했던 거예요?
 
-131. ELI: No. In 2028, after I got out, my mother gave me Loretta's box, because she'd kept everything, including four letters from Lorraine Baptiste. They were unopened, because I'd told my mother to stop bringing them.
-    일라이: 아니요. 2028년에 나온 다음, 엄마가 로레타의 상자를 줬어요. 다 모아 두셨더라고요. 로레인 뱁티스트한테서 온 편지 네 통까지. 제가 그만 갖다 달라고 해서 뜯지도 않은 채로요.
+131. ELI: No. In 2028, after I got out, my mother gave me her box. She'd kept everything, including four letters from Lorraine Baptiste, still unopened, since I'd told her to stop bringing them.
+    일라이: 아니요. 2028년에 나온 다음, 엄마가 자기 상자를 줬어요. 다 모아 두셨더라고요. 로레인 뱁티스트한테서 온 편지 네 통까지요. 제가 그만 갖다 달라고 해서 뜯지도 않은 채로요.
 
 132. DAN: What did the letters say, when you finally opened them?
     댄: 마침내 열어 보니 편지에 뭐라고 쓰여 있었어요?
@@ -434,14 +434,14 @@
 140. DAN: You'd testify in front of the Judiciary Committee, on television?
     댄: 법사위 앞에서, 생방송으로 증언하겠다고요?
 
-141. ELI: I talked to twenty million people at a convention, so twenty-two senators is a small room. And I've waited twenty years to tell someone the whole file.
-    일라이: 전당대회에서 2천만 명한테 말했으니 상원의원 스물두 명은 작은 방이에요. 그리고 누군가한테 서류 전체를 말하려고 20년을 기다렸어요.
+141. ELI: I talked to twenty million people at a convention, so twenty-two senators is a small room. And I've waited over twenty-five years to tell someone the whole file.
+    일라이: 전당대회에서 2천만 명한테 말했으니 상원의원 스물두 명은 작은 방이에요. 그리고 누군가한테 서류 전체를 말하려고 25년 넘게 기다렸어요.
 
-142. DAN: Eli, Time's the only thing they couldn't take.
+142. DAN: Eli, time's the only thing they couldn't take.
     댄: 일라이, 시간은 그들이 빼앗지 못한 유일한 거죠.
 
-143. ELI: 'Cause they gave me so much of it. Yes, so I'll spend some on her. Good night, Mr. President, because I have a nineteen-year-old at nine.
-    일라이: 너무 많이 줬으니까요. 네, 그러니까 그분한테 좀 쓸게요. 안녕히 주무세요, 대통령님. 아홉 시에 열아홉 살이 기다리거든요.
+143. ELI: 'Cause they gave me so much of it. So I'll spend some of it on her. Good night, Mr. President. I have a nineteen-year-old at nine.
+    일라이: 너무 많이 줬으니까요. 그러니까 그분한테 좀 쓸게요. 안녕히 주무세요, 대통령님. 아홉 시에 열아홉 살이 기다리거든요.
 
 144. ELENA: Well? What did he say? Tell me everything, Danny.
     엘레나: 그래서? 뭐래? 다 말해 줘, 대니.
@@ -455,8 +455,8 @@
 147. DAN: My phone's ringing again, and it's Ma, at ten-thirty.
     댄: 또 전화 온다. 열 시 반에 엄마야.
 
-148. ROSE: Danny, Easter's next Sunday, and both Easters are on the same day, because God got organized. Are you coming?
-    로즈: 대니, 부활절이 다음 일요일이야. 두 부활절이 같은 날이야. 하느님이 정리를 하셨네. 올 거야?
+148. ROSE: Danny, Easter's next Sunday, and both Easters fall on the same day this year. God got organized. Are you coming?
+    로즈: 대니, 부활절이 다음 일요일이야. 올해는 두 부활절이 같은 날이야. 하느님이 정리를 하셨네. 올 거야?
 
 149. DAN: I'll come, Ma, for an hour, with a lot of cars.
     댄: 갈게, 엄마. 한 시간만. 차 많이 끌고.
