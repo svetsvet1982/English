@@ -7,17 +7,17 @@
 > - 배경: 관저 가족 부엌, 인터뷰 준비(2037년 4월 30일 목 오전 7시) → 백악관 맵 룸, 레베카 스톤과의 단독 인터뷰(오전 9시) → 오벌 오피스, 법사위 표결 중계(오후 4시) → 관저 트루먼 발코니(밤 10시). 늦봄.
 > - 등장인물: Dan, June, Aisha, Owen Gallagher, Rose(전화), Rebecca Stone, Lena Ochoa(레베카의 프로듀서), Ben, Leila, CHAIR(Sen. Douglas Avery, 중계), CLERK(중계), Sen. Martin Dowd(중계), Sen. Lindahl(중계), Elena
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the first hundred days", "a sit-down interview", "On the record?", "an approval rating", "I got that wrong.", "I take responsibility.", "implementation", "a transfer", "a correction", "in hindsight", "hold yourself accountable", "the benefit of the doubt"
+> - 이번 화의 핵심 표현: "the first hundred days", "On the record?", "an approval rating", "What did you get wrong?", "on my watch", "closer when possible", "on both counts", "In a heartbeat.", "I got lucky.", "Before, not after.", "reported favorably", "the comment period"
 > - 복선/연결: 1화 덴버의 "proof" · 7화 구금 계약 명령(가족 가까이 이송) · 9화 준의 정정 · 14화 뱁티스트의 2034년 판결 · 8부 14화·4화 회고록 빈 페이지 · 10부 6화 콜과의 "해협 결정 전 전화" 약속 · 18화 7월 4일
 
 ---
 
 ## 대본
 
-001. JUNE: It's day one hundred of the first hundred days, and Rebecca will ask what you got wrong. She won't ask "if," she'll ask "what."
+001. JUNE: It's day one hundred of the first hundred days, and Rebecca will ask what you got wrong. She won't ask "if." She'll ask "what."
     준: 첫 100일의 마지막 날이에요. 레베카는 뭘 틀렸냐고 물을 거예요. "틀렸냐"가 아니라 "뭘 틀렸냐"고요.
 
-002. DAN: Good, then I'll tell her, because honestly, that's the easy part.
+002. DAN: Good. Then I'll tell her. Honestly, that's the easy part.
     댄: 좋아요. 그럼 말해 줄게요. 솔직히 그게 쉬운 부분이에요.
 
 003. AISHA: Facts first: how many things are we talking about here?
@@ -38,19 +38,19 @@
 008. AISHA: So which three mistakes are you going to admit to her on camera?
     아이샤: 그래서 카메라 앞에서 어떤 실수 세 개를 인정하실 거예요?
 
-009. DAN: You'll hear them at nine, like everybody else, because that's Hank's rule.
+009. DAN: You'll hear them at nine, like everybody else. That's Hank's rule.
     댄: 아홉 시에 다른 사람들처럼 들어요. 행크 규칙이에요.
 
 010. AISHA: You've been saying that a lot since Hank, and it's annoying.
     아이샤: 행크 이후로 그 말 엄청 하시는데, 짜증 나요.
 
-011. DAN: It's supposed to be annoying, because Hank says it's the only fair way.
+011. DAN: It's supposed to be annoying. Hank says it's the only fair way.
     댄: 짜증 나라고 하는 거예요. 행크 말로는 그게 유일하게 공정한 방법이래요.
 
 012. JUNE: Your mother is on the house line, and she says it's urgent, but it's not urgent.
     준: 어머님이 관저 전화로 오셨어요. 급하다는데, 안 급해요.
 
-013. ROSE: Danny, tell Rebecca the truth, because she smells a lie like I smell burned pastitsio.
+013. ROSE: Danny, tell Rebecca the truth. She smells a lie the way I smell burned pastitsio.
     로즈: 대니, 레베카한테 진실을 말해. 내가 탄 파스티치오 냄새 맡듯이 그 여자는 거짓말 냄새를 맡아.
 
 014. DAN: I'm going to tell her the truth, Ma. I promise.
@@ -68,8 +68,8 @@
 018. DAN: You'll have a chair, Ma, the best one in the house.
     댄: 의자 드릴게, 엄마. 이 집에서 제일 좋은 걸로.
 
-019. ROSE: Not the best one, but your father's kind, the one nobody else wants.
-    로즈: 제일 좋은 거 말고 네 아버지 같은 거. 아무도 안 원하는 거.
+019. ROSE: Not the best one. I want your father's kind, the one nobody else wants.
+    로즈: 제일 좋은 거 말고. 네 아버지 같은 거. 아무도 안 원하는 거.
 
 020. OCHOA: Two minutes, and the lights are hot. Do you want water? Rebecca never needs water, which is unnatural.
     오초아: 2분 남았어요. 조명이 뜨거워요. 물 드릴까요? 레베카는 물이 절대 필요 없어요. 비정상이죠.
@@ -92,23 +92,23 @@
 026. DAN: It's a true one, and you'll get the specific ones in a minute.
     댄: 진실한 대답이에요. 구체적인 건 곧 드릴게요.
 
-027. REBECCA: Your approval rating this morning is forty-nine percent, with forty-four disapproving. For a president who won by two electoral votes, that's high, so why?
+027. REBECCA: Your approval rating this morning is forty-nine percent, with forty-four disapproving. For a president who won by two electoral votes, that's high. Why?
     레베카: 오늘 아침 대통령님 지지율은 49%, 반대는 44%입니다. 선거인단 2표 차로 이긴 대통령치고는 높은데, 왜일까요?
 
-028. DAN: I don't know, because I don't read the polls every morning. Marty Goldstein reads them to me when I'm not looking, and he says it's Harmon, the bank and Brookdale.
+028. DAN: I don't know. I don't read the polls every morning. Marty Goldstein reads them to me when I'm not looking, and he says it's Harmon, the bank and Brookdale.
     댄: 모르겠어요. 매일 아침 여론조사를 안 읽거든요. 마티 골드스타인이 제가 안 볼 때 읽어 주는데, 하먼이랑 은행이랑 브룩데일 때문이래요.
 
 029. REBECCA: So your approval rating is built on three disasters, Mr. President.
     레베카: 그러니까 지지율이 재난 세 개 위에 서 있는 거네요, 대통령님.
 
-030. DAN: Three times I showed up after something terrible, and that's not an achievement, Rebecca, it's the job. I'd trade every point for those seven people in Brookdale.
+030. DAN: Three times I showed up after something terrible. That's not an achievement, Rebecca. It's the job. I'd trade every point for those seven people in Brookdale.
     댄: 끔찍한 일이 있은 뒤 세 번 나타났을 뿐이에요. 그건 성과가 아니라 일이에요, 레베카. 브룩데일의 그 일곱 분을 위해서라면 지지율 전부를 내놓겠어요.
 
 031. REBECCA: Let's talk about what you've done that wasn't a disaster: three executive orders, a housing bill through the House, an attorney general by one vote and a Supreme Court nominee. Which are you proudest of?
     레베카: 재난이 아닌 일을 얘기해 보죠. 행정명령 세 건, 하원 통과한 주거 법안, 한 표 차 법무장관, 대법관 지명자. 어느 게 제일 자랑스러우세요?
 
-032. DAN: None of them yet, because the housing bill isn't a law, and the Senate votes in two weeks. The nominee hasn't had her committee vote, which is this afternoon.
-    댄: 아직은 하나도요. 주거 법안은 아직 법이 아니고, 상원 표결은 2주 뒤예요. 지명자는 위원회 표결을 아직 안 했고요. 그게 오늘 오후예요.
+032. DAN: None of them yet. The housing bill isn't a law, and the Senate votes in two weeks. The nominee's committee vote is this afternoon.
+    댄: 아직은 하나도요. 주거 법안은 아직 법이 아니고, 상원 표결은 2주 뒤예요. 지명자 위원회 표결은 오늘 오후고요.
 
 033. REBECCA: And what about Senator Gaines, the tenth vote for the bill?
     레베카: 그럼 법안의 열 번째 표인 게인스 의원은요?
@@ -122,13 +122,13 @@
 036. DAN: Three things, and I wrote them down. I'll start with the one that hurt people.
     댄: 세 가지요. 적어 뒀어요. 사람들을 다치게 한 것부터 시작할게요.
 
-037. REBECCA: Go ahead and take your time, because I'm not in a hurry.
+037. REBECCA: Go ahead and take your time. I'm not in a hurry.
     레베카: 하세요. 천천히 하셔도 돼요. 전 급하지 않아요.
 
 038. DAN: In January, I signed the detention order, which said anyone moved goes closer to family.
     댄: 1월에 구금 명령에 서명했어요. 옮겨지는 사람은 가족에게 더 가까이 간다는 내용이었죠.
 
-039. REBECCA: I remember, because Mrs. Ortiz was there, and I was in the third row.
+039. REBECCA: I remember. Mrs. Ortiz was there, and I was in the third row.
     레베카: 기억해요. 오르티스 부인도 계셨고, 전 셋째 줄에 있었어요.
 
 040. DAN: In March, a hundred and forty people were moved from a facility in New Jersey to one in Louisiana, nine hundred miles away, which is the opposite of what I signed.
@@ -146,11 +146,11 @@
 044. DAN: Eleven days ago, a woman in Newark wrote to the White House, because her son was one of the hundred and forty. She used to visit him every Sunday, and now she can't.
     댄: 열하루 전에 뉴어크의 한 여성이 백악관에 편지를 보냈어요. 아들이 그 140명 중 하나였거든요. 매주 일요일 면회를 갔는데 이제는 못 가요.
 
-045. REBECCA: Newark, every Sunday? You used that example in January, before it happened.
-    레베카: 뉴어크, 매주 일요일이요? 그 일이 일어나기 전인 1월에 그 예를 드셨잖아요.
+045. REBECCA: A mother in Newark who visits every Sunday? That's very specific, Mr. President.
+    레베카: 매주 일요일 면회 가는 뉴어크의 어머니라니, 아주 구체적이네요, 대통령님.
 
-046. DAN: I did, because I described exactly what I wanted to prevent, and then it happened anyway, on my watch. That's worse than not knowing.
-    댄: 그랬죠. 막고 싶은 걸 정확히 설명했는데, 결국 제 책임 아래에서 일어났어요. 모르는 것보다 더 나빠요.
+046. DAN: It is, and that's the worst part. I used that exact example in a meeting in January to describe what I wanted to prevent, and then it happened anyway, on my watch.
+    댄: 그렇죠. 그게 제일 괴로운 부분이에요. 1월에 회의에서 막고 싶은 일을 설명하려고 바로 그 예를 들었는데, 결국 제 책임 아래에서 일어났어요.
 
 047. REBECCA: What are you doing about it, today and not someday?
     레베카: 언젠가 말고 오늘, 어떻게 하고 계세요?
@@ -200,8 +200,8 @@
 062. REBECCA: You were reading the newspapers, Mr. President, like everyone else was.
     레베카: 대통령님은 다른 사람들처럼 신문을 읽고 계셨던 거죠.
 
-063. DAN: I was, but the word "proof" was wrong, because I didn't have proof, I had a hope. A woman I trust says hope is not a plan, and she's right, so I should have said "maybe."
-    댄: 그랬죠. 하지만 '증거'라는 말은 틀렸어요. 증거가 아니라 희망이 있었을 뿐이니까요. 제가 믿는 분이 희망은 계획이 아니라고 하는데, 맞는 말이에요. '어쩌면'이라고 했어야 했어요.
+063. DAN: I was, but the word "proof" was wrong. I didn't have proof. I had a hope. A woman I trust says hope is not a plan, and she's right, so I should have said "maybe."
+    댄: 그랬죠. 하지만 '증거'라는 말은 틀렸어요. 증거가 아니라 희망이 있었을 뿐이에요. 제가 믿는 분이 희망은 계획이 아니라고 하는데, 맞는 말이에요. '어쩌면'이라고 했어야 했어요.
 
 064. REBECCA: Is Valdoria pulling back now, today? Can you say?
     레베카: 지금, 오늘 발도리아가 물러나고 있나요? 말씀하실 수 있어요?
@@ -221,7 +221,7 @@
 069. DAN: It's still true, because a promise doesn't expire when you get a bigger office. It gets heavier.
     댄: 여전히 유효해요. 약속은 더 큰 자리에 갔다고 만료되지 않아요. 더 무거워지죠.
 
-070. REBECCA: Mr. President, most presidents would admit one mistake and call it a lesson, so why three?
+070. REBECCA: Mr. President, most presidents would admit one mistake and call it a lesson. Why three?
     레베카: 대통령님, 대부분 대통령은 실수 하나를 인정하고 교훈이라고 부르는데, 왜 세 개예요?
 
 071. DAN: Because there were three, and maybe more I haven't found yet. If I tell you one, you'll find the other two, and then you'll wonder what else I'm hiding.
@@ -248,7 +248,7 @@
 078. REBECCA: Is it something classified, from one of your morning briefings?
     레베카: 아침 브리핑에서 나온 기밀 같은 거예요?
 
-079. DAN: No, it's worse, because it's someone else's confession, and it's his to tell, not mine.
+079. DAN: No, it's worse. It's someone else's confession, and it's his to tell, not mine.
     댄: 아니요, 더 나빠요. 다른 사람의 고백이에요. 제가 아니라 그 사람이 말할 일이죠.
 
 080. REBECCA: That's the most interesting thing you've said all morning.
@@ -257,10 +257,10 @@
 081. DAN: Then I've said too much. Lena, can we cut that part?
     댄: 그럼 너무 많이 말했네요. 레나, 그 부분 잘라 줄래요?
 
-082. OCHOA: It's on the record, Mr. President, because you said so, all of it.
+082. OCHOA: It's on the record, Mr. President. You said all of it was.
     오초아: 공개 발언이에요, 대통령님. 전부 다라고 하셨잖아요.
 
-083. DAN: I did say that, so fine, leave it in.
+083. DAN: I did say that. Fine, leave it in.
     댄: 그렇게 말했죠. 좋아요, 그냥 둬요.
 
 084. REBECCA: Let's talk about the first lady, Dr. Reardon, who's been calling thousands of nurses and asking them to comment on your staffing rule. Some critics say that's lobbying, from the White House.
@@ -281,7 +281,7 @@
 089. DAN: The comment period opens in July, but she's made eleven thousand phone calls. She keeps a list on a green legal pad, because yellow is mine.
     댄: 의견 수렴 기간은 7월에 시작하는데, 벌써 전화를 1만 1천 통 했어요. 초록색 리걸 패드에 목록을 적어요. 노란 건 제 거니까요.
 
-090. REBECCA: Here's my last question. In January, you listed what a president can't do, so a hundred days later, what's the most important thing he can't do?
+090. REBECCA: Here's my last question. In January, you listed what a president can't do. A hundred days later, what's the most important thing he can't do?
     레베카: 마지막 질문입니다. 1월에 대통령이 할 수 없는 걸 나열하셨는데, 100일이 지난 지금, 대통령이 할 수 없는 가장 중요한 건 뭔가요?
 
 091. DAN: He can't be in every room. He signs a promise, and others carry it out where he can't see, so I have to go check.
@@ -308,11 +308,11 @@
 098. REBECCA: I've interviewed three presidents, and none of them ever said "you're late" was right. I don't know if it helps you, but I know it's rare.
     레베카: 대통령 세 명을 인터뷰했는데, "늦었다"는 말이 옳다고 한 사람은 없었어요. 그게 도움이 될진 모르겠지만, 드문 일인 건 알아요.
 
-099. DAN: My father used to say late is still said. Actually, that's Victoria Ashford's book title, and I stole it.
-    댄: 우리 아버지가 늦어도 말한 건 말한 거라고 하셨… 사실 그건 빅토리아 애시퍼드 책 제목이에요. 제가 훔쳤죠.
+099. DAN: "Late is still said," as my father used to—no, wait, that's Victoria Ashford's book title. I stole it.
+    댄: "늦어도 말한 건 말한 것", 우리 아버지가 늘—아니, 잠깐, 그건 빅토리아 애시퍼드 책 제목이네요. 제가 훔쳤어요.
 
 100. REBECCA: I read it, and chapter four is about a man named Howard Whitmore. I hear she's writing a third volume, about confessions.
-    레베카: 읽었어요. 4장이 하워드 화이트모어라는 사람 얘기죠. 세 번째 권을 쓰고 있다던데요. 고백에 관해서요.
+    레베카: 읽었어요. 4장이 하워드 휘트모어라는 사람 얘기죠. 세 번째 권을 쓰고 있다던데요. 고백에 관해서요.
 
 101. DAN: Is she really writing that, about confessions? I hadn't heard.
     댄: 정말 고백에 관한 걸 쓰고 있어요? 못 들었는데.
@@ -326,7 +326,7 @@
 104. LEILA: Where's Dowd? I don't see Dowd anywhere in the room.
     레일라: 다우드 어디 있어요? 방 어디에도 안 보여요.
 
-105. BEN: He's there at the end of the row, and he has a folder that's thick.
+105. BEN: He's there at the end of the row, and he's holding a thick folder.
     벤: 줄 끝에 있어요. 두꺼운 서류철을 들고 있어요.
 
 106. CHAIR: The clerk will call the roll on the nomination of Lorraine Baptiste to be an associate justice of the Supreme Court.
@@ -371,8 +371,8 @@
 119. LEILA: She quoted the letter, Baptiste's letter to Eli.
     레일라: 편지를 인용했어요. 뱁티스트가 일라이한테 쓴 편지를요.
 
-120. CHAIR: On this vote, the yeas are twelve and the nays are ten, so the nomination is reported favorably to the full Senate.
-    위원장: 이번 표결은 찬성 12, 반대 10으로, 지명은 상원 본회의에 긍정적으로 보고됩니다.
+120. CHAIR: On this vote, the yeas are twelve and the nays are ten. The nomination is reported favorably to the full Senate.
+    위원장: 이번 표결은 찬성 12, 반대 10입니다. 지명은 상원 본회의에 긍정적으로 보고됩니다.
 
 121. BEN: It's twelve to ten, with both Lindahl and Dowd. The floor vote will be in May, and Prescott says fifty-one, maybe fifty-two.
     벤: 린달과 다우드 둘 다 와서 12 대 10이에요. 본회의 표결은 5월인데, 프레스콧은 51, 어쩌면 52래요.
@@ -386,8 +386,8 @@
 124. LEILA: Is that becoming a trend in Washington, admitting you were wrong?
     레일라: 틀렸다고 인정하는 게 워싱턴에서 유행이 되는 거예요?
 
-125. DAN: I hope so, because it's better than "two things can be true," and that one's everywhere now.
-    댄: 그랬으면 좋겠어요. "두 가지가 다 사실일 수 있다"보단 나으니까요. 그건 이제 어디에나 있잖아요.
+125. DAN: I hope so. It's better than "two things can be true," and that one's everywhere now.
+    댄: 그랬으면 좋겠어요. "두 가지가 다 사실일 수 있다"보단 나아요. 그건 이제 어디에나 있잖아요.
 
 126. ELENA: Rebecca's piece went up at ten p.m., and the headline is "A Hundred Days, Three Mistakes." Zoe sent it to me with fourteen exclamation points.
     엘레나: 레베카 기사가 밤 열 시에 올라왔어. 헤드라인은 "100일, 세 가지 실수." 조이가 느낌표 열네 개 붙여서 보내 줬어.
@@ -416,7 +416,7 @@
 134. ELENA: He said one more thing: "Tell the kid this doesn't work twice. Admit three things once, and then stop being wrong."
     엘레나: 하나 더 했어. "그 녀석한테 이건 두 번 안 통한다고 전해. 세 가지는 한 번만 인정하고, 그다음엔 그만 틀려."
 
-135. DAN: That's good advice, although it's impossible.
+135. DAN: That's good advice, even if it's impossible.
     댄: 좋은 조언이네. 불가능하지만.
 
 136. ELENA: Danny, did you really call the mother in Newark yourself?
@@ -428,7 +428,7 @@
 138. ELENA: What else did she say to you, besides "you're late"?
     엘레나: "늦었다" 말고 당신한테 또 뭐라고 하셨어?
 
-139. DAN: She said, "On Sundays, I'll bring him the same thing I always brought, rice and stew, so tell your guards it's not a weapon."
+139. DAN: She said, "On Sundays, I'll bring him what I always brought, rice and stew. Tell your guards it's not a weapon."
     댄: "일요일마다 늘 갖다주던 걸 갖다줄 거예요. 밥이랑 스튜요. 경비들한테 그거 무기 아니라고 전해 주세요"라고 하셨어.
 
 140. ELENA: Eat first, like every mother says.
@@ -443,7 +443,7 @@
 143. DAN: Ma wants a chair on this balcony, but not the best one. She said, "Your father's kind, the one nobody else wants."
     댄: 엄마가 이 발코니에 의자 하나 원하셔. 제일 좋은 거 말고. "네 아버지 같은 거, 아무도 안 원하는 거"래.
 
-144. ELENA: Mr. Ashby will find it, because he found Truman's lamp.
+144. ELENA: Mr. Ashby will find it. He found Truman's lamp.
     엘레나: 애시비 씨가 찾을 거야. 트루먼 스탠드도 찾았잖아.
 
 145. DAN: Elena, after a hundred days, do you think I've done okay?
