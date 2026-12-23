@@ -7,15 +7,15 @@
 > - 배경: 브롱크스 국선변호인 사무소 앞 차 안(2036년 7월 21일 월 저녁 7시) → 포리스트 힐스 집 부엌, 결정 회의(7월 24일 목 밤 10시) → 같은 부엌, 새벽의 전화(7월 25일 금 오전 9시, 애리조나 오전 6시) → 피닉스 컨벤션 센터 야외 광장, 러닝메이트 발표(7월 26일 토 저녁 7시). 한여름.
 > - 등장인물: Dan, Eli Ward, Manny Alcaraz(새 단역), Elena, Aisha, Marty, June, Dev Kapoor, Owen Gallagher, Harriet Lowe(전화), Agent Dana Whitfield, Gov. Isabel Torres, Lupe Torres, Rose(전화), Zoe, AUDIENCE
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a running mate", "balance the ticket", "an electoral vote", "a swing state", "get ahead of the story", "the top of the ticket", "a governing partner", "a portfolio", "Arizona doesn't do easy.", "on the ticket"
+> - 이번 화의 핵심 표현: "a running mate", "off-limits", "the ticket", "electoral votes", "balance the ticket", "get ahead of the story", "a detail lead", "a portfolio", "a second opinion", "Arizona doesn't do easy."
 > - 복선/연결: 7화 "투손을 기다릴게" · 9부 11화 "누가 전화하면 '애리조나는 쉬운 걸 안 한다' 하고 생각해 보겠다" · 5화 "진심 아니면 여름에 전화하지 마" · 9화 전당대회
 
 ---
 
 ## 대본
 
-001. ELI: Dan, don't hang up, just listen, because Manny Alcaraz called the list on Saturday.
-    일라이: 댄, 끊지 말고 그냥 들어요. 매니 알카라스가 토요일에 명단에 연락했어요.
+001. ELI: Dan, don't hang up. Just listen: Manny Alcaraz posted to the list on Saturday.
+    일라이: 댄, 끊지 말고 그냥 들어요. 매니 알카라스가 토요일에 명단 대화방에 글을 올렸어요.
 
 002. DAN: You mean the list of people who were wrongly convicted, like you?
     댄: 너처럼 누명 썼던 사람들 명단 말이야?
@@ -35,14 +35,14 @@
 007. ELI: She called nobody, and that's how I know it's real. Manny's on the other line right now.
     일라이: 아무한테도 안 했어요. 그래서 진짜인 걸 알아요. 지금 매니가 다른 회선에 있어요.
 
-008. DAN: Put him on, please, because I want to hear it from him.
+008. DAN: Put him on, please. I want to hear it from him.
     댄: 연결해 줘. 그 사람한테 직접 듣고 싶어.
 
-009. MANNY: Senator, this is Manny Alcaraz, and I teach welding. I'm calling from the parking lot, because I'm loud indoors.
+009. MANNY: Senator, this is Manny Alcaraz, and I teach welding. I'm calling from the parking lot, since I'm loud indoors.
     매니: 상원의원님, 용접 가르치는 매니 알카라스예요. 실내에선 목소리가 커서 주차장에서 전화해요.
 
-010. DAN: Mr. Alcaraz, thank you for calling, because you don't owe me anything.
-    댄: 알카라스 씨, 전화 주셔서 고맙습니다. 저한테 빚진 거 없으신데요.
+010. DAN: Mr. Alcaraz, thank you for calling. You don't owe me anything.
+    댄: 알카라스 씨, 전화 주셔서 고맙습니다. 저한테 빚진 것도 없으신데요.
 
 011. MANNY: I know, but I'm calling because I want you to hear it right, from me and not from the internet.
     매니: 알아요. 근데 인터넷 말고 저한테서 제대로 들으셨으면 해서 전화하는 거예요.
@@ -86,7 +86,7 @@
 024. DAN: What did she draw? I have to know now.
     댄: 뭘 그렸어요? 이제 궁금해서 못 참겠네요.
 
-025. MANNY: She drew a house with a lot of windows, and my daughter said it was a bad house because it had too many windows. She's four, so she's honest.
+025. MANNY: She drew a house with a lot of windows, and my daughter said all those windows made it a bad house. She's four, so she's honest.
     매니: 창문이 아주 많은 집을 그렸는데, 딸이 창문이 너무 많아서 나쁜 집이래요. 네 살이라 솔직하죠.
 
 026. DAN: Mr. Alcaraz, why are you telling me all this?
@@ -98,25 +98,25 @@
 028. DAN: That's completely fair, Mr. Alcaraz, and I'd say the same.
     댄: 완전히 당연해요, 알카라스 씨. 저라도 그럴 거예요.
 
-029. MANNY: But for fourteen years nobody who put me there looked at me, and on Saturday one of them did. I could breathe a little different after she left. I'm not saying forgive, I'm saying different.
-    매니: 하지만 14년 동안 날 거기 보낸 사람 누구도 날 쳐다보지 않았는데, 토요일에 그중 한 명이 봤어요. 그 사람이 간 뒤에 숨이 좀 다르게 쉬어졌어요. 용서한다는 게 아니라 다르다는 거예요.
+029. MANNY: But for fourteen years nobody who put me there looked at me, and on Saturday one of them did. I could breathe a little differently after she left. I'm not saying I forgive her. I'm saying it's different.
+    매니: 하지만 14년 동안 날 거기 보낸 사람 누구도 날 쳐다보지 않았는데, 토요일에 그중 한 명이 봤어요. 그 사람이 간 뒤에 숨이 좀 다르게 쉬어졌어요. 용서한다는 게 아니라 달라졌다는 거예요.
 
-030. ELI: That's what I told you, Dan, that "something changed." It's the same word, and we didn't plan it.
-    일라이: 내가 "뭔가 달라졌다"고 했잖아요, 댄. 같은 말인데 짜고 한 거 아니에요.
+030. ELI: That's what I told you, Dan, about breathing again. We didn't plan that.
+    일라이: 숨을 다시 쉬게 된다고 내가 그랬잖아요, 댄. 짜고 한 거 아니에요.
 
-031. MANNY: One more thing, Senator. If you pick her and she ever uses my name in a speech to get votes, I'll go on TV against her, so tell her that.
+031. MANNY: One more thing, Senator. If you pick her and she ever uses my name in a speech to get votes, I'll go on TV against her. Tell her that.
     매니: 하나 더요, 상원의원님. 그 사람을 고르시고 그 사람이 표 얻으려고 연설에서 제 이름을 쓰면 TV에 나가서 반대할 거예요. 그렇게 전해 주세요.
 
 032. DAN: And what if she tells the story herself, before an ad tells it?
     댄: 그분이 광고보다 먼저 직접 이야기한다면요?
 
-033. MANNY: That's different, because it's her story too, but not my daughter, never my daughter, and not my wife's name.
+033. MANNY: That's different. It's her story too. But not my daughter, never my daughter, and not my wife's name.
     매니: 그건 달라요. 그것도 그 사람 이야기니까. 근데 딸은 절대 안 되고, 아내 이름도 안 돼요.
 
-034. DAN: Your daughter and your wife are off-limits, and I promise you that, because my son taught me how much it matters.
+034. DAN: Your daughter and your wife are off-limits, and I promise you that. My son taught me how much it matters.
     댄: 따님이랑 부인은 건드리지 않아요. 약속해요. 그게 얼마나 중요한지 제 아들한테 배웠거든요.
 
-035. MANNY: Good, okay. I have a class at eight with fourteen students, and two of them are like me, out after a long time. Welding is good for that, because you hold the torch steady or you get burned.
+035. MANNY: Good, okay. I have a class at eight with fourteen students, and two of them are like me, out after a long time. Welding is good for that: you hold the torch steady, or you get burned.
     매니: 좋아요, 됐어요. 여덟 시에 학생 열넷 수업이 있는데, 그중 둘은 저처럼 오래 갇혀 있다 나온 사람들이에요. 용접이 그런 사람들한테 좋아요. 토치를 꽉 잡든지, 데든지 하니까.
 
 036. DAN: Thank you, Mr. Alcaraz.
@@ -131,7 +131,7 @@
 039. DAN: Eli, did you tell anyone else about this before me?
     댄: 일라이, 나보다 먼저 이 얘기를 누구한테 했어?
 
-040. ELI: I only told the list that I'd tell you. Three hundred and eleven people know a governor went to Tucson, and nobody's said a word to a reporter, because we know what it's like to be talked about.
+040. ELI: I only told the list that I'd tell you. Three hundred and eleven people know a governor went to Tucson, and nobody's said a word to a reporter. We know what it's like to be talked about.
     일라이: 명단 사람들한테 당신한테 말하겠다고 한 게 다예요. 311명이 주지사가 투손에 간 걸 알지만 아무도 기자한테 한마디도 안 했어요. 남의 입에 오르내리는 게 어떤 건지 아니까요.
 
 041. DAN: That might be the best-kept secret in American politics.
@@ -140,13 +140,13 @@
 042. ELI: It won't last, so make your decision before it stops being a secret.
     일라이: 오래 안 갈 거예요. 비밀이 아니게 되기 전에 결정해요.
 
-043. ELENA: Danny, you're in the car outside Eli's office, because Agent Whitfield texted me. She says you've been sitting there for forty minutes with the engine running.
-    엘레나: 대니, 일라이 사무실 앞 차 안이지. 휘트필드 요원이 문자했는데 시동 켜 놓고 40분째 앉아 있대.
+043. ELENA: Danny, I know you're in the car outside Eli's office. Agent Whitfield texted me that you've been sitting there for forty minutes with the engine running.
+    엘레나: 대니, 일라이 사무실 앞 차 안인 거 알아. 휘트필드 요원이 문자했는데 시동 켜 놓고 40분째 앉아 있대.
 
 044. DAN: I'm thinking about Tucson, and about a kitchen I've never seen.
     댄: 투손에 대해, 본 적도 없는 부엌에 대해 생각 중이야.
 
-045. ELENA: Think at home, because the gas is federal. Come home.
+045. ELENA: Think at home. The gas is federal. Come home.
     엘레나: 집에서 생각해. 기름값은 연방 거야. 집에 와.
 
 046. AISHA: Okay, it's ten p.m. on Thursday, and the convention starts in twenty-four days. We announce on Saturday, so tonight we decide. Facts first.
@@ -158,7 +158,7 @@
 048. MARTY: Elena, decisions need fuel. In 1988 we picked a running mate on an empty stomach, and you saw how that went.
     마티: 엘레나, 결정엔 연료가 필요해. 1988년엔 빈속에 러닝메이트를 골랐는데, 어떻게 됐는지 봤잖아.
 
-049. DEV: A running mate moves the national vote by maybe one point, because nobody votes for number two.
+049. DEV: A running mate moves the national vote by maybe one point. Nobody votes for number two.
     데브: 러닝메이트는 전국 득표를 1포인트쯤 움직여요. 아무도 2번 보고 투표 안 하니까요.
 
 050. ZOE: The ticket means the two names together, president and vice president, right?
@@ -167,7 +167,7 @@
 051. DEV: Right, but in one state it can be more. Torres is from Arizona, which has eleven electoral votes, and in my model she moves Arizona by two or three points.
     데브: 맞아요. 하지만 한 주에선 더 클 수 있어요. 토레스는 선거인단 11표인 애리조나 출신이고, 제 모델에선 애리조나를 2~3포인트 움직여요.
 
-052. MARTY: And Arizona was decided by less than one point last time, so kid, that's not one point, that's a state.
+052. MARTY: And Arizona was decided by less than one point last time. Kid, that's not one point. That's a state.
     마티: 그리고 애리조나는 지난번에 1포인트도 안 되는 차로 갈렸어. 얘야, 그건 1포인트가 아니라 주 하나야.
 
 053. JUNE: And she balances the ticket, which means she's different from you in the right ways: a woman from the West, a governor and not a senator, the border and not Queens.
@@ -188,17 +188,17 @@
 058. HARRIET: Last week I said Alcaraz was the thing that could hurt you, and after Tucson it's still the thing, but now it's a thing she faced. A scandal is a secret someone else finds, and this isn't a secret anymore.
     해리엇: 지난주엔 알카라스 건이 의원님을 다치게 할 수 있다고 했고, 투손 이후에도 여전히 그게 문제지만, 이제는 그 사람이 마주한 문제예요. 스캔들은 남이 찾아낸 비밀인데, 이건 더 이상 비밀이 아니에요.
 
-059. DAN: It's not public yet, because three hundred and eleven people know and no reporter does.
+059. DAN: It's not public yet. Three hundred and eleven people know, and no reporter does.
     댄: 아직 공개된 건 아니에요. 311명이 알지만 기자는 아무도 모르니까요.
 
 060. HARRIET: Then she has to say it first, in public, on the day you announce, so you get ahead of the story. Getting ahead means telling it before somebody tells it for you.
     해리엇: 그럼 발표 날 공개적으로 먼저 말해서 이야기보다 앞서 가야 해요. 앞서 간다는 건 누가 대신 말하기 전에 먼저 말하는 거예요.
 
-061. OWEN: She can do it in four sentences, because I've read her speeches and she's shorter than you.
+061. OWEN: She can do it in four sentences. I've read her speeches, and she's shorter than you.
     오언: 네 문장이면 돼요. 그분 연설 읽어 봤는데 의원님보다 짧아요.
 
-062. DAN: Everybody's shorter than me, Owen, so that's not saying much.
-    댄: 다들 나보다 짧잖아요, 오언. 그러니 별 의미 없는 말이네요.
+062. DAN: Everybody's shorter than me, Owen. That's not saying much.
+    댄: 다들 나보다 짧잖아요, 오언. 별 의미 없는 말이네요.
 
 063. OWEN: That's exactly why I have a job.
     오언: 그래서 제가 일자리가 있는 거죠.
@@ -206,37 +206,37 @@
 064. AISHA: It's Lindqvist, Okafor, or Torres, so let's do it like the Iowa corners. Who's in which corner?
     아이샤: 린드퀴스트, 오카포, 토레스 중이니까 아이오와 구석처럼 하죠. 누가 어느 구석이에요?
 
-065. MARTY: I'm in the Torres corner, for Arizona and for the West, and because she's tougher than both of us.
+065. MARTY: I'm in the Torres corner, for Arizona, for the West, and for the fact that she's tougher than both of us.
     마티: 난 토레스 구석이야. 애리조나 때문에, 서부 때문에, 그리고 우리 둘보다 독하니까.
 
-066. DEV: I'm with Torres, because the numbers say so.
-    데브: 저도 토레스요. 숫자가 그렇게 말하니까요.
+066. DEV: I'm with Torres. The numbers say so, and I listen to numbers.
+    데브: 저도 토레스요. 숫자가 그렇게 말하고, 전 숫자 말을 들어요.
 
 067. JUNE: Torres, because she took down her own brother's story before anybody else could, and now she's done it twice. That's my kind of press strategy.
     준: 토레스요. 남이 하기 전에 자기 동생 얘기를 먼저 정리했고, 이제 두 번째예요. 제 스타일의 언론 전략이에요.
 
-068. OWEN: Torres, because her sentences are shorter than anyone's.
+068. OWEN: Torres. Her sentences are shorter than anyone's.
     오언: 토레스요. 누구보다 문장이 짧으니까요.
 
-069. ZOE: I'm not on the staff, but I'd say Torres, because she went to Tucson when nobody was watching. You taught me that's what evidence is, what people do when nobody's watching.
+069. ZOE: I'm not on the staff, but I'd say Torres. She went to Tucson when nobody was watching, and you taught me that's what evidence is: what people do when nobody's watching.
     조이: 난 직원 아니지만 토레스야. 아무도 안 볼 때 투손에 갔잖아. 아빠가 증거란 아무도 안 볼 때 사람이 하는 일이라고 가르쳤잖아.
 
 070. DAN: Aisha?
     댄: 아이샤?
 
-071. AISHA: Torres. Facts first, she'll be the most qualified vice president in twenty years, and feelings after, I like her, even though I didn't want to.
+071. AISHA: Torres. Facts first: she'll be the most qualified vice president in twenty years. Feelings after: I like her, even though I didn't want to.
     아이샤: 토레스요. 사실 먼저, 20년 만에 가장 자격 있는 부통령이 될 거예요. 감정은 나중에, 그분 좋아요. 좋아하고 싶지 않았는데도요.
 
 072. DAN: Elena?
     댄: 엘레나?
 
-073. ELENA: I'm not voting, because it's not my decision, but I'll tell you something. When I said "I'm not sure" on television, you were proud of me, and she just said "I was wrong" in a kitchen in Tucson. Be proud of her.
+073. ELENA: I'm not voting, since it's not my decision, but I'll tell you something. When I said "I'm not sure" on television, you were proud of me, and she just said "I was wrong" in a kitchen in Tucson. Be proud of her.
     엘레나: 난 투표 안 해. 내 결정이 아니니까. 근데 하나 말할게. 내가 TV에서 "확신 못 한다"고 했을 때 당신은 날 자랑스러워했어. 그 사람은 방금 투손의 부엌에서 "내가 틀렸다"고 했어. 그 사람을 자랑스러워해.
 
 074. DAN: Then it's Torres.
     댄: 그럼 토레스네요.
 
-075. MARTY: Kid, I have one question: do you trust her? I don't mean like her, I mean trust her, because the vice president is the one who walks in the door if something happens to you.
+075. MARTY: Kid, I have one question: do you trust her? I don't mean like her. I mean trust her, because the vice president is the one who walks in the door if something happens to you.
     마티: 얘야, 질문 하나. 그 사람 믿어? 좋아하는 거 말고 믿냐고. 부통령은 너한테 무슨 일 생기면 그 문으로 걸어 들어올 사람이야.
 
 076. DAN: I trust her more since Tucson than I did before, and that's not how I expected this to go.
@@ -251,14 +251,14 @@
 079. DAN: Nine a.m. here, which is six in Arizona. She told me her father drank his coffee at four, so she'll be up.
     댄: 여기 오전 아홉 시, 애리조나는 여섯 시. 아버지가 새벽 네 시에 커피 마셨다니까 깨어 있을 거예요.
 
-080. ELENA: Danny, one more thing: call Lindqvist and Okafor tonight, before her, because they should hear it from you and not from the news.
+080. ELENA: Danny, one more thing: call Lindqvist and Okafor tonight, before her. They should hear it from you, not from the news.
     엘레나: 대니, 하나 더. 오늘 밤 그 사람보다 먼저 린드퀴스트랑 오카포한테 전화해. 뉴스 말고 당신한테 들어야지.
 
 081. DAN: So it's the same time, same stop.
     댄: 그러니까 같은 시간, 같은 정류장이네.
 
-082. ELENA: Something like that. And then sleep, because you have a phone call to make.
-    엘레나: 비슷한 거지. 그리고 자. 걸어야 할 전화가 있잖아.
+082. ELENA: Something like that. And then sleep. You have a phone call to make in the morning.
+    엘레나: 비슷한 거지. 그리고 자. 아침에 걸어야 할 전화가 있잖아.
 
 083. WHITFIELD: Sir, if you call her at nine, she gets her own protection immediately, with her own detail lead.
     휘트필드: 의원님, 아홉 시에 전화하시면 그분도 즉시 경호를 받으시고, 따로 경호팀 책임자가 붙습니다.
@@ -281,7 +281,7 @@
 089. WHITFIELD: It's federal, ma'am, and in my experience federal is often sad.
     휘트필드: 연방 일입니다, 사모님. 제 경험상 연방은 자주 슬픕니다.
 
-090. ZOE: She made a joke! Dad, she made a joke, so I'm putting it in my notes, and that's two.
+090. ZOE: She made a joke! Dad, she made a joke. I'm putting it in my notes, and that's two.
     조이: 농담했어! 아빠, 농담했어. 노트에 적을게. 두 번째야.
 
 091. DAN: It's eight fifty-nine, okay. Aisha, close the door so I can concentrate.
@@ -296,13 +296,13 @@
 094. MARTY: I'm chewing quietly, which is the best I can do.
     마티: 조용히 씹고 있어. 이게 내 최선이야.
 
-095. TORRES: Hello? It's six a.m. out here, so who is this?
+095. TORRES: Hello? It's six a.m. out here. Who is this?
     토레스: 여보세요? 여긴 새벽 여섯 시인데 누구세요?
 
 096. DAN: Isabel, it's Dan.
     댄: 이사벨, 댄이에요.
 
-097. TORRES: I know it's you, because I've been sitting by the phone since four-thirty with my mother next to me. She made coffee for both of us, and she says you're three minutes late.
+097. TORRES: I know it's you. I've been sitting by the phone since four-thirty with my mother next to me. She made coffee for both of us, and she says you're three minutes late.
     토레스: 당신인 거 알아요. 네 시 반부터 엄마랑 전화기 옆에 앉아 있었거든요. 엄마가 둘 다 먹으라고 커피 끓이셨는데, 3분 늦었대요.
 
 098. DAN: Tell her I'm sorry, and I'll try to be on time for four years.
@@ -332,7 +332,7 @@
 106. DAN: Isabel, I'm calling to ask you to be my running mate, and to be vice president of the United States if we win.
     댄: 이사벨, 제 러닝메이트가 되어 달라고, 우리가 이기면 미합중국 부통령이 되어 달라고 부탁하려고 전화했어요.
 
-107. TORRES: Wait, before I answer, I have three questions, because you taught me to ask the hard ones first.
+107. TORRES: Wait. Before I answer, I have three questions, and you're the one who taught me to ask the hard ones first.
     토레스: 잠깐요, 대답하기 전에 질문 셋이 있어요. 어려운 것부터 물으라고 당신이 가르쳤잖아요.
 
 108. DAN: Go ahead.
@@ -341,13 +341,13 @@
 109. TORRES: One, I don't cut ribbons, so if you want someone to go to funerals and cut ribbons, call Lindqvist. I want a portfolio with real work, and a portfolio means an area that's mine.
     토레스: 하나, 난 테이프 커팅 안 해요. 장례식 다니고 테이프 자를 사람을 원하면 린드퀴스트한테 전화해요. 난 진짜 일이 있는 담당 분야가 필요해요. 담당 분야란 내 몫의 영역이란 뜻이에요.
 
-110. DAN: Water and the border are yours, because nobody in Washington knows either one like you do.
-    댄: 물이랑 국경은 당신 거예요. 워싱턴에서 그 둘을 당신만큼 아는 사람은 없으니까요.
+110. DAN: Water and the border are yours. Nobody in Washington knows either one like you do.
+    댄: 물이랑 국경은 당신 거예요. 워싱턴에서 그 둘을 당신만큼 아는 사람은 없어요.
 
 111. TORRES: Two, I want lunch once a week, just us with no staff. If I think you're wrong, I'll say it there, not in a newspaper.
     토레스: 둘, 일주일에 한 번 직원 없이 우리 둘만 점심 먹어요. 당신이 틀렸다고 생각하면 신문 말고 거기서 말할게요.
 
-112. DAN: It'll be Fridays. And Isabel, I want you to say it, because I need at least one person in the building who isn't afraid of me.
+112. DAN: It'll be Fridays. And Isabel, I want you to say it. I need at least one person in the building who isn't afraid of me.
     댄: 금요일로 하죠. 그리고 이사벨, 꼭 말해 줘요. 그 건물 안에 날 무서워하지 않는 사람이 적어도 한 명은 필요해요.
 
 113. TORRES: But Aisha isn't afraid of you at all.
@@ -359,7 +359,7 @@
 115. TORRES: Three, my mother wants to know if your mother is coming to Chicago, because she has lemons.
     토레스: 셋, 우리 엄마가 당신 어머니가 시카고에 오시는지 알고 싶대요. 레몬이 있거든요.
 
-116. DAN: My mother is coming to Chicago with pastitsio, so it's going to be a war.
+116. DAN: My mother is coming to Chicago with pastitsio. It's going to be a war.
     댄: 우리 어머니 파스티치오 들고 시카고 오세요. 전쟁이 될 거예요.
 
 117. TORRES: Good, then I have my answer.
@@ -383,7 +383,7 @@
 123. TORRES: Saguaro, like the cactus? I can't spell that at six in the morning.
     토레스: 사와로, 선인장이요? 새벽 여섯 시엔 철자도 못 쓰겠네.
 
-124. WHITFIELD: You don't have to spell it, ma'am, you just have to answer to it.
+124. WHITFIELD: You don't have to spell it, ma'am. You just have to answer to it.
     휘트필드: 철자는 안 쓰셔도 됩니다. 불리면 대답만 하시면 됩니다.
 
 125. ROSE: Danny, Elena called me and said the Arizona lady said yes. Is she a good woman?
@@ -392,8 +392,8 @@
 126. DAN: She's a good woman, Ma, and she did something hard last Saturday. Her mother says her lemons are better than yours.
     댄: 좋은 사람이야, 엄마. 지난 토요일에 어려운 일을 했어. 그 어머니가 자기 레몬이 엄마 거보다 낫대.
 
-127. ROSE: I don't have lemons, I have a fruit stand on Ditmars. Tell her mother that in Chicago, we'll see.
-    로즈: 난 레몬 없어. 디트마스에 과일 가게가 있지. 그 엄마한테 시카고에서 두고 보자고 전해.
+127. ROSE: I don't have lemons. I have the fruit stand on Ditmars. Tell her mother that in Chicago, we'll see.
+    로즈: 난 레몬 없어. 디트마스 과일 가게가 있지. 그 엄마한테 시카고에서 두고 보자고 전해.
 
 128. AUDIENCE: Isabel! Isabel! Welcome to the ticket, Isabel!
     청중: 이사벨! 이사벨! 환영해요, 이사벨!
@@ -425,7 +425,7 @@
 137. AUDIENCE: Whoa.
     청중: 와.
 
-138. TORRES: Last Saturday, I went to his house and told him I was sorry. I'm not going to tell you his name or anything about his family, because that belongs to him, but I'm telling you what I did.
+138. TORRES: Last Saturday, I went to his house and told him I was sorry. I won't tell you his name or anything about his family, since that belongs to him, but I'm telling you what I did.
     토레스: 지난 토요일에 그분 집에 가서 미안하다고 말했어요. 그분 이름이나 가족에 대해선 말하지 않을 거예요. 그건 그분 거니까요. 대신 제가 한 일을 말씀드리는 거예요.
 
 139. AUDIENCE: We respect that, Isabel! Respect!
@@ -461,13 +461,13 @@
 149. DAN: I won't tell her, Mrs. Torres. So what's my grade?
     댄: 말 안 할게요, 토레스 부인. 그럼 제 점수는요?
 
-150. LUPE: You don't get a grade today, because today is hers. Let me say it plain, like you say: today belongs to Arizona.
+150. LUPE: You don't get a grade today. Today is hers. Let me say it plain, like you say: today belongs to Arizona.
     루페: 오늘은 당신 점수 없어요. 오늘은 쟤 날이니까. 당신처럼 쉽게 말할게요. 오늘은 애리조나 거예요.
 
 ---
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **I could breathe a little different.** — 숨이 좀 다르게 쉬어졌다 / (029)
+- **I could breathe a little differently.** — 숨이 좀 다르게 쉬어졌다 / (029)
 - **off-limits** — 건드리면 안 되는, 금지 구역 / (034)
 - **the ticket** — (대통령·부통령) 후보 한 조 / (050)
 - **electoral votes** — 선거인단 표 / (051)
