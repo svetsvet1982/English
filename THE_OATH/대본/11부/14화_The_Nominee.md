@@ -7,7 +7,7 @@
 > - 배경: 백악관 이스트 룸, 지명 발표(2037년 3월 30일 월 오전 11시) → 오벌 오피스 옆 작은 서재, 청문회 준비(4월 13일 월 밤 9시) → 상원 하트 빌딩 216호, 인준 청문회 첫날(4월 14일 화 오전 10시) → 같은 곳, 사흘째 외부 증인(4월 16일 목 오후 2시) → 관저 트루먼 발코니(같은 날 밤 10시). 봄.
 > - 등장인물: Dan, Judge Lorraine Baptiste, Odile Baptiste(뱁티스트의 어머니, 신규), June, Aisha, Leila, Ben, Sen. Douglas Avery(법사위원장, 우리 쪽, 신규), Sen. Wade Garrison(법사위 간사, 반대편, 신규), Sen. Martin Dowd, Sen. Lindahl, Eli Ward, Loretta Ward, Elena, AUDIENCE
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "I'm pleased to nominate…", "the confirmation hearing", "an opening statement", "under oath", "qualified immunity", "binding precedent", "a concurring opinion", "the record speaks for itself", "a character witness", "exonerated", "Let the record show…"
+> - 이번 화의 핵심 표현: "I'm pleased to nominate…", "under oath", "qualified immunity", "binding precedent", "a concurrence", "The record speaks for itself.", "the ranking member", "Let the record show…", "exonerated", "That's a fair question."
 > - 복선/연결: 13화 뱁티스트·편지 네 통·"The Lawyer Who Wrote Back" · 2화·8화 오콘조의 2034년 코네티컷 소수의견(대릴 뱅크스) · 3부 일라이의 무죄 · 10부 9화 일라이 전당대회 연설 · 15화 경찰 개혁 행정명령 · 15부 11화 워드 판사
 
 ---
@@ -38,8 +38,8 @@
 008. AUDIENCE: Ha! Good for you, Judge!
     청중: 하! 잘했어요, 판사님!
 
-009. BAPTISTE: In 2015, I lost an appeal for an innocent man because I didn't ask for the whole file, and since then I always have.
-    뱁티스트: 2015년에 서류 전체를 요청하지 않아서 무고한 사람의 항소에서 졌습니다. 그 뒤로는 늘 요청했어요.
+009. BAPTISTE: In 2016, I lost an appeal for an innocent man. I hadn't asked for the whole file, and I've asked for it in every case since.
+    뱁티스트: 2016년에 무고한 사람의 항소에서 졌습니다. 서류 전체를 요청하지 않았던 거죠. 그 뒤로는 모든 사건에서 요청했어요.
 
 010. ODILE: Lorraine, stand up straight, like I taught you in the Bronx.
     오딜: 로레인, 브롱크스에서 가르친 대로 똑바로 서.
@@ -68,7 +68,7 @@
 018. BAPTISTE: You should have, but I'm glad you asked me. Can I have two minutes?
     뱁티스트: 그러셨어야죠. 하지만 물어봐 주셔서 다행이에요. 2분 주실래요?
 
-019. DAN: Take five minutes, Judge, and take all the time you need.
+019. DAN: Take five, Judge. Take all the time you need.
     댄: 5분 쓰세요, 판사님. 필요한 만큼 천천히 하세요.
 
 020. BAPTISTE: Qualified immunity protects officers from lawsuits unless an earlier court already called the exact same act illegal. The Supreme Court made that rule, so I must follow it.
@@ -77,7 +77,7 @@
 021. LEILA: But why follow it at all, if you think the rule is wrong?
     레일라: 규칙이 틀렸다고 생각하면 대체 왜 따라요?
 
-022. BAPTISTE: Because it's binding precedent, and a lower court can't overrule the Supreme Court. Otherwise there's no law, just judges.
+022. BAPTISTE: It's binding precedent, and a lower court can't overrule the Supreme Court. Otherwise there's no law, just judges.
     뱁티스트: 구속력 있는 선례니까요. 하급 법원은 대법원을 뒤집을 수 없어요. 안 그러면 법은 없고 판사만 있죠.
 
 023. DAN: So you followed the rule, and Judge Okonjo didn't?
@@ -113,8 +113,8 @@
 033. AISHA: Tomorrow Garrison will read the first half: "She voted for the officer."
     아이샤: 내일 개리슨이 앞부분을 읽을 거예요. "경찰관 편에 투표했다."
 
-034. BAPTISTE: Then I'll read the second half under oath, because the record speaks for itself, if somebody reads all of it.
-    뱁티스트: 그럼 선서하고 뒷부분을 읽어 드릴게요. 누군가 전부 읽기만 한다면 기록이 스스로 말해 주니까요.
+034. BAPTISTE: Then I'll read the second half under oath. The record speaks for itself, if somebody reads all of it.
+    뱁티스트: 그럼 선서하고 뒷부분을 읽어 드릴게요. 누군가 전부 읽기만 한다면 기록이 스스로 말해 주죠.
 
 035. AVERY: The committee will come to order. Judge, please stand and raise your right hand.
     에이버리: 위원회 개회합니다. 판사님, 일어나서 오른손을 들어 주십시오.
@@ -149,14 +149,14 @@
 045. AUDIENCE: Ha! She read the file!
     청중: 하! 서류를 읽으셨대!
 
-046. AVERY: Order, order in the room, please, because this is a hearing.
+046. AVERY: Order, order in the room, please. This is a hearing.
     에이버리: 정숙, 정숙해 주십시오. 청문회입니다.
 
 047. GARRISON: Judge, you defended criminals for eleven years, so how will you be fair to victims?
     개리슨: 판사님, 11년 동안 범죄자들을 변호했는데, 피해자들에게 어떻게 공정하겠습니까?
 
-048. BAPTISTE: Because I was a prosecutor for six years after that. I gave defense lawyers every page, even the ones that hurt me, and none of my cases was reversed.
-    뱁티스트: 그 뒤로 6년 동안 검사였으니까요. 변호인들에게 제게 불리한 것까지 모든 장을 줬고, 제 사건 중 뒤집힌 건 없습니다.
+048. BAPTISTE: For six years after that, I was a prosecutor. I gave defense lawyers every page, even the ones that hurt me, and none of my cases was reversed.
+    뱁티스트: 그 뒤로 6년 동안 검사였습니다. 변호인들에게 제게 불리한 것까지 모든 장을 줬고, 제 사건 중 뒤집힌 건 없습니다.
 
 049. BAPTISTE: Senator, everybody gets a lawyer, and that's the whole system. When the lawyer reads the whole file, the victims get the truth too, and that's how I'll be fair to them.
     뱁티스트: 의원님, 누구에게나 변호사는 있고, 그게 제도 전부입니다. 변호사가 서류 전체를 읽으면 피해자들도 진실을 얻습니다. 그게 제가 그들에게 공정한 방식입니다.
@@ -164,7 +164,7 @@
 050. GARRISON: Very well, let's talk about police. In the 2034 Banks case, you ruled for the officer.
     개리슨: 좋습니다. 경찰 얘기를 하죠. 2034년 뱅크스 사건에서 경찰관 편으로 판결하셨죠.
 
-051. BAPTISTE: I did, because I followed the binding precedent of qualified immunity, as a circuit judge must.
+051. BAPTISTE: I did. I followed the binding precedent of qualified immunity, as a circuit judge must.
     뱁티스트: 그렇습니다. 항소 판사가 그래야 하듯이 한정 면책이라는 구속력 있는 선례를 따랐습니다.
 
 052. GARRISON: Then the police unions should be happy with you, and Senator Dowd should be very happy.
@@ -188,7 +188,7 @@
 058. LEILA: She just made both sides angry with one paragraph.
     레일라: 한 단락으로 방금 양쪽 다 화나게 했어요.
 
-059. JUNE: She also made both sides quiet. Look at Dowd, because he's reading the opinion, actually reading it.
+059. JUNE: She also made both sides quiet. Look at Dowd. He's reading the opinion, actually reading it.
     준: 양쪽 다 조용하게도 만들었어요. 다우드 좀 보세요. 판결문을 진짜로 읽고 있어요.
 
 060. AVERY: Senator Dowd, you're recognized for five minutes, so go ahead.
@@ -236,8 +236,8 @@
 074. LORETTA: I counted every single one of those days, Senators.
     로레타: 그 하루하루를 하나도 빠짐없이 셌어요, 의원님들.
 
-075. ELI: Senator Garrison asked if she got a murderer out, but she didn't, because she lost. I'm here because of how she lost.
-    일라이: 개리슨 의원님이 그분이 살인자를 빼냈냐고 물으셨지만, 아닙니다. 지셨으니까요. 저는 그분이 진 방식 때문에 왔습니다.
+075. ELI: Senator Garrison asked if she got a murderer out. She didn't. She lost. What brought me here is the way she lost.
+    일라이: 개리슨 의원님이 그분이 살인자를 빼냈냐고 물으셨는데, 아닙니다. 지셨어요. 제가 여기 온 건 그분이 진 방식 때문입니다.
 
 076. ELI: In 2015, I was twenty-three and had been in prison for four years. Every lawyer I'd ever had stopped answering my letters after they lost, and that's normal, because they have a hundred other people.
     일라이: 2015년에 저는 스물셋이었고 감옥에 있은 지 4년이었습니다. 제가 만난 모든 변호사가 지고 나면 제 편지에 답장을 끊었어요. 그게 보통이에요. 그분들한텐 다른 사람이 백 명 있으니까요.
@@ -299,8 +299,8 @@
 095. ELI: That's a fair question. Two weeks ago, the President asked me if she'd failed me, and if I'd said yes, she wouldn't be here.
     일라이: 정당한 질문입니다. 2주 전에 대통령이 그분이 저를 실패하게 했냐고 물었는데, 제가 그렇다고 했으면 그분은 여기 없었을 거예요.
 
-096. ELI: And Senator, I volunteered, because he didn't ask me to come. My mother told me to wear the gray suit, and that's the only instruction I received from anybody.
-    일라이: 그리고 의원님, 제가 자원했어요. 대통령이 와 달라고 하지 않았거든요. 어머니가 회색 양복 입으라고 하셨는데, 그게 제가 누구한테서든 받은 유일한 지시예요.
+096. ELI: And Senator, he didn't ask me to come. I volunteered. My mother told me to wear the gray suit, and that's the only instruction I received from anybody.
+    일라이: 그리고 의원님, 대통령은 와 달라고 하지 않았어요. 제가 자원했어요. 어머니가 회색 양복 입으라고 하셨는데, 그게 제가 누구한테서든 받은 유일한 지시예요.
 
 097. LORETTA: It's a good suit, and I picked it.
     로레타: 좋은 양복이에요. 제가 골랐어요.
@@ -317,8 +317,8 @@
 101. LINDAHL: Mr. Ward, I'm retiring next year, so I can ask what I want. What was in the first letter, the one in April 2016 that you did answer?
     린달: 워드 씨, 저는 내년에 은퇴하니까 묻고 싶은 걸 물을 수 있죠. 첫 편지, 답장하셨다는 2016년 4월 그 편지에 뭐라고 쓰여 있었어요?
 
-102. ELI: I have it in my jacket, Senator, because I've carried it for twenty-one years. May I read the last line?
-    일라이: 재킷에 갖고 있어요, 의원님. 21년 동안 갖고 다녔거든요. 마지막 줄을 읽어도 될까요?
+102. ELI: I have it in my jacket, Senator. I've carried it for twenty-one years. May I read the last line?
+    일라이: 재킷에 갖고 있어요, 의원님. 21년 동안 갖고 다녔어요. 마지막 줄을 읽어도 될까요?
 
 103. LINDAHL: Please do, Mr. Ward.
     린달: 그러세요, 워드 씨.
@@ -335,7 +335,7 @@
 107. BEN: That's the most Senate thing I've ever heard, and I'm going to frame it next to Hank's "present."
     벤: 제가 들어 본 중에 제일 상원다운 말이에요. 행크의 '출석' 옆에 액자로 걸 거예요.
 
-108. AISHA: And look at Dowd, because he just walked over to Loretta Ward and he's shaking her hand.
+108. AISHA: And look at Dowd. He just walked over to Loretta Ward, and he's shaking her hand.
     아이샤: 그리고 다우드 좀 보세요. 방금 로레타 워드한테 걸어가서 악수하고 있어요.
 
 109. LEILA: Is that a vote, Ben, or is it just a handshake?
@@ -347,10 +347,10 @@
 111. ELENA: Danny, you're out here on the balcony in April, and it's still cold.
     엘레나: 대니, 4월인데 발코니에 나와 있네. 아직 추워.
 
-112. DAN: I wanted to see the Monument, because it looks different at night, like it's listening.
+112. DAN: I wanted to see the Monument. It looks different at night, like it's listening.
     댄: 기념탑을 보고 싶었어. 밤엔 달라 보이거든. 듣고 있는 것처럼.
 
-113. ELENA: You watched Eli three times, because I counted.
+113. ELENA: You watched Eli three times. I counted.
     엘레나: 일라이 영상 세 번 봤지. 내가 셌어.
 
 114. DAN: It was four, and once was without sound, so I could see his face when he read the letter.
@@ -371,13 +371,13 @@
 119. ELENA: Ruth would have liked her, Baptiste.
     엘레나: 루스가 그분을 좋아했을 거야. 뱁티스트.
 
-120. DAN: Ruth knew about her, because Eli said Ruth found the 2017 letter in the court record. "Somebody was already knocking," and Ruth never told me.
+120. DAN: Ruth knew about her. Eli said Ruth found the 2017 letter in the court record. "Somebody was already knocking," and Ruth never told me.
     댄: 루스는 알고 있었어. 일라이 말로는 루스가 법원 기록에서 2017년 편지를 찾았대. "누군가 이미 두드리고 있었어." 근데 나한텐 말 안 했어.
 
 121. ELENA: Why didn't she ever tell you about it?
     엘레나: 왜 한 번도 그 얘길 안 하셨을까?
 
-122. DAN: Because Ruth always said the law is a tool, so don't fall in love with the tool. Maybe she didn't want me to fall in love with the person holding it before me.
+122. DAN: Ruth always said the law is a tool, so don't fall in love with the tool. Maybe she didn't want me to fall in love with the person holding it before me.
     댄: 루스는 늘 법은 도구니까 도구랑 사랑에 빠지지 말라고 했어. 나보다 먼저 그걸 쥐고 있던 사람이랑 사랑에 빠지지 않길 바랐나 봐.
 
 123. ELENA: Or she was saving it for a day like this.
@@ -434,26 +434,26 @@
 140. DAN: Then I'll ask him my question, when he was last wrong, and see if he answers.
     댄: 그럼 마지막으로 틀렸던 게 언제냐고 내 질문을 하고, 대답하는지 볼 거야.
 
-141. ELENA: He'll say never, you know, because he's Kevin.
+141. ELENA: He'll say never, you know. He's Kevin.
     엘레나: 한 번도 없다고 할 거야. 케빈이잖아.
 
-142. DAN: He'll say never, and then he'll tell me about 2027 and Darnell Hayes, the night he almost didn't come to Ma's for dinner because of me.
+142. DAN: He'll say never, and then he'll tell me about 2027 and Darnell Hayes, the night he almost skipped dinner at Ma's over me.
     댄: 한 번도 없다고 하고 나서 2027년 대널 헤이스 얘기를 할 거야. 나 때문에 엄마 집 저녁에 거의 안 올 뻔한 그날 밤.
 
 143. ELENA: You really think he'll talk to you about that?
     엘레나: 정말 당신한테 그 얘기를 할 것 같아?
 
-144. DAN: Not at the table, but maybe on a trail, because men in my family say true things while walking, never sitting down.
-    댄: 식탁에선 안 하겠지. 산길에서라면 몰라도. 우리 집안 남자들은 걸으면서 진실을 말하지, 앉아서는 절대 안 하거든.
+144. DAN: Not at the table, but maybe on a trail. Men in my family say true things while walking, never sitting down.
+    댄: 식탁에선 안 하겠지. 산길에서라면 몰라도. 우리 집안 남자들은 걸으면서 진실을 말하지, 앉아서는 절대 안 해.
 
 145. ELENA: Your father said things on the bench at the last stop, sitting down.
     엘레나: 아버님은 종점 벤치에 앉아서 말씀하셨잖아.
 
-146. DAN: He was the exception, because he was always the exception.
+146. DAN: He was the exception. He was always the exception.
     댄: 아버지는 예외였어. 늘 예외였지.
 
-147. ELENA: Come inside, because it's cold, and the heat is very much on, since Mr. Ocasio checked.
-    엘레나: 안으로 들어와. 추워. 그리고 오카시오 씨가 확인해서 난방은 아주 제대로 켜져 있어.
+147. ELENA: Come inside. It's cold out here, and the heat is very much on, since Mr. Ocasio checked.
+    엘레나: 안으로 들어와. 여긴 추워. 그리고 오카시오 씨가 확인해서 난방은 아주 제대로 켜져 있어.
 
 148. DAN: Is it still set at seventy-two?
     댄: 아직 72도로 맞춰져 있어?
