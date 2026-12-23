@@ -224,8 +224,8 @@
 070. BEN: It's three p.m. in the Roosevelt Room for the consultation, sir. Chairman Hackett from House Judiciary and Senator Rourke are here, and the Speaker asked to sit in.
     벤: 오후 3시, 루스벨트 룸에서 협의입니다. 대통령님, 하원 법사위 해킷 위원장과 루크 상원의원이 오셨고, 의장님도 참석하겠다고 하셨어요.
 
-071. HACKETT: Mr. President, my grandmother always said to put your cards on the table first, so I'll tell you now that I'm against this.
-    해킷: 대통령님, 우리 할머니가 패는 먼저 까 놓으라고 하셨으니 지금 말씀드리죠. 전 이거 반대예요.
+071. HACKETT: Mr. President, my grandmother always said to warm up the engine first, so here's my warm-up: I'm against this.
+    해킷: 대통령님, 우리 할머니가 늘 엔진부터 데우라고 하셨으니 이게 제 예열이에요. 전 이거 반대예요.
 
 072. DAN: Dwayne, you haven't even heard the number yet.
     댄: 드웨인, 아직 숫자도 안 들으셨잖아요.
