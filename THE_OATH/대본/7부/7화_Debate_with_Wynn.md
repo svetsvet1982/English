@@ -7,30 +7,30 @@
 > - 배경: 포덤 로스쿨 강의실, 토론 연습(2032년 6월 5일 토 오전 10시) → 맨해튼 방송국 스튜디오, 경선 TV 토론 생중계(6월 10일 목 저녁 7시) → 스튜디오 뒤 복도(밤 8시 5분) → 선거 버스, 행크의 전화(밤 9시). 6월 초.
 > - 등장인물: Dan, Victoria, Marty, Aisha, June, Gil, Moderator Paula Grant(토론 진행자, 새 단역), Catherine Wynn, Hank(전화), Audience
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "debate prep", "opening statement", "rebuttal", "concede and turn", "pivot", "on the defensive", "closing statement", "fair hit", "I'd make the same choice.", "That's on me."
+> - 이번 화의 핵심 표현: "opening statement", "rebuttal", "concede and turn", "closing statement", "instant poll", "win on points", "fair hit", "I'd make the same choice.", "That's on me."
 > - 복선/연결: 2화 윈의 규칙·오피오이드 질문 예고 · 3화 린다 프리즈빌스키("마이클 먼저") · 4화 빅토리아의 '윈 역' 제안 · 6화 레일라의 이탈·웹사이트 문장 · 1부 5화 카르멘 증언 녹취 · 행크의 몬태나 경선(6월 2일) · 8화 경선의 밤
 
 ---
 
 ## 대본
 
-001. VICTORIA: Sit down, Congressman, because this is my classroom, where I teach evidence to twenty-two terrified students on Tuesdays. Today I'm Catherine Wynn, and Marty is the moderator.
+001. VICTORIA: Sit down, Congressman. This is my classroom, where I teach evidence to twenty-two terrified students on Tuesdays. Today I'm Catherine Wynn, and Marty is the moderator.
     빅토리아: 앉아, 의원님. 여긴 내 강의실이야. 화요일마다 겁먹은 학생 스물두 명한테 증거법을 가르치지. 오늘 난 캐서린 윈이고 마티가 사회자야.
 
-002. MARTY: I've never moderated anything in my life, because I've only interrupted.
+002. MARTY: I've never moderated anything in my life. I've only interrupted.
     마티: 난 평생 뭘 진행해 본 적이 없어. 끼어들기만 했지.
 
-003. VICTORIA: It's the same skill, so ask the first question, Marty, the one they'll actually ask.
+003. VICTORIA: It's the same skill. Ask the first question, Marty, the one they'll actually ask.
     빅토리아: 같은 기술이야. 첫 질문 해, 마티. 실제로 나올 질문으로.
 
-004. MARTY: Congressman Reardon, your own policy director left your campaign over a sentence on your website, so why should voters trust you?
+004. MARTY: Congressman Reardon, your own policy director left your campaign over a sentence on your website. Why should voters trust you?
     마티: 레이든 의원님, 정책 담당자가 웹사이트 문장 하나 때문에 캠프를 떠났습니다. 유권자들이 왜 의원님을 믿어야 합니까?
 
-005. DAN: First of all, that's not what happened, because Leila never said she didn't trust me—
+005. DAN: First of all, that's not what happened. Leila never said she didn't trust me—
     댄: 우선 그런 일이 아니었습니다. 레일라는 절 못 믿는다고 한 적이 없—
 
-006. VICTORIA: Stop, because you're defending, thirty seconds in. Do you know what voters just heard?
-    빅토리아: 그만. 방어하고 있잖아. 30초 만에. 유권자들이 방금 뭘 들었는지 알아?
+006. VICTORIA: Stop right there. You're defending yourself thirty seconds in. Do you know what voters just heard?
+    빅토리아: 그만. 30초 만에 방어하고 있잖아. 유권자들이 방금 뭘 들었는지 알아?
 
 007. DAN: That I was correcting the record, which is what I was doing?
     댄: 제가 사실관계를 바로잡고 있다는 거? 실제로 그랬잖아.
@@ -57,10 +57,10 @@
     댄: 레일라 해더드는 제 캠프를 떠났습니다. 먼저 제 얼굴 보고 말해 줬고요. 자기 규칙대로라면 떠나는 게 맞았습니다. 내일이라도 다시 채용하겠습니다.
 
 015. DAN: A campaign where nobody ever leaves over principle is a campaign where nobody has any. I made a deal that gets a farmworker named Tomás a legal card, and she thought the price was too high.
-    댄: 원칙 때문에 떠나는 사람이 하나도 없는 캠프는 원칙 있는 사람이 하나도 없는 캠프입니다. 저는 토마스라는 농장 노동자가 합법 카드를 받게 하는 거래를 했고, 그녀는 그 대가가 너무 크다고 봤습니다.
+    댄: 원칙 때문에 떠나는 사람이 하나도 없는 캠프는 원칙 있는 사람이 하나도 없는 캠프입니다. 저는 토마스라는 농장 노동자가 합법 카드를 받게 하는 거래를 했고, 레일라는 그 대가가 너무 크다고 봤습니다.
 
-016. VICTORIA: That's better, much better, but still too long. Now I'll hit you as Wynn, so are you ready?
-    빅토리아: 나아졌어. 훨씬. 그래도 아직 길어. 이제 윈으로서 칠게. 준비됐어?
+016. VICTORIA: That's better, much better, but still too long. Now I'll hit you as Wynn, if you're ready.
+    빅토리아: 나아졌어. 훨씬. 그래도 아직 길어. 이제 윈으로서 칠게. 준비됐으면.
 
 017. DAN: Ready.
     댄: 준비됐어.
@@ -83,13 +83,13 @@
 023. DAN: I'd never say it, Victoria, not on TV and not anywhere.
     댄: 절대 안 하지, 빅토리아. TV에서든 어디서든.
 
-024. VICTORIA: I know you wouldn't. Last thing is the opioid question, so how will you ask it?
+024. VICTORIA: I know you wouldn't. Last thing is the opioid question. How will you ask it?
     빅토리아: 알아. 마지막은 오피오이드 질문이야. 어떻게 물을 거야?
 
 025. DAN: I'll ask it with both parts: the billion for treatment and the missing apology.
     댄: 두 부분을 다 넣어서. 치료에 쓴 10억, 그리고 빠진 사과.
 
-026. VICTORIA: Then she'll have an answer, because she always does, and that's how I lost.
+026. VICTORIA: Then she'll have an answer. She always does, and that's how I lost.
     빅토리아: 그럼 대답이 있을 거야. 그 사람은 늘 있어. 그래서 내가 졌지.
 
 027. MARTY: So what do we do about that, Victoria, if she always has one?
@@ -98,7 +98,7 @@
 028. VICTORIA: Ask anyway, and if her answer's good, say "That's a fair answer" out loud.
     빅토리아: 그래도 물어. 대답이 좋으면 소리 내서 "공정한 대답입니다"라고 해.
 
-029. JUNE: Oh, that's the clip, because if he does that, that's the clip.
+029. JUNE: Oh, that's the clip. If he does that, that's the clip.
     준: 아, 그게 클립이다. 그렇게 하면 그게 클립이에요.
 
 030. VICTORIA: Don't do it for the clip, do it because it's true, and the clip is just a side effect.
@@ -116,7 +116,7 @@
 034. VICTORIA: On points, yes, but debates are decided by one moment, not by points.
     빅토리아: 점수로는 그래. 하지만 토론은 점수가 아니라 한 순간으로 결정돼.
 
-035. AISHA: And what about Sam before we finish, because did you make game three?
+035. AISHA: And before we finish, what about Sam? Did you make game three?
     아이샤: 끝나기 전에 샘은요? 세 번째 경기 갔어요?
 
 036. DAN: It was May twenty-seventh, and I stayed all five innings, so it's three out of three. He wrote it on the refrigerator, in pen this time.
@@ -125,8 +125,8 @@
 037. VICTORIA: In pen means it's a binding agreement. Okay, go home and practice the nod.
     빅토리아: 펜이면 구속력 있는 합의지. 좋아, 집에 가서 고개 끄덕이는 연습 해.
 
-038. MODERATOR: Good evening, and welcome to the Senate primary debate. I'm Paula Grant, so let's begin.
-    진행자: 안녕하십니까, 상원 경선 토론입니다. 저는 폴라 그랜트입니다. 시작하겠습니다.
+038. MODERATOR: Good evening, and welcome to the Senate primary debate. I'm Paula Grant, and we'll begin right away.
+    진행자: 안녕하십니까, 상원 경선 토론입니다. 저는 폴라 그랜트입니다. 바로 시작하겠습니다.
 
 039. MODERATOR: We'll start with opening statements of one minute each. Attorney General Wynn, you won the coin toss, so you go first.
     진행자: 모두 발언부터 하겠습니다. 각자 1분입니다. 윈 법무장관님이 동전 던지기에서 이기셨으니 먼저 하시죠.
@@ -149,14 +149,14 @@
 045. DAN: My father drove a bus, and he taught me to say things plain. So here's plain: I've spent this spring in barns, steel halls, and fourteen diners. I'm not running to be prepared. I'm running to be there.
     댄: 제 아버지는 버스 기사였고, 저한테 쉽게 말하라고 가르치셨습니다. 그러니 쉽게 말하겠습니다. 이번 봄을 헛간과 철강 회관과 다이너 열네 곳에서 보냈습니다. 저는 준비되려고 출마한 게 아닙니다. 그 자리에 있으려고 출마했습니다.
 
-046. MODERATOR: Here's the first question. Congressman, your policy director left your campaign last month, so why should voters trust your choices?
+046. MODERATOR: Here's the first question. Congressman, your policy director left your campaign last month. Why should voters trust your choices?
     진행자: 첫 질문입니다. 의원님, 지난달 정책 담당자가 캠프를 떠났습니다. 유권자들이 왜 의원님의 선택을 믿어야 합니까?
 
 047. DAN: Leila Haddad left my campaign, but she told me first, and I'd hire her again tomorrow.
     댄: 레일라 해더드는 제 캠프를 떠났지만 먼저 저한테 말해 줬습니다. 내일이라도 다시 채용하겠습니다.
 
 048. DAN: I made a deal that gets a dairy worker in Canton a legal card for the first time in nine years. She thought the price was too high, and maybe she's right, but Tomás thinks it's worth it.
-    댄: 저는 캔턴의 낙농 노동자가 9년 만에 처음으로 합법 카드를 받게 하는 거래를 했습니다. 그녀는 대가가 너무 크다고 봤죠. 그녀가 맞을지도 모릅니다. 하지만 토마스는 그럴 가치가 있다고 합니다.
+    댄: 저는 캔턴의 낙농 노동자가 9년 만에 처음으로 합법 카드를 받게 하는 거래를 했습니다. 레일라는 대가가 너무 크다고 봤죠. 그 사람이 맞을지도 모릅니다. 하지만 토마스는 그럴 가치가 있다고 합니다.
 
 049. MODERATOR: Attorney General, would you like a rebuttal? You have thirty seconds.
     진행자: 법무장관님, 반론하시겠습니까? 30초입니다.
@@ -182,10 +182,10 @@
 056. MODERATOR: Congressman, would you like to respond to that before we move on?
     진행자: 의원님, 넘어가기 전에 답변하시겠습니까?
 
-057. DAN: That's a fair hit, so I'll answer it plain: none. In Washington I vote, and a vote can't be taken off a website, because you can look up every single one.
+057. DAN: That's a fair hit, so I'll answer it plain: none. In Washington I vote, and a vote can't be taken off a website. You can look up every single one.
     댄: 정당한 공격입니다. 쉽게 답하겠습니다. 하나도 없습니다. 워싱턴에서 저는 표결을 합니다. 표결은 웹사이트에서 지울 수 없어요. 하나하나 다 찾아볼 수 있으니까요.
 
-058. MODERATOR: For the next question, Congressman, you represented Castellan Corrections for two years. A super PAC supporting the Attorney General says you were paid to make a grieving mother's son look guilty of his own death, so is that true?
+058. MODERATOR: For the next question, Congressman, you represented Castellan Corrections for two years. A super PAC supporting the Attorney General says you were paid to make a grieving mother's son look guilty of his own death. Is that true?
     진행자: 다음 질문입니다, 의원님. 의원님은 2년 동안 캐슬런 교정을 대리했습니다. 법무장관을 지지하는 슈퍼팩은 의원님이 돈을 받고 비통한 어머니의 아들을 스스로 죽음을 자초한 것처럼 만들었다고 합니다. 사실입니까?
 
 059. DAN: Yes.
@@ -212,7 +212,7 @@
 066. JUNE: Wait, did she just apologize to us, on live TV?
     준: 잠깐, 방금 우리한테 사과한 거예요? 생방송에서?
 
-067. VICTORIA: That's her trick: she takes the blade out of her own super PAC's hand. Now Dan looks attacked and she looks clean, so watch.
+067. VICTORIA: That's her trick: she takes the blade out of her own super PAC's hand. Now Dan looks attacked and she looks clean, just watch.
     빅토리아: 저게 그 사람 수법이야. 자기 슈퍼팩 손에서 칼을 빼앗는 거지. 이제 댄은 공격당한 사람 같고 그 사람은 깨끗해 보여. 봐 봐.
 
 068. MODERATOR: Congressman, you've said you'd ask the Attorney General a question tonight, so you have one minute for a direct question. Go ahead.
@@ -260,8 +260,8 @@
 082. DAN: That's all, because it's a fair answer and a good one. I asked a real question and got a real answer, which doesn't happen often on this stage, so I should say so.
     댄: 그게 다입니다. 공정하고 좋은 대답이니까요. 진짜 질문을 했고 진짜 대답을 들었습니다. 이 무대에선 흔치 않은 일이죠. 그러니 그렇다고 말해야 합니다.
 
-083. JUNE: He nodded out loud, Victoria, so he did it.
-    준: 소리 내서 끄덕였어요, 빅토리아. 해냈어요.
+083. JUNE: He nodded out loud, Victoria, just like you said.
+    준: 소리 내서 끄덕였어요, 빅토리아. 말한 그대로요.
 
 084. VICTORIA: He did it, and she gave him something to nod at. She's very good, like I told you.
     빅토리아: 해냈지. 그리고 그 사람이 끄덕일 거리를 줬어. 아주 잘해. 내가 말했잖아.
@@ -272,7 +272,7 @@
 086. WYNN: Congressman, you've been in Congress four years, and you held a famous hearing, "Name one." I watched it twice, and it was very good television.
     윈: 의원님, 의원님은 4년간 의회에 계셨고 유명한 청문회를 하셨죠. "한 명만 대 보세요." 저도 두 번 봤습니다. 아주 훌륭한 텔레비전이었어요.
 
-087. WYNN: But your bill is in the Senate graveyard, so in four years, what's become law?
+087. WYNN: But your bill is in the Senate graveyard. In four years, what's become law?
     윈: 하지만 의원님 법안은 상원의 무덤에 있습니다. 4년 동안 법이 된 게 뭡니까?
 
 088. AISHA: Oh, that's good, that's very good. Facts first: the honest answer is three small amendments.
@@ -281,10 +281,10 @@
 089. MARTY: Three small amendments don't make a closing ad, Aisha.
     마티: 작은 수정안 세 개로는 마무리 광고를 못 만들어, 아이샤.
 
-090. DAN: Honestly, nothing with my name on top, just a few small amendments. The big bill passed the House by two hundred forty-six, and then it stopped.
+090. DAN: Honestly, nothing with my name on top, just a few small amendments. The big bill passed the House with two hundred forty-six votes, and then it stopped.
     댄: 솔직히 제 이름이 맨 위에 있는 건 없습니다. 작은 수정안 몇 개뿐이죠. 큰 법안은 하원에서 246표로 통과됐고, 거기서 멈췄습니다.
 
-091. DAN: It stopped in the Senate, and that's why I'm running for the Senate, because you don't fix a broken door by standing outside and complaining about it.
+091. DAN: It stopped in the Senate, and that's why I'm running for the Senate. You don't fix a broken door by standing outside and complaining about it.
     댄: 상원에서 멈췄습니다. 그래서 제가 상원에 출마하는 겁니다. 고장 난 문은 밖에 서서 불평한다고 고쳐지지 않으니까요.
 
 092. WYNN: And I'd say you don't fix it by being famous. You fix it by knowing where the hinges are.
@@ -293,7 +293,7 @@
 093. AUDIENCE: Ha! She got you there, Congressman, right on the hinges!
     청중: 하! 한 방 먹었네요, 의원님. 경첩을 딱 짚었어!
 
-094. DAN: That's a good line, and I'll admit that, so can I borrow it?
+094. DAN: That's a good line, and I'll admit it. Can I borrow it?
     댄: 좋은 말이네요. 인정합니다. 빌려 가도 될까요?
 
 095. WYNN: No, but you can quote it, with my name on it.
@@ -317,13 +317,13 @@
 101. WYNN: Thank you. I won't say I'll understand, because I want your vote, and I've earned it. I've never lost a case that mattered, and I don't plan to start on June twenty-second.
     윈: 감사합니다. 저는 이해하겠다고 하지 않겠습니다. 여러분의 표를 원하고, 그럴 자격을 쌓아 왔습니다. 저는 중요한 사건에서 진 적이 없고, 6월 22일에 처음 질 생각도 없습니다.
 
-102. MODERATOR: Thank you both, and that's our debate, so good night, New York.
+102. MODERATOR: Thank you both, and that concludes our debate. Good night, New York.
     진행자: 두 분 감사합니다. 오늘 토론은 여기까지입니다. 안녕히 주무십시오, 뉴욕.
 
-103. WYNN: Congressman, do you have a minute, here by the coffee? It's terrible, because every TV station in America has the same terrible coffee.
+103. WYNN: Congressman, do you have a minute, here by the coffee? It's terrible, since every TV station in America has the same terrible coffee.
     윈: 의원님, 잠깐 시간 되세요? 여기 커피 옆에서요. 끔찍하죠. 미국 방송국은 다 똑같이 끔찍한 커피예요.
 
-104. DAN: There's a man in Astoria who'd be offended by that, because he thinks he invented it.
+104. DAN: There's a man in Astoria who'd be offended by that. He thinks he invented it.
     댄: 애스토리아에 그 말 들으면 기분 상할 사람이 있어요. 자기가 그걸 발명한 줄 알거든요.
 
 105. WYNN: "That's a fair answer." You said it on purpose.
@@ -332,7 +332,7 @@
 106. DAN: I said it because it was true. Somebody told me to say it if it was true, and it was.
     댄: 사실이라서 그랬어요. 누가 사실이면 그렇게 말하라고 했고, 사실이었죠.
 
-107. WYNN: Victoria Ashford told you, because I saw her coat in the green room.
+107. WYNN: Victoria Ashford told you. I saw her coat in the green room.
     윈: 빅토리아 애시퍼드가 그랬겠죠. 대기실에서 그 사람 코트 봤어요.
 
 108. DAN: She says you beat her once, back when she was at the firm.
@@ -350,8 +350,8 @@
 112. DAN: I believe you.
     댄: 믿어요.
 
-113. WYNN: Why would you? You shouldn't believe your opponent, because that's rule zero.
-    윈: 왜요? 상대 후보를 믿으면 안 돼요. 그게 규칙 영 번이에요.
+113. WYNN: Why would you believe me? You shouldn't believe your opponent, which is rule zero.
+    윈: 왜 절 믿어요? 상대 후보를 믿으면 안 돼요. 그게 규칙 영 번이에요.
 
 114. DAN: Because your voice changed, and your voice never changes. In two months I've never heard it change, but it changed at "That's on me."
     댄: 목소리가 바뀌었으니까요. 장관님 목소리는 절대 안 바뀌어요. 두 달 동안 한 번도 바뀌는 걸 못 들었는데, "제 잘못입니다"에서 바뀌었어요.
@@ -359,7 +359,7 @@
 115. WYNN: Hm, you listen like a prosecutor.
     윈: 흠, 검사처럼 들으시네요.
 
-116. DAN: I listen like a defense lawyer, because we're the ones who hear the voice change. You're the ones who write it down.
+116. DAN: I listen like a defense lawyer. We're the ones who hear the voice change, and you're the ones who write it down.
     댄: 전 변호인처럼 들어요. 목소리가 바뀌는 걸 듣는 건 우리 쪽이거든요. 그걸 받아 적는 건 검사 쪽이고요.
 
 117. WYNN: It's twelve days, and then whoever loses calls first. That's rule four, and I just made it up.
@@ -374,7 +374,7 @@
 120. GIL: Everybody on. Danny, I watched with the garage security guard, and he's voting for you.
     길: 다들 타. 대니, 주차장 경비원이랑 같이 봤는데 너 찍는대.
 
-121. DAN: Because of the debate tonight, or something else?
+121. DAN: Was it the debate tonight, or something else?
     댄: 오늘 토론 때문에요, 아니면 다른 이유로요?
 
 122. GIL: Because I told him your father drove the Q69, and he drove the Q69 too, in 1991. He remembered your father and said, "Reardon? The one who tore up the paper?"
@@ -392,7 +392,7 @@
 126. JUNE: Wynn won the debate fifty-two to thirty-eight. But on "Who did you like more?" it's Reardon, forty-nine to forty-four.
     준: 토론은 윈이 52 대 38로 이겼어요. 그런데 "누가 더 좋았냐"에선 레이든이 49 대 44예요.
 
-127. VICTORIA: I told you that you'd lose on points and win the moment. Go to sleep, because I'm getting off at Fordham Road.
+127. VICTORIA: I told you that you'd lose on points and win the moment. Go get some sleep. I'm getting off at Fordham Road.
     빅토리아: 말했잖아. 점수로는 지고 순간은 잡을 거라고. 가서 자. 난 포덤 로드에서 내릴게.
 
 128. DAN: Victoria, Wynn says she beat you barely, and it's on the record now.
@@ -404,14 +404,14 @@
 130. DAN: She said you would do that.
     댄: 그 사람이 당신이 그럴 거라고 했어.
 
-131. VICTORIA: She prepares. Good night, Dan.
-    빅토리아: 그 사람은 준비를 하지. 잘 자, 댄.
+131. VICTORIA: She prepares, like I said. Good night, Dan.
+    빅토리아: 그 사람은 준비를 한다니까. 잘 자, 댄.
 
-132. GIL: Danny, your phone says "Hank," from Montana, where it's seven o'clock. He's calling from a barn, because I can hear a cow.
+132. GIL: Danny, your phone says "Hank," from Montana, where it's seven o'clock. He's in a barn, since I can hear a cow.
     길: 대니, 전화. "행크." 몬태나야. 거긴 일곱 시지. 헛간에서 거는 거야. 소 소리 들려.
 
 133. HANK: Reardon! I watched in the barn on Jolene's laptop, and the calves liked her.
-    행크: 레이든! 헛간에서 졸린 노트북으로 봤어. 송아지들이 그 여자 좋아하더라.
+    행크: 레이든! 헛간에서 졸린 노트북으로 봤어. 송아지들이 윈을 좋아하더라.
 
 134. DAN: Everybody likes her, Hank, and that's the problem.
     댄: 다들 그 사람 좋아해요, 행크. 그게 문제예요.
@@ -428,10 +428,10 @@
 138. DAN: Hank, you won a Senate primary, and you didn't call me because Jolene told you not to bother me?
     댄: 행크, 상원 경선에서 이겨 놓고 졸린이 나 귀찮게 하지 말래서 전화 안 한 거예요?
 
-139. HANK: Jolene's the campaign manager, because in Montana the wife is always the campaign manager. The candidate is just the guy in the hat.
+139. HANK: Jolene's the campaign manager. In Montana the wife is always the campaign manager, and the candidate is just the guy in the hat.
     행크: 졸린이 선거본부장이야. 몬태나에선 늘 아내가 선거본부장이지. 후보는 그냥 모자 쓴 남자고.
 
-140. DAN: Congratulations, Hank, really, because sixty-one percent is huge in a primary.
+140. DAN: Congratulations, Hank, really. Sixty-one percent is huge in a primary.
     댄: 축하해요, 행크. 진심으로요. 경선에서 61%면 엄청난 거예요.
 
 141. HANK: Thank you, and now you get yours in twelve days. Then we're both in the general.
@@ -443,22 +443,22 @@
 143. HANK: It's a rancher from Missoula on your side, and she has more cows than me.
     행크: 미줄라 목장주야. 당신 쪽이지. 나보다 소가 많아.
 
-144. DAN: Then I'm not allowed to wish you luck, Hank, because she's on my side.
+144. DAN: Then I'm not allowed to wish you luck, Hank. She's on my side.
     댄: 그럼 행운을 빌어 줄 수가 없네요, 행크. 그 사람이 우리 쪽이니까.
 
-145. HANK: I know, and I'm not allowed to wish you luck either, because your opponent in November will be on mine. So let's not wish each other luck, let's just call.
+145. HANK: I know, and I'm not allowed to wish you luck either, since your opponent in November will be on mine. So let's not wish each other luck. Let's just call.
     행크: 알아. 나도 당신한테 행운을 못 빌어. 당신 11월 상대는 우리 쪽일 테니까. 그러니 서로 행운은 빌지 말고 그냥 전화하자.
 
 146. DAN: That's the best deal I've made all month.
     댄: 이번 달에 한 거래 중 제일 좋네요.
 
 147. HANK: Better than the Farm Bureau?
-    행크: 농민연맹보다?
+    행크: 농업인 연맹보다?
 
 148. DAN: Much better, because nobody left over it.
     댄: 훨씬요. 이걸로 떠난 사람은 없잖아요.
 
-149. HANK: You mean Leila? Jolene told me, because she reads the New York papers now. Reardon, people who leave on principle usually come back on principle, so give it time.
+149. HANK: You mean Leila? Jolene told me, since she reads the New York papers now. Reardon, people who leave on principle usually come back on principle, so give it time.
     행크: 레일라 말이야? 졸린이 말해 줬어. 요즘 뉴욕 신문을 읽거든. 레이든, 원칙 때문에 떠난 사람은 대개 원칙 때문에 돌아와. 시간을 줘.
 
 150. DAN: Let me say it plain, Hank: I lost on points, won a moment, and nodded on live TV. It's twelve days, and then somebody calls first.
@@ -468,7 +468,7 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **on the defensive** — 수세에 몰린 / (006)
+- **You're defending yourself.** — 방어하고 있다(수세에 몰렸다) / (006)
 - **Concede and turn.** — 인정하고 돌려라 / (010)
 - **opening statement / closing statement** — 모두 발언 / 마무리 발언 / (039, 096)
 - **rebuttal** — 반론 / (049)
