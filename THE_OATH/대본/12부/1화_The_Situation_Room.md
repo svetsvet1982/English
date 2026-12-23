@@ -41,8 +41,8 @@
 009. DAN: Kostas is a Greek name, and my mother is going to ask about that first.
     댄: 코스타스면 그리스 이름이네요. 우리 엄마가 그것부터 물어볼 거예요.
 
-010. MCALLISTER: Then you can tell her yes, because she's second-generation. Her father was a merchant sailor too, and she's commanded the Hudson Star for six years, which is longer than most captains stay with one ship.
-    매캘리스터: 그럼 그렇다고 하시면 됩니다, 이민 2세거든요. 아버지도 상선 선원이었고, 허드슨 스타를 6년째 지휘하고 있는데, 대부분의 선장이 한 배에 머무는 것보다 긴 기간이죠.
+010. MCALLISTER: Then you can tell her yes. She's second-generation, and her father was a merchant sailor too. She's commanded the Hudson Star for six years, which is longer than most captains stay with one ship.
+    매캘리스터: 그럼 그렇다고 하시면 됩니다. 이민 2세고, 아버지도 상선 선원이었습니다. 허드슨 스타를 6년째 지휘하고 있는데, 대부분의 선장이 한 배에 머무는 기간보다 깁니다.
 
 011. DAN: Before anything else, I need to know whether anybody is hurt.
     댄: 다른 것보다 먼저, 다친 사람이 있는지 알아야겠어요.
@@ -86,11 +86,11 @@
 024. VAUGHN: It's right here, sir, the red dot. The Strait is forty miles wide at its narrowest, and the Hudson Star was in international waters, eighteen miles from the Valdorian coast.
     본: 바로 여기입니다, 대통령님, 빨간 점이요. 해협은 가장 좁은 곳이 40마일이고, 허드슨 스타는 발도리아 해안에서 18마일 떨어진 공해에 있었습니다.
 
-025. DAN: You keep saying international waters, so how far out does a country's own water go?
+025. DAN: You keep saying international waters. How far out does a country's own water go?
     댄: 계속 공해라고 하시는데, 한 나라의 영해는 어디까지예요?
 
-026. ADLER: Twelve nautical miles, Mr. President, under the law of the sea, so eighteen is six miles past their line. They know that, because they have a map too.
-    애들러: 12해리입니다, 대통령님. 해양법상 그래요. 그러니까 18마일이면 그쪽 선에서 6마일 넘은 거죠. 그쪽도 알아요, 지도는 그쪽에도 있으니까요.
+026. ADLER: Twelve nautical miles, Mr. President, under the law of the sea, so eighteen is six miles past their line. They know that as well as we do, since they have maps too.
+    애들러: 해양법상 12해리입니다, 대통령님. 그러니까 18마일이면 그쪽 선에서 6마일 바깥이에요. 그쪽도 우리만큼 잘 알아요. 지도는 그쪽에도 있으니까요.
 
 027. DAN: Then what's their story? In my experience, nobody takes anything without a story they can tell on television.
     댄: 그럼 그쪽 얘기는 뭐예요? 제 경험상 TV에서 할 이야기 없이 뭘 빼앗는 사람은 없어요.
@@ -104,17 +104,17 @@
 030. FENN: We have the manifest, sir. That's the official list of everything on board. Six hundred and twelve containers of farm equipment, water pumps, and baby formula. There's no radar on it anywhere.
     펜: 적하 목록이 있습니다, 대통령님. 배에 실린 모든 것의 공식 목록이죠. 농기계, 양수기, 분유가 든 컨테이너 612개. 어디에도 레이더는 없습니다.
 
-031. DAN: People lie on documents, and I used to make a living on that, so how sure are you?
-    댄: 사람들은 문서에 거짓말해요. 저는 그걸로 먹고살았고요. 그러니까 얼마나 확신해요?
+031. DAN: People lie on documents, and I used to make a living catching them at it. How sure are you?
+    댄: 사람들은 문서에 거짓말을 해요. 저는 그걸 잡아내서 먹고살았고요. 얼마나 확신해요?
 
 032. FENN: I'm moderately sure, sir, because the containers were inspected in Piraeus. But I can't promise you what's inside every box, and honestly nobody can.
     펜: 중간 정도 확신합니다, 대통령님. 컨테이너가 피레우스에서 검사를 받았거든요. 하지만 모든 상자 안에 뭐가 있는지는 약속드릴 수 없고, 솔직히 아무도 못 합니다.
 
-033. DAN: Good, that's an honest answer, so keep giving me those. It sounds like this smuggling story is a pretext.
-    댄: 좋아요, 정직한 대답이네요. 계속 그렇게 해 줘요. 들어 보니 이 밀수 얘기는 핑계 같네요.
+033. DAN: Good, that's an honest answer, and I want more of those. It sounds like this smuggling story is a pretext.
+    댄: 좋아요, 정직한 대답이네요. 앞으로도 그렇게 해 줘요. 들어 보니 이 밀수 얘기는 핑계 같네요.
 
-034. TORRES: You said a pretext, Dan, so put it in real words for the people in shorts.
-    토레스: 핑계라고 했죠, 댄. 반바지 입은 사람들을 위해 진짜 말로 해 줘요.
+034. TORRES: You said "pretext," Dan. Put that in real words for the people in shorts.
+    토레스: 핑계라고 했죠, 댄. 반바지 입은 사람들도 알아듣게 쉬운 말로 해 줘요.
 
 035. DAN: It's a reason that isn't the real reason, like Sam's stomachaches on math test days.
     댄: 진짜 이유가 아닌 이유요. 수학 시험 날마다 배 아프다던 샘처럼요.
@@ -134,14 +134,14 @@
 040. DAN: Play it.
     댄: 틀어요.
 
-041. KOSTAS: Baltimore, this is Kostas on the Hudson Star, and we have armed men on deck from two helicopters. Nobody is resisting, because I told my crew not to resist.
-    코스타스: 볼티모어, 여기는 허드슨 스타의 코스타스. 헬기 두 대에서 내려온 무장 인원이 갑판에 있다. 아무도 저항하지 않는다. 선원들한테 저항하지 말라고 했으니까.
+041. KOSTAS: Baltimore, this is Kostas on the Hudson Star, and we have armed men on deck from two helicopters. Nobody is resisting, since I told my crew not to.
+    코스타스: 볼티모어, 여기는 허드슨 스타의 코스타스. 헬기 두 대에서 내려온 무장 인원이 갑판에 있다. 아무도 저항하지 않는다. 선원들한테 저항하지 말라고 했다.
 
 042. KOSTAS: Listen to me, because this matters. My crew first, then me, then the cargo. If you have to choose, that's the order, and tell the families we're all standing.
     코스타스: 잘 들어, 중요한 거니까. 선원들이 먼저, 그다음 나, 그다음 화물. 골라야 하면 그 순서고, 가족들한테 우리 전부 버티고 서 있다고 전해.
 
-043. KOSTAS: They're coming up the ladder, so I'm putting the phone down now. Don't call back on a Saturday night, and somebody please tell my mother I'm fine.
-    코스타스: 사다리로 올라오고 있으니 이제 전화 내려놓을게. 토요일 밤에 다시 걸지 말고, 누가 우리 엄마한테 나 괜찮다고 좀 전해 줘.
+043. KOSTAS: They're coming up the ladder, so I'm putting the phone down now. Don't call this phone back, and somebody please tell my mother I'm fine.
+    코스타스: 사다리로 올라오고 있으니 이제 전화 내려놓을게. 이 번호로 다시 걸지 말고, 누가 우리 엄마한테 나 괜찮다고 좀 전해 줘.
 
 044. DAN: Play the last part again, the part where she gives the order.
     댄: 마지막 부분 다시 틀어 봐요, 순서를 말하는 부분이요.
@@ -149,8 +149,8 @@
 045. KOSTAS: My crew first, then me, then the cargo.
     코스타스: 선원들이 먼저, 그다음 나, 그다음 화물.
 
-046. DAN: Write that down, Aisha, because that's going to be our order too.
-    댄: 적어 둬요, 아이샤. 그게 우리 순서이기도 할 거니까.
+046. DAN: Write that down, Aisha. That's going to be our order too.
+    댄: 적어 둬요, 아이샤. 그게 우리 순서이기도 할 거예요.
 
 047. AISHA: I've written it down as crew, captain, cargo, in exactly that order.
     아이샤: 적었어요. 선원, 선장, 화물, 정확히 그 순서로요.
@@ -161,8 +161,8 @@
 049. PELL: The closest ship is the destroyer USS Everett, sir. A hundred and forty miles southwest. She can be within sight of the Hudson Star in about six hours.
     펠: 가장 가까운 함정은 구축함 USS 에버렛입니다, 대통령님. 남서쪽 140마일. 약 여섯 시간이면 허드슨 스타가 보이는 거리까지 갈 수 있습니다.
 
-050. DAN: She'll be within sight, and then what does she do when she gets there?
-    댄: 보이는 거리까지 간다고요. 그리고 거기 도착하면 뭘 해요?
+050. DAN: Okay, she's within sight. What does she do once she gets there?
+    댄: 좋아요, 보이는 거리까지 간다 치고요. 거기 도착하면 뭘 해요?
 
 051. PELL: That depends on the rules of engagement, sir. That's the part you decide.
     펠: 교전 규칙에 달렸습니다, 대통령님. 그 부분은 대통령님이 정하시는 겁니다.
@@ -179,8 +179,8 @@
 055. VAUGHN: That's Commander Ruth Okafor, who has nineteen years in and is very calm.
     본: 루스 오카포 중령입니다. 19년 복무했고 아주 침착합니다.
 
-056. DAN: Ruth is a good name for a calm person, so I'm glad it's her. What's option two?
-    댄: 루스면 침착한 사람한테 좋은 이름이네요, 그 사람이라 다행이에요. 두 번째 선택지는요?
+056. DAN: Ruth is a good name for a calm person, and I'm glad it's her. What's option two?
+    댄: 루스면 침착한 사람한테 어울리는 이름이네요. 그 사람이라 다행이에요. 두 번째 선택지는요?
 
 057. PELL: A show of force, sir. The Everett sails close to Velna while staying in international waters, and we send aircraft overhead so Draven can see exactly what we have.
     펠: 무력 시위입니다, 대통령님. 에버렛이 공해에 머문 채로 벨나 가까이 항해하고, 상공에 항공기를 보내 드라벤이 우리가 뭘 가졌는지 똑똑히 보게 하는 겁니다.
@@ -194,7 +194,7 @@
 060. ADLER: He'll wait twenty-two days and say we ran away.
     애들러: 22일을 기다렸다가 우리가 도망갔다고 하겠죠.
 
-061. DAN: I can see option three on the page, so somebody please say it out loud.
+061. DAN: I can see option three on the page. Somebody please say it out loud.
     댄: 세 번째 선택지가 문서에 보이네요. 누가 소리 내서 말해 봐요.
 
 062. VAUGHN: A rescue, sir. A special operations team boards the ship and brings the crew out. We've trained for this. We train for it every year.
@@ -248,8 +248,8 @@
 078. VAUGHN: Understood, sir, and I'll send the orders myself, in writing, tonight.
     본: 알겠습니다, 대통령님. 제가 직접 명령 보내겠습니다. 오늘 밤, 서면으로요.
 
-079. DAN: Secretary Adler, call our allies in London, Paris, Seoul, and Tokyo. I'm not asking them for anything yet, I just don't want anybody hearing it from television.
-    댄: 애들러 장관, 런던, 파리, 서울, 도쿄의 동맹국들한테 전화해요. 아직 뭘 부탁하려는 게 아니에요. 아무도 TV로 듣지 않게 하려는 거죠.
+079. DAN: Secretary Adler, call our allies in London, Paris, Seoul, and Tokyo. I'm not asking them for anything yet. I just don't want anybody hearing about it on television.
+    댄: 애들러 장관, 런던, 파리, 서울, 도쿄의 동맹국들한테 전화해요. 아직 뭘 부탁하려는 건 아니에요. 다들 TV로 소식을 듣는 일은 없었으면 해서요.
 
 080. ADLER: I'll start with London, because they're awake. In my experience, London is always awake when it's our problem and not theirs.
     애들러: 런던부터 할게요, 깨어 있으니까요. 제 경험상 런던은 그게 자기들 문제가 아니라 우리 문제일 땐 늘 깨어 있죠.
@@ -296,8 +296,8 @@
 094. MCALLISTER: Sir, before we break, you wanted to call Senator Cole.
     매캘리스터: 대통령님, 끝내기 전에요. 콜 의원한테 전화하고 싶어 하셨죠.
 
-095. DAN: I made him a promise, so I'll take it in the room next door.
-    댄: 약속했으니까 옆방에서 받을게요.
+095. DAN: I made him a promise. I'll call him from the room next door.
+    댄: 약속했거든요. 옆방에서 걸게요.
 
 096. COLE: Dan, it's twenty to one, and Wendell tells me you're keeping your word.
     콜: 댄, 1시 20분 전이야. 웬델 말로는 자네가 약속을 지키고 있다더군.
@@ -314,8 +314,8 @@
 100. COLE: Good, that's the first thing I was going to tell you. Don't give Draven a deadline, because a deadline is a promise with a clock on it.
     콜: 좋아, 그게 내가 말하려던 첫째야. 드라벤한테 시한을 주지 말게. 시한은 시계가 달린 약속이니까.
 
-101. DAN: And when the clock runs out, I keep it or look like a liar.
-    댄: 그리고 시계가 다 되면, 지키든지 거짓말쟁이로 보이든지.
+101. DAN: And when the clock runs out, either I keep it or I look like a liar.
+    댄: 그리고 시간이 다 되면, 지키든지 거짓말쟁이로 보이든지 둘 중 하나죠.
 
 102. COLE: To the one man in the world who's waiting for you to lie. I said that to you in October. I'm glad somebody wrote it down.
     콜: 자네가 거짓말하길 기다리는 세상에서 유일한 사람한테. 10월에 내가 한 말이지. 누가 적어 놨다니 다행이군.
@@ -344,11 +344,11 @@
 110. COLE: Then don't push your luck, Mr. President. Go read your names.
     콜: 그럼 운을 시험하지 말게, 대통령. 가서 이름이나 읽어.
 
-111. AISHA: Dan, here's the list of twenty-three names, which Director Fenn's people got from the company. It has ages and home towns, and a few photos from their union cards.
-    아이샤: 댄, 이름 스물세 개 명단이에요. 펜 국장 쪽에서 회사한테 받았어요. 나이랑 고향이 있고, 노조 카드 사진도 몇 장 있어요.
+111. AISHA: Dan, here's the list of all twenty-three names that Director Fenn's people got from the company. It has ages and home towns, and a few photos from their union cards.
+    아이샤: 댄, 펜 국장 쪽에서 회사한테 받은 스물세 명 명단이에요. 나이랑 고향이 있고, 노조 카드 사진도 몇 장 있어요.
 
-112. DAN: They carry union cards because they're seafarers, and my father would have liked these people.
-    댄: 선원들이라 노조 카드를 갖고 있네요. 우리 아버지가 좋아했을 사람들이에요.
+112. DAN: They're union seafarers, and my father would have liked every one of these people.
+    댄: 노조 선원들이네요. 우리 아버지가 다 좋아했을 사람들이에요.
 
 113. AISHA: The youngest is a deck cadet named Tyler Brooks, nineteen, from Norfolk, and it's his first trip.
     아이샤: 제일 어린 사람은 갑판 실습생 타일러 브룩스예요. 열아홉 살, 노퍽 출신이고, 첫 항해래요.
@@ -359,38 +359,38 @@
 115. AISHA: The oldest is Walter Haynes, the chief engineer, who is sixty-four.
     아이샤: 제일 나이 많은 사람은 기관장 월터 헤인스예요. 예순넷이고요.
 
-116. DAN: Read them to me slowly, Aisha, because I want to hear every one of them.
+116. DAN: Read them to me slowly, Aisha. I want to hear every single one of them.
     댄: 천천히 읽어 줘요, 아이샤. 한 명 한 명 다 듣고 싶어요.
 
 117. AISHA: All twenty-three?
     아이샤: 스물셋 전부요?
 
-118. DAN: Yes, all twenty-three, because Ray Cole is right. Draven is going to learn these names tonight, and I'm not going to know them second.
-    댄: 네, 스물셋 전부요. 레이 콜 말이 맞아요. 드라벤이 오늘 밤 이 이름들을 배울 거고, 제가 두 번째로 알 순 없어요.
+118. DAN: Yes, all twenty-three. Ray Cole is right that Draven is going to learn these names tonight, and I'm not going to know them second.
+    댄: 네, 스물셋 전부요. 드라벤이 오늘 밤 이 이름들을 배울 거라는 레이 콜 말이 맞아요. 제가 두 번째로 알 순 없어요.
 
 119. AISHA: Okay. Captain Maria Kostas, fifty-one, Baltimore. Chief mate Daniel Ruiz, forty-four, Houston. Chief engineer Walter Haynes, sixty-four, Mobile.
     아이샤: 알겠어요. 선장 마리아 코스타스, 쉰하나, 볼티모어. 일등항해사 대니얼 루이스, 마흔넷, 휴스턴. 기관장 월터 헤인스, 예순넷, 모빌.
 
-120. DAN: That's another Daniel, so keep going and don't skip anybody.
+120. DAN: That's another Daniel. Keep going, and don't skip anybody.
     댄: 대니얼이 또 있네요. 계속해요, 아무도 건너뛰지 말고요.
 
-121. WHITFIELD: Mr. President, it's two-fifty, and your mother is still out on the balcony. She won't go to bed, because she says she's waiting for you in the chair.
+121. WHITFIELD: Mr. President, it's two-fifty, and your mother is still out on the balcony. She won't go to bed and says she's waiting for you in the chair.
     휘트필드: 대통령님, 2시 50분입니다. 어머님께서 아직 발코니에 계십니다. 그 의자에서 대통령님을 기다리신다며 안 주무시겠답니다.
 
-122. DAN: Of course she is, so thank you, Dana. Give me five minutes, and then I'll come back downstairs.
-    댄: 당연히 그러시겠죠. 고마워요, 데이나. 5분만 줘요, 그다음 다시 아래층으로 갈게요.
+122. DAN: Of course she is. Thank you, Dana. I'll go up for five minutes, and then I'm coming back downstairs.
+    댄: 당연히 그러시겠죠. 고마워요, 데이나. 5분만 올라갔다가 다시 아래층으로 올게요.
 
 123. WHITFIELD: Agent Whitfield, sir. I'll be at the door.
     휘트필드: 휘트필드 요원입니다, 대통령님. 문 앞에 있겠습니다.
 
-124. ROSE: Danny, you're gray. You were gray at the fireworks, but now you're grayer, so sit down, and since there's no chair, sit on the floor.
-    로즈: 대니, 너 얼굴이 잿빛이야. 불꽃놀이 때도 잿빛이었는데 지금은 더해. 앉아. 의자가 없으니까 바닥에 앉아.
+124. ROSE: Danny, you're gray. You were gray at the fireworks, and now you're grayer. Sit down, and since there's no other chair, sit on the floor.
+    로즈: 대니, 너 얼굴이 잿빛이야. 불꽃놀이 때도 잿빛이었는데 지금은 더해. 앉아. 의자가 이거 하나니까 바닥에 앉아.
 
 125. DAN: Ma, it's three a.m. Presidents don't sit on balcony floors.
     댄: 엄마, 새벽 세 시야. 대통령은 발코니 바닥에 안 앉아.
 
-126. ROSE: Your father sat on the floor of the bus depot during the strike, so sit, and tell me only what you can tell me.
-    로즈: 네 아버지는 파업 때 버스 차고지 바닥에 앉았어. 그러니까 앉아서, 말할 수 있는 것만 말해.
+126. ROSE: Your father sat on the floor of the bus depot during the strike. Sit, and tell me only what you're allowed to tell me.
+    로즈: 네 아버지는 파업 때 버스 차고지 바닥에 앉았어. 앉아서, 말해도 되는 것만 말해.
 
 127. ELENA: I told her the rule, Danny. The weight, not the contents.
     엘레나: 어머님께 규칙 말씀드렸어, 대니. 내용 말고 무게만.
@@ -413,8 +413,8 @@
 133. ROSE: There's a Greek church everywhere there's a Greek mother who needs one. That's not religion, Danny, that's geography.
     로즈: 그리스 성당이 필요한 그리스 엄마가 있는 데는 어디든 그리스 성당이 있어. 그건 종교가 아니야, 대니. 지리지.
 
-134. AISHA: Mr. President, I'm sorry, but you need to see this, because Valdorian state TV is showing the captain right now.
-    아이샤: 대통령님, 죄송해요. 이거 보셔야 해요. 발도리아 국영 방송이 지금 선장을 보여 주고 있어요.
+134. AISHA: Mr. President, I'm sorry, but you need to see this. Valdorian state TV is showing the captain right now.
+    아이샤: 대통령님, 죄송해요. 이거 보셔야 해요. 발도리아 국영 방송이 지금 선장을 내보내고 있어요.
 
 135. DAN: Put it on the phone so we can watch it here. Ma, you don't have to watch this.
     댄: 여기서 볼 수 있게 전화로 틀어 줘요. 엄마, 이거 안 봐도 돼.
@@ -425,8 +425,8 @@
 137. KOSTAS: My name is Maria Kostas. I am the master of the Hudson Star. My crew and I are being treated correctly. We are being investigated for smuggling.
     코스타스: 제 이름은 마리아 코스타스입니다. 허드슨 스타의 선장입니다. 저와 선원들은 적절한 대우를 받고 있습니다. 밀수 혐의로 조사를 받고 있습니다.
 
-138. ELENA: She's reading from a paper. Look at her eyes, and you can tell somebody wrote that for her.
-    엘레나: 종이를 읽고 있어. 눈을 봐, 누가 써 준 거라는 게 보이잖아.
+138. ELENA: She's reading from a paper. Look at her eyes, and you can tell that somebody wrote it for her.
+    엘레나: 종이를 읽고 있어. 눈을 봐. 누가 써 준 거라는 게 보이잖아.
 
 139. KOSTAS: We ask the American government to respect the laws of Valdoria. And please, tell my mother I ate.
     코스타스: 미국 정부가 발도리아의 법을 존중해 주기를 요청합니다. 그리고 부탁합니다, 우리 엄마한테 저 밥 먹었다고 전해 주세요.
@@ -446,14 +446,14 @@
 144. ROSE: It's not code, it's Greek, and he doesn't speak mother.
     로즈: 암호가 아니야, 그리스 말이지. 그 사람은 엄마 말을 못 해.
 
-145. ELENA: She's also telling you something, Danny, that she's standing and she's thinking. She looked up when she was told to look down.
-    엘레나: 당신한테도 뭔가 말하는 거야, 대니. 버티고 있고, 생각하고 있다고. 고개 숙이라고 했을 때 고개를 들었잖아.
+145. ELENA: She's telling you something too, Danny: she's still standing, and she's thinking. She looked up when she was told to look down.
+    엘레나: 당신한테도 뭔가 말하고 있어, 대니. 아직 버티고 있고, 생각하고 있다고. 고개 숙이라는데 고개를 들었잖아.
 
 146. AISHA: Mr. President, Secretary Adler says London is on the line. And Valdoria has just put out a second statement saying the crew will be held during the investigation, with no time limit.
     아이샤: 대통령님, 애들러 장관이 런던이 연결됐대요. 그리고 발도리아가 방금 두 번째 성명을 냈는데, 조사 기간 동안 선원들을 기한 없이 억류한대요.
 
-147. DAN: So there's no time limit, which means he doesn't give deadlines either. Ray Cole would like that.
-    댄: 기한이 없다라. 그쪽도 시한을 안 준다는 거네요. 레이 콜이 좋아하겠어요.
+147. DAN: No time limit means he doesn't give deadlines either. Ray Cole would appreciate that.
+    댄: 기한이 없다는 건 그쪽도 시한을 안 준다는 거네요. 레이 콜이 알아주겠어요.
 
 148. ROSE: Go, Danny, but somebody has to tell her mother, and it should be a person, not a television.
     로즈: 가, 대니. 근데 누가 그 어머니한테 말해야 해. 텔레비전 말고, 사람이.
