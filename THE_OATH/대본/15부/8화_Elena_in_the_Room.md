@@ -7,14 +7,14 @@
 > - 배경: 관저 침실과 복도(2041년 3월 2일 토 오전 8시 40분) → 상황실, 세계보건기구 결정(오전 9시) → 오벌 오피스(오후 2시) → 트루먼 발코니(밤 10시)
 > - 등장인물: Dan, Elena, Simon Achterberg, Dr. Helen Voss, Dr. Lucy Amari, Dr. Tomás Ferreira(화상), Gen. Anne McAllister, Ben, June, Rebecca Stone(전화), Gus(전화), Rose(전화), Zoe(전화), Agent Dana Whitfield
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the First Lady", "an unelected adviser", "a clinical briefing", "the wall chairs", "test positivity", "a boundary", "an outside expert", "recuse yourself from", "on background", "nobody elected me"
+> - 이번 화의 핵심 표현: "the First Lady", "an unelected adviser", "a clinical briefing", "the wall chairs", "test positivity", "a boundary", "an outside expert", "security clearance", "on background", "Now we're even."
 > - 복선/연결: 7화 엘레나의 요청·매캘리스터의 질문 · 12부 15화 엘레나의 엘름허스트 복귀 · 14부 6화 사이먼의 규칙 · 11부 6화 "Is the heat on?" · 9화 봉쇄
 
 ---
 
 ## 대본
 
-001. DAN: It's Saturday, eight-forty a.m., and I have an answer for you, Elena. Simon also has a memo, because I asked him at six.
+001. DAN: It's Saturday, eight-forty a.m., and I have an answer for you, Elena. Simon has a memo too. I asked him for one at six.
     댄: 토요일 오전 8시 40분이야. 엘레나, 당신한테 줄 대답이 있어. 사이먼도 메모를 가져왔어. 여섯 시에 부탁했거든.
 
 002. ELENA: So you asked a lawyer before you asked your wife.
@@ -29,8 +29,8 @@
 005. ELENA: I don't want the intelligence parts, I want the numbers. The numbers aren't secret, since Lucy emails them to half of Atlanta.
     엘레나: 정보 부분은 원하지 않아요. 숫자를 원해요. 숫자는 비밀이 아니에요. 루시가 애틀랜타 절반한테 이메일로 보내거든요.
 
-006. SIMON: That's the first good point, because the health data is public. The second point is harder: who are you in that room?
-    사이먼: 그게 첫 번째 좋은 지적이에요. 보건 데이터는 공개돼 있으니까요. 두 번째가 더 어려워요. 그 방에서 박사님은 누구세요?
+006. SIMON: That's the first good point. The health data is public. The second point is harder: who are you in that room?
+    사이먼: 그게 첫 번째 좋은 지적이에요. 보건 데이터는 공개돼 있죠. 두 번째가 더 어려워요. 그 방에서 박사님은 누구세요?
 
 007. ELENA: I'm a doctor, which is the same thing I've been for twenty-five years.
     엘레나: 의사요. 25년 동안 그래 왔던 거요.
@@ -47,7 +47,7 @@
 011. ELENA: So I'm either all the way in or out in the hallway.
     엘레나: 그러니까 완전히 들어오든가, 복도에 나가 있든가네요.
 
-012. SIMON: There's a third way, because that room invites outside experts every week. They brief, answer questions, and leave before the decision.
+012. SIMON: There's a third way. That room invites outside experts every week, and they brief, answer questions, and leave before the decision.
     사이먼: 세 번째 방법이 있어요. 그 방은 매주 외부 전문가를 초대하거든요. 브리핑하고, 질문에 답하고, 결정 전에 나가죠.
 
 013. DAN: That's my answer, then. You come in for the clinical briefing and sit on the wall, not at the table, and when the decision starts, you leave.
@@ -71,14 +71,14 @@
 019. DAN: I already said something like it yesterday, in the room.
     댄: 어제 그 방에서 벌써 비슷한 말을 했어.
 
-020. ELENA: I know, because Whitfield told me, and that's the last time.
+020. ELENA: I know. Whitfield told me, and that was the last time.
     엘레나: 알아. 휘트필드가 말해 줬어. 그게 마지막이야.
 
 021. WHITFIELD: I'm sorry again, ma'am, but it seemed relevant at the time.
     휘트필드: 또 죄송합니다, 여사님. 그때는 관련 있어 보였습니다.
 
 022. ELENA: Dana, you're forgiven, because you're the only person in this building who tells me things.
-    엘레나: 데이나, 용서할게요. 이 건물에서 나한테 뭘 말해 주는 사람은 당신뿐이니까요.
+    엘레나: 데이나, 용서할게요. 이 건물에서 나한테 뭘 말해 주는 사람은 데이나뿐이니까요.
 
 023. SIMON: There's one more thing: if you go in, it gets out. Someone will tell the Ledger by noon, so I'd rather we tell them first.
     사이먼: 하나 더요. 들어가시면 새어 나갈 거예요. 정오쯤이면 누가 레저에 말할 테니, 차라리 우리가 먼저 말하는 게 나아요.
@@ -86,8 +86,8 @@
 024. DAN: June can tell them the truth, which is that a doctor briefed and left.
     댄: 준이 사실대로 말하면 돼요. 의사가 브리핑하고 나갔다고요.
 
-025. ELENA: Say she's a doctor who's married to you, too. If you hide it, it looks like a secret, and it's a marriage.
-    엘레나: 당신이랑 결혼한 의사라는 것도 말해. 숨기면 비밀처럼 보여. 이건 결혼이야.
+025. ELENA: Say she's a doctor who's married to you, too. If you hide it, it looks like a secret, and it isn't a secret. It's a marriage.
+    엘레나: 당신이랑 결혼한 의사라는 것도 말해. 숨기면 비밀처럼 보이는데, 이건 비밀이 아니야. 결혼이지.
 
 026. BEN: It's nine a.m. in the Situation Room, sir, and WHO is on the screen. Dr. Voss and Dr. Amari are at the table, and the First Lady is on the wall.
     벤: 오전 9시, 상황실입니다. 대통령님, 세계보건기구 화면 연결됐습니다. 보스 박사와 아마리 박사는 테이블에, 영부인은 벽 쪽에 계십니다.
@@ -113,23 +113,23 @@
 033. DAN: And the twelve sailors from the ship? What about them?
     댄: 그 배 선원 열두 명은요? 그 사람들은 어때요?
 
-034. AMARI: Eleven are negative, and one has a fever, so we'll know tonight. He's at home with a thermometer and too much soup, because somebody's grandmother found him.
-    아마리: 열한 명은 음성이고 한 명은 열이 나서, 오늘 밤에 알게 돼요. 누군가의 할머니가 찾아내서 체온계랑 너무 많은 수프랑 집에 있어요.
+034. AMARI: Eleven are negative, and one has a fever, so we'll know tonight. Somebody's grandmother found him, and now he's at home with a thermometer and too much soup.
+    아마리: 열한 명은 음성이고 한 명은 열이 나요. 오늘 밤에 알게 돼요. 누군가의 할머니가 찾아내서, 지금 체온계랑 너무 많은 수프랑 집에 있어요.
 
 035. DAN: Before the decisions, we'll have the clinical briefing. Dr. Reardon, you asked to speak.
     댄: 결정하기 전에 임상 브리핑을 하겠습니다. 레이든 박사님, 발언을 요청하셨죠.
 
-036. ELENA: Thank you, Mr. President. I'll be quick, because I only have two numbers.
-    엘레나: 감사합니다, 대통령님. 숫자가 두 개뿐이라 짧게 할게요.
+036. ELENA: Thank you, Mr. President. I'll be quick. I only have two numbers.
+    엘레나: 감사합니다, 대통령님. 짧게 할게요. 숫자가 두 개뿐이에요.
 
 037. JUNE: She called him "Mr. President," which I've never heard her do in fifteen years.
     준: 영부인이 '대통령님'이라고 했어요. 15년 동안 처음 들어요.
 
-038. ELENA: In this room, he's Mr. President, and on the balcony, he's Danny, which is the boundary. Now, there's one number everybody should watch, and it isn't the number of cases.
+038. ELENA: In this room, he's Mr. President, and on the balcony, he's Danny. That's the boundary. Now, there's one number everybody should watch, and it isn't the number of cases.
     엘레나: 이 방에선 대통령님이고, 발코니에선 대니예요. 그게 경계선이에요. 자, 다들 봐야 할 숫자가 하나 있는데, 확진자 수가 아니에요.
 
-039. ELENA: It's test positivity. Out of every hundred tests, how many come back positive. In Port Calden on Monday, it was forty. Yesterday it was twenty-two.
-    엘레나: 검사 양성률이에요. 검사 백 건 중 몇 건이 양성으로 나오느냐요. 포트 콜든은 월요일에 40이었어요. 어제는 22였고요.
+039. ELENA: It's test positivity, which means how many out of every hundred tests come back positive. In Port Calden on Monday, it was forty. Yesterday it was twenty-two.
+    엘레나: 검사 양성률이에요. 검사 백 건 중 몇 건이 양성으로 나오느냐는 거죠. 포트 콜든은 월요일에 40이었어요. 어제는 22였고요.
 
 040. MCALLISTER: Cases are going up, but positivity is going down. Ma'am, explain that to a soldier.
     매캘리스터: 확진자는 늘고 있는데 양성률은 떨어지고 있어요. 여사님, 군인한테 설명해 주세요.
@@ -143,8 +143,8 @@
 043. VOSS: That's exactly right, and I'd add one thing. Under five percent means you're seeing almost everything, so we want Port Calden under five.
     보스: 정확해요. 하나 덧붙이면, 5퍼센트 아래면 거의 다 보고 있다는 뜻이에요. 그래서 포트 콜든이 5 아래로 가길 원해요.
 
-044. ELENA: And the second number is the nurses. It was nine of sixty-one on Thursday, and yesterday it was nine of a hundred and four, so there are no new health workers.
-    엘레나: 그리고 두 번째 숫자는 간호사들이에요. 목요일엔 61명 중 9명, 어제는 104명 중 9명이었어요. 새 의료진 감염은 없다는 거죠.
+044. ELENA: And the second number is the nurses. It was nine of sixty-one on Thursday, and yesterday it was nine of a hundred and four. That means no new health workers have gotten sick.
+    엘레나: 그리고 두 번째 숫자는 간호사들이에요. 목요일엔 61명 중 9명, 어제는 104명 중 9명이었어요. 새로 감염된 의료진은 없다는 뜻이죠.
 
 045. AMARI: That means the masks we sent on Thursday are working in the hospital. They landed Thursday night.
     아마리: 목요일에 보낸 마스크가 병원에서 효과를 보고 있다는 뜻이에요. 목요일 밤에 도착했거든요.
@@ -158,19 +158,19 @@
 048. MCALLISTER: Ma'am, you read this Thursday night, before any of us did. How did you do that?
     매캘리스터: 여사님, 목요일 밤에 우리 누구보다 먼저 이걸 읽으셨죠. 어떻게 하신 거예요?
 
-049. ELENA: A small hospital posted on a list that doctors read, and I've read it every night for twenty-five years. Most nights it's nothing, but you read it anyway, because of the one night.
-    엘레나: 작은 병원이 의사들이 읽는 목록에 글을 올렸는데, 전 25년 동안 매일 밤 읽었어요. 대부분의 밤엔 아무것도 아니지만, 그 하룻밤 때문에 그래도 읽는 거죠.
+049. ELENA: A small hospital posted on a list that doctors read, and I've read it every night for twenty-five years. Most nights it's nothing, but you read it anyway, for the one night.
+    엘레나: 작은 병원이 의사들이 읽는 목록에 글을 올렸는데, 전 25년 동안 매일 밤 읽었어요. 대부분의 밤엔 아무것도 아니지만, 그 하룻밤을 위해 그래도 읽는 거죠.
 
 050. MCALLISTER: That's a soldier's answer, ma'am: you watch every night for the one night.
     매캘리스터: 그건 군인의 대답이네요, 여사님. 그 하룻밤을 위해 매일 밤 지켜보는 거.
 
-051. ELENA: It's a nurse's answer, actually, because Bev taught me. I'll go now.
+051. ELENA: It's a nurse's answer, actually. Bev taught me. I'll go now.
     엘레나: 사실은 간호사의 대답이에요. 베브가 가르쳐 줬거든요. 이제 나갈게요.
 
 052. DAN: Thank you, Doctor. That was exactly what we needed.
     댄: 감사합니다, 박사님. 딱 우리가 필요했던 거예요.
 
-053. ELENA: The chair really does wobble, General, so you were right.
+053. ELENA: The chair really does wobble, General. You were right.
     엘레나: 의자 정말 흔들려요, 장군님. 맞는 말씀이었어요.
 
 054. MCALLISTER: I sat in it for two years, ma'am, and I never told anyone.
@@ -185,10 +185,10 @@
 057. DAN: How many tracers do we need, Lucy? Give me a number.
     댄: 추적 인력이 몇 명 필요해요, 루시? 숫자로 줘요.
 
-058. AMARI: For one case, ten people can do it, but for a hundred cases, we need a thousand. You hire them before you need them, because afterward is too late.
-    아마리: 확진자 한 명이면 열 명이 할 수 있지만, 백 명이면 천 명이 필요해요. 필요하기 전에 뽑아야 해요. 그 뒤엔 늦거든요.
+058. AMARI: For one case, ten people can do it, but for a hundred cases, we need a thousand. You hire them before you need them. Afterward is too late.
+    아마리: 확진자 한 명이면 열 명이 할 수 있지만, 백 명이면 천 명이 필요해요. 필요하기 전에 뽑아야 해요. 그 뒤엔 늦어요.
 
-059. DAN: Before, not after, so do all three. Ben, what money do we have without Congress?
+059. DAN: Before, not after. Do all three. Ben, what money do we have without Congress?
     댄: 뒤가 아니라 전에. 세 가지 다 하세요. 벤, 의회 없이 쓸 수 있는 돈이 얼마예요?
 
 060. BEN: There's an emergency fund for public health, but it's small. It'll cover the tests and the first tracers, and for more, we need Mabry.
@@ -213,7 +213,7 @@
     매캘리스터: 어제 숫자를 실제로 읽는 사람이 누구냐고 물었는데, 여사님을 공격한 게 아니라는 걸 아셨으면 해요. 다른 사람들이 다 물을 거라서 물은 거예요.
 
 067. DAN: And today, Anne, what did you see when you watched her?
-    댄: 그럼 오늘은요, 앤? 그 사람을 지켜보면서 뭘 봤어요?
+    댄: 그럼 오늘은요, 앤? 엘레나를 지켜보면서 뭘 봤어요?
 
 068. MCALLISTER: Today I watched her brief and then leave before the decision. I've seen generals who can't do that, but she can.
     매캘리스터: 오늘은 여사님이 브리핑하고 결정 전에 나가는 걸 봤어요. 그걸 못 하는 장군들도 봤는데, 여사님은 하시더군요.
@@ -230,7 +230,7 @@
 072. DAN: Who told her already? It's only been five hours since the briefing.
     댄: 누가 벌써 말했어요? 브리핑한 지 다섯 시간밖에 안 됐는데.
 
-073. JUNE: I did, at eleven, on background, because that was Simon's advice.
+073. JUNE: I did, at eleven, on background. That was Simon's advice.
     준: 제가요. 열한 시에 익명 배경 설명으로요. 사이먼 조언대로요.
 
 074. DAN: On background? Explain that one for my mother, June.
@@ -245,8 +245,8 @@
 077. DAN: That's accurate, and every word of it is accurate.
     댄: 정확하네요. 한 단어 한 단어 다 정확해요.
 
-078. REBECCA: Here's my second line: "Critics asked whether an unelected spouse should have a seat in the room at all." I called Representative Hackett, and he said yes, critics asked, because he's the critic.
-    레베카: 두 번째 문장이요. "비판자들은 선출되지 않은 배우자가 그 방에 자리를 가져야 하는지 물었다." 해킷 의원한테 전화했더니 비판자들이 물었다고 하더군요. 본인이 그 비판자니까요.
+078. REBECCA: Here's my second line: "Critics asked whether an unelected spouse should have a seat in the room at all." I called Representative Hackett, and he confirmed that critics asked. He's the critic.
+    레베카: 두 번째 문장이요. "비판자들은 선출되지 않은 배우자가 그 방에 자리를 가져야 하는지 물었다." 해킷 의원한테 전화했더니 비판자들이 물었다고 확인해 주더군요. 본인이 그 비판자예요.
 
 079. DAN: Did he send pears?
     댄: 배는 보냈대요?
@@ -284,17 +284,17 @@
 090. DAN: That's the contact tracer, Gus, and she's just doing her job.
     댄: 그게 접촉자 추적 담당자야, 거스. 자기 일 하는 거야.
 
-091. GUS: She's very polite, and she asked about the mugs, so I told her about all two hundred. She stayed on the phone for an hour, although she said it wasn't required.
-    거스: 아주 예의 바르더라. 머그잔 얘기도 물어서 2백 개 전부 말해 줬지. 필수는 아니라면서 한 시간 동안 안 끊더라.
+091. GUS: She's very polite, and she asked about the mugs, so I told her about all two hundred. She stayed on the phone for an hour, even though she said she didn't have to.
+    거스: 아주 예의 바르더라. 머그잔 얘기도 물어서 2백 개 전부 말해 줬지. 안 그래도 된다면서 한 시간 동안 안 끊더라.
 
 092. ROSE: Danny, it's me, calling from my kitchen, and Kevin brought the wrong bread.
     로즈: 대니, 나야. 우리 부엌에서 거는 거야. 케빈이 엉뚱한 빵 사 왔어.
 
-093. DAN: I know, Ma, because you predicted it on Friday.
+093. DAN: I know, Ma. You predicted it on Friday.
     댄: 알아, 엄마. 금요일에 엄마가 예언했잖아.
 
-094. ROSE: I saw Elena in Rebecca's story on the internet, because Kevin showed me. She looked like a doctor, which is good, not like a wife in a room.
-    로즈: 인터넷에서 레베카 기사에 나온 엘레나 봤어. 케빈이 보여 줬어. 의사 같아 보이더라. 좋아. 방에 있는 아내 말고 의사처럼.
+094. ROSE: Kevin showed me Rebecca's story on the internet, with Elena in it. She looked like a doctor, not like a wife in a room, and that's good.
+    로즈: 케빈이 인터넷에서 엘레나 나온 레베카 기사를 보여 줬어. 방에 있는 아내 말고 의사 같아 보이더라. 그게 좋은 거야.
 
 095. DAN: There was actually a photo of her walking out?
     댄: 정말 엘레나가 걸어 나가는 사진이 있었어?
@@ -326,7 +326,7 @@
 104. WHITFIELD: It's ten p.m. on the Truman Balcony, sir, and the First Lady is outside with two coffees. One is for you.
     휘트필드: 밤 10시, 트루먼 발코니입니다. 대통령님, 영부인께서 커피 두 잔을 들고 밖에 계십니다. 하나는 대통령님 겁니다.
 
-105. ELENA: Danny, sit down. It's cold on purpose, because cold makes people honest.
+105. ELENA: Danny, sit down. It's cold out here on purpose. Cold makes people honest.
     엘레나: 대니, 앉아. 일부러 추운 데로 온 거야. 추우면 사람이 솔직해지거든.
 
 106. DAN: Is the heat on?
@@ -356,10 +356,10 @@
 114. DAN: Two things can be true.
     댄: 두 가지가 동시에 사실일 수 있지.
 
-115. ELENA: Don't, not tonight, because tonight it's just one thing. I miss being the person who decides.
-    엘레나: 하지 마. 오늘 밤은 아니야. 오늘 밤은 한 가지뿐이야. 결정하는 사람이었던 게 그리워.
+115. ELENA: Don't say that tonight. Tonight it's just one thing: I miss being the person who decides.
+    엘레나: 오늘 밤엔 그 말 하지 마. 오늘 밤은 한 가지뿐이야. 결정하는 사람이었던 게 그리워.
 
-116. DAN: You still decide, Elena, because you decided to leave.
+116. DAN: You still decide, Elena. You decided to leave.
     댄: 당신은 아직 결정해, 엘레나. 나가기로 결정했잖아.
 
 117. ELENA: That's a lawyer's answer.
@@ -413,7 +413,7 @@
 133. DAN: Dana is definitely going to hate number three, you know.
     댄: 데이나가 3번은 분명히 싫어할 거야.
 
-134. WHITFIELD: I've already started the plan, sir, because she told me at four.
+134. WHITFIELD: I've already started the plan, sir. She told me at four.
     휘트필드: 벌써 계획을 짜기 시작했습니다, 대통령님. 네 시에 말씀해 주셨거든요.
 
 135. DAN: You told Dana before you told me?
@@ -429,7 +429,7 @@
     엘레나: 4번은 당신 거야, 대니. 당신이 써.
 
 139. DAN: Fourth, when the room is done, she comes home, and I come home too, whatever happened in the room.
-    댄: 넷째, 방에서의 일이 끝나면 그녀는 집에 가고, 나도 집에 간다. 방에서 무슨 일이 있었든.
+    댄: 넷째, 방에서의 일이 끝나면 엘레나는 집에 가고, 나도 집에 간다. 방에서 무슨 일이 있었든.
 
 140. ELENA: "Come home" is my line, you know, and you just stole it.
     엘레나: "집에 와"는 내 대사잖아. 방금 훔쳐 갔네.
@@ -437,8 +437,8 @@
 141. DAN: I've used it once, in 2038 at Elmhurst, when you were holding a bag valve. I said it, and you didn't hear me.
     댄: 한 번 썼어. 2038년에 엘름허스트에서, 당신이 앰부백을 짜고 있을 때. 내가 말했는데 당신은 못 들었어.
 
-142. ELENA: I heard you, but I just didn't stop, because a seven-year-old was breathing because of my hands.
-    엘레나: 들었어. 그냥 안 멈췄을 뿐이야. 일곱 살 아이가 내 손 덕분에 숨 쉬고 있었으니까.
+142. ELENA: I heard you. I just didn't stop, since a seven-year-old was breathing through my hands.
+    엘레나: 들었어. 그냥 안 멈췄을 뿐이야. 일곱 살 아이가 내 손으로 숨 쉬고 있었으니까.
 
 143. DAN: That was Lucía Rivera, who's ten now, and she sends a card every January.
     댄: 루시아 리베라였지. 이제 열 살이고, 매년 1월에 카드를 보내.
@@ -452,17 +452,17 @@
 146. DAN: And?
     댄: 그래서요?
 
-147. JUNE: It's negative, because it's just regular flu. And the grandmother who found him wants to know if she can stop making soup.
+147. JUNE: It's negative. It's just the regular flu. And the grandmother who found him wants to know if she can stop making soup.
     준: 음성이에요. 그냥 독감이래요. 그리고 그 사람 찾아낸 할머니가 이제 수프 그만 만들어도 되냐고 묻는대요.
 
-148. ELENA: Tell her no, because the flu needs soup too.
-    엘레나: 안 된다고 해. 독감도 수프가 필요하니까.
+148. ELENA: Tell her no. The flu needs soup too.
+    엘레나: 안 된다고 해. 독감도 수프가 필요해.
 
 149. DAN: That sounds like a medical decision to me, Doctor.
     댄: 그건 의학적 결정처럼 들리네요, 박사님.
 
-150. DAN: Let me say it plain. Today my wife told the truth in two numbers and walked out because it was right, and it was still terrible. So we wrote the line down as four rules on a green pad.
-    댄: 쉽게 말할게. 오늘 내 아내는 숫자 두 개로 진실을 말하고 옳으니까 걸어 나왔는데, 그래도 끔찍했지. 그래서 우리는 그 선을 초록 패드에 규칙 네 개로 적었어.
+150. DAN: Let me say it plain. Today my wife told the truth in two numbers and walked out because it was right, and it was still terrible. Then we wrote the line down as four rules on a green pad.
+    댄: 쉽게 말할게요. 오늘 제 아내는 숫자 두 개로 진실을 말하고 옳으니까 걸어 나왔는데, 그래도 끔찍했대요. 그래서 우리는 그 선을 초록 패드에 규칙 네 개로 적었어요.
 
 ---
 
