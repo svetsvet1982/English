@@ -294,7 +294,7 @@
     댄: 작년 3월 오하이오의 은행이 무너졌을 때, 몇몇 대형 펀드가 다른 누구보다 몇 시간 먼저 돈을 뺐습니다. 증권거래위원회가 지난주 그중 하나를 기소했습니다. 나머지 둘에 대한 조사는 계속됩니다.
 
 094. DAN: And last April, in Brookdale, Michigan, a boy named Andre passed the ball, and two senators from two sides wrote a bill. It has fifty-four votes and needs sixty, so six senators can finish what a fifteen-year-old started.
-    댄: 그리고 작년 4월, 미시간 브룩데일에서 앙드레라는 소년이 공을 패스했고, 양쪽의 두 상원의원이 법안을 썼습니다. 54표이고 60표가 필요하니, 상원의원 여섯 명이 열다섯 살 소년이 시작한 걸 끝낼 수 있습니다.
+    댄: 그리고 작년 4월, 미시간 브룩데일에서 앤드레라는 소년이 공을 패스했고, 양쪽의 두 상원의원이 법안을 썼습니다. 54표이고 60표가 필요하니, 상원의원 여섯 명이 열다섯 살 소년이 시작한 걸 끝낼 수 있습니다.
 
 095. HANK: He said six, and I need six, so he counted.
     행크: 여섯이라고 했어. 나한테 여섯 명 필요한데, 세어 봤네.

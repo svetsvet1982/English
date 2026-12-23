@@ -129,7 +129,7 @@
     댄: 잊기 전에, 행크. 네 법안이 12월 7일에 60 대 40으로 통과됐지. 일주일 뒤에 하원을 거쳐서 내 책상까지 왔고.
 
 039. HANK: You signed it on December twenty-first with your father's pen while Andre's mother held the paper. I still can't talk about it without going fishing first.
-    행크: 12월 21일에 네가 아버지 펜으로 서명했고 앙드레 어머니가 종이를 잡았지. 아직도 낚시 먼저 안 가면 그 얘기를 못 해.
+    행크: 12월 21일에 네가 아버지 펜으로 서명했고 앤드레 어머니가 종이를 잡았지. 아직도 낚시 먼저 안 가면 그 얘기를 못 해.
 
 040. DAN: It was five months late, but you told me that counted as on time in Montana.
     댄: 다섯 달 늦었지만, 몬태나에선 그게 제시간이라며.

@@ -260,11 +260,11 @@
 082. DAN: No, Ma, he can't do any of that.
     댄: 아니, 엄마. 그건 하나도 못 해.
 
-083. ROSE: Then I'm not going, Danny. I came to this street when I was twenty-one, and I married your father in that church. I raised two boys in this kitchen, and I buried a husband from this house.
-    로즈: 그럼 안 가, 대니. 스물한 살에 이 거리에 와서 저 성당에서 네 아버지랑 결혼했어. 이 부엌에서 아들 둘을 키웠고, 이 집에서 남편을 보냈어.
+083. ROSE: Then I'm not going, Danny. I came to this house when I was twenty-eight, and I married your father in that church. I raised two boys in this kitchen, and I buried a husband from this house.
+    로즈: 그럼 안 가, 대니. 스물여덟에 이 집에 왔고, 저 성당에서 네 아버지랑 결혼했어. 이 부엌에서 아들 둘을 키웠고, 이 집에서 남편을 보냈어.
 
-084. ROSE: When you live somewhere sixty years, you don't live in it anymore. It lives in you. You can't pack that in a box, not even a box that says "Historical."
-    로즈: 어딘가에 60년을 살면 네가 거기 사는 게 아니야. 그게 네 안에 살지. 그건 상자에 못 싸. '역사적'이라고 쓴 상자에도.
+084. ROSE: When you live somewhere fifty years, you don't live in it anymore. It lives in you. You can't pack that in a box, not even a box that says "Historical."
+    로즈: 어딘가에 50년을 살면 네가 거기 사는 게 아니야. 그게 네 안에 살지. 그건 상자에 못 싸. '역사적'이라고 쓴 상자에도.
 
 085. ZOE: Grandma, how did you know about the boxes when nobody told you?
     조이: 할머니, 아무도 말 안 했는데 상자는 어떻게 알았어요?

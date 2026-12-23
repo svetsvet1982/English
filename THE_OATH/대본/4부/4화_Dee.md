@@ -59,8 +59,8 @@
 015. MAZUR: The registration card shows a different signature, which is much neater, Mr. Feeney.
     머주르: 등록 카드엔 다른 서명이 있습니다. 훨씬 깔끔해요, 피니 씨.
 
-016. ROSE: I signed that card in 1974, when I was twenty-seven and my hand was younger! And it was also seventeen degrees on February twenty-ninth!
-    로즈: 그 카드는 1974년에 썼어요! 스물일곱이었고 손도 젊었다고요! 그리고 2월 29일엔 영하 8도였어요!
+016. ROSE: I signed that card in 1974, when I was nineteen and my hand was younger! And it was also seventeen degrees on February twenty-ninth!
+    로즈: 그 카드는 1974년에 썼어요! 열아홉이었고 손도 젊었다고요! 그리고 2월 29일엔 영하 8도였어요!
 
 017. FEENEY: Ma'am, please, I've got the card right here. It has the same loop on the R and the same little hook on the D, so the objection is overruled. The signature is valid.
     피니: 부인, 진정하세요. 카드 여기 있어요. R의 고리도 같고 D의 작은 갈고리도 같네요. 이의 기각. 서명 유효합니다.
@@ -485,4 +485,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 4부 5화. 애스토리아의 첫 후보 토론회. 머신의 지지를 받는 토니 루소, 보라색 팻말의 레일라 하다드, 그리고 '포리스트 힐스'라는 질문을 받는 댄. 같은 날, 앙드레 서턴 기소 소식.
+- 4부 5화. 애스토리아의 첫 후보 토론회. 머신의 지지를 받는 토니 루소, 보라색 팻말의 레일라 하다드, 그리고 '포리스트 힐스'라는 질문을 받는 댄. 같은 날, 앤드레 서턴 기소 소식.

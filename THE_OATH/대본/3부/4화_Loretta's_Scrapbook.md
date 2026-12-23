@@ -8,7 +8,7 @@
 > - 등장인물: Dan, June, Loretta, Rev. Calvin Odom(그레이터 호프 목사, 새 단역), Sister Mae Collins(교회 장로 어머니, 새 단역), Eli(전화), Frank(나중에 도착)
 > - 난이도: B1–B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "scrapbook", "clipping", "a string of holdups", "charged with", "form letter", "Thank you for your interest", "plead guilty", "steer", "tunnel vision", "pray without ceasing"
-> - 복선/연결: 2012년 3월 데일리 뉴스 단신 — 수표 환전소 연쇄 강도 피의자 앙드레 서턴(→3부 12화) · 로레타가 2012년 4월 검찰에 보낸 편지와 '관심 감사' 답장 · 1심 변호사의 "신문 기사는 증거가 아니다" · 매년 10월 6일 로레타가 쓰는 편지 페이지 · 프랭크 "이름은 아직 소리 내지 마" · 레이 방문 토요일(→3부 5화)
+> - 복선/연결: 2012년 3월 데일리 뉴스 단신 — 수표 환전소 연쇄 강도 피의자 앤드레 서턴(→3부 12화) · 로레타가 2012년 4월 검찰에 보낸 편지와 '관심 감사' 답장 · 1심 변호사의 "신문 기사는 증거가 아니다" · 매년 10월 6일 로레타가 쓰는 편지 페이지 · 프랭크 "이름은 아직 소리 내지 마" · 레이 방문 토요일(→3부 5화)
 
 ---
 
@@ -210,7 +210,7 @@
     댄: 2011년 8월부터 12월이라고요. 토니가 총에 맞은 게 10월이에요.
 
 066. JUNE: "Andre Sutton was arrested after a January holdup on Jerome Avenue, where an employee recognized him from a previous robbery. He was charged with five counts of robbery in the first degree."
-    준: "앙드레 서턴은 1월 제롬 애비뉴 강도 사건 후 체포됐다. 그곳 직원이 이전 강도 사건 때 그를 알아봤다. 그는 1급 강도 5건으로 기소됐다."
+    준: "앤드레 서턴은 1월 제롬 애비뉴 강도 사건 후 체포됐다. 그곳 직원이 이전 강도 사건 때 그를 알아봤다. 그는 1급 강도 5건으로 기소됐다."
 
 067. LORETTA: He was twenty-nine, older than my son, and it was a check-cashing store, a gun, and dark clothes. I read that on a Wednesday morning, and I couldn't breathe.
     로레타: 스물아홉. 내 아들보다 나이가 많아요. 수표 환전소. 총. 어두운 옷. 수요일 아침에 그걸 읽고 숨을 못 쉬었어요.
@@ -228,7 +228,7 @@
     로레타: 검찰에 보낸 내 편지 사본이에요. 부엌 식탁에서 써서 161번가까지 직접 걸어가서 냈어요. 토니 가게 사건으로 이 남자를 좀 봐 달라고요.
 
 072. DAN: It's dated April ninth, 2012, a month before trial. It says, "Dear District Attorney, my son Eli Ward is charged with the murder of Antonio Vasquez, and I am asking you to please look at Andre Sutton."
-    댄: 2012년 4월 9일, 재판 한 달 전이네요. "지방검사님께, 제 아들 일라이 워드가 안토니오 바스케스 살인 혐의로 기소되었습니다. 앙드레 서턴을 꼭 살펴봐 주시길 부탁드립니다."
+    댄: 2012년 4월 9일, 재판 한 달 전이네요. "지방검사님께, 제 아들 일라이 워드가 안토니오 바스케스 살인 혐의로 기소되었습니다. 앤드레 서턴을 꼭 살펴봐 주시길 부탁드립니다."
 
 073. JUNE: And underneath it, there's their answer, on DA letterhead.
     준: 그리고 그 밑에 답장이 있어요. 검찰청 레터헤드로요.
@@ -243,7 +243,7 @@
     준: 그건 양식 편지예요. 모두한테 같은 편지를 보낸 거죠.
 
 077. DAN: It's a form letter, but it's proof. It proves the DA's office knew about Andre Sutton before Eli's trial, because somebody opened this envelope.
-    댄: 양식 편지지만 증거예요. 일라이 재판 전에 검찰이 앙드레 서턴에 대해 알았다는 증거요. 누군가 이 봉투를 열었으니까요.
+    댄: 양식 편지지만 증거예요. 일라이 재판 전에 검찰이 앤드레 서턴에 대해 알았다는 증거요. 누군가 이 봉투를 열었으니까요.
 
 078. LORETTA: And they did nothing about it.
     로레타: 그러고는 아무것도 안 했죠.
@@ -369,7 +369,7 @@
     프랭크: 1985년부터 피곤했어요. 댄, 뭐 찾았는지 보여 줘.
 
 119. DAN: In March 2012, Andre Sutton, twenty-nine, was charged with five check-cashing robberies from August to December 2011. Mrs. Ward wrote to the DA about him in April, and they sent a form letter.
-    댄: 2012년 3월, 스물아홉 살 앙드레 서턴이 2011년 8월부터 12월까지 수표 환전소 강도 5건으로 기소됐어요. 워드 부인이 4월에 검찰에 편지를 썼는데 양식 편지만 왔어요.
+    댄: 2012년 3월, 스물아홉 살 앤드레 서턴이 2011년 8월부터 12월까지 수표 환전소 강도 5건으로 기소됐어요. 워드 부인이 4월에 검찰에 편지를 썼는데 양식 편지만 왔어요.
 
 120. FRANK: Sutton, okay. But I'll be honest: I already looked him up in the car. June texted me a photo of the article at three.
     프랭크: 서턴, 그래. 근데 솔직히 말하면 차에서 벌써 찾아봤어. 준이 3시에 기사 사진을 보냈거든.
@@ -378,7 +378,7 @@
     준: 죄송해요, 흥분해서요. 그래도 보라색 썼어요.
 
 122. FRANK: Don't be sorry. Just be careful. Andre Sutton pleaded guilty in 2013 to four counts of robbery in the first degree. He got twenty years, and he's upstate at Eastfield Correctional.
-    프랭크: 미안해할 거 없어. 조심만 해. 앙드레 서턴은 2013년에 1급 강도 4건에 유죄를 인정하고 20년을 받았어. 지금 북부 이스트필드 교도소에 있어.
+    프랭크: 미안해할 거 없어. 조심만 해. 앤드레 서턴은 2013년에 1급 강도 4건에 유죄를 인정하고 20년을 받았어. 지금 북부 이스트필드 교도소에 있어.
 
 123. DAN: So he's been in prison almost as long as Eli.
     댄: 그러니까 일라이랑 거의 같은 기간 감옥에 있었네요.

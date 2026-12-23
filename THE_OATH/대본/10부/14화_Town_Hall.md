@@ -5,7 +5,7 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 10부 14화 · 서사 기능: 반전 — 연단 없이, 이름 하나로
 > - 배경: 세인트루이스 워싱턴 대학 토론장 무대, 현장 점검(2036년 10월 14일 화 오후 4시) → 같은 무대, 타운홀 토론(같은 날 밤 8시~9시 30분) → 무대 뒤 대기실(밤 10시) → 버지니아 헨리코 카운티 재향군인회관(10월 16일 목 밤 9시 40분). 가을.
-> - 등장인물: Dan, Elena, Owen Gallagher, Aisha, June, Marty, Dev Kapoor, Agent Dana Whitfield, MODERATOR(앙드레 윌크스, 새 단역), Gov. Lucas Brandt, Keisha Monroe(새 단역, 간호사), Ray Dunbar(새 단역, 트럭 운전사), Denise(새 단역, 퍼거슨의 교사), AUDIENCE, Rose(전화), Lupe Torres(문자), Patsy Holcomb, Wayne Tibbs
+> - 등장인물: Dan, Elena, Owen Gallagher, Aisha, June, Marty, Dev Kapoor, Agent Dana Whitfield, MODERATOR(앤드레 윌크스, 새 단역), Gov. Lucas Brandt, Keisha Monroe(새 단역, 간호사), Ray Dunbar(새 단역, 트럭 운전사), Denise(새 단역, 퍼거슨의 교사), AUDIENCE, Rose(전화), Lupe Torres(문자), Patsy Holcomb, Wayne Tibbs
 > - 난이도: B1–B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "a town hall debate", "undecided voters", "a staffing ratio", "That's my number.", "a mandate", "in plain English", "a complicated issue", "the fine print", "a swing", "Folks" vs. a name
 > - 복선/연결: 9부 9화·10부 9화 엘레나의 간호사 비율 약속(연구 10월 종료) · 10화 거스 "그가 'folks' 하면 넌 이름" · 12화 "연단은 증인석" · 4화 팻시 "10월 9시 40분에 오면 커피"
@@ -99,7 +99,7 @@
     엘레나: 셋째 줄이면 당신 숨 쉬는지 보일 만큼 가까워. 가.
 
 029. MODERATOR: Good evening from Washington University in St. Louis. I'm André Wilkes, and tonight is a town hall debate.
-    사회자: 세인트루이스 워싱턴 대학에서 인사드립니다. 앙드레 윌크스입니다. 오늘 밤은 타운홀 토론입니다.
+    사회자: 세인트루이스 워싱턴 대학에서 인사드립니다. 앤드레 윌크스입니다. 오늘 밤은 타운홀 토론입니다.
 
 030. MODERATOR: The candidates have two minutes to answer and one minute to respond, and the first question goes to Senator Reardon. Ma'am, go ahead.
     사회자: 후보들은 답변 2분, 반론 1분이고, 첫 질문은 레이든 의원님께 갑니다. 선생님, 질문하세요.
@@ -246,7 +246,7 @@
     레이: 질문은 의원님께 드리는데, 숫자도 연구도 말고 쉬운 말로 해 주세요. 의원님이 이기면 4년 뒤 제 삶에서 뭐가 달라집니까? 그냥 말해 주세요.
 
 078. DAN: Can I come over there, André? Is that allowed tonight?
-    댄: 저쪽으로 가도 돼요, 앙드레? 오늘 밤엔 그래도 되죠?
+    댄: 저쪽으로 가도 돼요, 앤드레? 오늘 밤엔 그래도 되죠?
 
 079. MODERATOR: You can, but only inside the tape, Senator.
     사회자: 되지만 테이프 안에서만요, 의원님.

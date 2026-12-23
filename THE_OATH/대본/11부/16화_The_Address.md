@@ -108,10 +108,10 @@
     댄: 네, 댄 레이든입니다. 같이 앉아도 될까요?
 
 032. PRICE: Sit down. I'm Yolanda Price, and my son was Andre. He was fifteen, and he was playing basketball.
-    프라이스: 앉으세요. 욜란다 프라이스예요. 제 아들은 앙드레였어요. 열다섯 살이었고, 농구하고 있었어요.
+    프라이스: 앉으세요. 욜란다 프라이스예요. 제 아들은 앤드레였어요. 열다섯 살이었고, 농구하고 있었어요.
 
 033. DAN: Tell me about Andre, please, whatever you want to tell me.
-    댄: 앙드레 얘기를 들려주세요. 하고 싶은 얘기 뭐든지요.
+    댄: 앤드레 얘기를 들려주세요. 하고 싶은 얘기 뭐든지요.
 
 034. PRICE: He was terrible at basketball, and he knew it, but he went every Wednesday anyway, since his friends were there. He said, "Mom, I'm the guy who passes," and he always passed.
     프라이스: 농구를 엄청 못했고, 본인도 알았어요. 그래도 친구들이 있으니까 매주 수요일 갔어요. "엄마, 난 패스하는 애야"라고 했어요. 늘 패스했죠.
@@ -138,7 +138,7 @@
     댄: 프라이스 부인, 제가 알았으면, 아니면 했으면 하는 게 있으세요?
 
 042. PRICE: I want you to say his name, not "a victim" and not "one of seven." It's Andre Price, fifteen, the guy who passes, so if you're going to talk on TV, say his name.
-    프라이스: 그 애 이름을 말해 주세요. "희생자"도 "일곱 명 중 하나"도 말고요. 앙드레 프라이스, 열다섯, 패스하는 애. TV에서 말할 거면 그 애 이름을 말해 주세요.
+    프라이스: 그 애 이름을 말해 주세요. "희생자"도 "일곱 명 중 하나"도 말고요. 앤드레 프라이스, 열다섯, 패스하는 애. TV에서 말할 거면 그 애 이름을 말해 주세요.
 
 043. DAN: I'll say it, if you're sure.
     댄: 말할게요. 확실하시다면요.
@@ -153,7 +153,7 @@
     댄: 테오, 이리 와서 앉아. 어디 다쳤니? 말해 봐.
 
 047. MARSH: No. Andre pushed me behind the bleachers. He passed me, the way he always did, and then he didn't—he didn't come.
-    마시: 아니요. 앙드레가 저를 관중석 뒤로 밀었어요. 늘 그랬던 것처럼 저를 패스한 거예요. 그런데 걔는—걔는 안 왔어요.
+    마시: 아니요. 앤드레가 저를 관중석 뒤로 밀었어요. 늘 그랬던 것처럼 저를 패스한 거예요. 그런데 걔는—걔는 안 왔어요.
 
 048. PRICE: Theo, baby, come here to me.
     프라이스: 테오, 아가, 이리 와.
@@ -222,19 +222,19 @@
     댄: 어제 저는 그분들의 가족과 함께 앉았습니다. 그분들이 한 말은 그분들의 것입니다. 하지만 한 어머니가 아들의 이름을 말해 달라고 하셨습니다.
 
 070. DAN: His name was Andre Price, and he was fifteen. He was bad at basketball and he knew it, but he went for his friends, and he called himself "the guy who passes."
-    댄: 그의 이름은 앙드레 프라이스, 열다섯이었습니다. 농구를 못했고 본인도 알았지만, 친구들을 위해 갔습니다. 스스로를 "패스하는 애"라고 불렀죠.
+    댄: 그의 이름은 앤드레 프라이스, 열다섯이었습니다. 농구를 못했고 본인도 알았지만, 친구들을 위해 갔습니다. 스스로를 "패스하는 애"라고 불렀죠.
 
 071. ROSE: Oh, Danny, my boy.
     로즈: 아, 대니, 우리 아들.
 
 072. DAN: On Wednesday night, he passed one more time and pushed his friend Theo to safety. Theo is sixteen, and he's alive tonight because Andre did what he always did.
-    댄: 수요일 밤, 그는 한 번 더 패스했습니다. 친구 테오를 안전한 곳으로 밀어냈죠. 테오는 열여섯 살이고, 앙드레가 늘 하던 일을 했기 때문에 오늘 밤 살아 있습니다.
+    댄: 수요일 밤, 그는 한 번 더 패스했습니다. 친구 테오를 안전한 곳으로 밀어냈죠. 테오는 열여섯 살이고, 앤드레가 늘 하던 일을 했기 때문에 오늘 밤 살아 있습니다.
 
 073. GUS: Nobody talk, nobody at all.
     거스: 아무도 말하지 마. 아무도.
 
 074. DAN: Andre's mother is a nurse, and she was on shift when it happened. She told me there's always something, even when it's small.
-    댄: 앙드레의 어머니는 간호사이고, 그 일이 일어났을 때 근무 중이었습니다. 그분은 작더라도 늘 뭔가는 있다고 말씀하셨습니다.
+    댄: 앤드레의 어머니는 간호사이고, 그 일이 일어났을 때 근무 중이었습니다. 그분은 작더라도 늘 뭔가는 있다고 말씀하셨습니다.
 
 075. DAN: Presidents have said "thoughts and prayers" all my life, and I pray too. But a nurse told me prayers are where you start, not where you stop.
     댄: 제 평생 대통령들은 "생각과 기도"를 말해 왔고, 저도 기도합니다. 하지만 한 간호사가 기도는 시작하는 곳이지 멈추는 곳이 아니라고 말해 주었습니다.
@@ -258,7 +258,7 @@
     댄: 2주 전, 그는 온라인에서 모르는 사람에게 개인 간 거래로 소총을 샀습니다. 미시간에서는 그런 거래에 신원 조회가 필요 없습니다.
 
 082. DAN: I'm not going to tell you tonight that one law would have saved Andre, because I don't know that. I'm a lawyer, and I don't say things I can't prove.
-    댄: 오늘 밤 법 하나가 앙드레를 구했을 거라고 말씀드리지 않겠습니다. 저는 그걸 모르니까요. 저는 변호사이고, 증명할 수 없는 말은 하지 않습니다.
+    댄: 오늘 밤 법 하나가 앤드레를 구했을 거라고 말씀드리지 않겠습니다. 저는 그걸 모르니까요. 저는 변호사이고, 증명할 수 없는 말은 하지 않습니다.
 
 083. DAN: But two doors were open that didn't need to be: a warning that went nowhere, and a sale nobody checked. They're small things, but you start there.
     댄: 하지만 열려 있을 필요가 없던 문 두 개가 열려 있었습니다. 아무 데도 가지 않은 경고, 아무도 확인하지 않은 거래. 작은 것들이지만, 거기서 시작하는 겁니다.
@@ -273,7 +273,7 @@
     댄: 오늘 밤 그분들의 이름은 말씀드리지 않겠습니다. 아직 수락하지 않았으니까요. 직접 말씀하실 겁니다. 그게 맞는 방식입니다.
 
 087. DAN: I'll end with a boy who passed the ball. Please join me in a moment of silence for Andre, and for six others, held quietly.
-    댄: 공을 패스한 한 소년으로 마치겠습니다. 앙드레와, 조용히 기억되는 다른 여섯 분을 위해 저와 함께 묵념해 주십시오.
+    댄: 공을 패스한 한 소년으로 마치겠습니다. 앤드레와, 조용히 기억되는 다른 여섯 분을 위해 저와 함께 묵념해 주십시오.
 
 088. GUS: Everybody, stand up, right now.
     거스: 다들 일어나. 지금.
@@ -426,7 +426,7 @@
     엘레나: 뭘 말하고 싶었대, 대니?
 
 138. DAN: She said, "That was something. It was small, and Andre would have passed it." Then she said she's going back to work on Thursday, on nights.
-    댄: "그건 뭔가였어요. 작았지만, 앙드레라면 그걸 패스했을 거예요"라고 했어. 그리고 목요일에 야간 근무로 복귀한대.
+    댄: "그건 뭔가였어요. 작았지만, 앤드레라면 그걸 패스했을 거예요"라고 했어. 그리고 목요일에 야간 근무로 복귀한대.
 
 139. ELENA: Of course she is. That's what nurses do. They go back.
     엘레나: 당연하지. 간호사들은 그래. 돌아가.

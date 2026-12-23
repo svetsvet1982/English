@@ -8,7 +8,7 @@
 > - 등장인물: Dan, Marty, June, Aisha, Eli, Rebecca Stone(사회), Nick Stavridis(애스토리아 시민연합 회장, 새 단역), Tony Russo, Leila Haddad, Mrs. Delgado-Ruiz(질문하는 주민, 새 단역), Rose, Mr. Stathis
 > - 난이도: B1–B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "candidates forum", "opening statement", "rebuttal", "You have sixty seconds.", "lightning round", "carpetbagger", "rent-stabilized", "accountability", "dodge the question", "closing statement", "internal poll"
-> - 복선/연결: 앙드레 서턴 2급 살인 기소(3부 열린 실) · 거주지 질문 · Castellan과 비밀유지 의무의 첫 공개 시험(→4부 7·8화) · "Who does this actually help?" · 내부 여론조사 3위(→4부 6화 콜 타임, 엘레나의 '거짓말 금지') · 레일라와 댄의 부엌 대화(→4부 12화 합류 제안)
+> - 복선/연결: 앤드레 서턴 2급 살인 기소(3부 열린 실) · 거주지 질문 · Castellan과 비밀유지 의무의 첫 공개 시험(→4부 7·8화) · "Who does this actually help?" · 내부 여론조사 3위(→4부 6화 콜 타임, 엘레나의 '거짓말 금지') · 레일라와 댄의 부엌 대화(→4부 12화 합류 제안)
 
 ---
 
@@ -45,7 +45,7 @@
     댄: 일라이, 무슨 일이에요? 괜찮아요? 여기까지 뛰어온 것 같은데요.
 
 011. ELI: The grand jury indicted Andre Sutton today for murder in the second degree, for Tony Vasquez.
-    일라이: 대배심이 오늘 앙드레 서턴을 기소했어요. 2급 살인. 토니 바스케스 건으로요.
+    일라이: 대배심이 오늘 앤드레 서턴을 기소했어요. 2급 살인. 토니 바스케스 건으로요.
 
 012. DAN: After sixteen years? I honestly didn't think I'd ever hear those words.
     댄: 16년 만에요? 솔직히 그 말을 듣게 될 줄은 몰랐어요.

@@ -8,7 +8,7 @@
 > - 등장인물: Dan, Ben Whitaker, Aisha, June, Dev Kapoor, Wendell Hooks(상원 휴게실 담당), Sen. Elise Fontaine, Ambassador Clare Whitlock, Sen. Corinne Haldane(전화), Sen. Harold "Hal" Prescott, Sen. Hank Pruitt, Vice President Isabel Torres(TV, 의장석), Leila
 > - 난이도: B1–B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "a whip count", "lean yes / lean no", "a hard no", "a side letter", "a special envoy", "a quiet yes", "cloture", "invoke cloture", "fall short", "a promise with a clock on it", "You brought water."
-> - 복선/연결: 9화 행크의 부탁 "Don't sell my bill to buy your treaty."·세 의원(네브래스카·캔자스·린달) · 8화 폰테인 "감옥의 사람들"·프레스콧 "조약 밖에서" · 12부 18화 다우드-프루잇 "7월 4일까지 넷 더" · 11부 16화 브룩데일·앙드레 프라이스 · 11화 67표
+> - 복선/연결: 9화 행크의 부탁 "Don't sell my bill to buy your treaty."·세 의원(네브래스카·캔자스·린달) · 8화 폰테인 "감옥의 사람들"·프레스콧 "조약 밖에서" · 12부 18화 다우드-프루잇 "7월 4일까지 넷 더" · 11부 16화 브룩데일·앤드레 프라이스 · 11화 67표
 
 ---
 
@@ -312,7 +312,7 @@
     댄: 이번엔 부통령도 동수를 깰 수 없어요. 60은 60이니까요.
 
 100. JUNE: She knows, sir, but she wanted to be there anyway, for Andre's mother, who is in the gallery.
-    준: 아세요, 대통령님. 그래도 방청석에 계신 앙드레 어머니를 위해 거기 있고 싶으셨대요.
+    준: 아세요, 대통령님. 그래도 방청석에 계신 앤드레 어머니를 위해 거기 있고 싶으셨대요.
 
 101. LEILA: Sir, it's Leila, counting from my office, and we're at forty-one names with twenty-nine yes.
     레일라: 대통령님, 레일라예요. 제 사무실에서 세고 있는데, 41명 호명에 찬성 29예요.
@@ -357,7 +357,7 @@
     댄: 한 표 모자랐네요. 7월 4일 이틀 전에.
 
 115. AISHA: Sir, look at the gallery on the screen. Andre's mother is standing up.
-    아이샤: 대통령님, 화면에서 방청석 보세요. 앙드레 어머니가 일어나셨어요.
+    아이샤: 대통령님, 화면에서 방청석 보세요. 앤드레 어머니가 일어나셨어요.
 
 116. JUNE: She's not crying, sir, she's clapping, and she's clapping for the fifty-nine.
     준: 우는 게 아니에요, 대통령님. 박수 치고 계세요. 59명에게 박수를 보내고 계세요.
