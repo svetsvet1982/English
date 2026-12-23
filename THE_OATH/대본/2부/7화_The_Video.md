@@ -23,13 +23,13 @@
 003. BRIANNA: I'm Brianna, and I'm the one who sent the video. Sorry I sent it to a stranger online, but I didn't know who else to send it to.
     브리아나: 전 브리아나예요. 영상 보낸 사람이요. 인터넷에서 모르는 사람한테 보내서 죄송해요. 누구한테 보내야 할지 몰랐어요.
 
-004. AISHA: Don't be sorry, because you did the right thing. Did anyone else see it?
+004. AISHA: Don't be sorry. You did the right thing. Did anyone else see it?
     아이샤: 미안해하지 마요. 잘한 거예요. 다른 사람도 봤어요?
 
 005. BRIANNA: The lady at the bus stop filmed it. She sent it to me that night. We haven't posted it.
     브리아나: 버스 정류장에 있던 아주머니가 찍었어요. 그날 밤 저한테 보내 주셨고요. 아직 안 올렸어요.
 
-006. DAN: Good, so please don't post it, at least for now, and I'll explain why. Where's Darnell?
+006. DAN: Good. Please don't post it, at least for now, and I'll explain why. Where's Darnell?
     댄: 잘했어요. 일단은 올리지 마세요. 이유는 설명할게요. 대널은 어디 있어요?
 
 007. YVONNE: He's in his room, and he hasn't come out much. Darnell! Put on a shirt.
@@ -41,7 +41,7 @@
 009. YVONNE: I mean a shirt without a hole in it.
     이본: 구멍 안 난 셔츠 말이야.
 
-010. DAN: Hi, Darnell, I'm Dan. You don't have to talk today, because we can just sit for a while.
+010. DAN: Hi, Darnell, I'm Dan. You don't have to talk today. We can just sit for a while.
     댄: 안녕, 대널. 난 댄이야. 오늘 말 안 해도 돼. 그냥 좀 앉아 있어도 돼.
 
 011. DARNELL: My eye looks bad, right? You can say it.
@@ -57,7 +57,7 @@
     아이샤: 안와 골절이네요. 눈 주변 뼈가 부러진 거예요. 병원 서류 있으세요?
 
 015. YVONNE: I have everything in this folder, because I'm a home health aide and I know about keeping records. I wrote down every time he threw up.
-    이본: 이 폴더에 다 있어요. 제가 방문 간병인이라 기록하는 건 알아요. 애가 토할 때마다 다 적었어요.
+    이본: 이 폴더에 다 있어요. 제가 방문 요양보호사라 기록하는 건 알아요. 애가 토할 때마다 다 적었어요.
 
 016. DAN: That'll help a lot. Darnell, what happened on Monday? You can start wherever you want.
     댄: 그거 큰 도움이 돼요. 대널, 월요일에 무슨 일이 있었어? 아무 데서나 시작해도 돼.
@@ -89,10 +89,10 @@
 025. DARNELL: I said, "Why are you stopping me?" two times. Then I reached for my phone, because my mom says you record it.
     대널: "왜 저를 세워요?" 하고 두 번 물었어요. 그러고 폰을 꺼내려고 했어요. 엄마가 녹화하라고 했거든요.
 
-026. YVONNE: I told him that, I told him that, so it's my fault.
-    이본: 내가 그렇게 말했어요. 내가 그렇게 말했어. 내 잘못이에요.
+026. YVONNE: I told him that. I told him to do that, so it's my fault.
+    이본: 내가 그렇게 말했어요. 내가 그러라고 했어요. 그러니까 내 잘못이에요.
 
-027. AISHA: It's not your fault, because recording the police is legal here, and that was good advice.
+027. AISHA: It's not your fault. Recording the police is legal here, and that was good advice.
     아이샤: 어머님 잘못 아니에요. 여기선 경찰 촬영이 합법이에요. 좋은 조언이었어요.
 
 028. DARNELL: My hand went in my pocket. One grabbed my arm, the other kicked my legs out. I hit the sidewalk face first.
@@ -104,7 +104,7 @@
 030. DARNELL: Then the big one put his knee on my back and hit me two times, even though I wasn't moving, and I kept saying, "I'm not doing anything."
     대널: 그다음에 덩치 큰 사람이 무릎으로 제 등을 누르고 두 번 때렸어요. 저 안 움직이고 있었는데요. 계속 "저 아무것도 안 했어요." 했어요.
 
-031. BRIANNA: You can hear him say it on the video, you can actually hear him.
+031. BRIANNA: You can hear him say it on the video. You can actually hear him.
     브리아나: 영상에서 걔가 그 말 하는 게 들려요. 진짜 들려요.
 
 032. DAN: Darnell, were you arrested that night, or charged with anything?
@@ -113,17 +113,17 @@
 033. DARNELL: Resisting arrest and something called obstruction. They kept me at the precinct until four in the morning. Then they gave me a ticket and let me go.
     대널: 체포 불응이랑 방해죄라는 거요. 새벽 네 시까지 경찰서에 잡아 뒀어요. 그러고 티켓을 주고 보내 줬어요.
 
-034. YVONNE: They gave him a ticket, like he parked wrong, and he's due in criminal court on March twenty-second.
+034. YVONNE: They gave him a ticket, like he parked wrong. He's due in criminal court on March twenty-second.
     이본: 티켓이요. 주차 잘못한 것처럼. 3월 22일에 형사법원 가야 해요.
 
 035. AISHA: It's called a desk appearance ticket. It means he wasn't held for arraignment. He just has to show up in court on that date.
     아이샤: 출석 통지 티켓이라는 거예요. 기소 인부 절차까지 잡혀 있진 않았다는 뜻이에요. 그날 법원에 나오기만 하면 돼요.
 
-036. DAN: First, Darnell needs a criminal defense lawyer for the charges, and that's not us, but we'll find him the best one by Monday.
+036. DAN: First, Darnell needs a criminal defense lawyer for the charges. That's not us, but we'll find him the best one by Monday.
     댄: 먼저 대널은 혐의에 대응할 형사 변호사가 필요해요. 그건 저희가 아니에요. 월요일까지 제일 좋은 분을 찾아 드릴게요.
 
 037. YVONNE: Then what is it that you do for us?
-    이본: 그럼 당신들은 우리한테 뭘 해 주는 거예요?
+    이본: 그럼 변호사님들은 우리한테 뭘 해 주는 거예요?
 
 038. DAN: We handle the civil side. Under a federal law called Section 1983, you can sue police who use excessive force.
     댄: 저흰 민사 쪽을 맡아요. 1983조라는 연방법에 따르면 과잉 무력을 쓴 경찰을 고소할 수 있어요.
@@ -155,7 +155,7 @@
 047. JUNE: I'll stay in the hallway, if that's okay. I already watched it twice.
     준: 괜찮으면 전 복도에 있을게요. 벌써 두 번 봤어요.
 
-048. RUTH: You can stay or go, and both are fine, because nobody here has to be brave about this.
+048. RUTH: You can stay or go. Both are fine. Nobody here has to be brave about this.
     루스: 있어도 되고 가도 돼. 둘 다 괜찮아. 여기서 이 일에 용감할 필요는 아무도 없어.
 
 049. FRANK: Play it.
@@ -164,13 +164,13 @@
 050. AISHA: It's one minute and forty seconds long, filmed from the bus stop across the street.
     아이샤: 1분 40초짜리예요. 길 건너 버스 정류장에서 찍었어요.
 
-051. FRANK: Stop, and go back ten seconds. There, do you see his hands? Both hands are behind his back by second forty-one, so he's done, because he's cuffed, or close to it.
+051. FRANK: Stop, and go back ten seconds. There, do you see his hands? By second forty-one, both hands are behind his back. He's done. He's cuffed, or close to it.
     프랭크: 멈춰. 10초 뒤로. 거기. 손 보여? 41초쯤엔 두 손이 다 등 뒤에 있어. 끝난 거야. 수갑 찼거나 거의 찬 거지.
 
 052. DAN: And what about the punches, Frank?
     댄: 그럼 주먹질은요, 프랭크?
 
-053. FRANK: They're at seconds fifty and fifty-two, after he's controlled. That's not a takedown, that's a punishment, and I'd have pulled that guy off the street.
+053. FRANK: They're at seconds fifty and fifty-two, after he's controlled. That's not a takedown. That's a punishment, and I'd have pulled that guy off the street.
     프랭크: 50초랑 52초. 제압된 뒤야. 그건 제압이 아니라 처벌이야. 나였으면 그놈 현장에서 빼 버렸어.
 
 054. RUTH: Who are these men? Can you tell from the video?
@@ -179,8 +179,8 @@
 055. FRANK: They're plainclothes, in a gray car with no uniforms. I don't know the big one, but stop it at one twenty and look at the guy in uniform, the one with stripes.
     프랭크: 사복이야. 회색 차, 제복 없음. 덩치는 모르겠어. 근데 1분 20초에 멈춰 봐. 제복 입은 놈. 계급장 있는 놈.
 
-056. AISHA: That's a sergeant, because he has three stripes.
-    아이샤: 경사네요. 줄이 세 개예요.
+056. AISHA: He has three stripes, so that's a sergeant.
+    아이샤: 줄이 세 개니까 경사네요.
 
 057. FRANK: That's a sergeant, and I know him. Freeze it and look at the face: that's Mike Brennan, Michael Brennan, who came up through the academy in 2011.
     프랭크: 경사지. 그리고 난 저놈 알아. 정지하고 얼굴 봐. 마이크 브레넌. 마이클 브레넌. 2011년에 경찰학교 나온 놈이야.
@@ -206,13 +206,13 @@
 064. RUTH: I didn't ask about the law. I asked about you. You're going to sue a man who stood next to your brother at his wedding.
     루스: 법을 물은 게 아니야. 너를 물은 거야. 넌 네 동생 결혼식에서 옆에 서 있던 사람을 고소하게 될 거야.
 
-065. DAN: I'm going to sue a man who watched an officer punch a kid who was already in handcuffs. And then wrote a report about it. Have we seen the report?
+065. DAN: I'm going to sue a man who watched an officer punch a kid who was already in handcuffs, and then wrote a report about it. Have we seen the report?
     댄: 전 이미 수갑 찬 애를 경찰관이 때리는 걸 지켜보고, 그다음에 그걸로 보고서를 쓴 사람을 고소하는 거예요. 그 보고서 봤어요?
 
 066. AISHA: The criminal complaint quotes it: "Subject resisted. Minimal force used. Injury to the face during the fall." It's signed by Sergeant M. Brennan.
     아이샤: 형사 고소장에 인용돼 있어요. "대상자 저항. 최소한의 무력 사용. 넘어지는 과정에서 안면 부상." 서명은 M. 브레넌 경사예요.
 
-067. FRANK: "During the fall," he says, but two punches is not a fall.
+067. FRANK: "During the fall," he says, but two punches aren't a fall.
     프랭크: "넘어지는 과정에서"래. 주먹 두 방은 넘어진 게 아니야.
 
 068. RUTH: What about body cameras? Every officer is supposed to have one.
@@ -248,8 +248,8 @@
 078. RUTH: Dan, you still didn't answer me. Can you do this case?
     루스: 댄, 아직 대답 안 했어. 이 사건 할 수 있어?
 
-079. DAN: Darnell asked me if his life was over, so I'm doing it, and I'll talk to Kevin.
-    댄: 대널이 자기 인생 끝났냐고 물었어요. 그러니까 할 거예요. 케빈이랑은 제가 얘기할게요.
+079. DAN: Darnell asked me if his life was over. I'm doing it, and I'll talk to Kevin myself.
+    댄: 대널이 자기 인생 끝났냐고 물었어요. 할 거예요. 케빈이랑은 제가 직접 얘기할게요.
 
 080. FRANK: Talk to him soon, because the precinct grapevine is faster than the internet.
     프랭크: 빨리 얘기해. 관할서 소문은 인터넷보다 빨라.
@@ -263,7 +263,7 @@
 083. KEVIN: Danny, Elena, sorry it's late, but I just need five minutes with my brother.
     케빈: 형, 엘레나, 늦어서 미안해. 형이랑 딱 5분만 얘기하면 돼.
 
-084. ELENA: You can have five minutes and a plate of rice, so sit. I'll be in the other room, but I can still hear, so be nice.
+084. ELENA: You can have five minutes and a plate of rice. Sit. I'll be in the other room, but I can still hear, so be nice.
     엘레나: 5분이랑 밥 한 접시 줄게. 앉아. 난 다른 방에 있을게. 그래도 다 들리니까 착하게 굴어.
 
 085. KEVIN: Mikey Brennan called me three times today. You're on the Tremont thing, with the kid?
@@ -275,11 +275,11 @@
 087. KEVIN: Danny, Mikey was in my wedding.
     케빈: 형, 마이키는 내 결혼식 들러리였어.
 
-088. DAN: I know, because Frank told me, and he said the toast was bad.
+088. DAN: I know. Frank told me, and he said the toast was bad.
     댄: 알아. 프랭크가 말해 줬어. 축사가 별로였다더라.
 
 089. KEVIN: The toast was terrible. That's not the point. He's got three kids. He's coaching his daughter's soccer team. He's been on the job sixteen years without one complaint.
-    케빈: 건배사는 최악이었지. 그게 중요한 게 아니야. 애가 셋이야. 딸 축구팀 코치도 해. 16년 동안 민원 한 건도 없었어.
+    케빈: 축사는 최악이었지. 그게 중요한 게 아니야. 애가 셋이야. 딸 축구팀 코치도 해. 16년 동안 민원 한 건도 없었어.
 
 090. DAN: Kev, I've seen the video.
     댄: 케브, 나 영상 봤어.
@@ -308,13 +308,13 @@
 098. DAN: That's right, I don't. And do you know who taught me that sentence? You did: "I did not see the moment of contact." You wouldn't sign what you didn't see, but Mikey did.
     댄: 맞아, 몰라. 근데 그 문장 누가 가르쳐 줬는지 알아? 너야. "접촉 순간은 보지 못했다." 넌 못 본 건 서명 안 했어. 마이키는 했고.
 
-099. KEVIN: Don't, Danny, don't use my report against my friend, because that's low.
-    케빈: 하지 마. 내 보고서로 내 친구 치지 마, 형. 그건 비겁해.
+099. KEVIN: Don't, Danny. Don't use my report against my friend. That's low.
+    케빈: 하지 마, 형. 내 보고서로 내 친구 치지 마. 그건 비겁해.
 
 100. DAN: It's not against your friend. It's the reason I'm proud of you. And it's the reason I can't pretend I didn't see that video.
     댄: 네 친구를 치는 게 아니야. 내가 널 자랑스러워하는 이유야. 그리고 내가 그 영상을 못 본 척할 수 없는 이유고.
 
-101. KEVIN: Can you just talk to him off the record? Meet him for a beer and let him tell you his side, because he's a good guy, and he's scared.
+101. KEVIN: Can you just talk to him off the record? Meet him for a beer and let him tell you his side. He's a good guy, and he's scared.
     케빈: 그냥 비공식으로 얘기 좀 해 줄 수 없어? 맥주 한잔하면서 걔 얘기 들어 줘. 좋은 놈이야. 겁먹었어.
 
 102. DAN: I can't, Kev.
@@ -371,7 +371,7 @@
 119. KEVIN: You know what Mikey said to me on the phone? He said, "Your brother's going to make me famous." He sounded like he was going to cry.
     케빈: 마이키가 전화로 뭐라고 했는지 알아? "네 형이 나를 유명하게 만들겠구나." 울 것 같은 목소리였어.
 
-120. DAN: I'm not making anybody famous, because the video isn't public, not for now.
+120. DAN: I'm not making anybody famous. The video isn't public, not for now.
     댄: 난 아무도 유명하게 안 만들어. 영상은 공개 안 됐어. 지금은.
 
 121. KEVIN: "For now" — everything's "for now" with you lawyers.
@@ -380,7 +380,7 @@
 122. DAN: Kev, I'm going to ask you one thing. You don't have to answer. If one of your guys did what's on that video, what would you write?
     댄: 케브, 하나만 물을게. 대답 안 해도 돼. 네 팀원이 그 영상에 나온 짓을 했으면, 넌 뭐라고 쓸 거야?
 
-123. KEVIN: Don't do that, Danny, and don't cross-examine me in your kitchen.
+123. KEVIN: Don't do that, Danny. Don't cross-examine me in your kitchen.
     케빈: 그러지 마, 형. 부엌에서 나 반대신문 하지 마.
 
 124. DAN: I'm not, Kev. I'm asking my brother.
@@ -401,11 +401,11 @@
 129. KEVIN: Then she'll have to come to the precinct to do it. Good night.
     케빈: 그럼 관할서까지 와서 죽이셔야겠지. 잘 자.
 
-130. ELENA: He'll come, because he always does, but he just needs to be angry somewhere else first.
+130. ELENA: He'll come. He always does. He just needs to be angry somewhere else first.
     엘레나: 올 거야. 늘 그랬어. 그냥 다른 데서 먼저 화를 풀어야 하는 거야.
 
-131. DAN: He's not wrong, you know. About the conference room. I've never been in that second.
-    댄: 근데 걔 말이 틀린 건 아니야. 회의실 얘기. 난 그 순간에 있어 본 적이 없어.
+131. DAN: He's not wrong about the conference room, you know. I've never been in that second.
+    댄: 근데 회의실 얘기는 걔 말이 틀린 게 아니야. 난 그 순간에 있어 본 적이 없어.
 
 132. ELENA: No, but you've been in the second after, and that's the one where people decide who they are.
     엘레나: 아니. 근데 당신은 그다음 순간엔 있었어. 사람들이 자기가 누군지 정하는 게 그 순간이야.
@@ -422,7 +422,7 @@
 136. DARNELL: Mr. Reardon? It's Darnell, and I'm sorry, but my sister gave me your number. I can't sleep, because my eye hurts when I lie down.
     대널: 레이든 씨? 대널이에요. 죄송해요, 누나가 번호 줬어요. 잠이 안 와요. 누우면 눈이 아파서요.
 
-137. DAN: Don't be sorry, because my boss has a rule that every call gets returned, even at midnight.
+137. DAN: Don't be sorry. My boss has a rule that every call gets returned, even at midnight.
     댄: 미안해하지 마. 우리 상사 규칙이 있거든. 모든 전화엔 답한다. 자정이라도.
 
 138. DARNELL: My mom said I shouldn't bother you. She said you have kids.
@@ -437,8 +437,8 @@
 141. DAN: That was Sergeant Brennan.
     댄: 브레넌 경사구나.
 
-142. DARNELL: I didn't know his name. He didn't look at me. He just looked at me in the mirror, once. And he said something.
-    대널: 이름은 몰랐어요. 저를 안 쳐다봤어요. 거울로 딱 한 번 봤어요. 그리고 뭐라고 했어요.
+142. DARNELL: I didn't know his name. He didn't turn around. He just looked at me in the mirror, once. And he said something.
+    대널: 이름은 몰랐어요. 돌아보지도 않았어요. 거울로 딱 한 번 봤어요. 그리고 뭐라고 했어요.
 
 143. DAN: What did he say to you in the car?
     댄: 차 안에서 그 사람이 뭐라고 했어?
@@ -458,11 +458,11 @@
 148. DARNELL: Okay, I'll write it down right now, before I forget.
     대널: 알았어요. 까먹기 전에 지금 바로 적을게요.
 
-149. DAN: Put some ice on that eye, because a bag of frozen peas works, and call me tomorrow, any time.
+149. DAN: Put some ice on that eye. A bag of frozen peas works. And call me tomorrow, any time.
     댄: 눈에 얼음 대. 냉동 완두콩 한 봉지면 돼. 그리고 내일 전화해. 아무 때나.
 
-150. DARNELL: We don't have peas, so I'll use the pizza dough I took home from Vinny's, because it's frozen. Good night, Mr. Reardon.
-    대널: 완두콩 없어요. 비니스에서 가져온 피자 반죽 쓸게요, 얼어 있거든요. 안녕히 주무세요, 레이든 씨.
+150. DARNELL: We don't have peas, so I'll use the frozen pizza dough I brought home from Vinny's. Good night, Mr. Reardon.
+    대널: 완두콩 없어요. 비니스에서 가져온 냉동 피자 반죽 쓸게요. 안녕히 주무세요, 레이든 씨.
 
 ---
 
