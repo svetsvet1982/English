@@ -41,16 +41,16 @@
 009. SIMMS: Ma'am, you have one minute thirty seconds left.
     심스: 부인, 1분 30초 남았습니다.
 
-010. GLADYS: I know, because I'm a school secretary. Next month you'll vote on Fund Four, with the same people and the same slide number nine that says "Target unit turnover, twelve percent," so do you know what turnover means?
-    글래디스: 알아요, 학교 서무였으니까요. 다음 달에 4호 펀드를 표결하시죠. 같은 사람들, 같은 9번 슬라이드. "목표 세대 교체율 12퍼센트." 교체율이 무슨 뜻인지 아세요?
+010. GLADYS: I know. I was a school secretary. Next month you'll vote on Fund Four, with the same people and the same slide number nine: "Target unit turnover, twelve percent." Do you know what turnover means?
+    글래디스: 알아요, 학교 서무였으니까요. 다음 달에 펀드 IV를 표결하시죠. 같은 사람들, 같은 9번 슬라이드. "목표 세대 교체율 12퍼센트." 교체율이 무슨 뜻인지 아세요?
 
 011. GLADYS: It means people like me, out. Twelve percent of us, every year. Out, so the rent can go up. That's what you bought with Earl's money.
     글래디스: 저 같은 사람들을 내보낸다는 뜻이에요. 매년 우리 중 12퍼센트를. 임대료를 올리려고 내보내는 거죠. 그게 여러분이 얼의 돈으로 산 거예요.
 
-012. GLADYS: I'm not asking you to lose money, I'm only asking you to look at what your money does in the Bronx, and that's all. Thank you.
+012. GLADYS: I'm not asking you to lose money. I'm only asking you to look at what your money does in the Bronx, and that's all. Thank you.
     글래디스: 돈을 잃으라는 게 아니에요. 여러분 돈이 브롱크스에서 무슨 일을 하는지 보시라는 거예요. 그게 다예요. 감사합니다.
 
-013. SIMMS: Thank you, Ms. Moore, and that was two minutes fifty-eight.
+013. SIMMS: Thank you, Ms. Moore. That was two minutes fifty-eight.
     심스: 감사합니다, 무어 씨. 2분 58초였습니다.
 
 014. GLADYS: I told you I didn't need the clock, Mr. Chairman.
@@ -71,40 +71,40 @@
 019. RUTH: One person proposes, another seconds. It's how money says "wait."
     루스: 한 사람이 제안하고 다른 사람이 재청해. 돈이 "잠깐"이라고 말하는 방식이야.
 
-020. SIMMS: It's been seconded, so all in favor? Any opposed? The motion carries, and the vote is deferred.
+020. SIMMS: It's been seconded. All in favor? Any opposed? The motion carries, and the vote is deferred.
     심스: 재청 있습니다. 찬성하십니까? 반대 있습니까? 가결되었습니다. 표결은 연기됩니다.
 
 021. GLADYS: Did we win?
     글래디스: 우리가 이긴 거예요?
 
-022. RUTH: Not yet, but we got "wait," and in this room "wait" is a very big word, because eighty million dollars just stopped to think.
+022. RUTH: Not yet, but we got "wait," and in this room "wait" is a very big word. Eighty million dollars just stopped to think.
     루스: 아직은 아니야. 그래도 '잠깐'을 얻었지. 이 방에서 '잠깐'은 아주 큰 말이야. 8천만 달러가 방금 멈춰서 생각하기 시작했거든.
 
-023. OSTRANDER: Ms. Moore, I'm Michael Ostrander, and we've met before, at the first tenant meeting in July.
+023. OSTRANDER: Ms. Moore, I'm Michael Ostrander. We met at the first tenant meeting in July.
     오스트랜더: 무어 씨, 마이클 오스트랜더입니다. 7월 첫 세입자 회의에서 뵀죠.
 
-024. GLADYS: I remember you, because you brought muffins to the meeting, and they were dry.
+024. GLADYS: I remember you. You brought muffins to the meeting, and they were dry.
     글래디스: 기억해요. 회의에 머핀 가져왔잖아요. 퍽퍽했어요.
 
 025. OSTRANDER: They were dry, and I'll do better in September. I wanted to tell you that the boiler passed inspection, and the windows in 5A are done.
     오스트랜더: 퍽퍽했죠. 9월엔 더 잘할게요. 보일러가 점검을 통과했고, 5A호 창문 공사도 끝났다고 말씀드리고 싶었어요.
 
-026. GLADYS: I know, because I checked, since I check everything, but thank you anyway, and Earl would say thank you too.
+026. GLADYS: I know. I checked, since I check everything. But thank you anyway, and Earl would say thank you too.
     글래디스: 알아요. 확인했어요. 난 다 확인하거든요. 그래도 고마워요. 얼도 고맙다고 했을 거예요.
 
 027. OSTRANDER: Ms. Abernathy, aren't you going to say anything to me?
     오스트랜더: 애버내시 변호사님, 저한테 아무 말씀 안 하실 건가요?
 
-028. RUTH: Michael, I said everything in June, in a glass room on Park Avenue, and you've done the windows, so keep doing windows.
+028. RUTH: Michael, I said everything in June, in a glass room on Park Avenue. You've done the windows, so keep doing windows.
     루스: 마이클, 할 말은 6월에 다 했어. 파크 애비뉴 유리 방에서. 창문은 고쳤으니 계속 창문이나 고쳐.
 
 029. OSTRANDER: Is that really all you're going to say to me?
     오스트랜더: 정말 저한테 하실 말씀이 그게 다예요?
 
-030. RUTH: That's all, because I'm saving my energy for other things.
+030. RUTH: That's all. I'm saving my energy for other things.
     루스: 그게 다야. 다른 일에 쓸 힘을 아끼는 중이거든.
 
-031. DAN: Ruth, please sit down, because there's a bench by the elevator.
+031. DAN: Ruth, please sit down. There's a bench by the elevator.
     댄: 루스, 좀 앉아요. 엘리베이터 옆에 벤치 있어요.
 
 032. RUTH: I know where the benches are. I've been coming to this building since 1989. The elevator was slower then.
@@ -114,36 +114,36 @@
     글래디스: 루스, 피곤해 보여, 자기. 6월 파티 때 케이크도 안 먹었잖아. 내가 봤어. 난 케이크는 놓치지 않거든.
 
 034. RUTH: I'll eat it next time, Gladys. Bring the left side.
-    루스: 다음엔 먹을게요, 글래디스. 좋은 쪽으로 가져와요.
+    루스: 다음엔 먹을게요, 글래디스. 왼쪽으로 가져와요.
 
 035. GLADYS: You know the left side is the judge's side.
     글래디스: 왼쪽은 판사 몫인 거 알잖아.
 
 036. RUTH: Then I'll be a judge for one day, just one.
-    루스: 그럼 하루만 판사 할게. 딱 하루만.
+    루스: 그럼 하루만 판사 할게요. 딱 하루만.
 
-037. JUNE: Can I post the video? Gladys, do you say yes?
-    준: 영상 올려도 돼요? 글래디스, 허락하세요?
+037. JUNE: Can I post the video? Gladys, is that a yes?
+    준: 영상 올려도 돼요? 글래디스, 허락하시는 거죠?
 
-038. GLADYS: Post it, and put Earl's name in the caption, Earl Moore, because he'd like being on the internet, since he liked any place with a lot of people.
+038. GLADYS: Post it, and put Earl's name in the caption: Earl Moore. He'd like being on the internet, since he liked any place with a lot of people.
     글래디스: 올려요. 설명에 얼 이름도 넣고요. 얼 무어. 인터넷에 나오는 거 좋아할 거예요. 사람 많은 데는 다 좋아했거든요.
 
 039. DAN: Ruth, let me get you a cab back to the office.
     댄: 루스, 사무실까지 택시 잡아 드릴게요.
 
-040. RUTH: No cab, because I want to take the 4 train back to the Bronx with you. I need to talk to Marisol at three, and then to you, in the right order.
+040. RUTH: No cab. I want to take the 4 train back to the Bronx with you. I need to talk to Marisol at three, and then to you, in the right order.
     루스: 택시 말고. 너랑 4호선 타고 브롱크스로 돌아가고 싶어. 3시에 마리솔이랑 얘기해야 하고, 그다음에 너랑. 맞는 순서대로.
 
 041. DAN: Today?
     댄: 오늘요?
 
-042. RUTH: Today, because Gladys went first, and she's braver than me. Then it's Marisol, and then you, so don't talk on the train, just sit next to me.
+042. RUTH: Today. Gladys went first, and she's braver than me. Then it's Marisol, and then you. Don't talk on the train, just sit next to me.
     루스: 오늘. 글래디스가 먼저 했잖아. 나보다 용감해. 그다음 마리솔, 그다음 너. 기차에선 말하지 마. 그냥 옆에 앉아 있어.
 
 043. DAN: Okay.
     댄: 알았어요.
 
-044. RUTH: And Dan, whatever I tell Marisol, don't go into the supply room for an hour, because that's where she cries, and she doesn't like an audience.
+044. RUTH: And Dan, whatever I tell Marisol, don't go into the supply room for an hour. That's where she cries, and she doesn't like an audience.
     루스: 그리고 댄, 내가 마리솔한테 뭘 말하든 한 시간 동안 비품실에 들어가지 마. 거기가 걔 우는 데야. 구경꾼 싫어해.
 
 045. DAN: How do you know where Marisol cries, Ruth?
@@ -158,7 +158,7 @@
 048. RUTH: You did in March, after the boiler failed inspection, for twenty minutes at least.
     루스: 3월에 울었잖아. 보일러가 점검 떨어진 다음에. 최소 20분.
 
-049. DAN: That was just my allergies acting up, because the stairwell is dusty.
+049. DAN: That was just my allergies. The stairwell is dusty.
     댄: 그건 그냥 알레르기 때문이었어요. 계단에 먼지가 많잖아요.
 
 050. RUTH: Sure it was. Come on, let's take the 4 train and go home.
@@ -173,7 +173,7 @@
 053. AISHA: You know? How do you know? Marisol went in there at three-twenty with Ruth's mug and closed the door, and then the copier jammed on both trays.
     아이샤: 안다고요? 어떻게 알아요? 마리솔이 3시 20분에 루스 머그컵 들고 들어가서 문을 닫았어요. 그러고 복사기가 양쪽 트레이 다 걸렸고요.
 
-054. JUNE: The copier is never jammed on both trays. It's like it knows. I'm not saying the copier has feelings. I'm saying it's suspicious.
+054. JUNE: The copier never jams on both trays. It's like it knows. I'm not saying the copier has feelings. I'm saying it's suspicious.
     준: 복사기가 트레이 두 개가 다 걸린 적은 없어요. 아는 것 같아요. 복사기한테 감정이 있다는 게 아니라, 수상하다는 거예요.
 
 055. DAN: The copier needs time to recover. Ruth said that in June.
@@ -191,41 +191,41 @@
 059. DAN: Aisha.
     댄: 아이샤.
 
-060. AISHA: Facts first, feelings after, but I'm good at facts, Dan. First it was three Fridays and then six, she's lost weight since Christmas, and she stopped eating Gladys's cake, and those are facts.
+060. AISHA: Facts first, feelings after, and I'm good at facts, Dan. First it was three Fridays and then six. She's lost weight since Christmas, and she stopped eating Gladys's cake. Those are facts.
     아이샤: 사실 먼저, 감정은 나중에. 근데 저 사실엔 강해요, 댄. 금요일 세 번, 그다음엔 여섯 번. 크리스마스 이후로 살이 빠졌고, 글래디스 케이크도 안 먹어요. 그게 사실이에요.
 
-061. DAN: Then please hold the facts for one more day, because she'll tell you herself.
+061. DAN: Then please hold the facts for one more day. She'll tell you herself.
     댄: 그럼 그 사실들 하루만 더 갖고 있어 줘요. 루스가 직접 말할 거예요.
 
-062. AISHA: Of course she has an order, because she's Ruth. Okay, one day.
+062. AISHA: Of course she has an order, she's Ruth. Okay, one day.
     아이샤: 당연히 순서가 있겠죠. 루스니까. 알았어요, 하루요.
 
 063. JUNE: I'm going to fix the copier. I need to fix something.
     준: 복사기 고칠게요. 뭐라도 고쳐야겠어요.
 
-064. MARISOL: Leave the copier alone, June, because it's my copier and it knows me.
+064. MARISOL: Leave the copier alone, June. It's my copier, and it knows me.
     마리솔: 복사기 건드리지 마, 준. 내 복사기야. 날 알아.
 
 065. JUNE: Marisol, are you okay?
     준: 마리솔, 괜찮아요?
 
 066. MARISOL: No, but I'm out of the supply room, and that's a start. Dan, she's waiting for you in her office, and she said "the spring chair."
-    마리솔: 아니. 그래도 비품실에선 나왔잖아. 그게 시작이지. 댄, 사무실에서 기다리세요. "스프링 의자"라고 하셨어요.
+    마리솔: 아니. 그래도 비품실에선 나왔잖아. 그게 시작이지. 댄, 사무실에서 기다리세요. "용수철 의자"라고 하셨어요.
 
 067. DAN: Marisol, I'm so sorry, and I wish I'd known sooner.
     댄: 마리솔, 정말 미안해요. 더 일찍 알았으면 좋았을 텐데.
 
-068. MARISOL: Don't, not you, because if you say sorry, I'll go back in there. And don't let her give you the saint speech.
+068. MARISOL: Don't. Not you. If you say sorry, I'll go back in there. And don't let her give you the saint speech.
     마리솔: 하지 마요. 댄은 하지 마요. 댄이 미안하다고 하면 나 다시 저기 들어가요. 그리고 성인 연설 하게 두지 마요.
 
 069. DAN: How long was the speech, Marisol, honestly?
     댄: 그 연설 얼마나 길었어요, 마리솔? 솔직히요.
 
-070. MARISOL: It was four minutes, and she had notes on a legal pad, because she stole your yellow pad.
+070. MARISOL: Four minutes, with notes on a legal pad. She stole your yellow pad.
     마리솔: 4분이요. 리걸 패드에 메모까지 했어요. 댄 노란 패드를 훔쳤더라고요.
 
-071. RUTH: Sit down, but not there, in the spring chair, which nobody sits in but me.
-    루스: 앉아. 거기 말고. 스프링 의자에. 나 말곤 아무도 안 앉는 의자.
+071. RUTH: Sit down. Not there, in the spring chair, which nobody sits in but me.
+    루스: 앉아. 거기 말고. 용수철 의자에. 나 말곤 아무도 안 앉는 의자.
 
 072. DAN: Then why do you want me in it today?
     댄: 그럼 왜 오늘 저보고 앉으라고 하세요?
@@ -236,8 +236,8 @@
 074. DAN: Okay, I can feel them, and you're right, they're terrible.
     댄: 알았어요, 느껴져요. 맞네요, 끔찍해요.
 
-075. RUTH: Good. Let me say it plain, which is your line, but I'm borrowing it. I have pancreatic cancer, it's stage four, and it's in my liver. They found it on July ninth.
-    루스: 좋아. 쉽게 말할게. 네 대사지만 빌릴게. 나 췌장암이야. 4기고, 간으로 전이됐어. 7월 9일에 발견했어.
+075. RUTH: Good. Let me say it plain. That's your line, but I'm borrowing it. I have pancreatic cancer, it's stage four, and it's in my liver. They found it on July ninth.
+    루스: 좋아. 쉽게 말할게. 네 대사지만 빌릴게. 나 췌장암이야. 4기고, 간으로 전이됐어. 7월 9일에 확진받았어.
 
 076. DAN: July ninth.
     댄: 7월 9일.
@@ -248,10 +248,10 @@
 078. DAN: So the Fridays were chemo.
     댄: 그럼 금요일마다 간 게 항암이었군요.
 
-079. RUTH: It's chemotherapy every Friday since July sixteenth at Montefiore, and Lorraine drives me and complains about the lights. It's not to cure it. It's to slow it down.
+079. RUTH: I've had chemotherapy every Friday since July sixteenth, at Montefiore. Lorraine drives me and complains about the lights. It's not to cure it. It's to slow it down.
     루스: 7월 16일부터 매주 금요일에 몬테피오레에서 항암 치료를 받아. 로레인이 운전해 주면서 신호등 불평을 하지. 치료하려는 게 아니야. 늦추려는 거야.
 
-080. DAN: You said slow it down, so Ruth, how much time do you have?
+080. DAN: You said slow it down. Ruth, how much time do you have?
     댄: 늦춘다고요. 루스, 시간이 얼마나 남았어요?
 
 081. RUTH: The doctor said months, and when I asked how many, she said, "Ms. Abernathy, you're a lawyer, so you know I won't give you a number I can't prove."
@@ -266,7 +266,7 @@
 084. DAN: Ruth.
     댄: 루스.
 
-085. RUTH: Don't say my name like that. Say it like you're about to argue with me, because that's how I like it.
+085. RUTH: Don't say my name like that. Say it like you're about to argue with me. That's how I like it.
     루스: 내 이름 그렇게 부르지 마. 나랑 싸우려는 것처럼 불러. 난 그게 좋아.
 
 086. DAN: Ruth, why didn't you tell me in July? I drove you to the scan, and I sat in the waiting room and pretended to read.
@@ -284,13 +284,13 @@
 090. DAN: Watch me.
     댄: 해 볼게요.
 
-091. RUTH: There he is, good. Now, about the hypothetical from June, because it's not a hypothetical anymore.
+091. RUTH: There he is, good. Now, about the hypothetical from June. It's not a hypothetical anymore.
     루스: 그래, 그거야. 좋아. 이제 6월에 말한 가정 얘기. 더는 가정이 아니야.
 
 092. DAN: You mean the center.
     댄: 센터 말이군요.
 
-093. RUTH: I mean the center. I called all five board members on Monday, and they voted by phone, so as of September first, you're the executive director, and Aisha is deputy director, if she says yes.
+093. RUTH: I mean the center. I called all five board members on Monday, and they voted by phone. As of September first, you're the executive director, and Aisha is deputy director, if she says yes.
     루스: 센터. 월요일에 이사 다섯 명 모두한테 전화했고, 전화로 표결했어. 9월 1일부로 네가 대표야. 아이샤가 승낙하면 부대표고.
 
 094. DAN: You voted me in without asking me?
@@ -305,16 +305,16 @@
 097. RUTH: All answers are hypothetical until somebody needs them. Somebody needs it now.
     루스: 모든 대답은 누가 필요로 하기 전까진 가정이야. 이제 누가 필요로 해.
 
-098. DAN: Ruth, I've been here eight months, and I still bring the wrong cart to housing court, so I can't run this place, because I'm not you.
+098. DAN: Ruth, I've been here eight months, and I still bring the wrong cart to housing court. I can't run this place. I'm not you.
     댄: 루스, 저 여기 온 지 8개월이에요. 아직도 주택 법원에 엉뚱한 카트를 끌고 가요. 여길 운영 못 해요. 전 루스가 아니잖아요.
 
-099. RUTH: Good, because the center doesn't need another me, since it had me for thirty-seven years. It needs the next one, and the next one is different, which is the whole point of a next one.
-    루스: 잘됐네. 센터에 또 다른 내가 필요한 게 아니야. 37년 동안 날 가졌잖아. 다음 사람이 필요해. 다음 사람은 달라. 그게 다음 사람의 요점이야.
+099. RUTH: Good. The center doesn't need another me, since it had me for thirty-seven years. It needs the next one, and the next one is different, which is the whole point of a next one.
+    루스: 잘됐네. 센터에 또 다른 내가 필요한 게 아니야. 37년 동안 날 가졌잖아. 다음 사람이 필요해. 다음 사람은 달라. 그게 다음 사람이 있는 이유야.
 
 100. DAN: What if I break it? What if I'm bad at it?
     댄: 제가 망가뜨리면요? 제가 못하면요?
 
-101. RUTH: You will, a little, because everybody breaks a little of what they inherit, and then you fix it in your own way, like the boiler and the window, and Marisol will tell you when you're wrong.
+101. RUTH: You will, a little. Everybody breaks a little of what they inherit, and then you fix it in your own way, like the boiler and the window. And Marisol will tell you when you're wrong.
     루스: 망가뜨리겠지, 조금은. 다들 물려받은 걸 조금씩 망가뜨려. 그다음 자기 방식으로 고치는 거야. 보일러처럼, 창문처럼. 틀리면 마리솔이 말해 줄 거고.
 
 102. DAN: Marisol tells me I'm wrong every single day, and twice on Mondays.
@@ -326,13 +326,13 @@
 104. DAN: And what about Eli? The hearing's in two months, and I can't do both.
     댄: 그럼 일라이는요? 심리가 두 달 남았어요. 둘 다는 못 해요.
 
-105. RUTH: You can, because Aisha will do the budget, which she's been doing secretly since April. She thinks I don't know, and she color-codes it.
+105. RUTH: You can. Aisha will do the budget, which she's been doing secretly since April. She thinks I don't know, and she color-codes it.
     루스: 할 수 있어. 예산은 아이샤가 할 거야. 4월부터 몰래 해 왔거든. 내가 모르는 줄 알아. 색깔별로 정리까지 해.
 
 106. DAN: And what about you, Ruth? What are you going to do now?
     댄: 그럼 루스는요? 이제 뭐 하실 거예요?
 
-107. RUTH: I come in when I can. Tuesdays and Thursdays, if the Fridays don't knock me down. I sit in this chair and read your briefs and tell you they're too long.
+107. RUTH: I'll come in when I can. Tuesdays and Thursdays, if the Fridays don't knock me down. I'll sit in this chair, read your briefs, and tell you they're too long.
     루스: 올 수 있을 때 와. 금요일 치료에 쓰러지지 않으면 화요일하고 목요일. 이 의자에 앉아서 네 서면 읽고 너무 길다고 말해 줄 거야.
 
 108. DAN: They are too long.
@@ -344,10 +344,10 @@
 110. DAN: Nobody's going to try, Ruth, I promise you that.
     댄: 아무도 막으려고 안 할 거예요, 루스. 약속해요.
 
-111. RUTH: Good. Now, about who else knows, because Marisol knows today, and you know now, and Aisha and June will hear tomorrow morning together, since they'll want to be together.
+111. RUTH: Good. Now, about who else knows. Marisol knows today, and you know now. Aisha and June will hear tomorrow morning together, since they'll want to be together.
     루스: 좋아. 이제 누가 아는지. 마리솔은 오늘, 넌 지금. 아이샤랑 준은 내일 아침에 같이. 둘이 같이 있고 싶어 할 테니까.
 
-112. DAN: Aisha already knows the facts, if not the words, because she counted your Fridays.
+112. DAN: Aisha already knows the facts, if not the words, since she counted your Fridays.
     댄: 아이샤는 이미 알아요. 말은 몰라도 사실은요. 금요일을 셌거든요.
 
 113. RUTH: Of course she did. And I'll tell Frank myself, on his boat, where he'll pretend he's fishing.
@@ -356,25 +356,25 @@
 114. DAN: And what about Howard?
     댄: 그럼 하워드는요?
 
-115. RUTH: Howard gets told at dinner on December twentieth, the way we've done everything for thirty-two years, so he'll complain about the fish, and then I'll tell him.
-    루스: 하워드는 12월 20일 저녁에 듣게 돼. 32년 동안 모든 걸 그렇게 해 왔으니까. 생선 불평을 하겠지. 그다음에 말할 거야.
+115. RUTH: Howard gets told at dinner on December twentieth, the way we've done everything for thirty-four years. He'll complain about the fish, and then I'll tell him.
+    루스: 하워드는 12월 20일 저녁에 듣게 돼. 34년 동안 모든 걸 그렇게 해 왔으니까. 생선 불평을 하겠지. 그다음에 말할 거야.
 
-116. DAN: Ruth, December is a long way away, so what if...
+116. DAN: Ruth, December is a long way off, so what if...
     댄: 루스, 12월은 너무 멀어요. 만약에...
 
-117. RUTH: Then you call him, but not before, because he'll want to fix it, and he'll call the best doctor on the Upper East Side. I don't want to spend my last months being fixed by Howard Whitmore.
+117. RUTH: Then you call him, but not before. He'll want to fix it, and he'll call the best doctor on the Upper East Side. I don't want to spend my last months being fixed by Howard Whitmore.
     루스: 그럼 네가 전화해. 하지만 그 전엔 안 돼. 고치려 들 거야. 어퍼 이스트 사이드 최고의 의사한테 전화하겠지. 내 마지막 몇 달을 하워드 휘트모어한테 고쳐지면서 보내고 싶지 않아.
 
 118. DAN: He really would do that, and he'd mean well.
     댄: 정말 그러실 거예요. 좋은 뜻으로요.
 
-119. RUTH: He did it in 2009, when I broke my wrist, and called three specialists, when I only needed one cast.
+119. RUTH: He did it in 2009, when I broke my wrist. He called three specialists, when I only needed one cast.
     루스: 2009년에 내가 손목 부러졌을 때도 그랬어. 전문의를 셋이나 불렀지. 깁스 하나면 됐는데.
 
 120. DAN: Marisol said you have a speech. About not making you a saint.
     댄: 마리솔이 연설이 있다던데요. 성인 만들지 말라는.
 
-121. RUTH: Marisol talks too much, but yes, here's the short version. When I'm gone, don't let anybody stand up and say I was a saint, because I wasn't. I was a lawyer who lost a lot of cases and hated losing them.
+121. RUTH: Marisol talks too much, but yes, here's the short version. When I'm gone, don't let anybody stand up and say I was a saint. I wasn't. I was a lawyer who lost a lot of cases and hated losing them.
     루스: 마리솔은 말이 너무 많아. 그래, 짧은 버전은 이거야. 내가 가고 나서 누가 일어나서 내가 성인이었다고 말하게 두지 마. 난 아니었어. 사건을 많이 지고, 지는 걸 싫어한 변호사였어.
 
 122. RUTH: I was rude to judges, I made Marisol cry about once a year, and I never learned to cook. Say that, and say the true things, because the true things are more useful.
@@ -383,20 +383,20 @@
 123. DAN: More useful to who?
     댄: 누구한테 더 쓸모 있는데요?
 
-124. RUTH: To the next one, because somebody's sitting in a big firm right now, thinking they have to be a saint to do this work. They don't. They just have to show up and be stubborn, so tell them that.
+124. RUTH: To the next one. Somebody's sitting in a big firm right now, thinking they have to be a saint to do this work. They don't. They just have to show up and be stubborn. Tell them that.
     루스: 다음 사람한테. 지금 어느 대형 로펌에 앉아서, 이 일을 하려면 성인이 돼야 한다고 생각하는 누군가가 있을 거야. 아니야. 그냥 나타나서 고집부리면 돼. 그렇게 말해 줘.
 
 125. DAN: Okay, I'll tell them.
     댄: 알았어요, 그렇게 말할게요.
 
-126. RUTH: Here's the key to the gray cabinet, which has Castellan's settlement papers and everything else I never wanted you to see. You're not behind the wall anymore, because you're the director.
+126. RUTH: Here's the key to the gray cabinet. It has Castellan's settlement papers and everything else I never wanted you to see. You're not behind the wall anymore. You're the director.
     루스: 여기 회색 캐비닛 열쇠야. 캐슬런 합의 서류랑 네가 안 봤으면 했던 것들이 다 들어 있어. 이제 벽 뒤에 있지 않아도 돼. 네가 대표니까.
 
 127. DAN: You kept me behind that wall for eight months.
     댄: 여덟 달 동안 그 벽 뒤에 두셨잖아요.
 
-128. RUTH: I did it for your protection, and for Carmen's. Now open it carefully, because Marisol has a system, and it's terrible, but it works.
-    루스: 널 보호하려고, 카먼도 보호하려고 그랬지. 이제 조심해서 열어. 마리솔 나름의 체계가 있어. 끔찍한데 잘 돌아가.
+128. RUTH: I did it to protect you, and Carmen. Now open it carefully. Marisol has a system, and it's terrible, but it works.
+    루스: 널 보호하려고, 카르멘도 보호하려고 그랬지. 이제 조심해서 열어. 마리솔 나름의 체계가 있어. 끔찍한데 잘 돌아가.
 
 129. DAN: Ruth, can I say one thing? It's not a cross, just one thing.
     댄: 루스, 하나만 말해도 돼요? 반대신문 아니고, 딱 하나요.
@@ -404,7 +404,7 @@
 130. RUTH: One thing.
     루스: 하나만.
 
-131. DAN: Last December, I was in a diner in Astoria with a box in my garage and no job, and then you called. I wouldn't be anywhere without that call, because I'd be in some office on Park Avenue telling myself I was fine.
+131. DAN: Last December, I was in a diner in Astoria with a box in my garage and no job, and then you called. I wouldn't be anywhere without that call. I'd be in some office on Park Avenue, telling myself I was fine.
     댄: 작년 12월에 전 차고에 상자 하나 두고 직장도 없이 애스토리아 다이너에 앉아 있었어요. 그때 루스가 전화했죠. 그 전화 없었으면 전 아무 데도 없었을 거예요. 파크 애비뉴 어느 사무실에서 괜찮다고 스스로를 속이고 있었겠죠.
 
 132. RUTH: You'd have figured it out eventually, just slower.
@@ -413,13 +413,13 @@
 133. DAN: Maybe, but I'd rather it was you who called.
     댄: 그럴지도요. 그래도 전화한 사람이 루스라서 좋아요.
 
-134. RUTH: That's two things, so go home. Call Elena from the stairs, because I know you'll cry between two and three.
+134. RUTH: That's two things, so go home and call Elena from the stairs. I know you'll cry between two and three.
     루스: 그건 두 개야. 집에 가. 계단에서 엘레나한테 전화해. 2층이랑 3층 사이에서 울 거 알아.
 
-135. ELENA: Dan, you're breathing funny on the phone, so where are you right now?
+135. ELENA: Dan, you're breathing funny on the phone. Where are you right now?
     엘레나: 댄, 전화로 숨소리가 이상해. 지금 어디야?
 
-136. DAN: I'm in the stairwell between two and three, because Ruth told me all of it.
+136. DAN: I'm in the stairwell between two and three. Ruth told me all of it.
     댄: 2층이랑 3층 사이 계단이야. 루스가 다 말해 줬어.
 
 137. ELENA: How bad is it?
@@ -434,7 +434,7 @@
 140. DAN: You knew?
     댄: 알고 있었어?
 
-141. ELENA: I didn't know, I worried, because doctors worry first and know later. Is she in pain?
+141. ELENA: I didn't know. I worried, since doctors worry first and know later. Is she in pain?
     엘레나: 알았던 건 아니고 걱정했지. 의사는 먼저 걱정하고 나중에 알아. 통증은 있대?
 
 142. DAN: She says the chair hurts more, and she made me sit in it. And she gave me the center, starting September first.
@@ -443,11 +443,11 @@
 143. ELENA: She gave you the center. Of course she did. Did you say yes?
     엘레나: 센터를 줬구나. 당연하지. 좋다고 했어?
 
-144. DAN: She didn't ask, because she said I'd already said yes in June, in a hospital, hypothetically.
+144. DAN: She didn't ask. She said I'd already said yes in June, in a hospital, hypothetically.
     댄: 안 물어봤어. 내가 6월에 병원에서 이미 승낙했대. 가정으로.
 
-145. ELENA: That sounds like a lawyer I'd want on my side. Dan, listen to my doctor voice, because if she's at stage four, palliative care matters now, which means comfort, not cure, so make sure she has it.
-    엘레나: 내 편으로 두고 싶은 변호사네. 댄, 의사로서 하는 말 들어. 4기면 이제 완화 치료가 중요해. 치료가 아니라 편안함이야. 꼭 받게 해.
+145. ELENA: That sounds like a lawyer I'd want on my side. Dan, listen to my doctor voice. If she's at stage four, palliative care matters now. That means comfort, not cure, so make sure she has it.
+    엘레나: 내 편으로 두고 싶은 변호사네. 댄, 의사로서 하는 말 들어. 4기면 이제 완화 치료가 중요해. 낫게 하는 게 아니라 편안하게 하는 거야. 꼭 받게 해.
 
 146. DAN: I'll ask Lorraine about palliative care, since she drives her on Fridays.
     댄: 완화 치료는 로레인한테 물어볼게. 금요일마다 모셔다드리거든.
@@ -458,10 +458,10 @@
 148. DAN: That sounds like a threat.
     댄: 협박처럼 들리는데.
 
-149. ELENA: From your mother, that's an invitation, so come home, Dan.
-    엘레나: 어머님한텐 그게 초대야. 집에 와, 댄.
+149. ELENA: From your mother, that's an invitation. So come home, Dan.
+    엘레나: 어머님한텐 그게 초대야. 그러니까 집에 와, 댄.
 
-150. DAN: I'm coming home in ten minutes, but I'm going to sit here a little longer, because it's a good stairwell, and Ruth was right about it.
+150. DAN: I'll be home in ten minutes, but I'm going to sit here a little longer. It's a good stairwell, and Ruth was right about it.
     댄: 10분 있다 갈게. 여기 좀 더 앉아 있을래. 좋은 계단이야. 루스 말이 맞았어.
 
 ---
