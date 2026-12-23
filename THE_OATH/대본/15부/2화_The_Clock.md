@@ -7,7 +7,7 @@
 > - 배경: 오벌 오피스(2041년 1월 23일 수 새벽 5시 15분) → 각료회의실, 2기 첫 각료회의(오전 10시) → 하원의장 집무실(저녁 6시 30분) → 상황실(밤 11시 10분)
 > - 등장인물: Dan, Aisha, Ben, June, Leila, Owen, VP Isabel Torres, Gen. Anne McAllister, Secretary Miriam Adler, Secretary Robert Liang, Attorney General Patricia Okonjo, Secretary Graham Pell, Marcus Ellery, Speaker Carl Mabry, Elena(전화), Agent Dana Whitfield
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a countdown", "political capital", "the honeymoon", "the second-term curse", "a window", "the midterms", "spend it or lose it", "step down", "on my watch", "a short list"
+> - 이번 화의 핵심 표현: "a countdown", "political capital", "caseload", "the second-term curse", "a window", "the midterms", "spend it or lose it", "executive director", "on our watch", "a quiet yes"
 > - 복선/연결: 1화 수정헌법 22조·마브리 보좌진의 카운트다운 · 14부 10화 아이샤 사임·버니스의 통금 · 2부 애버내시 센터(난방 개그) · 14부 18화 행크 국선변호 기금법(→10화) · 1화 사란의 경고(→3화 쿠데타)
 
 ---
@@ -24,10 +24,10 @@
     아이샤: 유니언 역 커피 카트 거예요. 헨리는 용서해 줄 거예요.
 
 004. DAN: All right, facts first, the way you like them. What are you doing next?
-    댄: 좋아요, 당신이 좋아하는 대로 사실 먼저. 다음에 뭐 해요?
+    댄: 좋아요, 아이샤가 좋아하는 대로 사실 먼저. 다음에 뭐 해요?
 
-005. AISHA: Ben offered me Counselor to the President. A big office, a small staff, and no curfew problems, because I'd answer to nobody.
-    아이샤: 벤이 대통령 고문 자리를 제안했어요. 큰 사무실, 작은 팀, 통금 문제도 없고요. 아무한테도 보고 안 하니까요.
+005. AISHA: Ben offered me Counselor to the President. It came with a big office, a small staff, and hours I could set myself, so there'd be no trouble with Mama's curfew.
+    아이샤: 벤이 대통령 고문 자리를 제안했어요. 큰 사무실, 작은 팀에 근무 시간도 제 마음대로 정할 수 있대요. 엄마 통금에 걸릴 일도 없고요.
 
 006. DAN: And you said no.
     댄: 그리고 거절했군요.
@@ -48,19 +48,19 @@
     아이샤: 사무총장이요. 마리솔이 몇 년째 직함도 없이 운영해 왔는데 도와 달래요. 그리고 커피는 바꾸지 말아 달래요.
 
 012. DAN: So you're going back to where we started, back to the Bronx.
-    댄: 그러니까 우리가 시작한 곳, 브롱크스로 돌아가는구나.
+    댄: 그러니까 우리가 시작한 곳, 브롱크스로 돌아가는군요.
 
 013. AISHA: It's where Ruth started, and we just borrowed it. It's twenty minutes from Mama's stairs, so I'll be home by nine every night, and I'll mean it.
     아이샤: 루스 선생님이 시작한 곳이죠. 우린 빌렸을 뿐이고요. 엄마네 계단에서 20분이라, 매일 밤 아홉 시까지 집에 갈 거예요. 진짜로요.
 
 014. DAN: And is the heat on there these days?
-    댄: 그리고 요즘 거기 난방은 들어와?
+    댄: 요즘 거기 난방은 들어와요?
 
 015. AISHA: The heat has been a fact since 2034, when Eli bought the boiler. Marisol thanks the radiators every morning, out loud and by name.
     아이샤: 2034년에 일라이가 보일러를 사 준 뒤로 난방은 사실이에요. 마리솔이 매일 아침 라디에이터한테 이름 불러 가며 소리 내서 고맙다고 해요.
 
 016. DAN: The radiators have names?
-    댄: 라디에이터에 이름이 있어?
+    댄: 라디에이터에 이름이 있어요?
 
 017. AISHA: They're Ruth, Gladys, and Big Frank. Frank doesn't know, so please don't tell him.
     아이샤: 루스, 글래디스, 그리고 빅 프랭크요. 프랭크 아저씬 모르니까 제발 말하지 마세요.
@@ -80,7 +80,7 @@
 022. DAN: The Mets are going to lose in June. They always do.
     댄: 메츠는 6월에 질 거예요. 늘 그러잖아요.
 
-023. AISHA: That's exactly why I'll call, because somebody has to be sad with you.
+023. AISHA: That's exactly why I'll call. Somebody has to be sad with you.
     아이샤: 그래서 전화하는 거예요. 누군가는 같이 슬퍼해 줘야 하니까요.
 
 024. BEN: It's ten a.m. in the Cabinet Room, and this is the first cabinet meeting of the second term. Everybody, please sit where your name is, not where you sat last time.
@@ -98,20 +98,20 @@
 028. DAN: Thank you all for staying. Some of you said you'd stay a year, but I didn't hear that part.
     댄: 남아 주셔서 다들 고맙습니다. 몇 분은 1년만 있겠다고 하셨는데, 그 부분은 못 들었습니다.
 
-029. LIANG: I said a year, Mr. President, and I'll say it again, because my wife has a calendar too.
-    량: 1년이라고 했습니다, 대통령님. 다시 말씀드리죠. 제 아내한테도 달력이 있거든요.
+029. LIANG: I said a year, Mr. President, and I meant it. My wife has a calendar too.
+    량: 1년이라고 했습니다, 대통령님. 진심이고요. 제 아내한테도 달력이 있거든요.
 
 030. DAN: Everybody seems to have a calendar now. Ben, show them the board.
     댄: 이제 다들 달력이 있나 보네요. 벤, 보드 보여 줘요.
 
-031. BEN: This is the clock, sir. One thousand four hundred and fifty-eight days until noon on January twentieth, 2045. That's the whole second term, if you count today.
-    벤: 이게 시계입니다, 대통령님. 2045년 1월 20일 정오까지 1,458일. 오늘을 포함하면 2기 전체죠.
+031. BEN: This is the clock, sir. There are one thousand four hundred and fifty-eight days until noon on January twentieth, 2045. That's what's left of the second term, counting today.
+    벤: 이게 시계입니다, 대통령님. 2045년 1월 20일 정오까지 1,458일 남았습니다. 오늘을 포함해서 2기에 남은 날이죠.
 
 032. TORRES: It looks very small when you write it on a whiteboard.
     토레스: 화이트보드에 쓰니까 아주 작아 보이네요.
 
-033. BEN: That's actually the wrong number, because the real one is smaller: six hundred forty-nine.
-    벤: 사실 그건 틀린 숫자예요. 진짜 숫자는 더 작거든요. 649입니다.
+033. BEN: That's actually the wrong number, though. The real one is smaller: six hundred forty-nine.
+    벤: 그런데 사실 그건 틀린 숫자예요. 진짜 숫자는 더 작아요. 649입니다.
 
 034. OKONJO: Six hundred and forty-nine days until what?
     오콘조: 뭐까지 649일이요?
@@ -143,8 +143,8 @@
 043. ELLERY: Exactly, sir, and after a win of one point four, the account is thin.
     엘러리: 정확합니다, 대통령님. 그리고 1.4포인트 차 승리 이후로는 계좌가 얇아요.
 
-044. LEILA: Then let's spend all of it this spring on every bill we couldn't get in the first term. Let's climb through that window while it's open.
-    레일라: 그럼 이번 봄에 1기에 못 얻은 법안에 다 쓰죠. 창문이 열려 있을 때 기어 넘어가자고요.
+044. LEILA: Then let's spend all of it this spring on every bill we couldn't pass in the first term. Let's climb through that window while it's still open.
+    레일라: 그럼 이번 봄에 1기 때 통과 못 시킨 법안에 다 쓰죠. 창문이 아직 열려 있을 때 넘어가자고요.
 
 045. ADLER: With respect, Leila, there's a reason they call it the second-term curse. Presidents try to do everything at once, and they end up doing nothing at all.
     애들러: 실례지만, 레일라, '2기의 저주'라고 부르는 데는 이유가 있어요. 대통령들이 한꺼번에 다 하려다가 결국 아무것도 못 하거든요.
@@ -152,8 +152,8 @@
 046. LEILA: Or they do nothing because they're scared of the curse, which is a curse too. It just has better manners.
     레일라: 아니면 저주가 무서워서 아무것도 안 하죠. 그것도 저주예요. 그냥 예의가 더 바를 뿐이고요.
 
-047. MCALLISTER: And sometimes the world decides for you, sir. You make a beautiful list in January, and in July a ship gets taken, which is something we've all seen happen.
-    매캘리스터: 그리고 때로는 세상이 대신 정해 줍니다, 대통령님. 1월에 멋진 목록을 만들면 7월에 배가 납치되죠. 다들 본 일입니다.
+047. MCALLISTER: And sometimes the world decides for you, sir. You make a beautiful list in January, and in July a ship gets taken. We've all seen it happen.
+    매캘리스터: 그리고 때로는 세상이 대신 정해 줍니다, 대통령님. 1월에 멋진 목록을 만들면 7월에 배가 나포되죠. 다들 본 일입니다.
 
 048. DAN: Anne, is that about Valdoria, or are you just being careful?
     댄: 앤, 그거 발도리아 얘기예요, 아니면 그냥 조심하는 거예요?
@@ -188,8 +188,8 @@
 058. AISHA: I'm not in the cabinet, but I've noticed that the heat follows you everywhere, sir.
     아이샤: 전 각료가 아니지만, 난방이 대통령님을 어디든 따라다니는 건 알겠네요.
 
-059. OKONJO: Mine is simple: public defense. Half the counties in this country give a person charged with a crime a lawyer with too many cases, and some have a hundred.
-    오콘조: 제 건 간단합니다. 국선 변호요. 이 나라 카운티 절반이 범죄 혐의를 받은 사람에게 사건이 너무 많은 변호사를 붙여 주는데, 어떤 변호사는 백 건이에요.
+059. OKONJO: Mine is simple: public defense. In half the counties in this country, people charged with crimes get lawyers who have far too many cases, and some of those lawyers have a hundred.
+    오콘조: 제 건 간단합니다. 국선 변호요. 이 나라 카운티 절반에서 범죄 혐의를 받은 사람들이 사건을 너무 많이 맡은 변호사를 배정받아요. 백 건씩 맡은 변호사도 있고요.
 
 060. DAN: Hank's bill.
     댄: 행크 법안.
@@ -204,10 +204,10 @@
     량: 제 건 법안이 아니라 사람이에요. 후임자를 골라서 8월까지 인준받는 걸 보고 싶어요.
 
 064. DAN: Her?
-    댄: 그녀?
+    댄: 여자분이요?
 
-065. LIANG: I have someone in mind who's tougher than I am. She also doesn't take ten minutes, because she takes five.
-    량: 염두에 둔 사람이 있는데 저보다 셉니다. 그리고 10분을 안 써요. 5분 쓰거든요.
+065. LIANG: I have someone in mind who's tougher than I am. Anything that takes me ten minutes, she does in five.
+    량: 염두에 둔 사람이 있는데 저보다 셉니다. 제가 10분 걸리는 일을 그 사람은 5분에 해요.
 
 066. ELLERY: The economy is growing again, sir, although slowly. My one thing is to not break it, which sounds lazy but is actually very hard work.
     엘러리: 경제가 천천히나마 다시 성장하고 있습니다, 대통령님. 제 하나는 그걸 망가뜨리지 않는 건데, 게으르게 들려도 사실 아주 힘든 일이에요.
@@ -218,7 +218,7 @@
 068. JUNE: "On our watch" means while we're the ones in charge. It's a sailor's phrase, and Secretary Adler says it like a sailor.
     준: '우리 임기 중에'는 우리가 책임지고 있는 동안이라는 뜻이에요. 뱃사람 표현인데, 애들러 장관님은 뱃사람처럼 말씀하시네요.
 
-069. ADLER: My father was a sailor for thirty years, and he'd hate this room because it has too many chairs.
+069. ADLER: My father was a sailor for thirty years, and he would have hated this room because it has too many chairs.
     애들러: 우리 아버지가 30년 동안 뱃사람이었어요. 의자가 너무 많아서 이 방을 싫어하셨을 거예요.
 
 070. LEILA: Mine is the hardest one. I want the immigration law to work, not on paper but in the courts, with fourteen hundred judges hired and sitting by the midterms.
@@ -230,8 +230,8 @@
 072. LEILA: I can count, Ben. That's why I said it's the hardest.
     레일라: 저도 셀 줄 알아요, 벤. 그래서 제일 어렵다고 한 거예요.
 
-073. TORRES: And mine is to sit here for six hundred and forty-nine days and not run for anything in this room.
-    토레스: 그리고 제 건 649일 동안 여기 앉아서 이 방에서는 아무것도 출마하지 않는 거예요.
+073. TORRES: And mine is to sit here for six hundred and forty-nine days and not run for anything while I'm in this room.
+    토레스: 그리고 제 건 649일 동안 여기 앉아서, 이 방에 있는 동안은 아무 데도 출마하지 않는 거예요.
 
 074. DAN: That's not a thing, Isabel, that's the absence of a thing.
     댄: 그건 일이 아니잖아요, 이사벨. 일이 없는 거지.
@@ -245,14 +245,14 @@
 077. DAN: Mine is all of yours, because that's the job. And I'll tell you what I won't do with the clock.
     댄: 내 건 여러분 것 전부예요. 그게 이 일이니까요. 그리고 이 시계로 내가 안 할 일을 말할게요.
 
-078. DAN: I won't count it in this room, so there will be no countdowns on phones. If you have one, delete it, and if I see one, I'll make you explain the debt ceiling to my mother.
-    댄: 이 방에서는 세지 않겠습니다. 휴대폰 카운트다운도 금지예요. 있으면 지우세요. 내 눈에 띄면 우리 엄마한테 부채 한도를 설명하게 할 겁니다.
+078. DAN: Nobody counts it in this room, and that means no countdowns on phones. If you have one, delete it, and if I see one, I'll make you explain the debt ceiling to my mother.
+    댄: 이 방에서는 아무도 세지 않습니다. 휴대폰 카운트다운도 금지예요. 있으면 지우세요. 내 눈에 띄면 우리 엄마한테 부채 한도를 설명하게 할 겁니다.
 
 079. ELLERY: That's cruel, sir, even for someone from Astoria.
     엘러리: 애스토리아 출신치고도 잔인하십니다, 대통령님.
 
-080. DAN: She'll ask follow-up questions, too, because she learned it from me.
-    댄: 후속 질문도 할 거예요. 나한테 배웠거든요.
+080. DAN: She'll ask follow-up questions, too. That's where I learned it.
+    댄: 후속 질문도 하실 거예요. 내가 그걸 엄마한테서 배웠거든요.
 
 081. JUNE: Okay, so here's the headline: "Cabinet Gets One Thing Each, and President Bans Countdown Apps."
     준: 자, 헤드라인은 이거예요. "각료들, 하나씩 받다. 그리고 대통령, 카운트다운 앱 금지."
@@ -272,8 +272,8 @@
 086. DAN: Carl, I hear your staff has a clock on their phones that counts my days, hours, and minutes. Ben's seen it.
     댄: 칼, 그쪽 보좌진 휴대폰에 내 남은 일, 시간, 분을 세는 시계가 있다던데요. 벤이 봤대요.
 
-087. MABRY: They did, and I made them delete it on Monday. It wasn't because I like you, but because my mother would have called it rude.
-    마브리: 있었죠. 월요일에 지우게 했습니다. 대통령님이 좋아서가 아니라, 우리 어머니가 무례하다고 했을 거라서요.
+087. MABRY: They did, and I made them delete it on Monday. That wasn't because I like you. It was because my mother would have called it rude.
+    마브리: 있었죠. 월요일에 지우게 했습니다. 대통령님이 좋아서가 아니라, 우리 어머니라면 무례하다고 하셨을 거라서요.
 
 088. DAN: I did the same thing this morning for the same reason, except my mother would have hit me with a spoon.
     댄: 나도 오늘 아침에 같은 이유로 똑같이 했어요. 다만 우리 엄마는 숟가락으로 때렸을 거고요.
@@ -305,8 +305,8 @@
 097. MABRY: Read it to me slowly, please. I'm from Indiana, and we like to think while we listen.
     마브리: 천천히 읽어 주세요. 전 인디애나 사람이라 들으면서 생각하는 걸 좋아하거든요.
 
-098. DAN: First, military housing, because there's mold and broken heat on our bases.
-    댄: 첫째, 군 주거요. 우리 기지에 곰팡이랑 고장 난 난방이 있거든요.
+098. DAN: First, military housing. There's mold and broken heat on our bases.
+    댄: 첫째, 군 주거요. 우리 기지에 곰팡이랑 고장 난 난방이 있어요.
 
 099. MABRY: Yes, I like that one. I have a base in my district, and the families call my office every winter, so that's a yes. What's next on your list?
     마브리: 예, 그건 좋네요. 제 지역구에 기지가 있는데, 가족들이 매년 겨울 제 사무실에 전화해요. 그러니 그건 '예'예요. 목록의 다음은요?
@@ -332,8 +332,8 @@
 106. DAN: He hasn't told me that yet.
     댄: 나한텐 아직 말 안 했는데요.
 
-107. MABRY: He will. He told me first because I'm on the other side, and he said you'd make a speech about it. He doesn't want a speech, he wants votes.
-    마브리: 하겠죠. 반대편이라서 저한테 먼저 말했대요. 대통령님은 그걸로 연설을 할 거라고요. 그는 연설이 아니라 표를 원해요.
+107. MABRY: He will. He told me first because he figured you'd make a speech about it. He doesn't want a speech. He wants votes.
+    마브리: 하겠죠. 대통령님은 그걸로 연설을 하실 것 같아서 저한테 먼저 말했대요. 행크는 연설이 아니라 표를 원해요.
 
 108. DAN: Then he came to the right office.
     댄: 그럼 사무실을 제대로 찾아왔네요.
@@ -359,7 +359,7 @@
 115. MABRY: Two more years, unless the voters give me four. Then you'll be in Queens, and I'll be making this coffee for somebody else.
     마브리: 2년 더죠. 유권자들이 저한테 4년을 주지 않는다면요. 그럼 대통령님은 퀸즈에 계실 거고, 전 다른 누군가한테 이 커피를 끓이고 있겠죠.
 
-116. DAN: Then make it much worse for them, because Eleanor would want that.
+116. DAN: Then make it much worse for them. Eleanor would want that.
     댄: 그럼 그 사람한텐 훨씬 더 맛없게 해요. 엘리너도 그걸 원할 거예요.
 
 117. MABRY: That's the plan, Mr. President, and it's counted.
@@ -368,8 +368,8 @@
 118. ELENA: Danny, it's ten-thirty. Are you coming up to bed?
     엘레나: 대니, 열 시 반이야. 자러 올라와?
 
-119. DAN: In a minute, because Anne has something, and she said it would be tonight.
-    댄: 조금 이따. 앤이 뭘 가져왔는데, 오늘 밤이라고 했거든.
+119. DAN: In a minute. Anne has something, and she said it would be tonight.
+    댄: 조금 이따. 앤이 뭘 가져온대. 오늘 밤이라고 했거든.
 
 120. ELENA: "In a minute." You banned clocks today, and now you're using minutes again.
     엘레나: '조금 이따.' 오늘 시계를 금지해 놓고 또 분을 쓰네.
@@ -389,8 +389,8 @@
 125. MCALLISTER: We have moderate confidence, sir, but not high. Three armored units outside Darovo moved last night, without any orders from the Defense Ministry that we can see.
     매캘리스터: 중간 확신 수준입니다. 높진 않고요. 다로보 외곽의 기갑 부대 셋이 어젯밤 이동했는데, 우리가 볼 수 있는 한 국방부 명령은 없었습니다.
 
-126. ADLER: And Draven canceled his television address today, although he never cancels, because he loves the camera.
-    애들러: 그리고 드라벤이 오늘 TV 연설을 취소했어요. 카메라를 좋아해서 절대 취소 안 하는 사람인데요.
+126. ADLER: And Draven canceled his television address today. He never cancels anything, because he loves the camera too much.
+    애들러: 그리고 드라벤이 오늘 TV 연설을 취소했어요. 카메라를 너무 좋아해서 절대 취소 안 하는 사람인데요.
 
 127. DAN: And who commands those units out there, Anne?
     댄: 그럼 거기 그 부대들은 누가 지휘해요, 앤?
@@ -407,11 +407,11 @@
 131. DAN: Is it a coup?
     댄: 쿠데타예요?
 
-132. PELL: Not yet, sir, because right now it's just men in trucks. A coup is when they take the television station, the airport, and the president, usually in that order.
+132. PELL: Not yet, sir. Right now, it's just men in trucks. A coup is when they take the television station, the airport, and the president, usually in that order.
     펠: 아직은 아닙니다. 지금은 트럭에 탄 남자들일 뿐이에요. 쿠데타는 방송국, 공항, 대통령을 장악할 때죠. 보통 그 순서로요.
 
-133. JUNE: For the people at home, a coup is when soldiers take power by force instead of by election. It's a French word that means a hit.
-    준: 집에 계신 분들을 위해 말하면, 쿠데타는 군인들이 선거 대신 힘으로 권력을 잡는 거예요. '타격'이라는 뜻의 프랑스어예요.
+133. JUNE: For the people at home, a coup is when soldiers take power by force instead of by election. The word comes from French, and it means a blow.
+    준: 집에 계신 분들을 위해 말하면, 쿠데타는 군인들이 선거 대신 힘으로 권력을 잡는 거예요. 프랑스어에서 온 말인데, '타격'이라는 뜻이에요.
 
 134. DAN: What do we have in Darovo right now?
     댄: 지금 다로보에 우리 쪽은 뭐가 있어요?
@@ -428,7 +428,7 @@
 138. DAN: Who guards it?
     댄: 누가 지켜요?
 
-139. MCALLISTER: Valdorian soldiers guard it, which is the problem tonight, because we don't know whose soldiers they are anymore.
+139. MCALLISTER: Valdorian soldiers guard it, and that's the problem tonight. We don't know whose soldiers they are anymore.
     매캘리스터: 발도리아 군인들이 지킵니다. 그게 오늘 밤의 문제예요. 그 군인들이 이제 누구 편인지 모르거든요.
 
 140. DAN: Anne, what do you need from me tonight?
@@ -461,8 +461,8 @@
 149. WHITFIELD: I'll tell her the first one, sir. She'll know the rest from your face.
     휘트필드: 첫 번째만 전하겠습니다. 나머진 대통령님 얼굴 보시면 아실 겁니다.
 
-150. DAN: Let me say it plain. This morning I banned the clock, and tonight three trucks in Darovo started one. We have six hundred and forty-nine days, and the world doesn't care about my list.
-    댄: 쉽게 말할게. 오늘 아침엔 내가 시계를 금지했는데, 오늘 밤엔 다로보의 트럭 세 대가 시계를 시작했어. 649일이 남았고, 세상은 내 목록엔 관심이 없어.
+150. DAN: Let me say it plain. This morning I banned the clock, and tonight three armored units outside Darovo started one. We have six hundred and forty-nine days, and the world doesn't care about my list.
+    댄: 쉽게 말할게요. 오늘 아침엔 제가 시계를 금지했는데, 오늘 밤엔 다로보 외곽의 기갑 부대 셋이 시계를 돌리기 시작했어요. 649일이 남았는데, 세상은 제 목록엔 관심이 없어요.
 
 ---
 
