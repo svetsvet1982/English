@@ -17,64 +17,64 @@
 001. WHITFIELD: It's January seventh at ten a.m. in Harlem, sir, and there are sixty-four stairs, so I'll go first.
     휘트필드: 1월 7일 오전 10시, 할렘입니다, 대통령님. 계단이 예순네 개예요. 제가 먼저 가겠습니다.
 
-002. DAN: You go first, Dana, because I'm carrying two spanakopitas. If I fall, save the spanakopitas.
+002. DAN: You go first, Dana. I'm carrying two spanakopitas, and if I fall, save the spanakopitas.
     댄: 먼저 가요, 데이나. 난 스파나코피타 두 개를 들고 있어요. 내가 넘어지면 스파나코피타부터 구해요.
 
 003. WHITFIELD: That's not the protocol, sir, and you know it.
     휘트필드: 그건 규정에 없습니다, 대통령님. 아시잖아요.
 
 004. DAN: It's my mother's protocol, and it's stronger than yours.
-    댄: 우리 어머니 규정이에요. 당신 규정보다 세요.
+    댄: 우리 어머니 규정이에요. 요원 규정보다 세요.
 
-005. WHITFIELD: I've met your mother, sir, so I agree. This is step twenty, halfway to the second floor.
+005. WHITFIELD: I've met your mother, sir, and I agree. This is step twenty, halfway to the second floor.
     휘트필드: 어머님을 뵌 적 있습니다, 대통령님. 동의합니다. 지금 스무 번째 계단이에요. 2층까지 절반 왔습니다.
 
 006. DAN: Aisha climbed these every day for twenty years with groceries and schoolbooks, and once, she said, with her brother on her back.
     댄: 아이샤는 20년 동안 매일 이 계단을 올랐대요. 장바구니랑 교과서를 들고요. 한번은 남동생을 업고 올랐다고 했어요.
 
-007. PETTIGREW: Stop at the third floor, because you're early, Mr. President. Bernice said eleven.
-    페티그루: 3층에서 멈추세요. 일찍 오셨네요, 대통령님. 버니스는 11시라고 했는데요.
+007. PETTIGREW: Stop at the third floor, Mr. President. You're early, and Bernice said eleven.
+    페티그루: 3층에서 멈추세요, 대통령님. 일찍 오셨네요. 버니스는 11시라고 했는데요.
 
 008. DAN: Good morning, Mrs. Pettigrew. In my family, eight means seven-fifty.
     댄: 안녕하세요, 페티그루 부인. 우리 집에선 8시라고 하면 7시 50분이에요.
 
-009. PETTIGREW: Your mother is wrong, because in this building eleven means eleven. What's in the bag?
+009. PETTIGREW: Your mother is wrong. In this building, eleven means eleven. What's in the bag?
     페티그루: 어머님이 틀렸네요. 이 건물에선 11시는 11시예요. 가방엔 뭐가 들었어요?
 
 010. DAN: It's two spanakopitas from my mother, one for Mrs. Bellamy and one for you.
     댄: 어머니가 보낸 스파나코피타 두 개예요. 하나는 벨러미 부인 거, 하나는 부인 거예요.
 
-011. PETTIGREW: For me? Why would your mother make one for me, when we've never met?
-    페티그루: 저요? 만난 적도 없는데 어머님이 왜 제 걸 만드셨어요?
+011. PETTIGREW: Why would your mother make one for me? We've never even met.
+    페티그루: 어머님이 왜 제 걸 만드셨어요? 만난 적도 없는데요.
 
-012. DAN: She says every mother knows the neighbor, because the neighbor is the one who calls.
+012. DAN: She says every mother knows the neighbor. The neighbor is the one who calls.
     댄: 엄마들은 다 이웃을 안대요. 전화하는 게 이웃이라고요.
 
-013. PETTIGREW: Your mother is right, so give it here, and I'll decide after lunch.
+013. PETTIGREW: Your mother is right. Give it here, and I'll decide after lunch.
     페티그루: 어머님 말씀이 맞네요. 이리 주세요. 점심 먹고 결정할게요.
 
 014. WHITFIELD: Mrs. Pettigrew, may I check the spanakopita?
     휘트필드: 페티그루 부인, 스파나코피타 좀 확인해도 될까요?
 
-015. PETTIGREW: Honey, you've been standing in this hallway on and off for three years, so you know it's safe. Go on up to the fourth floor, because she's been up since three.
+015. PETTIGREW: Honey, you've been standing in this hallway on and off for three years, so you know it's safe. Go on up to the fourth floor. She's been up since three.
     페티그루: 아가씨, 3년 동안 이 복도에 들락날락 서 있었잖아요. 안전한 거 알잖아요. 4층으로 올라가요. 새벽 3시부터 깨어 있었어요.
 
-016. BERNICE: It's ten-twenty, Mr. President, so you're early, which Doris already told you, because I heard her through the floor. Sit by the window, but not in his chair.
+016. BERNICE: It's ten-twenty, Mr. President, and you're early. Doris already told you; I heard her through the floor. Sit by the window, but not in his chair.
     버니스: 10시 20분이네요, 대통령님. 일찍 오셨어요. 도리스가 벌써 말했죠. 바닥 너머로 들렸어요. 창가에 앉으세요. 그 사람 의자 말고요.
 
-017. DAN: Thank you for having me, Mrs. Bellamy. How's the wrist?
-    댄: 불러 주셔서 감사합니다, 벨러미 부인. 손목은 어떠세요?
+017. DAN: Thank you for having me, Mrs. Bellamy. How's your wrist doing?
+    댄: 불러 주셔서 감사합니다, 벨러미 부인. 손목은 좀 어떠세요?
 
 018. BERNICE: The brace came off on Tuesday, and I made cornbread with two hands, so it's better. Aisha is out at the market getting four bags, and she'll be back at eleven.
     버니스: 화요일에 보호대 풀었어요. 두 손으로 콘브레드 만들었어요. 나아졌어요. 아이샤는 시장에 갔어요. 장바구니 네 개요. 11시에 올 거예요.
 
-019. DAN: I know, because I came at ten-twenty on purpose. I wanted to talk to you first.
-    댄: 알아요. 일부러 10시 20분에 왔어요. 부인과 먼저 얘기하고 싶어서요.
+019. DAN: I know, and I came at ten-twenty on purpose to talk to you first.
+    댄: 알아요. 부인과 먼저 얘기하려고 일부러 10시 20분에 왔어요.
 
 020. BERNICE: You want to talk to me first, before her?
     버니스: 저랑 먼저요? 그 애보다?
 
-021. DAN: My mother says that's how it works in families, because you ask the mother first. My father asked her father before he asked her.
+021. DAN: My mother says that's how it works in families: you ask the mother first. My father asked her father before he asked her.
     댄: 어머니가 가족은 원래 그렇다고 하셨어요. 엄마한테 먼저 묻는 거라고요. 우리 아버지도 어머니한테 묻기 전에 외할아버지한테 먼저 물었대요.
 
 022. BERNICE: And what did her father say?
@@ -83,13 +83,13 @@
 023. DAN: He said, "Ask Rose, because she decides."
     댄: "로즈한테 물어. 그 애가 정해"라고 하셨대요.
 
-024. BERNICE: He was a smart man, so ask me, then. Say it plain, because I hear you do that.
+024. BERNICE: He was a smart man. So ask me, then, and say it plain. I hear you do that.
     버니스: 현명한 분이네요. 그럼 저한테 물어요. 쉽게 말해요. 그렇게 하신다고 들었어요.
 
 025. DAN: Mrs. Bellamy, I'm running for reelection, and I need a campaign manager. I've read twelve names, and none of them is Aisha. I'd like to ask Aisha, but only if you say I can.
     댄: 벨러미 부인, 저는 재선에 출마합니다. 선대본부장이 필요해요. 열두 명 이름을 읽었는데 그중에 아이샤는 없어요. 아이샤한테 부탁하고 싶어요. 하지만 부인이 허락하실 때만요.
 
-026. BERNICE: Why only if I say so, when she's a grown woman?
+026. BERNICE: Why only if I say so? She's a grown woman.
     버니스: 다 큰 여자인데 왜 제가 허락해야 하죠?
 
 027. DAN: Because the last time I took her from this kitchen, she stopped coming home, and you fell twice without her knowing. I don't want to do that again.
@@ -98,37 +98,37 @@
 028. BERNICE: That wasn't you, it was her, and me, because we hid things from each other. That's how Bellamy women love, badly.
     버니스: 그건 대통령님 탓이 아니에요. 그 애랑 저 탓이죠. 서로한테 숨겼어요. 벨러미 여자들은 그렇게 서툴게 사랑해요.
 
-029. DAN: Then tell me your conditions, because Aisha has conditions, and I assume she got them from you.
-    댄: 그럼 조건을 말씀해 주세요. 아이샤도 조건이 있었는데, 부인한테 배운 거겠죠.
+029. DAN: Then tell me your conditions. Aisha always has conditions, and I assume she got that from you.
+    댄: 그럼 조건을 말씀해 주세요. 아이샤는 늘 조건이 있는데, 부인한테 배운 거겠죠.
 
-030. BERNICE: She did. Condition one is that she comes home every night by nine, not just Sundays, and I'll be at the window.
-    버니스: 맞아요. 첫째, 매일 밤 9시까지 집에 와요. 일요일만이 아니라 매일 밤요. 제가 창가에 있을 거예요.
+030. BERNICE: She did, from me. Condition one is that she comes home every night by nine, not just Sundays, and I'll be at the window.
+    버니스: 맞아요, 저한테 배웠죠. 첫째, 매일 밤 9시까지 집에 와요. 일요일만이 아니라 매일 밤요. 제가 창가에 있을 거예요.
 
-031. DAN: Every night by nine is fine, because the office will be in Long Island City.
+031. DAN: Every night by nine is fine. The office will be in Long Island City.
     댄: 매일 밤 9시, 좋아요. 사무실은 롱아일랜드시티에 둘 거예요.
 
-032. BERNICE: Condition two is that after nine nobody calls her, not you, not Ben, and not the man from Ohio, because after nine she's mine.
+032. BERNICE: Condition two is that after nine nobody calls her, not you, not Ben, and not the man from Ohio. After nine, she's mine.
     버니스: 둘째, 9시 이후엔 아무도 전화 안 해요. 대통령님도, 벤도, 오하이오 남자도요. 9시 이후엔 제 거예요.
 
 033. DAN: A curfew for the campaign manager is something I accept.
     댄: 선대본부장 통금이라니, 받아들일게요.
 
-034. BERNICE: Condition three is that if I fall again, she doesn't hide it from you, and I don't hide it from her, so write that down.
+034. BERNICE: Condition three is that if I fall again, she doesn't hide it from you, and I don't hide it from her. You can write that down.
     버니스: 셋째, 제가 또 넘어지면 그 애는 대통령님한테 숨기지 않고, 저도 그 애한테 숨기지 않아요. 적어 두세요.
 
 035. DAN: I don't have a pen. Wait, I do, and it's from 2026.
     댄: 펜이 없는데요. 아, 있네요. 2026년 거예요.
 
-036. BERNICE: I know that pen, because Aisha talks about it. Write it on the back of the cornbread recipe, where this family writes the important things.
+036. BERNICE: I know that pen. Aisha talks about it. Write it on the back of the cornbread recipe, where this family writes the important things.
     버니스: 그 펜 알아요. 아이샤가 얘기하거든요. 콘브레드 레시피 뒷면에 쓰세요. 우리 집은 중요한 건 거기다 적어요.
 
 037. DAN: It's done, three conditions on the back of the cornbread recipe, signed D.R.
     댄: 다 됐어요. 콘브레드 레시피 뒷면에 조건 세 개. 서명했어요. D.R.
 
-038. BERNICE: Now I'll tell you the real reason I'm saying yes, so sit back, because you'll want to.
+038. BERNICE: Now I'll tell you the real reason I'm saying yes. Sit back; you'll want to.
     버니스: 이제 제가 허락하는 진짜 이유를 말할게요. 편히 앉으세요. 그러고 싶으실 거예요.
 
-039. DAN: Please go ahead, Mrs. Bellamy, because I'm listening.
+039. DAN: Please go ahead, Mrs. Bellamy. I'm listening.
     댄: 말씀하세요, 벨러미 부인. 듣고 있어요.
 
 040. BERNICE: For three months she's carried my four bags of groceries every day, counting the stairs out loud like her father. And every morning at seven-thirty, she stands at that window and moves her lips, thinking I think she's praying.
@@ -137,7 +137,7 @@
 041. DAN: She's sending an email in her head that says, "Today we say this."
     댄: 머릿속으로 이메일을 보내는 거예요. "오늘은 이렇게 말한다."
 
-042. BERNICE: I know what she's doing, because I raised her. A woman who sends emails in her head at a window isn't home, she's waiting, and I didn't raise a waiter.
+042. BERNICE: I know what she's doing, since I raised her. A woman who sends emails in her head at a window isn't home, she's waiting, and I didn't raise a waiter.
     버니스: 그 애가 뭘 하는지 알아요. 제가 키웠으니까요. 창가에서 머릿속으로 이메일을 보내는 여자는 집에 있는 게 아니라 기다리는 거예요. 전 기다리는 사람을 키우지 않았어요.
 
 043. DAN: She came home because you needed her, Mrs. Bellamy.
@@ -152,8 +152,8 @@
 046. BERNICE: Doris, were you on the stairs this whole time?
     버니스: 도리스, 내내 계단에 있었어요?
 
-047. PETTIGREW: I'm eating it on the stairs, and it's very good, so I've decided.
-    페티그루: 계단에서 먹고 있어요. 아주 맛있어요. 결정했어요.
+047. PETTIGREW: I'm eating it on the stairs, and it's so good that I've decided.
+    페티그루: 계단에서 먹고 있어요. 너무 맛있어서 결정했어요.
 
 048. AISHA: Mama, why is Agent Whitfield on the fourth floor, and why is Mrs. Pettigrew eating something Greek on the stairs? Sir?
     아이샤: 엄마, 휘트필드 요원이 왜 4층에 있어? 페티그루 부인은 왜 계단에서 그리스 음식을 먹고 있고? 대통령님?
@@ -164,7 +164,7 @@
 050. AISHA: I'm putting down four bags. Sir, you're in our kitchen on a Saturday without calling. Mama, what did you do?
     아이샤: 장바구니 네 개 내려놓을게요. 대통령님, 전화도 없이 토요일에 우리 부엌에 계시네요. 엄마, 무슨 짓을 한 거야?
 
-051. BERNICE: I said yes, so now he asks you. Sit down, but not in your father's chair.
+051. BERNICE: I said yes, and now he asks you. Sit down, but not in your father's chair.
     버니스: 허락했어. 이제 그분이 너한테 물을 거야. 앉아. 아버지 의자 말고.
 
 052. AISHA: You asked my mother first.
@@ -194,11 +194,11 @@
 060. AISHA: You knew?
     아이샤: 알았어?
 
-061. BERNICE: I'm your mother, so I knew in November. I waited for him to come up the stairs, and he took his time, because men always do.
-    버니스: 난 네 엄마야. 11월에 알았어. 저분이 계단 올라오길 기다렸지. 오래 걸리더라. 남자들은 늘 그래.
+061. BERNICE: I'm your mother, and I knew in November. Then I waited for him to come up the stairs, and he took his time, like men always do.
+    버니스: 난 네 엄마야. 11월에 알았어. 그러고 저분이 계단 올라오길 기다렸지. 오래 걸리더라. 남자들은 늘 그래.
 
-062. AISHA: Sir, before I answer, it's a different hat. Campaign manager isn't chief of staff, because I don't run the building, I run the race. You're not my boss. You're my candidate. That's different.
-    아이샤: 대통령님, 대답하기 전에요. 이번엔 다른 모자예요. 선대본부장은 비서실장이 아니에요. 전 건물을 운영하는 게 아니라 선거를 운영해요. 대통령님은 제 상사가 아니에요. 제 후보예요. 그건 달라요.
+062. AISHA: Sir, before I answer, it's a different hat. Campaign manager isn't chief of staff. I don't run the building; I run the race. You're not my boss; you're my candidate, and that's different.
+    아이샤: 대통령님, 대답하기 전에요. 이번엔 다른 모자예요. 선대본부장은 비서실장이 아니에요. 전 건물을 운영하는 게 아니라 선거를 운영해요. 대통령님은 제 상사가 아니라 제 후보예요. 그건 달라요.
 
 063. DAN: Meaning what, exactly?
     댄: 정확히 무슨 뜻이에요?
@@ -209,8 +209,8 @@
 065. DAN: I did that in 2028, when you made me go to a laundromat at midnight.
     댄: 2028년에 그랬죠. 자정에 빨래방에 가라고 했잖아요.
 
-066. AISHA: And we won. Okay, yes, sir, I'll do it.
-    아이샤: 그리고 이겼죠. 좋아요. 네, 대통령님. 할게요.
+066. AISHA: And we won that year. Okay, yes, sir, I'll do it.
+    아이샤: 그리고 그해에 이겼죠. 좋아요. 네, 대통령님. 할게요.
 
 067. BERNICE: Read her the conditions on the back of the recipe.
     버니스: 레시피 뒷면 조건들 읽어 주세요.
@@ -221,14 +221,14 @@
 069. AISHA: You wrote my mother's conditions on her cornbread recipe with your pen.
     아이샤: 우리 엄마 조건을 엄마 콘브레드 레시피에 대통령님 펜으로 쓰셨네요.
 
-070. DAN: She told me to, because that's where this family writes the important things.
+070. DAN: She told me to. That's where this family writes the important things.
     댄: 어머님이 그러라고 하셨어요. 이 집은 중요한 걸 거기다 쓴다고요.
 
-071. AISHA: She wrote my father's funeral music on the back of that recipe in 2004. I'm going to cry in front of the President in my mother's kitchen, so facts first.
-    아이샤: 엄마가 2004년에 그 레시피 뒷면에 아빠 장례식 음악을 적었어요. 우리 엄마 부엌에서 대통령님 앞에서 울 것 같아요. 사실 먼저.
+071. AISHA: She wrote my father's funeral music on the back of that recipe in 2004. I'm going to cry in front of the President in my mother's kitchen. So, facts first, please.
+    아이샤: 엄마가 2004년에 그 레시피 뒷면에 아빠 장례식 음악을 적었어요. 우리 엄마 부엌에서 대통령님 앞에서 울 것 같아요. 그러니까, 사실 먼저.
 
-072. BERNICE: Feelings after, baby, so go ahead, because it's after.
-    버니스: 감정은 나중에, 아가. 울어. 이제 나중이야.
+072. BERNICE: Feelings after, baby, and it's after now. Go ahead and cry.
+    버니스: 감정은 나중에, 아가. 이제 나중이야. 울어.
 
 073. DEV: It's Monday, January sixteenth, seven a.m. in Long Island City, in an old printing factory on Vernon Boulevard where the heat doesn't work.
     데브: 1월 16일 월요일 아침 7시, 롱아일랜드시티예요. 버넌 대로의 낡은 인쇄 공장인데 난방이 안 돼요.
@@ -239,14 +239,14 @@
 075. MARTY: The heat is a concept. Ruth said that in the Bronx in 2027, and somebody has to keep saying it, or it stops being true.
     마티: 난방은 개념이야. 2027년에 브롱크스에서 루스가 한 말이지. 누군가 계속 말해 줘야 해. 안 그러면 사실이 아니게 돼.
 
-076. AISHA: Marty, you're here, after you told me it would be booth three.
-    아이샤: 마티, 왔네요. 3번 부스에 있겠다고 하더니.
+076. AISHA: Marty, you're here! You told me you'd be in booth three.
+    아이샤: 마티, 왔네요! 3번 부스에 있겠다고 하더니.
 
-077. MARTY: Booth three is twenty minutes away, and I came for the first meeting. I'm unpaid, with no badge and no form, and I checked with Simon and Nina, so I'm allowed to sit on a box.
+077. MARTY: Booth three is twenty minutes away, and I came for the first meeting. I'm unpaid, with no badge and no form, and I checked with Simon and Nina. I'm allowed to sit on a box.
     마티: 3번 부스는 20분 거리야. 첫 회의라서 왔어. 무급에 출입증도, 서류도 없어. 사이먼이랑 니나한테 확인했어. 상자에 앉는 건 허락받았어.
 
-078. FRANK: And I'm allowed to stand. I'm Frank DeLuca, seventy-three, and I flew up from Florida, although I hate the cold and I hate airplanes, because Aisha called.
-    프랭크: 난 서 있는 건 허락받았지. 프랭크 들루카, 일흔셋. 플로리다에서 날아왔어. 추운 것도 싫고 비행기도 싫은데, 아이샤가 전화했거든.
+078. FRANK: And I'm allowed to stand. I'm Frank DeLuca, seventy-three, and I flew up from Florida because Aisha called, even though I hate the cold and I hate airplanes.
+    프랭크: 난 서 있는 건 허락받았지. 프랭크 들루카, 일흔셋. 아이샤가 전화해서 플로리다에서 날아왔어. 추운 것도 싫고 비행기도 싫은데.
 
 079. AISHA: Frank, you came.
     아이샤: 프랭크, 와 줬네요.
@@ -260,14 +260,14 @@
 082. FRANK: That way nothing surprises us in October. I've been lied to by better, but I'd like not to be lied to by us.
     프랭크: 그래야 10월에 놀랄 일이 없지. 나한테 거짓말한 놈들은 더 고수였어. 그래도 우리 편한테는 거짓말 안 듣고 싶어.
 
-083. AISHA: Okay, everyone sit on whatever you can find, because Marty has the best box.
-    아이샤: 좋아요, 다들 찾을 수 있는 거 아무 데나 앉으세요. 제일 좋은 상자는 마티 거예요.
+083. AISHA: Okay, everyone sit on whatever you can find. Marty already has the best box.
+    아이샤: 좋아요, 다들 찾을 수 있는 거 아무 데나 앉으세요. 제일 좋은 상자는 벌써 마티 거예요.
 
 084. MARTY: I'm eighty-three now, so I get the best box.
     마티: 이제 여든셋이야. 제일 좋은 상자는 내 거지.
 
-085. AISHA: Facts first, so go ahead, Dev.
-    아이샤: 사실 먼저. 데브, 해요.
+085. AISHA: Facts first. Dev, give us the numbers.
+    아이샤: 사실 먼저. 데브, 숫자 줘요.
 
 086. DEV: It's Brandt forty-seven and us forty-five, with seven battleground states: Pennsylvania, Michigan, Wisconsin, Arizona, Georgia, North Carolina, and Nevada. We need four, or maybe three if one of them is Pennsylvania.
     데브: 브랜트 47, 우리 45예요. 경합 주는 일곱 개. 펜실베이니아, 미시간, 위스콘신, 애리조나, 조지아, 노스캐롤라이나, 네바다. 네 개가 필요해요. 그중 하나가 펜실베이니아면 세 개일 수도 있고요.
@@ -278,7 +278,7 @@
 088. DEV: Ohio is Brandt's, so forget Ohio.
     데브: 오하이오는 브랜트 거예요. 잊어요.
 
-089. AISHA: We're not forgetting Ohio, because not winning Ohio is different from forgetting it. Tess Quinlan is running again in Ohio's Ninth. Tess, are you on the line?
+089. AISHA: We're not forgetting Ohio. Not winning Ohio is different from forgetting it. Tess Quinlan is running again in Ohio's Ninth. Tess, are you on the line?
     아이샤: 오하이오를 잊진 않아요. 못 이기는 거랑 잊는 건 달라요. 테스 퀸런이 오하이오 9선거구에 또 나와요. 테스, 연결돼 있어요?
 
 090. QUINLAN: I'm here in my classroom, and it's seven-fifteen. First period is at seven-forty, but the kids are already here, and they want to say hello.
@@ -290,7 +290,7 @@
 092. QUINLAN: The kids say thank you, and one of them asked, "Is that the lady who runs everything?" I said yes.
     퀸런: 애들이 고맙대요. 한 명이 "저분이 다 운영하는 분이에요?" 하고 물어서 그렇다고 했어요.
 
-093. AISHA: Tell her I only run one thing now. Second fact: Brandt runs on a promise and we run on a record, so here's the plan. We don't run away from the record. We run toward it.
+093. AISHA: Tell her I only run one thing now. Second fact: Brandt runs on a promise and we run on a record. Here's the plan: we don't run away from the record. We run toward it.
     아이샤: 이제 하나만 운영한다고 전해 줘요. 두 번째 사실. 브랜트는 약속을 걸고 뛰고 우린 기록을 걸고 뛰어요. 그래서 계획은 이거예요. 기록에서 도망치지 않아요. 기록을 향해 뛰어요.
 
 094. MARTY: Toward it, even the shutdown?
@@ -305,25 +305,25 @@
 097. AISHA: Then the President says, "He was my friend, and I didn't ask the next question, but I do now." And Marty sits on his box in public, paying for his own sandwiches.
     아이샤: 그럼 대통령님이 "그는 제 친구였고, 저는 다음 질문을 하지 않았습니다. 이제는 합니다"라고 하시면 돼요. 그리고 마티는 공개적으로 자기 상자에 앉아서 자기 샌드위치값을 내고요.
 
-098. MARTY: I'm the record now, which is fine, because I've been called worse.
+098. MARTY: I'm the record now. That's fine; I've been called worse.
     마티: 이제 내가 기록이네. 괜찮아. 더 심한 말도 들어 봤어.
 
-099. AISHA: Third fact: Brandt says "amnesty" every day, so every day somebody who paid the fine says "earned," not the President but them. Chuy and Marisela, come in.
+099. AISHA: Third fact: Brandt says "amnesty" every day. So every day, somebody who paid the fine says "earned," not the President but them. Chuy and Marisela, come in.
     아이샤: 세 번째 사실. 브랜트는 매일 "사면"이라고 해요. 그러니 매일 벌금 낸 사람이 "획득"이라고 말해야 해요. 대통령님이 아니라 그 사람들이요. 추이, 마리셀라, 들어와요.
 
-100. CHUY: Good morning. I took the bus from Yuma for three days, because Mrs. Torres gave me two weeks off. She has never given anyone two weeks off.
+100. CHUY: Good morning. I took the bus from Yuma for three days. Mrs. Torres gave me two weeks off. She has never given anyone two weeks off.
     추이: 안녕하세요. 유마에서 버스로 사흘 걸려 왔어요. 토레스 여사님이 2주 휴가를 주셨어요. 누구한테도 2주 휴가를 준 적 없는 분인데요.
 
 101. MARISELA: He wanted to fly, but I said, "Papá, the bus is how we did everything." He agreed, and then he complained for three days.
     마리셀라: 아빠는 비행기 타고 싶어 했는데 제가 "아빠, 우린 뭐든 버스로 했잖아"라고 했어요. 동의하더니 사흘 내내 불평했어요.
 
-102. FRANK: Mr. Valdez, my job now is asking, so did you pay the fine?
+102. FRANK: Mr. Valdez, asking questions is my job now. Did you pay the fine?
     프랭크: 발데스 씨, 이제 묻는 게 내 일이에요. 벌금 냈어요?
 
-103. CHUY: I paid two thousand dollars on January third, the first day, and I was number eleven in Arizona. Here's the receipt.
+103. CHUY: I paid two thousand dollars on January third, the first day, and I was number eleven in Arizona. Here's the receipt for it.
     추이: 1월 3일 첫날 2천 달러 냈어요. 애리조나에서 열한 번째였어요. 영수증 여기 있어요.
 
-104. MARTY: He has the receipt, kid, so this man is my kind of person.
+104. MARTY: He has the receipt, kid. This man is my kind of person.
     마티: 영수증이 있대, 꼬마. 이 사람 딱 내 스타일이야.
 
 105. AISHA: Chuy and Marisela, you're unpaid volunteers like Marty. You'll talk to people in Arizona, Nevada, and Pennsylvania and tell them what you paid and how long you'll wait.
@@ -341,40 +341,40 @@
 109. CHUY: It's the Missouri, sir. Were you born here?
     추이: 미주리강이에요, 선생님. 여기서 태어나셨어요?
 
-110. FRANK: I was born in the Bronx in 1965, so don't tell anybody I didn't know.
-    프랭크: 1965년 브롱크스에서. 내가 몰랐다고 아무한테도 말하지 마.
+110. FRANK: I was born in the Bronx in 1966, so don't tell anybody I didn't know.
+    프랭크: 1966년 브롱크스에서. 내가 몰랐다고 아무한테도 말하지 마.
 
-111. AISHA: Fourth fact is the candidate. Sir, you're on the speaker, so are you listening?
+111. AISHA: Fourth fact is the candidate. Sir, you're on speaker. Are you listening?
     아이샤: 네 번째 사실은 후보예요. 대통령님, 스피커폰으로 연결돼 있죠. 듣고 계세요?
 
 112. DAN: I'm listening from the Oval, Aisha. Ben is next to me, but he's not saying anything because of the Hatch Act.
     댄: 오벌에서 듣고 있어요, 아이샤. 벤이 옆에 있는데 해치법 때문에 아무 말도 안 해요.
 
-113. BEN: Officially I'm not here, Aisha, because I'm drinking coffee on my lunch break at seven-twenty a.m.
+113. BEN: Officially I'm not here, Aisha. I'm drinking coffee on my lunch break at seven-twenty a.m.
     벤: 공식적으로 전 여기 없어요, 아이샤. 아침 7시 20분 점심시간에 커피 마시는 중이에요.
 
-114. AISHA: Good, so hang up now, Ben, because you know the rules better than anybody.
+114. AISHA: Good, now hang up, Ben. You know the rules better than anybody.
     아이샤: 좋아요. 벤, 지금 끊어요. 규칙은 누구보다 잘 알잖아요.
 
 115. BEN: I'm hanging up, and good luck, which isn't campaign work, it's a feeling.
     벤: 끊을게요. 행운을 빌어요. 이건 선거 일이 아니라 감정이에요.
 
-116. AISHA: Sir, here's the fourth fact. Marty told me you hold your own coat now, so here's what you do: you go to the seven states, and you go to Ohio twice for Tess.
+116. AISHA: Sir, here's the fourth fact. Marty told me you hold your own coat now. Here's what you do: you go to the seven states, and you go to Ohio twice for Tess.
     아이샤: 대통령님, 네 번째 사실이요. 이제 대통령님 외투는 직접 드신다고 마티가 그러더라고요. 그러니 이렇게 하세요. 일곱 개 주에 가시고, 테스를 위해 오하이오에 두 번 가세요.
 
-117. DAN: Seven states and Ohio twice, so when do I start?
+117. DAN: Seven states, and Ohio twice. When do I start?
     댄: 일곱 개 주에 오하이오 두 번이라. 언제 시작해요?
 
-118. AISHA: In February, after the State of the Union, because that's your job, not mine. Mine starts today.
+118. AISHA: In February, after the State of the Union. That's your job, not mine. My job starts today.
     아이샤: 2월에요. 국정연설 다음에요. 그건 대통령님 일이지 제 일이 아니에요. 제 일은 오늘 시작해요.
 
 119. DAN: And what about April sixteenth?
     댄: 그럼 4월 16일은요?
 
-120. AISHA: April sixteenth is Zoe's trial, and you're not going, because you promised. I'll put you somewhere far away that day, with a TV.
+120. AISHA: April sixteenth is Zoe's trial, and you promised you wouldn't go. I'll put you somewhere far away that day, with a TV.
     아이샤: 4월 16일은 조이 재판이에요. 안 가세요. 약속하셨잖아요. 그날은 멀리 떨어진 데 계시게 할게요. 텔레비전 있는 데로요.
 
-121. DAN: How do you know about the TV, when I didn't tell anyone?
+121. DAN: How do you know about the TV? I didn't tell anyone.
     댄: 아무한테도 말 안 했는데 텔레비전은 어떻게 알아요?
 
 122. AISHA: Zoe called me on Sunday, not about work but about you. She said, "He'll want to watch, so find him a room."
@@ -389,11 +389,11 @@
 125. MARTY: In 2028 you said, "Facts first. Feelings after," and I liked it. But you never said what comes after the feelings, and when I asked you in 2036, you said, "I'll tell you when we need it."
     마티: 2028년에 네가 "사실 먼저, 감정은 나중에"라고 했지. 마음에 들었어. 그런데 감정 다음에 뭐가 오는지는 말 안 했어. 2036년에 물었더니 "필요할 때 말해 줄게요"라고 했지.
 
-126. AISHA: I remember that.
-    아이샤: 기억해요.
+126. AISHA: I remember that, Marty.
+    아이샤: 기억해요, 마티.
 
-127. MARTY: We need it now, because we're two behind in a factory with no heat, with a man from Yuma who knows the longest river, so tell us.
-    마티: 이제 필요해. 우린 2포인트 뒤졌고, 난방 안 되는 공장에 있고, 제일 긴 강을 아는 유마 남자가 있어. 말해 줘.
+127. MARTY: We need it now, because we're two behind in a factory with no heat, with a man from Yuma who knows the longest river. So tell us now.
+    마티: 이제 필요해. 우린 2포인트 뒤졌고, 난방 안 되는 공장에 있고, 제일 긴 강을 아는 유마 남자가 있어. 그러니 이제 말해 줘.
 
 128. AISHA: Facts first. Feelings after. Then we win.
     아이샤: 사실 먼저. 감정은 나중에. 그리고 이긴다.
@@ -413,29 +413,29 @@
 133. MARISELA: He wants to drive a bus across the seven states with people who paid the fine. He used to drive a school bus in Yuma, before lettuce.
     마리셀라: 아빠가 벌금 낸 사람들을 태우고 일곱 개 주를 버스로 돌고 싶대요. 상추 일 하기 전에 유마에서 스쿨버스를 몰았거든요.
 
-134. DAN: A bus, Aisha, when my father drove a bus.
+134. DAN: A bus, Aisha. My father drove a bus.
     댄: 버스래요, 아이샤. 우리 아버지가 버스를 몰았는데.
 
-135. AISHA: I know, sir, because everyone knows. Fine, Chuy gets a bus, and Frank checks it.
-    아이샤: 알아요, 대통령님. 다들 알아요. 좋아요. 추이한테 버스를 주고, 프랭크가 확인하세요.
+135. AISHA: Everyone knows that, sir. Fine, Chuy gets a bus, and Frank checks it.
+    아이샤: 다들 알아요, 대통령님. 좋아요. 추이한테 버스를 주고, 프랭크가 확인하세요.
 
 136. FRANK: I'll check the bus, and the driver, and the driver's receipt.
     프랭크: 버스 확인할게. 기사도. 기사 영수증도.
 
-137. DEV: It's eight fifty-five p.m., Aisha, and it's almost nine, so your mother's at the window.
+137. DEV: It's eight fifty-five p.m., Aisha, almost nine. Your mother's at the window.
     데브: 밤 8시 55분이에요, 아이샤. 거의 9시예요. 어머님이 창가에 계실 거예요.
 
 138. AISHA: Give me five more minutes for the Michigan list, Dev.
     아이샤: 5분만 더 줘요, 데브. 미시간 명단 해야 해요.
 
-139. DEV: No, because condition one is on the back of the cornbread recipe, and the President signed it. I've seen a photo, because Mrs. Pettigrew sent it to everyone.
-    데브: 안 돼요. 조건 1번이 콘브레드 레시피 뒷면에 있잖아요. 대통령님이 서명하셨고요. 사진 봤어요. 페티그루 부인이 다들한테 보냈거든요.
+139. DEV: No, you can't. Condition one is on the back of the cornbread recipe, and the President signed it. I've seen a photo; Mrs. Pettigrew sent it to everyone.
+    데브: 안 돼요. 조건 1번이 콘브레드 레시피 뒷면에 있잖아요. 대통령님이 서명하셨고요. 사진 봤어요. 페티그루 부인이 모두한테 보냈거든요.
 
 140. AISHA: Mrs. Pettigrew has a phone that sends photos?
     아이샤: 페티그루 부인한테 사진 보내는 전화기가 있어요?
 
-141. MARTY: Every neighbor has a phone, which is why they're dangerous. Go, Aisha, because the train is in four minutes, and I'll walk you.
-    마티: 이웃은 다 전화기가 있어. 그래서 위험한 거야. 가, 아이샤. 기차 4분 뒤야. 바래다줄게.
+141. MARTY: Every neighbor has a phone, which is why they're dangerous. Go home, Aisha. The train comes in four minutes, and I'll walk you.
+    마티: 이웃은 다 전화기가 있어. 그래서 위험한 거야. 집에 가, 아이샤. 기차 4분 뒤야. 바래다줄게.
 
 142. AISHA: You're eighty-three, Marty, so you'll miss the train.
     아이샤: 여든셋이시잖아요, 마티. 기차 놓치실 거예요.
@@ -443,10 +443,10 @@
 143. MARTY: Then I'll take the next one. In politics there's always a next one, and that's the only free thing in politics.
     마티: 그럼 다음 거 타지. 정치엔 늘 다음 게 있어. 정치에서 공짜인 건 그거 하나야.
 
-144. AISHA: Sir, it's eight fifty-eight, and I'm going, so you can't call me after nine.
+144. AISHA: Sir, it's eight fifty-eight, and I'm going. You can't call me after nine.
     아이샤: 대통령님, 8시 58분이에요. 갈게요. 9시 이후엔 전화하시면 안 돼요.
 
-145. DAN: I know, because I signed it in my pen on the cornbread recipe.
+145. DAN: I know that. I signed it with my pen on the cornbread recipe.
     댄: 알아요. 콘브레드 레시피에 내 펜으로 서명했잖아요.
 
 146. AISHA: There's one more thing that isn't work. My mother says thank you for the spanakopita, and Mrs. Pettigrew says it's the best thing she's eaten since 1987.
@@ -455,10 +455,10 @@
 147. DAN: What happened in 1987?
     댄: 1987년에 무슨 일이 있었는데요?
 
-148. AISHA: She won't say, and nobody knows, because it's the only thing Mrs. Pettigrew has ever kept secret. Good night, sir.
+148. AISHA: She won't say, and nobody knows. It's the only thing Mrs. Pettigrew has ever kept secret. Good night, sir.
     아이샤: 말 안 해요. 아무도 몰라요. 페티그루 부인이 평생 지킨 유일한 비밀이에요. 안녕히 주무세요, 대통령님.
 
-149. ROSE: Danny, it's me at nine-oh-one, so did she go home on time?
+149. ROSE: Danny, it's me, and it's nine-oh-one. Did she get home on time?
     로즈: 대니, 나야. 9시 1분이다. 그 애 제시간에 집에 갔니?
 
 150. DAN: Let me say it plain. Aisha came back in a different hat, with the same rules plus a curfew, because her mother said yes first on the back of a cornbread recipe. At eight fifty-eight she went home. Facts first, feelings after, then we win.
