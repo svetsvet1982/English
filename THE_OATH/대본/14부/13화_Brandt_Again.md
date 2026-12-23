@@ -20,7 +20,7 @@
 002. DAN: Is it the same red jacket he wore last time?
     댄: 지난번에 입었던 그 빨간 재킷이에요?
 
-003. JUNE: It's a different jacket in the same red, because his team tested eleven reds. I read about it.
+003. JUNE: It's a different jacket in the same red. His team tested eleven reds, and I read about it.
     준: 다른 재킷인데 빨간색은 같아요. 캠프에서 빨간색을 열한 가지나 테스트했대요. 기사에서 읽었어요.
 
 004. LEILA: They tested eleven reds, and we couldn't agree on one sentence in November.
@@ -38,7 +38,7 @@
 008. BRANDT: My great-grandfather opened this store in 1931, in the Depression. Folks, he sold nails when nobody had money for nails, because a nail is a nail, and you need it either way.
     브랜트: 우리 증조할아버지가 대공황 때인 1931년에 이 가게를 여셨어요. 여러분, 아무도 못 살 돈이 없을 때 못을 파셨죠. 못은 못이니까요. 어쨌든 필요하잖아요.
 
-009. OWEN: He's good, with short sentences, and I hate that he's good.
+009. OWEN: He's good, and his sentences are short. I hate that he's good.
     오언: 잘하네요. 문장이 짧아요. 잘하는 게 싫어요.
 
 010. BRANDT: Four years ago I asked you to send me to Washington, and you almost did. I lost by a little, came home, and went back to work right here.
@@ -56,7 +56,7 @@
 014. BEN: He's still using November, and it's the middle of December.
     벤: 아직도 11월 얘기를 쓰네요. 벌써 12월 중순인데요.
 
-015. JUNE: He'll use November until next November, Ben, because that's how this works.
+015. JUNE: He'll use November until next November, Ben. That's how this works.
     준: 내년 11월까지 11월 얘길 쓸 거예요, 벤. 원래 그렇게 돌아가요.
 
 016. BRANDT: Folks, let's keep it simple. Four years is plenty.
@@ -68,8 +68,8 @@
 018. DAN: Marty said that line last week, and he said Brandt's been saving it since May.
     댄: 마티가 지난주에 그 대사를 말했어요. 브랜트가 5월부터 아껴 뒀다고요.
 
-019. LEILA: How did Marty know that, when he's sitting in a booth?
-    레일라: 부스에 앉아 있는 마티가 그걸 어떻게 알았죠?
+019. LEILA: How did Marty know that from a booth in Queens?
+    레일라: 퀸즈의 부스에 앉아 있는 마티가 그걸 어떻게 알았죠?
 
 020. DAN: He said it's exactly what he would say himself.
     댄: 자기라도 딱 그렇게 말할 거라고 하더군요.
@@ -83,7 +83,7 @@
 023. BRANDT: He signed a bill that gives amnesty to millions of people who broke the law, and he calls it "earned." Folks, a nail is a nail, and amnesty is amnesty.
     브랜트: 그는 법을 어긴 수백만 명에게 사면을 주는 법안에 서명하고 그걸 "획득"이라고 부릅니다. 여러분, 못은 못이고 사면은 사면입니다.
 
-024. LEILA: That's a lie, because it's not amnesty. They pay a fine, wait ten years, and take a test.
+024. LEILA: That's a lie. It's not amnesty. They pay a fine, wait ten years, and take a test.
     레일라: 거짓말이에요. 사면이 아니에요. 벌금을 내고, 10년을 기다리고, 시험을 봐요.
 
 025. DAN: He knows that, but he's talking to people who'll never read page ninety-one.
@@ -104,8 +104,8 @@
 030. OWEN: That's a good line, a really good line, and I'm going to be sick.
     오언: 좋은 대사예요. 정말 좋은 대사예요. 토할 것 같아요.
 
-031. LEILA: He's using Gene, when Gene is half paid by the wage insurance from the law we passed. Brandt isn't paying half of it.
-    레일라: 진을 이용하네요. 진은 우리가 통과시킨 법의 임금 보험으로 절반을 받는데요. 브랜트가 절반을 주는 게 아니에요.
+031. LEILA: He's using Gene, but Gene gets half his pay from the wage insurance in the law we passed. Brandt isn't paying that half.
+    레일라: 진을 이용하네요. 진은 우리가 통과시킨 법의 임금 보험으로 절반을 받는데요. 그 절반은 브랜트가 주는 게 아니에요.
 
 032. BEN: It's half the difference, to be exact, but yes.
     벤: 정확히는 차액의 절반이에요. 하지만 맞아요.
@@ -128,17 +128,17 @@
 038. DAN: And what about the head-to-head numbers, Dev?
     댄: 양자 대결 숫자는요, 데브?
 
-039. DEV: A head-to-head poll is just you against him with nobody else, and it's Brandt at forty-seven and you at forty-five, with eight percent who don't know.
+039. DEV: A head-to-head poll is just you against him with nobody else. It's Brandt at forty-seven and you at forty-five, with eight percent who don't know.
     데브: 양자 대결 여론조사는 딱 두 분만 붙이는 거예요. 브랜트 47, 대통령님 45, 모르겠다가 8퍼센트예요.
 
-040. JUNE: Two points is nothing, Dev, when it's still only December.
+040. JUNE: Two points is nothing, Dev. It's still only December.
     준: 2포인트면 아무것도 아니에요, 데브. 아직 12월인데요.
 
 041. DEV: It's not nothing, June. In 2036 we won with exactly two hundred and seventy, with Arizona on a Thursday, and this time we start two behind.
     데브: 아무것도 아닌 게 아니에요, 준. 2036년엔 딱 270으로 이겼어요. 목요일에 애리조나로요. 이번엔 2포인트 뒤에서 시작하는 거예요.
 
-042. DAN: Explain the hard part, Dev. Why is it harder this time, when I'm the President?
-    댄: 어려운 점을 설명해 줘요, 데브. 내가 대통령인데 왜 이번이 더 어려워요?
+042. DAN: Explain the hard part, Dev. Why is it harder this time, if I'm already the President?
+    댄: 어려운 점을 설명해 줘요, 데브. 내가 이미 대통령인데 왜 이번이 더 어려워요?
 
 043. DEV: Because you're the incumbent, sir, the person who already has the job. An incumbent runs on a record, while a challenger runs on a promise, and promises are always cleaner than records.
     데브: 현직이시니까요, 대통령님. 이미 그 자리에 있는 사람이요. 현직은 기록을 걸고 뛰고, 도전자는 약속을 걸고 뛰어요. 약속은 늘 기록보다 깨끗하죠.
@@ -164,7 +164,7 @@
 050. DAN: Then we need a real campaign, and not a building.
     댄: 그럼 진짜 선거 캠프가 필요하네요. 건물 말고요.
 
-051. BEN: Sir, that's the thing, because I can't run it as chief of staff. There's a federal law called the Hatch Act.
+051. BEN: Sir, that's the thing. I can't run it as chief of staff. There's a federal law called the Hatch Act.
     벤: 대통령님, 그게 문제예요. 전 비서실장이라 캠프를 운영할 수 없어요. 해치법이라는 연방법이 있거든요.
 
 052. JUNE: Explain the Hatch Act in English, Ben.
@@ -173,7 +173,7 @@
 053. BEN: People who work for the government can't do campaign work on the job, in this building or on government phones. The campaign has to be separate, with a different office, different people, and different money.
     벤: 공무원은 근무 중에 선거 일을 하면 안 돼요. 이 건물에서도, 정부 전화로도요. 캠프는 따로여야 해요. 사무실도, 사람도, 돈도 달라야 하죠.
 
-054. DAN: So who runs it, Ben, and who's allowed to run it?
+054. DAN: So who runs it, Ben? Who's allowed to run it, then?
     댄: 그럼 누가 운영해요, 벤? 누가 해도 돼요?
 
 055. BEN: Dev has a list of twelve names, sir, all professionals who've run campaigns.
@@ -191,13 +191,13 @@
 059. DAN: You know exactly who I mean.
     댄: 누군지 정확히 알잖아요.
 
-060. DEV: No, sir, because Ben told me not to put her on. He said she went home, and that tab two says don't call her about work.
+060. DEV: No, sir. Ben told me not to put her on. He said she went home, and that tab two says don't call her about work.
     데브: 없어요, 대통령님. 벤이 넣지 말라고 했어요. 집에 갔다고요. 2번 탭에 일 때문에 전화하지 말라고 써 있대요.
 
 061. BEN: Tab two is about me calling her, sir, not you. But it's her mother and sixty-four stairs, and she just started carrying the groceries.
     벤: 2번 탭은 제가 전화하는 얘기예요, 대통령님. 대통령님이 아니라요. 그래도 어머님이 계시고 계단이 예순네 개예요. 이제 막 장바구니를 들기 시작했어요.
 
-062. DAN: I know, and I'm not going to call her. I'm going to read the twelve names, so leave the list.
+062. DAN: I know, and I'm not going to call her. I'm going to read the twelve names. Leave the list with me.
     댄: 알아요. 전화 안 할 거예요. 열두 명 명단 읽을게요. 두고 가요.
 
 063. LEILA: Sir, there's one thing before you read twelve names. Brandt is going to say "amnesty" every day until November, so somebody has to say "earned" back every day, louder.
@@ -206,22 +206,22 @@
 064. DAN: Who should do that, if it isn't me?
     댄: 내가 아니면 누가 해야 해요?
 
-065. LEILA: Chuy, Marisela, and Teo on his roof should, not you. People believe the person who paid the fine.
+065. LEILA: Chuy, Marisela, and Teo on his roof, not you. People believe the person who paid the fine.
     레일라: 추이, 마리셀라, 그리고 지붕 위의 테오요. 대통령님 말고요. 사람들은 벌금을 낸 사람 말을 믿어요.
 
 066. BEN: It's five p.m., sir, and you asked for the call. It's a tradition for the President to call the challenger to say welcome to the race.
     벤: 오후 5시예요, 대통령님. 전화 연결 요청하셨죠. 대통령이 도전자에게 전화해서 선거전에 온 걸 환영한다고 말하는 게 전통이에요.
 
-067. DAN: It's a tradition because nobody means it, but I'm going to mean it.
+067. DAN: Nobody means it, and that's why it's a tradition. I'm going to mean it.
     댄: 아무도 진심이 아니라서 전통인 거예요. 난 진심으로 할 거예요.
 
-068. CAROL: Hello, this is the Brandt house, and Carol speaking.
+068. CAROL: Hello, this is the Brandt residence, and it's Carol speaking.
     캐럴: 여보세요, 브랜트 댁입니다. 캐럴이에요.
 
 069. DAN: Mrs. Brandt, this is Dan Reardon, and I'm calling to congratulate your husband.
     댄: 브랜트 부인, 댄 레이든입니다. 남편분께 축하 인사를 드리려고 전화했어요.
 
-070. CAROL: Mr. President, oh my goodness. Lucas has been in the shower for twenty minutes, because he always does that after a speech. He says it washes off the cameras.
+070. CAROL: Mr. President, oh my goodness. Lucas has been in the shower for twenty minutes. He always does that after a speech, and he says it washes off the cameras.
     캐럴: 대통령님, 세상에. 루커스는 20분째 샤워 중이에요. 연설 끝나면 늘 그래요. 카메라를 씻어 낸대요.
 
 071. DAN: I can call back later, Mrs. Brandt, if that's easier.
@@ -239,10 +239,10 @@
 075. DAN: What did your father say?
     댄: 아버님이 뭐라고 하셨어요?
 
-076. CAROL: He said "four," and he lost, and he said it was the best four years of his life, not because of being commissioner, but because he fixed the barn. Here's Lucas, and he's wet.
+076. CAROL: He said "four," and he lost, and he said it was the best four years of his life. It wasn't being commissioner; it was fixing the barn. Here's Lucas, and he's wet.
     캐럴: "4년"이라고 했어요. 그리고 졌어요. 그런데 그게 인생 최고의 4년이었대요. 위원이어서가 아니라 헛간을 고쳐서요. 루커스 왔어요. 다 젖었네요.
 
-077. BRANDT: Mr. President, Carol told you about her father, because I could hear it through the door. She tells everybody, so hello.
+077. BRANDT: Mr. President, I could hear through the door that Carol told you about her father. She tells everybody. Anyway, hello.
     브랜트: 대통령님, 캐럴이 장인어른 얘기 했죠. 문 너머로 들렸어요. 아무한테나 다 해요. 아무튼 안녕하세요.
 
 078. DAN: Lucas, welcome to the race, and congratulations. I mean it.
@@ -257,19 +257,19 @@
 081. BRANDT: You saw the apron.
     브랜트: 앞치마 보셨군요.
 
-082. DAN: Everyone saw the apron. Gene called the White House an hour ago and said, "Tell the President I'm sorry, because I didn't know he was going to point at me."
+082. DAN: Everyone saw the apron. Gene called the White House an hour ago and said, "Tell the President I'm sorry. I didn't know he was going to point at me."
     댄: 다들 봤죠. 진이 한 시간 전에 백악관에 전화했어요. "대통령님께 죄송하다고 전해 주세요. 저를 가리킬 줄 몰랐어요"라고요.
 
-083. BRANDT: I know, because he told me too, after, in the back of the store, and he was upset. Mr. President, I'm going to concede a point, in private, right now, once.
+083. BRANDT: I know. He told me too, afterward, in the back of the store, and he was upset. Mr. President, I'm going to concede a point, in private, right now, once.
     브랜트: 알아요. 저한테도 말했어요. 끝나고 가게 뒤에서요. 속상해하더군요. 대통령님, 한 가지 인정할게요. 사적으로, 지금, 딱 한 번.
 
-084. DAN: Go ahead and concede your point.
-    댄: 인정하세요.
+084. DAN: Go ahead, Lucas.
+    댄: 말씀하세요, 루커스.
 
 085. BRANDT: Gene told me about the wage insurance check for half the difference, which I didn't know about, because my manager hired him. I found out in the back room today, ten minutes after my speech.
     브랜트: 진이 차액 절반을 주는 임금 보험 수표 얘기를 해 줬어요. 전 몰랐어요. 매니저가 고용했거든요. 오늘 연설 10분 뒤에 뒷방에서 알았어요.
 
-086. DAN: And what did you think, when you found out?
+086. DAN: And what did you think when you found out?
     댄: 그걸 알고 어떻게 생각했어요?
 
 087. BRANDT: I think it's a good program, and that's the point. Your law is helping a man in my store, and although I'm never going to say that on television, it's true.
@@ -278,13 +278,13 @@
 088. DAN: Two things can be true, Lucas.
     댄: 두 가지가 다 사실일 수 있어요, 루커스.
 
-089. BRANDT: Don't, because I hate that sentence, and Hal Prescott told me you'd say it. I'm still going to say you're weak and that four years is plenty, but I'm going to take Gene out of the ads.
+089. BRANDT: Don't. I hate that sentence, and Hal Prescott told me you'd say it. I'm still going to say you're weak and that four years is plenty, but I'm going to take Gene out of the ads.
     브랜트: 하지 마세요. 그 문장 싫어요. 할 프레스콧이 대통령님이 그 말 할 거라고 했어요. 전 여전히 대통령님이 약하다고, 4년이면 충분하다고 할 거예요. 하지만 광고에선 진을 뺄게요.
 
 090. DAN: Why are you taking Gene out?
     댄: 진은 왜 빼요?
 
-091. BRANDT: Because he asked me to, and because Carol told me to, in that order. Merry Christmas, Mr. President, and tell your mother Carol says hello.
+091. BRANDT: He asked me to, and Carol told me to, in that order. Merry Christmas, Mr. President, and tell your mother Carol says hello.
     브랜트: 본인이 부탁했고, 캐럴이 그러라고 했거든요. 그 순서대로요. 메리 크리스마스, 대통령님. 어머님께 캐럴이 안부 전한다고 해 주세요.
 
 092. DAN: I will. Merry Christmas, Lucas, and I'll see you on a stage.
@@ -311,7 +311,7 @@
 099. DAN: He always was, Owen, and that's why it was close.
     댄: 늘 그랬어요, 오언. 그래서 접전이었죠.
 
-100. ROSE: It's Saturday, December twenty-fourth, seven p.m. on Christmas Eve, so everybody sit. Kevin, take off your hat, because you're inside.
+100. ROSE: It's Saturday, December twenty-fourth, seven p.m. on Christmas Eve, so everybody sit. Kevin, take off your hat. You're inside.
     로즈: 12월 24일 토요일, 크리스마스이브 저녁 7시야. 다들 앉아. 케빈, 모자 벗어. 실내야.
 
 101. KEVIN: Ma, it's a Christmas hat that Nicky gave me, and it lights up.
@@ -320,7 +320,7 @@
 102. NICKY: It plays a song too, Grandma, if you press the ear.
     니키: 노래도 나와요, 할머니. 귀를 누르면요.
 
-103. ROSE: I'm not pressing your father's ear. Sit, Lisa, and Elena, you sit too, because you're not a doctor tonight.
+103. ROSE: I'm not pressing your father's ear. Sit, Lisa. Elena, you sit too. Tonight you're not a doctor.
     로즈: 난 네 아빠 귀 안 누른다. 앉아, 리사. 엘레나, 너도 앉아. 오늘 밤엔 의사 아니야.
 
 104. ELENA: I'm always a doctor, Rose, but I'll sit down for you.
@@ -341,7 +341,7 @@
 109. ZOE: Grandma, can I go first? I have news that's not about the man with the nails.
     조이: 할머니, 나 먼저 해도 돼? 소식 있어. 못 파는 남자 얘기 아니야.
 
-110. ROSE: Go, because you're the lawyer, and lawyers go first and talk longest.
+110. ROSE: Go ahead. You're the lawyer, and lawyers go first and talk longest.
     로즈: 해. 넌 변호사잖아. 변호사는 먼저 하고 제일 길게 하지.
 
 111. ZOE: My felony case isn't going to settle. The DA offered a plea, but my client said no, because he says he didn't do it, and I believe him. The trial starts April sixteenth.
@@ -368,29 +368,29 @@
 118. DAN: I can't come, because twenty agents would come with me and the jury would look at me, not your client. I remember.
     댄: 못 가. 요원 스무 명이 따라가고, 배심원들이 네 의뢰인 말고 날 볼 테니까. 기억해.
 
-119. ZOE: Good, because I wanted to hear you say it in front of Grandma, so it counts.
+119. ZOE: Good. I wanted you to say it in front of Grandma, so it counts.
     조이: 좋아. 할머니 앞에서 말하는 걸 듣고 싶었어. 그래야 유효하니까.
 
-120. ROSE: It counts, because I heard it. Sam, it's your turn, so do you have news?
+120. ROSE: It counts. I heard it. Sam, it's your turn. Do you have news?
     로즈: 유효해. 내가 들었어. 샘, 네 차례야. 소식 있어?
 
-121. SAM: CISA offered me a real full-time job in grid security in Sacramento, not an internship, and I said yes. I didn't call Dad first, because I called Grandma first.
-    샘: CISA에서 진짜 정규직 제안이 왔어. 인턴 말고. 새크라멘토에서 전력망 보안이야. 하겠다고 했어. 아빠한테 먼저 전화 안 했어. 할머니한테 먼저 했어.
+121. SAM: CISA offered me a real full-time job in grid security in Sacramento, not an internship, and I said yes. And I didn't call Dad first. I called Grandma first.
+    샘: CISA에서 진짜 정규직 제안이 왔어. 인턴 말고. 새크라멘토에서 전력망 보안이야. 하겠다고 했어. 그리고 아빠한테 먼저 전화 안 했어. 할머니한테 먼저 했어.
 
 122. DAN: You called Grandma before me?
     댄: 나보다 할머니한테 먼저 했어?
 
-123. SAM: You called her first about the four years, on Air Force One, and everybody knows, so I learned from you.
+123. SAM: You called her first about the four years, on Air Force One. Everybody knows, and I learned from you.
     샘: 아빠도 4년 얘기 할머니한테 먼저 했잖아. 에어포스원에서. 다들 알아. 아빠한테 배운 거야.
 
-124. ROSE: He did, so I've been first twice this year, and I like it. Danny, it's your turn, with no news but a question.
+124. ROSE: He did, so I've been first twice this year, and I like it. Danny, it's your turn, and I don't want news. I want a question.
     로즈: 그랬지. 올해 두 번이나 첫 번째였어. 좋더라. 대니, 네 차례야. 소식 말고 질문.
 
 125. DAN: I'm the one who asks questions in this family?
     댄: 이 집에서 질문하는 사람이 나야?
 
-126. ROSE: Tonight you are, so ask it. Ask the question that's been on your face since Tuesday, out loud.
-    로즈: 오늘 밤엔 너야. 물어봐. 화요일부터 얼굴에 써 있던 그 질문. 소리 내서.
+126. ROSE: Tonight you are. Ask the question that's been on your face since last Saturday, and ask it out loud.
+    로즈: 오늘 밤엔 너야. 지난 토요일부터 얼굴에 써 있던 그 질문, 소리 내서 물어봐.
 
 127. DAN: Who should run my campaign? Dev gave me twelve names of good people, and I read them three times.
     댄: 내 선거 캠프는 누가 맡아야 할까? 데브가 좋은 사람들 이름 열두 개를 줬어. 세 번 읽었어.
@@ -401,16 +401,16 @@
 129. DAN: And none of them found a document at two in the morning on the forty-seventh floor.
     댄: 그런데 그중 아무도 새벽 두 시에 47층에서 문서를 찾아내진 않았어.
 
-130. ZOE: It's Aisha, obviously. Dad, that's not a question, because you already know the answer.
+130. ZOE: It's Aisha, obviously. Dad, that's not a question. You already know the answer.
     조이: 아이샤지, 당연히. 아빠, 그건 질문이 아니야. 답을 이미 알잖아.
 
 131. DAN: She went home to take care of her mother, and I said "go." I can't take it back, because that's the whole point of "go."
     댄: 어머님 돌보러 집에 갔어. 내가 "가"라고 했어. 그 말을 되돌릴 순 없어. 그게 "가"의 핵심이니까.
 
-132. ROSE: Danny, you're not taking it back, because you're asking her a question, and there's a difference. Ask the question and the follow-up too, like you said on TV two weeks ago.
+132. ROSE: Danny, you're not taking it back. You're asking her a question, and there's a difference. Ask the question and the follow-up too, like you said on TV two weeks ago.
     로즈: 대니, 되돌리는 게 아니야. 질문을 하는 거지. 그건 달라. 질문하고, 후속 질문도 해. 2주 전에 텔레비전에서 네가 그랬잖아.
 
-133. KEVIN: Ma's right, Danny, and Aisha lives in Harlem. Your campaign doesn't have to be in Washington, because it can be in New York. The law says separate. It doesn't say far.
+133. KEVIN: Ma's right, Danny, and Aisha lives in Harlem. Your campaign doesn't have to be in Washington. It can be in New York. The law says separate. It doesn't say far.
     케빈: 엄마 말이 맞아, 형. 아이샤는 할렘에 살잖아. 캠프가 꼭 워싱턴에 있을 필요는 없어. 뉴욕에 있어도 돼. 법은 따로 하라고 하지, 멀리 하라곤 안 해.
 
 134. DAN: Kevin, how do you know about the Hatch Act?
@@ -428,7 +428,7 @@
 138. DAN: So I ask Bernice first, before Aisha.
     댄: 아이샤보다 버니스한테 먼저 묻는다.
 
-139. ROSE: That's how it works in families, because you ask the mother. Your father asked my father before he asked me, and my father said, "Ask Rose, because she decides." Then he asked me.
+139. ROSE: That's how it works in families: you ask the mother. Your father asked my father before he asked me, and my father said, "Ask Rose, because she decides." Then he asked me.
     로즈: 가족은 원래 그래. 엄마한테 묻는 거야. 네 아버지도 나한테 묻기 전에 우리 아버지한테 먼저 물었어. 우리 아버지가 "로즈한테 물어. 그 애가 정해"라고 했지. 그다음에 나한테 물었어.
 
 140. ZOE: Grandma, that's the most romantic thing I've ever heard, and also very confusing.
@@ -449,10 +449,10 @@
 145. ROSE: I'll make two spanakopitas, one for Bernice and one for Mrs. Pettigrew, because she's the one who'll really decide.
     로즈: 내가 만들게. 스파나코피타 두 개. 하나는 버니스, 하나는 페티그루 부인. 진짜 결정은 그분이 할 거야.
 
-146. ELENA: How do you know about Mrs. Pettigrew, Rose, and who told you?
+146. ELENA: Rose, how do you know about Mrs. Pettigrew? Who told you?
     엘레나: 어머님이 페티그루 부인을 어떻게 아세요? 누가 말했어요?
 
-147. ROSE: Every mother knows the neighbor, because the neighbor is the one who calls.
+147. ROSE: Every mother knows the neighbor. The neighbor is the one who calls.
     로즈: 엄마들은 다 이웃을 알아. 전화하는 게 이웃이거든.
 
 148. SAM: Can we eat now? It's been nine minutes, and I counted.
