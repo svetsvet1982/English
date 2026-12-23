@@ -7,7 +7,7 @@
 > - 배경: 백악관 사우스 론, 독립기념일 피크닉(2037년 7월 4일 토 오후 4시) → 북쪽 현관, 로즈의 버스 도착과 2층 관저(오후 6시 30분) → 트루먼 발코니, 불꽃놀이(밤 9시 9분) → 같은 발코니, 매캘리스터(밤 9시 41분). 한여름.
 > - 등장인물: Dan, Elena, June, Leila, Ben, Owen Gallagher, Aisha(영상), Agent Dana Whitfield, Rose, Kevin, Lisa Reardon(케빈의 아내), Nicky, Zoe, Sam, Vernon Ashby, Vice President Isabel Torres, Lupe Torres, Gus(영상), Mrs. Kalogeropoulos(영상), Gen. (Ret.) Anne McAllister
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "Independence Day", "the Fourth", "signed into law", "confirmed", "stalled", "a cadet", "pass the bar", "a public defender", "the Truman Balcony", "a grade", "Hope is not a plan.", "We have a situation."
+> - 이번 화의 핵심 표현: "the Fourth", "signed into law", "confirmed", "stalled", "It's parked.", "a cadet", "pass the bar", "a public defender", "Don't make it weird.", "the Truman Balcony", "a grade", "I wouldn't be here if hope were a plan.", "We have a situation."
 > - 복선/연결: 6화 트루먼 발코니의 약속 · 17화 로즈의 '아무도 원하지 않는 의자' · 12화 주거·인프라 법안 · 14화 뱁티스트 · 16화 다우드-프루잇 법안 · 15화 니키의 경찰학교 · 10부 6화 콜과의 약속 · 12부 1화 상황실·허드슨 스타호
 
 ---
@@ -17,28 +17,28 @@
 001. JUNE: Happy Fourth, Mr. President. Okay, so here's the headline: two thousand military families are on the South Lawn with hot dogs, it's ninety-one degrees, and nobody's complaining.
     준: 독립기념일 축하드려요, 대통령님. 자, 헤드라인은 이거예요. 사우스 론에 군인 가족 2천 명, 핫도그, 화씨 91도인데, 아무도 불평 안 해요.
 
-002. DAN: Everybody's complaining, June, but they're just doing it politely, because it's a military crowd.
+002. DAN: Everybody's complaining, June. They're just doing it politely, since it's a military crowd.
     댄: 다들 불평하고 있어요, 준. 군인 가족들이라 정중하게 할 뿐이죠.
 
-003. OWEN: Sir, your remarks. Ninety seconds. I wrote them on a napkin. Gus taught me that. It's the only way you'll stay under two minutes.
-    오언: 대통령님, 연설이요. 90초. 냅킨에 썼어요. 거스한테 배웠어요. 그래야 2분 안으로 끝내시죠.
+003. OWEN: Sir, here are your remarks, ninety seconds on a napkin. Gus taught me that trick, and it's the only way you'll stay under two minutes.
+    오언: 대통령님, 연설이요. 냅킨에 쓴 90초짜리예요. 거스한테 배운 요령인데, 그래야 2분 안으로 끝내시죠.
 
-004. DAN: Ninety seconds? I'll do it in eighty, so just watch me, Owen.
+004. DAN: Ninety seconds? I'll do it in eighty. Just watch me, Owen.
     댄: 90초요? 80초에 할게요. 두고 봐요, 오언.
 
-005. OWEN: Don't say that, because you always say eighty and do a hundred and forty.
+005. OWEN: Don't say that. You always say eighty and do a hundred and forty.
     오언: 그 말 하지 마세요. 늘 80초라고 하고 140초 하시잖아요.
 
 006. LEILA: Mr. President, I have one question before the fireworks, and I've earned it.
     레일라: 대통령님, 불꽃놀이 전에 질문 하나 있어요. 그럴 자격 있잖아요.
 
-007. DAN: It's been six months already, so go ahead, Leila, and ask your question.
+007. DAN: It's been six months already. Go ahead, Leila, and ask your question.
     댄: 벌써 6개월이네요. 하세요, 레일라. 질문해요.
 
-008. LEILA: Who did we actually help since January? I don't mean the speeches, I mean the people.
+008. LEILA: Who did we actually help since January? I don't mean speeches. I mean people.
     레일라: 1월부터 우리가 실제로 누굴 도왔죠? 연설 말고, 사람들이요.
 
-009. BEN: I can answer that, sir, because I have a list.
+009. BEN: I can answer that, sir. I have a list.
     벤: 제가 대답할 수 있어요, 대통령님. 목록이 있거든요.
 
 010. LEILA: Of course you do, Ben, of course you have a list.
@@ -47,11 +47,11 @@
 011. BEN: One is the housing and roads bill, which passed the Senate on May fourteenth, sixty to forty, with Senator Gaines as the sixtieth. It was signed into law on June ninth.
     벤: 첫째는 주거·도로 법안이에요. 5월 14일에 상원을 60 대 40으로 통과했고, 게인스 의원이 60번째였어요. 6월 9일에 서명돼서 법이 됐어요.
 
-012. LEILA: That happened because of Joe Szabo, the tractor parts man from Mansfield.
-    레일라: 그건 맨스필드의 트랙터 부품 아저씨, 조 서보 덕분이었죠.
+012. LEILA: That was Joe Szabo's doing, the tractor parts man from Mansfield.
+    레일라: 그건 맨스필드의 트랙터 부품 아저씨, 조 서보가 한 일이죠.
 
-013. BEN: It was because of Joe Szabo, who called Gaines eleven times, and Gaines said it was easier to vote yes than to answer the phone again.
-    벤: 조 서보 덕분이죠. 게인스한테 열한 번 전화했는데, 게인스가 전화를 또 받느니 찬성하는 게 쉽다고 했대요.
+013. BEN: It was Joe Szabo. He called Gaines eleven times, and Gaines said it was easier to vote yes than to answer the phone again.
+    벤: 조 서보였죠. 게인스한테 열한 번 전화했는데, 게인스가 전화를 또 받느니 찬성하는 게 쉽다고 했대요.
 
 014. DAN: Harmon's hospital was the first name in it, and Tom Yates came to the signing. He brought a first grader, the one who wanted to practice less.
     댄: 하먼 병원이 법안 첫 번째 이름이었고, 톰 예이츠가 서명식에 왔어요. 1학년 아이도 데려왔죠. 연습 덜 하고 싶다던 그 아이요.
@@ -71,7 +71,7 @@
 019. LEILA: Stalled, meaning what? Say it in real words, Ben, not Senate words.
     레일라: 교착 상태라니, 무슨 뜻이에요? 상원 말 말고 진짜 말로요, 벤.
 
-020. BEN: It means it's not dead, it's parked, like a bus at the depot waiting for a driver. Hank says next year, and he says it like a promise.
+020. BEN: It means it isn't dead. It's parked, like a bus at the depot waiting for a driver. Hank says next year, and he says it like a promise.
     벤: 죽은 게 아니라 주차돼 있다는 뜻이에요. 차고에서 기사를 기다리는 버스처럼요. 행크는 내년이라고 하는데, 약속처럼 말해요.
 
 021. LEILA: And what about the nurses' rule? Where are we on that?
@@ -80,7 +80,7 @@
 022. BEN: The comment period opened on July first, and in three days there have been a hundred and eighty thousand comments, which is a record for any rule in history.
     벤: 의견 수렴 기간이 7월 1일에 시작됐는데, 사흘 만에 의견이 18만 개 들어왔어요. 역사상 모든 규칙 중에 최고 기록이에요.
 
-023. DAN: Elena's been on the phone since six, even on a holiday, because she says nurses have time.
+023. DAN: Elena's been on the phone since six, even on a holiday. She says nurses have time.
     댄: 엘레나는 공휴일인데도 여섯 시부터 전화하고 있어요. 간호사들은 시간이 있다면서요.
 
 024. ELENA: They don't have time, because they're working, and holidays are the busiest shifts. They're writing comments on their breaks, and I've read four hundred today.
@@ -89,13 +89,13 @@
 025. LEILA: So who did we help? We helped a hospital in Harmon, a man in Mansfield, a judge who wrote back, a hundred and forty people who went home from Louisiana, and a lot of nurses on a holiday.
     레일라: 그래서 누굴 도왔냐면요. 하먼의 병원, 맨스필드의 남자, 답장해 준 판사, 루이지애나에서 집으로 돌아간 140명, 그리고 공휴일에 일하는 간호사들 많이요.
 
-026. DAN: Is that enough, Leila? Tell me honestly, because I can take it.
-    댄: 그거면 충분해요, 레일라? 솔직하게 말해 줘요. 감당할 수 있어요.
+026. DAN: Tell me honestly whether it's enough, Leila. I can take it.
+    댄: 그거면 충분한지 솔직하게 말해 줘요, 레일라. 감당할 수 있어요.
 
-027. LEILA: No, it's not, because there are thirty-seven more on my list. But it's real, with real people, and I wanted to say it out loud once, before you go back to work.
+027. LEILA: No, it's not. There are thirty-seven more on my list. But it's real, with real people, and I wanted to say it out loud once, before you go back to work.
     레일라: 아니요. 제 목록에 서른일곱 개가 더 있어요. 하지만 진짜예요. 진짜 사람들이죠. 다시 일하러 가시기 전에 한 번은 크게 말하고 싶었어요.
 
-028. AISHA: Dan, it's me, from Harlem, on video. It's Saturday, and my mother says hello, because she says it's a Sunday dinner week, and the Fourth is close enough.
+028. AISHA: Dan, it's me, from Harlem, on video. It's Saturday, and my mother says hello. She says it's a Sunday dinner week, and the Fourth is close enough.
     아이샤: 댄, 저예요. 할렘에서 영상으로요. 토요일인데 엄마가 안부 전하래요. 일요일 저녁 주인데 독립기념일이면 비슷하다고요.
 
 029. DAN: Aisha, you're supposed to be off, and there are no phones at that table.
@@ -104,11 +104,11 @@
 030. AISHA: I'm on the fire escape, so technically not at the table. Facts first: today, nothing is wrong, and that's the first time I've said that since January. Feelings after, so I'm going back inside.
     아이샤: 비상계단이에요. 엄밀히 식탁은 아니죠. 사실 먼저. 오늘은 아무 문제도 없어요. 1월 이후 처음 하는 말이에요. 감정은 나중에. 이제 들어갈게요.
 
-031. WHITFIELD: Mr. President, it's six-thirty, and the bus has arrived at the North Portico. It's one chartered bus, checked, and Mrs. Reardon is on it, because she refused the car.
-    휘트필드: 대통령님, 여섯 시 반입니다. 버스가 노스 포티코에 도착했습니다. 검사를 마친 전세 버스 한 대인데, 레이든 여사님이 차를 거절하시고 타셨습니다.
+031. WHITFIELD: Mr. President, it's six-thirty, and the bus has arrived at the North Portico. It's one chartered bus, checked, and Mrs. Reardon is on it. She refused the car.
+    휘트필드: 대통령님, 여섯 시 반입니다. 버스가 노스 포티코에 도착했습니다. 검사를 마친 전세 버스 한 대이고, 레이든 여사님이 타고 계십니다. 차는 거절하셨습니다.
 
-032. ROSE: Danny, don't help me down, because I've been getting off buses since 1966. Kevin, take the pastitsio carefully, because it's in a box that says "Historical."
-    로즈: 대니, 내리는 거 돕지 마. 1966년부터 버스에서 내렸어. 케빈, 파스티치오 조심히 들어. '역사적'이라고 쓰인 상자에 들었어.
+032. ROSE: Danny, don't help me down. I've been getting off buses since 1966. Kevin, careful with the pastitsio. It's in a box that says "Historical."
+    로즈: 대니, 내리는 거 돕지 마. 1966년부터 버스에서 내렸어. 케빈, 파스티치오 조심해. '역사적'이라고 쓰인 상자에 들었어.
 
 033. ZOE: That's my box from the move, and Grandma kept it.
     조이: 그거 이사 때 내 상자야. 할머니가 갖고 계셨네.
@@ -116,7 +116,7 @@
 034. ROSE: Good boxes don't go in the trash. Your grandfather taught me that. He brought home every box from the bus depot for thirty years.
     로즈: 좋은 상자는 쓰레기통에 안 가. 네 할아버지가 가르쳐 줬어. 30년 동안 차고지 상자를 다 집에 가져왔지.
 
-035. KEVIN: She's not exaggerating, because our basement in 1995 was fifty percent boxes.
+035. KEVIN: She's not exaggerating. In 1995, our basement was fifty percent boxes.
     케빈: 과장 아니야. 1995년에 우리 지하실 절반이 상자였어.
 
 036. LISA: Hello, Dan, I mean Mr. President. I'm sorry, but I never know what to call you now.
@@ -125,8 +125,8 @@
 037. DAN: Lisa, call me what you called me at Thanksgiving 2019, which was "the lawyer."
     댄: 리사, 2019년 추수감사절에 불렀던 대로 불러요. "그 변호사."
 
-038. LISA: I'll stick with Dan, because it's safer for everyone at dinner.
-    리사: 그냥 댄으로 할게요. 저녁 자리에서 모두한테 더 안전하니까요.
+038. LISA: I'll stick with Dan, which is safer for everyone at dinner.
+    리사: 그냥 댄으로 할게요. 저녁 자리에서 모두한테 더 안전해요.
 
 039. NICKY: Uncle Danny, I start the academy on Monday, so I'm officially a cadet now. Mrs. Hayes's scarf is in my bag, and even though it's July, I'm bringing it anyway.
     니키: 댄 삼촌, 월요일에 경찰학교 시작해요. 이제 공식적으로 생도예요. 헤이스 아주머니 목도리가 가방에 있어요. 7월이지만 그래도 가져갈 거예요.
@@ -137,8 +137,8 @@
 041. KEVIN: He'd have made him stand up straight first. Nicky, stand up straight.
     케빈: 그 전에 똑바로 서라고 하셨겠지. 니키, 똑바로 서.
 
-042. NICKY: I'm standing straight, because everyone in this family says that.
-    니키: 똑바로 서 있어요. 이 집안 사람들은 다 그 말만 해요.
+042. NICKY: I'm standing straight, the way everyone in this family keeps telling me to.
+    니키: 똑바로 서 있어요. 이 집안 사람들이 다 그러라고 하잖아요.
 
 043. ASHBY: Mrs. Reardon, welcome back. You asked for a chair on the balcony, not the best one, but the one nobody else wants.
     애시비: 레이든 여사님, 다시 오신 걸 환영합니다. 발코니 의자를 부탁하셨죠. 제일 좋은 것 말고, 아무도 안 원하는 걸로요.
@@ -155,16 +155,16 @@
 047. ASHBY: Yes, ma'am, the cooks sat in it between shifts. Mr. Ruffin says his first boss used to eat his lunch in it, although mostly standing up.
     애시비: 네, 여사님. 요리사들이 근무 사이에 앉던 의자입니다. 러핀 씨 말로는 첫 상사가 거기서 점심을 드셨대요. 주로 서서 드셨지만요.
 
-048. ROSE: That's the one, because that's my husband's chair. He'd have sat in it and complained about the leg, and then he'd have fixed it with a folded bus transfer.
+048. ROSE: That's the one. That's my husband's chair. He'd have sat in it and complained about the leg, and then he'd have fixed it with a folded bus transfer.
     로즈: 그게 맞아. 그게 우리 남편 의자야. 거기 앉아서 다리 불평하다가, 접은 버스 환승권으로 고쳤을 거야.
 
 049. ASHBY: I took the liberty, ma'am, and there's a folded paper under the short leg. It's a Metro card from 2019 that Mr. Ocasio had in his wallet.
     애시비: 제가 알아서 해 두었습니다, 여사님. 짧은 다리 밑에 접은 종이가 있어요. 오카시오 씨 지갑에 있던 2019년 메트로 카드입니다.
 
-050. ROSE: Mr. Ashby, you've been talking to Gus, so admit it.
-    로즈: 애시비 씨, 거스랑 얘기했죠. 인정해요.
+050. ROSE: Mr. Ashby, admit it. You've been talking to Gus.
+    로즈: 애시비 씨, 인정해요. 거스랑 얘기했죠.
 
-051. ASHBY: Every Tuesday, ma'am, because he calls about the coffee, and we've become friends. He says I'm the only American who understands a chair.
+051. ASHBY: Every Tuesday, ma'am. He calls about the coffee, and we've become friends. He says I'm the only American who understands a chair.
     애시비: 매주 화요일이요, 여사님. 커피 때문에 전화하시는데, 친구가 됐습니다. 의자를 이해하는 미국인은 저뿐이라고 하세요.
 
 052. SAM: Dad, I'm home for the weekend, and I called first. Did you notice?
@@ -185,11 +185,11 @@
 057. DAN: What is it, Zoe? You can tell me right here.
     댄: 뭔데, 조이? 여기서 그냥 말해도 돼.
 
-058. ZOE: It's a job offer from the Bronx Defenders, as a public defender, starting in October, if I pass the bar. The exam is in three weeks.
-    조이: 브롱크스 디펜더스에서 국선변호인 일자리 제안이 왔어. 변호사 시험 붙으면 10월부터. 시험은 3주 뒤야.
+058. ZOE: It's a job offer from the public defender's office in the Bronx, starting in October, if I pass the bar. The exam is in three weeks.
+    조이: 브롱크스 국선변호인 사무소에서 일자리 제안이 왔어. 변호사 시험 붙으면 10월부터. 시험은 3주 뒤야.
 
-059. DAN: The Bronx Defenders? That's Eli's office, isn't it, in the Bronx?
-    댄: 브롱크스 디펜더스? 브롱크스에 있는 일라이 사무실 맞지?
+059. DAN: In the Bronx? That's Eli's office, isn't it?
+    댄: 브롱크스? 일라이 사무실 맞지?
 
 060. ZOE: Eli interviewed me, and he asked me one question that he said he stole from you: "When were you last wrong?"
     조이: 일라이가 면접 봤어. 아빠한테서 훔쳤다면서 질문 하나 했어. "마지막으로 틀렸던 게 언제예요?"
@@ -203,31 +203,31 @@
 063. ELENA: You were fourteen, and you said he'd never leave because he loved winning too much.
     엘레나: 너 열네 살이었지. 아빠는 이기는 걸 너무 좋아해서 절대 안 떠날 거라고 했잖아.
 
-064. ZOE: I was wrong, because he left and lost a lot, and then he won a different thing. That's not an answer, Dad, it's a compliment, so don't make it weird.
+064. ZOE: I was wrong. He left, and he lost a lot, and then he won something different. That's not an answer, Dad. It's a compliment, so don't make it weird.
     조이: 내가 틀렸어. 아빠는 떠났고, 많이 잃었고, 그다음 다른 걸 얻었지. 그건 대답이 아니야, 아빠. 칭찬이야. 이상하게 만들지 마.
 
 065. DAN: I won't make it weird, Zoe, I promise you that.
     댄: 이상하게 안 만들게, 조이. 약속할게.
 
-066. KEVIN: He's going to make it weird, trust me, he always does.
+066. KEVIN: He's going to make it weird. Trust me, he always does.
     케빈: 형 이상하게 만들 거야. 장담해. 늘 그러잖아.
 
-067. TORRES: Knock, knock, it's the vice president and her mother. We came from the Naval Observatory, because my mother wanted to see the balcony before she grades it.
+067. TORRES: Knock, knock, it's the vice president and her mother. We came from the Naval Observatory. My mother wanted to see the balcony before she grades it.
     토레스: 똑똑, 부통령이랑 어머니예요. 해군 관측소에서 왔어요. 엄마가 점수 매기기 전에 발코니를 보고 싶대서요.
 
-068. LUPE: Señora Rose, here are lemons from Yuma, for the voices, because this house talks too much.
+068. LUPE: Señora Rose, here are lemons from Yuma, for the voices. This house talks too much.
     루페: 로즈 여사, 유마에서 가져온 레몬이에요. 목소리를 위해서요. 이 집은 말이 너무 많아요.
 
-069. ROSE: Lupe, I brought pastitsio for the stomachs, because everyone in this house forgets to eat.
+069. ROSE: Lupe, I brought pastitsio for the stomachs. Everyone in this house forgets to eat.
     로즈: 루페, 난 배를 위해 파스티치오 가져왔어. 이 집 사람들은 다 먹는 걸 잊어.
 
-070. TORRES: Dan, it's been three days since anyone tried to fight me in the Senate, so I'm bored. I broke three ties this year, and I want a fourth.
-    토레스: 댄, 상원에서 누가 나한테 싸움 건 지 사흘 됐어요. 심심해요. 올해 결정 투표를 세 번 했는데, 네 번째를 원해요.
+070. TORRES: Dan, nobody's tried to fight me in the Senate for three days, and I'm bored. I broke three ties this year, and I want a fourth.
+    토레스: 댄, 상원에서 사흘째 아무도 나한테 싸움을 안 걸어서 심심해요. 올해 결정 투표를 세 번 했는데, 네 번째를 원해요.
 
 071. DAN: There was Okonjo and the housing bill motion, and what else?
     댄: 오콘조, 주거 법안 동의안, 그리고 또 뭐였죠?
 
-072. TORRES: It was a resolution about national pickle day, so don't ask. It was a tie, and I voted yes, and my mother gave me an A for it.
+072. TORRES: It was a resolution about National Pickle Day. Don't ask. It was a tie, and I voted yes, and my mother gave me an A for it.
     토레스: 국가 피클의 날 결의안이에요. 묻지 마요. 동수라서 찬성했는데, 엄마가 A를 주셨어요.
 
 073. LUPE: The pickles were a joke, but she took it seriously, and that's an A.
@@ -236,11 +236,11 @@
 074. DAN: Mrs. Torres, since you're here, what's my grade after six months?
     댄: 토레스 여사님, 오신 김에, 6개월 지난 제 점수는요?
 
-075. LUPE: Mr. President, you know the rule: A is when it's finished, and you're not finished. It's B-plus, the same as in my kitchen in Yuma, because you haven't gone down or up. Stay there for a while, because it's not bad.
-    루페: 대통령님, 규칙 아시잖아요. A는 끝났을 때고, 아직 안 끝나셨어요. 유마 부엌에서랑 같은 B플러스예요. 내려가지도 올라가지도 않으셨죠. 한동안 거기 계세요. 나쁘지 않아요.
+075. LUPE: Mr. President, you know the rule: A is when it's finished, and you're not finished. It's B-plus, the same as in my kitchen in Yuma, since you haven't gone up or down. Stay there for a while. It's not bad.
+    루페: 대통령님, 규칙 아시잖아요. A는 끝났을 때고, 아직 안 끝나셨어요. 유마 부엌에서랑 같은 B플러스예요. 올라가지도 내려가지도 않으셨으니까요. 한동안 거기 계세요. 나쁘지 않아요.
 
-076. ROSE: B-plus? Lupe, you're generous, because I'd give him a B, since he doesn't eat.
-    로즈: B플러스? 루페, 후하네. 난 B 줄 거야. 안 먹으니까.
+076. ROSE: B-plus is generous, Lupe. I'd give him a B, since he doesn't eat.
+    로즈: B플러스면 후하네, 루페. 난 B 줄 거야. 안 먹으니까.
 
 077. LUPE: Rose, he admitted three mistakes on television, and that's half a grade. I'm a mother, not a monster.
     루페: 로즈, 텔레비전에서 실수 세 개를 인정했잖아요. 그게 반 등급이에요. 난 엄마지 괴물이 아니에요.
@@ -251,20 +251,20 @@
 079. ZOE: You said it before I even asked, Agent Whitfield, and that's growth.
     조이: 제가 묻기도 전에 말하셨네요, 휘트필드 요원님. 성장했어요.
 
-080. WHITFIELD: I've learned, ma'am, because you always ask, every single time.
+080. WHITFIELD: I've learned, ma'am, since you ask every single time.
     휘트필드: 배웠습니다. 매번 꼭 물으시니까요.
 
-081. ROSE: Danny, help me to my chair, but not by the arm, by the elbow, because your father always took the elbow.
+081. ROSE: Danny, help me to my chair, but by the elbow, not the arm. Your father always took the elbow.
     로즈: 대니, 의자까지 데려다줘. 팔 말고 팔꿈치. 네 아버지는 늘 팔꿈치를 잡았어.
 
-082. DAN: By the elbow, there you go. Is it okay? Does it rock?
-    댄: 팔꿈치로, 됐다. 괜찮아? 흔들려?
+082. DAN: There you go, by the elbow. Is it okay, or does it rock?
+    댄: 자, 팔꿈치로. 괜찮아? 흔들려?
 
-083. ROSE: It rocks, but a little less with the Metro card, and it's perfect. Now go stand by your wife, because that's your spot, not by me.
+083. ROSE: It rocks, but a little less with the Metro card, and it's perfect. Now go stand by your wife. That's your spot, not next to me.
     로즈: 흔들려. 메트로 카드 때문에 조금 덜. 완벽해. 이제 가서 네 아내 옆에 서. 거기가 네 자리야. 내 옆 말고.
 
-084. GUS: Hello? Hello? Is this working? Mrs. Kalogeropoulos, hold the phone straight! Mr. President, Happy Fourth from the diner!
-    거스: 여보세요? 여보세요? 이거 되는 거야? 칼로게로풀로스 부인, 전화 똑바로 들어! 대통령님, 다이너에서 독립기념일 축하해!
+084. GUS: Hello? Can anybody hear me? Mrs. Kalogeropoulos, hold the phone straight! Mr. President, Happy Fourth from the diner!
+    거스: 여보세요? 누구 들려? 칼로게로풀로스 부인, 전화 똑바로 들어! 대통령님, 다이너에서 독립기념일 축하해!
 
 085. DAN: Gus! You're actually open on the Fourth of July?
     댄: 거스! 독립기념일에 진짜 문 열었어요?
@@ -281,8 +281,8 @@
 089. ROSE: Vernon told you about the chair, didn't he, Gus?
     로즈: 버넌이 의자 얘기 했구나, 그렇지, 거스?
 
-090. GUS: Vernon tells me everything every Tuesday, because he's the only man in Washington who calls me back. Mr. President, the usual?
-    거스: 버넌은 매주 화요일 나한테 다 말해 줘. 워싱턴에서 나한테 답전하는 유일한 사람이거든. 대통령님, 늘 먹던 거?
+090. GUS: Vernon tells me everything every Tuesday. He's the only man in Washington who calls me back. Mr. President, the usual?
+    거스: 버넌은 매주 화요일 나한테 다 말해 줘. 워싱턴에서 나한테 답전하는 유일한 사람이야. 대통령님, 늘 먹던 거?
 
 091. DAN: I'd love the usual, Gus, but I can't get it here.
     댄: 늘 먹던 거 정말 먹고 싶어요, 거스. 근데 여기선 못 먹어요.
@@ -293,8 +293,8 @@
 093. DAN: You'll keep my booth empty every single Sunday, Gus?
     댄: 일요일마다 제 부스를 비워 두겠다고요, 거스?
 
-094. GUS: It's your father's booth and your booth, so somebody has to keep it warm, not hot, warm. Here they go, the fireworks, because ours started early, since Astoria doesn't wait for Washington.
-    거스: 네 아버지 부스고 네 부스야. 누군가 따뜻하게 지켜야지. 뜨겁게 말고 따뜻하게. 시작한다, 불꽃놀이. 여긴 일찍 시작했어. 애스토리아는 워싱턴을 안 기다리거든.
+094. GUS: It's your father's booth and your booth, so somebody has to keep it warm. Not hot, warm. Here they go, the fireworks! Ours started early, since Astoria doesn't wait for Washington.
+    거스: 네 아버지 부스고 네 부스야. 누군가 따뜻하게 지켜야지. 뜨겁게 말고 따뜻하게. 시작한다, 불꽃놀이! 여긴 일찍 시작했어. 애스토리아는 워싱턴을 안 기다리거든.
 
 095. ROSE: See? Astoria's are better, like I told you they'd be.
     로즈: 봐? 애스토리아 게 더 좋잖아. 내가 그럴 거라고 했지.
@@ -314,14 +314,14 @@
 100. NICKY: That's better than Astoria, Grandma, sorry.
     니키: 저건 애스토리아보다 좋아요, 할머니. 죄송해요.
 
-101. ROSE: Nicky, you're a cadet now, so you should know not to argue with a witness.
-    로즈: 니키, 이제 생도니까 증인이랑 다투면 안 된다는 걸 알아야지.
+101. ROSE: Nicky, you're a cadet now. You should know better than to argue with a witness.
+    로즈: 니키, 이제 생도니까 증인이랑 다투면 안 된다는 것쯤은 알아야지.
 
-102. KEVIN: She's right, because you should never argue with a witness, especially that one.
+102. KEVIN: She's right. Never argue with a witness, especially that one.
     케빈: 할머니 말이 맞아. 증인이랑은 절대 다투지 마. 특히 저 증인이랑은.
 
-103. ELENA: Danny, come here and stand by me, because your mother said so.
-    엘레나: 대니, 이리 와서 내 옆에 서. 어머님이 그러라고 하셨잖아.
+103. ELENA: Danny, come here and stand by me, the way your mother said.
+    엘레나: 대니, 이리 와서 내 옆에 서. 어머님 말씀대로.
 
 104. DAN: I'm here, right next to you, like Ma said.
     댄: 여기 있어. 엄마 말대로 바로 당신 옆에.
@@ -362,23 +362,23 @@
 116. DAN: That's Ma's line, the one from the blank page in the memoir.
     댄: 그거 엄마 대사잖아. 회고록 빈 페이지에 있는 거.
 
-117. ELENA: Your mother has the best lines, but she just doesn't put them in speeches.
+117. ELENA: Your mother has the best lines. She just doesn't put them in speeches.
     엘레나: 어머님 대사가 제일 좋아. 연설에 안 넣으실 뿐이지.
 
-118. ROSE: I heard that, because I'm old, but I'm not deaf.
-    로즈: 다 들었어. 늙었지만 귀먹진 않았어.
+118. ROSE: I heard that. I may be old, but I'm not deaf.
+    로즈: 다 들었어. 늙었을지는 몰라도 귀먹진 않았어.
 
-119. ROSE: Danny, come here and bend down, because I want to say something, not for the agents and not for Lupe.
+119. ROSE: Danny, come here and bend down. I want to say something, and it's not for the agents or for Lupe.
     로즈: 대니, 이리 와서 몸 좀 숙여. 할 말 있어. 요원들 들으라는 것도, 루페 들으라는 것도 아니야.
 
-120. LUPE: I'm not listening, Rose, because I'm grading the fireworks, and the gold one is an A-minus.
+120. LUPE: I'm not listening, Rose. I'm grading the fireworks, and the gold one is an A-minus.
     루페: 안 들어요, 로즈. 불꽃놀이 점수 매기는 중이에요. 금색 건 A마이너스예요.
 
 121. ROSE: Six months ago, I put your father's Bible in Elena's hands, and you put your hand on his page. I watched from section four, and it was so cold my teeth were talking.
     로즈: 6개월 전에 네 아버지 성경을 엘레나 손에 줬고, 넌 그 쪽에 손을 얹었지. 4구역에서 봤는데, 너무 추워서 이가 덜덜 떨렸어.
 
-122. DAN: I remember that day, because Kevin gave you his gloves.
-    댄: 그날 기억나. 케빈이 장갑 줬잖아.
+122. DAN: I remember that day. Kevin gave you his gloves halfway through.
+    댄: 그날 기억나. 케빈이 중간에 장갑 줬잖아.
 
 123. ROSE: Here's what I didn't tell you: your father folded that page in 1985, the week you were born.
     로즈: 말 안 한 게 있어. 네 아버지가 그 쪽을 1985년, 네가 태어난 주에 접었어.
@@ -392,7 +392,7 @@
 126. DAN: Ma, why didn't you ever tell me?
     댄: 엄마, 왜 한 번도 말 안 했어?
 
-127. ROSE: Because it was a time to keep silence, but now you've had six months in this house, so now it's a time to speak. That's how I decided.
+127. ROSE: Because it was a time to keep silence. Now you've had six months in this house, so it's a time to speak. That's how I decided.
     로즈: 잠잠할 때였으니까. 근데 이제 이 집에서 6개월을 지냈으니 말할 때야. 그렇게 정했어.
 
 128. DAN: Ma, I was born in 1984, though, not 1985.
@@ -422,11 +422,11 @@
 136. ROSE: I heard that too, Zoe, every word of it.
     로즈: 그것도 들었어, 조이. 한 마디도 안 빼고.
 
-137. KEVIN: Danny, look at Ma, because she's crying, but she says it's the smoke.
-    케빈: 형, 엄마 봐. 울고 계셔. 연기 때문이래.
+137. KEVIN: Danny, look at Ma. She's crying, although she says it's the smoke.
+    케빈: 형, 엄마 봐. 울고 계셔. 연기 때문이라고 하시지만.
 
-138. ROSE: It's the smoke, and it's the chair, because the chair rocks.
-    로즈: 연기 때문이야. 그리고 의자 때문이고. 의자가 흔들리잖아.
+138. ROSE: It's the smoke, and it's the chair, which rocks.
+    로즈: 연기 때문이야. 그리고 흔들리는 의자 때문이고.
 
 139. ELENA: Danny, for one night, nothing is wrong, because Aisha said so, and I believe her the first time.
     엘레나: 대니, 하룻밤은 아무 문제 없어. 아이샤가 그랬잖아. 난 아이샤를 첫 번째에 믿어.
@@ -437,11 +437,11 @@
 141. WHITFIELD: Sir.
     휘트필드: 대통령님.
 
-142. DAN: Agent Whitfield? What is it?
-    댄: 휘트필드 요원? 무슨 일이에요?
+142. DAN: What is it, Agent Whitfield?
+    댄: 무슨 일이에요, 휘트필드 요원?
 
-143. WHITFIELD: Sir, the national security adviser is inside, in the hallway, and she's asking for you. She didn't call ahead, because she drove herself.
-    휘트필드: 대통령님, 국가안보보좌관이 안 복도에 와 계십니다. 대통령님을 찾으십니다. 미리 연락 없이 직접 운전해서 오셨습니다.
+143. WHITFIELD: Sir, the national security adviser is inside, in the hallway, and she's asking for you. She drove herself here, and she didn't call ahead.
+    휘트필드: 대통령님, 국가안보보좌관이 안 복도에 와 계십니다. 대통령님을 찾으십니다. 직접 운전해서 오셨고, 미리 연락도 없었습니다.
 
 144. ELENA: Danny.
     엘레나: 대니.
@@ -455,7 +455,7 @@
 147. DAN: I ate, Ma, a piece of pastitsio, in that order.
     댄: 먹었어, 엄마. 파스티치오 한 조각. 그 순서로.
 
-148. MCALLISTER: Mr. President, I'm sorry, because I know what tonight is. I wouldn't be here if hope were a plan.
+148. MCALLISTER: Mr. President, I'm sorry. I know what tonight is. I wouldn't be here if hope were a plan.
     매캘리스터: 대통령님, 죄송합니다. 오늘 밤이 어떤 밤인지 압니다. 희망이 계획이었다면 여기 오지 않았을 겁니다.
 
 149. MCALLISTER: Mr. President, we have a situation in the Strait of Kessa.
