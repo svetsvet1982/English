@@ -14,7 +14,7 @@
 
 ## 대본
 
-001. WES: Senator, look outside, because that's not snow. It's freezing rain, which falls as water and turns to ice the second it touches anything.
+001. WES: Senator, look outside, and you'll see that's not snow. It's freezing rain, which falls as water and turns to ice the second it touches anything.
     웨스: 의원님, 밖을 보세요. 저건 눈이 아니에요. 어는 비예요. 물로 떨어졌다가 뭐든 닿는 순간 얼음이 돼요.
 
 002. DAN: The trees look like they're made of glass, and it's beautiful.
@@ -56,7 +56,7 @@
 014. AISHA: Dan, Cole is still ahead by nine, so we can't just disappear for three days.
     아이샤: 댄, 콜이 아직 9포인트 앞서요. 사흘 동안 그냥 사라질 순 없어요.
 
-015. DAN: Nobody is coming to a rally in an ice storm, and if they do, they shouldn't. We cancel, and then we find out what people need, so tell the organizers to stay off the roads tonight.
+015. DAN: Nobody is coming to a rally in an ice storm, and if they do, they shouldn't. We cancel, and then we find out what people need. Tell the organizers to stay off the roads tonight.
     댄: 얼음 폭풍에 집회 오는 사람은 없어. 온다 해도 오면 안 되고. 취소하고, 사람들한테 뭐가 필요한지 알아보자. 조직책들한테 오늘 밤엔 도로에 나가지 말라고 해.
 
 016. MARTY: Kid, I'm in Queens, where it's raining, and I'm going to say one thing: don't make it a photo op.
@@ -81,9 +81,9 @@
     듀언: 의원님, 오셨네요. 이 날씨에? 워털루에서 오는 길이 스케이트장이에요. 도랑에 빠진 차를 세 대나 봤어요.
 
 023. DAN: Wes drives like Iowa. Duane, what do you need?
-    댄: 웨스는 아이오와식으로 운전해요. 듀에인, 뭐가 필요해요?
+    댄: 웨스는 아이오와식으로 운전해요. 듀언, 뭐가 필요해요?
 
-024. DUANE: We need everything, because the whole town lost power at four a.m.
+024. DUANE: We need everything. The whole town lost power at four a.m.
     듀언: 전부 다요. 새벽 네 시에 마을 전체가 정전됐어요.
 
 025. DAN: The whole town?
@@ -104,26 +104,26 @@
 030. DAN: What about food for forty-two people?
     댄: 42명 먹을 음식은요?
 
-031. MARLENE: I'm making pancakes on the gas griddle, because that still works.
+031. MARLENE: I'm making pancakes on the gas griddle, which still works.
     말린: 가스 철판에 팬케이크 굽고 있어요. 그건 아직 돼요.
 
-032. DAN: Marlene, give me the spatula, because I know the rule: flip when the bubbles stop.
+032. DAN: Marlene, give me the spatula. I know the rule: flip when the bubbles stop.
     댄: 말린, 뒤집개 주세요. 규칙 알아요. 거품이 멈추면 뒤집기.
 
 033. MARLENE: You burned nine in March, and I counted. Okay, you can have it, but don't press them.
     말린: 3월에 아홉 개 태웠잖아요. 제가 셌어요. 좋아요, 드릴게요. 누르지만 마세요.
 
-034. CARRIE: Senator, I figured you'd be here, because Wes texted me, then Duane, then Marlene.
-    캐리: 의원님, 여기 계실 줄 알았어요. 웨스가 문자 했고, 그다음 듀에인, 그다음 말린이요.
+034. CARRIE: Senator, I figured you'd be here. Wes texted me, then Duane, then Marlene.
+    캐리: 의원님, 여기 계실 줄 알았어요. 웨스가 문자 했고, 그다음 듀언, 그다음 말린이요.
 
-035. DAN: Congresswoman, this is your district, so tell me what you need. I'm not here as a senator but as a volunteer.
+035. DAN: Congresswoman, this is your district. Tell me what you need. I'm not here as a senator but as a volunteer.
     댄: 하원의원님, 여긴 의원님 지역구예요. 뭐가 필요한지 말해 주세요. 전 상원의원이 아니라 자원봉사자로 왔어요.
 
 036. CARRIE: Then here's the problem. There are about nine hundred people in this town and the farms around it, and some of them are eighty and alone. Their phones are dead, so we don't know who's okay.
     캐리: 그럼 문제는 이거예요. 이 마을이랑 주변 농장에 9백 명쯤 사는데, 그중엔 여든 넘어 혼자 사는 분도 있어요. 전화가 다 끊겨서 누가 괜찮은지 몰라요.
 
-037. WES: Senator, we know, because we know where everybody lives.
-    웨스: 의원님, 우린 알아요. 누가 어디 사는지 알거든요.
+037. WES: Senator, we can find out. We know where everybody lives.
+    웨스: 의원님, 우린 알아낼 수 있어요. 누가 어디 사는지 알거든요.
 
 038. DAN: How do you know that, Wes, when the phones are dead?
     댄: 전화가 다 끊겼는데 그걸 어떻게 알아, 웨스?
@@ -162,9 +162,9 @@
     준: 애리조나가 전선 수리공 40명을 보낸대요. 전력 작업자들이요. 상호 지원으로요.
 
 050. DAN: Mutual aid? Explain it for Duane, since he's listening.
-    댄: 상호 지원? 듀에인한테 설명해 줘. 듣고 있어.
+    댄: 상호 지원? 듀언한테 설명해 줘. 듣고 있어.
 
-051. JUNE: States have agreements, so when one state has a disaster, other states send workers and trucks. Arizona doesn't have ice, but it has linemen who climb poles.
+051. JUNE: States have agreements: when one state has a disaster, other states send workers and trucks. Arizona doesn't have ice, but it has linemen who climb poles.
     준: 주들끼리 협약이 있어요. 한 주에 재난이 나면 다른 주들이 인력이랑 트럭을 보내요. 애리조나엔 얼음은 없지만 전봇대 타는 수리공은 있죠.
 
 052. MARLENE: Forty linemen from Arizona? I'm going to need more pancake mix, a lot more.
@@ -182,7 +182,7 @@
 056. JUNE: That's what I said, and she laughed and hung up.
     준: 저도 그렇게 말했어요. 웃으면서 끊더라고요.
 
-057. WES: Cole's in Des Moines at a shelter, and he brought a camera crew, so it's on the news.
+057. WES: Cole's in Des Moines at a shelter, and he brought a camera crew. It's on the news.
     웨스: 콜은 디모인 대피소에 있어요. 촬영팀을 데려왔어요. 뉴스에 나와요.
 
 058. MARLENE: Is he serving pancakes on TV, with an apron?
@@ -191,7 +191,7 @@
 059. WES: He's holding a box of blankets for the camera, and then he hands it to somebody else.
     웨스: 카메라 앞에서 담요 상자를 들고 있어요. 그러고는 다른 사람한테 넘겨요.
 
-060. DAN: Leave him alone, Wes, because he's helping too, and the cameras are his business.
+060. DAN: Leave him alone, Wes. He's helping too, and the cameras are his business.
     댄: 그냥 둬, 웨스. 그 사람도 돕는 거야. 카메라는 그 사람 일이고.
 
 061. WES: Senator, it's three a.m., and this is the Ostrander place, the dairy. The phone line's been dead since noon, and Mrs. Ostrander is eighty-eight.
@@ -203,7 +203,7 @@
 063. LUIS: Who's there? Hello? We have a generator in the barn for the cows, but not for the house, and the house is cold.
     루이스: 누구세요? 여보세요? 헛간에 소들 쓸 발전기는 있는데 집엔 없어요. 집이 추워요.
 
-064. DAN: My name is Dan, and I'm a volunteer. We brought a heater and a small generator, so is Mrs. Ostrander inside?
+064. DAN: My name is Dan, and I'm a volunteer. We brought a heater and a small generator. Is Mrs. Ostrander inside?
     댄: 제 이름은 댄이고 자원봉사자예요. 난로랑 작은 발전기를 가져왔어요. 오스트랜더 부인 안에 계세요?
 
 065. LUIS: She's inside, but she won't leave. We milked the cows at midnight.
@@ -218,8 +218,8 @@
 068. DAN: Cows have Tuesdays, as a man named Tomás told me in Iowa in 2034.
     댄: 소한텐 화요일이 있다. 2034년에 아이오와에서 토마스라는 사람이 그러더군요.
 
-069. LUIS: Tomás from Waterloo? I know Tomás, because everybody knows Tomás. Come in, and watch the steps, because they're ice.
-    루이스: 워털루의 토마스요? 토마스 알아요. 다들 알아요. 들어오세요. 계단 조심하세요. 얼음이에요.
+069. LUIS: Tomás from Waterloo? I know Tomás, and everybody knows Tomás. Come in, and watch the steps, because they're solid ice.
+    루이스: 워털루의 토마스요? 토마스 알아요. 다들 알아요. 들어오세요. 계단 조심하세요. 꽁꽁 얼었어요.
 
 070. EDITH: Who are you? Luis, who is this man at three in the morning?
     이디스: 누구요? 루이스, 새벽 세 시에 이 남자는 누구야?
@@ -239,7 +239,7 @@
 075. DAN: Right here?
     댄: 여기요?
 
-076. EDITH: Right there, because it's the warmest chair in the house, or it was.
+076. EDITH: Right there. It's the warmest chair in the house, or it was.
     이디스: 거기. 집에서 제일 따뜻한 의자야. 따뜻했었지.
 
 077. KAYLEE: Grandma? Who's here? I heard a truck. Oh my God, is that the senator from TV?
@@ -248,7 +248,7 @@
 078. DAN: I'm a volunteer tonight. Wes, hand me the cord. Kaylee, is it? Is there an outlet near the window?
     댄: 오늘 밤엔 자원봉사자예요. 웨스, 전선 줘. 케일리 맞지? 창문 근처에 콘센트 있어요?
 
-079. KAYLEE: It's behind the plant. Sorry, but I'm just going to film this for my friends, because nobody will believe me.
+079. KAYLEE: It's behind the plant. Sorry, but I'm going to film this for my friends. Nobody will believe me.
     케일리: 화분 뒤에요. 죄송한데 이거 찍을게요. 친구들 보여 주려고요. 아무도 안 믿을 거예요.
 
 080. WES: Senator, she's filming.
@@ -269,19 +269,19 @@
 085. DAN: It'll run for twelve hours on this tank, and Wes will bring more gas at noon. Luis, do you need anything for the barn?
     댄: 이 통이면 열두 시간 돌아가요. 웨스가 정오에 연료를 더 가져올 거예요. 루이스, 헛간에 필요한 건 없어요?
 
-086. LUIS: We only need coffee, because we have to milk at five, then again at five p.m., and then again, ice or no ice.
+086. LUIS: We only need coffee. We have to milk at five, then again at five p.m., and then again, ice or no ice.
     루이스: 커피만요. 다섯 시에 짜야 하고, 오후 다섯 시에 또, 그다음에 또요. 얼음이 있든 없든요.
 
 087. DAN: Then I'm staying until five, and I'll make the coffee. It'll be terrible.
     댄: 그럼 다섯 시까지 있을게요. 커피는 제가 탈게요. 끔찍할 거예요.
 
-088. KAYLEE: Grandma, he's making coffee on the camping stove, and Luis is laughing at him, because he's using the wrong pot.
-    케일리: 할머니, 저 사람 캠핑 버너로 커피 타고 있어. 루이스가 웃고 있어. 냄비를 잘못 골랐대.
+088. KAYLEE: Grandma, he's making coffee on the camping stove, and Luis is laughing at him for using the wrong pot.
+    케일리: 할머니, 저 사람 캠핑 버너로 커피 타고 있어. 냄비를 잘못 골라서 루이스가 웃고 있어.
 
-089. EDITH: Let him, because men have to learn somewhere. My husband learned at sixty.
+089. EDITH: Let him. Men have to learn somewhere, and my husband learned at sixty.
     이디스: 그냥 둬. 남자들도 어디선가 배워야지. 우리 남편은 예순에 배웠어.
 
-090. EDITH: Young man, you're not from here, because I can hear it. Where are you from?
+090. EDITH: Young man, you're not from here. I can hear it. Where are you from?
     이디스: 젊은이, 여기 사람 아니지. 말투로 알아. 어디서 왔어?
 
 091. DAN: I'm from Queens, New York, where my father drove a bus.
@@ -296,14 +296,14 @@
 094. DAN: The engine's running? Wes, is the truck in a garage?
     댄: 시동이 걸려 있다고? 웨스, 트럭이 차고 안에 있어?
 
-095. WES: No, it's outside in the open, so he's okay. He's just keeping warm, since the house has been dark since Saturday.
+095. WES: No, it's outside in the open, so he's okay. He's just keeping warm. The house has been dark since Saturday.
     웨스: 아니요, 밖에 탁 트인 데 있어요. 괜찮아요. 그냥 몸 녹이시는 거예요. 토요일부터 집이 정전이라서요.
 
 096. GENE: Senator, you're early, but I knew you'd come, because you always pay for your own eggs and you always show up.
     진: 의원, 일찍 왔구먼. 올 줄 알았소. 당신은 늘 달걀값을 직접 내고, 늘 나타나니까.
 
-097. DAN: Gene, come to the Lions Club, because Duane has a generator, Marlene has pancakes and everyone's there.
-    댄: 진, 라이언스 클럽으로 가요. 듀에인한테 발전기 있고, 말린은 팬케이크 굽고, 다들 거기 있어요.
+097. DAN: Gene, come to the Lions Club. Duane has a generator, Marlene has pancakes and everyone's there.
+    댄: 진, 라이언스 클럽으로 가요. 듀언한테 발전기 있고, 말린은 팬케이크 굽고, 다들 거기 있어요.
 
 098. GENE: I'm not leaving, because Marian's in this house, with her pictures and her kitchen. If I leave, it's empty, so I've been sitting in the truck since Saturday where I can see the windows.
     진: 안 가. 이 집에 매리언이 있어. 그 사람 사진이랑 부엌이. 내가 떠나면 텅 비어. 그래서 토요일부터 창문이 보이는 트럭에 앉아 있는 거요.
@@ -311,19 +311,19 @@
 099. DAN: Since Saturday? Gene, it's Monday.
     댄: 토요일부터요? 진, 오늘 월요일이에요.
 
-100. GENE: I go in to use the bathroom and check the pipes, and then I come back to the truck, because it's warm and it has the radio. I'm listening to the farm report.
+100. GENE: I go in to use the bathroom and check the pipes, and then I come back to the truck. It's warm, and it has the radio. I'm listening to the farm report.
     진: 화장실 쓰고 수도관 확인하러 들어갔다가 다시 트럭으로 와. 따뜻하고 라디오도 있거든. 농업 소식 듣는 중이오.
 
 101. DAN: Can I sit with you for a while, Gene?
     댄: 잠깐 같이 앉아 있어도 돼요, 진?
 
-102. GENE: It's a truck, so there's room. Get in and close the door, because you're letting the heat out.
+102. GENE: It's a truck, so there's room. Get in and close the door. You're letting the heat out.
     진: 트럭이니까 자리 있소. 타고 문 닫아요. 열기 빠져나가잖아.
 
-103. DAN: I'm not going to try to fix it, Gene, so I'm just going to sit here.
-    댄: 고치려고 안 할게요, 진. 그냥 여기 앉아 있을게요.
+103. DAN: I'm not going to try to fix it, Gene. I'm just going to sit here with you.
+    댄: 고치려고 안 할게요, 진. 그냥 여기 같이 앉아 있을게요.
 
-104. GENE: Good, because everybody wants to fix it, like my grandson, the county and the nice lady from the church. I don't need fixing, I need somebody to listen to the farm report with me.
+104. GENE: Good. Everybody wants to fix it: my grandson, the county and the nice lady from the church. I don't need fixing. I need somebody to listen to the farm report with me.
     진: 잘됐소. 다들 고치려고 들거든. 손자도, 카운티도, 교회 친절한 아주머니도. 난 고쳐질 필요 없어. 같이 농업 소식 들어 줄 사람이 필요한 거지.
 
 105. DAN: What does the farm report say this morning?
@@ -335,19 +335,19 @@
 107. DAN: Arizona doesn't do easy.
     댄: 애리조나는 쉬운 걸 안 하죠.
 
-108. GENE: Iowa doesn't do easy either, but we just don't say it on TV. You were at the Ostrander place last night, because Edith called my grandson on a neighbor's phone.
-    진: 아이오와도 쉬운 걸 안 해. 그냥 TV에서 말을 안 할 뿐이지. 어젯밤 오스트랜더네 갔었다며. 에디스가 이웃 전화로 내 손자한테 전화했어.
+108. GENE: Iowa doesn't do easy either, but we just don't say it on TV. You were at the Ostrander place last night. Edith called my grandson on a neighbor's phone.
+    진: 아이오와도 쉬운 걸 안 해. 그냥 TV에서 말을 안 할 뿐이지. 어젯밤 오스트랜더네 갔었다며. 이디스가 이웃 전화로 내 손자한테 전화했어.
 
 109. DAN: Is she okay, after a night like that?
     댄: 그런 밤을 보내고 괜찮으세요?
 
 110. GENE: She's warm. She said a bus driver's boy made terrible coffee for Luis at three a.m., and she said it twice, although Edith never says anything twice, not even at her wedding.
-    진: 따뜻하대. 버스 기사 아들이 새벽 세 시에 루이스한테 끔찍한 커피를 타 줬다고 하더군. 두 번이나 말했어. 에디스는 뭐든 두 번 말하는 법이 없는데. 자기 결혼식에서도.
+    진: 따뜻하대. 버스 기사 아들이 새벽 세 시에 루이스한테 끔찍한 커피를 타 줬다고 하더군. 두 번이나 말했어. 이디스는 뭐든 두 번 말하는 법이 없는데. 자기 결혼식에서도.
 
 111. DAN: Gene, I promised I wouldn't fix it, but will you come to the Lions Club for dinner? It's just dinner, and then you can come back to the truck, and I'll drive you myself, slowly.
     댄: 진, 고치지 않겠다고 약속했죠. 근데 라이언스 클럽에서 저녁만 드실래요? 그냥 저녁이요. 그다음엔 트럭으로 돌아오시면 돼요. 제가 직접 천천히 모셔다드릴게요.
 
-112. GENE: That's not fixing, that's dinner. Okay, because Marian would want me to eat Marlene's pancakes and complain about them.
+112. GENE: That's not fixing, that's dinner. Okay. Marian would want me to eat Marlene's pancakes and complain about them.
     진: 그건 고치는 게 아니라 저녁이지. 좋소. 매리언이라면 내가 말린 팬케이크를 먹고 불평하길 바랐을 거요.
 
 113. JUNE: Dan, I didn't film anything, I promise, but you need to see this.
@@ -357,7 +357,7 @@
     댄: 뭔데, 준? 누가 다쳤어?
 
 115. JUNE: Kaylee Ostrander posted her video at six this morning. It's forty-one seconds of you plugging in a heater behind a plant at three a.m., and Edith says, "That's very nice."
-    준: 케일리 오스트랜더가 오늘 아침 여섯 시에 영상을 올렸어요. 41초짜리요. 의원님이 새벽 세 시에 화분 뒤에서 난로 플러그 꽂는 장면이요. 에디스가 "정말 좋다"고 해요.
+    준: 케일리 오스트랜더가 오늘 아침 여섯 시에 영상을 올렸어요. 41초짜리요. 의원님이 새벽 세 시에 화분 뒤에서 난로 플러그 꽂는 장면이요. 이디스가 "정말 좋다"고 해요.
 
 116. DAN: She posted it? I said she could film, but I didn't think she'd post it.
     댄: 올렸다고? 찍어도 된다고 했지, 올릴 줄은 몰랐어.
@@ -377,8 +377,8 @@
 121. GENE: You mean like a sixteen-year-old with a phone.
     진: 휴대폰 든 열여섯 살 같은 거로구먼.
 
-122. JUNE: And Kaylee's not doing interviews, because Edith told her not to, and Edith is very strict.
-    준: 그리고 케일리는 인터뷰 안 한대요. 에디스가 하지 말랬대요. 에디스가 아주 엄격하세요.
+122. JUNE: And Kaylee's not doing interviews. Edith told her not to, and Edith is very strict.
+    준: 그리고 케일리는 인터뷰 안 한대요. 이디스가 하지 말랬대요. 이디스가 아주 엄격하세요.
 
 123. DEV: Senator, it's Dev, with the bad news first. You lost three days in Iowa, while Cole held seven events and Torres held four, and you held none.
     데브: 의원님, 데브예요. 나쁜 소식부터요. 아이오와에서 사흘을 잃으셨어요. 콜은 행사 일곱 개, 토레스는 네 개를 했는데 의원님은 0개예요.
@@ -392,7 +392,7 @@
 126. DAN: Twenty-one?
     댄: 21?
 
-127. DEV: Torres is at sixteen and Pierce at eight, so it's four points, inside the margin, with three weeks to go.
+127. DEV: Torres is at sixteen and Pierce at eight. That's four points, inside the margin, with three weeks to go.
     데브: 토레스 16, 피어스 8이에요. 4포인트 차, 오차 범위 안이에요. 3주 남았고요.
 
 128. DAN: Inside the margin, with Cole.
@@ -414,10 +414,10 @@
     웨스: 두 명이요. 둘 다 괜찮아요. 한 명은 진의 손자인데, 할머니들 웃기려고 일부러 넘어졌대요.
 
 134. CARRIE: Senator, the power just came back on in Janesville, thanks to the Arizona linemen, and Duane is crying. Don't tell him I told you.
-    캐리: 의원님, 재인즈빌에 방금 전기 들어왔어요. 애리조나 수리공들 덕분에요. 듀에인이 울고 있어요. 제가 말했다고 하지 마세요.
+    캐리: 의원님, 재인즈빌에 방금 전기 들어왔어요. 애리조나 수리공들 덕분에요. 듀언이 울고 있어요. 제가 말했다고 하지 마세요.
 
 135. DAN: Duane cries? I thought only Lucia cried.
-    댄: 듀에인이 운다고요? 루시아만 우는 줄 알았는데.
+    댄: 듀언이 운다고요? 루시아만 우는 줄 알았는데.
 
 136. CARRIE: Everybody cries when the lights come on after three days. I want to tell you something before the caucus, but not here. It'll be Friday in Waterloo, on a stage.
     캐리: 사흘 만에 불이 들어오면 다들 울어요. 코커스 전에 말씀드리고 싶은 게 있어요. 여기선 말고요. 금요일에 워털루에서, 무대 위에서요.
@@ -425,17 +425,17 @@
 137. DAN: Carrie, freshmen don't endorse.
     댄: 캐리, 초선은 지지 선언을 안 하잖아요.
 
-138. CARRIE: I know the rule, because I wrote it down for Wes, but on Friday I'm going to break it.
+138. CARRIE: I know the rule. I wrote it down for Wes, but on Friday I'm going to break it.
     캐리: 그 규칙 알아요. 웨스한테 적어 줬거든요. 근데 금요일에 깰 거예요.
 
 139. DAN: Why?
     댄: 왜요?
 
-140. CARRIE: It's because of this week. Bring Gene, because he'll want to see it.
+140. CARRIE: Because of this week. Bring Gene. He'll want to see it.
     캐리: 이번 주 때문에요. 진도 데려오세요. 보고 싶어 하실 거예요.
 
 141. ELENA: Danny, you sound tired, like three days without sleep.
-    엘레나: 대니, 피곤해 보여. 사흘 못 잔 사람 같아.
+    엘레나: 대니, 목소리가 피곤하네. 사흘 못 잔 사람 같아.
 
 142. DAN: I slept in Gene's truck for two hours with the farm report on, and it was the best sleep of the campaign.
     댄: 진의 트럭에서 농업 소식 틀어 놓고 두 시간 잤어. 선거운동 기간 중 최고의 잠이었어.
@@ -450,19 +450,19 @@
     댄: 걔가 내 일에 대해 한 말 중에 제일 길다.
 
 146. DAN: Edith said her husband liked people who showed up.
-    댄: 에디스가 자기 남편은 나타나는 사람을 좋아했대.
+    댄: 이디스가 자기 남편은 나타나는 사람을 좋아했대.
 
 147. ELENA: So do I. What's the word of the day?
     엘레나: 나도 그래. 오늘의 단어는?
 
-148. DAN: June gave me two, because I missed yesterday: "eoreum," which means ice, and "iut," which means neighbor.
+148. DAN: June gave me two, since I missed yesterday: "eoreum," which means ice, and "iut," which means neighbor.
     댄: 준이 두 개 줬어. 어제 빼먹었거든. "얼음," 그리고 "이웃."
 
 149. ELENA: Ice and neighbor. That's the whole week.
     엘레나: 얼음이랑 이웃. 그게 이번 주 전부네.
 
 150. DAN: Let me say it plain. I canceled three rallies and lost three days in Iowa, and a sixteen-year-old filmed forty-one seconds I didn't plan. And my captains knocked on eleven thousand doors, not for votes, just to check.
-    댄: 쉽게 말할게. 집회 세 개를 취소했고 아이오와에서 사흘을 잃었어. 열여섯 살이 내가 계획하지 않은 41초를 찍었고. 그리고 우리 책임자들이 1만 1천 집 문을 두드렸어. 표 때문이 아니라 그냥 확인하려고.
+    댄: 쉽게 말할게요. 집회 세 개를 취소했고 아이오와에서 사흘을 잃었어요. 열여섯 살이 제가 계획하지 않은 41초를 찍었고요. 그리고 우리 책임자들이 1만 1천 집 문을 두드렸어요. 표 때문이 아니라 그냥 확인하려고요.
 
 ---
 ## 핵심 표현 정리 (낭독하지 않음)
