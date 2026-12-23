@@ -18,13 +18,13 @@
 001. ERIN: Flowers, and real ones, not from the gas station? Okay, Sam, sit down and tell me what you did.
     에린: 꽃이네. 주유소 거 말고 진짜 꽃. 좋아, 샘. 앉아. 무슨 짓 했어?
 
-002. SAM: I didn't do anything, I promise, it's just that Gloria told me to bring flowers.
+002. SAM: I didn't do anything, I promise. Gloria just told me to bring flowers.
     샘: 아무것도 안 했어. 약속해. 글로리아가 꽃 사 가라고 했을 뿐이야.
 
 003. ERIN: Gloria told you to bring flowers? Then it's about the house.
     에린: 글로리아가 꽃 사 가라고 했다고. 그럼 집 얘기네.
 
-004. SAM: Wait, how do you know that, when I haven't said a word?
+004. SAM: Wait, how do you know that? I haven't said a word.
     샘: 잠깐, 그걸 어떻게 알아? 나 아무 말도 안 했는데.
 
 005. ERIN: Because Gloria and I have lunch every other Thursday, and she told me the bank wants a list of personal assets. I've been waiting all week for you to bring it up.
@@ -48,7 +48,7 @@
 011. ERIN: Take your time. The flowers aren't going anywhere.
     에린: 천천히 해. 꽃이 어디 가는 것도 아니고.
 
-012. SAM: There's a guy in Brooklyn named Mateo who rides sixty miles a day in the rain so his daughter can be a vet someday. His motor dies every winter, and when it's dead, he doesn't eat, but ours didn't die.
+012. SAM: There's a guy in Brooklyn named Mateo who rides sixty miles a day in the rain so his daughter can be a vet someday. His motor dies every winter, and when it's dead, he doesn't eat. Ours didn't die.
     샘: 브루클린에 마테오라는 사람이 있어. 딸이 언젠가 수의사가 될 수 있게 빗속에서 하루 60마일을 달려. 그 사람 모터는 겨울마다 죽고, 모터가 죽으면 밥을 못 먹어. 근데 우리 건 안 죽었어.
 
 013. ERIN: Okay, I'm listening. Keep going, you're doing better than you think.
@@ -57,7 +57,7 @@
 014. SAM: There are thirty-six people in my building, and six of them are students Earl just hired, including a fifty-two-year-old guy who got laid off from a warehouse in October. If we fail, they're gone by February.
     샘: 우리 건물에 서른여섯 명이 있어. 그중 여섯은 얼이 막 뽑은 학생들이고, 한 명은 10월에 창고에서 잘린 쉰두 살 아저씨야. 우리가 실패하면 2월엔 다 없어.
 
-015. ERIN: Thirty-six, when I thought it was thirty-eight? What happened?
+015. ERIN: Thirty-six? I thought it was thirty-eight. What happened?
     에린: 서른여섯? 서른여덟인 줄 알았는데. 무슨 일 있었어?
 
 016. SAM: Two engineers left on Tuesday for Calloway, for double the money.
@@ -72,11 +72,11 @@
 019. ERIN: That sounds a lot like pride, Sam.
     에린: 그건 자존심처럼 들리는데, 샘.
 
-020. SAM: Some of it is, and I'm not going to lie to you, but here's the real reason, and it's the one I can't say at work.
+020. SAM: Some of it is, and I'm not going to lie to you. But here's the real reason, the one I can't say at work.
     샘: 일부는 그래. 거짓말 안 할게. 근데 진짜 이유는 이거야. 회사에선 말 못 하는 거.
 
 021. ERIN: Go on. I think this is the part I've been waiting fifteen years to hear.
-    에린: 계속해. 15년 동안 듣길 기다린 부분이 이건 것 같아.
+    에린: 계속해. 15년 동안 듣길 기다린 게 이 부분인 것 같아.
 
 022. SAM: When Moraine closed, I watched my dad sit in his kitchen chair for six months, doing nothing, and I was thirty and so angry, but I didn't know who to be angry at. I started Ferrox so I'd never send that memo.
     샘: 모레인이 문 닫았을 때, 아버지가 여섯 달 동안 부엌 의자에 아무것도 안 하고 앉아 계신 걸 봤어. 난 서른이었고 너무 화가 났는데, 누구한테 화를 내야 할지 몰랐어. 그런 메모를 절대 안 보내려고 Ferrox를 시작했어.
@@ -85,7 +85,7 @@
     에린: 그해 기억나. 당신 거의 못 잤잖아.
 
 024. SAM: And now, for the first time in eight years, the world is moving toward us. Wen thinks China will cut off rare earths, and if she's right, we'll have the only motor in this country that doesn't need them.
-    샘: 그리고 지금, 8년 만에 처음으로 세상이 우리 쪽으로 오고 있어. 웬은 중국이 희토류를 끊을 거래. 그 말이 맞으면, 우리가 이 나라에서 희토류 없이 되는 유일한 모터를 갖게 돼.
+    샘: 그리고 지금, 8년 만에 처음으로 세상이 우리 쪽으로 오고 있어. 웬은 중국이 희토류를 끊을 거래. 그 말이 맞으면, 우리가 이 나라에서 희토류가 필요 없는 유일한 모터를 갖게 돼.
 
 025. ERIN: And what if she's wrong, and nothing happens with China?
     에린: 근데 웬이 틀리면? 중국 쪽에서 아무 일도 안 생기면?
@@ -99,7 +99,7 @@
 028. SAM: So you're okay with it, with the house?
     샘: 그럼 괜찮은 거야? 집 문제도?
 
-029. ERIN: I didn't say that, I said it's a real why, and now I have conditions.
+029. ERIN: I didn't say that. I said it's a real why, and now I have conditions.
     에린: 그렇게 말 안 했어. 진짜 '왜'라고 했지. 이제 조건이 있어.
 
 030. SAM: Conditions, okay, like a contract.
@@ -117,13 +117,13 @@
 034. SAM: Agreed, completely agreed. Gloria will be happy too, because she hates borrowing more than she has to.
     샘: 동의해. 완전히 동의해. 글로리아도 좋아할 거야. 필요 이상 빌리는 걸 싫어하거든.
 
-035. ERIN: Condition two is a deadline: if by the end of June the company isn't getting better, if the money is still going out faster than it's coming in, then we stop, we don't borrow more, we don't double down, and we talk about selling.
+035. ERIN: Condition two is a deadline. If by the end of June the company isn't getting better, if the money is still going out faster than it's coming in, then we stop. We don't borrow more, we don't double down, and we talk about selling.
     에린: 조건 둘. 기한. 6월 말까지 회사가 나아지지 않으면, 돈이 들어오는 것보다 여전히 빨리 나가면, 거기서 멈춰. 더 안 빌려. 판을 키우지도 않아. 매각을 얘기하는 거야.
 
 036. SAM: Selling, to Calloway?
     샘: 매각? 캘러웨이한테?
 
-037. ERIN: To whoever pays the most and keeps the most people, and I'm not saying I want that. I'm saying we decide now, while we're calm, what we'll do if it happens, not in June, when you're scared and stubborn.
+037. ERIN: To whoever pays the most and keeps the most people. I'm not saying I want that. I'm saying we decide now, while we're calm, what we'll do if it happens, not in June, when you're scared and stubborn.
     에린: 제일 많이 주고 제일 많은 사람을 지키는 쪽한테. 그걸 원한다는 게 아니야. 그런 일이 생기면 어떻게 할지 지금, 차분할 때 정하자는 거야. 당신이 겁나고 고집부릴 6월 말고.
 
 038. SAM: That's fair, and I hate it, but it's fair.
@@ -150,13 +150,13 @@
 045. ERIN: I was always going to hear the why first. Now put the flowers in water before they die. They're the only thing in this house that cost money this week.
     에린: 처음부터 '왜'를 먼저 들을 생각이었어. 이제 꽃 죽기 전에 물에 꽂아. 이번 주에 이 집에서 돈 들어간 건 그것뿐이니까.
 
-046. DOUG: Gloria Banks, it's been too long, and this must be the famous Sam Kowalski, and, I'm sorry, I didn't know there'd be three of you.
-    더그: 글로리아 뱅크스, 너무 오랜만이네요. 이분이 그 유명한 샘 코왈스키군요. 그리고, 죄송한데, 세 분이 오실 줄은 몰랐어요.
+046. DOUG: Gloria Banks, it's been too long! And this must be the famous Sam Kowalski, and— I'm sorry, I didn't know there'd be three of you.
+    더그: 글로리아 뱅크스, 너무 오랜만이네요. 이분이 그 유명한 샘 코왈스키군요. 그리고— 죄송한데, 세 분이 오실 줄은 몰랐어요.
 
 047. ERIN: I'm Erin Kowalski, his wife, and I'm the collateral.
     에린: 에린 코왈스키예요. 이 사람 아내고요. 제가 담보예요.
 
-048. DOUG: Ha, well, that's honest. Please sit down, and can I get anyone some coffee?
+048. DOUG: Ha, well, that's honest. Please sit down. Can I get anyone some coffee?
     더그: 하. 솔직하시네요. 앉으세요. 커피 드릴까요?
 
 049. GLORIA: Doug, we'll skip the coffee. You know why we're here. Ferrox needs a line of credit of about one point two million to get through the spring.
@@ -171,7 +171,7 @@
 052. DOUG: I'm going to be straight with you, because we go back a long way. The bank can't approve a line of credit at that size, not on the company alone.
     더그: 솔직하게 말할게요. 우리 오래 알았잖아요. 은행은 그 규모의 신용한도를 승인 못 해요. 회사만 보고는요.
 
-053. SAM: Can I ask why, when we've never missed a payment, and we've been profitable most years?
+053. SAM: Can I ask why? We've never missed a payment, and we've been profitable most years.
     샘: 이유를 물어봐도 될까요? 우린 한 번도 연체한 적 없고, 대부분의 해에 흑자였어요.
 
 054. DOUG: Most years, yes, with a little profit and thin margins. That's normal for a small manufacturer, and I'm not criticizing. But look at it from my side of the desk. Three things worry my committee.
@@ -193,15 +193,15 @@
     에린: 딱 은행답네요. 해 날 때만 우산을 빌려주잖아요.
 
 060. DOUG: That's fair. Three is the big one, and it's concentration risk. Almost half of your next six months depends on one startup in Brooklyn, so if that one customer has a bad day, you have a bad year.
-    더그: 맞아요. 셋, 이게 제일 커요. 집중 리스크요. 앞으로 6개월의 거의 절반이 브루클린 스타트업 하나에 달려 있어요. 그 고객 하나가 안 좋은 날을 보내면, 그쪽은 안 좋은 1년을 보내는 거예요.
+    더그: 맞아요. 셋, 이게 제일 커요. 집중 리스크요. 앞으로 6개월의 거의 절반이 브루클린 스타트업 하나에 달려 있어요. 그 고객 하나가 하루를 망치면, 이쪽은 1년을 망치는 거예요.
 
 061. SAM: Nina's investor watched our test video and said, "Keep Ohio."
-    샘: 니나 투자자가 우리 시험 영상 보고 "오하이오로 가"라고 했어요.
+    샘: 니나 투자자가 우리 시험 영상 보고 "오하이오 지켜"라고 했어요.
 
 062. DOUG: I'm glad, but investors change their minds, Mr. Kowalski, and my committee has seen a lot of good companies with one big customer. One customer is not a business, it's a bet.
     더그: 다행이네요. 하지만 투자자는 마음을 바꿔요, 코왈스키 씨. 우리 위원회는 큰 고객 하나뿐인 좋은 회사를 많이 봤어요. 고객 하나는 사업이 아니라 도박이에요.
 
-063. SAM: Then what can you do, since Gloria said you owed her a favor from nineteen ninety-nine?
+063. SAM: Then what can you do? Gloria said you owed her a favor from nineteen ninety-nine.
     샘: 그럼 뭘 해 주실 수 있어요? 글로리아 말로는 1999년에 신세 진 게 있다던데.
 
 064. DOUG: Gloria, you told him about ninety-nine?
@@ -222,8 +222,8 @@
 069. SAM: So the government takes the risk, and the bank can say yes.
     샘: 그러니까 정부가 위험을 지고, 은행은 예스를 할 수 있는 거네요.
 
-070. DOUG: That's the idea. It's a good program with a reasonable interest rate, but the problem is the name. It's called a seven-a loan, but I call it the paperwork loan.
-    더그: 그런 거죠. 좋은 프로그램이고 금리도 합리적이에요. 문제는 이름이에요. 7(a) 대출이라고 하는데, 전 서류 대출이라고 불러요.
+070. DOUG: That's the idea. It's a good program with a reasonable interest rate. The problem is the paperwork. It's officially called a seven-a loan, but I call it the paperwork loan.
+    더그: 그런 거죠. 좋은 프로그램이고 금리도 합리적이에요. 문제는 서류예요. 정식 이름은 7(a) 대출인데, 전 서류 대출이라고 불러요.
 
 071. GLORIA: And how long does the slow piece take?
     글로리아: 그 느린 부분은 얼마나 걸려요?
@@ -231,7 +231,7 @@
 072. DOUG: If everything goes smoothly, two to three months. You'll need three years of tax returns for the company and for you personally, financial statements, a business plan, projections, and forms with names like "Borrower Information." There's usually something missing, so add a few weeks.
     더그: 다 순조로우면 두세 달이요. 회사랑 개인 세금 신고서 3년 치, 재무제표, 사업계획서, 전망치, 그리고 '차용인 정보' 같은 이름의 서식들. 보통 뭔가 빠지니까 몇 주 더 잡으세요.
 
-073. SAM: Two to three months, when we have seven weeks?
+073. SAM: Two to three months? We have seven weeks.
     샘: 두세 달이요? 우린 7주밖에 없는데요.
 
 074. DOUG: Which is exactly why there's a fast piece.
@@ -240,7 +240,7 @@
 075. ERIN: The fast piece is the house, isn't it?
     에린: 빠른 부분은 집이죠?
 
-076. DOUG: The house, yes, with a home equity line of credit, where you borrow against the part of your home you've already paid off. It's fast. We can do it in a week, and it's a bridge until the SBA loan arrives.
+076. DOUG: The house, yes. It's a home equity line of credit, where you borrow against the part of your home you've already paid off. It's fast. We can do it in a week, and it's a bridge until the SBA loan arrives.
     더그: 집이요. 주택담보 신용한도예요. 집에서 이미 갚은 부분을 담보로 빌리는 거죠. 빨라요. 일주일이면 돼요. SBA 대출이 나올 때까지 건너가게 해 주는 다리예요.
 
 077. ERIN: And what's the interest rate on the bridge?
@@ -249,7 +249,7 @@
 078. DOUG: Right now it's about eight and a half percent. Rates are high this year, and I won't pretend they're not.
     더그: 지금은 8.5퍼센트쯤이요. 올해 금리가 높아요. 아닌 척은 안 할게요.
 
-079. ERIN: Eight and a half percent, and what if the company can't pay it back?
+079. ERIN: Eight and a half percent. And what if the company can't pay it back?
     에린: 8.5퍼센트. 그리고 회사가 못 갚으면요?
 
 080. DOUG: Then you two have to pay it back personally. If you can't do that either, then, in the worst case, the bank can take the house. I'm sorry, but I have to say it plainly. That's my job.
@@ -258,7 +258,7 @@
 081. ERIN: Thank you for saying it plainly. Nobody ever does.
     에린: 분명하게 말씀해 주셔서 고마워요. 아무도 그렇게 안 해 주거든요.
 
-082. DOUG: And one more thing, Sam: for the SBA loan, you'll have to sign a personal guarantee, which means that if Ferrox can't pay, you're personally responsible, not just the company, but you.
+082. DOUG: And one more thing, Sam: for the SBA loan, you'll have to sign a personal guarantee. That means if Ferrox can't pay, you're personally responsible. Not just the company, you.
     더그: 그리고 하나 더요, 샘. SBA 대출엔 개인 보증에 서명하셔야 해요. Ferrox가 못 갚으면 개인적으로 책임진다는 뜻이에요. 회사만이 아니라, 당신이요.
 
 083. SAM: I understand. I've thought about it every night this week.
@@ -292,7 +292,7 @@
     에린: 전 응급실 간호사예요. 필요 이상을 가져가면 어떻게 되는지 봤어요.
 
 093. DOUG: Three hundred thousand, then, and I'll have the papers ready by Thursday. And Gloria, start the SBA package today. The sooner it's in the queue, the sooner it comes out.
-    더그: 30만 달러. 목요일까지 서류 준비해 둘게요. 그리고 글로리아, SBA 서류 오늘 시작해요. 오늘이요. 대기열에 빨리 들어가야 빨리 나와요.
+    더그: 30만 달러. 목요일까지 서류 준비해 둘게요. 그리고 글로리아, SBA 서류 오늘 시작해요. 대기열에 빨리 들어가야 빨리 나와요.
 
 094. GLORIA: I already started it on Monday.
     글로리아: 월요일에 이미 시작했어요.
@@ -303,7 +303,7 @@
 096. CARMEN: Welcome to the Small Business Development Center. I'm Carmen. Gloria, it's so good to see you again! Is this the motor man?
     카르멘: 중소기업 개발 센터에 오신 걸 환영해요. 전 카르멘이에요. 글로리아, 다시 봐서 너무 반가워요. 이분이 그 모터 아저씨예요?
 
-097. SAM: That's me, Sam, and Gloria says you can help us with the SBA package.
+097. SAM: That's me, Sam. Gloria says you can help us with the SBA package.
     샘: 접니다. 샘이에요. 글로리아가 SBA 서류를 도와주실 수 있다고 하더라고요.
 
 098. CARMEN: That's what we do. We're funded partly by the government, so our advice is free, which is good, because the paperwork is not.
@@ -330,11 +330,11 @@
 105. GLORIA: The rest depends on things I can't promise.
     글로리아: 나머지는 내가 약속할 수 없는 것들에 달려 있어요.
 
-106. CARMEN: The SBA doesn't want promises, it wants a reasonable story: if one customer leaves, what happens, and if two new customers come, what happens? Show them you've thought about the bad day.
+106. CARMEN: The SBA doesn't want promises. It wants a reasonable story. If one customer leaves, what happens? If two new customers come, what happens? Show them you've thought about the bad day.
     카르멘: SBA는 약속이 아니라 그럴듯한 이야기를 원해요. 고객 하나가 떠나면 어떻게 되는지, 새 고객 둘이 오면 어떻게 되는지. 안 좋은 날을 생각해 봤다는 걸 보여 주세요.
 
-107. SAM: The bad day, which my wife made me think about on Friday night.
-    샘: 안 좋은 날이라. 금요일 밤에 아내가 그걸 시켰어요.
+107. SAM: The bad day. My wife made me think about that on Friday night.
+    샘: 안 좋은 날이라. 금요일 밤에 아내가 그걸 생각하게 만들었어요.
 
 108. CARMEN: Your wife sounds like she should be writing this plan.
     카르멘: 부인이 이 계획서를 쓰셔야겠네요.
@@ -342,16 +342,16 @@
 109. SAM: Honestly, she'd be better at it than me. She thinks about the bad day for a living.
     샘: 솔직히 저보다 잘할 거예요. 안 좋은 날을 생각하는 게 직업이거든요.
 
-110. CARMEN: Most wives would. Okay, three things: first, the worst-case scenario on one page, second, your other customers, even small ones, and third, a page about why your motor matters, in plain English, for someone in Washington who has never seen a motor.
+110. CARMEN: Most wives would. Okay, three things. First, the worst-case scenario on one page. Second, your other customers, even small ones. Third, a page about why your motor matters, in plain English, for someone in Washington who has never seen a motor.
     카르멘: 대부분의 아내가 그렇죠. 자, 세 가지요. 첫째, 최악의 시나리오를 한 페이지로. 둘째, 다른 고객들, 작은 데라도요. 셋째, 당신 모터가 왜 중요한지 한 페이지. 쉬운 말로요. 모터를 한 번도 본 적 없는 워싱턴 사람을 위해서요.
 
-111. SAM: Why my motor matters, and I can write that page tonight.
+111. SAM: Why my motor matters. I can write that page tonight.
     샘: 제 모터가 왜 중요한지라. 그건 오늘 밤에 쓸 수 있어요.
 
-112. CARMEN: Don't write about torque, write about who gets hurt if your company disappears.
+112. CARMEN: Don't write about torque. Write about who gets hurt if your company disappears.
     카르멘: 토크 얘기는 쓰지 마세요. 회사가 사라지면 누가 다치는지 쓰세요.
 
-113. SAM: That's the same thing my wife asked me, "Why, not how."
+113. SAM: That's the same thing my wife asked me: "Why, not how."
     샘: 아내가 물었던 거랑 똑같네요. "어떻게가 아니라 왜."
 
 114. CARMEN: Then you already know what to write.
@@ -363,7 +363,7 @@
 116. CARMEN: Realistically, March, if nothing strange happens in Washington.
     카르멘: 현실적으로요? 3월이요. 워싱턴에서 이상한 일만 안 생기면요.
 
-117. SAM: Strange things like what, and what happens in Washington?
+117. SAM: What kind of strange things could happen in Washington?
     샘: 이상한 일이라니 뭐요? 워싱턴에서 무슨 일이 생겨요?
 
 118. CARMEN: Oh, honey, there's a new administration in January, with new people, new priorities, and new forms. And every year or two, Congress can't agree on a budget, and the government shuts down, and when it shuts down, the SBA stops processing loans.
@@ -375,8 +375,8 @@
 120. CARMEN: The government just stops, and your loan sits on someone's desk, in a dark office, until they come back.
     카르멘: 그냥 멈춰요. 그리고 대출 서류는 불 꺼진 사무실 누군가의 책상 위에서 사람들이 돌아올 때까지 기다리죠.
 
-121. GLORIA: That's exactly why we're taking the bridge, Carmen. Even if it costs eight and a half percent.
-    글로리아: 그래서 우리가 다리를 건너는 거야, 카르멘. 8.5퍼센트가 들더라도.
+121. GLORIA: That's exactly why we're taking the bridge, Carmen, even if it costs eight and a half percent.
+    글로리아: 그래서 우리가 다리를 건너는 거예요, 카르멘. 8.5퍼센트가 들더라도.
 
 122. CARMEN: That's why you have the bridge. Smart. I'll see you in two weeks with forty pages.
     카르멘: 그래서 다리가 있는 거죠. 현명해요. 2주 뒤에 40페이지 들고 봬요.
@@ -405,7 +405,7 @@
 130. WEN: Mark asked me not to celebrate after every test, so I waited until all twelve were finished, and then I screamed a little in the bathroom.
     웬: 마크가 시험마다 환호하지 말라고 했잖아요. 그래서 열두 개 다 끝날 때까지 기다렸어요. 그러고 화장실에서 조금 소리 질렀어요.
 
-131. SAM: You screamed, when you don't even raise your voice in meetings?
+131. SAM: You screamed? You don't even raise your voice in meetings.
     샘: 소리를 질렀다고요? 회의 때 목소리도 안 높이면서?
 
 132. WEN: Only a little, and quietly. It was a professional scream.
@@ -438,7 +438,7 @@
 141. DOUG: That's it, you're done. The money will be available on Monday, all three hundred thousand of it. Use it wisely.
     더그: 끝났어요. 돈은 월요일부터 쓰실 수 있어요. 30만 달러. 현명하게 쓰세요.
 
-142. GLORIA: That puts us at about eleven weeks, and with the Rivet deposit in January, maybe fifteen, which is enough to get to March and enough to wait for the SBA.
+142. GLORIA: That puts us at about eleven weeks, and with the Rivet deposit in January, maybe fifteen. That's enough to get to March, and enough to wait for the SBA.
     글로리아: 이걸로 11주쯤 돼. 1월 리벳 계약금까지 들어오면 15주쯤. 3월까지 가기에 충분하고, SBA 기다리기에도 충분해.
 
 143. SAM: Eleven weeks is the best number I've seen in a month.
@@ -450,7 +450,7 @@
 145. SAM: Sure, go ahead, Doug.
     샘: 그럼요, 하세요, 더그.
 
-146. DOUG: I've been doing this for twenty-six years, and most people who sit in that chair want money because they're in trouble, but you want money because you think something big is coming. I hope you're right, I really do.
+146. DOUG: I've been doing this for twenty-six years. Most people who sit in that chair want money because they're in trouble, but you want money because you think something big is coming. I hope you're right, I really do.
     더그: 이 일 26년 했어요. 그 의자에 앉는 사람 대부분은 곤경에 처해서 돈을 원해요. 근데 당신은 뭔가 큰 게 온다고 생각해서 돈을 원하죠. 당신이 맞길 바라요. 진심으로요.
 
 147. SAM: So do I, Doug, more than I can say in this office.

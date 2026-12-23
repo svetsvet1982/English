@@ -40,7 +40,7 @@
     얼: 저 사람은 즐기고, 우린 죽어 가는구먼.
 
 009. FRANK: Atlas Motors is awarding Ferrox Motion a three-year production contract for two seat motors on the upper trims of the Summit and the electric coolant pump motor, with start of production on October first.
-    프랭크: 애틀러스 모터스는 Ferrox 모션에 서밋 상위 트림의 시트 모터 두 종과 전동 냉각수 펌프 모터에 대한 3년 양산 계약을 수주합니다. 양산 개시는 10월 1일입니다.
+    프랭크: 애틀러스 모터스는 Ferrox 모션에 서밋 상위 트림의 시트 모터 두 종과 전동 냉각수 펌프 모터에 대한 3년 양산 계약을 발주합니다. 양산 개시는 10월 1일입니다.
 
 010. PATTY: Oh my goodness, I can't believe it.
     패티: 세상에, 믿을 수가 없어요.
@@ -69,13 +69,13 @@
 018. WEN: Physics doesn't negotiate, and neither does paperwork.
     웬: 물리학은 협상 안 해요. 서류도 안 하고요.
 
-019. FRANK: That's going on a wall somewhere. Now here's the deal, so nobody's surprised later. Atlas is going dual source, and you get about sixty percent of those motors, while the rest stays with our old rare-earth supplier as long as the licenses last.
+019. FRANK: That's going on a wall somewhere. Now here's the deal, so nobody's surprised later. Atlas is going dual source. You get about sixty percent of those motors, and the rest stays with our old rare-earth supplier as long as the licenses last.
     프랭크: 그 말 어디 벽에 걸어야겠네. 나중에 아무도 놀라지 않게 조건 말할게요. 애틀러스는 이중 공급으로 가요. 그쪽이 그 모터들의 60퍼센트쯤 가져가고, 나머지는 허가가 유지되는 동안 기존 희토류 공급사한테 남아요.
 
 020. SAM: Sixty percent is more than I hoped for.
     샘: 60퍼센트면 기대했던 것보다 많네요.
 
-021. FRANK: Don't get excited yet, and here are your numbers. It's two hundred and forty thousand seat motors a year at thirteen ten through Brenner, plus sixty thousand pump motors at thirty-eight fifty, net ninety, two percent down from year two.
+021. FRANK: Don't get excited yet. Here are your numbers. It's two hundred and forty thousand seat motors a year at thirteen ten through Brenner, plus sixty thousand pump motors at thirty-eight fifty, net ninety, two percent down from year two.
     프랭크: 아직 흥분하지 마요. 숫자 말할게요. 시트 모터 연 24만 개를 브레너 경유 13달러 10센트에, 펌프 모터 6만 개를 38달러 50센트에. 90일 지급, 2년 차부터 2퍼센트 인하예요.
 
 022. GLORIA: That's about five and a half million dollars a year for three years.
@@ -142,7 +142,7 @@
     스탠: 안 울었다. 알레르기였어.
 
 043. DONNA: Allergies in July? Honey, you cried from Lou's to the factory gate, and I had to give you my napkins.
-    도나: 7월에 알레르기? 얘, Lou's에서 공장 정문까지 울어서 내 냅킨까지 줬잖아.
+    도나: 7월에 알레르기? 아이고, Lou's에서 공장 정문까지 울어서 내 냅킨까지 줬잖아.
 
 044. STAN: Sam, come here and let me look at you. A car company, a real car company.
     스탠: 샘, 이리 와서 얼굴 좀 보자. 자동차 회사다, 진짜 자동차 회사.
@@ -171,7 +171,7 @@
 052. TERRELL: This is your motor, and the connector clicks the first time, every time. I haven't touched one twice in three weeks. Frank told me this morning you got the big contract, and I wanted to say thank you myself.
     테럴: 그쪽 모터예요. 커넥터가 매번 한 번에 딸깍해요. 3주 동안 한 번도 두 번 손댄 적 없어요. 프랭크가 오늘 아침에 그쪽이 큰 계약 땄다고 해서 직접 고맙다고 하고 싶었어요.
 
-053. SAM: How's your daughter, and is she still starting in August?
+053. SAM: How's your daughter? Is she still starting in August?
     샘: 따님은 어때요? 아직 8월에 학교 시작해요?
 
 054. TERRELL: She starts nursing at community college in three weeks, and I paid the first semester last Friday with overtime. Tell your people, okay? Tell them a guy in Chicago said thanks.
@@ -213,8 +213,8 @@
 066. GLORIA: Good question, baby, and here's the truth. It was sixteen weeks this morning, but with forty new people, new pump tooling, and Atlas paying us ninety days after we ship, it goes down to twelve weeks.
     글로리아: 좋은 질문이야, 얘. 사실대로 말할게. 오늘 아침엔 16주였는데, 마흔 명 새로 뽑고 펌프 금형 새로 사고 애틀러스가 출하 90일 뒤에 돈을 주면 12주로 내려가.
 
-067. PATTY: It goes down, after the best news ever?
-    패티: 역대 최고의 소식 다음에 내려간다고요?
+067. PATTY: It goes down? After the best news ever?
+    패티: 내려간다고요? 역대 최고의 소식 다음에요?
 
 068. GLORIA: That's how it works, honey. Good news costs money first and pays you later. I said it in November, that good companies die from good news they can't afford.
     글로리아: 원래 그래, 얘. 좋은 소식은 먼저 돈이 들고 나중에 돈을 줘. 11월에도 말했지. 좋은 회사는 감당 못 하는 좋은 소식 때문에 죽는다고.
@@ -222,8 +222,8 @@
 069. SAM: But we can afford this one, right? Tell me we can afford this one.
     샘: 근데 이건 감당할 수 있잖아요, 그렇죠? 이건 감당할 수 있다고 말해 줘요.
 
-070. GLORIA: We can afford this one, barely, and the research tax refund is still in pencil. I'm writing twelve in black, not red, but black.
-    글로리아: 이건 겨우 감당할 수 있어. 연구비 세금 환급은 아직 연필이고. 12는 빨간색 말고 검은색으로 쓸게.
+070. GLORIA: We can afford this one, barely, and the research tax refund is still in pencil. I'm writing twelve in black. Not red, black.
+    글로리아: 이건 겨우 감당할 수 있어. 연구비 세금 환급은 아직 연필이고. 12는 검은색으로 쓸게. 빨간색 말고 검은색.
 
 071. STAN: Black is good, son. Black means you're working.
     스탠: 검은색 좋다. 검은색은 일하고 있다는 뜻이야.
@@ -303,7 +303,7 @@
 096. GLORIA: It was the night before he put the envelope on your keyboard.
     글로리아: 네 키보드에 봉투 올려놓기 전날 밤이지.
 
-097. WEN: What did he copy on the ninth, and does it say?
+097. WEN: What did he copy on the ninth? Does it say?
     웬: 9일엔 뭘 복사했어요? 나와 있어요?
 
 098. GLORIA: "The test data folder and the calibration tables for firmware version four point two." Wen, what's that?
@@ -339,11 +339,11 @@
 108. GLORIA: The report says one more thing. "In plain terms," and those are her words, "the data was exfiltrated."
     글로리아: 보고서에 하나 더 있어. "쉽게 말하면," 이건 그 사람 표현이야, "데이터가 유출되었다."
 
-109. SAM: Exfiltrated? I've never heard that word, so what does it mean, exactly?
+109. SAM: Exfiltrated? I've never heard that word. What does it mean, exactly?
     샘: 엑스필트레이티드요? 처음 듣는 단어인데, 정확히 무슨 뜻이에요?
 
-110. WEN: It means taken out, carried out of a place where it was supposed to stay. Soldiers use it for people and computer people use it for data, and it's not an accident word, it's a planned word.
-    웬: 빼냈다는 뜻이에요. 있어야 할 곳 밖으로 들고 나갔다는 거요. 군인들은 사람한테, 컴퓨터 쪽 사람들은 데이터에 쓰는데, 사고가 아니라 계획을 뜻하는 단어예요.
+110. WEN: It means taken out, carried out of a place where it was supposed to stay. Soldiers use it for people, and computer people use it for data. It's not a word for an accident, it's a word for a plan.
+    웬: 빼냈다는 뜻이에요. 있어야 할 곳 밖으로 들고 나갔다는 거요. 군인들은 사람한테, 컴퓨터 쪽 사람들은 데이터에 써요. 사고가 아니라 계획을 뜻하는 단어예요.
 
 111. GLORIA: Sam, say something. You've been quiet for two minutes, and you're never quiet for two minutes.
     글로리아: 샘, 뭐라고 좀 해. 2분째 조용한데, 넌 2분 동안 조용한 적이 없잖아.
@@ -358,9 +358,9 @@
     샘: 솔직히 어떻게 생각해요? CFO로서, 그리고 친구로서요.
 
 115. GLORIA: As your CFO, a lawsuit against Calloway costs millions, maybe five, maybe more. We have twelve weeks of runway in black ink, and I don't know where five million comes from.
-    글로리아: CFO로서는, 캘러웨이 상대로 소송하면 500만이든 그 이상이든 수백만 달러 들어. 우린 검은색으로 12주 런웨이가 있는데, 500만이 어디서 나올지 모르겠어.
+    글로리아: CFO로서는, 캘러웨이 상대로 소송하면 수백만 달러가 들어. 500만, 어쩌면 그 이상. 우린 검은색으로 12주 런웨이가 있는데, 500만이 어디서 나올지 모르겠어.
 
-116. SAM: And as my friend, with the same question and a different hat?
+116. SAM: And as my friend? Same question, different hat.
     샘: 그럼 친구로서는요? 같은 질문, 다른 모자로요.
 
 117. GLORIA: As your friend, they put Stan's name in their motor and sold it on TV. If you don't fight this, I'll never let you hear the end of it, and neither will he.
@@ -438,7 +438,7 @@
 141. BEN: Of course, the motor guy with the CFO who wouldn't let me buy her a donut. It's ten thirty, Sam, what's going on?
     벤: 당연히 기억하지, 도넛 하나 사 주겠다는 것도 마다한 CFO 데리고 온 모터 사장님. 열 시 반이에요, 샘. 무슨 일이에요?
 
-142. SAM: Ben, I need a lawyer. A real one, and not for a patent this time, but for theft.
+142. SAM: Ben, I need a lawyer. A real one, and this time it's not for a patent, it's for theft.
     샘: 벤, 변호사가 필요해요. 진짜 변호사요. 이번엔 특허 건이 아니라 도둑질 건이에요.
 
 143. BEN: Okay, I'm sitting up now. Tell me in three sentences who took what, how you know, and where it is now.

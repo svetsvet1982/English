@@ -27,17 +27,17 @@
 004. SAM: He told the anesthesiologist he wanted his money back if he woke up with a worse personality.
     샘: 마취과 의사한테 깨어났는데 성격이 더 나빠지면 환불해 달라고 하셨어.
 
-005. LILY: That's so Grandpa, it's honestly the most Grandpa thing ever.
+005. LILY: That's so Grandpa. It's honestly the most Grandpa thing ever.
     릴리: 완전 할아버지다. 진짜 세상에서 제일 할아버지다운 말이야.
 
-006. EARL: Morning, kiddo, and look at you. College looks good on you, tired, but good.
+006. EARL: Morning, kiddo, look at you. College looks good on you, tired but good.
     얼: 좋은 아침, 꼬마야. 얼굴 좀 봐라. 대학물 먹으니 좋아 보인다. 피곤해 보이지만 좋아.
 
 007. LILY: Earl! Why are you wearing booties over your boots?
     릴리: 얼! 왜 부츠 위에 덧신 신고 있어요?
 
-008. EARL: They're clean room booties. I made your grandpa a promise that I wouldn't take them off till he's okay, and these are a fresh pair, since I'm not an animal.
-    얼: 클린룸 덧신이야. 네 할아버지한테 괜찮아질 때까지 안 벗는다고 약속했거든. 이건 새 거다. 나 짐승 아니야.
+008. EARL: They're clean room booties. I promised your grandpa I wouldn't take them off till he's okay, and these are a fresh pair, by the way, because I'm not an animal.
+    얼: 클린룸 덧신이야. 네 할아버지한테 괜찮아질 때까지 안 벗는다고 약속했거든. 그리고 이건 새 거다. 나 짐승 아니야.
 
 009. LILY: Earl, that's the sweetest, weirdest thing I've ever seen.
     릴리: 얼, 그거 제가 본 것 중에 제일 다정하고 제일 이상한 거예요.
@@ -51,13 +51,13 @@
 012. GLORIA: This isn't your floor, baby. This one belongs to the surgeons. Sit.
     글로리아: 여긴 네 바닥이 아니야, 얘. 이건 외과의들 거니까 앉아.
 
-013. WEN: The screen shows a number for each patient, and Stan is four-four-one-seven, where green means "in surgery," and I've been watching it for forty minutes without it changing.
+013. WEN: The screen shows a number for each patient. Stan is four-four-one-seven, and green means "in surgery." I've been watching it for forty minutes, and it hasn't changed.
     웬: 화면에 환자마다 번호가 뜨는데 스탠은 4417이에요. 초록색은 '수술 중'이란 뜻이고, 40분째 보고 있는데 안 바뀌었어요.
 
 014. LILY: Four-four-one-seven, like the patent, the four-seventeen.
     릴리: 4417이면 특허 번호 사일칠이랑 같네.
 
-015. WEN: I noticed, and I decided it's a good sign. Even though I don't believe in signs, today I do.
+015. WEN: I noticed, and I've decided it's a good sign. I don't believe in signs, but today I do.
     웬: 저도 봤어요. 좋은 징조라고 정했어요. 전 징조 안 믿는데, 오늘은 믿어요.
 
 016. DONNA: Okay, I'm here. Where is everybody? Oh, there you are. This is chicken soup with no salt. Erin called me at six and gave me a lecture.
@@ -66,13 +66,13 @@
 017. SAM: Donna, you didn't have to close the diner.
     샘: 도나, 다이너 문까지 닫을 필요는 없었는데.
 
-018. DONNA: I didn't close it, I left my nephew in charge. Yes, the diner might burn down. But Stan's been coming in for forty years, and you show up.
-    도나: 안 닫았어. 조카한테 맡겼지. 그러니까, 그래, 다이너가 불탈 수도 있어. 근데 스탠은 40년 동안 우리 집에 왔다고. 그럼 와야지.
+018. DONNA: I didn't close it, I left my nephew in charge. So yes, the diner might burn down. But Stan's been coming in for forty years, and when it's been forty years, you show up.
+    도나: 안 닫았어. 조카한테 맡겼지. 그러니까, 그래, 다이너가 불탈 수도 있어. 근데 스탠은 40년 동안 우리 집에 왔다고. 40년이면 와야지.
 
 019. EARL: About the pie, Donna, I'm sorry it hit the floor. I'd have eaten it, but the kid from quality wouldn't let me.
     얼: 파이 말이야, 도나. 바닥에 떨어져서 미안해. 내가 먹으려고 했는데 품질 담당이 못 하게 했어.
 
-020. DONNA: He dropped my coconut cream? Then he owes me. Tell him he owes me a whole pie and he has to live long enough to pay.
+020. DONNA: He dropped my coconut cream? Then he owes me. Tell him he owes me a whole pie and that he has to live long enough to pay it back.
     도나: 내 코코넛 크림을 떨어뜨렸어? 그럼 빚진 거네. 파이 한 판 빚졌으니까 그거 갚을 때까지 오래 살아야 한다고 전해 줘.
 
 021. LILY: I'll tell him. He's going to love that.
@@ -90,7 +90,7 @@
 025. GLORIA: Sam, Gloria needs to say one work thing. Then I'll shut up for the rest of the day.
     글로리아: 샘, 글로리아가 일 얘기 딱 하나만 하고, 오늘 나머지는 입 다물게.
 
-026. SAM: Go ahead with one thing. I can survive one thing today.
+026. SAM: Go ahead, one thing. I can survive one thing today.
     샘: 하나만 하세요. 오늘 하나쯤은 버틸 수 있어요.
 
 027. GLORIA: Ben called, and he says the final determination is still on the calendar for March seventeenth, three weeks from now. He said, and I quote, "Tell Sam to forget I called."
@@ -108,13 +108,13 @@
 031. GLORIA: I'm not here to comfort you about Calloway, I'm here for your father. Drink your coffee.
     글로리아: Calloway 문제로 널 위로하러 온 거 아니야. 네 아버지 때문에 온 거지. 커피나 마셔.
 
-032. WEN: The screen changed for four-four-one-seven, and it's blue now.
+032. WEN: Four-four-one-seven just changed on the screen, and it's blue now.
     웬: 화면 바뀌었어요. 4417이 이제 파란색이에요.
 
 033. LILY: What does blue mean? Somebody tell me blue is good.
     릴리: 파란색은 뭐야? 누가 파란색이 좋은 거라고 말해 줘.
 
-034. ERIN: Blue means "out of surgery, in recovery," so blue is good. I just talked to the surgeon, and all three grafts are working, and his heart started right back up.
+034. ERIN: Blue means "out of surgery, in recovery," so blue is good. I just talked to the surgeon. All three grafts are working, and his heart started right back up.
     에린: 파란색은 '수술 끝, 회복실'이란 뜻이야. 좋은 거야. 방금 집도의랑 얘기했는데, 이식 세 개 다 잘 되고 심장도 바로 다시 뛰었대.
 
 035. LILY: Mom, he's okay!
@@ -126,13 +126,13 @@
 037. EARL: Can I take off the booties now?
     얼: 이제 덧신 벗어도 돼?
 
-038. ERIN: Not yet, Earl, wait until he's grumpy, and then you can take them off.
+038. ERIN: Not yet, Earl. Wait until he's grumpy, and then you can take them off.
     에린: 아직이요, 얼. 투덜대실 때까지 기다렸다가 그때 벗으세요.
 
 039. EARL: That's fair, and it won't take long.
     얼: 공정하네. 그건 오래 안 걸리겠다.
 
-040. DONNA: Then everybody eats soup, doctor's orders, well, Donna's orders, which is the same thing.
+040. DONNA: Then everybody eats soup, doctor's orders. Well, Donna's orders, which is the same thing.
     도나: 그럼 다들 수프 먹어. 의사 지시야. 음, 도나 지시지만 같은 거야.
 
 041. STAN: Who's there? Is that my son, or is that a nurse who looks like my son?
@@ -147,7 +147,7 @@
 044. SAM: Somebody did, a very good somebody. You've got three new roads, Dad, and all three are open.
     샘: 누가 그랬죠, 아주 솜씨 좋은 누가요. 새 길이 세 개 생겼고, 셋 다 뚫렸어요, 아버지.
 
-045. STAN: Good, and where's Earl? Tell him to take off those ridiculous things.
+045. STAN: Good. Where's Earl? Tell him to take off those ridiculous things.
     스탠: 잘됐다. 얼은 어딨냐? 그 우스꽝스러운 거 벗으라고 해라.
 
 046. SAM: You're grumpy, and Erin said that means you're back. I'll tell him. He's been waiting for that since yesterday.
@@ -159,7 +159,7 @@
 048. SAM: She was here. She's in the hall studying chemistry with Tyler, who is losing.
     샘: 왔었어요. 복도에서 타일러랑 화학 공부 중인데, 타일러가 지고 있어요.
 
-049. STAN: Sit down, son. I want to tell you something while I've got the drugs in me, since tomorrow I'll be too proud.
+049. STAN: Sit down, son. I want to tell you something while I've got the drugs in me, because tomorrow I'll be too proud.
     스탠: 앉아라, 얘야. 약 기운 있을 때 할 말이 있다. 내일이면 자존심 때문에 못 할 거야.
 
 050. SAM: Okay, I'm sitting, and I'm not going anywhere, Dad.
@@ -183,7 +183,7 @@
 056. SAM: Lily was a four-month-old baby, and Erin was on nights.
     샘: 릴리가 4개월 된 아기였고, 에린은 야간 근무였죠.
 
-057. STAN: I didn't keep moving, I sat in that recliner and I hated GM, I hated Washington. I hated the guy who wrote the memo, even though I didn't know his name.
+057. STAN: I didn't keep moving. I sat in that recliner and hated GM, hated Washington, and hated the guy who wrote the memo, even though I didn't know his name.
     스탠: 난 안 움직였다. 그 안락의자에 앉아서 GM을 미워하고, 워싱턴을 미워하고, 그 통지서 쓴 놈을 미워했어. 이름도 몰랐는데 말이다.
 
 058. SAM: You had every right to.
@@ -204,7 +204,7 @@
 063. STAN: Of course not. She wasn't the type to brag. So I got up. That's when I started helping you in that garage, sweeping and holding the flashlight while you swore at things.
     스탠: 당연하지, 자랑하는 사람이 아니었으니까. 그래서 일어났다. 그때부터 그 차고에서 빗자루질하고, 네가 물건들한테 욕할 때 손전등 들어 주면서 널 돕기 시작했지.
 
-064. SAM: You found Betsy, which I always forget. You found her in the paper.
+064. SAM: You're the one who found Betsy, which I always forget. You found her in the paper.
     샘: 베치는 아버지가 찾으셨죠. 그걸 맨날 잊어요. 신문에서 찾으셨잖아요.
 
 065. STAN: It was an auction listing on page nine of the classifieds that said "Dynamometer, used, from closed plant," and when I read "closed plant," I thought, somebody else's dead factory is going to start my son's living one.
@@ -216,7 +216,7 @@
 067. STAN: It was crazy, the best crazy you ever did. But now listen. This is the part I wanted to say.
     스탠: 미친 짓이었지. 네가 한 미친 짓 중에 최고였다. 이제 들어라, 이게 하려던 말이다.
 
-068. SAM: I'm listening, since I've got nowhere else to be.
+068. SAM: I'm listening. I've got nowhere else to be.
     샘: 듣고 있어요. 다른 데 갈 데도 없어요.
 
 069. STAN: I've watched you with this Calloway business for two years, with the lawyers, the hearings, and the woman in the suits. You're winning, son, I can see you're winning.
@@ -225,7 +225,7 @@
 070. SAM: We might be, and we'll know on the seventeenth.
     샘: 그럴지도요. 17일에 알게 돼요.
 
-071. STAN: I don't care about the seventeenth. I care that you've started to look like me in that recliner, not tired but hard, with something in your face, and Erin sees it too, because she told me.
+071. STAN: I don't care about the seventeenth. I care that you've started to look like me in that recliner, not tired but hard, with something set in your face. Erin sees it too, because she told me.
     스탠: 17일은 관심 없다. 내가 신경 쓰이는 건 네가 그 안락의자에 앉아 있던 나처럼 보이기 시작했다는 거다. 피곤한 게 아니라 굳은 얼굴이야. 에린도 봤다고 나한테 말하더라.
 
 072. SAM: Erin actually told you that?
@@ -234,7 +234,7 @@
 073. STAN: At Christmas, in my kitchen, she said, "Talk to him, Stan. He listens to you when he won't listen to me." I didn't. I figured I had time, and then I fell down on your floor.
     스탠: 크리스마스에 우리 집 부엌에서 그러더라. "얘기 좀 해 주세요, 아버님. 제 말은 안 들어도 아버님 말은 들어요." 안 했다. 시간이 있을 줄 알았지. 그러다 네 공장 바닥에 쓰러진 거고.
 
-074. SAM: What am I supposed to do, Dad, just let them get away with it, when they stole from us and from Wen?
+074. SAM: What am I supposed to do, Dad? Just let them get away with it, after they stole from us and from Wen?
     샘: 그럼 어떻게 해요, 아버지? 우리 걸, 웬 걸 훔쳤는데 그냥 넘어가요?
 
 075. STAN: Fight them in the courts, and win if you can. But that's not what I'm talking about. I'm talking about what you carry home at night.
@@ -273,7 +273,7 @@
 086. SAM: You know?
     샘: 아신다고요?
 
-087. STAN: I saw your face, and I've had that face. The day your mother went into the hospital the first time, I was thinking about a strike vote. That's what the grudge does, it gets in line in front of the people you love.
+087. STAN: I saw your face, and I've had that face. The day your mother went into the hospital the first time, I was thinking about a strike vote. That's what a grudge does: it gets in line in front of the people you love.
     스탠: 네 얼굴 봤다. 나도 그 얼굴 해 봤어. 네 엄마가 처음 입원하던 날, 난 파업 투표 생각을 하고 있었지. 원한이 그런 거다. 사랑하는 사람들 앞에 새치기를 해.
 
 088. SAM: I'm sorry, Dad, I really am.
@@ -297,7 +297,7 @@
 094. SAM: You're getting tired, Dad.
     샘: 피곤해지셨네요, 아버지.
 
-095. STAN: I'm getting high on whatever's in this bag. But one more thing, tell Donna I'm sorry about the pie.
+095. STAN: I'm getting high on whatever's in this bag. But one more thing: tell Donna I'm sorry about the pie.
     스탠: 이 봉지에 든 거 때문에 기분이 붕 뜨는 거다. 근데 하나만 더, 도나한테 파이 미안하다고 전해라.
 
 096. SAM: She says you owe her a whole pie. You have to live long enough to pay.
@@ -327,7 +327,7 @@
 104. SAM: I know. I saw some of it yesterday, and you were incredible.
     샘: 알아. 어제 조금 봤는데, 당신 대단했어.
 
-105. ERIN: I wasn't incredible, I was working, and that's what it looks like every shift.
+105. ERIN: I wasn't incredible, I was working. That's what it looks like every shift.
     에린: 대단한 거 아니야, 일한 거야. 매 근무가 원래 그래.
 
 106. SAM: Dad said you talked to him at Christmas about me, about my face.
@@ -339,7 +339,7 @@
 108. SAM: Why didn't you tell me yourself?
     샘: 왜 당신이 직접 말 안 했어?
 
-109. ERIN: I did, in July, on the Fourth, under the fireworks, when I asked you when we get to live. You made a promise. Do you remember what it was?
+109. ERIN: I did, in July, on the Fourth, under the fireworks, when I asked you when we'd get to live. You made a promise. Do you remember what it was?
     에린: 했어. 7월 독립기념일에 불꽃놀이 밑에서 우리는 언제 사냐고 물었잖아. 당신이 약속했지. 뭐였는지 기억나?
 
 110. SAM: I said after the ruling, things would slow down.
@@ -357,7 +357,7 @@
 114. SAM: Obviously he'll stay with us.
     샘: 당연히 우리 집에 계시면 되지.
 
-115. ERIN: Obviously, but who's home during the day? Not you, and not me. I'm on three twelve-hour shifts, and Lily's in Indiana.
+115. ERIN: Obviously, but who's home during the day? Not you, and not me. I work three twelve-hour shifts a week, and Lily's in Indiana.
     에린: 당연히. 근데 낮에 누가 집에 있어? 당신 아니고, 나도 아니야. 난 12시간 근무가 주 3일이고, 릴리는 인디애나에 있고.
 
 116. SAM: Then we'll hire someone, a home nurse, whatever it costs.
@@ -387,8 +387,8 @@
 124. SAM: And what about not tonight?
     샘: 오늘 밤 말고는?
 
-125. ERIN: Not tonight, I'll tell you when I'm ready. I'm not ready yet. Take me home, Sam.
-    에린: 오늘 밤 말고는, 준비되면 말할게. 아직 준비 안 됐어. 집에 데려다줘, 샘.
+125. ERIN: The rest I'll tell you when I'm ready, and I'm not ready yet. Take me home, Sam.
+    에린: 나머지는 준비되면 말할게. 아직 준비 안 됐어. 집에 데려다줘, 샘.
 
 126. SAM: Okay, let's go home, and I'll drive slow, not eighty.
     샘: 알았어, 집에 가자. 천천히 갈게. 80은 안 밟고.
@@ -405,7 +405,7 @@
 130. SAM: And you married one.
     샘: 그리고 당신이 그중 하나랑 결혼했지.
 
-131. EARL: Okay, folks, it's seven a.m., and Stan's grumpy, Stan's eating Jell-O, and Stan's alive, so everybody around Betsy.
+131. EARL: Okay, folks, it's seven a.m. Stan's grumpy, Stan's eating Jell-O, and Stan's alive, so everybody gather around Betsy.
     얼: 자, 여러분, 아침 일곱 시다. 스탠은 투덜대고, 젤리 먹고, 살아 있다. 다들 베치 앞으로.
 
 132. TYLER: Sam's here? I didn't think he'd come in today.
@@ -417,7 +417,7 @@
 134. GLORIA: We weren't going to go home, baby. Don't be ridiculous.
     글로리아: 집에 갈 리가 있니, 얘. 말도 안 되는 소리 하지 마.
 
-135. SAM: Before Earl tells us what spins, I want to change something. For two and a half years, every morning, I've stood here and thought about one thing, which is beating Calloway.
+135. SAM: Before Earl tells us what spins, I want to change something. For two and a half years, every morning, I've stood here and thought about one thing: beating Calloway.
     샘: 얼이 뭐 돌릴지 말하기 전에 하나 바꾸고 싶어. 2년 반 동안 매일 아침 여기 서서 Calloway를 이기는 거 한 가지만 생각했거든.
 
 136. EARL: Believe me, we've noticed.
@@ -438,7 +438,7 @@
 141. SAM: Exactly what we were doing, except I stop checking the docket at six a.m. and start asking a different question, not "Are we winning?" but "Are we building?"
     샘: 하던 그대로 해요. 대신 난 새벽 여섯 시에 사건 기록 확인하는 거 그만하고 다른 질문을 할 거예요. "우리가 이기고 있나?"가 아니라 "우리가 짓고 있나?"
 
-142. TERESA: Sam, while we're changing things, we need to talk about Tuesday's clean room log at some point. From when everyone ran out.
+142. TERESA: Sam, while we're changing things, we need to talk about Tuesday's clean room log at some point, from when everyone ran out.
     테레사: 샘, 이것저것 바꾸는 김에, 언젠가 화요일 클린룸 기록 얘기를 해야 해요. 다들 뛰어나갔던 그때요.
 
 143. SAM: Next week, Teresa, I promise. This week I've got a father with a new chest.
@@ -450,7 +450,7 @@
 145. SAM: Earl, what spins today?
     샘: 얼, 오늘 뭐 돌리지?
 
-146. EARL: Six more elbow motors for Cleveland, M-zero-zero-seven to twelve, and drill motors for Ironjaw for the full shift, and Betsy's getting Donna's pie dish on her shelf, washed. Your dad's going to return it in person.
+146. EARL: Six more elbow motors for Cleveland, M-zero-zero-seven to twelve, and drill motors for Ironjaw for the full shift. And Donna's pie dish goes on Betsy's shelf, washed, because your dad's going to return it in person.
     얼: 클리블랜드 팔꿈치 모터 여섯 개 더, M-007부터 012까지. 아이언조 드릴 모터는 1교대 내내. 그리고 베치 선반에 씻어 놓은 도나 파이 접시를 올린다. 네 아버지가 직접 돌려줄 거다.
 
 147. GLORIA: I'll write it on the board under the runway: "Pie dish: pending return."

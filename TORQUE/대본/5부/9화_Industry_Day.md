@@ -18,7 +18,7 @@
 001. TYLER: It's six thirty a.m. in Huntsville, Alabama, and we're at booth four-twelve, between a company that makes parachutes and a company that makes very angry-looking robots.
     타일러: 앨라배마주 헌츠빌, 아침 6시 반이에요. 우리 부스는 412번, 낙하산 회사랑 엄청 화나 보이는 로봇 회사 사이예요.
 
-002. SAM: How big is this place, when I've been walking for ten minutes and I'm still in the parking garage?
+002. SAM: How big is this place? I've been walking for ten minutes, and I'm still in the parking garage.
     샘: 여기 얼마나 큰 거야? 10분째 걷는데 아직 주차장이야.
 
 003. TYLER: There are about three hundred companies here. The Army calls it an industry day, and it's half trade show, half job interview, because everybody wants to show the Army what they can build.
@@ -39,7 +39,7 @@
 008. SAM: Wen, are you okay being here, with the fence thing?
     샘: 웬, 여기 있어도 괜찮아? 그 울타리 문제 말이야.
 
-009. WEN: The demo drone uses our commercial controller with nothing from section nine, and I checked with Rhonda twice, she checked with Linda, and Linda put it in writing.
+009. WEN: The demo drone uses our commercial controller, with nothing from section nine. I checked with Rhonda twice, she checked with Linda, and Linda put it in writing.
     웬: 시연 드론은 우리 상업용 제어기를 써요. 9조 관련은 하나도 없어요. 론다한테 두 번 확인했고, 론다는 린다한테 확인했고, 린다는 서면으로 남겼어요.
 
 010. SAM: Of course she did, that's Linda.
@@ -60,7 +60,7 @@
 015. WEN: Look at their price sign, which says, "Drone motor, eighty-nine dollars. In stock. Ships tomorrow."
     웬: 가격표 보세요. "드론 모터, 89달러. 재고 있음. 내일 출고."
 
-016. SAM: Eighty-nine dollars, when our motor costs us almost three hundred to make right now.
+016. SAM: Eighty-nine dollars? Our motor costs us almost three hundred to make right now.
     샘: 89달러라니. 우리 모터는 지금 만드는 데만 300달러 가까이 드는데.
 
 017. WEN: Then either they're geniuses, or something is very wrong.
@@ -75,7 +75,7 @@
 020. WEN: In this industry, there are no coincidences. Only supply chains.
     웬: 이 업계엔 우연이 없어요. 공급망만 있죠.
 
-021. LINDA: Good morning, Ferrox. I'm not here officially, I'm just a person who likes to walk around before the crowds come.
+021. LINDA: Good morning, Ferrox. I'm not here in any official capacity, just as a person who likes to walk around before the crowds come.
     린다: 좋은 아침입니다, 페록스. 공식적으로 온 건 아니에요. 사람들 몰리기 전에 돌아다니는 걸 좋아하는 사람으로 온 거죠.
 
 022. SAM: Ms. Farrow, it's nice to finally meet you without a screen.
@@ -171,7 +171,7 @@
 052. TYLER: Give me two minutes. Marcus, grab the spare props from the black case.
     타일러: 2분만 주세요. 마커스, 검은 케이스에서 예비 프로펠러 꺼내 줘요.
 
-053. MARCUS: Here you go, but why is the prop cracked, when it's brand new?
+053. MARCUS: Here you go. But why is the prop cracked when it's brand new?
     마커스: 여기요. 근데 왜 금이 갔죠? 새 건데.
 
 054. WEN: It was in the truck all night, and plastic gets brittle in the cold. Then it warmed up too fast in the sun. It's not our part, but it's our problem.
@@ -210,7 +210,7 @@
 065. MARCUS: Page forty-one, and I read it four times.
     마커스: 41쪽이요. 네 번 읽었어요.
 
-066. TYLER: Bringing it home, and it's landed, thank you, everybody.
+066. TYLER: Bringing it home, and it's landed. Thank you, everybody.
     타일러: 복귀합니다. 착륙했습니다. 감사합니다, 여러분.
 
 067. SAM: They're clapping, Tyler, and the generals are clapping.
@@ -237,7 +237,7 @@
 074. SAM: Go ahead, I'm listening.
     샘: 말씀하세요. 듣고 있어요.
 
-075. LINDA: That landing was worth more than your whole booth. Now go look at booth four-nineteen carefully, although I can't tell you why.
+075. LINDA: That landing was worth more than your whole booth. Now go take a careful look at booth four-nineteen. I can't tell you why.
     린다: 그 착륙이 부스 전체보다 값어치 있었어요. 이제 419번 부스를 꼼꼼히 보세요. 이유는 말씀 못 드려요.
 
 076. BRETT: Hey there, nice save out there! I'm Brett Coyle from Liberty Rotor Systems, proudly American, and you guys are the Ohio folks, right?
@@ -249,10 +249,10 @@
 078. BRETT: It's eighty-nine at volume and a hundred and nine for small orders, and we have fifty thousand in a warehouse in Decatur, ready to ship.
     브렛: 대량이면 89, 소량이면 109요. 디케이터 창고에 5만 개 있어요. 바로 출고 가능합니다.
 
-079. WEN: Fifty thousand, when you started the company in March.
-    웬: 5만 개요? 회사를 3월에 세우셨는데.
+079. WEN: Fifty thousand? You only started the company in March.
+    웬: 5만 개요? 회사를 3월에 세우셨잖아요.
 
-080. BRETT: We move fast, ma'am, that's the American way.
+080. BRETT: We move fast, ma'am, because that's the American way.
     브렛: 저흰 빠릅니다, 부인. 그게 미국식이죠.
 
 081. WEN: Where do your magnets come from?
@@ -273,7 +273,7 @@
 086. BRETT: Then you're going to love it, ma'am.
     브렛: 그럼 엄청 마음에 드실 겁니다.
 
-087. SAM: He gave us a free sample, so either he's very confident or very stupid.
+087. SAM: He gave us a free sample. Either he's very confident or very stupid.
     샘: 공짜 샘플을 줬어. 엄청 자신 있거나 엄청 멍청하거나지.
 
 088. MARCUS: Or he thinks nobody actually opens them.
@@ -285,28 +285,28 @@
 090. MARCUS: Always. I don't travel without turkey, Swiss, and screwdrivers.
     마커스: 늘 있죠. 칠면조, 스위스 치즈, 드라이버 없이는 여행 안 해요.
 
-091. WEN: Okay, the cover's off. Look at the magnets, because that's not ferrite. Ferrite is dark gray and dull, but these are shiny and silver.
+091. WEN: Okay, the cover's off. Look at the magnets, and you'll see they're not ferrite. Ferrite is dark gray and dull, but these are shiny and silver.
     웬: 좋아요, 덮개 열었어요. 자석 보세요. 페라이트가 아니에요. 페라이트는 짙은 회색에 광택이 없는데, 이건 반짝이는 은색이에요.
 
 092. SAM: That means neodymium.
     샘: 그럼 네오디뮴이네.
 
-093. WEN: Neodymium, a rare earth. And look at the stator, the steel stack. There's a tiny stamp on the edge, so Marcus, zoom in with your phone camera.
+093. WEN: Neodymium, a rare earth. And look at the stator, the steel stack. There's a tiny stamp on the edge. Marcus, zoom in with your phone camera.
     웬: 네오디뮴, 희토류죠. 그리고 고정자, 강판 적층 보세요. 가장자리에 아주 작은 도장이 있어요. 마커스, 휴대폰 카메라로 확대해 봐요.
 
 094. MARCUS: It's Chinese characters and a factory code.
     마커스: 한자랑 공장 코드예요.
 
-095. WEN: It's Ningbo, a magnet and motor city. I know that code, I've seen it on teardown reports for years.
+095. WEN: It's Ningbo, a magnet and motor city. I know that code. I've seen it on teardown reports for years.
     웬: 닝보예요. 자석이랑 모터의 도시죠. 그 코드 알아요. 몇 년 동안 분해 보고서에서 봤거든요.
 
 096. SAM: So the motor is made in China, and they put it in an American box in Alabama.
     샘: 그러니까 모터는 중국산인데, 앨라배마에서 미국 상자에 넣은 거네.
 
-097. WEN: It's worse than that, look at the bearing and read the label.
+097. WEN: It's worse than that. Look at the bearing and read the label.
     웬: 그보다 더 나빠요. 베어링 보세요. 라벨 읽어 봐요.
 
-098. SAM: It says "Precison," P-R-E-C-I-S-O-N, so they spelled precision wrong.
+098. SAM: It says "Precison," P-R-E-C-I-S-O-N, which means they spelled precision wrong.
     샘: "Precison." P-R-E-C-I-S-O-N. 프리시전 철자가 틀렸어.
 
 099. MARCUS: Is that bad, I mean, besides the spelling?
@@ -342,13 +342,13 @@
 109. SAM: We are attacking a competitor, one who's putting fake bearings in drones that soldiers depend on.
     샘: 경쟁사를 공격하는 거 맞아. 병사들 목숨이 걸린 드론에 가짜 베어링을 넣는 경쟁사.
 
-110. WEN: Then we do it the right way, with photos with time stamps, the receipt that says "free sample," and the serial number, and Ben writes the letter with no adjectives.
+110. WEN: Then we do it the right way: time-stamped photos, the receipt that says "free sample," and the serial number. And Ben writes the letter, with no adjectives.
     웬: 그럼 제대로 해요. 시간 찍힌 사진, "무료 샘플"이라고 적힌 영수증, 일련번호. 편지는 벤이 쓰고, 형용사는 빼고요.
 
-111. SAM: No adjectives, Gloria's training is working on all of us.
+111. SAM: No adjectives. Gloria's training is working on all of us.
     샘: 형용사 금지라. 글로리아 교육이 다들 먹히고 있네.
 
-112. MARCUS: Sam, one more thing. There are fifty thousand motors in Decatur, so who's buying them?
+112. MARCUS: Sam, one more thing. If there are fifty thousand motors in Decatur, who's buying them?
     마커스: 샘, 하나 더요. 디케이터에 모터가 5만 개 있다는데, 누가 사는 거죠?
 
 113. SAM: That's a really good question, Marcus.
@@ -372,7 +372,7 @@
 119. SAM: A venture capitalist at a drone show in Alabama, huh.
     샘: 벤처 투자자가 앨라배마 드론 행사에요?
 
-120. JULIAN: Where else would I be, when this is where the money's going next? Defense used to be slow and boring, and now it's slow, boring, and growing thirty percent a year.
+120. JULIAN: Where else would I be? This is where the money's going next. Defense used to be slow and boring, and now it's slow, boring, and growing thirty percent a year.
     줄리언: 여기 말고 어디 있겠어요? 다음 돈은 여기로 가요. 국방은 느리고 지루했죠. 지금은 느리고 지루한데 1년에 30퍼센트씩 커요.
 
 121. SAM: I've been in defense for one month, and slow and boring sounds right.
@@ -384,8 +384,8 @@
 123. SAM: That's Tyler and Wen, and I just stand there and nod.
     샘: 타일러랑 웬이에요. 난 그냥 서서 끄덕이죠.
 
-124. JULIAN: Sam, I'll be direct. I hear things, like that Commerce visited you and there's a golden share on the table.
-    줄리언: 샘, 직설적으로 말할게요. 이것저것 들리거든요. 상무부가 찾아갔다면서요. 황금주가 테이블에 올라왔다고요.
+124. JULIAN: Sam, I'll be direct. I hear things, like the fact that Commerce visited you and put a golden share on the table.
+    줄리언: 샘, 직설적으로 말할게요. 이것저것 들리거든요. 상무부가 찾아가서 황금주를 테이블에 올렸다면서요.
 
 125. SAM: Does everybody in America know my business?
     샘: 미국 사람들은 다 내 일을 알아요?
@@ -411,7 +411,7 @@
 132. JULIAN: I'm honest about one thing. In this market, speed is a strategy. The companies that win the next five years will be the ones that get big fast, while slow companies get bought or copied.
     줄리언: 한 가지엔 솔직하죠. 이 시장에선 속도가 전략이에요. 앞으로 5년을 이기는 회사는 빨리 커지는 회사예요. 느린 회사는 팔리거나 베껴지죠.
 
-133. SAM: We've already been copied, that's why I have a lawyer.
+133. SAM: We've already been copied. That's why I have a lawyer.
     샘: 우린 이미 베껴졌어요. 그래서 변호사가 있죠.
 
 134. JULIAN: Calloway, I know. I read the complaint, and it's a good complaint. Your lawyer writes like he's angry.
@@ -420,7 +420,7 @@
 135. SAM: He's always angry, and it's his best quality.
     샘: 그 사람은 늘 화나 있어요. 그게 최고 장점이죠.
 
-136. JULIAN: Then let me ask you one question, which you don't have to answer. Ten years from now, what is Ferrox, a motor company or something bigger?
+136. JULIAN: Then let me ask you one question, which you don't have to answer. Ten years from now, what is Ferrox? A motor company, or something bigger?
     줄리언: 그럼 질문 하나만 할게요. 답 안 하셔도 돼요. 10년 뒤에 페록스는 뭐예요? 모터 회사? 아니면 더 큰 거?
 
 137. SAM: I've been asking myself that since April, and I even wrote it on a sticky note, "What are we actually best at?"
@@ -432,14 +432,14 @@
 139. SAM: Today, it's not cracking under pressure, literally.
     샘: 오늘은요? 압박에 금 가지 않는 거요. 말 그대로.
 
-140. JULIAN: That's a good answer for today. Here's my card, and keep in touch, maybe not this month or even this year. But someday you'll need to move faster than Washington, and when that day comes, call me.
+140. JULIAN: That's a good answer for today. Here's my card. Keep in touch, maybe not this month or even this year. But someday you'll need to move faster than Washington, and when that day comes, call me.
     줄리언: 오늘치론 좋은 답이네요. 제 명함이에요. 연락하고 지내요. 이번 달이나 올해는 아닐 수도 있죠. 하지만 언젠가 워싱턴보다 빨리 움직여야 할 날이 올 거예요. 그날이 오면 전화하세요.
 
-141. SAM: It says "Julian Ashford. Partner. Anvil Ventures," and on the back, "Speed is a strategy," so you printed your motto on your business card?
+141. SAM: It says "Julian Ashford. Partner. Anvil Ventures." And on the back, "Speed is a strategy." You printed your motto on your business card?
     샘: "줄리언 애시퍼드. 파트너. 앤빌 벤처스." 뒷면엔 "속도는 전략이다." 명함에 좌우명을 인쇄했어요?
 
-142. JULIAN: It saves time, and speed, remember?
-    줄리언: 시간이 절약되잖아요. 속도, 기억하죠?
+142. JULIAN: It saves time, and time is speed, remember?
+    줄리언: 시간이 절약되잖아요. 시간이 곧 속도고요. 기억하죠?
 
 143. SAM: I'll keep it, although I don't know if I'll call.
     샘: 갖고는 있을게요. 전화할지는 모르겠지만.
@@ -457,7 +457,7 @@
     타일러: 저도 소식 있어요. 예전 대대장님이 부스로 찾아오셨는데, 우리 모터가 더 큰 화물 드론, 보급용에도 될지 알고 싶어 하세요.
 
 148. SAM: Tyler, we haven't delivered two thousand small ones yet.
-    샘: 타일러, 우리 아직 작은 거 이천 개도 납품 안 했어.
+    샘: 타일러, 우리 아직 작은 거 2,000개도 납품 안 했어.
 
 149. TYLER: I know. I told him, "Sir, let us finish what we started," and he said, "Good answer. That's the first time you've ever said that to me."
     타일러: 알아요. 그래서 "대대장님, 시작한 거 먼저 끝내겠습니다" 했더니, "좋은 대답이다. 네가 나한테 그런 말 한 건 처음이다" 하시더라고요.

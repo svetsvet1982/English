@@ -15,8 +15,8 @@
 
 ## 대본
 
-001. TYLER: Okay, we've got two hundred chairs, forty-one VIPs, one ribbon on the new gate, forty gold shovels for the kids from the elementary school, and Donna's pies on three tables.
-    타일러: 좋아요. 의자 이백 개, VIP 마흔한 명, 새 문에 테이프 하나, 초등학교 아이들용 금색 삽 마흔 개, 그리고 도나 파이 테이블 세 개.
+001. TYLER: Okay, we've got two hundred chairs, forty-one VIPs, one ribbon on the new gate, forty gold shovels for the school kids, Donna's pies on three tables, and two pairs of scissors in case one breaks.
+    타일러: 좋아요. 의자 이백 개, VIP 마흔한 명, 새 문에 테이프 하나, 초등학교 아이들용 금색 삽 마흔 개, 도나 파이 테이블 세 개, 그리고 하나 부러질 때를 대비해서 가위 두 개.
 
 002. EARL: Scissors don't break, Tyler. I've used the same pair since 1985.
     얼: 가위는 안 부러져, 타일러. 난 1985년부터 같은 가위 쓴다.
@@ -24,7 +24,7 @@
 003. TYLER: At my cousin's wedding, the cake knife broke, so I don't take chances anymore.
     타일러: 사촌 결혼식 때 케이크 칼이 부러졌어요. 그래서 이젠 운에 안 맡겨요.
 
-004. GLORIA: Forty-one VIPs is the same number as the yeses we threw away in August, and I don't know what that means, I just noticed.
+004. GLORIA: Forty-one VIPs is the same number as the yeses we threw away in August. I don't know what it means; I just noticed.
     글로리아: VIP 마흔한 명이면 8월에 우리가 버린 예스 숫자랑 똑같네. 무슨 뜻인지는 모르겠고, 그냥 눈에 띄었어.
 
 005. EARL: It means you count everything, Gloria.
@@ -39,8 +39,8 @@
 008. SAM: That must be his speech.
     샘: 연설문이구나.
 
-009. LILY: He wrote it on a legal pad, then tore off the page and put it in his shirt pocket, and then he took it out again, and he's done that six times.
-    릴리: 노란 메모장에 쓰시고는 그 장을 찢어서 셔츠 주머니에 넣으셨다가 다시 꺼내셨어. 여섯 번째야.
+009. LILY: He wrote it on a legal pad, then tore off the page and put it in his shirt pocket, and then he took it out again. He's done that six times.
+    릴리: 노란 메모장에 쓰시고는 그 장을 찢어서 셔츠 주머니에 넣으셨다가 다시 꺼내셨어. 벌써 여섯 번째야.
 
 010. ERIN: Leave him alone. He told me last night he hasn't been this nervous since our wedding.
     에린: 그냥 두세요. 어젯밤에 우리 결혼식 이후로 이렇게 떨리는 건 처음이래요.
@@ -54,7 +54,7 @@
 013. DONNA: Coffee, two pots of real coffee from the goose in plant one, not that quiet thing in there. Earl says the goose is honking right again.
     도나: 커피 두 주전자. 안에 있는 그 조용한 기계 말고 1공장 거위에서 내린 진짜 커피야. 얼이 그러는데 거위가 다시 제대로 꽥 한대.
 
-014. EARL: Kevin put the valve in last Monday at seven in front of both shifts, and on the first try she honked like 2022.
+014. EARL: Kevin put the valve in last Monday at seven in front of both shifts, and on the first try she honked like it was 2022.
     얼: 케빈이 지난 월요일 일곱 시에 양쪽 교대 다 보는 앞에서 밸브 끼웠는데, 한 번에 2022년처럼 꽥 하더라.
 
 015. WEN: Everybody clapped for a coffee machine, and Kevin cried a little before he drove back to Charlotte.
@@ -78,7 +78,7 @@
 021. DENISE: Earl, can I borrow you for a minute about the program, the part with Stan?
     드니즈: 얼, 잠깐 시간 돼요? 순서 중에 스탠 부분 얘기예요.
 
-022. EARL: What part with Stan, when Stan cuts the ribbon and that's the part?
+022. EARL: What part with Stan? Stan cuts the ribbon, and that's the part.
     얼: 스탠 부분이 뭔데? 스탠은 테이프 자르는 거, 그게 그 부분이잖아.
 
 023. DENISE: There's another part. He called me last week, and you'll see. Just stand near the front, and wear your good shirt.
@@ -102,14 +102,14 @@
 029. NINA: Of course I came. On Christmas Eve 2024, when everyone else in America was eating ham, you answered the phone. You were on the line. Cash is late, love is on time.
     니나: 당연히 왔죠. 2024년 크리스마스이브에 미국 사람 다 햄 먹고 있을 때 당신은 전화 받고 라인에 있었잖아요. 돈은 늦어도 사랑은 제때 오죠.
 
-030. SAM: How's Mateo, and is he still riding in all weather?
+030. SAM: How's Mateo? Is he still riding in all weather?
     샘: 마테오는 어때요? 아직도 날씨 상관없이 타요?
 
-031. NINA: He sent a video of himself doing the cargo bike route in Queens with two hundred pounds of groceries, and his daughter is ten and still wants to be a vet, and she says hi to Betsy.
+031. NINA: He sent a video of himself doing the cargo bike route in Queens with two hundred pounds of groceries. His daughter is ten and still wants to be a vet, and she says hi to Betsy.
     니나: 퀸즈에서 장 본 거 200파운드 싣고 화물 자전거 배달하는 영상 보냈어요. 딸은 열 살인데 아직도 수의사가 꿈이고, 베치한테 안부 전해 달래요.
 
-032. GARY: Sam Kowalski. Everybody's replaceable. Including me. Except you, apparently, and I brought someone who made me stop at three rest areas.
-    개리: 샘 코왈스키. 누구나 대체 가능하죠. 저도 포함해서요. 보아하니 당신만 빼고요. 누구 데려왔는데, 휴게소를 세 번이나 들르게 하더라고요.
+032. GARY: Sam Kowalski. Everybody's replaceable. Including me. Except you, apparently. And I brought someone who made me stop at three rest areas.
+    개리: 샘 코왈스키. 누구나 대체 가능하죠. 저도 포함해서요. 보아하니 당신만 빼고요. 그리고 누구 데려왔는데, 휴게소를 세 번이나 들르게 하더라고요.
 
 033. EDDIE: Stanley! Stanley Kowalski! Where's my cousin? They told me he's giving a speech, and Stanley never gave a speech in his life!
     에디: 스탠리! 스탠리 코왈스키! 내 사촌 어디 있어? 연설한다던데, 스탠리는 평생 연설이라곤 해 본 적이 없다고!
@@ -153,8 +153,8 @@
 046. WEN: You have something for me?
     웬: 저한테 드릴 게 있다고요?
 
-047. LINDA: It's your access to the Governor-D program. It started in July by email, and this is the signed original. Now that you're a citizen, the clause is satisfied. It's yours, Dr. Liu.
-    린다: 거버너-D 프로그램 접근 권한이요. 7월에 이메일로 시작됐는데, 이건 서명된 원본이에요. 이제 시민이시니까 조항이 충족됐어요. 박사님 거예요, 리우 박사님.
+047. LINDA: It's your access to the Governor-D program. It went into effect by email in July, and this is the signed original. Now that you're a citizen, the clause is satisfied. It's yours, Dr. Liu.
+    린다: 거버너-D 프로그램 접근 권한이요. 7월에 이메일로 효력이 생겼고, 이건 서명된 원본이에요. 이제 시민이시니까 조항이 충족됐어요. 박사님 거예요, 리우 박사님.
 
 048. WEN: Is it in writing? I need to see it in writing.
     웬: 서면이에요? 서면으로 봐야겠어요.
@@ -255,8 +255,8 @@
 080. EARL: That's what my apprentice said, the insurance guy.
     얼: 우리 견습생 보험 하던 양반도 그렇게 말하더라고요.
 
-081. MINJUN: Sam, sunbae says the prototype is ready in two weeks, on October eighteenth. I'm staying in Dayton until then. Mr. Park's orders. He says, "Don't come back until it spins."
-    민준: 샘, 시제품이 2주 뒤 10월 18일이래요, 선배가요. 저 그때까지 대표님 명령으로 데이턴에 있어요. "돌아갈 때까지 돌아오지 마라"래요.
+081. MINJUN: Sam, sunbae says the prototype will be ready in two weeks, on October eighteenth. I'm staying in Dayton until then. Mr. Park's orders. He says, "Don't come back until it spins."
+    민준: 샘, 선배 말로는 시제품이 2주 뒤, 10월 18일에 준비된대요. 저 그때까지 대표님 명령으로 데이턴에 있어요. "돌아갈 때까지 돌아오지 마라"래요.
 
 082. WEN: October eighteenth, but I said "about," Minjun, I said "about."
     웬: 10월 18일쯤이라고 했잖아. 민준아, "쯤"이라고 했다고.
@@ -276,8 +276,8 @@
 087. MEGAN: Somebody told me you turned down six hundred and fifty million dollars two weeks ago and gave thirty percent to your employees. Is that true?
     메건: 누가 그러는데 2주 전에 6억 5천만 달러를 거절하고 직원들한테 30퍼센트를 주셨다면서요. 사실이에요?
 
-088. SAM: Who told you that, when it wasn't in any press release?
-    샘: 보도자료엔 없었는데 누가 그래요?
+088. SAM: Who told you that? It wasn't in any press release.
+    샘: 누가 그래요? 보도자료엔 없었는데.
 
 089. MEGAN: A woman named Gladys Pope, who cleans your building, called me and said, "Somebody should write this down."
     메건: 그 건물 청소하신다는 글래디스 포프라는 분이 저한테 전화해서 "누군가는 이걸 적어 둬야 해요"라고 하시더라고요.
@@ -432,8 +432,8 @@
 139. EDDIE: And you cried like a faucet, Stanley. We're even.
     에디: 그리고 넌 수도꼭지처럼 울었어, 스탠리. 우리 비겼다.
 
-140. DALE: Ruth, I'm going to say something without rambling. That was full circle.
-    데일: 루스, 말 길게 안 하고 하나 할게. 그거 완전히 한 바퀴 돌아온 거였어.
+140. DALE: Ruth, I'm going to say something without rambling. That brought everything full circle.
+    데일: 루스, 말 길게 안 하고 하나 할게. 그걸로 모든 게 한 바퀴 돌아 제자리로 왔어.
 
 141. RUTH: That was very short, Dale, and I'm proud of you. Now come watch the kids dig. They're already fighting over the gold shovels.
     루스: 아주 짧았어, 데일. 자랑스러워. 이제 애들 땅 파는 거 보러 가자. 벌써 금색 삽 갖고 싸우고 있어.

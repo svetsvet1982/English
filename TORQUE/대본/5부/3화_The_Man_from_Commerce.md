@@ -198,8 +198,8 @@
 061. WYATT: I wouldn't call it unfriendly. I'd call it protective. The second thing is a golden share.
     와이엇: 불친절하다고까진 안 하겠습니다. 보호라고 하죠. 두 번째는 황금주예요.
 
-062. TYLER: A golden share, huh? Is it actually gold?
-    타일러: 황금주라, 진짜 금이에요?
+062. TYLER: A golden share, huh? Is it actually made of gold?
+    타일러: 황금주라, 진짜 금으로 만든 거예요?
 
 063. WYATT: Sadly, no. It's one share of stock with special powers that let the government say no to certain big decisions, like selling the company, moving the headquarters, or licensing your core technology overseas.
     와이엇: 아쉽게도 아닙니다. 특별한 권한이 있는 주식 한 주예요. 그걸로 정부가 특정 중대 결정에 반대할 수 있죠. 회사 매각, 본사 이전, 핵심 기술의 해외 라이선스 같은 거요.

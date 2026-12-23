@@ -16,7 +16,7 @@
 ## 대본
 
 001. GLORIA: I haven't been to New York since a bank conference in 1996, and somebody stole my umbrella in the first hour.
-    글로리아: 1996년 은행 회의 이후로 뉴욕 처음이야. 첫 시간에 누가 내 우산을 훔쳐 갔지.
+    글로리아: 1996년 은행 회의 이후로 뉴욕 처음이야. 그때 도착하고 한 시간도 안 돼서 누가 내 우산을 훔쳐 갔지.
 
 002. BEN: It's not raining, Gloria, and there isn't a cloud in the sky.
     벤: 비 안 와요, 글로리아, 하늘에 구름 한 점 없어요.
@@ -64,7 +64,7 @@
     글로리아: 벤, 그거 진짜예요?
 
 017. BEN: None of it, but it makes me feel better.
-    벤: 하나도 안 진짜예요. 그래도 기분은 나아져요.
+    벤: 하나도 사실 아니에요. 그래도 기분은 나아져요.
 
 018. SAM: What's the one most important thing today, Ben?
     샘: 오늘 제일 중요한 거 하나만 말해 줘요, 벤.
@@ -72,7 +72,7 @@
 019. BEN: Remember that you can walk away. We've already won at the ITC, the order is in place, and the Dayton case is alive, so if we leave with nothing, we still have everything we came with.
     벤: 넌 걸어 나갈 수 있다는 걸 기억해. 우린 ITC에서 이미 이겼고, 명령은 유효하고, 데이턴 사건은 살아 있어. 빈손으로 나가도, 가지고 온 건 다 그대로야.
 
-020. GLORIA: And Northgate gets twenty-five percent of whatever we leave with, after our phase-two costs come back to us first. Dana called me last night and said, "No pressure," which means pressure.
+020. GLORIA: And Northgate gets twenty-five percent of whatever we leave with, once our phase-two costs come back to us. Dana called me last night and said, "No pressure," which means pressure.
     글로리아: 그리고 우리 2단계 비용 먼저 돌려받은 다음, 우리가 뭘 가지고 나가든 노스게이트가 25퍼센트 가져가. 데이나가 어젯밤 전화해서 "부담 갖지 마세요"래. 그 말은 부담 가지란 뜻이고.
 
 021. SAM: And what about Wen? Is she on yet? She said seven forty-five.
@@ -130,7 +130,7 @@
     벤: 쉬운 말로, 입막음 조항이야. 다시는 이 얘기를 메건한테도, 네 직원들한테도 못 하게 돼. 내년에 어떤 의원이 널 부르면 "답변이 허락되지 않습니다"라고 해야 해.
 
 039. SAM: Then the answer is no.
-    샘: 그럼 답은 안 된다예요.
+    샘: 그럼 답은 '노'예요.
 
 040. PRYCE: Mr. Kowalski, the number is negotiable, but section eleven is the deal.
     프라이스: 코왈스키 씨, 금액은 협상 가능하지만 11조가 이 거래의 핵심입니다.
@@ -150,7 +150,7 @@
 045. STROUD: You're at the end of the table, Victoria. Speak from there.
     스트라우드: 당신은 테이블 끝에 있으니, 빅토리아, 거기서 말하세요.
 
-046. VICTORIA: You don't need his silence. You need his silence about one thing, the amount. Everything else is already public, the ITC ruling, the footnote, and a clip with eleven million views. You can't buy back what's already out the door.
+046. VICTORIA: You don't need his silence. You need his silence about one thing: the amount. Everything else is already public, the ITC ruling, the footnote, and a clip with eleven million views. You can't buy back what's already out the door.
     빅토리아: 그 사람 침묵이 필요한 게 아니라, 금액이라는 한 가지에 대한 침묵이 필요한 거예요. 나머진 ITC 판정, 각주, 1,100만 회짜리 영상까지 이미 다 공개됐어요. 이미 문밖에 나간 걸 다시 살 순 없어요.
 
 047. PELL: Ms. Lang, I'd remind you that you're not here as counsel.
@@ -160,12 +160,12 @@
     빅토리아: 이게 실패하면 비난받을 사람으로 여기 있는 거예요, 고든. 변호인보다 나은 자리죠.
 
 049. BEN: Here's our counter on eleven. The amount stays confidential, but the fact of the settlement and its main terms are public. Non-disparagement covers false statements only, so true statements are allowed, and nothing stops anyone from answering Congress, a court, or a regulator.
-    벤: 11조에 대한 우리 역제안이요. 금액은 비밀로 하되 합의 사실과 주요 조건은 공개. 비방 금지는 허위 발언에만 적용하니까 사실인 발언은 허용. 그리고 의회·법원·규제 기관에 답하는 건 누구도 막을 수 없음.
+    벤: 11조에 대한 우리 역제안이요. 금액은 비밀로 하되 합의 사실과 주요 조건은 공개해요. 비방 금지는 허위 발언에만 적용하니까 사실인 발언은 허용되고요. 그리고 누구든 의회나 법원, 규제 기관에 답하는 건 막을 수 없어요.
 
 050. PRYCE: "True statements are allowed." Who decides what's true?
     프라이스: "사실인 발언은 허용." 뭐가 사실인지 누가 정합니까?
 
-051. BEN: The same people as always, a judge. That's why most people try to say true things.
+051. BEN: The same person as always: a judge. That's why most people try to say true things.
     벤: 늘 정하던 사람, 판사요. 그래서 다들 사실을 말하려고 애쓰죠.
 
 052. STROUD: Fine, take it, and let's talk about money.
@@ -180,19 +180,19 @@
 055. PRYCE: It's forty million. That's ten million more than our offer in December, which you refused.
     프라이스: 4천만입니다. 12월에 거절하신 제안보다 천만 달러 많습니다.
 
-056. GLORIA: In December you weren't banned, Mr. Pryce. Let me do math out loud. EverSpin sold about three hundred million a year for two years, a reasonable royalty is eight to twelve percent, and a Dayton jury could triple it for willful infringement.
+056. GLORIA: In December you weren't banned, Mr. Pryce. Let me do the math out loud. EverSpin sold about three hundred million a year for two years, a reasonable royalty is eight to twelve percent, and a Dayton jury could triple it for willful infringement.
     글로리아: 12월엔 금지당하지 않았잖아요, 프라이스 씨. 소리 내서 계산할게요. 에버스핀이 2년 동안 연 3억 달러쯤 팔았고, 합리적인 로열티는 8~12퍼센트고, 데이턴 배심원은 고의 침해면 세 배로 올릴 수 있어요.
 
 057. PELL: That's speculation, Ms. Banks. Juries are unpredictable.
     펠: 그건 추측입니다, 뱅크스 씨. 배심원은 예측 불가능하죠.
 
-058. GLORIA: It's arithmetic, baby, while speculation is when you tell your board you have a fifty percent chance.
+058. GLORIA: It's arithmetic, baby. Speculation is when you tell your board you have a fifty percent chance.
     글로리아: 산수예요, 얘. 추측은 이사회에 이길 확률이 50퍼센트라고 말하는 거고요.
 
 059. VICTORIA: She's right about the board. I was there.
     빅토리아: 이사회 얘긴 맞아요, 제가 거기 있었거든요.
 
-060. STROUD: What do you want, Mr. Kowalski, not your accountant, but you?
+060. STROUD: What do you want, Mr. Kowalski? Not your accountant, but you.
     스트라우드: 원하는 게 뭡니까, 코왈스키 씨? 회계사 말고 당신이요.
 
 061. SAM: I want five things. First, Calloway stops selling every EverSpin motor that came from our code, forever, and everything in your warehouses gets scrapped while Wen watches.
@@ -246,7 +246,7 @@
 077. PELL: I don't need to. Mr. Doyle took confidential information from his employer and then testified against his next employer, and Calloway reserves every right against him.
     펠: 들을 필요 없습니다. 도일 씨는 고용주의 기밀을 가져갔고 그다음엔 다음 고용주에 불리하게 증언했으니, 캘러웨이는 그에 대한 모든 권리를 유보합니다.
 
-078. BEN: He took it from us, and we've already released him, while you're the ones who asked him to bring it.
+078. BEN: He took it from us, and we've already released him. You're the ones who asked him to bring it.
     벤: 그 사람은 우리 걸 가져갔고, 우린 이미 그를 면책했어요. 그걸 가져오라고 한 건 당신들이고요.
 
 079. PELL: That's only alleged.
@@ -264,8 +264,8 @@
 083. BEN: That's how you know it's a big firm. Small firms leave the crusts on. Wen, what's your read?
     벤: 그래서 대형 로펌인 거 알 수 있어요, 작은 로펌은 껍질을 안 자르거든요. 웬, 어떻게 봐요?
 
-084. WEN: They accepted one and two of the five fast, which means they already decided to throw away EverSpin one. They're fighting about money and Kevin, and since money is a number and Kevin is a person, they'll fight harder about the person.
-    웬: 다섯 중 하나랑 둘을 빨리 받았는데, 에버스핀 1은 이미 버리기로 했다는 뜻이에요. 돈이랑 케빈 갖고 싸우는 건데, 돈은 숫자고 케빈은 사람이니까 사람 갖고 더 세게 싸울 거예요.
+084. WEN: They accepted points one and two fast, which means they already decided to throw away EverSpin one. They're fighting about money and Kevin, and since money is a number and Kevin is a person, they'll fight harder about the person.
+    웬: 다섯 개 중에 첫째랑 둘째는 빨리 받았는데, 에버스핀 1은 이미 버리기로 했다는 뜻이에요. 돈이랑 케빈 갖고 싸우는 건데, 돈은 숫자고 케빈은 사람이니까 사람 갖고 더 세게 싸울 거예요.
 
 085. SAM: Why would they fight harder about one man?
     샘: 왜 한 사람 갖고 더 세게 싸워요?
@@ -279,7 +279,7 @@
 088. SAM: Then I guess we're done.
     샘: 그럼 끝났네요.
 
-089. PRYCE: Mr. Kowalski, we're thirty-three million apart on money, which we can close, and Doyle is one man.
+089. PRYCE: Mr. Kowalski, we're thirty-three million apart on money, a gap we can close, and Doyle is one man.
     프라이스: 코왈스키 씨, 돈은 3,300만 차이인데 그건 좁힐 수 있어요. 도일은 한 사람일 뿐입니다.
 
 090. SAM: That's exactly why. Ben, Gloria, get your things, and thank you for the sandwiches, Mr. Pryce.
@@ -307,7 +307,7 @@
     샘: 10분 동안 뭘 할 건데요?
 
 098. VICTORIA: Something I should have done in March 2025. I'm going to tell Bradley the truth in a room with the door closed, and Gordon won't be in it.
-    빅토리아: 2025년 3월에 했어야 하는 걸요. 문 닫은 방에서 브래들리한테 사실을 말할 거고, 고든은 거기 없을 거예요.
+    빅토리아: 2025년 3월에 했어야 했던 일을요. 문 닫은 방에서 브래들리한테 사실을 말할 거고, 고든은 거기 없을 거예요.
 
 099. BEN: Sam, ten minutes costs us nothing, and the elevator will still be here.
     벤: 샘, 10분은 공짜야. 엘리베이터는 그대로 있을 거고.
@@ -361,13 +361,13 @@
     스트라우드: 내 서명으로요. 이제 돈을 마무리하고, 그다음에 변호사 없이 당신과 단둘이 5분만 얘기하고 싶습니다, 코왈스키 씨.
 
 116. STROUD: Sit. This is the only room on this floor without a camera in the ceiling. I checked.
-    스트라우드: 앉으세요. 이 층에서 천장에 카메라 없는 방은 여기뿐인데, 확인했어요.
+    스트라우드: 앉으세요. 이 층에서 천장에 카메라 없는 방은 여기뿐입니다. 확인했어요.
 
 117. SAM: You wanted to talk with no lawyers. Here I am.
     샘: 변호사 없이 얘기하고 싶다고 했으니, 왔어요.
 
 118. STROUD: You're going to get about fifty-two million dollars, Mr. Kowalski, which is where your accountant and my lawyer will end up tonight: thirty-two in thirty days, twenty in a year, and a royalty of three and a half percent. I know, because I've decided.
-    스트라우드: 약 5,200만 달러를 받게 될 겁니다, 코왈스키 씨. 오늘 밤 당신 회계사랑 내 변호사가 거기서 끝날 거예요. 30일 안에 3,200, 1년 안에 2,000, 로열티 3.5퍼센트. 내가 정했으니까 압니다.
+    스트라우드: 약 5,200만 달러를 받게 될 겁니다, 코왈스키 씨. 오늘 밤 당신 회계사와 우리 변호사도 결국 그 숫자에 도착할 겁니다. 30일 안에 3,200, 1년 안에 2,000, 로열티 3.5퍼센트. 내가 정했으니까 압니다.
 
 119. SAM: Then why are we in this room?
     샘: 그럼 왜 이 방에 있는 거예요?
@@ -384,7 +384,7 @@
 123. SAM: Victoria didn't know either. Martin didn't tell anybody, and nobody asked. That's what scares me about a company your size: nobody has to know anything for something terrible to happen.
     샘: 빅토리아도 몰랐어요. 마틴은 아무한테도 말 안 했고 아무도 묻지 않았죠. 그게 당신네 같은 크기의 회사에서 무서운 점이에요. 끔찍한 일이 일어나는 데 누구도 뭘 알 필요가 없다는 거.
 
-124. STROUD: There are forty-one thousand people, and if I asked every question, nothing would ever ship.
+124. STROUD: We have forty-one thousand people, and if I asked every question, nothing would ever ship.
     스트라우드: 4만 1천 명입니다. 질문을 다 하면 아무것도 출하 못 합니다.
 
 125. SAM: And if you never ask, something like EverSpin ships.
@@ -405,8 +405,8 @@
 130. STROUD: And what would you say instead?
     스트라우드: 그럼 당신은 대신 뭐라고 하겠습니까?
 
-131. SAM: The people are the industrial base, in Saltillo, Charlotte, and Moraine, not the logo. That's why I want one more thing, not in writing yet, but as a handshake.
-    샘: 로고가 아니라 살티요, 샬럿, 모레인의 사람이 산업의 기반이에요. 그래서 하나 더 원해요, 아직 서면은 아니고 악수로요.
+131. SAM: The people in Saltillo, Charlotte, and Moraine are the industrial base, not the logo. That's why I want one more thing, not in writing yet, but as a handshake.
+    샘: 로고가 아니라 살티요, 샬럿, 모레인의 사람들이 산업의 기반이에요. 그래서 하나 더 원해요, 아직 서면은 아니고 악수로요.
 
 132. STROUD: Go on, I'm listening, which I don't do often.
     스트라우드: 계속하세요, 듣고 있습니다. 자주 하는 일은 아니죠.
@@ -429,8 +429,8 @@
 138. BEN: Here's the full list: EverSpin one scrapped and the appeal dropped, a clean-room check on EverSpin 2 by a joint expert, and the Dayton case dismissed when the first payment clears. The license is four-seventeen only, Kevin's protected, and only the amount is confidential.
     벤: 전체 목록이야. 에버스핀 1 폐기와 항소 취하, 에버스핀 2는 공동 전문가가 클린룸 검증, 첫 지급 들어오면 데이턴 사건 취하. 라이선스는 '417만, 케빈 보호, 비밀은 금액뿐이야.
 
-139. WEN: And there are the exclusive contracts on page six. Calloway lets every customer out of exclusivity, Greaves, Kestrel, and the heat pump companies. They can buy from anybody now, including us.
-    웬: 그리고 6쪽에 독점 계약이요. 캘러웨이가 그리브스, 케스트렐, 히트펌프 회사들까지 모든 고객을 독점에서 풀어 줘요. 이제 우리 포함해서 누구한테서든 살 수 있어요.
+139. WEN: And there's page six, the exclusive contracts. Calloway lets every customer out of exclusivity: Greaves, Kestrel, and the heat pump companies. They can buy from anybody now, including us.
+    웬: 그리고 6쪽 독점 계약이요. 캘러웨이가 그리브스, 케스트렐, 히트펌프 회사들까지 모든 고객을 독점에서 풀어 줘요. 이제 우리 포함해서 누구한테서든 살 수 있어요.
 
 140. PRYCE: That was added at three-forty, by Ms. Lang.
     프라이스: 그건 3시 40분에 랭 씨가 추가했습니다.
@@ -442,7 +442,7 @@
     스트라우드: 코왈스키 씨, 악수로 합의할까요?
 
 143. SAM: We'll shake on it, and then we'll sign it. My father says a handshake is a promise, and paper is for when you forget.
-    샘: 악수하고, 그다음에 서명하죠. 우리 아버지가 악수는 약속이고, 종이는 잊어버릴 때를 위한 거래요.
+    샘: 악수하고, 그다음에 서명하죠. 우리 아버지 말씀이, 악수는 약속이고 종이는 잊어버렸을 때 보라고 있는 거래요.
 
 144. STROUD: Your father and mine would have argued for hours.
     스트라우드: 당신 아버지랑 우리 아버지는 몇 시간이고 말다툼했겠군요.
@@ -456,8 +456,8 @@
 147. SAM: Nothing's wrong, Kevin, it's over. We settled with Calloway an hour ago. There's a section in the agreement with your name on it, so they can't come after you, not ever. They pay your lawyer, and Stroud signs your reference.
     샘: 아무 일 없어요, 케빈, 끝났어요. 한 시간 전에 캘러웨이랑 합의했는데, 합의서에 당신 이름이 붙은 조항이 있어요. 그쪽은 영원히 당신을 쫓아올 수 없고, 변호사비는 그쪽이 내고, 추천서엔 스트라우드가 서명해요.
 
-148. KEVIN: I don't understand why you would do that, when I took your code.
-    케빈: 제가 코드를 가져갔는데, 왜 그렇게 해 주시는지 이해가 안 돼요.
+148. KEVIN: I don't understand why you'd do that for me, after I took your code.
+    케빈: 제가 코드를 가져갔는데, 왜 저한테 그렇게 해 주시는지 이해가 안 돼요.
 
 149. SAM: Because then you gave us the truth. Tell Noah that Aunt Wen isn't mad anymore, and she says to bring the rabbit to Dayton sometime.
     샘: 그다음엔 우리한테 진실을 줬으니까요. 노아한테 웬 이모 이제 화 안 났다고 전해요. 언제 토끼 데리고 데이턴에 오래요.

@@ -66,7 +66,7 @@
 017. GLORIA: In plain English, reciprocal means "you do it to me, I do it to you," so the idea is that if another country charges a tax on American products, we charge one on theirs. Tit for tat.
     글로리아: 쉬운 말로 하면 상호는 "네가 나한테 하면 나도 너한테 한다"는 뜻이야. 다른 나라가 미국 제품에 세금을 매기면 우리도 그 나라 제품에 매긴다는 거지. 받은 대로 돌려주기.
 
-018. EARL: Tit for tat, okay, now that I understand.
+018. EARL: Tit for tat, okay. That I understand.
     얼: 받은 대로 돌려주기라, 좋아. 그건 이해하지.
 
 019. WEN: But the numbers aren't only about tariffs. They seem to be based on trade deficits, how much more we buy from them than they buy from us, and economists are going to argue about this for years.
@@ -160,7 +160,7 @@
     샘: 캘러웨이 말이군요.
 
 049. GARY: I'm still not saying the name, but yes, forty-nine. When every cost goes up, he wants the cheapest motor. He said it this morning: "In a storm, you don't buy the nicest umbrella. You buy the one that's on sale."
-    개리: 이름은 여전히 안 말할 거예요. 근데 네, 49달러. 다른 원가가 다 오를 땐 찾을 수 있는 제일 싼 모터를 원하세요. 오늘 아침에 그러셨어요. "폭풍이 올 땐 제일 좋은 우산을 사는 게 아니라 세일하는 걸 산다."
+    개리: 이름은 여전히 안 말할 거예요. 근데 네, 49달러. 원가가 다 오를 땐 제일 싼 모터를 원하세요. 오늘 아침에 그러셨어요. "폭풍이 올 땐 제일 좋은 우산을 사는 게 아니라 세일하는 걸 산다."
 
 050. GLORIA: Gary, the other bid uses magnets from China, which just got fifty-four percent. How can they still be at forty-nine?
     글로리아: 개리, 다른 입찰은 방금 54퍼센트가 된 중국산 자석을 써요. 어떻게 아직도 49달러예요?
@@ -175,7 +175,7 @@
     개리: 상관 안 해요, 샘. 이 계약을 아주 간절하게 원하고, '전략적'이라고 하더라고요. 그 정도 큰 회사가 '전략적'이라는 단어를 쓰면, 손해 볼 각오를 이미 했다는 뜻이에요.
 
 054. GLORIA: So they'll lose money to make sure we don't get it.
-    글로리아: 그러니까 우리가 못 따게 하려고 손해를 보겠다는 거네.
+    글로리아: 그러니까 우리가 못 따게 하려고 손해를 보겠다는 거네요.
 
 055. GARY: I don't know what's in their heads, Gloria, I only know what's in my inbox.
     개리: 그 사람들 머릿속은 몰라요, 글로리아. 제 받은편지함에 뭐가 있는지만 알죠.
@@ -222,7 +222,7 @@
 069. SAM: So honestly, what are you asking me, Gary?
     샘: 그래서 솔직히 저한테 원하는 게 뭐예요, 개리?
 
-070. GARY: I'm asking if you can do fifty dollars. If you can do fifty, I can walk into that meeting and fight for you on quality, noise, and made in Ohio, and I'll fight.
+070. GARY: I'm asking if you can do fifty dollars. If you can do fifty, I can walk into that meeting and fight for you on quality, noise, and "Made in Ohio." And I will fight.
     개리: 50달러 가능한지 묻는 거예요. 50이 되면 그 회의에 들어가서 품질, 소음, 메이드 인 오하이오로 당신 편에서 싸울 수 있어요. 싸울게요.
 
 071. GLORIA: Our cost is fifty-six, Gary, so fifty is six dollars under water. On two hundred thousand motors, that's one point two million dollars a year, and we'd be dead by Christmas.
@@ -240,8 +240,8 @@
 075. SAM: Maybe, but I'd rather lose the deal than win it and die.
     샘: 그럴지도요. 근데 계약을 따고 죽느니 계약을 잃는 게 나아요.
 
-076. GARY: Okay, I have to go, and I'll tell my CEO your number and about the quality, and I'll try. But Sam, I'm telling you as a friend now that I think he picks the cheap one.
-    개리: 알겠어요, 가야 해요. CEO한테 그쪽 숫자랑 품질 얘기 전하고, 해 볼게요. 근데 샘, 이젠 친구로서 말하는 건데, 그분은 싼 쪽을 고를 것 같아요.
+076. GARY: Okay, I have to go. I'll tell my CEO your number and talk about the quality, and I'll try. But Sam, as a friend, I think he picks the cheap one.
+    개리: 알겠어요, 가야 해요. CEO한테 그쪽 숫자 전하고 품질 얘기도 하고, 해 볼게요. 근데 샘, 친구로서 말하는데, 그분은 싼 쪽을 고를 것 같아요.
 
 077. SAM: Then tell him one more thing for me.
     샘: 그럼 제 대신 하나만 더 전해 주세요.
@@ -252,7 +252,7 @@
 079. SAM: Tell him that if he ever needs a motor that doesn't depend on China, he has my number, even after he signs with someone else.
     샘: 혹시 중국에 기대지 않는 모터가 필요해지면, 다른 데랑 계약한 뒤에라도 제 번호가 있다고요.
 
-080. GARY: You're a strange guy, Sam Kowalski, but okay, I'll tell him, and goodbye.
+080. GARY: You're a strange guy, Sam Kowalski. But okay, I'll tell him. Goodbye.
     개리: 당신 참 이상한 사람이에요, 샘 코왈스키. 알겠어요, 전할게요. 끊어요.
 
 081. GLORIA: Well, I heard his voice when he was scared.
@@ -268,13 +268,13 @@
     샘: 뭘 진다는 거예요, 거래요? 거래는 이미 놓쳤잖아요.
 
 085. GLORIA: The argument with his CEO, and maybe his job too. That man is standing on a trap door.
-    글로리아: CEO랑의 논쟁, 어쩌면 일자리도. 그 사람 함정 문 위에 서 있어.
+    글로리아: CEO랑 붙은 논쟁에서 질 거고, 어쩌면 일자리까지. 그 사람 함정 문 위에 서 있는 거야.
 
 086. SAM: Did I do the right thing by saying no to fifty?
     샘: 50을 거절한 거, 제가 잘한 거예요?
 
-087. GLORIA: You did the math thing, and the right thing and the math thing aren't always the same, but today they were.
-    글로리아: 넌 계산상 맞는 걸 했어. 옳은 거랑 계산상 맞는 게 늘 같진 않은데, 오늘은 같았어.
+087. GLORIA: You did the math, and the right thing and the math aren't always the same, but today they were.
+    글로리아: 넌 계산대로 했어. 옳은 거랑 계산이 늘 같진 않은데, 오늘은 같았어.
 
 088. SAM: If Haverford goes with Calloway, we're back to bike motors and Erin's June deadline.
     샘: 해버퍼드가 캘러웨이로 가면 우린 다시 자전거 모터에, 에린의 6월 기한이에요.
@@ -327,7 +327,7 @@
 104. SAM: Partly the tariffs. Everybody's costs went up today, and when costs go up, people buy cheap. That's normal, and I don't blame Haverford.
     샘: 일부는 관세 때문이야. 오늘 다들 원가가 올랐고, 원가가 오르면 사람들은 싼 걸 사. 그게 정상이니까 해버퍼드 탓 안 해.
 
-105. EARL: So what now, are we in trouble?
+105. EARL: So what now? Are we in trouble?
     얼: 그럼 이제 어떡해? 우리 큰일 난 거야?
 
 106. SAM: We're in the same place we were in January, with bike motors, a good team, and a lot of uncertainty. Our steel from Korea isn't getting worse, our motor is still the quietest one Haverford ever tested, and Calloway's motor still depends on China.
@@ -339,7 +339,7 @@
 108. SAM: No, not today and not this month, and I promise you that. If that ever changes, you'll hear it from me, in this room, before anybody else, and not from a memo.
     샘: 아니, 오늘도 이번 달도 아니야. 그건 약속해. 만약 그게 바뀌면, 메모가 아니라 이 방에서 누구보다 먼저 나한테 듣게 될 거야.
 
-109. EARL: Not from a memo, and your father would like that.
+109. EARL: Not from a memo. Your father would like that.
     얼: 메모가 아니라. 네 아버지가 좋아하겠다.
 
 110. WEN: Can I add something, Sam?
@@ -354,7 +354,7 @@
 113. PATTY: Oh, honey, I didn't even think about that.
     패티: 아이고, 박사님. 그건 생각도 못 했네.
 
-114. WEN: It's okay. I'm not saying it so you'll feel sorry for me, I'm saying it because I know how the other side thinks. They will not just accept fifty-four percent, and they will answer, probably by Friday.
+114. WEN: It's okay. I'm not saying it so you'll feel sorry for me. I'm saying it because I know how the other side thinks. They will not just accept fifty-four percent, and they will answer, probably by Friday.
     웬: 괜찮아요. 불쌍하게 봐 달라고 하는 말이 아니라, 상대편이 어떻게 생각하는지 아니까 하는 말이에요. 그쪽은 54퍼센트를 그냥 받아들이지 않고, 아마 금요일까지는 받아칠 거예요.
 
 115. DARNELL: With what, more tariffs? They can't match fifty-four percent forever.
@@ -363,8 +363,8 @@
 116. WEN: Tariffs, yes, but also something worse that hurts American factories directly. Earl, you said they ship jobs overseas, but they also ship something else, the magnets inside almost every motor in this country.
     웬: 관세도요. 근데 미국 공장을 직접 아프게 하는 더 나쁜 것도요. 얼, 일자리가 바다 건너로 간다고 했죠. 반대로 오는 것도 있어요. 이 나라 거의 모든 모터 안에 든 자석이요.
 
-117. EARL: The rare earths, which you've been saying since December.
-    얼: 희토류. 12월부터 그 말 하잖아요.
+117. EARL: The rare earths. You've been saying that since December.
+    얼: 희토류. 12월부터 그 소리 했잖아.
 
 118. WEN: I've been saying it since December. Physics doesn't negotiate. But politics does, and right now politics is very angry.
     웬: 12월부터 하고 있죠. 물리학은 협상 안 해요. 근데 정치는 하고, 지금 정치는 아주 화가 나 있어요.
@@ -403,7 +403,7 @@
     샘: 10주. 그리고 해버퍼드는 아마 끝났고.
 
 130. GLORIA: Probably. So now I'm going to tell you something, and I want you to listen with your whole head.
-    글로리아: 아마. 그래서 이제 내가 뭘 말할 건데, 머리 전체로 들어.
+    글로리아: 아마. 그래서 이제 내가 뭘 말할 건데, 온 정신 집중해서 들어.
 
 131. SAM: Okay, I'm listening.
     샘: 네, 듣고 있어요.
@@ -414,8 +414,8 @@
 133. SAM: When the economy was good? When everybody had money to borrow and spend?
     샘: 경기가 좋을 때요? 다들 빌리고 쓸 돈이 있을 때요?
 
-134. GLORIA: No, when it was terrible, in 2008 and 2009. Everybody was scared, and scared people come to whoever looks steady. We looked steady, and we weren't the biggest bank, but we were the calmest one.
-    글로리아: 아니. 2008년, 2009년, 최악일 때. 다들 겁먹었고, 겁먹은 사람들은 안정돼 보이는 쪽으로 와. 우리가 안정돼 보였어. 제일 큰 은행은 아니었지만 제일 침착한 은행이었지.
+134. GLORIA: No, when it was terrible, in 2008 and 2009. Everybody was scared, and scared people come to whoever looks steady. We weren't the biggest bank, but we were the calmest one, so we looked steady.
+    글로리아: 아니. 2008년, 2009년, 최악일 때. 다들 겁먹었고, 겁먹은 사람들은 안정돼 보이는 쪽으로 와. 우린 제일 큰 은행은 아니었지만 제일 침착한 은행이었어. 그래서 안정돼 보였지.
 
 135. SAM: So you're saying the chaos helped you.
     샘: 그러니까 혼란이 도움이 됐다는 거네요.
@@ -426,23 +426,23 @@
 137. SAM: And you think we're steady?
     샘: 그리고 우리가 안정적이라고요?
 
-138. GLORIA: Look at what you have, steel from Korea locked in for eighteen months and magnets from Indiana and Japan, with no China, not one gram. You're not the cheapest, but you're the most predictable motor company in America.
+138. GLORIA: Look at what you have: steel from Korea locked in for eighteen months, and magnets from Indiana and Japan, with no China, not one gram. You're not the cheapest, but you're the most predictable motor company in America.
     글로리아: 네가 가진 걸 봐. 18개월 고정된 한국 강판, 인디애나랑 일본 자석. 중국은 1그램도 없어. 넌 제일 싸진 않지만, 미국에서 제일 예측 가능한 모터 회사야.
 
-139. SAM: Lily said something like that on Saturday, when she said our motors don't get tired.
+139. SAM: Lily said something like that on Saturday. She said our motors don't get tired.
     샘: 토요일에 릴리가 비슷한 말을 했어요. 우리 모터는 안 지친다고요.
 
 140. GLORIA: Smart girl, and she gets it from Erin.
     글로리아: 똑똑한 애야. 에린 닮았네.
 
-141. SAM: Everybody says that, Earl, Dad, and Donna, and even though Gary's never met her, I bet he'd say it too.
+141. SAM: Everybody says that: Earl, Dad, and Donna. Gary's never even met her, and I bet he'd say it too.
     샘: 다들 그 말 해요. 얼, 아버지, 도나. 개리는 에린을 만난 적도 없는데, 그 사람도 그렇게 말할걸요.
 
-142. GLORIA: Because it's true. So here's what you do: don't chase Gary, don't drop your price, and wait and get ready.
+142. GLORIA: Because it's true. So here's what you do: don't chase Gary, don't drop your price, and get ready while you wait.
     글로리아: 사실이니까. 그러니까 이렇게 해. 개리 쫓아다니지 말고, 가격 내리지 말고, 기다리면서 준비해.
 
-143. SAM: Ready for who, when Gary already said no? Who else is going to call a thirty-six-person company in Moraine?
-    샘: 개리는 이미 거절했는데, 누구 전화를요? 누가 또 모레인의 서른여섯 명짜리 회사에 전화를 해요?
+143. SAM: Ready for who? Gary already said no. Who else is going to call a thirty-six-person company in Moraine?
+    샘: 누굴 위해 준비해요? 개리는 이미 거절했어요. 누가 또 모레인의 서른여섯 명짜리 회사에 전화를 해요?
 
 144. GLORIA: Everybody who's scared tonight and doesn't know it yet.
     글로리아: 오늘 밤 겁먹었는데 아직 그걸 모르는 모든 사람.

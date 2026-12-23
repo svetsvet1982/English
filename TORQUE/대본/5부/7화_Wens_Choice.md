@@ -186,8 +186,8 @@
 057. SAM: Gloria has a big mouth.
     샘: 글로리아는 입이 너무 가벼워.
 
-058. WEN: Gloria has a good mouth. Now give it to me.
-    웬: 글로리아는 입이 좋은 거예요. 이제 주세요.
+058. WEN: Gloria has a good mouth, and you know it. Now give it to me.
+    웬: 글로리아는 입이 좋은 거예요. 샘도 알잖아요. 이제 주세요.
 
 059. SAM: It's not very good. I'm not a writer, and I wrote it four times.
     샘: 잘 쓴 건 아니야. 난 글 쓰는 사람이 아니라서 네 번이나 다시 썼어.
@@ -309,7 +309,7 @@
 098. SAM: Gloria told you about that?
     샘: 글로리아가 그것도 말했어요?
 
-099. WEN: Gloria tells me everything. Eat your pie. You're paying for mine too.
+099. WEN: Gloria tells me everything. Eat your pie, because you're paying for mine too.
     웬: 글로리아는 다 말해 줘요. 파이 드세요. 제 것도 샘이 계산하는 거예요.
 
 100. DONNA: She ate it this time, the whole slice, so mark the calendar.
@@ -432,11 +432,11 @@
 139. GLORIA: Oh, baby, look at you.
     글로리아: 아이고, 얘야.
 
-140. WEN: Don't cry, Gloria. You're made of stone, remember?
+140. WEN: Don't cry, Gloria. You're supposed to be made of stone, remember?
     웬: 울지 마요, 글로리아. 돌로 만들어졌다면서요.
 
-141. GLORIA: I'm not crying. My glasses are just dirty.
-    글로리아: 안 울어. 안경이 더러운 거야.
+141. GLORIA: I'm not crying. It's just that my glasses are dirty.
+    글로리아: 안 울어. 안경이 더러워서 그래.
 
 142. SAM: Wen, are you sure, after what you said at Lou's about your father and about being Chinese?
     샘: 웬, 확실해? 루네 가게에서 아버지 얘기, 중국인이라는 얘기 했잖아.

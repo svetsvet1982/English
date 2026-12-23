@@ -25,7 +25,7 @@
     웬: 네 시간 잤어요. 지난 월요일보다 두 시간 더요.
 
 004. SAM: I slept on a plane. I flew home Saturday night for Sunday dinner, and I took the five a.m. flight back this morning.
-    샘: 비행기에서 잤어. 일요일 저녁 먹으려고 토요일 밤에 집에 갔다가, 오늘 아침 다섯 시 비행기로 돌아왔어.
+    샘: 비행기에서 잤어요. 일요일 저녁 먹으려고 토요일 밤에 집에 갔다가, 오늘 아침 다섯 시 비행기로 돌아왔어요.
 
 005. BEN: You flew home for one dinner in the middle of a federal trade hearing?
     벤: 연방 무역 청문회 한복판에 저녁 한 끼 먹으러 집에 갔다 왔다고?
@@ -69,8 +69,8 @@
 018. SAM: She looked once, at the very end, and then she left.
     샘: 한 번 봤어요. 맨 마지막에요. 그러고는 나갔어요.
 
-019. BEN: Day four was the big one, Martin Shaw. His lawyer stood up and said Mr. Shaw would not answer any questions, and he invoked his Fifth Amendment right against self-incrimination.
-    벤: 넷째 날이 큰 거였지. 마틴 쇼. 그쪽 변호사가 일어나서 쇼 씨는 어떤 질문에도 답하지 않겠다고 했어. 자기부죄 거부권, 수정헌법 5조를 행사한 거야.
+019. BEN: Day four was the big one, Martin Shaw. His lawyer stood up and said Mr. Shaw would not answer any questions. Shaw invoked his Fifth Amendment right against self-incrimination.
+    벤: 넷째 날이 큰 거였지. 마틴 쇼. 그쪽 변호사가 일어나서 쇼 씨는 어떤 질문에도 답하지 않겠다고 했어. 쇼가 자기부죄 거부권, 수정헌법 5조를 행사한 거야.
 
 020. WEN: In other words, he took the Fifth.
     웬: 그러니까 묵비권을 행사한 거죠.
@@ -82,9 +82,9 @@
     벤: 쉬운 말로? 형사 사건에서 불리하게 쓰일 수 있는 답이면 누구든 거부할 수 있어. 그건 그 사람 권리야. 근데 이건 민사 사건이야. 여기선 판사가 왜 답을 안 하는지 고려할 수 있어.
 
 023. SAM: So his silence can actually count against him here?
-    샘: 그러니까 여기선 그 사람 침묵이 실제로 불리하게 작용할 수 있다는 거야?
+    샘: 그러니까 여기선 그 사람 침묵이 실제로 불리하게 작용할 수 있다는 거예요?
 
-024. BEN: It can, but it doesn't have to, because that's the judge's call. Calloway was very unhappy about it. Pell looked like a man who'd swallowed a bee.
+024. BEN: It can, but it doesn't have to. That's the judge's call. Calloway was very unhappy about it. Pell looked like a man who'd swallowed a bee.
     벤: 그럴 수 있어. 꼭 그래야 하는 건 아니고. 그건 판사가 판단할 일이야. 캘러웨이는 아주 불쾌해했어. 펠은 벌을 삼킨 사람 같은 얼굴이었고.
 
 025. GLORIA: I enjoyed that face, and I'm not proud of it.
@@ -94,7 +94,7 @@
     벤: 다섯째, 여섯째 날은 기술 전문가들. 지루하지만 중요했어. 그리고 오늘. 케빈, 그다음 웬의 반박 증언, 그다음 최종 변론. 그러면 기록이 종결돼.
 
 027. SAM: And then what happens after the record closes, Ben?
-    샘: 그럼 기록이 닫힌 다음엔 어떻게 돼, 벤?
+    샘: 그럼 기록이 닫힌 다음엔 어떻게 돼요, 벤?
 
 028. BEN: Then the judge writes. The initial determination comes in November, and after that the full commission reviews it. Today is the last day we get to talk.
     벤: 그다음엔 판사가 써. 예비판정은 11월에 나오고, 그다음 위원회 전체가 검토해. 우리가 말할 수 있는 건 오늘이 마지막이야.
@@ -169,7 +169,7 @@
     벤: 왜 그랬습니까?
 
 052. KEVIN: Because Mr. Shaw asked me to. That's Exhibit forty-two. "Bring the full four-two calibration tables and the test data. Everything." And because I wanted the job, and the money, and I told myself it was just experience.
-    케빈: 쇼 씨가 그러라고 해서요. 그게 증거 42번입니다. "4.2 보정표 전체랑 시험 데이터를 가져와요. 전부 다." 그리고 제가 그 일자리랑 돈을 원했고, 그냥 경험일 뿐이라고 스스로를 속였기 때문입니다.
+    케빈: 쇼 씨가 그러라고 해서요. 그게 증거물 42번입니다. "4.2 보정표 전체랑 시험 데이터를 가져와요. 전부 다." 그리고 제가 그 일자리랑 돈을 원했고, 그냥 경험일 뿐이라고 스스로를 속였기 때문입니다.
 
 053. BEN: And what did you do with the drive after that?
     벤: 그리고 그 뒤에 그 드라이브는 어떻게 했습니까?
@@ -318,8 +318,8 @@
 101. GLORIA: Sam, look over there by the window, where Kevin's standing all alone.
     글로리아: 샘, 저기 창가 봐. 케빈이 혼자 서 있어.
 
-102. SAM: It's Kevin, standing there by himself.
-    샘: 케빈이네요. 혼자 서 있어요.
+102. SAM: I see him. He looks like he wants to say something.
+    샘: 보여요. 뭔가 할 말이 있는 얼굴이네요.
 
 103. GLORIA: Go talk to him, and I'll keep Ben busy. He talks to me during every recess anyway.
     글로리아: 가서 얘기해. 벤은 내가 붙잡고 있을게. 어차피 휴정 때마다 나한테 말 걸어.
@@ -363,8 +363,8 @@
 116. KEVIN: Martin never will, and Victoria almost did, on Wednesday.
     케빈: 마틴은 절대 안 할 거예요. 빅토리아는 수요일에 거의 할 뻔했고요.
 
-117. SAM: Almost doesn't count, Kevin. You did count, though, and today you were the one who looked me in the eye.
-    샘: 거의는 안 쳐줘, 케빈. 근데 넌 쳐줘. 오늘 내 눈을 본 사람은 너였어.
+117. SAM: Almost doesn't count, Kevin. What you did today counts. You were the one who looked me in the eye.
+    샘: 거의는 안 쳐줘, 케빈. 근데 네가 오늘 한 건 쳐줘. 내 눈을 본 사람은 너였어.
 
 118. KEVIN: Sam...
     케빈: 샘...
@@ -402,7 +402,7 @@
 129. SAM: He did, and I didn't know what to do with my hands.
     샘: 네. 손을 어디 둬야 할지 모르겠더라고요.
 
-130. GLORIA: Poor boy, and now I'm finally allowed to say it, right, Wen?
+130. GLORIA: Poor boy. I'm finally allowed to say it now, right, Wen?
     글로리아: 불쌍한 것. 이제야 말해도 되는 거지, 웬?
 
 131. WEN: Now you can say it.
@@ -414,8 +414,8 @@
 133. SAM: Out of our hands. I really hate that sentence, Ben, more than any sentence in English.
     샘: 우리 손을 떠났다. 그 문장 정말 싫어요, 벤. 영어에서 제일 싫은 문장이에요.
 
-134. BEN: Everybody hates it, which is why I say it with a cocktail. It's November now, Sam, for the initial determination. Until then, go build motors.
-    벤: 다들 싫어해. 그래서 난 칵테일이랑 같이 말하지. 이제 11월이야, 샘. 예비판정. 그때까진 가서 모터나 만들어.
+134. BEN: Everybody hates it, which is why I say it with a cocktail. Now we wait for November, Sam, and the initial determination. Until then, go build motors.
+    벤: 다들 싫어해. 그래서 난 칵테일이랑 같이 말하지. 이제 11월 예비판정까지 기다리는 거야, 샘. 그때까진 가서 모터나 만들어.
 
 135. GLORIA: And go to Marblehead on Saturday with your wife and your daughter. Give me your phone now, because I brought the coffee can.
     글로리아: 그리고 토요일엔 아내랑 딸이랑 마블헤드 가. 휴대폰 지금 내놔. 커피 깡통 가져왔어.
@@ -432,7 +432,7 @@
 139. GLORIA: Then call your wife first, before you talk to anybody else. That's the rule for tonight.
     글로리아: 그럼 다른 누구랑 얘기하기 전에 아내한테 먼저 전화해. 그게 오늘 밤 규칙이야.
 
-140. ERIN: Hi, you called early, so is it over? Is it really over this time?
+140. ERIN: Hi, you called early. Is it over? Is it really over this time?
     에린: 어, 일찍 전화했네. 끝났어? 이번엔 진짜 끝났어?
 
 141. SAM: It's over and the record is closed. Kevin testified, Wen was perfect, and the judge decides in November.
@@ -444,14 +444,14 @@
 143. SAM: I feel empty, but a good empty, like after a long shift. Erin, I called you first, before Ben's cocktail, before anybody.
     샘: 텅 빈 느낌이야. 좋은 쪽으로. 긴 근무 끝난 것처럼. 에린, 당신한테 제일 먼저 전화했어. 벤 칵테일보다도, 누구보다도 먼저.
 
-144. ERIN: I noticed that. We're going to the lighthouse on Saturday, and Lily already packed her bag on Thursday.
-    에린: 알아챘어. 토요일엔 등대 가는 거야. 릴리는 목요일에 벌써 짐 다 쌌어.
+144. ERIN: I noticed that. We're going to the lighthouse on Saturday, and Lily already packed her bag last Thursday.
+    에린: 알아챘어. 토요일엔 등대 가는 거야. 릴리는 지난 목요일에 벌써 짐 다 쌌어.
 
 145. SAM: Of course she did. I'll be home Wednesday night, and I love you.
     샘: 당연히 그랬겠지. 수요일 밤에 집에 갈게. 사랑해.
 
-146. ERIN: I love you too. Now go to sleep, and that's doctor's orders.
-    에린: 나도 사랑해. 이제 자. 의사 지시야.
+146. ERIN: I love you too. Now go to sleep, and that's nurse's orders.
+    에린: 나도 사랑해. 이제 자. 간호사 지시야.
 
 147. GLORIA: Sam, before you sleep, Tyler forwarded an email to all of us. It came in during closing arguments, and you'll want to read it.
     글로리아: 샘, 자기 전에. 타일러가 우리 모두한테 이메일을 전달했어. 최종 변론 중에 들어왔대. 읽어 보고 싶을 거야.

@@ -18,7 +18,7 @@
 001. EARL: They're here in a black SUV with Illinois plates, two of them, and one of them is carrying a box.
     얼: 왔다. 일리노이 번호판 단 검은 SUV로 두 명이 왔는데, 한 명은 상자를 들고 있어.
 
-002. GLORIA: A box? Lord, because lawyers with boxes are never bringing cookies.
+002. GLORIA: A box? Lord, lawyers with boxes are never bringing cookies.
     글로리아: 상자? 세상에. 상자 든 변호사가 쿠키를 가져오는 법은 없거든.
 
 003. SAM: Earl, can you bring them back and ask them if they want coffee, the goose kind?
@@ -45,10 +45,10 @@
 010. GLORIA: And I missed something in section nine, I know I did, and I've been sick about it since Thursday.
     글로리아: 그리고 9조에서 뭔가를 놓쳤어, 놓친 거 알아. 목요일부터 속이 안 좋아.
 
-011. WEN: Gloria, you didn't miss it, they wrote it so it could be missed, and that's different.
+011. WEN: Gloria, you didn't miss it. They wrote it so it could be missed, and that's different.
     웬: 글로리아, 놓친 게 아니라 놓칠 수 있게 쓴 거예요. 그건 다른 거예요.
 
-012. DANA: Good morning, I'm Dana Whitcombe, and thank you for having us. This is Gerald Voss, Northgate's general counsel.
+012. DANA: Good morning. I'm Dana Whitcombe, and thank you for having us. This is Gerald Voss, Northgate's general counsel.
     데이나: 좋은 아침입니다. 데이나 휘트컴이고, 맞아 주셔서 감사해요. 이쪽은 노스게이트 법무 총괄 제럴드 보스예요.
 
 013. GERALD: Good morning. Your production manager warned us about the coffee, but I'll take my chances.
@@ -57,7 +57,7 @@
 014. EARL: Your funeral.
     얼: 당신 장례식이지.
 
-015. SAM: Thanks, Earl, and please, sit down. Dana, Gerald, I'll say one thing first, which is that Northgate made this case possible, because without your money we'd never have reached a hearing, and I mean that.
+015. SAM: Thanks, Earl. Please, sit down. Dana, Gerald, let me say one thing first. Northgate made this case possible. Without your money we'd never have reached a hearing, and I mean that.
     샘: 고마워요, 얼. 앉으세요. 데이나, 제럴드, 먼저 한 가지만 말할게요. 노스게이트가 이 소송을 가능하게 했어요. 그쪽 돈이 없었으면 심리까지 못 갔을 거예요. 진심이에요.
 
 016. DANA: Thank you, that's kind. I'll be direct, because I respect your time: Calloway has offered thirty million dollars to settle everything.
@@ -72,10 +72,10 @@
 019. BEN: And what does Calloway get for that?
     벤: 그 대가로 캘러웨이는 뭘 받는데?
 
-020. GERALD: And Ferrox grants Calloway a non-exclusive license to the four-seventeen patent and the related technology, so EverSpin products can continue to be sold, with mutual confidentiality and no admission of wrongdoing.
-    제럴드: 그리고 페록스는 에버스핀 제품을 계속 팔 수 있도록 캘러웨이에 '417 특허와 관련 기술의 비독점 라이선스를 부여합니다. 상호 비밀 유지, 잘못 인정 없음 조건으로요.
+020. GERALD: Ferrox grants Calloway a non-exclusive license to the four-seventeen patent and the related technology, so EverSpin products can continue to be sold, with mutual confidentiality and no admission of wrongdoing.
+    제럴드: 페록스는 에버스핀 제품을 계속 팔 수 있도록 캘러웨이에 '417 특허와 관련 기술의 비독점 라이선스를 부여합니다. 상호 비밀 유지, 잘못 인정 없음 조건으로요.
 
-021. WEN: A license, to what they stole.
+021. WEN: A license to what they stole.
     웬: 훔친 거에 대한 라이선스라니요.
 
 022. GERALD: To what the judge preliminarily found was misappropriated. I'd choose my words carefully, Dr. Liu, because the Commission hasn't ruled.
@@ -120,10 +120,10 @@
 035. GERALD: Meaning we decide alone. And our investment committee has decided not to fund phase two if Ferrox rejects a reasonable settlement.
     제럴드: 저희 혼자 정한다는 뜻이죠. 그리고 저희 투자위원회는 페록스가 합리적인 합의를 거부하면 2단계 자금을 대지 않기로 결정했습니다.
 
-036. GLORIA: That's fine, then we'll pay for phase two ourselves.
+036. GLORIA: Fine. Then we'll pay for phase two ourselves.
     글로리아: 괜찮아. 그럼 2단계는 우리가 내면 되지.
 
-037. GERALD: You can, but then section nine point three applies, so please turn to page fourteen.
+037. GERALD: You can, but then section nine point three applies. Please turn to page fourteen.
     제럴드: 그러셔도 됩니다. 하지만 그러면 9.3조가 적용되니까, 14쪽을 펴 주세요.
 
 038. BEN: Here it comes, everybody.
@@ -165,13 +165,13 @@
 050. GERALD: Section nine point three, subsection b. An attorney with no prior relationship to either party.
     제럴드: 9.3조 b항. 어느 쪽과도 이전 관계가 없는 변호사.
 
-051. BEN: Keep reading the next six words.
-    벤: 다음 여섯 단어 계속 읽어.
+051. BEN: Keep reading. Read me the rest of that sentence.
+    벤: 계속 읽어. 그 문장 나머지까지.
 
 052. GERALD: "To be mutually agreed by the parties."
     제럴드: "당사자 간 상호 합의로 정한다."
 
-053. BEN: Mutually agreed means both of us, so have we agreed on anybody, Gerald?
+053. BEN: Mutually agreed means both of us. Have we agreed on anybody, Gerald?
     벤: 상호 합의면 우리 둘 다라는 거잖아. 우리가 누구한테 합의한 적 있어, 제럴드?
 
 054. GERALD: We were going to propose three names this week.
@@ -180,7 +180,7 @@
 055. BEN: And we're going to say no to all three, and to the next three. Without independent counsel nobody certifies anything, and without a certificate, nine point three is just ink.
     벤: 그리고 우린 세 명 다 거절할 거야, 그다음 세 명도. 독립 변호사가 없으면 아무도 인증 못 하고, 인증이 없으면 9.3조는 그냥 잉크야.
 
-056. GLORIA: Mutually agreed, I put those words in at eleven fifteen, and I remember now, because I said, "Nobody picks a referee alone in my kitchen."
+056. GLORIA: "Mutually agreed." I put those words in at eleven fifteen, and I remember now, because I said, "Nobody picks a referee alone in my kitchen."
     글로리아: 상호 합의, 그 말 내가 열한 시 십오 분에 넣었어. 이제 기억난다. "우리 부엌에선 아무도 혼자 심판을 못 고른다"고 했거든.
 
 057. WEN: You didn't miss it, Gloria, you fixed it.
@@ -192,7 +192,7 @@
 059. BEN: Then take it, because arbitration takes a year, and by then, the Commission will have ruled and nobody will need to guess what's reasonable.
     벤: 그럼 가져가. 중재는 1년 걸리고, 그때쯤이면 위원회가 판정을 내려서 뭐가 합리적인지 아무도 짐작할 필요가 없을 테니까.
 
-060. DANA: Ben, let's not do this, because nobody wants a year of arbitration, and I'd like to find a solution today.
+060. DANA: Ben, let's not do this. Nobody wants a year of arbitration, and I'd like to find a solution today.
     데이나: 벤, 이러지 맙시다. 아무도 1년짜리 중재를 원하지 않고, 저는 오늘 해결책을 찾고 싶어요.
 
 061. SAM: So would I. Can I ask you a question, Dana, not as a funder but as a person?
@@ -201,7 +201,7 @@
 062. DANA: You can ask, Mr. Kowalski.
     데이나: 물어보셔도 돼요, 코월스키 씨.
 
-063. SAM: Do you think we'd win if we hold the line, through the Commission, the President, all of it?
+063. SAM: Do you think we'd win if we held the line, through the Commission, the President, all of it?
     샘: 우리가 버티면 이길 거라고 생각해요? 위원회, 대통령, 전부 다요?
 
 064. DANA: Honestly? After last week's article, I think your chances are better than seventy percent.
@@ -228,7 +228,7 @@
 071. EARL: Told you she had a point.
     얼: 일리 있다고 했잖아.
 
-072. SAM: Can we take a thirty-minute break, because Gloria and I need to look at some numbers?
+072. SAM: Can we take a thirty-minute break? Gloria and I need to look at some numbers.
     샘: 30분 쉴 수 있을까요? 글로리아랑 숫자 좀 봐야 해서요.
 
 073. DANA: Of course, and Gerald and I will be in the car, because it's warmer than your conference room.
@@ -246,7 +246,7 @@
 077. SAM: Do we actually have two million dollars sitting somewhere?
     샘: 우리한테 정말 200만 달러가 어딘가에 있어요?
 
-078. GLORIA: We have it, but it's not money I want to spend. The Wyatt loan is fenced for equipment, so I can't touch it, but I can use operating cash, which hurts, but it doesn't kill us.
+078. GLORIA: We have it, but it's not money I want to spend. The Wyatt loan is fenced off for equipment, so I can't touch it. I can use operating cash, though, and that hurts, but it doesn't kill us.
     글로리아: 있어, 쓰고 싶은 돈은 아니지만. 와이엇 대출은 장비용으로 묶여 있어서 손 못 대지만 운영 자금은 쓸 수 있어. 아프지만 죽진 않아.
 
 079. SAM: And what about the Dayton case, and the damages?
@@ -264,7 +264,7 @@
 083. DOUG: I'm here, Gloria, and hi, Sam. I owe Gloria a favor from 1999, and she reminds me every year, so here I am.
     더그: 있어요, 글로리아. 안녕하세요, 샘. 1999년에 글로리아한테 신세 진 게 있는데 매년 상기시켜 줘서, 이렇게 왔죠.
 
-084. SAM: Doug, thank you, so what can Miami Valley do?
+084. SAM: Doug, thank you. So what can Miami Valley do?
     샘: 더그, 고마워요. 그래서 마이애미 밸리에서 뭘 해 줄 수 있어요?
 
 085. DOUG: A two-million-dollar revolving line. Backed by your receivables, not your house. You'll never have to say the word "house" in my office again, Sam.
@@ -285,7 +285,7 @@
 090. GLORIA: I know you're not. So here's my idea. They keep their twenty-five percent. But if they don't pay for phase two, our phase two costs come out first, before anybody splits anything.
     글로리아: 알아. 그래서 내 생각은 이래. 그쪽은 25퍼센트 유지. 근데 2단계 비용을 안 대면, 누가 뭘 나누기 전에 우리 2단계 비용부터 먼저 빼는 거야.
 
-091. SAM: Is that fair to them, because I want it to be fair?
+091. SAM: Is that fair to them? I want it to be fair.
     샘: 그게 그쪽한테 공정해요? 공정했으면 좋겠거든요.
 
 092. GLORIA: It's fair to everybody who's taking a risk, because whoever pays for the work gets paid back first. That's how my old bank did it, and that's how everybody does it.
@@ -321,7 +321,7 @@
 102. DANA: That's not fair, Ben.
     데이나: 그건 공정하지 않아요, 벤.
 
-103. BEN: It's not fair, but it's true. Calloway called you first, Dana, not us, so why do you think they did that?
+103. BEN: It's not fair, but it's true. Calloway called you first, Dana, not us. Why do you think they did that?
     벤: 공정하진 않지만 사실이야. 캘러웨이는 우리가 아니라 그쪽한테 먼저 전화했어, 데이나. 왜 그랬다고 생각해?
 
 104. DANA: Because they thought we'd pressure you into it.
@@ -339,7 +339,7 @@
 108. DANA: And you still want to fight, even with those odds.
     데이나: 그런 확률에도 여전히 싸우고 싶으시군요.
 
-109. SAM: Can I explain why, not the legal reasons, because Ben has those?
+109. SAM: Can I explain why? Not the legal reasons, because Ben has those.
     샘: 이유를 설명해도 될까요? 법적인 이유 말고요, 그건 벤이 갖고 있으니까.
 
 110. DANA: Please, I'd like to hear it.
@@ -387,7 +387,7 @@
 124. GERALD: Dana, we should discuss this with the committee before we say anything.
     제럴드: 데이나, 뭐라고 말하기 전에 위원회와 논의해야 합니다.
 
-125. DANA: We will, Gerald, in the car, so give us twenty minutes.
+125. DANA: We will, Gerald, in the car. Give us twenty minutes.
     데이나: 할 거예요, 제럴드, 차에서요. 20분만 주세요.
 
 126. EARL: They've been in the car for forty minutes. The engine's been running the whole time. That's a lot of gas for a phone call.
@@ -417,8 +417,8 @@
 134. DANA: Don't thank me. My committee agreed because Ben made arbitration sound like a year in a dentist's chair. And because of something you said, Mr. Kowalski.
     데이나: 고마워하지 마세요. 벤이 중재를 치과 의자에서 보내는 1년처럼 들리게 해서 위원회가 동의한 거예요. 그리고 코월스키 씨가 한 말 때문이기도 하고요.
 
-135. SAM: Which thing did I say?
-    샘: 제가 어떤 말을 했는데요?
+135. SAM: What did I say that made a difference?
+    샘: 제가 무슨 말을 했길래요?
 
 136. DANA: "I'll protect it like it's mine." In forty-one cases, nobody has ever said that to me. They usually say, "Your money is safe." That's different.
     데이나: "내 것처럼 지킬게요." 41건 동안 아무도 저한테 그 말을 한 적이 없어요. 보통은 "돈은 안전합니다"라고 하죠. 그건 달라요.

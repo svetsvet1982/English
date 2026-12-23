@@ -24,7 +24,7 @@
 003. TYLER: They hung their first tractor from the ceiling. We keep our first dynamometer next to the coffee machine.
     타일러: 자기네 첫 트랙터를 천장에 매달아 놨네요. 우린 첫 다이너모미터를 커피 머신 옆에 두는데.
 
-004. SAM: And we still use ours, and that's the difference. Theirs is a decoration, but Betsy goes to work every morning.
+004. SAM: And we still use ours. That's the difference. Theirs is a decoration, but Betsy goes to work every morning.
     샘: 그리고 우린 아직 쓰잖아. 그게 차이야. 저쪽 건 장식이고, 베치는 매일 아침 출근하거든.
 
 005. TYLER: Please don't say that in the meeting.
@@ -33,10 +33,10 @@
 006. SAM: I'll try, but no promises once I see their coffee bar.
     샘: 노력해 볼게. 근데 그쪽 커피바 보고 나면 장담 못 해.
 
-007. NEIL: Sam, Tyler, welcome to Cedar Rapids. I'm sorry you drove, because the offer of the plane was real.
+007. NEIL: Sam, Tyler, welcome to Cedar Rapids. I'm sorry you had to drive. The offer of a plane was real.
     닐: 샘, 타일러, 시더래피즈에 오신 걸 환영합니다. 운전해 오셨다니 죄송하네요. 비행기 제안은 진심이었는데.
 
-008. SAM: We like driving, since you see more from the ground.
+008. SAM: We like driving. You see more from the ground.
     샘: 운전하는 게 좋아요. 땅에서 더 많이 보이거든요.
 
 009. NEIL: Spoken like a farmer. Let me introduce Dr. Paula Strand. She runs electrification for our whole product line. If it has a battery or a motor, it goes through Paula.
@@ -48,7 +48,7 @@
 011. SAM: That paper was downloaded forty-one times. I think you might be two of them.
     샘: 그 논문 다운로드 마흔한 번이었어요. 그중 두 번이 박사님일지도 모르겠네요.
 
-012. PAULA: I might be, but is Dr. Liu coming today, by any chance?
+012. PAULA: I might be. Is Dr. Liu coming today, by any chance?
     폴라: 그럴지도요. 근데 혹시 오늘 리우 박사님도 오세요?
 
 013. SAM: She's in Dayton, running the lab. She'll join by phone if you want to go deep.
@@ -57,7 +57,7 @@
 014. PAULA: I always want to go deep. But let's start with the plan.
     폴라: 전 늘 깊이 들어가고 싶죠. 근데 계획부터 시작해요.
 
-015. NEIL: Please sit, and can I get you coffee, since we have a barista on every floor?
+015. NEIL: Please, sit. Can I get you some coffee? We have a barista on every floor.
     닐: 앉으세요. 커피 드릴까요? 층마다 바리스타가 있어요.
 
 016. TYLER: Of course you do, and probably one in the parking garage too.
@@ -75,10 +75,10 @@
 020. TYLER: That's the elevator, isn't it?
     타일러: 엘리베이터 얘기군요?
 
-021. NEIL: That's right, the elevator. Every company in this building has a man at the elevator. Paula, go ahead.
-    닐: 엘리베이터죠. 이 건물 모든 회사가 엘리베이터에 사람 하나씩은 있으니까요. 폴라, 하세요.
+021. NEIL: That's right, the elevator. Every company in this industry has a man at the elevator. Paula, go ahead.
+    닐: 엘리베이터죠. 이 업계 모든 회사가 엘리베이터에 사람 하나씩은 두고 있으니까요. 폴라, 하세요.
 
-022. PAULA: Here's what we're building, and it's three products. The first is electric row drives for our planters, where every row gets its own motor so the farmer can control seed by the inch. A twenty-four-row planter needs twenty-four motors.
+022. PAULA: Here's what we're building. There are three products. The first is electric row drives for our planters, where every row gets its own motor so the farmer can control seed by the inch. A twenty-four-row planter needs twenty-four motors.
     폴라: 저희가 만드는 건 제품 세 가지예요. 첫째, 파종기용 전동 줄 구동인데, 줄마다 모터가 따로 있어서 농부가 씨앗을 인치 단위로 조절해요. 24줄 파종기면 모터가 스물네 개 필요하죠.
 
 023. SAM: Dale has a twenty-four-row planter, our farmer friend in Story County.
@@ -102,8 +102,8 @@
 029. NEIL: Exactly, and that's why we want you. Here's the offer: a three-year supply agreement for row drives and cooling fans, at four million dollars in year one and growing from there.
     닐: 바로 그거예요. 그래서 그쪽이 필요한 거죠. 제안은 줄 구동과 냉각팬 3년 공급 계약인데, 첫해 400만 달러에서 시작해서 늘어나요.
 
-030. TYLER: Four million in year one, and that's just for the first year?
-    타일러: 첫해에 400만 달러요? 첫해만 그렇다고요?
+030. TYLER: Four million? And that's just the first year?
+    타일러: 400만 달러요? 그게 첫해만이라고요?
 
 031. NEIL: It's four, then four and a half, then a little more. Call it twelve million over three years for those two products. And if the hybrid tractor goes well, that could be five times bigger after twenty twenty-eight.
     닐: 400, 450, 그다음 조금 더. 두 제품으로 3년간 1,200만 달러라고 보시면 되고, 하이브리드 트랙터가 잘되면 2028년 이후엔 다섯 배가 될 수도 있어요.
@@ -114,7 +114,7 @@
 033. NEIL: It's meant to be. We pay for the tooling. We pay in forty-five days, which I'm told is very good by your standards. And Paula's team helps you scale up.
     닐: 그러라고 하는 제안이에요. 금형비는 저희가 내요. 대금은 45일 안에 드리고요. 그쪽 기준에선 아주 좋은 조건이라고 들었어요. 그리고 폴라 팀이 규모 키우는 걸 도와드리고요.
 
-034. SAM: Forty-five days will make Gloria cry, since she's never seen forty-five days.
+034. SAM: Forty-five days will make Gloria cry. She's never seen forty-five days.
     샘: 45일이면 글로리아가 울겠네요. 45일은 본 적이 없거든요.
 
 035. NEIL: Happy tears, I hope.
@@ -138,7 +138,7 @@
 041. NEIL: All right, there are three conditions. I'll be straightforward about them, because I think you'd prefer that.
     닐: 좋아요, 조건은 세 가지예요. 그쪽이 더 좋아할 것 같아서 솔직하게 말할게요.
 
-042. SAM: I'd prefer that, since I've had enough surprises this year.
+042. SAM: I would. I've had enough surprises this year.
     샘: 그게 좋아요. 올해 놀랄 일은 충분히 겪었거든요.
 
 043. NEIL: The first is exclusivity, which means for three years Ferrox doesn't sell motors for farm equipment to any other maker or seller in North America, including co-ops.
@@ -186,7 +186,7 @@
 057. PAULA: He's right about that, Neil.
     폴라: 그건 이분 말이 맞아요, 닐.
 
-058. NEIL: He is. So since you asked for the real one, I'll give you the other reason. Parts and service are where our dealers make a big share of their profit, and without it, a lot of small-town dealers close.
+058. NEIL: He is. Since you asked for the real one, I'll give you the other reason. Parts and service are where our dealers make a big share of their profit, and without that, a lot of small-town dealers close.
     닐: 맞아요. 진짜 이유를 물으셨으니 다른 이유도 말씀드리죠. 딜러들은 이익의 큰 몫을 부품과 서비스로 벌어요. 그게 없으면 작은 마을 딜러들이 많이 문을 닫아요.
 
 059. SAM: So the lock protects the dealer's revenue.
@@ -201,7 +201,7 @@
 062. NEIL: The farmer has a choice, and he chose Greaves.
     닐: 농부한테 선택권 있어요. 그리브스를 선택했잖아요.
 
-063. TYLER: Can we take these one at a time, starting with exclusivity, and is that negotiable?
+063. TYLER: Can we take these one at a time? Starting with exclusivity, is that negotiable?
     타일러: 하나씩 보면 안 될까요? 독점부터요. 그건 협상 가능해요?
 
 064. NEIL: Somewhat, so tell me what you'd want.
@@ -213,7 +213,7 @@
 066. NEIL: Row drives only is something I could probably sell upstairs. The co-op's sixty motors are a rounding error, so fine, keep them.
     닐: 줄 구동만이라면 위에 설득할 수 있을 것 같아요. 협동조합 예순 개는 반올림 오차 수준이니, 좋아요, 유지하세요.
 
-067. TYLER: That's a real move, so thank you.
+067. TYLER: That's a real move, and we appreciate it.
     타일러: 큰 양보네요. 감사합니다.
 
 068. SAM: And the white label? Is there any room to move on that one?
@@ -234,7 +234,7 @@
 073. SAM: And the firmware lock? That's the one I really care about.
     샘: 그럼 펌웨어 잠금은요? 제가 신경 쓰는 건 그거예요.
 
-074. NEIL: That's the one thing I can't move, because it's non-negotiable. If I take a contract upstairs without the lock, my CEO will ask me if I've lost my mind, and our dealer council will ask for my head.
+074. NEIL: That's the one thing I can't move. It's non-negotiable. If I take a contract upstairs without the lock, my CEO will ask me if I've lost my mind, and our dealer council will ask for my head.
     닐: 그건 제가 못 움직이는 유일한 거예요. 협상 불가예요. 잠금 없는 계약을 위에 올리면 CEO가 제정신이냐고 물을 거고, 딜러 협의회는 제 목을 요구할 거예요.
 
 075. SAM: What if the fault codes were readable, but the firmware stayed signed? The farmer could see what's wrong. He just couldn't change the software.
@@ -303,7 +303,7 @@
 096. TYLER: That's twelve million dollars, Sam, twelve.
     타일러: 1,200만 달러예요, 샘. 1,200만.
 
-097. SAM: I heard the number, Tyler, because I was in the room.
+097. SAM: I heard the number, Tyler. I was right there in the room.
     샘: 숫자 들었어, 타일러. 나도 그 방에 있었잖아.
 
 098. TYLER: You were in the room with your arms crossed. You had your "no" face on from the moment he said "paired by the dealer."
@@ -333,8 +333,8 @@
 106. TYLER: Then we write two versions, a locked one for Greaves and an open one for the co-op, and we sell both so everybody's happy.
     타일러: 그럼 그리브스용 잠긴 거, 협동조합용 열린 거, 두 버전 만들어서 둘 다 팔아요. 다 행복하잖아요.
 
-107. SAM: Dale isn't happy, because Dale's planter is a Greaves. If he buys the Greaves planter with our motor in it, he can't fix our motor. He'd be waiting for Randy because of us.
-    샘: 데일은 안 행복해. 데일 파종기가 그리브스라서, 우리 모터 들어간 그리브스 파종기를 사면 우리 모터를 못 고쳐. 우리 때문에 랜디를 기다리게 되는 거야.
+107. SAM: Dale wouldn't be happy, because Dale's planter is a Greaves. If he buys a new Greaves planter with our motor in it, he can't fix our motor. He'd be waiting for Randy because of us.
+    샘: 데일은 안 행복해. 데일 파종기가 그리브스라서, 우리 모터 들어간 그리브스 새 파종기를 사면 우리 모터를 못 고쳐. 우리 때문에 랜디를 기다리게 되는 거야.
 
 108. TYLER: Dale can't buy new equipment this year anyway, because the bank said so.
     타일러: 데일은 어차피 올해 새 장비 못 사요. 은행이 그랬잖아요.
@@ -375,7 +375,7 @@
 120. TYLER: Earl would also say "Metal don't lie" and then eat my donut.
     타일러: 얼은 "쇠는 거짓말 안 해"라고 하고 제 도넛도 먹겠죠.
 
-121. SAM: Let's call Gloria, and she'll give us the bottom line.
+121. SAM: Let's call Gloria. She'll give us the bottom line.
     샘: 글로리아한테 전화하자. 결론만 말해 줄 거야.
 
 122. GLORIA: Twelve million over three years, forty-five-day payment, tooling paid. Our margin on that is about twenty-eight percent, so it's about three point four million in profit if nothing goes wrong. Something always goes wrong.
@@ -423,8 +423,8 @@
 136. SAM: So can we do it? Lock it the way they want?
     샘: 그럼 할 수 있어요? 그쪽이 원하는 대로 잠그는 거?
 
-137. WEN: We can lock it in six weeks. Paula's team would never get in, and neither would Dale.
-    웬: 6주면 잠글 수 있어요. 폴라 팀도 못 들어가고, 데일도 못 들어가겠죠.
+137. WEN: We can lock it in six weeks. Paula's team would never get in, and neither would Dale. We'd lock everybody out.
+    웬: 6주면 잠글 수 있어요. 폴라 팀도 못 들어가고, 데일도 못 들어가겠죠. 모두를 차단하는 거예요.
 
 138. SAM: So the answer is yes.
     샘: 그럼 대답은 '네'네요.
@@ -450,20 +450,20 @@
 145. WEN: It's not supposed to be an answer. You asked what I'm thinking, and that's what I'm thinking.
     웬: 대답하려던 게 아니에요. 무슨 생각 하냐고 물었잖아요. 그게 제 생각이에요.
 
-146. SAM: I need everybody in a room, Gloria, Earl, Tyler, and you, on Monday morning before the huddle.
+146. SAM: I need everybody in a room on Monday morning before the huddle: Gloria, Earl, Tyler, and you.
     샘: 월요일 아침 허들 전에 글로리아, 얼, 타일러, 웬, 다들 한 방에 모여야겠어요.
 
 147. WEN: Monday is the sixteenth and Neil's deadline is the twentieth, which leaves four days.
     웬: 월요일은 16일이고 닐 기한은 20일이니, 나흘 남네요.
 
-148. SAM: I'll decide by Wednesday, and Wen, one more thing, please don't answer Annika yet.
+148. SAM: I'll decide by Wednesday. And Wen, one more thing: please don't answer Annika yet.
     샘: 수요일까지 결정할게요. 그리고 웬, 하나만 더요. 아니카한테 아직 답하지 마요.
 
 149. WEN: I wasn't going to. I'm waiting to see what you build first.
     웬: 안 하려고 했어요. 샘이 뭘 만드는지 보려고 기다리는 중이에요.
 
-150. SAM: Good night, Wen. Go home, and don't worry, Betsy will still be there tomorrow.
-    샘: 잘 자요, 웬. 집에 가요. 베치는 내일도 거기 있을 거예요.
+150. SAM: Good night, Wen. Go home. Don't worry, Betsy will still be there tomorrow.
+    샘: 잘 자요, 웬. 집에 가요. 걱정 마요, 베치는 내일도 거기 있을 거예요.
 
 ---
 

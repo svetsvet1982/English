@@ -36,7 +36,7 @@
 007. LILY: Gloria told me to sound boring and official, and this is me being boring and official.
     릴리: 글로리아 아줌마가 지루하고 공식적으로 말하래. 이게 내가 지루하고 공식적인 거야.
 
-008. GLORIA: Good girl. Here's how we do this, with every step on camera and every box photographed before it's opened. And two of these boxes never get opened at all.
+008. GLORIA: Good girl. Here's how we do this. Every step goes on camera, and every box gets photographed before it's opened. And two of these boxes never get opened at all.
     글로리아: 잘했어. 이렇게 할 거야. 모든 단계를 카메라 앞에서 하고, 모든 상자는 열기 전에 사진 찍고. 그리고 이 중 두 상자는 아예 안 열어.
 
 009. EARL: Then why'd we buy three, if two of them stay in the box?
@@ -90,7 +90,7 @@
 025. EARL: I'm complimenting the people in Saltillo who built it, not the people in Charlotte who took the idea. Those are different people, kid, and Lupita taught me that.
     얼: 이걸 만든 살티요 사람들을 칭찬하는 거지, 아이디어 가져간 샬럿 사람들 말고. 그건 다른 사람들이야, 꼬마야. 루피타가 가르쳐 줬어.
 
-026. WEN: Now we take it apart. It's called a teardown, where we open it piece by piece and photograph and measure everything. Earl, start with the end cap.
+026. WEN: Now we take it apart. It's called a teardown. We open it piece by piece, and we photograph and measure everything. Earl, start with the end cap.
     웬: 이제 분해해요. 티어다운이라고 하는데, 한 조각씩 열면서 전부 사진 찍고 측정하는 거예요. 얼, 엔드캡부터요.
 
 027. EARL: Four Torx screws. Hand me the T-ten, Tyler, the one with the blue handle.
@@ -99,10 +99,10 @@
 028. TYLER: Here you go. Oh, wow, look at the rotor, it looks just like ours.
     타일러: 여기요. 와, 로터 좀 봐요. 우리 거랑 똑같아 보여요.
 
-029. WEN: It doesn't look like ours, it's just close. The magnets are stacked in three layers like ours, but the angle is two degrees wider.
+029. WEN: It's not the same as ours, it's just close. The magnets are stacked in three layers like ours, but the angle is two degrees wider.
     웬: 우리 거랑 같진 않고 비슷할 뿐이에요. 자석을 우리처럼 3층으로 쌓았는데, 각도가 2도 더 넓어요.
 
-030. SAM: Why two degrees, and does that make it work better?
+030. SAM: Why two degrees? Does that make it work better?
     샘: 왜 2도예요? 그러면 더 잘 돌아가요?
 
 031. WEN: Because our patent covers our angle. If you change it a little, maybe you can say it's a different design, and that's what a lawyer would tell you to do.
@@ -114,7 +114,7 @@
 033. WEN: Somebody was careful with the metal, because the metal is easy to see. Anybody with a screwdriver can see it. The real question is the software, and software is invisible.
     웬: 누군가 쇠에 대해선 조심했죠. 쇠는 눈에 잘 보이니까요. 드라이버만 있으면 누구나 볼 수 있어요. 진짜 문제는 소프트웨어예요. 소프트웨어는 안 보이거든요.
 
-034. LILY: How do you see something invisible, Dr. Liu, with a special camera?
+034. LILY: How do you see something invisible, Dr. Liu? With a special camera?
     릴리: 안 보이는 걸 어떻게 봐요, 박사님? 특수 카메라로요?
 
 035. WEN: You read it, and I'll show you how. Earl, hand me the controller board gently, like it's a baby bird.
@@ -147,14 +147,14 @@
 044. SAM: So now you copy the recipe out of their chip.
     샘: 그러니까 이제 저쪽 칩에서 레시피를 복사해 내는 거네요.
 
-045. WEN: I'll try, but most companies lock their chips, and it's called read protection. You turn on one setting at the factory, and nobody can copy the firmware out, not even me.
+045. WEN: I'll try, but most companies lock their chips. It's called read protection. You turn on one setting at the factory, and nobody can copy the firmware out, not even me.
     웬: 해 볼게요. 근데 대부분 회사는 칩을 잠가요. 읽기 보호라고 하죠. 공장에서 설정 하나만 켜면 아무도 펌웨어를 복사해 갈 수 없어요. 저도 못 해요.
 
 046. GLORIA: So if they locked it, we're done, and we just go home?
     글로리아: 그럼 잠갔으면 끝이고, 그냥 집에 가?
 
-047. WEN: If they locked it, we need a much more expensive lab and six months. Let's see, I'm connecting the debug cable, which goes into a small door the engineers use during development that's supposed to be closed when the product ships.
-    웬: 잠갔으면 훨씬 비싼 실험실이랑 6개월이 필요해요. 봅시다, 디버그 케이블 연결할게요. 엔지니어들이 개발할 때 쓰는 작은 문인데, 제품 출하 때는 닫혀 있어야 해요.
+047. WEN: If they locked it, we need a much more expensive lab and six months. Let's see, I'm connecting the debug cable. It plugs into a small door the engineers use during development, and that door is supposed to be closed when the product ships.
+    웬: 잠갔으면 훨씬 비싼 실험실이랑 6개월이 필요해요. 봅시다, 디버그 케이블 연결할게요. 엔지니어들이 개발할 때 쓰는 작은 문에 꽂는 건데, 제품 출하 때는 그 문이 닫혀 있어야 해요.
 
 048. TYLER: And what if they forgot to close the door?
     타일러: 그 문 닫는 걸 잊었으면요?
@@ -189,11 +189,11 @@
 058. GLORIA: That's it? It looks like nothing, just numbers and letters.
     글로리아: 그게 다야? 그냥 숫자랑 글자라 아무것도 아닌 것 같은데.
 
-059. WEN: It's hexadecimal, machine language, where every two characters is one byte. To a person it looks like nothing, but to a machine it's a whole life.
+059. WEN: It's hexadecimal, machine language. Every two characters make one byte. To a person it looks like nothing, but to a machine it's a whole life.
     웬: 16진수, 기계어예요. 두 글자가 1바이트고요. 사람한텐 아무것도 아닌 것처럼 보여도 기계한텐 인생 전체예요.
 
-060. SAM: What happens now, when nobody can read that?
-    샘: 이제 어떻게 돼요? 저건 아무도 못 읽잖아요.
+060. SAM: What happens now? Nobody in this room can read that.
+    샘: 이제 어떻게 돼요? 저건 이 방에서 아무도 못 읽잖아요.
 
 061. WEN: Now I reverse-engineer it. I start from the finished product and work backward to understand how it was made, like tasting a soup and figuring out the recipe.
     웬: 이제 역설계해요. 완성품에서 시작해서 거꾸로 어떻게 만들었는지 알아내는 거예요. 수프를 맛보고 레시피를 알아내는 것처럼요.
@@ -231,7 +231,7 @@
 072. GLORIA: Lord have mercy on us all.
     글로리아: 주여, 우리 모두에게 자비를.
 
-073. TYLER: So is that proof, and can we call a lawyer tonight?
+073. TYLER: So is that proof? Can we call a lawyer tonight?
     타일러: 그럼 그게 증거예요? 오늘 밤에 변호사 불러도 돼요?
 
 074. WEN: It's a very strong fingerprint. Two companies can find the same physics, but they don't make the same typo in the same row of the same table. Still, Calloway's lawyers will say, "Maybe someone saw a paper, or maybe it's a coincidence."
@@ -274,7 +274,7 @@
     웬: 2018년에 짰고, '새 관찰자'라고 불러요. 지금까지는 업데이트할 때마다 카나리아가 살아 있는지 확인하려고 우리 코드에만 돌려 봤어요.
 
 087. GLORIA: The birdwatcher. You people and your names, first Betsy, then Brenda, and now a birdwatcher.
-    글로리아: 새 관찰자라니. 당신들 이름 짓는 거 하고는. 베치, 브렌다, 이제 새 관찰자까지.
+    글로리아: 새 관찰자라니. 너희들 이름 짓는 거 하고는. 베치, 브렌다, 이제 새 관찰자까지.
 
 088. WEN: It's six fifteen, and I've been checking the rest of the code all day. I wanted to do everything else first, so I could be sure I wasn't fooling myself.
     웬: 여섯 시 십오 분이에요. 하루 종일 나머지 코드를 확인했어요. 다른 걸 전부 먼저 해서 제가 저를 속이고 있는 게 아니라는 걸 확실히 하고 싶었어요.
@@ -330,13 +330,13 @@
 105. EARL: Metal don't lie, and it turns out code don't either.
     얼: 쇠는 거짓말 안 해. 알고 보니 코드도 안 하네.
 
-106. TYLER: That's the smoking gun, right, the thing they call the smoking gun on TV?
-    타일러: 그게 결정적 증거죠? TV에서 '연기 나는 총'이라고 부르는 거요.
+106. TYLER: That's the smoking gun, right? The thing they're always talking about on TV?
+    타일러: 그게 결정적 증거죠? TV에서 맨날 '연기 나는 총'이라고 하는 거요.
 
 107. WEN: It's more like a smoking canary.
     웬: 연기 나는 카나리아에 더 가깝죠.
 
-108. GLORIA: Okay, nobody celebrate and nobody text anybody, and Tyler, that means you, especially you.
+108. GLORIA: Okay, nobody celebrate, and nobody text anybody. Tyler, that means you. Especially you.
     글로리아: 자, 아무도 축하하지 말고 아무한테도 문자 보내지 마. 타일러, 너 말하는 거야. 특히 너.
 
 109. TYLER: I wasn't going to, I swear, I was just checking the time.
@@ -387,10 +387,10 @@
 124. GLORIA: No, baby, the video goes in the cabinet too, but I'll write your name on the label, "Recorded by Lily Kowalski."
     글로리아: 안 돼, 얘. 영상도 캐비닛에 들어가. 근데 라벨에 "촬영: 릴리 코왈스키"라고 네 이름 써 줄게.
 
-125. LILY: That's almost as good, almost.
-    릴리: 그것도 거의 그만큼 좋아요. 거의요.
+125. LILY: That's almost as good as keeping it. Almost.
+    릴리: 그것도 갖고 있는 거랑 거의 비슷하네요. 거의요.
 
-126. STAN: Sam, it's ten o'clock, is everything okay? You never call this late unless someone's in the hospital.
+126. STAN: Sam, it's ten o'clock. Is everything okay? You never call this late unless someone's in the hospital.
     스탠: 샘, 열 시다. 별일 없냐? 누가 병원에 실려 가지 않는 이상 이렇게 늦게 전화 안 하잖아.
 
 127. SAM: Nobody's in the hospital, Dad. I'm sitting in my truck in the parking lot, and I just needed to call you.
@@ -402,8 +402,8 @@
 129. SAM: Dad, you're famous now.
     샘: 아버지, 이제 유명해지셨어요.
 
-130. STAN: I'm what, did you say famous?
-    스탠: 내가 뭐라고? 유명하다고?
+130. STAN: I'm what? Did you just say I'm famous?
+    스탠: 내가 뭐라고? 방금 내가 유명하다고 했냐?
 
 131. SAM: You're famous. Your name is inside a motor made by the biggest industrial company in America, and Wen found STAN76 tonight.
     샘: 유명해지셨다고요. 아버지 이름이 미국 최대 산업 기업이 만든 모터 안에 있어요. 웬이 오늘 밤에 STAN76을 찾았어요.
@@ -417,8 +417,8 @@
 134. STAN: So they took it, your work and Wen's work, they just took it.
     스탠: 그러니까 그놈들이 네 일이랑 웬의 일을 그냥 가져갔구나.
 
-135. SAM: It looks that way, but we don't know how yet, and we'll know more next week.
-    샘: 그렇게 보여요. 근데 어떻게인지는 아직 모르고, 다음 주에 더 알게 될 거예요.
+135. SAM: It looks that way. We don't know how yet, but we'll know more next week.
+    샘: 그렇게 보여요. 어떻게인지는 아직 모르지만, 다음 주에 더 알게 될 거예요.
 
 136. STAN: You know, Wen asked me years ago. She came to the house with a pie that was perfectly round and asked if she could put my name in her program, and I said sure, as long as she spelled it right.
     스탠: 있잖아, 웬이 몇 년 전에 나한테 물어봤다. 완벽하게 동그란 파이를 들고 집에 와서 자기 프로그램에 내 이름을 넣어도 되냐고. 철자만 맞게 쓰면 된다고 했지.
@@ -463,7 +463,7 @@
     샘: 정말 그러셨을 거예요. 안녕히 주무세요, 아버지.
 
 150. STAN: Good night, son, and go home to your wife. And Sam? Let's see if it spins.
-    스탠: 잘 자라, 아들. 집에 가서 네 아내한테 가. 그리고 샘? 일단 돌려 보자.
+    스탠: 잘 자라, 아들. 어서 집에 가라, 네 아내 기다린다. 그리고 샘? 일단 돌려 보자.
 
 ---
 

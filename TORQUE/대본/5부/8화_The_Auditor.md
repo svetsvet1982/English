@@ -243,7 +243,7 @@
 076. GLORIA: Patty, come in. Mr. Pruitt, this is Patty, who does materials and logistics.
     글로리아: 패티, 들어와. 프루잇 씨, 이쪽은 자재랑 물류 맡은 패티예요.
 
-077. PATTY: Hi. Gloria said to bring my notebook, but I don't know why. It's just my notebook.
+077. PATTY: Hi. Gloria told me to bring my notebook, and I don't know why, since it's just my notebook.
     패티: 안녕하세요. 글로리아가 공책 가져오라고 했는데, 왜인지 모르겠어요. 그냥 제 공책인데.
 
 078. PRUITT: May I see it? I promise I'll give it back.
@@ -294,7 +294,7 @@
 093. PRUITT: And then there's this one, "Pizza. Twelve large. Second shift, drone prototype, December fourth," which was charged to the Army job.
     프루잇: 그리고 이것. "피자. 라지 12판. 2교대, 드론 시제품, 12월 4일." 육군 작업에 청구됐군요.
 
-094. GLORIA: That one was Tyler. He did the expense report.
+094. GLORIA: That one was Tyler's doing, since he did the expense report.
     글로리아: 그건 타일러예요. 경비 보고서를 걔가 썼어요.
 
 095. PRUITT: Then I'd like to speak to Tyler, please. Now, if possible.
@@ -348,8 +348,8 @@
 111. PRUITT: It made number four, Mr. Novak, and it's not an achievement.
     프루잇: 4위입니다, 노박 씨. 자랑할 일은 아닙니다.
 
-112. SAM: So what happens now? Do we lose the contract?
-    샘: 그럼 이제 어떻게 돼요? 계약을 잃어요?
+112. SAM: So what happens now? Are we going to lose the contract?
+    샘: 그럼 이제 어떻게 돼요? 계약을 잃게 되나요?
 
 113. PRUITT: I'll send my report to Ms. Farrow by Friday. My recommendation will be that the Army withhold payment on the first milestone until you fix items one and two, which is standard.
     프루잇: 금요일까지 패로 씨에게 보고서를 보내겠습니다. 첫째와 둘째를 고칠 때까지 1차 마일스톤 대금 지급을 보류하라고 권고할 겁니다. 표준 절차입니다.
@@ -387,7 +387,7 @@
 124. SAM: Thank you, Mr. Pruitt, that was really fair.
     샘: 감사합니다, 프루잇 씨. 정말 공정하셨어요.
 
-125. PRUITT: Don't thank me. Just fix number one. I'll be back on January sixth at eight o'clock, and I'll bring my own coffee.
+125. PRUITT: Instead of thanking me, fix number one. I'll be back on January sixth at eight o'clock, and I'll bring my own coffee.
     프루잇: 감사하지 마시고 첫째부터 고치십시오. 1월 6일 여덟 시에 다시 오겠습니다. 커피는 제가 가져오겠습니다.
 
 126. GLORIA: I have a bottle of red wine in my bottom drawer that's been there since 2023, for an emergency.
@@ -405,8 +405,8 @@
 130. GLORIA: You know what the worst part is? He was right about every single thing, the weekly paper timesheets and the rates once a year. I've been doing it the bank way, and the bank doesn't care which motor Darnell touched on Wednesday.
     글로리아: 최악이 뭔지 알아? 저 사람 말이 하나하나 다 맞았다는 거야. 주간 종이 시간표, 1년에 한 번 계산하는 비율. 난 은행 방식으로 해 왔거든. 은행은 대넬이 수요일에 어느 모터를 만졌는지 신경 안 써.
 
-131. SAM: You're not a bank anymore. You're a defense contractor.
-    샘: 이제 은행이 아니잖아요. 방산 계약업체죠.
+131. SAM: You're not a bank anymore, Gloria. You're a defense contractor.
+    샘: 이제 은행이 아니잖아요, 글로리아. 방산 계약업체죠.
 
 132. GLORIA: Don't say that. It makes me sound like I sell missiles.
     글로리아: 그런 말 하지 마. 미사일 파는 사람 같잖아.
