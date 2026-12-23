@@ -7,7 +7,7 @@
 > - 배경: 포리스트 힐스 집 부엌, 애리조나를 기다리는 저녁(2036년 11월 6일 목 오후 7시) → 같은 부엌, 승복 전화와 축하 전화들(같은 날 밤 8시 15분) → 애스토리아 31번가 로즈의 부엌(밤 9시 30분) → Athena Diner(밤 10시 15분) → 애스토리아 파크 헬 게이트 다리 아래, 당선인 연설(밤 11시). 늦가을.
 > - 등장인물: Dan, Elena, Zoe, Sam, Aisha, June, Marty, Dev Kapoor(영상), Owen Gallagher, Agent Dana Whitfield, Gov. Isabel Torres(전화), Lupe Torres(전화), Gov. Lucas Brandt(전화), President William Harlan(전화), Rose, Kevin, Howard Whitmore(전화), Halmeoni(영상), Gus, Mrs. Kalogeropoulos, Sal Benedetto, Nicky, AUDIENCE
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the AP projects", "president-elect", "a concession call", "a peaceful transfer of power", "the transition", "the President's Daily Brief", "a mandate", "a narrow margin", "heal the divide", "Let me say it plain: tomorrow, we get to work."
+> - 이번 화의 핵심 표현: "the AP projects", "president-elect", "a new form of address", "a concession call", "the peaceful transfer of power", "the transition", "security clearances", "the President's Daily Brief", "a mandate", "Let me say it plain: tomorrow, we get to work."
 > - 복선/연결: 17화 애리조나 40만 장 · 9부 3화 거스 "다른 단어는 누가 먼저 말할 때까지" · 9부 15화 하워드의 편지(→11부 4화) · 9부 14화 할머니의 '혼자 와'(→13부 3화) · 11부 1화 일일 정보 브리핑 · 14부 브랜트 재대결 · 아이샤의 추수감사절
 
 ---
@@ -20,8 +20,8 @@
 002. DAN: And?
     댄: 그래서?
 
-003. DEV: We won them fifty-eight to forty-two. We were behind by nineteen thousand this morning, and now we're ahead by twelve thousand.
-    데브: 58 대 42로 이겼어요. 오늘 아침엔 1만 9천 표 뒤졌었는데, 지금은 1만 2천 표 앞서요.
+003. DEV: We won them fifty-eight to forty-two. We were behind by a thousand this morning, and now we're ahead by twelve thousand.
+    데브: 58 대 42로 이겼어요. 오늘 아침엔 1천 표 뒤졌었는데, 지금은 1만 2천 표 앞서요.
 
 004. ZOE: Dad, we're ahead in Arizona again, by twelve thousand!
     조이: 아빠, 애리조나에서 다시 1만 2천 표 앞서!
@@ -35,13 +35,13 @@
 007. DEV: How many are left? About a hundred and forty thousand, mostly in Maricopa and Pima, which are good counties for us.
     데브: 몇 장 남았냐고요? 약 14만 장인데, 대부분 우리한테 좋은 카운티인 마리코파와 피마예요.
 
-008. MARTY: Kid, I've seen this many times before, because in 1988—
+008. MARTY: Kid, I've seen this many times before. In 1988—
     마티: 얘야, 이런 거 여러 번 봤어. 1988년에—
 
 009. EVERYONE: Marty.
     모두: 마티.
 
-010. MARTY: Fine, I'll eat, because I brought a sandwich for everybody, even the agents. Agent Whitfield, I brought you corned beef, and it's under twenty dollars, barely.
+010. MARTY: Fine, I'll eat. I brought sandwiches for everybody, even the agents. Agent Whitfield, I brought you corned beef, and it's under twenty dollars, barely.
     마티: 알았어, 먹을게. 요원들 것까지 다들 먹으라고 샌드위치 가져왔어. 휘트필드 요원, 콘비프 가져왔는데 간신히 20달러 미만이야.
 
 011. WHITFIELD: Thank you, Mr. Goldstein, and I'll note it as under twenty, barely.
@@ -53,8 +53,8 @@
 013. DEV: The decision desk is waiting for one more Pima batch, which they said would come "before eight."
     데브: 판정 데스크가 피마 묶음 하나를 더 기다리고 있는데, "여덟 시 전"에 온대요.
 
-014. TORRES: Dan, it's Isabel. I'm in the parking lot outside the Pima County elections office, because as a candidate I'm not allowed in, so I'm watching through the window like a teenager.
-    토레스: 댄, 이사벨이에요. 피마 카운티 선거관리소 밖 주차장이에요. 후보라서 못 들어가서 십대처럼 창문으로 보고 있어요.
+014. TORRES: Dan, it's Isabel. I'm in the parking lot outside the Pima County elections office. Candidates aren't allowed in, so I'm watching through the window like a teenager.
+    토레스: 댄, 이사벨이에요. 피마 카운티 선거관리소 밖 주차장이에요. 후보는 못 들어가서 십대처럼 창문으로 보고 있어요.
 
 015. DAN: What do you see through the window from out there?
     댄: 거기 밖에서 창문으로 뭐가 보여요?
@@ -71,8 +71,8 @@
 019. LUPE: The donuts are a C, but the volunteers are an A, all of them, on both sides.
     루페: 도넛은 C지만, 자원봉사자들은 양쪽 다 전부 A예요.
 
-020. DEV: At seven-forty, Pima posted thirty-one thousand, with sixty-one percent for us, so we're up by twenty-three thousand, which is nine-tenths of a point.
-    데브: 7시 40분, 피마가 3만 1천 장을 올렸는데 우리가 61%라서 2만 3천 표, 0.9포인트 앞서요.
+020. DEV: At seven-forty, Pima posted thirty-one thousand, with sixty-one percent for us. We're up by nineteen thousand, which is more than half a point.
+    데브: 7시 40분, 피마가 3만 1천 장을 올렸는데 우리가 61%예요. 1만 9천 표, 0.5포인트 넘게 앞서요.
 
 021. JUNE: Wait, wait, Lily's on the wire, and the AP just changed, it just—
     준: 잠깐, 잠깐, 릴리가 통신 보고 있는데 AP가 방금 바뀌었어요, 방금—
@@ -98,7 +98,7 @@
 028. ELENA: For once, you don't have to say anything, so just stand there and I'll hold you up.
     엘레나: 이번만은 아무 말 안 해도 돼. 그냥 서 있어. 내가 붙잡아 줄게.
 
-029. TORRES: Dan, the parking lot is screaming, because the volunteers from both sides came out and they're hugging! My mother is crying, and she says it's the burritos!
+029. TORRES: Dan, the parking lot is screaming! The volunteers from both sides came out, and they're hugging! My mother is crying, and she says it's the burritos!
     토레스: 댄, 주차장이 난리예요! 양쪽 자원봉사자들이 다 나와서 서로 껴안고 있어요! 엄마가 우는데, 부리토 때문이래요!
 
 030. LUPE: Senator, your final grade is an A, and Isabel, you get an A too, so finally it's both of you. I'm going home to sleep for a week.
@@ -113,8 +113,8 @@
 033. DAN: A new form of address? What does that mean, exactly?
     댄: 새로운 호칭이요? 정확히 무슨 뜻이에요?
 
-034. WHITFIELD: Yes, sir, and congratulations, Mr. President-elect.
-    휘트필드: 네, 그리고 축하드립니다, 대통령 당선인님.
+034. WHITFIELD: It means this, sir: congratulations, Mr. President-elect.
+    휘트필드: 이런 뜻입니다. 축하드립니다, 대통령 당선인님.
 
 035. JUNE: She said it first, Agent Whitfield said it first! Okay, so here's the headline, but I can't do a headline, because I'm crying.
     준: 그분이 먼저 말했어요, 휘트필드 요원이 먼저요! 자, 헤드라인은요, 못 하겠어요. 울고 있어서요.
@@ -125,7 +125,7 @@
 037. DAN: Agent Whitfield, can I call you Dana now, just once?
     댄: 휘트필드 요원, 이제 딱 한 번만 데이나라고 불러도 돼요?
 
-038. WHITFIELD: No, sir, because now more than ever, it's Agent Whitfield. But I'll smile once.
+038. WHITFIELD: No, sir. Now more than ever, it's Agent Whitfield. But I'll smile once.
     휘트필드: 안 됩니다. 이제는 더더욱 휘트필드 요원입니다. 하지만 한 번 웃겠습니다.
 
 039. ZOE: She smiled, and that's three in my notes, so I need a bigger notebook.
@@ -134,10 +134,10 @@
 040. AISHA: Dan, it's Governor Brandt on the phone, and he's calling you himself.
     아이샤: 댄, 브랜트 주지사 전화예요. 직접 거셨어요.
 
-041. BRANDT: Senator, folks—sorry, Mr. President-elect. I'll keep it simple: Arizona counted, and you won, so congratulations.
+041. BRANDT: Senator, folks—sorry, Mr. President-elect. I'll keep it simple: Arizona counted, and you won. Congratulations.
     브랜트: 의원님, 여러분—미안해요, 대통령 당선인님. 간단하게 할게요. 애리조나가 셌고 당신이 이겼어요. 축하해요.
 
-042. DAN: Thank you, Governor, because it was very, very close tonight.
+042. DAN: Thank you, Governor. It was very, very close tonight.
     댄: 고맙습니다, 주지사님. 오늘 밤 정말, 정말 접전이었어요.
 
 043. BRANDT: It was two electoral votes, the closest anybody's been since 2000. I wanted to call before I went out to talk to my people, because a concession should come to the man first, and then the cameras.
@@ -146,7 +146,7 @@
 044. DAN: That's very generous of you, Governor, and I mean that.
     댄: 정말 너그러우시네요, 주지사님. 진심이에요.
 
-045. BRANDT: It's not generous, it's how it's supposed to work: if you lose, you call, and if you win, you answer. That's the peaceful transfer of power, and my grandfather would have said it's the only simple thing in Washington.
+045. BRANDT: It's not generous. It's how it's supposed to work: if you lose, you call, and if you win, you answer. That's the peaceful transfer of power, and my grandfather would have said it's the only simple thing in Washington.
     브랜트: 너그러운 게 아니라 원래 그렇게 하는 거예요. 지면 전화하고, 이기면 받는 거죠. 그게 평화적 권력 이양이고, 우리 할아버지라면 워싱턴에서 유일하게 간단한 거라고 하셨을 거예요.
 
 046. DAN: I'd like to talk to you again after January, and not as an opponent.
@@ -158,8 +158,8 @@
 048. BRANDT: And Senator, I mean Mr. President-elect, half the country voted for me, and they're not coat racks. You know that now, so don't forget it on the hard days.
     브랜트: 그리고 의원님, 아니 대통령 당선인님, 나라의 절반이 날 찍었는데, 그 사람들은 옷걸이가 아니에요. 이제 아시니까 힘든 날에도 잊지 마세요.
 
-049. DAN: I won't, I promise, at the same time and the same stop, every time.
-    댄: 안 잊을게요, 약속해요. 매번 같은 시간, 같은 정류장으로요.
+049. DAN: I won't. I promise: the same time and the same stop, every time.
+    댄: 안 잊을게요. 약속해요. 매번 같은 시간, 같은 정류장으로요.
 
 050. BRANDT: Carol says congratulations to Dr. Reardon, and to tell her the Chicago speech is the reason it was close. And Senator, if you're wrong in four years, I'll say so, simply.
     브랜트: 캐럴이 레이든 박사님께 축하한다고, 시카고 연설 때문에 접전이 됐다고 전해 달래요. 그리고 의원님, 4년 뒤에 당신이 틀렸으면 간단하게 말할 거예요.
@@ -173,10 +173,10 @@
 053. ELENA: Danny, Carol said my speech made it close, which is the nicest thing a losing candidate's wife has ever said about me, and also the only thing.
     엘레나: 대니, 캐럴이 내 연설 때문에 접전이 됐대. 진 후보 부인이 나한테 한 말 중 제일 좋은 말이자 유일한 말이야.
 
-054. OWEN: He conceded in ninety seconds, so he's better at short than all of us, even when he's losing.
+054. OWEN: He conceded in ninety seconds. He's better at short than all of us, even when he's losing.
     오언: 90초 만에 승복했어요. 지면서도 우리 누구보다 짧게 잘해요.
 
-055. AISHA: Dan, the next call is from the White House, because the President is on the line.
+055. AISHA: Dan, the next call is from the White House. The President is on the line.
     아이샤: 댄, 다음 전화는 백악관이에요. 대통령께서 연결돼 계세요.
 
 056. HARLAN: Mr. President-elect, it's Bill Harlan, and congratulations. Arizona made you wait, and it made me wait in 2032 too, but it builds character.
@@ -188,7 +188,7 @@
 058. HARLAN: You'll never get used to it. Here's the business part: the transition begins tomorrow morning, and your team gets offices, money, and security clearances, which Aisha knows.
     하를런: 영영 적응 못 할 걸세. 업무 얘기 하지. 정권 인수는 내일 아침 시작이고, 자네 팀은 사무실, 예산, 보안 인가를 받게 되네. 아이샤가 알아.
 
-059. AISHA: I know, because I've had three transition binders since August.
+059. AISHA: I know. I've had three transition binders since August.
     아이샤: 알아요. 8월부터 인수 바인더 세 권을 갖고 있었어요.
 
 060. HARLAN: And on Monday morning you'll get your first President's Daily Brief, the same one I get, with every secret this country has, on a tablet, at eight a.m.
@@ -218,13 +218,13 @@
 068. HALMEONI: Jal-haesseoyo, geuraedo honja wa, yaksok.
     할머니: 잘했어요, 그래도 혼자 와, 약속.
 
-069. JUNE: She says, "Good job, but still, come alone, promise." She remembers the pinky promise, because she remembers everything.
+069. JUNE: She says, "Good job, but still, come alone, promise." She remembers the pinky promise. She remembers everything.
     준: "잘했어요, 그래도 혼자 와, 약속"이래요. 새끼손가락 약속을 기억하세요. 다 기억하시거든요.
 
 070. DAN: Tell her I'll come alone, even as president, and that's a promise.
     댄: 대통령이어도 혼자 갈 거라고 전해 줘요. 약속이에요.
 
-071. AISHA: Dan, there's one more thing, and then you go to your mother, because she's called four times.
+071. AISHA: Dan, there's one more thing, and then you go to your mother. She's called four times.
     아이샤: 댄, 하나만 더요. 그다음 어머님한테 가세요. 네 번 전화하셨어요.
 
 072. DAN: Aisha, before anything else, I need a chief of staff in the White House, and I'm asking you.
@@ -236,19 +236,19 @@
 074. DAN: Is that a yes, Aisha, or is it a maybe?
     댄: 그거 '예'예요, 아이샤, 아니면 '아마도'예요?
 
-075. AISHA: That's a fact, because facts first, and feelings after, and the feeling is yes. Now go, because your mother is waiting with food.
-    아이샤: 그건 사실이에요. 사실 먼저, 감정은 나중에. 감정은 '예'예요. 이제 가세요. 어머님이 음식 차려 놓고 기다리세요.
+075. AISHA: Facts first: it's a maybe. Feelings after: the feeling is yes. Now go; your mother is waiting with food.
+    아이샤: 사실 먼저 말하면 '아마도'예요. 감정은 나중에, 감정은 '예'예요. 이제 가세요. 어머님이 음식 차려 놓고 기다리세요.
 
-076. ROSE: Danny, come in and sit, but not there, because that's your father's chair.
+076. ROSE: Danny, come in and sit, but not there. That's your father's chair.
     로즈: 대니, 들어와서 앉아. 거기 말고. 거긴 네 아버지 의자야.
 
 077. DAN: Ma, I sat in it last year, during Elena's interview.
     댄: 엄마, 작년에 엘레나 인터뷰 때 앉았잖아.
 
-078. ROSE: Last year you were a senator, but tonight sit in your own chair. Eat first, then we cry, then we fight, in that order.
-    로즈: 작년엔 상원의원이었지만, 오늘 밤엔 네 의자에 앉아. 먼저 먹고, 그다음에 울고, 그다음에 싸우자. 그 순서로.
+078. ROSE: Last year you were a senator. Tonight, sit in your own chair. Eat first, then we cry, then we fight, in that order.
+    로즈: 작년엔 상원의원이었지. 오늘 밤엔 네 의자에 앉아. 먼저 먹고, 그다음에 울고, 그다음에 싸우자. 그 순서로.
 
-079. KEVIN: She made pastitsio, lamb, moussaka, and a cake, and she started on Monday, saying if you lost, she'd freeze it.
+079. KEVIN: She made pastitsio, lamb, moussaka, and a cake. She started on Monday and said that if you lost, she'd freeze it.
     케빈: 엄마가 파스티치오, 양고기, 무사카, 케이크까지 만들었어. 월요일부터 시작했는데, 지면 얼려 두겠다고 했어.
 
 080. ROSE: I didn't have to freeze it, and your father would have eaten all of it. Danny, look at me. Are you scared?
@@ -278,25 +278,25 @@
 088. KEVIN: Ma, you're not taking the bus to the inauguration.
     케빈: 엄마, 취임식에 버스 타고 가면 안 돼.
 
-089. ROSE: I took the bus to Iowa, so I'll take the bus to Washington, because it's shorter.
-    로즈: 아이오와도 버스 타고 갔으니 워싱턴도 버스 타고 갈 거야. 더 가깝잖아.
+089. ROSE: I took the bus to Iowa, and Washington is closer. I'll take the bus.
+    로즈: 아이오와도 버스 타고 갔어. 워싱턴은 더 가까워. 버스 탈 거야.
 
 090. WHITFIELD: Ma'am, I'll speak to my office about the bus.
     휘트필드: 사모님, 버스 문제는 저희 사무실과 얘기해 보겠습니다.
 
-091. ROSE: Speak to whoever you want, because I'm taking the bus, and you can sit next to me.
+091. ROSE: Speak to whoever you want. I'm taking the bus, and you can sit next to me.
     로즈: 누구랑 얘기하든 상관없어. 난 버스 탈 거고, 당신은 내 옆에 앉아도 돼.
 
 092. DAN: Ma, one more thing: are you going to move to Washington? There's a lot of room in that house.
     댄: 엄마, 하나 더. 워싱턴으로 이사할 거야? 그 집 방 많아.
 
-093. ROSE: Danny, I'm eighty-one, and I live on 31st Street, with Mrs. Pappas next door, Gus down the block, and your father's bench at the last stop. Washington can visit me.
-    로즈: 대니, 난 여든하나고 31번가에 살아. 옆집엔 파파스 부인, 길 아래엔 거스, 종점엔 네 아버지 벤치가 있어. 워싱턴이 날 보러 오면 돼.
+093. ROSE: Danny, I'm eighty-two, and I live on 31st Street, with Mrs. Pappas next door, Gus down the block, and your father's bench at the last stop. Washington can visit me.
+    로즈: 대니, 난 여든둘이고 31번가에 살아. 옆집엔 파파스 부인, 길 아래엔 거스, 종점엔 네 아버지 벤치가 있어. 워싱턴이 날 보러 오면 돼.
 
 094. KEVIN: Not everything's a case, Danny, and not every mother moves.
     케빈: 세상일이 다 사건은 아니야, 형. 그리고 엄마들이 다 이사 가는 것도 아니고.
 
-095. ROSE: Mothers don't leave, children leave, and Halmeoni agreed, because we're the same.
+095. ROSE: Mothers don't leave; children leave. Halmeoni agreed, because we're the same.
     로즈: 엄마들은 안 떠나. 자식들이 떠나지. 할머니도 동의했어. 우린 똑같거든.
 
 096. KEVIN: Danny, your phone is ringing, and it's a Manhattan number I don't know.
@@ -329,10 +329,10 @@
 105. DAN: That was Howard, and he has a letter for after Monday.
     댄: 하워드였어. 월요일 이후에 줄 편지가 있대.
 
-106. ELENA: Then that's for after Monday, because tonight you have one more stop, and Gus has been waiting since Tuesday.
+106. ELENA: Then that's for after Monday. Tonight you have one more stop, and Gus has been waiting since Tuesday.
     엘레나: 그럼 그건 월요일 이후 일이야. 오늘 밤은 한 정거장 더 남았어. 거스가 화요일부터 기다렸어.
 
-107. GUS: Sit in booth four. Mrs. Kalogeropoulos, Sal, move over, and everybody be quiet, because I'm going to say something.
+107. GUS: Sit in booth four. Mrs. Kalogeropoulos, Sal, move over. Everybody be quiet. I'm going to say something.
     거스: 4번 부스에 앉아. 칼로게로풀로스 부인, 샐, 좀 비켜. 다들 조용히 해. 할 말이 있어.
 
 108. MRS. KALOGEROPOULOS: Gus never asks anybody to be quiet, because he's the loudest one here.
@@ -350,7 +350,7 @@
 112. DAN: Gus, you really don't have to do this in front of everyone.
     댄: 거스, 다들 앞에서 정말 이러지 않아도 돼요.
 
-113. GUS: I said I'd wait until somebody else said it first, and your agent did, at seven-forty-two, because Kevin told me. So now I can say it.
+113. GUS: I said I'd wait until somebody else said it first. Kevin tells me your agent did, at seven-forty-two, so now I can say it.
     거스: 다른 누가 먼저 말할 때까지 기다린다고 했는데, 케빈 말로는 네 요원이 7시 42분에 먼저 말했대. 그러니까 이제 나도 말할 수 있어.
 
 114. GUS: The usual, Mr. President-elect?
@@ -380,7 +380,7 @@
 122. DAN: The coffee is terrible, Gus.
     댄: 커피 형편없어요, 거스.
 
-123. GUS: Good, then you're still you. Now go, because there are twenty thousand people waiting at the bridge, or twenty-five, Kevin says. Take a muffin, because it's on the house.
+123. GUS: Good, then you're still you. Now go. There are twenty thousand people waiting at the bridge, or twenty-five, Kevin says. Take a muffin; it's on the house.
     거스: 좋아, 그럼 넌 아직 너야. 이제 가. 다리에서 2만 명이, 케빈 말로는 2만 5천 명이 기다리고 있어. 머핀 하나 가져가. 공짜야.
 
 124. WHITFIELD: Mr. President-elect, we're going to Astoria Park, at the Hell Gate Bridge, the same place as February 2035, where there are twenty-six thousand people. We're moving.
@@ -437,7 +437,7 @@
 141. ROSE: Tell them, Danny!
     로즈: 말해 줘, 대니!
 
-142. DAN: I'm scared too, and I'd be worried about anyone who wasn't. But I ate first, because Gus made eggs, and they were cold.
+142. DAN: I'm scared too, and I'd be worried about anyone who wasn't. But I ate first. Gus made eggs, and they were cold.
     댄: 저도 무서워요. 안 무서운 사람이라면 걱정됐을 거예요. 하지만 먼저 먹었어요. 거스가 달걀을 해 줬는데 식었더라고요.
 
 143. AUDIENCE: Ha, Gus's eggs are always cold!
