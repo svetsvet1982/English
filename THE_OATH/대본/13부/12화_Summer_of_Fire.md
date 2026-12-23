@@ -7,7 +7,7 @@
 > - 배경: 에어포스 원 회의실, 캘리포니아로 가는 길(2038년 8월 16일 월 오전 10시) → 북캘리포니아 파인 플랫 박람회장의 산불 현장 지휘소(오후 2시) → 앨더 스프링스 병원 옆 변전소(오후 5시 30분) → 이재민 대피소가 된 고등학교 체육관(밤 9시)
 > - 등장인물: Dan, Aisha, June, Rosa Delgado(FEMA 청장), Agent Dana Whitfield, Incident Commander Teresa Galvan(신규, 현장 지휘관), Gov. Martin Ochoa(신규, 캘리포니아 주지사·반대편), Sam, Darnell Pike(신규, 전력 회사 작업반장), Mrs. Edith Lowe(신규, 이재민)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "containment", "an evacuation order vs. a warning", "a red flag warning", "a hotshot crew", "a fire line", "a burnout", "a public safety power shutoff", "a microgrid", "a major disaster declaration", "excepted from the rule", "Can we just get pizza?"
+> - 이번 화의 핵심 표현: "containment", "an evacuation order vs. a warning", "a red flag warning", "a hotshot crew", "a fire line", "a burnout", "a microgrid", "a major disaster declaration", "personal funds", "You take the thing that builds.", "Can we just get pizza?"
 > - 복선/연결: 1화·9화 샘 새크라멘토 CISA 인턴·적색 경보 · 12부 13화 2011년 비밀번호·12부 17화 전력망 보안법 · 11화 비준 → 발효 · 11부 10화 반대편 주지사와 함께 서는 대통령 · 13화 아이샤의 피로
 
 ---
@@ -23,7 +23,7 @@
 003. DELGADO: Containment means the part of the fire's edge where crews have built a line it can't cross. Twelve percent of the edge is controlled, and the other eighty-eight is still moving.
     델가도: 진화율은 대원들이 불이 못 넘게 선을 만든 가장자리 비율이에요. 가장자리의 12퍼센트는 통제되고, 나머지 88퍼센트는 아직 움직이고 있어요.
 
-004. DAN: So it's not how much is out, but how much is fenced.
+004. DAN: So it's not how much is out; it's how much is fenced.
     댄: 그러니까 얼마나 꺼졌느냐가 아니라 얼마나 울타리를 쳤느냐군요.
 
 005. DELGADO: Exactly, sir. You can have a fire that's ninety percent contained and still burning in the middle.
@@ -53,7 +53,7 @@
 013. DAN: What's the difference between an order and a warning, in plain English?
     댄: 명령이랑 경고가 쉽게 말하면 뭐가 달라요?
 
-014. DELGADO: An order means you leave now, while a warning means you pack your car and get ready.
+014. DELGADO: An order means you leave now; a warning means you pack your car and get ready.
     델가도: 명령은 지금 떠나라는 거고, 경고는 차에 짐 싣고 준비하라는 거예요.
 
 015. JUNE: Sir, there's one more thing before the fire, and it's good news. The Seoul Accord entered into force on August second, and yesterday the first Valdorian patrol boat waved at a Korean tanker on camera.
@@ -66,18 +66,18 @@
     준: 선원 한 명이 흔들었고, 한국 쪽도 12초 동안 흔들어 줬어요. 한 대통령이 그 영상을 한 단어와 함께 보냈어요. "정."
 
 018. AISHA: Sir, it's the command post at Pine Flat at two, the hospital in Alder Springs at five-thirty, and the shelter at nine, and then home.
-    아이샤: 대통령님, 두 시 파인 플랫 지휘소, 다섯 시 반 올더 스프링스 병원, 아홉 시 대피소, 그리고 귀환이에요.
+    아이샤: 대통령님, 두 시 파인 플랫 지휘소, 다섯 시 반 앨더 스프링스 병원, 아홉 시 대피소, 그리고 귀환이에요.
 
 019. DAN: Aisha, you said that twenty minutes ago, word for word.
     댄: 아이샤, 그거 20분 전에 토씨 하나 안 틀리고 똑같이 말했어요.
 
-020. AISHA: Did I? I'm sorry, sir, because I did. I'm fine, and it's just the altitude.
+020. AISHA: Did I? I'm sorry, sir. I did. I'm fine; it's just the altitude.
     아이샤: 제가요? 죄송해요, 대통령님. 그랬네요. 괜찮아요, 그냥 고도 때문이에요.
 
-021. DAN: Aisha, altitude is the new jet lag, so I'm keeping an eye on you.
+021. DAN: Aisha, altitude is the new jet lag. I'm keeping an eye on you.
     댄: 아이샤, 고도는 새로운 시차 핑계네요. 지켜보고 있을게요.
 
-022. AISHA: Feelings after, sir, and fire first, please, because I'm really fine.
+022. AISHA: Feelings after, sir, and fire first, please. I'm really fine.
     아이샤: 감정은 나중에요, 대통령님. 산불 먼저요. 저 진짜 괜찮아요.
 
 023. WHITFIELD: Sir, there's one more item about your son's internship. You asked me not to track him.
@@ -96,13 +96,13 @@
     휘트필드: 아무 뜻 없습니다, 대통령님. 산불 지역에선 장화가 좋다는 것뿐이에요.
 
 028. GALVAN: Mr. President, I'm Teresa Galvan, the incident commander, and please don't touch the maps, because they change hourly.
-    갈반: 대통령님, 현장 지휘관 테레사 갈반입니다. 지도는 만지지 말아 주세요. 매시간 바뀌거든요.
+    갈반: 대통령님, 현장 지휘관 테리사 갈반입니다. 지도는 만지지 말아 주세요. 매시간 바뀌거든요.
 
 029. DAN: Chief, I'm here to listen and not to touch, I promise.
-    댄: 지휘관님, 듣으러 왔지 만지러 온 게 아니에요. 약속해요.
+    댄: 지휘관님, 들으러 왔지 만지러 온 게 아니에요. 약속해요.
 
-030. OCHOA: That's a first for Washington. I'm Governor Martin Ochoa, and Mr. President, thank you for signing the declaration, because I said some things about you last month.
-    오초아: 워싱턴에선 처음 있는 일이네요. 주지사 마틴 오초아입니다. 대통령님, 선포에 서명해 주셔서 감사합니다. 지난달엔 대통령님에 대해 이런저런 말을 했는데요.
+030. OCHOA: That's a first for Washington. I'm Governor Martin Ochoa. Mr. President, thank you for signing the declaration, especially after the things I said about you last month.
+    오초아: 워싱턴에선 처음 있는 일이네요. 주지사 마틴 오초아입니다. 대통령님, 선포에 서명해 주셔서 감사합니다. 지난달 제가 대통령님에 대해 한 말들을 생각하면 더더욱요.
 
 031. DAN: You said I fly over the West, so today I landed. We can disagree tomorrow, Governor, but today we're on the same side of a fire.
     댄: 제가 서부를 날아서 지나간다고 하셨죠. 그래서 오늘 착륙했어요. 내일은 의견이 달라도 돼요, 주지사님. 오늘은 같은 편에서 불을 마주하고 있으니까요.
@@ -119,7 +119,7 @@
 035. GALVAN: That's what everybody's asking, sir. The utility shut off four counties, but that line wasn't on the list, and that's a question for the investigators.
     갈반: 다들 그걸 묻고 있어요, 대통령님. 전력 회사가 네 개 카운티를 차단했는데, 그 선은 목록에 없었어요. 그건 조사관들이 밝힐 문제예요.
 
-036. DAN: That's fair, Chief, so what's the question you're working on?
+036. DAN: That's fair, Chief. So what's the question you're working on?
     댄: 맞아요, 지휘관님. 그럼 지휘관님이 맡은 질문은 뭐예요?
 
 037. GALVAN: We have three thousand eight hundred firefighters, forty-two hotshot crews, and twenty-nine helicopters. And there's a town of six thousand that's still standing because of a line we cut last night.
@@ -143,7 +143,7 @@
 043. GALVAN: We fight fire with a plan, sir, and the fire is just the tool.
     갈반: 계획으로 불과 싸우는 거예요, 대통령님. 불은 도구일 뿐이고요.
 
-044. OCHOA: Mr. President, my crews need two things: money for overtime that Washington won't argue about later, and more air tankers, because we're sharing twelve with Oregon.
+044. OCHOA: Mr. President, my crews need two things: money for overtime that Washington won't argue about later, and more air tankers. We're sharing twelve with Oregon.
     오초아: 대통령님, 우리 대원들한텐 두 가지가 필요해요. 워싱턴이 나중에 따지지 않을 초과 근무 수당, 그리고 공중 급수기가 더 필요해요. 오리건이랑 열두 대를 나눠 쓰고 있거든요.
 
 045. DAN: Rosa?
@@ -158,11 +158,11 @@
 048. OCHOA: I'll put that on the record, Mr. President, every word of it.
     오초아: 그거 기록에 남기겠습니다, 대통령님. 한 마디도 빼지 않고요.
 
-049. DAN: Please do, because I like the record. It's where my friends write down that I'm terrible at fishing.
+049. DAN: Please do. I like the record; it's where my friends write down that I'm terrible at fishing.
     댄: 그러세요, 전 기록이 좋아요. 친구들이 제가 낚시 형편없다고 적어 두는 곳이거든요.
 
 050. GALVAN: Sir, the hospital at Alder Springs is next, and at the substation beside it, there are utility crews and two federal people.
-    갈반: 대통령님, 다음은 올더 스프링스 병원이에요. 옆 변전소에 전력 회사 직원들이랑 연방 직원 둘이 있어요.
+    갈반: 대통령님, 다음은 앨더 스프링스 병원이에요. 옆 변전소에 전력 회사 직원들이랑 연방 직원 둘이 있어요.
 
 051. DAN: Federal people out here? Do you mean FEMA, Chief?
     댄: 여기에 연방 직원이요? 연방재난관리청 말씀이세요, 지휘관님?
@@ -176,8 +176,8 @@
 054. WHITFIELD: I said nothing, sir, except something about boots this morning.
     휘트필드: 전 아무 말 안 했습니다, 대통령님. 아침에 장화 얘기 한 것 말고는요.
 
-055. PIKE: It's five-thirty at the Alder Springs substation, and I'm Darnell Pike, the crew lead. Sorry about the smoke, but you get used to it, which is a lie we tell visitors.
-    파이크: 5시 반, 올더 스프링스 변전소입니다. 작업반장 대넬 파이크예요. 연기는 죄송해요. 익숙해지실 거예요. 방문객한테 하는 거짓말이지만요.
+055. PIKE: It's five-thirty at the Alder Springs substation, and I'm Darnell Pike, the crew lead. Sorry about the smoke. You get used to it, which is a lie we tell visitors.
+    파이크: 5시 반, 앨더 스프링스 변전소입니다. 작업반장 대널 파이크예요. 연기는 죄송해요. 익숙해지실 거예요. 방문객한테 하는 거짓말이지만요.
 
 056. DAN: Mr. Pike, what exactly are you doing here tonight?
     댄: 파이크 씨, 오늘 밤 여기서 정확히 뭘 하고 계세요?
@@ -194,7 +194,7 @@
 060. DAN: I know someone who watched fourteen people breathe through bags in a hospital in January. She'd want to see this.
     댄: 1월에 병원에서 열네 명이 주머니로 숨 쉬는 걸 지켜본 사람을 알아요. 이걸 보고 싶어 할 거예요.
 
-061. PIKE: That's your wife, sir, as everybody knows. And there's somebody here who's been waiting all day for you to figure it out, and he bet me twenty dollars you'd be angry.
+061. PIKE: That's your wife, sir; everybody knows that. And there's somebody here who's been waiting all day for you to figure it out, and he bet me twenty dollars you'd be angry.
     파이크: 사모님이시죠, 대통령님. 다들 알아요. 그리고 여기 대통령님이 알아채길 하루 종일 기다린 사람이 있어요. 화내실 거라고 저랑 20달러 내기했죠.
 
 062. SAM: Hi, Dad.
@@ -203,7 +203,7 @@
 063. DAN: Sam.
     댄: 샘.
 
-064. SAM: Don't be angry, because I'm wearing a hard hat and a yellow fire shirt, which is the safest color in California.
+064. SAM: Don't be angry. I'm wearing a hard hat and a yellow fire shirt, which is the safest color in California.
     샘: 화내지 마. 안전모 쓰고 노란 방화복 입었어. 캘리포니아에서 제일 안전한 색이야.
 
 065. DAN: You're in a fire zone, and you didn't tell me.
@@ -218,14 +218,14 @@
 068. SAM: I knew she wasn't a lineman, because she held the wrench upside down.
     샘: 전선공 아닌 거 알았어요. 렌치를 거꾸로 들었거든요.
 
-069. DAN: Sam, I'm not angry, I'm your father, and those look the same from the outside.
+069. DAN: Sam, I'm not angry. I'm your father, and those look the same from the outside.
     댄: 샘, 화난 게 아니라 아빠라서 그래. 밖에서 보면 둘이 똑같아 보이지.
 
 070. PIKE: Then I win twenty dollars, kid.
     파이크: 그럼 내가 20달러 땄네, 얘야.
 
-071. SAM: No, because he said "not angry," so that's a draw.
-    샘: 아니요, "화 안 났다"고 했으니까 무승부예요.
+071. SAM: No, he said he wasn't angry, so that's a draw, Mr. Pike.
+    샘: 아니요, "화 안 났다"고 했으니까 무승부예요, 파이크 씨.
 
 072. DAN: So what are you doing here, exactly? I want the real answer.
     댄: 그래서 여기서 정확히 뭐 해? 진짜 대답으로.
@@ -236,7 +236,7 @@
 074. DAN: And you're the one who watches those switches, right?
     댄: 그리고 그 스위치를 지켜보는 게 너고?
 
-075. SAM: My boss watches the switches, while I watch the screen next to her and tell her when something looks weird. I also make coffee, and Mr. Pike is right about the coffee.
+075. SAM: My boss watches the switches, and I watch the screen next to her and tell her when something looks weird. I also make coffee, and Mr. Pike is right about the coffee.
     샘: 스위치는 상사가 지켜보고, 난 옆 화면을 보다가 뭐가 이상하면 말해. 그리고 커피도 타. 커피에 관해선 파이크 씨 말이 맞아.
 
 076. DAN: Has anything looked weird on that screen lately, Sam?
@@ -248,8 +248,8 @@
 078. DAN: Sam.
     댄: 샘.
 
-079. SAM: It didn't work, Dad, and that's the point. The password was dead, because they changed every old password in June, because of a law, Section four.
-    샘: 안 먹혔어, 아빠. 그게 핵심이야. 그 비밀번호는 죽어 있었어. 6월에 법 때문에 옛 비밀번호를 전부 바꿨거든. 4조.
+079. SAM: It didn't work, Dad, and that's the point. The password was dead. They changed every old password in June under a new law, Section four.
+    샘: 안 먹혔어, 아빠. 그게 핵심이야. 그 비밀번호는 죽어 있었어. 6월에 새 법에 따라 옛 비밀번호를 전부 바꿨거든. 4조.
 
 080. DAN: The Grid Security Act.
     댄: 전력망 보안법.
@@ -257,8 +257,8 @@
 081. SAM: You signed it in May, right after Seoul. Hank Pruitt told me my sticky note was in it, and even though you told him not to tell me, he told me anyway.
     샘: 아빠가 5월에, 서울 직후에 서명했잖아. 행크 프루잇이 내 포스트잇이 거기 들어갔다고 말해 줬어. 아빠가 말하지 말라고 했는데도 말해 주더라.
 
-082. DAN: Hank tells everybody everything, eventually, so I'm not surprised.
-    댄: 행크는 결국 모두한테 다 말해. 놀랍지도 않다.
+082. DAN: Hank tells everybody everything, eventually, so I'm not surprised at all.
+    댄: 행크는 결국 모두한테 다 말해. 전혀 놀랍지 않다.
 
 083. SAM: Dad, a year ago I wrote a paper about a sticky note, and last Tuesday, someone tried the sticky note and found the door locked. That's the first thing I ever did that worked.
     샘: 아빠, 1년 전에 포스트잇에 관한 보고서를 썼는데, 지난 화요일에 누가 그 포스트잇을 시도했다가 문이 잠겨 있는 걸 봤어. 내가 한 일 중에 처음으로 효과가 있었던 거야.
@@ -272,56 +272,56 @@
 086. DAN: You called me first in April, before your mother and before your grandmother, and that worked.
     댄: 4월에 엄마보다, 할머니보다 먼저 나한테 전화했잖아. 그게 효과 있었어.
 
-087. SAM: That doesn't count, Dad, because that's just good manners.
+087. SAM: That doesn't count, Dad. That's just good manners.
     샘: 그건 안 쳐, 아빠. 그냥 예의잖아.
 
-088. DAN: In this family, manners are the hardest thing, so ask your grandmother.
+088. DAN: In this family, manners are the hardest thing. Ask your grandmother.
     댄: 우리 집안에선 예의가 제일 어려운 거야. 할머니한테 물어봐.
 
-089. PIKE: Sir and kid, the wind's shifting, so Chief Galvan wants everybody inside the fence in ten minutes. The hospital's fine and we're fine, but get inside the fence.
+089. PIKE: Sir and kid, the wind's shifting, and Chief Galvan wants everybody inside the fence in ten minutes. The hospital's fine and we're fine, but get inside the fence.
     파이크: 대통령님, 얘야, 바람 방향이 바뀌어요. 갈반 지휘관이 10분 안에 다들 울타리 안으로 들어오래요. 병원도 우리도 괜찮지만, 울타리 안으로 들어가세요.
 
 090. WHITFIELD: Sir, we're moving.
     휘트필드: 대통령님, 이동합니다.
 
-091. DAN: Dana, wait a second, because my son is still here.
+091. DAN: Dana, wait a second. My son is still here.
     댄: 데이나, 잠깐만요. 아들이 아직 여기 있어요.
 
 092. WHITFIELD: Your son is inside the fence with a hard hat, Mr. Pike, and my agent with the upside-down wrench, sir, so he's safer than you are. We're moving.
     휘트필드: 아드님은 안전모 쓰고 파이크 씨, 그리고 렌치 거꾸로 든 제 요원이랑 울타리 안에 있습니다, 대통령님. 대통령님보다 안전해요. 이동합니다.
 
-093. SAM: Go, Dad, because I'm fine. I'll see you at the shelter at nine, since I'm off at eight-thirty.
+093. SAM: Go, Dad. I'm fine. I'm off at eight-thirty, so I'll see you at the shelter at nine.
     샘: 가, 아빠. 나 괜찮아. 여덟 시 반에 끝나니까 아홉 시에 대피소에서 봐.
 
 094. DAN: You're off at eight-thirty, in the middle of a fire?
     댄: 산불 한가운데서 여덟 시 반에 퇴근이야?
 
-095. SAM: Interns have hours, Dad, because it's a federal rule, even in a fire, and I'm excepted from nothing.
+095. SAM: Interns have hours, Dad. It's a federal rule, even in a fire, and I'm excepted from nothing.
     샘: 인턴은 근무 시간이 있어, 아빠. 연방 규칙이라 산불이어도 마찬가지야. 난 예외가 하나도 없어.
 
 096. AISHA: It's nine p.m. in the high school gym, sir, with three hundred and forty people, cots, blankets, and a Red Cross table. There's a woman who wants to talk to you, and she's been waiting since six.
     아이샤: 밤 아홉 시, 고등학교 체육관이에요. 대통령님, 340명이 있고 간이침대, 담요, 적십자 탁자가 있어요. 대통령님이랑 얘기하고 싶다는 분이 여섯 시부터 기다리고 계세요.
 
 097. LOWE: Mr. President, I'm Edith Lowe, and I'm eighty-one, and I voted against you. I want you to know that first.
-    로: 대통령님, 이디스 로우예요. 여든한 살이고, 대통령님한테 반대표 던졌어요. 그걸 먼저 알아 두셨으면 해요.
+    로: 대통령님, 이디스 로예요. 여든한 살이고, 대통령님한테 반대표 던졌어요. 그걸 먼저 알아 두셨으면 해요.
 
 098. DAN: Mrs. Lowe, thank you for telling me first, because my mother always says that's good manners.
-    댄: 로우 부인, 먼저 말씀해 주셔서 감사해요. 우리 어머니가 늘 그게 예의라고 하시거든요.
+    댄: 로 부인, 먼저 말씀해 주셔서 감사해요. 우리 어머니가 늘 그게 예의라고 하시거든요.
 
 099. LOWE: My house of fifty-three years is gone. My husband built the porch before he died in 2029, and it was the last thing he built.
     로: 53년 산 집이 없어졌어요. 남편이 2029년에 죽기 전에 현관을 지었는데, 그게 마지막으로 지은 거였어요.
 
 100. DAN: I'm sorry, Mrs. Lowe, I'm so sorry.
-    댄: 죄송해요, 로우 부인. 정말 죄송해요.
+    댄: 죄송해요, 로 부인. 정말 죄송해요.
 
-101. LOWE: I don't want sorry, because sorry is free. I want to know one thing: will anyone help me rebuild, or will I be a number on a form for three years?
+101. LOWE: I don't want sorry. Sorry is free. I want to know one thing: will anyone help me rebuild, or will I be a number on a form for three years?
     로: 미안하단 말은 필요 없어요, 공짜잖아요. 하나만 알고 싶어요. 누가 다시 짓는 걸 도와줄 건가요, 아니면 3년 동안 서류 위 숫자로 남을 건가요?
 
 102. DAN: That's the right question. Rosa?
     댄: 맞는 질문이에요. 로사?
 
 103. DELGADO: Mrs. Lowe, the declaration I watched him sign this morning covers housing help, with rent first and then money toward rebuilding. There's a form, and I'm sorry, but there's always a form.
-    델가도: 로우 부인, 오늘 아침 대통령님이 서명하신 선포에 주거 지원이 들어 있어요. 먼저 임대료, 그다음 재건 자금이요. 서류가 있어요. 죄송하지만, 늘 서류가 있죠.
+    델가도: 로 부인, 오늘 아침 대통령님이 서명하신 선포에 주거 지원이 들어 있어요. 먼저 임대료, 그다음 재건 자금이요. 서류가 있어요. 죄송하지만, 늘 서류가 있죠.
 
 104. LOWE: And how long will it take?
     로: 얼마나 걸려요?
@@ -329,11 +329,11 @@
 105. DELGADO: Honestly, the first check comes in a few weeks, but the rebuilding takes much longer, maybe a year or two. I won't tell you it's fast, because it isn't.
     델가도: 솔직히 첫 수표는 몇 주면 나와요. 하지만 재건은 훨씬 오래 걸려요, 1년이나 2년쯤요. 빠르다고는 말씀 안 드릴게요, 빠르지 않으니까요.
 
-106. LOWE: Thank you, because you're the first person who didn't say "soon." My husband used to say "soon" is a word for people who don't know.
+106. LOWE: Thank you. You're the first person who didn't say "soon." My husband used to say "soon" is a word for people who don't know.
     로: 고마워요. "곧"이라고 안 한 사람은 당신이 처음이에요. 남편이 "곧"은 모르는 사람들이 쓰는 말이라고 했거든요.
 
-107. DAN: Mrs. Lowe, I told a woman in Houston something like that last year, that "soon" is a promise without a date.
-    댄: 로우 부인, 작년에 휴스턴의 한 여성한테 비슷한 말을 했어요. "곧"은 날짜 없는 약속이라고요.
+107. DAN: Mrs. Lowe, I told a woman in Houston something like that last year: that "soon" is a promise without a date.
+    댄: 로 부인, 작년에 휴스턴의 한 여성한테 비슷한 말을 했어요. "곧"은 날짜 없는 약속이라고요.
 
 108. LOWE: Then she and my husband would have agreed. Do you want to know what I took when they told us to leave?
     로: 그럼 그분이랑 남편이 통했겠네요. 떠나라고 했을 때 제가 뭘 챙겼는지 알고 싶으세요?
@@ -353,28 +353,28 @@
 113. DAN: I know, but I hope you'll vote from a new porch.
     댄: 알아요. 하지만 새 현관에서 투표하시길 바라요.
 
-114. LOWE: That's a good line, so did someone write that for you?
+114. LOWE: That's a good line. Did someone write that for you?
     로: 좋은 대사네요. 누가 써 준 거예요?
 
-115. DAN: No, ma'am, because my speechwriter would have cut it for being too sweet.
+115. DAN: No, ma'am. My speechwriter would have cut it for being too sweet.
     댄: 아니요, 부인. 연설문 작가였으면 너무 달다고 잘랐을 거예요.
 
-116. SAM: Dad, it's nine-ten, and I'm here. I took a shower in the locker room with my hard hat on, because there's no hook.
+116. SAM: Dad, it's nine-ten, and I'm here. I took a shower in the locker room with my hard hat on, since there's no hook.
     샘: 아빠, 9시 10분이야. 나 왔어. 탈의실에서 샤워했는데, 걸 데가 없어서 안전모 쓰고 했어.
 
 117. DAN: Sam, this is Mrs. Lowe, whose house burned on Thursday, and she saved her husband's hammer.
-    댄: 샘, 이분은 로우 부인이셔. 목요일에 집이 타서 남편분 망치를 챙겨 나오셨대.
+    댄: 샘, 이분은 로 부인이셔. 목요일에 집이 타서 남편분 망치를 챙겨 나오셨대.
 
-118. SAM: Hi, Mrs. Lowe, and I'm sorry about your house. I work at the substation, where I kept the hospital on.
-    샘: 안녕하세요, 로우 부인. 집 일은 정말 안됐어요. 전 변전소에서 일하는데, 병원 불을 켜 뒀어요.
+118. SAM: Hi, Mrs. Lowe, and I'm sorry about your house. I work at the substation, and we kept the hospital on.
+    샘: 안녕하세요, 로 부인. 집 일은 정말 안됐어요. 전 변전소에서 일하는데, 저희가 병원 불을 켜 뒀어요.
 
-119. LOWE: You kept the hospital on? My pills come from that hospital, so come here, young man.
+119. LOWE: You kept the hospital on? My pills come from that hospital. Come here, young man.
     로: 병원 불을 켜 뒀다고? 내 약이 그 병원에서 나와. 이리 와 봐, 젊은이.
 
 120. SAM: Ma'am?
     샘: 네?
 
-121. LOWE: I'm hugging you, because I don't hug presidents, but I hug substations.
+121. LOWE: I'm hugging you. I don't hug presidents, but I hug substations.
     로: 안아 주는 거야. 대통령은 안 안지만 변전소는 안아.
 
 122. DAN: That's the most honest thing anyone's said to me all summer.
@@ -401,10 +401,10 @@
 129. DAN: Aisha, can we pay Tony, not with government money, but with my own card?
     댄: 아이샤, 토니한테 돈 낼 수 있어요? 정부 돈 말고 제 카드로요.
 
-130. AISHA: Sir, that's actually allowed, as personal funds, because I checked once in 2037 for a cake. How many pizzas do we need?
+130. AISHA: Sir, that's actually allowed, as personal funds. I checked once in 2037, for a cake. How many pizzas do we need?
     아이샤: 대통령님, 개인 돈이면 실제로 가능해요. 2037년에 케이크 때문에 한 번 확인해 봤거든요. 피자 몇 판 필요해요?
 
-131. SAM: We need fifty-seven, which is a little more than one slice each, with six people per pizza, by Mr. Pike's math. Plus twelve for the crew at the substation.
+131. SAM: We need fifty-seven by Mr. Pike's math: six people per pizza, so a little more than one slice each. Plus twelve for the crew at the substation.
     샘: 57판이요. 파이크 씨 계산으로 한 판에 여섯 명이니까 한 사람당 한 조각 조금 넘게요. 거기에 변전소 작업반용 12판 더요.
 
 132. DAN: That's sixty-nine pizzas.
@@ -419,16 +419,16 @@
 135. AISHA: Tony said yes, but he asked if it was a prank, and I said, "It's April first in my heart, but no." It'll take forty minutes.
     아이샤: 토니가 된대요. 장난이냐고 묻길래 "마음은 만우절이지만 아니에요"라고 했어요. 40분 걸린대요.
 
-136. DAN: But we'll be gone in an hour, Aisha, so that's cutting it close.
+136. DAN: But we'll be gone in an hour, Aisha. That's cutting it close.
     댄: 그런데 한 시간 뒤면 떠나잖아요, 아이샤. 아슬아슬하네요.
 
-137. SAM: Then you'll eat one slice before you go, just one, because that's the rule, Grandma's rule.
+137. SAM: Then you'll eat one slice before you go, just one. That's the rule, Grandma's rule.
     샘: 그럼 가기 전에 한 조각 먹어. 딱 하나. 그게 규칙이야, 할머니 규칙.
 
 138. DAN: Eat first, then we fly.
     댄: 먼저 먹고, 비행은 그다음.
 
-139. SAM: Dad, can I say something? It's weight, not contents, which is Mom's rule.
+139. SAM: Dad, can I say something? It's weight, not contents. That's Mom's rule.
     샘: 아빠, 한마디 해도 돼? 내용 말고 무게만. 엄마 규칙이야.
 
 140. DAN: Always.
@@ -446,16 +446,16 @@
 144. DAN: Sam, I'm proud of you. Somebody in Jeonju taught me to say it out loud, before the soup gets cold.
     댄: 샘, 네가 자랑스러워. 전주에서 누가 국 식기 전에 소리 내서 말하라고 가르쳐 줬어.
 
-145. SAM: Okay, but don't make it weird, because Mrs. Lowe is watching.
-    샘: 알았어, 근데 이상하게 만들지 마. 로우 부인이 보고 계셔.
+145. SAM: Okay, but don't make it weird. Mrs. Lowe is watching.
+    샘: 알았어, 근데 이상하게 만들지 마. 로 부인이 보고 계셔.
 
-146. LOWE: I am watching, so hug him, Mr. President. I hugged the substation, and now you hug the substation.
+146. LOWE: I am watching. Hug him, Mr. President. I hugged the substation, and now you hug the substation.
     로: 보고 있어요. 안아 줘요, 대통령님. 내가 변전소를 안았으니 이제 대통령님이 안아요.
 
 147. WHITFIELD: Sir, it's ten-twenty, and we're moving.
     휘트필드: 대통령님, 10시 20분입니다. 이동합니다.
 
-148. DAN: One slice first, Dana, because it's my son's rule.
+148. DAN: One slice first, Dana. It's my son's rule.
     댄: 한 조각 먼저요, 데이나. 우리 아들 규칙이에요.
 
 149. WHITFIELD: One slice, sir, and I'll allow one slice, although Agent Ocampo has already had three.
