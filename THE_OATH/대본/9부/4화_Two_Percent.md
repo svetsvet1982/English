@@ -429,7 +429,7 @@
     댄: 반대편이 예의가 더 바르지. 또 왔다. 아이오와 번호인데 캐리야.
 
 139. CARRIE: Senator, it's Congresswoman Ostrowski, and I'm still not used to saying that. You canceled on Iowa.
-    캐리: 의원님, 오스트로스키 하원의원이에요. 아직도 이 말이 어색하네요. 아이오와 취소하셨더라고요.
+    캐리: 의원님, 오스트로프스키 하원의원이에요. 아직도 이 말이 어색하네요. 아이오와 취소하셨더라고요.
 
 140. DAN: I moved it to Saturday, and Wes is furious with me.
     댄: 토요일로 옮겼어요. 웨스가 저한테 엄청 화났어요.
