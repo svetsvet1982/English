@@ -158,7 +158,7 @@ S15: 식물원 업무용 도로. 오후 6시 15분. 경찰 저지선, 황혼 속
 142: 숨졌어요.
 143: 약속한 걸 줬나요?
 144: 열쇠와 번호요.
-145: 그럼 최소한 추락이 헛되지는 않았네요.
+145: 그럼 최소한 그가 헛되이 죽지는 않았네요.
 EXPR:
 1|It's why I'm able to use it.|그래서 쓸 수 있는 거다.|"You have no authority." 에 대한 반전 대답.
 2|It is. It researches us.|맞습니다. 우리를 연구하죠.|핵심: It researches us. = 우리를 연구한다.. "research arm" 을 비틀어 대꾸.
