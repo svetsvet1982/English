@@ -7,7 +7,7 @@
 > - 배경: 관저 침실, 케빈의 전화(2042년 4월 29일 화 새벽 4시 40분) → 애스토리아 장례식장, 트리사기온 기도와 조문(5월 2일 금 저녁 7시) → 세인트 디미트리오스 성당, 장례 예배와 추도사(5월 3일 토 오전 10시) → Athena Diner, 마카리아(정오) → 31번가 로즈의 부엌(오후 5시 52분)
 > - 등장인물: Dan, Elena, Kevin, Nicky, Zoe, Sam, Father Nikos, Halina Wójcik, Gus, Marty, Frank, Aisha, Bernice Bellamy, June, Leila, Owen, Sen. Hank Pruitt, Speaker Carl Mabry, Carmen Ortiz, Despina Kostas, Judge Eli Ward, Mrs. Kalogeropoulos, Agent Dana Whitfield, Congregation
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "pass away", "peacefully", "a wake", "the Trisagion", "pay your respects", "a eulogy", "Memory Eternal", "kollyva", "the makaria (mercy meal)", "condolences", "grief"
+> - 이번 화의 핵심 표현: "pass away", "peacefully", "a homily", "the Trisagion", "pay your respects", "a eulogy", "Memory Eternal", "kollyva", "the makaria (mercy meal)", "I'm sorry for your loss.", "grief"
 > - 복선/연결: 12화 로즈의 세 가지·"Eat first. Then we fight." · 1화 존의 외투 · 13부 3화 할머니 · 6화 카르멘 · 12부 데스피나 · 14화 토레스의 2044
 
 ---
@@ -20,16 +20,16 @@
 002. DAN: Kevin.
     댄: 케빈.
 
-003. KEVIN: Halina and Nicky were here, and I held her hand. She woke up at four.
-    케빈: 할리나랑 니키가 여기 있었고, 내가 손을 잡고 있었어. 네 시에 깨셨어.
+003. KEVIN: Halina and Nicky were here, and I held her hand. She woke up at four and asked me what time it was.
+    케빈: 할리나랑 니키가 여기 있었고, 내가 손을 잡고 있었어. 네 시에 깨서 몇 시냐고 물으셨어.
 
-004. DAN: What did you tell her, Kevin? What time did you say?
-    댄: 뭐라고 했어, 케빈? 몇 시라고 했어?
+004. DAN: What did you tell her, Kevin?
+    댄: 뭐라고 했어, 케빈?
 
-005. KEVIN: I said four-thirty. She said, "Your father's time." Then she said, "Go to work, John." And she closed her eyes. That was it, Danny.
-    케빈: 네 시 반이라고 했어. 엄마가 "네 아버지 시간이네"라고 했어. 그다음 "일하러 가, 존"이라고 했어. 그리고 눈을 감았어. 그게 다야, 형.
+005. KEVIN: I said four-thirty, and she said, "Your father's time." Then she said, "Go to work, John," and she closed her eyes. That was it, Danny.
+    케빈: 네 시 반이라고 했어. 엄마가 "네 아버지 시간이네"라고 했어. 그다음 "일하러 가, 존" 하고 눈을 감았어. 그게 다야, 형.
 
-006. ELENA: Danny, I'm here, so give me the phone. Kevin, it's Elena, and I need to know if Halina is there with you. Good, then let her work, because you don't have to do anything.
+006. ELENA: Danny, I'm here, and I'll take the phone. Kevin, it's Elena, and I need to know if Halina is there with you. Good, then let her work. You don't have to do anything.
     엘레나: 대니, 나 여기 있어. 전화 줘. 케빈, 엘레나야. 할리나가 같이 있는지 알아야 해. 좋아, 그럼 할리나한테 맡겨. 넌 아무것도 안 해도 돼.
 
 007. KEVIN: Elena, what do I do with the porch light?
@@ -39,16 +39,16 @@
     엘레나: 켜 둬요, 케빈. 현관 불 켜 둬요. 늘.
 
 009. DAN: "Go to work, John." She sent him off to work.
-    댄: "출근해, 존." 엄마가 아빠를 출근시켰구나.
+    댄: "일하러 가, 존." 엄마가 아빠를 일터로 보냈구나.
 
-010. ELENA: She said it every morning for thirty-nine years, so it was a good last thing.
-    엘레나: 39년 동안 매일 아침 하신 말이야. 좋은 마지막 말이었어.
+010. ELENA: She said it every morning for thirty-nine years, and that made it a good last thing.
+    엘레나: 39년 동안 매일 아침 하신 말이야. 그래서 좋은 마지막 말이었어.
 
-011. DAN: I wasn't there, Elena, because I was here in Washington.
+011. DAN: I wasn't there, Elena. I was here in Washington.
     댄: 난 거기 없었어, 엘레나. 여기 워싱턴에 있었잖아.
 
-012. ELENA: You were there on Easter, when she told you everything. She planned it, so the kitchen was full when she wanted it full.
-    엘레나: 부활절에 거기 있었잖아. 그때 다 말씀하셨어. 계획하신 거야. 원하실 때 부엌이 꽉 차 있었지.
+012. ELENA: You were there on Easter, when she told you everything. She planned it so the kitchen was full when she wanted it full.
+    엘레나: 부활절에 거기 있었잖아. 그때 다 말씀하셨어. 원하실 때 부엌이 꽉 차 있도록 계획하신 거야.
 
 013. WHITFIELD: Sir, I'm sorry for your loss. The plane will be ready at six.
     휘트필드: 대통령님, 삼가 조의를 표합니다. 비행기는 여섯 시에 준비됩니다.
@@ -65,7 +65,7 @@
 017. JUNE: For the people here who aren't Greek, the Trisagion is a short prayer service the night before: "Holy God, Holy Mighty, Holy Immortal." It means three times holy.
     준: 그리스계가 아닌 분들을 위해 말하면, 트리사기온은 전날 밤의 짧은 기도 예식이에요. "거룩하신 하느님, 거룩하신 전능자, 거룩하신 불멸자." 세 번 거룩하다는 뜻이에요.
 
-018. NIKOS: Rose told me to keep it short, because, as she said, "Nikos, people have dinner."
+018. NIKOS: Rose told me to keep it short. As she put it, "Nikos, people have dinner."
     니코스: 로즈가 짧게 하라고 했어요. "니코스, 사람들 저녁 먹어야 해요"라고요.
 
 019. GUS: Mr. President, I'm sorry. I closed for the fifth time in sixty years, and the sign says "Closed. Rose." Everybody knows what it means.
@@ -74,7 +74,7 @@
 020. DAN: Gus, thank you for closing the diner for her.
     댄: 거스, 엄마를 위해 다이너 닫아 줘서 고마워.
 
-021. GUS: Don't thank me. Tomorrow, after the church, everybody eats the mercy meal at the Athena, and it's fish. Rose ordered it in March and paid in advance, because she didn't trust you to pay.
+021. GUS: Don't thank me. Tomorrow, after the church, everybody eats the mercy meal at the Athena, and it's fish. Rose ordered it in March and paid in advance. She didn't trust you to pay.
     거스: 고마워하지 마. 내일 성당 끝나고 다들 아테나에서 자비의 식사를 해. 생선이야. 로즈가 3월에 주문하고 선불로 냈어. 네가 낼 거라고 안 믿었거든.
 
 022. DAN: She paid for her own funeral lunch, and of course she did.
@@ -92,8 +92,8 @@
 026. MARTY: There's a list at the door in her handwriting. Gus is in row two, and I'm in row three, like booth three, and she said I'd understand.
     마티: 문 앞에 엄마 글씨로 쓴 명단이 있어. 거스는 둘째 줄, 난 셋째 줄. 3번 부스처럼. 내가 이해할 거라고 했대.
 
-027. AISHA: Sir, I'm so sorry. Mama came and climbed sixty-four stairs this morning with both hands, because Rose climbed them in 2040 and she owed her.
-    아이샤: 대통령님, 정말 유감이에요. 엄마가 오늘 아침 두 손 짚고 계단 64개를 올라서 오셨어요. 로즈 여사님이 2040년에 그 계단을 올라오셨으니 갚아야 한대요.
+027. AISHA: Sir, I'm so sorry. Mama came down all sixty-four stairs this morning, holding the rail with both hands. Rose climbed them in 2040, and Mama said she owed her.
+    아이샤: 대통령님, 정말 유감이에요. 엄마가 오늘 아침 두 손으로 난간을 잡고 계단 64개를 다 내려오셨어요. 로즈 여사님이 2040년에 그 계단을 올라오셨으니 갚아야 한대요.
 
 028. BERNICE: Mr. President, your mother said the neighbor decides, so today I'm the neighbor.
     버니스: 대통령님, 어머님이 이웃이 결정한다고 하셨죠. 오늘은 제가 그 이웃이에요.
@@ -108,7 +108,7 @@
     마브리: 직접 운전해서 왔어요. 보좌진도 카메라도 없이요. 요원들이랑 문 앞의 명단 든 여자분 말고는 아무도 몰라요. 그분이 다섯째 줄에서 제 이름을 찾아 줬어요.
 
 032. DAN: My mother put you on her list in her own handwriting?
-    댄: 우리 엄마가 직접 손으로 당신을 명단에 넣었다고요?
+    댄: 우리 엄마가 직접 손으로 칼을 명단에 넣었다고요?
 
 033. MABRY: She did it in March, with a note: "The Indiana man who fixes his own sink will come without any fuss." I didn't know she knew.
     마브리: 3월에요. 메모까지 달아서요. "자기 싱크대 직접 고치는 인디애나 남자는 소란 없이 올 거야." 그분이 아는 줄 몰랐어요.
@@ -122,7 +122,7 @@
 036. HANK: Danny, Jolene made a pie in the car, on the highway.
     행크: 대니, 졸린이 고속도로에서 차 안에서 파이를 만들었어.
 
-037. CARMEN: Mr. President, I'm not asking for anything, because I came to see your face.
+037. CARMEN: Mr. President, I'm not asking for anything. I came to see your face.
     카르멘: 대통령님, 아무것도 부탁하지 않아요. 얼굴 보러 왔어요.
 
 038. DAN: Mrs. Ortiz, you're on the list too, in row two.
@@ -131,7 +131,7 @@
 039. CARMEN: Row two. She called me on Mateo's birthday for seventeen years and never missed one, and she only asked if I ate.
     카르멘: 둘째 줄이요. 17년 동안 마테오 생일마다 한 번도 빠짐없이 전화하셨어요. 밥 먹었냐고만 물으셨죠.
 
-040. DESPINA: Mr. President, I'm Despina Kostas, and Maria is at sea. Your mother and I talked every Sunday since 2037 about sons.
+040. DESPINA: Mr. President, I'm Despina Kostas, and Maria is at sea. Your mother and I talked every Sunday from 2037 on, about sons.
     데스피나: 대통령님, 데스피나 코스타스예요. 마리아는 바다에 있고요. 어머님이랑 2037년부터 일요일마다 아들 얘기를 했어요.
 
 041. DAN: About sons?
@@ -149,7 +149,7 @@
 045. JUNE: "Rose, we were going to be alone together, and now I will be alone for both of us. That's all right, because I've practiced. I'll keep the soup warm, and your son is coming in winter."
     준: "로즈, 우리는 같이 혼자이기로 했는데, 이제 내가 둘 몫으로 혼자일게요. 괜찮아요. 연습했거든요. 국은 따뜻하게 둘게요. 당신 아들이 겨울에 와요."
 
-046. JUNE: "He'll eat all of it, because you said so, and if he doesn't, I'll tell you. Wait for me, because I'm ninety-three and it won't be long, and don't start eating without me."
+046. JUNE: "He'll eat all of it, since you said so, and if he doesn't, I'll tell you. Wait for me. I'm ninety-three, so it won't be long. Don't start eating without me."
     준: "당신이 그랬으니 다 먹을 거예요. 안 먹으면 내가 일러 줄게요. 기다려요. 난 아흔셋이라 오래 안 걸려요. 나 없이 먼저 먹지 말고요."
 
 047. ELENA: Danny.
@@ -167,7 +167,7 @@
 051. CONGREGATION: Kyrie eleison, Kyrie eleison, Kyrie eleison.
     회중: 키리에 엘레이손, 키리에 엘레이손, 키리에 엘레이손.
 
-052. ZOE: That means "Lord, have mercy." Grandma made me learn the responses when I was eight, because she said, "Someday you'll need them, and I won't be here to whisper."
+052. ZOE: That means "Lord, have mercy." Grandma made me learn the responses when I was eight, and she said, "Someday you'll need them, and I won't be here to whisper."
     조이: "주님, 자비를 베푸소서"라는 뜻이야. 할머니가 여덟 살 때 응답을 외우게 하셨어. "언젠가 필요할 텐데, 그땐 내가 옆에서 속삭여 줄 수 없을 거야"라고 하시면서.
 
 053. SAM: She whispered them to me every Easter, and I always said them late.
@@ -180,7 +180,7 @@
     회중: 하! 딱 로즈다운 말이네. 편히 쉬어요.
 
 056. NIKOS: So, my homily: Rose believed God was in the kitchen, not only there, but mostly there. I've been a priest for forty years, and I've decided she was right. Amen.
-    니코스: 자, 제 강론입니다. 로즈는 하느님이 부엌에 계신다고 믿었습니다. 거기에만 계신 건 아니지만 주로 거기 계신다고요. 저는 40년 동안 사제였고, 그녀가 옳았다고 결론 내렸습니다. 아멘.
+    니코스: 자, 제 강론입니다. 로즈는 하느님이 부엌에 계신다고 믿었습니다. 거기에만 계신 건 아니지만 주로 거기 계신다고요. 저는 40년 동안 사제였고, 로즈가 옳았다고 결론 내렸습니다. 아멘.
 
 057. CONGREGATION: Amen.
     회중: 아멘.
@@ -191,7 +191,7 @@
 059. DAN: Owen, did you write anything for me today? Be honest.
     댄: 오언, 오늘 나 위해서 뭐 썼어요? 솔직히요.
 
-060. OWEN: No, sir, because you told me not to. It's your pad for the eulogy, and I didn't touch it or even look, which is the hardest thing I've done in six years.
+060. OWEN: No, sir, you told me not to. It's your pad for the eulogy, and I didn't touch it or even look, which is the hardest thing I've done in six years.
     오언: 아뇨, 하지 말라고 하셨잖아요. 추도사는 대통령님 패드예요. 손도 안 대고 보지도 않았어요. 6년 동안 한 일 중 제일 어려웠어요.
 
 061. NIKOS: Daniel, please come up now, not as the President, but as her son.
@@ -209,11 +209,11 @@
 065. DAN: Father Nikos took thirty-two seconds, so I'm going to fail slowly.
     댄: 니코스 신부님이 32초 하셨으니, 저는 천천히 실패하겠습니다.
 
-066. DAN: My mother had one rule, which was on the refrigerator for forty years, because my father wrote it in 1983: "Eat first. Then we fight."
-    댄: 어머니에겐 규칙이 하나 있었습니다. 40년 동안 냉장고에 붙어 있던 건데, 1983년에 아버지가 쓰셨습니다. "먼저 먹어. 싸움은 그다음."
+066. DAN: My mother had one rule. My father wrote it on a card in 1983, and it's been on the refrigerator ever since: "Eat first. Then we fight."
+    댄: 어머니에겐 규칙이 하나 있었습니다. 1983년에 아버지가 카드에 적으셨고, 그 뒤로 내내 냉장고에 붙어 있었습니다. "먼저 먹어. 싸움은 그다음."
 
-067. DAN: People think it's about food, but it's not, because it's about order. First you take care of the person in front of you, and then you argue, but most people do it backward.
-    댄: 사람들은 음식 얘기라고 생각하지만 아닙니다. 순서에 관한 겁니다. 먼저 눈앞의 사람을 챙기고, 그다음에 다투는 거죠. 대부분은 거꾸로 합니다.
+067. DAN: People think it's about food, but it's really about order. First you take care of the person in front of you, and then you argue, but most people do it backward.
+    댄: 사람들은 음식 얘기라고 생각하지만, 사실은 순서에 관한 겁니다. 먼저 눈앞의 사람을 챙기고, 그다음에 다투는 거죠. 대부분은 거꾸로 합니다.
 
 068. DAN: She fed everybody: bus drivers on strike in 1980, two hundred drivers in 1994 when the depot closed, and a congressman from Montana who slept on my couch.
     댄: 어머니는 모두를 먹였습니다. 1980년 파업한 버스 기사들, 1994년 차고가 문 닫았을 때 기사 2백 명, 그리고 제 소파에서 자던 몬태나 출신 하원의원까지요.
@@ -230,17 +230,17 @@
 072. MABRY: I fix my own sink, for the record, Mr. President.
     마브리: 기록을 위해 말하면, 전 제 싱크대를 직접 고칩니다, 대통령님.
 
-073. DAN: She never moved, although everyone asked her to, to Washington, to the White House, even to Forest Hills. She always said Astoria, because you don't leave the place where people know your soup.
-    댄: 어머니는 절대 이사하지 않았습니다. 다들 워싱턴으로, 백악관으로, 포레스트 힐스로라도 오시라고 했지만요. 늘 애스토리아라고 하셨죠. 사람들이 당신 수프를 아는 곳은 떠나는 게 아니라고요.
+073. DAN: She never moved, even though everyone asked her to move to Washington, to the White House, or even to Forest Hills. She always said Astoria, because you don't leave the place where people know your soup.
+    댄: 어머니는 절대 이사하지 않았습니다. 다들 워싱턴으로, 백악관으로, 포레스트 힐스로라도 오시라고 했지만요. 늘 애스토리아라고 하셨죠. 사람들이 내 수프를 아는 곳은 떠나는 게 아니라고요.
 
-074. DAN: She didn't care that I was President, but she cared that I ate and that I wore a coat. In January, I wore my father's, because she made me.
-    댄: 어머니는 제가 대통령인 건 신경 쓰지 않았지만, 제가 먹는지, 외투를 입는지는 신경 썼습니다. 1월에 저는 아버지 외투를 입었습니다. 어머니가 시켜서요.
+074. DAN: She didn't care that I was President, but she cared that I ate and that I wore a coat. In January, she made me wear my father's.
+    댄: 어머니는 제가 대통령인 건 신경 쓰지 않았지만, 제가 먹는지, 외투를 입는지는 신경 썼습니다. 1월에는 저한테 아버지 외투를 입히셨죠.
 
 075. DAN: On Easter, I asked her who I was promising all the times I put my hand on my father's Bible, and she told me I'd figure it out after I ate.
     댄: 부활절에 저는 아버지 성경에 손을 얹을 때마다 누구에게 약속한 건지 여쭤봤습니다. 어머니는 먹고 나면 알게 될 거라고 하셨습니다.
 
-076. DAN: I haven't figured it out yet, because I haven't eaten much, and Kevin's soup is wrong.
-    댄: 아직 알아내지 못했습니다. 많이 먹지 못했거든요. 케빈의 수프는 틀렸고요.
+076. DAN: I haven't figured it out yet. I haven't eaten much, and Kevin's soup is wrong.
+    댄: 아직 알아내지 못했습니다. 많이 먹지 못했고, 케빈의 수프는 틀렸거든요.
 
 077. KEVIN: I followed the paper, Danny, like I always do.
     케빈: 늘 그러듯이 종이를 따랐어, 형.
@@ -249,13 +249,13 @@
     회중: 하! 로즈는 평생 한 번도 종이대로 안 하셨지!
 
 079. DAN: Her last words were to my father: "Go to work, John." She said it every morning for thirty-nine years, and then she said it one more time and let him go.
-    댄: 어머니의 마지막 말은 아버지에게 한 것이었습니다. "출근해, 존." 39년 동안 매일 아침 하던 말을 한 번 더 하고, 아버지를 보내셨습니다.
+    댄: 어머니의 마지막 말은 아버지에게 한 것이었습니다. "일하러 가, 존." 39년 동안 매일 아침 하던 말을 한 번 더 하고, 아버지를 보내셨습니다.
 
 080. DAN: So here's what I'll do: I'll eat first, then I'll go to work, and then I'll fight, in that order, the way she taught me and everybody in this room.
     댄: 그래서 저는 이렇게 하겠습니다. 먼저 먹고, 일하러 가고, 그다음에 싸우겠습니다. 그 순서대로요. 어머니가 저와 이 방의 모두에게 가르쳐 주신 대로요.
 
-081. DAN: Ma, thank you, because the kitchen was always the right size. Let me say it plain. Eat first. Then we fight.
-    댄: 엄마, 고마워. 부엌은 늘 딱 맞는 크기였어. 쉽게 말할게. 먼저 먹어. 싸움은 그다음.
+081. DAN: Ma, thank you. The kitchen was always the right size. Let me say it plain. Eat first. Then we fight.
+    댄: 엄마, 고마워. 부엌은 늘 딱 맞는 크기였어. 쉽게 말할게요. 먼저 먹어. 싸움은 그다음.
 
 082. CONGREGATION: Eat first, then we fight!
     회중: 먼저 먹어, 싸움은 그다음!
@@ -266,7 +266,7 @@
 084. JUNE: Memory eternal. That's the last thing the church sings for the person who died. It means we will never stop remembering her.
     준: 영원한 기억. 성당이 돌아가신 분을 위해 마지막으로 부르는 노래예요. 그분을 절대 잊지 않겠다는 뜻이에요.
 
-085. OWEN: That was four minutes and ten seconds, so you failed the first rule, and it was perfect. I'm not allowed to say that, because I didn't write it.
+085. OWEN: That was four minutes and ten seconds. You failed the first rule, and it was perfect, but I'm not allowed to say that, since I didn't write it.
     오언: 4분 10초였어요. 첫 번째 규칙은 실패하셨고, 완벽했어요. 제가 쓴 게 아니라서 그 말 하면 안 되지만요.
 
 086. MRS. KALOGEROPOULOS: Danny, come here and take a spoon of the kollyva. Rose made the recipe, and I made the wheat, at ninety years old, still making wheat.
@@ -284,7 +284,7 @@
 090. GUS: It's noon at the Athena for the mercy meal, so everybody sit by Rose's list, in the same rows. The family gets booth four, Marty gets booth three, and Mrs. Kalogeropoulos gets booth two.
     거스: 정오, 아테나에서 자비의 식사야. 다들 로즈 명단대로 같은 줄로 앉아. 가족은 4번 부스, 마티는 3번, 칼로게로풀로스 부인은 2번이야.
 
-091. JUNE: This is the makaria, the mercy meal, because after a Greek funeral, everybody eats fish together. Rose explained it to me in 2029, and she said, "Grief is hungry."
+091. JUNE: This is the makaria, the mercy meal. After a Greek funeral, everybody eats fish together. Rose explained it to me in 2029, and she said, "Grief is hungry."
     준: 이게 마카리아, 자비의 식사예요. 그리스 장례 뒤엔 다 같이 생선을 먹거든요. 2029년에 로즈 여사님이 설명해 주셨어요. "슬픔은 배가 고프단다."
 
 092. GUS: Rose ordered cod, so I made cod. She'd say it's dry, but it's not dry.
@@ -293,8 +293,8 @@
 093. DAN: It's a little dry, Gus, just a little, and she'd notice.
     댄: 조금 퍽퍽해, 거스. 아주 조금. 엄마라면 알아챘을 거야.
 
-094. GUS: Okay, it's dry, because I was nervous, but don't tell anybody.
-    거스: 알았어, 퍽퍽해. 긴장했거든. 아무한테도 말하지 마.
+094. GUS: Okay, it's a little dry. I was nervous, but don't tell anybody.
+    거스: 알았어, 좀 퍽퍽해. 긴장했거든. 아무한테도 말하지 마.
 
 095. LEILA: Mr. President, I'm not going to say anything wise. I added your mother to Lupe's list in 2039, and within a week, she'd adopted me, because she said I was too angry to eat alone.
     레일라: 대통령님, 현명한 말은 안 할게요. 2039년에 어머님을 루페 명단에 넣었는데, 일주일 만에 절 입양하셨어요. 제가 혼자 밥 먹기엔 너무 화가 많다고 하셨죠.
@@ -329,7 +329,7 @@
 105. AISHA: Sir, I'll say it before Mama says it: you've said "I'm fine" six times since the church, and Elena's counting, and so am I.
     아이샤: 대통령님, 엄마가 말하기 전에 제가 말할게요. 성당 이후로 "괜찮아"를 여섯 번 하셨어요. 엘레나도 세고 있고 저도 세고 있어요.
 
-106. BERNICE: It's seven, because he said it at the door too, and all the mothers count.
+106. BERNICE: It's seven, since he said it at the door too. All the mothers count.
     버니스: 일곱 번이야. 문 앞에서도 했거든. 엄마들은 다 세.
 
 107. SAM: Dad, can we just go to Grandma's house? I don't mean for pizza, but just to be there.
@@ -344,8 +344,8 @@
 110. DAN: Who's going to turn it on every night now, Kevin?
     댄: 이제 매일 밤 누가 켜, 케빈?
 
-111. KEVIN: I will, because I'm moving in in July, after the bagpipes. Somebody has to keep the light on and keep the soup wrong.
-    케빈: 내가. 7월에 백파이프 끝나고 이사 들어올 거야. 누군가는 불을 켜 두고 수프를 계속 틀리게 끓여야지.
+111. KEVIN: I will, once I move in after the bagpipes in July. Somebody has to keep the light on and keep the soup wrong.
+    케빈: 내가. 7월에 백파이프 끝나고 이사 들어오면. 누군가는 불을 켜 두고 수프를 계속 틀리게 끓여야지.
 
 112. DAN: You're really moving into Ma's house on Thirty-first Street?
     댄: 정말 31번가 엄마 집으로 이사 들어온다고?
@@ -374,8 +374,8 @@
 120. DAN: It's Pop's patch hat from the depot, the one he wore every winter.
     댄: 아빠가 차고에서 매년 겨울 쓰던 그 패치 모자네.
 
-121. KEVIN: Open the envelope, Danny, because I don't know what it says. She didn't tell me, so that's the first secret she ever kept from me.
-    케빈: 봉투 열어 봐, 형. 뭐라고 썼는지 몰라. 엄마가 안 알려 줬어. 엄마가 나한테 숨긴 첫 비밀이야.
+121. KEVIN: Open the envelope, Danny. I don't know what it says, and that's the first secret she ever kept from me.
+    케빈: 봉투 열어 봐, 형. 뭐라고 썼는지 몰라. 엄마가 나한테 숨긴 첫 비밀이야.
 
 122. DAN: It's a napkin from the Athena, in her handwriting.
     댄: 아테나 냅킨이야. 엄마 글씨로 썼어.
@@ -389,26 +389,26 @@
 125. ZOE: What's the answer?
     조이: 답이 뭔데?
 
-126. DAN: She wrote one word, and then she crossed it out. Then she wrote, "No. You figure it out, because that's the fight. Eat first."
-    댄: 한 단어를 썼다가 줄을 그어 지웠어. 그리고 이렇게 썼어. "아니. 네가 알아내. 그게 싸움이야. 먼저 먹어."
+126. DAN: She wrote one word, and then she crossed it out. Then she wrote, "No, you figure it out, because that's the fight. Eat first."
+    댄: 한 단어를 썼다가 줄을 그어 지웠어. 그리고 이렇게 썼어. "아니, 네가 알아내. 그게 싸움이니까. 먼저 먹어."
 
 127. ZOE: Can you read the word under the line, Dad?
     조이: 줄 아래 단어 읽을 수 있어, 아빠?
 
-128. DAN: No, because she crossed it out properly, with five lines. She never did anything halfway.
-    댄: 아니. 다섯 줄로 제대로 지웠어. 엄마는 뭐든 대충 한 적이 없어.
+128. DAN: She crossed it out properly, with five lines, and she never did anything halfway.
+    댄: 다섯 줄로 제대로 지웠어. 엄마는 뭐든 대충 한 적이 없어.
 
-129. SAM: I could look at it with a light under the right wavelength, because sometimes you can see ink under ink.
+129. SAM: I could look at it under the right wavelength of light. Sometimes you can see ink under ink.
     샘: 알맞은 파장의 빛으로 보면 볼 수 있을지도 몰라. 가끔 잉크 밑의 잉크가 보이거든.
 
-130. DAN: No, Sam, because she crossed it out so I'd find it myself. That's the rule, and we don't cheat Grandma.
+130. DAN: No, Sam, she crossed it out so I'd find it myself. That's the rule, and we don't cheat Grandma.
     댄: 아니, 샘. 내가 직접 찾으라고 지우신 거야. 그게 규칙이야. 할머니를 속이면 안 돼.
 
-131. SAM: Okay, but can we get pizza now? I'm hungry, and grief is hungry, because June said so.
+131. SAM: Okay, but can we get pizza now? I'm hungry, and June says grief is hungry.
     샘: 알았어. 그럼 이제 피자 먹어도 돼? 배고파. 슬픔은 배가 고프다고 준 누나가 그랬어.
 
-132. KEVIN: There's still lamb in the fridge from Easter, because she made us freeze it.
-    케빈: 냉장고에 부활절 양고기가 아직 있어. 엄마가 얼려 두라고 했거든.
+132. KEVIN: There's still lamb from Easter in the freezer. She made us freeze it.
+    케빈: 냉동실에 부활절 양고기가 아직 있어. 엄마가 얼려 두라고 했거든.
 
 133. DAN: Cold lamb means everybody came.
     댄: 식은 양고기는 다들 왔다는 뜻이지.
@@ -419,8 +419,8 @@
 135. DAN: She said it on Easter, at ten at night, when she said a lot of things.
     댄: 부활절 밤 열 시에. 그 시간엔 많은 말을 하셨어.
 
-136. KEVIN: She called you every night at ten since 2029, and it was on her fridge: "Danny calls his mother every night. Ten p.m."
-    케빈: 2029년부터 매일 밤 열 시에 형이랑 통화했잖아. 냉장고에 붙어 있었어. "대니는 매일 밤 엄마한테 전화함. 밤 10시."
+136. KEVIN: You called her every night at ten since 2029, and it was on her fridge: "Danny calls his mother every night. Ten p.m."
+    케빈: 2029년부터 매일 밤 열 시에 형이 엄마한테 전화했잖아. 냉장고에 붙어 있었어. "대니는 매일 밤 엄마한테 전화함. 밤 10시."
 
 137. DAN: Who's going to call me at ten now, Elena?
     댄: 이제 열 시엔 누가 나한테 전화해, 엘레나?
@@ -462,7 +462,7 @@
     케빈: 그다음에 싸우자, 그래. 근데 먼저 양고기 좀 줘.
 
 150. DAN: Let me say it plain. My mother died at four-thirty, sending my father to work. She paid for her own lunch, organized the seating, and left me a napkin with the answer crossed out. Eat first.
-    댄: 쉽게 말할게. 우리 엄마는 네 시 반에 아빠를 출근시키며 떠났어. 자기 점심값을 내고, 자리를 배치하고, 답을 지운 냅킨을 나한테 남겼어. 먼저 먹어.
+    댄: 쉽게 말할게요. 우리 엄마는 네 시 반에 아빠를 일터로 보내며 떠났어요. 자기 점심값을 내고, 자리를 배치하고, 답을 지운 냅킨을 저한테 남겼어요. 먼저 먹어요.
 
 ---
 
