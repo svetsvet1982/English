@@ -7,36 +7,36 @@
 > - 배경: 메릴랜드 캐톡틴산 캠프 데이비드 헬기장(2037년 4월 18일 토 오전 10시) → 대통령 숙소 애스펀 롯지 식탁, 명령 초안(같은 날 오후 3시) → 숲속 산책로(4월 19일 일 오전 7시) → 백악관 이스트 룸, 행정명령 서명식(4월 20일 월 오전 11시). 봄.
 > - 등장인물: Dan, Kevin, Agent Dana Whitfield, Cmdr. Paula Reyes(캠프 데이비드 지휘관, 해군, 신규), Jonah Whitcomb(전화), Nicky(전화), Leila, Aisha, Darnell Hayes, AUDIENCE
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a federal law enforcement agency", "a chokehold", "a no-knock warrant", "body cameras", "use of force", "a misconduct database", "due process", "grant conditions", "federalism", "qualified immunity", "Not everything's a case, Danny."
+> - 이번 화의 핵심 표현: "federal law enforcement agencies", "federalism", "a chokehold", "a no-knock warrant", "sign off on", "body cameras", "a misconduct database", "due process", "minimal force", "qualified immunity", "Not everything's a case, Danny."
 > - 복선/연결: 2부 대널 헤이스 사건·마이크 브레넌 경사(바디캠 1분 25초) · 14화 뱁티스트의 보충 의견(한정 면책) · 7화 "펜이 멈추는 곳" · 14화 "우리 집안 남자들은 걸으면서 진실을 말한다" · 15부 15화 케빈의 은퇴
 
 ---
 
 ## 대본
 
-001. KEVIN: Danny, that was my first helicopter ride, and never again, so I'm driving home.
-    케빈: 형, 그게 내 첫 헬리콥터였는데, 두 번 다시 안 타. 집엔 차로 갈 거야.
+001. KEVIN: Danny, that was my first helicopter ride, and it was my last. I'm driving home.
+    케빈: 형, 그게 내 첫 헬리콥터였는데, 마지막이기도 해. 집엔 차로 갈 거야.
 
-002. DAN: It's sixty miles through the mountains in the dark, Kev.
-    댄: 어두운데 산길로 60마일이야, 케빈.
+002. DAN: It's four hours to Queens, Kev, and half of it is mountains in the dark.
+    댄: 퀸즈까지 네 시간이야, 케빈. 그중 절반은 깜깜한 산길이고.
 
-003. KEVIN: I've driven worse, because I drove a patrol car on the Grand Central during a blizzard. At least the patrol car had a floor I could see.
-    케빈: 더한 데도 몰아 봤어. 눈보라 칠 때 그랜드 센트럴에서 순찰차 몰았거든. 적어도 순찰차는 바닥이 보였다고.
+003. KEVIN: I've driven worse. I once drove a patrol car on the Grand Central in a blizzard, and at least the patrol car had a floor I could see.
+    케빈: 더한 데도 몰아 봤어. 눈보라 칠 때 그랜드 센트럴에서 순찰차 몬 적 있거든. 적어도 순찰차는 바닥이 보였다고.
 
-004. REYES: Mr. President, Captain Reardon, welcome to Camp David. I'm Commander Paula Reyes, and the Navy runs this place, so I'll keep you out of the way of anything important.
-    레예스: 대통령님, 레이든 경감님, 캠프 데이비드에 오신 걸 환영합니다. 폴라 레예스 중령입니다. 여긴 해군이 운영하니, 중요한 일에 방해되지 않게 모시겠습니다.
+004. REYES: Mr. President, Captain Reardon, welcome to Camp David. I'm Commander Paula Reyes. The Navy runs this place, and my job is to make sure you two have a quiet weekend.
+    레예스: 대통령님, 레이든 경감님, 캠프 데이비드에 오신 걸 환영합니다. 폴라 레예스 중령입니다. 여긴 해군이 운영하고, 두 분이 조용한 주말을 보내시게 하는 게 제 일입니다.
 
 005. KEVIN: The Navy runs a place in the mountains of Maryland? That makes no sense.
     케빈: 해군이 메릴랜드 산속에 있는 곳을 운영한다고요? 말이 안 되잖아요.
 
-006. REYES: We get that a lot, Captain. Every cabin is named after a tree, and the President stays in Aspen, while you're in Dogwood, which has the best shower.
-    레예스: 그런 말 자주 듣습니다, 경감님. 오두막마다 나무 이름이 붙어 있는데, 대통령님은 아스펜에, 경감님은 샤워 시설이 제일 좋은 도그우드에 묵으십니다.
+006. REYES: We get that a lot, Captain. Every cabin is named after a tree. The President stays in Aspen, and you're in Dogwood, which has the best shower.
+    레예스: 그런 말 자주 듣습니다, 경감님. 오두막마다 나무 이름이 붙어 있어요. 대통령님은 애스펀에, 경감님은 샤워 시설이 제일 좋은 도그우드에 묵으십니다.
 
 007. KEVIN: Danny, I have a better shower than you, for the first time in my life.
     케빈: 형, 내 인생 처음으로 내가 형보다 좋은 샤워를 쓰네.
 
-008. DAN: Zoe would write that down, but she's not here, because she has exams.
-    댄: 조이라면 그거 적어 뒀을 텐데, 시험 때문에 여기 없어.
+008. DAN: Zoe would write that down if she weren't stuck at school with exams.
+    댄: 조이라면 그거 적어 뒀을 텐데. 시험 때문에 학교에 붙잡혀 있지만 않았으면.
 
 009. WHITFIELD: I'll note it, sir: Captain Reardon has the better shower, and it's federal.
     휘트필드: 제가 기록하겠습니다. 레이든 경감님 샤워가 더 좋습니다. 연방 기록입니다.
@@ -44,11 +44,11 @@
 010. KEVIN: She's funny now? When did she get funny, and why did nobody tell me?
     케빈: 저분이 이제 웃겨? 언제부터 웃겼어? 왜 아무도 말 안 해 줬어?
 
-011. DAN: She's always been funny, but she just doesn't tell you when.
+011. DAN: She's always been funny. She just doesn't tell you when.
     댄: 늘 웃겼어. 언제 웃기는지 말을 안 할 뿐이지.
 
 012. REYES: Sir, lunch is at Aspen at one, and the draft order is on the table. Nobody else is here this weekend, just the two of you, plus about forty sailors and Marines.
-    레예스: 대통령님, 점심은 한 시에 아스펜에서, 명령 초안은 테이블 위에 있습니다. 이번 주말엔 두 분만 계십니다. 수병과 해병 마흔 명쯤 빼고요.
+    레예스: 대통령님, 점심은 한 시에 애스펀에서, 명령 초안은 테이블 위에 있습니다. 이번 주말엔 두 분만 계십니다. 수병과 해병 마흔 명쯤 빼고요.
 
 013. KEVIN: Just the two of us and forty people is how Ma describes Easter.
     케빈: 우리 둘에 마흔 명이라니, 엄마가 부활절을 설명하는 방식이네.
@@ -65,13 +65,13 @@
 017. DAN: I can't order the NYPD, because the NYPD works for the city and the city works for the state, not for me. It's called federalism.
     댄: 난 NYPD에 명령 못 해. NYPD는 시를 위해 일하고, 시는 주를 위해 일하지, 나를 위해 일하는 게 아니니까. 그걸 연방주의라고 해.
 
-018. KEVIN: Say it in English, because I'm a cop, not a law student.
+018. KEVIN: Say it in English. I'm a cop, not a law student.
     케빈: 쉬운 말로 해. 난 로스쿨생이 아니라 경찰이야.
 
-019. DAN: It means Washington isn't your boss, because your boss is the mayor. Washington is your rich uncle, so it can give you money, but it can't tell you how to do your job.
-    댄: 워싱턴은 네 상사가 아니라는 뜻이야. 네 상사는 시장이지. 워싱턴은 부자 삼촌이라서, 돈은 줄 수 있어도 일을 어떻게 하라고는 못 해.
+019. DAN: It means Washington isn't your boss. Your boss is the mayor. Washington is more like a rich uncle who can give you money but can't tell you how to do your job.
+    댄: 워싱턴은 네 상사가 아니라는 뜻이야. 네 상사는 시장이지. 워싱턴은 돈은 줄 수 있어도 일을 어떻게 하라고는 못 하는 부자 삼촌 같은 거야.
 
-020. KEVIN: Unless the money comes with rules, because that's always the catch.
+020. KEVIN: Unless the money comes with rules. That's always the catch.
     케빈: 돈에 규칙이 붙어 오지 않는 한. 늘 그게 함정이잖아.
 
 021. DAN: Unless the money comes with rules, and even then only if Congress wrote those rules into the law. I checked, and Whitcomb checked twice.
@@ -89,16 +89,16 @@
 025. DAN: That's police breaking in without knocking or saying who they are. The order says it's only allowed if a life is in danger, and a judge has to sign off on it.
     댄: 경찰이 노크도 안 하고 신분도 안 밝히고 쳐들어가는 거지. 명령에선 생명이 위험할 때만 허용되고, 판사가 승인해야 한다고 돼 있어.
 
-026. KEVIN: Fine, that's good, because I've been on two no-knocks, and both were the wrong apartment. Once there was a grandmother watching television, and she threw a slipper at me, and she was right.
+026. KEVIN: Fine, that's good. I've been on two no-knocks, and both were the wrong apartment. Once there was a grandmother watching television, and she threw a slipper at me, and she was right.
     케빈: 좋아, 잘했어. 노크 없는 진입을 두 번 해 봤는데, 둘 다 엉뚱한 집이었어. 한 번은 TV 보던 할머니가 나한테 슬리퍼를 던졌는데, 그분이 옳았지.
 
 027. DAN: You never told me that, not once in ten years.
     댄: 그 얘긴 10년 동안 한 번도 안 했잖아.
 
-028. KEVIN: You never asked, because you were busy suing my friends. Page four is the one I want to talk about, the database.
-    케빈: 형이 안 물어봤잖아. 내 친구들 고소하느라 바빴으니까. 네 번째 장, 내가 얘기하고 싶은 건 그 데이터베이스야.
+028. KEVIN: You never asked. You were busy suing my friends. Page four is the one I want to talk about, the database.
+    케빈: 형이 안 물어봤잖아. 내 친구들 고소하느라 바빴지. 네 번째 장, 내가 얘기하고 싶은 건 그 데이터베이스야.
 
-029. DAN: It's a national database of misconduct. If a federal agent is fired for using too much force, his name goes in, so another agency can't hire him next month without knowing.
+029. DAN: It's a national database of misconduct. If a federal agent is fired for using too much force, his name goes in. That way, another agency can't hire him next month without knowing.
     댄: 전국 비위 행위 데이터베이스야. 연방 요원이 과잉 무력 때문에 해고되면 이름이 들어가. 그래야 다른 기관이 모르고 다음 달에 고용하는 일이 없지.
 
 030. KEVIN: Okay, I agree with the idea, because bad cops move. They quit in one town and get hired in the next, and I've seen it twice.
@@ -128,7 +128,7 @@
 038. KEVIN: Due process, right. You're the one who says everybody gets a lawyer, and everybody includes cops, Danny.
     케빈: 적법 절차, 그래. 누구에게나 변호사가 있다고 하는 게 형이잖아. 그 누구에는 경찰도 들어가, 형.
 
-039. DAN: Let me call Whitcomb, because he'll know if we can add it.
+039. DAN: Let me call Whitcomb, since he'll know if we can add it.
     댄: 휘트컴한테 전화해 볼게. 그걸 넣을 수 있는지 알 거야.
 
 040. WHITCOMB: Mr. President, it's Saturday, and I'm at my daughter's soccer game, where she's losing. What do you need?
@@ -149,8 +149,8 @@
 045. DAN: That's my brother, who's a police captain, and he just made the order stronger.
     댄: 제 동생이에요. 경찰 경감인데, 방금 명령을 더 탄탄하게 만들었어요.
 
-046. WHITCOMB: Then thank him for me, because I'd have found it on Tuesday, and he found it on Saturday. Goal! Sorry, my daughter just scored.
-    휘트컴: 그럼 대신 고맙다고 전해 주세요. 저라면 화요일에 찾았을 걸 토요일에 찾으셨네요. 골! 죄송해요, 딸이 방금 골 넣었어요.
+046. WHITCOMB: Then thank him for me. I'd have caught it on Tuesday, and he caught it on Saturday. Goal! Sorry, my daughter just scored.
+    휘트컴: 그럼 대신 고맙다고 전해 주세요. 저라면 화요일에야 찾았을 걸 토요일에 찾으셨네요. 골! 죄송해요, 딸이 방금 골 넣었어요.
 
 047. KEVIN: Page five is body cameras for every federal agent on patrol or serving a warrant. It says the camera must be on "before the encounter begins."
     케빈: 다섯 번째 장은 순찰 중이거나 영장 집행 중인 모든 연방 요원의 보디캠이야. 카메라는 "접촉이 시작되기 전에" 켜져 있어야 한다고 돼 있네.
@@ -161,56 +161,56 @@
 049. KEVIN: I know exactly why that line is there, Danny.
     케빈: 그 줄이 왜 거기 있는지 난 정확히 알아, 형.
 
-050. DAN: I didn't write it because of him, Kev, I swear.
+050. DAN: I didn't write it for him, Kev, I swear.
     댄: 그 사람 때문에 쓴 거 아니야, 케빈. 맹세해.
 
-051. KEVIN: Yes, you did. In 2027, Mike Brennan's camera came on at one minute and twenty-five seconds, after it was over, so you wrote that line for Mike.
+051. KEVIN: Yes, you did. In 2027, Mike Brennan's camera came on at one minute and twenty-five seconds, after it was all over. You wrote that line for Mike.
     케빈: 아니, 그 사람 때문이야. 2027년에 마이크 브레넌 카메라가 다 끝난 다음인 1분 25초에 켜졌잖아. 형은 마이크 때문에 그 줄을 쓴 거야.
 
 052. DAN: I wrote it for Darnell Hayes, for the kid on the ground.
     댄: 난 대널 헤이스를 위해, 바닥에 쓰러져 있던 그 애를 위해 쓴 거야.
 
-053. KEVIN: It's the same thing, two sides of the same minute and twenty-five seconds.
+053. KEVIN: It's the same thing. They're two sides of the same minute and twenty-five seconds.
     케빈: 그게 그거야. 같은 1분 25초의 양면이지.
 
 054. DAN: Kev, I don't want to fight about 2027, not here.
     댄: 케빈, 2027년 일로 싸우고 싶지 않아. 여기선.
 
-055. KEVIN: We're not going to fight, we're going to walk, early tomorrow, because the commander says there's a trail. Men in our family don't say true things sitting down.
+055. KEVIN: We're not going to fight. We're going to walk, early tomorrow. The commander says there's a trail, and men in our family don't say true things sitting down.
     케빈: 싸우는 게 아니라 걸을 거야. 내일 일찍. 중령님 말로는 산길이 있대. 우리 집안 남자들은 앉아서 진실을 말하지 않잖아.
 
-056. DAN: I said that to Elena on Thursday, so how do you know that?
-    댄: 그거 목요일에 엘레나한테 한 말인데, 네가 어떻게 알아?
+056. DAN: I said that to Elena on Thursday. How do you know that?
+    댄: 그거 목요일에 엘레나한테 한 말인데. 네가 어떻게 알아?
 
 057. KEVIN: Elena told Ma, Ma told Lisa, and Lisa told me. In our family, there's no such thing as a private conversation. There's only a delay.
     케빈: 형수님이 엄마한테, 엄마가 리사한테, 리사가 나한테 말했지. 우리 집안엔 사적인 대화란 없어. 시간 차만 있을 뿐이야.
 
-058. WHITFIELD: Sir, Captain, it's seven a.m., and the trail is four miles. Two agents will be ahead and two behind, at fifty yards, so you won't hear us.
+058. WHITFIELD: Sir, Captain, it's seven a.m., and the trail is four miles. Two agents will be ahead and two behind, at fifty yards, and you won't hear us.
     휘트필드: 대통령님, 경감님, 아침 일곱 시입니다. 산길은 4마일이고, 요원 둘은 앞에, 둘은 뒤에 50야드 거리로 있겠습니다. 저희 소리는 안 들리실 겁니다.
 
 059. KEVIN: Fifty yards? Can you hear us from fifty yards, Agent?
     케빈: 50야드요? 50야드에서 우리 소리가 들려요, 요원님?
 
-060. WHITFIELD: No, Captain, unless you shout, so please don't shout.
-    휘트필드: 아닙니다, 경감님. 소리 지르시면 들리니 지르지 말아 주십시오.
+060. WHITFIELD: No, Captain, not unless you shout. Please don't shout.
+    휘트필드: 아닙니다, 경감님. 소리 지르시지 않으면요. 지르지 말아 주십시오.
 
-061. KEVIN: No promises, Agent, because he's my brother, and we shout. It's tradition.
-    케빈: 약속은 못 해요, 요원님. 형제니까 소리 지르죠. 전통이에요.
+061. KEVIN: No promises, Agent. He's my brother, and we shout. It's a family tradition.
+    케빈: 약속은 못 해요, 요원님. 형제라서 소리 질러요. 집안 전통이에요.
 
-062. DAN: It's beautiful up here, but Ma would hate it, because there are no sidewalks.
+062. DAN: It's beautiful up here, but Ma would hate it, since there are no sidewalks.
     댄: 여기 아름답다. 근데 엄마는 싫어하시겠다. 인도가 없잖아.
 
 063. KEVIN: Ma would hate it because there's no church within walking distance, and no Gus.
     케빈: 엄마는 걸어갈 만한 데에 성당이 없고 거스도 없어서 싫어하실 거야.
 
 064. DAN: Kev, can I ask you the question I've been asking everybody?
-    댄: 케빈, 내가 다들한테 하는 그 질문 너한테도 해도 돼?
+    댄: 케빈, 내가 모두한테 하는 그 질문 너한테도 해도 돼?
 
 065. KEVIN: You mean the judge question, "When were you last wrong?" Eli told Lisa's cousin, and Lisa's cousin told Lisa.
     케빈: 판사 질문 말이지? "마지막으로 틀렸던 게 언제냐." 일라이가 리사 사촌한테 말했고, 리사 사촌이 리사한테 말했어.
 
-066. DAN: Of course they did. Okay, so when were you last wrong about something important?
-    댄: 당연하지. 좋아, 그럼 중요한 일에 대해 마지막으로 틀렸던 게 언제야?
+066. DAN: Of course they did. Okay. When were you last wrong about something important?
+    댄: 당연하지. 좋아. 중요한 일에 대해 마지막으로 틀렸던 게 언제야?
 
 067. KEVIN: Never.
     케빈: 한 번도 없어.
@@ -218,13 +218,13 @@
 068. DAN: Kev.
     댄: 케빈.
 
-069. KEVIN: I'm walking, so give me a minute, because it's uphill.
-    케빈: 걷는 중이야. 오르막이니까 잠깐만.
+069. KEVIN: I'm walking, and it's uphill. Give me a minute.
+    케빈: 걷는 중이야. 오르막이잖아. 잠깐만.
 
-070. KEVIN: It was 2027. Brennan called me three times after the video, and I told Ma I was working both Easters, so I could avoid you.
+070. KEVIN: It was 2027. Brennan called me three times after the video, and I told Ma I was working both Easters so I could avoid you.
     케빈: 2027년이야. 영상 나오고 브레넌이 나한테 세 번 전화했어. 그래서 형을 피하려고 엄마한테 부활절 두 번 다 근무라고 했지.
 
-071. DAN: I remember, because you missed both Easters, and Ma lit candles anyway.
+071. DAN: I remember. You missed both Easters, and Ma lit candles anyway.
     댄: 기억나. 부활절 두 번 다 빠졌잖아. 엄마는 그래도 초를 켜셨고.
 
 072. KEVIN: I told everybody at the precinct that Mike was a good cop, with sixteen years and zero complaints. He coached his daughter's soccer team and stood up at my wedding, and all of that was true.
@@ -245,14 +245,14 @@
 077. DAN: You were wrong about Mike?
     댄: 마이크에 대해 틀렸던 거야?
 
-078. KEVIN: I was wrong about what a good cop is. It's not a guy with no complaints, it's a guy who writes down what actually happened.
+078. KEVIN: I was wrong about what a good cop is. It's not a guy with no complaints. It's a guy who writes down what actually happened.
     케빈: 좋은 경찰이 뭔지에 대해 틀렸던 거야. 민원 없는 사람이 아니라, 실제로 일어난 일을 적는 사람이더라고.
 
 079. DAN: You never told me that, in ten years.
     댄: 10년 동안 그 얘기 한 번도 안 했잖아.
 
-080. KEVIN: You never asked, and you were right, and I hated that. That's why I'm telling you on a trail, so I can't see your face.
-    케빈: 형이 안 물었잖아. 그리고 형이 옳았고, 난 그게 싫었어. 그래서 형 얼굴 안 보이게 산길에서 말하는 거야.
+080. KEVIN: You never asked. And you were right, and I hated that. That's why I'm telling you on a trail, where I can't see your face.
+    케빈: 형이 안 물었잖아. 그리고 형이 옳았고, 난 그게 싫었어. 그래서 형 얼굴 안 보이는 산길에서 말하는 거야.
 
 081. DAN: What happened to Mike after that, and where is he now?
     댄: 그 뒤로 마이크는 어떻게 됐어? 지금 어디 있어?
@@ -263,14 +263,14 @@
 083. DAN: Kev, thank you for telling me.
     댄: 케빈, 말해 줘서 고마워.
 
-084. KEVIN: Don't thank me, because you'll make it a speech. Here's the part you don't know: Nicky applied to the police academy last week, and he's eighteen.
+084. KEVIN: Don't thank me. You'll make it a speech. Here's the part you don't know: Nicky applied to the police academy last week, and he's eighteen.
     케빈: 고마워하지 마. 연설로 만들 거잖아. 형이 모르는 부분은 이거야. 니키가 지난주에 경찰학교에 지원했어. 열여덟 살이야.
 
 085. DAN: Nicky? Our Nicky, the one with the trumpet? He's still a kid.
     댄: 니키? 우리 니키? 트럼펫 부는 그 애? 아직 애잖아.
 
-086. KEVIN: Yes, the trumpet one. He wants to be a cop and play in the NYPD band, because there is a band, and he looked it up. He's serious.
-    케빈: 그래, 트럼펫. 경찰이 돼서 NYPD 악단에서 연주하고 싶대. 진짜 악단이 있거든. 찾아봤더라. 진지해.
+086. KEVIN: Yes, the trumpet one. He wants to be a cop and play in the NYPD band. There really is one, and he looked it up. He's serious.
+    케빈: 그래, 트럼펫. 경찰이 돼서 NYPD 악단에서 연주하고 싶대. 진짜 악단이 있더라. 찾아봤대. 진지해.
 
 087. DAN: How do you feel about it, Kev, honestly?
     댄: 솔직히 넌 그거 어떻게 생각해, 케빈?
@@ -281,14 +281,14 @@
 089. DAN: Then tell me what Nicky needs in the order.
     댄: 그럼 명령에 니키한테 뭐가 필요한지 말해 줘.
 
-090. KEVIN: He needs the camera rule, on before the door opens. If his camera's on, nobody writes "minimal" next to his name, so it protects him too.
+090. KEVIN: He needs the camera rule, on before the door opens. If his camera's on, nobody writes "minimal" next to his name. It protects him too.
     케빈: 카메라 규칙. 문 열리기 전에 켜지는 거. 그 애 카메라가 켜져 있으면 아무도 그 애 이름 옆에 "최소한"이라고 못 써. 그 애도 지켜 주는 거지.
 
 091. DAN: But I can't make that rule for the NYPD.
     댄: 하지만 그 규칙을 NYPD엔 못 만들어.
 
-092. KEVIN: I know, because of federalism and the rich uncle. But I'm a captain, so I can make it for the One-Fourteen, starting Monday, with the same rule in my precinct, under my order.
-    케빈: 알아. 연방주의, 부자 삼촌. 근데 난 경감이니까 114관할서엔 만들 수 있어. 월요일부터 우리 관할서에 같은 규칙으로, 내 명령으로.
+092. KEVIN: I know, federalism and the rich uncle. But I'm a captain, and I can make it for the One-Fourteen. Starting Monday, my precinct has the same rule, under my order.
+    케빈: 알아. 연방주의, 부자 삼촌. 근데 난 경감이라 114관할서엔 만들 수 있어. 월요일부터 우리 관할서엔 같은 규칙이야. 내 명령으로.
 
 093. DAN: You'd really do that, Kev, in your own precinct?
     댄: 정말 그렇게 하겠다고, 케빈? 네 관할서에서?
@@ -305,25 +305,25 @@
 097. DAN: That's completely up to you.
     댄: 그건 전적으로 너한테 달렸어.
 
-098. KEVIN: Not in uniform, but in a suit. If I wear the uniform, it looks like the NYPD is endorsing your order, and it's not. I'm not the department, I'm your brother, and that's a different job.
+098. KEVIN: Not in uniform, but in a suit. If I wear the uniform, it looks like the NYPD is endorsing your order, and it's not. I'm not the department. I'm your brother, and that's a different job.
     케빈: 제복 말고 양복. 제복 입으면 NYPD가 형 명령을 지지하는 것처럼 보이는데, 아니잖아. 난 경찰청이 아니라 형 동생이야. 그건 다른 일이야.
 
 099. DAN: That's very careful of you, Kev, more careful than me.
     댄: 그거 아주 신중하네, 케빈. 나보다 더 신중해.
 
-100. KEVIN: I've been with Lisa for twenty-six years, so I've learned careful.
-    케빈: 리사랑 26년이야. 신중한 거 배웠지.
+100. KEVIN: I've been with Lisa for twenty-six years. You learn careful.
+    케빈: 리사랑 26년이야. 신중한 거 배우게 되지.
 
 101. DAN: Twenty-six? You got married in 2014.
     댄: 26년? 너 2014년에 결혼했잖아.
 
-102. KEVIN: We count from the first date, because that's Lisa's rule, so don't argue. Not everything's a case, Danny.
+102. KEVIN: We count from the first date. That's Lisa's rule, so don't argue. Not everything's a case, Danny.
     케빈: 첫 데이트부터 세. 리사 규칙이야. 따지지 마. 세상일이 다 사건은 아니야, 형.
 
 103. DAN: I know, Kev. This one's my brother.
     댄: 알아, 케빈. 이건 내 동생이야.
 
-104. KEVIN: Don't make it a moment, because there are four agents fifty yards away.
+104. KEVIN: Don't make it a moment, not with four agents fifty yards away.
     케빈: 분위기 잡지 마. 50야드 거리에 요원이 넷이야.
 
 105. WHITFIELD: We can't hear you, Captain.
@@ -335,11 +335,11 @@
 107. WHITFIELD: Lip reading, Captain. It's in the training.
     휘트필드: 입 모양 읽기입니다, 경감님. 교육 과정에 있습니다.
 
-108. NICKY: Uncle Danny, it's Nicky. Dad said I could call, and he said you'd ask me why, so I'm calling first, like Sam.
-    니키: 댄 삼촌, 니키예요. 아빠가 전화해도 된다고 했어요. 삼촌이 이유를 물어볼 거래서 샘처럼 먼저 전화했어요.
+108. NICKY: Uncle Danny, it's Nicky. Dad said I could call. He said you'd ask me why, and I wanted to call first, like Sam.
+    니키: 댄 삼촌, 니키예요. 아빠가 전화해도 된다고 했어요. 삼촌이 이유를 물어볼 거래서, 샘처럼 먼저 전화하고 싶었어요.
 
-109. DAN: Nicky, so why the police?
-    댄: 니키, 그래서 왜 경찰이야?
+109. DAN: So, Nicky, why the police?
+    댄: 그래, 니키, 왜 경찰이야?
 
 110. NICKY: Grandpa drove a bus for everybody, Dad's a cop for everybody, and you're president for everybody. The bus drives itself now, so it's cop.
     니키: 할아버지는 모두를 위해 버스를 몰았고, 아빠는 모두를 위한 경찰이고, 삼촌은 모두를 위한 대통령이잖아요. 이제 버스는 혼자 가니까, 경찰이죠.
@@ -347,13 +347,13 @@
 111. DAN: That's the best reason I've ever heard, Nicky.
     댄: 그게 내가 들어 본 이유 중에 최고다, 니키.
 
-112. NICKY: And don't forget the band. They play "New York, New York" at every police funeral, and I'd play it right, because I've practiced for three years.
+112. NICKY: And don't forget the band. They play "New York, New York" at every police funeral, and I'd play it right. I've practiced for three years.
     니키: 그리고 악단도 잊지 마세요. 경찰 장례식마다 "뉴욕, 뉴욕"을 연주하는데, 전 제대로 할 거예요. 3년 동안 연습했거든요.
 
-113. DAN: Nicky, your father wrote a memo last night about cameras, so ask him to show you.
+113. DAN: Nicky, your father wrote a memo last night about cameras. Ask him to show you.
     댄: 니키, 네 아빠가 어젯밤에 카메라에 관한 메모를 썼어. 보여 달라고 해.
 
-114. NICKY: He already did, at six a.m., by text. He said, "This is for you, so don't tell your uncle." Oops.
+114. NICKY: He already did, at six a.m., by text. He said, "This is for you. Don't tell your uncle." Oops.
     니키: 벌써 보여 줬어요. 아침 여섯 시에 문자로요. "이건 너를 위한 거야. 삼촌한텐 말하지 마"래요. 이런.
 
 115. KEVIN: Nicky! Hang up the phone!
@@ -371,8 +371,8 @@
 119. DAN: Tell me what you think about it, Leila.
     댄: 그것에 대해 어떻게 생각하는지 말해 줘요, 레일라.
 
-120. LEILA: It helps the kid on the ground and the officer who tells the truth. It can't touch qualified immunity, because only Baptiste's paragraph can.
-    레일라: 바닥에 쓰러진 아이와 진실을 말하는 경찰관을 도와요. 한정 면책은 못 건드려요. 그건 뱁티스트의 단락만 할 수 있으니까요.
+120. LEILA: It helps the kid on the ground and the officer who tells the truth. It can't touch qualified immunity. Only the Court can, and that's what Baptiste's paragraph asked for.
+    레일라: 바닥에 쓰러진 아이와 진실을 말하는 경찰관을 도와요. 한정 면책은 못 건드려요. 그건 대법원만 할 수 있고, 뱁티스트의 단락이 바로 그걸 요청했죠.
 
 121. DAN: You've actually read her concurrence, the whole thing?
     댄: 그분 보충 의견을 진짜로 전부 읽었어요?
@@ -416,8 +416,8 @@
 134. DARNELL: Captain Reardon, I'm Darnell Hayes, and you probably don't remember me.
     대널: 레이든 경감님, 대널 헤이스입니다. 아마 기억 못 하실 거예요.
 
-135. KEVIN: I remember you, because I watched the whole video in 2027, not the clip, all of it. I'm sorry, and I should have said so ten years ago.
-    케빈: 기억해요. 2027년에 클립 말고 영상 전체를 봤으니까요. 미안해요. 10년 전에 말했어야 했는데.
+135. KEVIN: I remember you. I watched the whole video in 2027, all of it, not the clip. I'm sorry, and I should have said so ten years ago.
+    케빈: 기억해요. 2027년에 클립 말고 영상 전체를 봤어요. 미안해요. 10년 전에 말했어야 했는데.
 
 136. DARNELL: You didn't do anything to me, Captain, not that night.
     대널: 경감님은 그날 밤 저한테 아무것도 안 하셨잖아요.
@@ -437,25 +437,25 @@
 141. KEVIN: Everybody's saying that now. It's from a fourth grade teacher in Oklahoma, and it's spreading like a cold.
     케빈: 요즘 다들 그 말을 해요. 오클라호마 4학년 선생님한테서 나왔는데, 감기처럼 퍼지고 있어요.
 
-142. DARNELL: Captain, my mother said to give you this, because she made it for your son. She heard he's going to the academy.
-    대널: 경감님, 어머니가 이걸 드리래요. 아드님 드리려고 직접 만드셨어요. 경찰학교 간다는 얘기 들으셨대요.
+142. DARNELL: Captain, my mother said to give you this. She made it for your son when she heard he's going to the academy.
+    대널: 경감님, 어머니가 이걸 드리래요. 아드님이 경찰학교 간다는 얘기 듣고 직접 만드셨어요.
 
 143. KEVIN: How did she hear about that so fast?
     케빈: 그걸 어떻게 그렇게 빨리 들으셨대요?
 
-144. DARNELL: She heard from Lisa's cousin, who knows my aunt, because it's the Bronx and Queens, and everybody knows everybody.
+144. DARNELL: She heard it from Lisa's cousin, who knows my aunt. It's the Bronx and Queens, and everybody knows everybody.
     대널: 리사 씨 사촌한테서요. 그분이 우리 이모를 알거든요. 브롱크스랑 퀸즈잖아요. 다들 서로 알아요.
 
 145. KEVIN: What is it, if you don't mind me asking?
     케빈: 실례지만, 그게 뭐예요?
 
-146. DARNELL: It's a blue scarf, because she says the academy is cold in the mornings. She says, "Tell him to keep his camera on, and his scarf."
-    대널: 파란 목도리예요. 경찰학교가 아침에 춥다고 하셔서요. "카메라 켜 두고, 목도리도 하라고 전해 줘" 하셨어요.
+146. DARNELL: It's a blue scarf. She says the academy is cold in the mornings. She says, "Tell him to keep his camera on, and his scarf."
+    대널: 파란 목도리예요. 경찰학교가 아침에 춥대요. "카메라 켜 두고, 목도리도 하라고 전해 줘" 하셨어요.
 
 147. KEVIN: Danny, I need a minute, so don't look at me.
     케빈: 형, 잠깐만. 나 쳐다보지 마.
 
-148. DAN: I'm not looking, I'm walking, and we're both walking.
+148. DAN: I'm not looking. I'm walking, and we're both walking.
     댄: 안 봐. 걷고 있어. 우리 둘 다 걷고 있잖아.
 
 149. KEVIN: Not everything's a case, Danny.
