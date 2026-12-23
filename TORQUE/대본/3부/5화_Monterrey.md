@@ -22,7 +22,7 @@
     얼: 난 오하이오 사람이야. 우린 선크림 안 믿어. 모자랑 투덜거리기를 믿지.
 
 003. TYLER: It's a hundred and two degrees at nine in the morning, and even though I was in Kuwait, this still feels personal.
-    타일러: 아침 아홉 시에 화씨 102도예요. 쿠웨이트에도 있어 봤는데, 이건 아직도 저한테 감정 있는 것 같아요.
+    타일러: 아침 아홉 시에 화씨 102도예요. 쿠웨이트에도 있어 봤지만, 이건 날씨가 저한테 원한이 있는 것 같아요.
 
 004. NATE: It's air-conditioned inside, and that's the first thing you'll notice. Alejandro runs a very nice factory, so come and meet him.
     네이트: 안은 에어컨이 돼요. 그게 제일 먼저 눈에 띌 거예요. 알레한드로는 아주 좋은 공장을 운영하니까 인사하러 가시죠.
@@ -37,7 +37,7 @@
     가르사: 알레한드로라고 불러 주세요. 얼, 당신 얘기도 들었어요. 네이트 말로는 제너럴 모터스에 오래 계셨다고요.
 
 008. EARL: I spent most of my working life at Moraine, until they shut it down.
-    얼: 일한 인생 대부분을 모레인에서 보냈지. 문 닫을 때까지.
+    얼: 평생 일한 세월 대부분을 모레인에서 보냈지. 문 닫을 때까지.
 
 009. GARZA: I know Moraine, and some of that work came here to Mexico, you know. I won't pretend it didn't.
     가르사: 모레인 압니다. 그 일 중 일부가 여기 멕시코로 왔죠. 아니라고는 안 하겠습니다.
@@ -48,7 +48,7 @@
 011. NATE: I'll leave you three with Alejandro, I have to check on my seat line. Sam, dinner tonight is on me, and since Alejandro picked the restaurant, it'll be good.
     네이트: 세 분은 알레한드로랑 계세요. 전 시트 라인 좀 보고 와야 해요. 샘, 오늘 저녁은 제가 살게요. 알레한드로가 식당을 골랐으니 맛있을 거예요.
 
-012. GARZA: Come, let me show you the floor. We have three hundred and forty people on two shifts, and we build parts for eleven companies, mostly American, with two Japanese and one German.
+012. GARZA: Come, let me show you the floor. We have three hundred and forty people on two shifts, and we build parts for eleven companies. Most are American, plus two Japanese companies and one German one.
     가르사: 오세요, 현장 보여 드릴게요. 2교대에 삼백사십 명이 일하고, 열한 개 회사 부품을 만들어요. 대부분 미국 회사고, 일본 두 곳, 독일 한 곳이에요.
 
 013. TYLER: It's really clean in here, like, cleaner than our break room.
@@ -117,8 +117,8 @@
 034. LUPITA: Some do, but not all. The young ones go where the pay is better, and there's a new car parts plant down the road that pays twenty pesos more a day, so they go.
     루피타: 일부는요, 다는 아니고요. 젊은 애들은 돈 더 주는 데로 가요. 길 아래에 하루에 20페소 더 주는 새 자동차 부품 공장이 생겨서 다들 가요.
 
-035. GARZA: That's turnover, and it's our biggest problem, which in plain English means people leave. Every year about a third of my line workers quit, and I have to train new ones.
-    가르사: 그게 이직이고, 우리 제일 큰 문제예요. 쉽게 말하면 사람들이 떠난다는 거죠. 매년 라인 작업자 3분의 1쯤이 그만둬서 새로 가르쳐야 해요.
+035. GARZA: That's turnover, which in plain English means people leave, and it's our biggest problem. Every year about a third of my line workers quit, and I have to train new ones.
+    가르사: 그게 이직이에요. 쉽게 말하면 사람들이 떠난다는 거고, 우리 제일 큰 문제죠. 매년 라인 작업자 3분의 1쯤이 그만둬서 새로 가르쳐야 해요.
 
 036. TYLER: A third of them, every year?
     타일러: 매년 3분의 1이요?
@@ -163,13 +163,13 @@
     샘: 18퍼센트쯤이에요.
 
 050. GARZA: Then if you moved everything here, you'd save maybe twelve or thirteen percent. That's real money, but you'd lose other things.
-    가르사: 그럼 전부 여기로 옮기면 12이나 13퍼센트쯤 아끼겠네요. 진짜 돈이죠. 근데 다른 걸 잃을 거예요.
+    가르사: 그럼 전부 여기로 옮기면 12에서 13퍼센트쯤 아끼겠네요. 진짜 돈이죠. 근데 다른 걸 잃을 거예요.
 
 051. TYLER: What kind of things would we lose?
     타일러: 어떤 걸 잃는데요?
 
-052. GARZA: You'd lose control and speed of change, because your engineers are in Ohio. When something goes wrong at two in the morning, who fixes it, someone on a plane? Logistics is not only trucks, my friend. It's people too.
-    가르사: 통제권이랑 변화의 속도를 잃죠. 그쪽 엔지니어들은 오하이오에 있으니까요. 새벽 두 시에 문제가 생기면 누가 고쳐요, 비행기 탄 누군가가? 물류는 트럭만이 아니에요, 친구. 사람도 물류예요.
+052. GARZA: You'd lose control, and you'd lose speed, because your engineers are in Ohio. When something goes wrong at two in the morning, who fixes it, someone on a plane? Logistics is not only trucks, my friend. It's people too.
+    가르사: 통제권을 잃고 속도도 잃죠. 그쪽 엔지니어들은 오하이오에 있으니까요. 새벽 두 시에 문제가 생기면 누가 고쳐요, 비행기 탄 누군가가? 물류는 트럭만이 아니에요, 친구. 사람도 물류예요.
 
 053. NATE: Alejandro, you're supposed to be selling him the building.
     네이트: 알레한드로, 건물을 팔아야 하는 거 아니에요?
@@ -195,8 +195,8 @@
 060. EARL: So your father lost his job to China.
     얼: 그러니까 당신 아버지는 중국 때문에 일자리를 잃었네.
 
-061. GARZA: The same way your friends lost theirs to us, and then China took from both of us. So when people in Ohio say "Mexico took our jobs," I understand, but I think we're on the same side of the table more than you think.
-    가르사: 당신 친구들이 우리 때문에 잃은 것처럼요. 그다음엔 중국이 우리 둘 다한테서 가져갔고요. 그래서 오하이오 사람들이 "멕시코가 우리 일자리를 가져갔다"고 하면 이해해요. 그냥 우리가 생각보다 테이블의 같은 쪽에 앉아 있다고 생각할 뿐이에요.
+061. GARZA: The same way your friends lost theirs to us, and then China took from both of us. So when people in Ohio say "Mexico took our jobs," I understand, but I think we're on the same side of the table more often than you'd guess.
+    가르사: 당신 친구들이 우리 때문에 잃은 것처럼요. 그다음엔 중국이 우리 둘 다한테서 가져갔고요. 그래서 오하이오 사람들이 "멕시코가 우리 일자리를 가져갔다"고 하면 이해해요. 근데 우린 생각보다 자주 테이블의 같은 쪽에 앉아 있는 것 같아요.
 
 062. EARL: Huh.
     얼: 허.
@@ -462,7 +462,7 @@
 149. SAM: And how slowly are we talking?
     샘: 얼마나 천천히요?
 
-150. WEN: Slowly enough that he still needs us, but fast enough that he's starting to think he might not, and he wants to talk on Wednesday.
+150. WEN: Slowly enough that he still needs us, but fast enough that he's starting to think he might not. He wants to talk on Wednesday.
     웬: 아직 우리가 필요할 만큼은 천천히요. 근데 우리가 필요 없을지도 모른다고 생각하기 시작할 만큼은 빠르게요. 수요일에 얘기하고 싶대요.
 
 ---

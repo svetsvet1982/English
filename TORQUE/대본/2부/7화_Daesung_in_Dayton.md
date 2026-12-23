@@ -18,13 +18,13 @@
 001. LILY: Dad, stop fixing your tie. You've fixed it four times, and it's fine.
     릴리: 아빠, 넥타이 그만 만져. 네 번째야, 괜찮다니까.
 
-002. SAM: Why are you even here, Lil, when you should be in school?
+002. SAM: Why are you even here, Lil? Shouldn't you be in school?
     샘: 넌 여기 왜 있어, 릴? 학교 가야 하는 거 아니야?
 
 003. LILY: It's spring break, and you need a cultural advisor, so I made a sign.
     릴리: 봄방학이야. 그리고 아빠는 문화 자문이 필요하잖아. 그래서 피켓도 만들었어.
 
-004. WEN: The sign says "Welcome, President Park and Mr. Han" in English and Korean, so, Lily, who checked your Korean?
+004. WEN: The sign says "Welcome, President Park and Mr. Han" in English and Korean. Lily, who checked your Korean?
     웬: 피켓에 "환영합니다, 박 대표님, 한 팀장님"이라고 영어랑 한국어로 써 있네요. 릴리, 한국어는 누가 확인해 줬어요?
 
 005. LILY: Google did, and a girl in my chemistry class whose grandmother is from Busan.
@@ -36,7 +36,7 @@
 007. LILY: And it's written in black, not red. I know the rules.
     릴리: 그리고 빨간색 말고 검은색으로 썼어요. 규칙 알거든요.
 
-008. SAM: There they are, so, Minjun, over here!
+008. SAM: There they are. Minjun, over here!
     샘: 저기 오신다. 민준 씨, 여기요!
 
 009. MINJUN: Sam, Sunbae, finally we meet in person, and it's so good to see you! President Park, this is Sam Kowalski.
@@ -54,7 +54,7 @@
 013. PARK: Oh, very good Korean, and very polite, so, Minjun, did you hear this?
     박 대표: 오! 한국어 아주 잘하고 아주 예의 바르네요. 민준, 들었나?
 
-014. MINJUN: I heard, President Park, and, Lily, your pronunciation is better than my nephew's.
+014. MINJUN: I heard, President Park. And Lily, your pronunciation is better than my nephew's.
     민준: 들었습니다, 대표님. 릴리, 발음이 우리 조카보다 좋네요.
 
 015. LILY: Two hundred hours of dramas are finally paying off.
@@ -93,13 +93,13 @@
 026. PARK: Hmm. In 1991, when I started Daesung, my first press was also from a closed factory, used and very old, and we called it 할아버지, Grandfather.
     박 대표: 음. 1991년에 대성을 시작했을 때 제 첫 프레스도 문 닫은 공장에서 온 아주 낡은 중고였어요. 우린 그걸 할아버지라고 불렀어요.
 
-027. EARL: Grandfather, huh, and is he still working?
+027. EARL: Grandfather, huh? Is he still working?
     얼: 할아버지라. 아직 일해요?
 
 028. PARK: No, he retired in 2010, and he is in our lobby now, where every new worker must bow to him on the first day.
     박 대표: 아니요, 2010년에 은퇴해서 지금은 우리 로비에 있어요. 신입은 첫날 다 그 앞에서 인사를 해야 해요.
 
-029. EARL: Every new worker has to bow to the old press? I love that, so, Sam, we're doing that with Betsy.
+029. EARL: Every new worker has to bow to the old press? I love that. Sam, we're doing that with Betsy.
     얼: 신입이 다 낡은 프레스한테 인사를 해야 한다고요? 그거 좋네. 샘, 우리도 베치한테 그거 하자.
 
 030. SAM: When Betsy retires, Earl, but not yet.
@@ -120,7 +120,7 @@
 035. PARK: Ha, honest, good. In Korea we say a company is not the building, a company is the people. Show me the people who made the motor that passed, ninety-two point six.
     박 대표: 하, 정직하네요, 좋아요. 한국에선 회사는 건물이 아니라 사람이라고 해요. 그러니 92.6으로 통과한 모터 만든 사람들 보여 주세요.
 
-036. EARL: That's Darnell over there, he wound it. Darnell, come say hello. This is President Park, the man who made the steel.
+036. EARL: That's Darnell over there. He wound it. Darnell, come say hello. This is President Park, the man who made the steel.
     얼: 저기 대넬이 감았어요. 대넬, 와서 인사해. 이분이 그 강판 만드신 박 대표님이야.
 
 037. DARNELL: Sir, it's an honor. Your steel is the best I've ever touched, with no burrs, not one.
@@ -129,13 +129,13 @@
 038. PARK: You were a soldier? You stand like a soldier.
     박 대표: 군인이었어요? 군인처럼 서 있네요.
 
-039. DARNELL: Army, for eight years, but how did you know?
+039. DARNELL: Army, for eight years. But how did you know?
     대넬: 육군에서 8년이요. 근데 어떻게 아셨어요?
 
 040. PARK: Every Korean man is a soldier for two years, so I know the shoulders. Good work, soldier, and thank you.
     박 대표: 한국 남자는 다 2년 동안 군인이라 어깨를 보면 알아요. 수고했어요, 군인. 고맙습니다.
 
-041. SAM: Okay, please sit, and would you like coffee or tea? We have both, and the coffee machine works today, which is rare.
+041. SAM: Okay, please sit. Would you like coffee or tea? We have both, and the coffee machine works today, which is rare.
     샘: 자, 앉으세요. 커피나 차 드릴까요? 둘 다 있는데, 오늘은 드물게 커피 머신이 돌아가요.
 
 042. PARK: Tea, please. Mr. Kowalski, my English is slow, so Minjun will speak the details, but I will listen to everything.
@@ -145,7 +145,7 @@
     민준: 감사합니다, 대표님. 샘, 저희가 드릴 수 있는 것부터 말씀드릴게요. 대성은 7월부터 연간 최대 20만 세트의 스테이터와 로터 스택을 공급할 수 있습니다.
 
 044. SAM: At nine forty a set?
-    샘: 세트당 9달러 40센트에요?
+    샘: 세트당 9달러 40센트요?
 
 045. MINJUN: Nine forty from Ulsan, fixed for eighteen months, and if the price of steel moves more than ten percent, up or down, we adjust together, which is fair for both sides.
     민준: 울산 출발 9달러 40센트, 18개월 고정입니다. 강판 가격이 위든 아래든 10퍼센트 넘게 움직이면 같이 조정하고요. 양쪽 다 공평하게요.
@@ -204,8 +204,8 @@
 063. PARK: Who is it, who is coming after you?
     박 대표: 누구요? 누가 쫓고 있어요?
 
-064. SAM: A company called Calloway Dynamics, which is about a thousand times bigger than us, and they tried to buy us twice, but I said no.
-    샘: 캘러웨이 다이내믹스라는 회사요. 저희보다 천 배쯤 큰데, 저희를 두 번 사려고 했지만 거절했어요.
+064. SAM: It's a company called Calloway Dynamics, about a thousand times bigger than us. They tried to buy us twice, and I said no.
+    샘: 캘러웨이 다이내믹스라는 회사요. 저희보다 천 배쯤 커요. 저희를 두 번 사려고 했는데, 제가 거절했어요.
 
 065. PARK: You said no, two times?
     박 대표: 두 번이나 거절했어요?
@@ -387,7 +387,7 @@
 124. PARK: Yes, and that is why I don't sell, and why your son doesn't sell. We are the same.
     박 대표: 네. 그래서 전 안 팔고, 아드님도 안 파는 거예요. 우린 같아요.
 
-125. STAN: Then you're a good man, little brother. Here, it's my turn to pour, and it's two hands, right?
+125. STAN: Then you're a good man, little brother. Here, it's my turn to pour. It's two hands, right?
     스탠: 그럼 당신 좋은 사람이네, 아우님. 자, 이번엔 내가 따를 차례지. 두 손이지?
 
 126. PARK: Two hands, thank you, 형님. Mr. Kowalski, Sam, now the big thing, and I will say it myself.
@@ -417,13 +417,13 @@
 134. PARK: Big things start small. Tonight, only a handshake, and tomorrow a paper, not a contract, but a promise to keep talking.
     박 대표: 큰 일은 작게 시작해요. 오늘 밤엔 악수만, 내일은 종이 한 장. 계약서 말고, 계속 얘기하자는 약속이요.
 
-135. STAN: A handshake deal is how it used to work, so, Sam, shake the man's hand.
+135. STAN: A handshake deal is how it used to work. Sam, shake the man's hand.
     스탠: 악수로 하는 약속이라, 옛날엔 다 그렇게 했지. 샘, 이분 손 잡아라.
 
 136. SAM: Good morning, everybody, gather around Betsy. We have guests, so be on your best behavior, Earl.
     샘: 다들 좋은 아침. 베치 앞으로 모여. 손님 계시니까 예의 바르게 해요, 얼.
 
-137. EARL: I'm always on my best behavior, and I even bowed to the press this morning, well, to Betsy, for practice.
+137. EARL: I'm always on my best behavior. I even bowed to the press this morning. Well, to Betsy, for practice.
     얼: 난 늘 예의 바르거든. 오늘 아침엔 프레스한테 인사도 했어. 아니, 베치한테, 연습으로.
 
 138. SAM: This is an MOU, a memorandum of understanding between Ferrox and Daesung Precision. In plain English, it's a written promise to keep working together, and most of it isn't legally binding, but it's a promise.

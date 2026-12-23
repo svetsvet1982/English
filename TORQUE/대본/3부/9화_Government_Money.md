@@ -15,8 +15,8 @@
 
 ## 대본
 
-001. TYLER: Did everybody see it? It's on every channel that the Pentagon just bought a piece of a rare-earth company.
-    타일러: 다들 봤어요? 국방부가 희토류 회사 지분을 샀다고 모든 채널에 나와요.
+001. TYLER: Did everybody see it? The Pentagon just bought a piece of a rare-earth company, and it's on every channel.
+    타일러: 다들 봤어요? 국방부가 방금 희토류 회사 지분을 샀대요. 모든 채널에 나와요.
 
 002. EARL: The Pentagon bought a company? Since when does the Pentagon buy companies?
     얼: 국방부가 회사를 샀다고? 언제부터 국방부가 회사를 사?
@@ -27,8 +27,8 @@
 004. SAM: Morning, everybody, gather around Betsy. I know there's news and we'll talk about it, but first things first. What spins today?
     샘: 다들 좋은 아침, 베치 앞으로 모여. 뉴스 있는 거 알고 얘기할 거야. 근데 먼저 할 것부터. 오늘 뭐 돌리지?
 
-005. EARL: We've got twenty-two hundred seat motor cores for Monterrey with the truck at noon, and eight hundred washer motors for Haverford. And Lupita sent a picture of her team, who hung a sign over their line that says "Metal don't lie."
-    얼: 몬테레이로 갈 시트 모터 코어 이천이백 개, 트럭은 정오. 해버퍼드 세탁기 모터 팔백 개. 그리고 루피타가 자기 팀 사진을 보냈는데, 라인 위에 "쇠는 거짓말 안 한다"는 현판을 걸었더라.
+005. EARL: We've got twenty-two hundred seat motor cores for Monterrey, and the truck leaves at noon. Then there are eight hundred washer motors for Haverford. And Lupita sent a picture of her team. They hung a sign over their line that says "Metal don't lie."
+    얼: 몬테레이로 갈 시트 모터 코어 이천이백 개고, 트럭은 정오에 떠. 그다음은 해버퍼드 세탁기 모터 팔백 개. 그리고 루피타가 자기 팀 사진을 보냈는데, 라인 위에 "쇠는 거짓말 안 한다"는 현판을 걸었더라.
 
 006. PATTY: Is it in English or in Spanish?
     패티: 영어로요, 스페인어로요?
@@ -49,7 +49,7 @@
     얼: 사람 여섯 명 더하고 더 큰 건물이 필요한데, 오늘은 피자로 할게.
 
 012. SAM: Then pizza it is. Now, Tyler, tell everybody the short version of what happened.
-    샘: 그럼 피자로 하죠. 자, 타일러, 무슨 일인지 다들한테 짧게 말해 줘.
+    샘: 그럼 피자로 하죠. 자, 타일러, 무슨 일인지 모두한테 짧게 말해 줘.
 
 013. TYLER: The short version is that the Defense Department is putting hundreds of millions of dollars into the only big rare-earth mine in the country, and in return, they become the biggest shareholder.
     타일러: 짧게 말하면, 국방부가 미국에 하나뿐인 큰 희토류 광산 회사에 수억 달러를 넣고, 그 대가로 최대 주주가 된대요.
@@ -75,7 +75,7 @@
 020. WEN: I'm not being dramatic, I'm being accurate. The government just decided that the answer to the magnet problem is more rare-earth magnets made in America, not fewer rare-earth magnets.
     웬: 극적으로 말하는 게 아니라 정확하게 말하는 거예요. 정부가 방금 자석 문제의 답은 희토류 자석을 줄이는 게 아니라 미국에서 만든 희토류 자석을 늘리는 거라고 정했어요.
 
-021. EARL: Is that so bad, with an American mine, American magnets, and American jobs? It sounds like what everybody's been yelling about for twenty years.
+021. EARL: Is that so bad? It's an American mine, American magnets, and American jobs. It sounds like what everybody's been yelling about for twenty years.
     얼: 그게 그렇게 나빠? 미국 광산, 미국 자석, 미국 일자리잖아. 다들 20년 동안 외쳐 온 거 같은데.
 
 022. WEN: It's not bad, Earl, it's actually smart. A country should be able to make its own magnets, and I've been saying that since December. I'm just saying they bet on the other horse.
@@ -147,8 +147,8 @@
 044. WEN: Piece two is a price floor, which in plain English means the government promises the company a minimum price. If the market price of rare earths falls below that line, the government pays the difference.
     웬: 두 번째 조각은 가격 하한이에요. 쉽게 말하면 정부가 회사에 최저 가격을 약속하는 거죠. 희토류 시장 가격이 그 선 밑으로 떨어지면 정부가 차액을 메워 줘요.
 
-045. SAM: Why would the price fall, when everybody wants rare earths right now?
-    샘: 지금 다들 희토류를 원하는데 가격이 왜 떨어져요?
+045. SAM: Why would the price fall? Everybody wants rare earths right now.
+    샘: 가격이 왜 떨어져요? 지금 다들 희토류를 원하는데요.
 
 046. WEN: Because China can drop it whenever it wants, and they've done it for thirty years. When someone outside China tries to start a rare-earth business, the price suddenly falls and the new business dies. The floor stops that.
     웬: 중국이 원할 때마다 떨어뜨릴 수 있으니까요. 30년 동안 그래 왔어요. 중국 밖의 누가 희토류 사업을 시작하려고 하면 갑자기 가격이 떨어지고 새 사업은 죽어요. 하한이 그걸 막는 거예요.
@@ -183,11 +183,11 @@
 056. GLORIA: It depends who you ask. Some people say it's smart, because a country needs magnets and the market alone won't build a mine. Other people say the government shouldn't pick winners at all, it should just set the rules and let everybody compete.
     글로리아: 누구한테 묻느냐에 달렸지. 어떤 사람들은 나라엔 자석이 필요하고 시장만으론 광산을 못 지으니까 똑똑하다고 해. 다른 사람들은 정부가 아예 승자를 고르지 말고 규칙만 정해서 다 같이 경쟁하게 해야 한다고 하고.
 
-057. SAM: What do you think, Gloria, and I mean you, not the people on TV?
+057. SAM: What do you think, Gloria? I mean you, not the people on TV.
     샘: 글로리아는 어떻게 생각해요? TV에 나오는 사람들 말고 글로리아 생각이요.
 
 058. GLORIA: I spent twenty-five years at a bank saying no to people because they didn't have collateral, and now the government is the collateral. I don't know how I feel about that yet. I'm still deciding.
-    글로리아: 난 25년 동안 은행에서 담보가 없다는 이유로 사람들한테 안 된다고 했는데, 이제 정부가 담보가 되네. 그걸 어떻게 느끼는지 아직 모르겠어. 아직 정하는 중이야.
+    글로리아: 난 25년 동안 은행에서 담보가 없다는 이유로 사람들한테 안 된다고 했는데, 이제 정부가 담보가 되네. 그게 어떤 기분인지 아직 모르겠어. 아직 정하는 중이야.
 
 059. WEN: I think it's a good deal for that company and a good deal for the country, and a warning for us.
     웬: 전 그 회사한테도 나라한테도 좋은 거래라고 생각해요. 그리고 우리한텐 경고고요.
@@ -195,8 +195,8 @@
 060. TYLER: What kind of warning, Dr. Liu?
     타일러: 어떤 경고요, 박사님?
 
-061. WEN: In two or three years, there will be American rare-earth magnets made with government money at a guaranteed price. Then what's our advantage, when "we don't need China" stops being special?
-    웬: 2, 3년 뒤엔 정부 돈으로 보장된 가격에 만든 미국산 희토류 자석이 생겨요. 그럼 "우린 중국이 필요 없다"는 게 더 이상 특별하지 않을 때 우리 장점이 뭐예요?
+061. WEN: In two or three years, there will be American rare-earth magnets made with government money at a guaranteed price. When "we don't need China" stops being special, what's our advantage?
+    웬: 2, 3년 뒤엔 정부 돈으로 보장된 가격에 만든 미국산 희토류 자석이 생겨요. "우린 중국이 필요 없다"는 게 더 이상 특별하지 않게 되면 우리 장점이 뭐예요?
 
 062. SAM: Then we need a better reason than "we don't need China."
     샘: 그럼 "중국이 필요 없다"보다 더 나은 이유가 필요하겠네요.
@@ -213,7 +213,7 @@
 066. SAM: Here's what bothers me. That company got a phone call from the Pentagon, and nobody's ever called us. How does a company get on that list?
     샘: 제가 신경 쓰이는 건 이거예요. 그 회사는 국방부한테서 전화를 받았는데, 우린 아무도 전화한 적이 없잖아요. 어떻게 그 명단에 올라가요?
 
-067. GLORIA: Because nobody in Washington knows we exist, baby, since we're a seventy-person company in Moraine that makes washing machine motors.
+067. GLORIA: Because nobody in Washington knows we exist, baby. We're a seventy-person company in Moraine that makes washing machine motors.
     글로리아: 워싱턴에선 아무도 우리가 있는 줄 모르니까, 얘. 우린 모레인에서 세탁기 모터 만드는 70명짜리 회사잖아.
 
 068. SAM: It's eighty-one people as of Monday.
@@ -228,7 +228,7 @@
 071. SAM: Call her today and ask her for fifteen minutes.
     샘: 오늘 전화해서 15분만 달라고 해.
 
-072. TYLER: Copy that, and everybody wants fifteen minutes this summer.
+072. TYLER: Copy that. Everybody wants fifteen minutes this summer.
     타일러: 접수. 올여름엔 다들 15분을 원하네요.
 
 073. WEN: Sam, before you call her, can I say something just between us?
@@ -244,7 +244,7 @@
     샘: 웬, 오하이오에서 17년 살았고, 영주권도 있고, 이 나라에서 실제로 작동하는 유일한 희토류 프리 모터를 만들었잖아요.
 
 077. WEN: I know what I did. I'm telling you what they'll see first, and before they see the rotor, they'll see my name. I'm not saying don't call, I'm saying know what you're calling into.
-    웬: 제가 뭘 했는지는 알아요. 그쪽이 먼저 뭘 볼지 말하는 거예요. 로터를 보기 전에 제 이름을 볼 거예요. 전화하지 말라는 게 아니라, 뭘 향해 전화하는지 알고 하라는 거예요.
+    웬: 제가 뭘 했는지는 알아요. 그쪽이 먼저 뭘 볼지 말하는 거예요. 로터를 보기 전에 제 이름을 볼 거예요. 전화하지 말라는 게 아니라, 전화하면 무슨 일이 벌어질지 알고 하라는 거예요.
 
 078. SAM: Then they'll see the best engineer in Ohio, and if anybody has a problem with that, they'll have a problem with me.
     샘: 그럼 오하이오 최고의 엔지니어를 보게 되겠죠. 그게 문제라는 사람이 있으면 저랑 문제가 생기는 거고요.
@@ -256,7 +256,7 @@
     샘: 두고 봐요, 웬.
 
 081. KAYLA: Hi, Sam Kowalski. I have exactly fifteen minutes between a meeting about corn and a meeting about bridges, and Tyler said it's about the Pentagon deal.
-    케일라: 안녕하세요, 샘 코왈스키. 옥수수 회의랑 다리 회의 사이에 딱 15분 있어요. 타일러 말로는 국방부 거래 얘기라던데요.
+    케일라: 안녕하세요, 샘 코왈스키 씨. 옥수수 회의랑 다리 회의 사이에 딱 15분 있어요. 타일러 말로는 국방부 거래 얘기라던데요.
 
 082. SAM: Thank you, Kayla, and yes, we saw the news. My question is simple. How does a company like ours get on that list?
     샘: 고마워요, 케일라. 네, 뉴스 봤어요. 질문은 간단해요. 우리 같은 회사는 어떻게 그 명단에 올라가요?
@@ -270,8 +270,8 @@
 085. KAYLA: You're not late, you're just not in the movie yet. Right now nobody in the Defense Department has heard of Ferrox, and you need to get on their radar.
     케일라: 늦은 게 아니라 아직 영화에 안 나왔을 뿐이에요. 지금 국방부에선 아무도 Ferrox를 몰라요. 그쪽 레이더에 잡혀야 해요.
 
-086. GLORIA: On the radar, but what does that mean, practically? Do we call someone, or do we buy an ad?
-    글로리아: 레이더에 잡힌다라, 근데 실제로는 무슨 뜻이야? 누구한테 전화해, 아니면 광고를 사?
+086. GLORIA: On the radar. But what does that mean, practically? Do we call someone, or do we buy an ad?
+    글로리아: 레이더에 잡힌다라. 근데 실제로는 무슨 뜻이야? 누구한테 전화해, 아니면 광고를 사?
 
 087. KAYLA: Please don't buy an ad. Practically, it means the right people know your name before they need you. Then when the next crisis hits, and it will, somebody says, "What about that company in Ohio?"
     케일라: 제발 광고는 사지 마세요. 실제로는 필요해지기 전에 적절한 사람들이 그쪽 이름을 알고 있는 거예요. 그럼 다음 위기가 오면, 반드시 와요, 누군가 "그 오하이오 회사는 어때?"라고 말하는 거죠.
@@ -288,20 +288,20 @@
 091. KAYLA: Step one is to write a real letter, two pages and no more. Say who you are, what you make, why it matters, and what you've already done without any government help. That last part matters most.
     케일라: 1단계는 진짜 편지를 쓰는 거예요. 두 쪽, 그 이상은 안 돼요. 누구인지, 뭘 만드는지, 왜 중요한지, 그리고 정부 도움 없이 이미 뭘 해냈는지 쓰세요. 마지막이 제일 중요해요.
 
-092. SAM: Why the last part, when I'd think they'd want the money part first?
+092. SAM: Why the last part? I'd think they'd want the money part first.
     샘: 왜 마지막이요? 돈 얘기를 먼저 듣고 싶어 할 줄 알았는데요.
 
 093. KAYLA: Because everybody in Washington is asking for money. Almost nobody shows up and says, "We already did this ourselves, so here's how you can help us do more." That gets read.
     케일라: 워싱턴에선 다들 돈을 달라고 하니까요. "우린 이미 이걸 우리 힘으로 해냈으니 더 하게 도와주세요"라고 말하는 사람은 거의 없어요. 그런 건 읽혀요.
 
-094. GLORIA: Who do we send it to, and does the Pentagon have a mailbox?
+094. GLORIA: Who do we send it to? Does the Pentagon have a mailbox?
     글로리아: 누구한테 보내? 국방부에 우편함이 있어?
 
 095. KAYLA: Send it to me first, and I'll fix your grammar and your tone. Then the Senator's office will send it to Defense and Commerce with a note on top. A note from a Senator's office gets opened, and a letter from Moraine gets lost.
     케일라: 저한테 먼저 보내세요. 문법이랑 말투를 고쳐 드릴게요. 그다음에 의원실이 메모를 붙여서 국방부랑 상무부에 보낼 거예요. 상원의원실 메모가 붙으면 열리고, 모레인에서 온 편지는 사라지거든요.
 
-096. SAM: Is that how it works, that you need a note to get your letter opened?
-    샘: 그렇게 돌아가는 거예요? 편지가 열리려면 메모가 있어야 해요?
+096. SAM: Is that how it works? You need a note just to get your letter opened?
+    샘: 그렇게 돌아가는 거예요? 편지 하나 열어 보게 하려 해도 메모가 있어야 해요?
 
 097. KAYLA: That's how it works, Sam, and I didn't build the system, I just know where the doors are.
     케일라: 그렇게 돌아가요, 샘. 시스템을 제가 만든 건 아니고, 문이 어디 있는지 알 뿐이에요.
@@ -330,7 +330,7 @@
 105. KAYLA: I can't tell you. Okay, I have four minutes left, and step three is the important one. Be careful what you ask for.
     케일라: 말 못 해요. 좋아요, 4분 남았는데 3단계가 중요해요. 뭘 요구하는지 조심하세요.
 
-106. SAM: What do you mean, when we'd be asking for help, not trouble?
+106. SAM: What do you mean? We'd be asking for help, not trouble.
     샘: 무슨 뜻이에요? 우린 골칫거리가 아니라 도움을 달라는 건데요.
 
 107. KAYLA: When the government gives a company money, it usually wants something back, like an equity stake, a seat at the table, or rules about who you can sell to. Sometimes that's fine, and sometimes it's the price of your independence.
@@ -378,8 +378,8 @@
 121. SAM: A chance, a test, to let us show them what the motor can do. If they like it, they can buy it, like Frank did and like Nina did, as customers, not owners.
     샘: 기회, 시험이요. 모터가 뭘 할 수 있는지 보여 주게 해 달라고요. 마음에 들면 사면 되고요. 프랭크처럼, 니나처럼, 주인 말고 고객으로요.
 
-122. GLORIA: Customers, not owners, okay, and that I can put in green.
-    글로리아: 주인 말고 고객이라, 좋아. 그건 초록색으로 쓸 수 있겠네.
+122. GLORIA: Customers, not owners. Okay, that I can put in green.
+    글로리아: 주인 말고 고객이라. 좋아, 그건 초록색으로 쓸 수 있겠네.
 
 123. WEN: And what if they want more, like owning a piece the way they did with that mine?
     웬: 그쪽이 더 원하면요? 그 광산처럼 지분을 갖고 싶어 하면요?
@@ -408,14 +408,14 @@
 131. SAM: "Dear Sir or Madam, my name is Sam Kowalski, and I make motors."
     샘: "담당자님께, 제 이름은 샘 코왈스키이고, 저는 모터를 만듭니다."
 
-132. LILY: That's boring, Dad, and I'm sorry, but it is.
+132. LILY: That's boring, Dad. I'm sorry, but it is.
     릴리: 지루해, 아빠. 미안한데 진짜 그래.
 
 133. SAM: Then you write the first sentence.
     샘: 그럼 네가 첫 문장 써 봐.
 
 134. LILY: Okay, start with the plant in Chicago and the people who went home, because that's why it matters. Then say what you did, and after that say what you need.
-    릴리: 좋아, 시카고 공장이랑 집에 간 사람들로 시작해. 그게 왜 중요한지니까. 그다음에 아빠가 뭘 했는지 말하고, 그 뒤에 뭐가 필요한지 말해.
+    릴리: 좋아, 시카고 공장이랑 집에 간 사람들로 시작해. 그게 왜 중요한지 보여 주니까. 그다음에 아빠가 뭘 했는지 말하고, 그 뒤에 뭐가 필요한지 말해.
 
 135. SAM: Where did you learn that?
     샘: 그거 어디서 배웠어?

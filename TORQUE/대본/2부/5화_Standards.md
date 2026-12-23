@@ -42,7 +42,7 @@
 009. SAM: Last week, Washington said it's going to review the efficiency standards for home appliances like washing machines, dryers, and air conditioners, and some of the rules might be delayed or even rolled back.
     샘: 지난주에 워싱턴이 세탁기, 건조기, 에어컨 같은 가전제품 효율 기준을 재검토하겠다고 했어. 일부 규정은 연기되거나 철회될 수도 있대.
 
-010. DARNELL: Is that bad for us? Honestly, I thought fewer rules was good for small companies.
+010. DARNELL: Is that bad for us? Honestly, I thought fewer rules were good for small companies.
     대넬: 그게 우리한테 안 좋은 거예요? 솔직히 전 규제가 줄면 작은 회사한테 좋은 줄 알았는데요.
 
 011. SAM: Sometimes it is, and that's a fair question. Wen, can you explain what the standard actually is?
@@ -85,12 +85,12 @@
     타일러: 그럼 우린 뭐가 맞는데요?
 
 024. SAM: We're right that we built a better motor because the rules said it had to be better, and now the rules might change in the middle of the game.
-    샘: 우리는 규정이 더 좋아야 한다고 해서 더 좋은 모터를 만들었다는 게 맞지. 그리고 이제 경기 도중에 규칙이 바뀔 수도 있다는 거고.
+    샘: 우린 규정이 더 나은 걸 요구해서 더 나은 모터를 만들었어. 그건 맞지. 근데 이제 경기 도중에 규칙이 바뀔 수도 있다는 거고.
 
-025. GLORIA: Which is the part that worries me, not the rule but the change. You can plan for strict and you can plan for easy, but you can't plan for "maybe."
+025. GLORIA: That's the part that worries me: not the rule, but the change. You can plan for strict and you can plan for easy, but you can't plan for "maybe."
     글로리아: 내가 걱정하는 게 그 부분이야. 규정이 아니라 변경. 엄격한 것도 느슨한 것도 대비할 수 있지만, '어쩌면'은 대비를 못 해.
 
-026. EARL: So what do we do, write a letter to the government, like that ever works?
+026. EARL: So what do we do? Write a letter to the government, like that ever works?
     얼: 그래서 어쩌자고? 정부에 편지라도 써? 그게 퍽이나 통하겠다.
 
 027. SAM: Actually, I already did, sort of. I filled out the contact form on our senator's website on Friday.
@@ -156,7 +156,7 @@
 047. SAM: That's fine, and please call me Sam. I have Dr. Wen Liu here, our CTO.
     샘: 괜찮아요, 샘이라고 불러 주세요. 여기 우리 CTO 웬 리우 박사도 있어요.
 
-048. KAYLA: Hi, Dr. Liu. Okay, I read your message about a company in Dayton that makes motors with no rare earths and all its supply outside China. Is that accurate?
+048. KAYLA: Hi, Dr. Liu. Okay, I read your message about a company in Dayton that makes motors with no rare earths and a supply chain entirely outside China. Is that accurate?
     케일라: 안녕하세요, 리우 박사님. 좋아요, 메시지 읽었어요. 데이턴에서 희토류 없이 모터를 만들고 공급망은 전부 중국 밖인 회사. 정확한가요?
 
 049. WEN: It's accurate, with ferrite magnets from Indiana and Japan, steel from Pittsburgh, and copper from Arizona and Chile.
@@ -201,10 +201,10 @@
 062. KAYLA: Exactly, a short letter with facts, numbers, and jobs. Send it to the agency and send a copy to us, and I'll make sure it gets read by someone who isn't an intern.
     케일라: 바로 그거예요. 사실, 숫자, 일자리가 담긴 짧은 편지요. 기관에 보내고 우리한테도 사본을 보내 주시면, 인턴 아닌 사람이 읽게 할게요.
 
-063. SAM: Can I ask you something directly: where does the senator stand on rolling back the standards?
+063. SAM: Can I ask you something directly? Where does the senator stand on rolling back the standards?
     샘: 하나 직접 여쭤봐도 될까요? 기준 철회에 대해 의원님은 어느 쪽이세요?
 
-064. KAYLA: Honestly, it's not decided. Some Ohio companies want the rollback because compliance is expensive, and they have a point, while others, like you, invested to meet the standard, and my boss represents both of you.
+064. KAYLA: Honestly, it's not decided. Some Ohio companies want the rollback because compliance is expensive, and they have a point. Others, like you, invested to meet the standard, and my boss represents both of you.
     케일라: 솔직히 정하지 않으셨어요. 규정 준수에 돈이 많이 들어서 철회를 원하는 오하이오 회사들도 있고, 그 말에도 일리가 있죠. 그쪽처럼 기준 맞추려고 투자한 회사들도 있고요. 의원님은 양쪽 다 대표하세요.
 
 065. SAM: That's fair, and I'm not asking you to pick our side.
@@ -213,10 +213,10 @@
 066. KAYLA: Good, because I can't. But I can make sure your side is in the room, which most small companies never are.
     케일라: 다행이에요, 전 그럴 수 없거든요. 근데 그쪽 입장이 그 방 안에 있게는 해 드릴 수 있어요. 작은 회사들은 대부분 거기 끼지도 못하거든요.
 
-067. WEN: What makes a letter like this useful, and what do people in your office actually read?
+067. WEN: What makes a letter like this useful? What do people in your office actually read?
     웬: 이런 편지는 뭐가 있어야 쓸모 있어요? 의원실 사람들은 실제로 뭘 읽어요?
 
-068. KAYLA: Three things. One, specific numbers, not adjectives. Don't say "much more efficient," say "uses this many kilowatt-hours less per year." Two, real jobs in real towns, and three, what happens if the rule changes.
+068. KAYLA: Three things. One, specific numbers, not adjectives. Don't say "much more efficient," say "uses this many kilowatt-hours less per year." Two, real jobs in real towns. Three, what happens if the rule changes.
     케일라: 세 가지요. 하나, 형용사 말고 구체적인 숫자. "훨씬 효율적"이라고 하지 말고 "연간 몇 킬로와트시 덜 쓴다"고 하세요. 둘, 실제 동네의 실제 일자리. 셋, 규정이 바뀌면 무슨 일이 생기는지.
 
 069. SAM: And should we say the standard should stay exactly as it is?
@@ -304,7 +304,7 @@
     도나: 커피 넷, 박사님 차 하나, 그리고 체리 파이 한 조각에 포크 넷. 너희가 어떻게 나눠 먹는지 아니까.
 
 097. GLORIA: Donna, you're a saint.
-    글로리아: 도나, 당신은 성녀야.
+    글로리아: 도나, 넌 천사야.
 
 098. DONNA: I'm a waitress, honey, which is the same thing with worse shoes. What are you writing? It looks serious.
     도나: 웨이트리스야, 얘. 같은 건데 신발만 더 나쁘지. 뭐 써? 심각해 보이네.
@@ -318,7 +318,7 @@
 101. SAM: I'll put it in the footnotes, Donna.
     샘: 각주에 넣을게요, 도나.
 
-102. GLORIA: Okay, Kayla said three things, numbers, jobs, and what happens if the rule changes, so, Wen, numbers first.
+102. GLORIA: Okay, Kayla said three things: numbers, jobs, and what happens if the rule changes. Wen, numbers first.
     글로리아: 좋아. 케일라가 숫자, 일자리, 규정이 바뀌면 생기는 일, 세 가지랬지. 웬, 숫자부터.
 
 103. WEN: Our washer motor uses about eighteen percent less energy than a typical motor at the same price. For a family, that's about thirty kilowatt-hours a year, and across two hundred thousand machines, it's six million kilowatt-hours every year.
@@ -345,7 +345,7 @@
 110. GLORIA: "Up to" is fine. Lawyers love "up to."
     글로리아: "최대"면 좋아. 변호사들은 '최대'를 좋아하지.
 
-111. TYLER: And the third thing, what if it changes?
+111. TYLER: And the third thing? What happens if the rule changes?
     타일러: 그리고 세 번째는요? 규정이 바뀌면요?
 
 112. SAM: This is where I want to do what Darnell said. I don't want to write, "Please protect us from cheaper competitors." That's not fair, and honestly, it's a little embarrassing.
@@ -360,7 +360,7 @@
 115. GLORIA: Ooh, "punish the people who started running early," I like that.
     글로리아: 오, "일찍 출발한 사람들을 벌주는 거다." 그거 좋다.
 
-116. TYLER: And what about Darnell's uncle, the HVAC guy, who'd say the rules change too fast and cost too much?
+116. TYLER: And what about Darnell's uncle, the HVAC guy? He'd say the rules change too fast and cost too much.
     타일러: 그럼 대넬 삼촌, 냉난방 하시는 분은요? 그분은 규정이 너무 빨리 바뀌고 돈이 너무 많이 든다고 하실 텐데요.
 
 117. SAM: He's right too, so we say it. Small companies need rules that are clear, stable, and not rewritten every four years. Whatever the standard is, keep it steady, a level playing field.
@@ -378,7 +378,7 @@
 121. DONNA: More coffee? You've been staring at that napkin for twenty minutes.
     도나: 커피 더? 그 냅킨만 20분째 쳐다보고 있잖아.
 
-122. SAM: Yes, please. Donna, can I ask you something: if a washing machine cost thirty dollars more but used less electricity, would you buy it?
+122. SAM: Yes, please. Donna, can I ask you something? If a washing machine cost thirty dollars more but used less electricity, would you buy it?
     샘: 네, 주세요. 도나, 하나 물어봐도 돼요? 세탁기가 30달러 더 비싼데 전기를 덜 쓰면 사실 거예요?
 
 123. DONNA: Thirty dollars? Honey, that's two good tip nights. Would it stop eating my socks?
@@ -433,7 +433,7 @@
     샘: 그쪽 거래처 매장에 있던 일흔네 살 해럴드라는 분이요. 그리고 우리 CFO가 기절 안 했으니까 제안하는 거예요.
 
 140. GARY: Huh, ten years, that's not nothing. The Mexico company offers two.
-    개리: 허, 10년이라. 그거 별거 아닌 게 아니네요. 멕시코 회사는 2년이에요.
+    개리: 허, 10년이라. 그건 무시 못 하겠네요. 멕시코 회사는 2년이에요.
 
 141. SAM: Then put that in front of your CEO, ten years versus two, and tell him our samples will be on your bench next week.
     샘: 그럼 10년 대 2년, 그걸 CEO 앞에 내놓으세요. 그리고 우리 샘플이 다음 주에 그쪽 시험대에 올라간다고 전해 주세요.
@@ -444,7 +444,7 @@
 143. SAM: You asked for early. The Korean steel arrives on Monday, and if it passes our test on Wednesday, the samples ship Friday.
     샘: 일찍 해 달라고 하셨잖아요. 한국 강판이 월요일에 도착하고, 수요일에 우리 시험 통과하면 샘플은 금요일에 출발해요.
 
-144. GARY: Korean steel? Why Korean, and what happened to Pittsburgh?
+144. GARY: Korean steel? Why Korean? What happened to Pittsburgh?
     개리: 한국 강판이요? 왜 한국이에요? 피츠버그는 어떻게 하고요?
 
 145. SAM: Pittsburgh is for our bike motors, but for two hundred thousand washers, we needed a bigger partner.
@@ -456,7 +456,7 @@
 147. SAM: I know, and we're already doing the math.
     샘: 알아요. 이미 계산하고 있어요.
 
-148. GARY: Do it twice, and good night, Sam.
+148. GARY: Do it twice. Good night, Sam.
     개리: 두 번 하세요. 잘 자요, 샘.
 
 149. GLORIA: Was that Gary? You look like a man who just found out he's in a race nobody told him about.

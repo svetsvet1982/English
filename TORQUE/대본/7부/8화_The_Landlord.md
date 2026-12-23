@@ -22,7 +22,7 @@
     토니: 필은 12년째 내 손님이야. 짜긴 한데, 돈은 내.
 
 003. PHIL: That's the nicest thing Tony's ever said about me.
-    필: 그게 토니가 나한테 한 말 중에 제일 좋은 말이네요.
+    필: 그게 토니가 저한테 한 말 중에 제일 좋은 말이네요.
 
 004. SAM: Thanks for having us, Mr. Dorsey, and Tony said you have a project.
     샘: 초대해 주셔서 고마워요, 도시 씨. 토니 말로는 프로젝트가 있다던데요.
@@ -45,13 +45,13 @@
 010. PHIL: That's what Tony told me. So I want to replace everything with one through-the-wall heat pump in every apartment. Northfield makes one that Tony likes.
     필: 토니가 그렇게 말해 줬어요. 그래서 전부 바꾸고 싶어요. 집마다 벽 관통형 히트펌프 하나씩이요. 노스필드에서 나오는데 토니가 좋아하더라고요.
 
-011. TONY: It's Northfield's compact unit from Gwen's team, which is a good box, and she says they'd use your fan motor in it, Sam, if the price works.
+011. TONY: It's Northfield's compact unit, from Gwen's team. It's a good box, and she says they'd use your fan motor in it, Sam, if the price works.
     토니: 노스필드 소형 장비야. 그웬 팀 거. 좋은 상자지. 그웬 말로는 가격만 맞으면 거기 네 팬 모터를 쓰겠대, 샘.
 
 012. GLORIA: How much is the whole project, Phil?
     글로리아: 프로젝트 전체가 얼마예요, 필?
 
-013. PHIL: Tony's estimate, installed, is about one point four million, or seven thousand eight hundred per apartment, and last year, with the tax credits, it would've been less.
+013. PHIL: Tony's estimate, installed, is about one point four million, or seven thousand eight hundred per apartment. Last year, with the tax credits, it would've been less.
     필: 토니 견적으로 설치까지 140만 달러쯤이에요. 세대당 7,800이요. 작년엔 세액공제가 있어서 더 쌌을 거예요.
 
 014. GLORIA: And how are you paying for it?
@@ -90,8 +90,8 @@
 025. SAM: Have you asked your tenants about this?
     샘: 세입자들한테는 물어보셨어요?
 
-026. PHIL: I sent a letter, and there's a meeting at noon in the community room that the tenant association asked for, whose president is, let's say, energetic.
-    필: 편지를 보냈어요. 정오에 주민 회의실에서 모임이 있어요. 세입자 협회가 요청했죠. 회장이, 뭐랄까, 기운이 넘쳐요.
+026. PHIL: I sent a letter, and the tenant association asked for a meeting at noon in the community room. Their president is, let's say, energetic.
+    필: 편지를 보냈어요. 세입자 협회가 요청해서 정오에 주민 회의실에서 모임이 있어요. 회장이, 뭐랄까, 기운이 넘쳐요.
 
 027. TONY: That'll be Yvonne.
     토니: 이본이구나.
@@ -123,7 +123,7 @@
 036. SAM: That's true. Let me go to the meeting before I decide what I am.
     샘: 맞아요. 그러니까 제가 뭔지 정하기 전에 그 모임에 가 볼게요.
 
-037. PHIL: You want to go to the tenant meeting, when nobody from the vendor side ever goes?
+037. PHIL: You want to go to the tenant meeting? Nobody from the vendor side ever goes.
     필: 세입자 모임에 가겠다고요? 공급업체 쪽에선 아무도 안 가는데요?
 
 038. GLORIA: Then we'll be the first, and I'll bring cookies.
@@ -183,7 +183,7 @@
 056. GLORIA: That's what I just told your landlord, in those exact words.
     글로리아: 내가 방금 너네 건물주한테 한 말이 그거야. 딱 그 말로.
 
-057. YVONNE: Then you're still smart. Who else wants to talk? Mrs. Haynes is nodding, and she's eighty-one, and she can't afford ninety-five dollars, she can't even afford nine.
+057. YVONNE: Then you're still smart. Who else wants to talk? Mrs. Haynes is nodding. She's eighty-one, and she can't afford ninety-five dollars. She can't even afford nine.
     이본: 그럼 아직 똑똑하네. 또 누구? 헤인스 할머니가 고개 끄덕이시네. 여든한 살이셔. 95달러는 못 내. 9달러도 못 내셔.
 
 058. SAM: Can I ask a question? Does anybody actually want the heat pumps?
@@ -231,8 +231,8 @@
 072. GLORIA: The choir director had ears, and that's all I'll say.
     글로리아: 성가대 지휘자한테 귀가 있었던 거지. 더는 말 안 할래.
 
-073. DESHAWN: Mr. Kowalski, can I ask you something? Why do you care, when you're selling motors and you get paid either way?
-    드숀: 코왈스키 씨, 하나 물어봐도 돼요? 왜 신경 쓰세요? 모터 파는 사람이잖아요. 어느 쪽이든 돈 받잖아요.
+073. DESHAWN: Mr. Kowalski, can I ask you something? Why do you care? You sell motors, and you get paid either way.
+    드숀: 코왈스키 씨, 하나 물어봐도 돼요? 왜 신경 쓰세요? 모터 파는 분이잖아요. 어느 쪽이든 돈 받잖아요.
 
 074. SAM: Honestly, my father got laid off in 2008, and for a few years the first of the month scared him. I remember the kitchen table, and I don't want to be the reason somebody's kitchen table gets scary.
     샘: 솔직히요? 우리 아버지가 2008년에 해고됐어요. 몇 년 동안 매달 1일이 아버지를 겁먹게 했죠. 그 식탁이 기억나요. 누군가의 식탁이 무서워지는 이유가 제가 되고 싶진 않아요.
@@ -252,8 +252,8 @@
 079. SAM: She rented it?
     샘: 세 들어 사셨어요?
 
-080. GLORIA: She rented it, and she never owned anything except a sewing machine and a Buick. The landlord was a decent man named Mr. Abernathy, who was also a man who raised the rent every single June.
-    글로리아: 세 들어 살았지. 재봉틀이랑 뷰익 말고는 가진 게 없었어. 집주인은 애버내시 씨라고, 괜찮은 사람이었어. 그리고 매년 6월마다 꼬박꼬박 월세를 올리는 사람이기도 했지.
+080. GLORIA: She rented it, and she never owned anything except a sewing machine and a Buick. The landlord was a decent man named Mr. Abernathy, and he raised the rent every single June.
+    글로리아: 세 들어 살았지. 재봉틀이랑 뷰익 말고는 가진 게 없었어. 집주인은 애버내시 씨라고, 괜찮은 사람이었어. 그리고 매년 6월마다 꼬박꼬박 월세를 올렸지.
 
 081. SAM: Every June?
     샘: 매년 6월마다요?
@@ -267,7 +267,7 @@
 084. GLORIA: Nobody knows that. Don't tell Tyler, he'll make a T-shirt.
     글로리아: 아무도 몰라. 타일러한텐 말하지 마. 티셔츠 만들 거야.
 
-085. SAM: So what do I do, when if I say no to Phil the tenants get nothing, and if I say yes, we help him raise rents?
+085. SAM: So what do I do? If I say no to Phil, the tenants get nothing, and if I say yes, we help him raise rents.
     샘: 그럼 전 어떡해요? 필한테 안 된다고 하면 세입자들은 아무것도 못 받고, 된다고 하면 우리가 월세 올리는 걸 돕는 거잖아요.
 
 086. GLORIA: That's a false choice, baby. Those aren't the only two doors. Yvonne gave you the third door: start with fair and work backward.
@@ -285,7 +285,7 @@
 090. GLORIA: Split the savings fifty-fifty. Everybody comes out ahead, and nobody comes out rich.
     글로리아: 절약분을 반반 나누는 거야. 다들 이득이고, 아무도 부자는 안 되지.
 
-091. SAM: But how do you know what each apartment saves, when it's different for every unit and a corner apartment loses more heat?
+091. SAM: But how do you know what each apartment saves? It's different for every unit, and a corner apartment loses more heat.
     샘: 근데 집마다 얼마 아끼는지 어떻게 알아요? 세대마다 다르고, 모퉁이 집은 열이 더 빠지잖아요.
 
 092. GLORIA: You measure it with their old bills from the last two years, since the utility has the records. After one winter, you compare. Until then you start small, with twenty-five dollars, not ninety-five.
@@ -312,7 +312,7 @@
 099. SAM: And what does Ferrox do in all this?
     샘: 그럼 이 일에서 페록스는 뭘 해요?
 
-100. GLORIA: That's your decision, but here's an idea: you and Gwen sell the motors to this project at a lower margin, and Tony does the install at his slow-season price, which cuts the one point four.
+100. GLORIA: That's your decision, but here's an idea. You and Gwen sell the motors to this project at a lower margin, and Tony does the install at his slow-season price. That brings the one point four million down.
     글로리아: 그건 네가 정해. 근데 아이디어 하나 줄게. 너랑 그웬이 이 프로젝트엔 이윤을 낮춰서 모터를 팔고, 토니는 비수기 가격으로 설치하는 거야. 그럼 140만이 줄어.
 
 101. SAM: Wouldn't that be charity?
@@ -324,7 +324,7 @@
 103. SAM: You've done this before, haven't you?
     샘: 전에도 해 봤죠?
 
-104. GLORIA: In 2003, with a church roof, which is a different story but the same math.
+104. GLORIA: In 2003, with a church roof. It's a different story, but it's the same math.
     글로리아: 2003년에. 교회 지붕. 다른 얘기지만 같은 계산이야.
 
 105. SAM: And what about Mrs. Haynes, who's eighty-one and can't pay nine dollars?
@@ -390,7 +390,7 @@
 125. PHIL: Okay, I'm writing it all down.
     필: 네, 적고 있어요.
 
-126. GLORIA: One is to phase it, two buildings this fall with families and seniors first, for a smaller loan and smaller risk.
+126. GLORIA: One, phase it. Two buildings this fall, families and seniors first, with a smaller loan and smaller risk.
     글로리아: 하나. 단계적으로 해요. 올가을에 두 동, 가족이랑 노인 먼저. 대출도 작게, 위험도 작게.
 
 127. PHIL: My bank might like that, since smaller is easier to approve. What's two?
@@ -399,10 +399,10 @@
 128. GLORIA: Two, costs come down. Ferrox and Northfield hold prices for a reference project, and Tony cuts his install price twelve percent. And I fill out your utility rebate form myself, which is about fifteen percent.
     글로리아: 둘. 비용을 낮춰요. 페록스랑 노스필드가 레퍼런스 프로젝트로 가격을 유지하고, 토니가 설치비를 12퍼센트 깎고, 전력회사 환급 서류는 내가 직접 써요. 15퍼센트쯤이에요.
 
-129. PHIL: You'd fill out the form, when nobody fills out that form?
+129. PHIL: You'd fill out the form? Nobody fills out that form.
     필: 그 서류를 써 주신다고요? 아무도 그거 안 쓰는데요?
 
-130. GLORIA: I fill out every form. Three is the rent, with no increase until after the first winter except twenty-five dollars a month, and then you compare each apartment's bills with the last two years.
+130. GLORIA: I fill out every form. Three, the rent. There's no increase until after the first winter, except twenty-five dollars a month. Then you compare each apartment's bills with the last two years.
     글로리아: 난 서류는 다 써요. 셋. 월세. 첫 겨울 지날 때까진 월 25달러 말고는 안 올려요. 그다음에 세대별 요금을 지난 2년 치랑 비교하는 거예요.
 
 131. PHIL: And then what happens?
@@ -432,7 +432,7 @@
 139. PHIL: What face would that be?
     필: 무슨 표정이요?
 
-140. SAM: The one that says that with no rent clause in writing in the lease addendum, there are no motors.
+140. SAM: The one that says no rent clause in the lease addendum, in writing, means no motors.
     샘: 임대차 계약 부속서에 월세 조항을 서면으로 안 넣으면 모터도 없다는 표정이요.
 
 141. PHIL: You'd walk away from three hundred and sixty motors?
@@ -444,7 +444,7 @@
 143. TONY: He's not bluffing, Phil. I've seen his golf, and he has no bluff in him.
     토니: 허세 아니야, 필. 내가 저 사람 골프를 봤어. 허세라곤 없는 사람이야.
 
-144. PHIL: Okay, phase one is two buildings with split savings in writing, and if my bank says yes Wednesday, we have a deal.
+144. PHIL: Okay, phase one is two buildings, with split savings in writing. If my bank says yes on Wednesday, we have a deal.
     필: 좋아요. 1단계 두 동, 절약분 나누기는 서면으로. 수요일에 은행이 승인하면 계약하죠.
 
 145. GLORIA: And Yvonne signs off on the list of apartments with no increase.

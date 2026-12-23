@@ -96,11 +96,11 @@
 027. SAM: It's the state senate race, and both candidates want to come here.
     샘: 주 상원 선거인데, 후보 둘 다 여기 오고 싶대요.
 
-028. GLORIA: Lord, in an election year, a factory is a stage and every worker is an extra, and you know that, right?
+028. GLORIA: Lord. In an election year, a factory is a stage and every worker is an extra. You know that, right?
     글로리아: 세상에, 선거철엔 공장이 무대고 노동자는 다 엑스트라야. 알지?
 
 029. SAM: I know that. I'm going to tell everybody in the break room at nine-thirty, both shifts if we can.
-    샘: 알아요. 아홉 시 반에 휴게실에서 다들한테 말할 거예요. 가능하면 두 교대 다요.
+    샘: 알아요. 아홉 시 반에 휴게실에 다 모아 놓고 말할 거예요. 가능하면 두 교대 다요.
 
 030. GLORIA: Second shift is asleep, baby.
     글로리아: 2교대는 자고 있어, 얘.
@@ -117,7 +117,7 @@
 034. SAM: Today, without even asking?
     샘: 오늘? 묻지도 않고?
 
-035. TYLER: They're kind of asking. The subject line on both is "Confirming today," which is campaign for "we're coming anyway."
+035. TYLER: They're kind of asking. The subject line on both is "Confirming today," which is campaign-speak for "we're coming anyway."
     타일러: 일종의 묻는 거예요. 둘 다 제목이 '오늘 일정 확인'인데, 캠프 말로 "어쨌든 갑니다"란 뜻이죠.
 
 036. GLORIA: They found out about each other, and now nobody wants to be second.
@@ -177,8 +177,8 @@
 054. SAM: Both of them can visit, but neither gets a banner, and neither gets to stand in front of Betsy and say Ferrox is on their side, because we're not. We're on the side of the motor.
     샘: 둘 다 방문할 수 있지만, 누구도 현수막은 못 걸고, 베치 앞에 서서 페록스가 자기편이라고 말 못 해요. 우린 아니니까요. 우린 모터 편이에요.
 
-055. JAYDEN: Can I still volunteer, since my mom's going door-to-door for one of them?
-    제이든: 그래도 자원봉사는 해도 돼요? 우리 엄마가 그중 한 명 위해서 집집마다 돌아다니거든요.
+055. JAYDEN: My mom's going door-to-door for one of them. Can I still volunteer?
+    제이든: 우리 엄마가 그중 한 명 위해서 집집마다 돌아다니거든요. 저도 자원봉사는 해도 돼요?
 
 056. SAM: Of course, on your own time. Just don't wear the Ferrox shirt when you knock on doors, because the shirt doesn't vote.
     샘: 당연하죠, 근무 시간 외에요. 문 두드릴 때 페록스 셔츠만 입지 마요. 셔츠는 투표 안 하니까.
@@ -249,7 +249,7 @@
 078. TYLER: He says it's "just in case."
     타일러: "혹시 몰라서"래요.
 
-079. HALVORSEN: Sam Kowalski, Brent Halvorsen, and what an operation! I drive past this building every week and never knew what was inside. This is the Ohio story, right here.
+079. HALVORSEN: Sam Kowalski? Brent Halvorsen. What an operation! I drive past this building every week and never knew what was inside. This is the Ohio story, right here.
     핼버슨: 샘 코왈스키! 브렌트 핼버슨입니다. 대단한 곳이네요! 매주 이 건물 앞을 지나다니면서도 안에 뭐가 있는 줄 몰랐어요. 이게 바로 오하이오 이야기예요.
 
 080. SAM: Welcome, Senator, and thanks for coming, but the banner stays rolled up.
@@ -306,8 +306,8 @@
 097. SAM: It's a customer line, and that's all I'll say.
     샘: 고객 라인이에요. 제가 말씀드릴 건 그게 다예요.
 
-098. RUDDICK: Fine, Luke, point it at the window. Mr. Kowalski, I saw the clip from the utility hearing with your employee, Patty, and "Same woman" is the most honest thing anybody's said in this campaign.
-    러딕: 좋아요, 루크, 창문 쪽으로 돌려. 코왈스키 씨, 직원분 패티 씨 나온 전력 공청회 영상 봤어요. "같은 여자"는 이번 선거에서 누가 한 말 중에 제일 정직한 말이에요.
+098. RUDDICK: Fine. Luke, point it at the window. Mr. Kowalski, I saw the clip from the utility hearing with your employee, Patty, and "Same woman" is the most honest thing anybody's said in this campaign.
+    러딕: 좋아요. 루크, 창문 쪽으로 돌려. 코왈스키 씨, 직원분 패티 씨 나온 전력 공청회 영상 봤어요. "같은 여자"는 이번 선거에서 누가 한 말 중에 제일 정직한 말이에요.
 
 099. SAM: Patty's honest about everything. Ask her about my parking sometime.
     샘: 패티는 뭐든 정직해요. 언제 제 주차 실력에 대해 물어보세요.
@@ -322,7 +322,7 @@
     러딕: 오데사 그랜트가 소개해 줬어요. 오데사는 모두를 모두에게 소개하거든요. 샘이 숙제를 빚졌다던데요.
 
 103. SAM: I turned it in on Thursday. Her church gets a new furnace blower next week, and the utility program pays for it.
-    샘: 목요일에 냈어요. 그분 교회에 다음 주 새 퍼니스 송풍기가 들어가는데, 전력회사 프로그램이 내요.
+    샘: 목요일에 냈어요. 그분 교회에 다음 주 새 퍼니스 송풍기가 들어가는데, 비용은 전력회사 프로그램이 내요.
 
 104. RUDDICK: That's exactly the kind of story I'd love to tell, "Local factory cuts church's bill while data centers raise yours." Can I say that?
     러딕: 제가 정말 하고 싶은 이야기가 그런 거예요. "지역 공장은 교회 요금을 줄이고, 데이터센터는 당신 요금을 올린다." 그렇게 말해도 될까요?
@@ -411,8 +411,8 @@
 132. KAYLA: In this town, yes. If one side is happy, you belong to them, and if both sides are a little annoyed, you're nonpartisan, which is the safest place for a company with customers on both sides.
     케일라: 이 바닥에선요. 한쪽이 기뻐하면 그쪽 소속이 되고, 양쪽이 다 조금씩 짜증 나 있으면 초당파인 거예요. 양쪽에 고객이 있는 회사한텐 그게 제일 안전한 자리고요.
 
-133. SAM: What did Halvorsen's guy put online, since Gloria said he posted something?
-    샘: 핼버슨 쪽에서 뭘 올렸어요? 글로리아가 뭐 올렸다던데.
+133. SAM: Gloria said Halvorsen's guy posted something. What did he put online?
+    샘: 글로리아가 핼버슨 쪽에서 뭘 올렸다던데, 뭘 올렸어요?
 
 134. KAYLA: A photo of the senator next to Betsy, with no workers and no banner, and the caption says, "Ohio-made motors are making Ohio's data centers more efficient," which is true.
     케일라: 베치 옆에 선 의원 사진이요. 노동자도 현수막도 없고, 설명은 "오하이오산 모터가 오하이오 데이터센터를 더 효율적으로 만들고 있다"예요. 사실이죠.

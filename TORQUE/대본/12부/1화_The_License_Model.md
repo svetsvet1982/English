@@ -87,7 +87,7 @@
 024. WEN: Actually, I made you put two question marks there.
     웬: 사실 물음표 두 개 붙이게 했어요.
 
-025. SAM: Two, and back then you were right. Kevin had walked out with our code and Three Rivers had sold our steel, so licensing sounded like leaving the door open for the people who already broke in.
+025. SAM: Two, and back then you were right. Kevin had walked out with our code and Three Rivers had sold our steel, so licensing sounded like leaving the door open for the people who had already broken in.
     샘: 두 개. 그때는 네 말이 맞았어. 케빈이 우리 코드를 들고 나갔고 스리 리버스는 우리 강판을 팔아 버렸으니까, 라이선스는 이미 쳐들어온 사람들한테 문을 열어 두는 소리 같았지.
 
 026. WEN: And what do you think now?
@@ -105,7 +105,7 @@
 030. SAM: Here's my point: for three years, every market came to us with the same problem in a different shape, whether it was bikes, washers, cars, drones, tractors, heat pumps, data centers, drills, surgery, or robots.
     샘: 내 말은 이거야. 3년 동안 모든 시장이 같은 문제를 다른 모양으로 들고 왔어. 자전거든, 세탁기든, 자동차, 드론, 트랙터, 히트펌프, 데이터센터, 드릴, 수술, 로봇이든.
 
-031. EARL: Ten markets. I counted once on a napkin at Lou's, and Donna made me pay for the napkin.
+031. EARL: Ten markets. I counted them on a napkin at Lou's once, and Donna made me pay for the napkin.
     얼: 시장 열 개야. Lou's에서 냅킨에 한 번 세 봤거든. 도나가 냅킨값 내라더라.
 
 032. SAM: And every time, what did they actually buy? Not copper or steel, because anybody can buy copper. They bought the rotor, the firmware, and the way we switch a line in a day.
@@ -267,10 +267,10 @@
 084. SAM: Northfield wants us to license the blower to their plant in Evansville, and Tony would kill me. So we keep the replacement motors, and Northfield builds its own under license.
     샘: 노스필드는 에번즈빌 자기네 공장에 송풍 모터 라이선스를 원하는데, 토니가 날 죽이려 들 거야. 그러니까 교체용 모터는 우리가 갖고, 노스필드는 라이선스로 자기 걸 만들고.
 
-085. EARL: Tony's going to call you "Dayton" in a tone of voice.
-    얼: 토니가 "데이턴" 하고 부를 때 목소리 톤이 달라질 거다.
+085. EARL: Tony's going to say "Dayton" in that tone of his.
+    얼: 토니가 그 특유의 말투로 "데이턴" 하고 부르겠네.
 
-086. SAM: He already does. Tractors, drones, surgery, data centers, and robots stay here in column three. Those are the ones where a bad motor means a dead field, a dead soldier, or a patient.
+086. SAM: He already does. Tractors, drones, surgery, data centers, and robots stay here in column three. Those are the ones where a bad motor means a dead field, a dead soldier, or a patient who gets hurt.
     샘: 이미 그래. 트랙터, 드론, 수술, 데이터센터, 로봇은 여기, 세 번째 줄에 남아. 모터 하나 잘못되면 밭이 죽거나, 군인이 죽거나, 환자가 다치는 것들이니까.
 
 087. WEN: And the Army won't let anyone else build Governor-D anyway. Linda would need four forms just to think about it.
@@ -288,8 +288,8 @@
 091. SAM: Because column three is growing faster than columns one and two combined, and Helix alone wants twice what we can make. And because I promised this town something in a parking lot in 2008.
     샘: 세 번째 줄이 첫째, 둘째 줄을 합친 것보다 빨리 크고 있고, 헬릭스 하나만 해도 우리가 만들 수 있는 양의 두 배를 원하니까요. 그리고 2008년에 어느 주차장에서 이 동네한테 약속한 게 있으니까요.
 
-092. VICTORIA: That's not a reason a spreadsheet understands, Sam, and neither would an investor.
-    빅토리아: 그건 스프레드시트가 이해하는 이유가 아니에요, 샘. 투자자도 마찬가지고요.
+092. VICTORIA: That's not a reason a spreadsheet understands, Sam, and an investor won't understand it either.
+    빅토리아: 그건 스프레드시트가 이해하는 이유가 아니에요, 샘. 투자자도 이해 못 할 거고요.
 
 093. GLORIA: It's a reason I understand, and I'm the spreadsheet in this building.
     글로리아: 내가 이해하는 이유야. 그리고 이 건물에선 내가 스프레드시트야.
@@ -343,7 +343,7 @@
     대넬: 근데 우리는요? 돈이 라이선스에서 나오면, 회사에 2교대가 여전히 필요해요?
 
 110. SAM: Darnell, we need a third shift. That's why there's an old warehouse at the edge of the GM north lot with its roof off right now.
-    샘: 대넬, 우린 3교대가 필요해. 그래서 지금 옛 GM 북쪽 주차장 가장자리 창고가 지붕을 뜯어 놓고 있는 거야.
+    샘: 대넬, 우린 3교대가 필요해. 그래서 지금 옛 GM 북쪽 주차장 가장자리에 있는 창고 지붕을 뜯어 놓은 거야.
 
 111. DARNELL: Plant two, sure. My brother-in-law drives past it every day, and he says it looks like a skeleton.
     대넬: 2공장이요. 제 처남이 매일 그 앞을 지나가는데, 해골 같대요.
@@ -385,7 +385,7 @@
     글로리아: 그거 카드에 써 줘, 드니즈. 액자에 넣을게.
 
 124. LILY: Mr. Kowalski, can I say one short thing to everybody?
-    릴리: 코왈스키 대표님, 다들한테 짧게 한마디 해도 돼요?
+    릴리: 코왈스키 대표님, 다들 앞에서 짧게 한마디 해도 돼요?
 
 125. SAM: Mr. Kowalski, I love it when you call me that. You're on the clock, though, so you get thirty seconds.
     샘: 코왈스키 대표님이라, 그렇게 불러 줄 때 좋더라. 근데 근무 중이니까 30초야.
@@ -432,8 +432,8 @@
 139. VICTORIA: So how many months is it?
     빅토리아: 그래서 몇 달이에요?
 
-140. GLORIA: With royalties from Charlotte, the settlement in the bank, Helix paying on time, and no new loans this year, it comes out to runway, thirty months, and I'm writing it in green marker.
-    글로리아: 샬럿에서 오는 로열티, 은행에 있는 합의금, 제때 돈 내는 헬릭스, 그리고 올해 새 대출 없음. 그러면 런웨이, 30개월. 초록 마커로 쓴다.
+140. GLORIA: With royalties from Charlotte, the settlement in the bank, Helix paying on time, and no new loans this year, it comes out to thirty months of runway, and I'm writing it in green marker.
+    글로리아: 샬럿에서 오는 로열티, 은행에 있는 합의금, 제때 돈 내는 헬릭스, 그리고 올해 새 대출 없음. 그러면 런웨이가 30개월이야. 초록 마커로 쓴다.
 
 141. SAM: Thirty months. That's two and a half years.
     샘: 30개월이면, 2년 반이네.

@@ -100,7 +100,7 @@
     샘: 정말 고마워요, 글로리아.
 
 029. NATE: In plain English, whatever Atlas makes us agree to, we make you agree to, whether it's payment terms, price cuts, penalties, or paperwork. It all flows down the pyramid like water.
-    네이트: 쉽게 말하면 애틀러스가 우리한테 동의하라고 하는 건 우리도 그쪽한테 동의하라고 해요. 지급 조건이든 단가 인하든 벌금이든 서류든요. 전부 물처럼 피라미드를 타고 흘러내려요.
+    네이트: 쉽게 말하면 애틀러스가 우리한테 받아 내는 조건은 뭐든 우리도 그쪽한테 받아 내요. 지급 조건이든 단가 인하든 벌금이든 서류든요. 전부 물처럼 피라미드를 타고 흘러내려요.
 
 030. SAM: So if Atlas squeezes you, then you squeeze us.
     샘: 그러니까 애틀러스가 그쪽을 쥐어짜면 그쪽은 우리를 쥐어짜는 거네요.
@@ -118,7 +118,7 @@
     글로리아: 프랭크가 나 조심하라고 했다고? 난 프랭크 만난 적도 없는데?
 
 035. NATE: Sam told Frank you wouldn't let him sign anything, and in Detroit, that's a reputation.
-    네이트: 샘이 프랭크한테 당신이 아무것도 서명 못 하게 한다고 했대요. 디트로이트에선 그게 평판이에요.
+    네이트: 샘이 프랭크한테 글로리아 씨가 아무것도 서명 못 하게 한다고 했대요. 디트로이트에선 그게 평판이에요.
 
 036. TYLER: Can we see the actual terms? I want to know what's flowing down.
     타일러: 실제 조건 볼 수 있어요? 뭐가 흘러내려 오는지 알고 싶어요.
@@ -207,8 +207,8 @@
 064. SAM: You mean a relationship where I pay for the tooling.
     샘: 금형비는 제가 내는 관계 말씀이시죠.
 
-065. NATE: I mean a relationship where you get in the door. Do you know how many motor companies would kill to be Tier Two on the Summit, when before April, Atlas wouldn't have taken your call?
-    네이트: 문 안으로 들어오는 관계 말이에요. 서밋 2차 협력사가 되려고 목숨 거는 모터 회사가 얼마나 많은지 아세요? 4월 전이었으면 애틀러스는 그쪽 전화도 안 받았을 텐데요.
+065. NATE: I mean a relationship where you get in the door. Do you know how many motor companies would kill to be Tier Two on the Summit? Before April, Atlas wouldn't have taken your call.
+    네이트: 문 안으로 들어오는 관계 말이에요. 서밋 2차 협력사가 되려고 목숨 거는 모터 회사가 얼마나 많은지 아세요? 4월 전이었으면 애틀러스는 그쪽 전화도 안 받았을 거예요.
 
 066. SAM: I know. Frank told me we were small, weird, and not booked.
     샘: 알아요. 프랭크가 우리더러 작고, 특이하고, 일정이 비어 있다고 했어요.
@@ -243,8 +243,8 @@
 076. GLORIA: Send it to the factory. Earl likes pears.
     글로리아: 공장으로 보내. 얼이 배 좋아해.
 
-077. SAM: Nate, can I ask you something off the contract? What do you really think about our motor, not as a buyer, but as an engineer's grandson?
-    샘: 네이트, 계약서 밖의 질문 하나 해도 돼요? 구매자로서 말고 엔지니어의 손자로서, 우리 모터 진짜 어떻게 생각해요?
+077. SAM: Nate, can I ask you something off the record? What do you really think about our motor, not as a buyer, but as an engineer's grandson?
+    샘: 네이트, 비공식적으로 하나 물어봐도 돼요? 구매자로서 말고 엔지니어의 손자로서, 우리 모터 진짜 어떻게 생각해요?
 
 078. NATE: Honestly, I think it's the best seat motor I've seen in five years. And I think you have no idea how hard this industry is going to be on you.
     네이트: 솔직히 5년 동안 본 시트 모터 중에 최고예요. 그리고 이 업계가 그쪽한테 얼마나 가혹할지 전혀 모르고 계신 것 같아요.
@@ -274,7 +274,7 @@
     네이트: 와 주셔서 감사합니다. 그리고 샘, 작은 조언 하나. 이 바닥에선 다들 유니콘을 원하지만 먹이 주고 싶어 하는 사람은 없어요.
 
 087. TYLER: Is it just me, or did he say no and yes at the same time?
-    타일러: 저만 그래요, 아니면 저 사람이 동시에 안 된다랑 된다를 말한 거예요?
+    타일러: 저만 그런가요, 아니면 저 사람이 된다고 하면서 동시에 안 된다고 한 거예요?
 
 088. GLORIA: That's what polite people do, baby, they say yes with their mouth and no with the contract.
     글로리아: 예의 바른 사람들이 그래, 얘. 입으로는 좋다고 하고 계약서로는 안 된다고 하지.
@@ -307,7 +307,7 @@
     웬: 제대로 하면 38만 달러요. 엔드캡 새 금형, 새 권선 지그, 그리고 기어단용 출하 검사 장비까지 포함해서요.
 
 098. GLORIA: So it's three eighty, and Atlas owns it, okay.
-    글로리아: 38만이고, 주인은 애틀러스라, 그렇지.
+    글로리아: 그러니까 38만이고 주인은 애틀러스라. 알았어.
 
 099. WEN: Atlas owns it? You mean we pay for it and they own it?
     웬: 애틀러스 거라고요? 우리가 돈 내고 그쪽이 갖는다고요?
@@ -381,8 +381,8 @@
 122. GLORIA: Then you'd better remember it.
     글로리아: 그럼 잘 기억해 둬.
 
-123. SAM: Here's the thing, though. Right now, today, there's no other motor. Nate needs us, Frank needs us, and Terrell needs us, and that's leverage, a word I learned with Gary in April.
-    샘: 근데 문제는 이거예요. 지금, 오늘, 다른 모터가 없어요. 네이트도, 프랭크도, 테럴도 우리가 필요하죠. 그게 협상력이에요. 4월에 개리랑 하면서 배운 단어예요.
+123. SAM: Here's the thing, though. Right now, today, there's no other motor. Nate needs us, Frank needs us, and Terrell needs us, and that's leverage, a word I learned from Gary in April.
+    샘: 근데 문제는 이거예요. 지금, 오늘, 다른 모터가 없어요. 네이트도, 프랭크도, 테럴도 우리가 필요하죠. 그게 협상력이에요. 4월에 개리한테서 배운 단어예요.
 
 124. WEN: That's leverage that only lasts until the licenses come back.
     웬: 허가가 다시 나올 때까지만 가는 협상력이죠.
@@ -418,7 +418,7 @@
     얼: 그거 다 받아들일 리가 없지.
 
 135. SAM: He doesn't have to take all of it, he just has to take enough of it. Gloria says we start high so we have room to come down.
-    샘: 다 받을 필요 없어요. 충분히만 받으면 돼요. 글로리아가 높게 시작해야 내려갈 여지가 있대요.
+    샘: 다 받아들일 필요는 없어요. 충분한 만큼만 받아들이면 돼요. 글로리아 말로는 높게 시작해야 내려갈 여지가 있대요.
 
 136. GLORIA: That's rule number one of negotiating, baby. Never open with your walk-away point.
     글로리아: 협상 제1원칙이야, 얘. 절대 마지노선부터 꺼내지 마.

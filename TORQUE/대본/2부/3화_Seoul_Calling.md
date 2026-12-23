@@ -28,10 +28,10 @@
     웬: 울산 기준 수요일 오전 열 시라고 했어요. 데이턴 말고요.
 
 005. TYLER: Oh no, okay. What time is it in Korea right now?
-    타일러: 아이고, 좋아요. 그럼 지금 한국은 몇 시예요?
+    타일러: 아이고, 알겠어요. 그럼 지금 한국은 몇 시예요?
 
-006. WEN: Korea is fourteen hours ahead of us, so right now in Ulsan it's midnight, tomorrow, Thursday.
-    웬: 한국이 우리보다 열네 시간 빨라요. 그러니까 지금 울산은 내일, 목요일 자정이에요.
+006. WEN: Korea is fourteen hours ahead of us, so right now in Ulsan it's midnight, and it's already Thursday.
+    웬: 한국이 우리보다 열네 시간 빨라요. 그러니까 지금 울산은 자정이고, 벌써 목요일이에요.
 
 007. SAM: Midnight? Tyler, you invited a man we've never met to a business meeting at midnight?
     샘: 자정? 타일러, 한 번도 만난 적 없는 사람을 자정에 업무 회의에 초대했다고?
@@ -78,8 +78,8 @@
 021. SAM: Seven p.m. it is, and we'll be here. Thank you, Mr. Han, and I'm sorry again.
     샘: 저녁 일곱 시로 하죠, 여기 있을게요. 고맙습니다, 한 선생님. 그리고 다시 한번 죄송합니다.
 
-022. MINJUN: No problem, I'll see you in nineteen hours. I mean, seven hours, because the time difference is very confusing. Good night!
-    민준: 괜찮습니다. 열아홉 시간 뒤에, 아니, 일곱 시간 뒤에 뵙겠습니다. 시차가 너무 헷갈리네요. 안녕히 계세요!
+022. MINJUN: No problem, I'll see you in nineteen hours. I mean, nine hours, because the time difference is very confusing. Good night!
+    민준: 괜찮습니다. 열아홉 시간 뒤에, 아니, 아홉 시간 뒤에 뵙겠습니다. 시차가 너무 헷갈리네요. 안녕히 계세요!
 
 023. SAM: Tyler.
     샘: 타일러.
@@ -99,7 +99,7 @@
 028. WEN: Correct, and his title is 팀장, team leader. In Korea titles matter, so people often call each other by their title instead of their name, even friends at work.
     웬: 맞아요. 그리고 직함은 팀장이에요. 한국에선 직함이 중요해서, 직장에선 친한 사이끼리도 이름보다 직함으로 부르는 경우가 많아요.
 
-029. TYLER: Then why did he call you "sunbae," is that a title too?
+029. TYLER: Then why did he call you "sunbae"? Is that a title too?
     타일러: 그럼 아까 박사님을 왜 '선배'라고 불렀어요? 그것도 직함이에요?
 
 030. WEN: Sort of. It means a senior, someone who started before you at school or at work, and I was in the lab at Ohio State two years before he came.
@@ -111,7 +111,7 @@
 032. WEN: Forever, which is very convenient, and I recommend it.
     웬: 영원히요. 아주 편해요, 추천해요.
 
-033. SAM: What else should I know, and what about the CEO, President Park?
+033. SAM: What else should I know? And what about the CEO, President Park?
     샘: 또 알아야 할 게 뭐예요? 대표님, 박 대표님은요?
 
 034. WEN: He's older, maybe sixty, and his English is slower than Minjun's. Speak simply, don't rush him, and don't make jokes at the start. It's respect first and jokes later.
@@ -174,7 +174,7 @@
 053. MINJUN: Two hundred thousand sets is not a problem for our capacity. It's about eight percent of our year.
     민준: 20만 세트는 저희 생산 능력으로는 문제없습니다. 1년 물량의 8퍼센트 정도예요.
 
-054. SAM: Eight percent, when to us it's everything.
+054. SAM: Eight percent. To us, it's everything.
     샘: 8퍼센트라. 우리한텐 전부인데.
 
 055. MINJUN: I understand, but I must also tell you the difficult part honestly. Did you hear about the steel tariff on March twelfth?
@@ -198,7 +198,7 @@
 061. MINJUN: For the size Sunbae sent me, it's about nine dollars and forty cents per set, shipped from Ulsan, and with the tariff, maybe eleven seventy-five delivered to Ohio.
     민준: 선배가 보내 준 크기로는 울산 출발 기준 세트당 약 9달러 40센트입니다. 관세 붙으면 오하이오 도착으로 11달러 75센트쯤일 거예요.
 
-062. SAM: And our shop in Dayton charges us about eleven for a lower quality.
+062. SAM: And our shop in Dayton charges us about eleven for lower quality.
     샘: 그리고 데이턴 업체는 더 낮은 품질에 11달러쯤 받아요.
 
 063. WEN: And on top of that, they can't make two hundred thousand.
@@ -360,7 +360,7 @@
 115. LILY: It's from episode four of my favorite drama, where the main guy has to have dinner with his girlfriend's father, who owns a shipping company, and it goes very badly.
     릴리: 제일 좋아하는 드라마 4화요. 남자 주인공이 해운 회사 회장인 여자 친구 아버지랑 저녁을 먹어야 하는데, 완전 망해요.
 
-116. SAM: Great, so I have red ink, two hands, and turn my head. Is there anything else?
+116. SAM: Great, so it's red ink, two hands, and turn my head. Is there anything else?
     샘: 좋아. 그럼 빨간 펜, 두 손, 고개 돌리기. 또 있어?
 
 117. WEN: One more, and it's important. In Korea, saying "no" directly is rude. If President Park says, "That will be difficult," it often means no, so listen carefully to "difficult."
@@ -421,7 +421,7 @@
     웬: 얼, 장갑 끼세요. 손가락으로 표면 만지지 마세요.
 
 136. EARL: I've been handling steel since before you were born, Doctor.
-    얼: 박사님 태어나기 전부터 내가 강판 만졌어요.
+    얼: 박사님 태어나기도 전부터 난 강판 만졌어.
 
 137. WEN: Then you know not to touch the surface with your fingers.
     웬: 그럼 손가락으로 표면 만지면 안 되는 것도 아시겠네요.
@@ -462,7 +462,7 @@
 149. EARL: "Quickly, but carefully." I like this guy, because that's how we used to build trucks.
     얼: "빨리, 하지만 조심스럽게"라. 이 친구 마음에 든다. 우리가 옛날에 트럭 그렇게 만들었어.
 
-150. SAM: Then let's test hard, so, Wen, put it on the bench. Let's see if it spins.
+150. SAM: Then let's test hard. Wen, put it on the bench. Let's see if it spins.
     샘: 그럼 세게 시험해 보죠. 웬, 작업대에 올려요. 돌아가나 보자.
 
 ---

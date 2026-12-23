@@ -106,7 +106,7 @@
     샘: 오스카예요. 글로리아, 오비스 알아요?
 
 031. GLORIA: Baby, I have Orbis in my pocket, on my wrist, and in my kitchen, where it tells me when my eggs are done. Why do you ask?
-    글로리아: 얘, 오비스는 내 주머니에도, 손목에도, 부엌에도 있어. 달걀 다 익으면 알려 주는데, 왜 묻는 거야?
+    글로리아: 얘, 오비스는 내 주머니에도, 손목에도, 부엌에도 있어. 부엌에선 달걀 다 익으면 알려 주고. 근데 그건 왜 물어?
 
 032. SAM: They're coming at ten. They want to buy Oscar, and they want to rent us.
     샘: 10시에 와요. 오스카를 사고 싶어 하고, 우리는 빌리고 싶어 해요.
@@ -126,7 +126,7 @@
 037. SAM: Tell her no. They don't get to touch anything today.
     샘: 아니라고 전해, 오늘은 아무것도 못 만지게 할 거야.
 
-038. LILY: Okay, and also, I looked up Orbis, and they bought four robot companies in two years, but three of them don't exist anymore.
+038. LILY: Okay, and also, I looked up Orbis. They bought four robot companies in two years, and three of them don't exist anymore.
     릴리: 알겠어요. 그리고 오비스 찾아봤는데, 2년 동안 로봇 회사를 네 개 샀는데 그중 셋은 지금 없어요.
 
 039. SAM: How did you find that?
@@ -166,16 +166,16 @@
     샘: "대규모"가 숫자로 하면 뭐예요?
 
 051. LOGAN: Our plan is ten thousand Meridian robots by 2030 with forty actuators each, which is four hundred thousand actuators plus spares. We'd pay fifty million up front to build the capacity. It's your factory and your rules, with our money.
-    로건: 2030년까지 대당 액추에이터 마흔 개짜리 메리디언 로봇 1만 대가 계획이니까, 예비품 빼고 40만 개죠. 그리고 생산 능력을 짓도록 선불로 5천만 달러를 낼 거예요. 당신 공장, 당신 규칙에 우리 돈이요.
+    로건: 2030년까지 대당 액추에이터 마흔 개짜리 메리디언 로봇 1만 대가 계획이니까, 예비품 말고도 40만 개죠. 생산 능력을 갖추라고 선불로 5천만 달러를 낼 거예요. 당신 공장, 당신 규칙에 돈만 우리 거예요.
 
 052. GLORIA: Did you say fifty million up front?
     글로리아: 선불 5천만이라고 했어요?
 
 053. LOGAN: Up front and non-refundable. We move fast, so if we sign this month, the money's in your account in July.
-    로건: 선불에 환불 없음이에요. 우린 빨리 움직이니까 이번 달에 서명하면 7월에 돈이 계좌에 들어가요.
+    로건: 선불이고, 환불도 없어요. 우린 빨리 움직이니까 이번 달에 서명하면 7월에 돈이 계좌에 들어가요.
 
 054. WEN: And in return, we sell humanoid actuators to nobody else.
-    웬: 그 대가로 우린 다른 누구한테도 휴머노이드 액추에이터를 안 판다.
+    웬: 그 대가로 우리는 다른 누구한테도 휴머노이드 액추에이터를 못 팔고요.
 
 055. LOGAN: For five years, and inside the humanoid category only. You can keep selling drills and washing machines and whatever else. We're not greedy.
     로건: 5년 동안, 휴머노이드 분야 안에서만요. 드릴이든 세탁기든 다른 건 계속 팔아도 돼요, 우리 욕심 많은 사람들 아니거든요.
@@ -213,8 +213,8 @@
 066. LOGAN: It is real money, and honestly, Sam, it's real security. You've been in a war for three years. Wouldn't it be nice to have a partner whose market value is bigger than most countries?
     로건: 진짜 돈이죠. 그리고 솔직히, 샘, 진짜 안전이기도 해요. 3년 동안 전쟁했는데, 시가총액이 웬만한 나라보다 큰 파트너가 있으면 좋지 않겠어요?
 
-067. SAM: I had a partner like that offer to buy me once, twice, actually, and it ended with a lawsuit.
-    샘: 그런 파트너가 날 사겠다고 한 적 있어요, 사실 두 번이요. 소송으로 끝났죠.
+067. SAM: A partner like that offered to buy me once. Twice, actually, and it ended with a lawsuit.
+    샘: 그런 파트너가 날 사겠다고 한 적 있어요. 사실 두 번이요. 결국 소송으로 끝났죠.
 
 068. LOGAN: Calloway is not Orbis.
     로건: 캘러웨이는 오비스가 아니에요.
@@ -264,8 +264,8 @@
 083. LOGAN: Of course. I love hearing from the floor.
     로건: 물론이죠. 현장 목소리 듣는 거 좋아해요.
 
-084. EARL: Where do the Pittsburgh people work after you buy them, is it in Pittsburgh?
-    얼: 피츠버그 사람들, 사고 나면 어디서 일해요, 피츠버그에서?
+084. EARL: Where do the Pittsburgh people work after you buy them? Do they stay in Pittsburgh?
+    얼: 피츠버그 사람들, 사고 나면 어디서 일해요? 피츠버그에 남아요?
 
 085. LOGAN: The engineers move to our campus in California, and the building in Pittsburgh would close, probably by spring. But everybody who moves gets a great package.
     로건: 엔지니어들은 캘리포니아 우리 캠퍼스로 옮기고, 피츠버그 건물은 아마 봄쯤 문을 닫을 거예요. 그래도 옮기는 사람은 다 좋은 조건을 받아요.
@@ -301,16 +301,16 @@
     샘: 피크닉 테이블로 가요. 오스카, 와요, 펜실베이니아 이후로 아무것도 안 먹었잖아요.
 
 096. OSCAR: Can I tell you all something embarrassing? Part of me wants to sign, and it's a big part.
-    오스카: 창피한 얘기 하나 해도 돼요? 저 일부는 서명하고 싶어요, 그것도 큰 부분이요.
+    오스카: 창피한 얘기 하나 해도 돼요? 솔직히 서명하고 싶은 마음도 있어요. 그것도 꽤 커요.
 
 097. GLORIA: That's not embarrassing, baby, that's math.
-    글로리아: 그건 창피한 게 아니야, 얘, 그건 수학이야.
+    글로리아: 그건 창피한 게 아니야, 얘, 그건 계산이야.
 
 098. OSCAR: I own about thirty percent of Steelhand, which is over a hundred million dollars. My mom cleans offices in Monroeville, and she'd never work again, and my forty-four people would be rich or at least comfortable.
     오스카: 스틸핸드 지분 30퍼센트쯤 갖고 있는데, 1억 달러가 넘어요. 우리 엄마는 몬로빌에서 사무실 청소를 하시는데 다시는 일 안 하셔도 되고, 직원 마흔네 명도 부자가 되거나 적어도 편해지고요.
 
 099. SAM: That's not nothing, Oscar. I turned down thirty-five million once, and my wife still remembers the date.
-    샘: 그건 별것 아닌 게 아니에요, 오스카. 난 3,500만 달러를 거절한 적이 있는데 아내가 아직도 그 날짜를 기억해요.
+    샘: 그거 작은 일 아니에요, 오스카. 난 3,500만 달러를 거절한 적이 있는데 아내가 아직도 그 날짜를 기억해요.
 
 100. OSCAR: And would you do it again, if you had to?
     오스카: 그럼 다시 그래야 한다면 하실 거예요?
@@ -340,7 +340,7 @@
     샘: 해 봐.
 
 109. LILY: I read about the three robot companies Orbis bought that don't exist anymore, and in all three, the founder left within eighteen months. The robots were never sold, and the patents are just sitting there.
-    릴리: 오비스가 사서 지금은 없는 로봇 회사 세 곳에 대해 읽었는데, 세 곳 다 창업자가 18개월 안에 나갔어요. 로봇은 한 대도 안 팔렸고, 특허는 그냥 묵혀 있어요.
+    릴리: 오비스가 사서 지금은 없는 로봇 회사 세 곳에 대해 읽었는데, 세 곳 다 창업자가 18개월 안에 나갔어요. 로봇은 한 대도 안 팔렸고, 특허는 그냥 묵혀 두고 있어요.
 
 110. OSCAR: Where did you read all that?
     오스카: 그거 다 어디서 읽었어요?
@@ -385,7 +385,7 @@
     오스카: 말해 주세요.
 
 124. SAM: Ferrox doesn't do exclusives. We didn't do it for Haverford or for Helix, and we're not starting with a company that already owns my egg timer.
-    샘: 페록스는 독점 안 해요. 해버퍼드한테도, 헬릭스한테도 안 했으니까, 이미 내 달걀 타이머를 가진 회사부터 시작하진 않을 거예요.
+    샘: 페록스는 독점 안 해요. 해버퍼드한테도, 헬릭스한테도 안 했고, 이미 내 달걀 타이머를 가진 회사부터 시작할 생각도 없어요.
 
 125. GLORIA: It's my egg timer, baby, not yours.
     글로리아: 내 달걀 타이머야, 얘, 네 거 아니고.
@@ -423,7 +423,7 @@
 136. SAM: That's Oscar's decision, not mine.
     샘: 그건 오스카의 결정이에요, 내 결정이 아니고요.
 
-137. OSCAR: Logan, it's Oscar, and I'm on the line too, and I'm not signing.
+137. OSCAR: Logan, it's Oscar. I'm on the line too, and I'm not signing.
     오스카: 로건, 오스카예요, 저도 통화에 있어요. 서명 안 할게요.
 
 138. LOGAN: Oscar, buddy, sleep on it. You drove all night, and you're not thinking clearly.
@@ -445,7 +445,7 @@
     오스카: 방금 1억 달러를 거절했으니까 앉아야겠어요, 거스처럼, 안전 앉기로요.
 
 144. SAM: Sit, but Oscar, Logan's right about one thing. You need money to stay independent, and Margaret's round won't build twenty robots for Columbus and a hundred for a car company.
-    샘: 앉아요. 근데 오스카, 로건 말 중에 하나는 맞아요, 독립하려면 돈이 필요하다는 거요. 마거릿 투자로는 콜럼버스용 스무 대랑 자동차 회사용 백 대를 못 만들어요.
+    샘: 앉아요. 근데 오스카, 로건 말 중에 하나는 맞아요. 독립을 지키려면 돈이 필요하다는 거요. 마거릿 투자로는 콜럼버스용 스무 대랑 자동차 회사용 백 대를 못 만들어요.
 
 145. OSCAR: And you need a building for forty thousand knees.
     오스카: 그리고 당신은 무릎 4만 개 만들 건물이 필요하고요.

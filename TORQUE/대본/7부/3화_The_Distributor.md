@@ -31,10 +31,10 @@
     샘: 모터는 어디 있어요?
 
 006. CARL: They're in aisle forty-two, follow me. Tony says you're the motor genius. He also says you're stubborn, which from Tony is a compliment.
-    칼: 42번 통로예요. 따라오세요. 토니 말로는 모터 천재라던데요. 고집도 세다고 하고요. 토니한테서 그건 칭찬이에요.
+    칼: 42번 통로예요. 따라오세요. 토니 말로는 모터 천재라던데요. 고집도 세다고 하고요. 토니 입에서 나오면 그건 칭찬이에요.
 
 007. SAM: From my wife, it's definitely not.
-    샘: 우리 아내한테선 절대 아니에요.
+    샘: 제 아내 입에서 나오면 절대 아니고요.
 
 008. CARL: Ha! Okay, here we are, replacement motors for every brand and every model, and that whole wall is factory-programmed variable-speed blower motors.
     칼: 하! 자, 다 왔어요. 모든 브랜드, 모든 모델의 교체용 모터예요. 저 벽 전체가 공장에서 프로그램된 가변속 송풍 모터고요.
@@ -78,8 +78,8 @@
 021. SAM: And who decides who's on the guest list?
     샘: 그럼 명단에 누가 들어갈지는 누가 정해요?
 
-022. CARL: A committee in Cincinnati decides, four people, two of them already retired in their heads, and I'm the guy who walks you to the door.
-    칼: 신시내티에 있는 위원회요. 네 명인데, 둘은 머릿속으론 이미 은퇴했어요. 전 문 앞까지 모셔다드리는 사람이고요.
+022. CARL: A committee in Cincinnati decides. It's four people, and two of them have already retired in their heads. I'm just the guy who walks you to the door.
+    칼: 신시내티에 있는 위원회요. 네 명인데, 둘은 머릿속으론 이미 은퇴했어요. 전 그냥 문 앞까지 모셔다드리는 사람이고요.
 
 023. TYLER: So you're basically the doorman.
     타일러: 그러니까 문지기네요.
@@ -192,8 +192,8 @@
 059. CARL: It's a sixty-percent markup on a motor that's sitting in a heated warehouse, insured, with a guy at the counter at six a.m. who knows its name. And six-forty is still cheaper than Arcwell.
     칼: 난방 되는 창고에 보험 들어서 앉아 있고, 아침 여섯 시에 그 이름을 아는 직원이 매장에 서 있는 모터에 붙는 60퍼센트예요. 그리고 640도 아크웰보다는 싸요.
 
-060. SAM: By thirty dollars. Tony would pay six-forty for a Ferrox or six-ten for an Arcwell, and that's not a choice, it's a coin flip.
-    샘: 30달러 차이네요. 토니는 페록스에 640을 내든 아크웰에 610을 내든 해야 하는 거예요. 그건 선택이 아니라 동전 던지기죠.
+060. SAM: By thirty dollars, on paper. Tony pays six-ten for an Arcwell on a good day, so six-forty for a Ferrox isn't a choice, it's a coin flip.
+    샘: 서류상으론 30달러 차이죠. 토니는 운 좋은 날 아크웰을 610에 사요. 그러니 페록스 640은 선택이 아니라 동전 던지기예요.
 
 061. CARL: Contractors don't pay list price, Sam. Big accounts get discounts.
     칼: 업체들은 정가 안 내요, 샘. 큰 거래처는 할인받아요.
@@ -219,8 +219,8 @@
 068. SAM: Then why are we here, Carl?
     샘: 그럼 우린 왜 여기 있는 거예요, 칼?
 
-069. CARL: Because I have an idea that makes everybody happy, which is that we don't list it as Ferrox, we list it as our house brand, "ProComfort," with your motor in our box under our name.
-    칼: 모두가 행복해지는 아이디어가 있거든요. 페록스로 안 올리고 우리 자체 브랜드 "프로컴포트"로 올리는 거예요. 샘의 모터, 우리 상자, 우리 이름.
+069. CARL: Because I have an idea that makes everybody happy. We don't list it as Ferrox. We list it as our house brand, "ProComfort," with your motor in our box under our name.
+    칼: 모두가 행복해지는 아이디어가 있거든요. 페록스로 안 올리고 우리 자체 브랜드 "프로컴포트"로 올리는 거예요. 샘의 모터를 우리 상자에 넣고 우리 이름으로요.
 
 070. TYLER: You mean private label.
     타일러: 자체 상표 말이군요.
@@ -336,7 +336,7 @@
 107. SAM: Nobody knew their name, and that's the whole trick, isn't it?
     샘: 아무도 이름을 몰랐다. 그게 핵심 수법이네요, 그렇죠?
 
-108. TONY: That's the trick. Let me tell you about my father and Buckeye back in 2009, during the housing crash, when nobody was building or paying, and my father had thirty days' credit at Buckeye like everybody.
+108. TONY: That's the trick. Let me tell you about my father and Buckeye. It was 2009, the housing crash, and nobody was building or paying. My father had thirty days' credit at Buckeye like everybody else.
     토니: 그게 수법이야. 우리 아버지랑 벅아이 얘기 해 줄게. 2009년, 주택 시장 붕괴 때야. 아무도 안 짓고 아무도 돈을 안 냈어. 아버지는 다른 사람들처럼 벅아이에 30일 외상이 있었지.
 
 109. SAM: What happened to him?
@@ -348,8 +348,8 @@
 111. NICKY: Grandpa had to buy parts at retail with a credit card for six months.
     니키: 할아버지가 여섯 달 동안 신용카드로 소매가에 부품을 사셔야 했어요.
 
-112. TONY: He took out a second mortgage, and he never really got healthy after that, and he died in 2014. I'm not saying Buckeye killed him, I'm saying they didn't call.
-    토니: 두 번째 주택담보대출을 받으셨어. 그 뒤로 건강을 제대로 회복 못 하시고 2014년에 돌아가셨지. 벅아이가 죽였다는 건 아니야. 전화 한 통 없었다는 거지.
+112. TONY: He took out a second mortgage, and his health was never the same after that. He died in 2014. I'm not saying Buckeye killed him, I'm saying they didn't call.
+    토니: 두 번째 주택담보대출을 받으셨어. 그 뒤로 건강이 예전 같지 않으셨고, 2014년에 돌아가셨지. 벅아이가 죽였다는 건 아니야. 전화 한 통 없었다는 거지.
 
 113. SAM: I'm so sorry, Tony.
     샘: 정말 유감이에요, 토니.
@@ -420,8 +420,8 @@
 135. TONY: I believe that. I've met bankers like you before.
     토니: 그건 믿어. 당신 같은 은행원 전에도 만나 봤어.
 
-136. GLORIA: Start small, with two hundred motors in Tony's garage for the breakfast club only, and if it works by August, we grow it, but if it doesn't, we learned something cheap.
-    글로리아: 작게 시작해. 모터 200개, 토니 차고, 조찬 클럽만. 8월까지 잘 되면 키우고, 안 되면 싸게 배운 거야.
+136. GLORIA: Start small, with two hundred motors in Tony's garage for the breakfast club only. If it works by August, we grow it. If it doesn't, we learned something cheap.
+    글로리아: 작게 시작해. 모터 200개를 토니 차고에 두고 조찬 클럽에만 팔아. 8월까지 잘 되면 키우고, 안 되면 싸게 배운 거야.
 
 137. SAM: Tyler, can you set up the ordering, nice and simple, with a website, a phone number, and a person who answers it?
     샘: 타일러, 주문 시스템 만들 수 있어? 간단하게. 웹사이트, 전화번호, 그리고 전화 받는 사람 한 명.

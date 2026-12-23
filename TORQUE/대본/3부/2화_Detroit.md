@@ -24,7 +24,7 @@
 003. SAM: Well, it's working. I feel very small.
     샘: 음, 효과 있네요. 아주 작게 느껴져요.
 
-004. TYLER: Frank said nine thirty, right? It's only nine fifteen, and he already moved the whole thing a day because of the holiday weekend.
+004. TYLER: Frank said nine thirty, right? It's only nine fifteen, and he already pushed the whole thing back a day because of the holiday weekend.
     타일러: 프랭크가 아홉 시 반이라고 했죠? 아직 아홉 시 십오 분인데, 연휴 주말 때문에 이미 하루 통째로 미뤘잖아요.
 
 005. SAM: It was Memorial Day, so everybody in Detroit came back to a hundred emails about magnets.
@@ -58,7 +58,7 @@
     샘: 그 기분 알아요. 로비에 차가 주차돼 있어요.
 
 015. STAN: Of course there is. Listen, those people upstairs design the cars, but every car they ever sold had guys like me inside it, putting it together. Don't let them make you feel small.
-    스탠: 당연히 있겠지. 잘 들어, 위층 사람들은 차를 설계하지만, 그 사람들이 판 모든 차 안에는 나 같은 사람들이 들어가서 조립했어. 그 사람들이 널 작게 느끼게 만들게 두지 마.
+    스탠: 당연히 있겠지. 잘 들어, 위층 사람들은 차를 설계하지만, 그 사람들이 판 차는 하나같이 나 같은 사람들이 안에 들어가서 조립한 거야. 그 사람들 때문에 주눅 들지 마.
 
 016. SAM: I won't, Dad, and thank you.
     샘: 안 그럴게요, 아버지. 고마워요.
@@ -175,7 +175,7 @@
     레이철: 절반 넘게요. 시트, 펌프, 팬 대부분이요. 15년 전에 더 작고 가벼워서 희토류로 바꿨는데, 차에선 1그램이 다 중요하거든요.
 
 054. WEN: Every gram matters, but so does every magnet you can't get.
-    웬: 1그램이 다 중요하죠. 그런데 못 구하는 자석 하나도 중요하죠.
+    웬: 1그램이 다 중요하죠. 그런데 못 구하는 자석 하나하나도 중요해요.
 
 055. RACHEL: That's fair. Okay, let's talk about yours. Your seat motor is four millimeters too long and sixty grams too heavy.
     레이철: 맞는 말이에요. 좋아요, 그쪽 걸 얘기해 보죠. 그쪽 시트 모터는 4밀리미터 길고 60그램 무거워요.
@@ -199,7 +199,7 @@
     프랭크: 두 분, 6분째네요. 샘이 미리 경고했어요.
 
 062. RACHEL: It's fine, Frank. I'd rather hear "six weeks" than "no problem." Every supplier says "no problem," and then I'm the one who has a problem.
-    레이철: 괜찮아요, 프랭크. '문제없어요'보다 '6주'가 듣기 나아요. 협력사마다 다 '문제없어요'라고 하고, 그다음엔 제가 문제가 생기거든요.
+    레이철: 괜찮아요, 프랭크. '문제없어요'보다 '6주'가 듣기 나아요. 협력사마다 다 '문제없어요'라고 하고, 그다음엔 저한테 문제가 생기거든요.
 
 063. WEN: Thank you, and I have a question for you. If we changed the mounting bracket, could the seat track take a longer motor, just temporarily?
     웬: 고마워요. 저도 질문이 있어요. 장착 브래킷을 바꾸면 시트 레일에 더 긴 모터가 들어갈 수 있을까요? 임시로라도요?
@@ -247,7 +247,7 @@
     프랭크: 난 8월이라고 했잖아요, 샘.
 
 078. SAM: I know, and I could say "August, no problem," and then Rachel would have a problem. We're adding a third shift and a second winding line, and that takes time.
-    샘: 알아요. "8월, 문제없어요"라고 할 수도 있지만, 그럼 레이철 씨가 문제가 생기겠죠. 우린 3교대랑 두 번째 권선 라인을 추가하는 중이고, 그건 시간이 걸려요.
+    샘: 알아요. "8월, 문제없어요"라고 할 수도 있지만, 그럼 레이철 씨한테 문제가 생기겠죠. 우린 3교대랑 두 번째 권선 라인을 추가하는 중이고, 그건 시간이 걸려요.
 
 079. RACHEL: And what's your price going to be?
     레이철: 그럼 가격은 얼마예요?
@@ -256,7 +256,7 @@
     샘: 임시 주문, 그러니까 4만 개는 개당 14달러 20센트예요. 장기 계약을 주시면 내리는 얘기를 할 수 있어요.
 
 081. FRANK: Fourteen twenty doesn't start with a fifteen. You listened.
-    프랭크: 14달러 20센트라, 15로 시작하진 않네. 말을 들었구먼.
+    프랭크: 14달러 20센트라, 15로 시작하진 않네. 내 말을 들었구먼.
 
 082. SAM: I always listen, Frank, I just don't always agree.
     샘: 전 항상 들어요, 프랭크. 항상 동의하진 않을 뿐이죠.
@@ -270,7 +270,7 @@
 085. FRANK: She's good, Sam, she's very good, and I hate it.
     프랭크: 잘하네요, 샘. 아주 잘해요. 싫을 정도로.
 
-086. RACHEL: Last question, about durability, or in plain English, will it last? Our seat motors have to survive a hundred thousand cycles, from minus forty to plus eighty-five degrees, with water, salt, and a kid's juice box spilled into it.
+086. RACHEL: Last question, about durability, or in plain English, will it last? Our seat motors have to survive a hundred thousand cycles, from minus forty to plus eighty-five degrees, with water, salt, and a kid's juice box spilled on them.
     레이철: 마지막 질문은 내구성이에요. 쉽게 말해 오래 가냐는 거죠. 우리 시트 모터는 영하 40도부터 영상 85도까지, 물, 소금, 애들 주스까지 쏟아진 상태로 10만 번을 버텨야 해요.
 
 087. WEN: We've done a hundred and twenty thousand cycles on Betsy, and here's the data, although we haven't done the salt or the juice box yet.
@@ -322,7 +322,7 @@
     샘: 어렸을 때 아버지가 1년에 한 번씩 여기 데려오곤 했어. 바로 여기 서서 "다 여기서 시작됐다, 새미"라고 하셨지.
 
 103. WEN: My father taught this in his classroom, the moving assembly line. In China, every schoolchild learns that Detroit changed the world.
-    웬: 우리 아버지가 교실에서 이걸, 움직이는 조립 라인을 가르쳤어요. 중국에선 학생들이 다 디트로이트가 세상을 바꿨다고 배워요.
+    웬: 우리 아버지가 수업에서 이걸 가르치셨어요. 움직이는 조립 라인이요. 중국에선 학생들이 다 디트로이트가 세상을 바꿨다고 배워요.
 
 104. SAM: Really? I didn't know that, and you never told me in nine years.
     샘: 정말요? 몰랐네요. 9년 동안 한 번도 얘기 안 했잖아요.
@@ -342,8 +342,8 @@
 109. WEN: That's why they called us, Sam, and it's not because they love us, it's because they're afraid.
     웬: 그래서 우리한테 전화한 거예요, 샘. 우릴 사랑해서가 아니라 무서워서요.
 
-110. SAM: Is that such a bad thing, when fear still pays the invoice, Wen?
-    샘: 그게 그렇게 나쁜 거예요? 겁나서 사도 돈은 내잖아요, 웬.
+110. SAM: Is that such a bad thing, Wen? Scared customers still pay their invoices.
+    샘: 그게 그렇게 나쁜 거예요, 웬? 겁나서 산 고객도 돈은 내잖아요.
 
 111. WEN: Fear is a good reason to start a relationship, but it's a bad reason to keep one. When the licenses come back, some of them will forget our name.
     웬: 두려움은 관계를 시작하기엔 좋은 이유지만 유지하기엔 나쁜 이유예요. 허가가 다시 나오면, 그중 몇몇은 우리 이름을 잊어버릴 거예요.
@@ -363,7 +363,7 @@
 116. SAM: Exactly like the whole Kowalski family, with the gasoline optional.
     샘: 딱 코왈스키 집안 전체처럼. 휘발유는 선택 사항이고.
 
-117. WEN: Sam, can I ask you something? If they say yes today, are we ready, and I don't mean the motor, I mean us as a company.
+117. WEN: Sam, can I ask you something? If they say yes today, are we ready? I don't mean the motor, I mean us as a company.
     웬: 샘, 하나 물어봐도 돼요? 오늘 그쪽이 좋다고 하면 우리 준비됐어요? 모터 말고, 회사로서의 우리 말이에요.
 
 118. SAM: Honestly, no. We've never sold to a car company. We don't know their paperwork, their audits, or their rules, and Gloria says their contracts are thicker than the Bible.

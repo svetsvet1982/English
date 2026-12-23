@@ -4,8 +4,8 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 5부 11화 · 서사 기능: 납품 직전 최대 위기, 1부 11화의 거울, 팀 총력전
-> - 배경: Ferrox 품질 검사실, 헬시온 품질 감사(아침 9시) → Gloria의 사무실과 공장 바닥, 원산지 추적(오전~오후) → Sam의 사무실, Linda와 통화·민준과 통화(저녁) → 공장, 밤샘 교체와 새벽 재시험(밤~새벽 5시). 2026년 1월 8일 목요일, 폭설.
-> - 등장인물: Sam, Earl, Patty, Wen, Marcus, Gloria, Ben(전화), Linda(전화), Minjun, Jayden, Darnell, Grace Holloway(헬시온 공급업체 품질 감사관, 신규)
+> - 배경: Ferrox 품질 검사실, 할시온 품질 감사(아침 9시) → Gloria의 사무실과 공장 바닥, 원산지 추적(오전~오후) → Sam의 사무실, Linda와 통화·민준과 통화(저녁) → 공장, 밤샘 교체와 새벽 재시험(밤~새벽 5시). 2026년 1월 8일 목요일, 폭설.
+> - 등장인물: Sam, Earl, Patty, Wen, Marcus, Gloria, Ben(전화), Linda(전화), Minjun, Jayden, Darnell, Grace Holloway(할시온 공급업체 품질 감사관, 신규)
 > - 실제 사건 / 현안 태그: 국방 공급망의 위조 부품 문제와 신고 의무, 부품 추적성(traceability), 원산지 규정, 한·미 공급망 협력
 > - 난이도: B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "counterfeit", "traceability", "compliance", "root cause", "back on track", "quarantine", "report it", "Metal don't lie. But boxes do."

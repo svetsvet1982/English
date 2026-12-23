@@ -61,7 +61,7 @@
     빅토리아: 기억해요. 캘러웨이 이사회는 회의 한 번 그 얘기를 하고는 다시 주가 얘기로 돌아갔죠.
 
 016. PARK: Speeches are easy, but ships are hard. America once built more ships than anyone, and now it builds almost no big commercial ships. China builds half of the world's ships, and Korea builds much of the rest.
-    박 대표: 연설은 쉽지만 배는 어렵습니다. 미국은 한때 누구보다 배를 많이 만들었는데, 지금 큰 상선은 거의 안 만들어요. 중국이 세계 배의 절반을, 나머지 상당 부분은 한국이 만드니까요.
+    박 대표: 연설은 쉽지만 배는 어렵습니다. 미국은 한때 누구보다 배를 많이 만들었는데, 지금 큰 상선은 거의 안 만들어요. 세계 배의 절반은 중국이 만들고, 나머지 상당 부분은 한국이 만듭니다.
 
 017. MINJUN: And here's the part Mr. Park wants you to hear. The new ships, like harbor tugs, ferries, and workboats, are going electric. Most of them are hybrids, with diesel generators, batteries, and big electric motors on the propellers.
     민준: 그리고 대표님이 꼭 들려드리고 싶은 부분은, 항만 예인선, 여객선, 작업선 같은 새 배들이 전기로 가고 있다는 거예요. 대부분 하이브리드고, 디젤 발전기랑 배터리, 그리고 프로펠러에 큰 전기 모터가 달려요.
@@ -184,7 +184,7 @@
     샘: 그리고 거버너가 밥값을 하는 데도 거기지.
 
 057. WEN: Yes. The drill problem in 2017 and the tractor problem in 2026 were the same problem: strong torque at low speed without hurting the magnet. A tug is the same problem, wearing a life jacket.
-    웬: 맞아요. 2017년에도, 드릴 문제도, 2026년 트랙터 문제도 다 같은 문제였어요. 자석을 다치게 하지 않고 저속에서 강한 토크를 내는 거죠. 예인선은 구명조끼 입은 같은 문제고요.
+    웬: 맞아요. 2017년 드릴 문제도, 2026년 트랙터 문제도 다 같은 문제였어요. 자석을 다치게 하지 않고 저속에서 강한 토크를 내는 거죠. 예인선은 구명조끼 입은 같은 문제고요.
 
 058. MINJUN: Here's my worry, sunbae. Ferrite is weaker than neodymium, so to get the same torque, the motor has to be bigger. How much heavier does it get?
     민준: 제 걱정은 이거예요, 선배. 페라이트는 네오디뮴보다 약하니까 같은 토크를 내려면 모터가 커지잖아요. 얼마나 무거워져요?
@@ -229,7 +229,7 @@
     빅토리아: 배를 위한 FDA 같은 건가요?
 
 072. MINJUN: Very similar. In plain English, it's an independent group of engineers who check every part of a ship so insurance companies will insure it. No approval, no insurance, and no insurance, no ship.
-    민준: 아주 비슷해요. 쉬운 말로, 보험사가 보험을 들어 주도록 배의 모든 부품을 검사하는 독립 엔지니어 단체예요. 승인 없으면 보험 없고, 보험 없으면 배도 없죠.
+    민준: 아주 비슷해요. 쉬운 말로, 보험사가 보험을 받아 주도록 배의 모든 부품을 검사하는 독립 엔지니어 단체예요. 승인 없으면 보험 없고, 보험 없으면 배도 없죠.
 
 073. SAM: Teresa's going to love every minute of this.
     샘: 테레사가 이거 진짜 좋아하겠네.
@@ -252,8 +252,8 @@
 079. SAM: How long will it take, Wen, and I mean honestly, not Monday-optimistic?
     샘: 얼마나 걸려, 웬? 솔직하게. 월요일식 낙관 말고.
 
-080. WEN: A one-tenth size prototype, about a hundred and fifty kilowatts, in eight weeks on Betsy, if Betsy can hold it, and then a full-size motor on a test stand in Ulsan next spring.
-    웬: 10분의 1 크기 시제품, 약 150킬로와트를 8주 안에요. 베치가 버틸 수 있으면 베치에서요. 실물 크기 모터는 내년 봄 울산 시험대에서.
+080. WEN: A one-tenth-scale prototype, about a hundred and fifty kilowatts, in eight weeks on Betsy, if Betsy can hold it. Then a full-size motor on a test stand in Ulsan next spring.
+    웬: 10분의 1 크기 시제품, 약 150킬로와트를 8주 안에요. 베치가 버틸 수 있으면 베치에서요. 그다음 실물 크기 모터는 내년 봄 울산 시험대에서.
 
 081. MINJUN: And when does the first tug go in the water?
     민준: 그럼 첫 예인선은 언제 물에 들어가요?
@@ -343,7 +343,7 @@
     웬: 거버너 철자를 맞게 썼네요. 좋은 신호예요.
 
 110. BEN: On page nineteen, if either side sells more than half of itself to someone else, the other side can buy out the joint venture at a fair price.
-    벤: 19쪽에는, 어느 쪽이든 자기 회사 절반 넘게를 남한테 팔면 상대방이 공정한 가격에 합작사를 사들일 수 있다고 돼 있어.
+    벤: 19쪽에는, 어느 쪽이든 자기 회사의 절반 이상을 남한테 팔면 상대방이 공정한 가격에 합작사를 사들일 수 있다고 돼 있어.
 
 111. VICTORIA: That's a change-of-control clause. Mr. Park is protecting himself in case somebody buys Ferrox.
     빅토리아: 그게 지배권 변경 조항이에요. 누가 페록스를 살 경우를 대비해서 박 대표님이 스스로를 보호하는 거죠.
@@ -388,7 +388,7 @@
     얼: 됐다. 양쪽 다 검은 잉크. 베치, 너 봤지. 너 증인이다.
 
 125. MINJUN: It's done in Ulsan. Mr. Park bowed to the press, and now he's bowing to you. Sam, bow back.
-    민준: 울산도 끝났어요. 대표님이 프레스에 인사하시고 이제 샘한테 인사하세요. 샘, 같이 인사하세요.
+    민준: 울산도 끝났어요. 대표님이 프레스에 인사하시고 이제 샘한테 인사하세요. 샘도 답례로 인사하세요.
 
 126. SAM: Like this? Lily, is this right?
     샘: 이렇게? 릴리, 이거 맞아?
@@ -453,8 +453,8 @@
 146. STAN: You earned every one of those, so don't dye them. Your mother never let me dye mine.
     스탠: 그거 하나하나 다 네가 번 거다. 염색하지 마. 네 엄마는 내가 염색하는 거 절대 못 하게 했어.
 
-147. BRITTANY: That's two copies for sixteen ninety-nine, and where are you going, sir, somewhere nice?
-    브리트니: 두 장에 16달러 99센트요. 어디 가세요, 선생님? 좋은 데요?
+147. BRITTANY: That's two copies for sixteen ninety-nine. So where are you going, sir? Somewhere nice?
+    브리트니: 두 장에 16달러 99센트요. 그런데 어디 가세요, 선생님? 좋은 데요?
 
 148. SAM: Ulsan, in Korea, to see a shipyard and eat dinner with a mother who's angry at my country.
     샘: 한국 울산이요. 조선소 보고, 우리나라한테 화가 나 계신 어머님이랑 저녁 먹으러요.

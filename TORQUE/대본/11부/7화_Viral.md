@@ -57,7 +57,7 @@
 014. GLORIA: And how do you feel, baby?
     글로리아: 그래서 기분이 어때, 얘?
 
-015. TYLER: Like I need a shower. Half of them want Sam to run for Senate, and the other half think Wen is a spy and Sam is a puppet, while a few think Betsy is a person.
+015. TYLER: Like I need a shower. Half of them want Sam to run for Senate, and the other half think Wen is a spy and Sam is a puppet, and a few think Betsy is a person.
     타일러: 샤워해야 할 것 같아요. 절반은 대표님이 상원에 출마해야 한대요. 나머지 절반은 박사님이 스파이고 대표님은 꼭두각시래요. 몇 명은 베치가 사람인 줄 알고요.
 
 016. EARL: Betsy is a person. Don't let her hear you say that.
@@ -118,7 +118,7 @@
     샘: 좋아, 목소리 잃기 전에. 오늘 뭐 돌리지?
 
 035. EARL: Ironjaw needs nineteen thousand, plus Helix fans, and the second pair of robot knees went to Pittsburgh yesterday with Lily and Ravi, along with the new gear, the one that forgives.
-    얼: 아이언조 1만 9천에 헬릭스 팬. 두 번째 로봇 무릎 한 쌍은 어제 릴리랑 라비가 새 기어, 봐주는 기어랑 같이 피츠버그로 가져갔어.
+    얼: 아이언조 1만 9천에 헬릭스 팬. 두 번째 로봇 무릎 한 쌍은 어제 릴리랑 라비가 새 기어, 그 너그러운 기어랑 같이 피츠버그로 가져갔어.
 
 036. SAM: Then let's see if it spins.
     샘: 그럼 일단 돌려 보자.
@@ -132,10 +132,10 @@
 039. OFFICER KIRBY: We've got a car on her street for the weekend, and the post was taken down at four a.m. And her neighbor has agreed to put the shotgun back inside, after some discussion.
     커비 경관: 주말 동안 그 거리에 순찰차를 세워 뒀고, 게시물은 새벽 네 시에 내려갔어요. 이웃분은 얘기를 좀 나눈 끝에 엽총을 집 안에 다시 넣기로 했습니다.
 
-040. SAM: How much discussion? He's not an easy man to discuss with.
-    샘: 얘기를 얼마나 나눴는데요? 쉽게 얘기 통하는 분이 아닌데.
+040. SAM: How much discussion? He's not an easy man to reason with.
+    샘: 얘기를 얼마나 나눴는데요? 쉽게 말이 통하는 분이 아닌데.
 
-041. OFFICER KIRBY: It took two cups of coffee, since he's a retired Army sergeant. He said he'll keep the lawn chair, and I let him keep the lawn chair.
+041. OFFICER KIRBY: It took two cups of coffee. He's a retired Army sergeant. He said he'll keep the lawn chair, and I let him keep the lawn chair.
     커비 경관: 커피 두 잔이요, 퇴역 육군 상사시더라고요. 간이 의자는 계속 두겠다길래 두게 했습니다.
 
 042. TYLER: Sam, you need to come to the sales office and see this.
@@ -150,7 +150,7 @@
 045. SAM: That's not an answer, Tyler.
     샘: 그건 대답이 아니잖아, 타일러.
 
-046. TYLER: It's the only honest answer. Look at the inbox, with two thousand three hundred emails since Wednesday. Our website crashed twice, and the phone system has a voice mailbox that's full, which I didn't know could happen.
+046. TYLER: It's the only honest answer. Look at the inbox: two thousand three hundred emails since Wednesday. Our website crashed twice, and the voice mailbox on our phone system is full, which I didn't know could happen.
     타일러: 그게 유일하게 정직한 대답이에요. 받은편지함 보세요, 수요일 이후로 이메일 2,300통이에요. 웹사이트가 두 번 다운됐고, 전화 음성사서함이 꽉 찼는데, 그게 꽉 찰 수 있는 줄 몰랐어요.
 
 047. GLORIA: Sort them, baby, into real customers, fake customers, reporters, and crazies.
@@ -187,7 +187,7 @@
     글로리아: 알았어. 네가 한 말 중에 제일 CFO다운 말이라 좀 뿌듯하다.
 
 058. TYLER: Here's the bad part. Four of the real customers are canceling, all small ones, and one email says, "We don't do business with companies that hire Chinese nationals."
-    타일러: 이제 나쁜 부분이요. 진짜 고객 중에 작은 데 네 곳이 취소하고 있어요. 한 이메일엔 "우리는 중국 국적자를 고용하는 회사와 거래하지 않는다"고 써 있어요.
+    타일러: 이제 나쁜 부분이요. 진짜 고객 중에 작은 데 네 곳이 취소하고 있어요. 한 이메일엔 "우리는 중국 국적자를 고용하는 회사와 거래하지 않는다"고 쓰여 있어요.
 
 059. SAM: She's a permanent resident, and in three weeks, she's a citizen.
     샘: 웬은 영주권자고, 3주 뒤면 시민이야.
@@ -195,11 +195,11 @@
 060. TYLER: I wrote that back, politely, and he wrote back one word, which wasn't polite.
     타일러: 그렇게 정중하게 답장했더니, 그 사람이 한 단어로 답했는데 정중하지 않았어요.
 
-061. SAM: How much business is it, with the four of them together?
-    샘: 그 네 곳 합치면 거래가 얼마야?
+061. SAM: How much business is that, all four together?
+    샘: 그 네 곳 다 합치면 거래가 얼마야?
 
-062. GLORIA: It's about three hundred thousand a year, out of a lot more than that.
-    글로리아: 연 30만 달러쯤인데, 우리 전체에 비하면 훨씬 작지.
+062. GLORIA: It's about three hundred thousand a year, and we do a lot more than that.
+    글로리아: 연 30만 달러쯤이야. 우리 전체 매출에 비하면 훨씬 작지.
 
 063. SAM: Let them go, and send each of them a letter thanking them for their business and telling them we wish them well, but don't argue.
     샘: 보내 줘. 각자한테 그동안 거래해 줘서 고맙고 잘되길 바란다는 편지 보내. 다투지는 말고.
@@ -237,8 +237,8 @@
 074. MEGAN: Donna stood next to the table until I finished. Wen told me about her mother, about Shenzhen, and about the night she signed the citizenship form, and she told me one thing she's never told you.
     메건: 도나가 제가 다 먹을 때까지 테이블 옆에 서 있었어요. 웬이 어머니 얘기, 선전 얘기, 시민권 서류에 서명한 밤 얘기를 했는데, 당신한테 한 번도 안 한 얘기도 하나 했어요.
 
-075. SAM: What's that, when she tells me everything, usually in one sentence?
-    샘: 그게 뭔데요? 나한테 보통 한 문장으로 다 얘기하는데.
+075. SAM: What's that? She tells me everything, usually in one sentence.
+    샘: 그게 뭔데요? 나한텐 뭐든 다 얘기하는데요, 보통 한 문장으로.
 
 076. MEGAN: You'll read it Sunday, and it's good, Sam. It's about you. I asked her if she'd ever leave Ferrox, and she said, "Only if Sam asks me to. And he never will, because he's too stubborn to be wrong about people."
     메건: 일요일에 읽으세요, 좋은 얘기예요, 샘, 당신 얘기니까요. 페록스를 떠날 생각 있냐고 물었더니, "대표님이 떠나라고 하면요. 근데 절대 안 그럴 거예요. 사람 보는 데선 틀리기 싫어할 만큼 고집이 세니까요"라더라고요.
@@ -256,7 +256,7 @@
     샘: 그 얘긴 못 하는 거 알잖아요.
 
 081. MEGAN: I'm not asking, I'm warning. Two people at Calloway told me Stroud wants a gag clause, a big one. He wants your silence more than he wants his money back.
-    메건: 묻는 게 아니라 경고하는 거예요. 캘러웨이 사람 두 명이 그러는데, 스트라우드가 큰 입막음 조항을 원한대요. 자기 돈 돌려받는 것보다 당신 침묵을 더 원하니까요.
+    메건: 묻는 게 아니라 경고하는 거예요. 캘러웨이 사람 두 명이 그러는데, 스트라우드가 큰 입막음 조항을 원한대요. 자기 돈 돌려받는 것보다 당신 침묵을 더 원한대요.
 
 082. SAM: Thanks, Megan, and I'll remember who told me.
     샘: 고마워요, 메건. 누가 말해 줬는지 기억할게요.
@@ -309,8 +309,8 @@
 098. LILY: Everybody here watched the clip, and Ingrid watched it four times. There's an intern here named Hao, from Shenzhen, who came to Carnegie Mellon two years ago, and when Dad said "America already does," he cried in the break room in front of everybody.
     릴리: 여기 다들 그 영상 봤고, 잉그리드는 네 번 봤대요. 2년 전에 카네기멜런에 온 선전 출신 하오라는 인턴이 있는데, 아빠가 "미국은 이미 의존하고 있다"고 할 때 휴게실에서 다 보는 데서 울었어요.
 
-099. WEN: Why did he cry, did somebody say something to him?
-    웬: 왜 울었대요, 누가 무슨 말이라도 했어요?
+099. WEN: Why did he cry? Did somebody say something to him?
+    웬: 왜 울었대요? 누가 무슨 말이라도 했어요?
 
 100. LILY: He said nobody ever said that about someone like him out loud, in that building.
     릴리: 자기 같은 사람한테 그 건물에서 소리 내서 그런 말을 해 준 사람이 없었대요.
@@ -330,7 +330,7 @@
 105. WEN: You know about page forty-one?
     웬: 41쪽을 알아요?
 
-106. LILY: Marcus told me in 2025, when I was in high school. He said it was the best document he ever read, and it was about why you weren't allowed to read his.
+106. LILY: Marcus told me in 2025, when I was in high school. He said it was the best document he'd ever read, and it was about why you weren't allowed to read his.
     릴리: 2025년에 제가 고등학생 때 마커스가 말해 줬어요. 자기가 읽은 문서 중에 최고인데, 박사님이 왜 자기 걸 못 읽는지에 대한 거였대요.
 
 107. WEN: And what did the boy say after the three paragraphs?
@@ -414,10 +414,10 @@
 133. ERIN: It was two minutes and fourteen seconds. You didn't even get the full fifteen.
     에린: 2분 14초였으니까 15분도 못 채웠어.
 
-134. SAM: Erin, the twenty-first is a Monday, in New York, with Calloway, and I don't know how long it'll take, maybe one day, maybe three.
+134. SAM: Erin, the twenty-first is a Monday. It's New York, with Calloway, and I don't know how long it'll take, maybe one day, maybe three.
     샘: 에린, 21일이 월요일인데, 뉴욕에서 캘러웨이랑 해. 얼마나 걸릴지 모르겠어, 하루일 수도 있고 사흘일 수도 있고.
 
-135. ERIN: I know about New York. Gloria told me at Thursday lunch two weeks ago, so you think I don't know things?
+135. ERIN: I know about New York. Gloria told me at Thursday lunch two weeks ago. You think I don't know things?
     에린: 뉴욕 얘기 알아, 2주 전 목요일 점심에 글로리아가 말해 줬거든. 내가 모르는 줄 알았어?
 
 136. SAM: Tuesday's in there, Tuesday the twenty-second, and I promised six o'clock.
@@ -448,10 +448,10 @@
     샘: 그리고 그다음엔?
 
 145. ERIN: And then come home, not to the plant, not to Betsy, not to a backyard in the dark with your phone in your pocket. Come home to me. My first year of nursing school starts in August, and I'll need you.
-    에린: 그다음엔 집에 와. 공장 말고, 베치 말고, 주머니에 폰 넣고 어두운 뒷마당에 앉아 있는 거 말고. 나한테, 집에 와. 8월에 내 간호대학원 첫 학기 시작하니까 당신이 필요할 거야.
+    에린: 그다음엔 집에 와. 공장 말고, 베치 말고, 주머니에 폰 넣고 어두운 뒷마당에 앉아 있는 거 말고. 나한테, 집에 와. 8월에 내 간호대학원 1학년이 시작되니까 당신이 필요할 거야.
 
 146. SAM: It's your first year, though, not ours.
-    샘: 근데 당신 첫 학기지, 우리 거 아니고.
+    샘: 근데 그건 당신 1학년이지, 우리 건 아니잖아.
 
 147. ERIN: It's ours, Sam. You're making dinner on Wednesdays, and I decided that this morning.
     에린: 우리 거야, 샘. 수요일 저녁은 당신이 해, 오늘 아침에 정했어.

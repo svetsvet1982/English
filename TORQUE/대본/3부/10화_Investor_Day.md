@@ -18,8 +18,8 @@
 001. TYLER: It's starting, everybody, it's starting! Somebody turn up the TV, and Patty, you're closest.
     타일러: 시작해요, 다들, 시작해요! 누가 TV 소리 좀 키워요. 패티, 제일 가까이 있잖아요.
 
-002. PATTY: I'm turning it up, but why is a company meeting on TV anyway, when our meetings are never on TV?
-    패티: 키우고 있어요. 근데 우리 회의는 TV에 안 나오는데, 회사 회의가 왜 TV에 나와요?
+002. PATTY: I'm turning it up. But why is a company meeting on TV, anyway? Our meetings are never on TV.
+    패티: 키우고 있어요. 근데 회사 회의가 왜 TV에 나와요? 우리 회의는 TV에 안 나오는데.
 
 003. GLORIA: It's not a meeting, honey, it's an investor day. Big public companies put on a show once a year for the people who own their stock, with lights, music, and big promises.
     글로리아: 회의가 아니야, 얘, 투자자의 날이야. 큰 상장사들이 1년에 한 번 자기 주식 가진 사람들한테 조명, 음악, 거창한 약속으로 쇼를 하는 거지.
@@ -66,8 +66,8 @@
 017. MARTIN: Thank you, Victoria. Our team built EverSpin in record time. Ninety-one percent of the performance of a rare-earth motor, at a lower cost than anything else made without them.
     마틴: 감사합니다, 빅토리아. 저희 팀은 에버스핀을 기록적인 시간에 만들었습니다. 희토류 모터 성능의 91퍼센트를, 희토류 없이 만든 어떤 제품보다 낮은 비용으로 냅니다.
 
-018. WEN: Ninety-one percent, when ours is ninety-two.
-    웬: 91퍼센트라니, 우리 건 92인데요.
+018. WEN: Ninety-one percent? Ours is ninety-two.
+    웬: 91퍼센트라고요? 우리 건 92인데요.
 
 019. MARTIN: EverSpin motors are assembled at our plant in Saltillo, Mexico, and they will be available through our distributors starting next week. Automotive customers are already in testing.
     마틴: 에버스핀 모터는 멕시코 살티요 공장에서 조립되며, 다음 주부터 유통사를 통해 구매하실 수 있습니다. 자동차 고객사들은 이미 시험 중입니다.
@@ -81,7 +81,7 @@
 022. MARTIN: And because we build at scale, we can offer EverSpin at a price that small competitors simply can't match.
     마틴: 그리고 저희는 대량으로 생산하기 때문에, 작은 경쟁사들이 도저히 따라올 수 없는 가격으로 에버스핀을 제공할 수 있습니다.
 
-023. TYLER: He said "small competitors," and did he just look at the camera? I think he looked right at us.
+023. TYLER: He said "small competitors." Did he just look at the camera? I think he looked right at us.
     타일러: "작은 경쟁사들"이래요. 방금 카메라 봤죠? 우리를 똑바로 쳐다본 것 같은데요.
 
 024. DARNELL: He did, and he definitely meant it.
@@ -126,7 +126,7 @@
 037. SAM: Okay, except for that.
     샘: 그래요, 그것만 빼고.
 
-038. DARNELL: Sir, can I ask how they made the same thing so fast, when you said it took you and Dr. Liu years?
+038. DARNELL: Sir, can I ask how they made the same thing so fast? You said it took you and Dr. Liu years.
     대넬: 사장님, 저쪽은 어떻게 같은 걸 그렇게 빨리 만들었어요? 사장님이랑 리우 박사님은 몇 년 걸렸다고 하셨잖아요.
 
 039. SAM: That's a very good question, Darnell, and I don't have an answer for you today.
@@ -138,13 +138,13 @@
 041. GLORIA: Okay, nobody talks about how fast, not on the floor, not on the phone, and not on social media. If anybody calls you and asks, you say, "Talk to Sam."
     글로리아: 자, 아무도 '얼마나 빨리'에 대해 얘기하지 마. 현장에서도, 전화로도, SNS에서도. 누가 전화해서 물으면 "샘한테 얘기하세요"라고 해.
 
-042. PATTY: Why, is it a secret, and are we in trouble?
+042. PATTY: Why? Is it a secret? Are we in trouble?
     패티: 왜요? 비밀이에요? 우리 곤란한 거예요?
 
 043. GLORIA: It's not a secret, baby, it's a question, and questions like that are for lawyers, not for the break room.
     글로리아: 비밀이 아니라 질문이야, 얘. 그런 질문은 휴게실이 아니라 변호사들 몫이야.
 
-044. TYLER: Sam, your phone, it's Gary, and Nina's on the other line while Frank's texting.
+044. TYLER: Sam, your phone. It's Gary, Nina's on the other line, and Frank's texting.
     타일러: 샘, 폰이요. 개리예요. 니나는 다른 회선에 있고 프랭크는 문자 보내고 있어요.
 
 045. SAM: All three in the same minute, okay. Gary first, since he sounds the most nervous when he's calm.
@@ -222,8 +222,8 @@
 069. SAM: Lower than thirteen ten?
     샘: 13달러 10센트보다 낮게요?
 
-070. FRANK: In Detroit, we measure loyalty in cents per unit, which I told you on day one. I meant it as a joke, mostly.
-    프랭크: 디트로이트에선 의리를 개당 센트로 잰다고 첫날 말했잖아요. 농담으로 한 말이었어요. 대체로는.
+070. FRANK: I told you on day one, in Detroit we measure loyalty in cents per unit. I meant it as a joke, mostly.
+    프랭크: 첫날 말했잖아요. 디트로이트에선 의리를 개당 센트로 잰다고. 농담으로 한 말이었어요. 대체로는.
 
 071. GLORIA: Well, how many fires are we putting out?
     글로리아: 그래서, 불 몇 개 끄는 중이야?
@@ -240,8 +240,8 @@
 075. SAM: Please don't let it be Victoria again.
     샘: 제발 또 빅토리아는 아니길.
 
-076. TYLER: It says the name "Megan Cho," so who's Megan Cho?
-    타일러: "메건 조"라고 이름이 뜨는데, 메건 조가 누구예요?
+076. TYLER: It says "Megan Cho." Who's Megan Cho?
+    타일러: "메건 조"라고 이름이 뜨는데요. 메건 조가 누구예요?
 
 077. GLORIA: She's a reporter who covers industry and tech for one of the big business sites, and my friend at the bank reads her every morning.
     글로리아: 큰 경제 사이트 중 한 곳에서 산업이랑 테크를 쓰는 기자야. 은행 친구가 매일 아침 그 사람 기사 읽어.
@@ -264,8 +264,8 @@
 083. MEGAN: Hi, Mr. Kowalski, my name is Megan Cho, and I cover manufacturing and supply chains. I'm writing about Calloway's announcement today, and your company's name keeps coming up. Do you have a few minutes?
     메건: 안녕하세요, 코왈스키 씨. 제조업이랑 공급망을 취재하는 메건 조라고 합니다. 오늘 캘러웨이 발표에 대해 쓰고 있는데 그쪽 회사 이름이 계속 나와서요. 몇 분 괜찮으세요?
 
-084. SAM: My company's name came up from who, when we don't exactly have a press office?
-    샘: 우리 회사 이름이 누구한테서 나와요? 우리 홍보실 같은 것도 없는데요.
+084. SAM: Who's bringing up my company's name? We don't exactly have a press office.
+    샘: 누가 우리 회사 이름을 꺼내는데요? 우린 홍보실 같은 것도 없는데요.
 
 085. MEGAN: It's from people who know the industry, analysts and a couple of suppliers. They say Ferrox is the only other company in America that makes motors like EverSpin, and that you've been doing it since twenty sixteen.
     메건: 업계를 아는 사람들, 애널리스트랑 협력사 두어 곳이요. Ferrox가 미국에서 에버스핀 같은 모터를 만드는 유일한 다른 회사고, 2016년부터 해 오셨다고 하더라고요.
@@ -309,7 +309,7 @@
 098. SAM: And what does off the record mean?
     샘: 그럼 비공식은 무슨 뜻이에요?
 
-099. MEGAN: Off the record means I can't use it at all, not even without your name. It's just there to help me understand, and most people mix those two up.
+099. MEGAN: Off the record means I can't use it at all, not even without your name. It's just there to help me understand. Most people mix those two up.
     메건: 비공식은 이름 없이도 아예 쓸 수 없다는 뜻이에요. 그냥 제가 이해하는 용도죠. 대부분 그 둘을 헷갈려 해요.
 
 100. SAM: Then here's something on background. Building a good ferrite motor isn't hard, but building one as good as a rare-earth motor is very hard, and it took my team nine years to get to ninety-two percent.
@@ -321,8 +321,8 @@
 102. SAM: I didn't say that, you did.
     샘: 전 그런 말 안 했어요. 기자님이 했죠.
 
-103. MEGAN: I did, okay. I'm going to publish tomorrow morning, but a trade magazine is already running a headline this afternoon, and I'll be honest, you won't like it.
-    메건: 제가 했죠, 좋아요. 전 내일 아침에 기사 낼 건데, 업계지 하나가 오늘 오후에 벌써 제목을 냈어요. 솔직히 마음에 안 드실 거예요.
+103. MEGAN: Fair enough, I did. I'm going to publish tomorrow morning, but a trade magazine is already running a headline this afternoon, and I'll be honest, you won't like it.
+    메건: 맞아요, 제가 했죠. 전 내일 아침에 기사 낼 건데, 업계지 하나가 오늘 오후에 벌써 제목을 냈어요. 솔직히 마음에 안 드실 거예요.
 
 104. SAM: What does it say? You might as well tell me now.
     샘: 뭐라고 했는데요? 차라리 지금 말해 주세요.
@@ -459,7 +459,7 @@
 148. SAM: Go home and sleep, Wen. You can't buy a motor at midnight.
     샘: 집에 가서 자요, 웬. 자정에 모터를 살 순 없잖아요.
 
-149. WEN: I already ordered three online, and they won't ship until next week, but I'm number one on the list.
+149. WEN: I already ordered three online. They won't ship until next week, but I'm number one on the list.
     웬: 벌써 온라인으로 세 개 주문했어요. 다음 주나 돼야 배송되지만, 제가 대기 명단 1번이에요.
 
 150. SAM: Of course you are, Wen. Let's see if it spins.

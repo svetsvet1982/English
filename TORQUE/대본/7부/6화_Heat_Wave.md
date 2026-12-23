@@ -25,7 +25,7 @@
     대넬: 방금 폰이 큰 경보음을 냈어요. 전력망 운영 기관이 두 시부터 일곱 시까지 다들 전기를 아껴 달래요.
 
 004. EARL: Conserve means set your thermostat to seventy-eight and suffer quietly.
-    얼: 아껴라는 건 온도 조절기를 화씨 78도에 맞추고 조용히 고생하라는 뜻이지.
+    얼: 아끼라는 건 온도 조절기를 화씨 78도에 맞추고 조용히 고생하라는 뜻이지.
 
 005. GLORIA: It also means the people who run the grid are worried. When they ask nicely, it's because they don't want to ask rudely.
     글로리아: 그건 전력망 운영하는 사람들이 걱정한다는 뜻이기도 해. 정중하게 부탁할 땐, 무례하게 부탁하기 싫어서야.
@@ -225,7 +225,7 @@
 070. SAM: Go ahead, Gloria. I'm bending steel, but I'm listening.
     샘: 말해요, 글로리아. 강판 구부리고 있지만 듣고 있어요.
 
-071. GLORIA: The two hundred motors at Tony's are on consignment, and the contractors who took them owe us in thirty days, and so far eighteen have paid and thirty-one haven't.
+071. GLORIA: The two hundred motors at Tony's are on consignment. The contractors who took them owe us in thirty days, and so far eighteen have paid and thirty-one haven't.
     글로리아: 토니네 있는 모터 200개 말이야. 위탁이잖아. 가져간 업체들은 30일 안에 내야 하는데, 지금까지 열여덟 곳은 냈고 서른한 곳은 안 냈어.
 
 072. SAM: It's been one week, and they have thirty days.
@@ -283,18 +283,18 @@
     릴리: 그분 괜찮아요, 엄마?
 
 090. ERIN: Hi, honey. We're cooling him with ice and cold IV fluids, and he's going to the ICU. He lives alone in an apartment in East Dayton, and his AC broke Saturday, but he didn't tell anyone.
-    에린: 안녕, 우리 딸. 얼음이랑 차가운 수액으로 열을 내리고 있어. 중환자실로 가셔. 이스트 데이턴 아파트에 혼자 사시는데, 토요일에 에어컨이 고장 났는데 아무한테도 말을 안 하셨대.
+    에린: 안녕, 우리 딸. 얼음이랑 차가운 수액으로 열을 내리고 있어. 중환자실로 가셔. 이스트 데이턴 아파트에 혼자 사시는 분이야. 토요일에 에어컨이 고장 났는데 아무한테도 말을 안 하셨대.
 
 091. SAM: Why didn't he tell anyone?
     샘: 왜 아무한테도 말 안 했대?
 
-092. ERIN: His neighbor said he didn't want to bother the landlord and said, "I'll just ride it out," which is what they all say, and they ride it out until they can't.
-    에린: 이웃 말로는 집주인 귀찮게 하기 싫다면서 "그냥 버틸게" 하셨대. 다들 그렇게 말해. 그리고 못 버틸 때까지 버티지.
+092. ERIN: His neighbor said he didn't want to bother the landlord and kept saying, "I'll just ride it out." They all say that, and they ride it out until they can't.
+    에린: 이웃 말로는 집주인 귀찮게 하기 싫다면서 "그냥 버틸게"라고만 하셨대. 다들 그렇게 말해. 그리고 못 버틸 때까지 버티지.
 
 093. SAM: Erin, do you know which building it was?
     샘: 에린, 어느 건물인지 알아?
 
-094. ERIN: The neighbor said the Wayne Avenue apartments, the old brick ones, but why?
+094. ERIN: The neighbor said the Wayne Avenue apartments, the old brick ones. Why?
     에린: 이웃이 웨인 애비뉴 아파트래. 오래된 벽돌 건물. 왜?
 
 095. SAM: Because I can't fix a hundred and six degrees, but I can fix a fan. Hold on. Tyler, call Reggie, he's in Kettering, ten minutes from Wayne Avenue.
@@ -313,7 +313,7 @@
     에린: 나도 그래. 그게 중증도 분류야. 눈앞에 있는 사람을 치료하고, 끝내 문까지 못 온 사람들은 생각 안 하려고 애쓰는 거지.
 
 100. REGGIE: Sam? Tyler says you've got a building on Wayne Avenue.
-    레지: 샘? 타일러 말로는 웨인 애비뉴에 건물 하나가 있다며.
+    레지: 샘? 타일러 말로는 웨인 애비뉴에 손볼 건물이 있다며.
 
 101. SAM: Reggie, it's an old brick building. A man went to the hospital from there today, because his AC died Saturday, and I don't know how many others are down.
     샘: 레지, 오래된 벽돌 건물이에요. 오늘 거기서 한 분이 병원에 실려 갔어요. 토요일에 에어컨이 죽었대요. 다른 데도 몇 세대나 고장 났는지 몰라요.
@@ -375,13 +375,13 @@
 120. LILY: After this summer I'm at Purdue. Fix it before then.
     릴리: 이번 여름 끝나면 전 퍼듀에 있어요. 그 전에 고쳐요.
 
-121. LORRAINE: Mr. Kowalski? I'm Lorraine Fitch, and I manage Maple Court, and Tony said you were bringing a miracle in a van.
+121. LORRAINE: Mr. Kowalski? I'm Lorraine Fitch, the manager here at Maple Court. Tony said you were bringing a miracle in a van.
     로레인: 코왈스키 씨? 로레인 피치예요. 메이플 코트 관리소장이에요. 토니 말로는 밴에 기적을 싣고 오신다던데요.
 
 122. SAM: It's a hundred and twenty-one motors and three tired people. How is everyone?
     샘: 모터 121개랑 지친 사람 셋이요. 다들 어떠세요?
 
-123. LORRAINE: The community room has ninety people in a space for sixty, and the fire department came by twice, and we sent two residents to the hospital as a precaution, but both are okay.
+123. LORRAINE: The community room has ninety people in a space meant for sixty. The fire department came by twice, and we sent two residents to the hospital as a precaution, but both are okay.
     로레인: 주민 회의실이 예순 명 공간에 아흔 명이에요. 소방서가 두 번 다녀갔고, 예방 차원에서 입주민 두 분을 병원에 보냈어요. 두 분 다 괜찮으세요.
 
 124. TONY: Nicky and my guys have already pulled thirty dead motors. Sam, I need the adapters right now. Give me the box.
@@ -435,7 +435,7 @@
 140. TONY: Three-C! Clarence, your blower's in, and Nicky just programmed it. Go feel your living room.
     토니: 3C! 클래런스, 송풍기 달았어요. 니키가 방금 프로그래밍했어요. 거실 가서 느껴 보세요.
 
-141. CLARENCE: Well, I'll be damned, that's cold air. Young man, you just got a Christmas card for the rest of my life.
+141. CLARENCE: Well, I'll be damned, that's cold air. Young man, you just earned yourself a Christmas card for the rest of my life.
     클래런스: 허, 이거 참. 찬 바람이네. 젊은이, 내 남은 평생 크리스마스카드 받게 됐소.
 
 142. NICKY: Uncle Tony, that's twelve with thirty-two to go, and I need more adapters on the third floor.
@@ -447,14 +447,14 @@
 144. TYLER: Sam, your phone's ringing, and it's Reggie.
     타일러: 샘, 전화요. 레지예요.
 
-145. REGGIE: On Wayne Avenue there were six apartments down, and two of them had people who didn't want to complain, but they're cool now, and the landlord showed up, embarrassed, and said he'll pay.
-    레지: 웨인 애비뉴는 여섯 세대가 고장이었어요. 그중 둘은 불평하기 싫어하던 분들이었는데, 이제 시원해요. 집주인이 와서 낸다고 했어요. 창피해하더라고요.
+145. REGGIE: Six apartments were down on Wayne Avenue, and two of them had people who didn't want to complain. They're cool now. The landlord showed up, embarrassed, and said he'll pay.
+    레지: 웨인 애비뉴는 여섯 세대가 고장이었어요. 그중 둘은 불평하기 싫어하던 분들이었는데, 이제 시원해요. 집주인이 창피해하면서 와서는 자기가 낸다고 했어요.
 
 146. SAM: Thank you, Reggie, and I mean it.
     샘: 고마워요, 레지. 진심이에요.
 
 147. REGGIE: Tell Darnell his uncle still has it, and tell Tony I don't owe him forty.
-    레지: 대넬한테 삼촌 아직 살아 있다고 전해요. 그리고 토니한텐 40 안 빚졌다고요.
+    레지: 대넬한테 삼촌 아직 안 녹슬었다고 전해요. 그리고 토니한텐 40 안 빚졌다고요.
 
 148. TYLER: Sam, it's eleven o'clock, and Ben's calling for the third time.
     타일러: 샘, 열한 시예요. 벤이 세 번째 전화해요.

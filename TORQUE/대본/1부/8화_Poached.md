@@ -24,10 +24,10 @@
 003. SAM: It's from Kevin: "Dear Sam, please accept this letter as my formal resignation."
     샘: 케빈이에요. "샘에게, 이 편지를 제 공식 사직서로 받아 주십시오."
 
-004. GLORIA: And what about the other one, which I hope is a birthday card?
+004. GLORIA: And what about the other one? Please tell me it's a birthday card.
     글로리아: 다른 하나는? 생일 카드라고 말해 줘.
 
-005. SAM: It's Luis, Luis Ortega, our test engineer, who's been here three years.
+005. SAM: It's Luis, Luis Ortega, our test engineer. He's been here three years.
     샘: 루이스예요. 루이스 오르테가. 우리 테스트 엔지니어요. 3년 일했어요.
 
 006. GLORIA: Both on the same day? That's not a coincidence, baby, that's a plan.
@@ -39,7 +39,7 @@
 008. GLORIA: You were right not to treat him like a criminal, but you could've treated him like a man with a better offer in his pocket.
     글로리아: 범죄자 취급 안 한 건 잘한 거야. 근데 주머니에 더 좋은 제안 넣고 다니는 사람처럼은 대할 수 있었지.
 
-009. SAM: Where are they going, and does either letter say?
+009. SAM: Does either letter say where they're going?
     샘: 어디로 간대요? 편지에 써 있어요?
 
 010. GLORIA: You don't need the letter to know where they're going, Sam.
@@ -60,7 +60,7 @@
 015. SAM: Can you gently ask him to come in? I want to talk to him first, and then Luis.
     샘: 들어오라고 좀 해 줄래요? 부드럽게요. 케빈이랑 먼저 얘기하고, 그다음에 루이스요.
 
-016. GLORIA: Do you want me in the room, since I'm good at quiet faces?
+016. GLORIA: Do you want me in the room? I'm good at quiet faces.
     글로리아: 나도 들어갈까? 나 무표정 잘하잖아.
 
 017. SAM: No, just the two of us. He's worked for me for five years, and he deserves that.
@@ -93,16 +93,16 @@
 026. SAM: You're not a coward, it's just a hard conversation. Can I ask where you're going?
     샘: 겁쟁이 아니야. 어려운 대화잖아. 어디로 가는지 물어봐도 돼?
 
-027. KEVIN: It's Calloway Dynamics, in Charlotte, although I'll work remotely at first and then move down in the summer.
-    케빈: 캘러웨이 다이내믹스요. 샬럿에 있는. 음, 처음엔 원격으로 일하다가 여름에 내려갈 거예요.
+027. KEVIN: It's Calloway Dynamics, in Charlotte. I'll work remotely at first, though, and then move down in the summer.
+    케빈: 캘러웨이 다이내믹스요. 샬럿에 있는. 처음엔 원격으로 일하다가 여름에 내려갈 거예요.
 
-028. SAM: Can I ask what they offered you, even though you don't have to tell me?
+028. SAM: Can I ask what they offered you? You don't have to tell me.
     샘: 얼마 제시했는지 물어봐도 돼? 말 안 해도 돼.
 
 029. KEVIN: No, it's okay, you should know. Two hundred and ten thousand a year, plus a forty-thousand-dollar signing bonus, plus stock.
     케빈: 아니요, 괜찮아요. 아셔야죠. 연봉 21만 달러요. 거기에 사이닝 보너스 4만 달러, 주식까지요.
 
-030. SAM: Two hundred and ten, which is double what we pay you.
+030. SAM: Two hundred and ten. That's double what we pay you.
     샘: 21만. 우리가 주는 것의 두 배네.
 
 031. KEVIN: It's a little more than double, actually.
@@ -147,7 +147,7 @@
 044. SAM: Okay, and who's your new boss over there?
     샘: 알았어. 거기 새 상사는 누구야?
 
-045. KEVIN: Why does that matter, when it's a big company?
+045. KEVIN: Why does that matter? It's a big company.
     케빈: 그게 왜 중요해요? 큰 회사인데.
 
 046. SAM: It doesn't, I'm just curious who's smart enough to hire you.
@@ -174,14 +174,14 @@
 053. KEVIN: I understand what you're saying.
     케빈: 무슨 말씀인지 이해해요.
 
-054. SAM: The second thing is that I need your laptop and your badge today, before you leave the building, and you'll still get paid for your two weeks, you just don't need to come in.
+054. SAM: The second thing is that I need your laptop and your badge today, before you leave the building. You'll still get paid for your two weeks. You just don't need to come in.
     샘: 두 번째. 오늘 건물 나가기 전에 노트북이랑 출입증 줘. 2주 치 급여는 그대로 나가. 그냥 출근만 안 하면 돼.
 
 055. KEVIN: Today? I was going to give two weeks' notice, because I wanted to finish the test scripts for the retest.
     케빈: 오늘요? 2주 전에 통보하려고 했어요. 재시험용 테스트 스크립트를 끝내고 싶었거든요.
 
 056. SAM: I know you were, and that's kind. But when someone goes to a competitor, it's normal for them to leave right away. It protects both of us, so nobody can ever say you took anything.
-    샘: 그랬겠지. 고마운 마음이야. 근데 경쟁사로 가는 사람은 바로 나가는 게 보통이야. 우리 둘 다 보호하는 거지. 네가 뭘 가져갔다고 아무도 말 못 하게.
+    샘: 그랬겠지. 그 마음은 고마워. 근데 경쟁사로 가는 사람은 바로 나가는 게 보통이야. 우리 둘 다 보호하는 거지. 네가 뭘 가져갔다고 아무도 말 못 하게.
 
 057. KEVIN: Calloway isn't a competitor. Like I told you, it's a different division.
     케빈: 캘러웨이는 경쟁사가 아니에요. 말씀드렸잖아요. 다른 사업부라고요.
@@ -192,7 +192,7 @@
 059. KEVIN: Wait, she tried to buy the whole company?
     케빈: 잠깐만요. 그 사람이 회사를 통째로 사려고 했다고요?
 
-060. SAM: You didn't know that, and nobody at Calloway told you?
+060. SAM: You didn't know that? Nobody at Calloway told you?
     샘: 몰랐어? 캘러웨이에서 아무도 얘기 안 해 줬어?
 
 061. KEVIN: No, nobody told me that, and Martin didn't say anything about it.
@@ -219,7 +219,7 @@
 068. SAM: Luis, come in and sit down. I'm guessing you're also going to Charlotte.
     샘: 루이스. 들어와. 앉아. 너도 샬럿 가는 것 같은데.
 
-069. LUIS: How did you know, did Kevin already tell you?
+069. LUIS: How did you know? Did Kevin already tell you about it?
     루이스: 어떻게 아셨어요? 케빈이 벌써 말했어요?
 
 070. SAM: It was a lucky guess, with two letters on the same morning. Is it the same offer?
@@ -228,14 +228,14 @@
 071. LUIS: It's not as big as Kevin's, but it's a lot more than here, and they said I could work on bigger projects, defense stuff and aerospace, things you can't really do at a company with thirty-eight people.
     루이스: 케빈만큼 크진 않아요. 근데 여기보단 훨씬 많아요. 그리고 더 큰 프로젝트를 할 수 있대요. 방산, 항공우주요. 서른여덟 명짜리 회사에선 못 하는 것들이요.
 
-072. SAM: That's fair, actually a fair point. We can't give you a fighter jet to work on.
+072. SAM: That's fair. That's actually a fair point. We can't give you a fighter jet to work on.
     샘: 맞는 말이야. 정말 일리 있어. 우린 전투기를 줄 순 없으니까.
 
 073. LUIS: No offense, Sam. I love it here, and I love Old Betsy, but I'm twenty-eight, and I want to see what it's like to work somewhere big.
     루이스: 기분 나빠하지 마세요, 샘. 여기 정말 좋아요. 올드 베치도 좋고요. 근데 전 스물여덟이고, 큰 데서 일하는 게 어떤지 보고 싶어요.
 
 074. SAM: None taken. I worked somewhere big for ten years, and I'll tell you a secret: it's mostly meetings.
-    샘: 안 나빠. 나도 큰 데서 10년 일했어. 비밀 하나 알려 줄게. 대부분 회의야.
+    샘: 기분 안 나빠. 나도 큰 데서 10년 일했어. 비밀 하나 알려 줄게. 대부분 회의야.
 
 075. LUIS: Kevin said the same thing.
     루이스: 케빈도 똑같은 말 했어요.
@@ -249,7 +249,7 @@
 078. SAM: Kevin recruited you.
     샘: 케빈이 널 데려간 거구나.
 
-079. LUIS: I guess so, and I thought you knew. He said Martin was building a whole new team, and that they wanted people who understood ferrite.
+079. LUIS: I guess so. I thought you knew. He said Martin was building a whole new team, and that they wanted people who understood ferrite.
     루이스: 그런가 봐요. 아시는 줄 알았어요. 마틴이 완전히 새 팀을 꾸린다고, 페라이트를 아는 사람을 원한다고 했어요.
 
 080. SAM: People who understand ferrite, for factory automation software?
@@ -279,7 +279,7 @@
 088. TYLER: That's dirty, so dirty. They try to buy us, you say no, and so they just take our people? Can they even do that?
     타일러: 치사하네요. 진짜 치사해요. 우릴 사려다가 거절당하니까 사람을 빼 가요? 그래도 돼요?
 
-089. GLORIA: They can do that, honey, and it's called poaching, which is legal as long as they don't take our secrets with them.
+089. GLORIA: They can do that, honey. It's called poaching, and it's legal as long as they don't take our secrets with them.
     글로리아: 그래도 돼, 얘. 그걸 인재 빼가기라고 해. 우리 비밀만 안 가져가면 합법이야.
 
 090. TYLER: What about non-competes? I had one at my last job, and I couldn't work for a competitor for a year.
@@ -297,7 +297,7 @@
 094. SAM: I still believe in freedom, Gloria.
     샘: 전 아직도 자유를 믿어요, 글로리아.
 
-095. GLORIA: I know you do, baby, and I'm just saying freedom costs money sometimes.
+095. GLORIA: I know you do, baby. I'm just saying freedom costs money sometimes.
     글로리아: 알아, 얘. 그냥 자유가 가끔은 돈이 든다는 거지.
 
 096. EARL: Sit down, everybody. You're all making me nervous, standing around like it's a funeral.
@@ -327,7 +327,7 @@
 104. WEN: Then I'll do four. It's only eight days.
     웬: 그럼 네 개 할게요. 8일밖에 안 돼요.
 
-105. TYLER: Sam, can I ask the question everybody's thinking: is anybody else going to leave, and should we be worried?
+105. TYLER: Sam, can I ask the question everybody's thinking? Is anybody else going to leave, and should we be worried?
     타일러: 샘, 다들 생각하는 질문 해도 돼요? 또 떠나는 사람 있어요? 우리 걱정해야 돼요?
 
 106. SAM: That's a fair question, and I'll answer it as honestly as I can. If Calloway calls you and offers you double, I can't match it, not this year.
@@ -399,7 +399,7 @@
 128. SAM: Hold on, Wen. Engineers download code all the time. Maybe he was working from home, or maybe he wanted to test something.
     샘: 잠깐, 웬. 엔지니어들은 늘 코드를 내려받잖아요. 집에서 일했을 수도 있고, 뭘 시험해 보려 했을 수도 있고요.
 
-129. WEN: Maybe, but normally Kevin downloads one or two folders, the ones he's working on, and in five years he has never copied the whole repository, not once, until three weeks before he resigned.
+129. WEN: Maybe, but normally Kevin downloads one or two folders, the ones he's working on. In five years he has never copied the whole repository, not once, until three weeks before he resigned.
     웬: 그럴 수도요. 근데 케빈은 보통 작업 중인 폴더 한두 개만 받아요. 5년 동안 저장소 전체를 복사한 적은 한 번도 없어요. 사직하기 3주 전까지는요.
 
 130. SAM: Okay, that's not good.
@@ -411,11 +411,11 @@
 132. SAM: Of course there is one more thing.
     샘: 당연히 하나 더 있겠죠.
 
-133. WEN: I looked at Kevin's professional profile online, and he connected with a man named Martin Shaw in October, who is the head of motor development at Calloway.
+133. WEN: I looked at Kevin's professional profile online. In October, he connected with a man named Martin Shaw, the head of motor development at Calloway.
     웬: 케빈 온라인 경력 프로필을 봤어요. 10월에 마틴 쇼라는 사람이랑 연결됐더라고요. 마틴 쇼는 캘러웨이 모터 개발 책임자예요.
 
-134. SAM: Motor development, when Kevin told me this morning it was factory automation, nothing to do with motors, and he promised.
-    샘: 모터 개발이라고요. 케빈은 오늘 아침에 공장 자동화라고, 모터랑 상관없다고 했어요. 약속까지 했고요.
+134. SAM: Motor development? Kevin told me this morning it was factory automation, nothing to do with motors, and he promised.
+    샘: 모터 개발이라고요? 케빈은 오늘 아침에 공장 자동화라고, 모터랑 상관없다고 했어요. 약속까지 했고요.
 
 135. WEN: Then he lied to you this morning.
     웬: 그럼 오늘 아침에 거짓말한 거네요.
@@ -426,7 +426,7 @@
 137. WEN: Victoria said they were building their own ferrite motor, and Martin couldn't figure out our software. Now he has the person who helped write it, and maybe a copy of all of it.
     웬: 빅토리아가 자체 페라이트 모터를 만든다고 했죠. 마틴은 우리 소프트웨어를 못 알아냈고요. 이제 그걸 같이 짠 사람이 생겼고, 어쩌면 전체 사본까지 생긴 거예요.
 
-138. SAM: What do we do, call a lawyer, or call the police?
+138. SAM: What do we do? Call a lawyer, or call the police?
     샘: 어떻게 해요? 변호사 불러요? 경찰 불러요?
 
 139. WEN: Not tonight. If we accuse him with only this, he'll say he was working late, and we'll look desperate. Calloway's lawyers will eat us for breakfast.
@@ -438,7 +438,7 @@
 141. WEN: We save everything, the logs, the dates, and his laptop. Gloria already locked it in her office, and nobody turns it on or touches it. If he took something, it'll show up someday.
     웬: 다 보관해요. 기록, 날짜, 그 사람 노트북. 글로리아가 벌써 자기 사무실에 잠가 뒀어요. 아무도 켜지 말고 만지지도 말고요. 뭘 가져갔다면 언젠가 드러날 거예요.
 
-142. SAM: Show up how, when they're not going to send us a thank-you card?
+142. SAM: Show up how? They're not going to send us a thank-you card.
     샘: 어떻게 드러나요? 감사 카드를 보내 줄 것도 아닌데.
 
 143. WEN: In a product. If Calloway ever sells a motor that does what ours does, I'll buy one, open it, and look inside the software.

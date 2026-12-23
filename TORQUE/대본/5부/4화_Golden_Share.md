@@ -174,8 +174,8 @@
 053. GLORIA: My old bank would have given me a loan in five minutes with that on the paperwork.
     글로리아: 서류에 그게 있었으면 내 옛날 은행은 5분 만에 대출해 줬을 거야.
 
-054. BEN: Exactly. It's not a bad deal, it's a big deal with a heavy price, and the price isn't money. It's control rights.
-    벤: 바로 그거야. 그러니까 나쁜 딜은 아니야. 값이 비싼 큰 딜이지. 그 값은 돈이 아니라 통제권이야.
+054. BEN: Exactly. It's not a bad deal. It's a big deal with a heavy price, and the price isn't money. It's control rights.
+    벤: 바로 그거야. 나쁜 딜은 아니야. 값이 비싼 큰 딜이지. 그 값은 돈이 아니라 통제권이야.
 
 055. SAM: What do you mean by control rights?
     샘: 통제권이 무슨 뜻이에요?
@@ -214,7 +214,7 @@
     타일러: 그럼 어디서 와요, 리우 박사님? 은행이요? 글로리아가 봄부터 중소기업청에 사정하고 있는데요.
 
 067. WEN: From customers, from the Army contract, and from investors who want profit, not permission. It's slower, but slower and free is better than faster and owned.
-    웬: 고객한테서요. 육군 계약에서요. 허락이 아니라 이익을 원하는 투자자한테서요. 더 느리겠지만, 느리고 자유로운 게 빠르고 소유당하는 것보다 나아요.
+    웬: 고객한테서요. 육군 계약에서요. 허락이 아니라 이익을 원하는 투자자한테서요. 더 느리겠지만, 느려도 자유로운 게 빠르지만 누군가에게 매인 것보다 나아요.
 
 068. TYLER: "Owned." That's a strong word.
     타일러: '매인 것.' 센 단어네요.
@@ -222,7 +222,7 @@
 069. WEN: It's a precise word. I've lived in a country where the government holds a golden share in everything, and I didn't come here to find another one.
     웬: 정확한 단어예요. 정부가 모든 것에 황금주를 쥔 나라에서 살아 봤어요. 또 그런 걸 찾으러 여기 온 게 아니에요.
 
-070. TYLER: That's not fair, Dr. Liu, this isn't China.
+070. TYLER: That's not fair, Dr. Liu. This isn't China.
     타일러: 그건 공평하지 않아요, 박사님. 여긴 중국이 아니잖아요.
 
 071. WEN: No, it isn't, and I want to keep it that way. That's my whole point.
@@ -247,7 +247,7 @@
     샘: 형님, 그건 당장 일어날 일 아니에요. 저 은퇴 안 해요.
 
 078. EARL: I know, and I'll be dead first. But Patty's fifty-three, Darnell's twenty-eight, and Jayden's twenty, and someday it's their company too. Don't sign their someday away.
-    얼: 알아. 내가 먼저 죽겠지. 근데 패티는 쉰셋, 다넬은 스물여덟, 제이든은 스물이야. 언젠가는 걔들 회사이기도 해. 걔들의 언젠가를 서명으로 넘겨주지 마.
+    얼: 알아. 내가 먼저 죽겠지. 근데 패티는 쉰셋, 대넬은 스물여덟, 제이든은 스물이야. 언젠가는 걔들 회사이기도 해. 걔들의 언젠가를 서명으로 넘겨주지 마.
 
 079. GLORIA: Okay, now I'll talk. Can I be the bad guy for a minute?
     글로리아: 좋아, 이제 내가 말할게. 잠깐 악역 좀 해도 돼?
@@ -313,7 +313,7 @@
     벤: 얼, 지금 당장 너랑 결혼하고 싶다.
 
 100. EARL: Get in line behind Loretta, Ben.
-    얼: 줄 서. 로레타가 먼저야.
+    얼: 줄 서, 벤. 로레타가 먼저야.
 
 101. LILY: Grandpa, why is there pencil all over these pages? It looks like a crime scene.
     릴리: 할아버지, 이 종이들 왜 온통 연필 자국이야? 범죄 현장 같아.
@@ -328,7 +328,7 @@
     스탠: 맘에 안 드는 게 많았지. 샘, 앉아. 파이는 가져왔냐?
 
 105. SAM: Pumpkin, from Lou's. Donna says it's practice for Thursday.
-    샘: 호박 파이요, Lou's에서. 도나가 목요일 연습용이래요.
+    샘: 호박 파이요, 루네 가게에서요. 도나가 목요일 연습용이래요.
 
 106. STAN: Good. Now listen, I read this four times. I'm not a lawyer, but I was a union steward for eleven years, and I've read a lot of contracts written by people who wanted something from me.
     스탠: 좋아. 이제 들어 봐. 이거 네 번 읽었다. 변호사는 아니지만 노조 대의원을 11년 했어. 나한테서 뭘 원하는 사람들이 쓴 계약서를 많이 읽어 봤지.
@@ -370,7 +370,7 @@
     스탠: 네 아빠는 4쪽 7조, 이 문장엔 노를 해야 한다고 본다. 나머지는 모르지. 돈은 좋은 돈이야. 세금이고, 그중 일부는 내 돈이야. 내 돈으로 모레인에 공장이 서면 좋겠다.
 
 119. SAM: So take the money, refuse the share.
-    샘: 그러니까 돈은 받고 주식은 거절하라.
+    샘: 그러니까 돈은 받고 주식은 거절하라는 거네요.
 
 120. STAN: Ask for it. They might say no, and if they do, you know what they really wanted. It was never the plant, it was the keys.
     스탠: 요구해 봐. 안 된다고 할 수도 있지. 그러면 그쪽이 진짜 원한 게 뭔지 아는 거야. 공장이 아니었던 거지. 열쇠였던 거야.
@@ -400,7 +400,7 @@
     벤: 타협했어. 명확하고 조금 예의 바르게. 샘, 보내기 전에 읽어 봐.
 
 129. SAM: Okay, number one. "Can the special share be removed? Under what conditions, and after how many years?"
-    샘: 좋아, 1번. "특별주를 없앨 수 있는가? 어떤 조건으로, 몇 년 뒤에?"
+    샘: 좋아, 하나. "특별주를 없앨 수 있습니까? 있다면 어떤 조건으로, 몇 년 뒤에 가능합니까?"
 
 130. BEN: That one's mine. If the answer's "never," that tells us a lot.
     벤: 그건 내 거야. 답이 '절대 안 된다'면 많은 걸 알려 주지.

@@ -30,7 +30,7 @@
 005. SAM: Okay, okay, gather around Betsy, and Tyler, I promise we'll talk about cough medicine in a minute. First, what spins today?
     샘: 알았어, 알았어. 베치 앞으로 모여. 타일러, 기침약 얘기는 조금 있다 하자, 약속할게. 먼저, 오늘 뭐 돌리지?
 
-006. EARL: The first two hundred Rivet motors with the new current limit, which is Wen's parking-lot fix, and if they pass, we know the software is ready for the retest on the eighteenth.
+006. EARL: The first two hundred Rivet motors with the new current limit, Wen's parking-lot fix. If they pass, we know the software is ready for the retest on the eighteenth.
     얼: 새 전류 제한 들어간 리벳 모터 첫 이백 개. 웬의 주차장 수정판이지. 통과하면 18일 재시험에 소프트웨어 준비됐다는 거야.
 
 007. WEN: They'll pass. I ran the long hill simulation eleven times last night.
@@ -72,10 +72,10 @@
 019. EARL: Now you're talking, Doctor.
     얼: 이제야 말이 통하네, 박사.
 
-020. WEN: Okay, first, gallium and germanium aren't rare earths, they're different metals, but they're in the same family of problems, and people call them critical minerals.
+020. WEN: Okay, first, gallium and germanium aren't rare earths. They're different metals, but they're in the same family of problems, and people call them critical minerals.
     웬: 좋아요. 먼저, 갈륨이랑 게르마늄은 희토류가 아니에요. 다른 금속이에요. 하지만 같은 종류의 문제에 속하죠. 사람들은 핵심광물이라고 불러요.
 
-021. TYLER: Critical meaning what, rare, expensive, or both?
+021. TYLER: Critical meaning what? Rare, expensive, or both?
     타일러: 핵심이라는 게 무슨 뜻이에요? 희귀하다? 비싸다? 둘 다?
 
 022. WEN: Critical meaning two things at the same time: modern technology really needs them, and the supply is concentrated in a few places, so it can be cut off easily.
@@ -90,7 +90,7 @@
 025. TYLER: Night-vision equipment, okay, now I'm paying attention.
     타일러: 야간 투시 장비요. 좋아요, 이제 귀가 번쩍 뜨이네요.
 
-026. EARL: So why did China ban it now, just to be mean?
+026. EARL: So why did China ban it now? Just to be mean?
     얼: 그럼 중국은 왜 지금 금지한 거야? 그냥 심술이야?
 
 027. WEN: It's not about being mean, it's about leverage. A few days before this, Washington announced new limits on selling advanced chip technology to China, and this is China's answer: you hurt our chips, we hurt yours.
@@ -133,16 +133,16 @@
     웬: 제일 강한 영구자석, 그러니까 전기차, 풍력 터빈, 전투기, 그리고 우리 같은 모터 대부분에 들어가는 거요? 90퍼센트쯤이에요.
 
 040. EARL: Ninety percent. Of everything. From one country.
-    얼: 90퍼센트. 전부 중에. 한 나라에서.
+    얼: 90퍼센트. 그 많은 게. 한 나라에서.
 
-041. WEN: That's what a chokepoint is, one narrow place that everything has to pass through. If someone closes it, everything behind it stops.
+041. WEN: That's what a chokepoint is: one narrow place that everything has to pass through. If someone closes it, everything behind it stops.
     웬: 그게 병목 지점이에요. 모든 게 지나가야 하는 좁은 길목 하나. 누가 그걸 막으면 뒤에 있는 건 다 멈춰요.
 
 042. SAM: So it's like a bridge on the only road into town.
     샘: 마을로 들어오는 유일한 길에 있는 다리 같은 거네요.
 
 043. WEN: Like a bridge, and right now, China is standing on the bridge, holding a very small gate made of gallium, and showing everybody that the gate works.
-    웬: 다리 같은 거죠. 그리고 지금 중국이 그 다리 위에 서서 갈륨으로 만든 아주 작은 문을 들고, 문이 작동한다는 걸 다들한테 보여 주고 있는 거예요.
+    웬: 다리 같은 거죠. 그리고 지금 중국이 그 다리 위에 서서 갈륨으로 만든 아주 작은 문을 들고, 문이 작동한다는 걸 모두에게 보여 주고 있는 거예요.
 
 044. GLORIA: Wen, honey, you'd make a very good teacher, you know that?
     글로리아: 웬, 얘, 너 선생님 하면 아주 잘하겠다.
@@ -150,13 +150,13 @@
 045. WEN: My father was a teacher, and he said I explain things like a robot. I'm trying to improve.
     웬: 아버지가 선생님이셨어요. 제가 로봇처럼 설명한다고 하셨죠. 나아지려고 노력 중이에요.
 
-046. TYLER: Okay, here's my real question, since our motors don't use rare earths: honestly, isn't this good news for us?
+046. TYLER: Okay, here's my real question. Our motors don't use rare earths, so honestly, isn't this good news for us?
     타일러: 좋아요, 진짜 질문은 이거예요. 우리 모터는 희토류를 안 쓰잖아요. 솔직히 이거 우리한텐 좋은 소식 아니에요?
 
 047. WEN: In one way, yes. If China ever restricts rare earth magnets, every company that needs a motor without them will call us. That's the dream Victoria Lang flew to Columbus to buy.
     웬: 한편으로는 그래요. 중국이 희토류 자석을 제한하면, 그게 없는 모터가 필요한 회사는 다 우리한테 전화할 거예요. 빅토리아 랭이 콜럼버스까지 날아와서 사려던 꿈이 그거죠.
 
-048. TYLER: So it's good for us, and I knew it.
+048. TYLER: So it's good for us. I knew it.
     타일러: 그러니까 좋은 거네요. 그럴 줄 알았어요.
 
 049. WEN: In another way, it's dangerous. If everybody calls us at the same time, we can't make enough motors, and somebody bigger will try to copy us, or steal us, or buy our suppliers.
@@ -174,13 +174,13 @@
 053. WEN: We make very good motors out of very cheap rust, and that's the whole trick. Ferrite magnets are much weaker than rare earth magnets, so our rotor design and our software make up the difference.
     웬: 아주 싼 녹으로 아주 좋은 모터를 만드는 거예요. 그게 비결이죠. 페라이트 자석은 희토류 자석보다 훨씬 약해서, 우리 로터 설계랑 소프트웨어가 그 차이를 메워요.
 
-054. GLORIA: And who sells us the rust, and please don't say China?
+054. GLORIA: And who sells us the rust? Please don't say China.
     글로리아: 그 녹은 누가 우리한테 팔아? 제발 중국이라고 하지 마.
 
 055. WEN: We buy our ferrite magnets from two places, a small plant in Indiana and a bigger company in Japan. The strontium comes mostly from Mexico and Spain, so none of it depends on China.
     웬: 페라이트 자석은 두 군데서 사요. 인디애나의 작은 공장이랑 일본의 더 큰 회사요. 스트론튬은 주로 멕시코랑 스페인에서 오고요. 중국에 의존하는 건 하나도 없어요.
 
-056. TYLER: That's beautiful, and it should be on our website.
+056. TYLER: That's beautiful. It should be on our website.
     타일러: 멋지네요. 웹사이트에 올려야 해요.
 
 057. WEN: It is on our website, on page four, but nobody reads page four.
@@ -192,7 +192,7 @@
 059. WEN: Copper comes from Arizona and Chile, through a supplier in Pennsylvania, and the electrical steel for the laminations comes from Pittsburgh. Bearings come from different places, and honestly, I don't trust all of them.
     웬: 구리는 애리조나랑 칠레에서 펜실베이니아 업체를 통해 와요. 적층용 전기강판은 피츠버그에서 오고요. 베어링은 여러 군데서 오는데, 솔직히 다 믿지는 않아요.
 
-060. EARL: Why not, when a bearing is a bearing?
+060. EARL: Why not? A bearing is a bearing.
     얼: 왜? 베어링은 베어링이잖아.
 
 061. WEN: Because some of the cheap ones are made in China and sold through other countries in new boxes. It's very hard to know where something really comes from.
@@ -207,16 +207,16 @@
 064. SAM: Of course you did, Wen.
     샘: 당연히 그랬겠죠, 웬.
 
-065. TYLER: Can I ask a dumb question: if rare earths aren't actually rare, why doesn't America just separate them ourselves?
+065. TYLER: Can I ask a dumb question? If rare earths aren't actually rare, why doesn't America just separate them itself?
     타일러: 바보 같은 질문 해도 돼요? 희토류가 사실 희귀하지 않으면, 미국이 그냥 직접 분리하면 되잖아요?
 
-066. WEN: It's not a dumb question. America used to, and in the nineteen eighties, a mine in California was one of the biggest in the world. Then China sold rare earths so cheaply that American companies couldn't compete, and most of them closed.
+066. WEN: It's not a dumb question. America used to. In the nineteen eighties, a mine in California was one of the biggest in the world. Then China sold rare earths so cheaply that American companies couldn't compete, and most of them closed.
     웬: 바보 같은 질문 아니에요. 미국도 예전엔 했어요. 1980년대엔 캘리포니아 광산이 세계 최대급이었죠. 그러다 중국이 희토류를 너무 싸게 파니까 미국 회사들이 경쟁이 안 돼서 대부분 문을 닫았어요.
 
-067. EARL: It's the same story as Moraine, where somebody else does it cheaper, and the plant closes.
+067. EARL: It's the same story as Moraine. Somebody else does it cheaper, and the plant closes.
     얼: 모레인이랑 똑같은 얘기네. 누가 더 싸게 하면 공장이 문 닫는 거.
 
-068. WEN: Same story, and now people are trying to build it again, but a separation plant takes ten years, permits, billions of dollars, and people who know how, and most of those people are in China.
+068. WEN: Same story. Now people are trying to build it again, but a separation plant takes ten years, permits, billions of dollars, and people who know how. Most of those people are in China.
     웬: 같은 얘기예요. 이제 다시 지으려고 하는데, 분리 공장은 10년, 인허가, 수십억 달러, 그리고 할 줄 아는 사람이 필요해요. 그런 사람 대부분은 중국에 있고요.
 
 069. GLORIA: So if the gate closes, it stays closed for a while.
@@ -270,7 +270,7 @@
 085. GLORIA: It's always the board, baby.
     글로리아: 언제나 칠판이지, 얘.
 
-086. SAM: It says "Seven weeks," when it was nine weeks a month ago.
+086. SAM: It says "Seven weeks." It was nine weeks a month ago.
     샘: "7주." 한 달 전엔 9주였는데.
 
 087. GLORIA: The first test cost thirty-eight thousand, the retest is nineteen, we bought copper for Nina's order, and we hired six students. Every good decision costs money, and money is time.
@@ -279,7 +279,7 @@
 088. SAM: I know. So what's your question?
     샘: 알아요. 그래서 질문이 뭐예요?
 
-089. GLORIA: Here's my question, and I want you both to think before you answer: if Wen is right, should we buy a lot of magnets and copper now, before prices go crazy, six months' worth, maybe more?
+089. GLORIA: Here's my question, and I want you both to think before you answer. If Wen is right, should we buy a lot of magnets and copper now, before prices go crazy? Six months' worth, maybe more?
     글로리아: 질문은 이거야. 둘 다 생각하고 대답해. 웬 말이 맞으면, 값이 미쳐 날뛰기 전에 지금 자석이랑 구리를 왕창 사 둬야 할까? 6개월 치, 어쩌면 그 이상?
 
 090. WEN: You mean we should stockpile.
@@ -294,7 +294,7 @@
 093. GLORIA: Wen gave me the numbers this morning, and it's about four hundred thousand dollars for six months of ferrite magnets and copper, on top of what we already bought for Nina.
     글로리아: 웬이 오늘 아침에 숫자 줬어. 페라이트 자석이랑 구리 6개월 치에 40만 달러쯤. 니나 주문용으로 이미 산 거 말고 추가로.
 
-094. SAM: Four hundred thousand, when we have seven weeks of cash?
+094. SAM: Four hundred thousand? We have seven weeks of cash.
     샘: 40만 달러요? 현금이 7주 치밖에 없는데요?
 
 095. GLORIA: That's why I'm asking, and not deciding.
@@ -322,12 +322,12 @@
     웬: 네. 줄 맨 앞에 서는 게 문제예요.
 
 103. SAM: Then here's another idea. Instead of buying six months of everything, we sign a contract with the Indiana plant, a promise to buy a set amount every month for a year. They get a steady customer, and we get a guaranteed place in line.
-    샘: 그럼 다른 생각이 있어요. 6개월 치를 다 사는 대신, 인디애나 공장이랑 더 긴 계약을 맺는 거예요. 1년 동안 매달 일정량을 사겠다는 약속이요. 그쪽은 꾸준한 고객이 생기고, 우린 줄에서 자리가 보장되고요.
+    샘: 그럼 다른 생각이 있어요. 6개월 치를 다 사는 대신, 인디애나 공장이랑 계약을 맺는 거예요. 1년 동안 매달 일정량을 사겠다는 약속이요. 그쪽은 꾸준한 고객이 생기고, 우린 줄에서 자리가 보장되고요.
 
 104. GLORIA: That's smarter, because it doesn't cost four hundred thousand today. But it's still a promise to spend money we don't have yet.
     글로리아: 그게 더 똑똑하네. 오늘 40만 달러가 드는 건 아니니까. 근데 그래도 아직 없는 돈을 쓰겠다는 약속이야.
 
-105. SAM: Everything is a promise to spend money we don't have yet, and that's what the Rivet order is.
+105. SAM: Everything is a promise to spend money we don't have yet. That's what the Rivet order is.
     샘: 모든 게 아직 없는 돈을 쓰겠다는 약속이에요. 리벳 주문도 그렇고요.
 
 106. GLORIA: Don't you get clever with me, Sam.
@@ -339,20 +339,20 @@
 108. GLORIA: Honestly, I'd hedge, which means you protect yourself a little in both directions, so you're not destroyed if you're wrong. Buy two months of copper now, sign the one-year deal with Indiana, and keep the rest in cash.
     글로리아: 솔직히? 난 헤지하겠어. 헤지는 양쪽으로 조금씩 대비해서 틀려도 망하지 않게 하는 거야. 구리는 지금 두 달 치 사고, 인디애나랑 1년 계약 맺고, 나머지는 현금으로 둬.
 
-109. WEN: Why keep the rest in cash, when cash is just sitting there doing nothing?
+109. WEN: Why keep the rest in cash? Cash just sits there doing nothing.
     웬: 나머지는 왜 현금으로 둬요? 현금은 그냥 놀고 있는 거잖아요.
 
 110. GLORIA: Because cash is king, honey, and when everybody panics, the person with cash gets to choose, while the person without cash gets chosen.
     글로리아: 현금이 왕이니까, 얘. 다들 패닉일 때 현금 있는 사람은 고르고, 현금 없는 사람은 골라지는 거야.
 
-111. SAM: "The person with cash gets to choose," and I'm going to remember that.
+111. SAM: "The person with cash gets to choose." I'm going to remember that.
     샘: "현금 있는 사람이 고른다." 그거 기억해 둘게요.
 
 112. GLORIA: Good, because we don't have enough of it. Seven weeks isn't enough to choose anything.
     글로리아: 좋아. 우린 그게 부족하거든. 7주로는 아무것도 못 골라.
 
 113. SAM: Then we need more weeks, don't we?
-    샘: 그럼 주가 더 필요하겠네요.
+    샘: 그럼 몇 주를 더 벌어야겠네요.
 
 114. GLORIA: Which means we go to the bank.
     글로리아: 그 말은 은행이란 거지.
@@ -390,10 +390,10 @@
 125. SAM: That's the best news I've had all week, Earl.
     샘: 이번 주에 들은 것 중 최고의 소식이에요, 얼.
 
-126. EARL: Kevin left early, by the way, and said his kid was sick again, which is the third time in two weeks.
+126. EARL: Kevin left early, by the way. Said his kid was sick again, and that's the third time in two weeks.
     얼: 그런데 케빈 일찍 갔어. 애가 또 아프대. 2주 만에 세 번째야.
 
-127. SAM: Kids get sick in December, and Lily used to catch everything until she was ten.
+127. SAM: Kids get sick in December. Lily used to catch everything until she was ten.
     샘: 12월엔 애들이 아프죠. 릴리도 열 살 때까진 온갖 병 다 걸렸어요.
 
 128. EARL: Sure, I'm just telling you. I've been a supervisor for thirty years, and when a guy starts leaving early, it's usually not about his kids.
@@ -405,7 +405,7 @@
 130. EARL: Interviews.
     얼: 면접.
 
-131. SAM: You think Kevin's looking for another job, when he's been here five years?
+131. SAM: You think Kevin's looking for another job? He's been here five years.
     샘: 케빈이 다른 일자리를 찾고 있다고요? 케빈이? 여기서 5년 일했는데.
 
 132. EARL: I think somebody's looking for Kevin. That lady from Calloway said his name, didn't she? Gloria told me.
@@ -415,7 +415,7 @@
     샘: 이 건물 사람들은 다 반장님한테 모든 걸 말해요?
 
 134. EARL: I'm sixty-one and I've got donuts, so people tell me things.
-    얼: 난 예순하나에 도넛이 있잖아. 사람들이 말을 해.
+    얼: 난 예순하나에 도넛이 있잖아. 그러니 사람들이 이것저것 말해 주지.
 
 135. SAM: If Kevin wants to leave for a better job, I can't stop him. That's his right, and he has two kids and a mortgage.
     샘: 케빈이 더 좋은 일자리로 가고 싶으면 막을 수 없어요. 그건 그 사람 권리예요. 애가 둘에 대출도 있고요.

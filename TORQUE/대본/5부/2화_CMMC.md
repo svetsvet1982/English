@@ -114,8 +114,8 @@
 033. SAM: Okay, we need somebody who's done this before, somebody who isn't us.
     샘: 좋아, 이거 해 본 사람이 필요해. 우리 말고.
 
-034. TYLER: I already called her. Rhonda Fiske spent twenty years at Wright-Patterson doing cyber stuff, now she helps small contractors, and she'll be here at nine.
-    타일러: 벌써 전화했어요. 론다 피스크라고, 라이트패터슨에서 20년 동안 사이버 일 했고 지금은 소규모 업체들을 도와요. 아홉 시에 온대요.
+034. TYLER: I already called her. Rhonda Fiske spent twenty years at Wright-Patterson doing cyber stuff. Now she helps small contractors, and she'll be here at nine.
+    타일러: 벌써 전화했어요. 론다 피스크라고, 라이트패터슨에서 20년 동안 사이버 일을 했고 지금은 소규모 업체들을 도와요. 아홉 시에 온대요.
 
 035. SAM: Tyler, program lead, I'm impressed.
     샘: 타일러, 프로그램 책임자답네. 감동이야.
@@ -126,14 +126,14 @@
 037. SAM: Honest, please. I can get nice at home.
     샘: 솔직하게요. 친절은 집에서 받으면 돼요.
 
-038. RHONDA: Then follow me. See this computer next to the winding machine, and what's that yellow thing on the screen?
+038. RHONDA: Then follow me. See this computer next to the winding machine? What's that yellow thing on the screen?
     론다: 그럼 따라와요. 권선기 옆 이 컴퓨터 보이죠? 화면에 붙은 저 노란 건 뭐예요?
 
 039. EARL: That's the password. It's there so we don't forget it.
     얼: 그거 비밀번호야. 잊어버리지 말라고.
 
 040. RHONDA: Your password policy is a sticky note.
-    론다: 너희 비밀번호 정책이 포스트잇이네.
+    론다: 여기 비밀번호 정책은 포스트잇이네요.
 
 041. EARL: It's a very good sticky note. It's been there since 2019.
     얼: 아주 좋은 포스트잇이야. 2019년부터 붙어 있었어.
@@ -144,8 +144,8 @@
 043. EARL: Everybody on second shift and everybody on first shift, and sometimes the guy who fixes the vending machine.
     얼: 2교대 전원, 1교대 전원, 가끔 자판기 고치는 사람도.
 
-044. RHONDA: Okay, that's three rules broken with one sticky note, which are shared accounts, no way to know who did what, and a password anybody walking by can read.
-    론다: 좋아요, 포스트잇 하나로 규칙 세 개 위반이에요. 공용 계정, 누가 뭘 했는지 알 방법 없음, 지나가는 누구나 읽는 비밀번호.
+044. RHONDA: Okay, that's three rules broken with one sticky note: shared accounts, no way to know who did what, and a password anybody walking by can read.
+    론다: 좋아요, 포스트잇 하나로 규칙 세 개 위반이에요. 공용 계정, 누가 뭘 했는지 알 방법 없음, 지나가는 누구나 읽을 수 있는 비밀번호.
 
 045. SAM: In our defense, nobody's going to hack a winding machine.
     샘: 변명하자면, 권선기를 해킹할 사람은 없잖아요.
@@ -169,7 +169,7 @@
     타일러: 대걸레랑 크리스마스 장식 옆에요.
 
 052. RHONDA: Is the closet locked?
-    론다: 창고 잠겨 있어?
+    론다: 창고는 잠겨 있어요?
 
 053. TYLER: There's a lock, but we lost the key in, uh, maybe 2021.
     타일러: 자물쇠는 있는데, 열쇠를, 어, 아마 2021년에 잃어버렸어요.
@@ -229,7 +229,7 @@
     얼: 나 한번 무료 크루즈 당첨된 적 있어.
 
 072. RHONDA: Did you go on the cruise?
-    론다: 크루즈 갔어?
+    론다: 크루즈는 갔어요?
 
 073. EARL: No, but my bank account went on a trip.
     얼: 아니. 근데 내 통장이 여행을 갔지.
@@ -271,7 +271,7 @@
     론다: 이 친구 맘에 드네요. 좋아요, 샘, 오늘 하루 주세요. 정직하게 점수 매기고 계획 쓸게요. 글로리아는 숫자를 싫어하겠지만요.
 
 086. GLORIA: She was right, and I don't like the number. Close the door, Sam.
-    글로리아: 그 여자 말이 맞았어. 숫자 맘에 안 들어. 문 닫아, 샘.
+    글로리아: 론다 말이 맞았어. 숫자 맘에 안 들어. 문 닫아, 샘.
 
 087. SAM: You and the door again, Gloria.
     샘: 또 문이에요, 글로리아.
@@ -339,7 +339,7 @@
 108. GLORIA: No, I think it's designed by people who've never seen a company like us, and that's different. It's not evil, it's just far away.
     글로리아: 아니. 우리 같은 회사를 본 적 없는 사람들이 만든 거라고 생각해. 그건 다르지. 나빠서가 아니라 그냥 멀리 있는 거야.
 
-109. SAM: Wen thinks the rule is good, she said so this morning.
+109. SAM: Wen thinks the rule is good. She said so this morning.
     샘: 웬은 이 규칙이 좋대요. 오늘 아침에 그러던데요.
 
 110. GLORIA: Wen watched her own code walk out the door on a USB stick. Of course she thinks it's good.
@@ -354,8 +354,8 @@
 113. SAM: So are we going to do it or not?
     샘: 그래서 할 거예요, 말 거예요?
 
-114. GLORIA: We do it, but we do it smart. The enclave only, not the whole building, with ten people inside instead of a hundred, because every person inside costs money.
-    글로리아: 해. 근데 똑똑하게. 건물 전체 말고 엔클레이브만. 백 명 말고 열 명만 들여. 안에 들어가는 사람마다 돈이 드니까.
+114. GLORIA: We do it, but we do it smart. We build the enclave only, not the whole building, and we put ten people inside instead of a hundred, because every person inside costs money.
+    글로리아: 해. 근데 똑똑하게. 건물 전체 말고 엔클레이브만 만들고, 백 명 말고 열 명만 들여. 안에 들어가는 사람마다 돈이 드니까.
 
 115. SAM: Ten people, okay, that's Wen, Marcus, Tyler, me, and Earl.
     샘: 열 명, 좋아요. 웬, 마커스, 타일러, 나, 형님.
@@ -435,8 +435,8 @@
 140. ERIN: She's not getting hired, she's applying to college. Lily, did you hear back from Purdue yet?
     에린: 얘 취직 안 해. 대학 지원 중이야. 릴리, 퍼듀에서 아직 연락 없어?
 
-141. LILY: Mom, I applied two weeks ago, and early action means they answer in January, and you've asked me eleven times.
-    릴리: 엄마, 2주 전에 냈어. 조기 지원은 1월에 답 와. 벌써 열한 번째 물어보는 거야.
+141. LILY: Mom, I applied two weeks ago. Early action means they answer in January, and you've asked me eleven times.
+    릴리: 엄마, 2주 전에 냈어. 조기 지원은 1월에 답이 와. 그리고 벌써 열한 번째 물어보는 거야.
 
 142. ERIN: I'm counting too, and that makes twelve.
     에린: 나도 세고 있어. 이번이 열두 번째.
@@ -448,7 +448,7 @@
     릴리: 근데 수고비는?
 
 145. SAM: Your fee is my love and a ride to robotics on Saturday.
-    샘: 수수료는 아빠의 사랑이랑 토요일 로봇 동아리 태워 주기.
+    샘: 수고비는 아빠의 사랑이랑 토요일 로봇 동아리 태워 주기.
 
 146. LILY: Plus Chipotle, or no deal.
     릴리: 치폴레 추가. 아니면 안 해.

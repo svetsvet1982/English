@@ -19,7 +19,7 @@
     샘: 지금 몇 시야? 아니, 말하지 마. 내 몸은 어제 저녁 일곱 시래.
 
 002. WEN: It's eight in the morning on Friday, and you slept four hours at the airport hotel. That's what jet lag feels like.
-    웬: 금요일 아침 여덟 시예요. 공항 호텔에서 네 시간 주무셨으니, 시차 적응 안 되는 게 그런 느낌이에요.
+    웬: 금요일 아침 여덟 시예요. 공항 호텔에서 네 시간 주무셨고요. 시차증이 원래 그런 느낌이에요.
 
 003. SAM: I thought jet lag was a feeling, but this is a disease.
     샘: 시차는 그냥 느낌인 줄 알았는데, 이건 병이야.
@@ -54,8 +54,8 @@
 013. MINJUN: She watched a lot of dramas. I can tell from the chopsticks.
     민준: 드라마 많이 봤네요. 젓가락 얘기에서 티가 나요.
 
-014. SAM: She says two hundred hours, although now it's four hundred.
-    샘: 이백 시간이래. 지금은 사백 시간이고.
+014. SAM: She said two hundred hours, but by now it's probably four hundred.
+    샘: 이백 시간이래. 지금쯤은 사백 시간일걸.
 
 015. WEN: Sam, what's in the big bag? You carried it on the plane like it was a baby.
     웬: 샘, 그 큰 가방엔 뭐가 들었어요? 비행기에서 아기처럼 안고 계시던데.
@@ -72,8 +72,8 @@
 019. MINJUN: He still hasn't opened it?
     민준: 아직도 안 뜯으셨어요?
 
-020. SAM: It's still on the fireplace next to my mother's picture, two years now.
-    샘: 아직 벽난로 위, 우리 어머니 사진 옆에 있어. 2년째야.
+020. SAM: It's been sitting on the mantel next to my mother's picture for two years now.
+    샘: 2년째 벽난로 선반 위, 우리 어머니 사진 옆에 그대로 있어.
 
 021. WEN: And what's in this small envelope?
     웬: 그럼 이 작은 봉투엔 뭐가 들었어요?
@@ -150,7 +150,7 @@
 045. PARK: Block by block, and each block is built inside in a shop, where it's dry and the welders can sit, and then the crane carries them to the dock and we put them together like Lego.
     박 대표: 블록 하나씩요. 블록마다 건조하고 용접공이 앉아서 일할 수 있는 실내 작업장에서 만들고, 그다음 크레인이 도크로 옮기면 레고처럼 맞춥니다.
 
-046. SAM: That's exactly how we switch lines in a day, where you do the hard part inside and then put it together fast.
+046. SAM: That's exactly how we switch lines in a day: you do the hard part inside and then put it together fast.
     샘: 그거 우리가 하루 만에 라인 바꾸는 방식이랑 똑같아요. 어려운 건 안에서 하고, 그다음에 빨리 조립하는 거죠.
 
 047. PARK: Everyone thinks they invented it, and Koreans think we invented it, but Americans built ships like this in the war eighty years ago and then forgot.
@@ -213,7 +213,7 @@
 066. PARK: Age. The best welders are over fifty-five, and young people don't want work that's hot, dangerous, and far from Seoul. We bring workers from other countries, and it's still not enough.
     박 대표: 나이요. 최고의 용접공들이 쉰다섯이 넘었는데, 젊은 사람들은 덥고 위험하고 서울에서 먼 이 일을 안 하려고 해요. 다른 나라에서 일꾼을 데려와도 여전히 모자랍니다.
 
-067. SAM: We have the same problem in Dayton, where Earl's sixty-four, and every time he takes a vacation, I lose two pounds from stress.
+067. SAM: We have the same problem in Dayton. Earl's sixty-four, and every time he takes a vacation, I lose two pounds from stress.
     샘: 데이턴도 똑같아요. 얼이 예순넷인데, 얼이 휴가 갈 때마다 전 스트레스로 1킬로씩 빠져요.
 
 068. PARK: Minjun's father was one of the best, with thirty-one years in this yard. Tonight you will see his hands. They have many small burns, like stars.
@@ -228,10 +228,10 @@
 071. PARK: Then your fathers will understand each other without translation. Come, there's one more stop. I want to introduce you to someone.
     박 대표: 그럼 두 분 아버님은 통역 없이도 서로 이해하시겠군요. 갑시다. 한 군데만 더 가서 소개해 드리고 싶은 분이 있어요.
 
-072. SAM: Who, Mr. Park, when I've already met everybody in this yard?
-    샘: 누구요, 박 대표님? 이 조선소 사람은 벌써 다 만났는데요.
+072. SAM: Who is it, Mr. Park? I feel like I've already met everybody in this yard.
+    샘: 누구요, 박 대표님? 이 조선소 사람은 벌써 다 만난 것 같은데요.
 
-073. MINJUN: My grandfather, or I mean, Daesung's grandfather.
+073. MINJUN: My grandfather, or I should say, Daesung's grandfather.
     민준: 우리 할아버지요. 그러니까, 대성의 할아버지요.
 
 074. PARK: Our first press. He came used from Japan in 1991 and made stamped steel for twenty years, and then we retired him to the lobby. Every new employee bows to him on the first day.
@@ -252,7 +252,7 @@
 079. SAM: To the press? Mr. Park, it's a machine.
     샘: 프레스한테요? 박 대표님, 그건 기계잖아요.
 
-080. PARK: To the press. He worked longer than you have.
+080. PARK: To the press. He has worked longer than you have.
     박 대표: 프레스한테요. 당신보다 오래 일했으니까요.
 
 081. SAM: Okay. Annyeonghaseyo, Grandfather, I'm Sam, and I build motors in Ohio, where your grandson makes my bones.
@@ -324,7 +324,7 @@
 103. SAM: Yes, thank you, with two hands, and I don't pour my own.
     샘: 네, 감사합니다. 두 손으로 받고, 제 잔은 제가 안 따르고요.
 
-104. MR. HAN: Ha, good, Minjun, this American knows more than you did at twenty.
+104. MR. HAN: Ha, good. Minjun, this American knows more than you did at twenty.
     민준 아버지: 하, 좋아. 민준아, 이 미국 사람이 네 스무 살 때보다 더 아는구나.
 
 105. WEN: Mrs. Kang, this soup is wonderful, thank you. My mother made something like this with fish in Shenzhen.
@@ -360,7 +360,7 @@
 115. MINJUN: Mother, I didn't say it that well.
     민준: 어머니, 저 그렇게 멋있게 말 안 했어요.
 
-116. MRS. KANG: You said it worse, and I fixed it. Sam, I'm still angry at the country, but not at you. You came here. You brought my daughter-in-law peanut butter debts and a blanket from your wife.
+116. MRS. KANG: You said it worse, and I fixed it. Sam, I'm still angry at the country, but not at you. You came here to pay your peanut butter debt to my daughter-in-law, and you brought a blanket from your wife.
     민준 어머니: 더 못하게 말했지, 내가 고친 거야. 샘, 나 아직 그 나라엔 화나 있어도 당신한텐 아니에요. 당신은 여기 와서 우리 며느리한테 땅콩버터 빚도 갚으러 오고, 아내가 보낸 이불도 가져왔잖아.
 
 117. SAM: It's actually a quilt, ma'am.
@@ -376,7 +376,7 @@
     민준 아버지: 샘, 내 손 봐요. 자국 하나하나가 배 한 척이야. 이건 1994년 내 첫 유조선, 이건 바다에서 바람 불어오던 날씨 나빴던 배. 당신도 이런 자국 있어요?
 
 121. SAM: Here on my thumb, from a winding machine named Brenda in 2011, and my dad has one from the GM plant in 1979.
-    샘: 여기 엄지에요. 2011년에 브렌다라는 권선기한테서요. 그리고 우리 아버지는 1979년 GM 공장에서 생긴 게 하나 있으세요.
+    샘: 여기 엄지에 있어요. 2011년에 브렌다라는 권선기한테서요. 그리고 우리 아버지는 1979년 GM 공장에서 생긴 게 하나 있으세요.
 
 122. MR. HAN: Then we are the same kind of people, the people who make heavy things.
     민준 아버지: 그럼 우린 같은 종류의 사람이네. 무거운 걸 만드는 사람들.
@@ -459,8 +459,8 @@
 148. SAM: Tyler. Of course. "Boss. Since the hearing video, forty-one new requests. A space company, an air-taxi company, Atlas wants EV pickups again. Call me. Everyone wants a yes."
     샘: 타일러. 당연히. "보스. 청문회 영상 이후로 새 요청 마흔한 건이요. 우주 회사, 에어택시 회사, 아틀라스는 전기 픽업 다시 하자고 하고요. 전화 주세요. 다들 '예스'를 원해요."
 
-149. MINJUN: Forty-one, Sam, and that's a lot of yeses.
-    민준: 마흔한 건이라니, 샘, 예스가 엄청 많네요.
+149. MINJUN: Forty-one requests, Sam? And every one of them wants you to say yes.
+    민준: 마흔한 건이요, 샘? 그리고 다들 샘이 예스라고 해 주길 바라고요.
 
 150. SAM: That's a lot of yeses. I'm going to need Gloria.
     샘: 예스가 너무 많네. 글로리아가 필요하겠어.

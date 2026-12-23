@@ -15,7 +15,7 @@
 
 ## 대본
 
-001. TYLER: Okay, don't laugh at it, are you ready? One, two, three.
+001. TYLER: Okay, don't laugh. Are you ready? One, two, three.
     타일러: 좋아요, 웃지 마요. 준비됐죠? 하나, 둘, 셋.
 
 002. EARL: You painted that yourself, with your own two hands?
@@ -84,7 +84,7 @@
 023. HANK: You guys signed with the government on Tuesday and drove to a farm show on Wednesday?
     행크: 화요일에 정부랑 서명하고 수요일에 농기계 박람회로 운전해 온 거예요?
 
-024. SAM: Tuesday was the paper, and today is the work. Doors open in ten minutes, so Tyler, how's our foot traffic plan?
+024. SAM: Tuesday was the paper, and today is the work. Doors open in ten minutes. Tyler, how's our foot traffic plan?
     샘: 화요일은 서류였고 오늘은 일이죠. 10분 뒤에 문 열어요. 타일러, 방문객 유치 계획은 어때?
 
 025. TYLER: My foot traffic plan is that we're by the bathrooms, so everybody comes eventually.
@@ -147,7 +147,7 @@
 044. SAM: Sir, can I show you something? Earl, hand me a screwdriver, just a normal one.
     샘: 선생님, 뭐 하나 보여 드려도 될까요? 얼, 드라이버 줘요. 그냥 보통 거.
 
-045. EARL: Here's a Phillips number two that you can get from any hardware store in America.
+045. EARL: Here's a Phillips number two. You can get one at any hardware store in America.
     얼: 여기. 미국 아무 철물점에서나 파는 십자 2번이야.
 
 046. SAM: Four screws, and the cover comes off. There's the motor, and the connector is a standard one. If a bearing goes, you can replace it at your kitchen table.
@@ -165,7 +165,7 @@
 050. SAM: I'm Sam Kowalski, from Ferrox Motion in Dayton, Ohio.
     샘: 샘 코왈스키요. 오하이오 데이턴의 페록스 모션이에요.
 
-051. MARV: Ohio, huh, and what do Ohio people know about corn?
+051. MARV: Ohio, huh? What do Ohio people know about corn?
     마브: 오하이오라. 오하이오 사람들이 옥수수에 대해 뭘 알아?
 
 052. EARL: Sir, Ohio grows a whole lot of corn. My uncle grew it in Darke County until his knees gave out.
@@ -213,8 +213,8 @@
 066. SAM: Number five surprised me, the one about the data.
     샘: 다섯 번째, 데이터 얘기는 의외였어.
 
-067. HANK: It shouldn't. Every big tractor now sends information back to the company about where you planted, how much, and what yield. Some farmers like the maps, and some feel like they're farming for somebody else.
-    행크: 의외면 안 되죠. 요즘 큰 트랙터는 어디 심었는지, 얼마나, 수확량은 얼만지 다 회사로 보내요. 지도를 좋아하는 농부도 있고, 남의 농사를 지어 주는 기분이라는 농부도 있죠.
+067. HANK: It shouldn't. Every big tractor now sends information back to the company about where you planted, how much, and what the yield was. Some farmers like the maps, and some feel like they're farming for somebody else.
+    행크: 의외면 안 되죠. 요즘 큰 트랙터는 어디 심었는지, 얼마나 심었는지, 수확량은 얼마였는지 다 회사로 보내요. 지도를 좋아하는 농부도 있고, 남의 농사를 지어 주는 기분이라는 농부도 있죠.
 
 068. EARL: Our motors don't send anything anywhere, they just turn.
     얼: 우리 모터는 아무 데도 아무것도 안 보내. 그냥 돌기만 하지.
@@ -231,14 +231,14 @@
 072. HANK: Earl's right. Nobody out here wants a better dealer, they want to not need one.
     행크: 얼 말이 맞아요. 여기 사람들은 더 좋은 딜러를 원하는 게 아니라 딜러가 필요 없기를 원해요.
 
-073. TYLER: That's a good line, so can I use it?
+073. TYLER: That's a good line. Mind if I use it?
     타일러: 좋은 말이네요. 써도 돼요?
 
 074. HANK: Only if you say it slowly, because people out here don't trust a fast talker.
     행크: 천천히 말할 때만요. 여기 사람들은 말 빠른 사람 안 믿어요.
 
-075. TYLER: I'm from the Army, sir. I talk fast because people were shooting at us.
-    타일러: 저 육군 출신이에요. 말이 빠른 건 사람들이 우리한테 총을 쏴서 그래요.
+075. TYLER: I'm from the Army, sir. I learned to talk fast because people were shooting at us.
+    타일러: 저 육군 출신이에요. 사람들이 우리한테 총을 쏴 대서 말이 빨라진 거예요.
 
 076. HANK: Well, nobody's shooting at you here, so slow down, son.
     행크: 여기선 아무도 안 쏴. 그러니까 천천히 해, 젊은이.
@@ -249,8 +249,8 @@
 078. SAM: Marv, you just did our marketing.
     샘: 마브, 방금 우리 마케팅을 해 주셨네요.
 
-079. MARV: That's how it works out here with word of mouth, where one guy tells a guy, so if your motor's bad, three thousand people will know by Sunday.
-    마브: 여기선 원래 입소문으로 돌아가. 한 사람이 다른 사람한테 말하는 거지. 모터가 나쁘면 일요일까지 삼천 명이 알게 돼.
+079. MARV: That's how word of mouth works out here. One guy tells a guy, and if your motor's bad, three thousand people will know by Sunday.
+    마브: 여기선 입소문이 원래 그래. 한 사람이 다른 사람한테 말하고, 모터가 나쁘면 일요일까지 삼천 명이 알게 돼.
 
 080. EARL: And if it's good?
     얼: 좋으면요?
@@ -267,13 +267,13 @@
 084. MARV: Twenty below doesn't scare me, it scares my hydraulics.
     마브: 영하 20도는 내가 무서운 게 아니라 내 유압 장치가 무서워하지.
 
-085. SAM: Our motors run from twenty-five below to fifty Celsius, and the Army tested them. They fly drones in places a lot colder than Indiana.
-    샘: 우리 모터는 섭씨 영하 25도부터 50도까지 돌아요. 육군이 시험했어요. 인디애나보다 추운 데서 드론을 날려요.
+085. SAM: Our motors run from twenty-five below to fifty Celsius. The Army tested them, and they fly drones in places a lot colder than Indiana.
+    샘: 우리 모터는 섭씨 영하 25도부터 50도까지 돌아요. 육군이 시험했는데, 육군은 인디애나보다 훨씬 추운 데서 드론을 날려요.
 
-086. MARV: The Army, hm, well, that's not nothing.
+086. MARV: The Army, huh? Well, that's not nothing.
     마브: 육군이라. 흠, 그건 별거 아닌 게 아니네.
 
-087. TYLER: And for question four, the price, we're still working on it for the planter drive, so honestly, sir, I don't have a number for you yet.
+087. TYLER: As for question four, the price, we're still working that out for the planter drive. Honestly, sir, I don't have a number for you yet.
     타일러: 그리고 네 번째 질문, 가격이요. 파종기 구동장치는 아직 정하는 중이라서, 솔직히 아직 숫자를 못 드려요.
 
 088. MARV: Good, I like a man who doesn't make up a number. Call me when you have one.
@@ -282,8 +282,8 @@
 089. EARL: Sam, I'm going to get a coffee from the Greaves booth, just to see what a barista coffee tastes like.
     얼: 샘, 그리브스 부스 가서 커피 한 잔 받아 올게. 바리스타 커피가 무슨 맛인지 보려고.
 
-090. SAM: I'll come with you, because I want to see that turntable.
-    샘: 같이 가요. 회전 무대 보고 싶어요.
+090. SAM: I'll come with you. I want to get a look at that turntable.
+    샘: 같이 가요. 회전 무대 좀 보고 싶어요.
 
 091. TYLER: Bring me something back, anything with sugar in it.
     타일러: 저도 뭐 갖다 줘요. 설탕 들어간 거면 뭐든요.
@@ -342,7 +342,7 @@
 109. SAM: We're not your supplier.
     샘: 저희는 그쪽 공급사가 아닌데요.
 
-110. NEIL: Not yet. Come to Cedar Rapids next month and see the headquarters, and we'll fly you in. You'll meet the engineering team, and we'll talk about volume, real volume.
+110. NEIL: Not yet. Come to Cedar Rapids next month and see our headquarters. We'll fly you in. You'll meet the engineering team, and we'll talk about volume, real volume.
     닐: 아직은요. 다음 달에 시더래피즈 본사에 오세요. 비행기는 저희가 보내 드릴 테니 엔지니어링 팀도 만나고 물량 얘기를 하죠. 진짜 물량이요.
 
 111. EARL: Mr. Hargrove, can I ask you something, man to man?
@@ -372,10 +372,10 @@
 119. SAM: Thank you, and we'll think about Cedar Rapids.
     샘: 감사합니다. 시더래피즈는 생각해 볼게요.
 
-120. NEIL: Don't think about it too long. We have other options that aren't as good as you, but they have bigger factories. Enjoy your latte, Earl.
-    닐: 너무 오래 생각하진 마세요. 그쪽만큼 좋진 않아도 공장이 더 큰 다른 선택지가 있거든요. 라테 맛있게 드세요, 얼.
+120. NEIL: Don't think about it too long. We have other options. They're not as good as you, but they have bigger factories. Enjoy your latte, Earl.
+    닐: 너무 오래 생각하진 마세요. 다른 선택지도 있거든요. 그쪽만큼 좋진 않아도 공장이 더 커요. 라테 맛있게 드세요, 얼.
 
-121. EARL: It's black coffee, and he knew my name, even though I never told him my name.
+121. EARL: It's black coffee, and he knew my name, even though I never told him.
     얼: 블랙커피거든. 그리고 내 이름을 알더라. 난 이름 말한 적도 없는데.
 
 122. SAM: He reads everything about his suppliers.
@@ -384,13 +384,13 @@
 123. EARL: I didn't like him, Sam. He was nice the whole time, and I didn't like him once.
     얼: 난 저 사람 마음에 안 들어, 샘. 내내 친절했는데, 한 번도 마음에 안 들었어.
 
-124. SAM: Hank warned us that they're very friendly, and that's how you know.
+124. SAM: Hank warned us about that. When they're very friendly, that's how you know something's up.
     샘: 행크가 경고했잖아요. 아주 친절하면, 그게 신호라고.
 
 125. EARL: But he's got volume, and I saw your face when he said "real volume."
     얼: 근데 물량이 있잖아. "진짜 물량"이라고 할 때 네 얼굴 봤어.
 
-126. TYLER: You're back, so did you bring me sugar?
+126. TYLER: You're back! Did you bring me sugar?
     타일러: 왔네요. 설탕 가져왔어요?
 
 127. EARL: I brought you a business card from a man I don't trust.
@@ -399,7 +399,7 @@
 128. TYLER: That's not sugar, Earl.
     타일러: 그건 설탕이 아니잖아요, 얼.
 
-129. HANK: It's ten minutes to close and this is the last wave, so look at the boots on that one.
+129. HANK: It's ten minutes to close, and this is the last wave. Look at the boots on that one.
     행크: 폐장 10분 전, 마지막 물결이에요. 저 사람 부츠 좀 봐요.
 
 130. JO: Sorry about the mud, I came straight from a test field in Kentucky. Are you the Ferrox guys, the rare-earth-free guys?
@@ -411,11 +411,11 @@
 132. JO: I'm Jo Rinaldi. I founded a company called Furrow Electric in Traverse City, Michigan, and we build small electric tractors for orchards, like cherries, apples, and grapes. We have eight prototypes so far.
     조: 조 리날디예요. 미시간 트래버스시티에서 퍼로 일렉트릭이라는 회사를 세웠는데, 체리, 사과, 포도 같은 과수원용 소형 전기 트랙터를 만들어요. 지금까지 시제품이 여덟 대고요.
 
-133. TYLER: An electric tractor, and does it actually work?
+133. TYLER: An electric tractor? Does it actually work?
     타일러: 전기 트랙터요? 진짜 돌아가요?
 
-134. JO: It works great. My problem is the motors, which come from a supplier in China with rare-earth magnets. In October, my lead time went from eight weeks to twenty-six, and my investors almost had a heart attack.
-    조: 아주 잘 돌아가요. 제 문제는 모터예요. 희토류 자석이 든 중국 공급사 모터인데, 10월에 납기가 8주에서 26주로 늘어서 투자자들이 심장마비 올 뻔했죠.
+134. JO: It works great. My problem is the motors. They use rare-earth magnets, and they come from a supplier in China. In October, my lead time went from eight weeks to twenty-six, and my investors almost had a heart attack.
+    조: 아주 잘 돌아가요. 제 문제는 모터예요. 희토류 자석이 들어가고 중국 공급사에서 오는데, 10월에 납기가 8주에서 26주로 늘어서 투자자들이 심장마비 올 뻔했죠.
 
 135. SAM: That was the export controls.
     샘: 수출 통제 때문이었네요.
@@ -444,7 +444,7 @@
 143. EARL: Michigan, huh? Hey, Sam, two bike mechanics from Dayton taught the world to fly. Maybe two motor guys from Dayton can teach a tractor to plow.
     얼: 미시간이라. 이봐, 샘. 데이턴의 자전거 정비사 둘이 세상에 나는 법을 가르쳤으니, 데이턴의 모터쟁이 둘이 트랙터한테 밭 가는 법을 가르칠 수도 있겠지.
 
-144. JO: That's a terrible line and I love it, so here's my card.
+144. JO: That's a terrible line, and I love it. Here's my card.
     조: 끔찍한 대사인데 너무 좋네요. 제 명함이에요.
 
 145. TYLER: There's something handwritten on the back.
@@ -462,7 +462,7 @@
 149. TYLER: One from Ruth Amundsen. "Come Tuesday. And bring the lady who counts money. I want somebody to look at my books who won't lie to me."
     타일러: 루스 아먼슨이요. "화요일에 와요. 그리고 돈 세는 그 부인도 데려와요. 나한테 거짓말 안 할 사람이 내 장부를 봐 줬으면 해요."
 
-150. SAM: Gloria in Iowa, so Lord help the state.
+150. SAM: Gloria in Iowa? Lord help the state.
     샘: 글로리아가 아이오와에. 주님, 그 주를 도우소서.
 
 ---

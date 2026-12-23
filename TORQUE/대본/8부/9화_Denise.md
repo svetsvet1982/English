@@ -75,7 +75,7 @@
 020. SAM: The law says I can't ask who signed a card, and I wouldn't anyway.
     샘: 법적으로 누가 카드에 서명했는지 물어보면 안 돼요. 어차피 안 물어보겠지만요.
 
-021. COLE: Thanks. And Mr. Kowalski, it's not about you, which is what everybody says, that it's not about you.
+021. COLE: Thanks. And Mr. Kowalski, it's not about you. That's what everybody says, that it's not about you.
     콜: 감사해요. 그리고 사장님, 사장님 때문이 아니에요. 다들 그렇게 말해요, 사장님 때문이 아니라고요.
 
 022. SAM: Then what's it about, Cole? Help me understand.
@@ -96,8 +96,8 @@
 027. SAM: Tips, like for a waitress?
     샘: 팁이요? 웨이트리스한테 주는 것처럼요?
 
-028. MIRIAM: Like the four things that will get you in trouble with the federal government. In plain English, that's no Threats, no Interrogation, no Promises and no Surveillance.
-    미리엄: 연방 정부랑 문제 생기게 하는 네 가지처럼요. 쉽게 말하면 위협 금지, 심문 금지, 약속 금지, 감시 금지예요.
+028. MIRIAM: No, TIPS, as in the four things that will get you in trouble with the federal government. In plain English, that's no Threats, no Interrogation, no Promises and no Surveillance.
+    미리엄: 아니요, 연방 정부랑 문제 생기게 하는 네 가지, TIPS요. 쉽게 말하면 위협 금지, 심문 금지, 약속 금지, 감시 금지예요.
 
 029. MIRIAM: No threats like "I'll close the plant," no asking how anybody feels, no "vote no and get a raise," and no watching who goes to the union hall.
     미리엄: "공장 닫겠다" 같은 위협 금지, 누구 생각이 어떤지 묻기 금지, "반대하면 월급 올려 준다" 금지, 그리고 누가 노조 회관에 가는지 지켜보기 금지예요.
@@ -111,8 +111,8 @@
 032. SAM: So what am I allowed to do?
     샘: 그럼 제가 할 수 있는 건 뭐예요?
 
-033. MIRIAM: You can share facts and opinions, as long as they're not threats or promises, although most owners hire a consultant.
-    미리엄: 위협이나 약속만 아니면 사실과 의견은 말할 수 있어요. 사장들은 대부분 컨설턴트를 쓰지만요.
+033. MIRIAM: You can share facts and opinions, as long as they're not threats or promises. Most owners hire a consultant for that.
+    미리엄: 위협이나 약속만 아니면 사실과 의견은 말할 수 있어요. 사장들은 대부분 그걸 하라고 컨설턴트를 쓰지만요.
 
 034. SAM: I'm not going to do that, not in my plant.
     샘: 그건 안 할 거예요. 우리 공장에선요.
@@ -195,8 +195,8 @@
 060. SAM: The insurance company raised our rates thirty percent, and we split it.
     샘: 보험사가 보험료를 30퍼센트 올려서 반반 나눈 거예요.
 
-061. EARL: I know that and you know that, but Cole found out when his kid's inhaler cost ninety dollars instead of twenty. Two, three weeks of mandatory Saturdays for the pilot, and now the fan line means a third shift, so who picks who works nights?
-    얼: 나도 알고 너도 알지. 근데 콜은 애 흡입기가 20달러가 아니라 90달러 나왔을 때 알았어. 둘, 시범사업 때문에 3주 동안 의무 토요일 근무. 이제 팬 라인 생기면 3교대래. 누가 야간 할지 누가 정해?
+061. EARL: We know that, but Cole found out when his kid's inhaler cost ninety bucks instead of twenty. Two is three weeks of mandatory Saturdays for the pilot, and now the fan line means a third shift. So who picks who works nights?
+    얼: 우리야 알지. 근데 콜은 애 흡입기가 20달러가 아니라 90달러 나왔을 때 알았어. 둘, 시범사업 때문에 3주 동안 의무 토요일 근무. 이제 팬 라인 생기면 3교대래. 누가 야간 할지 누가 정해?
 
 062. SAM: We'd figure it out fairly, like we always have.
     샘: 늘 그래 왔던 것처럼 공정하게 정하면 되죠.
@@ -249,7 +249,7 @@
 078. SAM: So you mean neutral.
     샘: 그러니까 중립이요.
 
-079. EARL: Neutral, which every owner I ever knew said, and then something happened to his face.
+079. EARL: Neutral. Every owner I ever knew said that, and then something happened to his face.
     얼: 중립. 내가 아는 사장들은 다 그렇게 말했지. 그러다 얼굴에 무슨 일이 생기더라.
 
 080. SAM: Patty said my face looks like somebody died.
@@ -273,7 +273,7 @@
 086. DONNA: Denise has had the same thing since 2003, black coffee and a slice of cherry. Sit down, and I'll bring two of everything.
     도나: 드니즈는 2003년부터 블랙커피에 체리 파이 한 조각, 똑같은 거 먹어. 앉아. 다 두 개씩 가져다줄게.
 
-087. DENISE: Mr. Kowalski, I'm Denise Porter. Thanks for meeting me yourself, since most owners send a lawyer.
+087. DENISE: Mr. Kowalski, I'm Denise Porter. Thanks for meeting me yourself. Most owners send a lawyer.
     드니즈: 코왈스키 씨, 드니즈 포터예요. 직접 만나 줘서 고마워요. 사장들은 대부분 변호사를 보내거든요.
 
 088. SAM: My lawyer told me to meet you in public, bring nothing to sign and make no promises.
@@ -282,7 +282,7 @@
 089. DENISE: Let me guess, Miriam Kaplan?
     드니즈: 맞혀 볼까요, 미리엄 캐플런?
 
-090. SAM: How did you know, when I only hired her this morning?
+090. SAM: How did you know? I only hired her this morning.
     샘: 어떻게 알았어요? 오늘 아침에 선임했는데.
 
 091. DENISE: Because Miriam's the only management lawyer in Ohio who sends owners to a diner.
@@ -327,7 +327,7 @@
 104. SAM: Then what do you want?
     샘: 그럼 뭘 원하세요?
 
-105. DENISE: I want a contract, a written agreement on wages, hours, shifts, seniority, safety and a grievance process. In plain English, a grievance process is a fair way to complain without getting fired, and there's nothing more magical than that.
+105. DENISE: I want a contract, a written agreement on wages, hours, shifts, seniority, safety and a grievance process. In plain English, a grievance process is a fair way to complain without getting fired, and it's nothing more magical than that.
     드니즈: 계약이요. 임금, 근무 시간, 교대, 근속, 안전, 그리고 고충 처리 절차에 대한 서면 합의서요. 쉽게 말하면 고충 처리 절차는 잘릴 걱정 없이 불만을 말하는 공정한 방법이고, 그 이상 마법 같은 건 없어요.
 
 106. SAM: My door has always been open, and everybody in that building knows it.
@@ -351,7 +351,7 @@
 112. SAM: What do you mean by that?
     샘: 그게 무슨 뜻이에요?
 
-113. DENISE: Most owners hire a consultant, with mandatory meetings and letters to wives, and I've seen it fifty times.
+113. DENISE: Most owners hire a consultant who runs mandatory meetings and sends letters to wives. I've seen it fifty times.
     드니즈: 사장들은 대부분 컨설턴트를 써서 의무 참석 회의 열고 아내들한테 편지 보내요. 오십 번은 봤어요.
 
 114. SAM: I'm not doing any of that, no consultant and no meetings.
@@ -420,8 +420,8 @@
 135. SAM: Dad, my people want a union, and it feels like they're voting against me.
     샘: 아버지, 우리 직원들이 노조를 원하는데, 저한테 반대표를 던지는 것 같아요.
 
-136. STAN: Son, look at this badge, Local 696, which I've worn every day since 1976. I was union for thirty-two years, so do you think I was voting against General Motors every morning?
-    스탠: 얘야, 이 배지 봐라. 696지부, 1976년부터 매일 달았어. 난 32년 동안 노조원이었는데, 내가 매일 아침 제너럴 모터스한테 반대표를 던졌다고 생각하니?
+136. STAN: Son, look at this badge, Local 696, which I've worn every day since 1976. I was union for thirty-two years. Do you think I was voting against General Motors every morning?
+    스탠: 얘야, 이 배지 봐라. 696지부, 1976년부터 매일 달았어. 난 32년 동안 노조원이었다. 내가 매일 아침 제너럴 모터스한테 반대표를 던졌다고 생각하니?
 
 137. SAM: Weren't you?
     샘: 아니었어요?
@@ -456,7 +456,7 @@
 147. SAM: Dad, whose side are you on, theirs or mine?
     샘: 아버지, 누구 편이세요? 그 사람들이에요, 저예요?
 
-148. STAN: Theirs, and yours, same as Earl, because that's what being from Moraine means. Now go home, since Erin's waiting. And Sam?
+148. STAN: Theirs, and yours, same as Earl, because that's what being from Moraine means. Now go home. Erin's waiting. And Sam?
     스탠: 그 사람들 편이고, 네 편이다. 얼이랑 똑같이. 모레인 출신이란 게 그런 거야. 이제 집에 가라, 에린 기다린다. 그리고 샘?
 
 149. SAM: Yeah, Dad?

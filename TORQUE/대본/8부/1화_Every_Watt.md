@@ -153,8 +153,8 @@
 046. RAJ: Exactly, so now I have thousands of pumps that can never stop. If one goes down for ninety seconds, the chips start to cook.
     라지: 정확해요. 그래서 이제 절대 멈추면 안 되는 펌프가 수천 개예요. 하나가 90초만 멈춰도 칩이 익기 시작하죠.
 
-047. TYLER: So that's four million dollars, just for ninety seconds of downtime?
-    타일러: 그럼 90초 멈추는 데 400만 달러라는 거예요?
+047. TYLER: I read that ninety seconds of downtime can cost, like, four million dollars. Is that true?
+    타일러: 어디서 읽었는데, 90초만 멈춰도 400만 달러쯤 날아간다던데요. 진짜예요?
 
 048. RAJ: And that's on a good day. Let's sit down, and the coffee's free.
     라지: 그건 좋은 날 얘기고요. 앉으시죠, 커피는 공짜예요.
@@ -213,8 +213,8 @@
 066. RAJ: My pumps run at partial load almost all the time. They're sized for the hottest day of the year, and most days aren't the hottest day of the year.
     라지: 우리 펌프는 거의 항상 부분 부하로 돌아요. 1년 중 제일 더운 날에 맞춰 크기를 정했는데, 대부분은 제일 더운 날이 아니니까요.
 
-067. WEN: Then the Governor helps you most where you spend most of your time. That's where the eight percent lives.
-    웬: 그럼 거버너가 제일 많이 머무는 구간에서 제일 도움이 돼요. 8퍼센트는 거기 있어요.
+067. WEN: Then the Governor helps you most where your pumps spend most of their time. That's where the eight percent lives.
+    웬: 그럼 펌프가 제일 오래 머무는 구간에서 거버너가 제일 도움이 돼요. 8퍼센트는 거기 있어요.
 
 068. RAJ: Sorry, what exactly is the Governor?
     라지: 죄송한데, 거버너가 정확히 뭐예요?
@@ -222,7 +222,7 @@
 069. WEN: Our control firmware. Our magnets are weaker than rare-earth magnets, so the software works harder. It adjusts the current thousands of times a second, so the motor never wastes energy at low speed.
     웬: 우리 제어 펌웨어예요. 우리 자석은 희토류 자석보다 약해서 소프트웨어가 더 열심히 일해요. 1초에 수천 번 전류를 조정해서 저속에서도 모터가 에너지를 낭비하지 않게 하죠.
 
-070. RAJ: So let me do the math out loud, and tell me what eight percent of twenty-nine megawatts comes to.
+070. RAJ: So let me do the math out loud. What does eight percent of twenty-nine megawatts come to?
     라지: 그럼 소리 내서 계산해 볼게요. 29메가와트의 8퍼센트면 얼마죠?
 
 071. WEN: That comes to about two point three megawatts.
@@ -349,13 +349,13 @@
     글로리아: 그럼 진지한 거네. 얼이 옆에 있어. 얼, 말해.
 
 112. EARL: Forty pump motors, seven and a half horse, in three weeks, while we're running Haverford, Atlas and Tony's heat pump motors? Who's building them, boss, elves?
-    얼: 7.5마력 펌프 모터 40대를 3주 안에, 헤이버포드, 아틀라스, 토니네 히트펌프 모터 돌리면서? 누가 만드는데, 사장, 요정이?
+    얼: 7.5마력 펌프 모터 40대를 3주 안에, 해버퍼드, 아틀라스, 토니네 히트펌프 모터 돌리면서? 누가 만드는데, 사장, 요정이?
 
 113. SAM: We moved the pump line to two shifts in June, so can it take forty more?
     샘: 6월에 펌프 라인 2교대로 바꿨잖아요. 40대 더 받을 수 있어요?
 
-114. EARL: Forty, yes, forty is a weekend, and I'm not worried about forty. I'm worried about what comes after forty if this guy likes you.
-    얼: 40대는 돼. 주말 하루면 되니까 40대는 걱정 안 해. 그 사람이 너 마음에 들어 하면 40대 다음에 오는 게 걱정이지.
+114. EARL: Forty, yes. Forty is a weekend, and I ain't worried about forty. I'm worried about what comes after forty if this guy likes you.
+    얼: 40대는 돼. 주말이면 끝나니까 40대는 걱정 안 해. 그 사람이 너 마음에 들어 하면 40대 다음에 오는 게 걱정이지.
 
 115. WEN: I'm worried about the room, because it's eighty-five degrees near the pumps and very humid, and the cooling water has chemicals in it. Our seals were designed for a washing machine and a car, not for that.
     웬: 전 그 방이 걱정돼요. 펌프 근처는 85도(화씨)에 습도가 아주 높고, 냉각수엔 화학 약품도 들어 있거든요. 우리 실링은 세탁기랑 자동차용으로 설계한 거지, 그런 환경용이 아니에요.
@@ -376,13 +376,13 @@
     글로리아: 다들 내 말 들어. 이게 커지면 공장 전체를 먹어 치울 거야. 나 전에 봤어. 작은 회사가 거대 고객 하나를 잡았다가, 어느 날 그 거인이 재채기 한 번 하면 작은 회사가 죽는 거.
 
 121. SAM: Then we don't let it eat the whole factory. We keep our other customers, Haverford, Atlas, Tony and the farmers, so nobody gets all of us.
-    샘: 그럼 공장 전체를 먹게 두지 말아야죠. 헤이버포드, 아틀라스, 토니, 농부들까지 다른 고객들은 지켜요. 누구도 우릴 통째로 갖진 못하게요.
+    샘: 그럼 공장 전체를 먹게 두지 말아야죠. 해버퍼드, 아틀라스, 토니, 농부들까지 다른 고객들은 지켜요. 누구도 우릴 통째로 갖진 못하게요.
 
 122. GLORIA: Write that down, baby, because you'll be saying it again.
     글로리아: 그거 적어 둬, 얘. 다시 말하게 될 테니까.
 
-123. EARL: And my pump guys are working Saturdays for three weeks, so somebody upstairs says thank you, out loud.
-    얼: 그리고 펌프 라인 애들 3주 동안 토요일마다 일하니까, 위에서 누군가 소리 내서 고맙다고 해야 돼.
+123. EARL: And my pump guys are working Saturdays for three weeks, so somebody upstairs better say thank you, out loud.
+    얼: 그리고 펌프 라인 애들 3주 동안 토요일마다 일하니까, 위에서 누가 소리 내서 고맙다고 해야 돼.
 
 124. SAM: I'll say it, Earl, and I'll say it on the floor every Saturday.
     샘: 제가 할게요, 얼. 토요일마다 현장에서 할게요.

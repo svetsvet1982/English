@@ -45,7 +45,7 @@
 010. GENE: Dale, is this the Ohio fella you've been talking about all week?
     진: 데일, 이 사람이 일주일 내내 얘기하던 그 오하이오 친구야?
 
-011. DALE: Gene, this is Sam Kowalski, and Sam, this is Gene Ostrander, who's farmed next to us for fifty years and chairs the co-op board.
+011. DALE: Gene, this is Sam Kowalski. Sam, this is Gene Ostrander. He's farmed next to us for fifty years, and he chairs the co-op board.
     데일: 진, 이쪽이 샘 코왈스키야. 샘, 이쪽은 진 오스트랜더인데, 우리 옆에서 50년 농사지었고 협동조합 이사장이에요.
 
 012. GENE: It's fifty-two years, and I've met a lot of men from Ohio with something to sell.
@@ -105,31 +105,31 @@
 030. TYLER: Sam, look around, that's almost every hand in the room.
     타일러: 샘, 둘러봐요. 방 안 사람들 거의 다 손 들었어요.
 
-031. LORNA: Keep them up, and now raise your other hand if it cost you money, like seed in the bag with rain coming and a crop that didn't get in.
-    로나: 계속 들고 계세요. 이제 그게 돈으로 손해 본 적 있으면 다른 손도 들어요. 비는 오는데 씨앗은 포대에 있고, 작물은 못 들어간 경우요.
+031. LORNA: Keep them up. Now raise your other hand if it cost you money, like seed still in the bag, rain coming, and a crop that didn't get in.
+    로나: 계속 들고 계세요. 이제 그게 돈으로 손해 본 적 있으면 다른 손도 들어요. 비는 오는데 씨앗은 아직 포대에 있고, 작물은 못 들어간 경우요.
 
-032. SAM: That's both hands, from all of them.
+032. SAM: Every one of them has both hands up.
     샘: 다들 양손을 들었네요.
 
-033. LORNA: That's why I'm here. I fixed tractors for twenty-two years, and I loved it. Then around twenty fifteen my wrench stopped mattering and the laptop mattered, and only the dealer had the laptop.
+033. LORNA: That's why I'm here. I fixed tractors for twenty-two years, and I loved it. Then around twenty fifteen, my wrench stopped mattering and the laptop started to, and only the dealer had the laptop.
     로나: 그래서 제가 여기 있는 거예요. 22년 동안 트랙터 고치는 게 좋았는데, 2015년쯤부터 렌치보다 노트북이 중요해졌어요. 그리고 노트북은 딜러만 갖고 있었죠.
 
 034. LYLE: You quit a good job because of the laptop, Lorna?
     라일: 노트북 때문에 좋은 직장을 그만뒀다고, 로나?
 
-035. LORNA: I quit because I spent more time apologizing than fixing. A man would cry in my service bay because his combine was two miles away, and I wasn't allowed to tell him how to fix it.
-    로나: 고치는 시간보다 사과하는 시간이 더 길어서 그만뒀어요. 콤바인이 2마일 떨어져 있다고 정비소에서 우는 사람이 있었는데, 저는 고치는 방법을 알려 주면 안 됐어요.
+035. LORNA: I quit because I spent more time apologizing than fixing. A man would cry in my service bay because his combine was dead in a field two miles away, and I wasn't allowed to tell him how to fix it.
+    로나: 고치는 시간보다 사과하는 시간이 더 길어서 그만뒀어요. 콤바인이 2마일 떨어진 밭에서 멈춰 섰다고 정비소에서 우는 사람이 있었는데, 저는 고치는 방법을 알려 주면 안 됐어요.
 
-036. DALE: That sounds just like Randy, who says the same thing.
+036. DALE: That sounds just like Randy. He says the same thing.
     데일: 그게 랜디야. 랜디도 똑같은 말을 해.
 
-037. LORNA: Every Randy says the same thing. The dealers aren't villains, and most of them are good people stuck in a bad system.
+037. LORNA: Every Randy says the same thing. The dealers aren't villains. Most of them are good people stuck in a bad system.
     로나: 랜디들은 다 똑같은 말을 해요. 딜러가 악당은 아니에요. 대부분 나쁜 시스템에 갇힌 좋은 사람들이죠.
 
 038. GENE: My nephew works at the Greaves dealer in Ames, and he's a good kid. I don't want this to be about him.
     진: 내 조카가 에임스 그리브스 딜러에서 일해. 착한 애야. 이게 그 애 얘기가 되는 건 싫어.
 
-039. LORNA: It isn't, Gene, it's about who holds the keys, and your nephew doesn't hold them either, Greaves does.
+039. LORNA: It isn't, Gene. It's about who holds the keys, and your nephew doesn't hold them either. Greaves does.
     로나: 그 얘기 아니에요, 진. 누가 열쇠를 쥐고 있느냐의 얘기인데, 조카분도 열쇠가 없어요. 그리브스가 쥐고 있죠.
 
 040. TINA: So what can we actually do? I'm tired of being mad. I want to know what's real.
@@ -150,7 +150,7 @@
 045. GENE: Now Ohio's writing it down, and that's another point.
     진: 오하이오가 받아 적네. 그것도 1점.
 
-046. LORNA: Fight number one is in federal court. Last January the Federal Trade Commission sued one of the big equipment makers, not Greaves but a different company, although the business model is the same.
+046. LORNA: Fight number one is in federal court. Last January the Federal Trade Commission sued one of the big equipment makers. It wasn't Greaves, it was a different company, but the business model is the same.
     로나: 첫 번째 싸움. 작년 1월에 연방거래위원회가 대형 농기계 회사 하나를 고소했어요. 그리브스 말고 다른 회사인데, 사업 방식은 똑같아요.
 
 047. TINA: What did they say the company did wrong, exactly?
@@ -174,7 +174,7 @@
 053. GENE: Is that true, the part about the emissions?
     진: 그거 사실이야? 배출가스 얘기?
 
-054. LORNA: Partly, Gene, and I'll be honest. Some guys would delete the emissions system if they could, which is against the law and pollutes, so that's a real problem. But it's not a reason to lock everything else.
+054. LORNA: Partly, Gene, and I'll be honest. Some guys would delete the emissions system if they could. That's against the law, and it pollutes, so that's a real problem. But it's not a reason to lock everything else.
     로나: 일부는요, 진. 솔직히 할 수만 있으면 배출가스 장치를 없애 버릴 사람도 있어요. 불법이고 오염도 되니까 진짜 문제죠. 그렇다고 나머지 전부를 잠글 이유는 안 돼요.
 
 055. RUTH: When will the court decide, Lorna, this year or next year?
@@ -210,14 +210,14 @@
 065. TYLER: That's the dumbest thing I've ever heard, and I'm sorry, ma'am.
     타일러: 제가 들어 본 것 중에 제일 바보 같은 얘기네요. 죄송해요, 부인.
 
-066. LORNA: Don't apologize, because you're right. Unless you can write the software yourself, the right is mostly on paper.
+066. LORNA: Don't apologize, you're right. Unless you can write the software yourself, the right is mostly on paper.
     로나: 사과하지 마요, 맞는 말이에요. 소프트웨어를 직접 짤 줄 모르면 그 권리는 거의 종이 위에만 있어요.
 
 067. SAM: My CTO said the same thing. "Technically possible, legally gray."
     샘: 우리 CTO도 같은 말을 했어요. "기술적으론 가능, 법적으론 애매."
 
-068. LORNA: Your CTO is a smart woman, and fight number three, the states, is the one I actually believe in.
-    로나: CTO가 똑똑한 분이네요. 세 번째 싸움, 주 정부들이 제가 진짜 믿는 거예요.
+068. LORNA: Your CTO is a smart woman. Fight number three, the states, is the one I actually believe in.
+    로나: CTO가 똑똑한 분이네요. 세 번째 싸움인 주 정부 쪽이 제가 진짜 믿는 싸움이에요.
 
 069. RUTH: I read that Colorado passed something.
     루스: 콜로라도가 뭘 통과시켰다고 읽었어요.
@@ -231,7 +231,7 @@
 072. LORNA: No, Gene, the sky did not fall. Some farmers say it helped, and some say the tools are still clunky. It's not perfect, but it's a start.
     로나: 아니요, 진. 하늘 안 무너졌어요. 도움이 됐다는 농부도 있고 도구가 아직 엉성하다는 농부도 있어요. 완벽하진 않아도 시작이죠.
 
-073. TINA: What about Iowa, has anybody in Des Moines even tried?
+073. TINA: What about Iowa? Has anybody in Des Moines even tried?
     티나: 아이오와는요? 디모인에서 누가 시도라도 해 봤어요?
 
 074. LORNA: Bills come up in Des Moines every year. So far, they haven't passed. The equipment makers and the dealer associations have good lobbyists. The farmers have lemon bars.
@@ -292,7 +292,7 @@
     로나: 그 오하이오 모터 하는 사람이요? 오늘 여기 왔어요?
 
 093. RUTH: He's in the back, and he's been very quiet, which I appreciate.
-    루스: 뒤에 있어요. 아주 조용히 있었는데, 고맙게도요.
+    루스: 뒤에 있어요. 아주 조용히 있어 줘서 고마웠죠.
 
 094. SAM: I'm just listening tonight, and I'm learning a lot.
     샘: 오늘은 그냥 듣는 중인데, 많이 배우고 있어요.
@@ -309,8 +309,8 @@
 098. GENE: I remember that rain. It came in sideways, right through the barn door.
     진: 그 비 기억나. 옆으로 들이쳤지. 헛간 문으로 바로.
 
-099. TINA: The dealer came on day five, after the rain, and I lost about a fifth of my beans on the ground. My husband and I have three kids, and we rent most of our land. That rain was our Christmas.
-    티나: 딜러가 비 온 다음, 닷새째에 왔어요. 콩 5분의 1쯤을 땅에 버렸어요. 남편이랑 저는 애가 셋이고 땅은 거의 빌린 거라, 그 비가 우리 크리스마스였어요.
+099. TINA: The dealer came on day five, after the rain, and I lost about a fifth of my beans on the ground. My husband and I have three kids, and we rent most of our land. That rain cost us our Christmas.
+    티나: 딜러가 비 온 다음, 닷새째에 왔어요. 콩 5분의 1쯤을 땅에 버렸어요. 남편이랑 저는 애가 셋이고 땅은 거의 빌린 거라, 그 비 때문에 우리 크리스마스가 날아갔어요.
 
 100. RUTH: Oh, honey.
     루스: 아이고, 얘.
@@ -351,7 +351,7 @@
 112. LYLE: I had my granddaughter use a translation app on the translation app. We still couldn't figure out the error codes.
     라일: 손녀한테 번역 앱으로 그 앱을 번역하라고 했지. 그래도 오류 코드는 못 알아냈어.
 
-113. DALE: And then there's Marge, my nineteen seventy-nine, who I've fixed thirty times without her ever having an app.
+113. DALE: And then there's Marge, my nineteen seventy-nine. I've fixed her thirty times, and she's never had an app.
     데일: 그리고 마지가 있지. 내 1979년식. 서른 번 고쳤는데 앱이 있었던 적은 한 번도 없어.
 
 114. GENE: Marge is a good tractor. I've pulled her out of the mud twice.
@@ -381,7 +381,7 @@
 122. TINA: Could you decide the other way?
     티나: 그쪽은 반대로 정할 수 있어요?
 
-123. SAM: For our motors, yes, and I don't know what it costs us yet, but yes.
+123. SAM: For our motors, yes. I don't know what it'll cost us yet, but yes.
     샘: 우리 모터라면요, 네. 그게 얼마가 드는지는 아직 몰라도, 네.
 
 124. GENE: Talk is cheap, Ohio.
@@ -390,16 +390,16 @@
 125. SAM: You're right, sir, so I'll stop talking.
     샘: 맞는 말씀이에요. 그러니까 말 그만할게요.
 
-126. DALE: Gene liked you, and I could tell.
+126. DALE: Gene liked you, I could tell.
     데일: 진이 당신 마음에 들어 했어요. 보이더라고요.
 
 127. SAM: He said, "Talk is cheap, Ohio."
     샘: "말은 쉽지, 오하이오"라고 하셨는데요.
 
-128. RUTH: From Gene, that's a love letter, and he's asked you to the co-op board next Thursday, March fifth, where you can present.
-    루스: 진한테 그건 연애편지예요. 다음 주 목요일, 3월 5일에 협동조합 이사회에 와서 발표하라고 했어요.
+128. RUTH: From Gene, that's a love letter. And he's asked you to present to the co-op board next Thursday, March fifth.
+    루스: 진한테 그건 연애편지예요. 그리고 다음 주 목요일, 3월 5일에 협동조합 이사회에 와서 발표하라고 했어요.
 
-129. TYLER: The co-op board! Sam, that's huge, because it's a real door, not a bathroom booth.
+129. TYLER: The co-op board! Sam, that's huge. It's a real door, not a bathroom booth.
     타일러: 협동조합 이사회요! 샘, 이거 대박이에요. 화장실 옆 부스가 아니라 진짜 문이에요.
 
 130. RUTH: Don't get excited, it's nine old farmers and a coffee pot. But they buy for eleven hundred members.
@@ -417,7 +417,7 @@
 134. DALE: What's an open port? Is that a computer thing or a boat thing?
     데일: 열린 포트가 뭔데요? 컴퓨터 얘기예요, 배 얘기예요?
 
-135. SAM: I don't know yet. Let me call Wen, and she'll tell me if it's stupid.
+135. SAM: I don't know yet. Let me call Wen. She'll tell me if it's stupid.
     샘: 아직 몰라요. 웬한테 전화해 볼게요. 바보 같은 생각이면 말해 줄 거예요.
 
 136. WEN: It's ten p.m. Is something on fire?
@@ -441,7 +441,7 @@
 142. WEN: It's not stupid, but it's expensive in a different way, and some customers will hate it.
     웬: 바보 같진 않은데, 다른 방식으로 비싸요. 싫어할 고객도 있을 거고요.
 
-143. SAM: Which customers, Wen, can you name one?
+143. SAM: Which customers, Wen? Can you name one?
     샘: 어떤 고객이요, 웬? 하나만 대 봐요.
 
 144. WEN: Check your email. Mr. Hargrove from Greaves wrote an hour ago, and I was copied on it.

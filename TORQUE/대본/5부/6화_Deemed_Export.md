@@ -42,7 +42,7 @@
 009. SAM: Wait, you checked her logins without telling her?
     샘: 잠깐, 웬한테 말도 안 하고 로그인 기록을 봤다고요?
 
-010. RHONDA: Sam, that's literally what you're paying me for. Every login in the enclave gets recorded, that's rule number something-something.
+010. RHONDA: Sam, that's literally what you're paying me for. Every login in the enclave gets recorded. That's rule number something-something.
     론다: 샘, 그게 말 그대로 저한테 돈 주는 이유예요. 엔클레이브 안 로그인은 전부 기록돼요. 규칙 몇 번 몇 번이죠.
 
 011. SAM: Okay, so what does this mean, in your words?
@@ -102,7 +102,7 @@
 029. TYLER: And people can go to prison for that.
     타일러: 그리고 그거 때문에 감옥 갈 수도 있어요.
 
-030. RHONDA: People can go to prison for that, although not usually small companies on the first mistake, but I wouldn't want to be the first.
+030. RHONDA: People can go to prison for that. It's not usually small companies on a first mistake, but I wouldn't want to be the first.
     론다: 감옥 갈 수 있죠. 작은 회사가 첫 실수로 가는 경우는 드물지만, 제가 그 첫 번째가 되고 싶진 않네요.
 
 031. SAM: Okay, okay, get Ben on the screen.
@@ -138,7 +138,7 @@
 041. TYLER: Then what's the bad news, Ben?
     타일러: 그럼 나쁜 소식은요, 벤?
 
-042. BEN: The bad news is section nine. The contract doesn't say "U.S. persons," it says "U.S. citizens." The Army is allowed to ask for more than the law requires, and on this program, they did.
+042. BEN: The bad news is section nine. The contract doesn't say "U.S. persons." It says "U.S. citizens." The Army is allowed to ask for more than the law requires, and on this program, they did.
     벤: 나쁜 소식은 9조예요. 계약엔 "미국인"이 아니라 "미국 시민권자"라고 돼 있어요. 육군은 법보다 더 요구할 수 있고, 이 사업에선 그렇게 했어요.
 
 043. SAM: So the law says she's fine, and the contract says she's not.
@@ -159,14 +159,14 @@
 048. BEN: It's called a waiver, and yes, you can ask. I asked Linda to call in, and she's on the other line. Linda?
     벤: 그걸 웨이버라고 해요. 네, 요청할 수 있어요. 린다가 다른 회선에 있어요. 들어와 달라고 했거든요. 린다?
 
-049. LINDA: I'm here. Mr. Kowalski, I asked you about foreign persons on November thirteenth, and I'm not saying that to make you feel bad, I'm saying it because it's in my notes.
+049. LINDA: I'm here. Mr. Kowalski, I asked you about foreign persons on November thirteenth. I'm not saying that to make you feel bad. I'm saying it because it's in my notes.
     린다: 여기 있습니다. 코왈스키 씨, 11월 13일에 외국인에 대해 여쭤봤죠. 기분 나쁘게 하려는 게 아니라, 제 메모에 있어서 말씀드리는 거예요.
 
 050. SAM: You did, and I should have answered then.
     샘: 그러셨죠. 그때 답했어야 했어요.
 
-051. LINDA: Yes, you should have. A waiver goes to the program security office, where they look at family, travel, and contacts, and for someone born in China with family there, it's not fast, and it's not likely.
-    린다: 네, 그러셨어야죠. 웨이버는 사업 보안실로 가요. 가족, 여행, 연락처를 봐요. 중국에서 태어나서 가족이 거기 있는 사람이면 빠르지도 않고, 가능성도 낮아요.
+051. LINDA: Yes, you should have. A waiver goes to the program security office, where they look at family, travel, and contacts. For someone born in China with family there, it's not fast, and it's not likely.
+    린다: 네, 그러셨어야죠. 웨이버는 사업 보안실로 가요. 거기서 가족, 여행, 연락처를 봐요. 중국에서 태어나서 가족이 거기 있는 사람이면 빠르지도 않고, 가능성도 낮아요.
 
 052. SAM: How not fast? Give me a real number, please.
     샘: 얼마나 안 빨라요? 진짜 숫자로 말해 주세요.
@@ -183,7 +183,7 @@
 056. BEN: Linda, what if we build a firewall? Wen works on the motor and the base firmware, the commercial part. A citizen engineer does the integration with Halcyon's protocol, and Wen never sees section nine data.
     벤: 린다, 방화벽을 세우면 어때요? 웬은 모터랑 기본 펌웨어, 상업용 부분만 하고, 시민권자 엔지니어가 할시온 프로토콜 통합을 해요. 그럼 웬은 9조 데이터를 절대 안 보죠.
 
-057. LINDA: That's what most companies do, with a written plan for who can see what, separate accounts, and separate rooms if needed, and I'd need it on paper by Friday.
+057. LINDA: That's what most companies do: a written plan for who can see what, separate accounts, and separate rooms if needed. I'd need it on paper by Friday.
     린다: 대부분 회사가 그렇게 해요. 누가 뭘 볼 수 있는지 서면 계획, 별도 계정, 필요하면 별도 방까지요. 금요일까지 서류로 주세요.
 
 058. SAM: And the waiver, can we ask for that too?
@@ -219,7 +219,7 @@
 068. SAM: You charge me either way, Ben.
     샘: 어느 쪽이든 돈 받잖아요, 벤.
 
-069. BEN: Not for this part. When Wen walks in, don't lead with the plan or with Marcus, but lead with the fact that you're angry about it too.
+069. BEN: Not for this part. When Wen walks in, don't lead with the plan or with Marcus. Lead with the fact that you're angry about it too.
     벤: 이 부분은 공짜야. 웬이 들어오면 계획부터 말하지 마. 마커스 얘기부터 하지도 말고. 너도 화났다는 것부터 말해.
 
 070. SAM: I am angry about it, Ben.
@@ -289,7 +289,7 @@
     웬: 전 선전에서 태어났고, 아버지가 선전에 계세요. 교장이 시켜서 스물넷에 당에 가입하셨고요. 전 음력설마다 집에 가요. 서류 칸마다 뭐라고 적힐지 알아요.
 
 092. SAM: So while we wait, we need a plan to make the February date.
-    샘: 그래서 기다리는 동안 2월 날짜를 맞출 계획이 필요해요.
+    샘: 그래서 기다리는 동안 2월 날짜를 맞출 계획이 필요해.
 
 093. WEN: You mean Marcus, don't you?
     웬: 마커스 말하는 거죠?
@@ -304,18 +304,18 @@
     샘: 그럼 네가 가르쳐. 울타리 밖에서.
 
 097. WEN: So I teach him how to drive my car, and then I stand outside and watch him drive it through a window.
-    웬: 그러니까 제 차 운전하는 법을 가르치고, 저는 밖에 서서 창문 너머로 그가 운전하는 걸 보라는 거죠.
+    웬: 그러니까 제 차 운전하는 법을 가르치고, 저는 밖에 서서 창문 너머로 마커스가 운전하는 걸 보라는 거죠.
 
 098. SAM: Only for a few months, until the waiver, or until something changes.
     샘: 몇 달만이야. 웨이버가 나오거나 뭔가 바뀔 때까지.
 
-099. WEN: What changes, Sam, and what exactly is going to change, my birthplace?
+099. WEN: What changes, Sam? What exactly is going to change, my birthplace?
     웬: 뭐가 바뀌어요, 샘? 정확히 뭐가요? 제 출생지요?
 
 100. SAM: That's not fair, Wen.
     샘: 그건 공평하지 않아, 웬.
 
-101. WEN: No, it isn't, which is my point. In September, people online called me a spy, and you stood in front of a camera and said you trusted me, and now a paper says I can't see my own work, and you're making a plan.
+101. WEN: No, it isn't, which is my point. In September, people online called me a spy, and you stood in front of a camera and said you trusted me. Now a paper says I can't see my own work, and you're making a plan.
     웬: 네, 안 공평하죠. 그게 제 말이에요. 9월에 인터넷에서 사람들이 절 스파이라고 했을 때, 샘은 카메라 앞에서 절 믿는다고 했어요. 이제 종이 한 장이 제 일을 제가 못 본다고 하는데, 샘은 계획을 세우고 있어요.
 
 102. SAM: I'm making a plan because the plan keeps the company alive. And I still trust you. Nothing about that has changed.
@@ -331,7 +331,7 @@
     웬: 들으셨잖아요. 샘은 절 믿는데 그쪽이 안 믿으면, 노 하세요. 캘러웨이한테 두 번 그랬잖아요. 페록스는 안 판다고. 그럼 페록스는 육군한텐 파는 거예요?
 
 106. SAM: That's not the same thing, and you know it.
-    샘: 그건 같은 게 아니에요. 웬도 알잖아요.
+    샘: 그건 같은 게 아니야. 너도 알잖아.
 
 107. WEN: Tell me why it's not the same.
     웬: 왜 같은 게 아닌지 말해 보세요.
@@ -346,7 +346,7 @@
     샘: 웬, 넌 난방도 없는 창고에서 나랑 이 회사를 세웠어. 첫 겨울엔 베치 옆 바닥에서 잤잖아.
 
 111. WEN: I remember, but do you remember what you said that winter? You said, "Nobody tells us what we can build," at three in the morning, when the first rotor finally worked.
-    웬: 기억해요. 그 겨울에 샘이 한 말 기억해요? "우리가 뭘 만들 수 있는지 아무도 정하지 못한다." 새벽 세 시에, 첫 회전자가 드디어 돌았을 때요.
+    웬: 기억해요. 그 겨울에 샘이 한 말 기억해요? "우리가 뭘 만들지는 아무도 못 정해." 새벽 세 시에, 첫 회전자가 드디어 돌았을 때요.
 
 112. SAM: I remember that night.
     샘: 그 밤 기억해.
@@ -358,13 +358,13 @@
     샘: 내가 매달 그걸 서명하고 싶을 것 같아? 진짜로?
 
 115. WEN: I think you'll sign it, and that's different. I also think you're right to sign it, and that's the worst part. I can't even be angry at you correctly.
-    웬: 서명할 거라고 생각해요. 그건 다른 얘기죠. 그리고 서명하는 게 옳다고 생각해요. 그게 제일 최악이에요. 샘한테 제대로 화낼 수도 없잖아요.
+    웬: 서명할 거라고 생각해요. 그건 다른 얘기죠. 그리고 서명하는 게 옳다고도 생각해요. 그게 최악이에요. 샘한테 제대로 화낼 수도 없잖아요.
 
 116. SAM: Then be angry at me incorrectly. I can take it.
     샘: 그럼 틀리게 화내. 나 견딜 수 있어.
 
-117. WEN: I don't want to be angry, Sam, I want to be trusted by a country I've lived in and paid taxes to for seventeen years. In September, you said "I've got your back."
-    웬: 화내고 싶지 않아요, 샘. 믿음받고 싶어요. 17년 동안 살고 세금 낸 나라한테요. 9월에 샘이 "내가 네 뒤를 지킬게"라고 했잖아요.
+117. WEN: I don't want to be angry, Sam. I want to be trusted by a country I've lived in and paid taxes to for seventeen years. In September, you said "I've got your back."
+    웬: 화내고 싶지 않아요, 샘. 신뢰받고 싶어요. 17년 동안 살면서 세금 낸 나라한테요. 9월에 샘이 "내가 네 뒤를 지킬게"라고 했잖아요.
 
 118. SAM: I meant it, and I still mean it.
     샘: 진심이었어. 지금도 진심이고.
@@ -376,7 +376,7 @@
     샘: 그럼 내가 뭘 하길 바라? 말해, 할게.
 
 121. WEN: I want you to send the waiver request with my name, my whole history, every trip, and every phone number. Don't hide anything. If they say no, I want them to say no to the truth.
-    웬: 웨이버 요청을 보내 주세요. 제 이름, 제 이력 전부, 모든 여행, 모든 전화번호까지요. 아무것도 숨기지 마세요. 거절한다면, 진실에 대해 거절하게 하고 싶어요.
+    웬: 웨이버 요청을 보내 주세요. 제 이름, 제 이력 전부, 모든 여행, 모든 전화번호까지요. 아무것도 숨기지 마세요. 거절한다면, 진실을 다 보고 거절하게 하고 싶어요.
 
 122. SAM: Okay, I can do that.
     샘: 알았어. 그건 할 수 있어.
@@ -402,8 +402,8 @@
 129. SAM: She left her badge?
     샘: 출입증을 두고 갔다고?
 
-130. MARCUS: And she left this, a folder with my name on it, with Governor base version five point one, clean and commented, every function, and a note.
-    마커스: 그리고 이거요. 제 이름이 적힌 폴더예요. 거버너 기본 버전 5.1, 깔끔하게 주석까지 단 모든 함수요. 메모도 있어요.
+130. MARCUS: And she left this, a folder with my name on it. It's Governor base version five point one, clean and commented, every function, and there's a note.
+    마커스: 그리고 이거요. 제 이름이 적힌 폴더예요. 거버너 기본 버전 5.1인데, 함수 하나하나 깔끔하게 주석까지 달려 있어요. 메모도 있고요.
 
 131. SAM: What does the note say?
     샘: 메모엔 뭐라고 써 있어?
@@ -436,7 +436,7 @@
     마커스: 샘, 한마디 해도 돼요? 이거 하기 싫어요. 이런 식으로는요. 전 그분한테 배우러 왔지, 대신하러 온 게 아니에요.
 
 141. SAM: You're not replacing her, Marcus. Nobody replaces her. You're standing in for her, inside a fence she's not allowed in.
-    샘: 대신하는 거 아니야, 마커스. 아무도 웬을 대신 못 해. 웬이 들어갈 수 없는 울타리 안에서 대리로 서 있는 거지.
+    샘: 대신하는 거 아니야, 마커스. 아무도 웬을 대신 못 해. 웬이 들어갈 수 없는 울타리 안에서 그 자리를 잠깐 지키는 거지.
 
 142. MARCUS: Does she know that?
     마커스: 박사님도 그걸 아세요?
@@ -450,7 +450,7 @@
 145. MARCUS: Keep it warm, okay, I can do that.
     마커스: 따뜻하게 지켜 두기. 네, 그건 할 수 있어요.
 
-146. GLORIA: Sam, look at me and tell me whether you told her you need her.
+146. GLORIA: Sam, look at me. Did you tell her you need her?
     글로리아: 샘, 날 봐. 웬한테 네가 필요하다고 말했어?
 
 147. SAM: I told her I trust her.

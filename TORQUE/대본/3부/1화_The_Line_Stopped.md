@@ -103,7 +103,7 @@
     샘: 말할게요. 그럼 솔직하게, 만약 해야 한다면 시트 모터를 한 달에 최대 몇 개까지 만들 수 있어요?
 
 030. WEN: Honestly, with Haverford running, it's about four thousand a month. Maybe we could do six with a third shift, if Earl doesn't kill anyone.
-    웬: 솔직히 해버퍼드 물량 돌리면서면 한 달에 사천 개쯤이요. 3교대 하면 육천 개쯤 될 수도 있어요. 얼이 누굴 죽이지 않는다면요.
+    웬: 솔직히 해버퍼드 물량을 돌리면서 하면 한 달에 사천 개쯤이요. 3교대를 하면 육천 개쯤 될 수도 있어요. 얼이 누굴 죽이지 않는다면요.
 
 031. TYLER: We're boarding in ten. Hey, my phone says the Geneva deal is holding and tariffs on China are down for ninety days. So why aren't the magnets coming?
     타일러: 10분 뒤 탑승이에요. 저기, 폰에 제네바 합의가 유지되고 있고 중국 관세가 90일 동안 내려갔다고 뜨는데요. 그럼 자석은 왜 안 오는 거예요?
@@ -174,14 +174,14 @@
 053. SAM: We're the no-magnet guys, actually. Well, we do use magnets, just not rare-earth ones. Ours are ferrite, the same stuff as a refrigerator magnet, only smarter.
     샘: 사실 자석 안 하는 사람들이에요. 아, 자석은 쓰는데 희토류 자석만 안 써요. 우리 건 페라이트예요. 냉장고 자석이랑 같은 재료인데 좀 더 똑똑할 뿐이죠.
 
-054. TERRELL: I don't care what they're made of, man, I care if they show up. They told us Tuesday night not to come in tomorrow, and they didn't give us any date to come back.
-    테럴: 뭘로 만들었는지는 관심 없어요. 제때 오는지가 관심이지. 화요일 밤에 내일 나오지 말라고 하더니, 언제 복귀하는지 날짜도 안 줬어요.
+054. TERRELL: I don't care what they're made of, man, I care if they show up. Last night they told everybody to stay home until further notice, and nobody's given us a date to come back.
+    테럴: 뭘로 만들었는지는 관심 없어요. 제때 오는지가 관심이지. 어젯밤에 다들 추후 통보 때까지 집에 있으라고 하더니, 언제 복귀하는지 날짜는 아무도 안 알려 줬어요.
 
 055. SAM: Are you getting paid while you're out?
     샘: 쉬는 동안 급여는 나와요?
 
 056. TERRELL: Some. The union contract covers part of it. But my daughter starts community college in August, and "part of it" doesn't cover part of anything.
-    테럴: 조금요. 노조 계약으로 일부는 나와요. 근데 우리 딸이 8월에 커뮤니티 칼리지 들어가는데, '일부'로는 아무것도 '일부'조차 안 돼요.
+    테럴: 조금요. 노조 계약으로 일부는 나와요. 근데 우리 딸이 8월에 커뮤니티 칼리지에 들어가는데, '일부'로는 뭐 하나 제대로 메워지는 게 없어요.
 
 057. SAM: I hear you. My father was laid off from a GM plant in Moraine after thirty-two years, and they closed it with a memo.
     샘: 무슨 말인지 알아요. 우리 아버지가 모레인 GM 공장에서 32년 일하고 해고됐어요. 메모 한 장으로 문을 닫았죠.
@@ -264,8 +264,8 @@
 083. TERRELL: Then write it down. Nobody in an office ever writes it down.
     테럴: 그럼 적어 둬요. 사무실 사람들은 절대 안 적거든요.
 
-084. TYLER: I'm writing it down right now, "connector clicks the first time," so I've got it.
-    타일러: 지금 적고 있어요. "커넥터는 한 번에 딸깍." 알겠습니다.
+084. TYLER: I'm writing it down right now: "connector clicks the first time." I've got it.
+    타일러: 지금 적고 있어요. "커넥터는 한 번에 딸깍." 적었어요.
 
 085. FRANK: All right, that's the tour. Terrell, go home, and I mean it, go home and get some sleep, and I'll call the union hall when I know something.
     프랭크: 좋아, 견학은 여기까지. 테럴, 집에 가. 진심이야. 집에 가서 좀 자. 뭐 알게 되면 노조 사무실에 전화할게.
@@ -409,7 +409,7 @@
     샘: 프랭크, 지금 우린 한 달에 사천 개쯤 만들고, 라인 대부분은 해버퍼드 세탁기 모터를 만들고 있어요.
 
 132. FRANK: So I take it that's a no.
-    프랭크: 그럼 안 된다는 거로 알아들을게요.
+    프랭크: 그럼 안 된다는 걸로 알아들을게요.
 
 133. SAM: That's a "let me talk to my CFO."
     샘: "CFO랑 얘기해 볼게요"라는 거예요.
@@ -445,7 +445,7 @@
     샘: 우리 아버지는 둘 다래요.
 
 144. FRANK: I think I'd like your dad. All right, that's my phone, the plant manager. All eyes are on this building today, Sam. Don't waste my Tuesday.
-    프랭크: 그 아버님 마음에 들겠네. 좋아요, 내 전화네. 공장장이에요. 오늘은 모두의 눈이 이 건물에 쏠려 있어요, 샘. 내 화요일 낭비하지 마요.
+    프랭크: 그 아버님이랑은 말이 잘 통하겠네. 좋아요, 내 전화네. 공장장이에요. 오늘은 모두의 눈이 이 건물에 쏠려 있어요, 샘. 내 화요일 낭비하지 마요.
 
 145. SAM: We won't.
     샘: 안 그럴게요.

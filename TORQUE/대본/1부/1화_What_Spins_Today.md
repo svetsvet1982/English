@@ -28,7 +28,7 @@
     얼: 나 정치 얘기 한마디도 안 했어, 글로리아. 커피 얘기 했지.
 
 005. SAM: Morning, everybody, come on and gather around Betsy. I know half of you are happy this morning and half of you didn't sleep, and that's fine. We still have motors to ship.
-    샘: 다들 좋은 아침. 자, 베치 앞으로 모여 봐. 오늘 아침에 절반은 기분 좋고 절반은 한숨도 못 잤다는 거 알아. 그래도 괜찮아. 우린 그래도 모터를 출하해야 하니까.
+    샘: 다들 좋은 아침. 자, 베치 앞으로 모여 봐. 오늘 아침에 절반은 기분 좋고 절반은 한숨도 못 잤다는 거 알아. 그건 괜찮아. 그래도 우린 모터를 출하해야 하니까.
 
 006. TYLER: Is that our new company motto, "We still have motors to ship"?
     타일러: 그게 우리 새 사훈이에요? "그래도 모터는 출하해야 한다"?
@@ -121,7 +121,7 @@
     타일러: 샘, 아홉 시 미팅 준비됐어요. 리벳의 니나가 벌써 화상 연결에 들어와 있는데, 에스프레소 네 잔쯤 마신 얼굴이에요.
 
 036. SAM: Good morning, Nina, can you hear me okay? Our Wi-Fi gets nervous whenever the welding starts.
-    샘: 니나, 좋은 아침이에요. 잘 들려요? 아니면 와이파이가 또 말썽인가요? 우리 와이파이는 용접만 시작하면 긴장을 하거든요.
+    샘: 니나, 좋은 아침이에요. 잘 들려요? 우리 와이파이는 용접만 시작하면 긴장을 하거든요.
 
 037. NINA: I can hear you fine, Sam. Listen, I'm going to skip the small talk, because I've been on the phone with my investors since six a.m., and I need an answer from you today.
     니나: 잘 들려요, 샘. 있잖아요, 인사는 건너뛸게요. 아침 여섯 시부터 투자자들이랑 통화했거든요. 오늘 당신한테 답을 들어야 해요.
@@ -184,7 +184,7 @@
     샘: 그리고 우리 모터는 희토류를 아예 안 쓰죠.
 
 057. NINA: Not a gram, and I know because I read your website at three a.m. like a crazy person. Ferrite magnets, your special rotor, your software, and it's a little slower than the fancy stuff, right?
-    니나: 1그램도 안 쓰죠. 새벽 세 시에 미친 사람처럼 그쪽 웹사이트를 읽어서 알아요. 페라이트 자석, 특별한 로터, 소프트웨어. 그리고 고급 제품보다 살짝 느리죠, 그쳐?
+    니나: 1그램도 안 쓰죠. 새벽 세 시에 미친 사람처럼 그쪽 웹사이트를 읽어서 알아요. 페라이트 자석, 특별한 로터, 소프트웨어. 그리고 고급 제품보다 살짝 느리죠, 그쵸?
 
 058. WEN: About eight percent less peak power. But with the new firmware, a rider on a hill will not feel the difference.
     웬: 최대 출력이 8퍼센트쯤 낮아요. 하지만 새 펌웨어를 쓰면 언덕에서 타는 사람은 차이를 못 느낄 거예요.
@@ -262,7 +262,7 @@
     샘: 혹시 궁금할까 봐 하는 말인데, 통화 잘됐어요.
 
 083. GLORIA: I heard. Wen texted me "He said yes" with three angry faces. Now look at this board.
-    글로리아: 들었어. 웬이 "또 '네'래요"라고 화난 얼굴 세 개 붙여서 문자 보냈더라. 그러니까 이제 이 칠판 봐.
+    글로리아: 들었어. 웬이 "또 '네'래요"라고 화난 얼굴 세 개 붙여서 문자 보냈더라. 자, 이제 이 칠판 봐.
 
 084. SAM: "Nine weeks"? What exactly is nine weeks supposed to mean?
     샘: "9주"? 9주가 대체 뭔데요?
@@ -273,7 +273,7 @@
 086. SAM: Runway.
     샘: 런웨이.
 
-087. GLORIA: Good, and now our burn rate, which is how much cash we spend every month, is about four hundred and ten thousand dollars, and that covers payroll, rent, power, materials, all of it.
+087. GLORIA: Good. Now, our burn rate, which is how much cash we spend every month, is about four hundred and ten thousand dollars, and that covers payroll, rent, power, materials, all of it.
     글로리아: 잘했어. 이제 우리 번 레이트, 그러니까 매달 쓰는 현금이 대략 41만 달러야. 월급, 임대료, 전기, 자재, 전부 다 포함해서.
 
 088. SAM: Okay, I'm following you so far.
@@ -312,7 +312,7 @@
 099. GLORIA: Option one, we ask the bank for a bigger line of credit, which is money we can borrow when we need it, but they'll ask for a lot of paper, and they'll ask for collateral.
     글로리아: 첫째, 은행에 신용한도를 늘려 달라고 해. 필요할 때 빌릴 수 있는 돈이지. 근데 서류를 엄청 요구할 거고, 담보도 요구할 거야.
 
-100. SAM: Collateral meaning what, exactly, when we don't own much?
+100. SAM: Collateral like what, exactly? We don't own much.
     샘: 담보면 정확히 뭘요? 우리 가진 게 별로 없잖아요.
 
 101. GLORIA: Something they can take if we can't pay them back, like the machines, or the building if we owned it, which we don't, or something of yours.
@@ -340,9 +340,9 @@
     샘: 절반만 하면 그 사람 오늘 오후에 베트남에 전화해요. 저한테 그렇게 말했어요.
 
 109. GLORIA: Then you have a decision to make, not today, but soon. I'll update the board every Monday, and I want you to look at it every Monday, even when you don't want to.
-    글로리아: 그럼 넌 결정을 해야지. 오늘 말고, 근데 곧. 내가 매주 월요일마다 칠판 숫자 바꿀 테니까, 너도 매주 월요일마다 봐. 보기 싫어도.
+    글로리아: 그럼 넌 결정을 해야지. 오늘 당장은 아니어도 곧. 내가 매주 월요일마다 칠판 숫자 바꿀 테니까, 너도 매주 월요일마다 봐. 보기 싫어도.
 
-110. SAM: Okay, I'll look at the runway every Monday, I've got it.
+110. SAM: Okay, I'll look at the runway every Monday. I've got it.
     샘: 알겠어요, 매주 월요일마다 런웨이 볼게요.
 
 111. ERIN: You're doing the thing again.
@@ -384,7 +384,7 @@
 123. SAM: Because Gloria spent an hour explaining how it might also kill us.
     샘: 글로리아가 그게 우릴 죽일 수도 있다는 걸 한 시간 동안 설명했거든.
 
-124. ERIN: How can a big order kill you, when more business is supposed to be good?
+124. ERIN: How can a big order kill you? More business is supposed to be a good thing.
     에린: 큰 주문이 어떻게 사람을 죽여? 일이 많은 게 좋은 거 아니야?
 
 125. SAM: It's good if you have the cash to build it. We have to buy everything first and get paid later. And right now, we have about nine weeks of cash in the bank.
@@ -444,7 +444,7 @@
 143. SAM: That's the one. They make everything from jet engine parts to industrial motors, and they're about a thousand times bigger than us.
     샘: 바로 거기. 제트엔진 부품부터 산업용 모터까지 다 만들어. 우리보다 천 배쯤 커.
 
-144. ERIN: And how does she know about your order, when you only got it this morning?
+144. ERIN: And how does she know about your order? You only got it this morning.
     에린: 근데 그 사람이 당신 주문을 어떻게 알아? 오늘 아침에 받은 거잖아.
 
 145. SAM: That's a really good question. Nina hasn't even sent the contract yet, and nobody outside the factory should know.
@@ -454,7 +454,7 @@
     에린: 그래서 답장할 거야, 아니면 못 본 척할 거야?
 
 147. SAM: I don't know yet. Part of me wants to know what she wants. Another part of me thinks a company that big doesn't want coffee with a company our size unless they want something else.
-    샘: 아직 모르겠어. 한편으로는 그 사람이 뭘 원하는지 알고 싶어. 다른 한편으로는, 그렇게 큰 회사가 우리 같은 크기의 회사랑 커피를 마시고 싶어 할 때는 다른 걸 원하는 거라고 생각하고.
+    샘: 아직 모르겠어. 한편으로는 그 사람이 뭘 원하는지 알고 싶어. 다른 한편으론, 그렇게 큰 회사가 우리만 한 회사랑 커피를 마시자는 건 딴 걸 원해서라는 생각이 들어.
 
 148. ERIN: Something else like what?
     에린: 다른 거 뭐?

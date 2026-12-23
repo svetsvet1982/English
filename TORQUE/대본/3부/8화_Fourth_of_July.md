@@ -25,7 +25,7 @@
     에린: 당신 딸 말로는 모든 일에 맞는 방법이 있대. 그건 당신 닮았어.
 
 004. STAN: She gets it from me, and Sam got it from me too. It skipped nobody.
-    스탠: 나 닮은 거다. 샘도 나 닮았고. 아무도 안 건너뛰었지.
+    스탠: 나 닮은 거다. 샘도 나 닮았고. 한 사람도 안 빼먹고 내려왔지.
 
 005. GLORIA: Okay, Ferrox families, listen up! Potato salad is on the left, Loretta's famous beans are in the middle, and Earl is not allowed near the grill.
     글로리아: 자, Ferrox 가족 여러분, 잘 들어요! 감자 샐러드는 왼쪽, 로레타의 유명한 콩 요리는 가운데, 그리고 얼은 그릴 근처 금지예요.
@@ -240,8 +240,8 @@
 075. WEN: So does that mean my rotor is cheaper now?
     웬: 그럼 제 로터가 이제 더 싸진 거예요?
 
-076. GLORIA: It means your rotor is cheaper for the government to help us with. And small companies like us can even go back and fix the last few years, which could be a check, a real one.
-    글로리아: 정부가 우리 로터를 도와주기가 더 싸진 거지. 그리고 우리 같은 작은 회사는 지난 몇 년 치까지 거슬러 올라가서 고칠 수 있으니까, 그게 수표가 될 수도 있어. 진짜 수표.
+076. GLORIA: It means the government is helping pay for your rotor. And small companies like us can even go back and fix the last few years, so there could be a check, a real one.
+    글로리아: 정부가 우리 로터 개발비를 더 거들어 준다는 뜻이지. 그리고 우리 같은 작은 회사는 지난 몇 년 치까지 거슬러 올라가서 고칠 수 있으니까 수표가 나올 수도 있어. 진짜 수표.
 
 077. TYLER: And how big a check are we talking about?
     타일러: 얼마나 큰 수표 얘기예요?
@@ -255,8 +255,8 @@
 080. GLORIA: That's every big bill, Stan. Somebody wins, somebody loses, and everybody argues about which one is which.
     글로리아: 큰 법은 다 그래요, 스탠. 누군가는 이기고, 누군가는 지고, 다들 누가 어느 쪽인지 가지고 싸우죠.
 
-081. STAN: In nineteen eighty-one there was a big tax bill too, and half the guys on my line loved it while half of them hated it. We still built the same vehicles together, although back then they were trucks.
-    스탠: 1981년에도 큰 세금 법이 있었어. 우리 라인 사람들 절반은 좋아했고 절반은 싫어했지. 그래도 같은 차를 같이 만들었어. 그땐 트럭이었지만.
+081. STAN: In nineteen eighty-one there was a big tax bill too, and half the guys on my line loved it and half of them hated it. We still built trucks together, side by side, every day.
+    스탠: 1981년에도 큰 세금 법이 있었어. 우리 라인 사람들 절반은 좋아했고 절반은 싫어했지. 그래도 매일 나란히 서서 같이 트럭을 만들었어.
 
 082. DARNELL: Mr. Kowalski, do you think it's a good bill or a bad bill?
     대넬: 코왈스키 씨, 좋은 법이라고 생각하세요, 나쁜 법이라고 생각하세요?
@@ -274,7 +274,7 @@
     샘: 알겠어요. 월요일 아침 허들 끝나자마자 얘기해요.
 
 087. ERIN: Sam, your phone is face up.
-    에린: 샘, 폰이 앞면으로 놓여 있어.
+    에린: 샘, 폰 화면이 위로 와 있어.
 
 088. SAM: What? No, I turned it over.
     샘: 뭐? 아니야, 뒤집어 놨는데.
@@ -330,7 +330,7 @@
 105. ERIN: Isn't it, Sam? Even on the Fourth of July, with your father and your daughter and a pie that Wen measured with a scale, you turned the phone back over.
     에린: 아니야, 샘? 독립기념일에, 당신 아버지랑 딸이랑 웬이 저울로 잰 파이가 있는데도, 당신은 폰을 다시 뒤집었어.
 
-106. SAM: Atlas is the biggest contract we've ever had, and ninety families depend on it, and so does Terrell in Chicago.
+106. SAM: Atlas is the biggest contract we've ever had. Ninety families depend on it, and so does Terrell in Chicago.
     샘: 애틀러스는 우리가 받아 본 것 중 제일 큰 계약이야. 아흔 가족이 거기 달려 있고, 시카고의 테럴도 그래.
 
 107. ERIN: And one family depends on you being here, this one. I triage for a living, Sam, and I know how to decide what's urgent. You don't, because everything is urgent to you.
@@ -399,7 +399,7 @@
 128. ERIN: Everybody in this family has a difference for everything.
     에린: 이 집 사람들은 다 뭐든지 '차이가 있대'.
 
-129. SAM: Where's everybody else, and did Gloria go home already?
+129. SAM: Where's everybody else? Did Gloria go home already?
     샘: 다른 사람들은 어디 있어? 글로리아는 벌써 집에 갔어?
 
 130. LILY: Gloria went home, and she said she wasn't going to use the calculator, but she was going to "think about numbers." Wen is still here, measuring the distance to the fireworks barge, and Tyler's helping.
@@ -408,8 +408,8 @@
 131. WEN: It's four hundred and twenty meters, so sound will take about one point two seconds to reach us. You'll see the light first and hear the boom after.
     웬: 420미터라서 소리가 우리한테 오는 데 1.2초쯤 걸려요. 빛이 먼저 보이고 쾅 소리는 나중에 들릴 거예요.
 
-132. TYLER: She's going to count every one, and I already know it.
-    타일러: 박사님 하나하나 다 셀 거예요. 벌써 알아요.
+132. TYLER: She's going to count every single one of them. I just know it.
+    타일러: 박사님 하나하나 다 셀 거예요. 안 봐도 알아요.
 
 133. WEN: Only the big ones. The small ones are statistically boring.
     웬: 큰 것만요. 작은 건 통계적으로 지루해요.

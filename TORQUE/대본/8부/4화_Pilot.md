@@ -15,7 +15,7 @@
 
 ## 대본
 
-001. TESS: Mr. Washington? I'm Tess Morrow from critical facilities. You're early, since the maintenance window opens at eleven and it's only ten-fifteen.
+001. TESS: Mr. Washington? I'm Tess Morrow from critical facilities. You're early. The maintenance window opens at eleven, and it's only ten-fifteen.
     테스: 워싱턴 씨? 핵심시설 운영 담당 테스 모로입니다. 일찍 오셨네요. 정비 시간대는 열한 시에 열리는데 지금 열 시 십오 분밖에 안 됐어요.
 
 002. EARL: In my world, early is on time, and on time is late.
@@ -93,7 +93,7 @@
 026. TESS: They will. They verify everything, and they'd verify my mother if she visited.
     테스: 할 거예요. 그 사람들은 다 확인하거든요. 우리 엄마가 와도 확인할걸요.
 
-027. COLE: Mr. Washington, where do you want the pallets, since the dock is pretty full?
+027. COLE: Mr. Washington, the dock's pretty full, so where do you want the pallets?
     콜: 워싱턴 반장님, 하역장이 꽤 찼는데 팔레트 어디 둘까요?
 
 028. EARL: Along the yellow line, Cole, ten to a row with the labels facing out.
@@ -309,7 +309,7 @@
 098. BRANDON: The old pumps don't do this. They're loud and they waste power, but they never wiggle like that.
     브랜던: 옛날 펌프들은 이런 거 안 해요. 시끄럽고 전기를 낭비하긴 해도 저렇게 흔들리진 않아요.
 
-099. WEN: That's because the old pumps are stupid and just do what the building says, while our pumps are smarter, so they argue.
+099. WEN: That's because the old pumps are stupid and just do what the building says. Our pumps are smarter, so they argue.
     웬: 옛날 펌프들은 멍청해서 건물이 시키는 대로만 하니까요. 우리 펌프는 더 똑똑해서 말대꾸를 하는 거예요.
 
 100. BRANDON: My girlfriend says that about me.

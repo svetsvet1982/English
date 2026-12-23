@@ -55,7 +55,7 @@
     샘: 집에 이보다 더 나쁜 커피 만드는 거위가 있어요.
 
 014. STROUD: I heard about the goose. Victoria tells me everything, well, almost everything, and that's become a problem.
-    스트라우드: 거위 얘기 들었습니다. 빅토리아가 다 얘기하거든요. 음, 거의 다요, 그게 문제가 됐죠.
+    스트라우드: 거위 얘기 들었습니다. 빅토리아가 저한테 다 얘기하거든요. 아니, 거의 다요. 그게 문제가 됐죠.
 
 015. BEN: Mr. Stroud, I'm Mr. Kowalski's counsel, and I'd ask that we not discuss anything related to the case.
     벤: 스트라우드 씨, 저는 코왈스키 씨 변호인입니다. 사건 관련 얘기는 하지 않았으면 합니다.
@@ -73,7 +73,7 @@
     샘: 공장 바닥에서 일해 본 적 있어요? 걸어서 지나간 거 말고, 일해 본 거요.
 
 020. STROUD: Two summers in college, at a textile mill in Gastonia that my father ran. I swept, and I hated it, so I went to business school so I'd never have to sweep again.
-    스트라우드: 대학 때 두 번 여름에, 아버지가 운영하시던 개스토니아의 섬유 공장에서요. 청소를 했는데 싫었어요. 그래서 다시는 청소 안 하려고 경영대학원에 갔죠.
+    스트라우드: 대학 때 여름 두 번을 아버지가 운영하시던 개스토니아의 섬유 공장에서 보냈습니다. 청소를 했는데 싫었어요. 그래서 다시는 청소 안 하려고 경영대학원에 갔죠.
 
 021. SAM: And what happened to the mill?
     샘: 그 공장은 어떻게 됐어요?
@@ -120,8 +120,8 @@
 035. SAM: We didn't need that magnet, so we grew. Today we make motors for washing machines, car seats, drones for the Army, tractors in Iowa, data centers, wheelchairs, and a surgical robot in Cleveland.
     샘: 우린 그 자석이 필요 없었고, 그래서 컸습니다. 지금은 세탁기, 자동차 시트, 육군 드론, 아이오와 트랙터, 데이터센터, 휠체어, 그리고 클리블랜드의 수술 로봇에 들어가는 모터를 만듭니다.
 
-036. SAM: You asked what Washington did that helped and what got in the way, and the long list is in my written testimony. The short version is that stable rules help and rules that change every ninety days don't, apprentices help, and a fair loan helped.
-    샘: 워싱턴이 한 일 중 뭐가 도움이 됐고 뭐가 방해가 됐는지 물으셨는데, 긴 목록은 서면 증언에 있습니다. 짧게 말씀드리면, 안정적인 규칙은 도움이 되고 90일마다 바뀌는 규칙은 아니며, 견습 제도는 도움이 되고, 공정한 대출은 도움이 됐습니다.
+036. SAM: You asked what Washington did that helped and what got in the way, and the long list is in my written testimony. The short version: stable rules help, and rules that change every ninety days don't. Apprentices help, and a fair loan helped.
+    샘: 워싱턴이 한 일 중 뭐가 도움이 됐고 뭐가 방해가 됐는지 물으셨는데, 긴 목록은 서면 증언에 있습니다. 짧게 말씀드리면, 안정적인 규칙은 도움이 되고 90일마다 바뀌는 규칙은 그렇지 않습니다. 견습 제도는 도움이 되고, 공정한 대출은 도움이 됐습니다.
 
 037. SAM: And the most important thing, Senators, is to protect the people who build things from the people who take them. That's all a small company asks, not a favor but a fair field. Thank you.
     샘: 그리고 가장 중요한 건, 의원님들, 무언가를 만드는 사람들을 그걸 가져가는 사람들로부터 지켜 주시는 겁니다. 작은 회사가 바라는 건 특혜가 아니라 공정한 경기장, 그게 다입니다. 감사합니다.
@@ -130,7 +130,7 @@
     위원장: 감사합니다, 코왈스키 증인. 4분도 안 걸렸는데, 이 건물에선 기록일지도 모르겠습니다. 스트라우드 증인, 발언하십시오.
 
 039. STROUD: Thank you, Madam Chair. Calloway Dynamics employs forty-one thousand Americans in twenty-two states. We make parts for jet engines, power grids, and our armed forces. We are the industrial base.
-    스트라우드: 감사합니다, 위원장님. 캘러웨이 다이내믹스는 22개 주에서 미국인 4만 1천 명을 고용하고 있으며, 제트엔진, 전력망, 그리고 우리 군을 위한 부품을 만듭니다. 우리가 산업의 기반이기 때문입니다.
+    스트라우드: 감사합니다, 위원장님. 캘러웨이 다이내믹스는 22개 주에서 미국인 4만 1천 명을 고용하고 있으며, 제트엔진, 전력망, 그리고 우리 군을 위한 부품을 만듭니다. 우리가 바로 산업의 기반입니다.
 
 040. STROUD: Scale matters. A small company can make a good motor, but only a company like ours can make ten million. This spring we announced a partnership with a major defense contractor. Our country needs both kinds of companies, but it can't run on garages.
     스트라우드: 규모가 중요합니다. 작은 회사도 좋은 모터를 만들 수 있지만, 천만 개를 만들 수 있는 건 우리 같은 회사뿐입니다. 올봄 우리는 주요 방산업체와 파트너십을 발표했습니다. 이 나라엔 두 종류의 회사가 다 필요하지만, 차고로는 돌아가지 않습니다.
@@ -148,7 +148,7 @@
     샘: 네, 위원장님, 국방 계약입니다. 육군에 드론 모터를 팔려고 첫해에 사이버 보안에 18만 달러를 썼는데, 그 규칙은 옳습니다. 하지만 캘러웨이는 그 비용을 4만 명에게 나누고, 저희는 삼백 명에게 나눕니다.
 
 045. CHAIR: So the rule is good, but the cost lands differently.
-    위원장: 그러니까 규칙은 좋은데 비용이 다르게 떨어진다는 거군요.
+    위원장: 그러니까 규칙은 좋은데 비용 부담이 다르게 돌아간다는 거군요.
 
 046. SAM: Exactly. I'm not asking you to remove the rule, I'm asking for help reaching it. It could be a shared program or a grant for the first year, something so the next small shop doesn't give up.
     샘: 바로 그겁니다. 규칙을 없애 달라는 게 아니라 거기까지 닿을 수 있게 도와 달라는 겁니다. 공동 프로그램이든 첫해 보조금이든, 다음 작은 공장이 포기하지 않을 수 있는 무언가요.
@@ -178,7 +178,7 @@
     간사: 수입배제명령 때문에 멕시코 공장이 멈췄고, 지난주 우리 주의 물류창고는 예순 명을 해고했으며, 철물점 드릴 값도 오르고 있습니다. 그 부분에 책임을 느끼십니까?
 
 055. SAM: I take responsibility for my own company, Senator, but I didn't make the motor that was blocked. I'm sorry for the sixty people, and I mean that. My father lost his job in a memo.
-    샘: 제 회사에 대해선 책임을 집니다, 의원님. 하지만 막힌 그 모터를 제가 만든 건 아닙니다. 그 예순 명에겐 진심으로 미안합니다, 저희 아버지도 메모 한 장으로 일자리를 잃으셨으니까요.
+    샘: 제 회사에 대해선 책임을 집니다, 의원님. 하지만 막힌 그 모터를 제가 만든 건 아닙니다. 그 예순 분께는 진심으로 죄송합니다. 저희 아버지도 메모 한 장으로 일자리를 잃으셨습니다.
 
 056. RANKING MEMBER: But what about the prices?
     간사: 그럼 가격은요?
@@ -232,7 +232,7 @@
     오하이오 의원: 스트라우드 증인, 위원회는 이미 판정했고, 대통령도 거부하지 않았습니다. 항소가 아니라 과거를 묻는 겁니다. 예입니까, 아니요입니까?
 
 073. STROUD: Calloway's board completed an independent review last month, and we've made changes. Some people are no longer with the company. I'm not going to say more under oath while an appeal is pending.
-    스트라우드: 캘러웨이 이사회가 지난달 독립 조사를 마쳤고, 변화가 있었기에 일부 인원은 더 이상 회사에 없습니다. 항소가 진행 중인 동안 선서한 자리에서 더 말하지 않겠습니다.
+    스트라우드: 캘러웨이 이사회가 지난달 독립 조사를 마쳤고, 변화도 있었습니다. 일부 인원은 더 이상 회사에 없습니다. 항소가 진행 중인 동안 선서한 자리에서 더 말하지 않겠습니다.
 
 074. BEN: That was a yes, just in lawyer.
     벤: 저건 '예'야, 변호사 말로 했을 뿐.
@@ -241,12 +241,12 @@
     위원장: 답변은 기록에 남겠습니다. 의원님 시간이 끝났습니다. 크랜들 의원님, 하십시오.
 
 076. CRANDALL: Thank you, Madam Chair. Mr. Kowalski, I want to thank you for building in America, and I mean that. My grandfather was a machinist. Now I need to ask you about national security.
-    크랜들: 감사합니다, 위원장님. 코왈스키 증인, 미국에서 물건을 만들어 주셔서 진심으로 감사합니다, 저희 할아버지가 기계공이셨거든요. 이제 국가안보에 대해 여쭤봐야겠습니다.
+    크랜들: 감사합니다, 위원장님. 코왈스키 증인, 미국에서 물건을 만들어 주셔서 진심으로 감사드립니다. 저희 할아버지도 기계공이셨습니다. 이제 국가안보에 대해 여쭤봐야겠습니다.
 
 077. SAM: Please go ahead, Senator.
     샘: 말씀하십시오, 의원님.
 
-078. CRANDALL: Your company supplies motors to the Army, and you've told us your technology is strategic. And your chief technology officer, Dr. Wen Liu, was born in China, and her father is a member of the Chinese Communist Party, is that correct?
+078. CRANDALL: Your company supplies motors to the Army, and you've told us your technology is strategic. And your chief technology officer, Dr. Wen Liu, was born in China, and her father is a member of the Chinese Communist Party. Is that correct?
     크랜들: 귀사는 육군에 모터를 공급하고, 기술이 전략적이라고 하셨습니다. 그리고 귀사의 최고기술책임자 웬 리우 박사는 중국에서 태어났고, 아버지는 중국 공산당원입니다. 맞습니까?
 
 079. SAM: Her father is a seventy-two-year-old retired middle school teacher in Shenzhen, Senator. And yes, he's a party member, like most teachers of his generation.
@@ -259,7 +259,7 @@
     샘: 아닙니다, 의원님. 계약으로도, 본인 선택으로도 거기서 차단됐고, 자기 자신을 차단하는 계획을 본인이 직접 썼습니다.
 
 082. CRANDALL: Mr. Kowalski, I'm not accusing anyone, but the American people have a right to ask. Should we be comfortable relying on a company whose technology chief has those ties, for parts that go into our military?
-    크랜들: 코왈스키 증인, 누구를 고발하는 게 아니지만, 미국 국민은 물어볼 권리가 있습니다. 그런 연고가 있는 기술 책임자를 둔 회사에 우리 군에 들어갈 부품을 의존해도 괜찮겠습니까?
+    크랜들: 코왈스키 증인, 누구를 고발하려는 건 아닙니다만, 미국 국민은 물어볼 권리가 있습니다. 그런 연고가 있는 기술 책임자를 둔 회사에 우리 군에 들어갈 부품을 의존해도 괜찮겠습니까?
 
 083. KAYLA: Sam, answer the question, not the man, and you have two minutes.
     케일라: 샘, 사람 말고 질문에 답해요. 2분 있어요.
@@ -289,7 +289,7 @@
     스트라우드: 위원장님, 증인이 설마 암시하는 게—
 
 092. CHAIR: The witness has the floor, Mr. Stroud, and you'll have your turn. Continue, Mr. Kowalski.
-    위원장: 발언권은 증인에게 있습니다, 스트라우드 증인, 당신 차례가 올 겁니다. 계속하십시오, 코왈스키 증인.
+    위원장: 발언권은 증인에게 있습니다, 스트라우드 증인. 증인 차례도 올 겁니다. 계속하십시오, 코왈스키 증인.
 
 093. SAM: Thank you. Our Army contract said certain files were for U.S. citizens only, and since Dr. Liu wasn't a citizen, she wrote the forty-one-page firewall plan herself. The Army's contracting officer put a note about it in our file.
     샘: 감사합니다. 저희 육군 계약에는 일부 파일이 미국 시민 전용이라고 돼 있었고, 리우 박사는 시민이 아니었기에 41쪽짜리 방화벽 계획을 직접 썼습니다. 육군 계약관이 그 일에 대해 저희 파일에 메모를 남겼습니다.
@@ -301,19 +301,19 @@
     크랜들: 그런데 아직 시민이 아니죠.
 
 096. SAM: Senator, she passed her citizenship interview on April twenty-second. The officer asked her six civics questions, and she got all six right. She was disappointed, because she'd studied all hundred. She takes the oath on July fourth in Dayton.
-    샘: 의원님, 그녀는 4월 22일 시민권 면접에서 시민 상식 문제 여섯 개를 받았습니다. 여섯 개 다 맞혔는데, 백 문제를 다 공부했기 때문에 실망했죠. 7월 4일에 데이턴에서 선서합니다.
+    샘: 의원님, 그녀는 4월 22일에 시민권 면접을 통과했습니다. 심사관이 시민 상식 문제 여섯 개를 냈는데 여섯 개 다 맞혔습니다. 백 문제를 다 공부했던 터라 실망했죠. 7월 4일에 데이턴에서 선서합니다.
 
 097. CRANDALL: I didn't know that. Congratulations to her.
     크랜들: 그건 몰랐습니다, 축하드린다고 전해 주십시오.
 
-098. SAM: She's in the third row, Senator. You can tell her yourself after.
-    샘: 세 번째 줄에 있습니다, 의원님, 끝나고 직접 말씀하셔도 됩니다.
+098. SAM: She's in the third row, Senator. You can tell her yourself afterward.
+    샘: 세 번째 줄에 있습니다, 의원님. 끝나고 직접 말씀하셔도 됩니다.
 
 099. CRANDALL: I'll do that. But my question stands: should Americans be comfortable?
     크랜들: 그러겠습니다. 하지만 제 질문은 그대로입니다, 미국인이 안심해도 됩니까?
 
 100. SAM: Here's what I'd say to the American people, Senator. If you want to know whether to trust somebody, don't look at where she was born, look at what she did when it was hard, when it cost her something.
-    샘: 미국 국민께 이렇게 말씀드리겠습니다, 의원님. 누군가를 믿어도 되는지 알고 싶으면 그 사람이 어디서 태어났는지 보지 말고, 힘들 때, 그게 대가를 치르게 할 때 뭘 했는지 보십시오.
+    샘: 미국 국민께 이렇게 말씀드리겠습니다, 의원님. 누군가를 믿어도 되는지 알고 싶으면 그 사람이 어디서 태어났는지 보지 말고, 힘들 때, 대가를 치러야 할 때 뭘 했는지 보십시오.
 
 101. SAM: Dr. Liu could have left. In 2025 a German company offered her twice my salary to run their technology, with no fences. She said no, and she stayed in a building with one room she couldn't enter, and made the rest of it better.
     샘: 리우 박사는 떠날 수 있었습니다. 2025년에 독일 회사가 울타리 없이 제 연봉의 두 배를 주겠다며 기술 총괄을 제안했거든요. 그녀는 거절하고, 들어갈 수 없는 방이 하나 있는 건물에 남아서 나머지를 더 좋게 만들었습니다.
@@ -322,12 +322,12 @@
     크랜들: 음, 훌륭하군요.
 
 103. SAM: It's more than admirable, Senator. The motor in the Army's drone exists only because she invented the rotor inside it. If you're asking whether America can rely on her, America already does, every single day.
-    샘: 훌륭한 것 이상입니다, 의원님. 육군 드론에 들어간 모터는 그녀가 그 안의 로터를 발명했기 때문에 존재합니다. 미국이 그녀에게 의존해도 되느냐고 물으신다면, 미국은 이미 의존하고 있습니다, 매일매일요.
+    샘: 훌륭한 것 이상입니다, 의원님. 육군 드론에 들어간 모터는 그녀가 그 안의 로터를 발명했기 때문에 존재합니다. 미국이 그녀에게 의존해도 되느냐고 물으신다면, 미국은 이미 의존하고 있습니다, 매일같이요.
 
 104. KAYLA: Oh my God, look at the press table, where they're all typing at once.
     케일라: 세상에, 기자석 좀 봐요, 다들 한꺼번에 타이핑하고 있어요.
 
-105. SAM: And Senator, one more thing, if I can. The judge in our case wrote that the claims made about Dr. Liu were "unsupported," and that word is in the public record, while some of the people who made those claims are in this room.
+105. SAM: And Senator, one more thing, if I can. The judge in our case wrote that the claims made about Dr. Liu were "unsupported." That word is in the public record, and some of the people who made those claims are in this room.
     샘: 그리고 의원님, 괜찮으시다면 하나만 더요. 저희 사건 판사는 리우 박사에 대해 제기된 주장들이 "근거 없다"고 썼고, 그 단어는 공개 기록에 있습니다. 그 주장을 했던 사람 중 일부가 이 방에 있고요.
 
 106. STROUD: Madam Chair, that's out of line.
@@ -351,7 +351,7 @@
 112. SAM: I put my paper down, and Ben's going to kill me.
     샘: 원고를 내려놨죠. 벤이 날 죽이려 들 거예요.
 
-113. BEN: I'm not going to kill you. Every word was true, you didn't mention the case except a public footnote, and you didn't name anybody. I've never been so annoyed by a perfect answer.
+113. BEN: I'm not going to kill you. Every word was true, you didn't mention the case except for a public footnote, and you didn't name anybody. I've never been so annoyed by a perfect answer.
     벤: 안 죽여. 한 마디도 빠짐없이 사실이었고, 공개된 각주 말고는 사건 얘기를 안 했고, 아무 이름도 안 댔으니까. 완벽한 답변 때문에 이렇게 짜증 난 건 처음이야.
 
 114. KAYLA: "The gentleman yields back." Do you know what that means? In plain English, he's done talking, and he gave up the rest of his time. He had thirty seconds left, and he used them to welcome Wen.
@@ -403,7 +403,7 @@
     크랜들: 당연히 그렇겠네요, 카드 보내겠습니다.
 
 130. CHAIR: The subcommittee will come back to order, and we'll continue with our other witnesses.
-    위원장: 소위원회를 속개하겠습니다, 나머지 증인들과 계속하겠습니다.
+    위원장: 소위원회를 속개하겠습니다. 나머지 증인 질의를 계속하겠습니다.
 
 131. KAYLA: The second hour is the professor and the battery guy, and nobody's going to remember it. You can relax.
     케일라: 두 번째 시간은 교수랑 배터리 회사 사람인데 아무도 기억 못 할 거예요. 긴장 풀어도 돼요.
@@ -438,7 +438,7 @@
 141. SAM: You just did, didn't you?
     샘: 방금 했잖아요, 그렇죠?
 
-142. REPORTER: Mr. Kowalski, Channel Four here, is it true Calloway wants to settle?
+142. REPORTER: Mr. Kowalski, Channel Four here. Is it true Calloway wants to settle?
     기자: 코왈스키 씨, 채널 4입니다. 캘러웨이가 합의를 원한다는 게 사실입니까?
 
 143. BEN: No comment, and thank you. Walk, Sam, keep walking to the elevator.
@@ -451,7 +451,7 @@
     샘: 좋아요, 하세요.
 
 146. STROUD: That was a very good answer, and it cost my shareholders about two billion dollars this morning. I'm not saying that as a complaint, I'm saying it as a man who respects a good answer.
-    스트라우드: 아주 좋은 답변이었고, 오늘 아침 우리 주주들한테 20억 달러쯤 치르게 했죠. 불평이 아니라, 좋은 답변을 존중하는 사람으로서 하는 말입니다.
+    스트라우드: 아주 좋은 답변이었고, 오늘 아침 우리 주주들한테 20억 달러쯤 손해를 안겼죠. 불평이 아니라, 좋은 답변을 존중하는 사람으로서 하는 말입니다.
 
 147. SAM: I didn't say a word about you, Bradley.
     샘: 당신 얘기는 한마디도 안 했어요, 브래들리.

@@ -21,19 +21,19 @@
 002. GLORIA: The books, because coffee is for after the bad news.
     글로리아: 장부요. 커피는 나쁜 소식 듣고 나서 마시는 거예요.
 
-003. RUTH: Oh, I like you already, so sit. Mr. Kowalski, you can sit too, but this is a ladies' table this morning.
+003. RUTH: Oh, I like you already. Sit. Mr. Kowalski, you can sit too, but this is a ladies' table this morning.
     루스: 어머, 벌써 마음에 드네요. 앉으세요. 코왈스키 씨도 앉으셔도 되는데, 오늘 아침엔 여자들 식탁이에요.
 
 004. SAM: I'll sit quietly in the corner. I've been trained by experts.
     샘: 구석에 조용히 앉아 있을게요. 전문가들한테 훈련받았거든요.
 
-005. GLORIA: He's been trained for nine years and he still talks during my numbers, so okay, Ruth, walk me through it.
+005. GLORIA: He's been trained for nine years, and he still talks during my numbers. Okay, Ruth, walk me through it.
     글로리아: 9년째 훈련받았는데 아직도 내가 숫자 말할 때 끼어들어요. 자, 루스, 차근차근 보여 줘요.
 
 006. RUTH: We farm fourteen hundred acres. We own nine hundred and rent five hundred from a widow in Ames at two ninety an acre. Last year, that was seven twenty in beans and six eighty in corn.
     루스: 1,400에이커예요. 900은 우리 땅이고 500은 에임스 사는 과부한테 에이커당 290달러에 빌려요. 작년엔 콩 720, 옥수수 680이었고요.
 
-007. GLORIA: And the yields, how did the crop actually do?
+007. GLORIA: And the yields? How did the crop actually do?
     글로리아: 수확량은요? 작물이 실제로 어떻게 나왔어요?
 
 008. RUTH: It did well, and that's the cruel part. We got fifty-five bushels of beans an acre and two hundred of corn. The weather was kind to us, but the market wasn't.
@@ -72,7 +72,7 @@
 019. SAM: You can't break even at nine eighty.
     샘: 9달러 80센트로는 본전도 못 찾네요.
 
-020. RUTH: Nobody can break even at nine eighty in Iowa, Mr. Kowalski, except maybe in Brazil, where the land is cheap.
+020. RUTH: Nobody in Iowa can break even at nine eighty, Mr. Kowalski. Maybe in Brazil, where the land is cheap.
     루스: 아이오와에서 9달러 80센트로 본전 찾는 사람은 없어요, 코왈스키 씨. 땅값 싼 브라질이라면 몰라도.
 
 021. GLORIA: Okay, now show me the loan, the real page.
@@ -81,7 +81,7 @@
 022. RUTH: This is the page with the operating loan, six hundred and forty thousand dollars at seven point four percent.
     루스: 이 페이지예요. 운영자금 대출, 64만 달러에 7.4퍼센트.
 
-023. SAM: An operating loan, so is that like our line of credit?
+023. SAM: An operating loan? Is that like our line of credit?
     샘: 운영자금 대출이면 우리 신용한도 같은 거예요?
 
 024. GLORIA: Close. In plain English, every spring a farmer borrows money to plant, for seed, fertilizer, and diesel. In the fall, he sells the crop and pays it back. If the crop pays, everybody's happy.
@@ -93,7 +93,7 @@
 026. GLORIA: Then you roll it over. Whatever you couldn't pay this fall becomes part of next spring's loan, and then the next. Farm debt doesn't explode. It grows quietly, like mold.
     글로리아: 그럼 넘기는 거지. 이번 가을에 못 갚은 게 내년 봄 대출에 붙고, 그다음 해에도 붙어. 농가 부채는 폭발하지 않아. 곰팡이처럼 조용히 자라.
 
-027. RUTH: You've done this before, I can tell by how you read a page.
+027. RUTH: You've done this before. I can tell by the way you read a page.
     루스: 이 일 해 보셨네요. 페이지 읽는 거 보면 알아요.
 
 028. GLORIA: I spent twenty-five years at a bank in Cincinnati, with some farm loans down in Brown County. I said no to a lot of good people, and I always wondered what their kitchens looked like.
@@ -105,8 +105,8 @@
 030. GLORIA: How much did you roll over last fall?
     글로리아: 작년 가을에 얼마나 넘겼어요?
 
-031. RUTH: Two hundred and ten thousand, which is the first time since nineteen eighty-five.
-    루스: 21만 달러요. 1985년 이후 처음이에요.
+031. RUTH: Two hundred and ten thousand. That's the first time we've rolled anything over since nineteen eighty-five.
+    루스: 21만 달러요. 빚을 넘긴 건 1985년 이후 처음이에요.
 
 032. SAM: Nineteen eighty-five was the farm crisis.
     샘: 1985년이면 농가 위기 때네요.
@@ -138,7 +138,7 @@
 041. RUTH: Some say it's not enough. Some say farmers shouldn't take it at all, that it's a bailout. My neighbor Gene says take it and stop complaining. Everybody at church has an opinion.
     루스: 부족하다는 사람도 있고, 아예 받지 말아야 한다는 사람도 있어요. 구제금융이라고요. 이웃 진은 받고 불평 그만하래요. 교회 사람들은 다 의견이 있어요.
 
-042. SAM: What's yours, Ruth? You haven't said yet what you think.
+042. SAM: What's yours, Ruth? You haven't said what you think yet.
     샘: 루스 생각은요? 아직 말씀 안 하셨잖아요.
 
 043. RUTH: Mine? I'd rather sell my beans than get a check. A check is a bandage, and a market is a cure.
@@ -174,7 +174,7 @@
 053. DALE: A grain elevator buys grain from farmers, dries it, stores it, and sells it on to the big buyers by train, barge, or export. This one belongs to the co-op, and Lyle runs it.
     데일: 곡물 엘리베이터는 농부한테서 곡물을 사서 말리고 저장했다가 기차, 바지선, 수출로 큰 구매자들한테 되팔아요. 이건 협동조합 거고, 라일이 운영하죠.
 
-054. LYLE: Dale. And you must be the Ohio people. Come in, it's warm in the office, and watch the ice.
+054. LYLE: Dale. And you must be the Ohio people. Come on into the office, where it's warm, and watch the ice.
     라일: 데일. 그리고 오하이오 분들이시군요. 따뜻한 사무실로 들어오세요. 얼음 조심하시고요.
 
 055. SAM: I'm Sam Kowalski, and this is Gloria Banks, our CFO.
@@ -201,7 +201,7 @@
 062. LYLE: October was the worst. The bins were full, the ground piles were full, and the export buyers just weren't calling. I had farmers lined up on the road, and I had to tell some of them to go home.
     라일: 10월이 최악이었어요. 저장통도 꽉 차고 야적장도 꽉 찼는데 수출 구매자들이 아예 전화를 안 했어요. 도로에 농부들이 줄 서 있는데, 몇 분한텐 그냥 집에 가시라고 해야 했죠.
 
-063. GLORIA: And now, is anybody calling you this winter?
+063. GLORIA: And now? Is anybody calling you this winter?
     글로리아: 지금은요? 이번 겨울엔 누가 전화해요?
 
 064. LYLE: After the meeting in Korea at the end of October, China said it would buy again. They have bought some, mostly through the big export companies on the coast. It's better, but it's not normal.
@@ -225,7 +225,7 @@
 070. SAM: And they still drink coffee together in this office?
     샘: 그래도 이 사무실에서 같이 커피 마셔요?
 
-071. LYLE: Every morning at six, that's the rule, so you can fight about Washington, but you can't fight about whose turn it is to make coffee.
+071. LYLE: Every morning at six, that's the rule. You can fight about Washington, but you can't fight about whose turn it is to make coffee.
     라일: 매일 아침 여섯 시, 그게 규칙이에요. 워싱턴 얘기로는 싸워도 되는데, 누가 커피 끓일 차례인지로는 싸우면 안 돼요.
 
 072. SAM: We have the same rule. We argue about torque, not about who you voted for.
@@ -304,9 +304,9 @@
     재닌: 루스, 데일, 초대해 줘서 고마워요. 루스가 말한 오하이오 분들이시군요. 손님들 앞에서 솔직하게 말해도 괜찮을까요?
 
 097. RUTH: Please do. Gloria is a banker too, or at least she was.
-    루스: 그래 줘요. 글로리아도 은행원이에요. 였죠.
+    루스: 그래 줘요. 글로리아도 은행원이에요. 아니, 은행원이었죠.
 
-098. JANINE: Then she knows what I'm about to say, so Dale, the board approved your operating loan for this year at six hundred and ninety thousand.
+098. JANINE: Then she knows what I'm about to say. Dale, the board approved your operating loan for this year at six hundred and ninety thousand.
     재닌: 그럼 제가 무슨 말을 할지 아시겠네요. 데일, 이사회가 올해 운영자금 대출 69만 달러를 승인했어요.
 
 099. DALE: Good, then we're done here.
@@ -366,11 +366,11 @@
 117. GLORIA: But condition three is a plan, not a sale, right? The bank wants a plan to pay down the carryover. Selling the land is one plan, but it's not the only plan.
     글로리아: 근데 세 번째 조건은 매각이 아니라 계획이죠? 은행은 넘어온 빚을 줄일 계획을 원하는 거고, 땅을 파는 건 그중 하나일 뿐이에요.
 
-118. JANINE: That's correct, so if they show me another way to cut costs or raise cash by the fall, the board will listen.
+118. JANINE: That's correct. If you can show me another way to cut costs or raise cash by the fall, the board will listen.
     재닌: 맞아요. 가을까지 비용을 줄이거나 현금을 마련할 다른 방법을 보여 주면 이사회도 들을 거예요.
 
-119. RUTH: What other way, when we've cut everything and don't even eat out?
-    루스: 다른 방법이 뭐가 있어요? 다 줄여서 외식도 안 하는데.
+119. RUTH: What other way? We've already cut everything, and we don't even eat out anymore.
+    루스: 다른 방법이 뭐가 있어요? 벌써 다 줄여서 외식도 안 하는데.
 
 120. GLORIA: Ruth, how much did you spend on repairs last year, counting parts, dealer visits, travel, and down time?
     글로리아: 루스, 작년에 부품, 딜러 출장비, 이동, 가동 중단까지 수리비로 얼마 썼어요?
@@ -393,10 +393,10 @@
 126. SAM: Dale, Ruth said I'd find you out here.
     샘: 데일, 루스가 여기 계실 거라고 하더라고요.
 
-127. DALE: There are six bins with twenty-five thousand bushels of beans in there, and hear that? The fan on number four is grinding.
+127. DALE: That's six bins with twenty-five thousand bushels of beans in them. Hear that? The fan on number four is grinding.
     데일: 저장통 여섯 개에 콩이 2만 5천 부셸 들었어요. 들려요? 4번 팬이 갈리는 소리를 내요.
 
-128. SAM: I hear it, and the bearing's going.
+128. SAM: I hear it. That bearing's on its way out.
     샘: 들려요. 베어링이 나가고 있네요.
 
 129. DALE: I'm sorry about the kitchen. Ruth was right, and I did exactly what she said I'd do.
@@ -405,7 +405,7 @@
 130. SAM: You don't have to apologize. My wife does the same thing. She knows what I'll do before I do it.
     샘: 사과 안 하셔도 돼요. 제 아내도 똑같아요. 제가 뭘 할지 저보다 먼저 알아요.
 
-131. DALE: I've farmed this ground for forty-eight years, and so did my father and his father. We grow enough food to feed maybe five thousand people a year. You know what I'm thinking right now?
+131. DALE: I've farmed this ground for forty-eight years, and my father and his father farmed it before me. We grow enough food to feed maybe five thousand people a year. You know what I'm thinking right now?
     데일: 48년 동안 이 땅을 일궜어요. 아버지도, 할아버지도 그랬고. 우리가 1년에 기르는 걸로 한 오천 명은 먹일 거예요. 지금 내가 무슨 생각 하는지 알아요?
 
 132. SAM: Tell me.
@@ -423,8 +423,8 @@
 136. SAM: No, it's a foreign-owned glass factory now, and some of the guys work there.
     샘: 아니요. 지금은 외국계 유리 공장인데, 옛날 사람 몇이 거기서 일해요.
 
-137. DALE: That's what scares me. It's not a bad year, because I've had bad years. What scares me is that this land becomes somebody else's glass factory.
-    데일: 그게 무서운 거예요. 힘든 해는 겪어 봤으니 그게 아니라, 이 땅이 누군가의 유리 공장이 되는 게 무서운 거예요.
+137. DALE: That's what scares me. It's not a bad year that scares me, because I've had bad years. It's this land becoming somebody else's glass factory.
+    데일: 그게 무서운 거예요. 힘든 해는 겪어 봤으니 그게 무서운 게 아니라, 이 땅이 누군가의 유리 공장이 되는 게 무서운 거예요.
 
 138. SAM: Dale, I can't promise you soybean prices. I can't promise you the north eighty.
     샘: 데일, 대두 값은 약속 못 해요. 북쪽 80에이커도 약속 못 하고요.
@@ -445,15 +445,15 @@
     샘: 주디요? 우리 관세사가 밤 여덟 시에요?
 
 144. GLORIA: Judy, you're on speaker, and I'm in a truck in Iowa next to a soybean bin. Go ahead.
-    글로리아: 주디, 스피커예요. 나 아이오와에서 대두 저장통 옆 트럭 안에 있어. 말해.
+    글로리아: 주디, 스피커야. 나 지금 아이오와에서 대두 저장통 옆 트럭 안에 있어. 말해.
 
 145. JUDY: Gloria, quick heads-up. The Supreme Court could rule on the emergency tariffs any day now, maybe this Friday. I want your import records ready, every entry since last February.
     주디: 글로리아, 미리 알려 줄게요. 대법원이 비상 관세 판결을 언제든, 어쩌면 이번 금요일에 낼 수 있어요. 작년 2월 이후 통관 건마다 수입 기록 전부 준비해 둬요.
 
-146. GLORIA: Why, and what does it matter to us?
+146. GLORIA: Why? What does that have to do with us?
     글로리아: 왜? 그게 우리랑 무슨 상관인데?
 
-147. JUDY: If the Court says those tariffs were illegal, some importers think they'll get their money back, and I'm not promising anything, I'm just saying be ready.
+147. JUDY: If the Court says those tariffs were illegal, some importers think they'll get their money back. I'm not promising anything, I'm just saying be ready.
     주디: 법원이 그 관세가 불법이었다고 하면 돈을 돌려받을 거라고 보는 수입업자들도 있어요. 약속하는 건 아니고, 준비하라는 거예요.
 
 148. GLORIA: Judy, honey, in twenty-five years I've never seen Washington give money back.

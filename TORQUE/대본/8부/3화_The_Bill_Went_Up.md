@@ -36,8 +36,8 @@
 007. TYLER: Mine says "regional capacity costs" at the bottom, so I googled it at two a.m. and understood maybe half.
     타일러: 제 고지서 맨 밑엔 '지역 용량 비용'이라고 써 있어서 새벽 두 시에 검색해 봤는데, 반쯤 이해했어요.
 
-008. GLORIA: Then let me do the other half for you, baby, and do you want it in plain English?
-    글로리아: 그럼 나머지 반은 내가 해 줄게, 얘. 쉬운 말로 해 줘?
+008. GLORIA: Then let me explain the other half for you, baby. Do you want it in plain English?
+    글로리아: 그럼 나머지 반은 내가 설명해 줄게, 얘. 쉬운 말로 해 줘?
 
 009. TYLER: Always.
     타일러: 언제나요.
@@ -51,8 +51,8 @@
 012. DARNELL: So we're paying for the data centers to be ready.
     대넬: 그러니까 우리가 데이터센터를 위한 대기 비용을 내고 있다는 거네요.
 
-013. GLORIA: Some of it, and how much is the fight. The utility says one number and the consumer groups say another, because everybody has a chart.
-    글로리아: 일부는. 얼마나냐가 싸움이지. 전력회사는 이 숫자를 말하고 소비자 단체는 저 숫자를 말해. 다들 그래프가 있거든.
+013. GLORIA: Some of it, and how much is what everybody's fighting about. The utility says one number and the consumer groups say another, because everybody has a chart.
+    글로리아: 일부는. 얼마나냐를 두고 다들 싸우는 거지. 전력회사는 이 숫자를 말하고 소비자 단체는 저 숫자를 말해. 다들 그래프가 있거든.
 
 014. PATTY: Then I'll say it out loud. We're selling motors to a data center right now.
     패티: 그럼 내가 대놓고 말할게. 우리 지금 데이터센터에 모터 팔고 있잖아.
@@ -87,7 +87,7 @@
 024. PATTY: I'm not mad at you, Sam, I'm mad at the envelope.
     패티: 너한테 화난 거 아니야, 샘. 그 봉투한테 화난 거지.
 
-025. WEN: Here's one fact, which is that our Helix motors make them use less power, not more.
+025. WEN: Here's one fact: our Helix motors make them use less power, not more.
     웬: 사실 하나 말씀드리면, 우리 헬릭스 모터는 전기를 더 쓰게 하는 게 아니라 덜 쓰게 해요.
 
 026. TYLER: But Raj wants the saved power for more servers, Doc, so it never comes back to us.
@@ -124,7 +124,7 @@
     샘: 고지서 가져와요, 패티. 좋아요, 가기 전에. 오늘 뭐 돌리지?
 
 037. EARL: Haverford's six hundred, Atlas seat motors are nine hundred, and Tony's blower motors are two hundred. And the first ten Helix pumps go on Betsy this afternoon with Wen's new seals.
-    얼: 헤이버포드 육백, 아틀라스 시트 모터 구백, 토니네 송풍기 모터 이백. 그리고 첫 헬릭스 펌프 열 대가 오늘 오후에 웬의 새 실링 달고 베치에 올라가.
+    얼: 해버퍼드 육백, 아틀라스 시트 모터 구백, 토니네 송풍기 모터 이백. 그리고 첫 헬릭스 펌프 열 대가 오늘 오후에 웬의 새 실링 달고 베치에 올라가.
 
 038. WEN: They get seven days of hot chemical water, so if they leak, we'll know by Friday.
     웬: 7일 동안 뜨거운 약품 물을 돌릴 거라서, 새면 금요일까지 알 거예요.
@@ -144,8 +144,8 @@
 043. SAM: That's because everybody got the same envelope.
     샘: 다들 같은 봉투를 받았으니까요.
 
-044. HEARING OFFICER: Before public comments, the company has asked for five minutes to explain the application, so, Mr. Keller.
-    진행관: 공개 발언에 앞서 회사 측이 신청 내용을 설명하는 데 5분을 요청했습니다. 켈러 씨.
+044. HEARING OFFICER: Before public comments, the company has asked for five minutes to explain the application. Mr. Keller, go ahead.
+    진행관: 공개 발언에 앞서 회사 측이 신청 내용을 설명하는 데 5분을 요청했습니다. 켈러 씨, 말씀하시죠.
 
 045. KELLER: Thank you. I'm Brian Keller from external affairs, and I know many of you are frustrated.
     켈러: 감사합니다. 대외협력 담당 브라이언 켈러입니다. 많은 분들이 답답해하신다는 거 압니다.
@@ -270,7 +270,7 @@
 085. SAM: That's almost exactly what he said to me.
     샘: 그 사람이 저한테 한 말이랑 거의 똑같네요.
 
-086. KELLER: Then we agree on something. Here's my card, because we pay for efficiency, and not just for businesses.
+086. KELLER: Then we agree on something. Here's my card. We pay for efficiency upgrades, and not just for businesses.
     켈러: 그럼 하나는 의견이 같네요. 제 명함입니다. 저희는 효율 개선에 돈을 대요. 기업만 하는 게 아니고요.
 
 087. SAM: You mean you pay for homes, too?
@@ -285,7 +285,7 @@
 090. KELLER: That's the utility business. The break's over, so good luck in there. Some of these folks know who you are.
     켈러: 그게 전력 사업이에요. 쉬는 시간 끝났네요, 행운을 빌어요. 여기 몇 분은 선생님이 누군지 알거든요.
 
-091. ODESSA: You're the motor man, Kowalski, who was on Channel 7 with your daddy, the one with the union pin.
+091. ODESSA: You're Kowalski, the motor man. You were on Channel 7 with your daddy, the one with the union pin.
     오데사: 모터 하는 양반 코왈스키죠. 채널 7에 노조 배지 단 아버님이랑 같이 나왔잖아요.
 
 092. SAM: That's my dad, Stan. Mrs. Grant, your speech was the best thing I've heard all year.
@@ -435,8 +435,8 @@
 140. GLORIA: A little, but it makes people trust you while you sell to giants.
     글로리아: 조금. 근데 거인한테 팔면서도 사람들이 널 믿게 만들어 주지.
 
-141. SAM: Then let's, hold on, it's Raj, calling at ten at night.
-    샘: 그럼 하자고, 잠깐만요, 라지예요. 밤 열 시에 전화했네.
+141. SAM: Then let's do it. Hold on, it's Raj, calling at ten at night.
+    샘: 그럼 하죠. 잠깐만요, 라지예요. 밤 열 시에 전화했네.
 
 142. RAJ: Sam, I have a quick question. Tonight's news has you standing next to a woman holding her bill.
     라지: 샘, 짧게 물을게요. 오늘 밤 뉴스에 고지서 든 여자 옆에 선 당신이 나오네요.
@@ -450,7 +450,7 @@
 145. SAM: Raj, I was there to listen, because my people's bills went up, and so did mine.
     샘: 라지, 들으러 간 거예요. 우리 직원들 요금이 올랐고, 제 것도 올랐거든요.
 
-146. RAJ: Mine too, believe it or not, since I live in Ohio. But my board doesn't care about my bill, they care about headlines, and one more photo like that, someone will ask me why I'm buying from a vendor who protests our industry.
+146. RAJ: Mine too, believe it or not, since I live in Ohio. But my board doesn't care about my bill, they care about headlines. One more photo like that, and someone will ask me why I'm buying from a vendor who protests our industry.
     라지: 믿기 어렵겠지만 저도 오하이오 사니까 제 것도 올랐어요. 근데 우리 이사회는 제 요금이 아니라 헤드라인에 관심 있어요. 그런 사진 한 장 더 나오면 왜 우리 업계에 반대하는 업체한테 사냐고 누가 물을 거예요.
 
 147. SAM: I wasn't protesting. And Raj, I'm not going to stop listening to my neighbors just because I sell you pumps.

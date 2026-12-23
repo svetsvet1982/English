@@ -61,7 +61,7 @@
     웬: 형광펜 두 개 가져왔어요. 초록색은 제가 동의 안 하는 부분용이에요.
 
 016. OSCAR: You made it! You must be Sam Kowalski. I'm Oscar Vance, so come in, come in, but watch the floor drain. It's from 1894, like everything else in here except the robots.
-    오스카: 오셨네요! 샘 코왈스키 맞으시죠, 저는 오스카 밴스예요. 들어오세요, 들어오세요. 근데 바닥 배수구 조심하세요, 여기 로봇 빼고 다 그렇듯이 1894년 거거든요.
+    오스카: 오셨네요! 샘 코왈스키 맞으시죠, 저는 오스카 밴스예요. 들어오세요, 들어오세요. 근데 바닥 배수구 조심하세요. 로봇 빼고 여기 있는 건 다 1894년 거거든요.
 
 017. SAM: Nice to meet you, Oscar. This is Dr. Wen Liu, our CTO, and this is Tyler Novak, who runs business development.
     샘: 반가워요, 오스카. 이쪽은 우리 CTO 웬 리우 박사, 그리고 이쪽은 사업개발 맡고 있는 타일러 노박.
@@ -85,7 +85,7 @@
     타일러: 우와, 걸어요, 대표님, 진짜 걸어 다녀요!
 
 024. SAM: It walks like my dad after a double shift.
-    샘: 우리 아버지 2교대 끝나고 걷는 것처럼 걷네.
+    샘: 우리 아버지 두 탕 연속 뛰고 나서 걷는 것처럼 걷네.
 
 025. OSCAR: That's the nicest thing anyone's said about his gait. Gus is five foot nine and about a hundred and fifty pounds, and he has forty joints with a motor in every one.
     오스카: 거스 걸음걸이에 대해 들은 말 중에 제일 친절한 말이네요. 거스는 키 5피트 9인치에 몸무게 약 150파운드고, 관절 마흔 개마다 모터가 하나씩 있어요.
@@ -94,7 +94,7 @@
     타일러: 바보 같은 질문 하나 해도 돼요? 왜 하필 이름이 거스예요?
 
 027. OSCAR: He's named after my grandfather, Augustin Vance, who did thirty-two years at the Homestead steel works right down the river until they closed it in 1986. He used to say his hands built half of this city.
-    오스카: 우리 할아버지 이름을 땄어요, 오거스틴 밴스요. 강 바로 아래 홈스테드 제철소에서 32년 일하셨는데 1986년에 문을 닫았죠. 할아버지는 자기 손이 이 도시 절반을 지었다고 하셨어요.
+    오스카: 우리 할아버지 이름을 땄어요, 오거스틴 밴스요. 강 따라 조금만 내려가면 있는 홈스테드 제철소에서 32년 일하셨는데, 1986년에 거기가 문을 닫았죠. 할아버지는 자기 손이 이 도시 절반을 지었다고 하셨어요.
 
 028. SAM: Thirty-two years, huh? My father did thirty-two years at GM Moraine, and they closed it in 2008.
     샘: 32년이라. 우리 아버지도 GM 모레인에서 32년 일하셨는데, 2008년에 문 닫았어요.
@@ -121,19 +121,19 @@
     타일러: 그리고 이제 주저앉았어요.
 
 036. OSCAR: He sat down, okay, and that's fine. It's a safe fall. He's designed to sit when he's confused, which is better than falling forward onto a person.
-    오스카: 주저앉았네요. 좋아요, 괜찮아요, 안전한 넘어짐이거든요. 헷갈리면 앉도록 설계돼 있는데, 사람 쪽으로 앞으로 넘어지는 것보단 낫죠.
+    오스카: 주저앉았네요. 좋아요, 괜찮아요, 안전하게 넘어진 거니까요. 헷갈리면 앉도록 설계돼 있는데, 사람 쪽으로 고꾸라지는 것보단 낫죠.
 
 037. SAM: My dad does that too, he sits down when he's confused.
     샘: 우리 아버지도 그래요, 헷갈리면 앉으세요.
 
 038. OSCAR: Your dad sounds like good engineering. Ingrid, he sat down again, and it's the left knee!
-    오스카: 아버님은 좋은 설계 같네요. 잉그리드, 또 앉았어, 왼쪽 무릎이야!
+    오스카: 아버님 설계가 아주 잘됐나 보네요. 잉그리드, 또 앉았어, 왼쪽 무릎이야!
 
 039. INGRID: I saw it, sixty-eight degrees at the knee, same as Friday, and I told you not to do the box in front of guests.
     잉그리드: 봤어요, 무릎이 68도, 금요일이랑 똑같아요. 손님들 앞에서 상자 하지 말라고 했잖아요.
 
 040. OSCAR: This is Ingrid Sorensen, head of controls. She tells me not to do things, and then I do them, and then she's right, which is a good system.
-    오스카: 이쪽은 잉그리드 소렌슨, 제어 총괄이에요. 저한테 뭘 하지 말라고 하고, 저는 하고, 그러면 잉그리드가 맞는데, 그게 좋은 시스템이죠.
+    오스카: 이쪽은 잉그리드 소렌슨, 제어 총괄이에요. 저한테 뭘 하지 말라고 하면 저는 하고, 그러면 결국 잉그리드 말이 맞아요. 꽤 괜찮은 시스템이죠.
 
 041. OSCAR: Okay, coffee first, then the real conversation upstairs. The stairs are also from 1894, so hold the rail.
     오스카: 좋아요, 커피 먼저 마시고 위층에서 진짜 얘기해요. 계단도 1894년 거니까 난간 잡으세요.
@@ -148,15 +148,15 @@
     타일러: 파란 상자 든 거스 같은 거 말이죠.
 
 045. OSCAR: Like Gus with the blue box, on a good day. The short version is that every one of those forty joints needs an actuator, and almost every good actuator in the world has a magnet from China in it.
-    오스카: 컨디션 좋은 날의 파란 상자 든 거스처럼요. 짧은 버전은, 그 관절 마흔 개 하나하나에 액추에이터가 필요한데, 세상에서 쓸 만한 액추에이터는 거의 전부 중국 자석이 들어 있다는 거예요.
+    오스카: 네, 파란 상자 든 거스처럼요. 컨디션 좋은 날 얘기지만요. 짧은 버전은, 그 관절 마흔 개 하나하나에 액추에이터가 필요한데, 세상에서 쓸 만한 액추에이터에는 거의 다 중국산 자석이 들어 있다는 거예요.
 
-046. SAM: Hang on, let's make sure we all use the same words. Wen, what exactly is an actuator, in plain English?
-    샘: 잠깐요, 다들 같은 말을 쓰는지 확인하죠. 웬, 액추에이터가 정확히 뭐예요, 쉬운 말로?
+046. SAM: Hang on, let's make sure we're all using the same words. Wen, what exactly is an actuator, in plain English?
+    샘: 잠깐요, 용어부터 맞추고 가죠. 웬, 액추에이터가 정확히 뭐예요, 쉬운 말로?
 
 047. WEN: In plain English, it's a muscle. It's a motor, a small gearbox, a sensor that knows the angle, and a little computer, all in one package. You give it a command, and the joint moves.
     웬: 쉬운 말로 하면 근육이에요. 모터, 작은 기어박스, 각도를 아는 센서, 작은 컴퓨터가 한 덩어리로 들어 있어서, 명령을 주면 관절이 움직여요.
 
-048. OSCAR: Exactly, and Gus has forty muscles, with twelve in the legs, fourteen in the arms, three in the waist, three in the neck, and eight in the hands.
+048. OSCAR: Exactly, and Gus has forty muscles: twelve in the legs, fourteen in the arms, three in the waist, three in the neck, and eight in the hands.
     오스카: 정확해요. 그리고 거스는 근육이 마흔 개예요. 다리에 열둘, 팔에 열넷, 허리에 셋, 목에 셋, 손에 여덟이요.
 
 049. TYLER: Forty motors in one robot, Sam, that's more motors than a fully loaded Atlas Summit.
@@ -165,14 +165,14 @@
 050. SAM: Not quite. The Summit has forty-two, but those motors don't have to carry the car.
     샘: 그건 아니야, 서밋은 마흔둘이거든. 근데 그 모터들은 차를 들고 다닐 필요가 없잖아.
 
-051. OSCAR: Right now I buy my actuators from a supplier in Shenzhen, and they're good, really good. But last month they told me lead time is twenty-six weeks, and the price is going up forty percent.
-    오스카: 지금 액추에이터는 선전에 있는 공급사에서 사는데, 좋아요, 정말 좋아요. 근데 지난달에 납기가 26주고 가격이 40퍼센트 오른다고 하더라고요.
+051. OSCAR: Right now I buy my actuators from a supplier in Shenzhen, and they're good, really good. But last month they told me the lead time is now twenty-six weeks, and the price is going up forty percent.
+    오스카: 지금 액추에이터는 선전에 있는 공급사에서 사는데, 좋아요, 정말 좋아요. 근데 지난달에 납기가 이제 26주고 가격이 40퍼센트 오른다고 하더라고요.
 
 052. WEN: Let me guess, it's because of the export licenses on magnets.
     웬: 맞혀 볼게요, 자석 수출 허가 때문이군요.
 
-053. OSCAR: That's what they said, that every magnet shipment has needed paperwork from their government since April 2025. The pause last year changed some rules, but it didn't change that one.
-    오스카: 그렇게 말하더라고요. 2025년 4월부터 자석 선적마다 그쪽 정부 서류가 필요하대요. 작년 유예로 몇 가지 규칙은 바뀌었는데, 그건 안 바뀌었어요.
+053. OSCAR: That's what they said. Every magnet shipment has needed paperwork from their government since April 2025, and the pause last year changed some rules, but not that one.
+    오스카: 그렇게 말하더라고요. 2025년 4월부터 자석 선적마다 그쪽 정부 서류가 필요했는데, 작년 유예로 몇 가지 규칙은 바뀌었어도 그건 안 바뀌었대요.
 
 054. SAM: We know that rule very well, because it's the reason my company went from thirty-eight people to three hundred.
     샘: 그 규칙은 우리가 아주 잘 알아요. 우리 회사가 서른여덟 명에서 삼백 명이 된 이유거든요.
@@ -204,8 +204,8 @@
 063. SAM: So what's the problem, if a hundred and twenty is more than ninety?
     샘: 120이 90보다 많은데 그럼 뭐가 문제예요?
 
-064. INGRID: The problem is heat, because the peak only lasts a few seconds. If Gus squats ten times in a row, the magnets get hot and hot neodymium gets weaker, so the controller cuts the current to protect it, and he sits down.
-    잉그리드: 문제는 열이에요, 최대치는 몇 초밖에 안 가거든요. 거스가 열 번 연속으로 쪼그리면 자석이 뜨거워지고 뜨거운 네오디뮴은 약해져서, 제어기가 보호하려고 전류를 줄이고, 거스는 주저앉죠.
+064. INGRID: The problem is heat, because the peak only lasts a few seconds. If Gus squats ten times in a row, the magnets heat up, and hot neodymium gets weaker, so the controller cuts the current to protect it, and he sits down.
+    잉그리드: 문제는 열이에요, 최대치는 몇 초밖에 안 가거든요. 거스가 열 번 연속으로 쪼그리면 자석이 뜨거워지고 뜨거운 네오디뮴은 약해져요. 그러면 제어기가 보호하려고 전류를 줄이고, 거스는 주저앉죠.
 
 065. WEN: That's interesting. Do you know what ferrite does when it gets hot?
     웬: 흥미롭네요. 그럼 페라이트는 뜨거워지면 어떻게 되는지 아세요?
@@ -216,8 +216,8 @@
 067. WEN: It does a little, but it becomes harder to demagnetize, because ferrite hates the cold, not the heat. That's why a warehouse in July is a very comfortable place for a ferrite magnet.
     웬: 조금은요. 근데 감자(減磁)되기는 더 어려워져요, 페라이트는 더위가 아니라 추위를 싫어하거든요. 그래서 7월의 물류 창고는 페라이트 자석한테 아주 편한 곳이에요.
 
-068. OSCAR: Okay, but here's the thing everybody tells me, that ferrite is weak, like a third of the strength of neodymium. For a robot, that's the whole game. We talk about torque density all day.
-    오스카: 좋아요, 근데 다들 하는 말이 있어요. 페라이트는 약하다, 네오디뮴 힘의 3분의 1 정도라고요. 로봇한테는 그게 전부예요, 우린 토크 밀도를 따지거든요.
+068. OSCAR: Okay, but here's what everybody tells me: ferrite is weak, about a third of the strength of neodymium. For a robot, that's the whole game. We talk about torque density all day.
+    오스카: 좋아요, 근데 다들 하는 말이 있어요. 페라이트는 약하다, 네오디뮴 힘의 3분의 1 정도라고요. 로봇한테는 그게 전부예요. 우린 하루 종일 토크 밀도 얘기만 하거든요.
 
 069. TYLER: Torque density, okay. I'm the sales guy, so somebody help me out here.
     타일러: 토크 밀도라, 좋아요, 근데 저는 영업 담당이라서요, 누가 좀 도와주세요.
@@ -228,7 +228,7 @@
 071. SAM: So every gram you add to the knee, you pay for it twice, once in the knee and once in the hip.
     샘: 그러니까 무릎에 1그램 더할 때마다 두 번 값을 치르는 거네요. 무릎에서 한 번, 엉덩이에서 한 번.
 
-072. OSCAR: It's three times, actually. The battery's the third. That's why nobody uses ferrite in humanoids, since everybody says it's too heavy for the same torque.
+072. OSCAR: It's three times, actually. The battery's the third. That's why nobody uses ferrite in humanoids, because everybody says it's too heavy for the same torque.
     오스카: 사실 세 번이에요, 배터리가 세 번째거든요. 그래서 휴머노이드엔 아무도 페라이트를 안 써요, 같은 토크면 너무 무겁다고 다들 그러니까요.
 
 073. WEN: Everybody also said it was too weak for cars and for surgical robots. Sam, show him the number.
@@ -279,7 +279,7 @@
 088. SAM: Back-drivable, okay. Wen, give Tyler the plain English before he asks.
     샘: 백드라이브라, 좋아요, 웬, 타일러가 묻기 전에 쉬운 말로 해 줘요.
 
-089. WEN: If you can turn the joint by hand when the power is off, it's back-drivable, like a door. A bank vault door is not back-drivable, but Gus must be a kitchen door.
+089. WEN: If you can turn the joint by hand when the power is off, it's back-drivable, like a door. A bank vault door is not back-drivable, but Gus has to be a kitchen door.
     웬: 전원이 꺼졌을 때 손으로 관절을 돌릴 수 있으면 백드라이브가 되는 거예요, 문처럼요. 은행 금고 문은 백드라이브가 안 되지만, 거스는 부엌 문이어야 해요.
 
 090. TYLER: A kitchen door, got it. Copy that.
@@ -292,7 +292,7 @@
     오스카: 잠깐, 다시요, 모터가 드릴에도 들어간다는 거예요? 철물점에서 파는 드릴이요?
 
 093. TYLER: It's the Ironjaw FX20, on Hammerline endcaps in six stores now and forty soon, and I can get you a discount.
-    타일러: 아이언조 FX20이요. 지금 해머라인 엔드캡 매장 여섯 곳, 곧 마흔 곳에 깔리는데, 할인해 드릴 수 있어요.
+    타일러: 아이언조 FX20이요. 지금 해머라인 매장 여섯 곳 엔드캡 진열대에 깔려 있고 곧 마흔 곳으로 늘어나요. 할인해 드릴 수도 있어요.
 
 094. SAM: We're in drills, washing machines, car seats, tractors, data centers, drones, wheelchairs, and a surgical robot, because we go where the hard problem is. A robot knee is right up our alley.
     샘: 우린 드릴, 세탁기, 자동차 시트, 트랙터, 데이터센터, 드론, 휠체어, 수술 로봇에 들어가요, 어려운 문제가 있는 데로 가니까요. 로봇 무릎은 딱 우리 전문이에요.
@@ -306,11 +306,11 @@
 097. OSCAR: How much faster are we talking?
     오스카: 얼마나 빨리요?
 
-098. WEN: Why are you asking like that, unless you already have a date?
-    웬: 왜 그렇게 물으세요? 날짜가 있으시군요.
+098. WEN: You're asking like someone who already has a date.
+    웬: 벌써 날짜가 잡혀 있는 사람처럼 물으시네요.
 
 099. OSCAR: I have a date, next Monday, when Julian brings eleven investors to this building. If I can show them Gus squatting with an American knee, I raise my next round, and if I can't, I'm a guy with seven robots and a Chinese supply problem.
-    오스카: 날짜 있어요, 다음 주 월요일이요. 줄리언이 투자자 열한 명을 이 건물에 데려와요. 거스가 미국산 무릎으로 쪼그려 앉는 걸 보여 주면 다음 투자를 받고, 못 하면 저는 로봇 일곱 대랑 중국 공급 문제를 가진 남자일 뿐이에요.
+    오스카: 날짜 있어요, 다음 주 월요일이요. 줄리언이 투자자 열한 명을 이 건물에 데려와요. 거스가 미국산 무릎으로 쪼그려 앉는 걸 보여 주면 다음 투자 라운드를 따내고, 못 하면 저는 로봇 일곱 대랑 중국산 공급 문제만 가진 남자예요.
 
 100. SAM: One week, Oscar? That's crazy, and you know it.
     샘: 일주일이요, 오스카? 그건 미친 짓이에요, 본인도 알잖아요.
@@ -331,7 +331,7 @@
     샘: 웬, 데이턴에서부터 아무것도 안 먹었잖아요.
 
 106. WEN: I'm not hungry, Sam. I want to go and see the hips.
-    웬: 배 안 고파요, 대표님, 엉덩이 관절 보고 싶거든요.
+    웬: 배 안 고파요, 대표님. 엉덩이 관절 보러 가고 싶어요.
 
 107. TYLER: Sam, did you see the look on her face?
     타일러: 대표님, 박사님 얼굴 표정 보셨어요?
@@ -367,7 +367,7 @@
     오스카: 그리고 거스. 제가 이기는 유일한 방법은 거스의 손과 무릎이 그들 것보다 나은 거예요, 나머진 그들이 다 살 수 있으니까요. 손이 제일 어려운 부분이고, 손은 돈으로 못 사요.
 
 118. SAM: You know what my father would say to that? He'd say a man is only as good as his hands, and then he'd ask you if you've got a union.
-    샘: 우리 아버지라면 뭐라고 할지 알아요? 사람은 손만큼만 좋다고 하시고, 그다음엔 노조 있냐고 물어보실 거예요.
+    샘: 우리 아버지라면 뭐라고 하실지 알아요? 사람 값은 손에서 나온다고 하시고, 그다음엔 노조 있냐고 물어보실 거예요.
 
 119. OSCAR: Not yet, but ask me again next year.
     오스카: 아직 없어요, 내년에 다시 물어보세요.
@@ -420,14 +420,14 @@
 135. WEN: Okay what, exactly?
     웬: 뭐가 좋다는 거예요?
 
-136. SAM: Okay, two knees in one week, so Oscar, here's the deal. Wen builds you a proof of concept, two knee actuators for one robot for the demo, and that's it, with no promises after that until we see the data.
+136. SAM: Okay, two knees in one week. Oscar, here's the deal: Wen builds you a proof of concept, two knee actuators for one robot for the demo, and that's it. There are no promises after that until we see the data.
     샘: 좋아요, 일주일에 무릎 두 개. 오스카, 이렇게 하죠. 웬이 데모용으로 로봇 한 대에 들어갈 무릎 액추에이터 두 개를 개념 증명으로 만들어 줄 거예요. 그게 다고, 데이터 보기 전엔 그 뒤로 아무 약속도 없어요.
 
 137. OSCAR: Deal. So what do you need from us to get started?
     오스카: 좋아요. 그럼 시작하려면 저희한테 뭐가 필요해요?
 
 138. WEN: I need the mounting drawings tonight and the command protocol from your main controller. And I need Ingrid on the phone every night until Monday.
-    웬: 장착 도면은 오늘 밤에, 그리고 메인 제어기의 명령 프로토콜이 필요해요. 또 월요일까지 매일 밤 잉그리드랑 통화해야 해요.
+    웬: 오늘 밤까지 장착 도면이랑 메인 제어기 명령 프로토콜을 주세요. 그리고 월요일까지 매일 밤 잉그리드랑 통화해야 해요.
 
 139. INGRID: I'll bring coffee to the phone, then.
     잉그리드: 그럼 전화기 앞에 커피 준비할게요.

@@ -18,7 +18,7 @@
 001. GRAHAM: Mr. Kowalski, thank you for seeing us so quickly. I know you're a busy man. Everyone in America knows it, since six million people watched you say so to Congress.
     그레이엄: 코왈스키 씨, 이렇게 빨리 만나 주셔서 감사합니다. 바쁘신 분인 거 압니다. 의회에서 그렇게 말씀하시는 걸 6백만 명이 봤으니 미국 사람 모두가 알죠.
 
-002. SAM: It was four million, and I said I was busy building things. Please sit, and this is Gloria Banks, our CFO, and Dr. Wen Liu, our CTO, and you know Victoria.
+002. SAM: It was four million, and I said I was busy building things. Please sit. This is Gloria Banks, our CFO, and Dr. Wen Liu, our CTO, and you know Victoria.
     샘: 4백만이었고, 저는 뭘 짓느라 바쁘다고 했어요. 앉으세요. 이쪽은 우리 CFO 글로리아 뱅크스, 우리 CTO 웬 리우 박사. 빅토리아는 아시죠.
 
 003. GRAHAM: Victoria and I go back fifteen years. She beat me on a deal in Pittsburgh in 2014, and I've wanted to work with her ever since.
@@ -42,8 +42,8 @@
 009. GRAHAM: Ms. Banks, I've read that you count runway in weeks, and after this, you'll never count it again.
     그레이엄: 뱅크스 씨, 런웨이를 주 단위로 세신다는 기사 읽었습니다. 이 거래 후엔 다시는 셀 일이 없을 겁니다.
 
-010. GLORIA: I count in months now, Mr. Whitlock. Since August second, it's been thirty months.
-    글로리아: 이제 달 단위로 세요, 휘틀록 씨. 8월 2일부터요. 30개월.
+010. GLORIA: I count in months now, Mr. Whitlock. Since August second, the number's been thirty months.
+    글로리아: 이제 달 단위로 세요, 휘틀록 씨. 8월 2일부터 숫자는 30개월이에요.
 
 011. GRAHAM: Then you'll appreciate this even more. Let me walk you through the terms. On page one, Sam stays as CEO for at least three years, and your whole team stays.
     그레이엄: 그럼 이걸 더 좋아하시겠네요. 조건을 설명드리겠습니다. 1쪽에 따르면 샘은 최소 3년간 CEO로 남고, 팀 전체도 남습니다.
@@ -105,8 +105,8 @@
 030. GRAHAM: At today's rates, maybe thirty million a year. Your cash flow covers it; we checked.
     그레이엄: 지금 금리로 연 3천만 정도인데, 귀사 현금 흐름으로 감당됩니다. 확인했어요.
 
-031. GLORIA: My cash flow covers it in a good year, and I've had three years, and only one of them was good.
-    글로리아: 좋은 해엔 내 현금 흐름으로 감당되죠. 3년 해 봤는데, 그중 좋은 해는 한 번이었어요.
+031. GLORIA: My cash flow covers it in a good year. I've had three years here, and only one of them was good.
+    글로리아: 좋은 해엔 내 현금 흐름으로 감당되죠. 여기서 3년 해 봤는데, 그중 좋은 해는 한 번이었어요.
 
 032. VICTORIA: Graham, here's the question everybody in this room is too polite to ask. How long do you hold a company?
     빅토리아: 그레이엄, 이 방 사람들이 다 너무 예의 발라서 못 묻는 질문이 있어요. 회사를 얼마나 갖고 있어요?
@@ -132,8 +132,8 @@
 039. GRAHAM: Sleep on it. Take two weeks. But this number won't sit on the table forever, because markets change and magnets change. Today, you're the most valuable small company in Ohio. Today.
     그레이엄: 하룻밤 자면서 생각해 보세요. 2주 드리죠. 그런데 시장도 자석도 변하니까 이 숫자가 영원히 테이블 위에 있진 않을 겁니다. 오늘은 당신이 오하이오에서 가장 가치 있는 작은 회사입니다. 오늘은요.
 
-040. GLORIA: He said "today" twice. That's the oldest trick at the bank.
-    글로리아: "오늘"을 두 번 말했네. 그건 은행에서 제일 오래된 수법이야.
+040. GLORIA: He said "today" twice. That's the oldest trick in banking.
+    글로리아: "오늘"을 두 번 말했네. 그건 은행권에서 제일 오래된 수법이야.
 
 041. GLORIA: Nine o'clock. Close the door. I have three spreadsheets and one Diet Coke, and I'm going to need both.
     글로리아: 아홉 시야. 문 닫아. 스프레드시트 세 개랑 다이어트 콜라 하나 있는데, 둘 다 필요할 거야.
@@ -144,7 +144,7 @@
 043. GLORIA: I don't see six hundred million dollars after six either. Sit down. Sheet one is you.
     글로리아: 여섯 시 넘어서 6억 달러 보는 일도 없지. 앉아. 시트 1번은 너야.
 
-044. SAM: Do we have to start with me, or can't we start with the easy one?
+044. SAM: Do we have to start with me? Can't we start with an easy one?
     샘: 꼭 나부터 해야 돼요? 쉬운 것부터 하면 안 돼요?
 
 045. GLORIA: Yes, because if I start with Earl, I'll cry. You own about half of this company. Half of six hundred is three hundred million, and after federal and state taxes, that's about two hundred and thirty.
@@ -168,7 +168,7 @@
 051. GLORIA: Wen owns about a quarter, so about a hundred and fifteen after taxes. Julian has ten percent, which is sixty million. He's tripled his money since June, and his partners are probably dancing.
     글로리아: 웬이 대략 4분의 1이니까 세금 빼고 1억 1,500쯤. 줄리언은 10퍼센트라 6천만이야. 6월 이후로 돈을 세 배 불렸으니 그쪽 파트너들 지금 춤추고 있을걸.
 
-052. SAM: Thirty million to sixty million in three months is doubled, Gloria, not tripled.
+052. SAM: Going from thirty million to sixty million in three months is doubling it, Gloria, not tripling it.
     샘: 석 달 만에 3천만에서 6천만이면 세 배가 아니라 두 배잖아요, 글로리아.
 
 053. GLORIA: Doubled, fine. I said tripled because I was angry. Sheet three is the one I didn't want to print.
@@ -189,7 +189,7 @@
 058. SAM: So Earl gets three and a half million dollars.
     샘: 그러니까 얼이 350만 달러를 받는다고요.
 
-059. GLORIA: He could take Loretta to the Grand Canyon in a helicopter, and Patty gets about six hundred thousand, enough to pay off her house and her sister's medical bills, while Darnell could put both kids through college.
+059. GLORIA: He could take Loretta to the Grand Canyon in a helicopter. Patty gets about six hundred thousand, enough to pay off her house and her sister's medical bills, and Darnell could put both kids through college.
     글로리아: 로레타를 헬리콥터로 그랜드캐니언에 데려갈 수 있지. 패티는 60만쯤이라 자기 집 대출이랑 언니 병원비를 다 갚을 수 있고, 대넬은 애들 둘 대학을 다 보낼 수 있어.
 
 060. SAM: And what about you?
@@ -204,20 +204,20 @@
 063. GLORIA: Six million. I'm sixty-one years old, Sam, and I've worked since I was sixteen. My ex-husband took half of my first retirement account. This is the first time a number on my desk has my name on it.
     글로리아: 6백만. 나 예순한 살이야, 샘. 열여섯 살 때부터 일했는데, 전남편이 내 첫 퇴직 계좌 절반을 가져갔어. 내 책상 위 숫자에 내 이름이 붙은 건 이번이 처음이야.
 
-064. SAM: I didn't know that about your ex-husband, not once in nine years.
-    샘: 전남편 얘기는 몰랐어요. 9년 동안 한 번도요.
+064. SAM: In nine years, I never knew that about your ex-husband.
+    샘: 9년 동안 전남편 얘기는 전혀 몰랐어요.
 
 065. GLORIA: You never asked, baby. You were busy, and that's okay. I'm telling you so you know I'm not neutral. Nobody in this building is neutral about this number, not even me.
     글로리아: 넌 안 물어봤지, 얘. 바빴잖아. 괜찮아. 내가 중립이 아니라는 걸 알라고 말하는 거야. 이 건물에 이 숫자에 대해 중립인 사람은 없어. 나도 마찬가지고.
 
-066. SAM: What about the other five hundred and fifty people, the ones without options?
-    샘: 옵션 없는 나머지 오백오십 명은요?
+066. SAM: What about everybody else, the three hundred people without options?
+    샘: 옵션 없는 나머지 삼백 명은요?
 
 067. GLORIA: They get twenty-five hundred dollars after a year, if they're still employed. And here's sheet four, the one Graham didn't show us.
     글로리아: 1년 뒤에, 그때까지 고용돼 있으면 2,500달러. 그리고 이게 그레이엄이 안 보여 준 시트 4번이야.
 
-068. SAM: You made a sheet four, when Graham's people had three hundred pages?
-    샘: 그레이엄 쪽은 삼백 쪽짜리였는데 시트 4번까지 만들었어요?
+068. SAM: Graham's people gave us three hundred pages, and you still made a sheet four?
+    샘: 그레이엄 쪽은 삼백 쪽짜리를 줬는데 시트 4번까지 만들었어요?
 
 069. GLORIA: I always make a sheet four. Thirty million in interest every year, in a bad year like 2025, is the difference between keeping people and cutting them. Private equity doesn't fire people because it's mean. It fires people because the interest comes due.
     글로리아: 난 늘 시트 4번을 만들어. 매년 이자 3천만이면, 2025년 같은 나쁜 해엔 사람을 지키느냐 자르느냐의 차이야. 사모펀드는 못돼서 사람을 자르는 게 아니라, 이자 낼 날이 와서 자르는 거지.
@@ -232,7 +232,7 @@
     샘: 글로리아, 솔직하게, 내가 어떻게 해야 한다고 생각해요?
 
 073. GLORIA: I think you should sleep on it and ask Erin, and I think you should not tell Earl the number yet.
-    글로리아: 하룻밤 자 보고, 에린한테 물어보고, 얼한텐 아직 숫자 말하지 말라고 생각해.
+    글로리아: 하룻밤 자 보고 에린한테 물어봐. 그리고 얼한텐 아직 숫자 말하지 않는 게 좋겠어.
 
 074. SAM: Victoria said the same thing about Earl.
     샘: 빅토리아도 얼 얘기 똑같이 했어요.
@@ -294,7 +294,7 @@
 093. DONNA: Nobody recommends pie at six-thirty. That's why it's good. Cherry, since 1991.
     도나: 여섯 시 반에 파이 추천하는 사람은 없어. 그래서 맛있는 거지. 1991년부터 체리야.
 
-094. VICTORIA: Since 1991, then I trust it.
+094. VICTORIA: Since 1991? Then I trust it.
     빅토리아: 1991년부터라면 믿을게요.
 
 095. SAM: You told me not to take the meeting alone. Now I need you to tell me what you think, as an advisor. That's why I'm paying you.
@@ -309,7 +309,7 @@
 098. VICTORIA: Okay. Here's what I think. Take it. Or don't. But know why.
     빅토리아: 좋아요. 제 생각은 이래요. 받아요. 아니면 받지 마요. 그런데 이유는 알아요.
 
-099. SAM: That's it, that's the whole advice?
+099. SAM: That's it? That's all your advice?
     샘: 그게 다예요? 그게 조언 전부예요?
 
 100. VICTORIA: That's all of it. The rest is a story, if you want to hear it.
@@ -396,8 +396,8 @@
 127. STAN: You're not crazy, you're a Kowalski, and it looks the same from the outside.
     스탠: 넌 안 미쳤어. 코왈스키지. 밖에서 보면 똑같아 보일 뿐이야.
 
-128. SAM: Dad? What are you doing here at eleven o'clock, when you're not supposed to drive at night?
-    샘: 아버지? 밤 운전 하시면 안 되는데 열한 시에 여기서 뭐 하세요?
+128. SAM: Dad? What are you doing here at eleven o'clock? You're not supposed to drive at night.
+    샘: 아버지? 열한 시에 여기서 뭐 하세요? 밤 운전 하시면 안 되잖아요.
 
 129. STAN: Earl drove me, and he's out in the truck. He said you've been walking around the building for an hour like a man who lost his keys.
     스탠: 얼이 태워다 줬어. 트럭에 있다. 네가 열쇠 잃어버린 사람처럼 한 시간째 건물을 빙빙 돈다더라.
@@ -414,7 +414,7 @@
 133. STAN: Mm.
     스탠: 음.
 
-134. SAM: Earl would get three and a half million, Patty could pay off her house, and Gloria could retire, and in five years, they'd probably sell us to Calloway.
+134. SAM: Earl would get three and a half million, Patty could pay off her house, and Gloria could retire. And in five years, they'd probably sell us to Calloway.
     샘: 얼은 350만을 받고, 패티는 집 대출을 갚고, 글로리아는 은퇴할 수 있어요. 그리고 5년 뒤엔 아마 우리를 캘러웨이한테 팔겠죠.
 
 135. STAN: Mm-hm.
@@ -447,7 +447,7 @@
 144. SAM: That's all you're going to say, isn't it?
     샘: 하실 말씀 그게 다죠?
 
-145. STAN: In 1976, my father asked me why I wanted to work at GM, and I gave him a twenty-minute speech while he didn't say a word, and when I finished, I knew I'd been talking to myself.
+145. STAN: In 1976, my father asked me why I wanted to work at GM, and I gave him a twenty-minute speech. He didn't say a word, and when I finished, I knew I'd been talking to myself.
     스탠: 1976년에 우리 아버지가 왜 GM에서 일하고 싶냐고 물었는데, 내가 20분짜리 연설을 하는 동안 아버지는 한마디도 안 하셨어. 다 끝나고 나니까 내가 나한테 말하고 있었다는 걸 알았지.
 
 146. SAM: So you're not going to tell me what to do.

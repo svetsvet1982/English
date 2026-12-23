@@ -61,7 +61,7 @@
     샘: 케일라 상사는 이 모든 걸 어떻게 생각해요? 비공식적으로요.
 
 016. KAYLA: My boss thinks Ohio jobs are good and doesn't want to say more on the record. My advice is to listen, sign nothing, and promise nothing, and remember, in this town, timing is policy.
-    케일라: 의원님은 오하이오 일자리가 좋다는 것 말고는 공식적으로 더 말하고 싶지 않으세요. 제 조언은, 듣기만 하고 아무것도 서명하지 말고 약속하지 마세요. 그리고 기억해요. 이 동네에선 타이밍이 곧 정책이에요.
+    케일라: 의원님은 오하이오 일자리가 좋다는 것 말고는 공식적으로 더 말하고 싶지 않으세요. 제 조언은 이래요. 듣기만 하고, 아무것도 서명하지 말고, 아무것도 약속하지 마세요. 그리고 기억해요. 이 동네에선 타이밍이 곧 정책이에요.
 
 017. SAM: What does that mean here, for a motor company in Moraine?
     샘: 그게 여기선 무슨 뜻이에요? 모레인의 모터 회사한테요?
@@ -129,7 +129,7 @@
 038. SAM: What kind of list is that, and who else is on it?
     샘: 무슨 명단이죠? 또 누가 있어요?
 
-039. WYATT: It's a list of companies the country can't afford to lose, or to sell to the wrong buyer. Let me explain what my office does, and then I'll make you an offer.
+039. WYATT: It's a list of companies the country can't afford to lose, or to see sold to the wrong buyer. Let me explain what my office does, and then I'll make you an offer.
     와이엇: 나라가 잃어서는 안 되는, 혹은 엉뚱한 사람한테 팔려서는 안 되는 회사들 명단이죠. 저희 사무실이 하는 일을 설명드리고, 제안을 드릴게요.
 
 040. SAM: Go ahead, we're listening.
@@ -153,7 +153,7 @@
 046. GLORIA: You mean an equity stake.
     글로리아: 지분 투자 말씀이군.
 
-047. WYATT: An equity stake, yes, and you've seen the news, with the rare-earth miner in July, the steel company, the chipmaker in August, and this month a young magnet company. It's the same idea every time.
+047. WYATT: An equity stake, yes. You've seen the news: the rare-earth miner in July, the steel company, the chipmaker in August, and this month a young magnet company. It's the same idea every time.
     와이엇: 네, 지분 투자요. 뉴스 보셨죠. 7월 희토류 광산, 철강 회사, 8월 반도체 회사, 이번 달엔 신생 자석 회사까지요. 매번 같은 생각이에요.
 
 048. WEN: All of those companies use rare earths or make them. We're the company that doesn't need them.
@@ -187,7 +187,7 @@
     와이엇: 쉽게 말해 워런트는 표 같은 거예요. 오늘 고정한 가격으로 나중에 정부가 주식을 살 수 있는 표요. 페록스가 아주 가치 있어지면 납세자가 상승 이익을 나누고, 아니면 표는 휴지 조각이죠.
 
 058. GLORIA: So you only get paid if we win.
-    글로리아: 그러니까 우리가 이겨야만 돈을 버는 거네요.
+    글로리아: 그러니까 우리가 이겨야만 그쪽도 돈을 버는 거네.
 
 059. WYATT: Exactly, we're betting on you, and that's the friendly part.
     와이엇: 그렇죠. 저희가 귀사에 거는 거예요. 그게 친절한 부분이고요.
@@ -196,9 +196,9 @@
     샘: 그럼 두 번째는요? 불친절한 부분?
 
 061. WYATT: I wouldn't call it unfriendly. I'd call it protective. The second thing is a golden share.
-    와이엇: 안 친절하다고까진 안 하겠습니다. 보호라고 하죠. 두 번째는 황금주예요.
+    와이엇: 불친절하다고까진 안 하겠습니다. 보호라고 하죠. 두 번째는 황금주예요.
 
-062. TYLER: A golden share, huh, is it actually gold?
+062. TYLER: A golden share, huh? Is it actually gold?
     타일러: 황금주라, 진짜 금이에요?
 
 063. WYATT: Sadly, no. It's one share of stock with special powers that let the government say no to certain big decisions, like selling the company, moving the headquarters, or licensing your core technology overseas.
@@ -207,7 +207,7 @@
 064. SAM: So what you're saying is that the government gets a veto.
     샘: 그러니까 정부가 거부권을 갖는다는 거네요.
 
-065. WYATT: Only on a few things, not on your products, your prices, or who you hire. We don't want to run your company, Mr. Kowalski, we want to make sure nobody else runs it into the ground.
+065. WYATT: Only on a few things, not on your products, your prices, or who you hire. We don't want to run your company, Mr. Kowalski. We want to make sure nobody else runs it into the ground.
     와이엇: 몇 가지에만요. 제품, 가격, 채용엔 안 해요. 저희는 회사를 운영하고 싶은 게 아니에요, 코왈스키 씨. 다른 누가 회사를 망쳐 놓지 못하게 하려는 거죠.
 
 066. GLORIA: "Nobody else," you said, so who do you mean by that?
@@ -219,8 +219,8 @@
 068. SAM: How do you know those numbers, when we never made them public?
     샘: 그 숫자를 어떻게 알아요? 공개한 적 없는데.
 
-069. WYATT: Mr. Kowalski, people in Washington talk, and people in Charlotte talk even more. My point is that the next offer might be a hundred million, or a foreign buyer, and with a golden share, that door is locked.
-    와이엇: 코왈스키 씨, 워싱턴 사람들은 말이 많고 샬럿 사람들은 더 많아요. 요점은, 다음 제안은 1억일 수도 있고 외국 구매자일 수도 있다는 거죠. 황금주가 있으면 그 문은 잠겨요.
+069. WYATT: Mr. Kowalski, people in Washington talk, and people in Charlotte talk even more. My point is that the next offer might be a hundred million, or it might come from a foreign buyer, and with a golden share, that door is locked.
+    와이엇: 코왈스키 씨, 워싱턴 사람들은 말이 많고 샬럿 사람들은 더 많아요. 요점은, 다음 제안은 1억일 수도 있고 외국 구매자한테서 올 수도 있다는 거죠. 황금주가 있으면 그 문은 잠겨요.
 
 070. WEN: Locked by whom, and who holds the key?
     웬: 누가 잠그는데요? 열쇠는 누가 갖고요?
@@ -321,26 +321,26 @@
 102. SAM: That was ten seconds, Gloria.
     샘: 10초밖에 안 됐어요, 글로리아.
 
-103. GLORIA: I know, I couldn't help it. Sam, three percent for ten years, plus a grant we don't pay back, and I've been counting weeks for a year when a man just walked in and offered me years.
-    글로리아: 알아, 참을 수가 없었어. 샘, 10년에 3퍼센트, 거기에 안 갚아도 되는 보조금. 난 1년 내내 주 단위로 셌는데, 어떤 남자가 들어와서 몇 년을 주겠대.
+103. GLORIA: I know, I couldn't help it. Sam, three percent for ten years, plus a grant we don't pay back. I've been counting weeks for a year, and a man just walked in and offered me years.
+    글로리아: 알아, 참을 수가 없었어. 샘, 10년에 3퍼센트, 거기에 안 갚아도 되는 보조금. 난 1년 내내 주 단위로 셌는데, 어떤 남자가 걸어 들어와서 몇 년을 주겠대.
 
-104. TYLER: I'll say it, I think we should take it. A second line, a second plant, and Army production is the dream, and it's exactly what we talked about at Lou's.
+104. TYLER: I'll say it, I think we should take it. A second line, a second plant, Army production, that's the dream. It's exactly what we talked about at Lou's.
     타일러: 제가 말할게요. 받아야 한다고 봐요. 두 번째 라인, 두 번째 공장, 육군 생산, 이게 꿈이잖아요. 루네 가게에서 얘기한 바로 그거예요.
 
 105. WEN: At Lou's, we talked about building things. Nobody said, "And then someone in Washington decides if we can sell."
-    웬: Lou's에서는 뭔가 만드는 얘기를 했죠. "그리고 워싱턴의 누군가가 우리가 팔 수 있는지 결정한다"고 한 사람은 없었어요.
+    웬: 루네 가게에서는 뭔가 만드는 얘기를 했죠. "그리고 워싱턴의 누군가가 우리가 팔 수 있는지 결정한다"고 한 사람은 없었어요.
 
-106. TYLER: We don't want to sell, you said so and Sam said so. So who cares if they can stop us?
+106. TYLER: We don't want to sell. You said so, and Sam said so. So who cares if they can stop us?
     타일러: 우린 팔 생각 없잖아요. 박사님도 샘도 그랬고요. 그럼 그쪽이 막을 수 있든 말든 무슨 상관이에요?
 
-107. WEN: Tyler, today we don't want to sell, but in ten years maybe Sam wants to retire, or the employees want to own the company, or a German company wants to license our rotor, and each time, we ask permission.
+107. WEN: Tyler, today we don't want to sell, but in ten years maybe Sam wants to retire, or the employees want to own the company, or a German company wants to license our rotor, and each time, we'd need permission.
     웬: 타일러, 오늘은 팔 생각이 없죠. 근데 10년 뒤엔 샘이 은퇴하고 싶을 수도 있고, 직원들이 회사를 소유하고 싶을 수도 있고, 독일 회사가 회전자 라이선스를 원할 수도 있어요. 그때마다 허락을 받아야 해요.
 
 108. TYLER: But from our own government, not from China and not from Calloway.
     타일러: 근데 우리 정부한테잖아요. 중국도 캘러웨이도 아니고.
 
-109. WEN: From whoever is sitting in that office that year, and you heard him say he doesn't know who comes next, and neither do we.
-    웬: 그해 그 사무실에 앉아 있는 누군가한테요. 다음에 누가 올지 모른다고 하는 거 들었잖아요. 우리도 몰라요.
+109. WEN: From whoever is sitting in that office that year. You heard him. He doesn't know who comes next, and neither do we.
+    웬: 그해 그 사무실에 앉아 있는 누군가한테요. 들었잖아요. 다음에 누가 올지 그 사람도 모르고, 우리도 몰라요.
 
 110. EARL: Can I say something? I don't do Washington, but I do remember things.
     얼: 한마디 해도 돼? 워싱턴은 몰라도 기억은 하거든.
@@ -364,7 +364,7 @@
     얼: 돈 받기 전에 그쪽이 뭘 신경 쓰는지 알아내라는 거야. 베치는 아닐 테니까.
 
 117. GLORIA: Sam, you're quiet, and you're never quiet. It's starting to scare me.
-    글로리아: 샘, 조용하네. 너 절대 안 조용한 애잖아. 무섭다.
+    글로리아: 샘, 조용하네. 넌 조용한 적이 없잖아. 슬슬 무서워지려고 해.
 
 118. SAM: I'm thinking about what Kayla said, that timing is policy. He gave us two weeks to answer, right when we're waiting on the Army.
     샘: 케일라 말을 생각하고 있었어요. 타이밍이 정책이라는 거. 하필 육군 기다리는 때에 2주 안에 답하래요.
@@ -439,13 +439,13 @@
     스탠: 아직 부엌 서랍에 배달 메뉴판이랑 같이 있다. 워싱턴이 우릴 얼마짜리로 봤는지 잊지 말려고 둔 거야. 팸플릿 한 장.
 
 142. SAM: This time it's fifty million dollars.
-    샘: 이번엔 5,000만 달러예요.
+    샘: 이번엔 5천만 달러예요.
 
 143. STAN: Then this time they think you're worth something, and that's good, that's real. But ask yourself why.
     스탠: 그럼 이번엔 네가 뭔가 가치 있다고 보는 거지. 그건 좋은 거고, 진짜야. 근데 왜인지 스스로 물어봐.
 
-144. SAM: Because the country needs a plan B because of China, or that's what he said.
-    샘: 중국 때문에 나라에 플랜 B가 필요하대요. 그 사람 말로는요.
+144. SAM: Because the country needs a plan B against China. At least, that's what he said.
+    샘: 중국에 대비해서 나라에 플랜 B가 필요하대요. 적어도 그 사람 말로는요.
 
 145. STAN: And when China's not scary anymore, what's plan B worth then?
     스탠: 그럼 중국이 더 이상 안 무서워지면? 그땐 플랜 B가 얼마짜리냐?

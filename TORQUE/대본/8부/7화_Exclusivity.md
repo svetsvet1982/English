@@ -63,7 +63,7 @@
 016. BEN: Not the whole market, just the efficient part. If their competitors can't get your motors, their competitors waste more power, and Raj gets an advantage.
     벤: 시장 전체는 아니고 효율 좋은 부분만. 경쟁사들이 너희 모터를 못 구하면 그쪽은 전기를 더 낭비할 테니, 라지가 우위를 갖는 거야.
 
-017. SAM: What else, since there's always something else on page thirty?
+017. SAM: What else? There's always something else on page thirty.
     샘: 또 뭐 있어요? 30쪽쯤엔 늘 뭔가 더 있잖아요.
 
 018. BEN: Section twelve, which is source code escrow.
@@ -135,8 +135,8 @@
 040. BEN: That was your father, and you just quote him a lot. Finish your donut. We're due at ten.
     벤: 그건 네 아버지 말이고, 네가 많이 인용할 뿐이지. 도넛 마저 먹어. 열 시까지 가야 해.
 
-041. RAJ: Welcome, and this is Lauren Hsu, our legal counsel, and Gordon Wells, our CFO, is on from Seattle.
-    라지: 어서 오세요. 이쪽은 우리 법무 자문 로런 쉬고, CFO 고든 웰스는 시애틀에서 접속했어요.
+041. RAJ: Welcome. This is Lauren Hsu, our legal counsel, and Gordon Wells, our CFO, is on the screen from Seattle.
+    라지: 어서 오세요. 이쪽은 우리 법무 자문 로런 쉬고, CFO 고든 웰스는 시애틀에서 화상으로 접속했어요.
 
 042. GORDON: Morning, everyone. I only have thirty minutes, so I'll mostly listen.
     고든: 안녕하세요, 여러분. 30분밖에 없어서 주로 듣기만 할게요.
@@ -156,7 +156,7 @@
 047. BEN: I like red. It's a festive color, very seasonal.
     벤: 전 빨간색 좋아해요. 축제 분위기 나잖아요, 아주 계절감 있고요.
 
-048. SAM: Let me make it simple, Raj. The pilot worked, with nine point four percent that's held for four weeks, and we want to do this, all eleven campuses.
+048. SAM: Let me make it simple, Raj. The pilot worked. Nine point four percent has held for four weeks, and we want to do this, all eleven campuses.
     샘: 간단하게 할게요, 라지. 시범사업은 성공했고, 9.4퍼센트가 4주째 유지되고 있어요. 우리 이거 하고 싶어요. 단지 열한 곳 전부요.
 
 049. RAJ: Good, then sign it.
@@ -195,10 +195,10 @@
 060. RAJ: Now for escrow. Lauren?
     라지: 이제 위탁이요. 로런?
 
-061. LAUREN: Mr. Kowalski, you have about two hundred employees, and you're in active litigation with one of the largest companies in America. And in seven weeks, nobody knows what happens to rare earth supplies.
+061. LAUREN: Mr. Kowalski, you have about two hundred employees, and you're in active litigation with one of the largest companies in America. And nobody knows what happens to rare earth supplies in seven weeks.
     로런: 코왈스키 씨, 직원이 200명쯤이고 미국 최대 기업 중 한 곳과 소송 중이시죠. 그리고 7주 뒤에 희토류 공급이 어떻게 될지는 아무도 몰라요.
 
-062. LAUREN: If Ferrox fails, our pumps have no software support, with thousands of pumps running a controller nobody else can update. That's not a small risk for us, it's an outage waiting to happen.
+062. LAUREN: If Ferrox fails, our pumps have no software support. That's thousands of pumps running a controller nobody else can update. That's not a small risk for us, it's an outage waiting to happen.
     로런: 페록스가 무너지면 우리 펌프는 소프트웨어 지원이 없어요. 아무도 업데이트 못 하는 제어기로 펌프 수천 대가 돌아가는 거죠. 그건 우리한테 작은 위험이 아니라 언제 터질지 모르는 장애예요.
 
 063. GLORIA: We're not going to fail, because I count our cash every week.
@@ -321,7 +321,7 @@
 102. SAM: I know Raj is talking to Calloway. He told me in August.
     샘: 라지가 캘러웨이랑 얘기하는 거 알아요. 8월에 말해 줬어요.
 
-103. LAUREN: What he may not have told you is the terms. Calloway accepts full exclusivity for five years, they accept source code escrow with our trigger, and their price is fifteen percent below yours.
+103. LAUREN: He may not have told you their terms. Calloway accepts full exclusivity for five years, they accept source code escrow with our trigger, and their price is fifteen percent below yours.
     로런: 조건까진 말씀 안 드렸을 수도 있겠네요. 캘러웨이는 5년 완전 독점을 받아들이고, 우리 발동 조건 그대로 소스코드 위탁도 받아들여요. 그리고 가격은 당신네보다 15퍼센트 낮아요.
 
 104. WEN: Of course they accept escrow, because it isn't their code.
@@ -384,8 +384,8 @@
 123. GLORIA: So we lose either way?
     글로리아: 그럼 어느 쪽이든 지는 거야?
 
-124. BEN: No, you lose one way or the other way, so pick which way you can live with.
-    벤: 아니, 이렇게 지든 저렇게 지든 하는 거지. 어느 쪽이면 살 수 있는지 골라.
+124. BEN: Not exactly. You lose something either way, so pick the loss you can live with.
+    벤: 꼭 그렇진 않아. 어느 쪽이든 뭔가는 잃으니까, 감당할 수 있는 쪽을 골라.
 
 125. SAM: There's a third way. Wen, do you remember what I wrote on the whiteboard next to Betsy in April 2025?
     샘: 세 번째 방법이 있어요. 웬, 2025년 4월에 제가 베치 옆 화이트보드에 쓴 거 기억해요?
@@ -456,7 +456,7 @@
 147. SAM: I'm guessing a lot?
     샘: 많겠죠?
 
-148. RAJ: Hundreds, and every one of them signed sections seven and twelve. Some of them asked for a little more money, but none of them asked for less control over me, so you're the first vendor who told me no.
+148. RAJ: Hundreds, and every one of them signed sections seven and twelve. Some of them asked for a little more money, but none of them asked for less control over me. You're the first vendor who told me no.
     라지: 수백 곳이요. 전부 7조랑 12조에 서명했어요. 몇몇은 돈을 조금 더 달라고 했지만, 저에 대한 통제권을 덜 달라고 한 데는 한 곳도 없었죠. 저한테 '안 된다'고 한 업체는 당신이 처음이에요.
 
 149. SAM: Is that good or bad?
@@ -492,4 +492,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 9월 29일 화요일, 그레이트 마이애미 전력의 송전 계획 사무실. 엔지니어 칼라 제닝스가 지도 위의 줄을 가리킨다. "This is the interconnection queue. Your friend is number forty-one." 변압기는 2029년, 전체 연결은 2031년. 그때 웬이 묻는다. "What if he doesn't need a new line? What if he needs less?" 그날 밤, 라지가 펜을 꺼낸다.
+- 9월 29일 화요일, 그레이트 마이애미 전력의 송전 계획 사무실. 엔지니어 르네 제닝스가 지도 위의 줄을 가리킨다. "This is the interconnection queue. Your friend is number forty-one." 변압기는 2029년, 전체 연결은 2031년. 그때 웬이 묻는다. "What if he doesn't need a new line? What if he needs less?" 그날 밤, 라지가 펜을 꺼낸다.

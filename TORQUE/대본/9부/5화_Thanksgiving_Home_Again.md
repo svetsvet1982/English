@@ -48,7 +48,7 @@
 011. LILY: Dad!
     릴리: 아빠!
 
-012. SAM: There she is, my engineer, so come here, because you look taller.
+012. SAM: There she is, my engineer. Come here, because you look taller.
     샘: 여기 있었네, 우리 엔지니어. 이리 와 봐, 키 큰 것 같다.
 
 013. LILY: I'm not taller, I'm the same height I was in August, and you just haven't seen me since October.
@@ -60,13 +60,13 @@
 015. LILY: For one day. You took a call in the parking lot of the football stadium for forty minutes.
     릴리: 하루만. 미식축구 경기장 주차장에서 40분 동안 전화 받았잖아.
 
-016. SAM: That was Raj, because his data center was on fire, but not literally.
+016. SAM: That was Raj. His data center was on fire, but not literally.
     샘: 그건 라지였어. 데이터센터에 불났다고 해서. 진짜 불 말고.
 
 017. ERIN: It's always on fire, not literally. Okay, both of you, peel potatoes, because Grandpa and Wen are coming at two.
     에린: 맨날 불났대, 진짜 불 말고. 자, 둘 다 감자 깎아. 할아버지랑 웬이 두 시에 오니까.
 
-018. LILY: Wen's coming? Yes, because I have so many questions for her!
+018. LILY: Wen's coming? Yes! I have so many questions for her.
     릴리: 웬이 와? 좋아, 물어볼 게 엄청 많거든!
 
 019. SAM: What kind of questions? Should I be jealous of my own CTO?
@@ -132,10 +132,10 @@
 039. SAM: You know what I missed most this fall? The noise. You running down the stairs at seven forty, yelling that you can't find your shoes.
     샘: 이번 가을에 뭐가 제일 그리웠는지 알아? 그 소리. 7시 40분에 네가 신발 못 찾겠다고 소리 지르면서 계단 뛰어 내려오던 거.
 
-040. LILY: That's so weird, Dad. You know what I missed? Betsy, and the sound she makes when a motor passes, that big, low hum, because my dorm is too quiet.
-    릴리: 그거 너무 이상해, 아빠. 내가 뭐 그리웠는지 알아? 베치, 모터가 통과할 때 내는 그 크고 낮게 웅웅거리는 소리. 기숙사는 너무 조용하거든.
+040. LILY: That's so weird, Dad. You know what I missed? Betsy, and that big, low hum she makes when a motor passes, because my dorm is too quiet.
+    릴리: 그거 너무 이상해, 아빠. 내가 뭐 그리웠는지 알아? 베치, 그리고 모터가 통과할 때 베치가 내는 그 크고 낮은 웅웅 소리. 기숙사는 너무 조용하거든.
 
-041. ERIN: Okay, that's enough sentimental, because you're both making me cry, and I'm holding a knife.
+041. ERIN: Okay, enough with the sentimental stuff, because you're both making me cry, and I'm holding a knife.
     에린: 좋아, 감성은 거기까지. 둘 다 나 울리고 있는데 나 칼 들고 있어.
 
 042. LILY: Mom, can I ask you something before Grandpa comes, because it's kind of important?
@@ -162,14 +162,14 @@
 049. WEN: Happy Thanksgiving. I brought two pies from Donna, who refused to let me pay again, because she says I'm "on the list for life."
     웬: 추수감사절 잘 보내세요. 도나네서 파이 두 개 가져왔는데, 또 돈을 못 내게 하더라고요. 저는 "평생 명단에 있다"면서요.
 
-050. ERIN: Wen, you didn't have to bring anything, so sit, sit. Sam, take her coat.
+050. ERIN: Wen, you didn't have to bring anything. Sit, sit. Sam, take her coat.
     에린: 웬, 아무것도 안 가져와도 되는데. 앉아요, 앉아. 샘, 코트 좀 받아.
 
 051. SAM: She's wearing two coats, Erin.
     샘: 코트를 두 벌 입었어, 에린.
 
-052. WEN: Those are my father's instructions, since Tuesday.
-    웬: 아버지 지시예요, 화요일부터요.
+052. WEN: Those have been my father's instructions since Tuesday.
+    웬: 화요일부터 아버지 지시예요.
 
 053. STAN: Smart man, and I'd like to meet him someday.
     스탠: 똑똑한 양반이구나. 언젠가 만나 보고 싶다.
@@ -183,7 +183,7 @@
 056. LILY: I'm thankful for the senior who got a C in physics.
     릴리: 물리에서 C 받은 선배한테 감사해요.
 
-057. STAN: That's a good one, very specific, and I like a specific person.
+057. STAN: That's a good one, very specific, and I like a person who's specific.
     스탠: 좋다, 아주 구체적이야. 난 구체적인 사람이 좋더라.
 
 058. WEN: I'm thankful for a judge who wrote "Dr. Liu" two hundred times and spelled it correctly every time.
@@ -207,7 +207,7 @@
 064. STAN: Like the canary. It was the country's two hundredth birthday and my first year in the plant, and Wen remembered that, so now a judge in Washington has it in a footnote. Imagine that.
     스탠: 카나리아처럼. 이 나라 이백 번째 생일이자 내가 공장에서 보낸 첫해였지. 웬이 그걸 기억해서, 이제 워싱턴의 판사가 그걸 각주에 넣었다. 상상이 가냐.
 
-065. SAM: We don't know it's in the footnote, Dad, because Ben just smiled.
+065. SAM: We don't know it's in the footnote, Dad. Ben just smiled.
     샘: 각주에 있는지는 몰라요, 아버지. 벤이 웃기만 했거든요.
 
 066. STAN: Lawyers don't smile for nothing, because they charge for it.
@@ -228,10 +228,10 @@
 071. STAN: Okay, that's enough, because the turkey's getting cold and I'm getting older. Erin, this looks beautiful.
     스탠: 됐다, 그만하자. 칠면조 식고 나는 늙어 간다. 에린, 이거 정말 근사하구나.
 
-072. ERIN: Thank you, Stan, it's twenty-two pounds, the same as the one at Lou's last year.
+072. ERIN: Thank you, Stan. It's twenty-two pounds, the same as the one at Lou's last year.
     에린: 고마워요, 아버님. 22파운드예요, 작년 루스에서 먹은 거랑 똑같아요.
 
-073. WEN: Lily, how is your physics professor, and is he good at explaining?
+073. WEN: Lily, how is your physics professor? Is he good at explaining?
     웬: 릴리, 물리 교수님은 어때요? 설명 잘하세요?
 
 074. LILY: He's very smart and very bad at explaining. He writes on the board with his back to us and talks to the board. We call him "the Board Whisperer."
@@ -241,7 +241,7 @@
     웬: 우리 아버지가 그분한테 엄청 화내실 거예요. 좋은 선생님은 학생을 보고 말해요.
 
 076. STAN: So would my sergeant, who faced everybody, all the time, very loudly.
-    스탠: 내 부사관도 그랬을 거다. 그 양반은 항상 모두를 쳐다봤지, 아주 크게.
+    스탠: 내 부사관도 그랬을 거다. 그 양반은 항상 모두를 마주 보고 아주 큰 소리로 말했지.
 
 077. ERIN: Lily, tell Grandpa about the robot.
     에린: 릴리, 할아버지한테 로봇 얘기 해 드려.
@@ -261,10 +261,10 @@
 082. WEN: Being a freshman doesn't make you wrong. It just makes people slower to listen.
     웬: 신입생이라고 틀린 건 아니에요. 사람들이 늦게 들을 뿐이지.
 
-083. ERIN: Sam, you're quiet and you're not eating, because you're doing the chicken thing again, but with turkey.
+083. ERIN: Sam, you're quiet and you're not eating. You're doing the chicken thing again, but with turkey.
     에린: 샘, 조용하고 안 먹고 있네. 또 그 닭고기 썰기 하고 있잖아, 칠면조로.
 
-084. SAM: I'm eating, I'm just listening, because she sounds like Wen.
+084. SAM: I'm eating. I'm just listening, because she sounds like Wen.
     샘: 먹고 있어, 그냥 듣는 중이야. 쟤가 웬처럼 말하네.
 
 085. LILY: Is that a bad thing?
@@ -285,7 +285,7 @@
 090. LILY: That's the most Dad story ever.
     릴리: 그건 진짜 제일 아빠다운 얘기다.
 
-091. STAN: That's why I'm telling it, because she's got the same hands, Sam. You've seen it, and she's not a little girl with a robot anymore.
+091. STAN: That's why I'm telling it. She's got the same hands, Sam. You've seen it, and she's not a little girl with a robot anymore.
     스탠: 그래서 하는 얘기다. 쟤도 같은 손을 가졌다, 샘. 너도 봤잖아. 이제 로봇 든 꼬마가 아니야.
 
 092. ERIN: Lily, now's the time, since you said you wanted witnesses.
@@ -306,7 +306,7 @@
 097. SAM: I know, because I did a version of it a long time ago, at Delphi.
     샘: 알아. 나도 오래전에 델파이에서 비슷한 거 했거든.
 
-098. LILY: The first work session is next summer, and you apply in the spring, and I want to do my co-op at Ferrox.
+098. LILY: The first work session is next summer, and you apply in the spring. I want to do my co-op at Ferrox.
     릴리: 첫 근무 학기는 내년 여름이고 봄에 지원해. 나 코업을 페록스에서 하고 싶어.
 
 099. SAM: At Ferrox.
@@ -330,8 +330,8 @@
 105. LILY: So the answer is that I can't work at the one place I actually want to work, because of who my dad is?
     릴리: 그러니까 아빠가 누구냐 때문에 내가 진짜 일하고 싶은 단 한 곳에서 일을 못 한다는 거야?
 
-106. SAM: The word is nepotism, Lil, which means giving jobs to your family, and it's poison in a small company, because I've seen it kill places.
-    샘: 그걸 족벌주의라고 해, 릴. 가족한테 일자리를 주는 거. 작은 회사엔 독이야, 그게 회사를 죽이는 걸 봤거든.
+106. SAM: The word is nepotism, Lil. It means giving jobs to your family, and it's poison in a small company. I've seen it kill places.
+    샘: 그걸 족벌주의라고 해, 릴. 가족한테 일자리를 주는 거. 작은 회사엔 독이야. 그게 회사를 죽이는 걸 봤거든.
 
 107. LILY: I'm not asking you to give me anything. I'm asking you to let me apply.
     릴리: 뭘 달라는 게 아니야. 지원하게 해 달라는 거야.
@@ -378,7 +378,7 @@
 121. SAM: But you agreed with her, Wen.
     샘: 근데 웬이 동의했잖아요.
 
-122. WEN: Not completely, because I wanted to see if she'd push back, and she did.
+122. WEN: Not completely. I wanted to see if she'd push back, and she did.
     웬: 완전히는 아니에요. 반박하나 보려고 했는데, 하더라고요.
 
 123. LILY: Wait, you were testing me the whole time?
@@ -387,7 +387,7 @@
 124. WEN: I test everybody, and you can ask Earl, who's been tested for ten years.
     웬: 전 모두를 시험해요. 얼한테 물어봐요, 10년째 시험받고 있으니까.
 
-125. SAM: Okay, let me think about it, because that's all I can say tonight.
+125. SAM: Okay, let me think about it. That's all I can say tonight.
     샘: 알았어, 생각해 볼게. 오늘 밤엔 그 말밖에 못 하겠다.
 
 126. ERIN: You wash, I'll dry. Lily took your dad and Wen to see her dorm photos.
@@ -402,7 +402,7 @@
 129. SAM: Wait, she cried about it?
     샘: 잠깐, 쟤가 울었어?
 
-130. ERIN: The first two times, because she knew you'd say exactly what you said, since she knows you, Sam.
+130. ERIN: The first two times. She knew you'd say exactly what you said, because she knows you, Sam.
     에린: 처음 두 번은. 당신이 정확히 그 말을 할 거라는 걸 알았거든. 쟤는 당신을 알아, 샘.
 
 131. SAM: I'm not wrong about nepotism, Erin. You know I'm not. The first time she makes a mistake on the floor, somebody will say, "Well, she's the boss's kid."
@@ -426,7 +426,7 @@
 137. SAM: Just like that, no conditions?
     샘: 그렇게 간단하게, 조건 없이?
 
-138. ERIN: No, not just like that, because you make it fair. She applies the same way as every other kid, and Wen and Earl interview her, while you stay out of the room and don't decide anything.
+138. ERIN: No, not just like that. You make it fair. She applies the same way as every other kid, Wen and Earl interview her, and you stay out of the room and don't decide anything.
     에린: 아니, 간단하게 말고 공정하게 해. 다른 애들이랑 똑같은 방식으로 지원하고 웬이랑 얼이 면접 보는 거야. 당신은 그 방에 들어가지 말고 아무것도 결정하지 마.
 
 139. SAM: Recuse myself.
@@ -435,7 +435,7 @@
 140. ERIN: Is that a lawyer word?
     에린: 그거 변호사 말이야?
 
-141. SAM: Ben uses it, and it means stepping aside because you can't be fair, which is a good word.
+141. SAM: Ben uses it. It means stepping aside because you can't be fair, and it's a good word.
     샘: 벤이 써. 공정할 수 없으니까 물러서는 거, 좋은 말이야.
 
 142. ERIN: Then recuse yourself. If Wen and Earl say no, she hears no from them, and if they say yes, it's on her own merit, so nobody gets to say otherwise.

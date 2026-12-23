@@ -30,7 +30,7 @@
 005. ERIN: He texted, honey, and he's still in Findlay because of something about a meeting with the head of Haverford, but he says he'll make the semifinals.
     에린: 문자 왔어, 우리 딸. 해버퍼드 회장인가 하는 사람이랑 미팅 때문에 아직 핀들레이래. 근데 준결승엔 오겠대.
 
-006. LILY: It's Saturday, Mom. Who has meetings on Saturday, when even my chemistry teacher doesn't give tests on Saturday?
+006. LILY: It's Saturday, Mom. Who has meetings on a Saturday? Even my chemistry teacher doesn't give tests on Saturday.
     릴리: 토요일이야, 엄마. 토요일에 누가 미팅을 해? 화학 선생님도 토요일엔 시험 안 보는데.
 
 007. ERIN: People who run companies, apparently, and people who work in emergency rooms, and trust me, I know.
@@ -51,13 +51,13 @@
 012. LILY: They're barely warm, Mr. Alvarez, forty-four degrees after three matches, while the other teams' motors are at sixty.
     릴리: 거의 안 따뜻해요, 알바레즈 선생님. 세 경기 뒤에 44도인데, 다른 팀 모터는 60도예요.
 
-013. MR. ALVAREZ: Forty-four is incredible. Where did you say you got those motors, because you never told me?
-    알바레즈 선생님: 44도라니 대단하네. 그 모터 어디서 구했다고 했지? 말 안 해 줬잖아.
+013. MR. ALVAREZ: Forty-four is incredible. You never told me where you got those motors.
+    알바레즈 선생님: 44도라니 대단하네. 그 모터 어디서 구했는지 말 안 해 줬잖아.
 
 014. LILY: From a friend of the family, someone who doesn't like to throw things away.
     릴리: 가족 지인이요. 물건 버리는 걸 싫어하는 분이요.
 
-015. EARL: Hey, Lil, I made it, and I brought donuts for the team. Don't tell your grandfather, though, he's not allowed to have donuts.
+015. EARL: Hey, Lil, I made it, and I brought donuts for the team. Just don't tell your grandfather, because he's not allowed to have donuts.
     얼: 어이, 릴, 왔다. 팀 먹으라고 도넛 사 왔어. 근데 할아버지한텐 말하지 마. 할아버지 도넛 드시면 안 되거든.
 
 016. STAN: I'm sitting right here, Earl.
@@ -72,7 +72,7 @@
 019. EARL: I wouldn't miss it, not when Lily invited me personally.
     얼: 빠질 리가 있나. 릴리가 직접 초대했는데.
 
-020. ERIN: Why would she invite you personally, when she didn't even invite her own uncle?
+020. ERIN: She didn't even invite her own uncle, so why would she invite you personally?
     에린: 자기 삼촌도 안 불렀는데, 왜 아저씨를 직접 초대했대요?
 
 021. EARL: Uh, because I'm charming?
@@ -102,14 +102,14 @@
 029. EARL: Sam's been in Findlay, Pittsburgh, Indianapolis, and Columbus, so he doesn't know what's happening by the loading dock. Nobody told him, because Lily asked us not to.
     얼: 샘은 핀들레이, 피츠버그, 인디애나폴리스, 콜럼버스를 돌아다녔잖아. 하역장 옆에서 무슨 일이 벌어지는지 몰라. 릴리가 말하지 말라고 해서 아무도 안 했고.
 
-030. ERIN: Why would she hide it from him, when she usually tells him everything?
+030. ERIN: Why would she hide it from him? She usually tells him everything.
     에린: 왜 아빠한테 숨겨요? 보통은 아빠한테 다 말하는 앤데.
 
 031. STAN: Because in November he told her every motor was spoken for, and she remembers everything, just like her grandmother.
     스탠: 11월에 걔 아빠가 모터는 전부 주인이 있다고 했거든. 그 애는 할머니를 꼭 닮아서 다 기억해.
 
-032. ERIN: "Ask me again in March," that's what he said, and I remember.
-    에린: "3월에 다시 물어봐." 그렇게 말했죠. 기억나요.
+032. ERIN: "Ask me again in March." I remember that's exactly what he said.
+    에린: "3월에 다시 물어봐." 딱 그렇게 말했죠. 기억나요.
 
 033. EARL: Well, it's March, and she didn't ask, she just did it.
     얼: 그러니까 3월이잖아. 걘 묻지 않고 그냥 해 버렸지.
@@ -126,13 +126,13 @@
 037. PRIYA: Lily, we're on, come on!
     프리야: 릴리, 우리 차례야, 빨리!
 
-038. LILY: Mom, is Dad here yet, and did he text again?
-    릴리: 엄마, 아빠 왔어? 문자 또 왔어?
+038. LILY: Mom, is Dad here yet, or did he text again?
+    릴리: 엄마, 아빠 왔어? 아니면 문자라도 또 왔어?
 
 039. ERIN: Not yet, baby, but go, we're all watching, Grandpa, Earl, and me.
     에린: 아직, 우리 딸. 가. 할아버지, 얼 아저씨, 엄마, 우리 다 보고 있어.
 
-040. EARL: Hey, Lil, remember what I told you, that slow is smooth.
+040. EARL: Hey, Lil, remember what I told you: slow is smooth.
     얼: 어이, 릴, 내가 한 말 기억해. 천천히 하면 매끄럽다.
 
 041. LILY: And smooth is fast, I know, Earl.
@@ -162,7 +162,7 @@
 049. ERIN: You did say that, in this kitchen on Wednesday, and you promised.
     에린: 그렇게 말했지. 수요일에 우리 부엌에서. 약속했잖아.
 
-050. SAM: I know, but Haverford's CEO wanted to meet me in person, and this morning was his only window, and it was supposed to be twenty minutes, but it was two hours.
+050. SAM: I know, but Haverford's CEO wanted to meet me in person, and this morning was his only window. It was supposed to be twenty minutes, but it turned into two hours.
     샘: 알아. 해버퍼드 CEO가 직접 만나자고 했는데 오늘 아침밖에 시간이 없었어. 20분이라고 했는데 두 시간이 됐어.
 
 051. ERIN: And then what happened after the two hours?
@@ -183,7 +183,7 @@
 056. SAM: I'll fix it, and I'll talk to her.
     샘: 바로잡을게. 얘기해 볼게.
 
-057. STAN: Son, sit down, the final is in twenty minutes. Say sorry later, and right now, just be here.
+057. STAN: Son, sit down, the final is in twenty minutes. Say sorry later. Right now, just be here.
     스탠: 아들, 앉아라. 결승이 20분 뒤야. 미안하다는 말은 나중에 하고, 지금은 그냥 여기 있어.
 
 058. SAM: Okay, Dad, but where is she?
@@ -192,7 +192,7 @@
 059. EARL: She's in the pit, fixing a wheel, go see her. And kid, look at the robot before you say anything.
     얼: 피트에서 바퀴 고치는 중이야, 가 봐. 그리고 얘, 무슨 말 하기 전에 로봇부터 봐.
 
-060. SAM: Earl, what are you doing here, when you hate crowds? You told me you'd rather work a double shift than go to a mall on a Saturday.
+060. SAM: Earl, what are you doing here? You hate crowds. You told me you'd rather work a double shift than go to a mall on a Saturday.
     샘: 얼, 사람 많은 데 싫어하면서 여기서 뭐 해요? 토요일에 쇼핑몰 갈 바엔 2교대 연속 근무를 하겠다고 했잖아요.
 
 061. EARL: Just go look at the robot.
@@ -213,28 +213,28 @@
 066. SAM: Wait, can I see these motors? Lily, these are ours, the little test motors from January, the ones that failed Betsy.
     샘: 잠깐, 이 모터들 봐도 돼? 릴리, 이거 우리 거잖아. 1월에 만든 작은 시험용 모터, 베치에서 떨어진 거.
 
-067. LILY: They failed by three-tenths of a percent, Dad, which is nothing, and for a robot, that's nothing.
-    릴리: 0.3퍼센트 차이로 떨어진 거야, 아빠. 그건 아무것도 아니야. 로봇한텐 아무것도 아니라고.
+067. LILY: They failed by three-tenths of a percent, Dad. For a robot, that's nothing.
+    릴리: 0.3퍼센트 차이로 떨어진 거야, 아빠. 로봇한텐 아무것도 아니야.
 
-068. SAM: Who gave you these, when every one of these was on the scrap list?
+068. SAM: Every one of these was on the scrap list, so who gave them to you?
     샘: 이건 전부 폐기 목록에 있던 건데, 누가 줬어?
 
 069. LILY: Earl did, because I asked him. Don't be mad at him.
     릴리: 얼 아저씨. 내가 부탁했으니까 아저씨한테 화내지 마.
 
-070. SAM: And the controller? This isn't a normal controller, is it Wen's?
+070. SAM: And the controller? This isn't a normal controller, so is it Wen's?
     샘: 그리고 컨트롤러는? 이거 보통 컨트롤러가 아니잖아. 웬 거야?
 
 071. LILY: Wen taught me, and we wrote a simple version together that she called "Governor Junior." It's nothing secret, just enough to keep them cool.
     릴리: 웬이 가르쳐 줘서 같이 간단한 버전을 짰어. 웬은 '거버너 주니어'라고 불렀어. 비밀은 하나도 없고, 그냥 모터 식을 정도만.
 
-072. SAM: Since when, and how long has this been going on?
+072. SAM: Since when? How long has this been going on?
     샘: 언제부터? 이게 얼마나 된 거야?
 
 073. LILY: Since January, on Tuesdays and Thursdays, in the corner by the loading dock.
     릴리: 1월부터, 화요일이랑 목요일에, 하역장 옆 구석에서.
 
-074. SAM: Lily, why didn't you tell me, when it's been three months in my own factory and nobody said a word?
+074. SAM: Lily, why didn't you tell me? This has been going on for three months in my own factory, and nobody said a word.
     샘: 릴리, 왜 말 안 했어? 석 달 동안 내 공장에서 아무도 한마디도 안 했잖아.
 
 075. LILY: Because in November you said every motor was spoken for, and you said, "Ask me again in March." I knew in March you'd be too busy to say yes, so I didn't ask.
@@ -246,8 +246,8 @@
 077. LILY: I thought you wouldn't hear the question, and that's worse.
     릴리: 아빠가 질문을 못 들을 줄 알았어. 그게 더 나빠.
 
-078. SAM: Yeah, that's worse, and you're right.
-    샘: 그래, 그게 더 나쁘지. 네 말이 맞아.
+078. SAM: Yeah, you're right, that is worse.
+    샘: 그래, 네 말이 맞아. 그게 더 나쁘지.
 
 079. LILY: Are you mad? You're doing the quiet face, and the quiet face is worse than yelling.
     릴리: 화났어? 그 조용한 얼굴 하고 있잖아. 조용한 얼굴이 소리 지르는 것보다 더 무서워.
@@ -258,7 +258,7 @@
 081. LILY: It's not from scratch, though, because the motors are yours.
     릴리: 처음부터는 아니야. 모터는 아빠 거잖아.
 
-082. SAM: The motors are the easy part, Lil, and making them work together is the hard part.
+082. SAM: The motors are the easy part, Lil. Making them work together is the hard part.
     샘: 모터는 쉬운 부분이야, 릴. 그걸 같이 돌아가게 만드는 게 어려운 부분이고.
 
 083. PRIYA: Lily, two minutes! They're calling the finalists!
@@ -402,8 +402,8 @@
 129. LILY: Dad, can I ask you something, if you promise to tell me the truth?
     릴리: 아빠, 뭐 하나 물어봐도 돼? 진실을 말해 준다고 약속하면.
 
-130. SAM: I always tell you the truth, and you know that, Lil.
-    샘: 난 항상 진실을 말하잖아. 알잖아, 릴.
+130. SAM: I always tell you the truth, Lil. You know that.
+    샘: 난 항상 진실을 말하잖아, 릴. 알잖아.
 
 131. LILY: You tell me the truth when I ask, but you don't tell me unless I ask, and that's different.
     릴리: 내가 물어보면 진실을 말하지. 근데 안 물어보면 안 말해 주잖아. 그건 다른 거야.
@@ -411,7 +411,7 @@
 132. SAM: That's fair. Okay, ask.
     샘: 맞는 말이야. 좋아, 물어봐.
 
-133. LILY: Is the company going to be okay? Mom says you put the house on a loan, and I heard Earl tell Grandpa that a big company is trying to kill us.
+133. LILY: Is the company going to be okay? Mom says you took out a loan on the house, and I heard Earl tell Grandpa that a big company is trying to kill us.
     릴리: 회사 괜찮을까? 엄마가 그러는데 아빠가 집을 담보로 대출받았다며. 그리고 얼 아저씨가 할아버지한테 큰 회사가 우릴 죽이려 한다고 하는 거 들었어.
 
 134. SAM: Okay, here's the truth: we have eleven weeks of cash, and a big company called Calloway is attacking us on price, on steel, and on our patent. And yes, there's a loan on the house, which Mom and I decided on together.
@@ -435,11 +435,11 @@
 140. SAM: He said, "We'll see after April second," which is what everybody says this year.
     샘: "4월 2일 이후에 봅시다"라고. 올해는 다들 그 말만 해.
 
-141. LILY: Dad, you know why we almost won today? It wasn't because our robot was fast, it was actually slow. It's because our motors didn't get tired while everybody else's did.
+141. LILY: Dad, you know why we almost won today? It wasn't because our robot was fast. It was actually slow. It's because our motors didn't get tired while everybody else's did.
     릴리: 아빠, 우리가 오늘 왜 거의 이겼는지 알아? 로봇이 빨라서가 아니었어, 느렸잖아. 우리 모터가 안 지쳐서야. 다른 애들 모터는 다 지쳤고.
 
-142. SAM: That's true, and I saw it twice, in the semifinal and the final, when the same thing happened right at the end, and their motors faded while yours kept going.
-    샘: 맞아, 나도 준결승이랑 결승에서 두 번 봤어. 두 번 다 마지막에 똑같이 저쪽 모터는 힘이 빠졌고, 네 건 계속 갔지.
+142. SAM: That's true. It happened in the semifinal and again in the final, right at the end: their motors faded while yours kept going.
+    샘: 맞아. 준결승에서도, 결승에서도 마지막에 똑같은 일이 있었지. 저쪽 모터는 힘이 빠졌는데 네 건 계속 갔어.
 
 143. LILY: So maybe that's what you guys are best at, not being the fastest or the cheapest, just not getting tired.
     릴리: 그러니까 어쩌면 그게 아빠네가 제일 잘하는 걸지도 몰라. 제일 빠르거나 제일 싼 게 아니라, 그냥 안 지치는 거.
@@ -447,20 +447,20 @@
 144. SAM: Not getting tired. Lil, that might be the smartest thing anybody's said to me all year, and I've been talking to lawyers.
     샘: 안 지치는 거라. 릴, 그거 올해 누가 나한테 한 말 중에 제일 똑똑한 말일지도 몰라. 변호사들이랑도 얘기했는데 말이야.
 
-145. LILY: Lawyers aren't smart, they're just expensive, and Earl says that.
+145. LILY: Lawyers aren't smart, they're just expensive. Earl says so.
     릴리: 변호사는 똑똑한 게 아니라 비싼 거래. 얼 아저씨가 그랬어.
 
 146. SAM: Earl says a lot of things. Lily, I'm sorry I was late, and I'll make it up to you.
     샘: 얼 아저씨는 말이 많지. 릴리, 늦어서 미안해. 꼭 갚을게.
 
-147. LILY: You don't have to make it up to me, just show up, that's all, and show up when you say you will.
+147. LILY: You don't have to make it up to me. Just show up, that's all. Show up when you say you will.
     릴리: 갚을 필요 없어. 그냥 와 줘, 그게 다야. 온다고 한 때 와 줘.
 
 148. SAM: Deal. And Lil, I'm proud of you, not because of the award, but because you didn't wait for permission.
     샘: 약속. 그리고 릴, 네가 자랑스러워. 상 때문이 아니라, 허락을 기다리지 않아서.
 
 149. LILY: Dad, your glovebox is buzzing. I think you put your phone in there.
-    릴리: 아빠, 사물함에서 진동 울려. 폰 거기 넣었나 봐.
+    릴리: 아빠, 글러브박스에서 진동 울려. 폰 거기 넣었나 봐.
 
 150. SAM: Let it buzz. We're going to Lou's for cherry pie first, and the world can wait for one night.
     샘: 울리게 둬. 우린 루스 가서 체리 파이부터 먹을 거야. 세상은 하룻밤쯤 기다려도 돼.

@@ -54,16 +54,16 @@
 013. SAM: Our lawyer taught us a rule, which is that you open one and keep two sealed, and you'll understand why later.
     샘: 변호사가 가르쳐 준 규칙이 있어요. 하나는 뜯고 두 개는 봉인해 둔다. 왜 그런지는 나중에 이해하실 거예요.
 
-014. RENATA: Interesting, and are they out in your car right now?
+014. RENATA: Interesting. Are they out in your car right now?
     레나타: 흥미롭네요. 지금 차에 있어요?
 
 015. TYLER: They're in the trunk, still in the boxes, and the box says "rare-earth-free brushless motor" in big orange letters.
     타일러: 트렁크에 아직 상자째로 있어요. 상자에 주황색 큰 글씨로 '희토류 없는 브러시리스 모터'라고 써 있고요.
 
-016. RENATA: Leave them there for now, because I want to show you why I called first. Gene's meeting us in the lab, and he's our president, whose grandfather started the company.
+016. RENATA: Leave them there for now, because I want to show you why I called first. Gene's meeting us in the lab. He's our president, and his grandfather started the company.
     레나타: 일단 거기 두세요. 왜 제가 전화했는지 먼저 보여 드리고 싶어요. 진이 시험실에서 기다리는데, 저희 사장님이고 할아버지가 회사를 세우셨어요.
 
-017. GENE: Welcome to Canton, so you're the motor man who doesn't need China.
+017. GENE: Welcome to Canton. So you're the motor man who doesn't need China.
     진: 캔턴에 오신 걸 환영합니다. 그러니까 중국이 필요 없는 모터 양반이시군요.
 
 018. SAM: I'm the motor man who'd like not to need anybody. Nice to meet you, Mr. Hollister.
@@ -117,8 +117,8 @@
 034. TYLER: Is that what the sign means, the one that says "Torture room"?
     타일러: 저 표지판이 그 뜻이에요? '고문실'이라고 쓰인 거?
 
-035. RENATA: That's what the sign means, and the ear protection is on the hook. And meet Dwayne, who is the meanest contractor I know.
-    레나타: 그 뜻 맞아요. 귀마개는 고리에 있어요. 그리고 드웨인 인사하세요, 제가 아는 제일 까다로운 시공업자예요.
+035. RENATA: That's what the sign means, and the ear protection is on the hook. And this is Dwayne, the meanest contractor I know.
+    레나타: 그 뜻 맞아요. 귀마개는 고리에 있어요. 그리고 이쪽은 드웨인, 제가 아는 제일 까다로운 시공업자예요.
 
 036. DWAYNE: I'm not mean, I'm honest, and there's a difference, but honest costs more.
     드웨인: 난 까다로운 게 아니라 정직한 거예요. 차이가 있는데, 정직한 게 더 비싸요.
@@ -217,7 +217,7 @@
     드웨인: 그럼 거버너한테 고맙다고 전해 줘요. 내 손목은 쉰여섯 살이거든요.
 
 068. GENE: Keep going, Dwayne, and don't fall in love with it.
-    진: 계속해요, 드웨인, 거기 사랑에 빠지지 말고.
+    진: 계속해요, 드웨인. 그거랑 사랑에 빠지진 말고.
 
 069. TYLER: How long does a test like this take?
     타일러: 이런 시험은 얼마나 걸려요?
@@ -255,8 +255,8 @@
 080. DWAYNE: Okay, it's slowing down now, so a couple more, and one more, and that's it, she's dead.
     드웨인: 자, 이제 느려진다. 두어 개 더, 하나 더, 끝. 죽었어요.
 
-081. RENATA: Let's count them, and it's a hundred and twenty-two holes.
-    레나타: 세 봐요, 구멍 122개예요.
+081. RENATA: Let's count them. That's a hundred and twenty-two holes.
+    레나타: 세 봐요. 구멍 122개예요.
 
 082. TYLER: That's ten more holes on the same battery, which is what, nine percent?
     타일러: 같은 배터리로 구멍 열 개 더예요! 그게 9퍼센트쯤인가요?
@@ -279,7 +279,7 @@
 088. RENATA: So how much heavier is it, Wen?
     레나타: 그래서 얼마나 더 무거워요, 웬?
 
-089. WEN: It's forty grams, and I can take out twenty of them by the second version, but not all forty, because physics doesn't negotiate.
+089. WEN: It's forty grams. I can take twenty of those out in the second version, but not all forty, because physics doesn't negotiate.
     웬: 40그램이요. 두 번째 버전에서 20그램은 뺄 수 있지만 40그램 전부는 안 돼요. 물리학은 협상 안 하니까요.
 
 090. DWAYNE: Lady, I'll carry forty grams for a cooler handle, because that's a sandwich, and I carry a sandwich up a ladder every day.
@@ -318,7 +318,7 @@
 101. SAM: Our lawyer is actually named Ben, and you're right, except he'd make us say eight point nine.
     샘: 사실 우리 변호사 이름이 벤이에요. 그리고 맞아요, 다만 8.9라고 말하게 하겠죠.
 
-102. GENE: Here's my number, which is nine fifty, at four hundred thousand motors the first year, and we ramp up to a million when the line proves itself.
+102. GENE: Here's my number: nine fifty, at four hundred thousand motors the first year. Then we ramp up to a million when the line proves itself.
     진: 내 숫자는 9달러 50센트예요. 첫해 모터 40만 개, 그리고 라인이 검증되면 백만 개까지 늘리고요.
 
 103. SAM: Ramp up meaning more every quarter, or a promise in the contract?
@@ -363,8 +363,8 @@
 116. GENE: Ten forty, fixed, okay, and what about the four hundred thousand?
     진: 10달러 40센트 고정, 좋아요. 그럼 40만 개는요?
 
-117. SAM: Four hundred thousand the first year, at net forty-five, and we'd need a pilot order in December to make your January launch.
-    샘: 첫해 40만 개, 45일 지급이요. 그리고 1월 출시를 맞추려면 12월에 시범 발주가 필요해요.
+117. SAM: Four hundred thousand the first year, on net forty-five terms, and we'd need a pilot order in December to make your January launch.
+    샘: 첫해 40만 개, 45일 지급 조건이요. 그리고 1월 출시를 맞추려면 12월에 시범 발주가 필요해요.
 
 118. RENATA: And how big would that pilot need to be?
     레나타: 그럼 시범 발주는 얼마나 돼야 해요?
@@ -426,7 +426,7 @@
 137. WEN: Let me see the rotor. It's three layers of ferrite, and the angle between the layers is two degrees wider than ours.
     웬: 로터 좀 볼게요. 페라이트 세 층이고, 층 사이 각도가 우리보다 2도 넓어요.
 
-138. RENATA: Two degrees, and is that important?
+138. RENATA: Two degrees? Is that important?
     레나타: 2도요? 그게 중요해요?
 
 139. WEN: Two degrees is what a lawyer adds when he tells an engineer, "make it a little different." We've seen it before, in their pump motor.
@@ -435,8 +435,8 @@
 140. SAM: Can you check the chip?
     샘: 칩 확인할 수 있어요?
 
-141. WEN: Not here, and it won't matter anyway, because they'll have turned the read protection on this time, since they learned that lesson.
-    웬: 여기선 안 돼요. 그리고 어차피 상관없을 거예요. 이번엔 읽기 보호를 켜 놨을 테니까요, 그 교훈은 배웠을 거예요.
+141. WEN: Not here, and it won't matter anyway. They'll have turned on the read protection this time, because they learned that lesson.
+    웬: 여기선 안 돼요. 그리고 어차피 상관없을 거예요. 이번엔 읽기 보호를 켜 놨을 테니까요. 그 교훈은 배웠을 거예요.
 
 142. TYLER: So we can't prove anything?
     타일러: 그럼 아무것도 증명 못 해요?

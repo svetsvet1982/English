@@ -30,10 +30,10 @@
 005. GLORIA: Why are we watching football on a Thursday? I thought this was a working dinner.
     글로리아: 우리 왜 목요일에 미식축구를 봐? 업무 저녁이라며.
 
-006. TYLER: Because Kayla told us to, since she said Calloway bought four ads tonight, during the game.
+006. TYLER: Because Kayla told us to. She said Calloway bought four ads tonight, during the game.
     타일러: 케일라가 그러라고 했으니까요. 캘러웨이가 오늘 밤 경기 중에 광고를 네 개 샀대요.
 
-007. SAM: Four ads during a national game, so Gloria, what does that cost?
+007. SAM: Four ads during a national game. Gloria, what does that cost?
     샘: 전국 중계 경기에 광고 네 개라. 글로리아, 그거 얼마나 해요?
 
 008. GLORIA: More than our payroll for a month, for two minutes of television, that's what it costs.
@@ -45,7 +45,7 @@
 010. STAN: Five slices of coconut cream, and turn it up.
     스탠: 코코넛 크림 다섯 조각, 그리고 소리 키워.
 
-011. TYLER: Here it is, the commercial break, so shh, everybody.
+011. TYLER: Here it is, the commercial break. Shh, everybody.
     타일러: 나온다, 광고 시간이에요. 쉿, 다들.
 
 012. EARL: I'm not saying anything, because I'm eating.
@@ -102,7 +102,7 @@
 029. DONNA: Watch me, because I've been going out of business since 1991.
     도나: 두고 봐요. 1991년부터 망해 가는 중이니까.
 
-030. SAM: Tyler, what did Kayla say, and is this just tonight?
+030. SAM: Tyler, what did Kayla say? Is this just tonight?
     샘: 타일러, 케일라가 뭐래? 오늘 밤만이야?
 
 031. TYLER: She says it's six weeks of TV, radio and online, in Ohio, North Carolina, and Washington, D.C., but mostly D.C.
@@ -111,10 +111,10 @@
 032. EARL: Why D.C., when nobody in D.C. buys drills? They hire guys with drills.
     얼: 왜 D.C.야? D.C.엔 드릴 사는 사람 없잖아. 드릴 든 사람을 고용하지.
 
-033. GLORIA: Nobody in D.C. is supposed to buy the drill, Earl, because they're supposed to buy the story.
+033. GLORIA: Nobody in D.C. is supposed to buy the drill, Earl. They're supposed to buy the story.
     글로리아: D.C. 사람들한테 드릴을 팔려는 게 아니야, 얼. 이야기를 사게 하려는 거지.
 
-034. WEN: It's a commercial for six people, which means the commissioners and whoever reads the memo for the President.
+034. WEN: It's a commercial for six people: the commissioners and whoever reads the memo for the President.
     웬: 여섯 명을 위한 광고예요. 위원들이랑, 대통령한테 올라가는 메모를 읽는 사람이요.
 
 035. STAN: Two minutes of television for six people. That's the most expensive letter ever written.
@@ -150,7 +150,7 @@
 045. BEN: There are four arguments, and the first is the patent. They say the judge was wrong to use the doctrine of equivalents, because two degrees is a real difference, not a tiny one.
     벤: 주장이 네 개인데, 첫째는 특허야. 판사가 균등론을 적용한 게 틀렸대. 2도는 사소한 게 아니라 진짜 차이라는 거지.
 
-046. WEN: Two degrees makes the motor point two percent less efficient, and that's the only difference, which I can show them on Betsy.
+046. WEN: Two degrees makes the motor point two percent less efficient, and that's the only difference. I can show them on Betsy.
     웬: 2도 때문에 모터 효율이 0.2퍼센트 떨어지는데, 차이는 그것뿐이에요. 베치에서 보여 줄 수 있어요.
 
 047. BEN: You already did, on page sixty of your testimony, and the Commission will read it again. Second, the trade secrets, where they go after Kevin.
@@ -165,17 +165,17 @@
 050. GLORIA: That's a strange argument, basically "Our employee is a thief, so we're innocent."
     글로리아: 이상한 주장이네. 결국 "우리 직원이 도둑이니까 우리는 무죄다"잖아.
 
-051. BEN: It's an old argument, and sometimes it works, but not this time, I think, because of the canary and the typo, since code doesn't need anybody to believe it.
+051. BEN: It's an old argument, and sometimes it works. Not this time, I think, because of the canary and the typo. Code doesn't need anybody to believe it.
     벤: 오래된 주장이고 가끔 통하지. 근데 이번엔 카나리아랑 오타 때문에 안 통할 것 같아. 코드는 누가 믿어 줄 필요가 없거든.
 
 052. WEN: Row one fifty-one, with the seven instead of a one, is still my favorite mistake.
     웬: 151번째 줄, 1 대신 7을 쓴 거, 지금도 제가 제일 좋아하는 실수예요.
 
-053. BEN: The third argument is the new one, because they say they've built a design-around, EverSpin version two, with a new rotor angle and new firmware written from scratch in Charlotte, and they want the exclusion order to have a carve-out.
+053. BEN: The third argument is the new one. They say they've built a design-around, EverSpin version two, with a new rotor angle and new firmware written from scratch in Charlotte. They want a carve-out in the exclusion order.
     벤: 셋째 주장이 새로운 건데, 회피 설계를 만들었대. 새 로터 각도에 샬럿에서 처음부터 새로 짠 펌웨어를 넣은 에버스핀 2. 그래서 수입배제명령에 예외 조항을 넣어 달래.
 
-054. TYLER: A design-around and a carve-out, so what's that in plain English?
-    타일러: 회피 설계랑 예외 조항이라, 쉽게 말하면 뭐예요?
+054. TYLER: A design-around and a carve-out? What's that in plain English?
+    타일러: 회피 설계랑 예외 조항이요? 쉽게 말하면 뭐예요?
 
 055. BEN: In plain English? A design-around is when you change your product so it doesn't use the other guy's invention anymore. A carve-out is a hole in the order. "Block the old motor, but let the new one through."
     벤: 쉽게 말하면? 회피 설계는 제품을 바꿔서 더 이상 남의 발명을 안 쓰게 만드는 거야. 예외 조항은 명령에 뚫는 구멍이고. "옛 모터는 막되 새 모터는 통과시켜라."
@@ -183,7 +183,7 @@
 056. SAM: Is version two real, or is it just four paragraphs?
     샘: 2 버전이 진짜예요, 아니면 그냥 네 문단이에요?
 
-057. BEN: Nobody has seen it, not us and not the judge, because they describe it in four paragraphs. If it's real, they can ask Customs for a ruling later, but they don't get a free pass in this petition.
+057. BEN: Nobody has seen it, not us and not the judge. All they give is four paragraphs. If it's real, they can ask Customs for a ruling later, but they don't get a free pass in this petition.
     벤: 아무도 본 적 없어, 우리도 판사도. 네 문단으로 설명했을 뿐이거든. 진짜라면 나중에 세관에 판단을 요청할 수 있지만, 이 청원으로 그냥 통과시켜 주진 않아.
 
 058. WEN: If they wrote the firmware from scratch, it won't work as well. It took me nine years.
@@ -210,7 +210,7 @@
 065. BEN: And there's more, because three outside companies filed public interest statements supporting Calloway: Stryde, the drill company, Kestrel, the washer company, and a trade group called the American Motion Alliance.
     벤: 그리고 더 있어. 외부 회사 세 곳이 캘러웨이를 지지하는 공익 의견서를 냈어. 드릴 회사 스트라이드, 세탁기 회사 케스트럴, 그리고 '미국 모션 연합'이라는 업계 단체.
 
-066. TYLER: I've never heard of the American Motion Alliance, so have any of you?
+066. TYLER: I've never heard of the American Motion Alliance. Have any of you?
     타일러: 미국 모션 연합은 처음 들어 봐요. 누구 들어 본 사람 있어요?
 
 067. BEN: That's because it was founded in October, its address is a law firm in Washington, and its biggest member is Calloway.
@@ -225,13 +225,13 @@
 070. SAM: Ben, honestly, how worried should I be?
     샘: 벤, 솔직히 얼마나 걱정해야 해요?
 
-071. BEN: About the law, not very, because commissions don't usually throw out a strong decision like this. About the noise, a little, because noise doesn't matter to the Commission, but it matters later, in the President's sixty days.
+071. BEN: About the law, not very, because the Commission doesn't usually throw out a strong decision like this. About the noise, a little. Noise doesn't matter to the Commission, but it matters later, in the President's sixty days.
     벤: 법률 쪽이라면 별로. 위원회가 이렇게 탄탄한 판정을 뒤집는 경우는 드무니까. 소음 쪽이라면 조금. 소음은 위원회한텐 상관없지만 나중에 대통령 심사 60일에선 상관있거든.
 
 072. GLORIA: The ads are for May.
     글로리아: 그 광고는 5월을 노린 거네.
 
-073. BEN: The ads are for May. Everything they're doing this month is to make sure, in May, someone in the Trade Representative's office reads a memo that says "this one is complicated."
+073. BEN: The ads are for May. Everything they're doing this month is to make sure that in May, someone in the Trade Representative's office reads a memo that says "this one is complicated."
     벤: 그 광고는 5월용이야. 이번 달에 하는 모든 건, 5월에 무역대표부의 누군가가 "이 건은 복잡하다"고 쓰인 메모를 읽게 만들려는 거야.
 
 074. SAM: So what do we actually do?
@@ -252,7 +252,7 @@
 079. BEN: Return rates, because if Stryde says the public needs its drill, I'd love to ask Stryde, under oath, how many of those drills the public brings back.
     벤: 반품률. 스트라이드가 대중한테 자기 드릴이 필요하다고 하면, 대중이 그 드릴을 얼마나 반품하는지 선서하고 말해 보라고 묻고 싶거든.
 
-080. TYLER: It's eleven percent, because Kim at Hammerline told us in the back office.
+080. TYLER: It's eleven percent. Kim at Hammerline told us in the back office.
     타일러: 11퍼센트예요. 해머라인의 킴이 뒤쪽 사무실에서 말해 줬어요.
 
 081. BEN: Off the record, I know, so we can't use her. But Stryde has to produce its own return data if the Commission asks, and I'm going to make sure they ask.
@@ -288,7 +288,7 @@
 091. BEN: Don't thank me, read the budget. And Sam, about the ad, don't answer it, not on TV, not on the internet, not at Lou's, because if you fight in their arena, you're fighting with their weapons.
     벤: 고마워하지 말고 예산안이나 읽어. 그리고 샘, 광고엔 대응하지 마. TV에서도 인터넷에서도 루스에서도. 그쪽 경기장에서 싸우면 그쪽 무기로 싸우는 거니까.
 
-092. EARL: I'm not allowed to talk at Lou's now, when that's my second office?
+092. EARL: Now I'm not allowed to talk at Lou's? That's my second office.
     얼: 이제 루스에서 말도 못 해? 거기가 내 두 번째 사무실인데?
 
 093. BEN: You can talk about the Bengals, Earl.
@@ -300,7 +300,7 @@
 095. GLORIA: It's ten o'clock, and Kayla's next. Somebody get Wen another tea, because she's been glaring at that petition for an hour.
     글로리아: 열 시야, 다음은 케일라고. 누가 웬한테 차 한 잔 더 갖다줘. 한 시간째 저 청원서를 노려보고 있어.
 
-096. KAYLA: Morning, I'm in the cafeteria in the Senate basement, which has the worst coffee in America and the best gossip. Did you see the ad?
+096. KAYLA: Morning. I'm in the cafeteria in the Senate basement, which has the worst coffee in America and the best gossip. Did you see the ad?
     케일라: 좋은 아침이에요. 상원 지하 구내식당인데, 미국 최악의 커피와 최고의 소문이 있는 곳이에요. 광고 봤어요?
 
 097. SAM: We saw it at Lou's, and Donna gave us free pie because she was mad.
@@ -318,7 +318,7 @@
 101. SAM: Michigan? Why Michigan, when Calloway doesn't build anything there?
     샘: 미시간이요? 캘러웨이는 거기서 아무것도 안 만드는데 왜 미시간이에요?
 
-102. KAYLA: Calloway has a distribution center near Grand Rapids with four hundred jobs, and members of Congress protect jobs in their district, which isn't corruption, it's their job description.
+102. KAYLA: Calloway has a distribution center near Grand Rapids with four hundred jobs. Members of Congress protect jobs in their districts, and that isn't corruption, it's their job description.
     케일라: 캘러웨이가 그랜드래피즈 근처에 일자리 400개짜리 물류센터가 있어요. 의원은 자기 지역구 일자리를 지키는데, 그건 부패가 아니라 업무 설명서에 있는 거예요.
 
 103. WEN: Does a letter like that change anything?
@@ -354,8 +354,8 @@
 113. EARL: I like this woman a lot.
     얼: 이 여자 꽤 마음에 드네.
 
-114. KAYLA: Thank you, Earl. Now, my advice is that you don't need lobbyists, you need real voices, like customers who will write one page saying, "We need a second source that's not stolen," and workers, and your union.
-    케일라: 고마워요, 얼. 이제 제 조언은, 로비스트는 필요 없고 진짜 목소리가 필요하다는 거예요. "훔친 게 아닌 두 번째 공급처가 필요하다"고 한 장 써 줄 고객들, 노동자들, 그리고 그쪽 노조요.
+114. KAYLA: Thank you, Earl. Now here's my advice. You don't need lobbyists, you need real voices: customers who will write one page saying, "We need a second source that's not stolen," plus your workers and your union.
+    케일라: 고마워요, 얼. 이제 제 조언은, 로비스트는 필요 없고 진짜 목소리가 필요하다는 거예요. "훔친 게 아닌 두 번째 공급처가 필요하다"고 한 장 써 줄 고객들, 그리고 직원들과 노조요.
 
 115. SAM: You mean our union?
     샘: 우리 노조 말이에요?
@@ -363,22 +363,22 @@
 116. EARL: Denise already called me. Last night, after the ad. She said the local wants to write a letter. She said, and I'm quoting, "Nobody puts a fake worker on TV in front of real workers."
     얼: 드니즈가 벌써 전화했어. 어젯밤, 광고 끝나고. 지부에서 서한을 쓰고 싶대. 그리고, 그대로 옮기자면, "진짜 노동자들 앞에 가짜 노동자를 TV에 세우는 놈은 없다"고 하더라.
 
-117. SAM: Roger's not fake, Earl, because he's a real engineer.
+117. SAM: Roger's not fake, Earl. He's a real engineer.
     샘: 로저는 가짜가 아니에요, 얼. 진짜 엔지니어예요.
 
 118. EARL: I told her that. She said, "Then he's a real engineer standing in front of a fake story."
     얼: 나도 그렇게 말했지. 그랬더니 "그럼 가짜 이야기 앞에 선 진짜 엔지니어네"라더라.
 
-119. KAYLA: That's a good line, so she should be in politics.
+119. KAYLA: That's a good line. She should be in politics.
     케일라: 좋은 대사네요. 정치를 하셔야겠어요.
 
-120. EARL: She is in politics, Kayla, because she's a union president, which is the same job with worse coffee.
+120. EARL: She is in politics, Kayla. She's a union president, which is the same job with worse coffee.
     얼: 이미 정치하고 있어, 케일라. 노조 지부장이잖아. 커피만 더 나쁜 같은 일이지.
 
 121. SAM: Here's my problem, Kayla. I don't want to ask Frank or Gary or Raj to write letters to Washington. They're customers. If I start asking customers for favors in politics, I'm Calloway with a smaller budget.
     샘: 제 문제는 이거예요, 케일라. 프랭크나 개리나 라지한테 워싱턴에 편지 써 달라고 부탁하고 싶지 않아요. 고객이잖아요. 고객한테 정치적인 부탁을 하기 시작하면, 난 예산 적은 캘러웨이가 되는 거예요.
 
-122. KAYLA: Then don't ask, just tell them the comment period is open and how to file, and let them decide, because that's not a favor, that's information.
+122. KAYLA: Then don't ask. Just tell them the comment period is open and how to file, and let them decide. That's not a favor, that's information.
     케일라: 그럼 부탁하지 마요. 의견 제출 기간이 열려 있다는 거랑 어떻게 내는지만 알려 주고 결정은 그 사람들이 하게 해요. 그건 부탁이 아니라 정보니까요.
 
 123. WEN: That's a good distinction. I'd like to be able to explain it to my father.
@@ -390,7 +390,7 @@
 125. SAM: Thanks, Kayla, and eat something that isn't coffee.
     샘: 고마워요, 케일라. 커피 말고 뭐 좀 먹어요.
 
-126. GLORIA: Okay, everybody's here before the shift change, so Sam, do you want to say something?
+126. GLORIA: Okay, everybody's here before the shift change. Sam, do you want to say something?
     글로리아: 좋아, 교대 전에 다 모였네. 샘, 할 말 있어?
 
 127. SAM: Yeah. Some of you saw the ad last night. Some of you got texts from your cousins asking if we're the bad guys. I want to say this once, and then I want to go back to work.
@@ -420,14 +420,14 @@
 135. EARL: Twenty thousand by January eighth, with Christmas in the middle?
     얼: 1월 8일까지 2만 개? 중간에 크리스마스가 끼어 있는데?
 
-136. WEN: The line can do it, because I counted. It's two shifts, with no overtime on Christmas Eve or Christmas Day, since I promised Darnell he'd be home for his son.
+136. WEN: The line can do it, because I counted. It's two shifts, with no overtime on Christmas Eve or Christmas Day. I promised Darnell he'd be home for his son.
     웬: 라인이 할 수 있어요, 계산해 봤거든요. 2교대로, 크리스마스이브랑 당일엔 초과근무 없이요. 대넬한테 아들 보러 집에 가게 해 주겠다고 약속했어요.
 
 137. SAM: That's our answer to the ad, not a commercial but twenty thousand motors. Let them shout. We'll build.
     샘: 그게 그 광고에 대한 우리 대답이야. 광고가 아니라 모터 2만 개. 저쪽은 떠들라고 해. 우린 만들 거야.
 
-138. EARL: Let them shout, we'll build, and you should put that on a mug.
-    얼: 저쪽은 떠들라고 해, 우린 만든다. 그거 머그컵에 새겨야겠다.
+138. EARL: "Let them shout. We'll build." You should put that on a mug.
+    얼: "저쪽은 떠들라고 해, 우린 만든다." 그거 머그컵에 새겨야겠다.
 
 139. GLORIA: Everybody wants to put everything on a mug, but we're not a mug company.
     글로리아: 다들 뭐든 머그컵에 새기고 싶어 하는데, 우린 머그컵 회사가 아니야.

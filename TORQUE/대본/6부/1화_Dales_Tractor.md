@@ -78,7 +78,7 @@
 021. TYLER: Can I ask you something, honestly? Why are we here? We have a drone line to build and an Army that wants more motors, and a farmer wrote you exactly one letter.
     타일러: 근데 솔직하게 하나 물어봐도 돼요? 지어야 할 드론 라인도 있고 모터 더 달라는 육군도 있는데, 농부 한 명이 편지 한 통 보낸 걸로 우리 왜 여기 있어요?
 
-022. SAM: A farmer wrote me one letter by hand, Tyler, with a pen, so when's the last time anybody did that for you?
+022. SAM: A farmer wrote me a letter by hand, Tyler, with a pen. When's the last time anybody did that for you?
     샘: 농부 한 명이 펜으로 직접 편지를 쓴 거야, 타일러. 누가 너한테 그렇게 해 준 게 언제야?
 
 023. TYLER: My grandma did, on a birthday card with ten dollars inside.
@@ -105,7 +105,7 @@
 030. SAM: I told her I'd call her from the barn. She said, quote, "Tractors are just big motors with opinions."
     샘: 헛간에서 전화하겠다고 했지. 그랬더니 이러더라. 그대로 옮기면, "트랙터는 그냥 고집 센 큰 모터예요."
 
-031. TYLER: That sounds just like her, but hey, is that it, the red barn with the silver grain bins and a mailbox that says "Amundsen"?
+031. TYLER: That sounds just like her. Hey, is that it, the red barn with the silver grain bins and a mailbox that says "Amundsen"?
     타일러: 박사님다운 말이네요. 어, 저기예요? 빨간 헛간에 은색 곡물 저장통, "Amundsen"이라고 쓰인 우편함.
 
 032. SAM: That's it, and there's a man in a brown coat standing in the snow, waiting for us.
@@ -115,7 +115,7 @@
     타일러: 저기 얼마나 서 있었을까요?
 
 034. SAM: Probably since six. Farmers out here don't wait inside, not even in February.
-    샘: 아마 여섯 시부터일걸. 농부들은 안에서 안 기다리거든.
+    샘: 아마 여섯 시부터일걸. 여기 농부들은 2월에도 안에서 안 기다리거든.
 
 035. DALE: You're Kowalski, and you're late. That's fine, though. Everybody's late on these roads in February.
     데일: 코왈스키 씨군요. 늦었는데, 괜찮아요. 2월에 이 길에선 다들 늦으니까.
@@ -126,14 +126,14 @@
 037. DALE: Call me Dale. Mr. Amundsen was my father, and he didn't like visitors either.
     데일: 데일이라고 불러요. 아먼슨 씨는 우리 아버지였고, 그분도 손님을 안 좋아했어요.
 
-038. TYLER: Nice to meet you, sir, and is it always this cold out here?
+038. TYLER: Nice to meet you, sir. Is it always this cold out here?
     타일러: 만나서 반갑습니다. 여긴 항상 이렇게 추워요?
 
 039. DALE: No, sometimes it's colder. Come on, Ruth says you see the tractor first and get coffee after.
     데일: 아니요, 가끔은 더 추워요. 따라와요. 루스가 트랙터 먼저 보고 커피는 그다음이래요.
 
-040. SAM: That's fair, so show us the patient.
-    샘: 공평하네요. 환자를 보여 주세요.
+040. SAM: That's fair. Show us the patient, then.
+    샘: 공평하네요. 그럼 환자를 보여 주세요.
 
 041. DALE: There she is, a Greaves G-340 with three hundred and forty horsepower. I bought her new two years ago for four hundred and ninety thousand dollars. That's more than my grandfather paid for this whole farm.
     데일: 저기 있어요. 340마력짜리 그리브스 G-340인데, 2년 전에 새 걸로 49만 달러 주고 샀어요. 우리 할아버지가 이 농장 전체를 산 값보다 더 많이 낸 거죠.
@@ -147,14 +147,14 @@
 044. SAM: Tell me what happened, and take your time.
     샘: 무슨 일인지 천천히 말해 주세요.
 
-045. DALE: Ruth says I ramble, so I'll try. December nineteenth, I'm moving grain with her. A light comes on the dashboard. Then a message: "Engine power reduced." She slows down like an old dog.
-    데일: 루스가 말을 늘어놓는다니까 노력해 볼게요. 12월 19일, 저놈으로 곡물을 옮기고 있었어요. 계기판에 불이 하나 들어와요. 그다음 메시지가 떠요. "엔진 출력 감소." 늙은 개처럼 느려지더라고요.
+045. DALE: Ruth says I ramble, so I'll keep it short. December nineteenth, I'm moving grain with her. A light comes on the dashboard. Then a message: "Engine power reduced." She slows down like an old dog.
+    데일: 루스가 내가 말을 늘어놓는다고 하니까 짧게 할게요. 12월 19일, 저놈으로 곡물을 옮기고 있었어요. 계기판에 불이 하나 들어와요. 그다음 메시지가 떠요. "엔진 출력 감소." 늙은 개처럼 느려지더라고요.
 
 046. SAM: That's a derate, where the computer protects the engine by cutting the power.
     샘: 출력 제한이네요. 컴퓨터가 출력을 줄여서 엔진을 보호하는 거예요.
 
-047. DALE: That's what it called it, and then the next morning she won't start at all, with just a code on the screen, error code five-two-one-four.
-    데일: 그렇게 부르더라고요. 그러더니 다음 날 아침엔 아예 시동이 안 걸리고, 화면에 오류 코드 5214만 떠 있어요.
+047. DALE: That's what the screen called it, and then the next morning she won't start at all. There's just a code on the screen, error code five-two-one-four.
+    데일: 화면에도 그렇게 뜨더라고요. 그러더니 다음 날 아침엔 아예 시동이 안 걸리고, 화면에 오류 코드 5214만 떠 있어요.
 
 048. TYLER: What does five-two-one-four mean?
     타일러: 5214는 무슨 뜻이에요?
@@ -180,7 +180,7 @@
 055. DALE: Ask your engineer. I'm just the man who owns it, or that's what they tell me.
     데일: 당신네 엔지니어한테 물어봐요. 난 그냥 명목상 주인일 뿐이니까.
 
-056. SAM: Let's ask her, so Tyler, get Wen on video and point the phone at the screen in the cab.
+056. SAM: Let's ask her. Tyler, get Wen on video and point the phone at the screen in the cab.
     샘: 물어보죠. 타일러, 웬 영상통화 연결해서 운전석 화면 쪽으로 폰 비춰.
 
 057. WEN: I can see it. The screen says five-two-one-four and "Component not authorized." Good afternoon to you, Mr. Amundsen.
@@ -216,7 +216,7 @@
 067. WEN: None taken, and it's Dr. Liu, but I like Mrs. Liu coming from you.
     웬: 괜찮아요. 리우 박사지만, 아먼슨 씨가 부인이라고 하시는 건 좋네요.
 
-068. SAM: Dale, what does this actually cost you, not the part, but the waiting?
+068. SAM: Dale, what does this actually cost you? I don't mean the part, I mean the waiting.
     샘: 데일, 이게 실제로 얼마나 손해예요? 부품 말고 기다리는 거요.
 
 069. DALE: Right now, in February? Not much, because she's out of commission but the ground is frozen anyway. April's a different story. Every day I'm late planting, I lose about a bushel an acre.
@@ -237,16 +237,16 @@
 074. SAM: What's under the tarp in the corner?
     샘: 저 구석 방수포 밑엔 뭐예요?
 
-075. DALE: That's Marge, a nineteen seventy-nine with a hundred and ten horsepower, which my father bought the year I got married.
+075. DALE: That's Marge, a nineteen seventy-nine with a hundred and ten horsepower. My father bought her the year I got married.
     데일: 그건 마지예요. 110마력짜리 1979년식인데, 내가 결혼한 해에 아버지가 산 거예요.
 
 076. TYLER: Does she still run?
     타일러: 아직도 움직여요?
 
-077. DALE: Every time. There's no computer, no screen, and no opinions. She's broken down maybe thirty times in forty-five years, and I fixed her all thirty.
+077. DALE: Every time. There's no computer, no screen, and no opinions. She's broken down maybe thirty times in forty-five years, and I fixed her all thirty times.
     데일: 매번요. 컴퓨터도, 화면도, 고집도 없으니까. 45년 동안 서른 번쯤 고장 났는데, 서른 번 다 내가 고쳤어요.
 
-078. SAM: We have one of those too, a dynamometer we bought used at an auction that we call Old Betsy.
+078. SAM: We have one of those too, a dynamometer we bought used at an auction. We call her Old Betsy.
     샘: 우리한테도 그런 게 하나 있어요. 경매에서 중고로 산 다이너모미터인데, 올드 베치라고 불러요.
 
 079. DALE: Then you understand that old machines are honest. You can argue with them, and they argue back fair.
@@ -261,8 +261,8 @@
 082. WEN: Mr. Amundsen, may I ask whether you actually like the new tractor, apart from this problem?
     웬: 아먼슨 씨, 하나 여쭤봐도 될까요? 이 일 말고, 새 트랙터 자체는 마음에 드세요?
 
-083. DALE: For the life of me, I do. She's smooth, she steers herself with GPS, and she's got a seat that doesn't break my back. She's a great machine, until she isn't. Then I'm at their mercy.
-    데일: 정말이지, 좋아요. 부드럽고, GPS로 혼자 조향하고, 허리 안 아픈 의자도 있고. 훌륭한 기계예요. 안 될 때까지는요. 그다음엔 그 사람들 손에 달린 거죠.
+083. DALE: I do. She's smooth, she steers herself with GPS, and her seat doesn't break my back. She's a great machine until she isn't, and then for the life of me I can't fix her. I'm at their mercy.
+    데일: 좋아요. 부드럽고, GPS로 혼자 조향하고, 의자도 허리 안 아프고. 훌륭한 기계예요. 안 될 때까지는요. 그때부턴 아무리 애써도 내 손으론 못 고쳐요. 그 사람들 손에 달린 거죠.
 
 084. WEN: That is useful, thank you. Sam, the problem is not the technology, which is good. The problem is who holds the key.
     웬: 도움이 되네요, 감사해요. 샘, 문제는 기술이 아니에요. 기술은 좋아요. 문제는 누가 열쇠를 쥐고 있느냐예요.
@@ -300,8 +300,8 @@
 095. DALE: Randy, it's Dale Amundsen again about the G-340, and I've got some people here from Ohio who make motors.
     데일: 랜디, 또 데일 아먼슨이야, G-340 건. 여기 오하이오에서 온 모터 만드는 사람들 있어.
 
-096. RANDY: Hey, Dale, and hello, gentlemen, I know why you're calling and I'm sorry, but the earliest technician I've got is March ninth.
-    랜디: 아, 데일. 안녕하세요, 여러분. 왜 전화하셨는지 알고 죄송한데, 제일 빠른 기술자 일정이 3월 9일이에요.
+096. RANDY: Hey, Dale. Hello, gentlemen. I know why you're calling, and I'm sorry, but the earliest I can get a technician out there is March ninth.
+    랜디: 아, 데일. 안녕하세요, 여러분. 왜 전화하셨는지 알아요. 죄송한데, 기술자를 보낼 수 있는 제일 빠른 날짜가 3월 9일이에요.
 
 097. SAM: Randy, this is Sam Kowalski. Can I ask why it takes five weeks?
     샘: 랜디, 샘 코왈스키예요. 왜 5주나 걸리는지 물어봐도 될까요?
@@ -312,7 +312,7 @@
 099. TYLER: Why not hire more technicians?
     타일러: 기술자를 더 뽑으면 안 돼요?
 
-100. RANDY: I'd love to, but I lost two last year to a pipeline company in North Dakota that pays more, and nobody yells at them about software.
+100. RANDY: I'd love to, but I lost two last year to a pipeline company in North Dakota that pays more, where nobody yells at them about software.
     랜디: 저도 그러고 싶죠. 근데 작년에 두 명을 돈 더 주는 노스다코타 송유관 회사에 뺏겼어요. 거긴 소프트웨어 때문에 소리 들을 일도 없고요.
 
 101. SAM: What does the technician actually do here?
@@ -324,8 +324,8 @@
 103. TYLER: Five weeks of waiting for ten minutes of work.
     타일러: 10분 일하려고 5주 기다리는 거네요.
 
-104. RANDY: Plus the drive. Our rate is a hundred and ninety-five an hour with a two-hour minimum, and the truck is three dollars a mile. So for Dale, it's around nine hundred dollars before he does anything.
-    랜디: 운전 시간도 있고요. 시간당 195달러에 최소 두 시간, 트럭은 마일당 3달러라서, 데일은 아무것도 안 해도 900달러 정도예요.
+104. RANDY: Plus the drive. Our rate is a hundred and ninety-five an hour with a two-hour minimum, and the truck is three dollars a mile. So for Dale, it's around nine hundred dollars before my guy even opens the laptop.
+    랜디: 운전 시간도 있고요. 시간당 195달러에 최소 두 시간, 트럭은 마일당 3달러라서, 데일은 우리 기술자가 노트북을 열기도 전에 900달러쯤 내는 거예요.
 
 105. DALE: For ten minutes with a laptop.
     데일: 노트북으로 10분에.
@@ -354,8 +354,8 @@
 113. SAM: Is there anything faster, any way at all?
     샘: 더 빠른 방법은 없어요? 어떤 방법이든요?
 
-114. RANDY: He could haul it here on a lowboy trailer, since that tractor's too wide for the road. That's about eleven hundred dollars each way. Then I could probably fit it in next week.
-    랜디: 저상 트레일러로 여기까지 끌고 올 수는 있어요. 저 트랙터는 도로에 비해 너무 넓거든요. 편도에 1,100달러쯤인데, 그러면 아마 다음 주에 끼워 넣을 수 있을 거예요.
+114. RANDY: He could haul it here on a lowboy trailer, since that tractor's too wide to drive on the road. That's about eleven hundred dollars each way. Then I could probably fit it in next week.
+    랜디: 저상 트레일러로 여기까지 끌고 올 수는 있어요. 저 트랙터는 도로로 몰고 오기엔 너무 넓거든요. 편도에 1,100달러쯤인데, 그러면 아마 다음 주에 끼워 넣을 수 있을 거예요.
 
 115. DALE: Twenty-two hundred to move a working tractor.
     데일: 멀쩡한 트랙터 옮기는 데 2,200달러라.
@@ -375,11 +375,11 @@
 120. RANDY: It's the farm machinery show, the biggest indoor farm show in the country, and Greaves has a booth the size of a football field. Okay, I've got another angry farmer on line two. Dale, I'll see you March ninth.
     랜디: 농기계 박람회요. 미국에서 제일 큰 실내 농업 박람회인데, 그리브스 부스가 축구장만 해요. 자, 2번 라인에 화난 농부가 또 있어서요. 데일, 3월 9일이요.
 
-121. DALE: March ninth, then, so bye, Randy.
-    데일: 3월 9일이라. 끊어, 랜디.
+121. DALE: March ninth it is, then. Bye, Randy.
+    데일: 그럼 3월 9일이네. 끊어, 랜디.
 
-122. TYLER: That guy is a nice man in a bad system.
-    타일러: 저 사람은 나쁜 시스템 안에 있는 착한 사람이네요.
+122. TYLER: That's a nice guy stuck in a bad system.
+    타일러: 저 사람은 나쁜 시스템에 갇힌 착한 사람이네요.
 
 123. DALE: Randy's a good man, and that's the worst part. You can't even be mad at him properly.
     데일: 랜디는 좋은 사람이에요. 그게 제일 고약하지. 제대로 화낼 수도 없으니까.
@@ -405,7 +405,7 @@
 130. RUTH: Call me Ruth, please. And you look like you eat at gas stations, honey, so take two potatoes.
     루스: 루스라고 해요. 그리고 주유소에서 밥 먹는 사람처럼 보이니까 감자 두 개 가져가요.
 
-131. SAM: Ruth, Dale said you'd explain the rest better than him.
+131. SAM: Ruth, Dale said you'd explain the rest better than he could.
     샘: 루스, 데일이 나머진 루스가 더 잘 설명할 거라고 하던데요.
 
 132. RUTH: I keep the books. Dale fixes things and I count things, and I'll tell you what the books say: the tractor is a symptom, not the disease.
@@ -456,8 +456,8 @@
 147. HANK: Don't laugh. Three hundred thousand farmers walk past those bathrooms, and Greaves brings every executive they've got.
     행크: 웃지 마요. 그 화장실 앞을 농부 30만 명이 지나가요. 그리고 그리브스는 임원이란 임원은 다 데려와요.
 
-148. RUTH: Here's pie, made with rhubarb from our garden that's been frozen since June. Eat it while it's warm.
-    루스: 파이요. 6월부터 얼려 둔 우리 텃밭 대황으로 만든 거예요. 따뜻할 때 드세요.
+148. RUTH: Here's pie, made with rhubarb from our garden. It's been in the freezer since June. Eat it while it's warm.
+    루스: 파이요. 우리 텃밭 대황으로 만든 건데, 6월부터 얼려 뒀던 거예요. 따뜻할 때 드세요.
 
 149. SAM: Thank you, Ruth. Tyler, how fast do you think we can build a booth?
     샘: 고마워요, 루스. 타일러, 부스 얼마나 빨리 만들 수 있어?

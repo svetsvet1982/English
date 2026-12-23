@@ -49,19 +49,19 @@
     벤: 솔직히? 10년 동안 본 증인 중에 옷은 제일 못 입고 제일 정직했어. 모를 땐 "모르겠다"고 했고, 했을 땐 "제가 했다"고 했지. 펠은 이의를 이백 번 제기했고.
 
 012. SAM: And Martin's emails? The ones Kevin showed me in the parking lot. Are they officially in the record now, or do we still have to fight for them?
-    샘: 그리고 마틴 이메일들은? 케빈이 주차장에서 보여 준 거. 이제 공식적으로 기록에 들어간 거야, 아니면 아직 싸워야 해?
+    샘: 그리고 마틴 이메일들은요? 케빈이 주차장에서 보여 준 거요. 이제 공식적으로 기록에 들어간 거예요, 아니면 아직 싸워야 해요?
 
 013. BEN: Kevin's lawyer produced them on the twelfth, and Calloway's lawyers said they were "taken out of context," so I asked them for the context, and they didn't have any.
     벤: 케빈 변호사가 12일에 제출했어. 캘러웨이 변호사들은 "맥락에서 벗어났다"고 하더라. 그래서 맥락을 달라고 했더니 하나도 없더라고.
 
 014. SAM: And what about Victoria? Do you think she'll be honest today?
-    샘: 그럼 빅토리아는? 오늘 정직할 것 같아?
+    샘: 그럼 빅토리아는요? 오늘 정직할 것 같아요?
 
-015. BEN: Victoria will be careful, and careful people say "I don't recall" and "to the best of my knowledge," which isn't lying, it's a fence, and my job is to find the hole in the fence.
+015. BEN: Victoria will be careful, and careful people say "I don't recall" and "to the best of my knowledge." That isn't lying, it's a fence, and my job is to find the hole in the fence.
     벤: 빅토리아는 조심할 거야. 조심하는 사람들은 "기억나지 않습니다", "제가 아는 한"이라고 해. 거짓말이 아니라 울타리야. 내 일은 그 울타리의 구멍을 찾는 거고.
 
 016. SAM: And do you actually have a hole, Ben?
-    샘: 그래서 진짜 구멍 찾았어, 벤?
+    샘: 그래서 진짜 구멍 찾았어요, 벤?
 
 017. BEN: I have two of them, Exhibit forty-one and Exhibit forty-two. Don't look at the folder, she's coming in.
     벤: 두 개 있어. 증거물 41번이랑 42번. 폴더 쳐다보지 마. 그 사람 들어온다.
@@ -69,7 +69,7 @@
 018. VICTORIA: Good morning, Mr. Adler, and good morning to you too, Sam.
     빅토리아: 좋은 아침이에요, 애들러 변호사님. 샘도 좋은 아침이에요.
 
-019. SAM: Good morning, Victoria, and it's been a while since the coffee.
+019. SAM: Good morning, Victoria. It's been a while since that coffee.
     샘: 좋은 아침이에요, 빅토리아. 그 커피 이후로 오랜만이네요.
 
 020. VICTORIA: You look tired, Sam. Is that the heat or the lawsuit?
@@ -223,7 +223,7 @@
     벤: 그리고 답장엔 뭐라고 쓰셨습니까?
 
 070. VICTORIA: "Great news. Make sure legal has looked at everything before launch."
-    빅토리아: "좋은 소식이네요. 출시 전에 법무팀이 전부 검토하게 하세요."
+    빅토리아: "좋은 소식이네요. 출시 전에 법무팀이 전부 검토했는지 확인하세요."
 
 071. BEN: Do you recognize this email, Ms. Lang?
     벤: 이 이메일을 알아보시겠습니까, 랭 증인?
@@ -355,13 +355,13 @@
     샘: 펠 변호사가 저랑 얘기하지 말라고 아주 분명히 했잖아요.
 
 114. VICTORIA: Mr. Pell bills nine hundred dollars an hour to tell me what I shouldn't do. He's in the restroom, and he takes his phone, so we have about four minutes.
-    빅토리아: 펠 변호사는 시간당 900달러 받고 나한테 하지 말아야 할 걸 말해 줘요. 지금 폰 들고 화장실에 있으니까 4분쯤 있어요.
+    빅토리아: 펠 변호사는 시간당 900달러 받고 저한테 하지 말아야 할 걸 말해 줘요. 지금 폰 들고 화장실에 갔으니까 4분쯤 있어요.
 
-115. SAM: Then I'll say one thing, which is that I'm not going to ask you about the case.
+115. SAM: Then I'll say one thing. I'm not going to ask you about the case.
     샘: 그럼 하나만 말할게요. 사건에 대해선 안 물을 거예요.
 
 116. VICTORIA: Thank you, Sam, I appreciate that.
-    빅토리아: 고마워요, 샘. 그건 고맙네요.
+    빅토리아: 고마워요, 샘. 그렇게 말해 줘서요.
 
 117. SAM: But I am going to ask you about the coffee. In 2024, you told me everything is a negotiation, even the coffee. Is this a negotiation?
     샘: 근데 커피에 대해선 물을게요. 2024년에 모든 게 협상이라고 했잖아요. 커피까지도. 이것도 협상이에요?
@@ -372,7 +372,7 @@
 119. SAM: Did you want to know back then, Victoria, in March?
     샘: 그때, 3월에, 알고 싶었어요, 빅토리아?
 
-120. VICTORIA: I'll tell you something true, and then I'll deny I said it: in a company like mine, the people who ask questions don't get promoted, the people who deliver get promoted.
+120. VICTORIA: I'll tell you something true, and then I'll deny I said it. In a company like mine, the people who ask questions don't get promoted. The people who deliver do.
     빅토리아: 사실 하나 말해 줄게요. 그러고 나서 그런 말 안 했다고 할 거예요. 우리 같은 회사에선 질문하는 사람은 승진 못 해요. 결과를 내는 사람이 승진하죠.
 
 121. SAM: And you delivered, ahead of schedule, I assume.
@@ -385,7 +385,7 @@
     샘: 전 소송에, 흠집 내기 캠페인에, 우리 CTO 아버지가 선전에서 전화 받는 일까지 겪었어요.
 
 124. VICTORIA: I didn't do that, Sam.
-    빅토리아: 그건 내가 한 거 아니에요, 샘.
+    빅토리아: 그건 제가 한 거 아니에요, 샘.
 
 125. SAM: Did you ever ask who did it?
     샘: 누가 했는지 물어본 적은 있어요?
@@ -409,7 +409,7 @@
     영상 기사: 오전 11시 52분, 기록을 재개합니다.
 
 132. BEN: Ms. Lang, before the break, you asked to read Exhibit forty-two again. Is there anything about your earlier answers you'd like to correct?
-    벤: 랭 증인, 휴식 전에 증거 42번을 다시 읽고 싶다고 하셨죠. 앞서 한 답변 중 정정하고 싶은 게 있습니까?
+    벤: 랭 증인, 휴식 전에 증거물 42번을 다시 읽고 싶다고 하셨죠. 앞서 한 답변 중 정정하고 싶은 게 있습니까?
 
 133. VICTORIA: One thing. Earlier I said I understood "Dayton package" to mean Mr. Doyle's experience. That was my assumption at the time. I never verified it. I want the record to say I never verified it.
     빅토리아: 하나 있습니다. 앞서 "데이턴 패키지"를 도일 씨의 경험이라는 뜻으로 이해했다고 했습니다. 그건 그때 제 추정이었습니다. 확인한 적은 없습니다. 확인한 적이 없다는 걸 기록에 남기고 싶습니다.
@@ -418,7 +418,7 @@
     펠: 랭 부사장님, 제 조언은...
 
 135. VICTORIA: I know what you'd advise, Gordon. I'm under oath.
-    빅토리아: 뭘 권고할지 알아요, 고든. 난 선서했어요.
+    빅토리아: 뭘 권고할지 알아요, 고든. 전 선서했어요.
 
 136. BEN: Thank you, Ms. Lang, and I have no further questions at this time.
     벤: 감사합니다, 랭 증인. 지금은 더 질문 없습니다.

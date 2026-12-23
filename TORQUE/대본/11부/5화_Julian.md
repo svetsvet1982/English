@@ -39,7 +39,7 @@
 008. JULIAN: Then we'd better use the time well. Walk me around first, because I never invest in a factory I haven't walked.
     줄리언: 그럼 시간을 잘 써야겠네요. 먼저 한 바퀴 보여 주세요, 걸어 보지 않은 공장엔 투자 안 하거든요.
 
-009. TYLER: This way, where that's the drill line on three shifts. It's doing twenty-two thousand a week right now for the Hammerline order, which was thirty thousand motors in two weeks.
+009. TYLER: This way. That's the drill line over there, running three shifts. It's doing twenty-two thousand a week right now for the Hammerline order, which was thirty thousand motors in two weeks.
     타일러: 이쪽이요, 저게 3교대로 도는 드릴 라인이에요. 해머라인 주문 때문에 지금 주당 2만 2천 개씩 만드는데, 2주에 모터 3만 개였어요.
 
 010. JULIAN: Thirty thousand in two weeks, and did you actually make it?
@@ -61,7 +61,7 @@
     얼: 커피랑 담배랑 부러진 접이식 의자 냄새지.
 
 016. JULIAN: And somebody's casserole, every single time.
-    줄리언: 그리고 누군가의 캐서롤, 매번이요.
+    줄리언: 그리고 꼭 누군가 가져온 캐서롤도 있죠, 매번요.
 
 017. GLORIA: Okay, you two can be friends later. Julian, I'm Gloria, and I count the money. Did you bring the paper?
     글로리아: 좋아, 둘이 친구 하는 건 나중에. 줄리언, 난 돈 세는 글로리아야. 서류 가져왔어?
@@ -97,12 +97,12 @@
     얼: 그건 그냥 타이어 나오는 모레인 얘기네.
 
 028. JULIAN: Every town in Ohio has one, and I decided I'd never lose by being slow. That's all the line means. It's not a philosophy, it's a scar.
-    줄리언: 오하이오 도시마다 하나씩 있죠. 저는 느려서 지는 일은 절대 없게 하자고 결심했어요. 그 말 뜻은 그게 다예요, 철학이 아니라 흉터니까요.
+    줄리언: 오하이오 도시마다 하나씩 있죠. 저는 느려서 지는 일은 절대 없게 하자고 결심했어요. 그 말 뜻은 그게 다예요. 철학이 아니라 흉터예요.
 
 029. WEN: Scars are useful. They tell you where you were hurt, but they don't always tell you where to go.
-    웬: 흉터는 쓸모 있어요, 어디를 다쳤는지 알려 주니까요. 어디로 가야 하는지는 늘 알려 주지 않지만요.
+    웬: 흉터는 쓸모 있어요, 어디를 다쳤는지 알려 주니까요. 어디로 가야 하는지까지 늘 알려 주진 않지만요.
 
-030. JULIAN: Dr. Liu, I was hoping you'd be here, since you're the one I have to convince, aren't you?
+030. JULIAN: Dr. Liu, I was hoping you'd be here. You're the one I have to convince, aren't you?
     줄리언: 리우 박사님, 계시길 바랐어요. 제가 설득해야 하는 사람이 박사님이죠?
 
 031. WEN: You don't have to convince me, you just have to read page three to me, out loud.
@@ -130,7 +130,7 @@
     줄리언: 알겠어요, 뭐든 적어 두는 회사가 좋아요.
 
 039. GLORIA: Then you're going to love this one. Conference room, now, and Lily, close the door on your way out.
-    글로리아: 그럼 여기 엄청 좋아하겠네. 지금 회의실로 가자. 릴리, 나가면서 문 닫아.
+    글로리아: 그럼 이건 엄청 마음에 들겠네. 지금 회의실로 가자. 릴리, 나가면서 문 닫아.
 
 040. LILY: Yes, Ms. Banks.
     릴리: 네, 뱅크스 씨.
@@ -195,8 +195,8 @@
 060. SAM: So with three seats, what can the board do?
     샘: 그럼 세 자리면 이사회가 뭘 할 수 있어요?
 
-061. GLORIA: It approves the budget and hires or fires the CEO, which is you, Sam, and it approves a sale or new debt. The board is the boss of the CEO, and in this deal, Julian's people are the boss of the board.
-    글로리아: 예산 승인하고 CEO 채용이나 해고, 그게 너야, 샘. 매각이나 새 부채도 승인하고. 이사회가 CEO의 상사인데, 이 거래에선 줄리언 쪽 사람들이 이사회의 상사야.
+061. GLORIA: It approves the budget, it hires or fires the CEO, which is you, Sam, and it approves a sale or new debt. The board is the boss of the CEO, and in this deal, Julian's people are the boss of the board.
+    글로리아: 예산을 승인하고, CEO를 뽑거나 자르지. 그 CEO가 너야, 샘. 매각이나 새 부채도 승인하고. 이사회가 CEO의 상사인데, 이 거래에선 줄리언 쪽 사람들이 이사회의 상사야.
 
 062. SAM: So with three seats, Julian could fire me from my own company.
     샘: 그러니까 세 자리면 줄리언이 내 회사에서 날 해고할 수 있다는 거네요.
@@ -231,7 +231,7 @@
 072. WEN: Then every venture deal in America has a lid.
     웬: 그럼 미국 벤처 거래엔 다 뚜껑이 있는 거네요.
 
-073. GLORIA: And there's more, a liquidation preference of two times, which means if the company is sold, Julian gets sixty million back before anybody else gets a dollar.
+073. GLORIA: And there's more: a liquidation preference of two times. That means if the company is sold, Julian gets sixty million back before anybody else gets a dollar.
     글로리아: 그리고 더 있어, 2배 청산 우선권. 회사가 팔리면 다른 누가 1달러라도 받기 전에 줄리언이 6천만을 먼저 가져간다는 거야.
 
 074. TYLER: Two times? He puts in thirty and takes out sixty?
@@ -258,14 +258,14 @@
 081. SAM: I understand that. Ben, are you still on the line?
     샘: 이해해요. 벤, 아직 듣고 있어요?
 
-082. BEN: I'm here, and I've been quiet because Gloria explained it better than I would have. One thing is the Wyatt loan. Any change of more than twenty-five percent needs ninety days' notice to Commerce, and eighteen percent is under, but a drag-along sale isn't.
-    벤: 있어. 글로리아가 나보다 설명을 잘해서 조용히 있었어. 하나는 와이엇 대출인데, 25퍼센트 넘는 지분 변동은 상무부에 90일 전 통지가 필요해. 18퍼센트는 그 아래지만, 동반매도로 인한 매각은 아니야.
+082. BEN: I'm here, and I've been quiet because Gloria explained it better than I would have. One thing: the Wyatt loan. Any ownership change over twenty-five percent needs ninety days' notice to Commerce, and eighteen percent is under, but a drag-along sale isn't.
+    벤: 있어. 글로리아가 나보다 설명을 잘해서 조용히 있었어. 하나 걸리는 건 와이엇 대출이야. 25퍼센트 넘는 지분 변동은 상무부에 90일 전 통지가 필요해. 18퍼센트는 그 아래지만, 동반매도로 인한 매각은 아니야.
 
 083. JULIAN: Of course, we'd honor any government notice.
     줄리언: 정부 통지는 당연히 지킬 거예요.
 
 084. BEN: I know you would, and I'm just saying out loud that Washington has a seat at this table too, even if it's in the back.
-    벤: 그럴 거 알아. 그냥 뒷자리라도 이 테이블에 워싱턴 자리도 있다는 걸 소리 내서 말하는 거야.
+    벤: 그럴 거 알아. 뒷자리이긴 해도 이 테이블엔 워싱턴 자리도 있다는 걸 그냥 소리 내서 말해 두는 거야.
 
 085. GLORIA: Julian, I need to step outside with my team. Are you okay alone with the coffee?
     글로리아: 줄리언, 우리 팀이랑 잠깐 나가 있어야겠어. 커피랑 혼자 있어도 괜찮지?
@@ -282,7 +282,7 @@
 089. SAM: The door's closed, okay. Gloria first, because you've been quiet about what you actually think.
     샘: 문 닫았어요. 좋아요, 글로리아 먼저. 진짜 생각은 아직 말 안 했잖아요.
 
-090. GLORIA: I think we should take Julian's money, not this deal, but his money.
+090. GLORIA: I think we should take Julian's money. Not this deal, but his money.
     글로리아: 줄리언 돈은 받아야 한다고 생각해. 이 조건 말고, 그 사람 돈은.
 
 091. WEN: I think we shouldn't take anybody's money.
@@ -292,7 +292,7 @@
     샘: 좋아요, 나왔네. 글로리아, 왜요?
 
 093. GLORIA: Because on May seventeenth eleven companies called in one morning, and because Hammerline wanted thirty thousand drills in two weeks, and we did it with Saturdays and breakfast. We can't do that every month, baby, so we need a second building.
-    글로리아: 5월 17일에 회사 열한 곳이 오전 한나절에 전화했고, 해머라인이 2주에 드릴 3만 개를 원해서 우린 토요일 근무랑 아침밥으로 해냈으니까. 그걸 매달 할 순 없어, 얘. 그러니까 두 번째 건물이 필요해.
+    글로리아: 5월 17일에 회사 열한 곳이 오전에만 전화했고, 해머라인이 2주에 드릴 3만 개를 원해서 우린 토요일 근무랑 아침밥으로 해냈으니까. 그걸 매달 할 순 없어, 얘. 그러니까 두 번째 건물이 필요해.
 
 094. SAM: Doug likes us. Can't Doug at the bank lend us more?
     샘: 더그는 우릴 좋아하잖아요. 은행의 더그가 더 빌려줄 수는 없어요?
@@ -303,26 +303,26 @@
 096. SAM: And what about the Wyatt money, the twenty-five million from Commerce?
     샘: 와이엇 돈은요, 상무부에서 받은 2,500만이요?
 
-097. GLORIA: It's spent. Twenty-five million went on the second drone line and the fan line, and it's in the machines out there. And it's a loan, which we pay back with interest.
+097. GLORIA: It's spent. Twenty-five million went into the second drone line and the fan line, and it's in the machines out there. And it's a loan, which we pay back with interest.
     글로리아: 다 썼어. 2,500만은 두 번째 드론 라인이랑 팬 라인에 들어가서 저기 기계 속에 있어. 그리고 대출이니까 이자까지 갚아야 해.
 
 098. SAM: Wen, it's your turn.
     샘: 웬, 웬 차례예요.
 
-099. WEN: Every investor smiles on the first day, but in five years every investor wants the same thing, an exit, a sale, somebody bigger. That's not cruelty, that's the job, and Julian said it himself, that he can't be sentimental.
+099. WEN: Every investor smiles on the first day, but in five years every investor wants the same thing: an exit, a sale, somebody bigger. That's not cruelty, that's the job, and Julian said it himself. He can't be sentimental.
     웬: 투자자는 첫날엔 다 웃지만, 5년 뒤엔 다 같은 걸 원해요. 엑시트, 매각, 더 큰 누군가요. 그건 잔인한 게 아니라 그 사람들 일이에요. 줄리언이 직접 감상적일 수 없다고 했잖아요.
 
 100. SAM: He did say that, yes.
     샘: 그렇게 말했죠, 네.
 
-101. WEN: Kevin took our code to a company like that, and Calloway tried to buy us twice, and Orbis tried to rent us. Now a man with a seatbelt wants three chairs, when I came here because nobody told me what to build.
+101. WEN: Kevin took our code to a company like that, and Calloway tried to buy us twice, and Orbis tried to rent us. Now a man with a seatbelt wants three chairs, and I came here because nobody told me what to build.
     웬: 케빈은 그런 회사로 우리 코드를 가져갔고, 캘러웨이는 두 번 우릴 사려 했고, 오비스는 빌리려 했어요. 이제 안전벨트 맨 남자가 의자 세 개를 원하는데, 저는 아무도 뭘 만들지 정해 주지 않아서 여기 온 거예요.
 
 102. GLORIA: Wen, honey, nobody's going to tell you what to build.
     글로리아: 웬, 얘, 아무도 너한테 뭘 만들라고 안 해.
 
 103. WEN: Three seats out of five can tell Sam to stop, and that's the same thing.
-    웬: 다섯 중 세 자리면 대표님한테 멈추라고 할 수 있고, 그게 같은 거예요.
+    웬: 다섯 중 세 자리면 대표님한테 멈추라고 할 수 있어요. 그거나 그거나 똑같아요.
 
 104. EARL: Can a man with no stock say something here?
     얼: 주식 하나 없는 사람이 한마디 해도 되나?
@@ -361,7 +361,7 @@
     샘: 그럼 전부 다 거절해야 한다고 생각하세요?
 
 116. STAN: I didn't say that. In 1982, the union took a pay cut to keep Moraine open. We gave up something to keep something, and the trick was knowing which part you can't give.
-    스탠: 그렇게 말 안 했다. 1982년에 노조가 모레인 문 안 닫게 하려고 임금을 깎았어. 뭘 지키려고 뭘 내준 거지. 요령은 어떤 부분은 절대 못 내주는지 아는 거였고.
+    스탠: 그렇게 말 안 했다. 1982년에 노조가 모레인 문 안 닫게 하려고 임금을 깎았어. 뭘 지키려고 뭘 내준 거지. 요령은 어느 부분만큼은 절대 못 내주는지 아는 거였고.
 
 117. SAM: And which part is that?
     샘: 그게 어떤 부분인데요?
@@ -378,7 +378,7 @@
 121. GLORIA: Well, what did Stan say?
     글로리아: 그래서, 스탠이 뭐래?
 
-122. SAM: He said Julian can have pie, but I drive home. Okay, here's what we're going to do: Wen, you write down the things we can never give, Gloria, you write down the number we need, and I'll do the talking.
+122. SAM: He said Julian can have pie, but I drive home. Okay, here's what we're going to do. Wen, you write down the things we can never give. Gloria, you write down the number we need, and I'll do the talking.
     샘: 줄리언한테 파이는 줘도 되는데 운전은 내가 한대요. 좋아요, 이렇게 하죠. 웬은 우리가 절대 못 내주는 걸 적고, 글로리아는 우리한테 필요한 숫자를 적어요. 말은 내가 할게요.
 
 123. WEN: I already wrote it, in four lines.
@@ -388,7 +388,7 @@
     글로리아: 나도 벌써 적었어. 숫자 하나, 여전히 3천만. 돈 덜 받고 싶은 게 아니라 더 좋은 조건을 원하는 거야, 얘.
 
 125. SAM: Then let's go back in, and let's do it slowly.
-    샘: 그럼 다시 들어가죠, 천천히 하죠.
+    샘: 그럼 다시 들어가죠. 천천히 해요.
 
 126. JULIAN: That was forty minutes, and I finished two cups from the goose. I think it's starting to like me.
     줄리언: 40분 걸렸네요. 거위 커피 두 잔 마셨는데, 날 좋아하기 시작한 것 같아요.
@@ -397,7 +397,7 @@
     샘: 줄리언, 우리 당신 돈 3천만 전부 원해요, 근데 이 조건으론 안 돼요. 우리가 할 수 있는 걸 천천히 말할게요. 내 회사고, 우리 아버지가 안락의자에서 지켜보고 계시니까.
 
 128. JULIAN: Go ahead. Slow is fine, and I'll pretend it's a strategy.
-    줄리언: 하세요, 천천히 괜찮아요. 그게 전략인 척할게요.
+    줄리언: 하세요, 천천히 해도 괜찮아요. 그게 전략인 척할게요.
 
 129. SAM: First, you get one board seat, you personally, not two seats and nobody you pick. The board stays five, but the other two seats go to people Wen and I choose, and Earl will help.
     샘: 첫째, 이사회 한 자리, 당신 본인이요. 두 자리도 아니고 당신이 고르는 사람도 아니에요. 이사회는 다섯 명으로 하되, 나머지 두 자리는 웬이랑 내가 고르고, 얼이 도울 거예요.
@@ -405,7 +405,7 @@
 130. JULIAN: That's a minority stake with no control, then.
     줄리언: 그럼 통제권 없는 소수 지분이네요.
 
-131. SAM: That's right. Second, the protective provisions go down to two. You can block any new shares that would rank above yours, and any change to your own rights. That's it, with no veto on the budget, my salary, or a sale.
+131. SAM: That's right. Second, the protective provisions go down to two. You can block any new shares that would rank above yours, and any change to your own rights. That's it. There's no veto on the budget, my salary, or a sale.
     샘: 맞아요. 둘째, 보호 조항은 두 개로 줄여서, 당신 것보다 우선하는 신주 발행이랑 당신 권리 변경만 막을 수 있어요. 그게 다고, 예산이나 내 연봉이나 매각엔 거부권 없어요.
 
 132. JULIAN: And what about the licensing clause, number five, which my partners love?
@@ -420,8 +420,8 @@
 135. JULIAN: You're taking away every reason I have to sleep at night.
     줄리언: 내가 밤에 잘 이유를 다 빼앗아 가는군요.
 
-136. SAM: Fourth, and this one's not negotiable, someday I want to give part of this company to the people who work in it, through a real employee ownership plan. Whatever we sign today can't block that, up to thirty percent, written in.
-    샘: 넷째, 이건 협상 대상이 아닌데, 언젠가 제대로 된 종업원 지주제로 이 회사 일부를 여기서 일하는 사람들한테 주고 싶어요. 오늘 뭘 서명하든 최대 30퍼센트까지는 그걸 막으면 안 되고, 명시해야 해요.
+136. SAM: Fourth, and this one's not negotiable: someday I want to give part of this company to the people who work in it, through a real employee ownership plan. Whatever we sign today can't block that, up to thirty percent, and it's written in.
+    샘: 넷째, 이건 협상 대상이 아닌데, 언젠가 제대로 된 종업원 지주제로 이 회사 일부를 여기서 일하는 사람들한테 주고 싶어요. 오늘 뭘 서명하든 최대 30퍼센트까지는 그걸 막을 수 없고, 그 내용은 문서에 명시해요.
 
 137. EARL: Sam, you never told me that, not once in nine years.
     얼: 샘, 그 얘긴 9년 동안 나한테 한 번도 안 했잖아.
@@ -445,7 +445,7 @@
     줄리언: 농부요. 당신은 농부처럼 협상해요, 샘. 열여섯 살 때 할아버지 이웃이 그렇게 중고 픽업트럭을 팔았는데, 아직도 그 사람이 이겼다고 생각해요.
 
 144. SAM: I learned from a farmer in Iowa named Dale, and he'd say thank you.
-    샘: 데일이라는 아이오와 농부한테 배웠어요. 고맙다고 할 거예요.
+    샘: 데일이라는 아이오와 농부한테 배웠어요. 그분이 들으면 고맙다고 할 거예요.
 
 145. JULIAN: Eleven percent, with one seat, two provisions, one times, no drag, and the employee carve-out, and that's my final number.
     줄리언: 11퍼센트에, 한 자리, 조항 두 개, 1배, 동반매도 없음, 그리고 직원 지분 예외. 그게 제 최종 숫자예요.
@@ -459,7 +459,7 @@
 148. BEN: I heard, and I'm drafting already. Nice farming, Sam.
     벤: 들었어, 벌써 초안 쓰고 있어. 농사 잘 지었다, 샘.
 
-149. SAM: Here, with a black pen, and it's signed. It's five forty-four, Julian, and I have one minute to get to my truck.
+149. SAM: Here, in black pen, and it's signed. It's five forty-four, Julian, and I have one minute to get to my truck.
     샘: 여기요, 검은 펜으로 서명했어요. 5시 44분이니까, 줄리언, 트럭까지 1분 남았어요.
 
 150. JULIAN: Then go home, Sam. Speed is a strategy, and so is keeping a promise to your wife, and I'm starting to think they're the same thing.

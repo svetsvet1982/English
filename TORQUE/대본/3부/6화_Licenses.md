@@ -127,7 +127,7 @@
     샘: "CFO랑 얘기해 볼게요."
 
 038. GLORIA: Good boy, and what if they ask for a miracle?
-    글로리아: 착하네. 그럼 기적을 요구하면?
+    글로리아: 옳지, 잘했어. 그럼 기적을 요구하면?
 
 039. SAM: Then Wen says "physics doesn't negotiate."
     샘: 그럼 웬이 "물리학은 협상 안 해요"라고 하겠죠.
@@ -243,7 +243,7 @@
 076. HELEN: Frank says that to everybody. The question is how big a share we give the second source, whether it's ten percent or thirty, and who that second source should be.
     헬렌: 프랭크는 그 말을 모두한테 해요. 문제는 두 번째 공급처에 10퍼센트를 줄지 30퍼센트를 줄지, 그리고 그 두 번째 공급처가 누구여야 하는지예요.
 
-077. WEN: Who else is there, when I know every company that makes small ferrite motors in North America? It's a very short list, and most of the names on it have fewer than twenty employees.
+077. WEN: Who else is there? I know every company that makes small ferrite motors in North America. It's a very short list, and most of the names on it have fewer than twenty employees.
     웬: 다른 누가 있는데요? 북미에서 소형 페라이트 모터 만드는 회사는 제가 다 알아요. 명단이 아주 짧고, 대부분 직원이 스무 명도 안 돼요.
 
 078. HELEN: That's not something I can discuss, but you're not the only company that walked into this room today with an answer to our magnet problem.
@@ -265,7 +265,7 @@
     샘: 그럼 CFO랑 얘기해 보겠다고 하겠죠.
 
 084. HELEN: Ha, Frank, did you teach him that?
-    헬렌: 하, 프랭크, 저 말 당신이 가르쳤어요?
+    헬렌: 하, 프랭크, 저 말 프랭크가 가르쳤어요?
 
 085. FRANK: His CFO taught him that, and her name's Gloria. I've never met her, and I'm already scared of her.
     프랭크: 저 사람 CFO가 가르쳤어요. 이름이 글로리아래요. 한 번도 못 만났는데 벌써 무서워요.
@@ -291,7 +291,7 @@
 092. HELEN: Then show me. Thank you both, that was a good fourteen minutes, and Frank will be in touch.
     헬렌: 그럼 보여 주세요. 두 분 다 고마워요. 좋은 14분이었어요. 프랭크가 연락드릴 거예요.
 
-093. TYLER: Is that it, and did we win?
+093. TYLER: Is that it? Did we win?
     타일러: 이게 끝이에요? 이긴 거예요?
 
 094. FRANK: Not in here, we'll talk outside. Go wait by the elevator, and I'll be out in ten.
@@ -351,13 +351,13 @@
 112. WEN: He said it on purpose. He wanted us to hear it.
     웬: 일부러 말한 거예요. 우리가 듣길 원했어요.
 
-113. SAM: Why would he do that, and why tell us?
+113. SAM: Why would he do that? Why tell us?
     샘: 왜 그러겠어요? 왜 우리한테 말해요?
 
 114. WEN: Because he thinks we can't do anything about it, and a man who thinks he's safe likes to show off.
     웬: 우리가 아무것도 못 한다고 생각하니까요. 자기가 안전하다고 생각하는 사람은 자랑하고 싶어 해요.
 
-115. TYLER: "Something new, you'll hear about it soon," is just what Victoria said in January, that there'd be something we won't like in the spring.
+115. TYLER: "Something new, you'll hear about it soon." That's just like what Victoria said in January, that there'd be something in the spring we wouldn't like.
     타일러: "새로운 거, 곧 듣게 될 거다"라니, 1월에 빅토리아가 한 말이랑 똑같잖아요. 봄에 우리가 안 좋아할 게 나올 거라고.
 
 116. SAM: It's not spring anymore, it's almost July. Whatever it is, it's late.
@@ -384,8 +384,8 @@
 123. SAM: Right now I can't think about Calloway. I have one customer, one fifteen-minute meeting, and a woman named Helen who never smiles.
     샘: 지금은 캘러웨이 생각할 여유가 없어요. 고객 하나, 15분짜리 회의 하나, 그리고 절대 안 웃는 헬렌이라는 사람이 있어요.
 
-124. WEN: She smiled once, when Tyler asked for it in plain English, very small and on the left side.
-    웬: 한 번 웃었어요. 타일러가 쉽게 말해 달라고 했을 때요. 아주 살짝, 왼쪽으로.
+124. WEN: She smiled once, when Tyler asked for plain English. It was very small, and only on the left side.
+    웬: 한 번 웃었어요. 타일러가 쉽게 말해 달라고 했을 때요. 아주 살짝, 왼쪽으로만요.
 
 125. TYLER: I made a vice president smile. Put that on my review.
     타일러: 제가 부사장님을 웃게 했네요. 인사 평가에 넣어 주세요.
@@ -417,13 +417,13 @@
 134. FRANK: You get thirty days for a full PPAP, approved by Brenner's quality team and signed off by Rachel. That's July eighteenth.
     프랭크: 브레너 품질팀 승인에 레이철 최종 서명까지 받은 완전한 PPAP를 30일 안에요. 7월 18일이에요.
 
-135. TYLER: Thirty days, when Rachel said that's impossible?
-    타일러: 30일이요? 레이철은 그게 불가능하다고 했잖아요.
+135. TYLER: Thirty days? Rachel basically said that's impossible.
+    타일러: 30일이요? 레이철은 그게 사실상 불가능하다고 했잖아요.
 
 136. FRANK: Rachel said it's never been done. That's not the same thing, and Helen likes that difference.
     프랭크: 레이철은 한 번도 해낸 적이 없다고 했죠. 그건 같은 말이 아니고, 헬렌은 그 차이를 좋아해요.
 
-137. SAM: And what if we don't make it, even if we're late by one day?
+137. SAM: And what if we don't make it? What if we're even one day late?
     샘: 그럼 못 맞추면요? 하루라도 늦으면요?
 
 138. FRANK: Then the three-year contract goes to the other option, and you keep the bridge order, deliver forty thousand motors, and go back to washing machines, with no hard feelings.
@@ -438,8 +438,8 @@
 141. SAM: I don't know. I've never done a PPAP, and nobody at Ferrox has. But I know we'll try harder than anybody you've ever hired.
     샘: 모르겠어요. PPAP 해 본 적이 없고, Ferrox엔 해 본 사람이 아무도 없어요. 근데 이사님이 써 본 누구보다 열심히 할 거라는 건 알아요.
 
-142. FRANK: Helen would like that answer, "I don't know," so you learned fast.
-    프랭크: 헬렌이 좋아할 대답이네. "모르겠다." 빨리 배우네요.
+142. FRANK: "I don't know." Helen would like that answer. You learn fast.
+    프랭크: "모르겠다." 헬렌이 좋아할 대답이네. 빨리 배우네요.
 
 143. SAM: I had a good teacher, several of them, actually.
     샘: 좋은 선생님이 있었어요. 사실 여러 명이요.

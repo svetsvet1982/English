@@ -18,7 +18,7 @@
 001. SAM: I didn't know Illinois had this much snow in early December. Back home, we usually get gray skies and a little ice until after Christmas.
     샘: 일리노이에 12월 초에 눈이 이렇게 많이 오는 줄 몰랐어요. 우리 동네는 보통 크리스마스 지날 때까진 흐린 하늘에 얼음 조금이 다인데.
 
-002. WEN: It's lake-effect snow, which happens when the cold air moves across Lake Michigan and picks up moisture, and I can draw you a diagram.
+002. WEN: It's lake-effect snow, which happens when the cold air moves across Lake Michigan and picks up moisture. I can draw you a diagram.
     웬: 호수 효과 눈이에요. 찬 공기가 미시간 호수를 지나면서 수분을 머금는 거죠. 그림 그려 드릴 수 있어요.
 
 003. SAM: Please don't draw me a diagram before coffee. My brain doesn't do weather science until at least nine.
@@ -39,7 +39,7 @@
 008. WEN: That's worse, Sam, and you know it.
     웬: 그게 더 나빠요, 샘. 알잖아요.
 
-009. MARK: Good morning, you must be the Ferrox team, and I'm Mark Ellison, who'll be running your system test today.
+009. MARK: Good morning, you must be the Ferrox team. I'm Mark Ellison, and I'll be running your system test today.
     마크: 안녕하세요. Ferrox 팀이시죠. 마크 엘리슨입니다. 오늘 시스템 시험을 진행할 거예요.
 
 010. SAM: I'm Sam Kowalski, and this is Dr. Wen Liu, our CTO. Thanks for fitting us in.
@@ -60,13 +60,13 @@
 015. MARK: Everybody says that. Then their system fails, and suddenly they're experts on how my equipment is wrong and how their bike is perfect.
     마크: 다들 그렇게 말해요. 그러다 시스템이 떨어지면 갑자기 제 장비가 왜 틀렸고 자기 자전거가 왜 완벽한지에 대한 전문가가 되죠.
 
-016. SAM: Can you walk us through what you're testing today, in plain English if possible, since I'm the business guy today?
+016. SAM: Can you walk us through what you're testing today, in plain English if possible? I'm the business guy today.
     샘: 오늘 뭘 시험하는지 설명해 주실래요? 가능하면 쉬운 말로요. 오늘은 제가 사업 담당이라서요.
 
-017. MARK: Sure, and we're not testing your motor by itself, we're testing the whole electrical system of the bike, the battery, charger, controller, motor, and wires. The question is simple: can this system catch fire or hurt somebody?
+017. MARK: Sure. We're not testing your motor by itself. We're testing the whole electrical system of the bike: the battery, charger, controller, motor, and wires. The question is simple: can this system catch fire or hurt somebody?
     마크: 그럼요. 모터만 따로 시험하는 게 아니에요. 자전거 전기 시스템 전체를 시험해요. 배터리, 충전기, 컨트롤러, 모터, 배선까지요. 질문은 간단해요. 이 시스템이 불이 나거나 사람을 다치게 할 수 있는가.
 
-018. SAM: And how do you find out, do you just ride it around the parking lot?
+018. SAM: And how do you find out? Do you just ride it around the parking lot?
     샘: 그건 어떻게 알아내요? 그냥 주차장을 한 바퀴 타 보는 거예요?
 
 019. MARK: We try to make it fail. We overcharge it, spray it with water, shake it for hours, run it hot up a fake hill, and drop it. If it survives without smoke, fire, or shock, it passes.
@@ -141,10 +141,10 @@
 042. WEN: The vibration, overcharge, and drop tests all passed. Now it's the hill.
     웬: 진동 시험 통과. 과충전 통과. 낙하 통과. 이제 언덕이에요.
 
-043. SAM: How long is the hill test, and is that the one you said most systems fail?
+043. SAM: How long is the hill test? Is that the one you said most systems fail?
     샘: 언덕 시험은 얼마나 걸려요? 대부분 떨어진다던 게 그거죠?
 
-044. MARK: We simulate a long, steep climb at full power, with a heavy rider, until temperatures stop going up, which usually takes about an hour, and we measure the temperature of every part, every second.
+044. MARK: We simulate a long, steep climb at full power, with a heavy rider, until temperatures stop going up. That usually takes about an hour, and we measure the temperature of every part, every second.
     마크: 무거운 사람을 태우고 최대 출력으로 길고 가파른 오르막을 모사해요. 온도가 더 안 오를 때까지요. 보통 한 시간쯤 걸려요. 모든 부품 온도를 매초 측정하고요.
 
 045. WEN: What's the exact temperature limit for the controller, please?
@@ -156,8 +156,8 @@
 047. WEN: I know it very well.
     웬: 아주 잘 알아요.
 
-048. SAM: The motor's at sixty degrees and holding steady, which is fine, right, that's normal?
-    샘: 모터는 60도에서 안정적이네. 괜찮은 거죠? 정상이죠?
+048. SAM: The motor's at sixty degrees and holding steady. That's fine, right? That's normal?
+    샘: 모터는 60도에서 안정적이네요. 괜찮은 거죠? 정상이죠?
 
 049. WEN: The motor is fine, and it will be fine for days, but I'm watching the controller.
     웬: 모터는 괜찮아요. 며칠이고 괜찮을 거예요. 전 컨트롤러를 보고 있어요.
@@ -219,7 +219,7 @@
 068. MARK: Requests are fine too. I'll print it for you.
     마크: 요청도 괜찮아요. 출력해 드릴게요.
 
-069. SAM: Wen, what happened, when you said the firmware was ready?
+069. SAM: Wen, what happened? You said the firmware was ready.
     샘: 웬, 어떻게 된 거예요? 펌웨어 준비됐다면서요.
 
 070. WEN: Can we not talk about it here, behind the glass?
@@ -234,25 +234,25 @@
 073. WEN: It was me.
     웬: 저 때문이에요.
 
-074. SAM: What do you mean, it was you, when you weren't even touching the bike?
+074. SAM: What do you mean, it was you? You weren't even touching the bike.
     샘: 웬 때문이라니 무슨 말이에요? 자전거에 손도 안 댔잖아요.
 
-075. WEN: It was version four point two, the update I finished on election night, which gives the motor six percent more torque on hills, and I was so proud of it.
+075. WEN: It was version four point two, the update I finished on election night. It gives the motor six percent more torque on hills, and I was so proud of it.
     웬: 4.2 버전이요. 선거날 밤에 끝낸 업데이트요. 언덕에서 모터 토크를 6퍼센트 더 주는 거. 정말 자랑스러워했죠.
 
 076. SAM: I remember. You were so happy you didn't even watch the election results.
     샘: 기억나요. 너무 좋아서 선거 결과도 안 봤잖아요.
 
-077. WEN: More torque means the controller pushes more current, and more current means more heat in the controller. Our motor can handle the heat, but Nina's controller can't, and I tested the motor, but I didn't test it with her controller on a long hill.
+077. WEN: More torque means the controller pushes more current, and more current means more heat in the controller. Our motor can handle the heat, but Nina's controller can't. I tested the motor, but I never tested it with her controller on a long hill.
     웬: 토크가 늘면 컨트롤러가 전류를 더 밀어요. 전류가 늘면 컨트롤러에 열이 더 나고요. 우리 모터는 그 열을 견디는데 니나 컨트롤러는 못 견뎌요. 전 모터는 시험했지만, 긴 언덕에서 그 컨트롤러랑 같이 시험하진 않았어요.
 
 078. SAM: So the motor itself isn't the problem, it's how the software drives everything else.
     샘: 그러니까 모터 자체는 문제가 아니네요. 소프트웨어가 나머지를 어떻게 모느냐가 문제지.
 
-079. WEN: The motor is perfect, but my software made the rest of the system work too hard, which is the same as putting a racing engine in a car with old brakes.
+079. WEN: The motor is perfect, but my software made the rest of the system work too hard. It's like putting a racing engine in a car with old brakes.
     웬: 모터는 완벽해요. 제 소프트웨어가 나머지 시스템을 너무 혹사시킨 거예요. 낡은 브레이크 단 차에 레이싱 엔진을 넣은 거랑 같아요.
 
-080. SAM: Can you fix it, and please tell me the answer is yes, even if it's complicated?
+080. SAM: Can you fix it? Please tell me the answer is yes, even if it's complicated.
     샘: 고칠 수 있어요? 복잡하더라도 된다고 말해 줘요.
 
 081. WEN: I can do it in about twenty minutes, by limiting the current when the controller gets hot. The rider will lose a little power on very long hills, but it'll be safe.
@@ -261,7 +261,7 @@
 082. SAM: Twenty minutes? Then let's fix it right now and run the test again today. We're already here, the bike is already in the chamber, and Mark looks bored.
     샘: 20분이면, 지금 고치고 오늘 다시 시험하죠. 우린 이미 여기 있고, 자전거도 시험실에 있고, 마크는 심심해 보이잖아요.
 
-083. WEN: It doesn't work like that. Once a system fails, we need a new test date for a retest, and Mark said that in the first email.
+083. WEN: It doesn't work like that. Once a system fails, we need a new test date for a retest. Mark said that in the first email.
     웬: 그렇게 안 돼요. 한 번 떨어지면 재시험 날짜를 새로 잡아야 해요. 마크가 첫 이메일에 그렇게 썼어요.
 
 084. SAM: I didn't read the first email, I just read the subject line and the price.
@@ -273,7 +273,7 @@
 086. SAM: Wen, listen to me, this isn't a disaster, it's a four-degree problem with a twenty-minute fix.
     샘: 웬, 내 말 들어요. 이건 재앙이 아니에요. 20분이면 고치는 4도짜리 문제예요.
 
-087. WEN: It's a thirty-eight-thousand-dollar problem with a twenty-minute fix, and that's money Gloria didn't have, and I'm the one who's always telling you to slow down.
+087. WEN: It's a thirty-eight-thousand-dollar problem with a twenty-minute fix, and that's money Gloria didn't have. And I'm the one who's always telling you to slow down.
     웬: 20분이면 고치는 3만 8천 달러짜리 문제예요. 글로리아한테 없던 돈이고요. 그리고 늘 천천히 하라고 말하는 사람이 저잖아요.
 
 088. SAM: Everybody makes mistakes, Wen, even you, especially at two in the morning.
@@ -285,7 +285,7 @@
 090. SAM: Then fix the software in the truck, and I'll go fix the calendar, deal?
     샘: 그럼 트럭에서 소프트웨어 고쳐요. 난 가서 일정을 고칠게요. 됐죠?
 
-091. MARK: You want a retest, like everybody, and you're the third one this week.
+091. MARK: You want a retest. Everybody does, and you're the third one this week.
     마크: 재시험 원하시죠. 다들 원해요. 이번 주에만 세 번째예요.
 
 092. SAM: The fix is already done. Dr. Liu changed the software in the parking lot, so we just need another hour on the hill.
@@ -294,19 +294,19 @@
 093. MARK: I believe you, but I can't run your bike again today. The next available retest slot is in eight weeks, at the end of January.
     마크: 믿어요. 근데 오늘 다시 돌릴 순 없어요. 다음 재시험 가능한 날짜는 8주 뒤, 1월 말이에요.
 
-094. SAM: Eight weeks, when our customer's investor needs a test date before Christmas, or he holds the money?
+094. SAM: Eight weeks? Our customer's investor needs a test date before Christmas, or he holds the money.
     샘: 8주요? 고객사 투자자는 크리스마스 전에 시험 날짜가 없으면 돈을 묶어 둔다는데요.
 
 095. MARK: I'm sorry, but every lab in the country is backed up. Every e-bike company, every scooter company, and every battery company is trying to get certified at the same time, and we're running three shifts.
     마크: 죄송해요. 전국 시험소가 다 밀려 있어요. 전기자전거 회사, 킥보드 회사, 배터리 회사가 전부 동시에 인증받으려고 해요. 저흰 3교대로 돌리고 있어요.
 
-096. SAM: Okay, is there a cancellation list, since somebody always gets sick or runs late?
+096. SAM: Okay, is there a cancellation list? Somebody always gets sick or runs late.
     샘: 그럼 취소 대기 명단 있어요? 누군가는 꼭 아프거나 늦잖아요.
 
 097. MARK: There's a list, but it's long.
     마크: 명단은 있어요. 길어요.
 
-098. SAM: Can I talk to whoever manages it, just for two minutes, and I'll be polite?
+098. SAM: Can I talk to whoever manages it, just for two minutes? I'll be polite.
     샘: 관리하는 분이랑 얘기할 수 있어요? 2분만요. 예의 바르게 할게요.
 
 099. MARK: That's Janet, and Janet doesn't like phone calls.
@@ -315,7 +315,7 @@
 100. SAM: Nobody likes phone calls. Can I call her anyway?
     샘: 전화 좋아하는 사람은 없죠. 그래도 걸어 봐도 돼요?
 
-101. MARK: You're very persistent, Mr. Kowalski, when most people just go home and complain on the internet.
+101. MARK: You're very persistent, Mr. Kowalski. Most people just go home and complain on the internet.
     마크: 아주 끈질기시네요, 코왈스키 씨. 대부분은 그냥 집에 가서 인터넷에 불평하는데.
 
 102. SAM: I'm from Dayton, Mark. We invented the airplane by being persistent, and by ignoring a lot of smart people who told us it was impossible.
@@ -333,8 +333,8 @@
 106. JANET: Scheduling, this is Janet speaking.
     재닛: 일정 관리팀, 재닛입니다.
 
-107. SAM: Hi, Janet, my name is Sam Kowalski, from Ferrox Motion in Ohio, and Mark gave me, I mean, I found your number. I'm calling about a retest slot.
-    샘: 안녕하세요, 재닛. 오하이오 Ferrox 모션의 샘 코왈스키예요. 마크가 줬, 아니, 번호를 찾았어요. 재시험 자리 때문에 전화했어요.
+107. SAM: Hi, Janet, my name is Sam Kowalski, from Ferrox Motion in Ohio, and Mark gave me— I mean, I found your number. I'm calling about a retest slot.
+    샘: 안녕하세요, 재닛. 오하이오 Ferrox 모션의 샘 코왈스키예요. 마크가 줬— 아니, 번호를 찾았어요. 재시험 자리 때문에 전화했어요.
 
 108. JANET: Everyone is calling about a retest slot, Mr. Kowalski, and I've had nine calls today already. The next open one is January twenty-ninth.
     재닛: 다들 재시험 자리 때문에 전화하세요, 코왈스키 씨. 오늘만 벌써 아홉 통째예요. 다음 빈자리는 1월 29일이에요.
@@ -387,16 +387,16 @@
 124. SAM: Understood, no more calls today.
     샘: 알겠어요. 오늘은 더 전화 안 할게요.
 
-125. NINA: Sam, I just got the lab's automatic email, which says "Test result: fail," so please tell me there's a story behind that.
+125. NINA: Sam, I just got the lab's automatic email. It says "Test result: fail," so please tell me there's a story behind that.
     니나: 샘, 방금 시험소 자동 메일 받았어요. "시험 결과: 불합격." 뒷얘기가 있다고 말해 줘요.
 
 126. SAM: There's a story, a four-degree story with a fix. The motor is perfect, but the software pushed your controller too hard, and Wen already changed it.
     샘: 얘기 있어요. 해결책 있는 4도짜리 얘기요. 모터는 완벽해요. 소프트웨어가 당신 컨트롤러를 너무 세게 밀었는데, 웬이 벌써 바꿨어요.
 
-127. NINA: Okay, and when can they look at it again for the retest?
+127. NINA: Okay, so when can they retest it?
     니나: 알겠어요. 재시험은 언제 다시 봐 준대요?
 
-128. SAM: At the end of January, unless someone cancels, and we're number fourteen on the list.
+128. SAM: At the end of January, unless someone cancels. We're number fourteen on the list.
     샘: 누가 취소하지 않으면 1월 말이에요. 우린 명단 14번이고요.
 
 129. NINA: My investor is going to hate that. He hates waiting more than he hates losing.
@@ -462,7 +462,7 @@
 149. SAM: Calloway's headquarters is in Charlotte, and Victoria flew in from Charlotte for our coffee.
     샘: 캘러웨이 본사가 샬럿이에요. 빅토리아도 우리랑 커피 마시러 샬럿에서 날아왔고요.
 
-150. WEN: Then they're building an e-bike motor of their own, Sam, and they couldn't make it work in time for the test, not yet, anyway, but they're trying.
+150. WEN: Then they're building an e-bike motor of their own, Sam. They couldn't make it work in time for the test, not yet anyway, but they're trying.
     웬: 그럼 그쪽도 자체 전기자전거 모터를 만들고 있는 거예요, 샘. 시험에 맞춰 작동하게 못 했을 뿐이죠. 적어도 아직은요. 하지만 시도하고 있어요.
 
 ---

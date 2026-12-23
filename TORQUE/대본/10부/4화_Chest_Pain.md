@@ -24,10 +24,10 @@
 003. PATTY: Hi, Stan! I'm waving with my elbow, since I can't wave with my gloves on.
     패티: 안녕하세요, 스탠! 장갑으론 못 흔들어서 팔꿈치로 손 흔드는 거예요.
 
-004. SAM: Dad, you came, good. We got the results from Cleveland last night, so Wen, tell him.
+004. SAM: Good, Dad, you came. We got the results from Cleveland last night, so go ahead and tell him, Wen.
     샘: 아버지, 오셨네요, 잘됐다. 어젯밤에 클리블랜드에서 결과 왔거든요. 웬, 말씀드려요.
 
-005. WEN: After two hours of continuous work, the temperature rise was six point one degrees when the target was eight, and the position drift was nine microns. Their old motor drifted sixty.
+005. WEN: After two hours of continuous work, the temperature rise was six point one degrees against a target of eight, and the position drift was nine microns. Their old motor drifted sixty.
     웬: 두 시간 연속 작동했는데 온도 상승이 6.1도였어요. 목표는 8도였고요. 위치 드리프트는 9마이크론, 예전 모터는 60이었어요.
 
 006. STAN: Nine, huh? I don't know what a micron is, but nine sounds better than sixty.
@@ -72,13 +72,13 @@
 019. DISPATCHER: Help is on the way. Tell me, is he breathing normally, and is he allergic to aspirin?
     상황요원: 구조대가 가고 있습니다. 정상적으로 숨 쉬고 계세요? 아스피린 알레르기 있으세요?
 
-020. SAM: He's breathing, but fast, and he has no allergy. I think he takes one every morning.
+020. SAM: He's breathing, but fast, and he's not allergic. I think he takes one every morning.
     샘: 숨은 쉬시는데 빨라요. 알레르기는 없어요. 매일 아침 한 알씩 드시는 것 같아요.
 
-021. DISPATCHER: If you have regular aspirin, have him chew one full-strength tablet, chew it, not swallow it, and keep him still so he doesn't get up.
+021. DISPATCHER: If you have regular aspirin, have him chew one full-strength tablet instead of swallowing it, and keep him still so he doesn't get up.
     상황요원: 일반 아스피린이 있으면 정량 한 알을 삼키지 말고 씹게 하세요. 그리고 일어나지 못하게 가만히 계시게 하세요.
 
-022. DARNELL: There's aspirin in the first aid kit by the dock, so I'll get it.
+022. DARNELL: I'll get the aspirin from the first aid kit by the dock.
     대넬: 하역장 옆 구급상자에 아스피린 있어요. 제가 가져올게요.
 
 023. STAN: Don't... don't make a fuss. All I did was drop Donna's pie.
@@ -111,13 +111,13 @@
 032. STAN: Stan Kowalski, thirty-two years at GM Moraine. Write that down.
     스탠: 스탠 코왈스키. GM 모레인 32년. 그거 적어 둬.
 
-033. KENDRA: I'll put it in the report, Stan, and now I'm going to put some stickers on your chest and look at your heart, so you'll feel cold, sorry.
+033. KENDRA: I'll put it in the report, Stan. Now I'm going to put some stickers on your chest and look at your heart, and they'll feel cold, sorry.
     켄드라: 보고서에 넣을게요, 스탠. 이제 가슴에 스티커 몇 개 붙이고 심장을 볼게요. 차가우실 거예요, 죄송해요.
 
 034. SAM: Is it a heart attack?
     샘: 심장마비예요?
 
-035. KENDRA: Give me thirty seconds, okay, I see it, and yes, it's a big one in the front of the heart. I'm sending this picture to the hospital right now so they're ready when we get there.
+035. KENDRA: Give me thirty seconds... okay, I see it, and yes, it's a big one in the front of the heart. I'm sending this picture to the hospital right now so they're ready when we get there.
     켄드라: 30초만요. 됐다, 보여요. 네, 심장 앞쪽에 큰 거예요. 지금 이 사진을 병원에 보내서 우리가 도착할 때 준비돼 있게 할게요.
 
 036. SAM: Which hospital are you taking him to?
@@ -186,13 +186,13 @@
 057. STAN: Erin, oh, good, somebody who knows what she's doing.
     스탠: 에린. 아, 다행이다. 뭘 하는지 아는 사람이 왔구나.
 
-058. ERIN: They're taking you straight upstairs where Dr. Rao's team is waiting. Squeeze my hand, and good, that's a strong squeeze.
+058. ERIN: They're taking you straight upstairs, where Dr. Rao's team is waiting. Squeeze my hand... good, that's a strong squeeze.
     에린: 라오 선생님 팀이 기다리는 위층으로 바로 모실 거예요. 제 손 꽉 잡아 보세요. 좋아요, 세게 잡으시네요.
 
 059. SAM: Erin, I...
     샘: 에린, 나...
 
-060. ERIN: Not now, Sam, just walk with me, and stay on this side, out of their way, and don't touch the bed.
+060. ERIN: Not now, Sam. Just walk with me, stay on this side out of their way, and don't touch the bed.
     에린: 지금은 아니야, 샘. 그냥 나랑 같이 걸어. 방해되지 않게 이쪽에 있고, 침대 만지지 마.
 
 061. SAM: Okay, okay, I won't.
@@ -204,13 +204,13 @@
 063. STAN: Through the wrist, huh, like changing the oil without lifting the car.
     스탠: 손목으로라. 차 안 들어 올리고 오일 가는 거구먼.
 
-064. ERIN: Exactly like that, and I'll be right outside, and I love you. Go.
+064. ERIN: Exactly like that. I'll be right outside, and I love you, so go on in.
     에린: 딱 그거예요. 바로 밖에 있을게요. 사랑해요, 다녀오세요.
 
 065. SAM: Can you go in with him?
     샘: 당신 같이 들어갈 수 있어?
 
-066. ERIN: No, because it's a hospital rule that you don't take care of your own family, since your hands shake and you don't even know they're shaking.
+066. ERIN: No. It's a hospital rule that you don't take care of your own family, because your hands shake and you don't even know they're shaking.
     에린: 안 돼. 자기 가족은 직접 안 돌보는 게 병원 규칙이야. 손이 떨리는데 자기 손이 떨리는 줄도 모르거든.
 
 067. SAM: Dr. Karim said almost the same thing about her hands.
@@ -219,7 +219,7 @@
 068. ERIN: She's right. Sit down, because you're white as a sheet. When did you last eat?
     에린: 그 사람 말이 맞아. 앉아, 얼굴 하얘. 마지막으로 언제 먹었어?
 
-069. SAM: I had Patty's coffee, since the machine works again.
+069. SAM: I had some of Patty's coffee, now that the machine works again.
     샘: 패티 커피 마셨어. 머신이 다시 되거든.
 
 070. ERIN: That's not food. Shonda, can you do me a favor?
@@ -228,10 +228,10 @@
 071. SHONDA: I'm already on it, honey, with crackers and juice. Sam, sit down before you fall down. I don't have a bed for you.
     숀다: 벌써 하고 있어, 자기. 크래커랑 주스. 샘, 쓰러지기 전에 앉아요. 당신 줄 침대는 없거든요.
 
-072. SAM: Thank you, and you're the one who bought the Summit, right, the night the credits ended?
+072. SAM: Thank you. You're the one who bought the Summit the night the credits ended, right?
     샘: 고마워요. 세액공제 끝나던 날 밤에 서밋 산 분 맞죠?
 
-073. SHONDA: At ten forty-one p.m., and I still love it. But your wife is the reason I made it on time. She covered the end of my shift.
+073. SHONDA: At ten forty-one p.m., and I still love it. But your wife is the reason I made it on time, because she covered the end of my shift.
     숀다: 밤 10시 41분에요. 아직도 좋아요. 근데 당신 아내가 내 근무 마지막을 대신 서 줘서 제시간에 간 거예요.
 
 074. ERIN: Shonda, I've got to go back to the floor because I'm still on shift. Can you watch him for me?
@@ -240,7 +240,7 @@
 075. SAM: You're going back to work right now?
     샘: 지금 다시 일하러 간다고?
 
-076. ERIN: Sam, there are eleven people in my waiting room and two nurses called out sick, and Stan is in the best hands in this building, while those people have mine.
+076. ERIN: Sam, there are eleven people in my waiting room, and two nurses called out sick. Stan is in the best hands in this building, and those people have mine.
     에린: 샘, 내 대기실에 열한 명이 있고 간호사 둘이 병가 냈어. 아버님은 이 건물에서 제일 좋은 손에 계시고, 그 사람들한텐 내 손이 있는 거야.
 
 077. SAM: Then can I come with you?
@@ -255,23 +255,23 @@
 080. ERIN: Because the last time a husband tried to help, he gave a diabetic patient a candy bar. Get on the wall, now.
     에린: 지난번에 어떤 남편이 도와주겠다고 당뇨 환자한테 초코바를 줬거든. 벽에 붙어, 지금.
 
-081. ERIN: Okay, here's the board. Bed four is a kid with a fever whose mom is scared, bed seven is a fall with a hip waiting on X-ray, and bed nine is chest pain at forty-two years old, so that one goes first.
+081. ERIN: Okay, here's the board. Bed four is a kid with a fever whose mom is scared, bed seven is a fall with a hip waiting on X-ray, and bed nine is a forty-two-year-old with chest pain, so that one goes first.
     에린: 자, 이게 현황판이야. 4번은 열 나는 아이인데 엄마가 겁먹었고, 7번은 낙상에 고관절, 엑스레이 대기. 9번은 마흔두 살 가슴 통증이야. 그 사람이 먼저야.
 
 082. SAM: Even before the kid?
     샘: 아이보다도 먼저?
 
-083. ERIN: The kid has a fever, but he's watching cartoons. He's miserable but safe, while bed nine is sweating like Stan was. That's triage, deciding who dies first if I wait.
+083. ERIN: The kid has a fever, but he's watching cartoons. He's miserable but safe, while bed nine is sweating like Stan was. That's triage: deciding who dies first if I wait.
     에린: 그 애는 열이 있지만 만화 보고 있어. 괴롭지만 안전하지. 9번은 아버님처럼 땀을 흘리고 있고. 그게 트리아지야. 내가 기다리면 누가 먼저 죽느냐를 정하는 거.
 
-084. SAM: You've said that word to me for twenty years, "I triage for a living," but I never actually watched you do it.
+084. SAM: You've been telling me "I triage for a living" for twenty years, but I've never actually watched you do it.
     샘: 당신 20년 동안 "나 트리아지가 직업이야"라고 했잖아. 근데 실제로 하는 걸 본 적은 한 번도 없어.
 
 085. ERIN: No, you never did.
     에린: 응, 한 번도 없지.
 
-086. ERIN: Sir, I'm Erin, your nurse. I need you to put this under your tongue, which will give you a headache, but that's normal. Shonda, can you get me a second line on nine?
-    에린: 선생님, 담당 간호사 에린이에요. 이거 혀 밑에 넣어 주세요. 머리가 좀 아프실 텐데 정상이에요. 숀다, 9번에 정맥 라인 하나 더 잡아 줄래?
+086. ERIN: Sir, I'm Erin, your nurse. I need you to put this under your tongue, and it might give you a headache, but that's normal. Shonda, can you get me a second line on nine?
+    에린: 선생님, 담당 간호사 에린이에요. 이거 혀 밑에 넣어 주세요. 머리가 좀 아프실 수 있는데 정상이에요. 숀다, 9번에 정맥 라인 하나 더 잡아 줄래?
 
 087. SAM: How do you keep all eleven people in your head?
     샘: 열한 명을 다 어떻게 머릿속에 넣고 있어?
@@ -300,8 +300,8 @@
 095. SAM: I'm literally just standing still.
     샘: 나 그냥 가만히 서 있는 건데.
 
-096. ERIN: For families, that's what doing great looks like. And your phone is ringing, which means it's upstairs, so go.
-    에린: 가족한텐 그게 잘하는 거야. 그리고 당신 폰 울린다. 위층이야, 가.
+096. ERIN: For families, that's what doing great looks like. And your phone is ringing, which probably means upstairs, so go.
+    에린: 가족한텐 그게 잘하는 거야. 그리고 당신 폰 울린다. 위층일 거야, 가.
 
 097. RAO: Mr. Kowalski, I'm Dr. Rao from cardiology, and your father is stable. We opened the artery that caused the heart attack. Blood is flowing, he's talking, and he asked for pie.
     라오: 코왈스키 씨, 심장내과 라오입니다. 아버님은 안정적이세요. 심장마비를 일으킨 동맥을 열어서 피가 흐르고 있고, 말씀도 하세요. 파이를 달라고 하시더군요.
@@ -315,16 +315,16 @@
 100. SAM: They're narrow, like a pipe with scale built up inside.
     샘: 좁네요. 안에 물때 낀 파이프처럼.
 
-101. RAO: That's a good way to see it. There are three more blockages, and one of them is in the main trunk where it splits, and stents there don't last as well in a man his age.
-    라오: 좋은 비유네요. 막힌 데가 세 군데 더 있는데, 그중 하나는 갈라지는 줄기 본관에 있어요. 아버님 연세에는 거기 스텐트가 오래 못 버텨요.
+101. RAO: That's a good way to see it. There are three more blockages, and one of them is in the main trunk right where it splits. Stents there don't last as well in a man his age.
+    라오: 좋은 비유네요. 막힌 데가 세 군데 더 있는데, 그중 하나는 본줄기가 갈라지는 바로 그 지점에 있어요. 아버님 연세에는 거기 넣은 스텐트가 오래 못 버텨요.
 
 102. SAM: So what's the option, then?
     샘: 그럼 방법은 뭐예요?
 
-103. RAO: Bypass surgery, where a heart surgeon takes a vein from his leg and an artery from his chest and builds three new roads around the blockages, tomorrow morning.
-    라오: 우회로 수술이요. 심장외과 의사가 다리에서 정맥을, 가슴에서 동맥을 떼어서 막힌 곳을 돌아가는 새 길 세 개를 만들어요. 내일 아침에요.
+103. RAO: Bypass surgery, tomorrow morning. A heart surgeon takes a vein from his leg and an artery from his chest and builds three new roads around the blockages.
+    라오: 우회로 수술이요, 내일 아침에요. 심장외과 의사가 다리에서 정맥을, 가슴에서 동맥을 떼어서 막힌 곳을 돌아가는 새 길 세 개를 만들어요.
 
-104. SAM: Open heart surgery tomorrow, when he's seventy-nine?
+104. SAM: Open-heart surgery tomorrow, at seventy-nine?
     샘: 내일 개심 수술이요? 일흔아홉이신데요?
 
 105. RAO: He's seventy-nine with strong kidneys, good lungs, and a very stubborn personality. I'd rather operate on him than on a lot of fifty-year-olds I see.
@@ -333,19 +333,19 @@
 106. SAM: What are the risks? Give it to me straight, because I can handle numbers.
     샘: 위험은요? 솔직하게 말해 주세요. 숫자는 감당할 수 있어요.
 
-107. RAO: For him, the risk of dying from the surgery is low single digits, with stroke, infection, and rhythm problems at a few percent each. But the risk of not doing it is much higher. The next blockage could be the last one.
+107. RAO: For him, the risk of dying from the surgery is in the low single digits, with stroke, infection, and rhythm problems at a few percent each. But the risk of not doing it is much higher. The next blockage could be the last one.
     라오: 아버님 경우 수술로 사망할 위험은 한 자릿수 초반이고, 뇌졸중, 감염, 부정맥은 각각 몇 퍼센트씩이에요. 하지만 안 했을 때 위험이 훨씬 커요. 다음 막힘이 마지막이 될 수도 있거든요.
 
 108. SAM: He had heartburn three weeks ago, when I was in Cleveland on the phone with him. I told him to tell Erin.
     샘: 3주 전에 속쓰림이 있으셨어요. 제가 클리블랜드에서 통화할 때요. 에린한테 말하라고 했는데.
 
-109. RAO: A lot of men his age call it heartburn, when it's often the heart asking politely before it starts shouting. Don't blame yourself, blame the chili.
+109. RAO: A lot of men his age call it heartburn, but often it's the heart asking politely before it starts shouting. Don't blame yourself, blame the chili.
     라오: 그 연세 남자분들 상당수가 속쓰림이라고 하시는데, 심장이 소리 지르기 전에 정중하게 부탁하는 경우가 많아요. 자책하지 마시고 칠리 탓을 하세요.
 
 110. SAM: How did you know about the chili?
     샘: 칠리 얘긴 어떻게 아셨어요?
 
-111. RAO: He told me twice. Go see him, because he's asking for you, and for someone named Earl, and for the pie, in that order, or maybe not that order.
+111. RAO: He told me twice. Go see him, because he's asking for you, for someone named Earl, and for the pie, in that order or maybe not.
     라오: 본인이 두 번이나 말씀하셨어요. 가서 뵈세요. 아드님이랑 얼이라는 분이랑 파이를 찾으세요. 그 순서로요. 아닐 수도 있지만요.
 
 112. SAM: Earl, it's me, and he's okay for now. They opened one, but he needs a triple bypass tomorrow morning.
@@ -381,7 +381,7 @@
 122. LILY: Then I'm driving tonight, because it's only three hours. I have a chemistry exam on Thursday, but I don't care.
     릴리: 그럼 오늘 밤에 운전할게. 세 시간밖에 안 걸려. 목요일에 화학 시험 있는데 상관없어.
 
-123. ERIN: Lily, it's Mom. Listen to me, not tonight. The roads are icy and you're upset. Sleep, and leave at five, and you'll be here before he wakes up.
+123. ERIN: Lily, it's Mom. Listen to me, not tonight. The roads are icy and you're upset. Get some sleep and leave at five, and you'll be here before he wakes up.
     에린: 릴리, 엄마야. 내 말 들어. 오늘 밤은 안 돼. 길이 얼었고 넌 놀랐잖아. 자고 다섯 시에 출발해. 할아버지 깨기 전에 도착할 거야.
 
 124. LILY: Mom, I'm not a kid.

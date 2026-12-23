@@ -39,8 +39,8 @@
 008. GARY: The big American company sent in a new bid last Thursday, forty-nine dollars a motor.
     개리: 큰 미국 회사가 지난 목요일에 모터 하나에 49달러로 새 입찰가를 보냈어요.
 
-009. GLORIA: Forty-nine, are you serious?
-    글로리아: 49달러? 진심이에요?
+009. GLORIA: Are you seriously telling me forty-nine?
+    글로리아: 49달러라고요? 진심이에요?
 
 010. GARY: Forty-nine, delivered to Findlay. They accepted net one-twenty and the three percent price-down, and they'll put their firmware in escrow. They signed my contract exactly as written.
     개리: 핀들레이 도착 기준 49달러요. 120일 지급도, 3퍼센트 단가 인하도 받아들였고, 펌웨어 에스크로도 하겠대요. 제 계약서를 원안 그대로 서명했어요.
@@ -57,19 +57,19 @@
 014. GARY: You know I can't tell you that.
     개리: 말 못 하는 거 아시잖아요.
 
-015. SAM: I'm asking you again, is it Calloway?
+015. SAM: I'm asking you again: is it Calloway?
     샘: 다시 묻는 거예요. 캘러웨이예요?
 
 016. GARY: I'm not going to say no.
     개리: 아니라고는 안 할게요.
 
 017. GLORIA: Gary, a company that size doesn't bid below cost on a washing machine motor because it loves washing machines. They're doing it to undercut us and kill us before we start.
-    글로리아: 개리, 그 정도 큰 회사가 세탁기를 사랑해서 세탁기 모터에 원가 이하로 입찰하진 않아요. 우릴 밑에서 깎아 먹고 시작도 하기 전에 죽이려는 거예요.
+    글로리아: 개리, 그 정도 큰 회사가 세탁기를 사랑해서 세탁기 모터에 원가 이하로 입찰하진 않아요. 우리보다 싸게 불러서 시작도 하기 전에 죽이려는 거예요.
 
 018. GARY: Maybe, probably, but that's not my problem, Gloria. My problem is fifty-four dollars versus forty-nine dollars, and a CEO who can do math.
     개리: 그럴 수도요, 아마 그렇겠죠. 근데 그건 제 문제가 아니에요, 글로리아. 제 문제는 54달러 대 49달러, 그리고 계산할 줄 아는 CEO예요.
 
-019. SAM: Gary, one question: does their motor use rare-earth magnets?
+019. SAM: Gary, one question. Does their motor use rare-earth magnets?
     샘: 개리, 하나만요. 그쪽 모터는 희토류 자석 써요?
 
 020. GARY: It does, neodymium, and they say they have a long-term supply deal for the magnets from Asia.
@@ -78,7 +78,7 @@
 021. SAM: You mean from China.
     샘: 중국에서라는 거죠.
 
-022. GARY: They said Asia, and I didn't ask. Sam, I'm not calling to tell you it's over, I'm calling because I still want you, and my engineers want you, but I need you closer.
+022. GARY: They said Asia, and I didn't ask. Sam, I'm not calling to tell you it's over. I'm calling because I still want you, and my engineers want you, but I need you closer.
     개리: 아시아라고 했고, 안 물어봤어요. 샘, 끝났다고 말하려고 전화한 거 아니에요. 아직 당신을 원하고, 우리 엔지니어들도 원해서 전화한 거예요. 근데 더 가까이 와 줘야 해요.
 
 023. SAM: How close? Give me the number you can actually sell.
@@ -99,8 +99,8 @@
 028. GARY: That's my job, Sam, literally my job description. And if you're wondering when my CEO decides, it's after April second.
     개리: 그게 제 일이에요, 샘. 말 그대로 제 업무 내용이에요. CEO가 언제 결정하냐고요? 4월 2일 이후요.
 
-029. SAM: Why April second, and what happens on April second?
-    샘: 왜 4월 2일이에요? 그날 무슨 일이 있는데요?
+029. SAM: What happens on April second that matters so much?
+    샘: 4월 2일에 무슨 일이 있길래 그래요?
 
 030. GARY: That's when Washington announces the big new tariffs, and my CEO won't sign anything before that.
     개리: 그날 워싱턴이 큰 신규 관세를 발표해요. CEO는 그 전엔 아무것도 서명 안 하세요.
@@ -120,7 +120,7 @@
 035. GLORIA: Baby, he said that so we'd drop our price. That's what buyers say: "I love you, now be cheaper."
     글로리아: 얘, 그건 우리가 가격 내리라고 한 말이야. 바이어들은 다 그렇게 말해. "사랑해, 그러니까 더 싸져."
 
-036. SAM: Forty-nine dollars, so, Gloria, can Calloway even make money at forty-nine?
+036. SAM: Forty-nine dollars. Gloria, can Calloway even make money at forty-nine?
     샘: 49달러라니. 글로리아, 캘러웨이는 49달러에 이익이 나긴 해요?
 
 037. GLORIA: On one motor? No, but they don't need to. They have deep pockets, so they can lose two million dollars a year on this contract and not even notice. It's a rounding error for them.
@@ -129,7 +129,7 @@
 038. SAM: In plain English, what does "deep pockets" mean?
     샘: 쉬운 말로, '딥 포켓'이 무슨 뜻이에요?
 
-039. GLORIA: You know what it means, Sam: it means they're rich enough to lose on purpose, and we're poor enough to die if we try to match them.
+039. GLORIA: You know what it means, Sam. It means they're rich enough to lose on purpose, and we're poor enough to die if we try to match them.
     글로리아: 무슨 뜻인지 알잖아, 샘. 일부러 손해 볼 수 있을 만큼 부자라는 뜻이야. 그리고 우린 따라 하다간 죽을 만큼 가난하고.
 
 040. TYLER: Sam, sorry to interrupt, but there's a mail carrier at the front desk with certified mail, and she says you have to sign for it personally.
@@ -144,7 +144,7 @@
 043. GLORIA: Charlotte, of course it's Charlotte.
     글로리아: 샬럿. 당연히 샬럿이지.
 
-044. SAM: Wen, can you come in here, and bring your glasses?
+044. SAM: Wen, can you come in here? And bring your glasses.
     샘: 웬, 이리 좀 와 줄래요? 안경 가져와요.
 
 045. WEN: I don't wear glasses, though.
@@ -162,16 +162,16 @@
 049. WEN: Inter partes is Latin for "between the parties," and it's a way to challenge a patent at the patent office without going to a normal court.
     웬: 인터 파르테스는 '당사자 사이에서'라는 라틴어예요. 일반 법원에 안 가고 특허청에서 특허에 이의를 제기하는 방법이에요.
 
-050. GLORIA: Challenge it how, when it's already a patent they gave us in 2019?
+050. GLORIA: Challenge it how, when they already gave us that patent in 2019?
     글로리아: 어떻게 이의를 제기해? 2019년에 우리한테 준 특허잖아.
 
-051. WEN: They're saying it should never have been given. They say our rotor design wasn't new, and someone else already invented it before us.
+051. WEN: They're saying it should never have been given. They say our rotor design wasn't new, and someone else invented it before us.
     웬: 애초에 주지 말았어야 했다고 주장하는 거예요. 우리 로터 설계가 새로운 게 아니었고, 다른 누가 우리보다 먼저 발명했다고요.
 
 052. SAM: Who invented it before us, then?
     샘: 그럼 누가 먼저 발명했는데요?
 
-053. WEN: They list two things, a research paper from a Japanese university in 2011 and a Chinese patent application from 2013, and they call it prior art.
+053. WEN: They list two things: a research paper from a Japanese university in 2011 and a Chinese patent application from 2013. They call it prior art.
     웬: 2011년 일본 대학 연구 논문 하나랑 2013년 중국 특허 출원 하나, 두 가지를 들었어요. 그걸 선행 기술이라고 불러요.
 
 054. TYLER: Prior art, like, paintings?
@@ -180,7 +180,7 @@
 055. WEN: No, Tyler, prior art means anything that was public before your invention, like a paper, a patent, or a product, and if the same idea was already out there, your patent isn't valid.
     웬: 아니요, 타일러. 선행 기술은 논문, 특허, 제품처럼 발명 전에 공개된 모든 걸 말해요. 같은 아이디어가 이미 세상에 있었으면 특허는 무효예요.
 
-056. SAM: Was it, though, is our idea in that Japanese paper?
+056. SAM: Was it, though? Is our idea in that Japanese paper?
     샘: 그랬어요? 우리 아이디어가 그 일본 논문에 있어요?
 
 057. WEN: I know that paper. I cited it in my own thesis in 2013, and it's about ferrite magnets in a spoke shape. It's a good paper, but it doesn't stack the flux the way we do, not even close.
@@ -201,14 +201,14 @@
 062. GLORIA: Haverford sent forty-four pages and I needed wine. I'm going to need a whole vineyard for this.
     글로리아: 해버퍼드가 44쪽 보냈을 때도 와인이 필요했는데, 이건 포도밭 하나가 통째로 필요하겠네.
 
-063. SAM: In the same week, the same company makes a bid at forty-nine dollars and an attack on our patent, and that's not a coincidence.
+063. SAM: In the same week, the same company bids forty-nine dollars against us and attacks our patent, and that's not a coincidence.
     샘: 같은 주에 같은 회사가 49달러 입찰이랑 우리 특허 공격을 했어요. 우연이 아니에요.
 
-064. GLORIA: That's not a coincidence, that's a plan, and you said that about Kevin and Luis, remember?
+064. GLORIA: It's not a coincidence, it's a plan, and you said the same thing about Kevin and Luis, remember?
     글로리아: 우연이 아니라 계획이지. 케빈이랑 루이스 때도 네가 그렇게 말했잖아, 기억나?
 
-065. SAM: I remember, and they hit us on price and on the patent at the same time, on two fronts.
-    샘: 기억나요. 가격이랑 특허를 동시에, 두 개의 전선에서 친 거예요.
+065. SAM: I remember. They're hitting us on price and on the patent at the same time, on two fronts.
+    샘: 기억나요. 가격이랑 특허를 동시에, 두 개의 전선에서 치고 있는 거예요.
 
 066. TYLER: What happens if they win and the patent dies?
     타일러: 그쪽이 이겨서 특허가 죽으면 어떻게 돼요?
@@ -228,13 +228,13 @@
 071. TYLER: My buddy from the Army is a paralegal in Columbus, and his firm is small, but his boss does exactly this, patents and trade secrets. He's supposed to be really good, and kind of a character.
     타일러: 군대 친구가 콜럼버스에서 법률 보조원을 하는데, 회사는 작아도 사장이 딱 특허랑 영업비밀을 해요. 진짜 잘한대요. 좀 특이한 사람이래요.
 
-072. SAM: What's his name, and does he answer his phone?
+072. SAM: What's his name? And does he answer his phone?
     샘: 이름이 뭔데? 그리고 전화는 받는 사람이야?
 
 073. TYLER: His name is Ben Adler, and my buddy says he took on a company five times Calloway's size once and won.
     타일러: 벤 애들러요. 친구 말로는 한 번은 캘러웨이 다섯 배 크기 회사랑 붙어서 이겼대요.
 
-074. SAM: Five times Calloway's size, is there anything that big?
+074. SAM: Is there anything five times Calloway's size?
     샘: 캘러웨이 다섯 배요? 그렇게 큰 데가 있어?
 
 075. TYLER: I don't know, but that's what my buddy said. He might have been exaggerating, because he's a paralegal, and they exaggerate.
@@ -243,7 +243,7 @@
 076. SAM: Call him now and ask if he can see us today.
     샘: 지금 전화해서 오늘 만날 수 있는지 물어봐.
 
-077. TYLER: Today, when it's Wednesday afternoon?
+077. TYLER: You want to see him today, on a Wednesday afternoon?
     타일러: 오늘이요? 수요일 오후인데요?
 
 078. SAM: Ask him anyway. Wen, you're coming with me. Bring all ninety-one pages.
@@ -312,7 +312,7 @@
 099. SAM: Call me Sam, and my CFO told me to ask the price before I tell you the story.
     샘: 샘이라고 부르세요. 그리고 우리 CFO가 사연 얘기하기 전에 가격부터 물어보라고 했어요.
 
-100. BEN: Your CFO is a wise woman, and I'll get to the price. First, an IPR is like a fast trial at the patent office, with three patent judges and no jury, who decide one question: should this patent have been granted?
+100. BEN: Your CFO is a wise woman, and I'll get to the price. First, an IPR is like a fast trial at the patent office. There's no jury, just three patent judges who decide one question: should this patent have been granted?
     벤: CFO 현명하네. 가격 얘기 할게. 근데 먼저 절차. IPR은 특허청에서 하는 빠른 재판 같은 거야. 배심원 없이 특허 잘 아는 판사 세 명이 딱 하나만 정해. 이 특허를 내줬어야 했나?
 
 101. WEN: How fast is fast, weeks or months?
@@ -351,11 +351,11 @@
 112. BEN: You look like you swallowed a donut whole.
     벤: 도넛을 통째로 삼킨 얼굴이네.
 
-113. SAM: Mr. Adler, we have twelve weeks of cash, and six hundred thousand dollars is about two months of everything, payroll, rent, and power, and it's half my house.
+113. SAM: Mr. Adler, we have twelve weeks of cash, and six hundred thousand dollars is about two months of everything: payroll, rent, and power. It's half my house.
     샘: 애들러 씨, 우린 현금이 12주치예요. 60만 달러면 월급, 임대료, 전기, 모든 비용의 두 달치고, 우리 집 절반이에요.
 
 114. BEN: Call me Ben. And I know, that's exactly why they filed it. For Calloway, half a million is a rounding error, but for you it's a war of money. They don't have to win, they just have to make you bleed.
-    벤: 벤이라고 해. 그리고 알아, 그래서 그쪽이 청구한 거야. 캘러웨이한테 이 청구는 아마 50만 달러쯤, 반올림 오차지. 근데 당신한텐 돈의 전쟁이야. 그쪽은 이길 필요 없이 피만 흘리게 하면 돼.
+    벤: 벤이라고 해. 그리고 알아, 그래서 그쪽이 청구한 거야. 캘러웨이한테 50만 달러는 반올림 오차지. 근데 당신한텐 돈의 전쟁이야. 그쪽은 이길 필요 없이 피만 흘리게 하면 돼.
 
 115. WEN: So it's a strategy, not a legal argument.
     웬: 그러니까 법적 주장이 아니라 전략이네요.
@@ -372,13 +372,13 @@
 119. WEN: One of the engineers who left had access to everything, and his name is Kevin Doyle.
     웬: 나간 엔지니어 중 한 명이 모든 데 접근할 수 있었어요. 이름은 케빈 도일이에요.
 
-120. BEN: Did he take anything when he left, files, drives, anything?
+120. BEN: Did he take anything when he left? Files, drives, anything?
     벤: 나갈 때 뭘 가져갔어? 파일, 드라이브, 뭐든?
 
 121. WEN: Our logs show his account copied the entire repository from home on November twenty-second at one twelve a.m., which is suspicious, not proof. His laptop is sealed in our CFO's office, and nobody has touched it.
     웬: 기록을 보면 11월 22일 새벽 1시 12분에 그 사람 계정이 집에서 저장소 전체를 복사했어요. 의심스럽지만 증거는 아니에요. 노트북은 우리 CFO 사무실에 봉인돼 있고, 아무도 안 건드렸어요.
 
-122. BEN: Good, keep it that way, and do not open it or let your IT guy "take a quick look," because if someone touches it wrong, the evidence becomes useless.
+122. BEN: Good, keep it that way. Don't open it, and don't let your IT guy "take a quick look," because if someone touches it wrong, the evidence becomes useless.
     벤: 좋아, 그대로 둬. 열지 말고, IT 담당이 "잠깐 보자"고 하는 것도 안 돼. 잘못 건드리면 증거가 쓸모없어져.
 
 123. SAM: So you think there's a trade secret case too?
@@ -387,8 +387,8 @@
 124. BEN: I think there might be a much bigger fight than this one, but it's one war at a time, and today it's the patent. Here's my offer: I'll do the preliminary response for a flat seventy-five thousand, in three payments, not by the hour.
     벤: 이것보다 훨씬 큰 싸움이 있을 수도 있다고 봐. 근데 전쟁은 한 번에 하나씩, 오늘은 특허야. 내 제안은 이거야. 예비 답변서를 시간당 말고 정액 7만 5천 달러에, 세 번에 나눠서 해 줄게.
 
-125. SAM: Why would you do that, when you don't know us?
-    샘: 우릴 모르시는데 왜 그렇게 해 주세요?
+125. SAM: Why would you do that for people you don't even know?
+    샘: 알지도 못하는 저희한테 왜 그렇게까지 해 주세요?
 
 126. BEN: Because I read your patent, and it's good, and because your engineer is angry and specific, and because I hate it when a giant uses lawyers like a hammer. Also, the donuts were very good.
     벤: 특허를 읽었는데 좋았고, 엔지니어가 화나 있고 구체적이고, 거인이 변호사를 망치처럼 쓰는 게 싫으니까. 그리고 도넛도 아주 맛있었고.
@@ -408,10 +408,10 @@
 131. EARL: Why would anybody spend that kind of money on something that doesn't matter?
     얼: 중요하지도 않은 거에 누가 그런 돈을 써?
 
-132. SAM: They wouldn't, and that's the point. Earl, listen, when you're big, you don't attack little guys unless the little guy has something you need. They're not attacking us because we're weak, they're attacking us because they're scared.
+132. SAM: They wouldn't, and that's the point. Earl, listen. When you're big, you don't attack little guys unless the little guy has something you need. They're not attacking us because we're weak, they're attacking us because they're scared.
     샘: 안 쓰죠, 그게 요점이에요. 얼, 들어 봐요. 크면 작은 놈한테 필요한 게 있지 않은 이상 안 덤벼요. 우리가 약해서가 아니라 겁나서 공격하는 거예요.
 
-133. EARL: Scared of what, thirty-six people in an old warehouse?
+133. EARL: Scared of what? Thirty-six people in an old warehouse?
     얼: 뭐가 겁나는데? 낡은 창고에 있는 서른여섯 명이?
 
 134. WEN: Scared of the four-seventeen. Think about it: why do you need to kill a patent? Only if your own product is inside it. If their spring launch uses our rotor design, our patent is in their way.
@@ -432,7 +432,7 @@
 139. TYLER: Speaking of swinging, did you hear the radio on the way back about the car tariffs?
     타일러: 휘두르는 얘기가 나와서, 오는 길에 라디오에서 자동차 관세 얘기 들었어요?
 
-140. SAM: It's twenty-five percent on imported cars starting next week, and on car parts in May, and Wen and I listened to the whole thing on I-70.
+140. SAM: It's twenty-five percent on imported cars starting next week, and on car parts in May. Wen and I listened to the whole thing on I-70.
     샘: 수입차에 다음 주부터 25퍼센트, 자동차 부품은 5월부터. 웬이랑 I-70에서 전부 들었어.
 
 141. TYLER: Detroit is going to need a lot of American-made parts very fast, I'm just saying.
@@ -441,10 +441,10 @@
 142. SAM: One customer at a time, Tyler. We haven't won the first one yet.
     샘: 고객은 한 번에 하나씩이야, 타일러. 아직 첫 번째도 못 땄어.
 
-143. EARL: So what do we tell Gary, fifty-two dollars?
+143. EARL: So what do we tell Gary? Fifty-two dollars?
     얼: 그럼 개리한테는 뭐라고 해? 52달러?
 
-144. SAM: Not yet. Gary's CEO won't decide until after April second, which is a week, and a lot can happen in a week.
+144. SAM: Not yet. Gary's CEO won't decide until after April second, and that's a week away. A lot can happen in a week.
     샘: 아직요. 개리네 CEO는 4월 2일 이후에나 결정하니까 일주일이에요. 일주일이면 많은 일이 생길 수 있어요.
 
 145. EARL: Like what, for example?
@@ -457,7 +457,7 @@
     웬: 다음은 희토류예요. 지금도 그렇게 말하고 있어요.
 
 148. EARL: You've been saying that for four months, Doctor. So when?
-    얼: 넉 달째 그 말이잖아요, 박사님. 그래서 언제요?
+    얼: 넉 달째 그 소리잖아, 박사님. 그래서 언젠데?
 
 149. WEN: I don't know when. Physics doesn't negotiate. Politics does, but they're running out of other cards.
     웬: 언제인지는 몰라요. 물리학은 협상 안 해요. 정치는 하지만, 그쪽도 다른 카드가 떨어져 가요.

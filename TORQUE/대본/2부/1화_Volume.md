@@ -22,7 +22,7 @@
     샘: 아침 내내 똑같은 뉴스예요, 글로리아. 반복해서 듣는다고 나아지지도 않고요.
 
 003. WEN: I can summarize: the new tariff on everything from China started at midnight, ten percent on top of the tariffs that were already there.
-    웬: 제가 요약할게요. 중국산 전 품목에 새 관세가 자정부터 시작됐어요. 원래 있던 관세 위에 10퍼센트를 더 얹어서요.
+    웬: 제가 요약할게요. 중국산 전 품목에 매기는 새 관세가 자정부터 발효됐어요. 원래 있던 관세에 10퍼센트를 더 얹은 거예요.
 
 004. GLORIA: And what about Canada and Mexico, are they getting hit too?
     글로리아: 캐나다랑 멕시코는? 거기도 맞는 거야?
@@ -40,7 +40,7 @@
     글로리아: '석탄'이랑 '가스'는 알아들었는데, 나머진 마법사 영화에 나오는 주문 같네.
 
 009. WEN: They're small metals that big industries can't live without. In December it was gallium, and now with these five, they're testing the door to see how far it opens.
-    웬: 큰 산업들이 없으면 못 사는 작은 금속들이에요. 12월엔 갈륨이었고, 이제 이 다섯 개로 문이 얼마나 열리나 시험해 보는 거죠.
+    웬: 큰 산업들이 없으면 버티지 못하는 작은 금속들이에요. 12월엔 갈륨이었고, 이제 이 다섯 개로 문이 어디까지 열리나 떠보는 거죠.
 
 010. GLORIA: And you think the next one is rare earths.
     글로리아: 그리고 넌 다음이 희토류라고 생각하고.
@@ -91,10 +91,10 @@
     샘: 우리 아버지 사촌 에디가 여기서 30년 일했어요. 딱 그렇게 웃는데, 그것 때문에 아버지가 미치려고 하세요.
 
 026. MARCY: Get out of here, you're Eddie's family? Then you're family, so tell him Marcy says his old station still squeaks.
-    마시: 말도 안 돼, 에디네 식구예요? 그럼 우리 식구네요. 에디한테 마시가 그러는데 옛날 자리가 아직도 삐걱거린다고 전해 줘요.
+    마시: 말도 안 돼, 에디네 식구예요? 그럼 우리 식구네요. 에디한테 전해 줘요. 마시가 그러는데 옛날 자리가 아직도 삐걱거린다고요.
 
-027. SAM: I'll tell him, I promise, but what does this station do?
-    샘: 전해 드릴게요, 약속해요. 근데 이 자리는 뭘 하는 데예요?
+027. SAM: I'll tell him, I promise. So what does this station do?
+    샘: 전해 드릴게요, 약속해요. 그래서 이 자리는 뭘 하는 데예요?
 
 028. MARCY: This is where the motor goes in, see? The drum comes down the line, the motor drops in, four bolts, one connector, and it's done in twenty-two seconds.
     마시: 여기가 모터 들어가는 데예요, 보이죠? 드럼이 라인 타고 내려오면 모터가 들어가고, 볼트 네 개, 커넥터 하나면 22초 만에 끝나요.
@@ -121,7 +121,7 @@
     마시: 그럼요. 근데 다리로 들어요, 보기보다 무거우니까.
 
 036. WEN: It's direct drive with an outer rotor, and the magnets are neodymium, glued in. It's probably about nine kilos, while ours would be a little heavier, maybe ten.
-    웬: 외전형 로터를 쓴 직결 구동이네요. 자석은 네오디뮴이고 접착돼 있으니 아마 9킬로쯤일 거예요. 우리 건 조금 더 무거워서 10킬로쯤 되겠고요.
+    웬: 외전형 로터를 쓴 직결 구동이네요. 자석은 네오디뮴이고 접착식이에요. 아마 9킬로쯤 될 텐데, 우리 건 조금 더 무거워서 10킬로쯤 되겠고요.
 
 037. MARCY: One extra kilo? Honey, if it doesn't break my back and it doesn't come back broken, I don't care what it weighs.
     마시: 1킬로 더요? 허리 안 나가고 고장 나서 돌아오지만 않으면 무게는 상관없어요.
@@ -139,7 +139,7 @@
     개리: 아무 데나 앉으세요. 커피는 끔찍한데 뜨겁긴 해요. 직설적으로 갈게요. 구매 일만 26년 했고, 시간 낭비하는 거 질색이거든요.
 
 042. SAM: We appreciate that, and we hate wasting time too.
-    샘: 그게 고맙죠. 저희도 시간 낭비는 질색이거든요.
+    샘: 그렇게 말씀해 주시니 고맙네요. 저희도 시간 낭비는 질색이거든요.
 
 043. GARY: Next year we're launching a new line of washers called the Haverford Pro, starting at two hundred thousand machines a year, and every one of them needs a motor.
     개리: 내년에 해버퍼드 프로라는 새 세탁기 라인을 출시해요. 시작이 1년에 20만 대고, 한 대마다 모터가 하나씩 필요하죠.
@@ -157,7 +157,7 @@
     개리: 바로 돈 얘기네요, 좋아요. 포산 모터는 랜디드로 48달러예요. 운송비, 항구 비용, 전부 다 붙어서 마시 라인에 올라와 있을 때의 가격이요.
 
 048. GLORIA: And after midnight, that's about fifty-three.
-    글로리아: 그리고 자정 이후엔 53달러쯤 되겠네.
+    글로리아: 그리고 자정 이후로는 53달러쯤 되겠네요.
 
 049. GARY: About fifty-three, and my CEO thinks it could be twenty-five percent by the summer. Nobody knows, and that's the problem. I can't build a business plan on "nobody knows."
     개리: 53달러쯤이요. 우리 CEO는 여름까지 25퍼센트가 될 수도 있다고 보는데, 아무도 몰라요. 그게 문제죠. '아무도 모른다' 위에 사업 계획을 세울 순 없잖아요.
@@ -372,8 +372,8 @@
 119. WEN: It's a long way to ship anything, but his company stamps millions of laminations a year for people who are very, very picky.
     웬: 뭘 보내든 먼 길이죠. 근데 그 사람 회사는 아주아주 까다로운 사람들을 위해 1년에 라미네이션을 수백만 장 찍어요.
 
-120. GLORIA: Okay, I'll let you two dream about Korea, and I'm going to dream about Erin.
-    글로리아: 좋아, 너희 둘은 한국 꿈이나 꿔. 난 에린 꿈을 꿀 거야.
+120. GLORIA: Okay, I'll let you two dream about Korea while I worry about Erin.
+    글로리아: 좋아, 너희 둘은 한국 꿈이나 꿔. 난 에린 걱정이나 할 테니까.
 
 121. SAM: Why Erin, what does she have to do with it?
     샘: 에린이요? 에린이 무슨 상관이에요?
@@ -397,7 +397,7 @@
     샘: 얼, 몇 시간 전에 집에 가신 줄 알았어요. 로레타가 저 죽이겠네요.
 
 128. EARL: Second shift doesn't end at five, remember, and I'm checking the night crew's work. So? You're standing in front of Betsy like you're waiting for her to talk.
-    얼: 2교대는 다섯 시에 안 끝난다, 기억하지? 야간조 작업 확인하는 중이야. 그래서? 베치 앞에 서서 무슨 베치가 말하길 기다리는 사람 같다.
+    얼: 2교대는 다섯 시에 안 끝난다, 기억하지? 야간조 작업 확인하는 중이야. 그래서? 베치가 말이라도 걸어 주길 기다리는 사람처럼 그 앞에 서 있네.
 
 129. SAM: They want two hundred thousand motors a year, for washing machines.
     샘: 1년에 모터 20만 개를 원해요. 세탁기용으로요.

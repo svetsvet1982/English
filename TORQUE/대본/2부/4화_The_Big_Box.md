@@ -33,7 +33,7 @@
 006. GARY: It's the same idea with floor space. Every washer on that floor has to earn its spot every month, and if it doesn't sell, it's gone and replaced by something that does.
     개리: 매장 바닥 자리도 같은 얘기예요. 바닥에 있는 세탁기마다 매달 자리값을 해야 하고, 안 팔리면 끝이에요. 팔리는 걸로 바뀌죠.
 
-007. SAM: Everybody's replaceable, which is what you said on the phone.
+007. SAM: Everybody's replaceable. That's what you said on the phone.
     샘: 누구든 대체 가능하다. 전화로 그러셨죠.
 
 008. GARY: You were listening, good. Here's why I brought you. Brightway sells about thirty percent of all the washers Haverford makes, so if Courtney doesn't like the Pro, there is no Pro.
@@ -69,10 +69,10 @@
 018. GARY: Nervous people fix their old washing machine with duct tape and a prayer, and that's what Courtney's going to tell us, just watch.
     개리: 불안한 사람들은 헌 세탁기를 덕트 테이프랑 기도로 고쳐요. 코트니가 그 얘기를 할 거예요, 두고 봐요.
 
-019. TYLER: What's she like, and should we be scared of her?
+019. TYLER: What's she like? Should we be scared of her?
     타일러: 그분 어떤 분이에요? 무서워해야 해요?
 
-020. GARY: She's smart and fast, and she doesn't smile until she sees a number she likes. Don't talk about your feelings or your factory, and talk about why people will buy it.
+020. GARY: She's smart and fast, and she doesn't smile until she sees a number she likes. Don't talk about your feelings or your factory. Talk about why people will buy it.
     개리: 똑똑하고 빨라요. 마음에 드는 숫자 보기 전엔 안 웃어요. 감정 얘기나 공장 얘기 하지 말고, 사람들이 왜 그걸 살지 얘기해요.
 
 021. SAM: I can do that, numbers and why people will buy it.
@@ -187,7 +187,7 @@
     코트니: 나머지는 세 가지를 순서대로 봐요. 스티커 가격, 휴대폰으로 보는 별점, 그리고 세탁실에 들어가느냐.
 
 058. TYLER: Star ratings, believe me, we know all about star ratings.
-    타일러: 별점이요, 정말이지 저희 별점 잘 알아요.
+    타일러: 별점이라면, 정말이지 저희도 잘 알죠.
 
 059. COURTNEY: Then you know they matter more than anything you say in this room.
     코트니: 그럼 이 방에서 무슨 말을 하든 그게 더 중요하다는 것도 아시겠네요.
@@ -262,7 +262,7 @@
     개리: 제가 막을 수 있으면 안 가죠.
 
 083. COURTNEY: Good, because I won't put it on my floor at ten forty-nine, not this year and not with people this nervous.
-    코트니: 좋아요. 1,049달러면 제 매장 바닥엔 안 올려요. 올해는, 사람들이 이렇게 불안한 때엔요.
+    코트니: 좋아요. 1,049달러면 제 매장 바닥엔 안 올려요. 올해는 안 되고, 사람들이 이렇게 불안해하는 때엔 더더욱요.
 
 084. SAM: When can you come see it spin?
     샘: 언제 돌아가는 거 보러 오실 수 있어요?
@@ -312,7 +312,7 @@
 099. TYLER: Gary, can we see a real store before we drive back? I want to see where the washers actually sell.
     타일러: 개리, 돌아가기 전에 진짜 매장 하나 볼 수 있어요? 세탁기가 실제로 어디서 팔리는지 보고 싶어요.
 
-100. GARY: There's a big one twenty minutes north. Go talk to people, while I go call my CEO and ruin his afternoon.
+100. GARY: There's a big one twenty minutes north. Go talk to people. I'm going to call my CEO and ruin his afternoon.
     개리: 북쪽으로 20분 가면 큰 매장이 있어요. 가서 사람들이랑 얘기해 봐요. 전 CEO한테 전화해서 오후를 망쳐 드려야 해요.
 
 101. TYLER: Okay, this is the appliance section, with washers on the left, dryers on the right, and one very confused guy from Dayton in the middle.
@@ -324,13 +324,13 @@
 103. KEISHA: Parts? Sure, I guess, as long as it's quick. My kids are in the car with my mom, and she's going to call me in about four minutes.
     키샤: 부품이요? 네, 뭐 그러죠. 빨리만 해 주시면요. 애들이 엄마랑 차에 있어서, 4분쯤 있으면 엄마가 전화할 거예요.
 
-104. SAM: How do you choose a washer, and what matters to you?
+104. SAM: How do you choose a washer? What matters to you?
     샘: 세탁기 어떻게 고르세요? 뭐가 중요해요?
 
 105. KEISHA: Honestly, it's price. Mine died on Sunday, I have three kids, and one of them plays football. I need a washer that works, and I need it to cost under seven hundred dollars, and that's it.
     키샤: 솔직히 가격이요. 제 거 일요일에 죽었는데, 애가 셋이고 하나는 미식축구 해요. 돌아가는 세탁기가 필요하고, 700달러 밑이어야 해요. 그게 다예요.
 
-106. TYLER: What about where it's made, does that matter?
+106. TYLER: What about where it's made? Does that matter?
     타일러: 어디서 만들었는지는요? 그건 중요해요?
 
 107. KEISHA: I'd love to buy American, I would, but with what grocery prices are doing, I buy what I can afford, and I'm not going to feel guilty about that.
@@ -339,7 +339,7 @@
 108. SAM: You shouldn't. That makes total sense.
     샘: 그러실 필요 없어요. 완전히 이해돼요.
 
-109. KEISHA: What about noise, though, is your part the thing that makes them loud? Because my old one sounded like a garbage truck, and my baby woke up every time.
+109. KEISHA: What about noise, though? Is your part the thing that makes them loud? Because my old one sounded like a garbage truck, and my baby woke up every time.
     키샤: 근데 소음은요, 그쪽 부품이 시끄럽게 만드는 거예요? 제 옛날 거는 쓰레기차 소리가 나서 아기가 매번 깼거든요.
 
 110. SAM: Actually, yes, and that's exactly what we're trying to fix.
@@ -354,13 +354,13 @@
 113. HAROLD: You two looking at the Haverfords? Don't buy the cheap one. The drum's plastic, and my neighbor's broke in two years.
     해럴드: 두 분 해버퍼드 보는 거요? 싼 거는 사지 마요. 드럼이 플라스틱이라 우리 옆집 거는 2년 만에 고장 났어요.
 
-114. SAM: We're not buying, sir, we're actually asking people how they choose, if you don't mind.
+114. SAM: We're not buying, sir. We're actually asking people how they choose, if you don't mind.
     샘: 저희 사려는 건 아니에요, 선생님. 사실 사람들이 어떻게 고르는지 여쭤보는 중인데, 괜찮으시면요.
 
 115. HAROLD: Mind? Son, I'm seventy-four, and I've got nothing but time. My wife sent me here to buy a dryer, and I've been looking at washers for forty minutes.
     해럴드: 괜찮냐고? 젊은이, 나 일흔넷이야, 남는 게 시간이지. 아내가 건조기 사 오라고 보냈는데, 40분째 세탁기만 보고 있어.
 
-116. TYLER: And how do you choose, sir, and what do you look at first?
+116. TYLER: So how do you choose, sir? What do you look at first?
     타일러: 그럼 어떻게 고르세요, 선생님? 뭘 제일 먼저 보세요?
 
 117. HAROLD: I look at the back, where it's made. Our last washer was built in Ohio in 1999, and it lasted twenty-five years, twenty-five! Everything now comes from overseas and dies in six.
@@ -376,7 +376,7 @@
     타일러: 그럼 둘 다 잡아야 하네요. 선생님이랑 손자분이랑.
 
 121. HAROLD: Good luck with my grandson. He thinks a washing machine is a thing that lives in his mother's basement.
-    해럴드: 내 손자 잡으려면 행운을 빌어. 걔는 세탁기가 엄마네 지하실에 사는 생물인 줄 알아.
+    해럴드: 내 손자 잡으려면 행운을 빌어. 걔는 세탁기가 원래 엄마네 지하실에 사는 물건인 줄 알아.
 
 122. SAM: One more question, sir: what would make you trust a new brand of washer, one you've never heard of?
     샘: 하나만 더요, 선생님. 처음 들어 보는 새 브랜드 세탁기를 믿으려면 뭐가 있어야 해요?
@@ -387,10 +387,10 @@
 124. SAM: Ten years on the motor is a good idea, sir. Thank you, really.
     샘: 모터 10년 보증, 좋은 생각이네요, 선생님. 정말 감사합니다.
 
-125. HAROLD: Make something that lasts, and now help me find a dryer, son.
+125. HAROLD: Make something that lasts. Now help me find a dryer, son.
     해럴드: 오래가는 걸 만들어. 이제 건조기 찾는 것 좀 도와줘, 젊은이.
 
-126. TYLER: Okay, we're in the truck and the heat's on. You've been quiet for ten minutes, which is a record, so what are you thinking?
+126. TYLER: Okay, we're in the truck and the heat's on. You've been quiet for ten minutes, which is a record. What are you thinking?
     타일러: 좋아요, 트럭 탔고 히터 켰어요. 10분째 조용하신데, 신기록이에요. 무슨 생각 해요?
 
 127. SAM: I'm thinking we've been selling the wrong thing.
@@ -453,7 +453,7 @@
 146. GARY: Ha, okay, just get me those samples, and drive safe.
     개리: 하, 좋아요. 샘플이나 보내 줘요. 운전 조심하고.
 
-147. TYLER: Sam, check this, a news alert just came in: "Washington to review appliance efficiency standards. Some rules could be delayed or rolled back."
+147. TYLER: Sam, check this out. A news alert just came in: "Washington to review appliance efficiency standards. Some rules could be delayed or rolled back."
     타일러: 샘, 이것 좀 봐요. 방금 뉴스 알림 왔어요. "워싱턴, 가전 효율 기준 재검토 착수. 일부 규정 연기 또는 철회 가능성."
 
 148. SAM: Rolled back? Read that again for me.
@@ -462,7 +462,7 @@
 149. TYLER: It says "rolled back," Sam. That's the referee, and they might be taking it away.
     타일러: "철회"래요, 샘. 그게 그 심판이에요. 심판을 없앨 수도 있다는 거예요.
 
-150. SAM: Then we just lost one of our three weapons on the same day we found it. Call Gloria and tell her tomorrow morning at seven o'clock, everybody at Betsy.
+150. SAM: Then we just lost one of our three weapons on the same day we found it. Call Gloria and tell her: tomorrow morning at seven, everybody at Betsy.
     샘: 그럼 무기 세 개 중 하나를 찾은 바로 그날 잃은 거네. 글로리아한테 전화해. 내일 아침 일곱 시, 전원 베치 앞으로.
 
 ---

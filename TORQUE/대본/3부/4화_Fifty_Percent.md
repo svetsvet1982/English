@@ -42,8 +42,8 @@
 009. SAM: What spins today?
     샘: 오늘 뭐 돌리지?
 
-010. EARL: We've got eight hundred washer motors for Haverford with the truck at two, and forty seat motors for the Atlas tests. Rachel in Detroit wants them in salt spray by Friday.
-    얼: 해버퍼드 세탁기 모터 팔백 개고 트럭은 두 시야. 그리고 애틀러스 시험용 시트 모터 마흔 개. 디트로이트의 레이철이 금요일까지 염수 분무 시험에 넣고 싶대.
+010. EARL: We've got eight hundred washer motors for Haverford, and the truck comes at two. Then there are forty seat motors for the Atlas tests. Rachel in Detroit wants them in salt spray by Friday.
+    얼: 해버퍼드 세탁기 모터 팔백 개고 트럭은 두 시에 와. 그리고 애틀러스 시험용 시트 모터 마흔 개. 디트로이트의 레이철이 금요일까지 염수 분무 시험에 넣고 싶대.
 
 011. WEN: And don't forget the juice box test. I bought apple and grape, and grape is more aggressive.
     웬: 주스 시험도 잊지 마세요. 사과랑 포도 샀는데, 포도가 더 공격적이에요.
@@ -153,11 +153,11 @@
 046. SAM: Please do, and call me Sam.
     샘: 그래 주세요. 그리고 샘이라고 불러 주세요.
 
-047. JUDY: Border one is Korea to Ohio. The laminations come in, Customs calls them steel, and you pay fifty percent duty on the steel value, and duty is just the word we use for a tariff when you're actually paying it.
+047. JUDY: Border one is Korea to Ohio. The laminations come in, Customs calls them steel, and you pay fifty percent duty on the steel value. Duty is just the word we use for a tariff when you're actually paying it.
     주디: 첫 번째 국경은 한국에서 오하이오예요. 라미네이션이 들어오면 세관은 철강이라고 보고, 철강 가치의 50퍼센트를 관세로 내요. '듀티'는 그냥 관세를 실제로 낼 때 쓰는 말이에요.
 
 048. GLORIA: We've got that part. That's the part that made me scream this morning.
-    글로리아: 그 부분은 알아. 오늘 아침에 나를 비명 지르게 한 게 그 부분이야.
+    글로리아: 그 부분은 알아. 오늘 아침에 내가 비명 지른 게 바로 그 부분 때문이야.
 
 049. JUDY: Border two is Ohio to Mexico, where your motor goes to Brenner's seat plant in Monterrey. Mexico mostly doesn't tax an American motor going into a North American car. So far, so good.
     주디: 두 번째 국경은 오하이오에서 멕시코예요. 그쪽 모터가 몬테레이의 브레너 시트 공장으로 가요. 북미 차에 들어가는 미국산 모터엔 멕시코가 대체로 관세를 안 매겨요. 여기까진 괜찮아요.
@@ -234,8 +234,8 @@
 073. GLORIA: And what does it look like for the Korean laminations after today?
     글로리아: 그럼 오늘 이후로 한국산 라미네이션은 어때?
 
-074. JUDY: Your landed cost went up about eighteen percent overnight, but if Daesung made them in the United States, the duty would be zero.
-    주디: 도착 원가가 하룻밤에 18퍼센트쯤 올랐어요. 근데 대성이 미국에서 만들면 관세는 0이에요.
+074. JUDY: Your landed cost went up about eighteen percent overnight. Now here's the funny part: a lamination made in Ohio pays no steel duty at all.
+    주디: 도착 원가가 하룻밤에 18퍼센트쯤 올랐어요. 근데 재밌는 건, 오하이오에서 만든 라미네이션엔 철강 관세가 아예 없다는 거예요.
 
 075. SAM: So if Daesung made them here in the United States, the duty would just disappear.
     샘: 그러니까 대성이 여기 미국에서 만들면 관세가 그냥 사라진다는 거네요.
@@ -313,19 +313,19 @@
     웬: 오늘 들은 정의 중에 최고네요.
 
 100. MINJUN: Wen, you're there too, good, I need both of you. Mr. Park asked me to call. The steel tariff is a big problem for us, not just with you but with all our American customers.
-    민준: 웬, 거기 있었네요. 잘됐어요, 두 분 다 필요해요. 박 대표님이 전화하라고 하셨어요. 철강 관세가 우리한테 큰 문제예요. 샘 회사만이 아니라 미국 고객 전부랑요.
+    민준: 웬, 거기 있었네요. 잘됐어요, 두 분 다 필요해요. 박 대표님이 전화하라고 하셨어요. 철강 관세가 우리한테 큰 문제예요. 샘 회사뿐 아니라 미국 고객 전부랑 얽힌 문제거든요.
 
 101. SAM: How many American customers do you have right now, Minjun?
     샘: 지금 미국 고객이 몇 군데예요, 민준?
 
-102. MINJUN: We have eleven, and two of them are Korean battery companies in Georgia, while three are appliance companies. And then there's you, the smallest, but Mr. Park says you're the most interesting.
+102. MINJUN: We have eleven. Two of them are Korean battery companies in Georgia, and three are appliance companies. And then there's you, the smallest, but Mr. Park says you're the most interesting.
     민준: 열한 군데요. 두 곳은 조지아에 있는 한국 배터리 회사고, 세 곳은 가전 회사예요. 그리고 샘 회사가 있는데, 제일 작지만 박 대표님은 제일 흥미롭다고 하세요.
 
 103. WEN: Interesting is what people say when they mean small.
     웬: 흥미롭다는 건 작다는 뜻으로 하는 말이죠.
 
 104. MINJUN: In Korean, Mr. Park means it as a compliment. He thinks your rotor is going to be very important. Okay, here's why I'm calling, Sam. I think we should build a plant in America.
-    민준: 한국어로는 박 대표님이 칭찬으로 하신 말이에요. 샘 회사 로터가 아주 중요해질 거라고 생각하세요. 자, 전화한 이유는요, 샘, 미국에 공장을 짓자는 거예요.
+    민준: 박 대표님은 한국식으로 칭찬하신 거예요. 샘 회사 로터가 아주 중요해질 거라고 생각하세요. 자, 전화한 이유는요, 샘, 미국에 공장을 짓자는 거예요.
 
 105. SAM: You mean a plant here, in America?
     샘: 여기, 미국에 공장을 짓자고요?
@@ -351,13 +351,13 @@
 112. MINJUN: I know, and I told Mr. Park you'd say that. He said, "Ask Sam to be our partner, and then we'll talk about the map."
     민준: 알아요. 샘이 그렇게 말할 거라고 박 대표님께 말씀드렸더니 "샘한테 파트너가 돼 달라고 해. 지도 얘기는 그다음에 하고"라고 하셨어요.
 
-113. WEN: What kind of partner, exactly, and with what money, when we don't have plant money?
+113. WEN: What kind of partner, exactly? And with what money? We don't have money for a plant.
     웬: 정확히 어떤 파트너요? 무슨 돈으로요? 우린 공장 지을 돈이 없는데요.
 
 114. MINJUN: A joint venture, where Daesung puts in most of the money and the machines, and Ferrox puts in a small share plus your rotor know-how and a long-term order. It's fifty-fifty in name and seventy-thirty in money, and we can discuss.
     민준: 합작 투자요. 대성이 돈이랑 기계 대부분을 대고, Ferrox는 작은 지분에 로터 노하우랑 장기 주문을 대는 거예요. 이름은 반반, 돈은 7 대 3이고, 협의할 수 있어요.
 
-115. GLORIA: Minjun, honey, I love you, but we don't have money for a plant in Georgia, when we barely have money for steel in Ohio.
+115. GLORIA: Minjun, honey, I love you, but we don't have money for a plant in Georgia. We barely have money for steel in Ohio.
     글로리아: 민준, 얘, 사랑하지만 우린 조지아에 공장 지을 돈이 없어. 오하이오에서 강판 살 돈도 겨우 있는데.
 
 116. MINJUN: I know, Gloria, and that's why Mr. Park said seventy-thirty. And honestly, in Korea a partner is not only money. A partner is someone who stays when it's hard.
@@ -403,7 +403,7 @@
     네이트: 애틀러스가 금형비를 낸대요. 프랭크가 직접 싸워서 따냈어요. "우리가 가지면 우리가 낸다"고 하더라고요. 11년 동안 프랭크가 그런 말 하는 거 처음 들었어요.
 
 130. GLORIA: That's three hundred eighty thousand dollars. Thank you, Frank.
-    글로리아: 38만 달러네. 고마워요, 프랭크.
+    글로리아: 38만 달러네. 고마워, 프랭크.
 
 131. NATE: And here's the part you'll hate. Thirteen forty is too high, and Frank can live with thirteen ten for the long term. Net ninety stays, because Atlas pays us at ninety, so we pay you at ninety.
     네이트: 그리고 싫어하실 부분은, 13달러 40센트가 너무 높대요. 프랭크는 장기적으로 13달러 10센트면 괜찮대요. 90일 지급은 그대로예요. 애틀러스가 우리한테 90일에 주니까 우리도 그쪽에 90일에 줘요.
@@ -423,7 +423,7 @@
 136. SAM: Mexico? Nate, I'm in Ohio, and we make motors in Ohio.
     샘: 멕시코요? 네이트, 전 오하이오에 있고 우린 오하이오에서 모터를 만들어요.
 
-137. NATE: I'm standing in my seat plant in Monterrey, and there's an empty building next door. If you built the motors here next to my seats, your motor would never cross a border, with no steel games, no forty-eight-hour paperwork, and lower labor cost too.
+137. NATE: I'm standing in my seat plant in Monterrey, and there's an empty building next door. If you built the motors here next to my seats, your motor would never cross a border. That means no steel games, no forty-eight-hour paperwork, and lower labor costs too.
     네이트: 지금 몬테레이 시트 공장에 서 있는데 옆에 빈 건물이 하나 있어요. 여기 우리 시트 옆에서 모터를 만들면 모터가 국경을 한 번도 안 건너요. 철강 장난도, 48시간 서류도 없고, 인건비도 싸죠.
 
 138. EARL: Did he just tell you to move my line to Mexico?
@@ -432,7 +432,7 @@
 139. SAM: Nate, my people are in Ohio, and our core is in Ohio.
     샘: 네이트, 우리 사람들은 오하이오에 있고, 우리 핵심도 오하이오에 있어요.
 
-140. NATE: I'm not saying move everything, I'm saying think about it. Every motor company that wants to grow in automotive ends up with something in Mexico, and it's called nearshoring, close enough to drive and cheap enough to compete.
+140. NATE: I'm not saying move everything, I'm saying think about it. Every motor company that wants to grow in automotive ends up with something in Mexico. It's called nearshoring: close enough to drive to and cheap enough to compete.
     네이트: 다 옮기라는 게 아니라 생각해 보라는 거예요. 자동차 쪽에서 크고 싶은 모터 회사는 결국 다 멕시코에 뭔가를 둬요. 니어쇼어링이라고 하죠. 차로 갈 만큼 가깝고 경쟁할 만큼 싸고요.
 
 141. TYLER: So it's nearshoring, not offshoring.
@@ -463,7 +463,7 @@
     얼: 2006년에도 딱 그렇게들 말했어. 보는 거랑 옮기는 건 다르다고.
 
 150. GLORIA: Then he'll take you with him, Earl, and you can look at Mexico together. And bring me back a receipt for everything.
-    글로리아: 그럼 너도 데려가라고 해, 얼. 멕시코 같이 보면 되잖아. 그리고 나한테 전부 영수증 챙겨 와.
+    글로리아: 그럼 샘이 너도 데려가면 되겠네, 얼. 멕시코 같이 보면 되잖아. 그리고 영수증은 하나도 빠짐없이 챙겨 와.
 
 ---
 

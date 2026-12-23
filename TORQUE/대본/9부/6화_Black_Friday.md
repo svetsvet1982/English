@@ -30,7 +30,7 @@
 005. TYLER: It's a good book, and it has a chapter called "Be the Customer."
     타일러: 좋은 책이에요. '고객이 되어라'라는 장도 있고요.
 
-006. LILY: Is there a chapter called "Be Warm," because I can't feel my feet?
+006. LILY: Is there a chapter called "Be Warm"? Because I can't feel my feet.
     릴리: '따뜻하게 있어라'라는 장은 없어요? 발에 감각이 없는데.
 
 007. SAM: I told you to wear two coats, just like Wen.
@@ -78,13 +78,13 @@
 021. SAM: Almost disposable, huh, that's interesting.
     샘: 거의 일회용이라, 흠, 흥미롭네요.
 
-022. RUSTY: Are you in the trades, because you've got the hands for it?
+022. RUSTY: Are you in the trades? You've got the hands for it.
     러스티: 현장 일 해? 손이 딱 그런 손인데.
 
-023. SAM: Motors, actually, because I build motors in Moraine.
+023. SAM: Motors, actually. I build motors in Moraine.
     샘: 사실 모터요. 모레인에서 모터 만들어요.
 
-024. RUSTY: No kidding, car motors, like the ones in my old truck?
+024. RUSTY: No kidding. Car motors, like the ones in my old truck?
     러스티: 진짜? 자동차 모터? 내 고물 트럭에 든 그런 거?
 
 025. SAM: Motors for car seats, washing machines, drones and data centers, and soon, drills.
@@ -111,7 +111,7 @@
 032. LILY: Dad, that guy just jumped over a shopping cart.
     릴리: 아빠, 저 아저씨 방금 쇼핑 카트를 뛰어넘었어.
 
-033. SAM: That's Black Friday, Lil, and welcome to America, so stay behind Rusty.
+033. SAM: That's Black Friday, Lil, welcome to America. Just stay behind Rusty.
     샘: 그게 블랙프라이데이야, 릴, 미국에 온 걸 환영해. 러스티 뒤에 붙어 있어.
 
 034. TYLER: The tool aisle is aisle seventeen, and look, there's the Stryde pile, which is already half gone.
@@ -162,13 +162,13 @@
 049. LILY: I'm an engineering student at Purdue.
     릴리: 저 퍼듀 공대생인데요.
 
-050. TYLER: Today you're my assistant at Purdue.
-    타일러: 오늘은 퍼듀 출신 내 조수야.
+050. TYLER: Today you're my assistant from Purdue.
+    타일러: 오늘은 퍼듀에서 온 내 조수야.
 
 051. TASHA: Excuse me, do you work here? I'm trying to decide between these two washers, and the tags are making my head hurt.
     타샤: 실례합니다, 여기 직원이세요? 이 세탁기 두 대 중에 고르려는데 가격표 보니까 머리가 아파요.
 
-052. TYLER: We work with Haverford, and we're happy to help. I'm Tyler, so what are you looking at?
+052. TYLER: We work with Haverford, and we're happy to help. I'm Tyler. What are you looking at?
     타일러: 저흰 해버퍼드랑 일하고, 기꺼이 도와드릴게요. 전 타일러예요. 뭘 보고 계세요?
 
 053. TASHA: I'm Tasha, and we just bought our first house in Fairborn. The laundry room is right next to the baby's room, so I need quiet, like, really quiet.
@@ -189,8 +189,8 @@
 058. LILY: These are display models, so they're plugged in. Tyler, can you run both on the spin test? The store lets you do it for ten seconds.
     릴리: 이건 진열용이라 전원이 연결돼 있어요. 타일러, 둘 다 탈수 시험 모드로 돌려 줄 수 있어요? 매장에서 10초까지 허용해요.
 
-059. TYLER: It's running now, and we'll do the left one first.
-    타일러: 지금 돌아가요. 왼쪽부터 할게요.
+059. TYLER: Okay, we'll do the left one first, and it's running now.
+    타일러: 좋아요, 왼쪽부터 할게요. 지금 돌아가요.
 
 060. TASHA: Wait, is it even on? I can barely hear it.
     타샤: 잠깐, 켜지긴 한 거예요? 거의 안 들려요.
@@ -213,8 +213,8 @@
 066. SAM: Lily.
     샘: 릴리.
 
-067. LILY: What? That one's true, and not allegedly, it's just true.
-    릴리: 뭐? 그건 사실이잖아, '주장상'이 아니라 그냥 사실이야.
+067. LILY: What? That one's not allegedly true, it's just true.
+    릴리: 뭐? 그건 '주장상' 사실이 아니라 그냥 사실이잖아.
 
 068. SAM: Fair enough, that one's just true.
     샘: 인정, 그건 그냥 사실이지.
@@ -225,19 +225,19 @@
 070. SAM: Can I give you the honest version? If the baby's room is right next door, the quiet is worth it. If it was in a basement, I'd tell you to save the money.
     샘: 솔직한 버전 말씀드려도 될까요? 아기 방이 바로 옆이면 조용한 게 그 값어치가 있어요. 지하실에 있다면 돈 아끼시라고 하겠어요.
 
-071. TASHA: You'd tell me to buy the cheaper one? Isn't that against your job?
-    타샤: 더 싼 걸 사라고 하신다고요? 그거 일하시는 데 반대되는 거 아니에요?
+071. TASHA: You'd tell me to buy the cheaper one? Isn't that bad for business?
+    타샤: 더 싼 걸 사라고 하신다고요? 그거 장사에 안 좋은 거 아니에요?
 
-072. SAM: My job is that you still trust the label on the left in ten years. That's the whole point of the warranty.
+072. SAM: My job is making sure you still trust the label on the left ten years from now. That's the whole point of the warranty.
     샘: 제 일은 10년 뒤에도 왼쪽 라벨을 믿으시게 하는 거예요. 보증의 핵심이 그거예요.
 
-073. TASHA: Ten years, so by then the baby will be ten. Okay, I'll take the quiet one, so where do I pay?
+073. TASHA: Ten years, so by then the baby will be ten. Okay, I'll take the quiet one. Where do I pay?
     타샤: 10년이면 그땐 아기가 열 살이네요. 좋아요, 조용한 거로 할게요. 어디서 계산해요?
 
 074. TYLER: Register four, and tell them aisle nine sent you.
     타일러: 4번 계산대요. 9번 통로에서 보냈다고 하세요.
 
-075. TASHA: Thank you, all of you, and especially the motor student, because you should do this for a living.
+075. TASHA: Thank you, all of you, and especially you, the motor student. You should do this for a living.
     타샤: 다들 고마워요. 특히 모터 공부하는 학생분, 이걸 직업으로 하셔야겠어요.
 
 076. LILY: That's the plan, actually.
@@ -261,7 +261,7 @@
 082. SAM: Rusty, did you get your other hundred dollars of stuff?
     샘: 러스티, 나머지 백 달러어치는 사셨어요?
 
-083. RUSTY: It was two hundred, and my wife's going to kill me. Listen, I was thinking about what you said about drills, so what's wrong with mine, and why'd the first one smoke?
+083. RUSTY: It was two hundred, and my wife's going to kill me. Listen, I was thinking about what you said about drills. What's wrong with mine, and why'd the first one smoke?
     러스티: 이백 달러야, 마누라한테 죽었다. 있잖아, 아까 드릴 얘기 한 거 생각해 봤는데, 내 거 뭐가 문제야? 첫 번째 건 왜 연기 났어?
 
 084. SAM: I can't talk about their motor specifically, but I can tell you how motors in general die, which is from heat.
@@ -285,10 +285,10 @@
 090. LILY: Basically, yes, because it was too polite to stop.
     릴리: 기본적으로는요. 너무 예의 바르게 굴다가 못 멈춘 거죠.
 
-091. RUSTY: Then what do I do, when I just bought two more?
+091. RUSTY: Then what do I do? I just bought two more.
     러스티: 그럼 난 어떻게 해? 방금 두 개 더 샀는데.
 
-092. SAM: Keep your receipt, and give it rests on long days, and if one gets hot enough that you notice, put it down.
+092. SAM: Keep your receipt, and give them a rest on long days. If one gets hot enough that you notice, put it down.
     샘: 영수증 보관하시고 긴 날엔 좀 쉬게 해 주세요. 그리고 뜨겁다고 느껴질 정도면 내려놓으세요.
 
 093. RUSTY: So it's buyer beware, huh?
@@ -303,10 +303,10 @@
 096. TYLER: Uh-oh, are we in trouble?
     타일러: 어이쿠, 저희 혼난 거예요?
 
-097. KIM: That depends, so sit down. I've got four minutes, and then I have to go stop a fight over a pressure washer.
+097. KIM: That depends. Sit down, because I've got four minutes, and then I have to go stop a fight over a pressure washer.
     킴: 상황에 따라서요, 앉으세요. 4분 있는데, 그다음엔 고압 세척기 때문에 난 싸움 말리러 가야 해요.
 
-098. SAM: I'm Sam Kowalski from Ferrox Motion, and we make the motor in the Haverford washer, so is there a problem?
+098. SAM: I'm Sam Kowalski from Ferrox Motion. We make the motor in the Haverford washer. Is there a problem?
     샘: 페록스 모션의 샘 코월스키예요. 해버퍼드 세탁기에 들어가는 모터를 만드는데, 문제가 있나요?
 
 099. KIM: I know who you are. I read the paper. You're suing Calloway. And Calloway makes the motor in the Stryde drill I just sold forty of, and in the Kestrel washer you've been making sound like a mosquito.
@@ -315,19 +315,19 @@
 100. LILY: We didn't make it sound like anything, because it just sounds like that.
     릴리: 저희가 무슨 소리를 나게 한 게 아니에요. 원래 그 소리가 나요.
 
-101. KIM: Kid, I believe you, and that's not my problem. My problem is that I've got a corporate rule that vendors don't talk about other vendors' products on my floor, ever.
-    킴: 학생, 믿어요, 그게 문제가 아니에요. 제 문제는 납품업체가 제 매장에서 다른 업체 제품 얘기를 절대 하면 안 된다는 본사 규칙이 있다는 거예요.
+101. KIM: Kid, I believe you, but that's not my problem. My problem is that I've got a corporate rule that vendors don't talk about other vendors' products on my floor, ever.
+    킴: 학생, 믿어요. 근데 그게 문제가 아니에요. 제 문제는 납품업체가 제 매장에서 다른 업체 제품 얘기를 절대 하면 안 된다는 본사 규칙이 있다는 거예요.
 
 102. SAM: Fair, but we didn't say a word about Calloway. We ran your display models, and your customers made up their own minds.
     샘: 맞는 말이에요. 근데 저흰 캘러웨이에 대해 한마디도 안 했어요. 매장 진열품을 돌렸고, 손님들이 스스로 판단했어요.
 
-103. KIM: I watched you do it from the camera room, and you were careful, although the girl almost wasn't.
+103. KIM: I watched you do it from the camera room, and you were careful, but the girl almost wasn't.
     킴: 카메라실에서 지켜봤는데 조심하시더군요. 학생은 거의 안 조심할 뻔했지만요.
 
 104. LILY: Almost.
     릴리: '거의'요.
 
-105. KIM: Almost. Here's why I really called you back here, off the record, so do you know what a return rate is?
+105. KIM: Almost. Here's why I really called you back here, off the record. Do you know what a return rate is?
     킴: '거의'. 진짜로 뒤로 부른 이유는 이건데, 비공식적으로요. 반품률이 뭔지 아세요?
 
 106. TYLER: The percentage of things people buy and then bring back.
@@ -339,7 +339,7 @@
 108. SAM: Eleven percent, wow.
     샘: 11퍼센트라니, 와.
 
-109. KIM: And every return costs me. Processing, the restocking, the angry customer at the service desk. On a seventy-nine dollar doorbuster, I'm losing money twice.
+109. KIM: And every return costs me. Processing, restocking, the angry customer at the service desk. On a seventy-nine-dollar doorbuster, I'm losing money twice.
     킴: 그리고 반품마다 저한테 비용이 들어요. 처리, 재입고, 서비스 데스크의 화난 손님. 79달러 도어버스터면 두 번 손해 보는 거예요.
 
 110. LILY: Then why do you sell it?
@@ -363,10 +363,10 @@
 116. SAM: What kind of story do you mean?
     샘: 어떤 이야기 말씀이세요?
 
-117. KIM: A drill made in Ohio, by an Ohio company, with a motor made in Ohio, which runs cooler and which my contractors don't bring back. Is that a story you have?
+117. KIM: A drill made in Ohio, by an Ohio company, with a motor made in Ohio, that runs cooler and that my contractors don't bring back. Is that a story you have?
     킴: 오하이오 회사가 오하이오에서 만들고 오하이오산 모터가 들어간 드릴, 더 시원하게 돌아가서 우리 시공업자들이 반품하지 않는 거요. 그런 이야기 갖고 계세요?
 
-118. SAM: Not yet, but maybe in January, although I can't tell you whose drill yet.
+118. SAM: Not yet, but maybe in January. I just can't tell you whose drill yet.
     샘: 아직요, 1월이면 어쩌면요. 근데 누구네 드릴인지는 아직 말씀 못 드려요.
 
 119. KIM: You don't have to. There are only two drill companies in Ohio, and one of them makes pipe wrenches. Tell Canton to call me.
@@ -384,10 +384,10 @@
 123. LILY: Can I say something about the Kestrel washer? People are going to buy it today because it's cheaper and it says rare-earth-free, and they think that's the same as good.
     릴리: 케스트럴 세탁기에 대해 한마디 해도 돼요? 사람들이 오늘 그걸 살 거예요, 더 싸고 희토류 없다고 써 있으니까요. 그게 좋은 거랑 같은 거라고 생각해요.
 
-124. KIM: Most of them will be happy with it, and some of them will hear a mosquito. That's retail, honey, because I can't protect everybody, so I stock my shelves with things I'd buy my mother.
+124. KIM: Most of them will be happy with it, and some of them will hear a mosquito. That's retail, honey. I can't protect everybody, so I stock my shelves with things I'd buy for my mother.
     킴: 대부분은 만족하고 몇몇은 모기 소리를 듣겠죠. 그게 소매업이에요, 학생. 모두를 지켜 줄 순 없으니까, 우리 엄마한테 사 드릴 만한 걸로 진열대를 채우는 거예요.
 
-125. KIM: That's four minutes, so I have to go, because somebody's about to throw a pressure washer.
+125. KIM: That's four minutes, and I have to go. Somebody's about to throw a pressure washer.
     킴: 4분 됐네요, 가야 해요. 누가 고압 세척기를 던지기 직전이거든요.
 
 126. TYLER: Okay, that was the best four minutes of my career.
@@ -415,9 +415,9 @@
     릴리: 안녕하세요, 웬에 대해 기사 쓰신 기자님이죠.
 
 134. MEGAN: I am. Your dad has told me "no comment" more times than anybody alive.
-    메건: 맞아요. 당신 아빠는 살아 있는 누구보다 나한테 "노 코멘트"를 많이 했어요.
+    메건: 맞아요. 아버님은 살아 있는 누구보다 저한테 "노 코멘트"를 많이 하셨어요.
 
-135. SAM: That's not true, because Calloway's told you more.
+135. SAM: That's not true. Calloway's told you more.
     샘: 그건 사실이 아니에요. 캘러웨이가 더 많이 했죠.
 
 136. MEGAN: Fair. Can I ask you something on background, not for quotes, just so I don't get something wrong?
@@ -441,7 +441,7 @@
 142. MEGAN: I'll find it myself, but that's not why I'm really here.
     메건: 제가 직접 찾을게요. 근데 그게 제가 여기 온 진짜 이유는 아니에요.
 
-143. SAM: Here we go, because I knew this wasn't about washers.
+143. SAM: Here we go. I knew this wasn't about washers.
     샘: 시작이군. 세탁기 때문이 아닐 줄 알았어요.
 
 144. MEGAN: Three weeks ago, a source gave me a copy of an internal Calloway email from 2025, from a manager writing to his team about the EverSpin launch, and it's two sentences long.
@@ -450,7 +450,7 @@
 145. LILY: And what does it say?
     릴리: 그래서 뭐라고 써 있어요?
 
-146. MEGAN: I'm not going to read it to you in a parking lot. But if it's real, it's the most important two sentences anybody has written about your company.
+146. MEGAN: I'm not going to read it to you in a parking lot. But if it's real, they're the two most important sentences anybody has written about your company.
     메건: 주차장에서 읽어 드리진 않을 거예요. 근데 그게 진짜라면, 누군가가 당신 회사에 대해 쓴 가장 중요한 두 문장이에요.
 
 147. SAM: Where did you get it?

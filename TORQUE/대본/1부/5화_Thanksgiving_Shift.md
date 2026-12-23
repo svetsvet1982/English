@@ -18,7 +18,7 @@
 001. LILY: Dad, the turkey is still frozen in the middle. I can feel it, and it's like a rock.
     릴리: 아빠, 칠면조 가운데가 아직 얼어 있어. 만져져. 돌 같아.
 
-002. SAM: That's impossible. It's been in the fridge since Monday, which is what your mom told me.
+002. SAM: That's impossible. It's been in the fridge since Monday. That's what your mom told me.
     샘: 그럴 리가 없어. 월요일부터 냉장고에 있었는데. 엄마가 월요일이라고 했어.
 
 003. LILY: Mom's note on the fridge says Saturday, in capital letters, with three exclamation points.
@@ -30,7 +30,7 @@
 005. STAN: Put it in the sink in cold water, and change the water every thirty minutes, which is how your mother did it the year I forgot.
     스탠: 싱크대에 넣어서 찬물에 담가. 30분마다 물 갈아 주고. 내가 까먹은 해에 네 엄마가 그렇게 했다.
 
-006. LILY: Wait, Grandpa, you also forgot the turkey once, when you never forget anything?
+006. LILY: Wait, Grandpa, you forgot the turkey once too? You never forget anything.
     릴리: 잠깐, 할아버지도 칠면조 까먹은 적 있어요? 할아버지는 아무것도 안 까먹잖아요.
 
 007. STAN: Twice, and the second time we had spaghetti, and nobody complained except your father, who was eight and very dramatic.
@@ -57,13 +57,13 @@
 014. LILY: Dad, do you know how much a dozen eggs costs right now? I went to the store with Mom on Sunday, and she almost cried in the egg aisle.
     릴리: 아빠, 지금 달걀 한 판에 얼마인지 알아? 일요일에 엄마랑 마트 갔었는데, 엄마가 달걀 코너에서 거의 울 뻔했어.
 
-015. SAM: Is it that bad? I haven't been grocery shopping in a month, since your mom does it.
+015. SAM: Is it that bad? I haven't been grocery shopping in a month. Your mom does it.
     샘: 그렇게 심해? 한 달 동안 장을 안 봤네. 엄마가 보니까.
 
-016. LILY: It's the bird flu thing, something about chickens getting sick, and the sign said "limit two per customer," so Mom said she felt like it was nineteen seventy-nine.
+016. LILY: It's the bird flu thing, something about chickens getting sick. The sign said "limit two per customer," and Mom said it felt like nineteen seventy-nine.
     릴리: 조류독감 때문이래. 닭들이 아파서 어쩌고. 표지판에 "1인당 두 판 한정"이라고 써 있었고, 엄마가 1979년으로 돌아간 기분이래.
 
-017. STAN: Nineteen seventy-nine was worse, with gas lines around the block, and your grandmother and I waited two hours to fill up the Chevy.
+017. STAN: Nineteen seventy-nine was worse. Gas lines went around the block, and your grandmother and I waited two hours to fill up the Chevy.
     스탠: 1979년이 더 심했지. 주유소 줄이 블록을 한 바퀴 돌았어. 네 할머니랑 나는 셰비에 기름 넣으려고 두 시간 기다렸다.
 
 018. LILY: Okay, Grandpa, but you didn't have to pay eight dollars for eggs.
@@ -72,7 +72,7 @@
 019. STAN: Eight dollars for eggs? Who on earth is selling eggs for eight dollars?
     스탠: 8달러? 달걀에? 누가 달걀을 8달러에 팔아?
 
-020. SAM: Everybody, Dad. Everything costs more than it did a few years ago, groceries, insurance, Lily's braces, all of it.
+020. SAM: Everybody, Dad. Everything costs more than it did a few years ago: groceries, insurance, Lily's braces, all of it.
     샘: 다들요, 아버지. 몇 년 전보다 다 비싸요. 장보기, 보험, 릴리 교정기까지요.
 
 021. LILY: My braces are off, Dad, remember?
@@ -102,7 +102,7 @@
 029. SAM: Most things are good and bad, sweetheart, and that's what grown-up life is. Now peel those potatoes, please.
     샘: 대부분은 좋기도 하고 나쁘기도 해, 우리 딸. 그게 어른의 삶이야. 감자 좀 깎아 줘.
 
-030. LILY: Wow, you turned a lesson into a chore, which is very smooth.
+030. LILY: Wow, you turned a lesson into a chore. Very smooth.
     릴리: 와, 교훈을 집안일로 바꿨네. 아주 매끄러워.
 
 031. STAN: Your father learned that trick from me, and I learned it from the Army.
@@ -156,7 +156,7 @@
 047. LILY: Don't make that face at me, Dad.
     릴리: 아빠, 그런 표정 짓지 마.
 
-048. SAM: What face, when I don't have a face? This is just my normal face.
+048. SAM: What face? I don't have a face. This is just my normal face.
     샘: 무슨 표정? 나 표정 없어. 이게 그냥 평소 얼굴이야.
 
 049. LILY: You have your "my daughter wants to go to my school" face, and it's very obvious. Grandpa, he has the face, right?
@@ -207,11 +207,11 @@
 064. SAM: The kind where, if it works, Purdue is easy, and if it doesn't work, we figure it out another way, with scholarships, loans, or maybe Ohio State for two years first.
     샘: 잘되면 퍼듀는 문제없고, 안 되면 다른 방법을 찾는 그런 거. 장학금, 대출, 아니면 처음 2년은 오하이오 주립대라든가.
 
-065. LILY: That's not a yes or a no, Dad, that's a politician answer.
+065. LILY: That's not a yes or a no, Dad. That's a politician's answer.
     릴리: 그건 된다도 안 된다도 아니잖아, 아빠. 정치인 대답이야.
 
-066. SAM: No, it's not, but it's true, and I'll always tell you the truth, even when I don't have a good answer.
-    샘: 아니야. 근데 사실이야. 좋은 대답이 없을 때도 아빠는 항상 진실을 말할게.
+066. SAM: It's not a politician's answer, it's the truth. And I'll always tell you the truth, even when I don't have a good answer.
+    샘: 정치인 대답 아니야. 사실이야. 좋은 대답이 없을 때도 아빠는 항상 진실을 말할게.
 
 067. LILY: Okay, I can work with that, as long as you don't lie to me.
     릴리: 좋아. 그 정도면 됐어. 나한테 거짓말만 안 하면.
@@ -246,8 +246,8 @@
 077. LILY: Dad, can I still apply to Purdue, even if it's expensive?
     릴리: 아빠, 그래도 퍼듀 지원해도 돼? 비싸도?
 
-078. SAM: Apply anywhere you want, Lil, even MIT if you want. Getting in is your job, and paying for it is mine.
-    샘: 가고 싶은 데 어디든 지원해, 릴. MIT도 하고 싶으면 해. 붙는 건 네 일이고, 돈 내는 건 내 일이야.
+078. SAM: Apply anywhere you want, Lil, even MIT. Getting in is your job, and paying for it is mine.
+    샘: 가고 싶은 데 어디든 지원해, 릴. MIT도 괜찮아. 붙는 건 네 일이고, 돈 내는 건 내 일이야.
 
 079. LILY: Dad, MIT is like sixty thousand a year, and that's before books and food.
     릴리: 아빠, MIT는 1년에 6만 달러쯤이야. 책값이랑 밥값 빼고.
@@ -312,11 +312,11 @@
 099. STAN: The leg is fine, but the physical therapist is a sadist. Sit down and tell my son about the strike.
     스탠: 다리는 괜찮아. 물리치료사가 가학적이라 그렇지. 앉아라. 내 아들한테 파업 얘기 좀 해 줘.
 
-100. SAM: What strike, when Dad never talks about any strike?
+100. SAM: What strike? Dad never talks about any strike.
     샘: 무슨 파업이요? 아버지는 파업 얘기 한 번도 안 하셨는데.
 
 101. EARL: It was the summer of nineteen ninety-eight. The union went on strike at a couple of parts plants up in Michigan, and because everything depends on everything, plants all over the country ran out of parts and stopped, Moraine too.
-    얼: 98년. 1998년 여름이었지. 노조가 미시간 부품 공장 두어 곳에서 파업에 들어갔는데, 다 서로 엮여 있으니까 전국 공장이 부품이 떨어져서 멈췄어. 모레인도.
+    얼: 1998년 여름이었지. 노조가 미시간 부품 공장 두어 곳에서 파업에 들어갔는데, 다 서로 엮여 있으니까 전국 공장이 부품이 떨어져서 멈췄어. 모레인도.
 
 102. SAM: I remember that summer. I was in college, and Dad was home a lot.
     샘: 그 여름 기억나요. 전 대학생이었고, 아버지가 집에 많이 계셨어요.
@@ -324,7 +324,7 @@
 103. EARL: It was seven weeks with no paycheck, just strike pay, which was nothing. I had two babies at home and a car payment, and I was ready to quit and go drive a truck.
     얼: 7주였어. 월급은 없고 파업 수당뿐인데 그건 쥐꼬리였지. 집엔 애가 둘에 차 할부도 있어서, 다 그만두고 트럭 몰러 갈 생각이었다.
 
-104. SAM: So what happened, since you obviously didn't drive a truck?
+104. SAM: So what happened? You obviously didn't drive a truck.
     샘: 그래서 어떻게 됐어요? 트럭은 안 모셨잖아요.
 
 105. EARL: Your father showed up at my house every Friday with groceries, every single Friday. He didn't have any more money than I did, he just showed up.
@@ -402,8 +402,8 @@
 129. ERIN: From a battery. His scooter battery caught fire in the garage, and he tried to carry it outside. He's going to be okay, but it was bad.
     에린: 배터리 때문에. 킥보드 배터리가 차고에서 불이 붙었는데, 그걸 밖으로 들고 나가려고 했대. 괜찮아질 거긴 한데, 심했어.
 
-130. SAM: I heard about that kind of thing in Brooklyn last week, where the shop owner keeps her batteries in a fireproof cabinet.
-    샘: 지난주에 브루클린에서 그런 얘기 들었어. 가게 사장이 배터리를 방화 캐비닛에 보관하더라.
+130. SAM: I heard about that kind of thing in Brooklyn last week. The shop owner there keeps her batteries in a fireproof cabinet.
+    샘: 지난주에 브루클린에서 그런 얘기 들었어. 거기 가게 사장은 배터리를 방화 캐비닛에 보관하더라.
 
 131. ERIN: She's a smart woman. Promise me your motors will never set anyone's garage on fire.
     에린: 똑똑한 여자네. 당신 모터는 절대 남의 차고에 불 안 낸다고 약속해.
@@ -429,7 +429,7 @@
 138. SAM: The truth, that I don't know yet, and that it depends on the company.
     샘: 사실대로. 아직 모른다고. 회사에 달렸다고.
 
-139. ERIN: Sam, can I say something while you just listen, without fixing it?
+139. ERIN: Sam, can I say something, and you just listen without trying to fix it?
     에린: 샘, 내가 말할 테니까 그냥 들어 줄래? 고치려 들지 말고, 그냥 들어.
 
 140. SAM: Okay, I'm just listening.
@@ -450,7 +450,7 @@
 145. ERIN: Good. Now give me the pie before my break ends.
     에린: 좋아. 이제 휴식 끝나기 전에 파이 내놔.
 
-146. SAM: Sorry, that's my phone, and it's Wen, on Thanksgiving, when she doesn't usually text on holidays.
+146. SAM: Sorry, that's my phone. It's Wen, on Thanksgiving, and she doesn't usually text on holidays.
     샘: 미안, 전화. 웬이네. 추수감사절에. 명절엔 보통 문자 안 하는데.
 
 147. ERIN: Of course it's Wen. She probably doesn't even know it's a holiday. What does she say?

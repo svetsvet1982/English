@@ -103,7 +103,7 @@
     얼: 2016년부터 매일.
 
 030. TONY: And you know the worst part? In October and November I couldn't keep up. I had a waiting list of sixty families, and I worked Thanksgiving morning.
-    토니: 제일 웃긴 게 뭔지 알아? 10월, 11월엔 감당이 안 됐어. 대기 명단에 가족이 예순 집이었고, 추수감사절 아침에도 일했어.
+    토니: 제일 속 터지는 게 뭔지 알아? 10월, 11월엔 감당이 안 됐어. 대기 명단에 가족이 예순 집이었고, 추수감사절 아침에도 일했어.
 
 031. EARL: We were one of them, and Loretta made the guy wait three hours until she found the right spot for the outdoor unit.
     얼: 우리도 그중 하나였어. 로레타가 실외기 자리 찾을 때까지 기사를 세 시간이나 기다리게 했지.
@@ -144,8 +144,8 @@
 043. TONY: Then the country should come to Columbus. My phone says different.
     토니: 그럼 전국이 콜럼버스에 와 봐야 해. 내 전화는 딴 얘기 하거든.
 
-044. GLORIA: And I believe your phone, and here's why both are true. Down south, where it's warm, people already used heat pumps and electricity is the default, but up here it's cold and gas is cheap.
-    글로리아: 난 네 전화를 믿어. 둘 다 맞는 이유는 이거야. 남부는 따뜻하니까 원래 히트펌프를 쓰고 전기가 기본이야. 여긴 춥고 가스가 싸.
+044. GLORIA: And I believe your phone, and here's why both are true. Down south, where it's warm, people already use heat pumps and electricity is the default, but up here it's cold and gas is cheap.
+    글로리아: 난 네 전화를 믿어. 둘 다 맞는 이유는 이거야. 따뜻한 남부에선 원래 히트펌프를 쓰고 전기가 기본이야. 근데 여긴 춥고 가스가 싸.
 
 045. SAM: So in Ohio, the credit was doing more of the work.
     샘: 그러니까 오하이오에선 공제가 더 많은 일을 하고 있었던 거네요.
@@ -180,11 +180,11 @@
 055. SAM: Five thousand divided by three-fifty is fourteen years.
     샘: 5천 나누기 350이면 14년이네요.
 
-056. GLORIA: Fourteen years, while last year, with the two-thousand-dollar credit and a power company rebate, the extra cost was about twenty-five hundred, which is seven years.
+056. GLORIA: Fourteen years. Last year, with the two-thousand-dollar credit and a power company rebate, the extra cost was about twenty-five hundred, which works out to seven years.
     글로리아: 14년. 작년엔 2천 달러 공제에 전력회사 환급까지 받으면 추가 비용이 2,500 정도였어. 그럼 7년이지.
 
 057. TONY: At seven years people say yes, and at fourteen years people say, "We'll think about it."
-    토니: 7년이면 사람들이 해요. 14년이면 "생각해 볼게요" 하지.
+    토니: 7년이면 사람들이 하자고 해. 14년이면 "생각해 볼게요" 하고.
 
 058. GLORIA: And "we'll think about it" means no. In twenty-five years at a bank, nobody ever came back after "we'll think about it."
     글로리아: 그리고 "생각해 볼게요"는 안 한다는 뜻이야. 은행에서 25년 일했는데, 그 말 하고 다시 온 사람은 한 명도 없었어.
@@ -223,7 +223,7 @@
     글로리아: 나도 들었어. 그래서 찾아봤지. 웹사이트에 "곧 시작"이라고 써 있더라. 그게 꽤 오래됐어. 난 "곧 시작"은 내 칠판에 안 올려.
 
 070. SAM: Fair enough. So where does Ferrox fit in all this?
-    샘: 그렇네요. 그럼 이 모든 것에서 페록스는 어디에 들어가요?
+    샘: 그렇네요. 그럼 이 판에서 페록스는 어디에 끼는 거예요?
 
 071. GLORIA: That's the right question. Tony, roughly how many furnaces and air conditioners are there in Columbus?
     글로리아: 그게 맞는 질문이야. 토니, 콜럼버스에 퍼니스랑 에어컨이 대충 몇 대나 있어?
@@ -375,7 +375,7 @@
 120. AMY: Really? I expected you to argue with me.
     에이미: 정말요? 반박하실 줄 알았는데요.
 
-121. SAM: Some people think the credit was smart policy and some think it was a subsidy for people who could already afford it, and I've heard both at my own lunch table, but I just build the motor.
+121. SAM: Some people think the credit was smart policy, and some think it was a subsidy for people who could already afford it. I've heard both at my own lunch table. Me, I just build the motor.
     샘: 공제가 현명한 정책이었다는 사람도 있고, 원래 살 여유 있는 사람들한테 준 보조금이었다는 사람도 있어요. 우리 점심 식탁에서도 둘 다 들었어요. 전 그냥 모터 만들어요.
 
 122. TONY: And I just install it, and it sounds like Ellie's awake.

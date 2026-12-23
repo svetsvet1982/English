@@ -27,7 +27,7 @@
 004. LILY: Because Grandpa says quality people always find something, and he said, "If they don't find anything, they think they didn't look hard enough."
     릴리: 할아버지가 품질 쪽 사람들은 항상 뭔가를 찾아낸다고 하셨어요. "아무것도 못 찾으면 자기가 덜 찾았다고 생각한다"고요.
 
-005. EARL: Your grandpa's right. The quality guys at Moraine once wrote me up for a crooked label, when the motor was perfect.
+005. EARL: Your grandpa's right. The quality guys at Moraine once wrote me up for a crooked label, even though the motor was perfect.
     얼: 할아버지 말이 맞아. 모레인 품질 쪽 사람들이 한번은 모터는 완벽한데 라벨이 비뚤어졌다고 날 지적했어.
 
 006. SAM: Lily, how long have you been here?
@@ -165,7 +165,7 @@
 050. TERESA: I'll call you Mr. Washington until I know you, and then I'll decide. What's this?
     테레사: 알게 될 때까진 워싱턴 씨라고 부르고, 그다음에 정할게요. 이건 뭐예요?
 
-051. EARL: That's our winding machine, Brenda, who's from two thousand eleven, and next to her is the one we bought used in Michigan.
+051. EARL: That's our winding machine, Brenda. She's a two thousand eleven, and next to her is the one we bought used in Michigan.
     얼: 우리 권선기 브렌다야. 2011년식이고, 옆에 있는 건 미시간에서 중고로 산 거야.
 
 052. TERESA: You actually name your machines?
@@ -204,7 +204,7 @@
 063. TERESA: So this is your test stand, the famous Betsy? Frank told our whole team about Betsy, and he made it sound like a religion.
     테레사: 이게 그쪽 시험대, 그 유명한 베치예요? 프랭크가 우리 팀 전체한테 베치 얘기를 했는데, 무슨 종교처럼 말하던데요.
 
-064. SAM: It's not a religion, it's a habit, where every motor gets tested, one hundred percent. We measure torque, temperature, vibration, noise, and current, and every result is saved with the serial number.
+064. SAM: It's not a religion, it's a habit. Every motor gets tested, one hundred percent. We measure torque, temperature, vibration, noise, and current, and every result is saved with the serial number.
     샘: 종교는 아니고 습관이에요. 모든 모터를 100퍼센트 시험하죠. 토크, 온도, 진동, 소음, 전류를 재고, 모든 결과가 일련번호랑 같이 저장돼요.
 
 065. TERESA: Then show me, and pick any motor from last week.
@@ -216,7 +216,7 @@
 067. TERESA: And if lot K-seven-seven-one-three turns out to be bad, can you tell me every motor that has it?
     테레사: 그럼 로트 K7713이 불량으로 판명되면, 그게 들어간 모터를 전부 말해 줄 수 있어요?
 
-068. LILY: Yes, it's four hundred and twelve motors, and here's the list, which takes eleven seconds to run.
+068. LILY: Yes, it's four hundred and twelve motors, and here's the list. It takes eleven seconds to run.
     릴리: 네, 사백열두 개요. 여기 목록이고, 돌리는 데 11초 걸려요.
 
 069. TERESA: And who are you?
@@ -309,7 +309,7 @@
 098. SAM: What happens now? Do we fail the whole audit because of one motor? Frank's thirty days don't have room for starting over, so I need to know exactly what you need from us.
     샘: 이제 어떻게 돼요? 모터 하나 때문에 감사 전체가 불합격이에요? 프랭크의 30일엔 다시 시작할 여유가 없으니까 저희한테 정확히 뭐가 필요한지 알아야 해요.
 
-099. TERESA: I leave at six. If you can show me the root cause and a containment plan by tomorrow morning, I'll write it as a corrective action, not a failure, but if you can't, I write "not approved," and Frank gets my report.
+099. TERESA: I leave at six. If you can show me the root cause and a containment plan by tomorrow morning, I'll write it as a corrective action, not a failure. If you can't, I write "not approved," and Frank gets my report.
     테레사: 전 여섯 시에 퇴근해요. 내일 아침까지 근본 원인이랑 봉쇄 계획을 보여 주시면 불합격 말고 시정 조치로 쓸게요. 못 보여 주시면 '승인 불가'라고 쓰고, 프랭크가 제 보고서를 받게 돼요.
 
 100. GLORIA: Containment. Explain it like we're tired, honey, because we are.
@@ -342,8 +342,8 @@
 109. WEN: There's a burr on the pinion gear that touches the next gear on every turn, and that's what makes the whine. Where did this gear come from?
     웬: 피니언 기어에 버가 있어서 돌 때마다 다음 기어에 닿는데, 그게 윙 소리를 내는 거예요. 이 기어 어디서 왔어요?
 
-110. LILY: Give me the tray number. Okay, it's gear lot G-four-four-zero-two, which came in on Monday with two thousand gears, and we've used three hundred and eighty of them.
-    릴리: 트레이 번호 줘 봐요. 됐다, 기어 로트 G4402예요. 월요일에 기어 이천 개로 들어왔고, 그중에 삼백팔십 개 썼어요.
+110. LILY: Give me the tray number. Okay, it's gear lot G-four-four-zero-two. Two thousand gears came in on Monday, and we've used three hundred and eighty of them.
+    릴리: 트레이 번호 줘 봐요. 됐다, 기어 로트 G4402예요. 월요일에 기어 이천 개가 들어왔고, 그중에 삼백팔십 개 썼어요.
 
 111. SAM: Three hundred and eighty, and only one of them failed.
     샘: 삼백팔십 개 중에 하나만 떨어졌네.
@@ -441,7 +441,7 @@
 142. JAYDEN: Approved? Does that mean we passed?
     제이든: 승인이요? 그럼 우리 통과한 거예요?
 
-143. TERESA: You passed my audit, and now the whole package goes to Rachel in Detroit for the final sign-off, which she has until July eighteenth to give. If I were you, I'd sleep for twelve hours.
+143. TERESA: You passed my audit, and now the whole package goes to Rachel in Detroit for the final sign-off. She has until July eighteenth. If I were you, I'd sleep for twelve hours.
     테레사: 제 감사를 통과한 거예요. 이제 서류 전체가 디트로이트의 레이철한테 가서 최종 서명을 받는데, 7월 18일까지 시간이 있어요. 저라면 열두 시간 자겠어요.
 
 144. EARL: Ma'am, thank you, and I mean it. You were tough, but you were fair, and that's all anybody on a line ever wants from a quality person. That's more than Moraine ever gave us.
@@ -450,7 +450,7 @@
 145. TERESA: You can call me Teresa, Earl. I've decided.
     테레사: 테레사라고 불러도 돼요, 얼. 정했어요.
 
-146. PATTY: She called him Earl, and did everybody hear that?
+146. PATTY: She called him Earl. Did everybody hear that?
     패티: 얼이라고 불렀어요. 다들 들었어요?
 
 147. DARNELL: That was really close, and it all came down to one gear.

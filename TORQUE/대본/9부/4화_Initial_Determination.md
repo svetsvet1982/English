@@ -60,17 +60,17 @@
 015. BEN: No, and that's not a dumb question, it's the most annoying fact about the ITC. The full decision is confidential because it's full of Calloway's secrets and yours under the protective order, so only outside lawyers can read it.
     벤: 아니. 그리고 그건 바보 같은 질문이 아니라 ITC에서 제일 짜증 나는 사실이야. 판정 전문은 보호명령에 따라 캘러웨이 비밀이랑 너희 비밀이 가득해서 기밀이야. 그래서 외부 변호사만 읽을 수 있어.
 
-016. WEN: Even I can't read it, when it's about my code?
-    웬: 제 코드에 관한 건데 저도 못 읽어요?
+016. WEN: Not even me? It's about my code.
+    웬: 저도 못 읽어요? 제 코드에 관한 건데요?
 
-017. BEN: Especially you can't read it, because it's also about their code. In a few weeks there'll be a public version with the secrets blacked out, and it'll look like a crossword puzzle.
+017. BEN: Especially not you, because it's also about their code. In a few weeks there'll be a public version with the secrets blacked out, and it'll look like a crossword puzzle.
     벤: 특히 너는 못 읽지, 그쪽 코드 얘기도 들어 있으니까. 몇 주 뒤에 비밀을 검게 지운 공개본이 나오는데, 십자말풀이처럼 보일 거야.
 
 018. SAM: So how do we find out what it says?
     샘: 그럼 무슨 내용인지 어떻게 알아요?
 
-019. BEN: There's a one-page public notice with the bottom line, and I can tell you the conclusions, but not the reasons or the numbers, just win or lose.
-    벤: 결론만 적힌 한 장짜리 공개 공지가 나와. 그리고 결론은 내가 말해 줄 수 있는데, 이유나 숫자 말고 그냥 이겼는지 졌는지만.
+019. BEN: There's a one-page public notice with the bottom line. I can tell you the conclusions, but not the reasons or the numbers. Just win or lose.
+    벤: 결론만 적힌 한 장짜리 공개 공지가 나와. 결론은 내가 말해 줄 수 있는데, 이유나 숫자는 안 돼. 그냥 이겼는지 졌는지만.
 
 020. GLORIA: Just win or lose, because that's all I've wanted to hear for sixteen months.
     글로리아: 그냥 이겼는지 졌는지. 16개월 동안 내가 듣고 싶었던 건 그것뿐이야.
@@ -81,7 +81,7 @@
 022. GLORIA: Thank you, Wen, that's very helpful.
     글로리아: 고마워, 웬, 아주 도움 되네.
 
-023. SAM: Earl's on speaker from the plant, so Earl, are you there?
+023. SAM: Earl's on speaker from the plant. Earl, are you there?
     샘: 얼이 공장에서 스피커로 연결돼 있어요. 얼, 거기 있어요?
 
 024. EARL: I'm here. I've got two hundred people on second shift pretending to work and looking at me every five minutes.
@@ -126,7 +126,7 @@
 037. SAM: Okay, okay, so what does it say?
     샘: 좋아, 좋아요, 그래서 뭐라고 써 있어요?
 
-038. BEN: Give me a minute, because it's two hundred and nine pages, so nobody talk. Gloria, stop breathing so loud.
+038. BEN: Give me a minute. It's two hundred and nine pages, so nobody talk. Gloria, stop breathing so loud.
     벤: 1분만 줘, 209쪽이니까 아무도 말하지 마. 글로리아, 숨 좀 조용히 쉬어.
 
 039. GLORIA: I'm not breathing at all, Ben.
@@ -196,7 +196,7 @@
     벤: 스탠도 못 가져, 아무도 못 가지니까. 넷, 구제 조치. 판사는 제한적 수입배제명령과 중지명령을 권고한다.
 
 061. TYLER: Can I ask what those mean? I'm standing next to Earl, and he's pretending he knows.
-    타일러: 그게 무슨 뜻인지 물어봐도 돼요? 얼 옆에 서 있는데, 아는 척하고 계셔요.
+    타일러: 그게 무슨 뜻인지 물어봐도 돼요? 얼 옆에 서 있는데, 아는 척하고 계세요.
 
 062. EARL: I know what it means, kid, it means good.
     얼: 무슨 뜻인지 알아, 꼬마야, 좋다는 뜻이야.
@@ -225,7 +225,7 @@
 070. SAM: Earl, tell them it's a win, and that it's not the end, but it's a win.
     샘: 얼, 이겼다고 전해 줘요. 끝은 아니지만, 이긴 거라고.
 
-071. EARL: I'm telling them right now, and somebody's ringing a bell on the winding line, although I don't know where they got a bell.
+071. EARL: I'm telling them right now, and somebody's ringing a bell on the winding line. I don't know where they got a bell.
     얼: 지금 전하고 있어. 누가 권선 라인에서 종을 치고 있는데, 종을 어디서 구했는지 모르겠다.
 
 072. SAM: Okay, Ben, now tell me what happens next, slowly, like I'm Earl.
@@ -246,8 +246,8 @@
 077. WEN: And then the Commission decides whether to review the judge's decision?
     웬: 그다음에 위원회가 판사 결정을 검토할지 말지 정하는 거예요?
 
-078. BEN: Right, and they almost always review something, because they can agree, change parts, or throw the whole thing out. That's step two, and step three is the final determination, where our target date is in March.
-    벤: 맞아, 거의 항상 뭔가는 검토해. 동의할 수도, 일부를 바꿀 수도, 통째로 뒤집을 수도 있으니까. 그게 2단계고, 3단계는 최종판정인데 목표일이 3월이야.
+078. BEN: Right, and they almost always review something. They can agree, change parts, or throw the whole thing out. That's step two, and step three is the final determination, where our target date is in March.
+    벤: 맞아, 거의 항상 뭔가는 검토해. 동의할 수도, 일부를 바꿀 수도, 통째로 뒤집을 수도 있어. 그게 2단계고, 3단계는 최종판정인데 목표일이 3월이야.
 
 079. GLORIA: March, so that's four more months.
     글로리아: 3월이면 넉 달 더네.
@@ -255,7 +255,7 @@
 080. BEN: Four more months. And then step four, which is the strangest part of American trade law. If the Commission issues an exclusion order, the President has sixty days to review it.
     벤: 넉 달 더. 그리고 4단계. 이게 미국 무역법에서 제일 이상한 부분이야. 위원회가 수입배제명령을 내리면 대통령이 60일 동안 그걸 심사해.
 
-081. SAM: The President himself, personally?
+081. SAM: The President? Personally?
     샘: 대통령이요? 직접요?
 
 082. BEN: In practice, it's handed to the Trade Representative's office. And in practice, they almost never say no. It's happened only a handful of times in forty years.
@@ -288,7 +288,7 @@
 091. TYLER: May. Their drills will be on shelves all through Christmas and the spring season.
     타일러: 5월이요. 그 회사 드릴은 크리스마스랑 봄 시즌 내내 매장에 깔려 있겠네요.
 
-092. BEN: That's the law, Tyler, slow and expensive, and in the end usually right, but it's not over yet.
+092. BEN: That's the law, Tyler. It's slow and expensive, and in the end it's usually right. But it's not over yet.
     벤: 그게 법이야, 타일러. 느리고 비싸고, 결국엔 대개 옳지. 근데 아직 안 끝났어.
 
 093. WEN: Ben, can I ask you something that's not legal?
@@ -313,7 +313,7 @@
     웬: 실례할게요, 잠깐만요.
 
 100. GLORIA: Go on, baby, and take two.
-    글로리아: 가 봐, 얘. 두 분 써.
+    글로리아: 가 봐, 얘. 2분 써도 돼.
 
 101. SAM: She hasn't cried in front of us since the Lou's Diner day.
     샘: 루스 다이너 그날 이후로 우리 앞에서 운 적이 없어요.
@@ -384,7 +384,7 @@
 123. DONNA: I'll take her a slice of the cherry, because pie is not food for her, it's medicine.
     도나: 체리 파이 한 조각 갖다줄게요. 그 사람한텐 파이가 음식이 아니라 약이에요.
 
-124. TYLER: Sam, the press release from Calloway just dropped, so do you want to hear it?
+124. TYLER: Sam, the press release from Calloway just dropped. Do you want to hear it?
     타일러: 샘, 캘러웨이 보도자료 방금 나왔어요. 들어 보실래요?
 
 125. SAM: Go ahead and read it out loud.
@@ -402,13 +402,13 @@
 129. KEVIN: Hello?
     케빈: 여보세요?
 
-130. SAM: Kevin, it's Sam, have you got a minute?
+130. SAM: Kevin, it's Sam. Have you got a minute?
     샘: 케빈, 나 샘이야. 잠깐 시간 돼?
 
 131. KEVIN: Sam, I saw it on the ITC website, because I've been refreshing it since nine this morning. My wife said I looked like I was waiting for a baby.
     케빈: 샘, ITC 웹사이트에서 봤어요. 아침 아홉 시부터 계속 새로 고침 했거든요. 아내가 아기 기다리는 사람 같대요.
 
-132. SAM: I wanted you to hear it from me, that the judge found a violation on both parts.
+132. SAM: I wanted you to hear it from me. The judge found a violation on both parts.
     샘: 나한테서 직접 듣게 하고 싶었어. 판사가 두 부분 다 위반을 인정했어.
 
 133. KEVIN: Both parts, okay, okay, that's really good.
@@ -417,7 +417,7 @@
 134. SAM: Are you doing okay, Kevin?
     샘: 케빈, 괜찮아?
 
-135. KEVIN: I don't know, because I thought I'd feel happy, but mostly I feel like I can finally stop being afraid of the mailbox.
+135. KEVIN: I don't know. I thought I'd feel happy, but mostly I feel like I can finally stop being afraid of the mailbox.
     케빈: 모르겠어요. 기쁠 줄 알았는데, 대부분은 이제 드디어 우편함을 무서워하지 않아도 되겠다는 느낌이에요.
 
 136. SAM: I'm calling to say thank you, Kevin. What you did on the stand in July cost you a lot. I know it did.
@@ -429,7 +429,7 @@
 138. SAM: Stopping being a coward is a big deal, because most people never do.
     샘: 겁쟁이 노릇 그만두는 건 큰일이야. 대부분은 끝내 못 하거든.
 
-139. KEVIN: Is Wen there with you, and is she okay?
+139. KEVIN: Is Wen there with you? Is she okay?
     케빈: 웬도 거기 있어요? 괜찮아요?
 
 140. SAM: She's in her lab with the door closed and a slice of cherry pie. She's okay. The judge called Calloway's theory about her "unsupported."

@@ -49,9 +49,9 @@
     오스카: 무게는요? 제발 좋은 숫자라고 해 줘요.
 
 012. WEN: It's thirteen hundred and five grams, fourteen percent heavier than yours. I wanted twelve.
-    웬: 1,305그램이에요, 오스카 씨 것보다 14퍼센트 무거워요. 저는 12를 원했는데.
+    웬: 1,305그램이에요, 오스카 씨 것보다 14퍼센트 무거워요. 저는 12퍼센트를 노렸는데요.
 
-013. EARL: She's been mad about those two percent since Saturday, and she wouldn't even eat my wife's sandwich.
+013. EARL: She's been mad about that two percent since Saturday, and she wouldn't even eat my wife's sandwich.
     얼: 그 2퍼센트 때문에 토요일부터 화나 있어. 우리 집사람 샌드위치도 안 먹더라.
 
 014. INGRID: Okay, this is the rehearsal. Gus walks to the pallet, picks up the blue box, squats ten times, stands, and walks back. Gus, start sequence four.
@@ -102,8 +102,8 @@
 029. TYLER: Sam, quick question while we wait. Who are these eleven people, and do I need to know any names?
     타일러: 대표님, 기다리는 동안 빨리 하나만요. 이 열한 명 누구예요? 알아야 할 이름 있어요?
 
-030. SAM: Julian sent a list, and two names matter. Margaret Oyelaran runs a family office in Chicago with very old money, and she's very careful, while Calvin Reyes runs a fund that only does hardware.
-    샘: 줄리언이 명단을 보냈는데, 두 명이 중요해. 마거릿 오예라란은 시카고에서 패밀리 오피스를 운영하는데, 아주 오래된 돈이고 아주 신중해. 캘빈 레예스는 하드웨어만 하는 펀드를 운영하고.
+030. SAM: Julian sent a list, and two names matter. Margaret Oyelaran runs a family office in Chicago. It's very old money, and she's very careful. Calvin Reyes runs a fund that only does hardware.
+    샘: 줄리언이 명단을 보냈는데, 두 명이 중요해. 마거릿 오예라란은 시카고에서 패밀리 오피스를 운영해. 아주 오래된 돈이고, 본인도 아주 신중하고. 캘빈 레예스는 하드웨어만 하는 펀드를 운영해.
 
 031. TYLER: Sorry, but what's a family office?
     타일러: 죄송한데, 패밀리 오피스가 뭐예요?
@@ -148,7 +148,7 @@
     캘빈: 캘러웨이 사건, ITC 건 그분들이군요, 기사 읽었어요. 그게 다음 주죠?
 
 045. SAM: It's next Monday, after the review period ends Sunday. But today I'm just a guy who brought two knees to Pittsburgh.
-    샘: 심사 기간이 일요일에 끝나고, 다음 주 월요일이에요. 근데 오늘은 그냥 피츠버그에 무릎 두 개 가져온 사람이에요.
+    샘: 다음 주 월요일이에요, 심사 기간이 일요일에 끝나거든요. 근데 오늘은 그냥 피츠버그에 무릎 두 개 가져온 사람이에요.
 
 046. OSCAR: And what knees they are! Okay, everybody, it's five minutes of slides and then the robot, and since I know you all prefer the robot, I'll talk fast.
     오스카: 그리고 대단한 무릎이죠! 좋아요, 여러분, 슬라이드 5분 하고 그다음 로봇이에요. 다들 로봇이 더 좋으신 거 아니까 빨리 말할게요.
@@ -184,7 +184,7 @@
     샘: 알아요.
 
 057. OSCAR: And now, the thing every loading dock in America needs. Gus steps down with the load.
-    오스카: 그리고 이제, 미국의 모든 하역장에 필요한 것, 거스가 짐을 든 채로 내려옵니다.
+    오스카: 그리고 이제, 미국의 하역장이라면 어디든 필요한 장면입니다. 거스가 짐을 든 채로 내려옵니다.
 
 058. TYLER: Oh no. Oh no, no, no.
     타일러: 아이고. 안 돼, 안 돼, 안 돼.
@@ -279,14 +279,14 @@
 088. OSCAR: I'm sorry, it thinks it's what?
     오스카: 죄송한데, 뭐라고 생각한다고요?
 
-089. WEN: Our base firmware has a feature we built for Ironjaw called bind detection. When a drill bit hits a nail inside a board, the current spikes and the speed suddenly stops, so the motor lets go and the drill doesn't break the man's wrist.
+089. WEN: Our base firmware has a feature we built for Ironjaw called bind detection. When a drill bit hits a nail inside a board, the current spikes and the speed suddenly stops, so the motor lets go and the drill doesn't break your wrist.
     웬: 우리 기본 펌웨어엔 아이언조용으로 만든 걸림 감지라는 기능이 있어요. 드릴 날이 나무 속 못에 걸리면 전류가 튀고 속도가 갑자기 멈추는데, 그러면 모터가 힘을 놓아서 드릴이 사람 손목을 부러뜨리지 않게 해요.
 
 090. EARL: And a foot hitting the floor with a box looks exactly like a drill hitting a nail.
     얼: 그리고 상자 들고 발이 바닥에 닿는 게 드릴이 못에 걸리는 거랑 똑같이 보인다는 거고.
 
 091. WEN: To the motor, yes. The knee did the polite thing for a drill. In plain English, it's a false alarm, a false positive. The safety feature fired when nothing was wrong.
-    웬: 모터 입장에선 그래요, 그러니까 무릎이 드릴로서 예의 바른 행동을 한 거예요. 쉬운 말로, 잘못된 경보, 오탐이에요. 아무 문제 없는데 안전 기능이 작동한 거예요.
+    웬: 모터 입장에선 그래요. 무릎은 드릴이라면 예의 바르다고 할 행동을 한 거예요. 쉬운 말로, 잘못된 경보, 오탐이에요. 아무 문제 없는데 안전 기능이 작동한 거예요.
 
 092. SAM: Then why didn't it happen during the squats?
     샘: 그럼 쪼그려 앉을 땐 왜 안 그랬어요?
@@ -309,8 +309,8 @@
 098. OSCAR: So what do we do, with nineteen minutes left?
     오스카: 그럼 어떻게 해요, 19분 남았는데?
 
-099. WEN: We make three changes. First, bind detection goes off for these two knees, and second, our controller trusts your impact flag even if it's late. Third, we add a hard limit, so the knee can't release more than ten percent in any case.
-    웬: 세 가지 바꿔요. 첫째, 이 두 무릎은 걸림 감지 끄고, 둘째, 플래그가 늦게 와도 우리 제어기가 그쪽 충격 플래그를 믿어요. 셋째, 어떤 경우에도 무릎이 10퍼센트 이상은 힘을 놓지 못하게 절대 한계를 둬요.
+099. WEN: We make three changes. First, bind detection goes off for these two knees. Second, our controller trusts your impact flag even if it's late. Third, we add a hard limit, so the knee can never release more than ten percent.
+    웬: 세 가지 바꿔요. 첫째, 이 두 무릎은 걸림 감지를 꺼요. 둘째, 그쪽 충격 플래그가 늦게 와도 우리 제어기가 믿게 해요. 셋째, 어떤 경우에도 무릎이 10퍼센트 넘게는 힘을 놓지 못하게 절대 한계를 둬요.
 
 100. INGRID: Is that going to be new code?
     잉그리드: 그거 새 코드예요?
@@ -372,7 +372,7 @@
 119. MARGARET: And who else wants these knees, besides Oscar?
     마거릿: 그리고 오스카 말고 이 무릎을 원하는 사람이 또 누가 있죠?
 
-120. SAM: As of this morning, nobody, but by tonight I'm guessing everybody who's read about our case, and that's why I'm careful.
+120. SAM: As of this morning, nobody. By tonight, I'm guessing, everybody who's read about our case, and that's why I'm being careful.
     샘: 오늘 아침 기준으로는 아무도요. 근데 오늘 밤쯤이면 우리 사건 기사를 읽은 사람 전부겠죠. 그래서 조심하는 거예요.
 
 121. MARGARET: Careful is good. My family has been rich for sixty years because my grandmother was careful.

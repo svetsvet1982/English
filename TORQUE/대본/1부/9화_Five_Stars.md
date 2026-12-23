@@ -22,7 +22,7 @@
     얼: 커피 머신 고쳤어. 어젯밤에 클립 하나랑 기도로 고쳤지.
 
 003. GLORIA: Earl, if that machine catches fire, I'm telling everyone it was you.
-    글로리아: 얼, 그 기계에 불나면 다들한테 네 짓이라고 말할 거야.
+    글로리아: 얼, 그 기계에 불나면 모두한테 네 짓이라고 말할 거야.
 
 004. EARL: It won't catch fire, it just makes a noise now, like a goose.
     얼: 불 안 나. 이제 거위 같은 소리가 날 뿐이야.
@@ -30,7 +30,7 @@
 005. SAM: Okay, Tyler, you have our attention. What are we looking at?
     샘: 좋아, 타일러. 다들 보고 있어. 이게 뭐야?
 
-006. TYLER: This is an e-bike hub motor on Amazon, from a brand called VoltMax, seven hundred and fifty watts, and it looks almost exactly like ours, with the same size, shape, color, and bolt pattern.
+006. TYLER: This is an e-bike hub motor on Amazon, from a brand called VoltMax, seven hundred and fifty watts. It looks almost exactly like ours, with the same size, shape, color, and bolt pattern.
     타일러: 아마존에 있는 전기자전거 허브 모터예요. 브랜드는 볼트맥스. 750와트. 우리 거랑 거의 똑같이 생겼어요. 크기, 모양, 색깔, 볼트 배치까지 같아요.
 
 007. SAM: How much does it cost? Tell me fast, like pulling off a bandage.
@@ -51,7 +51,7 @@
 012. TYLER: That's what I thought at first, Earl, but then I read about two hundred of them last night, and something felt wrong.
     타일러: 저도 처음엔 그렇게 생각했어요, 얼. 근데 어젯밤에 이백 개쯤 읽었는데, 뭔가 이상했어요.
 
-013. WEN: Wrong how, too many exclamation points?
+013. WEN: Wrong how? Were there too many exclamation points?
     웬: 어떻게 이상해요? 느낌표가 너무 많아요?
 
 014. TYLER: Okay, look at pattern number one, which is the dates. Almost nine hundred of these reviews were posted in the same two weeks in September, and before that, the product had about forty reviews.
@@ -66,7 +66,7 @@
 017. EARL: Unless the rocket is really impressive, I guess.
     얼: 로켓이 진짜 대단하면 모를까.
 
-018. TYLER: Pattern number three is the people who wrote the reviews. When I clicked on them, a lot of them had reviewed fifty products in one month, phone cases, vitamins, dog beds, e-bike motors, and all five stars.
+018. TYLER: Pattern number three is the people who wrote the reviews. When I clicked on them, a lot of them had reviewed fifty products in one month: phone cases, vitamins, dog beds, e-bike motors, all five stars.
     타일러: 패턴 3번. 리뷰 쓴 사람들을 눌러 봤어요. 상당수가 한 달에 상품 50개를 리뷰했더라고요. 폰 케이스, 비타민, 강아지 침대, 전기자전거 모터. 전부 별 다섯 개.
 
 019. SAM: Nobody loves that many dog beds, Tyler.
@@ -78,7 +78,7 @@
 021. WEN: So the company gives away free motors to get five-star reviews.
     웬: 그러니까 회사가 별 다섯 개 받으려고 모터를 공짜로 뿌리는 거네요.
 
-022. TYLER: Or pays for them directly. There are whole businesses that sell fake reviews, so you pay, and three hundred strangers say your motor is a rocket.
+022. TYLER: Or pays for them directly. There are whole businesses that sell fake reviews. You pay, and three hundred strangers say your motor is a rocket.
     타일러: 아니면 돈을 직접 주거나요. 가짜 리뷰를 파는 업체들이 따로 있어요. 돈 내면 모르는 사람 300명이 당신 모터가 로켓이라고 해 주죠.
 
 023. GLORIA: Wait, isn't paying strangers to lie illegal?
@@ -123,11 +123,11 @@
 036. SAM: Tyler, that's why I love you.
     샘: 타일러, 그래서 내가 널 사랑해.
 
-037. TYLER: I know. Nobody else is going to say it, so I'll say it for you.
-    타일러: 알아요. 아무도 말 안 할 테니까 제가 대신 말할게요.
+037. TYLER: I know. Somebody in this building had to say it eventually.
+    타일러: 알아요. 이 건물에서 누군가는 언젠가 그 말을 해야 했죠.
 
-038. SAM: Your nine o'clock is Nina, who texted at six a.m. and said, "We need to talk. Bryce is joining."
-    샘: 아홉 시는 니나야. 새벽 여섯 시에 문자 왔어. "얘기 좀 해요. 브라이스도 들어와요."
+038. SAM: My nine o'clock is Nina. She texted at six a.m. and said, "We need to talk. Bryce is joining."
+    샘: 아홉 시는 니나예요. 새벽 여섯 시에 문자 왔어요. "얘기 좀 해요. 브라이스도 들어와요."
 
 039. GLORIA: And who exactly is Bryce?
     글로리아: 브라이스가 누군데?
@@ -135,7 +135,7 @@
 040. SAM: He's her lead investor, the one who's holding the January money.
     샘: 니나 주 투자자요. 1월 돈을 쥐고 있는 사람이요.
 
-041. NINA: Hi, Sam, and thanks for making time. This is Bryce Hammond, from Hammond Ventures, and Bryce, this is Sam, the motor guy I told you about.
+041. NINA: Hi, Sam, and thanks for making time. This is Bryce Hammond, from Hammond Ventures. Bryce, this is Sam, the motor guy I told you about.
     니나: 안녕하세요, 샘. 시간 내 줘서 고마워요. 이쪽은 해먼드 벤처스의 브라이스 해먼드예요. 브라이스, 이쪽이 내가 말한 모터 만드는 샘이에요.
 
 042. BRYCE: Sam, good to meet you. I'll be direct, because I respect your time. I've been looking at our numbers, and I have a concern about the motor cost.
@@ -150,7 +150,7 @@
 045. SAM: I've seen it, the VoltMax.
     샘: 봤어요. 볼트맥스죠.
 
-046. BRYCE: Then you understand my question, which is why we would pay double.
+046. BRYCE: Then you understand my question: why would we pay double?
     브라이스: 그럼 제 질문을 이해하시겠네요. 우리가 왜 두 배를 내야 하죠?
 
 047. NINA: Bryce, I told you that Sam's motor is built for New York, for the rain, the potholes, and the riders who work twelve hours.
@@ -246,7 +246,7 @@
 077. WEN: It won't pass.
     웬: 통과 못 할 거예요.
 
-078. SAM: How do you know, when you haven't even seen it run?
+078. SAM: How do you know? You haven't even seen it run.
     샘: 어떻게 알아요? 돌아가는 것도 안 봤잖아요.
 
 079. WEN: Because I already opened it this morning, before you got here.
@@ -258,13 +258,13 @@
 081. WEN: It was under your desk, and your desk is in my building.
     웬: 책상 밑에 있었잖아요. 그 책상은 제 건물에 있고요.
 
-082. SAM: So what did you find inside, and is it bad?
+082. SAM: So what did you find inside? Is it bad?
     샘: 그래서 안에 뭐가 있었어요? 나빠요?
 
 083. WEN: I'll show you this afternoon with the camera running. It's better if you see it for the first time on video, since Bryce will believe your face more than my words.
     웬: 오늘 오후에 카메라 켜고 보여 줄게요. 영상으로 처음 보는 게 나아요. 브라이스는 제 말보다 샘 얼굴을 더 믿을 테니까요.
 
-084. EARL: Okay, the camera's on and Tyler's filming, with the VoltMax on the left side and our motor on the right, straight off the line, on the same bikes, with the same weight and the same settings.
+084. EARL: Okay, the camera's on and Tyler's filming. The VoltMax is on the left, and our motor, straight off the line, is on the right, on the same bikes, with the same weight and the same settings.
     얼: 좋아. 카메라 켰고 타일러가 찍고 있어. 왼쪽은 볼트맥스, 오른쪽은 라인에서 막 나온 우리 모터. 같은 자전거, 같은 무게, 같은 설정.
 
 085. SAM: For the video, Bryce, this is Earl Washington, who's been building motors for about forty years. Earl, what's the test?
@@ -276,13 +276,13 @@
 087. TYLER: I'm starting the clock now. Go.
     타일러: 시간 잽니다. 시작.
 
-088. SAM: In the first ten minutes, both motors are running, and the VoltMax is actually a little faster at the start.
-    샘: 처음 10분. 둘 다 돌고 있어요. 볼트맥스가 처음엔 사실 조금 더 빠르네요.
+088. SAM: Ten minutes in, both motors are running, and the VoltMax is actually a little faster at the start.
+    샘: 10분째. 둘 다 돌고 있어요. 볼트맥스가 처음엔 사실 조금 더 빠르네요.
 
 089. WEN: That's honest. It is faster at the start, since it has stronger magnets.
     웬: 정직하네요. 처음엔 더 빠른 게 맞아요. 자석이 더 강하거든요.
 
-090. SAM: Stronger magnets, when I thought it was rare-earth-free?
+090. SAM: Stronger magnets? I thought it was supposed to be rare-earth-free.
     샘: 자석이 더 강하다고요? 희토류 없는 거라면서요?
 
 091. WEN: The page says rare-earth-free, and I'll explain at the end.
@@ -306,7 +306,7 @@
 097. EARL: It's at sixty-one degrees, with the same power as minute one.
     얼: 61도. 출력은 1분째랑 똑같아.
 
-098. TYLER: Forty minutes, but wait, do you smell that?
+098. TYLER: Forty minutes. Wait, does anybody else smell that?
     타일러: 40분. 잠깐, 이 냄새 나요?
 
 099. EARL: That's burning varnish. The insulation on the copper wire is cooking.
@@ -327,7 +327,7 @@
 104. EARL: The left side stopped at forty-one minutes, but the right side is still running. I'll let ours finish the full hour.
     얼: 왼쪽은 41분에 멈췄어. 오른쪽은 아직 돌아. 우리 건 한 시간 다 채울게.
 
-105. SAM: For the camera, here's what we're looking at: the cheap motor overheated and started to burn in forty-one minutes, and in New York, that's a rider stopped on a bridge, or worse, a fire.
+105. SAM: For the camera, here's what we're looking at: the cheap motor overheated and started to burn in forty-one minutes. In New York, that's a rider stopped on a bridge, or worse, a fire.
     샘: 카메라 앞에서 정리하면, 싼 모터는 41분 만에 과열돼서 타기 시작했어요. 뉴욕이라면 라이더가 다리 위에서 멈추거나, 더 나쁘면 불이 나는 거죠.
 
 106. WEN: Can I show them the inside now?
@@ -351,10 +351,10 @@
 112. WEN: The page is a lie. These magnets are almost certainly made in China. The box says "Made in Vietnam," and maybe someone in Vietnam put the motor together, but the most important part comes from exactly where the page says it doesn't.
     웬: 페이지는 거짓말이에요. 이 자석은 거의 확실히 중국산이에요. 상자엔 '베트남산'이라고 써 있고, 조립은 베트남에서 했을 수도 있죠. 근데 제일 중요한 부품은 페이지가 아니라고 하는 바로 그곳에서 와요.
 
-113. EARL: And there's no temperature sensor in there, nothing to tell the controller, "Hey, I'm on fire, slow down," while our motor has two.
+113. EARL: And there's no temperature sensor in there, nothing to tell the controller, "Hey, I'm on fire, slow down." Our motor has two.
     얼: 그리고 안에 온도 센서도 없어. 컨트롤러한테 "야, 나 불붙었어, 천천히 해"라고 알려 줄 게 없는 거지. 우리 모터엔 두 개 있어.
 
-114. TYLER: That's one hour, and our motor's done at sixty-two degrees, with full power the entire time.
+114. TYLER: That's one hour. Our motor finished at sixty-two degrees, with full power the entire time.
     타일러: 한 시간. 우리 모터 끝났어요. 62도. 내내 최대 출력.
 
 115. SAM: Turn off the camera now, Tyler.
@@ -366,7 +366,7 @@
 117. SAM: Not yet. First it goes to Bryce and Nina, and only them. We're not trying to embarrass anybody, we're trying to keep an order.
     샘: 아직 안 돼. 먼저 브라이스랑 니나한테만 보내. 누굴 망신 주려는 게 아니라 주문을 지키려는 거야.
 
-118. TYLER: But Sam, people are buying these, riders like Mateo, who think they're getting a deal when they're getting a motor that burns in forty minutes.
+118. TYLER: But Sam, people are buying these, riders like Mateo. They think they're getting a deal, but they're really getting a motor that burns in forty minutes.
     타일러: 근데 샘, 사람들이 이걸 사고 있어요. 마테오 같은 라이더들이요. 싸게 잘 샀다고 생각하는데, 실은 40분 만에 타는 모터를 사는 거예요.
 
 119. SAM: I know, and we'll do something about it, but the right way, by reporting the fake reviews and the false label, and letting the people whose job it is do their job.
@@ -384,7 +384,7 @@
 123. TYLER: Then I'll be done by Easter.
     타일러: 그럼 부활절까지 끝내죠.
 
-124. WEN: You get what you pay for, which is a saying in English, right? My father has a Chinese version, that cheap things are not good, and good things are not cheap.
+124. WEN: "You get what you pay for." That's a saying in English, right? My father has a Chinese version: cheap things are not good, and good things are not cheap.
     웬: 낸 만큼 받는다. 영어 속담 맞죠? 아버지는 중국어 버전을 말씀하세요. 싼 건 좋지 않고, 좋은 건 싸지 않다.
 
 125. SAM: Your father sounds like a smart man.
@@ -399,7 +399,7 @@
 128. GLORIA: I hate waiting. Waiting is the most expensive thing in business.
     글로리아: 난 기다리는 게 싫어. 사업에서 제일 비싼 게 기다림이야.
 
-129. SAM: Earl, can I ask you something: when you were at Moraine, did anyone ever try to sell you a cheaper part that was worse?
+129. SAM: Earl, can I ask you something? When you were at Moraine, did anyone ever try to sell you a cheaper part that was worse?
     샘: 얼, 하나 물어봐도 돼요? 모레인 있을 때 누가 더 싸고 더 나쁜 부품을 팔려고 한 적 있어요?
 
 130. EARL: Every single year, some salesman showed up with a cheaper bolt, a cheaper seal, or a cheaper wire, and management loved it. Then six months later, the warranty claims came in, and they cost ten times what we saved.
@@ -423,22 +423,22 @@
 136. SAM: Nina, did Bryce watch it?
     샘: 니나, 브라이스가 봤어요?
 
-137. NINA: He watched it twice and then he called me, and I've never heard him quiet before. He said, and I'm quoting him, "Keep Ohio."
-    니나: 두 번 봤어요. 그러고 저한테 전화했어요. 그렇게 조용한 건 처음 들었어요. 그대로 옮기면, "오하이오 지켜."
+137. NINA: He watched it twice and then called me, and I've never heard him so quiet. He said, and I'm quoting him, "Keep Ohio."
+    니나: 두 번 봤어요. 그러고 저한테 전화했는데, 그렇게 조용한 목소리는 처음이었어요. 그대로 옮기면, "오하이오 지켜."
 
 138. SAM: Keep Ohio.
-    샘: 오하이오로 가.
+    샘: 오하이오 지켜.
 
-139. NINA: The order stays, and the January money stays, as long as the retest passes on the eighteenth, and he even said the extra hundred and fifty dollars per bike is "insurance."
+139. NINA: The order stays, and the January money stays, as long as the retest passes on the eighteenth. He even said the extra hundred and fifty dollars per bike is "insurance."
     니나: 주문 유지예요. 1월 돈도 유지고요. 18일 재시험만 통과하면요. 자전거당 150달러 더 드는 건 '보험'이래요.
 
 140. GLORIA: Thank you, Jesus.
     글로리아: 주님 감사합니다.
 
-141. NINA: And he asked me something strange, "Who else makes motors like Sam's?" I told him nobody, and he said, "Then that's the real story. Not the bikes. The motor."
+141. NINA: And he asked me something strange: "Who else makes motors like Sam's?" I told him nobody, and he said, "Then that's the real story. Not the bikes. The motor."
     니나: 그리고 이상한 걸 물었어요. "샘 같은 모터를 또 누가 만들어?" 아무도 없다고 했더니, "그럼 그게 진짜 이야기네. 자전거가 아니라 모터."
 
-142. SAM: What does that mean, and is that a good thing?
+142. SAM: What does that mean, and is it a good thing?
     샘: 그게 무슨 뜻이에요? 좋은 거예요?
 
 143. NINA: It means you just impressed an investor who invests in a hundred companies. Investors talk to each other, Sam, so you might start getting some phone calls.
@@ -450,7 +450,7 @@
 145. NINA: With investors, they're always both. Thank you, Sam, really. Go home, it's Friday.
     니나: 투자자 전화는 늘 둘 다예요. 고마워요, 샘. 진짜로요. 집에 가요. 금요일이잖아요.
 
-146. GLORIA: Before you go home, Doug from the bank called back, and he can see us on Tuesday at ten.
+146. GLORIA: Before you go home, Doug from the bank called back. He can see us on Tuesday at ten.
     글로리아: 집에 가기 전에. 은행 더그가 다시 전화했어. 화요일 열 시에 보재.
 
 147. SAM: Tuesday, okay, that's good.

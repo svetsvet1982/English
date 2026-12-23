@@ -60,7 +60,7 @@
 015. GLORIA: Short version first, honey, and then the real one.
     글로리아: 짧은 버전 먼저, 얘. 그다음 진짜 버전.
 
-016. KAYLA: The short version is that this morning, Washington did not agree to extend the agreement for another sixteen years, and while Mexico and Canada wanted the extension, the U.S. said, "Not in its current form."
+016. KAYLA: The short version is that this morning, Washington did not agree to extend the agreement for another sixteen years. Mexico and Canada wanted the extension, but the U.S. said, "Not in its current form."
     케일라: 짧은 버전이요. 오늘 아침 워싱턴이 협정을 16년 더 연장하는 데 동의하지 않았어요. 멕시코랑 캐나다는 연장을 원했는데, 미국은 "현재 형태로는 안 된다"고 했어요.
 
 017. PATTY: So does that mean it's over?
@@ -84,7 +84,7 @@
 023. GLORIA: Every year. So every July, we hold our breath.
     글로리아: 매년이라. 그럼 7월마다 숨 참고 있어야 하네.
 
-024. KAYLA: Every year until somebody agrees, and separately, Washington wants bilateral talks, one country at a time.
+024. KAYLA: Every year until somebody agrees. Separately, Washington wants bilateral talks, one country at a time.
     케일라: 누가 합의할 때까지 매년이요. 그리고 그거랑 별개로 워싱턴은 양자 협상을 원해요. 한 나라씩요.
 
 025. WEN: Why not extend it and negotiate at the same time?
@@ -105,13 +105,13 @@
 030. PATTY: And my nephew would say the second one, quietly, because he's scared.
     패티: 그리고 우리 조카는 두 번째라고 하겠죠. 조용히요, 겁나니까.
 
-031. KAYLA: And in my office, both of them work for the Senator, whose noon statement will say "Ohio workers" four times.
-    케일라: 그리고 우리 사무실엔 둘 다 의원님 밑에서 일해요. 정오 성명엔 "오하이오 노동자"가 네 번 나올 거예요.
+031. KAYLA: And in my office, both of those views work for the Senator. The Senator's noon statement will say "Ohio workers" four times.
+    케일라: 그리고 우리 사무실엔 두 시각이 다 의원님 밑에서 일해요. 의원님 정오 성명엔 "오하이오 노동자"가 네 번 나올 거예요.
 
 032. TYLER: Kayla, what does this mean for cars, specifically? Our seat motors go to Monterrey for final assembly, then into seats, then to Chicago.
     타일러: 케일라, 자동차엔 구체적으로 무슨 의미예요? 우리 시트 모터는 몬테레이에서 최종 조립하고, 시트에 들어가서, 시카고로 가거든요.
 
-033. KAYLA: That's exactly what people are worried about, the rules of origin, meaning how much of a car has to be made in North America, or in the U.S., to cross without tariffs, and those rules might get tighter.
+033. KAYLA: That's exactly what people are worried about. It's the rules of origin, meaning how much of a car has to be made in North America, or in the U.S., to cross without tariffs. Those rules might get tighter.
     케일라: 다들 그걸 걱정하는 거예요. 원산지 규정이요. 관세 없이 국경을 넘으려면 차의 얼마만큼이 북미나 미국에서 만들어져야 하냐는 거죠. 그 규정이 더 엄격해질 수 있어요.
 
 034. GLORIA: In plain English, Kayla, for the people in the back.
@@ -138,7 +138,7 @@
 041. FRANK: Kowalski, Garza, good morning. I've been in meetings since six, and Helen wants an answer by Friday, but nobody has one.
     프랭크: 코왈스키. 가르사. 좋은 아침. 여섯 시부터 회의였어. 헬렌은 금요일까지 답을 원하는데, 아무도 답이 없어.
 
-042. ALEJANDRO: Good morning, everyone, and Lupita says hello, although she's pretending not to listen.
+042. ALEJANDRO: Good morning, everyone. Lupita says hello, even though she's pretending not to listen.
     알레한드로: 다들 좋은 아침이에요. 루피타가 안부 전해요. 안 듣는 척하고 있지만요.
 
 043. LUPITA: Hola, Earl. El metal no miente.
@@ -159,13 +159,13 @@
 048. GLORIA: That's worse. A sneeze, you can plan for.
     글로리아: 그게 더 나빠. 재채기는 대비라도 하지.
 
-049. ALEJANDRO: Exactly, Gloria, and the German company that was going to use my empty building called at seven to pause again.
+049. ALEJANDRO: Exactly, Gloria. The German company that was going to use my empty building called at seven to put things on hold again.
     알레한드로: 바로 그거예요, 글로리아. 제 빈 건물을 쓰려던 독일 회사가 일곱 시에 전화했어요. 또 보류래요.
 
 050. SAM: Alejandro, what does it mean for your people?
     샘: 알레한드로, 그쪽 직원들한텐 무슨 의미예요?
 
-051. ALEJANDRO: Today, nothing, and next week, nothing, but my people read the news, and three of my best line leaders asked me this morning if they should look for work in the city.
+051. ALEJANDRO: Today, nothing, and next week, nothing. But my people read the news, and three of my best line leaders asked me this morning if they should look for work in the city.
     알레한드로: 오늘은 아무것도요. 다음 주도 아무것도요. 근데 직원들이 뉴스를 봐요. 제일 잘하는 라인 반장 셋이 오늘 아침에 시내에서 일자리 찾아봐야 하냐고 물었어요.
 
 052. EARL: And what did you tell them, Alejandro?
@@ -177,8 +177,8 @@
 054. SAM: It's still true. The heart is in Ohio, and your team does the last fifteen minutes. That doesn't change because of a news alert.
     샘: 아직 사실이에요. 심장은 오하이오에 있고, 그쪽 팀은 마지막 15분을 맡아요. 뉴스 알림 하나로 그게 안 바뀌어요.
 
-055. FRANK: Let me be the bad guy for a minute, Sam, and suppose Washington wants more U.S. content in every seat.
-    프랭크: 잠깐 내가 악역 좀 할게. 샘, 워싱턴이 시트마다 미국산 비중을 더 원한다고 치자.
+055. FRANK: Let me be the bad guy for a minute, Sam. Suppose Washington wants more U.S. content in every seat.
+    프랭크: 잠깐 내가 악역 좀 할게, 샘. 워싱턴이 시트마다 미국산 비중을 더 원한다고 치자.
 
 056. SAM: Then our Ohio cores count for more, and that helps.
     샘: 그럼 우리 오하이오 코어가 더 쳐주니까 도움이 되죠.
@@ -204,8 +204,8 @@
 063. TYLER: The worst case is that one country gives notice and leaves. I read that takes six months' notice. Is that real?
     타일러: 최악은 한 나라가 통보하고 탈퇴하는 거잖아요. 6개월 전에 통보해야 한다고 읽었는데, 진짜예요?
 
-064. FRANK: That's real, and it's always been in there, but nobody's used it, and not today either.
-    프랭크: 진짜야. 원래부터 들어 있던 조항이야. 아무도 안 썼고, 오늘도 아니야.
+064. FRANK: That's real. It's always been in there, but nobody's ever used it, and nobody's using it today.
+    프랭크: 진짜야. 원래부터 들어 있던 조항이야. 근데 아무도 쓴 적 없고, 오늘도 쓰는 사람 없어.
 
 065. ALEJANDRO: In that world, my building is the first thing that loses, with a tariff on everything that crosses from Apodaca, and I've thought about that world more than I want to admit.
     알레한드로: 그런 세상이면 제 건물이 제일 먼저 지는 거예요. 아포다카에서 넘어가는 모든 것에 관세가 붙으니까요. 인정하기 싫을 만큼 그 세상을 많이 생각해 봤어요.
@@ -222,7 +222,7 @@
 069. FRANK: And you answered. That's why you have the contract. What I need from you two isn't a prediction, it's a plan. If it gets worse, how fast can Ferrox and Garza adjust?
     프랭크: 그리고 네가 받았지. 그래서 계약을 따낸 거야. 너희 둘한테 필요한 건 예측이 아니라 계획이야. 상황이 나빠지면 페록스랑 가르사가 얼마나 빨리 조정할 수 있어?
 
-070. ALEJANDRO: On my side, I can do what you need for a long time, or I can stop in ninety days, and I don't like the second one, but I can do it.
+070. ALEJANDRO: On my side, I can do what you need for a long time, or I can stop in ninety days. I don't like the second one, but I can do it.
     알레한드로: 제 쪽은 필요하신 걸 오래 할 수도 있고, 90일 안에 멈출 수도 있어요. 두 번째는 싫지만, 할 수는 있어요.
 
 071. SAM: Alejandro, if it comes to that, we won't do it to you in ninety days, we'll do it with you.
@@ -306,7 +306,7 @@
 097. TYLER: Let me guess, green, yellow, and red.
     타일러: 맞혀 볼게요. 초록, 노랑, 빨강.
 
-098. GLORIA: Green, yellow, red. Green is "annual reviews, no big changes," where the deal limps along and people get nervous every July, but nothing actually changes at the border, and that's the most likely for the next year or two.
+098. GLORIA: Green, yellow, red. Green is "annual reviews, no big changes." The deal limps along and people get nervous every July, but nothing actually changes at the border. That's the most likely for the next year or two.
     글로리아: 초록, 노랑, 빨강. 초록은 "연례 재검토, 큰 변화 없음". 협정이 절뚝거리며 굴러가고, 7월마다 다들 긴장하지만 국경에선 실제로 아무것도 안 바뀌어. 앞으로 1, 2년은 이게 제일 가능성 높아.
 
 099. SAM: Okay, and what do we actually do in green?
@@ -318,7 +318,7 @@
 101. TYLER: My phone has a very loud beep.
     타일러: 제 폰 알림음이 엄청 커요.
 
-102. GLORIA: Then change it. Yellow is "tighter rules of origin," with more U.S. content required, and in that world Ohio cores are worth more, but the Monterrey assembly might not count the way it does now.
+102. GLORIA: Then change it. Yellow is "tighter rules of origin," with more U.S. content required. In that world Ohio cores are worth more, but the Monterrey assembly might not count the way it does now.
     글로리아: 그럼 바꿔. 노랑은 "원산지 규정 강화". 미국산 비중을 더 요구하는 거지. 그럼 오하이오 코어 가치는 올라가. 근데 몬테레이 조립이 지금처럼 쳐지지 않을 수도 있어.
 
 103. WEN: In yellow, we may need to move the gear stage back here. It's the piece that counts most.
@@ -333,8 +333,8 @@
 106. SAM: And what about red?
     샘: 그럼 빨강은요?
 
-107. GLORIA: Red is "somebody gives notice, tariffs on Mexican assembly," with six months of warning, maybe less if things get ugly, and in red, everything Alejandro does has to come back to Ohio fast.
-    글로리아: 빨강은 "누군가 탈퇴 통보, 멕시코 조립에 관세". 경고 기간 6개월, 험악해지면 더 짧을 수도 있어. 빨강이면 알레한드로가 하는 일을 전부 빨리 오하이오로 가져와야 해.
+107. GLORIA: Red is "somebody gives notice, tariffs on Mexican assembly." We'd get six months of warning, maybe less if things get ugly, and in red, everything Alejandro does has to come back to Ohio fast.
+    글로리아: 빨강은 "누군가 탈퇴 통보, 멕시코 조립에 관세". 경고 기간은 6개월, 험악해지면 더 짧을 수도 있어. 빨강이면 알레한드로가 하는 일을 전부 빨리 오하이오로 가져와야 해.
 
 108. EARL: We don't have the room or the people for that. We're already running two shifts on cores.
     얼: 그럴 공간도 사람도 없어. 코어 라인은 벌써 2교대로 돌리고 있어.
@@ -345,19 +345,19 @@
 110. PATTY: What does a contingency plan look like in real life?
     패티: 비상 계획은 실제로 어떻게 생겼어요?
 
-111. GLORIA: In real life, Patty, number one is that we build a spare set of final assembly fixtures and keep it here in a crate, covered in plastic, like Mr. Park's machines in Georgia.
+111. GLORIA: In real life, Patty? Number one, we build a spare set of final assembly fixtures and keep it here in a crate, covered in plastic, like Mr. Park's machines in Georgia.
     글로리아: 실제로는 말이지, 패티. 하나, 최종 조립 지그를 예비로 한 벌 더 만들어. 여기 상자에 넣고 비닐 씌워 두는 거야. 조지아에 있는 박 사장님 기계처럼.
 
 112. EARL: How much does a spare set like that cost?
     얼: 그런 예비 세트는 얼마나 해?
 
-113. GLORIA: Wen says two hundred and ten thousand. Number two is that we cross-train eight people from the core line on final assembly, with Lupita training them for a week here, paid by us.
+113. GLORIA: Wen says two hundred and ten thousand. Number two, we cross-train eight people from the core line on final assembly. Lupita trains them here for a week, and we pay for it.
     글로리아: 웬 말로는 21만. 둘, 코어 라인 사람 여덟 명을 최종 조립까지 교차 교육해. 루피타가 여기 와서 일주일 가르치고, 비용은 우리가 내.
 
 114. PATTY: Can I be one of the eight?
     패티: 제가 그 여덟 명 중 하나 해도 돼요?
 
-115. GLORIA: You can be the first of the eight. Number three is the new building the loan is for, where we leave one bay empty until the treaty settles, and no new machine goes in that bay without my signature.
+115. GLORIA: You can be the first of the eight. Number three, in the new building the loan is paying for, we leave one bay empty until the treaty settles. No new machine goes in that bay without my signature.
     글로리아: 여덟 명 중 첫 번째 해. 셋, 대출받아 짓는 새 건물. 조약이 정리될 때까지 한 구역은 비워 둬. 내 서명 없인 그 구역에 새 기계 못 들어가.
 
 116. SAM: So an empty bay, just in case.
@@ -387,7 +387,7 @@
 124. SAM: And what about the other five contractors who didn't pay?
     샘: 그럼 안 낸 나머지 다섯 곳은요?
 
-125. GLORIA: I called them personally, and three paid before I hung up, while two are "this Friday," and I believe one of them.
+125. GLORIA: I called them personally. Three paid before I hung up, and two said "this Friday." I believe one of them.
     글로리아: 내가 직접 전화했어. 셋은 내가 끊기도 전에 냈고, 둘은 "이번 금요일"이래. 그중 하나는 믿어.
 
 126. SAM: Okay, let me say it so everybody hears it: we do all four, the spare fixtures, the cross-training, the empty bay, and the new contract for Alejandro.
@@ -408,7 +408,7 @@
 131. DARNELL: Sam, can I tell my brother-in-law what you decided? He'll want to know.
     대넬: 샘, 결정하신 거 매형한테 말해도 돼요? 궁금해할 거예요.
 
-132. SAM: Tell him, and tell Patty's nephew too, the same thing to both of them, which is that we're getting ready for either one of them to be right.
+132. SAM: Tell him, and tell Patty's nephew too. Tell them both the same thing: we're getting ready for either one of them to be right.
     샘: 말해. 패티 조카한테도. 둘한테 똑같이 말해. 둘 중 누가 맞든 대비하고 있다고.
 
 133. PATTY: That's very diplomatic of you.

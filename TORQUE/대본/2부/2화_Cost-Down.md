@@ -15,8 +15,8 @@
 
 ## 대본
 
-001. SAM: Okay, everybody, gather around Betsy. I know it's raining sideways out there, so thank you for showing up with dry hands. What spins today?
-    샘: 자, 다들 베치 앞으로 모여. 밖에 비가 옆으로 오는 거 알아. 그러니까 손 말려서 와 줘서 고마워. 오늘 뭐 돌리지?
+001. SAM: Okay, everybody, gather around Betsy. I know it's raining sideways out there, so thanks for making it in anyway. What spins today?
+    샘: 자, 다들 베치 앞으로 모여. 밖에 비가 옆으로 들이치는 거 알아. 그래도 다들 와 줘서 고마워. 오늘 뭐 돌리지?
 
 002. EARL: Four hundred hub motors for Rivet, which is the last big batch before the March shipment, and Patty's running the test sheet today.
     얼: 리벳 허브 모터 사백 개. 3월 출하 전 마지막 큰 묶음이고, 오늘 시험 기록표는 패티가 맡아.
@@ -58,7 +58,7 @@
     글로리아: 대기업 세계에 온 걸 환영해, 얼.
 
 015. GLORIA: Okay, everybody sit. I printed it out, because I don't trust anything I can't write on. I've marked every page that worries me in red.
-    글로리아: 자, 다들 앉아. 출력해 왔어, 글씨를 못 쓰는 건 안 믿거든. 걱정되는 페이지는 전부 빨간색으로 표시해 놨어.
+    글로리아: 자, 다들 앉아. 출력해 왔어. 위에다 뭘 적을 수 없는 건 못 믿거든. 걱정되는 페이지는 전부 빨간색으로 표시해 놨어.
 
 016. TYLER: Gloria, that's almost every page. The whole thing is basically red.
     타일러: 글로리아, 그거 거의 모든 페이지잖아요. 거의 통째로 빨간데요.
@@ -183,13 +183,13 @@
 056. SAM: You forgot the fourth one, which is the source code.
     샘: 네 번째를 빠뜨리셨네요. 소스코드요.
 
-057. GARY: Ah, the escrow, okay, five things. Sam, you have to understand my side. If you go bankrupt next year, I have two hundred thousand washing machines with no motors, and my CEO needs to know I have a backup.
-    개리: 아, 에스크로. 좋아요, 다섯 가지. 샘, 제 입장도 이해해 줘야 해요. 그쪽이 내년에 파산하면 전 모터 없는 세탁기가 20만 대예요. 우리 CEO는 제게 대비책이 있다는 걸 알아야 하고요.
+057. GARY: Ah, the escrow, okay, four things. Sam, you have to understand my side. If you go bankrupt next year, I have two hundred thousand washing machines with no motors, and my CEO needs to know I have a backup.
+    개리: 아, 에스크로. 좋아요, 네 가지. 샘, 제 입장도 이해해 줘야 해요. 그쪽이 내년에 파산하면 전 모터 없는 세탁기가 20만 대예요. 우리 CEO는 제게 대비책이 있다는 걸 알아야 하고요.
 
 058. SAM: I understand that, but that code is the company. If I give you the code, I'm not a supplier anymore, I'm just a factory you can replace.
     샘: 그건 이해해요. 근데 그 코드가 곧 회사예요. 코드를 드리면 전 더 이상 공급사가 아니라 그냥 갈아 치울 수 있는 공장일 뿐이죠.
 
-059. GARY: It's only if something goes wrong, and ninety-nine percent of the time, nobody opens the box.
+059. GARY: Only if something goes wrong, and ninety-nine percent of the time, nobody opens the box.
     개리: 뭔가 잘못될 때만이에요. 99퍼센트는 아무도 그 상자 안 열어요.
 
 060. WEN: Mr. Holt, who decides if something went wrong?
@@ -201,20 +201,20 @@
 062. WEN: "Financial trouble" is on page twenty-eight, and it says Haverford can decide we are in financial trouble if our cash falls below a number Haverford chooses. So you decide, that's what it says.
     웬: '재정 문제'는 28쪽에 있어요. 우리 현금이 해버퍼드가 정한 숫자 밑으로 떨어지면 해버퍼드가 우리를 재정 문제로 판단할 수 있다고 써 있죠. 그러니까 결정은 그쪽이 하는 거예요, 그렇게 써 있어요.
 
-063. GARY: You read page twenty-eight, and nobody reads page twenty-eight.
-    개리: 28쪽을 읽으셨네요. 아무도 28쪽은 안 읽는데.
+063. GARY: You read page twenty-eight? Nobody reads page twenty-eight.
+    개리: 28쪽을 읽으셨어요? 아무도 28쪽은 안 읽는데.
 
 064. WEN: I read everything, and I read it twice.
     웬: 전 다 읽어요. 두 번씩.
 
-065. GARY: Okay, look, I'm not here to trick anybody. This is our standard agreement, and every supplier we have signed some version of it, big ones, small ones, and foreign ones.
+065. GARY: Okay, look, I'm not here to trick anybody. This is our standard agreement, and every supplier we work with has signed some version of it, big ones, small ones, and foreign ones.
     개리: 좋아요, 보세요. 전 누굴 속이려는 게 아니에요. 이건 우리 표준 계약서고, 우리 공급사들은 큰 데든 작은 데든 외국 데든 전부 어떤 버전으로든 서명했어요.
 
 066. GLORIA: Then let's talk about the version. Net one-twenty doesn't work for us, and we need net thirty.
     글로리아: 그럼 버전 얘기를 하죠. 120일은 저희한테 안 돼요. 30일이 필요해요.
 
 067. GARY: Thirty? Gloria, I love you, but I'd get laughed out of the building, and our finance team would have me arrested.
-    개리: 30일이요? 글로리아, 사랑하지만 저 건물에서 비웃음 사고 쫓겨나요. 우리 재무팀이 절 체포할 거고요.
+    개리: 30일이요? 글로리아, 사랑하지만 그랬다간 전 비웃음 사고 이 건물에서 쫓겨나요. 우리 재무팀이 절 체포할 거고요.
 
 068. GLORIA: Then let's say forty-five.
     글로리아: 그럼 45일로 하죠.
@@ -228,8 +228,8 @@
 071. GARY: I hear you, I really do. Let me take ninety upstairs and see what they say. What else is there?
     개리: 알아들었어요, 진짜로요. 90일을 위에 올려서 뭐라는지 볼게요. 다른 건요?
 
-072. SAM: The price-down, three percent every year no matter what happens to steel or copper, when steel's getting a twenty-five percent tariff next month, Gary, and you know that.
-    샘: 단가 인하요. 강판이나 구리가 어떻게 되든 매년 3퍼센트인데, 다음 달에 강철에 25퍼센트 관세 붙어요, 개리. 아시잖아요.
+072. SAM: Next is the price-down: three percent every year no matter what happens to steel or copper, and steel's getting a twenty-five percent tariff next month. You know that, Gary.
+    샘: 다음은 단가 인하요. 강판이나 구리가 어떻게 되든 매년 3퍼센트인데, 다음 달에 강철에 25퍼센트 관세가 붙어요. 아시잖아요, 개리.
 
 073. GARY: I know that. I'm getting the same tariff on every steel panel in every washing machine I build. Do you think anybody is lowering my price-down?
     개리: 알죠. 저도 제가 만드는 모든 세탁기의 모든 강철 패널에 똑같은 관세를 맞아요. 누가 제 단가 인하를 낮춰 줄 것 같아요?
@@ -316,7 +316,7 @@
     샘: 좋아요, 글로리아 사무실로 가요. 칠판 보고 싶어요.
 
 101. GLORIA: Here it is, "Fourteen weeks," which is today, with Rivet paying us on time and no Haverford. It was fifteen in January, but we hired four people for the second shift, and that's where the week went.
-    글로리아: 여기 있어. "14주." 리벳이 제때 돈 주고 해버퍼드는 없을 때의 오늘이야. 1월엔 15주였는데, 2교대에 네 명 뽑았잖아. 일주일이 거기로 갔어.
+    글로리아: 여기 있어. "14주." 오늘 기준이야. 리벳이 제때 돈을 주고 해버퍼드는 없다고 쳤을 때. 1월엔 15주였는데, 2교대에 네 명 뽑았잖아. 일주일이 거기로 갔어.
 
 102. SAM: And with Haverford, as written? Show me the version with Gary in it.
     샘: 해버퍼드 넣으면요, 계약서대로면요? 개리가 들어간 버전 보여 주세요.
@@ -379,7 +379,7 @@
     샘: 아니야, 말하는 게 맞아. 정당한 질문이야. 캘러웨이를 거절한 건 회사를 안 판다는 거였지만, 이건 달라. 이건 우리가 어떻게 크느냐의 문제야.
 
 122. GLORIA: So what are you thinking, Sam? Your face is doing something.
-    글로리아: 그래서 무슨 생각인데, 샘? 얼굴이 뭔가 하고 있는데.
+    글로리아: 그래서 무슨 생각인데, 샘? 표정 보니까 뭔가 있는데.
 
 123. SAM: I'm thinking we don't say yes, and we don't say no. We send Gary our markup with net forty-five, Tyler's price index, and Earl's joint inspection, and no source code, not in a box and not anywhere.
     샘: '네'도 안 하고 '아니요'도 안 한다는 생각이요. 개리한테 수정안을 보내요. 45일 지급, 타일러의 가격 지수 연동, 얼의 공동 검사. 그리고 소스코드는 없음. 상자에도, 어디에도.
@@ -432,14 +432,14 @@
 139. SAM: I didn't know that. You never talk about yourself in meetings.
     샘: 그건 몰랐어요. 회의에선 자기 얘기를 전혀 안 하시잖아요.
 
-140. GARY: Why would you? Here's the thing: if you don't sign, I sign with Mexico or with the big American company. And if that goes badly, my CEO finds a new purchasing VP. That's how it works.
+140. GARY: How would you? Here's the thing: if you don't sign, I sign with Mexico or with the big American company. And if that goes badly, my CEO finds a new purchasing VP. That's how it works.
     개리: 알 리가 없죠. 요점은 이거예요. 그쪽이 서명 안 하면 전 멕시코든 큰 미국 회사든 하고 계약해요. 그리고 그게 잘못되면 우리 CEO는 새 구매 부사장을 찾겠죠. 원래 그렇게 돌아가요.
 
 141. SAM: That sounds like a hard way to live.
-    샘: 그거 힘든 삶처럼 들리네요.
+    샘: 그렇게 사는 거 힘들겠네요.
 
 142. GARY: It's the only way to live in a big company. Everybody's replaceable, Sam. Including me.
-    개리: 대기업에서 사는 유일한 방법이에요. 누구든 대체 가능해요, 샘. 저까지 포함해서요.
+    개리: 대기업에선 그렇게밖에 못 살아요. 누구든 대체 가능해요, 샘. 저까지 포함해서요.
 
 143. SAM: Not everybody, and not everything. Some things can't be replaced, and that's what I'm trying to build.
     샘: 누구나 그런 건 아니에요, 모든 게 그런 것도 아니고요. 어떤 건 대체가 안 되는데, 제가 만들려는 게 그거예요.

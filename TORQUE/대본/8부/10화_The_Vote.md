@@ -54,7 +54,7 @@
 013. ERIN: Patty said that, and I just agreed.
     에린: 그건 패티가 한 말이고, 난 동의만 했어.
 
-014. LILY: Dad, can I say something? We had a labor history lecture in my humanities class last week, and the professor showed a picture of the Flint sit-down strike from 1937, and I thought of Grandpa.
+014. LILY: Dad, can I say something? We had a labor history lecture in my humanities class last week. The professor showed a picture of the Flint sit-down strike from 1937, and I thought of Grandpa.
     릴리: 아빠, 하나 말해도 돼? 지난주에 인문학 수업에서 노동사 강의를 했는데, 교수님이 1937년 플린트 연좌 파업 사진을 보여 줬어. 할아버지 생각났어.
 
 015. SAM: Of course you did. He'd want to be in that picture.
@@ -99,7 +99,7 @@
 028. LILY: Dad.
     릴리: 아빠.
 
-029. SAM: Is it too much? It's too much, isn't it, the "hurt" part, so I'll take that part out.
+029. SAM: Is it too much? It's too much, isn't it, the "hurt" part? I'll take that part out.
     샘: 너무했나? 너무했지, 그 '상처' 부분. 그거 뺄게.
 
 030. ERIN: Don't you dare take out the hurt part.
@@ -112,7 +112,7 @@
     샘: 변호사 미리엄이 약속처럼 들리면 안 된대.
 
 033. ERIN: Then send it to her tonight, and if she says it's legal, send the first version to everybody at six a.m.
-    에린: 그럼 오늘 밤에 그 사람한테 보내고, 합법이라고 하면 아침 여섯 시에 첫 번째 버전으로 다들한테 보내.
+    에린: 그럼 오늘 밤에 그 사람한테 보내고, 합법이라고 하면 아침 여섯 시에 첫 번째 버전으로 전 직원한테 보내.
 
 034. SAM: And what about the other twenty-nine versions, the ones with the careful words?
     샘: 나머지 스물아홉 개 버전은? 조심스러운 단어들 들어간 거?
@@ -192,8 +192,8 @@
 059. COLE: He did, and it was weird, so I went home and told my mom.
     콜: 그러셨어요. 좀 이상해서 집에 가서 엄마한테 얘기했어요.
 
-060. DARNELL: So however this goes, I just want to say that's not normal, it's rare, and that's all.
-    대넬: 그러니까 이게 어떻게 되든, 그건 정상이 아니라 드문 거라고 말하고 싶었어요. 그게 다예요.
+060. DARNELL: So however this goes, I just want to say that what happened here isn't normal. It's rare, and that's all.
+    대넬: 그러니까 이게 어떻게 되든, 여기서 있었던 일은 정상이 아니라 드문 거라고 말하고 싶었어요. 그게 다예요.
 
 061. EARL: Okay, that's enough speeches before coffee. The government's here. Everybody, this is Agent Diaz.
     얼: 자, 커피 전에 연설은 그만. 정부에서 왔어. 다들, 이쪽은 디아스 담당관이야.
@@ -294,8 +294,8 @@
 093. GLORIA: Tyler, get off the chair, because if you break it, I'll bill you.
     글로리아: 타일러, 의자에서 내려와. 부서지면 너한테 청구한다.
 
-094. DIAZ: Before I count, one hundred eighty-one employees were eligible, and one hundred seventy-seven voted. Two ballots were challenged, and they're in sealed envelopes that we won't open if they can't change the result.
-    디아스: 세기 전에요, 투표 자격자는 181명이고 177명이 투표했습니다. 이의 제기된 투표 두 장은 봉인된 봉투에 들어 있고, 결과를 바꿀 수 없으면 열지 않습니다.
+094. DIAZ: Before I count, a few numbers: one hundred eighty-one employees were eligible, and one hundred seventy-seven voted. Two ballots were challenged, and they're in sealed envelopes that we won't open if they can't change the result.
+    디아스: 세기 전에 숫자 몇 개만요. 투표 자격자는 181명이고 177명이 투표했습니다. 이의 제기된 투표 두 장은 봉인된 봉투에 들어 있고, 결과를 바꿀 수 없으면 열지 않습니다.
 
 095. JAYDEN: What's a challenged ballot, like somebody cheated?
     제이든: 이의 제기된 투표가 뭐예요? 누가 부정행위 한 거예요?
@@ -429,10 +429,10 @@
 138. SAM: So the workers own the company.
     샘: 그러니까 직원들이 회사를 소유한다고요.
 
-139. GLORIA: Part of it or all of it, over ten or twenty years. And here's the part I like, which is that a company owned by its workers is very hard to sell to Calloway, or to anybody.
+139. GLORIA: Part of it or all of it, over ten or twenty years. And here's the part I like: a company owned by its workers is very hard to sell to Calloway, or to anybody.
     글로리아: 10년이나 20년에 걸쳐서 일부든 전부든. 그리고 내가 좋아하는 부분은, 직원들이 소유한 회사는 캘러웨이든 누구든 팔기가 아주 어렵다는 거야.
 
-140. SAM: What about the union, can they both exist in the same building?
+140. SAM: What about the union? Can they both exist in the same building?
     샘: 노조는요? 둘이 한 건물에 같이 있을 수 있어요?
 
 141. GLORIA: They can live together. There are union shops with ESOPs, where the union gives people a voice at the table and the ESOP gives them a piece of the table.

@@ -24,10 +24,10 @@
 003. SAM: I am nervous, Wen.
     샘: 긴장했어, 웬.
 
-004. WEN: I know. Is it the six hundred million? Gloria says we're saying no, although she told me with her eyes and didn't say a word.
+004. WEN: I know. Is it the six hundred million? Gloria told me we're saying no, but she did it with her eyes, without saying a word.
     웬: 알아요. 6억 때문이에요? 글로리아가 우리가 거절한대요. 한마디도 안 하고 눈으로 말했지만요.
 
-005. SAM: We're saying no, and we're doing something else instead, two things, where the first one is for the whole company and the second one is for you.
+005. SAM: We're saying no, and we're doing two things instead. The first one is for the whole company, and the second one is for you.
     샘: 거절할 거야. 그리고 대신 두 가지를 할 거야. 첫 번째는 회사 전체를 위한 거고, 두 번째는 너를 위한 거야.
 
 006. WEN: Something for me?
@@ -96,8 +96,8 @@
 027. GLORIA: Good question. The box is a trust. Think of it like a big safe with a lawyer standing next to it. The company puts money in every year, and the trust uses that money to buy shares.
     글로리아: 좋은 질문. 상자는 신탁이야. 옆에 변호사가 서 있는 커다란 금고라고 생각해. 회사가 매년 거기 돈을 넣고, 신탁은 그 돈으로 주식을 사.
 
-028. EARL: Buy shares from who, when there's no store for that?
-    얼: 그런 거 파는 가게도 없는데 누구한테서 주식을 사?
+028. EARL: Buy shares from who? There's no store that sells that kind of thing.
+    얼: 누구한테서 주식을 사? 그런 거 파는 가게도 없는데.
 
 029. GLORIA: From Sam. That's the arrow. Sam sells twenty-five percent and Wen sells five, and that thirty percent goes into the box.
     글로리아: 샘한테서. 그게 화살표야. 샘이 25퍼센트, 웬이 5퍼센트를 팔아서 30퍼센트가 상자로 들어가.
@@ -174,7 +174,7 @@
 053. DONNA: Cherry, then. Cherry's good for scary.
     도나: 그럼 체리. 체리는 무서울 때 좋아.
 
-054. DENISE: Earl, I'll start, and I like it, or I want to like it, but I've seen ESOPs in other shops, and some are great and some are a trick. So here's my first rule. Ownership isn't a raise.
+054. DENISE: Earl, I'll start. I like it, or I want to like it, but I've seen ESOPs in other shops, and some are great and some are a trick. So here's my first rule. Ownership isn't a raise.
     드니즈: 얼, 내가 먼저 할게. 마음에 들어, 아니 마음에 들고 싶어. 근데 다른 공장에서 ESOP를 봤는데, 어떤 건 훌륭하고 어떤 건 속임수였어. 그래서 내 첫 번째 원칙. 소유는 임금 인상이 아니야.
 
 055. EARL: What do you mean, it isn't a raise?
@@ -189,7 +189,7 @@
 058. DENISE: Sam won't be CEO forever. Things get written down so they survive the people who promised them. You taught me that, Earl, with Ricky Hale's rule.
     드니즈: 샘이 영원히 CEO는 아니잖아. 약속한 사람들이 떠나도 남으라고 글로 적는 거야. 리키 헤일 규칙으로 당신이 가르쳐 준 거잖아, 얼.
 
-059. EARL: Okay, write it down, then, and what else is on your list?
+059. EARL: Okay, then write it down. What else is on your list?
     얼: 알았어, 그럼 적어. 네 목록에 또 뭐가 있어?
 
 060. DENISE: Two, the contract we're still bargaining stays separate: the wages, the 401(k) match, the health plan side letter. The ESOP goes on top, not instead.
@@ -201,8 +201,8 @@
 062. DENISE: Three is the one Gloria didn't draw. How do the shares get divided? If it's only by pay, the engineers get the most and the night crew gets crumbs.
     드니즈: 셋은 글로리아가 안 그린 거야. 주식을 어떻게 나누느냐. 월급 기준으로만 하면 엔지니어들이 제일 많이 받고 야간 팀은 부스러기만 받거든.
 
-063. EARL: Is that really how it usually works everywhere?
-    얼: 진짜 어디서나 보통 그렇게 해?
+063. EARL: Is that really how it works everywhere?
+    얼: 진짜 어디서나 그렇게 해?
 
 064. DENISE: That's how it usually works. Here's my idea: half by pay, and half by person, equal. Then Gladys on the night crew gets the same base share as Dr. Liu.
     드니즈: 보통은 그렇게 해. 그래서 내 생각은, 절반은 월급 기준, 절반은 사람 기준으로 똑같이. 그럼 야간 팀 글래디스도 리우 박사랑 같은 기본 몫을 받는 거지.
@@ -210,7 +210,7 @@
 065. EARL: Wen would agree to that. Wen would give Gladys her half and eat lunch with her.
     얼: 웬은 동의할 거야. 자기 몫 절반을 글래디스한테 주고 같이 점심 먹을 사람이니까.
 
-066. DENISE: Four is the board, where Gloria says one seat for employees, elected, and I want that seat elected by everybody, union and non-union, and I want the person in it to be someone from the floor, not a manager.
+066. DENISE: Four is the board. Gloria says one elected seat for employees. I want that seat elected by everybody, union and non-union, and I want the person in it to be someone from the floor, not a manager.
     드니즈: 넷은 이사회. 글로리아는 직원 몫 선출직 한 자리래. 그 자리는 노조원이든 아니든 모두가 뽑고, 관리자 말고 현장 사람이 앉았으면 해.
 
 067. EARL: You mean somebody like you, Denise. Admit it.
@@ -231,7 +231,7 @@
 072. DENISE: Off the record is where the good stuff is, Earl.
     드니즈: 좋은 얘기는 다 비공식에 있지, 얼.
 
-073. EARL: Gloria told me the other number from the private equity people, and if Sam sold, I'd get three and a half million.
+073. EARL: Gloria told me the other number from the private equity people. If Sam had sold, I'd have gotten three and a half million.
     얼: 글로리아가 사모펀드 사람들의 다른 숫자를 말해 줬어. 샘이 팔았으면 난 350만을 받았을 거래.
 
 074. DENISE: Earl.
@@ -261,7 +261,7 @@
 082. DONNA: More coffee? You two are very quiet for a strike.
     도나: 커피 더? 파업치고는 둘 다 엄청 조용하네.
 
-083. DENISE: It's not a strike, Donna, it's the opposite, although I don't know what the opposite of a strike is called.
+083. DENISE: It's not a strike, Donna, it's the opposite, though I don't know what you call the opposite of a strike.
     드니즈: 파업 아니에요, 도나. 반대예요. 파업의 반대말이 뭔지는 모르겠지만요.
 
 084. DONNA: In 1991, it was called "my first day," so eat your pie.
@@ -276,8 +276,8 @@
 087. DENISE: Then write it down. And Earl, you're the one who tells the floor about the board seat, not Sam and not me.
     드니즈: 그럼 적어. 그리고 얼, 이사회 자리 얘기는 샘도 나도 아니고 당신이 현장에 말해.
 
-088. EARL: Why me, when I'm a production supervisor, not a speaker?
-    얼: 난 생산 반장이지 연설가가 아닌데 왜 나야?
+088. EARL: Why me? I'm a production supervisor, not a speaker.
+    얼: 왜 나야? 난 생산 반장이지 연설가가 아닌데.
 
 089. DENISE: Because when Earl Washington says it's not a trick, people believe it, and that's the most valuable thing in that building, more than Betsy.
     드니즈: 얼 워싱턴이 속임수 아니라고 하면 사람들이 믿으니까. 그게 그 건물에서 베치보다 더 값진 거야.
@@ -285,7 +285,7 @@
 090. EARL: Just don't let Betsy hear you say that.
     얼: 베치가 그 말 못 듣게만 해.
 
-091. SAM: So those are Denise's four rules, and Gloria, is there any problem?
+091. SAM: So those are Denise's four rules. Gloria, do you see any problem?
     샘: 그게 드니즈의 원칙 네 개예요. 글로리아, 문제 있어요?
 
 092. GLORIA: Half by person is more generous than any plan I've ever seen. The appraiser will call it unusual, but I'll call it Ferrox. Sign.
@@ -343,7 +343,7 @@
     그레이엄: 빅토리아, 거기 있어요? 이게 실수라고 말해 줘요. 당신은 알잖아요.
 
 110. VICTORIA: I'm here, Graham. I told him to know why, and he knows why. That's more than either of us usually gets.
-    빅토리아: 여기 있어요, 그레이엄. 이유를 알라고 했는데, 그는 알아요. 우리 둘 다 보통은 그것도 못 얻잖아요.
+    빅토리아: 여기 있어요, 그레이엄. 이유를 알라고 했는데, 샘은 알아요. 우리 둘 다 보통은 그것도 못 얻잖아요.
 
 111. GRAHAM: You've changed, Victoria.
     그레이엄: 당신 변했네요, 빅토리아.
@@ -369,8 +369,8 @@
 118. SAM: Then it'll be fun to watch for both of us, Mr. Whitlock.
     샘: 그럼 우리 둘 다 지켜보는 재미가 있겠네요, 휘틀록 씨.
 
-119. VICTORIA: That's the second time I've heard someone turn Graham down, and the first time was me, in Pittsburgh, and he sent me flowers.
-    빅토리아: 누가 그레이엄을 거절하는 걸 듣는 건 두 번째예요. 첫 번째는 피츠버그에서 저였는데, 꽃을 보내더라고요.
+119. VICTORIA: That's only the second time I've heard someone turn Graham down. The first time was me, in Pittsburgh, and he sent me flowers.
+    빅토리아: 누가 그레이엄을 거절하는 걸 듣는 건 이번이 두 번째예요. 첫 번째는 피츠버그에서 저였는데, 꽃을 보내더라고요.
 
 120. SAM: He sent you flowers?
     샘: 꽃을 보냈다고요?

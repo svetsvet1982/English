@@ -33,7 +33,7 @@
 006. TYLER: Most of them were, and nobody died.
     타일러: 대부분요. 아무도 안 죽었어요.
 
-007. LORETTA: That's more than I can say for Earl's. Here, honey, try the beans, where the secret is bacon, and everybody knows the secret, but it's still a secret.
+007. LORETTA: That's more than I can say for Earl's. Here, honey, try the beans. The secret is bacon, and everybody knows it, but it's still a secret.
     로레타: 그건 얼 거보다 낫네. 자, 얘, 콩 먹어 봐. 비결은 베이컨인데, 다들 그 비결 알아도 비결은 비결이지.
 
 008. SAM: Loretta, these are better than last year. What did you change?
@@ -81,8 +81,8 @@
 022. SAM: You said they'd be friends by Christmas, but it's September.
     샘: 크리스마스면 친구 될 거라고 했는데, 지금 9월이잖아요.
 
-023. EARL: I was wrong about that, because it happened faster. They're rivals with a common enemy, and the common enemy is Darnell.
-    얼: 내가 틀렸어. 더 빨랐지. 공통의 적이 있는 라이벌이니까. 공통의 적은 대넬이고.
+023. EARL: I was wrong about the timing, because it happened a lot faster than that. They're rivals with a common enemy, and the common enemy is Darnell.
+    얼: 내가 틀렸어. 훨씬 빨랐지. 공통의 적이 있는 라이벌이니까. 공통의 적은 대넬이고.
 
 024. PATTY: Sam, come here a second. I need to show you something. Look, my first ESOP statement came, or the letter about it anyway, with my account number.
     패티: 샘, 잠깐 이리 와 봐. 보여 줄 게 있어. 봐, 내 첫 ESOP 안내문이 왔어. 그러니까 계좌 번호 적힌 편지지만.
@@ -102,7 +102,7 @@
 029. GLORIA: Sam, I need to talk to you about Wen.
     글로리아: 샘, 웬 얘기 좀 해야겠어.
 
-030. SAM: What about Wen, and is something wrong with the tug motor?
+030. SAM: What about Wen? Is something wrong with the tug motor?
     샘: 웬이 왜요? 예인선 모터에 무슨 문제 있어요?
 
 031. GLORIA: She's been looking at the parking lot for an hour and keeps checking her phone, but Wen doesn't check her phone at picnics, and Wen doesn't even come to picnics.
@@ -129,8 +129,8 @@
 038. STAN: Sam, come sit with me. My knees don't do picnic benches. Tell me about the ribbon thing next Monday.
     스탠: 샘, 이리 와서 앉아. 내 무릎은 피크닉 벤치를 못 해. 다음 주 월요일 테이프 자르는 거 얘기해 봐.
 
-039. SAM: You cut the ribbon, Dad, and that's all, with big scissors, one cut, and pictures.
-    샘: 아버지가 테이프를 자르시는 게 다예요. 큰 가위로 한 번 자르고 사진 찍고요.
+039. SAM: All you have to do is cut the ribbon, Dad: big scissors, one cut, and some pictures.
+    샘: 아버지는 테이프만 자르시면 돼요. 큰 가위로 한 번 자르고 사진 찍고요.
 
 040. STAN: And do I have to give a speech?
     스탠: 연설도 해야 하냐?
@@ -177,8 +177,8 @@
 054. NOAH: I'm six, and the rabbit is six too, and his name is Mr. Gray, and he's very old for a rabbit.
     노아: 저 여섯 살이고 토끼도 여섯 살이에요. 이름은 미스터 그레이인데, 토끼치고는 엄청 늙었어요.
 
-055. WEN: I gave him to you, although you probably don't remember, and he was clean then.
-    웬: 내가 너한테 준 거야. 기억 안 나겠지만. 그땐 깨끗했는데.
+055. WEN: I gave him to you when he was still clean, though you probably don't remember.
+    웬: 내가 너한테 준 거야. 그땐 깨끗했는데, 넌 기억 안 나겠지만.
 
 056. NOAH: He's not clean now. He's loved, and Mommy says that's different.
     노아: 지금은 안 깨끗해요. 사랑받은 거예요. 엄마가 그건 다른 거래요.
@@ -195,22 +195,22 @@
 060. JENNA: Emma, okay, that's enough. Dr. Liu, or Wen, I'm Jenna. We met once at a Christmas party in 2023. I'm sorry, I don't know what to say.
     제나: 에마, 그래, 그만. 리우 박사님, 아니 웬, 저 제나예요. 2023년 크리스마스 파티에서 한 번 만났었죠. 죄송해요. 무슨 말을 해야 할지 모르겠어요.
 
-061. WEN: You don't have to say anything. You drove seven hours, and that says it.
-    웬: 아무 말 안 하셔도 돼요. 일곱 시간 운전해 오셨잖아요. 그게 할 말이에요.
+061. WEN: You don't have to say anything. You drove seven hours, and that says enough.
+    웬: 아무 말 안 하셔도 돼요. 일곱 시간 운전해 오셨잖아요. 그걸로 충분해요.
 
-062. JENNA: He's still in the car, where he's been sitting for five minutes, and he told me on the highway that if he didn't get out, I should just give you this and drive home.
+062. JENNA: He's been sitting in the car for five minutes, and on the highway he told me that if he didn't get out, I should just give you this and drive home.
     제나: 그이는 5분째 아직 차에 앉아 있어요. 고속도로에서 자기가 안 내리면 이걸 박사님께 드리고 그냥 집에 가라더라고요.
 
-063. WEN: What is it, and did he say anything about it?
-    웬: 그게 뭔데요? 그이가 뭐라고 했어요?
+063. WEN: Do you know what it is, or did he say anything about it?
+    웬: 그게 뭔지 아세요? 그이가 뭐라고 했어요?
 
-064. JENNA: I don't know, it's a heavy box that he wrapped himself, badly.
+064. JENNA: I don't know; it's a heavy box he wrapped himself, badly.
     제나: 몰라요. 자기가 직접 엉망으로 포장한 무거운 상자예요.
 
 065. WEN: Then I won't take it. He can give it to me himself. Kevin! Get out of the car!
     웬: 그럼 안 받을래요. 본인이 직접 주면 돼요. 케빈! 차에서 내려!
 
-066. SAM: Wen just yelled, and I've known her eleven years and never heard her yell.
+066. SAM: Wen just yelled, and in eleven years I've never once heard her yell.
     샘: 웬이 방금 소리 질렀어. 11년 알았는데 소리 지르는 거 처음 들어.
 
 067. ERIN: She's practicing, remember?
@@ -222,7 +222,7 @@
 069. WEN: Nobody's throwing food. Donna would never allow it, not when the pie is this good.
     웬: 아무도 음식 안 던져. 파이가 이렇게 맛있는데 도나가 절대 허락 안 할 거야.
 
-070. KEVIN: Wen, I've said sorry on the phone, and I said it to Ben, and Paul said it for me, and I said it under oath, but I've never said it to your face.
+070. KEVIN: Wen, I've said sorry on the phone, I've said it to Ben, Paul said it for me, and I said it under oath, but I've never said it to your face.
     케빈: 웬, 전화로 미안하다고 했고, 벤한테도 했고, 폴이 대신 말하기도 했고, 선서하고도 했어요. 근데 얼굴 보고는 한 번도 못 했어요.
 
 071. WEN: Then say it now.
@@ -234,7 +234,7 @@
 073. WEN: Okay.
     웬: 알았어.
 
-074. KEVIN: Just okay, and that's all?
+074. KEVIN: Just okay, and that's all you're going to say?
     케빈: 그냥 알았다고요? 그게 다예요?
 
 075. WEN: Okay. I accept it. I was angry for three years, and being angry is very tiring, so I'd like to stop. Now give me the box.
@@ -258,8 +258,8 @@
 081. SAM: Where are you working now? Jenna didn't mention it.
     샘: 지금 어디서 일해? 제나가 말 안 하던데.
 
-082. KEVIN: At a small pump company in Charlotte, doing controls, with ninety people, where nobody has a lawyer on retainer, and I love it.
-    케빈: 샬럿에 있는 아흔 명짜리 작은 펌프 회사에서 제어 일을 해요. 거기엔 변호사를 상시 고용한 사람이 아무도 없어요. 너무 좋아요.
+082. KEVIN: At a small pump company in Charlotte, doing controls. It's ninety people, nobody there has a lawyer on retainer, and I love it.
+    케빈: 샬럿에 있는 작은 펌프 회사에서 제어 일을 해요. 아흔 명인데, 거기엔 변호사를 상시 고용한 사람이 아무도 없어요. 너무 좋아요.
 
 083. SAM: Ninety people is how big we were in 2025.
     샘: 아흔 명이면 우리가 2025년에 그 정도였지.
@@ -330,8 +330,8 @@
 105. KEVIN: Earl, can I say something? You were the hardest one, not Wen or Sam, but you.
     케빈: 얼, 하나 말해도 돼요? 웬도 샘도 아니고, 제일 힘든 사람은 얼이었어요.
 
-106. EARL: Because I yelled the loudest, when I don't remember yelling?
-    얼: 내가 제일 크게 소리 질러서? 소리 지른 기억 없는데.
+106. EARL: Because I yelled the loudest, even though I don't remember yelling?
+    얼: 내가 제일 크게 소리 질러서? 소리 지른 기억도 없는데.
 
 107. KEVIN: Because you never yelled at all. In 2024, when I quit, Sam got angry and Wen went quiet, but you just looked at me at the door, like a weld that cracked.
     케빈: 얼은 소리를 아예 안 질렀으니까요. 2024년에 제가 그만둘 때 샘은 화내고 웬은 조용해졌는데, 얼은 문 앞에서 그냥 저를 봤어요. 금 간 용접 보듯이.
@@ -342,7 +342,7 @@
 109. KEVIN: Yes, I really do.
     케빈: 네, 정말 알고 싶어요.
 
-110. EARL: On your first day in 2017, Sam said, "Earl, this is our firmware guy. Show him the floor." So I made you wind a coil by hand, and you did it badly, then again, and by evening you did it right.
+110. EARL: On your first day in 2017, Sam said, "Earl, this is our firmware guy. Show him the floor." So I made you wind a coil by hand. You did it badly, then did it again, and by evening you did it right.
     얼: 2017년 네 첫날, 샘이 "얼, 우리 펌웨어 담당이에요. 현장 좀 보여 줘요" 했지. 그래서 손으로 코일을 감게 했는데, 엉망으로 하고 다시 하더니 저녁엔 제대로 했어.
 
 111. KEVIN: I remember. My fingers bled, and you gave me tape.
@@ -402,8 +402,8 @@
 129. SAM: This is the third picnic I've given a toast at. In 2025 I toasted a PPAP, and nobody knew what it was. In 2026 I toasted the open port, and nobody could pronounce it.
     샘: 이게 내가 건배사를 하는 세 번째 피크닉이야. 2025년엔 아무도 뭔지 모르는 PPAP를 위해, 2026년엔 아무도 발음 못 하는 오픈 포트를 위해 건배했지.
 
-130. TYLER: I still can't pronounce it, but I just sell it.
-    타일러: 전 아직도 발음 못 해요. 그냥 팔기만 하죠.
+130. TYLER: I still can't pronounce it, and I'm the one who sells it.
+    타일러: 전 아직도 발음 못 해요. 파는 사람이 저인데도요.
 
 131. SAM: This year, I want to toast something simple: second chances. Everybody here got one. Patty got one at fifty-two, Darnell after the Army, and Jayden after two stators and a coffee cup.
     샘: 올해는 간단한 걸 위해 건배하고 싶어. 두 번째 기회. 여기 있는 다들 하나씩 받았으니까. 패티는 쉰둘에, 대넬은 군대 이후에, 제이든은 스테이터 두 개랑 커피잔 하나 깬 다음에.

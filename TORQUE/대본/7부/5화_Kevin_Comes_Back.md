@@ -31,7 +31,7 @@
     얼: 그리고 난 증인이고. 작년 가을에 웬한테 그랬던 것처럼.
 
 006. SAM: You're the witness, and you're also the reason I don't punch anybody.
-    샘: 증인이죠. 그리고 제가 누굴 안 때리게 해 줄 이유이기도 하고요.
+    샘: 증인이죠. 그리고 제가 아무도 안 때리게 붙잡아 줄 사람이기도 하고요.
 
 007. EARL: You've never punched anybody in your whole life.
     얼: 넌 평생 누굴 때려 본 적이 없잖아.
@@ -87,8 +87,8 @@
 024. SAM: And what exactly do they want you to say?
     샘: 정확히 뭐라고 하래?
 
-025. KEVIN: They want me to say that I never brought anything from Ferrox and that I wrote the code at Calloway from memory, in good faith, and they wrote a fourteen-page declaration for me that I haven't signed.
-    케빈: 페록스에서 아무것도 안 가져왔고, 캘러웨이에서 기억으로, 선의로 코드를 짰다고요. 저 대신 14쪽짜리 진술서도 써 놨어요. 서명은 안 했어요.
+025. KEVIN: They want me to say that I never brought anything from Ferrox and that I wrote the code at Calloway from memory, in good faith. They even wrote a fourteen-page declaration for me, which I haven't signed.
+    케빈: 페록스에서 아무것도 안 가져왔고, 캘러웨이에서 기억으로, 선의로 코드를 짰다고요. 저 대신 14쪽짜리 진술서까지 써 놨어요. 서명은 안 했고요.
 
 026. EARL: From memory, two hundred and forty numbers, with Wen's typo in them.
     얼: 기억으로. 숫자 240개를. 웬의 오타까지.
@@ -100,7 +100,7 @@
     샘: 케빈, 여기 춥고 나 화나 있어. 어디 앉을 데 없어?
 
 029. EARL: Lou's closes at ten, but Donna will let us in the back. She's let me in for worse.
-    얼: 루스는 열 시에 닫는데, 도나가 뒤로 들여보내 줄 거야. 더 한 일로도 들여보내 준 적 있어.
+    얼: 루스는 열 시에 닫는데, 도나가 뒤로 들여보내 줄 거야. 더한 일로도 들여보내 준 적 있어.
 
 030. KEVIN: Lou's? Earl, people know me at Lou's, everybody does.
     케빈: 루스요? 얼, 루스엔 절 아는 사람들 있잖아요. 다 알아요.
@@ -165,8 +165,8 @@
 050. EARL: "Bring your experience" is lawyer talk for something.
     얼: "경험을 가져오라"는 변호사 말로 뭔가 딴 뜻이지.
 
-051. KEVIN: I thought it was just a phrase, until on November twenty-first he emailed my personal Gmail, and I have it.
-    케빈: 그냥 하는 말인 줄 알았어요. 그러다 11월 21일에 제 개인 지메일로 이메일을 보냈어요. 그거 갖고 있어요.
+051. KEVIN: I thought it was just a phrase. Then on November twenty-first he emailed my personal Gmail, and I still have it.
+    케빈: 그냥 하는 말인 줄 알았어요. 그러다 11월 21일에 제 개인 지메일로 이메일을 보냈어요. 그거 아직 갖고 있어요.
 
 052. SAM: November twenty-first was the night before you copied the repository.
     샘: 11월 21일이면 네가 저장소를 복사하기 전날 밤이네.
@@ -178,7 +178,7 @@
     샘: "케빈, 여기 팀이 기대가 커요. 일정을 맞추려면 출발이 빨라야 해요. 4.2 보정표 전체랑 시험 데이터를 가져와요. 전부 다. 정리는 우리 쪽에서 할게요. 이 메일은 지워요. M."
 
 055. EARL: "Delete this," and you didn't.
-    얼: "이거 지워." 근데 안 지웠구나.
+    얼: "이 메일은 지워요." 근데 안 지웠구나.
 
 056. KEVIN: I deleted it from my phone but not from the account, and I don't know why, except maybe part of me knew I'd need it someday.
     케빈: 폰에선 지웠는데 계정에선 안 지웠어요. 왜인지 모르겠어요. 언젠가 필요할 거라는 걸 마음 한구석에서 알았나 봐요.
@@ -231,17 +231,17 @@
 072. KEVIN: On that email, it was Victoria Lang.
     케빈: 그 이메일에선 빅토리아 랭이요.
 
-073. EARL: Well, I'll be, that's a name I didn't expect tonight.
+073. EARL: Well, I'll be. That's a name I didn't expect tonight.
     얼: 허, 이런. 오늘 밤 그 이름이 나올 줄은 몰랐네.
 
 074. SAM: And what does that one say? Read it to me.
     샘: 그건 뭐라고 써 있어? 읽어 줘.
 
 075. KEVIN: Martin wrote, "Dayton package received and integrated. This accelerates EverSpin by about eighteen months." Victoria wrote back one line. "Great news. Make sure legal has looked at everything before launch."
-    케빈: 마틴이 썼어요. "데이턴 패키지 수령 및 통합 완료. 이걸로 에버스핀이 약 18개월 앞당겨짐." 빅토리아는 한 줄로 답했어요. "좋은 소식이네요. 출시 전에 법무팀이 전부 검토하게 하세요."
+    케빈: 마틴이 썼어요. "데이턴 패키지 수령 및 통합 완료. 이걸로 에버스핀이 약 18개월 앞당겨짐." 빅토리아는 한 줄로 답했어요. "좋은 소식이네요. 출시 전에 법무팀이 전부 검토했는지 확인하세요."
 
 076. SAM: "Make sure legal has looked at everything."
-    샘: "출시 전에 법무팀이 전부 검토했는지 확인하세요."
+    샘: "법무팀이 전부 검토했는지 확인하세요."
 
 077. KEVIN: I don't know what she knew, and I want to be fair. "Dayton package" could mean anything to her. Maybe she thought it was a license, or maybe she didn't want to know.
     케빈: 그분이 뭘 알았는지는 몰라요. 공정하게 말하고 싶어요. "데이턴 패키지"는 그분한텐 무슨 뜻이든 될 수 있어요. 라이선스라고 생각했을 수도 있고, 알고 싶지 않았을 수도 있고요.
@@ -255,14 +255,14 @@
 080. SAM: Except the guy with the USB drive.
     샘: USB 든 놈만 빼고.
 
-081. KEVIN: Except the guy with the USB drive, which is what I figured out in March, when Calloway put me on paid "administrative leave" and said it was "to protect me during the litigation."
+081. KEVIN: Except the guy with the USB drive. I figured that out in March, when Calloway put me on paid "administrative leave" and said it was "to protect me during the litigation."
     케빈: USB 든 놈만 빼고요. 그걸 3월에 깨달았어요. 캘러웨이가 저를 유급 "행정 휴직"시키면서 "소송 기간 동안 보호하기 위해서"라고 했을 때요.
 
 082. SAM: And what about the lawyers who are supposedly representing you?
     샘: 그럼 널 대리한다는 그 변호사들은?
 
-083. KEVIN: They're Calloway's lawyers, and they represent both of us in a joint defense. At first I thought free lawyers were nice, until I heard one of them on a call say "rogue employee" about me.
-    케빈: 캘러웨이 변호사들이에요. 공동 방어로 둘 다 대리해요. 처음엔 공짜 변호사라 좋다고 생각했어요. 그러다 그중 한 명이 통화하면서 저를 "독단적인 직원"이라고 하는 걸 들었어요.
+083. KEVIN: They're Calloway's lawyers, and they represent both of us in a joint defense. At first I thought free lawyers were nice, until I heard one of them refer to me as a "rogue employee" on a conference call.
+    케빈: 캘러웨이 변호사들이에요. 공동 방어로 둘 다 대리해요. 처음엔 공짜 변호사라 좋다고 생각했어요. 그러다 그중 한 명이 전화 회의에서 저를 "독단적인 직원"이라고 하는 걸 들었어요.
 
 084. EARL: They're getting the bus ready for you.
     얼: 버스 준비하고 있는 거야.
@@ -276,13 +276,13 @@
 087. SAM: You know that's perjury, Kevin.
     샘: 그거 위증인 거 알지, 케빈.
 
-088. KEVIN: That's perjury, and Sam, I'm not brave, I'm just more scared of lying under oath than I am of Calloway.
+088. KEVIN: It's perjury. Sam, I'm not brave. I'm just more scared of lying under oath than I am of Calloway.
     케빈: 위증이죠. 샘, 전 용감한 게 아니에요. 그냥 캘러웨이보다 선서하고 거짓말하는 게 더 무서운 거예요.
 
 089. EARL: That's not nothing, son.
     얼: 그것도 대단한 거야, 얘야.
 
-090. KEVIN: Jenna said the same thing. She found out in August, when you filed and she saw my name on the news, and she didn't talk to me for nine days.
+090. KEVIN: Jenna said the same thing. She found out in August, when you filed and she saw my name on the news. She didn't talk to me for nine days.
     케빈: 제나도 똑같은 말 했어요. 8월에 소송 제기됐을 때 뉴스에서 제 이름 보고 알았어요. 9일 동안 저랑 말도 안 했어요.
 
 091. SAM: And then what changed her mind?
@@ -366,7 +366,7 @@
 117. WEN: The other part knows that Martin Shaw sent the email. Martin picked a tired engineer with a mortgage and two kids, and Martin is the one I want in that room.
     웬: 나머지 일부는 알아요. 이메일을 보낸 건 마틴 쇼고, 주택 대출에 애 둘 딸린 지친 엔지니어를 고른 것도 마틴 쇼라는 걸요. 그 방에 있어야 할 사람은 마틴이에요.
 
-118. BEN: Then we agree that Kevin is a door, which I said back in August, and today the door is opening by itself.
+118. BEN: Then we agree. Kevin is a door, like I said back in August, and today the door is opening by itself.
     벤: 그럼 의견 일치네. 케빈은 문이야. 8월에 내가 그랬지. 오늘 그 문이 스스로 열리고 있어.
 
 119. GLORIA: And what does all this cost us, Ben, with Paul's fees?
@@ -387,7 +387,7 @@
 124. BEN: We're listening. Send me a draft today, documents through you by the twelfth, and his deposition stays on the sixteenth.
     벤: 듣고 있습니다. 오늘 초안 보내 주세요. 문서는 변호사님 통해서 12일까지, 증언 녹취는 16일 그대로 갑니다.
 
-125. PAUL: Agreed in principle. One more thing is that my client asked me to say he's sorry, to Dr. Liu especially, and although I told him that's not a legal term, he insisted.
+125. PAUL: Agreed in principle. One more thing. My client asked me to say he's sorry, to Dr. Liu especially. I told him that's not a legal term, but he insisted.
     폴: 원칙적으로 동의합니다. 하나 더 있습니다. 의뢰인이 미안하다는 말을 전해 달라고 했어요. 특히 리우 박사님께요. 법률 용어가 아니라고 했는데도 고집하더군요.
 
 126. SAM: Wen, you've been quiet ever since Columbus.
@@ -414,7 +414,7 @@
 133. WEN: You're going to call him, aren't you?
     웬: 그 사람한테 전화할 거죠?
 
-134. SAM: I'm allowed to, since I'm a party. Ben just said no promises he doesn't know about.
+134. SAM: I'm allowed to, since I'm a party. Ben just said not to make any promises he doesn't know about.
     샘: 해도 돼요. 전 당사자니까요. 벤은 자기가 모르는 약속만 하지 말래요.
 
 135. WEN: Put it on speaker, and I won't talk.
@@ -423,7 +423,7 @@
 136. KEVIN: Sam? Paul just called me and said it went okay.
     케빈: 샘? 방금 폴이 전화했어요. 잘됐대요.
 
-137. SAM: It went okay. Kevin, I want to say something, and I want you to hear it clearly, which is that I'm not doing this to ruin you.
+137. SAM: It went okay. Kevin, I want to say something, and I want you to hear it clearly. I'm not doing this to ruin you.
     샘: 잘됐어. 케빈, 할 말이 있는데 똑똑히 들었으면 해. 널 망치려고 이러는 거 아니야.
 
 138. KEVIN: I know.

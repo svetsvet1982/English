@@ -31,7 +31,7 @@
     타일러: 뭐라고 했었죠? 파이 다 먹기도 전에 가겠다고 하게 만든 그 부분이요.
 
 006. WEN: "My robot's hands are steadier than mine ever were. But its motors still shiver. I'm told you build motors that don't."
-    웬: "제 로봇의 손은 제 손이 그랬던 것보다 더 안정적입니다. 하지만 모터는 아직 떨려요. 떨리지 않는 모터를 만드신다고 들었습니다."
+    웬: "제 로봇의 손은 제 손이 가장 좋았을 때보다도 안정적입니다. 하지만 모터는 아직 떨려요. 떨리지 않는 모터를 만드신다고 들었습니다."
 
 007. TYLER: Okay, I have to admit that's a good email, a really good email.
     타일러: 오케이, 인정할게요. 잘 쓴 이메일이네요. 진짜 잘 썼어요.
@@ -51,17 +51,17 @@
 012. SAM: There's the building, old brick with new windows. It looks a lot like us, just with better parking.
     샘: 저 건물이다. 오래된 벽돌에 새 창문이라, 우리랑 꽤 비슷하네. 주차장이 더 좋을 뿐이지.
 
-013. KARIM: You must be Mr. Kowalski and Dr. Liu, and I'm Aisha Karim. Please come in out of the snow, and you must be Tyler.
+013. KARIM: You must be Mr. Kowalski and Dr. Liu. I'm Aisha Karim. Please come in out of the snow. And you must be Tyler.
     카림: 코왈스키 대표님하고 리우 박사님이시죠? 아이샤 카림입니다. 어서 눈 피해서 들어오세요. 그리고 타일러 씨죠?
 
 014. TYLER: Yes, ma'am, I'm Tyler Novak, I do sales, and today I'm also the driver.
     타일러: 네, 맞습니다. 타일러 노박이고 영업 담당인데, 오늘은 운전 담당이기도 해요.
 
-015. KARIM: Then you're the most important person here, and this is Owen Fitch, our chief engineer, who's been waiting for you since six.
+015. KARIM: Then you're the most important person here. This is Owen Fitch, our chief engineer, who's been waiting for you since six.
     카림: 그럼 여기서 제일 중요한 분이네요. 이쪽은 저희 수석 엔지니어 오언 피치인데, 여섯 시부터 기다렸어요.
 
-016. OWEN: It was five-thirty, actually, and Dr. Liu, I read your paper on flux stacking in grad school, although I didn't understand half of it.
-    오언: 사실 다섯 시 반이었어요. 리우 박사님, 대학원 때 플럭스 스태킹 논문 읽었어요. 반은 이해 못 했지만요.
+016. OWEN: It was five-thirty, actually. Dr. Liu, I read your paper on flux stacking in grad school, although I only understood about half of it.
+    오언: 사실 다섯 시 반이었어요. 리우 박사님, 대학원 때 플럭스 스태킹 논문 읽었어요. 반밖에 이해 못 했지만요.
 
 017. WEN: Only half of it? Then you did better than my advisor ever did.
     웬: 반밖에요? 그럼 제 지도교수보다 잘하신 거예요.
@@ -96,10 +96,10 @@
 027. TYLER: Wait, the patient is a grape?
     타일러: 잠깐, 환자가 포도라고요?
 
-028. OWEN: It's the classic test, where you peel the skin off a grape without breaking it, and surgeons usually do it in about two minutes.
+028. OWEN: It's the classic test. You peel the skin off a grape without breaking it, and surgeons usually do it in about two minutes.
     오언: 고전적인 테스트예요. 포도알을 안 터뜨리고 껍질을 벗기는 건데, 외과의들은 보통 2분 정도면 해요.
 
-029. TYLER: Copy that, and honestly, how hard can it be?
+029. TYLER: Copy that. Honestly, how hard can it be?
     타일러: 접수. 솔직히 어려워 봤자 얼마나 어렵겠어요?
 
 030. WEN: Every time he says that, something breaks.
@@ -108,13 +108,13 @@
 031. TYLER: Okay, I'm in, left hand and right hand, and oh, that's really smooth. But wait, why is it doing that?
     타일러: 좋아요, 들어왔어요. 왼손, 오른손. 오, 진짜 부드럽네요. 근데 잠깐, 이게 왜 이래요?
 
-032. OWEN: You squeezed too hard, because the grip scales your force. Go gently.
-    오언: 꽉 쥐셨잖아요. 그립이 힘을 비례해서 키우니까 살살 하세요.
+032. OWEN: You're squeezing too hard. The grip scales up your force, so go gently.
+    오언: 너무 꽉 쥐셨어요. 그립이 힘을 비례해서 키우니까 살살 하세요.
 
 033. TYLER: The grape is dead, and I'm so sorry. I think I just killed the patient.
     타일러: 포도가 죽었어요. 정말 죄송해요. 제가 방금 환자를 죽인 것 같아요.
 
-034. KARIM: Don't worry about it, since we lose about forty grapes a week. Owen, show them the thing I showed you on Friday.
+034. KARIM: Don't worry about it. We lose about forty grapes a week. Owen, show them the thing I showed you on Friday.
     카림: 걱정 마세요. 일주일에 포도를 마흔 개쯤 잃거든요. 오언, 금요일에 내가 보여 준 거 보여 드려.
 
 035. OWEN: Okay, so watch the tip of the instrument on the big screen, magnified twenty times, while I move very slowly.
@@ -123,7 +123,7 @@
 036. SAM: There, did you see that tiny jump, almost like a hiccup?
     샘: 저기, 봤어요? 딸꾹질처럼 아주 작게 툭 튀는 거요.
 
-037. WEN: Do it again. There it is, every few degrees of rotation, which is what we call cogging.
+037. WEN: Do it again. There it is, every few degrees of rotation. That's what we call cogging.
     웬: 다시 해 보세요. 저기 있네요. 몇 도 돌 때마다요. 그게 코깅이에요.
 
 038. KARIM: That's what I meant by "shiver," because at normal speed nobody sees it. But in surgery the slowest moves are the most important ones.
@@ -132,22 +132,22 @@
 039. SAM: That's because the slow moves are the careful ones, the ones right next to a nerve.
     샘: 느린 동작이 조심하는 동작이니까요. 신경 바로 옆에서 하는 거요.
 
-040. KARIM: Next to a nerve, next to an artery, next to someone's future. Let's go sit down. I made coffee and it's so terrible that you'll stay awake.
+040. KARIM: Next to a nerve, next to an artery, next to someone's future. Let's go sit down. I made coffee, and it's terrible enough to keep you awake.
     카림: 신경 옆, 동맥 옆, 누군가의 미래 옆에서요. 가서 앉죠. 커피를 끓였는데 맛이 끔찍해서 졸지는 않으실 거예요.
 
-041. SAM: Okay, Dr. Karim, walk me through it, and tell me what's wrong with the motors you have now.
+041. SAM: Okay, Dr. Karim, walk me through it. What's wrong with the motors you have now?
     샘: 좋아요, 카림 박사님. 차근차근 설명해 주세요. 지금 쓰시는 모터는 뭐가 문제예요?
 
 042. KARIM: There are three things: the shiver you just saw, the heat, and the fact that I can't get enough of them.
     카림: 세 가지예요. 방금 보신 떨림, 열, 그리고 물량을 충분히 못 구한다는 사실이요.
 
-043. SAM: Let's start with the shiver, and Wen, since you called it cogging, say it so Tyler can explain it to customers.
-    샘: 떨림부터 하죠. 웬, 아까 코깅이라고 했으니까 타일러가 고객한테 설명할 수 있게 말해 줘요.
+043. SAM: Let's start with the shiver. Wen, you called it cogging, so explain it in a way Tyler can repeat to customers.
+    샘: 떨림부터 하죠. 웬, 아까 코깅이라고 했죠? 타일러가 고객한테 그대로 설명할 수 있게 풀어서 말해 줘요.
 
 044. WEN: In plain English? A motor has magnets and steel teeth, and as it turns, the magnets want to stop at certain spots, like a wheel falling into little potholes, and that bump is cogging.
     웬: 쉬운 말로요? 모터 안엔 자석이랑 철로 된 이빨이 있는데, 돌 때 자석이 특정 위치에 멈추고 싶어 해요. 바퀴가 작은 구멍에 빠지는 것처럼요. 그 덜컹이 코깅이에요.
 
-045. TYLER: Potholes, got it, and believe me, Ohio understands potholes.
+045. TYLER: Potholes, got it. Believe me, Ohio understands potholes.
     타일러: 포트홀이요, 알겠어요. 오하이오는 포트홀을 잘 알죠, 진짜로요.
 
 046. OWEN: And the stronger the magnet, the deeper the pothole. Since our motors use very strong rare-earth magnets, we get very deep potholes.
@@ -165,11 +165,11 @@
 050. OWEN: You do that for every motor, individually?
     오언: 그걸 모터 하나하나 개별로 다 해요?
 
-051. WEN: Every motor has its own table, which makes it slow at the end of the line. But that's the reason our motors are smooth at low speed.
+051. WEN: Every motor gets its own table. That slows down the end of the line, but it's the reason our motors are smooth at low speed.
     웬: 모터마다 자기 표가 있어요. 그래서 라인 끝에서 시간이 걸리지만, 그 덕분에 저속에서 우리 모터가 부드러운 거예요.
 
-052. SAM: Wen spent years on low-speed smoothness. There was one tiny dip at eleven hundred RPM she never fixed. It ended up as evidence in a federal case.
-    샘: 웬이 저속 부드러움에 몇 년을 썼어요. 1,100RPM에서 아주 작게 꺼지는 걸 하나 못 고쳤는데, 그게 결국 연방 소송 증거가 됐죠.
+052. SAM: Wen spent years on low-speed smoothness. There was one tiny dip at eleven hundred RPM that she hadn't fixed yet, and it ended up as evidence in a federal case.
+    샘: 웬이 저속 부드러움에 몇 년을 썼어요. 1,100RPM에서 아주 작게 꺼지는 걸 하나 아직 못 고친 상태였는데, 그게 결국 연방 소송 증거가 됐죠.
 
 053. KARIM: I read about your case and the canary. I have to say that's a strange way to be famous.
     카림: 그 소송 기사 읽었어요, 카나리아 얘기요. 참 특이하게 유명해지셨네요.
@@ -177,7 +177,7 @@
 054. WEN: I fixed the dip last year. But for you, I would happily fix it again.
     웬: 그 꺼짐은 작년에 고쳤어요. 하지만 박사님을 위해서라면 기꺼이 또 고칠게요.
 
-055. KARIM: Good, so the second problem is heat, and Owen, please show them the drift chart.
+055. KARIM: Good. The second problem is heat. Owen, please show them the drift chart.
     카림: 좋아요. 두 번째 문제는 열이에요. 오언, 드리프트 차트 보여 드려.
 
 056. OWEN: This is a two-hour procedure, and as the motors warm up, the metal expands, the magnets weaken a little, and the arm's position drifts about sixty microns by hour two.
@@ -195,8 +195,8 @@
 060. KARIM: Our software corrects most of it. But I want a motor that doesn't drift in the first place. You fix the cause, not the symptom. I was a doctor. Forgive me.
     카림: 소프트웨어가 대부분 보정하지만, 처음부터 밀리지 않는 모터를 원해요. 증상이 아니라 원인을 고쳐야 하니까요. 제가 의사였잖아요, 이해해 주세요.
 
-061. WEN: Rare-earth magnets get weaker as they get hot. Ferrite actually gets a little stronger against demagnetizing as it warms, and our firmware tracks temperature on every motor.
-    웬: 희토류 자석은 뜨거워지면 약해지는데, 페라이트는 오히려 데워질수록 감자에 조금 더 강해져요. 그리고 펌웨어가 모터마다 온도를 추적하고요.
+061. WEN: Rare-earth magnets get weaker as they get hot. Ferrite actually resists demagnetizing a little better as it warms up, and our firmware tracks the temperature of every motor.
+    웬: 희토류 자석은 뜨거워지면 약해지는데, 페라이트는 오히려 데워질수록 자력을 잃는 데 조금 더 잘 버텨요. 그리고 펌웨어가 모터마다 온도를 추적하고요.
 
 062. OWEN: Wait, are you saying ferrite gets better with heat?
     오언: 잠깐요, 페라이트는 열에 더 좋아진다는 거예요?
@@ -207,8 +207,8 @@
 064. SAM: She means that as a compliment to the magnet.
     샘: 자석 칭찬하는 거예요.
 
-065. KARIM: I took it as one, and that brings me to the third problem, supply. Our motors come from a very good company in Germany. But their magnets come from China.
-    카림: 그렇게 들었어요. 그럼 세 번째 문제, 공급이에요. 저희 모터는 독일의 아주 좋은 회사에서 오는데, 그 회사 자석은 중국에서 와요.
+065. KARIM: I took it as one. That brings me to the third problem, supply. Our motors come from a very good company in Germany, but their magnets come from China.
+    카림: 칭찬으로 들었어요. 그럼 세 번째 문제, 공급이에요. 저희 모터는 독일의 아주 좋은 회사에서 오는데, 그 회사 자석은 중국에서 와요.
 
 066. TYLER: Of course they do.
     타일러: 당연히 그렇겠죠.
@@ -246,7 +246,7 @@
 077. WEN: Ferrite is still a magnet, and nobody should carry it into the MRI itself. But near it, it's much less dramatic.
     웬: 페라이트도 자석이니까 MRI 안으로 들고 들어가면 안 되죠. 하지만 근처라면 훨씬 덜 극적이에요.
 
-078. KARIM: "Less dramatic," I'll put that in a brochure.
+078. KARIM: "Less dramatic." I'm putting that in a brochure.
     카림: '덜 극적'이라, 브로슈어에 넣어야겠네요.
 
 079. SAM: Okay, so what exactly do you need? Give me numbers. I like numbers I can hold.
@@ -261,7 +261,7 @@
 082. OWEN: Maybe later. They're a different animal, and we're not ready to touch them yet.
     오언: 아마 나중에요. 그건 완전히 다른 물건이라 아직 손댈 준비가 안 됐어요.
 
-083. KARIM: I want torque ripple under half a percent and a temperature rise under eight degrees after two hours, in the same size or smaller than what we have. It has to be quiet. Surgeons hate a whining robot.
+083. KARIM: I want torque ripple under half a percent and a temperature rise under eight degrees after two hours, in a motor the same size as ours or smaller. And it has to be quiet. Surgeons hate a whining robot.
     카림: 토크 리플은 0.5퍼센트 미만, 두 시간 후 온도 상승은 8도 미만, 크기는 지금 것과 같거나 더 작게요. 그리고 조용해야 해요. 외과의들은 낑낑대는 로봇을 싫어하거든요.
 
 084. WEN: Half a percent is hard, since our best motor is at about one percent right now.
@@ -270,7 +270,7 @@
 085. KARIM: When you say "hard," does that mean no?
     카림: '어렵다'는 게 안 된다는 뜻인가요?
 
-086. WEN: No, "hard" means I'm already thinking about it. I'm not listening to this meeting anymore.
+086. WEN: No, "hard" means I'm already thinking about it, so I've stopped listening to this meeting.
     웬: 아니요. '어렵다'는 건 제가 벌써 그걸 생각하느라 이 회의를 안 듣고 있다는 뜻이에요.
 
 087. SAM: That's true, she's gone. She'll be back in about ten minutes with a napkin full of math.
@@ -279,13 +279,13 @@
 088. TYLER: What about volume, how many robots a year are we talking about?
     타일러: 물량은요? 1년에 로봇 몇 대 얘기예요?
 
-089. KARIM: This year maybe thirty, and if things go well, eighty next year. It's not like your power tools, it's small.
-    카림: 올해 서른 대쯤, 잘되면 내년에 여든 대요. 전동공구랑은 달리 작은 물량이죠.
+089. KARIM: This year maybe thirty, and if things go well, eighty next year. It's small volume, nothing like your power tools.
+    카림: 올해 서른 대쯤, 잘되면 내년에 여든 대요. 전동공구랑은 비교도 안 되게 작은 물량이죠.
 
 090. TYLER: Thirty robots with nine motors each comes to two hundred seventy motors, plus spares.
     타일러: 로봇 서른 대에 대당 아홉 개면 모터 이백칠십 개, 거기에 예비품이요.
 
-091. SAM: We just signed a deal for hundreds of thousands of drill motors. Tyler's doing math in his head and his face looks confused.
+091. SAM: We just signed a deal for hundreds of thousands of drill motors, so Tyler's doing the math in his head, and he looks confused.
     샘: 우리 얼마 전에 드릴 모터 수십만 개 계약을 했거든요. 그래서 타일러가 머릿속으로 계산하는데 얼굴이 혼란스러워 보여요.
 
 092. TYLER: I'm not confused, I'm just, you know, adjusting.
@@ -312,7 +312,7 @@
 099. OWEN: And Governor fills in the rest.
     오언: 나머지는 거버너가 메우고요.
 
-100. WEN: And Governor fills in the rest. You were listening, and I like you.
+100. WEN: And Governor fills in the rest. You were listening. I like you.
     웬: 나머지는 거버너가 메우죠. 듣고 계셨네요, 마음에 들어요.
 
 101. SAM: Dr. Karim, can I ask you something that isn't technical?
@@ -330,7 +330,7 @@
 105. TYLER: Sewing, so that's where the hands come from.
     타일러: 바느질이요. 손재주가 거기서 왔군요.
 
-106. KARIM: Exactly, I learned to tie knots before I could read, and when I became a surgeon, the older doctors said I had the best hands in my class.
+106. KARIM: Exactly. I learned to tie knots before I could read, and when I became a surgeon, the older doctors said I had the best hands in my class.
     카림: 바로 그거예요. 글을 읽기 전에 매듭부터 배웠고, 외과의가 됐을 때 선배 의사들이 저희 기수에서 제 손이 제일 좋다고 했죠.
 
 107. SAM: So what happened to them?
@@ -342,14 +342,14 @@
 109. WEN: But you knew what it was.
     웬: 하지만 뭔지 아셨죠.
 
-110. KARIM: I'm a doctor. Of course I knew it was essential tremor, which isn't dangerous. But it gets worse slowly. It doesn't care how good your hands used to be.
+110. KARIM: I'm a doctor. Of course I knew. It was essential tremor, which isn't dangerous, but it slowly gets worse, and it doesn't care how good your hands used to be.
     카림: 의사인데 당연히 알았죠. 본태성 떨림이었어요. 위험한 병은 아니지만 천천히 나빠지고, 손이 예전에 얼마나 좋았는지는 신경 안 써요.
 
 111. SAM: I'm sorry.
     샘: 유감이에요.
 
-112. KARIM: For a year I operated with medication, until one morning, during a simple gallbladder case, I held a needle near a duct and my hand moved half a millimeter, although nothing happened and the patient was fine.
-    카림: 1년은 약을 먹으면서 수술했어요. 그러다 어느 아침, 간단한 쓸개 수술 중에 담관 근처에서 바늘을 잡고 있는데 손이 0.5밀리 움직였어요. 아무 일도 없었고 환자는 괜찮았지만요.
+112. KARIM: For a year I operated on medication. Then one morning, during a simple gallbladder case, I was holding a needle near a duct, and my hand moved half a millimeter. Nothing happened, and the patient was fine.
+    카림: 1년은 약을 먹으면서 수술했어요. 그러다 어느 아침, 간단한 쓸개 수술 중에 담관 근처에서 바늘을 잡고 있는데 손이 0.5밀리 움직였어요. 아무 일도 없었고 환자는 괜찮았어요.
 
 113. TYLER: But.
     타일러: 근데요.
@@ -366,7 +366,7 @@
 117. WEN: That's why it's called Heron. It doesn't move until it means to.
     웬: 그래서 이름이 헤런이군요. 의도할 때까지는 꼼짝 안 하니까요.
 
-118. KARIM: You see it, while most investors think it's because herons are pretty.
+118. KARIM: You see it. Most investors think it's because herons are pretty.
     카림: 알아보시네요. 투자자들은 대부분 왜가리가 예뻐서인 줄 알아요.
 
 119. SAM: My father worked thirty-two years on an assembly line. He used to say you can tell everything about a man by how he holds a wrench.
@@ -381,13 +381,13 @@
 122. KARIM: I say precision is a form of kindness. The patient doesn't care whose hands were steady, they care that they wake up and go home.
     카림: 정밀함은 친절의 한 형태라고 말해요. 환자는 누구 손이 안정적이었는지 관심 없고, 깨어나서 집에 가는 게 중요하니까요.
 
-123. SAM: Precision is a form of kindness, and I'm going to steal that.
+123. SAM: Precision is a form of kindness. I'm going to steal that.
     샘: 정밀함은 친절의 한 형태라. 그 말 훔쳐 가겠습니다.
 
 124. WEN: Please don't use the word "steal" in our company, because we have lawyers.
     웬: 우리 회사에서 '훔친다'는 말은 쓰지 마세요. 변호사가 있잖아요.
 
-125. KARIM: Then borrow it with credit, and now tell me whether you can build me a prototype.
+125. KARIM: Then borrow it, with credit. Now tell me whether you can build me a prototype.
     카림: 그럼 출처 밝히고 빌려 가세요. 자, 이제 시제품 만들어 주실 수 있는지 말씀해 주세요.
 
 126. SAM: How many, and by when?
@@ -411,7 +411,7 @@
 132. OWEN: I'll send them from the parking lot.
     오언: 주차장에서 보낼게요.
 
-133. KARIM: One more thing before you say yes. If this works, your factory becomes part of my device, your records, your materials, your people, and the FDA will see all of it through me.
+133. KARIM: One more thing before you say yes. If this works, your factory becomes part of my device: your records, your materials, your people. The FDA will see all of it through me.
     카림: 예라고 하시기 전에 하나 더요. 이게 잘되면 그쪽 공장이 제 기기의 일부가 돼요. 기록, 자재, 사람까지요. FDA가 저를 통해 그걸 전부 보게 될 거예요.
 
 134. SAM: Meaning what, exactly, for us?
@@ -423,7 +423,7 @@
 136. TYLER: Sam, our whole company was built on "we'll figure it out later."
     타일러: 샘, 우리 회사 전체가 '나중에 알아서 하자'로 세워졌잖아요.
 
-137. SAM: I know, and maybe it's time we grew up a little, so Dr. Karim, it's a yes, and let's see if it spins.
+137. SAM: I know. Maybe it's time we grew up a little. Dr. Karim, it's a yes. Let's see if it spins.
     샘: 알아. 우리도 이제 좀 철들 때가 됐나 보지. 카림 박사님, 하겠습니다. 일단 돌려 보죠.
 
 138. KARIM: I'll need to hear what that means someday.
@@ -432,7 +432,7 @@
 139. WEN: It means he already said yes, and now I have to make it true.
     웬: 이미 하겠다고 했으니 이제 제가 그걸 사실로 만들어야 한다는 뜻이에요.
 
-140. TYLER: The snow stopped. I'll go get the car warm, and Sam, your phone's buzzing, it's your dad.
+140. TYLER: The snow's stopped. I'll go warm up the car. Sam, your phone's buzzing. It's your dad.
     타일러: 눈 그쳤어요. 차 데워 놓을게요. 그리고 샘, 폰 울려요. 아버님이에요.
 
 141. SAM: Hey, Dad, we're just leaving Cleveland. What's up?
@@ -444,16 +444,16 @@
 143. SAM: She's a doctor who builds robots and makes them do surgery. You'd like her. She talks like you, short and sharp.
     샘: 로봇 만들어서 수술시키는 의사요. 아버지가 좋아하실 거예요. 아버지처럼 짧고 날카롭게 말하거든요.
 
-144. STAN: Hmph, ask her if she's got something for heartburn. I had Donna's chili at lunch and it's been sitting on my chest all afternoon.
+144. STAN: Hmph. Ask her if she's got something for heartburn. I had Donna's chili at lunch, and it's been sitting on my chest all afternoon.
     스탠: 흠, 그 양반한테 속쓰림에 듣는 거 있냐고 물어봐라. 점심에 도나네 칠리 먹었는데 오후 내내 가슴에 얹혀 있다.
 
 145. SAM: Your chest? Dad, are you sure you're okay?
     샘: 가슴이요? 아버지, 정말 괜찮아요?
 
-146. STAN: I'm seventy-nine, son. Everything sits somewhere. I took two of those chalky things, and it's fine.
+146. STAN: I'm seventy-nine, son. Everything sits somewhere. I took two of those chalky things, so I'm fine.
     스탠: 내가 일흔아홉이다, 얘야. 다 어딘가에 얹혀 있는 거지. 그 분필 같은 거 두 알 먹었으니 괜찮아.
 
-147. SAM: Tell Erin about it when she gets off her shift, and promise me you will.
+147. SAM: Tell Erin about it when she gets off her shift. Promise me you will.
     샘: 에린 근무 끝나면 얘기하세요. 꼭 그러겠다고 약속해요.
 
 148. STAN: If I told Erin every time my stomach complained, she'd move in with me. Drive safe and go build your robot motor.
@@ -462,7 +462,7 @@
 149. WEN: Is your father okay?
     웬: 아버님 괜찮으세요?
 
-150. SAM: He says it's chili, and with my dad it's always chili. Let's go home. We've got three weeks and two days.
+150. SAM: He says it's chili. With my dad, it's always chili. Let's go home. We've got three weeks and two days.
     샘: 칠리 때문이래요. 우리 아버지는 늘 칠리 탓이에요. 집에 가죠. 우리한텐 3주하고 이틀이 있으니까요.
 
 ---

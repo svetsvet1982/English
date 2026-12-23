@@ -72,7 +72,7 @@
 019. NINA: It's a mess, but it's my mess. The front of the shop is sales, and the back of the shop is repairs, which is honestly where we make our reputation.
     니나: 엉망이지만 제 엉망이에요. 앞쪽은 판매고, 뒤쪽은 수리예요. 솔직히 우리 평판은 거기서 만들어져요.
 
-020. SAM: Can we see the back, since I'm guessing that's where the real story is?
+020. SAM: Can we see the back? I'm guessing that's where the real story is.
     샘: 뒤쪽 볼 수 있어요? 진짜 이야기는 거기 있을 것 같은데.
 
 021. NINA: That's why I invited you. Ray! Ray, the motor people from Ohio are here!
@@ -123,7 +123,7 @@
 036. NINA: Come here, I want to show you the other room, the one I worry about at night.
     니나: 이리 와요. 다른 방 보여 줄게요. 제가 밤에 걱정하는 방이요.
 
-037. SAM: What's in there, when it looks like a bank vault?
+037. SAM: What's in there? It looks like a bank vault.
     샘: 거긴 뭐가 있어요? 은행 금고 같은데.
 
 038. NINA: Batteries. Every battery we sell or store is in a metal fireproof cabinet, and there's a special fire extinguisher on the wall that Ray checks every single morning.
@@ -133,7 +133,7 @@
     타일러: 그거 전부 시 규정이에요, 아니면 사장님이 조심하시는 거예요?
 
 040. NINA: Some of it is. A few years ago there were a lot of battery fires in this city, in apartments and stores, and people died. Most of them were cheap batteries with no safety testing.
-    니나: 일부는요. 몇 년 전에 이 도시에 배터리 화재가 많았어요. 아파트, 가게, 사람도 죽었고요. 대부분 안전 시험을 안 거친 싸구려 배터리였어요.
+    니나: 일부는요. 몇 년 전에 이 도시에서 배터리 화재가 많이 났어요. 아파트에서도, 가게에서도요. 사람도 죽었고요. 대부분 안전 시험을 안 거친 싸구려 배터리였어요.
 
 041. SAM: I remember seeing that on the news, with whole buildings burning.
     샘: 뉴스에서 본 기억 나요. 건물 통째로 탔죠.
@@ -144,10 +144,10 @@
 043. SAM: Is that for the battery, or for the whole bike?
     샘: 배터리만이요, 아니면 자전거 전체요?
 
-044. NINA: It's for the electrical system, the battery, the motor, the controller, and the wiring, all of it working together, and that's important for you, Sam.
-    니나: 전기 시스템이요. 배터리, 모터, 컨트롤러, 배선까지 전부 같이 돌아가는 거요. 그게 당신한테 중요해요, 샘.
+044. NINA: It's for the electrical system: the battery, the motor, the controller, and the wiring, all of it working together. That's the important part for you, Sam.
+    니나: 전기 시스템이요. 배터리, 모터, 컨트롤러, 배선까지 전부 같이 돌아가는 거요. 그게 당신한테 중요한 부분이에요, 샘.
 
-045. SAM: Why does that matter for us, when we only make the motor?
+045. SAM: Why does that matter for us? We only make the motor.
     샘: 그게 우리한테 왜 중요해요? 우린 모터만 만드는데.
 
 046. NINA: Because when I put your motor in my bike, the whole system has to be tested again with your motor inside, and if it fails the test, I can't sell the bike in New York.
@@ -159,7 +159,7 @@
 048. NINA: It depends on the lab, but some labs are backed up for months, because every company in America is trying to get certified at the same time.
     니나: 시험소마다 달라요. 어떤 데는 몇 달씩 밀려 있어요. 미국의 모든 회사가 동시에 인증을 받으려고 하니까요.
 
-049. TYLER: Months, when we promised five thousand motors by March?
+049. TYLER: Months? We promised five thousand motors by March.
     타일러: 몇 달이요? 3월까지 모터 오천 개 약속했는데요?
 
 050. NINA: Which is why I'm telling you today, and not in February.
@@ -205,7 +205,7 @@
     타일러: 저 할래요.
 
 064. SAM: You're always in, Tyler.
-    샘: 넌 맨날 한대, 타일러.
+    샘: 넌 맨날 한다고 하지, 타일러.
 
 065. TYLER: That's exactly why you hired me.
     타일러: 그래서 저 뽑으신 거잖아요.
@@ -270,10 +270,10 @@
 085. MATEO: You were in the Army, weren't you?
     마테오: 군대 다녀오셨죠?
 
-086. TYLER: How did you know, is it the haircut?
+086. TYLER: How did you know? Is it the haircut?
     타일러: 어떻게 알았어요? 머리 스타일 때문이에요?
 
-087. MATEO: Only Army guys say "copy that" in real life, like my cousin does. Okay, the first order is Thai food going to Park Slope. Let's go.
+087. MATEO: Only Army guys say "copy that" in real life. My cousin does it too. Okay, the first order is Thai food going to Park Slope. Let's go.
     마테오: 실제로 "카피 댓"이라고 하는 건 군인들뿐이에요. 제 사촌도 그래요. 좋아요, 첫 주문은 파크 슬로프로 가는 태국 음식. 가요.
 
 088. SAM: How many orders do you do in a day?
@@ -294,7 +294,7 @@
 093. MATEO: It helped, but now the apps watch every minute, and if I'm too slow, they give the order to someone else. So if my bike is slow or broken, I lose.
     마테오: 도움은 됐어요. 근데 이제 앱이 1분 1분을 다 봐요. 너무 느리면 주문을 다른 사람한테 줘요. 그러니까 자전거가 느리거나 고장 나면 제가 지는 거예요.
 
-094. SAM: And what about tips, do people tip in the rain?
+094. SAM: And what about tips? Do people tip in the rain?
     샘: 팁은요? 비 오는 날에도 사람들이 팁 줘요?
 
 095. MATEO: Some people tip more in the rain, because they feel bad. Some people tip nothing, rain or sun. You learn which buildings are good.
@@ -351,13 +351,13 @@
 112. MATEO: It's an expensive dream, and that's why I ride sixty miles in the rain.
     마테오: 비싼 꿈이에요. 그래서 빗속에서 60마일을 달리는 거죠.
 
-113. SAM: Can I ask you something important, about what scares you most about your bike?
+113. SAM: Can I ask you something important? What scares you most about your bike?
     샘: 중요한 거 하나 물어봐도 돼요? 자전거에서 제일 무서운 게 뭐예요?
 
 114. MATEO: There are two things, and the first is the battery. My friend's apartment burned last year. Everyone got out, thank God, but he lost everything, so now I charge my battery outside in the hallway, and I don't sleep well.
     마테오: 두 가지요. 하나는 배터리. 작년에 친구 아파트가 탔어요. 다행히 다 빠져나왔는데 친구는 전부 잃었어요. 그래서 이제 배터리를 밖 복도에서 충전하고, 잠을 잘 못 자요.
 
-115. SAM: And what's the second thing, since you said two?
+115. SAM: And what's the second thing? You said two.
     샘: 두 번째는요? 두 가지라고 했잖아요.
 
 116. MATEO: The motor dying. Your motor. Does it die in the rain?
@@ -399,10 +399,10 @@
 128. TYLER: That's Manhattan, with all those lights, and somewhere down there, Mateo is probably still riding.
     타일러: 저게 맨해튼이에요. 저 불빛들. 저 아래 어딘가에서 마테오는 아마 아직도 달리고 있겠죠.
 
-129. SAM: I can't stop thinking about what he said, "Does it die in the rain?" Because nobody at Calloway is asking that question.
+129. SAM: I can't stop thinking about what he said: "Does it die in the rain?" Nobody at Calloway is asking that question.
     샘: 그 사람 말이 계속 생각나. "비 오면 죽어요?" 캘러웨이에선 아무도 그런 질문을 안 해.
 
-130. TYLER: Can I pitch you an idea, the thing I was holding on to from the subway?
+130. TYLER: Can I pitch you an idea, the one I've been holding on to since the subway?
     타일러: 아이디어 하나 말씀드려도 돼요? 지하철에서부터 간직하던 거요.
 
 131. SAM: Go ahead, I'm listening.
@@ -411,7 +411,7 @@
 132. TYLER: The real customer isn't Nina, it's Mateo. Nina buys the motor, but Mateo is the one who loses money when it breaks. So what if we sell Nina something nobody else sells?
     타일러: 진짜 고객은 니나가 아니라 마테오예요. 모터는 니나가 사지만, 고장 나면 돈을 잃는 건 마테오잖아요. 그러니까 니나한테 아무도 안 파는 걸 팔면 어때요?
 
-133. SAM: Like what, cheaper motors, when we can't go much cheaper?
+133. SAM: Like what, cheaper motors? We can't go much cheaper.
     샘: 뭐 같은 거? 더 싼 모터? 더 싸게는 못 해.
 
 134. TYLER: A promise. If a Ferrox motor dies, the shop swaps it in twenty-four hours, and Ray can fix the old one himself, with normal tools. There's no shipping and no three weeks.
@@ -453,7 +453,7 @@
 146. NINA: My investor wants proof that the new bike, with your motor, can pass the safety certification before he releases the January money.
     니나: 투자자가 1월 돈을 풀기 전에, 당신 모터가 들어간 새 자전거가 안전 인증을 통과할 수 있다는 증거를 원해요.
 
-147. SAM: Before January, when you said the labs are backed up for months?
+147. SAM: Before January? You said the labs are backed up for months.
     샘: 1월 전에요? 시험소가 몇 달씩 밀려 있다면서요.
 
 148. NINA: I know what I said, and that's why it's bad news. If there's no test date before Christmas, he says the deal is on hold.

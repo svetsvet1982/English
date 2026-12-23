@@ -30,7 +30,7 @@
 005. EARL: I heard him, Patty.
     얼: 들었어, 패티.
 
-006. SAM: Hector, give it to me straight, did we pass or not?
+006. SAM: Hector, give it to me straight: did we pass or not?
     샘: 헥터, 솔직하게 말해 줘요. 통과했어요, 못 했어요?
 
 007. HECTOR: Give it two more minutes. Then I'll tell you if your old break room is officially cleaner than an operating room's hallway.
@@ -45,10 +45,10 @@
 010. TERESA: While we wait, Mr. Washington, could you please step away from the wall? Your elbow is on the return air vent.
     테레사: 기다리는 동안 워싱턴 씨, 벽에서 좀 떨어져 주시겠어요? 팔꿈치가 환기구 위에 있어요.
 
-011. EARL: Two years, Teresa, it's been two years since Detroit, and you're back to "Mr. Washington"?
+011. EARL: Two years, Teresa. It's been two years since Detroit, and you're back to "Mr. Washington"?
     얼: 2년이야, 테리사. 디트로이트 이후로 2년인데 다시 '워싱턴 씨'야?
 
-012. TERESA: I work here now. It's a new relationship, and I'll decide again later.
+012. TERESA: I work here now, so it's a new relationship, and I'll decide again later.
     테레사: 이제 여기서 일하니까 새로운 관계잖아요. 나중에 다시 정할게요.
 
 013. SAM: For anyone who missed my email, Teresa started yesterday as our quality manager. She audited us for Brenner two summers ago and found the only thing we did wrong.
@@ -57,7 +57,7 @@
 014. DARNELL: It was the torque wrench sticker at station six. I still have nightmares about that sticker.
     대넬: 6번 작업대 토크 렌치 스티커요. 아직도 그 스티커 악몽 꿔요.
 
-015. TERESA: I left Brenner because I was tired of auditing other people's factories and wanted to help build one, and also, your coffee machine is a quality problem.
+015. TERESA: I left Brenner because I was tired of auditing other people's factories and wanted to help build one. Also, your coffee machine is a quality problem.
     테레사: 남의 공장 감사하는 게 지겨워서, 공장 하나를 같이 만들어 보고 싶어서 브레너를 나왔어요. 그리고 여기 커피 머신은 품질 문제예요.
 
 016. HECTOR: Okay, here are the results for point five micron particles, averaged across six locations... and you passed, ISO Class 7, comfortably.
@@ -90,7 +90,7 @@
 025. TERESA: The difference is a lawsuit. If you call it sterile, somebody might believe you.
     테레사: 차이는 소송이에요. 멸균이라고 하면 누군가 그 말을 믿을 수도 있거든요.
 
-026. SAM: Where did my nap couch go, by the way, since Earl's been asking?
+026. SAM: By the way, where did the nap couch go? Earl's been asking.
     샘: 그나저나 낮잠 소파는 어디 갔어? 얼이 계속 물어보던데.
 
 027. DARNELL: I took it home, and now my son's using it as a fort.
@@ -102,7 +102,7 @@
 029. DARNELL: Well, now it's a great fort.
     대넬: 지금은 끝내주는 요새예요.
 
-030. HECTOR: Okay, before anyone goes inside, everyone who works in there takes gowning training, with no exceptions, not the boss, not the engineers, and not the guy who owned the couch.
+030. HECTOR: Okay, before anyone goes inside, everyone who works in there takes gowning training. No exceptions: not the boss, not the engineers, and not the guy who owned the couch.
     헥터: 자, 누가 들어가기 전에 저기서 일할 사람은 전원 방진복 교육을 받아요. 예외 없어요. 사장님도, 엔지니어도, 소파 주인도요.
 
 031. SAM: I'll go first, so I can lead by example.
@@ -112,12 +112,12 @@
     헥터: 좋아요. 근데 향수 쓰세요?
 
 033. SAM: A little. Erin bought it for me last Christmas.
-    샘: 조금요. 에린이 사 줬거든요.
+    샘: 조금요. 에린이 작년 크리스마스에 사 줬거든요.
 
 034. HECTOR: Not on clean room days. Perfume, makeup, and hair spray all put particles in the air. Tell your wife I'm sorry.
     헥터: 클린룸 들어가는 날은 안 돼요. 향수, 화장, 헤어스프레이가 다 공기 중에 입자를 뿌리거든요. 아내분께 죄송하다고 전해 주세요.
 
-035. PATTY: What about my notebook, since I always have my notebook with me?
+035. PATTY: What about my notebook? I always have my notebook with me.
     패티: 제 공책은요? 전 항상 공책을 갖고 다니는데요.
 
 036. HECTOR: Regular paper sheds fibers and pencils shed graphite. Inside you write on special clean room paper with clean room pens, on the official forms, and your notebook stays out here.
@@ -132,7 +132,7 @@
 039. PATTY: It's not the same thing. My notebook knows me.
     패티: 같지 않아요. 제 공책은 저를 알거든요.
 
-040. HECTOR: I've heard that before from a man in a chip factory in Arizona, who cried a little and then got used to it.
+040. HECTOR: I've heard that before, from a man at a chip factory in Arizona. He cried a little, and then he got used to it.
     헥터: 그 말 전에도 들었어요. 애리조나 반도체 공장에서 어떤 아저씨가요. 좀 울더니 익숙해졌어요.
 
 041. HECTOR: Okay, this is the changing area, and here's the rule that matters most. See that bench in the middle? This side is dirty and that side is clean, and your feet never touch the clean side in street shoes.
@@ -150,13 +150,13 @@
 045. HECTOR: Because dust falls. If you put your boots on first and then pull the hood over your head, your hair rains on your clean boots.
     헥터: 먼지는 떨어지니까요. 부츠 먼저 신고 나서 후드를 머리에 쓰면 머리카락이 깨끗한 부츠 위로 비처럼 떨어져요.
 
-046. WEN: That's just gravity, which is physics.
+046. WEN: That's just gravity, and gravity is physics.
     웬: 그냥 중력이네요. 물리학이에요.
 
 047. HECTOR: Thank you, Doctor. Everything in a clean room is just physics and patience.
     헥터: 감사합니다, 박사님. 클린룸의 모든 건 물리학이랑 인내심이거든요.
 
-048. SAM: Okay, the hair net is done, and now the hood, which is very tight, by the way.
+048. SAM: Okay, the hair net's done. Now the hood, which is very tight, by the way.
     샘: 좋아, 헤어네트 됐고, 이제 후드. 근데 이거 엄청 꽉 끼네.
 
 049. HECTOR: It's supposed to be. Tuck the edge inside the collar with no hair showing. Mr. Washington, what are you doing?
@@ -192,7 +192,7 @@
 059. DARNELL: This is like getting dressed on a boat.
     대넬: 배 위에서 옷 입는 것 같아요.
 
-060. HECTOR: It gets easier, and by the third week you'll do it in ninety seconds, although the record at my last job was fifty-four.
+060. HECTOR: It gets easier. By the third week you'll do it in ninety seconds, although the record at my last job was fifty-four.
     헥터: 점점 쉬워져요. 3주쯤 되면 90초에 하실 거예요. 지난 직장 기록은 54초였지만요.
 
 061. WEN: What was the fastest person's secret? Was she just very flexible?
@@ -204,16 +204,16 @@
 063. SAM: The same order every time, and that's every good shop I've ever seen.
     샘: 매번 같은 순서라. 내가 본 좋은 공장은 다 그랬지.
 
-064. HECTOR: Now the booties. Sit on the bench, put one foot in a bootie, and swing it over to the clean side, then do the other, and never put a dirty foot down on the clean side.
+064. HECTOR: Now the booties. Sit on the bench, put a bootie on one foot, and swing it over to the clean side. Then do the other one, and never put a dirty foot down on the clean side.
     헥터: 이제 덧신이요. 벤치에 앉아서 한 발에 덧신을 신기고 깨끗한 쪽으로 넘기세요. 그다음 다른 발도요. 더러운 발을 깨끗한 쪽에 절대 내려놓지 마세요.
 
-065. EARL: Got it, one foot over, then the other foot over, and see, there's nothing to it.
+065. EARL: Got it. One foot over, then the other foot over. See? There's nothing to it.
     얼: 알았어. 한 발 넘기고, 다른 발 넘기고. 봤지? 별거 아니네.
 
 066. HECTOR: Mr. Washington, your booties are on backward.
     헥터: 워싱턴 씨, 덧신을 거꾸로 신으셨어요.
 
-067. EARL: How can you even tell, when they're just bags?
+067. EARL: How can you even tell when they're just bags?
     얼: 그냥 봉지인데 그걸 어떻게 알아?
 
 068. HECTOR: The grip strip goes on the bottom, but yours is on top. You'd slide across the floor like a hockey puck.
@@ -243,11 +243,11 @@
 076. TERESA: It slipped out. Don't get used to it.
     테레사: 실수로 나왔어요. 익숙해지지 마세요.
 
-077. HECTOR: The last thing is the gloves, which you pull over the cuffs of the sleeves so no skin shows, and once your gloves are on, you never touch your face.
+077. HECTOR: The last thing is the gloves. You pull them over the cuffs of the sleeves so no skin shows, and once your gloves are on, you never touch your face.
     헥터: 마지막은 장갑이에요. 피부가 안 보이게 소맷부리 위로 당겨 끼시고, 장갑 낀 다음엔 절대 얼굴 만지지 마세요.
 
-078. DARNELL: What if my nose itches, seriously? What do people do in there for eight hours?
-    대넬: 코가 간지러우면요, 진짜로요? 저 안에서 여덟 시간 동안 다들 어떻게 해요?
+078. DARNELL: Seriously, what if my nose itches? What do people do in there for eight hours?
+    대넬: 진짜로요, 코가 간지러우면요? 저 안에서 여덟 시간 동안 다들 어떻게 해요?
 
 079. HECTOR: Then you have a decision to make. Either you live with it, or you walk out, take everything off, and gown up again.
     헥터: 그럼 결정을 하셔야죠. 그냥 참든지, 나가서 다 벗고 처음부터 다시 입든지요.
@@ -261,13 +261,13 @@
 082. WEN: Now I'm thinking about my nose too. Thank you, Darnell.
     웬: 이제 저도 코 생각이 나요. 고마워요, 대넬.
 
-083. PATTY: Hector, what happens if somebody breaks the rules, and who checks?
+083. PATTY: Hector, what happens if somebody breaks the rules? And who checks?
     패티: 헥터, 누가 규칙을 어기면 어떻게 돼요? 누가 확인해요?
 
 084. HECTOR: The particle counter checks the room and the logbook checks the people. Every shift, someone records the counts, who went in and when, and what they built, and then they sign.
     헥터: 입자 측정기가 방을 확인하고 기록 대장이 사람을 확인해요. 교대마다 누군가 측정값, 누가 언제 들어갔는지, 뭘 만들었는지 기록하고 서명하죠.
 
-085. TERESA: And at the end of the shift, the lead signs that the room was in control, and if there's no signature, the parts built that day can't ship. They're on hold until we know.
+085. TERESA: And at the end of the shift, the lead signs that the room was in control. If there's no signature, the parts built that day can't ship. They're on hold until we know.
     테레사: 그리고 교대 끝에 반장이 그 방이 관리 상태였다고 서명해요. 서명이 없으면 그날 만든 부품은 출하 못 하고, 확인될 때까지 보류예요.
 
 086. PATTY: So the logbook is the boss.
@@ -279,7 +279,7 @@
 088. SAM: That's fine. I'm used to being outranked in my own building, usually by Gloria.
     샘: 괜찮아. 내 건물에서 서열 밀리는 거 익숙하거든. 보통은 글로리아한테지만.
 
-089. HECTOR: Okay, it's time for the second try, everybody, top to bottom, and I'm timing you.
+089. HECTOR: Okay, everybody, it's time for the second try. Top to bottom, and I'm timing you.
     헥터: 자, 두 번째 시도예요. 다 같이 위에서 아래로, 시간 잴게요.
 
 090. EARL: Hair net. Hood. Hammock. Mask. Coverall, one leg, other leg. Booties, grip side down. Over. Over. Gloves over the cuffs.
@@ -294,7 +294,7 @@
 093. PATTY: I can't. My notebook's on the dirty side.
     패티: 못 해요. 제 공책은 더러운 쪽에 있잖아요.
 
-094. HECTOR: Okay, friends, you may enter, but slowly. Fast moves stir the air. There are no fast moves in a clean room.
+094. HECTOR: Okay, friends, you may enter, but slowly. Fast moves stir up the air, so there are no fast moves in a clean room.
     헥터: 자, 여러분, 들어가셔도 돼요. 천천히요. 빠르게 움직이면 공기가 휘저어지니까 클린룸에선 빠른 동작 금지예요.
 
 095. DARNELL: Slow moves only, like a heron.
@@ -306,7 +306,7 @@
 097. SAM: What's the encoder again, for the record and for the guy who signs the checks?
     샘: 인코더가 뭐였지? 기록을 위해서, 그리고 수표에 서명하는 사람을 위해서 말해 줘.
 
-098. WEN: It's a tiny disk with marks on it and a sensor that reads the marks, which tells the robot exactly where the joint is. One fingerprint on it and the robot gets confused.
+098. WEN: It's a tiny disk with marks on it, plus a sensor that reads the marks and tells the robot exactly where the joint is. One fingerprint on it and the robot gets confused.
     웬: 표시가 새겨진 작은 원판이랑 그 표시를 읽는 센서예요. 관절이 정확히 어디 있는지 로봇한테 알려 주는 거라, 지문 하나만 묻어도 로봇이 헷갈려요.
 
 099. PATTY: Serial number M-zero-zero-one, with the bearing lot numbers and the encoder serial written on the form, time one forty-two p.m., builder Patty Szym... wait, there's a C in there somewhere, and I'm sorry, I'm just nervous.
@@ -318,28 +318,28 @@
 101. PATTY: Not with gloves on and Teresa watching. My handwriting just went back to second grade.
     패티: 장갑 끼고 테리사가 보고 있으면 안 돼요. 제 글씨가 초등학교 2학년으로 돌아갔어요.
 
-102. TERESA: Cross it out with one line, then initial and date it. But never scribble and never use white-out. The mistake has to stay readable.
-    테레사: 줄 하나로 그으시고 이니셜이랑 날짜를 쓰세요. 낙서하듯 지우거나 수정액 쓰는 건 절대 안 돼요. 실수가 읽을 수 있게 남아 있어야 하거든요.
+102. TERESA: Cross it out with one line, then initial and date it. Never scribble over it, and never use white-out. The mistake has to stay readable.
+    테레사: 줄 하나로 그으시고 이니셜이랑 날짜를 쓰세요. 덧칠해서 지우거나 수정액 쓰는 건 절대 안 돼요. 실수가 읽을 수 있게 남아 있어야 하거든요.
 
 103. DARNELL: Why would you keep the mistake?
     대넬: 실수를 왜 남겨요?
 
-104. TERESA: Because a record that never has mistakes looks fake, and honest records have crossed-out lines in them, which inspectors know.
+104. TERESA: Because a record with no mistakes looks fake. Inspectors know that honest records have crossed-out lines in them.
     테레사: 실수가 하나도 없는 기록은 가짜처럼 보이거든요. 정직한 기록엔 줄 그은 데가 있다는 걸 실사관들은 알아요.
 
-105. EARL: I'm pressing the front bearing now, slow, slow, and it's seated.
+105. EARL: I'm pressing the front bearing now. Slow, slow... and it's seated.
     얼: 앞 베어링 압입 중. 천천히, 천천히... 안착.
 
 106. WEN: What's the force on the press?
     웬: 프레스 힘은 얼마예요?
 
-107. EARL: It's inside the window with a green light. Look at that. I haven't pressed a bearing this carefully since my first week at Moraine.
+107. EARL: It's inside the window, and the light's green. Look at that. I haven't pressed a bearing this carefully since my first week at Moraine.
     얼: 허용 범위 안, 초록불이야. 봐라. 모레인 첫 주 이후로 베어링을 이렇게 조심스럽게 눌러 본 적이 없어.
 
-108. SAM: What was your first week like, since you never tell that story, Earl?
+108. SAM: What was your first week like, Earl? You never tell that story.
     샘: 첫 주는 어땠어요? 얼은 그 얘기 한 번도 안 해 줬잖아요.
 
-109. EARL: Your dad yelled at me for four days, and on day five, he bought me a beer and said, "You'll do," and I've been trying to earn that beer for forty years.
+109. EARL: Your dad yelled at me for four days. On day five, he bought me a beer and said, "You'll do," and I've been trying to earn that beer for forty years.
     얼: 네 아버지가 나흘 동안 나한테 소리를 질렀어. 닷새째 되는 날 맥주 한 잔 사 주면서 "넌 되겠다" 하더라. 그 맥주 값 하려고 40년을 애쓰고 있다.
 
 110. WEN: The encoder is in and the housing is closed. M-zero-zero-one is done, so let's take it to Betsy.
@@ -351,10 +351,10 @@
 112. SAM: Owen, can you see us? We're putting M-zero-zero-one on Betsy's new fixture now.
     샘: 오언, 보여요? 지금 M-001을 베치 새 지그에 올리고 있어요.
 
-113. OWEN: I can see you, and Dr. Karim is in a meeting. But she told me to call her out if the number is good, or bad.
+113. OWEN: I can see you. Dr. Karim is in a meeting, but she told me to pull her out if the number is good, or if it's bad.
     오언: 보여요. 카림 박사님은 회의 중이신데, 숫자가 좋으면, 아니면 나빠도 불러내라고 하셨어요.
 
-114. WEN: First Governor learns the motor, every pothole, which takes about four minutes. Then we run the slow sweep with the correction on.
+114. WEN: First, Governor learns the motor, every pothole, and that takes about four minutes. Then we run the slow sweep with the correction on.
     웬: 먼저 거버너가 모터의 구멍 하나하나를 학습하는데, 4분쯤 걸려요. 그다음에 보정을 켜고 저속 스윕을 돌려요.
 
 115. DARNELL: Four minutes is about how long it takes Earl to put on his hammock.
@@ -372,10 +372,10 @@
 119. SAM: What is it? Is that a good "wow" or a bad "wow"?
     샘: 뭐예요? 좋은 '와'예요, 나쁜 '와'예요?
 
-120. WEN: It's zero point four two percent with correction on, which is under the target, and one point one without it. Governor is doing a lot of work.
+120. WEN: With correction on, it's zero point four two percent, which is under the target. Without it, it's one point one, so Governor is doing a lot of work.
     웬: 보정 켠 상태로 0.42퍼센트, 목표치 아래예요. 보정 끄면 1.1이니까 거버너가 일을 많이 하고 있네요.
 
-121. OWEN: Our German motor is at one point eight. You just beat it by four times on the very first motor.
+121. OWEN: Our German motor is at one point eight. You just beat it by a factor of four with your very first motor.
     오언: 저희 독일 모터가 1.8이에요. 첫 번째 모터로 방금 네 배 이기신 거예요.
 
 122. PATTY: Is that good? Somebody tell me if I should cry.
@@ -393,7 +393,7 @@
 126. SAM: Earl, are you okay? You're very quiet.
     샘: 얼, 괜찮아요? 엄청 조용하네요.
 
-127. EARL: I was just thinking that I started on a line where we bolted bumpers on station wagons, with grease up to our elbows. Nobody cared if you sneezed on a bumper.
+127. EARL: I was just thinking. I started on a line bolting bumpers onto station wagons, with grease up to our elbows. Nobody cared if you sneezed on a bumper.
     얼: 그냥 생각 좀 했어. 난 스테이션왜건에 범퍼 볼트 박는 라인에서 시작했거든. 팔꿈치까지 기름투성이였고, 범퍼에 재채기를 해도 아무도 신경 안 썼지.
 
 128. SAM: And now, what's different, besides the hammock on your chin?
@@ -411,7 +411,7 @@
 132. STAN: What's everybody standing around for? Is this the famous clean room? It looks like a fish tank.
     스탠: 다들 왜 서 있냐? 이게 그 유명한 클린룸이냐? 어항 같구먼.
 
-133. SAM: Dad, what are you doing here, when Erin said you were resting today?
+133. SAM: Dad, what are you doing here? Erin said you were resting today.
     샘: 아버지, 여기서 뭐 하세요? 에린이 오늘 쉬신다던데요.
 
 134. STAN: I rested for an hour, and then I got bored. Earl, I hear you wore a dress.
@@ -427,7 +427,7 @@
     샘: 아버지, 숨이 차시네요. 또 먼 주차장에서 걸어오셨어요?
 
 138. STAN: Your forklift kid took my spot. It's a long walk in February, and old men breathe hard in February.
-    스탠: 너희 지게차 꼬맹이가 내 자리를 차지했더라. 2월에 먼 길이니까. 노인은 2월에 숨이 찬다.
+    스탠: 너희 지게차 꼬맹이가 내 자리를 차지했더라. 2월에 그 길 걸으면 멀어. 노인네는 2월엔 숨이 차는 법이다.
 
 139. TERESA: Mr. Kowalski, would you like a chair? There's one by the window.
     테레사: 코왈스키 씨, 의자 드릴까요? 창가에 하나 있어요.
@@ -441,22 +441,22 @@
 142. STAN: Then you're doing better than me. My own doctor still calls me "the patient who cancels."
     스탠: 그럼 나보다 낫네. 내 주치의는 아직도 날 '예약 취소하는 환자'라고 부른다.
 
-143. SAM: Dad, you promised Erin you'd reschedule, and you promised me too, on Tuesday night.
-    샘: 아버지, 에린한테 다시 예약하겠다고 약속하셨잖아요. 화요일 밤엔 저한테도 약속하셨고요.
+143. SAM: Dad, you promised Erin you'd reschedule, and you promised me too, last Tuesday night.
+    샘: 아버지, 에린한테 다시 예약하겠다고 약속하셨잖아요. 지난주 화요일 밤엔 저한테도 약속하셨고요.
 
-144. STAN: I did reschedule, for March, after I see this robot motor of yours work. Is that it on the old girl?
+144. STAN: I did reschedule. It's in March, after I see this robot motor of yours work. Is that it on the old girl?
     스탠: 다시 잡았다, 3월로. 네 로봇 모터 돌아가는 거 보고 나서. 저게 그거냐, 저 늙은 아가씨 위에 있는 거?
 
 145. WEN: That's M-zero-zero-one, Stan, the first one. It just beat a German motor by four times.
     웬: 그게 첫 번째인 M-001이에요, 스탠. 방금 독일 모터를 네 배 차로 이겼어요.
 
-146. STAN: Four times, well, look at that. Two bike mechanics from Dayton taught the world to fly, and now my son's teaching robots to hold still.
+146. STAN: Well, look at that, four times. Two bike mechanics from Dayton taught the world to fly, and now my son's teaching robots to hold still.
     스탠: 네 배라, 이것 봐라. 데이턴의 자전거 수리공 둘이 세상에 나는 법을 가르쳤지. 이제 내 아들은 로봇한테 가만히 있는 법을 가르치는구나.
 
 147. KARIM: Mr. Kowalski, Owen just pulled me out of a budget meeting. Is it really zero point four two? Tell me it's real.
     카림: 코왈스키 대표님, 오언이 방금 저를 예산 회의에서 끌어냈어요. 정말 0.42예요? 진짜라고 말해 주세요.
 
-148. SAM: It's real, but it's one motor, with five more by Friday, and Teresa says one is a story.
+148. SAM: It's real, but it's one motor. Five more are coming by Friday, and Teresa says one is a story.
     샘: 진짜예요. 근데 하나고, 금요일까지 다섯 개 더 나와요. 테리사 말로는 하나는 이야기래요.
 
 149. KARIM: Then send me the other five, and let's make it data. Owen starts the two-hour heat test on Monday.

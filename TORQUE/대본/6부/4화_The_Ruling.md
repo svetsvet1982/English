@@ -42,7 +42,7 @@
 009. DONNA: What does that mean in English, please? I've got pie to cut.
     도나: 그게 알아듣게 말하면 무슨 뜻이야? 나 파이 잘라야 해.
 
-010. SAM: It means a lot of the tariffs from last year just got thrown out, maybe not all of them, but a lot of them.
+010. SAM: It means a lot of the tariffs from last year just got thrown out. Maybe not all of them, but a lot of them.
     샘: 작년에 매긴 관세 중 상당수가 방금 무효가 됐다는 거예요. 전부는 아니어도 상당수요.
 
 011. GLORIA: Wait.
@@ -84,10 +84,10 @@
 023. SAM: Honestly, Donna, nobody knows yet. Your supplier still has his old feed, his old contracts, and his own bills. Prices go up fast, like an elevator, and come down slow, like the stairs.
     샘: 솔직히, 도나, 아직 아무도 몰라요. 납품업자는 아직 옛날 사료, 옛날 계약, 자기 청구서가 있잖아요. 가격은 엘리베이터처럼 빨리 오르고, 계단처럼 천천히 내려와요.
 
-024. DONNA: That's like my weight after Christmas, which goes up in a week and comes down by July.
+024. DONNA: That's like my weight after Christmas. It goes up in a week and comes down by July.
     도나: 크리스마스 지난 내 몸무게처럼. 일주일 만에 오르고 7월에야 빠지지.
 
-025. GLORIA: I'm calling Judy right now, so Donna, can I get this oatmeal in a box?
+025. GLORIA: I'm calling Judy right now. Donna, can I get this oatmeal in a box?
     글로리아: 주디한테 지금 당장 전화한다. 도나, 이 오트밀 포장해 줄 수 있어?
 
 026. DONNA: Nobody takes oatmeal in a box, Gloria.
@@ -150,17 +150,17 @@
 045. WEN: And what does that mean in plain English?
     웬: 쉬운 말로 하면 그게 뭐예요?
 
-046. JUDY: In plain English, it's an emergency law. It lets the President freeze money and block deals with dangerous countries. It doesn't say the word "tariff." Today the Court said that's because it doesn't allow tariffs.
-    주디: 쉬운 말로 하면 비상시에 쓰는 법이에요. 대통령이 위험한 나라와의 자금을 동결하고 거래를 막게 해 주죠. 거기에 '관세'라는 단어는 없어요. 오늘 법원은 관세를 허용하지 않으니까 없는 거라고 한 거예요.
+046. JUDY: In plain English, it's an emergency law. It lets the President freeze money and block deals with dangerous countries. The word "tariff" isn't in it anywhere, and today the Court said that's because the law doesn't allow tariffs.
+    주디: 쉬운 말로 하면 비상시에 쓰는 법이에요. 대통령이 위험한 나라와의 자금을 동결하고 거래를 막게 해 주죠. 거기엔 '관세'라는 단어가 아예 없는데, 오늘 법원은 그게 그 법이 관세를 허용하지 않기 때문이라고 한 거예요.
 
-047. BEN: The short version is, taxes belong to Congress. The Court said if you want to tax imports this big, you need Congress, or a law that clearly says so.
+047. BEN: The short version is, taxes belong to Congress. The Court said if you want to tax imports on this scale, you need Congress, or a law that clearly says so.
     벤: 짧게 말하면, 세금은 의회 몫이라는 거야. 법원은 수입품에 이렇게 큰 세금을 매기려면 의회가 있어야 하거나, 그걸 분명히 허락한 법이 있어야 한다고 했어.
 
 048. TYLER: Which tariffs are gone, exactly?
     타일러: 정확히 어떤 관세가 없어진 거예요?
 
 049. JUDY: The reciprocal tariffs from April, the ones on almost every country, are gone. So are the fentanyl tariffs on China, Canada, and Mexico, since they were all under that law.
-    주디: 4월부터 거의 모든 나라에 매긴 상호관세요. 그리고 중국·캐나다·멕시코에 매긴 펜타닐 관세도요. 다 그 법에 근거한 거라서요.
+    주디: 4월부터 거의 모든 나라에 매긴 상호관세는 없어졌어요. 중국·캐나다·멕시코에 매긴 펜타닐 관세도요. 다 그 법에 근거한 거라서요.
 
 050. GLORIA: And which ones stay?
     글로리아: 그럼 남는 건요?
@@ -172,7 +172,7 @@
     얼: 그러니까 한국 철강 관세는 남는다는 거네.
 
 053. JUDY: Your laminations count as steel, at fifty percent, so that stays. I'm sorry, Gloria.
-    주디: 라미네이션은 철강으로 쳐서 50퍼센트 그대로 남아요. 미안해, 글로리아.
+    주디: 라미네이션은 철강으로 쳐서 50퍼센트 그대로 남아요. 미안해요, 글로리아.
 
 054. GLORIA: The biggest one is still standing. Of course it is.
     글로리아: 제일 큰 놈은 아직 서 있네. 당연하지.
@@ -180,8 +180,8 @@
 055. WEN: Then what did we pay under IEEPA?
     웬: 그럼 우리가 IEEPA로 낸 건 뭐예요?
 
-056. JUDY: That's why I'm here. Your Japanese ferrite magnets paid ten percent from April and fifteen from August, after Japan made its deal. Then there's the strontium powder from Spain and some test equipment from Germany.
-    주디: 그래서 내가 온 거예요. 일본산 페라이트 자석이 4월부터 10퍼센트, 일본이 협상한 8월부터 15퍼센트였고, 스페인산 스트론튬 분말이랑 독일산 시험 장비 몇 개가 있어요.
+056. JUDY: That's why I'm here. On your Japanese ferrite magnets, you paid ten percent from April and fifteen from August, after Japan made its deal. Then there's the strontium powder from Spain and some test equipment from Germany.
+    주디: 그래서 내가 온 거예요. 일본산 페라이트 자석은 4월부터 10퍼센트, 일본이 협상한 8월부터 15퍼센트를 냈어요. 그리고 스페인산 스트론튬 분말이랑 독일산 시험 장비 몇 개가 있고요.
 
 057. TYLER: What about the strontium we get from Mexico?
     타일러: 멕시코에서 들여오는 스트론튬은요?
@@ -189,7 +189,7 @@
 058. JUDY: Mexican strontium came in under the trade agreement with no tariff, so there's nothing to refund.
     주디: 멕시코산은 무역협정으로 관세 없이 들어와서 돌려받을 것도 없어요.
 
-059. SAM: And what about the bearings, since we bought a lot of Japanese bearings last year?
+059. SAM: And what about the bearings? We bought a lot of Japanese bearings last year.
     샘: 베어링은요? 작년에 일본산 베어링 많이 샀는데요.
 
 060. JUDY: Who did you buy them from?
@@ -219,7 +219,7 @@
 068. GLORIA: A thousand lawsuits, and we didn't file a single one.
     글로리아: 소송 천 건인데, 우린 하나도 안 냈네.
 
-069. BEN: You were a little busy with the Army, Gloria, and with Calloway. You can't sue everybody at once, and even I can't do that.
+069. BEN: You were a little busy with the Army, Gloria, and with Calloway. You can't sue everybody at once. Even I can't do that.
     벤: 너네 육군 일이랑 캘러웨이 일로 좀 바빴잖아, 글로리아. 모든 사람을 한꺼번에 고소할 순 없어. 나도 못 해.
 
 070. SAM: Do we need to sue now?
@@ -228,7 +228,7 @@
 071. BEN: Maybe. It depends on what Customs does in the next few weeks. If they set up a refund process, you file a claim, but if they drag their feet, you might have to sue to get your own money back.
     벤: 어쩌면. 앞으로 몇 주 동안 세관이 뭘 하느냐에 달렸어. 환급 절차를 만들면 청구하면 되는데, 질질 끌면 네 돈 돌려받으려고 소송해야 할 수도 있지.
 
-072. TYLER: We sue the government to get our own money back, which is quite a sentence.
+072. TYLER: We'd be suing the government to get our own money back. That's quite a sentence.
     타일러: 우리 돈 돌려받으려고 정부를 고소한다니, 그것도 참 문장이네요.
 
 073. JUDY: There's one more thing. Some of your entries are already liquidated.
@@ -243,13 +243,13 @@
 076. EARL: A protest, you mean with signs?
     얼: 이의 제기? 피켓 들고?
 
-077. JUDY: With paperwork, Earl, within a hundred and eighty days of liquidation, and if you miss that window, that money might be gone.
+077. JUDY: With paperwork, Earl, within a hundred and eighty days of liquidation. If you miss that window, that money might be gone.
     주디: 서류 들고요, 얼. 정산일로부터 180일 안에요. 그 기간을 놓치면 그 돈은 날아갈 수도 있어요.
 
 078. GLORIA: How many of ours are liquidated?
     글로리아: 우리 건 몇 개나 정산됐어?
 
-079. JUDY: It's your shipments from last April and May, thirty-one entries, and I want to file protests on those next week, just in case.
+079. JUDY: It's the shipments from last April and May, thirty-one entries in all. I want to file protests on those next week, just in case.
     주디: 작년 4월이랑 5월 화물 서른한 건이요. 혹시 모르니 다음 주에 그것부터 이의 제기하고 싶어요.
 
 080. SAM: Do it, and tell me what it costs.
@@ -264,20 +264,20 @@
 083. JUDY: We'll never be even, Gloria. That's why I drove up in the sleet.
     주디: 우린 절대 안 비겨요, 글로리아. 그래서 진눈깨비 뚫고 온 거예요.
 
-084. WEN: Judy, I have a question, which is whether our prices go back to last year's prices if the tariffs were unlawful from the start.
+084. WEN: Judy, I have a question. If the tariffs were unlawful from the start, do our prices go back to last year's?
     웬: 주디, 질문이요. 관세가 처음부터 위법이었다면 우리 가격도 작년 가격으로 돌아가나요?
 
 085. JUDY: In theory, yes, but in practice the administration has other tools under different laws, and I'd be surprised if we got through the weekend without something new.
-    주디: 이론적으로는요. 하지만 실제로는 행정부한테 다른 법이라는 다른 도구가 있어서, 이번 주말을 새 소식 없이 넘기면 놀랄 것 같아요.
+    주디: 이론적으로는요. 하지만 실제로는 행정부가 다른 법을 근거로 쓸 수 있는 도구가 또 있어서, 이번 주말이 새 소식 없이 지나가면 오히려 놀랄 것 같아요.
 
 086. BEN: She's right. Today is not the end, it's halftime.
     벤: 주디 말이 맞아. 오늘은 끝이 아니라 하프타임이야.
 
-087. WEN: This is the part I find exhausting, and it's not the tariff, it's the changing. A tariff we can plan for, but a rule that changes every three months we can't.
-    웬: 제가 지치는 건 관세가 아니라 변하는 거예요. 관세는 대비할 수 있지만, 석 달마다 바뀌는 규칙은 대비 못 해요.
+087. WEN: This is the part I find exhausting. It's not the tariff, it's the constant changing. A tariff we can plan for, but a rule that changes every three months we can't.
+    웬: 제가 지치는 건 관세가 아니라 계속 바뀌는 거예요. 관세는 대비할 수 있지만, 석 달마다 바뀌는 규칙은 대비 못 해요.
 
-088. TYLER: Some of our customers liked the tariffs, Wen, like Gary's people, who said the tariffs made American motors look cheap.
-    타일러: 우리 고객 중에 관세 좋아한 데도 있어요, 박사님. 개리네 사람들은 관세 덕분에 미국 모터가 싸 보였대요.
+088. TYLER: Some of our customers liked the tariffs, Wen. Gary's people said the tariffs made American motors look cheap by comparison.
+    타일러: 우리 고객 중에 관세 좋아한 데도 있어요, 박사님. 개리네 사람들은 관세 덕분에 미국 모터가 상대적으로 싸 보였대요.
 
 089. WEN: I know, and I'm not saying tariffs are wrong. I'm saying certainty has value. Physics doesn't negotiate, and policy shouldn't change every quarter.
     웬: 알아요. 관세가 틀렸다는 게 아니라 확실성에도 가치가 있다는 거예요. 물리학은 협상 안 해요. 정책이 분기마다 바뀌면 안 되죠.
@@ -294,7 +294,7 @@
 093. GLORIA: You can use my office and my calculator, but nobody touches the red pen.
     글로리아: 내 사무실, 내 계산기 써. 근데 빨간 펜은 아무도 손대지 마.
 
-094. BEN: I'll leave you to it, and Sam, don't promise anybody anything.
+094. BEN: I'll leave you to it. And Sam, don't promise anybody anything.
     벤: 그럼 맡길게. 샘, 아무한테도 아무것도 약속하지 마.
 
 095. SAM: Why does everybody keep saying that?
@@ -321,7 +321,7 @@
 102. GLORIA: You're saying it with your eyes, and I can see you spending it on fans.
     글로리아: 눈으로 말하고 있잖아. 팬에다 쓰는 게 보여.
 
-103. JUDY: Gloria's right to be careful. The refund might take months, or even longer, and some people say a year. The government could also fight parts of it.
+103. JUDY: Gloria's right to be careful. The refund might take months or even longer, and some people say a year. The government could also fight parts of it.
     주디: 글로리아가 조심하는 게 맞아요. 환급은 몇 달, 아니 더 걸릴 수도 있어요. 1년이라는 사람도 있고, 정부가 일부를 두고 다툴 수도 있고요.
 
 104. SAM: Six hundred thousand is about six weeks of runway, Gloria. It could pay for the second line without touching the loan, or start a fan motor program, or give us a cushion for the summer.
@@ -351,7 +351,7 @@
 112. SAM: How much did Nina pay in surcharges?
     샘: 니나가 할증료로 얼마 냈어요?
 
-113. GLORIA: Let me look, and it's thirty-eight thousand, two hundred dollars over the year.
+113. GLORIA: Let me look. It's thirty-eight thousand, two hundred dollars over the year.
     글로리아: 보자. 1년 동안 3만 8,200달러.
 
 114. SAM: Then when the refund comes, Nina gets her thirty-eight thousand back.
@@ -360,7 +360,7 @@
 115. JUDY: You're not legally required to, because the refund goes to the importer of record, which is you.
     주디: 법적으로 그럴 의무는 없어요. 환급은 기록상 수입자, 그러니까 당신한테 가니까요.
 
-116. SAM: I know, but she paid it because we told her the tariff made our costs go up, so if the tariff goes away, it goes away for her too.
+116. SAM: I know, but she paid it because we told her the tariff made our costs go up. If the tariff goes away, it goes away for her too.
     샘: 알아요. 근데 니나는 관세 때문에 원가가 올랐다고 우리가 말해서 낸 거예요. 관세가 없어지면 니나한테도 없어져야죠.
 
 117. GLORIA: Sam, that's a thirty-eight-thousand-dollar sentence.
@@ -373,7 +373,7 @@
     글로리아: 아니, 맞는 문장이야. 그래서 화가 나는 거야. 넌 늘 비싼 정답을 고르거든.
 
 120. JUDY: Gloria, you've got a good one here.
-    주디: 글로리아, 좋은 사람 데리고 있네.
+    주디: 글로리아, 좋은 사람 데리고 있네요.
 
 121. GLORIA: Don't tell him that, or he'll get a big head.
     글로리아: 쟤한테 그런 말 하지 마. 머리 커져.
@@ -390,16 +390,16 @@
 125. JUDY: I'll start the protests Monday. And keep the news on this weekend, I mean it.
     주디: 월요일에 이의 제기 시작할게요. 그리고 이번 주말엔 뉴스 켜 놔요. 진짜로요.
 
-126. PATTY: Sam, you're still here at seven thirty, while second shift is on break?
-    패티: 샘, 일곱 시 반인데 아직 계세요? 2교대 쉬는 시간이에요.
+126. PATTY: Sam, you're still here at seven thirty? Second shift is already on break.
+    패티: 샘, 일곱 시 반인데 아직 계세요? 2교대가 벌써 쉬는 시간이에요.
 
 127. SAM: Gloria's still here too. She's guarding a number.
     샘: 글로리아도 아직 있어요. 숫자 하나를 지키고 계세요.
 
-128. DARNELL: Turn on the TV. My wife just texted me that there's something new.
-    대넬: TV 켜 봐요. 아내가 새 소식 있다고 문자했어요.
+128. DARNELL: Turn on the TV. My wife just texted that something new is happening.
+    대넬: TV 켜 봐요. 아내가 새로운 일이 터졌다고 문자했어요.
 
-129. EARL: Already, after nine hours? The ink on the Court's paper isn't even dry yet, and they've already got a new one printed.
+129. EARL: Already? It's only been nine hours. The ink on the Court's paper isn't even dry yet, and they've already got a new one printed.
     얼: 벌써? 아홉 시간밖에 안 됐는데. 법원 판결문 잉크도 안 말랐는데 벌써 새 걸 찍어 냈네.
 
 130. PATTY: "The administration announced a new temporary tariff of ten percent on imports from all countries, under a different trade law, starting Tuesday."
@@ -411,7 +411,7 @@
 132. GLORIA: Judy said the weekend. She didn't even need the weekend.
     글로리아: 주디가 주말이라고 했는데. 주말도 필요 없었네.
 
-133. DARNELL: It's ten percent on everything, but temporary for how long?
+133. DARNELL: It's ten percent on everything, but how long is temporary?
     대넬: 전부 10퍼센트라. 근데 임시면 얼마 동안이에요?
 
 134. PATTY: It says a hundred and fifty days. After that, Congress has to vote to keep it.
@@ -462,8 +462,8 @@
 149. TYLER: What are you going to tell him?
     타일러: 뭐라고 하실 거예요?
 
-150. SAM: I'll tell him the truth: "No. China's tariffs on your beans are China's. But I'm still building your fan."
-    샘: 사실대로 말해야지. "아니요. 콩에 붙은 중국 관세는 중국 거예요. 그래도 팬은 계속 만들고 있어요."
+150. SAM: I'll tell him the truth: "No. China's tariffs on your beans are China's call. But I'm still building your fan."
+    샘: 사실대로 말해야지. "아니요. 콩에 붙은 관세는 중국이 정하는 거예요. 그래도 팬은 계속 만들고 있어요."
 
 ---
 

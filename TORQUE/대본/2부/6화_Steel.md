@@ -18,7 +18,7 @@
 001. TYLER: Sam, it's Pittsburgh on line two, Rick Malone from Three Rivers, and he says it's urgent.
     타일러: 샘, 2번 전화요. 피츠버그 스리 리버스의 릭 말론이요. 급하대요.
 
-002. SAM: Rick never says anything is urgent. Put him through. Rick, it's seven fifteen, did somebody die?
+002. SAM: Rick never says anything is urgent. Put him through. Rick, it's seven fifteen. Did somebody die?
     샘: 릭은 급하다는 말을 절대 안 하는데. 연결해 줘. 릭, 일곱 시 15분이에요. 누구 죽었어요?
 
 003. RICK: Morning, Sam, and nobody died. But I wanted you to hear this from me before you get the letter, because I owe you that much.
@@ -36,7 +36,7 @@
 007. RICK: When there's more demand than steel, the mill decides who gets how much, and that's your allocation, your share of the pie, which just got a lot smaller.
     릭: 강판보다 수요가 많으면 공장이 누가 얼마나 가져갈지 정하는데, 그게 배정량이에요. 파이에서 그쪽 몫이죠. 그 몫이 확 줄어든 거예요.
 
-008. SAM: Why, what happened up there, did the mill break down?
+008. SAM: Why? What happened up there? Did the mill break down?
     샘: 왜요? 거기서 무슨 일 있었어요? 공장이 고장 났어요?
 
 009. RICK: A large customer signed a two-year capacity agreement, and they're taking most of our thin-gauge line. They paid a premium, and they paid a lot of it up front.
@@ -64,7 +64,7 @@
     샘: 정확히는 샬럿이고요.
 
 017. RICK: I really didn't say that. Look, come see me today if you can, and I'll show you what I can do. I don't want to lose you, Sam, and I mean it.
-    릭: 진짜 그런 말 안 했어요. 저기, 오늘 되면 저 보러 오세요. 제가 할 수 있는 걸 보여 드릴게요. 샘을 잃고 싶지 않아요, 진심이에요.
+    릭: 진짜 그런 말 안 했어요. 저기, 오늘 시간 되면 저 보러 오세요. 제가 할 수 있는 걸 보여 드릴게요. 샘을 잃고 싶지 않아요, 진심이에요.
 
 018. SAM: I'll be there by noon.
     샘: 정오까지 갈게요.
@@ -78,11 +78,11 @@
 021. WEN: Calloway makes rare-earth motors and uses thick steel for big industrial motors. Why would they suddenly need two years of thin-gauge steel? Thin-gauge is what you need for high-efficiency motors, motors like ours.
     웬: 캘러웨이는 희토류 모터를 만들고, 큰 산업용 모터엔 두꺼운 강판을 써요. 그런데 갑자기 얇은 강판 2년치가 왜 필요해요? 얇은 강판은 고효율 모터, 그러니까 우리 같은 모터에 필요한 거예요.
 
-022. SAM: You think this is about the spring launch, whatever Victoria warned me about.
+022. SAM: You think this is about the spring launch Victoria warned me about.
     샘: 이게 빅토리아가 경고했던 그 봄 출시랑 관련 있다고 생각하는 거군요.
 
 023. WEN: I think it's two things at once. They need the steel, and they know we need it too, so taking it from us is a bonus.
-    웬: 두 가지가 동시에라고 생각해요. 그쪽도 강판이 필요하고, 우리도 필요하다는 걸 알아요. 우리한테서 뺏는 건 덤이고요.
+    웬: 한 번에 두 가지를 노린 거라고 봐요. 그쪽도 강판이 필요하고, 우리도 필요하다는 걸 알아요. 그러니 우리한테서 뺏는 건 덤이고요.
 
 024. TYLER: Can they really do that, just buy all the steel?
     타일러: 그래도 돼요? 강판을 그냥 다 사 버려도?
@@ -93,8 +93,8 @@
 026. SAM: Gloria, how much thin-gauge steel do we have in the building?
     샘: 글로리아, 건물 안에 얇은 강판 얼마나 있어요?
 
-027. GLORIA: Enough to finish Rivet and the March bike orders, and after that about six weeks, and then nothing.
-    글로리아: 리벳이랑 3월 자전거 주문 끝낼 만큼. 그다음엔 6주 정도, 그다음엔 없어.
+027. GLORIA: Enough to finish Rivet and the March bike orders, plus about six weeks after that. Then nothing.
+    글로리아: 리벳이랑 3월 자전거 주문 끝낼 만큼, 그리고 그 뒤로 6주 정도. 그다음엔 없어.
 
 028. EARL: Six weeks, and that's for the bike motors. That's not even counting the washers.
     얼: 6주? 그것도 자전거 모터 기준이니까 세탁기는 계산에도 안 들어간 거고.
@@ -141,16 +141,16 @@
 042. SAM: Rick, I didn't drive four hours for a tour. Tell me what's going on.
     샘: 릭, 견학하러 네 시간 운전한 거 아니에요. 무슨 일인지 말해 줘요.
 
-043. RICK: I know. Walk with me and I'll explain while we walk. It's louder out here, so nobody can hear us.
+043. RICK: I know. Walk with me, and I'll explain on the way. It's louder out here, so nobody can hear us.
     릭: 알아요. 같이 걸으면서 설명할게요. 밖이 더 시끄러워서 아무도 못 들어요.
 
 044. WEN: Is this the thin-gauge line?
     웬: 여기가 얇은 강판 라인이에요?
 
-045. RICK: This is it. We roll electrical steel down to a third of a millimeter and coat it so the sheets don't touch electrically, and only two mills in America can do this grade at volume, including us.
+045. RICK: This is it. We roll electrical steel down to a third of a millimeter and coat it so the sheets don't touch electrically. Only two mills in America can do this grade at volume, and we're one of them.
     릭: 여기예요. 전기강판을 0.35밀리미터까지 압연한 다음 코팅해서 판끼리 전기적으로 안 닿게 해요. 미국에서 이 등급을 대량으로 할 수 있는 공장이 딱 두 곳인데, 우리가 그중 하나고요.
 
-046. SAM: And what about the other one, can't we just buy from them?
+046. SAM: And what about the other one? Can't we just buy from them?
     샘: 그럼 다른 한 곳은요? 거기서 사면 안 돼요?
 
 047. RICK: They're sold out through next year, mostly to car companies. Everybody wants electric motors now, and every electric motor needs this steel.
@@ -186,7 +186,7 @@
 057. RICK: Me? I've been selling steel for twenty-two years, and I've seen big customers come and go, but the small ones are the ones who stay. I told him that, but he didn't listen.
     릭: 저요? 강판 판 지 22년인데, 큰 고객들은 왔다가 가고 남는 건 작은 고객들이에요. 사장님한테 그렇게 말했는데 안 듣더라고요.
 
-058. SAM: Did they ask about us, and did Calloway mention Ferrox by name?
+058. SAM: Did they ask about us? Did Calloway mention Ferrox by name?
     샘: 그쪽에서 우리에 대해 물었어요? 캘러웨이가 페록스 이름을 꺼냈어요?
 
 059. RICK: They asked for a list of our customers who buy that grade, and our owner said no. But they knew anyway. Their purchasing guy said, "I hear you supply a small motor shop in Dayton."
@@ -234,7 +234,7 @@
 073. RICK: I know you are, and for what it's worth, so am I.
     릭: 알아요. 이런 말이 도움이 될지 모르겠지만, 저도 그래요.
 
-074. WEN: Rick, I have a technical question about Calloway's agreement: is it for the same grade we use, with the same coating?
+074. WEN: Rick, I have a technical question about Calloway's agreement. Is it for the same grade we use, with the same coating?
     웬: 릭, 캘러웨이 계약에 대해 기술적인 질문 하나요. 우리가 쓰는 거랑 같은 등급, 같은 코팅이에요?
 
 075. RICK: Same grade, same thickness, same coating. I noticed that too, and I thought it was strange.
@@ -253,7 +253,7 @@
     샘: 그러니까 캘러웨이가 웬의 레시피 그대로 강판을 주문했다는 거네요.
 
 080. RICK: I'm a steel salesman, Sam, and I don't know what it means. But if I were you, I'd want to know how they knew the recipe.
-    릭: 전 강판 영업사원이라 그게 무슨 뜻인지 몰라요, 샘. 근데 제가 그쪽이라면 그쪽이 그 레시피를 어떻게 알았는지 알고 싶을 거예요.
+    릭: 전 강판 영업사원이라 그게 무슨 뜻인지 몰라요, 샘. 근데 제가 샘이라면 그 사람들이 그 레시피를 어떻게 알았는지 알고 싶을 거예요.
 
 081. SAM: Kevin.
     샘: 케빈.
@@ -264,7 +264,7 @@
 083. RICK: I didn't hear any of that, and I'm walking you to your truck now.
     릭: 전 아무것도 못 들었어요. 이제 트럭까지 모셔다드릴게요.
 
-084. SAM: Rick, one more question: if we buy the thirty percent plus some spot steel for the bike motors, can you guarantee the lead time?
+084. SAM: Rick, one more question. If we buy the thirty percent plus some spot steel for the bike motors, can you guarantee the lead time?
     샘: 릭, 하나만 더요. 30퍼센트에 스폿 강판 좀 더 해서 자전거 모터용으로 사면 리드 타임은 보장해 줄 수 있어요?
 
 085. RICK: The thirty percent is four weeks, like always, but the spot steel comes whenever there's spot steel, which could be two weeks or ten.
@@ -273,7 +273,7 @@
 086. SAM: Ten weeks is a lifetime for a company our size.
     샘: 10주면 우리 같은 회사한텐 평생이에요.
 
-087. RICK: I know, and that's why I said come see me. Sam, find a second source and don't depend on one mill, not me, not anybody, and I'm saying that against my own interest.
+087. RICK: I know, and that's why I said come see me. Sam, find a second source. Don't depend on one mill, not me, not anybody, and I'm saying that against my own interest.
     릭: 알아요, 그래서 와 보시라고 한 거예요. 샘, 두 번째 공급처를 찾으세요. 저든 누구든 공장 하나에 기대지 마세요. 제 이익에 반해서 하는 말이에요.
 
 088. SAM: We may already have one, in Korea.
@@ -354,7 +354,7 @@
 113. GLORIA: Wonderful. Tyler, go update the board for me, and you know where the red marker is.
     글로리아: 훌륭하네. 타일러, 칠판 좀 고쳐 줘. 빨간 마커 어디 있는지 알지.
 
-114. TYLER: What do I write, and please tell me it's a bigger number?
+114. TYLER: What do I write? Please tell me it's a bigger number.
     타일러: 뭐라고 써요? 제발 더 큰 숫자라고 해 주세요.
 
 115. GLORIA: Write "Twelve weeks," because we lost two weeks today, one for the spot steel and one for the Korean tariff on the safety stock Minjun says we need.
@@ -441,8 +441,8 @@
 142. SAM: Wen, what time is it in Ulsan right now?
     샘: 웬, 울산은 지금 몇 시예요?
 
-143. WEN: It's ten forty in the morning tomorrow, Thursday. You can call, it's a civilized hour.
-    웬: 내일, 목요일 오전 열 시 40분이요. 예의 바른 시간이니까 전화해도 돼요.
+143. WEN: It's ten forty on Thursday morning there. You can call, it's a civilized hour.
+    웬: 거긴 목요일 오전 열 시 40분이에요. 전화해도 실례가 안 되는 시간이에요.
 
 144. SAM: Minjun, it's Sam, sorry, is this a good time? Yes, it's night here, but your stacks just passed at ninety-two point six percent, in the quietest motor we've ever built.
     샘: 민준 씨, 샘이에요. 미안해요, 지금 괜찮아요? 네, 여긴 밤이에요. 그쪽 스택이 방금 92.6퍼센트로 통과했어요. 우리가 만든 것 중에 제일 조용한 모터예요.
@@ -456,13 +456,13 @@
 147. MINJUN: I understand, and then this is important. President Park wants to come to Dayton next week, on March twentieth. He wants to see your factory, and he wants to talk about something bigger than samples.
     민준: 이해합니다. 그럼 이건 중요하네요. 대표님이 다음 주, 3월 20일에 데이턴에 가고 싶어 하세요. 공장을 보고 싶어 하시고, 샘플보다 더 큰 얘기를 하고 싶어 하세요.
 
-148. SAM: Bigger, and how much bigger?
+148. SAM: Bigger? How much bigger?
     샘: 더 큰 거요? 얼마나 큰 거요?
 
 149. MINJUN: In Korea, we don't say big things on the phone, Sam. We say them at dinner, with soju, so please find a good Korean restaurant in Dayton.
     민준: 한국에선 큰 얘기는 전화로 안 해요, 샘. 저녁 자리에서 소주랑 같이 하죠. 데이턴에서 좋은 한식당 하나 찾아 주세요.
 
-150. SAM: A Korean restaurant in Dayton, with Wen and Lily and her two hundred hours of dramas, I think we can do that.
+150. SAM: A Korean restaurant in Dayton? With Wen, and Lily and her two hundred hours of dramas, I think we can do that.
     샘: 데이턴의 한식당이라. 웬이랑 릴리랑 릴리의 드라마 이백 시간이면 할 수 있을 것 같아요.
 
 ---

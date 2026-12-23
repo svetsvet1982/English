@@ -46,7 +46,7 @@
     샘: 웅웅거리는 건 좋은 거예요. 제대로 돌고 있다는 뜻이니까요.
 
 011. ODESSA: Now listen, this meeting is not about my church. It's about six hundred acres, and a lot of these people are angry, so you'll want to sit near the back, close to the exit.
-    오데사: 이제 잘 들어요. 오늘 회의는 우리 교회 얘기가 아니라 600에이커 얘기고, 여기 사람들 상당수가 화가 나 있어요. 그러니까 뒤쪽 출구 가까이 앉고 싶을 거예요.
+    오데사: 이제 잘 들어요. 오늘 회의는 우리 교회 얘기가 아니라 600에이커 얘기고, 여기 사람들 상당수가 화가 나 있어요. 그러니까 뒤쪽 출구 가까이 앉는 게 좋을 거예요.
 
 012. RAJ: Sam, good, you're here. I saved you a seat in the front row, next to my team.
     라지: 샘, 좋아요, 왔네요. 맨 앞줄 우리 팀 옆에 자리 맡아 뒀어요.
@@ -117,8 +117,8 @@
 034. PATTY: Fifteen years, and my mortgage doesn't even have fifteen years left anymore.
     패티: 15년이라니. 내 주택 대출도 이제 15년이 안 남았는데.
 
-035. HARLAN: First, the applicant will have five minutes, so, Mr. Mehta.
-    할런: 먼저 신청인에게 5분 드리겠습니다. 메타 씨.
+035. HARLAN: First, the applicant will have five minutes. Mr. Mehta?
+    할런: 먼저 신청인에게 5분 드리겠습니다. 메타 씨?
 
 036. RAJ: Thank you. Helix proposes four buildings over eight years, a three point two billion dollar investment with fifteen hundred construction jobs and a hundred and twenty permanent ones.
     라지: 감사합니다. 헬릭스는 8년에 걸쳐 건물 네 동, 32억 달러 투자를 제안합니다. 건설 일자리 1,500개, 정규직 120개입니다.
@@ -222,14 +222,14 @@
 069. SAM: First, Helix pays the full cost of every new line and substation that serves this campus, not the neighbors and not the families in Dayton.
     샘: 첫째, 이 단지에 들어가는 새 송전선과 변전소 비용은 이웃이나 데이턴 가정들이 아니라 전부 헬릭스가 냅니다.
 
-070. SAM: Second. The closed-loop system gets monitored by somebody who doesn't work for Helix, and Mrs. Whitley gets a phone number that a real person answers.
-    샘: 둘째. 폐쇄 순환 시스템은 헬릭스 소속이 아닌 사람이 감시하고, 휘틀리 씨는 실제 사람이 받는 전화번호를 받습니다.
+070. SAM: Second, the closed-loop system gets monitored by somebody who doesn't work for Helix, and Mrs. Whitley gets a phone number that a real person answers.
+    샘: 둘째, 폐쇄 순환 시스템은 헬릭스 소속이 아닌 사람이 감시하고, 휘틀리 씨는 실제 사람이 받는 전화번호를 받습니다.
 
 071. SAM: Third, a real efficiency standard for the cooling, because every watt they don't waste is a watt nobody has to build a power plant for. I know it can be done, because I've seen the numbers.
     샘: 셋째, 냉각에 대한 진짜 효율 기준이요. 그쪽이 낭비하지 않는 1와트는 아무도 그걸 위해 발전소를 안 지어도 되는 1와트니까요. 숫자를 봐서 할 수 있다는 거 압니다.
 
-072. SAM: Fourth, part of that tax break goes back into homes, as a fund for old furnaces, fans and air conditioners in the neighborhoods paying these bills. Mrs. Grant's church just got one, and the fan hums now.
-    샘: 넷째, 세금 감면의 일부를 이 요금을 내는 동네의 낡은 퍼니스, 팬, 에어컨을 위한 기금으로 가정에 돌려줍니다. 그랜트 여사님 교회가 하나 받았는데, 팬이 이제 웅웅거려요.
+072. SAM: Fourth, part of that tax break goes back into homes, as a fund for old furnaces, fans and air conditioners in the neighborhoods paying these bills. Mrs. Grant's church just got a new blower, and the fan hums now.
+    샘: 넷째, 세금 감면의 일부를 이 요금을 내는 동네의 낡은 퍼니스, 팬, 에어컨을 위한 기금으로 가정에 돌려줍니다. 그랜트 여사님 교회가 얼마 전 새 송풍기를 달았는데, 팬이 이제 웅웅거려요.
 
 073. ODESSA: It hums!
     오데사: 웅웅거려요!
@@ -274,7 +274,7 @@
     할런: 감사합니다, 코왈스키 씨.
 
 087. GLORIA: Sit down, baby, you did good, even if your hands are shaking.
-    글로리아: 앉아, 얘. 잘했어. 손은 떨리지만.
+    글로리아: 앉아, 얘. 잘했어. 손이 떨리긴 해도.
 
 088. SAM: They always shake after, but never during.
     샘: 늘 끝나고 떨려요. 하는 동안엔 안 그러고.

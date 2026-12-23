@@ -93,8 +93,8 @@
 026. VICTORIA: Please, with oat milk this time, thank you, Danny.
     빅토리아: 네, 이번엔 귀리 우유로요. 고마워요, 대니.
 
-027. SAM: You know the waiter's name when you just got here?
-    샘: 방금 오셨는데 웨이터 이름을 아세요?
+027. SAM: You already know the waiter's name, and you just got here?
+    샘: 방금 오셨는데 벌써 웨이터 이름을 아세요?
 
 028. VICTORIA: I know everyone's name, Sam. It's a habit, and it's also the cheapest way to make people like you.
     빅토리아: 전 모든 사람 이름을 알아요, 샘. 습관이에요. 사람들이 날 좋아하게 만드는 제일 싼 방법이기도 하고요.
@@ -135,7 +135,7 @@
 040. VICTORIA: Of course, ask me anything.
     빅토리아: 그럼요, 뭐든 물어보세요.
 
-041. SAM: Your text congratulated me on the Rivet order, which I got on the morning after the election, before the contract was even signed. So how did you know about it?
+041. SAM: Your text congratulated me on the Rivet order, which I got the morning after the election, before the contract was even signed. So how did you know about it?
     샘: 문자로 리벳 수주를 축하해 주셨죠. 그 주문은 선거 다음 날 아침에 받은 거고, 계약서에 서명도 안 했을 때예요. 그걸 어떻게 아셨어요?
 
 042. VICTORIA: Sam, the motor industry is a small town, and so is Dayton. Somebody tells somebody, who tells somebody at dinner. I hear things, and it's my job to hear things.
@@ -204,13 +204,13 @@
 063. SAM: Very interesting. Excuse me while I drink my coffee.
     샘: 아주 흥미로워요. 실례지만, 커피 좀 마실게요.
 
-064. VICTORIA: Take your time, because I know it's a big number for a company with nine million in revenue.
+064. VICTORIA: Take your time. I know it's a big number for a company with nine million in revenue.
     빅토리아: 천천히 하세요. 매출 900만 달러짜리 회사한텐 큰 숫자라는 거 알아요.
 
-065. SAM: You know our revenue too, even though that's not on our website.
+065. SAM: You know our revenue too, and that's not even on our website.
     샘: 우리 매출도 아시네요. 그건 웹사이트에도 없는데.
 
-066. VICTORIA: I know a lot of things about you, Sam, including that you have very talented people. Your firmware team, for example, and Kevin Doyle is a name people mention.
+066. VICTORIA: I know a lot of things about you, Sam, including that you have very talented people. Your firmware team, for example. Kevin Doyle is a name people mention.
     빅토리아: 당신에 대해 많은 걸 알아요, 샘. 아주 유능한 사람들이 있다는 것도요. 예를 들어 펌웨어 팀. 케빈 도일은 사람들이 자주 언급하는 이름이죠.
 
 067. SAM: Why are you telling me the name of one of my engineers?
@@ -243,7 +243,7 @@
 076. GLORIA: Twenty-two is about two and a half times our revenue. For a company with your patents, at this moment in history, that's a lowball. She's testing you.
     글로리아: 2,200만이면 우리 매출의 2.5배쯤이야. 지금 같은 때에 그런 특허를 가진 회사한텐 로볼이지. 너 떠보는 거야.
 
-077. SAM: So what do I say, when I've only got about two more minutes in here?
+077. SAM: So what do I say? I've only got about two more minutes in here.
     샘: 그럼 뭐라고 해요? 여기서 버틸 수 있는 게 2분 정도밖에 안 남았어요.
 
 078. GLORIA: What do you actually want to say?
@@ -261,8 +261,8 @@
 082. VICTORIA: No problem. Did your CFO give you good advice?
     빅토리아: 괜찮아요. CFO분이 좋은 조언 해 주셨어요?
 
-083. SAM: How did you, never mind, yes, she did.
-    샘: 어떻게 아셨, 아니 됐어요. 네, 해 줬어요.
+083. SAM: How did you— never mind, yes, she did.
+    샘: 어떻게 아셨— 아니 됐어요. 네, 해 줬어요.
 
 084. VICTORIA: She's sitting in the lobby with a pot of tea and a face like a bank vault, and I'd hire her tomorrow. So, Sam, what do you think?
     빅토리아: 로비에서 차 한 주전자랑 은행 금고 같은 얼굴로 앉아 계시던데요. 내일이라도 스카우트하고 싶어요. 그래서, 샘, 어떻게 생각하세요?
@@ -270,7 +270,7 @@
 085. SAM: I think it's a generous offer, and I'm grateful you took the time, but I'll pass.
     샘: 후한 제안이라고 생각하고, 시간 내 주셔서 감사해요. 하지만 사양할게요.
 
-086. VICTORIA: You'll pass, and can I ask why? If it's the number, you should know that numbers can move.
+086. VICTORIA: You'll pass. Can I ask why? If it's the number, you should know that numbers can move.
     빅토리아: 사양하신다. 이유를 물어봐도 될까요? 숫자 때문이라면, 숫자는 움직일 수 있어요.
 
 087. SAM: It's not the number, it's that Ferrox isn't for sale, not to you and not to anybody. We're going to build these motors in Ohio, with the people who already build them.
@@ -294,7 +294,7 @@
 093. DONNA: Coming right up, and hi, Wen, honey, hi, Gloria.
     도나: 바로 나와. 안녕, 웬. 안녕, 글로리아.
 
-094. WEN: So she offered twenty-two million, and you said no in less than one hour.
+094. WEN: So she offered twenty-two million, and you said no in less than an hour.
     웬: 그러니까 그 사람이 2,200만 불렀고, 당신은 한 시간도 안 돼서 거절했다는 거죠.
 
 095. SAM: It was forty minutes, and I went to the bathroom once.
@@ -318,7 +318,7 @@
 101. WEN: They try to copy us. Calloway has two hundred engineers who work on motors, and if they can't buy the patent, they will try to design around it, or take it.
     웬: 우릴 베끼려고 할 거예요. 캘러웨이엔 모터 엔지니어가 이백 명 있어요. 특허를 못 사면 우회 설계를 하거나, 가져가려고 하겠죠.
 
-102. GLORIA: Take it how, when patents don't just walk out of the building?
+102. GLORIA: Take it how? Patents don't just walk out of the building.
     글로리아: 어떻게 가져가? 특허가 걸어서 건물 밖으로 나가는 것도 아닌데.
 
 103. WEN: She said Kevin's name. Why would a senior vice president know the name of a firmware engineer at a company with thirty-eight people?
@@ -333,7 +333,7 @@
 106. DONNA: One apple pie and three forks, because I know you people, and three coffees. Who died?
     도나: 애플파이 하나에 포크 세 개. 너희 잘 아니까. 커피 세 잔. 누가 죽었어?
 
-107. SAM: Nobody died, Donna, it's just that somebody offered to buy the company.
+107. SAM: Nobody died, Donna. Somebody just offered to buy the company.
     샘: 아무도 안 죽었어요, 도나. 누가 회사를 사겠다고 했을 뿐이에요.
 
 108. DONNA: And you said no, because you're Stan Kowalski's son and you're stubborn as a mule.
@@ -358,9 +358,9 @@
     웬: 그래서 지금 온 거예요. 세상이 바뀌기 전에. 비 오기 전에 우산을 사는 거죠.
 
 115. SAM: It's already raining, Wen, literally. I drove through it.
-    샘: 이미 비 와요, 웬. 말 그대로요. 내가 뚫고 운전해 왔잖아요.
+    샘: 이미 비 와요, 웬. 말 그대로요. 제가 그 비를 뚫고 왔잖아요.
 
-116. WEN: That's weather, and I mean the other kind of rain.
+116. WEN: That's weather. I mean the other kind of rain.
     웬: 그건 날씨고요. 제 말은 다른 종류의 비예요.
 
 117. SAM: I know what you mean, Wen.
@@ -379,7 +379,7 @@
     샘: 아마요. 아마 그렇겠죠. 회사가 메모 한 장으로 공장을 닫는 걸 봤어요, 글로리아. 수천 명이 지역 뉴스로 그걸 알았고요. 전 그런 메모에 서명하는 사람은 안 될 거예요.
 
 122. GLORIA: Okay, that's an answer I can work with, but I still need nine weeks to become more than nine weeks.
-    글로리아: 좋아. 그건 내가 다룰 수 있는 대답이야. 근데 9주는 여전히 9주보다 길어져야 해.
+    글로리아: 좋아. 그건 내가 받아들일 수 있는 대답이야. 근데 9주를 9주 넘게 늘려야 하는 건 그대로야.
 
 123. WEN: And I want to talk to Kevin, not to accuse him, just to see how he's doing.
     웬: 그리고 케빈이랑 얘기해 보고 싶어요. 추궁하려는 게 아니라, 어떻게 지내는지 보려고요.
@@ -396,23 +396,23 @@
 127. VICTORIA: He said no, Martin, politely, in under an hour, and he even apologized for going to the bathroom.
     빅토리아: 싫대요, 마틴. 정중하게, 한 시간도 안 돼서요. 화장실 갔다 온 것까지 사과하더라고요.
 
-128. MARTIN: Did you tell him we could go higher, since we have room?
+128. MARTIN: Did you tell him we could go higher? We have room.
     마틴: 더 올릴 수 있다고 말했어? 여유 있잖아.
 
 129. VICTORIA: I told him numbers can move, but he didn't care. He kept talking about keeping the jobs in Ohio. It's not about money for him, and that's what makes him dangerous.
     빅토리아: 숫자는 움직일 수 있다고 했죠. 근데 신경도 안 쓰더라고요. 오하이오 일자리 지키는 얘기만 계속했어요. 그 사람한텐 돈 문제가 아니에요. 그래서 위험한 거고요.
 
-130. MARTIN: Dangerous, when he's got thirty-eight people and a broken coffee machine?
+130. MARTIN: Dangerous? He's got thirty-eight people and a broken coffee machine.
     마틴: 위험하다고? 직원 서른여덟 명에 고장 난 커피 머신 가진 사람이?
 
 131. VICTORIA: He has the only rare-earth-free design in this country that actually works. If the magnets from China ever stop, every customer we have will call him, not us.
     빅토리아: 이 나라에서 실제로 작동하는 유일한 희토류 프리 설계를 갖고 있어요. 중국 자석이 언젠가 끊기면, 우리 고객 전부가 우리가 아니라 그 사람한테 전화할 거예요.
 
-132. MARTIN: So what's next, do you want me to put together a better offer for January?
+132. MARTIN: So what's next? Do you want me to put together a better offer for January?
     마틴: 그럼 다음은 뭐야? 1월에 더 좋은 제안 준비할까?
 
 133. VICTORIA: Eventually, but not yet. A man who just said no doesn't want to hear a bigger number. He wants to feel proud for a few weeks, so let him.
-    빅토리아: 언젠가는요. 근데 아직은 아니에요. 방금 거절한 사람은 더 큰 숫자를 듣고 싶어 하지 않아요. 몇 주 동안 뿌듯해하고 싶어 하죠. 그러게 놔둬요.
+    빅토리아: 언젠가는요. 근데 아직은 아니에요. 방금 거절한 사람은 더 큰 숫자를 듣고 싶어 하지 않아요. 몇 주 동안 뿌듯해하고 싶어 하죠. 그렇게 하게 둬요.
 
 134. MARTIN: And what do we do while he feels proud?
     마틴: 그럼 그 사람이 뿌듯해하는 동안엔 뭐 해?
@@ -438,7 +438,7 @@
 141. VICTORIA: I always do my homework, Martin, because it's cheaper than being surprised.
     빅토리아: 전 늘 조사해요, 마틴. 놀라는 것보다 싸게 먹히거든요.
 
-142. MARTIN: Is this even legal, poaching his guy right after he says no to us?
+142. MARTIN: Is this even legal, poaching his guy right after he said no to us?
     마틴: 이거 합법이야? 거절당하자마자 그 사람 직원을 빼 오는 거?
 
 143. VICTORIA: Hiring a talented engineer who wants a better life is the most American thing in the world. We'll make him an offer, and if he says yes, that's his choice.
@@ -457,7 +457,7 @@
     빅토리아: 그냥 전화해요. 후하게. 그리고 마틴, 크리스마스 전에 해요. 사람들은 크리스마스 전에, 애들 생각할 때 큰 결정을 하거든요.
 
 148. MARTIN: You're a little scary, you know that, Victoria?
-    마틴: 너 좀 무섭다, 알아? 빅토리아.
+    마틴: 빅토리아, 너 좀 무서운 거 알아?
 
 149. VICTORIA: I'm not scary, I'm prepared. He wanted to play this the nice way, and that's fine, but now we play hardball.
     빅토리아: 무서운 게 아니라 준비된 거예요. 그 사람은 좋게 하고 싶어 했죠. 좋아요. 이제 강하게 나가는 거예요.

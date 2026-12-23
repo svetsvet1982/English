@@ -87,8 +87,8 @@
 024. SAM: Wen, you're awfully quiet, and you're the only one here who's actually watching the numbers.
     샘: 웬, 되게 조용하네요. 여기서 실제로 숫자를 보고 있는 사람은 웬밖에 없잖아요.
 
-025. WEN: I'm watching Ohio. Two years ago I watched the motor instead of the election. This year I applied to vote someday, so I'm practicing.
-    웬: 오하이오를 보고 있어요. 2년 전엔 선거 대신 모터를 봤죠. 올해는 언젠가 투표하려고 신청서를 냈으니까 연습하는 거예요.
+025. WEN: I'm watching Ohio. Two years ago I watched the motor instead of the election. This year I applied for citizenship so I can vote someday, so tonight I'm practicing.
+    웬: 오하이오를 보고 있어요. 2년 전엔 선거 대신 모터를 봤죠. 올해는 언젠가 투표하려고 시민권 신청서를 냈으니까, 오늘은 연습하는 거예요.
 
 026. PATTY: Oh, Wen. Next time you'll be in line with the rest of us, complaining about the parking.
     패티: 아, 웬. 다음엔 우리랑 같이 줄 서서 주차 불평하고 있을 거예요.
@@ -132,7 +132,7 @@
 039. GLORIA: Nobody is making a commercial, because commercials are where money goes to die.
     글로리아: 아무도 광고 안 만들어. 광고는 돈이 죽으러 가는 곳이니까.
 
-040. EARL: Hold on, somebody turn it up again, they're saying something about the suburbs.
+040. EARL: Hold on, somebody turn it up again. They're saying something about the suburbs.
     얼: 잠깐, 누가 다시 소리 좀 키워 봐. 교외 지역 얘기 하네.
 
 041. TYLER: "Our decision desk now projects that at least four House seats have flipped tonight, three of them in districts the President carried two years ago."
@@ -228,7 +228,7 @@
 071. DARNELL: Which means hearings, lots of hearings, with guys in suits saying "I don't recall" all day long.
     대넬: 그 말은 청문회라는 거죠. 청문회 엄청 하고, 정장 입은 사람들이 하루 종일 "기억나지 않습니다" 하는 거.
 
-072. WEN: We've seen that up close last summer at the ITC, and it's a lot less fun than television makes it look.
+072. WEN: We saw that up close last summer at the ITC, and it's a lot less fun than television makes it look.
     웬: 그거 지난여름에 ITC에서 가까이서 봤어요. 텔레비전에서 보는 것보다 훨씬 재미없어요.
 
 073. TYLER: Wait, they're cutting to a guy with a touchscreen. That's never good for anybody's blood pressure.
@@ -282,8 +282,8 @@
 089. SAM: That's because I told them I'd fire anyone who touched it, and I was joking, but they didn't think so.
     샘: 그거 내가 손대면 해고한다고 해서 그래요. 농담이었는데 그분들은 그렇게 안 받아들였어요.
 
-090. WEN: A year ago, if the truce ended, half our customers would have called. If it gets extended next week, maybe half of them would have left. Tonight, I don't think either one is true.
-    웬: 1년 전이었으면 휴전이 끝날 때 고객 절반이 전화했을 거예요. 다음 주에 연장되면 절반은 떠났을 거고요. 오늘 밤엔 둘 다 사실이 아니라고 생각해요.
+090. WEN: A year ago, if the truce had ended, half our customers would have called in a panic. If it had been extended, maybe half of them would have left. Tonight, I don't think either one is true.
+    웬: 1년 전이었으면 휴전이 끝났을 때 고객 절반이 허둥지둥 전화했을 거예요. 연장됐으면 절반은 떠났을 거고요. 오늘 밤엔 둘 다 아니라고 생각해요.
 
 091. GLORIA: That's what the hundred and twelve on my board is for, a hundred and twelve customers. Some came because they were scared, but most of them stayed for the motor.
     글로리아: 내 칠판의 112가 그래서 있는 거야, 고객 112곳. 일부는 겁나서 왔지만, 대부분은 모터 때문에 남았지.
@@ -300,10 +300,10 @@
 095. SAM: I'm not telling her that, Earl.
     샘: 그 말은 안 전해요, 얼.
 
-096. KAYLA: Sam! You're awake, of course you're awake. Are you at the plant, because I can hear a winding machine?
+096. KAYLA: Sam! You're awake, of course you're awake. Are you at the plant? I can hear a winding machine.
     케일라: 샘! 깨어 있네요, 당연히 깨어 있겠죠. 공장이에요? 권선기 소리가 들려요.
 
-097. SAM: I'm in the break room with third shift, so where are you?
+097. SAM: I'm in the break room with third shift. Where are you?
     샘: 3교대랑 휴게실에 있어요. 거긴 어디예요?
 
 098. KAYLA: The office in Washington, with eleven staffers, four laptops, and a vending machine that only takes exact change. My boss isn't on the ballot this year, so I'm watching everybody else's.
@@ -402,7 +402,7 @@
 129. SAM: I was looking at the board, the one that says "Our advantage expires: Nov. 2026," and it's November, Earl.
     샘: 칠판 보고 있었어요, "우리 우위는 만료된다: 2026년 11월"이라고 쓰인 거요. 근데 11월이에요, 얼.
 
-130. EARL: I can read, son. My phone buzzed a minute ago, because they called the House, and it flipped.
+130. EARL: I can read, son. My phone buzzed a minute ago. They called the House, and it flipped.
     얼: 나도 읽을 줄 알아, 얘야. 아까 폰 울렸는데, 하원 결과 나왔어. 뒤집혔대.
 
 131. SAM: Huh. So how do you feel about it, honestly?
@@ -429,8 +429,8 @@
 138. EARL: Then drink some goose coffee.
     얼: 그럼 거위 커피나 마셔.
 
-139. SAM: Two years ago, I told everybody we still had motors to ship. Tonight I sat here thinking we've got three hundred people and a hundred and twelve customers and a lawsuit against a Fortune 50 company. And a truce that ends in a week.
-    샘: 2년 전엔 다들한테 그래도 모터는 출하해야 한다고 했죠. 오늘 밤엔 여기 앉아서 생각했어요. 삼백 명, 고객 112곳, 포춘 50대 기업 상대 소송. 그리고 일주일 뒤에 끝나는 휴전.
+139. SAM: Two years ago, I told everybody we still had motors to ship. Tonight I sat here thinking we've got three hundred people, a hundred and twelve customers, and a lawsuit against a Fortune 50 company. And a truce that ends in a week.
+    샘: 2년 전엔 모두한테 그래도 모터는 출하해야 한다고 했죠. 오늘 밤엔 여기 앉아서 생각했어요. 삼백 명, 고객 112곳, 포춘 50대 기업 상대 소송. 그리고 일주일 뒤에 끝나는 휴전.
 
 140. EARL: And what did you decide?
     얼: 그래서 뭘 결정했는데?
@@ -441,7 +441,7 @@
 142. EARL: That's eleven words again, and Gloria will be proud of you.
     얼: 또 열한 단어네. 글로리아가 뿌듯해하겠다.
 
-143. SAM: You know what my dad says about Dayton? Two bike mechanics from here taught the world to fly, and nobody elected them, they just kept building.
+143. SAM: You know what my dad says about Dayton? Two bike mechanics from here taught the world to fly, and nobody elected them. They just kept building.
     샘: 아버지가 데이턴에 대해 하는 말 알죠? 여기 자전거 정비공 둘이 세상에 나는 법을 가르쳤는데, 아무도 그 사람들을 뽑아 주지 않았다. 그냥 계속 만들었을 뿐이다.
 
 144. EARL: He says that every time something goes wrong.

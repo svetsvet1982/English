@@ -24,7 +24,7 @@
 003. STAN: The Bengals are losing, which is how I know it's Sunday. Sit down, there's chili on the stove.
     스탠: 벵골스가 지고 있지. 그래서 일요일인 줄 알아. 앉아라. 스토브에 칠리 있다.
 
-004. SAM: You made chili, and did the doctor actually say you could eat chili?
+004. SAM: You made chili? Did the doctor actually say you could eat chili?
     샘: 칠리 만드셨어요? 의사가 칠리 드셔도 된다고 진짜 그랬어요?
 
 005. STAN: The doctor said a lot of things, and I listened to some of them.
@@ -90,7 +90,7 @@
 025. STAN: Finish your chili, and then you're going to drive me somewhere.
     스탠: 칠리 다 먹어라. 그다음에 나 어디 좀 데려다줘.
 
-026. SAM: Where, when it's Sunday night and everything's closed?
+026. SAM: Where? It's Sunday night, and everything's closed.
     샘: 어디요? 일요일 밤이라 다 문 닫았는데요.
 
 027. STAN: You know where I want to go.
@@ -120,7 +120,7 @@
 035. STAN: Because it's true about everything, except your motors. Your motors are good, and Earl says so.
     스탠: 다 맞는 말이니까. 네 모터만 빼고. 네 모터는 좋다. 얼이 그러더라.
 
-036. SAM: Earl said that, when he told me last week my motors were too quiet to trust?
+036. SAM: Earl said that? Last week he told me my motors were too quiet to trust.
     샘: 얼이 그랬어요? 지난주엔 제 모터가 너무 조용해서 못 믿겠다고 했는데?
 
 037. STAN: Earl said, and I'm quoting him, "The kid makes good motors, but he can't run a meeting to save his life."
@@ -132,7 +132,7 @@
 039. STAN: Get the keys and bring the chili. I'm not finished.
     스탠: 열쇠 챙겨라. 칠리도 가져오고. 아직 다 안 먹었다.
 
-040. SAM: You want to eat chili in my truck, when I just had it cleaned?
+040. SAM: You want to eat chili in my truck? I just had it cleaned.
     샘: 제 트럭에서 칠리를 드시겠다고요? 방금 세차했는데요?
 
 041. STAN: I ate lunch in a car for thirty-two years. Ten minutes in a truck won't kill me.
@@ -153,7 +153,7 @@
 046. SAM: Here we are. I'll leave the engine running so you stay warm.
     샘: 다 왔어요. 따뜻하시게 시동은 켜 둘게요.
 
-047. STAN: Look at that, they painted the sign, and it used to be blue, but now it's gray.
+047. STAN: Look at that, they painted the sign. It used to be blue, but now it's gray.
     스탠: 저것 봐라. 간판을 칠했네. 예전엔 파란색이었는데 이젠 회색이야.
 
 048. SAM: It's been a glass factory for years, Dad, mostly windshields.
@@ -162,7 +162,7 @@
 049. STAN: I know what it is, I can read. There are people working in there right now, on a Sunday night, and good for them.
     스탠: 뭔지 안다. 글 읽을 줄 알아. 일요일 밤인데 지금도 저 안에서 사람들이 일하네. 잘됐지.
 
-050. SAM: You really mean that, that you're not angry someone else owns it now?
+050. SAM: You really mean that? You're not angry that someone else owns it now?
     샘: 진심이에요? 다른 사람이 주인이 된 게 화나지 않으세요?
 
 051. STAN: Of course I mean it. Somebody has a job in there, and somebody's paying a mortgage because of that building. That's not nothing.
@@ -186,8 +186,8 @@
 057. STAN: It was two days before Christmas, two thousand eight, and everybody knew it was coming. The economy was falling apart, and the company was asking Washington for money. But knowing it's coming and seeing it are different things.
     스탠: 크리스마스 이틀 전이었다. 2008년. 다들 올 줄 알았어. 경제가 무너지고 회사가 워싱턴에 돈을 달라고 하던 때였으니까. 근데 올 줄 아는 거랑 직접 보는 건 다르더라.
 
-058. SAM: How did they tell you, was there a meeting, or a letter, or what?
-    샘: 어떻게 알렸어요? 회의를 했어요, 편지를 보냈어요?
+058. SAM: How did they tell you? Was there a meeting, or a letter, or what?
+    샘: 어떻게 알렸어요? 회의를 했어요, 편지를 보냈어요, 아니면 뭐였어요?
 
 059. STAN: They didn't, really. There was a meeting, and a man from Detroit read from a piece of paper. Then there was a memo on the board by the time clock. Production ends. Thank you for your service. Benefits information to follow.
     스탠: 사실 말해 준 것도 아니지. 회의가 있었고, 디트로이트에서 온 남자가 종이 한 장을 읽었어. 그다음엔 출퇴근 기록기 옆 게시판에 메모가 붙었고. 생산 종료. 그동안 수고하셨습니다. 복리후생 안내는 추후 공지.
@@ -195,13 +195,13 @@
 060. SAM: "Benefits information to follow."
     샘: "복리후생 안내는 추후 공지."
 
-061. STAN: That's the part I remember, that after thirty-two years, the last line was about paperwork.
+061. STAN: That's the part I remember. After thirty-two years, the last line was about paperwork.
     스탠: 그 부분이 기억나. 32년을 일했는데 마지막 줄이 서류 얘기였어.
 
 062. SAM: They closed Moraine with a memo.
     샘: 모레인을 메모 한 장으로 닫았네요.
 
-063. STAN: They closed Moraine with a memo, that's exactly right. It was two thousand people, more or less, and some of them were third generation, whose grandfathers worked there before it even made cars.
+063. STAN: They closed Moraine with a memo, that's exactly right. It was two thousand people, more or less, and some of them were third generation. Their grandfathers worked there before it even made cars.
     스탠: 메모 한 장으로 모레인을 닫았지. 딱 맞는 말이다. 이천 명쯤 됐어. 3대째인 사람들도 있었다. 할아버지들이 거기서 차를 만들기도 전부터 일했지.
 
 064. SAM: What happened to all those people after the memo?
@@ -247,7 +247,7 @@
     스탠: 내가 하는 말은, 네가 뭘 파는지 알라는 거다. 회사를 파는 거면 괜찮아. 근데 얼이랑 글로리아랑, 우리 모두보다 똑똑한 그 중국 아가씨를 파는 거라면—
 
 078. SAM: Her name is Wen, Dad, and she's been American longer than she was anything else.
-    샘: 웬이에요, 아버지. 이름이 웬이고, 그 사람은 다른 무엇이었던 시간보다 미국인이었던 시간이 더 길어요.
+    샘: 웬이에요, 아버지. 이름이 웬이고, 이제는 다른 어디 사람으로 산 세월보다 미국 사람으로 산 세월이 더 길어요.
 
 079. STAN: Wen, I'm sorry. If you sell them, then you'd better be able to look them in the eye at the grocery store for the next twenty years, and that's all.
     스탠: 웬. 미안하다. 그 사람들을 파는 거라면, 앞으로 20년 동안 장 보러 가서 그 사람들 눈을 똑바로 볼 수 있어야 한다. 그게 다야.
@@ -267,7 +267,7 @@
 084. SAM: Nina's contract came in on Friday, for five thousand hub motors by the end of March, with a thirty percent deposit in mid-January. It's the biggest order we've ever had, and I haven't signed it yet.
     샘: 니나 계약서가 금요일에 왔어. 3월 말까지 허브 모터 오천 개, 1월 중순에 계약금 30퍼센트. 우리가 받은 것 중에 제일 큰 주문인데, 아직 서명 안 했어.
 
-085. TYLER: Why not, when this is the thing we've been waiting for?
+085. TYLER: Why not? This is the thing we've been waiting for.
     타일러: 왜요? 우리가 기다리던 게 이거잖아요.
 
 086. SAM: Because before I sign it, I want to hear from the people who would actually have to build it. Earl, you go first.
@@ -279,7 +279,7 @@
 088. SAM: Realistically, how many people do we need for a second shift?
     샘: 현실적으로 2교대에 몇 명이나 필요해요?
 
-089. EARL: Twelve at least, which is six winders, four on assembly, one on testing, and one person to keep the other eleven from doing something stupid.
+089. EARL: Twelve at least: six winders, four on assembly, one on testing, and one person to keep the other eleven from doing something stupid.
     얼: 최소 열둘. 권선 여섯, 조립 넷, 테스트 하나, 그리고 나머지 열한 명이 바보짓 못 하게 지키는 사람 하나.
 
 090. TYLER: That last one's you, right, Earl?
@@ -318,13 +318,13 @@
 101. WEN: Brenda is sick, Earl, and if Brenda breaks in January, we lose two weeks. We need a third machine, and a new one takes ten weeks to arrive from Germany.
     웬: 브렌다는 아파요, 얼. 브렌다가 1월에 고장 나면 2주를 날려요. 세 번째 기계가 필요한데, 새 걸 독일에서 들여오려면 10주 걸려요.
 
-102. SAM: Can we buy a used one, since somebody in Michigan must be selling one?
+102. SAM: Can we buy a used one? Somebody in Michigan must be selling one.
     샘: 중고로 살 수는 없어요? 미시간 어딘가에 파는 사람이 있을 텐데.
 
 103. WEN: Maybe, and I'll look, but I want to say something clearly so nobody is surprised later. This plan works only if nothing goes wrong, and in my experience, something always goes wrong.
     웬: 아마도요. 찾아볼게요. 근데 나중에 아무도 놀라지 않게 분명히 말해 둘게요. 이 계획은 아무 문제도 안 생겨야만 돼요. 그리고 제 경험상 문제는 늘 생겨요.
 
-104. SAM: Noted, and Gloria, what about you?
+104. SAM: Noted. Gloria, what about you?
     샘: 알겠어요. 글로리아는요?
 
 105. GLORIA: You all saw the board, and it says nine weeks. If we take this order, we'll spend about one point one million on materials before Nina pays us a dime, which means we need the bank, and the bank will want collateral.
@@ -381,8 +381,8 @@
 122. EARL: Stan ate chili in your truck? That man has no fear. Did he spill it?
     얼: 스탠 형님이 네 트럭에서 칠리를 먹었다고? 그 양반 겁이 없네. 흘렸어?
 
-123. SAM: He did, and he spilled some, and he blamed the truck, but he said something that stuck with me: "Know what you're selling."
-    샘: 드셨고, 좀 흘리셨고, 트럭 탓을 하셨지. 근데 마음에 남는 말을 하셨어. "네가 뭘 파는지 알아라."
+123. SAM: He did spill some, and he blamed the truck. But he said something that stuck with me: "Know what you're selling."
+    샘: 좀 흘리시고는 트럭 탓을 하셨지. 근데 마음에 남는 말을 하셨어. "네가 뭘 파는지 알아라."
 
 124. GLORIA: Meaning what, exactly? Your father says a lot of things.
     글로리아: 그게 정확히 무슨 뜻이야? 너희 아버지는 말씀을 많이 하시잖아.
@@ -402,7 +402,7 @@
 129. GLORIA: Sam, I support you. But you understand that if this goes wrong, it goes wrong for good. There's no second Calloway offer waiting if we run out of cash in February.
     글로리아: 샘, 난 널 지지해. 근데 이게 잘못되면 영영 잘못되는 거라는 건 알아 둬. 2월에 현금 떨어지면 캘러웨이가 두 번째 제안 들고 기다리고 있진 않아.
 
-130. SAM: I understand, but actually, I think there might be another offer, only it'll be smaller, and meaner.
+130. SAM: I understand. But actually, I think there might be another offer. It'll just be smaller, and meaner.
     샘: 알아요. 근데 사실 다른 제안이 올 수도 있을 것 같아요. 다만 더 작고 더 고약하겠죠.
 
 131. EARL: Then let's make sure we don't need it.
@@ -424,7 +424,7 @@
     샘: 방금 계약서에 서명했어요. 3월 말까지 모터 오천 개.
 
 137. NINA: Oh my God, Sam, you have no idea how much I needed that.
-    니나: 세상에. 세상에, 샘. 그게 얼마나 필요했는지 몰라요.
+    니나: 세상에, 샘. 그게 얼마나 필요했는지 몰라요.
 
 138. SAM: I have some idea. We're about to hire twelve people and buy a machine from Germany.
     샘: 조금은 알아요. 우리 이제 열두 명 뽑고 독일에서 기계 사야 하거든요.
@@ -432,7 +432,7 @@
 139. NINA: You should come to Brooklyn and see the shop and meet the riders. If you're going to build motors for them, you should see how they actually use them.
     니나: 브루클린에 와요. 매장도 보고 라이더들도 만나요. 그 사람들 모터를 만들 거면 실제로 어떻게 쓰는지 봐야죠.
 
-140. SAM: That's a good idea, actually. I should see it with my own eyes, so how about next week?
+140. SAM: That's a good idea, actually. I should see it with my own eyes. How about next week?
     샘: 사실 좋은 생각이네요. 제 눈으로 봐야죠. 다음 주 어때요?
 
 141. NINA: Thursday works. Bring good shoes, because my riders work twelve hours a day, and they'll want to see if you can keep up.

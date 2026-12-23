@@ -15,8 +15,8 @@
 
 ## 대본
 
-001. ANNIKA: Dr. Liu, good morning, or good afternoon for me. Thank you for taking my call so early, when I know it's seven in Ohio.
-    아니카: 리우 박사님, 좋은 아침이에요. 저한텐 좋은 오후고요. 오하이오는 일곱 시인 거 아는데, 이렇게 일찍 전화 받아 주셔서 감사해요.
+001. ANNIKA: Dr. Liu, good morning, or good afternoon for me. Thank you for taking my call so early. I know it's seven in Ohio.
+    아니카: 리우 박사님, 좋은 아침이에요. 저한텐 좋은 오후고요. 이렇게 일찍 전화 받아 주셔서 감사해요. 오하이오는 일곱 시인 거 알아요.
 
 002. WEN: I've been awake since four, so it's fine. How did you get my number, Ms. Vogel?
     웬: 네 시부터 깨어 있었으니까 괜찮아요. 제 번호는 어떻게 아셨어요, 포겔 씨?
@@ -33,8 +33,8 @@
 006. WEN: Brandt Antriebstechnik in Stuttgart, which makes motors for factories, and very good ones.
     웬: 슈투트가르트의 브란트 안트립스테크닉이요. 공장용 모터를 만드는 곳이죠. 아주 좋은 거요.
 
-007. ANNIKA: Very good ones that use rare-earth magnets from China, which, as you know, is no longer a comfortable sentence. We need someone who can build without them, and of maybe five such people in the world, you are the best.
-    아니카: 중국산 희토류 자석을 쓰는 아주 좋은 모터죠. 아시다시피 이제 편한 문장이 아니에요. 그거 없이 만들 수 있는 사람이 필요한데, 세상에 다섯 명쯤 있는 그런 사람 중 박사님이 최고예요.
+007. ANNIKA: Very good ones that use rare-earth magnets from China, which, as you know, is no longer a comfortable sentence. We need someone who can build without them. There are maybe five such people in the world, and you are the best.
+    아니카: 중국산 희토류 자석을 쓰는 아주 좋은 모터죠. 아시다시피 이제 편한 문장이 아니에요. 그거 없이 만들 수 있는 사람이 필요해요. 세상에 그런 사람이 다섯 명쯤 있는데, 박사님이 최고예요.
 
 008. WEN: But the truce paused the controls for a year.
     웬: 근데 휴전으로 통제가 1년 유예됐잖아요.
@@ -69,7 +69,7 @@
 018. WEN: You've done your research, more than most people who call me.
     웬: 조사를 많이 하셨네요. 저한테 전화하는 사람들 대부분보다 더요.
 
-019. ANNIKA: I'm German. Dr. Liu, I don't need an answer today, since the offer is open until the end of March. But I'll tell you one thing honestly, I don't think your country deserves you right now.
+019. ANNIKA: I'm German. Dr. Liu, I don't need an answer today, since the offer is open until the end of March. But I'll tell you one thing honestly: I don't think your country deserves you right now.
     아니카: 독일 사람이니까요. 리우 박사님, 오늘 답 안 주셔도 돼요. 제안은 3월 말까지 유효해요. 다만 솔직히 하나만 말씀드릴게요. 지금 박사님 나라는 박사님을 가질 자격이 없는 것 같아요.
 
 020. WEN: And which country do you mean?
@@ -81,14 +81,14 @@
 022. LILY: Dr. Liu? Hi, sorry, I'm not supposed to be here. Gloria made me promise to just leave this at the door and run.
     릴리: 리우 박사님? 안녕하세요, 죄송해요. 여기 오면 안 되는데, 글로리아 아줌마가 이거 문 앞에 두고 그냥 도망가라고 약속하게 했어요.
 
-023. WEN: Lily, it's seven thirty in the morning, what is that?
+023. WEN: Lily, it's seven thirty in the morning. What is that?
     웬: 릴리, 아침 일곱 시 반이에요. 그게 뭐예요?
 
 024. LILY: It's chili. Gloria says to tell you it's not soup, and she said you'd understand.
     릴리: 칠리요. 수프 아니라고 전하래요. 박사님은 이해하실 거래요.
 
 025. WEN: I understand. Come inside, it's cold, and you can't run in this weather.
-    웬: 이해해요. 들어와요. 추워서 이런 날씨엔 못 뛰어요.
+    웬: 이해해요. 들어와요. 추운데 이런 날씨에 뛰면 안 돼요.
 
 026. LILY: Are you okay? Everybody's worried, and Earl fixed the coffee machine twice yesterday when it wasn't even broken.
     릴리: 괜찮으세요? 다들 걱정해요. 얼 아저씨는 어제 고장 나지도 않은 커피 머신을 두 번이나 고쳤어요.
@@ -126,7 +126,7 @@
 037. WEN: Do you miss the code, even a little bit?
     웬: 코딩이 그립진 않아요? 조금이라도?
 
-038. LILY: Sometimes, but the robot doesn't care who wrote it, it just cares that it works.
+038. LILY: Sometimes, but the robot doesn't care who wrote it. It just cares that it works.
     릴리: 가끔요. 근데 로봇은 누가 썼는지 신경 안 써요. 작동하는지만 신경 쓰죠.
 
 039. WEN: That sounds like physics.
@@ -165,7 +165,7 @@
 050. WEN: She got it right, and she also heard my phone call this morning.
     웬: 제대로 전했네요. 오늘 아침 제 통화도 들었어요.
 
-051. SAM: She told me there was a call, but she wouldn't say what, she just said, "Dad, you need to be nice to her, like, really nice."
+051. SAM: She told me there was a call, but she wouldn't say what. She just said, "Dad, you need to be nice to her, like, really nice."
     샘: 통화가 있었다고는 했는데 뭔지는 말 안 하더라. 그냥 "아빠, 박사님한테 잘해야 해. 진짜 잘해야 해" 그러더라고.
 
 052. WEN: A German company offered me a job as Chief Technology Officer in Stuttgart, with three hundred and twenty thousand euros, forty engineers, and no fences.
@@ -180,14 +180,14 @@
 055. SAM: Are you going to take it? You can tell me the truth.
     샘: 받을 거야? 솔직하게 말해도 돼.
 
-056. WEN: Before I answer, I want to read what you wrote, since Gloria said you wrote something, in writing.
-    웬: 대답하기 전에 샘이 쓴 걸 읽고 싶어요. 글로리아가 샘이 뭘 썼다던데요. 서면으로.
+056. WEN: Before I answer, I want to read what you wrote. Gloria said you put something in writing.
+    웬: 대답하기 전에 샘이 쓴 걸 읽고 싶어요. 글로리아가 그러던데요, 샘이 뭘 글로 써 놨다고.
 
 057. SAM: Gloria has a big mouth.
     샘: 글로리아는 입이 너무 가벼워.
 
-058. WEN: Gloria has a good mouth, now give it to me.
-    웬: 글로리아는 입이 좋은 거예요. 주세요.
+058. WEN: Gloria has a good mouth. Now give it to me.
+    웬: 글로리아는 입이 좋은 거예요. 이제 주세요.
 
 059. SAM: It's not very good. I'm not a writer, and I wrote it four times.
     샘: 잘 쓴 건 아니야. 난 글 쓰는 사람이 아니라서 네 번이나 다시 썼어.
@@ -232,7 +232,7 @@
     샘: 기억해요. 그날 밤에 적어 뒀어요.
 
 073. WEN: For seventeen years, what I've done every day is here, in Ohio. I've paid taxes here and voted in zero elections, because I can't. I've watched the Bengals lose with Earl, because he makes me.
-    웬: 17년 동안 제가 매일 한 건 여기 오하이오에서였어요. 세금을 냈고, 선거는 한 번도 못 했어요, 할 수 없으니까. 얼이랑 벵골스 지는 것도 봤어요, 억지로 보게 하니까.
+    웬: 17년 동안 제가 매일 한 일은 여기 오하이오에 있어요. 여기서 세금을 냈고, 투표는 한 번도 못 했어요, 할 수 없으니까. 얼이랑 벵골스 지는 것도 봤어요, 억지로 보게 하니까.
 
 074. SAM: He makes everybody watch.
     샘: 형님은 다들 억지로 보게 해.
@@ -243,7 +243,7 @@
 076. SAM: So does that mean you're staying?
     샘: 그럼 남는다는 거야?
 
-077. WEN: I didn't say that, I said I know which one is true. Staying is a different question, because staying means I accept the window.
+077. WEN: I didn't say that. I said I know which one is true. Staying is a different question, because staying means I accept the window.
     웬: 그렇게 말 안 했어요. 어느 게 진짜인지 안다고 했죠. 남는 건 다른 문제예요. 남는다는 건 그 창문을 받아들인다는 뜻이니까요.
 
 078. SAM: What if there's another way? What if you didn't have to stay outside the window forever?
@@ -264,7 +264,7 @@
 083. WEN: The last page is the signature, and the oath comes later. When you become American, you promise to give up loyalty to every other country. China doesn't allow two citizenships, so if I sign, I stop being Chinese.
     웬: 마지막 장은 서명이에요. 선서는 나중이고요. 미국인이 되면 다른 모든 나라에 대한 충성을 포기한다고 약속해요. 중국은 이중국적을 허용 안 하니까, 서명하면 전 중국인이 아니게 돼요.
 
-084. SAM: I didn't know that, I honestly never thought about it.
+084. SAM: I didn't know that. I honestly never thought about it.
     샘: 그건 몰랐어요. 솔직히 한 번도 생각해 본 적이 없어요.
 
 085. WEN: Most Americans don't. For you it's a form, but for me it's my father's passport and my passport becoming different colors. When I visit him in the city where I was born, I'll need a visa.
@@ -285,7 +285,7 @@
 090. SAM: Okay, quick, who wrote the Declaration of Independence?
     샘: 좋아요, 빨리. 독립선언서는 누가 썼어요?
 
-091. WEN: Thomas Jefferson, but that's an easy one, so ask me a hard one.
+091. WEN: Thomas Jefferson. But that's an easy one, so ask me a hard one.
     웬: 토머스 제퍼슨. 그건 쉬운 거고요. 어려운 거 물어봐요.
 
 092. SAM: I don't know any hard ones.
@@ -309,22 +309,22 @@
 098. SAM: Gloria told you about that?
     샘: 글로리아가 그것도 말했어요?
 
-099. WEN: Gloria tells me everything. Eat your pie, you're paying for mine too.
+099. WEN: Gloria tells me everything. Eat your pie. You're paying for mine too.
     웬: 글로리아는 다 말해 줘요. 파이 드세요. 제 것도 샘이 계산하는 거예요.
 
 100. DONNA: She ate it this time, the whole slice, so mark the calendar.
     도나: 이번엔 먹었네. 한 조각 통째로. 달력에 표시해야겠어.
 
-101. MR. LIU: Xiao Wen, you look tired, are you eating? You always forget to eat when you're working.
+101. MR. LIU: Xiao Wen, you look tired. Are you eating? You always forget to eat when you're working.
     리우 씨: 샤오원, 피곤해 보이는구나. 밥은 먹니? 일할 땐 늘 밥 먹는 걸 잊잖니.
 
-102. WEN: I ate pie today, Dad, a whole slice. And chili too, Gloria sent chili.
+102. WEN: I ate pie today, Dad, a whole slice. And chili too, because Gloria sent some.
     웬: 오늘 파이 먹었어요, 아빠. 한 조각 통째로요. 칠리도요. 글로리아가 보내 줬어요.
 
-103. MR. LIU: Pie is not food, but chili, maybe. Tell Gloria thank you. What's wrong? It's ten on Saturday morning here, and you never call on Saturday morning, you call on Sunday night.
+103. MR. LIU: Pie is not food, but chili, maybe. Tell Gloria thank you. What's wrong? It's ten on Saturday morning here, and you never call on Saturday morning. You call on Sunday night.
     리우 씨: 파이는 밥이 아니야. 칠리는 몰라도. 글로리아한테 고맙다고 전해라. 무슨 일이니? 여긴 토요일 아침 열 시다. 넌 토요일 아침엔 전화 안 하잖니. 일요일 밤에 하지.
 
-104. WEN: Something happened at work, and I can't see part of my own work anymore because I'm Chinese.
+104. WEN: Something happened at work. I can't see part of my own work anymore, because I'm Chinese.
     웬: 회사에서 일이 있었어요. 제가 중국인이라서 제 일의 일부를 더 이상 볼 수 없게 됐어요.
 
 105. MR. LIU: Because you're Chinese, or because you're from here?
@@ -363,19 +363,19 @@
 116. WEN: On paper, yes, but I'd need a visa to come home and see you.
     웬: 서류상으로요. 근데 집에 와서 아빠 보려면 비자가 필요해요.
 
-117. MR. LIU: Then you'll get a visa, people get visas. Xiao Wen, listen to me. When your mother died, you were in Ohio writing your thesis, and you didn't come home because you were afraid they wouldn't let you back in.
-    리우 씨: 그럼 비자 받으면 되지. 다들 받는다. 샤오원, 내 말 들어라. 네 엄마가 죽었을 때 넌 오하이오에서 논문을 쓰고 있었지. 다시 못 들어갈까 봐 집에 못 왔고.
+117. MR. LIU: Then you'll get a visa. People get visas. Xiao Wen, listen to me. When your mother died, you were in Ohio writing your thesis, and you didn't come home because you were afraid they wouldn't let you back in.
+    리우 씨: 그럼 비자 받으면 되지. 다들 받는다. 샤오원, 내 말 들어라. 네 엄마가 세상을 떠났을 때 넌 오하이오에서 논문을 쓰고 있었지. 다시 못 들어갈까 봐 집에 못 왔고.
 
 118. WEN: I remember, and I still think about it almost every week.
     웬: 기억해요. 아직도 거의 매주 생각해요.
 
-119. MR. LIU: I know you do, and I didn't blame you then, and I don't now. A passport is a piece of paper that decides where you can stand, but it doesn't decide who you are, and your mother would say the same thing.
+119. MR. LIU: I know you do. I didn't blame you then, and I don't now. A passport is a piece of paper that decides where you can stand, but it doesn't decide who you are. Your mother would say the same thing.
     리우 씨: 알지. 그때도 널 탓하지 않았고, 지금도 안 탓한다. 여권은 종이 한 장이야. 네가 어디 설 수 있는지는 정하지만, 네가 누군지는 못 정해. 네 엄마도 똑같이 말했을 거다.
 
 120. WEN: So you think I should do it?
     웬: 그럼 하라는 거예요?
 
-121. MR. LIU: I think you already decided, and you called me so I could give you permission, just like at seven years old with the bicycle.
+121. MR. LIU: I think you already decided, and you called me so I could give you permission, just like you did with the bicycle when you were seven.
     리우 씨: 넌 이미 정했다고 본다. 내가 허락해 주라고 전화한 거지. 일곱 살 때 자전거 때도 그랬잖니.
 
 122. WEN: Are you giving me permission?
@@ -390,13 +390,13 @@
 125. MR. LIU: See it through. And eat real food, because pie is not food.
     리우 씨: 끝까지 해내라. 그리고 진짜 밥을 먹어. 파이는 밥이 아니야.
 
-126. GLORIA: Wen? It's eleven at night, what are you doing here? You don't have your badge, so I had to let you in.
+126. GLORIA: Wen? It's eleven at night. What are you doing here? You don't have your badge, so I had to let you in.
     글로리아: 웬? 밤 열한 시야. 여기서 뭐 해? 출입증이 없어서 내가 문 열어 줬잖아.
 
 127. WEN: That's why I came. My badge is in my desk drawer, and I want it back.
     웬: 그래서 왔어요. 출입증이 책상 서랍에 있는데, 되찾고 싶어서요.
 
-128. GLORIA: It's right here, I've been keeping it in my pocket since Tuesday. Don't tell Earl, he thinks I'm made of stone.
+128. GLORIA: It's right here. I've been keeping it in my pocket since Tuesday. Don't tell Earl, because he thinks I'm made of stone.
     글로리아: 여기 있어. 화요일부터 내 주머니에 넣고 다녔어. 얼한텐 말하지 마. 내가 돌로 만든 줄 알거든.
 
 129. WEN: Thank you, Gloria. Is Sam still here tonight?
@@ -414,14 +414,14 @@
 133. GLORIA: Two documents, okay, so sit down, both of you, while I get my glasses.
     글로리아: 서류 두 장이라. 둘 다 앉아. 안경 가져올게.
 
-134. WEN: The first one is the waiver request to the Army, which I wrote myself, with every trip to China since 2008, every phone number in my contacts with a Chinese country code, my father's address, my aunt's, and my two classmates.
-    웬: 첫 번째는 육군에 내는 웨이버 요청서예요. 제가 직접 썼어요. 2008년 이후 중국 방문 전부, 연락처 중 중국 국가번호 붙은 번호 전부, 아버지 주소, 고모 주소, 동창 두 명까지요.
+134. WEN: The first one is the waiver request to the Army, which I wrote myself, with every trip to China since 2008, every phone number in my contacts with a Chinese country code, my father's address, my aunt's, and my two classmates'.
+    웬: 첫 번째는 육군에 내는 웨이버 요청서예요. 제가 직접 썼어요. 2008년 이후 중국 방문 전부, 연락처 중 중국 국가번호 붙은 번호 전부, 아버지 주소, 고모 주소, 동창 두 명 주소까지요.
 
 135. GLORIA: That's a lot of honesty for one form.
     글로리아: 서류 한 장에 담기엔 솔직함이 엄청나네.
 
 136. WEN: I told Sam that if they say no, they say no to the truth. The company needs to sign it, so Sam, sign here.
-    웬: 샘한테 말했어요. 거절한다면 진실에 대해 거절하라고요. 회사가 서명해야 해요. 샘, 여기 서명하세요.
+    웬: 샘한테 말했어요. 거절한다면 진실을 다 보고 거절하게 하라고요. 회사가 서명해야 해요. 샘, 여기 서명하세요.
 
 137. SAM: Signed, and what's the second one?
     샘: 서명했어. 두 번째는 뭐야?
@@ -432,10 +432,10 @@
 139. GLORIA: Oh, baby, look at you.
     글로리아: 아이고, 얘야.
 
-140. WEN: Don't cry, Gloria, you're made of stone, remember?
+140. WEN: Don't cry, Gloria. You're made of stone, remember?
     웬: 울지 마요, 글로리아. 돌로 만들어졌다면서요.
 
-141. GLORIA: I'm not crying, my glasses are just dirty.
+141. GLORIA: I'm not crying. My glasses are just dirty.
     글로리아: 안 울어. 안경이 더러운 거야.
 
 142. SAM: Wen, are you sure, after what you said at Lou's about your father and about being Chinese?
@@ -444,16 +444,16 @@
 143. WEN: I talked to my father, and he gave me his blessing. He also told me to eat real food, so tomorrow I'm eating real food.
     웬: 아버지랑 얘기했어요. 축복해 주셨어요. 진짜 밥 먹으라고도 하셔서, 내일은 진짜 밥 먹을 거예요.
 
-144. SAM: And what about Germany, what are you going to tell Annika?
+144. SAM: And what about Germany? What are you going to tell Annika?
     샘: 그럼 독일은? 아니카한테 뭐라고 할 거야?
 
-145. WEN: I'll write to Annika on Monday and say thank you, and not now. She said the offer's open until March. I'm not going to use it as a weapon, but I won't pretend it doesn't exist.
+145. WEN: I'll write to Annika on Monday and say thank you, but not now. She said the offer's open until March. I'm not going to use it as a weapon, but I won't pretend it doesn't exist.
     웬: 월요일에 아니카한테 쓸게요. 고맙지만 지금은 아니라고요. 제안은 3월까지 유효하대요. 무기로 쓰진 않겠지만, 없는 척도 안 할 거예요.
 
 146. SAM: That's fair, Wen, that's more than fair.
     샘: 공평하네, 웬. 공평하고도 남아.
 
-147. WEN: I want you to know that I'm not doing this for the Army or for the drone, I'm doing it because it's my home too, and I'm tired of standing outside the window of my own home.
+147. WEN: I want you to know that I'm not doing this for the Army or for the drone. I'm doing it because it's my home too, and I'm tired of standing outside the window of my own home.
     웬: 알아 두세요. 육군이나 드론 때문에 하는 게 아니에요. 여기도 제 집이라서 하는 거예요. 제 집 창문 밖에 서 있는 게 지겨워요.
 
 148. GLORIA: Sign it, then, before I get more glasses dirty.
@@ -462,7 +462,7 @@
 149. WEN: Signed. Eleven twenty-one p.m., December fifth. Write that on your board, Gloria.
     웬: 서명했어요. 12월 5일, 밤 11시 21분. 칠판에 써 두세요, 글로리아.
 
-150. SAM: Welcome back, Wen, Betsy's waiting for you Monday at seven a.m. What spins?
+150. SAM: Welcome back, Wen. Betsy's waiting for you Monday at seven a.m. What spins?
     샘: 웬, 돌아온 거 환영해. 월요일 아침 일곱 시, 베치가 기다려. 뭐 돌리지?
 
 ---

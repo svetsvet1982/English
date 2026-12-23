@@ -24,8 +24,8 @@
 003. MINJUN: Sam! Tyler! Sunbae! I have a proper visa this time, look, look, look, it's stamped, signed, and everything.
     민준: 샘! 타일러! 선배! 이번엔 제대로 된 비자예요. 보세요, 보세요, 보세요. 도장, 서명, 다 있어요.
 
-004. WEN: Min-jun, put it away before you drop it, you always drop things.
-    웬: 민준 씨, 떨어뜨리기 전에 넣어요. 민준 씨는 물건 떨어뜨리잖아요.
+004. WEN: Min-jun, put it away before you drop it. You always drop things.
+    웬: 민준 씨, 떨어뜨리기 전에 넣어요. 민준 씨는 늘 물건을 떨어뜨리잖아요.
 
 005. MINJUN: That was one time, four samples, one time, back in 2011, and Sunbae, you will never let me forget it.
     민준: 한 번이요. 샘플 네 개, 딱 한 번, 2011년에. 선배는 평생 못 잊게 하실 거죠.
@@ -48,7 +48,7 @@
 011. SAM: Wait, that's all he said?
     샘: 잠깐, 그게 다예요?
 
-012. MINJUN: That's it, after two months of paperwork, two lawyers, and one interview at the embassy, it ended with six words, and I almost cried at the baggage carousel.
+012. MINJUN: That's it. After two months of paperwork, two lawyers, and one interview at the embassy, it ended with six words, and I almost cried at the baggage carousel.
     민준: 그게 다예요. 두 달 동안의 서류, 변호사 둘, 대사관 인터뷰 한 번 끝에 여섯 단어로 끝났어요. 수하물 벨트 앞에서 거의 울 뻔했어요.
 
 013. TYLER: What does an L-one actually mean, Min-jun?
@@ -145,7 +145,7 @@
     웬: 뭐라고 써 있었어요, 민준 씨?
 
 044. MINJUN: Mostly about the Bengals. But at the end, it said, "YOU CAME TO BUILD. THAT'S NOT A CRIME. COME BACK AND BUILD."
-    민준: 대부분 벵골스 얘기였어요. 근데 마지막에 이렇게 써 있었어요. "당신은 지으러 왔어. 그건 범죄가 아니야. 돌아와서 지어."
+    민준: 대부분 벵골스 얘기였어요. 근데 마지막에 이렇게 써 있었어요. "넌 지으러 왔어. 그건 범죄가 아니야. 돌아와서 지어."
 
 045. SAM: Then let's go eat with him.
     샘: 그럼 가서 같이 밥 먹어요.
@@ -162,7 +162,7 @@
 049. MINJUN: Excuse me, Donna, is this a bird or a building? Because in Korea, we don't eat a bird this big.
     민준: 실례지만, 도나 씨, 이게 새예요, 건물이에요? 한국에선 이렇게 큰 새는 안 먹어요.
 
-050. DONNA: Sweetheart, in Ohio, this is a small one. You must be Min-jun, since Earl hasn't shut up about you for two months.
+050. DONNA: Sweetheart, in Ohio, this is a small one. You must be Min-jun. Earl hasn't shut up about you for two months.
     도나: 얘, 오하이오에선 이게 작은 거야. 네가 민준이구나. 얼이 두 달 동안 네 얘기만 했어.
 
 051. EARL: I said two things about him, maybe three.
@@ -303,11 +303,11 @@
 096. MINJUN: It's cold out here. You really came out to the parking lot to talk business on Thanksgiving?
     민준: 밖은 춥네요. 추수감사절에 일 얘기 하려고 주차장까지 나오신 거예요?
 
-097. SAM: Erin would kill me if I did it inside, and she'll be here in twenty minutes. So, Georgia, and tell me the truth, is Daesung still in?
+097. SAM: Erin would kill me if I did it inside, and she'll be here in twenty minutes. So, Georgia. Tell me the truth, is Daesung still in?
     샘: 안에서 하면 에린이 날 죽일 거예요. 20분 뒤면 와요. 그래서, 조지아요. 솔직하게 말해 줘요. 대성은 아직 하는 거예요?
 
-098. MINJUN: President Park asked me the same question about you, "Is Ferrox still in?" because after the raid, some people in Ulsan said, "America is too risky. Build in Mexico. Build in Vietnam."
-    민준: 박 대표님이 Ferrox에 대해 똑같이 물으셨어요. "Ferrox는 아직 하는 건가?" 단속 이후 울산의 몇몇은 "미국은 너무 위험하다. 멕시코에 지어라. 베트남에 지어라" 했거든요.
+098. MINJUN: President Park asked me the same question about you: "Is Ferrox still in?" After the raid, some people in Ulsan said, "America is too risky. Build in Mexico. Build in Vietnam."
+    민준: 박 대표님도 페록스에 대해 똑같이 물으셨어요. "페록스는 아직 하는 건가?" 단속 이후 울산의 몇몇은 "미국은 너무 위험하다. 멕시코에 지어라. 베트남에 지어라" 했거든요.
 
 099. SAM: And what did President Park say?
     샘: 그럼 박 대표님은 뭐라고 했어요?
@@ -318,7 +318,7 @@
 101. SAM: So that means you're in.
     샘: 그럼 하는 거네요.
 
-102. MINJUN: We're in, but with changes. Every Korean engineer gets the right visa before they fly, with no shortcuts. It's slower and it costs more, and we hire more local people in Georgia and train them.
+102. MINJUN: We're in, but with changes. Every Korean engineer gets the right visa before they fly, with no shortcuts. It's slower and it costs more. And we'll hire more local people in Georgia and train them.
     민준: 해요. 근데 바뀐 게 있어요. 한국 엔지니어는 전부 비행기 타기 전에 맞는 비자를 받아요. 편법은 없어요. 더 느리고 돈도 더 들죠. 그리고 조지아에서 현지 사람을 더 뽑아서 교육할 거예요.
 
 103. SAM: Good, that's what we want too. So when can the line start?
@@ -328,7 +328,7 @@
     민준: 봄쯤이요. 기계들이 아직 건물 안에 비닐 덮고 기다리고 있어요. 주인 기다리는 개처럼요.
 
 105. SAM: There's one more thing I have to tell you. Somebody from the government offered us fifty million dollars last week.
-    샘: 하나 더 말해야 할 게 있어요. 지난주에 정부에서 누가 5,000만 달러를 제안했어요.
+    샘: 하나 더 말해야 할 게 있어요. 지난주에 정부에서 누가 5천만 달러를 제안했어요.
 
 106. MINJUN: Fifty million, Sam, that's amazing. That's bigger than our whole Georgia budget.
     민준: 5천만이요, 샘, 대단하네요. 우리 조지아 예산 전체보다 커요.
@@ -384,14 +384,14 @@
 123. SAM: Deal, and I'll make it a whole case of it.
     샘: 좋아요. 한 상자로 보낼게요.
 
-124. MINJUN: Sam, one more thing. It's a fresh start, okay? No more apologizing, we start again the right way.
+124. MINJUN: Sam, one more thing. It's a fresh start, okay? No more apologizing. We start again, the right way.
     민준: 샘, 하나 더요. 새 출발이에요, 알았죠? 더는 사과하지 마세요. 다시 시작해요, 제대로요.
 
 125. SAM: A fresh start, and the right way this time.
     샘: 새 출발. 이번엔 제대로.
 
 126. ERIN: Is there any dark meat left, or did Earl eat it all?
-    에린: 다리살 남았어, 아니면 얼이 다 먹었어?
+    에린: 다리 살 남았어, 아니면 얼이 다 먹었어?
 
 127. LILY: Mom! We saved you a whole plate, and Donna hid it behind the register.
     릴리: 엄마! 한 접시 통째로 남겨 놨어. 도나 아줌마가 계산대 뒤에 숨겨 놨어.
@@ -429,10 +429,10 @@
 138. ERIN: I'm still here. I'm tired, but I'm here, so ask me again at Christmas.
     에린: 아직 여기 있어. 피곤하지만 여기 있어. 크리스마스에 다시 물어봐.
 
-139. LILY: Mom, I'm thankful you're both here, that's mine. I didn't say it at the table because Grandpa was crying.
+139. LILY: Mom, I'm thankful you're both here. That's mine. I didn't say it at the table because Grandpa was crying.
     릴리: 엄마, 난 두 사람 다 여기 있어서 감사해. 그게 내 거야. 할아버지가 울고 계셔서 테이블에선 말 안 했어.
 
-140. SAM: Grandpa wasn't crying, he just had gravy in his eye.
+140. SAM: Grandpa wasn't crying. He just had gravy in his eye.
     샘: 할아버지 안 우셨어. 눈에 그레이비가 들어갔을 뿐이야.
 
 141. ERIN: Sure he did. I wanted to say hi to Wen, so where is she?
@@ -457,7 +457,7 @@
     에린: 난 환자 분류가 직업이야, 샘.
 
 148. SAM: My phone. It's Rhonda. On Thanksgiving. "Sam. Did you read section nine of the Halcyon data agreement? Call me Monday, first thing. Don't let Wen open the files until we talk."
-    샘: 폰. 론다야. 추수감사절에. "샘. 헬시온 자료 약정 9조 읽었어? 월요일 아침에 바로 전화해. 우리 얘기하기 전까지 웬이 파일 못 열게 해."
+    샘: 폰이네. 론다야. 추수감사절에. "샘, 할시온 자료 약정 9조 읽었어요? 월요일 아침에 바로 전화 줘요. 우리 얘기하기 전까지 웬이 파일 못 열게 해요."
 
 149. ERIN: What's section nine, Sam?
     에린: 9조가 뭔데, 샘?
@@ -493,4 +493,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 6화 Deemed Export. 헬시온 자료 약정 9조: "Access limited to U.S. citizens." 컨설턴트는 "간주 수출" 문제라고 하고, Ben은 법을 펼쳐 놓고 고개를 젓는다. 그리고 회사 역사상 최악의 대화. Wen: "I designed it, Sam. Every line."
+- 6화 Deemed Export. 할시온 자료 약정 9조: "Access limited to U.S. citizens." 컨설턴트는 "간주 수출" 문제라고 하고, Ben은 법을 펼쳐 놓고 고개를 젓는다. 그리고 회사 역사상 최악의 대화. Wen: "I designed it, Sam. Every line."

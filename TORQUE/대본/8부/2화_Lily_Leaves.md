@@ -196,7 +196,7 @@
     릴리: 아빠, 진지한 거 하나 물어봐도 돼? 아빠가 싫어할 거긴 한데.
 
 061. SAM: That's a great way to start a three-hour drive.
-    샘: 세 시간 드라이브 시작으로 아주 훌륭하네.
+    샘: 세 시간 드라이브 시작하기 딱 좋은 말이네.
 
 062. LILY: Are you going to be okay at the factory without me hanging around all the time?
     릴리: 나 없이 공장에서 아빠 괜찮을 거야? 내가 맨날 붙어 있지 않아도?
@@ -243,7 +243,7 @@
 076. LILY: Dad, there are a lot more people now, and you don't know everybody's name anymore. You called the new guy on the pump line "Kyle" for a month, and his name is Cole.
     릴리: 아빠, 이제 사람이 훨씬 많아서 아빠도 모든 사람 이름을 몰라. 펌프 라인 신입을 한 달 동안 '카일'이라고 불렀잖아. 그 사람 이름 콜이야.
 
-077. SAM: Cole? Oh, no, for a whole month, and he never said anything. He just nodded every morning and said, 'Morning, boss,' so I need to go find that kid on Monday and apologize.
+077. SAM: Cole? Oh, no, for a whole month, and he never said anything. He just nodded every morning and said, 'Morning, boss.' I need to go find that kid on Monday and apologize.
     샘: 콜? 아, 이런. 한 달 내내 아무 말도 안 했어. 그냥 매일 아침 고개 끄덕이면서 '안녕하세요, 사장님' 했지. 월요일에 그 친구 찾아가서 사과해야겠다.
 
 078. LILY: That's kind of my point.
@@ -303,8 +303,8 @@
 096. MR. BROOKS: Kowalski from Moraine? Wait, the motor guy with the rare earth thing? I saw you on the news last summer, with the lawsuit against the big company.
     브룩스 씨: 모레인의 코왈스키? 잠깐, 희토류 그거 하는 모터 분? 작년 여름에 그 대기업 상대로 소송한 걸로 뉴스에서 봤어요.
 
-097. SAM: That's us, guilty. The lawsuit was mostly my lawyer talking, though, and I just stood there in a tie my wife picked out and tried not to sweat on camera.
-    샘: 저희 맞아요, 죄송합니다. 근데 소송 건은 거의 변호사가 말했고, 전 아내가 골라 준 넥타이 매고 서서 카메라 앞에서 땀 안 흘리려고 애썼죠.
+097. SAM: Guilty, that's us. The lawsuit was mostly my lawyer talking, though, and I just stood there in a tie my wife picked out and tried not to sweat on camera.
+    샘: 네, 저희 맞아요. 근데 소송 건은 거의 변호사가 말했고, 전 아내가 골라 준 넥타이 매고 서서 카메라 앞에서 땀 안 흘리려고 애썼죠.
 
 098. MR. BROOKS: Good for you. I'm a union electrician with the IBEW, and I've been working on a data center site near Fort Wayne for a year, which is the biggest job of my life.
     브룩스 씨: 잘하셨어요. 전 IBEW 노조 전기공인데, 1년째 포트웨인 근처 데이터센터 현장에서 일하고 있어요. 인생 최대 현장이에요.
@@ -312,14 +312,14 @@
 099. ERIN: Sam just started working with a data center company.
     에린: 샘도 막 데이터센터 회사랑 일을 시작했어요.
 
-100. MR. BROOKS: Then you know how crazy it is, with overtime every week, and that job is paying for Ashlyn's first year. The funny part is, my own electric bill went up thirty bucks, and everybody blames buildings like mine.
-    브룩스 씨: 그럼 얼마나 미쳤는지 아시겠네요. 매주 초과근무고, 그 일로 애슐린 1년 학비를 내요. 웃긴 건, 우리 집 전기요금이 30달러 올랐는데 다들 제가 짓는 그런 건물을 탓한다는 거예요.
+100. MR. BROOKS: Then you know how crazy it is. There's overtime every week, and that job is paying for Ashlyn's first year. The funny part is, my own electric bill went up thirty bucks, and everybody blames buildings like mine.
+    브룩스 씨: 그럼 얼마나 미쳤는지 아시겠네요. 매주 초과근무인데, 그 일로 애슐린 1년 학비를 내요. 웃긴 건, 우리 집 전기요금이 30달러 올랐는데 다들 제가 짓는 그런 건물을 탓한다는 거예요.
 
 101. SAM: That's the second time this month I've heard that.
     샘: 이번 달에 그 얘기 두 번째 듣네요.
 
 102. MR. BROOKS: You'll hear it more, because my wife and I argue about it. She says they should pay their own way, and I say they're paying my mortgage, and we're both right.
-    브룩스 씨: 더 듣게 될 거예요. 아내랑 저도 그걸로 싸우거든요. 아내는 자기 전기값은 자기가 내야 한다고 하고, 전 그게 우리 대출금을 내 준다고 하는데, 둘 다 맞아요.
+    브룩스 씨: 더 듣게 될 거예요. 아내랑 저도 그걸로 싸우거든요. 아내는 그 회사들이 자기 몫은 자기가 내야 한다고 하고, 전 그 회사들이 우리 집 대출금을 내 준다고 하는데, 둘 다 맞아요.
 
 103. ASHLYN: Dad, no politics on move-in day, you promised.
     애슐린: 아빠, 입주하는 날 정치 얘기 금지. 약속했잖아.
@@ -355,7 +355,7 @@
     샘: 나사는 쟤 말이 맞고, 콜 얘기도 맞아. 그리고 내가 안 재려고 했던 것도 맞아. 될 때까지 그냥 더 세게 밀려고 했거든. 내가 뭐든 그렇게 고치잖아.
 
 114. ERIN: She's right about a lot of things. Sam, look at the way she holds that screwdriver. That's your hand.
-    에린: 쟤는 많은 게 맞아. 샘, 쟤 드라이버 잡는 거 좀 봐. 저거 당신 손이야.
+    에린: 쟤 말이 맞는 게 한두 개가 아니야. 샘, 쟤 드라이버 잡는 거 좀 봐. 저거 당신 손이야.
 
 115. SAM: That's my hand, and Dad's.
     샘: 내 손이네. 그리고 아버지 손.
@@ -420,7 +420,7 @@
 135. SAM: That's fair, that's very fair. I'd love to tell you it won't happen again, but you'd know I was lying, and you'd be right, because you triage for a living.
     샘: 맞는 말이네, 아주 맞는 말이야. 다시는 안 그런다고 말하고 싶은데, 그럼 당신은 내가 거짓말하는 줄 알 거고, 그게 맞을 거야. 당신은 사람 상태 분류하는 게 직업이니까.
 
-136. ERIN: In July, I asked you when we get to live, and you said, "After this." Sam, there's always a "this." Lily just left, and that was our life too, and we were there for it, mostly. I want to be there for the next part.
+136. ERIN: In July, I asked when we'd get to live, and you said, "After this." Sam, there's always a "this." Lily just left, and that was our life too, and we were there for it, mostly. I want to be there for the next part.
     에린: 7월에 내가 우린 언제 사냐고 물었더니 당신은 "이거 끝나고"라고 했어. 샘, '이거'는 늘 있어. 릴리가 방금 떠났는데, 그것도 우리 인생이었고, 우린 대체로 그 자리에 있었어. 다음 부분에도 있고 싶어.
 
 137. SAM: Then let's make a rule, like the Sunday dinners, something that's just for us.

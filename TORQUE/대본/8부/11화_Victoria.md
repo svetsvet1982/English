@@ -70,12 +70,12 @@
     샘: 처음 만났을 때도 그 말 했죠. 저한테 2,200만 달러를 제안하기 직전에요.
 
 019. VICTORIA: I say it to everybody. It's the only thing I say that's always true.
-    빅토리아: 다들한테 해요. 제가 하는 말 중에 늘 사실인 유일한 말이에요.
+    빅토리아: 누구한테나 해요. 제가 하는 말 중에 늘 사실인 유일한 말이에요.
 
 020. SAM: Victoria, I need to say something before we start. My lawyer doesn't know I'm here, but my CFO does, and if this is a trap, I'll tell Ben everything tonight.
     샘: 빅토리아, 시작하기 전에 할 말이 있어요. 제 변호사는 제가 여기 온 거 모르지만 CFO는 알아요. 이게 함정이면 오늘 밤 벤한테 전부 말할 거예요.
 
-021. VICTORIA: It's not a trap. And you should tell him, since lawyers are allowed to hear about things that never happened.
+021. VICTORIA: It's not a trap. And you should tell him. Lawyers are allowed to hear about things that never happened.
     빅토리아: 함정 아니에요. 그리고 말해야죠. 변호사는 일어나지 않은 일에 대해 들어도 되거든요.
 
 022. SAM: What do you mean, things that never happened?
@@ -87,8 +87,8 @@
 024. SAM: How do you know that? I never told you about Lily.
     샘: 그걸 어떻게 알아요? 릴리 얘긴 한 번도 안 했는데.
 
-025. VICTORIA: She posted a picture of a hard hat that said "First day, free hard hat," and your company's account shared it. It got two hundred and eleven likes, so she's popular.
-    빅토리아: "첫날, 공짜 안전모"라는 안전모 사진을 올렸는데 당신 회사 계정이 공유했더라고요. 좋아요 211개, 인기 많네요.
+025. VICTORIA: She posted a picture of a hard hat with the caption "First day, free hard hat," and your company's account shared it. It got two hundred and eleven likes, so she's popular.
+    빅토리아: "첫날, 공짜 안전모"라는 글과 함께 안전모 사진을 올렸는데 당신 회사 계정이 공유했더라고요. 좋아요 211개, 인기 많네요.
 
 026. SAM: Wait, you follow my company's account?
     샘: 잠깐, 우리 회사 계정을 팔로우해요?
@@ -99,7 +99,7 @@
 028. SAM: That's Darnell's dog, who comes in on Fridays.
     샘: 대넬 개예요. 금요일마다 와요.
 
-029. VICTORIA: I know, his name is Sergeant, and he has his own hashtag, which is more than I have.
+029. VICTORIA: I know. His name is Sergeant, and he has his own hashtag, which is more than I have.
     빅토리아: 알아요. 이름이 서전트고 자기 해시태그도 있던데, 저보다 낫네요.
 
 030. SAM: Victoria, why am I here? You didn't invite me to talk about Darnell's dog.
@@ -138,7 +138,7 @@
 041. VICTORIA: You noticed. Good. You've gotten better at reading people since 2024.
     빅토리아: 알아챘네요. 좋아요. 2024년 이후로 사람 읽는 게 늘었네요.
 
-042. SAM: People keep telling me that, my CFO, a reporter, and now you.
+042. SAM: People keep telling me that: my CFO, a reporter, and now you.
     샘: 다들 그 말을 해요. 우리 CFO도, 기자도, 이제 당신까지.
 
 043. VICTORIA: People are right about you more often than you think. Okay, here's the first thing, off the record. Do you know what "off the record" means between two people who aren't reporters?
@@ -216,7 +216,7 @@
 067. VICTORIA: After June, I finally asked, and it was a communications firm in Washington, hired by our government affairs office. I could have asked a year earlier, but I didn't, so that one is mine.
     빅토리아: 6월 이후에야 물어봤는데, 우리 대관 사무실이 고용한 워싱턴의 홍보 회사였어요. 1년 먼저 물어볼 수도 있었는데 안 물었죠. 그건 제 책임이에요.
 
-068. SAM: Wen's father is seventy-one, and he thought his daughter was in trouble, so she lied to him for the first time in ten years so he wouldn't worry.
+068. SAM: Wen's father is seventy-one, and he thought his daughter was in trouble. She lied to him for the first time in ten years so he wouldn't worry.
     샘: 웬 아버지는 일흔한 살이신데, 딸이 곤경에 빠진 줄 아셨어요. 그래서 웬은 아버지 걱정 안 하시게 10년 만에 처음으로 거짓말을 했고요.
 
 069. VICTORIA: I know. I read Megan Cho's article twice.
@@ -291,7 +291,7 @@
 092. VICTORIA: She's been calling people in Charlotte, and she's so persistent that I almost admire it.
     빅토리아: 샬럿 사람들한테 전화를 돌리고 있어요. 거의 존경스러울 정도로 집요해요.
 
-093. SAM: So what does Calloway want, money, time, or for me to go away?
+093. SAM: So what does Calloway want? Money, time, or for me to go away?
     샘: 그래서 캘러웨이는 뭘 원해요? 돈, 시간, 아니면 내가 사라지는 거?
 
 094. VICTORIA: That's the wrong question. Everybody knows Calloway wants money, time and silence. The right question is what Calloway can't lose.
@@ -333,7 +333,7 @@
 106. VICTORIA: With a clean room. Do you know what that means?
     빅토리아: 클린룸으로요. 무슨 뜻인지 알아요?
 
-107. SAM: Wen explained it once, when a new team that's never seen the stolen code builds a new product from nothing, with lawyers watching every step.
+107. SAM: Wen explained it once. It's when a new team that's never seen the stolen code builds a new product from nothing, with lawyers watching every step.
     샘: 웬이 한 번 설명해 줬어요. 훔친 코드를 한 번도 본 적 없는 새 팀이 단계마다 변호사가 지켜보는 가운데 처음부터 새 제품을 만드는 거죠.
 
 108. VICTORIA: And while they rebuild, which takes two years, they'd need legal motors for Saltillo from somebody.
@@ -354,7 +354,7 @@
 113. SAM: You're worried about Kevin, after everything that happened?
     샘: 그 일이 다 있었는데 케빈을 걱정한다고요?
 
-114. VICTORIA: Calloway's lawyers want to blame everything on a thirty-six-year-old engineer with two kids. If there's ever a settlement, Sam, put something in it that protects him, because Calloway won't think of it, so I'm asking you to.
+114. VICTORIA: Calloway's lawyers want to blame everything on a thirty-six-year-old engineer with two kids. If there's ever a settlement, Sam, put something in it that protects him. Calloway won't think of it, so I'm asking you to.
     빅토리아: 캘러웨이 변호사들은 아이 둘 있는 서른여섯 살 엔지니어한테 모든 걸 떠넘기고 싶어 해요. 합의가 이뤄지면, 샘, 그 사람을 보호하는 조항을 넣어요. 캘러웨이는 그런 생각 못 할 테니 제가 부탁하는 거예요.
 
 115. SAM: Why do you care about Kevin, when he's the one who took it?

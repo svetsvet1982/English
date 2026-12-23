@@ -127,7 +127,7 @@
     샘: 점심시간은 그렇게 쓰는 거 아니야.
 
 038. WEN: It is today. Come on, Lily, you'll learn more in this meeting than in a semester.
-    웬: 오늘은 그래요. 와, 릴리. 이 회의에서 한 학기보다 더 많이 배울 거야.
+    웬: 오늘은 그래요. 따라와, 릴리. 이 회의에서 한 학기보다 더 많이 배울 거야.
 
 039. TYLER: Should I bring the notes with me?
     타일러: 포스트잇 가져갈까요?
@@ -207,7 +207,7 @@
 064. EARL: It was a no, and it was the best no you ever said. It cost twelve million dollars, and Dale still sends you a Christmas card.
     얼: 그건 '노'였어. 네가 한 최고의 '노'였지. 1,200만 달러가 들었는데 데일은 아직도 너한테 크리스마스카드를 보내잖아.
 
-065. WEN: Sam, in April 2025, when forty-seven voicemails came after the magnets stopped, you asked four people a question, and do you remember it?
+065. WEN: Sam, in April 2025, when forty-seven voicemails came in after the magnets stopped, you asked four people a question. Do you remember it?
     웬: 샘, 2025년 4월에 자석이 막히고 음성메시지 마흔일곱 개가 왔을 때 네 사람한테 질문하셨잖아요. 기억나세요?
 
 066. SAM: How do we choose?
@@ -291,7 +291,7 @@
 092. SAM: So are we saying no to Frank?
     샘: 그럼 프랭크한테 노 해?
 
-093. VICTORIA: Not no, column one. You license the design to Brenner, which builds drive motors already and has the line. You take a royalty, and the risk is theirs.
+093. VICTORIA: It's not a no, it's column one. You license the design to Brenner, which builds drive motors already and has the line. You take a royalty, and the risk is theirs.
     빅토리아: 노가 아니라 첫 번째 줄이죠. 이미 구동 모터를 만들고 라인도 있는 브레너한테 설계를 라이선스하는 거예요. 당신은 로열티를 받고, 위험은 그쪽이 지고요.
 
 094. GLORIA: Nate Brenner would kiss you right on the mouth.
@@ -309,7 +309,7 @@
 098. GLORIA: Let me count. Of forty-one, we keep six, nine become licenses, and twenty-six get a no.
     글로리아: 세어 볼게. 마흔한 개 중에 여섯 개는 우리가 하고, 아홉 개는 라이선스, 스물여섯 개는 노.
 
-099. SAM: Twenty-six no's, when I've never said twenty-six no's in my life, and I couldn't even say no to Lily about a pony.
+099. SAM: Twenty-six no's. I've never said twenty-six no's in my whole life, and I couldn't even say no to Lily about a pony.
     샘: 노가 스물여섯 개라니. 평생 노를 스물여섯 번 해 본 적이 없어. 릴리가 조랑말 사 달라고 할 때도 노를 못 했는데.
 
 100. LILY: You did say no, though. You got me a hamster and called it a horse.
@@ -325,7 +325,7 @@
     샘: 그리고 마지막 줄은 늘 똑같이. "상황이 바뀌면 제일 먼저 연락드리겠습니다."
 
 104. DEX: Sam Kowalski, it's Dex Calder, thanks for calling back! I watched your hearing six times, and so did my whole team. We put it on the wall in the clean room.
-    덱스: 샘 코왈스키! 덱스 콜더예요. 다시 전화 주셔서 고마워요. 청문회 여섯 번 봤는데, 팀 전체가 봤어요. 클린룸 벽에 띄워 놨거든요.
+    덱스: 샘 코왈스키! 덱스 콜더예요. 다시 전화 주셔서 고마워요. 청문회 영상을 여섯 번 봤어요. 우리 팀 전체도요. 클린룸 벽에 띄워 놨거든요.
 
 105. SAM: Dex, thank you, that's kind. I wanted to call you myself, because you deserve a real answer, and the real answer is no.
     샘: 덱스, 고마워요. 친절하시네요. 진짜 답을 들으셔야 하니까 직접 전화하고 싶었어요. 그리고 진짜 답은 '노'예요.
@@ -369,7 +369,7 @@
 118. JULIAN: Listen to me. You have a window. Right now everybody wants a motor without rare earths, but in two years, maybe not. Speed is a strategy, Sam. Take the money while the door's open.
     줄리언: 내 말 들어요. 지금 창이 열려 있어요. 지금은 다들 희토류 없는 모터를 원하지만, 2년 뒤엔 아닐 수도 있어요. 속도는 전략이에요, 샘. 문이 열려 있을 때 돈을 챙겨요.
 
-119. SAM: Julian, you said that to me in a bar in Huntsville in 2025, on the back of a business card, and I kept it.
+119. SAM: Julian, you wrote that on the back of a business card for me in a bar in Huntsville in 2025, and I kept it.
     샘: 줄리언, 그 말 2025년에 헌츠빌 바에서 명함 뒷면에 써서 나한테 줬잖아요. 아직 갖고 있어요.
 
 120. JULIAN: Then you know that I mean it.
@@ -402,14 +402,14 @@
 129. VICTORIA: Julian doesn't come around. He just finds a new number to love. Send him the license numbers tonight.
     빅토리아: 줄리언은 넘어오지 않아요. 사랑할 새 숫자를 찾을 뿐이죠. 오늘 밤 라이선스 숫자를 보내세요.
 
-130. GLORIA: I already sent them twenty minutes ago, and he replied with a thumbs-up and three dollar signs.
+130. GLORIA: I sent them twenty minutes ago, and he replied with a thumbs-up and three dollar signs.
     글로리아: 20분 전에 벌써 보냈어. 엄지 하나랑 달러 표시 세 개로 답장 왔어.
 
 131. EARL: So how do you feel after twenty-six no's, Sam? You look like you just gave blood.
     얼: 그래서 노 스물여섯 개 하고 나니 기분이 어때, 샘? 헌혈하고 나온 사람 같다.
 
-132. SAM: I feel terrible, and light, like I put down a box I've been carrying for three years without knowing it was heavy.
-    샘: 기분 끔찍한데, 가벼워요. 3년 동안 들고 다니면서 무거운 줄도 몰랐던 상자를 내려놓은 것 같아요.
+132. SAM: I feel terrible, but also light, like I put down a box I've been carrying for three years without knowing it was heavy.
+    샘: 기분 끔찍한데, 가볍기도 해요. 3년 동안 들고 다니면서 무거운 줄도 몰랐던 상자를 내려놓은 것 같아요.
 
 133. WEN: That's focus. It feels terrible at first, and then it feels like a tool.
     웬: 그게 집중이에요. 처음엔 끔찍하다가 나중엔 도구처럼 느껴지죠.
@@ -456,8 +456,8 @@
 147. SAM: The apprentices, of course. How many applied?
     샘: 견습생이죠, 당연히. 몇 명이나 지원했어요?
 
-148. EARL: Four hundred and twelve applied for forty seats, and I picked them myself, and one of them asked me to tell Lily something.
-    얼: 마흔 자리에 사백열두 명이 지원했고, 내가 직접 골랐다. 그리고 그중 하나가 릴리한테 뭘 좀 전해 달라더라.
+148. EARL: Four hundred and twelve applied for forty seats, and I picked every one of them myself. One of them asked me to tell Lily something.
+    얼: 마흔 자리에 사백열두 명이 지원했고, 내가 하나하나 직접 골랐다. 그중 하나가 릴리한테 뭘 좀 전해 달라더라.
 
 149. LILY: Me? Who is it?
     릴리: 저요? 누군데요?

@@ -16,9 +16,9 @@
 ## 대본
 
 001. LILY: Dad, it's eight fifty-five. You're early! Mom, he's early. Write it down.
-    릴리: 아빠, 8시 55분이니까 일찍 왔네. 엄마, 아빠 일찍 왔어. 적어 둬.
+    릴리: 아빠, 8시 55분이야. 일찍 왔네! 엄마, 아빠 일찍 왔어. 적어 둬.
 
-002. ERIN: I saw, and I'm writing it in my heart. There's leftover chili that your grandfather made, although it's too salty.
+002. ERIN: I saw, and I'm writing it in my heart. There's leftover chili your grandfather made, but it's too salty.
     에린: 봤어. 마음에 적고 있어. 할아버지가 만드신 칠리 남은 거 있는데, 너무 짜.
 
 003. SAM: Lily, aren't you staying? I thought we were all eating together.
@@ -78,10 +78,10 @@
 021. ERIN: At six. I always eat at six, since some of us keep schedules.
     에린: 여섯 시에. 난 늘 여섯 시에 먹어. 누구는 일정을 지키거든.
 
-022. SAM: I'm here Tuesday, Thursday, and Sunday at six o'clock, every week since April, and I haven't missed one.
+022. SAM: I've been here at six every Tuesday, Thursday, and Sunday since April, and I haven't missed one.
     샘: 4월부터 매주 화요일, 목요일, 일요일 여섯 시엔 와 있잖아. 한 번도 안 빠졌어.
 
-023. ERIN: You haven't, I know, and I didn't say it to hurt you, it's just still new enough that I notice.
+023. ERIN: I know you haven't, and I didn't say it to hurt you. It's just still new enough that I notice.
     에린: 안 빠졌지, 알아. 상처 주려고 한 말 아니야. 아직 새로워서 눈에 띄는 거야.
 
 024. SAM: Okay, I brought the number, all of it. Gloria made four sheets.
@@ -108,7 +108,7 @@
 031. ERIN: And you'd get two hundred and thirty after taxes. Huh. That's a lot of zeros. I count pills in milligrams, so I don't know how to feel about this many zeros.
     에린: 그리고 당신은 세금 빼고 2억 3천. 흠, 0이 엄청 많네. 난 알약을 밀리그램 단위로 세서, 0이 이렇게 많으면 어떤 기분이어야 하는지 모르겠어.
 
-032. SAM: Neither do I. Victoria said know why, and Gloria said sleep on it. Dad said nothing. He made me turn Betsy on, and then he listened to her for five minutes.
+032. SAM: Neither do I. Victoria said to know why, and Gloria said to sleep on it. Dad said nothing. He made me turn Betsy on, and then he listened to her for five minutes.
     샘: 나도 몰라. 빅토리아는 이유를 알래, 글로리아는 자고 생각하래. 아버지는 아무 말도 안 하시고, 베치를 켜라고 하시더니 5분 동안 그 소리만 들으셨어.
 
 033. ERIN: That's your father's version of a lecture. He did it to me before the wedding.
@@ -171,7 +171,7 @@
 052. SAM: Erin.
     샘: 에린.
 
-053. ERIN: I didn't call back, and I sat in my car in the parking lot for forty minutes, then drove to Lou's and ate a piece of cherry pie while Donna didn't ask me anything, and then I came home.
+053. ERIN: I never called them back. I sat in my car in the parking lot for forty minutes, drove to Lou's, and ate a piece of cherry pie, and Donna didn't ask me a thing. Then I came home.
     에린: 다시 전화는 안 했어. 주차장 차 안에 40분 앉아 있다가 Lou's 가서 체리 파이 한 조각 먹었는데, 도나는 아무것도 안 물었어. 그러고 집에 왔지.
 
 054. SAM: Why didn't you tell me back then?
@@ -201,7 +201,7 @@
 062. SAM: What do you mean, in your head?
     샘: 머릿속으로라니, 무슨 말이야?
 
-063. ERIN: Sam, after Kettering, I looked at apartments in my head every night for a year and a half, not seriously, but like a fire exit, where you know where it is and hope you never use it.
+063. ERIN: Sam, after Kettering, I looked at apartments in my head every night for a year and a half, not seriously, but like a fire exit: you know where it is, and you hope you never use it.
     에린: 샘, 케터링 이후로 1년 반 동안 매일 밤 머릿속으로 아파트를 봤어. 진지하게는 아니고 비상구처럼. 어디 있는지 알고, 절대 안 쓰길 바라는 거.
 
 064. SAM: And what about now?
@@ -219,10 +219,10 @@
 068. SAM: That's where we are, all right.
     샘: 우리가 지금 거기 있지, 맞아.
 
-069. ERIN: Now you talk, and tell me what you'd do with the zeros, not what you should do, but what you'd do.
-    에린: 이제 당신 차례. 0으로 뭘 할지 말해 봐. 해야 하는 거 말고 하고 싶은 거.
+069. ERIN: Now you talk. Tell me what you'd do with the zeros, not what you should do, but what you'd actually do.
+    에린: 이제 당신 차례. 0으로 뭘 할지 말해 봐. 해야 하는 거 말고, 진짜 하고 싶은 거.
 
-070. SAM: You want it honestly?
+070. SAM: You want the honest answer?
     샘: 솔직하게?
 
 071. ERIN: There's no phone in this kitchen, and nobody to impress. Honestly.
@@ -300,10 +300,10 @@
 095. ERIN: So who else could do that? Who in that building is better at saying no to people in nice suits than you are?
     에린: 그럼 그 일을 할 수 있는 사람이 또 누가 있어? 그 건물에서 좋은 정장 입은 사람들한테 당신보다 '노'를 더 잘하는 사람이 누구야?
 
-096. SAM: Everybody, like Gloria, Victoria, Earl, and probably Lily.
-    샘: 다들. 글로리아, 빅토리아, 얼, 아마 릴리도.
+096. SAM: Pretty much everybody: Gloria, Victoria, Earl, and probably Lily.
+    샘: 거의 다. 글로리아, 빅토리아, 얼, 아마 릴리도.
 
-097. ERIN: And who's better at running the whole thing, who already does half of it at two in the morning without telling you?
+097. ERIN: And who's better at running the whole thing? Who already does half of it at two in the morning without telling you?
     에린: 그럼 전체를 운영하는 데 더 나은 사람은? 새벽 두 시에 당신한테 말도 안 하고 벌써 절반은 하고 있는 사람?
 
 098. SAM: Wen.
@@ -333,7 +333,7 @@
 106. SAM: The employee ownership plan, up to thirty percent.
     샘: 종업원 지주제, 최대 30퍼센트.
 
-107. ERIN: Up to thirty percent, and you wrote "someday," so Sam, what if someday is now?
+107. ERIN: Up to thirty percent, and you wrote "someday." So, Sam, what if someday is now?
     에린: 최대 30퍼센트. 당신이 '언젠가'라고 썼지. 샘, 그 언젠가가 지금이면?
 
 108. SAM: Then everybody owns a piece, not just the forty-one with options, but everybody, including the night cleaning crew, the apprentices, and Patty, and nobody can sell the company out from under them.
@@ -429,7 +429,7 @@
 138. SAM: So what did we decide? Say it out loud so I know it's real.
     샘: 그래서 우리가 뭘 결정한 거야? 진짜인 거 알게 소리 내서 말해 줘.
 
-139. ERIN: We say no to six hundred million dollars and give thirty percent of Ferrox to the people who build it, and you ask Wen to be CEO and become the engineer again, and we pay off the house with whatever comes first.
+139. ERIN: We say no to six hundred million dollars and give thirty percent of Ferrox to the people who build it. You ask Wen to be CEO, you become the engineer again, and we pay off the house with whatever comes first.
     에린: 6억 달러에 '노' 하고, 페록스 30퍼센트를 그걸 만드는 사람들한테 줘. 웬한테 CEO 해 달라고 부탁하고 당신은 다시 엔지니어가 되고. 그리고 뭐든 먼저 들어오는 돈으로 집 대출 갚고.
 
 140. SAM: And what if Wen says no? She might.
@@ -447,11 +447,11 @@
 144. SAM: We're in this together, and it's ours.
     샘: 우린 이걸 같이 하는 거야. 우리 거야.
 
-145. ERIN: Good. Now go get your phone. Call nobody, and just text your father we're alive. He's been at his window since nine.
+145. ERIN: Good. Now go get your phone. Don't call anybody. Just text your father that we're alive. He's been at his window since nine.
     에린: 좋아. 이제 폰 가져와. 아무한테도 전화하지 말고 아버님한테 우리 살아 있다고만 문자해. 아홉 시부터 창가에 계셨을 거야.
 
-146. SAM: How do you know that, when you don't have your phone either?
-    샘: 당신도 폰 없는데 그걸 어떻게 알아?
+146. SAM: How do you know that? I thought you put your phone away too.
+    샘: 그걸 어떻게 알아? 당신도 폰 치워 둔 줄 알았는데.
 
 147. ERIN: Lily texted me: "Grandpa's pretending to watch TV. He's watching your street."
     에린: 릴리가 문자했어. "할아버지가 TV 보는 척하는데 우리 집 쪽 길만 보고 계셔."
@@ -459,8 +459,8 @@
 148. STAN: Took you long enough. Lily's asleep on my couch. So what happened?
     스탠: 오래도 걸렸다. 릴리는 내 소파에서 잔다. 그래서 어떻게 됐냐?
 
-149. SAM: We're not selling, Dad, but we're giving some of it away, and I'll tell you tomorrow.
-    샘: 안 팔아요, 아버지. 일부는 나눠 주기로 했어요. 내일 말씀드릴게요.
+149. SAM: We're not selling, Dad, but we're giving some of it away. I'll tell you the rest tomorrow.
+    샘: 안 팔아요, 아버지. 일부는 나눠 주기로 했어요. 나머진 내일 말씀드릴게요.
 
 150. ERIN: Tell him goodnight, Sam, and turn off the porch light. Everybody's home.
     에린: 아버님한테 잘 자라고 해, 샘. 그리고 현관 불 꺼. 다들 집에 왔잖아.

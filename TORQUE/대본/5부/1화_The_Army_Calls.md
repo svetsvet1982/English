@@ -61,7 +61,7 @@
     샘: 그럼 카메라 뒤에 앉아서 듣기만 해요.
 
 016. LINDA: Good morning, this is Linda Farrow from Army Contracting Command at Redstone Arsenal. Can you see me? We only got our computers back this morning, so I'm not making any promises.
-    린다: 안녕하세요, 레드스톤 아병창 육군 계약사령부의 린다 패로입니다. 제가 보이세요? 오늘 아침에야 컴퓨터를 돌려받아서, 아무것도 장담은 못 합니다.
+    린다: 안녕하세요, 레드스톤 병기창 육군 계약사령부의 린다 패로입니다. 제가 보이세요? 오늘 아침에야 컴퓨터를 돌려받아서, 아무것도 장담은 못 합니다.
 
 017. SAM: We can see you fine. I'm Sam Kowalski, and with me are Dr. Wen Liu, our CTO, Gloria Banks, our CFO, and Tyler Novak, who handles business development.
     샘: 잘 보여요. 저는 샘 코왈스키고요, 같이 있는 사람은 CTO 웬 리우 박사, CFO 글로리아 뱅크스, 그리고 사업개발을 맡은 타일러 노박입니다.
@@ -73,7 +73,7 @@
     얼: 난 생산 맡은 얼이고, 여기 없는 사람이야.
 
 020. LINDA: Noted. Mr. Kowalski, I'll be direct. I lost forty-three days, and I'd like some of them back. I emailed you on October thirtieth, and then the lights went out.
-    린다: 기록했습니다. 코왈스키 씨, 직설적으로 말씀드릴게요. 43일을 잃어서 좀 돌려받고 싶거든요. 10월 30일에 이메일을 보냈는데, 그 뒤로 불이 꺼졌죠.
+    린다: 기록했습니다. 코왈스키 씨, 직설적으로 말씀드릴게요. 43일을 잃었으니 그중 며칠은 돌려받고 싶어요. 10월 30일에 이메일을 보냈는데, 그러고는 정부 불이 꺼져 버렸죠.
 
 021. SAM: We got it, and honestly, we've read it about fifty times.
     샘: 받았어요. 솔직히 한 쉰 번은 읽었어요.
@@ -145,7 +145,7 @@
     샘: 시제품이라. 그러니까 이 2,000개는 시험이라는 거네요.
 
 044. LINDA: These two thousand motors are a prototype. If they work, there's something called follow-on production. That means I can give you a production contract without starting a whole new competition.
-    린다: 이 이천 개는 시제품입니다. 성공하면 '후속 생산'이라는 게 있어요. 새로 경쟁 입찰을 처음부터 다시 하지 않고 생산 계약을 드릴 수 있다는 뜻이죠.
+    린다: 이 2,000개는 시제품입니다. 성공하면 '후속 생산'이라는 게 있어요. 경쟁 입찰을 처음부터 다시 하지 않고 생산 계약을 드릴 수 있다는 뜻이죠.
 
 045. TYLER: How big could the production contract be?
     타일러: 생산 계약은 얼마나 커질 수 있어요?
@@ -232,7 +232,7 @@
     글로리아: 그럼 잘 맞겠네. 난 돈 갖고 농담 안 하거든.
 
 073. TYLER: Ms. Farrow, can I ask one more technical question about the operating temperature range? The last time I flew in the field, it was minus ten in the morning and ninety by lunch.
-    타일러: 패로 씨, 기술 질문 하나만 더요. 작동 온도 범위가 어떻게 되나요? 마지막으로 현장에서 날렸을 때 아침엔 영하 10도, 점심엔 90도였거든요.
+    타일러: 패로 씨, 기술 질문 하나만 더요. 작동 온도 범위가 어떻게 되나요? 마지막으로 현장에서 날렸을 때 아침엔 화씨로 영하 10도, 점심땐 90도였거든요.
 
 074. LINDA: It's minus twenty-five to fifty Celsius, and it's in the requirements. Dr. Liu, can your motor do that?
     린다: 섭씨 영하 25도에서 50도까지고, 요구사항에 나와 있어요. 리우 박사님, 그게 되나요?
@@ -303,8 +303,8 @@
 096. WEN: We made the prototype for the e-bike sensor last year, and it was even smaller. It used the same rotor idea, scaled down.
     웬: 작년에 전기자전거 센서용 시제품 만들었잖아요. 그게 더 작았어요. 같은 회전자 아이디어를 축소한 거고요.
 
-097. EARL: That was one prototype, on a Saturday, with Wen holding her breath, and that's not a line, that's a science fair.
-    얼: 그건 토요일에 웬이 숨 참아 가며 만든 시제품 하나야. 그건 라인이 아니라 과학 경진대회지.
+097. EARL: That was one prototype, built on a Saturday with Wen holding her breath. That's not a production line, that's a science fair.
+    얼: 그건 토요일에 웬이 숨 참아 가며 만든 시제품 하나야. 그건 생산 라인이 아니라 과학 경진대회지.
 
 098. SAM: So what would you need to turn it into a real line, Earl?
     샘: 그럼 진짜 라인으로 만들려면 뭐가 필요해요, 형님?
@@ -328,7 +328,7 @@
     샘: 그건 얼마나 걸려요?
 
 105. WEN: If their documents are good, three weeks. If their documents are like most government documents, I don't want to say it out loud.
-    웬: 그쪽 문서가 좋으면 3주. 대부분의 정부 문서 같으면, 소리 내서 말하고 싶지 않아요.
+    웬: 그쪽 문서가 잘돼 있으면 3주요. 대부분의 정부 문서 같다면, 입 밖에 내고 싶지 않네요.
 
 106. TYLER: Can I say something? I know I'm the sales guy and I'm supposed to be excited about everything, but I want to say something serious.
     타일러: 한마디 해도 돼요? 제가 영업이라 뭐든 신나야 하는 건 아는데, 진지한 얘기 하나 하고 싶어요.
@@ -346,7 +346,7 @@
     타일러: 알아요, 형님. 다 같이 들으라고 소리 내서 말하는 것뿐이에요.
 
 111. GLORIA: I'm not against this, but we have six weeks of cash and a lawsuit, so if we take this, other customers get less of us.
-    글로리아: 반대하는 건 아니야. 근데 현금은 6주치고 소송도 있어. 이걸 맡으면 다른 고객들은 우리를 덜 갖게 돼.
+    글로리아: 반대하는 건 아니야. 근데 현금은 6주치고 소송도 있어. 이걸 맡으면 다른 고객들한테 쓸 힘이 그만큼 줄어.
 
 112. SAM: Atlas is cutting their order anyway, and the truce made sure of that.
     샘: 아틀라스는 어차피 주문 줄이고 있잖아요. 휴전 때문에 확실해졌고요.
@@ -400,7 +400,7 @@
     샘: 추락 보고서라. 저녁 보내기 참 즐거운 방법이네.
 
 129. TYLER: You learn more from crashes than from brochures. Most of their failures were motors overheating on long missions. The pilot pushes too hard in a headwind, the motor cooks, and the drone just drops.
-    타일러: 브로슈어보다 추락에서 더 많이 배워요. 실패 대부분이 장거리 임무 중 모터 과열이었어요. 맞바람에 조종사가 너무 세게 밀면, 모터가 익어 버리고, 드론이 그냥 떨어져요.
+    타일러: 브로슈어보다 추락에서 더 많이 배워요. 실패 대부분이 장거리 임무 중 모터 과열이었어요. 맞바람 속에서 조종사가 너무 세게 밀어붙이면 모터가 타 버리고, 드론이 그냥 떨어져요.
 
 130. SAM: And our firmware watches the temperature every millisecond.
     샘: 그리고 우리 펌웨어는 온도를 1밀리초마다 감시하지.

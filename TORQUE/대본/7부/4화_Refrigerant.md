@@ -55,7 +55,7 @@
     샘: 일단 돌려 보자.
 
 014. MIKE: Is this the motor Tony keeps texting everybody about?
-    마이크: 이게 토니가 다들한테 계속 문자 보내는 그 모터예요?
+    마이크: 이게 토니가 모두한테 계속 문자 보내는 그 모터예요?
 
 015. TONY: Mike, get over here! Sam, this is Mike Dombrowski from Akron, and he and his brother have twelve trucks and one brain between them.
     토니: 마이크! 이리 와. 샘, 이쪽은 애크런의 마이크 돔브로스키. 형제 둘이 트럭 열두 대에 뇌는 하나 나눠 써.
@@ -79,7 +79,7 @@
     타일러: 해 보세요. 시간 잴게요.
 
 022. MIKE: Okay, model number, house size, and "Run setup." It's spinning, it's ramping up, and that's really quiet. Is that it?
-    마이크: 자, 모델 번호, 집 크기, "설정 실행"... 돌아가네요. 속도 올라가고. 조용하네. 이게 끝이에요?
+    마이크: 자, 모델 번호, 집 크기, "설정 실행"... 돌아가네요. 속도 올라가고. 진짜 조용하네요. 이게 끝이에요?
 
 023. TYLER: That took one minute forty-one seconds.
     타일러: 1분 41초 걸렸어요.
@@ -177,7 +177,7 @@
 054. TONY: Northfield makes a good, honest box, Gwen, and I've installed about four hundred of your units.
     토니: 노스필드는 좋은 상자 만들어. 정직한 상자. 그웬, 그쪽 장비 400대쯤 달았어.
 
-055. GWEN: Then I owe you a coffee. Can I ask you a direct question about your motor, Mr. Kowalski, which is whether it sparks?
+055. GWEN: Then I owe you a coffee. Mr. Kowalski, can I ask you a direct question about your motor? Does it spark?
     그웬: 그럼 커피 한 잔 빚졌네요. 코왈스키 씨, 모터에 대해 직설적으로 하나 물을게요. 불꽃 튀어요?
 
 056. WEN: No. There are no brushes, and the electronics are sealed in a potted module.
@@ -186,7 +186,7 @@
 057. GWEN: So you must be the engineer.
     그웬: 그럼 당신이 엔지니어군요.
 
-058. WEN: I'm Wen Liu, and why do you ask about sparks?
+058. WEN: I'm Wen Liu. Why do you ask about sparks?
     웬: 웬 리우예요. 불꽃은 왜 물으세요?
 
 059. GWEN: Because of the new refrigerant. Let's get coffee, but not at their coffee bar, because I don't want a hat.
@@ -219,7 +219,7 @@
 068. SAM: That's funny. Our lawyer just told me on the phone that boring wins.
     샘: 웃기네요. 우리 변호사가 방금 전화로 지루한 게 이긴다고 했거든요.
 
-069. GWEN: Your lawyer is right. Here's my real problem, which is that our current blower motor supplier is overseas and their magnets come from China.
+069. GWEN: Your lawyer is right. Here's my real problem. Our current blower motor supplier is overseas, and their magnets come from China.
     그웬: 변호사 말이 맞아요. 진짜 문제는 이거예요. 지금 송풍 모터 공급업체가 해외에 있고, 거기 자석은 중국산이에요.
 
 070. WEN: Are those neodymium magnets?
@@ -258,7 +258,7 @@
 081. GWEN: Then what is the important difference?
     그웬: 그럼 뭐가 중요한 차이예요?
 
-082. WEN: Let me think, and do you have a napkin?
+082. WEN: Let me think. Do you have a napkin?
     웬: 생각 좀 해 볼게요. 냅킨 있어요?
 
 083. TONY: She wants a napkin. Is that normal?
@@ -358,7 +358,7 @@
     그웬: 그리고 올봄엔 다들 새 장비를 배우는 중이에요. 어떤 건설사는 가스에 기본 에어컨으로 돌아갔고, 어떤 데는 히트펌프에 올인했죠. 이상한 시장이에요.
 
 115. SAM: In my experience, strange markets are where small companies get in the door.
-    샘: 제 경험상, 이상한 시장이 작은 회사가 문 안에 들어가는 곳이에요.
+    샘: 제 경험상, 이상한 시장이야말로 작은 회사가 문을 비집고 들어가는 곳이에요.
 
 116. GWEN: Or where they get crushed. I've seen both. Dr. Liu, can I keep the napkin?
     그웬: 아니면 깔려 죽거나요. 둘 다 봤어요. 리우 박사님, 냅킨 가져가도 돼요?
@@ -366,14 +366,14 @@
 117. WEN: No, it's mine, but I'll send you a drawing tonight.
     웬: 아뇨, 제 거예요. 오늘 밤에 도면 보내 드릴게요.
 
-118. GWEN: Fair enough. Mr. Kowalski, I need a prototype order to go through my company for fifty motors to test in our lab in July, and if they pass, we talk production.
-    그웬: 그렇죠. 코왈스키 씨, 회사로 시제품 주문을 넣어야 해요. 7월에 우리 연구실에서 테스트할 모터 50개요. 통과하면 양산 얘기 하죠.
+118. GWEN: Fair enough. Mr. Kowalski, I'll put a prototype order through my company for fifty motors to test in our lab in July. If they pass, we talk production.
+    그웬: 그렇죠. 코왈스키 씨, 회사를 통해 시제품 주문을 넣을게요. 7월에 우리 연구실에서 테스트할 모터 50개요. 통과하면 양산 얘기 하죠.
 
 119. SAM: Fifty motors in six weeks. Who signs it?
     샘: 모터 50개를 6주 안에. 서명은 누가 해요?
 
-120. GWEN: I do. Up to a hundred thousand dollars I don't need anybody, and that's the only power I have.
-    그웬: 제가요. 10만 달러까지는 아무 허락도 필요 없어요. 제가 가진 유일한 권한이죠.
+120. GWEN: I do. Up to a hundred thousand dollars, I don't need anybody's approval, and that's the only power I have.
+    그웬: 제가요. 10만 달러까지는 누구 승인도 필요 없어요. 제가 가진 유일한 권한이죠.
 
 121. TYLER: A hundred thousand without asking anybody is a good power to have.
     타일러: 아무한테도 안 묻고 10만이면 좋은 권한이네요.

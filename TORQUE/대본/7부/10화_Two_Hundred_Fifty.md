@@ -78,8 +78,8 @@
 021. PATTY: I'm wearing my grandmother's flag pin, which she wore at the 1976 bicentennial parade in Kettering.
     패티: 할머니 성조기 핀을 달았어요. 1976년 케터링 200주년 퍼레이드 때 할머니가 다셨던 거예요.
 
-022. STAN: They did, and everybody painted fire hydrants red, white, and blue, and Dayton had one that looked like Uncle Sam, which was terrible.
-    스탠: 그랬지. 다들 소화전을 빨강, 하양, 파랑으로 칠했어. 데이턴엔 엉클 샘처럼 생긴 것도 있었지. 끔찍했어.
+022. STAN: Everybody wore those. People painted fire hydrants red, white, and blue, and Dayton had one that looked like Uncle Sam, which was terrible.
+    스탠: 다들 그거 달았지. 사람들이 소화전을 빨강, 하양, 파랑으로 칠했어. 데이턴엔 엉클 샘처럼 생긴 것도 있었는데, 끔찍했어.
 
 023. LILY: Grandpa, you were there in 1976?
     릴리: 할아버지, 1976년에 거기 계셨어요?
@@ -174,19 +174,19 @@
 053. LILY: Was that Grandma?
     릴리: 그게 할머니예요?
 
-054. STAN: That was your grandma, Peggy, Margaret officially, although nobody called her that except the nuns. She bought me a new ice cream, and then she said, "You look like a man who needs a job."
-    스탠: 네 할머니야. 페기. 정식 이름은 마거릿인데, 수녀님들 말고는 아무도 그렇게 안 불렀어. 나한테 새 아이스크림을 사 주더니 그러더라. "일자리가 필요한 남자처럼 보이네요."
+054. STAN: That was your grandma Peggy. Officially it was Margaret, but nobody called her that except the nuns. She bought me a new ice cream, and then she said, "You look like a man who needs a job."
+    스탠: 네 할머니 페기야. 정식 이름은 마거릿인데, 수녀님들 말고는 아무도 그렇게 안 불렀어. 나한테 새 아이스크림을 사 주더니 그러더라. "일자리가 필요한 남자처럼 보이네요."
 
 055. ERIN: She did not say that, Stan.
-    에린: 설마 그렇게 말씀하셨어요, 스탠.
+    에린: 설마 그렇게 말씀하셨을 리가요, 스탠.
 
-056. STAN: She said that, and she was right. Her father worked at the GM plant in Moraine, and she said they were hiring, and when I said GM doesn't hire bread truck drivers, she said, "They hire people who show up."
+056. STAN: She said that, and she was right. Her father worked at the GM plant in Moraine, and she said they were hiring. When I said GM doesn't hire bread truck drivers, she said, "They hire people who show up."
     스탠: 그렇게 말했어. 그리고 맞았지. 그 아버지가 모레인 GM 공장에서 일했는데, 사람 뽑는다더라. GM은 빵 트럭 기사 안 뽑는다고 했더니 그러더라. "나타나는 사람을 뽑아요."
 
 057. TYLER: That's a great line.
     타일러: 명대사네요.
 
-058. STAN: She had a lot of great lines. So on Monday, July fifth, I put on my one good shirt and went to Moraine, and I stood in line for four hours, and on Tuesday, July sixth, they called me.
+058. STAN: She had a lot of great lines. So on Monday, July fifth, I put on my one good shirt and went to Moraine. I stood in line for four hours, and on Tuesday, July sixth, they called me.
     스탠: 명대사가 많은 여자였지. 그래서 7월 5일 월요일에 하나뿐인 좋은 셔츠를 입고 모레인에 갔어. 네 시간 줄 섰지. 그리고 7월 6일 화요일에 전화가 왔어.
 
 059. SAM: July sixth, 1976.
@@ -216,13 +216,13 @@
 067. SAM: I didn't know, Dad, I really didn't know.
     샘: 몰랐어요, 아빠. 진짜 몰랐어요.
 
-068. STAN: With my first paycheck, I bought Peggy a strawberry ice cream and a ring from a pawn shop on Third Street, and she said the ring was ugly, but she wore it for thirty-one years.
+068. STAN: With my first paycheck, I bought Peggy a strawberry ice cream and a ring from a pawn shop on Third Street. She said the ring was ugly, but she wore it for thirty-one years.
     스탠: 첫 월급으로 페기한테 딸기 아이스크림이랑 3번가 전당포에서 반지를 하나 사 줬어. 반지가 못생겼다고 하더니, 31년 동안 끼고 다녔어.
 
 069. ERIN: Stan.
-    에린: 아버님.
+    에린: 스탠.
 
-070. STAN: I know, I'm getting there. Here's the thing: before July of '76, I was a guy with a hot dog and a bad mood, and after it, I was a man who builds things, which is when my life started making sense.
+070. STAN: I know, I'm getting there. Here's the thing: before July of '76, I was a guy with a hot dog and a bad mood, and after it, I was a man who builds things. That's when my life started making sense.
     스탠: 알아, 거의 다 왔어. 요점은 이거야. 76년 7월 전엔 핫도그에 기분 나쁜 남자였는데, 그 뒤엔 뭘 만드는 남자가 됐어. 그때부터 내 인생이 말이 되기 시작했지.
 
 071. SAM: And how does Wen know all of this?
@@ -414,7 +414,7 @@
 133. STAN: I've been a witness to this boy since 1978. Go ahead.
     스탠: 이 녀석 증인은 1978년부터 서 왔어. 말해.
 
-134. SAM: Okay, three dates that don't move. One is Sunday dinners, the rule we set last spring, and since I've missed four of the last six, from now on I don't miss them, and if I'm in Washington, I fly home Saturday night.
+134. SAM: Okay, three dates that don't move. One, Sunday dinners. That's the rule we set last spring, and I've missed four of the last six. From now on I don't miss them, and if I'm in Washington, I fly home Saturday night.
     샘: 좋아. 움직이지 않는 날짜 세 개. 하나, 일요일 저녁. 지난봄에 정한 규칙인데 최근 여섯 번 중 네 번을 빠졌어. 이제부턴 안 빠져. 워싱턴에 있으면 토요일 밤 비행기로 와.
 
 135. LILY: Four out of six. I've been counting too.
@@ -432,7 +432,7 @@
 139. ERIN: It's been eleven. And what's three?
     에린: 11년이야. 그리고 셋은?
 
-140. SAM: Three is that after Lily leaves, you pick one thing, anything, and I don't get a vote, and I can't move it.
+140. SAM: Three, after Lily leaves, you pick one thing, anything. I don't get a vote, and I can't move it.
     샘: 셋, 릴리가 떠나고 나면 당신이 하나를 골라. 뭐든. 난 투표권 없고, 옮길 수도 없어.
 
 141. ERIN: That's a dangerous promise.
@@ -450,7 +450,7 @@
 145. STAN: Peggy's spoon, which she hit me with once in 1981, and I deserved it.
     스탠: 페기 숟가락. 1981년에 그걸로 한 대 맞았어. 맞을 만했지.
 
-146. ERIN: Sam, thank you, and I'm going to write those on the fridge in marker, not pencil.
+146. ERIN: Sam, thank you. I'm going to write those on the fridge in marker, not pencil.
     에린: 샘, 고마워. 그거 냉장고에 적어 둘 거야. 연필 말고 마커로.
 
 147. GLORIA: Hope gets pencil. Promises get marker. That's my rule.

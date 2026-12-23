@@ -18,8 +18,8 @@
 001. EARL: Is the microphone on? Somebody tap it. Not you, Tyler, you tap like you're breaking it.
     얼: 마이크 켜졌냐? 누가 좀 두드려 봐. 넌 말고, 타일러. 넌 부수는 것처럼 두드리니까.
 
-002. JAYDEN: It's on, Earl, and everybody can hear you, although they could hear you before the microphone too.
-    제이든: 켜졌어요, 얼. 다 들려요. 마이크 켜기 전에도 들렸지만요.
+002. JAYDEN: It's on, Earl, and everybody can hear you, but they could hear you without the microphone too.
+    제이든: 켜졌어요, 얼. 다 들려요. 마이크 없어도 들렸지만요.
 
 003. EARL: Good, then I'll turn it off. I don't trust things that make me louder.
     얼: 좋아, 그럼 끈다. 나를 더 크게 만드는 건 안 믿거든.
@@ -54,7 +54,7 @@
 013. DENISE: There are no student loans, and at the end, you're a journeyman motor technician with a certificate the whole state recognizes. Earn while you learn used to be normal in this town.
     드니즈: 학자금 대출도 없고, 끝나면 주 전체가 인정하는 자격증을 가진 숙련 모터 기술자가 돼요. 일하면서 배우기, 예전엔 이 동네에서 그게 평범한 일이었어요.
 
-014. SAM: My dad did it at GM in 1976, where somebody taught him on the line, and he taught Earl, and now Earl's teaching you.
+014. SAM: My dad did it at GM in 1976. Somebody taught him on the line, he taught Earl, and now Earl's teaching you.
     샘: 우리 아버지가 1976년 GM에서 그렇게 하셨어요. 누가 라인에서 아버지를 가르쳤고, 아버지는 얼을 가르쳤고, 이제 얼이 여러분을 가르치는 거예요.
 
 015. EARL: Your dad didn't teach me, Sam, he yelled at me for four days and bought me a beer on the fifth.
@@ -66,7 +66,7 @@
 017. EARL: Then I'll teach the same way, just without the beer. Company rules.
     얼: 그럼 나도 똑같이 가르치지. 맥주만 빼고. 회사 규칙이니까.
 
-018. JAYDEN: Can I say one thing? I'm Jayden, a team lead here in plant two, and three years ago I was an apprentice in plant one, when I was nineteen and broke a stator on my second day.
+018. JAYDEN: Can I say one thing? I'm Jayden, a team lead here in plant two, and three years ago I was a nineteen-year-old apprentice in plant one who broke a stator on his second day.
     제이든: 한마디 해도 돼요? 저 여기 2공장 조장 제이든이에요. 3년 전엔 저도 1공장 견습생이었는데, 열아홉에 둘째 날 스테이터를 깨 먹었어요.
 
 019. EARL: It was two stators, and a coffee cup.
@@ -99,7 +99,7 @@
 028. LILY: You must be Maddie.
     릴리: 너 매디구나.
 
-029. MADDIE: And you're Lily, Torque Monster, who lost to us by two points.
+029. MADDIE: And you're Lily from Torque Monster, the team that lost to us by two points.
     매디: 넌 릴리지. 우리한테 2점 차로 진 토크 몬스터.
 
 030. LILY: And your motor overheated in the last thirty seconds.
@@ -108,7 +108,7 @@
 031. MADDIE: That's exactly why I'm here.
     매디: 그래서 내가 여기 온 거야.
 
-032. EARL: Okay, here she is, Betsy, who we bought at auction in 2016 for eleven thousand dollars from a factory that closed, and every motor that leaves this company passes through her.
+032. EARL: Okay, here she is: Betsy. We bought her at auction in 2016 for eleven thousand dollars from a factory that closed, and every motor that leaves this company passes through her.
     얼: 자, 여기 계신다. 베치. 2016년에 문 닫은 공장 경매에서 1만 1천 달러에 샀어. 이 회사를 떠나는 모터는 전부 이분을 거쳐 가.
 
 033. EARL: In Korea, at our partner's company, every new employee bows to their first machine, but here we don't bow, we put a hand on her frame, one at a time.
@@ -133,7 +133,7 @@
     매디: 잠깐, 진짜?
 
 040. LILY: Ask Earl. He has pictures, and he shows them to everybody.
-    릴리: 얼한테 물어봐. 사진 있는데, 다들한테 보여 줘.
+    릴리: 얼한테 물어봐. 사진 있는데, 아무한테나 다 보여 줘.
 
 041. EARL: Only to people I like. Okay, that's forty hands, and now Betsy knows you. Everybody back on the bus; class starts in plant two at nine.
     얼: 좋아하는 사람한테만. 좋아, 손 마흔 개 끝. 이제 베치가 너희를 알아. 다시 버스 타. 2공장에서 아홉 시에 수업 시작이다.
@@ -181,15 +181,15 @@
     데니스: 그러니까 문법이 일부러 틀린 거네요.
 
 056. EARL: The grammar is from Moraine, 1981, and you don't fix the grammar. Here's the second part. Write this down: "Metal don't lie. Today you find out if you do."
-    얼: 그 문법은 1981년 모레인산이야. 문법은 고치는 거 아니다. 두 번째 부분 받아 적어. "쇠는 거짓말 안 해. 오늘 너희가 하는지 알게 될 거다."
+    얼: 그 문법은 1981년 모레인산이야. 문법은 고치는 거 아니다. 두 번째 부분 받아 적어. "쇠는 거짓말 안 해. 너희가 거짓말하는지는 오늘 알게 될 거다."
 
-057. ISAIAH: What does that mean, sir, when none of us are lying to you?
+057. ISAIAH: What does that mean, sir? None of us are lying to you.
     아이제이아: 그게 무슨 뜻이에요? 저희 중에 거짓말하는 사람 없는데요.
 
 058. EARL: Everybody lies a little. "I checked it." Did you? "I tightened it." To the number, or until it felt tight? The metal always knows. So you check, and you write it down.
     얼: 다들 조금씩은 거짓말해. "확인했어요" 하는데 진짜 했어? "조였어요" 하는데 숫자대로야, 아니면 꽉 조인 느낌 날 때까지야? 쇠는 늘 알아. 그러니까 확인하고 적어 둬.
 
-059. PATTY: That's why I have this notebook. It's got every motor I ever touched since December 2024, page by page.
+059. PATTY: That's why I have this notebook. It's got every motor I've touched since December 2024, page by page.
     패티: 그래서 내가 이 공책이 있는 거야. 2024년 12월부터 내가 만진 모터 전부, 한 장 한 장.
 
 060. MADDIE: Every motor since 2024, by hand?
@@ -246,7 +246,7 @@
 077. ISAIAH: Sir, when do we get to touch an actual motor?
     아이제이아: 저기요, 진짜 모터는 언제 만져 볼 수 있어요?
 
-078. EARL: After lunch, when you'll each wind one coil by hand, like I did in 1981, and then you'll take it apart and do it again.
+078. EARL: After lunch. Each of you will wind one coil by hand, like I did in 1981, and then you'll take it apart and do it again.
     얼: 점심 먹고. 내가 1981년에 했던 것처럼 각자 코일 하나를 손으로 감고, 그다음엔 풀어서 다시 감을 거다.
 
 079. MADDIE: But why by hand, when we have machines?
@@ -309,7 +309,7 @@
 098. SAM: I complain because I know what it's like.
     샘: 어떤지 아니까 잔소리하는 거야.
 
-099. PATTY: Okay, kids, the loading dock is the best lunch spot. It's shade until one o'clock, and after that, you cook.
+099. PATTY: Okay, kids, the loading dock is the best lunch spot. It's in the shade until one o'clock, and after that, you cook.
     패티: 자, 얘들아, 하역장이 점심 먹기 제일 좋아. 한 시까지는 그늘이고, 그다음엔 익어.
 
 100. DARNELL: Patty's been sitting in the shade at the loading dock since 2024. She knows the shade schedule better than the production schedule.
@@ -330,8 +330,8 @@
 105. PATTY: I got laid off from a warehouse too, in 2024, when I was fifty-two. I came here with my reading glasses and a lunch box. Look at me now. I'm a shift lead.
     패티: 나도 2024년에 쉰둘 나이로 물류창고에서 잘렸어. 돋보기랑 도시락 통 하나 들고 여기 왔는데, 지금 날 봐. 교대 반장이야.
 
-106. DENNIS: Fifty-two, that's me, same age, and the same story, just a little different.
-    데니스: 쉰둘이면 저네요. 같은 나이에 같은 이야기, 조금 다를 뿐이에요.
+106. DENNIS: Fifty-two is my age too, and it's the same story, just a little different.
+    데니스: 쉰둘이면 저랑 같은 나이네요. 이야기도 같고요. 조금 다를 뿐이에요.
 
 107. PATTY: Earl said you were in insurance.
     패티: 보험 했다며, 얼이 그러던데.
@@ -363,8 +363,8 @@
 116. MADDIE: I got into two, but I couldn't pay for either. My dad drives a truck and my mom cleans offices at night. It was four years of loans or two years of getting paid.
     매디: 두 군데 붙었는데 둘 다 학비를 못 냈어. 아빠는 트럭 운전하고 엄마는 밤에 사무실 청소하거든. 4년 동안 빚지느냐, 2년 동안 돈 받느냐였어.
 
-117. LILY: I'm sorry, Maddie, I didn't know, and I just assumed.
-    릴리: 미안, 매디. 몰랐어. 그냥 그런 줄 알았어.
+117. LILY: I'm sorry, Maddie, I didn't know that. I just assumed you'd picked this.
+    릴리: 미안, 매디. 몰랐어. 네가 그냥 이 길을 고른 줄 알았어.
 
 118. MADDIE: Don't be. I read about Ferrox, and the apprenticeship counts as credits at Sinclair. After two years I can transfer into engineering with no debt.
     매디: 미안해하지 마. 페록스에 대해 읽었는데, 여기 견습 과정이 싱클레어에서 학점으로 인정돼. 그래서 2년 뒤엔 빚 없이 공대로 편입할 수 있어.
@@ -399,7 +399,7 @@
 128. SAM: So how was it?
     샘: 그래서요, 어땠어요?
 
-129. EARL: The Navy kid wound a coil like he'd done it before, and the insurance guy wound it like he was filling out a form, neat, slow, and perfect, while the girl from Cincinnati took hers apart three times to see why.
+129. EARL: The Navy kid wound a coil like he'd done it before, and the insurance guy wound it like he was filling out a form, neat, slow, and perfect. And the girl from Cincinnati took hers apart three times to see why.
     얼: 해군 녀석은 전에 해 본 것처럼 감았고, 보험 양반은 서류 작성하듯이 깔끔하고 느리고 완벽하게 감았어. 그리고 신시내티 아가씨는 왜 그런지 보려고 세 번이나 풀었어.
 
 130. SAM: That's Lily's rival from the robotics finals in 2025.
@@ -450,11 +450,11 @@
 145. EARL: Lily told her the answer in the first five minutes. That's the difference between a rival and an enemy. You give a rival the answer.
     얼: 처음 5분 만에 말해 줬지. 그게 라이벌이랑 적의 차이야. 라이벌한텐 답을 주거든.
 
-146. SAM: That's my phone, and it's Victoria, on Labor Day?
+146. SAM: That's my phone. It's Victoria, on Labor Day?
     샘: 제 휴대폰이요. 빅토리아네. 노동절에?
 
-147. VICTORIA: Sam, I'm sorry to call on a holiday, but I just got a call from someone I used to work with at a private equity firm called Halberd Lane, and they'll call you next Monday.
-    빅토리아: 샘, 휴일에 전화해서 미안해요. 예전에 같이 일하던 사람한테서 방금 전화가 왔는데, 할버드 레인이라는 사모펀드예요. 다음 주 월요일에 전화할 거예요.
+147. VICTORIA: Sam, I'm sorry to call on a holiday, but I just heard from an old colleague who's now at a private equity firm called Halberd Lane. They'll call you next Monday.
+    빅토리아: 샘, 휴일에 전화해서 미안해요. 방금 예전 동료한테서 연락이 왔는데, 지금 할버드 레인이라는 사모펀드에 있어요. 다음 주 월요일에 그쪽에서 전화할 거예요.
 
 148. SAM: And what are they going to say?
     샘: 무슨 말을 하려고요?

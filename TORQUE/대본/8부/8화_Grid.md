@@ -15,7 +15,7 @@
 
 ## 대본
 
-001. KELLER: Mr. Kowalski, you called. I wasn't sure you would, since most people lose my card.
+001. KELLER: Mr. Kowalski, you called. I wasn't sure you would. Most people lose my card.
     켈러: 코왈스키 씨, 전화하셨네요. 하실지 몰랐어요. 대부분 제 명함을 잃어버리거든요.
 
 002. SAM: I keep cards. My CFO makes me. This is Dr. Wen Liu, our CTO.
@@ -195,7 +195,7 @@
 060. RENEE: Sixty megawatts at peak? Hold on. Brian, come here.
     르네: 피크 때 60메가와트요? 잠깐만요. 브라이언, 이리 와 봐요.
 
-061. KELLER: What happened, since you've got your face on?
+061. KELLER: What happened? You've got your face on.
     켈러: 무슨 일이에요? 그 얼굴 하고 있네.
 
 062. RENEE: If a customer can guarantee to cut sixty megawatts during peak hours, we could connect their first phase on the existing lines without the big new transformer, maybe two hundred megawatts, maybe in 2028.
@@ -213,10 +213,10 @@
 066. GLORIA: Wait, so the grid doesn't need to be bigger, it needs customers who are smarter.
     글로리아: 잠깐, 그러니까 전력망이 더 커야 하는 게 아니라, 고객이 더 똑똑해야 한다는 거네.
 
-067. RENEE: For fifty hours a year, yes, because the other eight thousand seven hundred hours, the grid has room.
+067. RENEE: For fifty hours a year, yes. The other eight thousand seven hundred hours, the grid has room.
     르네: 1년에 50시간 동안은요, 네. 나머지 8,700시간은 전력망에 여유가 있거든요.
 
-068. TYLER: And that's good for Mrs. Lattimore, right, because if they don't build the giant line, nobody pays for it?
+068. TYLER: And that's good for Mrs. Lattimore, right? If they don't build the giant line, nobody pays for it.
     타일러: 그럼 래티모어 할머니한테도 좋은 거죠? 거대한 송전선을 안 지으면 아무도 그 값을 안 내니까요.
 
 069. KELLER: Partly, because less new peak demand means less pressure on the capacity price, which is the auction on everybody's bill. It doesn't fix everything, but it helps.
@@ -243,7 +243,7 @@
 076. SAM: If every big building in your territory did what Wen just described, how many of those red dots could you connect without a new transformer?
     샘: 관할 안의 큰 건물들이 다 웬이 말한 걸 하면, 저 빨간 점 중 몇 개를 새 변압기 없이 연결할 수 있어요?
 
-077. RENEE: Nobody's ever asked me that. Hold on, and let me think like an engineer instead of a utility.
+077. RENEE: Nobody's ever asked me that. Hold on. Let me think like an engineer instead of a utility.
     르네: 그런 질문은 처음 받아요. 잠깐만요, 전력회사 말고 엔지니어처럼 생각해 볼게요.
 
 078. RENEE: Maybe a third, maybe more, because factories, hospitals and cold storage warehouses all have big pumps and fans. That's a lot of red dots that turn green.
@@ -258,7 +258,7 @@
 081. EARL: Loretta had her knee done, and I got bored.
     얼: 로레타 무릎 수술할 때 심심해서.
 
-082. RENEE: Mr. Kowalski, I'll be honest. In this building we think about one thing, which is building more lines, more transformers and more substations, since that's how utilities get paid.
+082. RENEE: Mr. Kowalski, I'll be honest. In this building we think about one thing, which is building more lines, more transformers and more substations. That's how utilities get paid.
     르네: 코왈스키 씨, 솔직하게 말할게요. 이 건물에선 송전선, 변압기, 변전소를 더 짓는 것 한 가지만 생각해요. 전력회사는 그렇게 돈을 벌거든요.
 
 083. RENEE: You just walked in and asked how to build less, and my boss won't love that, but I love it.
@@ -435,8 +435,8 @@
 140. ODESSA: Mr. Kowalski, the Greene County commissioners just voted two to one, yes, with all four of your conditions, plus two million dollars a year for ten years for old furnaces and fans in four counties, including Hoover Avenue.
     오데사: 코왈스키 씨, 그린 카운티 위원들이 방금 2 대 1로 찬성했어요. 당신 네 가지 조건 전부에다, 후버 애비뉴를 포함한 4개 카운티의 낡은 퍼니스와 팬을 위해 10년간 매년 200만 달러까지요.
 
-141. SAM: Mrs. Grant, that's, that's your homework, and you did that.
-    샘: 그랜트 여사님, 그건, 그건 여사님 숙제예요. 여사님이 해낸 거예요.
+141. SAM: Mrs. Grant, that's, that's everything you asked for, and you did that.
+    샘: 그랜트 여사님, 그건, 그건 여사님이 요구한 전부잖아요. 여사님이 해낸 거예요.
 
 142. ODESSA: We did that, and Glen Mercer voted against it, but he said to tell your daddy Leon's nephew says hello anyway.
     오데사: 우리가 해낸 거죠. 그리고 글렌 머서는 반대했는데, 그래도 리언 조카가 안부 전한다고 아버님께 전해 달래요.

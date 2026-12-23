@@ -24,20 +24,20 @@
 003. KURT: They're talking about fertilizer prices, so somewhere between twenty minutes and the rest of your life.
     커트: 비료값 얘기 중이니까, 20분에서 평생 사이요.
 
-004. TYLER: I've got twelve slides ready, which I cut down from thirty.
+004. TYLER: I've got twelve slides ready. I cut them down from thirty.
     타일러: 슬라이드 열두 장 준비됐어요. 서른 장에서 줄였어요.
 
 005. RUTH: Tyler, honey, put the slides away.
     루스: 타일러, 슬라이드 넣어 둬요.
 
-006. TYLER: You want me to put away all of them?
+006. TYLER: You want me to put all of them away?
     타일러: 전부 넣어 두라고요?
 
 007. RUTH: Nine farmers who've known each other for fifty years are sitting in that room. They don't want slides, they want to look at your face and decide if you're lying.
     루스: 그 방엔 50년 동안 서로 알고 지낸 농부 아홉 명이 앉아 있어요. 슬라이드는 필요 없어요. 당신 얼굴을 보고 거짓말하는지 판단하고 싶어 하죠.
 
-008. TYLER: Can I keep just one slide with the picture of the motor?
-    타일러: 모터 사진 한 장만 남겨도 돼요?
+008. TYLER: Can I keep just one slide, the one with the picture of the motor?
+    타일러: 모터 사진 있는 거 한 장만 남겨도 돼요?
 
 009. RUTH: You can keep the motor, but bring the real one, because farmers like to touch things.
     루스: 모터는 가져가요. 대신 진짜 걸로요. 농부들은 만지는 걸 좋아하거든요.
@@ -51,14 +51,14 @@
 012. SAM: It's a seven-and-a-half horsepower motor for grain bin aeration fans. It has the same mounting as the ones you use now, so it bolts right on. It uses ferrite magnets with no rare earths, and it's sealed against dust and moisture.
     샘: 곡물 저장통 통풍 팬용 7.5마력 모터예요. 지금 쓰시는 거랑 장착 방식이 같아서 그대로 볼트로 달면 되고, 희토류 없는 페라이트 자석에, 먼지랑 습기 차단 밀봉이에요.
 
-013. KURT: We call it the FX-A7, apparently. That's what the box says.
-    커트: 상자에 FX-A7이라고 써 있네요.
+013. KURT: It's called the FX-A7, apparently. That's what the box says.
+    커트: FX-A7이라고 하나 보네요. 상자에 그렇게 써 있어요.
 
 014. TYLER: The "A" is for agriculture, and the seven is for seven and a half. We rounded down to be humble.
     타일러: A는 농업의 A고, 7은 7.5마력이에요. 겸손하려고 내림했어요.
 
-015. KURT: Humble works here. Let me tell you how this place works before you go in. Story Prairie is a cooperative, which means the farmers own it, all eleven hundred members.
-    커트: 여기선 겸손이 통해요. 들어가기 전에 말씀드리면, 스토리 프레리는 협동조합이에요. 조합원 천백 명, 농부들이 주인이죠.
+015. KURT: Humble goes a long way here. Let me tell you how this place works before you go in. Story Prairie is a cooperative, which means the farmers own it, all eleven hundred members.
+    커트: 여기선 겸손이 잘 통해요. 들어가기 전에 말씀드리면, 스토리 프레리는 협동조합이에요. 조합원 천백 명, 농부들이 주인이죠.
 
 016. SAM: In plain English, how is a co-op different from a store?
     샘: 쉬운 말로 하면 협동조합은 가게랑 뭐가 달라요?
@@ -78,7 +78,7 @@
 021. KURT: It keeps me honest. We buy fertilizer, fuel, seed, and parts in bulk for the members, but we've never bought a motor company's product before. You'd be the first.
     커트: 덕분에 정직하게 살죠. 조합원을 위해 비료, 연료, 씨앗, 부품을 대량으로 사요. 모터 회사 제품은 한 번도 안 사 봤어요. 당신네가 처음이 될 거예요.
 
-022. RUTH: And they've been burned before, so tell him, Kurt.
+022. RUTH: And they've been burned before. Tell him, Kurt.
     루스: 그리고 크게 데인 적이 있어요. 말해 줘요, 커트.
 
 023. KURT: Back in twenty eleven, a company from out of state sold the co-op two hundred grain moisture sensors. They had a very nice salesman and a very nice brochure. Half the sensors died in a year, and the company disappeared.
@@ -93,10 +93,10 @@
 026. SAM: I can't promise we'll never make a mistake. But I can promise our phone number won't become a pizza place.
     샘: 우리가 절대 실수 안 한다고는 약속 못 해요. 하지만 우리 전화번호가 피자 가게가 되진 않을 거라고는 약속할 수 있어요.
 
-027. KURT: Say that inside, because Gene will like that.
+027. KURT: Say that inside. Gene will like that.
     커트: 안에서 그 말 하세요. 진이 좋아할 거예요.
 
-028. DALE: I brought you something for the presentation, bin number four's old fan motor, the one that's grinding.
+028. DALE: I brought you something for the presentation, the old fan motor from bin number four, the one that's grinding.
     데일: 발표에 쓰라고 4번 저장통 옛날 팬 모터 가져왔어요. 갈리는 소리 나던 거요.
 
 029. SAM: You took it off yourself, in the dark, in March?
@@ -123,13 +123,13 @@
 036. SAM: My phone. Earl. "Second drone line ran all week. Twelve hundred motors this month, no problem. Bonnie is happy. So am I."
     샘: 폰이요. 얼이에요. "2호 드론 라인 일주일 내내 돌았음. 이번 달 천이백 개 문제없음. 보니도 기분 좋고 나도 좋음."
 
-037. TYLER: The second line's running, so that's the Wyatt money working!
+037. TYLER: The second line's running! That's the Wyatt money at work.
     타일러: 2호 라인 돌아가요! 와이엇 돈이 일하고 있네요.
 
 038. RUTH: And who's Bonnie, if I may ask?
     루스: 근데 보니가 누구예요?
 
-039. SAM: She's our second test stand, Old Betsy's little sister, and Earl named her.
+039. SAM: She's our second test stand, Old Betsy's little sister. Earl named her.
     샘: 우리 두 번째 시험대요. 올드 베치 여동생인데, 얼이 이름 붙였어요.
 
 040. KURT: They're ready for you now. Good luck in there, and whatever you do, don't mention fertilizer.
@@ -138,10 +138,10 @@
 041. GENE: Come in and sit, Ohio. You've got twenty minutes, and we've already used up our patience on nitrogen.
     진: 들어와서 앉아, 오하이오. 20분 줄게. 우린 질소 비료 얘기로 인내심을 이미 다 썼거든.
 
-042. SAM: Thank you, Mr. Ostrander, and thank you all, and I'll keep it quick.
+042. SAM: Thank you, Mr. Ostrander, and thank you all. I'll keep it quick.
     샘: 감사합니다, 오스트랜더 씨. 모두 감사드리고, 짧게 할게요.
 
-043. TINA: Hi, Sam, I'm new on the board since I was elected in January, so I'm the one who still asks dumb questions.
+043. TINA: Hi, Sam, I'm new on the board. I was elected in January, so I'm the one who still asks dumb questions.
     티나: 안녕하세요, 샘. 1월에 뽑힌 이사회 신입이라, 아직 바보 같은 질문 하는 사람이 저예요.
 
 044. GENE: There are no dumb questions, Tina, only dumb salesmen.
@@ -160,7 +160,7 @@
     샘: 우리 건 같은 볼트, 같은 축에 맞아서 데일 씨가 40분이면 바꿀 수 있어요. 전기는 12퍼센트쯤 덜 쓰고, 밀봉돼 있어서 먼지랑 습기가 안 들어가요.
 
 049. TINA: Twelve percent less electricity? How much is that in actual dollars?
-    티나: 전기 12퍼센트 절약이요. 돈으로 치면 얼마예요?
+    티나: 전기를 12퍼센트 덜 쓴다고요? 돈으로 치면 얼마예요?
 
 050. SAM: For a fan that runs most of the winter, it's about a hundred and forty dollars a year per fan.
     샘: 겨울 대부분 도는 팬이면 팬 하나당 1년에 140달러쯤이요.
@@ -186,7 +186,7 @@
 057. GENE: The sensor company had a five-year warranty too back in twenty eleven, and their phone number is a pizza place now.
     진: 2011년 그 센서 회사도 보증 5년이었어. 지금 그 전화번호는 피자 가게고.
 
-058. SAM: Kurt told me, and I can't promise we'll never make a mistake, but I can promise our phone number won't become a pizza place.
+058. SAM: Kurt told me. I can't promise we'll never make a mistake, but I can promise our phone number won't become a pizza place.
     샘: 커트한테 들었어요. 절대 실수 안 한다고는 약속 못 해도, 우리 전화번호가 피자 가게가 되진 않을 거라고는 약속할 수 있어요.
 
 059. TINA: How can you promise that? Small companies go under all the time.
@@ -195,7 +195,7 @@
 060. SAM: That's a fair question. We started with nine people in a garage, and we're a hundred and twenty now. We have an Army contract and a twenty-five million dollar government loan that we signed last month.
     샘: 좋은 질문이에요. 차고에서 아홉 명으로 시작했어요. 지금은 백이십 명이에요. 육군 계약이 있고, 지난달에 서명한 2,500만 달러 정부 대출도 있어요.
 
-061. GENE: Government money, hm.
+061. GENE: Government money, huh?
     진: 정부 돈이라, 흠.
 
 062. SAM: It's a loan, not a gift, and we pay it back with interest. We also turned down the version that came with strings.
@@ -222,7 +222,7 @@
 069. SAM: You asked a lot of good ones.
     샘: 좋은 질문을 많이 하셨잖아요.
 
-070. GENE: I'll ask a better one, since we're nine farmers: why should we listen to a man from Ohio who's been in Iowa three times?
+070. GENE: I'll ask a better one. We're nine farmers, so why should we listen to a man from Ohio who's been in Iowa three times?
     진: 더 좋은 질문을 하지. 우린 농부 아홉이야. 아이오와에 세 번 와 본 오하이오 남자 말을 왜 들어야 해?
 
 071. SAM: Honestly, you shouldn't, not yet.
@@ -240,13 +240,13 @@
 075. RUTH: This man drove to our farm in February with a heater that only worked on one side. He looked at Dale's tractor, and he told us the truth. He said, "I can't fix it." Nobody ever says that.
     루스: 이 사람은 2월에 한쪽만 히터 나오는 차를 몰고 우리 농장에 왔어요. 데일 트랙터를 보고 사실대로 말했어요. "전 이거 못 고쳐요." 그런 말 하는 사람 아무도 없어요.
 
-076. TINA: That's true, salesmen always say they can fix it.
+076. TINA: That's true. Salesmen always say they can fix it.
     티나: 맞아요. 영업사원들은 맨날 고칠 수 있다고 하죠.
 
 077. RUTH: At church last week, he sat in the back for two hours and didn't say a word until Lorna asked him. Then he said he'd fix Tina's screen, not the courts, just the screen.
     루스: 지난주 교회에서는 두 시간 동안 뒤에 앉아서 로나가 묻기 전까지 한마디도 안 하더니, 법원 말고 티나 화면을 고치겠다고 했죠.
 
-078. GENE: I remember, because I'm the one who said talk is cheap.
+078. GENE: I remember. I'm the one who said talk is cheap.
     진: 기억나. 내가 말은 쉽다고 했지.
 
 079. RUTH: You did. So this isn't talk, it's a motor on a table. Dale will put one on bin number four, and if it fails, you know he'll tell everybody at the elevator by Thursday.
@@ -261,7 +261,7 @@
 082. RUTH: I'm not asking you to buy two thousand motors. I'm asking you to take a chance on a few. Let the members try them. Let reputation do the rest.
     루스: 모터 이천 개 사라는 거 아니야. 몇 개만 믿고 써 보자는 거야. 조합원들이 써 보게 하고, 나머진 평판이 알아서 하게 하자고.
 
-083. TINA: I like that idea of a pilot, like we did with the new seed variety two years ago.
+083. TINA: I like the idea of a pilot, like we did with the new seed variety two years ago.
     티나: 시범 구매 좋아요. 2년 전에 새 종자 품종 때 그렇게 했잖아요.
 
 084. GENE: The seed was good.
@@ -276,7 +276,7 @@
 087. SAM: Can I answer that one over coffee? I think it deserves more than twenty minutes.
     샘: 그건 커피 마시면서 대답해도 될까요? 20분으로는 부족한 질문 같아서요.
 
-088. GENE: Twenty minutes are up anyway. There are donuts in the back. Kurt, get the good ones.
+088. GENE: Twenty minutes is up anyway. There are donuts in the back. Kurt, get the good ones.
     진: 어차피 20분 다 됐어. 뒤에 도넛 있어. 커트, 좋은 걸로 가져와.
 
 089. KURT: There are no good ones, Gene. There's just the box from the gas station.
@@ -285,7 +285,7 @@
 090. GENE: Then get the box.
     진: 그럼 그 상자 가져와.
 
-091. TYLER: Is that it, did we fail, when nobody even said goodbye?
+091. TYLER: Is that it? Nobody even said goodbye, so did we fail?
     타일러: 이게 끝이에요? 아무도 인사도 안 했는데, 우리 떨어진 거예요?
 
 092. RUTH: You passed the first part, and now comes the real meeting.
@@ -318,7 +318,7 @@
 101. SAM: Then you call Lyle's guy. Kurt, who fixes things at the elevator?
     샘: 그럼 라일 쪽 사람한테 전화하세요. 커트, 엘리베이터에서 누가 고쳐요?
 
-102. KURT: That's Danny, who's been our maintenance man for fifteen years and can fix anything with a motor in it, if somebody lets him.
+102. KURT: That's Danny. He's been our maintenance man for fifteen years, and he can fix anything with a motor in it if somebody lets him.
     커트: 대니요. 15년째 우리 정비 담당인데, 누가 허락만 하면 모터 들어간 건 뭐든 고쳐요.
 
 103. SAM: Then we train Danny for free, and we send one of our people out here for two days. We'll leave spare motors and bearings at the elevator, so nobody waits for a box from Ohio.
@@ -333,7 +333,7 @@
 106. GENE: And if Danny can't fix it? Danny's good, but he's one man.
     진: 대니도 못 고치면? 대니가 잘하긴 해도 한 사람이야.
 
-107. SAM: Then you call me on this number, which is my cell phone, not a sales line or a call center, but me.
+107. SAM: Then you call me at this number. It's my cell phone, not a sales line or a call center. It's me.
     샘: 그럼 저한테 전화하세요. 이게 제 휴대폰 번호예요. 영업 번호나 콜센터 말고 저요.
 
 108. GENE: You'll regret giving that number to nine farmers.
@@ -348,7 +348,7 @@
 111. GENE: There are no dumb questions, Tina.
     진: 바보 같은 질문은 없다니까, 티나.
 
-112. TINA: Why are you really doing this, when Iowa is a long way from Dayton and there must be easier customers?
+112. TINA: Why are you really doing this? Iowa is a long way from Dayton, and there must be easier customers.
     티나: 진짜 이걸 왜 하세요? 아이오와는 데이턴에서 멀고, 더 쉬운 고객도 있을 텐데요.
 
 113. SAM: There are easier customers. But my dad worked thirty-two years at a GM plant that closed with a memo, and every machine he ever fixed, he was allowed to fix. I want to build things like that again.
@@ -363,13 +363,13 @@
 116. GENE: Now that's a business reason. I like both of them. Hold on, I'm calling Kurt over.
     진: 그건 사업적인 이유네. 둘 다 마음에 들어. 잠깐, 커트 부를게.
 
-117. KURT: Is this about price, Gene, and you want me to negotiate?
+117. KURT: Is this about price, Gene? You want me to negotiate?
     커트: 가격 얘기예요, 진? 협상하라고요?
 
 118. GENE: I want you to try.
     진: 해 보라고.
 
-119. KURT: Sam, we'd want a pilot of sixty motors that members sign up for, so at sixty, can you do better than eleven fifty?
+119. KURT: Sam, we'd want a pilot of sixty motors that members sign up for. At sixty, can you do better than eleven fifty?
     커트: 샘, 조합원들이 신청하는 식으로 모터 예순 개 시범 구매를 하고 싶어요. 예순 개면 1,150보다 낮출 수 있어요?
 
 120. SAM: Let me call my CFO. She'll yell at me, but she'll be fair.
@@ -402,7 +402,7 @@
 129. SAM: Then bin number four gets the first motor.
     샘: 그럼 4번 저장통이 첫 모터를 받는 거죠.
 
-130. GENE: All right, I'll put it to the board this afternoon, but I can tell you how it'll go, so give me your hand, Ohio.
+130. GENE: All right, I'll put it to the board this afternoon, but I can tell you how it'll go. Give me your hand, Ohio.
     진: 좋아. 오후에 이사회에 올릴 건데, 어떻게 될지는 지금 말해 줄 수 있지. 손 줘 봐, 오하이오.
 
 131. SAM: Mr. Ostrander.
@@ -444,7 +444,7 @@
 143. LYLE: I only told eleven people.
     라일: 난 열한 명한테만 말했어.
 
-144. GENE: Twenty percent off, when Greaves has never given this co-op twenty percent off anything, not in fifty-two years.
+144. GENE: Twenty percent off? Greaves has never given this co-op twenty percent off anything, not in fifty-two years.
     진: 20퍼센트 할인이라니. 그리브스는 52년 동안 이 조합에 뭐든 20퍼센트 깎아 준 적이 없어.
 
 145. RUTH: So what does that tell you, Gene? Say it out loud for us.

@@ -24,7 +24,7 @@
 003. PRUITT: No, thank you, I'll keep it, since I keep everything.
     프루잇: 아니요, 괜찮습니다. 제가 들고 있겠습니다. 저는 모든 걸 보관합니다.
 
-004. GLORIA: Pruitt, hm, any relation to Doug Prewitt at Miami Valley Savings, who's our banker?
+004. GLORIA: Pruitt, hm. Any relation to Doug Prewitt, our banker at Miami Valley Savings?
     글로리아: 프루잇이라. 혹시 우리 은행 담당인 마이애미 밸리 세이빙스의 더그 프루잇이랑 친척이세요?
 
 005. PRUITT: It's a different spelling, a different family, and a different sense of humor. I don't have one.
@@ -39,7 +39,7 @@
 008. SAM: Morning, Mr. Pruitt, I'm Sam Kowalski. Can I get you coffee? Our machine works today, mostly.
     샘: 안녕하세요, 프루잇 씨. 샘 코왈스키입니다. 커피 드릴까요? 오늘은 머신이 대체로 되거든요.
 
-009. PRUITT: I bring my own in the thermos. Accepting coffee from a contractor is not a violation, but I prefer to avoid the conversation.
+009. PRUITT: I bring my own in a thermos. Accepting coffee from a contractor is not a violation, but I prefer to avoid the conversation.
     프루잇: 보온병에 제 걸 가져옵니다. 계약업체에서 커피를 받는 건 위반은 아니지만, 그런 대화 자체를 피하고 싶습니다.
 
 010. SAM: Fair enough, and I'll drink yours if you change your mind.
@@ -69,7 +69,7 @@
 018. SAM: Does that count against us already, at eight oh two?
     샘: 그게 벌써 불리하게 작용해요? 이제 8시 2분인데.
 
-019. PRUITT: Mr. Kowalski, I don't count against anyone, I write down what I see, and other people decide what it means.
+019. PRUITT: Mr. Kowalski, I don't count anything against anyone. I write down what I see, and other people decide what it means.
     프루잇: 코왈스키 씨, 저는 누구에게도 불리하게 하지 않습니다. 본 걸 적을 뿐이고, 그 의미는 다른 사람들이 정합니다.
 
 020. GLORIA: That's exactly what the IRS said in 2009.
@@ -90,7 +90,7 @@
 025. PRUITT: I told you, I don't have a sense of humor.
     프루잇: 말씀드렸다시피, 저는 유머 감각이 없습니다.
 
-026. GLORIA: The room's this way, the conference room. It has a door that locks now, since we had it installed two weeks ago for a different set of rules.
+026. GLORIA: The room's this way, the conference room. It has a door that locks now. We had it installed two weeks ago for a different set of rules.
     글로리아: 방은 이쪽이에요. 회의실이요. 이제 문이 잠겨요. 2주 전에 다른 규정 때문에 달았거든요.
 
 027. PRUITT: You mean the cybersecurity requirements. I read your self-assessment, and it was minus forty-seven.
@@ -111,7 +111,7 @@
 032. SAM: What exactly is he looking for, in words I can understand?
     샘: 저 사람 정확히 뭘 찾는 거예요? 내가 알아듣게 말해 줘요.
 
-033. GLORIA: He wants to know three things, which are whether we can prove how many hours each person worked on the Army job, whether we can separate Army costs from everybody else's, and whether we're charging the Army for things they don't pay for.
+033. GLORIA: He wants to know three things: whether we can prove how many hours each person worked on the Army job, whether we can separate Army costs from everybody else's, and whether we're charging the Army for things they don't pay for.
     글로리아: 세 가지를 알고 싶어 해. 각자 육군 일에 몇 시간 일했는지 증명할 수 있는지, 육군 비용을 다른 비용이랑 분리할 수 있는지, 육군이 안 내는 걸 육군한테 청구하고 있진 않은지.
 
 034. SAM: What don't they pay for, when I thought the Army paid for everything?
@@ -129,7 +129,7 @@
 038. SAM: Is it in the wrong pile? Tell me the truth, Gloria.
     샘: 엉뚱한 데 들어가 있어요? 솔직히 말해 줘요, 글로리아.
 
-039. GLORIA: Not if I did my job, and I did my job, I just didn't do it in the way he wants to see it.
+039. GLORIA: Not if I did my job, and I did my job. I just didn't do it the way he wants to see it.
     글로리아: 내가 일을 제대로 했으면 아니지. 그리고 제대로 했어. 다만 저 사람이 보고 싶어 하는 방식으로 안 했을 뿐이야.
 
 040. SAM: What does that mean, exactly?
@@ -159,7 +159,7 @@
 048. PRUITT: Very good, now show me your indirect rate.
     프루잇: 아주 좋습니다. 이제 귀사의 간접비율을 보여 주십시오.
 
-049. GLORIA: It's in binder six, with overhead at forty-one percent and general and administrative at eighteen percent.
+049. GLORIA: It's in binder six. Overhead is forty-one percent, and general and administrative is eighteen percent.
     글로리아: 6번 바인더에 있어요. 제조 간접비 41퍼센트, 일반관리비 18퍼센트.
 
 050. PRUITT: And what exactly is in the overhead pool? Walk me through it.
@@ -189,7 +189,7 @@
 058. PRUITT: I write down everything, Ms. Banks. Now, where are the legal fees?
     프루잇: 저는 모든 걸 적습니다, 뱅크스 씨. 자, 법률 비용은 어디 있습니까?
 
-059. GLORIA: They're not in overhead and not in G and A, they're in a separate account, account nine-one-four, labeled "Litigation, unallowable."
+059. GLORIA: They're not in overhead, and they're not in G and A. They're in a separate account, account nine-one-four, labeled "Litigation, unallowable."
     글로리아: 제조 간접비에도, 일반관리비에도 없어요. 별도 계정에 있어요. 914번 계정, "소송, 불허 비용."
 
 060. PRUITT: You labeled it unallowable yourself?
@@ -243,7 +243,7 @@
 076. GLORIA: Patty, come in. Mr. Pruitt, this is Patty, who does materials and logistics.
     글로리아: 패티, 들어와. 프루잇 씨, 이쪽은 자재랑 물류 맡은 패티예요.
 
-077. PATTY: Hi. Gloria said to bring my notebook, but I don't know why, it's just my notebook.
+077. PATTY: Hi. Gloria said to bring my notebook, but I don't know why. It's just my notebook.
     패티: 안녕하세요. 글로리아가 공책 가져오라고 했는데, 왜인지 모르겠어요. 그냥 제 공책인데.
 
 078. PRUITT: May I see it? I promise I'll give it back.
@@ -274,7 +274,7 @@
     얼: 아니. 원래 얼굴이 그런 것 같아.
 
 087. PRUITT: Next is this receipt from Lou's Diner, November twenty-seventh, eight hundred and forty dollars. Which account is it in?
-    프루잇: 다음, 이 영수증입니다. 루스 다이너, 11월 27일, 840달러. 어느 계정입니까?
+    프루잇: 다음, 이 영수증입니다. 루네 다이너, 11월 27일, 840달러. 어느 계정입니까?
 
 088. GLORIA: That's Thanksgiving, an employee event in G and A, and it's not charged to the Army.
     글로리아: 그건 추수감사절이에요. 직원 행사로 일반관리비에 넣었고, 육군엔 청구 안 했어요.
@@ -294,7 +294,7 @@
 093. PRUITT: And then there's this one, "Pizza. Twelve large. Second shift, drone prototype, December fourth," which was charged to the Army job.
     프루잇: 그리고 이것. "피자. 라지 12판. 2교대, 드론 시제품, 12월 4일." 육군 작업에 청구됐군요.
 
-094. GLORIA: That one was Tyler, he did the expense report.
+094. GLORIA: That one was Tyler. He did the expense report.
     글로리아: 그건 타일러예요. 경비 보고서를 걔가 썼어요.
 
 095. PRUITT: Then I'd like to speak to Tyler, please. Now, if possible.
@@ -318,14 +318,14 @@
 101. SAM: Okay, give it to us straight.
     샘: 좋아요. 있는 그대로 말해 주세요.
 
-102. PRUITT: I always do. I found four deficiencies, and a deficiency is a weakness in your system that could cause the government to pay the wrong amount. It doesn't mean anyone stole anything, it means the system can't prove they didn't.
+102. PRUITT: I always do. I found four deficiencies, and a deficiency is a weakness in your system that could cause the government to pay the wrong amount. It doesn't mean anyone stole anything. It means the system can't prove they didn't.
     프루잇: 늘 그렇게 합니다. 미비점 네 개를 찾았습니다. 미비점은 정부가 잘못된 금액을 지급하게 만들 수 있는 시스템상의 약점입니다. 누가 훔쳤다는 뜻이 아니라, 안 훔쳤다는 걸 시스템이 증명하지 못한다는 뜻입니다.
 
 103. GLORIA: Go ahead, Mr. Pruitt.
     글로리아: 말씀하세요, 프루잇 씨.
 
 104. PRUITT: One is timekeeping. There's no written policy, the paper sheets are weekly instead of daily, and there are no job codes. Employees can't show which contract they worked on, except Ms. Patty, informally.
-    프루잇: 첫째, 근태 기록입니다. 서면 정책이 없고, 종이 기록이 일일이 아니라 주간이며, 작업 코드도 없습니다. 그래서 직원들이 어느 계약 일을 했는지 증명할 수 없습니다. 비공식적으로 패티 씨만 예외입니다.
+    프루잇: 첫째, 근태 기록입니다. 서면 정책이 없고, 종이 기록을 매일이 아니라 매주 쓰며, 작업 코드도 없습니다. 그래서 직원들이 어느 계약 일을 했는지 증명할 수 없습니다. 비공식적으로 패티 씨만 예외입니다.
 
 105. SAM: Okay, keep going.
     샘: 네, 계속하세요.
@@ -348,7 +348,7 @@
 111. PRUITT: It made number four, Mr. Novak, and it's not an achievement.
     프루잇: 4위입니다, 노박 씨. 자랑할 일은 아닙니다.
 
-112. SAM: So what happens now, do we lose the contract?
+112. SAM: So what happens now? Do we lose the contract?
     샘: 그럼 이제 어떻게 돼요? 계약을 잃어요?
 
 113. PRUITT: I'll send my report to Ms. Farrow by Friday. My recommendation will be that the Army withhold payment on the first milestone until you fix items one and two, which is standard.
@@ -385,10 +385,10 @@
     프루잇: 사실입니다. 제 일에선 같은 겁니다.
 
 124. SAM: Thank you, Mr. Pruitt, that was really fair.
-    샘: 감사합니다, 프루잇 씨. 진심이에요. 공정했어요.
+    샘: 감사합니다, 프루잇 씨. 정말 공정하셨어요.
 
-125. PRUITT: Don't thank me, just fix number one. I'll be back on January sixth at eight o'clock, and I'll bring my own coffee.
-    프루잇: 감사하지 마시고 첫째나 고치십시오. 1월 6일 여덟 시에 다시 오겠습니다. 커피는 제가 가져오겠습니다.
+125. PRUITT: Don't thank me. Just fix number one. I'll be back on January sixth at eight o'clock, and I'll bring my own coffee.
+    프루잇: 감사하지 마시고 첫째부터 고치십시오. 1월 6일 여덟 시에 다시 오겠습니다. 커피는 제가 가져오겠습니다.
 
 126. GLORIA: I have a bottle of red wine in my bottom drawer that's been there since 2023, for an emergency.
     글로리아: 맨 아래 서랍에 2023년부터 넣어 둔 레드 와인이 한 병 있어. 비상용이었지.
@@ -396,19 +396,19 @@
 127. SAM: Is this an emergency, Gloria?
     샘: 지금이 비상이에요, 글로리아?
 
-128. GLORIA: This is the definition of an emergency, so sit down, here are two paper cups. Don't tell Pruitt, it's an unallowable cost.
-    글로리아: 이게 바로 비상의 정의야. 앉아. 종이컵 두 개. 프루잇한텐 말하지 마. 불허 비용이니까.
+128. GLORIA: This is the definition of an emergency. Sit down, and here are two paper cups. Don't tell Pruitt, because it's an unallowable cost.
+    글로리아: 이게 바로 비상의 정의야. 앉아. 종이컵 두 개 여기 있어. 프루잇한텐 말하지 마. 불허 비용이니까.
 
 129. SAM: Gloria, I'm sorry. I knew the Army would be paperwork, but I didn't know it would be this much paperwork.
     샘: 글로리아, 미안해요. 육군이 서류 일일 줄은 알았는데, 이렇게 많을 줄은 몰랐어요.
 
 130. GLORIA: You know what the worst part is? He was right about every single thing, the weekly paper timesheets and the rates once a year. I've been doing it the bank way, and the bank doesn't care which motor Darnell touched on Wednesday.
-    글로리아: 제일 최악이 뭔지 알아? 저 사람 말이 하나하나 다 맞았다는 거야. 주간 종이 시간표, 1년에 한 번 계산하는 비율. 난 은행 방식으로 해 왔거든. 은행은 다넬이 수요일에 어느 모터를 만졌는지 신경 안 써.
+    글로리아: 최악이 뭔지 알아? 저 사람 말이 하나하나 다 맞았다는 거야. 주간 종이 시간표, 1년에 한 번 계산하는 비율. 난 은행 방식으로 해 왔거든. 은행은 대넬이 수요일에 어느 모터를 만졌는지 신경 안 써.
 
-131. SAM: You're not a bank anymore, you're a defense contractor.
+131. SAM: You're not a bank anymore. You're a defense contractor.
     샘: 이제 은행이 아니잖아요. 방산 계약업체죠.
 
-132. GLORIA: Don't say that, it makes me sound like I sell missiles.
+132. GLORIA: Don't say that. It makes me sound like I sell missiles.
     글로리아: 그런 말 하지 마. 미사일 파는 사람 같잖아.
 
 133. SAM: We make motors, not missiles.
@@ -426,7 +426,7 @@
 137. SAM: Earl will hate it for two weeks, and then he'll be the one yelling at people who forget.
     샘: 형님은 2주 싫어할 거예요. 그다음엔 깜빡한 사람한테 소리 지르는 게 형님일걸요.
 
-138. GLORIA: That's true, that's exactly what happened with the safety glasses in 2018.
+138. GLORIA: That's true. That's exactly what happened with the safety glasses in 2018.
     글로리아: 맞아. 2018년 보안경 때 딱 그랬지.
 
 139. SAM: And the money, the seven hundred thousand, when do we actually see it?
@@ -444,7 +444,7 @@
 143. SAM: From Wyatt?
     샘: 와이엇한테서요?
 
-144. GLORIA: From Wyatt, who answered our seven questions and gave us until January to decide, "after the holidays, when everyone's heads are clear," he says.
+144. GLORIA: From Wyatt. He answered our seven questions and gave us until January to decide, "after the holidays, when everyone's heads are clear," as he puts it.
     글로리아: 와이엇. 우리 질문 일곱 개에 답했고, 결정은 1월까지 하래. "연휴 지나고 다들 머리가 맑아졌을 때"라나.
 
 145. SAM: Read me the important parts of what he said.
@@ -462,8 +462,8 @@
 149. SAM: And what did he say?
     샘: 그래서요?
 
-150. GLORIA: He wrote, "Possible. Smaller amount. Standard rate. Let's talk in January." Sam, he left a door open, just a crack, and I can smell it from here.
-    글로리아: 이렇게 썼어. "가능. 금액은 축소. 표준 금리. 1월에 얘기합시다." 샘, 문을 열어 뒀어. 아주 조금. 여기서도 냄새가 나.
+150. GLORIA: He wrote, "Possible. Smaller amount. Standard rate. Let's talk in January." Sam, he left a door open, just a crack, and I can feel the draft from here.
+    글로리아: 이렇게 썼어. "가능. 금액은 축소. 표준 금리. 1월에 얘기합시다." 샘, 문을 열어 뒀어. 아주 조금. 여기서도 바람이 느껴져.
 
 ---
 

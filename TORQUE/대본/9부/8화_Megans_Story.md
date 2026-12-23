@@ -66,7 +66,7 @@
 017. SAM: Hi, Megan, you're on speaker, and Ben's here, along with Wen and Gloria and Earl and Tyler.
     샘: 안녕하세요, 메건. 스피커예요. 벤이 있고, 웬이랑 글로리아랑 얼이랑 타일러도 같이 있어요.
 
-018. MEGAN: That's a lot of people for one phone call, so good evening, everybody. Ben, it's nice to hear your voice, and are you in a bathrobe?
+018. MEGAN: That's a lot of people for one phone call. Good evening, everybody. Ben, it's nice to hear your voice. Are you in a bathrobe?
     메건: 전화 한 통에 사람이 많네요. 다들 안녕하세요. 벤, 목소리 들으니 반가워요. 목욕 가운 입으셨어요?
 
 019. BEN: How do you know that?
@@ -84,7 +84,7 @@
 023. BEN: Megan, before you do, you understand that we can't confirm anything.
     벤: 메건, 읽기 전에, 우리가 아무것도 확인해 줄 수 없다는 건 알지?
 
-024. MEGAN: I understand you can't confirm anything, but I'd still like you to hear it, so are you ready?
+024. MEGAN: I understand you can't confirm anything, but I'd still like you to hear it. Are you ready?
     메건: 확인 못 해 주시는 건 알아요. 그래도 들어 주셨으면 해요. 준비됐어요?
 
 025. SAM: Go ahead, Megan.
@@ -108,7 +108,7 @@
 031. SAM: I can't answer that, Megan, and I'm sorry. There's a protective order, and I'm going to respect it, even when it's inconvenient. Especially when it's inconvenient.
     샘: 그건 대답 못 해요, 메건, 미안해요. 보호명령이 있고, 난 그걸 존중할 거예요. 불편할 때도요. 불편할 때일수록 더요.
 
-032. MEGAN: That's a good sentence, so can I quote you on that?
+032. MEGAN: That's a good sentence. Can I quote you on that?
     메건: 좋은 문장이네요. 그거 인용해도 돼요?
 
 033. SAM: Ben?
@@ -117,7 +117,7 @@
 034. BEN: That one, yes, on the record, but word for word, please.
     벤: 그건 돼, 공식 발언으로. 대신 토씨 하나 안 틀리게, 부탁해.
 
-035. MEGAN: Word for word, I always do. Sam, I'd like to talk to you in person tonight, not for the story, because I'm in Dayton, at Lou's.
+035. MEGAN: Word for word, I always do. Sam, I'd like to talk to you in person tonight, not for the story. I'm in Dayton, at Lou's.
     메건: 토씨 하나 안 틀리게, 늘 그래요. 샘, 오늘 밤 직접 얘기하고 싶어요. 기사 때문이 아니라요. 저 데이턴의 루스에 있어요.
 
 036. EARL: She's at Lou's at this hour, when Donna closes at ten thirty on weeknights?
@@ -144,20 +144,20 @@
 043. DONNA: Your lawyer isn't here, and I'll be in the kitchen, not listening, mostly.
     도나: 변호사는 여기 없잖아. 난 주방에 있을게, 안 들을게. 거의.
 
-044. MEGAN: Thanks for coming out in the snow, because you didn't have to.
+044. MEGAN: Thanks for coming out in the snow. You didn't have to.
     메건: 눈 오는데 와 줘서 고마워요. 안 와도 됐는데.
 
 045. SAM: You drove from Columbus in the snow to tell me something you could have said on the phone, and I wanted to know why.
     샘: 전화로도 할 수 있었던 말을 하려고 눈 오는데 콜럼버스에서 운전해 왔잖아요. 왜인지 알고 싶었어요.
 
-046. MEGAN: Because I wanted to say this to your face. I've been covering you for a year and a half. I've been fair. Sometimes I've been unfair to you, too, because fair isn't the same as kind.
-    메건: 얼굴 보고 이 말을 하고 싶었으니까요. 1년 반 동안 당신을 취재했어요. 공정하게 했어요. 가끔은 당신한테 불공정하기도 했고요. 공정한 건 친절한 거랑 다르니까.
+046. MEGAN: Because I wanted to say this to your face. I've been covering you for a year and a half, and I've been fair. Sometimes it felt unfair to you, I know, because fair isn't the same as kind.
+    메건: 얼굴 보고 이 말을 하고 싶었으니까요. 1년 반 동안 당신을 취재했고, 공정하게 했어요. 가끔은 당신한테 불공정하게 느껴졌을 거예요. 공정한 건 친절한 거랑 다르니까.
 
 047. SAM: You asked about Wen's passport on live TV, in front of my whole factory.
     샘: 생방송에서 우리 공장 사람들 다 보는 앞에서 웬 여권 얘기를 물었죠.
 
 048. MEGAN: I did, and then I spent three weeks finding out who sent everybody that question, and both things were my job.
-    메건: 그랬죠. 그리고 3주 동안 누가 다들한테 그 질문을 돌렸는지 알아냈어요. 둘 다 제 일이었어요.
+    메건: 그랬죠. 그리고 3주 동안 누가 그 질문을 여기저기 돌렸는지 알아냈어요. 둘 다 제 일이었어요.
 
 049. SAM: So why are you here, Megan?
     샘: 그래서 여긴 왜 왔어요, 메건?
@@ -174,10 +174,10 @@
 053. SAM: And not Kevin, either.
     샘: 케빈도 아니고요.
 
-054. MEGAN: I called Kevin in October, and he said he'd only talk under oath, and then he hung up. He's very careful now, so somebody taught him that.
+054. MEGAN: I called Kevin in October, and he said he'd only talk under oath, and then he hung up. He's very careful now. Somebody taught him that.
     메건: 10월에 케빈한테 전화했는데, 선서한 자리에서만 말하겠다더니 끊었어요. 이제 아주 조심스러워요. 누가 가르쳤나 봐요.
 
-055. SAM: His lawyer did, who's a very good one, and also very expensive.
+055. SAM: His lawyer taught him. That's a very good lawyer, and a very expensive one.
     샘: 그 친구 변호사가요. 아주 좋은 변호사인데, 엄청 비싸기도 하고요.
 
 056. MEGAN: So I need you to understand something. I know the rules better than you do. I won't ask you to break them. But I'm going to ask you one question that has nothing to do with any document.
@@ -219,16 +219,16 @@
 068. MEGAN: He said he grew up on a farm. She said it was a suburb with a horse. We printed "a suburb with a horse."
     메건: 그 의원이 농장에서 자랐다고 했거든요. 어머니는 말 한 마리 있는 교외였대요. 우린 "말 한 마리 있는 교외"라고 썼죠.
 
-069. SAM: I like Bernadette, and I'd hire Bernadette to check my invoices.
+069. SAM: I like Bernadette. I'd hire her to check my invoices.
     샘: 버나뎃 마음에 드네요. 우리 청구서 확인하라고 고용하고 싶어요.
 
-070. MEGAN: Everybody's afraid of Bernadette. Here's the number: the email is dated February eleventh, 2025, and two people who didn't know each other sent me copies separately, and both copies have the same internal message number in the header.
+070. MEGAN: Everybody's afraid of Bernadette. Here's the number. The email is dated February eleventh, 2025. Two people who didn't know each other sent me copies separately, and both copies have the same internal message number in the header.
     메건: 다들 버나뎃을 무서워해요. 숫자는 이거예요. 이메일 날짜가 2025년 2월 11일인데, 서로 모르는 두 사람이 따로 사본을 보냈고, 두 사본 머리글에 같은 내부 메시지 번호가 있어요.
 
 071. SAM: So it's real, then.
     샘: 그럼 진짜네요.
 
-072. MEGAN: Bernadette says it's real, and Calloway hasn't said it isn't. I sent them the two sentences on Monday and asked if they were authentic, so do you know what they answered?
+072. MEGAN: Bernadette says it's real, and Calloway hasn't said it isn't. I sent them the two sentences on Monday and asked if they were authentic. Do you know what they answered?
     메건: 버나뎃은 진짜래요. 그리고 캘러웨이는 아니라고 하지 않았어요. 월요일에 그 두 문장을 보내고 진짜냐고 물었는데, 뭐라고 답했는지 알아요?
 
 073. SAM: Let me guess, "No comment"?
@@ -237,7 +237,7 @@
 074. MEGAN: Worse. They said the email was "taken out of context." People don't say "out of context" about an email that doesn't exist.
     메건: 더 나빠요. 그 이메일이 "맥락에서 벗어났다"고 했어요. 존재하지도 않는 이메일에 대해 "맥락에서 벗어났다"고 하진 않잖아요.
 
-075. SAM: Who wrote it, and can you at least tell me that tonight?
+075. SAM: Who wrote it? Can you at least tell me that tonight?
     샘: 누가 썼는데요? 그거라도 오늘 밤에 말해 줄 수 있어요?
 
 076. MEGAN: It'll be in the story at six a.m. Everybody will know. You can wait seven hours.
@@ -261,11 +261,11 @@
 082. MEGAN: I steal good lines, so go ahead.
     메건: 좋은 대사는 훔치거든요. 해 봐요.
 
-083. SAM: Why do this, when Calloway is huge? They buy football ads and they have lawyers who have lawyers, so aren't you scared they'll come after you?
+083. SAM: Why do this, when Calloway is huge? They buy football ads, and they have lawyers who have lawyers. Aren't you scared they'll come after you?
     샘: 왜 이걸 해요? 캘러웨이는 거대하잖아요. 미식축구 광고를 사고 변호사의 변호사까지 있는데, 당신을 쫓아올까 봐 무섭지 않아요?
 
 084. MEGAN: My parents ran a dry cleaner in Columbus for twenty-six years. When I was twelve, a big chain opened across the street and told everybody our machines used dangerous chemicals. It wasn't true.
-    메건: 우리 부모님이 콜럼버스에서 26년 동안 세탁소를 하셨어요. 제가 열두 살 때 길 건너편에 대형 체인점이 생겨서 우리 기계가 위험한 화학물질을 쓴다고 다들한테 말했어요. 사실이 아니었어요.
+    메건: 우리 부모님이 콜럼버스에서 26년 동안 세탁소를 하셨어요. 제가 열두 살 때 길 건너편에 대형 체인점이 생겨서 우리 기계가 위험한 화학물질을 쓴다고 동네방네 말하고 다녔어요. 사실이 아니었어요.
 
 085. SAM: And what happened to the store?
     샘: 그래서 가게는 어떻게 됐어요?
@@ -276,8 +276,8 @@
 087. SAM: Just three paragraphs, huh?
     샘: 세 문단이라고요?
 
-088. MEGAN: Three paragraphs, and that's why. I'm not on your side, Sam, and I want you to understand that, because if you'd stolen something, I'd write that too, and I'd sleep fine.
-    메건: 세 문단, 그래서예요. 저 당신 편 아니에요, 샘, 그건 알아 주셨으면 해요. 당신이 뭘 훔쳤다면 그것도 썼을 거고, 잠도 잘 잤을 테니까요.
+088. MEGAN: Three paragraphs, and that's why. I'm not on your side, Sam, and I want you to understand that. If you'd stolen something, I'd write that too, and I'd sleep fine.
+    메건: 세 문단, 그래서예요. 저 당신 편 아니에요, 샘, 그건 알아 주셨으면 해요. 당신이 뭘 훔쳤다면 그것도 썼을 거고, 잠도 잘 잤을 거예요.
 
 089. SAM: I know, and that's exactly why I trust you, Megan.
     샘: 알아요. 바로 그래서 당신을 믿는 거예요, 메건.
@@ -297,14 +297,14 @@
 094. MEGAN: You're right, so Donna, split it.
     메건: 맞네요. 도나, 나눠서 계산해 주세요.
 
-095. DONNA: Nobody's paying, so go home, both of you, because it's snowing, and you both look like you haven't slept since Thanksgiving.
+095. DONNA: Nobody's paying. Go home, both of you, because it's snowing, and you both look like you haven't slept since Thanksgiving.
     도나: 아무도 안 내. 둘 다 집에 가. 눈 오고, 둘 다 추수감사절 이후로 못 잔 얼굴이야.
 
-096. TYLER: It's up at six oh-one a.m., everybody, it's up!
-    타일러: 오전 6시 1분에 올라왔어요, 다들, 올라왔어요!
+096. TYLER: It went up at six oh-one, everybody, it's up!
+    타일러: 6시 1분에 올라왔어요, 다들, 올라왔어요!
 
-097. GLORIA: Read the headline slowly, because I need to hear it before my coffee kicks in.
-    글로리아: 헤드라인 천천히 읽어 봐. 커피 효과 오기 전에 들어야겠어.
+097. GLORIA: Read the headline slowly, because my coffee hasn't kicked in yet.
+    글로리아: 헤드라인 천천히 읽어 봐. 커피 효과가 아직 안 왔거든.
 
 098. TYLER: "'Don't Change the Numbers': Inside Calloway's Race to Build a Rare-Earth-Free Motor. An investigative report by Megan Cho."
     타일러: "'숫자는 바꾸지 마라': 희토류 없는 모터를 만들기 위한 캘러웨이의 질주, 그 내막. 메건 조의 탐사 보도."
@@ -318,10 +318,10 @@
 101. TYLER: "The email was written by Martin Shaw, then head of motor development at Calloway. Shaw was placed on leave in June and is no longer with the company, according to two people familiar with the matter."
     타일러: "이메일은 당시 캘러웨이 모터 개발 책임자였던 마틴 쇼가 작성했다. 사정을 아는 두 사람에 따르면 쇼는 6월 휴직 처리됐고 현재는 회사를 떠난 상태다."
 
-102. WEN: Martin, of course it was Martin.
-    웬: 마틴, 역시 마틴이었네요.
+102. WEN: Martin. Of course it was Martin.
+    웬: 마틴. 역시 마틴이었네요.
 
-103. SAM: Keep going, Tyler, and does she mention us anywhere in it?
+103. SAM: Keep going, Tyler. Does she mention us anywhere?
     샘: 계속 읽어, 타일러. 우리 얘기 어디 나와?
 
 104. TYLER: "Ferrox CEO Sam Kowalski declined to discuss any documents, citing a court protective order. 'I'm going to respect it, even when it's inconvenient. Especially when it's inconvenient,' he said."
@@ -336,7 +336,7 @@
 107. GLORIA: Thank you, Megan, and thank you, Bernadette.
     글로리아: 고마워, 메건. 그리고 고마워, 버나뎃.
 
-108. TYLER: Oh, wow, there's more, because she's got return rates. "Three Midwest retailers said returns of Stryde Fury drills, which use Calloway EverSpin motors, ran between nine and twelve percent this fall, roughly three times the category average."
+108. TYLER: Oh, wow, there's more. She's got return rates. "Three Midwest retailers said returns of Stryde Fury drills, which use Calloway EverSpin motors, ran between nine and twelve percent this fall, roughly three times the category average."
     타일러: 오, 와, 더 있어요, 반품률도 있어요. "중서부 소매업체 세 곳은 캘러웨이 에버스핀 모터를 쓰는 스트라이드 퓨리 드릴의 올가을 반품률이 9~12퍼센트로, 같은 제품군 평균의 약 세 배라고 밝혔다."
 
 109. SAM: She found it herself, from three retailers, and not from Kim or from us.
@@ -369,7 +369,7 @@
 118. SAM: Martin is the first name, but I don't think he'll be the last.
     샘: 마틴이 첫 번째 이름이죠. 근데 마지막은 아닐 것 같아요.
 
-119. GLORIA: Okay, listen to me, all of you, because nobody posts this article, nobody shares it in the group chat, and nobody sends it to their cousins. Those are Ben's orders.
+119. GLORIA: Okay, listen to me, all of you. Nobody posts this article, nobody shares it in the group chat, and nobody sends it to their cousins. Those are Ben's orders.
     글로리아: 좋아, 다들 내 말 들어. 아무도 이 기사 올리지 말고, 단톡방에 공유도 하지 말고, 사촌들한테도 보내지 마. 벤의 지시야.
 
 120. EARL: Earl's Chili is going to explode by seven, because Patty's already typing.
@@ -390,7 +390,7 @@
 125. SAM: I know, but let's see if it spins anyway.
     샘: 알아요. 그래도 일단 돌려 보죠.
 
-126. TYLER: Sam, Calloway's stock just opened, so do you want to know?
+126. TYLER: Sam, Calloway's stock just opened. Do you want to know?
     타일러: 샘, 캘러웨이 주식 방금 개장했어요. 알고 싶으세요?
 
 127. SAM: Do I?
@@ -408,7 +408,7 @@
 131. TYLER: Renata from Ironjaw is calling.
     타일러: 아이언조의 레나타가 전화해요.
 
-132. RENATA: Sam, Gene read the article at breakfast and spilled his coffee, and he says he wants the final contract signed before Christmas, not after the pilot. Can your lawyers move that fast?
+132. RENATA: Sam, Gene read the article at breakfast and spilled his coffee. He wants the final contract signed before Christmas, not after the pilot. Can your lawyers move that fast?
     레나타: 샘, 진이 아침 먹다가 기사 읽고 커피를 쏟았어요. 시범 생산 끝나고가 아니라 크리스마스 전에 최종 계약 서명하고 싶대요. 그쪽 변호사들 그렇게 빨리 움직일 수 있어요?
 
 133. SAM: Ben will be thrilled, because he loves Christmas deadlines, but why the rush?
@@ -444,7 +444,7 @@
 143. SAM: Changes it how, exactly?
     샘: 정확히 어떻게 바꾸는데요?
 
-144. DANA: It goes up, today, which is exactly why I'm calling, because Calloway's general counsel called me at eight, not you, but me.
+144. DANA: It goes up, as of today. That's exactly why I'm calling, because Calloway's general counsel called me at eight. Not you, me.
     데이나: 오늘부로 올라갔어요. 바로 그래서 전화드리는 거예요. 캘러웨이 법무총괄이 여덟 시에 당신 말고 저한테 전화했거든요.
 
 145. GLORIA: Why would Calloway call the funder and not the company?
@@ -459,10 +459,10 @@
 148. DANA: Not on the phone. I'll be in Dayton on Tuesday, with our general counsel and a copy of our agreement. I suggest you have your lawyer read section nine before then.
     데이나: 전화로는 안 돼요. 화요일에 저희 법무 담당이랑 계약서 사본 들고 데이턴에 갈게요. 그 전에 변호사한테 9조를 읽어 보게 하시길 권해요.
 
-149. GLORIA: Section nine, and what's in section nine?
+149. GLORIA: Section nine? What's in section nine?
     글로리아: 9조라고? 9조에 뭐가 있는데?
 
-150. DANA: The part where we decide whether to keep paying, so I'll see you Tuesday.
+150. DANA: The part where we decide whether to keep paying. I'll see you Tuesday.
     데이나: 저희가 돈을 계속 낼지 말지 정하는 부분이요. 화요일에 뵙죠.
 
 ---

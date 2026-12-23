@@ -28,7 +28,7 @@
     샘: 아무도요, 그게 이상한 거예요. 60일인데 이메일도, 발표도 없이 그냥 자정이 지나가면서 끝나요.
 
 005. EARL: Sometimes nothing is the loudest thing in the room.
-    얼: 가끔은 아무것도 없는 게 방에서 제일 시끄러운 거야.
+    얼: 가끔은 아무 소리 없는 게 제일 시끄러운 법이야.
 
 006. BEN: Sam, it's Ben. Of course you're awake, so listen to me very carefully. The review period ended at midnight, and the administration did not disapprove, which means it's final.
     벤: 샘, 벤이야. 당연히 깨어 있겠지. 잘 들어. 심사 기간이 자정에 끝났고, 행정부가 거부하지 않았어. 확정이란 얘기야.
@@ -58,7 +58,7 @@
     벤: 에버스핀 2, 웬이 봐야 할 거야. 근데 오늘은, 샘, 오늘은 네가 이겼어. 오늘 밤 두 잔 하기로 나 자신이랑 약속했으니까 그 약속 지킬 거야.
 
 015. SAM: Thank you, Ben, for three years, and for the stairs.
-    샘: 고마워요, 벤, 3년 동안, 그 계단까지.
+    샘: 고마워요, 벤. 3년 동안 애써 준 것도, 그 계단도요.
 
 016. BEN: The third step's still loose, and the bakery won't fix it. Now go tell your people.
     벤: 세 번째 계단 아직 헐거워, 빵집이 안 고쳐 줘서. 이제 가서 직원들한테 말해.
@@ -79,7 +79,7 @@
     샘: 어서 쳐요, 패티.
 
 022. JAYDEN: That's the loudest she's ever rung it, and my ears are actually ringing.
-    제이든: 패티 아줌마가 친 것 중에 제일 크게 쳤어요, 진짜로 귀가 울려요.
+    제이든: 패티 아줌마가 지금까지 친 것 중에 제일 세게 쳤어요, 진짜로 귀가 울려요.
 
 023. DARNELL: Three years, man. I was an apprentice when they came for Kevin, and now I'm on a fan line with forty people.
     대넬: 3년이야, 와. 케빈 데려갔을 때 난 견습생이었는데, 지금은 마흔 명 있는 팬 라인에 있어.
@@ -97,9 +97,9 @@
     타일러: 초록 마커로 "수입배제: 발효. 5월 17일," 그리고 밑에 "런웨이: 36주." 글로리아, 저 칠판에 초록색이 이렇게 많은 건 처음 봐요.
 
 028. GLORIA: Don't get used to it, baby. Green is a mood, and black is the math.
-    글로리아: 익숙해지지 마, 얘. 초록은 기분이고, 검정이 수학이야.
+    글로리아: 익숙해지지 마, 얘. 초록은 기분이고, 검정이 계산이야.
 
-029. SAM: Okay, last thing, we've got new faces this morning, since our summer co-op students start today. Wen, do you want to introduce them?
+029. SAM: Okay, last thing. We've got new faces this morning, because our summer co-op students start today. Wen, do you want to introduce them?
     샘: 좋아, 마지막으로, 오늘 아침 새 얼굴들이 있어. 여름 코업 학생들이 오늘 시작하거든. 웬, 소개할래요?
 
 030. WEN: These are two co-op students from Purdue, Ravi Desai in electrical and Lily Kowalski in mechanical. They'll work in my lab on robot actuators, and they report to me, not to the CEO.
@@ -138,8 +138,8 @@
 041. TYLER: Sam, the phones started at eight-oh-one, and I've got a list. Do you want the good ones or the weird ones first?
     타일러: 대표님, 전화가 8시 1분부터 울리기 시작해서 목록 있어요. 좋은 거 먼저 들으실래요, 이상한 거 먼저 들으실래요?
 
-042. SAM: Give me the facts first, like what's happening at the border.
-    샘: 사실부터 줘, 국경에서 무슨 일이 일어나고 있는지.
+042. SAM: Give me the facts first. What's happening at the border?
+    샘: 사실부터 줘. 국경에선 무슨 일이 벌어지고 있어?
 
 043. TYLER: Megan says six trucks from Saltillo were turned back at Laredo this morning. Customs had the motor part numbers on a list, and two more trucks just sat there with their engines running.
     타일러: 메건 말로는 오늘 아침 살티요에서 온 트럭 여섯 대가 라레도에서 돌려보내졌대요. 세관 목록에 모터 부품 번호가 있었고, 두 대는 시동 켜 놓고 그냥 서 있었대요.
@@ -159,14 +159,14 @@
 048. TYLER: "Calloway is disappointed. We will appeal. We have already completed a new design, EverSpin 2, developed independently in Charlotte, and we expect to resume shipments soon. We remain the industrial base."
     타일러: "캘러웨이는 실망을 표합니다. 항소할 것입니다. 샬럿에서 독자 개발한 새 설계 에버스핀 2를 이미 완성했으며, 곧 출하를 재개할 것으로 예상합니다. 우리는 여전히 산업의 기반입니다."
 
-049. WEN: "Developed independently," they say, when it was four paragraphs in December, and now it's completed.
+049. WEN: "Developed independently," they say. In December it was four paragraphs, and now it's completed.
     웬: "독자 개발"이래요. 12월엔 네 문단이었는데, 이제 완성됐다네요.
 
 050. SAM: Can they just start shipping EverSpin 2 next week, or not?
     샘: 다음 주부터 에버스핀 2를 그냥 출하할 수 있어요, 없어요?
 
 051. WEN: Not unless Customs agrees it's different. Ben says they'll ask for a ruling, and Customs will ask us for comments, and I will read every page.
-    웬: 세관이 다르다고 인정하지 않으면 안 돼요. 벤 말로는 판단을 요청할 거고, 세관이 우리 의견을 물을 텐데, 전 모든 페이지를 읽을 거예요.
+    웬: 세관이 다르다고 인정하지 않으면 안 돼요. 벤 말로는 판단을 요청할 거고, 세관이 우리 의견을 물을 텐데, 저는 한 장도 빼놓지 않고 읽을 거예요.
 
 052. KAYLA: Sam, it's Kayla, and this is a quick call because I'm between meetings. Did you notice how quiet Washington was last night?
     케일라: 샘, 케일라예요. 회의 사이라 짧게 할게요. 어젯밤 워싱턴이 얼마나 조용했는지 눈치챘어요?
@@ -174,8 +174,8 @@
 053. SAM: I noticed, since I was up all night listening to it.
     샘: 눈치챘어요, 밤새 그 조용함을 듣고 있었으니까요.
 
-054. KAYLA: Calloway's people had meetings at the Trade Representative's office until Friday afternoon, and they tried everything, defense, jobs, cheap tools for working families. The answer was nothing, and that's a big deal.
-    케일라: 캘러웨이 쪽 사람들이 금요일 오후까지 무역대표부 사무실에서 미팅을 했는데, 국방, 일자리, 일하는 가정을 위한 싼 공구까지 다 해 봤어요. 그리고 답은 아무것도 없음이었는데, 그거 큰일이에요.
+054. KAYLA: Calloway's people had meetings at the Trade Representative's office until Friday afternoon, and they tried everything: defense, jobs, cheap tools for working families. The answer was nothing, and that's a big deal.
+    케일라: 캘러웨이 쪽 사람들이 금요일 오후까지 무역대표부 사무실에서 미팅을 했는데, 국방, 일자리, 일하는 가정을 위한 싼 공구까지 다 꺼냈어요. 그런데 돌아온 답은 아무것도 없었죠. 그게 엄청난 거예요.
 
 055. SAM: Why do you think they stayed out of it?
     샘: 왜 개입 안 했다고 생각해요?
@@ -187,7 +187,7 @@
     샘: 근데 내가 타이밍을 고른 게 아닌데요.
 
 058. KAYLA: Nobody does, but the smart ones just use it. The hearing's June ninth, and Theo sent the formal letter this morning. Bring a tie.
-    케일라: 아무도 안 골라요, 똑똑한 사람은 그냥 이용하죠. 청문회는 6월 9일이고, 테오가 오늘 아침 정식 서한을 보냈으니까 넥타이 챙겨요.
+    케일라: 고르는 사람은 없어요, 똑똑한 사람은 그냥 이용하는 거죠. 청문회는 6월 9일이고, 테오가 오늘 아침 정식 서한을 보냈으니까 넥타이 챙겨요.
 
 059. TYLER: Okay, now the weird ones, starting with a reporter from a Charlotte TV station who wants to know if you're "happy that Carolina jobs are at risk."
     타일러: 좋아요, 이제 이상한 거요. 먼저 샬럿 TV 기자가 "캐롤라이나 일자리가 위험해져서 기쁘냐"고 묻고 싶대요.
@@ -196,13 +196,13 @@
     샘: 사실대로 말해, 아니라고, 그건 기쁘지 않다고. 법이 지켜진 게 기쁜 거고, 그 둘은 다른 거야.
 
 061. JAYDEN: My uncle texted me to say it's a good day for Ohio, but now drills will cost more at Hammerline, and he wants to know if that's true.
-    제이든: 삼촌한테 문자 왔는데, 오하이오엔 좋은 날이지만 이제 해머라인에서 드릴 값이 오르냐고, 그게 사실이냐고 묻네요.
+    제이든: 삼촌한테 문자 왔는데, 오하이오엔 좋은 날이지만 이제 해머라인 드릴 값이 오를 거라던데 그게 사실이냐고 묻네요.
 
 062. GLORIA: It's a fair question, baby. The cheapest drill on the shelf was a ninety-nine-dollar Stryde with a stolen motor, and that drill's going away, so some people will pay twenty or thirty dollars more for the next one.
     글로리아: 정당한 질문이야, 얘. 진열대에서 제일 싼 드릴이 훔친 모터 든 99달러짜리 스트라이드였는데, 그 드릴이 사라지니까 어떤 사람들은 다음 드릴에 20달러, 30달러 더 내게 될 거야.
 
 063. DARNELL: And it'll last longer than three days without smoking.
-    대넬: 그리고 사흘 만에 연기 안 나고 더 오래가겠지.
+    대넬: 그리고 그건 사흘 만에 연기 나지도 않고 더 오래가겠지.
 
 064. GLORIA: That's true too, Jayden. Both things are true, so tell your uncle both.
     글로리아: 그것도 맞아, 제이든. 둘 다 사실이니까 삼촌한테 둘 다 말해 드려.
@@ -214,7 +214,7 @@
     샘: 질문에 따라 달라요, 메건.
 
 067. MEGAN: Three years ago you were thirty-eight people and a house loan, and today a Fortune fifty company can't import its own motor. How does that feel?
-    메건: 3년 전엔 서른여덟 명이랑 집 담보 대출이었는데, 오늘은 포춘 50대 기업이 자기 모터를 수입 못 해요. 기분이 어때요?
+    메건: 3년 전엔 직원 서른여덟 명에 집 담보 대출뿐이었는데, 오늘은 포춘 50대 기업이 자기 모터를 수입 못 해요. 기분이 어때요?
 
 068. SAM: It feels like the law worked, which is all I wanted, and you can quote that. And Megan, please mention the people in Saltillo. They didn't do this.
     샘: 법이 제대로 작동한 기분이에요, 내가 원한 건 그게 다예요. 그건 인용해도 돼요. 그리고 메건, 살티요 사람들 얘기도 꼭 써 줘요, 그 사람들이 한 일이 아니니까.
@@ -238,9 +238,9 @@
     샘: 무릎에 문제 있어요?
 
 075. WEN: Nothing is wrong with the knee, but something is right with the co-op student. Lily found a mark on the gear.
-    웬: 무릎엔 문제없어요. 근데 코업 학생한테 잘된 게 있어요, 릴리가 기어에서 자국을 찾았거든요.
+    웬: 무릎엔 문제없어요. 근데 코업 학생이 잘한 게 있어요, 릴리가 기어에서 자국을 찾았거든요.
 
-076. LILY: Mr. Kowalski, look at the output gear of the left knee, where there's a tiny polished line, right here, on one tooth only.
+076. LILY: Mr. Kowalski, look at the output gear of the left knee. There's a tiny polished line right here, on one tooth only.
     릴리: 코왈스키 씨, 왼쪽 무릎 출력 기어 보세요. 여기 이빨 하나에만 아주 작게 반들반들한 선이 있어요.
 
 077. SAM: Mr. Kowalski, okay. So what does the line mean?
@@ -250,7 +250,7 @@
     릴리: 거스가 앉았던 첫 번째 내려오기 때 생긴 것 같아요. 무릎이 힘을 놨다가 다시 잡을 때 이빨 하나가 충격을 다 받은 거예요. 부러지진 않았지만 기억하고 있어요.
 
 079. WEN: She's right. With a thirty-millisecond release, the gear pays for it. Now we know the fix wasn't only firmware, and the next knee needs a gear that forgives.
-    웬: 릴리 말이 맞아요. 30밀리초 힘을 놓으면 그 값을 기어가 치르거든요. 이제 수정이 펌웨어만으로 끝나는 게 아니란 걸 알았으니, 다음 무릎엔 봐주는 기어가 필요해요.
+    웬: 릴리 말이 맞아요. 30밀리초 힘을 놓으면 그 값을 기어가 치르거든요. 이제 수정이 펌웨어만으로 끝나는 게 아니란 걸 알았으니, 다음 무릎엔 충격을 너그럽게 받아 주는 기어가 필요해요.
 
 080. EARL: Metal don't lie.
     얼: 쇠는 거짓말 안 해.
@@ -282,7 +282,7 @@
 089. SAM: A recall? Is it because of the order?
     샘: 리콜이요? 명령 때문에요?
 
-090. RENATA: That's the funny part. They're not saying the order. They're saying "a potential overheating issue in a small number of units," when Kim Duffy's stores had eleven percent returns.
+090. RENATA: That's the funny part. They're not mentioning the order. They're saying "a potential overheating issue in a small number of units," when Kim Duffy's stores had eleven percent returns.
     레나타: 그게 웃긴 부분이에요, 명령 얘기는 안 하거든요. "일부 제품의 과열 가능성"이래요, 킴 더피네 매장 반품률이 11퍼센트였는데요.
 
 091. GLORIA: In plain English, they can't import new ones, so they finally admitted the old ones were bad. Funny how that works.
@@ -294,8 +294,8 @@
 093. SAM: So Stryde wants our motors now.
     샘: 그러니까 이제 스트라이드가 우리 모터를 원한다고요.
 
-094. RENATA: The company that's been selling a copy of your motor for nine months wants the real one, and Sam, I need to know what you're going to do. Our contract says no exclusivity, on page eleven, and yes, I read it.
-    레나타: 아홉 달 동안 당신 모터 복제품을 팔던 회사가 진짜를 원해요. 샘, 어떻게 할 건지 알아야겠어요. 우리 계약 11쪽에 독점이 없다고 돼 있는데, 네, 읽었어요.
+094. RENATA: The company that's been selling a copy of your motor for nine months wants the real one, and Sam, I need to know what you're going to do. Page eleven of our contract says no exclusivity, and yes, I read it.
+    레나타: 아홉 달 동안 당신 모터 복제품을 팔던 회사가 진짜를 원해요. 샘, 어떻게 할 건지 알아야겠어요. 우리 계약서 11쪽에 독점 조항이 없다고 돼 있거든요. 네, 읽어 봤어요.
 
 095. SAM: Renata, listen, you came to us when nobody else did. You have priority supply and I'll honor it, so Ironjaw gets every motor it ordered before anybody else gets one.
     샘: 레나타, 들어 봐요, 아무도 안 올 때 당신들이 우리한테 왔어요. 우선 공급권이 있고 난 그걸 지킬 거니까, 아이언조가 주문한 모터는 다른 누구보다 먼저 전부 받아요.
@@ -304,7 +304,7 @@
     레나타: 그다음엔요?
 
 097. SAM: After that, I don't know yet. I won't decide today, not on the day we won, because people make bad decisions on good days.
-    샘: 그다음은 아직 몰라요. 오늘은, 이긴 날엔 결정 안 해요. 사람은 좋은 날에 나쁜 결정을 하거든요.
+    샘: 그다음은 아직 몰라요. 오늘은 결정 안 해요, 이긴 날엔요. 사람은 좋은 날에 나쁜 결정을 하거든요.
 
 098. RENATA: Gene says to tell you his grandfather would agree, and then he says to tell you he's nervous anyway.
     레나타: 진이 할아버지도 동의하셨을 거라고 전해 달래요. 그러고는 그래도 불안하다고 전해 달래요.
@@ -315,7 +315,7 @@
 100. TYLER: Kim Duffy from Hammerline is on line two.
     타일러: 2번에 해머라인 킴 더피예요.
 
-101. KIM: Sam, I've got forty stores with empty endcaps as of tomorrow morning, since every Stryde Fury comes off the shelf, and corporate wants Ironjaw FX20s on every one of them by June first.
+101. KIM: Sam, I've got forty stores with empty endcaps as of tomorrow morning, because every Stryde Fury is coming off the shelf, and corporate wants Ironjaw FX20s on every one of them by June first.
     킴: 샘, 내일 아침부터 스트라이드 퓨리가 전부 빠져서 매장 마흔 곳 엔드캡이 비어요. 본사가 6월 1일까지 거기 전부 아이언조 FX20을 원해요.
 
 102. SAM: Forty stores, Kim, that's a lot of drills in two weeks.
@@ -348,17 +348,17 @@
 111. SAM: Nothing good ever happens with the door closed.
     샘: 문 닫고 하는 얘기 중에 좋은 건 없는데요.
 
-112. GLORIA: Sit down and look at this list, which has Stryde, Kestrel washers, Hammerline, two heat pump companies that bought EverSpin Comfort, and a medical cart company. That's eleven calls since nine, and all of them used to buy Calloway.
+112. GLORIA: Sit down and look at this list. It's got Stryde, Kestrel washers, Hammerline, two heat pump companies that bought EverSpin Comfort, and a medical cart company. That's eleven calls since nine, and all of them used to buy Calloway.
     글로리아: 앉아서 이 목록 봐. 스트라이드, 케스트렐 세탁기, 해머라인, 에버스핀 컴포트 사던 히트펌프 회사 두 곳, 의료 카트 회사 하나. 9시 이후 전화 열한 통인데, 다 예전에 캘러웨이 사던 데야.
 
 113. SAM: That's good news, though, isn't it?
     샘: 그래도 좋은 소식 아니에요?
 
 114. GLORIA: It's the best news and the most dangerous news. Opportunity knocks, baby, but it doesn't wait while you build a factory, and if we say yes to all of them, we break.
-    글로리아: 최고의 소식이자 제일 위험한 소식이야. 기회가 문을 두드리는 거지, 얘, 근데 공장 지을 때까지 기다려 주진 않아. 다 받으면 우린 부러져.
+    글로리아: 최고의 소식이자 제일 위험한 소식이야. 기회가 문을 두드리는 거지, 얘. 근데 공장 지을 때까지 기다려 주진 않아. 다 받았다간 우린 무너져.
 
-115. SAM: Julian said the same thing on Monday in different words, that "that's not a line, that's a building."
-    샘: 줄리언이 월요일에 다른 단어로 같은 말을 했어요. "그건 라인이 아니라 건물이다"라고요.
+115. SAM: Julian said the same thing last Monday in different words: "That's not a line, that's a building."
+    샘: 줄리언이 지난주 월요일에 다른 말로 똑같은 얘기를 했어요. "그건 라인이 아니라 건물이다"라고요.
 
 116. GLORIA: Julian Ashford said that? Then he's going to offer you money, and I'm going to want to hear it. Don't make that face.
     글로리아: 줄리언 애시퍼드가 그랬어? 그럼 너한테 돈을 제안할 거고, 나는 그 얘기 듣고 싶을 거야. 그러니까 그런 표정 짓지 마.
@@ -396,7 +396,7 @@
 127. LILY: Is that who I think it is?
     릴리: 제가 생각하는 그 사람이에요?
 
-128. SAM: Please go wait in the car, Lily. This one I take alone.
+128. SAM: Please go wait in the car, Lily. I'll take this one alone.
     샘: 차에서 좀 기다려, 릴리. 이건 혼자 받을게.
 
 129. VICTORIA: Hello, Sam, and congratulations. I said don't celebrate in public, but your production supervisor rang a bell so loudly that someone posted it, and it has forty thousand views.
@@ -423,8 +423,8 @@
 136. SAM: Why now, when he's been calling us "a lawsuit from Ohio" on television for six months?
     샘: 6개월 동안 텔레비전에서 우릴 "오하이오에서 온 소송"이라고 불러 놓고 왜 지금이에요?
 
-137. VICTORIA: Because this morning six trucks turned around at Laredo, and because Saltillo stops tomorrow. And because our board finished its independent review on Friday, which wasn't kind to anybody.
-    빅토리아: 오늘 아침 트럭 여섯 대가 라레도에서 돌아섰고, 내일이면 살티요가 멈추니까요. 그리고 우리 이사회가 금요일에 독립 조사를 끝냈는데, 누구한테도 친절하지 않았거든요.
+137. VICTORIA: Because this morning six trucks turned around at Laredo, and because Saltillo stops tomorrow. And because our board finished its independent review on Friday, and it wasn't kind to anybody.
+    빅토리아: 오늘 아침 트럭 여섯 대가 라레도에서 돌아섰고, 내일이면 살티요가 멈추니까요. 그리고 우리 이사회가 금요일에 독립 조사를 끝냈는데, 누구한테도 너그럽지 않았거든요.
 
 138. SAM: And does that include you?
     샘: 당신도 포함해서요?
@@ -441,7 +441,7 @@
 142. SAM: So when in June are we talking?
     샘: 그래서 6월 언제요?
 
-143. VICTORIA: After your hearing. Bradley wants to hear what you say about him in front of the Senate before he decides how much it's worth to stop you saying it again.
+143. VICTORIA: After your hearing. Bradley wants to hear what you say about him in front of the Senate before he decides how much it's worth to stop you from saying it again.
     빅토리아: 청문회 뒤에요. 브래들리는 당신이 상원 앞에서 자기 얘기를 뭐라고 하는지 먼저 듣고, 그다음에 당신이 그 말을 다시 못 하게 하는 데 얼마를 쓸지 정하고 싶어 해요.
 
 144. SAM: Then tell him something from me. I'm not going to the Senate to talk about him. I'm going to talk about my company, and he can't buy my silence, because I'm not planning to make any noise about him.
@@ -454,7 +454,7 @@
     샘: 당신은 믿어요?
 
 147. VICTORIA: I've stopped betting against you, Sam. It's bad for my career. Talk to Ben, and I'll send dates.
-    빅토리아: 당신 반대쪽에 거는 건 그만뒀어요, 샘, 경력에 안 좋더라고요. 벤이랑 얘기해요, 날짜 보낼게요.
+    빅토리아: 당신이 진다는 쪽에 거는 건 그만뒀어요, 샘. 경력에 안 좋더라고요. 벤이랑 얘기해요, 날짜 보낼게요.
 
 148. LILY: Well, was it her? You were on the phone for eleven minutes. I timed it.
     릴리: 그래서요, 그 사람이었어요? 11분 통화했어요, 제가 쟀거든요.

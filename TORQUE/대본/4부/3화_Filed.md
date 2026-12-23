@@ -483,7 +483,7 @@
 - **vigorously defend** — 강력히 방어하다 / 091–093
 - **take on (someone)** — ~에게 도전하다, 맞서다 / 098–099
 - **change the subject** — 화제를 돌리다 / 113
-- **bite a lemon** — (표정이) 시큼한 걸 씹은 듯 찡그리다 / 147
+- **bite into a lemon** — (표정이) 시큼한 걸 씹은 듯 찡그리다 / 147
 
 ## 현안 메모 (낭독하지 않음)
 

@@ -15,8 +15,8 @@
 
 ## 대본
 
-001. GLORIA: It's forty-one pages for one machine that dips motors in varnish, when my mortgage was nineteen pages.
-    글로리아: 모터를 바니시에 담그는 기계 하나 때문에 41쪽이야. 내 주택 대출 서류는 19쪽이었는데.
+001. GLORIA: It's forty-one pages for one machine that dips motors in varnish, and my mortgage was only nineteen.
+    글로리아: 모터를 바니시에 담그는 기계 하나 때문에 41쪽이야. 내 주택 대출 서류는 19쪽밖에 안 됐는데.
 
 002. WEN: It's not one machine, it's a whole line. And the length doesn't matter. Page twenty-six is what matters.
     웬: 기계 하나가 아니라 라인 전체예요. 그리고 길이는 상관없어요. 중요한 건 26쪽이에요.
@@ -27,7 +27,7 @@
 004. WEN: It's the emissions table, which shows what comes out of the chimney, how much, and how often.
     웬: 배출 표요. 굴뚝에서 뭐가 얼마나, 얼마나 자주 나오는지 보여 줘요.
 
-005. EARL: Remind me why we need a whole new varnish line, when we've got the old dip tank and Betsy doesn't care how the varnish got on.
+005. EARL: Remind me why we need a whole new varnish line. We've got the old dip tank, and Betsy doesn't care how the varnish got on.
     얼: 새 바니시 라인이 왜 필요한지 다시 말해 봐. 옛날 담금 탱크도 있고, 베치는 바니시가 어떻게 묻었는지 신경도 안 써.
 
 006. SAM: Because of the numbers. Tony's contractors want two thousand FX-B1s by September, and Gwen called this morning. Tell them, Tyler.
@@ -58,7 +58,7 @@
     샘: 그게 핵심이에요. 사람들이 냄새를 맡을 수 있잖아요. 그리고 새 라인은 주택가 옆 새 건물에 들어가요.
 
 015. GLORIA: Which is why there's a public hearing tonight at six. Enough neighbors asked Ohio EPA for one.
-    글로리아: 그래서 오늘 저녁 여섯 시에 공청회가 있는 거야. 주민들이 오하이오 환경청에 충분히 요청했거든.
+    글로리아: 그래서 오늘 저녁 여섯 시에 공청회가 있는 거야. 오하이오 환경청에 공청회를 요청한 주민이 충분히 많았거든.
 
 016. TYLER: How many requests did they actually get?
     타일러: 요청이 실제로 몇 건이나 들어왔어요?
@@ -111,11 +111,11 @@
 032. SAM: Then that's what we tell them, in plain English, with no slides.
     샘: 그럼 그걸 말해요. 쉬운 말로. 슬라이드 없이.
 
-033. TYLER: No slides, when there's a projector at the township hall?
+033. TYLER: No slides? There's a projector at the township hall.
     타일러: 슬라이드 없이요? 타운십 회관에 프로젝터 있는데요?
 
-034. SAM: Tyler, the last company that showed slides to people in this township was GM in 2008, and the slides said "restructuring," so nobody wants slides.
-    샘: 타일러, 이 타운십 사람들한테 마지막으로 슬라이드 보여 준 회사가 2008년 GM이야. 슬라이드에 "구조조정"이라고 써 있었어. 아무도 슬라이드 안 원해.
+034. SAM: Tyler, the last company that showed slides to people in this township was GM in 2008, and the slides said "restructuring." Nobody here wants slides.
+    샘: 타일러, 이 타운십 사람들한테 마지막으로 슬라이드 보여 준 회사가 2008년 GM이야. 슬라이드에 "구조조정"이라고 써 있었어. 여기선 아무도 슬라이드 안 원해.
 
 035. EARL: He's right. I was at that meeting, and they used a laser pointer.
     얼: 맞아. 나 그 회의에 있었어. 레이저 포인터까지 쓰더라.
@@ -183,8 +183,8 @@
 056. RICK: Thank you, that's more than anybody's told me. But "small amounts" is what everybody says. How will I know if the oxidizer breaks on a Saturday?
     릭: 감사합니다. 지금까지 누구한테 들은 것보다 많네요. 근데 "소량"은 다들 하는 말이에요. 토요일에 산화기가 고장 나면 제가 어떻게 압니까?
 
-057. WEN: If it drops below temperature, the line shuts down automatically, and that's in the permit.
-    웬: 온도 아래로 떨어지면 라인이 자동으로 멈춰요. 그건 허가에 들어 있어요.
+057. WEN: If it drops below operating temperature, the line shuts down automatically, and that's in the permit.
+    웬: 작동 온도 아래로 떨어지면 라인이 자동으로 멈춰요. 그건 허가에 들어 있어요.
 
 058. RICK: And who checks that?
     릭: 그건 누가 확인합니까?
@@ -213,8 +213,8 @@
 066. GLORIA: Sam, eight people have spoken about trucks, property values, and the smell from the old tank, and only two are glad about jobs.
     글로리아: 샘, 여덟 명이 말했어. 트럭, 집값, 옛 탱크 냄새. 일자리 생겨서 좋다는 사람은 둘뿐이야.
 
-067. SAM: She's right that it's ugly.
-    샘: 맞아요, 험악하네요.
+067. SAM: You're right, it's getting ugly.
+    샘: 맞아요, 험악해지네요.
 
 068. GLORIA: Don't say that into the microphone.
     글로리아: 그거 마이크에 대고 말하지 마.
@@ -234,8 +234,8 @@
 073. HALLORAN: Ask your questions, but remember that anything about the permit, I'll put in the record.
     핼로런: 질문하세요. 다만 허가에 관한 건 전부 기록에 넣는다는 거 기억하시고요.
 
-074. SAM: Mr. Tanner asked who checks on a Saturday, and you said nobody has that many inspectors. Is there anything the law lets me do that's more than the permit?
-    샘: 태너 씨가 토요일엔 누가 확인하냐고 물었고, 그만한 점검 인력은 없다고 하셨잖아요. 법적으로 제가 허가보다 더 할 수 있는 게 있나요?
+074. SAM: Mr. Tanner asked who checks on a Saturday, and you said nobody has that many inspectors. Is there anything the law lets me do beyond what the permit requires?
+    샘: 태너 씨가 토요일엔 누가 확인하냐고 물었고, 그만한 점검 인력은 없다고 하셨잖아요. 법적으로 제가 허가 요건 이상으로 할 수 있는 게 있나요?
 
 075. HALLORAN: More? Companies usually ask me how to do less.
     핼로런: 더요? 회사들은 보통 어떻게 덜 할지를 묻는데요.
@@ -243,13 +243,13 @@
 076. SAM: I'm asking about more, though.
     샘: 전 더 하는 걸 묻는 거예요.
 
-077. HALLORAN: Legally, the permit is the floor, not the ceiling, and some companies sign a good neighbor agreement, which is separate, and we don't enforce it.
+077. HALLORAN: Legally, the permit is the floor, not the ceiling. Some companies sign a good neighbor agreement. That's separate, and we don't enforce it.
     핼로런: 법적으로 허가는 최소 기준이지 상한이 아닙니다. 어떤 회사들은 좋은 이웃 협약을 맺어요. 그건 별개라서 저희가 집행하진 않습니다.
 
 078. SAM: What does that mean in plain English?
     샘: 그게 쉬운 말로 뭐예요?
 
-079. HALLORAN: In plain English, it's a written promise to your neighbors with details like truck hours, who to call, and what you'll publish, and if you break it, they don't call me, they call the newspaper, which is sometimes stronger.
+079. HALLORAN: In plain English? It's a written promise to your neighbors, with details like truck hours, who to call, and what you'll publish. If you break it, they don't call me, they call the newspaper, which is sometimes stronger.
     핼로런: 쉬운 말로요? 이웃한테 하는 서면 약속이에요. 트럭 운행 시간, 연락처, 뭘 공개할지 같은 세부 사항까지요. 어기면 저한테 전화 안 하고 신문사에 전화하죠. 그게 더 셀 때도 있어요.
 
 080. SAM: What do neighbors usually ask for?
@@ -261,11 +261,11 @@
 082. SAM: How much money are we talking?
     샘: 얼마나 드는데요?
 
-083. HALLORAN: A decent monitor and five years of data hosting would be maybe thirty or forty thousand, and I'm not telling you to do it, I'm telling you what people ask for.
+083. HALLORAN: A decent monitor and five years of data hosting would be maybe thirty or forty thousand. I'm not telling you to do it. I'm telling you what people ask for.
     핼로런: 괜찮은 측정기에 5년 치 데이터 호스팅이면 3만에서 4만쯤이요. 하라는 게 아니라, 사람들이 뭘 요구하는지 말씀드리는 겁니다.
 
-084. SAM: Understood. Mr. Halloran, can I ask something personal about why you took this job?
-    샘: 알겠습니다. 핼로런 씨, 개인적인 거 하나 여쭤도 될까요? 이 일은 왜 하세요?
+084. SAM: Understood. Mr. Halloran, can I ask something personal? Why did you take this job?
+    샘: 알겠습니다. 핼로런 씨, 개인적인 거 하나 여쭤도 될까요? 이 일은 왜 하시게 됐어요?
 
 085. HALLORAN: I grew up in Middletown, near the steel mill. My mother hung laundry outside, and it came back gray. I wanted to be the person who reads the footnotes, that's all.
     핼로런: 미들타운 제철소 근처에서 자랐어요. 어머니가 밖에 빨래를 널면 회색이 돼서 돌아왔죠. 그래서 각주까지 읽는 사람이 되고 싶었어요. 그게 다예요.
@@ -309,7 +309,7 @@
 098. WEN: I agree. If the oxidizer is working, the monitor shows nothing, and that's the best evidence we can give him. Nothing.
     웬: 동의해요. 산화기가 제대로 돌면 측정기엔 아무것도 안 나와요. 그게 우리가 줄 수 있는 최고의 증거예요. 아무것도 없다는 거.
 
-099. GLORIA: Forty thousand out of operations, not the loan, is fine, but I want it in writing that if the monitor shows a problem that isn't ours, like the highway, we don't get blamed for it.
+099. GLORIA: Forty thousand out of operations, not the loan, is fine. But I want it in writing that if the monitor shows a problem that isn't ours, like the highway, we don't get blamed for it.
     글로리아: 4만은 대출 말고 운영비에서. 좋아. 근데 측정기에 우리 탓 아닌 문제가 잡히면, 예를 들어 고속도로 같은 거, 우리 탓 안 한다는 걸 서면에 넣어.
 
 100. SAM: That's fair. Tyler, write this down. It's a good neighbor agreement.
@@ -318,13 +318,13 @@
 101. TYLER: Go ahead, I'm ready.
     타일러: 말씀하세요. 준비됐어요.
 
-102. SAM: One, no trucks before seven a.m. or after seven p.m. Two, all outside lights point down. Three, a phone number that a real person answers, which is Earl's number.
-    샘: 하나, 아침 일곱 시 전이랑 저녁 일곱 시 이후엔 트럭 없음. 둘, 바깥 조명은 전부 아래로. 셋, 진짜 사람이 받는 전화번호. 얼의 번호.
+102. SAM: One, no trucks before seven a.m. or after seven p.m. Two, all outside lights point down. Three, a phone number that a real person answers. That's Earl's number.
+    샘: 하나, 아침 일곱 시 전이랑 저녁 일곱 시 이후엔 트럭 없음. 둘, 바깥 조명은 전부 아래로. 셋, 진짜 사람이 받는 전화번호. 얼의 번호로.
 
 103. EARL: Wait, my number?
     얼: 잠깐, 내 번호?
 
-104. SAM: You've lived here longer than anybody in the company, and people trust you, and you yell less than me.
+104. SAM: You've lived here longer than anybody in the company, and people trust you. And you yell less than I do.
     샘: 회사에서 여기 제일 오래 사셨잖아요. 사람들이 믿어요. 그리고 저보다 소리도 덜 지르시고요.
 
 105. EARL: That's not true, but okay.
@@ -354,7 +354,7 @@
 113. SAM: Ferrox will sign a good neighbor agreement, with no trucks before seven or after seven, lights pointed down, and a phone number answered by Earl Washington, who most of you already know.
     샘: 페록스는 좋은 이웃 협약을 맺겠습니다. 일곱 시 전, 일곱 시 이후엔 트럭 없음. 조명은 아래로. 그리고 여러분 대부분이 아시는 얼 워싱턴이 받는 전화번호.
 
-114. SAM: We'll pay for an air monitor at Lyons Road Elementary, online every hour for five years, and twice a year we'll show you our numbers, and we'll switch the old dip tank you smell now.
+114. SAM: We'll pay for an air monitor at Lyons Road Elementary, online every hour for five years. Twice a year we'll show you our numbers, and we'll switch the old dip tank you smell now.
     샘: 라이언스 로드 초등학교 대기 측정기 비용을 저희가 냅니다. 5년 동안 매시간 온라인 공개합니다. 1년에 두 번 저희 수치를 보여 드리고, 지금 냄새나는 옛 담금 탱크도 바꾸겠습니다.
 
 115. RICK: The school monitor, you're serious?
@@ -396,7 +396,7 @@
 127. BEA: I'll stand, young man. I can stand. I've been standing in this township for fifty-two years. My house is across the field from that building, and Walt and I bought it in 1974.
     비: 서서 할게요, 젊은이. 설 수 있어요. 이 타운십에서 52년을 서 있었는데. 우리 집이 그 건물에서 들판 건너편이에요. 월트랑 1974년에 샀어요.
 
-128. BEA: Walt worked at Moraine with Stan Kowalski, and when the plant closed in 2008, our street went quiet, not peaceful quiet but empty quiet, and six houses on my road went up for sale in one year.
+128. BEA: Walt worked at Moraine with Stan Kowalski. When the plant closed in 2008, our street went quiet, not peaceful quiet but empty quiet. Six houses on my road went up for sale in one year.
     비: 월트는 모레인에서 스탠 코왈스키랑 일했어요. 2008년에 공장 문 닫으니까 우리 길이 조용해졌죠. 평화로운 조용함이 아니라 텅 빈 조용함이요. 1년 만에 우리 길에 집 여섯 채가 매물로 나왔어요.
 
 129. HALLORAN: Ma'am, please continue.
@@ -421,7 +421,7 @@
     릭: 그래요. 정말 그래요.
 
 136. BEA: So put this in the record, Mr. Halloran. I'm for the factory, but Danny's lungs matter more than my memories. Mr. Kowalski, if that number goes up, you shut the line down yourself. Don't wait for the state.
-    비: 그러니까 이걸 기록에 남겨 줘요, 핼로런 씨. 난 공장 편이지만, 대니의 폐가 내 추억보다 중요해. 코왈스키 씨, 그 숫자가 올라가면 주 정부 기다리지 말고 직접 라인을 멈춰.
+    비: 그러니까 이걸 기록에 남겨 줘요, 핼로런 씨. 난 공장 편이지만, 대니의 폐가 내 추억보다 중요해요. 코왈스키 씨, 그 숫자가 올라가면 주 정부 기다리지 말고 직접 라인을 멈춰요.
 
 137. SAM: Yes, ma'am, and I'll put that in the agreement in those exact words.
     샘: 네, 부인. 그 말 그대로 협약에 넣겠습니다.
@@ -459,7 +459,7 @@
 148. BEN: By us, after we bought the motors. They're saying Wen put STAN76 into their firmware herself and then pretended to find it.
     벤: 우리가. 모터 산 다음에. 웬이 직접 그쪽 펌웨어에 STAN76을 넣고 찾은 척했다고 주장해.
 
-149. WEN: Let me talk to him. Ben, we have Lily's video from the first minute, and we have two sealed boxes with Gloria's and Earl's signatures on the tape, which have never been opened.
+149. WEN: Let me talk to him. Ben, we have Lily's video from the first minute, and we have two sealed boxes with Gloria's and Earl's signatures on the tape. They've never been opened.
     웬: 제가 얘기할게요. 벤, 우리한테 첫 1분부터 찍은 릴리 영상이 있어요. 그리고 테이프에 글로리아랑 얼 서명이 있는 봉인 상자 두 개가 있어요. 한 번도 안 열었어요.
 
 150. BEN: Good. Bring the boxes to Washington, unopened. On the first day, we're going to open one in front of the judge, and you're going to find the canary again, live.

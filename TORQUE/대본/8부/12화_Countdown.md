@@ -195,7 +195,7 @@
 060. SAM: It's the same price I quoted you last October, plus the cost of copper, which went up, and Gloria will send you the math. It's not a scared-customer price, it's a real price.
     샘: 작년 10월에 드린 견적 그대로에 오른 구리값만 더해요. 계산은 글로리아가 보내 드릴 거고요. 겁먹은 고객 가격이 아니라 진짜 가격이에요.
 
-061. KEN: That's it, with no penalty for leaving?
+061. KEN: That's it? No penalty for leaving?
     켄: 그게 다예요? 떠난 거에 대한 벌금 같은 건 없고요?
 
 062. SAM: No hard feelings, Ken. Your boss made a business decision. Last year, the cheaper motor was good enough, and this year you've learned what "cheap" costs. That's worth something to both of us.
@@ -219,8 +219,8 @@
 068. KEN: Three years? My boss will say that's a long time.
     켄: 3년이요? 우리 사장님은 길다고 하겠네요.
 
-069. SAM: Tell him a pump in a cornfield runs for twenty, so three years is a short time.
-    샘: 옥수수밭 펌프는 20년 돈다고 전해 주세요. 그러면 3년은 짧은 거죠.
+069. SAM: Tell him a pump in a cornfield runs for twenty years, so three years is nothing.
+    샘: 옥수수밭 펌프는 20년 돈다고 전해 주세요. 그러니까 3년은 아무것도 아니죠.
 
 070. KEN: I'll tell him. Mr. Kowalski, thank you, and I mean it. I came in ready to crawl.
     켄: 전할게요. 코왈스키 씨, 고마워요, 진심이에요. 기어서 돌아올 각오로 왔거든요.
@@ -238,7 +238,7 @@
     샘: 맞혀 볼게요. 9만 개가 더 이상 9만 개가 아니군요.
 
 075. GARY: You've gotten too good at this. My CEO read the news this morning, and the pause expires in eleven days with nobody in Washington saying if it'll be extended. He asked me why we only have ninety thousand with Ferrox.
-    개리: 너무 잘하게 됐네요. 우리 CEO가 오늘 아침에 뉴스를 봤는데, 유예가 열하루 뒤에 끝나는데도 워싱턴은 연장 여부를 아무도 말을 안 한대요. 왜 페록스 물량이 9만 개뿐이냐고 물었어요.
+    개리: 너무 잘하게 됐네요. 우리 CEO가 오늘 아침에 뉴스를 봤는데, 유예가 열하루 뒤에 끝나는데도 워싱턴에선 연장 여부를 말하는 사람이 아무도 없대요. 왜 페록스 물량이 9만 개뿐이냐고 물었어요.
 
 076. SAM: What did you tell him? I hope it was the truth.
     샘: 뭐라고 하셨어요? 사실대로였으면 좋겠는데.
@@ -282,8 +282,8 @@
 089. GARY: Including me, but not this week. This week, I'm the guy who un-hedged. Talk soon.
     개리: 저까지도요. 근데 이번 주는 아니에요. 이번 주엔 제가 헤지 푼 사람이거든요. 또 얘기해요.
 
-090. GLORIA: Sam, that's two calls before lunch, six thousand motors and twenty thousand more washers, and you didn't raise the price once. I'm so proud I could slap you.
-    글로리아: 샘, 점심 전에 전화 두 통으로 모터 6천 개에 세탁기용 2만 개 추가야. 그리고 한 번도 값을 안 올렸어. 너무 자랑스러워서 한 대 때리고 싶다.
+090. GLORIA: Sam, that's two calls before lunch, six thousand motors and twenty thousand more washer motors, and you didn't raise the price once. I'm so proud I could slap you.
+    글로리아: 샘, 점심 전에 전화 두 통으로 모터 6천 개에 세탁기용 모터 2만 개 추가야. 그리고 한 번도 값을 안 올렸어. 너무 자랑스러워서 한 대 때리고 싶다.
 
 091. WEN: Okay, scenario planning. In plain English, we don't predict the future, we prepare for three of them. Then whichever one comes, we already know what to do on day one.
     웬: 좋아요, 시나리오 계획이에요. 쉽게 말하면 미래를 예측하는 게 아니라 세 가지 미래에 대비하는 거예요. 그러면 어느 쪽이 오든 첫날 뭘 할지 이미 알고 있죠.
@@ -318,7 +318,7 @@
 101. WEN: Our discipline. When everybody wants you, you want to say yes to everybody, and then you break your promises to the people who stayed. Gloria, tell them your rule.
     웬: 자제력이요. 모두가 원하면 모두한테 '네'라고 하고 싶어지고, 그러다 곁에 남은 사람들한테 한 약속을 깨게 되죠. 글로리아, 그 규칙 말해 줘요.
 
-102. GLORIA: There are three rules. One, existing customers always come first. Two, new customers pay thirty percent up front. Three, no price gouging, not one dollar, so we charge the same price we charged when nobody was scared.
+102. GLORIA: There are three rules. One, existing customers always come first. Two, new customers pay thirty percent up front. Three, no price gouging, not one dollar. We charge the same price we charged when nobody was scared.
     글로리아: 규칙은 셋이야. 하나, 기존 고객이 늘 먼저. 둘, 신규 고객은 30퍼센트 선불. 셋, 바가지는 1달러도 금지. 아무도 겁먹지 않았을 때 받던 가격 그대로 받는 거야.
 
 103. DARNELL: Why not? If everybody wants us, why can't we charge more?
@@ -354,7 +354,7 @@
 113. SAM: I always vote. Erin and I go before work every time.
     샘: 전 늘 투표해요. 에린이랑 매번 출근 전에 가요.
 
-114. KAYLA: I know, I'm saying it for Tyler, who told me he forgot in 2022.
+114. KAYLA: I know. I'm saying it for Tyler, who told me he forgot in 2022.
     케일라: 알아요. 2022년에 깜빡했다던 타일러 들으라고 하는 말이에요.
 
 115. TYLER: I was deployed! Well, kind of, I was in Texas.
@@ -381,8 +381,8 @@
 122. SAM: Thank you, Patty. I really don't say that to you enough.
     샘: 고마워요, 패티. 제가 그 말을 정말 충분히 안 해요.
 
-123. PATTY: Don't thank me, pay me overtime. It's in the contract now, well, it will be in November.
-    패티: 고마워하지 말고 초과근무 수당 줘. 이제 계약서에 있어. 아, 11월에 있게 될 거야.
+123. PATTY: Don't thank me, pay me overtime. It's in the contract now. Well, it will be, after November.
+    패티: 고마워하지 말고 초과근무 수당 줘. 이제 계약서에 있어. 아, 11월 지나면 있게 될 거야.
 
 124. GLORIA: She's going to be the toughest negotiator at that table.
     글로리아: 저 사람이 그 테이블에서 제일 무서운 협상가가 될 거야.

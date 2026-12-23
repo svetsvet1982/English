@@ -66,7 +66,7 @@
 017. WEN: Good morning. I read the Chinese notice again, and it's very short, so the important part is what it doesn't say.
     웬: 좋은 아침이에요. 중국어 공고를 다시 읽었는데 아주 짧아요. 그래서 중요한 건 거기 안 쓰여 있는 부분이에요.
 
-018. SAM: Okay, so what is it that it doesn't say?
+018. SAM: Okay, so what doesn't it say?
     샘: 좋아요, 그럼 뭐가 안 쓰여 있는데요?
 
 019. WEN: It doesn't say anything about the April licenses. Those were never part of the truce. Every company still needs permission for every shipment of those seven elements.
@@ -159,7 +159,7 @@
 048. WEN: You can borrow it, as long as you return it in January.
     웬: 빌려 가세요. 1월에 돌려주시기만 하면요.
 
-049. SAM: And what about Washington, does anything there change after last week?
+049. SAM: And what about Washington? Does anything change there after last week?
     샘: 워싱턴은요? 지난주 이후로 거기서 뭐 바뀌는 거 있어요?
 
 050. KAYLA: Not on this. Trade with China is run by the executive branch, whatever happens in Congress. The new majority will hold hearings and write angry letters. But the people negotiating are the same people as last month.
@@ -180,8 +180,8 @@
 055. GLORIA: The ones who left us last year for cheaper Chinese magnets won't come back for an eight-week scare. And the ones who stayed might ask, "Why pay Ferrox prices for something we can maybe get cheaper in March?"
     글로리아: 작년에 더 싼 중국 자석 때문에 떠난 데는 8주짜리 공포 때문에 돌아오진 않을 거야. 그리고 남아 있는 데는 "3월이면 더 싸게 구할 수도 있는데 왜 페록스 가격을 내?" 하고 물을 수 있지.
 
-056. WEN: That's the wrong question, though, because our motors aren't more expensive because of the magnets, they're more efficient, and the savings don't depend on what Beijing does.
-    웬: 근데 그건 잘못된 질문이에요. 우리 모터가 비싼 건 자석 때문이 아니라 더 효율적이라서고, 그 절감 효과는 베이징이 뭘 하든 상관없어요.
+056. WEN: That's the wrong question, though. Our motors don't cost more because of the magnets. They cost more because they're more efficient, and those savings don't depend on what Beijing does.
+    웬: 근데 그건 잘못된 질문이에요. 우리 모터가 비싼 건 자석 때문이 아니에요. 더 효율적이라서 비싼 거고, 그 절감 효과는 베이징이 뭘 하든 상관없어요.
 
 057. GLORIA: I know that, baby, and you know that, but I'm telling you what a purchasing manager in Indiana is going to say at eight in the morning with a bad cup of coffee.
     글로리아: 그건 나도 알고 너도 알아, 얘. 근데 난 인디애나의 구매 담당자가 아침 여덟 시에 맛없는 커피 들고 무슨 말을 할지 말해 주는 거야.
@@ -205,13 +205,13 @@
     샘: 좋아요, 하나씩 차근차근 설명해 줘요.
 
 064. GLORIA: Scenario one. The pause lapses in January, and Beijing goes back to the October rules. Then every company that uses Chinese magnets panics, and our phones ring like it's April of last year.
-    글로리아: 시나리오 하나. 1월에 유예가 끝나고 베이징이 10월 규정으로 돌아가. 그러면 중국 자석 쓰는 회사는 전부 공황 상태가 되고, 우리 전화는 재작년 4월처럼 울리겠지.
+    글로리아: 시나리오 하나. 1월에 유예가 끝나고 베이징이 10월 규정으로 돌아가. 그러면 중국 자석 쓰는 회사는 전부 공황 상태가 되고, 우리 전화는 작년 4월처럼 울리겠지.
 
 065. EARL: We know that one, because we've already lived through it.
     얼: 그건 우리가 알지. 이미 겪어 봤잖아.
 
-066. GLORIA: And this time, I'm not letting anyone sign a deal out of fear. Fifty percent up front, minimum two-year terms, no exceptions. Fear customers pay first.
-    글로리아: 그리고 이번엔 아무도 겁나서 계약하게 두지 않을 거야. 선금 50퍼센트, 최소 2년 계약, 예외 없음. 겁먹은 고객은 돈부터 내야 해.
+066. GLORIA: And this time, I'm not letting anyone sign a deal out of fear without paying for it. Fifty percent up front, minimum two-year terms, no exceptions. Customers who come to us scared pay first.
+    글로리아: 그리고 이번엔 겁나서 오는 계약을 공짜로 받아 주지 않을 거야. 선금 50퍼센트, 최소 2년 계약, 예외 없음. 겁먹고 온 고객은 돈부터 내야 해.
 
 067. SAM: And what does scenario two look like?
     샘: 그럼 시나리오 둘은 어떤 거예요?
@@ -232,7 +232,7 @@
     글로리아: 시나리오 셋은 아무도 얘기 안 하는 거, 아무 일도 안 일어나는 거야. 위기도 합의도 없이 두 달마다 새 마감만 영원히 오고, 다들 서서히 익숙해지지.
 
 073. TYLER: That sounds like the worst one, actually.
-    타일러: 사실 그게 제일 최악으로 들리는데요.
+    타일러: 사실 그게 최악 같은데요.
 
 074. GLORIA: It's the most likely one. And it's the one where we find out what kind of company we are. If we only win when people are scared, scenario three slowly starves us.
     글로리아: 제일 가능성 높은 거야. 그리고 우리가 어떤 회사인지 드러나는 시나리오지. 사람들이 겁먹을 때만 이기는 회사라면, 시나리오 셋은 우릴 서서히 굶겨 죽여.
@@ -273,7 +273,7 @@
 086. SAM: "What are we actually best at?" That whiteboard question has been on the wall for a year and a half, Wen.
     샘: "우리가 실제로 제일 잘하는 게 뭐지?" 그 화이트보드 질문이 벽에 붙은 지 1년 반이에요, 웬.
 
-087. WEN: And the answer keeps getting better, which is torque, designed without permission from anybody.
+087. WEN: And the answer keeps getting better. It's torque, designed without anybody's permission.
     웬: 그리고 답은 계속 좋아지고 있죠. 누구 허락도 없이 설계한 토크요.
 
 088. GLORIA: Put that on a mug, not a commercial, a mug.
@@ -303,7 +303,7 @@
 096. SAM: Wait, Helen actually said that out loud?
     샘: 잠깐, 헬렌이 진짜 그렇게 말했어요?
 
-097. FRANK: Don't get excited, because she didn't smile. But that's the whole point of a second source, son, since you don't fire your insurance company because it didn't rain this week.
+097. FRANK: Don't get excited, because she didn't smile. But that's the whole point of a second source, son. You don't fire your insurance company because it didn't rain this week.
     프랭크: 흥분하지 마, 웃지는 않았으니까. 근데 그게 두 번째 공급처의 핵심이지, 젊은 친구. 이번 주에 비 안 왔다고 보험사를 자르진 않잖아.
 
 098. SAM: "Insurance policy." That's what we told you last year.
@@ -354,7 +354,7 @@
 113. NINA: Okay, fine. My investor Bryce texted me "should we be worried" with nine question marks. I told him, "Not about motors." Then I texted you a picture. Did you see it?
     니나: 그래요, 알았어요. 투자자 브라이스가 물음표 아홉 개 붙여서 "걱정해야 해?"라고 문자했어요. "모터는 걱정 마"라고 했죠. 그리고 당신한테 사진 보냈는데, 봤어요?
 
-114. SAM: That's Mateo with a new bike, and is that a cargo bike?
+114. SAM: That's Mateo with a new bike. Is that a cargo bike?
     샘: 새 자전거 탄 마테오네요. 그거 화물 자전거예요?
 
 115. NINA: Our first cargo bike, with your new motor. He carried two hundred pounds of groceries up the Brooklyn Bridge ramp. He says it's like the bridge is flat now.
@@ -387,8 +387,8 @@
 124. WEN: I stand by that "no." A license wasn't the right answer for them. A motor might be.
     웬: 그 'no'는 지금도 맞다고 생각해요. 그 회사한텐 라이선스가 맞는 답이 아니었어요. 모터는 맞을 수도 있고요.
 
-125. TYLER: That's a million drills a year, Sam, which isn't a customer, it's a whole new market.
-    타일러: 1년에 드릴 백만 대예요, 샘. 그건 고객이 아니라 시장 하나예요.
+125. TYLER: That's a million drills a year, Sam. That's not just a customer, that's a whole new market.
+    타일러: 1년에 드릴 백만 대예요, 샘. 그건 그냥 고객이 아니라 시장 하나예요.
 
 126. EARL: You're out here on the dock without a coat. Wen's father would have words.
     얼: 코트도 없이 하역장에 나와 있네. 웬 아버님이 한마디 하시겠다.
@@ -399,8 +399,8 @@
 128. EARL: So how did the big day go, in the end?
     얼: 그래서 그 큰 날은 결국 어땠어?
 
-129. SAM: Frank kept us. Gary laughed. Nina sent me a picture of Mateo carrying groceries up a bridge. And a tool company called that turned us down a year and a half ago.
-    샘: 프랭크는 우릴 지켰고, 개리는 웃었고, 니나는 마테오가 장 본 거 싣고 다리 올라가는 사진을 보냈어요. 그리고 1년 반 전에 우릴 거절했던 공구 회사가 전화했고요.
+129. SAM: Frank kept us. Gary laughed. Nina sent me a picture of Mateo carrying groceries up a bridge. And a tool company that turned us down a year and a half ago called back.
+    샘: 프랭크는 우릴 지켰고, 개리는 웃었고, 니나는 마테오가 장 본 거 싣고 다리 올라가는 사진을 보냈어요. 그리고 1년 반 전에 우릴 거절했던 공구 회사가 다시 전화했고요.
 
 130. EARL: Technically, we turned them down.
     얼: 엄밀히 말하면 우리가 거절했지.
@@ -432,8 +432,8 @@
 139. SAM: The truck's here, and look at what's on the side of it.
     샘: 트럭 왔다. 옆면에 뭐가 있는지 좀 봐요.
 
-140. EARL: "Ten years on the motor. Made in Ohio." Haverford put it on the trailer now?
-    얼: "모터 10년 보증. 오하이오산." 해버퍼드가 이제 트레일러에도 써 붙였어?
+140. EARL: "Ten years on the motor. Made in Ohio." Haverford's putting it on the trailers now?
+    얼: "모터 10년 보증. 오하이오산." 해버퍼드가 이제 트레일러에도 써 붙여?
 
 141. SAM: Gary did it without telling me, because that's how he says thank you.
     샘: 개리가 나한테 말도 없이 했어요. 그게 그 사람이 고맙다고 하는 방식이거든요.
@@ -459,7 +459,7 @@
 148. EARL: What's inside?
     얼: 안에 뭐가 들었는데?
 
-149. SAM: She wouldn't say, she just said, "It says rare-earth-free on the box."
+149. SAM: She wouldn't say. She just told me, "It says rare-earth-free on the box."
     샘: 말을 안 해 줬어요. 그냥 "상자에 희토류 없음이라고 써 있어요"라고만 했어요.
 
 150. EARL: Then go buy one, and wear a coat.

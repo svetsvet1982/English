@@ -61,7 +61,7 @@
     샘: 그렇네요. 토니, 지난주 전화로 히트펌프 사는 사람이 없다고 했잖아요. 실제로 무슨 일이 있었는지 차근차근 얘기해 줘요.
 
 016. TONY: What happened is December. Last fall everybody and their cousin wanted a heat pump before the tax credit ran out. We did four installs a day, Saturdays too, and I missed my own anniversary.
-    토니: 12월이 무슨 일이냐면 말이야. 작년 가을엔 세액공제 끝나기 전에 너도나도 히트펌프를 원했어. 그래서 하루에 설치를 네 건씩 했지, 토요일까지. 내 결혼기념일도 놓쳤어.
+    토니: 무슨 일이 있었냐면, 12월이야. 작년 가을엔 세액공제 끝나기 전에 너도나도 히트펌프를 원했어. 그래서 하루에 설치를 네 건씩 했지, 토요일까지. 내 결혼기념일도 놓쳤어.
 
 017. NICKY: Aunt Carla still brings it up every single Sunday.
     니키: 카를라 숙모가 일요일마다 아직도 그 얘기 하세요.
@@ -138,8 +138,8 @@
 041. DOLORES: Anthony, thank God you're here, come in. It's colder in here than outside, and I slept in my coat.
     돌로레스: 앤서니, 와 줘서 다행이다. 들어와. 여기가 바깥보다 추워서 코트 입고 잤어.
 
-042. TONY: No hotel for you tonight, then. What you need is a blower motor. Is the furnace still down in the basement?
-    토니: 그럼 오늘 밤엔 호텔 안 가셔도 돼요. 필요한 건 송풍 모터예요. 퍼니스는 아직 지하실에 있죠?
+042. TONY: Then no more sleeping in your coat after tonight. What you need is a blower motor. Is the furnace still down in the basement?
+    토니: 그럼 오늘 밤부턴 코트 입고 주무실 일 없어요. 필요한 건 송풍 모터예요. 퍼니스는 아직 지하실에 있죠?
 
 043. DOLORES: Where else would it be? Watch the third step, though. My husband was going to fix it in 1998.
     돌로레스: 거기 말고 어디 있겠어? 세 번째 계단 조심해. 우리 남편이 1998년에 고친다고 했던 거야.
@@ -196,10 +196,10 @@
     토니: 3분의 1쯤 더 먹고 더 시끄럽지. 근데 오늘 바로 있잖아. 그럼 이분이 코트 안 입고 주무시는 거야.
 
 061. DOLORES: I'll take the loud one. My husband was loud, so I'm used to it.
-    돌로레스: 시끄러운 걸로 할게. 우리 남편도 시끄러웠어서 익숙해.
+    돌로레스: 시끄러운 걸로 할게. 우리 남편도 시끄러웠으니까 익숙해.
 
-062. TONY: You got it, and when the good motor comes in, if you want it, I'll swap it at cost with no second service call charge.
-    토니: 알겠어요. 그리고 좋은 모터 들어오면, 원하시면 원가로 바꿔 드릴게요. 출장비 두 번 안 받고요.
+062. TONY: You got it, and when the good motor comes in, if you want it, I'll swap it at cost and I won't charge you for a second service call.
+    토니: 알겠어요. 그리고 좋은 모터 들어오면, 원하시면 원가로 바꿔 드릴게요. 출장비도 두 번 안 받고요.
 
 063. DOLORES: Anthony, you're going to go broke being this nice.
     돌로레스: 앤서니, 그렇게 착하게 굴다간 망해.
@@ -283,7 +283,7 @@
     제이슨: 그럼 더 좋은 팬이면 요금이 진짜 줄어요?
 
 090. SAM: Some, though it's not magic. A good variable-speed fan motor uses a lot less power than an old one-speed motor, and that's the whole reason they put the smart ones in.
-    샘: 좀 줄어요. 마법은 아니지만요. 좋은 가변속 팬 모터는 옛날 단속 모터보다 전기를 훨씬 덜 먹어요. 그래서 똑똑한 모터를 넣는 거예요.
+    샘: 좀 줄어요. 마법은 아니지만요. 좋은 가변속 팬 모터는 옛날 단일 속도 모터보다 전기를 훨씬 덜 먹어요. 애초에 똑똑한 모터를 넣는 이유가 그거예요.
 
 091. JASON: Okay, now I'm confused. Is the smart motor good or bad?
     제이슨: 아, 이제 헷갈려요. 똑똑한 모터는 좋은 거예요, 나쁜 거예요?
@@ -303,11 +303,11 @@
 096. TONY: The big one doesn't fit your diaper budget. Nicky, get the nitrogen, and Sam, hold the flashlight.
     토니: 비싼 건 너네 기저귀 예산에 안 맞아. 니키, 질소 가져와. 샘, 손전등 들어.
 
-097. SAM: You have a lot of rules for owners, you know that?
-    샘: 사장한테 규칙이 많네요, 알아요?
+097. SAM: You sure give a lot of orders to a company owner, you know that?
+    샘: 회사 사장한테 시키는 게 참 많네요, 알아요?
 
-098. TONY: That's because I am one. Next is the flip house at one o'clock, and that one's going to make you mad.
-    토니: 내가 사장이니까. 다음은 한 시 리모델링 매물 집이야. 거긴 너 화날 거야.
+098. TONY: That's because I'm one too. Next is the flip house at one o'clock, and that one's going to make you mad.
+    토니: 나도 사장이니까. 다음은 한 시 리모델링 매물 집이야. 거긴 너 화날 거야.
 
 099. SAM: Who lives there?
     샘: 거긴 누가 살아요?
