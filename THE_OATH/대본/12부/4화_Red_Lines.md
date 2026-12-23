@@ -92,8 +92,8 @@
 026. DAN: I didn't think anything, but I should've known better.
     댄: 아무 생각 없었는데, 더 잘 알았어야 했네.
 
-027. ROSE: And Danny, on the television they say you're weak because you said please. Don't listen. Your father said please to every passenger for thirty years, and nobody ever called him weak.
-    로즈: 그리고 대니, 텔레비전에서 네가 부탁한다고 했다고 약하다고들 하는데, 듣지 마. 네 아버지는 30년 동안 모든 승객한테 부탁한다고 했어. 아무도 그이를 약하다고 안 했어.
+027. ROSE: And Danny, on the television they say you're weak because you said please. Don't listen. Your father said please to every passenger for twenty-six years, and nobody ever called him weak.
+    로즈: 그리고 대니, 텔레비전에서 네가 부탁한다고 했다고 약하다고들 하는데, 듣지 마. 네 아버지는 26년 동안 모든 승객한테 부탁한다고 했어. 아무도 그이를 약하다고 안 했어.
 
 028. DAN: Somebody probably did, Ma, on the Q69 at two in the morning.
     댄: 누군가는 그랬겠지, 엄마. 새벽 두 시 Q69에서.

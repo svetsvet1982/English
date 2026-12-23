@@ -257,8 +257,8 @@
 081. DAN: Yes, Ma, more than I've ever been, even more than Denver.
     댄: 응, 엄마. 살면서 제일 무서워. 덴버보다 더.
 
-082. ROSE: Good, because a man who isn't scared of that job shouldn't have it. Your father was scared every morning before the first run for thirty years, and then he drove anyway.
-    로즈: 좋아. 그 일이 안 무서운 사람은 그 일을 하면 안 돼. 네 아버지는 30년 동안 매일 아침 첫 운행 전에 무서워했어. 그래도 운전했지.
+082. ROSE: Good, because a man who isn't scared of that job shouldn't have it. Your father was scared every morning before the first run for twenty-six years, and then he drove anyway.
+    로즈: 좋아. 그 일이 안 무서운 사람은 그 일을 하면 안 돼. 네 아버지는 26년 동안 매일 아침 첫 운행 전에 무서워했어. 그래도 운전했지.
 
 083. DAN: He never told me that, not once in all those years.
     댄: 그 오랜 세월 동안 그런 말은 한 번도 안 하셨는데.

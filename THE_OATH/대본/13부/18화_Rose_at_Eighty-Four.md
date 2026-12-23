@@ -434,8 +434,8 @@
 140. DAN: Ma, here are the stairs, at the last stop.
     댄: 엄마, 여기 계단이야. 종점.
 
-141. ROSE: Your father used to come down these stairs at five fifty-two every night for thirty years, and I turned on the porch light at five-fifty.
-    로즈: 네 아버지는 30년 동안 매일 밤 5시 52분에 이 계단을 내려왔어. 난 5시 50분에 현관 불을 켰고.
+141. ROSE: Your father used to come down these stairs at five fifty-two every night for twenty-six years, and I turned on the porch light at five-fifty.
+    로즈: 네 아버지는 26년 동안 매일 밤 5시 52분에 이 계단을 내려왔어. 난 5시 50분에 현관 불을 켰고.
 
 142. DAN: Same time, same light.
     댄: 같은 시간, 같은 불.

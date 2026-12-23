@@ -344,8 +344,8 @@
 110. LOWE: I took a hammer, his hammer from the porch. I had five minutes, so I took his hammer and my pills, and my daughter says that's crazy.
     로: 망치요, 현관에 있던 남편 망치. 5분밖에 없어서 남편 망치랑 제 약을 챙겼어요. 딸은 미쳤다고 해요.
 
-111. DAN: It's not crazy. My father drove a bus for thirty years, and when he died, my mother kept his union card and his Bible in the same drawer. You take the thing that builds.
-    댄: 미친 거 아니에요. 제 아버지는 30년 동안 버스를 모셨는데, 돌아가시자 어머니가 아버지의 노조 카드와 성경을 같은 서랍에 두셨어요. 뭔가를 짓는 물건을 챙기는 거죠.
+111. DAN: It's not crazy. My father drove a bus for twenty-six years, and when he died, my mother kept his union card and his Bible in the same drawer. You take the thing that builds.
+    댄: 미친 거 아니에요. 제 아버지는 26년 동안 버스를 모셨는데, 돌아가시자 어머니가 아버지의 노조 카드와 성경을 같은 서랍에 두셨어요. 뭔가를 짓는 물건을 챙기는 거죠.
 
 112. LOWE: The thing that builds, yes. Mr. President, I'll still vote against you in 2040.
     로: 뭔가를 짓는 물건, 맞아요. 대통령님, 2040년에도 반대표 던질 거예요.

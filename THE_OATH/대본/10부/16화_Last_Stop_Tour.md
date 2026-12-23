@@ -380,8 +380,8 @@
 122. AUDIENCE: Good morning, Danny, and welcome back home to Astoria!
     청중: 좋은 아침, 대니, 애스토리아에 돌아온 걸 환영해!
 
-123. DAN: It's two in the morning, and for thirty years my father drove a bus out of the depot on this street at this hour. He said good morning to everybody who got on, so, good morning.
-    댄: 새벽 두 시예요. 아버지는 30년 동안 이 시간에 이 거리 차고에서 버스를 몰고 나가셨고, 타는 사람 모두에게 좋은 아침이라고 하셨죠. 그러니까, 좋은 아침이에요.
+123. DAN: It's two in the morning, and for twenty-six years my father drove a bus out of the depot on this street at this hour. He said good morning to everybody who got on, so, good morning.
+    댄: 새벽 두 시예요. 아버지는 26년 동안 이 시간에 이 거리 차고에서 버스를 몰고 나가셨고, 타는 사람 모두에게 좋은 아침이라고 하셨죠. 그러니까, 좋은 아침이에요.
 
 124. AUDIENCE: Good morning to you too, Danny, welcome home!
     청중: 당신도 좋은 아침, 대니, 어서 와!
@@ -443,8 +443,8 @@
 143. AUDIENCE: One ride, two ninety, one ride!
     청중: 한 번 타기, 2달러 90센트, 한 번 타기!
 
-144. DAN: My father used to say something at the end of his route every night for thirty years. I'm going to say it, and then I'm going to go vote at six-thirty, at P.S. 101 in Forest Hills.
-    댄: 아버지는 30년 동안 매일 밤 노선 끝에서 하시던 말이 있어요. 그 말을 하고, 저는 아침 여섯 시 반에 포리스트 힐스 P.S. 101에서 투표할 거예요.
+144. DAN: My father used to say something at the end of his route every night for twenty-six years. I'm going to say it, and then I'm going to go vote at six-thirty, at P.S. 101 in Forest Hills.
+    댄: 아버지는 26년 동안 매일 밤 노선 끝에서 하시던 말이 있어요. 그 말을 하고, 저는 아침 여섯 시 반에 포리스트 힐스 P.S. 101에서 투표할 거예요.
 
 145. ROSE: Say it, Danny, and say it like him.
     로즈: 말해, 대니. 아빠처럼 말해.

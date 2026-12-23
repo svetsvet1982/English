@@ -62,8 +62,8 @@
 016. DAN: Ma, they can't see me wave. It's a wide shot.
     댄: 엄마, 내가 손 흔드는 거 안 보여. 멀리서 찍은 화면이야.
 
-017. ROSE: Wave anyway. Your father waved at every bus stop for thirty years, even when nobody was there. Did Elena give you the answer?
-    로즈: 그래도 흔들어. 네 아버지는 30년 동안 아무도 없어도 정류장마다 손을 흔드셨어. 엘레나가 대답해 줬어?
+017. ROSE: Wave anyway. Your father waved at every bus stop for twenty-six years, even when nobody was there. Did Elena give you the answer?
+    로즈: 그래도 흔들어. 네 아버지는 26년 동안 아무도 없어도 정류장마다 손을 흔드셨어. 엘레나가 대답해 줬어?
 
 018. DAN: How do you know about that?
     댄: 그건 어떻게 알아?

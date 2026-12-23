@@ -275,8 +275,8 @@
 087. AUDIENCE: Ha! Good, that channel only gets worse after six!
     청중: 하! 잘됐네요. 그 채널은 여섯 시 넘으면 더 나빠지거든요!
 
-088. DAN: He said I'm weak, so I want to tell you what my father said about weak. He drove a bus in Queens for thirty years, and in 1980, he walked a picket line for eleven days in the cold.
-    댄: 그 사람은 제가 약하다고 했죠. 그럼 제 아버지가 약함에 대해 한 말을 들려드리겠습니다. 아버지는 퀸즈에서 30년 버스를 모셨고, 1980년엔 추위 속에 열하루 동안 피켓 라인을 걸으셨습니다.
+088. DAN: He said I'm weak, so I want to tell you what my father said about weak. He drove a bus in Queens for twenty-six years, and in 1980, he walked a picket line for eleven days in the cold.
+    댄: 그 사람은 제가 약하다고 했죠. 그럼 제 아버지가 약함에 대해 한 말을 들려드리겠습니다. 아버지는 퀸즈에서 26년 버스를 모셨고, 1980년엔 추위 속에 열하루 동안 피켓 라인을 걸으셨습니다.
 
 089. DAN: People called the strikers weak and selfish. My father said, "Weak is when you won't stand next to the people you work with," and that was all. He never explained anything twice.
     댄: 사람들은 파업 노동자들을 약하고 이기적이라고 했습니다. 아버지는 "약하다는 건 같이 일하는 사람들 옆에 서지 않는 거다"라고 하셨죠. 그게 다였습니다. 뭐든 두 번 설명하신 적이 없거든요.

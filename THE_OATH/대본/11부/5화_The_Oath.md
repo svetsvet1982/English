@@ -236,8 +236,8 @@
 074. DAN: So I'll be brief. My speechwriter is crying somewhere. He's waited a long time to hear me say that.
     댄: 그러니까 짧게 하겠습니다. 제 연설문 작성자가 어딘가에서 울고 있을 거예요. 제가 그 말 하는 걸 오래 기다렸거든요.
 
-075. DAN: My father drove the Q69 bus in Queens for thirty years. Every morning at four-thirty, before his first run, he told my mother he was scared.
-    댄: 제 아버지는 퀸즈에서 30년간 Q69번 버스를 모셨습니다. 매일 새벽 네 시 반, 첫 운행 전에 어머니께 무섭다고 말씀하셨대요.
+075. DAN: My father drove the Q69 bus in Queens for twenty-six years. Every morning at four-thirty, before his first run, he told my mother he was scared.
+    댄: 제 아버지는 퀸즈에서 26년간 Q69번 버스를 모셨습니다. 매일 새벽 네 시 반, 첫 운행 전에 어머니께 무섭다고 말씀하셨대요.
 
 076. DAN: She told him to eat first, and he ate. Then he drove anyway, on time, to the same stop, every single day.
     댄: 어머니는 먼저 먹으라고 하셨고, 아버지는 드셨죠. 그리고 그래도 운전하셨어요. 매일 정시에, 같은 정류장으로.

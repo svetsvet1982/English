@@ -374,8 +374,8 @@
 120. DAN: I'll be in Washington, Ma, and that's four hours from this bench.
     댄: 난 워싱턴에 있을 거야, 엄마. 이 벤치에서 네 시간 거리라고.
 
-121. ROSE: Your father drove four hours a day for thirty years. He still came to the bench.
-    로즈: 네 아버지는 30년 동안 하루 네 시간씩 운전했어. 그래도 벤치엔 왔어.
+121. ROSE: Your father drove four hours a day for twenty-six years. He still came to the bench.
+    로즈: 네 아버지는 26년 동안 하루 네 시간씩 운전했어. 그래도 벤치엔 왔어.
 
 122. DAN: You're not going to tell me you'll be sitting here for me, are you?
     댄: 날 위해 여기 앉아 있겠다고 말하려는 건 아니지?

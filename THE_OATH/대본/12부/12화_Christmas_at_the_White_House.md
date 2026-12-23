@@ -26,8 +26,8 @@
 004. KEVIN: Danny, I spent four hours on a bus with Ma, and she told the driver how to drive, and he thanked her.
     케빈: 형, 엄마랑 버스로 네 시간 왔는데, 엄마가 기사한테 운전하는 법을 가르쳤어. 기사가 고맙다더라.
 
-005. ROSE: He was going too fast near Philadelphia, and your father never went over fifty-five, not once in thirty years.
-    로즈: 필라델피아 근처에서 너무 빨리 갔어. 네 아버지는 30년 동안 한 번도 55마일을 넘긴 적이 없어.
+005. ROSE: He was going too fast near Philadelphia, and your father never went over fifty-five, not once in twenty-six years.
+    로즈: 필라델피아 근처에서 너무 빨리 갔어. 네 아버지는 26년 동안 한 번도 55마일을 넘긴 적이 없어.
 
 006. LISA: Dan, merry Christmas. I brought the wine, Kevin brought nothing, and Nicky brought his uniform.
     리사: 아주버님, 메리 크리스마스. 전 와인 가져왔고, 케빈은 아무것도 안 가져왔고, 니키는 제복 가져왔어요.

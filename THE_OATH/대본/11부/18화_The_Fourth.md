@@ -113,8 +113,8 @@
 033. ZOE: That's my box from the move, and Grandma kept it.
     조이: 그거 이사 때 내 상자야. 할머니가 갖고 계셨네.
 
-034. ROSE: Good boxes don't go in the trash. Your grandfather taught me that. He brought home every box from the bus depot for thirty years.
-    로즈: 좋은 상자는 쓰레기통에 안 가. 네 할아버지가 가르쳐 줬어. 30년 동안 차고지 상자를 다 집에 가져왔지.
+034. ROSE: Good boxes don't go in the trash. Your grandfather taught me that. He brought home every box from the bus depot for twenty-six years.
+    로즈: 좋은 상자는 쓰레기통에 안 가. 네 할아버지가 가르쳐 줬어. 26년 동안 차고지 상자를 다 집에 가져왔지.
 
 035. KEVIN: She's not exaggerating. In 1995, our basement was fifty percent boxes.
     케빈: 과장 아니야. 1995년에 우리 지하실 절반이 상자였어.

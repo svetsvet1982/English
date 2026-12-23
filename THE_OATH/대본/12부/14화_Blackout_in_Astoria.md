@@ -41,8 +41,8 @@
 009. DAN: Good morning, Officer Reardon.
     댄: 좋은 아침이야, 레이든 경관.
 
-010. NICKY: I'm a probationary officer, Uncle Danny, and after eighteen days I'm still learning. My sergeant gave me this corner at five a.m. and said, "Your grandfather drove a bus through here for thirty years, so you can handle one intersection."
-    니키: 저 수습 경관이에요, 댄 삼촌. 18일째라 아직 배우는 중이에요. 경사님이 새벽 다섯 시에 이 모퉁이를 맡기면서 "네 할아버지가 30년 동안 여기로 버스를 몰았으니, 교차로 하나쯤은 할 수 있어"라고 했어요.
+010. NICKY: I'm a probationary officer, Uncle Danny, and after eighteen days I'm still learning. My sergeant gave me this corner at five a.m. and said, "Your grandfather drove a bus through here for twenty-six years, so you can handle one intersection."
+    니키: 저 수습 경관이에요, 댄 삼촌. 18일째라 아직 배우는 중이에요. 경사님이 새벽 다섯 시에 이 모퉁이를 맡기면서 "네 할아버지가 26년 동안 여기로 버스를 몰았으니, 교차로 하나쯤은 할 수 있어"라고 했어요.
 
 011. DAN: And can you really handle it all by yourself, Nicky?
     댄: 그래서 혼자서 정말 다 감당할 수 있어, 니키?
@@ -206,8 +206,8 @@
 064. DAN: You left it on every night for nineteen years, Ma.
     댄: 엄마는 19년 동안 매일 밤 켜 뒀잖아.
 
-065. ROSE: And for one night, it went off. And your father didn't get lost. He knows the way home, Danny. He drove it every day for thirty years, even in the snow, even when the bus had no heat.
-    로즈: 그리고 하룻밤 꺼졌지. 그래도 네 아버지는 길을 안 잃어. 집에 오는 길 알아, 대니. 30년 동안 매일 운전했잖아. 눈 올 때도, 버스에 난방이 안 될 때도.
+065. ROSE: And for one night, it went off. And your father didn't get lost. He knows the way home, Danny. He drove it every day for twenty-six years, even in the snow, even when the bus had no heat.
+    로즈: 그리고 하룻밤 꺼졌지. 그래도 네 아버지는 길을 안 잃어. 집에 오는 길 알아, 대니. 26년 동안 매일 운전했잖아. 눈 올 때도, 버스에 난방이 안 될 때도.
 
 066. DAN: Then why do you look so tired?
     댄: 그럼 왜 그렇게 피곤해 보여?

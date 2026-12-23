@@ -401,8 +401,8 @@
 129. DAN: And I want to thank Isabel Torres, who'll be a better vice president than I deserve.
     댄: 그리고 제가 받을 자격보다 더 나은 부통령이 될 이사벨 토레스께 감사드립니다.
 
-130. DAN: My father drove the Q69 bus for thirty years, and he didn't give speeches. He gave one, once, standing on a bread box at a union hall for forty seconds, and I've been trying to be that short ever since.
-    댄: 아버지는 30년 동안 Q69 버스를 모셨고, 연설은 안 하셨어요. 딱 한 번 노조 회관에서 빵 상자 위에 서서 40초 하셨는데, 그 뒤로 저도 그만큼 짧아지려고 노력 중이에요.
+130. DAN: My father drove the Q69 bus for twenty-six years, and he didn't give speeches. He gave one, once, standing on a bread box at a union hall for forty seconds, and I've been trying to be that short ever since.
+    댄: 아버지는 26년 동안 Q69 버스를 모셨고, 연설은 안 하셨어요. 딱 한 번 노조 회관에서 빵 상자 위에 서서 40초 하셨는데, 그 뒤로 저도 그만큼 짧아지려고 노력 중이에요.
 
 131. AUDIENCE: Ha!
     청중: 하!

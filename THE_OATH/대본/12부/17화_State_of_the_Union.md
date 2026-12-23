@@ -311,8 +311,8 @@
 099. OWEN: I'm not angry, I'm documenting.
     오언: 화난 거 아니에요, 기록하는 거예요.
 
-100. DAN: My father drove the Q69 bus in Queens for thirty years. Every morning before his first run, at four-thirty, he told my mother he was scared.
-    댄: 제 아버지는 30년 동안 퀸즈에서 Q69 버스를 몰았습니다. 매일 아침 첫 운행 전, 새벽 4시 반에, 어머니께 무섭다고 말했습니다.
+100. DAN: My father drove the Q69 bus in Queens for twenty-six years. Every morning before his first run, at four-thirty, he told my mother he was scared.
+    댄: 제 아버지는 26년 동안 퀸즈에서 Q69 버스를 몰았습니다. 매일 아침 첫 운행 전, 새벽 4시 반에, 어머니께 무섭다고 말했습니다.
 
 101. DAN: And she told him, "Eat first," so he ate, and then he drove: same time, same stop, with everybody on the bus.
     댄: 그러면 어머니는 "먼저 먹어"라고 했고, 아버지는 먹고 나서 운전했습니다. 같은 시간, 같은 정류장, 모두를 태우고요.

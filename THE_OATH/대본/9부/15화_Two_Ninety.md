@@ -119,8 +119,8 @@
 035. DAN: Sal? Is that really you?
     댄: 샐? 정말 아저씨예요?
 
-036. SAL: I drove the Q101 when your father drove the Q69, out of the same depot for thirty years.
-    샐: 네 아버지가 Q69 몰 때 난 Q101을 몰았지. 30년 동안 같은 차고에서.
+036. SAL: I drove the Q101 when your father drove the Q69, out of the same depot for twenty-six years.
+    샐: 네 아버지가 Q69 몰 때 난 Q101을 몰았지. 26년 동안 같은 차고에서.
 
 037. DAN: Sal, you came to my father's funeral. You were the one who couldn't stop crying.
     댄: 샐, 아버지 장례식에 오셨잖아요. 울음을 못 그치시던 분이 아저씨였어요.

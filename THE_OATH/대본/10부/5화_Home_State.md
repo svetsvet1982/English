@@ -362,8 +362,8 @@
 116. AUDIENCE: Finish it, Dan! Finish the whole song!
     청중: 끝까지 해, 댄! 노래 끝까지 불러!
 
-117. DAN: This is the park where my father took me to watch the trains go over the bridge. He drove the Q69 for thirty years and said good morning to everyone, even the people who didn't pay.
-    댄: 여긴 아버지가 다리 위로 기차 지나가는 걸 보여 주러 절 데려오던 공원이에요. 30년 동안 Q69를 모시면서 모두에게 좋은 아침이라고 하셨죠. 요금 안 낸 사람들한테도요.
+117. DAN: This is the park where my father took me to watch the trains go over the bridge. He drove the Q69 for twenty-six years and said good morning to everyone, even the people who didn't pay.
+    댄: 여긴 아버지가 다리 위로 기차 지나가는 걸 보여 주러 절 데려오던 공원이에요. 26년 동안 Q69를 모시면서 모두에게 좋은 아침이라고 하셨죠. 요금 안 낸 사람들한테도요.
 
 118. AUDIENCE: Ha!
     청중: 하!

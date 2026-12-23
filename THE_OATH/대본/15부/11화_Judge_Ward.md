@@ -434,8 +434,8 @@
 140. LORETTA: Hold it with both hands, Mr. President. It's carrying thirty years.
     로레타: 두 손으로 드세요, 대통령님. 30년이 담겨 있어요.
 
-141. ELENA: Rose said the same thing about John's Bible: thirty years of weight.
-    엘레나: 어머님도 존의 성경에 대해 같은 말씀 하셨어요. 30년의 무게.
+141. ELENA: Rose said the same thing about John's Bible: twenty-six years of weight.
+    엘레나: 어머님도 존의 성경에 대해 같은 말씀 하셨어요. 26년의 무게.
 
 142. LORETTA: All the mothers say the same thing. We're on the same list.
     로레타: 엄마들은 다 같은 말 해요. 같은 명단에 있거든요.
