@@ -20,13 +20,13 @@
 002. SIMS: Before the vote, we have one public speaker for one minute, Mrs. Gladys Moore.
     심스: 표결 전에 공개 발언 한 분, 1분입니다. 글래디스 무어 부인.
 
-003. GLADYS: I was here fourteen months ago at forty-seven degrees, and you postponed, so thank you.
+003. GLADYS: I was here fourteen months ago at forty-seven degrees, and you postponed. Thank you.
     글래디스: 14개월 전에 여기 왔었죠. 8도였어요. 여러분이 연기했어요. 고마워요.
 
 004. GLADYS: Today I brought the same thermometer, so look. It says sixty-eight degrees, which was my living room this morning, and the boiler's name is Gladys, same as me.
     글래디스: 오늘도 같은 온도계 가져왔어요. 봐요. 20도. 오늘 아침 우리 거실이에요. 보일러 이름이 글래디스예요. 나랑 같아요.
 
-005. GLADYS: It got there because people fought, not because a fund was kind. So please don't pay the next fund to make somebody else's living room forty-seven. That's all, because I'm eighty now, and I do one-minute speeches.
+005. GLADYS: It got there because people fought, not because a fund was kind. So please don't pay the next fund to make somebody else's living room forty-seven. That's all I have. I'm eighty now, and I do one-minute speeches.
     글래디스: 사람들이 싸워서 그렇게 된 거예요. 펀드가 친절해서가 아니라. 다음 펀드한테 돈 줘서 다른 사람 거실을 8도로 만들게 하지 마세요. 그게 다예요. 난 이제 여든이라 1분짜리 연설만 해요.
 
 006. SIMS: Thank you, Mrs. Moore. Trustees, are there any comments before the vote? Ms. Banks.
@@ -38,7 +38,7 @@
 008. GLORIA: Fund III paid forty-five thousand dollars in penalties at one building, and that's in a court order that's public. A trustee can't ignore public risk because the returns look good on a slide.
     글로리아: 펀드 III는 건물 하나에서 벌금 4만 5천 달러를 냈습니다. 법원 명령에 있고 공개돼 있어요. 슬라이드에서 수익이 좋아 보인다고 이사가 공개된 위험을 무시할 순 없습니다.
 
-009. OSTRANDER: Mr. Chairman, Fund IV has new tenant protections, because we learned from Walton Avenue. We meet with tenants every month now, as Mrs. Moore can confirm.
+009. OSTRANDER: Mr. Chairman, Fund IV has new tenant protections. We learned from Walton Avenue, and we meet with tenants every month now, as Mrs. Moore can confirm.
     오스트랜더: 의장님, 펀드 IV엔 새 세입자 보호 장치가 있습니다. 월턴 애비뉴에서 배웠습니다. 이제 매달 세입자들을 만납니다. 무어 부인이 확인해 주실 수 있어요.
 
 010. GLADYS: He comes every month and brings muffins, which are dry, but he comes.
@@ -47,25 +47,25 @@
 011. SIMS: The vote. Those in favor of the commitment?
     심스: 표결합니다. 약정 찬성하시는 분?
 
-012. AISHA: I count four hands in favor of it, Mr. Chairman.
+012. AISHA: I count four hands in favor, Mr. Chairman.
     아이샤: 찬성 네 명입니다, 의장님.
 
 013. SIMS: Opposed?
     심스: 반대?
 
-014. AISHA: I count seven opposed, so it's seven to four.
+014. AISHA: I count seven opposed. That's seven to four.
     아이샤: 반대 일곱 명. 7대 4입니다.
 
-015. SIMS: Fund IV is not approved, so we move to item five.
+015. SIMS: Fund IV is not approved. We'll move to item five.
     심스: 펀드 IV는 부결됐습니다. 5번 안건으로 넘어가겠습니다.
 
 016. GLADYS: Did we win, Danny? Did we actually win this time?
     글래디스: 우리 이겼어? 대니? 이번엔 진짜 이긴 거야?
 
-017. DAN: We won, Gladys, seven to four, so Fund IV is dead.
+017. DAN: We won, Gladys, seven to four. Fund IV is dead.
     댄: 이겼어요, 글래디스. 7대 4. 펀드 IV는 끝났어요.
 
-018. GLADYS: Then I'm going to Gus's, because I'm eighty, and I'm having coffee.
+018. GLADYS: Then I'm going to Gus's. I'm eighty, and I'm having coffee.
     글래디스: 그럼 거스네 갈래. 난 여든이야. 커피 마실 거야.
 
 019. GLORIA: Mr. Reardon, I kept my promise in writing, with risk, not feelings.
@@ -74,28 +74,28 @@
 020. DAN: You did, Ms. Banks, and thank you for that.
     댄: 지키셨어요, 뱅크스 씨. 정말 감사해요.
 
-021. GLORIA: Don't thank me, because I did my job, and the other six did theirs. Thank Gladys, because she made us read slide nine.
+021. GLORIA: Don't thank me. I did my job, and the other six did theirs. Thank Gladys, since she made us read slide nine.
     글로리아: 고마워하지 마요. 내 일 한 거예요. 나머지 여섯도 자기 일 했고요. 글래디스한테 고마워해요. 그분이 우리한테 슬라이드 9쪽을 읽게 했으니까.
 
 022. OSTRANDER: Mr. Reardon, congratulations, and I mean it. For what it's worth, I'll keep going to the tenant meetings, even without Fund IV.
     오스트랜더: 레이든 씨, 축하해요. 진심이에요. 대단한 건 아니지만 펀드 IV 없이도 세입자 회의엔 계속 갈게요.
 
-023. DAN: It's worth something, Mr. Ostrander, so bring better muffins.
-    댄: 의미 있어요, 오스트랜더 씨. 더 좋은 머핀 가져오세요.
+023. DAN: It's worth something, Mr. Ostrander. But bring better muffins.
+    댄: 의미 있어요, 오스트랜더 씨. 근데 더 좋은 머핀 가져오세요.
 
-024. OSTRANDER: Everybody says that, but I bake them myself, and that's the problem.
+024. OSTRANDER: Everybody says that. I bake them myself, and that's the problem.
     오스트랜더: 다들 그 말 해요. 제가 직접 굽거든요. 그게 문제예요.
 
-025. JUNE: The headline's up: "Pension Board Rejects Larchmont Fund, and Gladys Wins Again."
+025. JUNE: The headline's up: "Pension Board Rejects Larchmont Fund; Gladys Wins Again."
     준: 헤드라인 떴어요! "연금 이사회, 라치몬트 펀드 부결. 글래디스 또 이기다."
 
-026. DAN: Good, so let's go to Gus's, because Gladys is buying.
+026. DAN: Good. Let's go to Gus's, and Gladys is buying.
     댄: 좋아요. 거스네 가요. 글래디스가 쏜대요.
 
-027. GLADYS: I never said that, because you're buying, since you're the one running for something.
+027. GLADYS: I never said that. You're buying, since you're the one running for something.
     글래디스: 그런 말 안 했어. 네가 사. 출마한 건 너잖아.
 
-028. AISHA: Dan, stop and look at your phone right now, please, because it's bad.
+028. AISHA: Dan, stop and look at your phone right now, please. It's bad.
     아이샤: 댄, 잠깐만요. 지금 폰 보세요. 제발요. 안 좋아요.
 
 029. DAN: What is it?
@@ -113,13 +113,13 @@
 033. DAN: I never wrote that.
     댄: 저 그거 안 썼어요.
 
-034. AISHA: I know you didn't, because I was there, but it has your signature, scanned.
+034. AISHA: I know you didn't. I was there. But it has your signature, scanned.
     아이샤: 안 쓴 거 알아요. 저도 거기 있었으니까요. 근데 서명이 있어요. 스캔한 거요.
 
 035. GLADYS: What's happening, and why is everybody's face like that? Did somebody die?
     글래디스: 무슨 일이야? 왜 다들 얼굴이 그래? 누구 죽었어?
 
-036. DAN: Nobody died, Gladys, but somebody's lying about me, so go to Gus's and tell him I'll pay later.
+036. DAN: Nobody died, Gladys, but somebody's lying about me. Go to Gus's and tell him I'll pay later.
     댄: 아무도 안 죽었어요, 글래디스. 누가 저에 대해 거짓말을 하고 있어요. 거스네 가세요. 제가 나중에 낸다고 전해 주세요.
 
 037. GLADYS: I'll tell him you'll pay double, because lying makes coffee more expensive.
@@ -131,7 +131,7 @@
 039. LEILA: It's an October surprise, something big that's released in the last weeks, when there's no time to answer properly.
     레일라: 10월의 기습이에요. 마지막 몇 주에 터뜨리는 큰 거요. 제대로 대응할 시간이 없을 때.
 
-040. FRANK: We have twenty-one days left, and that's how much time we have.
+040. FRANK: We have twenty-one days left, and that's all the time we have.
     프랭크: 21일 남았어. 우리한테 있는 시간이 그게 다야.
 
 041. JUNE: The ad script leaked, and it says, "Dan Reardon betrayed his clients and gave their secrets away. If he'd betray them, he'd betray you."
@@ -143,34 +143,34 @@
 043. AISHA: Doyle's statement says, "Mr. Doyle has no knowledge of this document," and that's all.
     아이샤: 도일 측 성명은 "도일 씨는 이 문서에 대해 아는 바가 없습니다." 그게 다예요.
 
-044. DAN: He told me in September that people who liked him would get rough, so he didn't lie.
+044. DAN: He told me in September that people who liked him would get rough. So he didn't lie.
     댄: 9월에 자기 좋아하는 사람들이 거칠게 나올 거라고 했죠. 거짓말은 안 했네요.
 
 045. LEILA: Predicting isn't coordinating, as Rebecca said.
     레일라: 예측은 협의가 아니죠. 레베카 말대로.
 
-046. MARTY: Here's the question: what do we say, and how much? Aisha, tell me the rules, because Danny will follow them anyway.
+046. MARTY: Here's the question: what do we say, and how much? Aisha, tell me the rules. Danny will follow them anyway.
     마티: 문제는 이거야. 뭘 말하고, 얼마나 말하느냐. 아이샤, 규칙 말해 봐. 어차피 대니는 그대로 할 테니까.
 
 047. AISHA: The memo is fake, and Dan can say so, because "I didn't do it" is about his own conduct, not a client secret.
     아이샤: 메모는 가짜고 댄은 그렇게 말할 수 있어요. "제가 안 했습니다"는 본인 행위에 관한 거지 의뢰인 비밀이 아니니까요.
 
-048. AISHA: But he can't explain what really happened at the firm in 2026, what the documents were, or what he saw, because that's still confidential.
+048. AISHA: But he can't explain what really happened at the firm in 2026, what the documents were, or what he saw. That's still confidential.
     아이샤: 근데 2026년에 로펌에서 실제로 무슨 일이 있었는지, 문서가 뭐였는지, 뭘 봤는지는 설명 못 해요. 그건 여전히 비밀이에요.
 
 049. MARTY: So he can say "it's fake," but not "here's why it's fake."
     마티: 그러니까 "가짜다"는 말할 수 있지만 "왜 가짜인지"는 말 못 한다는 거네.
 
-050. AISHA: Not with anything he learned from Castellan, because public reasons are different.
-    아이샤: Castellan에서 알게 된 걸로는요. 공개된 이유는 달라요.
+050. AISHA: Not with anything he learned from Castellan. Reasons that come from public records are different.
+    아이샤: Castellan에서 알게 된 걸로는요. 공개 기록에서 나온 이유는 달라요.
 
-051. DAN: Then I'll say what I can before six, so June, get the camera, and we'll do one take.
+051. DAN: Then I'll say what I can before six. June, get the camera. We'll do one take.
     댄: 그럼 여섯 시 전에 할 수 있는 말을 할게요. 준, 카메라. 한 번에 찍어요.
 
 052. JUNE: Do you want a script?
     준: 대본 필요해요?
 
-053. DAN: No, because Ruth said shorter and Dad said plain, and that's my script.
+053. DAN: No. Ruth said shorter, and Dad said plain. That's my script.
     댄: 아니요. 루스는 짧게 하라고 했고 아빠는 쉽게 하라고 했어요. 그게 제 대본이에요.
 
 054. DAN: Let me say it plain: I never wrote that memo. I never sent Ruth Abernathy any document from any client, not in October 2026 and not ever.
@@ -179,13 +179,13 @@
 055. DAN: I can't tell you about my former client, and I'll never be able to. But I can tell you about me: I didn't do this. Somebody made it up, and they didn't put their name on it.
     댄: 예전 의뢰인에 대해선 말씀드릴 수 없어요. 앞으로도 영원히요. 하지만 저에 대해선 말할 수 있어요. 전 이런 일 안 했어요. 누군가 지어냈고, 자기 이름은 안 붙였어요.
 
-056. DAN: Ruth died in December, so she can't answer, and I'm answering for both of us.
+056. DAN: Ruth died in December, so she can't answer. I'm answering for both of us.
     댄: 루스는 12월에 세상을 떠났어요. 대답할 수 없죠. 제가 우리 둘 몫으로 대답합니다.
 
-057. JUNE: That was forty-one seconds, and I'm posting it now.
+057. JUNE: That was forty-one seconds. I'm posting it now.
     준: 41초예요. 지금 올릴게요.
 
-058. MARCUS: Mr. Reardon, it's Marcus Bell, so can you prove it's fake?
+058. MARCUS: Mr. Reardon, Marcus Bell. Can you prove it's fake?
     마커스: 레이든 씨! 마커스 벨입니다. 가짜라는 걸 증명할 수 있나요?
 
 059. DAN: I can tell you I didn't write it, but proving a negative is hard, Marcus, and whoever made it knows that.
@@ -200,13 +200,13 @@
 062. MARCUS: It sounds like you're hiding behind the rule again, sir.
     마커스: 또 규칙 뒤에 숨는 것처럼 들리네요.
 
-063. DAN: Then I'll keep my hands on the table, Marcus, because that's all I've got.
+063. DAN: Then I'll keep my hands on the table, Marcus. That's all I've got.
     댄: 그럼 손을 테이블 위에 둘게요, 마커스. 제가 가진 건 그게 다예요.
 
-064. FRANK: Good, because that's what I told you back in May.
+064. FRANK: Good. That's what I told you back in May.
     프랭크: 좋아. 내가 5월에 그렇게 말했잖아.
 
-065. MARTY: It's six o'clock now, so everybody stop and watch the ad.
+065. MARTY: It's six o'clock. Everybody stop and watch the ad.
     마티: 이제 여섯 시야. 다들 멈추고 광고 봐.
 
 066. JUNE: It's on during the Yankees playoff game, with a photo of Ruth and a photo of Mrs. Ortiz from the deposition video. They used Carmen Ortiz.
@@ -215,7 +215,7 @@
 067. DAN: They used Carmen?
     댄: 카르멘을 썼다고요?
 
-068. LEILA: Without her permission, I'd bet on it, and that's ugly.
+068. LEILA: Without her permission, I'd bet. That's ugly.
     레일라: 허락 없이요. 장담해요. 추악하네요.
 
 069. AISHA: The deposition video was played in public at the settlement hearing. So anybody can use a frame legally, but it's still ugly.
@@ -230,16 +230,16 @@
 072. DAN: Ma, I promise you, it's not true, not a word of it.
     댄: 엄마, 약속해. 그거 사실 아니야. 한 마디도.
 
-073. ROSE: I know it's not true, because you never wrote a letter to anybody in your life. You call, and you always call, since you were nine.
+073. ROSE: I know it's not true. You never wrote a letter to anybody in your life. You call. You've always called, ever since you were nine.
     로즈: 사실 아닌 거 알아. 넌 평생 누구한테 편지 쓴 적이 없어. 전화하지. 아홉 살 때부터 늘 전화했어.
 
 074. DAN: That's not evidence, Ma.
     댄: 그건 증거가 아니야, 엄마.
 
-075. ROSE: It's evidence to me, so come eat tomorrow before you fight, and eat first.
+075. ROSE: It's evidence to me. Come eat tomorrow before you fight. Eat first.
     로즈: 나한텐 증거야. 내일 와서 먹어. 싸우기 전에. 먼저 먹어.
 
-076. AISHA: Here's the overnight poll: Doyle forty-four and Reardon forty-two, so five points are gone in six hours.
+076. AISHA: Here's the overnight poll: Doyle forty-four, Reardon forty-two. That's five points gone in six hours.
     아이샤: 밤새 여론조사예요. 도일 44, 레이든 42. 여섯 시간 만에 5포인트 날아갔어요.
 
 077. MARTY: In forty-eight years, I've seen this happen eleven times, and seven times, the candidate lost. But four times, the candidate found a way to prove it was fake in the last week.
@@ -255,13 +255,13 @@
     댄: 루스라면 해 줬겠죠. 근데 루스는 죽었어요.
 
 081. AISHA: It's Wednesday at eleven a.m., and a messenger brought this from the Attorney Grievance Committee, First Department.
-    아이샤: 수요일 오전 열한 시예요. 퀵으로 이게 왔어요. 변호사 징계위원회, 제1지부.
+    아이샤: 수요일 오전 열한 시예요. 퀵으로 이게 왔어요. 변호사 징계위원회, 제1사법부.
 
 082. LEILA: What's the Attorney Grievance Committee?
     레일라: 변호사 징계위원회가 뭐예요?
 
 083. AISHA: Every lawyer in New York is supervised by the courts. If somebody thinks a lawyer broke the ethics rules, they file a complaint with the grievance committee. For lawyers who work in Manhattan and the Bronx, it's the First Department.
-    아이샤: 뉴욕의 모든 변호사는 법원의 감독을 받아요. 변호사가 윤리 규칙을 어겼다고 생각하면 징계위원회에 진정을 내죠. 맨해튼이랑 브롱크스에서 일하는 변호사는 제1지부 관할이에요.
+    아이샤: 뉴욕의 모든 변호사는 법원의 감독을 받아요. 변호사가 윤리 규칙을 어겼다고 생각하면 징계위원회에 진정을 내죠. 맨해튼이랑 브롱크스에서 일하는 변호사는 제1사법부 관할이에요.
 
 084. DAN: Who filed it?
     댄: 누가 냈어요?
@@ -284,7 +284,7 @@
 090. DAN: So the committee can't talk, I shouldn't, and Marlow can say anything.
     댄: 그러니까 위원회는 말 못 하고, 저는 말하면 안 되고, 말로는 아무 말이나 할 수 있네요.
 
-091. AISHA: Exactly, because it's the mailer all over again, with a court seal on it.
+091. AISHA: Exactly. It's the mailer all over again, with a court seal on it.
     아이샤: 정확해요. 우편물 사건 재탕이에요. 법원 도장만 찍혔을 뿐.
 
 092. MARGARET: Dan Reardon, I'm Margaret Katz. You called me at eight, and I came at eleven. I'm sixty-four, and I've done forty grievance cases, and I won thirty-nine of them.
@@ -297,9 +297,9 @@
     마거릿: 이겼죠. 할보슨 사건, 증거 14번. 난 아주 품위 있게 졌고요. 루스가 로스쿨 동기였어요. 당신이 윤리 변호사가 필요하면 부탁을 끝내기도 전에 수락하라고 했어요.
 
 095. AISHA: Ruth told everybody about him.
-    아이샤: 루스는 다들한테 댄 얘기를 했네요.
+    아이샤: 루스는 여기저기 댄 얘기를 하고 다녔네요.
 
-096. MARGARET: Ruth told everybody about everybody. Now, let me explain how this works, because you'll want to know, and your team will want to know.
+096. MARGARET: Ruth told everybody about everybody. Now, let me explain how this works. You'll want to know, and so will your team.
     마거릿: 루스는 모두한테 모두의 얘기를 했죠. 자, 어떻게 진행되는지 설명할게요. 당신도 알고 싶을 거고 팀도 알고 싶을 테니까.
 
 097. MARGARET: The committee sends you the complaint, and you're the respondent, which means the lawyer who has to respond. You have twenty days to send a written answer.
@@ -314,7 +314,7 @@
 100. DAN: And how long does all that take?
     댄: 그게 다 얼마나 걸려요?
 
-101. MARGARET: Usually, it takes months, and sometimes a year, but the election is in twenty days.
+101. MARGARET: Usually it takes months, sometimes a year. And the election is in twenty days.
     마거릿: 보통은 몇 달이요. 가끔은 1년. 근데 선거는 20일 남았죠.
 
 102. MARTY: So even if he's cleared, it's after the election.
@@ -335,13 +335,13 @@
 107. DAN: Then I'll send my answer in five days, not twenty.
     댄: 그럼 20일 말고 5일 안에 답변할게요.
 
-108. MARGARET: Make it four, because I type fast. Ruth used to say I was the only lawyer in New York who could write a brief and eat a sandwich at the same time.
+108. MARGARET: Make it four. I type fast. Ruth used to say I was the only lawyer in New York who could write a brief and eat a sandwich at the same time.
     마거릿: 나흘로 해요. 난 타자 빨라요. 루스가 그랬죠. 뉴욕에서 서면 쓰면서 샌드위치 먹을 수 있는 변호사는 나뿐이라고.
 
 109. MARTY: A sandwich, Margaret? What kind of sandwich do you mean?
     마티: 샌드위치요, 마거릿? 무슨 샌드위치 말이에요?
 
-110. MARGARET: Not yours, Marty, because I know your sandwiches, and they come with strings.
+110. MARGARET: Not yours, Marty. I know your sandwiches, and they come with strings.
     마거릿: 당신 거 말고요, 마티. 당신 샌드위치는 알아요. 조건이 붙어 오죠.
 
 111. FRANK: Stephen Marlow has a solo practice, mostly real estate closings. Two years ago, he started with a new client, a Delaware LLC called "Forward Civic Holdings."
@@ -350,7 +350,7 @@
 112. LEILA: That's Queens Forward's LLC.
     레일라: 퀸즈 포워드의 LLC네요.
 
-113. FRANK: It's the same one, because he's their registered agent in New York. So the man who filed the complaint is on Queens Forward's payroll, or close to it.
+113. FRANK: It's the same one. He's their registered agent in New York, so the man who filed the complaint is on Queens Forward's payroll, or close to it.
     프랭크: 같은 거야. 뉴욕에서 그 회사 등록 대리인이야. 진정 낸 사람이 퀸즈 포워드한테서 돈을 받는 거지. 아니면 거의 그런 셈이고.
 
 114. MARGARET: That helps. A complaint from a political opponent's lawyer, filed three weeks before an election, with a press release, is something committees notice.
@@ -359,13 +359,13 @@
 115. DAN: Can we say that publicly, that Marlow works for Queens Forward's LLC?
     댄: 그걸 공개적으로 말해도 돼요? 말로가 퀸즈 포워드 LLC 일을 한다고?
 
-116. MARGARET: The registered agent filing is public, because it's in the state database, so anybody can look it up. That's not a client secret, but a fact with a stamp on it.
+116. MARGARET: The registered agent filing is public. It's in the state database, so anybody can look it up. That's not a client secret; it's a fact with a stamp on it.
     마거릿: 등록 대리인 신고는 공개예요. 주 데이터베이스에 있어요. 누구나 찾아볼 수 있죠. 그건 의뢰인 비밀이 아니에요. 도장 찍힌 사실이에요.
 
 117. JUNE: Okay, so here's the headline: "Lawyer Who Filed Complaint Works for Super PAC's Company," with facts only and the link to the state database.
     준: 자, 헤드라인은 이거예요. "진정 낸 변호사, 슈퍼 PAC 회사 일 맡아." 사실만. 주 데이터베이스 링크 달고요.
 
-118. MARTY: That helps, but it doesn't prove the memo is fake, because people will say, "So what? Maybe the memo is still real."
+118. MARTY: That helps, but it doesn't prove the memo is fake. People will say, "So what? Maybe the memo is still real."
     마티: 도움은 돼. 근데 메모가 가짜라는 증명은 안 돼. 사람들이 "그래서 뭐? 메모는 진짜일 수도 있잖아"라고 할 거야.
 
 119. AISHA: Then we prove it's fake, without anything Dan learned from Castellan.
@@ -401,10 +401,10 @@
 129. DAN: Six hundred and twelve pages, which is zero-six-one-two.
     댄: 612쪽. 0612.
 
-130. AISHA: Don't say that, because that's what you know. I'm only saying what's on the public docket: volume twenty-three was produced on December eleventh, and that's all.
+130. AISHA: Don't say that. That's what you know. I'm only saying what's on the public docket: volume twenty-three was produced on December eleventh, and that's all.
     아이샤: 그 말 하지 마요. 그건 댄이 아는 거예요. 전 공개 사건 기록에 있는 것만 말하는 거예요. 23권은 12월 11일에 제출됐다. 그게 다예요.
 
-131. DAN: You're right, and I'm sorry, Aisha, I won't say it again.
+131. DAN: You're right. I'm sorry, Aisha. I won't say it again.
     댄: 맞아요. 미안해요, 아이샤. 다시는 안 할게요.
 
 132. FRANK: So whoever forged this memo read the public docket after December eleventh and picked a volume number from it. But they forgot to check the date.
@@ -413,16 +413,16 @@
 133. LEILA: It's an anachronism, something in the wrong time, like a cell phone in Rome.
     레일라: 시대착오네요. 시대가 안 맞는 거요. 로마 시대에 휴대폰처럼.
 
-134. MARTY: Is it enough, and will people believe a docket number?
+134. MARTY: Is it enough? Will people believe a docket number?
     마티: 그걸로 충분해? 사람들이 사건 기록 번호를 믿을까?
 
-135. AISHA: The committee will, because Margaret will put it in the answer, but voters? A docket number isn't a person, and you said it yourself: they need somebody with a name.
+135. AISHA: The committee will, since Margaret will put it in the answer. But voters? A docket number isn't a person, and you said it yourself: they need somebody with a name.
     아이샤: 위원회는 믿을 거예요. 마거릿이 답변서에 넣을 거고요. 근데 유권자들은요? 사건 기록 번호는 사람이 아니에요. 직접 말씀하셨잖아요. 이름 있는 누군가가 필요하다고.
 
 136. DAN: It has to be somebody who can say what's in Whitmore Crane's files, somebody who was there.
     댄: 휘트모어 크레인 파일에 뭐가 있는지 말할 수 있는 사람이어야 해요. 거기 있었던 사람이요.
 
-137. AISHA: Victoria can't, because Grant offered her a job, and Fisk can't, because he's the firm's lawyer.
+137. AISHA: Victoria can't, since Grant offered her a job. And Fisk can't; he's the firm's lawyer.
     아이샤: 빅토리아는 안 돼요. 그랜트가 일자리를 제안했으니까요. 피스크도 안 되고요. 로펌 변호사잖아요.
 
 138. MARTY: There's only one person who could say it, and he'd never do it.
@@ -431,8 +431,8 @@
 139. DAN: Howard.
     댄: 하워드.
 
-140. MARTY: Howard Whitmore, the man who hates my rye bread. He'd never put his name on a statement for a candidate. He's never done it in forty years, not for anybody.
-    마티: 하워드 화이트모어. 내 호밀빵 싫어하는 양반. 후보를 위한 성명에 절대 이름 안 올려. 40년 동안 누구한테도 안 했어.
+140. MARTY: Howard Whitmore, the man who hates my rye bread? He'd never put his name on a statement for a candidate. He's never done it in forty years, not for anybody.
+    마티: 하워드 휘트모어? 내 호밀빵 싫어하는 양반? 후보를 위한 성명에 절대 이름 안 올려. 40년 동안 누구한테도 안 했어.
 
 141. DAN: He doesn't have to do it for a candidate; he'd have to do it for the truth. That's different, and he taught me that.
     댄: 후보를 위해 할 필요는 없어요. 진실을 위해 하는 거죠. 그건 달라요. 그분이 가르쳐 주셨어요.
@@ -446,16 +446,16 @@
 144. AISHA: It's eleven thirty at night, Dan.
     아이샤: 밤 열한 시 반이에요, 댄.
 
-145. DAN: Howard doesn't sleep before one, because he reads, as Ruth told me, after forty years of reading at night.
-    댄: 하워드는 한 시 전엔 안 자요. 책 읽어요. 루스가 그랬어요. 40년 동안 밤마다 읽었대요.
+145. DAN: Howard doesn't go to bed before one. He reads at night, and Ruth told me he's done it for forty years.
+    댄: 하워드는 한 시 전엔 안 자요. 밤에 책 읽어요. 루스 말로는 40년 동안 그랬대요.
 
 146. MARTY: If he says no, it's over, you understand that? If Howard Whitmore refuses, the story becomes "Even his old boss won't defend him."
     마티: 거절하면 끝이야. 알지? 하워드 화이트모어가 거절하면 기사가 "옛 상사마저 그를 변호하지 않는다"가 돼.
 
-147. DAN: Then he can refuse, because he's allowed, and I'm not asking him to lie. I'm asking him to read.
+147. DAN: Then he can refuse. He's allowed. I'm not asking him to lie; I'm asking him to read.
     댄: 그럼 거절해도 돼요. 그럴 권리 있어요. 거짓말해 달라는 게 아니에요. 읽어 달라는 거예요.
 
-148. FRANK: It's ringing now, Danny, so get ready.
+148. FRANK: It's ringing now, Danny. Get ready.
     프랭크: 지금 신호 간다, 대니. 준비해.
 
 149. HOWARD: Daniel, it's eleven thirty-four, and I've seen it, the memo, the advertisement, and the complaint. I've been sitting in my study for six hours, waiting for you to call.
