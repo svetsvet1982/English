@@ -17,8 +17,8 @@
 001. JUNE: Is it always like this? There must be four hundred people in this line.
     준: 원래 이래요? 이 줄에 사백 명은 있겠어요.
 
-002. GLADYS: There are five hundred on a Wednesday, because Wednesdays are popular, and the landlords like Wednesdays.
-    글래디스: 수요일엔 오백 명이야. 수요일이 인기가 많거든. 집주인들이 수요일을 좋아해.
+002. GLADYS: On a Wednesday, it's five hundred. The landlords like Wednesdays.
+    글래디스: 수요일엔 오백 명이야. 집주인들이 수요일을 좋아하거든.
 
 003. DAN: Why do they like Wednesday?
     댄: 왜 수요일을 좋아해요?
@@ -38,8 +38,8 @@
 008. DAN: Then they'll be very impressed with me.
     댄: 그럼 저한테 아주 감탄하겠네요.
 
-009. GLADYS: Then they'll be late. Keisha, hold my place, because I need a bathroom.
-    글래디스: 그럼 늦겠지. 키샤, 내 자리 좀 맡아 줘. 화장실 가야겠어.
+009. GLADYS: Then they'll be late. Keisha, hold my place while I find the bathroom.
+    글래디스: 그럼 늦겠지. 키샤, 화장실 다녀올 동안 내 자리 좀 맡아 줘.
 
 010. KEISHA: Miss Gladys, the bathroom's on the other side of security.
     키샤: 글래디스 할머니, 화장실은 검색대 지나서 있어요.
@@ -59,20 +59,20 @@
 015. DAN: Yes, Officer, I'm Dan Reardon, and I'm representing thirty-one tenants this morning.
     댄: 네, 경위님. 댄 레이든이고요, 오늘 아침 세입자 서른한 명을 대리해요.
 
-016. BRUNO: Lawyers have a separate line on the left, so you've been standing in the wrong one.
+016. BRUNO: Lawyers have a separate line on the left. You've been standing in the wrong one.
     브루노: 변호사는 왼쪽에 줄이 따로 있어요. 엉뚱한 줄에 서 계셨네.
 
 017. AISHA: We didn't even know there was a lawyers' line.
     아이샤: 변호사 줄이 있는 줄도 몰랐어요.
 
-018. BRUNO: Nobody tells you, so you learn it once. Is this your first time here?
+018. BRUNO: Nobody tells you. You learn it the hard way, once. Is this your first time here?
     브루노: 아무도 안 알려 줘요. 한 번 겪고 배우는 거지. 여기 처음이에요?
 
-019. DAN: It's my first time, but is it really that obvious from the outside?
-    댄: 처음이에요. 근데 겉으로 그렇게 티가 나요?
+019. DAN: It's my first time here. Is it really that obvious from the outside?
+    댄: 처음이에요. 겉으로 그렇게 티가 나요?
 
-020. BRUNO: I can tell because of the cart, since nobody brings a cart twice.
-    브루노: 카트 보면 알아요. 카트 두 번 가져오는 사람은 없거든.
+020. BRUNO: It's the cart. Nobody brings a cart to Housing Court twice.
+    브루노: 카트 보면 알아요. 주택법원에 카트 두 번 가져오는 사람은 없거든.
 
 021. JUNE: Can I film the line for our account? Just the line, with no faces.
     준: 저희 계정용으로 줄 좀 찍어도 돼요? 줄만요, 얼굴은 빼고.
@@ -83,7 +83,7 @@
 023. JUNE: Okay, so here's the headline. "Five Hundred People, One Elevator, Zero Bathrooms."
     준: 자, 헤드라인은 이거예요. "오백 명, 엘리베이터 하나, 화장실 0개."
 
-024. GLADYS: There are two elevators, but only one works, and we're going to the ninth floor, so follow me, because I know a staircase.
+024. GLADYS: There are two elevators, but only one works, and we're going to the ninth floor. Follow me. I know a staircase.
     글래디스: 엘리베이터 두 대인데 하나만 돼. 9층 가야 하니까 따라와. 내가 계단 알아.
 
 025. AISHA: Gladys, you've been here before?
@@ -102,7 +102,7 @@
     브루노: 좋아지셨어요. 보내 주신 수프 고맙다고 하셨어요.
 
 030. DAN: I've been a lawyer for fifteen years, and I've never felt so unqualified.
-    댄: 변호사 15년 했는데 이렇게 자격 없는 느낌은 처음이야.
+    댄: 변호사 15년 했는데 이렇게 자격 없는 느낌은 처음이에요.
 
 031. AISHA: That's because you've never been a tenant in the Bronx.
     아이샤: 브롱크스에서 세입자로 살아 본 적이 없으셔서 그래요.
@@ -114,7 +114,7 @@
     아이샤: 문에 붙은 명단 보세요. 오늘 아침 일정에 사건이 112건이에요. 우리 건 40번부터 70번까지고요.
 
 034. DAN: A hundred and twelve cases in one morning? In federal court, we had one case a day. Sometimes one case a week.
-    댄: 오전 한 번에 112건? 연방법원에선 하루에 한 건이었어. 일주일에 한 건일 때도 있었고.
+    댄: 오전 한 번에 112건이요? 연방법원에선 하루에 한 건이었어요. 일주일에 한 건일 때도 있었고요.
 
 035. GLADYS: Welcome to the people's court, Counselor. Sit in the back. Wait for the calendar call. When they say your number, you stand up and say "Here."
     글래디스: 서민 법정에 온 걸 환영해요, 변호사 양반. 뒤에 앉아요. 사건 호명 기다려요. 번호 부르면 일어나서 "여기요" 하면 돼.
@@ -134,20 +134,20 @@
 040. DAN: I'm Dan Reardon from the Abernathy Center, and I represent the tenants.
     댄: 애버내시 센터의 댄 레이든입니다. 세입자들을 대리하고 있어요.
 
-041. KLEIN: I know, because I read about you. Park Avenue, huh? Nice cart. I had a cart once, back in 1991, but I left it in the elevator.
-    클라인: 알아요, 기사 읽었지. 파크 애비뉴라며? 카트 좋네. 나도 1991년에 카트 하나 있었는데, 엘리베이터에 두고 내렸어.
+041. KLEIN: I know all about you. I read the articles. Park Avenue, huh? That's a nice cart. I had a cart once, back in 1991, but I left it in the elevator.
+    클라인: 다 알아요, 기사 읽었지. 파크 애비뉴라며? 카트 좋네. 나도 1991년에 카트 하나 있었는데, 엘리베이터에 두고 내렸어.
 
 042. DAN: Mr. Klein, before we start, I'd like to discuss the HP action we filed last Thursday, and the harassment claim that goes with it.
     댄: 클라인 변호사님, 시작하기 전에 지난 목요일에 낸 수리 명령 소송이랑, 거기 딸린 괴롭힘 청구에 대해 얘기하고 싶습니다.
 
-043. KLEIN: Sure, sure, later, because I've got sixty cases this morning, and yours are only thirty-one of them. Where's your client, the famous one from the video?
-    클라인: 그래, 그래, 나중에. 오늘 아침 사건이 예순 개야. 당신 건 그중 서른한 개뿐이고. 당신 의뢰인은 어디 있어? 그 영상에 나온 유명한 분.
+043. KLEIN: Sure, sure, later. I've got sixty cases this morning, and yours are only thirty-one of them. Where's your client, the famous one from the video?
+    클라인: 그래, 그래, 나중에. 오늘 아침 사건이 예순 개야. 그쪽 건 그중 서른한 개뿐이고. 그쪽 의뢰인은 어디 있어? 그 영상에 나온 유명한 분.
 
 044. AISHA: Dan, he's walking toward Gladys.
     아이샤: 댄, 저 사람 글래디스 쪽으로 가요.
 
-045. KLEIN: Mrs. Moore! It's Barry Klein, and we've met, in 2009, I think. Listen, I have something for you, just between us, because my client wants to make your life easier.
-    클라인: 무어 부인! 배리 클라인이에요. 2009년에 만났던 것 같은데. 들어 봐요, 우리끼리 드릴 게 있어요. 제 의뢰인이 당신 삶을 편하게 해 드리고 싶대요.
+045. KLEIN: Mrs. Moore! It's Barry Klein. We've met, in 2009, I think. Listen, I have something for you, just between us. My client wants to make your life easier.
+    클라인: 무어 부인! 배리 클라인이에요. 2009년에 만났던 것 같은데. 들어 봐요, 우리끼리 드릴 게 있어요. 제 의뢰인이 부인 삶을 편하게 해 드리고 싶대요.
 
 046. GLADYS: My life would be a lot easier with heat.
     글래디스: 난방이 있으면 내 삶이 훨씬 편해지지.
@@ -173,13 +173,13 @@
 053. KLEIN: We'd help with the moving, of course.
     클라인: 이사는 물론 도와드리죠.
 
-054. GLADYS: Earl doesn't move, and neither do I, so you can tell your mask that.
+054. GLADYS: Earl doesn't move, and neither do I. You can tell your mask that.
     글래디스: 얼은 이사 안 가. 나도 안 가. 당신네 가면한테 그렇게 전해.
 
 055. KLEIN: My what?
     클라인: 제 뭐요?
 
-056. DAN: She means her landlord, because she calls him the mask, since nobody's ever seen his face.
+056. DAN: She means the landlord. She calls him the mask, since nobody's ever seen his face.
     댄: 집주인 말이에요. 가면이라고 부르세요. 아무도 얼굴을 본 적이 없으니까.
 
 057. KLEIN: That's cute. The offer stays open until noon, and after that it's fifteen thousand minus the legal fees, which are going up by the minute.
@@ -195,16 +195,16 @@
     글래디스: 내 번호는 알아, 아가씨. 화요일부터 외웠어.
 
 061. ROSARIO: Walton Holdings against Moore, Walton Holdings against Ruiz, and Walton Holdings against Jones! Is counsel present?
-    로사리오: 월턴 홀딩스 대 무어! 월턴 홀딩스 대 루이스! 월턴 홀딩스 대 존스! 변호인 출석했나요?
+    로사리오: 월턴 홀딩스 대 무어! 월턴 홀딩스 대 루이즈! 월턴 홀딩스 대 존스! 변호인 출석했나요?
 
 062. KLEIN: Barry Klein for petitioner, Your Honor, and we ask for a second call.
     클라인: 원고 측 배리 클라인입니다, 재판장님. 두 번째 호명을 요청합니다.
 
-063. DAN: Your Honor, Daniel Reardon for the respondents, all thirty-one. We're ready to proceed, and we have a related HP action pending, and we'd ask the court to—
-    댄: 재판장님, 피신청인 측 대니얼 레이든입니다. 서른한 명 전원이요. 진행할 준비가 됐고, 관련 HP 소송이 계류 중이며, 법원에 요청드리는 바는—
+063. DAN: Your Honor, Daniel Reardon for the respondents, all thirty-one. We're ready to proceed. There's a related HP action pending, and we'd ask the court to—
+    댄: 재판장님, 피신청인 측 대니얼 레이든입니다. 서른한 명 전원이요. 진행할 준비가 됐습니다. 관련 HP 소송이 계류 중이며, 법원에 요청드리는 바는—
 
-064. ROSARIO: Counselor, this is the calendar call, not the argument, so it's second call, and please sit.
-    로사리오: 변호사님, 지금은 호명이지 변론이 아니에요. 두 번째 호명입니다. 앉으세요.
+064. ROSARIO: Counselor, this is the calendar call, not the argument. I'm marking it second call, so please sit down.
+    로사리오: 변호사님, 지금은 호명이지 변론이 아니에요. 두 번째 호명으로 할 테니 앉으세요.
 
 065. DAN: Second call?
     댄: 두 번째 호명이요?
@@ -212,11 +212,11 @@
 066. AISHA: He wants his cases called again later. He's busy with other cases.
     아이샤: 나중에 다시 불러 달라는 거예요. 다른 사건으로 바쁘니까요.
 
-067. GLADYS: Sit down, Counselor, because you'll get your turn, but it takes until lunch to get a turn.
-    글래디스: 앉아요, 변호사 양반. 차례는 와. 근데 점심때까진 걸려.
+067. GLADYS: Sit down, Counselor. You'll get your turn, but turns take until lunch around here.
+    글래디스: 앉아요, 변호사 양반. 차례는 와. 근데 여기선 차례 오는 데 점심때까지 걸려.
 
 068. DAN: In federal court, the judge had read my brief before I walked in.
-    댄: 연방법원에선 내가 들어가기 전에 판사가 서면을 읽어 놨어.
+    댄: 연방법원에선 제가 들어가기 전에 판사가 서면을 읽어 놨는데요.
 
 069. AISHA: In federal court, the judge had two clerks and one case. Here, she has a hundred and twelve cases and a broken radiator.
     아이샤: 연방법원에선 판사한테 재판연구원 둘에 사건 하나였죠. 여긴 사건 112건에 고장 난 라디에이터예요.
@@ -227,14 +227,14 @@
 071. JUNE: Who's that woman?
     준: 저 여자분은 누구예요?
 
-072. AISHA: She's a court attorney who works for the judge, and she tries to settle cases before they ever reach the judge, so most cases end in her room.
+072. AISHA: She's a court attorney who works for the judge. She tries to settle cases before they ever reach the judge. Most cases end in her room.
     아이샤: 법원 소속 조정 변호사예요. 판사 밑에서 일하면서 판사한테 가기 전에 사건을 합의시키려고 해요. 대부분 사건이 저 방에서 끝나요.
 
 073. ADEYEMI: Sit down. I'm Ms. Adeyemi, and I have seventy files this morning, so let's be quick. Mr. Klein, what does your client want?
     아데예미: 앉으세요. 아데예미입니다. 오늘 아침 파일이 일흔 개라 빨리 하죠. 클라인 변호사님, 의뢰인은 뭘 원해요?
 
-074. KLEIN: My client wants three months of rent from thirty-one tenants, and it's simple.
-    클라인: 세입자 서른한 명한테서 석 달 치 임대료요. 간단해요.
+074. KLEIN: It's simple. My client wants three months of rent from thirty-one tenants.
+    클라인: 간단해요. 세입자 서른한 명한테서 석 달 치 임대료요.
 
 075. ADEYEMI: And what about the tenants, Mr. Reardon?
     아데예미: 세입자 측은요, 레이든 변호사님?
@@ -242,7 +242,7 @@
 076. DAN: Ms. Adeyemi, thank you. If I may, the respondents' defense rests on three independent grounds. First, the warranty of habitability, which, as the Court of Appeals held in Park West Village, requires—
     댄: 아데예미 변호사님, 감사합니다. 말씀드리자면, 피고 측 항변은 세 가지 독립된 근거에 기초합니다. 첫째, 거주 적합성 보증으로, 항소법원이 파크 웨스트 빌리지 판결에서 판시했듯이—
 
-077. ADEYEMI: Counselor, I know Park West Village, because I went to law school. What do you want?
+077. ADEYEMI: Counselor, I know Park West Village. I went to law school too. What do you want?
     아데예미: 변호사님, 파크 웨스트 빌리지는 알아요. 저도 로스쿨 나왔어요. 원하는 게 뭐예요?
 
 078. DAN: I'm explaining what we want. Second, there's a pattern of harassment documented in text messages from the managing agent, which I've attached as Exhibit—
@@ -254,7 +254,7 @@
 080. DAN: They want… They want heat.
     댄: 그분들은… 난방을 원해요.
 
-081. ADEYEMI: Thank you, and was that so hard? Mr. Klein, does your client want to give them heat?
+081. ADEYEMI: Thank you. Was that so hard? Mr. Klein, does your client want to give them heat?
     아데예미: 고마워요. 그게 그렇게 어려웠어요? 클라인 변호사님, 의뢰인은 그분들한테 난방을 줄 생각이 있어요?
 
 082. KLEIN: My client is working on the boiler situation, but these things take time, with parts, permits, and contractors.
@@ -269,16 +269,16 @@
 085. DAN: How did you know it was forty pages?
     댄: 40쪽인 건 어떻게 아셨어요?
 
-086. ADEYEMI: Counselor, I can see it from here, because it's sticking out of your cart. Next file!
+086. ADEYEMI: Counselor, I can see it from here. It's sticking out of your cart. Next file!
     아데예미: 변호사님, 여기서도 보여요. 카트에서 삐져나와 있잖아요. 다음 파일!
 
-087. DAN: That was a disaster. That was a complete and total disaster.
-    댄: 재앙이었어. 완전하고 총체적인 재앙.
+087. DAN: That was a complete and total disaster, Aisha.
+    댄: 완전하고 총체적인 재앙이었어요, 아이샤.
 
-088. AISHA: It wasn't a disaster, it was an adjournment, which is just a disaster with a new date.
+088. AISHA: It wasn't a disaster, it was an adjournment — which is just a disaster with a new date.
     아이샤: 재앙이 아니라 연기예요. 날짜가 새로 잡힌 재앙일 뿐이죠.
 
-089. RUTH: I heard about it, because the whole ninth floor heard. Bruno called me and said, "Your new guy brought a cart."
+089. RUTH: I heard about it. The whole ninth floor heard about it. Bruno called me and said, "Your new guy brought a cart."
     루스: 들었어. 9층 전체가 들었어. 브루노가 전화해서 "새로 온 친구가 카트를 가져왔어요." 하더라.
 
 090. DAN: Ruth, I thought you were in Manhattan this morning.
@@ -305,8 +305,8 @@
 097. RUTH: In Housing Court, ninety percent of cases end in the hallway with a stipulation, which is a written deal: two lawyers, a pen, and a wall to lean on. The judge just signs it.
     루스: 주택법원에선 사건 90퍼센트가 복도에서 합의서로 끝나. 서면 합의야. 변호사 둘, 펜 하나, 기댈 벽 하나. 판사는 서명만 하고.
 
-098. AISHA: It's called so-ordered, because when a judge signs a stipulation, it becomes a court order.
-    아이샤: 그걸 "명령으로 확정됐다"고 해요. 판사가 합의서에 서명하면 법원 명령이 되거든요.
+098. AISHA: When a judge signs a stipulation, it's "so-ordered." That means it becomes a court order.
+    아이샤: 판사가 합의서에 서명하면 "명령으로 확정됐다"고 해요. 법원 명령이 된다는 뜻이에요.
 
 099. RUTH: In your old world, the brief was the weapon. Here, the weapon is knowing what the other side needs before he knows it. What does Barry Klein need?
     루스: 네 옛날 세계에선 서면이 무기였지. 여기선 상대가 뭘 필요로 하는지 그 사람보다 먼저 아는 게 무기야. 배리 클라인한테 필요한 게 뭐지?
@@ -314,25 +314,25 @@
 100. DAN: He needs the rent. Three months of it, for thirty-one apartments.
     댄: 임대료요. 서른한 세대의 석 달 치.
 
-101. RUTH: Wrong, because he needs to go home by three. He has sixty cases today, and every minute he spends on Gladys is a minute he's not billing on the other twenty-nine.
+101. RUTH: Wrong. He needs to go home by three. He has sixty cases today, and every minute he spends on Gladys is a minute he's not billing on the other twenty-nine.
     루스: 틀렸어. 세 시까지 집에 가야 해. 오늘 사건이 예순 개야. 글래디스한테 쓰는 1분은 나머지 스물아홉 건에 청구 못 하는 1분이야.
 
-102. DAN: Billing, of course, and I should have seen that.
-    댄: 청구, 그렇죠. 제가 봤어야 했는데.
+102. DAN: Billing, of course. I should have seen that coming a mile away.
+    댄: 청구, 그렇죠. 진작 알아봤어야 했는데.
 
 103. RUTH: You should have, since you were him for fifteen years. And his client? What does the mask need?
     루스: 봤어야지. 15년 동안 네가 그 사람이었잖아. 그럼 그 의뢰인은? 가면은 뭐가 필요해?
 
-104. AISHA: He needs no more headlines, because June's video has three hundred thousand views now, and whoever's behind the LLC doesn't want a face.
-    아이샤: 더 이상의 헤드라인이 없는 거요. 준 영상이 조회수 30만이에요. LLC 뒤에 누가 있든 얼굴이 드러나길 원하지 않아요.
+104. AISHA: He needs the headlines to stop. June's video has three hundred thousand views now, and whoever's behind the LLC doesn't want a face.
+    아이샤: 헤드라인이 멈추는 거요. 준 영상이 조회수 30만이에요. LLC 뒤에 누가 있든 얼굴이 드러나길 원하지 않아요.
 
 105. RUTH: Good. And what do our clients need? I don't mean want, I mean need.
     루스: 좋아. 그럼 우리 의뢰인들은 뭐가 필요해? 원하는 거 말고, 필요한 거.
 
-106. DAN: They need a permanent boiler with a date, no evictions while we fight, and not to stand in that line every Wednesday.
-    댄: 날짜가 정해진 영구 보일러요. 싸우는 동안 퇴거 없고, 수요일마다 저 줄에 안 서는 거요.
+106. DAN: They need a permanent boiler with a date, no evictions while we fight, and an end to standing in that line every Wednesday.
+    댄: 날짜가 정해진 영구 보일러요. 싸우는 동안 퇴거 없고, 수요일마다 저 줄에 그만 서는 거요.
 
-107. RUTH: Now you're a housing lawyer, so watch me, and don't talk. Barry! Barry Klein, put down the bagel.
+107. RUTH: Now you're a housing lawyer. Watch me, and don't talk. Barry! Barry Klein, put down the bagel.
     루스: 이제야 주거 변호사네. 날 봐. 말하지 말고. 배리! 배리 클라인, 베이글 내려놔.
 
 108. KLEIN: Ruth Abernathy, oh no, they sent the big gun. How long has it been, since the Jerome Avenue case?
@@ -351,9 +351,9 @@
     클라인: 병합이라, 좋아, 그럼 시간이 절약되지. 또 뭘 원해?
 
 113. RUTH: Your client restores permanent heat and hot water by February twenty-eighth, and I don't mean the truck. I mean a real boiler with a permit, and HPD inspects it.
-    루스: 당신 의뢰인은 2월 28일까지 영구 난방이랑 온수를 복구해. 트럭 말고. 허가받은 진짜 보일러. HPD가 검사하고.
+    루스: 네 의뢰인은 2월 28일까지 영구 난방이랑 온수를 복구해. 트럭 말고. 허가받은 진짜 보일러. HPD가 검사하고.
 
-114. KLEIN: The twenty-eighth is eleven days from now, so that's impossible.
+114. KLEIN: The twenty-eighth is eleven days from now, and that's impossible.
     클라인: 28일이면 11일 뒤야. 불가능해.
 
 115. RUTH: Luis Ocasio sent your client three quotes in October. The cheapest contractor said ten days. It's been four months. It's not impossible, Barry. It's late.
@@ -386,7 +386,7 @@
 124. KLEIN: You wouldn't.
     클라인: 그러진 않겠지.
 
-125. RUTH: I wouldn't, if we have a stipulation in four minutes, and it's been two. Do we?
+125. RUTH: I wouldn't, if we have a stipulation in four minutes, and two of them are already gone. Do we?
     루스: 안 하지, 4분 안에 합의서가 나오면. 벌써 2분 지났어. 할 거야?
 
 126. KLEIN: And the trial date?
@@ -398,7 +398,7 @@
 128. KLEIN: Fine, write it up, and I'll call my client from the bathroom — the other bathroom, the one that works.
     클라인: 좋아, 작성해. 화장실에서 의뢰인한테 전화할게. 다른 화장실, 되는 거.
 
-129. RUTH: Aisha, get the pad and write exactly what I said. Dan, you sign it, because it's your case.
+129. RUTH: Aisha, get the pad and write exactly what I said. Dan, you sign it, since it's your case.
     루스: 아이샤, 패드 들고 내가 한 말 그대로 적어. 댄, 네가 서명해. 네 사건이니까.
 
 130. DAN: You just did in three minutes what I couldn't do with forty pages.
@@ -413,7 +413,7 @@
 133. RUTH: I didn't have to. Barry saw the cart. A man who brings a cart is a man who'll go to trial. That's why he gave up in three minutes. Your cart scared him.
     루스: 읽을 필요가 없었지. 배리가 카트를 봤거든. 카트를 끌고 오는 사람은 재판까지 갈 사람이야. 그래서 3분 만에 포기한 거야. 네 카트가 겁을 준 거지.
 
-134. DAN: So the cart wasn't useless after all, which is good to know.
+134. DAN: So the cart wasn't useless after all. That's good to know.
     댄: 그러니까 카트가 쓸모없진 않았네요. 알아 둘게요.
 
 135. RUTH: The cart was the threat and the hallway was the deal, and you need both, Dan. Just don't bring the cart into Ms. Adeyemi's room again.
@@ -458,11 +458,11 @@
 148. JUNE: Three police officers have him on the ground. I watched it twice, and I can't watch it again. His name is Darnell Hayes.
     준: 경찰 셋이 그 애를 바닥에 눌러요. 두 번 봤는데 다시는 못 보겠어요. 이름은 대널 헤이스예요.
 
-149. RUTH: Don't play it in here, and not with the sound on in a coffee shop full of people. Dan, call the sister, because it's rule one, and it's today.
-    루스: 여기서 틀지 마. 사람 가득한 커피숍에서 소리 켜고는 더더욱. 댄, 누나한테 전화해. 규칙 하나야. 오늘.
+149. RUTH: Don't play it in here, and not with the sound on in a coffee shop full of people. Dan, call the sister. It's rule one, and that means today.
+    루스: 여기서 틀지 마. 사람 가득한 커피숍에서 소리 켜고는 더더욱. 댄, 누나한테 전화해. 규칙 하나야. 오늘이라는 뜻이지.
 
-150. DAN: Rule one, today, so June, give me the number. And June, don't post anything, not a word, until the family says yes.
-    댄: 규칙 하나, 오늘. 준, 번호 줘요. 그리고 준, 아무것도 올리지 마요. 한 마디도. 가족이 허락하기 전까진.
+150. DAN: Rule one, today. June, give me the number. And don't post anything, not a word, until the family says yes.
+    댄: 규칙 하나, 오늘. 준, 번호 줘요. 그리고 아무것도 올리지 마요. 한 마디도. 가족이 허락하기 전까진.
 
 ---
 
