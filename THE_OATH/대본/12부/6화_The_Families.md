@@ -461,7 +461,7 @@
 149. DAN: Tuesday gives us two days. Thirty people knew, and one of them couldn't keep it.
     댄: 화요일이면 이틀 남았네. 서른 명이 알았고, 그중 한 명이 지키지 못했어.
 
-150. DAN: Let me say it plain. This morning I met twenty-three families, and this afternoon I learned that one person in my own government may have just put the people they love back in danger.
+150. DAN: Let me say it plain. This morning I met twenty-three families, and this afternoon I learned that one person in my own government may have just put the people those families love back in danger.
     댄: 쉽게 말할게요. 오늘 아침 스물세 가족을 만났는데, 오후에 알고 보니 우리 정부의 누군가 한 사람이 그 가족들이 사랑하는 사람들을 다시 위험에 빠뜨렸을지도 몰라요.
 
 ---
