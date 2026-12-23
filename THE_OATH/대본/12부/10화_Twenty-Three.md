@@ -7,7 +7,7 @@
 > - 배경: 상황실, 가격에 대한 답(2037년 11월 29일 일 오후 3시) → 오벌 오피스, 허가 발표 후의 일주일(12월 1일 화~3일 목) → 상황실, 석방 생중계와 기내 통화(12월 8일 화 새벽 4시~오전 9시) → 앤드루스 공군기지 활주로(12월 9일 수 새벽 5시 40분). 초겨울.
 > - 등장인물: Dan, Ambassador Clare Whitlock, Gen. (Ret.) Anne McAllister, Secretary of Defense Graham Pell, Secretary Robert Liang, Secretary Miriam Adler, Director Marcus Fenn, Aisha, June, Captain Maria Kostas, Despina Kostas, Rose, Linda Haynes, Walter Haynes, Denise Brooks, Tyler Brooks, Yesenia Ruiz, Daniel Ruiz, Agent Dana Whitfield, Elena
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a counteroffer", "a sticking point", "a general license", "on trust", "cold feet", "wheels up", "a manifest of names", "count heads", "permission to come aboard", "Welcome home.", "the job is done"
+> - 이번 화의 핵심 표현: "Two things can be true.", "a sticking point", "a general license", "on trust", "spoil the deal", "wheels up", "Tell the mothers.", "count heads", "Permission granted.", "Welcome home.", "the job is done"
 > - 복선/연결: 9화 사란의 가격 3부분·"부끄러워할 것" · 3화 "그들이 풀려나면 거기서 할 일이 없다" · 4화 21일 교대·오카포 · 6화 레몬 케이크·비스킷·애스트로스·마리솔·이카리아 접시 · 1화 "My crew first." · 11화 '약하다' 비판
 
 ---
@@ -20,11 +20,11 @@
 002. PELL: You're not wrong about the destroyer, sir. If we promise to leave the Strait forever, we've given Draven the Strait. That's the thing he wanted in July.
     펠: 구축함에 관해선 틀리지 않으셨습니다, 대통령님. 해협을 영원히 떠나겠다고 약속하면 드라벤한테 해협을 준 겁니다. 그게 7월에 그 사람이 원한 거고요.
 
-003. ADLER: Graham and I agree, so write down the date, because it may not happen again.
-    애들러: 그레이엄이랑 제가 동의해요. 날짜 적어 두세요, 다시는 안 일어날 수도 있으니까.
+003. ADLER: Graham and I agree. Somebody write down the date, since it may never happen again.
+    애들러: 그레이엄이랑 제가 동의해요. 누가 날짜 좀 적어 둬요. 다시는 안 일어날 수도 있으니까.
 
-004. DAN: Aisha, please write down the date, because Miriam is right.
-    댄: 아이샤, 날짜 좀 적어 둬요. 미리엄 말이 맞아요.
+004. DAN: Aisha, please write down the date. Miriam has a point.
+    댄: 아이샤, 날짜 좀 적어 둬요. 미리엄 말이 일리가 있어요.
 
 005. AISHA: It's Sunday, November twenty-ninth, at three-oh-four p.m., and Graham and Miriam agree.
     아이샤: 11월 29일 일요일 오후 세 시 사 분, 그레이엄과 미리엄 동의.
@@ -77,11 +77,11 @@
 021. LIANG: One notice, and it ends. But remember what I said in July, sir. If we end it, children run out of insulin again, and the whole world will know exactly who turned it off.
     량: 공지 한 장이면 끝납니다. 하지만 7월에 드린 말씀 기억하세요, 대통령님. 끝내면 아이들한테 다시 인슐린이 떨어지고, 누가 그걸 끊었는지 온 세상이 정확히 알게 됩니다.
 
-022. DAN: I remember, so the exit has a cost too, which is fair. Clare, send our answer.
-    댄: 기억해요. 그러니까 빠져나갈 길에도 대가가 있네요, 공정해요. 클레어, 우리 답을 보내요.
+022. DAN: I remember. So the exit has a cost too, and that's fair. Clare, send our answer.
+    댄: 기억해요. 그러니까 빠져나갈 길에도 대가가 있는 거네요. 공정해요. 클레어, 우리 답을 보내요.
 
-023. WHITLOCK: It has three parts: the license is a yes, and the week is a yes. The destroyer leaves when the crew leaves, because the job is done, but freedom of navigation stays.
-    휘틀록: 세 부분이에요. 허가는 예, 일주일도 예. 구축함은 임무가 끝났으니 선원들이 떠날 때 떠나지만, 항행의 자유는 유지된다.
+023. WHITLOCK: It has three parts: the license is a yes, and the week is a yes. The destroyer leaves when the crew leaves, since the job will be done, but freedom of navigation stays.
+    휘틀록: 세 부분이에요. 허가는 예, 일주일도 예. 구축함은 임무가 끝나니 선원들이 떠날 때 떠나지만, 항행의 자유는 유지된다.
 
 024. DAN: And add one more sentence from me: "If any of the twenty-three is harmed during the week, everything changes."
     댄: 그리고 제가 보내는 문장 하나 더 넣어요. "그 일주일 동안 스물셋 중 누구라도 다치면 모든 게 달라진다."
@@ -89,8 +89,8 @@
 025. MCALLISTER: That's the private red line again.
     매캘리스터: 비공개 레드라인을 다시 쓰시는군요.
 
-026. DAN: It's the same one again, a promise, not a dare.
-    댄: 또 그거예요. 도발이 아니라 약속이요.
+026. DAN: It's the same one, and it's still a promise, not a dare.
+    댄: 같은 거예요. 여전히 도발이 아니라 약속이고요.
 
 027. AISHA: Mr. President, it's eleven p.m., and the church in Vienna answered with one word.
     아이샤: 대통령님, 밤 열한 시예요. 빈의 성당에서 한 단어로 답이 왔어요.
@@ -170,13 +170,13 @@
 052. WHITLOCK: I already did, and I'm waiting for an answer.
     휘틀록: 이미 물었어요. 답을 기다리는 중이에요.
 
-053. MCALLISTER: Sir, the rescue team is on alert. I'm not asking you for anything. I'm telling you they're ready, because that's my job, and because if this goes wrong tonight, you'll want to know that.
-    매캘리스터: 대통령님, 구출팀이 대기 상태입니다. 아무것도 요청하는 거 아닙니다. 준비돼 있다고 말씀드리는 겁니다. 그게 제 일이고, 오늘 밤 이게 잘못되면 그걸 알고 싶으실 테니까요.
+053. MCALLISTER: Sir, the rescue team is on alert. I'm not asking you for anything. I'm telling you they're ready. That's my job, and if this goes wrong tonight, you'll want to know it.
+    매캘리스터: 대통령님, 구출팀이 대기 상태입니다. 아무것도 요청하는 거 아닙니다. 준비돼 있다고 말씀드리는 겁니다. 그게 제 일이고, 오늘 밤 이게 잘못되면 그걸 알고 싶으실 겁니다.
 
 054. DAN: Thank you, Anne, but nobody moves.
     댄: 고마워요, 앤. 하지만 아무도 움직이지 마요.
 
-055. AISHA: It's been forty minutes with nothing, so do you want coffee?
+055. AISHA: It's been forty minutes with nothing. Do you want coffee?
     아이샤: 40분째 아무것도 없어요. 커피 드릴까요?
 
 056. DAN: I want Gus's coffee, Aisha, because I want something to complain about that isn't this.
@@ -188,8 +188,8 @@
 058. DAN: It's a hotel, with medical checks before travel.
     댄: 호텔에서, 이동 전 건강 검진이라.
 
-059. WHITLOCK: "Before travel," Mr. President, because he wrote "before travel."
-    휘틀록: "이동 전"이에요, 대통령님. "이동 전"이라고 썼어요.
+059. WHITLOCK: "Before travel," Mr. President. He wrote "before travel," and he chose those words carefully.
+    휘틀록: "이동 전"이에요, 대통령님. "이동 전"이라고 썼고, 신중하게 고른 말이에요.
 
 060. DAN: Those two words, Clare, are the best thing anyone has written to me since July.
     댄: 그 두 단어, 클레어, 7월 이후 누가 저한테 쓴 것 중에 제일 좋은 거네요.
@@ -218,8 +218,8 @@
 068. DAN: Why Vienna, and why don't they fly straight home?
     댄: 왜 빈이에요? 왜 바로 집으로 안 날아가고요?
 
-069. WHITLOCK: Because Draven won't let an American plane land in Valdoria. He wants the pictures to show a Swiss plane. And because Vienna has a church that has been very useful to us this year.
-    휘틀록: 드라벤이 미국 비행기가 발도리아에 착륙하는 걸 허락하지 않으니까요. 사진엔 스위스 비행기가 나오길 원하죠. 그리고 빈엔 올해 우리한테 아주 쓸모 있었던 성당이 있으니까요.
+069. WHITLOCK: Because Draven won't let an American plane land in Valdoria. He wants the pictures to show a Swiss plane. And Vienna has a church that has been very useful to us this year.
+    휘틀록: 드라벤이 미국 비행기가 발도리아에 착륙하는 걸 허락하지 않으니까요. 사진엔 스위스 비행기가 나오길 원하죠. 그리고 빈엔 올해 우리한테 아주 쓸모 있었던 성당이 있잖아요.
 
 070. MCALLISTER: From Vienna, an Air Force C-17 with doctors on board flies them straight to Andrews, which takes eleven hours.
     매캘리스터: 빈에서는 의료진이 탄 공군 C-17이 앤드루스로 직행합니다. 11시간 걸립니다.
@@ -230,14 +230,14 @@
 072. FENN: There are three state television cameras, sir. They want the picture of the plane taking off with the Valdorian flag in front of it, so it looks like a gift from a generous man.
     펜: 국영 방송 카메라가 세 대 있습니다, 대통령님. 발도리아 국기를 앞에 두고 이륙하는 비행기 장면을 원해요. 관대한 남자가 준 선물처럼 보이게요.
 
-073. DAN: Let them have the picture, because we'll have the people.
-    댄: 그림은 가지라고 해요. 우린 사람을 가지면 되니까.
+073. DAN: Let them have the picture. We'll have the people.
+    댄: 그림은 가지라고 해요. 우린 사람을 가지면 돼요.
 
-074. AISHA: They're walking to the plane, look. Walter Haynes is slow, and somebody is helping him, and it's Tyler.
-    아이샤: 비행기로 걸어가고 있어요, 봐요. 월터 헤인스가 느린데 누가 부축하고 있어요. 타일러예요.
+074. AISHA: They're walking to the plane, look. Walter Haynes is walking slowly, and somebody is helping him. It's Tyler.
+    아이샤: 비행기로 걸어가고 있어요, 봐요. 월터 헤인스가 천천히 걷는데 누가 부축하고 있어요. 타일러예요.
 
-075. DAN: The nineteen-year-old is helping the sixty-four-year-old, with the wrist that was broken.
-    댄: 열아홉 살이 부러졌던 그 손목으로 예순네 살을 부축하네요.
+075. DAN: A nineteen-year-old with a wrist that was broken is helping a sixty-four-year-old.
+    댄: 부러졌던 손목으로 열아홉 살이 예순네 살을 부축하네요.
 
 076. AISHA: There's Ruiz, and the Filipinos, and Santos, and the others. She's standing at the bottom of the stairs, counting.
     아이샤: 루이스, 필리핀 선원들, 산토스, 나머지 사람들이에요. 선장이 계단 아래 서서 세고 있어요.
@@ -266,8 +266,8 @@
 084. ADLER: I've been in this room for six Presidents, and I've never wanted to clap before.
     애들러: 대통령 여섯 명을 이 방에서 모셨는데, 박수 치고 싶었던 건 처음이에요.
 
-085. DAN: Don't clap yet, because there are fourteen minutes left.
-    댄: 아직 박수 치지 마요. 14분 남았어요.
+085. DAN: Don't clap yet. There are still fourteen minutes left.
+    댄: 아직 박수 치지 마요. 아직 14분 남았어요.
 
 086. MCALLISTER: They're out of Valdorian airspace and over the Black Sea. They're out, sir, they're out.
     매캘리스터: 발도리아 영공을 벗어나 흑해 상공입니다. 나왔습니다, 대통령님. 나왔어요.
@@ -284,8 +284,8 @@
 090. DAN: Captain, you're master of twenty-three people on a Swiss plane, and that's enough for today.
     댄: 선장님, 스위스 비행기에 탄 스물세 명을 지휘하고 계시잖아요. 오늘은 그걸로 충분해요.
 
-091. KOSTAS: There are twenty-three, because I counted three times. Sir, my crew wanted me to say thank you, so I'm saying it for them first.
-    코스타스: 스물셋입니다, 세 번 셌어요. 대통령님, 선원들이 감사하다고 전해 달래서, 그들을 위해 먼저 말씀드립니다.
+091. KOSTAS: It's twenty-three. I counted three times. Sir, my crew wanted me to say thank you, so I'm saying it for them first.
+    코스타스: 스물셋입니다, 세 번 셌어요. 대통령님, 선원들이 감사하다고 전해 달래서, 그들을 대신해 먼저 말씀드립니다.
 
 092. DAN: And what about for you, Captain?
     댄: 그리고 선장님 본인은요?
@@ -308,14 +308,14 @@
 098. DAN: She'll be there, Captain. And my mother will be standing next to her. They've been talking on the phone every night at nine since July, and I'm told they never run out of things to say.
     댄: 계실 거예요, 선장님. 그리고 우리 엄마가 그 옆에 서 있을 거고요. 7월부터 매일 밤 아홉 시에 통화하셨는데, 할 말이 떨어진 적이 없다더군요.
 
-099. KOSTAS: Your mother is the one from Ikaria, from the same village, because Mama told me on the phone, and I didn't believe it.
-    코스타스: 대통령님 어머니가 이카리아, 같은 마을 출신이시라고요. 엄마가 전화로 말해 줬는데 안 믿었어요.
+099. KOSTAS: Mama told me on the phone that your mother is from Ikaria, from the same village, and I didn't believe it.
+    코스타스: 엄마가 전화로 대통령님 어머니가 이카리아, 같은 마을 출신이시라고 했는데 안 믿었어요.
 
 100. DAN: Neither did I. Captain, eat something on that plane, and then sleep.
     댄: 저도 안 믿었어요. 선장님, 그 비행기에서 뭐라도 드시고, 그다음 주무세요.
 
-101. KOSTAS: Sir, that's what my mother would say, but I'll eat last, because that's the rule.
-    코스타스: 대통령님, 그건 저희 엄마가 할 말이네요. 하지만 전 마지막에 먹겠습니다, 그게 규칙이니까요.
+101. KOSTAS: Sir, that's what my mother would say, but I'll eat last. That's the rule.
+    코스타스: 대통령님, 그건 저희 엄마가 할 말이네요. 하지만 전 마지막에 먹겠습니다. 그게 규칙이에요.
 
 102. AISHA: Mr. President, June has the statement ready, and Owen cut it to twenty-six words.
     아이샤: 대통령님, 준이 성명을 준비했어요. 오언이 스물여섯 단어로 잘랐어요.
@@ -323,7 +323,7 @@
 103. JUNE: "This morning, twenty-three people left Valdoria. Tomorrow morning, they'll be home. I want to thank everyone who helped. Some of you can't be named."
     준: "오늘 아침, 스물세 명이 발도리아를 떠났습니다. 내일 아침이면 집에 있을 것입니다. 도와준 모든 분께 감사드립니다. 그중 몇 분은 이름을 밝힐 수 없습니다."
 
-104. DAN: "Some of you can't be named" — keep that, because somebody in Darovo will read it.
+104. DAN: "Some of you can't be named" — keep that. Somebody in Darovo will read it.
     댄: "그중 몇 분은 이름을 밝힐 수 없습니다", 그거 살려요. 다로보의 누군가가 읽을 거예요.
 
 105. WHITLOCK: He will, and Mr. President, there's a message from the church, two words that you'll like.
@@ -338,8 +338,8 @@
 108. DAN: He said that in 2034 too, when Noah came home.
     댄: 2034년 노아가 집에 올 때도 그렇게 말했죠.
 
-109. WHITLOCK: I know, because he likes to repeat what works.
-    휘틀록: 알아요. 통하는 건 되풀이하는 걸 좋아하거든요.
+109. WHITLOCK: I know. He likes to repeat the things that work, and so do I.
+    휘틀록: 알아요. 통하는 건 되풀이하는 걸 좋아하죠. 저도 그렇고요.
 
 110. DAN: Then let's tell all twenty-three of them before television does.
     댄: 그럼 TV보다 먼저 스물세 가족 전부한테 전하죠.
@@ -350,7 +350,7 @@
 112. DAN: Let them out on the tarmac behind a line, Dana, but on the tarmac.
     댄: 선 뒤에서라도 활주로로 나오게 해 줘요, 데이나. 하지만 꼭 활주로에서요.
 
-113. WHITFIELD: It's Agent Whitfield, sir, and it's already done, because Mrs. Reardon told me to do it an hour ago.
+113. WHITFIELD: It's Agent Whitfield, sir, and it's already done. Mrs. Reardon told me to do it an hour ago.
     휘트필드: 휘트필드 요원입니다, 대통령님. 이미 했습니다. 레이든 여사님이 한 시간 전에 그러라고 하셨습니다.
 
 114. DAN: Which Mrs. Reardon told you to do that?
@@ -359,11 +359,11 @@
 115. WHITFIELD: Both of them, sir, separately, and I didn't argue with either one.
     휘트필드: 두 분 다요, 대통령님, 따로따로요. 어느 분과도 다투지 않았습니다.
 
-116. ROSE: Danny, look here, because Despina brought the plate from her table in Baltimore.
-    로즈: 대니, 여기 봐. 데스피나가 볼티모어 식탁의 그 접시를 가져왔어.
+116. ROSE: Danny, look. Despina brought the plate from her table in Baltimore.
+    로즈: 대니, 봐. 데스피나가 볼티모어 식탁의 그 접시를 가져왔어.
 
-117. DESPINA: I set it every night since July fourth, for one hundred and fifty-seven nights. Today I'm bringing it to her, so she can eat off it in the car.
-    데스피나: 7월 4일부터 157일 밤을 매일 차렸어요. 오늘은 걔한테 가져다줄 거예요, 차에서 이걸로 먹을 수 있게요.
+117. DESPINA: I've set it every night since July fourth, for one hundred and fifty-seven nights. Today I'm bringing it to her, so she can eat off it in the car.
+    데스피나: 7월 4일부터 157일 밤을 매일 차렸어요. 오늘은 걔한테 가져다줄 거예요. 차에서 이걸로 먹을 수 있게요.
 
 118. LINDA: And I brought the cake. Lemon. It's still frozen, and I don't care. He's going to see it first thing, before he sees the reporters, before he sees anything else in this country.
     린다: 그리고 전 케이크를 가져왔어요. 레몬. 아직 얼어 있는데, 상관없어요. 기자들보다 먼저, 이 나라의 다른 무엇보다 먼저 이걸 보게 할 거예요.
@@ -374,23 +374,23 @@
 120. YESENIA: I brought a Mets hat for Daniel, because his old one is on the ship in Valdoria, and I'm not waiting for the ship.
     예세니아: 전 대니얼 줄 메츠 모자 가져왔어요. 옛날 건 발도리아의 배에 있는데, 배를 기다리진 않을 거예요.
 
-121. AISHA: Mr. President, it's down and taxiing, so two minutes.
+121. AISHA: Mr. President, they're down and taxiing. Two minutes.
     아이샤: 대통령님, 착륙해서 활주 중이에요. 2분이요.
 
 122. DAN: Ma, stand next to Mrs. Kostas, and I'll be at the bottom of the stairs.
     댄: 엄마, 코스타스 부인 옆에 서 있어. 난 계단 아래에 있을게.
 
-123. ROSE: Not at the bottom but to the side, because the bottom is for the families, and you know that.
+123. ROSE: Not at the bottom, to the side. The bottom is for the families, and you know that.
     로즈: 아래 말고 옆에. 아래는 가족들 자리야. 알잖아.
 
-124. DAN: You're right, so I'll stand to the side.
-    댄: 맞아. 옆에 서 있을게.
+124. DAN: You're right. I'll stand to the side, where I belong today.
+    댄: 맞아. 옆에 서 있을게. 오늘은 거기가 내 자리지.
 
 125. WHITFIELD: The door is opening, sir.
     휘트필드: 문이 열립니다, 대통령님.
 
-126. KOSTAS: Crew first, so go. Walter, you go first, because you're the oldest, and Tyler, help him.
-    코스타스: 선원들 먼저, 가. 월터, 제일 나이 많으니까 당신 먼저. 타일러, 부축해.
+126. KOSTAS: Crew first, everybody. Walter, you're the oldest, so you go first, and Tyler, you help him.
+    코스타스: 선원들 먼저, 다들. 월터, 제일 나이 많으니까 당신 먼저. 타일러, 네가 부축해.
 
 127. HAYNES: Linda, you brought the cake, and of course it's frozen, because lemon keeps.
     헤인스: 린다, 케이크 가져왔네. 당연히 얼어 있지, 레몬은 오래가니까.
@@ -414,10 +414,10 @@
     아이샤: 산토스가 어젯밤 마닐라에서 온 가족을 찾고 있어요. 저기 아기, 마리솔이에요.
 
 134. DAN: He's holding her for the first time, his sea and sun, and it's twenty-nine degrees.
-    댄: 처음으로 안고 있네요. 그의 바다와 태양을. 화씨 29도에서요.
+    댄: 처음으로 안고 있네요. 자기 바다와 태양을요. 화씨 29도에서요.
 
-135. ELENA: She's not crying, Danny, look, because he is, but she's not.
-    엘레나: 아기가 안 울어, 대니. 봐, 아빠는 우는데 아기는 안 울어.
+135. ELENA: Look, Danny. He's crying like a baby, but the baby isn't crying at all.
+    엘레나: 봐, 대니. 아빠는 아기처럼 우는데, 아기는 전혀 안 울어.
 
 136. AISHA: Twenty-two are down, and she's at the top of the stairs, looking back into the plane to make sure nobody's left.
     아이샤: 스물둘이 내려왔어요. 선장이 계단 꼭대기에서 아무도 안 남았는지 비행기 안을 돌아보고 있어요.
@@ -428,10 +428,10 @@
 138. KOSTAS: Mama.
     코스타스: 엄마.
 
-139. DESPINA: Maria, here's your plate, because I brought your plate. Did you eat?
-    데스피나: 마리아, 여기 네 접시. 접시 가져왔어. 밥 먹었니?
+139. DESPINA: Maria, here's your plate. I brought it from home. Did you eat?
+    데스피나: 마리아, 여기 네 접시. 집에서 가져왔어. 밥 먹었니?
 
-140. KOSTAS: I ate, Mama, so did you eat? Don't lie to me.
+140. KOSTAS: I ate, Mama. Did you eat? Don't lie to me.
     코스타스: 먹었어, 엄마. 엄마는 먹었어? 거짓말하지 마.
 
 141. DESPINA: I'll eat now, because now I can eat.
