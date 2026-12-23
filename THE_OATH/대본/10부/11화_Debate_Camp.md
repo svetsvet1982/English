@@ -7,7 +7,7 @@
 > - 배경: 필라델피아 외곽 킹 오브 프러시아 호텔 연회장, 모의 토론 1차(2036년 9월 15일 월 저녁 7시) → 같은 호텔 회의실, 다이얼 테스트 영상 분석(9월 17일 수 밤 10시) → 호텔 주차장 산책(9월 20일 토 밤 11시) → 연회장, 마지막 모의 토론(9월 26일 금 저녁 7시). 초가을.
 > - 등장인물: Dan, Marty, June, Owen Gallagher, Aisha, Dev Kapoor, Lily Tran, Elena, Zoe, Agent Dana Whitfield, Gov. Isabel Torres(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a mock debate", "a sparring partner", "a dial test", "a zinger", "stay on message", "a pivot", "lying by omission", "over-prepared", "a deposition", "talking points"
+> - 이번 화의 핵심 표현: "a mock debate", "give time back", "a sparring partner", "a dial group", "lying by omission", "finish the thought", "a deposition", "a soft spot", "ready on the facts", "That's what short feels like."
 > - 복선/연결: 10화 마티의 브랜트 역·행크와 거스의 조언 · 12화 1차 토론(완패) · 10월 7일 부통령 토론
 
 ---
@@ -17,7 +17,7 @@
 001. JUNE: Good evening, and welcome to the first presidential debate. I'm your moderator, June Park, and for this mock debate I've been told to say that with a straight face.
     준: 안녕하십니까, 첫 번째 대통령 후보 토론에 오신 걸 환영합니다. 사회자 박준입니다. 이번 모의 토론에선 진지한 얼굴로 말하라고 들었어요.
 
-002. AISHA: You're doing great, so keep going. It's two minutes per answer, and Owen has the clock.
+002. AISHA: You're doing great. Keep going. It's two minutes per answer, and Owen has the clock.
     아이샤: 잘하고 있어요. 계속해요. 답변당 2분이고, 오언이 시계 맡았어요.
 
 003. OWEN: I have three clocks, one for each of them and one to keep me calm.
@@ -50,7 +50,7 @@
 012. MARTY: Zoning? He said zoning, folks. Did anybody here ever get excited about zoning?
     마티: 용도 지역? 용도 지역이래요, 여러분. 용도 지역 얘기에 신나 본 사람 있어요?
 
-013. JUNE: Governor, you'll have your time, so please wait your turn.
+013. JUNE: Governor, you'll have your time. Please wait your turn.
     준: 주지사님, 시간 드릴 테니 차례를 기다려 주세요.
 
 014. DAN: On health care, there are four things. First, there are the hospitals in rural areas, where I use what I call a fire station model, and the government pays a standby amount—
@@ -74,7 +74,7 @@
 020. DAN: Marty, the answer about health care was right, every word of it.
     댄: 마티, 의료 대답은 맞았어요. 한 마디 한 마디 다요.
 
-021. MARTY: It's not a test, kid, it's a first date with sixty million people.
+021. MARTY: It's not a test, kid. It's a first date with sixty million people.
     마티: 시험이 아니야, 얘야. 6천만 명이랑 하는 첫 데이트야.
 
 022. ELENA: He told me about the history of the Greek diner on our first date, and I married him anyway, but sixty million people might not.
@@ -89,11 +89,11 @@
 025. JUNE: Okay, round two. Governor Brandt, President Draven has moved troops to the coast of the Strait of Kessa. What would you do?
     준: 좋아요, 2라운드. 브랜트 주지사님, 드라벤 대통령이 케사 해협 해안으로 병력을 옮겼습니다. 어떻게 하시겠습니까?
 
-026. MARTY: Folks, it's simple, because bullies only understand strength. I'll keep our ships in the Strait and I won't blink. Senator Reardon wants to open doors, but I want to lock them.
-    마티: 여러분, 간단해요. 깡패는 힘만 알아들으니까요. 해협에 함정을 두고 눈 하나 깜짝 안 하겠습니다. 레이든 의원은 문을 열고 싶어 하지만, 저는 잠그고 싶습니다.
+026. MARTY: Folks, it's simple: bullies only understand strength. I'll keep our ships in the Strait and I won't blink. Senator Reardon wants to open doors, but I want to lock them.
+    마티: 여러분, 간단해요. 깡패는 힘만 알아들어요. 해협에 함정을 두고 눈 하나 깜짝 안 하겠습니다. 레이든 의원은 문을 열고 싶어 하지만, 저는 잠그고 싶습니다.
 
-027. DAN: That's not fair, because what I said was—
-    댄: 그건 공정하지 않아요. 제가 한 말은—
+027. DAN: That's not fair. What I actually said was—
+    댄: 그건 공정하지 않아요. 제가 실제로 한 말은—
 
 028. JUNE: Senator, it's your turn now, and you have two minutes.
     준: 의원님, 이제 의원님 차례고, 2분 있습니다.
@@ -116,13 +116,13 @@
 034. DAN: Lily, if I don't give people the numbers, they won't understand why it matters.
     댄: 릴리, 사람들한테 숫자를 안 주면 왜 중요한지 이해를 못 해요.
 
-035. LILY: They understand Felton, because he came home, and that's why it matters.
+035. LILY: They understand Felton. He came home, and that's why it matters.
     릴리: 펠턴은 이해해요. 집에 왔잖아요. 그래서 중요한 거예요.
 
-036. DEV: Okay, time for the tape review. I showed Monday's mock debate to a dial group of twelve undecided voters from the Philadelphia suburbs, who were paid, with pizza included.
-    데브: 좋아요, 영상 분석 시간이에요. 월요일 모의 토론을 필라델피아 교외 부동층 유권자 열두 명의 다이얼 그룹한테 보여 줬어요. 사례비에 피자 포함이었고요.
+036. DEV: Okay, time for the tape review. I showed Monday's mock debate to a dial group of twelve undecided voters from the Philadelphia suburbs. We paid them and fed them pizza.
+    데브: 좋아요, 영상 분석 시간이에요. 월요일 모의 토론을 필라델피아 교외 부동층 유권자 열두 명의 다이얼 그룹한테 보여 줬어요. 사례비 주고 피자도 먹였어요.
 
-037. ZOE: A dial group? Explain it for the record, because I like the record.
+037. ZOE: A dial group? Explain it for the record. I like the record.
     조이: 다이얼 그룹? 기록을 위해 설명해 줘요. 나 기록 좋아해요.
 
 038. DEV: Every person holds a little dial from zero to a hundred, and while they watch, they turn it up when they like what they hear and down when they don't. The computer draws a line.
@@ -140,8 +140,8 @@
 042. DEV: Yours starts at sixty, but when you say "zoning" it's fifty-one, and at "standby amount" it's forty-four.
     데브: 의원님 건 60에서 시작하는데, "용도 지역" 하시면 51, "대기 지급금" 하시면 44예요.
 
-043. OWEN: You lose them at second forty-one every time, because I've watched it nine times.
-    오언: 매번 41초에서 잃어요. 아홉 번 봤거든요.
+043. OWEN: You lose them at second forty-one every time. I've watched it nine times.
+    오언: 매번 41초에서 잃어요. 아홉 번 봤어요.
 
 044. DAN: Okay, so what do you want me to do, give a twenty-second answer on health care?
     댄: 좋아요, 그럼 나더러 어쩌라고요? 의료에 대해 20초짜리 대답을 하라고요?
@@ -182,14 +182,14 @@
 056. DEV: A woman, thirty-three, who is a nurse, wrote: "He said fire station, and I got it. Then he explained it."
     데브: 33세 간호사인 여성이 썼어요. "소방서라고 해서 알아들었다. 그런데 그걸 설명하더라."
 
-057. ELENA: That one hurts, because that's my nurse.
-    엘레나: 그건 아프다. 그게 내 간호사니까.
+057. ELENA: That one hurts. She's exactly the nurse I was talking about.
+    엘레나: 그건 아프다. 내가 말한 간호사가 딱 그 사람이야.
 
 058. DAN: She got it in three words, and I kept going anyway.
     댄: 세 단어로 알아들었는데, 내가 그래도 계속 간 거네.
 
-059. OWEN: That's what I've been saying. Say "fire station" and stop, so they can finish the thought, because people like finishing the thought themselves, and it makes it theirs.
-    오언: 제가 계속 말한 게 그거예요. "소방서" 하고 멈추세요. 생각은 그 사람들이 마무리하게요. 사람들은 스스로 생각을 마무리하는 걸 좋아하고, 그래야 자기 것이 되니까요.
+059. OWEN: That's what I've been saying. Say "fire station" and stop. Let them finish the thought; people like finishing it themselves, and that makes it theirs.
+    오언: 제가 계속 말한 게 그거예요. "소방서" 하고 멈추세요. 생각은 그 사람들이 마무리하게 두세요. 사람들은 스스로 마무리하는 걸 좋아하고, 그래야 자기 것이 되니까요.
 
 060. DAN: And what if they finish it the wrong way?
     댄: 그 사람들이 엉뚱하게 마무리하면요?
@@ -212,7 +212,7 @@
 066. DAN: Because when I'm asking, I already know the answer, but when I'm answering, I'm afraid of leaving something out.
     댄: 물을 땐 이미 답을 알지만, 대답할 땐 뭔가 빠뜨릴까 봐 겁나거든.
 
-067. ZOE: That's not an answer, Dad, that's a confession.
+067. ZOE: That's not an answer, Dad. That's a confession.
     조이: 그건 대답이 아니잖아, 아빠. 그건 자백이지.
 
 068. MARTY: The kid's better than me, so I'm going to bed. Same time tomorrow, and bring shorter.
@@ -233,13 +233,13 @@
 073. DAN: The real thing is that I'm scared that if I'm short, I'm Brandt. If I keep it simple, I'm saying the same thing he says, and then why would anyone vote for me?
     댄: 진짜 얘기는, 내가 짧게 하면 브랜트가 될까 봐 무서워. 간단하게 하면 그 사람이랑 같은 말을 하는 건데, 그럼 누가 날 찍겠어?
 
-074. ELENA: You're not afraid of being short, you're afraid of being wrong in a short sentence. A long answer feels safer, because nobody can catch you in a long answer.
+074. ELENA: You're not afraid of being short. You're afraid of being wrong in a short sentence. A long answer feels safer, because nobody can catch you in a long answer.
     엘레나: 당신은 짧은 게 무서운 게 아니라 짧은 문장으로 틀리는 게 무서운 거야. 긴 대답에선 아무도 당신을 못 잡으니까 더 안전하게 느껴지는 거지.
 
 075. DAN: That sounds like a diagnosis, Doctor.
     댄: 진단 같네요, 선생님.
 
-076. ELENA: It is one. You're preparing for a deposition, where every word is a trap, so you cover everything. But a debate isn't a deposition, it's a conversation where the other person is trying to win.
+076. ELENA: It is one. You're preparing for a deposition, where every word is a trap, so you cover everything. But a debate isn't a deposition. It's a conversation where the other person is trying to win.
     엘레나: 진단 맞아. 당신은 증언 녹취를 준비하고 있어. 녹취에선 모든 말이 함정이니까 전부 덮지. 근데 토론은 녹취가 아니라 상대가 이기려고 하는 대화야.
 
 077. DAN: What do you tell a resident who's too careful?
@@ -251,7 +251,7 @@
 079. DAN: Say the one thing, and do the rest quietly.
     댄: 한 가지를 말하고, 나머지는 조용히 한다.
 
-080. ELENA: Don't write it down, because you'll make it four things.
+080. ELENA: Don't write it down. You'll make it four things.
     엘레나: 적지 마. 네 가지로 만들 거잖아.
 
 081. AISHA: Sorry to interrupt, but Lily printed the wrong Ohio binder with the 2034 numbers, and I've been yelling at her.
@@ -260,13 +260,13 @@
 082. ELENA: You yelled at Lily? You don't yell, Aisha.
     엘레나: 릴리한테 소리 질렀어? 넌 소리 안 지르잖아, 아이샤.
 
-083. AISHA: I know, and that's why I came out here. She cried, because I made a twenty-six-year-old cry over a binder, and I've never done that. I'm becoming someone I don't like.
-    아이샤: 알아요. 그래서 여기 나온 거예요. 스물여섯 살짜리를 바인더 때문에 울렸는데, 그런 적 없었거든요. 내가 싫어하는 사람이 돼 가고 있어요.
+083. AISHA: I know, and that's why I came out here. She cried. I made a twenty-six-year-old cry over a binder, and I've never done that before. I'm becoming someone I don't like.
+    아이샤: 알아요. 그래서 여기 나온 거예요. 울었어요. 스물여섯 살짜리를 바인더 때문에 울렸는데, 그런 적 없었거든요. 내가 싫어하는 사람이 돼 가고 있어요.
 
 084. DAN: Aisha, go to sleep, and I'll talk to Lily.
     댄: 아이샤, 가서 자요. 릴리는 내가 얘기할게요.
 
-085. AISHA: No, I'll talk to Lily, because it's my mess. Facts first, I was wrong. Feelings after, I'm so tired, Dan, that I can't remember which binder I'm angry about.
+085. AISHA: No, I'll talk to Lily. It's my mess. Facts first: I was wrong. Feelings after: I'm so tired, Dan, that I can't remember which binder I'm angry about.
     아이샤: 아니요, 제가 망친 거니까 제가 얘기할게요. 사실 먼저, 제가 틀렸어요. 감정은 나중에, 너무 피곤해서, 댄, 어느 바인더 때문에 화났는지도 기억이 안 나요.
 
 086. ELENA: Aisha, Mother Greer told you not to get so tired that you forget to come home.
@@ -282,7 +282,7 @@
     아이샤: 샤워하면 지워져서 매일 아침 다시 적어요. 괜찮아요. 계속 다시 해야 하는 약속이니까요.
 
 090. WHITFIELD: Ms. Bellamy, I'll walk you back. My team writes their kids' birthdays on their hands.
-    휘트필드: 벨라미 씨, 모셔다드리겠습니다. 저희 팀은 아이들 생일을 손에 적습니다.
+    휘트필드: 벨러미 씨, 모셔다드리겠습니다. 저희 팀은 아이들 생일을 손에 적습니다.
 
 091. ELENA: Danny, did you hear that? Dana has a soft spot.
     엘레나: 대니, 들었어? 데이나도 약한 데가 있어.
@@ -296,7 +296,7 @@
 094. DAN: Marty's enjoying it way too much too, believe me.
     댄: 마티도 진짜 너무 즐기고 있어요, 믿어요.
 
-095. TORRES: My mother watched your mock debate tape, because Aisha sent it to her, so don't be mad. She gave you a grade.
+095. TORRES: My mother watched your mock debate tape. Aisha sent it to her, and please don't be mad. She gave you a grade.
     토레스: 우리 엄마가 당신 모의 토론 영상 봤어요. 아이샤가 보냈대요, 화내지 마요. 점수 줬어요.
 
 096. DAN: And what grade did she give me?
@@ -311,8 +311,8 @@
 099. TORRES: Then pick one juror. In Pima County I always picked the tired one in the back, because if she understood, they all did.
     토레스: 그럼 배심원 한 명을 골라요. 피마 카운티에서 난 늘 뒤에 앉은 지친 사람을 골랐어요. 그 사람이 이해하면 다 이해했으니까요.
 
-100. DAN: That's like what Gus said, to say a name.
-    댄: 거스가 이름을 말하라고 한 거랑 같네요.
+100. DAN: That's what Gus told me: say a name.
+    댄: 거스가 해 준 말이랑 같네요. 이름을 말하라고.
 
 101. TORRES: I don't know Gus, but I'd trust him. Good luck, Dan, and I'll be watching from Phoenix with my mother and a red pen.
     토레스: 거스가 누군지 몰라도 믿을 것 같네요. 행운을 빌어요, 댄. 피닉스에서 엄마랑 빨간 펜 들고 볼게요.
@@ -359,13 +359,13 @@
 115. JUNE: Okay, so here's the headline: "Reardon Wins Final Mock Debate Against a Man from the Bronx." It's not going in the paper.
     준: 자, 헤드라인은 이거예요. "레이든, 브롱크스 출신 남자와의 마지막 모의 토론에서 승리." 신문엔 안 나가요.
 
-116. MARTY: Kid, sit down before you get excited, because I want to tell you something you're not going to like.
+116. MARTY: Kid, sit down before you get excited. I want to tell you something you're not going to like.
     마티: 얘야, 신나기 전에 앉아. 마음에 안 들 말을 하나 할 거야.
 
 117. DAN: That's the second time this month someone's said that to me.
     댄: 이번 달에 그 말 두 번째 듣네요.
 
-118. MARTY: You beat me with a fact, which is great, but I'm not Brandt, I just play him.
+118. MARTY: You beat me with a fact, which is great, but I'm not Brandt. I just play him.
     마티: 넌 사실 하나로 날 이겼어. 대단해. 근데 난 브랜트가 아니라 연기할 뿐이야.
 
 119. DAN: Meaning what?
@@ -374,7 +374,7 @@
 120. MARTY: Meaning that when you hit me with eighteen percent, I said "You got me," and Brandt won't say that. Brandt will smile and say, "Folks, he's reading again," and the dial will go up for him.
     마티: 네가 18%로 날 쳤을 때 난 "날 잡았네"라고 했지만, 브랜트는 그렇게 안 해. 웃으면서 "여러분, 또 읽고 있네요" 할 거고, 다이얼은 그 사람 쪽으로 올라가.
 
-121. OWEN: He's right, because a fact is only a weapon if the other person agrees to be hit by it.
+121. OWEN: He's right. A fact is only a weapon if the other person agrees to be hit by it.
     오언: 맞는 말이에요. 사실은 상대가 맞아 주겠다고 할 때만 무기가 되거든요.
 
 122. DAN: So what do I do, not use facts at all?
@@ -425,7 +425,7 @@
 137. DAN: Just one thing.
     댄: 딱 하나만.
 
-138. OWEN: When you feel yourself starting a third sentence, stop, look at the camera, say a name, and stop again. You'll feel like you're falling, but you're not, because that's what short feels like.
+138. OWEN: When you feel yourself starting a third sentence, stop, look at the camera, say a name, and stop again. You'll feel like you're falling, but you're not. That's just what short feels like.
     오언: 세 번째 문장을 시작하려는 게 느껴지면 멈추고, 카메라를 보고, 이름을 말하고, 다시 멈추세요. 떨어지는 느낌이 들겠지만 아니에요. 짧다는 게 원래 그런 느낌이에요.
 
 139. DAN: It feels like falling?
@@ -449,8 +449,8 @@
 145. DAN: And did he win the election in the end?
     댄: 그래서 결국 선거는 이겼어요?
 
-146. MARTY: No, he came in fourth in the primary, but that was a different year, because I'm mixing my 1988s. I have several.
-    마티: 아니, 경선에서 4등 했어. 근데 그건 다른 해였네. 내 1988년들이 섞였어. 여러 개 있거든.
+146. MARTY: No, he came in fourth in the primary. Wait, that was a different year. I'm mixing up my 1988s, and I have several.
+    마티: 아니, 경선에서 4등 했어. 잠깐, 그건 다른 해였네. 내 1988년들이 섞였어. 여러 개 있거든.
 
 147. ELENA: Marty, go to bed.
     엘레나: 마티, 가서 자요.
