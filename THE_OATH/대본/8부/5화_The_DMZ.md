@@ -14,10 +14,10 @@
 
 ## 대본
 
-001. LEE: Good morning, Senators, and the coffee's in the back. I should warn you that it's not good, because it's American.
+001. LEE: Good morning, Senators, and the coffee's in the back. I should warn you that it's not good. It's American.
     이다은: 좋은 아침입니다, 의원님들. 커피는 뒤에 있어요. 미리 말씀드리는데 맛없어요. 미국 커피거든요.
 
-002. DAN: Not good is fine with me, because I'm used to not good. It's practically my home.
+002. DAN: Not good is fine with me. I'm used to not good, and it's practically my home.
     댄: 맛없어도 괜찮아요. 맛없는 데 익숙하거든요. 거의 제 고향이에요.
 
 003. HANK: How far is it from here to the DMZ?
@@ -38,7 +38,7 @@
 008. ASHBY: Remember the rules: no pointing, no waving, and no jeans, Senator Pruitt.
     애슈비: 규칙 기억하세요. 손가락질 금지, 손 흔들기 금지, 그리고 청바지 금지예요, 프루잇 의원님.
 
-009. HANK: These are my church pants, and Jolene packed them, because she knows me.
+009. HANK: These are my church pants. Jolene packed them, since she knows me.
     행크: 이건 교회 갈 때 입는 바지야. 졸린이 싸 줬어. 날 잘 알거든.
 
 010. WHITLEY: Good morning, Senators. I'm Captain Jamal Whitley of the United Nations Command Security Battalion, and welcome to Camp Bonifas. Before we go any further, I need you to sign this.
@@ -50,8 +50,8 @@
 012. WHITLEY: It's a visitor's declaration, sir. It says you're entering a hostile area, and that injury or death from enemy action is possible.
     휘틀리: 방문자 서약서입니다, 의원님. 적대 지역에 들어간다는 것, 그리고 적의 행동으로 부상이나 사망이 있을 수 있다는 내용입니다.
 
-013. DAN: I'm a lawyer, and I've never signed anything without reading it, so I'm going to read it.
-    댄: 전 변호사예요. 안 읽고 서명한 적이 한 번도 없어요. 그러니 읽을게요.
+013. DAN: I'm a lawyer, and I've never signed anything without reading it. I'm going to read it first.
+    댄: 전 변호사예요. 안 읽고 서명한 적이 한 번도 없어요. 먼저 읽을게요.
 
 014. WHITLEY: Take your time, sir. Most people sign in four seconds and lawyers take about two minutes, but one senator asked to make changes.
     휘틀리: 천천히 하십시오, 의원님. 대부분 4초 만에 서명하고, 변호사들은 2분쯤 걸립니다. 그런데 한 상원의원은 수정을 요청하셨죠.
@@ -68,8 +68,8 @@
 018. DAN: What's an armistice, Captain, in English, please?
     댄: 대위님, 정전 협정이 뭐예요? 쉬운 말로요.
 
-019. WHITLEY: It's an agreement to stop shooting, sir, not an agreement that the war is over. Technically the war never ended, so after seventy years we're still in the pause.
-    휘틀리: 총을 그만 쏘자는 합의입니다, 의원님. 전쟁이 끝났다는 합의가 아니고요. 엄밀히 말해 전쟁은 끝난 적이 없습니다. 70년째 아직 멈춤 상태인 거죠.
+019. WHITLEY: It's an agreement to stop shooting, sir, not an agreement that the war is over. Technically the war never ended, and after seventy years we're still in the pause.
+    휘틀리: 총을 그만 쏘자는 합의입니다, 의원님. 전쟁이 끝났다는 합의가 아니고요. 엄밀히 말해 전쟁은 끝난 적이 없고, 70년이 지난 지금도 멈춤 상태입니다.
 
 020. HANK: A seventy-year pause is longer than most marriages in Montana, although not mine.
     행크: 70년짜리 멈춤이라니, 몬태나 결혼 대부분보다 기네. 내 결혼은 빼고.
@@ -80,7 +80,7 @@
 022. DAN: It's called demilitarized, but is it really demilitarized?
     댄: 비무장이라고 부르는데, 정말 무장이 없어요?
 
-023. WHITLEY: It's the most heavily armed place on earth, so the name is a promise, not a description.
+023. WHITLEY: It's the most heavily armed place on earth. The name is a promise, not a description.
     휘틀리: 지구상에서 가장 중무장된 곳입니다. 그 이름은 약속이지 묘사가 아닙니다.
 
 024. HAN: Senators, I'm Corporal Han Ji-ho, and I'll walk with you today. I'm a KATUSA.
@@ -89,8 +89,8 @@
 025. DAN: KATUSA is one I don't know.
     댄: 카투사는 처음 들어 봐요.
 
-026. HAN: It stands for Korean Augmentation to the United States Army, sir, which means Korean soldiers who serve inside American units. We do our military service with you, and I'm from Daegu, so I wanted to practice my English.
-    한지호: 미 육군 한국군 지원단의 약자입니다, 의원님. 미군 부대 안에서 복무하는 한국 군인이죠. 저희는 여러분과 함께 군 복무를 합니다. 저는 대구 출신이고, 영어 연습을 하고 싶었습니다.
+026. HAN: It stands for Korean Augmentation to the United States Army, sir, meaning Korean soldiers who serve inside American units. I'm from Daegu, and I volunteered for today because I wanted to practice my English.
+    한지호: 미 육군 한국군 지원단의 약자입니다, 의원님. 미군 부대 안에서 복무하는 한국 군인이죠. 저는 대구 출신이고, 영어 연습을 하고 싶어서 오늘 자원했습니다.
 
 027. HANK: Your English is a lot better than mine, son.
     행크: 자네 영어가 내 영어보다 훨씬 낫네.
@@ -119,10 +119,10 @@
 035. DAN: So I'm standing in North Korea in church pants, or at least Hank is.
     댄: 그러니까 내가 교회 바지 입고 북한에 서 있는 거네요. 아, 교회 바지는 행크지.
 
-036. HAN: Sir, watch your hand, because you were about to point at the window. They're watching from the building across the line, and they have cameras.
-    한지호: 의원님, 손 조심하십시오. 창문을 가리키시려던 참이었습니다. 저쪽 건물에서 지켜보고 있고, 카메라가 있습니다.
+036. HAN: Sir, watch your hand. You were about to point at the window, and they're watching from the building across the line with cameras.
+    한지호: 의원님, 손 조심하십시오. 창문을 가리키시려던 참이었습니다. 저쪽 건물에서 카메라로 지켜보고 있습니다.
 
-037. DAN: I'm sorry, I've pointed when I talk since I was three.
+037. DAN: I'm sorry. I've pointed when I talk ever since I was three.
     댄: 미안해요. 세 살 때부터 말할 때 손가락질을 해서요.
 
 038. HAN: My mother says the same about me, except I do it with chopsticks.
@@ -137,8 +137,8 @@
 041. HANK: My father was here somewhere as a medic in 1951, but he never said where.
     행크: 우리 아버지가 1951년에 여기 어딘가에 위생병으로 있었어. 어딘지는 끝내 말 안 했지만.
 
-042. HAN: Then maybe he crossed that river, sir, because many did. My great-grandfather crossed it the other way, going south in the winter.
-    한지호: 그럼 그 강을 건너셨을지도 모릅니다, 의원님. 많이들 건넜으니까요. 제 증조할아버지는 반대 방향으로 건너셨습니다. 겨울에 남쪽으로요.
+042. HAN: Then maybe he crossed that river, sir. Many did. My great-grandfather crossed it the other way, going south in the winter.
+    한지호: 그럼 그 강을 건너셨을지도 모릅니다, 의원님. 많이들 건넜거든요. 제 증조할아버지는 반대 방향으로 건너셨습니다. 겨울에 남쪽으로요.
 
 043. HANK: So they crossed that river both ways, and both in the winter.
     행크: 그러니까 그 강을 양쪽으로 건넜구먼. 둘 다 겨울에.
@@ -149,7 +149,7 @@
 045. DAN: I don't mind, General, but I'm curious why, since I've only been on the committee for three months.
     댄: 괜찮습니다, 장군님. 그런데 이유가 궁금하네요. 위원회에 들어간 지 석 달밖에 안 됐거든요.
 
-046. MCALLISTER: I read the notes from your meeting with Minister Baek, where you asked him what he couldn't say in public. Nobody asks that, because most senators ask what he can say on camera.
+046. MCALLISTER: I read the notes from your meeting with Minister Baek, where you asked him what he couldn't say in public. Nobody asks that. Most senators ask what he can say on camera.
     매캘리스터: 백 장관과의 면담 기록을 읽었습니다. 공개적으로 말 못 하는 게 뭐냐고 물으셨더군요. 그런 질문은 아무도 안 합니다. 대부분의 상원의원은 카메라 앞에서 뭘 말할 수 있는지를 묻죠.
 
 047. DAN: He said the answer was predictability.
@@ -173,13 +173,13 @@
 053. DAN: I'm from Astoria in Queens, where my father drove a bus.
     댄: 퀸즈 애스토리아요. 아버지가 버스 기사셨어요.
 
-054. MCALLISTER: I'm from Duluth, Minnesota, where my father worked the iron ore docks for thirty-four years. Your steelworkers in Buffalo used some of his ore, so he'd have liked that you went there.
-    매캘리스터: 전 미네소타 덜루스 출신입니다. 아버지가 철광석 부두에서 34년 일하셨죠. 버펄로 철강 노동자들이 아버지가 실은 광석을 일부 썼을 겁니다. 의원님이 거기 가셨다는 걸 아버지가 좋아하셨을 거예요.
+054. MCALLISTER: I'm from Duluth, Minnesota, where my father worked the iron ore docks for thirty-four years. Your steelworkers in Buffalo used some of his ore, and he'd have liked knowing you went there.
+    매캘리스터: 전 미네소타 덜루스 출신입니다. 아버지가 철광석 부두에서 34년 일하셨죠. 버펄로 철강 노동자들이 아버지가 실은 광석을 일부 썼을 겁니다. 의원님이 거기 가셨다는 걸 아셨으면 좋아하셨을 거예요.
 
 055. DAN: You actually know about what happened in Buffalo?
     댄: 버펄로에서 있었던 일을 정말 아세요?
 
-056. MCALLISTER: I know about the nineteen minutes, because my aide showed me the video. I've stood in front of angry men too, but I usually talk back, which is a weakness.
+056. MCALLISTER: I know about the nineteen minutes. My aide showed me the video. I've stood in front of angry men too, but I usually talk back, which is a weakness.
     매캘리스터: 19분 얘기를 압니다. 부관이 영상을 보여 줬어요. 저도 화난 사람들 앞에 서 봤지만, 전 대개 말대꾸를 합니다. 그게 약점이죠.
 
 057. DAN: General, can I ask the same kind of question I asked the Minister?
@@ -203,11 +203,11 @@
 063. MCALLISTER: It's politicians who hope, and I'll be direct, Senator. When I brief people from Washington, the most common sentence I hear is "Let's hope it holds."
     매캘리스터: 희망하는 정치인들입니다. 솔직히 말씀드리죠, 의원님. 워싱턴 사람들한테 브리핑하면 제일 많이 듣는 말이 "버텨 주길 바랍시다"입니다.
 
-064. DAN: I almost said that five minutes ago, that I hope it holds.
-    댄: 5분 전에 저도 그 말 할 뻔했어요. 버텨 주길 바란다고요.
+064. DAN: I almost said that myself five minutes ago.
+    댄: 5분 전에 저도 그 말 할 뻔했어요.
 
-065. MCALLISTER: I know, because you took a breath first. Hope is not a plan, Senator.
-    매캘리스터: 압니다. 숨을 먼저 들이쉬셨으니까요. 희망은 계획이 아닙니다, 의원님.
+065. MCALLISTER: I know. I watched you take a breath first. Hope is not a plan, Senator.
+    매캘리스터: 압니다. 먼저 숨을 들이쉬시는 걸 봤거든요. 희망은 계획이 아닙니다, 의원님.
 
 066. DAN: Hope is not a plan.
     댄: 희망은 계획이 아니다.
@@ -215,7 +215,7 @@
 067. MCALLISTER: Hope is what you feel after you've done the plan, and if you feel it before, you've skipped a step. Most of my job is finding the step somebody skipped.
     매캘리스터: 희망은 계획을 다 세운 뒤에 느끼는 겁니다. 그 전에 느낀다면 단계를 건너뛴 거죠. 제 일의 대부분은 누가 건너뛴 단계를 찾는 겁니다.
 
-068. DAN: That's cross-examination, because finding the step somebody skipped is exactly what I used to do.
+068. DAN: That's cross-examination. Finding the step somebody skipped is exactly what I used to do.
     댄: 그게 반대신문이에요. 누가 건너뛴 단계를 찾는 게 바로 제가 하던 일이거든요.
 
 069. MCALLISTER: Then we have the same job, Senator, except mine has better hills.
@@ -242,19 +242,19 @@
 076. DAN: I can't talk about that, General.
     댄: 그건 말씀드릴 수 없습니다, 장군님.
 
-077. MCALLISTER: Good, because I'm not asking you to, and I read the same cables. I'll just say one thing: Draven says patience is a weapon, and when a man like that says patience, he means he's planning.
+077. MCALLISTER: Good. I'm not asking you to, and I've read the same cables. I'll just say one thing: Draven says patience is a weapon, and when a man like that says patience, he means he's planning.
     매캘리스터: 좋습니다. 말하라는 게 아닙니다. 저도 같은 전문을 읽었으니까요. 하나만 말씀드리죠. 드라벤은 인내가 무기라고 합니다. 그런 사람이 인내를 말할 땐, 뭔가 계획하고 있다는 뜻입니다.
 
 078. DAN: Planning what, exactly?
     댄: 정확히 뭘 계획하는데요?
 
-079. MCALLISTER: I don't know yet, and that's the honest answer. But the election was a month ago, the protests are getting bigger, and the patient man hasn't moved, so watch the patient man.
+079. MCALLISTER: I don't know yet, and that's the honest answer. But the election was a month ago, the protests are getting bigger, and the patient man hasn't moved. Watch the patient man.
     매캘리스터: 아직 모릅니다. 그게 솔직한 대답이에요. 하지만 선거는 한 달 전이었고, 시위는 커지고 있는데, 참을성 있는 남자는 꿈쩍도 안 했습니다. 그 참을성 있는 남자를 지켜보십시오.
 
-080. DAN: Watch the patient man, and I'll write it down in my head, because they won't let me bring my pad anywhere.
-    댄: 참을성 있는 남자를 지켜보라. 머릿속에 적어 둘게요. 어디에도 패드를 못 가져가게 하니까요.
+080. DAN: Watch the patient man. I'll write it down in my head, since they won't let me bring my pad up here.
+    댄: 참을성 있는 남자를 지켜보라. 머릿속에 적어 둘게요. 여긴 패드를 못 가져오게 하니까요.
 
-081. MCALLISTER: Your pad is famous too, Senator, because my aide told me about it. Keep it out of the SCIF, but keep it everywhere else.
+081. MCALLISTER: Your pad is famous too, Senator. My aide told me about it. Keep it out of the SCIF, but keep it everywhere else.
     매캘리스터: 그 패드도 유명합니다, 의원님. 부관이 말해 줬어요. SCIF엔 가져가지 마시고, 다른 데선 늘 들고 다니십시오.
 
 082. DAN: General, if I had a question later, outside of a hearing, could I call you?
@@ -269,16 +269,16 @@
 085. MCALLISTER: I thought you might. Hope is not a plan, but a phone number is a start.
     매캘리스터: 그러실 줄 알았습니다. 희망은 계획이 아니지만, 전화번호는 시작이죠.
 
-086. HALDANE: Well, she liked you, which is terrifying, because she doesn't like anyone. In 2031 she told me my questions were "decorative."
+086. HALDANE: Well, she liked you, which is terrifying. She doesn't like anyone, and in 2031 she told me my questions were "decorative."
     핼데인: 음, 장군이 당신을 마음에 들어 했어요. 무서운 일이죠. 그 사람은 아무도 안 좋아하거든요. 2031년엔 제 질문이 "장식용"이라고 했어요.
 
-087. ASHBY: She told me mine were "long," which is true, because I'm from Rhode Island, and we're a small state with long sentences.
+087. ASHBY: She told me mine were "long," which is true. I'm from Rhode Island, a small state with long sentences.
     애슈비: 저한텐 제 질문이 "길다"고 했어요. 사실이죠. 전 로드아일랜드 출신인데, 작은 주에 긴 문장이거든요.
 
 088. HANK: She didn't say anything at all about my questions.
     행크: 내 질문엔 아무 말도 안 하던데.
 
-089. HALDANE: That means she liked them, Pruitt, because silence is a compliment from that woman.
+089. HALDANE: That means she liked them, Pruitt. From that woman, silence is a compliment.
     핼데인: 그건 마음에 들었다는 뜻이에요, 프루잇. 그 여자한테 침묵은 칭찬이에요.
 
 090. HAN: Senator Pruitt, before you go, I asked my sergeant about your father in 1951. He says the medics' records are kept in an archive in Saint Louis.
@@ -290,7 +290,7 @@
 092. HAN: You said he never said anything, and my grandfather never said anything either. Sometimes the paper says it for them.
     한지호: 아버님이 아무 말씀도 안 하셨다고 하셨잖아요. 제 할아버지도 아무 말씀 안 하셨어요. 가끔은 종이가 대신 말해 줍니다.
 
-093. HANK: Sometimes the paper says it, you're right. Thank you, Corporal, gamsahamnida, and did I say it right?
+093. HANK: Sometimes the paper says it, you're right. Thank you, Corporal. Gamsahamnida. Did I say it right?
     행크: 가끔은 종이가 말해 준다, 맞는 말이야. 고맙네, 상병. 감사합니다. 제대로 했나?
 
 094. HAN: You said it like a cowboy, sir, but you said it right.
@@ -302,8 +302,8 @@
 096. DAN: June, you were quiet up there on the hill.
     댄: 준, 저 언덕 위에서 조용하던데요.
 
-097. JUNE: I was thinking about my cousins, because twenty-five million people are in range. My cousin Min-ji has a baby who's four months old, and he's in range.
-    준: 사촌들 생각했어요. 2천5백만 명이 사정거리 안이잖아요. 사촌 민지가 아기를 낳았는데, 넉 달 됐어요. 그 애도 사정거리 안이에요.
+097. JUNE: I was thinking about my cousins. Twenty-five million people are in range, and that includes my cousin Min-ji's baby, who's four months old.
+    준: 사촌들 생각했어요. 2천5백만 명이 사정거리 안이잖아요. 사촌 민지의 아기도요. 넉 달 됐어요.
 
 098. DAN: You can't live every day inside that sentence, like Lee said.
     댄: 다은 씨 말처럼, 그 문장 안에서 매일 살 순 없어요.
@@ -320,14 +320,14 @@
 102. LEE: Senators, welcome back. It's late, and tomorrow is the National Assembly at ten and the airport at four, so please sleep.
     이다은: 의원님들, 수고하셨습니다. 늦었네요. 내일 열 시에 국회, 네 시에 공항이에요. 제발 주무세요.
 
-103. HANK: Is it after ten, so I'm allowed?
+103. HANK: Is it after ten? Am I allowed now?
     행크: 열 시 넘었어? 이제 자도 돼?
 
-104. LEE: It's eleven fifty, sir, so you're allowed, and you've earned it, because you didn't nap at three.
+104. LEE: It's eleven-fifty, sir, so you're allowed. You've earned it, since you didn't nap at three.
     이다은: 11시 50분이에요, 의원님. 주무셔도 돼요. 세 시에 낮잠 안 주무셨으니 자격 있으세요.
 
-105. JUNE: Dan, wait, don't go up yet, because Aisha's calling. She never calls at midnight, she texts, so calling means something.
-    준: 댄, 잠깐만요, 아직 올라가지 마세요. 아이샤가 전화해요. 자정엔 절대 전화 안 하고 문자 보내는 사람인데, 전화한다는 건 무슨 일이 있다는 거예요.
+105. JUNE: Dan, wait, don't go up yet. Aisha's calling, and she never calls at midnight. She texts, which means a call is serious.
+    준: 댄, 잠깐만요, 아직 올라가지 마세요. 아이샤가 전화해요. 자정엔 절대 전화 안 하고 문자 보내는 사람이에요. 전화한다는 건 심각한 일이란 거죠.
 
 106. AISHA: Dan, facts first. It's eleven in the morning here, and something happened in Valdoria last night, their time.
     아이샤: 댄, 사실 먼저요. 여긴 오전 열한 시예요. 발도리아에서 어젯밤에 일이 터졌어요. 거기 시간으로요.
@@ -353,8 +353,8 @@
 113. DAN: What's his name?
     댄: 이름이 뭐예요?
 
-114. AISHA: His name is Noah Pelton, and he's thirty-four. He's written for a few papers, including Rebecca's once, so Rebecca's already calling me, and everybody's calling me.
-    아이샤: 노아 펠턴이에요. 서른넷이고요. 신문 몇 군데에 글을 썼는데, 레베카네도 한 번 썼어요. 그래서 레베카가 벌써 전화하고, 다들 저한테 전화해요.
+114. AISHA: His name is Noah Pelton, and he's thirty-four. He's written for a few papers, including Rebecca's once, and Rebecca's already called. So has everybody else.
+    아이샤: 노아 펠턴이에요. 서른넷이고요. 신문 몇 군데에 글을 썼는데, 레베카네도 한 번 썼어요. 레베카가 벌써 전화했고, 다른 사람들도 다 했어요.
 
 115. DAN: Noah Pelton, from Sunnyside.
     댄: 노아 펠턴. 서니사이드 출신.
@@ -365,11 +365,11 @@
 117. DAN: Aisha, is he missing, or is he detained? Those are different words.
     댄: 아이샤, 실종이에요, 억류예요? 그 둘은 다른 말이에요.
 
-118. AISHA: Right now he's missing, because nobody has said they have him. The State Department is calling the Valdorian embassy, but nobody's answering, since it's the weekend there.
-    아이샤: 지금은 실종이에요. 데리고 있다고 말한 데가 없어요. 국무부가 발도리아 대사관에 전화하는데 아무도 안 받아요. 거긴 주말이거든요.
+118. AISHA: Right now he's missing, because nobody has said they have him. The State Department keeps calling the Valdorian embassy, but nobody answers, and their ambassador is suddenly "traveling."
+    아이샤: 지금은 실종이에요. 데리고 있다고 말한 데가 없거든요. 국무부가 발도리아 대사관에 계속 전화하는데 아무도 안 받아요. 대사는 갑자기 "출장 중"이래요.
 
-119. DAN: Somebody always answers, because there's a man who answers the phone.
-    댄: 누군가는 늘 받아요. 전화 받는 사람이 있거든요.
+119. DAN: Somebody always answers. There's a man over there who answers the phone.
+    댄: 누군가는 늘 받아요. 거기엔 전화 받는 사람이 있거든요.
 
 120. AISHA: What man?
     아이샤: 무슨 사람이요?
@@ -377,7 +377,7 @@
 121. DAN: I can't tell you, but I can tell State. Get me whoever at the State Department handles Americans held overseas, and do it tonight, my tonight.
     댄: 말 못 해요. 하지만 국무부엔 말할 수 있어요. 국무부에서 해외 억류 미국인 담당자 연결해 줘요. 오늘 밤에요. 내 시간 오늘 밤.
 
-122. AISHA: That's the Special Envoy for Hostage Affairs, but he's not a hostage yet, he's missing, so they'll say it's too early.
+122. AISHA: That's the Special Envoy for Hostage Affairs. But he isn't a hostage yet, just missing, and they'll say it's too early.
     아이샤: 그건 인질 문제 특사예요. 근데 아직 인질이 아니라 실종이잖아요. 너무 이르다고 할 거예요.
 
 123. DAN: Then I'll say it's too late, because for his mother it's already too late. Call Diane Pelton and tell her I'll call her myself when I land.
@@ -404,11 +404,11 @@
 130. JUNE: "I'm aware of reports that a New Yorker, Noah Pelton, is missing in Valdoria. My office is in touch with his family and the State Department." That's all it says.
     준: "뉴욕 시민 노아 펠턴이 발도리아에서 실종됐다는 보도를 알고 있습니다. 제 사무실은 가족 및 국무부와 연락하고 있습니다." 그게 다예요.
 
-131. DAN: Good, and add nothing else. Don't say his name again, and don't say anything about the government there.
+131. DAN: Good. Don't add anything else. Don't say his name again, and don't say anything about the government there.
     댄: 좋아요. 더는 아무것도 넣지 마요. 이름도 다시 말하지 말고, 그쪽 정부에 대해서도 아무 말 하지 마요.
 
-132. JUNE: Why not, when they beat up a hundred thousand people on video?
-    준: 왜요? 10만 명을 두들겨 패는 게 영상에 다 나왔는데요?
+132. JUNE: Why not? The whole world saw them beating protesters on video.
+    준: 왜요? 시위대를 두들겨 패는 걸 온 세상이 영상으로 봤는데요?
 
 133. DAN: Because if they have him, everything I say about them, they'll say to him in a room. I don't know that room, and I don't want to make it worse.
     댄: 그쪽이 그 사람을 데리고 있다면, 내가 그쪽에 대해 하는 말을 전부 어떤 방에서 그 사람한테 할 거예요. 난 그 방을 몰라요. 더 나쁘게 만들고 싶지 않아요.
@@ -425,7 +425,7 @@
 137. DAN: Hank, you're on the other side.
     댄: 행크, 당신은 반대편이잖아요.
 
-138. HANK: Not here, because here there's one side. A general told me that, or actually she told Haldane, and Haldane told me.
+138. HANK: Not here. Here there's only one side. A general told me that, or actually she told Haldane, and Haldane told me.
     행크: 여기선 아니야. 여긴 편이 하나야. 장군이 그랬어. 아니, 핼데인한테 그랬고 핼데인이 나한테 말해 줬지.
 
 139. LEE: Senator Reardon, I heard, and I'm sorry. I can get you on the early flight at five a.m. if you want, but you'd miss the Assembly.
@@ -440,11 +440,11 @@
 142. DAN: Then I'll stay, ask the Assembly about Valdoria, and fly at four.
     댄: 그럼 남을게요. 국회에서 발도리아에 대해 묻고, 네 시에 출발할게요.
 
-143. LEE: That's the right answer, sir, so I'll make you coffee, the bad American kind.
+143. LEE: That's the right answer, sir. I'll make you some coffee, the bad American kind.
     이다은: 옳은 대답이에요, 의원님. 커피 타 드릴게요. 맛없는 미국 커피로요.
 
-144. JUNE: Dan, there's one more thing about Diane Pelton, because Aisha just texted. She's already at the district office in person with a photo of him, and she took the seven train.
-    준: 댄, 다이앤 펠턴 얘기 하나 더요. 아이샤한테 방금 문자 왔어요. 아들 사진 들고 벌써 지역 사무소에 직접 왔대요. 7호선 타고요.
+144. JUNE: Dan, Aisha just texted one more thing about Diane Pelton. She's already at the district office in person with a photo of him, and she took the seven train.
+    준: 댄, 아이샤가 다이앤 펠턴 얘기를 하나 더 문자로 보냈어요. 아들 사진 들고 벌써 지역 사무소에 직접 왔대요. 7호선 타고요.
 
 145. DAN: What does he look like in the photo?
     댄: 사진 속 그 사람은 어때요?
@@ -458,7 +458,7 @@
 148. JUNE: He's a Queens kid, Dan, so of course it's a Mets hat. Rose would say he suffers correctly.
     준: 퀸즈 애잖아요, 댄. 당연히 메츠 모자죠. 로즈 여사님이라면 제대로 고생할 줄 안다고 하실 거예요.
 
-149. HANK: Go call his mother, because that's the plan, and it's step one.
+149. HANK: Go call his mother. That's the plan, and it's step one.
     행크: 가서 그 어머니한테 전화해. 그게 계획이야. 1단계.
 
 150. DAN: Let me say it plain. There's a seventy-year pause, and a general who says hope is not a plan. Somewhere in Darovo there's a kid from Sunnyside in a Mets hat, and step one is his mother.
