@@ -118,7 +118,7 @@
     미리엄: 둘 다 소리 내 말하되 이름표를 붙여. "제가 아는 건 이거고, 그에 대한 제 마음은 이래요."
 
 030. JOANNE: All right. I know I'm the only role named in the review. I feel like a chair somebody's measuring for the curb.
-    조앤: 좋아요. 난 검토에서 지목된 자리가 나 하나라는 걸 알아. 내 기분은, 내다 버릴지 누가 치수 재고 있는 의자 같고.
+    조앤: 좋아. 난 검토에서 지목된 자리가 나 하나라는 걸 알아. 내 기분은, 내다 버릴지 누가 치수 재고 있는 의자 같고.
 
 031. MIRIAM: Clean. Nobody can argue with either half.
     미리엄: 깔끔해. 어느 쪽 절반도 반박할 수 없어.

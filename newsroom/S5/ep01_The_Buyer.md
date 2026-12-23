@@ -150,7 +150,7 @@
     버니: 아니, 아니. 내 말은 경제며 금리 싸움이며 은행이며, 지금은, 뭐랄까, 협력의 신나는 기회가 열리는 계절이라는 거지.
 
 037. JOANNE: Bernie, is somebody losing their job?
-    조앤: 버니, 누가 일자리를 잃는 거예요?
+    조앤: 버니, 누가 일자리를 잃는 거야?
 
 038. BERNIE: I wouldn't frame it that way. There are conversations. Very positive ones, with very serious people.
     버니: 그렇게 표현하고 싶진 않아. 대화들이 오가고 있어. 아주 긍정적인 대화가, 아주 진지한 분들과.
@@ -214,7 +214,7 @@
     버니: 쉽게 꺼낼 말은 아닌데, 올드리지 미디어 그룹이 랜턴을 사겠다고 제안했고, 이사회는 나한테 협상하라고 했어.
 
 057. JOANNE: Negotiate. Okay. What do we actually know so far?
-    조앤: 협상이라. 네. 지금까지 실제로 확실한 건 뭐예요?
+    조앤: 협상이라. 그래. 지금까지 실제로 확실한 건 뭐야?
 
 058. BERNIE: Settled: the bank won't renew on the old terms, and we can't keep losing money. Not settled: the price, the terms, and what changes here.
     버니: 정해진 것. 은행은 예전 조건으로 연장 안 해 주고, 우리는 더 이상 적자를 버틸 수 없어. 안 정해진 것. 가격, 조건, 여기서 뭐가 바뀌는지.
@@ -228,7 +228,7 @@
     버니: 그쪽은 2월 1일에 마무리하길 원해. 대니얼 올드리지가 다음 주에 오고, 그다음 날 다시 다 모일게.
 
 061. JOANNE: That's a lot to take in. Is anyone's job part of the offer?
-    조앤: 한꺼번에 받아들이기 벅차네요. 제안에 누군가의 자리 문제가 들어 있어요?
+    조앤: 한꺼번에 받아들이기 벅차네. 제안에 누군가의 자리 문제가 들어 있어?
 
 062. BERNIE: I haven't seen a list. I can't promise there won't be one. Nothing's signed yet.
     버니: 명단은 본 적 없어. 앞으로도 없을 거라곤 약속 못 해. 아직 아무것도 서명 안 했고.

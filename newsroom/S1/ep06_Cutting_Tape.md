@@ -64,32 +64,32 @@
 ## Scene 3 — 먼저 결론 (조정실)
 
 015. JOANNE: Tommy tells me you've written a very long sentence. Let's fix it. Summarizing isn't shrinking everything equally.
-    조앤: 토미 말이 아주 긴 문장을 하나 만들었다더군요. 고쳐 봐요. 요약은 모든 걸 똑같이 줄이는 게 아니에요.
+    조앤: 토미 말이 아주 긴 문장을 하나 만들었다더라. 고쳐 보자. 요약은 모든 걸 똑같이 줄이는 게 아니야.
 016. MAYA: Then what is it?
     마야: 그럼 뭔데요?
 017. JOANNE: Say the point first. Then two facts that hold it up. Then why it matters to the person eating breakfast.
-    조앤: 핵심을 먼저 말해요. 그다음 그걸 받치는 사실 두 개. 그다음 아침 먹는 사람한테 왜 중요한지.
+    조앤: 핵심을 먼저 말해. 그다음 그걸 받치는 사실 두 개. 그다음 아침 먹는 사람한테 왜 중요한지.
 018. MAYA: Point, two facts, why it matters. Is there a magic phrase?
     마야: 핵심, 사실 둘, 중요한 이유. 마법의 문구 같은 건 없어요?
 019. JOANNE: Start with "The bottom line is." If you can't finish that sentence in one breath, you don't know your story yet.
-    조앤: "핵심은"으로 시작해 봐요. 그 문장을 한 호흡에 못 끝내면 아직 자기 기사를 모르는 거예요.
+    조앤: "핵심은"으로 시작해 봐. 그 문장을 한 호흡에 못 끝내면 아직 자기 기사를 모르는 거야.
 020. MAYA: The bottom line is that the hospital, which has been under pressure, and according to some people...
     마야: 핵심은 그 병원이, 그동안 압박을 받아 온 병원이, 일부 사람들에 따르면...
 021. JOANNE: You're out of breath. Who's "some people"?
-    조앤: 숨이 찼네요. "일부 사람들"은 누구죠?
+    조앤: 숨이 찼네. "일부 사람들"은 누구야?
 022. MAYA: Honestly? I don't know. It sounded like radio.
     마야: 솔직히요? 몰라요. 라디오 같은 말투라서 넣었어요.
 023. JOANNE: That's the sound we're trying to get rid of. Go run an errand. Come back with one breath.
-    조앤: 그게 바로 없애려는 말투예요. 볼일이나 보고 와요. 돌아올 땐 한 호흡으로.
+    조앤: 그게 바로 없애려는 말투야. 볼일이나 보고 와. 돌아올 땐 한 호흡으로.
 
 024. MAYA: Can't I just try once more? The bottom line is that people are worried.
     마야: 한 번만 더 해 보면 안 돼요? 핵심은 사람들이 걱정한다는 거예요.
 025. JOANNE: Worried about what? Which people? You've made it short and emptied it out.
-    조앤: 뭘 걱정해요? 어떤 사람들이요? 짧게 만들면서 속을 비워 버렸네요.
+    조앤: 뭘 걱정해? 어떤 사람들이? 짧게 만들면서 속을 비워 버렸네.
 026. MAYA: So the first one was too full, and this one's hollow.
     마야: 그러니까 처음 건 너무 꽉 찼고, 이번 건 텅 비었다는 거네요.
 027. JOANNE: Exactly. A good summary has a who, a what and a when. You'd be amazed how often the when goes missing.
-    조앤: 바로 그거예요. 좋은 요약에는 누가, 무엇을, 언제가 있어요. 언제가 얼마나 자주 빠지는지 알면 놀랄걸요.
+    조앤: 바로 그거야. 좋은 요약에는 누가, 무엇을, 언제가 있어. 언제가 얼마나 자주 빠지는지 알면 놀랄걸.
 
 ## Scene 4 — 세탁소 (Sunny's Cleaners)
 
@@ -319,17 +319,17 @@
 121. MAYA: Can we hear the ending one more time?
     마야: 끝부분 한 번만 더 들어 볼 수 있어요?
 122. JOANNE: You've heard it nine times. What are you listening for?
-    조앤: 아홉 번 들었어요. 뭘 들으려는 거죠?
+    조앤: 아홉 번 들었잖아. 뭘 들으려는 거야?
 123. MAYA: I don't know. I keep thinking there's a better line in the other thirty-eight minutes.
     마야: 모르겠어요. 버린 38분 어딘가에 더 좋은 말이 있을 것 같아요.
 124. JOANNE: There might be. It's not in this piece, and this piece is good. Let's sleep on it and listen once at five.
-    조앤: 있을지도 몰라요. 그래도 이 리포트에는 없고, 이 리포트는 좋아요. 하룻밤 두고 5시에 한 번만 들어요.
+    조앤: 있을지도 몰라. 그래도 이 리포트에는 없고, 이 리포트는 좋아. 하룻밤 두고 5시에 한 번만 들어.
 125. MAYA: Once. I can do once.
     마야: 한 번. 한 번은 할 수 있어요.
 126. TOMMY: Save the leftovers in a separate folder. Nothing's dead. It's just resting.
     토미: 남은 건 별도 폴더에 저장해요. 죽은 게 아니라 쉬는 거예요.
 127. JOANNE: And wear that jacket Monday. Frank wants you in the studio, live, to talk about the piece with Marcus.
-    조앤: 그리고 월요일엔 그 재킷 입어요. 프랭크가 스튜디오에서 마커스랑 생방송으로 리포트 얘기를 하래요.
+    조앤: 그리고 월요일엔 그 재킷 입어. 프랭크가 스튜디오에서 마커스랑 생방송으로 리포트 얘기를 하래.
 128. MAYA: Live? As in no cutting?
     마야: 생방송이요? 자를 수 없는 거요?
 129. TOMMY: As in no cutting. But hey, in a nutshell, you'll be fine.
@@ -340,12 +340,12 @@
 130. MAYA: Long story short, I'm terrified.
     마야: 긴 얘기 줄이면, 무서워 죽겠어요.
 131. JOANNE: Good summary. I'll be in your ear.
-    조앤: 훌륭한 요약이에요. 내가 귓속에 있을게요.
+    조앤: 훌륭한 요약이야. 내가 귓속에 있을게.
 132. TOMMY: And I'll be behind the glass making faces. It's a free service.
     토미: 난 유리 너머에서 웃긴 표정을 지을게요. 무료 서비스예요.
 133. MAYA: Please don't. I'd try to summarize them.
     마야: 제발 하지 마요. 그 표정까지 요약하려 들 거예요.
 134. JOANNE: Go home, both of you. Five o'clock comes early.
-    조앤: 둘 다 집에 가요. 5시는 금방 와요.
+    조앤: 둘 다 집에 가. 5시는 금방 와.
 135. MAYA: One breath, five a.m., one listen. Got it.
     마야: 한 호흡, 새벽 5시, 한 번만 듣기. 알겠어요.

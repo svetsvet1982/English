@@ -206,7 +206,7 @@
 > (정오 단신이 나간 뒤, 부두 옆 식당. 토미 앞에 초 하나 꽂힌 파이가 놓인다.)
 
 055. JOANNE: Happy birthday, Tommy. Forty seconds at noon, clean as a whistle. That was your present from the news.
-    조앤: 생일 축하해요, 토미. 정오 40초, 티끌 하나 없었어요. 그게 뉴스가 주는 선물이에요.
+    조앤: 생일 축하해, 토미. 정오 40초, 티끌 하나 없었어. 그게 뉴스가 주는 선물이야.
 
 056. TOMMY: I'd trade it for a present from people. Just saying. Is this pie or a hostage situation?
     토미: 사람이 주는 선물이랑 바꾸고 싶네요. 그냥 그렇다고요. 이건 파이예요, 인질극이에요?
@@ -221,7 +221,7 @@
     토미: 마이크 두드리면서 "이거 켜진 거야?" 묻는 사람이 일주일만 없는 거요.
 
 060. JOANNE: Dream bigger. All right, the check's here. Who had the second basket of fries?
-    조앤: 꿈 좀 크게 꿔요. 자, 계산서 왔어요. 감자튀김 두 번째 바구니 누가 먹었어요?
+    조앤: 꿈 좀 크게 꿔. 자, 계산서 왔어. 감자튀김 두 번째 바구니 누가 먹었어?
 
 061. JAMAL: Define "had." I visited it several times.
     자말: '먹었다'의 정의부터요. 저는 몇 번 방문했을 뿐이에요.
@@ -233,13 +233,13 @@
     미리엄: 좋아요. 팁 포함 84달러니까 네 명이 21달러씩이네요.
 
 064. JOANNE: I'll put it on my card. Send it to me on the app, not in coins.
-    조앤: 내 카드로 긁을게요. 동전 말고 앱으로 보내요.
+    조앤: 내 카드로 긁을게. 동전 말고 앱으로 보내.
 
 065. MAYA: I'll send you my share right now, before rent finds out I have money.
     마야: 지금 바로 내 몫 보낼게요. 월세가 내 돈 있는 걸 눈치채기 전에.
 
 066. JOANNE: Got it. Two more to go, and one of them claims he only visited.
-    조앤: 받았어요. 둘 남았는데, 그중 하나는 자기는 방문만 했다네요.
+    조앤: 받았어. 둘 남았는데, 그중 하나는 자기는 방문만 했다네.
 
 067. MAYA: Miriam, how long were you a correspondent before you took the desk?
     마야: 미리엄, 데스크 맡기 전에 특파원은 얼마나 하셨어요?
@@ -254,7 +254,7 @@
     미리엄: 한 시간 뒤에 다시 방송에 나가서 그렇다고 말했죠. 그 뒤로는 늘 주장 앞에 이름을 붙여요.
 
 071. JOANNE: And I've been cutting her off at forty-five seconds ever since. We all heal differently.
-    조앤: 그리고 난 그때부터 45초에서 미리엄 말을 잘라 왔죠. 치유법은 다 다른 법이에요.
+    조앤: 그리고 난 그때부터 45초에서 미리엄 말을 잘라 왔지. 치유법은 다 다른 법이야.
 
 072. TOMMY: You're all very kind. I'm also still hearing about no presents.
     토미: 다들 정말 친절하네요. 선물 얘기는 여전히 안 들리고요.
@@ -374,7 +374,7 @@
 ## Scene 10 — 큐시트 (편집 책상)
 
 107. JOANNE: If it's in at six, I need it on paper by five forty. Who's writing Marcus's questions?
-    조앤: 6시에 들어가면 5시 40분까지 원고가 나와야 해요. 마커스 질문은 누가 써요?
+    조앤: 6시에 들어가면 5시 40분까지 원고가 나와야 해. 마커스 질문은 누가 써?
 
 108. MAYA: I am. Three of them: what do we know, what does it mean here, and what happens next.
     마야: 제가요. 세 개예요. 지금까지 아는 것, 우리 지역에 주는 의미, 앞으로의 일.
@@ -396,7 +396,7 @@
 > (6시 정시 뉴스. 조앤이 인컴을 켠다. 마커스 옆에서 마야가 무역 소식을 전한다.)
 
 113. JOANNE: Maya, you have forty-five seconds. Breathe first, numbers second. Marcus, hand it to her.
-    조앤: 마야, 45초예요. 숨부터 쉬고 숫자는 그다음. 마커스, 넘겨요.
+    조앤: 마야, 45초야. 숨부터 쉬고 숫자는 그다음. 마커스, 넘겨.
 
 114. MARCUS: New tariffs may be on the way. Maya Collins has been following the story. Maya, what do we know?
     마커스: 새 관세가 예고됐습니다. 마야 콜린스 기자가 취재 중인데요. 마야, 지금까지 알려진 건 뭐죠?
@@ -423,7 +423,7 @@
     마야: 아직 알 수 없는 것은 정확한 품목 목록과 시행 시점, 그리고 이번에도 법정 다툼이 벌어질지입니다.
 
 122. JOANNE: And you're out at forty-four. Lovely. Smile, Marcus, the weather's next.
-    조앤: 44초에 끝. 훌륭해요. 웃어요, 마커스, 다음은 날씨예요.
+    조앤: 44초에 끝. 훌륭해. 웃어, 마커스, 다음은 날씨야.
 
 ## Scene 12 — 퇴근 무렵 (뉴스룸)
 

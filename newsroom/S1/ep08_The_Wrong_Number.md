@@ -94,7 +94,7 @@
 030. MAYA: If I lie down now, I won't get up until Thursday.
     마야: 지금 누우면 목요일까지 못 일어나요.
 031. JOANNE: Are you good to go live? I can run you on tape instead.
-    조앤: 생방송 괜찮겠어요? 녹음으로 돌릴 수도 있어요.
+    조앤: 생방송 괜찮겠어? 녹음으로 돌릴 수도 있어.
 032. MAYA: No, I'm good. I've done a few of these since the two-way with Marcus. I've got it.
     마야: 아니에요, 괜찮아요. 마커스랑 대담한 뒤로 몇 번 해 봤잖아요. 할 수 있어요.
 
@@ -136,7 +136,7 @@
 044. FRANK: How long till the top of the hour?
     프랭크: 정시까지 얼마나 남았지?
 045. JOANNE: Eight minutes. I can give you thirty seconds after the headlines.
-    조앤: 8분이요. 헤드라인 뒤에 30초 줄 수 있어요.
+    조앤: 8분이야. 헤드라인 뒤에 30초 줄 수 있어.
 046. MARCUS: Couldn't I just slide the right number in later? Casually? "Those four hundred families," and so on.
     마커스: 나중에 맞는 숫자를 슬쩍 끼워 넣으면 안 돼요? 자연스럽게? "그 400여 가정이" 이런 식으로.
 047. DENISE: No. We need to correct that, and we say it's a correction. That's the rule.
@@ -202,11 +202,11 @@
 074. CAROL ANN: He sends me a birthday card. It has bars drawn on it.
     캐럴 앤: 생일마다 카드를 보내. 창살이 그려진 걸로.
 075. JOANNE: Two minutes, Maya. Read it to me once, at air speed.
-    조앤: 2분 남았어요, 마야. 방송 속도로 한 번 읽어 봐요.
+    조앤: 2분 남았어, 마야. 방송 속도로 한 번 읽어 봐.
 076. MAYA: It runs seventeen seconds. Is it all right if I don't ad-lib anything after?
     마야: 17초예요. 뒤에 애드리브 안 해도 괜찮죠?
 077. JOANNE: It's more than all right. It's an order.
-    조앤: 괜찮은 정도가 아니에요. 명령이에요.
+    조앤: 괜찮은 정도가 아니야. 명령이야.
 
 ## Scene 7 — 정정 방송 (스튜디오 A)
 
@@ -223,7 +223,7 @@
 082. MARCUS: Four hundred and twelve. Thank you, Maya.
     마커스: 412명입니다. 고맙습니다, 마야.
 083. JOANNE: Clean. Now take your headphones off before you say anything else.
-    조앤: 깔끔해요. 자, 다른 말 하기 전에 헤드폰부터 벗어요.
+    조앤: 깔끔해. 자, 다른 말 하기 전에 헤드폰부터 벗어.
 
 ## Scene 8 — 문자 두 통과 전화 한 통 (편집국)
 

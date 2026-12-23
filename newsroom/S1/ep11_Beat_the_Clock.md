@@ -163,19 +163,19 @@
 ## Scene 5 — 메시지 남기기 (뉴스룸, 오전 7시)
 
 042. JOANNE: You've bought your two hours. What are you doing with the three before they start?
-    조앤: 두 시간은 벌었고요. 그게 시작되기 전 세 시간은 뭐 할 거예요?
+    조앤: 두 시간은 벌었고. 그게 시작되기 전 세 시간은 뭐 할 거야?
 
 043. MAYA: Leaving messages. Mr. Pike, the board chair, the vice chair, and two members who answered me once.
     마야: 메시지를 남겨요. 파이크, 이사장, 부의장, 그리고 저한테 한 번이라도 답했던 이사 두 명이요.
 
 044. JOANNE: Don't leave five different messages. Ask the same narrow thing, so the answers line up.
-    조앤: 다섯 개를 제각각 남기지 마요. 똑같이 좁은 걸 물어야 답끼리 맞춰 볼 수 있어요.
+    조앤: 다섯 개를 제각각 남기지 마. 똑같이 좁은 걸 물어야 답끼리 맞춰 볼 수 있어.
 
 045. MAYA: "Has the board voted on obstetric services? Yes or no, and may I quote you?"
     마야: "이사회가 산과 서비스에 대해 표결했습니까? 예, 아니오로, 그리고 인용해도 될까요?"
 
 046. JOANNE: Good. Add when you need it. People will ignore a question, but they'll answer a clock.
-    조앤: 좋아요. 언제까지 필요한지 덧붙여요. 사람들은 질문은 무시해도 시계에는 답하거든요.
+    조앤: 좋아. 언제까지 필요한지 덧붙여. 사람들은 질문은 무시해도 시계에는 답하거든.
 
 047. JAMAL: I can watch the hospital's website and their socials. If anything moves, you get one text, not fourteen.
     자말: 병원 홈페이지랑 소셜 계정은 제가 볼게요. 뭐가 움직이면 문자는 딱 한 통, 열네 통 말고.
@@ -395,7 +395,7 @@
 ## Scene 11 — 11시 특보 (스튜디오)
 
 114. JOANNE: Special report in ten. Marcus, set it up without taking a victory lap. Maya, short and calm.
-    조앤: 10초 뒤 특별 보도예요. 마커스, 자축 행진 없이 깔아 줘요. 마야는 짧고 차분하게.
+    조앤: 10초 뒤 특별 보도야. 마커스, 자축 행진 없이 깔아 줘. 마야는 짧고 차분하게.
 
 115. MARCUS: You may have heard this morning that Ashby County General is closing labor and delivery. Maya Collins checked. Maya?
     마커스: 오늘 아침 애슈비 카운티 종합병원이 분만실을 닫는다는 소식 들으셨을 겁니다. 마야 콜린스 기자가 확인했습니다. 마야?
@@ -410,7 +410,7 @@
     마야: 아니요, 그렇게도 말할 수 없습니다. 경영진은 폐쇄를 권고했습니다. 이사회는 6월 18일에 이 안건을 다룰 예정입니다.
 
 119. JOANNE: Clean. Back to music. Nobody touch anything.
-    조앤: 깔끔해요. 음악으로. 아무것도 건드리지 마요.
+    조앤: 깔끔해. 음악으로. 아무것도 건드리지 마.
 
 ## Scene 12 — 그날 저녁 (뉴스룸)
 

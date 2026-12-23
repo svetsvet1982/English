@@ -392,7 +392,7 @@
     마야: "애슈비 카운티 가정에 아기를 낳을 수 있는 다음 병원은 47분 거리에 있습니다." '폐쇄'라는 말도, 누구 탓도 없고요.
 
 114. JOANNE: And if a listener asks why we're telling them that now?
-    조앤: 청취자가 왜 지금 그 얘길 하냐고 물으면요?
+    조앤: 청취자가 왜 지금 그 얘길 하냐고 물으면?
 
 115. DENISE: Because people are asking about that hospital, and the drive is checkable. We say nothing we can't back up.
     데니즈: 사람들이 그 병원을 궁금해하고, 거리는 확인할 수 있으니까요. 뒷받침 못 할 말은 안 해요.
@@ -429,13 +429,13 @@
 ## Scene 12 — 방송 (화요일, A 스튜디오)
 
 125. JOANNE: Coming up in five, Marcus. Read it straight, no flourishes.
-    조앤: 5초 뒤에요, 마커스. 꾸밈없이 그대로 읽어요.
+    조앤: 5초 뒤야, 마커스. 꾸밈없이 그대로 읽어.
 
 126. MARCUS: I never flourish. For families in Ashby County, the next place to have a baby is forty-seven minutes from the county hospital.
     마커스: 난 꾸민 적 없어. 애슈비 카운티 가정에 아기를 낳을 수 있는 다음 병원은 카운티 병원에서 47분 거리에 있습니다.
 
 127. JOANNE: And tape in three, two. Nice and clean, everybody.
-    조앤: 녹음 셋, 둘. 다들 깔끔하게 갑시다.
+    조앤: 녹음 셋, 둘. 다들 깔끔하게 가자.
 
 > (켈리의 녹음이 나간다. 마야는 부조정실 유리 앞에서 주먹을 쥔다.)
 
@@ -446,7 +446,7 @@
     마커스: 공짜 머그컵은 어느 쪽한테 주지?
 
 130. JOANNE: Neither. Weather in ten, Marcus. Stay with me.
-    조앤: 둘 다 안 줘요. 10초 뒤에 날씨예요, 마커스. 집중해요.
+    조앤: 둘 다 안 줘. 10초 뒤에 날씨야, 마커스. 집중해.
 
 131. MAYA: I'll take the second caller. I've had practice.
     마야: 두 번째 전화는 제가 받을게요. 연습했거든요.

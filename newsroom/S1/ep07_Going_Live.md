@@ -56,7 +56,7 @@
 > (5시 40분. 조앤이 진행표를 펼치고 프랭크는 커피를 들고 서 있다.)
 
 012. JOANNE: Morning. Your tape is in the B block at six forty-five, two thirty on the nose.
-    조앤: 좋은 아침이에요. 마야 테이프는 6시 45분 B블록, 정확히 2분 30초예요.
+    조앤: 좋은 아침. 마야 테이프는 6시 45분 B블록, 정확히 2분 30초야.
 013. MAYA: Tommy kept the quote from Kelly Dunn?
     마야: 토미가 켈리 던 인용은 살렸죠?
 014. TOMMY: "Forty-seven minutes is a long time when you're in labor." It survived. You're welcome.
@@ -70,7 +70,7 @@
 018. MARCUS: And I'll ask them. Unless the conversation takes us somewhere magical.
     마커스: 그건 꼭 물을게. 대화가 우리를 마법 같은 곳으로 데려가지 않는다면.
 019. JOANNE: It's not going anywhere magical. We've got ninety seconds, then traffic.
-    조앤: 마법 같은 곳은 안 가요. 90초 주고 바로 교통 정보예요.
+    조앤: 마법 같은 곳은 안 가. 90초 주고 바로 교통 정보야.
 020. FRANK: Kid, what's the one thing you can't say this morning?
     프랭크: 꼬마, 오늘 아침에 절대 해선 안 되는 말 하나가 뭐지?
 021. MAYA: That the unit is closing. No decision has been made, and the board takes it up in June.
@@ -78,17 +78,17 @@
 022. FRANK: Good. Say it just like that and go home a hero.
     프랭크: 좋아. 딱 그렇게만 말하고 영웅이 돼서 집에 가.
 023. JOANNE: Before you go, have you ever worn an IFB?
-    조앤: 가기 전에, 인컴 이어폰 껴 본 적 있어요?
+    조앤: 가기 전에, 인컴 이어폰 껴 본 적 있어?
 024. MAYA: The little earpiece? No. Is it going to talk while I'm talking?
     마야: 그 조그만 이어폰요? 아뇨. 제가 말하는 동안에도 말이 들려요?
 025. JOANNE: Only if you need me. Don't answer me, don't nod, and for heaven's sake don't say "okay" into the mic.
-    조앤: 필요할 때만요. 나한테 대답하지 말고, 고개 끄덕이지 말고, 제발 마이크에 대고 "네"라고 하지 말아요.
+    조앤: 필요할 때만. 나한테 대답하지 말고, 고개 끄덕이지 말고, 제발 마이크에 대고 "네"라고 하지 마.
 026. TOMMY: Marcus did that once. Said "I know, Joanne" right in the middle of an obituary.
     토미: 마커스가 한 번 그랬죠. 부고 읽다가 한가운데서 "알아, 조앤" 했어요.
 027. MARCUS: He was a very patient man. He'd have understood.
     마커스: 고인은 참을성 많은 분이었어. 이해하셨을 거야.
 028. JOANNE: Good. Studio A in ten minutes, and bring water, not coffee.
-    조앤: 좋아요. 10분 뒤 스튜디오 A예요. 커피 말고 물 가져와요.
+    조앤: 좋아. 10분 뒤 스튜디오 A야. 커피 말고 물 가져와.
 
 ## Scene 3 — ON AIR (스튜디오 A)
 
@@ -110,11 +110,11 @@
 034. MAYA: That's... the thing is... um. The hospital, they're... evaluating. Sorry.
     마야: 그게… 그러니까… 음. 병원이, 그쪽이… 검토… 죄송해요.
 035. JOANNE: Maya, it's Joanne, in your ear. You're fine. Breathe out. Say "Let me back up for a second."
-    조앤: 마야, 조앤이에요, 귀에. 괜찮아요. 숨 내쉬어요. "잠깐 앞으로 돌아가 볼게요"라고 해요.
+    조앤: 마야, 조앤이야, 귀에. 괜찮아. 숨 내쉬어. "잠깐 앞으로 돌아가 볼게요"라고 해.
 036. MAYA: Let me back up for a second.
     마야: 잠깐 앞으로 돌아가 볼게요.
 037. JOANNE: Good. Now tell him only what you know. Start with "Here's what we know so far."
-    조앤: 좋아요. 이제 아는 것만 말해요. "지금까지 확인된 건 이렇습니다"로 시작해요.
+    조앤: 좋아. 이제 아는 것만 말해. "지금까지 확인된 건 이렇습니다"로 시작해.
 038. MAYA: Here's what we know so far. No decision has been made, and the board will take it up in June.
     마야: 지금까지 확인된 건 이렇습니다. 아직 결정된 것은 없고, 이사회가 6월에 이 문제를 다룹니다.
 039. MARCUS: So what you're saying is, it could go either way.
@@ -135,11 +135,11 @@
 044. MAYA: It felt like a week and a half.
     마야: 일주일 반은 된 것 같았어요.
 045. JOANNE: It always does. But listen, you came back, and what you came back with was accurate.
-    조앤: 늘 그래요. 그래도 들어 봐요, 마야는 돌아왔고, 돌아와서 한 말이 정확했어요.
+    조앤: 늘 그래. 그래도 들어 봐, 마야는 돌아왔고, 돌아와서 한 말이 정확했어.
 046. MARCUS: In my defense, that was a tremendous question.
     마커스: 내 변호를 하자면, 그건 끝내주는 질문이었어.
 047. JOANNE: In nobody's defense, it wasn't on the sheet. We'll talk, Marcus.
-    조앤: 누구 변호도 안 되고요, 그건 진행표에 없었어요. 얘기 좀 해요, 마커스.
+    조앤: 누구 변호도 안 되고, 그건 진행표에 없었어. 얘기 좀 해, 마커스.
 048. MARCUS: She says that like it's a threat. It is a threat, isn't it?
     마커스: 협박처럼 말하네. 협박 맞지?
 049. TOMMY: Oh, it's a threat. I'd bring donuts.
@@ -149,11 +149,11 @@
 051. TOMMY: Nobody in this building is nice before nine. Check the level meter, it barely flinched.
     토미: 이 건물에 9시 전에 착한 사람은 없어요. 레벨 미터 봐요, 꿈쩍도 안 했어요.
 052. JOANNE: One more thing. When I talked to you, you repeated my words exactly. Next time, make them yours.
-    조앤: 하나 더요. 내가 말할 때 마야는 내 말을 그대로 따라 했어요. 다음번엔 자기 말로 만들어요.
+    조앤: 하나 더. 내가 말할 때 마야는 내 말을 그대로 따라 했어. 다음번엔 자기 말로 만들어.
 053. MAYA: I'd like there not to be a next time.
     마야: 다음번 자체가 없었으면 좋겠어요.
 054. JOANNE: There's one tomorrow. Marcus just asked for you, same time.
-    조앤: 내일 있어요. 마커스가 방금 마야를 요청했어요, 같은 시간에.
+    조앤: 내일 있어. 마커스가 방금 마야를 요청했어, 같은 시간에.
 055. MARCUS: The phones are ringing. Apparently people love a little suspense.
     마커스: 전화가 울리고 있거든. 사람들이 약간의 긴장감을 좋아하나 봐.
 
@@ -322,7 +322,7 @@
 121. MAYA: We have a month. The board meets in June, and we'll tell you the exact day when we have it.
     마야: 달은 나와 있습니다. 이사회가 6월에 열리고, 정확한 날짜가 확인되는 대로 알려 드리겠습니다.
 122. JOANNE: Lovely. Ten seconds. Smile, Marcus, she didn't need me.
-    조앤: 좋아요. 10초. 웃어요, 마커스, 마야는 내가 필요 없었어요.
+    조앤: 좋아. 10초. 웃어, 마커스, 마야는 내가 필요 없었어.
 123. MARCUS: Smiling through the pain. Maya, thank you. Traffic is next.
     마커스: 고통 속에서도 웃습니다. 마야, 고맙습니다. 다음은 교통 정보입니다.
 

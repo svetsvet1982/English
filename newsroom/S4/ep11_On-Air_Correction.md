@@ -219,7 +219,7 @@
     토미: 그 밑에 바이올린 깔까요? 바이올린 있어요.
 
 061. JOANNE: Stop. Who's that correction about?
-    조앤: 그만. 그 정정은 누구 얘기예요?
+    조앤: 그만. 그 정정은 누구 얘기야?
 
 062. MAYA: The volunteer.
     마야: 자원봉사자요.
@@ -240,7 +240,7 @@
     마야: 사과는 한 문장, 앞뒤는 사실로.
 
 068. JOANNE: Good. And slow down on the dates. People are making toast.
-    조앤: 좋아요. 날짜는 천천히. 다들 토스트 굽고 있어요.
+    조앤: 좋아. 날짜는 천천히. 다들 토스트 굽고 있어.
 
 069. MAYA: And if Marcus asks me how it happened?
     마야: 마커스가 어떻게 된 거냐고 물으면요?

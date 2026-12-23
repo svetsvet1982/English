@@ -167,7 +167,7 @@
     프랭크: 변호사비를 대는 거지 편성을 하는 건 아니라고 했지. 아주 정중하게. "감사하다"를 두 번이나 썼어.
 
 045. JOANNE: Ostrander's on line two. He says it's about the jury, and he sounds like he's walking fast.
-    조앤: 2번 전화에 오스트랜더 변호사예요. 배심 얘기래요. 빨리 걷는 목소리고요.
+    조앤: 2번 전화에 오스트랜더 변호사야. 배심 얘기래. 빨리 걷는 목소리고.
 
 046. OSTRANDER: They have a verdict. The judge will take it at one o'clock. Maya, eat something and don't post anything.
     오스트랜더: 평결이 나왔습니다. 판사가 1시에 받을 겁니다. 마야, 뭘 좀 드시고 아무것도 올리지 마세요.

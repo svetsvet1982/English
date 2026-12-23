@@ -35,7 +35,7 @@
 003. FRANK: It ended. Joanne, tell them.
     프랭크: 끝났어. 조앤, 설명해.
 004. JOANNE: Mayor Mercer chairs the Lakeshore Regional Health Council. She wants to talk ambulances and Ashby County General. Eight minutes, live.
-    조앤: 머서 시장은 레이크쇼어 지역 보건 협의회 의장이에요. 구급차랑 애슈비 카운티 종합병원 얘기를 하고 싶대요. 생방송 8분.
+    조앤: 머서 시장은 레이크쇼어 지역 보건 협의회 의장이야. 구급차랑 애슈비 카운티 종합병원 얘기를 하고 싶대. 생방송 8분.
 005. MARCUS: Eight minutes with Olivia Mercer. So, seven and a half of her and thirty seconds of me.
     마커스: 올리비아 머서와 8분이라. 그럼 시장이 7분 30초, 내가 30초네.
 006. FRANK: That's why you're not doing it alone. Collins sits in.
@@ -163,11 +163,11 @@
 058. MARCUS: Every time. I've heard it at a library opening and at a funeral.
     마커스: 매번. 도서관 개관식에서도 들었고 장례식에서도 들었어.
 059. JOANNE: No coughing on my air. I'll be in your ears. When I say "now," Maya, you go.
-    조앤: 내 방송에서 기침은 안 돼요. 내가 귀에 있을게요. "지금"이라고 하면 마야가 들어가요.
+    조앤: 내 방송에서 기침은 안 돼. 내가 귀에 있을게. "지금"이라고 하면 마야가 들어가.
 060. MAYA: And if I miss it?
     마야: 놓치면요?
 061. JOANNE: Then there's another breath coming. Don't chase the one you missed.
-    조앤: 다음 숨이 또 와요. 놓친 걸 쫓아가지 말아요.
+    조앤: 다음 숨이 또 와. 놓친 걸 쫓아가지 마.
 062. TOMMY: And if it all goes wrong, I can fix it in the mix. Oh, wait. It's live.
     토미: 다 망하면 내가 믹싱에서 고쳐 줄게요. 아, 잠깐. 생방송이죠.
 063. MAYA: Thank you, Tommy. Very soothing.
@@ -190,7 +190,7 @@
 069. MAYOR MERCER: —and he used to say a road is a promise. Now, when this council was formed, we had three priorities, and the first...
     머서 시장: —늘 도로는 약속이라고 하셨죠. 자, 이 협의회가 출범할 때 우선순위가 세 가지였는데, 첫째는…
 070. JOANNE: Don't fade. Wait for the breath. Name first. Ready... now.
-    조앤: 작아지지 마요. 숨을 기다려요. 이름 먼저. 준비… 지금.
+    조앤: 작아지지 마. 숨을 기다려. 이름 먼저. 준비… 지금.
 071. MAYA: Mayor Mercer, I hear you on that, and roads matter. How many ambulances does Ashby County have on a typical night?
     마야: 머서 시장님, 그 말씀은 알겠고요, 도로는 중요합니다. 애슈비 카운티에는 보통 밤에 구급차가 몇 대 있습니까?
 072. MAYOR MERCER: Two. On a good night.
@@ -242,7 +242,7 @@
 092. MAYA: We'll check, and we'll put it on our website as soon as we have it.
     마야: 저희가 확인해서, 알게 되는 대로 웹사이트에 올리겠습니다.
 093. JOANNE: That's your headline. Twenty seconds. Marcus, take us out.
-    조앤: 그게 헤드라인이에요. 20초. 마커스, 마무리해요.
+    조앤: 그게 헤드라인이야. 20초. 마커스, 마무리해.
 094. MARCUS: You heard it here first, at seven eighteen. Mayor Mercer, always a pleasure.
     마커스: 7시 18분, 여기서 가장 먼저 들으셨습니다. 머서 시장님, 언제나 즐겁습니다.
 

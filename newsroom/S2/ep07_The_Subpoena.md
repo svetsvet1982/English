@@ -64,7 +64,7 @@
     프랭크: 회의실에서, 문 닫고. 자말, 버니 불러. 난 오스트랜더 씨에게 전화할게.
 
 012. JOANNE: Do we mention this on tomorrow's show?
-    조앤: 내일 방송에서 이 얘길 하나요?
+    조앤: 내일 방송에서 이 얘길 해?
 
 013. FRANK: Not until counsel's read it. We don't break news about ourselves in a panic.
     프랭크: 변호사가 읽기 전엔 안 해. 우리 일을 허둥지둥 속보로 내진 않아.

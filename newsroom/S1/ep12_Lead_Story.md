@@ -55,7 +55,7 @@
     마커스: 그리고 나는 침착하고 절제된 상태로, 흥분할 준비를 완벽히 해 두겠다는 걸 기록해 줘.
 
 010. JOANNE: Noted. Your excitement gets eight seconds. Maya gets ninety.
-    조앤: 기록했어요. 마커스의 흥분은 8초, 마야는 90초예요.
+    조앤: 기록했어. 마커스의 흥분은 8초, 마야는 90초야.
 
 ## Scene 2 — 회의장 앞 (애슈비 카운티 종합병원)
 
@@ -284,7 +284,7 @@
 > (ON AIR 램프가 켜진다.)
 
 079. JOANNE: Theme's out in three. Marcus, straight to her. No confetti.
-    조앤: 시그널 3초 뒤 끝나요. 마커스, 바로 마야한테. 색종이 금지.
+    조앤: 시그널 3초 뒤 끝나. 마커스, 바로 마야한테. 색종이 금지.
 
 080. MARCUS: Good morning. Our lead story: a decision at Ashby County General. Maya Collins was there. Maya, where does it stand?
     마커스: 좋은 아침입니다. 첫 소식은 애슈비 카운티 종합병원의 결정입니다. 현장에 마야 콜린스 기자가 있었습니다. 마야, 상황이 어떻습니까?
@@ -311,7 +311,7 @@
     마야: 아닙니다. 앞으로의 일정은 이렇습니다. 첫 진행 보고는 9월이고, 조건을 못 채우면 폐쇄안이 다시 오를 수 있습니다.
 
 088. JOANNE: And clear. That was eighty-eight seconds, and not one of them wasted.
-    조앤: 끝. 88초였고, 1초도 안 버렸어요.
+    조앤: 끝. 88초였고, 1초도 안 버렸어.
 
 089. TOMMY: I had my finger on the dump button out of habit. Very disappointing morning for my finger.
     토미: 습관적으로 삭제 버튼에 손을 올려놨는데. 내 손가락한텐 아주 실망스러운 아침이었어요.
@@ -348,7 +348,7 @@
     마커스: 난 방송인이야. 예고 없이 뭐에든 열정적일 수 있어.
 
 099. JOANNE: Miriam, you actually follow this. Who are we rooting for?
-    조앤: 미리엄, 당신은 진짜 챙겨 보잖아요. 우리 누구 응원해요?
+    조앤: 미리엄, 너는 진짜 챙겨 보잖아. 우리 누구 응원해?
 
 100. MIRIAM: The one that's a goal behind in my office pool. Which, as of this second, is nobody.
     미리엄: 우리 부서 내기에서 한 골 뒤진 팀이요. 지금 이 순간 기준으로는 아무도 없고요.

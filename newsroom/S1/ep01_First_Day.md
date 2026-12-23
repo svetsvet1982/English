@@ -122,7 +122,7 @@
     마야: 목소리는 알아요. 엄마가 매일 아침 듣거든요. 라디오에선 키가 더 커 보였는데.
 
 030. JOANNE: Wrap in twenty, Marcus. Weather, then the underwriting spot. Smile, please.
-    조앤: 20초 안에 마무리해요, 마커스. 날씨 다음에 후원 광고예요. 웃으면서 해 주세요.
+    조앤: 20초 안에 마무리해, 마커스. 날씨 다음에 후원 광고야. 웃으면서 해 줘.
 
 031. JAMAL: That's Joanne, our producer. She talks into his ear the whole show, and he pretends it was his idea.
     자말: 프로듀서 조앤이에요. 방송 내내 마커스 귀에 대고 말하는데, 마커스는 자기 생각인 척하죠.
@@ -168,19 +168,19 @@
     마커스: 그래서 잘됐어요? 한번 들어 봅시다. 도시에 불난 것처럼 큰 목소리로.
 
 044. JOANNE: Marcus, you're back on in ninety seconds. Please don't set her on fire before lunch.
-    조앤: 마커스, 90초 뒤에 다시 들어가요. 점심 전에 신입한테 불 지르지 말고요.
+    조앤: 마커스, 90초 뒤에 다시 들어가. 점심 전에 신입한테 불 지르지 말고.
 
 045. MAYA: Is he always like that?
     마야: 원래 저러세요?
 
 046. JOANNE: Only when he's awake. Welcome aboard, Maya. If you need anything, find me after nine.
-    조앤: 깨어 있을 때만요. 잘 왔어요, 마야. 필요한 게 있으면 아홉 시 이후에 찾아와요.
+    조앤: 깨어 있을 때만. 잘 왔어, 마야. 필요한 게 있으면 아홉 시 이후에 찾아와.
 
 047. MAYA: Thanks. You got my name right on the first try.
     마야: 고마워요. 한 번에 제 이름을 제대로 부르셨네요.
 
 048. JOANNE: I read the list. It's a surprisingly rare skill around here.
-    조앤: 명단을 읽었거든요. 여기선 의외로 드문 능력이에요.
+    조앤: 명단을 읽었거든. 여기선 의외로 드문 능력이야.
 
 ## Scene 5 — 내 책상 (뉴스룸)
 

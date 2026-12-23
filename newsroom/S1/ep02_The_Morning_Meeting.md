@@ -115,7 +115,7 @@
     마커스: 호수발 눈 맞아요. 근데 반전이 있어요. 포트 콜더의 한 남자가 샐러드 볼로 적설량을 쟀대요.
 
 028. JOANNE: Thirty seconds, tops, and only if he's funny on tape.
-    조앤: 녹음에서 재미있으면, 길어야 30초요.
+    조앤: 녹음에서 재미있으면, 길어야 30초야.
 
 029. FRANK: Fine. Maya. Impress me, or at least don't depress me.
     프랭크: 좋아. 마야. 감동시켜 봐. 아니면 적어도 우울하게는 하지 말고.
@@ -392,7 +392,7 @@
 > (조앤이 청취자 전화 녹음함을 스피커로 튼다. 목소리는 방송에 나가지 않는다.)
 
 113. JOANNE: Listener line, one-fifteen this afternoon. A woman, no name. She says labor and delivery at Ashby County General is closing.
-    조앤: 오늘 오후 1시 15분 청취자 전화예요. 여성이고 이름은 없어요. 애슈비 카운티 종합병원의 분만실이 문을 닫는대요.
+    조앤: 오늘 오후 1시 15분 청취자 전화야. 여성이고 이름은 없어. 애슈비 카운티 종합병원의 분만실이 문을 닫는대.
 
 114. MAYA: The man at the food truck said his sister had heard something about the hospital.
     마야: 푸드트럭 아저씨 누나도 병원 얘기를 들었다고 했어요.

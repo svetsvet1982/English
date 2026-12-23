@@ -359,7 +359,7 @@
     마커스: 내 결정적 증거에서 결정적인 걸 다 빼 갔군.
 
 103. JOANNE: You can keep the smoke. What's the plan for air?
-    조앤: 연기는 가져. 방송 계획은 뭐예요?
+    조앤: 연기는 가져. 방송 계획은 뭐야?
 
 104. FRANK: Website at six tonight, after the other side gets a chance to answer. It leads Monday at six thirty.
     프랭크: 상대 쪽에 답할 기회를 준 뒤 오늘 6시에 웹사이트. 월요일 6시 30분 첫 뉴스.
