@@ -23,7 +23,7 @@
 003. DOLORES: You're Dan, the lawyer from the video with the boy? Dr. Reardon showed us, and she was very proud, although she pretended she wasn't.
     돌로레스: 댄이군요? 그 소년 영상에 나온 변호사? 레이든 선생님이 보여 줬어요. 아주 자랑스러워했어요. 아닌 척했지만.
 
-004. DAN: That sounds like her, because pretending is her favorite sport.
+004. DAN: That sounds like her. Pretending is her favorite sport.
     댄: 딱 그 사람이네요. 아닌 척하는 게 제일 좋아하는 운동이거든요.
 
 005. DOLORES: I'm Dolores, the charge nurse, and I've been in this ER for twenty-two years. What's in the bag? It smells like my grandmother's kitchen.
@@ -32,8 +32,8 @@
 006. DAN: It's sancocho, a Dominican stew, and it's the first thing I've ever cooked that wasn't eggs. I called her mother for the recipe.
     댄: 산코초예요. 도미니카 스튜. 달걀 말고 제가 처음 만들어 본 요리예요. 레시피는 장모님한테 전화해서 받았어요.
 
-007. DOLORES: You called her mother? Oh, she's going to cry, but don't tell her I said that. Sit there, because she's with a patient for ten minutes.
-    돌로레스: 장모님한테 전화했어요? 아, 울겠네. 내가 그랬다고 하지 마요. 거기 앉아요. 환자 보고 있어요. 10분.
+007. DOLORES: You called her mother? Oh, she's going to cry, but don't tell her I said that. Sit there. She'll be with a patient for ten more minutes.
+    돌로레스: 장모님한테 전화했어요? 아, 울겠네. 내가 그랬다고 하지 마요. 거기 앉아요. 10분쯤 더 환자 볼 거예요.
 
 008. DAN: How many patients are waiting tonight? It looks like hundreds.
     댄: 오늘 밤 대기 환자가 몇 명이에요? 수백 명은 돼 보이는데요.
@@ -50,7 +50,7 @@
 012. DAN: So it's like an airplane, except the plane never takes off, right?
     댄: 그러니까 비행기 같네요. 비행기가 절대 안 뜬다는 것만 빼고요?
 
-013. DOLORES: It's exactly like an airplane, with worse food, except tonight, because tonight the food smells good.
+013. DOLORES: It's exactly like an airplane, with worse food. Except tonight, the food smells good.
     돌로레스: 딱 비행기예요. 음식은 더 나쁘고. 오늘 밤만 빼고요. 오늘은 음식 냄새가 좋네.
 
 014. ELENA: Dan, what are you doing here? It's ten o'clock, so who's with the kids?
@@ -71,7 +71,7 @@
 019. ELENA: Dolores, you promised!
     엘레나: 돌로레스, 약속했잖아요!
 
-020. DOLORES: I'm sorry, but I couldn't hold it in. Take your break for twenty minutes, and I'll cover the hallway, and if anybody codes, I'll scream.
+020. DOLORES: I'm sorry, but I couldn't hold it in. Take a twenty-minute break. I'll cover the hallway, and if anybody codes, I'll scream.
     돌로레스: 미안해요, 참을 수가 없었어요. 20분 쉬어요. 복도는 내가 볼게요. 누가 심정지 오면 소리 지를게요.
 
 021. ELENA: You called my mother on purpose, and you survived?
@@ -80,16 +80,16 @@
 022. DAN: She talked for an hour. The recipe took four minutes. The other fifty-six were about how I should call more often.
     댄: 한 시간 얘기하셨어. 레시피는 4분이었고. 나머지 56분은 내가 전화를 더 자주 해야 한다는 얘기였어.
 
-023. ELENA: That's my mother. Come on to the break room, because it's the only room in this building with a door that closes.
+023. ELENA: That's my mother. Come on to the break room. It's the only room in this building with a door that closes.
     엘레나: 그게 우리 엄마야. 휴게실로 가자. 이 건물에서 문이 닫히는 방은 거기뿐이야.
 
 024. DAN: My office has a window that won't close, so we should trade.
     댄: 내 사무실엔 안 닫히는 창문이 있는데. 바꾸자.
 
-025. ELENA: Sit, but don't touch the coffee, because it's from Tuesday. Okay, let me taste it.
+025. ELENA: Sit, but don't touch the coffee. It's from Tuesday. Okay, let me taste it.
     엘레나: 앉아. 커피는 건드리지 마, 화요일 거야. 자, 맛볼게.
 
-026. DAN: Be honest, because it's my first stew, and I can take criticism.
+026. DAN: Be honest. It's my first stew, and I can take criticism.
     댄: 솔직하게 말해. 첫 스튜야. 비판 받아들일 수 있어.
 
 027. ELENA: It's… good, actually good. It needs more salt, and the plantains are too big, but it's good, and my mother would say you did okay.
@@ -98,7 +98,7 @@
 028. DAN: That's the best review I've had all year. Better than federal court.
     댄: 올해 받은 평 중에 최고야. 연방법원보다 낫네.
 
-029. ELENA: I haven't eaten since eleven this morning except half a granola bar at four, because I gave the other half to a patient's kid.
+029. ELENA: I haven't eaten since eleven this morning except half a granola bar at four. I gave the other half to a patient's kid.
     엘레나: 아침 11시 이후로 못 먹었어. 4시에 그래놀라 바 반 개. 나머지 반은 환자 애한테 줬어.
 
 030. DAN: How many more extra shifts do you have left, three?
@@ -110,7 +110,7 @@
 032. DAN: Elena, can I say something? Without you checking a patient in the middle of it?
     댄: 엘레나, 나 할 말 있는데. 중간에 환자 보러 안 가고 들어 줄 수 있어?
 
-033. ELENA: I can't promise, because this is an ER, but try.
+033. ELENA: I can't promise, since this is an ER. But try.
     엘레나: 약속은 못 해. 여긴 응급실이니까. 그래도 해 봐.
 
 034. DAN: For fifteen years, I missed things like Zoe's recital, Sam's games, and dinners. Now I'm at every game, and I picked Zoe up from her test prep on Tuesday, but you're here at night, missing it all.
@@ -140,7 +140,7 @@
 042. DAN: Is it burnout, then?
     댄: 그럼 번아웃이야?
 
-043. ELENA: Doctors don't say burnout, because we say "I'm fine" and then we cry in the car. I cried in the car on Tuesday in the parking garage for six minutes, and then I went home and made pancakes.
+043. ELENA: Doctors don't say burnout. We say "I'm fine," and then we cry in the car. I cried in the car on Tuesday in the parking garage for six minutes, and then I went home and made pancakes.
     엘레나: 의사들은 번아웃이라고 안 해. "괜찮아" 하고 차에서 울지. 나 화요일에 주차장 차 안에서 6분 울었어. 그러고 집에 가서 팬케이크 만들었어.
 
 044. DAN: Why didn't you tell me? On Tuesday night, or any night?
@@ -149,8 +149,8 @@
 045. ELENA: Because for the first time in years, you came home happy. You talked about Gladys and her pound cake, and you talked about Darnell, and I didn't want to ruin it.
     엘레나: 몇 년 만에 처음으로 당신이 행복하게 집에 왔으니까. 글래디스랑 파운드케이크 얘기, 대널 얘기를 했잖아. 망치고 싶지 않았어.
 
-046. DAN: You wouldn't ruin it, Elena, because you'd be in it.
-    댄: 망치는 게 아니야, 엘레나. 당신도 그 안에 있는 거지.
+046. DAN: You wouldn't ruin it, Elena. You'd be part of it.
+    댄: 망치는 게 아니야, 엘레나. 당신도 그 일부인 거지.
 
 047. ELENA: That's a nice line. Did June write it for you?
     엘레나: 멋진 대사네. 준이 써 줬어?
@@ -197,7 +197,7 @@
 061. ELENA: It could mean nothing, or it could mean a lot of things, and I'm not her doctor, so I can't diagnose someone over rice. But she's lost weight since Christmas. Has she seen anyone?
     엘레나: 아무것도 아닐 수도 있고, 여러 가지일 수도 있어. 난 그 사람 주치의가 아니라 밥 먹다 진단할 순 없어. 근데 크리스마스 이후로 살이 빠졌어. 병원은 가 봤대?
 
-062. DAN: I don't know, because she doesn't talk about herself, she talks about boilers.
+062. DAN: I don't know. She doesn't talk about herself. She talks about boilers.
     댄: 모르겠어. 자기 얘기를 안 해. 보일러 얘기만 하지.
 
 063. ELENA: Then ask her gently, not like a lawyer but like a friend, because people her age who stop eating and hold their side need to see a doctor soon.
@@ -212,11 +212,11 @@
 066. ELENA: I'm coming. Dan, stay, or come, but just don't talk.
     엘레나: 갈게요. 댄, 여기 있든지 따라오든지 해. 말만 하지 마.
 
-067. ALVARADO: No, no, no, I'm okay, I'm okay, but I have to go, because they'll steal my bike.
-    알바라도: 아니, 아니, 아니, 괜찮아요, 괜찮아요. 가야 돼요. 자전거 훔쳐 갈 거예요.
+067. ALVARADO: No, no, no, I'm okay, I'm okay, but I have to go, or they'll steal my bike.
+    알바라도: 아니, 아니, 아니, 괜찮아요, 괜찮아요. 가야 돼요. 안 그러면 자전거 훔쳐 가요.
 
-068. ELENA: Sir, I'm Dr. Reardon, so look at me. What's your name? Just your first name is fine.
-    엘레나: 저는 레이든 의사예요. 저 보세요. 이름이 뭐예요? 이름만이면 돼요.
+068. ELENA: Sir, I'm Dr. Reardon. Look at me. What's your name? Just your first name is fine.
+    엘레나: 저는 의사 레이든이에요. 저 보세요. 이름이 뭐예요? 이름만이면 돼요.
 
 069. ALVARADO: Why do you want it? Are you the police?
     알바라도: 왜요? 경찰이에요?
@@ -230,10 +230,10 @@
 072. ELENA: Wilmer, good. Dolores, get an X-ray for the left forearm and something for the pain. Wilmer, does anything else hurt, like your head or your stomach?
     엘레나: 윌메르, 좋아요. 돌로레스, 왼쪽 팔뚝 엑스레이랑 진통제 부탁해요. 윌메르, 다른 데 아픈 데 있어요? 머리나 배는요?
 
-073. ALVARADO: My ribs hurt a little, because the car didn't stop.
+073. ALVARADO: My ribs hurt a little. The car didn't stop.
     알바라도: 갈비뼈가 좀 아파요. 차가 안 멈췄어요.
 
-074. ELENA: We'll check your ribs. Wilmer, I know the bill is what you're worried about, but this hospital doesn't turn anybody away, because there's charity care and Emergency Medicaid, and a social worker will explain.
+074. ELENA: We'll check your ribs. Wilmer, I know the bill is what you're worried about, but this hospital doesn't turn anybody away. There's charity care and Emergency Medicaid, and a social worker will explain.
     엘레나: 갈비뼈도 볼게요. 윌메르, 병원비 걱정하는 거 알아요. 근데 이 병원은 아무도 돌려보내지 않아요. 자선 진료도 있고 응급 메디케이드도 있어요. 사회복지사가 설명해 줄 거예요.
 
 075. DAN: What's Emergency Medicaid, exactly?
@@ -251,11 +251,11 @@
 079. ALVARADO: A lawyer? Can I ask him something while I wait?
     알바라도: 변호사요? 기다리는 동안 뭐 좀 물어봐도 돼요?
 
-080. ELENA: Ask him anything, because he loves questions. Dan, don't move his arm.
+080. ELENA: Ask him anything. He loves questions. Dan, don't move his arm.
     엘레나: 뭐든 물어봐요. 질문 좋아해요. 댄, 팔은 건드리지 마.
 
-081. ALVARADO: It's the restaurant where I deliver, because they don't pay me for two months. They say the app pays me, and the app says the restaurant pays me, so nobody pays me.
-    알바라도: 제가 배달하는 식당이요. 두 달째 돈을 안 줘요. 식당은 앱이 준대요. 앱은 식당이 준대요. 아무도 안 줘요.
+081. ALVARADO: It's about the restaurant where I deliver. They haven't paid me for two months. They say the app pays me, and the app says the restaurant pays me, so nobody pays me.
+    알바라도: 제가 배달하는 식당 얘기예요. 두 달째 돈을 안 줘요. 식당은 앱이 준대요. 앱은 식당이 준대요. 그래서 아무도 안 줘요.
 
 082. DAN: How much do they owe you, Wilmer, roughly, from memory?
     댄: 얼마나 밀렸어요, 윌메르? 기억나는 대로 대충요.
@@ -269,7 +269,7 @@
 085. ALVARADO: The screen is broken from the car, but it works.
     알바라도: 차 때문에 화면은 깨졌는데 돼요.
 
-086. DAN: Here's my card from the Abernathy Center. Call on Tuesday and ask for June, because she'll help you, and her mother went through the same thing. And we return every call, every one.
+086. DAN: Here's my card from the Abernathy Center. Call on Tuesday and ask for June. She'll help you, and her mother went through the same thing. And we return every call, every one.
     댄: 제 명함이에요. 애버내시 센터. 화요일에 전화해서 준을 찾으세요. 도와줄 거예요. 그 사람 어머니도 똑같은 일을 겪었거든요. 그리고 저희는 모든 전화에 답해요. 하나도 빠짐없이.
 
 087. ALVARADO: You return every single one?
@@ -278,10 +278,10 @@
 088. DAN: It's a rule, and my boss would fire me if I broke it.
     댄: 규칙이에요. 어기면 상사가 절 자를 거예요.
 
-089. ELENA: The X-ray's ready, Wilmer, and it's a clean break, so we'll set it and cast it. It's six weeks, so no bike for six weeks.
-    엘레나: 엑스레이 나왔어요, 윌메르. 깔끔하게 부러졌어요. 맞추고 깁스할 거예요. 6주예요. 6주 동안 자전거 안 돼요.
+089. ELENA: The X-ray's ready, Wilmer. It's a clean break, so we'll set it and put it in a cast. That means no bike for six weeks.
+    엘레나: 엑스레이 나왔어요, 윌메르. 깔끔하게 부러졌어요. 맞추고 깁스할 거예요. 6주 동안 자전거 안 돼요.
 
-090. ALVARADO: Six weeks? I can't, because how do I pay rent?
+090. ALVARADO: Six weeks? I can't. How do I pay rent?
     알바라도: 6주요? 안 돼요. 월세는 어떻게 내요?
 
 091. ELENA: Talk to the social worker. And talk to June on Tuesday. And Wilmer? Thank you for telling me your name.
@@ -293,10 +293,10 @@
 093. ELENA: At what, exactly?
     엘레나: 뭘, 정확히?
 
-094. DAN: At getting a scared man to tell you his name in under a minute. It took me four months with Luis Ocasio.
-    댄: 겁먹은 사람한테서 1분 안에 이름 알아내는 거. 난 루이스 오카시오한테 넉 달 걸렸어.
+094. DAN: At getting a scared man to tell you his name in under a minute. Frank needed four months and a lot of coffee just to say hello to Tasha Greene.
+    댄: 겁먹은 사람한테서 1분 안에 이름 알아내는 거. 프랭크는 타샤 그린한테 인사 한마디 하는 데 넉 달이랑 커피 잔뜩 들었어.
 
-095. ELENA: I don't have four months, because I have about ninety seconds before he walks out with a broken arm. That's the whole ER: ninety seconds to make someone trust you.
+095. ELENA: I don't have four months. I have about ninety seconds before he walks out with a broken arm. That's the whole ER: ninety seconds to make someone trust you.
     엘레나: 난 넉 달이 없어. 부러진 팔로 걸어 나가기 전까지 90초쯤 있지. 그게 응급실 전부야. 누군가 날 믿게 만드는 90초.
 
 096. DAN: Can you teach me? The ninety-second version, I mean.
@@ -311,7 +311,7 @@
 099. ELENA: Ruth has more time than I do. Dolores, who's next?
     엘레나: 루스는 나보다 시간이 많잖아. 돌로레스, 다음 누구예요?
 
-100. DOLORES: There's a seventy-year-old with chest pain in hallway eighteen and a kid with a fever in nineteen, and bed four wants to know when he's going upstairs, because he's been here thirty-one hours.
+100. DOLORES: There's a seventy-year-old with chest pain in hallway eighteen and a kid with a fever in nineteen. Bed four wants to know when he's going upstairs. He's been here thirty-one hours.
     돌로레스: 복도 18번에 흉통 있는 일흔 살 환자, 19번에 열나는 아이. 4번 침대는 언제 위층 올라가냐고 물어요. 여기 31시간째예요.
 
 101. ELENA: Tell bed four I'm sorry, and tell him the truth, that there's no bed, and that I'll come see him myself at two.
@@ -320,7 +320,7 @@
 102. DAN: Thirty-one hours in a hallway on a stretcher, thirty-one.
     댄: 복도 들것에서 31시간. 31시간이라니.
 
-103. ELENA: Last month, a woman was here for fifty-two hours, because she had a stroke on Saturday and got a room on Monday, and she kept apologizing to us for being in the way.
+103. ELENA: Last month, a woman was here for fifty-two hours. She had a stroke on Saturday and got a room on Monday, and she kept apologizing to us for being in the way.
     엘레나: 지난달엔 어떤 여자분이 52시간 있었어. 토요일에 뇌졸중이 왔는데 월요일에 병실을 받았지. 그분은 방해가 돼서 미안하다고 계속 우리한테 사과했어.
 
 104. DAN: Why doesn't somebody fix this? Somebody with actual power?
@@ -338,10 +338,10 @@
 108. DAN: You should say that somewhere out loud, where people can hear.
     댄: 그 말 어딘가에서 크게 해야 해. 사람들이 들을 수 있는 데서.
 
-109. ELENA: I'm saying it to you, and that's enough for tonight. Go home, because it's almost one.
+109. ELENA: I'm saying it to you, and that's enough for tonight. Go home. It's almost one.
     엘레나: 당신한테 말하잖아. 오늘 밤은 그걸로 충분해. 집에 가. 거의 한 시야.
 
-110. DAN: I'll wait, because Dolores said your break is at three.
+110. DAN: I'll wait. Dolores said your break is at three.
     댄: 기다릴게. 돌로레스가 당신 세 시에 쉰다던데.
 
 111. ELENA: Dolores talks way too much.
@@ -362,8 +362,8 @@
 116. DAN: The Cuban place on Amsterdam. You told me I'd be at Legal Aid in five years.
     댄: 암스테르담 애비뉴의 쿠바 식당. 당신이 나 5년 뒤면 리걸 에이드에 있을 거라고 했지.
 
-117. ELENA: You did say that, and I just remembered it. You were only off by ten years.
-    엘레나: 당신이 그랬어. 방금 기억났어. 10년밖에 안 틀렸네.
+117. ELENA: I did say that, and I'd forgotten until just now. I was only off by ten years.
+    엘레나: 내가 그랬지. 방금 기억났어. 10년밖에 안 틀렸네.
 
 118. DAN: Elena, about the thing you said tonight, being tired in a way sleep doesn't fix: what would fix it?
     댄: 엘레나, 오늘 밤 한 말 있잖아. 잠으로 안 풀리는 피곤함. 뭐가 그걸 고쳐 줄까?
@@ -380,13 +380,13 @@
 122. DAN: Ruth's rule one says every call gets returned the same day.
     댄: 루스 규칙 하나는 모든 전화를 그날 안에 다시 거는 건데.
 
-123. ELENA: Ruth's rule one can return it Monday, because that's my rule one. Do you accept?
-    엘레나: 루스 규칙 하나는 월요일에 답하면 돼. 그게 내 규칙 하나야. 받아들일래?
+123. ELENA: Ruth's rule one can wait until Monday. That's my rule one. Do you accept?
+    엘레나: 루스 규칙 하나는 월요일까지 기다려도 돼. 그게 내 규칙 하나야. 받아들일래?
 
-124. DAN: Let me say it plain: Sundays are yours, ours, and I accept, in writing, if you want.
-    댄: 쉽게 말할게. 일요일은 당신 거야. 우리 거. 받아들일게. 원하면 서면으로.
+124. DAN: Let me say it plain: Sundays are ours, and I accept. In writing, if you want.
+    댄: 쉽게 말할게. 일요일은 우리 거야. 받아들일게. 원하면 서면으로.
 
-125. ELENA: Put it on a sticky note, like Aisha's, because I want it on the refrigerator, next to your father's rule.
+125. ELENA: Put it on a sticky note, like Aisha does. I want it on the refrigerator, next to your father's rule.
     엘레나: 포스트잇에 써. 아이샤처럼. 냉장고에 붙이고 싶어. 아버님 규칙 옆에.
 
 126. DAN: But that's my mother's refrigerator, not ours.
@@ -410,7 +410,7 @@
 132. DAN: What do you mean by that, Elena? Tell me plainly.
     댄: 그게 무슨 뜻이야, 엘레나? 솔직하게 말해 줘.
 
-133. ELENA: I mean that I'm a doctor and I'm scared for your friend, but that's all I'll say, because I'm not her doctor.
+133. ELENA: I mean that I'm a doctor and I'm scared for your friend. But that's all I'll say, since I'm not her doctor.
     엘레나: 내가 의사인데 당신 친구가 걱정된다는 뜻이야. 그 이상은 말 안 할게. 그 사람 주치의가 아니니까.
 
 134. DAN: She's more than my friend. She's the reason I have a window.
@@ -419,10 +419,10 @@
 135. ELENA: Then take care of the person who gave you the window. That's what I'd want, if it were me.
     엘레나: 그럼 그 창문 준 사람을 챙겨. 나라면 그걸 원할 거야.
 
-136. DAN: Your phone's buzzing, so is that the ER?
+136. DAN: Your phone's buzzing. Is that the ER?
     댄: 전화 울린다. 응급실이야?
 
-137. ELENA: It's your phone, Dan. Not mine. It's three twelve in the morning. Who emails a lawyer at three twelve in the morning?
+137. ELENA: It's your phone, Dan, not mine. It's three twelve in the morning. Who emails a lawyer at three twelve in the morning?
     엘레나: 당신 폰이야, 댄. 내 거 말고. 새벽 3시 12분이야. 새벽 3시 12분에 누가 변호사한테 이메일을 보내?
 
 138. DAN: It's another lawyer, Nate Brody from the city: "Offer letter attached. Seven hundred and fifty thousand. Read paragraph six. Sorry for the hour, but my boss wanted it out tonight."
@@ -449,13 +449,13 @@
 145. ELENA: Is that legal? Can they really make him do that?
     엘레나: 그거 합법이야? 진짜 그 애한테 그걸 시킬 수 있어?
 
-146. DAN: It's legal to ask, because it's a contract, and if the family signs, it's binding. That's what an NDA is, a promise not to talk in exchange for money.
-    댄: 요구하는 건 합법이야. 계약이니까. 가족이 서명하면 구속력이 있어. 그게 NDA야. 돈 받고 말 안 하겠다는 약속.
+146. DAN: It's legal to ask. It's a contract, and if the family signs, it's binding. That's what an NDA is, a promise not to talk in exchange for money.
+    댄: 요구하는 건 합법이야. 계약이니까, 가족이 서명하면 구속력이 있어. 그게 NDA야. 돈 받고 말 안 하겠다는 약속.
 
 147. ELENA: And what are you going to tell them?
     엘레나: 그럼 그 가족한테 뭐라고 할 거야?
 
-148. DAN: I'll tell them the truth, the money and what it costs, because it's their decision, not mine, and not on a Sunday.
+148. DAN: I'll tell them the truth, the money and what it costs. It's their decision, not mine. And not on a Sunday.
     댄: 사실대로. 돈이랑, 그게 치르게 할 대가. 그 사람들 결정이지 내 결정이 아니야. 그리고 일요일엔 안 해.
 
 149. ELENA: Today is Saturday, Dan.
