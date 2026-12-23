@@ -111,8 +111,8 @@
 031. TONY: Probably a year before I admitted it. I'd stopped opening envelopes. I just put them in a flour bin, under an empty sack.
     토니: 인정하기 일 년 전쯤 알았을 겁니다. 우편 봉투를 안 뜯기 시작했어요. 밀가루 통 속, 빈 자루 밑에 그냥 넣어 뒀죠.
 
-032. GRACE: Carla sounds like a sharp woman. Didn't she ever wonder why the bills had stopped arriving at your house?
-    그레이스: 칼라 씨는 예리한 분 같은데요. 청구서가 집에 안 오는 걸 이상하게 여긴 적은 없었나요?
+032. GRACE: I understand your wife, Carla, is a sharp woman. Didn't she ever wonder why the bills had stopped arriving at your house?
+    그레이스: 아내 칼라 씨는 예리한 분이라고 들었는데요. 청구서가 집에 안 오는 걸 이상하게 여긴 적은 없었나요?
 
 033. TONY: Carla had done the books for the first five years, so I had to be careful. I told her she'd earned a rest, and I took them over, very sweetly.
     토니: 처음 오 년 동안 장부를 맡은 게 아내 칼라였으니 조심해야 했죠. 당신도 이제 쉴 때가 됐다면서 아주 다정하게 넘겨받았어요.
@@ -208,7 +208,7 @@
     토니: 결심이랄 게 없었어요. 교회에서 어떤 분이 딸 약혼식 음식을 부탁했는데, 거절하기도 전에 하겠다고 해 버렸죠.
 
 064. GRACE: And that led to the food cart.
-    그레이스: 그 일이 푸드 트럭, 그러니까 노점 수레로 이어졌군요.
+    그레이스: 그 일이 음식 노점 수레로 이어졌군요.
 
 065. TONY: A very small one. I sold sandwiches outside a bus station for two winters, and I wore a hat pulled low in case anyone recognized me.
     토니: 아주 작은 수레였죠. 버스 터미널 앞에서 두 번의 겨울 동안 샌드위치를 팔았는데, 누가 알아볼까 봐 모자를 푹 눌러썼어요.
@@ -304,8 +304,8 @@
 094. TONY: Was that all the time you need?
     토니: 저게 '필요한 만큼'인가요?
 
-095. GRACE: About nine days of it.
-    그레이스: 한 아흐레쯤 되네요.
+095. GRACE: About two weeks of it.
+    그레이스: 한 두 주 치쯤 되네요.
 
 096. TONY: You know, you've been hanging on to that thing like it's my flour bin. Sooner or later, you should tell somebody what's in it.
     토니: 그거 아까부터 제 밀가루 통처럼 꼭 끌어안고 계시네요. 언젠가는 누구한테 안에 뭐가 들었는지 말씀하셔야죠.
@@ -351,6 +351,6 @@
 | 형태 | 예문 | 턴 |
 |---|---|---|
 | have p.p. (지금까지의 경험·횟수) | Tony Russo has run two restaurants | 022 |
-| had p.p.-ing (과거의 어느 때까지 계속) | I'd spent three weeks trying to hold it together | 047 |
+| had p.p. + 기간 + -ing (과거의 어느 때까지 들인 시간) | I'd spent three weeks trying to hold it together | 047 |
 | had stopped + -ing | I'd stopped opening envelopes. | 031 |
 | must have p.p. (과거에 대한 확신) | I must have practiced that speech two hundred times. | 041 |

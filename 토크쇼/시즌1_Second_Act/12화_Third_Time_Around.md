@@ -24,7 +24,7 @@
     그레이스: 저거 월요일부터 고장이었어요. 고쳐 주면 내 주차 자리를 줄게요.
 
 004. JAE: I don't have a car. I sold it to pay for my second company.
-    재: 저 차 없어요. 두 번째 회사 빚 갚느라 팔았거든요.
+    재: 저 차 없어요. 두 번째 회사에 돈 대느라 팔았거든요.
 
 005. GRACE: Ah. Then you can have a very sincere handshake.
     그레이스: 아. 그럼 아주 진심 어린 악수를 드릴게요.

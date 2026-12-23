@@ -187,8 +187,8 @@
 057. BEN: Who's in the chairs?
     벤: 그 의자에는 누가 앉아 있나요?
 
-058. GRACE: People who would never be invited onto a program like this one. A retired mail carrier, a woman from the pharmacy, and a man who only wants to talk about his pigeons.
-    그레이스: 이런 프로그램에는 절대 초대받지 못할 분들이요. 은퇴한 집배원, 약국에서 만난 분, 그리고 비둘기 얘기만 하고 싶어 하는 남자분입니다.
+058. GRACE: People who would never be invited onto a program like this one. A retired school janitor, a woman from the pharmacy, and a man who only wants to talk about his pigeons.
+    그레이스: 이런 프로그램에는 절대 초대받지 못할 분들이요. 은퇴한 학교 수위, 약국에서 만난 분, 그리고 비둘기 얘기만 하고 싶어 하는 남자분입니다.
 
 059. BEN: No cameras?
     벤: 카메라는 없고요?

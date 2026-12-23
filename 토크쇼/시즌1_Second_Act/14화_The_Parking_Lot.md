@@ -136,7 +136,7 @@
 040. GRACE: I cried.
     그레이스: 제가 울었군요.
 
-041. LILY: For a long time, very quietly, so that I could keep reading. Then you fixed your eyes in the little mirror, got out of the car, and smiled at the man at the gate as if it was the best day of your life.
+041. LILY: For a long time, very quietly, so that I could keep reading. Then you fixed your eye makeup in the little mirror, got out of the car, and smiled at the man at the gate as if it was the best day of your life.
     릴리: 제가 책을 계속 읽을 수 있게, 오래, 아주 조용히요. 그러고는 작은 거울을 보며 눈가를 고치고, 차에서 내려서 인생 최고의 날인 것처럼 경비 아저씨한테 웃었어요.
 
 042. LILY: Twenty minutes later you were on a screen in the lobby, laughing with Ben. I watched you the whole hour, waiting for it to show.
@@ -185,7 +185,7 @@
     릴리: 남들한테는 그렇게 말했어요. 우리 엄마가 텔레비전에서 모르는 사람들이랑 운다고 학교에서 애들이 놀렸거든요.
 
 057. GRACE: You told me that was about your glasses.
-    그레이스: 안경 때문이라고 했었잖아요.
+    그레이스: 안경 때문이라고 했었잖아.
 
 058. LILY: I didn't want you to have one more thing in the parking lot.
     릴리: 엄마가 주차장에서 울 일이 하나 더 생기는 게 싫었어요.
@@ -277,7 +277,7 @@
     니나: 끝났어요. 아무도 움직이지 마세요. 카메라 팀도 잠깐 쉬어야 하고, 솔직히 저도요.
 
 087. LILY: Sorry, Nina. I had a much shorter version ready, with a funny story about sandwiches in it. Did I break your show?
-    릴리: 미안해요, 니나 언니. 샌드위치 얘기가 들어간 웃기고 훨씬 짧은 버전을 준비했었는데. 내가 방송 망쳤어?
+    릴리: 미안해요, 니나 언니. 샌드위치 얘기가 들어간 웃기고 훨씬 짧은 버전을 준비했었는데요. 제가 방송 망쳤어요?
 
 088. GRACE: Come here. Are you all right? Really?
     그레이스: 이리 와. 괜찮아? 정말로?
@@ -316,7 +316,7 @@
     그레이스: 꽃도, 옛날 영상도 필요 없다고 해. 평소 같은 방송 한 번이면 돼. 그리고 그 방송 진행은 벤한테 부탁할 거라고 전해.
 
 100. NINA: Ben's running it? Then where exactly are you planning to sit?
-    니나: 벤이 진행한다고요? 그럼 선배는 대체 어디에 앉으시려고요?
+    니나: 벤이 진행한다고요? 그럼 그레이스는 대체 어디에 앉으시려고요?
 
 ---
 

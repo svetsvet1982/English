@@ -29,8 +29,8 @@
 005. NINA: That sounds like a punishment.
     니나: 벌받는 것처럼 들리는데요.
 
-006. DIANE: I've been looking forward to it since April.
-    다이앤: 사월부터 손꼽아 기다렸어요.
+006. DIANE: I've been looking forward to it since January.
+    다이앤: 일월부터 손꼽아 기다렸어요.
 
 007. GRACE: Don't you take anybody with you?
     그레이스: 같이 갈 사람은 없으세요?
@@ -349,5 +349,5 @@
 |---|---|---|
 | Had you ever p.p. + before? | Had you ever traveled alone before the divorce? | 024 |
 | hadn't p.p. | I hadn't even been to the movies alone. | 025 |
-| have been -ing + since | I've been looking forward to it since April. | 006 |
+| have been -ing + since | I've been looking forward to it since January. | 006 |
 | will have p.p. (그때쯤이면 한 셈) | Then you'll have stood at a door. | 098 |

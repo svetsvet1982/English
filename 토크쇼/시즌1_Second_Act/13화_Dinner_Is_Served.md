@@ -315,8 +315,8 @@
 099. GRACE: I'm not good at it. There, I've said it. I've been talking to people for thirty years, and I'm not good at listening without a clock.
     그레이스: 나 이거 잘 못해요. 자, 말했어요. 삼십 년을 사람들과 얘기해 왔는데, 시계 없이 듣는 건 잘 못하더라고요.
 
-100. PETER: Good. Come on Saturday, then. That's what Mrs. Abbott would tell you, and I'd bring a cushion of your own.
-    피터: 좋습니다. 그럼 토요일에 가세요. 애벗 연출가라면 그렇게 말할 겁니다. 그리고 저라면 제 방석도 하나 챙기겠어요.
+100. PETER: Good. Go on Saturday, then. That's what Mrs. Abbott would tell you. And bring a cushion of your own.
+    피터: 좋습니다. 그럼 토요일에 가세요. 애벗 연출가라면 그렇게 말할 겁니다. 그리고 본인 방석도 챙겨 가세요.
 
 ---
 
@@ -347,7 +347,7 @@
 
 | 형태 | 예문 | 턴 |
 |---|---|---|
-| Have you ever + p.p. + before? | Had you ever experienced anything like that before? | 036 |
+| Had you ever + p.p. + before? | Had you ever experienced anything like that before? | 036 |
 | have p.p. + since (그 뒤로 계속) | Since then I've stopped believing that a mistake is the end of the scene. | 057 |
 | used to + 동사원형 (지금은 아닌 과거) | I used to think I was a confident man. | 043 |
 | had been -ing + for (과거까지 이어진 일) | A man of seventy had been avoiding dentists for years. | 065 |

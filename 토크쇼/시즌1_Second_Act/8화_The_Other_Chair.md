@@ -199,8 +199,8 @@
 061. GRACE: What happened after that week?
     그레이스: 그 일주일 뒤에는 어땠습니까?
 
-062. BEN: I stopped watching. On Thursday nights I used to take the dog out, and he became the fittest dog in the county.
-    벤: 방송을 끊었어요. 목요일 밤마다 개를 데리고 나갔는데, 덕분에 우리 개가 군에서 제일 튼튼한 개가 됐죠.
+062. BEN: I stopped watching. On Wednesday nights I used to take the dog out, and he became the fittest dog in the county.
+    벤: 방송을 끊었어요. 수요일 밤마다 개를 데리고 나갔는데, 덕분에 우리 개가 군에서 제일 튼튼한 개가 됐죠.
 
 063. GRACE: When did you start watching again?
     그레이스: 다시 보기 시작한 건 언제였습니까?
@@ -274,7 +274,7 @@
 ## ③ 방송 후
 
 086. NINA: We're off. The phones are lit up, and Mark's called twice. I'm going to go and not answer him somewhere else.
-    니나: 방송 나갔어요. 전화통에 불이 났고, 마크는 두 번 걸었어요. 저는 다른 데 가서 안 받고 있을게요.
+    니나: 방송 끝났어요. 전화통에 불이 났고, 마크는 두 번 걸었어요. 저는 다른 데 가서 안 받고 있을게요.
 
 087. BEN: I rehearsed something in the car, something long. Then I saw you, and all that came out was "I hope you've been well."
     벤: 차에서 긴 말을 연습했어. 그런데 당신을 보니까 나온 말이 "잘 지냈길 바라요"뿐이더라.
@@ -288,8 +288,8 @@
 090. GRACE: I wasn't well. I was busy. I've been very, very busy.
     그레이스: 잘 못 지냈어. 바빴지. 아주, 아주 바쁘게 지냈어.
 
-091. BEN: I didn't want to walk out on air and leave it there. Do you want me to go now, or shall I stay a bit?
-    벤: 방송에서 다 털어놓고 그대로 가 버리긴 싫어. 지금 갈까, 아니면 좀 더 있을까?
+091. BEN: I didn't want to just walk out the minute we were off air. Do you want me to go now, or shall I stay a bit?
+    벤: 방송 끝나자마자 그냥 나가 버리긴 싫었어. 지금 갈까, 아니면 좀 더 있을까?
 
 092. GRACE: Stay. That's the thing, isn't it? I can't stand it when people go and don't say anything.
     그레이스: 있어 줘. 바로 그거잖아. 난 사람들이 아무 말 없이 가 버리는 걸 못 견뎌.

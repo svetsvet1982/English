@@ -3,7 +3,7 @@
 ## Retired at Twenty-Five (스물다섯에 은퇴) — 이른 은퇴
 
 > **표기 전용 정보 (낭독하지 않음)**
-> - 서사 기능: 릴리와 가까워짐 · 마크의 기한까지 열흘
+> - 서사 기능: 릴리와 가까워짐 · 마크의 기한까지 아흐레
 > - 배경: 방송국 대기실(방송 30분 전) → 스튜디오(본방송) → 빈 스튜디오(방송 후)
 > - 등장인물: Grace Miller(52, 진행자), Kevin Ahn(29, 전 프로게이머, 현 고등학교 수학 교사), Lily Miller(24, Grace의 딸), Nina(프로듀서)
 > - 난이도: B1–B2 · 턴 수: 100 (대기실 20 · 본방송 65 · 방송 후 15)
@@ -68,8 +68,8 @@
 018. GRACE: You've never brought my glasses.
     그레이스: 네가 한 번도 안경을 가져다준 적이 없잖아.
 
-019. NINA: Grace, ten days, by the way. Mark's counting.
-    니나: 그레이스, 참고로 열흘 남았어요. 마크가 세고 있어요.
+019. NINA: Grace, nine days, by the way. Mark's counting.
+    니나: 그레이스, 참고로 아흐레 남았어요. 마크가 세고 있어요.
 
 020. NINA: And we're on in five. Lily, take the chair by camera two, and don't cheer.
     니나: 그리고 오 분 전이에요. 릴리, 이 번 카메라 옆 의자에 앉고, 환호하지 말아요.

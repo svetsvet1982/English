@@ -50,8 +50,8 @@
 012. ARTHUR: Go ahead. I ate a tuna sandwich on a mail route every day for thirty-eight years, mostly while being chased.
     아서: 드세요. 나는 삼십팔 년 동안 매일 배달 구역에서 참치 샌드위치를 먹었어요. 대개는 쫓기면서.
 
-013. NINA: One more thing, while your mouth's full. Mark's office has a suggestion for the eighteenth of next month, a radio teacher from Millbrook College.
-    니나: 입에 음식 있는 김에 하나만 더요. 마크 사무실에서 다음 달 십팔 일 손님을 추천했어요. 밀브룩 대학의 라디오 강사래요.
+013. NINA: One more thing, while your mouth's full. Mark's office has a suggestion for the sixth of next month, a radio teacher from Millbrook College.
+    니나: 입에 음식 있는 김에 하나만 더요. 마크 사무실에서 다음 달 육 일 손님을 추천했어요. 밀브룩 대학의 라디오 강사래요.
 
 014. GRACE: Fine.
     그레이스: 좋아.
@@ -331,7 +331,7 @@
 |---|---|---|---|
 | 1 | turn down | 거절하다 | 023 |
 | 2 | come up with | (생각·이야기를) 생각해 내다 | 033 |
-| 3 | run out of | ~이 바닥나다 | 051 |
+| 3 | run out of | ~이 바닥나다 | 050, 051 |
 | 4 | stick with | ~을 끝까지 붙들다 | 060 |
 | 5 | pass up | (기회를) 흘려보내다, 마다하다 | 064 |
 | 6 | look back on | ~을 돌아보다 | 076 |
