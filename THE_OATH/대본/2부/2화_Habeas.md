@@ -14,7 +14,7 @@
 
 ## 대본
 
-001. AISHA: I've never been inside a detention center before, Dan, because I've only ever read about them in files.
+001. AISHA: I've never been inside a detention center before, Dan. I've only ever read about them in files.
     아이샤: 저 구금 시설 안에 들어와 본 적 한 번도 없어요, 댄. 파일로만 읽어 봤거든요.
 
 002. DAN: It's quieter than you think, and that's the first thing that surprised me when I came here.
@@ -89,13 +89,13 @@
 025. DAN: Amara Diallo, because my boss has a rule that says clients have names.
     댄: 아마라 디알로. 제 상사한테 의뢰인에겐 이름이 있다는 규칙이 있거든요.
 
-026. AMARA: In seven months, nobody has said my name correctly, because here I am "Diallo, fourteen," and fourteen is my bed. Thank you, and please say it again.
+026. AMARA: In seven months, nobody has said my name correctly. Here I am "Diallo, fourteen," and fourteen is my bed. Thank you, and please say it again.
     아마라: 7개월 동안 아무도 내 이름을 제대로 부른 적이 없어요. 여기선 "디알로, 14번"이고, 14번은 내 침대예요. 고마워요. 다시 한번 말해 줘요.
 
 027. DAN: Amara.
     댄: 아마라.
 
-028. AMARA: Good, your English accent is terrible, but the name is correct.
+028. AMARA: Good. Your English accent is terrible, but the name is correct.
     아마라: 좋아요. 영어 발음은 끔찍하지만 이름은 맞아요.
 
 029. AISHA: You speak English very well. Can I ask where you learned?
@@ -116,8 +116,8 @@
 034. AMARA: Two weeks later, men came to the school at night in a car without plates, and I spent four days in a room. I will tell you about it, but not today.
     아마라: 2주 뒤에 번호판 없는 차를 탄 남자들이 밤에 학교로 왔어요. 그리고 나흘을 어떤 방에 있었어요. 얘기는 할게요, 오늘은 말고요.
 
-035. DAN: Not today is fine, because you decide when you're ready.
-    댄: 오늘 말고도 괜찮아요. 언제 할지는 당신이 정하는 거예요.
+035. DAN: Not today is fine. You decide when you're ready.
+    댄: 오늘 말고도 괜찮아요. 언제 할지는 아마라 씨가 정하는 거예요.
 
 036. AMARA: My cousin Fatoumata sent money, so I flew to Brazil and traveled north for two months by bus, by boat, and on my feet. In June, I reached the border in Texas.
     아마라: 사촌 파투마타가 돈을 보내 줘서 브라질로 날아갔고, 두 달 동안 버스로, 배로, 걸어서 북쪽으로 갔어요. 6월에 텍사스 국경에 도착했어요.
@@ -125,8 +125,8 @@
 037. AISHA: And you asked for asylum right there at the border, the moment you arrived?
     아이샤: 그리고 국경에서 바로 망명 신청을 했어요? 도착하자마자?
 
-038. AMARA: I walked to the officer and said, "I am asking for protection," in English, like a lesson. Then they kept me nine days in a cold room.
-    아마라: 경관한테 걸어가서 "보호를 요청합니다."라고 했어요. 영어로, 수업처럼요. 그러고 나서 추운 방에 9일 동안 있었어요.
+038. AMARA: I walked to the officer and said, "I am asking for protection," in English, like a lesson. Then they kept me in a cold room for nine days.
+    아마라: 경관한테 걸어가서 "보호를 요청합니다."라고 했어요. 영어로, 수업처럼요. 그러고 나서 9일 동안 추운 방에 갇혀 있었어요.
 
 039. DAN: Did you have an interview? Someone asking if you were afraid to go home?
     댄: 면담은 하셨어요? 고향에 돌아가는 게 두려운지 묻는 거요?
@@ -135,31 +135,31 @@
     아마라: 7월에 화상으로요. 심사관이 내가 통과했대요. "신빙성 있는 공포"가 있다고요. 도서관에서 "credible"을 찾아봤는데, 나를 믿는다는 뜻이에요.
 
 041. DAN: It means they believe you enough to let you ask, and that's the first door.
-    댄: 당신이 신청할 수 있을 만큼은 믿는다는 뜻이에요. 그게 첫 번째 문이고요.
+    댄: 아마라 씨가 신청은 할 수 있을 만큼은 믿는다는 뜻이에요. 그게 첫 번째 문이고요.
 
 042. AMARA: Then why am I still here? I asked for a bond hearing three times, and every time the judge said she had no power.
     아마라: 그럼 나는 왜 아직 여기 있어요? 보석 심리를 세 번 신청했는데, 판사는 매번 자기한테 권한이 없다고 했어요.
 
 043. DAN: She was probably telling the truth. Because you asked for asylum at the border, the law treats you as someone who never entered. Under that law, they say your detention is mandatory.
-    댄: 아마 사실을 말했을 거예요. 국경에서 망명을 신청하셨기 때문에, 법은 당신을 입국한 적 없는 사람으로 봐요. 그 법에 따르면 구금이 의무라고 하죠.
+    댄: 아마 사실을 말했을 거예요. 국경에서 망명을 신청하셨기 때문에, 법은 아마라 씨를 입국한 적 없는 사람으로 봐요. 그 법에 따르면 구금이 의무라고 하죠.
 
 044. AMARA: Mandatory, like homework?
     아마라: 의무라고요? 숙제처럼?
 
-045. DAN: Like homework that never ends. But there's an older rule, because the Constitution says nobody can lose their liberty without due process, which means fair procedure and a real chance to be heard.
-    댄: 끝나지 않는 숙제처럼요. 근데 더 오래된 규칙이 있어요. 헌법은 적법 절차 없이는 누구도 자유를 잃지 않는다고 해요. 공정한 절차, 진짜로 말할 기회라는 뜻이에요.
+045. DAN: Like homework that never ends. But there's an older rule. The Constitution says nobody can lose their liberty without due process, which means fair procedure and a real chance to be heard.
+    댄: 끝나지 않는 숙제처럼요. 근데 더 오래된 규칙이 있어요. 헌법은 적법 절차 없이는 누구도 자유를 빼앗기지 않는다고 해요. 공정한 절차, 그리고 진짜로 말할 기회라는 뜻이에요.
 
 046. AISHA: Seven months without one hearing isn't fair, and many courts in New York have already said so.
     아이샤: 심리 한 번 없이 7개월은 공정하지 않아요. 뉴욕의 많은 법원이 이미 그렇게 말했고요.
 
-047. AMARA: So what will you do? Promise me I will go out, because my cousin has a bed for me on Morris Avenue.
+047. AMARA: So what will you do? Promise me I will go out. My cousin has a bed ready for me on Morris Avenue.
     아마라: 그래서 뭘 할 건데요? 나간다고 약속해 줘요. 사촌이 모리스 애비뉴에 내 침대를 마련해 놨어요.
 
 048. DAN: I can't promise you a result, but here's what I can promise: a habeas petition in federal court this week.
     댄: 결과는 약속 못 드려요. 근데 약속할 수 있는 건 이거예요. 이번 주 안에 연방법원에 인신보호 청원을 내는 거요.
 
-049. AMARA: You are a strange lawyer, because the lawyers on television promise everything.
-    아마라: 당신 이상한 변호사네요. 텔레비전 변호사들은 뭐든 약속하는데.
+049. AMARA: You are a strange lawyer. The lawyers on television promise everything.
+    아마라: 이상한 변호사네요. 텔레비전 변호사들은 뭐든 약속하는데.
 
 050. DAN: TV lawyers don't work for Ruth Abernathy. I have one more question for you: is there a night nurse here now?
     댄: TV 변호사들은 루스 애버내시 밑에서 일 안 하거든요. 하나만 더 여쭤볼게요. 지금 여기 야간 간호사 있어요?
@@ -167,14 +167,14 @@
 051. AMARA: Since Christmas, yes, a tall woman named Gloria, but before Christmas, never. The women say it's because a young man died here. Is that true?
     아마라: 크리스마스부터는 있어요. 글로리아라는 키 큰 여자요. 크리스마스 전엔 한 번도 없었어요. 여자들 말로는 여기서 젊은 남자가 죽어서 그렇대요. 사실이에요?
 
-052. DAN: That part is public, so yes, and his name was Mateo.
-    댄: 그 부분은 공개된 사실이에요. 네. 그 사람 이름은 마테오였어요.
+052. DAN: That part is public, so yes. His name was Mateo.
+    댄: 그건 공개된 사실이니까, 네. 이름은 마테오였어요.
 
 053. ZOE: Why are there two hundred pages on our kitchen table? It's eleven at night. Mom's at work, and you're making a book.
     조이: 왜 우리 부엌 식탁에 2백 장이 있어? 밤 열한 시야. 엄마는 일하러 갔고, 아빠는 책을 만들고 있어.
 
-054. DAN: It's not a book, it's a habeas petition. Aisha's on the laptop and I'm on the legal pad, because we file tomorrow.
-    댄: 책 아니야, 인신보호 청원서야. 아이샤는 노트북 맡고 아빠는 리걸 패드 맡았어. 내일 제출하거든.
+054. DAN: It's not a book. It's a habeas petition, and we file it tomorrow. Aisha's on the laptop, and I'm on the legal pad.
+    댄: 책 아니야. 인신보호 청원서야. 내일 제출해. 아이샤는 노트북 맡고 아빠는 리걸 패드 맡았어.
 
 055. AISHA: Hi, Zoe, and sorry for invading your kitchen, but the office closes at six because of the heat.
     아이샤: 안녕, 조이. 부엌 쳐들어와서 미안해. 사무실이 난방 때문에 여섯 시에 닫거든.
@@ -191,7 +191,7 @@
 059. AISHA: Well, that was fast.
     아이샤: 와, 빠르네.
 
-060. ZOE: Who is she, though? It says "petitioner" fourteen times on page one, because I counted.
+060. ZOE: Who is she, though? It says "petitioner" fourteen times on page one. I counted.
     조이: 근데 그 사람이 누군데? 1쪽에 "청원인"이 열네 번 나와. 내가 세 봤어.
 
 061. DAN: That's how we wrote them at the firm, formal and careful and sixty pages long.
@@ -200,8 +200,8 @@
 062. ZOE: Do judges actually like being bored, or is that just a lawyer thing?
     조이: 판사들은 진짜 지루한 걸 좋아해? 아니면 그냥 변호사들 취향이야?
 
-063. AISHA: She's not wrong, because Ruth said the same thing this afternoon: "Fifteen pages, her name in the first sentence, and her story in the first paragraph."
-    아이샤: 틀린 말 아니에요. 루스도 오늘 오후에 똑같이 말했어요. "15쪽. 첫 문장에 그녀 이름. 첫 문단에 그녀 이야기."
+063. AISHA: She's not wrong. Ruth said the same thing this afternoon: "Fifteen pages, her name in the first sentence, and her story in the first paragraph."
+    아이샤: 틀린 말 아니에요. 루스도 오늘 오후에 똑같이 말했어요. "15쪽, 첫 문장에 이름, 첫 문단에 사연."
 
 064. DAN: Ruth says I write like a man who's paid by the word, which, to be fair, I was.
     댄: 루스는 내가 단어 수로 돈 받는 사람처럼 쓴대. 뭐, 공정하게 말하면 실제로 그랬지.
@@ -216,7 +216,7 @@
     루스: 고마워, 조이. 댄, 네 딸이 이제 이 사건 선임 변호사야. 다시 시작해. 원하는 걸 말하기 전에 아마라가 누군지부터 판사한테 말해.
 
 068. DAN: Okay, how about this? "Amara Diallo taught English to teenagers in Guinea for eight years. She has been locked in a cell in Orange County for seven months, and no judge has ever asked why."
-    댄: 좋아요, 이건 어때요? "아마라 디알로는 기니에서 8년간 십대들에게 영어를 가르쳤다. 그녀는 7개월째 오렌지 카운티의 감방에 갇혀 있고, 어떤 판사도 그 이유를 묻지 않았다."
+    댄: 좋아요, 이건 어때요? "아마라 디알로는 기니에서 8년간 십대들에게 영어를 가르쳤다. 7개월째 오렌지 카운티의 감방에 갇혀 있지만, 어떤 판사도 이유를 묻지 않았다."
 
 069. ZOE: Okay, I'd read that, and I'd actually want to read the next sentence.
     조이: 오케이, 그건 읽겠다. 다음 문장도 진짜 읽고 싶어.
@@ -251,13 +251,13 @@
 079. ZOE: Okay, that's an answer, Dad, and it's actually a real answer for once.
     조이: 오케이, 그건 대답이네, 아빠. 이번엔 진짜 대답이야.
 
-080. DAN: Write it down, because I don't get many of those from you.
+080. DAN: Write that down. I don't get many of those from you.
     댄: 적어 둬. 너한테 그런 말 듣는 일 별로 없으니까.
 
-081. RUTH: I want fifteen pages by eight a.m. and a filing by noon. And Dan, delete every "notwithstanding," because I know you have at least three.
+081. RUTH: I want fifteen pages by eight a.m. and a filing by noon. And Dan, delete every "notwithstanding." I know you have at least three.
     루스: 아침 8시까지 15쪽, 정오까지 제출. 그리고 댄, "notwithstanding"은 다 지워. 최소 세 개는 있는 거 알아.
 
-082. AISHA: There are four, actually, because I counted.
+082. AISHA: There are four, actually. I counted.
     아이샤: 사실 네 개예요. 제가 셌어요.
 
 083. ZOE: This family really counts everything, even the bad words.
@@ -269,8 +269,8 @@
 085. BARTLETT: Yes, Your Honor, I'm Kyle Bartlett, Assistant United States Attorney, for the respondents.
     바틀렛: 네, 재판장님. 피청원인 측 연방 검사보 카일 바틀렛입니다.
 
-086. MARSH: And Mr. Reardon for the petitioner. I remember you, Mr. Reardon, because you argued a pharmaceutical case in this building last fall, and you had nine associates with you.
-    마시: 그리고 청원인 측 레이든 변호사. 기억나요, 레이든 변호사. 작년 가을에 이 건물에서 제약 사건 변론했죠. 어소시에이트를 아홉 명 데리고.
+086. MARSH: And Mr. Reardon for the petitioner. I remember you, Mr. Reardon. You argued a pharmaceutical case in this building last fall, with nine associates behind you.
+    마시: 그리고 청원인 측 레이든 변호사. 기억나요, 레이든 변호사. 작년 가을에 이 건물에서 제약 사건 변론했죠. 어소시에이트를 아홉 명 거느리고.
 
 087. DAN: I have one now, Your Honor. She's better than the nine.
     댄: 지금은 한 명입니다, 재판장님. 아홉 명보다 낫습니다.
@@ -282,7 +282,7 @@
     바틀렛: 재판장님, 청원인은 국경에서 망명을 신청한 입국 외국인입니다. 1225조에 따라 사건이 결정될 때까지 구금은 의무입니다. 의회가 그렇게 정했습니다.
 
 090. MARSH: And when exactly will her case be decided?
-    마시: 그럼 그녀 사건은 정확히 언제 결정되죠?
+    마시: 그럼 디알로 씨 사건은 정확히 언제 결정되죠?
 
 091. BARTLETT: Her merits hearing in immigration court is scheduled for November, Your Honor.
     바틀렛: 이민법원 본안 심리는 11월로 잡혀 있습니다, 재판장님.
@@ -299,8 +299,8 @@
 095. AISHA: She read the brief, Dan — she actually read our brief.
     아이샤: 판사가 서면을 읽었어요, 댄. 우리 서면을 진짜로 읽었어요.
 
-096. DAN: Quiet, and don't smile, because judges hate it when you smile.
-    댄: 조용히. 웃지 마요. 판사들은 웃는 거 싫어해요.
+096. DAN: Quiet. And don't smile — judges hate it when you smile.
+    댄: 조용히. 웃지도 마요. 판사들은 웃는 거 싫어해요.
 
 097. BARTLETT: Even if there's a limit, seven months isn't unreasonable, and she's a flight risk, with no status, no job, and no property.
     바틀렛: 설령 한계가 있다 해도 7개월은 불합리하지 않습니다. 그리고 도주 우려가 있습니다. 체류 자격도, 직업도, 재산도 없으니까요.
@@ -311,8 +311,8 @@
 099. DAN: Your Honor, prolonged detention without a hearing violates due process. Courts in this district have held that again and again, and the factors here all point the same way. First, the length—
     댄: 재판장님, 심리 없는 장기 구금은 적법 절차 위반입니다. 이 관할 법원들은 거듭 그렇게 판단했고, 이 사건의 요소들은 모두 같은 방향을 가리킵니다. 첫째, 기간이—
 
-100. MARSH: Mr. Reardon, I've read your brief, and it's very good. It's also short, which I appreciate, so tell me something that isn't in it.
-    마시: 레이든 변호사, 서면 읽었어요. 아주 좋아요. 짧기도 하고요, 그건 고맙네요. 그러니 거기 없는 얘기를 해 봐요.
+100. MARSH: Mr. Reardon, I've read your brief, and it's very good. It's also short, which I appreciate. So tell me something that isn't in it.
+    마시: 레이든 변호사, 서면 읽었어요. 아주 좋아요. 짧기도 해서 고맙고요. 그러니 거기 없는 얘기를 해 봐요.
 
 101. DAN: Something that's not in the brief, Your Honor?
     댄: 서면에 없는 얘기요, 재판장님?
@@ -321,7 +321,7 @@
     마시: 내가 그렇게 말했죠.
 
 103. DAN: Your Honor, Mr. Bartlett says she might run. When Ms. Diallo reached the border in June, she didn't run. She walked up to a federal officer and said, in English, "I am asking for protection."
-    댄: 재판장님, 바틀렛 검사는 그녀가 도망칠 수 있다고 합니다. 디알로 씨는 6월에 국경에 도착했을 때 도망치지 않았습니다. 연방 공무원에게 걸어가서 영어로 말했습니다. "보호를 요청합니다."
+    댄: 재판장님, 바틀렛 검사는 청원인이 도망칠 수 있다고 합니다. 디알로 씨는 6월에 국경에 도착했을 때 도망치지 않았습니다. 연방 공무원에게 걸어가서 영어로 말했습니다. "보호를 요청합니다."
 
 104. MARSH: Go on.
     마시: 계속하세요.
@@ -338,8 +338,8 @@
 108. MARSH: Exhibit E? Not one disciplinary report in seven months?
     마시: 증거 E요? 7개월 동안 징계 보고서가 한 건도 없다고요?
 
-109. DAN: Not one, Your Honor. She runs an English class in her unit on Tuesday nights, and the guards call her "the teacher," which is in the facility's own log.
-    댄: 한 건도 없습니다, 재판장님. 화요일 밤마다 자기 구역에서 영어 수업을 하고, 교도관들은 그녀를 "선생님"이라고 부릅니다. 시설 자체 일지에 있는 내용입니다.
+109. DAN: Not one, Your Honor. She runs an English class in her unit on Tuesday nights, and the guards call her "the teacher." That's in the facility's own log.
+    댄: 한 건도 없습니다, 재판장님. 화요일 밤마다 자기 구역에서 영어 수업을 하고, 교도관들은 청원인을 "선생님"이라고 부릅니다. 시설 자체 일지에 있는 내용입니다.
 
 110. MARSH: Mr. Bartlett, does the government dispute any of that?
     마시: 바틀렛 검사, 정부는 그중 다투는 게 있나요?
@@ -360,7 +360,7 @@
     마시: 청원을 인용합니다. 디알로 씨를 개별 심리 없이 7개월간 구금한 것은 수정헌법 제5조 적법 절차 조항에 위반된다고 판단합니다.
 
 116. MARSH: The government had the chance today to show, by clear and convincing evidence, that she's a danger or a flight risk. In plain English, very strong proof. It didn't come close.
-    마시: 정부는 오늘 명백하고 설득력 있는 증거로 그녀가 위험하거나 도주 우려가 있다는 걸 보여 줄 기회가 있었습니다. 쉽게 말해 아주 강력한 증거요. 근처에도 못 갔습니다.
+    마시: 정부는 오늘 명백하고 설득력 있는 증거로 청원인이 위험하거나 도주 우려가 있다는 걸 보여 줄 기회가 있었습니다. 쉽게 말해 아주 강력한 증거요. 근처에도 못 갔습니다.
 
 117. MARSH: She'll be released on a bond of fifteen hundred dollars, with conditions. She lives at her cousin's address, she reports to ICE as directed, and she attends every hearing in her case.
     마시: 1,500달러 보석금과 조건부로 석방합니다. 사촌의 주소지에 거주하고, 지시에 따라 이민세관단속국에 출석 보고하며, 자기 사건의 모든 심리에 참석합니다.
@@ -375,13 +375,13 @@
     바틀렛: 7일입니다, 재판장님.
 
 121. MARSH: She's waited seven months, so you can have until five o'clock tomorrow. If I don't hear from the Second Circuit by then, she goes home. Is there anything else?
-    마시: 그녀는 7개월을 기다렸어요. 내일 5시까지 드리죠. 그때까지 제2순회항소법원에서 연락이 없으면 그녀는 집에 갑니다. 다른 건 없나요?
+    마시: 디알로 씨는 7개월을 기다렸어요. 그러니 내일 5시까지 드리죠. 그때까지 제2순회항소법원에서 연락이 없으면 디알로 씨는 집에 갑니다. 다른 건 없나요?
 
 122. DAN: Nothing else, Your Honor, and thank you.
     댄: 없습니다, 재판장님. 감사합니다.
 
-123. MARSH: Don't thank me, Mr. Reardon, but thank whoever cut your brief to fifteen pages. We're adjourned.
-    마시: 저한테 고마워하지 말고, 서면을 15쪽으로 줄인 사람한테 고마워하세요, 레이든 변호사. 휴정합니다.
+123. MARSH: Don't thank me, Mr. Reardon. Thank whoever cut your brief to fifteen pages. We're adjourned.
+    마시: 저한테 고마워하지 마세요, 레이든 변호사. 서면을 15쪽으로 줄인 사람한테 고마워하세요. 휴정합니다.
 
 124. AISHA: Dan, we won, we actually won! Can I have feelings now? Is it after?
     아이샤: 댄, 이겼어요, 진짜 이겼어요! 이제 감정 가져도 돼요? 나중이 됐어요?
@@ -410,7 +410,7 @@
 132. AISHA: It's snowing harder, and it's almost six. Are you sure they'll let her out tonight?
     아이샤: 눈이 더 세게 와요. 거의 여섯 시인데요. 오늘 밤에 진짜 내보내 줄까요?
 
-133. DAN: The government didn't appeal and the bond was posted at two, so they have to let her out, but whether they do it fast is a different question.
+133. DAN: The government didn't appeal, and the bond was posted at two. They have to let her out. Whether they do it fast is a different question.
     댄: 정부는 항소 안 했고 보석금은 2시에 납부됐어요. 그러니 내보내야 해요. 빨리 내보내느냐는 다른 문제지만요.
 
 134. AISHA: Her cousin's been at the gate since four in sneakers, so I gave her hand warmers.
@@ -423,7 +423,7 @@
     아이샤: 엄마의 옛날 코트요. 그러셨어요. "1월에 코트 없이 감옥에서 걸어 나오는 사람은 없다. 내가 있는 한."
 
 137. DAN: Your mother keeps solving problems I didn't know we had.
-    댄: 너희 어머니는 우리한테 있는 줄도 몰랐던 문제를 계속 해결하시네.
+    댄: 아이샤 어머니는 우리한테 있는 줄도 몰랐던 문제를 계속 해결해 주시네요.
 
 138. AISHA: That's what thirty years of night shifts does to a person. Dan, look, the gate is opening.
     아이샤: 30년 야간 근무가 사람을 그렇게 만들어요. 댄, 봐요, 문이 열려요.
@@ -431,7 +431,7 @@
 139. AMARA: Is this real? Officer Duran walked me all the way to the door and said, "Good luck, teacher," and he has never said one word to me before.
     아마라: 이거 진짜예요? 두란 교도관이 문까지 나를 데려다주면서 "행운을 빌어요, 선생님." 했어요. 전에 나한테 한마디도 한 적 없는 사람이에요.
 
-140. DAN: It's real, Amara. This coat is from Aisha's mother, so put it on, because it's twenty degrees out here.
+140. DAN: It's real, Amara. This coat is from Aisha's mother. Put it on — it's twenty degrees out here.
     댄: 진짜예요, 아마라. 이 코트는 아이샤 어머니가 보내신 거예요. 입어요, 밖이 영하 7도예요.
 
 141. AMARA: It smells like a home. Fatoumata, look, it's a coat from an American mother!
@@ -444,16 +444,16 @@
     댄: 나중이 됐잖아요, 아이샤. 울어도 돼요.
 
 144. AMARA: Mr. Reardon, you did not promise, but you came. In my country, we say a person who keeps a small promise can carry a big one.
-    아마라: 레이든 씨, 당신은 약속하지 않았지만 왔어요. 우리나라에선 작은 약속을 지키는 사람은 큰 약속도 짊어질 수 있다고 해요.
+    아마라: 레이든 씨는 약속은 안 했지만 와 줬어요. 우리나라에선 작은 약속을 지키는 사람은 큰 약속도 짊어질 수 있다고 해요.
 
-145. DAN: The big one's still ahead, because your asylum hearing is in November, and we'll be ready for it. That one I can promise: work, not results.
-    댄: 큰 건 아직 남았어요. 망명 심리가 11월이고, 저희는 준비돼 있을 거예요. 그건 약속할 수 있어요. 결과 말고 일이요.
+145. DAN: The big one's still ahead. Your asylum hearing is in November, and we'll be ready for it. That one I can promise: work, not results.
+    댄: 큰 건 아직 남았어요. 망명 심리가 11월인데, 저희는 준비돼 있을 거예요. 그건 약속할 수 있어요. 결과 말고 일이요.
 
-146. AMARA: Work, not results — you sound like a teacher. Go home, Mr. Reardon, because it is cold, and your English accent is still terrible.
-    아마라: 결과 말고 일. 선생님 같네요. 집에 가요, 레이든 씨. 춥고, 당신 영어 발음은 여전히 끔찍하니까.
+146. AMARA: Work, not results — you sound like a teacher. Go home, Mr. Reardon. It is cold, and your English accent is still terrible.
+    아마라: 결과 말고 일. 선생님 같네요. 집에 가요, 레이든 씨. 춥고, 영어 발음은 여전히 끔찍하니까요.
 
-147. DAN: That's Kevin, my brother, so hold on. Kev? I'm standing in a parking lot in Orange County in the snow.
-    댄: 케빈이에요, 제 동생. 잠깐만요. 케브? 나 지금 오렌지 카운티 주차장에 서 있어, 눈 맞으면서.
+147. DAN: That's my brother Kevin. Hold on a second. Kev? I'm standing in a parking lot in Orange County in the snow.
+    댄: 제 동생 케빈이에요. 잠깐만요. 케브? 나 지금 오렌지 카운티 주차장에 서 있어, 눈 맞으면서.
 
 148. KEVIN: Of course you are. Listen, Danny, Ma says you need somebody to find a witness for your prison guy, a woman from 2011.
     케빈: 당연히 그러겠지. 들어 봐, 형. 엄마가 그러는데 형 교도소 사건 때문에 증인 찾을 사람이 필요하다며. 2011년 그 여자.
@@ -461,7 +461,7 @@
 149. DAN: Her name is Tasha Greene, and I need a good investigator, but we can't pay much.
     댄: 타샤 그린이야. 좋은 조사관이 필요한데, 돈은 많이 못 줘.
 
-150. KEVIN: I know a guy who's retired, grumpy, and hates lawyers. His name's Frank DeLuca, and he was my first sergeant. He fishes off City Island, and he said he'll meet you, so bring bait.
+150. KEVIN: I know a guy who's retired, grumpy, and hates lawyers. His name's Frank DeLuca, and he was my first sergeant. He fishes off City Island, and he said he'd meet you, so bring bait.
     케빈: 아는 사람 있어. 은퇴했고, 성질 나쁘고, 변호사 싫어해. 프랭크 데루카, 내 첫 경사님이었어. 시티 아일랜드에서 낚시하는데 형 만나 준대. 미끼 챙겨 와.
 
 ---
