@@ -7,7 +7,7 @@
 > - 배경: 캐피톨 힐 로우하우스 계단, 카르멘과의 전화(2033년 7월 12일 화 밤 10시 40분) → 백악관 웨스트 윙 루스벨트 룸 대기(10월 5일 수 오전 10시 30분) → 오벌 오피스, 서명식(오전 11시) → 라파예트 공원 벤치(정오). 가을.
 > - 등장인물: Dan, Carmen Ortiz, Denise Carter, Aisha, June, Ben, Frank, Hank Pruitt, Rep. Carlos Mendez, Eli Ward, President William Harlan(현직 대통령, 새 단역), Grace Whitaker-Lin(백악관 입법 담당 보좌관, 새 단역), Elena(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "sign into law", "signing ceremony", "the Oval Office", "the Resolute desk", "enacted", "effective date", "a signing pen", "I don't accept it. I don't reject it.", "statute of limitations", "Mateo Ortiz."
+> - 이번 화의 핵심 표현: "sign into law", "signing ceremony", "the Oval Office", "the Resolute desk", "my permission in writing", "be suspended", "a signing pen", "I don't accept it. I don't reject it.", "statute of limitations", "Mateo Ortiz."
 > - 복선/연결: 8화 64대 36·밴스의 9월 약속·하를런의 펜 · 6부 카르멘 신발 상자·"받아들이지도 거절하지도" · 7부 10화 "마테오 이름만 말하고 멈춰라" · 7부 10화 홀러웨이 공소시효 2036년 6월 · 10화 샘
 
 ---
