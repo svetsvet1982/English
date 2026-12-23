@@ -7,7 +7,7 @@
 > - 배경: 퀸즈에서 맨해튼으로 가는 차 안(저녁 7시 20분) → 이스트 74번가 하워드의 타운하우스, 응접실 칵테일(저녁 8시) → 식당, 하워드의 건배사(밤 9시 반) → 3층 테라스(밤 10시 15분) → 돌아가는 차 안(밤 11시 45분). 2026년 11월 12일 목요일.
 > - 등장인물: Dan, Elena, Howard, Victoria, Grant Holloway, Caroline Pemberton(파트너 스튜어트의 아내, 새 단역), Stuart Pemberton(세무 파트너, 새 단역), Aisha(문자)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "executive committee", "black tie", "rainmaker", "the face of the case", "a trap", "Your halo is showing.", "Hear, hear!", "out of place", "read the room", "I owe you one."
+> - 이번 화의 핵심 표현: "executive committee", "vote someone in", "the man of the hour", "the face of the case", "a trap", "Your halo is showing.", "Hear, hear!", "dress something up as", "I owe you one."
 > - 복선/연결: 경영위원회 조기 선출(아서 밴크로프트의 조기 은퇴) · 그랜트와 엘레나의 '원격진료' 설전(→15부 7화 감염병, 엘레나의 독자 행보) · 빅토리아의 경고와 "Your halo is showing." 첫 등장 · "the face"(→11부 4화 하워드의 편지: 댄을 지명한 진짜 이유) · 아이샤의 밤 11시 48분 문자(→1부 10화)
 
 ---
@@ -24,7 +24,7 @@
     엘레나: 페기가 '74번가 저택'이라고 불렀어. 그게 이름이지. 우리 집은 이름이 없어. 우리 집엔 고장 난 빗물받이가 있지.
 
 004. DAN: You look beautiful, El, and your sister has very good taste.
-    댄: 예뻐, 엘. 처제 안목이 정말 좋네.
+    댄: 예뻐, 엘. 처형 안목이 정말 좋네.
 
 005. ELENA: My sister has good taste and a smaller waist. I came straight from a twelve-hour shift. If anyone asks me what I do, I'm going to say "I just put a tube in a man's chest," and I'm not going to apologize.
     엘레나: 언니는 안목도 좋고 허리도 가늘어. 난 열두 시간 근무 끝나고 바로 왔어. 누가 무슨 일 하냐고 물으면 "방금 어떤 남자 가슴에 관 꽂고 왔어요"라고 할 거고, 사과 안 할 거야.
@@ -35,13 +35,13 @@
 007. ELENA: Who's Caroline Pemberton?
     엘레나: 캐럴라인 펨버턴이 누군데?
 
-008. DAN: She's Stuart's wife, and Stuart does tax while Caroline does opinions. She once asked me if Astoria was "near the airport" in the same tone people use for a disease.
-    댄: 스튜어트 부인이야. 스튜어트는 세금을 하고, 캐롤라인은 의견을 하지. 한번은 애스토리아가 '공항 근처'냐고 묻더라. 사람들이 병 얘기할 때 쓰는 말투로.
+008. DAN: She's Stuart's wife. Stuart does tax, and Caroline does opinions. She once asked me if Astoria was "near the airport" in the same tone people use for a disease.
+    댄: 스튜어트 부인이야. 스튜어트는 세금을 하고, 캐럴라인은 의견을 하지. 한번은 애스토리아가 '공항 근처'냐고 묻더라. 사람들이 병 얘기할 때 쓰는 말투로.
 
-009. ELENA: Okay, so explain the dinner to me one more time, in English, not in Whitmore Crane.
-    엘레나: 좋아. 오늘 저녁 모임 한 번만 더 설명해 줘. 영어로. Whitmore Crane 말 말고.
+009. ELENA: Okay, then explain the dinner to me one more time, in English, not in Whitmore Crane.
+    엘레나: 좋아. 그럼 오늘 저녁 모임 한 번만 더 설명해 줘. 영어로. Whitmore Crane 말 말고.
 
-010. DAN: The firm is run by an executive committee of nine partners, who decide who gets paid what, who gets hired, and who gets fired, so it's the government of the building.
+010. DAN: The firm is run by an executive committee of nine partners. They decide who gets paid what, who gets hired, and who gets fired. It's the government of the building.
     댄: 회사는 경영위원회가 운영해. 파트너 아홉 명. 누가 얼마 받을지, 누굴 뽑고 누굴 자를지 정하지. 이 건물의 정부야.
 
 011. ELENA: And you're in it now.
@@ -74,7 +74,7 @@
 020. DAN: You're a very suspicious woman, Dr. Reardon, and I love that about you.
     댄: 당신 참 의심 많은 여자야, 레이든 선생. 그래서 좋아.
 
-021. ELENA: I'm an emergency doctor, so everyone who walks in the door is lying about how much they drank. Is that the house?
+021. ELENA: I'm an emergency doctor. Everyone who walks in the door is lying about how much they drank. Is that the house?
     엘레나: 난 응급실 의사야. 문 열고 들어오는 사람은 다 술 얼마나 마셨는지 거짓말해. 저게 그 집이야?
 
 022. DAN: That's the house. The one with the lights on in every single window.
@@ -83,7 +83,7 @@
 023. ELENA: It has a doorman, a house with a doorman. Dan, the house has a man whose only job is to open the house.
     엘레나: 도어맨이 있어. 집에 도어맨이. 댄, 저 집엔 집 문 여는 게 유일한 일인 사람이 있어.
 
-024. DAN: It's two hours, so smile, eat the small food, and laugh at Howard's jokes, and then we go home and you can make fun of everything.
+024. DAN: It's two hours, so smile, eat the small food, and laugh at Howard's jokes. Then we go home and you can make fun of everything.
     댄: 두 시간이야. 웃고, 작은 음식 먹고, 하워드 농담에 웃어 줘. 그러고 집에 가서 다 놀려도 돼.
 
 025. ELENA: I'm going to make fun of everything in the car. I'm not waiting.
@@ -95,16 +95,16 @@
 027. ELENA: I'm an emergency physician at Elmhurst, and I just put a tube in a man's chest.
     엘레나: 엘름허스트 응급의학과 의사예요. 방금 어떤 남자 가슴에 관을 꽂고 왔어요.
 
-028. CAROLINE: Oh, how… vivid, and is that for a charity?
+028. CAROLINE: Oh, that's very… vivid. Is that for a charity?
     캐럴라인: 어머, 참… 생생하네요. 그거 자선 행사예요?
 
-029. ELENA: No, it's for his lungs, because they were collapsing.
+029. ELENA: No, it's for his lungs, which were collapsing on him.
     엘레나: 아니요, 폐 때문이에요. 쪼그라들고 있었거든요.
 
 030. STUART: Caroline, let the doctor have a drink. Dan, congratulations on seven to two, and I want you to know I was one of the seven.
-    스튜어트: 캐롤라인, 선생님 한잔하시게 둬. 댄, 축하해. 7 대 2. 나도 그 일곱 명 중 하나였다는 거 알아 둬.
+    스튜어트: 캐럴라인, 선생님 한잔하시게 둬. 댄, 축하해. 7 대 2. 나도 그 일곱 명 중 하나였다는 거 알아 둬.
 
-031. DAN: Thank you, Stuart, but everyone's been telling me they were one of the seven, so at this point I think there were about fourteen.
+031. DAN: Thank you, Stuart, but everyone's been telling me they were one of the seven. At this point, I think there were about fourteen.
     댄: 고마워요, 스튜어트. 근데 다들 자기가 그 일곱 중 하나래요. 이쯤 되면 열네 명쯤 됐나 봐요.
 
 032. STUART: That's how votes work in this firm. You win, and suddenly everyone voted for you. You lose, and nobody was in the room.
@@ -113,13 +113,13 @@
 033. CAROLINE: Elmhurst, is that in Queens somewhere, near the airport?
     캐럴라인: 엘름허스트요? 퀸즈 어디쯤이죠? 공항 근처?
 
-034. ELENA: It's near everything, because it's one of the busiest emergency rooms in the city, and people from a hundred and twenty countries walk through our doors.
+034. ELENA: It's near everything, since it's one of the busiest emergency rooms in the city. People from a hundred and twenty countries walk through our doors.
     엘레나: 모든 것 근처예요. 시내에서 제일 바쁜 응급실 중 하나거든요. 120개국 사람들이 우리 문으로 들어와요.
 
 035. CAROLINE: A hundred and twenty! How exhausting. I can barely handle the staff at our place in Southampton, and there are four of them.
     캐럴라인: 120개국이요! 얼마나 피곤할까. 전 사우샘프턴 별장 직원들도 겨우 감당하는데, 넷밖에 안 되거든요.
 
-036. ELENA: Four is a lot, and I'd need a tube for that.
+036. ELENA: Four is a lot. I'd need a tube for that.
     엘레나: 넷이면 많죠. 저라면 관이 필요하겠어요.
 
 037. DAN: El.
@@ -134,26 +134,26 @@
 040. DAN: I didn't know you'd be here tonight, Mr. Holloway.
     댄: 오늘 오시는 줄 몰랐습니다, 홀러웨이 씨.
 
-041. GRANT: Howard invited me, because your biggest client should be at your biggest night, he said. And this must be your wife.
+041. GRANT: Howard invited me, saying your biggest client should be at your biggest night. And this must be your wife.
     그랜트: 하워드가 초대했어요. 제일 큰 고객은 제일 큰 밤에 있어야 한다면서요. 그리고 이분이 부인이시군요.
 
-042. ELENA: I'm Elena Reardon, and it's nice to meet you, because I've heard your name.
+042. ELENA: I'm Elena Reardon, and it's nice to meet you. I've heard your name.
     엘레나: 엘레나 레이든이에요. 반가워요. 성함은 들었어요.
 
-043. GRANT: It's Dr. Reardon, I heard, in emergency medicine, so you must see the healthcare system at its worst.
+043. GRANT: It's Dr. Reardon, I heard, in emergency medicine. You must see the healthcare system at its worst.
     그랜트: 레이든 선생님이시라고 들었어요. 응급의학과. 의료 시스템의 최악을 보시겠네요.
 
-044. ELENA: I see people at their worst, and the system I see every day, at all hours.
+044. ELENA: I see people at their worst. The system I see every day, at all hours.
     엘레나: 전 최악의 상태인 사람들을 봐요. 시스템은 매일, 밤낮으로 보고요.
 
-045. GRANT: Then you'll appreciate this, because in my business we've moved to telehealth at night: a doctor on a screen, anywhere in the country, in seconds. It's the future of medicine.
+045. GRANT: Then you'll appreciate this. In my business, we've moved to telehealth at night: a doctor on a screen, anywhere in the country, in seconds. It's the future of medicine.
     그랜트: 그럼 이건 좋아하시겠네요. 우리 업계는 밤에 원격진료로 바꿨어요. 화면 속 의사가 전국 어디서든 몇 초 만에 연결되죠. 의료의 미래예요.
 
 046. DAN: Grant, maybe tonight we don't talk about—
     댄: 그랜트, 오늘 밤엔 그 얘기는—
 
-047. ELENA: No, it's fine, because I'm curious. Mr. Holloway, who holds the patient's hand?
-    엘레나: 아니, 괜찮아. 궁금해서 그래. 홀러웨이 씨, 환자 손은 누가 잡아 주죠?
+047. ELENA: No, let him talk, I'm curious about this. Mr. Holloway, who holds the patient's hand?
+    엘레나: 아니, 말하게 둬. 궁금해서 그래. 홀러웨이 씨, 환자 손은 누가 잡아 주죠?
 
 048. GRANT: Excuse me?
     그랜트: 네?
@@ -180,18 +180,18 @@
     엘레나: 남편 보면서 배웠어요. 원격진료는 좋은 도구예요, 홀러웨이 씨. 엘름허스트에서도 매일 써요. 하지만 도구예요. 간호사가 아니라.
 
 056. GRANT: With respect, Doctor, nurses are wonderful, but they're also the most expensive thing in any building. Somebody has to decide how many are enough.
-    그랜트: 실례지만, 박사님, 간호사들은 훌륭하죠. 하지만 어느 건물에서든 제일 비싼 존재이기도 합니다. 몇 명이면 충분한지 누군가는 정해야죠.
+    그랜트: 실례지만, 선생님, 간호사들은 훌륭하죠. 하지만 어느 건물에서든 제일 비싼 존재이기도 합니다. 몇 명이면 충분한지 누군가는 정해야죠.
 
-057. ELENA: I agree that somebody has to decide, but I'd just like that somebody to have worked a night shift once.
+057. ELENA: I agree that somebody has to decide. I'd just like that somebody to have worked a night shift once.
     엘레나: 누군가 정해야 한다는 건 동의해요. 그 누군가가 야간 근무를 한 번이라도 해 봤으면 좋겠다는 것뿐이에요.
 
-058. GRANT: Ha, well, Dan, you married well, so I'm going to find a drink before your wife takes my company apart.
+058. GRANT: Ha! Well, Dan, you married well. I'm going to find a drink before your wife takes my company apart.
     그랜트: 하, 그래요. 댄, 결혼 잘했네요. 부인께서 우리 회사를 해체하시기 전에 술이나 찾으러 가야겠어요.
 
 059. DAN: What was that?
     댄: 방금 그거 뭐야?
 
-060. ELENA: That was a conversation, and you told me to smile, so I smiled the whole time.
+060. ELENA: That was a conversation. You told me to smile, and I smiled the whole time.
     엘레나: 대화였지. 웃으라며. 내내 웃었잖아.
 
 061. DAN: You smiled like a shark that just found out it's Shark Week.
@@ -203,19 +203,19 @@
 063. DAN: He's my client, the biggest client in the building, and I can't tell you anything else about him.
     댄: 내 의뢰인이야. 이 건물에서 제일 큰 고객. 그 이상은 말 못 해.
 
-064. ELENA: You don't need to, because he told me himself that he thinks nurses are a cost.
+064. ELENA: You don't need to. He told me himself that he thinks nurses are a cost.
     엘레나: 말 안 해도 돼. 자기 입으로 말했잖아. 간호사는 비용이라고.
 
-065. DAN: Everyone thinks nurses are a cost, and even hospitals think nurses are a cost.
+065. DAN: Everyone thinks nurses are a cost. Even hospitals think nurses are a cost.
     댄: 다들 간호사를 비용으로 생각해. 병원도 그렇게 생각하고.
 
-066. ELENA: Hospitals think nurses are a cost and then they hire them anyway, because people die without them, and that's the whole difference.
+066. ELENA: Hospitals think nurses are a cost, and then they hire them anyway, because people die without them. That's the whole difference.
     엘레나: 병원은 비용이라고 생각하면서도 결국 고용해. 간호사 없으면 사람이 죽으니까. 그게 차이야. 그게 전부야.
 
 067. DAN: El, please, not here, not in Howard's living room in front of everyone.
     댄: 엘, 제발. 여기선 말고. 하워드네 거실에서, 다들 보는 앞에서는.
 
-068. ELENA: Fine, not here, so I'll go find the small food.
+068. ELENA: Fine, we won't do it here. I'll go find the small food.
     엘레나: 알았어, 여기선 안 할게. 작은 음식이나 찾으러 갈게.
 
 069. STUART: Is your wife always like that at parties, Dan?
@@ -230,17 +230,17 @@
 072. STUART: Hear, hear!
     스튜어트: 옳소!
 
-073. HOWARD: Thank you, Stuart, because I haven't said anything yet, but I appreciate the enthusiasm.
+073. HOWARD: Thank you, Stuart, though I haven't said anything yet. I appreciate the enthusiasm.
     하워드: 고마워, 스튜어트. 아직 아무 말도 안 했는데, 열정은 고맙네.
 
-074. HOWARD: Thirty-two years ago, I joined the executive committee of this firm at thirty-six, the youngest member in the firm's history, and I was terrified, so I hid it with expensive ties.
+074. HOWARD: Thirty-two years ago, I joined the executive committee of this firm at thirty-six, the youngest member in the firm's history. I was terrified, and I hid it with expensive ties.
     하워드: 32년 전, 저는 서른여섯에 이 회사 경영위원회에 들어갔습니다. 회사 역사상 최연소였죠. 겁에 질려 있었고, 비싼 넥타이로 그걸 감췄습니다.
 
-075. CAROLINE: You still have expensive ties, Howard, so are you still terrified?
+075. CAROLINE: You still wear expensive ties, Howard! Are you still terrified?
     캐럴라인: 아직도 비싼 넥타이 매시잖아요, 하워드! 아직도 겁나세요?
 
-076. HOWARD: I still have the terror, Caroline, but I just hide it better now. Tonight we welcome the second-youngest member in our history, Daniel Reardon.
-    하워드: 아직도 겁나요, 캐롤라인. 이제 더 잘 숨길 뿐이죠. 오늘 밤 우리는 역사상 두 번째로 젊은 위원을 맞이합니다. 대니얼 레이든.
+076. HOWARD: I still have the terror, Caroline. I just hide it better now. Tonight we welcome the second-youngest member in our history, Daniel Reardon.
+    하워드: 아직도 겁나요, 캐럴라인. 이제 더 잘 숨길 뿐이죠. 오늘 밤 우리는 역사상 두 번째로 젊은 위원을 맞이합니다. 대니얼 레이든.
 
 077. STUART: Hear, hear!
     스튜어트: 옳소!
@@ -251,13 +251,13 @@
 079. DAN: That's still true, Howard, and my mother is very proud of it.
     댄: 아직도 그래요, 하워드. 우리 엄마가 그걸 아주 자랑스러워하세요.
 
-080. HOWARD: That's still true. Since then, he has won more cases than anyone in his class, and settled the ones he couldn't win for less than they were worth, which is the definition of a great lawyer.
+080. HOWARD: And it's still true. Since then, he has won more cases than anyone in his class, and settled the ones he couldn't win for less than they were worth, which is the definition of a great lawyer.
     하워드: 아직도 그렇지. 그 뒤로 그는 동기 누구보다 많은 사건을 이겼고, 못 이길 사건은 가치보다 싸게 합의했습니다. 그게 훌륭한 변호사의 정의죠.
 
 081. HOWARD: But I didn't put Daniel on this committee because he wins. Lots of people win. I put him here because juries believe him. When Daniel stands up in a courtroom, twelve strangers look at him and think, "That man would never lie to me."
     하워드: 하지만 제가 대니얼을 이 위원회에 올린 건 그가 이겨서가 아닙니다. 이기는 사람은 많죠. 제가 그를 여기 올린 건 배심원들이 그를 믿기 때문입니다. 대니얼이 법정에서 일어서면, 낯선 사람 열두 명이 그를 보고 생각합니다. "저 사람은 절대 나한테 거짓말 안 할 거야."
 
-082. HOWARD: In our profession, that is the rarest thing in the world, because you can't teach it and you can't buy it. You can only find it and protect it.
+082. HOWARD: In our profession, that is the rarest thing in the world. You can't teach it, and you can't buy it. You can only find it and protect it.
     하워드: 우리 직업에서 그건 세상에서 가장 귀한 겁니다. 가르칠 수도 없고, 살 수도 없죠. 찾아내서 지킬 수 있을 뿐입니다.
 
 083. HOWARD: So here's to Daniel, and to the oldest principle of this firm: everybody gets a lawyer, and our job is to make sure they get the best one.
@@ -269,16 +269,16 @@
 085. GRANT: To Dan.
     그랜트: 댄을 위하여.
 
-086. HOWARD: Daniel, would you say a few words? Not too many, because the soup is getting cold, and the chef is French, so he'll take it personally.
-    하워드: 대니얼, 몇 마디 하겠나? 너무 길게는 말고. 수프가 식고 있고, 요리사가 프랑스 사람이라 개인적으로 받아들일 거야.
+086. HOWARD: Daniel, would you say a few words? Keep them short, since the soup is getting cold and the chef is French. He'll take it personally.
+    하워드: 대니얼, 몇 마디 하겠나? 짧게 해. 수프가 식고 있고, 요리사가 프랑스 사람이거든. 개인적으로 받아들일 거야.
 
-087. DAN: I'll keep it plain, and thank you, Howard, and thank you all. My father drove a bus in Queens for twenty-six years, and he'd have looked at this room and asked how much the chandelier cost.
-    댄: 쉽게 말할게요. 감사합니다, 하워드. 다들 감사합니다. 저희 아버지는 퀸즈에서 26년간 버스를 모셨어요. 이 방을 보셨으면 저 샹들리에가 얼마냐고 물으셨을 거예요.
+087. DAN: I'll keep it plain. Thank you, Howard, and thank you all. My father drove a bus in Queens for twenty-six years, and he'd have looked at this room and asked how much the chandelier cost.
+    댄: 쉽게 말할게요. 감사합니다, 하워드. 다들 감사합니다. 저희 아버지는 퀸즈에서 26년간 버스를 운전하셨어요. 이 방을 보셨으면 저 샹들리에가 얼마냐고 물으셨을 거예요.
 
-088. HOWARD: Too much, Daniel, so you can tell him it cost far too much.
+088. HOWARD: Too much, Daniel. You can tell him it cost far too much.
     하워드: 너무 비싸지, 대니얼. 너무너무 비쌌다고 전해 줘.
 
-089. DAN: Then he'd have asked who it's for, because that was always his question: who is it for? I'm going to try to remember that question on this committee, so here's to all of you.
+089. DAN: Then he'd have asked who it's for. That was always his question: who is it for? I'm going to try to remember that question on this committee. So here's to all of you.
     댄: 그다음엔 누구를 위한 거냐고 물으셨을 거예요. 그게 늘 아버지의 질문이었어요. 누구를 위한 거냐. 이 위원회에서 그 질문을 기억하려고 노력하겠습니다. 여러분 모두를 위하여.
 
 090. STUART: Hear, hear, and somebody please pass the soup before the chef gets upset!
@@ -287,28 +287,28 @@
 091. ELENA: That was good, Dan, really, and I mean it.
     엘레나: 좋았어, 댄. 진짜로. 진심이야.
 
-092. DAN: Was it? I couldn't tell, because half the room was looking at their phones.
+092. DAN: Was it? I couldn't tell, with half the room looking at their phones.
     댄: 그랬어? 모르겠더라. 방 안 절반이 휴대폰 보고 있어서.
 
-093. ELENA: Grant Holloway didn't drink after you said it, even though everyone else did, because he just held his glass.
+093. ELENA: Grant Holloway didn't drink after you said it. Everyone else did, but he just held his glass.
     엘레나: 그랜트 홀러웨이는 당신 말 끝나고 안 마셨어. 다른 사람들은 다 마셨는데. 그냥 잔만 들고 있었어.
 
 094. DAN: You were watching him the whole time I was talking?
     댄: 내가 말하는 동안 내내 그 사람을 보고 있었어?
 
-095. ELENA: I watch everyone in a room, because it's how you find the patient who's about to crash.
+095. ELENA: I watch everyone in a room. It's how you find the patient who's about to crash.
     엘레나: 난 방 안 사람을 다 봐. 그래야 곧 쓰러질 환자를 찾거든.
 
 096. VICTORIA: There you are, hiding on the terrace at your own party, which is very Gatsby of you.
     빅토리아: 여기 있었네. 자기 파티에서 테라스에 숨어 있다니. 아주 개츠비스럽네.
 
-097. DAN: I needed some air, Victoria, because it's eighty degrees in there, and Howard keeps the heat on for the paintings.
+097. DAN: I needed some air, Victoria. It's eighty degrees in there, and Howard keeps the heat on for the paintings.
     댄: 바람 좀 쐬고 싶었어, 빅토리아. 안에 27도는 될 거야. 하워드가 그림 때문에 난방을 틀어 놨거든.
 
-098. VICTORIA: The paintings are worth more than the guests, so it's a reasonable priority. Congratulations, by the way, and I didn't vote for you.
+098. VICTORIA: The paintings are worth more than the guests, so it's a reasonable priority. Congratulations, by the way. I didn't vote for you.
     빅토리아: 그림이 손님보다 비싸니까 합리적인 우선순위지. 그건 그렇고 축하해. 난 너 안 뽑았어.
 
-099. DAN: I assumed, because you've never been good at hiding things from me, Victoria.
+099. DAN: I assumed as much. You've never been good at hiding things from me, Victoria.
     댄: 그럴 줄 알았어. 넌 나한테 뭘 숨기는 데 소질이 없잖아, 빅토리아.
 
 100. VICTORIA: Don't you want to know why I didn't vote for you?
@@ -323,14 +323,14 @@
 103. DAN: Like what?
     댄: 이런 식이 뭔데?
 
-104. VICTORIA: You were bought by a client, six weeks after you took the case. You heard Howard's toast, "Juries believe him," and that's not a compliment, Dan, it's a product description.
+104. VICTORIA: You were bought by a client six weeks after you took the case. You heard Howard's toast: "Juries believe him." That's not a compliment, Dan. It's a product description.
     빅토리아: 고객이 산 거야. 사건 맡은 지 6주 만에. 하워드 건배사 들었지. "배심원들이 그를 믿는다." 그건 칭찬이 아니야, 댄. 상품 설명이지.
 
 105. DAN: You're angry you lost the case, and I understand that, but don't dress it up as a warning.
     댄: 사건 뺏겨서 화난 거잖아. 이해해. 근데 그걸 경고로 포장하진 마.
 
-106. VICTORIA: I'm going to say it once, because I've had two glasses of Howard's very good wine and tomorrow I'll deny it: Castellan is a trap.
-    빅토리아: 딱 한 번만 말할게. 하워드의 아주 좋은 와인을 두 잔 마셨고, 내일이면 부인할 거니까. Castellan은 함정이야.
+106. VICTORIA: I'm going to say this once. I've had two glasses of Howard's very good wine, and tomorrow I'll deny it: Castellan is a trap.
+    빅토리아: 딱 한 번만 말할게. 하워드의 아주 좋은 와인을 두 잔 마셨고, 내일이면 부인할 거야. Castellan은 함정이야.
 
 107. DAN: A trap.
     댄: 함정.
@@ -341,13 +341,13 @@
 109. DAN: Howard said I was better in front of a jury.
     댄: 하워드는 내가 배심원 앞에서 더 낫다고 했어.
 
-110. VICTORIA: You are better in front of a jury, and nobody disputes that, but this case may never see a jury. So why did he need you?
+110. VICTORIA: You are better in front of a jury, and nobody disputes that. But this case may never see a jury, so why did he need you?
     빅토리아: 너 배심원 앞에서 더 잘하지. 아무도 부정 안 해. 근데 이 사건은 배심원 앞에 안 갈 수도 있어. 그럼 왜 네가 필요했을까?
 
 111. DAN: Tell me.
     댄: 말해 봐.
 
-112. VICTORIA: In March, after the Ortiz complaint came in, I asked Martin Kessler for Ridgefield's overnight staffing records, just the schedule, which was a routine request.
+112. VICTORIA: In March, after the Ortiz complaint came in, I asked Martin Kessler for Ridgefield's overnight staffing records. It was just the schedule, a routine request.
     빅토리아: 3월에, 오르티스 소장이 들어온 뒤에, 마틴 케슬러한테 리지필드 야간 인력 기록을 달라고 했어. 근무표만. 일상적인 요청이었지.
 
 113. DAN: What did he say?
@@ -359,7 +359,7 @@
 115. DAN: A new face.
     댄: 새 얼굴.
 
-116. VICTORIA: Those were the words, and Howard told me himself, as if it were a kindness: "Grant wants a face the jury trusts, Victoria, and it's not personal."
+116. VICTORIA: Those were the words. Howard told me himself, as if it were a kindness: "Grant wants a face the jury trusts, Victoria. It's not personal."
     빅토리아: 그게 그대로의 표현이야. 하워드가 직접 말해 줬어, 친절이라도 베푸는 것처럼. "그랜트는 배심원이 믿을 얼굴을 원해, 빅토리아. 개인적인 건 아니야."
 
 117. DAN: So you think I'm the face that they hired.
@@ -371,7 +371,7 @@
 119. DAN: I've asked for a lot more than staffing records.
     댄: 난 근무 기록보다 훨씬 많은 걸 요구했어.
 
-120. VICTORIA: I know, because I watched you fight for one sentence on a privilege log, and everyone on forty-seven heard about it. That's exactly why I'm warning you.
+120. VICTORIA: I know you have. I watched you fight for one sentence on a privilege log, and everyone on forty-seven heard about it. That's exactly why I'm warning you.
     빅토리아: 알아. 특권 목록 문장 하나로 싸우는 거 봤어. 47층 전체가 들었지. 그래서 경고하는 거야.
 
 121. DAN: Why would you? We're not friends, Victoria, and we've been competing since my first year.
@@ -395,7 +395,7 @@
 127. ELENA: Who was the woman out on the terrace with you?
     엘레나: 테라스에서 같이 있던 여자는 누구야?
 
-128. DAN: That was Victoria, who didn't vote for me, and she wanted me to know why.
+128. DAN: That was Victoria, who didn't vote for me. She wanted me to know why.
     댄: 빅토리아야. 날 안 뽑았는데, 왜 안 뽑았는지 알려 주고 싶었대.
 
 129. ELENA: She looked like she was telling you something important.
@@ -404,16 +404,16 @@
 130. DAN: She told me I'm a face, El, and nothing more.
     댄: 날 얼굴이라고 하더라, 엘. 그 이상은 아니라고.
 
-131. ELENA: You are a face, and it's a nice face, so what else did she say?
+131. ELENA: You are a face, and it's a nice face. What else did she say?
     엘레나: 얼굴 맞지. 잘생긴 얼굴. 또 뭐래?
 
 132. DAN: She told me the client wanted someone juries would trust, and that's why I got the case, not because I'm good, but because I look honest.
     댄: 고객이 배심원이 믿을 사람을 원했고, 그래서 내가 사건을 맡았대. 잘해서가 아니라 정직해 보여서.
 
-133. ELENA: You are honest, Dan, and that's not something you look.
-    엘레나: 당신은 정직해, 댄. 그건 보이는 게 아니라 그런 거야.
+133. ELENA: You are honest, Dan. It's not just how you look.
+    엘레나: 당신은 정직해, 댄. 그냥 그렇게 보이는 게 아니라.
 
-134. DAN: That's the problem, El, because if I'm honest, I'm useful, and if I'm useful, I'm the face of whatever they put in front of me.
+134. DAN: That's the problem, El. If I'm honest, I'm useful, and if I'm useful, I'm the face of whatever they put in front of me.
     댄: 그게 문제야, 엘. 정직하면 쓸모가 있고, 쓸모가 있으면 내 앞에 뭘 갖다 놓든 그 얼굴이 되는 거야.
 
 135. ELENA: Then don't let them put anything in front of you that you haven't read.
@@ -422,11 +422,11 @@
 136. DAN: That's what my father used to say about car loans.
     댄: 아버지가 자동차 할부 얘기할 때 그렇게 말씀하셨지.
 
-137. ELENA: Your father was right about most things, except pizza at the depot, because your mother told me that was a lie.
+137. ELENA: Your father was right about most things, except pizza at the depot. Your mother told me that was a lie.
     엘레나: 아버님은 거의 다 옳으셨어. 차고지 피자만 빼고. 어머님이 그거 거짓말이래.
 
 138. DAN: Can I say something? You were amazing tonight with Caroline and with Grant, and you were the most honest person in that house.
-    댄: 하나 말해도 돼? 오늘 밤 당신 대단했어. 캐롤라인한테도, 그랜트한테도. 그 집에서 제일 정직한 사람이었어.
+    댄: 하나 말해도 돼? 오늘 밤 당신 대단했어. 캐럴라인한테도, 그랜트한테도. 그 집에서 제일 정직한 사람이었어.
 
 139. ELENA: I was the most tired person in that house, and sometimes it looks the same.
     엘레나: 그 집에서 제일 피곤한 사람이었지. 가끔은 그게 똑같아 보여.
@@ -434,7 +434,7 @@
 140. DAN: I owe you one.
     댄: 신세 졌어.
 
-141. ELENA: You owe me about forty, so who's texting you at this hour?
+141. ELENA: You owe me about forty. Who's texting you at this hour?
     엘레나: 한 마흔 개쯤 빚졌지. 이 시간에 누가 문자해?
 
 142. DAN: It's Aisha, and it's eleven forty-eight at night.
@@ -444,12 +444,12 @@
     엘레나: 아침까지 못 기다릴 무슨 말이래?
 
 144. DAN: She says, "Found something in Beth Carrow's files that I can't put in an email. I'm at the office, and I'm sorry, but I think you need to see this tonight."
-    댄: "베스 캐로우 파일에서 뭘 찾았어요. 이메일로는 못 보내요. 사무실이에요. 죄송해요. 오늘 밤 꼭 보셔야 할 것 같아요."
+    댄: "베스 캐로 파일에서 뭘 찾았어요. 이메일로는 못 보내요. 사무실이에요. 죄송해요. 오늘 밤 꼭 보셔야 할 것 같아요."
 
 145. ELENA: Tonight.
     엘레나: 오늘 밤.
 
-146. DAN: She never says "I'm sorry," and in three years, she's never once apologized for working.
+146. DAN: She never says "I'm sorry." In three years, she's never once apologized for working.
     댄: 걔는 절대 "죄송해요"라고 안 해. 3년 동안 일한다고 사과한 적이 한 번도 없어.
 
 147. ELENA: Then go.
@@ -461,7 +461,7 @@
 149. ELENA: You gave me two hours. I watched everyone in that room, Dan, and the only person who looked scared all night was the man who held his glass. Go find out why.
     엘레나: 두 시간 줬어. 그 방 사람들 다 봤는데, 댄, 밤새 겁먹어 보인 사람은 잔만 들고 있던 그 남자 하나였어. 가서 왜인지 알아봐.
 
-150. DAN: Driver, I'm sorry, but there's a change of plans, so can you drop my wife in Forest Hills and then take me back to Park Avenue?
+150. DAN: Driver, I'm sorry, but there's a change of plans. Can you drop my wife in Forest Hills and then take me back to Park Avenue?
     댄: 기사님, 죄송한데 계획이 바뀌었어요. 아내는 포리스트 힐스에 내려 주시고, 저는 파크 애비뉴로 다시 데려다주시겠어요?
 
 ---
@@ -473,7 +473,7 @@
 - **secret ballot** — 비밀 투표 / (014)
 - **the man of the hour** — 오늘의 주인공 / (026)
 - **Hear, hear!** — 옳소! (건배·연설에 대한 맞장구) / (072, 077)
-- **humor someone** — ~의 비위를 맞춰 주다, 들어 주다 / "If you'd humor an old man" (071)
+- **humor someone** — ~의 비위를 맞춰 주다, 들어 주다 / "I'd ask you to humor an old man" (071)
 - **with respect** — 실례지만, 외람되지만(반대 의견 앞에서) / (056)
 - **take something personally** — 개인적인 감정으로 받아들이다 / (086)
 - **dress something up as…** — ~을 …로 포장하다 / "don't dress it up as a warning" (105)
