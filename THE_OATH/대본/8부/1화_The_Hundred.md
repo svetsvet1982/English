@@ -14,14 +14,14 @@
 
 ## 대본
 
-001. AISHA: Okay, facts first, because it's only day two and this is our office for now. We're in the Dirksen basement, room B-40, and they call it swing space.
-    아이샤: 자, 사실 먼저 할게요. 이제 겨우 둘째 날이고, 당분간은 여기가 우리 사무실이에요. 더크슨 지하 B-40호인데, 스윙 스페이스라고 부른대요.
+001. AISHA: Okay, facts first. It's only day two, and this basement is our office for now. We're in the Dirksen Building, room B-40, and they call it swing space.
+    아이샤: 자, 사실 먼저 할게요. 이제 겨우 둘째 날이고, 당분간은 이 지하가 우리 사무실이에요. 더크슨 빌딩 B-40호인데, 스윙 스페이스라고 부른대요.
 
-002. DAN: Swing space sounds like a playground, so tell me what it actually means.
+002. DAN: Swing space sounds like a playground. What does it actually mean?
     댄: 스윙 스페이스라니까 놀이터 같네요. 실제로 무슨 뜻이에요?
 
-003. AISHA: It means temporary space, because new senators wait down here until the real offices are handed out by seniority.
-    아이샤: 임시 공간이란 뜻이에요. 새 상원의원들은 진짜 사무실이 서열 순으로 배정될 때까지 여기서 기다리거든요.
+003. AISHA: It means temporary space, where new senators wait until the real offices are handed out by seniority.
+    아이샤: 임시 공간이란 뜻이에요. 새 상원의원들은 진짜 사무실이 서열 순으로 배정될 때까지 여기서 기다려요.
 
 004. JUNE: Why is it so warm in here when it's January and there's frost on the window?
     준: 1월이고 창문에 성에까지 꼈는데, 여긴 왜 이렇게 따뜻한 거예요?
@@ -35,7 +35,7 @@
 007. DAN: Ben, good morning, and I'm guessing it's your first day too?
     댄: 벤, 좋은 아침이에요. 벤도 오늘 첫날이죠?
 
-008. BEN: It's my first day as legislative director of the United States Senate, even though I worked in the House for twelve years. Today I'm a freshman too, so I brought three binders, and one of them is about the other two.
+008. BEN: It's my first day as legislative director in the United States Senate, even though I worked in the House for twelve years. Since I'm a freshman too today, I brought three binders, and one of them is about the other two.
     벤: 미국 상원 입법국장으로는 첫날이에요. 하원에서 12년이나 일했는데도요. 오늘은 저도 신입이라 바인더를 세 개 가져왔는데, 하나는 나머지 두 개에 관한 거예요.
 
 009. JUNE: Of course it is.
@@ -65,14 +65,14 @@
 017. DAN: So I beat Hank.
     댄: 그럼 내가 행크를 이기네요.
 
-018. BEN: You beat Hank, so you're ninety-second and he's ninety-third. You're the most senior person in the newest class, which means almost nothing, but it means it first, and Hank is going to hate it.
-    벤: 행크를 이기세요. 의원님이 92등이고 행크는 93등이에요. 가장 새로운 기수에서 서열이 제일 높으신 거죠. 거의 아무 의미 없지만 그걸 제일 먼저 의미하는 거고, 행크는 엄청 싫어할 거예요.
+018. BEN: You beat Hank. You're ninety-second and he's ninety-third, which makes you the most senior person in the newest class. It means almost nothing, but Hank is going to hate it.
+    벤: 행크를 이기세요. 의원님이 92등이고 행크는 93등이에요. 가장 새로운 기수에서 서열이 제일 높으신 거죠. 거의 아무 의미도 없지만, 행크는 엄청 싫어할 거예요.
 
 019. JUNE: Okay, so here's the headline: "Reardon Beats Pruitt by Nineteen Million People."
     준: 자, 헤드라인은 이거예요. "레이든, 1,900만 명 차이로 프루잇을 이기다."
 
-020. FRANK: Don't print that, because he'll never stop talking about it. Morning, Senator, so where do I sit?
-    프랭크: 그거 내보내지 마. 평생 그 얘기만 할 테니까. 좋은 아침, 상원의원님. 그래서 난 어디 앉아?
+020. FRANK: Don't print that, because he'll never stop talking about it. Morning, Senator. Where do I sit?
+    프랭크: 그거 내보내지 마. 평생 그 얘기만 할 테니까. 좋은 아침, 상원의원님. 난 어디 앉아?
 
 021. DAN: Frank, you actually came all the way down here to the basement.
     댄: 프랭크, 진짜 이 지하까지 왔네요.
@@ -95,19 +95,19 @@
 027. DAN: So what number can we get instead?
     댄: 그럼 대신 몇 번을 받을 수 있어요?
 
-028. BEN: I asked the clerk very nicely and I even brought cookies, so we can get S. 214. It's missing a two, but I think that's close enough, and I'm sorry, except I'm not sorry, because it's close enough.
-    벤: 서기한테 아주 공손하게 부탁하고 쿠키까지 가져갔더니 S. 214를 받을 수 있대요. 2가 하나 빠졌지만 그 정도면 충분히 비슷하다고 봐요. 죄송해요. 아니, 안 죄송해요. 충분히 비슷하니까요.
+028. BEN: I asked the clerk very nicely and even brought cookies, and we can get S. 214. It's missing a two, but that's close enough. I'm sorry. Actually, I'm not sorry, since it's close enough.
+    벤: 서기한테 아주 공손하게 부탁하고 쿠키까지 가져갔더니 S. 214를 받을 수 있대요. 2가 하나 빠졌지만 그 정도면 충분히 비슷해요. 죄송해요. 아니, 안 죄송해요. 충분히 비슷하니까요.
 
 029. DAN: S. 214 will be the Detention Accountability Act. Arthur Kane signed it in pencil first, and now my name goes on top.
     댄: S. 214, 구금 책임법이네요. 아서 케인이 처음에 연필로 서명했고, 이제 그 위에 내 이름이 올라가요.
 
-030. AISHA: And it goes on the calendar with the other three hundred bills that nobody's touching. Prescott sees you Thursday at five o'clock, so remember what Howard said.
+030. AISHA: And it goes on the calendar with the three hundred other bills that nobody's touching. Prescott sees you Thursday at five o'clock. Remember what Howard told you.
     아이샤: 그리고 아무도 손 안 대는 다른 법안 3백 개랑 같이 의사 일정에 올라가겠죠. 프레스콧이 목요일 다섯 시에 만나재요. 하워드가 한 말 기억하세요.
 
 031. DAN: I tell him what I'll vote for, and I never tell him what I want.
     댄: 뭐에 찬성할지는 말하고, 뭘 원하는지는 절대 말하지 않는다.
 
-032. JUNE: You should write it on your hand, except actually don't, because somebody will photograph your hand.
+032. JUNE: You should write it on your hand. Actually, don't, or somebody will photograph your hand.
     준: 손에 써 두세요. 아니, 쓰지 마세요. 누가 손 사진 찍을 거예요.
 
 033. WENDELL: Senator Reardon? I'm Wendell Hooks, and I've run the cloakroom on your side for thirty-one years. I'm here to show you your desk before the vote.
@@ -131,8 +131,8 @@
 039. DAN: The wood on this desk is really old.
     댄: 이 책상 나무가 정말 오래됐네요.
 
-040. WENDELL: Some of these desks are from 1819. Open the drawer, sir, because senators write their names inside, and it's a tradition, so go ahead.
-    웬델: 이 책상들 중엔 1819년 것도 있어요. 서랍 열어 보세요, 의원님. 상원의원들이 안쪽에 이름을 써요. 전통이니까 어서요.
+040. WENDELL: Some of these desks are from 1819. Open the drawer, sir. Senators have a tradition of writing their names inside, so go ahead and look.
+    웬델: 이 책상들 중엔 1819년 것도 있어요. 서랍 열어 보세요, 의원님. 상원의원들은 안쪽에 이름을 쓰는 전통이 있거든요. 어서 보세요.
 
 041. DAN: There are lots of names in here, and some of them I learned in high school.
     댄: 여기 이름이 엄청 많네요. 몇몇은 고등학교 때 배운 이름이에요.
@@ -149,17 +149,17 @@
 045. DAN: There's a card taped under the names.
     댄: 이름들 밑에 카드가 붙어 있어요.
 
-046. WENDELL: I didn't read it, because I never read the drawers.
-    웬델: 전 안 읽었어요. 서랍은 절대 안 읽거든요.
+046. WENDELL: I didn't read it. I never read what's in the drawers.
+    웬델: 전 안 읽었어요. 서랍 속은 절대 안 읽거든요.
 
-047. DAN: It says, "Lift something heavy, because Hal won't. Arthur." He wrote it in pencil, and his hand didn't shake.
-    댄: "무거운 걸 들어라. 할은 안 들 테니까. 아서." 연필로 썼는데, 손이 하나도 안 떨렸네요.
+047. DAN: It says, "Lift something heavy. Hal won't. Arthur." He wrote it in pencil, and his hand didn't shake.
+    댄: "무거운 걸 들어라. 할은 안 든다. 아서." 연필로 썼는데, 손이 하나도 안 떨렸네요.
 
-048. HANK: Reardon, there you are! I heard you're ninety-two, and everybody heard, because your Ben told my scheduler and my scheduler told Montana.
+048. HANK: Reardon, there you are! I hear you're ninety-two. Everybody's heard, since your Ben told my scheduler and my scheduler told all of Montana.
     행크: 레이든! 여기 있었네. 92등이라며. 다들 들었어. 너네 벤이 우리 일정 담당한테 말했고, 우리 일정 담당이 몬태나 전체에 말했거든.
 
-049. DAN: Hank, you're ninety-three, but it's not my fault, because it's the population.
-    댄: 행크, 93등이죠. 근데 내 잘못 아니에요. 인구 탓이에요.
+049. DAN: You're ninety-three, Hank, but don't blame me. Blame the population.
+    댄: 행크, 93등이죠. 근데 날 탓하지 마요. 인구를 탓해요.
 
 050. HANK: Montana has more cows than your state has subway riders. Nobody counts the cows. That's the problem with this country.
     행크: 몬태나엔 너네 주 지하철 승객보다 소가 더 많아. 아무도 소는 안 세. 그게 이 나라의 문제야.
@@ -167,13 +167,13 @@
 051. WENDELL: Senator Pruitt, your desk is across the aisle, also in the back row and the far corner.
     웬델: 프루잇 상원의원님, 의원님 책상은 통로 건너예요. 마찬가지로 뒷줄 맨 구석이고요.
 
-052. HANK: So we're across the aisle in matching corners, where we can see each other in the same room from different sides.
-    행크: 통로 건너 같은 구석이네. 같은 방에서 다른 편에 앉아 서로 쳐다볼 수 있겠어.
+052. HANK: So we're in matching corners on opposite sides of the aisle, where we can keep an eye on each other.
+    행크: 통로를 사이에 두고 똑같은 구석이네. 서로 감시하기 딱 좋겠어.
 
 053. DAN: Different cloakrooms too. Wendell says if I go in yours, everybody stops talking.
     댄: 휴게실도 다르대요. 웬델 말로는 내가 그쪽에 들어가면 다들 말을 멈춘대요.
 
-054. HANK: They'd stop talking, and then they'd ask you about the cows, and then they'd start talking again about you, which is the cloakroom in a nutshell.
+054. HANK: They'd stop talking, then they'd ask you about the cows, and then they'd start talking again, about you. That's the cloakroom in a nutshell.
     행크: 말은 멈추겠지. 그다음엔 소 얘기를 물을 거고, 그다음엔 다시 말하기 시작하겠지. 너에 대해서. 그게 휴게실이야.
 
 055. BYRNE: Dan, can I have a word before the vote, senior senator to junior senator?
@@ -182,11 +182,11 @@
 056. DAN: Of course, Senator Byrne.
     댄: 물론이죠, 번 의원님.
 
-057. BYRNE: Call me Nathan, because in the cloakroom it's Nathan. On the floor it's "the senior senator from New York," and I like that phrase more than I should. I've got two things for you.
-    번: 네이선이라고 불러. 휴게실에선 네이선이야. 본회의장에선 "뉴욕 선임 상원의원"이고. 그 말을 필요 이상으로 좋아하긴 해. 두 가지만 말할게.
+057. BYRNE: Call me Nathan. In the cloakroom it's Nathan, and on the floor it's "the senior senator from New York," a phrase I like more than I should. I've got two things for you.
+    번: 네이선이라고 불러. 휴게실에선 네이선이고, 본회의장에선 "뉴욕 선임 상원의원"이야. 그 말을 필요 이상으로 좋아하긴 해. 두 가지만 말할게.
 
-058. BYRNE: First, unanimous consent, because most of what happens here happens because nobody objects. If one senator stands up and says, "I object," everything stops, so remember that it cuts both ways.
-    번: 첫째, 만장일치 동의야. 여기서 일어나는 일 대부분은 아무도 반대하지 않아서 일어나. 한 명이 일어나서 "이의 있습니다" 하면 전부 멈춰. 그러니까 양날의 칼이라는 걸 기억해.
+058. BYRNE: First, unanimous consent. Most of what happens here happens simply because nobody objects. If one senator stands up and says, "I object," everything stops, and remember that it cuts both ways.
+    번: 첫째, 만장일치 동의야. 여기서 일어나는 일 대부분은 그냥 아무도 반대하지 않아서 일어나. 한 명이 일어나서 "이의 있습니다" 하면 전부 멈춰. 그게 양날의 칼이라는 걸 기억해.
 
 059. DAN: So one person can stop the whole Senate.
     댄: 그럼 한 사람이 상원 전체를 멈출 수 있는 거네요.
@@ -203,8 +203,8 @@
 063. DAN: How long should I wait?
     댄: 얼마나 기다려야 돼요?
 
-064. BYRNE: Traditionally you'd wait a year, but nobody does that anymore, so try for a month. You won't make it, because nobody from Queens has ever made it.
-    번: 전통적으론 1년이야. 근데 요즘은 아무도 안 그래. 한 달만 버텨 봐. 못 버틸 거야. 퀸즈 출신 중에 버틴 사람이 아무도 없거든.
+064. BYRNE: Traditionally you'd wait a year, but nobody waits that long anymore. Try for a month, even though nobody from Queens has ever made it.
+    번: 전통적으론 1년이야. 근데 요즘은 아무도 그렇게 오래 안 기다려. 한 달만 버텨 봐. 퀸즈 출신 중에 버틴 사람은 아무도 없었지만.
 
 065. WENDELL: The vote's starting in fifteen minutes, Senators. It's a resolution about a lighthouse, so nobody's against it.
     웬델: 표결이 15분 뒤에 시작합니다, 의원님들. 등대에 관한 결의안이라 아무도 반대 안 해요.
@@ -212,10 +212,10 @@
 066. DAN: My first Senate vote is about a lighthouse?
     댄: 내 첫 상원 표결이 등대에 관한 거라고요?
 
-067. WENDELL: Most first votes are, because it's how they let you practice walking in.
+067. WENDELL: Most first votes are. It's how they let you practice walking in.
     웬델: 첫 표결은 대부분 그래요. 들어오는 연습을 하게 해 주는 거죠.
 
-068. HANK: Come on, let's take the subway, because it's the best thing in the building.
+068. HANK: Come on, let's take the subway. It's the best thing in the whole building.
     행크: 가자, 지하철 타자. 이 건물에서 제일 좋은 거야.
 
 069. DAN: Wait, there's a whole subway running under the Senate?
@@ -224,11 +224,11 @@
 070. HANK: It's a little train with open cars that runs from the office buildings to the Capitol in two minutes. Senators get on first while tourists wait, and I feel guilty every time, but then I get on anyway.
     행크: 지붕 없는 칸 달린 작은 기차야. 사무실 건물에서 의사당까지 2분이면 가. 상원의원이 먼저 타고 관광객은 기다려. 탈 때마다 미안한데, 그래도 결국 타.
 
-071. RIVAS: Is this the right car? I'm new, and I'm Lucia Rivas from Nevada. I was in your group of four yesterday, and I'm the one who said "I do" too early.
-    리바스: 이 칸 맞아요? 저 처음이에요. 네바다의 루시아 리바스예요. 어제 같은 네 명 조였는데, "선서합니다"를 너무 일찍 한 사람이 저예요.
+071. RIVAS: Is this the right car? I'm new. I'm Lucia Rivas from Nevada, and I was in your group of four on Monday. I'm the one who said "I do" too early.
+    리바스: 이 칸 맞아요? 저 처음이에요. 네바다의 루시아 리바스예요. 월요일에 같은 네 명 조였죠. "선서합니다"를 너무 일찍 한 사람이 저예요.
 
-072. DAN: That was me in the second room. Dan Reardon. My father used to tell me to wait for the end of the question.
-    댄: 두 번째 방에서 그건 저였어요. 댄 레이든이에요. 아버지가 질문 끝날 때까지 기다리라고 늘 하셨죠.
+072. DAN: I remember, and I almost did the same thing. I'm Dan Reardon. My father always told me to wait for the end of the question.
+    댄: 기억나요. 저도 하마터면 똑같이 할 뻔했어요. 댄 레이든이에요. 아버지가 질문 끝날 때까지 기다리라고 늘 하셨죠.
 
 073. RIVAS: Mine too, and he was a hotel worker in Las Vegas for thirty years. He said the same thing about customers, that you wait until they finish complaining and then you fix it.
     리바스: 저희 아버지도요. 라스베이거스에서 30년 동안 호텔 일을 하셨어요. 손님 얘기로 똑같은 말을 하셨죠. 불평을 다 할 때까지 기다렸다가 그다음에 고치라고요.
@@ -242,8 +242,8 @@
 076. HANK: There are two stops, and both of them are the last stop, so it doesn't matter which way you go.
     행크: 정거장은 두 개고, 둘 다 종점이야. 어느 쪽으로 가든 상관없어.
 
-077. DAN: "Last stop, everybody off" was my father's line, because he drove the Q69.
-    댄: "종점입니다, 모두 내리세요"가 우리 아버지 대사였어요. Q69를 모셨거든요.
+077. DAN: "Last stop, everybody off" was my father's line. He drove the Q69 for years.
+    댄: "종점입니다, 모두 내리세요"가 우리 아버지 대사였어요. Q69를 몇 년이나 몰았거든요.
 
 078. RIVAS: Is the Q69 a bus or a vitamin?
     리바스: Q69가 버스예요, 비타민이에요?
@@ -269,31 +269,31 @@
 085. RIVAS: I'm going to pretend I didn't hear any of this.
     리바스: 전 이거 하나도 못 들은 척할게요.
 
-086. HANK: Good, you're learning, because that's the Senate too.
-    행크: 좋아, 배우고 있네. 그것도 상원이거든.
+086. HANK: Good, you're learning. That's the Senate too.
+    행크: 좋아, 배우고 있네. 그것도 상원이야.
 
-087. AISHA: Okay, facts first: it's S-230 at five o'clock, and he's given you fifteen minutes. He'll take twelve and you'll get three, so don't use your three on jokes.
-    아이샤: 자, 사실 먼저요. S-230호, 다섯 시, 15분이에요. 그 사람이 12분 쓰고 의원님은 3분 받으세요. 그 3분을 농담에 쓰지 마세요.
+087. AISHA: Okay, facts first: it's S-230 at five o'clock, and he's given you fifteen minutes. He'll take twelve and leave you three, so don't spend your three on jokes.
+    아이샤: 자, 사실 먼저요. S-230호, 다섯 시, 15분이에요. 그 사람이 12분 쓰고 의원님한텐 3분 남길 거예요. 그 3분을 농담에 쓰지 마세요.
 
 088. DAN: Aisha, when have I ever used three minutes on jokes?
     댄: 아이샤, 내가 언제 3분을 농담에 썼어요?
 
-089. AISHA: You did it in Buffalo, in Albany, and in every diner in the state, so just tell him what you'll vote for.
-    아이샤: 버펄로에서도, 올버니에서도, 주에 있는 다이너 전부에서 그랬어요. 그러니까 뭐에 찬성할지만 말하세요.
+089. AISHA: You did it in Buffalo, in Albany, and in every diner in the state. Just tell him what you'll vote for.
+    아이샤: 버펄로에서도, 올버니에서도, 주에 있는 다이너마다 그랬어요. 뭐에 찬성할지만 말하세요.
 
-090. PRESCOTT: Senator Reardon, sit down, but not in that chair, in that one, because that one's for people I like.
-    프레스콧: 레이든 의원, 앉으시오. 그 의자 말고 저거. 그건 내가 좋아하는 사람들 자리요.
+090. PRESCOTT: Senator Reardon, sit down. Not in that chair, since that one's for people I like. Take the other one.
+    프레스콧: 레이든 의원, 앉으시오. 그 의자 말고. 그건 내가 좋아하는 사람들 자리요. 저쪽에 앉으시오.
 
 091. DAN: Which one is for people you don't like?
     댄: 좋아하지 않는 사람들 자리는 어느 거예요?
 
-092. PRESCOTT: It's the one you're sitting in, and it's very comfortable, so they stay too long. So you're here, and I'd like you to tell me what you want.
-    프레스콧: 지금 앉은 거요. 아주 편해서 다들 너무 오래 있지. 자, 왔으니 원하는 걸 말해 보시오.
+092. PRESCOTT: It's the one you're in. It's very comfortable, which is why they always stay too long. Now that you're here, tell me what you want.
+    프레스콧: 지금 앉은 거요. 아주 편해서 다들 늘 너무 오래 있지. 자, 왔으니 원하는 걸 말해 보시오.
 
 093. DAN: Leader, I'd rather tell you what I'll vote for. I wrote it down.
     댄: 원내대표님, 차라리 뭐에 찬성할지 말씀드릴게요. 적어 왔어요.
 
-094. PRESCOTT: You wrote it on a yellow legal pad, of course. Howard told you to do this, which is fine, so read it, and I'll pretend it's not a strategy.
+094. PRESCOTT: You wrote it on a yellow legal pad, of course. Howard told you to do this, I suppose. Fine, read it, and I'll pretend it isn't a strategy.
     프레스콧: 노란 리걸 패드에 썼겠지, 당연히. 하워드가 이렇게 하라고 했겠군. 좋소, 읽어 보시오. 전략이 아닌 척해 줄 테니.
 
 095. DAN: Your budget, if it keeps the veterans' money. The highway bill. The farm bill, if it has the dairy visa in it. Judges who've actually been in a courtroom. And anything with a nurse in it.
@@ -302,8 +302,8 @@
 096. PRESCOTT: That's not a list, that's a personality, but keep going.
     프레스콧: 그건 목록이 아니라 성격이오. 계속해 보시오.
 
-097. DAN: That's the whole list, and there isn't any more.
-    댄: 그게 목록 전부예요. 더는 없어요.
+097. DAN: That's the whole list. There's nothing else on it, I promise.
+    댄: 그게 목록 전부예요. 정말 더는 없어요.
 
 098. PRESCOTT: You left something off on purpose, which is the bill with your name on top. S. 214 is Kane's old bill and your old bill, and you didn't say it.
     프레스콧: 일부러 하나 뺐잖소. 당신 이름이 맨 위에 있는 법안 말이오. S. 214, 케인의 옛 법안이자 당신의 옛 법안. 그건 말 안 했지.
@@ -314,14 +314,14 @@
 100. PRESCOTT: Obviously. And if I asked you what you want most in this building, you'd say it. And then I'd own it. Howard's right. He's annoying, but he's right.
     프레스콧: 당연하지. 그리고 이 건물에서 제일 원하는 게 뭐냐고 물으면 그걸 말했겠지. 그럼 그건 내 것이 되고. 하워드가 맞소. 짜증 나지만, 맞소.
 
-101. PRESCOTT: So I'll tell you anyway that S. 214 is not now and not this spring. The calendar is full, and the same four holds are still there, because nobody has moved.
-    프레스콧: 그래도 말해 주겠소. S. 214는 지금은 아니오. 이번 봄도 아니고. 일정은 꽉 찼고, 그 보류 네 개도 그대로요. 아무도 안 움직였거든.
+101. PRESCOTT: So I'll tell you anyway: S. 214 is not now, and not this spring. The calendar is full, and the same four holds are still there. Nobody has moved.
+    프레스콧: 그래도 말해 주겠소. S. 214는 지금은 아니오. 이번 봄도 아니고. 일정은 꽉 찼고, 그 보류 네 개도 그대로요. 아무도 안 움직였소.
 
 102. DAN: Not now lasts longer than no. You told me that in 2031.
     댄: '지금은 아니다'가 '안 된다'보다 오래간다. 2031년에 말씀하셨죠.
 
-103. PRESCOTT: I'm glad somebody was listening. Now let's talk about committees, because you asked for Judiciary, and you'll get Judiciary.
-    프레스콧: 누군가 듣고 있었다니 다행이군. 이제 상임위 얘기를 합시다. 법사위를 원했지. 법사위 주겠소.
+103. PRESCOTT: I'm glad somebody was listening. Now, committee assignments. You asked for Judiciary, and you'll get Judiciary.
+    프레스콧: 누군가 듣고 있었다니 다행이군. 이제 상임위 배정 얘기요. 법사위를 원했지. 법사위 주겠소.
 
 104. DAN: Thank you, Leader.
     댄: 감사합니다, 원내대표님.
@@ -329,8 +329,8 @@
 105. PRESCOTT: Don't thank me yet. You'll also get Veterans' Affairs, because your Odell man is famous and the old men like you. And Foreign Relations.
     프레스콧: 아직 고마워하지 마시오. 보훈위원회도 줄 거요. 당신의 오델 씨가 유명하고 노인들이 당신을 좋아하니까. 그리고 외교위원회.
 
-106. DAN: Foreign Relations? I didn't ask for that, because I'm a trial lawyer from Queens. I've been to Toronto twice, and once was for a deposition.
-    댄: 외교위요? 그건 신청 안 했는데요. 전 퀸즈 출신 소송 변호사예요. 토론토는 두 번 가 봤고, 한 번은 증언 녹취 때문이었어요.
+106. DAN: Foreign Relations? I didn't ask for that. I'm a trial lawyer from Queens who's been to Toronto twice, and one of those trips was for a deposition.
+    댄: 외교위요? 그건 신청 안 했는데요. 전 토론토 두 번 가 본 퀸즈 출신 소송 변호사예요. 그중 한 번은 증언 녹취 때문이었고요.
 
 107. PRESCOTT: That's why. The committee is full of people who've been everywhere and listened to nobody. I need one person who asks short questions. You ask short questions. It's your only talent.
     프레스콧: 그래서요. 그 위원회는 어디든 가 봤지만 아무 말도 안 들은 사람들로 꽉 찼소. 짧게 묻는 사람 하나가 필요하오. 당신은 짧게 묻지. 유일한 재주요.
@@ -338,8 +338,8 @@
 108. DAN: That's not my only talent.
     댄: 그게 제 유일한 재주는 아닌데요.
 
-109. PRESCOTT: Then name another one quickly, because you have about two of your three minutes left.
-    프레스콧: 그럼 하나 더 대 보시오. 빨리. 3분 중에 2분쯤 남았으니까.
+109. PRESCOTT: Then name another one quickly. You have about two of your three minutes left.
+    프레스콧: 그럼 하나 더 대 보시오. 빨리. 3분 중에 2분쯤 남았소.
 
 110. DAN: I listen to people who don't usually get listened to, like farmers, steelworkers, nurses, and a man in Buffalo who yelled at me for nineteen minutes.
     댄: 전 평소에 아무도 안 들어 주는 사람들 말을 들어요. 농부, 철강 노동자, 간호사, 그리고 버펄로에서 19분 동안 저한테 소리 지른 아저씨까지요.
@@ -353,17 +353,17 @@
 113. PRESCOTT: One.
     프레스콧: 하나.
 
-114. DAN: Kane left me a note that says, "Lift something heavy, because Hal won't." Is that fair?
-    댄: 케인이 쪽지를 남겼어요. "무거운 걸 들어라. 할은 안 들 테니까." 그게 공정한 말이에요?
+114. DAN: Kane left me a note that says, "Lift something heavy. Hal won't." Is that fair?
+    댄: 케인이 쪽지를 남겼어요. "무거운 걸 들어라. 할은 안 든다." 그게 공정한 말이에요?
 
-115. PRESCOTT: Arthur wrote that? I assume it was in pencil, because Arthur always used pencil. He said ink was for people who were sure.
+115. PRESCOTT: Arthur wrote that? In pencil, I assume, since Arthur always used pencil. He said ink was for people who were sure.
     프레스콧: 아서가 그렇게 썼소? 연필이었겠지. 아서는 늘 연필을 썼으니까. 잉크는 확신하는 사람들 거라고 했지.
 
 116. DAN: Yes, it was in pencil.
     댄: 네, 연필이었어요.
 
-117. PRESCOTT: It's fair, because I don't lift heavy things, I count them. Somebody has to know what everything weighs before anyone picks it up, or else people drop things on their feet in election years.
-    프레스콧: 공정하오. 난 무거운 걸 들지 않소. 세지. 누가 들기 전에 누군가는 무게를 알아야 하니까. 안 그러면 선거철에 다들 자기 발에 떨어뜨리거든.
+117. PRESCOTT: It's fair. I don't lift heavy things; I count them. Somebody has to know what everything weighs before anyone picks it up, or people drop things on their feet in election years.
+    프레스콧: 공정하오. 난 무거운 걸 들지 않소. 세지. 누가 들기 전에 누군가는 무게를 알아야 하오. 안 그러면 선거철에 다들 자기 발등에 떨어뜨리거든.
 
 118. PRESCOTT: Arthur lifted things for thirty-six years, and he dropped a few of them on me. I'm still standing and he retired, so draw your own conclusions.
     프레스콧: 아서는 36년 동안 무거운 걸 들었소. 몇 개는 내 위에 떨어뜨렸지. 난 아직 서 있고 그는 은퇴했소. 결론은 알아서 내리시오.
@@ -377,19 +377,19 @@
 121. PRESCOTT: Foreign Relations has a closed briefing on Thursday the twenty-seventh, and it's classified, so it's in the SCIF under the visitor center. It's senators only, plus a few cleared staff.
     프레스콧: 외교위가 27일 목요일에 비공개 브리핑을 하오. 기밀이라서 방문자 센터 밑 SCIF에서 하지. 상원의원만, 그리고 허가받은 보좌진 몇 명만 들어가오.
 
-122. DAN: What's a SCIF, in English, please, because I'm on my last ten seconds?
-    댄: SCIF가 뭐예요? 쉬운 말로요. 마지막 10초거든요.
+122. DAN: What's a SCIF? In English, please. I'm down to my last ten seconds.
+    댄: SCIF가 뭐예요? 쉬운 말로요. 마지막 10초 남았어요.
 
-123. PRESCOTT: It's a room where you leave your phone outside along with your yellow pad, because nothing goes in and nothing comes out except your face. Try not to let your face come out.
-    프레스콧: 전화를 밖에 두고 들어가는 방이오. 노란 패드도. 아무것도 못 들어가고 아무것도 못 나오지. 얼굴 표정만 빼고. 표정도 새어 나오지 않게 하시오.
+123. PRESCOTT: It's a room where you leave your phone and your yellow pad outside. Nothing goes in, and nothing comes out except what's on your face, which you should try to keep to yourself.
+    프레스콧: 전화랑 노란 패드를 밖에 두고 들어가는 방이오. 아무것도 못 들어가고 아무것도 못 나오지. 얼굴 표정만 빼고. 그러니 표정은 혼자 간직하시오.
 
-124. DAN: I'll leave the pad outside and keep my face to myself, got it.
-    댄: 패드는 밖에 두고 표정은 안 새게 할게요. 알겠어요.
+124. DAN: I'll leave the pad outside and keep my face to myself. Got it.
+    댄: 패드는 밖에 두고 표정은 혼자 간직할게요. 알겠어요.
 
-125. PRESCOTT: Welcome to the hundred, Senator, at number ninety-two, but don't get comfortable in that chair.
+125. PRESCOTT: Welcome to the hundred, Senator Number Ninety-Two. Don't get comfortable in that chair.
     프레스콧: 백 명에 온 걸 환영하오, 92등 의원. 그 의자에서 편해지진 마시오.
 
-126. AISHA: How did it go? You were in there fourteen minutes, which is a minute early, so what did you give him?
+126. AISHA: How did it go? You were in there fourteen minutes, which means you came out a minute early. What did you give him?
     아이샤: 어떻게 됐어요? 14분 계셨어요. 1분 일찍 나오신 거예요. 뭘 주셨어요?
 
 127. DAN: I gave him nothing but a list of what I'll vote for, and he called it a personality.
@@ -398,11 +398,11 @@
 128. AISHA: And what about the bill?
     아이샤: 법안은요?
 
-129. DAN: He said not now and not this spring, because the same four holds are still there.
-    댄: 지금은 아니래요. 이번 봄도 아니고요. 그 보류 네 개가 그대로래요.
+129. DAN: He said not now, and not this spring, because the same four holds are still there.
+    댄: 지금은 아니래요. 이번 봄도 아니고요. 그 보류 네 개가 그대로라서요.
 
-130. BEN: That's actually normal, sir, because that's how a bill works. Here, "not now" is almost a compliment, because it means he thought about it.
-    벤: 그거 사실 정상이에요, 상원의원님. 법안은 그렇게 굴러가거든요. 여기선 "지금은 아니다"가 거의 칭찬이에요. 생각은 해 봤다는 뜻이니까요.
+130. BEN: That's actually normal, sir. That's how a bill works. Here, "not now" is almost a compliment, because it means he thought about it.
+    벤: 그거 사실 정상이에요, 상원의원님. 법안은 그렇게 굴러가요. 여기선 "지금은 아니다"가 거의 칭찬이에요. 생각은 해 봤다는 뜻이니까요.
 
 131. FRANK: What about committees?
     프랭크: 상임위는?
@@ -425,7 +425,7 @@
 137. JUNE: That's not a hint, that's my grandmother in Jeonju, who keeps asking when I'm coming.
     준: 힌트 아니에요. 전주에 계신 우리 할머니예요. 언제 오냐고 계속 물으시거든요.
 
-138. AISHA: It's ten o'clock, so your phone's ringing, and it's your mother.
+138. AISHA: It's ten o'clock, and that's your phone. It's your mother.
     아이샤: 열 시예요. 전화 울리네요. 어머니세요.
 
 139. DAN: Hi, Ma, it's ten o'clock, just like every night.
@@ -437,14 +437,14 @@
 141. DAN: They gave me a desk from 1819, Ma, and it's Arthur Kane's old desk in the back row.
     댄: 1819년 책상을 줬어, 엄마. 아서 케인이 쓰던 책상인데, 뒷줄이야.
 
-142. ROSE: The back row is good, because your father always said the back of the bus sees everything, while the front only sees the road.
+142. ROSE: The back row is good. Your father always said the back of the bus sees everything, while the front only sees the road.
     로즈: 뒷줄 좋아. 네 아버지가 늘 그랬잖아. 버스 뒷자리는 다 보이고, 앞자리는 길만 보인다고.
 
 143. DAN: Kane left me a note, and it says, "Lift something heavy."
     댄: 케인이 쪽지를 남겼어. "무거운 걸 들어라"라고 쓰여 있어.
 
-144. ROSE: Then lift, but bend your knees, Danny. Your father hurt his back in 1991 lifting a man's suitcase on the bus, because he was showing off for a lady.
-    로즈: 그럼 들어. 근데 무릎 굽혀, 대니. 네 아버지가 1991년에 버스에서 남의 여행가방 들다가 허리 다쳤어. 어떤 여자 앞에서 폼 잡느라고.
+144. ROSE: Then lift, but bend your knees, Danny. Your father hurt his back in 1991 lifting a lady's suitcase on the bus, because he was showing off.
+    로즈: 그럼 들어. 근데 무릎 굽혀, 대니. 네 아버지가 1991년에 버스에서 어떤 여자 손님 가방 들다가 허리 다쳤어. 폼 잡느라고.
 
 145. DAN: Okay, Ma, I'll bend my knees.
     댄: 알았어, 엄마. 무릎 굽힐게.
@@ -452,8 +452,8 @@
 146. ROSE: And what about the heat in that basement? Is the heat on?
     로즈: 그리고 그 지하실 난방은? 난방은 돼?
 
-147. DAN: Ma, it's eighty-four degrees, because Ben says the heat is seniority, and I don't have any, so I get all of it.
-    댄: 엄마, 거기 29도야. 벤이 그러는데 난방은 서열이래. 난 서열이 없으니까 열을 다 받는 거고.
+147. DAN: Ma, it's eighty-four degrees down here. Ben says the heat is seniority, and since I don't have any, I get all of it.
+    댄: 엄마, 여기 29도야. 벤이 그러는데 난방은 서열이래. 난 서열이 없으니까 열을 다 받는 거고.
 
 148. ROSE: That makes no sense, which is how I know it's Washington. Go to sleep, but eat something first, and not from a machine.
     로즈: 말도 안 되네. 그래서 워싱턴인 줄 알겠다. 자. 근데 뭐 좀 먹고 자. 자판기 거 말고.
