@@ -7,7 +7,7 @@
 > - 배경: 오벌 오피스(2042년 6월 10일 화 오전 8시) → 해군 관측소 부통령 관저, 저녁 식탁(같은 날 저녁 7시 30분) → 상황실, 6개월 난민 재검토 회의(6월 11일 수 오전 9시)
 > - 등장인물: Dan, VP Isabel Torres, Lupe Torres, Rafael Torres, Elena, Ben, Dev Kapoor, Marty(전화), Leila, Gen. Anne McAllister, Secretary Miriam Adler, Secretary Lena Ortiz-Hale, June, Agent Dana Whitfield
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a successor", "an heir apparent", "endorse", "anoint", "a primary", "the Hatch Act", "a political action committee", "a break with the President", "step out of the way", "hold on too tight"
+> - 이번 화의 핵심 표현: "a successor", "an heir apparent", "endorse", "come off hold", "a primary", "the Hatch Act", "decide for each, not for most", "a break with the President", "get out of someone's way", "hug someone too tight"
 > - 복선/연결: 14부 16·17화 '애리조나 포워드' 보류·"Ask me in 2043" · 2화 토레스 "649일간 출마 안 하기" · 5화 6개월 재검토 · 4화 2042년 1월 발도리아 선거 · 8화 벽 쪽 의자 · 15화 케빈 은퇴
 
 ---
@@ -74,8 +74,8 @@
 020. TORRES: You're not angry with me, not even a little?
     토레스: 저한테 화 안 나세요? 조금도요?
 
-021. DAN: I'm angry I didn't say it louder in 2039, because Wade wouldn't sell it, but that doesn't make it wrong. Say it louder.
-    댄: 2039년에 더 크게 말하지 못한 게 화나요. 웨이드가 안 받아 줬지만, 그렇다고 틀린 건 아니잖아요. 더 크게 말해요.
+021. DAN: I'm angry I didn't say it louder in 2039. Wade wouldn't have gone along, but that doesn't make it wrong. Say it louder.
+    댄: 2039년에 더 크게 말하지 못한 게 화나요. 웨이드가 안 받아 줬겠지만, 그렇다고 틀린 건 아니잖아요. 더 크게 말해요.
 
 022. TORRES: That's not what a president usually says to his vice president.
     토레스: 대통령이 보통 부통령한테 하는 말은 아닌데요.
@@ -87,7 +87,7 @@
     데브: 대통령님, 숫자 하나 드려도 될까요? 싫어하실 거예요.
 
 025. DAN: I hate all your numbers, Dev. Go ahead anyway.
-    댄: 당신 숫자는 다 싫어요, 데브. 그래도 말해요.
+    댄: 데브 숫자는 다 싫어요. 그래도 말해요.
 
 026. DEV: You're at forty-six, and Isabel's at fifty-one, but when primary voters hear you support her, she drops two.
     데브: 대통령님은 46이고, 이사벨은 51이에요. 그런데 경선 유권자들이 대통령님이 지지한다는 걸 들으면 2가 떨어져요.
@@ -95,25 +95,25 @@
 027. DAN: Down?
     댄: 떨어진다고요?
 
-028. DEV: Down, and not because they dislike you. It's because they don't want to be told, since primary voters hate being told who the heir is.
-    데브: 떨어져요. 대통령님이 싫어서가 아니라, 누가 시키는 걸 싫어해서요. 경선 유권자들은 누가 후계자인지 정해 주는 걸 싫어하거든요.
+028. DEV: Down, and it isn't that they dislike you. Primary voters just hate being told who the heir is.
+    데브: 떨어져요. 대통령님이 싫어서가 아니에요. 경선 유권자들은 누가 후계자인지 정해 주는 걸 싫어할 뿐이에요.
 
-029. JUNE: An heir apparent is the person everyone assumes will be next, like a prince. Voters on our side don't like princes, because they like fights.
+029. JUNE: An heir apparent is the person everyone assumes will be next, like a prince. Voters on our side don't like princes. They like fights.
     준: 확실한 후계자는 다들 다음이라고 여기는 사람이에요. 왕자처럼요. 우리 쪽 유권자들은 왕자를 싫어해요. 싸움을 좋아하거든요.
 
-030. TORRES: I'm not a prince, because I'm from Yuma, and my mother cuts lettuce.
+030. TORRES: I'm not a prince. I'm from Yuma, and my mother cuts lettuce.
     토레스: 전 왕자가 아니에요. 유마 출신이고, 우리 엄마는 양상추를 따요.
 
-031. DAN: You mean she cut lettuce, past tense, because she supervises with a red pen now.
+031. DAN: You mean she cut lettuce, past tense. She supervises with a red pen now.
     댄: 땄다고 해야죠. 과거형으로요. 이제 빨간 펜으로 감독하시잖아요.
 
-032. TORRES: She'd correct your grammar, because she says she still cuts on Saturdays, for practice.
+032. TORRES: She'd correct your grammar. She says she still cuts on Saturdays, for practice.
     토레스: 엄마가 대통령님 문법을 고칠걸요. 토요일마다 연습 삼아 아직 딴대요.
 
 033. MARTY: Danny, it's Marty in booth three, on the speaker. I'm not here, I'm just advice.
     마티: 대니, 3번 부스의 마티야. 스피커폰이야. 난 여기 없어. 그냥 조언이야.
 
-034. DAN: Go ahead, advice, because we're all listening.
+034. DAN: Go ahead, advice. We're all listening.
     댄: 해요, 조언 씨. 다들 듣고 있어요.
 
 035. MARTY: In 1988, a governor I knew hugged his successor so tight on the stage that she couldn't breathe. She lost the primary by four. She never forgave him. He thought he was helping.
@@ -155,7 +155,7 @@
 047. RAFAEL: I'm not pretending, Mamá. I'm being quiet. You told me to be quiet until November.
     라파엘: 척하는 거 아니에요, 엄마. 조용히 있는 거예요. 11월까지 조용히 하라고 하셨잖아요.
 
-048. LUPE: Quiet is not furniture, because quiet is a man who listens. Be that.
+048. LUPE: Quiet is not furniture. Quiet is a man who listens, so be that.
     루페: 조용한 건 가구가 아니야. 조용한 건 듣는 남자야. 그런 사람이 돼.
 
 049. DAN: Mrs. Torres. Isabel said you had a grade to give in person.
@@ -185,20 +185,20 @@
 057. DAN: That's a grade?
     댄: 그게 점수 받을 일이에요?
 
-058. LUPE: In my house, a man who lets a woman say it louder gets an A. But I'm waiting to see what you do next, because the A can become a minus.
-    루페: 우리 집에선 여자가 더 크게 말하게 두는 남자는 A를 받아. 하지만 다음에 뭘 하는지 보고 있어. A는 마이너스가 될 수도 있거든.
+058. LUPE: In my house, a man who lets a woman say it louder gets an A. But I'm watching what you do next, and the A can still get a minus.
+    루페: 우리 집에선 여자가 더 크게 말하게 두는 남자는 A를 받아. 하지만 다음에 뭘 하는지 보고 있어. A에 마이너스가 붙을 수도 있어.
 
-059. ELENA: He's nervous, Lupe, because look at his fork, it's shaking.
-    엘레나: 떨고 있어요, 루페. 포크 좀 보세요. 흔들리잖아요.
+059. ELENA: He's nervous, Lupe. Look at his fork shaking.
+    엘레나: 긴장했어요, 루페. 포크 흔들리는 것 좀 보세요.
 
-060. LUPE: Good, because nervous men eat slowly, so eat slowly. These are my enchiladas, which Isabel made badly and I fixed.
+060. LUPE: Good. Nervous men eat slowly, and you should eat slowly. These are my enchiladas, which Isabel made badly and I fixed.
     루페: 좋아. 긴장한 남자는 천천히 먹지. 천천히 먹어. 이건 내 엔칠라다야. 이사벨이 엉망으로 만든 걸 내가 고쳤어.
 
 061. TORRES: Mamá.
     토레스: 엄마.
 
-062. LUPE: You're the Vice President, and you're still bad at enchiladas, because two things can be true.
-    루페: 넌 부통령이고, 그래도 엔칠라다는 못 만들어. 두 가지가 동시에 사실일 수 있거든.
+062. LUPE: You're the Vice President, and you're still bad at enchiladas. Two things can be true.
+    루페: 넌 부통령이고, 그래도 엔칠라다는 못 만들어. 두 가지가 동시에 사실일 수 있지.
 
 063. DAN: Isabel, it's 2042, and you told me to ask you in 2043.
     댄: 이사벨, 지금 2042년이에요. 2043년에 물어보라고 했잖아요.
@@ -206,7 +206,7 @@
 064. TORRES: No, I asked if you'd support me in 2044, and you told me to ask you in 2043, along with the follow-up.
     토레스: 아니요, 제가 2044년에 지지해 주실지 물었고, 대통령님이 2043년에 후속 질문까지 같이 물어보라고 하셨죠.
 
-065. DAN: You're right, because I said that in Yuma, in this woman's kitchen.
+065. DAN: You're right. I said that in Yuma, in this woman's kitchen.
     댄: 맞아요. 유마에서, 이분 부엌에서 그렇게 말했죠.
 
 066. LUPE: I was there, and I gave the line a B, because it was too clever.
@@ -228,7 +228,7 @@
     토레스: 그러니까 질문보다 먼저 답을 주시는 거예요?
 
 072. DAN: You gave me the follow-up question before I'd earned it, so I'm paying you back.
-    댄: 당신은 내가 자격도 없을 때 후속 질문을 줬잖아요. 그래서 갚는 거예요.
+    댄: 이사벨은 내가 자격도 없을 때 후속 질문을 줬잖아요. 그래서 갚는 거예요.
 
 073. LUPE: Wait, that's not the follow-up. Isabel, ask him the follow-up now, in my presence.
     루페: 잠깐, 그건 후속 질문이 아니야. 이사벨, 지금 내 앞에서 후속 질문을 해.
@@ -248,34 +248,34 @@
 078. TORRES: Fine, here's the follow-up, Mr. President: what will you do, and what won't you do, after you say yes? Tell me now, so I don't have to guess for two years.
     토레스: 좋아요, 후속 질문이에요, 대통령님. 예라고 하신 뒤에 뭘 하실 거고, 뭘 안 하실 거예요? 2년 동안 짐작하지 않게 지금 말해 주세요.
 
-079. DAN: Elena, get the green pad, because you keep rules better than I do.
+079. DAN: Elena, get the green pad. You keep rules better than I do.
     댄: 엘레나, 초록 패드 꺼내. 당신이 나보다 규칙을 잘 지키잖아.
 
 080. ELENA: I'm writing it all down, so go ahead.
     엘레나: 다 적고 있어. 말해.
 
 081. DAN: Here's what I won't do. First, I won't say yes before you ask, not in public, because primary voters want to choose. Dev says if I hug you now, you lose two points.
-    댄: 안 할 일은 이거예요. 첫째, 당신이 묻기 전엔 공개적으로 예라고 하지 않을 거예요. 경선 유권자들은 직접 고르고 싶어 하니까요. 데브 말로는 지금 내가 껴안으면 2포인트 잃는대요.
+    댄: 안 할 일은 이거예요. 첫째, 이사벨이 묻기 전엔 공개적으로 예라고 하지 않을 거예요. 경선 유권자들은 직접 고르고 싶어 하니까요. 데브 말로는 지금 내가 껴안으면 2포인트 잃는대요.
 
-082. LUPE: Two points is a lot in Arizona, because Arizona is always two points.
+082. LUPE: Two points is a lot in Arizona. Arizona is always two points.
     루페: 애리조나에선 2포인트가 커. 애리조나는 늘 2포인트 차야.
 
-083. DAN: Second, I won't explain you. When reporters ask what you meant, I'll say, "Ask her," every time, because you don't need a translator when you have a mother with a pen.
-    댄: 둘째, 당신을 해설하지 않을 거예요. 기자들이 무슨 뜻이었냐고 물으면 매번 "그분한테 물어보세요"라고 할 거예요. 펜 든 엄마가 있으니 통역은 필요 없잖아요.
+083. DAN: Second, I won't explain you. When reporters ask what you meant, I'll say, "Ask her," every time. You don't need a translator when you have a mother with a pen.
+    댄: 둘째, 이사벨을 해설하지 않을 거예요. 기자들이 무슨 뜻이었냐고 물으면 매번 "본인한테 물어보세요"라고 할 거예요. 펜 든 엄마가 있으니 통역은 필요 없잖아요.
 
 084. DAN: Third, I won't stand next to you on a stage unless you ask me to, because a president standing behind you makes you look smaller. Marty told me that this morning from booth three.
-    댄: 셋째, 당신이 부탁하지 않으면 무대에서 옆에 서지 않을 거예요. 대통령이 뒤에 서 있으면 당신이 작아 보이니까요. 오늘 아침 마티가 3번 부스에서 말해 줬어요.
+    댄: 셋째, 부탁하지 않으면 무대에서 옆에 서지 않을 거예요. 대통령이 뒤에 서 있으면 이사벨이 작아 보이니까요. 오늘 아침 마티가 3번 부스에서 말해 줬어요.
 
 085. RAFAEL: Mr. President, may I say something? I'm not furniture, after all.
     라파엘: 대통령님, 한마디 해도 될까요? 저 가구 아니거든요.
 
-086. LUPE: Go ahead, because you listened first, and now you can talk.
+086. LUPE: Go ahead. You listened first, so now you can talk.
     루페: 해. 먼저 들었으니 이제 말해도 돼.
 
-087. RAFAEL: Fourth, don't let your people attack the other candidates in our own primary. If someone runs against my sister, let them run, because if your staff fights them, it looks like you picked her.
-    라파엘: 넷째, 우리 경선에서 대통령님 사람들이 다른 후보를 공격하게 두지 마세요. 누가 누나한테 맞서 출마하면 그냥 뛰게 두세요. 대통령님 쪽이 싸우면 누나를 고른 것처럼 보이니까요.
+087. RAFAEL: Fourth, don't let your people attack the other candidates in our own primary. If someone runs against my sister, let them run. If your staff fights them, it looks like you picked her.
+    라파엘: 넷째, 우리 경선에서 대통령님 사람들이 다른 후보를 공격하게 두지 마세요. 누가 누나한테 맞서 출마하면 그냥 뛰게 두세요. 대통령님 쪽이 싸우면 누나를 고른 것처럼 보여요.
 
-088. DAN: That's a good one, Rafael, so write it down, Elena.
+088. DAN: That's a good one, Rafael. Elena, write it down.
     댄: 좋은 거네요, 라파엘. 엘레나, 그거 적어.
 
 089. LUPE: That was a good one from my son, the first time this year, so Rafael gets a B-plus.
@@ -294,7 +294,7 @@
     토레스: 아홉 시에 뭐가 있는데요?
 
 094. DAN: It's the six-month refugee review with Leila and Anne, and they'll fight. You'll run it, and I'll sit on the wall.
-    댄: 레일라랑 앤이 하는 6개월 난민 검토예요. 둘이 싸울 거예요. 당신이 진행하고, 나는 벽 쪽에 앉을게요.
+    댄: 레일라랑 앤이 하는 6개월 난민 검토예요. 둘이 싸울 거예요. 이사벨이 진행하고, 나는 벽 쪽에 앉을게요.
 
 095. ELENA: On the wall? You're going to sit on my wall.
     엘레나: 벽 쪽? 내 벽에 앉겠다고.
@@ -303,18 +303,18 @@
     댄: 당신 규칙이잖아, 박사님. 브리핑하고 나간다. 난 의자만 빌리는 거야.
 
 097. DAN: Second, when you're right and I'm wrong, I'll say it out loud, like I said "I should have" in Yuma.
-    댄: 둘째, 당신이 맞고 내가 틀리면 소리 내서 말할게요. 유마에서 "그랬어야 했다"고 했던 것처럼요.
+    댄: 둘째, 이사벨이 맞고 내가 틀리면 소리 내서 말할게요. 유마에서 "그랬어야 했다"고 했던 것처럼요.
 
 098. LUPE: If you didn't, you'd lose the A, and that's true.
     루페: 안 그러면 A를 잃을 거야. 그건 사실이야.
 
 099. DAN: Third, on January twentieth, 2045, if it's you, I'll hand you the coat and take the train home to Queens. I won't call you for advice, but you'll call me about the Mets.
-    댄: 셋째, 2045년 1월 20일에 당신이라면, 외투를 건네주고 기차 타고 퀸즈로 갈 거예요. 조언하려고 전화하진 않을 거예요. 대신 당신이 메츠 때문에 나한테 전화하겠죠.
+    댄: 셋째, 2045년 1월 20일에 이사벨이라면, 외투를 건네주고 기차 타고 퀸즈로 갈 거예요. 조언하려고 전화하진 않을 거예요. 대신 이사벨이 메츠 때문에 나한테 전화하겠죠.
 
 100. TORRES: I don't even follow the Mets, Mr. President.
     토레스: 전 메츠 경기도 안 봐요, 대통령님.
 
-101. DAN: You will, because everybody who sits in that chair ends up sad in June. It's in the job description.
+101. DAN: You will. Everybody who sits in that chair ends up sad in June. It's in the job description.
     댄: 보게 될 거예요. 그 의자에 앉는 사람은 다 6월에 슬퍼지거든요. 직무 설명서에 있어요.
 
 102. ELENA: That's seven rules: three won'ts, one from Rafael, and three wills. I'll make a copy for Isabel in green.
@@ -338,8 +338,8 @@
 108. TORRES: Not a minus?
     토레스: 마이너스 없이요?
 
-109. LUPE: The minus was for the coat line, because it was too pretty, but I took it away because of Rose. This one's for her.
-    루페: 마이너스는 외투 대사 때문이었어. 너무 예뻐서. 하지만 로즈 때문에 뺐어. 이건 그녀를 위한 거야.
+109. LUPE: The minus was for the coat line. It was too pretty, but I took the minus off for Rose. This one's for her.
+    루페: 마이너스는 외투 대사 때문이었어. 너무 예뻐서. 하지만 로즈 때문에 뺐어. 이건 로즈를 위한 거야.
 
 110. TORRES: Dan, thank you, and I mean it. I've wanted to hear that since a diner in New Hampshire in 2036, when you paid for my coffee after I lost.
     토레스: 댄, 고마워요. 진심이에요. 2036년 뉴햄프셔의 한 다이너에서, 제가 진 뒤 커피값을 내 주셨을 때부터 그 말을 듣고 싶었어요.
@@ -356,7 +356,7 @@
 114. MCALLISTER: Sir, that's my old chair, and it still wobbles.
     매캘리스터: 대통령님, 거기 제 옛날 자리예요. 아직 흔들려요.
 
-115. DAN: Good, because it keeps me humble, as the First Lady said.
+115. DAN: Good. As the First Lady says, it keeps you humble.
     댄: 좋네요. 영부인 말대로 겸손하게 해 주니까요.
 
 116. TORRES: Good morning. Six months ago, the President promised to look at the refugee numbers again on a set date, and today's the date. Leila and Anne, give me facts first.
@@ -398,8 +398,8 @@
 128. MCALLISTER: And temporary protected status for Valdoria ends in August, because the country has a government now, and the law says that when it's safe, TPS ends.
     매캘리스터: 그리고 발도리아에 대한 임시 보호 지위가 8월에 끝납니다. 이제 정부가 있으니까요. 법은 안전해지면 임시 보호 지위가 끝난다고 합니다.
 
-129. LEILA: It's safe for some, but not for all, because there are still Mirov officers who know which neighbors helped Saran. Some families are on lists.
-    레일라: 일부한텐 안전하지만 모두한텐 아니에요. 어느 이웃이 사란을 도왔는지 아는 미로프 장교들이 아직 있거든요. 명단에 오른 가족들도 있어요.
+129. LEILA: It's safe for some, but not for all. There are still Mirov officers who know which neighbors helped Saran, and some families are on lists.
+    레일라: 일부한텐 안전하지만 모두한텐 아니에요. 어느 이웃이 사란을 도왔는지 아는 미로프 장교들이 아직 있어요. 명단에 오른 가족들도 있고요.
 
 130. TORRES: Anne, is that really true, about the lists?
     토레스: 앤, 명단 얘기 정말 사실이에요?
@@ -431,7 +431,7 @@
 139. LEILA: You said "honestly," just like he does.
     레일라: "솔직히"라고 하셨네요. 대통령님처럼요.
 
-140. TORRES: That's because I learned it from the wall.
+140. TORRES: I learned it from the wall.
     토레스: 벽한테 배웠거든요.
 
 141. JUNE: Here's the headline: "Torres Leads Review, While President Sits on the Wall in Silence."
@@ -443,14 +443,14 @@
 143. DAN: Gus would absolutely sell that mug, and overcharge for it.
     댄: 거스라면 그 머그잔 분명히 팔 거예요. 비싸게요.
 
-144. TORRES: Mr. President, the wall can talk now, because the meeting's over.
+144. TORRES: Mr. President, the wall can talk now. The meeting's over.
     토레스: 대통령님, 이제 벽도 말해도 돼요. 회의 끝났어요.
 
 145. DAN: Then the wall says this: you were right about each family, not most families. I'd have decided for most, and I should have thought of it.
-    댄: 그럼 벽이 말하죠. 대부분이 아니라 한 가족씩이라는 당신 말이 맞았어요. 난 대부분을 위해 결정했을 거예요. 그걸 생각했어야 했는데.
+    댄: 그럼 벽이 말하죠. 대부분이 아니라 한 가족씩이라는 이사벨 말이 맞았어요. 난 대부분을 위해 결정했을 거예요. 그걸 생각했어야 했는데.
 
-146. TORRES: You just said it out loud, which is rule five.
-    토레스: 방금 소리 내서 말하셨네요. 5번 규칙이요.
+146. TORRES: You just said it out loud, which is rule six.
+    토레스: 방금 소리 내서 말하셨네요. 6번 규칙이요.
 
 147. DAN: Lupe's watching.
     댄: 루페가 보고 있으니까요.
@@ -458,11 +458,11 @@
 148. BEN: Sir, before you go, Kevin called. The retirement ceremony is July eighteenth at One Police Plaza, with bagpipes. He says you're allowed one sentence, and he'll be counting.
     벤: 대통령님, 가시기 전에요. 케빈 씨가 전화했어요. 은퇴식은 7월 18일 경찰청 본부에서 백파이프와 함께 한대요. 한 문장만 허락한다면서 셀 거래요.
 
-149. DAN: One sentence, because everybody's counting my sentences this year.
+149. DAN: One sentence. Everybody's counting my sentences this year.
     댄: 한 문장이라. 올해는 다들 내 문장을 세네요.
 
 150. DAN: Let me say it plain. I told my successor the answer before the question, and then I sat on the wall and didn't say a word, because that's the job now. Hand over the coat. Don't wear it together.
-    댄: 쉽게 말할게. 난 후계자한테 질문보다 먼저 답을 줬고, 그다음 벽 쪽에 앉아 한마디도 안 했어. 이제 그게 내 일이야. 외투는 건네주는 거야. 같이 입는 게 아니야.
+    댄: 쉽게 말할게요. 전 후계자한테 질문보다 먼저 답을 줬고, 그다음 벽 쪽에 앉아 한마디도 안 했어요. 이제 그게 제 일이니까요. 외투는 건네주는 거예요. 같이 입는 게 아니에요.
 
 ---
 
