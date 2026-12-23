@@ -7,7 +7,7 @@
 > - 배경: 맨체스터 웨스트사이드 재향군인회관 타운홀(2035년 10월 13일 토 오후 3시) → 엘름 스트리트 호텔 로비(저녁 7시) → 같은 호텔 바(밤 11시) → 호텔 앞 엘름 스트리트(새벽 1시 40분). 단풍 끝물, 첫서리.
 > - 등장인물: Dan, Arthur Pelletier, YOUNG MAN(타일러), Nora Quimby, Pete Dubois, Aisha, June, Dev Kapoor(전화), Gov. Isabel Torres, Mickey(바텐더, 새 단역)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "I said I'd come back.", "treatment on demand", "off the record", "the edges", "the vice presidency", "opposition research", "There's a thing about my brother.", "Arizona doesn't do easy.", "Let me say it plain."
+> - 이번 화의 핵심 표현: "I said I'd come back.", "treatment on demand", "off the record", "fight for the room", "recuse myself", "last call", "opposition research", "There's a thing about my brother.", "Arizona doesn't do easy.", "Let me say it plain."
 > - 복선/연결: 6화 아서·타일러와의 약속("다음엔 뭘 배웠는지") · 10화 토레스의 초대 · 12화 콜 측 캐슬런 광고 · 10부 7·8화 토레스의 약점과 러닝메이트 수락 · 18화 뉴햄프셔
 
 ---
@@ -26,7 +26,7 @@
 004. YOUNG MAN: I'm standing. I asked about fentanyl and my cousin Jake, and you said you didn't know yet.
     젊은 남자: 일어났어요. 제가 펜타닐이랑 사촌 제이크에 대해 물었고, 의원님은 아직 모른다고 하셨죠.
 
-005. DAN: I said I didn't know yet, and I said I'd come back. Since April I've visited eleven treatment centers in four states and talked to doctors, nurses and people in recovery, so here's what I found out.
+005. DAN: I said I didn't know yet, and I said I'd come back. Since April I've visited eleven treatment centers in four states and talked to doctors, nurses and people in recovery. Here's what I found out.
     댄: 아직 모른다고 했죠. 그리고 다시 오겠다고 했고요. 4월 이후로 네 개 주의 치료 센터 열한 곳을 찾아가서 의사, 간호사, 회복 중인 분들과 얘기했어요. 알아낸 건 이거예요.
 
 006. DAN: The most dangerous day is the day someone asks for help and gets told to come back next week. In Concord, the wait for treatment is nineteen days.
@@ -35,7 +35,7 @@
 007. YOUNG MAN: Jake waited twelve days, and he didn't make it to day thirteen.
     젊은 남자: 제이크는 12일을 기다렸어요. 13일째까지 버티지 못했어요.
 
-008. DAN: I'm sorry, Tyler, because that's the thing I learned. So the first answer is treatment on demand, which means the same day: if you walk in, you start that day.
+008. DAN: I'm sorry, Tyler. That's exactly what I learned. So the first answer is treatment on demand, which means the same day: if you walk in, you start that day.
     댄: 미안해요, 타일러. 제가 배운 게 바로 그거예요. 그래서 첫 번째 답은 요청 즉시 치료예요. 당일이라는 뜻이죠. 걸어 들어오면 그날 시작하는 거예요.
 
 009. ARTHUR: And who pays for that, Senator? Tell me straight.
@@ -62,10 +62,10 @@
 016. DAN: There isn't a third yet, because I'm still learning. I'll come back a third time and tell you.
     댄: 세 번째는 아직 없어요. 아직 배우는 중이거든요. 세 번째로 와서 말씀드릴게요.
 
-017. YOUNG MAN: My mom wanted me to say thank you. She couldn't come, because she works Saturdays at the Market Basket.
+017. YOUNG MAN: My mom wanted me to say thank you. She couldn't come, since she works Saturdays at the Market Basket.
     젊은 남자: 엄마가 고맙다고 전해 달래요. 못 오셨어요. 토요일마다 마켓 바스켓에서 일하시거든요.
 
-018. NORA: That's two promises kept and one new one, so I'll write it down. Arthur, you're making a face.
+018. NORA: That's two promises kept and one new one, and I'm writing it down. Arthur, you're making a face.
     노라: 약속 둘 지켰고 새 약속 하나. 적어 둘게요. 아서, 표정이 왜 그래요.
 
 019. ARTHUR: This is my thinking face. He's made two visits and said "your money" both times, and "I don't know" when he didn't. One more, and I decide.
@@ -113,7 +113,7 @@
 033. DEV: Among six hundred likely primary voters in New Hampshire, it's Cole thirty-one, Torres thirteen, Pierce ten and Reardon nine, with a margin of error of four.
     데브: 뉴햄프셔 유력 경선 유권자 6백 명 중에서 콜 31, 토레스 13, 피어스 10, 레이든 9예요. 오차 범위는 4고요.
 
-034. JUNE: Nine in New Hampshire? That's not the first floor anymore, that's like the fourth floor.
+034. JUNE: Nine in New Hampshire? That's not the first floor anymore. That's more like the fourth floor.
     준: 뉴햄프셔에서 9%? 이제 1층이 아니에요. 4층쯤이에요.
 
 035. DEV: Statistically, you're tied with Pierce and Torres for second, inside the margin. Don't print that, June.
@@ -146,7 +146,7 @@
 044. AISHA: And Marty says if you drink anything stronger than ginger ale, he'll know.
     아이샤: 그리고 마티가 그러는데 진저에일보다 센 거 마시면 자기가 알 거래요.
 
-045. MARTY: Okay, I'm on the phone from Queens, because Aisha put me on speaker. Kid, don't drink, don't promise, and don't fall in love, politically.
+045. MARTY: Okay, I'm on the phone from Queens. Aisha put me on speaker. Kid, don't drink, don't promise, and don't fall in love, politically.
     마티: 좋아, 퀸즈에서 전화로 있어. 아이샤가 스피커로 돌렸거든. 얘야, 마시지 말고, 약속하지 말고, 사랑에 빠지지 마. 정치적으로.
 
 046. DAN: I promise I won't promise.
@@ -203,10 +203,10 @@
 063. DAN: How much does it cost to make Mickey forget?
     댄: 미키가 잊게 하려면 얼마 들어요?
 
-064. MICKEY: Nothing, because I forget for free. I remember for money, later.
+064. MICKEY: Nothing. I forget for free, and I remember for money, later.
     미키: 공짜예요. 잊는 건 공짜고, 기억하는 건 돈 받아요. 나중에.
 
-065. TORRES: Off the record means nothing in a bar in Manchester, because Mickey hears everything. But Mickey never talks, right, Mickey?
+065. TORRES: Off the record means nothing in a bar in Manchester. Mickey hears everything, but Mickey never talks, right, Mickey?
     토레스: 맨체스터 바에선 비공개란 의미가 없어요. 미키가 다 듣거든요. 근데 미키는 절대 말 안 해요. 그렇지, 미키?
 
 066. MICKEY: In thirty-nine years I've never said a word, but I'm writing a book when I retire.
@@ -248,13 +248,13 @@
 078. DAN: A general said it to me first.
     댄: 어떤 장군이 저한테 먼저 한 말이에요.
 
-079. TORRES: That's McAllister, I know, because she said it to me too at a dinner in Phoenix. She says it to everybody, so she's very consistent.
-    토레스: 매캘리스터죠, 알아요. 피닉스 만찬에서 저한테도 했거든요. 모두한테 그 말을 해요. 아주 일관된 분이죠.
+079. TORRES: That was McAllister. She said it to me too, at a dinner in Phoenix. She says it to everybody, which makes her very consistent.
+    토레스: 매캘리스터죠. 피닉스 만찬에서 저한테도 했어요. 모두한테 그 말을 해요. 아주 일관된 분이죠.
 
 080. MICKEY: Another ginger ale, Senator, or are we moving on?
     미키: 진저에일 한 잔 더요, 의원님? 아니면 넘어갈까요?
 
-081. DAN: One more ginger ale, please, because Marty is listening somewhere, and I can feel it.
+081. DAN: One more ginger ale, please. Marty is listening somewhere, and I can feel it.
     댄: 진저에일 한 잔 더요. 마티가 어디선가 듣고 있어요. 느껴져요.
 
 082. TORRES: Can I tell you what I see when I look at you on that stage? You stand at the edge, and you act like the edge is the center. It's annoying, and it's working.
@@ -290,8 +290,8 @@
 092. TORRES: Mothers, God help us.
     토레스: 엄마들이란, 하느님 맙소사.
 
-093. TORRES: Then we're even. Okay, since we're being honest, here are three things about Cole that you'll want.
-    토레스: 그럼 공평하네요. 좋아요, 솔직하게 가는 김에 콜에 관한 세 가지요. 원하실 거예요.
+093. TORRES: Okay, since we're being honest, here are three things about Cole that you'll want to know.
+    토레스: 좋아요, 솔직하게 가는 김에 콜에 관한 세 가지요. 알고 싶으실 거예요.
 
 094. DAN: Isabel, you don't have to tell me anything.
     댄: 이사벨, 저한테 아무것도 말할 필요 없어요.
@@ -314,8 +314,8 @@
 100. DAN: Why would you tell me that, when you're running against me too?
     댄: 왜 그걸 저한테 말해 줘요? 주지사님도 저랑 붙고 있잖아요.
 
-101. TORRES: Because I'd rather beat you than watch Cole bury you with a memo you already confessed to. That's not a nice reason, it's a competitive reason.
-    토레스: 의원님이 이미 고백한 메모로 콜이 의원님을 묻어 버리는 걸 보느니 제가 이기고 싶으니까요. 착한 이유가 아니라 경쟁심에서 나온 이유예요.
+101. TORRES: Because I'd rather beat you than watch Cole bury you with a memo you already confessed to. It's not a nice reason. It's a competitive one.
+    토레스: 의원님이 이미 고백한 메모로 콜이 의원님을 묻어 버리는 걸 보느니 제가 이기고 싶으니까요. 착한 이유가 아니에요. 경쟁심에서 나온 이유죠.
 
 102. DAN: Arizona doesn't do easy.
     댄: 애리조나는 쉬운 걸 안 하죠.
@@ -323,8 +323,8 @@
 103. TORRES: Arizona doesn't do easy, and Arizona doesn't win by watching somebody else get hit with a chair. I want a fair fight.
     토레스: 애리조나는 쉬운 걸 안 해요. 그리고 남이 의자로 두들겨 맞는 걸 구경하면서 이기지도 않아요. 전 공정한 싸움을 원해요.
 
-104. DAN: Then let me give you one back, because fair is fair.
-    댄: 그럼 저도 하나 돌려드릴게요. 공평한 게 공평한 거니까.
+104. DAN: Then let me give you one back. Fair is fair.
+    댄: 그럼 저도 하나 돌려드릴게요. 공평해야죠.
 
 105. TORRES: You don't have anything on Cole.
     토레스: 콜에 대해선 아무것도 없으시잖아요.
@@ -353,7 +353,7 @@
 113. DAN: I told my team in August that if anyone leaks it, they're fired, and Aisha wrote it in the binder. That's binding in my campaign.
     댄: 8월에 우리 팀한테 그거 흘리면 해고라고 했어요. 아이샤가 바인더에 적었고요. 우리 캠프에선 그게 구속력이 있어요.
 
-114. TORRES: Thank you, and I mean it, because that's rare in this business.
+114. TORRES: Thank you, and I mean it. That's rare in this business.
     토레스: 고마워요, 진심이에요. 이 바닥에선 드문 일이에요.
 
 115. TORRES: Your mother has a lot of rules.
@@ -362,7 +362,7 @@
 116. DAN: She's eighty, so she's had time.
     댄: 여든이시니까요. 시간이 많으셨죠.
 
-117. MICKEY: Last call, folks, because it's one-fifteen. Governor, Senator, I'm closing out the tab.
+117. MICKEY: Last call, folks. It's one-fifteen. Governor, Senator, I'm closing out the tab.
     미키: 마지막 주문입니다, 여러분. 1시 15분이에요. 주지사님, 의원님, 계산서 정리할게요.
 
 118. DAN: I've got it, Mickey, both of them: two ginger ales and a mezcal.
@@ -392,7 +392,7 @@
 126. DAN: Noted.
     댄: 기록해 두죠.
 
-127. TORRES: And if you ever call me, Senator, I'll know it's because you're winning. Nobody calls when they're losing, because they just go home.
+127. TORRES: And if you ever call me, Senator, I'll know you're winning. Nobody calls when they're losing. They just go home.
     토레스: 그리고 의원님이 저한테 전화하면 이기고 있다는 뜻인 줄 알게요. 지고 있을 땐 아무도 전화 안 해요. 그냥 집에 가죠.
 
 128. MICKEY: Governor, Senator, here's one piece of advice from the bar: whoever wins this thing, come back and close the bar again in February.
@@ -401,7 +401,7 @@
 129. MICKEY: Good night, Governor, and good night, Senator. That was the first time in thirty-nine years that two candidates closed my bar together and nobody yelled.
     미키: 안녕히 가세요, 주지사님. 안녕히 가세요, 의원님. 39년 만에 처음으로 후보 둘이 같이 바 문을 닫았는데 아무도 소리를 안 질렀네요.
 
-130. PETE: Senator, it's one-forty and thirty-one degrees, so why are you standing on Elm Street without a coat?
+130. PETE: Senator, it's one-forty and thirty-one degrees. Why are you standing on Elm Street without a coat?
     피트: 의원님, 1시 40분이고 화씨 31도예요. 왜 코트도 없이 엘름 스트리트에 서 계세요?
 
 131. DAN: I'm thinking. Pete, can I ask you something about New Hampshire?
@@ -410,8 +410,8 @@
 132. PETE: You can ask, but I might not answer, which is very New Hampshire.
     피트: 물어보셔도 돼요. 대답은 안 할 수도 있어요. 그게 아주 뉴햄프셔식이죠.
 
-133. PETE: But first, put a coat on before you catch a cold, because Iowa doesn't vote for people with colds.
-    피트: 근데 먼저 감기 걸리기 전에 코트 입으세요. 아이오와는 감기 걸린 사람한테 투표 안 해요.
+133. PETE: But first, put a coat on before you catch a cold. New Hampshire doesn't vote for people with colds.
+    피트: 근데 먼저 감기 걸리기 전에 코트 입으세요. 뉴햄프셔는 감기 걸린 사람한테 투표 안 해요.
 
 134. DAN: My father stood outside the depot every night before his shift. He said the cold told him the truth about the day when nobody else would.
     댄: 아버지는 매일 밤 근무 전에 차고 밖에 서 있었어. 아무도 말해 주지 않을 때 추위가 그날의 진실을 말해 준다고 하셨지.
@@ -422,8 +422,8 @@
 136. DAN: If two candidates on the same side actually like each other, what happens?
     댄: 같은 편 후보 둘이 진짜로 서로 좋아하면 어떻게 돼?
 
-137. PETE: Usually one of them loses, and the other one calls in the summer. I've seen it twice. Never mind, but did you buy her a drink?
-    피트: 보통 하나는 지고, 나머지 하나가 여름에 전화하죠. 두 번 봤어요. 됐고요, 그분한테 술 사셨어요?
+137. PETE: Usually one of them loses, and the other one calls in the summer. I've seen it twice. Anyway, did you buy her a drink?
+    피트: 보통 하나는 지고, 나머지 하나가 여름에 전화하죠. 두 번 봤어요. 그건 그렇고, 그분한테 술 사셨어요?
 
 138. DAN: I spent eleven dollars of my own money, with ginger ale for me.
     댄: 내 돈 11달러 썼어. 나는 진저에일.
@@ -434,7 +434,7 @@
 140. DAN: Your phone's ringing at two in the morning, and that's never good.
     댄: 새벽 두 시에 네 전화가 울리네. 좋은 일인 적이 없지.
 
-141. PETE: It's June, and it's for you, because she says your phone's off.
+141. PETE: It's June, and it's for you. She says your phone's off.
     피트: 준이에요. 의원님 찾아요. 의원님 전화가 꺼져 있대요.
 
 142. JUNE: Dan, I'm sorry, but Rebecca just called me. She got a copy of a script for Cole's super PAC, Iowa TV starting November fifth, with four million dollars behind it.
@@ -450,19 +450,19 @@
     댄: 친구의 친구가 말해 줬어. 뭐라고 돼 있어?
 
 146. JUNE: It says "Dan Reardon was Castellan's lawyer while people died," and it shows your name on the old Whitmore Crane letterhead. Rebecca says there's also an interview with Grant Holloway.
-    준: "사람들이 죽는 동안 댄 레이든은 캐슬런의 변호사였다"래요. 옛날 휘트모어 크레인 레터헤드에 찍힌 의원님 이름도 나오고요. 레베카 말로는 그랜트 할로웨이 인터뷰도 있대요.
+    준: "사람들이 죽는 동안 댄 레이든은 캐슬런의 변호사였다"래요. 옛날 휘트모어 크레인 레터헤드에 찍힌 의원님 이름도 나오고요. 레베카 말로는 그랜트 홀러웨이 인터뷰도 있대요.
 
 147. DAN: Holloway, on camera, for Cole.
-    댄: 할로웨이가 카메라 앞에. 콜을 위해서.
+    댄: 홀러웨이가 카메라 앞에. 콜을 위해서.
 
 148. JUNE: Not for Cole, but for the super PAC, so legally Cole doesn't know. Holloway says, "He was our lawyer, and he knew everything." Dan, what do we do?
-    준: 콜이 아니라 슈퍼팩을 위해서요. 법적으로 콜은 모르는 거죠. 할로웨이가 "그는 우리 변호사였고 모든 걸 알았다"고 해요. 댄, 어떻게 해요?
+    준: 콜이 아니라 슈퍼팩을 위해서요. 법적으로 콜은 모르는 거죠. 홀러웨이가 "그는 우리 변호사였고 모든 걸 알았다"고 해요. 댄, 어떻게 해요?
 
-149. JUNE: Rebecca says she'll run the story Monday, and she called us first, before and not after. She says Kemp wants to talk to Frank about who paid for the ad.
-    준: 레베카는 월요일에 기사를 낸대요. 우리한테 먼저 전화했어요. 나중이 아니라 먼저요. 그리고 켐프가 광고비를 누가 냈는지 프랭크랑 얘기하고 싶어 한대요.
+149. JUNE: Rebecca says she'll run the story Monday, and she called us first, before the story and not after. She also says Kemp wants to talk to Frank about who paid for the ad.
+    준: 레베카는 월요일에 기사를 낸대요. 우리한테 먼저 전화했어요. 나중이 아니라 기사 전에요. 그리고 켐프가 광고비를 누가 냈는지 프랭크랑 얘기하고 싶어 한대요.
 
-150. DAN: Let me say it plain. Tonight a rival told me the truth in a bar, and I told her one back. Tomorrow I'll answer my old client with the truth too, so go to sleep, June.
-    댄: 쉽게 말할게. 오늘 밤 경쟁자가 바에서 나한테 진실을 말해 줬고, 나도 하나 돌려줬어. 내일은 옛 의뢰인한테도 진실로 대답할 거야. 그러니까 자, 준.
+150. DAN: Let me say it plain. Tonight a rival told me the truth in a bar, and I told her one back. Tomorrow I'll answer my old client with the truth too. Go to sleep, June.
+    댄: 쉽게 말할게. 오늘 밤 경쟁자가 바에서 나한테 진실을 말해 줬고, 나도 하나 돌려줬어. 내일은 옛 의뢰인한테도 진실로 대답할 거야. 가서 자, 준.
 
 ---
 ## 핵심 표현 정리 (낭독하지 않음)
