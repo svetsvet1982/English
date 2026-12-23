@@ -7,7 +7,7 @@
 > - 배경: 로어 맨해튼, 시 공무원 연금 기금 이사회 회의실 공개 발언 시간(8월 18일 수 오전 10시) → 애버내시 센터, 복사기 옆과 비품실(같은 날 오후 4시) → 루스의 사무실, 용수철 의자(같은 날 저녁 7시) → 그랜드 콩코스의 계단(밤 9시). 2027년 8월 중순.
 > - 등장인물: Gladys Moore, Board Chair Walter Simms(연금 이사회 의장, 새 단역), Michael Ostrander, June, Ruth, Dan, Marisol, Aisha, Elena(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "public comment", "fiduciary duty", "table the vote", "defer", "stage four", "spread to the liver", "palliative", "executive director", "the board voted", "hand over", "in the right order"
+> - 이번 화의 핵심 표현: "public comment", "exact change", "defer the vote", "Is there a second?", "The motion carries", "stage four", "palliative care", "executive director", "It's not my news to tell", "in the right order"
 > - 복선/연결: 글래디스의 3분과 펀드 IV 투표 10월로 연기(→4부 9화 교통노조 라인) · 루스: 췌장암 4기, 7월 9일 진단, 금요일 항암('치과'의 정체) · 9월 1일부터 댄이 센터 대표, 아이샤 부대표 · 루스는 10월 18일 법정에 앉겠다고 함(→3부 9화) · 회색 캐비닛 열쇠 · 엘레나 "노동절에 데려와"(→3부 7화)
 
 ---
