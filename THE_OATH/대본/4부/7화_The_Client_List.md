@@ -7,7 +7,7 @@
 > - 배경: 31번가 선거 사무실 앞 인도, 기자들(2028년 5월 18일 목 오전 8시) → 사무실 뒷방 전략 회의(같은 날 오후 2시) → 파크 애비뉴 커피 카트 옆 벤치(5월 19일 금 오후 12시 30분) → 포리스트 힐스 부엌(5월 22일 월 밤 9시). 늦봄.
 > - 등장인물: Dan, Marcus Bell(지역 방송 '메트로 9' 기자, 새 단역), Rebecca Stone, Gladys Moore, June, Marty, Aisha, Frank, Victoria Ashford, Elena, Zoe, Yvonne Hayes(전화), Dee Washington(문자)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a hit piece", "mailer", "duty of confidentiality", "former client", "public record", "generally known", "self-defense exception", "context", "the docket", "on background", "take the hit"
+> - 이번 화의 핵심 표현: "war room", "mailer", "duty of confidentiality", "former client", "public record", "generally known", "self-defense exception", "context", "the docket", "shop steward", "hit back harder"
 > - 복선/연결: 루소 측 우편물 "Who Did Dan Reardon Work For?" · 글래디스의 온도계 · 비밀유지 의무와 자기방어 예외(→4부 16·17화 징계 진정) · 빅토리아가 일러 준 공개 기록 — 파이크 판사 명령과 기록 번호 241번(1부 16·17화) · 그랜트의 제안을 받은 빅토리아(→5부 Castellan 법무총괄) · 디 "맞았네요" · 이본 헤이스와 재가 요양 노조 지지 모임(→4부 8화)
 
 ---
@@ -17,16 +17,16 @@
 001. MARCUS: Mr. Reardon, I'm Marcus Bell from Metro Nine. Did you see the mailer that went to forty thousand houses?
     마커스: 레이든 씨! 메트로 나인의 마커스 벨입니다. 4만 가구에 간 우편물 보셨어요?
 
-002. DAN: I saw it, because my mother got one, and she used it to wrap fish.
+002. DAN: I saw it. My mother got one, and she used it to wrap fish.
     댄: 봤어요. 우리 엄마도 받았거든요. 생선 싸는 데 쓰셨어요.
 
-003. MARCUS: It says you defended a prison company, a landlord fund, and a payday lender, so is that true?
+003. MARCUS: It says you defended a prison company, a landlord fund, and a payday lender. Is that true?
     마커스: 교도소 회사, 건물주 펀드, 고리대금 업체를 변호했다고 돼 있는데요. 사실입니까?
 
 004. DAN: I was a lawyer at a big firm for fifteen years. My name is on those court records, which are public, so yes.
     댄: 저는 15년 동안 대형 로펌 변호사였어요. 그 법원 기록에 제 이름이 있고, 그건 공개 기록이에요. 그러니까 네.
 
-005. REBECCA: I'm Rebecca Stone from the Courier. Larchmont was the fund that owned Gladys Moore's building, so did you work for them?
+005. REBECCA: I'm Rebecca Stone from the Courier. Larchmont was the fund that owned Gladys Moore's building. Did you work for them?
     레베카: 쿠리어의 레베카 스톤입니다. 라치몬트는 글래디스 무어 씨 건물을 소유한 펀드였죠. 그 회사 일을 하셨나요?
 
 006. DAN: A public letter in the court file says I did, and I won't argue with it.
@@ -50,7 +50,7 @@
 012. DAN: Then let me say it plain. If you told me your secret as your lawyer, I'd keep it forever, even if keeping it cost me an election. That's what I'm doing now.
     댄: 그럼 쉽게 말할게요. 제가 변호사로서 당신 비밀을 들었다면 영원히 지킬 거예요. 그 때문에 선거에서 지더라도요. 지금 제가 하는 게 그거예요.
 
-013. REBECCA: The payday lender in 2017 charged people three hundred percent interest, so do you regret it?
+013. REBECCA: The payday lender in 2017 charged people three hundred percent interest. Do you regret it?
     레베카: 2017년 그 고리대금 업체는 3백 퍼센트 이자를 받았어요. 후회하세요?
 
 014. DAN: I won't talk about regretting any client, because that's just another way of talking about the client.
@@ -59,11 +59,11 @@
 015. MARCUS: That sounds like hiding, Mr. Reardon.
     마커스: 숨는 것처럼 들리는데요, 레이든 씨.
 
-016. DAN: I know how it sounds, Marcus, and believe me, I know.
+016. DAN: I know how it sounds, Marcus. Believe me, I know.
     댄: 어떻게 들리는지 알아요, 마커스. 정말로 알아요.
 
-017. GLADYS: Excuse me, young man with the camera, move, because I'm seventy-nine and I have a thermometer.
-    글래디스: 실례해요, 카메라 든 젊은이, 비켜요. 난 일흔아홉이고 온도계가 있어요.
+017. GLADYS: Excuse me, young man with the camera, move it. I'm seventy-nine, and I have a thermometer.
+    글래디스: 실례해요, 카메라 든 젊은이, 좀 비켜요. 난 일흔아홉이고 온도계가 있어요.
 
 018. DAN: Gladys, what are you doing here at eight in the morning?
     댄: 글래디스, 아침 여덟 시에 여기서 뭐 하세요?
@@ -71,26 +71,26 @@
 019. GLADYS: Somebody in my building put it under my door with a note that said, "Isn't this your lawyer?" So I took two trains.
     글래디스: 우리 건물 누가 문 밑에 넣어 놨더라고. 쪽지랑. "이거 당신 변호사 아니에요?" 그래서 지하철 두 번 갈아타고 왔지.
 
-020. JUNE: Gladys, do you want to say something on camera? You don't have to, because my rule is ask first, post after.
+020. JUNE: Gladys, do you want to say something on camera? You don't have to. My rule is ask first, post after.
     준: 글래디스, 카메라 앞에서 말씀하실래요? 안 하셔도 돼요. 제 규칙은 먼저 묻고 나중에 올리는 거예요.
 
 021. GLADYS: I want to say something to everybody, so point it at me.
-    글래디스: 다들한테 할 말 있어. 나한테 돌려.
+    글래디스: 모두한테 할 말 있어. 나한테 돌려.
 
 022. GLADYS: This paper says he worked for Larchmont in 2022, and that's fine. I don't know what he did in 2022, but I know what he did in 2027.
     글래디스: 이 종이에 2022년에 라치몬트 일을 했다고 나와 있네. 좋아. 2022년에 뭘 했는지는 몰라. 근데 2027년에 뭘 했는지는 알아.
 
 023. GLADYS: In 2027, he sat in my living room at forty-seven degrees, in his coat, and he didn't complain once. Then he took Larchmont to court and won.
-    글래디스: 2027년에 이 사람은 화씨 47도 우리 거실에 코트 입고 앉아 있었어요. 한 번도 불평 안 했죠. 그다음에 라치몬트를 법정에 세워서 이겼어요.
+    글래디스: 2027년에 이 사람은 8도밖에 안 되는 우리 거실에 코트 입고 앉아 있었어요. 한 번도 불평 안 했죠. 그다음에 라치몬트를 법정에 세워서 이겼어요.
 
-024. GLADYS: I don't care who he worked for before he met me. I care who he worked for after, at forty-seven degrees, right here.
-    글래디스: 나 만나기 전에 누구 일을 했든 상관없어. 나 만난 뒤에 누구 일을 했는지가 중요하지. 8도에서. 바로 여기서.
+024. GLADYS: I don't care who he worked for before he met me. I care who he worked for after, at forty-seven degrees, in my living room.
+    글래디스: 나 만나기 전에 누구 일을 했든 상관없어. 나 만난 뒤에 누구 일을 했는지가 중요하지. 8도짜리 우리 거실에서.
 
 025. MARCUS: Ma'am, did the campaign ask you to come here today?
     마커스: 부인, 캠프에서 오시라고 했나요?
 
-026. GLADYS: Young man, nobody asks me anything, because I'm seventy-nine, so I just come.
-    글래디스: 젊은이, 아무도 나한테 뭘 시키지 않아. 난 일흔아홉이야. 그냥 오는 거지.
+026. GLADYS: Young man, I'm seventy-nine. Nobody asks me to do anything. I just come.
+    글래디스: 젊은이, 난 일흔아홉이야. 아무도 나한테 뭘 시키지 않아. 그냥 오는 거지.
 
 027. REBECCA: Will you answer Russo's mailer with a mailer of your own, Mr. Reardon?
     레베카: 루소 측 우편물에 우편물로 대응하실 건가요, 레이든 씨?
@@ -98,22 +98,22 @@
 028. DAN: I don't know yet, but I'll know by this afternoon. I'll tell you first, Rebecca, because you were fair to me in the fall.
     댄: 아직 몰라요. 오후까지는 정할 거고, 레베카한테 먼저 말할게요. 가을에 공정하게 대해 줬으니까요.
 
-029. REBECCA: Being fair isn't a favor, Mr. Reardon, because it's my job, so don't thank me for it.
-    레베카: 공정한 건 호의가 아니에요, 레이든 씨. 제 일이죠. 그걸로 고마워하지 마세요.
+029. REBECCA: Being fair isn't a favor, Mr. Reardon. It's my job, so don't thank me for it.
+    레베카: 공정한 건 호의가 아니에요, 레이든 씨. 제 일이죠. 그러니까 고마워하지 마세요.
 
 030. DAN: Then I'll just tell you first.
     댄: 그럼 그냥 먼저 말할게요.
 
-031. JUNE: Gladys, that was perfect, so can I get you a coffee? Gus is two blocks away.
+031. JUNE: Gladys, that was perfect. Can I get you a coffee? Gus is two blocks away.
     준: 글래디스, 완벽했어요. 커피 드릴까요? 거스네가 두 블록 거리예요.
 
-032. GLADYS: No coffee, because of doctor's orders, so I'll have tea, a muffin, and a ride home. I'm not taking two trains twice in one day.
-    글래디스: 커피는 안 돼. 의사가 하지 말래. 차랑 머핀, 그리고 집까지 태워 줘. 하루에 지하철 두 번을 두 번씩은 못 타.
+032. GLADYS: No coffee; doctor's orders. I'll have tea, a muffin, and a ride home. I'm not taking two trains twice in one day.
+    글래디스: 커피는 안 돼. 의사가 하지 말래. 차랑 머핀, 그리고 집까지 태워 줘. 하루에 지하철 두 번 갈아타는 걸 두 번씩은 못 해.
 
-033. DAN: Gladys, thank you, because you really didn't have to do that.
+033. DAN: Gladys, thank you. You really didn't have to do that.
     댄: 글래디스, 고마워요. 정말 안 그러셔도 됐는데.
 
-034. GLADYS: You didn't have to sit in my living room either, and that's how it works, so now get me my muffin.
+034. GLADYS: You didn't have to sit in my living room either. That's how it works. Now get me my muffin.
     글래디스: 너도 우리 거실에 안 앉아 있어도 됐잖아. 원래 그런 거야. 이제 머핀 가져와.
 
 035. MARTY: Okay, this is the war room, and here's where we are. The video of Gladys has two hundred thousand views, which is good. But the mailer is in forty thousand houses, which is bad.
@@ -122,8 +122,8 @@
 036. AISHA: Here's the overnight poll: Russo thirty-three, Haddad twenty-six, and Reardon fifteen, which is down four in a week.
     아이샤: 밤새 돌린 여론조사예요. 루소 33, 하다드 26, 레이든 15. 일주일 만에 4 떨어졌어요.
 
-037. FRANK: Fifteen is a bad number, because I've had better numbers on my blood pressure.
-    프랭크: 15라니 안 좋은 숫자네. 내 혈압이 그거보다 나았어.
+037. FRANK: Fifteen is a bad number. I've seen better numbers on my blood pressure.
+    프랭크: 15라니 안 좋은 숫자네. 내 혈압 수치도 그거보다 나았어.
 
 038. MARTY: So here's what we do. We send a mailer of our own that explains the context. It says, "Three point two hours on an office lease in White Plains, with nothing to do with tenants."
     마티: 그러니까 이렇게 하자. 우리도 우편물을 보내서 맥락을 설명해. "화이트 플레인스 사무실 임대 건 3.2시간. 세입자와 무관."
@@ -131,19 +131,19 @@
 039. DAN: How do you know it was an office lease in White Plains?
     댄: 화이트플레인스 사무실 임대 건이었다는 걸 어떻게 알아요?
 
-040. MARTY: Victoria's letter says so, because it's in the public file, and Frank read it.
+040. MARTY: Victoria's letter says so. It's in the public file, and Frank read it.
     마티: 빅토리아 편지에 그렇게 나와. 공개 파일에 있어. 프랭크가 읽었어.
 
 041. FRANK: It says "a commercial lease dispute in White Plains," and that's all it says, in one line.
     프랭크: "화이트 플레인스 상업 임대 분쟁"이라고만 돼 있어. 한 줄이야.
 
-042. AISHA: Then we can say that one line, because it's public. But we can't add anything, not even "nothing to do with tenants," because that part comes from Dan's memory.
+042. AISHA: Then we can say that one line, since it's public. But we can't add anything, not even "nothing to do with tenants," because that part comes from Dan's memory.
     아이샤: 그럼 그 한 줄은 말할 수 있어요. 공개니까요. 근데 아무것도 덧붙이면 안 돼요. "세입자와 무관"도요. 그건 댄의 기억에서 나온 거니까요.
 
-043. MARTY: It's three point two hours, so who cares about three point two hours?
+043. MARTY: It's three point two hours! Who cares about three point two hours?
     마티: 3.2시간이라고! 3.2시간을 누가 신경 써?
 
-044. AISHA: The rules do, so let me explain it the way Ruth explained it to me. The duty of confidentiality covers everything a lawyer learns while working for a client.
+044. AISHA: The rules do. Let me explain it the way Ruth explained it to me. The duty of confidentiality covers everything a lawyer learns while working for a client.
     아이샤: 규칙이 신경 써요. 루스가 저한테 설명한 대로 말씀드릴게요. 비밀유지 의무는 변호사가 의뢰인을 위해 일하면서 알게 된 모든 걸 포함해요.
 
 045. AISHA: It's not just secrets. It's anything the client would want kept private, or anything that could embarrass or hurt them. And it never ends, not when the case ends and not when the lawyer quits.
@@ -155,23 +155,23 @@
 047. AISHA: In English, if he learned it as their lawyer, he can't say it, unless it's public.
     아이샤: 쉽게 말하면, 그 회사 변호사로서 알게 된 건 말 못 해요. 공개된 게 아니라면요.
 
-048. FRANK: So what counts as public, the newspapers, or the internet?
+048. FRANK: So what counts as public? The newspapers, or the internet?
     프랭크: 그럼 뭐가 공개된 거야? 신문? 인터넷?
 
 049. AISHA: Court records, news stories, and things that are generally known count. But even then, be careful, because saying it again in your own words can add something new.
     아이샤: 법원 기록, 뉴스 기사, 일반적으로 알려진 것들이요. 그래도 조심해야 해요. 자기 말로 다시 하면 새로운 게 덧붙을 수 있거든요.
 
-050. JUNE: Isn't there an exception, because I read that a lawyer who's attacked can defend himself?
+050. JUNE: Isn't there an exception? I read that a lawyer who's attacked can defend himself.
     준: 예외는 없어요? 공격받은 변호사는 자신을 방어할 수 있다고 읽었는데요.
 
 051. AISHA: That's the self-defense exception, and it's real. A client might sue you, or someone might accuse you of doing something wrong in the case. Then you can reveal what you need to defend yourself.
     아이샤: 자기방어 예외요. 있어요. 의뢰인이 고소하거나 누가 그 사건에서 잘못했다고 비난할 수 있잖아요. 그럼 방어에 필요한 만큼은 밝힐 수 있어요.
 
-052. AISHA: But it's narrow, because it's for a lawsuit, or a complaint to the bar, and not for a campaign mailer. A mailer isn't an accusation of misconduct; it's a list.
+052. AISHA: But it's narrow. It's for a lawsuit, or a complaint to the bar, and not for a campaign mailer. A mailer isn't an accusation of misconduct; it's a list.
     아이샤: 근데 범위가 좁아요. 소송이나 변호사협회 징계 진정용이지 선거 우편물용이 아니에요. 우편물은 비위 고발이 아니라 목록이니까요.
 
-053. DAN: She's right, because ethics committees keep saying it: you can't use the exception for PR.
-    댄: 아이샤 말이 맞아요. 윤리위원회들이 계속 그렇게 말해요. 홍보용으로 예외를 쓸 수는 없다고요.
+053. DAN: She's right. Ethics opinions say it over and over: you can't use the exception for PR.
+    댄: 아이샤 말이 맞아요. 윤리 의견서마다 계속 그렇게 말해요. 홍보용으로 예외를 쓸 수는 없다고요.
 
 054. MARTY: So Tony can say anything, and you can only say what's already been said.
     마티: 그러니까 토니는 아무 말이나 할 수 있고 자넨 이미 나온 말만 할 수 있다는 거네.
@@ -191,8 +191,8 @@
 059. DAN: Then I really can't cancel it.
     댄: 그럼 더더욱 취소 못 하죠.
 
-060. JUNE: What if we don't explain at all? What if we just say, "Yes, that's my list, and here's my other list," with the clients after?
-    준: 아예 설명을 안 하면요? 그냥 "네, 그게 제 목록이에요. 그리고 이게 제 다른 목록이에요" 하는 거죠. 그 뒤의 의뢰인들이요.
+060. JUNE: What if we don't explain at all? What if we just say, "Yes, that's my list, and here's my other list," and then name the clients I've had since?
+    준: 아예 설명을 안 하면요? 그냥 "네, 그게 제 목록이에요. 그리고 이게 제 다른 목록이에요" 하고, 그 뒤에 맡은 의뢰인들 이름을 대는 거죠.
 
 061. FRANK: That list would be Gladys, Eli, Darnell, Amara, and the Bronx building, and that's a real list.
     프랭크: 글래디스, 일라이, 대널, 아마라, 브롱크스 건물. 그것도 목록이네.
@@ -203,34 +203,34 @@
 063. JUNE: Gladys just gave it on camera, in front of Metro Nine.
     준: 글래디스는 방금 카메라 앞에서 했어요. 메트로 나인 앞에서요.
 
-064. AISHA: Then Gladys is in, and I'll call the others, because Eli will say yes instantly.
+064. AISHA: Then Gladys is in, and I'll call the others. Eli will say yes instantly.
     아이샤: 그럼 글래디스는 됐고요. 나머지는 제가 전화할게요. 일라이는 바로 좋다고 할 거예요.
 
-065. MARTY: Danny, I've been doing this for forty-eight years, and when you get hit, you hit back harder. That's rule seven, and I didn't tell you rule seven because I didn't think you'd need it so soon.
-    마티: 대니, 내가 48년을 이 일 했어. 맞으면 더 세게 되받아치는 거야. 그게 규칙 일곱이야. 이렇게 빨리 필요할 줄 몰라서 말 안 했지.
+065. MARTY: Danny, I've been doing this for forty-eight years, and when you get hit, you hit back harder. That's rule seven, and I didn't think you'd need it this soon.
+    마티: 대니, 내가 48년을 이 일 했어. 맞으면 더 세게 되받아치는 거야. 그게 규칙 일곱이야. 이렇게 빨리 필요할 줄은 몰랐지.
 
 066. DAN: Hit back how?
     댄: 어떻게 되받아쳐요?
 
-067. MARTY: Tony's biggest donor builds towers nobody can afford. Tony voted against releasing police records twice, so we put that in forty thousand mailboxes.
+067. MARTY: Tony's biggest donor builds towers nobody can afford, and Tony voted twice against releasing police records. We put that in forty thousand mailboxes.
     마티: 토니 최대 후원자는 아무도 감당 못 하는 타워를 짓고, 토니는 경찰 기록 공개에 두 번 반대했어. 그걸 4만 개 우편함에 넣는 거야.
 
 068. DAN: Is it true?
     댄: 그게 사실이에요?
 
-069. MARTY: Of course it's true, because I don't lie in mail. It's federal, and lying in mail goes to the post office police.
-    마티: 당연히 사실이지. 우편물로는 거짓말 안 해. 연방 사안이거든. 우편물로 거짓말하면 우체국 경찰이 와.
+069. MARTY: Of course it's true. I don't lie in the mail. Mail is federal, and if you lie in the mail, the postal inspectors come for you.
+    마티: 당연히 사실이지. 우편물로는 거짓말 안 해. 우편은 연방 소관이라 우편물로 거짓말하면 우편 감독관이 잡으러 와.
 
-070. DAN: Then let me think overnight, because my first mailer shouldn't be about Tony. I want it to be about something.
-    댄: 그럼 하룻밤 생각해 볼게요. 첫 우편물이 토니에 관한 거면 안 돼요. 뭔가에 관한 거였으면 해요.
+070. DAN: Then let me think about it overnight. My first mailer shouldn't be about Tony; I want it to be about something.
+    댄: 그럼 하룻밤 생각해 볼게요. 첫 우편물이 토니에 관한 거면 안 돼요. 뭔가 내용이 있는 거였으면 해요.
 
-071. MARTY: Everything's about Tony until June twenty-seventh, and after that, it's about the other side, because that's politics.
+071. MARTY: Everything's about Tony until June twenty-seventh. After that, it's about the other side. That's politics.
     마티: 6월 27일까진 전부 토니에 관한 거야. 그 뒤엔 상대 당이고. 그게 정치야.
 
 072. FRANK: Can I say something, as the guy who doesn't do politics?
     프랭크: 나 한마디 해도 돼? 정치 안 하는 사람으로서.
 
-073. MARTY: You've been saying things all day long, DeLuca, so go ahead.
+073. MARTY: You've been saying things all day long, DeLuca. Go ahead.
     마티: 하루 종일 말했잖아, 데루카. 해 봐.
 
 074. FRANK: In thirty-three years as a cop, I learned something about suspects who won't talk. Juries hate them at first, but then, sometimes, they start to respect them.
@@ -263,8 +263,8 @@
 083. DAN: How do you know that?
     댄: 그걸 어떻게 알아?
 
-084. VICTORIA: Dee Washington's grandnephew went to law school with my associate, because in New York, everybody's two people from everybody. Coffee? I'm buying.
-    빅토리아: 디 워싱턴 조카손자가 우리 어소시에이트랑 로스쿨 동기야. 뉴욕에선 누구나 두 사람 건너면 다 알아. 커피? 내가 살게.
+084. VICTORIA: Dee Washington's grandnephew went to law school with my associate. In New York, everybody's two people away from everybody. Do you want coffee? I'm buying.
+    빅토리아: 디 워싱턴 조카손자가 우리 어소시에이트랑 로스쿨 동기야. 뉴욕에선 두 사람만 건너면 다 아는 사이야. 커피 마실래? 내가 살게.
 
 085. DAN: Victoria, I need to ask you about the Larchmont letter.
     댄: 빅토리아, 라치몬트 편지 얘기 좀 해야겠어.
@@ -275,14 +275,14 @@
 087. DAN: I didn't think you did.
     댄: 네가 줬다고 생각 안 했어.
 
-088. VICTORIA: Yes, you did, for about an hour, because I know your face. It's okay, because I'd have thought so too.
+088. VICTORIA: Yes, you did, for about an hour. I know your face. It's okay; I'd have thought so too.
     빅토리아: 아니, 했어. 한 시간쯤은. 네 얼굴 알아. 괜찮아. 나라도 그렇게 생각했을 거야.
 
-089. DAN: Okay, I'll admit it, for about an hour, but not longer.
+089. DAN: Okay, I admit it. For about an hour, but no longer.
     댄: 좋아, 인정할게. 한 시간쯤은. 그 이상은 아니고.
 
-090. VICTORIA: Here's why I texted. I can't talk about Larchmont either, or Castellan, because the same rules apply. We're probably the only two people in this city who can't defend you.
-    빅토리아: 문자 보낸 이유는 이거야. 나도 라치몬트나 Castellan 얘기는 못 해. 같은 규칙이니까. 아마 이 도시에서 너를 변호할 수 없는 사람은 우리 둘뿐일 거야.
+090. VICTORIA: Here's why I texted. I can't talk about Larchmont either, or Castellan, since the same rules apply to me. We're probably the only two people in this city who can't defend you.
+    빅토리아: 문자 보낸 이유는 이거야. 나도 라치몬트나 Castellan 얘기는 못 해. 나한테도 같은 규칙이 적용되니까. 아마 이 도시에서 너를 변호할 수 없는 사람은 우리 둘뿐일 거야.
 
 091. DAN: That's a very strange club to be in.
     댄: 정말 이상한 클럽이네.
@@ -308,7 +308,7 @@
 098. DAN: "The Court thanks Mr. Reardon for his service in this matter."
     댄: "법원은 이 사건에서의 레이든 씨의 노고에 감사한다."
 
-099. VICTORIA: Federal judges don't write that, because I've read ten thousand orders, and I've seen it once.
+099. VICTORIA: Federal judges don't write that. I've read ten thousand orders, and I've seen it once.
     빅토리아: 연방 판사는 그런 말 안 써. 내가 명령을 만 건은 읽었는데 딱 한 번 봤어.
 
 100. DAN: I can't say why he wrote it, though.
@@ -320,13 +320,13 @@
 102. DAN: Victoria, why are you helping me with this?
     댄: 빅토리아, 왜 나를 도와주는 거야?
 
-103. VICTORIA: I'm not helping, because I'm just reading you a public record that any first-year could have found. You were too busy being noble to look.
+103. VICTORIA: I'm not helping. I'm just reading you a public record that any first-year could have found. You were too busy being noble to look.
     빅토리아: 도와주는 거 아니야. 1년 차도 찾을 수 있는 공개 기록을 읽어 주는 것뿐이야. 넌 고결한 척하느라 바빠서 못 본 거고.
 
 104. DAN: That sounds a lot like helping to me, Victoria.
     댄: 나한텐 그게 도와주는 걸로 들리는데, 빅토리아.
 
-105. VICTORIA: Then don't tell anyone, for the sake of my reputation. Also, here's a piece of news, since we're being honest: Grant Holloway offered me a job.
+105. VICTORIA: Then don't tell anyone. I have a reputation to protect. Also, here's a piece of news, since we're being honest: Grant Holloway offered me a job.
     빅토리아: 그럼 아무한테도 말하지 마. 내 평판이 있으니까. 그리고 솔직한 김에 소식 하나. 그랜트 홀러웨이가 나한테 일자리를 제안했어.
 
 106. DAN: At Castellan?
@@ -338,19 +338,19 @@
 108. DAN: Victoria, you know how dangerous those people really are—
     댄: 빅토리아, 그 사람들이 얼마나 위험한지 알잖아—
 
-109. VICTORIA: I know exactly who those people are, and that's why he wants me. That's also why I might say yes, because somebody inside that building should know where the bodies are buried.
+109. VICTORIA: I know exactly who those people are, and that's why he wants me. That's also why I might say yes. Somebody inside that building should know where the bodies are buried.
     빅토리아: 그 사람들이 누군지 정확히 알아. 그래서 날 원하는 거고, 그래서 내가 수락할지도 몰라. 그 건물 안에 누군가는 숨겨진 비밀을 다 알아야 하니까.
 
 110. DAN: That's either very brave of you or very dangerous.
     댄: 그건 아주 용감하거나 아주 위험한 거야.
 
-111. VICTORIA: In my experience, those are the same thing. Careful, Dan, because your halo is showing.
+111. VICTORIA: In my experience, those are the same thing. Careful, Dan. Your halo is showing.
     빅토리아: 내 경험상 그 둘은 같은 거야. 조심해, 댄. 후광 보인다.
 
 112. DAN: It's a little dusty this week, after that mailer.
     댄: 그 우편물 때문에 이번 주엔 좀 먼지가 꼈어.
 
-113. VICTORIA: Dust is good, because nobody trusts a shiny halo, so go read your docket.
+113. VICTORIA: Dust is good. Nobody trusts a shiny halo. Now go read your docket.
     빅토리아: 먼지는 좋아. 반짝이는 후광은 아무도 안 믿거든. 가서 사건 기록이나 읽어.
 
 114. ZOE: It's so unfair that they get to send a whole mailer, and you only get to say one sentence, and it's somebody else's sentence?
@@ -362,7 +362,7 @@
 116. ZOE: Can't you just tell us, not the public, but just me and Mom? We won't tell anybody.
     조이: 그냥 우리한테만 말하면 안 돼? 사람들 말고 나랑 엄마한테만. 아무한테도 말 안 할게.
 
-117. DAN: No, sweetheart, not you and not Mom either, because that's how I know I'm keeping it. If I tell the people I love, it's not a secret anymore, because it's just a smaller audience.
+117. DAN: No, sweetheart, not you and not Mom either. That's how I know I'm keeping it. If I tell the people I love, it's not a secret anymore; it's just a smaller audience.
     댄: 안 돼, 아가. 너도, 엄마도 안 돼. 그래야 내가 지키고 있다는 걸 알 수 있거든. 사랑하는 사람들한테 말하면 더 이상 비밀이 아니야. 청중이 줄어든 것뿐이지.
 
 118. ZOE: That's so annoying, Dad.
@@ -380,7 +380,7 @@
 122. ELENA: No, I was angry, but then I understood. I have patients who tell me things in the emergency room. I've never told your father one of them, not one.
     엘레나: 아니. 화났지. 그러다 이해했어. 응급실에서 나한테 이것저것 털어놓는 환자들이 있거든. 네 아빠한테 그중 하나도 말한 적 없어. 하나도.
 
-123. ZOE: Not even the funny ones, Mom, not even once?
+123. ZOE: Not even the funny ones, Mom? Not even once?
     조이: 웃긴 것도? 엄마, 한 번도?
 
 124. ELENA: Especially not the funny ones, because the funny ones are usually the most embarrassing.
@@ -389,7 +389,7 @@
 125. DAN: There's a man in Elmhurst with a story about a lawn mower, and I've been trying to get it for eleven years.
     댄: 엘름허스트에 잔디 깎는 기계 얘기가 있는 남자가 있어. 11년째 알아내려고 하는데.
 
-126. ELENA: And you'll never get it, because that's the oath, mine and yours.
+126. ELENA: And you never will. That's the oath, mine and yours.
     엘레나: 절대 못 알아낼걸. 그게 선서야. 내 거랑 당신 거.
 
 127. ZOE: Okay, I get it, and I still hate it, but I get it.
@@ -398,22 +398,22 @@
 128. DAN: That's what a good lawyer says about most rules.
     댄: 좋은 변호사는 대부분의 규칙에 대해 그렇게 말해.
 
-129. ELENA: Dan, your phone's ringing on the counter, and I thought I said nine o'clock.
-    엘레나: 댄, 조리대에서 전화 울려. 아홉 시라고 했던 것 같은데.
+129. ELENA: Dan, your phone's ringing on the counter. I thought we said no calls after nine.
+    엘레나: 댄, 조리대에서 전화 울려. 아홉 시 넘으면 전화 안 받기로 한 것 같은데.
 
-130. DAN: It's Monday, not Sunday, and it says "Yvonne Hayes," Darnell's mother, so can I take it?
+130. DAN: It's Monday, not Sunday, and it says "Yvonne Hayes." That's Darnell's mother. Can I take it?
     댄: 일요일 아니고 월요일이야. 그리고 "이본 헤이스"라고 떠. 대널 어머니야. 받아도 돼?
 
-131. ELENA: Yvonne? Take it, because that's not politics, that's family.
-    엘레나: 이본? 받아. 그건 정치가 아니라 가족이야.
+131. ELENA: Yvonne? Then take it, since that's not politics. That's family.
+    엘레나: 이본? 그럼 받아. 그건 정치가 아니라 가족이야.
 
 132. YVONNE: Mr. Reardon, I'm sorry it's late. I just got off a twelve-hour shift with Mrs. Feldstein, who's ninety-four, and she asked about you.
     이본: 레이든 씨, 늦어서 죄송해요. 펠드스타인 할머니랑 열두 시간 근무 막 끝났어요. 아흔넷이신데 레이든 씨 안부를 물으셨어요.
 
-133. DAN: Yvonne, it's never too late for you, so how's Darnell?
+133. DAN: Yvonne, it's never too late for you. How's Darnell?
     댄: 이본, 이본한텐 늦은 시간이란 없어요. 대널은 어때요?
 
-134. YVONNE: Darnell's at Lehman, and he's on the dean's list. He sleeps on the new mattress, and I sleep on the new mattress, because we bought two. But that's not why I'm calling.
+134. YVONNE: Darnell's at Lehman, and he's on the dean's list. He sleeps on a new mattress, and so do I, since we bought two. But that's not why I'm calling.
     이본: 대널은 리먼에 다녀요. 우등생 명단에도 올랐어요. 새 매트리스에서 자요. 저도 새 매트리스에서 자고요. 두 개 샀거든요. 근데 그거 때문에 전화한 건 아니에요.
 
 135. YVONNE: I'm a shop steward at my union, Local Five-Forty in the Bronx, for home care workers. We have thirty thousand members. A shop steward is the one who fights for everybody on the floor.
@@ -422,7 +422,7 @@
 136. DAN: That's like my father, who was a delegate at the bus depot.
     댄: 우리 아버지 같네요. 버스 차고지 대의원이셨거든요.
 
-137. YVONNE: I know, because you said it at the pizza place. Listen, our board meets Thursday to decide on an endorsement. Tony Russo and Leila Haddad are both coming to speak.
+137. YVONNE: I know. You said so at the pizza place. Listen, our board meets Thursday to decide on an endorsement. Tony Russo and Leila Haddad are both coming to speak.
     이본: 알아요. 피자 가게에서 말씀하셨잖아요. 들어 보세요. 목요일에 지지 후보 정하는 이사회가 있어요. 토니 루소도, 레일라 하다드도 연설하러 와요.
 
 138. YVONNE: I asked the president to add you, and she said you're third, so I said, "So was Darnell, until he wasn't." She gave you ten minutes.
@@ -431,13 +431,13 @@
 139. DAN: Ten minutes on Thursday is all I need, so I'll be there.
     댄: 목요일 10분이면 충분해요. 갈게요.
 
-140. YVONNE: Don't come with a speech, because our members are tired. They lift people for a living, and they can hear a lawyer speech from the parking lot.
+140. YVONNE: Don't bring a speech. Our members are tired. They lift people for a living, and they can hear a lawyer speech from the parking lot.
     이본: 연설문 들고 오지 마세요. 우리 조합원들은 지쳐 있어요. 사람을 들어 올리는 게 직업이거든요. 주차장에서도 변호사 연설은 알아들어요.
 
 141. DAN: Then what should I bring?
     댄: 그럼 뭘 가져갈까요?
 
-142. YVONNE: Bring the plain thing you said at the pizza place. Say it plain, Mr. Reardon, because that's all they want.
+142. YVONNE: Bring the plain thing you said at the pizza place. Say it plain, Mr. Reardon. That's all they want.
     이본: 피자 가게에서 했던 그 말이요. 쉬운 말. 쉽게 말하세요, 레이든 씨. 그거면 돼요.
 
 143. DAN: Yvonne, everybody's telling me what to say this week, and you're the first one who told me to say less.
@@ -446,7 +446,7 @@
 144. YVONNE: I take care of old people, and old people don't have time for more. Good night, Mr. Reardon, and tell Dr. Reardon hello.
     이본: 전 노인분들을 돌봐요. 노인분들은 더 들을 시간이 없어요. 안녕히 주무세요, 레이든 씨. 박사님께 안부 전해 주세요.
 
-145. ELENA: Who was it on the phone, because you're smiling?
+145. ELENA: Who was that on the phone? You're smiling at it.
     엘레나: 전화 누구였어? 웃고 있네.
 
 146. DAN: It was a union, giving me ten minutes on Thursday, in third place, with no speech.
@@ -455,11 +455,11 @@
 147. ELENA: And that text that just came in? You're not smiling at that one.
     엘레나: 방금 온 문자는? 그건 보고 안 웃던데.
 
-148. DAN: It's from Dee Washington. It says, "I saw the mailer, and you've been hit, which is good, so now I'm watching. D.W."
+148. DAN: It's from Dee Washington. It says, "I saw the mailer. You've been hit, and that's good. Now I'm watching. D.W."
     댄: 디 워싱턴이야. "우편물 봤어요. 맞았네요. 좋아요. 이제 지켜볼게요. — D.W."
 
-149. ELENA: She actually says that's good?
-    엘레나: 그게 좋다고?
+149. ELENA: She actually thinks getting hit is good?
+    엘레나: 맞은 게 좋다고?
 
 150. DAN: She said she wanted to see how I take a punch, so I guess Thursday's the answer. I'll have ten minutes, no speech, and just plain words.
     댄: 내가 주먹을 어떻게 견디는지 보고 싶다고 했거든. 목요일이 그 답이 되겠지. 10분, 연설문 없이, 그냥 쉬운 말로.
