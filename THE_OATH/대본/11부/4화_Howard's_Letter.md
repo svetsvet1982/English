@@ -7,7 +7,7 @@
 > - 배경: 미드타운 정권 인수팀 사무실, 검사를 마친 편지의 도착(2036년 12월 15일 월 오후 4시) → 포리스트 힐스 부엌, 편지를 읽는 밤(같은 날 밤 10시) → Athena Diner 4번 부스, 아홉 번째 12월 저녁(12월 16일 화 오후 6시 40분) → 같은 다이너, 문 닫은 뒤(밤 9시 30분). 겨울 초입.
 > - 등장인물: Dan, Agent Ocampo, Agent Dana Whitfield, Aisha, Elena, Howard Whitmore, Gus, Mrs. Kalogeropoulos, Peggy(하워드의 옛 비서)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "screened", "willful blindness", "I chose not to know.", "a face the jury trusts", "I owe you an account.", "It's not an apology. It's a confession.", "in hindsight", "carry the box", "make amends", "Let it stand."
+> - 이번 화의 핵심 표현: "screened", "willful blindness", "I chose not to know.", "a face the jury trusts", "Hope is a terrible lawyer.", "That's a lawyer's answer.", "a good place to hide", "It could have gone the other way.", "carry the box", "That costs extra.", "Welcome to being loved."
 > - 복선/연결: 1부 13·17화 "그랜트는 얼굴을 원했고, 자넬 고른 건 나다 — 두 번째 결정은 언젠가" · 1화 "남이 먼저 열어 본 편지" · 1부 아이샤의 2026년 기록(할렘 옷장 상자) · 3화 회고록의 빈 페이지 · 홀러웨이 재판(1월, →9화) · 15부 16화 하워드의 마지막 방문
 
 ---
@@ -15,7 +15,7 @@
 ## 대본
 
 001. OCAMPO: Mr. President-elect, mail screening sent this over, and I'm sorry it took five weeks. It's one envelope, from a Mr. Howard Whitmore.
-    오캄포: 대통령 당선인님, 우편 검사소에서 보낸 겁니다. 5주나 걸려서 죄송합니다. 하워드 화이트모어 씨가 보낸 봉투 하나입니다.
+    오캄포: 대통령 당선인님, 우편 검사소에서 보낸 겁니다. 5주나 걸려서 죄송합니다. 하워드 휘트모어 씨가 보낸 봉투 하나입니다.
 
 002. DAN: Five weeks is about what he said it might take. Has it been opened?
     댄: 5주면 그분이 말한 대로네요. 개봉됐어요?
@@ -26,8 +26,8 @@
 004. DAN: Did anyone on your staff read what's inside?
     댄: 직원 중에 누가 안에 있는 걸 읽었어요?
 
-005. OCAMPO: No, sir. We test the paper, not the words, so we don't read the words unless they're a threat.
-    오캄포: 아닙니다. 저희는 종이를 검사하지 글은 안 봅니다. 글이 위협이 아니라면 읽지 않습니다.
+005. OCAMPO: No, sir. We test the paper, not the words. Nobody reads the words unless something looks like a threat.
+    오캄포: 아닙니다. 저희는 종이를 검사하지 글은 검사하지 않습니다. 위협으로 보이는 게 없으면 아무도 글을 읽지 않습니다.
 
 006. DAN: How would you know it's a threat if you don't read it?
     댄: 안 읽으면 위협인지 어떻게 알아요?
@@ -110,7 +110,7 @@
 032. DAN: So he knew. He didn't know the details, but he knew there was something, and he sent me in to find it.
     댄: 그러니까 아셨던 거네. 세부 내용은 몰랐어도 뭔가 있다는 걸 알았고, 그걸 찾으라고 날 보낸 거야.
 
-033. ELENA: Danny, breathe, because there's more.
+033. ELENA: Danny, breathe. There's more.
     엘레나: 대니, 숨 쉬어. 더 있어.
 
 034. ELENA: "Then you found it, and I asked you for three weeks. I said, 'Make it Grant's idea,' and I said nothing is false until someone signs it. For three weeks, I protected the firm from what I had sent you to find."
@@ -122,23 +122,23 @@
 036. DAN: Her name was Denise Carter, and she testified in 2031.
     댄: 그분 이름은 데니스 카터야. 2031년에 증언하셨어.
 
-037. ELENA: He knows, look. He wrote it in the margin in newer, different ink: "Denise Carter. I looked it up in 2031. Too late, again."
-    엘레나: 아셔, 봐. 여백에 다른, 더 최근 잉크로 쓰셨어. "데니스 카터. 2031년에 찾아봤다. 또 너무 늦게."
+037. ELENA: He knows. Look, he wrote it in the margin in newer, different ink: "Denise Carter. I looked it up in 2031. Too late, again."
+    엘레나: 알고 계셔. 봐, 여백에 다른, 더 최근 잉크로 쓰셨어. "데니스 카터. 2031년에 찾아봤다. 또 너무 늦게."
 
 038. DAN: Keep going, please, before I lose my nerve.
     댄: 계속 읽어 줘, 제발. 내가 용기 잃기 전에.
 
-039. ELENA: "In the end, you carried the box out of the building while I stayed upstairs in my good chair. I let you carry it so I wouldn't have to. I said, 'You'll be back in a year,' as I said to Ruth in 1994."
+039. ELENA: "In the end, you carried the box out of the building while I stayed upstairs in my good chair. I let you carry it so I wouldn't have to. I said, 'You'll be back in a year,' just as I said to Ruth in 1994."
     엘레나: "결국 자넨 상자를 들고 건물을 나갔고, 난 위층 좋은 의자에 남았지. 내가 안 들려고 자네가 들게 놔뒀네. '1년이면 돌아올 거야'라고 했지. 1994년에 루스에게 그랬듯이."
 
-040. ELENA: "Neither of you came back. I've had thirty years to understand that I wasn't predicting, I was hoping. Hope is a terrible lawyer."
+040. ELENA: "Neither of you came back. It took me thirty years to understand that I wasn't predicting. I was hoping. Hope is a terrible lawyer."
     엘레나: "둘 다 돌아오지 않았지. 30년 걸려 알았네. 난 예측한 게 아니라 바랐던 거야. 희망은 형편없는 변호사야."
 
-041. DAN: Hope is a terrible lawyer, and McAllister would love that line.
-    댄: 희망은 형편없는 변호사라니. 매캘리스터가 그 문장 좋아하겠네.
+041. DAN: "Hope is a terrible lawyer." McAllister would love that line.
+    댄: "희망은 형편없는 변호사." 매캘리스터가 그 문장 좋아하겠네.
 
-042. ELENA: This is the last page. "I'm not asking for forgiveness, because you're a busy man. I'm writing so that one person knows the whole record. Every morning now, people will choose what to put in front of you."
-    엘레나: 이게 마지막 장이야. "용서를 구하는 게 아니네. 자넨 바쁜 사람이니까. 한 사람은 기록 전체를 알게 하려고 쓰는 거야. 이제 매일 아침 사람들이 자네 앞에 뭘 놓을지 고를 걸세."
+042. ELENA: This is the last page. "I'm not asking for forgiveness. I'm writing so that one person knows the whole record. Every morning now, people will choose what to put in front of you."
+    엘레나: 이게 마지막 장이야. "용서를 구하는 게 아니네. 한 사람은 기록 전체를 알게 하려고 쓰는 거야. 이제 매일 아침 사람들이 자네 앞에 뭘 놓을지 고를 걸세."
 
 043. ELENA: "Don't be the man who sends a good lawyer into the room so he doesn't have to read the file himself. Read the file, Mr. President, all of it. Yours, Howard."
     엘레나: "좋은 변호사를 방에 들여보내서 자기는 서류를 안 읽어도 되게 하는 사람이 되지 말게. 서류를 읽게, 대통령. 전부 다. 자네의 하워드."
@@ -158,29 +158,29 @@
 048. DAN: That's the same thing. He bet on my conscience, and he won, and I paid for it.
     댄: 그게 그거야. 내 양심에 돈을 걸어서 이기셨고, 값은 내가 치렀어.
 
-049. ELENA: You didn't pay, you left. Paying is what he's been doing every December for ten years. Go to dinner tomorrow and ask him what you need to ask, and then decide what you feel.
+049. ELENA: You didn't pay. You left. Paying is what he's been doing every December for ten years. Go to dinner tomorrow and ask him what you need to ask, and then decide what you feel.
     엘레나: 당신은 값을 안 치렀어. 떠났지. 값을 치른 건 10년 동안 매년 12월마다 그분이 해 온 거야. 내일 저녁 먹으러 가서 물어야 할 걸 물어. 그다음에 기분을 정해.
 
 050. DAN: Facts first, feelings after.
     댄: 사실 먼저, 감정은 나중에.
 
-051. ELENA: I've been married to you long enough to borrow Aisha's lines. Now come to bed, because you can be angry lying down.
-    엘레나: 당신이랑 오래 살아서 아이샤 대사도 빌려 써. 이제 자러 와. 누워서도 화낼 수 있으니까.
+051. ELENA: I've been married to you long enough to borrow Aisha's lines. Now come to bed. You can be angry lying down.
+    엘레나: 당신이랑 오래 살아서 아이샤 대사도 빌려 써. 이제 자러 와. 누워서도 화낼 수 있잖아.
 
 052. GUS: He's been here since six-fifteen in booth four. He's been complaining about the coffee to himself for twenty-five minutes, like he's practicing.
     거스: 여섯 시 십오 분부터 4번 부스에 와 있어. 25분째 혼자서 커피 불평을 하고 있어. 연습하는 것처럼.
 
-053. DAN: Thank you, Gus, I can take it from here.
+053. DAN: Thank you, Gus. I can take it from here.
     댄: 고마워요, 거스. 이제부턴 제가 할게요.
 
-054. GUS: Mr. President-elect, something's wrong, because you're walking like your father after a bad union vote. Sit down, and I'll bring the coffee, but don't hit anybody.
+054. GUS: Mr. President-elect, something's wrong. You're walking like your father after a bad union vote. Sit down and I'll bring the coffee, but don't hit anybody.
     거스: 대통령 당선인님, 뭔가 잘못됐네. 노조 투표에서 진 날 네 아버지처럼 걷고 있어. 앉아. 커피 가져올게. 근데 아무도 때리지 마.
 
 055. HOWARD: Daniel, I can see that you've read it.
     하워드: 대니얼, 읽었다는 게 보이는군.
 
-056. DAN: Elena read it to me, because your voice makes everything sound reasonable. I needed it to sound like what it was.
-    댄: 엘레나가 읽어 줬어요. 선생님 목소리는 뭐든 합리적으로 들리게 만드니까요. 있는 그대로 들려야 했어요.
+056. DAN: Elena read it to me. Your voice makes everything sound reasonable, and I needed it to sound like what it was.
+    댄: 엘레나가 읽어 줬어요. 선생님 목소리는 뭐든 합리적으로 들리게 만드는데, 전 있는 그대로 들어야 했어요.
 
 057. HOWARD: That was wise. Peggy drove me, and she's watching through the window, hoping you'll shout.
     하워드: 현명했군. 페기가 태워 줬는데, 창문으로 보면서 자네가 소리 지르길 바라고 있네.
@@ -188,14 +188,14 @@
 058. DAN: I'm not going to shout at you tonight, Howard.
     댄: 오늘 밤엔 소리 안 지를 거예요, 하워드.
 
-059. HOWARD: She'll be disappointed, and so will I, a little, because shouting would be easier.
-    하워드: 실망하겠군. 나도 조금은. 소리 지르는 게 더 쉬울 테니까.
+059. HOWARD: She'll be disappointed, and so will I, a little. Shouting would be easier.
+    하워드: 실망하겠군. 나도 조금은. 소리 지르는 게 더 쉬울 테니.
 
 060. DAN: I have questions. You taught me never to ask a question I don't know the answer to, but tonight I'm breaking that rule.
     댄: 질문이 있어요. 답을 모르는 질문은 절대 하지 말라고 가르치셨지만, 오늘 밤엔 그 규칙을 깰게요.
 
-061. HOWARD: Good, because that rule is for juries, and this isn't a jury. Ask.
-    하워드: 좋아. 그 규칙은 배심원용이고, 여긴 배심원석이 아니니까. 물어보게.
+061. HOWARD: Good. That rule is for juries, and this isn't a jury. Ask.
+    하워드: 좋아. 그 규칙은 배심원용이고, 여긴 배심원석이 아니야. 물어보게.
 
 062. DAN: When you gave me the case, did you know people were dying?
     댄: 저한테 그 사건을 맡기셨을 때, 사람들이 죽어 가는 걸 아셨어요?
@@ -206,7 +206,7 @@
 064. DAN: That's a lawyer's answer, Howard.
     댄: 그건 변호사의 대답이네요, 하워드.
 
-065. HOWARD: It's the true answer, and it happens to sound like a lawyer's. That's the problem with lawyers, because even our confessions sound like defenses.
+065. HOWARD: It's the true answer, and it happens to sound like a lawyer's. That's the problem with lawyers: even our confessions sound like defenses.
     하워드: 진짜 대답이야. 마침 변호사 대답처럼 들릴 뿐이지. 그게 변호사의 문제야. 고백조차 변론처럼 들리거든.
 
 066. DAN: Here's my second question: why now? Why not in 2026, or in 2031, when I was holding hearings? You had ten Decembers.
@@ -218,13 +218,13 @@
 068. HOWARD: And now you're about to become a man that other people send lawyers to.
     하워드: 그리고 이제 자넨 다른 사람들이 변호사를 보내는 사람이 되려 하지.
 
-069. GUS: Here are two coffees. Mr. Whitmore, I know you're going to complain, so go ahead, since you practiced.
-    거스: 커피 두 잔이요. 화이트모어 씨, 불평하실 거 알아요. 연습하셨으니까 하세요.
+069. GUS: Here are two coffees. Mr. Whitmore, I know you're going to complain, so go ahead. You practiced.
+    거스: 커피 두 잔이요. 휘트모어 씨, 불평하실 거 알아요. 연습하셨으니까 하세요.
 
 070. HOWARD: It tastes like a deposition in August. Thank you, Gus.
     하워드: 8월의 증언 녹취 같은 맛이군. 고맙네, 거스.
 
-071. GUS: That's a good one, so after nine years he's getting better. Mrs. Kalogeropoulos, don't listen to this.
+071. GUS: That's a good one. After nine years, he's getting better. Mrs. Kalogeropoulos, don't listen to this.
     거스: 그거 좋네요. 9년 만에 늘었어요. 칼로게로풀로스 부인, 이건 듣지 마요.
 
 072. MRS. KALOGEROPOULOS: I'm not listening, I'm eating, and my eggs are cold.
@@ -254,11 +254,11 @@
 080. HOWARD: So Ruth told you about 1993.
     하워드: 그러니까 루스가 1993년 얘길 해 줬군.
 
-081. DAN: Ruth told me everything. Every December she told you about the center, and you never told her about the firm, for thirty-two years.
-    댄: 루스는 다 말해 줬어요. 매년 12월에 선생님께 센터 얘기를 하셨는데, 선생님은 32년 동안 회사 얘기를 한 번도 안 하셨죠.
+081. DAN: Ruth told me everything. For thirty-two years, she told you about the center every December, and you never once told her about the firm.
+    댄: 루스는 다 말해 줬어요. 32년 동안 매년 12월에 선생님께 센터 얘기를 하셨는데, 선생님은 회사 얘기를 한 번도 안 하셨죠.
 
-082. HOWARD: That's because I was ashamed of the firm, not of the work but of what I let it become. She knew, and she ordered the fish anyway.
-    하워드: 회사가 부끄러웠으니까. 일이 아니라 내가 회사를 그렇게 되게 놔둔 게. 그녀는 알았지. 그래도 생선을 시켰어.
+082. HOWARD: I was ashamed of the firm, not of the work but of what I let it become. She knew, and she ordered the fish anyway.
+    하워드: 회사가 부끄러웠네. 일이 아니라 내가 회사를 그렇게 되게 놔둔 게. 그녀는 알았지. 그래도 생선을 시켰어.
 
 083. DAN: She always ordered the fish and then complained about it.
     댄: 늘 생선 시키고 나서 불평하셨죠.
@@ -299,7 +299,7 @@
 095. HOWARD: So you stood up.
     하워드: 그래서 일어섰군.
 
-096. DAN: I stood up at two in the morning. It didn't feel brave, it felt like falling.
+096. DAN: I stood up at two in the morning. It didn't feel brave. It felt like falling.
     댄: 새벽 두 시에 일어섰어요. 용감한 느낌이 아니라 떨어지는 느낌이었어요.
 
 097. HOWARD: Why are you telling me this now, after all these years?
@@ -311,8 +311,8 @@
 099. HOWARD: Two minutes, my God. It was two minutes and three lives.
     하워드: 2분이라니, 맙소사. 2분과 세 사람의 목숨이었군.
 
-100. DAN: That's why I won't forgive you tonight, because I don't know if I deserve to.
-    댄: 그래서 오늘 밤 용서 안 할 거예요. 제가 그럴 자격이 있는지 모르니까요.
+100. DAN: So I'm not going to forgive you tonight. I don't know yet if I have the right to.
+    댄: 그래서 오늘 밤엔 용서 안 할 거예요. 제가 용서할 자격이 있는지 아직 모르니까요.
 
 101. HOWARD: That is the most lawyerly thing you've ever said, and the most honest, so I'll take it.
     하워드: 자네가 한 말 중에 가장 변호사답고 가장 정직한 말이군. 받아들이겠네.
@@ -326,8 +326,8 @@
 104. DAN: And you can't talk to me about the trial, or I can't talk to you. I'm not sure which it is anymore.
     댄: 그리고 재판에 대해선 저랑 얘기 못 하시죠. 아니면 제가 못 하는 건가. 이젠 어느 쪽인지 모르겠네요.
 
-105. HOWARD: It's both. Your attorney general made that clear to me in a very polite letter, because she was a judge. She writes politely and means it completely.
-    하워드: 둘 다야. 자네 법무장관이 아주 정중한 편지로 분명히 해 뒀네. 판사였으니까. 정중하게 쓰고 완전히 진심이지.
+105. HOWARD: It's both. Your attorney general made that clear to me in a very polite letter. She was a judge, so she writes politely and means it completely.
+    하워드: 둘 다야. 자네 법무장관이 아주 정중한 편지로 분명히 해 뒀네. 판사였으니 정중하게 쓰고 완전히 진심이지.
 
 106. DAN: Okonjo actually wrote to you?
     댄: 오콘조가 정말 편지를 보냈어요?
@@ -336,7 +336,7 @@
     하워드: 자네나 캐슬런을 대리한 적 있는 모든 사람, 우리 마흔한 명 전부한테. 감탄했네. 내가 채용했을 거야.
 
 108. PEGGY: Excuse me, Mr. Whitmore, but it's nine. You told me to come in at nine if nobody was shouting.
-    페기: 실례합니다, 화이트모어 씨. 아홉 시예요. 아무도 소리 안 지르면 아홉 시에 들어오라고 하셨잖아요.
+    페기: 실례합니다, 휘트모어 씨. 아홉 시예요. 아무도 소리 안 지르면 아홉 시에 들어오라고 하셨잖아요.
 
 109. HOWARD: Peggy, I'm sorry, but nobody shouted.
     하워드: 페기, 미안하네. 아무도 소리 안 질렀어.
@@ -371,7 +371,7 @@
 119. DAN: I don't know yet, because some of it belongs to Carmen, and to Denise Carter, and to Victoria.
     댄: 아직 모르겠어요. 일부는 카르멘 거고, 데니스 카터 거고, 빅토리아 거니까요.
 
-120. HOWARD: Then give it to them, or publish it, or burn it, because it's yours. I'm not your client anymore, and you're not my associate.
+120. HOWARD: Then give it to them, or publish it, or burn it. It's yours. I'm not your client anymore, and you're not my associate.
     하워드: 그럼 그들에게 주든, 공개하든, 태우든 하게. 자네 거야. 난 더 이상 자네 의뢰인이 아니고, 자네도 내 어소시에이트가 아니야.
 
 121. DAN: Who's your lawyer, Howard? Everybody gets one, and that's the whole system.
@@ -380,7 +380,7 @@
 122. HOWARD: I don't have one, because I've never needed one. I've always been the lawyer.
     하워드: 없네. 필요한 적이 없었지. 늘 내가 변호사였으니까.
 
-123. DAN: Then you need one now. Call Victoria, since she asked you first, in March.
+123. DAN: Then you need one now. Call Victoria. She's the one who asked you first, back in March.
     댄: 그럼 이제 필요하세요. 빅토리아한테 전화하세요. 3월에 먼저 물었던 사람이잖아요.
 
 124. HOWARD: She'll put it in her book, in the third volume.
@@ -431,7 +431,7 @@
 139. HOWARD: Exactly, Daniel. Good night.
     하워드: 바로 그거야, 대니얼. 잘 자게.
 
-140. ELENA: You're home, and you're not angry, because I can tell. What happened?
+140. ELENA: You're home, and I can tell you're not angry. What happened?
     엘레나: 왔네. 화 안 났구나. 딱 보면 알아. 무슨 일 있었어?
 
 141. DAN: He took his glasses off. Peggy says that's happened twice in nineteen years.
@@ -449,8 +449,8 @@
 145. DAN: You knew all this time? For ten years?
     댄: 여태 알고 있었어? 10년 동안?
 
-146. ELENA: I'm a doctor, so I read what's on the table. I put the cap back on the pen and went to sleep, and I never asked. You didn't need me to ask, you needed me to know.
-    엘레나: 난 의사야. 식탁에 있는 걸 읽지. 펜 뚜껑 닫고 자러 갔고, 한 번도 안 물었어. 당신은 내가 묻는 게 필요한 게 아니었어. 내가 아는 게 필요했지.
+146. ELENA: I'm a doctor, so I read what's on the table. I put the cap back on the pen and went to sleep, and I never asked. You didn't need me to ask. You needed me to know.
+    엘레나: 난 의사니까 식탁에 있는 걸 읽지. 펜 뚜껑 닫고 자러 갔고, 한 번도 안 물었어. 당신은 내가 묻는 게 필요한 게 아니었어. 내가 아는 게 필요했지.
 
 147. DAN: That's the third person tonight who's known something about me for years and kept it.
     댄: 오늘 밤 나에 대해 몇 년 동안 알고도 말 안 한 사람이 당신까지 셋째야.
