@@ -29,7 +29,7 @@
 005. DAN: Gus, before you go, I have to tell you something, because my mother made me promise.
     댄: 거스, 가기 전에 할 말이 있어요. 엄마가 약속하게 했거든요.
 
-006. GUS: Your mother makes everybody promise, even me, so what is it?
+006. GUS: Your mother makes everybody promise, even me. So what is it?
     거스: 자네 어머니는 다들 약속하게 만들지. 나까지. 그래서 뭔데?
 
 007. DAN: Back in October, during the storm, when you were helping people register with FEMA behind the register, your coffee was good. It was really good.
@@ -41,8 +41,8 @@
 009. DAN: Your coffee during the storm was good.
     댄: 폭풍 때 커피 맛있었어요.
 
-010. GUS: For seventeen years, eighteen now, he complained, and now he says it. Mr. Whitmore, you're a witness, because you heard it.
-    거스: 17년, 아니 이제 18년. 18년 동안 불평하더니 이제 그 말을 하네. 휘트모어 씨, 증인이에요. 들으셨죠.
+010. GUS: For seventeen years, eighteen now, he complained, and now he says it. Mr. Whitmore, you heard it. You're my witness.
+    거스: 17년, 아니 이제 18년. 18년 동안 불평하더니 이제 그 말을 하네. 휘트모어 씨, 들으셨죠. 증인이에요.
 
 011. HOWARD: I heard it, and I'll testify under oath if necessary.
     하워드: 들었어요. 필요하면 선서하고 증언하죠.
@@ -53,8 +53,8 @@
 013. DAN: That's all I want, Gus, and then we can go back to normal.
     댄: 그거면 돼요, 거스. 그다음엔 원래대로 돌아가요.
 
-014. HOWARD: You look older, Daniel, because Washington does that. It aged me ten years in one summer.
-    하워드: 나이 들어 보이는구나, 대니얼. 워싱턴이 그렇게 만들지. 난 여름 한 번에 10년 늙었어.
+014. HOWARD: You look older, Daniel, the way Washington makes everyone look. It aged me ten years in one summer.
+    하워드: 나이 들어 보이는구나, 대니얼. 워싱턴은 다들 그렇게 만들지. 난 여름 한 번에 10년 늙었어.
 
 015. DAN: You worked in Washington once? You never told me that.
     댄: 워싱턴에서 일하셨어요? 한 번도 말씀 안 하셨잖아요.
@@ -65,10 +65,10 @@
 017. DAN: I have one of those, and his name is Ben. He reads everything, even at two in the morning.
     댄: 저한테도 그런 사람 있어요. 벤이라고. 뭐든 다 읽어요. 새벽 두 시에도요.
 
-018. HOWARD: Keep him. I watched your hearing in October on the computer, because Peggy showed me how, and you never said the company's name.
-    하워드: 꼭 붙잡아 둬. 10월 청문회 컴퓨터로 봤어. 페기가 보는 법을 알려 줬지. 넌 회사 이름을 한 번도 안 말하더구나.
+018. HOWARD: Keep him. I watched your hearing in October on the computer after Peggy showed me how, and you never said the company's name.
+    하워드: 꼭 붙잡아 둬. 페기가 보는 법을 알려 줘서 10월 청문회를 컴퓨터로 봤어. 넌 회사 이름을 한 번도 안 말하더구나.
 
-019. DAN: I didn't need to, because everybody in that room knew it.
+019. DAN: I didn't need to, since everybody in that room knew it.
     댄: 그럴 필요가 없었어요. 그 방 사람들은 다 알았으니까요.
 
 020. HOWARD: You used nothing from my building, and I watched for it like a nervous father.
@@ -77,7 +77,7 @@
 021. DAN: So did I pass your test, Howard, or did I slip?
     댄: 그래서 제가 시험에 통과했어요, 하워드? 아니면 실수했어요?
 
-022. HOWARD: You passed. But somebody else was watching too, you know, because Grant Holloway called me the next morning at seven a.m. He wanted to know if you'd done anything wrong.
+022. HOWARD: You passed. But somebody else was watching, too. Grant Holloway called me at seven the next morning. He wanted to know if you'd done anything wrong.
     하워드: 통과했어. 근데 지켜본 사람이 또 있었어. 다음 날 아침 일곱 시에 그랜트 홀러웨이가 전화했거든. 네가 뭘 잘못했는지 알고 싶어 하더라.
 
 023. DAN: What did you tell him, Howard, if you can say?
@@ -104,7 +104,7 @@
 030. HOWARD: Then read it carefully, because when Victoria says read, she's telling you all she's allowed.
     하워드: 그럼 꼼꼼히 읽어. 빅토리아가 읽으라고 할 땐 허락된 걸 전부 말해 주는 거야.
 
-031. DAN: Howard, can I ask you something? Last October you said you were "trying to stand next to people who left," so are you still trying?
+031. DAN: Howard, can I ask you something? Last October you said you were "trying to stand next to people who left." Are you still trying?
     댄: 하워드, 하나 여쭤봐도 돼요? 작년 10월에 "떠난 사람들 옆에 서 보려고 한다"고 하셨잖아요. 아직도 그러세요?
 
 032. HOWARD: I'm sixty-nine years old, and I'm stepping down as chairman of the firm in 2031. I haven't told the partners, so you're the second person to know, after Peggy.
@@ -113,10 +113,10 @@
 033. DAN: You're retiring? I honestly can't picture you doing that.
     댄: 은퇴하신다고요? 솔직히 그런 모습은 상상이 안 되네요.
 
-034. HOWARD: I'm stepping down, because lawyers don't retire. They become "of counsel" and come in on Tuesdays to complain. Don't tell Gus, or he'll put it on the wall.
-    하워드: 물러나는 거야. 변호사는 은퇴 안 해. "고문 변호사"가 돼서 화요일마다 불평하러 나오지. 거스한텐 말하지 마. 벽에 붙일 거야.
+034. HOWARD: I'm stepping down, since lawyers don't retire. They become "of counsel" and come in on Tuesdays to complain. Don't tell Gus, or he'll put it on the wall.
+    하워드: 물러나는 거야. 변호사는 은퇴 안 하거든. "고문 변호사"가 돼서 화요일마다 불평하러 나오지. 거스한텐 말하지 마. 벽에 붙일 거야.
 
-035. DAN: Your secret's safe, because I'm good with secrets. It's my only skill.
+035. DAN: Your secret's safe with me, since I'm good with secrets. It's my only skill.
     댄: 비밀은 지켜 드릴게요. 비밀은 잘 지키거든요. 그게 제 유일한 재주예요.
 
 036. HOWARD: It's not your only skill, but it's your best one. Do you still have Ruth's check?
@@ -125,17 +125,17 @@
 037. DAN: It's in my inside pocket, next to the good pen. It's twenty-five dollars, and I've never cashed it.
     댄: 안주머니에 있어요. 좋은 펜 옆에요. 25달러. 한 번도 현금으로 안 바꿨어요.
 
-038. HOWARD: Good, so don't. She'd be furious that you kept it and pleased that you kept it, both, because Ruth was always both.
-    하워드: 잘했어. 바꾸지 마. 루스는 네가 그걸 갖고 있다는 걸 알면 화도 내고 기뻐도 했을 거야. 둘 다. 루스는 늘 둘 다였지.
+038. HOWARD: Good, then don't cash it. She'd be furious and pleased that you kept it. Ruth was always both.
+    하워드: 잘했어. 바꾸지 마. 루스는 네가 그걸 갖고 있다는 걸 알면 화도 내고 기뻐도 했을 거야. 루스는 늘 둘 다였지.
 
-039. GUS: That's eleven dollars each, same as always, on separate checks, because I know the rules.
+039. GUS: That's eleven dollars each, same as always, on separate checks. I know the rules.
     거스: 각자 11달러. 늘 그렇듯이. 따로 계산. 규칙은 알아요.
 
 040. HOWARD: It's the most honest bill in New York. Same time next year, Daniel?
     하워드: 뉴욕에서 제일 정직한 계산서야. 내년 이맘때 또 볼까, 대니얼?
 
-041. ROSE: Danny, get the big tray, because fish go first. It's seven fishes, because your father's family did seven.
-    로즈: 대니, 큰 쟁반. 생선 먼저. 일곱 가지 생선이야. 네 아버지 집안이 일곱 가지 했거든.
+041. ROSE: Danny, get the big tray. Fish go first. It's seven fishes, because your father's family did seven and mine did eleven, and seven was the compromise.
+    로즈: 대니, 큰 쟁반. 생선 먼저. 일곱 가지 생선이야. 네 아버지 집안은 일곱 가지, 우리 집안은 열한 가지 했거든. 일곱 가지가 타협안이었어.
 
 042. DAN: Ma, seven fishes is Italian, and Dad's family was Irish.
     댄: 엄마, 일곱 가지 생선은 이탈리아 거야. 아빠 집안은 아일랜드계고.
@@ -146,29 +146,29 @@
 044. ALTAGRACIA: In Washington Heights we eat pernil on Christmas Eve, so I brought pernil, and pasteles too. Now it's seven fishes and a pig.
     알타그라시아: 워싱턴 하이츠에선 크리스마스이브에 페르닐을 먹어요. 그래서 페르닐 가져왔어요. 파스텔레스도요. 이제 일곱 가지 생선에 돼지 한 마리네요.
 
-045. ROSE: Good, because the fish needed some company, and they looked lonely.
-    로즈: 잘됐네요. 생선들이 외로워 보였는데 친구가 생겼어요.
+045. ROSE: Good. The fish looked lonely, and now they have some company.
+    로즈: 잘됐네요. 생선들이 외로워 보였는데 이제 친구가 생겼어요.
 
 046. NICKY: Uncle Danny, Grandma said you're in Congress now for real! Did you bring the gavel?
     니키: 대니 삼촌! 할머니가 삼촌 진짜 국회의원 됐대! 의사봉 가져왔어?
 
-047. DAN: I don't have a gavel, Nicky, because only the person in charge has one. I'm a freshman, so I have a yellow pad.
+047. DAN: I don't have a gavel, Nicky. Only the person in charge gets one. I'm a freshman, so I have a yellow pad.
     댄: 삼촌은 의사봉 없어, 니키. 책임자만 갖고 있어. 삼촌은 초선이라 노란 패드밖에 없어.
 
 048. NICKY: That's boring.
     니키: 지루하다.
 
-049. KEVIN: That's what I told him, Nicky. I've been in the NYPD twenty years and I've never had a gavel either, so go help Grandma with the bread.
-    케빈: 내가 그렇게 말했잖아, 니키. 아빠도 경찰 20년인데 의사봉 한 번 못 가져 봤어. 할머니 빵 좀 도와드려.
+049. KEVIN: That's what I told him, Nicky. I've been in the NYPD twenty years, and I've never had a gavel either. Now go help Grandma with the bread.
+    케빈: 내가 그렇게 말했잖아, 니키. 아빠도 경찰 20년인데 의사봉 한 번 못 가져 봤어. 이제 할머니 빵 좀 도와드려.
 
-050. SAM: Grandma, the basement looks different, because there's a new washing machine.
-    샘: 할머니, 지하실이 달라 보여. 새 세탁기가 있어.
+050. SAM: Grandma, the basement looks different, and there's a new washing machine.
+    샘: 할머니, 지하실이 달라 보여. 새 세탁기도 있어.
 
 051. ROSE: That's from FEMA, twenty-one hundred dollars, and your father would've been suspicious of free government money.
     로즈: 재난관리청에서 줬어. 2,100달러. 네 할아버지였으면 공짜 정부 돈을 수상하게 여겼을 거야.
 
-052. DAN: It's not free, Ma, because you paid for it for fifty years.
-    댄: 공짜 아니야, 엄마. 50년 동안 엄마가 낸 거야.
+052. DAN: It's not free, Ma. You paid for it with fifty years of taxes.
+    댄: 공짜 아니야, 엄마. 50년 동안 낸 세금으로 엄마가 산 거야.
 
 053. ROSE: You said that in October, and it's on the refrigerator. Mrs. Kalogeropoulos got eleven thousand.
     로즈: 10월에 그 말 했지. 냉장고에 붙어 있어. 칼로게로풀로스 부인은 1만 1천 달러 받았어.
@@ -182,38 +182,38 @@
 056. ZOE: It's to all of us, with a picture of a horse in a Santa hat, and it says, "Merry Christmas from Senator. He's still slow."
     조이: 우리 모두한테 보낸 거야. 산타 모자 쓴 말 사진이야. "상원의원이 메리 크리스마스를 전합니다. 여전히 느려요"래.
 
-057. ROSE: Put it next to your grandfather's rule, because he would have liked a man with a slow horse.
+057. ROSE: Put it next to your grandfather's rule. He would have liked a man with a slow horse.
     로즈: 할아버지 규칙 옆에 붙여. 할아버지는 느린 말 키우는 남자를 좋아했을 거야.
 
-058. ELENA: Rose, sit down for a second, because you've been standing since four.
+058. ELENA: Rose, sit down for a second. You've been standing since four.
     엘레나: 로즈, 잠깐 앉으세요. 네 시부터 서 계셨잖아요.
 
-059. ROSE: I'm fine, because sitting is for after. Danny, the bread, where did I put the... oh.
+059. ROSE: I'm fine, and sitting is for later. Danny, the bread, where did I put the... oh.
     로즈: 괜찮아. 앉는 건 나중에. 대니, 빵, 내가 어디다... 아.
 
 060. KEVIN: Ma! Ma! Danny, catch the tray!
     케빈: 엄마! 엄마! 형, 쟁반 잡아!
 
-061. DAN: I've got it. Ma? Ma, sit down here, right here.
-    댄: 잡았어. 엄마? 엄마, 앉아. 여기. 여기 앉아.
+061. DAN: I've got the tray. Ma, sit down here, right here in this chair.
+    댄: 쟁반 잡았어. 엄마, 여기 앉아. 이 의자에.
 
-062. ROSE: I'm fine, the room just moved a little. It's the oven, because it's hot.
-    로즈: 괜찮아. 방이 좀 돌았을 뿐이야. 오븐 때문이야. 뜨거워서.
+062. ROSE: I'm fine. The room just moved a little, that's all. It's the heat from the oven.
+    로즈: 괜찮아. 방이 좀 돌았을 뿐이야. 오븐 열기 때문이야.
 
-063. ELENA: Rose, look at me and follow my finger. Good. Now squeeze both my hands, hard. Good, now smile for me. Good. Kevin, get my bag from the car, the blue one.
-    엘레나: 로즈, 저 보세요. 제 손가락 따라 보세요. 좋아요. 이제 제 두 손을 꽉 쥐세요. 세게. 좋아요. 웃어 보세요. 좋아요. 케빈, 차에서 내 가방 가져와. 파란 거.
+063. ELENA: Rose, look at me and follow my finger. Now squeeze both my hands as hard as you can. Good, now smile for me. Kevin, get my blue bag from the car.
+    엘레나: 로즈, 저 보세요. 제 손가락 따라 보세요. 이제 제 두 손을 있는 힘껏 쥐세요. 좋아요, 웃어 보세요. 케빈, 차에서 내 파란 가방 가져와.
 
 064. SAM: Is Grandma okay? Mom, is she okay?
     샘: 할머니 괜찮아? 엄마, 할머니 괜찮아?
 
-065. ELENA: Grandma's okay, Sam, and I'm just checking, because doctors check. That's what we do, so go help Zoe with the plates.
-    엘레나: 할머니 괜찮아, 샘. 그냥 확인하는 거야. 의사는 확인하거든. 그게 우리 일이야. 가서 조이 접시 놓는 거 도와줘.
+065. ELENA: Grandma's okay, Sam. I'm just checking, because that's what doctors do. Go help Zoe with the plates.
+    엘레나: 할머니 괜찮아, 샘. 그냥 확인하는 거야. 의사는 그런 일을 하거든. 가서 조이 접시 놓는 거 도와줘.
 
 066. ALTAGRACIA: Come with me, Sam, and we'll put the pasteles out. Your grandma is a strong woman, but strong women get dizzy too.
     알타그라시아: 이리 와, 샘. 할머니랑 파스텔레스 내놓자. 네 할머니는 강한 분이야. 강한 사람도 어지러울 때가 있어.
 
-067. ELENA: It's time for blood pressure, so put your arm out, Rose. Don't talk, just breathe.
-    엘레나: 혈압 잴게요. 팔 내미세요, 로즈. 말하지 말고 숨만 쉬세요.
+067. ELENA: Now let's check your blood pressure. Put your arm out, Rose, and don't talk. Just breathe.
+    엘레나: 이제 혈압 잴게요. 팔 내미세요, 로즈. 말하지 말고 숨만 쉬세요.
 
 068. ROSE: I can't breathe if I can't talk, because I'm Greek.
     로즈: 말을 못 하면 숨을 못 쉬어. 난 그리스 사람이야.
@@ -227,11 +227,11 @@
 071. KEVIN: Sometimes? Ma, what does sometimes mean?
     케빈: 가끔? 엄마, 가끔이 무슨 뜻이야?
 
-072. ROSE: It means when I remember, and when they don't make me tired. They make me tired, Kevin, and I have things to do, because I had eleven fishes to make.
+072. ROSE: It means when I remember, and when they don't make me tired. They make me tired, Kevin, and I have things to do. I had eleven fishes to make.
     로즈: 기억날 때. 그리고 피곤하지 않을 때. 그 약 먹으면 피곤해, 케빈. 할 일이 있잖아. 생선을 열한 가지나 만들어야 했다고.
 
-073. DAN: It was seven, Ma, because you compromised with Altagracia's pig.
-    댄: 일곱 가지였잖아, 엄마. 알타그라시아 돼지랑 타협했잖아.
+073. DAN: It was seven, Ma. You compromised, remember?
+    댄: 일곱 가지였잖아, 엄마. 타협했잖아, 기억 안 나?
 
 074. ROSE: Don't make jokes when I'm sick.
     로즈: 아플 때 농담하지 마.
@@ -239,8 +239,8 @@
 075. ELENA: Rose, I want to take you to the emergency room now, just to check, for an hour or maybe two.
     엘레나: 로즈, 지금 응급실에 모시고 가고 싶어요. 확인만요. 한 시간, 길어야 두 시간.
 
-076. ROSE: On Christmas Eve? No, absolutely not, because the pernil is in the oven and Altagracia drove from Washington Heights, so I'm not going anywhere.
-    로즈: 크리스마스이브에? 안 돼. 절대 안 돼. 페르닐이 오븐에 있고, 알타그라시아가 워싱턴 하이츠에서 차 몰고 왔어. 난 아무 데도 안 가.
+076. ROSE: On Christmas Eve? Absolutely not, not with the pernil in the oven and Altagracia here all the way from Washington Heights. I'm not going anywhere.
+    로즈: 크리스마스이브에? 절대 안 돼. 페르닐이 오븐에 있고, 알타그라시아가 워싱턴 하이츠에서 여기까지 왔는데. 난 아무 데도 안 가.
 
 077. ELENA: Rose, I work in an emergency room. Do you know how many grandmothers come in on December twenty-sixth because they didn't come on the twenty-fourth?
     엘레나: 로즈, 저 응급실에서 일해요. 24일에 안 와서 26일에 실려 오는 할머니들이 얼마나 많은지 아세요?
@@ -248,10 +248,10 @@
 078. ROSE: How many?
     로즈: 몇 명이나?
 
-079. ELENA: There are too many, and some of them don't go home.
-    엘레나: 너무 많아요. 집에 못 가시는 분도 있어요.
+079. ELENA: Too many, Rose, and some of them don't go home.
+    엘레나: 너무 많아요, 로즈. 집에 못 가시는 분도 있어요.
 
-080. KEVIN: Ma, listen to her, because she's the only doctor in this family. Danny's a lawyer and I'm a cop, so we're useless.
+080. KEVIN: Ma, listen to her. She's the only doctor in this family. Danny's a lawyer and I'm a cop, so we're useless.
     케빈: 엄마, 형수 말 들어. 이 집 유일한 의사잖아. 형은 변호사고 난 경찰이야. 우린 쓸모없어.
 
 081. ROSE: Fine, a compromise, like the fishes. Elena checks me again in one hour, and if it's still high, I go. If it's lower, I go tomorrow morning to Dr. Pappas, with you.
@@ -266,7 +266,7 @@
 084. ELENA: Like a grandmother who wants to see Sam graduate, yes.
     엘레나: 샘 졸업하는 거 보고 싶은 할머니처럼요. 네.
 
-085. ROSE: That's not fair, and you know that's not fair, so give me the pill.
+085. ROSE: That's not fair, and you know it's not fair. Give me the pill.
     로즈: 그건 반칙이야. 반칙인 거 알잖아. 약 줘.
 
 086. ELENA: It's one fifty-eight over ninety-two an hour later, which is better. It's not good, but it's better, so tomorrow it's Dr. Pappas.
@@ -278,8 +278,8 @@
 088. DAN: It's freezing out here, Kev, so make it quick.
     댄: 밖에 엄청 추워, 케브. 빨리 말해.
 
-089. KEVIN: Good, because I need to be cold. Danny, she's seventy-five, and she told me in November the room "moved" once, in the shower, and I didn't tell you.
-    케빈: 잘됐네. 좀 추워야겠어. 형, 엄마 일흔다섯이야. 11월에 샤워하다가 방이 "돌았다"고 했어. 형한텐 말 안 했어.
+089. KEVIN: Good. I need to be cold right now. Danny, she's seventy-five, and she told me in November the room "moved" once, in the shower, and I didn't tell you.
+    케빈: 잘됐네. 지금은 좀 추워야겠어. 형, 엄마 일흔다섯이야. 11월에 샤워하다가 방이 "돌았다"고 했어. 형한텐 말 안 했어.
 
 090. DAN: Why didn't you tell me about it back then?
     댄: 그때 왜 그걸 나한테 말 안 했어?
@@ -296,10 +296,10 @@
 094. DAN: Every night, I promise, at ten p.m.
     댄: 매일 밤. 약속해. 밤 열 시.
 
-095. KEVIN: Not everything's a case, Danny, but this one is, because this one's ours.
+095. KEVIN: Not everything's a case, Danny. But this one is. This one's ours.
     케빈: 세상일이 다 사건은 아니야, 형. 근데 이건 사건이야. 이건 우리 거야.
 
-096. ELENA: Dan, the kids are asleep, so sit down, because I want to tell you something before you hear it from anyone else.
+096. ELENA: Dan, the kids are asleep. Sit down. I want to tell you something before you hear it from anyone else.
     엘레나: 댄, 애들 잠들었어. 앉아. 다른 데서 듣기 전에 할 말이 있어.
 
 097. DAN: Is this about the hospital in Washington, the job offer?
@@ -314,16 +314,16 @@
 100. ELENA: They wanted an answer by Christmas, so I gave it to them early, because I didn't want to think about it on Christmas Eve. And then tonight happened, and I knew I was right.
     엘레나: 크리스마스까지 답을 달라고 했으니까 일찍 줬어. 크리스마스이브에 그 생각 하기 싫었거든. 그러고 오늘 밤 일이 있었지. 내가 옳았다는 걸 알았어.
 
-101. DAN: Elena, if it's because of me...
+101. DAN: Elena, if this is about me...
     댄: 엘레나, 만약 나 때문이라면...
 
-102. ELENA: Dan, let me finish, because it's not because of you, and that's the part I want you to hear. It's because of four things, and none of them is you.
+102. ELENA: Dan, let me finish. It's not about you, and that's the part I want you to hear. There are four reasons, and none of them is you.
     엘레나: 댄, 끝까지 들어. 당신 때문 아니야. 그 부분을 꼭 들었으면 해. 이유가 네 가지인데, 그중에 당신은 없어.
 
 103. DAN: Then tell me what they are, one at a time.
     댄: 그럼 하나씩 말해 줘.
 
-104. ELENA: The first is Elmhurst, where there were twenty-nine people in my hallway last Tuesday. If I leave, nobody fixes that hallway, because Marisol can't do it alone, and I trained half the night shift.
+104. ELENA: The first is Elmhurst, where there were twenty-nine people in my hallway last Tuesday. If I leave, nobody fixes that hallway. Marisol can't do it alone, and I trained half the night shift.
     엘레나: 첫째는 엘름허스트야. 지난 화요일에 복도에 스물아홉 명이 있었어. 내가 떠나면 그 복도는 아무도 못 고쳐. 마리솔 혼자선 못 해. 야간 근무 절반은 내가 가르쳤어.
 
 105. ELENA: The second is your mother, and you saw her tonight. She lives twelve minutes from Kevin and twenty-five from me, not four hours away on a train.
@@ -333,12 +333,12 @@
     댄: 세 번째 이유는? 듣고 있어.
 
 107. ELENA: The third is Zoe, with her last year and a half at Bronx Science, her debate team, and her friends. I'm not moving a seventeen-year-old in her junior year so I can have a bigger office.
-    엘레나: 셋째는 조이야. 브롱크스 사이언스 마지막 1년 반, 토론팀, 친구들. 내 사무실 넓히자고 열일곱 살짜리를 고3 때 이사시키진 않을 거야.
+    엘레나: 셋째는 조이야. 브롱크스 사이언스 마지막 1년 반, 토론팀, 친구들. 내 사무실 넓히자고 열일곱 살짜리를 고2 때 이사시키진 않을 거야.
 
 108. DAN: And what's the fourth one, the last one?
     댄: 네 번째는? 마지막 거.
 
-109. ELENA: The fourth is the selfish one. In Washington, I'd be "the congressman's wife" who runs an ER, but here I'm Dr. Reardon who runs the night shift. I don't want to be explained by you, because I want to be me.
+109. ELENA: The fourth is the selfish one. In Washington, I'd be "the congressman's wife" who runs an ER, but here I'm Dr. Reardon who runs the night shift. I don't want to be explained by you. I want to be me.
     엘레나: 넷째는 이기적인 거야. 워싱턴에선 응급실을 맡은 "의원 부인"이 될 거야. 여기선 야간 근무를 이끄는 레이든 선생이고. 당신으로 설명되고 싶지 않아. 나 자신이고 싶어.
 
 110. DAN: That's not selfish at all.
@@ -347,7 +347,7 @@
 111. ELENA: It's a little selfish, but I'm allowed. I've been married to a man who left a law firm for his conscience, so I can turn down a job for mine.
     엘레나: 조금은 이기적이야. 그래도 돼. 난 양심 때문에 로펌을 떠난 남자랑 결혼했어. 그러니 나도 내 양심 때문에 일자리를 거절할 수 있어.
 
-112. DAN: I wanted you to say yes, a little, and I want you to know that, because I'm tired of the train.
+112. DAN: I wanted you to say yes, a little, and I want you to know that. I'm tired of the train.
     댄: 당신이 수락하길 바랐어. 조금은. 그건 알아줬으면 해. 기차가 지겨워.
 
 113. ELENA: I know you did, and you didn't say it because you're a good man. But you have a very loud face, and I married that face.
@@ -359,10 +359,10 @@
 115. ELENA: Zoe, go to bed.
     엘레나: 조이, 들어가 자.
 
-116. ZOE: In a minute. Mom, did you say no because of me, because of school?
-    조이: 좀 있다가. 엄마, 나 때문에 거절했어? 학교 때문에?
+116. ZOE: In a minute. Mom, was it me? Did you say no so I could finish school here?
+    조이: 좀 있다가. 엄마, 나 때문이야? 내가 여기서 학교 마치라고 거절한 거야?
 
-117. ELENA: It's partly because of you, partly because of Grandma, and mostly because of me, so it's all three.
+117. ELENA: Partly you, partly Grandma, and mostly me. It's all three.
     엘레나: 일부는 너 때문이고, 일부는 할머니 때문이고, 대부분은 나 때문이야. 셋 다야.
 
 118. ZOE: Okay, then I have to say something, since everybody's saying things before, not after. Mr. Castro wants me to apply to Michigan, for debate and for pre-law.
@@ -377,13 +377,13 @@
 121. ELENA: Ten hours away.
     엘레나: 열 시간이라니.
 
-122. ZOE: I know, so I'll be a weekend daughter, like Dad's a weekend dad, except I'll come home at Thanksgiving, and he comes home on Thursdays.
+122. ZOE: I know. So I'll be a weekend daughter, like Dad's a weekend dad, except I'll come home at Thanksgiving, and he comes home on Thursdays.
     조이: 알아. 그럼 난 주말 딸이 되는 거지. 아빠가 주말 아빠인 것처럼. 다른 점은 난 추수감사절에 오고 아빠는 목요일마다 온다는 거.
 
 123. DAN: Zoe, I'm sorry about what I said on the train in March.
     댄: 조이, 3월에 기차 일로 한 말 미안해.
 
-124. ZOE: You didn't say anything about the train, because I said it: "You're a dad on weekends." I've been thinking about it since, and I was right, but I was also... a little wrong.
+124. ZOE: You didn't say anything. I'm the one who said it: "You're a dad on weekends." I've been thinking about it since, and I was right, but I was also... a little wrong.
     조이: 아빠가 한 말 없어. 내가 했지. "아빠는 주말 아빠야." 그 뒤로 계속 생각했어. 내 말이 맞았어. 근데 조금... 틀리기도 했어.
 
 125. DAN: How were you wrong?
@@ -395,10 +395,10 @@
 127. ELENA: When did you get so wise, Zoe, and who taught you that?
     엘레나: 조이, 언제 이렇게 현명해졌어? 누가 가르쳐 줬어?
 
-128. ZOE: Grandma did, because she says wisdom is just being right after you were wrong. I'm going to bed now, so Merry Christmas, and don't be loud.
+128. ZOE: Grandma did. She says wisdom is just being right after you were wrong. I'm going to bed now. Merry Christmas, and don't be loud.
     조이: 할머니가. 지혜는 틀리고 난 다음에 맞는 거래. 이제 자러 갈게. 메리 크리스마스. 시끄럽게 하지 마.
 
-129. DR. PAPPAS: Mrs. Reardon, it's one forty-eight over eighty-eight this morning, which is better. But I know what you've been doing, because Elena told me you've been skipping.
+129. DR. PAPPAS: Mrs. Reardon, it's one forty-eight over eighty-eight this morning, which is better. But I know what you've been doing. Elena told me you've been skipping.
     파파스 선생님: 레이든 부인, 오늘 아침엔 148에 88이네요. 나아졌어요. 그런데 뭘 하셨는지 알아요. 엘레나가 말해 줬어요. 약 거르셨죠.
 
 130. ROSE: I've been busy, Dr. Pappas.
@@ -413,10 +413,10 @@
 133. DR. PAPPAS: Because my mother kept hers in the same place, and every Greek mother in Astoria keeps her pills next to the cookies. I'm changing your pill to a new one that won't make you as tired.
     파파스 선생님: 우리 어머니도 똑같은 데 두셨거든요. 애스토리아 그리스 엄마들은 다 쿠키 옆에 약을 둬요. 약을 새것으로 바꿔 드릴게요. 덜 피곤할 거예요.
 
-134. DAN: Ma, it's one pill every morning with your coffee, so promise me.
+134. DAN: Ma, it's one pill every morning with your coffee. Promise me.
     댄: 엄마, 매일 아침 커피랑 약 하나. 약속해.
 
-135. ROSE: You're making me promise? I make people promise, because that's my job.
+135. ROSE: You're making me promise? Making people promise is my job.
     로즈: 네가 나한테 약속하라고? 약속하게 만드는 건 내 일이야.
 
 136. DAN: Then I'm taking your job for one morning, in writing, on the refrigerator.
@@ -461,7 +461,7 @@
 149. BEN: The company's general counsel signed it, sir: Victoria Ashford, dated March eighth, her first week on the job.
     벤: 회사 법무총괄이요, 의원님. 빅토리아 애시퍼드. 3월 8일 자예요. 출근 첫 주에요.
 
-150. DAN: "Read it very carefully," she told me, because she was telling me her own name was on it. Ben, after New Year's we start again from five cosponsors, so bring page three.
+150. DAN: "Read it very carefully," she told me. She was telling me her own name was on it. Ben, after New Year's we start again from five cosponsors, so bring page three.
     댄: "아주 꼼꼼히 읽어 봐." 그렇게 말했어요. 자기 이름이 거기 있다고 알려 준 거였어요. 벤, 새해 지나면 공동발의자 다섯 명에서 다시 시작해요. 3쪽 가져와요.
 
 ---
