@@ -20,17 +20,17 @@
 002. DAN: Mrs. Ward, I'm Dan Reardon, and it's good to finally meet you.
     댄: 워드 부인, 댄 레이든입니다. 드디어 뵙게 돼서 반갑습니다.
 
-003. LORETTA: You lost my son's appeal, and you wrote him back, so you did both. Sit down, because you get the good chair that doesn't wobble.
-    로레타: 당신이 우리 아들 항소에서 졌지. 그리고 답장도 했고. 둘 다 했네. 앉아요. 안 흔들리는 좋은 의자 줄게.
+003. LORETTA: You lost my son's appeal, and you wrote him back, so you did both. Sit down. You get the good chair, the one that doesn't wobble.
+    로레타: 변호사 양반이 우리 아들 항소에서 졌지. 그리고 답장도 했고. 둘 다 했네. 앉아요. 안 흔들리는 좋은 의자 줄게.
 
-004. PITTS: I'm Lorraine Pitts, and I represent Ms. Greene after thirty years at Legal Aid. Mrs. Ward, thank you for having us in your home.
-    피츠: 로레인 피츠입니다. 그린 씨를 대리해요. 법률구조협회에서 30년 일했어요. 워드 부인, 집으로 불러 주셔서 감사합니다.
+004. PITTS: I'm Lorraine Pitts. I spent thirty years at Legal Aid, and now I represent Ms. Greene. Mrs. Ward, thank you for having us in your home.
+    피츠: 로레인 피츠입니다. 법률구조협회에서 30년 일했고, 지금은 그린 씨를 대리해요. 워드 부인, 집으로 불러 주셔서 감사합니다.
 
 005. LORETTA: Ruth told me about you, and she said you're the toughest lawyer she knows, except her.
-    로레타: 루스가 당신 얘기 했어요. 자기가 아는 제일 깐깐한 변호사래요. 자기 빼고.
+    로레타: 루스가 피츠 변호사님 얘기 했어요. 자기가 아는 제일 깐깐한 변호사래요. 자기 빼고.
 
-006. PITTS: Ruth always adds "except her," because it's her signature.
-    피츠: 루스는 늘 "나 빼고"를 붙여요. 그게 그 사람 서명이죠.
+006. PITTS: Ruth always adds "except her" to everything. It's her signature.
+    피츠: 루스는 늘 뭐든 "나 빼고"를 붙여요. 그게 그 사람 서명이죠.
 
 007. AISHA: Mrs. Ward, I'm Aisha, and I'm a notary, so I'll stamp Tasha's statement.
     아이샤: 워드 부인, 저는 아이샤예요. 공증인이에요. 타샤 진술서에 도장 찍을 거예요.
@@ -53,8 +53,8 @@
 013. TASHA: Hello, Mrs. Ward.
     타샤: 안녕하세요, 워드 부인.
 
-014. LORETTA: Tasha, look at you, because you got so tall, baby girl.
-    로레타: 타샤, 너 좀 봐. 키가 많이 컸구나, 아가.
+014. LORETTA: Tasha, look at you, all grown up. You got so tall, baby girl.
+    로레타: 타샤, 너 좀 봐. 다 컸네. 키가 많이 컸구나, 아가.
 
 015. TASHA: I was fifteen the last time you saw me, in the courtroom, and you were in the second row, but you didn't look at me.
     타샤: 마지막으로 보셨을 때 열다섯이었어요. 법정에서요. 두 번째 줄에 앉아 계셨는데 저를 안 보셨어요.
@@ -80,7 +80,7 @@
 022. LORETTA: Then say it, baby.
     로레타: 그럼 말해, 아가.
 
-023. TASHA: I said your son killed Tony Vasquez, in a room with a window and in a courtroom, under oath, but it wasn't true, because I didn't know who did it. I saw a man for one second.
+023. TASHA: I said your son killed Tony Vasquez, in a room with a window and in a courtroom, under oath. It wasn't true. I didn't know who did it. I saw a man for one second.
     타샤: 제가 아드님이 토니 바스케스를 죽였다고 했어요. 유리창 있는 방에서, 법정에서, 선서하고. 사실이 아니었어요. 누가 했는지 몰랐어요. 그 남자를 1초 봤어요.
 
 024. LORETTA: I know.
@@ -92,23 +92,23 @@
 026. LORETTA: I know that too, baby.
     로레타: 그것도 알아, 아가.
 
-027. TASHA: You lost fifteen years with Eli because of me, and you took two buses and a train every month because of me. I'm sorry, so sorry, and I've been sorry since I was fifteen.
-    타샤: 저 때문에 일라이랑 15년을 잃으셨어요. 저 때문에 매달 버스 두 번, 기차 한 번 타셨고요. 죄송해요. 정말 죄송해요. 열다섯 살 때부터 계속 죄송했어요.
+027. TASHA: You lost fifteen years with Eli, and you took two buses and a train every month, all because of me. I'm sorry, so sorry, and I've been sorry since I was fifteen.
+    타샤: 저 때문에 일라이랑 15년을 잃으셨고, 매달 버스 두 번, 기차 한 번 타셨어요. 죄송해요. 정말 죄송해요. 열다섯 살 때부터 계속 죄송했어요.
 
-028. LORETTA: Look at me, Tasha, look at me. You didn't take fifteen years, because a man with a badge took them, and he used you to do it. You were the tool. He was the hand.
+028. LORETTA: Look at me, Tasha, look at me. You didn't take fifteen years. A man with a badge took them, and he used you to do it. You were the tool. He was the hand.
     로레타: 나 봐, 타샤. 나 봐. 15년을 가져간 건 네가 아니야. 배지 단 남자가 가져갔어. 너를 써서. 넌 도구였고, 그 사람이 손이었어.
 
 029. TASHA: But I said the words out loud, in front of everyone.
     타샤: 그래도 제가 그 말을 했어요. 소리 내서, 모두 앞에서.
 
-030. LORETTA: And now you're going to say different words, true ones, because that's what you came here for, not for me to forgive you.
+030. LORETTA: And now you're going to say different words, true ones. That's what you came here for, not for me to forgive you.
     로레타: 이제 다른 말을 할 거잖아. 진짜 말. 그거 하러 온 거야. 내가 용서해 주길 바라서 온 게 아니라.
 
 031. TASHA: Do you forgive me? You don't have to answer today.
     타샤: 용서하세요? 오늘 대답 안 하셔도 돼요.
 
-032. LORETTA: I wrote you one line last year: "I don't hate you. Come when you're ready." You came, and that's my answer, but I'll need more time for the rest, because I'm sixty-eight and I'm allowed to be slow.
-    로레타: 작년에 너한테 한 줄 썼지. "널 미워하지 않아. 준비되면 와." 네가 왔어. 그게 내 대답이야. 나머지는 시간이 더 필요해. 난 예순여덟이야. 느려도 돼.
+032. LORETTA: I wrote you one line last year: "I don't hate you. Come when you're ready." You came, and that's my answer. The rest will take more time. I'm sixty-eight, and I'm allowed to be slow.
+    로레타: 작년에 너한테 한 줄 썼지. "널 미워하지 않아. 준비되면 와." 네가 왔어. 그게 내 대답이야. 나머지는 시간이 더 걸릴 거야. 난 예순여덟이야. 느려도 돼.
 
 033. TASHA: Okay, okay.
     타샤: 네, 네.
@@ -137,8 +137,8 @@
 041. PITTS: "I identified number four because of what the detective said, and because I was afraid for my brother. I do not know whether Eli Ward was the man I saw. I do not believe he was."
     피츠: "본인은 형사의 말 때문에, 그리고 오빠가 걱정되어 4번을 지목했다. 일라이 워드가 본인이 본 남자인지 모른다. 그였다고 믿지 않는다."
 
-042. TASHA: That's true, all of it, and that's the truth.
-    타샤: 사실이에요. 전부요. 그게 진실이에요.
+042. TASHA: That's true, all of it, and I remember every word.
+    타샤: 사실이에요. 전부요. 한 마디 한 마디 다 기억나요.
 
 043. AISHA: Then sign here and date it June twenty-seventh, 2027.
     아이샤: 그럼 여기 서명하고 날짜 적어요. 2027년 6월 27일.
@@ -149,14 +149,14 @@
 045. LORETTA: Here, hold my hand with the other one, and now sign.
     로레타: 자, 다른 손으로 내 손 잡아. 이제 서명해.
 
-046. AISHA: Sworn and subscribed before me this twenty-seventh day of June, and with the stamp, it's done.
-    아이샤: 본인 앞에서 6월 27일 선서 및 서명. 도장. 끝났어요.
+046. AISHA: Sworn and subscribed before me this twenty-seventh day of June. Now the stamp, and it's done.
+    아이샤: 본인 앞에서 6월 27일 선서 및 서명. 이제 도장 찍고, 끝났어요.
 
 047. DAN: Thank you, Tasha, for everything you did today.
     댄: 고마워요, 타샤. 오늘 해 준 모든 것에.
 
-048. TASHA: Don't thank me, thank my boys, and this kitchen, because nowhere else would have worked.
-    타샤: 저한테 고마워하지 마세요. 우리 아들들한테, 그리고 이 부엌한테요. 다른 데선 안 됐을 거예요.
+048. TASHA: Don't thank me. Thank my boys, and thank this kitchen. Nowhere else would have worked.
+    타샤: 저한테 고마워하지 마세요. 우리 아들들한테, 그리고 이 부엌한테 고마워하세요. 다른 데선 안 됐을 거예요.
 
 049. LORETTA: There's one more thing: my closet has fifteen scrapbooks, one per year, with every article and every letter, and when you need them, they're yours.
     로레타: 하나 더 있어요. 옷장에 스크랩북이 열다섯 권 있어요. 1년에 한 권씩. 기사, 편지 전부요. 필요하면 다 가져가요.
@@ -212,7 +212,7 @@
 066. DAN: I knew about the client. I didn't know you counted him.
     댄: 의뢰인 얘긴 알았어요. 루스가 그분을 세는 줄은 몰랐어요.
 
-067. RUTH: I count him every December. Over fish he complains about.
+067. RUTH: I count him every December, over the fish he complains about.
     루스: 매년 12월마다 세지. 그 사람이 불평하는 생선 앞에서.
 
 068. RUTH: Dan, can I ask you something now? It's a hypothetical, and lawyers love hypotheticals.
@@ -227,13 +227,13 @@
 071. DAN: Ruth, what did they tell you?
     댄: 루스, 병원에서 뭐래요?
 
-072. RUTH: Nothing yet, because they only took pictures, and the results come in a week. Answer the question, Counselor.
+072. RUTH: Nothing yet. They only took pictures, and the results come in a week. Answer the question, Counselor.
     루스: 아직 아무 말도. 사진만 찍었어. 결과는 일주일 뒤야. 질문에 대답해, 변호사.
 
 073. DAN: Hypothetically, yes, but I'd do it badly without you, and I'd bring a cart.
     댄: 가정이라면, 네. 근데 루스 없으면 엉망일 거예요. 카트 끌고 다니겠죠.
 
-074. RUTH: Then you'd learn, because you learn fast, slower than June but faster than most.
+074. RUTH: Then you'd learn. You learn fast, slower than June but faster than most.
     루스: 그럼 배우겠지. 넌 빨리 배워. 준보단 느리지만 대부분보단 빨라.
 
 075. DAN: Will you tell me when the results come back?
@@ -257,11 +257,11 @@
 081. DAN: And if it works, Ruth, and it saves Eli?
     댄: 그럼 그게 통하면요, 루스? 일라이를 구하면요?
 
-082. RUTH: Then thank the people, not the law: Tasha, Loretta, and Frank and his socks, because the law just held the door.
+082. RUTH: Then thank the people, not the law: Tasha, Loretta, and Frank and his socks. The law just held the door.
     루스: 그럼 사람들한테 고마워해. 법 말고. 타샤, 로레타, 그리고 프랭크랑 그 양말. 법은 문을 잡아 줬을 뿐이야.
 
-083. RUTH: They're calling my name, so don't come in, but sit here and pretend to read.
-    루스: 내 이름 부른다. 들어오지 마. 여기 앉아서 읽는 척하고 있어.
+083. RUTH: They're calling my name. Don't come in with me. Sit here and pretend to read.
+    루스: 내 이름 부른다. 따라 들어오지 마. 여기 앉아서 읽는 척하고 있어.
 
 084. DAN: I'll be right here. I'm not going anywhere, Ruth.
     댄: 여기 있을게요. 아무 데도 안 가요, 루스.
@@ -287,8 +287,8 @@
 091. AISHA: Second, there's a constitutional violation, because the detective mentioned a lineup report at trial that the prosecution never turned over, which is Brady and Rosario, under paragraph h.
     아이샤: 둘째, 헌법 위반. 형사가 재판에서 언급한 식별 절차 보고서를 검찰이 넘기지 않았어요. 브래디랑 로사리오요. h호예요.
 
-092. AISHA: And third, actual innocence. And a separate request under section 440.30 to test the black knit hat for DNA.
-    아이샤: 그리고 셋째, 실제 무죄. 그리고 검은 니트 모자 DNA 감정을 위한 440.30조 별도 요청.
+092. AISHA: And third, actual innocence. There's also a separate request under section 440.30 to test the black knit hat for DNA.
+    아이샤: 그리고 셋째, 실제 무죄. 그리고 검은 니트 모자 DNA 감정을 위한 440.30조 별도 요청도 있어요.
 
 093. FRANK: You put the detective's name in there, in the motion?
     프랭크: 형사 이름도 거기 넣었어? 신청서에?
@@ -296,7 +296,7 @@
 094. DAN: It's in the motion on page four. Do you want to see it?
     댄: 신청서 4쪽에 있어요. 보실래요?
 
-095. FRANK: Not yet, because I said I'd read it after she signed, and I will, after the Fourth, so I get one more week of not knowing.
+095. FRANK: Not yet. I said I'd read it after she signed, and I will, after the Fourth. I get one more week of not knowing.
     프랭크: 아직. 서명하고 나서 읽겠다고 했잖아. 읽을 거야. 독립기념일 지나고. 모르는 채로 일주일만 더.
 
 096. DAN: Why do you want one more week of that?
@@ -305,7 +305,7 @@
 097. FRANK: Because I worked the Bronx for twenty years, kid. If I know the name, I'll know the man. And I want to enjoy one more barbecue before I find out who he is.
     프랭크: 브롱크스에서 20년 일했으니까, 이 친구야. 이름을 알면 그 사람을 알게 될 거야. 그게 누군지 알기 전에 바비큐 한 번만 더 즐기고 싶어.
 
-098. DELGADO: People versus Eli Ward, so counsel, please approach. Mr. Reardon, your motion came in this morning, and you asked for an early conference, so here it is.
+098. DELGADO: People versus Eli Ward. Counsel, please approach. Mr. Reardon, your motion came in this morning, and you asked for an early conference, so here it is.
     델가도: 피플 대 일라이 워드. 변호인들, 앞으로 나오세요. 레이든 변호사, 신청서가 오늘 아침 들어왔죠. 조기 협의를 요청했고요. 지금 하죠.
 
 099. DAN: Thank you, Your Honor, I'm Daniel Reardon from the Abernathy Center, for Mr. Ward.
@@ -315,7 +315,7 @@
     트랜: 검찰 측 필립 트랜입니다, 재판장님. 브롱크스 지방검찰청 항소부입니다.
 
 101. DELGADO: For the people in the back, "the People" means the prosecution, the State of New York. Mr. Tran, have you read this?
-    델가도: 뒤에 계신 분들을 위해 말하면, "피플"은 검찰, 즉 뉴욕주를 뜻합니다. 트란 검사, 이거 읽었어요?
+    델가도: 뒤에 계신 분들을 위해 말하면, "피플"은 검찰, 즉 뉴욕주를 뜻합니다. 트랜 검사, 이거 읽었어요?
 
 102. TRAN: I read it at lunch, Your Honor, and it's thirty-one pages, which is unusually short.
     트랜: 점심때 읽었습니다, 재판장님. 31쪽. 이례적으로 짧더군요.
@@ -330,7 +330,7 @@
     델가도: 레이든 변호사, 변호인 측 답변은요?
 
 106. DAN: Your Honor, Mr. Tran is right about one thing: a recantation alone would be weak, and that's why it isn't alone.
-    댄: 재판장님, 트란 검사님 말씀 중 하나는 맞습니다. 번복 하나만으론 약하죠. 그래서 하나만이 아닙니다.
+    댄: 재판장님, 트랜 검사님 말씀 중 하나는 맞습니다. 번복 하나만으론 약하죠. 그래서 하나만이 아닙니다.
 
 107. DELGADO: Go on.
     델가도: 계속하세요.
@@ -339,13 +339,13 @@
     댄: 재판에서 담당 형사는 "제 보고서에 따르면 목격자가 확실히 지목했습니다."라고 증언했습니다. 312쪽입니다. 그 보고서는 재판 전에도 후에도 변호인에게 주어진 적이 없습니다. 저희는 본 적이 없어요.
 
 109. DELGADO: Mr. Tran, does the People's file contain that report?
-    델가도: 트란 검사, 검찰 파일에 그 보고서가 있습니까?
+    델가도: 트랜 검사, 검찰 파일에 그 보고서가 있습니까?
 
-110. TRAN: I don't know yet, Your Honor, because the file is from 2011, and it's in storage.
+110. TRAN: I don't know yet, Your Honor. The file is from 2011, and it's in storage.
     트랜: 아직 모릅니다, 재판장님. 2011년 파일이라 보관 창고에 있습니다.
 
-111. DAN: And there's a black knit hat, Your Honor. Found on the sidewalk outside the store. Page ninety-four. It went to the property room in 2011. It has never been tested for DNA.
-    댄: 그리고 검은 니트 모자가 있습니다, 재판장님. 가게 밖 보도에서 발견됐습니다. 94쪽. 2011년에 증거물 보관실로 갔습니다. DNA 감정을 받은 적이 한 번도 없습니다.
+111. DAN: And there's a black knit hat, Your Honor, found on the sidewalk outside the store, on page ninety-four. It went to the property room in 2011, and it has never been tested for DNA.
+    댄: 그리고 검은 니트 모자가 있습니다, 재판장님. 가게 밖 보도에서 발견됐습니다. 94쪽. 2011년에 증거물 보관실로 갔고, DNA 감정을 받은 적이 한 번도 없습니다.
 
 112. DELGADO: It was never tested?
     델가도: 한 번도 검사 안 했다고요?
@@ -360,7 +360,7 @@
     트랜: 알겠습니다, 재판장님.
 
 116. DELGADO: Here's what happens. Mr. Tran, the People's written response is due August twenty-seventh, which is eight weeks, and that's plenty of time to search storage.
-    델가도: 이렇게 하죠. 트란 검사, 검찰의 서면 답변은 8월 27일까지. 8주입니다. 창고 뒤지기엔 충분한 시간이죠.
+    델가도: 이렇게 하죠. 트랜 검사, 검찰의 서면 답변은 8월 27일까지. 8주입니다. 창고 뒤지기엔 충분한 시간이죠.
 
 117. DELGADO: Second, I'm ordering the People and the NYPD to locate and preserve the black knit hat and every item of physical evidence from this case. Nothing gets moved, tested, or thrown away without an order from me.
     델가도: 둘째, 검찰과 NYPD에 검은 니트 모자와 이 사건의 모든 물적 증거를 찾아서 보존하라고 명령합니다. 내 명령 없이는 아무것도 옮기거나, 감정하거나, 폐기하지 마세요.
@@ -371,7 +371,7 @@
 119. DAN: Thank you, Your Honor.
     댄: 감사합니다, 재판장님.
 
-120. DELGADO: Don't thank me yet, Mr. Reardon, because I haven't granted anything. I'm setting an evidentiary hearing, which means witnesses under oath in this courtroom, including Tasha Greene.
+120. DELGADO: Don't thank me yet, Mr. Reardon. I haven't granted anything. I'm setting an evidentiary hearing, which means witnesses under oath in this courtroom, including Tasha Greene.
     델가도: 아직 고마워하지 마세요, 레이든 변호사님. 아무것도 인용하지 않았어요. 증거 심리를 잡겠습니다. 이 법정에서 증인들이 선서하고 증언한다는 뜻이죠. 타샤 그린도 포함해서.
 
 121. DELGADO: The hearing will begin on Monday, October eighteenth, at ten a.m., and Mr. Ward will be produced from Harlow for it. Is there anything else?
@@ -395,8 +395,8 @@
 127. AISHA: October eighteenth is sixteen weeks away. Dan, that's a real date.
     아이샤: 10월 18일이면 16주 남았어요. 댄, 진짜 날짜가 잡혔어요.
 
-128. FRANK: It's a real date with real witnesses, including the cop, and you know that, right? They'll call the detective.
-    프랭크: 진짜 증인들이랑 진짜 날짜지. 그 경찰도 포함해서. 알지? 그 형사를 부를 거야.
+128. FRANK: It's a real date with real witnesses, and you know who'll be one of them, right? They'll call the detective.
+    프랭크: 진짜 증인들이랑 진짜 날짜지. 그중 누가 있을지 알지? 그 형사를 부를 거야.
 
 129. DAN: I know.
     댄: 알아요.
@@ -404,7 +404,7 @@
 130. FRANK: Then I'll read the file on July fifth, and I'll be ready, whoever he is.
     프랭크: 그럼 7월 5일에 파일 읽을게. 준비해 둘 거야. 그놈이 누구든.
 
-131. GUS: Look who it is, the whole team, in my diner on a Wednesday! Sit, sit, because I put two tables together. The usual, Counselor?
+131. GUS: Look who it is, the whole team, in my diner on a Wednesday! Sit, sit, I put two tables together. The usual, Counselor?
     거스: 이게 누구야! 팀 전체가! 수요일에 우리 식당에! 앉아, 앉아. 테이블 두 개 붙여 놨어. 늘 먹던 걸로, 변호사님?
 
 132. DAN: The usual, Gus: two eggs over easy, rye toast, and coffee I'll complain about, at seven p.m.
@@ -413,7 +413,7 @@
 133. GUS: Breakfast at dinnertime is how I know something good happened. What happened?
     거스: 저녁에 아침 메뉴라. 좋은 일 있었다는 거네. 무슨 일이야?
 
-134. JUNE: Okay, so here's the headline: "Judge Sets Hearing in 2011 Bronx Murder; Witness Recants." It's not posted, because Eli gets the last word.
+134. JUNE: Okay, so here's the headline: "Judge Sets Hearing in 2011 Bronx Murder; Witness Recants." It's not posted yet. Eli gets the last word.
     준: 자, 헤드라인은 이거예요. "판사, 2011년 브롱크스 살인 사건 심리 지정. 증인 번복." 아직 안 올렸어요. 마지막 말은 일라이가 해야죠.
 
 135. GUS: A hearing? Is that good?
@@ -422,10 +422,10 @@
 136. DAN: It's a door, Gus. It's not open yet. But somebody finally knocked on it.
     댄: 문이에요, 거스. 아직 열린 건 아니에요. 근데 누군가 드디어 두드렸어요.
 
-137. ELENA: I got off early, because Dolores said, "Go, your husband filed something." She doesn't know what a 440 is, but she's proud anyway.
+137. ELENA: I got off early. Dolores said, "Go, your husband filed something." She doesn't know what a 440 is, but she's proud anyway.
     엘레나: 일찍 나왔어. 돌로레스가 "가요, 남편이 뭐 냈다면서요." 하더라. 440이 뭔지도 모르면서 자랑스러워해.
 
-138. KEVIN: Danny, move over, because I'm off duty. Gus, I'll have what he's having, minus the complaining.
+138. KEVIN: Danny, move over, I'm off duty. Gus, I'll have what he's having, minus the complaining.
     케빈: 형, 좀 비켜. 나 비번이야. 거스, 형이랑 같은 거요. 불평만 빼고.
 
 139. DAN: Kev, you actually came.
@@ -443,8 +443,8 @@
 143. DAN: And what about you, Kev, at the precinct?
     댄: 그럼 너는, 케브? 관할서에서는?
 
-144. KEVIN: Somebody sat with me at lunch today, two guys in the cafeteria, not in my truck, so it's a start.
-    케빈: 오늘 점심때 누가 같이 앉았어. 두 명. 구내식당에서. 트럭 말고. 시작이지.
+144. KEVIN: Two guys sat with me at lunch today, in the cafeteria, not in my truck. It's a start.
+    케빈: 오늘 점심때 두 명이 같이 앉았어. 구내식당에서. 트럭 말고. 시작이지.
 
 145. GUS: Danny, your phone is ringing in your pocket, and it sounds like a prison.
     거스: 대니, 주머니에서 전화 울린다. 교도소 소리 같은데.
@@ -453,15 +453,15 @@
     일라이: 할로 교도소에서 온 수신자 부담 전화입니다. 댄? 일라이예요. 10분 있어요. 엄마가 교목한테 전화해서 "날짜 물어봐." 하셨대요.
 
 147. DAN: It's October eighteenth, Eli, at ten a.m. in the Bronx, and they're bringing you down for it, with witnesses under oath. Tasha signed on Sunday in your mother's kitchen, on the couch.
-    댄: 10월 18일이에요, 일라이. 오전 10시, 브롱크스에서. 당신을 데려온대요. 증인들이 선서하고 증언하고요. 타샤가 일요일에 서명했어요. 어머니 부엌에서, 그 소파에서.
+    댄: 10월 18일이에요, 일라이. 오전 10시, 브롱크스에서. 일라이 씨를 데려온대요. 증인들이 선서하고 증언하고요. 타샤가 일요일에 서명했어요. 어머니 부엌에서, 그 소파에서.
 
 148. ELI: On the couch, the Yankees couch?
     일라이: 그 소파에서요? 양키스 소파?
 
-149. DAN: The Yankees couch. Eli, I'm not promising you anything, because you know the rule, but I took six months this time, not two weeks.
+149. DAN: The Yankees couch. Eli, I'm not promising you anything. You know the rule. But I took six months this time, not two weeks.
     댄: 양키스 소파요. 일라이, 아무것도 약속 안 해요. 규칙 알잖아요. 근데 이번엔 2주가 아니라 6개월 걸렸어요.
 
-150. ELI: I know, because I counted, and that's a little longer. Let me say it plain, Dan: take a little longer still, until October, and I'll be here, because I've had a lot of practice.
+150. ELI: I know. I counted, and that's a little longer. Let me say it plain, Dan: take a little longer still, until October. I'll be here. I've had a lot of practice.
     일라이: 알아요. 세어 봤어요. 조금 더 오래 걸렸네요. 쉽게 말할게요, 댄. 조금만 더 오래 걸려 줘요. 10월까지. 난 여기 있을게요. 연습 많이 했거든요.
 
 ---
