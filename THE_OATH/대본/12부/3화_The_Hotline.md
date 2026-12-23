@@ -7,15 +7,15 @@
 > - 배경: 상황실, 통화 준비와 모의 통화(2037년 7월 9일 목 오전 7시) → 같은 방, 드라벤 대통령과의 통화(오전 10시~11시 24분) → 상황실 옆 회의실, 사후 점검(오전 11시 40분) → 오벌 오피스 옆 작은 서재(밤 9시 15분). 한여름.
 > - 등장인물: Dan, Secretary Miriam Adler, Ambassador Clare Whitlock, Gen. (Ret.) Anne McAllister, Director Marcus Fenn, Irina Belova(국무부 통역관, 새 단역), President Mirko Draven, Valdorian Interpreter(드라벤 측 통역, 새 단역), Aisha, June, Elena
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the hotline", "consecutive interpretation", "put someone on hold", "talking points", "a concession", "in good faith", "a humanitarian gesture", "an edited clip", "Patience is a weapon.", "We have time."
+> - 이번 화의 핵심 표현: "the hotline", "consecutive interpretation", "put someone on hold", "make him the witness", "a concession", "name a price", "as long as it takes", "an edited clip", "Patience is a weapon.", "We have time."
 > - 복선/연결: 2화 목요일 통화 약속·마르샹 외무장관의 영사 접견 · 1화 월터 헤인스 · 8부 12화 사란 "Patience is only waiting." · 4화 무력 옵션 압박(이번 화의 편집된 클립) · 5화 백채널 · 13부 4화 드라벤과의 대면
 
 ---
 
 ## 대본
 
-001. ADLER: It isn't really a hotline, sir, because there's no red phone on a desk anywhere.
-    애들러: 사실 핫라인이 아니에요, 대통령님. 책상 위에 빨간 전화기 같은 건 어디에도 없거든요.
+001. ADLER: It isn't really a hotline, sir. There's no red phone sitting on a desk anywhere.
+    애들러: 사실 핫라인이 아니에요, 대통령님. 책상 위에 빨간 전화기 같은 건 어디에도 없어요.
 
 002. DAN: There's no red phone? I'm a little disappointed, Miriam.
     댄: 빨간 전화기가 없다고요? 좀 실망인데요, 미리엄.
@@ -44,8 +44,8 @@
 010. IRINA: Mr. President, I have three rules, if you'll allow me: short sentences, no idioms, and please, no jokes.
     이리나: 대통령님, 허락해 주시면 규칙이 세 가지 있어요. 짧은 문장, 관용구 금지, 그리고 제발 농담 금지요.
 
-011. DAN: No jokes is going to be hard for me, so tell me why.
-    댄: 농담 금지는 저한테 어려울 텐데, 왜 그런지 말해 줘요.
+011. DAN: No jokes is going to be hard for me. Tell me why.
+    댄: 농담 금지는 저한테 어려울 텐데요. 이유가 뭐예요?
 
 012. IRINA: Because jokes die in translation, sir. A joke in English can become an insult in Valdorian, or worse, it becomes nothing at all, and the most powerful man in the room suddenly sounds strange.
     이리나: 농담은 번역하다 죽거든요, 대통령님. 영어 농담이 발도리아어로는 모욕이 될 수 있어요. 아니면 더 나쁘게, 아무 뜻도 안 되고, 방 안에서 제일 힘 있는 사람이 갑자기 이상하게 들리죠.
@@ -65,7 +65,7 @@
 017. DAN: Twice as long sounds good for a man who likes waiting.
     댄: 두 배라니, 기다리는 걸 좋아하는 사람한텐 좋겠네요.
 
-018. WHITLOCK: Shall we practice? I'll be Draven, because I've sat across a table from him.
+018. WHITLOCK: Shall we practice? I'll be Draven, since I've sat across a table from him.
     휘틀록: 연습해 볼까요? 제가 드라벤을 할게요. 테이블 맞은편에 앉아 봤거든요.
 
 019. DAN: Go ahead and be him, Clare.
@@ -77,7 +77,7 @@
 021. DAN: President Draven, those twenty-three people are not criminals, because they were carrying baby formula and water pumps.
     댄: 드라벤 대통령, 그 스물세 명은 범죄자가 아닙니다. 분유랑 양수기를 싣고 있었으니까요.
 
-022. WHITLOCK: Stop right there, because you just argued with him, and that's exactly what he wants.
+022. WHITLOCK: Stop right there. You just argued with him, and that's exactly what he wants.
     휘틀록: 거기서 멈추세요. 방금 따지셨는데, 그게 바로 그 사람이 원하는 거예요.
 
 023. DAN: Then what do I do when he calls them criminals?
@@ -113,8 +113,8 @@
 033. MCALLISTER: She's in international waters under the law, and she stays there. You don't explain, and you don't apologize.
     매캘리스터: 법에 따라 공해에 있고, 거기 머문다. 설명하지 마시고, 사과하지도 마세요.
 
-034. ADLER: And please, Mr. President, don't use the word "door," because Senator Cole was right about that word.
-    애들러: 그리고 제발요, 대통령님, "문"이라는 말은 쓰지 마세요. 콜 의원 말이 맞았어요.
+034. ADLER: And please, Mr. President, don't use the word "door." Senator Cole was right about that word.
+    애들러: 그리고 제발요, 대통령님, "문"이라는 말은 쓰지 마세요. 그 단어에 관해선 콜 의원 말이 맞았어요.
 
 035. DAN: No door, no jokes, and no idioms, so basically I'm giving a weather report.
     댄: 문 금지, 농담 금지, 관용구 금지라. 그러니까 일기예보를 하라는 거네요.
@@ -122,7 +122,7 @@
 036. IRINA: A weather report is perfect, sir. Nobody ever misunderstands the weather.
     이리나: 일기예보면 완벽해요, 대통령님. 날씨를 오해하는 사람은 없거든요.
 
-037. AISHA: It's ten o'clock and the line is open, and Darovo says President Draven will be with you shortly.
+037. AISHA: It's ten o'clock and the line is open. Darovo says President Draven will be with you shortly.
     아이샤: 열 시예요, 회선 열렸어요. 다로보에선 드라벤 대통령이 곧 나올 거래요.
 
 038. DAN: What does shortly mean in Darovo?
@@ -152,10 +152,10 @@
 046. INTERPRETER: The President of the Republic of Valdoria is on the line.
     통역: 발도리아 공화국 대통령께서 나오셨습니다.
 
-047. DRAVEN: Mister Reardon, good morning to you, and now I speak my own language.
+047. DRAVEN: Mister Reardon, good morning to you. Now I will speak my own language.
     드라벤: 레이든 씨, 좋은 아침이오. 이제 내 나라 말로 하겠소.
 
-048. INTERPRETER: President Reardon, good morning, or good afternoon. President Draven apologizes for the delay, because he was in a meeting about your ship.
+048. INTERPRETER: President Reardon, good morning, or good afternoon. President Draven apologizes for the delay. He was in a meeting about your ship.
     통역: 레이든 대통령님, 좋은 아침, 아니면 좋은 오후입니다. 드라벤 대통령께서 지연에 대해 사과하십니다. 대통령님 배에 관한 회의 중이셨습니다.
 
 049. DAN: Thank you for taking the call, President Draven. I want to start with one person, Walter Haynes, who is the chief engineer.
@@ -215,14 +215,14 @@
 067. DAN: She's there because twenty-three of our people are not free. When they are free, there's nothing for her to do there.
     댄: 우리 국민 스물세 명이 자유롭지 않기 때문에 거기 있는 겁니다. 그들이 풀려나면 거기서 할 일이 없죠.
 
-068. MCALLISTER: That's good, sir, because that's a reason, not an apology.
+068. MCALLISTER: That's good, sir. That's a reason, not an apology.
     매캘리스터: 좋습니다, 대통령님. 사과가 아니라 이유니까요.
 
 069. INTERPRETER: President Draven says the investigation will take as long as it takes.
     통역: 드라벤 대통령께서는 조사는 걸릴 만큼 걸릴 거라고 하십니다.
 
-070. DAN: Investigations usually end in courts, so has anyone formally charged them with a crime, on paper?
-    댄: 조사는 보통 법원으로 가는데, 누가 그들을 서류상 공식적으로 범죄로 기소했습니까?
+070. DAN: Investigations usually end in court. Has anyone formally charged them with a crime, on paper?
+    댄: 조사는 보통 재판으로 이어지죠. 누가 그들을 서류상 정식으로 기소했습니까?
 
 071. INTERPRETER: President Draven says the charges are being prepared, and that it does not happen in a day.
     통역: 드라벤 대통령께서는 혐의가 준비 중이며, 하루 만에 되는 일이 아니라고 하십니다.
@@ -233,10 +233,10 @@
 073. INTERPRETER: President Draven says he has received the French request, and that France is a friend of Valdoria. He says he is considering it.
     통역: 드라벤 대통령께서는 프랑스 요청을 받았고, 프랑스는 발도리아의 친구라고 하십니다. 검토 중이라고 하십니다.
 
-074. DAN: He's considering it, so ask him how long considering takes in Valdoria.
+074. DAN: He's considering it. Ask him how long considering takes in Valdoria.
     댄: 검토 중이라니, 발도리아에선 검토하는 데 얼마나 걸리는지 물어봐 줘요.
 
-075. ADLER: Sir, be careful, because that's close to a joke.
+075. ADLER: Sir, careful. That's close to a joke.
     애들러: 대통령님, 조심하세요. 농담에 가까워요.
 
 076. DAN: It isn't a joke, Miriam, it's a real question.
@@ -266,13 +266,13 @@
 084. WHITLOCK: Mr. President, be careful not to give him a name.
     휘틀록: 대통령님, 이름은 주지 않게 조심하세요.
 
-085. DRAVEN: Somebody in my government, how interesting. My government has many people who talk to Americans, so I will think about which one.
-    드라벤: 우리 정부의 누군가라, 흥미롭군. 우리 정부엔 미국인들과 얘기하는 사람이 많으니, 누군지 생각해 보겠소.
+085. DRAVEN: Somebody in my government, how interesting. Many people in my government talk to Americans, and I will think about which one it was.
+    드라벤: 우리 정부의 누군가라, 흥미롭군. 우리 정부엔 미국인들과 얘기하는 사람이 많지. 누구였는지 생각해 보겠소.
 
-086. DAN: While you're thinking, think about the twenty-three people in your naval base. They're waiting, not with weapons, just waiting.
-    댄: 생각하시는 동안 귀국 해군 기지의 스물세 명도 생각해 주세요. 그들은 무기 없이, 그냥 기다리고 있어요.
+086. DAN: While you're thinking, think about the twenty-three people in your naval base. They have no weapons, and they're just waiting.
+    댄: 생각하시는 동안 귀국 해군 기지의 스물세 명도 생각해 주세요. 그들은 무기도 없이, 그냥 기다리고 있습니다.
 
-087. DRAVEN: You will want something from me, Mister Reardon, because everybody does, and everybody pays. What will you pay?
+087. DRAVEN: You will want something from me, Mister Reardon. Everybody does, and everybody pays. What will you pay?
     드라벤: 당신은 나한테서 뭔가를 원하겠지, 레이든 씨. 다들 그렇고, 다들 값을 치르지. 당신은 뭘 치를 거요?
 
 088. DAN: Today I'm not paying anything, President Draven. Today I'm asking for medicine for one man and a doctor for twenty-three, and neither of those things costs you anything at all.
@@ -296,8 +296,8 @@
 094. INTERPRETER: President Draven says he will allow the French minister to visit the crew on Saturday, with one doctor, for one hour.
     통역: 드라벤 대통령께서는 토요일에 프랑스 장관이 의사 한 명과 함께 한 시간 동안 선원들을 면회하도록 허락하시겠답니다.
 
-095. DAN: Thank you, because one hour is a start. And what about Mr. Haynes's medicine?
-    댄: 감사합니다, 한 시간이면 시작이죠. 그리고 헤인스 씨 약은요?
+095. DAN: Thank you. One hour is a start. And what about Mr. Haynes's medicine?
+    댄: 감사합니다. 한 시간이면 시작이죠. 그리고 헤인스 씨 약은요?
 
 096. DRAVEN: I said today, and I don't say things twice, Mister Reardon, even in English.
     드라벤: 오늘이라고 했소. 난 같은 말을 두 번 안 하오, 레이든 씨. 영어로도.
@@ -308,13 +308,13 @@
 098. INTERPRETER: President Draven thanks you, and says they'll speak again when there's something to say.
     통역: 드라벤 대통령께서 감사하시며, 할 말이 있을 때 다시 통화하자고 하십니다.
 
-099. DAN: Thank you, President Draven, and there's one more thing. Please tell the captain her mother says hello, and her name is Maria Kostas.
+099. DAN: Thank you, President Draven, and there's one more thing. Please tell the captain that her mother says hello. Her name is Maria Kostas.
     댄: 감사합니다, 드라벤 대통령님. 하나 더 있습니다. 선장한테 어머니가 안부 전한다고 말해 주세요. 이름은 마리아 코스타스입니다.
 
 100. DRAVEN: I know her name, Mister Reardon. I know all of their names.
     드라벤: 그 이름 알고 있소, 레이든 씨. 그들 이름은 전부 알고 있소.
 
-101. AISHA: The line closed at eleven twenty-four, so that was one hour and thirteen minutes, and eleven of them were on hold.
+101. AISHA: The line closed at eleven twenty-four. That was one hour and thirteen minutes, and we spent eleven of them on hold.
     아이샤: 회선이 열한 시 이십사 분에 종료됐어요. 1시간 13분이었고, 그중 11분은 대기였어요.
 
 102. DAN: Ray Cole said he'd learn the names, and he learned them.
@@ -344,8 +344,8 @@
 110. IRINA: He laughed at your friend's joke about lunch, sir. Really laughed, not for the record. I've interpreted eleven calls with that man, and I have never heard him laugh before today.
     이리나: 점심에 관한 대통령님 친구 농담에 웃었어요, 대통령님. 기록용이 아니라 진짜로요. 그 사람 통화를 열한 번 통역했는데, 오늘 전엔 웃는 걸 한 번도 못 들었어요.
 
-111. DAN: That was Marty's line, so I'll tell Marty, and he'll be unbearable.
-    댄: 그건 마티 대사예요. 마티한테 말해 줄 건데, 아주 못 견디게 굴겠죠.
+111. DAN: That was Marty's line. I'll tell him, and he'll be unbearable for a week.
+    댄: 그건 마티 대사예요. 말해 주면 일주일은 못 봐주게 굴겠죠.
 
 112. ADLER: So we got two concessions, medicine today and a doctor on Saturday. They're small things, but they're real.
     애들러: 그러니까 양보를 두 개 얻었어요. 오늘 약, 토요일에 의사. 작은 것들이지만 진짜예요.
@@ -383,8 +383,8 @@
 123. DAN: He said today, and it was today.
     댄: 오늘이라고 했는데, 정말 오늘이었네.
 
-124. MCALLISTER: He keeps small promises, sir, because that's how he makes you trust the big ones, so be careful.
-    매캘리스터: 작은 약속은 지키는 사람입니다, 대통령님. 그래야 큰 약속을 믿게 만들 수 있거든요. 조심하세요.
+124. MCALLISTER: He keeps small promises, sir. That's how he gets you to trust him on the big ones, so be careful.
+    매캘리스터: 작은 약속은 지키는 사람입니다, 대통령님. 그래야 큰 약속도 믿게 만들 수 있거든요. 조심하세요.
 
 125. ELENA: Nine-fifteen, and you're in the little room with your bar certificate. You only come in here when something went wrong.
     엘레나: 아홉 시 십오 분인데 자격증 액자 있는 작은 방에 있네. 뭐가 잘못됐을 때만 여기 오잖아.
@@ -395,8 +395,8 @@
 127. ELENA: June called and said I should come sit with you.
     엘레나: 준이 전화해서 와서 옆에 앉아 있으래.
 
-128. JUNE: I'll say why, and I'm sorry, Dr. Reardon. Mr. President, Valdorian state TV played part of the call at six, and our evening news picked it up at seven.
-    준: 제가 왜인지 말할게요. 죄송해요, 레이든 박사님. 대통령님, 발도리아 국영 방송이 여섯 시에 통화 일부를 틀었고, 우리 저녁 뉴스가 일곱 시에 받았어요.
+128. JUNE: I'll tell you why, and I'm sorry to bother you this late, Dr. Reardon. Mr. President, Valdorian state TV played part of the call at six, and our evening news picked it up at seven.
+    준: 이유는 제가 말씀드릴게요. 늦게 죄송해요, 레이든 박사님. 대통령님, 발도리아 국영 방송이 여섯 시에 통화 일부를 틀었고, 우리 저녁 뉴스가 일곱 시에 받았어요.
 
 129. DAN: Which part did they play?
     댄: 어느 부분을 틀었는데?
@@ -404,13 +404,13 @@
 130. JUNE: It was eleven seconds of your voice: "I'm asking that someone bring them to him today. Today, please." That's all, and then they cut to a picture of you looking tired.
     준: 대통령님 목소리 11초요. "오늘 누군가 갖다주길 요청합니다. 오늘 부탁드립니다." 그게 다고, 그다음 피곤해 보이는 대통령님 사진으로 넘어가요.
 
-131. ELENA: They edited it and took out what it was about.
-    엘레나: 편집했네. 무슨 얘기였는지는 빼고.
+131. ELENA: It's an edited clip. They took out what it was about.
+    엘레나: 편집된 영상이네. 무슨 얘기였는지는 빼고.
 
 132. JUNE: They took out Walter Haynes and the medicine, so it just sounds like you're begging. Okay, so here's the headline on two cable channels: "Reardon Says Please."
     준: 월터 헤인스랑 약을 빼서, 그냥 대통령님이 애원하는 것처럼 들려요. 자, 케이블 채널 두 곳의 헤드라인은 이거예요. "레이든, '부탁드립니다'라고 하다."
 
-133. DAN: I did say please. My mother taught me to say please to people with something I need.
+133. DAN: I did say please. My mother taught me to say please to people who have something I need.
     댄: 부탁드린다고 했지. 우리 엄마가 내가 필요한 걸 가진 사람한테는 부탁한다고 말하라고 가르쳤어.
 
 134. JUNE: I know, sir. But on television, "please" plus a tired face equals weak. Two senators on the other side of the aisle have already used the word.
@@ -440,13 +440,13 @@
 142. JUNE: That's two sentences, and they'll ask me twenty questions.
     준: 그거 두 문장인데, 질문은 스무 개 받을 거예요.
 
-143. DAN: Then answer one of them by saying, "I can't say." You told me that's the rule, because "I can't say" means you can't.
-    댄: 그럼 하나만 "말씀드릴 수 없습니다"라고 대답해요. 그게 규칙이라고 했잖아요. "말할 수 없다"는 정말 못 한다는 뜻이라고.
+143. DAN: Then answer one of them with "I can't say." You told me that's the rule: "I can't say" means you really can't.
+    댄: 그럼 하나만 "말씀드릴 수 없습니다"로 대답해요. 그게 규칙이라고 했잖아요. "말할 수 없다"는 정말 못 한다는 뜻이라고.
 
 144. JUNE: Okay, so I get two sentences and one "I can't say," and a lot of reporters who think I'm hiding something.
     준: 알겠어요. 그러니까 두 문장에 "말씀드릴 수 없습니다" 한 번, 그리고 제가 뭘 숨긴다고 생각하는 기자들 잔뜩이네요.
 
-145. DAN: You will be hiding something, June, which is a doctor.
+145. DAN: You will be hiding something, June. You'll be hiding a doctor.
     댄: 실제로 숨기는 거죠, 준. 의사 한 명을요.
 
 146. ELENA: Danny, look at me. In the ER, families shout at you while you're doing the one thing that saves the patient, and you don't stop to explain, because explaining is how people die.
@@ -458,7 +458,7 @@
 148. ELENA: Later, sometimes they thank you, but mostly they don't, and you do it anyway. The patient doesn't care about the shouting.
     엘레나: 나중엔 가끔 고맙다고 해. 대부분은 안 하지만, 그래도 하는 거야. 환자는 소리 지르는 거 신경 안 써.
 
-149. DAN: Walter Haynes doesn't care what cable news calls me tonight, because he has his medicine.
+149. DAN: Walter Haynes doesn't care what cable news calls me tonight. He has his medicine.
     댄: 월터 헤인스는 오늘 밤 케이블 뉴스가 날 뭐라고 부르든 신경 안 써. 약을 받았으니까.
 
 150. DAN: Let me say it plain. I said please, and a man got his heart medicine, so if that's weak, I'll be weak again tomorrow.
@@ -479,7 +479,7 @@
 - **soften (someone's words)** — (말을) 순화하다 / (105–107)
 - **a concession** — 양보 / (112–114)
 - **name a price** — 값을 부르다 / (114)
-- **an edited clip** — 편집된 영상·음성 / (130–132)
+- **an edited clip** — 편집된 영상·음성 / (130, 131)
 - **I can't say.** — 말씀드릴 수 없습니다 / (143, 144)
 
 ## 다음 화 예고 (낭독하지 않음)
