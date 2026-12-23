@@ -7,7 +7,7 @@
 > - 배경: 법원 청사 9층 복도 벤치, 점심 휴정(10월 18일 월 오후 1시) → 델가도 판사 법정, 트랜의 반대신문(오후 2시~3시 30분) → 같은 법정, 댄의 재주신문과 판사의 질문(오후 3시 40분~4시 30분) → 법정 밖 복도(오후 4시 40분). 2027년 10월.
 > - 등장인물: Dan, Ruth, Tasha, Bernice, Lorraine Pitts, Aisha, ADA Philip Tran, Justice Delgado, Eli, Loretta, Frank
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "cross-examination", "yes or no", "perjury", "statute of limitations", "prior inconsistent statement", "argumentative", "good-faith basis", "withdrawn", "asked and answered", "redirect", "recross", "Nothing further."
+> - 이번 화의 핵심 표현: "cross-examination", "yes or no", "perjury", "statute of limitations", "compound", "argumentative", "good-faith basis", "I'll withdraw it", "asked and answered", "redirect", "recross", "Nothing further."
 > - 복선/연결: 2012년 녹취록 "백 퍼센트" · "might"의 양날 — 그때 일라이가 아니라는 확신도 없었다 · 재주신문 "제 뒤에 아무도 없어요" · 판사의 질문: 별은 오각, 속이 채워진 진한 남색(→3부 12화) · 키요나 화요일 화상 증언 · 레이가 하루 일찍 복도에(→3부 11화)
 
 ---
@@ -17,19 +17,19 @@
 001. DAN: Ruth, I can't talk to her. She's sitting right there, eating toast, and I can't say a word.
     댄: 루스, 타샤랑 얘기를 못 해요. 바로 저기 앉아서 토스트 먹고 있는데 한마디도 못 해요.
 
-002. RUTH: Good, because that's the rule. If you whisper to her now, Tran will ask her about it this afternoon, under oath.
+002. RUTH: Good, that's the rule. If you whisper to her now, Tran will ask her about it this afternoon, under oath.
     루스: 잘됐네. 그게 규칙이야. 지금 귓속말하면 트랜이 오후에 그걸 물을 거야. 선서한 상태에서.
 
 003. DAN: He's going to go after perjury. "Were you lying then or lying now?" It's a good question.
     댄: 위증으로 공격할 거예요. "그때 거짓말했냐, 지금 거짓말하냐?" 좋은 질문이에요.
 
-004. RUTH: It's a great question, so let him ask it ten different ways. She'll get hurt, and you'll want to jump up every time, but don't, and wait until he's finished, because then you get your turn.
+004. RUTH: It's a great question, so let him ask it ten different ways. She'll get hurt, and you'll want to jump up every time, but don't. Wait until he's finished, and then you get your turn.
     루스: 훌륭한 질문이지. 열 가지 방법으로 묻게 둬. 그 애는 상처받을 거고 넌 매번 벌떡 일어나고 싶겠지. 하지 마. 끝날 때까지 기다려. 그다음이 네 차례야.
 
 005. DAN: Then I get redirect.
     댄: 그다음은 재주신문이죠.
 
-006. RUTH: Redirect, yes, so now say it in English for Bernice, who's been listening to us like it's a cooking show.
+006. RUTH: Redirect, yes. Now say it in English for Bernice, who's been listening to us like it's a cooking show.
     루스: 재주신문. 이제 버니스를 위해 쉬운 말로 해 봐. 요리 프로 보듯이 우리 얘길 듣고 있잖아.
 
 007. BERNICE: I'm listening, but I'm not eating, baby, I'm just listening.
@@ -38,10 +38,10 @@
 008. DAN: After the prosecutor cross-examines, I get to ask more questions. Only about the things he raised, nothing new. It's my one chance to fix whatever he broke.
     댄: 검사가 반대신문을 하고 나면 제가 질문을 더 할 수 있어요. 검사가 꺼낸 것에 대해서만, 새로운 건 안 되고요. 검사가 망가뜨린 걸 고칠 단 한 번의 기회예요.
 
-009. BERNICE: How many questions do you get? Because that man asked a lot of questions this morning.
-    버니스: 질문은 몇 개 할 수 있어요? 저 사람 오늘 아침에 질문 엄청 했잖아요.
+009. BERNICE: How many questions do you get? You asked a lot of questions this morning.
+    버니스: 질문은 몇 개 할 수 있어요? 오늘 아침에 질문 엄청 하셨잖아요.
 
-010. RUTH: As few as possible, because the best redirect I ever saw was two questions long. That was Judge Harlan in 1997, when the witness cried on cross, and then after two questions, she won.
+010. RUTH: As few as possible. The best redirect I ever saw was two questions long. That was in Judge Harlan's courtroom in 1997, when the witness cried on cross, and then, after two questions, she won.
     루스: 가능한 한 적게. 내가 본 최고의 재주신문은 질문 두 개짜리였어. 1997년 할런 판사 법정. 증인이 반대신문에서 울었는데, 질문 두 개 만에 이겼지.
 
 011. DAN: Which two questions, Ruth? I've been practicing for weeks, and I have nineteen.
@@ -50,7 +50,7 @@
 012. RUTH: You'll know which two when you hear what he breaks. You can't write a redirect at lunch, Dan. You write it while you're listening. That's the only way it works.
     루스: 트랜이 뭘 망가뜨리는지 들으면 어떤 두 개인지 알게 될 거야. 재주신문은 점심때 못 써, 댄. 들으면서 쓰는 거야. 그래야만 통해.
 
-013. AISHA: It's two o'clock, and Grady's opening the doors, and Sister Mae is already in line with the tuna.
+013. AISHA: It's two o'clock. Grady's opening the doors, and Sister Mae is already in line with the tuna.
     아이샤: 2시예요. 그레이디가 문 열어요. 메이 자매님은 벌써 참치 들고 줄 서 계세요.
 
 014. RUTH: Go, and Dan, don't object too much, because every objection tells the judge you're scared.
@@ -65,11 +65,11 @@
 017. TASHA: Yes, I thought about it the whole time I was eating my toast.
     타샤: 네, 토스트 먹는 내내 생각했어요.
 
-018. TRAN: Then let's start there. In 2012, under oath, you told a jury you were sure the defendant was the man who shot Antonio Vasquez, so, Ms. Greene, were you lying then?
+018. TRAN: Then let's start there. In 2012, under oath, you told a jury you were sure the defendant was the man who shot Antonio Vasquez. Ms. Greene, were you lying then?
     트랜: 그럼 거기서 시작하죠. 2012년에 선서하고 배심원단에게 피고인이 안토니오 바스케스를 쏜 남자라고 확신한다고 했습니다. 그때 거짓말을 한 겁니까?
 
 019. TASHA: Yes, I was lying then.
-    타샤: 네. 그때는요.
+    타샤: 네. 그때는 거짓말했어요.
 
 020. TRAN: So you admit, today, that you lied under oath.
     트랜: 그러니까 오늘, 선서하고 거짓말했다고 인정하는 거군요.
@@ -77,7 +77,7 @@
 021. TASHA: Yes, I do, and I'm not going to pretend I didn't.
     타샤: 네, 인정해요. 안 그런 척하지 않을 거예요.
 
-022. TRAN: And you understand that lying under oath is a crime in New York, which is called perjury?
+022. TRAN: And you understand that lying under oath is a crime in New York, called perjury?
     트랜: 그리고 선서하고 거짓말하는 게 뉴욕에서 범죄라는 것도 아시죠? 위증이라고 합니다.
 
 023. TASHA: My lawyer explained it to me. She explained it twice, in her car, at a red light.
@@ -92,19 +92,19 @@
 026. TRAN: So you have nothing to lose by changing your story today, nothing at all.
     트랜: 그러니까 오늘 진술을 바꿔도 잃을 게 없군요. 전혀요.
 
-027. TASHA: That's not true, because I have a lot to lose, and you don't know what I have to lose.
+027. TASHA: That's not true. I have a lot to lose, and you don't know what I have to lose.
     타샤: 그건 사실이 아니에요. 잃을 게 많아요. 제가 뭘 잃을 수 있는지 모르시잖아요.
 
-028. TRAN: It's a yes-or-no question, Ms. Greene, so can you be charged for what you said in 2012?
+028. TRAN: It's a yes-or-no question, Ms. Greene. Can you be charged for what you said in 2012?
     트랜: 예, 아니요로 답하는 질문입니다. 2012년에 한 말로 기소될 수 있습니까?
 
 029. TASHA: No.
     타샤: 아니요.
 
-030. TRAN: Thank you. Now, you signed your affidavit this June, so where did you sign it?
+030. TRAN: Thank you. Now, you signed your affidavit this June. Where did you sign it?
     트랜: 감사합니다. 자, 올해 6월에 진술서에 서명하셨죠. 어디서 서명했습니까?
 
-031. TASHA: I signed it in Mrs. Ward's kitchen at her table, in the good chair, the one that doesn't wobble.
+031. TASHA: I signed it at Mrs. Ward's kitchen table, in the good chair, the one that doesn't wobble.
     타샤: 워드 부인 부엌 식탁에서요. 안 흔들리는 좋은 의자에 앉아서요.
 
 032. TRAN: The defendant's mother's kitchen. In the defendant's mother's apartment.
@@ -128,23 +128,23 @@
 038. TRAN: Besides the coffee, was there anything else at all?
     트랜: 커피 말고 다른 건 전혀 없었습니까?
 
-039. TASHA: No, nothing, not a dollar and not even a ride home.
+039. TASHA: No, nothing. Not a dollar, and not even a ride home.
     타샤: 아니요, 아무것도요. 1달러도, 집까지 태워다 준 것도요.
 
 040. TRAN: Isn't it true that people in your neighborhood said the Ward family paid you to change your story?
     트랜: 증인 동네 사람들이 워드 가족이 진술을 바꾸라고 돈을 줬다고 말한 게 사실 아닙니까?
 
-041. DAN: Objection, Your Honor, because that's hearsay, and it assumes facts.
-    댄: 이의 있습니다, 재판장님. 전문 증거이고, 사실을 전제하고 있습니다.
+041. DAN: Objection, Your Honor. That's hearsay, and it assumes facts not in evidence.
+    댄: 이의 있습니다, 재판장님. 전문 증거이고, 증거로 나오지 않은 사실을 전제하고 있습니다.
 
 042. DELGADO: What's your good-faith basis for that question, Mr. Tran?
-    델가도: 그 질문의 선의의 근거가 뭡니까, 검사?
+    델가도: 그 질문의 선의의 근거가 뭡니까, 트랜 검사?
 
 043. TRAN: The witness herself described the rumor to the defense investigator, Your Honor. It's in his notes. We received them in discovery.
     트랜: 증인 본인이 변호인 측 조사관에게 그 소문을 말했습니다, 재판장님. 조사관 메모에 있습니다. 증거 개시로 받았습니다.
 
-044. DELGADO: Then you can ask her about the rumor itself, but not whether it's true, so rephrase, Mr. Tran.
-    델가도: 그럼 소문 자체에 대해선 물어도 됩니다. 사실인지 여부는 말고요. 바꿔 물으세요, 검사.
+044. DELGADO: Then you can ask her about the rumor itself, but not whether it's true. Rephrase, Mr. Tran.
+    델가도: 그럼 소문 자체에 대해선 물어도 됩니다. 사실인지 여부는 말고요. 바꿔 물으세요, 트랜 검사.
 
 045. TRAN: You've heard a rumor that the Ward family paid you, haven't you?
     트랜: 워드 가족이 증인에게 돈을 줬다는 소문을 들은 적이 있죠?
@@ -161,8 +161,8 @@
 049. TRAN: How close was he, Ms. Greene? Can you show us in this room?
     트랜: 얼마나 가까웠습니까? 이 법정에서 보여 줄 수 있습니까?
 
-050. TASHA: Maybe twenty feet, from here to that door, which is closer than you are to me right now.
-    타샤: 한 20피트요. 여기서 저 문까지. 지금 검사님이 저한테 있는 것보다 가까워요.
+050. TASHA: Maybe twenty feet, about from here to that door.
+    타샤: 한 20피트요. 여기서 저 문까지쯤이요.
 
 051. TRAN: It was at night, under one streetlight, for about one second, in your words.
     트랜: 밤이었고, 가로등 하나 아래, 약 1초였습니다. 증인 본인의 말이죠.
@@ -197,8 +197,8 @@
 061. TRAN: And did you mention a tattoo at the trial itself?
     트랜: 그럼 재판 자체에서 문신을 말했습니까?
 
-062. TASHA: No, not at the trial either, because nobody asked me there.
-    타샤: 아니요, 재판에서도 안 했어요. 거기서도 아무도 안 물었으니까요.
+062. TASHA: No, not at the trial either. Nobody asked me there.
+    타샤: 아니요, 재판에서도 안 했어요. 거기서도 아무도 안 물었어요.
 
 063. TRAN: So the first time you mentioned a star tattoo to anyone in law enforcement was this year, fifteen years after the shooting. Is that correct?
     트랜: 그러니까 수사기관 누구에게든 별 문신을 처음 말한 건 올해, 총격 15년 뒤라는 거군요. 맞습니까?
@@ -227,7 +227,7 @@
 071. TRAN: "I'll never forget his face." Those were your words.
     트랜: "그 얼굴은 절대 못 잊어요." 증인의 말이었습니다.
 
-072. TASHA: Those were the words he gave me, not mine, because I was fifteen, and I didn't talk like that.
+072. TASHA: Those were the words he gave me, not mine. I was fifteen, and I didn't talk like that.
     타샤: 그건 그 사람이 준 말이에요. 제 말이 아니었어요. 전 열다섯 살이었고, 그렇게 말하지 않았어요.
 
 073. TRAN: And who gave you those words, Ms. Greene?
@@ -239,17 +239,17 @@
 075. TRAN: But in 2012 nobody was standing behind you in that courtroom, and the detective wasn't whispering in your ear on the witness stand.
     트랜: 하지만 2012년 그 법정에선 아무도 증인 뒤에 서 있지 않았습니다. 형사가 증인석에서 귓속말을 한 것도 아니고요.
 
-076. TASHA: He was sitting in the second row. Next to the prosecutor's table. I could see him the whole time.
-    타샤: 둘째 줄에 앉아 있었어요. 검사석 옆에. 계속 보였어요.
+076. TASHA: He was sitting in the second row, next to the prosecutor's table. I could see him the whole time.
+    타샤: 둘째 줄에 앉아 있었어요. 검사석 옆에요. 계속 보였어요.
 
 077. TRAN: Isn't it true that you were sure in 2012, and that over sixteen years, after meeting the defendant's mother and the defendant's lawyers, you've talked yourself into doubt?
     트랜: 2012년엔 확신했는데, 16년 동안 피고인 어머니와 피고인 변호사들을 만나면서 스스로 의심하게 된 것 아닙니까?
 
-078. DAN: Objection, because that's compound, and it's argumentative.
+078. DAN: Objection. That's compound, and it's argumentative.
     댄: 이의 있습니다. 복합 질문이고, 논쟁적입니다.
 
-079. DELGADO: Sustained, so one question at a time, Mr. Tran, and ask, don't argue.
-    델가도: 인정합니다. 한 번에 질문 하나씩 하세요, 검사. 묻고, 따지지 마세요.
+079. DELGADO: Sustained. One question at a time, Mr. Tran, and ask, don't argue.
+    델가도: 인정합니다. 한 번에 질문 하나씩 하세요, 트랜 검사. 묻고, 따지지 마세요.
 
 080. AISHA: Argumentative means he was making a speech, not asking a question.
     아이샤: 논쟁적이라는 건 질문이 아니라 연설을 하고 있었다는 뜻이에요.
@@ -272,7 +272,7 @@
 086. TRAN: "Might" means that you thought it was possible, that it could be him.
     트랜: "일지도"라는 건 가능하다고 생각했다는 뜻이죠. 그 사람일 수도 있다고.
 
-087. TASHA: I said "might" because I didn't know. I said it because the man I saw was older.
+087. TASHA: I said "might" because I didn't know, and because the man I saw was older.
     타샤: 몰랐으니까 "일지도"라고 한 거예요. 제가 본 남자가 더 나이가 많았으니까요.
 
 088. TRAN: Exactly, you didn't know. So three days after the shooting, you weren't sure it was Eli, but you also weren't sure it wasn't Eli, isn't that right?
@@ -290,7 +290,7 @@
 092. TRAN: That's not my question. Were you sure it wasn't him?
     트랜: 그건 제 질문이 아닙니다. 그 사람이 아니라고 확신했습니까?
 
-093. TASHA: No, I wasn't sure, because I wasn't sure of anything that week. I was fifteen, and my brother was on probation.
+093. TASHA: No, I wasn't sure. I wasn't sure of anything that week. I was fifteen, and my brother was on probation.
     타샤: 아니요, 확신 못 했어요. 그 주엔 아무것도 확신 못 했어요. 전 열다섯이었고, 오빠는 보호관찰 중이었어요.
 
 094. TRAN: Thank you. And today, sixteen years later, you're sure it wasn't him.
@@ -302,7 +302,7 @@
 096. TRAN: So you're more certain today, sixteen years later, than you were three days after the shooting.
     트랜: 그러니까 총격 사흘 뒤보다 16년 뒤인 오늘 더 확신한다는 거네요.
 
-097. TASHA: That's... I don't... It's not like that, and it's really not what you're making it sound like.
+097. TASHA: That's... I don't... It's not like that. It's really not what you're making it sound like.
     타샤: 그건... 저는... 그런 게 아니에요. 검사님이 말하는 그런 게 정말 아니에요.
 
 098. TRAN: Then explain to us, Ms. Greene, how a memory gets stronger with time.
@@ -311,19 +311,19 @@
 099. DAN: Objection, Your Honor, that's argumentative.
     댄: 이의 있습니다, 재판장님. 논쟁적입니다.
 
-100. DELGADO: Overruled, because it's a fair question, and the witness may answer if she can.
+100. DELGADO: Overruled. It's a fair question, and the witness may answer if she can.
     델가도: 기각합니다. 정당한 질문입니다. 증인은 할 수 있으면 대답하세요.
 
-101. TASHA: I don't know how to say it, and I'm sorry, because I don't know the right words. Can I have some water?
+101. TASHA: I don't know how to say it. I'm sorry, I just don't know the right words. Can I have some water?
     타샤: 어떻게 말해야 할지 모르겠어요. 죄송해요. 맞는 말을 모르겠어요. 물 좀 마셔도 될까요?
 
-102. DELGADO: Officer Grady, please bring water for the witness, and take a moment, Ms. Greene.
+102. DELGADO: Officer Grady, please bring water for the witness. Take a moment, Ms. Greene.
     델가도: 그레이디 경위, 증인에게 물을 갖다주세요. 증인은 잠시 쉬어도 됩니다.
 
-103. RUTH: Breathe, Dan, because you're holding the table like it's a bench in a moving courthouse.
+103. RUTH: Breathe, Dan. You're holding the table like it's a bench in a moving courthouse.
     루스: 숨 쉬어, 댄. 움직이는 법정 벤치 잡듯이 테이블을 잡고 있잖아.
 
-104. DAN: She's drowning, Ruth, because he's good, really good, and he found the hole.
+104. DAN: She's drowning, Ruth. He's good, really good, and he found the hole.
     댄: 타샤가 가라앉고 있어요, 루스. 저 사람 잘해요. 정말 잘해요. 구멍을 찾았어요.
 
 105. RUTH: He found a hole. He didn't find the bottom. Write your two questions.
@@ -338,22 +338,22 @@
 108. TRAN: You're certain the same way you were certain in 2012.
     트랜: 2012년에 확신했던 것과 똑같이 확신하는군요.
 
-109. DAN: Objection, Your Honor, because that's been asked and answered.
+109. DAN: Objection, Your Honor. Asked and answered.
     댄: 이의 있습니다, 재판장님. 이미 묻고 답한 질문입니다.
 
-110. DELGADO: Sustained, Mr. Tran, because you've made your point and I heard it. Is there anything else?
-    델가도: 인정합니다, 검사. 요점은 전달됐고 저도 들었습니다. 더 있습니까?
+110. DELGADO: Sustained. Mr. Tran, you've made your point, and I heard it. Is there anything else?
+    델가도: 인정합니다, 트랜 검사. 요점은 전달됐고 저도 들었습니다. 더 있습니까?
 
 111. TRAN: Nothing further, Your Honor.
     트랜: 더 이상 없습니다, 재판장님.
 
-112. DELGADO: Is there any redirect? You may proceed whenever you're ready, Mr. Reardon.
+112. DELGADO: Any redirect, Mr. Reardon? You may proceed whenever you're ready.
     델가도: 재주신문 하시겠습니까? 준비되면 진행하세요, 레이든 변호사.
 
 113. DAN: Briefly, Your Honor.
     댄: 간단히 하겠습니다, 재판장님.
 
-114. DAN: Mr. Tran asked how a memory can get stronger with time, but I'm not going to ask you that question. I'm going to ask you about one moment.
+114. DAN: Mr. Tran asked how a memory can get stronger with time. I'm not going to ask you that. I'm going to ask you about one moment.
     댄: 트랜 검사가 기억이 어떻게 시간이 지나며 더 강해지느냐고 물었죠. 저는 그 질문은 하지 않겠습니다. 한순간에 대해 묻겠습니다.
 
 115. TASHA: Okay, I'm ready for that, Mr. Reardon.
@@ -362,22 +362,22 @@
 116. DAN: On October ninth, at school, when you said "might," what were you looking at?
     댄: 10월 9일 학교에서 "일지도"라고 했을 때, 뭘 보고 있었습니까?
 
-117. TASHA: I was looking at Eli's picture, because the detective was holding it up close to my face, like a menu at a restaurant.
+117. TASHA: I was looking at Eli's picture. The detective was holding it up close to my face, like a menu at a restaurant.
     타샤: 일라이 사진을 보고 있었어요. 형사가 식당 메뉴판처럼 제 얼굴 가까이 들이밀고 있었거든요.
 
 118. DAN: And at that moment, while you were looking at the picture, what were you remembering?
     댄: 그리고 그 순간, 사진을 보면서 무엇을 기억하고 있었습니까?
 
-119. TASHA: I was looking at Eli's face and remembering a star, but Eli didn't have one, because that week he had a Band-Aid on his hand from the courts. I thought, "Where's the star?" Nobody asked, so I said "might."
+119. TASHA: I was looking at Eli's face and remembering a star, but Eli didn't have one. That week he had a Band-Aid on his hand from the courts. I thought, "Where's the star?" Nobody asked, so I said "might."
     타샤: 일라이 얼굴을 보면서 별을 떠올리고 있었어요. 근데 일라이는 별이 없었어요. 그 주엔 핸드볼장에서 다쳐서 손에 반창고를 붙이고 있었어요. "별은 어디 있지?" 했는데 아무도 안 물었어요. 그래서 "일지도"라고 했어요.
 
 120. DAN: So, Ms. Greene, why are you more sure today than you were at fifteen?
     댄: 그럼 왜 열다섯 살 때보다 오늘 더 확신합니까?
 
-121. TRAN: Objection, because that's the question the witness already couldn't answer.
+121. TRAN: Objection. That's the question the witness already couldn't answer.
     트랜: 이의 있습니다. 증인이 이미 답하지 못한 질문입니다.
 
-122. DELGADO: Overruled, because it's the same question from a different direction, and I want to hear the answer.
+122. DELGADO: Overruled. It's the same question from a different direction, and I want to hear the answer.
     델가도: 기각합니다. 같은 질문을 다른 방향에서 하는 겁니다. 대답을 듣고 싶군요.
 
 123. TASHA: Because at fifteen, there was a man standing behind me telling me what I saw. Today, nobody's standing behind me. Only my grandmother, in the third row. And she's telling me to sit up straight.
@@ -395,7 +395,7 @@
 127. TASHA: No, and I lost two nights of pay to be here. Mr. Huang said he'd hold my shift, and he said, "Go fix it."
     타샤: 아니요. 여기 오느라 이틀 치 일당을 날렸어요. 황 사장님이 근무는 빼 주겠다면서 "가서 바로잡아"라고 했어요.
 
-128. DAN: Thank you, Ms. Greene, and I have nothing further, Your Honor.
+128. DAN: Thank you, Ms. Greene. Nothing further, Your Honor.
     댄: 감사합니다. 더 이상 질문 없습니다, 재판장님.
 
 129. DELGADO: Is there any recross, Mr. Tran?
@@ -404,7 +404,7 @@
 130. TRAN: No, Your Honor, the People have nothing more for this witness.
     트랜: 없습니다, 재판장님. 검찰은 이 증인에게 더 물을 게 없습니다.
 
-131. DELGADO: Then I have a question of my own, Ms. Greene, because a judge is allowed to do that. Both lawyers may object, but I suspect they won't.
+131. DELGADO: Then I have a question of my own, Ms. Greene, since a judge is allowed to do that. Both lawyers may object, but I suspect they won't.
     델가도: 그럼 제가 직접 묻겠습니다. 판사도 그럴 수 있습니다. 양측 모두 이의할 수 있지만, 안 할 것 같군요.
 
 132. TASHA: Okay, Judge, go ahead.
@@ -416,13 +416,13 @@
 134. TASHA: It had five points, filled in, dark blue, almost black, like somebody did it with a pen. It wasn't a fancy tattoo but a homemade one, right here, between the thumb and the first knuckle.
     타샤: 꼭짓점 다섯 개, 채워져 있었어요. 진한 파랑, 거의 검정. 누가 펜으로 그린 것처럼요. 멋진 문신이 아니라 집에서 한 거요. 바로 여기, 엄지랑 첫째 손가락 마디 사이에요.
 
-135. DELGADO: Thank you, and that's all. You may step down, Ms. Greene, because you did your job.
+135. DELGADO: Thank you, and that's all. You may step down, Ms. Greene. You did your job.
     델가도: 감사합니다. 이상입니다. 증인석에서 내려가셔도 됩니다. 증인은 할 일을 다 했습니다.
 
 136. DELGADO: And who is your next witness going to be, Mr. Reardon?
     델가도: 그럼 다음 증인은 누가 됩니까, 레이든 변호사?
 
-137. DAN: That's tomorrow, Your Honor, when Kiyona Banks will appear by video from Charlotte, which the court approved last week.
+137. DAN: That's tomorrow, Your Honor. Kiyona Banks will appear by video from Charlotte, as the court approved last week.
     댄: 내일입니다, 재판장님. 키요나 뱅크스가 샬럿에서 화상으로 출석합니다. 지난주에 재판부가 승인하셨습니다.
 
 138. DELGADO: And the People will call Detective Kowalski on Wednesday?
@@ -434,16 +434,16 @@
 140. DELGADO: We're adjourned until ten tomorrow, and Mr. Ward will remain in custody in the courthouse overnight.
     델가도: 내일 10시까지 휴정합니다. 워드 씨는 밤새 법원 내에서 구금 상태를 유지합니다.
 
-141. ELI: Dan, before they take me down, tell her she did good, because she was scared, and she didn't stop.
+141. ELI: Dan, before they take me down, tell her she did good. She was scared, and she didn't stop.
     일라이: 댄, 날 데려가기 전에요. 타샤한테 잘했다고 전해 줘요. 무서웠는데도 멈추지 않았어요.
 
-142. DAN: I'll tell her. Eli, about the Band-Aid, do you remember a Band-Aid?
+142. DAN: I'll tell her. Eli, about the Band-Aid. Do you remember a Band-Aid?
     댄: 전할게요. 일라이, 반창고 말이에요. 반창고 기억나요?
 
-143. ELI: It was on my right hand, because I scraped it on the wall at the courts, and my mother put it on. She'll have a photo, because she has a photo of everything.
+143. ELI: It was on my right hand. I scraped it on the wall at the courts, and my mother put it on. She'll have a photo, because she has a photo of everything.
     일라이: 오른손이요. 핸드볼장 벽에 긁혀서 엄마가 붙여 줬어요. 사진 있을 거예요. 엄마는 모든 걸 사진으로 갖고 있거든요.
 
-144. LORETTA: I have it from October fifth, 2011, in book one, on page three, at his birthday party, where he's holding the cake with a Band-Aid on.
+144. LORETTA: I have it: October fifth, 2011, book one, page three. It's from his birthday party, and he's holding the cake with a Band-Aid on.
     로레타: 있어요. 2011년 10월 5일, 1권 3쪽. 생일 파티 때요. 반창고 붙인 손으로 케이크를 들고 있어요.
 
 145. TASHA: Did I ruin it? He made me say I wasn't sure, and I wasn't sure, and I didn't know how to explain.
