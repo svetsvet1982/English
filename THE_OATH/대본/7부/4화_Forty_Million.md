@@ -7,7 +7,7 @@
 > - 배경: 퀸즈 렉싱턴 델리(2032년 5월 10일 월 정오) → 31번가 선거 본부(5월 11일 화 오전) → 본부 뒷방, 후원 전화 시간(같은 날 저녁) → 본부, 준의 생방송 "62 Counties"(5월 12일 수 밤 8시). 5월.
 > - 등장인물: Dan, Marty, Aisha, June, Leila, Frank(전화), Rebecca Stone(전화), Brent Halvorsen(헤지펀드 후원자, 전화, 새 단역), Howard(전화), Victoria(전화), Gil, Audience(댓글)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "contribution limit", "max out", "call time", "bundler", "super PAC", "coordinate", "ad buy", "small-dollar donors", "burn rate", "Who paid for this?"
+> - 이번 화의 핵심 표현: "per election", "max out", "call time", "bundler", "super PAC", "coordinate", "straw donor", "small-dollar donors", "burn rate", "Who paid for this?"
 > - 복선/연결: 3화 마티의 4천만 · 2화 윈의 경고(51층 슈퍼 PAC) · 6부 11화 "Who paid for this?"·11달러 · 말로 선고·그레이엄 홀리스(6부 11화) · 기업 PAC 거부(4부) · 월트·마리(1화) · 5화 버펄로
 
 ---
@@ -45,7 +45,7 @@
     아이샤: 아무것도 안 사면 일곱 달이요. 그런데 뭔가는 사야 하니까 8월이에요.
 
 011. MARTY: Now, the rules: you can't just call a rich man and ask him for ten million dollars, because it's federal law. June, explain it, since you explain things better than me.
-    마티: 자, 규칙. 부자한테 전화해서 천만 달러 달라고 할 순 없어. 연방법이거든. 준, 설명해. 너가 나보다 설명을 잘하잖아.
+    마티: 자, 규칙. 부자한테 전화해서 천만 달러 달라고 할 순 없어. 연방법이거든. 준, 설명해. 네가 나보다 설명을 잘하잖아.
 
 012. JUNE: Okay, one person can give a candidate thirty-nine hundred dollars per election. The primary counts as one election and the general counts as another, so that's seventy-eight hundred total.
     준: 자, 한 사람이 후보한테 줄 수 있는 건 선거 한 번에 3,900달러예요. 경선이 한 번, 본선이 또 한 번이니까 합쳐서 7,800달러예요.
@@ -68,8 +68,8 @@
 018. DAN: Four hours? No, I'll do two.
     댄: 네 시간이요? 안 돼요, 두 시간 할게요.
 
-019. MARTY: In 2028 you said one, and now you say two, so I'm making progress. Let's say three.
-    마티: 2028년엔 한 시간이라더니 이제 두 시간이래. 발전하고 있네. 세 시간으로 하자.
+019. MARTY: In 2028 you said one, and now you say two, which is progress. Let's say three.
+    마티: 2028년엔 한 시간이라더니 이제 두 시간이래. 발전했네. 세 시간으로 하자.
 
 020. DAN: Two and a half, and no corporate PAC money, the same as 2028, because that doesn't change.
     댄: 두 시간 반이요. 그리고 기업 PAC 돈은 안 받아요. 2028년이랑 똑같이. 그건 안 바뀌어요.
@@ -80,7 +80,7 @@
 022. LEILA: It was a terrible check from a company that charged families a dollar a minute to talk to their sons.
     레일라: 끔찍한 수표였어요. 가족들한테 아들이랑 통화하는 데 분당 1달러씩 받은 회사 거였잖아요.
 
-023. MARTY: The most beautiful checks always are. Okay, June, it's your idea, so go.
+023. MARTY: The most beautiful checks always are. Okay, June, it's your idea. Go.
     마티: 제일 아름다운 수표는 원래 그래. 좋아, 준, 네 아이디어야. 해 봐.
 
 024. JUNE: Small-dollar donors are people who give ten, twenty, or eleven dollars. Last July we got ten thousand names in one night, and the average gift was twelve dollars.
@@ -98,17 +98,17 @@
 028. DAN: So how do we actually get to a hundred thousand?
     댄: 그럼 10만 명은 실제로 어떻게 모아요?
 
-029. JUNE: New York has sixty-two counties, so every Wednesday night we go live online and read every single name out loud by county, starting with the smallest one.
-    준: 뉴욕엔 카운티가 62개 있어요. 그러니까 매주 수요일 밤에 온라인 생방송으로 카운티별로 이름을 하나하나 소리 내서 읽는 거예요. 제일 작은 데부터요.
+029. JUNE: New York has sixty-two counties, and every Wednesday night we go live online and read every single name out loud by county, starting with the smallest one.
+    준: 뉴욕엔 카운티가 62개 있어요. 매주 수요일 밤에 온라인 생방송으로 카운티별로 이름을 하나하나 소리 내서 읽는 거예요. 제일 작은 데부터요.
 
 030. LEILA: That would be Hamilton County, with five thousand people and more moose than voters.
     레일라: 그럼 해밀턴 카운티네요. 인구 5천 명에 유권자보다 무스가 더 많은 데요.
 
-031. JUNE: Exactly, so Hamilton County goes first with every name, then St. Lawrence, and the city goes last. Manhattan has to wait, and Manhattan hates waiting.
+031. JUNE: Exactly. Hamilton County goes first with every name, then St. Lawrence, and the city goes last. Manhattan has to wait, and Manhattan hates waiting.
     준: 바로 그거예요. 해밀턴 카운티 이름을 전부 먼저 읽고, 그다음 세인트로런스, 도시는 맨 마지막이에요. 맨해튼은 기다려야 해요. 맨해튼은 기다리는 거 싫어하죠.
 
-032. MARTY: I love it, because it's crazy, and for once upstate goes first. Boychik, it's a love letter that also raises money.
-    마티: 마음에 들어. 미쳤으니까. 이번만큼은 업스테이트가 먼저야. 보이칙, 이건 돈도 모이는 연애편지야.
+032. MARTY: I love it. It's crazy, and for once upstate goes first. Boychik, it's a love letter that also raises money.
+    마티: 마음에 들어. 미쳤어. 이번만큼은 업스테이트가 먼저야. 보이칙, 이건 돈도 모이는 연애편지야.
 
 033. DAN: Then we do it on Wednesday, along with call time for two and a half hours.
     댄: 그럼 수요일에 해요. 후원 전화 두 시간 반이랑 같이요.
@@ -116,7 +116,7 @@
 034. MARTY: Shake on it over the pastrami, because that's a contract in Queens.
     마티: 파스트라미 위에서 악수해. 퀸즈에선 그게 계약이야.
 
-035. AISHA: Okay, it's a bad morning, so everybody sit down, but not on the flour. June, tell them about the FEC filing.
+035. AISHA: Okay, it's a bad morning. Everybody sit down, but not on the flour. June, tell them about the FEC filing.
     아이샤: 자, 안 좋은 아침이에요. 다들 앉아요, 밀가루 말고요. 준, FEC 신고 얘기 해 줘요.
 
 036. JUNE: A new super PAC called "New York Forward" registered last Thursday, and it bought nine million dollars of TV starting Friday.
@@ -134,7 +134,7 @@
 040. DAN: She warned me on the bench that this would happen.
     댄: 그 사람이 벤치에서 이런 일이 생길 거라고 경고했어요.
 
-041. MARTY: Let me explain a super PAC for the bus driver, so Gil, are you listening?
+041. MARTY: Let me explain a super PAC for the bus driver. Gil, are you listening?
     마티: 버스 기사님을 위해 슈퍼팩을 설명해 주지. 길, 듣고 있어?
 
 042. GIL: I'm eating a muffin, but I can do both, after thirty years on a bus.
@@ -143,7 +143,7 @@
 043. MARTY: A candidate has limits, thirty-nine hundred, but a super PAC has no limits, so a billionaire can give it fifty million. There's just one condition.
     마티: 후보는 한도가 있어. 3,900. 그런데 슈퍼팩은 한도가 없어서 억만장자가 5천만을 줄 수도 있지. 조건은 딱 하나야.
 
-044. JUNE: It can't coordinate with the candidate, and coordinate means talk, plan, or share. There are no meetings and no "please run this ad on Tuesday," because legally they have to act completely alone.
+044. JUNE: It can't coordinate with the candidate, and coordinate means talk, plan, or share. There are no meetings and no "please run this ad on Tuesday." Legally, they have to act completely alone.
     준: 후보랑 조율하면 안 돼요. 조율은 대화하고 계획하고 공유하는 거예요. 회의도 없고, "화요일에 이 광고 틀어 주세요"도 없어요. 법적으로 완전히 혼자 움직여야 해요.
 
 045. GIL: So it's like a man who follows your bus and honks for you. You didn't ask him, but you can't stop him either.
@@ -155,14 +155,14 @@
 047. LEILA: But super PACs have to list their donors, so who paid for this?
     레일라: 그래도 슈퍼팩은 후원자를 공개해야 하잖아요. 그럼 누가 돈을 낸 거예요?
 
-048. JUNE: That's the bad part, because there are three donors who each gave three million: "Hudson Meridian LLC," "Northgate Partners LLC," and "Ridgeline Two LLC."
+048. JUNE: That's the bad part. There are three donors, and each one gave three million: "Hudson Meridian LLC," "Northgate Partners LLC," and "Ridgeline Two LLC."
     준: 그게 나쁜 부분이에요. 후원자가 셋인데 각자 3백만씩 냈어요. "허드슨 메리디언 LLC", "노스게이트 파트너스 LLC", "리지라인 투 LLC."
 
 049. FRANK: Ridgeline Two? They just added a number, like it's a sequel.
     프랭크: 리지라인 투? 숫자만 붙였네. 무슨 속편처럼.
 
-050. DAN: Frank, you're on the speaker?
-    댄: 프랭크? 스피커에 있었어요?
+050. DAN: Frank, you're on speaker?
+    댄: 프랭크? 스피커로 듣고 있었어요?
 
 051. FRANK: I'm in Rayburn, B-372, on my lunch break with my personal phone, and Priya wrote down the time. I'm allowed to read the newspaper.
     프랭크: 레이번 B-372야. 점심시간이고 개인 폰이야. 프리야가 시간 적어 놨어. 신문 읽는 건 내 자유지.
@@ -179,11 +179,11 @@
 055. FRANK: It's legal until someone proves the box is just a disguise for one man, and then it's a "straw donor," which is a crime. Proving it takes years.
     프랭크: 그 상자가 한 사람의 위장이라는 걸 누가 증명하기 전까진 합법이야. 증명되면 "허수아비 후원자"고, 그건 범죄지. 증명하는 데 몇 년 걸려.
 
-056. DAN: Frank, what happened with Marlow and Hollis, because I haven't asked since October?
+056. DAN: Frank, what happened with Marlow and Hollis? I haven't asked since October.
     댄: 프랭크, 말로랑 홀리스는 어떻게 됐어요? 10월 이후로 못 물어봤네요.
 
-057. FRANK: Marlow got sentenced in October to three years' probation, and he lost his law license. Kemp says he's helping, and he's selling insurance in New Jersey.
-    프랭크: 말로는 10월에 보호관찰 3년 받았어. 변호사 자격도 잃었고. 켐프 말로는 협조하고 있대. 뉴저지에서 보험 팔아.
+057. FRANK: Marlow got sentenced in October to three years' probation, and he lost his law license. Kemp says he's cooperating, and he's selling insurance in New Jersey now.
+    프랭크: 말로는 10월에 보호관찰 3년 받았어. 변호사 자격도 잃었고. 켐프 말로는 협조하고 있대. 지금은 뉴저지에서 보험 팔아.
 
 058. FRANK: Graham Hollis was indicted in March for falsifying business records, and he pleaded not guilty, so the trial's in the fall. Kemp is following the paper.
     프랭크: 그레이엄 홀리스는 3월에 업무 기록 위조로 기소됐어. 무죄를 주장해서 가을에 재판이야. 켐프가 서류를 따라가고 있어.
@@ -194,7 +194,7 @@
 060. FRANK: The paper stops at Hollis's desk, one floor below the fifty-first. Callum Pryce still "had no knowledge," and that man has a lot of no knowledge.
     프랭크: 서류는 홀리스 책상에서 멈춰. 51층 바로 아래층이지. 캘럼 프라이스는 여전히 "아는 바 없음"이야. 그 양반은 '아는 바 없음'이 참 많아.
 
-061. JUNE: Dan, Rebecca's calling on line two, because she's always on line two.
+061. JUNE: Dan, Rebecca's calling on line two. She's always on line two.
     준: 댄, 레베카가 2번 라인으로 전화했어요. 늘 2번이에요.
 
 062. REBECCA: Congressman, this is background only, not for quotes. The lawyer who registered all three LLCs has an office in Hudson Yards, on the fifty-first floor.
@@ -203,7 +203,7 @@
 063. DAN: Is it the same lawyer who set up Ridgeline last year?
     댄: 작년에 리지라인을 만든 그 변호사랑 같은 사람이에요?
 
-064. REBECCA: It's the same lawyer and the same floor, with better coffee. And on the record, Attorney General Wynn put out a statement at nine, so do you want it?
+064. REBECCA: It's the same lawyer and the same floor, with better coffee. And on the record, Attorney General Wynn put out a statement at nine. Do you want it?
     레베카: 같은 변호사, 같은 층, 커피만 더 좋아요. 그리고 공식적으로, 윈 법무장관이 아홉 시에 성명을 냈어요. 들으실래요?
 
 065. DAN: Read it to me.
@@ -212,7 +212,7 @@
 066. REBECCA: "I didn't ask for this money, and I don't want it, but I can't legally stop it. I'll beat Dan Reardon with my own record, not someone else's checkbook."
     레베카: "저는 이 돈을 요청하지 않았고 원하지도 않지만, 법적으로 막을 수 없습니다. 저는 남의 수표책이 아니라 제 기록으로 댄 레이든을 이기겠습니다."
 
-067. MARTY: That's four sentences, so she's getting wordy, which means she must be upset.
+067. MARTY: That's four sentences. She's getting wordy, which means she must be upset.
     마티: 네 문장이네. 말이 길어졌어. 속상한 게 분명해.
 
 068. REBECCA: And Congressman, what's your response?
@@ -224,10 +224,10 @@
 070. REBECCA: "I believe her"? You're defending your opponent?
     레베카: "그분을 믿는다"고요? 상대 후보를 변호하시는 거예요?
 
-071. DAN: I'm telling the truth about my opponent, which is different, so ask Leila, because she checks.
-    댄: 상대 후보에 대해 진실을 말하는 거예요. 그건 달라요. 레일라한테 물어봐요. 확인하는 사람이니까.
+071. DAN: I'm telling the truth about my opponent, which is different. Ask Leila, who checks everything.
+    댄: 상대 후보에 대해 진실을 말하는 거예요. 그건 달라요. 레일라한테 물어봐요. 뭐든 확인하는 사람이니까.
 
-072. LEILA: It's different, because I checked.
+072. LEILA: It's different, and I checked.
     레일라: 달라요. 제가 확인했어요.
 
 073. AISHA: Okay, it's call time in the back room, the one that smells like yeast, for two and a half hours. I have the list, so I'll dial and you talk.
@@ -237,25 +237,25 @@
     댄: 좋아요. 명단에서 첫 번째가 누구예요?
 
 075. AISHA: Brent Halvorsen runs a hedge fund in Greenwich, but he votes in Manhattan, and he's a bundler. Let me explain before you ask.
-    아이샤: 브렌트 핼버슨이요. 그리니치에서 헤지펀드를 하는데 투표는 맨해튼에서 해요. 번들러예요. 묻기 전에 설명할게요.
+    아이샤: 브렌트 할보슨이요. 그리니치에서 헤지펀드를 하는데 투표는 맨해튼에서 해요. 번들러예요. 묻기 전에 설명할게요.
 
-076. DAN: Thank you, because I was about to.
+076. DAN: Thank you. I was about to.
     댄: 고마워요. 막 물어보려던 참이었어요.
 
-077. AISHA: A bundler collects maxed-out checks from his friends, so fifty friends at seventy-eight hundred is almost four hundred thousand dollars from one phone call.
+077. AISHA: A bundler collects maxed-out checks from his friends. Fifty friends at seventy-eight hundred comes to almost four hundred thousand dollars from one phone call.
     아이샤: 번들러는 친구들한테서 한도까지 채운 수표를 모아 와요. 친구 쉰 명이 7,800씩이면 전화 한 통에 40만 달러 가까이 돼요.
 
 078. DAN: And what does he want in return for it?
     댄: 그럼 그 대가로 뭘 원하는데요?
 
-079. AISHA: Ask him, because that's always the question. I'm dialing now.
+079. AISHA: Ask him. That's always the question, and I'm dialing now.
     아이샤: 직접 물어봐요. 그게 늘 핵심 질문이에요. 지금 걸어요.
 
 080. HALVORSEN: Congressman, Brent Halvorsen here, and I'm a big fan, a huge one! "Name one" was classic, and my kids made it a ringtone.
-    할보슨: 의원님! 브렌트 핼버슨입니다. 완전 팬이에요, 왕팬! "한 명만 대 보세요"는 명장면이었죠. 애들이 그걸 벨소리로 해 놨어요.
+    할보슨: 의원님! 브렌트 할보슨입니다. 완전 팬이에요, 왕팬! "한 명만 대 보세요"는 명장면이었죠. 애들이 그걸 벨소리로 해 놨어요.
 
 081. DAN: Thank you, Mr. Halvorsen, and I appreciate you taking my call.
-    댄: 감사합니다, 핼버슨 씨. 전화 받아 주셔서 고맙습니다.
+    댄: 감사합니다, 할보슨 씨. 전화 받아 주셔서 고맙습니다.
 
 082. HALVORSEN: Call me Brent. Look, I can do four hundred easily, maybe five, because my guys love an outsider. There's just one small thing first.
     할보슨: 브렌트라고 부르세요. 저기, 40만은 쉽게 돼요. 50만도 될지 모르고요. 우리 친구들이 아웃사이더를 좋아하거든요. 먼저 작은 거 하나만요.
@@ -269,8 +269,8 @@
 085. LEILA: Carried interest, in English, means hedge fund managers pay a lower tax rate than nurses, because of one sentence in the tax code.
     레일라: 성과보수, 쉽게 말하면 헤지펀드 매니저가 간호사보다 세율을 낮게 내는 거예요. 세법 문장 하나 때문에요.
 
-086. DAN: Brent, I'm married to a nurse's boss, because she's an ER doctor. If I stay quiet about that, I'm sleeping in the car.
-    댄: 브렌트, 제 아내가 간호사들 상사예요. 응급실 의사거든요. 제가 그걸로 조용히 있으면 차에서 자야 해요.
+086. DAN: Brent, my wife is an ER doctor, which makes her a nurse's boss. If I stay quiet about that, I'm sleeping in the car.
+    댄: 브렌트, 제 아내가 응급실 의사예요. 간호사들 상사죠. 제가 그걸로 조용히 있으면 차에서 자야 해요.
 
 087. HALVORSEN: Ha, okay, so that's a no?
     할보슨: 하, 알겠어요. 그럼 거절이에요?
@@ -278,31 +278,31 @@
 088. DAN: That's a no. I'll take your money if you want to give it, but I can't give you my silence. Silence isn't for sale, and it's the only thing I've got that isn't.
     댄: 거절입니다. 주고 싶으시면 돈은 받겠어요. 하지만 제 침묵은 못 드려요. 침묵은 팔지 않아요. 제가 가진 것 중에 안 파는 건 그거 하나예요.
 
-089. HALVORSEN: Then I'm out, but no hard feelings, and good luck, Congressman, seriously, because you'll need it.
+089. HALVORSEN: Then I'm out. No hard feelings, though, and good luck, Congressman. Seriously, you'll need it.
     할보슨: 그럼 전 빠질게요. 악감정은 없어요. 행운을 빌어요, 의원님. 진심으로요. 필요하실 거예요.
 
 090. AISHA: That was four hundred thousand dollars, Dan.
     아이샤: 그게 40만 달러였어요, 댄.
 
-091. DAN: Write it down and then decide, and I already decided.
-    댄: 적어 두고 그다음에 정해요. 난 이미 정했어요.
+091. DAN: We write it down and then decide, and I've already decided.
+    댄: 적어 두고 그다음에 정하는 거죠. 난 이미 정했어요.
 
 092. MARTY: Boychik, I'm proud of you, and I also want to throw this sandwich at you, both at the same time.
     마티: 보이칙, 네가 자랑스럽고, 동시에 이 샌드위치를 던지고 싶어. 둘 다 한꺼번에.
 
-093. AISHA: Next is a retired schoolteacher in Elmira who gave twenty-five dollars in 2028, so I'm dialing.
+093. AISHA: Next is a retired schoolteacher in Elmira who gave twenty-five dollars in 2028. I'm dialing.
     아이샤: 다음은 엘마이라의 은퇴한 교사예요. 2028년에 25달러를 냈어요. 걸게요.
 
-094. DAN: Hello, ma'am, this is Dan Reardon, and I'm calling to say thank you for the twenty-five dollars you gave in 2028, because I never called to say it.
+094. DAN: Hello, ma'am, this is Dan Reardon. I'm calling to thank you for the twenty-five dollars you gave in 2028, which I never called to thank you for.
     댄: 안녕하세요, 댄 레이든입니다. 2028년에 25달러 후원해 주신 거 감사하다고 전화드렸어요. 그때 감사 전화를 못 드렸거든요.
 
 095. AISHA: She hung up, because she thought it was a scam.
     아이샤: 끊었어요. 사기 전화인 줄 알았나 봐요.
 
-096. DAN: She's a smart woman, so who's next?
+096. DAN: She's a smart woman. Who's next?
     댄: 현명한 분이네요. 다음은요?
 
-097. AISHA: The next one isn't on the list, because he called us: Howard Whitmore.
+097. AISHA: The next one isn't on the list. He called us: Howard Whitmore.
     아이샤: 다음 사람은 명단에 없어요. 그쪽에서 전화했어요. 하워드 휘트모어요.
 
 098. HOWARD: Daniel, I'm calling to give you seventy-eight hundred dollars, the legal limit, and I checked it twice. I'm retired, so I have time to check things twice.
@@ -317,10 +317,10 @@
 101. DAN: You don't even use a cane, Howard.
     댄: 지팡이 쓰지도 않으시잖아요, 하워드.
 
-102. HOWARD: Not yet, because it's a metaphor, and Ruth hated my metaphors. Good night, Daniel.
+102. HOWARD: Not yet, since it's a metaphor, and Ruth hated my metaphors. Good night, Daniel.
     하워드: 아직은. 비유야. 루스가 내 비유를 싫어했지. 잘 자게, 대니얼.
 
-103. AISHA: There's one more, because she called too: Victoria Ashford says it'll take ten seconds.
+103. AISHA: There's one more, and she called too: Victoria Ashford, who says it'll take ten seconds.
     아이샤: 하나 더요. 이 사람도 전화했어요. 빅토리아 애시퍼드요. 10초면 된대요.
 
 104. VICTORIA: Dan, I gave eleven dollars online with my name showing, and I'm telling you so you don't hear it from June.
@@ -335,25 +335,25 @@
 107. DAN: Your halo is showing, Victoria.
     댄: 후광 보인다, 빅토리아.
 
-108. VICTORIA: Don't, because that's my line. Also, Dan, I'm free in June, so if you need someone to play Catherine Wynn in debate practice, I've cross-examined her twice and lost once.
+108. VICTORIA: Don't, that's my line. Also, Dan, I'm free in June, and if you need someone to play Catherine Wynn in debate practice, I've cross-examined her twice and lost once.
     빅토리아: 하지 마. 그건 내 대사야. 그리고 댄, 나 6월에 시간 돼. 토론 연습에서 캐서린 윈 역할할 사람 필요하면 말해. 그 사람 두 번 반대신문해 봤는데 한 번 졌어.
 
 109. DAN: You only lost once?
     댄: 한 번만 졌어?
 
-110. VICTORIA: Only once, because she prepares, so I'll prepare more. Think about it, bye.
-    빅토리아: 딱 한 번. 그 사람은 준비를 하거든. 그러니 난 더 할 거야. 생각해 봐. 끊는다.
+110. VICTORIA: Only once. She prepares, so I'll prepare more, and you can think about it. Bye.
+    빅토리아: 딱 한 번. 그 사람은 준비를 해. 그러니 난 더 할 거야. 생각해 봐. 끊는다.
 
-111. JUNE: We're live in five, four, three, so smile and don't wave, and Hamilton County goes first.
-    준: 5초 뒤 생방송이에요. 4, 3. 웃고 손 흔들지 마요. 해밀턴 카운티 먼저예요.
+111. JUNE: We're live in five, four, three. Smile, don't wave, and Hamilton County goes first.
+    준: 5초 뒤 생방송이에요. 4, 3. 웃고, 손 흔들지 말고, 해밀턴 카운티 먼저예요.
 
-112. DAN: Good evening, and this is "Sixty-Two Counties." Every Wednesday we read the name of everybody who gave, by county and smallest first, so tonight we start with Hamilton County.
+112. DAN: Good evening, and this is "Sixty-Two Counties." Every Wednesday we read the name of everybody who gave, by county and smallest first. Tonight we start with Hamilton County.
     댄: 안녕하세요, "62개 카운티"입니다. 매주 수요일 후원해 주신 모든 분의 이름을 카운티별로, 작은 곳부터 읽어 드립니다. 오늘 밤은 해밀턴 카운티부터 시작합니다.
 
-113. JUNE: Hamilton County has five donors, which is a lot for Hamilton, so go.
+113. JUNE: Hamilton County has five donors, which is a lot for Hamilton. Go.
     준: 해밀턴 카운티는 후원자 다섯 명이에요. 해밀턴치곤 많은 거예요. 시작해요.
 
-114. DAN: Earl Bouchard of Indian Lake gave fifteen dollars "for the moose," so thank you, Earl.
+114. DAN: Earl Bouchard of Indian Lake gave fifteen dollars "for the moose." Thank you, Earl.
     댄: 인디언 레이크의 얼 부샤드 님, 15달러. "무스를 위해." 감사합니다, 얼.
 
 115. AUDIENCE: Is he really reading every single name out loud, one by one?
@@ -365,14 +365,14 @@
 117. DAN: Next is Essex County, then Schuyler, then Yates, and then Lewis County, where I'm told the snow is taller than the governor.
     댄: 다음은 에식스 카운티, 그다음 스카일러, 예이츠, 그리고 루이스 카운티입니다. 거긴 눈이 주지사보다 높이 쌓인다고 들었어요.
 
-118. GIL: That's true, because I drove through Lewis County in May and there was still snow. In May!
-    길: 진짜야. 5월에 루이스 카운티 지나갔는데 아직 눈이 있었어. 5월에!
+118. GIL: That's true. I drove through Lewis County last week, and there was still snow. In May!
+    길: 진짜야. 지난주에 루이스 카운티 지나갔는데 아직 눈이 있었어. 5월에!
 
 119. JUNE: Gil, you're on camera right now.
     준: 길, 지금 카메라에 나와요.
 
-120. GIL: Hello, everybody, I'm the driver, and I'm eating a muffin, so give money.
-    길: 안녕하세요, 여러분. 전 기사고요, 머핀 먹는 중이에요. 돈 내세요.
+120. GIL: Hello, everybody. I'm the driver, I'm eating a muffin, and you should give money.
+    길: 안녕하세요, 여러분. 전 기사고요, 머핀 먹는 중이고, 여러분은 돈 내세요.
 
 121. AUDIENCE: Who is Gil? I love Gil, and I want Gil for Senate.
     청중: 길이 누구예요? 길 너무 좋아요. 길을 상원으로 보내요.
@@ -395,17 +395,17 @@
 127. AISHA: Oh my God.
     아이샤: 세상에.
 
-128. JUNE: Dan, your face, so please don't cry on the livestream, because forty thousand people are watching.
-    준: 댄, 표정이요. 생방송에서 울지 마요, 제발. 4만 명이 보고 있어요.
+128. JUNE: Dan, your face! Please don't cry on the livestream with forty thousand people watching.
+    준: 댄, 표정이요! 4만 명이 보는 생방송에서 울지 마요, 제발.
 
-129. DAN: I'm not crying, it's the yeast, because the back room smells like yeast.
-    댄: 안 울어요. 효모 때문이에요. 뒷방에서 효모 냄새가 나서요.
+129. DAN: I'm not crying. It's the yeast, since this whole place smells like yeast.
+    댄: 안 울어요. 효모 때문이에요. 여기 온통 효모 냄새가 나서요.
 
 130. LEILA: His family hasn't voted for our side once since 1931, and he gave eleven dollars with his name on it.
     레일라: 그 집안은 1931년 이후로 우리 쪽에 한 번도 투표 안 했어요. 그런데 이름 걸고 11달러를 냈어요.
 
 131. DAN: It's not a vote yet, it's eleven dollars. He told me to bring his boots back dirty in August, and this is just his way of saying, "I'm watching you, city boy."
-    댄: 아직 표는 아니에요. 11달러죠. 8월에 장화를 더럽혀서 가져오라고 했거든요. 이건 그냥 "지켜보고 있다, 도시 촌놈" 하는 그분 방식이에요.
+    댄: 아직 표는 아니에요. 11달러죠. 8월에 장화를 더럽혀서 가져오라고 했거든요. 이건 그냥 "지켜보고 있다, 도시 양반" 하는 그분 방식이에요.
 
 132. JUNE: Okay, here are the numbers: we started at eight, and it's nine-forty, with nineteen thousand new donors averaging fourteen dollars.
     준: 자, 숫자요. 여덟 시에 시작해서 지금 아홉 시 40분이에요. 신규 후원자 1만 9천 명, 평균 14달러예요.
@@ -428,7 +428,7 @@
 138. DAN: We didn't write that line.
     댄: 그 문장 우리가 쓴 거 아니잖아요.
 
-139. JUNE: That's the best part, because nobody on our team wrote it. Somebody in Erie County wrote it, and that's how you know it's real.
+139. JUNE: That's the best part: nobody on our team wrote it. Somebody in Erie County did, and that's how you know it's real.
     준: 그게 제일 좋은 부분이에요. 우리 팀 누구도 안 썼어요. 이리 카운티의 누군가가 썼죠. 그래서 진짜라는 걸 아는 거예요.
 
 140. AISHA: The final number at eleven p.m. is forty-one thousand donors and five hundred eighty thousand dollars.
@@ -455,7 +455,7 @@
 147. DAN: No moderator, so it's just me and the room.
     댄: 사회자 없이 나랑 그 방뿐이네요.
 
-148. GIL: Buffalo is seven hours away, and then there's a lot of wings, so Danny, I need a bigger muffin.
+148. GIL: Buffalo is seven hours away, and then there are a lot of wings. Danny, I need a bigger muffin.
     길: 버펄로까지 일곱 시간이고 그다음엔 윙이 잔뜩이야. 대니, 더 큰 머핀이 필요해.
 
 149. LEILA: Write down what you'll say about steel and guns, because they'll ask about both, and they'll ask hard.
