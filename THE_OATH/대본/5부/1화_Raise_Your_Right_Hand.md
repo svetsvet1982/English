@@ -7,7 +7,7 @@
 > - 배경: 미 의사당 방문자 센터 보안 검색대(2029년 1월 3일 수 오전 9시) → 하원 본회의장과 방청석, 의장 선출과 일괄 선서(정오~오후 2시 30분) → 의사당 의장실 옆 의전실, 기념 선서 사진(오후 4시) → 캐피톨 힐 6번가 SE의 낡은 로우하우스(밤 9시). 한겨울.
 > - 등장인물: Dan, Elena, Zoe, Sam, Rose, Kevin, Aisha, June, Dee Washington, Hank Pruitt, Carlos Mendez, Speaker Eleanor Vance, Officer Briggs(의사당 경찰, 단역), the Clerk(하원 사무총장, 단역), Gus(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "be sworn in", "gallery", "member-elect", "roll call", "the Clerk", "quorum", "elect the Speaker", "raise your right hand", "without any mental reservation", "the other side of the aisle", "ceremonial swearing-in", "gift rule"
+> - 이번 화의 핵심 표현: "be sworn in", "gallery", "members-elect", "call the roll", "the Clerk", "quorum", "elect the Speaker", "raise your right hand", "without any mental reservation", "the wrong side of the aisle", "ceremonial swearing-in", "gift rules", "fair market rent"
 > - 복선/연결: 디의 방청석 약속(4부 18화) → 다음 날 아침 전수(→2화) · 하워드와의 12월 아테나 저녁(12월 19일) 보고 — 빅토리아의 Castellan 법무총괄 수락(3월 1일 시작) · 아버지의 성경은 로즈의 핸드백 안에(→7부 18화) · 행크 프루잇 첫 등장(→4화) · 밴스 의장의 "운영위원회" 언급(→3화) · 레일라의 '1월의 대답'(→2화) · 거스의 "Congressman"
 
 ---
@@ -24,10 +24,10 @@
     경찰관: 부인?
 
 004. DAN: It's a Bible, Officer, and it was my father's. He passed away in 2019, so when my mother says he's in there, she means it was his.
-    댄: 성경이에요, 경관님, 저희 아버지 거요. 2019년에 돌아가셨는데, 어머니가 남편이 그 안에 있다는 건 아버지 물건이라는 뜻이에요.
+    댄: 성경이에요, 경관님. 저희 아버지 거요. 2019년에 돌아가셨는데, 어머니가 남편이 그 안에 있다고 하시는 건 아버지 물건이라는 뜻이에요.
 
-005. OFFICER: A Bible is fine, ma'am, but it still has to go through the machine, because everything does.
-    경찰관: 성경은 괜찮습니다, 부인. 그래도 기계는 통과해야 해요, 전부 다 그렇거든요.
+005. OFFICER: A Bible is fine, ma'am, but it still has to go through the machine. Everything does.
+    경찰관: 성경은 괜찮습니다, 부인. 그래도 기계는 통과해야 해요. 전부 다 그래요.
 
 006. ROSE: Fine, but I'm watching it the whole time. For twenty-six years he drove the Q69 with that book next to his seat, and it has never been through a machine.
     로즈: 좋아요, 근데 내내 지켜볼 거예요. 26년 동안 그 사람이 Q69 운전석 옆에 그 책을 두고 다녔는데, 기계를 지나간 적은 한 번도 없어요.
@@ -35,8 +35,8 @@
 007. OFFICER: It'll come out the other side in four seconds. I promise.
     경찰관: 4초면 반대편으로 나옵니다. 약속드려요.
 
-008. KEVIN: Ma, he's a cop, so you can trust him. I trust him, mostly, and that's saying something coming from me.
-    케빈: 엄마, 경찰이잖아, 그러니까 믿어도 돼. 나도 믿어, 대체로는. 내 입에서 이 말 나오면 대단한 거야.
+008. KEVIN: Ma, he's a cop, so you can trust him. I trust him, mostly, and coming from me, that's saying something.
+    케빈: 엄마, 경찰이잖아. 그러니까 믿어도 돼. 나도 믿어, 대체로는. 내 입에서 이 말 나오면 대단한 거야.
 
 009. OFFICER: You're on the job?
     경찰관: 경찰이세요?
@@ -48,13 +48,13 @@
     경찰관: 축하드립니다. 부인, 남편분 돌려드립니다. 4초면 된다고 했죠.
 
 012. ROSE: Thank you, young man. You have a nice face, and I can tell your mother raised you right.
-    로즈: 고마워요, 젊은이. 인상이 좋네요. 어머니가 잘 키우신 게 보여.
+    로즈: 고마워요, 젊은이. 인상이 좋네요. 어머니가 잘 키우셨구먼.
 
 013. AISHA: Okay, facts first: every member gets a few gallery passes for today, and we have six of them, for Elena, Zoe, Sam, Rose, Kevin, and Dee.
     아이샤: 자, 사실 먼저요. 오늘은 의원마다 방청석 출입증이 몇 장씩 나오는데, 우린 여섯 장이에요. 엘레나, 조이, 샘, 로즈, 케빈, 그리고 디 몫이요.
 
-014. JUNE: And I won't be in the gallery, because I'll be in the hallway with three phones. Okay, so here's the headline: "Reardon Sworn In," which is short, boring, and perfect.
-    준: 그리고 전 방청석에 없을 거예요, 전화 세 대 들고 복도에 있을 거라서요. 자, 헤드라인은 이거예요. "레이든 선서." 짧고, 지루하고, 완벽하죠.
+014. JUNE: And I won't be in the gallery. I'll be in the hallway with three phones. Okay, so here's the headline: "Reardon Sworn In." It's short, boring, and perfect.
+    준: 그리고 전 방청석에 안 가요. 전화 세 대 들고 복도에 있을 거예요. 자, 헤드라인은 이거예요. "레이든 선서." 짧고, 지루하고, 완벽하죠.
 
 015. ZOE: Boring is perfect? You've never said that about anything in your whole life.
     조이: 지루한 게 완벽하다고요? 평생 그런 말 한 번도 한 적 없잖아요.
@@ -71,17 +71,17 @@
 019. ELENA: And who paid?
     엘레나: 그래서 누가 냈어?
 
-020. DAN: That's the funny part, because he tried to pay and I said no. I didn't want my first meal as a congressman-elect to be a gift from a Park Avenue lawyer, even one who's a friend.
-    댄: 그게 웃긴 대목이야. 그분이 내려고 했는데 내가 안 된다고 했어. 하원의원 당선인으로서 첫 식사가 파크 애비뉴 변호사의 선물이 되는 건 싫었거든, 친구라 해도.
+020. DAN: That's the funny part. He tried to pay, and I said no. I didn't want my first meal as a congressman-elect to be a gift from a Park Avenue lawyer, even one who's a friend.
+    댄: 그게 웃긴 대목이야. 그분이 내려고 했는데 내가 안 된다고 했어. 하원의원 당선인으로서 첫 식사가 파크 애비뉴 변호사한테 얻어먹는 밥이 되는 건 싫었거든. 친구라 해도.
 
-021. AISHA: Technically, the House gift rules start today, when you're sworn in. But I liked that you started early. Gus charged you each separately?
-    아이샤: 엄밀히 말하면 하원 선물 규정은 오늘, 선서하는 순간부터 적용돼요. 그래도 미리 시작하신 건 좋았어요. 거스가 따로따로 계산했어요?
+021. AISHA: Technically, the House gift rules start today, when you're sworn in. But I liked that you started early. So Gus made you pay separately?
+    아이샤: 엄밀히 말하면 하원 선물 규정은 오늘, 선서하는 순간부터 적용돼요. 그래도 미리 시작하신 건 좋았어요. 그래서 거스가 따로따로 계산했어요?
 
 022. DAN: We paid eleven dollars each, and Howard called it the most honest bill he'd seen in forty years.
     댄: 각자 11달러씩 냈는데, 하워드가 40년 동안 본 계산서 중 제일 정직하대.
 
-023. ELENA: There's an "and" coming, Dan, because I can see it all over your face.
-    엘레나: "그리고"가 남았잖아, 댄. 얼굴에 다 보여.
+023. ELENA: There's an "and" coming, Dan. I can see it all over your face.
+    엘레나: "그리고"가 남았잖아, 댄. 얼굴에 다 쓰여 있어.
 
 024. DAN: And he told me Victoria said yes to Grant Holloway. She's going to be general counsel at Castellan, and she starts on March first.
     댄: 그리고 빅토리아가 그랜트 홀러웨이한테 수락했대. Castellan 법무총괄이 되는데, 3월 1일부터 시작이래.
@@ -95,16 +95,16 @@
 027. KEVIN: So the person who knows where the bodies are buried is now guarding the cemetery.
     케빈: 그러니까 시체가 어디 묻혔는지 아는 사람이 이제 묘지를 지키는 거네.
 
-028. DAN: That's almost exactly what she told me in May, word for word: "Somebody inside that building should know where the bodies are buried."
-    댄: 5월에 그 사람이 나한테 한 말이랑 거의 토씨 하나 안 틀려. "그 건물 안에 시체가 어디 묻혔는지 아는 사람이 있어야 한다."
+028. DAN: That's almost word for word what she told me in May: "Somebody inside that building should know where the bodies are buried."
+    댄: 5월에 그 사람이 나한테 한 말이랑 거의 토씨 하나 안 틀려. "그 건물 안에 시체가 어디 묻혔는지 아는 사람이 하나는 있어야 해."
 
 029. ELENA: And what did Howard think about it?
     엘레나: 하워드는 그걸 어떻게 생각했어?
 
-030. DAN: He said, "Everybody gets a lawyer, Daniel, and that's the whole system." Then he said he would have liked her to get a different client, and then he ate two of Ma's koulourakia.
-    댄: "누구에게나 변호사는 있어, 대니얼. 그게 제도 전부야." 그러더니 다른 의뢰인을 골랐으면 했다고 하고는, 엄마 쿨루라키아를 두 개 먹었어.
+030. DAN: He said, "Everybody gets a lawyer, Daniel. That's the whole system." Then he said he wished she'd picked a different client, and then he ate two of Ma's koulourakia.
+    댄: "누구에게나 변호사는 있어, 대니얼. 그게 제도 전부야." 그러더니 다른 의뢰인을 골랐으면 좋았을 거라고 하고는, 엄마 쿨루라키아를 두 개 먹었어.
 
-031. ROSE: It was three, because I counted the tin when you brought it back.
+031. ROSE: It was three. I counted the tin when you brought it back.
     로즈: 세 개였어. 네가 깡통 다시 가져왔을 때 세어 봤거든.
 
 032. SAM: Grandma, you count cookies?
@@ -113,17 +113,17 @@
 033. ROSE: I count everything, Sam, from cookies to votes to money. Your grandfather taught me that you count first, and then you believe.
     로즈: 다 세지, 샘. 쿠키, 표, 돈. 할아버지가 가르쳐 줬어. 먼저 세고, 그다음에 믿으라고.
 
-034. AISHA: Okay, family goes to the gallery stairs, and Dan, you go left to the members' door. Your pin is in your pocket, so please don't lose the pin.
-    아이샤: 자, 가족분들은 방청석 계단으로 가시고, 댄은 왼쪽 의원 출입문으로요. 배지는 주머니에 있으니까 제발 잃어버리지 마세요.
+034. AISHA: Okay, family goes to the gallery stairs, and Dan, you go left to the members' door. Your pin is in your pocket. Please don't lose the pin.
+    아이샤: 자, 가족분들은 방청석 계단으로 가시고, 댄은 왼쪽 의원 출입문으로요. 배지는 주머니에 있어요. 제발 잃어버리지 마세요.
 
 035. DAN: Aisha, I've been a lawyer for seventeen years, and I have never lost anything important.
     댄: 아이샤, 나 17년 동안 변호사였어. 중요한 건 하나도 잃어버린 적 없어.
 
-036. AISHA: You lost your car in the Queens Center parking garage in August for two hours, while Sam sat inside asking for pizza.
-    아이샤: 8월에 퀸즈 센터 주차장에서 두 시간 동안 차를 잃어버리셨잖아요. 샘이 안에서 피자 달라고 하는 동안요.
+036. AISHA: In August you lost your car in the Queens Center parking garage for two hours while Sam sat inside asking for pizza.
+    아이샤: 8월에 퀸즈 센터 주차장에서 두 시간 동안 차를 못 찾으셨잖아요. 샘은 차 안에서 피자 사 달라고 하고요.
 
-037. SAM: That's true, because I was there. It was on level four, but he kept saying level two.
-    샘: 그거 진짜야, 나 거기 있었어. 4층이었는데 아빠는 계속 2층이라고 했어.
+037. SAM: That really happened. I was in the back seat. It was on level four, but he kept saying level two.
+    샘: 그거 진짜야. 나 뒷자리에 있었어. 4층이었는데 아빠는 계속 2층이라고 했어.
 
 038. DEE: Daniel, honey, look up here! I'm in the third row of the gallery, right above the clock, just like I told you I'd be.
     디: 대니얼, 자기, 위를 봐요! 방청석 셋째 줄, 시계 바로 위에 있어요. 여기 있겠다고 했잖아요.
@@ -152,8 +152,8 @@
 046. DAN: I'm sorry? I thought there were no assigned seats in the House.
     댄: 네? 하원엔 지정 좌석이 없는 줄 알았는데요.
 
-047. HANK: There aren't, and nobody owns a chair. But your side sits over there and my side sits over here, and that's not a law but something older than a law, which is a habit.
-    행크: 없지, 의자 주인은 아무도 없어. 그런데 당신네 쪽은 저기 앉고 우리 쪽은 여기 앉거든. 법은 아니고, 법보다 오래된 거야. 습관이지.
+047. HANK: There aren't, and nobody owns a chair. But your side sits over there and my side sits over here. That's not a law. It's something older than a law: a habit.
+    행크: 없지. 의자 주인은 아무도 없어. 그런데 당신네 쪽은 저기 앉고 우리 쪽은 여기 앉거든. 법은 아니야. 법보다 오래된 거지. 습관.
 
 048. DAN: Ah, so I just crossed the aisle on my very first morning.
     댄: 아, 그러니까 첫날 아침에 벌써 통로를 건넜네요.
@@ -161,8 +161,8 @@
 049. HANK: You did, and we'd take you if you're switching, because we've got better coffee in the cloakroom. I'm Hank Pruitt from Montana, the eastern half, which is the half with more cows than people.
     행크: 그랬지. 넘어올 거면 받아 주고. 우리 휴게실 커피가 더 낫거든. 난 행크 프루잇, 몬태나 사람이오. 동쪽 절반, 사람보다 소가 많은 절반이지.
 
-050. DAN: I'm Dan Reardon from New York, Queens and the Bronx, which is the half with more people than anything.
-    댄: 전 댄 레이든이에요, 뉴욕 퀸즈랑 브롱크스요. 뭐든 사람이 제일 많은 절반이죠.
+050. DAN: I'm Dan Reardon from Queens and the Bronx in New York, where we have zero cows and a whole lot of people.
+    댄: 전 댄 레이든이에요, 뉴욕 퀸즈랑 브롱크스요. 소는 한 마리도 없고 사람만 잔뜩 있는 데죠.
 
 051. HANK: Reardon, you're the "say it plain" fella. My daughter sent me your video and said, "Dad, he talks like you, only faster."
     행크: 레이든이라, "쉽게 말할게요" 그 친구구먼. 딸이 영상을 보내 주면서 그러더라고. "아빠, 이 사람 아빠처럼 말해요. 더 빠를 뿐이지."
@@ -171,7 +171,7 @@
     댄: 몬태나에선 그게 칭찬인가요?
 
 053. HANK: In Montana, it's the best one you'll get. Now go sit with your people before your whip has a heart attack.
-    행크: 몬태나에선 그게 최고의 칭찬이야. 이제 당신네 원내총무 심장마비 오기 전에 당신네 사람들한테 가 앉아.
+    행크: 몬태나에선 그게 최고의 칭찬이야. 이제 원내총무 심장마비 오기 전에 당신 편 사람들한테 가서 앉아.
 
 054. CARLOS: Reardon, over here! You were with the enemy for two whole minutes, and I timed it.
     카를로스: 레이든, 여기요! 2분 내내 적진에 있었어요. 제가 재 봤어요.
@@ -200,14 +200,14 @@
 062. ZOE: Why do they call the roll? They can see everybody's here.
     조이: 왜 출석을 불러요? 다 와 있는 거 보이는데.
 
-063. DEE: Because you can't do anything without a quorum, which means enough members present to do business, two hundred eighteen of them. Seeing isn't enough, honey, because it has to be counted.
-    디: 정족수 없인 아무것도 못 하니까요. 일을 처리할 만큼 의원이 출석해 있어야 한다는 뜻인데, 218명이에요. 보는 걸론 부족해요, 자기. 세어져야 해요.
+063. DEE: Because you can't do anything without a quorum, which means enough members present to do business, two hundred eighteen of them. Seeing isn't enough, honey. It has to be counted.
+    디: 정족수 없인 아무것도 못 하니까요. 일을 처리할 만큼 의원이 출석해 있어야 한다는 뜻인데, 218명이에요. 눈으로 보는 걸론 부족해요, 자기. 세어야 해요.
 
 064. ROSE: You see? Count first, then believe, just like your grandfather always said.
     로즈: 봤지? 먼저 세고, 그다음에 믿어라. 할아버지가 늘 하던 말이야.
 
 065. CLERK: A quorum is present. The next order of business is the election of the Speaker. Members will respond by stating the name of their choice.
-    사무총장: 정족수가 출석했습니다. 다음 안건은 의장 선출입니다. 의원들은 지지하는 사람의 이름을 말하는 방식으로 답하겠습니다.
+    사무총장: 정족수가 출석했습니다. 다음 안건은 의장 선출입니다. 의원 여러분은 지지하는 후보의 이름을 말씀해 주십시오.
 
 066. KEVIN: Wait, they say it out loud, in front of everybody? There's no secret ballot?
     케빈: 잠깐, 다들 앞에서 큰 소리로 말해요? 비밀 투표 아니고?
@@ -227,8 +227,8 @@
 071. HANK: Callahan.
     행크: 캘러핸.
 
-072. CARLOS: That's their leader, and he's going to lose, which everybody knows. They still say his name anyway.
-    카를로스: 저쪽 지도자예요. 질 거고, 다들 알아요. 그래도 이름을 불러요.
+072. CARLOS: That's their leader. He's going to lose, and everybody knows it, but they still say his name.
+    카를로스: 저쪽 지도자예요. 질 거라는 거 다들 아는데, 그래도 이름을 불러요.
 
 073. DAN: That's not so different from my father's union. You vote for your guy even when you're going to lose. Especially then.
     댄: 우리 아버지 노조랑 크게 다르지 않네요. 질 걸 알아도 자기 사람한테 투표해요. 그럴 때일수록 더요.
@@ -296,8 +296,8 @@
 094. SAM: I'm clapping with my eyes, but I can't tell if it's working. Is it working?
     샘: 눈으로 박수 치고 있는데, 되는 건지 모르겠어. 되고 있어?
 
-095. DEE: It's working, baby, so look at his face. I sat down there for twenty-two years, and nobody's eyes ever clapped that loud for me.
-    디: 되고 있어요, 아가. 저 얼굴 좀 봐요. 22년을 저 아래 앉아 있었는데, 날 위해 그렇게 큰 소리로 눈 박수를 쳐 준 사람은 없었어요.
+095. DEE: It's working, baby. Look at his face. I sat down there for twenty-two years, and nobody's eyes ever clapped that loud for me.
+    디: 되고 있어요, 아가. 저 얼굴 좀 봐요. 22년을 저 아래 앉아 있었는데, 날 위해 그렇게 크게 눈 박수를 쳐 준 사람은 없었어요.
 
 096. AISHA: The ceremonial photos are in the Rayburn Room at thirty seconds per member, and there are sixty-two freshmen, so the Speaker is already behind schedule.
     아이샤: 기념사진은 레이번 룸에서 의원당 30초씩 찍는데, 신입 의원이 62명이라 의장님은 벌써 일정이 밀렸어요.
@@ -323,14 +323,14 @@
 103. ROSE: I carried it all the way through a machine for you, Danny.
     로즈: 너 때문에 기계까지 통과시켰어, 대니.
 
-104. DAN: I know, Ma, but the real oath is already done, because I said it downstairs with four hundred people. If I ever use Dad's Bible, I want it to be for a real one, not for a photo.
-    댄: 알아, 엄마. 근데 진짜 선서는 이미 끝났어. 아래층에서 4백 명이랑 손 들고 했거든. 아버지 성경을 쓴다면, 진짜 선서에 쓰고 싶어. 사진 말고.
+104. DAN: I know, Ma, but the real oath is already done. I said it downstairs with four hundred people. If I ever use Dad's Bible, I want it to be for a real one, not for a photo.
+    댄: 알아, 엄마. 근데 진짜 선서는 이미 끝났어. 아래층에서 4백 명이랑 같이 했거든. 아버지 성경을 쓴다면, 진짜 선서에 쓰고 싶어. 사진 말고.
 
 105. ROSE: And when is a real one?
     로즈: 그럼 진짜는 언제인데?
 
-106. DAN: I don't know yet, but I'll know when it comes. Keep it in your purse, because Dad can hear from in there.
-    댄: 아직 몰라, 근데 오면 알 거야. 핸드백에 넣어 둬. 아버지는 거기서도 들으셔.
+106. DAN: I don't know yet, but I'll know when it comes. Keep it in your purse. Dad can hear just fine from in there.
+    댄: 아직 몰라. 근데 오면 알 거야. 핸드백에 넣어 둬. 아버지는 거기서도 다 들으셔.
 
 107. ROSE: Your father heard everything, even from the bus. Fine, it stays in the purse.
     로즈: 네 아버지는 다 들었어, 버스에서도. 좋아, 핸드백에 둘게.
@@ -342,13 +342,13 @@
     댄: 축하드립니다, 의장님. 제 아내 엘레나, 아이들 조이와 샘, 동생 케빈, 그리고 어머니 로즈입니다.
 
 110. VANCE: Raise your right hand, Congressman. Smile at the camera, not at me. I've already seen your smile. Your district sent me a lot of mail about it.
-    밴스: 오른손을 드세요, 의원님. 저 말고 카메라 보고 웃으세요. 그 미소는 이미 봤어요. 당신 지역구가 그 얘기로 편지를 많이 보냈거든요.
+    밴스: 오른손을 드세요, 의원님. 저 말고 카메라 보고 웃으세요. 그 미소는 이미 봤어요. 의원님 지역구에서 그 얘기로 편지를 많이 보냈거든요.
 
 111. DAN: Good mail, I hope.
     댄: 좋은 편지였길 바랍니다.
 
-112. VANCE: Mostly good, and there, we're done. Now, Delores, I didn't know you'd be here today, because you didn't come to the floor.
-    밴스: 대체로요. 자, 다 됐어요. 그런데 델로리스, 오늘 오시는 줄 몰랐어요. 본회의장엔 안 오셨던데요.
+112. VANCE: Mostly good, and there, we're done. Now, Delores, I didn't know you were here today. You didn't come to the floor.
+    밴스: 대체로요. 자, 다 됐어요. 그런데 델로리스, 오늘 오신 줄 몰랐어요. 본회의장엔 안 오셨던데요.
 
 113. DEE: I sat in the gallery, Eleanor. With his mother. I wanted to see what it looks like from where the people sit.
     디: 방청석에 앉았어, 엘리너. 이 사람 어머니랑. 국민들이 앉는 자리에서 보면 어떤지 보고 싶었거든.
@@ -365,14 +365,14 @@
 117. DAN: I'll be there, Madam Speaker.
     댄: 가겠습니다, 의장님.
 
-118. VANCE: Good, because everybody says they'll be there, but I keep a list of who actually comes. Next!
+118. VANCE: Good. Everybody says they'll be there, but I keep a list of who actually comes. Next!
     밴스: 좋아요. 다들 오겠다고 하지만, 전 실제로 누가 오는지 명단을 적어 둬요. 다음 분!
 
-119. KEVIN: Danny, she keeps a list, which is just like the precinct, but with nicer carpets.
-    케빈: 형, 저 사람 명단 적어 둔대. 우리 관할서랑 똑같은데 카펫만 더 좋아.
+119. KEVIN: Danny, she keeps a list. That's just like the precinct, only with nicer carpets.
+    케빈: 형, 저 사람 명단 적어 둔대. 우리 관할서랑 똑같네. 카펫만 더 좋고.
 
-120. KEVIN: This is the last box, so what's in here, bricks?
-    케빈: 이게 마지막 상자인데, 뭐가 들었어? 벽돌?
+120. KEVIN: This is the last box. What's in here, bricks?
+    케빈: 이게 마지막 상자야. 뭐가 들었어? 벽돌?
 
 121. DAN: It's books, and the frame with my bar certificate. It goes on the office wall, once I find out where the office is.
     댄: 책이야, 그리고 내 변호사 자격증 액자. 사무실 벽에 걸 거야, 사무실이 어딘지 알게 되면.
@@ -380,10 +380,10 @@
 122. ELENA: You still don't know where your office is?
     엘레나: 아직도 사무실이 어딘지 몰라?
 
-123. DAN: I know the building, which is Cannon. I drew number fifty-nine out of sixty-two in the lottery, so I know it's not a nice one, and Aisha says I should "prepare emotionally" before I see it tomorrow.
-    댄: 건물은 알아, 캐넌이야. 추첨에서 62개 중 59번을 뽑았으니까 좋은 방이 아니라는 건 알지. 아이샤가 내일 보기 전에 "마음의 준비"를 하래.
+123. DAN: I know the building: Cannon. I drew number fifty-nine out of sixty-two in the lottery, so I know it's not a nice one, and Aisha says I should "prepare emotionally" before I see it tomorrow.
+    댄: 건물은 알아, 캐넌이야. 추첨에서 62명 중 59번을 뽑았으니까 좋은 방이 아니라는 건 알지. 아이샤가 내일 보기 전에 "마음의 준비"를 하래.
 
-124. HANK: Well, look who it is, because my new tenant has finally arrived.
+124. HANK: Well, look who it is. My new tenant has finally arrived.
     행크: 이거 누구신가. 우리 새 세입자가 드디어 납셨구먼.
 
 125. DAN: You're kidding me, Hank, this is your house?
@@ -395,8 +395,8 @@
 127. DAN: Aisha found this place on a list, but she didn't say the landlord was from Montana, or from the other side.
     댄: 아이샤가 명단에서 이 집을 찾았는데, 집주인이 몬태나 사람이라곤 안 했어요. 반대편이라고도요.
 
-128. HANK: She did, and she called me twice. She asked what fair market rent was for the room, and when I said fourteen hundred, she said, "Prove it," so I sent her three listings.
-    행크: 했어, 두 번이나 전화했지. 방 시세가 얼마냐고 묻길래 1,400달러라 했더니 "증명하세요" 하더라고. 그래서 매물 세 개 보내 줬지.
+128. HANK: Oh, she knew. She called me twice. She asked what fair market rent was for the room, and when I said fourteen hundred, she said, "Prove it," so I sent her three listings.
+    행크: 알고 있었지. 나한테 두 번이나 전화했거든. 방 시세가 얼마냐고 묻길래 1,400달러라 했더니 "증명하세요" 하더라고. 그래서 매물 세 개를 보내 줬지.
 
 129. ELENA: Why does the rent matter so much to everybody here?
     엘레나: 여기선 월세가 왜 다들 그렇게 중요해요?
@@ -404,7 +404,7 @@
 130. HANK: Because if I charge him less than it's worth, it's a gift from one member to another, ma'am, and gifts have rules down here. Your chief of staff knows them better than I do.
     행크: 내가 시세보다 싸게 받으면 의원이 의원한테 주는 선물이 되거든요, 부인. 그리고 여기선 선물에 규칙이 있어요. 비서실장이 나보다 더 잘 알더구먼.
 
-131. ELENA: She knows everything better than everybody, which is very annoying, and we love her for it.
+131. ELENA: She knows everything better than everybody. It's very annoying, and we love her for it.
     엘레나: 그 사람은 뭐든 누구보다 잘 알아요. 아주 짜증 나죠. 그래서 우린 그 사람을 사랑해요.
 
 132. SAM: Dad. It's cold in here. Is the heat on?
@@ -419,8 +419,8 @@
 135. DAN: Don't tell anybody, Sam, because he's on the other side.
     댄: 아무한테도 말하지 마, 샘. 반대편 사람이야.
 
-136. HANK: Your boy has good judgment. The third bedroom's yours, at the top of the stairs, and Mendez is in the back, where he snores like a truck going uphill, so you've been warned.
-    행크: 아들이 사람 보는 눈이 있네. 세 번째 침실이 당신 거요, 계단 꼭대기. 멘데스는 뒷방인데 오르막 올라가는 트럭처럼 코를 골아. 경고했소.
+136. HANK: Your boy has good judgment. The third bedroom's yours, at the top of the stairs. Mendez is in the back, where he snores like a truck going uphill. Consider yourself warned.
+    행크: 아들이 사람 보는 눈이 있네. 세 번째 침실이 당신 거요, 계단 꼭대기. 멘데스는 뒷방인데 오르막 올라가는 트럭처럼 코를 골아. 미리 경고했소.
 
 137. ELENA: Dan, the train's at nine forty, and I work at seven tomorrow morning.
     엘레나: 댄, 기차가 아홉 시 사십 분이야. 나 내일 아침 일곱 시 근무야.
@@ -434,22 +434,22 @@
 140. ZOE: Dad, honest question: when you raised your hand today, did you mean all of it, with no mental reservation?
     조이: 아빠, 솔직한 질문. 오늘 손 들었을 때, 전부 진심이었어? 마음속 유보 없이?
 
-141. DAN: All of it, Zoe. The part I'm worried about is "well and faithfully," because anybody can swear, but doing the job well for two years is the hard part.
+141. DAN: All of it, Zoe. The part I'm worried about is "well and faithfully." Anybody can swear, but doing the job well for two years is the hard part.
     댄: 전부 다, 조이. 내가 걱정하는 부분은 "성실하고 충실하게"야. 선서는 누구나 해. 2년 동안 그 일을 잘하는 게 어려운 거지.
 
 142. ZOE: That's an answer, Dad, and a good one, so don't let it go to your head.
     조이: 그건 대답이네, 아빠. 좋은 대답. 그러니까 우쭐하진 마.
 
-143. ROSE: Danny, come here and stand up straight, because you did good today. Now eat something, because there's spanakopita in the box marked "books."
+143. ROSE: Danny, come here and stand up straight. You did good today. Now eat something. There's spanakopita in the box marked "books."
     로즈: 대니, 이리 와서 똑바로 서. 오늘 잘했어. 이제 뭐 좀 먹어. "책"이라고 적힌 상자에 스파나코피타 있어.
 
-144. KEVIN: That's why it was so heavy, because it was a pie!
-    케빈: 그래서 그렇게 무거웠구나, 파이였어!
+144. KEVIN: So that's why it was so heavy. It was a pie!
+    케빈: 그래서 그렇게 무거웠구나. 파이였어!
 
-145. DAN: Hello? Gus? It's almost ten o'clock. Is everything okay at the diner?
-    댄: 여보세요? 거스? 거의 열 시예요. 다이너에 무슨 일 있어요?
+145. DAN: Hello, Gus? It's almost ten o'clock. Is everything okay at the diner?
+    댄: 여보세요, 거스? 거의 열 시예요. 다이너에 무슨 일 있어요?
 
-146. GUS: Everything's fine, because I watched it on the TV over the counter with the whole diner, and Mrs. Kalogeropoulos cried into the rice pudding.
+146. GUS: Everything's fine. I watched it on the TV over the counter with the whole diner, and Mrs. Kalogeropoulos cried into the rice pudding.
     거스: 다 괜찮아. 카운터 위 TV로 다이너 사람들이랑 다 같이 봤어. 칼로게로풀로스 부인은 쌀 푸딩에 눈물을 떨궜지.
 
 147. DAN: Gus, I'm one hand out of four hundred. How could you even see me?
@@ -461,15 +461,15 @@
 149. DAN: Thank you, Gus, that sounds strange, but it's a good kind of strange.
     댄: 고마워요, 거스. 이상하게 들리네요, 근데 좋은 쪽으로 이상해요.
 
-150. GUS: You'll get used to it, because I'm putting it on the menu: "The Congressman: two eggs over easy, rye toast, and coffee you'll complain about." Now go to sleep, because tomorrow you go to work.
-    거스: 곧 익숙해질 거야. 메뉴에 올릴 거거든. "의원님 세트: 달걀 두 개 오버 이지, 호밀 토스트, 불평할 커피." 이제 자. 내일은 일하러 가야지.
+150. GUS: You'll get used to it, because I'm putting it on the menu: "The Congressman: two eggs over easy, rye toast, and coffee you'll complain about." Now go to sleep. Tomorrow you go to work.
+    거스: 곧 익숙해질 거야. 메뉴에 올릴 거거든. "의원님 세트: 달걀 두 개 오버 이지, 호밀 토스트, 불평할 커피." 이제 자. 내일은 출근해야지.
 
 ---
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **be sworn in** — 선서하고 취임하다 / (021, 122)
-- **gallery** — 방청석 / (013, 040, 042)
+- **be sworn in** — 선서하고 취임하다 / (014, 021)
+- **gallery** — 방청석 / (013, 038, 042)
 - **floor privileges** — 본회의장 출입 특권 / (039)
 - **assigned seats / the wrong side of the aisle** — 지정 좌석 / 통로 반대편(상대 당 쪽) / (045, 046)
 - **call the roll** — 출석(명단)을 호명하다 / (059, 062)
@@ -477,7 +477,7 @@
 - **elect the Speaker** — 의장을 선출하다 / (065, 078)
 - **duly elected** — 정식으로 선출된 / (078)
 - **raise your right hand** — 오른손을 들다 / (082, 110)
-- **without any mental reservation** — 마음속 유보 없이 / (088, 091, 092)
+- **without any mental reservation** — 마음속 유보 없이 / (088, 091, 140)
 - **ceremonial swearing-in** — 기념(의전용) 선서 / (098)
 - **fair market rent** — 시세 임대료 / (128)
 - **gift rules** — (의회) 선물 수수 규정 / (021, 130)
