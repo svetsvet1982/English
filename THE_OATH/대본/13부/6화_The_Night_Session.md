@@ -44,7 +44,7 @@
 010. IRINA: Madam Secretary, how do you want to take the brackets, in order or easiest first?
     이리나: 장관님, 괄호는 어떻게 할까요? 순서대로요, 아니면 쉬운 것부터요?
 
-011. ADLER: We'll take the easiest first, because you build trust on small things and then spend it on big things.
+011. ADLER: We'll take the easiest first. You build trust on small things and then spend it on big things.
     애들러: 쉬운 것부터요. 작은 것에서 신뢰를 쌓고, 그걸 큰 것에 쓰는 거예요.
 
 012. SARAN: In my country, we say you spend trust like salt, a little at a time, or the soup is ruined.
@@ -62,7 +62,7 @@
 016. VESK: "Will" is a promise, but "shall" is an order, and we don't like orders.
     베스크: "will"은 약속이지만 "shall"은 명령이에요. 저흰 명령을 안 좋아해요.
 
-017. ADLER: In a treaty, "shall" isn't an order, Anton, but an obligation that both sides carry, like two people carrying one table.
+017. ADLER: In a treaty, "shall" isn't an order, Anton. It's an obligation that both sides carry, like two people carrying one table.
     애들러: 조약에서 "shall"은 명령이 아니에요, 안톤. 양쪽이 같이 지는 의무예요. 두 사람이 식탁 하나를 같이 드는 것처럼요.
 
 018. VESK: If both sides carry it, then it's "shall," and bracket one is cleared.
@@ -74,7 +74,7 @@
 020. SARAN: At this speed, we'll finish by ten, and then we can sleep.
     사란: 이 속도면 열 시에 끝나겠네요. 그럼 잘 수 있겠어요.
 
-021. ADLER: Viktor, you've done this for twenty years, so you know nobody finishes by ten.
+021. ADLER: Viktor, you've done this for twenty years. You know nobody finishes by ten.
     애들러: 빅토르, 20년 하셨잖아요. 열 시에 끝내는 사람은 없다는 거 아시잖아요.
 
 022. CALDER: Page nine is the Strait, and now we have the General's own number, twelve hours: "No foreign naval vessel shall remain in the Strait for more than twelve hours, except in distress."
@@ -86,8 +86,8 @@
 024. CALDER: If a ship is broken or on fire, it can stay until it's safe. It's a sailors' rule that every navy uses.
     콜더: 배가 고장 나거나 불이 나면 안전해질 때까지 머물 수 있어요. 모든 해군이 쓰는 선원들의 규칙이에요.
 
-025. VESK: That's fair, because our sailors use it too. But General Mirov will ask who decides when a ship is in distress.
-    베스크: 공정하네요, 우리 선원들도 쓰니까요. 하지만 미로프 장군이 조난 여부를 누가 정하냐고 물을 거예요.
+025. VESK: That's fair; our sailors use it too. But General Mirov will ask who decides when a ship is in distress.
+    베스크: 공정하네요. 우리 선원들도 쓰니까요. 하지만 미로프 장군이 조난 여부를 누가 정하냐고 물을 거예요.
 
 026. ADLER: The captain decides, and she calls the coast guard of the coastal state by radio within one hour.
     애들러: 선장이 정하고, 한 시간 안에 무전으로 연안국 해안경비대에 연락해요.
@@ -98,16 +98,16 @@
 028. ADLER: I've been thinking about one captain in particular all year, Viktor.
     애들러: 1년 내내 한 선장을 특히 생각하고 있었거든요, 빅토르.
 
-029. SARAN: So have we, because in Velna, the guards still talk about her push-ups.
+029. SARAN: So have we. In Velna, the guards still talk about her push-ups.
     사란: 저희도요. 벨나에선 경비병들이 아직도 그 선장 팔굽혀펴기 얘기를 해요.
 
-030. CALDER: Page nine on the Strait is cleared, with twelve hours, distress, and radio, which leaves thirty-one brackets.
+030. CALDER: Page nine on the Strait is cleared: twelve hours, distress, and radio. That leaves thirty-one brackets.
     콜더: 9쪽 해협 해결이에요. 12시간, 조난, 무전 포함해서요. 괄호 서른하나 남았어요.
 
 031. VESK: Wait, that was eight brackets in one sentence? I counted only five.
     베스크: 잠깐만요, 그게 문장 하나에 괄호 여덟 개였어요? 전 다섯 개밖에 못 셌는데요.
 
-032. CALDER: The important sentences always have the most brackets, Anton. Like the important people have the most enemies.
+032. CALDER: The important sentences always have the most brackets, Anton, just as important people have the most enemies.
     콜더: 중요한 문장엔 늘 괄호가 제일 많아요, 안톤. 중요한 사람한테 적이 제일 많은 것처럼요.
 
 033. SARAN: Madam Secretary, before midnight, there's something I need to put on the table, and it's not in the draft.
@@ -128,16 +128,16 @@
 038. IRINA: For the people at home, binding means a promise you can't easily take back.
     이리나: 집에 계신 분들을 위해 말씀드리면, 구속력은 쉽게 되돌릴 수 없는 약속이라는 뜻이에요.
 
-039. SARAN: Yes, because when my President signs once, Valdoria is bound. In your country, how do you make a promise that is bigger than one president and longer than one term?
+039. SARAN: Yes. When my President signs once, Valdoria is bound. In your country, how do you make a promise that is bigger than one president and longer than one term?
     사란: 네. 우리 대통령은 한 번 서명하면 발도리아가 묶여요. 당신네 나라에선 대통령 한 명보다 크고 임기 하나보다 긴 약속을 어떻게 하죠?
 
-040. ADLER: There's only one way, Viktor, which is a treaty approved by two-thirds of the Senate, or sixty-seven senators.
+040. ADLER: There's only one way, Viktor: a treaty approved by two-thirds of the Senate, which is sixty-seven senators.
     애들러: 방법은 하나예요, 빅토르. 상원 3분의 2, 그러니까 상원의원 67명이 승인한 조약이요.
 
 041. CALDER: The draft is written as an executive agreement, Deputy Minister, which means the President signs it and it holds while he's President. It's faster, but it's smaller.
     콜더: 초안은 행정 협정으로 쓰여 있어요, 차관님. 대통령이 서명하면 그분 임기 동안 유지되는 거죠. 더 빠르지만, 더 작아요.
 
-042. SARAN: Then we don't want small, because we want sixty-seven.
+042. SARAN: Then we don't want small. We want sixty-seven.
     사란: 그럼 작은 건 싫어요. 67을 원해요.
 
 043. VESK: Is sixty-seven hard?
@@ -149,16 +149,16 @@
 045. SARAN: Then my President is asking for the hardest thing you have. That's how he knows it means something.
     사란: 그럼 우리 대통령은 당신들이 가진 가장 어려운 걸 요구하는 거네요. 그래야 의미가 있다는 걸 아시죠.
 
-046. ADLER: I need to call my President, so Irina and Nora, take ten minutes and eat noodles.
+046. ADLER: I need to call my President. Irina and Nora, take ten minutes and eat noodles.
     애들러: 우리 대통령님께 전화해야 해요. 이리나, 노라, 10분 쉬면서 라면 드세요.
 
 047. DAN: Miriam, it's twelve-oh-eight, and I'm awake. Elena says I'm not allowed in the noodle room, so I'm in a very uncomfortable chair with the yellow pad.
     댄: 미리엄, 12시 8분인데 깨어 있어요. 엘레나가 라면 방엔 못 간다고 해서 노란 패드 들고 아주 불편한 의자에 앉아 있어요.
 
-048. ADLER: Sir, about the new thing, they want it to bind the next president, which means a treaty, and that means the Senate.
-    애들러: 대통령님, 새로운 거요. 다음 대통령까지 묶이길 원해요. 그 말은 조약이고, 그 말은 상원이에요.
+048. ADLER: Sir, about the new thing: they want it to bind the next president. That means a treaty, and a treaty means the Senate.
+    애들러: 대통령님, 새로운 거요. 다음 대통령까지 묶이길 원해요. 그 말은 조약이고, 조약이면 상원이죠.
 
-049. DAN: So it's sixty-seven, which Hank called on the phone on April second, before I'd even packed. He said he'd be a problem, and he's going to be very happy he was right.
+049. DAN: So it's sixty-seven, just as Hank predicted on the phone on April second, before I'd even packed. He said he'd be a problem, and he's going to be very happy he was right.
     댄: 그러니까 67이네요. 행크가 4월 2일 제가 짐 싸기도 전에 전화로 예언했죠. 자기가 골칫거리가 될 거라고 했는데, 자기 말이 맞아서 아주 좋아할 거예요.
 
 050. ADLER: If you say no, they'll take it as a sign that we're not serious. If you say yes, you're handing this accord to the Senate for months.
@@ -182,8 +182,8 @@
 056. DAN: That's very cruel, Doctor. You're supposed to be on my side at midnight in a foreign hotel.
     댄: 그거 아주 잔인하다, 선생님. 외국 호텔에서 자정에는 내 편이어야지.
 
-057. ELENA: It's very accurate, so say it.
-    엘레나: 아주 정확한 거지. 그러니까 말해.
+057. ELENA: It's very accurate. Now say it.
+    엘레나: 아주 정확한 거지. 이제 말해.
 
 058. DAN: Miriam, tell Saran yes, a treaty with sixty-seven. And tell him it's the first time I've ever been grateful for something that will cost me five months.
     댄: 미리엄, 사란한테 예라고 하세요. 67표짜리 조약으로요. 그리고 다섯 달을 잡아먹을 일에 고마워하는 건 처음이라고 전해 줘요.
@@ -191,8 +191,8 @@
 059. ADLER: Yes, sir, but Ben will need to know, and it's eleven a.m. in Washington.
     애들러: 네, 대통령님. 그런데 벤이 알아야 해요. 워싱턴은 오전 열한 시예요.
 
-060. BEN: Mr. President, Aisha woke me up through a phone in her pocket, I mean, she called me. Are you really making it a treaty?
-    벤: 대통령님, 아이샤가 주머니 속 전화로 절 깨웠어요. 아니, 전화했어요. 진짜 조약으로 하신다고요?
+060. BEN: Mr. President, Aisha pulled me out of a budget meeting. Are you really making it a treaty?
+    벤: 대통령님, 아이샤가 예산 회의 중에 절 불러냈어요. 진짜 조약으로 하신다고요?
 
 061. DAN: Explain it in plain English, Ben, and tell me what happens next.
     댄: 쉽게 말해 줘요, 벤. 다음엔 어떻게 돼요?
@@ -218,7 +218,7 @@
 068. BEN: It's eleven a.m., sir.
     벤: 오전 열한 시예요, 대통령님.
 
-069. DAN: Then go back to work, and I'm sorry, because I've lost track of which country is awake.
+069. DAN: Then go back to work. I'm sorry; I've lost track of which country is awake.
     댄: 그럼 다시 일해요. 미안해요, 어느 나라가 깨어 있는지 헷갈려서요.
 
 070. ADLER: Viktor, my President says yes to a treaty. He also says, word for word, that it's the first time he's been grateful for something that will cost him five months.
@@ -230,17 +230,17 @@
 072. CALDER: It's two a.m., and page fourteen is cyber, on "critical infrastructure." We need a list, because if it isn't on the list, it isn't protected.
     콜더: 새벽 두 시, 14쪽 사이버예요. "핵심 기반 시설." 목록이 필요해요. 목록에 없으면 보호 안 되니까요.
 
-073. VESK: On our list, power grids, water, and hospitals are agreed, but you want more.
-    베스크: 우리 목록에서 전력망, 수도, 병원은 합의됐어요. 그런데 그쪽은 더 원하시죠.
+073. VESK: Power grids, water, and hospitals are already agreed, but you want more.
+    베스크: 전력망, 수도, 병원은 이미 합의됐어요. 그런데 그쪽은 더 원하시죠.
 
-074. CALDER: We want banks, air traffic control, and emergency phone lines. If you turn off nine-one-one, people can't call for help, and that's a hospital without a door, because nobody can come in.
-    콜더: 은행, 항공 교통 관제, 긴급 전화요. 911을 끄면 사람들이 도움을 못 불러요. 아무도 들어올 수 없는, 문 없는 병원이죠.
+074. CALDER: We want banks, air traffic control, and emergency phone lines. If you turn off nine-one-one, people can't call for help. It's like a hospital with no door: nobody can get in.
+    콜더: 은행, 항공 교통 관제, 긴급 전화요. 911을 끄면 사람들이 도움을 못 불러요. 문 없는 병원이나 마찬가지예요. 아무도 못 들어오죠.
 
-075. VESK: Air traffic, yes, and emergency phones, yes, but banks, no. Our banks are under your sanctions, so why should we protect yours?
+075. VESK: Air traffic, yes, and emergency phones, yes, but banks, no. Our banks are under your sanctions. Why should we protect yours?
     베스크: 항공 교통은 좋아요, 긴급 전화도 좋아요. 하지만 은행은 안 돼요. 우리 은행들은 당신네 제재를 받고 있는데, 왜 당신네 은행을 보호해야 하죠?
 
-076. ADLER: Sanctions aren't on the table tonight, Anton, because that was agreed in March, on page ten.
-    애들러: 제재는 오늘 밤 의제가 아니에요, 안톤. 3월에 10쪽에서 합의된 거예요.
+076. ADLER: Sanctions aren't on the table tonight, Anton. Both sides settled that in March.
+    애들러: 제재는 오늘 밤 의제가 아니에요, 안톤. 3월에 양측이 정리한 문제예요.
 
 077. VESK: I didn't say sanctions, Madam Secretary, I said banks.
     베스크: 제재라고 안 했어요, 장관님. 은행이라고 했죠.
@@ -263,7 +263,7 @@
 083. IRINA: Madam Secretary, it's two-forty, and Deputy Minister, your noodles are getting soft.
     이리나: 장관님, 2시 40분이에요. 차관님, 라면이 불고 있어요.
 
-084. SARAN: In Darovo, we eat noodles soft, because it's a sign of a long night.
+084. SARAN: In Darovo, we eat noodles soft. It's a sign of a long night.
     사란: 다로보에선 라면을 불려서 먹어요. 긴 밤이라는 표시거든요.
 
 085. ADLER: Viktor, can I ask you something that's not on the list?
@@ -272,22 +272,22 @@
 086. SARAN: It's three in the morning, and nothing is on the list at three in the morning.
     사란: 새벽 세 시예요. 새벽 세 시엔 아무것도 목록에 없어요.
 
-087. ADLER: It's about your niece at the children's hospital, because my President told me about her last summer.
+087. ADLER: It's about your niece at the children's hospital. My President told me about her last summer.
     애들러: 어린이 병원에 있던 조카 얘기예요. 작년 여름에 대통령님이 말씀해 주셨거든요.
 
-088. SARAN: She's twelve now, and she gets her medicine every week. She wants to be a sherpa, although she doesn't know what it is, because she just likes the word.
+088. SARAN: She's twelve now, and she gets her medicine every week. She wants to be a sherpa, although she doesn't know what it is. She just likes the word.
     사란: 이제 열두 살이고, 매주 약을 받아요. 셰르파가 되고 싶대요. 그게 뭔지도 모르면서, 그냥 단어가 좋대요.
 
 089. CALDER: Tell her it's mostly noodles and bathrooms, Deputy Minister.
     콜더: 대부분 라면이랑 화장실이라고 전해 주세요, 차관님.
 
-090. SARAN: I'll tell her it's mostly hope, because she's twelve, and she can learn the truth at fourteen.
+090. SARAN: I'll tell her it's mostly hope. She's twelve, and she can learn the truth at fourteen.
     사란: 대부분 희망이라고 할게요. 열두 살이잖아요. 진실은 열네 살에 배워도 돼요.
 
-091. ADLER: Page twenty is the joint commission, so who checks that everyone keeps the promise?
+091. ADLER: Page twenty is the joint commission. Who checks that everyone keeps the promise?
     애들러: 20쪽은 공동 위원회예요. 모두가 약속을 지키는지 누가 확인하죠?
 
-092. VESK: Not Americans in Valdoria, because that's impossible.
+092. VESK: Not Americans in Valdoria. That's impossible.
     베스크: 발도리아 안의 미국인은 안 돼요. 그건 불가능해요.
 
 093. CALDER: And not Valdorians in our grid, which is also impossible.
@@ -314,7 +314,7 @@
 100. ADLER: Anton, in my experience, for a government, explaining in public is often worse than punishment.
     애들러: 안톤, 제 경험상 정부한텐 공개적으로 설명하는 게 처벌보다 더 나쁠 때가 많아요.
 
-101. SARAN: She's right, because I've written many explanations, and I would rather pay a fine.
+101. SARAN: She's right. I've written many explanations, and I would rather pay a fine.
     사란: 장관님 말이 맞아요. 전 설명서를 많이 써 봐서, 차라리 벌금을 내겠어요.
 
 102. CALDER: We're down to nine brackets, and it's four-fifteen.
@@ -353,10 +353,10 @@
 113. VESK: "Understanding" sounds friendly.
     베스크: "양해"가 친근하게 들려요.
 
-114. CALDER: "Understanding" sounds like something you can misunderstand, Anton. That's not a name for a treaty, but a name for a marriage.
+114. CALDER: "Understanding" sounds like something you can misunderstand, Anton. That's not a name for a treaty; it's a name for a marriage.
     콜더: "양해"는 오해할 수 있는 것처럼 들려요, 안톤. 그건 조약 이름이 아니라 결혼 이름이죠.
 
-115. SARAN: Then let's use neither capital and not the Strait, and name it after the table.
+115. SARAN: Then let's name it after neither capital, and not after the Strait, but after the table.
     사란: 그럼 어느 수도도, 해협도 말고 식탁 이름을 붙이죠.
 
 116. ADLER: The Seoul Accord.
@@ -365,13 +365,13 @@
 117. SARAN: The Seoul Accord, yes. President Han will cry, and then she'll say she was cutting onions.
     사란: 서울 협정, 좋아요. 한 대통령이 울겠네요. 그러고는 양파를 썰고 있었다고 하시겠죠.
 
-118. CALDER: Bracket forty is cleared, so we have zero brackets and thirty-one pages.
+118. CALDER: Bracket forty is cleared. That's zero brackets and thirty-one pages.
     콜더: 괄호 40번 해결. 괄호 0개, 31쪽이에요.
 
 119. ADLER: Then everything is agreed, which means, finally, something is agreed.
     애들러: 그럼 모든 게 합의됐어요. 그 말은, 마침내, 뭔가가 합의됐다는 거죠.
 
-120. IRINA: Madam Secretary, look out the window, because the sun is coming up over Namsan.
+120. IRINA: Madam Secretary, look out the window. The sun is coming up over Namsan.
     이리나: 장관님, 창밖 보세요. 남산 위로 해가 떠요.
 
 121. SARAN: In thirty years, I've seen the sun come up through a lot of hotel windows. This is the first time I'm not sad about it. Usually, it means I lost.
@@ -383,13 +383,13 @@
 123. SARAN: This one has sixty-seven senators, and that's a lot of people to put in a drawer.
     사란: 이건 상원의원 67명이 있잖아요. 서랍에 넣기엔 사람이 너무 많죠.
 
-124. ADLER: Or it's a lot of people who can each close the drawer, so we'll see.
+124. ADLER: Or it's a lot of people who can each close the drawer. We'll see.
     애들러: 아니면 각자 서랍을 닫을 수 있는 사람이 많은 거거나요. 두고 봐야죠.
 
-125. DAN: It's six a.m., and I knocked, because Aisha said I could come in now that there are no noodles left.
+125. DAN: It's six a.m., and I knocked. Aisha said I could come in now that there are no noodles left.
     댄: 오전 여섯 시라 노크했어요. 아이샤가 라면이 다 떨어졌으니 들어가도 된대요.
 
-126. CALDER: There are two hundred and six left, sir, because we counted.
+126. CALDER: There are two hundred and six left, sir. We counted.
     콜더: 206개 남았어요, 대통령님. 세어 봤어요.
 
 127. DAN: Miriam, Viktor, Anton, Nora, Irina, tell me, is it done?
@@ -437,7 +437,7 @@
 141. MCALLISTER: That's either very clever or very lucky, Deputy Minister, and I can't tell which.
     매캘리스터: 그건 아주 영리하거나 아주 운이 좋은 거네요, 차관님. 어느 쪽인지 모르겠어요.
 
-142. SARAN: In diplomacy, General, those are the same thing, so ask Madam Secretary.
+142. SARAN: In diplomacy, General, those are the same thing. Ask Madam Secretary.
     사란: 외교에선, 장군님, 그 둘은 같은 거예요. 장관님께 물어보세요.
 
 143. ADLER: He's right. Don't tell anyone I said so.
@@ -449,17 +449,17 @@
 145. CALDER: To initial means to write just your initials, sir, D.R., small in the corner, and the full signature is at three.
     콜더: 이니셜은 이름 첫 글자만 쓰는 거예요, 대통령님. D.R.을 구석에 작게요. 정식 서명은 세 시예요.
 
-146. DAN: That's thirty-one pages and thirty-one D.R.s, so Aisha, I need the pen.
+146. DAN: That's thirty-one pages and thirty-one D.R.s. Aisha, I need the pen.
     댄: 31쪽에 D.R. 서른한 번이네요. 아이샤, 펜 줘요.
 
-147. AISHA: It's the 2026 pen, sir, and I brought it, because I didn't sleep either.
+147. AISHA: It's the 2026 pen, sir, and I brought it. I didn't sleep either.
     아이샤: 2026년 펜이요, 대통령님. 가져왔어요. 저도 못 잤거든요.
 
 148. DAN: Did anybody sleep?
     댄: 잔 사람 있어요?
 
-149. ELENA: General Mirov did, from ten p.m. to six-thirty-one, so he's the only rested man in Seoul.
-    엘레나: 미로프 장군이요. 밤 열 시부터 6시 31분까지. 서울에서 유일하게 푹 잔 사람이야.
+149. ELENA: General Mirov is asleep right now, from ten p.m. to six-thirty-one. He'll be the only rested man in Seoul.
+    엘레나: 미로프 장군은 지금도 자고 있어. 밤 열 시부터 6시 31분까지. 서울에서 유일하게 푹 잔 사람이 될 거야.
 
 150. DAN: Let me say it plain. Forty brackets are gone, one ship is coming home, and we have a promise bigger than one president. Now we find out if sixty-seven senators want to carry it with us.
     댄: 쉽게 말할게요. 괄호 마흔 개가 사라졌고, 배 한 척이 집에 오고, 대통령 한 명보다 큰 약속이 생겼어요. 이제 상원의원 67명이 그걸 같이 들어 줄지 알게 되겠죠.
