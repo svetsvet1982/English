@@ -7,7 +7,7 @@
 > - 배경: 백악관 남쪽 현관(2042년 8월 12일 화 오후 2시) → 오벌 오피스 옆 개인 서재(오후 3시) → 트루먼 발코니, 해 질 녘(저녁 7시 40분) → 같은 곳, 오언의 전화(밤 9시)
 > - 등장인물: Dan, Howard Whitmore, Victoria Ashford, Elena, Aisha(전화), Owen, Agent Dana Whitfield, Henry Ruffin
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a mentor", "a nameplate", "make partner", "correct the record", "a second decision", "willful blindness", "uncashed", "endorse a check", "the whole system", "Keep going."
+> - 이번 화의 핵심 표현: "a mentor", "a nameplate", "a stale check", "correct the record", "a second decision", "willful blindness", "uncashed", "endorse a check", "the whole system", "Keep going."
 > - 복선/연결: 1부 1·17화 47층·"Everybody gets a lawyer"·자격증 액자 · 3부 루스의 25달러 수표 "Keep going. — H." · 11부 4화 하워드의 편지 · 14부 7화 시드 캐플런 배지 · 12·13화 로즈의 질문과 지운 단어 · 17화 초고
 
 ---
@@ -17,7 +17,7 @@
 001. WHITFIELD: It's Tuesday, August twelfth, at two p.m. at the South Portico. Sir, Mr. Whitmore's car is here, and the woman driving it isn't Peggy.
     휘트필드: 8월 12일 화요일 오후 2시, 남쪽 현관입니다. 대통령님, 휘트모어 씨 차가 왔는데, 운전하는 여자분이 페기 씨가 아닙니다.
 
-002. VICTORIA: Careful, Dan, because your halo is showing, and in August it's very bright.
+002. VICTORIA: Careful, Dan. Your halo is showing, and in August it's very bright.
     빅토리아: 조심해, 댄. 후광 보인다. 8월이라 아주 밝네.
 
 003. DAN: Victoria. You drove Howard all the way from New York?
@@ -26,11 +26,11 @@
 004. VICTORIA: Peggy retired in June after thirty-five years, and she said, "You owe him a ride." I said I owe him more, and she said start there.
     빅토리아: 페기가 35년 만에 6월에 은퇴했어. "그분한테 차 한 번은 태워 드려야지"라고 하더라. 그보다 더 빚졌다고 했더니 거기서부터 시작하래.
 
-005. HOWARD: Daniel, don't help me out of the car, because I've timed it at ninety seconds.
+005. HOWARD: Daniel, don't help me out of the car. I've timed it at ninety seconds.
     하워드: 대니얼, 차에서 내리는 거 돕지 마. 90초로 재 놨어.
 
-006. DAN: Howard. Take the ninety seconds. Take as long as you need.
-    댄: 하워드. 90초 쓰세요. 필요한 만큼 쓰세요.
+006. DAN: Howard, take the ninety seconds. Take as long as you need.
+    댄: 하워드, 90초 쓰세요. 필요한 만큼 쓰세요.
 
 007. HOWARD: At eighty-four, every ninety seconds is a gift, so don't pull my elbow.
     하워드: 여든넷엔 90초 하나하나가 선물이야. 팔꿈치 잡아당기지 마.
@@ -41,10 +41,10 @@
 009. HOWARD: Victoria tells everybody my secrets now, since she's written three books about me.
     하워드: 빅토리아가 요즘 내 비밀을 다 말하고 다녀. 나에 관한 책을 세 권이나 썼거든.
 
-010. VICTORIA: Two books with a chapter about you. One book with two chapters. Don't exaggerate, Howard. You're the one who taught me not to.
-    빅토리아: 한 장씩 들어간 책 두 권. 두 장 들어간 책 한 권. 과장하지 마세요, 하워드. 과장하지 말라고 가르친 게 당신이잖아요.
+010. VICTORIA: It's two books with a chapter about you and one book with two chapters. Don't exaggerate, Howard. You're the one who taught me not to.
+    빅토리아: 한 장씩 들어간 책 두 권, 두 장 들어간 책 한 권이에요. 과장하지 마세요, 하워드. 과장하지 말라고 가르친 분이 하워드잖아요.
 
-011. HOWARD: There, I'm standing, and it took ninety-one seconds, one over, because the President distracted me.
+011. HOWARD: There, I'm standing. It took ninety-one seconds, one over, since the President distracted me.
     하워드: 됐다, 섰어. 91초. 1초 초과야. 대통령이 정신을 흩뜨려서.
 
 012. DAN: Welcome to the White House, Howard, and it's good to see you.
@@ -107,13 +107,13 @@
 031. VICTORIA: He's also giving away the paintings that made his house twenty-seven degrees, to the Bronx Museum, and he's very annoyed about the tax deduction.
     빅토리아: 집을 영하로 만들던 그림들도 브롱크스 미술관에 기증하셔. 세금 공제 때문에 아주 짜증 내시고.
 
-032. HOWARD: I'm annoyed the deduction is so large, because it looks like money, and the Bronx should simply have the Hoppers.
+032. HOWARD: I'm annoyed the deduction is so large. It looks like money, and the Bronx should simply have the Hoppers.
     하워드: 공제가 너무 커서 짜증 나. 돈처럼 보이잖아. 브롱크스는 그냥 호퍼 그림을 가져야 해.
 
 033. DAN: Howard, thank you, and I'll put it next to the certificate.
     댄: 하워드, 고마워요. 자격증 옆에 둘게요.
 
-034. HOWARD: No, put it in a drawer, because it's not something to look at. It's something to know you have, and there's a difference that I learned late.
+034. HOWARD: No, put it in a drawer. It's not something to look at. It's something to know you have, and that's a difference I learned late.
     하워드: 아니, 서랍에 넣어. 볼 물건이 아니야. 갖고 있다는 걸 아는 물건이지. 그 차이는 늦게 배웠어.
 
 035. HOWARD: Now, Daniel, my letter said I wanted to correct something I said on the forty-seventh floor, and I'd like to do it now, sitting down, before the tea gets cold.
@@ -137,14 +137,14 @@
 041. HOWARD: "That's the whole system" is wrong, because a lawyer for everybody is only the first promise. It's the front door, and the whole system is what happens after somebody walks through it.
     하워드: "그게 제도 전부야"가 틀렸어. 모두에게 변호사가 있는 건 첫 번째 약속일 뿐이야. 그건 현관문이고, 제도 전체는 누군가 그 문을 지나간 뒤에 일어나는 일이지.
 
-042. HOWARD: I gave Castellan the front door, and then I let the house fill with smoke, because I chose not to read the files. That's willful blindness, which is a crime in law school and strategy on the forty-seventh floor.
-    하워드: 난 캐슬런에 현관문을 줬고, 그다음엔 집에 연기가 차도록 내버려 뒀어. 파일을 안 읽기로 했으니까. 그게 고의적 무지야. 로스쿨에선 범죄, 47층에선 전략이지.
+042. HOWARD: I gave Castellan the front door, and then I let the house fill with smoke. I chose not to read the files. That's willful blindness, which is a crime in law school and strategy on the forty-seventh floor.
+    하워드: 난 캐슬런에 현관문을 줬고, 그다음엔 집에 연기가 차도록 내버려 뒀어. 파일을 안 읽기로 했지. 그게 고의적 무지야. 로스쿨에선 범죄, 47층에선 전략이지.
 
 043. VICTORIA: Willful blindness means you're guilty if you made sure not to look, and I used him as the example, with permission.
     빅토리아: 고의적 무지는 일부러 안 봤으면 책임이 있다는 뜻이에요. 저는 허락받고 이분을 예로 썼어요.
 
-044. HOWARD: She asked, and I said yes, because it's my most useful thing for a classroom.
-    하워드: 물어보길래 그러라고 했지. 교실에 쓸 만한 것 중 내가 제일 쓸모 있거든.
+044. HOWARD: She asked, and I said yes. I'm most useful now as an example in a classroom.
+    하워드: 물어보길래 그러라고 했지. 이제 난 교실의 예시로 쓰일 때가 제일 쓸모 있어.
 
 045. HOWARD: So here's the correction. Everybody gets a lawyer, Daniel, and that's the first promise, but the whole system is somebody reading every page. Ruth did, and you did, but I didn't.
     하워드: 그러니까 정정은 이거야. 누구에게나 변호사는 있어, 대니얼. 그게 첫 번째 약속이야. 하지만 제도 전체는 누군가 모든 페이지를 읽는 거야. 루스는 읽었고, 너도 읽었고, 난 안 읽었어.
@@ -183,7 +183,7 @@
     댄: 내 정정은 이거예요. 거기엔 내가 필요한 게 있었어요. 파일이 거짓말하는 것처럼 읽는 법, 법정에서 일어서는 법, 기다리는 법을 가르쳐 주셨죠.
 
 057. DAN: Ruth taught me what for, and you taught me how. I spent sixteen years saying I learned everything from Ruth, but that's only half true, and the other half is you.
-    댄: 루스 선생님은 무엇을 위해서인지를, 당신은 어떻게를 가르쳐 줬어요. 16년 동안 전부 루스 선생님한테 배웠다고 했지만, 그건 절반만 사실이에요. 나머지 절반은 당신이에요.
+    댄: 루스 선생님은 무엇을 위해서인지를, 하워드는 어떻게를 가르쳐 줬어요. 16년 동안 전부 루스 선생님한테 배웠다고 했지만, 그건 절반만 사실이에요. 나머지 절반은 하워드예요.
 
 058. HOWARD: Ruth would be furious to hear you say that.
     하워드: 루스가 네가 그 말 하는 걸 들으면 펄펄 뛸 거야.
@@ -200,7 +200,7 @@
 062. HOWARD: Everybody steals from Ruth, which is the only thing she would have allowed.
     하워드: 다들 루스한테서 훔치지. 그녀가 허락했을 유일한 일이야.
 
-063. HOWARD: Thank you, Daniel, and I'll take it with me, because it has no butter.
+063. HOWARD: Thank you, Daniel, and I'll take that with me. It has no butter in it.
     하워드: 고맙다, 대니얼. 그 말은 가져갈게. 버터가 안 들어 있으니까.
 
 064. ELENA: It's seven-forty p.m. on the balcony. Howard, stay for fish, and there's no butter.
@@ -218,8 +218,8 @@
 068. DAN: Howard, there's one more thing, and it's not a correction but a question.
     댄: 하워드, 하나만 더요. 정정이 아니라 질문이에요.
 
-069. HOWARD: Good, because I'm better at questions now, although I used to be good at answers.
-    하워드: 좋아. 요즘은 질문을 더 잘하거든. 예전엔 대답을 잘했지만.
+069. HOWARD: Good. I'm better at questions now, although I used to be better at answers.
+    하워드: 좋아. 요즘은 질문을 더 잘하거든. 예전엔 대답을 더 잘했지만.
 
 070. DAN: In 2027 you sent Ruth a check for twenty-five dollars for the heat crowdfunding, and you wrote two words on the memo line.
     댄: 2027년에 난방 모금하던 루스 선생님한테 25달러짜리 수표를 보내셨죠. 메모란에 두 단어를 적어서요.
@@ -314,7 +314,7 @@
 100. AISHA: You mean the "Keep going" check, Ruth's check from the frame?
     아이샤: "계속 가라" 수표 말씀이에요? 액자에 있던 루스 선생님 수표요?
 
-101. DAN: Howard asked me to cash it, because he said keep going doesn't mean keep the check.
+101. DAN: Howard asked me to cash it. He says "keep going" doesn't mean keep the check.
     댄: 하워드가 바꾸라고 했어요. 계속 가라는 게 수표를 갖고 있으란 뜻이 아니래요.
 
 102. AISHA: Sir, I'm going to cry in Mama's kitchen while she's watching. But facts first: twenty-five dollars buys one radiator valve, and Marisol will name it.
@@ -323,7 +323,7 @@
 103. HOWARD: And what will she name it?
     하워드: 그럼 이름을 뭐라고 붙일까?
 
-104. AISHA: Mr. Whitmore, is that you? She'll name it Howard, because she's been waiting to name one Howard since 2027. She said it had to be earned.
+104. AISHA: Mr. Whitmore, is that you? She'll name it Howard. She's been waiting to name one Howard since 2027, and she said it had to be earned.
     아이샤: 휘트모어 씨, 거기 계세요? 하워드라고 붙일 거예요. 2027년부터 하나에 하워드라는 이름을 붙이려고 기다렸어요. 자격을 얻어야 한다고 했죠.
 
 105. HOWARD: A radiator named Howard, in the Bronx, next to one named Ruth.
@@ -344,7 +344,7 @@
 110. VICTORIA: There's no fourth book, Howard.
     빅토리아: 네 번째 책은 없어요, 하워드.
 
-111. HOWARD: There is now, because you have a last chapter.
+111. HOWARD: There is now. You have a last chapter.
     하워드: 이제 생겼어. 마지막 장이 생겼잖아.
 
 112. HOWARD: Daniel, one more thing before the fish: I was at your bar admission in 2010, in the Appellate Division, and I don't think you knew.
@@ -353,10 +353,10 @@
 113. DAN: You were there?
     댄: 거기 계셨어요?
 
-114. HOWARD: I was in the back row, because I went to see the young man I'd hired. There were two hundred new lawyers, and everybody raised their right hand and looked at the judge.
+114. HOWARD: I was in the back row. I went to see the young man I'd hired. There were two hundred new lawyers, and everybody raised their right hand and looked at the judge.
     하워드: 뒷줄에 있었지. 내가 뽑은 젊은이를 보러 갔어. 신입 변호사가 2백 명이었고, 다들 오른손을 들고 판사를 봤지.
 
-115. HOWARD: Except you. When you said "so help me God," you didn't look at the judge, because you turned your head to the back row on the other side.
+115. HOWARD: Except you. When you said "so help me God," you didn't look at the judge. You turned your head to the back row on the other side.
     하워드: 너만 빼고. "신이여 도우소서"라고 할 때 넌 판사를 안 봤어. 반대편 뒷줄로 고개를 돌렸지.
 
 116. DAN: That was my father and my mother, who took the bus from Astoria, and my father wore the coat.
@@ -380,22 +380,22 @@
 122. HOWARD: And have you?
     하워드: 그래서 알아냈어?
 
-123. DAN: I'm closer, because of the back row. But that's not a word, though, and she wrote one word.
+123. DAN: I'm closer, thanks to the back row. But that's more than one word, and she wrote one word.
     댄: 가까워졌어요. 뒷줄 덕분에요. 하지만 그건 한 단어가 아니고, 엄마는 한 단어를 썼어요.
 
-124. HOWARD: Then keep going, because you have six weeks. Your mother would say you'll know after you eat, and I'd say you'll know after you write it down.
+124. HOWARD: Then keep going. You have six weeks. Your mother would say you'll know after you eat, and I'd say you'll know after you write it down.
     하워드: 그럼 계속 가. 6주 있어. 네 어머니라면 먹고 나면 알 거라고 했겠지. 난 적고 나면 알 거라고 하겠어.
 
 125. DAN: Six weeks?
     댄: 6주요?
 
-126. HOWARD: The General Assembly is on September twenty-third in New York, because I read the schedule. I'm retired, so I read everything now, all the pages.
+126. HOWARD: The General Assembly is on September twenty-third in New York. I read the schedule. I'm retired, so I read everything now, all the pages.
     하워드: 9월 23일 뉴욕 유엔 총회. 일정표를 읽었어. 은퇴했으니까 이제 다 읽어. 모든 페이지를.
 
-127. ELENA: It's fish time, now, for everybody, because Henry says it's getting dry.
+127. ELENA: It's fish time now, for everybody. Henry says it's getting dry.
     엘레나: 이제 생선 먹을 시간이에요, 다들요. 헨리가 마르고 있대요.
 
-128. HOWARD: Dry fish, like Rose's funeral, because Victoria told me Gus was nervous.
+128. HOWARD: Dry fish, like at Rose's funeral. Victoria told me Gus was nervous.
     하워드: 퍽퍽한 생선이라. 로즈 장례식처럼. 빅토리아가 거스가 긴장했다더군.
 
 129. DAN: How does Victoria know about the fish at the funeral?
@@ -407,10 +407,10 @@
 131. DAN: You came to my mother's funeral, and you never told me.
     댄: 우리 엄마 장례식에 왔으면서 말도 안 했어.
 
-132. VICTORIA: I sat in the back and left before the fish, because crying would have ruined my reputation.
+132. VICTORIA: I sat in the back and left before the fish. Crying would have ruined my reputation.
     빅토리아: 뒤에 앉았다가 생선 전에 나갔어. 울면 평판이 망가졌을 테니까.
 
-133. DAN: Careful, Victoria, because your halo is showing tonight.
+133. DAN: Careful, Victoria. Your halo is showing tonight.
     댄: 조심해, 빅토리아. 오늘 밤 후광 보인다.
 
 134. VICTORIA: Don't you dare steal my line, Dan, not in front of Howard.
@@ -419,17 +419,17 @@
 135. HOWARD: Everybody steals, and that's how you know a line is good.
     하워드: 다들 훔쳐. 그래야 좋은 대사인 줄 알지.
 
-136. OWEN: It's nine p.m., sir, and I'm sorry, it's Owen. I know you're with Mr. Whitmore, but I wanted to say we should start the UN speech, because there are six weeks.
+136. OWEN: It's nine p.m., sir, and I'm sorry, it's Owen. I know you're with Mr. Whitmore, but I wanted to say we should start the UN speech. There are only six weeks.
     오언: 밤 9시예요, 대통령님. 죄송해요, 오언이에요. 휘트모어 씨랑 계신 거 아는데, 유엔 연설을 시작해야 한다고 말씀드리고 싶었어요. 6주밖에 없어요.
 
 137. DAN: Not yet, Owen.
     댄: 아직이에요, 오언.
 
-138. OWEN: Sir, six weeks is short for the General Assembly, because every president starts in July, and we're in August.
+138. OWEN: Sir, six weeks is short for the General Assembly. Every president starts in July, and we're in August.
     오언: 대통령님, 유엔 총회엔 6주가 짧아요. 모든 대통령이 7월에 시작하는데 지금 8월이에요.
 
 139. DAN: I'll start alone on the pad, and then I'll call you, Aisha, and June, on a night in September. I'll know which night.
-    댄: 패드에 혼자 시작할게요. 그다음 9월 어느 밤에 당신, 아이샤, 준을 부를게요. 어느 밤인지는 내가 알 거예요.
+    댄: 패드에 혼자 시작할게요. 그다음 9월 어느 밤에 오언이랑 아이샤, 준을 부를게요. 어느 밤인지는 내가 알 거예요.
 
 140. OWEN: How will you know?
     오언: 어떻게 아세요?
@@ -449,20 +449,20 @@
 145. DAN: Then I'll look at the camera once, for the back row.
     댄: 그럼 뒷줄을 위해 카메라를 한 번 볼게요.
 
-146. HOWARD: Don't, because you should look at the room. The back row is always in the room, and that's the point of it.
+146. HOWARD: Don't. Look at the room. The back row is always in the room, and that's the point of it.
     하워드: 그러지 마. 방을 봐. 뒷줄은 늘 그 방 안에 있어. 그게 요점이야.
 
 147. DAN: Howard, thank you for coming all this way.
     댄: 하워드, 여기까지 와 주셔서 고마워요.
 
-148. HOWARD: Thank you for letting me correct the record, Counselor, because that's what I should have called you. I called you Daniel for thirty years, but you were always a counselor.
+148. HOWARD: Thank you for letting me correct the record, Counselor. That's what I should have called you. I called you Daniel for thirty years, but you were always a counselor.
     하워드: 기록을 바로잡게 해 줘서 고맙네, 변호사님. 그렇게 불렀어야 했어. 30년 동안 대니얼이라고 불렀지만, 넌 늘 변호사였어.
 
 149. DAN: Gus called me that for seventeen years, Howard, at the diner.
     댄: 거스가 다이너에서 17년 동안 날 그렇게 불렀어요, 하워드.
 
 150. DAN: Let me say it plain. Tonight Howard gave back my nameplate, corrected the whole system, and said I looked at the back row in 2010. I endorsed a check that said "Keep going," and I have six weeks.
-    댄: 쉽게 말할게. 오늘 밤 하워드는 내 명패를 돌려주고, 제도 전체를 정정하고, 2010년에 내가 뒷줄을 봤다고 말했어. 난 "계속 가라"라고 적힌 수표에 이서했고, 6주가 남았어.
+    댄: 쉽게 말할게요. 오늘 밤 하워드는 제 명패를 돌려주고, 제도 전체를 정정하고, 2010년에 제가 뒷줄을 봤다고 말했어요. 전 "계속 가라"라고 적힌 수표에 이서했고, 6주가 남았어요.
 
 ---
 
