@@ -7,7 +7,7 @@
 > - 배경: 오벌 오피스, 마티의 파스트라미(2037년 7월 30일 목 오전 8시 20분) → 오벌 오피스 옆 작은 서재, 제네바 재단 별장과의 보안 통화(오전 9시 — 제네바 오후 3시) → 루스벨트 룸, 재무부 설명(7월 31일 금 오전 10시) → 관저 가족 부엌(8월 1일 토 밤 10시). 한여름.
 > - 등장인물: Dan, Marty Goldstein, Aisha, Ambassador Clare Whitlock(제네바), Andreas Keller(스위스 외교부), Deputy Foreign Minister Viktor Saran, Secretary Robert Liang, Secretary Miriam Adler, Secretary of Defense Graham Pell, Gen. (Ret.) Anne McAllister, Elena
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a back channel", "deniable", "a show trial", "ransom", "We don't make concessions to hostage-takers.", "sanctions relief", "OFAC", "a general license", "over-compliance", "a gesture of good faith", "What do you need to be able to say when you go home?"
+> - 이번 화의 핵심 표현: "a back channel", "deniable", "a show trial", "ransom", "We don't make concessions to hostage-takers.", "One door at a time.", "OFAC", "a general license", "over-compliance", "a gesture of good faith", "What do you need to be able to say when you go home?"
 > - 복선/연결: 8부 12화 제네바·켈러·"Two gestures. Not one trade." · 3화 '인용 실수'·마티의 "barely lunch" · 4화 "Patience is only waiting." · 7화 유출(사란의 조건) · 10화 OFAC 일반 허가와 석방 · 다로보의 캐나다인
 
 ---
@@ -35,23 +35,23 @@
 007. MARTY: The pastrami passed, but the pickle is still being questioned.
     마티: 파스트라미는 통과했는데, 피클은 아직 조사 중이야.
 
-008. AISHA: Ambassador Whitlock is in Geneva, and Saran arrived an hour ago.
-    아이샤: 휘틀록 대사가 제네바에 있고, 사란은 한 시간 전에 도착했대요.
+008. AISHA: Ambassador Whitlock is in Geneva, and Saran arrived from Vienna an hour ago.
+    아이샤: 휘틀록 대사가 제네바에 있고, 사란은 한 시간 전에 빈에서 도착했대요.
 
-009. DAN: He came through Vienna, but why would he go through Vienna?
-    댄: 빈을 거쳐서 왔다는데, 왜 굳이 빈을 거쳐요?
+009. DAN: He came through Vienna? Why would he go through Vienna?
+    댄: 빈을 거쳐서 왔다고요? 왜 굳이 빈을 거쳐요?
 
 010. AISHA: Officially, he's in Vienna to see a doctor about his knee.
     아이샤: 공식적으로는 무릎 진료 때문에 빈에 있는 거래요.
 
-011. MARTY: A knee is beautiful, because every back channel in history starts with a fake doctor's appointment.
+011. MARTY: A knee is beautiful. Every back channel in history starts with a fake doctor's appointment.
     마티: 무릎이라니 아름답네. 역사상 모든 뒷 채널은 가짜 진료 예약으로 시작하거든.
 
 012. DAN: Marty, you're not cleared for this, and you know that.
     댄: 마티, 이거 들을 자격 없는 거 알잖아요.
 
-013. MARTY: I know, because I'm only cleared for pastrami, and I'll leave in a minute. But let me tell you one thing about back channels, free of charge.
-    마티: 알아, 난 파스트라미 자격만 있으니까 금방 갈게. 근데 뒷 채널에 대해 하나만 공짜로 말해 줄게.
+013. MARTY: I know. I'm only cleared for pastrami, and I'll leave in a minute. But let me tell you one thing about back channels, free of charge.
+    마티: 알아. 난 파스트라미 자격만 있으니까 금방 갈게. 근데 뒷 채널에 대해 하나만 공짜로 말해 줄게.
 
 014. DAN: Nothing's free with you, Marty.
     댄: 마티한텐 공짜가 없잖아요.
@@ -74,7 +74,7 @@
 020. DAN: You sound exactly like my mother when you say that.
     댄: 그렇게 말하니까 완전 우리 엄마 같아요.
 
-021. MARTY: Your mother sounds like me, because I've known her longer than you think. Eat.
+021. MARTY: Your mother sounds like me. I've known her longer than you think. Eat.
     마티: 네 엄마가 나 같은 거야. 네 생각보다 오래 알았거든. 먹어.
 
 022. AISHA: It's nine o'clock, and Geneva is ready for you in the small study.
@@ -83,7 +83,7 @@
 023. DAN: Why the study and not the Situation Room?
     댄: 왜 상황실이 아니라 서재예요?
 
-024. AISHA: Saran asked for it, because he doesn't want to talk to a room. He wants to talk to the man who owes him.
+024. AISHA: Saran asked for it. He says he doesn't want to talk to a room. He wants to talk to the man who owes him.
     아이샤: 사란이 요청했어요. 방이랑 얘기하고 싶지 않대요. 자기한테 빚진 사람이랑 얘기하고 싶대요.
 
 025. DAN: The man who owes him — so he remembers too.
@@ -104,7 +104,7 @@
 030. SARAN: Mr. President, you almost got me killed with a compliment.
     사란: 대통령님, 칭찬으로 절 죽일 뻔하셨습니다.
 
-031. DAN: Deputy Minister, I'm sorry, because quoting you was a mistake.
+031. DAN: Deputy Minister, I'm sorry. Quoting you was a mistake.
     댄: 차관님, 죄송합니다. 차관님 말을 인용한 건 실수였어요.
 
 032. SARAN: It was. That night, my President asked six people in my ministry who talks to Americans about patience. He asked me too. I said I talk to Americans about the weather.
@@ -128,13 +128,13 @@
 038. SARAN: He knows I'm here, but he doesn't know what I'll say, and that's how he likes it. If it goes well, it was his idea, and if it goes badly, it was my knee.
     사란: 제가 여기 있는 건 아시지만, 제가 뭐라고 할지는 모르세요. 그분은 그걸 좋아하시죠. 잘되면 그분 아이디어고, 잘못되면 제 무릎 탓이고요.
 
-039. DAN: That's a back channel, where everybody can deny it.
-    댄: 그게 뒷 채널이네요, 다들 부인할 수 있는.
+039. DAN: That's a back channel: everybody can deny it.
+    댄: 그게 뒷 채널이네요. 다들 부인할 수 있는 거요.
 
 040. SARAN: You've learned, and that's good. Then let me describe my government plainly, since I hear you like things plain.
     사란: 배우셨네요, 좋습니다. 그럼 저희 정부를 쉽게 설명하죠. 쉬운 걸 좋아하신다고 들었으니까요.
 
-041. DAN: I do like it plain, so please go ahead, Viktor.
+041. DAN: I do like it plain. Please go ahead, Viktor.
     댄: 네, 쉬운 거 좋아하죠. 말씀하세요, 빅토르.
 
 042. SARAN: There are two groups around my President, and one is led by our defense minister, General Krast. He wants a trial for espionage, in October.
@@ -143,13 +143,13 @@
 043. DAN: Espionage means spying, and they'd be charged for carrying baby formula?
     댄: 간첩이면 스파이라는 건데, 분유를 실어 나른 걸로요?
 
-044. SARAN: For carrying Americans, because the formula is not the point. Krast wants a show trial with cameras and confessions, the captain reading a paper, and twelve years each.
-    사란: 미국인을 실어 나른 걸로요. 분유는 핵심이 아닙니다. 크라스트는 카메라와 자백, 종이를 읽는 선장, 각각 징역 12년이 있는 보여 주기 재판을 원해요.
+044. SARAN: For carrying Americans. The formula is not the point. Krast wants a show trial with cameras and confessions, the captain reading a paper, and twelve years for each of them.
+    사란: 미국인을 실어 나른 걸로요. 분유는 핵심이 아닙니다. 크라스트는 카메라와 자백, 종이를 읽는 선장, 그리고 각각 징역 12년이 있는 보여 주기 재판을 원해요.
 
 045. DAN: A show trial is a trial where the verdict is decided before anyone walks into the courtroom.
     댄: 보여 주기 재판이라는 건 누가 법정에 들어서기도 전에 평결이 정해진 재판이죠.
 
-046. SARAN: Exactly, and you would not like our courtrooms, Mr. President, because even the chairs are guilty.
+046. SARAN: Exactly. You would not like our courtrooms, Mr. President. Even the chairs are guilty.
     사란: 정확합니다. 저희 법정은 마음에 안 드실 겁니다, 대통령님. 의자들까지 유죄거든요.
 
 047. WHITLOCK: And what about the other group, Deputy Minister?
@@ -173,8 +173,8 @@
 053. DAN: Deputy Minister, in Geneva I asked you one question, and I'm going to ask it again. What do you need to be able to say when you go home?
     댄: 차관님, 제네바에서 질문 하나를 했는데, 다시 할게요. 집에 돌아가서 무슨 말을 할 수 있어야 하나요?
 
-054. SARAN: I wondered if you would ask it again. Last time it was easy, because it was one journalist and one sick man, two gestures on two different days.
-    사란: 다시 물으실지 궁금했습니다. 지난번엔 쉬웠어요. 기자 한 명과 아픈 남자 한 명, 서로 다른 이틀의 두 제스처였으니까요.
+054. SARAN: I wondered if you would ask it again. Last time it was easy: one journalist and one sick man, two gestures on two different days.
+    사란: 다시 물으실지 궁금했습니다. 지난번엔 쉬웠어요. 기자 한 명과 아픈 남자 한 명, 서로 다른 날의 두 제스처였으니까요.
 
 055. DAN: And what about this time?
     댄: 이번엔요?
@@ -191,8 +191,8 @@
 059. DAN: What does that mean in practice, not in a sentence but in a hospital?
     댄: 실제로는 무슨 뜻이에요? 문장 말고, 병원에서요.
 
-060. SARAN: It means your sanctions, which you've had since the protests in 2033. On paper, food and medicine are allowed, but in real life, no bank will touch a payment with the word Valdoria on it.
-    사란: 대통령님네 제재 얘기예요, 2033년 시위 이후 계속된. 서류상으론 식량과 의약품은 허용되지만, 현실에선 어떤 은행도 발도리아라는 단어가 붙은 결제엔 손대지 않습니다.
+060. SARAN: It means your sanctions, the ones you've had in place since the protests in 2033. On paper, food and medicine are allowed, but in real life, no bank will touch a payment with the word Valdoria on it.
+    사란: 대통령님네 제재 얘기예요. 2033년 시위 이후 계속되고 있는 거요. 서류상으론 식량과 의약품은 허용되지만, 현실에선 어떤 은행도 발도리아라는 단어가 붙은 결제엔 손대지 않습니다.
 
 061. DAN: Why not, if it's allowed?
     댄: 허용되는데 왜요?
@@ -221,14 +221,14 @@
 069. WHITLOCK: Mr. President, I have to say this out loud for the record: the United States doesn't make concessions to hostage-takers, and we don't pay ransom.
     휘틀록: 대통령님, 기록을 위해 이 말은 소리 내서 해야겠어요. 미국은 인질범에게 양보하지 않고, 몸값을 내지 않습니다.
 
-070. SARAN: I didn't ask for ransom, Ambassador, because ransom is money for a man. I'm asking for medicine for a hospital, and not one dollar goes to my President.
-    사란: 몸값을 요구한 적 없습니다, 대사님. 몸값은 사람한테 가는 돈이죠. 전 병원을 위한 의약품을 요구하는 거고, 저희 대통령께는 1달러도 안 가요.
+070. SARAN: I didn't ask for ransom, Ambassador. Ransom is money for a man. I'm asking for medicine for a hospital, and not one dollar goes to my President.
+    사란: 몸값을 요구한 적 없습니다, 대사님. 몸값은 사람한테 가는 돈이죠. 전 병원을 위한 의약품을 요구하는 거고, 저희 대통령께는 1달러도 안 갑니다.
 
 071. DAN: But he'll say on television that he made us pay.
     댄: 하지만 그쪽 대통령은 TV에서 우리한테 값을 치르게 했다고 하겠죠.
 
-072. SARAN: Of course he will, because that's what he gets. You get twenty-three people, the children get insulin, and everyone gets to say something at home. That's diplomacy.
-    사란: 물론 그러시겠죠, 그분은 그걸 얻는 거니까요. 대통령님은 스물세 명을, 아이들은 인슐린을 얻고, 다들 집에 가서 할 말이 생기죠. 그게 외교예요.
+072. SARAN: Of course he will. That's what he gets. You get twenty-three people, the children get insulin, and everyone gets to say something at home. That's diplomacy.
+    사란: 물론 그러시겠죠. 그분은 그걸 얻는 겁니다. 대통령님은 스물세 명을, 아이들은 인슐린을 얻고, 다들 집에 가서 할 말이 생기죠. 그게 외교예요.
 
 073. DAN: And here at home, somebody will say I paid a dictator for hostages.
     댄: 그리고 여기 우리 쪽에선 누군가 내가 인질 값으로 독재자한테 돈을 냈다고 하겠죠.
@@ -251,7 +251,7 @@
 079. DAN: But I need one small thing from you first, so I know this door is real and not a trap.
     댄: 하지만 먼저 작은 게 하나 필요해요. 이 문이 함정이 아니라 진짜라는 걸 알 수 있게요.
 
-080. SARAN: You want a gesture of good faith, so ask.
+080. SARAN: You want a gesture of good faith. Ask.
     사란: 선의의 표시를 원하시는군요. 말씀하세요.
 
 081. DAN: Let all twenty-three of them call home, for three minutes each.
@@ -275,7 +275,7 @@
 087. DAN: Yes, the Canadian, who has been in Darovo for three years. Ambassador Whitlock has his photograph, and he's thin.
     댄: 네, 다로보에 3년째 있는 그 캐나다인이요. 휘틀록 대사가 사진을 갖고 있는데, 말랐더군요.
 
-088. SARAN: Not yet, Mr. President, because it's one door at a time. If I open two doors at once, someone notices the draft.
+088. SARAN: Not yet, Mr. President. It's one door at a time. If I open two doors at once, someone notices the draft.
     사란: 아직은요, 대통령님. 한 번에 문 하나씩이에요. 문 두 개를 한꺼번에 열면 누군가 바람이 드는 걸 알아챕니다.
 
 089. DAN: You said "not yet" to me three years ago too, by the lake.
@@ -290,19 +290,19 @@
 092. DAN: I understand.
     댄: 알겠습니다.
 
-093. SARAN: I don't think you do yet. If this is in a newspaper, the door closes, and I won't be there to open it again, because Krast will make sure of that.
+093. SARAN: I don't think you do yet. If this is in a newspaper, the door closes, and I won't be there to open it again. Krast will make sure of that.
     사란: 아직 모르시는 것 같습니다. 이게 신문에 나면 문은 닫히고, 전 다시 열 자리에 없을 거예요. 크라스트가 그렇게 만들 테니까요.
 
 094. DAN: Then nobody will know, Viktor, and you have my word.
     댄: 그럼 아무도 모를 겁니다, 빅토르. 약속합니다.
 
-095. SARAN: You give me your word, which is good. In Geneva, you didn't give your word, you only listened, so this is new.
-    사란: 약속이라, 좋습니다. 제네바에선 약속을 안 하시고 듣기만 하셨죠. 이건 새롭네요.
+095. SARAN: You're giving me your word, and that's good. In Geneva, you only listened and never gave your word, so this is new.
+    사란: 약속을 주시는군요, 좋습니다. 제네바에선 듣기만 하시고 약속은 안 하셨죠. 이건 새롭네요.
 
-096. LIANG: Mr. President, I'll explain the Treasury part, because it's the part nobody understands, including some people at Treasury.
-    량: 대통령님, 재무부 부분을 설명드리죠. 아무도 이해 못 하는 부분이거든요, 재무부 사람 몇몇까지 포함해서요.
+096. LIANG: Mr. President, I'll explain the Treasury part. It's the part nobody understands, including some people at Treasury.
+    량: 대통령님, 재무부 부분을 설명드리죠. 아무도 이해 못 하는 부분이거든요. 재무부 사람 몇몇까지 포함해서요.
 
-097. DAN: Go ahead, Robert, but slowly, because it's Friday.
+097. DAN: Go ahead, Robert, but go slowly. It's Friday.
     댄: 해 봐요, 로버트. 천천히요, 금요일이잖아요.
 
 098. LIANG: Our sanctions are run by an office called OFAC, the Office of Foreign Assets Control, which decides who can do business with whom.
@@ -335,11 +335,11 @@
 107. PELL: I know, Miriam. But the man who took our sailors gets to stand in front of those children and take the credit.
     펠: 알아요, 미리엄. 하지만 우리 선원들을 잡은 사람이 그 아이들 앞에 서서 공을 가로채겠죠.
 
-108. MCALLISTER: Sir, Secretary Pell is right about the lesson, and Secretary Adler is right about the children. That's the problem with this one, because they're both true.
-    매캘리스터: 대통령님, 펠 장관은 교훈에 관해 맞고, 애들러 장관은 아이들에 관해 맞습니다. 이번 건의 문제가 그거예요. 둘 다 사실이니까요.
+108. MCALLISTER: Sir, Secretary Pell is right about the lesson, and Secretary Adler is right about the children. That's the problem with this one: they're both true.
+    매캘리스터: 대통령님, 펠 장관은 교훈에 관해 맞고, 애들러 장관은 아이들에 관해 맞습니다. 이번 건의 문제가 그거예요. 둘 다 사실이라는 거죠.
 
-109. DAN: Two things can be true at once, and a woman in Oklahoma taught me that.
-    댄: 두 가지가 동시에 사실일 수 있다는 거, 오클라호마의 한 여성분한테 배웠어요.
+109. DAN: Two things can be true. A woman in Oklahoma taught me that.
+    댄: 두 가지가 동시에 사실일 수 있다. 오클라호마의 한 여성분한테 배웠어요.
 
 110. DAN: Robert, if Draven doesn't deliver, can we take it back?
     댄: 로버트, 드라벤이 약속을 안 지키면 되돌릴 수 있어요?
@@ -353,8 +353,8 @@
 113. LIANG: Yes, because once we give it, children start depending on it. I'd want you to know that before you decide.
     량: 네, 한번 주면 아이들이 거기 기대기 시작하니까요. 결정하시기 전에 아셨으면 했습니다.
 
-114. DAN: Thank you, because that's the part nobody else said. I'm not deciding today, because today we wait for twenty-three phone calls.
-    댄: 고마워요, 아무도 안 한 얘기네요. 오늘은 결정 안 해요. 오늘은 전화 스물세 통을 기다려요.
+114. DAN: Thank you. Nobody else said that part. I'm not deciding today, since today we wait for twenty-three phone calls.
+    댄: 고마워요. 아무도 그 얘기는 안 했어요. 오늘은 결정 안 해요. 오늘은 전화 스물세 통을 기다려야 하니까요.
 
 115. ADLER: And what if the calls happen?
     애들러: 그리고 통화가 이뤄지면요?
@@ -365,13 +365,13 @@
 117. PELL: Sir, for the record, I disagree.
     펠: 대통령님, 기록을 위해 말씀드리면, 전 반대입니다.
 
-118. DAN: For the record, Graham, I'm glad, so write it down. If I'm wrong, I want somebody to be able to say they told me so.
-    댄: 기록을 위해 말하면, 그레이엄, 다행이에요. 적어 둬요. 제가 틀리면, 누군가 그러게 내가 뭐랬냐고 할 수 있었으면 해요.
+118. DAN: For the record, Graham, I'm glad you do. Write it down. If I'm wrong, I want somebody to be able to say they told me so.
+    댄: 기록을 위해 말하면, 그레이엄, 반대해 줘서 다행이에요. 적어 둬요. 제가 틀리면, 누군가 그러게 내가 뭐랬냐고 할 수 있었으면 해요.
 
 119. PELL: That's an unusual thing for a president to say.
     펠: 대통령으로선 드문 말씀이네요.
 
-120. DAN: I had a friend named Frank who says "I told you so" for a living. I've gotten used to it.
+120. DAN: I have a friend named Frank who says "I told you so" for a living. I've gotten used to it.
     댄: 프랭크라는 친구가 있는데 "그러게 내가 뭐랬어"로 먹고사는 사람이에요. 익숙해졌어요.
 
 121. ELENA: It's ten o'clock on Saturday, and you've been sitting by that phone since noon.
@@ -389,8 +389,8 @@
 125. ELENA: Is it still for August?
     엘레나: 아직 8월로?
 
-126. DAN: She asked him, and he said, "For whenever, so keep the cake in the freezer."
-    댄: 아내가 물었더니 "언제든. 그러니까 케이크는 냉동실에 넣어 둬"라고 했대.
+126. DAN: She asked him, and he said, "Whenever it is. Keep the cake in the freezer."
+    댄: 아내가 물었더니 "언제가 되든. 케이크는 냉동실에 넣어 둬"라고 했대.
 
 127. ELENA: That's a man who knows how to wait.
     엘레나: 기다리는 법을 아는 사람이네.
@@ -398,11 +398,11 @@
 128. DAN: Tyler Brooks spent all three minutes asking about his dog.
     댄: 타일러 브룩스는 3분 내내 자기 개 안부를 물었대.
 
-129. ELENA: Of course he did, because he's nineteen and he's scared, and the dog is easier to talk about.
+129. ELENA: Of course he did. He's nineteen and he's scared, and the dog is easier to talk about.
     엘레나: 당연하지. 열아홉이고 무서우니까. 개 얘기가 더 쉽잖아.
 
-130. AISHA: Mr. President, sorry, but it's twenty-two now. One of the Filipino crew called Manila, and his daughter was born on July tenth, so he heard her for the first time.
-    아이샤: 대통령님, 죄송해요, 이제 스물둘이에요. 필리핀 선원 한 명이 마닐라에 전화했는데, 딸이 7월 10일에 태어났대요. 처음으로 목소리를 들은 거예요.
+130. AISHA: Mr. President, sorry, but it's twenty-two now. One of the Filipino crew called Manila. His daughter was born on July tenth, and tonight he heard her for the first time.
+    아이샤: 대통령님, 죄송해요, 이제 스물둘이에요. 필리핀 선원 한 명이 마닐라에 전화했는데, 딸이 7월 10일에 태어났대요. 오늘 처음으로 목소리를 들은 거예요.
 
 131. DAN: She was born on July tenth, six days after the ship was taken.
     댄: 7월 10일에 태어났다니, 배를 빼앗기고 엿새 뒤네요.
@@ -410,14 +410,14 @@
 132. AISHA: His wife held the phone to the baby, and she didn't cry, but he did. The Valdorian guard gave him an extra minute.
     아이샤: 아내가 아기한테 전화를 대 줬는데, 아기는 안 울고 그 사람이 울었대요. 발도리아 경비병이 1분을 더 줬대요.
 
-133. ELENA: The guard gave him an extra minute, Danny, which means there's a person in that building too.
+133. ELENA: The guard gave him an extra minute, Danny. That means there's a person in that building too.
     엘레나: 경비병이 1분을 더 줬대, 대니. 그 건물에도 사람이 있다는 거야.
 
 134. DAN: I know, and that's the part that makes it harder. Who's left, Aisha?
     댄: 알아, 그게 더 어렵게 만드는 부분이야. 누가 남았어요, 아이샤?
 
-135. AISHA: The captain is left, because she asked to go last. She said, "My crew first."
-    아이샤: 선장이요, 마지막으로 하겠다고 했대요. "선원들이 먼저"라고요.
+135. AISHA: The captain is the only one left. She asked to go last and said, "My crew first."
+    아이샤: 선장만 남았어요. 마지막으로 하겠다고 했대요. "선원들이 먼저"라고요.
 
 136. DAN: Of course she did.
     댄: 당연히 그랬겠죠.
@@ -443,8 +443,8 @@
 143. ELENA: So now you write the permission slip.
     엘레나: 그럼 이제 허가증을 쓰는 거네.
 
-144. DAN: Now we write it, carefully, and nobody can know, because that's Saran's condition. If it's in a newspaper, the door closes, and he goes with it.
-    댄: 이제 신중하게 쓰는 거지. 그리고 아무도 알면 안 돼, 그게 사란의 조건이야. 신문에 나면 문이 닫히고, 그 사람도 같이 사라져.
+144. DAN: Now we write it, carefully, and nobody can know. That's Saran's condition. If it's in a newspaper, the door closes, and he goes with it.
+    댄: 이제 신중하게 쓰는 거지. 그리고 아무도 알면 안 돼. 그게 사란의 조건이야. 신문에 나면 문이 닫히고, 그 사람도 같이 사라져.
 
 145. ELENA: How many people know right now?
     엘레나: 지금 몇 명이나 알아?
@@ -461,7 +461,7 @@
 149. ELENA: No, it's Washington, which is worse.
     엘레나: 그렇지, 워싱턴이지. 그게 더 나빠.
 
-150. DAN: Let me say it plain. Twenty-three people called home tonight, and thirty people know why, and I'm going to need every one of the thirty to keep quiet until October.
+150. DAN: Let me say it plain. Twenty-three people called home tonight, and thirty people know why. I'm going to need every one of those thirty to keep quiet until October.
     댄: 쉽게 말할게. 오늘 밤 스물세 명이 집에 전화했고, 서른 명이 그 이유를 알아. 그리고 10월까지 그 서른 명 전원이 입을 다물어야 해.
 
 ---
