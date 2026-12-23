@@ -18,10 +18,10 @@
 001. DALE: We're done, all fourteen hundred acres. The last row went in at eleven last night under the lights, with corn on the east and beans on the west.
     데일: 1,400에이커 다 끝났어요. 마지막 줄은 어젯밤 열한 시에 조명 켜고 넣었고, 동쪽은 옥수수, 서쪽은 콩이에요.
 
-002. SAM: That's seven days, after a tornado.
+002. SAM: That's seven days, even after a tornado.
     샘: 토네이도 겪고도 7일 만이네요.
 
-003. DALE: Eight days, and Marlene's cows got milked every one of them. Look at the north eighty, do you see those little green lines just coming up? That's the corn we planted on the twentieth, before the storm.
+003. DALE: Eight days, and Marlene's cows got milked every one of them. Look at the north eighty. Do you see those little green lines just coming up? That's the corn we planted on the twentieth, before the storm.
     데일: 8일이요. 그리고 말린네 소들은 하루도 안 빼고 젖을 짰어요. 북쪽 80 봐요. 막 올라오는 작은 초록 줄들 보여요? 20일, 폭풍 전에 심은 옥수수예요.
 
 004. TYLER: It's a green comb, just like you said it would look.
@@ -39,11 +39,11 @@
 008. RUTH: It's a start. We sold half the stored beans last week at ten sixty, which isn't great but is better than nine eighty. The rest go by June first, like we promised.
     루스: 시작이죠. 저장해 둔 콩 절반을 지난주에 10달러 60센트에 팔았는데, 좋진 않아도 9달러 80센트보단 낫죠. 나머진 약속대로 6월 1일까지 팔 거고요.
 
-009. JO: Good morning, Amundsens, and good morning, Ohio. I brought paper, two contracts, so do you want coffee first, or business?
+009. JO: Good morning, Amundsens, and good morning, Ohio. I brought paper, two contracts. Do you want coffee first, or business?
     조: 좋은 아침이에요, 아먼슨 씨네. 좋은 아침, 오하이오. 계약서 두 개 가져왔는데, 커피 먼저 할까요, 일 먼저 할까요?
 
-010. RUTH: In this family, business happens with coffee, so here.
-    루스: 이 집에선 일은 커피랑 같이 해요. 여기요.
+010. RUTH: In this family, business happens over coffee. Here you go.
+    루스: 이 집에선 일은 커피 마시면서 해요. 여기요.
 
 011. JO: Thank you. But first, the big news is the picture, Sam, the one from Marlene's dairy. It's my little tractor running a milking parlor in the middle of the night after a tornado.
     조: 고마워요. 근데 먼저 큰 소식은 그 사진이에요. 샘, 토네이도 뒤 한밤중에 우리 작은 트랙터가 말린네 착유장을 돌리던 그 사진이요.
@@ -54,8 +54,8 @@
 013. JO: Two million people have seen it, and three of my investors called on Saturday to put in six million dollars more as a seed extension.
     조: 이백만 명이 봤어요. 그리고 투자자 셋이 토요일에 전화해서 시드 추가 투자로 600만 달러를 더 넣겠대요.
 
-014. SAM: Seed money, so what's that in plain English, for Dale?
-    샘: 종잣돈이네요. 데일한테 쉬운 말로 하면요?
+014. SAM: Seed money? What's that in plain English, for Dale?
+    샘: 종잣돈이요? 데일한테 쉬운 말로 하면요?
 
 015. JO: Seed money is the first money a young company raises to plant itself and grow. It's like seed corn. You put it in the ground and hope it comes up.
     조: 종잣돈은 젊은 회사가 뿌리내리고 자라려고 처음 모으는 돈이에요. 씨옥수수처럼 땅에 심고 올라오길 바라는 거죠.
@@ -63,7 +63,7 @@
 016. DALE: I know about seed money. Mine costs three hundred dollars a bag.
     데일: 종잣돈은 알아요. 내 건 한 포대에 300달러예요.
 
-017. JO: Mine cost me two years of sleep, but okay, contract one is Ferrox and Furrow, for production motors in twenty twenty-seven.
+017. JO: Mine cost me two years of sleep. Okay, contract one is Ferrox and Furrow, for production motors in twenty twenty-seven.
     조: 제 건 2년치 잠을 대가로 치렀어요. 자, 계약서 하나는 페록스랑 퍼로의 2027년 양산 모터예요.
 
 018. GLORIA: Am I on speaker, Jo? Good. Read it out loud, because I want to hear Sam not promise anything extra.
@@ -81,7 +81,7 @@
 022. GLORIA: Then sign it before somebody changes their mind. Sam, I mean you.
     글로리아: 그럼 누가 마음 바꾸기 전에 서명해. 샘, 너 말하는 거야.
 
-023. SAM: I'm not changing my mind, so Jo, where do you want me to sign, on the hood again?
+023. SAM: I'm not changing my mind. Jo, where do you want me to sign? On the hood again?
     샘: 마음 안 바꿔요. 조, 어디에 서명할까요? 또 보닛 위에요?
 
 024. JO: Not the hood. This time I want it in the field, at the edge of the north eighty, with the corn coming up.
@@ -90,10 +90,10 @@
 025. TYLER: That's a brochure again.
     타일러: 또 안내 책자감이네요.
 
-026. SAM: It's signed, and Jo, it's a pleasure.
-    샘: 서명했어요. 조, 기뻐요.
+026. SAM: Signed, and Jo, it's a pleasure doing business with you.
+    샘: 서명했어요. 조, 함께 일하게 돼서 기뻐요.
 
-027. JO: The pleasure is mine, and Dale, contract two is for you.
+027. JO: The pleasure is mine. Dale, contract two is for you.
     조: 제가 더 기뻐요. 데일, 두 번째 계약서는 아저씨 거예요.
 
 028. DALE: For me? I'm not buying anything, because the bank said so.
@@ -117,13 +117,13 @@
 034. JO: Take all the time you need.
     조: 필요한 만큼 천천히 하세요.
 
-035. DALE: Page two says, "The farmer may open, inspect, and repair the machine himself, with ordinary tools," so who wrote that?
+035. DALE: Page two says, "The farmer may open, inspect, and repair the machine himself, with ordinary tools." Who wrote that?
     데일: 2쪽에 "농부는 일반 공구로 기계를 직접 열고, 점검하고, 수리할 수 있다"라고 써 있네. 이거 누가 썼어요?
 
 036. JO: I did. I copied it from your letter after Sam showed it to me.
     조: 제가요. 샘이 보여 준 아저씨 편지에서 베꼈어요.
 
-037. DALE: Then I'll sign it, so give me the pen.
+037. DALE: Then I'll sign it. Give me the pen.
     데일: 그럼 서명할게요. 펜 줘요.
 
 038. RUTH: Right here in the field with the corn coming up, Dale Amundsen is signing a contract for an electric tractor.
@@ -168,7 +168,7 @@
 051. GLORIA: Sam does that, and it's a disease that I've been treating for nine years.
     글로리아: 샘이 그래. 9년째 치료 중인 병이야.
 
-052. RUTH: Gloria, it's Ruth, and thank you for the plan and for the bank.
+052. RUTH: Gloria, it's Ruth. Thank you for the plan, and for the bank.
     루스: 글로리아, 루스예요. 계획이랑 은행 일, 고마워요.
 
 053. GLORIA: Ruth, honey, you did the work. I just checked your math. Your math didn't need checking.
@@ -192,8 +192,8 @@
 059. SAM: Darnell came out here?
     샘: 대넬이 여기 왔었어요?
 
-060. KURT: He spent two days here, two weeks ago, and showed Danny how to change a bearing in eleven minutes. Then he ate four pieces of Tina's mom's lemon bars.
-    커트: 2주 전에 이틀 와서 대니한테 베어링을 11분 만에 가는 법을 보여 주고, 티나 어머니 레몬 바를 네 조각 먹었어요.
+060. KURT: He spent two days here, two weeks ago, and showed Danny how to change a bearing in eleven minutes. Then he ate four of Tina's mom's lemon bars.
+    커트: 2주 전에 이틀 와서 대니한테 베어링을 11분 만에 가는 법을 보여 주고, 티나 어머니 레몬 바를 네 개 먹었어요.
 
 061. TINA: My mom adopted him. She wants him back for the county fair.
     티나: 우리 엄마가 그 사람을 입양했어요. 카운티 축제 때 다시 오래요.
@@ -222,10 +222,10 @@
 069. SAM: Marlene, you didn't have to.
     샘: 말린, 안 그러셔도 되는데.
 
-070. MARLENE: Out here, we always have to, that's the rule. And Roy says if you ever need a cow, you should call him.
+070. MARLENE: Out here, we always have to. That's the rule. And Roy says if you ever need a cow, you should call him.
     말린: 여기선 늘 그래야 해요. 그게 규칙이에요. 로이가 혹시 소가 필요하면 전화하래요.
 
-071. SAM: I'll keep that in mind. I don't know where I'd put a cow.
+071. SAM: I'll keep that in mind, though I don't know where I'd put a cow.
     샘: 기억해 둘게요. 소를 어디 둬야 할진 모르겠지만.
 
 072. SAM: That's my phone, it's Hank. Hank, I'm standing in Dale's driveway with half the county.
@@ -255,7 +255,7 @@
 080. SAM: I'll hang it next to Betsy, right where everybody can see it.
     샘: 베치 옆, 다들 볼 수 있는 자리에 걸게요.
 
-081. RUTH: And this rhubarb pie is for Donna, with my recipe card inside, so tell her it's a peace offering, not surrender.
+081. RUTH: And this rhubarb pie is for Donna, with my recipe card inside. Tell her it's a peace offering, not a surrender.
     루스: 그리고 이 대황 파이는 도나 거예요. 안에 제 요리법 카드도 넣었으니, 항복 아니고 화해의 선물이라고 전해요.
 
 082. TYLER: The pie war is over?
@@ -268,7 +268,7 @@
     샘: 루스, 데일, 편지랑 식탁이랑 전부 고마워요.
 
 085. DALE: Don't make a speech, Sam, because Ruth says you always make speeches.
-    데일: 연설하지 마요, 샘. 루스가 당신 연설한다고 하던데.
+    데일: 연설하지 마요, 샘. 루스가 당신은 늘 연설한다던데.
 
 086. SAM: No speech, just the short version: you taught me what we're for.
     샘: 연설 없어요. 짧은 버전만요. 우리가 뭘 위해 있는지 가르쳐 주셨어요.
@@ -276,19 +276,19 @@
 087. DALE: That's still a speech, but it's a short one, so I'll allow it.
     데일: 그것도 연설이에요. 근데 짧으니까 봐줄게요.
 
-088. RUTH: Come back in October for the harvest, so we'll see if the corn kept its promise.
+088. RUTH: Come back in October for the harvest, and we'll see if the corn kept its promise.
     루스: 10월 수확 때 다시 와요. 옥수수가 약속을 지켰는지 보게.
 
-089. SAM: I'll come back, so see you around, Dale.
-    샘: 다시 올게요. 또 봐요, 데일.
+089. SAM: I'll be back for the harvest, Dale. See you around.
+    샘: 수확 때 다시 올게요, 데일. 또 봐요.
 
 090. DALE: See you around, Ohio. Drive careful, and get that heater fixed.
     데일: 또 봐요, 오하이오. 조심해서 가고, 히터 좀 고쳐요.
 
-091. TYLER: It's nine hours to Dayton, so do you want to drive first, or should I?
+091. TYLER: It's nine hours to Dayton. Do you want to drive first, or should I?
     타일러: 데이턴까지 아홉 시간인데, 먼저 운전하실래요, 제가 할까요?
 
-092. SAM: You drive, because I want to look at the fields.
+092. SAM: You drive. I want to look at the fields.
     샘: 네가 해. 밭 구경하고 싶어.
 
 093. TYLER: Two months ago, I asked you why we were going to Iowa for one letter.
@@ -306,16 +306,16 @@
 097. TYLER: Minus twelve million from Greaves. I was wrong about that, Sam. Or not wrong, exactly. But you were more right.
     타일러: 그리브스 1,200만 달러 빼고요. 그건 제가 틀렸어요, 샘. 정확히 틀린 건 아니고요. 샘이 더 맞았던 거죠.
 
-098. SAM: Ask me in a year. And Tyler, you weren't wrong. You were worried about a hundred and twenty paychecks, so keep worrying, because that's your job.
+098. SAM: Ask me in a year. And Tyler, you weren't wrong. You were worried about a hundred and twenty paychecks. Keep worrying, because that's your job.
     샘: 1년 뒤에 물어봐. 그리고 타일러, 넌 안 틀렸어. 월급 봉투 백이십 개를 걱정한 거니까 계속 걱정해. 그게 네 일이야.
 
-099. TYLER: Copy that, and Wen's calling.
-    타일러: 접수. 웬 박사님 전화예요.
+099. TYLER: Copy that. Oh, and Wen's calling you.
+    타일러: 접수. 아, 웬 박사님 전화예요.
 
 100. WEN: I have two things. First, Megan's long feature came out this morning, with the headline "The Motor You're Allowed to Fix." Since nine a.m., we've had sixty-three emails.
     웬: 두 가지예요. 첫째, 오늘 아침에 "고쳐도 되는 모터"라는 제목으로 메건의 장문 기사가 나왔는데, 아침 아홉 시부터 이메일이 예순세 통 왔어요.
 
-101. SAM: Sixty-three, and from who?
+101. SAM: Sixty-three? From who?
     샘: 예순셋이요? 누구한테서요?
 
 102. WEN: They're from farmers, two other co-ops, a lawnmower company, a hospital that repairs its own equipment, and a man in Alaska who wants to fix his boat. And a professor who read the twenty fifteen paper, which makes forty-five.
@@ -324,7 +324,7 @@
 103. TYLER: Even a hospital.
     타일러: 병원까지요.
 
-104. WEN: The second thing is that Megan's article also says Greaves signed a supply agreement with Calloway for ferrite motors for planter drives, locked.
+104. WEN: The second thing is that Megan's article also says Greaves signed a supply agreement with Calloway for locked ferrite motors for its planter drives.
     웬: 둘째, 메건 기사에 그리브스가 캘러웨이랑 잠금 포함 파종기 구동용 페라이트 모터 공급 계약을 맺었다는 내용도 있어요.
 
 105. SAM: We knew that was coming.
@@ -342,13 +342,13 @@
 109. SAM: Wen, how's the code book? Dale used it in the dark, in the mud, during a power outage.
     샘: 웬, 코드 책은 어때요? 데일이 정전 중에 어둠 속에서, 진흙 속에서 썼어요.
 
-110. WEN: I know, he sent me an email. Ruth says it's his first email ever. It said, "Your book is good. Page four has a typo. Bearing has one R." I'm fixing it tonight.
-    웬: 알아요. 루스 말로는 평생 처음 보낸 이메일이래요. "책 좋아요. 4쪽에 오타 있어요. 베어링에 R은 하나." 오늘 밤에 고칠 거예요.
+110. WEN: I know. He sent me an email, and Ruth says it's his first email ever. It said, "Your book is good. Page four has a typo. Bearing has one R." I'm fixing it tonight.
+    웬: 알아요. 이메일을 보냈더라고요. 루스 말로는 평생 처음 보낸 이메일이래요. "책 좋아요. 4쪽에 오타 있어요. 베어링에 R은 하나." 오늘 밤에 고칠 거예요.
 
 111. SAM: Wen, after two months in farm country, what are we actually best at, and what did we learn?
     샘: 웬, 농촌에서 두 달 지냈는데, 우리가 진짜 제일 잘하는 게 뭐고 뭘 배웠죠?
 
-112. WEN: We always said three things, the rotor design, the Governor firmware, and fast changes on the line, but I think there's a fourth now.
+112. WEN: We always said three things: the rotor design, the Governor firmware, and fast changes on the line. But I think there's a fourth now.
     웬: 우린 늘 로터 설계, 거버너 펌웨어, 라인의 빠른 전환, 이 세 가지라고 했죠. 근데 이제 네 번째가 있는 것 같아요.
 
 113. SAM: And what's the fourth?
@@ -387,8 +387,8 @@
 124. LILY: Fifteen minutes is on time for Dad, it's basically early. Sit down, it's spaghetti, and don't say anything about the sauce.
     릴리: 15분이면 아빠한텐 정시야, 거의 일찍 온 거지. 앉아, 스파게티야. 소스에 대해선 아무 말도 하지 마.
 
-125. SAM: I love the sauce. And you know I paid your deposit to Purdue? Your mom made me do it online at a gas station in Illinois.
-    샘: 소스 좋아. 그리고 퍼듀 등록 보증금 냈어, 알지? 엄마가 일리노이 주유소에서 온라인으로 하라고 시켰거든.
+125. SAM: I love the sauce. And did you know I paid your deposit to Purdue? Your mom made me do it online at a gas station in Illinois.
+    샘: 소스 좋아. 그리고 퍼듀 등록 보증금 냈어, 알아? 엄마가 일리노이 주유소에서 온라인으로 하라고 시켰거든.
 
 126. ERIN: Because you'd forget otherwise. Orientation is June eleventh, and it's on the fridge calendar in red, circled twice.
     에린: 안 그러면 잊어버릴 테니까. 오리엔테이션은 6월 11일이고, 냉장고 달력에 빨간색으로 동그라미 두 번 쳐 놨어.
@@ -399,8 +399,8 @@
 128. ERIN: I'll believe it when I'm sitting on the dock.
     에린: 선착장에 앉아 있을 때 믿을게.
 
-129. LILY: Dad, your phone is buzzing with a Columbus number at ten o'clock, so don't answer.
-    릴리: 아빠, 폰 울려. 열 시에 콜럼버스 번호야. 받지 마.
+129. LILY: Dad, your phone's buzzing with a Columbus number. It's ten o'clock, so don't answer it.
+    릴리: 아빠, 폰 울려. 콜럼버스 번호야. 열 시니까 받지 마.
 
 130. SAM: I don't know this number.
     샘: 모르는 번호네.
@@ -417,8 +417,8 @@
 134. SAM: How did you get my number, Mr. Russo?
     샘: 제 번호는 어떻게 아셨어요, 루소 씨?
 
-135. TONY: It's Tony. A guy in Kettering who runs a little heating outfit says his nephew Darnell works for you. And I read the article this morning, "The motor you're allowed to fix," and I thought, that's my guy.
-    토니: 토니라고 해. 케터링에서 작은 난방 업체 하는 친구 조카 대넬이 당신 회사에서 일한대. 그리고 오늘 아침에 "고쳐도 되는 모터" 기사 읽고 생각했지. 이 사람이다.
+135. TONY: It's Tony. A guy in Kettering who runs a little heating outfit says his nephew Darnell works for you. And I read the article this morning, "The Motor You're Allowed to Fix," and I thought, that's my guy.
+    토니: 토니라고 해. 케터링에서 작은 난방 업체 하는 친구가 자기 조카 대넬이 당신 회사에서 일한대. 그리고 오늘 아침에 "고쳐도 되는 모터" 기사 읽고 생각했지. 이 사람이다.
 
 136. SAM: What's going on, Tony?
     샘: 무슨 일이에요, 토니?
@@ -432,7 +432,7 @@
 139. TONY: Smart lady. But then January came and the credit was gone, and now nobody's buying heat pumps. I've got thirty-one guys and a warehouse full of units, and the phone stopped ringing.
     토니: 똑똑한 부인이네. 근데 1월이 오니까 공제가 사라졌고, 이제 아무도 히트펌프를 안 사. 직원 서른한 명에 창고 가득 장비가 있는데 전화가 안 울려.
 
-140. SAM: I'm sorry, Tony, but I build motors, and I don't sell heat pumps.
+140. SAM: I'm sorry, Tony, but I build motors. I don't sell heat pumps.
     샘: 유감이에요, 토니. 근데 전 모터를 만들지, 히트펌프는 안 팔아요.
 
 141. TONY: I know, but listen. Half the heat pumps I put in can't be fixed by my guys. When the fan motor dies, the control board only lets the brand's warranty guy touch it, and he comes in three weeks, in July, with a family sweating.
@@ -450,7 +450,7 @@
 145. ERIN: That's not the Calloway face, it's the other face.
     에린: 그거 캘러웨이 얼굴 아니다. 다른 얼굴이야.
 
-146. TONY: So here's my question, and you can say no, but with nobody buying heat pumps, can you help?
+146. TONY: So here's my question, and you can say no. With nobody buying heat pumps, can you help me?
     토니: 그래서 질문인데, 거절해도 돼. 아무도 히트펌프를 안 사는데, 도와줄 수 있어?
 
 147. SAM: I don't know yet, Tony. But I'll come to Columbus and look.

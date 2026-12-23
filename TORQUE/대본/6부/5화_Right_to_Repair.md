@@ -297,8 +297,8 @@
 094. SAM: I'm just listening tonight, and I'm learning a lot.
     샘: 오늘은 그냥 듣는 중인데, 많이 배우고 있어요.
 
-095. LORNA: Good, because listening is rare. Most companies show up here with a slideshow.
-    로나: 좋네요. 듣는 건 드문 일이거든요. 회사들은 대부분 슬라이드 들고 와요.
+095. RUTH: Good, because listening is rare. Most companies show up here with a slideshow.
+    루스: 좋네요. 듣는 건 드문 일이거든요. 회사들은 대부분 슬라이드 들고 와요.
 
 096. LORNA: That's the end of my part, and now it's your turn. Who wants to tell a story? Tina, I know you've got one.
     로나: 제 얘기는 여기까지예요. 이제 여러분 차례예요. 누가 이야기해 볼래요? 티나, 하나 있는 거 알아요.
