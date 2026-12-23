@@ -4,10 +4,10 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 8부 14화 · 서사 기능: 쓸 수 있는 것과 쓸 수 없는 것
-> - 배경: 하트 빌딩 7층 회의실, 윤리위원회 상담(2034년 6월 12일 월 오전 10시) → Athena Diner 4번 부스, 대필 작가 인터뷰(6월 24일 토 오전 8시) → 포덤 로스쿨 빈 강의실, 빅토리아(7월 6일 목 오후 3시) → 31번가 로즈의 부엌(7월 9일 일 저녁 6시). 여름.
+> - 배경: 하트 빌딩 7층 회의실, 윤리위원회 상담(2034년 6월 12일 월 오전 10시) → Athena Diner 4번 부스, 대필 작가 인터뷰(6월 24일 토 오전 7시) → 포덤 로스쿨 빈 강의실, 빅토리아(7월 6일 목 오후 3시) → 31번가 로즈의 부엌(7월 9일 일 저녁 6시). 여름.
 > - 등장인물: Dan, Ben, June, Aisha, Tess Ambrose, Margaret Oduya(상원 윤리위원회 자문 변호사, 새 단역), Gideon Fairweather(대필 작가, 새 단역), Gus, Sam, Victoria Ashford, Rose, Zoe, Rebecca Stone(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "ghostwriter", "an advance", "royalties", "usual and customary", "prior approval", "attorney-client privilege survives", "on the record / off the record", "a blank page", "Say It Plain", "Who owns a story?"
+> - 이번 화의 핵심 표현: "ghostwriter", "an advance", "royalties", "usual and customary", "prior approval", "attorney-client privilege survives", "on the record / off the record", "a blank page", "Say It Plain", "straw donors"
 > - 복선/연결: 13화 테스·바인더 4번·"책 절반" · 1부 16·17화 확인서와 상자 · 7부 16화 빅토리아의 글 "I whispered 'don't.'" · 3화 휠런 · 10화 샘의 옥상 · 11화 조이의 로스쿨 두 곳 · 15화 후원자 스캔들
 
 ---
@@ -20,19 +20,19 @@
 002. DAN: Before, not after, is a family rule, or really a Queens rule.
     댄: 나중 말고 미리. 그게 우리 집 규칙이에요. 사실은 퀸즈 규칙이죠.
 
-003. ODUYA: I like Queens already. Here's the short version: senators can write books and be paid for them, but the contract needs our approval first.
-    오두야: 퀸즈가 벌써 마음에 드네요. 짧게 말씀드리면, 상원의원도 책을 쓰고 돈을 받을 수 있어요. 다만 계약은 먼저 저희 승인을 받아야 해요.
+003. ODUYA: I like Queens already. Here's the short version: senators can write books and be paid for them, but the contract needs our prior approval.
+    오두야: 퀸즈가 벌써 마음에 드네요. 짧게 말씀드리면, 상원의원도 책을 쓰고 돈을 받을 수 있어요. 다만 계약은 저희 사전 승인을 받아야 해요.
 
-004. TESS: Of course, because it's a standard forty-page contract with nothing unusual in it, except the number.
+004. TESS: Of course. It's a standard forty-page contract, and there's nothing unusual in it except the number.
     테스: 물론이죠. 40쪽짜리 표준 계약서예요. 특이한 건 없어요. 금액만 빼고요.
 
-005. ODUYA: The number is the unusual part, Ms. Ambrose. Royalties are fine, because they're a percentage of each book sold, so if people buy it you earn, and if they don't, you don't.
+005. ODUYA: The number is the unusual part, Ms. Ambrose. Royalties are fine, since they're a percentage of each book sold: if people buy it you earn, and if they don't, you don't.
     오두야: 금액이 바로 특이한 부분이에요, 앰브로즈 씨. 인세는 괜찮아요. 팔린 책마다 일정 비율을 받는 거니까요. 사람들이 사면 벌고, 안 사면 못 버는 거죠.
 
 006. DAN: And what about the advance, which is the big number?
     댄: 그럼 선금은요? 그게 큰 금액이잖아요.
 
-007. ODUYA: An advance is paid before the book exists, so a huge one can look like a gift.
+007. ODUYA: An advance is paid before the book exists, which is why a huge one can look like a gift.
     오두야: 선금은 책이 생기기도 전에 받는 돈이에요. 그래서 엄청난 선금은 선물처럼 보일 수 있어요.
 
 008. BEN: The rule says the terms have to be "usual and customary," sir, meaning the same deal any author of your kind would get, not a special deal because you vote on things.
@@ -68,16 +68,16 @@
 018. TESS: Senator, that's a lot of money to give away.
     테스: 의원님, 그건 내주기엔 너무 큰돈이에요.
 
-019. DAN: It's money I don't have yet, so it's easy to give away, and you can ask any senator.
+019. DAN: It's money I don't have yet, which makes it easy to give away. Ask any senator.
     댄: 아직 없는 돈이에요. 그러니 내주기 쉽죠. 아무 상원의원한테나 물어보세요.
 
 020. ODUYA: That I can approve in an afternoon. Senator, in eleven years I've seen one other senator do that, and she was eighty, so she didn't need it.
     오두야: 그건 오후 한나절이면 승인해 드릴 수 있어요. 의원님, 11년 동안 그렇게 한 상원의원을 딱 한 명 봤는데, 여든 살이라 돈이 필요 없는 분이었어요.
 
-021. JUNE: Okay, so here's the headline: "Senator Turns Down Millions for Memoir." I'm not posting it, but someone will, so I'll just be ready.
-    준: 자, 헤드라인은 이거예요. "상원의원, 회고록 수백만 달러 거절." 전 안 올려요. 근데 누가 올릴 거예요. 전 그냥 대비할게요.
+021. JUNE: Okay, so here's the headline: "Senator Turns Down Millions for Memoir." I'm not posting it, but someone will, and I'll be ready.
+    준: 자, 헤드라인은 이거예요. "상원의원, 회고록 수백만 달러 거절." 전 안 올려요. 근데 누가 올릴 거예요. 전 대비하고 있을게요.
 
-022. TESS: Fine, no advance, but the publisher wants a ghostwriter, because senators don't have time.
+022. TESS: Fine, no advance. But the publisher wants a ghostwriter, since senators don't have time.
     테스: 좋아요, 선금은 없는 걸로 하죠. 그런데 출판사가 대필 작가를 원해요. 상원의원들은 시간이 없으니까요.
 
 023. DAN: A ghostwriter is someone who writes it while I put my name on it.
@@ -89,7 +89,7 @@
 025. GIDEON: Senator, I'm Gideon Fairweather, and thank you for meeting at seven a.m. in a diner in Queens. This is very authentic, and my readers will love it.
     기디언: 상원의원님, 기디언 페어웨더입니다. 아침 일곱 시에 퀸즈 다이너에서 만나 주셔서 감사합니다. 아주 진정성 있네요. 독자들이 좋아할 거예요.
 
-026. GUS: Authentic, he said! Senator, what does he want, coffee or tea, because he looks like tea.
+026. GUS: Authentic, he says! Senator, what does he want, coffee or tea? He looks like a tea man.
     거스: 진정성이래! 상원의원님, 이 사람 뭐 줄까요? 커피, 아니면 차? 차 마실 얼굴인데.
 
 027. GIDEON: I'll have an oat milk latte, if you have one.
@@ -98,14 +98,14 @@
 028. GUS: We have coffee, and it's terrible, so you'll have the coffee.
     거스: 우린 커피 있어요. 끔찍해요. 커피 드세요.
 
-029. GIDEON: I'll have the coffee, okay. Senator, I've read every article and every speech, so I'm going to tell you what this book needs, and then you tell me if I'm wrong.
+029. GIDEON: I'll have the coffee, okay. Senator, I've read every article and every speech. I'm going to tell you what this book needs, and you tell me if I'm wrong.
     기디언: 커피로 할게요, 네. 상원의원님, 기사랑 연설은 전부 읽었습니다. 이 책에 뭐가 필요한지 말씀드릴 테니, 틀렸으면 말씀해 주세요.
 
 030. DAN: Go ahead.
     댄: 말해 봐요.
 
 031. GIDEON: Chapter one is the Castellan memo, and what Holloway said on the forty-seventh floor.
-    기디언: 1장은 캐스텔란 메모예요. 47층에서 홀러웨이가 한 말이요.
+    기디언: 1장은 캐슬런 메모예요. 47층에서 홀러웨이가 한 말이요.
 
 032. DAN: I can't write that.
     댄: 그건 못 써요.
@@ -119,16 +119,16 @@
 035. GIDEON: Even though he's the bad guy in your whole story?
     기디언: 의원님 이야기 전체에서 그 사람이 악당인데도요?
 
-036. DAN: Especially then, because everybody gets a lawyer, and that's the whole system. A man named Howard taught me that, and I hated it, but he was right.
+036. DAN: Especially then. Everybody gets a lawyer; that's the whole system. A man named Howard taught me that, and I hated it, but he was right.
     댄: 그럴수록 더요. 누구에게나 변호사는 있어요. 그게 제도 전부예요. 하워드라는 사람이 가르쳐 줬죠. 그땐 싫었지만, 그 사람이 옳았어요.
 
-037. GIDEON: Okay, chapter one is a problem, so let's move on to your son, the roof, and the suspension. Readers love a family crisis, because it makes a senator human.
+037. GIDEON: Okay, chapter one is a problem. Let's move on to your son, the roof, and the suspension. Readers love a family crisis, which makes a senator human.
     기디언: 좋아요, 1장은 문제가 있네요. 넘어가죠. 아드님, 옥상, 정학이요. 독자들은 가족 위기를 좋아해요. 상원의원을 인간적으로 보이게 하거든요.
 
 038. DAN: That's Sam's story, not mine.
     댄: 그건 샘 이야기예요. 제 게 아니라.
 
-039. GIDEON: You were there as the father who forgot the form, so that's your story too.
+039. GIDEON: You were there, as the father who forgot the form. That makes it your story too.
     기디언: 의원님은 서류를 잊은 아버지로 거기 계셨잖아요. 그러니 의원님 이야기이기도 하죠.
 
 040. SAM: He's right that it's your story too, but I'm in it, so I get a vote.
@@ -137,10 +137,10 @@
 041. DAN: Sam, how long have you been sitting in the next booth?
     댄: 샘, 옆 칸에 언제부터 앉아 있었어?
 
-042. SAM: I've been here since six-thirty, because Gus gives me free pancakes if I clear tables, badly.
+042. SAM: Since six-thirty. Gus gives me free pancakes if I clear tables, badly.
     샘: 여섯 시 반부터. 테이블 치우면 거스 아저씨가 팬케이크 공짜로 줘. 엉망으로 치우긴 하지만.
 
-043. GUS: Very badly, because he's a terrible busboy, and I love him.
+043. GUS: Very badly, since he's a terrible busboy, and I love him.
     거스: 엄청 엉망이지. 최악의 테이블 정리 담당이야. 근데 사랑스러워.
 
 044. GIDEON: Hi, Sam. Would you be comfortable if your father wrote about the roof?
@@ -155,37 +155,37 @@
 047. SAM: Because then it's a chapter. Right now it's a thing that happened to me, but when it's a chapter, strangers on the subway get to have opinions about it.
     샘: 그럼 한 장이 되잖아요. 지금은 저한테 일어난 일이에요. 근데 한 장이 되면 지하철에서 모르는 사람들이 그걸로 의견을 갖게 돼요.
 
-048. SAM: The roof is white now, because the school painted it in June, and it's fourteen degrees cooler. That's the only part I want in a book, and it's my book, someday.
+048. SAM: The roof is white now; the school painted it in June, and it's fourteen degrees cooler. That's the only part I want in a book, and it's my book, someday.
     샘: 옥상은 이제 하얘요. 학교가 6월에 칠했어요. 14도 더 시원해요. 책에 넣고 싶은 건 그 부분뿐이에요. 그리고 그건 제 책이에요. 언젠가는요.
 
 049. DAN: Sam decides about Sam.
     댄: 샘 일은 샘이 정하는 거예요.
 
-050. GIDEON: Okay, no roof. Then your wife, the ER, the patients, and the man by the ice machine, because she testified, and it's public.
-    기디언: 알겠습니다, 옥상은 빼죠. 그럼 부인 얘기요. 응급실, 환자들, 제빙기 옆 그 남자요. 증언하셨으니 공개된 거잖아요.
+050. GIDEON: Okay, no roof. Then your wife: the ER, the patients, and the man by the ice machine. Her testimony is public.
+    기디언: 알겠습니다, 옥상은 빼죠. 그럼 부인 얘기요. 응급실, 환자들, 제빙기 옆 그 남자요. 증언은 공개된 거잖아요.
 
 051. DAN: She asked him first, in the hallway, but I didn't. It's her story to tell, not mine, and her patients' stories aren't anybody's.
     댄: 아내는 복도에서 그분한테 먼저 물어봤어요. 전 안 물었고요. 그건 아내가 할 이야기예요. 제 게 아니라요. 그리고 아내 환자들의 이야기는 누구의 것도 아니에요.
 
-052. GIDEON: Then let's do Geneva and the quiet senator, so tell us what happened in the room.
+052. GIDEON: Then let's do Geneva and the quiet senator. Tell us what happened in the room.
     기디언: 그럼 제네바와 조용한 상원의원 얘기로 가죠. 그 방에서 무슨 일이 있었는지 말씀해 주세요.
 
 053. DAN: I can't, maybe not for twenty years. My father said some things you do so you don't have to talk about them.
     댄: 못 해요. 어쩌면 20년 동안은요. 아버지가 그랬어요. 어떤 일은 말할 필요 없으려고 하는 거라고요.
 
-054. GIDEON: No Castellan meeting, no son, no wife, and no Geneva, so what's left, Senator?
-    기디언: 캐스텔란 회의도, 아드님도, 부인도, 제네바도 안 된다면, 뭐가 남습니까, 상원의원님?
+054. GIDEON: No Castellan meeting, no son, no wife, and no Geneva. What's left, Senator?
+    기디언: 캐슬런 회의도, 아드님도, 부인도, 제네바도 안 된다면, 뭐가 남습니까, 상원의원님?
 
 055. DAN: My father's bus is left, the Q69, for twenty-six years, and my mother's kitchen, and a diner that opened in 1971. There's also a man named Eli who taught me to read the whole file.
     댄: 아버지 버스가 남죠. 26년 동안 몬 Q69요. 어머니 부엌, 1971년에 문 연 다이너도요. 그리고 파일을 끝까지 읽으라고 가르쳐 준 일라이라는 사람도 있고요.
 
-056. GIDEON: With respect, Senator, that's not a book, that's a bus schedule.
+056. GIDEON: With respect, Senator, that's not a book. That's a bus schedule.
     기디언: 외람되지만 의원님, 그건 책이 아니라 버스 시간표예요.
 
-057. GUS: Hey, watch it, because the Q69 schedule is a beautiful document, and John Reardon could recite it.
+057. GUS: Hey, watch it. The Q69 schedule is a beautiful document, and John Reardon could recite it.
     거스: 어이, 말조심해. Q69 시간표는 아름다운 문서야. 존 레이든은 그걸 줄줄 외웠어.
 
-058. GIDEON: Honestly, I can't write their book from what you're allowed to say.
+058. GIDEON: Honestly, I can't write the book they want from what you're allowed to say.
     기디언: 솔직히, 의원님이 말해도 되는 것만으로는 출판사가 원하는 책을 못 씁니다.
 
 059. DAN: Then I'll write it myself.
@@ -200,32 +200,32 @@
 062. GIDEON: That will take you years, Senator, maybe many years.
     기디언: 그럼 몇 년은 걸리실 텐데요, 의원님. 어쩌면 아주 여러 해요.
 
-063. DAN: Everything good takes years. A bill took me seven, and a man named Eli took sixteen to get out, so I can take a few years for a book.
+063. DAN: Everything good takes years. A bill took me seven, and a man named Eli took sixteen to get out. I can give a book a few years.
     댄: 좋은 건 다 몇 년 걸려요. 법안 하나에 7년 걸렸고, 일라이라는 사람은 나오는 데 16년 걸렸어요. 책 한 권에 몇 년쯤은 쓸 수 있죠.
 
 064. GIDEON: Good luck, Senator, and I mean it. The coffee was terrible.
     기디언: 행운을 빕니다, 의원님. 진심이에요. 커피는 끔찍했어요.
 
-065. GUS: Thank you, so sit down and have another cup, because you're not done being honest.
+065. GUS: Thank you. Now sit down and have another cup. You're not done being honest.
     거스: 고마워요. 앉아서 한 잔 더 해요. 아직 솔직함이 덜 끝났으니까.
 
-066. VICTORIA: You're writing a book, I heard, because everybody heard. Am I in it?
+066. VICTORIA: I hear you're writing a book, and everybody's heard. Am I in it?
     빅토리아: 책 쓴다며. 들었어. 다들 들었지. 나도 나와?
 
-067. DAN: That's why I'm here, because I wanted to ask you first, before, not after.
+067. DAN: That's why I'm here. I wanted to ask you first, before, not after.
     댄: 그래서 온 거야. 먼저 물어보고 싶었어. 나중 말고 미리.
 
-068. VICTORIA: That's Dee Washington's line, and everyone uses it now, so it's become a cliché. She'd be furious.
+068. VICTORIA: That's Dee Washington's line, and everyone uses it now, which makes it a cliché. She'd be furious.
     빅토리아: 그거 디 워싱턴 대사잖아. 이제 다들 써서 진부해졌어. 그분이 알면 펄펄 뛸걸.
 
-069. DAN: She's seventy-nine, and she's still furious about 1994, because she has a list.
-    댄: 그분 일흔아홉이야. 아직도 1994년 일로 화나 있어. 명단도 있다니까.
+069. DAN: She's seventy-nine and still furious about 1994. She keeps a list.
+    댄: 그분 일흔아홉인데 아직도 1994년 일로 화나 있어. 명단도 있다니까.
 
 070. VICTORIA: So what exactly would you write about me, Dan?
     빅토리아: 그래서 나에 대해 정확히 뭐라고 쓸 건데, 댄?
 
 071. DAN: I'd write that you were my rival at Whitmore Crane, and that you warned me about Castellan at a partner dinner. I'd write that you went to Castellan, and that you came back, sort of.
-    댄: 휘트모어 크레인에서 내 라이벌이었다고. 파트너 저녁 자리에서 캐스텔란에 대해 경고해 줬다고. 캐스텔란으로 갔다가, 돌아왔다고. 어느 정도는.
+    댄: 휘트모어 크레인에서 내 라이벌이었다고. 파트너 저녁 자리에서 캐슬런에 대해 경고해 줬다고. 캐슬런으로 갔다가, 돌아왔다고. 어느 정도는.
 
 072. VICTORIA: "Sort of" is generous.
     빅토리아: "어느 정도는"이라니, 후하네.
@@ -233,8 +233,8 @@
 073. DAN: And I'd want to write the whisper from your article, "The bravest thing I ever did in a courtroom was whisper 'don't,'" but only if you say yes.
     댄: 그리고 네 기사에 나온 그 속삭임도 쓰고 싶어. "법정에서 내가 한 가장 용감한 일은 '하지 마'라고 속삭인 것이었다." 네가 허락해야만.
 
-074. VICTORIA: You read it, so Zoe must have told you.
-    빅토리아: 그거 읽었구나. 조이가 말해 줬겠네.
+074. VICTORIA: You read it? Zoe must have told you about it.
+    빅토리아: 그거 읽었어? 조이가 말해 줬겠네.
 
 075. DAN: Zoe made me read it twice in the car, in Rochester.
     댄: 조이가 로체스터에서 차 안에서 두 번이나 읽게 했어.
@@ -248,10 +248,10 @@
 078. VICTORIA: People like to quote the first half of things, Dan, because the first half is always flattering. The second half is where the truth lives.
     빅토리아: 사람들은 앞부분만 인용하길 좋아해, 댄. 앞부분은 늘 듣기 좋거든. 진실은 뒷부분에 살아.
 
-079. DAN: That's a good line, so can I use that too?
+079. DAN: That's a good line. Can I use that one too?
     댄: 그거 좋은 말이다. 그것도 써도 돼?
 
-080. VICTORIA: No, that one's mine, because I'm writing a book too. Don't look so surprised, because evidence law professors have feelings, mostly about hearsay.
+080. VICTORIA: No, that one's mine. I'm writing a book too. Don't look so surprised; evidence professors have feelings, mostly about hearsay.
     빅토리아: 안 돼. 그건 내 거야. 나도 책 쓰거든. 그렇게 놀란 표정 짓지 마. 증거법 교수도 감정이 있어. 주로 전문증거에 대해서지만.
 
 081. DAN: So what's your book about, if I'm not in it?
@@ -263,28 +263,28 @@
 083. DAN: But I said it late, Victoria, years too late.
     댄: 근데 난 늦게 말했어, 빅토리아. 몇 년이나 늦게.
 
-084. VICTORIA: Late is still said, Dan, because most never say it at all, so you're in my epilogue.
-    빅토리아: 늦어도 말한 건 말한 거야, 댄. 대부분은 아예 안 하거든. 넌 내 에필로그에 나와.
+084. VICTORIA: Late is still said, Dan. Most people never say it at all, which is why you're in my epilogue.
+    빅토리아: 늦어도 말한 건 말한 거야, 댄. 대부분은 아예 안 하거든. 그래서 넌 내 에필로그에 나와.
 
 085. DAN: Your halo is showing, Victoria.
     댄: 후광 보인다, 빅토리아.
 
-086. VICTORIA: Don't you dare steal my line. Get out, because I have twenty-two summer exams to grade, and one student wrote "hearsay" forty times this year, which is progress.
+086. VICTORIA: Don't you dare steal my line. Get out. I have twenty-two summer exams to grade, and one student wrote "hearsay" forty times this year, which is progress.
     빅토리아: 감히 내 대사를 훔쳐? 나가. 여름 학기 시험지 스물두 개 채점해야 돼. 한 학생은 올해 "전문증거"를 마흔 번 썼어. 발전이지.
 
-087. ROSE: Sit and eat first, then you read me the chapter, and then we fight, because that's the order.
+087. ROSE: Sit and eat first. Then you read me the chapter, and then we fight. That's the order.
     로즈: 앉아서 먼저 먹어. 그다음에 그 장 읽어 줘. 싸움은 그다음이야. 그게 순서야.
 
 088. DAN: It's on the yellow pad, Ma, chapter one, in my handwriting, so you'll hate it.
     댄: 노란 패드에 있어, 엄마. 1장. 내 글씨로. 싫어할 거야.
 
-089. ROSE: I've hated your handwriting since 1990, so read it slowly, out loud, with mistakes, like your father read the Daily News.
+089. ROSE: I've hated your handwriting since 1990. Read it slowly, out loud, with mistakes, the way your father read the Daily News.
     로즈: 네 글씨는 1990년부터 싫었어. 읽어. 천천히. 네 아버지가 데일리 뉴스 읽던 것처럼. 소리 내서, 틀려 가면서.
 
 090. DAN: "My father drove the Q69 for twenty-six years. In 1980, during the transit strike, he stood on a milk crate outside the depot and gave a speech."
-    댄: "아버지는 26년 동안 Q69를 모셨다. 1980년 교통 파업 때, 아버지는 차고지 앞 우유 상자 위에 올라서서 연설을 했다."
+    댄: "아버지는 26년 동안 Q69를 몰았다. 1980년 교통 파업 때, 아버지는 차고지 앞 우유 상자 위에 올라서서 연설을 했다."
 
-091. ROSE: Stop, because that's wrong.
+091. ROSE: Stop right there, because that's wrong.
     로즈: 멈춰. 틀렸어.
 
 092. DAN: It's wrong? But Mr. Stathis told me in 2026 that it was a milk crate.
@@ -293,7 +293,7 @@
 093. ROSE: Stathis was eighty-one in 2026, and he was standing in the back in 1980, where he couldn't see over anybody. It was a bread crate from the Greek bakery on Ditmars, and it said "Stavros" on the side.
     로즈: 스타티스는 2026년에 여든한 살이었어. 1980년엔 뒤에 서 있어서 아무것도 안 보였지. 그건 빵 상자였어. 디트마스의 그리스 빵집 거. 옆에 "스타브로스"라고 쓰여 있었어.
 
-094. DAN: A bread crate, when for fifty years everybody's said milk crate?
+094. DAN: A bread crate? For fifty years everybody's said milk crate.
     댄: 빵 상자? 50년 동안 다들 우유 상자라고 했는데?
 
 095. ROSE: Everybody says a lot of things, but I was there, in the front, at twenty-six years old.
@@ -302,8 +302,8 @@
 096. DAN: Ma, where was I? I always pictured myself on his shoulders.
     댄: 엄마, 그때 난 어디 있었어? 난 늘 아버지 어깨 위에 있었다고 생각했는데.
 
-097. ROSE: You weren't there, Danny, because you weren't born. You came in 1984 and Kevin in 1987, so it was just me and your father.
-    로즈: 넌 거기 없었어, 대니. 태어나지도 않았거든. 넌 1984년, 케빈은 1987년에 태어났어. 나랑 네 아버지뿐이었지.
+097. ROSE: You weren't there, Danny. You weren't even born yet. You came in 1984, and Kevin in 1987, so it was just me and your father.
+    로즈: 넌 거기 없었어, 대니. 태어나지도 않았어. 넌 1984년, 케빈은 1987년에 태어났어. 나랑 네 아버지뿐이었지.
 
 098. DAN: I always thought I actually remembered it, Ma.
     댄: 엄마, 난 그걸 진짜 기억한다고 늘 생각했어.
@@ -312,7 +312,7 @@
     로즈: 넌 이야기를 기억하는 거야. 그날이 아니라. 책이란 게 그런 거야, 대니. 거기 없었다고 써. 사람들은 자기가 거기 없었다고 말하는 남자를 믿어.
 
 100. DAN: Ma, what about the things I can't write, like Castellan, Sam, and Geneva? Half the book is missing.
-    댄: 엄마, 못 쓰는 것들은? 캐스텔란, 샘, 제네바. 책 절반이 빠져.
+    댄: 엄마, 못 쓰는 것들은? 캐슬런, 샘, 제네바. 책 절반이 빠져.
 
 101. ROSE: Then leave one blank page in the middle with nothing on it. At the bottom, write, "Some things you do so you don't have to talk about them."
     로즈: 그럼 빈 페이지를 남겨. 한가운데 한 장. 아무것도 안 쓰고. 맨 밑에 이렇게 써. "어떤 일은 말할 필요 없으려고 하는 것이다."
@@ -320,10 +320,10 @@
 102. DAN: A blank page.
     댄: 빈 페이지라.
 
-103. ROSE: Your father would like that, a page that says nothing and means it. People will understand, because people always understand a blank page better than a lie.
+103. ROSE: Your father would like that, a page that says nothing and means it. People will understand. They always understand a blank page better than a lie.
     로즈: 네 아버지라면 좋아했을 거야. 아무 말도 안 하면서 진심인 페이지. 사람들은 이해할 거야. 거짓말보다 빈 페이지를 늘 더 잘 이해하거든.
 
-104. ZOE: Hi, sorry I'm late, because the N train was late. Grandma, I brought the bread from Stavros, which is still there.
+104. ZOE: Hi, sorry I'm late. The N train was late. Grandma, I brought bread from Stavros, which is still there.
     조이: 안녕, 늦어서 미안. N선이 늦었어. 할머니, 스타브로스에서 빵 사 왔어. 아직 거기 있더라.
 
 105. ROSE: Stavros's grandson runs it now, and the bread is worse, but I still buy it.
@@ -344,13 +344,13 @@
 110. DAN: And what did you decide, Zoe?
     댄: 그래서 뭘로 정했어, 조이?
 
-111. ZOE: And I'm coming home to Queens, because I start in August. I'll live with Grandma for the first year, if she'll have me.
-    조이: 그래서 퀸즈로 돌아와. 8월에 시작해. 첫해엔 할머니랑 살 거야. 할머니가 받아 주시면.
+111. ZOE: CUNY. I'm coming home to Queens, and I start in August. I'll live with Grandma for the first year, if she'll have me.
+    조이: CUNY. 퀸즈로 돌아와. 8월에 시작해. 첫해엔 할머니랑 살 거야. 할머니가 받아 주시면.
 
-112. ROSE: If I'll have you? Listen to her, because of course I'll have you. You get the back room, but the roof still leaks, since 1997, so bring a bucket.
-    로즈: 받아 주면이라니? 얘 말하는 것 좀 봐. 당연히 받아 주지. 뒷방 써. 근데 지붕이 아직 새. 1997년부터. 양동이 가져와.
+112. ROSE: If I'll have you? Listen to her. Of course I'll have you. You get the back room, but the roof's been leaking since 1997, so bring a bucket.
+    로즈: 받아 주면이라니? 얘 말하는 것 좀 봐. 당연히 받아 주지. 뒷방 써. 근데 지붕이 1997년부터 새. 양동이 가져와.
 
-113. ZOE: I know about the bucket, because I've known about it since I was five.
+113. ZOE: I know about the bucket. I've known about it since I was five.
     조이: 양동이 얘기 알아. 다섯 살 때부터 알았어.
 
 114. DAN: Why CUNY, when Michigan is a great school, higher ranked, and you loved Ann Arbor?
@@ -368,7 +368,7 @@
 118. DAN: Zoe, I'm proud of you.
     댄: 조이, 네가 자랑스럽다.
 
-119. ZOE: Don't make it weird, because that's Sam's rule. Also, I have a question for your book: am I in it?
+119. ZOE: Don't make it weird. That's Sam's rule. Also, I have a question for your book: am I in it?
     조이: 이상하게 만들지 마. 샘의 규칙이야. 그리고 아빠 책에 대해 질문 하나. 나도 나와?
 
 120. DAN: Only if you say yes. Sam said no, Victoria said yes to both sentences, and your grandmother said a bread crate.
@@ -380,7 +380,7 @@
 122. DAN: That's the worst moment of my 2026.
     댄: 그게 내 2026년 최악의 순간인데.
 
-123. ZOE: That's why it goes in, because Victoria's right that the second half is where the truth lives. She told me that too, in Rochester, in the rain.
+123. ZOE: That's why it goes in. Victoria's right that the second half is where the truth lives, and she told me that too, in Rochester, in the rain.
     조이: 그러니까 넣는 거야. 빅토리아 말이 맞아. 진실은 뒷부분에 살아. 나한테도 그 말 해 줬어. 로체스터에서, 빗속에서.
 
 124. ROSE: Everybody's telling everybody everything, but in my day a family kept things in the kitchen.
@@ -389,43 +389,43 @@
 125. ZOE: Grandma, you just told him about the bread crate, and that he wasn't at the strike, which is the most you've told him in forty years.
     조이: 할머니, 방금 아빠한테 빵 상자 얘기랑 파업 때 없었다는 얘기 다 했잖아. 40년 동안 해 준 얘기 중에 제일 많은 거야.
 
-126. ROSE: That's for the book, and the book is different, because the book is for after.
+126. ROSE: That's for the book, and the book is different. The book is for after.
     로즈: 그건 책을 위한 거야. 책은 달라. 책은 그 후를 위한 거니까.
 
 127. DAN: After what, Ma?
     댄: 그 후라니, 엄마?
 
-128. ROSE: After me, because somebody has to remember the bread crate, and Kevin wasn't even born. Eat, because your food's getting cold.
-    로즈: 나 죽은 후. 누군가는 빵 상자를 기억해야지. 케빈은 태어나지도 않았고. 먹어. 음식 식는다.
+128. ROSE: After me. Somebody has to remember the bread crate, and Kevin wasn't even born. Eat, before your food gets cold.
+    로즈: 나 죽은 후. 누군가는 빵 상자를 기억해야지. 케빈은 태어나지도 않았고. 먹어. 음식 식기 전에.
 
 129. DAN: Ma.
     댄: 엄마.
 
-130. ROSE: Don't "Ma" me, because I'm eighty in December, and I'm allowed to say "after me" once a year. That was this year's, so eat.
+130. ROSE: Don't "Ma" me. I'll be eighty in December, and I'm allowed to say "after me" once a year. That was this year's, so eat.
     로즈: "엄마"라고 하지 마. 12월이면 여든이야. 1년에 한 번은 "나 죽은 후"라고 말해도 돼. 그게 올해 몫이야. 먹어.
 
 131. ZOE: Grandma's turning eighty in December? What day in December?
     조이: 할머니 12월에 여든이야? 12월 며칠?
 
-132. ROSE: It's December third, which is a Sunday this year, because I checked, and your father checked too. He's already called Gus.
-    로즈: 12월 3일. 올해는 일요일이야. 내가 확인했어. 네 아빠도 확인했고. 벌써 거스한테 전화했어.
+132. ROSE: It's December third, which is a Sunday this year. I checked, and so did your father, and he's already talked to Gus.
+    로즈: 12월 3일. 올해는 일요일이야. 내가 확인했어. 네 아빠도 확인했고. 벌써 거스랑 얘기했대.
 
 133. DAN: But I haven't called Gus about anything yet, Ma.
     댄: 근데 엄마, 난 아직 거스한테 아무 전화도 안 했는데.
 
-134. ROSE: Gus called you, which is the same thing, because Gus has been planning since March. He wants a cake, and I said no cake, so he's getting a cake.
-    로즈: 거스가 너한테 전화했잖아. 똑같은 거야. 거스는 3월부터 준비 중이야. 케이크를 하고 싶대. 내가 케이크는 안 된다고 했으니, 케이크를 할 거야.
+134. ROSE: Gus called you, and that's the same thing. Gus has been planning since March. He wants a cake, and I said no cake, so he's getting a cake.
+    로즈: 거스가 너한테 전화했잖아. 그게 그거야. 거스는 3월부터 준비 중이야. 케이크를 하고 싶대. 내가 케이크는 안 된다고 했으니, 케이크를 할 거야.
 
-135. AISHA: Dan, sorry, because I know it's Sunday, and that's Elena's rule. But Rebecca Stone is on the phone, and she said it can't wait until Monday.
+135. AISHA: Dan, sorry. I know it's Sunday, and that's Elena's rule. But Rebecca Stone is on the phone, and she said it can't wait until Monday.
     아이샤: 댄, 죄송해요. 일요일인 거 알아요. 엘레나 규칙이죠. 근데 레베카 스톤이 전화했어요. 월요일까지 못 기다린대요.
 
 136. ROSE: On Sunday, in my kitchen? Give me the phone, and I'll tell her.
     로즈: 일요일에? 내 부엌에서? 전화 줘 봐. 내가 말할게.
 
-137. DAN: Ma, no, because Rebecca doesn't call on Sundays, so if she's calling, it's bad. Rebecca, it's Sunday.
-    댄: 엄마, 안 돼. 레베카는 일요일엔 전화 안 해. 전화한다는 건 안 좋은 일이야. 레베카, 일요일이에요.
+137. DAN: Ma, no. Rebecca doesn't call on Sundays, which means this is bad. Rebecca, you know it's Sunday.
+    댄: 엄마, 안 돼. 레베카는 일요일엔 전화 안 해. 전화한다는 건 안 좋은 일이야. 레베카, 일요일인 거 알죠.
 
-138. REBECCA: I know, and I'm sorry, but I'm calling before, not after, because I'm publishing on Tuesday and you need to know first. Is this on the record, Senator?
+138. REBECCA: I know, and I'm sorry, but I'm calling before, not after. I'm publishing on Tuesday, and you need to know first. Is this on the record, Senator?
     레베카: 알아요. 죄송해요. 나중 말고 미리 전화드리는 거예요. 화요일에 기사 내요. 먼저 아셔야 해요. 공식 발언으로 해도 될까요, 의원님?
 
 139. DAN: Tell me everything first, and then I'll decide.
@@ -440,7 +440,7 @@
 142. REBECCA: In 2032, during your Senate race, forty-one people gave your campaign the maximum of thirty-nine hundred each. They all work for companies that Ames represents.
     레베카: 2032년 의원님 상원 선거 때, 41명이 각자 최고 한도인 3,900달러씩 후원했어요. 다들 에임스가 대리하는 회사 직원들이에요.
 
-143. DAN: That's legal, because employees can give.
+143. DAN: That's legal, since employees are allowed to give.
     댄: 그건 합법이에요. 직원들도 후원할 수 있어요.
 
 144. REBECCA: It's legal if it's their money, but I have bank records for nine of them. Their companies paid them back within a week, every dollar, with checks signed by Ames Strategies.
@@ -458,7 +458,7 @@
 148. REBECCA: I believe you, but I have to ask anyway, and I have to publish anyway, on Tuesday, on the front page. I'm sorry, but it's the second half of a story, and the truth lives there.
     레베카: 믿어요. 그래도 물어야 했어요. 그리고 그래도 내야 해요. 화요일, 1면에요. 죄송해요. 이야기의 뒷부분이에요. 진실은 거기 살죠.
 
-149. ROSE: What did she say? I've seen that face, because your father had that face in 1980, before the bread crate.
+149. ROSE: What did she say? I've seen that face before. Your father had it in 1980, before the bread crate.
     로즈: 뭐래? 그 표정 본 적 있어. 네 아버지가 1980년에 그 표정이었어. 빵 상자 올라가기 전에.
 
 150. DAN: Let me say it plain. I turned down millions for a book and wrote one true chapter about a bread crate. And somebody put a hundred sixty thousand dollars in my campaign that wasn't theirs.
