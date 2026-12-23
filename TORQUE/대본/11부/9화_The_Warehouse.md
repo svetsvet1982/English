@@ -63,7 +63,7 @@
 016. OSCAR: Can I take that one? Rosa, the way we see it, robots don't replace people, they augment people. They take the dull, dirty, and dangerous work, so humans can focus on higher-value tasks.
     오스카: 제가 답해도 될까요? 로사, 저희가 보기엔 로봇은 사람을 대체하지 않고 보강해요. 지루하고 더럽고 위험한 일을 맡아서, 사람이 더 가치 있는 일에 집중하게 하는 거예요.
 
-017. ROSA: What does "higher-value tasks" mean, and which tasks, in this building?
+017. ROSA: What does "higher-value tasks" mean? Which tasks, in this building?
     로사: "더 가치 있는 일"이 뭔데요? 이 건물에서 어떤 일이요?
 
 018. OSCAR: Well, things like supervising the robots, maintenance, and exception handling.
@@ -85,7 +85,7 @@
     크레이그: 샘, 혹시 우리—
 
 024. SAM: She asked me, Craig. I'm answering her.
-    샘: 저분이 나한테 물었으니까, 크레이그, 난 저분한테 답하는 거예요.
+    샘: 로사가 나한테 물었잖아요, 크레이그. 난 로사한테 답하는 거예요.
 
 025. ROSA: Thank you. That's the first true thing anybody has said about this robot since March.
     로사: 고마워요. 3월 이후로 이 로봇에 대해 누가 한 말 중에 처음으로 진짜인 말이에요.
@@ -105,7 +105,7 @@
 030. CRAIG: He visited in 2024, Shirley, and he toured the whole building.
     크레이그: 2024년에 오셔서 건물 전체를 둘러보셨잖아요, 셜리.
 
-031. SHIRLEY: For forty minutes, when he ate a granola bar and left.
+031. SHIRLEY: For forty minutes, and he ate a granola bar and left.
     셜리: 40분 동안. 그래놀라 바 하나 먹고 갔지.
 
 032. EARL: Can I ask Rosa something? I'm Earl, and I run the floor in Dayton.
@@ -133,7 +133,7 @@
     셜리: "안전한 하루 보내요"를 무슨 선택인 것처럼 말하네.
 
 040. WEN: Sometimes it is, but usually it's a design.
-    웬: 가끔은 선택이에요. 근데 보통은 설계고요.
+    웬: 가끔은 선택이에요. 근데 보통은 설계의 문제예요.
 
 041. ROSA: Okay, this is aisle fourteen, with pet food, cat litter, bottled water, and laundry soap. It's the heavy aisle, and nobody wants fourteen, but I asked for it in 2013.
     로사: 자, 여기가 사료, 고양이 모래, 생수, 세탁 세제 있는 14번 통로예요. 무거운 통로라 아무도 안 원하는데, 전 2013년에 자원했어요.
@@ -147,8 +147,8 @@
 044. EARL: Kids are expensive. Mine had braces too, both of them.
     얼: 애들은 돈 들지. 우리 애들도 둘 다 교정했어요.
 
-045. ROSA: Kids are a second mortgage with feelings. Okay, the scanner beeps, I read the order, I pull the case, and I put it on the cart, and the target is a hundred and thirty-five cases an hour.
-    로사: 애들은 감정 있는 두 번째 주택 대출이에요. 자, 스캐너가 삑 하면 주문 보고, 상자 꺼내서, 카트에 올리는데, 목표는 시간당 135상자예요.
+045. ROSA: Kids are a second mortgage with feelings. Okay, the scanner beeps, I read the order, I pull the case, and I put it on the cart. The target is a hundred and thirty-five cases an hour.
+    로사: 애들은 감정 있는 두 번째 주택 대출이에요. 자, 스캐너가 삑 하면 주문 보고, 상자 꺼내서, 카트에 올려요. 목표는 시간당 135상자예요.
 
 046. EARL: A hundred thirty-five an hour is one every twenty-six seconds.
     얼: 시간당 135개면 26초에 하나네.
@@ -165,7 +165,7 @@
 050. LILY: Mr. Kowalski, I'm logging Gus Two's data at the other end of the aisle, and he just picked his first case of water, which took him fifty-one seconds.
     릴리: 코왈스키 씨, 통로 반대쪽 끝에서 거스 2호 데이터를 기록하고 있는데, 방금 첫 생수 상자를 꺼냈어요. 51초 걸렸어요.
 
-051. ROSA: Fifty-one seconds, when I did four in that time.
+051. ROSA: Fifty-one seconds? I did four in that time.
     로사: 51초라니, 저는 그동안 네 개 했어요.
 
 052. OSCAR: He's learning the aisle, so he'll get faster. The goal is thirty seconds by week six.
@@ -195,8 +195,8 @@
 060. EARL: Because you bend from the hips on the water, but on the cat litter you twist every time, and you shift your left foot first. I've seen men do that for twenty years, and then one morning they can't get out of bed.
     얼: 생수는 엉덩이로 굽히는데, 고양이 모래는 매번 몸을 비틀고 왼발부터 옮기더라고요. 20년 동안 그러던 남자들을 봤는데, 어느 날 아침 침대에서 못 일어나더라고요.
 
-061. ROSA: I've had two herniated discs, in 2021 and 2024, and I was out nine weeks the second time. Workers' comp paid sixty-six percent, so my daughter worked at a drive-through so we could pay the rent.
-    로사: 2021년이랑 2024년에 디스크 두 개 탈출했어요. 두 번째는 9주 쉬었는데 산재 보험이 66퍼센트 나와서, 딸이 드라이브스루에서 일해서 월세 냈어요.
+061. ROSA: I've had two herniated discs, in 2021 and 2024, and I was out nine weeks the second time. Workers' comp paid sixty-six percent, and my daughter worked at a drive-through so we could pay the rent.
+    로사: 2021년이랑 2024년에 디스크가 두 번 터졌어요. 두 번째는 9주 쉬었는데 산재 보험이 66퍼센트만 나와서, 딸이 드라이브스루에서 일해서 월세 냈어요.
 
 062. SAM: I'm sorry, Rosa. Nine weeks at sixty-six percent is hard.
     샘: 미안해요, 로사. 9주 동안 66퍼센트로 버티는 건 힘들죠.
@@ -235,7 +235,7 @@
     로사: 44초면 느리네.
 
 074. LILY: But he did it twelve times in a row and his back doesn't hurt. Sorry, that was an adjective. Dr. Liu, I'll delete it.
-    릴리: 근데 열두 번 연속으로 했는데 허리가 안 아파요. 죄송해요, 그건 형용사였으니까, 리우 박사님, 지울게요.
+    릴리: 근데 열두 번 연속으로 했는데 허리가 안 아파요. 죄송해요, 그건 형용사였네요. 리우 박사님, 지울게요.
 
 075. ROSA: Who's the girl with the clipboard? She's fast.
     로사: 클립보드 든 저 여자애는 누구예요? 빠르네요.
@@ -250,7 +250,7 @@
     샘: 내 딸이에요. 근데 웬한테 보고하고, 서면으로 돼 있어요.
 
 079. ROSA: My daughter's in her second year of nursing at Ohio State, and she says she'll never work in a warehouse. I tell her good, and then I go home and soak my back.
-    로사: 우리 딸은 오하이오주립대 간호학과 2학년인데, 절대 창고에서 일 안 하겠대요. 잘했다고 하고, 그러고 집에 가서 허리를 담가요.
+    로사: 우리 딸은 오하이오주립대 간호학과 2학년인데, 절대 창고에서 일 안 하겠대요. 잘 생각했다고 해 주고는, 집에 가서 뜨거운 물에 허리를 담가요.
 
 080. SAM: My wife's a nurse in the ER at St. Columba in Dayton.
     샘: 우리 아내가 데이턴 세인트 콜럼바 응급실 간호사예요.
@@ -372,7 +372,7 @@
 119. ROSA: Craig, will you put Earl's three things in writing for this building?
     로사: 크레이그, 얼이 말한 세 가지 이 건물에 대해서 서면으로 해 줄 거예요?
 
-120. CRAIG: Okay, let me call Atlanta, and give me twenty minutes.
+120. CRAIG: Okay, let me call Atlanta. Give me twenty minutes.
     크레이그: 좋아요, 애틀랜타에 전화해 볼게요. 20분만 줘요.
 
 121. ROSA: Call Atlanta, and we'll wait. We've been waiting fourteen years.
@@ -388,7 +388,7 @@
     오스카: 104개, 네. 허리 아파요, 서른여섯인데. 연설은 미안해요, 당신 말이 맞았어요. 다시는 "지루하고 더럽고 위험한" 같은 말 안 할게요.
 
 125. ROSA: No, say it, just say it to Craig's boss, not to me.
-    로사: 아니, 해도 돼요. 저 말고 크레이그 상사한테 하세요.
+    로사: 아니요, 해도 돼요. 저 말고 크레이그 상사한테 하세요.
 
 126. CRAIG: Okay, everybody, I talked to Atlanta for twenty minutes, and it was not a fun call. But here's what I've got, in writing, by Friday.
     크레이그: 좋아요, 여러분, 애틀랜타랑 20분 통화했는데 즐거운 통화는 아니었어요. 근데 금요일까지 서면으로 이렇게 됐어요.
@@ -451,10 +451,10 @@
     로사: 솔직히 아직 무서워요. 5년 뒤엔 저런 게 백 대고 저 같은 사람은 스무 명일지도 모르고, 모르겠어요. 근데 오늘부터 제 허리는 맨 아래 칸 모래를 안 해도 돼요.
 
 146. SAM: Well, that's not nothing.
-    샘: 그건 별것 아닌 게 아니에요.
+    샘: 그거 작은 일 아니에요.
 
 147. ROSA: It's not nothing, okay. It can carry. I decide.
-    로사: 별것 아닌 거 아니죠, 좋아요. 쟤는 나르고. 결정은 내가 해요.
+    로사: 작은 일 아니죠, 좋아요. 쟤는 나르고, 결정은 내가 해요.
 
 148. EARL: Sam, your phone's been buzzing for ten minutes, and you didn't even look.
     얼: 샘, 폰이 10분째 울리는데 쳐다보지도 않더라.

@@ -34,7 +34,7 @@
     타일러: 미래만 빼고요. 그리브스는 미국 최대의 농기계 모터 구매자거든요.
 
 007. GLORIA: Except the future, and Tyler's right about that. But there's one more cost, and Wen can explain it.
-    글로리아: 미래만 빼고. 그건 타일러 말이 맞아. 근데 비용이 하나 더 있어. 웬?
+    글로리아: 미래만 빼고. 그건 타일러 말이 맞아. 근데 비용이 하나 더 있어. 웬이 설명해 줄 거야.
 
 008. WEN: If we do an open port, it costs money. There's a standard connector on every motor at about nine dollars each, plus the app, the code book, and the online manuals. That's about a hundred and eighty thousand dollars to start.
     웬: 열린 포트를 하면 돈이 들어요. 모터마다 개당 9달러쯤 하는 표준 커넥터에, 앱, 코드 책, 온라인 설명서까지 하면 시작하는 데 18만 달러쯤 들어요.
@@ -57,19 +57,19 @@
 014. WEN: Exactly. In plain English, an open standard is a language anybody is allowed to speak. Farm machines already have one for talking to each other, so we'd use it, and we'd publish every code on our website for free.
     웬: 정확해요. 쉬운 말로 하면 공개 표준은 누구나 써도 되는 언어예요. 농기계들은 서로 대화하는 표준이 이미 있으니까 그걸 쓰고, 모든 코드를 우리 웹사이트에 무료로 공개하는 거죠.
 
-015. MARCUS: And what about the firmware itself, can anybody change it?
+015. MARCUS: And what about the firmware itself? Can anybody change it?
     마커스: 그럼 펌웨어 자체는요? 아무나 바꿀 수 있어요?
 
 016. WEN: No, the firmware stays signed. You can read the motor's health and replace it with any Ferrox motor, with no pairing. But nobody can rewrite the brain, and that's about safety, not business.
     웬: 아니요, 펌웨어는 서명된 채로 둬요. 모터 상태를 읽고 아무 페록스 모터로나 페어링 없이 바꿀 수는 있지만, 아무도 두뇌를 다시 쓸 순 없어요. 그건 사업이 아니라 안전 문제예요.
 
-017. MARCUS: That's clean, and Governor-D stays completely separate, since the Army contract requires it.
+017. MARCUS: That's clean. And Governor-D stays completely separate, since the Army contract requires it.
     마커스: 깔끔하네요. 그리고 육군 계약이 요구하니까 거버너-D는 완전히 따로 가고요.
 
 018. WEN: It's completely separate. It's a different branch with a different enclave and different rules, and nothing about this touches the Army.
     웬: 완전히 따로요. 브랜치도, 엔클레이브도, 규칙도 달라서 이건 육군하고 전혀 상관없어요.
 
-019. EARL: Okay, it's my turn, so can I say something that's not about numbers?
+019. EARL: Okay, it's my turn. Can I say something that's not about numbers?
     얼: 좋아, 내 차례다. 숫자 아닌 얘기 해도 되냐?
 
 020. SAM: That's why I asked you here at six.
@@ -78,11 +78,11 @@
 021. EARL: At Moraine, every machine on the line had a real manual with pictures. If the line went down at three in the morning, a guy like me opened the manual and fixed it. Nobody called Detroit.
     얼: 모레인에선 라인의 모든 기계에 그림 있는 진짜 설명서가 있었어. 새벽 세 시에 라인이 서면 나 같은 사람이 설명서 펴고 고쳤지. 아무도 디트로이트에 전화 안 했어.
 
-022. TYLER: Times changed, Earl. Machines have computers now, and you can't open a manual for code.
+022. TYLER: Times changed, Earl. Machines have computers now, and you can't fix code by opening a manual.
     타일러: 시대가 바뀌었잖아요, 얼. 이제 기계엔 컴퓨터가 있어서 코드는 설명서 펴서 못 고쳐요.
 
 023. EARL: Times changed, but respect didn't. When you lock a man out of his own machine, you're telling him he's too dumb to fix it. Farmers aren't dumb, and line workers weren't dumb either.
-    얼: 시대는 바뀌었어도 존중은 안 바뀌었어. 남자를 자기 기계에서 쫓아내는 건 너는 고칠 만큼 똑똑하지 않다고 말하는 거야. 농부들은 안 멍청해. 라인 노동자들이 안 멍청했던 것처럼.
+    얼: 시대는 바뀌었어도 존중은 안 바뀌었어. 사람을 자기 기계에서 쫓아내는 건 너는 고칠 만큼 똑똑하지 않다고 말하는 거야. 농부들은 안 멍청해. 라인 노동자들이 안 멍청했던 것처럼.
 
 024. TYLER: I never said they were dumb.
     타일러: 전 그 사람들이 멍청하다고 한 적 없어요.
@@ -90,13 +90,13 @@
 025. EARL: I know you didn't, son. I'm saying the lock says it for you.
     얼: 알아, 얘야. 잠금이 너 대신 그 말을 한다는 거야.
 
-026. SAM: Tyler, you get the last word before I decide, so is there anything you haven't said?
+026. SAM: Tyler, you get the last word before I decide. Is there anything you haven't said?
     샘: 타일러, 결정하기 전 마지막 말이야. 아직 안 한 말 있어?
 
 027. TYLER: Just one thing. If we say no to the lock, let's still offer Greaves the open version at the same price. Let them be the ones who say no, so we don't close the door ourselves.
     타일러: 하나만요. 잠금을 거절해도 그리브스한테 열린 버전을 같은 가격에 제안해요. 거절은 그쪽이 하게 하고, 우리가 먼저 문 닫지 말고요.
 
-028. GLORIA: That's smart, Tyler. We make them close the door, and not us.
+028. GLORIA: That's smart, Tyler. We make them close the door, not us.
     글로리아: 그거 똑똑하네, 타일러. 문은 우리가 아니라 그쪽이 닫게 하자.
 
 029. TYLER: I have my moments.
@@ -120,7 +120,7 @@
 035. WEN: Thank you, Sam. I've been waiting six years for someone to let me build it this way.
     웬: 고마워요, 샘. 누가 이렇게 만들게 해 주길 6년 동안 기다렸거든요.
 
-036. SAM: Don't thank me, because you built it. I just said yes.
+036. SAM: Don't thank me. You built it, and I just said yes.
     샘: 고마워하지 마요. 웬이 만든 거고 난 그냥 '네' 했을 뿐이에요.
 
 037. WEN: Saying yes was the expensive part. Writing the code is easy. Deciding to give it away is hard.
@@ -138,7 +138,7 @@
 041. SAM: You heard right, Patty, and I'll tell you all about it tonight. Right now, I have a phone call to make.
     샘: 제대로 들었어요, 패티. 오늘 밤에 다 얘기해 줄게요. 지금은 전화 한 통 해야 해서요.
 
-042. NEIL: Sam, you're two days early, so is that a good sign or a bad sign?
+042. NEIL: Sam, you're two days early. Is that a good sign or a bad sign?
     닐: 샘, 이틀 일찍 연락하셨네요. 좋은 신호예요, 나쁜 신호예요?
 
 043. SAM: It's an honest sign. Neil, I'll get straight to it: we can't do the firmware lock.
@@ -168,7 +168,7 @@
 051. SAM: That's even worse, because then I'd be hiding.
     샘: 그게 더 나빠요. 그럼 숨는 거잖아요.
 
-052. NEIL: Then we're done, and I'm sorry, Sam, I mean that.
+052. NEIL: Then we're done. I'm sorry, Sam, and I mean that.
     닐: 그럼 여기까지네요. 유감이에요, 샘. 진심이에요.
 
 053. SAM: I know you do. You've been straight with us from the start.
@@ -180,7 +180,7 @@
 055. SAM: I understand, and I've thought about it every night this week.
     샘: 이해해요. 이번 주 내내 밤마다 그 생각 했어요.
 
-056. NEIL: And our dealers will be told not to stock Ferrox replacement parts, which isn't personal, it's policy.
+056. NEIL: And our dealers will be told not to stock Ferrox replacement parts. That's not personal, it's policy.
     닐: 그리고 저희 딜러들한텐 페록스 교체 부품을 들이지 말라는 지시가 갈 거예요. 개인적인 게 아니라 방침이에요.
 
 057. SAM: That's fine, we'll sell them at the co-op.
@@ -189,8 +189,8 @@
 058. NEIL: You really believe that's a business.
     닐: 그게 사업이 된다고 정말 믿으시네요.
 
-059. SAM: I believe it's the long game. Every farmer in Iowa remembers who let them fix their own machine. That's customer loyalty you can't buy with a discount.
-    샘: 장기전이라고 믿어요. 아이오와 농부들은 누가 자기 기계를 고치게 해 줬는지 다 기억해요. 그건 할인으로는 못 사는 고객 충성도예요.
+059. SAM: I believe it's the long game. Every farmer in Iowa will remember who let them fix their own machine. That's customer loyalty you can't buy with a discount.
+    샘: 장기전이라고 믿어요. 아이오와 농부들은 누가 자기 기계를 고치게 해 줬는지 다 기억할 거예요. 그건 할인으로는 못 사는 고객 충성도예요.
 
 060. NEIL: Or they'll remember the cheaper motor. Farmers are loyal, Sam, but they're also broke this year.
     닐: 아니면 더 싼 모터를 기억하겠죠. 농부들은 충성스러워요, 샘. 근데 올해는 빈털터리기도 하고요.
@@ -198,19 +198,19 @@
 061. SAM: You might be right, and we'll find out by next spring.
     샘: 그쪽 말이 맞을 수도 있죠. 내년 봄이면 알게 되겠죠.
 
-062. NEIL: I usually am, which is why they pay me, but since this is our last conversation for a while, I'll tell you something off the record.
+062. NEIL: I usually am. That's why they pay me. But since this is our last conversation for a while, I'll tell you something off the record.
     닐: 전 보통 맞아요. 그래서 월급 받는 거죠. 근데 당분간 마지막 대화일 테니 비공식적으로 하나 말씀드릴게요.
 
 063. SAM: Go ahead, Neil.
     샘: 말씀하세요, 닐.
 
-064. NEIL: Paula asked me to tell you good luck. And off the record, I hope you're right. My grandfather had a farm too.
+064. NEIL: Paula asked me to wish you good luck. And off the record, I hope you're right. My grandfather had a farm too.
     닐: 폴라가 행운을 빈다고 전해 달래요. 그리고 비공식적으로, 그쪽이 옳았으면 좋겠어요. 우리 할아버지도 농장이 있었거든요.
 
 065. SAM: Everybody's grandfather had a farm. Mine had a lunch pail and a job at the GM plant.
     샘: 다들 할아버지가 농장을 하셨네요. 우리 할아버지는 도시락통이랑 GM 공장 일자리가 있었는데.
 
-066. NEIL: In the Midwest, that's almost the same thing, so goodbye, Sam.
+066. NEIL: In the Midwest, that's almost the same thing. Goodbye, Sam.
     닐: 중서부에선 거의 같은 거죠. 잘 지내요, 샘.
 
 067. TYLER: Well, don't make me read your face again.
@@ -240,7 +240,7 @@
 075. GLORIA: Sam, Megan Cho called, the reporter. She's writing about right to repair, and she heard Greaves was talking to us.
     글로리아: 샘, 그 기자 메건 조가 전화했어. 수리할 권리 기사를 쓰는데 그리브스가 우리랑 얘기한다는 걸 들었대.
 
-076. SAM: Already, after forty minutes?
+076. SAM: Already? It's only been forty minutes.
     샘: 벌써요? 40분밖에 안 됐는데.
 
 077. GLORIA: Every company has a man at the elevator, baby. She wants to come to Iowa tonight.
@@ -249,16 +249,16 @@
 078. SAM: Why Iowa tonight, when I just got off the phone with Greaves?
     샘: 그리브스랑 방금 통화 끝났는데, 왜 오늘 밤 아이오와예요?
 
-079. GLORIA: Because Ruth invited her. Ruth has organized another meeting at the church at seven o'clock, and she says, quote, "If he decided, he should tell us to our faces."
+079. GLORIA: Because Ruth invited her. Ruth has organized another meeting at the church at seven o'clock, and she says, quote, "If he's decided, he should tell us to our faces."
     글로리아: 루스가 초대했으니까. 루스가 일곱 시에 교회 모임을 또 잡았는데, 그대로 옮기면, "결정했으면 우리 얼굴 보고 말해야죠."
 
-080. SAM: How did Ruth know I decided?
+080. SAM: How did Ruth know I'd decided?
     샘: 제가 결정한 걸 루스가 어떻게 알았어요?
 
 081. GLORIA: I told her last night. I knew what you'd do before you did, just like your wife.
     글로리아: 내가 어젯밤에 말했어. 네 아내처럼, 네가 뭘 할지 너보다 먼저 알았거든.
 
-082. SAM: Is there even a flight, when it's almost ten already?
+082. SAM: It's almost ten already. Is there even a flight?
     샘: 벌써 열 시 다 됐는데 비행기는 있어요?
 
 083. TYLER: There's a twelve-fifteen out of Dayton through Chicago. I already booked three seats, for you, me, and Gloria.
@@ -270,7 +270,7 @@
 085. SAM: Let's go to Iowa.
     샘: 아이오와 가자.
 
-086. RUTH: You made it, so sit in the front this time. You've earned it.
+086. RUTH: You made it. Sit up front this time, because you've earned it.
     루스: 왔네요. 이번엔 앞에 앉아요. 그럴 자격 있어요.
 
 087. SAM: Ruth, how many people are here?
@@ -282,7 +282,7 @@
 089. GENE: Ohio, you came back, and that's two points.
     진: 오하이오, 다시 왔네. 그럼 2점이야.
 
-090. LORNA: I drove four hours again, and there are no lemon bars this time, Tina. I came for you, Sam, so don't let me down.
+090. LORNA: I drove four hours again, and there are no lemon bars this time, Tina, so I came for you, Sam. Don't let me down.
     로나: 또 네 시간 운전했어요. 티나, 이번엔 레몬 바도 없으니 샘 때문에 온 거예요. 실망시키지 마요.
 
 091. MEGAN: Sam, it's Megan Cho, and we've met. I'm going to sit in the back and write things down, so pretend I'm not here.
@@ -291,7 +291,7 @@
 092. SAM: You're never not here, Megan.
     샘: 메건이 없었던 적은 없죠.
 
-093. MEGAN: That's my job, Sam, because somebody has to write it down.
+093. MEGAN: That's my job, Sam. Somebody has to write it down.
     메건: 그게 제 일이에요, 샘. 누군가는 받아 적어야죠.
 
 094. RUTH: Everybody, you all know Sam by now. He sat in the back three weeks ago and listened, and tonight he asked to talk. Go ahead, Sam.
@@ -309,8 +309,8 @@
 098. GENE: You said no to twelve million dollars?
     진: 1,200만 달러를 거절했다고?
 
-099. SAM: Yes, sir. And here's what we're doing instead. Starting with every motor we ship this summer, every Ferrox motor will have an open port with a standard plug. The fault codes will be published on our website in plain English.
-    샘: 네. 그리고 대신 이렇게 할 거예요. 올여름 출하분부터 모든 페록스 모터에 표준 플러그로 된 열린 포트를 달고, 고장 코드는 우리 웹사이트에 쉬운 영어로 공개할 거예요.
+099. SAM: Yes, sir. And here's what we're doing instead. Starting this summer, every Ferrox motor we ship will have an open port with a standard plug. The fault codes will be published on our website in plain English.
+    샘: 네. 그리고 대신 이렇게 할 거예요. 올여름부터 출하하는 모든 페록스 모터에 표준 플러그로 된 열린 포트를 달고, 고장 코드는 우리 웹사이트에 쉬운 영어로 공개할 거예요.
 
 100. LORNA: Published for anybody, not just Greaves dealers?
     로나: 그리브스 딜러만이 아니라 누구한테나 공개요?
@@ -324,7 +324,7 @@
 103. GENE: There are no dumb questions, Tina.
     진: 바보 같은 질문은 없어, 티나.
 
-104. TINA: What's the catch, since there's always a catch with good news?
+104. TINA: What's the catch? There's always a catch with good news.
     티나: 함정이 뭐예요? 좋은 소식엔 늘 함정이 있잖아요.
 
 105. SAM: There's one thing you can't do. You can't rewrite the software that runs the motor. That stays locked, for safety. You can read it. You can fix it. You can't reprogram it to run too hot and burn your barn down.
@@ -339,7 +339,7 @@
 108. SAM: We're a small company, Lorna. Don't make us bigger than we are.
     샘: 우린 작은 회사예요, 로나. 실제보다 크게 만들지 마세요.
 
-109. LORNA: Small companies are where everything starts, so ask the Wright brothers.
+109. LORNA: Small companies are where everything starts. Just ask the Wright brothers.
     로나: 모든 건 작은 회사에서 시작해요. 라이트 형제한테 물어봐요.
 
 110. SAM: You know about the Wright brothers?
@@ -372,7 +372,7 @@
 119. KURT: Can I add one thing? Sam, since word got around about the open plug, eighty more members have signed up for the fan motor. Sixty became a hundred and forty in one week.
     커트: 하나만 덧붙여도 될까요? 샘, 열린 플러그 소문이 돌고 나서 팬 모터 신청이 여든 명 더 들어와서, 일주일 만에 예순이 백사십이 됐어요.
 
-120. GLORIA: A hundred and forty at ten eighty means, Kurt, you'll need a bigger purchase order.
+120. GLORIA: A hundred and forty at ten eighty? Kurt, you'll need a bigger purchase order.
     글로리아: 백사십 개에 1,080달러씩이면, 커트, 발주서 더 큰 거 필요하겠네.
 
 121. KURT: I brought two, just in case.
@@ -387,8 +387,8 @@
 124. GENE: It means talk isn't cheap anymore, because you paid for it. That's three points, Ohio.
     진: 이제 말이 싸지 않다는 거야. 값을 치렀으니까. 3점.
 
-125. MEGAN: Sam, over here, I have one question for the record. "We said no to twelve million dollars": can I quote you on that?
-    메건: 샘, 여기요. 기록용 질문 하나요. "1,200만 달러를 거절했다." 그거 인용해도 돼요?
+125. MEGAN: Sam, over here. I have one question, on the record. "We said no to twelve million dollars": can I quote you on that?
+    메건: 샘, 여기요. 공식적으로 질문 하나 할게요. "1,200만 달러를 거절했다." 그거 인용해도 돼요?
 
 126. SAM: You can quote me on the open port, but leave the twelve million out. It wasn't ours, and the company has every right to choose another supplier.
     샘: 열린 포트는 인용해도 되는데 1,200만 달러는 빼 주세요. 우리 돈이 아니었고, 그 회사는 다른 공급사를 고를 권리가 충분히 있어요.
@@ -396,7 +396,7 @@
 127. MEGAN: You're protecting them, after they walked away from you?
     메건: 그쪽이 먼저 떠났는데도 보호하는 거예요?
 
-128. SAM: I'm being fair. They made an offer and we didn't like the terms, and that's business. The story is the port, not the fight.
+128. SAM: I'm being fair. They made an offer, we didn't like the terms, and that's business. The story is the port, not the fight.
     샘: 공정하게 하는 거예요. 그쪽이 제안했고 우린 조건이 마음에 안 들었으니, 그게 사업이죠. 기사는 싸움이 아니라 포트예요.
 
 129. MEGAN: You're a strange CEO, Sam. Most of them want me to write about the fight.
@@ -405,7 +405,7 @@
 130. SAM: I hear that a lot, mostly from Gloria, in her office.
     샘: 그 말 많이 들어요. 주로 글로리아 사무실에서요.
 
-131. GLORIA: I'm driving, because you're in no condition after smiling for an hour.
+131. GLORIA: I'm driving. You've been smiling for an hour, and you're in no condition.
     글로리아: 내가 운전할게. 한 시간째 웃고 있어서 너 상태가 안 좋아.
 
 132. SAM: I'm allowed to smile.
@@ -462,7 +462,7 @@
 149. SAM: Honestly, Gloria, was it worth it?
     샘: 솔직히요, 글로리아, 그럴 가치가 있었어요?
 
-150. GLORIA: Ask me in a year, and until then, runway, Sam. Say it with me. Runway.
+150. GLORIA: Ask me in a year. Until then, runway, Sam. Say it with me. Runway.
     글로리아: 1년 뒤에 물어봐. 그때까진 런웨이야, 샘. 따라 해. 런웨이.
 
 ---

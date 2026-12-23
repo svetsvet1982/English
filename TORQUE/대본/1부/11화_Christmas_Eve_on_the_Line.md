@@ -24,7 +24,7 @@
 003. EARL: It's vibration, way over the limit, and that's the fourth one in a row from this batch. Darnell, pull the next one off the cart and put it on the stand.
     얼: 진동. 한계를 한참 넘었어. 이 배치에서 연속 네 번째야. 대넬, 카트에서 다음 거 꺼내서 시험대에 올려.
 
-004. DARNELL: Yes, sir, and this one's number one-oh-five.
+004. DARNELL: Yes, sir. This one's number one-oh-five.
     대넬: 네, 알겠습니다. 이건 105번이에요.
 
 005. EARL: Don't call me sir. I worked for a living. Now run it.
@@ -54,13 +54,13 @@
 013. SAM: That's one in five. If one in five fails from the whole batch, that's two hundred bad motors out of a thousand, and the first Rivet shipment goes out on January sixth.
     샘: 다섯 개 중 하나네. 배치 전체에서 다섯 중 하나가 불량이면 천 개 중 이백 개가 불량이야. 그리고 첫 리벳 출하가 1월 6일이고.
 
-014. TYLER: And today is Christmas Eve, when everybody's supposed to go home at noon.
+014. TYLER: And today is Christmas Eve. Everybody's supposed to go home at noon.
     타일러: 그리고 오늘은 크리스마스이브고, 다들 정오에 퇴근하기로 했잖아요.
 
 015. SAM: I know what day it is, Tyler.
     샘: 오늘이 무슨 날인지 알아, 타일러.
 
-016. EARL: Okay, nobody panic. A bad motor isn't a disaster, it's a question, and we find the root cause, which means the real reason, not the first thing you see. Darnell, Patty, Jayden, come here. School's in session.
+016. EARL: Okay, nobody panic. A bad motor isn't a disaster. It's a question, and we find the root cause, which means the real reason, not the first thing you see. Darnell, Patty, Jayden, come here. School's in session.
     얼: 좋아. 아무도 당황하지 마. 불량 모터는 재앙이 아니라 질문이야. 근본 원인을 찾는 거야. 처음 보이는 게 아니라 진짜 이유. 대넬, 패티, 제이든, 이리 와. 수업 시작이다.
 
 017. PATTY: Now, on Christmas Eve?
@@ -69,7 +69,7 @@
 018. EARL: Patty, a factory doesn't know it's Christmas, and machines don't have families. That's why you have to be smarter than them. Darnell, open number one-oh-five.
     얼: 패티, 공장은 크리스마스를 몰라. 기계는 가족이 없거든. 그러니까 기계보다 똑똑해야 해. 대넬, 105번 열어.
 
-019. DARNELL: Opening it, okay, and it's open.
+019. DARNELL: Opening it... okay, it's open.
     대넬: 엽니다. 됐어요, 열었어요.
 
 020. EARL: Good. When a motor shakes, there are only a few reasons: the rotor isn't balanced, the shaft is bent, something's loose, or a bearing is bad. So which do you check first?
@@ -90,11 +90,11 @@
 025. DARNELL: Oh, that's totally different. This one's smooth, like butter.
     대넬: 아. 완전히 달라요. 버터처럼 부드러워요.
 
-026. EARL: That's a bearing problem, and after forty years, I still trust my fingers more than any computer, no offense, Wen.
+026. EARL: That's a bearing problem. After forty years, I still trust my fingers more than any computer. No offense, Wen.
     얼: 베어링 문제야. 40년이 지나도 난 어떤 컴퓨터보다 내 손가락을 믿어. 기분 나빠하지 마, 웬.
 
 027. WEN: None taken. My computer agrees with your fingers. Earl, can I see the bearings from a bad one and a good one, side by side?
-    웬: 안 나빠요. 제 컴퓨터도 반장님 손가락이랑 같은 의견이에요. 얼, 불량 거랑 정상 거 베어링을 나란히 볼 수 있어요?
+    웬: 기분 안 나빠요. 제 컴퓨터도 반장님 손가락이랑 같은 의견이에요. 얼, 불량 거랑 정상 거 베어링을 나란히 볼 수 있어요?
 
 028. EARL: Jayden, pull the bearings, and be gentle. They're small, and they roll under things.
     얼: 제이든, 베어링 빼. 살살. 작아서 밑으로 굴러가.
@@ -120,7 +120,7 @@
 035. WEN: I'm thinking about my list. In October, I started making a list of every bearing supplier and where the bearings are really made, remember? You told me to finish it.
     웬: 제 목록 생각하고 있어요. 10월에 베어링 업체 전부랑 실제 생산지를 목록으로 만들기 시작했잖아요, 기억나요? 샘이 끝내라고 했죠.
 
-036. TYLER: Got them, and there are two kinds of boxes, blue ones and white ones!
+036. TYLER: Got them! There are two kinds of boxes, blue ones and white ones!
     타일러: 찾았어요! 상자가 두 종류예요. 파란 거랑 하얀 거.
 
 037. WEN: Okay, which bearings came in which boxes? Earl, do you remember?
@@ -135,19 +135,19 @@
 040. EARL: They were about forty percent cheaper.
     얼: 40퍼센트쯤 쌌어.
 
-041. WEN: Forty percent cheaper, for the same bearing, from the same famous German brand, which is too good to be true.
+041. WEN: Forty percent cheaper, for the same bearing, from the same famous German brand? That's too good to be true.
     웬: 40퍼센트나 싸다니. 같은 베어링, 같은 유명 독일 브랜드인데. 너무 좋아서 믿기 어렵네요.
 
-042. SAM: Let me see the white box, which says "Made in Germany," and the logo looks right.
+042. SAM: Let me see the white box. It says "Made in Germany," and the logo looks right.
     샘: 하얀 상자 좀 보자. '독일산'이라고 써 있네. 로고도 맞아 보이고.
 
-043. WEN: Look closer at the letters in the brand name, and now look at the blue box, which is the same brand.
+043. WEN: Look closer at the letters in the brand name. Now look at the blue box, which is the same brand.
     웬: 더 자세히 봐요. 브랜드 이름 글자를요. 이제 파란 상자를 봐요. 같은 브랜드예요.
 
 044. SAM: The letters on the white box are a little thicker, and there's a spelling mistake in the small print: "Precison," with no second "i."
     샘: 하얀 상자 글자가 조금 더 굵네. 그리고 작은 글씨에 철자가 틀렸어. 'Precison.' 두 번째 'i'가 없어.
 
-045. WEN: And look at the bearing itself. The real ones have the brand laser-etched on the side, very clean, while these have it stamped, slightly crooked. Patty, can I borrow your magnifying glass?
+045. WEN: And look at the bearing itself. The real ones have the brand laser-etched on the side, very clean. These have it stamped, slightly crooked. Patty, can I borrow your magnifying glass?
     웬: 베어링 자체도 봐요. 진품은 옆면에 브랜드가 레이저로 아주 깔끔하게 새겨져 있어요. 이건 찍혀 있고 살짝 비뚤어요. 패티, 돋보기 좀 빌려줄래요?
 
 046. PATTY: How did you know I have a magnifying glass?
@@ -159,8 +159,8 @@
 048. PATTY: I'm fifty-two, and the labels got smaller. It's not my fault.
     패티: 전 쉰둘이에요. 라벨이 작아진 거예요. 제 탓 아니에요.
 
-049. WEN: Look at the steel balls inside the bad bearing, which are slightly different sizes, maybe by a few thousandths of a millimeter. A real bearing has a very tight tolerance, which means how much difference is allowed, and these are outside it.
-    웬: 보세요. 불량 베어링 안의 쇠구슬 크기가 살짝 달라요. 많이는 아니고 천분의 몇 밀리미터쯤. 근데 진짜 베어링은 공차가 아주 엄격해요. 공차는 허용되는 차이를 말해요. 이건 그 범위를 벗어났어요.
+049. WEN: Look at the steel balls inside the bad bearing. They're slightly different sizes, maybe by a few thousandths of a millimeter. A real bearing has a very tight tolerance, which means how much difference is allowed, and these are outside it.
+    웬: 보세요. 불량 베어링 안의 쇠구슬 크기가 살짝 달라요. 천분의 몇 밀리미터쯤이요. 근데 진짜 베어링은 공차가 아주 엄격해요. 공차는 허용되는 차이를 말해요. 이건 그 범위를 벗어났어요.
 
 050. SAM: So these aren't really German bearings at all.
     샘: 그러니까 이건 전혀 독일 베어링이 아니네요.
@@ -213,19 +213,19 @@
 066. SAM: Okay, let's think about who else sells real bearings in this size and is open on Christmas Eve.
     샘: 좋아. 생각해 보자. 이 크기 진짜 베어링을 팔면서 크리스마스이브에 문 연 데가 또 어디 있지?
 
-067. PATTY: My brother-in-law works in a warehouse in Toledo, with industrial parts, but I don't know if they have bearings.
-    패티: 제 매형이 톨레도 창고에서 일해요. 산업용 부품이요. 베어링이 있는지는 모르겠어요.
+067. PATTY: My brother-in-law works at an industrial parts warehouse in Toledo, but I don't know if they have bearings.
+    패티: 제 형부가 톨레도에 있는 산업용 부품 창고에서 일해요. 베어링이 있는지는 모르겠어요.
 
-068. EARL: Toledo, wait, what's the name of the warehouse?
+068. EARL: Toledo? Wait, what's the name of the warehouse?
     얼: 톨레도라. 잠깐, 창고 이름이 뭐야?
 
-069. PATTY: It's Brezinski Supply, a family business that an old guy runs.
+069. PATTY: It's Brezinski Supply, a family business. An old guy runs it.
     패티: 브레진스키 서플라이요. 가족 회사예요. 할아버지가 운영해요.
 
 070. EARL: Walt Brezinski! I know Walt. Walt sold bearings to Moraine for twenty years, and he was at Stan's retirement party, where he cried during the toast.
     얼: 월트 브레진스키. 월트 알아. 20년 동안 모레인에 베어링 팔았어. 스탠 형님 은퇴 파티에도 왔지. 건배사 할 때 울었어.
 
-071. SAM: Do you have his number, and please say you have his number.
+071. SAM: Do you have his number? Please say you have his number.
     샘: 번호 있어요? 있다고 말해 줘요.
 
 072. EARL: No, but Stan does. Stan has everybody's number, in a little book, with a pencil.
@@ -234,11 +234,11 @@
 073. SAM: Dad, it's me, and sorry to call on Christmas Eve, but do you still have Walt Brezinski's number, the bearing guy in Toledo?
     샘: 아버지, 저예요. 크리스마스이브에 전화해서 죄송해요. 월트 브레진스키 번호 아직 있으세요? 톨레도에 베어링 하시는 분이요.
 
-074. STAN: Walt? Of course I have Walt's number, but why do you need Walt on Christmas Eve, and are you in trouble?
+074. STAN: Walt? Of course I have Walt's number. But why do you need Walt on Christmas Eve? Are you in trouble?
     스탠: 월트? 당연히 월트 번호 있지. 크리스마스이브에 월트는 왜? 무슨 일 났냐?
 
-075. SAM: It's fake bearings in seven hundred motors. I need fourteen hundred real ones by tomorrow.
-    샘: 가짜 베어링이요. 모터 칠백 개요. 내일까지 진짜 천사백 개가 필요해요.
+075. SAM: There are fake bearings in seven hundred motors. I need fourteen hundred real ones by tomorrow.
+    샘: 가짜 베어링이요. 모터 칠백 개에 들어갔어요. 내일까지 진짜 천사백 개가 필요해요.
 
 076. STAN: Fake bearings, Lord. We had that in ninety-one. Okay, give me ten minutes. Walt doesn't answer numbers he doesn't know, but he always answers me.
     스탠: 가짜 베어링이라. 이런. 91년에도 그런 일이 있었지. 좋아. 10분만 줘라. 월트는 모르는 번호는 안 받는데, 나는 항상 받아.
@@ -306,7 +306,7 @@
 097. WALT: You must be Stan's boy. You look like him, with the same worried face.
     월트: 스탠 아들이구먼. 닮았어. 걱정하는 얼굴이 똑같아.
 
-098. SAM: Mr. Brezinski, thank you for opening up. I know it's Christmas Eve. This is for you, and my dad said rye.
+098. SAM: Mr. Brezinski, thank you for opening up. I know it's Christmas Eve. This is for you. My dad said rye.
     샘: 브레진스키 씨, 문 열어 주셔서 고마워요. 크리스마스이브인 거 알아요. 이거 드리려고요. 아버지가 라이라고 하셔서요.
 
 099. WALT: Your dad is a smart man. Come in, the bearings are on the cart, two thousand, and I counted them twice. Let me see one of the fakes.
@@ -324,7 +324,7 @@
 103. WALT: The same way your Earl knew. I spun one with my fingers. Fifty years in this business, son, and machines can lie, boxes can lie, but fingers don't.
     월트: 너희 얼이 안 것처럼. 손가락으로 돌려 봤지. 이 바닥 50년이다, 젊은이. 기계도 거짓말하고 상자도 거짓말하지만 손가락은 안 해.
 
-104. SAM: What do I owe you, and please don't give me a Christmas price.
+104. SAM: What do I owe you? And please don't give me a Christmas price.
     샘: 얼마 드리면 돼요? 크리스마스 가격은 말고요.
 
 105. WALT: The normal price, and not one dollar more for Christmas Eve. I don't charge extra for other people's emergencies. That's how you lose customers for life.
@@ -382,7 +382,7 @@
     패티: 전 고함 안 쳐요.
 
 123. EARL: You will. Give it a week with these three.
-    얼: 지르게 될 거야. 일주일만 지나 봐.
+    얼: 지르게 될 거야. 이 셋이랑 일주일만 지나 봐.
 
 124. LILY: Dad, this is so cool. I'm basically doing robotics, but with real stuff.
     릴리: 아빠, 이거 진짜 멋져. 그냥 로봇 동아리인데 진짜 물건으로 하는 거잖아.
@@ -390,20 +390,20 @@
 125. SAM: Wen, how many motors are back together?
     샘: 웬, 다시 조립된 모터가 몇 개예요?
 
-126. WEN: It's four forty-five in the morning, and six hundred and eighty-one are rebuilt, with nineteen to go, and Lily rebuilt sixty-two by herself.
+126. WEN: It's four forty-five in the morning. Six hundred and eighty-one are rebuilt, with nineteen to go, and Lily rebuilt sixty-two by herself.
     웬: 새벽 4시 45분이에요. 육백팔십한 개 다시 조립했고 열아홉 개 남았어요. 릴리가 혼자 예순두 개 했어요.
 
-127. SAM: Sixty-two by herself, Lil, really?
+127. SAM: Sixty-two by herself? Lil, really?
     샘: 혼자서 예순두 개? 릴, 진짜?
 
-128. LILY: Patty yelled at me twice, and it works.
-    릴리: 패티 아줌마가 두 번 소리 질렀어. 효과 있어.
+128. LILY: Patty yelled at me twice, and it worked.
+    릴리: 패티 아줌마가 두 번 소리 질렀어. 효과 있더라.
 
 129. EARL: This is the last one, number seven hundred. Darnell, put it on Betsy.
     얼: 마지막 거. 칠백 번. 대넬, 베치에 올려.
 
-130. DARNELL: It's on Betsy and running. Listen to that, there's nothing at all, and it's quiet.
-    대넬: 베치에 올렸어요. 돌립니다. 들어 봐요. 아무 소리 없어요. 조용해요.
+130. DARNELL: It's on Betsy and running. Listen to that, there's nothing at all. It's completely quiet.
+    대넬: 베치에 올렸어요. 돌립니다. 들어 봐요. 아무 소리 없어요. 완전히 조용해요.
 
 131. WEN: The vibration is normal. All seven hundred rebuilt motors passed, and the whole batch is clean.
     웬: 진동 정상이에요. 다시 조립한 칠백 개 전부 통과했어요. 배치 전체가 깨끗해요.
@@ -420,13 +420,13 @@
 135. PATTY: Then somebody sing something. I'm too tired to stand, but I can sing.
     패티: 그럼 누가 노래 좀 해요. 너무 피곤해서 서 있진 못해도 노래는 할 수 있어요.
 
-136. DARNELL: "Silent night, holy night," so come on, everybody knows this one.
+136. DARNELL: "Silent night, holy night..." Come on, everybody knows this one.
     대넬: "고요한 밤, 거룩한 밤." 자, 다들 아는 노래잖아요.
 
 137. EARL: I can't sing.
     얼: 나 노래 못 해.
 
-138. LILY: Nobody can sing at five in the morning, Earl, and that's the rule.
+138. LILY: Nobody can sing at five in the morning, Earl. That's the rule.
     릴리: 새벽 다섯 시엔 아무도 노래 못 해요, 아저씨. 그게 규칙이에요.
 
 139. STAN: Is this the factory where they buy cheap bearings?
@@ -450,7 +450,7 @@
 145. STAN: Who are these people, and why are there strangers singing in your factory on Christmas morning?
     스탠: 이 사람들은 누구냐? 크리스마스 아침에 네 공장에서 왜 모르는 사람들이 노래를 하고 있어?
 
-146. SAM: These are Earl's students, Dad, Darnell, Patty, and Jayden, who stayed all night and saved the first shipment.
+146. SAM: These are Earl's students, Dad: Darnell, Patty, and Jayden. They stayed all night and saved the first shipment.
     샘: 얼의 학생들이에요, 아버지. 대넬, 패티, 제이든. 밤새 남아서 첫 출하를 살렸어요.
 
 147. STAN: Is that right? Earl, are you teaching them the way I taught you?

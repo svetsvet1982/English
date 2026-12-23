@@ -36,10 +36,10 @@
 007. LILY: Every ninety seconds, exactly?
     릴리: 90초마다, 정확히?
 
-008. SAM: That's what she said, but why do you ask?
+008. SAM: That's what she said. Why do you ask?
     샘: 그렇게 말했어. 근데 왜 물어?
 
-009. LILY: Because exact numbers are weird, since broken things are usually messy. Can I come with you?
+009. LILY: Because exact numbers are weird. Broken things are usually messy. Can I come with you?
     릴리: 정확한 숫자는 이상하니까. 고장 난 건 보통 지저분하거든. 나 같이 가도 돼?
 
 010. SAM: No. It's an hour away and it's a data center at three a.m. You'll be bored and cold.
@@ -72,7 +72,7 @@
 019. LILY: Because I'll tell her you said I could.
     릴리: 아빠가 된다고 했다고 할 거니까.
 
-020. ERIN: I got Lily's text, so where are you two right now?
+020. ERIN: I got Lily's text. Where are you two right now?
     에린: 릴리 문자 받았어. 둘 지금 어디야?
 
 021. SAM: I-70, past Columbus. Lily's asleep in the passenger seat with a laptop on her knees. She was asleep before we hit the highway.
@@ -90,7 +90,7 @@
 025. SAM: I am, at forty-five miles an hour, and a truck just passed me.
     샘: 그러고 있어, 시속 45마일로. 트럭이 방금 날 추월했어.
 
-026. ERIN: Let it pass. So what's happening at Helix, and is it bad?
+026. ERIN: Let it pass. So what's happening at Helix? Is it bad?
     에린: 추월하라고 해. 그래서 헬릭스는 어떻게 된 거야? 심각해?
 
 027. SAM: Building three's cooling is going in and out. Their systems switched part of the hall over to the backup pumps. That's called failover. It's working, but the backups are old and slower.
@@ -105,7 +105,7 @@
 030. ERIN: Are the patients dying? Tell me in my language.
     에린: 환자들 죽어 가? 내 말로 해 봐.
 
-031. SAM: Not yet, because Raj says they're slowing the computers down so they make less heat, which buys time. If the backups can't keep up, they shut down part of the hall, and that's an outage.
+031. SAM: Not yet. Raj says they're slowing the computers down so they make less heat, which buys time. If the backups can't keep up, they shut down part of the hall, and that's an outage.
     샘: 아직은. 라지 말로는 열을 덜 내게 컴퓨터 속도를 늦춰서 시간을 벌고 있대. 예비 펌프가 못 따라가면 홀 일부를 끄는데, 그게 장애야.
 
 032. ERIN: How long do you have?
@@ -129,19 +129,19 @@
 038. LILY: Did somebody say green beans?
     릴리: 누가 껍질콩이라고 했어?
 
-039. SAM: Your mom, so go back to sleep, because we've got twenty minutes left.
+039. SAM: Your mom. Go back to sleep, because we've got twenty minutes left.
     샘: 너희 엄마가. 다시 자, 20분 남았어.
 
 040. LILY: I'm awake, and I'm reading the alarm history Marcus sent. Dad, something's weird about these times.
     릴리: 깼어. 마커스 아저씨가 보낸 경보 기록 읽고 있어. 아빠, 이 시간들 뭔가 이상해.
 
-041. TESS: Sam, thank God you're here, so badge in and follow me. Is that your daughter?
+041. TESS: Sam, thank God you're here. Badge in and follow me. Is that your daughter?
     테스: 샘, 와 줘서 다행이에요. 배지 찍고 따라와요. 그 애가 따님이에요?
 
 042. SAM: This is Lily, a mechanical engineering student who's here to read logs, and I'll take responsibility for her.
     샘: 릴리예요. 로그 읽으러 온 기계공학과 학생이고, 제가 책임질게요.
 
-043. TESS: She gets a visitor badge and safety glasses, and she doesn't touch anything with a red tag, ever. Lily, that's my one rule, so can you live with that?
+043. TESS: She gets a visitor badge and safety glasses, and she doesn't touch anything with a red tag, ever. Lily, that's my one rule. Can you live with that?
     테스: 방문자 배지랑 보안경 쓰고, 빨간 태그 붙은 건 절대 아무것도 만지지 않기. 릴리, 그게 내 유일한 규칙인데 지킬 수 있어요?
 
 044. LILY: Yes, ma'am, I won't touch anything red.
@@ -162,13 +162,13 @@
 049. SAM: So the building and our firmware are fighting each other.
     샘: 그러니까 건물이랑 우리 펌웨어가 서로 싸우고 있는 거네.
 
-050. MARCUS: They're fighting each other, which engineers call hunting, where two controllers chase each other around a number and neither one ever wins.
+050. MARCUS: They're fighting each other. Engineers call it hunting: two controllers chase each other around a number, and neither one ever wins.
     마커스: 서로 싸우고 있어요. 엔지니어들은 그걸 헌팅이라고 하는데, 제어기 두 개가 어떤 숫자 주위를 서로 쫓아다니면서 어느 쪽도 못 이기는 거예요.
 
 051. TESS: And every time the pumps back off, the flow drops, the hall gets warmer, and my system fails over to the old pumps. Then it tries to switch back. My alarm screen looks like a Christmas tree.
     테스: 그리고 펌프가 속도를 줄일 때마다 유량이 떨어지고, 홀이 더워지고, 우리 시스템이 낡은 펌프로 넘어가요. 그러다 다시 돌아오려 하고요. 제 경보 화면이 크리스마스트리 같아요.
 
-052. LILY: Why does the building want full speed, when it's minus seven outside? You'd think you need less cooling, not more.
+052. LILY: Why does the building want full speed, when it's minus seven outside? You'd think you'd need less cooling, not more.
     릴리: 밖이 영하 22도인데 건물은 왜 최고 속도를 원해요? 냉각이 더 필요한 게 아니라 덜 필요할 것 같은데요.
 
 053. TESS: Good question. In this kind of cold, the glycol in the outdoor loop can freeze if it moves too slowly. So when it gets very cold outside, the building goes into freeze protection. Full speed, to keep things moving.
@@ -186,7 +186,7 @@
 057. BRANDON: I also know what glycol is, sir.
     브랜던: 저도 글리콜이 뭔지 알아요, 사장님.
 
-058. MARCUS: Here's the problem on our side. Cold glycol is thick like syrup, so at this temperature it takes much more current to push it, and our current limit was set for normal winters, because we never tested at minus seven on Betsy.
+058. MARCUS: Here's the problem on our side. Cold glycol is thick like syrup, so at this temperature it takes much more current to push it. Our current limit was set for normal winters, because we never tested at minus seven on Betsy.
     마커스: 우리 쪽 문제는 이거예요. 차가운 글리콜은 시럽처럼 걸쭉해서 이 온도에선 밀어내는 데 전류가 훨씬 많이 들어요. 근데 우리 전류 한계는 보통 겨울에 맞춰져 있었어요. 베치에서 이 온도로는 시험해 본 적이 없거든요.
 
 059. SAM: That's on us, because we should have tested colder.
@@ -201,7 +201,7 @@
 062. SAM: She's right, Marcus, so write the MOP.
     샘: 테스 말이 맞아, 마커스. 절차서 써.
 
-063. MARCUS: I'm writing it now, and it'll take forty minutes with Raj's approval.
+063. MARCUS: I'm writing it now, and it'll take forty minutes, including Raj's approval.
     마커스: 지금 쓰고 있어요. 라지 승인까지 40분 걸릴 거예요.
 
 064. TESS: Raj is driving in from Granville. He'll approve from the car. Brandon, call him, and make him pull over to read it.
@@ -222,16 +222,16 @@
 069. LILY: I won't. Brandon, which line is the outdoor temperature?
     릴리: 안 만질게요. 브랜던, 어느 선이 바깥 온도예요?
 
-070. BRANDON: The blue one, which comes from the sensor on the roof, by the dry coolers.
+070. BRANDON: The blue one. It comes from the sensor on the roof, by the dry coolers.
     브랜던: 파란 거요. 옥상 건식 냉각기 옆에 있는 센서에서 와요.
 
 071. LILY: It says minus forty, though.
     릴리: 근데 영하 40도라고 나와요.
 
-072. BRANDON: Yeah, it's cold, because it's really, really cold out there.
-    브랜던: 네, 춥잖아요. 밖에 진짜 진짜 추워요.
+072. BRANDON: Yeah, it's really, really cold out there.
+    브랜던: 네, 밖에 진짜 진짜 추워요.
 
-073. LILY: It's cold, but it's not minus forty, because the weather app says minus seven Fahrenheit. And the line isn't moving, it's been perfectly flat since one fifty-one a.m.
+073. LILY: It's cold, but it's not minus forty. The weather app says minus seven Fahrenheit. And the line isn't moving, because it's been perfectly flat since one fifty-one a.m.
     릴리: 춥긴 한데 영하 40도는 아니에요. 날씨 앱은 화씨 영하 7도래요. 그리고 선이 안 움직여요. 새벽 1시 51분부터 완전히 평평해요.
 
 074. TESS: Let me see that for a second.
@@ -240,7 +240,7 @@
 075. LILY: And the hunting started at one fifty-two, just one minute later.
     릴리: 그리고 헌팅은 딱 1분 뒤인 1시 52분에 시작됐어요.
 
-076. SAM: Lil, slow down, and tell me what you're saying.
+076. SAM: Lil, slow down and tell me what you mean.
     샘: 릴, 천천히. 무슨 말인지 말해 봐.
 
 077. LILY: Minus forty is a weird number, Dad. It's the one temperature where Celsius and Fahrenheit are the same. My physics professor told us that. He also said a lot of cheap sensors use it as a default.
@@ -270,7 +270,7 @@
 085. MARCUS: And at the real temperature the glycol was already thick, so full speed meant huge current, and our firmware backed off, and then the building pushed again, every ninety seconds.
     마커스: 그리고 실제 온도에서도 글리콜이 이미 걸쭉해서 최고 속도는 엄청난 전류를 뜻했고, 우리 펌웨어가 물러나면 건물이 다시 밀어붙인 거예요. 90초마다요.
 
-086. LILY: Ninety seconds is the building's retry timer, which is in the settings, because I saw it in the export Marcus sent.
+086. LILY: Ninety seconds is the building's retry timer. It's in the settings, and I saw it in the export Marcus sent.
     릴리: 90초는 건물의 재시도 타이머예요. 설정에 있는데, 마커스 아저씨가 보낸 내보내기 파일에서 봤어요.
 
 087. TESS: So exact numbers really are weird.
@@ -288,7 +288,7 @@
 091. MARCUS: The root cause is your sensor. But our current limit made it worse. If our pumps had been able to just run, there would've been no fight.
     마커스: 근본 원인은 그쪽 센서예요. 근데 우리 전류 한계가 상황을 더 나쁘게 만들었어요. 우리 펌프가 그냥 돌 수만 있었으면 싸움은 없었을 거예요.
 
-092. SAM: So it's both of us, okay, and what's the fix?
+092. SAM: So it's both of us. Okay, what's the fix?
     샘: 그러니까 둘 다네, 좋아. 해결책은?
 
 093. TESS: There are two parts. First, I tell the building to stop believing the roof sensor and use the return glycol temperature instead, because that's a real number. Brandon, write it into Marcus's MOP, in the same document.
@@ -309,8 +309,8 @@
 098. LILY: The roof sensor is still broken. Even after this, if somebody switches the building back to it next week, the same thing happens again. Somebody should go up and look at it.
     릴리: 옥상 센서는 아직 고장 나 있어요. 이거 하고 나서도 다음 주에 누가 건물을 다시 그 센서로 바꾸면 똑같은 일이 또 생겨요. 누가 올라가서 봐야 해요.
 
-099. BRANDON: On the roof? It's minus seven with the wind, so it's like minus thirty up there.
-    브랜던: 옥상에요? 바람까지 치면 화씨 영하 7도라서, 거기 올라가면 영하 30도 같을 거예요.
+099. BRANDON: On the roof? It's minus seven, and with the wind, it feels like minus thirty up there.
+    브랜던: 옥상에요? 화씨 영하 7도인데, 바람까지 치면 거기 위는 영하 30도 같을 거예요.
 
 100. SAM: I'll go with you, because I've got two coats too.
     샘: 같이 갈게. 나도 코트 두 벌 있거든.
@@ -327,11 +327,11 @@
 104. SAM: She's an ER nurse, and she's working a double right now.
     샘: 응급실 간호사인데, 지금 연속 근무 중이에요.
 
-105. MARCUS: The MOP's done, two pages, and I sent it to Raj. Wen's on the phone, because she wants to check my numbers.
+105. MARCUS: The MOP's done, two pages, and I sent it to Raj. Wen's on the phone, and she wants to check my numbers.
     마커스: 절차서 끝났어요, 두 장이고 라지한테 보냈어요. 웬이 전화로 연결돼 있는데, 제 숫자를 확인하고 싶대요.
 
-106. WEN: Marcus, your new limit is fine, but make the ramp eight seconds, not five, because cold glycol needs time. It's like my father, who you can't rush in the morning.
-    웬: 마커스, 새 한계는 괜찮은데 램프는 5초 말고 8초로 해요. 차가운 글리콜은 시간이 필요하거든요. 아침에 재촉하면 안 되는 우리 아버지 같아요.
+106. WEN: Marcus, your new limit is fine, but make the ramp eight seconds, not five, because cold glycol needs time. It's like my father. You can't rush him in the morning.
+    웬: 마커스, 새 한계는 괜찮은데 램프는 5초 말고 8초로 해요. 차가운 글리콜은 시간이 필요하거든요. 우리 아버지 같아요. 아침엔 재촉하면 안 되거든요.
 
 107. MARCUS: Eight seconds, I'm changing it now.
     마커스: 8초, 지금 바꿀게요.
@@ -342,7 +342,7 @@
 109. LILY: Thanks, Wen, but is it okay that I'm here, when I'm not, like, an employee?
     릴리: 고마워요, 웬. 근데 저 직원도 아닌데 여기 있어도 괜찮은 거예요?
 
-110. WEN: You're not an employee, you're a witness, so write down everything you saw, with times, tonight before dinner, because that's a root cause report.
+110. WEN: You're not an employee, you're a witness. Write down everything you saw, with times, before dinner tonight, because that's a root cause report.
     웬: 직원은 아니고 증인이죠. 본 걸 전부 시간이랑 같이 오늘 밤 저녁 먹기 전에 적어요. 그게 근본 원인 보고서예요.
 
 111. LILY: Like a homework assignment, over Christmas break?
@@ -372,7 +372,7 @@
 119. MARCUS: I'm applying the new cold-weather current limit and the eight-second ramp to P-3-1 through P-3-8, one at a time, and P-3-1 is done and stable.
     마커스: P-3-1부터 P-3-8까지 새 한랭 시 전류 한계와 8초 램프를 하나씩 적용 중. P-3-1 완료, 안정.
 
-120. LILY: The current line just went smooth, so look, there are no more teeth.
+120. LILY: The current line just went smooth. Look, there are no more teeth.
     릴리: 전류 그래프가 방금 매끄러워졌어요. 봐요, 톱니가 없어졌어요.
 
 121. MARCUS: P-3-2 and P-3-3 are done, and hold on, P-3-4 through eight are all done, and all of them are stable.
@@ -390,7 +390,7 @@
 125. LILY: Okay, but I'm going to be smiling, and you can't stop me from smiling.
     릴리: 알았어, 근데 나 웃고 있을 거야. 웃는 건 못 막아.
 
-126. BRANDON: There's the sensor, so look at the wire, because the cold cracked the jacket right at the connector, and water got in and froze.
+126. BRANDON: There's the sensor, and look at the wire. The cold cracked the jacket right at the connector, and water got in and froze.
     브랜던: 저기 센서 있어요. 전선 좀 보세요. 추위 때문에 커넥터 바로 옆 피복이 갈라져서 물이 들어가 얼었어요.
 
 127. SAM: All this for a five-dollar wire.
@@ -399,7 +399,7 @@
 128. BRANDON: A five-dollar wire that almost took down a hall. I'll replace it today and put a heat jacket on it. And I'm writing a note in the system: "Never default to the roof."
     브랜던: 홀 하나를 날릴 뻔한 5달러짜리 전선이죠. 오늘 갈고 보온 피복 씌울게요. 그리고 시스템에 메모 남길 거예요. "절대 옥상을 기본으로 하지 말 것."
 
-129. SAM: Look at that sky, because the sun's coming up over the cooling towers.
+129. SAM: Look at that sky. The sun's coming up over the cooling towers.
     샘: 저 하늘 좀 봐. 냉각탑 위로 해가 뜬다.
 
 130. LILY: It's beautiful, and I can't feel my face.
@@ -432,7 +432,7 @@
 139. SAM: The root cause was your roof sensor. But our current limit made it worse. We'll have a fix for every campus by January, and we're going to test at minus thirty on Betsy from now on.
     샘: 근본 원인은 그쪽 옥상 센서였어요. 근데 우리 전류 한계가 상황을 더 나쁘게 만들었어요. 1월까지 모든 단지에 수정 사항을 적용할 거고, 앞으로 베치에서 영하 34도로 시험할 거예요.
 
-140. RAJ: You know how many vendors have told me "that part was our fault" at six in the morning? None, so thank you, Sam, seriously, because you saved the day, and Christmas.
+140. RAJ: You know how many vendors have told me "that part was our fault" at six in the morning? None. So thank you, Sam, seriously, because you saved the day, and Christmas.
     라지: 아침 여섯 시에 "그 부분은 우리 잘못이었다"고 말한 업체가 몇 곳이나 될 것 같아요? 하나도 없어요. 진심으로 고마워요, 샘. 오늘을 구했어요, 크리스마스도요.
 
 141. SAM: Don't thank me, thank Lily, because she found the sensor.

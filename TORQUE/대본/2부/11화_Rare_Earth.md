@@ -18,7 +18,7 @@
 001. TYLER: Is everybody's phone doing that? Mine won't stop buzzing.
     타일러: 다들 폰 그래요? 제 거 진동이 안 멈춰요.
 
-002. PATTY: Mine too, and it's the stock market again, with "Wild swings at the open."
+002. PATTY: Mine too. It's the stock market again: "Wild swings at the open."
     패티: 제 것도요. 또 증시예요. "개장과 함께 급등락."
 
 003. EARL: Mine says my grandson wants money for a video game, but that's every Monday.
@@ -31,10 +31,10 @@
     글로리아: 정신없다는 건 순한 표현이지.
 
 006. SAM: For anybody who didn't see the news, on Friday China answered the tariffs with thirty-four percent on everything American, and they put new controls on rare earths. Wen, tell them exactly what happened.
-    샘: 뉴스 못 본 사람을 위해서. 금요일에 중국이 미국산 전부에 34퍼센트로 관세에 답하고, 희토류에 새 통제를 걸었어. 웬, 정확히 무슨 일인지 말해 줘요.
+    샘: 뉴스 못 본 사람을 위해서. 금요일에 중국이 미국산 전부에 34퍼센트 관세로 맞대응하고, 희토류에 새 통제를 걸었어. 웬, 정확히 무슨 일인지 말해 줘요.
 
-007. WEN: There are seven rare earth elements, samarium, gadolinium, terbium, dysprosium, lutetium, scandium, and yttrium, plus the magnets made with them, and from now on nobody can export them from China without a special license from the government.
-    웬: 희토류 원소 일곱 개, 사마륨, 가돌리늄, 테르븀, 디스프로슘, 루테튬, 스칸듐, 이트륨, 그리고 그걸로 만든 자석들이요. 이제부터 중국 정부의 특별 허가 없이는 아무도 그걸 중국 밖으로 수출할 수 없어요.
+007. WEN: It covers seven rare earth elements: samarium, gadolinium, terbium, dysprosium, lutetium, scandium, and yttrium, plus the magnets made with them. From now on, nobody can export them from China without a special license from the government.
+    웬: 희토류 원소 일곱 개, 사마륨, 가돌리늄, 테르븀, 디스프로슘, 루테튬, 스칸듐, 이트륨, 그리고 그걸로 만든 자석들이 대상이에요. 이제부터 중국 정부의 특별 허가 없이는 아무도 그걸 중국 밖으로 수출할 수 없어요.
 
 008. PATTY: An export license, like a permission slip?
     패티: 수출 허가요? 무슨 허가증 같은 거요?
@@ -49,7 +49,7 @@
     웬: 창고에 있는 걸 쓰다가, 그게 떨어지면 멈추죠.
 
 012. EARL: Dysprosium is the one you talked about in December, the one that makes the magnets work when they're hot.
-    얼: 디스프로슘은 12월에 얘기했던 그거네요. 자석이 뜨거워져도 버티게 해 주는 거.
+    얼: 디스프로슘은 12월에 얘기했던 그거지? 자석이 뜨거워져도 버티게 해 주는 거.
 
 013. WEN: That's the one. Almost every high-power motor in a car, a drone, or a wind turbine needs a little dysprosium or terbium, and almost all of it is processed in China.
     웬: 그거예요. 자동차, 드론, 풍력 터빈에 들어가는 고출력 모터는 거의 다 디스프로슘이나 테르븀이 조금씩 필요한데, 그 거의 전부가 중국에서 정제돼요.
@@ -63,7 +63,7 @@
 016. EARL: She's going to say that for the rest of her life.
     얼: 저 말 평생 하시겠네.
 
-017. WEN: I'm going to say it today, and then I'll stop. I'm not happy about it, because a lot of people will lose work because of this.
+017. WEN: I'm going to say it today, and then I'll stop. I'm not happy about it, because a lot of people will lose work over this.
     웬: 오늘만 하고 그다음엔 그만할게요. 기쁘지 않아요. 이것 때문에 많은 사람이 일을 잃을 거니까요.
 
 018. GLORIA: And what does it mean for us?
@@ -75,13 +75,13 @@
 020. SAM: So on Friday we were a small motor company with ten weeks of cash, and on Monday we're the same company, but the world is different.
     샘: 그러니까 금요일엔 우리가 현금 10주치 있는 작은 모터 회사였고, 월요일인 오늘도 같은 회사야. 근데 세상이 달라졌지.
 
-021. TYLER: Sam, I'm sorry, but I have to say this. I have forty-seven voicemails since Friday night, forty-seven, when I usually get four a week.
+021. TYLER: Sam, I'm sorry, but I have to say this. I have forty-seven voicemails since Friday night, forty-seven. I usually get four a week.
     타일러: 샘, 죄송한데 이건 말해야겠어요. 금요일 밤부터 음성메시지가 마흔일곱 개예요, 마흔일곱. 보통은 일주일에 네 개 오는데요.
 
 022. SAM: Who are they all from?
     샘: 다 누구한테서 온 거야?
 
-023. TYLER: Everybody, from appliance companies and tool companies to a pump company in Florida, two car suppliers in Michigan, a drone startup in Texas, and a company that makes electric wheelchairs, and Nina, twice.
+023. TYLER: It's everybody: appliance companies, tool companies, a pump company in Florida, two car suppliers in Michigan, a drone startup in Texas, a company that makes electric wheelchairs, and Nina, twice.
     타일러: 전부요. 가전 회사, 공구 회사부터 플로리다 펌프 회사, 미시간 자동차 부품사 두 곳, 텍사스 드론 스타트업, 전동 휠체어 만드는 회사까지요. 그리고 니나가 두 번이요.
 
 024. GLORIA: And what about Gary?
@@ -99,7 +99,7 @@
 028. EARL: Copy that, as Tyler would say.
     얼: 타일러 말대로 하자면, 접수.
 
-029. SAM: Tyler, Wen, Gloria, and I will answer the phones, every call, and we listen, but we don't promise anything, not one motor, not today.
+029. SAM: Tyler, Wen, Gloria, and I will answer every call. We listen, but we don't promise anything, not one motor, not today.
     샘: 타일러, 웬, 글로리아, 그리고 나는 전화를 전부 받아. 듣기만 하고 아무것도 약속하지 마. 오늘은 모터 하나도.
 
 030. GLORIA: Look at that, he's learning not to say yes.
@@ -112,13 +112,13 @@
     샘: 페록스 모션, 샘 코왈스키입니다.
 
 033. MARISA: Mr. Kowalski, thank God. I'm Marisa Vega in purchasing at Gulfstream Pool Systems, and we make variable-speed pool pumps that all have rare-earth motors, and our magnet supplier in China sent us a letter on Saturday.
-    마리사: 코왈스키 씨, 다행이다. 걸프스트림 풀 시스템즈 구매 담당 마리사 베가예요. 저희는 전부 희토류 모터가 들어가는 가변속 수영장 펌프를 만드는데, 중국 자석 공급사가 토요일에 편지를 보냈어요.
+    마리사: 코왈스키 씨, 다행이네요. 걸프스트림 풀 시스템즈 구매 담당 마리사 베가예요. 저희는 전부 희토류 모터가 들어가는 가변속 수영장 펌프를 만드는데, 중국 자석 공급사가 토요일에 편지를 보냈어요.
 
 034. SAM: What did the letter say?
     샘: 편지에 뭐라고 했어요?
 
-035. MARISA: It said, "We are applying for an export license. We cannot promise a delivery date." That's it, two sentences, and we have six weeks of magnets before my line stops in April, right before pool season.
-    마리사: "수출 허가를 신청 중입니다. 납품일을 약속드릴 수 없습니다." 그게 다예요, 두 문장. 자석이 6주치 있는데, 그다음엔 수영장 시즌 직전인 4월에 라인이 멈춰요.
+035. MARISA: It said, "We are applying for an export license. We cannot promise a delivery date." That's it, two sentences, and we have six weeks of magnets before my line stops in May, right before pool season.
+    마리사: "수출 허가를 신청 중입니다. 납품일을 약속드릴 수 없습니다." 그게 다예요, 두 문장. 자석이 6주치 있는데, 그다음엔 수영장 시즌 직전인 5월에 라인이 멈춰요.
 
 036. SAM: How many motors do you need?
     샘: 모터가 몇 개 필요해요?
@@ -135,7 +135,7 @@
 040. WEN: That's close to a motor I designed in 2021. With a new housing and new seals, it's six weeks.
     웬: 제가 2021년에 설계한 모터랑 비슷해요. 하우징이랑 실링만 새로 하면 6주요.
 
-041. MARISA: Six weeks, okay, and what about the price?
+041. MARISA: Six weeks, okay. And what about the price?
     마리사: 6주, 좋아요. 가격은요?
 
 042. SAM: I don't know yet. We're talking to a lot of people today, so can I call you back by Wednesday?
@@ -189,7 +189,7 @@
 058. SAM: I appreciate the honesty. Most people wouldn't say that.
     샘: 솔직하게 말씀해 주셔서 고마워요. 대부분은 그런 말 안 할 텐데.
 
-059. WEN: Sam, why did you say "not right now" about the license, when I said no?
+059. WEN: Sam, I said no. Why did you say "not right now" about the license?
     웬: 샘, 전 안 된다고 했는데, 라이선스 얘기에 왜 "지금은"이라고 했어요?
 
 060. SAM: Because a million motors is thirty times what we make, and we can't build that, ever, not in this building.
@@ -198,7 +198,7 @@
 061. WEN: So you would give our design to someone in Mexico, after Kevin and after the steel?
     웬: 그럼 케빈 일에, 강판 일까지 있었는데 우리 설계를 멕시코의 누군가한테 주겠다고요?
 
-062. SAM: I didn't say that, I said "not right now," because I'm just thinking, and we can talk about it tonight.
+062. SAM: I didn't say that. I said "not right now," because I'm still thinking. We can talk about it tonight.
     샘: 그런 말 안 했어요. "지금은"이라고 했죠. 그냥 생각 중이니까 오늘 밤에 얘기해요.
 
 063. TYLER: Line three is Nina, and she says she'll hold.
@@ -210,7 +210,7 @@
 065. NINA: Sam, I'm calling for two reasons. First, the five thousand motors are amazing. My riders love them, and Mateo says his hills feel flat.
     니나: 샘, 두 가지 때문에 전화했어요. 첫째, 모터 5천 개 정말 최고예요. 라이더들이 다 좋아하고, 마테오는 언덕이 평지 같대요.
 
-066. SAM: Tell Mateo thank you, and what's the second reason?
+066. SAM: Tell Mateo thank you. What's the second reason?
     샘: 마테오한테 고맙다고 전해 줘요. 두 번째는요?
 
 067. NINA: Every cheap e-bike brand in Brooklyn uses Chinese motors with rare-earth magnets, and as of Friday they're all panicking. So my investors want five thousand more motors for the summer, from you. Bryce said, "Thank God we kept Ohio."
@@ -261,7 +261,7 @@
 082. KAYLA: Because when everybody needs you at once, the first yes is usually the wrong one. In this town, timing is policy, and that's true for you too now.
     케일라: 모두가 한꺼번에 필요로 할 땐 첫 번째 '네'가 대개 틀린 '네'거든요. 이 동네에선 타이밍이 곧 정책이에요. 이제 그쪽한테도 그래요.
 
-083. TYLER: Sam, I've got four more on hold, Michigan, a wheelchair company, the drone guys, and a dishwasher maker in Tennessee.
+083. TYLER: Sam, I've got four more on hold: Michigan, a wheelchair company, the drone guys, and a dishwasher maker in Tennessee.
     타일러: 샘, 미시간, 휠체어 회사, 드론 쪽, 테네시 식기세척기 회사, 네 군데 더 대기 중이에요.
 
 084. SAM: Take names, numbers, sizes, and quantities, and tell all of them we'll call back by Wednesday.
@@ -288,10 +288,10 @@
 091. TYLER: Okay, here's every call since Friday on the whiteboard, twenty-three real companies, and if we said yes to all of them, we'd need to make about two million motors a year.
     타일러: 자, 금요일부터 온 전화 전부 화이트보드에 적었어요. 진짜 회사가 스물세 곳이고, 전부 '네'라고 하면 1년에 모터 2백만 개쯤 만들어야 해요.
 
-092. EARL: Two million, when we make thirty thousand, and even if I worked three shifts, seven days a week, and slept under Betsy, we'd make maybe fifty.
+092. EARL: Two million? We make thirty thousand. Even if I worked three shifts, seven days a week, and slept under Betsy, we'd make maybe fifty.
     얼: 2백만이라니, 우린 3만 개 만드는데. 내가 3교대에, 일주일 내내, 베치 밑에서 자도 5만 개쯤 만들까.
 
-093. SAM: So we choose, and for the first time we choose our customers, but not by who's loudest.
+093. SAM: So we choose. For the first time, we get to choose our customers, and not by who's loudest.
     샘: 그러니까 골라야 해. 처음으로 우리가 고객을 고르는 거야. 제일 시끄러운 순서로는 말고.
 
 094. GLORIA: Then let me give you my rule: choose the ones who pay first. Marisa offered fifty percent up front, and Nina's paying thirty this week. That's real money, today.
@@ -303,10 +303,10 @@
 096. GLORIA: Small star, Tyler, a small star.
     글로리아: 작은 별, 타일러. 작은 별.
 
-097. EARL: My rule is different: choose the ones who'll still be here when this is over. That tool guy told us himself that when China opens up again, he goes back, so why build a line for a guy who's already leaving?
+097. EARL: My rule is different: choose the ones who'll still be here when this is over. That tool guy told us himself that when China opens up again, he goes back. So why build a line for a guy who's already leaving?
     얼: 내 기준은 달라. 이게 끝났을 때도 남아 있을 사람을 골라. 공구 쪽 사람이 중국이 다시 열리면 돌아간다고 직접 말했잖아. 이미 떠날 사람한테 왜 라인을 만들어 줘?
 
-098. WEN: My rule is different too: choose the ones where our design matters. The pool pump runs wet and hot for hours, and our motors are good at heat, while the tools are cheap motors that run for thirty seconds, which anybody can build.
+098. WEN: My rule is different too: choose the ones where our design matters. The pool pump runs wet and hot for hours, and our motors are good at heat. The tools use cheap motors that run thirty seconds at a time, and anybody can build those.
     웬: 제 기준도 달라요. 우리 설계가 의미 있는 곳을 고르세요. 수영장 펌프는 몇 시간씩 습하고 뜨거운 데서 돌고 우리 모터는 열에 강해요. 공구는 30초 도는 싼 모터라 누구나 만들어요.
 
 099. SAM: And what about the car people, with three hundred thousand seat motors?
@@ -327,10 +327,10 @@
 104. SAM: I know, and I'm not calling him.
     샘: 알아요. 그리고 전화 안 할 거예요.
 
-105. TYLER: Why not, when his Chinese magnets just got cut off and Calloway's motor uses the same magnets? Gary must be panicking.
+105. TYLER: Why not? His Chinese magnets just got cut off, and Calloway's motor uses the same magnets. Gary must be panicking.
     타일러: 왜요? 개리네 중국 자석이 방금 끊겼고, 캘러웨이 모터도 같은 자석을 쓰잖아요. 개리 지금 패닉일 텐데요.
 
-106. SAM: He probably is, and that's why I'm not calling. I told him on Wednesday, "You have my number," and if I call him now, it looks like I'm dancing on his problem.
+106. SAM: He probably is, and that's why I'm not calling. I told him on Wednesday, "You have my number," and if I call him now, it looks like I'm dancing on his grave.
     샘: 아마 그렇겠지. 그래서 전화 안 하는 거야. 수요일에 "제 번호 있잖아요"라고 했는데, 지금 전화하면 남의 불행 위에서 춤추는 것처럼 보여.
 
 107. GLORIA: And if you wait, he comes to you, and when he comes to you, the conversation is different.
@@ -360,13 +360,13 @@
 115. WEN: Lots of companies make motors, bigger companies and cheaper companies. What do we do that nobody else can do?
     웬: 더 크고 더 싼 회사들도 모터는 많이 만들어요. 우리가 하는 것 중에 아무도 못 하는 게 뭐예요?
 
-116. EARL: We switch fast, from bike motor to washer motor on the same line in one day, when big companies take a month.
+116. EARL: We switch fast, from bike motor to washer motor on the same line in one day. Big companies take a month.
     얼: 빨리 바꾸지. 자전거 모터에서 세탁기 모터로 같은 라인에서 하루 만에. 큰 회사들은 한 달 걸려.
 
-117. GLORIA: Our supply chain is clean, with no China, and we tell the truth about it, and you'd be surprised how rare that is.
+117. GLORIA: Our supply chain is clean, with no China, and we tell the truth about it. You'd be surprised how rare that is.
     글로리아: 우리 공급망은 중국 없이 깨끗하고, 그거에 대해 진실을 말해. 그게 얼마나 드문지 알면 놀랄 거야.
 
-118. WEN: It's the rotor, the four-seventeen, and the Governor, the software that makes a weak magnet act like a strong one, which is the part that's hard to copy. Calloway knows, and that's why they're attacking the patent.
+118. WEN: It's the rotor, the four-seventeen, and the Governor, the software that makes a weak magnet act like a strong one. That's the part that's hard to copy. Calloway knows it, and that's why they're attacking the patent.
     웬: 로터, 417이요. 그리고 약한 자석을 강한 자석처럼 움직이게 하는 소프트웨어, 거버너. 그게 베끼기 어려운 부분이에요. 캘러웨이도 알아서 특허를 공격하는 거고요.
 
 119. SAM: And Lily said our motors don't get tired.
@@ -384,7 +384,7 @@
 123. WEN: Thank you, Patty. That's what I was trying to say.
     웬: 고마워요, 패티. 제가 하려던 말이 그거예요.
 
-124. SAM: Okay, here's today's decision. Nina's first, because she was first, and she stays first. Marisa's pool pumps are second, because it fits our design, she pays up front, and she'll stay. Everyone else gets a polite "not yet."
+124. SAM: Okay, here's today's decision. Nina's first, because she was first, and she stays first. Marisa's pool pumps are second, because the job fits our design, she pays up front, and she'll stay. Everyone else gets a polite "not yet."
     샘: 좋아요, 오늘의 결정이에요. 니나가 첫 번째. 처음이었고, 계속 처음이에요. 마리사의 수영장 펌프가 두 번째. 우리 설계에 맞고, 선불로 내고, 남을 사람이에요. 나머지는 전부 정중하게 "아직은요."
 
 125. GLORIA: And what about the washing machines?
@@ -432,8 +432,8 @@
 139. WEN: You're thinking ten years ahead, which is new for you.
     웬: 10년 앞을 생각하고 있네요. 샘한텐 새로운 일이에요.
 
-140. SAM: Lily said on Saturday that our motors don't get tired, and I want a company that doesn't get tired either, one that's still here when the magnets come back.
-    샘: 토요일에 릴리가 우리 모터는 안 지친다고 했어요. 저도 안 지치는 회사, 자석이 돌아와도 여전히 여기 있는 회사를 원해요.
+140. SAM: At her competition, Lily said our motors don't get tired, and I want a company that doesn't get tired either, one that's still here when the magnets come back.
+    샘: 릴리가 대회 때 우리 모터는 안 지친다고 했잖아요. 저도 안 지치는 회사, 자석이 돌아와도 여전히 여기 있는 회사를 원해요.
 
 141. WEN: The magnets will come back, maybe in months, maybe in a year. Politics always finds a deal. Physics doesn't negotiate, but politicians do.
     웬: 자석은 몇 달 뒤든 1년 뒤든 돌아올 거예요. 정치는 늘 거래를 찾거든요. 물리학은 협상 안 하지만, 정치인은 하죠.
@@ -444,7 +444,7 @@
 143. WEN: Then leave the question on the board, and I'll read it every morning too.
     웬: 그럼 그 질문은 칠판에 그대로 두세요. 저도 매일 아침 읽을게요.
 
-144. SAM: Deal. Hey, my phone is going at ten at night, and it's a text.
+144. SAM: Deal. Hey, my phone's going off at ten at night. It's a text.
     샘: 좋아요. 어, 밤 열 시에 내 폰이 울리네. 문자야.
 
 145. WEN: Is it from Gary?

@@ -33,8 +33,8 @@
 006. LILY: Thanks, Dr. Liu, that's very comforting, and I feel so much better now.
     릴리: 고마워요, 리우 박사님. 아주 위로가 되네요. 훨씬 나아졌어요.
 
-007. WEN: Your last day is a week from Friday, so you can call me Wen now. You've earned it since June.
-    웬: 다음 주 금요일이 마지막 날이니까 웬이라고 불러도 돼. 6월부터 자격 있었어.
+007. WEN: Your last day is this Friday, so you can call me Wen now. You've earned it since June.
+    웬: 이번 주 금요일이 마지막 날이니까 웬이라고 불러도 돼. 6월부터 자격 있었어.
 
 008. LILY: Okay, Wen, can I show you the final drawing one more time?
     릴리: 알았어요, 웬. 최종 도면 한 번만 더 보여 드려도 돼요?
@@ -60,7 +60,7 @@
 015. MADDIE: Gus is the robot in Pittsburgh, the one from the video?
     매디: 거스가 영상에 나온 피츠버그 로봇이야?
 
-016. LILY: Gus is the robot that picks up cat litter in Columbus now, and he has eight hand joints, but right now the hand motors are from Shenzhen, with neodymium, and they overheat when he holds something for a long time.
+016. LILY: Gus is the robot that picks up cat litter in Columbus now. He has eight hand joints, but right now the hand motors are from Shenzhen, with neodymium, and they overheat when he holds something for a long time.
     릴리: 거스는 지금 콜럼버스에서 고양이 모래 드는 로봇이야. 손 관절이 여덟 개인데, 지금 손 모터는 네오디뮴 든 선전산이라 뭘 오래 쥐고 있으면 과열돼.
 
 017. MADDIE: That's like my robot in 2025, in the last thirty seconds.
@@ -72,8 +72,8 @@
 019. MADDIE: I'm going to pretend that's a compliment.
     매디: 칭찬이라고 생각할게.
 
-020. LILY: It's eighteen millimeters wide, with ferrite and Wen's flux stacking, but tiny. And here's my part: the whole motor is a cartridge that snaps out, so you can change it with your fingers, with no tools.
-    릴리: 폭 18밀리미터에 페라이트, 웬의 자속 적층을 아주 작게 썼어. 그리고 이게 내 부분인데, 모터 전체가 쏙 빠지는 카트리지라서 공구 없이 손가락으로 교체할 수 있어.
+020. LILY: It's eighteen millimeters wide, with ferrite and Wen's flux stacking, just shrunk down. And here's my part: the whole motor is a cartridge that snaps out, so you can change it with your fingers, with no tools.
+    릴리: 폭 18밀리미터에 페라이트, 웬의 자속 적층을 아주 작게 줄여서 썼어. 그리고 이게 내 부분인데, 모터 전체가 쏙 빠지는 카트리지라서 공구 없이 손가락으로 교체할 수 있어.
 
 021. RAVI: That's the part Ingrid loved, and she called it "the Lily snap."
     라비: 그게 잉그리드가 좋아한 부분이야. "릴리 스냅"이라고 부르더라.
@@ -87,8 +87,8 @@
 024. LILY: Rosa could do it, and that's the test I wrote in my notebook: "Can Rosa fix it?"
     릴리: 로사도 할 수 있어요. 그게 제 노트에 쓴 시험이에요. "로사가 고칠 수 있나?"
 
-025. WEN: Lily, there's one more thing before nine. Every Ferrox firmware has a signature hidden in it, and you already know about mine.
-    웬: 릴리, 아홉 시 전에 하나만 더. 페록스 펌웨어엔 전부 서명이 있는데, 내 건 알지.
+025. WEN: Lily, there's one more thing before nine. Every piece of Ferrox firmware has a signature hidden in it, and you already know about mine.
+    웬: 릴리, 아홉 시 전에 하나만 더. 페록스 펌웨어엔 전부 서명이 숨어 있는데, 내 건 알지.
 
 026. LILY: STAN76, Grandpa's hiring year, the canary.
     릴리: STAN76. 할아버지 입사 연도, 카나리아.
@@ -165,7 +165,7 @@
 050. INGRID: A robot finger for Gus, which we've been waiting for since July. Go on.
     잉그리드: 거스용 로봇 손가락이죠. 7월부터 기다렸어요. 계속하세요.
 
-051. LILY: The problem is torque density. In plain English? It's how much twisting force you can get from a very small space, and a finger is tiny, but it has to grip a forty-pound box for a whole minute.
+051. LILY: The problem is torque density. In plain English? It's how much twisting force you can get from a very small space. A finger is tiny, but it has to grip a forty-pound box for a whole minute.
     릴리: 문제는 토크 밀도예요. 쉬운 말로요? 아주 작은 공간에서 비트는 힘을 얼마나 낼 수 있느냐예요. 손가락은 아주 작은데, 40파운드 상자를 1분 내내 쥐고 있어야 하죠.
 
 052. TERESA: But everybody knows neodymium is better at that.
@@ -174,10 +174,10 @@
 053. LILY: Neodymium is better at it for about thirty seconds, and then it gets hot and loses strength. Ferrite starts weaker, but it doesn't mind the heat. And Gus mostly holds things; he doesn't sprint.
     릴리: 네오디뮴은 30초쯤까지는 더 잘하는데, 그다음엔 뜨거워져서 약해져요. 페라이트는 처음엔 약해도 열을 신경 안 써요. 거스는 전력 질주는 안 하고 대부분 뭘 쥐고 있거든요.
 
-054. WEN: That's what I told Oscar in May, that a humanoid is a walking pump.
+054. WEN: That's what I told Oscar in May: a humanoid is a walking pump.
     웬: 그게 내가 5월에 오스카한테 한 말이야. 휴머노이드는 걸어 다니는 펌프라고.
 
-055. LILY: So I didn't fight the heat, I designed for the hold, with twelve poles and thin laminations, two-tenths of a millimeter, from Georgia, and Mr. Oh made the die, although Minjun says he complained the whole time.
+055. LILY: So I didn't fight the heat; I designed for the hold. It has twelve poles and thin laminations from Georgia, two-tenths of a millimeter. Mr. Oh made the die, though Minjun says he complained the whole time.
     릴리: 그래서 열이랑 싸우지 않고, 쥐고 있는 데 맞춰 설계했어요. 극 열두 개에 조지아산 0.2밀리미터 얇은 적층판이요. 금형은 오 기사님이 만드셨는데, 민준 씨 말로는 내내 투덜거리셨대요.
 
 056. EARL: Oh complains when he's happy, same as me.
@@ -204,7 +204,7 @@
 063. LILY: Yes, I tested it. Maddie wound the first prototype coil by hand on your bench, and Dennis checked it with Patty's notebook method.
     릴리: 네, 시험해 봤어요. 매디가 얼 작업대에서 첫 시제품 코일을 손으로 감았고, 데니스 아저씨가 패티 공책 방식으로 확인했어요.
 
-064. EARL: Maddie wound it by hand, the girl from Cincinnati?
+064. EARL: The girl from Cincinnati wound it by hand?
     얼: 신시내티 아가씨 매디가 손으로 감았다고?
 
 065. MADDIE: Three times. I took it apart twice to see why it was uneven, and the third time it was perfect.
@@ -216,13 +216,13 @@
 067. MARCUS: On the firmware side, you're running a reduced Governor. What happens if the hand grips a box and the box slips?
     마커스: 펌웨어 말인데, 축소판 거버너를 돌리잖아요. 손이 상자를 잡았는데 상자가 미끄러지면 어떻게 돼요?
 
-068. LILY: That's the gear tooth I found on Gus's knee in May, the one with a shiny line from the shock. So the finger has a forgiving setting: if the load jumps, it gives a little and then grips again.
-    릴리: 그게 5월에 거스 무릎에서 찾은 기어 이빨이에요. 충격 때문에 이빨 하나에 반짝이는 선이 생겼거든요. 그래서 손가락엔 봐주는 설정이 있어서, 하중이 튀면 살짝 놓았다가 다시 쥐어요.
+068. LILY: That's what the gear tooth on Gus's knee taught me in May, the one with a shiny line from the shock. So the finger has a forgiving setting: if the load jumps, it gives a little and then grips again.
+    릴리: 그게 5월에 거스 무릎의 기어 이빨이 가르쳐 준 거예요. 충격 때문에 이빨 하나에 반짝이는 선이 생겼거든요. 그래서 손가락엔 봐주는 설정이 있어서, 하중이 튀면 살짝 놓았다가 다시 쥐어요.
 
 069. INGRID: That's exactly what a human hand does. When I watched your video, I showed it to my whole team, and Hao cried again. He cries a lot, but that's fine.
     잉그리드: 사람 손이 딱 그렇게 해요. 영상 보고 우리 팀 전체한테 보여 줬더니 하오가 또 울었어요. 걔 많이 울어요. 괜찮아요.
 
-070. WEN: My last question is about the cartridge. It costs four dollars more per finger, which is thirty-two dollars a hand, and Oscar's going to complain.
+070. WEN: My last question: why the cartridge? It costs four dollars more per finger, which is thirty-two dollars a hand, and Oscar's going to complain.
     웬: 내 마지막 질문. 왜 카트리지야? 손가락 하나에 4달러, 손 하나에 32달러가 더 들어. 오스카가 불평할 거야.
 
 071. LILY: When I was seventeen, I told my dad, "I want to build things people can fix," and that year Mrs. Patterson gave me an A-minus. I want to deserve the A.
@@ -273,7 +273,7 @@
 086. EARL: I'll say it for him. Good job, kid. Your grandfather would've yelled at you for four days, but I'm skipping straight to the fifth.
     얼: 내가 대신 말해 줄게. 잘했다, 꼬마야. 너희 할아버지 같았으면 나흘 동안 소리 질렀겠지만, 난 닷새째로 바로 간다.
 
-087. LILY: Does that mean "You'll do," is that what that means?
+087. LILY: Does that mean what I think it means, "You'll do"?
     릴리: 그 말은 "넌 되겠다"는 뜻이에요?
 
 088. EARL: Not yet. That comes after Betsy, and Betsy always goes first.
@@ -288,7 +288,7 @@
 091. EDDIE: I came all the way from Findlay, Stanley. I'm standing. Kiddo, I brought you a lucky penny from 1976, your grandpa's first year.
     에디: 핀들레이에서 여기까지 왔으니 서 있을 거야, 스탠리. 꼬마야, 네 할아버지 첫해인 1976년 행운의 동전 가져왔다.
 
-092. LILY: Thank you, Uncle Eddie, and I'll put it on the bench for luck.
+092. LILY: Thank you, Uncle Eddie. I'll put it on the bench for luck.
     릴리: 고마워요, 에디 할아버지. 행운으로 작업대에 둘게요.
 
 093. MADDIE: Lily, your hands are shaking. Do you want me to hold the clipboard?
@@ -333,7 +333,7 @@
 106. LILY: Stopping. Okay, okay, don't panic.
     릴리: 멈춘다. 좋아, 좋아. 당황하지 마.
 
-107. STAN: What happened, is it broken, and what's that light?
+107. STAN: What happened? Is it broken, and what's that light?
     스탠: 무슨 일이냐? 고장 났어? 저 불은 뭐야?
 
 108. EARL: Quiet, Stan, and just watch her without saying anything.
@@ -360,8 +360,8 @@
 115. ERIN: What is it?
     에린: 왜 그래?
 
-116. SAM: I used to say that to nobody, under the workbench, when she was four.
-    샘: 내가 하던 말이야. 쟤가 네 살 때, 작업대 밑에서 아무한테도 아니게.
+116. SAM: I used to say that under the workbench when she was four, to nobody in particular.
+    샘: 내가 하던 말이야. 쟤가 네 살 때, 작업대 밑에서 누구한테랄 것도 없이.
 
 117. LILY: It's the fixture, the adapter plate. My motor's tiny and Betsy's built for big motors, so at exactly that speed the plate rings like a bell. Ravi, give me the second clamp and a shim.
     릴리: 고정 장치, 어댑터 판이야. 내 모터는 아주 작고 베치는 큰 모터용으로 만들어져서, 딱 그 속도에서 판이 종처럼 울리는 거야. 라비, 두 번째 클램프랑 심 줘.
@@ -414,7 +414,7 @@
 133. LILY: The test is over, Dad. You're officially un-recused.
     릴리: 시험 끝났어, 아빠. 이제 안 빠져도 돼.
 
-134. SAM: You stopped when the number spiked, and you didn't push through, when most engineers your age would have pushed through.
+134. SAM: You stopped when the number spiked. Most engineers your age would have pushed through, and you didn't.
     샘: 너 숫자가 튀었을 때 멈췄잖아. 네 나이 엔지니어들은 대부분 밀어붙였을 텐데, 넌 안 그랬어.
 
 135. LILY: In 2024, when the bike motors failed the heat test by four degrees, you didn't argue with the lab. You stopped and fixed it. Wen told me.
@@ -423,7 +423,7 @@
 136. SAM: Everybody says you're a chip off the old block, but I don't think that's right.
     샘: 다들 네가 날 쏙 빼닮았대. 근데 난 그게 맞는 말 같지 않아.
 
-137. LILY: Why not, when everybody says it, even Grandpa?
+137. LILY: Why not? Everybody says it, even Grandpa.
     릴리: 왜? 할아버지까지 다들 그러는데.
 
 138. SAM: Because you found that plate in four minutes, and it would've taken me an hour and three phone calls. You're not a chip off the old block. You're a better block.
@@ -453,17 +453,17 @@
 146. EARL: Sorry for interrupting, but Sam, can I borrow six guys and the big forklift on Saturday?
     얼: 끼어들어서 미안한데, 샘, 토요일에 여섯 명이랑 큰 지게차 좀 빌려도 될까?
 
-147. SAM: For what, and what are you moving, Earl?
+147. SAM: For what? What are you moving, Earl?
     샘: 뭐 하려고요? 뭘 옮기는데요, 얼?
 
-148. EARL: Wen's tug motor is ready, a hundred and fifty kilowatts, and this floor can't hold the load test, but plant two can. So we're moving Betsy, for her first move in eleven years.
+148. EARL: Wen's tug motor is ready, a hundred and fifty kilowatts, and this floor can't hold the load test, but plant two can. So we're moving Betsy. It's her first move in eleven years.
     얼: 웬의 150킬로와트 예인선 모터가 준비됐는데, 이 바닥은 부하 시험을 못 버티고 2공장은 버텨. 그래서 베치를 옮긴다. 11년 만의 첫 이사야.
 
-149. LILY: Betsy's moving to plant two, when Betsy's never moved anywhere?
-    릴리: 한 번도 이사 안 간 베치가 2공장으로 간다고요?
+149. LILY: Betsy's moving to plant two? She's never moved anywhere.
+    릴리: 베치가 2공장으로 간다고요? 한 번도 이사 간 적 없는데.
 
-150. EARL: She's going where the heavy things are, and Monday morning at seven a.m., at the first huddle, somebody new is going to ask the question.
-    얼: 무거운 것들이 있는 데로 가는 거지. 월요일 아침 일곱 시 첫 허들에서, 새로운 누군가가 그 질문을 할 거다.
+150. EARL: She's going where the heavy things are. And on Monday at seven a.m., at the first huddle there, somebody new is going to ask the question.
+    얼: 무거운 것들이 있는 데로 가는 거지. 그리고 월요일 아침 일곱 시, 거기서 하는 첫 허들에서 새로운 누군가가 그 질문을 할 거다.
 
 ---
 

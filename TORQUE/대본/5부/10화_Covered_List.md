@@ -21,7 +21,7 @@
 002. EARL: It's not a flip phone, it's a phone that folds, and there's a difference.
     얼: 폴더폰 아니야. 접히는 폰이야. 차이가 있어.
 
-003. SAM: Morning, everybody, gather around Betsy. Tyler, read it slowly, it's seven a.m. on a Monday.
+003. SAM: Morning, everybody, gather around Betsy. Tyler, read it slowly, because it's seven a.m. on a Monday.
     샘: 다들 좋은 아침, 베치 앞으로 모여. 타일러, 천천히 읽어. 월요일 아침 일곱 시니까.
 
 004. TYLER: "Breaking. Federal regulators add foreign-made drones and critical drone components to the Covered List, citing national security. New models will no longer receive approval for sale in the US."
@@ -30,7 +30,7 @@
 005. GLORIA: The Covered List? What's that, another list I'm not on?
     글로리아: 대상 목록이라. 그게 뭔데? 나 빠진 목록이 또 생긴 거야?
 
-006. WEN: It's a list from the communications regulators of equipment that's considered a security risk, and if you're on it, you can't get new approval to sell anything that uses radio, which drones do.
+006. WEN: It's a list the communications regulators keep of equipment they consider a security risk. If you're on it, you can't get new approval to sell anything that uses radio, and drones do.
     웬: 통신 규제 당국이 보안 위험으로 보는 장비 목록이에요. 거기 오르면 무선을 쓰는 건 뭐든 새로 판매 승인을 못 받아요. 드론은 무선을 쓰고요.
 
 007. EARL: Say it in plain English, Doc.
@@ -84,7 +84,7 @@
 023. HANK: Mr. Kowalski, I'm Hank Lindqvist, and I sell farm drones in Kearney, Nebraska, the spraying kind that fly over corn and soybeans and spray for bugs.
     행크: 코왈스키 씨, 행크 린드크비스트요. 네브래스카 커니에서 농업용 드론을 팔아요. 옥수수랑 콩밭 위로 날면서 방제하는 거요.
 
-024. SAM: Nice to meet you, Hank, what can I do for you?
+024. SAM: Nice to meet you, Hank. What can I do for you?
     샘: 반가워요, 행크. 뭘 도와드릴까요?
 
 025. HANK: Ninety percent of the spraying drones in this country are made in China, and my whole business is Chinese drones. Farmers love them because they're cheap and they work. As of this morning, the new models are dead.
@@ -99,7 +99,7 @@
 028. SAM: I understand the security argument, but I also understand you.
     샘: 안보 논리도 이해하지만, 그쪽 사정도 이해해요.
 
-029. HANK: I understand the security argument too, Mr. Kowalski, I'm not stupid. I just wish somebody had built the American version before they banned the Chinese one.
+029. HANK: I understand the security argument too, Mr. Kowalski. I'm not stupid. I just wish somebody had built the American version before they banned the Chinese one.
     행크: 나도 안보 논리는 이해해요, 코왈스키 씨. 바보 아니니까. 다만 중국산을 금지하기 전에 누가 미국판을 먼저 만들어 놨으면 좋았을 텐데요.
 
 030. SAM: That's fair, Hank, that's really fair.
@@ -117,10 +117,10 @@
 034. SAM: I'll call you in the spring, Hank, I promise. Write your number down for Tyler.
     샘: 봄에 전화할게요, 행크. 약속해요. 타일러한테 번호 남겨 주세요.
 
-035. HANK: Thank you, you're the first person today who didn't just say "national security" and hang up.
+035. HANK: Thank you. You're the first person today who didn't just say "national security" and hang up.
     행크: 고마워요. 오늘 "국가 안보"라고만 하고 끊지 않은 사람은 당신이 처음이에요.
 
-036. TYLER: Sam, I have seventeen voicemails and I've talked to nine companies, and if you add it all up, people want about fifteen thousand motors in the next four months.
+036. TYLER: Sam, I have seventeen voicemails, and I've talked to nine companies. If you add it all up, people want about fifteen thousand motors in the next four months.
     타일러: 샘, 음성 메시지가 열일곱 개고, 회사 아홉 곳이랑 통화했어요. 다 합치면 앞으로 넉 달 동안 모터 1만 5천 개쯤 원해요.
 
 037. GLORIA: Fifteen thousand, and our drone line can do how many?
@@ -135,7 +135,7 @@
 040. SAM: Okay, everybody to the conference room, and bring coffee. This is a triage morning.
     샘: 좋아, 다들 회의실로. 커피 들고 와. 오늘 아침은 우선순위 분류야.
 
-041. GLORIA: Triage, huh, you've been listening to Erin.
+041. GLORIA: Triage, huh? You've been listening to Erin.
     글로리아: 트리아지라. 에린 말 듣고 다녔구나.
 
 042. SAM: Every night for twenty years. Okay, Wen, draw the line on the whiteboard.
@@ -145,7 +145,7 @@
     웬: 생산 능력부터요. 지금 하루 드론 모터 40개, 2교대면 60개예요. 지금부터 2월 11일까지 근무일이 33일쯤이에요. 크리스마스랑 새해 빼고요.
 
 044. MARCUS: So at sixty a day, that's about two thousand motors total.
-    마커스: 그럼 하루 예순 개면 총 이천 개쯤이네요.
+    마커스: 그럼 하루 60개면 총 2,000개쯤이네요.
 
 045. WEN: About two thousand. The Army needs eighteen hundred, so that leaves two hundred for everybody else.
     웬: 2천 개쯤이요. 육군이 1,800개 필요하니까 나머지한텐 200개 남아요.
@@ -159,8 +159,8 @@
 048. SAM: The timekeeping system went live last week, and Pruitt comes back January sixth.
     샘: 근태 시스템은 지난주에 가동했어요. 프루잇은 1월 6일에 다시 와요.
 
-049. GLORIA: And until then, runway is five weeks, in red. But these commercial customers are calling us, we're not calling them. For the first time in our history, we can ask for a deposit up front, fifty percent.
-    글로리아: 그때까지 런웨이는 5주, 빨간색이야. 이 상업 고객들은 우리가 전화한 게 아니라 그쪽이 전화한 거야. 그러니까 회사 역사상 처음으로 선금 50퍼센트를 요구할 수 있어.
+049. GLORIA: And until then, runway is five weeks, in red. But these commercial customers are calling us. We're not calling them. For the first time in our history, we can ask for a deposit up front, fifty percent.
+    글로리아: 그때까지 런웨이는 5주, 빨간색이야. 근데 이 상업 고객들은 우리가 전화한 게 아니라 그쪽이 전화한 거야. 그러니까 회사 역사상 처음으로 선금 50퍼센트를 요구할 수 있어.
 
 050. TYLER: Fifty percent up front? Nobody pays fifty percent up front.
     타일러: 선금 50퍼센트요? 그걸 누가 내요.
@@ -177,25 +177,25 @@
 054. TYLER: The Army, obviously. It's soldiers first, and that's not even a question.
     타일러: 당연히 육군이죠. 병사 먼저. 질문거리도 안 돼요.
 
-055. EARL: It's a question to me. I keep thinking about the guy from Nebraska, Hank. Farmers feed this country, and they're hurting, and my uncle lost his farm in '85.
+055. EARL: It's a question to me. I keep thinking about the guy from Nebraska, Hank. Farmers feed this country, and they're hurting. My uncle lost his farm in '85.
     얼: 나한텐 질문거리야. 네브래스카 그 사람, 행크 말이야. 농부들이 이 나라를 먹여 살리는데 지금 힘들어. 우리 삼촌도 85년에 농장 잃었어.
 
 056. TYLER: Earl, with respect, a farmer can wait a season, but a soldier with no drone can't.
     타일러: 얼, 죄송하지만 농부는 한 철 기다릴 수 있어도, 드론 없는 병사는 못 기다려요.
 
-057. EARL: A farmer who waits a season might not have a farm next season, just ask my uncle.
+057. EARL: A farmer who waits a season might not have a farm next season. Just ask my uncle.
     얼: 한 철 기다린 농부는 다음 철에 농장이 없을 수도 있어. 우리 삼촌한테 물어봐.
 
 058. GLORIA: And then there's the pipeline company in Texas, the delivery startup, and the university. Everybody's got a story, Earl.
     글로리아: 그리고 텍사스 송유관 회사, 배송 스타트업, 대학교도 있어. 다들 사연이 있다고, 얼.
 
-059. WEN: Can I say something? We can't build spraying drone motors this winter anyway. They're bigger, and it's a different design. Hank doesn't need us in January, he needs us in May.
+059. WEN: Can I say something? We can't build spraying drone motors this winter anyway. They're bigger, and it's a different design. Hank doesn't need us in January. He needs us in May.
     웬: 한마디 해도 돼요? 어차피 이번 겨울엔 방제 드론 모터를 못 만들어요. 더 크고 설계도 달라요. 행크는 1월이 아니라 5월에 우리가 필요해요.
 
 060. EARL: So we design it now and build it in the spring.
     얼: 그럼 지금 설계하고 봄에 만들면 되겠네.
 
-061. WEN: Exactly. That's not choosing soldiers over farmers, it's choosing the right time for each one.
+061. WEN: Exactly. That's not choosing soldiers over farmers. It's choosing the right time for each one.
     웬: 맞아요. 그건 농부 대신 병사를 고르는 게 아니라, 각자한테 맞는 때를 고르는 거예요.
 
 062. EARL: Hm, okay, I can live with that.
@@ -240,8 +240,8 @@
 075. GLORIA: She's right, Sam. I want the deposits, and I want them badly, but a deposit is a promise. If we take the money and miss March, those customers will never call again.
     글로리아: 웬 말이 맞아, 샘. 선금 받고 싶어. 간절히. 근데 선금은 약속이야. 돈 받고 3월을 못 맞추면 그 고객들은 다신 전화 안 해.
 
-076. SAM: So what do you want, to take no deposits?
-    샘: 그럼 어쩌자고요? 선금 안 받아요?
+076. SAM: So what do you want? No deposits at all?
+    샘: 그럼 어쩌자고요? 선금을 아예 안 받아요?
 
 077. GLORIA: Take deposits only for what Earl says he can build, not what you dream he can build. Earl, how many in March, honestly?
     글로리아: 얼이 만들 수 있다고 하는 만큼만 받아. 네가 꿈꾸는 만큼 말고. 얼, 솔직히 3월에 몇 개야?
@@ -256,7 +256,7 @@
     타일러: 1만 1천 개를 거절한다고요?
 
 081. GLORIA: We're going to say "not yet" to eleven thousand motors. "Not yet" is a sales word, Tyler. Use it.
-    글로리아: 만천 개한테 '아직은'이라고 하는 거야. '아직은'은 영업 용어야, 타일러. 써먹어.
+    글로리아: 1만 1천 개한테 '아직은'이라고 하는 거야. '아직은'은 영업 용어야, 타일러. 써먹어.
 
 082. WEN: Thirty-six hundred is a number I can believe.
     웬: 3,600개면 믿을 수 있는 숫자예요.
@@ -267,7 +267,7 @@
 084. GLORIA: At about three hundred and fifty a motor, half up front, that's about six hundred thousand dollars in January. Runway goes from five weeks to nine. That's green, and I'll buy a new green marker.
     글로리아: 모터 하나 350달러쯤에 절반 선금이면 1월에 60만 달러쯤 들어와. 런웨이가 5주에서 9주로. 초록색이야. 초록 마커 새로 살게.
 
-085. MARCUS: Can I ask who designs the second line, when Wen and I are already working nights on the Army firmware, separately, through a window?
+085. MARCUS: Can I ask who designs the second line? Wen and I are already working nights on the Army firmware, separately, through a window.
     마커스: 누가 두 번째 라인을 설계해요? 박사님이랑 저는 이미 밤마다 육군 펌웨어 하고 있잖아요. 따로따로, 창문 너머로.
 
 086. WEN: The second line is mechanical, with fixtures, winding, and assembly. That's Earl and me, with no section nine and no window.
@@ -288,10 +288,10 @@
 091. PATTY: They're sold out until March. Everybody in drones called them this morning. They gave us what they had, and it covers the Army order, barely.
     패티: 3월까지 매진이래요. 오늘 아침 드론 업계가 다 전화했대요. 있는 건 다 줬는데, 육군 주문 겨우 채울 정도예요.
 
-092. SAM: And what about for the extra?
+092. SAM: And what about the extra?
     샘: 그럼 추가분은?
 
-093. PATTY: There's a distributor in Kentucky called Bluegrass Industrial Supply that says they have Japanese bearings of the same grade in stock, for ten percent more, but I need a yes by three o'clock.
+093. PATTY: There's a distributor in Kentucky called Bluegrass Industrial Supply. They say they have Japanese bearings of the same grade in stock for ten percent more, but I need a yes by three o'clock.
     패티: 켄터키에 블루그래스 인더스트리얼 서플라이라는 유통업체가 있는데, 같은 등급 일본산 베어링 재고가 있대요. 10퍼센트 더 비싸요. 세 시까지 예스가 필요해요.
 
 094. SAM: Do it, and order enough for the Army buffer too, in case Cincinnati's short.
@@ -307,12 +307,12 @@
     제이든: 또요? 11월에 바꿨잖아요.
 
 098. EARL: And we're changing it again in December. That's manufacturing, Jayden, and the floor is never finished. Darnell, you're moving to drone winding on second shift.
-    얼: 12월에 또 바꾸는 거야. 그게 제조업이야, 제이든. 현장은 끝이 없어. 다넬, 넌 2교대 드론 권선으로 옮긴다.
+    얼: 12월에 또 바꾸는 거야. 그게 제조업이야, 제이든. 현장은 끝이 없어. 대넬, 넌 2교대 드론 권선으로 옮긴다.
 
 099. DARNELL: Second shift? My son has basketball at six.
     대넬: 2교대요? 아들 농구가 여섯 시인데.
 
-100. EARL: Then you start at four, take a break at six, watch the first half on your phone, and come back, and I'll cover. Don't tell Pruitt, actually, do tell Pruitt, and put it in the system with the right code.
+100. EARL: Then you start at four, take a break at six, watch the first half on your phone, and come back. I'll cover. Don't tell Pruitt. Actually, do tell Pruitt, and put it in the system with the right code.
     얼: 그럼 네 시에 시작해서 여섯 시에 쉬고, 폰으로 전반전 보고 돌아와. 내가 메워 줄게. 프루잇한텐 말하지 마. 아니, 말해. 시스템에 맞는 코드로 넣어.
 
 101. DARNELL: Thanks, Earl, really.
@@ -321,10 +321,10 @@
 102. EARL: Patty, you're the drone line lead on first shift. You know every part and every count, and you write everything down.
     얼: 패티, 넌 1교대 드론 라인 반장이야. 부품이며 수량이며 다 알고, 다 적잖아.
 
-103. PATTY: Me, a lead, when I've been here a year?
+103. PATTY: Me, a lead? I've only been here a year.
     패티: 제가요? 반장이요? 온 지 1년밖에 안 됐는데요.
 
-104. EARL: You've been here a year and you're the only person Pruitt said anything nice about. That's a lead.
+104. EARL: You've been here a year, and you're the only person Pruitt said anything nice about. That's a lead.
     얼: 1년 됐고, 프루잇이 좋은 말 한 사람은 너뿐이야. 그게 반장이지.
 
 105. JAYDEN: And what about me, Earl?
@@ -339,7 +339,7 @@
 108. EARL: Patty's older than you, and you taught her the torque wrench last year. Age doesn't matter, hands matter.
     얼: 패티도 너보다 나이 많은데, 작년에 네가 토크 렌치 가르쳤잖아. 나이는 상관없어. 손이 중요해.
 
-109. WEN: Earl, about the fixtures for line two, if we put them here near the loading dock, the parts don't have to cross the whole building.
+109. WEN: Earl, about the fixtures for line two. If we put them here near the loading dock, the parts don't have to cross the whole building.
     웬: 얼, 2번 라인 지그요. 여기 하역장 근처에 두면 부품이 건물 전체를 안 가로질러도 돼요.
 
 110. EARL: That's where the Haverford pallets go, Doc.
@@ -387,14 +387,14 @@
 124. WEN: If you want to call it that, sure.
     웬: 그렇게 부르고 싶으시면요.
 
-125. EARL: I'm calling it that, and her name's Bonnie. Don't argue with me, you already won one today.
+125. EARL: I'm calling it that, and her name's Bonnie. Don't argue with me, because you already won one today.
     얼: 그렇게 부를 거야. 이름은 보니. 토 달지 마. 오늘 벌써 한 번 이겼잖아.
 
 126. GLORIA: Okay, everybody, it's the Monday before Christmas, and we have five minutes of fun before second shift starts. There's pizza that Earl paid for, and it is not a drone cost.
     글로리아: 자, 다들. 2교대 시작 전에 5분만 놀자. 크리스마스 전 월요일이잖아. 얼이 낸 피자 있어. 드론 비용 아니야.
 
 127. TYLER: I want everybody to know I'm sorry about the pizza in Pruitt's report.
-    타일러: 프루잇 보고서에 들어간 피자는 다들 죄송해요.
+    타일러: 프루잇 보고서에 피자 들어간 거, 다들한테 정말 죄송해요.
 
 128. EARL: Kid, they're gonna put that pizza on your gravestone.
     얼: 얘, 그 피자는 네 묘비에 새겨질 거다.
@@ -424,7 +424,7 @@
     샘: 그 사람 말이 맞아. 새 규정이 옳은지 그른지는 모르겠어. 진작 했어야 했다는 사람도 있고, 행크 같은 사람을 아프게 한다는 사람도 있지. 둘 다 맞을 수도 있어.
 
 137. DARNELL: Both are true. I was in the Army, and I've seen what those cheap drones can do in the wrong hands. And my grandpa farms in Indiana. Both are true.
-    대넬: 둘 다 맞아요. 전 군대 있을 때 그 싼 드론이 나쁜 손에서 뭘 하는지 봤어요. 근데 할아버지는 인디애나에서 농사지으세요. 둘 다 맞아요.
+    대넬: 둘 다 맞아요. 전 군대 있을 때 그 싼 드론이 나쁜 손에서 뭘 하는지 봤어요. 그리고 우리 할아버지는 인디애나에서 농사지으세요. 둘 다 맞아요.
 
 138. SAM: Then here's what I know. The only way to help both of them is to build the American version, and that's us, that's this room. So eat your pizza, because January's going to be loud.
     샘: 그럼 내가 아는 건 이거야. 둘 다 도울 방법은 미국판을 만드는 것뿐이고, 그게 우리야. 이 방이야. 그러니까 피자 먹어. 1월은 시끄러울 거니까.
