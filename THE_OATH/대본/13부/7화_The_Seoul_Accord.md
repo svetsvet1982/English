@@ -7,7 +7,7 @@
 > - 배경: 용산 대통령실 대기실(2038년 4월 9일 금 오후 2시 30분) → 용산 대통령실 긴 탁자의 방, 서명식(오후 3시~3시 50분) → 대기실, 볼티모어·대서양에서 온 전화(오후 4시 10분~5시) → 귀국길 에어포스 원, 상원에서 온 전화(밤 11시, 태평양 상공)
 > - 등장인물: Dan, Aisha, June, Elena, Deputy Minister Viktor Saran, President Han Seo-yeon, Mr. Oh, President Mirko Draven, Secretary Miriam Adler, Ambassador Nora Calder, Despina Kostas(전화), Captain Maria Kostas(위성 전화), Sen. Harold "Hal" Prescott(전화), Sen. Hank Pruitt(전화), Ben Whitaker(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a signing ceremony", "remarks", "the signatories", "enter into force", "transmit to the Senate", "ratify / ratification", "a reservation", "an understanding", "whip count", "The real fight starts now."
+> - 이번 화의 핵심 표현: "a signing ceremony", "remarks", "trade folders", "enter into force", "transmit to the Senate", "floor time", "a reservation", "an understanding", "an article-by-article analysis", "The real fight starts now."
 > - 복선/연결: 6화 이니셜 31쪽·조약 전환·허드슨 스타호 30일 · 1화 데스피나 "서명할 때 얼굴을 보라" · 12부 17화 코스타스 4월 다른 배로 복귀 · 1화 행크 "골칫거리" · 8화 외교위 청문회
 
 ---
@@ -41,7 +41,7 @@
 009. JUNE: Remarks are a short speech at an event, not a big speech. Owen says remarks are speeches that know when to sit down.
     준: 발언은 행사에서 하는 짧은 연설이에요, 큰 연설 말고요. 오언 말로는 언제 앉아야 할지 아는 연설이래요.
 
-010. ELENA: Your tie is crooked, so come here. Today you should look like a host, not a guest.
+010. ELENA: Your tie is crooked. Come here. Today you should look like a host, not a guest.
     엘레나: 넥타이 비뚤어졌어, 이리 와. 오늘은 손님 말고 주인처럼 보여야 해.
 
 011. DAN: It's President Han's table, not mine, and I'm just a very tired guest.
@@ -86,13 +86,13 @@
 024. HAN: Geugeosi jeong-ui sijak-imnida. Geurigo joesonghamnida, jinjja-ro yangpa-reul sseol-go wasseoyo.
     한서연: 그것이 정의 시작입니다. 그리고 죄송합니다, 진짜로 양파를 썰고 왔어요.
 
-025. OH: That is the beginning of jeong. And she apologizes, because she really was cutting onions before she came.
+025. OH: That is the beginning of jeong. And she apologizes: she really was cutting onions before she came.
     오 씨: 그것이 정의 시작입니다. 그리고 사과드린답니다. 오기 전에 정말 양파를 썰고 오셨대요.
 
 026. SARAN: Onions, just as I told you at five in the morning, Miriam.
     사란: 양파네요. 새벽 다섯 시에 말한 그대로요, 미리엄.
 
-027. ADLER: You did tell me, Viktor, so for once, you owe me nothing.
+027. ADLER: You did tell me, Viktor. For once, you owe me nothing.
     애들러: 그러셨죠, 빅토르. 이번만은 저한테 빚진 거 없어요.
 
 028. DRAVEN: I will speak in English, so my interpreter can rest. He has worked very hard this week making me sound polite.
@@ -104,20 +104,20 @@
 030. DRAVEN: Last year, for one hundred and fifty-six days, she watched one ship that did not pass. She asked me every Sunday when it would leave, and I had no answer.
     드라벤: 작년에 156일 동안, 어머니는 지나가지 않는 배 한 척을 봤소. 일요일마다 그 배가 언제 떠나냐고 물으셨지만 난 대답이 없었소.
 
-031. DRAVEN: Today I can tell her that every ship will pass and no ship will stay. That's all, because my mother likes short speeches.
-    드라벤: 오늘은 모든 배가 지나가고 어떤 배도 머무르지 않을 거라고 말씀드릴 수 있소. 그게 다요. 어머니는 짧은 연설을 좋아하시니까.
+031. DRAVEN: Today I can tell her that every ship will pass and no ship will stay. That's all. My mother likes short speeches.
+    드라벤: 오늘은 모든 배가 지나가고 어떤 배도 머무르지 않을 거라고 말씀드릴 수 있소. 그게 다요. 어머니는 짧은 연설을 좋아하시거든.
 
-032. AISHA: That was only forty seconds, so he beat Owen by a mile.
-    아이샤: 겨우 40초였어요. 오언을 크게 이겼네요.
+032. AISHA: That was only forty seconds, sir. He beat Owen by a mile.
+    아이샤: 겨우 40초였어요, 대통령님. 오언을 크게 이겼네요.
 
 033. DAN: President Han and President Draven, on Tuesday I learned a Korean saying, "Sijagi banida," which means starting is half.
     댄: 한 대통령님, 드라벤 대통령님, 저는 화요일에 한국 속담을 하나 배웠습니다. "시작이 반이다." 시작하면 반은 한 것이라는 뜻이죠.
 
 034. DAN: Last night, our teams finished the other half, with forty brackets, thirty-one pages, and a lot of noodles. I was told not to mention the noodles, so I won't.
-    댄: 어젯밤 우리 팀들이 괄호 마흔 개, 31쪽, 그리고 라면 많이로 나머지 반을 끝냈습니다. 라면 얘기는 하지 말라고 들었으니, 안 하겠습니다.
+    댄: 어젯밤 우리 팀들이 괄호 마흔 개, 31쪽, 그리고 엄청난 양의 라면과 함께 나머지 반을 끝냈습니다. 라면 얘기는 하지 말라고 들었으니, 안 하겠습니다.
 
 035. GUESTS: Ha! He just mentioned the noodles, Mr. President!
-    손님들: 하! 방금 국수 얘기 하셨잖아요, 대통령님!
+    손님들: 하! 방금 라면 얘기 하셨잖아요, 대통령님!
 
 036. DAN: This accord says two simple things: ships may pass, and nobody turns off the lights in a hospital, not in Darovo, not in New York, and not anywhere.
     댄: 이 협정은 간단한 두 가지를 말합니다. 배는 지나갈 수 있고, 누구도 병원의 불을 끄지 않는다는 겁니다. 다로보에서도, 뉴욕에서도, 어디에서도요.
@@ -146,19 +146,19 @@
 044. DRAVEN: Your pen is old, Mister Reardon, older than this accord.
     드라벤: 펜이 낡았군, 레이든 씨. 이 협정보다 오래됐소.
 
-045. DAN: It's twelve years old, and my chief of staff gave it to me the day we left a law firm. It only signs things for people who were waiting.
+045. DAN: It's twelve years old. My chief of staff gave it to me the day we walked out of the firm. It only signs things for people who were waiting.
     댄: 12년 됐어요. 비서실장이 우리가 로펌을 나온 날 줬죠. 기다린 사람들을 위한 것에만 서명하는 펜이에요.
 
 046. DRAVEN: Then let it sign mine too, since my mother has been waiting.
     드라벤: 그럼 내 것에도 서명하게 하시오. 내 어머니도 기다렸으니.
 
-047. ELENA: Danny, look at his face, because Despina asked you to.
-    엘레나: 대니, 그 사람 얼굴 봐. 데스피나가 부탁했잖아.
+047. ELENA: Danny, look at his face right now, the way Despina asked you to.
+    엘레나: 대니, 지금 그 사람 얼굴 봐. 데스피나가 부탁한 대로.
 
 048. DAN: I'm looking.
     댄: 보고 있어.
 
-049. ADLER: Both copies are signed by both men at three-thirty-eight p.m., Seoul time, so write it down.
+049. ADLER: Both copies are signed by both men at three-thirty-eight p.m., Seoul time. Write it down.
     애들러: 두 사람 모두 두 부에 서명 완료했어요. 서울 시각 오후 3시 38분, 적어 두세요.
 
 050. HAN: Chukhahamnida, du bun da. Geurigo bam-sae il-han modu-ege gamsahamnida.
@@ -173,7 +173,7 @@
 053. DAN: What did she say? Was she happy, or was she suspicious?
     댄: 뭐라고 하셨어요? 기뻐하셨어요, 아니면 의심하셨어요?
 
-054. DRAVEN: She said it's better than our honey, and then she said, "Don't tell anyone in the village I said that." So there are two things.
+054. DRAVEN: She said it's better than our honey, and then she said, "Don't tell anyone in the village I said that." So that's two things.
     드라벤: 우리 꿀보다 낫다고 하시고는 "마을 사람들한텐 내가 그랬다고 하지 마라"고 하셨소. 그러니까 두 가지요.
 
 055. DAN: Both true.
@@ -203,7 +203,7 @@
 063. DAN: Mrs. Kostas, did you see his face, the way you asked me to?
     댄: 코스타스 부인, 보라고 하신 대로 그 사람 얼굴 보셨어요?
 
-064. DESPINA: I saw it. When he signed, he didn't look at the paper but at the window, like a man thinking about his mother, and I know that look.
+064. DESPINA: I saw it. When he signed, he didn't look at the paper. He looked at the window, like a man thinking about his mother, and I know that look.
     데스피나: 봤어요. 서명할 때 종이 말고 창문을 봤어요. 엄마를 생각하는 남자처럼요. 전 그 눈빛을 알아요.
 
 065. DAN: That's what I saw too, Mrs. Kostas. Exactly that.
@@ -215,7 +215,7 @@
 067. DAN: Your daughter is on the other line, calling from the Atlantic.
     댄: 따님이 다른 회선에 있어요, 대서양에서요.
 
-068. DESPINA: I know, because she called me first, as she always does now, ever since December. Tell her to eat.
+068. DESPINA: I know. She called me first, as she always does now, ever since December. Tell her to eat.
     데스피나: 알아요. 저한테 먼저 전화했어요. 12월부터 늘 저한테 먼저 해요. 먹으라고 전해 주세요.
 
 069. KOSTAS: Mr. President, this is Captain Kostas on the Ocean Meridian, four hundred miles west of the Azores. I watched it on a phone in the galley with eleven sailors.
@@ -242,7 +242,7 @@
 076. DAN: And the Valdorians?
     댄: 발도리아는요?
 
-077. SARAN: The Valdorians, Captain, would prefer that you not do push-ups on the pier, because the guards still talk about it.
+077. SARAN: The Valdorians, Captain, would prefer that you not do push-ups on the pier. The guards still talk about it.
     사란: 발도리아는, 선장님, 부두에서 팔굽혀펴기는 안 하셨으면 해요. 경비병들이 아직도 그 얘기를 하거든요.
 
 078. KOSTAS: Who is that?
@@ -257,7 +257,7 @@
 081. SARAN: Mr. President, I would like to withdraw my request completely.
     사란: 대통령님, 요청을 완전히 철회하고 싶습니다.
 
-082. DAN: Permission granted again, Captain, so go get your ship.
+082. DAN: Permission granted again, Captain. Go get your ship.
     댄: 다시 허가합니다, 선장님. 가서 배 찾아와요.
 
 083. KOSTAS: Thank you, sir. It's my crew first, then me, then the cargo, and this time the cargo might include a tractor someone has been driving.
@@ -326,7 +326,7 @@
 104. DAN: If?
     댄: 드리면요?
 
-105. PRESCOTT: Everything in the Senate starts with "if," Mr. President, so have a good flight.
+105. PRESCOTT: Everything in the Senate starts with "if," Mr. President. Have a good flight.
     프레스콧: 상원의 모든 건 "만약"으로 시작해요, 대통령님. 비행 잘 하세요.
 
 106. AISHA: It's eleven p.m. on Air Force One, somewhere over the Pacific, sir, and everyone is asleep except you, me, and Ben on the phone.
@@ -350,13 +350,13 @@
 112. DAN: Ben, who's the first person I should call when we land?
     댄: 벤, 착륙하면 제일 먼저 누구한테 전화해야 해요?
 
-113. BEN: You know who, sir, because he's already left you a message.
-    벤: 아시잖아요, 대통령님. 벌써 메시지 남기셨어요.
+113. BEN: You know who, sir. He's already left you a voice message.
+    벤: 아시잖아요, 대통령님. 벌써 음성 메시지 남기셨어요.
 
-114. HANK: Danny, it's Hank, and I read all thirty-one pages on my phone, while sitting on a tractor, so don't ask.
+114. HANK: Danny, it's Hank. I read all thirty-one pages on my phone, sitting on a tractor, so don't ask.
     행크: 대니, 행크야. 31쪽 전부 휴대폰으로 읽었어. 트랙터 위에서. 묻지 마.
 
-115. HANK: It's better than I thought, and it's not good enough yet. Call me when you land, because I'll be the problem I promised to be.
+115. HANK: It's better than I thought, and it's not good enough yet. Call me when you land. I'll be the problem I promised to be.
     행크: 생각보다 나아. 그리고 아직 충분하진 않아. 착륙하면 전화해. 약속한 대로 골칫거리가 되어 줄게.
 
 116. AISHA: That's the whole message, and it's thirty-one seconds long.
@@ -368,8 +368,8 @@
 118. AISHA: Sir, can I say something? I know it's feelings after, but it's eleven p.m. over the Pacific, and feelings are allowed over the Pacific.
     아이샤: 대통령님, 한마디 해도 돼요? 감정은 나중에인 거 알아요. 근데 태평양 위 밤 열한 시잖아요. 태평양 위에선 감정이 허용돼요.
 
-119. DAN: Over the Pacific, yes, because these are international waters.
-    댄: 태평양 위에선, 네. 공해니까요.
+119. DAN: Over the Pacific, yes, feelings are allowed. These are international waters.
+    댄: 태평양 위에선, 네, 감정 허용이에요. 공해니까요.
 
 120. AISHA: I'm proud of this one, and of everyone. Miriam is asleep sitting up, Nora is asleep with a pen in her hand, and June cried twice this week and says it was jet lag.
     아이샤: 이번 건 자랑스러워요, 모두가요. 미리엄은 앉은 채로 자고, 노라는 펜을 쥔 채 자고 있어요. 준은 이번 주에 두 번 울고 시차 때문이래요.
@@ -377,7 +377,7 @@
 121. DAN: And you?
     댄: 그럼 아이샤는요?
 
-122. AISHA: I'm tired, sir, the kind of tired that sleep doesn't fix. But not tonight, because tonight it's the good kind.
+122. AISHA: I'm tired, sir, the kind of tired that sleep doesn't fix. But not tonight. Tonight it's the good kind.
     아이샤: 피곤해요, 대통령님. 잠으로는 안 풀리는 피곤함이요. 그래도 오늘 밤은 아니에요. 오늘 밤은 좋은 피곤함이에요.
 
 123. DAN: Aisha, if it ever stops being the good kind, I want to know first.
@@ -389,7 +389,7 @@
 125. DAN: Condition three, yes, and I remember it well.
     댄: 세 번째 조건, 네, 잘 기억해요.
 
-126. ELENA: Danny, you're still awake, and it's one a.m. somewhere, although I don't know where.
+126. ELENA: Danny, you're still awake. It's one a.m. somewhere, but I don't know where.
     엘레나: 대니, 아직 안 자네. 어딘가는 새벽 한 시야, 어딘지는 모르겠지만.
 
 127. DAN: I'm counting.
@@ -440,7 +440,7 @@
 142. ELENA: Most of your lines are his lines, Danny, and you just put them in better suits.
     엘레나: 당신 대사 대부분이 아버님 대사야, 대니. 당신은 그냥 더 좋은 정장을 입힐 뿐이지.
 
-143. AISHA: Sir, I'm sorry, but there's one last thing, because June has the headline for tomorrow morning in Washington.
+143. AISHA: Sir, I'm sorry, but there's one last thing. June has the headline for tomorrow morning in Washington.
     아이샤: 대통령님, 죄송한데 마지막 하나요. 준이 워싱턴 내일 아침용 헤드라인을 갖고 있어요.
 
 144. JUNE: It says, "Reardon, Draven Sign Seoul Accord as Senate Fight Begins." Sir, they're writing the second half already, before we've even landed.
@@ -455,14 +455,14 @@
 147. DAN: What's the word?
     댄: 그 단어가 뭔데요?
 
-148. JUNE: It's "geuman," which is word eighteen-sixteen, so use it on Senator Pruitt.
+148. JUNE: It's "geuman," word eighteen-sixteen. Use it on Senator Pruitt.
     준: "그만"이요. 1,816번째 단어예요. 프루잇 의원님한테 쓰세요.
 
-149. ELENA: Go to sleep, Danny, because fifty-six will still be fifty-six in the morning.
+149. ELENA: Go to sleep, Danny. Fifty-six will still be fifty-six in the morning.
     엘레나: 자, 대니. 쉰여섯은 아침에도 쉰여섯일 테니까.
 
 150. DAN: Let me say it plain. We signed a promise in Seoul today that ships pass and hospitals stay lit. Now I need eleven more senators, and the real fight starts now.
-    댄: 쉽게 말할게. 오늘 서울에서 배는 지나가고 병원엔 불이 켜져 있다는 약속에 서명했어. 이제 상원의원 열한 명이 더 필요해. 진짜 싸움은 지금부터야.
+    댄: 쉽게 말할게요. 오늘 서울에서 배는 지나가고 병원엔 불이 켜져 있다는 약속에 서명했어. 이제 상원의원 열한 명이 더 필요해. 진짜 싸움은 지금부터야.
 
 ---
 
