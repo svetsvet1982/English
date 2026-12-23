@@ -7,14 +7,14 @@
 > - 배경: 모트 헤이븐 149번가 지역구 사무실(디의 옛 사무실), 난방 꺼진 월요일 아침(2029년 4월 2일 월 오전 9시) → 같은 사무실, 추방 날짜가 잡힌 가족과 애버내시 센터의 일라이·프랭크(정오) → 같은 사무실, 보훈부 연락관의 전화와 패트릭 도일(오후 3시) → 사무실 앞 인도(오후 6시). 봄.
 > - 등장인물: Dan, Terrence, Rosa Quiñones(지역구 민원 담당, 단역), Clarence Odell(참전용사, 단역), Yesenia Mejía(민원인, 단역), Eli Ward, Frank DeLuca, Mr. Pike(보훈부 의회 연락관, 전화, 단역), Patrick Doyle, Aisha(전화), June(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "casework", "caseworker", "privacy release form", "congressional inquiry", "liaison", "back pay", "removal order", "in absentia", "motion to reopen", "automatic stay", "fair market value", "service contract"
+> - 이번 화의 핵심 표현: "casework", "caseworker", "privacy release form", "congressional inquiry", "liaison", "back pay", "removal order", "in absentia", "motion to reopen", "automatic stay", "business days", "service contract"
 > - 복선/연결: 테런스의 312건(6화) · 도일의 '두 시간 보일러' 약속(4부 18화) · 애버내시 센터와 일라이(리먼 학점·LSAT) · 서턴의 유죄 인정 · 위조 메모 자금 추적 — 와이오밍 '리지라인'(→13화) · 프레스턴 에임스의 아침 식사 초대와 빅토리아의 안부(→8화)
 
 ---
 
 ## 대본
 
-001. TERRENCE: Morning, Congressman, but don't take your coat off, because the boiler died on Saturday and it's forty-eight degrees in here.
+001. TERRENCE: Morning, Congressman. Don't take your coat off. The boiler died on Saturday, and it's forty-eight degrees in here.
     테런스: 좋은 아침입니다, 의원님. 코트는 벗지 마세요. 토요일에 보일러가 죽어서 여기 9도예요.
 
 002. DAN: Forty-eight degrees in April? Is the heat on anywhere in this building?
@@ -35,7 +35,7 @@
 007. DAN: You sort them by anger instead of by date?
     댄: 날짜순이 아니라 화난 정도로 정리한다고요?
 
-008. ROSA: The date tells you how long, but the anger tells you how bad, and number one is a veteran.
+008. ROSA: The date tells you how long, but the anger tells you how bad. Number one is a veteran.
     로사: 날짜는 얼마나 오래됐는지 알려 주고, 화는 얼마나 심각한지 알려 주죠. 1번은 재향군인이에요.
 
 009. DAN: Rosa, tell me in plain words what this office can actually do.
@@ -53,32 +53,32 @@
 013. CLARENCE: Are you the new one? I'm Clarence Odell, Army, '72 to '75, and I've sat in that chair every Monday.
     클래런스: 당신이 새로 온 사람이오? 클래런스 오델이오. 육군, 72년부터 75년까지. 월요일마다 저 의자에 앉았소.
 
-014. DAN: Mr. Odell, I'm sorry about the chair, because it's cold this morning.
-    댄: 오델 씨, 의자가 그래서 죄송해요. 오늘 아침 춥죠.
+014. DAN: Mr. Odell, I'm sorry you had to sit out here in the cold this morning.
+    댄: 오델 씨, 오늘 아침 추운 데 앉아 계시게 해서 죄송해요.
 
-015. CLARENCE: I've been colder, in Germany in 1973, so I don't need sorry. I need my pension, because it's been eleven months with nothing, not one check.
-    클래런스: 더 추운 데도 있어 봤소. 1973년 독일. 미안하단 말은 필요 없소. 연금이 필요하오. 11개월째 아무것도, 수표 한 장 안 왔소.
+015. CLARENCE: I've been colder, in Germany in 1973, so I don't need sorry. What I need is my pension, and it's been eleven months without one check.
+    클래런스: 더 추운 데도 있어 봤소. 1973년 독일. 그러니 미안하단 말은 필요 없소. 필요한 건 연금이오. 11개월째 수표 한 장 안 왔소.
 
 016. DAN: What happened eleven months ago that made the checks stop?
     댄: 11개월 전에 무슨 일이 있었길래 수표가 끊겼어요?
 
-017. CLARENCE: I moved six blocks, from Brook Avenue to Willis Avenue, and I filled out the form. Then the checks stopped and this letter came, so read it.
+017. CLARENCE: I moved six blocks, from Brook Avenue to Willis Avenue, and I filled out the form. Then the checks stopped, and this letter came. Read it.
     클래런스: 이사했소. 브룩 애비뉴에서 윌리스 애비뉴로, 여섯 블록. 서류도 냈소. 그랬더니 수표가 끊기고 이 편지가 왔소. 읽어 보시오.
 
 018. DAN: "To the family of Clarence Odell, we are sorry for your loss." Mr. Odell, this letter says you died.
     댄: "클래런스 오델 님의 유가족께. 삼가 조의를 표합니다." 오델 씨, 이 편지엔 돌아가셨다고 써 있네요.
 
-019. CLARENCE: I know what it says, but I'm sitting right here, so do I look dead?
+019. CLARENCE: I know what it says, but I'm sitting right here. Do I look dead to you?
     클래런스: 뭐라고 써 있는지 아오. 근데 난 여기 앉아 있잖소. 내가 죽은 사람 같소?
 
-020. DAN: You look very alive, Mr. Odell, because you look angry, which is a sign of life.
+020. DAN: You look very alive, Mr. Odell. You look angry, and that's a sign of life.
     댄: 아주 살아 계신 것 같아요, 오델 씨. 화가 나 보이시거든요. 그게 살아 있다는 증거죠.
 
-021. CLARENCE: My wife used to say that, and she passed in 2020, for real.
-    클래런스: 우리 마누라가 그 말을 하곤 했소. 2020년에 세상을 떠났지. 진짜로.
+021. CLARENCE: My wife used to say that, before she passed in 2020, for real.
+    클래런스: 우리 마누라가 그 말을 하곤 했소. 2020년에 세상을 떠나기 전까지. 진짜로 떠났지.
 
-022. ROSA: Mr. Odell called the VA eleven times, and each time they said a family member has to call. He says he has no family member to call, because he's the one who's alive.
-    로사: 오델 씨가 보훈부에 열한 번 전화했는데, 매번 가족이 전화해야 한다고 했대요. 전화할 가족이 없다고 하시죠. 살아 있는 사람이 본인이니까요.
+022. ROSA: Mr. Odell called the VA eleven times, and each time they said a family member has to call. He keeps telling them there's nobody else, since he's the one who's alive.
+    로사: 오델 씨가 보훈부에 열한 번 전화했는데, 매번 가족이 전화해야 한다고 했대요. 그럴 사람이 없다고 계속 말씀하셨죠. 살아 있는 사람이 본인이니까요.
 
 023. DAN: That's the most Kafka thing I've ever heard, and I worked in housing court.
     댄: 그건 내가 들어 본 것 중에 제일 카프카스러운 얘기네. 주택 법원에서도 일했던 사람인데.
@@ -86,10 +86,10 @@
 024. CLARENCE: Who's Kafka? Does he work at the VA?
     클래런스: 카프카가 누구요? 보훈부 사람이오?
 
-025. DAN: He's a writer who wrote about a man who wakes up one morning, and the government won't believe he's a person. That's kind of like you.
-    댄: 작가예요. 어느 날 아침에 깨어났는데 정부가 그를 사람으로 안 믿어 주는 남자 얘기를 썼죠. 좀 선생님 같네요.
+025. DAN: He's a writer. He wrote about a man who wakes up one morning and can't get anybody to believe he's still a person. That's kind of like you.
+    댄: 작가예요. 어느 날 아침 깨어났는데 자기가 아직 사람이라는 걸 아무도 안 믿어 주는 남자 얘기를 썼죠. 좀 선생님 같네요.
 
-026. CLARENCE: I'd like to meet him, because I'd tell him a few things.
+026. CLARENCE: I'd like to meet him. I'd tell him a few things.
     클래런스: 만나 보고 싶구려. 몇 마디 해 줄 게 있소.
 
 027. ROSA: Before we can call the VA for you, you have to sign this privacy release form. It says you give us permission to see your file and talk about it.
@@ -110,13 +110,13 @@
 032. DAN: Rosa, can I call the liaison myself, today?
     댄: 로사, 연락관한테 내가 직접 전화해도 돼요? 오늘?
 
-033. ROSA: You can, but most members don't, because most members sign the letter and go to lunch.
+033. ROSA: You can, but most members don't. Most members sign the letter and go to lunch.
     로사: 하셔도 돼요. 대부분 의원은 안 하시지만요. 편지에 서명하고 점심 먹으러 가시죠.
 
 034. DAN: Then I'll skip lunch. Mr. Odell, can you stay until three?
     댄: 그럼 점심 거를게요. 오델 씨, 세 시까지 계실 수 있어요?
 
-035. CLARENCE: I've waited eleven months, so I can wait till three, but is there coffee?
+035. CLARENCE: I've waited eleven months, so I can wait till three. Is there any coffee?
     클래런스: 11개월을 기다렸는데 세 시쯤이야. 커피는 있소?
 
 036. TERRENCE: There's coffee, Mr. Odell, but I should warn you it's not Gus's.
@@ -128,11 +128,11 @@
 038. ROSA: Number two is Mrs. Yesenia Mejía. Her husband has a deportation date of April sixteenth, which is two weeks from now.
     로사: 2번은 예세니아 메히아 부인이에요. 남편분 추방 날짜가 4월 16일이에요. 2주 남았어요.
 
-039. YESENIA: Good morning, and my English is okay. My daughter usually comes with me, but she's in school today.
+039. YESENIA: Good morning. My English is okay. My daughter usually comes with me, but she's in school today.
     예세니아: 안녕하세요. 제 영어는 괜찮아요. 보통 딸이 같이 오는데, 오늘은 학교에 갔어요.
 
-040. DAN: Your English is fine, Mrs. Mejía, but Rosa speaks Spanish, if that's easier, so tell us what happened.
-    댄: 영어 잘하세요, 메히아 부인. 그래도 편하시면 로사가 스페인어 해요. 무슨 일인지 말씀해 주세요.
+040. DAN: Your English is fine, Mrs. Mejía, and Rosa speaks Spanish if that's easier. Just tell us what happened.
+    댄: 영어 잘하세요, 메히아 부인. 편하시면 로사가 스페인어도 해요. 무슨 일인지 말씀해 주세요.
 
 041. YESENIA: My husband, Jorge, came from Honduras in 2016 and asked for asylum, and then we moved. In 2019 there was a court date, but the letter went to the old apartment.
     예세니아: 남편 호르헤는 2016년에 온두라스에서 와서 망명 신청을 했어요. 그러고 저희가 이사했어요. 2019년에 법원 날짜가 잡혔는데, 편지가 옛날 집으로 갔어요.
@@ -179,13 +179,13 @@
 055. YESENIA: Automatic? Nobody told us that, and the man at the bakery said a lawyer costs ten thousand dollars.
     예세니아: 자동이라고요? 아무도 그런 말 안 해 줬어요. 빵집 사람은 변호사 쓰려면 만 달러 든다던데요.
 
-056. ELI: Our lawyers cost zero dollars, because that's the whole point of the place. Ruth Abernathy made sure of it, and she's still making sure of it from wherever she is.
+056. ELI: Our lawyers cost zero dollars. That's the whole point of the place. Ruth Abernathy made sure of it, and she's still making sure of it from wherever she is.
     일라이: 저희 변호사는 0달러예요. 그게 그곳의 존재 이유예요. 루스 애버내시가 그렇게 만들었고, 지금 어디 계시든 여전히 그렇게 지키고 계세요.
 
 057. FRANK: We need proof he lived somewhere else in 2019, like a lease, a pay stub, or a church letter. Anything with an address and a date will do.
     프랭크: 2019년에 다른 데 살았다는 증거가 필요하오. 임대차 계약서, 급여 명세서, 교회 편지. 주소랑 날짜 있는 거면 뭐든 되오.
 
-058. YESENIA: The bakery paid him by check, and every check has the new address. I keep everything, because my mother taught me to keep every paper.
+058. YESENIA: The bakery paid him by check, and every check has the new address. I keep everything. My mother taught me to keep every piece of paper.
     예세니아: 빵집에서 수표로 월급을 줬어요. 수표마다 새 주소가 있어요. 전 다 보관해요. 엄마가 종이는 전부 보관하라고 가르쳤거든요.
 
 059. FRANK: Your mother and Rose Reardon would get along just fine.
@@ -194,11 +194,11 @@
 060. ELI: We can file by Thursday, and the stay starts as soon as we file.
     일라이: 목요일까지 신청할 수 있어요. 신청하는 순간 정지가 시작돼요.
 
-061. YESENIA: I'm going to cry now, and I'm sorry, because I promised myself I wouldn't cry in an office.
+061. YESENIA: I'm going to cry now, and I'm sorry. I promised myself I wouldn't cry in an office.
     예세니아: 저 울 것 같아요, 죄송해요. 사무실에선 안 울겠다고 다짐했는데.
 
-062. ROSA: Everybody cries in this office, even Congresswoman Washington, twice, so here's a tissue.
-    로사: 이 사무실에선 다들 울어요. 워싱턴 의원님도 두 번 우셨어요. 여기 휴지요.
+062. ROSA: Everybody cries in this office. Even Congresswoman Washington cried in here, twice. Here's a tissue.
+    로사: 이 사무실에선 다들 울어요. 워싱턴 의원님도 여기서 두 번 우셨어요. 여기 휴지요.
 
 063. DAN: And our office will send ICE a congressional inquiry today to confirm the date and the case. Then they'll know someone is watching.
     댄: 그리고 저희 사무실에서 오늘 ICE에 의원실 질의를 보낼게요. 날짜랑 사건을 확인하려고요. 누군가 지켜보고 있다는 걸 알게요.
@@ -206,8 +206,8 @@
 064. ELI: Dan, can I ask you something, off to the side?
     일라이: 댄, 잠깐 따로 얘기 좀 해도 돼요?
 
-065. DAN: Of course, Eli, so tell me what it is.
-    댄: 물론이지, 일라이. 뭔지 말해 봐.
+065. DAN: Of course, Eli. What's on your mind?
+    댄: 물론이지, 일라이. 무슨 얘긴데?
 
 066. ELI: I've got sixty-one credits now, which is half. I signed up for the LSAT in June, the law school test.
     일라이: 이제 61학점이에요. 절반. 그리고 6월 LSAT 신청했어요. 로스쿨 시험이요.
@@ -215,23 +215,23 @@
 067. DAN: Eli, that's... you actually signed up?
     댄: 일라이, 그거... 진짜 신청했어?
 
-068. ELI: Lorraine made me do it, because she sat next to me while I paid the two hundred fifteen dollars.
+068. ELI: Lorraine made me do it. She sat next to me while I paid the two hundred fifteen dollars.
     일라이: 로레인이 시켰어요. 215달러 결제하는 동안 옆에 앉아 계셨어요.
 
-069. DAN: That's a serious commitment, and Loretta would be on the Q train to Manhattan with a scrapbook.
-    댄: 진지한 각오네. 로레타 어머니가 스크랩북 들고 Q선 타고 맨해튼 가시겠다.
+069. DAN: That's a serious commitment, Eli. Your mother's going to start a whole new scrapbook.
+    댄: 진지한 각오네. 어머니가 스크랩북을 새로 하나 시작하시겠다.
 
-070. ELI: There's one more thing, which is that Sutton pleaded guilty last Wednesday to second degree for Tony Vasquez. Marisa was there, sitting in the front row like she promised.
-    일라이: 하나 더 있어요. 서튼이 지난 수요일에 토니 바스케스 건으로 2급 유죄를 인정했어요. 마리사도 거기 있었어요. 약속대로 맨 앞줄에 앉아서요.
+070. ELI: There's one more thing. Last Wednesday, Sutton pleaded guilty to second-degree murder for Tony Vasquez. Marisa was there, sitting in the front row like she promised.
+    일라이: 하나 더 있어요. 지난 수요일에 서튼이 토니 바스케스 건으로 2급 살인 유죄를 인정했어요. 마리사도 거기 있었어요. 약속대로 맨 앞줄에 앉아서요.
 
 071. DAN: How did you feel about that?
     댄: 기분이 어땠어?
 
-072. ELI: I went to work the next day, and that's how I felt, because I don't need to feel more than that. The right name is next to her father's now, and that's enough.
+072. ELI: I went to work the next day. That's how I felt, and I don't need to feel more than that. The right name is next to her father's now, and that's enough.
     일라이: 다음 날 출근했어요. 그게 제 기분이었어요. 그 이상 느낄 필요 없어요. 이제 그분 아버지 이름 옆에 맞는 이름이 있어요. 그걸로 충분해요.
 
-073. FRANK: Dan, there's one more, and it's not for her, it's for you.
-    프랭크: 댄, 하나 더. 그 부인 건 말고, 네 거야.
+073. FRANK: Dan, there's one more thing, and it's not for her. It's for you.
+    프랭크: 댄, 하나 더 있어. 그 부인 건 말고, 네 거야.
 
 074. DAN: Is it about the memo?
     댄: 메모 건이에요?
@@ -242,19 +242,19 @@
 076. DAN: And who owns Ridgeline?
     댄: 리지라인 주인은 누군데요?
 
-077. FRANK: That's the thing about Wyoming, because you don't have to say. It's a box inside a box inside a box, and then a mailbox in Cheyenne.
+077. FRANK: That's the thing about Wyoming: you don't have to say. It's a box inside a box inside a box, and then a mailbox in Cheyenne.
     프랭크: 와이오밍은 그게 문제야. 말 안 해도 돼. 상자 안에 상자 안에 상자, 그리고 샤이엔의 우편함 하나.
 
 078. DAN: So it's a wall.
     댄: 그러니까 벽이네요.
 
-079. FRANK: It's a wall for now, but walls are made of people, Dan, and somebody in Cheyenne opens that mailbox. I'll wait, because I've been lied to by better.
-    프랭크: 지금은 벽이지. 근데 벽은 사람으로 만들어져, 댄. 샤이엔에서 누군가는 그 우편함을 열어. 기다릴 거야. 나한테 거짓말한 놈들은 이보다 고수였어.
+079. FRANK: It's a wall for now, but walls are made of people, Dan, and somebody in Cheyenne opens that mailbox. I'll wait. I've been lied to by better.
+    프랭크: 지금은 벽이지. 근데 벽도 사람이 만든 거야, 댄. 샤이엔에서 누군가는 그 우편함을 열어. 기다릴 거야. 나한테 거짓말한 놈들은 이보다 고수였어.
 
 080. DAN: Frank, I'm not the one lying to you here.
     댄: 프랭크, 여기서 거짓말하는 건 제가 아니잖아요.
 
-081. FRANK: I know, I just like saying it, because it keeps me sharp.
+081. FRANK: I know. I just like saying it, because it keeps me sharp.
     프랭크: 알아. 그냥 그 말 하는 게 좋아. 감이 안 무뎌지거든.
 
 082. ROSA: Congressman, it's three o'clock, and the VA liaison, Mr. Pike, is on line two.
@@ -287,7 +287,7 @@
 091. PIKE: It's about fourteen thousand three hundred dollars, sir. And Congressman, please tell Mr. Odell I'm sorry, personally, because we don't say that enough.
     파이크: 1만 4천 3백 달러 정도입니다, 의원님. 그리고 의원님, 오델 씨께 제가 개인적으로 죄송하다고 전해 주세요. 저희가 그 말을 충분히 안 하거든요.
 
-092. DAN: I'll tell him, and thank you, Mr. Pike, because you just brought a man back to life.
+092. DAN: I'll tell him. And thank you, Mr. Pike. You just brought a man back to life.
     댄: 전해 드릴게요. 감사합니다, 파이크 씨. 방금 한 사람을 되살리셨어요.
 
 093. CLARENCE: Fourteen thousand? Did he say fourteen thousand?
@@ -299,8 +299,8 @@
 095. CLARENCE: Eleven months and eleven phone calls, and it took one phone call from you. That's not right, Congressman, and you know that's not right.
     클래런스: 11개월에 전화 열한 통. 근데 당신 전화 한 통이면 됐구려. 그건 옳지 않소, 의원 양반. 옳지 않다는 거 당신도 알잖소.
 
-096. DAN: You're right, it's not right, because it should have taken one phone call from you.
-    댄: 맞아요. 옳지 않아요. 선생님 전화 한 통이면 됐어야 했어요.
+096. DAN: You're right, it's not right. It should have taken one phone call from you.
+    댄: 맞아요, 옳지 않아요. 선생님 전화 한 통이면 됐어야 했어요.
 
 097. CLARENCE: Then fix that, and not just for me. Fix it so the next guy doesn't need a congressman.
     클래런스: 그럼 그걸 고치시오. 나만 말고. 다음 사람은 의원이 필요 없게 고치시오.
@@ -314,25 +314,25 @@
 100. TERRENCE: Congressman, somebody's here about the boiler, and you're not going to believe who it is.
     테런스: 의원님, 보일러 때문에 누가 왔는데요. 누군지 들으면 안 믿으실 거예요.
 
-101. DOYLE: Congressman Reardon, I'm Pat Doyle from Doyle Heating and Cooling, and I said two hours. Your guy called the landlord at seven, and the landlord called us at nine ten. It's eleven oh five, which is under two hours.
-    도일: 레이든 의원님. 도일 냉난방의 팻 도일입니다. 두 시간이라고 했죠. 그쪽 직원이 일곱 시에 건물주한테 전화했고, 건물주가 아홉 시 십 분에 우리한테 전화했어요. 지금 열한 시 오 분. 두 시간 안이에요.
+101. DOYLE: Congressman Reardon, I'm Pat Doyle from Doyle Heating and Cooling, and I said two hours. Your guy called the landlord at seven, and the landlord called us at nine ten. I got here at eleven oh five, which is under two hours.
+    도일: 레이든 의원님. 도일 냉난방의 팻 도일입니다. 두 시간이라고 했죠. 그쪽 직원이 일곱 시에 건물주한테 전화했고, 건물주가 아홉 시 십 분에 우리한테 전화했어요. 전 열한 시 오 분에 왔고요. 두 시간 안이죠.
 
 102. DAN: Pat, it's three o'clock in the afternoon.
     댄: 팻, 지금 오후 세 시예요.
 
-103. DOYLE: I meant eleven oh five on my truck's clock, which is wrong. The boiler is fixed, though, and that part is true.
-    도일: 제 트럭 시계로 열한 시 오 분이란 거였어요. 시계가 틀려요. 보일러는 고쳤어요. 그건 진짜예요.
+103. DOYLE: Eleven oh five by my truck's clock, which is wrong. The boiler is fixed, though, and that part is true.
+    도일: 제 트럭 시계로 열한 시 오 분이요. 시계가 틀리긴 해요. 보일러는 고쳤어요. 그건 진짜예요.
 
-104. TERRENCE: He's been in the basement since eleven, because he didn't want to interrupt the veteran.
+104. TERRENCE: He's been in the basement since eleven. He didn't want to interrupt the veteran.
     테런스: 열한 시부터 지하에 계셨어요. 재향군인분 얘기 방해하기 싫으셨대요.
 
-105. DAN: Pat, who's paying for this? If it's free, I can't accept it, because Aisha will kill me.
+105. DAN: Pat, who's paying for this? If it's free, I can't accept it. Aisha will kill me.
     댄: 팻, 이거 누가 내요? 공짜면 못 받아요. 아이샤가 날 죽일 거예요.
 
 106. AISHA: I'm on speaker, and I would kill him. Hello, Mr. Doyle, and facts first: free repairs for a member's official office are a gift, and gifts like that aren't allowed.
     아이샤: 스피커폰이에요. 진짜 죽일 거예요. 안녕하세요, 도일 씨. 사실 먼저요. 의원 공식 사무실 무료 수리는 선물이고, 그런 선물은 허용이 안 돼요.
 
-107. DOYLE: Ms. Bellamy, I remember the eleven-dollar rule from November, so don't worry. The landlord pays, because he has a service contract with my company, and this building's been ours since 2014.
+107. DOYLE: Ms. Bellamy, I remember the eleven-dollar rule from November, so don't worry. The landlord pays, since he has a service contract with my company, and this building's been ours since 2014.
     도일: 벨러미 씨, 11월의 11달러 규칙 기억해요. 걱정 마요. 건물주가 내요. 우리 회사랑 서비스 계약이 있거든요. 이 건물은 2014년부터 우리 담당이에요.
 
 108. AISHA: So it's a service contract through the landlord, at the normal price?
@@ -347,13 +347,13 @@
 111. DOYLE: She's very good at her job, isn't she?
     도일: 그분 일 아주 잘하시네요, 그렇죠?
 
-112. DAN: She's the best, so you didn't do anything special?
+112. DAN: She's the best. So you didn't do anything special for us?
     댄: 최고죠. 그럼 특별히 해 주신 건 없는 거죠?
 
-113. DOYLE: I drove faster, which is free, so that's not a gift. That's just my driving.
+113. DOYLE: I drove faster. Driving fast is free, so that's not a gift. That's just how I drive.
     도일: 운전을 빨리 했죠. 그건 공짜니까 선물 아니에요. 그냥 제 운전 습관이에요.
 
-114. DAN: That's fair enough, Pat, so thank you for driving fast.
+114. DAN: Fair enough, Pat. Thank you for driving fast.
     댄: 그건 인정이에요, 팻. 빨리 와 줘서 고마워요.
 
 115. DOYLE: Can I tell you something? I watched your one-minute, the one where they cut you off. My mother was a nurse at St. John's for thirty years, doing night shifts, sometimes twenty-four hours.
@@ -363,16 +363,16 @@
     댄: 10월에 말씀하셨죠.
 
 117. DOYLE: I'm on the other side, Congressman, and I'll probably always be on the other side. But I called your office and signed my name on the home care letter as a business owner.
-    도일: 전 반대편이에요, 의원님. 아마 계속 그럴 거고요. 그래도 의원실에 전화해서 사업주로서 재가돌봄 서한에 이름을 올렸어요.
+    도일: 전 반대편이에요, 의원님. 아마 계속 그럴 거고요. 그래도 의원실에 전화해서 사업주로서 재가 돌봄 지지 서한에 이름을 올렸어요.
 
 118. DAN: You really did that?
     댄: 정말요?
 
-119. DOYLE: I have two hundred and forty employees, and some of them have mothers who need aides. I'm not doing it for you, I'm doing it for Mrs. Kowalczyk in accounting, whose mother is ninety-one.
-    도일: 직원이 240명이에요. 그중엔 어머니가 간병인이 필요한 사람도 있어요. 의원님 때문에 하는 거 아니에요. 회계팀 코발치크 부인 때문이에요. 그분 어머니가 아흔한 살이거든요.
+119. DOYLE: I have two hundred and forty employees, and some of them have mothers who need aides. I'm not doing it for you. I'm doing it for Mrs. Kowalczyk in accounting, whose mother is ninety-one.
+    도일: 직원이 240명이에요. 그중엔 어머니한테 간병인이 필요한 사람도 있어요. 의원님 때문에 하는 거 아니에요. 회계팀 코발치크 부인 때문이에요. 그분 어머니가 아흔한 살이거든요.
 
-120. DAN: That's a good reason, and it's the best reason.
-    댄: 좋은 이유네요. 최고의 이유예요.
+120. DAN: That's a good reason. Actually, it's the best reason.
+    댄: 좋은 이유네요. 사실 최고의 이유예요.
 
 121. DOYLE: Just don't make it a press release, because my wife just started talking to me again.
     도일: 보도자료로는 만들지 마세요. 아내가 이제 겨우 다시 말을 걸기 시작했거든요.
@@ -383,13 +383,13 @@
 123. ROSA: It's the first time since Saturday that I can feel my fingers, so I can type again.
     로사: 토요일 이후 처음으로 손가락 감각이 있어요. 다시 타자 칠 수 있겠어요.
 
-124. DAN: Sixty-eight is the same number as Gladys's living room, and she'd be proud of this boiler.
+124. DAN: Sixty-eight is the same temperature as Gladys's living room, and she'd be proud of this boiler.
     댄: 20도면 글래디스 할머니 거실이랑 같은 온도네. 이 보일러 보시면 뿌듯해하실 거야.
 
 125. DOYLE: Tell her this boiler's name is Pat.
     도일: 이 보일러 이름은 팻이라고 전해 주세요.
 
-126. TERRENCE: It's six o'clock on day one of the district week, so Rosa, what are the numbers?
+126. TERRENCE: It's six o'clock on day one of the district week. Rosa, what are the numbers?
     테런스: 여섯 시예요, 지역구 주간 첫날. 로사, 숫자는요?
 
 127. ROSA: It was three hundred twelve this morning and it's three hundred nine now, with Odell, Mejía, and one passport.
@@ -404,31 +404,31 @@
 130. DAN: That's seven hundred and some people a year, which is like the population of my mother's block.
     댄: 1년에 칠백몇 명이네. 우리 엄마 동네 블록 인구쯤이야.
 
-131. TERRENCE: And Mr. Odell is outside, because he didn't go home. He wants to say something to you.
-    테런스: 그리고 오델 씨가 밖에 계세요. 집에 안 가셨어요. 의원님께 할 말이 있으시대요.
+131. TERRENCE: And Mr. Odell is back outside. He wants to say something to you.
+    테런스: 그리고 오델 씨가 다시 오셔서 밖에 계세요. 의원님께 할 말이 있으시대요.
 
-132. CLARENCE: I went home and got this, my Good Conduct medal, so put it on that cold wall.
-    클래런스: 집에 가서 이걸 가져왔소. 선행 훈장. 저 차가운 벽에 걸어 두시오.
+132. CLARENCE: I went home and got this. It's my Good Conduct Medal. Put it on that cold wall.
+    클래런스: 집에 가서 이걸 가져왔소. 모범 복무 훈장이오. 저 차가운 벽에 걸어 두시오.
 
-133. DAN: Mr. Odell, I can't take your medal, so Rosa, is there a rule?
+133. DAN: Mr. Odell, I can't take your medal. Rosa, isn't there a rule?
     댄: 오델 씨, 훈장은 못 받아요. 로사, 규칙 있죠?
 
 134. ROSA: There is a rule about gifts from constituents. But if it's displayed in the office and belongs to the office instead of to you, it's fine, like a flag or a photo.
     로사: 주민 선물에 관한 규칙이 있어요. 그래도 사무실에 전시하고 의원님 개인이 아니라 사무실 소유면 괜찮아요. 깃발이나 사진처럼요.
 
-135. CLARENCE: It's not a gift, it's a reminder. Every time somebody sits in that chair on a Monday, you look at it and remember the next guy.
-    클래런스: 선물이 아니오. 일깨우는 물건이지. 월요일마다 누가 저 의자에 앉을 때마다 그걸 보시오. 그리고 다음 사람을 기억하시오.
+135. CLARENCE: It's not a gift. It's a reminder. Every Monday, when somebody sits in that chair, you look at it and remember the next guy.
+    클래런스: 선물이 아니오. 일깨우는 물건이지. 월요일마다 누가 저 의자에 앉으면 그걸 보시오. 그리고 다음 사람을 기억하시오.
 
-136. DAN: The next guy, I'll remember, I promise.
-    댄: 다음 사람. 기억할게요. 약속해요.
+136. DAN: I'll remember the next guy, Mr. Odell. I promise you that.
+    댄: 다음 사람, 기억할게요, 오델 씨. 약속해요.
 
-137. CLARENCE: Don't promise, because I've had enough promises, so just do it. My wife used to say that, too.
-    클래런스: 약속하지 마시오. 약속은 질리게 받았소. 그냥 하시오. 우리 마누라가 그 말도 했지.
+137. CLARENCE: Don't promise, because I've had enough promises for one life. Just do it. My wife used to say that, too.
+    클래런스: 약속하지 마시오. 약속은 평생 받을 만큼 받았소. 그냥 하시오. 우리 마누라가 그 말도 했지.
 
 138. DAN: Your wife sounds a lot like my mother.
     댄: 부인분이 저희 어머니랑 많이 비슷하시네요.
 
-139. CLARENCE: Your mother sounds smart. Good night, Congressman, because I'm going to go be alive somewhere warm.
+139. CLARENCE: Your mother sounds smart. Good night, Congressman. I'm going to go be alive somewhere warm.
     클래런스: 댁 어머니가 똑똑하신가 보오. 잘 자시오, 의원 양반. 난 어디 따뜻한 데 가서 살아 있을 거요.
 
 140. TERRENCE: Congressman, June is calling you on your phone.
@@ -446,14 +446,14 @@
 144. DAN: Breakfast? What's it about?
     댄: 아침 식사? 무슨 일로?
 
-145. JUNE: He said, "Just to get to know each other, so think of it as a friendship." And after four million views, he wants to host a fundraiser for you at his townhouse.
+145. JUNE: He said, "Just to get to know each other. Think of it as a friendship." And after four million views, he wants to host a fundraiser for you at his townhouse.
     준: "그냥 서로 알아 가려고요. 우정이라고 생각하세요"래요. 그리고 4백만 조회수 이후로, 자기 타운하우스에서 의원님 후원 행사를 열고 싶대요.
 
 146. DAN: I don't take corporate PAC money, and he knows that.
     댄: 난 기업 PAC 돈 안 받아. 그 사람도 알 텐데.
 
-147. JUNE: He said he knows, and he said, "This isn't PAC money, because these are individuals, friends." And there's one more thing he told me to tell you.
-    준: 안대요. "이건 PAC 돈이 아니에요. 개인들이에요, 친구들이요"래요. 그리고 하나 더 전해 달라고 했어요.
+147. JUNE: He said he knows, and he said, "This isn't PAC money. It's individuals, just friends." And there's one more thing he told me to tell you.
+    준: 안대요. "이건 PAC 돈이 아니에요. 개인들이에요, 그냥 친구들이요"래요. 그리고 하나 더 전해 달라고 했어요.
 
 148. DAN: What did he say?
     댄: 뭐라고 했는데?
@@ -468,7 +468,7 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **casework / open cases** — 민원 처리 / 처리 중인 민원 / (006, 009)
+- **caseworker / open cases** — 민원 처리(담당) / 처리 중인 민원 / (005, 006)
 - **congressional liaison** — (기관의) 의회 연락관 / (012, 082)
 - **privacy release form** — 개인정보 공개 동의서 / (027, 029)
 - **Privacy cuts both ways.** — 개인정보 보호는 양쪽으로 작동한다 / (029)
