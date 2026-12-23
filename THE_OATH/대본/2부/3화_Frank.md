@@ -7,7 +7,7 @@
 > - 배경: 시티 아일랜드 마리나, 겨울 동안 육지에 올려 둔 프랭크의 낡은 낚싯배(1월 23일 토 아침 7시) → 애버내시 센터, 루스와 프랭크(1월 25일 월 오전) → 할로 교도소 주차장, 댄의 차 안(1월 28일 목 오후). 2027년 1월.
 > - 등장인물: Dan, Frank DeLuca, Angie DeLuca(프랭크의 아내, 전화, 새 단역), Ruth, Marisol, Aisha, Sergeant Odell(할로 교도소 면회 담당 교도관, 새 단역)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "I've been lied to by better.", "do your homework", "gold shield", "make sergeant", "investigator", "on the books", "lockdown", "Files are what somebody wanted written down.", "start with people", "I'll take it."
+> - 이번 화의 핵심 표현: "I've been lied to by better.", "do your homework", "gold shield", "make sergeant", "Allegedly.", "on the books", "lockdown", "Files are what somebody wanted written down.", "start with people", "postmark"
 > - 복선/연결: 프랭크의 경력 — 1985년 입직, 브롱크스 강력계 형사 → 2009년 경사 승진으로 순찰 복귀(114구역, 신참 케빈) → 2018년 은퇴(→3부 2화 "I knew Ray" — 프랭크는 2011년 사건 기록을 아직 읽지 않음) · 프랭크의 1991년 서명(→3부 5화) · 할로 면회 취소, 주차장의 쪽지(→2부 9화) · 루스와 프랭크의 1998년 악연
 
 ---
@@ -20,19 +20,19 @@
 002. DAN: It's six fifty-eight, Mr. DeLuca, and you said seven o'clock on the phone.
     댄: 여섯 시 오십팔 분이에요, 데루카 씨. 전화로 일곱 시라고 하셨잖아요.
 
-003. FRANK: On a boat, seven means six thirty, except for lawyers. Sit down, but not there, because that's bait.
+003. FRANK: On a boat, seven means six thirty, except for lawyers. Sit down — not there, that's bait.
     프랭크: 배에선 일곱 시면 여섯 시 반이야. 변호사만 빼고. 앉아. 거기 말고, 거긴 미끼야.
 
 004. DAN: With respect, Mr. DeLuca, your boat is sitting on land in a parking lot.
     댄: 외람되지만, 데루카 씨, 배가 주차장 땅바닥에 있는데요.
 
-005. FRANK: It's January, so she sleeps on land in winter, like a bear. Do you want some coffee?
-    프랭크: 1월이잖아. 겨울엔 곰처럼 땅에서 자. 커피 좀 줄까?
+005. FRANK: In winter, she sleeps on land, like a bear. Do you want some coffee?
+    프랭크: 겨울엔 곰처럼 땅에서 자. 커피 좀 줄까?
 
 006. DAN: Please, I'd love some.
     댄: 네, 주세요.
 
-007. FRANK: Don't thank me, because it's yesterday's. Kevin says you quit a job worth millions.
+007. FRANK: Don't thank me — it's yesterday's. Kevin says you quit a job worth millions.
     프랭크: 고마워하지 마, 어제 거야. 케빈 말로는 수백만짜리 일을 그만뒀다며.
 
 008. DAN: It wasn't millions, but it was about four times what the mayor makes, before taxes.
@@ -77,8 +77,8 @@
 021. FRANK: Stop right there, kid. I've been lied to by better.
     프랭크: 거기까지, 꼬마야. 나한테 거짓말한 놈들은 너보다 고수였어.
 
-022. DAN: That wasn't a lie, because every word of it was true.
-    댄: 거짓말 아니었어요. 한 마디 한 마디 다 사실이었어요.
+022. DAN: That wasn't a lie. Every word of it was true, Frank.
+    댄: 거짓말 아니었어요. 한 마디 한 마디 다 사실이었어요, 프랭크.
 
 023. FRANK: It wasn't the truth, either. It was a press release. I did thirty-three years, kid. I know the difference between a man talking and a man reading.
     프랭크: 진실도 아니었지. 보도자료였어. 나 33년 했어, 이 친구야. 말하는 사람이랑 읽는 사람 차이는 알아.
@@ -89,14 +89,14 @@
 025. FRANK: So what was in it that you couldn't unread?
     프랭크: 그래서 거기 뭐가 있었길래 못 잊는데?
 
-026. DAN: I can't tell you, and that's not a dodge, it's the law. A lawyer keeps his client's secrets, even after he stops being their lawyer.
+026. DAN: I can't tell you. That's not a dodge, it's the law. A lawyer keeps a client's secrets, even after he stops being that client's lawyer.
     댄: 말씀 못 드려요. 회피하는 게 아니라 법이에요. 변호사는 의뢰인의 비밀을 지켜요. 그 사람 변호사를 그만둔 뒤에도요.
 
 027. FRANK: Even when the client's a crook, and he's guilty as sin?
     프랭크: 의뢰인이 사기꾼이라도? 죄가 하늘을 찔러도?
 
 028. DAN: Especially then. If lawyers talked, crooks would stop telling lawyers the truth, and then nobody could stop them.
-    댄: 그럴수록 더요. 변호사가 말하고 다니면 사기꾼들이 변호사한테 진실을 말하지 않을 거고, 그럼 아무도 그들을 못 막아요.
+    댄: 그럴수록 더요. 변호사가 말하고 다니면 사기꾼들이 변호사한테 진실을 말하지 않을 거고, 그럼 아무도 그 사람들을 못 막아요.
 
 029. FRANK: That's the first smart thing a lawyer ever said to me. Second question is about your prison guy, Ward. Did he do it?
     프랭크: 변호사가 나한테 한 말 중에 처음으로 똑똑한 소리네. 두 번째 질문. 네 교도소 의뢰인, 워드. 그 친구가 한 거야?
@@ -167,8 +167,8 @@
 051. ANGIE: That's good to hear. He's been home for eight years, Mr. Reardon, and he reorganized my spice cabinet twice, alphabetically, so please take him.
     앤지: 잘됐네요. 이 사람 집에 있은 지 8년이에요, 레이든 씨. 내 양념장을 두 번이나 정리했어요, 알파벳순으로. 그러니 제발 데려가요.
 
-052. FRANK: She exaggerates, because it was only once, and the second time was by color.
-    프랭크: 과장이야. 한 번뿐이었어. 두 번째는 색깔별이었고.
+052. FRANK: She exaggerates. It was only once, and the second time was by color.
+    프랭크: 과장이야. 알파벳순은 한 번뿐이었어. 두 번째는 색깔별이었고.
 
 053. DAN: So is that a yes, Frank, or do I need to bring more bait?
     댄: 그럼 승낙이에요, 프랭크? 아니면 미끼를 더 가져와야 해요?
@@ -182,38 +182,38 @@
 056. FRANK: That's why I want to meet her. I want to see her up close.
     프랭크: 그러니까 보고 싶은 거지. 가까이서 보고 싶어.
 
-057. MARISOL: Mr. DeLuca? You must be the detective, so welcome to the office. The elevator is broken, the heat is a concept, and Ruth is waiting for you.
-    마리솔: 데루카 씨? 형사님이시죠, 사무실에 오신 걸 환영해요. 엘리베이터는 고장이고, 난방은 개념이고, 루스가 기다리고 있어요.
+057. MARISOL: Mr. DeLuca? You must be the detective. Welcome to the Abernathy Center. The elevator is broken, the heat is a concept, and Ruth is waiting for you.
+    마리솔: 데루카 씨? 형사님이시죠. 애버내시 센터에 오신 걸 환영해요. 엘리베이터는 고장이고, 난방은 개념이고, 루스가 기다리고 있어요.
 
 058. FRANK: The heat is a what?
     프랭크: 난방이 뭐라고?
 
-059. MARISOL: It's a concept. We believe in it, but we just never see it.
+059. MARISOL: It's a concept. We believe in it, but we never actually see it.
     마리솔: 개념이요. 우린 그걸 믿어요. 그냥 본 적이 없을 뿐이죠.
 
 060. FRANK: That sounds like my pension. Okay, where is she? I want to see the famous office.
     프랭크: 내 연금 같네. 좋아, 어디 있어? 그 유명한 사무실 좀 보자.
 
-061. RUTH: Right here, Detective, so sit on the left, because the other chair has opinions.
+061. RUTH: Right here, Detective. Sit on the left — the other chair has opinions.
     루스: 여기 있어요, 형사님. 왼쪽에 앉아요. 다른 의자는 자기 주장이 있거든요.
 
 062. FRANK: Ruth Abernathy, Ross versus the City of New York, 1998. You took the forty-first precinct apart in front of a jury for six days.
     프랭크: 루스 애버내시. 로스 대 뉴욕시, 1998년. 배심원 앞에서 6일 동안 41관할서를 박살 냈죠.
 
-063. RUTH: It was five days, because the sixth day was the verdict. Were you there?
-    루스: 5일이었어요. 6일째는 평결이었으니까. 거기 있었어요?
+063. RUTH: It was five days. The sixth day was just the verdict. Were you there?
+    루스: 5일이었어요. 6일째는 평결만 했고요. 거기 있었어요?
 
 064. FRANK: I was a witness for the city, and you cross-examined me for forty minutes about a coffee cup.
-    프랭크: 시 측 증인이었어요. 당신이 커피잔 하나로 날 40분 동안 반대신문했죠.
+    프랭크: 시 측 증인이었어요. 변호사님이 커피잔 하나로 날 40분 동안 반대신문했죠.
 
 065. RUTH: I remember the coffee cup. It was on the table in the interrogation room, and the report said the suspect had refused water. You were the only honest witness that week.
-    루스: 그 커피잔 기억나요. 신문실 탁자 위에 있었는데, 보고서엔 용의자가 물을 거부했다고 돼 있었죠. 그 주에 정직한 증인은 당신 하나였어요.
+    루스: 그 커피잔 기억나요. 신문실 탁자 위에 있었는데, 보고서엔 용의자가 물을 거부했다고 돼 있었죠. 그 주에 정직한 증인은 형사님 하나였어요.
 
 066. FRANK: You remember that?
     프랭크: 그걸 기억해요?
 
 067. RUTH: You said, "The cup was there. I don't know who put it there." Everybody else said there was no cup. You lost a lot of friends that week, didn't you?
-    루스: 당신이 그랬죠. "컵은 거기 있었다. 누가 갖다 놨는지는 모른다." 다른 사람들은 다 컵이 없었다고 했고. 그 주에 친구 많이 잃었죠?
+    루스: 형사님이 그랬죠. "컵은 거기 있었다. 누가 갖다 놨는지는 모른다." 다른 사람들은 다 컵이 없었다고 했고. 그 주에 친구 많이 잃었죠?
 
 068. FRANK: I lost a few, but the ones worth keeping stayed. Kevin's brother says you can't pay much.
     프랭크: 몇 명 잃었죠. 남길 만한 사람들은 남았고. 케빈 형 말로는 돈은 많이 못 준다던데.
@@ -221,11 +221,11 @@
 069. RUTH: Thirty hours a week. Thirty-eight thousand a year. No car, no overtime, and you'll take the D train like everybody else.
     루스: 주 30시간. 연 3만 8천 달러. 차 없고, 초과 근무 수당 없고, 다른 사람들처럼 D선 타고 다녀요.
 
-070. FRANK: I have a pension, so I don't need the money, I need the work. And I have one condition.
-    프랭크: 연금 있어요. 돈은 필요 없어요. 일이 필요하지. 그리고 조건이 하나 있어요.
+070. FRANK: I have a pension, so I don't need the money. I need the work. And I have one condition.
+    프랭크: 연금이 있어서 돈은 필요 없어요. 일이 필요하지. 그리고 조건이 하나 있어요.
 
 071. RUTH: Only one condition? In my experience, detectives usually have six.
-    루스: 조건이 하나뿐이야? 내 경험상 형사들은 보통 여섯 개는 있던데.
+    루스: 조건이 하나뿐이에요? 내 경험상 형사들은 보통 여섯 개는 있던데요.
 
 072. FRANK: Nobody asks me to lie to a cop. If I'm on the books, I won't trick some kid in a blue uniform.
     프랭크: 누구도 나한테 경찰한테 거짓말하라고 하지 마요. 정식 직원이 되면, 파란 제복 입은 애송이를 속이진 않을 거예요.
@@ -233,11 +233,11 @@
 073. AISHA: "On the books" meaning officially employed? Sorry, I'm Aisha, and I write things down.
     아이샤: "장부에 올라 있다"는 게 정식으로 고용됐다는 뜻이에요? 죄송해요, 전 아이샤고, 받아 적는 사람이에요.
 
-074. FRANK: On the books means on the payroll, with my name on it. Kevin said you write everything down, so write that down.
-    프랭크: 장부에 올라 있다는 건 급여 명단에 내 이름이 있다는 거야. 케빈이 너 다 받아 적는다더라. 그것도 적어.
+074. FRANK: On the books means on the payroll, with my name on it. You said you write things down, so write that down.
+    프랭크: 장부에 올라 있다는 건 급여 명단에 내 이름이 있다는 거야. 받아 적는 사람이라며. 그것도 적어.
 
 075. RUTH: I've never asked anybody to lie in thirty-seven years, Detective. I'm not going to start with you. I have one condition, too.
-    루스: 37년 동안 누구한테도 거짓말하라고 한 적 없어요, 형사님. 당신부터 시작할 생각도 없고요. 나도 조건 하나 있어요.
+    루스: 37년 동안 누구한테도 거짓말하라고 한 적 없어요, 형사님. 형사님부터 시작할 생각도 없고요. 나도 조건 하나 있어요.
 
 076. FRANK: Go ahead.
     프랭크: 말해 봐요.
@@ -246,7 +246,7 @@
     루스: 찾은 건 다 말해 줘요. 우리 의뢰인한테 불리해도, 아니 그럴수록 더. 깜짝 놀랄 일로 이기느니 진실로 지는 게 나아요.
 
 078. FRANK: It's a deal. Do you want to test me first? Everybody tests me.
-    프랭크: 좋아요. 먼저 시험해 볼래요? 다들 날 시험하거든.
+    프랭크: 좋아요. 먼저 시험해 볼래요? 다들 날 시험하거든요.
 
 079. MARISOL: I have a test. Somebody has been stealing the milk from our office fridge for three months. Every Monday, the milk is gone.
     마리솔: 저 시험 있어요. 석 달째 누가 사무실 냉장고 우유를 훔쳐 가요. 월요일마다 우유가 없어요.
@@ -281,19 +281,19 @@
 089. AISHA: He solved it in four questions, and I timed it at ninety seconds.
     아이샤: 네 번 질문하고 풀었어요. 제가 재 봤는데 90초요.
 
-090. FRANK: It was three, because the fourth one was just for style.
+090. FRANK: It was three, and the fourth one was just for style.
     프랭크: 세 번이야. 네 번째는 폼으로 한 거고.
 
-091. RUTH: You're hired, so Marisol, put him on the books. Detective, Dan has a case he needs you for, about a woman named Tasha Greene, who was fifteen in 2011.
-    루스: 채용이에요. 마리솔, 장부에 올려. 형사님, 댄한테 당신이 필요한 사건이 있어요. 타샤 그린이라는 여자인데, 2011년에 열다섯 살이었어요.
+091. RUTH: You're hired. Marisol, put him on the books. Detective, Dan has a case he needs you for, about a woman named Tasha Greene, who was fifteen in 2011.
+    루스: 채용이에요. 마리솔, 장부에 올려. 형사님, 댄한테 형사님이 필요한 사건이 있어요. 타샤 그린이라는 여자 일인데, 2011년에 열다섯 살이었어요.
 
-092. FRANK: Call me Frank, because Detective was a long time ago. Where do you keep the file?
-    프랭크: 프랭크라고 불러요. 형사는 옛날 얘기니까. 파일은 어디 있어?
+092. FRANK: Call me Frank, since "Detective" was a long time ago. Where do you keep the file?
+    프랭크: 프랭크라고 불러요. 형사는 옛날 얘기예요. 파일은 어디 있어요?
 
 093. DAN: I have the trial transcript and the appeal papers. I can give you everything today.
     댄: 재판 녹취록이랑 항소 서류가 있어요. 오늘 다 드릴 수 있어요.
 
-094. FRANK: Not yet, so keep them for now.
+094. FRANK: Not yet — hang on to them for now.
     프랭크: 아직 아니야. 일단 갖고 있어.
 
 095. DAN: You don't want to read the file? It's four hundred pages.
@@ -308,7 +308,7 @@
 098. FRANK: So who's the first person I should talk to?
     프랭크: 그래서 내가 제일 먼저 얘기할 사람은 누구야?
 
-099. DAN: Eli Ward himself, because I'm driving up to Harlow on Thursday for a legal visit, and you could come with me.
+099. DAN: Eli Ward himself. I'm driving up to Harlow on Thursday for a legal visit, and you could come with me.
     댄: 일라이 워드 본인이요. 목요일에 변호인 접견하러 할로까지 운전해 가는데, 같이 가셔도 돼요.
 
 100. FRANK: Harlow is four hours each way. Do you drive like a lawyer?
@@ -341,8 +341,8 @@
 109. ODELL: He won't, but it's a free parking lot.
     오델: 안 바꿀 거예요. 그래도 주차장은 공짜니까.
 
-110. DAN: I promised him January, and it's January twenty-eighth, and I put it in writing.
-    댄: 1월이라고 약속했어요. 오늘 1월 28일이고요. 글로 써서 약속했어요.
+110. DAN: I promised him January. I put it in writing, and today is January twenty-eighth.
+    댄: 1월이라고 약속했어요. 글로 써서요. 그리고 오늘이 1월 28일이에요.
 
 111. FRANK: You're in Harlow in January. You kept the promise. The prison broke it.
     프랭크: 넌 1월에 할로에 와 있어. 약속은 지켰어. 깬 건 교도소야.
@@ -362,14 +362,14 @@
 116. DAN: "Eli, I came on January twenty-eighth at 1:15 p.m., but the prison was locked down. I'll be back as soon as they let me. Dan Reardon." Is that too short?
     댄: "일라이, 1월 28일 오후 1시 15분에 왔는데 교도소가 봉쇄됐어요. 들여보내 주는 대로 다시 올게요. 댄 레이든." 너무 짧아요?
 
-117. FRANK: It's perfect, because a man in a cell doesn't want a speech. He wants the time and the date, proof that somebody was standing outside.
+117. FRANK: It's perfect. A man in a cell doesn't want a speech. He wants the time and the date, proof that somebody was standing outside.
     프랭크: 완벽해. 감방에 있는 사람은 연설을 원하지 않아. 시간이랑 날짜를 원하지. 누가 밖에 서 있었다는 증거.
 
 118. DAN: While we wait, can I ask you something? Why'd you really say yes? It's not the spice cabinet.
     댄: 기다리는 동안 하나 여쭤봐도 돼요? 진짜 왜 하겠다고 하셨어요? 양념장 때문은 아니잖아요.
 
-119. FRANK: Partly the spice cabinet, because Angie's not wrong. But mostly, it's what you said on the boat: "I don't know if he did it."
-    프랭크: 양념장도 좀 있지. 앤지 말이 틀린 건 아니니까. 근데 주로는 네가 배에서 한 말 때문이야. "그가 했는지 모르겠어요."
+119. FRANK: Partly the spice cabinet. Angie's not wrong. But mostly, it's what you said on the boat: "I don't know if he did it."
+    프랭크: 양념장도 좀 있지. 앤지 말이 틀린 건 아니니까. 근데 주로는 네가 배에서 한 말 때문이야. "그 사람이 했는지 모르겠어요."
 
 120. DAN: That's why?
     댄: 그게 이유예요?
@@ -377,8 +377,8 @@
 121. FRANK: In thirty-three years, the dangerous people were always the ones who were sure: sure cops, sure lawyers, and sure witnesses. A man who says "I don't know" is still looking.
     프랭크: 33년 동안 위험한 놈들은 늘 확신하는 놈들이었어. 확신하는 경찰, 확신하는 변호사, 확신하는 증인. "모르겠다"고 하는 사람은 아직 찾고 있는 거야.
 
-122. DAN: Tell me about Tasha Greene. How do you find a woman who was fifteen sixteen years ago?
-    댄: 타샤 그린 얘기 좀 해 주세요. 16년 전에 열다섯 살이었던 여자를 어떻게 찾아요?
+122. DAN: Tell me about Tasha Greene. How do you find a woman who was fifteen years old back in 2011?
+    댄: 타샤 그린 얘기 좀 해 주세요. 2011년에 열다섯 살이었던 여자를 어떻게 찾아요?
 
 123. FRANK: First, I don't call her. If she's scared, a phone call from a stranger makes her more scared. You said she wrote to Eli's mother?
     프랭크: 우선 전화 안 해. 겁먹었으면 낯선 사람 전화는 더 겁나게 만들어. 일라이 어머니한테 편지 썼다고 했지?
@@ -392,7 +392,7 @@
 126. DAN: And then what?
     댄: 그다음엔요?
 
-127. FRANK: And then I buy a lot of coffee and listen, because that's the whole job, kid: ninety percent coffee and ten percent knowing when to shut up.
+127. FRANK: And then I buy a lot of coffee and listen. That's the whole job, kid: ninety percent coffee and ten percent knowing when to shut up.
     프랭크: 그다음엔 커피 잔뜩 사고 들어. 그게 일의 전부야, 꼬마야. 90퍼센트는 커피, 10퍼센트는 언제 입 다물지 아는 거.
 
 128. DAN: That's also the whole job of a cross-examination. Except the coffee is worse.
@@ -401,8 +401,8 @@
 129. FRANK: You haven't had mine yet. That stuff on the boat was a warm-up.
     프랭크: 아직 내 커피 진짜는 안 마셔 봤잖아. 배에서 그건 몸풀기였어.
 
-130. DAN: There's one more thing you should know before you start. The detective who ran the lineup in 2011. His name's in the transcript.
-    댄: 시작하시기 전에 하나 더 아셔야 할 게 있어요. 2011년에 식별 절차를 진행한 형사요. 녹취록에 이름이 있어요.
+130. DAN: There's one more thing you should know before you start. The detective who ran the lineup in 2011 is named in the transcript.
+    댄: 시작하시기 전에 하나 더 아셔야 할 게 있어요. 2011년에 식별 절차를 진행한 형사 이름이 녹취록에 있어요.
 
 131. FRANK: Don't tell me.
     프랭크: 말하지 마.
@@ -410,13 +410,13 @@
 132. DAN: You don't want to know? It might save you weeks of work.
     댄: 알고 싶지 않으세요? 몇 주는 아낄 수 있을 텐데요.
 
-133. FRANK: Not yet, because if I know the cop's name, I start thinking about the cop. Maybe I knew him, or maybe I liked him, so I want to hear the girl first, clean.
+133. FRANK: Not yet. If I know the cop's name, I start thinking about the cop. Maybe I knew him, or maybe I liked him. I want to hear the girl first, clean.
     프랭크: 아직은. 경찰 이름을 알면 그 경찰 생각부터 하게 돼. 아는 놈일 수도 있고, 좋아했던 놈일 수도 있지. 그 여자 얘기부터 깨끗하게 듣고 싶어.
 
 134. DAN: That's very disciplined of you.
     댄: 아주 절제력 있으시네요.
 
-135. FRANK: It's not discipline, it's fear, because I worked the Bronx for twenty years and I know a lot of names.
+135. FRANK: It isn't discipline — it's fear. I worked the Bronx for twenty years, and I know a lot of names.
     프랭크: 절제가 아니라 두려움이야. 브롱크스에서 20년 일해서 아는 이름이 많거든.
 
 136. ODELL: Counselor? You're still here?
@@ -431,22 +431,22 @@
 139. DAN: He has?
     댄: 그랬어요?
 
-140. ODELL: He's asked every day since Christmas. I've been here nineteen years, and guys stop asking after the first month, but he didn't.
+140. ODELL: He's asked every day since Christmas. I've been here nineteen years, and most guys stop asking after the first month. He didn't.
     오델: 크리스마스부터 매일요. 여기 19년 있었는데 다들 한 달 지나면 안 물어요. 근데 그 친구는 계속 물었어요.
 
-141. FRANK: You hear that? He's still asking, and that's a man who still believes in something.
+141. FRANK: You hear that? He's still asking. That's a man who still believes in something.
     프랭크: 들었지? 아직도 묻는대. 아직 뭔가를 믿는 사람이야.
 
 142. DAN: Or a man who has nothing else to do.
     댄: 아니면 할 일이 아무것도 없는 사람이거나요.
 
-143. FRANK: In my experience, it's both, and that's not a bad thing. Give me the keys, because I'll drive home.
-    프랭크: 내 경험상 둘 다야. 나쁜 거 아니야. 열쇠 줘. 내가 운전해서 갈게.
+143. FRANK: In my experience, it's both, and that's not a bad thing. Give me the keys, and I'll drive us home.
+    프랭크: 내 경험상 둘 다야. 나쁜 거 아니야. 열쇠 줘. 집까진 내가 운전할게.
 
 144. DAN: You want to drive my car?
     댄: 제 차를 운전하시겠다고요?
 
-145. FRANK: You drove four hours to stand in a parking lot, and you're tired and sad, and sad men drive badly. I was a cop for thirty-three years, so give me the keys.
+145. FRANK: You drove four hours to stand in a parking lot. You're tired and sad, and sad men drive badly. I was a cop for thirty-three years, so give me the keys.
     프랭크: 넌 주차장에 서 있으려고 네 시간을 운전했어. 피곤하고 슬프지. 슬픈 사람은 운전을 못 해. 나 33년 경찰이었어. 열쇠 줘.
 
 146. DAN: Ruth said you start on Monday at nine a.m., and you should bring a sweater.
@@ -458,11 +458,11 @@
 148. DAN: Frank, thank you.
     댄: 프랭크, 고마워요.
 
-149. FRANK: Don't thank me, just buy me a coffee in Monroe, because there's a diner off the exit that makes it almost as bad as mine.
+149. FRANK: Don't thank me. Just buy me a coffee in Monroe. There's a diner off the exit that makes it almost as bad as mine.
     프랭크: 고마워하지 말고 먼로에서 커피나 사. 출구 옆에 내 커피만큼 맛없게 하는 식당이 있어.
 
-150. DAN: It's a deal. It's Monroe first and then the Bronx, so let's go find Tasha Greene.
-    댄: 좋아요. 먼로 먼저, 그다음 브롱크스. 타샤 그린 찾으러 가요.
+150. DAN: It's a deal. Monroe first, then the Bronx, and then we go find Tasha Greene.
+    댄: 좋아요. 먼로 먼저, 그다음 브롱크스. 그리고 타샤 그린 찾으러 가요.
 
 ---
 
@@ -485,4 +485,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 2월, 플러싱 메인 스트리트의 만두집. 면접을 보러 온 준 박은 면접관보다 먼저 메뉴를 정한다. 부모님 네일숍의 체불 임금 이야기, 그리고 "Okay, so here's the headline."
+- 2월 6일 토요일, 플러싱 노던 대로의 만두집. 면접을 보러 온 준 박은 면접관보다 먼저 메뉴를 정한다. 부모님 네일숍의 체불 임금 이야기, 그리고 "Okay, so here's the headline."
