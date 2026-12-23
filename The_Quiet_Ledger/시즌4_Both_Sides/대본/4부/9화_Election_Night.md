@@ -80,8 +80,8 @@
 022. GRACE: That's a better election system than half the countries I've worked in, Mister Walsh, and I've worked in a lot of them.
     그레이스: 그건 제가 일해 본 나라 절반보다 나은 선거 제도네요, 월시 씨. 그리고 전 많은 나라에서 일해 봤어요.
 
-023. DECLAN: It still is, Grace, because that old lady is still there, in every county.
-    데클런: 지금도 그래요, 그레이스. 그 할머니가 지금도 카운티마다 있으니까요.
+023. DECLAN: It still works, Grace. That old lady is still there, in every county.
+    데클런: 지금도 통해요, 그레이스. 그 할머니가 지금도 카운티마다 있으니까요.
 
 024. ANCHOR: We're joined now by a state elections director, who has been running counts in her state for twenty-two years. Director, how is the night going so far?
     앵커: 지금 한 주의 선거국장과 연결돼 있습니다. 22년 동안 그 주의 개표를 책임져 온 분입니다. 국장님, 지금까지 밤은 어떻게 흘러가고 있습니까?
@@ -254,8 +254,8 @@
 080. LENA: Which other side, Owen?
     레나: 어느 반대편, 오언?
 
-081. OWEN: Both of them, Lena. One side says we're covering for the other side, and the other side says exactly the same thing about us.
-    오언: 둘 다요, 레나. 한쪽은 우리가 반대편을 감싸 준다고 하고, 반대편은 우리에 대해 똑같은 말을 해요.
+081. OWEN: Both of them, Lena. Each side says we're covering for the other one, and they use almost the same words.
+    오언: 둘 다요, 레나. 양쪽 다 우리가 상대편을 감싸 준다고 해요. 쓰는 말도 거의 똑같고요.
 
 082. TESS: So both sides believe the other one cheated, and that the FBI helped.
     테스: 그러니까 양쪽 다 상대가 조작했고, FBI가 도왔다고 믿는 거네.
@@ -290,8 +290,8 @@
 092. TESS: It's the end of her sentence. The door nobody opened is now a folder everybody opened, and she's the only reporter who knows why.
     테스: 니나의 문장은 끝났어. 아무도 안 연 문은 이제 모두가 연 폴더가 됐고, 이유를 아는 기자는 니나뿐이야.
 
-093. LENA: I'll come, because it's two people with the press, and I'm buying her coffee.
-    레나: 나도 갈게요. 언론 접촉은 두 사람이고, 니나 커피는 내가 살 거예요.
+093. LENA: I'll come. The rule is two people with the press, and I'm buying her coffee.
+    레나: 나도 갈게요. 언론 접촉은 두 사람이 원칙이고, 니나 커피는 내가 살 거예요.
 
 094. NINA: It's one forty in the morning, and you called me first. I wrote down the time.
     니나: 새벽 1시 40분인데 저한테 제일 먼저 전화했네요. 시간 적어 뒀어요.
@@ -314,7 +314,7 @@
 100. NINA: I did. I called four state offices tonight, and every one of them answered the phone and walked me through their audits.
     니나: 물어봤어요. 오늘 밤 주 사무소 네 곳에 전화했는데, 전부 전화를 받았고, 감사 절차를 하나하나 설명해 줬어요.
 
-101. LENA: That should be your headline: four offices at one in the morning, and all picked up.
+101. LENA: That should be your headline: four offices at one in the morning, and every one of them picked up.
     레나: 그게 헤드라인이어야 해요. 새벽 1시에 사무소 네 곳이 전부 전화를 받았다는 거.
 
 102. NINA: Nobody clicks on that headline, Lena. I learned that in my first year as a reporter, and I hate it a little more every year.
@@ -341,8 +341,8 @@
 109. LENA: He'll say no. He always says no.
     레나: 안 된다고 할 거예요. 늘 그래요.
 
-110. DECLAN: No. Use Tess's sentence and Owen's commas, because they're better than me.
-    데클런: 안 돼. 테스의 문장이랑 오언의 쉼표를 써. 나보다 낫거든.
+110. DECLAN: No. Use Tess's sentence and Owen's commas. They're better than anything I'd say.
+    데클런: 안 돼. 테스의 문장이랑 오언의 쉼표를 써. 내가 하는 어떤 말보다 낫거든.
 
 111. LENA: He said something about trust being cheaper, and he won't let you use that either.
     레나: 신뢰가 더 싸다는 말도 했는데, 그것도 못 쓰게 할 거예요.

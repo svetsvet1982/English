@@ -80,7 +80,7 @@
 022. DECLAN: A sticky note. Somebody should build a statue to the people who write things down.
     데클런: 포스트잇이라. 뭔가를 적어 두는 사람들한테 누가 동상 하나 세워 줘야 해요.
 
-023. NINA: Here's the part I need you to know, Declan. I never wrote the word "foreign," not once, because I can't prove it, so I didn't write it.
+023. NINA: Here's the part I need you to know, Declan. I never wrote the word "foreign," not once. I can't prove it, so I didn't write it.
     니나: 이 부분은 꼭 알아 줘요, 데클런. 난 '외국'이라는 단어를 한 번도 안 썼어요. 증명할 수 없으니까 안 썼어요.
 
 024. DECLAN: That's the most careful sentence anybody has said to me this year.
@@ -140,8 +140,8 @@
 042. TESS: I told them that already. Walk me through where she got it.
     테스: 나도 벌써 그렇게 말했어. 니나가 어디서 구했는지 차근차근 말해 봐.
 
-043. DECLAN: She read public filings for three weeks, Tess, and she found a former TaskTide employee who kept a sticky note in her wallet. It didn't leak. She dug.
-    데클런: 3주 동안 공개 서류를 읽었어, 테스. 그리고 지갑에 포스트잇을 넣어 다니던 TaskTide 전직 직원을 찾았고. 샌 게 아니야. 니나가 판 거야.
+043. DECLAN: She read public filings for three weeks, and she found a former TaskTide employee who kept a sticky note in her wallet. It didn't leak. She dug.
+    데클런: 3주 동안 공개 서류를 읽었고, 지갑에 포스트잇을 넣어 다니던 TaskTide 전직 직원을 찾았어. 샌 게 아니야. 니나가 판 거야.
 
 044. OWEN: I compared her story with our board line by line, and she doesn't have Larkspur, Halvorsen, or Cobalt. She doesn't have the boots either.
     오언: 니나 기사를 우리 보드랑 한 줄씩 비교했어요. 라크스퍼도, 할보르센도, 코발트도 없어요. 부츠도 없고요.
@@ -419,7 +419,7 @@
 135. NINA: My editor is thrilled, and the whole newsroom shook my hand.
     니나: 편집장은 신났고, 편집국 사람들이 다 나랑 악수했어요.
 
-136. DECLAN: But you sound like a woman who found a hundred dollars in a coat, and she's not sure it's her coat.
+136. DECLAN: But you sound like a woman who found a hundred dollars in a coat pocket and isn't sure it's her coat.
     데클런: 근데 목소리가 꼭 외투 주머니에서 100달러를 찾았는데, 그게 자기 외투인지 모르는 사람 같아요.
 
 137. NINA: That's exactly it. I wrote every sentence so carefully that nobody could misread it, and now I keep wondering who's going to read it out loud.

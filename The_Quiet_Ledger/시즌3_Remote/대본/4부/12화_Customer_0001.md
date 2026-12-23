@@ -44,8 +44,8 @@
 010. TESS: That's a real assignment. Are you going to watch it with her, over the phone?
     테스: 진짜 과제네. 전화로 같이 볼 거야?
 
-011. DECLAN: I'll watch the Red Sox with the sound off, because they're losing anyway, and I'll read her article tomorrow morning with my coffee. That's exactly how she wants it.
-    데클런: 난 레드삭스를 소리 끄고 볼 거야. 어차피 지고 있으니까. 기사는 내일 아침에 커피 마시면서 읽을 거고. 로즈가 딱 그렇게 하재.
+011. DECLAN: I'll watch the Red Sox with the sound off, because they're losing anyway, and I'll read her article tomorrow morning with my coffee. That's how she wants it.
+    데클런: 난 레드삭스를 소리 끄고 볼 거야. 어차피 지고 있으니까. 기사는 내일 아침에 커피 마시면서 읽을 거고. 로즈가 그렇게 하재.
 
 012. GRACE: It's nine thirty. Mister Walsh, please put your pencil where the camera can see it.
     그레이스: 9시 반이에요. 월시 씨, 연필은 카메라에 보이는 데 두세요.
@@ -344,8 +344,8 @@
 110. KAI: I have to go now, because my team wants to go home and so do I. The sun is already going down here, and in September it doesn't wait for anybody.
     카이: 이제 가야 해. 우리 팀이 집에 가고 싶어 하고, 나도 그래. 여긴 벌써 해가 지고 있어. 9월엔 해가 아무도 안 기다려.
 
-111. LENA: It's September, Kai, so the summer sun is gone.
-    레나: 9월이잖아요, 카이. 여름 해는 끝났죠.
+111. LENA: So the long summer evenings are over, Kai.
+    레나: 그럼 긴 여름 저녁도 끝났네요, 카이.
 
 112. KAI: No more sun until eleven o'clock, so now I have to skate home in the dark like a normal person. Aitäh, everybody, which means thank you, and goodbye, analog guy.
     카이: 11시까지 떠 있는 해는 끝났으니까, 이제 보통 사람처럼 깜깜할 때 스케이트보드 타고 집에 가야 해. 아이태, 다들. 고맙다는 뜻이야. 잘 있어, 아날로그 아저씨.
@@ -425,8 +425,8 @@
 137. PRESIDENT: To the agents, analysts, and investigators who do this work in rooms without windows, thank you. Most Americans will never know your names, but we are safer because of you.
     대통령(TV): 창문 없는 방에서 이 일을 하는 요원, 분석관, 수사관 여러분께 감사드립니다. 대부분의 국민은 여러분의 이름을 모르겠지만, 우리는 여러분 덕분에 더 안전합니다.
 
-138. ROSE: Rooms without windows. My dad works in a room exactly like that, and he complains about it every single week.
-    로즈: 창문 없는 방. 우리 아빠가 딱 그런 방에서 일하는데, 매주 그거 불평해.
+138. ROSE: Rooms without windows. My dad works in a room just like that, and he complains about it every single week.
+    로즈: 창문 없는 방. 우리 아빠가 꼭 그런 방에서 일하는데, 매주 그거 불평해.
 
 139. TARA: Then he's famous now, kind of. Write that down on the left side, with the facts.
     타라: 그럼 이제 아저씨 좀 유명해진 거네. 그거 왼쪽에 적어, 사실 칸에.

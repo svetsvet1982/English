@@ -35,8 +35,8 @@
 007. DECLAN: "The analytics feed." That's the kind of name you give something when you don't want anybody to ask about it.
     데클런: "분석 피드"라. 아무도 묻지 않았으면 할 때 붙이는 그런 이름이네요.
 
-008. GRACE: That's exactly why I asked about it. The woman in Security said it was a contractor, then she said she wasn't sure which one, and then she changed the subject to parking.
-    그레이스: 바로 그래서 물어봤죠. 보안국 직원이 계약업체라고 하더니, 어느 업체인지는 잘 모르겠다고 하고, 그다음엔 주차 얘기로 화제를 돌렸어요.
+008. GRACE: That's why I asked about it. The woman in Security said it was a contractor, then said she wasn't sure which one. After that, she changed the subject to parking.
+    그레이스: 그래서 물어본 거예요. 보안국 직원이 계약업체라고 하더니, 어느 업체인지는 잘 모르겠다고 했어요. 그러고는 주차 얘기로 화제를 돌렸고요.
 
 009. DECLAN: Since the cuts, everybody here knows a little about parking and nothing else.
     데클런: 감원 이후로 여기 사람들은 다들 주차는 좀 알고 나머지는 하나도 몰라요.
@@ -83,7 +83,7 @@
 023. GRACE: You did that before your coffee? I'm almost impressed.
     그레이스: 커피 마시기 전에요? 감동할 뻔했네요.
 
-024. DECLAN: After my coffee, Grace, I'm not an animal. Access Insights isn't a new contract, because it's Modification Four to Clearline's main contract, the one with the number we all know by heart.
+024. DECLAN: After my coffee, Grace, I'm not an animal. Access Insights isn't a new contract. It's Modification Four to Clearline's main contract, the one with the number we all know by heart.
     데클런: 커피 마신 다음이죠, 그레이스. 제가 짐승도 아니고. 액세스 인사이트는 새 계약이 아니에요. 클리어라인 본계약의 네 번째 수정 계약이에요. 우리 다 번호를 외우는 그 계약이요.
 
 025. OWEN: C-25-0047. I dream about that number sometimes, and they aren't good dreams.
@@ -134,7 +134,7 @@
 040. DECLAN: That's a very Grace thing to say, and lately I find it comforting, which worries me a little.
     데클런: 아주 그레이스다운 말이네요. 근데 요즘은 그게 위안이 돼요. 그게 좀 걱정이고요.
 
-041. OWEN: There's another thing, and it's the part I like least. Access Insights isn't just a library of records, because it's also supposed to raise alarms.
+041. OWEN: There's another thing, and it's the part I like least. Access Insights isn't just a library of records. It's also supposed to raise alarms.
     오언: 하나 더 있어요. 제일 마음에 안 드는 부분이에요. 액세스 인사이트는 그냥 기록 보관소가 아니에요. 경보도 울리게 돼 있거든요.
 
 042. GRACE: What kind of alarms are we talking about?
@@ -143,8 +143,8 @@
 043. OWEN: Strange patterns, like someone opening a door at three in the morning, or a badge that should be turned off. Every Monday, Clearline sends Security a report called the "weekly anomaly summary."
     오언: 이상한 패턴이요. 새벽 3시에 누가 문을 연다든가, 꺼져 있어야 할 배지라든가요. 클리어라인은 매주 월요일에 보안국으로 "주간 이상 징후 요약"이라는 보고서를 보내요.
 
-044. DECLAN: Anomaly. That's a fancy word for "something that doesn't add up," and I've built a whole career on them, kid.
-    데클런: 이상 징후라. "숫자가 안 맞는 무언가"의 고급스러운 표현이지. 난 그걸로 평생 먹고살았다, 꼬맹아.
+044. DECLAN: Anomaly. That's a fancy word for "something that doesn't add up," and I've built a whole career on them.
+    데클런: 이상 징후라. "숫자가 안 맞는 무언가"의 고급스러운 표현이지. 난 그걸로 평생 먹고살았어.
 
 045. OWEN: Grace got me the summary for the week of April seventeenth. A suspended man's badge opened the evidence room at two-fourteen in the morning, and the report shows zero anomalies for that door.
     오언: 그레이스가 4월 17일 주간 요약을 구해 줬어요. 정직된 사람의 배지가 새벽 2시 14분에 증거 보관실을 열었는데, 보고서엔 그 문에 이상 징후가 0건이에요.
@@ -266,7 +266,7 @@
 084. CALLOWAY: Will you call her before it runs?
     캘러웨이: 기사 나가기 전에 그 기자한테 전화할 건가요?
 
-085. DECLAN: I promised her the first call, and I promised you everything first. Tonight I'll keep both promises the only way I can, so I'll tell her I'm back at work, and I'll tell her I can't say why.
+085. DECLAN: I promised her the first call, and I promised you everything first. Tonight I'll keep both promises the only way I can. I'll tell her I'm back at work, and that I can't say why.
     데클런: 니나한텐 첫 전화를 약속했고, 부국장님껜 모든 걸 제일 먼저 가져오겠다고 약속했죠. 둘 다 지킬 방법은 하나뿐이에요. 다시 일한다고 말하고, 이유는 말할 수 없다고 하는 거죠.
 
 086. CALLOWAY: That's the most honest sentence you could say, and the least useful. Make the call.
@@ -362,7 +362,7 @@
 116. TESS: Kantor read it at six and called me at six-oh-five. He says nobody can trace a word to the Bureau.
     테스: 캔터가 6시에 읽고 6시 5분에 전화했어. 한 글자도 FBI로 거슬러 올라올 게 없대.
 
-117. DECLAN: It's clean because she did all the work herself. There are three companies at three point one percent, Moselle paying Viktor's lawyers, and nothing about me.
+117. DECLAN: It's clean because she did all the work herself. It has the three companies at three point one percent, Moselle paying Viktor's lawyers, and nothing about me.
     데클런: 니나가 전부 혼자 했으니까 깔끔한 거지. 3.1퍼센트짜리 회사 세 개, 빅토르 변호사비를 내는 모젤, 그리고 내 얘긴 하나도 없어.
 
 118. TESS: Clearline isn't on the stock market, so it has no price to fall. But the Senate Intelligence Committee already said it wants a closed hearing on private AI contractors.
@@ -386,8 +386,8 @@
 124. TESS: She knows you're at that coffee shop. She sat down with you there in March, at nine on a Saturday.
     테스: 당신이 그 커피숍에 있는 걸 아는 거야. 3월에 토요일 9시에 거기서 당신이랑 앉았었잖아.
 
-125. DECLAN: She knows my routine better than my ex-wife did, and Kate kept a calendar on the fridge. I know, don't answer it, so you don't have to say it.
-    데클런: 내 일과를 전처보다 더 잘 알아. 케이트는 냉장고에 달력까지 붙여 놨었는데. 알아, 답장하지 말라는 거. 말 안 해도 돼.
+125. DECLAN: She knows my routine better than my ex-wife did, and Kate kept a calendar on the fridge. And before you say it, I know. Don't answer it.
+    데클런: 내 일과를 전처보다 더 잘 알아. 케이트는 냉장고에 달력까지 붙여 놨었는데. 말 안 해도 알아. 답장하지 말라는 거지.
 
 126. TESS: I wasn't going to. I was going to say screenshot it and send it to me before your thumb does something stupid.
     테스: 그 말 하려던 거 아니야. 당신 엄지가 멍청한 짓 하기 전에 캡처해서 나한테 보내라고 하려던 거지.
@@ -401,7 +401,7 @@
 129. DECLAN: Welcome to the fourth floor, Tess. The plant is mine, the coffee is terrible, and the kid is smarter than both of us.
     데클런: 4층에 온 걸 환영해, 테스. 화분은 내 거고, 커피는 최악이고, 꼬맹이는 우리 둘보다 똑똑해.
 
-130. TESS: Then I'll be quick, because I have news. The legal attaché in Vienna called this morning, Viktor Anselm's lawyer has agreed to a meeting, and we fly on Sunday night.
+130. TESS: Then I'll be quick, because I have news. The legal attaché in Vienna called this morning. Viktor Anselm's lawyer has agreed to a meeting, and we fly on Sunday night.
     테스: 그럼 짧게 할게. 소식이 있거든. 빈의 법무 주재관이 오늘 아침에 전화했어. 빅토르 안셀름의 변호사가 만남에 동의했고, 우린 일요일 밤에 출발해.
 
 131. OWEN: Vienna? Declan, you don't speak German, and you barely speak Virginia.

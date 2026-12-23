@@ -386,7 +386,7 @@
 124. HOWARD: She'll write it when you let her. Leave me out. I've been in enough newspapers, and I didn't like my picture in any of them.
     하워드: 네가 허락하면 쓸 거다. 나는 빼라. 신문에 날 만큼 났고, 어느 신문의 내 사진도 마음에 든 적이 없다.
 
-125. DECLAN: Why now, Howard, and not the bow-tie answer?
+125. DECLAN: Why now, Howard? And don't give me the bow-tie answer.
     데클런: 왜 지금이에요, 하워드? 나비넥타이 같은 대답은 말고요.
 
 126. HOWARD: Because there's an old woman in Wisconsin who's been waiting for her son since 1997. And because I'm tired of being the only one who knows where he is.

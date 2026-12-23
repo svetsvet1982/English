@@ -89,8 +89,8 @@
 025. DECLAN: Josef, how much did he leave for a tip yesterday? It's been bothering me.
     데클런: 요제프, 어제 그 사람이 팁을 얼마 남겼어요? 그게 계속 신경 쓰여서요.
 
-026. JOSEF: Ten euros fifty on a bill of nine sixty, sir. That's exactly the correct tip, not one cent more and not one cent less.
-    요제프: 9유로 60센트에 10유로 50센트였습니다. 정확히 맞는 팁이죠. 한 푼도 더도 덜도 아니게.
+026. JOSEF: Ten euros fifty on a bill of nine sixty, sir. A proper tip, not one cent more and not one cent less.
+    요제프: 9유로 60센트에 10유로 50센트였습니다. 딱 적당한 팁이죠. 한 푼도 더도 덜도 아니게.
 
 027. DECLAN: Of course he did. That's the most honest thing I've heard about him.
     데클런: 당연히 그랬겠죠. 그 사람에 대해 들은 말 중에 제일 정직한 얘기네요.
@@ -296,11 +296,11 @@
 094. DECLAN: Twenty minutes. So the judge was twenty minutes too slow, or the old address was.
     데클런: 20분이라. 판사가 20분 늦었거나, 옛 주소가 늦었거나네요.
 
-095. TESS: Nobody was too slow, Declan. Everybody did it the lawful way, and the lawful way took exactly as long as it takes.
-    테스: 아무도 늦지 않았어요, 데클런. 다들 합법적인 방식으로 했고, 합법적인 방식은 원래 걸리는 시간만큼 정확히 걸렸어요.
+095. TESS: Nobody was too slow, Declan. Everybody did it the lawful way, and the lawful way takes as long as it takes.
+    테스: 아무도 늦지 않았어요, 데클런. 다들 합법적인 방식으로 했고, 합법적인 방식은 원래 걸릴 만큼 걸리는 거예요.
 
-096. DECLAN: I know, Tess, and I'm not angry at the judge. I'm just writing down the number, because it's the only number I have tonight, and numbers are what I do when I can't do anything else.
-    데클런: 알아요, 테스. 판사한테 화난 거 아니에요. 그냥 숫자를 적는 거예요. 오늘 밤 내가 가진 숫자가 그거 하나뿐이고, 아무것도 할 수 없을 때 내가 하는 게 숫자니까.
+096. DECLAN: I know, Tess, and I'm not angry at the judge. I'm just writing down the number, because it's the only one I have tonight.
+    데클런: 알아요, 테스. 판사한테 화난 거 아니에요. 그냥 숫자를 적는 거예요. 오늘 밤 내가 가진 숫자가 그거 하나뿐이니까.
 
 097. LENA: There's one more thing, Declan. On the shelf by the door there's an old metal ashtray, and something is lying across it.
     레나: 하나 더 있어요, 데클런. 문 옆 선반에 낡은 금속 재떨이가 있는데, 그 위에 뭔가 가로로 놓여 있어요.
@@ -308,8 +308,8 @@
 098. DECLAN: Say exactly what you see, Lena.
     데클런: 보이는 것만 정확히 말해 줘요, 레나.
 
-099. LENA: It's a pencil, a plain yellow pencil, freshly sharpened and never used. It's lying exactly across the middle, like somebody laid it down on purpose.
-    레나: 연필이에요. 평범한 노란 연필이요. 막 깎았고 한 번도 안 썼어요. 누가 일부러 내려놓은 것처럼 정확히 한가운데 가로로 놓여 있어요.
+099. LENA: It's a pencil, a plain yellow pencil, freshly sharpened and never used. It's lying right across the middle, like somebody laid it down on purpose.
+    레나: 연필이에요. 평범한 노란 연필이요. 막 깎았고 한 번도 안 썼어요. 누가 일부러 내려놓은 것처럼 한가운데 딱 가로로 놓여 있어요.
 
 100. DECLAN: Don't touch it, please.
     데클런: 만지지 마요, 제발.
@@ -386,7 +386,7 @@
 124. ROSE: Dad? It's five o'clock here, and the whole newsroom watched the vote on one television. Nobody said anything for about a minute.
     로즈: 아빠? 여긴 5시야. 편집실 사람들이 다 텔레비전 하나로 표결을 봤어. 1분쯤 아무도 아무 말도 안 했어.
 
-125. DECLAN: Rose, I'm standing outside my little pension in Vienna, and it's eleven at night, and I have something to tell you.
+125. DECLAN: Rose, I'm standing outside my little pension in Vienna. It's eleven at night, and I have something to tell you.
     데클런: 로즈, 나 빈의 내 작은 숙소 앞에 서 있어. 밤 11시고, 너한테 할 말이 있어.
 
 126. ROSE: You don't have to say it yet, Dad. I've gotten good at waiting.

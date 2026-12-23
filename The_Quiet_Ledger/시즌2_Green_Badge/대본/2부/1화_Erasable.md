@@ -26,8 +26,8 @@
 004. DECLAN: I'm fine. I ironed a shirt for no reason, and now it's hanging on the door, waiting for a ride.
     데클런: 괜찮아. 아무 이유 없이 셔츠를 다렸는데, 지금 문에 걸려서 누가 태워 주길 기다리고 있어.
 
-005. ROSE: That's the saddest thing I've heard all week. What's the date today, anyway?
-    로즈: 이번 주에 들은 것 중에 제일 슬프다. 근데 오늘 며칠이야?
+005. ROSE: Dad, that might be the most depressing shirt in Virginia. What's the date today, anyway?
+    로즈: 아빠, 그거 버지니아에서 제일 우울한 셔츠일 거야. 근데 오늘 며칠이야?
 
 006. DECLAN: It's February twenty-ninth, a day that only shows up every four years, like my luck.
     데클런: 2월 29일. 4년에 한 번밖에 안 오는 날이야. 아빠 운처럼.
@@ -170,7 +170,7 @@
 052. DECLAN: I had nothing to hide, so I didn't need help hiding it.
     데클런: 숨길 게 없으니까 숨기는 걸 도와줄 사람도 필요 없었지.
 
-053. TESS: That's what every innocent person says, and that's exactly why innocent people need lawyers more than guilty people do. Guilty people already know when to shut up.
+053. TESS: That's what every innocent person says, and it's why innocent people need lawyers more than guilty people do. Guilty people already know when to shut up.
     테스: 결백한 사람은 다 그렇게 말해. 그래서 결백한 사람한테 변호사가 범인보다 더 필요한 거야. 범인들은 언제 입 다물어야 하는지 이미 알거든.
 
 054. DECLAN: That's a terrible lesson, and I'm afraid it's true. Are you angry with me, Tess?
@@ -326,8 +326,8 @@
 104. DECLAN: Howard is first. For twenty years, he read my notebook upside down from across his desk while I pretended not to notice.
     데클런: 하워드가 1번이야. 20년 동안 책상 건너편에서 내 수첩을 거꾸로 읽었어. 난 모르는 척했고.
 
-105. TESS: Howard's in a cell in Alexandria, so he skipped your closet. Who's number two on the list?
-    테스: 하워드는 알렉산드리아 감방에 있으니까 당신 옷장은 건너뛰었겠지. 명단 2번은?
+105. TESS: Howard's in a cell in Alexandria, so he didn't get into your closet himself. Who's number two on the list?
+    테스: 하워드는 알렉산드리아 감방에 있으니까 당신 옷장에 직접 들어가진 못했겠지. 명단 2번은?
 
 106. DECLAN: Rose is second, because she grew up watching me write, and Kate is third, because she lived with the notebook longer than anybody. I'm only writing them down because an honest list includes everybody.
     데클런: 로즈가 2번이야. 내가 쓰는 걸 보면서 컸으니까. 케이트가 3번이고. 누구보다 오래 그 수첩이랑 같이 살았으니까. 정직한 명단엔 모두가 들어가야 하니까 적은 것뿐이야.

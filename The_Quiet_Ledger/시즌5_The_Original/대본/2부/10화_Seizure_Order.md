@@ -188,8 +188,8 @@
 058. TESS: No, it doesn't. Your order doesn't reach them, and I'd like you to write exactly that in your report.
     테스: 없죠. 당신 명령은 거기까지 안 닿아요. 보고서에 딱 그렇게 적어 줬으면 해요.
 
-059. DORSEY: "The order doesn't reach them." I'll write it exactly that way.
-    도어시: "명령은 거기에 미치지 않음." 딱 그렇게 쓰겠습니다.
+059. DORSEY: "The order doesn't reach them." I'll write it that way, word for word. And the copy log comes with me?
+    도어시: "명령은 거기에 미치지 않음." 토씨 하나 안 바꾸고 그렇게 쓰겠습니다. 그리고 복사 기록부도 제가 가져가는 거죠?
 
 060. TESS: After I copy it, yes. You'll get the original, and I'll keep a photocopy with your receipt number written on top.
     테스: 복사하고 나서요. 원본은 당신이 가져가고, 난 당신 인수증 번호를 위에 적은 복사본을 갖고 있을게요.
@@ -203,8 +203,8 @@
 063. LENA: Tell me it's not true, Walsh. Owen texted me one word: safe.
     레나: 사실 아니라고 해요, 월시. 오언이 한 단어만 보냈어요. '금고'.
 
-064. DECLAN: It's true. Agent Dorsey left at nine forty with the page, the log, and two receipts left in Tess's hand. He shook her hand on the way out, and he looked like a man who'd rather be anywhere else.
-    데클런: 사실이에요. 도어시 요원이 9시 40분에 장부랑 기록부를 들고, 테스 손에 인수증 두 장을 남기고 갔어요. 나가면서 악수했는데, 딴 데 있고 싶은 사람 얼굴이더라고요.
+064. DECLAN: It's true. Agent Dorsey left at nine forty with the page and the log, and Tess has two receipts with his signature on them. He shook her hand on the way out, and he looked like a man who'd rather be anywhere else.
+    데클런: 사실이에요. 도어시 요원이 9시 40분에 장부랑 기록부를 들고 갔고, 테스한테는 그 요원 서명이 든 인수증 두 장이 남았어요. 나가면서 악수했는데, 딴 데 있고 싶은 사람 얼굴이더라고요.
 
 065. OWEN: Can you hear me? It's a hundred and nine degrees in Phoenix.
     오언: 들려요? 피닉스는 지금 43도예요.
@@ -281,7 +281,7 @@
 089. OKONKWO: Tess, I have you on speaker in my office, and Grace is beside me as the committee's adviser. Tell me exactly what happened, in order.
     오콩코: 테스, 내 사무실에서 스피커로 듣고 있어요. 그레이스가 위원회 자문으로 옆에 있고요. 무슨 일이 있었는지 순서대로 정확히 말해 줘요.
 
-090. TESS: At nine five, an agent from the Acting Director's office delivered a two-sentence order. At nine eighteen, I opened the safe, and at nine forty, he left with two items and gave me two receipts.
+090. TESS: At five past nine, an agent from the Acting Director's office delivered a two-sentence order. At nine eighteen, I opened the safe, and at nine forty, he left with two items and gave me two receipts.
     테스: 9시 5분에 대행 국장실 요원이 두 문장짜리 명령서를 전달했어요. 9시 18분에 금고를 열었고, 9시 40분에 그 요원이 품목 두 개를 가져가면서 인수증 두 장을 줬어요.
 
 091. OKONKWO: Did you comply with the order?
@@ -332,8 +332,8 @@
 106. TESS: Two receipts, Grace, a copy of the order, and the chain of custody signed on both lines. They're in my bag, not in a drawer, and the bag is coming home with me tonight.
     테스: 인수증 두 장, 명령서 사본, 두 줄 다 서명된 보관 기록이요, 그레이스. 서랍이 아니라 내 가방에 있고, 그 가방은 오늘 밤 나랑 같이 집에 가요.
 
-107. GRACE: Good, Tess. A long time ago, I spent thirty years in a building that loved receipts. This year I've learned why.
-    그레이스: 좋아요. 오래전에 난 인수증을 사랑하는 건물에서 30년을 보냈어요. 올해 그 이유를 배웠죠.
+107. GRACE: Good, Tess. I spent thirty years in a building that loved receipts, and only this year have I learned why.
+    그레이스: 좋아요. 난 인수증을 사랑하는 건물에서 30년을 보냈는데, 그 이유는 올해에야 배웠어요.
 
 108. OKONKWO: The letter goes out at two. If anyone from the press calls you, Tess, send them to my office and say nothing.
     오콩코: 서한은 2시에 나가요. 기자가 전화하면, 테스, 내 사무실로 보내고 아무 말도 하지 마요.
@@ -353,8 +353,8 @@
 113. NINA: One sentence from a spokesman. "This is a routine consolidation of records from a disbanded unit."
     니나: 대변인 한 문장이요. "이는 해체된 부서 기록의 통상적인 통합 절차입니다."
 
-114. DECLAN: Routine consolidation. My ex-wife's lawyer called the house that, too.
-    데클런: 통상적인 통합이라. 전처 변호사도 우리 집을 그렇게 불렀어요.
+114. DECLAN: Routine consolidation. My ex-wife's lawyer used the same phrase when she got the house.
+    데클런: 통상적인 통합이라. 전처 변호사도 집을 가져갈 때 똑같은 말을 썼어요.
 
 115. NINA: Is that on the record? Please tell me it's not on the record.
     니나: 그거 공식 발언이에요? 제발 아니라고 해 줘요.
@@ -362,13 +362,13 @@
 116. DECLAN: It's not on anything, Nina. Print the letter and the statement next to each other, and let the readers do the arithmetic.
     데클런: 아무 데도 안 올라가요, 니나. 서한이랑 성명을 나란히 실어요. 계산은 독자들이 하게 두고요.
 
-117. NINA: That's what I'm doing. The headline says, "Bureau Seizes Task Force Ledger; Copies Already With Congress, Inspector General." It goes up at six one, and my editor already hates the semicolon.
+117. NINA: That's what I'm doing. The headline says, "Bureau Seizes Task Force Ledger; Copies Already With Congress, Inspector General." It goes up at six oh one, and my editor already hates the semicolon.
     니나: 그렇게 하고 있어요. 제목은 "FBI, 태스크포스 장부 압수… 사본은 이미 의회·감찰관에." 6시 1분에 올라가요. 편집장은 벌써 세미콜론을 싫어하고요.
 
-118. DECLAN: Six one. You always pick a minute nobody else picks.
+118. DECLAN: Six oh one. You always pick a minute nobody else picks.
     데클런: 6시 1분. 늘 아무도 안 고르는 분을 고르네요.
 
-119. NINA: At six o'clock, everybody else's story goes up. At six one, people are still looking.
+119. NINA: At six o'clock, everybody else's story goes up. At six oh one, people are still looking.
     니나: 6시 정각엔 다른 사람들 기사가 다 올라가요. 6시 1분엔 사람들이 아직 보고 있죠.
 
 120. DECLAN: Write it for ten years from now.
@@ -422,7 +422,7 @@
 136. DECLAN: I have a kitchen table in Arlington, a mug with a chip, and a pad with forty-nine blank sheets. That's all the office I need, and the rent is very reasonable.
     데클런: 알링턴에 부엌 식탁 하나, 이 빠진 머그잔 하나, 빈 종이 마흔아홉 장 남은 패드가 있어요. 사무실은 그거면 충분하고, 월세도 아주 착해요.
 
-137. TESS: Nina's story is up. Six one, just like she said. There's a picture of the empty safe with its door open.
+137. TESS: Nina's story is up. Six oh one, just like she said. There's a picture of the empty safe with its door open.
     테스: 니나 기사 올라왔어요. 말한 대로 6시 1분이에요. 문 열린 빈 금고 사진도 있어요.
 
 138. DECLAN: That's a good picture. An empty safe looks like a loss, unless you know better.

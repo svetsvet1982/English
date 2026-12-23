@@ -293,7 +293,7 @@
 093. DECLAN: So what did you learn that day?
     데클런: 그래서 그날 뭘 배웠는데요?
 
-094. LENA: If I get angry every time somebody says Russian, Walsh, I'll be angry for the rest of my life, and I'll never get any work done, and they'll still say it.
+094. LENA: If I get angry every time somebody says Russian, Walsh, I'll be angry for the rest of my life and never get any work done. And they'll still say it.
     레나: 누가 러시아라고 할 때마다 화를 내면, 월시, 평생 화만 내다가 일은 하나도 못 할 거예요. 그래도 사람들은 계속 그렇게 말할 거고요.
 
 095. DECLAN: But that's you getting angry. I'm talking about me getting angry for you, which is a different column.
@@ -398,8 +398,8 @@
 128. DECLAN: Did I say berezhy sebe right, or did I just order a sandwich in Ukrainian?
     데클런: 베레쥐 세베, 제대로 했어요? 아니면 우크라이나어로 샌드위치 주문한 거예요?
 
-129. LENA: That was almost right, Mister Walsh. I'll tell her you're trying.
-    레나: 거의 맞았어요, 월시 씨. 노력하고 있다고 엄마한테 전할게요.
+129. LENA: Close enough, Mister Walsh. I'll tell her you're trying.
+    레나: 그 정도면 됐어요, 월시 씨. 노력하고 있다고 엄마한테 전할게요.
 
 130. DECLAN: Tell her I'm eating something green tomorrow, even if it's a pickle. And Lena, tell her the light's on over here, too, and it's staying on.
     데클런: 내일은 초록색 먹겠다고 전해 줘요. 피클이라도요. 그리고 레나, 여기도 불 켜져 있다고, 계속 켜져 있을 거라고 전해 줘요.

@@ -18,7 +18,7 @@
 001. DECLAN: Is that little red light on? I always talk better when I know exactly who's listening on the other end.
     데클런: 저 빨간 불 켜진 거예요? 난 저쪽에서 누가 듣고 있는지 정확히 알아야 말이 잘 나오거든요.
 
-002. TESS: Yes, it's on and it stays on. For the recording, it's Wednesday, April seventh, ten-oh-five a.m., at the FBI Washington Field Office, so please state your full name.
+002. TESS: Yes, it's on and it stays on. For the recording, it's Wednesday, April seventh, ten-oh-five in the morning, at the FBI Washington Field Office, so please state your full name.
     테스: 네, 켜져 있고 계속 켜져 있을 거예요. 녹음을 위해 말씀드리면, 4월 7일 수요일 오전 10시 5분, FBI 워싱턴 지국입니다. 성함을 말씀해 주세요.
 
 003. DECLAN: My name is Declan Walsh, which is two words, both of them Irish, and there are no surprises hiding in either one.
@@ -45,7 +45,7 @@
 010. TESS: There's one more rule. Lying to a federal agent is a crime by itself, even if everything else you did was perfectly legal.
     테스: 규칙이 하나 더 있어요. 연방 요원에게 거짓말하는 건 그 자체로 범죄예요. 나머지가 전부 완벽하게 합법이었다 해도요.
 
-011. DECLAN: I know the rule, and I've watched plenty of people break it over the years, and it never ends well for them.
+011. DECLAN: I know the rule. I've watched plenty of people break it over the years, and it never ends well for them.
     데클런: 알아요. 몇 년 동안 그거 어기는 사람 많이 봤는데, 끝이 좋은 적이 없었어요.
 
 012. TESS: Good, then let's talk about why you're actually here. Do you know what a "person of interest" is?
@@ -72,7 +72,7 @@
 019. DECLAN: My brother's a Boston cop. He'd have told me to call you anyway, right after he finished laughing and asked me how much of it I was planning to keep.
     데클런: 우리 형이 보스턴 경찰이에요. 형도 실컷 웃고, 그중 얼마나 챙길 생각이냐고 묻고 나서, 어차피 당신한테 전화하라고 했을 거예요.
 
-020. TESS: On the phone you said that you wanted me to see it before anybody else did, so tell me why.
+020. TESS: On the phone you said you wanted me to see it before anybody else did. Tell me why.
     테스: 전화로 다른 누구보다 제가 먼저 보길 원한다고 하셨죠. 왜 그랬는지 말해 보세요.
 
 021. DECLAN: Because you told me to: "If anybody offers you money, call me first, before you count it." And the first person to report a strange deposit is almost never the person who ordered it.
@@ -117,8 +117,8 @@
 034. TESS: That's a very short line, though, because you've got four boxes and then you're done.
     테스: 그런데 선이 아주 짧네요. 상자 네 개 그리고 나면 끝이잖아요.
 
-035. DECLAN: That's exactly my point, because it's too short, and dirty money doesn't move like that.
-    데클런: 바로 그게 내 말이에요. 너무 짧은데, 더러운 돈은 그렇게 안 움직이거든요.
+035. DECLAN: That's my point, because it's too short, and dirty money doesn't move like that.
+    데클런: 데클런: 그게 내 말이에요. 너무 짧은데, 더러운 돈은 그렇게 안 움직이거든요.
 
 036. TESS: Explain what you mean by that, and keep it simple enough for the recording.
     테스: 그게 무슨 뜻인지 설명해 보세요. 녹음에 남을 수 있게 쉽게요.
@@ -138,7 +138,7 @@
 041. DECLAN: If I needed money fast, I'd sell the Subaru. It's worth about eleven hundred dollars, on a good day.
     데클런: 돈이 급했으면 스바루를 팔았겠죠. 운 좋은 날 1,100달러쯤 받을 거예요.
 
-042. TESS: That's not an answer, Mr. Walsh, that's just a joke about a car.
+042. TESS: That's not an answer, Mister Walsh, that's just a joke about a car.
     테스: 그건 대답이 아니에요, 월시 씨. 그냥 차 갖고 하는 농담이지.
 
 043. DECLAN: Okay, here's a real answer. A money trail this obvious isn't a payment; it's a sign on my forehead that says, "Look at this guy."
@@ -147,7 +147,7 @@
 044. TESS: Or it's exactly what a smart man would do if he wanted to look framed.
     테스: 아니면 똑똑한 사람이 누명 쓴 것처럼 보이고 싶을 때 딱 할 만한 짓이거나요.
 
-045. DECLAN: You've obviously thought about this, and honestly, you've thought about it more than I expected.
+045. DECLAN: You've obviously thought about this, more than I expected, honestly.
     데클런: 이거 생각 많이 하셨네. 솔직히 내가 예상한 것보다 훨씬 더.
 
 046. TESS: I thought about it all night, and I went through every possible version of you.
@@ -168,13 +168,13 @@
 051. DECLAN: You mean the voicemail, the one that the bank keeps playing for everybody.
     데클런: 음성 메시지 말하는 거죠. 은행이 아무한테나 계속 틀어 주는 그거.
 
-052. TESS: Yes, the voicemail. Your credit union got a message on its business line at two-forty p.m., and the caller ID showed your cell number.
+052. TESS: Yes, the voicemail. Your credit union got a message on its business line at two-forty in the afternoon, and the caller ID showed your cell number.
     테스: 네, 음성 메시지요. 신용협동조합 업무용 회선에 오후 2시 40분에 메시지가 들어왔는데, 발신자 번호는 당신 휴대폰 번호였어요.
 
 053. DECLAN: Which anybody can fake with a free app in five minutes, and that trick is called spoofing.
     데클런: 그건 무료 앱 하나면 누구나 5분 만에 속일 수 있어요. 그 수법을 스푸핑이라고 하죠.
 
-054. TESS: I know what spoofing is, Mr. Walsh. I'm going to play the message now, so listen carefully.
+054. TESS: I know what spoofing is, Mister Walsh. I'm going to play the message now, so listen carefully.
     테스: 스푸핑이 뭔지는 저도 압니다, 월시 씨. 지금 메시지 틀 테니까 잘 들으세요.
 
 055. DECLAN: I already heard it twice yesterday, at the bank, with the branch manager staring at me the whole time.
@@ -237,7 +237,7 @@
 074. TESS: And that reporter would be Nina Kowalczyk, I assume.
     테스: 그 기자가 니나 코왈칙이겠죠.
 
-075. DECLAN: Yes, it was her, and I'm not hiding her from you, because you already know all about her.
+075. DECLAN: Yes, it was her. I'm not hiding her from you; you already know all about her.
     데클런: 네, 그 사람이에요. 숨기는 거 아니에요. 이미 다 아시잖아요.
 
 076. TESS: I know a lot about her, and we'll come back to that later.
@@ -249,8 +249,8 @@
 078. TESS: Here's my problem. Your alibi proves you didn't make that call live. It doesn't prove you didn't record it earlier and let a friend play it.
     테스: 제 고민은 이거예요. 알리바이는 당신이 그 전화를 직접 실시간으로 안 걸었다는 건 증명해요. 미리 녹음해 두고 친구한테 틀게 한 게 아니라는 건 증명 못 하죠.
 
-079. DECLAN: A friend, you say, as if I had friends who would do that kind of thing for me.
-    데클런: 친구라. 나한테 그런 일 해 줄 친구가 있기라도 한 것처럼 말하네요.
+079. DECLAN: A friend? As if I had friends who'd do that kind of thing for me.
+    데클런: 데클런: 친구요? 나한테 그런 일 해 줄 친구가 있기라도 한 것처럼 말하네요.
 
 080. TESS: I mean a partner, somebody in Cyprus who dials the bank while you sit in the second row in your Red Sox cap.
     테스: 공범 말이에요. 당신이 레드삭스 모자 쓰고 둘째 줄에 앉아 있는 동안 은행에 전화를 거는 키프로스의 누군가요.
@@ -258,7 +258,7 @@
 081. DECLAN: That's good, that's actually really good, and you'd have made a decent analyst.
     데클런: 좋네요, 진짜 괜찮아요. 분석관 했어도 꽤 잘했겠어요.
 
-082. TESS: I didn't ask for a job review, Mr. Walsh, so keep going.
+082. TESS: I didn't ask for a job review, Mister Walsh, so keep going.
     테스: 업무 평가 해 달라고 한 적 없어요, 월시 씨. 계속하세요.
 
 083. DECLAN: Fine, play it again, but don't listen for the words this time; listen for the spaces between them.
@@ -333,7 +333,7 @@
 106. TESS: We will take them, and our people will go through every file on them.
     테스: 가져갈 거예요. 저희 쪽 사람들이 파일 하나하나 다 뒤져 볼 거고요.
 
-107. DECLAN: Good, and now can I ask you just one question of my own?
+107. DECLAN: Good. Now can I ask you one question of my own?
     데클런: 좋아요. 그럼 이제 나도 딱 하나만 물어봐도 돼요?
 
 108. TESS: You can ask, but I'm not promising that I'll answer.
@@ -342,7 +342,7 @@
 109. DECLAN: To clone a voice, you need a lot of it, which means hours of clean recordings. Where would somebody get hours of me?
     데클런: 목소리를 복제하려면 그 목소리가 많이 필요하잖아요. 깨끗한 녹음으로 몇 시간 분량이요. 누가 어디서 내 목소리를 몇 시간이나 구해요?
 
-110. TESS: They could use phone calls, videos, interviews, or old voicemails. You tell me, Mr. Walsh.
+110. TESS: They could use phone calls, videos, interviews, or old voicemails. You tell me, Mister Walsh.
     테스: 통화나 영상, 인터뷰, 옛날 음성 메시지를 쓸 수 있겠죠. 당신이 말해 보세요, 월시 씨.
 
 111. DECLAN: I don't do interviews, and I'm not on social media. My ex-wife says I talk like a guy who thinks every microphone is a cop.
@@ -393,7 +393,7 @@
 126. TESS: Who can watch those recordings? Can anybody just find them online?
     테스: 그 녹화본은 누가 볼 수 있죠? 아무나 인터넷에서 찾을 수 있어요?
 
-127. DECLAN: That's the thing, because they're not on YouTube; they're on a classified internal network. You need a badge, a clearance, and a reason to be in that library.
+127. DECLAN: That's the thing. They're not on YouTube; they're on a classified internal network. You need a badge, a clearance, and a reason to be in that library.
     데클런: 바로 그거예요. 유튜브에 있는 게 아니라 기밀 내부망에 있어요. 출입증이랑 보안 인가가 있어야 하고, 그 자료실에 들어갈 이유도 있어야 해요.
 
 128. TESS: So whoever made this would have had to...
@@ -411,7 +411,7 @@
 132. TESS: The referral that opened my file came from your old agency too. It knew about your green notebook, your pencils, even how you take your coffee.
     테스: 제 사건 파일을 열게 한 제보도 당신 옛 직장에서 왔어요. 당신의 초록 수첩, 연필, 커피를 어떻게 마시는지까지 알고 있었죠.
 
-133. DECLAN: I remember, and that's not a stranger, because only somebody who sat near me for years would know that.
+133. DECLAN: I remember. That's not a stranger; only somebody who sat near me for years would know that.
     데클런: 기억해요. 그건 모르는 사람이 아니에요. 그런 건 몇 년 동안 내 근처에 앉았던 사람만 아니까.
 
 134. TESS: I'm going to request those training recordings officially. It'll take weeks, and somebody over there will know I asked. In my experience, the people who say no fastest have the most to hide.

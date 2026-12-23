@@ -65,7 +65,7 @@
 017. DECLAN: Where are you right now, and are you somewhere safe?
     데클런: 너 지금 어디야? 안전한 데 있어?
 
-018. NINA: I'm in my car outside the office, because I couldn't go inside, so I'm just sitting here holding the phone.
+018. NINA: I'm in my car outside the office. I couldn't go inside, so I'm just sitting here holding the phone.
     니나: 사무실 앞 차 안이요. 들어갈 수가 없어서 그냥 여기 앉아서 전화기만 붙들고 있어요.
 
 019. DECLAN: Okay, listen to me. Don't call anybody else about this today, not your editor, not your sources, nobody.
@@ -80,7 +80,7 @@
 022. NINA: There's one more thing. My cop friend said they found his keys and his wallet in his jacket, but no laptop, and Andre took that laptop everywhere, even to the bathroom.
     니나: 하나 더요. 경찰 친구가 그러는데, 재킷에서 열쇠랑 지갑은 나왔는데 노트북은 없었대요. 안드레는 그 노트북을 화장실까지 들고 다녔는데.
 
-023. DECLAN: Six o'clock, then, and don't come straight from your office, so walk around a little first.
+023. DECLAN: Six o'clock, then. And don't come straight from your office; walk around a little first.
     데클런: 그럼 6시야. 사무실에서 바로 오지 말고, 먼저 좀 돌아서 와.
 
 024. NINA: You sound like a spy, and you know that, right?
@@ -152,7 +152,7 @@
 046. NINA: Then we go to the police and tell them about 14(c), about Lydia's name in the file, and about all of it.
     니나: 그럼 경찰한테 가서 14(c) 얘기, 파일에 있던 리디아 이름, 전부 다 말해요.
 
-047. DECLAN: And tell them what, exactly, that a lobbyist's name was in a Word document? That's not a crime, because it's just a Tuesday on K Street.
+047. DECLAN: And tell them what, exactly, that a lobbyist's name was in a Word document? That's not a crime. That's just a Tuesday on K Street.
     데클런: 정확히 뭐라고? 로비스트 이름이 워드 파일에 있었다고? 그건 범죄가 아니야. K 스트리트의 평범한 화요일일 뿐이지.
 
 048. NINA: It's a motive, Declan, and you know it is!
@@ -161,16 +161,16 @@
 049. MO: Is everything okay over here, you two?
     모: 둘이 여기 괜찮은 거야?
 
-050. DECLAN: We're fine, Mo, because it's just an old argument.
+050. DECLAN: We're fine, Mo. It's just an old argument.
     데클런: 괜찮아, 모. 그냥 오래된 말싸움이야.
 
-051. MO: You two don't have old arguments, because you met three weeks ago.
+051. MO: You two can't have old arguments. You met three weeks ago.
     모: 너희 둘한테 오래된 말싸움이 어딨어. 만난 지 3주밖에 안 됐잖아.
 
 052. DECLAN: Then it's a new argument that feels old, but thanks, Mo.
     데클런: 그럼 오래된 것 같은 새 말싸움이야. 아무튼 고마워, 모.
 
-053. NINA: I'm sorry, and I'm not mad at you, because I don't even know who I'm mad at.
+053. NINA: I'm sorry. I'm not mad at you, and I don't even know who I'm mad at.
     니나: 미안해요. 당신한테 화난 거 아니에요. 누구한테 화가 난 건지도 모르겠어요.
 
 054. DECLAN: That's the worst kind of mad, and I know it well.
@@ -260,7 +260,7 @@
 082. DECLAN: A guy I was working with died this week, and he was young, only thirty-one.
     데클런: 같이 일하던 사람이 이번 주에 죽었어. 젊은 친구였어. 겨우 서른한 살.
 
-083. KATE: Oh, Dec, I'm so sorry, so what happened to him?
+083. KATE: Oh, Dec, I'm so sorry. What happened to him?
     케이트: 아, 데크. 정말 안됐다. 어쩌다가 그랬어?
 
 084. DECLAN: The police say he slipped on the ice in Rock Creek Park and hit his head.
@@ -284,7 +284,7 @@
 090. DECLAN: Because he didn't run, and that's all I'm going to say.
     데클런: 그 친구는 안 뛰었거든. 내가 할 말은 거기까지야.
 
-091. KATE: That's exactly what I mean, because that's what ended us, Dec. It wasn't the hours or the secrets you weren't allowed to tell me, it was the ones you decided not to tell me.
+091. KATE: That's exactly what I mean. That's what ended us, Dec. It wasn't the hours or the secrets you weren't allowed to tell me, it was the ones you decided not to tell me.
     케이트: 바로 그거야. 그게 우릴 끝낸 거야, 데크. 근무 시간도, 말하면 안 되는 비밀도 아니었어. 당신이 말 안 하기로 정한 비밀들이었지.
 
 092. DECLAN: I know, Kate, and you're right.
@@ -296,7 +296,7 @@
 094. DECLAN: Yes, because nobody's interested in her. But I'm going to skip next weekend, and I'd like you to keep the alarm on at night for a while.
     데클런: 응, 아무도 로즈한테 관심 없어. 근데 다음 주말은 건너뛸게. 그리고 당분간 밤에 경보기 좀 켜 둬.
 
-095. KATE: You want me to set the alarm, and you're telling me she's safe, so do you hear yourself?
+095. KATE: You want me to set the alarm, and you're telling me she's safe? Do you hear yourself?
     케이트: 경보기는 켜 두라면서 애는 안전하대. 당신 말 들리긴 해?
 
 096. DECLAN: I hear myself, and I'm being careful, Kate, because careful isn't the same thing as scared.
@@ -326,13 +326,13 @@
 104. MRS. PRICE: Thank you both for coming. Were you friends of Andre's from the Hill? I'm trying to learn all the faces today.
     프라이스 부인: 두 분 다 와 주셔서 고마워요. 의회에서 알던 안드레 친구들인가요? 오늘 오신 분들 얼굴을 다 익혀 두려고요.
 
-105. NINA: Yes, ma'am, I'm Nina. I'm a reporter, and Andre helped me with a story, and he was very kind to me.
+105. NINA: Yes, ma'am, I'm Nina. I'm a reporter. Andre helped me with a story, and he was very kind to me.
     니나: 네, 어머님. 니나라고 해요. 기자인데, 안드레가 제 기사를 도와줬어요. 저한테 정말 친절했어요.
 
-106. MRS. PRICE: He was kind to everybody, and his father used to say that was his only problem, because he was too kind, too serious, and too loyal to the Orioles.
+106. MRS. PRICE: He was kind to everybody. His father used to say that was his only problem: too kind, too serious, and too loyal to the Orioles.
     프라이스 부인: 그 애는 누구한테나 친절했죠. 애 아빠가 그게 유일한 문제라고 하곤 했어요. 너무 친절하고, 너무 진지하고, 오리올스한테 너무 충성스럽다고요.
 
-107. DECLAN: I'm very sorry for your loss, Mrs. Price, and my name's Declan. Your son brought us cookies from a bakery near your house, and he was the sharpest person in every room.
+107. DECLAN: I'm very sorry for your loss, Missus Price, and my name's Declan. Your son brought us cookies from a bakery near your house, and he was the sharpest person in every room.
     데클런: 정말 안타깝습니다, 프라이스 부인. 데클런이라고 합니다. 아드님이 댁 근처 빵집에서 쿠키를 사다 줬어요. 어느 자리에서든 제일 똑똑한 사람이었고요.
 
 108. MRS. PRICE: He stopped there every Sunday. The police keep saying he went running, but Andre didn't run, because he's had asthma since he was six, and I carried his inhaler in my purse until he left for college.
@@ -341,7 +341,7 @@
 109. NINA: He told us about the inhaler, and he called the three of us the Footnote Club.
     니나: 흡입기 얘기 저희한테도 했어요. 저희 셋을 '각주 클럽'이라고 불렀고요.
 
-110. MRS. PRICE: I told the detective, and he wrote it down in his little notebook, and then he said, "People change, ma'am." But in thirty-one years, my son never changed that much.
+110. MRS. PRICE: I told the detective. He wrote it down in his little notebook, and then he said, "People change, ma'am." But in thirty-one years, my son never changed that much.
     프라이스 부인: 형사한테도 말했어요. 작은 수첩에 받아 적더니 "사람은 변합니다, 부인" 그러더라고요. 근데 서른한 해 동안 우리 아들은 그렇게까지 변한 적 없어요.
 
 111. DECLAN: Did he say anything to you lately about work, or about being worried?
@@ -353,16 +353,16 @@
 113. MRS. PRICE: It's all right, honey. He called me a few nights before and said, "Mama, I'm working on something, and if it works, it'll matter." I didn't ask, and I wish to God I had.
     프라이스 부인: 괜찮아요, 아가씨. 며칠 전 밤에 전화해서 "엄마, 나 지금 뭘 하나 하고 있는데, 이게 잘되면 의미 있는 일이 될 거예요" 그러더라고요. 안 물어봤어요. 물어봤으면 얼마나 좋았을까.
 
-114. DECLAN: He wasn't wrong, Mrs. Price, because it does matter, more than he knew.
+114. DECLAN: He wasn't wrong, Missus Price. It does matter, more than he knew.
     데클런: 아드님 말이 맞았어요, 프라이스 부인. 의미 있는 일이에요. 본인이 알았던 것보다 더.
 
-115. MRS. PRICE: Then make it matter, Mr. Declan, because you're the first person who's asked me anything.
+115. MRS. PRICE: Then make it matter, Mister Declan, because you're the first person who's asked me anything.
     프라이스 부인: 그럼 의미 있게 만들어 줘요, 데클런 씨. 나한테 뭘 물어본 사람은 당신이 처음이니까요.
 
-116. SEN. MARSH: Mrs. Price, I have to step outside for a moment, but I'll come by the house later. Anything you need, you call my office directly.
+116. SEN. MARSH: Missus Price, I have to step outside for a moment, but I'll come by the house later. Anything you need, you call my office directly.
     마시 의원: 프라이스 부인, 잠깐 밖에 나가 봐야 하지만 이따 댁에 들를게요. 필요한 게 있으면 뭐든 제 사무실로 바로 전화하세요.
 
-117. MRS. PRICE: Thank you, Senator, because he loved working for you, and he said you were the only one up there who read everything.
+117. MRS. PRICE: Thank you, Senator. He loved working for you, and he said you were the only one up there who read everything.
     프라이스 부인: 고마워요, 의원님. 그 애가 의원님 밑에서 일하는 걸 정말 좋아했어요. 거기서 전부 다 읽는 사람은 의원님뿐이라고 했죠.
 
 118. SEN. MARSH: He read more than I did. Could I have a minute outside with you two?
@@ -401,19 +401,19 @@
 129. DECLAN: Not today, because today we'd only be giving you a theory.
     데클런: 오늘은 아닙니다. 오늘 드릴 수 있는 건 가설뿐이니까요.
 
-130. SEN. MARSH: Good, because at least you listen. Here's how this works, Mr. Walsh: the ranking member of the Banking Committee cannot be seen at a funeral talking to a reporter about a dead staffer, not with this bill on the table.
+130. SEN. MARSH: Good, because at least you listen. Here's how this works, Mister Walsh: the ranking member of the Banking Committee cannot be seen at a funeral talking to a reporter about a dead staffer, not with this bill on the table.
     마시 의원: 좋아요, 적어도 말귀는 알아듣는군요. 어떻게 돌아가는지 알려 드리죠, 월시 씨. 은행위원회 소수당 간사가 장례식에서 기자랑 죽은 보좌관 얘기를 하는 모습이 보이면 안 돼요. 이 법안이 걸려 있는 지금은 더더욱.
 
 131. NINA: We're not asking you to say anything on the record, Senator.
     니나: 공식적으로 뭘 말해 달라는 게 아니에요, 의원님.
 
-132. SEN. MARSH: You're not asking me anything, because this conversation never happened. But I'll tell you one thing, which is that his laptop still hasn't turned up, and nobody in my office has it.
+132. SEN. MARSH: You're not asking me anything, because this conversation never happened. But I'll tell you one thing: his laptop still hasn't turned up, and nobody in my office has it.
     마시 의원: 아무것도 묻고 있지 않은 거예요. 이 대화는 없었던 거니까. 하지만 하나만 말해 줄게요. 그 애 노트북은 아직도 안 나왔고, 우리 사무실엔 그걸 가진 사람이 아무도 없어요.
 
 133. DECLAN: That's more than enough, Senator, and thank you for telling us.
     데클런: 그거면 충분하고도 남습니다, 의원님. 말씀해 주셔서 감사합니다.
 
-134. SEN. MARSH: Don't thank me. If you find something real, don't walk into my office and don't call my cell, so find another way, the way Andre always found a way. Do you understand me?
+134. SEN. MARSH: Don't thank me. If you find something real, don't walk into my office and don't call my cell. Find another way, the way Andre always did. Do you understand me?
     마시 의원: 고마워하지 마요. 진짜 뭔가를 찾으면, 내 사무실로 걸어 들어오지도 말고 내 휴대폰으로 전화하지도 마요. 안드레가 늘 그랬듯이 다른 방법을 찾아요. 알아들었어요?
 
 135. DECLAN: Yes, ma'am, I understand you completely.
@@ -422,7 +422,7 @@
 136. SEN. MARSH: And be careful, both of you, because I've already buried one young person this winter, and I don't intend to do it twice.
     마시 의원: 그리고 둘 다 조심해요. 이번 겨울에 젊은 사람 하나를 벌써 묻었는데, 두 번은 그럴 생각 없으니까.
 
-137. SEN. MARSH: Ms. Kowalczyk, one more thing. If you print a single word before you have proof, you'll be the next person I can't protect.
+137. SEN. MARSH: Miss Kowalczyk, one more thing. If you print a single word before you have proof, you'll be the next person I can't protect.
     마시 의원: 코왈칙 씨, 하나 더요. 증거도 없이 한 글자라도 내보내면, 당신이 내가 지켜 줄 수 없는 다음 사람이 될 거예요.
 
 138. NINA: She knew. Maybe not everything, but she knew enough to be scared.

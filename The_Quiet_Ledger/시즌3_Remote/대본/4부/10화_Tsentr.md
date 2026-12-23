@@ -140,8 +140,8 @@
 042. LENA: My grandfather called our street in Kharkiv by its old name until the day he died, and the post office always delivered anyway.
     레나: 우리 할아버지는 돌아가실 때까지 하르키우 우리 거리를 옛 이름으로 부르셨어요. 그래도 우체국은 늘 배달해 줬고요.
 
-043. GRACE: That's exactly the kind of habit I mean. When I started at Langley, I read cables from the nineties in which officers abroad were told what Center wanted, and they always called it Center.
-    그레이스: 제가 말하는 게 정확히 그런 습관이에요. 제가 랭글리에 처음 왔을 때 90년대 전문들을 읽었는데, 해외 요원들한테 '센터'가 원하는 걸 전하는 내용이었어요. 늘 '센터'라고 불렀죠.
+043. GRACE: That's the kind of habit I mean. When I started at Langley, I read cables from the nineties in which officers abroad were told what Center wanted, and they always called it Center.
+    그레이스: 제가 말하는 게 그런 습관이에요. 제가 랭글리에 처음 왔을 때 90년대 전문들을 읽었는데, 해외 요원들한테 '센터'가 원하는 걸 전하는 내용이었어요. 늘 '센터'라고 불렀죠.
 
 044. LENA: And in a famous case of ours, almost twenty years ago, the messages from Moscow to the people we arrested were signed with that word. I studied it in training.
     레나: 그리고 20년쯤 전 우리 쪽 유명한 사건에서도, 모스크바가 우리가 체포한 사람들한테 보낸 메시지에 그 단어가 서명으로 붙어 있었어요. 훈련 때 배웠어요.
@@ -371,7 +371,7 @@
 119. TESS: So everything on this wall bends back toward one number.
     테스: 그러니까 이 벽의 모든 게 번호 하나 쪽으로 휘어 있네.
 
-120. DECLAN: Every line converges to the front of the book, Tess. The oldest payer, the first line of every January, and the first to change roads. It's the same number every time.
+120. DECLAN: Every line converges on the front of the book, Tess. The oldest payer, the first line of every January, and the first to change roads. It's the same number every time.
     데클런: 모든 줄이 장부 맨 앞으로 모여, 테스. 제일 오래 낸 고객, 1월마다 첫 줄, 길도 제일 먼저 바꾸는 고객. 매번 같은 번호야.
 
 121. GRACE: And you can't read the front of the book.

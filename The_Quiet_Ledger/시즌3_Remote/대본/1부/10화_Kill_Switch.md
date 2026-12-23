@@ -23,7 +23,7 @@
 003. BONNIE: You're sweet to drive all this way with papers. Couldn't you mail them?
     보니: 서류 갖고 여기까지 운전해 오다니 다정하네요. 우편으로 보내면 안 됐어요?
 
-004. DECLAN: I could have mailed them, but the gas company doesn't need you to sign every single page, and the gas company doesn't lie awake worrying about you.
+004. DECLAN: I could have mailed them, but the gas company doesn't need you to sign every single page, and it doesn't lie awake worrying about you.
     데클런: 보낼 수도 있었죠. 근데 가스 회사는 쪽마다 서명 받을 필요도 없고, 보니 걱정에 밤잠 설치지도 않잖아요.
 
 005. BONNIE: Oh, you stop that, honey. Pierogi, get off the government's paperwork.
@@ -170,7 +170,7 @@
 052. DECLAN: Rose applied to Boston College, where I went, and she'll hear back in March. She wrote her major in pencil and won't tell anybody what it is.
     데클런: 로즈는 내가 나온 보스턴 칼리지에 지원했고, 3월에 결과가 나와요. 전공은 연필로 썼는데 뭔지 아무한테도 안 알려 줘요.
 
-053. BONNIE: She wrote it in pencil? Oh, she's yours, all right, so mark my words.
+053. BONNIE: She wrote it in pencil? Oh, she's yours, all right, mark my words.
     보니: 연필로 썼다고요? 아유, 자기 딸 맞네. 내 말 기억해 둬요.
 
 054. DECLAN: Or she's going to write about people who keep books, which would be worse for me.
@@ -272,7 +272,7 @@
 086. DECLAN: Thanks, and call me if a single cat crosses that road.
     데클런: 고마워요. 고양이 한 마리라도 그 길을 건너면 전화해요.
 
-087. OWEN: Declan, it's Owen here. Every Erie connection dropped at the same second, and so did every one in Quincy. I got the alarm on my phone and nearly fell out of bed.
+087. OWEN: Declan, it's Owen. Every Erie connection dropped at the same second, and so did every one in Quincy. I got the alarm on my phone and nearly fell out of bed.
     오언: 데클런, 저 오언이에요. 이리 접속이 전부 같은 초에 끊겼어요. 퀸시도 전부요. 휴대폰으로 경보가 와서 침대에서 떨어질 뻔했어요.
 
 088. DECLAN: Quincy too, all twenty-two?

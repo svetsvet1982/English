@@ -146,8 +146,8 @@
 044. CALLOWAY: Declan, one more thing before you go. Did you eat one?
     캘러웨이: 데클런, 가기 전에 하나만요. 그 머핀, 먹었어요?
 
-045. DECLAN: I ate one in her kitchen. Two more are in my car, and two of them are for Owen.
-    데클런: 부엌에서 하나 먹었어요. 두 개는 제 차에 있고, 두 개는 오언 몫이에요.
+045. DECLAN: I ate one in her kitchen. The rest are in my car, and two of them are for Owen.
+    데클런: 부엌에서 하나 먹었어요. 나머지는 제 차에 있고, 그중 두 개는 오언 몫이에요.
 
 046. CALLOWAY: Don't give them to Owen until you've decided which column they belong in.
     캘러웨이: 어느 칸에 들어갈지 정하기 전엔 오언한테 주지 마요.
@@ -245,7 +245,7 @@
 077. TESS: And my answer is the shared folder, Walsh. Two hundred people could open it, nobody kept an access log before 2021, and according to Denise, Howard's office could read every folder her team had that fall.
     테스: 내 반론은 공유 폴더야, 월시. 2백 명이 열 수 있었고, 2021년 전엔 아무도 열람 기록을 안 남겼고, 데니스 말로는 그해 가을 하워드 사무실이 그 팀 폴더를 전부 읽을 수 있었어.
 
-078. DECLAN: Two, Howard paid for Hannah's treatment in 2016, and that same year Denise sat by the window in his budget meetings every other Thursday. That's exactly where you'd learn which box the code goes in.
+078. DECLAN: Two, Howard paid for Hannah's treatment in 2016, and that same year Denise sat by the window in his budget meetings every other Thursday. That's where you'd learn which box the code goes in.
     데클런: 둘. 2016년에 하워드가 해나 치료비를 냈고, 같은 해에 데니스는 격주 목요일마다 하워드 예산 회의 창가에 앉아 있었어. 코드가 어느 칸에 들어가는지 배우기 딱 좋은 자리지.
 
 079. GRACE: A grateful mother sitting in a budget meeting isn't a crime, Declan. And remember that the bank record about Ohio came to us from Celeste, who wants something very specific from you by Friday.
@@ -287,7 +287,7 @@
 091. GRACE: She told you about those visits herself, at a bar, before anybody asked her. In my experience, guilty people don't usually volunteer their prison visits over a beer.
     그레이스: 그 면회 얘기는 아무도 묻기 전에 바에서 본인이 했어요. 제 경험상 유죄인 사람은 맥주 마시면서 교도소 면회를 자진해서 털어놓지 않아요.
 
-092. DECLAN: Unless they know you'll find the visitor log anyway, which is exactly what you taught me last month.
+092. DECLAN: Unless they know you'll find the visitor log anyway, which is what you taught me last month.
     데클런: 어차피 면회 기록을 찾을 거란 걸 안다면 얘기가 다르죠. 지난달에 당신이 가르쳐 준 거잖아요.
 
 093. GRACE: I did teach you that, unfortunately.
@@ -314,8 +314,8 @@
 100. DECLAN: She called it a trade, not a gift.
     데클런: 그 여자는 선물이 아니라 거래라고 했어.
 
-101. TESS: And she called Denise about an hour after you left the falls, Walsh, so that Denise would be frightened and rehearsed before you ever knocked on her door. That's not a whistleblower, that's a director.
-    테스: 그리고 네가 폭포를 떠나고 한 시간쯤 뒤에 데니스한테 전화했어, 월시. 네가 문을 두드리기도 전에 데니스가 겁먹고 연습까지 하게. 그건 내부 고발자가 아니라 연출가야.
+101. TESS: And she called Denise about an hour after you left the falls, so that Denise would be frightened and rehearsed before you ever knocked on her door. That's not a whistleblower, that's a director.
+    테스: 그리고 네가 폭포를 떠나고 한 시간쯤 뒤에 데니스한테 전화했어. 네가 문을 두드리기도 전에 데니스가 겁먹고 연습까지 하게. 그건 내부 고발자가 아니라 연출가야.
 
 102. GRACE: Sentinel Ridge followed Owen, opened a file on Declan with no signature, and almost certainly called his mother in Boston. A company like that would not hesitate to frame a woman who bakes.
     그레이스: 센티널 리지는 오언을 미행했고, 서명도 없이 데클런 파일을 만들었고, 거의 확실히 보스턴의 데클런 어머니한테 전화했어요. 그런 회사라면 빵 굽는 여자 하나 엮는 건 망설이지도 않을 거예요.

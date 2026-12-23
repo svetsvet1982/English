@@ -33,7 +33,7 @@
 006. DANA: It's a letter from Halyard Point's lawyers, with four names on the letterhead and offices in New York and London. People like that don't send letters for fun.
     데이나: 핼야드 포인트 변호사들이 보낸 서한이야. 레터헤드에 이름이 네 개고, 뉴욕이랑 런던에 사무실이 있어. 그런 사람들은 재미로 편지 안 보내.
 
-007. NINA: How do they even know about the story, when it isn't even edited yet?
+007. NINA: How do they even know about the story? It isn't edited yet.
     니나: 아직 편집도 안 했는데, 기사가 있는 건 대체 어떻게 알았대요?
 
 008. DANA: They know because you told them. On Thursday you sent Halyard eleven questions and gave them forty-eight hours to answer.
@@ -162,7 +162,7 @@
 049. NINA: Andre died for this story, and you know that, right?
     니나: 안드레가 이 기사 때문에 죽었어요. 그건 아시죠?
 
-050. DANA: I know, and that's exactly why I won't let you lose it in a courtroom. If we get sued and fold, nobody ever hears his name again.
+050. DANA: I know, and that's why I won't let you lose it in a courtroom. If we get sued and fold, nobody ever hears his name again.
     데이나: 알아. 그래서 더더욱 법정에서 이 기사를 잃게 둘 수 없는 거야. 고소당해서 무너지면, 아무도 다시는 그 사람 이름을 못 들어.
 
 051. NINA: What you're doing is cowardice with a nicer name.
@@ -177,13 +177,13 @@
 054. NINA: My story did, Mo. Well, my editor says it's not dead, just stuck on a spike.
     니나: 내 기사요, 모. 아, 편집장 말로는 죽은 건 아니고 꼬챙이에 꽂혀 있을 뿐이래요.
 
-055. MO: Oh, that hurts. I've been working here twenty-six years, and I've seen a lot of reporters get spiked, and you all drink the same thing afterward.
+055. MO: Oh, that hurts. I've been behind this bar twenty-six years. I've seen a lot of reporters get spiked, and you all drink the same thing afterward.
     모: 아이고, 아프겠다. 나 여기서 26년 일하면서 스파이크당한 기자 많이 봤는데, 다들 그다음엔 똑같은 거 마시더라.
 
 056. DECLAN: Coffee, Mo, seven dollars of disappointment, please. So, Nina, you texted "Tune Inn, now," and that's never good either.
     데클런: 커피 줘, 모. 7달러짜리 실망 한 잔. 그래서, 니나. "튠 인, 지금"이라고 문자 보냈잖아요. 그것도 좋은 적이 없던데.
 
-057. NINA: Dana spiked it, because Halyard's lawyers sent an eleven-page letter with cease and desist, defamation, and the whole menu.
+057. NINA: Dana spiked it. Halyard's lawyers sent an eleven-page letter: cease and desist, defamation, the whole menu.
     니나: 데이나가 스파이크했어요. 핼야드 변호사들이 열한 장짜리 서한을 보냈거든요. 중지 요구, 명예훼손, 풀코스로.
 
 058. DECLAN: Howard said this would happen, remember? He told me, "He has lawyers who enjoy their work."
@@ -204,8 +204,8 @@
 063. NINA: No, the subject is that my story is sitting on a spike, and Dana wants a second source. And I know exactly where to get one.
     니나: 아니요. 본론은 내 기사가 꼬챙이에 꽂혀 있고, 데이나는 두 번째 취재원을 원한다는 거예요. 그리고 난 그걸 어디서 구할지 정확히 알아요.
 
-064. DECLAN: And where exactly are you planning to find a second source?
-    데클런: 그래서 두 번째 취재원을 정확히 어디서 구할 건데요?
+064. DECLAN: And where's that?
+    데클런: 데클런: 거기가 어딘데요?
 
 065. NINA: At the Hay-Adams, from Danny the bartender, who serves Reed and his friend once a month. He knows about the cash tips and the trout, and the friend even remembers Danny's daughter's name.
     니나: 헤이애덤스에서, 바텐더 대니한테요. 리드랑 그 친구한테 한 달에 한 번 서빙하잖아요. 현금 팁이랑 송어 얘기도 알고, 그 친구는 대니 딸 이름까지 기억한대요.
@@ -225,8 +225,8 @@
 070. DECLAN: It's just a dinner, and he told me what it was. Ten years ago they met through an art museum board in New York, and now Reed buys him trout and asks about the world.
     데클런: 그냥 저녁 한 끼예요. 하워드가 뭔지 말해 줬어요. 10년 전에 뉴욕 미술관 후원회에서 만났고, 이제 리드가 송어를 사 주면서 세상 돌아가는 얘기를 묻는 거래요.
 
-071. NINA: And Howard tells him what's in The Economist, I know. You repeated it to me like a prayer.
-    니나: 그리고 하워드는 이코노미스트에 나온 얘기를 해 주고요, 알아요. 기도문 외우듯이 나한테 되풀이했잖아요.
+071. NINA: And Howard tells him what's in the business weeklies, I know. You repeated it to me like a prayer.
+    니나: 그리고 하워드는 경제 주간지에 나온 얘기를 해 주고요, 알아요. 기도문 외우듯이 나한테 되풀이했잖아요.
 
 072. DECLAN: Because it might be true, Nina. Have you thought about that?
     데클런: 사실일 수도 있으니까요, 니나. 그 생각은 해 봤어요?
@@ -258,7 +258,7 @@
 081. NINA: Don't you dare use Andre on me, Declan, not tonight.
     니나: 감히 안드레를 나한테 들이밀지 마, 데클런. 오늘 밤엔 하지 마.
 
-082. DECLAN: I'm not using him, because I think about him every single morning. I think about his mother standing in that church.
+082. DECLAN: I'm not using him. I think about him every single morning. I think about his mother standing in that church.
     데클런: 들이미는 거 아니에요. 매일 아침 생각한다고요. 그 성당에 서 있던 그 사람 어머니를 생각해요.
 
 083. NINA: Then start acting like it! He's dead because people like Reed never get spiked. They get to keep their secrets, and their lawyers, and their trout dinners.
@@ -276,13 +276,13 @@
 087. DECLAN: He's her godfather. Five weeks ago he walked into her birthday party with a first edition and a speech, and she cried, even though Rose doesn't cry.
     데클런: 그 사람이 로즈 대부예요. 5주 전에 초판본이랑 축사 들고 생일 파티에 왔는데, 로즈가 울었어요. 로즈는 안 우는 애인데도요.
 
-088. NINA: So the answer is yes, and this is about Rose after all.
+088. NINA: So that's a yes. This is about Rose after all.
     니나: 그럼 대답은 '맞다'네. 결국 로즈 때문이네.
 
 089. DECLAN: Everything is about somebody's kid. Reed has kids, and Danny has a sixteen-year-old. If you go talk to Danny, his name ends up in a lawyer's letter next week.
     데클런: 모든 일은 누군가의 자식 일이에요. 리드도 애들이 있고, 대니도 열여섯 살짜리 딸이 있어요. 대니한테 가서 얘기하면, 다음 주엔 대니 이름이 변호사 서한에 들어가 있을걸요.
 
-090. NINA: You sound exactly like Dana. Did you two practice this?
+090. NINA: You sound just like Dana. Did you two practice this?
     니나: 데이나랑 똑같은 소리 하네. 둘이 연습했어?
 
 091. DECLAN: Dana's right, even if you don't want to hear it.
@@ -327,7 +327,7 @@
 104. DANA: You're in early, and nobody's in early on a Tuesday. Is that coffee for me, or is it a peace offering?
     데이나: 일찍 왔네. 화요일에 일찍 오는 사람은 없는데. 그 커피 나 주는 거야, 아니면 화해의 선물이야?
 
-105. NINA: It's neither, because it's a goodbye present, and this is my letter.
+105. NINA: It's neither. It's a goodbye present, and this is my letter.
     니나: 둘 다 아니에요. 작별 선물이에요. 그리고 이건 제 사직서고요.
 
 106. DANA: You're resigning over a spike? After everything we've been through together?
@@ -387,7 +387,7 @@
 124. DECLAN: Walsh.
     데클런: 월시.
 
-125. NINA: It's me, so don't talk, just listen. I quit this morning, and I'm freelance now.
+125. NINA: It's me. Don't talk, just listen. I quit this morning, and I'm freelance now.
     니나: 나예요. 말하지 말고 듣기만 해요. 오늘 아침에 그만뒀고, 이제 프리랜서예요.
 
 126. DECLAN: You quit? Nina, tell me that wasn't because of last night.
@@ -396,7 +396,7 @@
 127. NINA: I quit over everything. And I'm sorry about what I said about 2016, because that was cheap.
     니나: 전부 때문에 그만둔 거예요. 그리고 2016년 얘기 꺼낸 건 미안해요. 치사했어요.
 
-128. DECLAN: It was true, and that's why it hurt, and I'm sorry too.
+128. DECLAN: It was true, and that's why it hurt. I'm sorry too.
     데클런: 사실이었으니까 아팠던 거예요. 나도 미안해요.
 
 129. NINA: You asked me a question last night, and I didn't let you finish. Who told Halyard's lawyers about your money?

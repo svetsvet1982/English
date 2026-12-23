@@ -224,7 +224,7 @@
 070. DECLAN: The assessment file, which means Grace Mbeki reads it over breakfast.
     데클런: 평가팀 파일이라. 그레이스 엠베키가 아침 먹으면서 읽겠네.
 
-071. TESS: Grace reads everything over breakfast. It's better that it comes from you, and tonight.
+071. TESS: Grace reads everything over breakfast. It's better if it comes from you, and tonight.
     테스: 그레이스는 아침 먹으면서 뭐든 다 읽어. 당신 입에서, 오늘 밤에 나오는 게 나아.
 
 072. DECLAN: That's why I called before I finished my coffee. Can you run the fund's name through the Bureau's systems?

@@ -38,8 +38,8 @@
 008. JUDY: Good morning, and visitors sign in here with a photo ID, please.
     주디: 안녕하세요. 방문객은 여기서 사진 있는 신분증 보여 주시고 서명해 주세요.
 
-009. DECLAN: Here's mine, and I apologize for the picture, it was a bad day.
-    데클런: 여기 내 거요. 사진은 사과드릴게요. 안 좋은 날이었거든요.
+009. DECLAN: Here's mine. Sorry about the picture, it was a bad day.
+    데클런: 여기 내 거요. 사진은 미안해요. 안 좋은 날이었거든요.
 
 010. JUDY: It's a federal ID. We don't get many of these at seven in the morning. Who are you here to see?
     주디: 연방 신분증이네요. 아침 일곱 시에 이런 건 잘 안 와요. 누구 만나러 오셨어요?
@@ -50,7 +50,7 @@
 012. JUDY: In nineteen years here, nobody says that unless somebody might be.
     주디: 여기서 19년 일했는데, 누가 곤란해질 수도 있을 때가 아니면 아무도 그 말을 안 해요.
 
-013. DECLAN: Fair enough, it's about something old, and she can say no to everything.
+013. DECLAN: Fair enough. It's about something old, and she can say no to all of it.
     데클런: 맞는 말이에요. 오래된 일에 관한 거고, 선생님은 전부 거절하셔도 돼요.
 
 014. JUDY: I just called the library. She'll see you, but only until the first bell at eight ten. Go down the hall, past the trophy case, double doors on the left.
@@ -89,8 +89,8 @@
 025. CARRIE: I said no to all eleven, Mister Walsh. I was seventeen when I knew him, and seventeen isn't a story. It's just seventeen.
     캐리: 열한 명 모두 거절했어요, 월시 씨. 제가 그 사람을 알았을 때 열일곱 살이었어요. 열일곱은 기삿거리가 아니에요. 그냥 열일곱이죠.
 
-026. DECLAN: I agree completely, and I'm not a reporter, just an accountant.
-    데클런: 전적으로 동의해요. 그리고 난 기자가 아니에요. 그냥 회계사예요.
+026. DECLAN: I agree completely. I'm not a reporter, Carrie, just an accountant.
+    데클런: 전적으로 동의해요. 난 기자가 아니에요, 캐리 씨. 그냥 회계사예요.
 
 027. CARRIE: You use a 2B. Most people who come in here with a pencil can't tell you what the number means.
     캐리: 2B를 쓰시네요. 여기 연필 들고 오는 사람들 대부분은 그 숫자가 무슨 뜻인지도 몰라요.
@@ -125,7 +125,7 @@
 037. CARRIE: If you can't tell me why you're here, then I can't tell you anything. I've been careful for thirty years, and I don't know how to stop being careful for a stranger.
     캐리: 왜 오셨는지 말씀해 주실 수 없으면, 저도 아무것도 말씀드릴 수 없어요. 30년 동안 조심하며 살았는데, 낯선 사람 때문에 조심하기를 그만두는 법은 모르겠어요.
 
-038. DECLAN: That's fair, Carrie. It's more than fair, and I'd tell my own daughter to give exactly the same answer.
+038. DECLAN: That's fair, Carrie. It's more than fair, and I'd tell my own daughter to give the same answer.
     데클런: 공정한 대답이에요, 캐리. 공정하고도 남아요. 내 딸한테도 똑같이 대답하라고 할 거예요.
 
 039. CARRIE: You have a daughter?
@@ -185,10 +185,10 @@
 057. LENA: So you understand why she said no. People who keep letters don't share them.
     레나: 그럼 그분이 왜 거절했는지 알겠네요. 편지를 간직하는 사람은 그걸 남한테 안 보여 줘요.
 
-058. DECLAN: I understand it completely, Lena. That's exactly why I'm still sitting in this diner instead of driving to the airport.
+058. DECLAN: I understand it completely, Lena. That's why I'm still sitting in this diner instead of driving to the airport.
     데클런: 완전히 이해해요, 레나. 그래서 공항에 안 가고 아직 이 식당에 앉아 있는 거예요.
 
-059. LENA: Tess is calling, and I'll answer, since you look ready to hide under the table.
+059. LENA: Tess is calling. I'll answer, since you look ready to hide under the table.
     레나: 테스 전화예요. 내가 받을게요. 당신은 탁자 밑에 숨을 준비가 된 얼굴이니까.
 
 060. TESS: Lena, tell me how it went. Owen has been staring at his phone all morning, waiting for news.

@@ -212,8 +212,8 @@
 066. HAN: Who is Priya, Agent Sokol?
     한 연락관: 프리야가 누굽니까, 소콜 요원?
 
-067. LENA: She's a bookkeeper in Dubai who kept honest books for a dishonest company. Every month her instructions came from someone who signed "Head Office," in English, exactly like this.
-    레나: 두바이의 경리예요. 정직하지 않은 회사의 장부를 정직하게 썼죠. 매달 지시가 '본사'라고 영어로 서명한 사람한테서 왔어요. 딱 이렇게요.
+067. LENA: She's a bookkeeper in Dubai who kept honest books for a dishonest company. Every month her instructions came from someone who signed "Head Office," in English, just like this.
+    레나: 두바이의 경리예요. 정직하지 않은 회사의 장부를 정직하게 썼죠. 매달 지시가 '본사'라고 영어로 서명한 사람한테서 왔어요. 이것처럼요.
 
 068. HAN: Two English words are not a fingerprint, Agent Sokol. Many offices call themselves that.
     한 연락관: 영어 두 단어는 지문이 아닙니다, 소콜 요원. 그렇게 부르는 사무실은 많습니다.
@@ -272,11 +272,11 @@
 086. LENA: Then the factory has two kinds of customers, and it knows the difference. It charges the impatient one at the door, and the patient one by the month.
     레나: 그럼 공장엔 두 종류의 고객이 있고, 공장도 그 차이를 알아요. 급한 쪽한테는 문 앞에서 받고, 참을성 있는 쪽한테는 매달 받는 거죠.
 
-087. HAN: I will write that sentence down, Agent Sokol. In my report it will look like my sentence, but I will tell my director exactly where I took it from.
-    한 연락관: 그 문장 받아 적겠습니다, 소콜 요원. 보고서에선 제 문장처럼 보이겠지만, 국장님께는 어디서 가져왔는지 정확히 말씀드리겠습니다.
+087. HAN: I will write that sentence down, Agent Sokol. In my report it will look like my sentence, but I will tell my director where it came from.
+    한 연락관: 그 문장 받아 적겠습니다, 소콜 요원. 보고서에선 제 문장처럼 보이겠지만, 국장님께는 어디서 나온 건지 말씀드리겠습니다.
 
-088. DECLAN: I bought two kinds of kimbap, because that convenience store had about twenty kinds, and I panicked in front of the cooler.
-    데클런: 김밥 두 종류 샀어요. 그 편의점에 스무 종류쯤 있어서 냉장고 앞에서 당황했거든요.
+088. DECLAN: I bought two kinds of kimbap because the store had about twenty, and I panicked in front of the cooler.
+    데클런: 김밥 두 종류 샀어요. 편의점에 스무 종류쯤 있어서 냉장고 앞에서 당황했거든요.
 
 089. LENA: Tuna, and cheese. You're getting brave, Walsh.
     레나: 참치, 그리고 치즈. 용감해지네요, 월시.
@@ -311,11 +311,11 @@
 099. LENA: I think so, and when she says it, every Russian word I translate after tonight will be read twice, and not only because of the rule.
     레나: 그럴 것 같아요. 그리고 그분이 말하면, 오늘 밤 이후 제가 번역하는 러시아어 단어는 전부 두 번씩 읽힐 거예요. 규정 때문만이 아니라.
 
-100. DECLAN: Then let them read it twice. Every time they read it twice, they'll find the same thing, which is that you were right the first time.
+100. DECLAN: Then let them read it twice. Every time they read it twice, they'll find the same thing: you were right the first time.
     데클런: 그럼 두 번 읽으라고 해요. 두 번 읽을 때마다 똑같은 걸 찾을 거예요. 당신이 처음부터 맞았다는 거.
 
-101. LENA: That's sweet, with kimbap in your mouth.
-    레나: 김밥 물고 하는 말치곤 다정하네요.
+101. LENA: That's sweet, coming from a man with kimbap in his mouth.
+    레나: 김밥 물고 있는 사람치곤 다정한 말이네요.
 
 102. DECLAN: I save my best lines for when my mouth is full, so nobody can tell if I'm being sincere or just chewing.
     데클런: 제일 좋은 대사는 입에 뭐가 들어 있을 때 해요. 진심인지 그냥 씹는 건지 아무도 모르게.

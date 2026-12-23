@@ -41,8 +41,8 @@
 009. LENA: I'm under review, Walsh. For the next thirteen hours, I'm going to read in English, like a good citizen with nothing to hide.
     레나: 저 감찰 대상이에요, 월시. 앞으로 13시간 동안은 영어로 읽을 거예요. 숨길 게 없는 착한 시민처럼요.
 
-010. DECLAN: Lena, that's exactly the thing I wanted to talk to you about before we land.
-    데클런: 레나, 착륙하기 전에 바로 그 얘기를 하고 싶었어요.
+010. DECLAN: Lena, that's the thing I wanted to talk to you about before we land.
+    데클런: 레나, 착륙하기 전에 그 얘기를 하고 싶었어요.
 
 011. LENA: Then please don't. I'll talk about that letter when I'm sitting in front of the people who sent it, and until then, it stays in my bag.
     레나: 그럼 하지 마세요, 제발. 그 편지 얘기는 보낸 사람들 앞에 앉았을 때 할 거예요. 그때까진 제 가방 안에 있어요.
@@ -107,8 +107,8 @@
 031. OFFICER: So you came all the way from Washington to look at receipts?
     심사관: 그럼 영수증 보러 워싱턴에서 여기까지 오셨다고요?
 
-032. DECLAN: I'm afraid that's exactly what I am, sir. Other people bring a swimsuit, and I brought a box of pencils.
-    데클런: 유감이지만 딱 그거예요. 다른 사람들은 수영복을 챙기는데, 저는 연필 한 상자를 챙겼어요.
+032. DECLAN: I'm afraid so, sir. Other people bring a swimsuit, and I brought a box of pencils.
+    데클런: 유감이지만 그래요. 다른 사람들은 수영복을 챙기는데, 저는 연필 한 상자를 챙겼어요.
 
 033. OFFICER: My older brother is an accountant in Sharjah. He also says nobody is happy to see him, except his mother.
     심사관: 우리 형이 샤르자에서 회계사예요. 형도 반가워하는 사람이 없다고 해요. 어머니만 빼고요.
@@ -362,7 +362,7 @@
 116. HAMAD: I don't know, and neither do you. That's my point. You have a question, and you'd like me to answer it with a search warrant.
     하마드: 저도 모르고, 월시 씨도 모릅니다. 제 말이 그겁니다. 질문을 하나 갖고 오셔서, 제가 압수수색 영장으로 답해 주길 바라시는 거죠.
 
-117. LENA: We're not asking for a warrant, only what you'd need to see first.
+117. LENA: We're not asking for a warrant. We're asking what you'd need to see first.
     레나: 영장을 달라는 게 아니에요. 먼저 뭘 보셔야 하는지 묻는 거예요.
 
 118. HAMAD: Evidence, Agent Sokol. A bank record, a witness, a document with a crime on it, signed by someone. Not a page from a laptop that was found in a kitchen oven.
@@ -410,8 +410,8 @@
 132. HAMAD: It isn't help, Mister Walsh. If two American agents walk into a free zone office alone, I'll have to write a report about it, and I'd rather be there than read about it afterwards.
     하마드: 도움이 아닙니다, 월시 씨. 미국 요원 둘이 자유무역지대 사무실에 자기들끼리 들어가면 제가 보고서를 써야 합니다. 나중에 읽느니 그 자리에 있는 게 낫죠.
 
-133. DECLAN: Shukran, Captain, and did I say that right?
-    데클런: 슈크란, 경감님. 제대로 말했나요?
+133. DECLAN: Shukran, Captain, if I'm saying that right.
+    데클런: 슈크란, 경감님. 제대로 말한 건지 모르겠네요.
 
 134. HAMAD: Shukran means thank you, and you said it correctly, but very loudly, like a man ordering food at a stadium. Nine o'clock, Mister Walsh. Please don't be late.
     하마드: 슈크란은 고맙다는 뜻이고, 맞게 말씀하셨습니다. 다만 아주 크게요. 경기장에서 음식 주문하는 사람처럼. 9시입니다, 월시 씨. 늦지 마십시오.

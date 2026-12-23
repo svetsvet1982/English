@@ -80,7 +80,7 @@
 022. DECLAN: In Boston, if you don't want more coffee, you put your hand over the cup, and the waitress pours it on your hand anyway, because she's busy.
     데클런: 보스턴에선 커피 더 안 마시려면 손으로 잔을 덮어요. 그래도 종업원은 손 위에 그냥 부어요. 바쁘니까.
 
-023. HAMAD: That is exactly why we have a polite system here. It saves many hands, and many friendships.
+023. HAMAD: That is why we have a polite system here. It saves many hands, and many friendships.
     하마드: 그래서 여기엔 예의 바른 방식이 있는 겁니다. 손도 많이 구하고, 우정도 많이 구하죠.
 
 024. LENA: I've been counting your cups, Walsh, and I think it's five.
@@ -356,7 +356,7 @@
 114. VIKTOR: It's still cold, Agent Sokol, and the sea is still gray. One more thing for you, since you read Russian.
     빅토르: 아직 춥습니다, 소콜 요원님. 바다도 아직 잿빛이고요. 러시아어를 읽으시니까, 요원님께 하나 더 드리죠.
 
-115. LENA: I'm listening, Mister Anselm, so please say it slowly.
+115. LENA: I'm listening, Mister Anselm. Please say it slowly.
     레나: 듣고 있어요, 안셀름 씨. 천천히 말해 주세요.
 
 116. VIKTOR: When you find their books, Agent Sokol, read them in the language they were really written in, not the language on the cover. The numbers will tell you more than the names.

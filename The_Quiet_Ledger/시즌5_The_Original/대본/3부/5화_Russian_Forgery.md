@@ -137,8 +137,8 @@
 041. MEMBER: That's a fair answer. Have you asked the White House about this office?
     의원: 공정한 답변이군요. 백악관에 이 사무실에 관해 물어보셨습니까?
 
-042. OI: I've sent eleven letters since July, and I've received two replies. Each reply was exactly one sentence.
-    오이: 7월부터 서한 열한 통을 보냈고, 답장 두 통을 받았습니다. 둘 다 정확히 한 문장이었습니다.
+042. OI: I've sent eleven letters since July, and I've received two replies. Each reply was one sentence long.
+    오이: 7월부터 서한 열한 통을 보냈고, 답장 두 통을 받았습니다. 둘 다 한 문장짜리였습니다.
 
 043. MEMBER: What did the sentence say?
     의원: 그 문장은 뭐라고 했습니까?
@@ -146,7 +146,7 @@
 044. OI: "The office does not comment on internal coordination." It was the same both times, so at least it's consistent.
     오이: "해당 사무실은 내부 조정에 관해 논평하지 않습니다." 두 번 다 같았습니다. 적어도 일관성은 있는 셈이죠.
 
-045. DECLAN: She isn't trying to be funny, Owen. In this room, precise just sounds like funny.
+045. DECLAN: She isn't trying to be funny, Owen. In this room, being precise just sounds funny.
     데클런: 웃기려는 게 아니야, 오언. 이 방에선 정확한 게 그냥 웃긴 것처럼 들릴 뿐이야.
 
 046. OKONKWO: Before we close, the committee enters two documents into the public record. Last Friday, Judge Prescott unsealed the summary pages at our request. The full reports remain sealed.

@@ -116,7 +116,7 @@
 034. DECLAN: I don't want to win like this. I wanted to beat you, or at least lose to you honestly.
     데클런: 이렇게 이기고 싶지 않아요. 당신을 이기거나, 적어도 정직하게 지고 싶었어요.
 
-035. HOWARD: Declan, I took a good part of your trust, and some years of your life you won't get back, and I can't pay that in money. Let me pay it in the only coin I have left in here.
+035. HOWARD: Declan, I took a good part of your trust and some years of your life you won't get back. I can't pay that in money. Let me pay it in the only coin I have left in here.
     하워드: 데클런, 난 자네 믿음의 꽤 많은 부분과, 되돌릴 수 없는 몇 년을 가져갔어. 그건 돈으로 못 갚아. 여기서 내게 남은 유일한 동전으로 갚게 해 주게.
 
 036. DECLAN: Pawn takes on d5.
@@ -224,8 +224,8 @@
 070. LENA: The third place is yours, isn't it, Joan? You bought three in 1988.
     레나: 세 번째 자리는 조앤 씨 거죠? 1988년에 세 자리를 사셨잖아요.
 
-071. JOAN: I bought three because I'm a planner. Everybody's where they belong now, and I know exactly where I'm going. That's more than most people get.
-    조앤: 계획을 세우는 사람이라 세 자리를 샀어요. 이제 다들 제자리에 있고, 나는 내가 어디로 갈지 정확히 알아요. 대부분의 사람이 갖는 것보다 많죠.
+071. JOAN: I bought three because I'm a planner. Everybody's where they belong now, and I know where I'm going. That's more than most people get.
+    조앤: 계획을 세우는 사람이라 세 자리를 샀어요. 이제 다들 제자리에 있고, 나는 내가 어디로 갈지 알아요. 대부분의 사람이 갖는 것보다 많죠.
 
 072. PASTOR: Let us pray.
     목사: 기도합시다.
@@ -341,8 +341,8 @@
 109. GRACE: Mister Walsh, I heard you finished your game with Mister Pruitt.
     그레이스: 월시 씨, 프루잇 씨랑 대국을 끝냈다고 들었어요.
 
-110. DECLAN: I finished it, Grace. I played a knight, and he put his queen on a square where my pawn could take it, on purpose, after all these years.
-    데클런: 끝냈어요, 그레이스. 내가 나이트를 뒀고, 그 사람이 그 오랜 세월 끝에 일부러 내 폰이 잡을 수 있는 칸에 퀸을 놨어요.
+110. DECLAN: I finished it, Grace. I played a knight, and he put his queen on a square where my pawn could take it.
+    데클런: 끝냈어요, 그레이스. 내가 나이트를 뒀더니, 그 사람이 내 폰이 잡을 수 있는 칸에 퀸을 놨어요.
 
 111. GRACE: He hung his queen to a pawn, on purpose, after all that thinking?
     그레이스: 그렇게 생각해 놓고 일부러 폰한테 퀸을 내줬다고요?

@@ -44,8 +44,8 @@
 010. DECLAN: So it's a store that closes every branch at the same minute in the middle of the night. That's not a robbery, that's a going-out-of-business sale, and somebody already emptied the register.
     데클런: 그러니까 한밤중에 지점을 전부 같은 분에 닫아 버린 가게네. 그건 강도가 아니라 폐업 정리야. 금고는 이미 누가 비웠고.
 
-011. LENA: That's almost clever, Walsh. So what are we looking for tonight?
-    레나: 거의 똑똑한 말이네요, 월시. 그럼 오늘 밤엔 뭘 찾는 거예요?
+011. LENA: Very poetic, Walsh. So what are we looking for tonight?
+    레나: 아주 시적이네요, 월시. 그럼 오늘 밤엔 뭘 찾는 거예요?
 
 012. OWEN: The laptops are blank, but our traffic records aren't. We still have the last thing each machine said to the internet before it went quiet.
     오언: 노트북은 텅 비었지만 우리 트래픽 기록은 아니에요. 기계마다 조용해지기 전에 인터넷에 마지막으로 한 말이 아직 남아 있어요.
@@ -188,8 +188,8 @@
 058. LENA: Or the right column, until we can prove it.
     레나: 아니면 증명할 때까지는 오른쪽 칸이죠.
 
-059. DECLAN: I did, and I hate it when people listen to me.
-    데클런: 그랬지. 근데 사람들이 내 말 들으면 싫더라.
+059. DECLAN: I taught you that, and I hate it when people listen to me.
+    데클런: 내가 그렇게 가르쳤지. 근데 사람들이 내 말 들으면 싫더라.
 
 060. PRESIDENT: We will protect American workers, and we will protect the jobs they have earned, in every state and in every town.
     대통령: 우리는 미국 노동자를 지킬 것입니다. 그리고 그분들이 땀 흘려 얻은 일자리를 모든 주, 모든 마을에서 지킬 것입니다.
@@ -245,7 +245,7 @@
 077. DECLAN: She heard you, so good night, Rosie. Write your page, and don't let your mother catch you up at eleven.
     데클런: 다 들었대. 잘 자, 로지. 숙제 쓰고, 열한 시에 깨어 있는 거 엄마한테 들키지 마.
 
-078. ROSE: It's nine forty, Dad. You've been in that room so long that you've lost track of time, so good night.
+078. ROSE: It's nine forty, Dad. You've been in that room so long you've lost track of time. Good night.
     로즈: 지금 9시 40분이야, 아빠. 그 방에 너무 오래 있어서 시간 가는 것도 모르네. 잘 자.
 
 079. LENA: She's right, you know. You looked at your watch twice and never read it.
@@ -299,8 +299,8 @@
 095. DECLAN: There's grease on shelf three because somebody put a pepperoni box on the only honest book in this whole case.
     데클런: 3번 선반에 기름이 묻은 건 누가 이 사건 통틀어 유일하게 정직한 장부 위에 페퍼로니 상자를 올려놨기 때문이지.
 
-096. OWEN: I said I'm sorry. I'll match it tomorrow with the original photos, which are in the evidence system, which closed at eight.
-    오언: 죄송하다고 했잖아요. 내일 원본 사진으로 맞춰 볼게요. 그게 증거 시스템에 있는데, 그 시스템이 8시에 닫혔어요.
+096. OWEN: I said I'm sorry. I'll match it tomorrow with the original photos, but they're in the evidence system, and it closed at eight.
+    오언: 죄송하다고 했잖아요. 내일 원본 사진으로 맞춰 볼게요. 근데 그게 증거 시스템에 있는데, 시스템이 8시에 닫혔어요.
 
 097. LENA: So one laptop went to bed early. I'm writing that in the right column.
     레나: 그러니까 노트북 한 대가 일찍 잠들었네요. 오른쪽 칸에 적을게요.
@@ -335,7 +335,7 @@
 107. LENA: Someday you'll explain something without a metaphor, and I'll write down the date.
     레나: 언젠가 비유 없이 뭘 하나 설명해 주시면, 그날 날짜를 적어 둘게요.
 
-108. DECLAN: I'll try, but I can't promise. My metaphors are like my mother's casseroles, because there's always one more in the freezer.
+108. DECLAN: I'll try, but I can't promise. My metaphors are like my mother's casseroles. There's always one more in the freezer.
     데클런: 노력은 해 볼게. 약속은 못 해. 내 비유는 우리 엄마 캐서롤 같아서, 냉동실에 늘 하나 더 있거든.
 
 109. PRESIDENT: The state of our union is strong, and with your help, it will be stronger tomorrow than it is tonight. Thank you, and good night.

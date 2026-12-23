@@ -320,8 +320,8 @@
 102. DECLAN: How did it go? Just the bottom line.
     데클런: 어떻게 됐어? 결론만 말해.
 
-103. ROSE: I already got a story. I have to count the salad bar refills at the dining hall for a whole week and see if they're telling the truth, because nobody else wanted it.
-    로즈: 벌써 기사 하나 받았어. 일주일 내내 식당 샐러드 바 채우는 걸 세서 식당 말이 사실인지 봐야 돼. 아무도 안 하려고 했대.
+103. ROSE: I already got a story, because nobody else wanted it. I have to count the salad bar refills at the dining hall for a whole week and see if they're telling the truth.
+    로즈: 벌써 기사 하나 받았어. 아무도 안 하려고 했대. 일주일 내내 식당 샐러드 바 채우는 걸 세서 식당 말이 사실인지 봐야 돼.
 
 104. DECLAN: That's the best kind of story there is. If nobody wants it, nobody's checked it, and if nobody's checked it, it's probably wrong.
     데클런: 그게 세상에서 제일 좋은 기사야. 아무도 안 원하면 아무도 확인 안 했다는 거고, 아무도 확인 안 했으면 아마 틀렸을 거야.
@@ -398,7 +398,7 @@
 128. LENA: Hunter was a subway school, so I lived at home and rode the train for two hours every day. How was it, Walsh? Tell me one thing that's true.
     레나: 헌터는 지하철 학교라 집에서 살면서 매일 두 시간씩 기차 탔어요. 어땠어요, 월시? 사실인 거 하나만 말해 봐요.
 
-129. DECLAN: Her roommate's fridge hums exactly like Bonnie's basement, and I stopped in the middle of a sentence. Then I finished the sentence. Rose wrote something in her notebook before I left, and she didn't show me, which is how I know it's hers.
+129. DECLAN: Her roommate's fridge hums just like Bonnie's basement, and I stopped in the middle of a sentence. Then I finished the sentence. Rose wrote something in her notebook before I left, and she didn't show me, which is how I know it's hers.
     데클런: 룸메이트 냉장고가 보니네 지하실이랑 똑같이 웅웅거려서, 문장 중간에 멈췄어요. 그러고 문장을 마저 끝냈어요. 로즈가 내가 나오기 전에 공책에 뭘 썼는데 안 보여 줬어요. 그래서 그게 로즈 거라는 걸 알아요.
 
 130. LENA: And what did you write in your notebook today, Walsh?

@@ -53,8 +53,8 @@
 013. TESS: Her name is Anna Lechner, and she's a partner at Brenner Lindt.
     테스: 이름은 아나 레흐너고, 브레너 린트의 파트너 변호사야.
 
-014. DECLAN: Brenner Lindt is the firm Moselle pays a hundred and twenty thousand euros every quarter. Nina wrote about it last Saturday, Tess, in a very large newspaper.
-    데클런: 브레너 린트는 모젤이 분기마다 12만 유로를 주는 로펌이잖아. 니나가 지난 토요일에 그 얘길 썼어, 테스. 아주 큰 신문에.
+014. DECLAN: Brenner Lindt is the firm Moselle pays a hundred and twenty thousand euros every quarter. Nina wrote about it last Saturday in a very large newspaper.
+    데클런: 브레너 린트는 모젤이 분기마다 12만 유로를 주는 로펌이잖아. 니나가 지난 토요일에 그 얘길 썼어. 아주 큰 신문에.
 
 015. TESS: I know, and so does Lechner. She read Nina's story and still said yes, and I'd like to know why before we sit down with her.
     테스: 알아. 레흐너도 알고. 니나 기사를 읽고도 승낙했다는 거야. 마주 앉기 전에 왜 그랬는지 알고 싶어.
@@ -71,7 +71,7 @@
 019. PASSENGER: She's asleep already. Look at her, she sleeps like a soldier.
     승객: 벌써 잠들었네요. 봐요, 군인처럼 자요.
 
-020. DECLAN: She can sleep through anything, ma'am. I once watched her nap through a fire alarm in a federal building.
+020. DECLAN: She can sleep through anything. I once watched her nap through a fire alarm in a federal building.
     데클런: 이 사람은 뭐가 있어도 자요. 연방 건물 화재경보 속에서 낮잠 자는 것도 봤어요.
 
 021. PASSENGER: And you? You don't look like a man who sleeps on planes.
@@ -89,7 +89,7 @@
 025. PASSENGER: Is she your wife? You two argue like married people.
     승객: 이분이 부인이에요? 둘이 부부처럼 티격태격하네요.
 
-026. DECLAN: She's a colleague, ma'am. We argue like a brother and sister, which is worse, because we can't get divorced.
+026. DECLAN: She's a colleague. We argue like a brother and sister, which is worse, because we can't get divorced.
     데클런: 동료예요. 남매처럼 싸우죠. 그게 더 나빠요. 이혼도 못 하니까요.
 
 027. PASSENGER: And what does an American accountant do in Vienna? We already have plenty of accountants.
@@ -401,8 +401,8 @@
 129. TESS: Finish your coffee, Declan. We should go back and sleep before Wednesday.
     테스: 커피 마저 마셔, 데클런. 수요일 전에 돌아가서 좀 자야지.
 
-130. DECLAN: I'm drinking it slowly, because it's the best thing that's happened to me all year. But if there's an envelope with my name on it at the front desk, the coffee was the only good news today.
-    데클런: 천천히 마시는 중이야. 올해 나한테 일어난 일 중에 제일 좋은 거니까. 근데 프런트에 내 이름 적힌 봉투가 있으면, 오늘 좋은 소식은 커피 하나뿐이었던 거야.
+130. DECLAN: I'm drinking it slowly, because it's the best thing that's happened to me all year. But if there's an envelope with my name on it at the front desk, this coffee will be the only good news I get today.
+    데클런: 천천히 마시는 중이야. 올해 나한테 일어난 일 중에 제일 좋은 거니까. 근데 프런트에 내 이름 적힌 봉투가 있으면, 오늘 내가 듣는 좋은 소식은 이 커피 하나뿐이겠지.
 
 ---
 

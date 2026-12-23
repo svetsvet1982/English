@@ -20,14 +20,14 @@
 002. DECLAN: I've been awake since four, Captain, because my body still thinks it's in Virginia.
     데클런: 4시부터 깨 있었습니다, 경감님. 제 몸은 아직 버지니아에 있는 줄 알거든요.
 
-003. HAMAD: It isn't an invitation. Please sit in the back, because my files take the front.
-    하마드: 초대가 아닙니다. 뒤에 앉으시죠. 앞자리는 제 서류 자리입니다.
+003. HAMAD: Early isn't a problem here. Please sit in the back, because my files take the front.
+    하마드: 여기선 일찍 오셔도 괜찮습니다. 뒤에 앉으시죠. 앞자리는 제 서류 자리입니다.
 
-004. LENA: Your files get the front seat, Captain.
-    레나: 서류가 앞자리에 앉네요, 경감님.
+004. LENA: Your files get the front seat? What does that say about us, Captain?
+    레나: 서류가 앞자리에 앉네요? 그게 우리에 대해 뭘 말해 주는 거죠, 경감님?
 
-005. HAMAD: It tells you I've done this job for twenty years, Agent Sokol. Files don't complain, and they never change their story.
-    하마드: 제가 이 일을 20년 했다는 걸 알려 주는 거죠, 소콜 요원님. 서류는 불평하지 않고, 말을 바꾸지도 않습니다.
+005. HAMAD: It says I've done this job for twenty years, Agent Sokol. Files don't complain, and they never change their story.
+    하마드: 제가 이 일을 20년 했다는 걸 말해 주는 거죠, 소콜 요원님. 서류는 불평하지 않고, 말을 바꾸지도 않습니다.
 
 006. DECLAN: Where I work, the files complain all the time, in very small print.
     데클런: 제가 일하는 데선 서류가 늘 불평해요. 아주 작은 글씨로.
@@ -275,7 +275,7 @@
 087. LENA: But this man gave it back to you.
     레나: 그런데 그 사람은 돌려줬군요.
 
-088. JOY: He gave it back, and he said thank you, and he put it down right next to my hand. That's why I remember him, because nobody gives back my pens.
+088. JOY: He gave it back, said thank you, and put it down right next to my hand. That's why I remember him, because nobody gives back my pens.
     조이: 돌려줬어요. 고맙다고 하고, 제 손 바로 옆에 내려놨어요. 그래서 기억하는 거예요. 제 펜을 돌려주는 사람은 아무도 없거든요.
 
 089. DECLAN: Is there anything else? Maybe his hands, or his shoes, or how he said goodbye?
@@ -407,7 +407,7 @@
 131. DECLAN: Honest people steal pens, Lena, because they aren't thinking about it. Only careful people give them back.
     데클런: 정직한 사람은 펜을 훔쳐요, 레나. 생각 없이 그러니까. 조심스러운 사람만 돌려주지.
 
-132. LENA: So the careful man gave back the pen, so that nobody would have a reason to remember him.
+132. LENA: So the careful man gave back the pen to give nobody a reason to remember him.
     레나: 그러니까 그 조심스러운 남자는 아무도 자기를 기억할 이유가 없도록 펜을 돌려준 거네요.
 
 133. DECLAN: And that's exactly why somebody did. He was so polite that he became the only man in seven years that Joy remembers.

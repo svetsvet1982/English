@@ -155,8 +155,8 @@
 047. DECLAN: It's two words, Lena. Does somebody in Washington really have to sign that?
     데클런: 두 단어잖아요, 레나. 그걸 워싱턴에서 누가 꼭 서명해야 해요?
 
-048. LENA: Two words is exactly where people make mistakes. Owen will sign it tonight.
-    레나: 사람들이 실수하는 게 바로 두 단어에서예요. 오늘 밤 오언이 서명할 거예요.
+048. LENA: Two words is where people make the most mistakes. Owen will sign it tonight.
+    레나: 사람들이 제일 많이 실수하는 게 두 단어짜리예요. 오늘 밤 오언이 서명할 거예요.
 
 049. DECLAN: Sajangnim, who actually came to pick up the boxes? Do you remember them?
     데클런: 사장님, 상자는 실제로 누가 가지러 왔어요? 기억나세요?
@@ -221,8 +221,8 @@
 069. PARK: I'll scan both pages this afternoon and send them to Owen Lindgren with photographs. It'll be the middle of the night in Washington, but I suspect he doesn't sleep much.
     박 경정: 오늘 오후에 두 장을 스캔해서 사진이랑 같이 오언 린드그렌 씨께 보내겠습니다. 워싱턴은 한밤중이겠지만, 그분은 잠을 별로 안 잘 것 같아서요.
 
-070. DECLAN: Owen sleeps four hours a night and calls it an optimization. He's twenty-nine, so his knees haven't sent him a bill yet, but they will, and they charge interest.
-    데클런: 오언은 하루 네 시간 자면서 그걸 최적화라고 불러요. 스물아홉이라 무릎이 아직 청구서를 안 보냈는데, 언젠가 보낼 거고, 이자까지 붙여서 보낼 거예요.
+070. DECLAN: Owen sleeps four hours a night and calls it an optimization. He's twenty-nine, so his knees haven't sent him a bill yet. They will, though, and they charge interest.
+    데클런: 오언은 하루 네 시간 자면서 그걸 최적화라고 불러요. 스물아홉이라 무릎이 아직 청구서를 안 보냈죠. 그래도 언젠가 보낼 거고, 이자까지 붙일 거예요.
 
 071. LENA: Sajangnim, may I ask a personal question? Most shops don't keep paper for even one year. Why do you keep everything?
     레나: 사장님, 개인적인 거 하나 여쭤봐도 될까요? 대부분 가게는 1년도 서류를 안 갖고 있잖아요. 왜 다 보관하세요?
@@ -266,7 +266,7 @@
 084. KANG: Banks have computers, and I have a pencil.
     강 사장: 은행은 컴퓨터가 있고, 나는 연필이 있지.
 
-085. DECLAN: And that's exactly why your box is still here, and half of their records aren't.
+085. DECLAN: That's why your box is still here, and half of their records aren't.
     데클런: 그래서 사장님 상자는 아직 여기 있고, 그쪽 기록은 절반이 사라진 거예요.
 
 086. LENA: Walsh, you've gone very quiet, and you're holding that envelope like a baby.
@@ -371,7 +371,7 @@
 119. TESS: Tell them the number, Owen. You've told me twice already.
     테스: 숫자 말해 줘, 오언. 나한텐 벌써 두 번 말했잖아.
 
-120. OWEN: I've checked the first twelve lines so far. All twelve serial numbers match devices from Bonnie's basement, every single one of them.
+120. OWEN: I've checked the first twelve lines so far. All twelve serial numbers match devices from Bonnie's basement, without a single miss.
     오언: 지금까지 처음 열두 줄을 확인했어요. 일련번호 열두 개가 전부 보니네 지하실 장비랑 맞아요. 하나도 빠짐없이요.
 
 121. LENA: Twelve for twelve. And the other seventy-one?

@@ -111,7 +111,7 @@
 032. KATE: You went quiet when she said Denise, Dec, and you did the face anyway.
     케이트: 로즈가 데니스 얘기할 때 조용해지더라, 데클런. 결국 그 얼굴 했어.
 
-033. DECLAN: It's a work thing, Kate, and it's the kind of work thing I can't explain in a hallway at Georgetown.
+033. DECLAN: It's a work thing, Kate, the kind of work thing I can't explain in a hallway at Georgetown.
     데클런: 일 얘기야, 케이트. 조지타운 복도에서 설명할 수 있는 종류의 일 얘기가 아니고.
 
 034. KATE: Denise came to Rose's fifth birthday with a cake shaped like a softball. If she's a work thing now, then something has gone very wrong in your building.
@@ -138,8 +138,8 @@
 041. KATE: He's really good, Dec. He sounds like a commercial for a bank.
     케이트: 잘하네, 데클런. 은행 광고처럼 들려.
 
-042. DECLAN: Banks are exactly where I learned not to trust anybody who sounds like that.
-    데클런: 난 바로 은행에서 저런 목소리 내는 사람은 믿지 말라는 걸 배웠어.
+042. DECLAN: Banks are where I learned not to trust anybody who sounds like that.
+    데클런: 난 은행에서 저런 목소리 내는 사람은 믿지 말라는 걸 배웠어.
 
 043. THEO: My value today is security, and my criterion is accuracy at scale. An analyst gets tired, gets bored and gets distracted, but a model reads the ten-millionth transaction as carefully as the first one.
     테오: 오늘 제 가치는 안보이고, 기준은 대규모에서의 정확성입니다. 분석관은 지치고, 지루해하고, 산만해집니다. 하지만 모델은 천만 번째 거래도 첫 번째 거래만큼 꼼꼼하게 읽습니다.
@@ -153,8 +153,8 @@
 046. KATE: Dec, you need to breathe. You're crushing the cup, and that coffee is still hot.
     케이트: 데클런, 숨 쉬어. 컵 찌그러뜨리고 있어. 커피 아직 뜨겁다고.
 
-047. DECLAN: He doesn't know, Kate. He read it in a newspaper, and to him it's just a very good example.
-    데클런: 쟤는 몰라, 케이트. 신문에서 읽었고, 쟤한텐 그냥 아주 좋은 예시일 뿐이야.
+047. DECLAN: He doesn't know. He read it in a newspaper, and to him it's just a very good example.
+    데클런: 쟤는 몰라. 신문에서 읽었고, 쟤한텐 그냥 아주 좋은 예시일 뿐이야.
 
 048. THEO: Humans betray, humans get lazy, and humans protect their friends. If we want analysis we can trust, we should rely on the one analyst who has no friends to protect. I'm proud to affirm.
     테오: 인간은 배신하고, 게을러지고, 친구를 감쌉니다. 믿을 수 있는 분석을 원한다면, 감쌀 친구가 하나도 없는 분석관에게 의지해야 합니다. 자랑스럽게 찬성합니다.
@@ -219,8 +219,8 @@
 068. KATE: Is that true, Dec? Did that happen?
     케이트: 저거 진짜야, 데클런? 정말 그런 일이 있었어?
 
-069. DECLAN: I can't answer that, Kate, so I'm going to drink this terrible coffee instead.
-    데클런: 대답 못 해, 케이트. 그러니까 대신 이 끔찍한 커피나 마실게.
+069. DECLAN: I can't answer that, so I'm going to drink this terrible coffee instead.
+    데클런: 대답 못 해. 그러니까 대신 이 끔찍한 커피나 마실게.
 
 070. ROSE: My opponent says machines don't take money, and he's right. But the list was written for someone who did, and the machine followed it perfectly, because following instructions perfectly is the only thing it knows how to do.
     로즈: 상대는 기계가 돈을 받지 않는다고 했습니다. 맞습니다. 하지만 그 목록은 돈을 받은 누군가를 위해 쓰였고, 기계는 그걸 완벽하게 따랐습니다. 지시를 완벽하게 따르는 게 기계가 할 줄 아는 유일한 일이니까요.
@@ -324,8 +324,8 @@
 103. KATE: Oh, Dec, look at her face up there.
     케이트: 아, 데클런, 저기 쟤 얼굴 좀 봐.
 
-104. DECLAN: She's smiling, Kate. She's shaking his hand, and she's actually smiling at him.
-    데클런: 웃고 있어, 케이트. 걔랑 악수하면서 진짜로 웃고 있어.
+104. DECLAN: She's smiling. She's shaking his hand, and she's actually smiling at him.
+    데클런: 웃고 있어. 걔랑 악수하면서 진짜로 웃고 있어.
 
 105. ROSE: Don't make sad faces at me, either of you. I lost to the best debater in the country by one judge, and I said exactly what I wanted to say.
     로즈: 둘 다 나한테 슬픈 얼굴 하지 마. 전국 최고 디베이터한테 심사위원 한 명 차이로 졌고, 하고 싶은 말은 정확히 다 했어.

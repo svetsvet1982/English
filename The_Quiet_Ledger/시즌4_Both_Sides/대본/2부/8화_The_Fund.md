@@ -407,8 +407,8 @@
 131. TESS: What issues does this aide work on? Only what's public, Owen.
     테스: 그 보좌관이 맡은 분야가 뭐야? 공개된 것만, 오언.
 
-132. OWEN: The staff page says labor and workforce policy. That's exactly where the worker verification bill goes next, if it passes the House.
-    오언: 직원 소개 페이지에는 노동·인력 정책이라고 돼 있어요. 하원을 통과하면 노동자 신원 확인 법안이 다음에 가는 데가 바로 거기예요.
+132. OWEN: The staff page says labor and workforce policy. That's where the worker verification bill goes next, if it passes the House.
+    오언: 직원 소개 페이지에는 노동·인력 정책이라고 돼 있어요. 하원을 통과하면 노동자 신원 확인 법안이 다음에 가는 데가 거기예요.
 
 133. DECLAN: Forty-six teachers, engineers, clerks and nurses, and one person in a Senate office, working on the exact issue we're watching.
     데클런: 교사, 기술자, 서기, 간호사가 마흔여섯 명. 그리고 상원 사무실에 한 명, 우리가 지켜보는 바로 그 사안을 맡고 있고.

@@ -15,7 +15,7 @@
 
 ## 대본
 
-001. REED: Is that coffee for me? That's sweet of you, but I don't drink terminal coffee, because my pilot makes a very good flat white on board.
+001. REED: Is that coffee for me? That's sweet of you, but I don't drink terminal coffee. My pilot makes a very good flat white on board.
     리드: 그 커피 나 주는 거예요? 고맙긴 한데, 난 터미널 커피는 안 마셔요. 기장이 기내에서 플랫 화이트를 아주 잘 만들거든.
 
 002. TESS: It's mine, actually, and I need to know if you're Callum Reed.
@@ -45,7 +45,7 @@
 010. TESS: You made nineteen trades in eight years, and each one came forty-eight hours before Treasury announced sanctions. The prosecutor will tell you the rest.
     테스: 8년 동안 19건 거래하셨죠. 전부 재무부가 제재를 발표하기 48시간 전이었고요. 나머진 검사가 말해 줄 거예요.
 
-011. REED: That's a pattern, and a pattern isn't a crime, because smart people see patterns all day long.
+011. REED: That's a pattern, and a pattern isn't a crime. Smart people see patterns all day long.
     리드: 그건 패턴이지. 패턴은 범죄가 아니야. 똑똑한 사람들은 하루 종일 패턴을 보니까.
 
 012. TESS: When the pattern comes from secret government information, it's called insider trading. You have the right to remain silent, and honestly, if I were you, I'd use it.
@@ -78,7 +78,7 @@
 021. REED: Who sent you, was it Walsh, the accountant in the terrible suit?
     리드: 누가 보냈어요? 월시? 정장 끔찍하게 입는 그 회계사?
 
-022. TESS: Nineteen trades sent me, and Mr. Walsh just added them up.
+022. TESS: Nineteen trades sent me, and Mister Walsh just added them up.
     테스: 19건의 거래가 날 보냈어요. 월시 씨는 그걸 더했을 뿐이고.
 
 023. REED: My paintings went to London on Thursday in eleven crates. Now they'll sit in a warehouse in Southwark where nobody will look at them.
@@ -87,22 +87,22 @@
 024. TESS: That's the saddest thing I've heard all morning, so please put on your seat belt.
     테스: 오늘 아침 들은 얘기 중에 제일 슬프네요. 안전벨트 매세요.
 
-025. TESS: For the recording, it's Monday, July nineteenth, at seven fifty-two in the morning, and we're at the FBI New York Field Office. Mr. Reed's lawyer has been called and is on his way.
+025. TESS: For the recording, it's Monday, July nineteenth, at seven fifty-two in the morning, and we're at the FBI New York Field Office. Mister Reed's lawyer has been called and is on his way.
     테스: 녹음을 위해 말씀드립니다. 7월 19일 월요일 오전 7시 52분, FBI 뉴욕 지국입니다. 리드 씨의 변호사에게 연락했고 오는 중입니다.
 
 026. REED: He's coming from Westport in Monday traffic, so he'll be here at ten thirty and bill me for every minute in the car.
     리드: 월요일 출근길에 웨스트포트에서 오니까, 10시 반에 도착해서 차 안에 있던 1분 1분까지 청구하겠지.
 
-027. TESS: Then let's not waste his minutes, because in the car you said you wanted to talk.
+027. TESS: Then let's not waste his minutes. In the car, you said you wanted to talk.
     테스: 그럼 그 사람 시간 낭비하지 말죠. 차 안에서 얘기하고 싶다고 하셨잖아요.
 
 028. REED: I said I wanted to talk to someone who makes decisions, no offense. You're an FBI agent from Washington, and you make arrests.
     리드: 결정권 있는 사람이랑 얘기하고 싶다고 했지. 기분 나빠하지 마요. 당신은 워싱턴에서 온 FBI 요원이고, 체포하는 사람이잖아.
 
-029. TESS: None taken. That's exactly why she's here, and it's why she got up so early this morning.
+029. TESS: None taken. That's why she's here, and why she got up so early this morning.
     테스: 괜찮아요. 그래서 이분이 와 계신 거예요. 그래서 오늘 아침 이렇게 일찍 일어나셨고요.
 
-030. HOLLIS: Gwen Hollis, Assistant United States Attorney, Southern District of New York. I'll be prosecuting you, Mr. Reed, unless you give me a reason to do something else.
+030. HOLLIS: Gwen Hollis, Assistant United States Attorney, Southern District of New York. I'll be prosecuting you, Mister Reed, unless you give me a reason to do something else.
     홀리스: 그웬 홀리스, 뉴욕 남부지검 연방 검사보입니다. 리드 씨를 기소할 사람이죠. 다른 걸 할 이유를 주시지 않는다면요.
 
 031. REED: What kind of reason are we talking about? I'm good at reasons, because I sell them for a living.
@@ -135,7 +135,7 @@
 040. HOLLIS: It isn't generous. If you lie even once, the letter is dead, and lying to federal agents is a new crime. That's why people call it "queen for a day," because you get one day, so don't waste it.
     홀리스: 안 너그러워요. 한 번이라도 거짓말하면 서한은 무효고, 연방 요원에게 거짓말한 건 새 범죄예요. 그래서 '하루짜리 여왕'이라고들 하죠. 하루뿐이니까 낭비하지 마세요.
 
-041. REED: And what happens after the day is over, and what happens to me tomorrow?
+041. REED: And what happens after the day is over? What happens to me tomorrow?
     리드: 그 하루가 지나면? 내일 난 어떻게 되는데?
 
 042. HOLLIS: If what you give us is true and useful, we may offer a cooperation agreement. You plead guilty, you testify when we ask, and at sentencing I tell the judge how much you helped.
@@ -147,13 +147,13 @@
 044. HOLLIS: That's all I can promise, but some judges read those letters very carefully.
     홀리스: 제가 약속할 수 있는 건 그게 다예요. 그래도 그 편지를 아주 꼼꼼히 읽는 판사들도 있어요.
 
-045. TESS: Your lawyer would want to be in the room for this, Mr. Reed.
+045. TESS: Your lawyer would want to be in the room for this, Mister Reed.
     테스: 변호사는 이 자리에 있고 싶어 할 텐데요, 리드 씨.
 
 046. REED: My lawyer will tell me to shut up, and by ten thirty I want to be the man who already talked. I'm waiving counsel, so put it on the record.
     리드: 내 변호사는 입 다물라고 할 거야. 10시 반엔 이미 다 털어놓은 사람이고 싶어. 변호인 포기할 테니까 기록에 남겨요.
 
-047. HOLLIS: For the record, Mr. Reed waives counsel for this session, against my advice. Sign here, and then here.
+047. HOLLIS: For the record, Mister Reed waives counsel for this session, against my advice. Sign here, and then here.
     홀리스: 기록합니다. 리드 씨는 제 조언에 반해 이번 면담에 변호인 입회를 포기합니다. 여기 서명하시고, 그다음 여기도요.
 
 048. REED: There you go, it's signed. Everybody's got a number. Apparently mine is twenty-nine minutes.
@@ -165,8 +165,8 @@
 050. REED: He called himself the Gardener.
     리드: 자기를 정원사라고 불렀어.
 
-051. TESS: And who exactly is this Gardener, when he's not texting you?
-    테스: 그럼 문자 보낼 때 말고는 그 정원사가 정확히 누군데요?
+051. TESS: And who is this Gardener, when he's not texting you?
+    테스: 그럼 문자 보낼 때 말고는 그 정원사가 누군데요?
 
 052. REED: That's just what he called himself in the app, one word in small letters, "gardener."
     리드: 그건 그냥 앱에서 자기를 부른 이름이야. 한 단어, 소문자로. '가드너'.
@@ -189,8 +189,8 @@
 058. REED: He never wrote a sentence about Treasury, and he never used the word "sanctions." He just sent a day of the week and one word, like "Thursday, shipping," and I knew what it meant.
     리드: 재무부 얘기는 한 문장도 안 썼고, '제재'란 단어도 절대 안 썼어. 그냥 요일 하나랑 단어 하나. "목요일, 해운" 이런 식. 그럼 무슨 뜻인지 알았지.
 
-059. TESS: And what exactly did "Thursday, shipping" mean to you?
-    테스: 그럼 "목요일, 해운"은 당신한테 정확히 무슨 뜻이었는데요?
+059. TESS: And what did "Thursday, shipping" mean to you?
+    테스: 그럼 "목요일, 해운"은 당신한테 무슨 뜻이었는데요?
 
 060. REED: It meant that on Thursday, the government would put a shipping group on the list, and its bonds would fall off a cliff. So I sold them on Tuesday.
     리드: 목요일에 정부가 해운 그룹 하나를 제재 명단에 올리고, 그 회사 채권이 절벽에서 떨어질 거라는 뜻. 그래서 화요일에 팔았지.
@@ -201,7 +201,7 @@
 062. REED: I made eighteen percent on the first one, in September 2019. I didn't believe him, so I did it small, but after that, I believed him.
     리드: 2019년 9월 첫 번째 거래에서 18퍼센트 벌었어. 안 믿겨서 작게 했는데, 그다음부턴 믿었지.
 
-063. TESS: Nobody just texts you the future, so tell me how it started.
+063. TESS: Nobody just texts you the future. Tell me how it started.
     테스: 미래를 그냥 문자로 보내 주는 사람은 없어요. 어떻게 시작됐는지 말해 봐요.
 
 064. REED: The dinners came first, at the Hay-Adams in the Lafayette room, at the table by the window. We met once a month for years, and my assistant made the reservations in my name.
@@ -243,13 +243,13 @@
 076. REED: I don't know his name, and I swear I never knew it.
     리드: 이름은 몰라. 맹세하는데 처음부터 몰랐어.
 
-077. TESS: Mr. Reed, you had dinner with this man every month for years.
+077. TESS: Mister Reed, you had dinner with this man every month for years.
     테스: 리드 씨, 몇 년 동안 매달 이 남자랑 저녁을 먹었잖아요.
 
 078. REED: And I never asked, because you don't ask a man's name while he's making you a fortune. Names are for people you might have to sue.
     리드: 그리고 한 번도 안 물었지. 나한테 떼돈 벌어 주는 사람한테 이름은 안 묻거든. 이름은 나중에 고소할지도 모르는 사람한테나 묻는 거야.
 
-079. HOLLIS: That won't work, Mr. Reed, because this is queen for a day, and "I don't know" is a very expensive answer today.
+079. HOLLIS: That won't work, Mister Reed, because this is queen for a day, and "I don't know" is a very expensive answer today.
     홀리스: 그건 안 통해요, 리드 씨. 하루짜리 여왕이라니까요. 오늘 '모른다'는 아주 비싼 대답이에요.
 
 080. REED: It's the truth, because he never said it and I never asked. But I can tell you exactly what he looks like, if that would be useful.
@@ -303,7 +303,7 @@
 096. REED: He talked to me like a father and called me "my boy." I'm fifty-two years old, and I hated it, and I loved it.
     리드: 아버지처럼 말했어. 날 "얘야"라고 불렀지. 내가 쉰두 살인데. 싫었고, 좋았어.
 
-097. HOLLIS: Where did you meet him? And when, as exactly as you can.
+097. HOLLIS: Where did you meet him? And when, as precisely as you can.
     홀리스: 어디서 만났어요? 언제였는지도, 최대한 정확하게.
 
 098. REED: It was a museum dinner in New York ten years ago, a patrons' evening. We argued about a painting for twenty minutes, and he was right and I was wrong.
@@ -321,8 +321,8 @@
 102. REED: So you know Viktor, which means you know he never wastes a sentence. He explained the whole arrangement in four minutes.
     리드: 빅토르를 아는구나. 그럼 그 사람이 문장 하나 낭비 안 하는 것도 알겠네. 거래 전체를 4분 만에 설명했어.
 
-103. HOLLIS: And what exactly was the arrangement he explained?
-    홀리스: 그가 설명한 거래 조건이 정확히 뭐였죠?
+103. HOLLIS: And what was the arrangement, in his words?
+    홀리스: 그가 말한 거래 조건이 뭐였죠?
 
 104. REED: The tips were free, "free, Callum, like advice from a friend." But every year I paid Anselm Advisory a consulting fee, which was a share of what the trades made.
     리드: 정보는 공짜였어. "공짜예요, 캘럼. 친구의 조언처럼." 대신 매년 안셀름 어드바이저리에 컨설팅비를 냈지. 거래로 번 돈의 일부를.
@@ -336,7 +336,7 @@
 107. HOLLIS: And what about Americans for Open Markets, and the thirty-four million dollars that went through three Delaware companies?
     홀리스: 그럼 아메리칸스 포 오픈 마켓츠는요? 델라웨어 회사 세 곳을 거친 3,400만 달러는?
 
-108. REED: That was Viktor's price, because he said the friendship needed a law, one line in a big bill. I paid for the nonprofit, and Viktor sent the words.
+108. REED: That was Viktor's price. He said the friendship needed a law, one line in a big bill. I paid for the nonprofit, and Viktor sent the words.
     리드: 그게 빅토르의 대가였어. 이 우정엔 법이 필요하다더군. 큰 법안 속 한 줄. 난 비영리 단체에 돈을 댔고, 문구는 빅토르가 보냈지.
 
 109. TESS: You're talking about Section 14(c).
@@ -357,10 +357,10 @@
 114. REED: I heard it on the radio, like everybody else, while I was driving to the office. I pulled over on the Merritt Parkway and threw up on the side of the road.
     리드: 다들 그렇듯이 라디오로 들었어. 출근하는 길이었지. 메릿 파크웨이 갓길에 차 세우고 토했어.
 
-115. HOLLIS: Did you order it, Mr. Reed, or did you pay for it?
+115. HOLLIS: Did you order it, Mister Reed, or did you pay for it?
     홀리스: 지시하셨어요, 리드 씨? 아니면 돈을 대셨어요?
 
-116. REED: No, God, no. That was Viktor's people, not me, because I make money, and I don't make accidents.
+116. REED: No, God, no. That was Viktor's people, not me. I make money, not accidents.
     리드: 아니, 맙소사, 아니야. 그건 빅토르 쪽 사람들이지, 내가 아니야. 난 돈을 만들지, 사고를 만들진 않아.
 
 117. TESS: How can you be so sure they were Viktor's people?

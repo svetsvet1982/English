@@ -44,8 +44,8 @@
 010. DECLAN: On Tuesday she only read us the letters. The homework stayed in the box, under the lid and under her hand.
     데클런: 화요일엔 편지만 읽어 줬어요. 숙제는 상자 안에, 뚜껑 밑에, 캐리 씨 손 밑에 그대로 있었고요.
 
-011. LENA: I noticed that too, the whole afternoon.
-    레나: 나도 봤어요, 오후 내내.
+011. LENA: I noticed that too. Her hand never left that lid all afternoon.
+    레나: 나도 봤어요. 오후 내내 그 뚜껑에서 손을 안 떼더라고요.
 
 012. DECLAN: Pretzel. I wrote the name on the left side, and then I underlined it, which I almost never do for a dog.
     데클런: 프레첼. 이름을 왼쪽에 적고 밑줄까지 쳤어요. 개 이름엔 거의 안 하는 짓인데.
@@ -68,8 +68,8 @@
 018. CARRIE: Your mother is right. Put them by the coffee. I promised you better coffee than Donna's, so I made a whole pot.
     캐리: 어머님 말씀이 맞아요. 커피 옆에 두세요. 도나네보다 맛있는 커피를 약속했으니까 한 주전자 가득 끓였어요.
 
-019. LENA: We're sorry, Carrie. Tuesday was a long afternoon.
-    레나: 죄송해요, 캐리 씨. 화요일 오후가 길었죠.
+019. LENA: We're sorry about Tuesday, Carrie. It was a long afternoon for you.
+    레나: 화요일 일은 죄송해요, 캐리 씨. 긴 오후였죠.
 
 020. CARRIE: Tuesday was fine, really. It was Wednesday night that was long, because I sat here and opened the box again by myself.
     캐리: 화요일은 괜찮았어요, 정말로. 길었던 건 수요일 밤이에요. 여기 앉아서 혼자 상자를 다시 열었거든요.
@@ -152,8 +152,8 @@
 046. CARRIE: You're an accountant. I'd be surprised if it didn't involve a pencil.
     캐리: 회계사시잖아요. 연필이 안 들어가면 그게 더 놀랍겠어요.
 
-047. DECLAN: This is a 2B, which is soft, a lot like the pencils you had in 1992. I'm going to copy one line of his problem with my right hand, on this blank paper.
-    데클런: 이건 2B예요. 무른 거라서 1992년에 쓰시던 연필이랑 많이 비슷해요. 이 빈 종이에 그 친구 문제 한 줄을 오른손으로 베껴 볼게요.
+047. DECLAN: This is a 2B. It's soft, a lot like the pencils you had in 1992. I'm going to copy one line of his problem with my right hand, on this blank paper.
+    데클런: 이건 2B예요. 무른 연필이라 1992년에 쓰시던 연필이랑 많이 비슷해요. 이 빈 종이에 그 친구 문제 한 줄을 오른손으로 베껴 볼게요.
 
 048. LENA: He's very proud of his handwriting, Carrie. Please don't compliment it, or he'll be unbearable for the rest of the day.
     레나: 이 사람 자기 글씨에 자부심이 대단해요, 캐리 씨. 칭찬하지 마세요. 안 그러면 오늘 하루 종일 못 견딜 거예요.
@@ -368,8 +368,8 @@
 118. LENA: You remember every number anybody has ever told you. How did you forget four words from your own daughter for a whole year?
     레나: 당신은 누가 말해 준 숫자는 하나도 안 잊잖아요. 어떻게 자기 딸이 한 네 단어를 1년 내내 잊고 있었어요?
 
-119. DECLAN: Because they weren't numbers, Lena. I keep numbers forever and I let words go, and that's the worst thing anybody's learned about me in a hotel breakfast room.
-    데클런: 숫자가 아니었으니까요, 레나. 난 숫자는 평생 간직하고 말은 흘려보내요. 호텔 조식실에서 누가 나에 대해 알게 된 것 중에 제일 나쁜 사실이죠.
+119. DECLAN: Because they weren't numbers, Lena. I keep numbers forever and I let words go, and that's the worst thing anybody's learned about me in a hotel lobby.
+    데클런: 숫자가 아니었으니까요, 레나. 난 숫자는 평생 간직하고 말은 흘려보내요. 호텔 로비에서 누가 나에 대해 알게 된 것 중에 제일 나쁜 사실이죠.
 
 120. LENA: That's not the worst thing. The worst thing is that tea from the lobby.
     레나: 그게 제일 나쁜 건 아니에요. 제일 나쁜 건 로비에서 뽑아 온 그 차예요.

@@ -29,7 +29,7 @@
 005. LENA: Then give me the copy, and put your coffee on the other side of the desk, away from the paper.
     레나: 그럼 사본 줘요. 그리고 커피는 책상 반대편에 둬요. 종이에서 멀리.
 
-006. DECLAN: You sound like Rhonda, who called me last night about her originals.
+006. DECLAN: You sound like Rhonda. She called me last night about her originals.
     데클런: 론다 같네요. 어젯밤에 자기 원본 얘기로 전화했어요.
 
 007. OWEN: Good morning. I brought more pencils, and these ones I sharpened with a knife, like my grandfather in Duluth.
@@ -119,8 +119,8 @@
 035. LENA: So if a fake birth record doesn't make it into the computer, the person on it disappears.
     레나: 그러니까 가짜 출생 기록이 컴퓨터로 못 넘어가면, 거기 적힌 사람이 사라지는 거네요.
 
-036. GRACE: Exactly. In my business there's a word for a false life that's built to last. We call it a legend, and a legend needs care.
-    그레이스: 바로 그거예요. 우리 일에선 오래가도록 지은 가짜 인생을 부르는 말이 있어요. '레전드'라고 해요. 그리고 레전드는 손이 가요.
+036. GRACE: Correct. In my business there's a word for a false life that's built to last. We call it a legend, and a legend needs care.
+    그레이스: 맞아요. 우리 일에선 오래가도록 지은 가짜 인생을 부르는 말이 있어요. '레전드'라고 해요. 그리고 레전드는 손이 가요.
 
 037. TESS: I'm writing that word down, but I'm not asking whose legends these are.
     테스: 그 단어 적어 둘게. 근데 이게 누구 레전드인지는 안 물을 거야.
@@ -245,7 +245,7 @@
 077. TESS: Every January until when?
     테스: 매년 1월, 언제까지?
 
-078. DECLAN: Until this January, Tess. January 2029. I checked it three times, with three different pencils, and nothing is missed.
+078. DECLAN: Until this January, Tess. January 2029. I checked it three times, with three different pencils, and not one year is missing.
     데클런: 올해 1월까지, 테스. 2029년 1월. 연필 세 자루로 세 번 확인했는데, 빠진 해가 하나도 없어.
 
 079. OWEN: That's twenty-seven years of maintenance without missing once. My gym membership didn't last twenty-seven days.
@@ -350,8 +350,8 @@
 112. OWEN: Because the names are in the old book, and the old book is still locked in Tallinn.
     오언: 이름은 옛 장부에 있으니까요. 그리고 옛 장부는 아직 탈린에서 잠겨 있고요.
 
-113. DECLAN: So this page is a row of locked doors with numbers on them. If I'm going to meet the doors, I'll start with the front one. Read me the top one, Lena, just the top one.
-    데클런: 그러니까 이 페이지는 번호 붙은 잠긴 문들이 한 줄로 서 있는 거네요. 문들을 만날 거면 현관부터 만날래요. 맨 위 거 읽어 줘요, 레나. 맨 위 하나만.
+113. DECLAN: So this page is a row of locked doors with numbers on them. If I'm going to knock, I'll start with the front door. Read me the top one, Lena, just the top one.
+    데클런: 그러니까 이 페이지는 번호 붙은 잠긴 문들이 한 줄로 서 있는 거네요. 두드릴 거면 현관부터 두드릴래요. 맨 위 거 읽어 줘요, 레나. 맨 위 하나만.
 
 114. LENA: The top number is zero zero zero one.
     레나: 맨 위 번호는 0001이에요.

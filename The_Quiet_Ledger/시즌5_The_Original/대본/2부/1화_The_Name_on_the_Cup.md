@@ -23,11 +23,11 @@
 003. DECLAN: Good morning from the only unarmed man in here.
     데클런: 여기서 유일하게 무장 안 한 사람이 인사드립니다.
 
-004. TOLLEFSON: Three pencils, Mister Walsh, and that's the dangerous one in my work.
-    톨레프슨: 연필 세 자루요, 월시 씨. 제 일에선 그게 제일 위험한 겁니다.
+004. TOLLEFSON: I'm carrying three pencils, Mister Walsh, and in my work that's the dangerous part.
+    톨레프슨: 전 연필을 세 자루나 들고 있습니다, 월시 씨. 제 일에선 그게 제일 위험한 거고요.
 
-005. DECLAN: Two pencils and a pen I don't trust. Why send you from Milwaukee?
-    데클런: 연필 두 자루랑 못 믿을 펜 하나요. 왜 밀워키에서 보낸 거예요?
+005. DECLAN: I've got two pencils and a pen I don't trust. So why did they send you from Milwaukee?
+    데클런: 난 연필 두 자루랑 못 믿을 펜 하나예요. 그런데 왜 밀워키에서 당신을 보낸 거예요?
 
 006. TOLLEFSON: The Bureau sent me because I handled the museum frame in February, and courts like the same hands on the same case.
     톨레프슨: 2월에 박물관 액자를 제가 다뤘으니까요. 법원은 같은 사건에 같은 손이 가는 걸 좋아하거든요.
@@ -38,14 +38,14 @@
 008. DECLAN: Before anybody says another word, Tess, walk me through what the judge actually signed.
     데클런: 다른 얘기 하기 전에요, 테스. 판사가 정확히 뭘 서명했는지 차근차근 설명해 줘요.
 
-009. TESS: Judge Prescott signed it Thursday night. It covers one thing, and that's property left behind and abandoned at today's public event in this hotel.
-    테스: 프레스콧 판사가 목요일 밤에 서명했어. 딱 한 가지를 다뤄. 오늘 이 호텔의 공개 행사에서 버려지고 남겨진 물건.
+009. TESS: Judge Prescott signed it Thursday night. It covers one thing, and that's property abandoned at today's public event in this hotel.
+    테스: 프레스콧 판사가 목요일 밤에 서명했어. 딱 한 가지를 다뤄. 오늘 이 호텔의 공개 행사에서 버려진 물건.
 
 010. DECLAN: In February we had a warrant too, and it said prints only. I remember because Grace made me read it out loud twice.
     데클런: 2월에도 영장이 있었는데 지문만이라고 돼 있었죠. 그레이스가 두 번 소리 내서 읽게 해서 기억해요.
 
-011. TESS: That's exactly why we're here with a new piece of paper. February's warrant allowed fingerprints and nothing else, so anything beyond that needed its own application.
-    테스: 바로 그래서 오늘 새 종이를 들고 온 거야. 2월 영장은 지문만 허용했고, 그 너머는 전부 따로 신청해야 했어.
+011. TESS: That's why we're here with a new piece of paper. February's warrant allowed fingerprints and nothing else, so anything beyond that needed its own application.
+    테스: 그래서 오늘 새 종이를 들고 온 거야. 2월 영장은 지문만 허용했고, 그 너머는 전부 따로 신청해야 했어.
 
 012. TOLLEFSON: A separate warrant means I work twice as slowly, which I enjoy.
     톨레프슨: 별도 영장이란 건 제가 두 배로 천천히 일한다는 뜻이고, 전 그게 좋습니다.
@@ -68,8 +68,8 @@
 018. DECLAN: Go ahead. I've been described in writing by better people and by worse.
     데클런: 말해요. 나보다 나은 사람한테도, 못한 사람한테도 서면으로 묘사당해 봤어요.
 
-019. TOLLEFSON: You're a private observer standing at the back, and you don't touch anything, you don't photograph anything, and you don't speak to the staff about the case.
-    톨레프슨: 당신은 뒤쪽에 서 있는 민간 참관인이고, 아무것도 만지지 않고, 아무것도 찍지 않고, 직원들과 사건 얘기를 하지 않습니다.
+019. TOLLEFSON: You're a private observer at the back of the room. You don't touch anything, you don't photograph anything, and you don't speak to the staff about the case.
+    톨레프슨: 당신은 뒤쪽에 서 있는 민간 참관인입니다. 아무것도 만지지 않고, 아무것도 찍지 않고, 직원들과 사건 얘기를 하지 않습니다.
 
 020. TESS: I asked for that line myself, Declan, because a defense lawyer will someday ask what the accountant was doing in the room.
     테스: 그 줄은 내가 직접 부탁한 거야, 데클런. 언젠가 변호인이 그 회계사가 방에서 뭘 했냐고 물을 테니까.
@@ -80,7 +80,7 @@
 022. TOLLEFSON: I have two tripods coming up at eight, and I'll be wearing a camera on my chest for the whole collection.
     톨레프슨: 8시에 삼각대 두 개가 올라오고, 수거 내내 가슴에 카메라를 달고 있을 겁니다.
 
-023. TESS: Not the hotel cameras, and that matters. Everything the court sees today comes from equipment we brought and we logged.
+023. TESS: Not the hotel cameras, and that matters. Everything the court sees today comes from equipment we brought and logged ourselves.
     테스: 호텔 카메라는 안 쓰고, 그게 중요해. 오늘 법원이 보는 건 전부 우리가 가져와서 기록해 둔 장비에서 나와.
 
 024. DECLAN: Because somebody will ask whether a hotel employee could have edited a file. I'd ask that, and I'm on your side.
@@ -98,7 +98,7 @@
 028. DECLAN: Who's in the room this morning besides the families and the cameras?
     데클런: 오늘 아침 이 방엔 유가족이랑 카메라 말고 누가 있어요?
 
-029. TESS: The families are the morning, Declan. There are gold star families from eleven states, a chaplain, a small choir from a high school out in Virginia, and a press pool standing at the back.
+029. TESS: This morning belongs to the families, Declan. There are gold star families from eleven states, a chaplain, a small choir from a high school out in Virginia, and a press pool standing at the back.
     테스: 오늘 아침의 주인은 유가족이야, 데클런. 열한 개 주에서 온 전사자 가족들, 군종 목사, 고등학교 작은 합창단, 그리고 뒤쪽에 기자단.
 
 030. DECLAN: Then I'll say the only thing I want to say about the people, and then I'll be an accountant again for the rest of the day.
@@ -125,8 +125,8 @@
 037. DECLAN: Twenty-two years of weddings, and we arrive on the worst morning.
     데클런: 결혼식만 22년 하셨는데, 하필 제일 안 좋은 아침에 저희가 왔네요.
 
-038. MANAGER: Our lawyer said the same thing you just said, and then he said the paper is narrow and I should cooperate and keep my own copy.
-    매니저: 우리 변호사도 방금 하신 말이랑 똑같이 말하더니, 이 서류는 범위가 좁으니 협조하고 사본을 보관하라고 했어요.
+038. MANAGER: Our lawyer said the same thing. Then he told me the paper is narrow, and that I should cooperate and keep my own copy.
+    매니저: 우리 변호사도 똑같은 말을 했어요. 그러고는 이 서류는 범위가 좁으니 협조하고 사본을 보관하라고 했어요.
 
 039. TESS: That's good advice, and here's what I need from you, which is almost nothing. After the room clears, your staff waits thirty minutes before touching the trash near the lectern.
     테스: 좋은 조언이네요. 제가 필요한 건 거의 없어요. 방이 비면, 직원들이 연단 근처 쓰레기를 치우기 전에 30분만 기다려 주세요.
@@ -218,7 +218,7 @@
 068. DECLAN: Then today we're all professional optimists, which for an accountant is a career change.
     데클런: 그럼 오늘은 다 같이 직업적 낙관주의자네요. 회계사한텐 직업을 바꾸는 일이지만요.
 
-069. TESS: It's ten o'clock. Go stand by the coat rack and keep your hands behind your back, exactly as you promised.
+069. TESS: It's ten o'clock. Go stand by the coat rack and keep your hands behind your back, like you promised.
     테스: 10시야. 옷걸이 옆에 가서 약속한 대로 뒷짐 지고 있어.
 
 070. DECLAN: Tess, the choir is tuning, and they're about fourteen years old.
@@ -227,8 +227,8 @@
 071. TESS: Then we stand still and we listen.
     테스: 그럼 가만히 서서 듣는 거야.
 
-072. PRESIDENT: These families carry something the rest of us only read about, and this country owes them a quiet that it did not pay for.
-    대통령: 이 가족들은 우리 대부분이 글로만 읽는 것을 짊어지고 있습니다. 이 나라는 치르지 않은 고요함을 그분들께 빚지고 있습니다.
+072. PRESIDENT: These families carry something the rest of us only read about, and this country owes them more than it can ever repay.
+    대통령: 이 가족들은 우리 대부분이 글로만 읽는 것을 짊어지고 있습니다. 이 나라는 그분들께 결코 다 갚을 수 없는 빚을 지고 있습니다.
 
 073. MANAGER: He's good at that part, whatever anybody thinks about the rest of it.
     매니저: 저 부분은 잘하시네요. 나머지를 어떻게들 생각하든 간에요.
@@ -293,7 +293,7 @@
 093. MANAGER: I've been standing here too, and nothing came near it.
     매니저: 저도 내내 여기 서 있었고, 거기 가까이 간 건 없었어요.
 
-094. TOLLEFSON: Gloves on, and a clean bag per item, and each bag gets its own number and its own time on the log, written in ink while the cameras are still running.
+094. TOLLEFSON: Gloves on, and a clean bag for each item. Each bag gets its own number and its own time on the log, written in ink while the cameras are still running.
     톨레프슨: 장갑 끼고, 품목마다 새 봉투를 씁니다. 봉투마다 번호와 시간을 기록지에 잉크로 적고요. 카메라가 돌아가는 동안에요.
 
 095. TESS: Which item is one?
@@ -305,7 +305,7 @@
 097. DECLAN: Mister Baird, you're in a federal record now.
     데클런: 베어드 씨, 이제 연방 기록에 남으셨어요.
 
-098. MANAGER: She'd ask whether there's a copy for the file.
+098. MANAGER: My mother would ask whether there's a copy for the file.
     매니저: 어머니는 보관용 사본이 있냐고 물으실 거예요.
 
 099. TESS: There's a receipt for you before the end of the day, and it lists every item by number. Please read it before you sign the receipt.
@@ -314,14 +314,14 @@
 100. MANAGER: Then I'll read it twice and have the lawyer read it again.
     매니저: 그럼 두 번 읽고 변호사한테 또 읽힐게요.
 
-101. TOLLEFSON: Items two through five are the napkins and the program and one empty water glass from the shelf under the lectern.
+101. TOLLEFSON: Items two through five are the two napkins, the program, and one empty water glass from the shelf under the lectern.
     톨레프슨: 2번부터 5번은 냅킨들과 식순표, 그리고 연단 아래 선반의 빈 물잔 하나입니다.
 
 102. TESS: Take the glass too, and let the lab tell us it's useless. I'd rather explain a useless glass than a missing one.
     테스: 물잔도 가져가요. 쓸모없다는 건 연구소가 말해 주겠죠. 없어진 잔보다 쓸모없는 잔을 설명하는 게 나아요.
 
-103. TOLLEFSON: Sealed, initialed, and the whole bag goes in the case in my hand, and the case does not leave my hand until Quantico.
-    톨레프슨: 봉인하고 이니셜 적었습니다. 봉투 전체는 제 손의 가방에 들어가고, 이 가방은 콴티코까지 제 손을 떠나지 않습니다.
+103. TOLLEFSON: Everything is sealed and initialed, and it all goes in this case. The case doesn't leave my hand until Quantico.
+    톨레프슨: 전부 봉인하고 이니셜 적어서 이 가방에 넣습니다. 이 가방은 콴티코까지 제 손을 떠나지 않습니다.
 
 104. DECLAN: Not even for lunch. I remember the bratwurst speech from February.
     데클런: 점심 때문에도 안 떠나죠. 2월의 브랫부어스트 연설 기억해요.
@@ -347,8 +347,8 @@
 111. OWEN: Can everybody hear me? It's seven ten here, and I'm in my car.
     오언: 다들 들려요? 여긴 7시 10분이고 저는 차 안이에요.
 
-112. TESS: We can hear you, Owen, and you're the only person who ever says why.
-    테스: 들려, 오언. 이유까지 말하는 사람은 너뿐이야.
+112. TESS: We can hear you, Owen, and you're the only one who always tells us the time and the place.
+    테스: 들려, 오언. 시간이랑 장소까지 꼬박꼬박 말해 주는 사람은 너뿐이야.
 
 113. OWEN: Lena, you owe us a word, and you've owed one since April.
     오언: 레나, 단어 하나 빚졌어요. 4월부터 빚지고 있잖아요.
@@ -368,16 +368,16 @@
 118. OWEN: So the lab finds a crowd, and a crowd isn't an answer. How do they separate one person out of a crowd?
     오언: 그럼 연구소가 군중을 찾아내겠네요. 군중은 답이 아니잖아요. 거기서 한 사람을 어떻게 가려내죠?
 
-119. DECLAN: They don't ask me that, kid, but the honest version is that they may not, and we should say so out loud before anybody else does.
+119. DECLAN: Nobody asks me that, kid, but the honest answer is that they may not be able to, and we should say so out loud before anybody else does.
     데클런: 그건 나한테 묻는 질문은 아니야, 꼬마. 그래도 솔직히 말하면 못 가려낼 수도 있어. 남들이 말하기 전에 우리가 먼저 말해야지.
 
-120. TESS: That's exactly why I'm not calling anyone tonight. The lab will tell the judge what they can read and what they can't, and then we'll know what we have.
-    테스: 바로 그래서 오늘 밤엔 아무한테도 전화 안 해. 연구소가 판사한테 읽을 수 있는 것과 없는 것을 말해 줄 거고, 그다음에야 우리가 뭘 가졌는지 알게 되겠지.
+120. TESS: That's why I'm not calling anyone tonight. The lab will tell the judge what they can read and what they can't, and then we'll know what we have.
+    테스: 그래서 오늘 밤엔 아무한테도 전화 안 해. 연구소가 판사한테 읽을 수 있는 것과 없는 것을 말해 줄 거고, 그다음에야 우리가 뭘 가졌는지 알게 되겠지.
 
 121. LENA: And even in the best case, Tess, it only tells us something about one man's family, and it tells us nothing at all about what that man has actually done.
     레나: 그리고 최선의 경우라도요, 테스, 그건 한 사람의 가족에 대해 뭔가를 말해 줄 뿐이에요. 그 사람이 실제로 무슨 일을 했는지는 전혀 말해 주지 않고요.
 
-122. DECLAN: Which is why it is not conclusive, and I want that sentence written down today, in my own handwriting, with today's date on it.
+122. DECLAN: Which is why it isn't conclusive, and I want that sentence written down today, in my own handwriting, with today's date on it.
     데클런: 그래서 이건 결정적이지 않아요. 그 문장을 오늘, 내 글씨로, 오늘 날짜를 달아서 적어 두고 싶어요.
 
 123. OWEN: Why today? Nothing has come back yet, and nobody has accused us of anything.

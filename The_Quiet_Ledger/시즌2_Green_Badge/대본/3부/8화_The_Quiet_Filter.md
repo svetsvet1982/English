@@ -98,7 +98,7 @@
 028. DECLAN: How many rows are on the list tonight?
     데클런: 오늘 밤 목록엔 몇 줄 있어?
 
-029. OWEN: There are two hundred and eighty-nine, the same as in March. Nobody has added or deleted anything since the night of the twenty-three.
+029. OWEN: There are two hundred and eighty-nine, the same as in March. Nobody has added or deleted anything since the night the twenty-three disappeared.
     오언: 289줄이요. 3월이랑 같아요. 23곳 지워진 그날 밤 이후로 아무도 더하거나 지우지 않았어요.
 
 030. TESS: Can you see the history, meaning who made each change and when?
@@ -206,8 +206,8 @@
 064. TESS: How many people work on that floor?
     테스: 그 층에서 일하는 사람이 몇 명이야?
 
-065. DECLAN: Maybe forty people, give or take. I've played softball with half of them, and I've borrowed a stapler from the other half.
-    데클런: 마흔 명쯤, 많거나 적거나. 절반이랑은 소프트볼을 했고, 나머지 절반한테선 스테이플러를 빌렸지.
+065. DECLAN: Maybe forty people, give or take. I've shared birthday cake with half of them, and I've borrowed a stapler from the other half.
+    데클런: 마흔 명쯤, 많거나 적거나. 절반이랑은 생일 케이크를 나눠 먹었고, 나머지 절반한테선 스테이플러를 빌렸지.
 
 066. TESS: You're doing the thing again, where you make a joke right when it starts to hurt.
     테스: 또 그런다. 아파지기 시작하면 딱 농담하는 거.
@@ -242,7 +242,7 @@
 076. DECLAN: A background check, so they're the people who call your old landlord and ask whether you paid the rent on time.
     데클런: 신원 조사라. 그러니까 옛날 집주인한테 전화해서 월세 제때 냈냐고 묻는 사람들이네.
 
-077. OWEN: Exactly, and I found my own file first, because I was curious. They finished me in four days, and they called my mom in Duluth.
+077. OWEN: Right, and I found my own file first, because I was curious. They finished me in four days, and they called my mom in Duluth.
     오언: 맞아요. 궁금해서 제 파일부터 찾아봤어요. 저는 나흘 만에 끝냈더라고요. 덜루스에 있는 우리 엄마한테도 전화했고요.
 
 078. TESS: What did your mother tell them?

@@ -23,8 +23,8 @@
 003. LENA: Lightning doesn't usually strike a man who's been in a cell since February. He's had six months to practice his face.
     레나: 2월부터 감방에 있던 사람한테 벼락은 잘 안 쳐요. 표정 연습할 시간이 여섯 달이나 있었으니까.
 
-004. DECLAN: Then we're even on bad coffee. What's Lee's mood this morning?
-    데클런: 그럼 맛없는 커피로는 우리랑 비겼네요. 오늘 아침 리 검사 기분은 어때요?
+004. DECLAN: Then we're even. I've had six months of FBI coffee to practice mine. What's Lee's mood this morning?
+    데클런: 그럼 비겼네요. 난 FBI 커피 마시면서 여섯 달 동안 내 표정을 연습했거든요. 오늘 아침 리 검사 기분은 어때요?
 
 005. LEE: Lee's mood is careful, Mister Walsh, and he'd like both of you to be careful too. Come into my office for five minutes before they bring him up.
     리 검사: 리 검사 기분은 신중합니다, 월시 씨. 두 분도 신중하셨으면 하고요. 그 사람 올라오기 전에 5분만 제 사무실로 오시죠.
@@ -152,8 +152,8 @@
 046. HOLLIS: He never spoke at all. He never climbed either, which is how I knew he wasn't there for his health.
     홀리스: 말은 한마디도 안 했어. 벽도 안 탔고. 그래서 건강 때문에 온 게 아니라는 걸 알았지.
 
-047. DECLAN: Pays for a climbing gym and never climbs. That's an expensive bench.
-    데클런: 암벽장 회비 내고 벽은 안 탄다. 아주 비싼 벤치네요.
+047. DECLAN: He pays for a climbing gym and never climbs. That's an expensive bench.
+    데클런: 암벽장 회비는 내면서 벽은 안 탄다. 아주 비싼 벤치네요.
 
 048. HOLLIS: You'd be surprised how much people pay for a quiet place to sit, accountant. You should see what Sentinel charges for one.
     홀리스: 사람들이 조용히 앉을 자리에 얼마나 내는지 알면 놀랄걸, 회계사 양반. 센티널이 그걸로 얼마 받는지 봐야 돼.
@@ -194,8 +194,8 @@
 060. DECLAN: That's funny, because Brightwell also paid eighty-three remote workers every two weeks. The same eighty-three names that were on Bonnie's labels.
     데클런: 재밌네요. 브라이트웰은 원격 직원 83명한테도 2주마다 돈을 줬거든요. 보니 이름표에 있던 그 83명이요.
 
-061. LENA: So the same company paid the ghosts and the man counting them, very efficiently.
-    레나: 그러니까 같은 회사가 유령들한테도, 유령 센 사람한테도 돈을 줬네요. 아주 효율적으로.
+061. LENA: So one company paid both the ghosts and the man who counted them. That's efficient.
+    레나: 그러니까 한 회사가 유령들한테도, 유령 센 사람한테도 돈을 줬네요. 효율적이기도 하지.
 
 062. HOLLIS: Efficient people are just lazy people with good spreadsheets. Somebody didn't want to open a second account.
     홀리스: 효율적인 사람은 스프레드시트 잘 쓰는 게으른 사람일 뿐이야. 누가 계좌 하나 더 만들기 싫었던 거지.

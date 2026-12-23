@@ -70,7 +70,7 @@
 019. DECLAN: Forty-two years on one page, from 1988 to this week. Everything we found since March, in the order it happened, not in the order we found it.
     데클런: 한 장에 42년이야. 1988년부터 이번 주까지. 3월부터 찾은 걸 전부, 찾은 순서가 아니라 일어난 순서대로.
 
-020. TESS: Good morning, everybody, and Owen, the door, please, and then the blinds.
+020. TESS: Good morning, everybody. Owen, the door, please, and then the blinds.
     테스: 다들 좋은 아침. 오언, 문 좀 닫아 줘. 그다음에 블라인드도.
 
 021. OWEN: The door's closed, the blinds are down, and my phone is in the drawer with Lena's.

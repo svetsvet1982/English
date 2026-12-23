@@ -17,7 +17,7 @@
 001. NINA: It's five-forty in the morning, and whoever this is, somebody better be dead.
     니나: 새벽 5시 40분이에요. 누군지 몰라도 누구 죽은 거 아니면 각오해요.
 
-002. DECLAN: Nobody's dead, so you can relax, because it's just Declan Walsh.
+002. DECLAN: Nobody's dead, so you can relax. It's just me, Declan Walsh.
     데클런: 아무도 안 죽었으니까 진정해요. 데클런 월시예요.
 
 003. NINA: You mean the retired guy who doesn't take homework from strangers?
@@ -26,7 +26,7 @@
 004. DECLAN: That's the one, and I'm calling because I read your folder.
     데클런: 네, 그 사람이요. 폴더 읽어서 전화한 거예요.
 
-005. NINA: You told me you were throwing it away, and actually you said it twice.
+005. NINA: You told me you were throwing it away. Actually, you said it twice.
     니나: 버린다고 했잖아요. 사실 두 번이나 그랬고요.
 
 006. DECLAN: I say a lot of things, like that I'd be in bed by eleven. Right now my kitchen table looks like a tax office exploded on it.
@@ -59,7 +59,7 @@
 015. NINA: I'll bring whatever's open on a Sunday, but I'm not making any promises about the taste.
     니나: 일요일에 문 연 데서 아무거나 사 갈게요. 근데 맛은 장담 못 해요.
 
-016. NINA: These are two large coffees from the only place open on a Sunday morning, and I don't want to hear one word about the price.
+016. NINA: I got two large coffees from the only place open on a Sunday morning, and I don't want to hear one word about the price.
     니나: 일요일 아침에 문 연 유일한 데서 산 라지 커피 두 잔이에요. 가격 얘기는 한 마디도 듣기 싫어요.
 
 017. DECLAN: Eight dollars, and they wrote the price right on the cup, like they're proud of it.
@@ -71,7 +71,7 @@
 019. DECLAN: Sit down, but move the dentist first, because he's on the chair.
     데클런: 앉아요. 근데 치과의사부터 치워요. 의자 위에 있으니까.
 
-020. NINA: The dentist turns out to be a binder, I see.
+020. NINA: So the dentist is a binder, I see.
     니나: 보니까 치과의사가 바인더네요.
 
 021. DECLAN: The dentist is three binders. Before I show you anything, you need to understand how this kind of money moves, because otherwise you'll write something wrong and get sued.
@@ -155,7 +155,7 @@
 047. DECLAN: It's a mailman with a very big building, because some of these agents handle hundreds of companies from one front desk. You rent a box, you get an address, and you never have to show your face.
     데클런: 건물이 아주 큰 우편배달부죠. 어떤 대리인은 안내 데스크 하나로 회사 수백 개를 관리하거든요. 우편함 빌리면 주소가 생기고, 얼굴은 평생 안 보여도 돼요.
 
-048. NINA: So our three whales probably aren't people at all, and they're really companies.
+048. NINA: So our three whales probably aren't people at all. They're companies.
     니나: 그럼 우리 큰손 셋은 아마 사람이 아니라 사실은 회사겠네요.
 
 049. DECLAN: They're almost certainly LLCs, which means shell companies. A shell company exists on paper and nowhere else, so it has no employees and no office, just a name, a bank account, and a mailbox.
@@ -221,7 +221,7 @@
 069. DECLAN: It was twelve-fifteen, with a pencil. My kid read your note out loud at my dinner table, so thanks a lot for that.
     데클런: 12시 15분, 연필로요. 우리 딸이 그 쪽지를 저녁 식탁에서 소리 내서 읽었어요. 정말 고맙네요.
 
-070. NINA: I'm really sorry, because I didn't think your daughter would be the one to see it.
+070. NINA: I'm really sorry. I never thought your daughter would be the one to see it.
     니나: 진짜 미안해요. 따님이 그걸 보게 될 줄은 몰랐어요.
 
 071. DECLAN: So who told you I'd read it with a pencil? That's not in any file, and it's something you only know if you've sat next to me for a long time.
@@ -272,7 +272,7 @@
 086. MO: Look who's back, and he brought the reporter. Declan, you know she's the one who left the trash you were supposed to throw away?
     모: 누가 왔나 봐라. 기자까지 데리고 왔네. 데클런, 너 버리기로 한 그 쓰레기 두고 간 사람이 이 아가씨인 건 알지?
 
-087. DECLAN: I'm aware, Mo, so just bring us two coffees, and she's paying.
+087. DECLAN: I'm aware, Mo. Just bring us two coffees, and she's paying.
     데클런: 알아, 모. 커피 두 잔만 줘. 이 사람이 낼 거야.
 
 088. MO: She's paying now? What happened to "I don't take homework from strangers"?
@@ -311,8 +311,8 @@
 099. DECLAN: That's me, all right. Brennan Stokes filed an LD-1 for Americans for Open Markets in August of 2025, and Lydia Farr signed it.
     데클런: 그래요, 나죠. 브레넌 스톡스가 2025년 8월에 AOM 건으로 LD-1을 냈는데, 리디아 파가 서명했어요.
 
-100. NINA: Lydia Farr signed for her own nonprofit, and of course she did.
-    니나: 리디아 파가 자기 단체 건에 서명했다니, 당연히 그랬겠죠.
+100. NINA: Of course Lydia Farr signed for her own nonprofit.
+    니나: 니나: 리디아 파가 자기 단체 건에 직접 서명했군요. 당연하죠.
 
 101. DECLAN: And the LD-2s say they've lobbied the Senate Banking Committee on "digital asset market structure," which means the big crypto bill, every quarter since.
     데클런: 그리고 LD-2에는 그 뒤로 분기마다 상원 은행위원회에 '디지털 자산 시장 구조' 건으로 로비했다고 나와요. 그 큰 크립토 법안 말이에요.
@@ -320,7 +320,7 @@
 102. NINA: Everybody in town is lobbying on that bill, and half this bar is probably lobbying on it right now.
     니나: 이 동네 사람 전부 그 법안 로비하잖아요. 지금 이 바에 있는 사람 절반도 아마 그 법안 로비 중일걸요.
 
-103. DECLAN: Which makes it a great place to hide. But that's not the good part, because the good part is line thirteen.
+103. DECLAN: Which makes it a great place to hide. But that's not the good part. The good part is line thirteen.
     데클런: 그러니까 숨기 딱 좋은 데죠. 근데 그게 재밌는 부분이 아니에요. 재밌는 건 13번 항목이거든요.
 
 104. NINA: Okay, so what's on line thirteen that's so good?
@@ -386,7 +386,7 @@
 124. NINA: So on paper, nobody in the world owns thirty-four million dollars.
     니나: 그럼 서류상으론 이 세상 누구도 3,400만 달러 주인이 아니네요.
 
-125. DECLAN: That's true on paper. But here's the part that kept me up, which is that all three companies were formed on the same day, in June of 2025.
+125. DECLAN: That's true on paper. But here's the part that kept me up: all three companies were formed on the same day, in June of 2025.
     데클런: 서류상으론 그렇죠. 근데 날 잠 못 자게 한 부분은 이거예요. 회사 세 개가 전부 2025년 6월 같은 날 설립됐어요.
 
 126. NINA: They were formed in June, and AOM was founded in July.

@@ -47,7 +47,7 @@
 011. FRANKIE: Gene, you're on speaker, because my little brother's here, the accountant I told you about.
     프랭키: 진, 스피커로 해 놨어. 내가 말한 그 회계사 동생이 여기 있거든.
 
-012. GENE: The divorce guy. Evening, Declan, and Frankie says you're chasing a husband who hid his money in a Virginia company.
+012. GENE: The divorce guy. Evening, Declan. Frankie says you're chasing a husband who hid his money in a Virginia company.
     진: 그 이혼 전문. 안녕하쇼, 데클런. 프랭키 말로는 버지니아 회사에 돈 숨긴 남편을 쫓고 있다면서.
 
 013. DECLAN: That's right, and good evening, Sergeant. Thanks for taking the time to do this.
@@ -71,8 +71,8 @@
 019. FRANKIE: Lisle, like the name on the door at Haverford and Lisle.
     프랭키: 라일이면, 해버퍼드 앤드 라일 문패에 있던 그 이름이네.
 
-020. GENE: Haverford is dead, because Thomas Haverford died in 2011. Peter Lisle kept the name on the door, the way some lawyers do, and he's the only attorney there now.
-    진: 해버퍼드는 죽었어요. 토머스 해버퍼드가 2011년에 사망했거든. 피터 라일이 변호사들이 가끔 그러듯 문패에 이름을 그대로 뒀고, 지금은 라일 혼자 변호사예요.
+020. GENE: There's no Haverford anymore, because Thomas Haverford died in 2011. Peter Lisle kept the name on the door, the way some lawyers do, and he's the only attorney there now.
+    진: 해버퍼드는 이제 없어요. 토머스 해버퍼드가 2011년에 사망했거든. 피터 라일이 변호사들이 가끔 그러듯 문패에 이름을 그대로 뒀고, 지금은 라일 혼자 변호사예요.
 
 021. FRANKIE: Okay, smart one, you've got that face. What's a PLLC, because it says PLLC on the papers?
     프랭키: 좋아, 똑똑이. 너 그 표정 나왔다. PLLC가 뭐야? 서류에 PLLC라고 돼 있던데.
@@ -110,7 +110,7 @@
 032. DECLAN: And what did the receptionist tell you when you asked?
     데클런: 그래서 물어보니까 접수원이 뭐래요?
 
-033. GENE: "Mr. Lisle only takes new clients by referral." That means that unless somebody important sends you, you don't get past the waiting room.
+033. GENE: "Mister Lisle only takes new clients by referral." That means that unless somebody important sends you, you don't get past the waiting room.
     진: "라일 변호사님은 소개로만 새 고객을 받으십니다." 다시 말해 높은 분이 보내 주지 않으면 대기실 너머로는 못 간다는 거지.
 
 034. FRANKIE: So you ended up sitting in the waiting room.
@@ -137,7 +137,7 @@
 041. GENE: In a lawyer's waiting room, with the receptionist watching me? No, Frankie, because I'm from Virginia, not from the moon.
     진: 변호사 대기실에서? 접수원이 보고 있는데? 아니지, 프랭키. 난 버지니아 출신이지, 달나라 출신이 아니야.
 
-042. DECLAN: That's fine, Gene, because you've already done more than enough, and I mean that seriously.
+042. DECLAN: That's fine, Gene. You've already done more than enough, and I mean that.
     데클런: 괜찮아요, 진. 이미 충분히 넘치게 해 주셨어요. 진심으로요.
 
 043. GENE: One more thing, since you're the money guy: Lisle's name shows up on the formation papers too, so he didn't just hold the mailbox, he built the company.
@@ -194,13 +194,13 @@
 060. FRANKIE: Just do the search, wise guy, and leave my marriage out of it.
     프랭키: 검색이나 해, 잘난 척은. 내 결혼 얘긴 빼고.
 
-061. LIAM: Okay, there's a lot about a law firm under Lisle, Richmond, but here are the wedding announcements. There are three hits: one in 1991, which I think is his own wedding, one in 1987 for some cousin, and one from June 1989.
+061. LIAM: Okay, searching Lisle and Richmond gets a ton of law firm stuff, but here are the wedding announcements. Three hits: one in 1991, which I think is his own wedding, one in 1987 for some cousin, and one from June 1989.
     리엄: 오케이, 라일, 리치먼드로 치니까 법률 사무소 얘기가 엄청 많은데, 여기 결혼 소식이 있네. 세 건이야. 1991년은 본인 결혼 같고, 1987년은 무슨 사촌, 그리고 1989년 6월 거 하나.
 
 062. DECLAN: Read me the one from 1989, slowly.
     데클런: 1989년 거 읽어 줘. 천천히.
 
-063. LIAM: It's a scan, so the print's kind of blurry. "Miss Eleanor"—I can't read her last name, because there's a coffee stain or something—"was married Saturday to Mr. Howard Pruitt."
+063. LIAM: It's a scan, so the print's kind of blurry. "Miss Eleanor"—I can't read her last name, because there's a coffee stain or something—"was married Saturday to Mister Howard Pruitt."
     리엄: 스캔본이라 글씨가 좀 흐려. "엘리너 양이"—성은 못 읽겠다, 커피 자국 같은 게 있어서—"토요일, 하워드 프루잇 씨와 결혼했다."
 
 064. FRANKIE: Keep going.
@@ -212,7 +212,7 @@
 066. DECLAN: That's exactly how vague it's supposed to be, so please keep reading.
     데클런: 딱 그만큼 애매해야 하는 거야. 그러니까 계속 읽어 줘, 부탁이야.
 
-067. LIAM: "The best man was Mr. Peter Lisle of Richmond, who roomed with the bridegroom at Yale." Wait, Uncle Dec, Pruitt, isn't that—
+067. LIAM: "The best man was Mister Peter Lisle of Richmond, who roomed with the bridegroom at Yale." Wait, Uncle Dec, Pruitt, isn't that—
     리엄: "들러리는 리치먼드의 피터 라일 씨로, 예일 시절 신랑의 룸메이트였다." 잠깐, 데크 삼촌, 프루잇이면 그거 혹시—
 
 068. FRANKIE: Liam, I want you to save it, print it, and close the laptop.
@@ -227,13 +227,13 @@
 071. LIAM: Is he a bad guy, and are you in trouble? Dad, is Uncle Dec in trouble?
     리엄: 그 아저씨 나쁜 사람이야? 삼촌 곤란한 상황이야? 아빠, 삼촌 곤란한 거야?
 
-072. FRANKIE: Your uncle is doing a divorce case, and you helped him find an old newspaper, which is all that happened tonight. Here's twenty bucks, so get a pizza on the way back to your dorm.
+072. FRANKIE: Your uncle is doing a divorce case, and you helped him find an old newspaper. That's all that happened tonight. Here's twenty bucks, so get a pizza on the way back to your dorm.
     프랭키: 삼촌은 이혼 사건 하는 거고, 넌 옛날 신문 찾는 거 도와줬어. 오늘 밤 있었던 일은 그게 다야. 여기 20달러. 기숙사 가는 길에 피자 사 먹어.
 
 073. LIAM: Twenty bucks doesn't buy a pizza anymore, Dad, but fine, I didn't see anything. In this family nobody ever sees anything, and I learned that from Grandma.
     리엄: 요즘 20달러로 피자 못 사, 아빠. 근데 알았어, 난 아무것도 못 봤어. 우리 집에선 아무도 아무것도 안 보잖아. 할머니한테 배웠지.
 
-074. DECLAN: Thank you, Liam, because you did good work tonight, and I mean real work.
+074. DECLAN: Thank you, Liam. You did good work tonight, and I mean real work.
     데클런: 고맙다, 리엄. 오늘 일 잘했어. 진짜 일 말이야.
 
 075. LIAM: Then tell Grandma that, and tell her that history is actually useful.
@@ -272,7 +272,7 @@
 086. FRANKIE: That's low tide, fried clams and jet fuel, the perfume of Southie. Here, I got you a hot dog with mustard and no ketchup, because you're not an animal.
     프랭키: 썰물, 조개튀김, 제트 연료. 사우디의 향수지. 자, 핫도그 사 왔다. 머스터드만 뿌리고 케첩은 안 뿌렸어. 넌 짐승이 아니니까.
 
-087. DECLAN: Dad used to say ketchup on a hot dog was a sin, and although it wasn't a big one, you'd still have to mention it at confession.
+087. DECLAN: Dad used to say ketchup on a hot dog was a sin. Not a big one, but you'd still have to mention it at confession.
     데클런: 아빠가 핫도그에 케첩 뿌리는 건 죄라고 했었지. 큰 죄는 아니지만, 고해성사 땐 말해야 하는 정도.
 
 088. FRANKIE: He drove a bus on Dot Ave for thirty years and never once got a ticket. He said a bus driver sees everything and says nothing, like a priest with a steering wheel.
@@ -287,7 +287,7 @@
 091. DECLAN: He did it because he was broke, Frankie. I did the math when I was nine, and two hot dogs cost the same as one bus fare home.
     데클런: 돈이 없어서였어, 형. 나 아홉 살 때 계산해 봤는데, 핫도그 두 개면 집에 가는 버스비 하나였어.
 
-092. FRANKIE: Of course you did the math when you were nine years old. Look, here comes one, because they come in low over the harbor this time of day.
+092. FRANKIE: Of course you did the math when you were nine years old. Look, here comes one. They come in low over the harbor this time of day.
     프랭키: 당연히 아홉 살 때 계산했겠지. 저기 봐, 하나 온다. 이 시간엔 항구 위로 낮게 들어와.
 
 093. DECLAN: Wait for the plane.
@@ -296,8 +296,8 @@
 094. FRANKIE: What?
     프랭키: 뭐?
 
-095. DECLAN: It's nothing, just something a friend says. In D.C. there's a park at the end of the runway, and when the planes go over, nobody can hear you.
-    데클런: 아무것도 아니야. 친구가 하는 말이야. D.C.에 활주로 끝에 공원이 있는데, 비행기 지나갈 땐 아무도 우리 말을 못 들어.
+095. DECLAN: It's nothing, just something a friend says. In Washington there's a park at the end of the runway, and when the planes go over, nobody can hear you.
+    데클런: 아무것도 아니야. 친구가 하는 말이야. 워싱턴에 활주로 끝에 공원이 있는데, 비행기 지나갈 땐 아무도 우리 말을 못 들어.
 
 096. FRANKIE: You mean the friend inside, the one you won't name.
     프랭키: 안에 있다는 그 친구 말이구나. 이름 안 말해 준다는.
@@ -311,7 +311,7 @@
 099. DECLAN: I could swim fine, but I just couldn't swim in jeans.
     데클런: 수영은 잘했어. 청바지 입고 못 했을 뿐이지.
 
-100. FRANKIE: That's you, Declan, and that's your whole life, because you jump first and you do the math in the water.
+100. FRANKIE: That's you, Declan. That's your whole life: you jump first and do the math in the water.
     프랭키: 그게 너야, 데클런. 네 인생 전체가 그래. 먼저 뛰어내리고, 계산은 물속에서 하잖아.
 
 101. DECLAN: Not always, because in 2016 I didn't jump. I had a doubt about something important, and I wrote it down and then let it go, because Howard told me to be patient.
@@ -371,7 +371,7 @@
 119. DECLAN: I'd do it in jeans, and I'd still drown in jeans.
     데클런: 청바지 입고 뛰겠지. 그럼 여전히 빠져 죽을걸.
 
-120. FRANKIE: Then I'll still come in after you. Hold on, that's my phone, and it's Gene again, which is twice in two days, and that's not like him.
+120. FRANKIE: Then I'll still come in after you. Hold on, that's my phone. It's Gene again, twice in two days, and that's not like him.
     프랭키: 그럼 난 여전히 건지러 들어가야지. 잠깐, 전화 왔다. 또 진이네. 이틀에 두 번인데, 걔답지 않아.
 
 121. FRANKIE: Gene, what's up? Don't tell me you want floor seats now.
@@ -404,7 +404,7 @@
 130. GENE: And they did it in less than a day, Frankie, which a private citizen can't do, not that fast. Whoever it was knows somebody who can.
     진: 그것도 하루도 안 돼서, 프랭키. 민간인은 그렇게 빨리 못 해. 누군지 몰라도, 그게 가능한 사람을 알고 있는 거야.
 
-131. FRANKIE: Gene, I'm sorry, because I owe you a lot more than a Celtics game now.
+131. FRANKIE: Gene, I'm sorry. I owe you a lot more than a Celtics game now.
     프랭키: 진, 미안하다. 이제 셀틱스 경기 하나로는 안 되겠다.
 
 132. GENE: Yeah, you do. Tell your brother this isn't a divorce, because I don't know what it is, but it's not a divorce, so watch yourselves up there.

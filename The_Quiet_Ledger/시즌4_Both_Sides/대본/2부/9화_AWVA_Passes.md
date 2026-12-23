@@ -125,8 +125,8 @@
 037. LENA: Your phone's buzzing again, Declan.
     레나: 휴대폰 또 울려요, 데클런.
 
-038. DECLAN: It's Frankie. They put him on a detail at City Hall Plaza because of the vote. It's his first day back on the street since March, and he's sending me pictures of his own helmet.
-    데클런: 프랭키예요. 표결 때문에 시청 광장 근무에 배치됐대요. 3월 이후로 거리에 다시 나가는 첫날인데, 자기 헬멧 사진을 계속 보내요.
+038. DECLAN: It's Frankie. They put him on a detail at City Hall Plaza because of the vote. It's his first time back on that plaza since March, and he's sending me pictures of his own helmet.
+    데클런: 프랭키예요. 표결 때문에 시청 광장 근무에 배치됐대요. 3월 이후로 그 광장에 다시 서는 건 처음인데, 자기 헬멧 사진을 계속 보내요.
 
 039. TESS: Tell him to keep it on, and tell him the whole room said so.
     테스: 꼭 쓰고 있으라고 해. 이 방 사람들 전부가 그랬다고 전해.

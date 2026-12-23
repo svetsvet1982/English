@@ -14,11 +14,11 @@
 
 ## 대본
 
-001. OWEN: You're early, and you brought Dunkin', so either it's good news or you didn't sleep.
-    오언: 일찍 오셨네요. 던킨도 사 오시고요. 좋은 소식이거나 못 주무셨거나네요.
+001. OWEN: You're early, and you brought Dunkin', so either it's good news or it was a very long night.
+    오언: 일찍 오셨네요. 던킨도 사 오시고요. 좋은 소식이거나, 아주 긴 밤이었거나네요.
 
-002. DECLAN: I didn't sleep, kid, and neither did you, because you're wearing yesterday's shirt.
-    데클런: 못 잤어, 녀석. 너도 못 잤고. 어제 입은 셔츠 그대로잖아.
+002. DECLAN: It was a long night, kid, and yours was too, because you're wearing yesterday's shirt.
+    데클런: 긴 밤이었지, 녀석. 너도 그랬고. 어제 입은 셔츠 그대로잖아.
 
 003. OWEN: I went home at two, took a shower, and came back at five. Grace says the Luxembourg package is on her desk.
     오언: 2시에 집에 가서 샤워하고 5시에 돌아왔어요. 그레이스 말로는 룩셈부르크 서류가 책상에 와 있대요.
@@ -173,8 +173,8 @@
 053. TESS: And Saltmarsh gets a distribution every quarter, according to page ninety-two. That's Clearline's profit, coming home to Celeste through Luxembourg.
     테스: 92쪽을 보면 Saltmarsh는 분기마다 배당을 받아. Clearline 이익이 룩셈부르크를 거쳐 셀레스트한테 돌아오는 거지.
 
-054. DECLAN: That's motive, Tess, but now we need proof of hands. Owen, put your left column on the screen.
-    데클런: 그건 동기야, 테스. 이제 손을 증명해야 해. 오언, 왼쪽 칸 화면에 띄워.
+054. DECLAN: That's motive, Tess, but we still need to prove whose hands did it. Owen, put your left column on the screen.
+    데클런: 그건 동기야, 테스. 이제 누구 손이 한 건지 증명해야 해. 오언, 왼쪽 칸 화면에 띄워.
 
 055. OWEN: This is every alert the filter closed, nearly nine thousand lines. The total is a little over four hundred and twelve million dollars.
     오언: 필터가 닫은 경보 전부예요. 9천 줄 가까이 돼요. 합계는 4억 1,200만 달러가 조금 넘고요.
@@ -188,7 +188,7 @@
 058. OWEN: So I match each line on the left with an entry on the right.
     오언: 그러니까 왼쪽 줄 하나하나를 오른쪽 항목이랑 짝지으면 되는 거죠.
 
-059. DECLAN: Exactly, and then you add up everything you matched on the right and subtract it from the left. Accountants call that reconciling.
+059. DECLAN: Right, and then you add up everything you matched on the right and subtract it from the left. Accountants call that reconciling.
     데클런: 맞아. 그다음 오른쪽에서 짝지은 걸 전부 더해서 왼쪽에서 빼. 회계사들은 그걸 대사, 맞춰 보기라고 해.
 
 060. TESS: Like checking your bank statement against your checkbook at the kitchen table?
@@ -257,13 +257,13 @@
 081. GRACE: So the books matched because someone made them match.
     그레이스: 그러니까 누가 맞췄기 때문에 장부가 맞은 거군요.
 
-082. DECLAN: That's exactly what it means. Real money is messy, Grace, and only a person is that tidy. A zero this clean means somebody sat down with both columns and made them agree.
-    데클런: 바로 그 뜻이에요. 진짜 돈은 지저분해요, 그레이스. 그렇게 깔끔한 건 사람뿐이에요. 이렇게 깨끗한 0은 누가 두 칸을 다 펴 놓고 앉아서 일치시켰다는 뜻이에요.
+082. DECLAN: That's what it means. Real money is messy, Grace, and only a person is that tidy. A zero this clean means somebody sat down with both columns and made them agree.
+    데클런: 그런 뜻이에요. 진짜 돈은 지저분해요, 그레이스. 그렇게 깔끔한 건 사람뿐이에요. 이렇게 깨끗한 0은 누가 두 칸을 다 펴 놓고 앉아서 일치시켰다는 뜻이에요.
 
 083. OWEN: So the filter wasn't a list of false positives at all. It was Moselle's bank statement, written backwards.
     오언: 그럼 필터는 오탐 목록이 전혀 아니었네요. Moselle 은행 명세서를 거꾸로 베낀 거였어요.
 
-084. DECLAN: That's better than mine, kid. The filter hid every Moselle dollar, and it hid nothing else, not even by accident.
+084. DECLAN: That's a better way to put it than mine, kid. The filter hid every Moselle dollar, and it hid nothing else, not even by accident.
     데클런: 내 말보다 낫네, 녀석. 필터는 Moselle 돈은 한 푼도 빠짐없이 숨겼고, 그 밖의 건 하나도 안 숨겼어. 실수로라도.
 
 085. GRACE: Let me argue the other side. Couldn't it be a coincidence?
@@ -359,8 +359,8 @@
 115. DECLAN: She told you, kid, because she thinks I'm too old for orders. Are you watering that plant again?
     데클런: 너한테 한 말이야, 녀석. 난 명령 듣기엔 늙었다고 생각하거든. 그 화분에 또 물 주는 거야?
 
-116. OWEN: It's Thursday, so it's not the rules, but it had a big day. Can I ask you something before I go?
-    오언: 목요일이라 규칙엔 안 맞는데, 얘도 큰일 치른 날이라서요. 가기 전에 하나 여쭤봐도 돼요?
+116. OWEN: It's Thursday, so it's against the rules, but it had a big day. Can I ask you something before I go?
+    오언: 목요일이라 규칙 위반인데, 얘도 큰일 치른 날이라서요. 가기 전에 하나 여쭤봐도 돼요?
 
 117. DECLAN: Ask away, unless it's about my hair.
     데클런: 물어봐. 내 머리 얘기만 아니면.

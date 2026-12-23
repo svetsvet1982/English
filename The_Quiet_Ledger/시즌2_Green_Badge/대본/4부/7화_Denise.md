@@ -117,7 +117,7 @@
 034. DENISE: And the church volunteer at the detention center, I suppose Grace has that too.
     데니스: 그리고 구치소 교회 봉사자도, 그레이스가 그것도 알고 있겠지.
 
-035. DECLAN: She has that too. I'm not here to trap you, Denise, because the trap is already closed. I came because I wanted you to hear it in your own kitchen.
+035. DECLAN: She has that too. I'm not here to trap you, Denise. The trap is already closed. I came because I wanted you to hear it in your own kitchen.
     데클런: 그것도 알아. 널 함정에 빠뜨리러 온 게 아니야, 데니스. 함정은 이미 닫혔어. 네 부엌에서 듣게 해 주고 싶어서 온 거야.
 
 036. DENISE: That's kind of you, hon. It's exactly the kind of thing you do, and it's why I asked for you and not for anybody else.
@@ -138,7 +138,7 @@
 041. DECLAN: So you were the one in the chair by the window, with the fat binder.
     데클런: 그럼 창가 의자에 두꺼운 바인더 들고 앉아 있던 사람이 너였구나.
 
-042. DENISE: That was me, with the 2017 budget binder on my knees. I stayed until the end because I couldn't go home, hon, because home was a hospital in Ohio.
+042. DENISE: That was me, with the 2017 budget binder on my knees. I stayed until the end because I couldn't face going home, hon. Home was a hospital in Ohio.
     데니스: 그게 나야. 2017년 예산 바인더를 무릎에 올려놓고. 끝까지 남은 건 집에 갈 수가 없어서였어, 자기야. 집이 오하이오의 병원이었으니까.
 
 043. DECLAN: And he offered to pay for all of it, just like that?
@@ -216,7 +216,7 @@
 067. DECLAN: Did he tell you what he wanted it for?
     데클런: 그걸 어디에 쓰려는지 말했어?
 
-068. DENISE: He said he wanted to understand the new format before it came out. I didn't ask anything else, because I never asked Howard why about anything, and that was the deal, even if nobody ever said it.
+068. DENISE: He said he wanted to understand the new format before it came out. I didn't ask anything else. I never asked Howard why about anything, and that was the deal, even if nobody ever said it.
     데니스: 새 양식이 나오기 전에 이해해 두고 싶다고 했어. 더는 안 물었어. 난 하워드한테 뭐든 왜냐고 물어본 적이 없거든. 그게 거래였어. 아무도 입 밖에 낸 적은 없지만.
 
 069. DECLAN: He used your draft to forge a memo, and that memo is how I caught him.
@@ -399,8 +399,8 @@
 128. DENISE: I know he did. I read it, and I hated him for saying it first, because now it only sounds like something guilty people say.
     데니스: 알아. 읽었어. 그 사람이 먼저 그 말을 해서 미웠어. 이젠 그게 죄지은 사람들이나 하는 말처럼만 들리니까.
 
-129. DECLAN: Guilty people say it when they mean it, Denise, and Howard meant it too.
-    데클런: 죄지은 사람들도 진심일 때 그 말을 해, 데니스. 하워드도 진심이었어.
+129. DECLAN: Guilty people say it when they mean it, and Howard meant it too.
+    데클런: 죄지은 사람들도 진심일 때 그 말을 해. 하워드도 진심이었어.
 
 130. DENISE: I got a daughter who's alive. I'd do the hospital part again tomorrow, hon, and you can write that on whichever page you like.
     데니스: 난 살아 있는 딸을 얻었어. 병원비 일은 내일 다시 하라고 해도 할 거야, 자기야. 그건 어느 페이지에 적든 마음대로 해.
@@ -441,8 +441,8 @@
 142. DENISE: All right. I'll do it, hon. Tell Grace I'll come in on Monday, and tell her I'll bring my own lawyer and no muffins.
     데니스: 알았어. 할게, 자기야. 그레이스한테 월요일에 간다고 전해 줘. 내 변호사 데리고, 머핀은 안 가져간다고.
 
-143. DECLAN: Your phone's been buzzing on the counter, Denise. Go ahead and look at it.
-    데클런: 조리대에서 네 전화 계속 울려, 데니스. 봐도 돼.
+143. DECLAN: Your phone's been buzzing on the counter. Go ahead and look at it.
+    데클런: 조리대에서 네 전화 계속 울려. 봐도 돼.
 
 144. DENISE: It's her. She wants a drink on Tuesday at the hotel in Tysons, the usual place, and she wrote, "Just us girls."
     데니스: 그 여자야. 화요일에 타이슨스 호텔에서 한잔하재. 늘 가던 데서. 그리고 이렇게 썼네. "우리 여자 둘만."

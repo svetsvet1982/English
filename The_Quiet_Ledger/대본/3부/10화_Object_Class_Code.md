@@ -62,7 +62,7 @@
 016. DECLAN: Then I checked the seal at the top. They changed the design a few years ago, and this is the old one, which is right for 2016.
     데클런: 그다음엔 위쪽 인장을 봤어. 몇 년 전에 디자인이 바뀌었는데, 이건 옛날 거야. 2016년이면 그게 맞아.
 
-017. FRANKIE: So far it sounds pretty good, so what else have you got?
+017. FRANKIE: So far it sounds pretty good. What else have you got?
     프랭키: 지금까진 꽤 괜찮네. 또 뭐 있어?
 
 018. DECLAN: The date's written the way we wrote dates back then, with the day first. The routing numbers in the corner look right, and the signature looks like the ones I saw on a hundred memos.
@@ -89,8 +89,8 @@
 025. FRANKIE: That sounds like when I put in for overtime, because I need the case number, the date, and the hours, or the sergeant throws it back at me.
     프랭키: 내가 초과근무 신청할 때 같네. 사건 번호, 날짜, 시간을 다 적어야 돼. 안 그러면 반장이 도로 던져 버려.
 
-026. DECLAN: It's exactly like that. The first piece is the account, and the money Congress gives an agency is called an appropriation, so think of it as a big bucket with a name on it.
-    데클런: 딱 그거야. 첫 번째는 계정이야. 의회가 기관에 주는 돈을 '세출 예산'이라고 하는데, 이름표 붙은 큰 양동이라고 생각하면 돼.
+026. DECLAN: It's just like that. The first piece is the account, and the money Congress gives an agency is called an appropriation, so think of it as a big bucket with a name on it.
+    데클런: 바로 그런 거야. 첫 번째는 계정이야. 의회가 기관에 주는 돈을 '세출 예산'이라고 하는데, 이름표 붙은 큰 양동이라고 생각하면 돼.
 
 027. FRANKIE: Okay, a bucket with a name on it, I've got that, so what's next?
     프랭키: 그래, 이름표 붙은 양동이. 알았어. 다음은?
@@ -101,7 +101,7 @@
 029. FRANKIE: Why would anybody start a year in October?
     프랭키: 대체 누가 1년을 10월에 시작해?
 
-030. DECLAN: It's because Congress is always late, which is a long story. The fiscal year is named after the year it ends in, so October 2016 to September 2017 is fiscal year 2017.
+030. DECLAN: Because Congress is always late, but that's a long story. The fiscal year is named after the year it ends in, so October 2016 to September 2017 is fiscal year 2017.
     데클런: 의회가 맨날 늦어서 그래. 긴 얘기야. 그리고 회계연도는 끝나는 해 이름을 붙여. 그러니까 2016년 10월부터 2017년 9월까지가 2017 회계연도야.
 
 031. FRANKIE: Wait, so that means December 2016 is in fiscal 2017?
@@ -119,7 +119,7 @@
 035. FRANKIE: The what? Say that again in English.
     프랭키: 뭐? 영어로 다시 말해 봐.
 
-036. DECLAN: It's the object class code, and although it sounds scary, it's simple. It's a label that says what the money bought, not who got it or why, but just what kind of thing it was.
+036. DECLAN: It's the object class code. It sounds scary, but it's simple. It's a label that says what the money bought, not who got it or why, but just what kind of thing it was.
     데클런: 예산 객체 코드. 무섭게 들리지만 간단해. 돈이 '무엇'을 샀는지 말해 주는 꼬리표야. 누가 받았는지, 왜인지가 아니라 그냥 어떤 종류의 물건이었는지.
 
 037. FRANKIE: Then give me an example, and make it a real one.
@@ -173,7 +173,7 @@
 053. FRANKIE: So maybe somebody built a new drawer after you left, because ten years is a long time.
     프랭키: 그럼 네가 떠난 뒤에 누가 새 서랍을 만들었나 보지. 10년이면 긴 시간이야.
 
-054. DECLAN: Somebody obviously did, since the code exists, so the only question left is when they did it.
+054. DECLAN: Somebody obviously did, since the code exists. The only question left is when.
     데클런: 누가 만들긴 했겠지, 코드가 있으니까. 그러니까 남은 문제는 딱 하나, '언제' 만들었냐는 거야.
 
 055. FRANKIE: And what happens if they built it after December 2016?
@@ -215,7 +215,7 @@
 067. TESS: Walk me through it. But don't read me the memo, because I don't want to be the agent who heard a classified document over a cell phone.
     테스: 차근차근 설명해 봐요. 근데 메모를 읽어 주진 마요. 휴대폰으로 기밀문서 들은 요원이 되고 싶진 않으니까.
 
-068. DECLAN: I won't, so I'll just read you four numbers. A budget code isn't a secret, because it's in a public list that half the government uses.
+068. DECLAN: I won't. I'll just read you four numbers. A budget code isn't a secret, because it's in a public list that half the government uses.
     데클런: 안 읽어요. 숫자 네 개만 읽어 줄게요. 예산 코드는 비밀이 아니에요. 정부 절반이 쓰는 공개 목록에 있는 거니까요.
 
 069. TESS: Okay, then give me the four numbers.
@@ -248,7 +248,7 @@
 078. DECLAN: Very hard, and then they copied the funding line from whatever template they use today, because who reads the funding line? Nobody does, so that's the one place where a forger stops being careful.
     데클런: 엄청요. 그러고 나서 자금 라인은 요즘 쓰는 서식에서 그냥 베꼈겠죠. 자금 라인을 누가 읽어요? 아무도 안 읽죠. 그러니까 위조범이 조심하기를 멈추는 딱 한 군데가 거기예요.
 
-079. TESS: Here's my real problem, Walsh, which is that your memory isn't evidence. If I walk into a prosecutor's office and say, "A retired analyst remembers typing 2520," she'll laugh me out of the building.
+079. TESS: Here's my real problem, Walsh: your memory isn't evidence. If I walk into a prosecutor's office and say, "A retired analyst remembers typing 2520," she'll laugh me out of the building.
     테스: 근데 진짜 문제는 이거예요, 월시. 당신 기억은 증거가 아니에요. 검사 사무실에 가서 "은퇴한 분석관이 2520을 쳤던 걸 기억합니다"라고 하면 웃음거리 돼서 쫓겨나요.
 
 080. DECLAN: I know, because memory is only testimony, so what I need is paper.
@@ -272,7 +272,7 @@
 086. DECLAN: Yeah, he did, and nobody listened to him.
     데클런: 네, 그랬죠. 그리고 아무도 안 들었고요.
 
-087. TESS: One more thing, so listen carefully. If the memo is forged, it isn't a secret, because a fake isn't classified information but evidence of a crime. Put it in a clean envelope and stop touching it.
+087. TESS: One more thing, so listen carefully. If the memo is forged, it isn't a secret. A fake isn't classified information; it's evidence of a crime. Put it in a clean envelope and stop touching it.
     테스: 하나 더, 잘 들어요. 메모가 위조라면 그건 비밀이 아니에요. 가짜는 기밀 정보가 아니라 범죄의 증거니까요. 깨끗한 봉투에 넣고, 그만 만져요.
 
 088. DECLAN: I've been holding it for five days, so my fingerprints are all over it.
@@ -299,7 +299,7 @@
 095. DECLAN: I'm somewhere in the middle, and I need help, Nina. I can't find a PDF, and you're the best person I know at finding things nobody wants found.
     데클런: 중간 어디쯤이야. 그리고 도움이 필요해, 니나. PDF 하나를 못 찾겠는데, 아무도 찾길 원치 않는 걸 찾는 데는 네가 내가 아는 사람 중 최고잖아.
 
-096. NINA: Flattery at three a.m. is something new for you. Which PDF are we talking about?
+096. NINA: Flattery at three in the morning is something new for you. Which PDF are we talking about?
     니나: 새벽 세 시에 아부라니, 새롭네요. 무슨 PDF 얘기예요?
 
 097. DECLAN: It's Treasury's budget request to Congress for fiscal 2019, the part for the office that tracks terrorist money and sanctions. Their website changed, and the old years are gone.
@@ -347,7 +347,7 @@
 111. DECLAN: Nina, about Saturday and what I said about Andre's story and the operation, I'm sorry.
     데클런: 니나, 토요일에 안드레 기사랑 작전에 대해 내가 한 말 말이야. 미안해.
 
-112. NINA: Don't apologize yet, because you can apologize when we find it. Now read.
+112. NINA: Don't apologize yet. You can apologize when we find it. Now read.
     니나: 아직 사과하지 마요. 찾으면 그때 사과해요. 이제 읽어요.
 
 113. DECLAN: Page two hundred and forty shows object class for fiscal 2017 actual, class 25.2, other services. There's a code list underneath with 2510, 2520, and 2530, but there's no 2578.
@@ -356,8 +356,8 @@
 114. NINA: What does "actual" mean here, what they really spent?
     니나: 여기서 '실적'은 무슨 뜻이에요? 실제로 쓴 거?
 
-115. DECLAN: It's what they really spent, and fiscal 2017 is the year of the memo, so in the year of the memo, Treasury's own table has no 2578.
-    데클런: 실제로 쓴 거야. 2017 회계연도가 메모의 해니까, 메모의 해에 재무부 자기 표엔 2578이 없는 거지.
+115. DECLAN: Yes, what they really spent. Fiscal 2017 is the year of the memo, and in that year Treasury's own table has no 2578.
+    데클런: 응, 실제로 쓴 돈. 2017 회계연도가 메모의 해인데, 그해 재무부 자기 표엔 2578이 없어.
 
 116. NINA: But that's just one agency's table, so couldn't your old agency have had it, even if Treasury didn't?
     니나: 근데 그건 한 기관 표일 뿐이잖아요. 재무부엔 없어도 당신 옛 기관엔 있었을 수도 있잖아요?
@@ -380,7 +380,7 @@
 122. NINA: There's one more sentence: "In prior years, such obligations were recorded under budget object code 2520, other services."
     니나: 한 문장 더 있어요. "이전 연도에는 이러한 지출 의무가 예산 객체 코드 2520, 기타 서비스로 기록되었다."
 
-123. DECLAN: That's 2520, which is my code, the junk drawer I used.
+123. DECLAN: That's 2520, my code. That's the junk drawer I used.
     데클런: 2520. 내 코드야. 내가 쓰던 잡동사니 서랍.
 
 124. NINA: Declan, put it in normal words for me, like I'm Rose, like I'm sixteen and it's three in the morning.
@@ -392,7 +392,7 @@
 126. NINA: So what you're saying is that it's fake.
     니나: 그러니까 가짜라는 거네요.
 
-127. DECLAN: It's forged. Someone made it after 2018 and made it to look old, and if the only proof of TALLOW is fake, then there is no TALLOW.
+127. DECLAN: It's forged. Someone made it after 2018 and made it look old, and if the only proof of TALLOW is fake, then there is no TALLOW.
     데클런: 위조야. 누군가 2018년 이후에 만들었고, 오래돼 보이게 만들었어. 그리고 TALLOW의 유일한 증거가 가짜라면, TALLOW는 없는 거야.
 
 128. NINA: Then Reed isn't Howard's double agent after all.

@@ -44,8 +44,8 @@
 010. LENA: They stopped paying him, and he told you so himself, from Dubai.
     레나: 돈을 끊었잖아요. 두바이에서 본인이 직접 그렇게 말했고요.
 
-011. DECLAN: He used to be expensive, and now he isn't. In my experience, that's exactly when people start writing notes to hotels.
-    데클런: 비싼 사람이었는데 이젠 아닌 거죠. 내 경험상, 사람들이 호텔에 쪽지를 쓰기 시작하는 게 딱 그때예요.
+011. DECLAN: He used to be expensive, and now he isn't. In my experience, that's when people start writing notes to hotels.
+    데클런: 비싼 사람이었는데 이젠 아닌 거죠. 내 경험상, 사람들이 호텔에 쪽지를 쓰기 시작하는 게 그때예요.
 
 012. LENA: We can't just walk down to the canal, Declan. He's represented by counsel, and we're guests in Austria, so we call Tess first.
     레나: 그냥 운하로 걸어갈 순 없어요, 데클런. 그 사람은 변호인이 있고, 우린 오스트리아에 손님으로 와 있어요. 테스한테 먼저 전화해요.
@@ -86,8 +86,8 @@
 024. TESS: Your dull questions are what worry me. Call me after, both of you, and Lena, go to bed.
     테스: 그 따분한 질문이 걱정이야. 끝나면 둘 다 전화해. 그리고 레나, 가서 자.
 
-025. LENA: I'm going, Tess, because he's the one who reads notes in hotel lobbies at midnight.
-    레나: 가요, 테스. 자정에 호텔 로비에서 쪽지 읽는 건 이 사람이에요.
+025. LENA: I'm going, Tess. He's the one who stays up reading notes in hotel lobbies at midnight.
+    레나: 가요, 테스. 자정까지 안 자고 호텔 로비에서 쪽지 읽는 건 이 사람이에요.
 
 026. DECLAN: There are the steps, and there's the canal. Every boat on it looks like it's going to a party I wasn't invited to.
     데클런: 저기 계단이 있고, 저기 운하가 있네요. 저기 떠 있는 배는 전부 나만 초대 못 받은 파티에 가는 것 같아요.
@@ -95,7 +95,7 @@
 027. LENA: It's five to ten, and he walks slowly, so look for a hat.
     레나: 10시 5분 전이에요. 천천히 걷는다니까 모자를 찾아봐요.
 
-028. DECLAN: Half of Vienna wears a hat in July. It's Fenway with Red Sox caps.
+028. DECLAN: Half of Vienna wears a hat in July. It's like Fenway with Red Sox caps.
     데클런: 7월엔 빈 사람 절반이 모자를 써요. 레드삭스 모자 쓴 펜웨이나 마찬가지예요.
 
 029. VIKTOR: Then look for the cane, Herr Walsh.
@@ -236,7 +236,7 @@
 074. VIKTOR: I am sixty-one years old, Agent Sokol. My doctor counts my heartbeats, and I count my friends, and both numbers are going down.
     빅토르: 저는 예순한 살입니다, 소콜 요원님. 의사는 제 심장 박동을 세고, 저는 제 친구들을 세죠. 두 숫자 다 줄어들고 있습니다.
 
-075. DECLAN: Take your time, Viktor, because the canal's not going anywhere, and neither are we.
+075. DECLAN: Take your time, Viktor. The canal's not going anywhere, and neither are we.
     데클런: 천천히 하세요. 운하는 어디 안 가요. 우리도 안 가고.
 
 076. VIKTOR: You are kind, Herr Walsh, which is a dangerous habit in your work. On Monday I told you that some invoices I do not discuss.
@@ -344,8 +344,8 @@
 110. VIKTOR: You have made very few jokes this morning, Herr Walsh. On Monday, Anna counted eleven.
     빅토르: 오늘 아침엔 농담이 아주 적으시네요, 월시 씨. 월요일엔 아나가 열한 번을 셌습니다.
 
-111. DECLAN: I'm saving them, Viktor. You stared at the water a long time.
-    데클런: 아끼는 중이에요, 빅토르. 아까 물을 한참 보시던데요.
+111. DECLAN: I'm saving them, Viktor. You've been staring at the water for a long time.
+    데클런: 아끼는 중이에요, 빅토르. 한참 동안 물만 보고 계시네요.
 
 112. VIKTOR: At my age the water is very interesting. It goes past and never comes back, and nobody sends it an invoice.
     빅토르: 제 나이가 되면 물이 아주 흥미롭습니다. 지나가면 다시는 안 돌아오고, 아무도 거기에 청구서를 보내지 않죠.

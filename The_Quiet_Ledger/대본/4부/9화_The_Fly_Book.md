@@ -21,7 +21,7 @@
 002. DECLAN: I can hear you fine, which is the least I'd expect, since I pay ninety dollars a month for this Wi-Fi.
     데클런: 잘 들려. 이 와이파이에 한 달에 90달러나 내는데 그 정도는 돼야지.
 
-003. TESS: I'm on too, so both of you can stop talking about Wi-Fi, because it's eleven twenty on a Sunday night. Declan, what's that on the wall behind you?
+003. TESS: I'm on too, so you can both stop talking about Wi-Fi. It's eleven twenty on a Sunday night. Declan, what's that on the wall behind you?
     테스: 나도 들어왔으니까 둘 다 와이파이 얘기는 그만해. 일요일 밤 11시 20분이라고. 데클런, 네 뒤 벽에 그거 뭐야?
 
 004. DECLAN: Those are forty-one pages of Howard's fly book. I printed every photo and taped them up in order, from 2016 all the way to 2026.
@@ -69,7 +69,7 @@
 018. TESS: That doesn't sound like much for somebody who calls himself a serious fisherman.
     테스: 자기를 진지한 낚시꾼이라고 하는 사람치곤 많지 않네.
 
-019. DECLAN: It's nothing, because his old books at Great Falls are as thick as phone books. This one is thin, and every single fish in it is a brown.
+019. DECLAN: It's nothing. His old books at Great Falls are as thick as phone books. This one is thin, and every single fish in it is a brown.
     데클런: 아무것도 아니지. 그레이트 폴스에 있는 옛날 수첩들은 전화번호부만큼 두껍거든. 이건 얇고, 물고기는 하나도 빠짐없이 전부 브라운이야.
 
 020. NINA: Hang on, I'm looking up the Rapidan, and here it is: "Famous for small native brook trout. A good fish is seven or eight inches. A brown over twelve inches on the Rapidan is rare."
@@ -90,8 +90,8 @@
 025. DECLAN: It was her last summer, and it's the only line in the whole book with no number in it, just a man sitting with his wife.
     데클런: 그분의 마지막 여름이었어. 수첩 전체에서 숫자가 없는 유일한 줄이야. 그냥 아내 곁에 앉아 있는 한 남자뿐이지.
 
-026. TESS: I'm sorry, Declan, and even on a night like this one, I'm truly sorry about that page.
-    테스: 안됐다, 데클런. 오늘 같은 밤에도 그 페이지는 정말 안됐어.
+026. TESS: I'm sorry, Declan. Even tonight, I'm truly sorry about that page.
+    테스: 안됐다, 데클런. 오늘 같은 밤에도, 그 페이지는 정말 안됐어.
 
 027. DECLAN: So am I, because that page is the only honest fish in the book, and there's no fish on it.
     데클런: 나도. 그 페이지가 수첩에서 유일하게 정직한 물고기인데, 거기엔 물고기가 없으니까.
@@ -141,10 +141,10 @@
 042. NINA: Which bank sent it? Tell me it's the one I think it is.
     니나: 어느 은행이 보냈어요? 내가 생각하는 그 은행이라고 말해 줘요.
 
-043. TESS: The originating bank is Ledra Commercial Bank in Nicosia, which is exactly the one you're thinking of.
-    테스: 송금 은행은 니코시아의 레드라 상업은행이에요. 딱 생각하는 그 은행이죠.
+043. TESS: The originating bank is Ledra Commercial Bank in Nicosia. It's the one you're thinking of.
+    테스: 송금 은행은 니코시아의 레드라 상업은행이에요. 생각하는 그 은행 맞아요.
 
-044. DECLAN: So there it is: one inch is a hundred thousand dollars and a quarter inch is twenty-five thousand, so fourteen and a quarter inches is one million, four hundred twenty-five thousand.
+044. DECLAN: So there it is. One inch is a hundred thousand dollars, and a quarter inch is twenty-five thousand. Fourteen and a quarter inches is one million, four hundred twenty-five thousand.
     데클런: 바로 그거야. 1인치가 10만 달러, 4분의 1인치가 2만 5천 달러니까, 14와 4분의 1인치면 142만 5천 달러야.
 
 045. NINA: Which means a fifteen-inch brown would be a million and a half dollars.
@@ -204,8 +204,8 @@
 063. NINA: I'm looking, and it says, "The Adams is the most popular dry fly in America, small, gray, and found in every fly box." So basically it's the most boring fly there is.
     니나: 찾아보니까 이렇게 나와요. "애덤스는 미국에서 가장 인기 있는 드라이 플라이로, 작고 회색이며 모든 플라이 상자에 들어 있다." 그러니까 세상에서 제일 지루한 플라이네요.
 
-064. DECLAN: It's a plain gray envelope, just like a Virginia company with no owner and no website, which is exactly what Blue Ridge is. The fly is the account the money lands in.
-    데클런: 평범한 회색 봉투지. 주인도 없고 웹사이트도 없는 버지니아 회사처럼. 그게 딱 블루리지야. 플라이는 돈이 도착하는 계좌야.
+064. DECLAN: It's a plain gray envelope, like a Virginia company with no owner and no website, and that's Blue Ridge. The fly is the account the money lands in.
+    데클런: 평범한 회색 봉투지. 주인도 없고 웹사이트도 없는 버지니아 회사처럼. 그게 블루리지야. 플라이는 돈이 도착하는 계좌야.
 
 065. TESS: So the river is where it came from, the fly is where it went, the length is how much, and a weekend means the next Monday. That gives us four rules.
     테스: 그러니까 강은 출발지, 플라이는 도착지, 길이는 금액, 주말이면 다음 월요일. 규칙 네 개네.
@@ -243,8 +243,8 @@
 076. TESS: It's a match, Declan, and that's the sixteenth. Sixteen browns line up with sixteen wires, to the dollar, and every one arrived on the next business day.
     테스: 일치. 데클런, 그게 열여섯 번째야. 브라운 열여섯이 송금 열여섯이랑 1달러까지 똑같고, 전부 다음 영업일에 들어왔어.
 
-077. NINA: Then it's really real, because this isn't a diary at all, it's a ledger.
-    니나: 그럼 진짜 진짜네요. 이건 일기가 아니라 장부예요.
+077. NINA: Then it's real. This isn't a diary at all; it's a ledger.
+    니나: 그럼 진짜네요. 이건 일기가 아니라 장부예요.
 
 078. DECLAN: How many Ledra wires show up in the Richmond records between 2016 and 2026?
     데클런: 2016년부터 2026년까지 리치먼드 기록에 레드라발 송금이 몇 건이야?
@@ -252,7 +252,7 @@
 079. TESS: I count seventeen wires from Ledra in those ten years.
     테스: 그 10년 동안 레드라발 송금이 열일곱 건이야.
 
-080. DECLAN: That's seventeen wires but only sixteen fish, so which one is missing from the book?
+080. DECLAN: Seventeen wires, but only sixteen fish. Which one is missing from the book?
     데클런: 송금은 열일곱인데 물고기는 열여섯이네. 수첩에서 빠진 게 뭐야?
 
 081. TESS: It's March 2018, four hundred and twelve thousand dollars, which came in and went out the same afternoon to a mortgage company.
@@ -351,10 +351,10 @@
 112. NINA: So Howard didn't just get paid by Ledra; he was also watching the money that paid for the bill, which was Reed's money going into AOM.
     니나: 그러니까 하워드는 레드라한테 돈만 받은 게 아니네요. 법안을 산 돈, 그러니까 AOM으로 들어간 리드의 돈까지 지켜보고 있었어요.
 
-113. DECLAN: He wrote it down in March of last year, ten months before Andre went into the creek at Rock Creek. He knew where the money for 14(c) came from before Andre ever read the footnote.
-    데클런: 작년 3월에 적었어. 안드레가 록크릭 개울에 빠지기 열 달 전이야. 안드레가 각주를 읽기도 전에 14(c)에 들어간 돈이 어디서 왔는지 알고 있었던 거지.
+113. DECLAN: He wrote it down in March of last year, ten months before Andre died in Rock Creek. He knew where the money for 14(c) came from before Andre ever read the footnote.
+    데클런: 작년 3월에 적었어. 안드레가 록크릭에서 죽기 열 달 전이야. 안드레가 각주를 읽기도 전에 14(c)에 들어간 돈이 어디서 왔는지 알고 있었던 거지.
 
-114. TESS: And you've seen the pattern itself before, because you first spotted it back in 2014.
+114. TESS: And you've seen the pattern itself before. You first spotted it back in 2014.
     테스: 그리고 그 패턴 자체는 전에도 봤잖아. 2014년에 처음 알아챘으니까.
 
 115. DECLAN: It's the same handwriting from the same people, twelve years apart: three wires, forty-eight hours, one strange number. That's Viktor's network signing its name, and Howard copied the signature into his book.
@@ -381,8 +381,8 @@
 122. DECLAN: He's lied to me for ten years about everything except this book, and that's Samira's answer. It has to be exact because a ledger that isn't exact is worthless. It's insurance, and insurance has to pay out to the dollar.
     데클런: 10년 동안 나한테 모든 걸 거짓말했는데 이 수첩만은 예외야. 그게 사미라 질문의 답이지. 정확하지 않은 장부는 쓸모가 없으니까 정확해야 해. 이건 보험이고, 보험은 1달러까지 정확하게 지급돼야 하거든.
 
-123. TESS: Insurance against what, exactly? Who was he protecting himself from?
-    테스: 정확히 뭘 대비한 보험인데? 누구한테서 자기를 지키려던 거야?
+123. TESS: Insurance against what? Who was he protecting himself from?
+    테스: 뭘 대비한 보험인데? 누구한테서 자기를 지키려던 거야?
 
 124. DECLAN: Against Viktor, because if they ever turned on him, the book would prove what they did. It's one for the Agency and one for God, and Samira heard him say it.
     데클런: 빅토르. 저쪽이 언젠가 등을 돌리면 수첩이 그들이 한 일을 증명해 줄 테니까. 하나는 기관용, 하나는 신용. 사미라가 그 말을 직접 들었어.
@@ -390,8 +390,8 @@
 125. NINA: Eleanor called it the only honest diary he ever kept, didn't she?
     니나: 엘리너는 그걸 그 사람이 쓴 유일한 정직한 일기라고 했다면서요?
 
-126. DECLAN: She was right, and that's the worst part, because she was exactly right.
-    데클런: 그 말이 맞았어. 그게 제일 끔찍해. 정확히 맞았거든.
+126. DECLAN: She was right, and that's the worst part. She was completely right.
+    데클런: 그 말이 맞았어. 그게 제일 끔찍해. 완전히 맞았거든.
 
 127. TESS: It's almost six, so let's say it all out loud and I can write it up for Ray Kantor at eight. He hates long memos, and he hates surprises even more.
     테스: 곧 6시야. 전부 소리 내서 정리하자. 그럼 8시에 레이 칸토어한테 올릴 보고서를 쓸 수 있으니까. 그 사람은 긴 메모를 싫어하고, 깜짝 놀라는 건 더 싫어해.

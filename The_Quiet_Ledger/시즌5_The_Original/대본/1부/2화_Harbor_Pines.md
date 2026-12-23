@@ -40,8 +40,8 @@
 009. LENA: My grandmother said starost' is a rank, not an illness. You earn it, like a general earns his stars.
     레나: 우리 할머니는 노년이 병이 아니라 계급이라고 하셨어요. 장군이 별을 따듯이 얻는 거라고요.
 
-010. DECLAN: Then Ma's a five-star general. She'd like that, but she'd say it with a straight face.
-    데클런: 그럼 우리 엄마는 별 다섯 개 장군이네요. 좋아하실 거예요. 근데 아주 무표정하게 말씀하시겠죠.
+010. DECLAN: Then Ma's a five-star general. She'd love that, but she'd never let you see it.
+    데클런: 그럼 우리 엄마는 별 다섯 개 장군이네요. 엄청 좋아하실 거예요. 근데 절대 티는 안 내시겠죠.
 
 011. LENA: Say the rules once more, please, here in the car.
     레나: 규칙 한 번만 더 말해 봐요. 여기 차 안에서요.
@@ -49,7 +49,7 @@
 012. DECLAN: We sign our real names, her lawyer sits in, and she can stop at any time. And inside that building, I never say his title.
     데클런: 실명으로 서명하고, 변호사가 함께 있고, 어르신은 언제든 멈출 수 있다. 그리고 그 건물 안에선 그 사람 직함을 절대 말하지 않는다.
 
-013. LENA: That's good, and you don't make a joke about her son, even if she makes one first.
+013. LENA: Good. And you don't make a joke about her son, even if she makes one first.
     레나: 좋아요. 그리고 그분 아들 얘기로는 농담하지 않기. 그분이 먼저 해도요.
 
 014. DECLAN: I wasn't going to, Lena. I'm nervous, but I'm not stupid.
@@ -94,7 +94,7 @@
 027. MARCY: She remembers everything, sir, as you'll see. The gentleman by the hallway needs to see your IDs too, before you go in.
     마시: 뭐든 다 기억하세요. 보시면 알아요. 들어가시기 전에 복도 옆 신사분도 신분증을 보셔야 해요.
 
-028. AGENT: Good morning, sir and ma'am. May I see some identification, please? I'll need to write down your names.
+028. AGENT: Good morning, sir. Good morning, ma'am. May I see some identification, please? I'll need to write down your names.
     경호원: 안녕하십니까. 신분증 좀 보여 주시겠습니까? 성함을 적어야 합니다.
 
 029. LENA: Of course, here's my FBI credential, and this is Declan Walsh, who works with us.
@@ -139,7 +139,7 @@
 042. LORNA: The second rule is that Joan can stop at any time, for any reason, and you don't ask her why.
     로나: 둘째, 조앤은 언제든, 어떤 이유로든 멈출 수 있어요. 그리고 왜냐고 묻지 않아요.
 
-043. LENA: Of course, and what's the third rule?
+043. LENA: Of course. And what's the third rule?
     레나: 물론이죠. 그럼 셋째는요?
 
 044. LORNA: If you ask her to sign anything, I read it first, every word, before she even picks up a pen.
@@ -304,7 +304,7 @@
 097. JOAN: He closed his notebook, Agent Sokol. He thanked me for the coffee, and he wrote the happy story.
     조앤: 수첩을 덮었어요, 소콜 요원. 커피 고맙다고 하고는, 행복한 이야기를 썼어요.
 
-098. DECLAN: I'm sorry, Joan, because that's a terrible way to drink somebody's coffee.
+098. DECLAN: I'm sorry, Joan. That's a terrible way to drink somebody's coffee.
     데클런: 죄송해요, 조앤. 남의 커피를 그렇게 마시면 안 되죠.
 
 099. JOAN: I told everybody, Mister Walsh. Nobody wrote it down.
@@ -403,7 +403,7 @@
 130. LENA: She's very fast, Tess. She writes in fountain pen and never erases anything.
     레나: 아주 빠르시네요, 테스. 만년필로 쓰고 아무것도 안 지우세요.
 
-131. TESS: I also guess the Secret Service filed a visitor report about twenty minutes ago, with both your names. Don't worry about it, because that's their job.
+131. TESS: And my guess is that the Secret Service filed a visitor report about twenty minutes ago, with both your names. Don't worry about it, because that's their job.
     테스: 그리고 내 짐작엔 비밀경호국이 20분쯤 전에 너희 둘 이름으로 방문 보고서를 올렸을 거야. 걱정하지 마. 그게 그 사람들 일이니까.
 
 132. DECLAN: He spelled my name right, Tess. That's more than most people in Washington have done.

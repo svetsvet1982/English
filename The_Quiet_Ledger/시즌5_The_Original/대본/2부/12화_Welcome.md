@@ -83,7 +83,7 @@
 023. DECLAN: Good morning, Inspector General. You came down to the lobby yourself?
     데클런: 좋은 아침이에요, 감찰관님. 직접 로비까지 내려오셨어요?
 
-024. OI: I always come down for new staff. It saves the elevator my speech.
+024. OI: I always come down for new staff. It spares the elevator from hearing my speech.
     오이: 새 직원은 늘 제가 내려와서 맞아요. 엘리베이터가 제 연설을 안 들어도 되거든요.
 
 025. OWEN: Is it a long speech? I only slept for two hours on the plane.
@@ -137,8 +137,8 @@
 041. DECLAN: You sound like my old boss at tax season, except he guessed constantly.
     데클런: 세금 시즌의 우리 옛날 사장님 같으시네요. 그분은 줄곧 추측만 했지만요.
 
-042. OWEN: Can I ask the obvious question? Who exactly are we auditing?
-    오언: 뻔한 질문 하나 해도 돼요? 우리가 정확히 누구를 감사하는 거예요?
+042. OWEN: Can I ask the obvious question? Who are we actually auditing?
+    오언: 뻔한 질문 하나 해도 돼요? 우리가 실제로 누구를 감사하는 거예요?
 
 043. OI: I audit the government, Mister Lindgren. Today the government is the President.
     오이: 저는 정부를 감사해요, 린드그렌 씨. 오늘은 그 정부가 대통령이에요.
@@ -344,8 +344,8 @@
 110. LENA: And in the meantime, what happens to us?
     레나: 그동안 저희는 어떻게 되는데요?
 
-111. OI: He can fire me with thirty days' notice to Congress. He can't reassign my staff. Welcome to the only office he can't reassign.
-    오이: 그는 의회에 30일 전 통보로 저를 해임할 수 있어요. 제 직원은 재배치할 수 없고요. 그가 재배치할 수 없는 유일한 사무실에 오신 걸 환영해요.
+111. OI: Nothing, Agent Sokol. Whatever he does to me, he can't reassign my staff. Welcome to the only office he can't reassign.
+    오이: 아무 일도 없어요, 소콜 요원. 저한테 뭘 하든, 제 직원은 재배치할 수 없거든요. 그가 재배치할 수 없는 유일한 사무실에 오신 걸 환영해요.
 
 112. LENA: Thank you, Inspector General. We'll earn the window.
     레나: 감사합니다, 감찰관님. 창가 자리 값은 할게요.

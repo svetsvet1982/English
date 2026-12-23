@@ -119,7 +119,7 @@
 035. LENA: Why 1986? I'm afraid to ask, but I'm asking.
     레나: 왜 1986년이에요? 묻기 무섭지만 그래도 물어볼게요.
 
-036. DECLAN: Halloween. Frankie wore a rubber mask to empty a neighbor's candy bowl, it slipped in the doorway, and Missus Flaherty called my mother before he got home.
+036. DECLAN: Halloween. Frankie wore a rubber mask to empty a neighbor's candy bowl. It slipped in the doorway, and Missus Flaherty called my mother before he got home.
     데클런: 핼러윈이었어요. 프랭키가 고무 가면을 쓰고 옆집 사탕 그릇을 털러 갔는데, 문간에서 가면이 흘러내렸어요. 형이 집에 오기도 전에 플래허티 아주머니가 우리 엄마한테 전화했죠.
 
 037. OWEN: That's a perfect example, because the software slips too. It gets confused when something passes in front of your face.
@@ -170,7 +170,7 @@
 052. LENA: It's a second monitor, with lines of text scrolling on it.
     레나: 두 번째 모니터네요. 글자 줄이 올라가고 있어요.
 
-053. OWEN: I flipped the reflection so it reads the right way and made it bigger. It's blurry, but if you squint, you can read the words, and the words are in English.
+053. OWEN: I flipped the reflection so it reads the right way and made it bigger. It's blurry, but if you squint, you can read the words, and they're in English.
     오언: 반사된 걸 제대로 읽히게 뒤집고 크게 키웠어요. 흐릿하지만 눈을 가늘게 뜨면 읽을 수 있어요. 영어예요.
 
 054. LENA: "I have five years of experience with distributed systems." That's what he says in the interview, word for word.
@@ -287,8 +287,8 @@
 091. LENA: It's two thirty, and he hasn't looked away from that screen once.
     레나: 두 시 반이에요. 저 사람 화면에서 눈을 한 번도 안 뗐어요.
 
-092. DECLAN: That's the raccoon at work. You've got a face, Owen, and it's worse than this morning.
-    데클런: 너구리가 일하는 모습이죠. 오언, 너 표정이 이상하다. 아침보다 더 심해.
+092. DECLAN: That's the raccoon at work. You've got that look again, Owen, and it's worse than this morning's.
+    데클런: 너구리가 일하는 모습이죠. 오언, 또 그 표정이네. 아침보다 더 심해.
 
 093. OWEN: All thirty-four interviews have the same problems. The blinking is wrong in every one, and in twenty-nine of them the face breaks when a hand goes by.
     오언: 34건 전부 문제가 똑같아요. 깜빡임은 하나도 빠짐없이 이상하고, 그중 29건은 손이 지나갈 때 얼굴이 깨져요.

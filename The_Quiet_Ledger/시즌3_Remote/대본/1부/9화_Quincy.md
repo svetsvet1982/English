@@ -113,7 +113,7 @@
 033. DANNY: Sure, come up, but watch the third step, because the landlord never fixes it.
     대니: 네, 올라오세요. 근데 세 번째 계단 조심하세요. 집주인이 절대 안 고쳐요.
 
-034. FRANKIE: Every landlord in Quincy keeps saying that. My brother's landlord in Virginia says it too.
+034. FRANKIE: Every landlord in Quincy says that. My brother's landlord in Virginia says it too.
     프랭키: 퀸시 집주인은 다 그 소리 해. 버지니아에 있는 내 동생 집주인도 그래.
 
 035. LENA: Mister Walsh, do you hear that humming?
@@ -134,7 +134,7 @@
 040. DECLAN: Twenty-two names, and not one of them lives here. Danny, who's Dana Hartley?
     데클런: 이름이 22개인데, 여기 사는 사람은 하나도 없네. 대니, 데이나 하틀리가 누구야?
 
-041. DANNY: I swear I don't know any of them. The company sends the laptops already labeled, and I just plug them in exactly where they tell me to.
+041. DANNY: I swear I don't know any of them. The company sends the laptops already labeled, and I just plug them in where they tell me to.
     대니: 맹세코 아무도 몰라요. 회사에서 이름표 붙여서 보내 주면, 저는 시키는 자리에 그대로 꽂기만 해요.
 
 042. DECLAN: I know a lady in Erie who said almost exactly the same thing, and she made me pierogi while she said it.
@@ -167,8 +167,8 @@
 051. DANNY: The same company that sent the laptops paid me by direct deposit on the first of every month. It was five-fifty, plus sixty for the electric bill.
     대니: 노트북 보낸 그 회사가 매달 1일에 계좌로 넣어 줬어요. 550달러에, 전기요금으로 60달러 더요.
 
-052. DECLAN: That's exactly what Bonnie gets, so somebody runs a very consistent business.
-    데클런: 보니가 받는 거랑 똑같네. 누군지 몰라도 장사를 아주 일관되게 해.
+052. DECLAN: That's the same rate Bonnie gets, so somebody runs a very consistent business.
+    데클런: 보니가 받는 거랑 같은 단가네. 누군지 몰라도 장사를 아주 일관되게 해.
 
 053. LENA: Did you ever meet anybody from the company, a manager or a technician?
     레나: 그 회사 사람을 만난 적 있어요? 관리자나 기술자 같은?
@@ -323,7 +323,7 @@
 103. FRANKIE: She puts my blood pressure pills on there, and she calls every night to check.
     프랭키: 내 혈압약도 거기 적어 놓고, 매일 밤 먹었나 전화하세요.
 
-104. LENA: My mother does exactly the same thing from Kharkiv. She calls at seven in the morning her time, which is midnight for me, to ask if I've eaten.
+104. LENA: My mother does the same thing from Kharkiv. She calls at seven in the morning her time, which is midnight for me, to ask if I've eaten.
     레나: 우리 엄마도 하르키우에서 똑같이 해요. 거기 아침 7시에, 저한텐 자정인데, 전화해서 밥 먹었냐고 물어요.
 
 105. EILEEN: What's your mother's name, sweetheart?

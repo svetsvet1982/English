@@ -317,7 +317,7 @@
 101. DECLAN: "Hometown Day in Sheboygan." That's a lot of capital letters for one sentence.
     데클런: "셰보이건 고향의 날." 한 문장에 대문자가 엄청 많네요.
 
-102. PHIL: Our mayor wrote it, and he loves capital letters. The President signed it under the mayor's name, held it up, and handed it to me, and the crowd made a noise I can still hear.
+102. PHIL: Our mayor wrote it, and he loves capital letters. The President signed it under the mayor's name, held it up, and handed it to me. The crowd made a noise I can still hear.
     필: 우리 시장이 썼어요. 대문자를 좋아하거든요. 대통령이 시장 이름 아래에 서명하고, 들어 올리고, 나한테 건넸어요. 그때 군중이 낸 소리가 아직도 들려요.
 
 103. TESS: Can you show us exactly how he handed it to you? You don't have to touch anything, just show us with your hands.
@@ -380,8 +380,8 @@
 122. PHIL: Nothing at all, Mister Walsh. She stood in front of it for a long time with her coat on, and then she said thank you to me and went home.
     필: 아무 말도요, 월시 씨. 코트를 입은 채로 그 앞에 오래 서 있다가, 나한테 고맙다고 하고 집에 갔어요.
 
-123. DECLAN: That sounds like a woman who says exactly what she means.
-    데클런: 딱 하고 싶은 말만 하는 분 같네요.
+123. DECLAN: That sounds like a woman who never says more than she means.
+    데클런: 꼭 필요한 말 이상은 안 하는 분 같네요.
 
 124. TOLLEFSON: Mister Garrity, I'm going to take the frame off the wall now. I'd like you to stand right here and watch every step, because that's your job today.
     톨레프슨: 개러티 씨, 이제 액자를 벽에서 내릴게요. 바로 여기 서서 모든 단계를 지켜봐 주세요. 그게 오늘 관장님 일이에요.
@@ -407,7 +407,7 @@
 131. PHIL: Like the guest book by the door. Nobody signs it, but I like it.
     필: 정문 옆 방명록 같네요. 아무도 안 쓰지만, 난 그게 좋아요.
 
-132. TESS: The box is sealed, and it rides in Agent Tollefson's car straight to the airport, and then to Virginia. Nobody stops for lunch with it.
+132. TESS: The box is sealed. It rides in Agent Tollefson's car straight to the airport, and then on to Virginia. Nobody stops for lunch with it.
     테스: 상자는 봉인됐고, 톨레프슨 요원 차에 실려서 곧장 공항으로, 그다음엔 버지니아로 가요. 그걸 싣고 점심 먹으러 들르는 사람은 없어요.
 
 133. TOLLEFSON: Not even for bratwurst, ma'am, and in this town that's a real sacrifice.

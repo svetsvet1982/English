@@ -51,7 +51,7 @@
 013. ROSE: Did you actually set an alarm for this?
     로즈: 이거 하려고 진짜 알람 맞췄어?
 
-014. DECLAN: I set two alarms and asked the front desk for a wake-up call. Technically I'm calling you from tomorrow, because it's already Wednesday over here, and so far nothing bad has happened.
+014. DECLAN: I set two alarms and asked the front desk for a wake-up call. Technically I'm calling you from tomorrow. It's already Wednesday over here, and so far nothing bad has happened.
     데클런: 알람 두 개 맞추고 프런트에 모닝콜까지 부탁했어. 엄밀히 말하면 아빠는 내일에서 전화하는 거야. 여긴 벌써 수요일이거든. 아직까진 나쁜 일 하나도 없었어.
 
 015. ROSE: So my birthday's already over there? Then you missed it twice.
@@ -84,7 +84,7 @@
 024. ROSE: So teach Mom from Dubai. You can work remotely, Dad, because everybody does it now.
     로즈: 그러니까 두바이에서 엄마를 가르쳐. 원격으로 일하면 되잖아, 아빠. 요즘 다 그렇게 해.
 
-025. DECLAN: Everybody does it now, Rosie, and some of them aren't even real people, which is a very long story that I can't tell you. Okay, Kate, is the pan hot?
+025. DECLAN: Everybody does it now, Rosie, and some of them aren't even real people, but that's a long story I can't tell you. Okay, Kate, is the pan hot?
     데클런: 요즘 다 그렇게 하지, 로지. 그중엔 진짜 사람도 아닌 애들도 있어. 그건 말해 줄 수 없는 아주 긴 얘기고. 자, 케이트, 팬 달궈졌어?
 
 026. KATE: I've made pancakes for eighteen years, Declan, and I don't need a consultant.
@@ -180,7 +180,7 @@
 056. DECLAN: There isn't one, Rosie. She made it up in nineteen eighty-one, and nobody in the family has ever had the courage to tell her.
     데클런: 2절 같은 건 없어, 로지. 할머니가 1981년에 지어낸 거야. 그리고 우리 집안에서 그걸 할머니한테 말할 용기 있는 사람은 아무도 없었어.
 
-057. ROSE: She also said she asked Saint Anthony to find me a dorm room, which feels like a lot of pressure to put on one saint, especially one who's already busy with Grandma's glasses.
+057. ROSE: She also said she asked Saint Anthony to find me a dorm room. That's a lot of pressure to put on one saint, especially one who's already busy with Grandma's glasses.
     로즈: 할머니가 성 안토니오한테 내 기숙사 방도 찾아 달라고 부탁했대. 성인 한 분한테 너무 큰 부담 아닌가 싶어. 안 그래도 할머니 안경 찾느라 바쁘신 분인데.
 
 058. KATE: Your mother says Saint Anthony doesn't do admissions, but he has friends.
@@ -291,7 +291,7 @@
 093. ROSE: I registered to vote last week, too. I didn't tell you, Dad, because I knew you'd turn it into a speech.
     로즈: 나 지난주에 유권자 등록도 했어. 아빠한테 말 안 했어. 연설로 만들 거 뻔하니까.
 
-094. DECLAN: I'm not making a speech, Rosie. I'm making a face, and it's a proud face, and the camera in this hotel is just really bad.
+094. DECLAN: I'm not making a speech, Rosie. I'm making a face. It's a proud face, but the camera in this hotel is really bad.
     데클런: 연설 안 해, 로지. 표정을 짓고 있는 거야. 자랑스러운 표정. 이 호텔 카메라가 형편없을 뿐이야.
 
 095. ROSE: So what's the rule this time?

@@ -23,13 +23,13 @@
 003. NINA: So maybe it really is just a fishing diary, since old men do keep diaries.
     니나: 그럼 진짜 그냥 낚시 일기일 수도 있잖아요. 노인들은 일기 쓰니까요.
 
-004. DECLAN: That's the problem, because a good code is supposed to look like nothing. This looks like nothing better than anything I've ever seen.
+004. DECLAN: That's the problem. A good code is supposed to look like nothing, and this looks like nothing better than anything I've ever seen.
     데클런: 그게 문제야. 좋은 암호는 아무것도 아닌 것처럼 보여야 하거든. 이건 내가 본 것 중에 제일 완벽하게 아무것도 아닌 것처럼 보여.
 
 005. NINA: Hold on, somebody's buzzing my door, and it's only seven-forty. Nobody buzzes in Adams Morgan before ten.
     니나: 잠깐만요, 누가 초인종 눌러요. 이제 겨우 7시 40분인데. 애덤스 모건에선 10시 전에 아무도 초인종 안 눌러요.
 
-006. DECLAN: Don't answer it yet, but look at the lobby camera first and tell me who it is.
+006. DECLAN: Don't answer it yet. Check the lobby camera first and tell me who it is.
     데클런: 아직 받지 마. 로비 카메라부터 보고 누군지 말해 줘.
 
 007. NINA: Oh my God.
@@ -50,16 +50,16 @@
 012. DECLAN: Is she alone, or is somebody with her? Check the street behind her for any cars waiting.
     데클런: 혼자야, 아니면 누구랑 같이 있어? 뒤쪽 길에 기다리는 차 있는지 확인해.
 
-013. NINA: There's just the bakery van, so she's alone, and she looks like she hasn't slept.
-    니나: 빵집 트럭뿐이니까 혼자예요. 잠을 한숨도 못 잔 얼굴이에요.
+013. NINA: There's just the bakery van, so she's alone. She looks exhausted, like she's been up all night.
+    니나: 빵집 트럭뿐이니까 혼자예요. 밤새 한숨도 못 잔 것처럼 지쳐 보여요.
 
 014. DECLAN: Okay, let her in, but don't let her leave with anything. I'm calling Tess, and we'll be there in forty minutes.
     데클런: 알았어. 들여보내. 근데 뭐 하나라도 들고 나가게 하지 마. 테스한테 전화할게. 40분 안에 갈게.
 
-015. NINA: Come up to the fourth floor, Ms. Farr, and I'm sorry, but the elevator's broken. It's been broken since the Obama administration.
-    니나: 4층으로 올라오세요, 파 씨. 죄송한데 엘리베이터가 고장이에요. 오바마 정부 때부터 고장 나 있었어요.
+015. NINA: Come up to the fourth floor, Miss Farr, and I'm sorry, but the elevator's broken. It's been broken since before I moved in.
+    니나: 4층으로 올라오세요, 파 씨. 죄송한데 엘리베이터가 고장이에요. 제가 이사 오기 전부터 고장 나 있었어요.
 
-016. LYDIA: Thank you, and I'm sorry, because I know what time it is.
+016. LYDIA: Thank you. And I'm sorry, I know what time it is.
     리디아: 감사해요. 그리고 죄송합니다. 지금 몇 시인지 알아요.
 
 017. NINA: Come in and sit anywhere that isn't covered in paper. Can I get you some coffee?
@@ -71,13 +71,13 @@
 019. NINA: You gave me your card at the Wardman Club in January. You said, "Call me if you ever want the other side of the story."
     니나: 1월에 워드먼 클럽에서 명함 주셨잖아요. "다른 쪽 이야기가 궁금하면 언제든 전화하세요"라고 하셨죠.
 
-020. LYDIA: I say that to every reporter, because it's just a line, and nobody ever calls.
+020. LYDIA: I say that to every reporter. It's just a line, and nobody ever calls.
     리디아: 기자들한테 다 그렇게 말해요. 그냥 하는 말이라서 아무도 전화 안 하죠.
 
 021. NINA: And now you're the one who came, at dawn, with no makeup on.
     니나: 그런데 이번엔 직접 오셨네요. 새벽에, 화장도 안 하고.
 
-022. LYDIA: I need to talk to someone who isn't a lawyer, because my lawyers work for my firm. And my firm is the problem, Ms. Kowalczyk, which is why I'm standing in your kitchen.
+022. LYDIA: I need to talk to someone who isn't a lawyer, because my lawyers work for my firm. And my firm is the problem, Miss Kowalczyk, which is why I'm standing in your kitchen.
     리디아: 변호사가 아닌 사람이랑 얘기해야 해요. 내 변호사들은 우리 회사를 위해 일하거든요. 그리고 우리 회사가 바로 문제예요, 코왈칙 씨. 그래서 지금 당신 부엌에 서 있는 거고요.
 
 023. NINA: Before you say anything, you should know I'm a reporter, so anything you tell me, I can use.
@@ -188,7 +188,7 @@
 058. LYDIA: I didn't know that about him, I really didn't.
     리디아: 그건 몰랐어요. 정말 몰랐어요.
 
-059. NINA: So why come to me now, when Andre died in January and it's already July, and what changed?
+059. NINA: So why come to me now? Andre died in January, and it's already July. What changed?
     니나: 그럼 왜 지금 저한테 왔어요? 안드레는 1월에 죽었고 벌써 7월인데, 뭐가 바뀌었어요?
 
 060. LYDIA: Last Thursday, Viktor came to my office, which he had never done before. He brought a young man with a laptop that he called an "IT consultant."
@@ -212,7 +212,7 @@
 066. LYDIA: No, they don't, and that's when I understood. It wasn't when the young man died, it was when Viktor smiled at me and asked about my mother.
     리디아: 그렇죠. 그때 알았어요. 그 젊은 사람이 죽었을 때가 아니라, 빅토르가 나한테 웃으면서 우리 엄마 안부를 물었을 때요.
 
-067. NINA: That's my door, and it's the people I told you about, who are exactly the ones you need right now.
+067. NINA: That's my door. It's the people I told you about, and they're exactly who you need right now.
     니나: 우리 집 문이에요. 말씀드린 사람들이에요. 지금 딱 필요하신 사람들이고요.
 
 068. LYDIA: You said one person, not a crowd and not the whole neighborhood.
@@ -224,7 +224,7 @@
 070. LYDIA: You were the man with the soup, and I knew I'd seen you somewhere.
     리디아: 수프 먹던 그 남자군요. 어디서 본 것 같더라니.
 
-071. TESS: I'm Special Agent Teresa Ochoa from the FBI Washington Field Office, Ms. Farr, and before you decide anything, I want you to know you're not under arrest.
+071. TESS: I'm Special Agent Teresa Ochoa from the FBI Washington Field Office, Miss Farr, and before you decide anything, I want you to know you're not under arrest.
     테스: FBI 워싱턴 지국 테레사 오초아 특별수사관입니다, 파 씨. 뭘 결정하시기 전에, 체포된 게 아니라는 것부터 알려 드리고 싶어요.
 
 072. LYDIA: You brought the FBI to a reporter's kitchen at eight in the morning?
@@ -239,10 +239,10 @@
 075. LYDIA: Go ahead, because it's much too late for no.
     리디아: 보세요. 싫다고 하기엔 너무 늦었으니까요.
 
-076. DECLAN: Look at this, Tess, because the top of every email has a header, which is like the postmark on an envelope. It shows which server sent it, and when.
+076. DECLAN: Look at this, Tess. The top of every email has a header, which is like the postmark on an envelope. It shows which server sent it, and when.
     데클런: 이거 봐, 테스. 이메일마다 맨 위에 헤더가 있는데, 봉투의 소인 같은 거야. 어느 서버에서 언제 보냈는지 보여 줘.
 
-077. TESS: So where was this one sent from, and can you tell that just from the header?
+077. TESS: So where was this one sent from? You can tell that just from the header?
     테스: 그럼 이건 어디서 보낸 건데? 헤더만 보고 그걸 알 수 있어?
 
 078. DECLAN: It came from a server in Vienna registered to Anselm Advisory, on September ninth at eight-oh-nine in the morning, Vienna time, which is two-oh-nine here.
@@ -254,7 +254,7 @@
 080. DECLAN: It went from Vienna to a Senate bill in five minutes, and I've seen wire transfers move slower than that.
     데클런: 빈에서 상원 법안까지 5분 걸렸네. 그보다 느린 송금도 봤어.
 
-081. TESS: Here's the second email, Ms. Farr, where Viktor writes, "Please do not change the definitions. The date protects our door in New York." What's the door in New York?
+081. TESS: Here's the second email, Miss Farr, where Viktor writes, "Please do not change the definitions. The date protects our door in New York." What's the door in New York?
     테스: 이게 두 번째 이메일이에요, 파 씨. 빅토르가 "정의 조항은 바꾸지 말아 주세요. 그 날짜가 뉴욕에 있는 우리 문을 지켜 줍니다"라고 썼어요. 뉴욕의 문이 뭐죠?
 
 082. LYDIA: I asked him once, and he laughed and said, "Every house needs a front door, Lydia." He never explained what he meant.
@@ -323,10 +323,10 @@
 103. LYDIA: I'm sorry, but I need a minute to think about this.
     리디아: 죄송한데, 생각할 시간이 잠깐 필요해요.
 
-104. NINA: Take your time, because the coffee's terrible, but there's plenty more of it.
+104. NINA: Take your time. The coffee's terrible, but there's plenty more of it.
     니나: 천천히 하세요. 커피는 형편없지만 얼마든지 더 있으니까요.
 
-105. DECLAN: She's right about the coffee, because it costs seven dollars on K Street, and Nina's is still worse.
+105. DECLAN: She's right about the coffee. On K Street it costs seven dollars, and Nina's is still worse.
     데클런: 커피는 맞는 말이야. K 스트리트에선 7달러짜리인데, 니나 커피는 그보다도 별로거든.
 
 106. NINA: Not now, Declan.
@@ -335,7 +335,7 @@
 107. LYDIA: No, it's fine, and it's almost nice, because everyone's normal except me.
     리디아: 아뇨, 괜찮아요. 오히려 좀 좋네요. 나만 빼고 다들 평범해서.
 
-108. TESS: There's another way this goes, Ms. Farr, and it's called a proffer. You sit with a prosecutor and tell us everything, and in most cases, what you say can't be used directly against you.
+108. TESS: There's another way this goes, Miss Farr, and it's called a proffer. You sit with a prosecutor and tell us everything, and in most cases, what you say can't be used directly against you.
     테스: 이 일이 다르게 흘러갈 방법도 있어요, 파 씨. 프로퍼라고 하죠. 검사랑 앉아서 전부 말하는 거예요. 대부분의 경우, 거기서 하신 말은 파 씨한테 직접 불리하게 쓰일 수 없어요.
 
 109. LYDIA: In most cases.
@@ -398,8 +398,8 @@
 128. NINA: Who?
     니나: 누구요?
 
-129. DECLAN: It's Gloria, because in January she told me where not to look, and she looked away from one bank very fast. I thought it was nothing at the time.
-    데클런: 글로리아. 1월에 어디를 보지 말아야 하는지 말해 줬는데, 어떤 은행 하나에선 아주 빨리 눈을 돌렸거든. 그땐 별거 아닌 줄 알았지.
+129. DECLAN: It's Gloria. In January she told me where not to look, and she looked away from one bank very fast. I thought it was nothing at the time.
+    데클런: 글로리아야. 1월에 어디를 보지 말아야 하는지 말해 줬는데, 어떤 은행 하나에선 아주 빨리 눈을 돌렸거든. 그땐 별거 아닌 줄 알았지.
 
 130. GLORIA: Good morning, this is Atlantic Federal, and you've reached Gloria Estes.
     글로리아: 안녕하세요, 애틀랜틱 페더럴 글로리아 에스테스입니다.

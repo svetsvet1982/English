@@ -74,8 +74,8 @@
 020. DECLAN: Whose homework? Because in my experience, it matters a lot who wrote the answers.
     데클런: 누구 숙제? 내 경험상 정답을 누가 썼는지가 아주 중요하거든.
 
-021. OWEN: That's exactly the right question. We call the old homework training data, which means thousands of past cases where an analyst already decided if something was dirty or clean.
-    오언: 바로 그게 맞는 질문이에요. 그 옛날 숙제를 학습 데이터라고 불러요. 분석관이 이미 더러운지 깨끗한지 판정해 둔 과거 사건 수천 건이요.
+021. OWEN: That's the right question. We call the old homework training data, which means thousands of past cases where an analyst already decided if something was dirty or clean.
+    오언: 그게 맞는 질문이에요. 그 옛날 숙제를 학습 데이터라고 불러요. 분석관이 이미 더러운지 깨끗한지 판정해 둔 과거 사건 수천 건이요.
 
 022. DECLAN: So every old case has a sticker that says "dirty" or "clean."
     데클런: 그러니까 옛날 사건마다 "더러움"이나 "깨끗함" 스티커가 붙어 있다는 거네.
@@ -113,14 +113,14 @@
 033. OWEN: Exactly, and that's the real danger with alerts. If the analysts get a thousand stupid ones a day, they stop reading the smart ones.
     오언: 바로 그거예요. 그게 경보의 진짜 위험이에요. 분석관한테 하루에 멍청한 경보가 천 개씩 오면 똑똑한 경보도 안 읽게 되거든요.
 
-034. DECLAN: That's not a computer problem, kid, that's a human problem, and Howard knew it better than anybody. He never hid things, because he just buried them under boring paperwork.
+034. DECLAN: That's not a computer problem, kid, that's a human problem, and Howard knew it better than anybody. He didn't hide things so much as bury them under boring paperwork.
     데클런: 그건 컴퓨터 문제가 아니야, 꼬맹아. 사람 문제지. 하워드가 누구보다 잘 알았어. 그 사람은 뭘 숨긴 적이 없어. 그냥 지루한 서류 밑에 묻었지.
 
 035. OWEN: Can I ask you something about him?
     오언: 그분에 대해 하나 여쭤봐도 돼요?
 
-036. DECLAN: Everything about him is weird now, so go ahead. But let's finish your lesson first, because I have a feeling it's going somewhere.
-    데클런: 이제 그 사람에 관한 건 다 이상해. 그러니까 물어봐. 근데 네 수업부터 끝내자. 어딘가로 가고 있는 느낌이거든.
+036. DECLAN: Everybody asks about him sooner or later, so go ahead. But let's finish your lesson first, because I have a feeling it's going somewhere.
+    데클런: 다들 언젠가는 그 사람 얘길 묻더라. 그러니까 물어봐. 근데 네 수업부터 끝내자. 어딘가로 가고 있는 느낌이거든.
 
 037. OWEN: Okay. I pulled last week's Ledra payments again while you were talking, and they're right here. Let me run it.
     오언: 알겠어요. 말씀하시는 동안 지난주 그 레드라 송금들을 다시 뽑아 놨어요. 여기 있어요. 돌려 볼게요.
@@ -185,8 +185,8 @@
 057. OWEN: Okay, I'm fed and ready, so teach me the accountant thing.
     오언: 좋아요, 배도 채웠고 준비됐어요. 그 회계사 비법 가르쳐 주세요.
 
-058. DECLAN: Very funny. Double-entry bookkeeping is five hundred years old, and it's still the best lie detector anybody ever invented.
-    데클런: 웃기시네. 복식부기는 500년 된 거야. 그런데 아직도 인류가 만든 최고의 거짓말 탐지기지.
+058. DECLAN: Pull up a chair, then. Double-entry bookkeeping is five hundred years old, and it's still the best lie detector anybody ever invented.
+    데클런: 그럼 의자 끌고 와. 복식부기는 500년 된 거야. 그런데 아직도 인류가 만든 최고의 거짓말 탐지기지.
 
 059. OWEN: Five hundred years? So it's older than Minnesota, and that's saying something.
     오언: 500년이요? 미네소타보다 오래됐네요. 그거 대단한 거예요.
@@ -362,8 +362,8 @@
 116. DECLAN: And who's the customer, kid?
     데클런: 그럼 고객이 누군데, 꼬맹아?
 
-117. OWEN: We do, because the customer is the Agency. So somebody in this building said yes to every name on this list.
-    오언: 저희요. 고객은 에이전시니까요. 그러니까 이 건물 안 누군가가 이 명단 이름 하나하나에 다 승인을 한 거네요.
+117. OWEN: We are. The customer is the Agency, so somebody in this building said yes to every name on this list.
+    오언: 저희요. 고객은 에이전시니까, 이 건물 안 누군가가 이 명단 이름 하나하나에 다 승인을 한 거네요.
 
 118. DECLAN: Celeste said "thresholds." She didn't say anything about a list, and she didn't say anybody here had signed off on it.
     데클런: 셀레스트는 "기준선"이라고 했어. 명단 얘기는 한마디도 안 했고, 여기 누가 승인했다는 말도 안 했지.
@@ -395,8 +395,8 @@
 127. OWEN: Do you want me to stop? I'm asking seriously, because I'm the one with a career here, and you can go back to the FBI any time.
     오언: 그만할까요? 진지하게 묻는 거예요. 여기서 경력이 걸린 건 저고, 데클런은 언제든 FBI로 돌아가면 되잖아요.
 
-128. DECLAN: Then stop, and I'd understand. But it's your call, kid.
-    데클런: 그럼 멈춰. 난 이해해. 근데 그건 네가 정할 일이야, 꼬맹아.
+128. DECLAN: If you stop, I'll understand. But it's your call, kid.
+    데클런: 멈춰도 난 이해해. 근데 그건 네가 정할 일이야, 꼬맹아.
 
 129. OWEN: I'm exporting it, because my mom didn't raise a quitter.
     오언: 내보낼게요. 우리 엄마는 중간에 그만두는 애로 절 안 키우셨거든요.

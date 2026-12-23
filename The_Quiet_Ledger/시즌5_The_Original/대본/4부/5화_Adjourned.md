@@ -31,7 +31,7 @@
 006. LENA: Owen, did you sleep at all, or were you reading the Senate calendar again?
     레나: 오언, 잠은 좀 잤어요, 아니면 또 상원 일정표 읽었어요?
 
-007. OWEN: I read both calendars, the House one and the Senate one, and they don't agree about anything, including what day it is, which is impressive for two groups that share one building.
+007. OWEN: I read both calendars, the House one and the Senate one. They don't agree about anything, not even what day it is. That's impressive for two groups that share one building.
     오언: 둘 다 읽었어요. 하원 거랑 상원 거요. 근데 둘이 아무것도 안 맞아요. 오늘이 무슨 요일인지까지도요. 건물 하나를 같이 쓰는 두 집단치고는 대단하죠.
 
 008. LENA: Today's word is pereryv. It means a break, or a recess. At my school, it was the ten minutes between lessons when everybody ran outside.
@@ -97,8 +97,8 @@
 028. GRACE: It's been there since the beginning, and no President has used it.
     그레이스: 처음부터 거기 있던 문장이에요. 그리고 어떤 대통령도 쓴 적이 없어요.
 
-029. DECLAN: So it's a door nobody uses, usually behind the refrigerator.
-    데클런: 그러니까 아무도 안 쓰는 문이네요. 보통 냉장고 뒤에 있는.
+029. DECLAN: So it's the door nobody uses, the one behind the refrigerator.
+    데클런: 그러니까 아무도 안 쓰는 문이네요. 냉장고 뒤에 있는 그 문.
 
 030. TESS: Sorry I'm late. My visitor badge says "Public," because I don't have a badge that says anything else anymore.
     테스: 늦어서 미안해요. 내 방문증엔 "일반인"이라고 적혀 있어요. 이제 다른 말이 적힌 출입증이 없으니까.
@@ -166,7 +166,7 @@
 051. PRESIDENT: Good morning. For three days, the two Houses of Congress have been unable to agree on the time of their adjournment, and the country's business has stopped while they argue.
     대통령: 안녕하십니까. 사흘 동안 양원은 휴회 시기에 합의하지 못했고, 그들이 다투는 동안 나라의 일은 멈춰 있었습니다.
 
-052. TESS: He's starting with the calendar, Grace, exactly the way you said he would.
+052. TESS: He's starting with the calendar, Grace, just the way you said he would.
     테스: 일정표부터 시작하네요, 그레이스. 딱 당신이 말한 대로요.
 
 053. PRESIDENT: The Constitution gives the President one duty in exactly this case, and this morning I signed a proclamation that reads: "The two Houses having disagreed on the time of adjournment, I hereby adjourn the Congress to such time as I shall think proper."
@@ -331,8 +331,8 @@
 106. CAPTAIN: They're Congress's doors, Colonel, and my officers stand at them by law.
     대장: 의회의 문입니다, 대령님. 그리고 법에 따라 제 경관들이 그 앞에 섭니다.
 
-107. BAILEY: Then my soldiers won't stand at them. Show me tonight where your doors are, Captain, and I'll show you where my people will be, which will be somewhere far away from those doors.
-    베일리: 그럼 제 병사들은 그 앞에 서지 않습니다. 오늘 밤 대장님의 문이 어디 있는지 보여 주시면, 제 사람들이 어디 있을지 보여 드리겠습니다. 그 문에서 멀리 떨어진 곳일 겁니다.
+107. BAILEY: Then my soldiers won't stand at them. Show me tonight where your doors are, Captain, and I'll show you where my people will be. It won't be anywhere near those doors.
+    베일리: 그럼 제 병사들은 그 앞에 서지 않습니다. 오늘 밤 대장님의 문이 어디 있는지 보여 주시면, 제 사람들이 어디 있을지 보여 드리겠습니다. 그 문 근처는 절대 아닐 겁니다.
 
 108. CAPTAIN: I can meet you at eight, at the corner by the federal office building. We're bringing in officers from other cities, too.
     대장: 8시에 연방 청사 옆 모퉁이에서 뵐 수 있습니다. 다른 도시 경관들도 불러오는 중입니다.
@@ -400,8 +400,8 @@
 129. DECLAN: The television is late, Lena. I'm passing families with kids on their shoulders, two nurses still in their scrubs, and an old man carrying a folding chair like he plans to stay all week.
     데클런: 텔레비전이 늦은 거예요, 레나. 애들을 목말 태운 가족들, 아직 근무복 차림인 간호사 둘, 그리고 일주일 내내 있을 것처럼 접이식 의자를 든 할아버지를 지나치고 있어요.
 
-130. LENA: What are they carrying? Tell me exactly, the way you'd write it in your notebook.
-    레나: 사람들이 뭘 들고 있어요? 정확히 말해 줘요. 수첩에 적듯이요.
+130. LENA: What are they carrying? Tell me the way you'd write it in your notebook.
+    레나: 사람들이 뭘 들고 있어요? 수첩에 적듯이 말해 줘요.
 
 131. DECLAN: Candles in paper cups, Lena, so the wind doesn't take them. Somebody's handing them out at the corner for free.
     데클런: 종이컵에 꽂은 초요, 레나. 바람에 꺼지지 않게요. 모퉁이에서 누가 공짜로 나눠 주고 있어요.
@@ -409,8 +409,8 @@
 132. LENA: Are there signs? Can you tell which side anybody is on?
     레나: 피켓 있어요? 누가 어느 편인지 알 수 있어요?
 
-133. DECLAN: There are signs, but I honestly can't tell. One says "Let Them Meet," and the man holding it is wearing the other side's hat, and the woman next to him is sharing her candle.
-    데클런: 피켓은 있는데, 솔직히 모르겠어요. 하나는 "모이게 하라"고 적혀 있는데, 그걸 든 남자는 반대편 모자를 쓰고 있고, 옆의 여자는 그 남자랑 초를 나눠 쓰고 있어요.
+133. DECLAN: There are signs, but I honestly can't tell. One says "Let Them Meet." The man holding it is wearing the other side's hat, and the woman next to him is sharing her candle.
+    데클런: 피켓은 있는데, 솔직히 모르겠어요. 하나는 "모이게 하라"고 적혀 있어요. 그걸 든 남자는 반대편 모자를 쓰고 있고, 옆의 여자는 그 남자랑 초를 나눠 쓰고 있어요.
 
 134. LENA: Okonkwo's office says members are landing every hour. Grace is at the airport with a list, checking off names.
     레나: 오콩코 의원실에서 의원들이 매시간 도착하고 있대요. 그레이스는 명단을 들고 공항에서 이름을 지우고 있고요.

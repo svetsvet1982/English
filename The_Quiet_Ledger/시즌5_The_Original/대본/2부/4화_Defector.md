@@ -404,7 +404,7 @@
 130. ILYA: I can explain a hand. I cannot identify a man. If a lawyer asks me who the boy from Ryazan is today, the honest answer is that I do not know.
     일리야: 저는 손 하나를 설명할 수 있습니다. 사람을 특정할 수는 없어요. 변호사가 오늘의 '랴잔 소년'이 누구냐고 물으면, 정직한 대답은 모른다는 겁니다.
 
-131. TESS: That's exactly why I approved this interview, and I'll say so in a hearing room if I'm asked. A witness who knows the edge of what he knows is worth three who don't, and juries can tell the difference.
+131. TESS: That's why I approved this interview, and I'll say so in a hearing room if I'm asked. A witness who knows the edge of what he knows is worth three who don't, and juries can tell the difference.
     테스: 바로 그래서 이 면담을 승인한 거예요. 물으면 청문회장에서도 그렇게 말할 겁니다. 자기가 아는 것의 경계를 아는 증인 한 명이 모르는 세 명보다 낫고, 배심원들은 그 차이를 알아봅니다.
 
 132. ILYA: If a subpoena comes, I will sit in a closed session and answer for as long as they want.

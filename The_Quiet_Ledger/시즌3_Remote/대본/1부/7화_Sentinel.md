@@ -38,7 +38,7 @@
 008. LENA: "Brent from Sentinel, nice young man, wouldn't take coffee." So a man came to the house and didn't want coffee, and that's not a crime, even in Erie.
     레나: "센티널에서 온 브렌트, 착한 젊은이, 커피는 안 마심." 그러니까 어떤 남자가 와서 커피를 안 마셨다는 거네요. 이리에서도 그건 범죄가 아니에요.
 
-009. DECLAN: You've met Bonnie, Lena. Refusing her coffee is like walking into my mother's kitchen and saying you already ate, and nobody does that unless they've got a reason.
+009. DECLAN: You've met Bonnie, Lena. Refusing her coffee is like walking into my mother's kitchen and saying you already ate. Nobody does that unless they've got a reason.
     데클런: 보니 만나 봤잖아요, 레나. 그 사람 커피를 거절하는 건 우리 엄마 부엌에 들어가서 밥 먹고 왔다고 하는 거랑 같아요. 이유가 없으면 아무도 그런 짓 안 해요.
 
 010. LENA: That's your evidence, Walsh? A man was rude to a waitress and her coffee pot?
@@ -308,13 +308,13 @@
 098. TESS: He's right about the chairs. Did he say anything about Celeste?
     테스: 의자는 맞는 말이네. 셀레스트에 대해선 아무 말 없었어?
 
-099. RUIZ: He said nothing about either. When my partner said Celeste's name, he just smiled at the wall. And her lawyer called me this evening, which surprised me.
-    루이스: 아무 말도 없었어요. 파트너가 셀레스트 이름을 말하니까 벽 보고 웃기만 하더군요. 그리고 오늘 저녁에 그 여자 변호사가 전화했어요. 놀랐죠.
+099. RUIZ: He didn't say a word about her. When my partner said Celeste's name, he just smiled at the wall. And her lawyer called me this evening, which surprised me.
+    루이스: 그 여자에 대해선 한마디도 안 했어요. 파트너가 셀레스트 이름을 말하니까 벽 보고 웃기만 하더군요. 그리고 오늘 저녁에 그 여자 변호사가 전화했어요. 놀랐죠.
 
 100. DECLAN: Her lawyer called the FBI on the night we arrested somebody else?
     데클런: 우리가 딴 사람 체포한 날 밤에 그 변호사가 FBI에 전화를 했다고요?
 
-101. RUIZ: Because news travels fast inside a jail, Walsh. She wants to see you tomorrow, only you, at the Alexandria jail at ten in the morning.
+101. RUIZ: News travels fast inside a jail, Walsh. She wants to see you tomorrow, only you, at the Alexandria jail at ten in the morning.
     루이스: 구치소 안에선 소식이 빨리 돌거든요, 월시. 내일 당신을 보고 싶대요. 당신만요. 알렉산드리아 구치소, 오전 열 시.
 
 102. TESS: Lee says yes, as long as you don't promise her anything. You're not a lawyer, you're not a prosecutor, and you're definitely not her friend.
@@ -419,7 +419,7 @@
 135. CELESTE: Then wear them, Dec. Vanity is very expensive, and you were never a man who could afford it. I always could, and look where I'm sitting.
     셀레스트: 그럼 써요, 데클런. 허영은 아주 비싸요. 당신은 그걸 감당할 수 있는 남자였던 적이 없고. 난 늘 감당할 수 있었죠. 그리고 내가 지금 어디 앉아 있는지 봐요.
 
-136. DEPUTY: Time is up, Vaughn. Hang up the phone, please, and go and stand by the door.
+136. DEPUTY: Time is up, Vaughn. Hang up the phone, please, and stand by the door.
     교도관: 시간 다 됐습니다, 본. 수화기 내려놓고 문 옆에 서세요.
 
 137. CELESTE: Goodbye for now, Dec. Be careful with Sentinel, because they're much nicer than I ever was, and nice people send flowers.

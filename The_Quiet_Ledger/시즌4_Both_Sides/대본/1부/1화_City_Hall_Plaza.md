@@ -101,8 +101,8 @@
 029. EILEEN: And Father Mike told me the parish office almost hired a bookkeeper off the computer last fall. Nice young man on the video, and it turned out he was nobody at all.
     아일린: 그리고 마이크 신부님이 그러시는데, 작년 가을에 성당 사무실에서 컴퓨터로 경리를 뽑을 뻔했대. 화상으로 보니 멀쩡한 청년이었는데, 알고 보니 아무도 아니었대.
 
-030. DECLAN: That happens a lot more than people think, Ma. That's exactly what the people on the steps are afraid of, and they're not wrong to be afraid of it.
-    데클런: 그런 일이 사람들 생각보다 훨씬 많아요, 엄마. 계단 쪽 사람들이 두려워하는 게 딱 그거고, 그걸 두려워하는 게 틀린 것도 아니에요.
+030. DECLAN: That happens a lot more than people think, Ma. It's what the people on the steps are afraid of, and they're not wrong.
+    데클런: 그런 일이 사람들 생각보다 훨씬 많아요, 엄마. 계단 쪽 사람들이 두려워하는 게 그거고, 그게 틀린 것도 아니에요.
 
 031. EILEEN: Then what are the people on the other side afraid of? That somebody might see their face? Everybody in Dorchester has seen my face for seventy-six years.
     아일린: 그럼 반대쪽 사람들은 뭐가 무섭대? 누가 자기 얼굴 볼까 봐? 도체스터 사람들은 내 얼굴 76년 동안 봤어.
@@ -131,7 +131,7 @@
 039. EILEEN: See? That's a nice thing to say to people who are yelling at you.
     아일린: 봐라. 자기한테 소리 지르는 사람들한테 저렇게 말하기가 쉽니.
 
-040. PRESIDENT: Disagree out loud, stay peaceful, and go home safe to your families tonight. We'll keep arguing on Monday, and that's exactly how it's supposed to work.
+040. PRESIDENT: Disagree out loud, stay peaceful, and go home safe to your families tonight. We'll keep arguing on Monday, and that's how it's supposed to work.
     대통령(TV): 큰 소리로 반대하시고, 평화를 지키시고, 오늘 밤 가족에게 무사히 돌아가십시오. 월요일에 우리는 계속 논쟁할 것이고, 원래 그렇게 돌아가는 겁니다.
 
 041. DECLAN: He sounds calm, which is more than that plaza will be by four.
@@ -155,8 +155,8 @@
 047. ROSE: I heard that, Grandma. I have a hat, a press badge, and two granola bars.
     로즈: 들었어, 할머니. 모자 있고, 기자 배지 있고, 그래놀라 바 두 개 있어.
 
-048. DECLAN: I'm not nervous. I'm doing math about crowds, which is different. What's your story about?
-    데클런: 걱정하는 거 아니야. 군중에 대해 계산하는 중이야. 그건 다른 거야. 기사는 뭐에 대해 쓰는데?
+048. DECLAN: I'm not nervous. I'm estimating the crowd, and that's different. What's your story about?
+    데클런: 걱정하는 거 아니야. 군중 규모를 어림하는 중이야. 그건 다른 거야. 기사는 뭐에 대해 쓰는데?
 
 049. ROSE: Marcus wants four hundred words, both sides, two real people, and numbers, not opinions. He says if I write the word "tense," he's cutting the whole paragraph.
     로즈: 마커스가 400단어 달래. 양쪽, 실제 사람 둘, 의견 말고 숫자. "긴장감"이라는 단어 쓰면 그 문단 통째로 자른대.
@@ -239,7 +239,7 @@
 075. WALT: You want a quote, young lady? Walter Nowak, retired machinist, thirty-eight years at a plant in Lynn. Write down that I'm not against anybody, I'm for something.
     월트: 인용할 말 필요해요, 아가씨? 월터 노와크, 은퇴한 기계공, 린의 공장에서 38년. 난 누구한테 반대하는 게 아니라 뭔가를 지지하는 거라고 적어 줘요.
 
-076. ROSE: What are you for, Mister Nowak? I want to get it exactly right.
+076. ROSE: What are you for, Mister Nowak? I want to get it right.
     로즈: 뭘 지지하시는 거예요, 노와크 씨? 정확하게 적고 싶어서요.
 
 077. WALT: I'm for leaving a man's face alone. Three years ago somebody stole my Social Security number from the company that runs my pension, the same company that promised to protect it.
@@ -350,7 +350,7 @@
 112. ROSE: There's blood, and a paramedic was holding a bandage on him. But he was standing up and yelling at her.
     로즈: 피가 났고, 구급대원이 붕대를 대고 있었어. 근데 삼촌이 서서 그 구급대원한테 소리 지르고 있었어.
 
-113. EILEEN: If he's yelling, he's alive. That boy has yelled at every doctor who ever touched him since nineteen seventy-eight.
+113. EILEEN: If he's yelling, he's alive. That boy has yelled at every doctor who's touched him since nineteen seventy-eight.
     아일린: 소리 지르면 살아 있는 거야. 그 애는 1978년부터 자기 몸에 손댄 의사마다 소리를 질렀어.
 
 114. ROSE: They're taking him to the ER downtown. He told me to tell Grandma not to come, and to tell you not to let her.
@@ -368,7 +368,7 @@
 118. NURSE: Family of Francis Walsh? I can only bring two people back at a time.
     간호사: 프랜시스 월시 씨 가족분? 한 번에 두 분만 안으로 모실 수 있어요.
 
-119. EILEEN: I'm his mother, this is his brother, and that's his niece, and she's very small, so she barely counts.
+119. EILEEN: I'm his mother, this is his brother, and that's his niece. She's very small, so she barely counts.
     아일린: 난 엄마고, 이쪽은 동생이고, 저 애는 조카예요. 아주 작으니까 거의 안 쳐도 돼요.
 
 120. NURSE: She's taller than I am, ma'am, but fine, all three of you, and please keep your voices down. Triage is full tonight.

@@ -71,7 +71,7 @@
 019. NINA: I'm starting to think traffic is where all your bad ideas come from.
     니나: 당신 나쁜 생각은 다 교통 체증에서 나오는 것 같아요.
 
-020. DECLAN: Traffic and three a.m. are where they come from. Look, if she comes, I'll just listen, and if she doesn't, I'll eat two sandwiches and go back to my dentist with the boat.
+020. DECLAN: Traffic and three in the morning are where they come from. Look, if she comes, I'll just listen, and if she doesn't, I'll eat two sandwiches and go back to my dentist with the boat.
     데클런: 교통 체증하고 새벽 3시가 출처죠. 아무튼, 그 친구가 오면 듣기만 할 거예요. 안 오면 샌드위치 두 개 먹고 보트 가진 치과의사한테 돌아가고요.
 
 021. NINA: And what if she comes and actually tells you something?
@@ -119,7 +119,7 @@
 035. SAMIRA: Wait for the plane.
     사미라: 비행기 지나가고요.
 
-036. DECLAN: Old habits, I guess, because you still do it without even thinking.
+036. DECLAN: Old habits, I guess. You still do it without even thinking.
     데클런: 옛날 버릇이네. 아직도 생각도 안 하고 그러는 거 보니.
 
 037. SAMIRA: Everything about this is an old habit, and that's what scares me. Anyone looking for us on a Friday would look here first.
@@ -134,7 +134,7 @@
 040. DECLAN: She turned sixteen last Saturday, and Kate threw her a party in the backyard. Howard came, and he gave her a first edition of The Spy Who Came in from the Cold.
     데클런: 지난 토요일에 열여섯 됐어. 케이트가 뒷마당에서 파티 열어 줬고. 하워드도 와서 『추운 나라에서 돌아온 스파이』 초판본을 선물하더라.
 
-041. SAMIRA: Of course he did, because he always finds the perfect gift.
+041. SAMIRA: Of course he did. He always finds the perfect gift.
     사미라: 당연히 그러셨겠죠. 그분은 늘 딱 맞는 선물을 찾아내시니까.
 
 042. DECLAN: He wrapped it in brown paper and string, as if it were still 1963. Rose almost cried, and then she pretended she didn't.
@@ -182,7 +182,7 @@
 056. DECLAN: Then a young guy on the Hill who found a strange line in a bill ended up dead in Rock Creek. Did you read about that?
     데클런: 그러고 나서 법안에서 이상한 줄 하나를 찾아낸 의회의 젊은 친구가 록크릭에서 죽은 채로 발견됐어. 기사 봤어?
 
-057. SAMIRA: You mean the jogger, and everybody read about that.
+057. SAMIRA: You mean the jogger? Everybody read about that.
     사미라: 그 조깅하던 사람 말이죠. 다들 봤어요.
 
 058. DECLAN: He had asthma, so he didn't jog. His mother told me he took the stairs at work like they were a mountain.
@@ -194,7 +194,7 @@
 060. DECLAN: Because I need to know whether the place where I saw that shape before is still open, or whether somebody shut the door.
     데클런: 내가 그 모양을 전에 봤던 곳이 아직 열려 있는지, 아니면 누가 문을 닫아 버렸는지 알아야 하니까.
 
-061. SAMIRA: I can't talk about old files, and you know that, because you signed the same paper I did.
+061. SAMIRA: I can't talk about old files, and you know that. You signed the same paper I did.
     사미라: 옛날 파일 얘긴 못 해요. 아시잖아요. 저랑 같은 종이에 서명하셨으면서.
 
 062. DECLAN: I know, and I'm not asking what's in the file. I'm only asking if it still exists.
@@ -203,7 +203,7 @@
 063. SAMIRA: That's the same question wearing a different coat.
     사미라: 그건 코트만 갈아입은 같은 질문이에요.
 
-064. DECLAN: Hey, that's my line, and you just stole it from me.
+064. DECLAN: Hey, that's my line. You just stole it from me.
     데클런: 야, 그거 내 대사잖아. 방금 훔쳤네.
 
 065. SAMIRA: You said it to me on this bench, years ago, when I asked you why you looked so angry all the time.
@@ -227,7 +227,7 @@
 071. SAMIRA: Does Howard know you're doing this? I want you to tell me the truth.
     사미라: 선배가 이러고 다니는 거 하워드 국장님도 아세요? 솔직하게 말해 주세요.
 
-072. DECLAN: Does he know I'm doing what, exactly, eating shawarma?
+072. DECLAN: Know I'm doing what, eating shawarma?
     데클런: 내가 뭘 하는 걸? 샤와르마 먹는 거?
 
 073. SAMIRA: Don't be cute with me. I mean digging, and I want to know if he knows.
@@ -242,13 +242,13 @@
 076. DECLAN: It's the only one I've got. Last month I saw him somewhere I didn't expect to see him, with somebody I didn't expect.
     데클런: 내가 가진 대답은 그것뿐이야. 지난달에 그분을 생각도 못 한 곳에서, 생각도 못 한 사람이랑 있는 걸 봤어.
 
-077. SAMIRA: Stop, and don't tell me who it was, because I don't want to know.
+077. SAMIRA: Stop. Don't tell me who it was, because I don't want to know.
     사미라: 그만요. 누군지 말하지 마세요. 알고 싶지 않아요.
 
 078. DECLAN: So it's need to know, just like it was in the old days.
     데클런: 그러니까 '알 필요가 있는 사람만'이라는 거네. 옛날이랑 똑같이.
 
-079. SAMIRA: Exactly. I don't need to know, so I don't. That rule exists for a reason, because it protects the secret, and it protects the person who doesn't hear it.
+079. SAMIRA: Exactly. I don't need to know, so I don't. That rule exists for a reason: it protects the secret, and it protects the person who doesn't hear it.
     사미라: 바로 그거예요. 전 알 필요가 없으니까 안 알아요. 그 규칙엔 이유가 있어요. 비밀도 지켜 주고, 그걸 안 듣는 사람도 지켜 주거든요.
 
 080. DECLAN: I remember the training slide. You don't get information because you're senior, or curious, or nice, but because you can't do your job without it.
@@ -257,7 +257,7 @@
 081. SAMIRA: And right now I can do my job perfectly well without knowing who you saw last month.
     사미라: 그리고 지금 저는 선배가 지난달에 누굴 봤는지 몰라도 일 아주 잘할 수 있어요.
 
-082. DECLAN: Okay, then forget I said anything, because here comes another one.
+082. DECLAN: Okay, then forget I said anything. Here comes another one.
     데클런: 알았어, 그럼 내가 한 말 잊어. 또 하나 온다.
 
 083. SAMIRA: There's one every two minutes at lunch, and you used to time your sentences by them.
@@ -314,7 +314,7 @@
 100. DECLAN: Read in, read out. I used to explain that to new hires by talking about a hotel.
     데클런: 읽어 넣고, 읽어 빼고. 나 신입들한테 그거 호텔에 빗대서 설명하곤 했는데.
 
-101. SAMIRA: I remember, so go ahead, because I want to hear if you've still got it.
+101. SAMIRA: I remember. Go ahead, because I want to hear if you've still got it.
     사미라: 기억나요. 해 보세요. 아직 기억하시는지 듣고 싶어요.
 
 102. DECLAN: Your clearance is the key to the hotel lobby, and a compartment is one locked room upstairs. Being read in means somebody puts your name on that room's list and gives you a key.
@@ -371,14 +371,14 @@
 119. SAMIRA: So don't do this. Whatever you're thinking right now, please don't think it about him.
     사미라: 그러니까 이러지 마세요. 지금 무슨 생각을 하시든, 제발 그분에 대해선 그런 생각 하지 마세요.
 
-120. DECLAN: I'm not thinking anything yet, because I'm only counting, and that's different.
+120. DECLAN: I'm not thinking anything yet. I'm only counting, and that's different.
     데클런: 아직 아무 생각도 안 해. 세는 중일 뿐이야. 그건 다른 거야.
 
 121. SAMIRA: With you, counting and thinking have never been different things.
     사미라: 선배한텐 세는 거랑 생각하는 게 다른 적이 없어요.
 
-122. DECLAN: Then tell me about the other three names on the list, and who they are.
-    데클런: 그럼 명단에 있는 나머지 세 명 얘기 좀 해 줘. 누구야?
+122. DECLAN: Then tell me who the other three names on the list are.
+    데클런: 데클런: 그럼 명단에 있는 나머지 세 명은 누구야?
 
 123. SAMIRA: No, because I've already told you more than I'd tell my priest.
     사미라: 안 돼요. 신부님한테 할 말보다 이미 더 많이 했어요.
@@ -407,8 +407,8 @@
 131. SAMIRA: No, you don't. Thank you for the shawarma. And Declan? I didn't tell you this.
     사미라: 아뇨, 몰라도 돼요. 샤와르마 고마웠어요. 그리고 선배? 이건 제가 말한 거 아니에요.
 
-132. NINA: That was fast, so tell me, did she actually come, or did you eat both sandwiches yourself?
-    니나: 빨리 끝났네요. 그래서요, 진짜 왔어요, 아니면 샌드위치 두 개 혼자 다 먹었어요?
+132. NINA: That was fast. Did she actually come, or did you eat both sandwiches yourself?
+    니나: 니나: 빨리 끝났네요. 진짜 왔어요, 아니면 샌드위치 두 개 혼자 다 먹었어요?
 
 133. DECLAN: She came. I'll see you Monday night at your place, not at the Tune Inn, and not on the phone.
     데클런: 왔어요. 월요일 밤에 당신 집에서 봐요. 튠 인 말고, 전화도 말고요.

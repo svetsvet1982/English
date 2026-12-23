@@ -38,7 +38,7 @@
 008. ROSE: It's a perfect Boston accent, because I learned from the worst. Love you, and don't be weird.
     로즈: 완벽한 보스턴 억양이거든. 최악의 선생한테 배웠으니까. 사랑해, 이상하게 굴지 마.
 
-009. DECLAN: I love you too, and I'll see you Sunday, so goodnight, Rosie.
+009. DECLAN: I love you too. Goodnight, Rosie, and I'll see you Sunday.
     데클런: 아빠도 사랑해. 일요일에 보자. 잘 자, 로지.
 
 010. NINA: Your daughter does a better Declan than you do, which is a little scary.
@@ -47,7 +47,7 @@
 011. DECLAN: She does everything better than I do. Grab a beer from the fridge, and please don't judge the fridge.
     데클런: 걔는 뭐든 나보다 잘해. 냉장고에서 맥주 하나 꺼내. 냉장고 보고 판단은 하지 말고.
 
-012. NINA: There's beer and a bag of Dunkin' coffee beans, and that's it, because that's the whole fridge.
+012. NINA: There's beer and a bag of Dunkin' coffee beans, and that's the whole fridge.
     니나: 맥주랑 던킨 원두 한 봉지, 그게 끝이에요. 이게 냉장고 전부네요.
 
 013. DECLAN: Those are the two food groups, so sit down. I said I needed two days, I took two days, and I think I know whose lock it is.
@@ -149,7 +149,7 @@
 045. DECLAN: Part four isn't really a filter, because it's the definition of a "digital asset settlement partner." That's the company that issues the coin and turns it back into dollars for the bank.
     데클런: 넷째는 사실 거름망이 아니야. '디지털 자산 결제 파트너'의 정의거든. 코인을 발행하고, 은행을 위해 그걸 다시 달러로 바꿔 주는 회사.
 
-046. NINA: Wait, so 14(c) doesn't protect the bank at all, because it protects the coin company.
+046. NINA: Wait, so 14(c) doesn't protect the bank at all. It protects the coin company.
     니나: 잠깐만요. 그럼 14(c)는 은행을 보호하는 게 아니라 코인 회사를 보호하는 거네요.
 
 047. DECLAN: It protects the coin company that works for that bank. If the coin company is protected, the pipe stays open, and the bank never has to touch the door.
@@ -242,7 +242,7 @@
 076. ANDRE: Good morning, and sorry I'm late, but I took the long way, with two trains and a bus, like you told me.
     안드레: 안녕하세요. 늦어서 죄송해요. 말씀하신 대로 지하철 두 번에 버스 한 번 타고 돌아서 왔어요.
 
-077. DECLAN: Good, and did anybody look like they were interested in you?
+077. DECLAN: Good. Did anybody seem interested in you?
     데클런: 잘했어. 혹시 너한테 관심 있어 보이는 사람 있었어?
 
 078. ANDRE: A pigeon at Eastern Market looked very interested in me, but then he left with a bagel.
@@ -251,10 +251,10 @@
 079. NINA: You're breathing hard, Andre. Are you okay?
     니나: 숨이 차 보여요, 안드레. 괜찮아요?
 
-080. ANDRE: It's your stairs, because I don't run, Nina, I have asthma. I run for the Metro once a week, and then I need five minutes to recover, so give me a second.
+080. ANDRE: It's your stairs. I don't run, Nina, I have asthma. I run for the Metro once a week, and then I need five minutes to recover, so give me a second.
     안드레: 여기 계단 때문이에요. 저 안 뛰어요, 니나, 천식 있거든요. 일주일에 한 번 지하철 잡으려고 뛰고 나면 5분은 쉬어야 해요. 잠깐만요.
 
-081. DECLAN: Sit down, because there's coffee, and although it's bad, at least it's hot.
+081. DECLAN: Sit down. There's coffee, and it's bad, but at least it's hot.
     데클런: 앉아. 커피 있어. 맛은 없어도 뜨겁긴 해.
 
 082. ANDRE: I brought cookies from the bakery near my mom's place in Baltimore, because she says you can't go to a meeting with empty hands.
@@ -284,7 +284,7 @@
 090. DECLAN: Everything you have is on that one laptop, and nowhere else?
     데클런: 네가 가진 게 전부 그 노트북 한 대에만 있다고? 다른 데는 없고?
 
-091. ANDRE: Only here, I know, and I'll make a copy. Look, this is the Word file that arrived at Legislative Counsel, and it was forwarded three times before it got there.
+091. ANDRE: Only here, I know. I'll make a copy. Look, this is the Word file that arrived at Legislative Counsel, and it was forwarded three times before it got there.
     안드레: 여기에만요, 알아요, 복사본 만들 거예요. 보세요, 이게 입법 고문실에 들어온 워드 파일인데, 거기 도착하기 전에 세 번 전달됐어요.
 
 092. NINA: And the emails don't say who sent it first?
@@ -293,7 +293,7 @@
 093. ANDRE: Each forward strips the name off the one before, so by the end it just looks like it came from a committee account. But the emails forget, and the file doesn't.
     안드레: 전달할 때마다 앞사람 이름이 떨어져 나가서, 마지막엔 그냥 위원회 계정에서 온 것처럼 보여요. 근데 이메일은 잊어도 파일은 안 잊어요.
 
-094. NINA: What do you mean when you say the file doesn't forget?
+094. NINA: What do you mean, the file doesn't forget?
     니나: 파일은 안 잊는다는 게 무슨 뜻이에요?
 
 095. DECLAN: That's the metadata, Nina. Every document keeps a little diary about itself, like who created it, when, on what computer, and who saved it last, and most people never look, because the diary is hidden in a menu.
@@ -311,7 +311,7 @@
 099. NINA: Lydia Farr.
     니나: 리디아 파.
 
-100. ANDRE: And look at the time it was last changed, which was two fourteen in the morning.
+100. ANDRE: And look at when it was last changed: two-fourteen in the morning.
     안드레: 그리고 마지막 수정 시각 보세요. 새벽 2시 14분이에요.
 
 101. DECLAN: Nobody writes a sanctions exemption at two in the morning for fun. At two in the morning, you write because somebody's waiting for it.
@@ -326,10 +326,10 @@
 104. ANDRE: Can I say something that's going to sound naive?
     안드레: 순진하게 들릴 말 하나 해도 돼요?
 
-105. DECLAN: Go ahead, because naive is underrated in this town.
+105. DECLAN: Go ahead. Naive is underrated in this town.
     데클런: 해 봐. 이 동네에선 순진한 게 과소평가돼 있어.
 
-106. ANDRE: Lobbyists write bill language all the time, and it's not illegal, because it's ugly but normal. Half the bills in that building were written by somebody's client first.
+106. ANDRE: Lobbyists write bill language all the time. It's not illegal; it's ugly, but normal. Half the bills in that building were written by somebody's client first.
     안드레: 로비스트가 법안 문구 쓰는 건 늘 있는 일이고, 불법도 아니에요. 보기 흉해도 흔한 일이죠. 저 건물 법안 절반은 처음엔 누군가의 고객이 쓴 거예요.
 
 107. NINA: So what makes this one different from all the others?
@@ -362,7 +362,7 @@
 116. ANDRE: Then how about the Footnote Club?
     안드레: 그럼 각주 클럽은 어때요?
 
-117. DECLAN: Absolutely not, because we're just three people with a bad feeling.
+117. DECLAN: Absolutely not. We're just three people with a bad feeling.
     데클런: 절대 안 돼. 우린 그냥 기분 나쁜 예감 가진 세 사람이야.
 
 118. NINA: In this town, three people with a bad feeling is a team. So who does what?
@@ -377,7 +377,7 @@
 121. DECLAN: Then that's interesting too, because somebody working for a foreign bank without saying so is a story by itself.
     데클런: 그것도 흥미롭지. 외국 은행을 위해 일하면서 그걸 안 밝혔다면 그 자체로 기사니까.
 
-122. ANDRE: And what about me, what do you want me to do?
+122. ANDRE: And what about me? What do I do?
     안드레: 그럼 저는요? 저는 뭘 하면 돼요?
 
 123. DECLAN: You watch the bill, meaning who's pushing for 14(c), who's quiet about it, and when the markup is. And you do nothing that looks unusual.
@@ -404,7 +404,7 @@
 130. DECLAN: Walsh.
     데클런: 월시입니다.
 
-131. ANDRE: It's Andre, and I'm sorry it's so late, but were you asleep?
+131. ANDRE: It's Andre. I'm sorry to call so late. Were you asleep?
     안드레: 안드레예요. 너무 늦게 죄송해요. 주무셨어요?
 
 132. DECLAN: I'm from Boston, and we don't sleep in January, so what's wrong?
@@ -416,7 +416,7 @@
 134. DECLAN: Can you see anybody inside the car from where you are?
     데클런: 거기서 차 안에 누가 있는지 보여?
 
-135. ANDRE: No, it's too dark, and it's probably just a guy waiting for his girlfriend. This is D.C., where everybody's waiting for somebody.
+135. ANDRE: No, it's too dark, and it's probably just a guy waiting for his girlfriend. This is Washington, where everybody's waiting for somebody.
     안드레: 아니요, 너무 어두워요. 아마 여자 친구 기다리는 남자겠죠. 여긴 다들 누군가를 기다리는 D.C.잖아요.
 
 136. DECLAN: Maybe it is, but lock your door, stay inside tonight, and don't go to the window again. Did you make that copy?

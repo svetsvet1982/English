@@ -122,7 +122,7 @@
 036. DECLAN: Is there any particular firm that I shouldn't look at?
     데클런: 특별히 내가 보지 말아야 할 회사 있어?
 
-037. GLORIA: I definitely wouldn't look at a little firm with a man's last name on the door, which is called Anselm Advisory. It's a GmbH.
+037. GLORIA: I definitely wouldn't look at a little firm with a man's last name on the door: Anselm Advisory. It's a GmbH.
     글로리아: 문에 남자 성이 붙은 작은 회사는 절대 안 쳐다볼 거야. 안셀름 어드바이저리라는 데. GmbH야.
 
 038. DECLAN: A GmbH is basically the German version of an LLC.
@@ -191,8 +191,8 @@
 059. GLORIA: I ordered a coconut cream pie to go, and it's on your bill, because I've earned it.
     글로리아: 코코넛 크림 파이 포장으로 시켰어. 네 계산서에 있어. 난 그럴 자격 있거든.
 
-060. NINA: I brought two coffees, as the deal says, and also a croissant, because you look like a man who forgot breakfast.
-    니나: 계약대로 커피 두 잔 가져왔어요. 그리고 크루아상도요. 아침 까먹은 사람 얼굴이라서요.
+060. NINA: I brought two coffees, as the deal says, and also a croissant, because I know you skipped breakfast.
+    니나: 니나: 계약대로 커피 두 잔 가져왔어요. 그리고 크루아상도요. 아침 걸렀을 게 뻔하니까.
 
 061. DECLAN: I didn't forget it, I chose not to have it, and there's a difference.
     데클런: 까먹은 거 아니야. 안 먹기로 한 거지. 차이가 있어.
@@ -263,7 +263,7 @@
 083. DECLAN: He's got the same folded page.
     데클런: 똑같이 접힌 책장이네.
 
-084. NINA: And look at the coat, which is a long gray overcoat with that dark collar. It's the same coat, so doesn't this man own any other coat?
+084. NINA: And look at the coat, which is a long gray overcoat with that dark collar. It's the same coat. Doesn't this man own any other coat?
     니나: 그리고 코트 봐요. 어두운 칼라 달린 긴 회색 오버코트. 같은 코트예요. 이 사람 다른 코트는 없어요?
 
 085. DECLAN: When an Austrian buys a good coat, he commits to it. It's like a marriage, except that it lasts.
@@ -284,7 +284,7 @@
 090. NINA: And Lydia wrote Section 14(c), because her username was on the draft at two fourteen in the morning.
     니나: 그리고 리디아가 14(c)를 썼잖아요. 새벽 2시 14분에 초안 파일에 리디아 사용자 이름이 찍혀 있었으니까.
 
-091. DECLAN: So the bank that 14(c) protects has a friend in Vienna, and the friend in Vienna has coffee with the lobbyist who typed it, which makes a straight line.
+091. DECLAN: So the bank that 14(c) protects has a friend in Vienna, and the friend in Vienna has coffee with the lobbyist who typed it. That's a straight line.
     데클런: 그러니까 14(c)가 보호하는 은행엔 빈에 친구가 있고, 그 빈 친구는 그 조항을 타이핑한 로비스트랑 커피를 마셔. 이건 일직선이야.
 
 092. NINA: He said something to her that day, "Accidents make people nervous," and that was two weeks after Andre died.
@@ -299,8 +299,8 @@
 095. DECLAN: Today you have an ear, a coat, and a website, and on Monday the FBI was in my apartment. If you publish now, Viktor gets a lawyer and Lydia gets a lawyer, and we get nothing.
     데클런: 오늘 네가 가진 건 귀, 코트, 홈페이지야. 월요일엔 FBI가 우리 집에 있었고. 지금 내보내면 빅토르도 변호사 사고, 리디아도 변호사 사고, 우린 아무것도 못 얻어.
 
-096. NINA: You always say "not yet," every single time, Declan.
-    니나: 맨날 '아직'이래. 매번요, 데클런.
+096. NINA: You say "not yet" every single time, Declan.
+    니나: 니나: 당신은 매번 '아직'이래요, 데클런.
 
 097. DECLAN: And I'm always right, so sleep on it. Besides, there's a second company we haven't looked at.
     데클런: 그리고 난 맨날 맞지. 그러니까 하룻밤 자면서 생각해 봐. 게다가 아직 안 본 회사가 하나 더 있어.
@@ -317,7 +317,7 @@
 101. DECLAN: Nobody, as usual, because Virginia doesn't ask for the members of an LLC. There's a registered agent, which is a small law office in Richmond, but the name means nothing to me.
     데클런: 늘 그렇듯 아무도 아니야. 버지니아는 LLC 구성원을 안 물어보거든. 등록 대리인은 있는데, 리치먼드의 작은 법률 사무소야. 근데 이름 봐도 아무 생각 안 나.
 
-102. NINA: And you can't just go to Treasury and ask, when that's what Treasury is for?
+102. NINA: And you can't just go to Treasury and ask? Isn't that what Treasury is for?
     니나: 재무부에 가서 그냥 물어보면 안 돼요? 재무부가 그러라고 있는 거잖아요.
 
 103. DECLAN: Treasury used to collect that, but then American companies were exempted. A Virginia LLC owned by Virginians, or by anybody, can stay invisible, and it's legal now.
@@ -332,7 +332,7 @@
 106. NINA: So it's a company that does nothing, very, very punctually.
     니나: 그러니까 아무것도 안 하는 회사가, 아주아주 꼬박꼬박.
 
-107. DECLAN: That's exactly what a mailbox for money looks like when somebody's careful.
+107. DECLAN: That's what a mailbox for money looks like when somebody's careful.
     데클런: 누가 조심스럽게 만든 돈 받는 우체통이 딱 그렇게 생겼어.
 
 108. NINA: When was it formed?
@@ -347,7 +347,7 @@
 111. DECLAN: I wrote it once on the left, because facts go on the left.
     데클런: 왼쪽에 한 번 적었어. 사실은 왼쪽에 가니까.
 
-112. NINA: And then you wrote something on the right and drew an arrow, so what's on the right side?
+112. NINA: And then you wrote something on the right and drew an arrow. What's on the right side?
     니나: 그리고 오른쪽에 뭘 적고 화살표를 그었잖아요. 오른쪽엔 뭐가 있어요?
 
 113. DECLAN: Suspicions go on the right, and my suspicions aren't for reading, not even by you.
@@ -383,7 +383,7 @@
 123. DECLAN: Go home and get the photos ready, Nina, but don't send them to anybody, not even your editor.
     데클런: 집에 가서 사진 정리해 둬, 니나. 근데 아무한테도 보내지 마, 편집장한테도.
 
-124. DECLAN: Gloria, you never call me after work, so what's wrong?
+124. DECLAN: Gloria, you never call me after work. What's wrong?
     데클런: 글로리아, 너 퇴근하고 나한테 전화 안 하잖아. 무슨 일이야?
 
 125. GLORIA: I'm calling from my car, in a parking garage, on my personal phone, and that's what's wrong.

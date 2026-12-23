@@ -140,8 +140,8 @@
 042. DECLAN: Pawn goes to d5. Now answer his question, Howard.
     데클런: 폰 d5. 이제 검사님 질문에 답하세요, 하워드.
 
-043. LEE: I don't, actually. Last week you said, "I was never the only gardener." What did you mean by that?
-    리 검사: 실제로 안 좋아합니다. 지난주에 "정원사는 나 하나가 아니었다"고 하셨죠. 무슨 뜻이었습니까?
+043. LEE: Then let me ask it plainly. Last week you said, "I was never the only gardener." What did you mean by that?
+    리 검사: 그럼 분명하게 묻겠습니다. 지난주에 "정원사는 나 하나가 아니었다"고 하셨죠. 무슨 뜻이었습니까?
 
 044. HOWARD: I'll play pawn to g3. I meant exactly what I said.
     하워드: 폰 g3으로 두지. 말한 그대로의 뜻입니다.
@@ -242,8 +242,8 @@
 076. DECLAN: Then why tell anyone? You could have kept your deal simple.
     데클런: 그럼 왜 말한 거예요? 거래를 단순하게 끝낼 수도 있었잖아요.
 
-077. HOWARD: Because I'm sixty-five, in a jail with no chessboard, and somebody I trusted is still sleeping well at night. I find I don't like that, and I didn't expect to mind so much.
-    하워드: 나는 예순다섯이고, 체스판도 없는 구치소에 있는데, 내가 믿었던 누군가는 아직 밤에 잘 자고 있으니까. 그게 싫더군. 이렇게까지 신경 쓰일 줄은 몰랐어.
+077. HOWARD: Because I'm sixty-five, in a jail with no chessboard, and somebody I trusted is still sleeping well at night. I find that I mind that much more than I expected to.
+    하워드: 나는 예순다섯이고, 체스판도 없는 구치소에 있는데, 내가 믿었던 누군가는 아직 밤에 잘 자고 있으니까. 그게 생각보다 훨씬 신경 쓰이더군.
 
 078. DECLAN: I'll castle too. That's the first thing you've said today that I actually believe.
     데클런: 저도 캐슬링할게요. 오늘 하신 말 중에 처음으로 믿기는 말이네요.
@@ -317,7 +317,7 @@
 101. LEE: Two hours of my afternoon, and I got a gardening tip.
     리 검사: 오후 두 시간을 썼는데 원예 팁 하나 얻었네요.
 
-102. TESS: You got more than that. You got "someone who waters," and you got "who signs the checks," and those point in two directions.
+102. TESS: You got more than that. You got "someone who waters" and "who signs the checks," and those point in two different directions.
     테스: 그것보단 많이 얻으셨어요. "물 주는 사람"이랑 "수표에 서명하는 사람". 두 방향을 가리키잖아요.
 
 103. LEE: I got a man trading crumbs for a prison near his son. Walsh, what did you hear in there that I didn't?

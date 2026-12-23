@@ -26,7 +26,7 @@
 004. DECLAN: So what you're telling me is that this is a hostage call.
     데클런: 그러니까 이게 인질 전화라는 거네.
 
-005. FRANKIE: Basically, yeah, so say something nice to her so I can eat before the gravy gets a skin.
+005. FRANKIE: Basically, yeah. Say something nice to her so I can eat before the gravy gets a skin.
     프랭키: 그런 셈이지. 그러니까 그레이비에 막 생기기 전에 먹게 엄마한테 좋은 말 좀 해 봐.
 
 006. EILEEN: Is that Declan? Frankie, put him on the speaker, because I want to hear his voice.
@@ -56,7 +56,7 @@
 014. DECLAN: Then let's talk fast. How's the snow up there? The radio said Dorchester got buried.
     데클런: 그럼 빨리 얘기하자. 거기 눈은 어때? 라디오에선 도체스터가 눈에 파묻혔다던데.
 
-015. FRANKIE: It's wicked bad, with fourteen inches on Saturday. I shoveled out my spot on Dot Ave for an hour and put the lawn chair in it like a civilized person, but when I came home, Mrs. Doherty's Buick was sitting in it.
+015. FRANKIE: It's wicked bad, with fourteen inches on Saturday. I shoveled out my spot on Dot Ave for an hour and put the lawn chair in it like a civilized person, but when I came home, Missus Doherty's Buick was sitting in it.
     프랭키: 장난 아니야, 토요일에 14인치 왔어. 도트 애비뉴에 내 자리 한 시간 동안 치우고 문명인답게 접이식 의자까지 갖다 놨는데, 집에 와 보니 도허티 아줌마 뷰익이 거기 서 있더라.
 
 016. DECLAN: Wait, she actually moved your space saver?
@@ -68,10 +68,10 @@
 018. DECLAN: She's eighty-one years old and you're a homicide detective, so I think you can take her.
     데클런: 아줌마는 여든하나고 형은 강력계 형사잖아. 이길 수 있을 것 같은데.
 
-019. FRANKIE: You don't know Mrs. Doherty, because she's been running this street since Nixon. Anyway, that's enough about my parking, because you sound weird.
+019. FRANKIE: You don't know Missus Doherty. She's been running this street since Nixon. Anyway, enough about my parking, because you sound weird.
     프랭키: 넌 도허티 아줌마를 몰라. 닉슨 때부터 이 골목을 쥐고 계신 분이야. 아무튼 내 주차 얘긴 됐고, 너 목소리가 이상해.
 
-020. DECLAN: I don't sound weird, Frankie, because this is just my normal voice.
+020. DECLAN: I don't sound weird, Frankie. This is just my normal voice.
     데클런: 안 이상해, 형. 이게 그냥 원래 내 목소리야.
 
 021. FRANKIE: You sound like you did in eighth grade, when you broke Dad's radio and hid it in the basement behind the oil tank for a week.
@@ -155,7 +155,7 @@
 047. FRANKIE: A sales pitch, like the car dealers on the Southern Artery give you.
     프랭키: 영업 자료라니, 서던 아터리 자동차 딜러들이 하는 거 같은 거네.
 
-048. DECLAN: It's exactly like a car dealer. Hedge funds make these slide shows for rich investors that say, "Look how smart we are, and here are our best trades," and there are forty pages of it sitting in a public court file.
+048. DECLAN: It's just like a car dealer. Hedge funds make these slide shows for rich investors that say, "Look how smart we are, and here are our best trades," and there are forty pages of it sitting in a public court file.
     데클런: 딱 자동차 딜러야. 헤지펀드는 돈 많은 투자자들한테 "우리가 얼마나 똑똑한지 보세요, 이게 우리 최고의 거래예요" 하는 슬라이드를 만들어. 그게 40쪽이나 법원 공개 서류에 그냥 들어 있어.
 
 049. FRANKIE: Wait, the guy put his best moves in a PowerPoint and handed it to strangers?
@@ -167,7 +167,7 @@
 051. FRANKIE: It's the same with my guys, because half my confessions start with, "You know what I did? I was wicked smart about it."
     프랭키: 우리 쪽 놈들도 똑같아. 내가 받는 자백 절반은 "내가 뭘 했는지 알아요? 완전 머리 좋게 했다니까요"로 시작하거든.
 
-052. DECLAN: Look at page twenty-two, which says "Case study: Ledra Commercial Bank senior notes," and notes are bonds. So that's why a hedge fund in Greenwich cares about a little bank in Cyprus, because Halyard's been trading its debt for years.
+052. DECLAN: Look at page twenty-two, which says "Case study: Ledra Commercial Bank senior notes," and notes are bonds. That's why a hedge fund in Greenwich cares about a little bank in Cyprus: Halyard's been trading its debt for years.
     데클런: 22쪽 봐. "사례 연구: 레드라 상업은행 선순위 채권"이라고 돼 있는데, 노트가 채권이란 뜻이야. 그래서 그리니치 헤지펀드가 키프로스의 작은 은행에 신경을 쓴 거야. 핼야드가 몇 년째 그 은행 빚을 사고팔아 왔거든.
 
 053. FRANKIE: Okay, smart one, explain bonds to a dummy with a badge and a gun.
@@ -203,7 +203,7 @@
 063. FRANKIE: Why did they fall? Did somebody at the bank get caught with his hand in the jar?
     프랭키: 왜 떨어졌는데? 은행에서 누가 돈 빼먹다 걸렸어?
 
-064. DECLAN: That's what I'm checking right now, because I've got the Treasury press releases open in another window, so hold on.
+064. DECLAN: That's what I'm checking right now. I've got the Treasury press releases open in another window, so hold on.
     데클런: 그걸 지금 확인하는 중이야. 다른 창에 재무부 보도자료 띄워 놨거든. 잠깐만.
 
 065. EILEEN: Frankie, the roast is getting cold! Tell your brother to call back on a Sunday like a normal person!
@@ -275,7 +275,7 @@
 087. DECLAN: It's from July 2023, but this time Halyard didn't short the bonds. They bought a lot of them, and the price jumped twenty-two percent.
     데클런: 2023년 7월이야. 근데 이번엔 핼야드가 공매도한 게 아니라 엄청 많이 샀어. 그리고 가격이 22퍼센트 뛰었어.
 
-088. FRANKIE: So now they're betting that the bank goes up, but why would they do that?
+088. FRANKIE: So now they're betting the bank goes up? Why would they do that?
     프랭키: 이번엔 은행이 오른다는 데 걸었네. 근데 왜?
 
 089. DECLAN: Because sometimes Treasury opens a door instead of closing one, and it's called a general license. It's basically a permission slip that says, "Okay, these payments can go through, even with the sanctions."
@@ -329,11 +329,11 @@
 105. DECLAN: It worked for twenty years, because nobody at that table ever asked twice.
     데클런: 20년 동안 통했잖아. 그 식탁에서 두 번 물어본 사람 아무도 없었으니까.
 
-106. FRANKIE: It never worked, kid, because she tells the bingo ladies you're a spy.
+106. FRANKIE: It never worked, kid. She tells the bingo ladies you're a spy.
     프랭키: 한 번도 안 통했어, 꼬마야. 엄마는 빙고 아줌마들한테 너 스파이라고 말하고 다녀.
 
-107. DECLAN: Great, so that means Mrs. Doherty knows, and the whole parish knows too.
-    데클런: 잘됐네. 그럼 도허티 아줌마도 알고, 성당 전체가 알겠네.
+107. DECLAN: Great, so Missus Doherty knows, which means the whole parish knows.
+    데클런: 데클런: 잘됐네. 그럼 도허티 아줌마도 안다는 거고, 그럼 성당 전체가 아는 거네.
 
 108. FRANKIE: That woman knew it before you did. But listen, kid, I'm serious now, because there's a reporter, a young guy who's dead, a car behind you, and now this. You're not a cop, and you don't carry.
     프랭키: 그 아줌마는 너보다 먼저 알았어. 근데 들어 봐, 꼬마야, 이제 진지하게. 기자, 죽은 젊은 친구, 뒤에 붙은 차, 그리고 이번엔 이거. 넌 경찰이 아니고, 총도 없잖아.
@@ -344,7 +344,7 @@
 110. FRANKIE: A pencil, great, so if anybody comes at you, you can do their taxes.
     프랭키: 연필, 아주 좋네. 누가 덤비면 세금 신고라도 해 주든가.
 
-111. DECLAN: I'll be careful, Frankie, I promise, because I'm not twelve anymore.
+111. DECLAN: I'll be careful, Frankie, I promise. I'm not twelve anymore.
     데클런: 조심할게, 형, 약속해. 나 이제 열두 살 아니야.
 
 112. FRANKIE: You said that when you were twelve too, right before you jumped off the pier at Castle Island on a dare, and I got grounded for a month because I was supposed to be watching you. I'm still watching you.
@@ -353,7 +353,7 @@
 113. EILEEN: Declan, honey, your brother's eating your share of the roast! Come home for Easter, go to Mass, and eat something that isn't a sandwich!
     아일린: 데클런, 아가, 네 형이 네 몫 로스트까지 먹고 있다! 부활절엔 집에 와서 미사도 가고, 샌드위치 말고 다른 것 좀 먹어!
 
-114. DECLAN: I love you too, Ma. Go eat, Frankie, and keep an eye on Mrs. Doherty and her Buick.
+114. DECLAN: I love you too, Ma. Go eat, Frankie, and keep an eye on Missus Doherty and her Buick.
     데클런: 나도 사랑해, 엄마. 형, 가서 밥 먹어. 그리고 도허티 아줌마랑 그 뷰익 조심하고.
 
 115. MO: Coffee again, Declan, at seven in the morning? We've got eggs, we've got hash, and we've got a guy back there who does a very good omelet.
@@ -368,7 +368,7 @@
 118. DECLAN: It looks like a man with a hobby. So did you read it?
     데클런: 취미 있는 남자처럼 보이겠지. 그래서 읽었어?
 
-119. NINA: I read it twice, pages twenty-two to twenty-four. There are three trades in Ledra's bonds, and each one was two days before a Treasury announcement, so tell me there's a word for this.
+119. NINA: I read it twice, pages twenty-two to twenty-four. There are three trades in Ledra's bonds, and each one was two days before a Treasury announcement. Tell me there's a word for this.
     니나: 두 번 읽었어요, 22쪽부터 24쪽까지. 레드라 채권 거래가 세 건인데, 전부 재무부 발표 이틀 전이에요. 이걸 부르는 말이 있다고 해 줘요.
 
 120. DECLAN: On Wall Street, people call it front-running. You trade ahead of news that you're not supposed to know yet, and you collect when everybody else finds out.
@@ -377,7 +377,7 @@
 121. NINA: And it's all in a public court file, Declan, which means I can print this today.
     니나: 그리고 그게 전부 법원 공개 서류에 있잖아요, 데클런. 이거 오늘 당장 기사로 쓸 수 있다는 거예요.
 
-122. DECLAN: You can print that a hedge fund made three very good trades, but that's not a crime. Reed's lawyers will call it "brilliant research" and sue you before lunch, so what you need is the person who told him.
+122. DECLAN: You can print that a hedge fund made three very good trades, but that's not a crime. Reed's lawyers will call it "brilliant research" and sue you before lunch. What you need is the person who told him.
     데클런: 헤지펀드가 아주 잘한 거래 세 번을 했다고는 쓸 수 있지. 근데 그건 범죄가 아니야. 리드 변호사들은 "탁월한 리서치"라고 하고 점심 전에 너 고소할걸. 네가 필요한 건 리드한테 알려 준 사람이야.
 
 123. NINA: Forty-eight hours is your stutter, isn't it? The money moved in three pieces, forty-eight hours apart, and that's the thing you've seen before and can't tell me about.
@@ -392,13 +392,13 @@
 126. DECLAN: It's the same clock.
     데클런: 같은 시계야.
 
-127. NINA: Then I have something for you, too. Reed's jet filed a flight plan this morning on the tracker I've been watching, from Westchester to Reagan National on Friday afternoon, so I called the Hay-Adams, said I was his assistant, and asked to confirm the reservation.
+127. NINA: Then I have something for you, too. Reed's jet filed a flight plan this morning on the tracker I've been watching, from Westchester to Reagan National on Friday afternoon. So I called the Hay-Adams, said I was his assistant, and asked to confirm the reservation.
     니나: 그럼 나도 줄 게 있어요. 내가 지켜보던 플라이트 트래커에 오늘 아침 리드 전용기 비행 계획이 올라왔어요. 금요일 오후, 웨스트체스터에서 레이건 내셔널. 그래서 헤이애덤스에 전화해서 리드 비서인데 예약 확인하겠다고 했죠.
 
 128. DECLAN: That's either brilliant or a felony, and I don't want to know which. So what did they tell you?
     데클런: 천재적이거나 중범죄거나 둘 중 하나네. 어느 쪽인지는 알고 싶지도 않고. 그래서 뭐래?
 
-129. NINA: It's the Lafayette on Friday at eight o'clock, a table for two under "Mr. Reed and guest," but they wouldn't give me the guest's name.
+129. NINA: It's the Lafayette on Friday at eight o'clock, a table for two under "Mister Reed and guest," but they wouldn't give me the guest's name.
     니나: 금요일 8시 라파예트, "리드 씨와 일행" 이름으로 2인석이요. 근데 일행 이름은 안 알려 주더라고요.
 
 130. DECLAN: Then I guess somebody has to go look. Whoever sits across from Callum Reed on Friday night might be the person who knows forty-eight hours early.

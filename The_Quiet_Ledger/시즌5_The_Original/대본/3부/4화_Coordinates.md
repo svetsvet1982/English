@@ -80,7 +80,7 @@
 022. ROSE: He writes like a banker filling out a check. "White mates in two. This one is made up. I promise. H.P." The board is drawn underneath, in pencil.
     로즈: 수표 쓰는 은행원처럼 써요. "백이 두 수 만에 메이트. 이번 건 지어낸 거다. 약속하마. H.P." 그 밑에 판이 연필로 그려져 있어요.
 
-023. DECLAN: Read me the pieces, Rose, exactly as he wrote them, in his order. Don't read them the way you'd set up a board, because this morning his order is the whole point.
+023. DECLAN: Read me the pieces, Rose, just as he wrote them, in his order. Don't read them the way you'd set up a board, because this morning his order is the whole point.
     데클런: 기물을 읽어 줘, 로즈. 아저씨가 쓴 그대로, 그 순서대로. 네가 판에 놓는 순서 말고. 오늘 아침엔 그 순서가 전부거든.
 
 024. ROSE: He never drew the pieces on the board. He drew the board empty and wrote the pieces underneath, in a list. I always thought that was weird.
@@ -260,8 +260,8 @@
 082. OI: According to a man in federal prison, Mister Walsh, who remembers twenty seconds of a stranger's ledger from 2003. Let's be precise about that.
     오이: 연방 교도소에 있는 사람의 말에 따르면이죠, 월시 씨. 2003년에 낯선 사람 장부를 20초 본 걸 기억하는 사람이요. 그건 정확히 해 둡시다.
 
-083. DECLAN: If a client brought me this, I'd send him home with a cookie.
-    데클런: 고객이 이걸 들고 왔으면, 쿠키 하나 쥐여서 집에 보냈을 거예요.
+083. DECLAN: If a client brought me this, I'd send him home to find a receipt.
+    데클런: 고객이 이걸 들고 왔으면, 영수증부터 찾아오라고 집에 돌려보냈을 거예요.
 
 084. OI: Then let me say it properly. A number from a prisoner's memory isn't evidence. It's a place to look.
     오이: 그럼 제대로 말할게요. 수감자의 기억 속 숫자는 증거가 아니에요. 찾아볼 곳이죠.

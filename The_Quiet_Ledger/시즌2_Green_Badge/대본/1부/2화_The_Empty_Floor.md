@@ -137,19 +137,19 @@
 041. OWEN: That's a good line, and I hate it.
     오언: 좋은 말이네요. 그래서 싫어요.
 
-042. DECLAN: That one goes in my notebook. The left page is for facts and the right page is for doubts, just like a ledger, where one side is money in and the other side is money out.
-    데클런: 그건 수첩에 들어가야지. 왼쪽 페이지는 사실, 오른쪽 페이지는 의심이야. 장부랑 똑같지. 한쪽은 들어온 돈, 다른 쪽은 나간 돈.
+042. DECLAN: That one goes in my notebook. Facts go on the left page and doubts go on the right, like a ledger with money in on one side and money out on the other.
+    데클런: 그건 수첩에 들어가야지. 사실은 왼쪽 페이지, 의심은 오른쪽이야. 한쪽은 들어온 돈, 다른 쪽은 나간 돈인 장부처럼.
 
 043. OWEN: So what did you put on the right page?
     오언: 그럼 오른쪽에는 뭘 쓰셨어요?
 
-044. DECLAN: "Why is the gas station machine a forty-one?" The right page is the side that usually pays off, eventually, if I'm patient enough.
-    데클런: "주유소 기계는 왜 41점인가?" 결국 돈이 되는 건 대개 오른쪽이야. 내가 충분히 참을성이 있으면.
+044. DECLAN: "Why is the gas station machine a forty-one?" The right page is the side that pays off in the end, if I'm patient enough.
+    데클런: "주유소 기계는 왜 41점인가?" 결국 돈이 되는 건 오른쪽이야. 내가 충분히 참을성이 있으면.
 
 045. OWEN: My dashboard can take notes too, you know, and it saves them forever.
     오언: 제 대시보드도 메모할 수 있거든요. 그리고 영원히 저장돼요.
 
-046. DECLAN: That's exactly what scares me about your dashboard. Pen's for people who think they're right, and pencil's for people who want to stay right.
+046. DECLAN: That's what scares me about your dashboard. Pen's for people who think they're right, and pencil's for people who want to stay right.
     데클런: 그게 바로 네 대시보드가 무서운 이유야. 펜은 자기가 옳다고 생각하는 사람들 거고, 연필은 계속 옳고 싶은 사람들 거야.
 
 047. OWEN: And dashboards are for people who want to go home before nine. Oh, there's an email for you from the Deputy Director's office.
@@ -197,8 +197,8 @@
 061. ANALYST: Excuse me, are you the guy from facilities? The card reader at the register keeps eating my badge.
     분석관: 저기요, 시설팀에서 오신 분이세요? 계산대 카드 리더기가 자꾸 제 배지를 먹어서요.
 
-062. DECLAN: I'm the guy from accounting, which is worse, because I can tell you exactly how much that sandwich is overcharging you.
-    데클런: 전 회계 쪽 사람이에요. 그게 더 나쁘죠. 그 샌드위치가 바가지를 정확히 얼마나 씌우는지 말씀드릴 수 있거든요.
+062. DECLAN: I'm the guy from accounting, which is worse, because I can tell you exactly how much they're overcharging you for that sandwich.
+    데클런: 전 회계 쪽 사람이에요. 그게 더 나쁘죠. 그 샌드위치로 바가지를 정확히 얼마나 씌우는지 말씀드릴 수 있거든요.
 
 063. ANALYST: Sorry, it was the green badge. Green usually means you fix things.
     분석관: 죄송해요, 녹색 배지라서요. 녹색이면 보통 뭘 고치는 분이라.
@@ -230,7 +230,7 @@
 072. SAMIRA: It belongs to me every day. Sit down before somebody sees you.
     사미라: 매일 제 거예요. 누가 보기 전에 얼른 앉아요.
 
-073. DECLAN: I am with you, so let them think whatever they want. How's the leg?
+073. DECLAN: I'm on your side, so let them think whatever they want. How's the leg?
     데클런: 한편 맞으니까 마음대로 생각하라 그래. 다리는 좀 어때?
 
 074. SAMIRA: It's healed, mostly. I still can't run, but I can walk faster than the gossip in this building, which is something.
@@ -347,7 +347,7 @@
 111. DENISE: She's twenty-four and in her last year of nursing school, and she tells me I worry too much, which I do. How's Rose, my little debater?
     데니스: 스물넷인데 간호학과 마지막 학년이야. 나더러 걱정이 너무 많대. 맞는 말이지만. 로즈는 어때, 우리 꼬마 토론가?
 
-112. DECLAN: She's sixteen and captain of the debate team, and last week she destroyed a boy named Tyler on artificial intelligence, so mostly she's frightening.
+112. DECLAN: She's sixteen and captain of the debate team. Last week she destroyed a boy named Tyler on artificial intelligence, so mostly she's frightening.
     데클런: 열여섯 살이고 디베이트 팀 주장이야. 지난주엔 인공지능 주제로 타일러라는 애를 박살 냈고. 그러니까 대체로 무서워.
 
 113. DENISE: Good for her. Now tell me why you look like a man with a form problem, because I've seen that face across my desk for twenty years.

@@ -308,7 +308,7 @@
 098. NAGL: You searched for nine days. Gruber's notes say you went up every day the weather allowed.
     나글: 9일 동안 찾으셨죠. 그루버 기록엔 날씨가 허락하는 날은 매일 올라가셨다고 돼 있어요.
 
-099. ALOIS: We went up every day. There were six days of looking and three days of waiting for the wind to stop, and then the commander down in the valley said enough, and the mountain closed.
+099. ALOIS: We went up every day. There were six days of looking and three days of waiting for the wind to stop. Then the commander down in the valley said enough, and the mountain closed.
     알로이스: 매일 올라갔어요. 엿새는 찾고 사흘은 바람이 멎기를 기다렸지요. 그러고 아래 계곡의 책임자가 그만하라고 했고, 산이 닫혔어요.
 
 100. LENA: Do you remember anything about the two of them, Alois, from before the accident? Did anybody in the valley see them together?
@@ -317,8 +317,8 @@
 101. ALOIS: The man at the rental shop saw them. He told me they were two young friends, laughing and speaking English to each other. That's all he remembered.
     알로이스: 대여점 주인이 봤어요. 젊은 친구 둘이 웃으면서 서로 영어로 얘기했다고 하더군요. 기억하는 건 그게 다였어요.
 
-102. DECLAN: Speaking English to each other. A Hungarian and an American, so that makes sense.
-    데클런: 서로 영어로 얘기했다. 헝가리 학생이랑 미국 학생이니까 말이 되네요.
+102. DECLAN: Speaking English to each other. For a Hungarian and an American, that makes sense.
+    데클런: 서로 영어로 얘기했다. 헝가리 학생이랑 미국 학생이면 말이 되네요.
 
 103. NAGL: The rental shop is gone now. It's a hotel with a spa, and nobody there remembers 1997.
     나글: 그 대여점은 이제 없어요. 스파 딸린 호텔이 됐고, 거기선 아무도 1997년을 기억 못 해요.
@@ -398,7 +398,7 @@
 128. NAGL: I'll write my report tonight, Agent Sokol, and it will be short. A witness remembers a sound from thirty-three years ago, and that's what it is, nothing more.
     나글: 오늘 밤 보고서를 쓸 거예요, 소콜 요원. 짧게요. 한 증인이 33년 전의 소리를 기억한다. 그게 전부고, 그 이상은 아니에요.
 
-129. LENA: I know, Inspector. A tired man, a broken jaw, and a loud wind, and I'd write exactly the same thing in your report.
+129. LENA: I know, Inspector. A tired man, a broken jaw, and a loud wind, and I'd write the same thing in your report.
     레나: 알아요, 경감님. 지친 사람, 부러진 턱, 시끄러운 바람. 내가 경감님이라도 보고서에 똑같이 쓸 거예요.
 
 130. DECLAN: That's the right report, Inspector. A good report doesn't run faster than the witness.

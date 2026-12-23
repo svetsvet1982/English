@@ -32,13 +32,13 @@
 006. ARLENE: A pregnant woman, he said. Then he put Tyler on the phone, and Tyler was crying so hard that I could barely understand a word.
     아를린: 임신한 여자를 쳤대요. 그러더니 타일러를 바꿔 줬는데, 타일러가 어찌나 우는지 한마디도 알아듣기 힘들었어요.
 
-007. DECLAN: That wasn't Tyler, Arlene, and I'm sorry. They use a recording or a young man who's good at crying, and the bad phone line does the rest.
-    데클런: 그건 타일러가 아니었어요, 아를린. 미안해요. 녹음을 쓰거나 우는 연기 잘하는 젊은 놈을 쓰고, 나머지는 지직거리는 전화선이 해 줘요.
+007. DECLAN: I'm sorry, Arlene, but that wasn't Tyler. They use a recording or a young man who's good at crying, and the bad phone line does the rest.
+    데클런: 미안해요, 아를린, 그건 타일러가 아니었어요. 녹음을 쓰거나 우는 연기 잘하는 젊은 놈을 쓰고, 나머지는 지직거리는 전화선이 해 줘요.
 
 008. ARLENE: I know that now. But it sounded just like him when he was little.
     아를린: 이젠 알아요. 그래도 꼭 어릴 때 그 애 목소리 같았어요.
 
-009. DECLAN: That's exactly why it works. They don't need his voice, because your heart fills in the missing parts for free.
+009. DECLAN: That's why it works. They don't need his voice, because your heart fills in the missing parts for free.
     데클런: 그래서 먹히는 거예요. 그 애 목소리는 필요 없어요. 빈 데는 할머니 마음이 공짜로 채워 주니까요.
 
 010. ARLENE: The lawyer said the settlement was fourteen thousand dollars, and I couldn't tell his parents, because Tyler was so ashamed.
@@ -242,8 +242,8 @@
 076. ESPOSITO: We're an over-the-counter desk, Mister Walsh. We sell stablecoins to customers in bulk, and what they do with them afterwards is their business.
     에스포지토: 저희는 장외 거래 데스크예요, 월시 씨. 고객한테 스테이블코인을 대량으로 팔고, 그 뒤에 그걸로 뭘 하든 고객 사정이죠.
 
-077. DECLAN: Let me say that back in my own words, because I'm an accountant and not a computer person. Explain a stablecoin to me like I'm your uncle at Thanksgiving.
-    데클런: 제 말로 다시 해 볼게요. 전 컴퓨터 쪽이 아니라 회계사라서요. 스테이블코인을 추수감사절에 만난 삼촌한테 하듯 설명해 줘요.
+077. DECLAN: Bear with me, because I'm an accountant and not a computer person. Explain a stablecoin to me like I'm your uncle at Thanksgiving.
+    데클런: 좀 봐줘요. 전 컴퓨터 쪽이 아니라 회계사라서요. 스테이블코인을 추수감사절에 만난 삼촌한테 하듯 설명해 줘요.
 
 078. ESPOSITO: It's a digital dollar. One coin is supposed to be worth one dollar, always, so it doesn't jump around the way Bitcoin does.
     에스포지토: 디지털 달러예요. 코인 하나가 늘 1달러여야 해요. 그래서 비트코인처럼 오르락내리락하지 않죠.
@@ -275,7 +275,7 @@
 087. DECLAN: That's why I'm calling. Who are these customers, exactly?
     데클런: 그래서 전화드린 거예요. 이 고객들이 정확히 누구예요?
 
-088. ESPOSITO: Give me a minute, because I have to pull up the accounts. Okay, they're individual accounts, a lot of them, and each one is linked to a personal bank account.
+088. ESPOSITO: Give me a minute while I pull up the accounts. Okay, they're individual accounts, a lot of them, each one linked to a personal bank account.
     에스포지토: 잠깐만요, 계좌를 띄워야 해서요. 됐어요. 개인 계좌예요, 꽤 많아요. 계좌마다 개인 은행 계좌가 하나씩 연결돼 있고요.
 
 089. DECLAN: And where does the money for their purchases come from?
@@ -362,7 +362,7 @@
 116. DECLAN: It's the romantic crypto list. Go to bed, Rose.
     데클런: 그 낭만적인 크립토 명단 맞아. 자러 가, 로즈.
 
-117. ROSE: She'll say you're working too late again. Goodnight, Dad, and don't stay up doing math.
+117. ROSE: Mom's going to say you're working too late again. Goodnight, Dad, and don't stay up doing math.
     로즈: 엄마는 아빠가 또 너무 늦게까지 일한다고 할걸. 잘 자, 아빠. 밤새 계산하지 말고.
 
 118. DECLAN: Tess, I'm sorry to call this late. I hope I didn't wake you up.

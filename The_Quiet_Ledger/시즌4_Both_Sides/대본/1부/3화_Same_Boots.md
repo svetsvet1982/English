@@ -110,8 +110,8 @@
 032. LENA: And where would you be, Declan? I'm only asking about geography.
     레나: 그럼 당신은 어디 있었을까요, 데클런? 지리만 묻는 거예요.
 
-033. DECLAN: In my mother's kitchen, watching it on a television that's older than Owen, which is exactly where I was.
-    데클런: 우리 엄마 부엌에서 오언보다 나이 많은 텔레비전으로 보고 있었겠죠. 실제로 딱 거기 있었고요.
+033. DECLAN: In my mother's kitchen, watching it on a television that's older than Owen. As it happens, that's where I actually was.
+    데클런: 우리 엄마 부엌에서 오언보다 나이 많은 텔레비전으로 보고 있었겠죠. 실제로 거기 있었고요.
 
 034. OWEN: The middle screen is Philadelphia, outside City Hall there, starting at two o'clock. The right screen is Phoenix, in front of the state capitol, also at two in the afternoon, their time.
     오언: 가운데 화면은 필라델피아예요. 거기 시청 앞이고, 2시에 시작했어요. 오른쪽은 피닉스, 주 의사당 앞이에요. 거기도 현지 시간 오후 2시고요.
@@ -236,7 +236,7 @@
 074. TESS: Okay. I'm calling Grace, because if this crosses a border, she'll know before we do. Owen, keep counting while I make the call.
     테스: 좋아. 그레이스한테 전화할게. 이게 국경을 넘는 거라면 그쪽이 우리보다 먼저 알 테니까. 오언, 내가 전화하는 동안 계속 세.
 
-075. OWEN: I'll go city by city, and I'll only count the men I can see clearly on both the boots and the radio.
+075. OWEN: I'll go city by city, and I'll only count the men where I can clearly see both the boots and the radio.
     오언: 도시별로 할게요. 부츠랑 무전기가 둘 다 확실히 보이는 남자만 셀게요.
 
 076. LENA: You know, my father wore one pair of boots to the factory for fifteen years. In Russian we called them sapogi, which just means boots, and he polished his every Sunday night.
@@ -419,7 +419,7 @@
 135. OWEN: "Shift ends at five o'clock. Remember to check out in the app."
     오언: "근무는 5시에 끝납니다. 앱에서 퇴근 체크하는 것 잊지 마세요."
 
-136. DECLAN: Nobody checks out of a protest, Lena. My mother has been marching for causes since 1972, and she never once clocked out.
+136. DECLAN: Nobody checks out of a protest, Lena. My mother has been marching for causes since nineteen seventy-two, and she never once clocked out.
     데클런: 시위에서 퇴근 체크하는 사람은 없어요, 레나. 우리 엄마는 1972년부터 이것저것 행진했는데, 한 번도 퇴근 찍은 적 없어요.
 
 137. LENA: You check out of a job. So somebody hired these men by the hour.

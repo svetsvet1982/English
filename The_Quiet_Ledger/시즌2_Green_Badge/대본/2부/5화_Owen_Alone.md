@@ -80,11 +80,11 @@
 022. DECLAN: Everybody knew that but me. How's the plant, kid?
     데클런: 나 빼고 다 알았구나. 화분은 잘 있냐, 꼬맹아?
 
-023. OWEN: I watered it this morning, like every Monday, and it's the only thing on four that's growing. It has a new leaf, and I almost told Marjorie's card.
-    오언: 오늘 아침에 물 줬어요. 월요일마다 주니까요. 4층에서 자라는 건 그거 하나예요. 새 잎이 났는데, 마저리 씨 카드한테 자랑할 뻔했어요.
+023. OWEN: I watered it this morning, like every Monday, and it's the only thing on four that's growing. It has a new leaf, and I almost told Marjorie's birthday card about it.
+    오언: 오늘 아침에 물 줬어요. 월요일마다 주니까요. 4층에서 자라는 건 그거 하나예요. 새 잎이 났는데, 마저리 씨 생일 카드한테 자랑할 뻔했어요.
 
-024. DECLAN: That's the saddest sentence I've heard all year. How's the floor without me?
-    데클런: 올해 들은 말 중에 제일 슬프다. 나 없는 층은 어때?
+024. DECLAN: Kid, that might be the loneliest thing anybody's said to me. How's the floor without me?
+    데클런: 꼬맹아, 그거 내가 들어 본 말 중에 제일 외로운 말 같다. 나 없는 층은 어때?
 
 025. OWEN: It's quieter, because nobody complains about the coffee anymore, and I hate it. Denise came down with muffins last Tuesday, and she asked about you.
     오언: 조용해요. 이제 아무도 커피 불평을 안 하거든요. 그게 너무 싫어요. 데니스 씨가 지난 화요일에 머핀 들고 내려왔는데, 데클런 안부를 물으셨어요.
@@ -134,7 +134,7 @@
 040. DECLAN: Who deleted them? Wait, I can already guess what the field says.
     데클런: 누가 지웠어? 잠깐, 그 칸에 뭐라고 돼 있을지 벌써 알겠다.
 
-041. OWEN: It says "restricted," exactly like the owner field. Even the person who erased things doesn't have a name.
+041. OWEN: It says "restricted," just like the owner field. Even the person who erased things doesn't have a name.
     오언: "제한됨"이요. 관리자 칸이랑 똑같아요. 지운 사람조차 이름이 없어요.
 
 042. DECLAN: In that building nobody has a name, not even on the coffee, and now not even on the eraser. Which twenty-three were they?
@@ -311,8 +311,8 @@
 099. OWEN: What do I tell her about tonight? She'll ask why now.
     오언: 오늘 밤 일은 뭐라고 해요? 왜 하필 지금이냐고 물으실 텐데.
 
-100. DECLAN: Tell her the truth, which is that you ran into a sad old man at a hockey rink, and he made you sit down and talk. It's even true, because I did.
-    데클런: 사실대로 말해. 하키장에서 처량한 아저씨를 만났는데, 그 아저씨가 앉혀 놓고 말하게 했다고. 실제로 내가 그랬으니까 진짜 사실이야.
+100. DECLAN: Tell her the truth, which is that you ran into a sad old man at a hockey rink, and he made you sit down and talk. That's exactly what I did, so it won't even be hard.
+    데클런: 사실대로 말해. 하키장에서 처량한 아저씨를 만났는데, 그 아저씨가 앉혀 놓고 말하게 했다고. 내가 실제로 그랬으니까 어렵지도 않을 거야.
 
 101. OWEN: She'll think you sent me. She'll think we made the paper list together to help you.
     오언: 데클런이 절 보냈다고 생각하실 거예요. 우리가 데클런 도우려고 종이 명단을 같이 만들었다고요.

@@ -269,8 +269,8 @@
 085. HOWARD: White could have taken my queen and won. Instead, she put her own queen where my bishop could take it, and resigned. She lost her queen on purpose. She always did know the price of things.
     하워드: 백은 내 퀸을 잡고 이길 수 있었어. 그런데 대신 자기 퀸을 내 비숍이 잡을 수 있는 자리에 두고 기권했지. 일부러 퀸을 잃은 거야. 그 사람은 늘 물건 값을 알았어.
 
-086. DECLAN: So the game was a receipt, a draft and a lost game for Hannah.
-    데클런: 그러니까 그 대국은 영수증이었네요. 해나 값으로 초안 하나랑 져 준 대국.
+086. DECLAN: So the whole night was a receipt: a draft, and a queen lost on purpose for Hannah.
+    데클런: 그러니까 그날 밤 전체가 영수증이었네요. 초안 하나, 그리고 해나를 위해 일부러 내준 퀸.
 
 087. HOWARD: It was her way of saying thank you without a second card. And I wrote down every move, because I keep receipts too.
     하워드: 카드를 두 번 쓰지 않고 고맙다고 말하는 그 사람 방식이었지. 그리고 난 수를 전부 적어 뒀어. 나도 영수증은 챙기니까.

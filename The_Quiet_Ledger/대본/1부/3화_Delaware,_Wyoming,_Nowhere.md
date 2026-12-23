@@ -17,11 +17,11 @@
 001. NINA: I brought the coffee, like the deal says, large and black from the place on Pennsylvania Avenue that you called "the least terrible."
     니나: 계약대로 커피 사 왔어요. 펜실베이니아 애비뉴에 있는, 당신이 '제일 덜 끔찍한 데'라고 한 그 집에서 라지 블랙으로요.
 
-002. DECLAN: "Least terrible" isn't a compliment, you know, because it's only a ranking.
+002. DECLAN: "Least terrible" isn't a compliment, you know; it's just a ranking.
     데클런: '제일 덜 끔찍하다'는 칭찬이 아니에요. 그냥 순위일 뿐이지.
 
-003. NINA: You look like you didn't sleep at all last night, Declan.
-    니나: 어젯밤에 한숨도 못 잔 얼굴이네요, 데클런.
+003. NINA: Rough night? You look like you spent it arguing with a spreadsheet.
+    니나: 니나: 힘든 밤이었어요? 밤새 스프레드시트랑 싸운 얼굴이네요.
 
 004. DECLAN: I slept for two hours on that couch, with Delaware lying on my chest.
     데클런: 저 소파에서 두 시간 잤어요. 델라웨어를 가슴에 얹고.
@@ -62,8 +62,8 @@
 016. DECLAN: It's a mailbox with a lawyer's haircut, if you want to be precise.
     데클런: 정확히 말하자면 변호사 머리 스타일 한 우체통이죠.
 
-017. NINA: And are you telling me the mailbox for all three companies is the same one?
-    니나: 그럼 세 회사 우체통이 다 똑같다는 거예요?
+017. NINA: Don't tell me all three companies use the same mailbox.
+    니나: 니나: 설마 세 회사 우체통이 다 똑같은 건 아니겠죠?
 
 018. DECLAN: They have the same agent, the same address in Wilmington, and the same filing date. All three were born on the same day in the spring of 2025, about eleven minutes apart.
     데클런: 대리인도 같고, 윌밍턴 주소도 같고, 설립일도 같아요. 셋 다 2025년 봄 같은 날, 11분 간격으로 태어났어요.
@@ -77,16 +77,16 @@
 021. NINA: So how are we supposed to find the parents?
     니나: 그럼 부모는 어떻게 찾아야 해요?
 
-022. DECLAN: Companies leave footprints when they want to do business somewhere else. If a Delaware LLC wants to operate here in D.C. or in Virginia, it has to register there too.
+022. DECLAN: Companies leave footprints when they want to do business somewhere else. If a Delaware LLC wants to operate here in Washington or in Virginia, it has to register there too.
     데클런: 회사는 다른 데서 장사하고 싶을 때 발자국을 남겨요. 델라웨어 LLC가 여기 D.C.나 버지니아에서 영업하려면 거기에도 등록해야 하거든요.
 
 023. NINA: And did any of our three actually do that?
     니나: 그래서 우리 세 회사 중에 실제로 그렇게 한 데가 있어요?
 
-024. DECLAN: Tidewater registered in D.C., so it could rent an office it probably never used. And D.C. asked one question that Delaware didn't, which was who manages this company.
+024. DECLAN: Tidewater registered in Washington, so it could rent an office it probably never used. And Washington asked one question that Delaware didn't, which was who manages this company.
     데클런: 타이드워터가 D.C.에 등록했어요. 아마 한 번도 안 썼을 사무실 하나 빌리려고요. 근데 D.C.는 델라웨어가 안 한 질문을 하나 했어요. 이 회사 관리하는 게 누구냐고요.
 
-025. NINA: Please tell me the answer turned out to be a person.
+025. NINA: Please tell me the answer was a person.
     니나: 제발 그 답이 사람이었다고 해 줘요.
 
 026. DECLAN: It's another company, called Sheridan Basin Holdings LLC, in Sheridan, Wyoming.
@@ -122,8 +122,8 @@
 036. DECLAN: The registered agent is Cloud Peak Corporate Services, in Suite 2 on Main Street in Sheridan, so it's the same story with another mailbox.
     데클런: 등록 대리인은 셰리든 메인 스트리트 2호실에 있는 클라우드 피크 코퍼릿 서비시스예요. 그러니까 똑같은 얘기에 우체통만 또 하나인 거죠.
 
-037. NINA: So Sheridan Basin is just another mailbox, which is great.
-    니나: 셰리든 베이슨도 그냥 우체통 하나라는 거네요. 아주 좋네요.
+037. NINA: Great, so Sheridan Basin is just another mailbox.
+    니나: 니나: 좋네요. 셰리든 베이슨도 그냥 우체통 하나라는 거네요.
 
 038. DECLAN: It's not just any mailbox, because I searched that address last night. How many companies do you think are registered in Suite 2?
     데클런: 그냥 우체통이 아니에요. 어젯밤에 그 주소를 검색해 봤거든요. 2호실에 회사가 몇 개나 등록돼 있을 것 같아요?
@@ -206,7 +206,7 @@
 064. DECLAN: Of course they won't, but people say a lot of things while they're busy saying no, so just watch.
     데클런: 당연히 안 해 주죠. 근데 사람은 '안 돼요'라고 말하느라 바쁠 때 이것저것 많이 흘리거든요. 그냥 봐요.
 
-065. TAMMY: Thank you for calling Cloud Peak Corporate Services, and this is Tammy speaking.
+065. TAMMY: Thank you for calling Cloud Peak Corporate Services, this is Tammy speaking.
     태미: 클라우드 피크 코퍼릿 서비시스에 전화 주셔서 감사합니다. 태미입니다.
 
 066. DECLAN: Hi, Tammy, my name is Declan Walsh, and I'm an accountant in Washington. I'm trying to send some tax documents to one of your clients, Sheridan Basin Holdings.
@@ -221,7 +221,7 @@
 069. TAMMY: I'm sorry, sir, but I'm not allowed to share any client information.
     태미: 죄송해요, 고객 정보는 하나도 알려 드릴 수가 없어요.
 
-070. DECLAN: No, totally, I get it. How's the weather out there, because we've got ice here, and nobody in D.C. knows how to drive on it?
+070. DECLAN: No, totally, I get it. How's the weather out there? We've got ice here, and nobody in Washington knows how to drive on it.
     데클런: 아뇨, 그럼요, 이해해요. 거기 날씨는 어때요? 여긴 길이 얼었는데 D.C. 사람들은 빙판길 운전을 할 줄 몰라서요.
 
 071. TAMMY: Oh, it was eleven below this morning, but we're used to it out here.
@@ -245,13 +245,13 @@
 077. TAMMY: You too, sir, and have a nice day now.
     태미: 선생님도요. 좋은 하루 보내세요.
 
-078. NINA: That was disgusting, because you basically flirted with a receptionist about the weather.
+078. NINA: That was disgusting. You basically flirted with a receptionist about the weather.
     니나: 진짜 느끼했어요. 접수원한테 날씨 얘기로 작업 건 거나 다름없잖아요.
 
 079. DECLAN: I talked to a person like a person, and that's tradecraft, kid, the most underrated kind there is.
     데클런: 사람을 사람처럼 대한 거예요. 그게 기술이에요, 꼬마. 세상에서 제일 과소평가된 기술.
 
-080. NINA: Don't call me kid. So it's New York, but where in New York, because it's a big state?
+080. NINA: Don't call me kid. So it's New York, but where in New York? It's a big state.
     니나: 꼬마라고 부르지 마요. 그래서 뉴욕인데, 뉴욕 어디요? 엄청 큰 주인데.
 
 081. DECLAN: Wyoming makes every company file an annual report. It doesn't list owners, but it does ask for one thing, which is a mailing address for the main office.
@@ -266,7 +266,7 @@
 084. NINA: So it's an LLC that runs an LLC that runs three LLCs, which is like those Russian dolls.
     니나: 그러니까 LLC를 굴리는 LLC가 또 LLC 세 개를 굴리는 거네요. 무슨 러시아 인형도 아니고.
 
-085. DECLAN: It's exactly like that, except this time somebody put one of the dolls in the wrong state, and it might be the best mistake anybody's made all year.
+085. DECLAN: It's just like that, except this time somebody put one of the dolls in the wrong state, and it might be the best mistake anybody's made all year.
     데클런: 딱 그거예요. 근데 이번엔 누가 인형 하나를 엉뚱한 주에 넣어 놨어요. 그게 올해 누가 저지른 실수 중에 최고일지도 몰라요.
 
 086. NINA: Why is that, and what's so special about New York?
@@ -317,7 +317,7 @@
 101. DECLAN: Probably, which makes it the first thing in this whole chain that sounds like a business instead of a hiding place.
     데클런: 아마도요. 그러니까 이 사슬 전체에서 숨을 곳이 아니라 진짜 사업처럼 들리는 건 이게 처음인 거죠.
 
-102. NINA: I've never heard of Halyard Point, and what's a halyard, anyway?
+102. NINA: I've never heard of Halyard Point. What's a halyard, anyway?
     니나: 핼야드 포인트는 처음 들어 봐요. 근데 핼야드가 뭐예요?
 
 103. DECLAN: I have no idea, because I'm from Dorchester, where our boats were inflatable.
@@ -335,8 +335,8 @@
 107. DECLAN: We ask somebody who sees the money move, not just the paperwork, like a friend of mine at a bank. She'll say no, because she always says no, but she says it very carefully.
     데클런: 서류 말고 돈이 움직이는 걸 직접 보는 사람한테 물어요. 은행에 있는 내 친구 같은. 안 된다고 할 거예요, 맨날 그러니까. 근데 아주 조심스럽게 말하거든요.
 
-108. GLORIA: You're late, and you look like a man who slept on a couch, so I already ordered you the meatloaf.
-    글로리아: 늦었네. 소파에서 잔 사람 꼴이길래 미트로프는 내가 벌써 시켜 놨어.
+108. GLORIA: You're late, and you've got couch creases on your face, so I already ordered you the meatloaf.
+    글로리아: 글로리아: 늦었네. 얼굴에 소파 자국까지 났길래 미트로프는 내가 벌써 시켜 놨어.
 
 109. DECLAN: It's twelve-oh-two, Gloria, and the meatloaf hasn't even arrived yet.
     데클런: 12시 2분이야, 글로리아. 미트로프도 아직 안 나왔잖아.
@@ -374,8 +374,8 @@
 120. GLORIA: When a bank sees money moving in a way that looks wrong, we file a Suspicious Activity Report, or a SAR, with Treasury. It's secret, and it stays secret.
     글로리아: 은행은 돈이 이상하게 움직이는 걸 보면 재무부에 의심거래보고서, SAR를 내. 그건 비밀이고, 끝까지 비밀이야.
 
-121. DECLAN: And exactly how secret are we talking about here?
-    데클런: 그래서 정확히 얼마나 비밀인데?
+121. DECLAN: And how secret are we talking here?
+    데클런: 데클런: 그래서 얼마나 비밀인데?
 
 122. GLORIA: It's secret enough that if I told you whether I'd filed one, I could lose my job and go to prison. It's called "tipping off," and it's a federal crime.
     글로리아: 내가 그걸 냈는지 안 냈는지만 말해도 잘리고 감옥 갈 수 있을 만큼. 그걸 '정보 누설(tipping off)'이라고 하는데, 연방 범죄야.
@@ -395,7 +395,7 @@
 127. DECLAN: Definitely not, because that's way too fancy for me. Do you even know what a halyard is?
     데클런: 절대 안 보지. 나한텐 너무 고급이니까. 근데 너 핼야드가 뭔지는 알아?
 
-128. GLORIA: It's the rope that pulls the sail up, and while everybody admires the sail, without that rope the boat just sits there. One more thing, Declan, which is that people with boats that big also own lawyers, so be careful.
+128. GLORIA: It's the rope that pulls the sail up, and while everybody admires the sail, without that rope the boat just sits there. One more thing, Declan: people with boats that big also own lawyers, so be careful.
     글로리아: 돛을 끌어올리는 밧줄이야. 다들 돛만 보고 감탄하지만, 그 밧줄 없으면 배는 꼼짝도 못 해. 그리고 하나 더, 데클런. 그렇게 큰 배 가진 사람들은 변호사도 갖고 있으니까 조심해.
 
 129. DECLAN: Nina, it's me, and I need you to look up Halyard Point Capital in Greenwich and find me whoever's name is on the door.

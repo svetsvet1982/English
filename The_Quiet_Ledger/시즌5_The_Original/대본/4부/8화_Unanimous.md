@@ -20,8 +20,8 @@
 002. LENA: I told him his weekend is safe, because the building stays open either way.
     레나: 어느 쪽이든 건물은 열려 있으니까 주말은 안전하다고 했어요.
 
-003. DECLAN: Morning, kid, you look like you slept at that desk again.
-    데클런: 좋은 아침, 꼬마야. 또 그 책상에서 잔 얼굴이네.
+003. DECLAN: Morning, kid. Isn't that the same shirt you wore yesterday?
+    데클런: 좋은 아침, 꼬마야. 그거 어제 입은 셔츠 아니야?
 
 004. OWEN: I slept at home for once, and my roommate thought I'd moved out.
     오언: 웬일로 집에서 잤는데, 룸메이트는 제가 이사 나간 줄 알았대요.
@@ -275,7 +275,7 @@
 087. OKONKWO: "Twenty-three fifty-six: consulted the judge advocate. The order is unlawful, and I have refused it. No one under my command will carry it out."
     오콩코: "23시 56분: 법무관과 협의함. 명령은 불법이며, 나는 이를 거부했음. 내 지휘하의 누구도 이를 수행하지 않을 것임."
 
-088. TESS: Look at the room, Declan, because nobody's moving, and even the pages by the door have stopped.
+088. TESS: Look at the room, Declan. Nobody's moving, and even the pages by the door have stopped.
     테스: 회의장 좀 봐, 데클런. 아무도 안 움직여. 문 옆의 견습생들까지 멈췄어.
 
 089. OKONKWO: "Twenty-three fifty-eight: weapons racked, troops moved inside the federal perimeter, and Capitol Police informed." That entry is followed by her signature.
@@ -371,8 +371,8 @@
 119. DECLAN: She didn't smile, Tess, but she pocketed the receipt like evidence.
     데클런: 안 웃었어, 테스. 그런데 영수증을 증거물처럼 주머니에 넣더라.
 
-120. TESS: She'll be the best witness I never had to prepare, so come on.
-    테스: 내가 준비시킬 필요도 없는 최고의 증인이 될 거야. 그러니 가자.
+120. TESS: She'll be the best witness I never had to prepare. Let's get back upstairs.
+    테스: 내가 준비시킬 필요도 없는 최고의 증인이 될 거야. 이제 위로 올라가자.
 
 121. ROSE: Dad, it's me, and you sound like you're sitting on a bed in a very small room.
     로즈: 아빠, 나야. 아주 작은 방 침대에 앉아 있는 목소리네.

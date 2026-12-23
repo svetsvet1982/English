@@ -158,8 +158,8 @@
 048. DECLAN: With no wire, next to a waterfall. It's her word against the word of the man who was number one on your list until April.
     데클런: 도청기도 없이, 폭포 옆에서요. 그 여자 말 대 4월까지 당신 명단 1번이었던 남자의 말이죠.
 
-049. GRACE: That's exactly how her lawyer would put it, only better. So here's my conclusion. If we charge Denise alone, Celeste walks out of this case and keeps her contract.
-    그레이스: 그쪽 변호사가 딱 그렇게 말할 거예요. 더 잘하겠지만. 그래서 제 결론은 이거예요. 데니스만 기소하면 셀레스트는 이 사건에서 걸어 나가고 계약도 지켜요.
+049. GRACE: That's how her lawyer would put it, only better. So here's my conclusion. If we charge Denise alone, Celeste walks out of this case and keeps her contract.
+    그레이스: 그쪽 변호사도 그렇게 말할 거예요. 더 잘하겠지만. 그래서 제 결론은 이거예요. 데니스만 기소하면 셀레스트는 이 사건에서 걸어 나가고 계약도 지켜요.
 
 050. TESS: She framed Denise for the thing Denise actually did. That's why it's so clean.
     테스: 데니스가 실제로 한 일로 데니스를 엮은 거네요. 그래서 이렇게 깔끔한 거고요.

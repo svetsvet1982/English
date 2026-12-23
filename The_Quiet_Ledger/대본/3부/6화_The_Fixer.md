@@ -26,8 +26,8 @@
 004. TESS: And how is it? You've complained about every coffee south of Providence, so I'm ready for a review.
     테스: 그래서 맛은? 너 프로비던스 남쪽 커피는 하나도 안 빼고 다 욕했잖아. 평가 들을 준비 됐어.
 
-005. DECLAN: It's terrible, but it's honest, because it costs three dollars and it tastes like three dollars. D.C. could learn something from that.
-    데클런: 끔찍한데 정직해. 3달러짜리가 딱 3달러 맛이 나거든. D.C.가 좀 배워야 돼.
+005. DECLAN: It's terrible, but it's honest, because it costs three dollars and it tastes like three dollars. Washington could learn something from that.
+    데클런: 끔찍한데 정직해. 3달러짜리가 딱 3달러 맛이 나거든. 워싱턴이 좀 배워야 돼.
 
 006. TESS: Forget the coffee for a second and tell me how it went at Federal Plaza.
     테스: 커피는 잠깐 잊고, 페더럴 플라자는 어땠는지 말해 봐.
@@ -62,8 +62,8 @@
 016. TESS: Keep your eyes open, because you're in a big open park in the middle of the day. That's either very safe or very stupid.
     테스: 눈 크게 뜨고 있어. 대낮에 탁 트인 큰 공원 한가운데 있는 거잖아. 아주 안전하거나 아주 멍청하거나 둘 중 하나야.
 
-017. DECLAN: I see office workers, a carousel, and a guy who's pretending to read the Financial Times, and I'm keeping an eye on him.
-    데클런: 회사원들, 회전목마, 그리고 파이낸셜 타임스 읽는 척하는 남자 하나가 보여. 그 사람 지켜보고 있어.
+017. DECLAN: I see office workers, a carousel, and a guy who's pretending to read a pink business newspaper, and I'm keeping an eye on him.
+    데클런: 회사원들, 회전목마, 그리고 분홍색 경제 신문 읽는 척하는 남자 하나가 보여. 그 사람 지켜보고 있어.
 
 018. TESS: Is he holding it upside down, like they do in the movies?
     테스: 영화에서처럼 거꾸로 들고 읽고 있어?
@@ -83,8 +83,8 @@
 023. VIKTOR: There are four hundred and twelve, because I counted them while you were on the telephone. But this one has the best view of you.
     빅토르: 사백열두 개입니다. 통화하시는 동안 세어 봤거든요. 그런데 이 의자에서 선생님이 제일 잘 보입니다.
 
-024. DECLAN: You're wearing a gray suit with no overcoat today, but you were at Café Lisboa in February.
-    데클런: 오늘은 외투 없이 회색 정장이네요. 근데 2월에 카페 리스보아에 있었죠.
+024. DECLAN: You were at Café Lisboa in February, in an overcoat. Today it's just a gray suit.
+    데클런: 2월에 카페 리스보아에 있었죠, 외투 입고. 오늘은 회색 정장뿐이네요.
 
 025. VIKTOR: It is May, and even I take off my coat in May. My name is Viktor Anselm, and I believe you have seen my photograph on a company registry in Vienna.
     빅토르: 5월이니까요. 저도 5월엔 외투를 벗습니다. 빅토르 안셀름입니다. 빈의 회사 등기부에서 제 사진을 보셨을 겁니다.
@@ -92,7 +92,7 @@
 026. DECLAN: I've seen it, and it's not a very good photograph.
     데클런: 봤어요. 잘 나온 사진은 아니던데요.
 
-027. VIKTOR: No, Ms. Kowalczyk's picture of the back of my head was much better. Please tell her that I prefer my left side.
+027. VIKTOR: No, Miss Kowalczyk's picture of the back of my head was much better. Please tell her that I prefer my left side.
     빅토르: 그렇죠, 코왈칙 씨가 찍은 제 뒤통수 사진이 훨씬 낫더군요. 저는 왼쪽 얼굴이 더 낫다고 전해 주세요.
 
 028. DECLAN: You're the one who called my mother's house last week.
@@ -119,22 +119,22 @@
 035. VIKTOR: I followed you to a building, and what you said inside is your business. I hope they offered you coffee, although in my experience they never do.
     빅토르: 건물까지 따라갔을 뿐이고, 안에서 무슨 말을 하셨는지는 선생님 일입니다. 커피는 내줬길 바랍니다. 제 경험상 절대 안 주긴 하지만요.
 
-036. DECLAN: Cut to the chase, Mr. Anselm, and tell me what you want.
+036. DECLAN: Cut to the chase, Mister Anselm, and tell me what you want.
     데클런: 본론만 말해요, 안셀름 씨. 원하는 게 뭔지.
 
-037. VIKTOR: Good. Americans say that time is money, but I am Austrian, so I believe time is only time. Money, Mr. Walsh, is always money.
+037. VIKTOR: Good. Americans say that time is money, but I am Austrian, so I believe time is only time. Money, Mister Walsh, is always money.
     빅토르: 좋습니다. 미국 사람들은 시간이 돈이라고 하지만, 저는 오스트리아 사람이라 시간은 그냥 시간이라고 믿습니다. 하지만 돈은요, 월시 씨, 언제나 돈이죠.
 
 038. DECLAN: That's very deep, so you should put it on a coffee mug.
     데클런: 아주 심오하네요. 머그잔에 새겨서 팔아요.
 
-039. VIKTOR: Let us be adults. I did not come here to threaten you, because I came to offer you a job.
+039. VIKTOR: Let us be adults. I did not come here to threaten you. I came to offer you a job.
     빅토르: 어른답게 굽시다. 협박하러 온 게 아닙니다. 일자리를 제안하러 왔으니까요.
 
 040. DECLAN: I already have a job, thanks.
     데클런: 나 이미 일 있어요, 고맙지만.
 
-041. VIKTOR: You have divorce cases and a dentist with a boat. Forgive me, but that is not a job for a man like you, because it is only a hobby that pays your rent.
+041. VIKTOR: You have divorce cases and a dentist with a boat. Forgive me, but that is not a job for a man like you. It is a hobby that pays your rent.
     빅토르: 이혼 사건이랑 보트 가진 치과의사가 있으시죠. 실례지만, 그건 선생님 같은 분이 할 일이 아닙니다. 월세 내 주는 취미일 뿐이죠.
 
 042. DECLAN: How do you know about the dentist? I haven't told anybody about him.
@@ -146,8 +146,8 @@
 044. DECLAN: Sanctions compliance means you help banks follow American sanctions rules, right?
     데클런: 제재 준수라면, 은행들이 미국 제재 규정을 지키도록 돕는다는 거죠?
 
-045. VIKTOR: Exactly, including which rules are strict, which are soft, and which will change next year. Who better to advise us than a man who spent twenty-one years watching money for the CIA?
-    빅토르: 바로 그겁니다. 어떤 규정이 엄격하고, 어떤 게 느슨하고, 어떤 게 내년에 바뀔지까지요. CIA에서 21년 동안 돈을 지켜본 분보다 더 좋은 자문역이 어디 있겠습니까?
+045. VIKTOR: Yes, and also which rules are strict, which are soft, and which will change next year. Who better to advise us than a man who spent twenty-one years watching money for the CIA?
+    빅토르: 그렇죠. 어떤 규정이 엄격하고, 어떤 게 느슨하고, 어떤 게 내년에 바뀔지까지요. CIA에서 21년 동안 돈을 지켜본 분보다 더 좋은 자문역이 어디 있겠습니까?
 
 046. DECLAN: And how much does a job like that pay?
     데클런: 그래서 그런 일은 얼마 주는데요?
@@ -164,16 +164,16 @@
 050. DECLAN: And what would I actually do for two million a year?
     데클런: 그럼 내가 1년에 200만 받고 실제로 하는 일은 뭔데요?
 
-051. VIKTOR: You would advise us now and then, perhaps with a phone call twice a year. Mostly, Mr. Walsh, you would stop advising other people.
+051. VIKTOR: You would advise us now and then, perhaps with a phone call twice a year. Mostly, Mister Walsh, you would stop advising other people.
     빅토르: 가끔 자문을 해 주시는 거죠. 1년에 두 번쯤 전화로요. 대부분은요, 월시 씨, 다른 사람들한테 자문하는 걸 그만두시면 됩니다.
 
 052. DECLAN: By other people, you mean the FBI, and maybe a reporter from Chicago.
     데클런: 다른 사람들이라면 FBI, 그리고 아마 시카고 출신 기자 같은 사람이겠죠.
 
-053. VIKTOR: I did not say any names, Mr. Walsh, because you did.
+053. VIKTOR: I did not say any names, Mister Walsh. You did.
     빅토르: 저는 이름을 하나도 말하지 않았습니다, 월시 씨. 선생님이 하셨죠.
 
-054. DECLAN: There's a word for this where I come from, and it's called a no-show job. You pay a guy for work he never does, and the invoice makes the bribe look like a salary.
+054. DECLAN: Where I come from, there's a word for this: a no-show job. You pay a guy for work he never does, and the invoice makes the bribe look like a salary.
     데클런: 내 고향에선 이걸 부르는 말이 있어요. '노쇼 일자리'라고. 하지도 않는 일에 돈을 주고, 청구서로 뇌물을 월급처럼 보이게 만드는 거죠.
 
 055. VIKTOR: You make it sound so ugly, when in Vienna we would simply call it a relationship.
@@ -191,10 +191,10 @@
 059. VIKTOR: I always assume it is, which is why everything I have said would make a lawyer smile. A consulting firm offered you a consulting job, and that is all.
     빅토르: 저는 늘 그렇다고 생각합니다. 그래서 제가 한 말은 전부 변호사가 들으면 미소 지을 말들이죠. 자문 회사가 자문 일을 제안했다, 그게 전부입니다.
 
-060. DECLAN: Then tell me who your client is, Mr. Anselm.
+060. DECLAN: Then tell me who your client is, Mister Anselm.
     데클런: 그럼 당신 의뢰인이 누군지 말해 봐요, 안셀름 씨.
 
-061. VIKTOR: I have many clients, and some of them are banks. You think my client is a monster, but banks are not monsters, Mr. Walsh, because banks are only plumbing.
+061. VIKTOR: I have many clients, and some of them are banks. You think my client is a monster, but banks are not monsters, Mister Walsh, because banks are only plumbing.
     빅토르: 의뢰인은 많고, 그중 일부는 은행입니다. 선생님은 제 의뢰인이 괴물이라고 생각하시지만, 은행은 괴물이 아닙니다, 월시 씨. 은행은 배관일 뿐이에요.
 
 062. DECLAN: And whose money is flowing through all that plumbing?
@@ -224,7 +224,7 @@
 070. DECLAN: Andre Price read that paragraph, and he read the footnotes, too.
     데클런: 안드레 프라이스는 그 문단을 읽었어요. 각주까지 읽었죠.
 
-071. VIKTOR: Yes, the young man in the park, which was an unfortunate accident that I read about. He had asthma, I think, so he should not have been running on the ice.
+071. VIKTOR: Yes, the young man in the park. I read about that unfortunate accident. He had asthma, I think, so he should not have been running on the ice.
     빅토르: 네, 공원의 그 젊은이요. 기사로 읽었는데 안타까운 사고였죠. 천식이 있었던 것 같던데, 빙판 위에서 뛰지 말았어야 했어요.
 
 072. DECLAN: The newspapers never said anything about him having asthma.
@@ -248,13 +248,13 @@
 078. DECLAN: Go ahead and say her name again.
     데클런: 그 이름 한 번만 더 말해 봐요.
 
-079. VIKTOR: I am only making conversation, Mr. Walsh, nothing more than that.
+079. VIKTOR: I am only making conversation, Mister Walsh, nothing more than that.
     빅토르: 그냥 대화를 하는 것뿐입니다, 월시 씨. 그 이상은 아니에요.
 
 080. DECLAN: If you say my daughter's name one more time, we stop being adults.
     데클런: 우리 딸 이름 한 번만 더 입에 올리면, 어른 놀이는 끝이에요.
 
-081. VIKTOR: Mr. Walsh, please sit down, because people are looking at us. Even the man with the newspaper is looking at us now.
+081. VIKTOR: Mister Walsh, please sit down, because people are looking at us. Even the man with the newspaper is looking at us now.
     빅토르: 월시 씨, 제발 앉으세요. 사람들이 쳐다봅니다. 신문 든 남자까지 이제 우리를 보고 있어요.
 
 082. DECLAN: Is he one of yours, the man with the newspaper?
@@ -266,7 +266,7 @@
 084. DECLAN: Let me ask you something. In April, somebody put two hundred and fifty thousand dollars in my bank account from a company in Cyprus, so was that you?
     데클런: 하나 물어보죠. 4월에 누가 키프로스 회사에서 내 은행 계좌로 25만 달러를 넣었어요. 그거 당신이었어요?
 
-085. VIKTOR: Two hundred and fifty thousand dollars, to a man like you? That would be an insult, because I would never offer you so little.
+085. VIKTOR: Two hundred and fifty thousand dollars, to a man like you? That would be an insult. I would never offer you so little.
     빅토르: 선생님 같은 분께 25만 달러요? 그건 모욕이죠. 저라면 그렇게 적은 돈은 절대 제안하지 않습니다.
 
 086. DECLAN: That's not an answer, and you know it isn't.
@@ -284,7 +284,7 @@
 090. DECLAN: So you actually read the city complaints about my mother's house.
     데클런: 그러니까 우리 엄마 집 민원 기록까지 진짜 읽었다는 거군요.
 
-091. VIKTOR: I read everything, just like you, which is why we should be friends, Mr. Walsh. We are the only two people in this story who read the footnotes.
+091. VIKTOR: I read everything, just like you, which is why we should be friends, Mister Walsh. We are the only two people in this story who read the footnotes.
     빅토르: 전 다 읽습니다. 선생님처럼요. 그래서 우리가 친구가 돼야 하는 겁니다, 월시 씨. 이 이야기에서 각주까지 읽는 사람은 우리 둘뿐이니까요.
 
 092. DECLAN: Andre read them too, and he's not here anymore.
@@ -326,7 +326,7 @@
 104. DECLAN: Your English is better than mine, so go ahead and say his name.
     데클런: 당신 영어 나보다 잘해요. 그러니까 그 사람 이름 말해 봐요.
 
-105. VIKTOR: I never say names in parks. Names are for contracts, Mr. Walsh. And for gravestones.
+105. VIKTOR: I never say names in parks. Names are for contracts, Mister Walsh. And for gravestones.
     빅토르: 저는 공원에서 이름을 말하지 않습니다. 이름은 계약서에 쓰는 겁니다, 월시 씨. 그리고 묘비에.
 
 106. DECLAN: Who was more reasonable, and when was it? What did he take from you?
@@ -338,7 +338,7 @@
 108. DECLAN: You said it on purpose, didn't you?
     데클런: 일부러 말한 거죠?
 
-109. VIKTOR: I never say anything by accident, because accidents are for other people.
+109. VIKTOR: I never say anything by accident. Accidents are for other people.
     빅토르: 저는 실수로 말하는 법이 없습니다. 사고는 다른 사람들 몫이니까요.
 
 110. DECLAN: You mean other people like Andre.
@@ -356,7 +356,7 @@
 114. DECLAN: What kind of other ways are you talking about?
     데클런: 다른 방법이라니, 무슨 방법 말이에요?
 
-115. VIKTOR: Enjoy your coffee, which you were right about, because it is honest for three dollars. And please give my regards to your friend in Virginia.
+115. VIKTOR: Enjoy your coffee. You were right about it: for three dollars, it is honest. And please give my regards to your friend in Virginia.
     빅토르: 커피 맛있게 드세요. 선생님 말씀이 맞았어요, 3달러치고 정직한 맛이죠. 그리고 버지니아의 친구분께 안부 전해 주세요.
 
 116. DECLAN: Which friend in Virginia do you mean?
@@ -368,7 +368,7 @@
 118. DECLAN: Wait, Anselm, wait!
     데클런: 잠깐, 안셀름, 잠깐만요!
 
-119. VIKTOR: Danke. Ah, I am sorry, I mean thank you. Good afternoon, Mr. Walsh.
+119. VIKTOR: Danke. Ah, I am sorry, I mean thank you. Good afternoon, Mister Walsh.
     빅토르: 당케. 아, 실례, 고맙다는 뜻입니다. 좋은 오후 보내세요, 월시 씨.
 
 120. DECLAN: Tess, it's me, and I'm standing at Penn Station under the departure board. Can you talk right now?
@@ -446,7 +446,7 @@
 144. DECLAN: Don't go to the airport this Friday, and don't drive the Parkway late. If you can, stay with your mother in Michigan for a week, and call me from a phone that isn't yours.
     데클런: 이번 금요일엔 공항 가지 말고, 늦게 파크웨이로 운전하지 마. 할 수 있으면 미시간 엄마 집에 일주일만 가 있고, 네 거 아닌 전화로 나한테 연락해.
 
-145. DECLAN: And Samira, I'm sorry, because I should never have pulled you into this. Please just call me back.
+145. DECLAN: And Samira, I'm sorry. I should never have pulled you into this. Please just call me back.
     데클런: 그리고 사미라, 미안해. 널 이 일에 끌어들이는 게 아니었어. 제발 전화만 다시 해 줘.
 
 ---

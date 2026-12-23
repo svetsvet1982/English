@@ -14,8 +14,8 @@
 
 ## 대본
 
-001. NAGL: Good morning to you both. Sit down, both of you, and don't say anything until you've had coffee. You look like two people who have spent a night without sleep.
-    나글: 좋은 아침이에요. 두 분 다 앉으세요. 커피 마시기 전엔 아무 말도 하지 마시고요. 밤새 한숨도 못 잔 두 사람 같은 얼굴이에요.
+001. NAGL: Good morning. Sit down, both of you, and don't say anything until you've had coffee. You both look like you haven't slept all night.
+    나글: 좋은 아침이에요. 두 분 다 앉으세요. 커피 마시기 전엔 아무 말도 하지 마시고요. 두 분 다 밤새 한숨도 못 잔 얼굴이에요.
 
 002. DECLAN: We spent two nights without sleep, Inspector. Tuesday was just better organized.
     데클런: 이틀 밤이에요, 경감님. 화요일 밤이 좀 더 체계적이었을 뿐이에요.

@@ -23,8 +23,8 @@
 003. TESS: He brought three, and mine's a medium black, so I'm willing to forgive the fifteen minutes.
     테스: 세 잔 사 왔네요. 내 건 미디엄 블랙이니까 15분은 봐줄게요.
 
-004. DECLAN: Thank you, Agent Ochoa, because that's the nicest thing the FBI has said to me all year.
-    데클런: 고마워요, 오초아 요원. 올해 FBI한테 들은 말 중에 제일 다정한 말이네요.
+004. DECLAN: Thank you, Agent Ochoa. Coming from the FBI, that's practically a hug.
+    데클런: 고마워요, 오초아 요원. FBI한테서 그런 말이면 거의 포옹이네요.
 
 005. TESS: Let's be clear about one thing first, which is that this meeting isn't happening. It's Saturday, I'm in jeans, and I'm not talking to a reporter.
     테스: 먼저 하나만 분명히 해 두죠. 이 모임은 없는 거예요. 토요일이고, 난 청바지 차림이고, 기자랑은 얘기 안 해요.
@@ -44,7 +44,7 @@
 010. NINA: And what did he say, exactly?
     니나: 그래서 정확히 뭐라고 했는데요?
 
-011. DECLAN: He said it's not what we thought it was, because it's an authorized operation, and he calls it TALLOW.
+011. DECLAN: He said it's not what we thought. It's an authorized operation, and he calls it TALLOW.
     데클런: 우리가 생각한 거랑 다르대. 승인된 작전이라는 거야. 하워드는 그걸 TALLOW라고 불러.
 
 012. TESS: Tallow, as in the fat they used to make candles out of?
@@ -74,7 +74,7 @@
 020. TESS: So he let a hedge fund make money on government secrets, and he let it go on for eight years.
     테스: 그러니까 헤지펀드가 정부 기밀로 돈을 벌게 놔뒀다는 거네요. 그것도 8년 동안이나.
 
-021. DECLAN: That's how you keep a double agent alive. You feed him enough truth that the other side keeps him, and although it's ugly, it's also how the job works.
+021. DECLAN: That's how you keep a double agent alive. You feed him enough truth that the other side keeps him. It's ugly, but that's how the job works.
     데클런: 이중 스파이를 살려 두려면 그렇게 해요. 상대가 계속 데리고 있을 만큼 진짜 정보를 먹여 주는 거죠. 추하긴 해도 그게 이 일이 돌아가는 방식이에요.
 
 022. NINA: And what about Blue Ridge, the Richmond company that has Howard's college roommate as its registered agent?
@@ -92,7 +92,7 @@
 026. TESS: Then how does he explain the two hundred and fifty thousand dollars that showed up in your account?
     테스: 그럼 당신 계좌에 들어온 25만 달러는 어떻게 설명하던데요?
 
-027. DECLAN: He called it "protective surveillance." He wanted me somewhere the Bureau would be watching me, because if the FBI is sitting on you, nobody else can get close.
+027. DECLAN: He called it "protective scrutiny." He wanted me somewhere the Bureau would be watching me, because if the FBI is sitting on you, nobody else can get close.
     데클런: '보호적 감시'라고 하더라고요. FBI가 날 지켜보는 자리에 두고 싶었대요. FBI가 붙어 있으면 다른 누구도 가까이 못 오니까.
 
 028. TESS: So a deputy director's office framed you for selling secrets, with a fake recording of your own voice, in order to keep you safe.
@@ -110,7 +110,7 @@
 032. NINA: And what about the HERON file, since Samira told us the notes from 2016 to 2019 were gone?
     니나: 그럼 HERON 파일은요? 사미라가 2016년부터 2019년까지 기록이 없어졌다고 했잖아요.
 
-033. DECLAN: He said they were moved, not gone, because once TALLOW started, those notes went into a new compartment, a locked room inside a locked room. Samira was never read in.
+033. DECLAN: He said they were moved, not gone. Once TALLOW started, those notes went into a new compartment, a locked room inside a locked room. Samira was never read in.
     데클런: 없어진 게 아니라 옮겨진 거래. TALLOW가 시작되고 나서 그 기록이 새 보안 구획, 그러니까 잠긴 방 안의 또 잠긴 방으로 들어갔대. 사미라는 거기 접근 권한을 받은 적이 없고.
 
 034. NINA: You keep saying "read in," so translate that for me, please.
@@ -173,7 +173,7 @@
 053. NINA: Declan, are you serious right now?
     니나: 데클런, 지금 진심이에요?
 
-054. DECLAN: It's classified and you're a reporter. Tess has a clearance, but she isn't read in, so she doesn't have a need to know, which means showing either of you is a crime.
+054. DECLAN: It's classified and you're a reporter. Tess has a clearance, but she isn't read in, so she has no need to know. Showing it to either of you is a crime.
     데클런: 기밀이고, 넌 기자야. 테스는 보안 인가는 있지만 이 건엔 권한이 없으니까 '알아야 할 필요'가 없어. 그러니까 둘 중 누구한테 보여 줘도 범죄야.
 
 055. TESS: That's funny, because handing it to a retired analyst on a park bench is also a crime. Did you think about that part?
@@ -227,7 +227,7 @@
 071. DECLAN: All I'm asking for is two weeks, Nina, so please just give me two weeks.
     데클런: 2주만 달라는 거야, 니나. 제발 2주만 줘.
 
-072. NINA: Andre waited too. He waited for the right moment, the right people, and the proof, and now he's in a cemetery in Baltimore, so I'm done waiting for men who explain things beautifully.
+072. NINA: Andre waited too. He waited for the right moment, the right people, and the proof. Now he's in a cemetery in Baltimore, so I'm done waiting for men who explain things beautifully.
     니나: 안드레도 기다렸어. 딱 맞는 때를, 맞는 사람들을, 증거를 기다렸다고. 그러다 지금 볼티모어 묘지에 있어. 말을 아름답게 하는 남자들 기다리는 거, 나 이제 끝이야.
 
 073. DECLAN: Nina, please sit down for one more minute and let me finish.
@@ -299,7 +299,7 @@
 095. ROSE: Dad. Seriously? You're white, so go.
     로즈: 아빠. 진심이야? 아빠가 백이니까 둬.
 
-096. DECLAN: Pawn to e4, which is the classic, and your grandfather always opened like this.
+096. DECLAN: Pawn to e4, the classic. Your grandfather always opened like this.
     데클런: 폰 e4. 정석이지. 네 할아버지가 늘 이렇게 시작하셨어.
 
 097. ROSE: Grandpa played chess? I thought all he did was yell at the Red Sox.
@@ -362,8 +362,8 @@
 116. DECLAN: I'm teaching you how to accept gifts graciously.
     데클런: 선물을 품위 있게 받는 법을 가르치는 중이야.
 
-117. ROSE: Thank you, then. Knight takes queen, and in three moves that's checkmate. I can see it, so can you see it?
-    로즈: 그럼 고마워. 나이트로 퀸 잡음. 그리고 세 수 뒤면 체크메이트야. 나 보이는데, 아빠도 보여?
+117. ROSE: Thank you, then. Knight takes queen, and that's checkmate in three moves. Do you see it?
+    로즈: 그럼 고마워. 나이트로 퀸 잡음. 세 수 뒤면 체크메이트야. 아빠도 보여?
 
 118. DECLAN: I see it. Huh, you beat me, and I mean you actually beat me.
     데클런: 보인다. 허, 네가 이겼네. 진짜로 날 이겼어.
@@ -377,7 +377,7 @@
 121. ROSE: You didn't, though, because you weren't even trying. Even against Uncle Howard you last about forty moves, and that game was eighteen.
     로즈: 근데 아니잖아. 아빠 제대로 하지도 않았어. 하워드 삼촌이랑 해도 마흔 수는 버티는데, 이번 판은 열여덟 수였어.
 
-122. DECLAN: Okay, I've got a confession, which is that this kitchen smells like pad thai and defeat. Let's go get a frappe and pretend this never happened.
+122. DECLAN: Okay, I have a confession: this kitchen smells like pad thai and defeat. Let's go get a frappe and pretend this never happened.
     데클런: 좋아, 고백할 게 있어. 이 부엌에서 팟타이랑 패배 냄새가 나. 프라페 먹으러 가서 이런 일 없었던 걸로 하자.
 
 123. ROSE: Nobody in Virginia calls it a frappe, Dad, because it's a milkshake. And you're doing that thing again where you joke so I don't ask questions.
@@ -392,7 +392,7 @@
 126. DECLAN: I was a gracious loser, and I bought you two milkshakes to prove it.
     데클런: 품위 있는 패자였어. 그 증거로 밀크셰이크 두 잔이나 사 줬잖아.
 
-127. ROSE: Dad, can I ask you something? Is Uncle Howard okay, because you get weird whenever he comes up?
+127. ROSE: Dad, can I ask you something? Is Uncle Howard okay? You get weird whenever he comes up.
     로즈: 아빠, 뭐 하나 물어봐도 돼? 하워드 삼촌 괜찮아? 삼촌 얘기만 나오면 아빠 이상해지잖아.
 
 128. DECLAN: What do you mean when you say I get weird?
@@ -413,7 +413,7 @@
 133. ROSE: I said you only show me your tax returns, and he laughed. Then he asked if you still carry the little green notebook everywhere, or if you leave it at home. Weird question, right?
     로즈: 아빠는 세금 신고서밖에 안 보여 준다고 했더니 삼촌이 웃었어. 그러고는 아빠가 아직도 그 작은 초록 수첩 어디든 들고 다니냐고, 아니면 집에 두고 다니냐고 물었어. 이상한 질문이지?
 
-134. DECLAN: Yeah, kid, that's a weird question. Listen to me, Rose, because the next time Uncle Howard calls you about anything, I want you to call me right after. Okay?
+134. DECLAN: Yeah, kid, that's a weird question. Listen to me, Rose. The next time Uncle Howard calls you about anything, I want you to call me right after. Okay?
     데클런: 그래, 얘. 이상한 질문이네. 로즈, 잘 들어. 다음에 하워드 삼촌이 무슨 일로든 전화하면, 끊고 바로 아빠한테 전화해. 알았지?
 
 135. ROSE: Dad, you're doing the scary face again. Okay, I promise I'll call, but now can you please let go of the steering wheel?

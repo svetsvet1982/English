@@ -266,7 +266,7 @@
 084. DECLAN: That sounds like marketing or intelligence, and I never could tell them apart.
     데클런: 마케팅 아니면 정보 업무 같네요. 전 그 둘을 한 번도 구분 못 했어요.
 
-085. CELESTE: There isn't much of one, honestly, except that marketing has better chairs. How's Rose? She must be sixteen now, and I bet she argues just like you.
+085. CELESTE: There isn't much difference, honestly, except that marketing has better chairs. How's Rose? She must be sixteen now, and I bet she argues just like you.
     셀레스트: 솔직히 별 차이 없어요. 마케팅 쪽 의자가 더 좋다는 것 말고는. 로즈는 어때요? 이제 열여섯 살이겠네요. 분명 당신처럼 따지겠죠.
 
 086. DECLAN: She argues better than me. Now she's looking at colleges, which my bank account hates.
@@ -401,7 +401,7 @@
 129. CELESTE: I'd expect nothing less. One more thing, just between friends: watch the Sunday shows this weekend, because somebody on the Hill is about to discover the word "Pruitt."
     셀레스트: 그 정도는 예상했어요. 하나만 더, 친구끼리 하는 얘기예요. 이번 주말에 일요일 시사 프로그램 봐요. 의회 쪽 누군가가 곧 "프루잇"이라는 단어를 발견할 거거든요.
 
-130. DECLAN: What does that mean? Nobody knows the Sunday shows on a Wednesday.
+130. DECLAN: What does that mean? Nobody knows what's on the Sunday shows on a Wednesday.
     데클런: 그게 무슨 뜻이에요? 수요일에 일요일 방송 내용을 아는 사람은 없어요.
 
 131. CELESTE: People who read the fine print do. Some of the people who stood near Howard are about to get very wet, Dec, and my offer comes with a very good umbrella.

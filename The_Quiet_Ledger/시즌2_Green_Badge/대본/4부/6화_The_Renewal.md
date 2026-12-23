@@ -243,8 +243,8 @@
 076. DENISE: Declan is right that the field is restricted, but it's restricted for a reason. Some of those rows protect sources and ongoing operations, and we don't put those in a procurement binder.
     데니스: 그 칸이 제한돼 있다는 데클런 말은 맞습니다. 하지만 이유가 있어서 제한된 겁니다. 일부 행은 정보원과 진행 중인 작전을 보호하고, 그런 건 조달 바인더에 넣지 않습니다.
 
-077. DECLAN: That's fair, Denise, and it's why I'm not asking for names today. I'm only asking who holds the key.
-    데클런: 맞는 말이야, 데니스. 그래서 오늘 이름을 달라는 게 아니야. 열쇠를 누가 쥐고 있는지만 묻는 거야.
+077. DECLAN: That's fair, and it's why I'm not asking for names today. I'm only asking who holds the key.
+    데클런: 맞는 말이야. 그래서 오늘 이름을 달라는 게 아니야. 열쇠를 누가 쥐고 있는지만 묻는 거야.
 
 078. CHAIR: Noted, and I'll come back to it. What's your third number?
     위원장: 기록하죠, 나중에 다시 다루겠습니다. 세 번째 숫자는요?
@@ -369,8 +369,8 @@
 118. DENISE: When you start saving jokes, Declan, it usually means you're about to spend something else.
     데니스: 자기가 농담을 아끼기 시작하면, 데클런, 보통 다른 걸 쓰려고 한다는 뜻이더라.
 
-119. DECLAN: You've known me a long time, Denise. Longer than almost anybody in this building.
-    데클런: 날 오래 알았지, 데니스. 이 건물에서 거의 누구보다도 오래.
+119. DECLAN: You've known me a long time. Longer than almost anybody in this building.
+    데클런: 날 오래 알았지. 이 건물에서 거의 누구보다도 오래.
 
 120. DENISE: Since 2007, when you dropped that fly ball against Legal and apologized to the whole dugout like it was a funeral.
     데니스: 2007년부터지. 자기가 법무실이랑 경기에서 뜬공 놓치고 더그아웃 전체에 장례식처럼 사과했을 때부터.
@@ -393,8 +393,8 @@
 126. DENISE: Everybody in Tysons wanted to know how today would go. Now I get to tell them "September," and they're going to hate it.
     데니스: 타이슨스 사람들은 다 오늘 어떻게 될지 궁금해했지. 이제 "9월"이라고 말해 줘야 하는데, 다들 싫어하겠네.
 
-127. DECLAN: Does that worry you, Denise, telling them?
-    데클런: 그게 걱정돼, 데니스? 그 사람들한테 말하는 거?
+127. DECLAN: Does that worry you, telling them?
+    데클런: 그게 걱정돼? 그 사람들한테 말하는 거?
 
 128. DENISE: At my age, hon, everything worries me a little. Tell Rose the third judge was right, and the other two should get their eyes checked.
     데니스: 내 나이 되면, 자기야, 다 조금씩 걱정돼. 로즈한테 세 번째 심사위원이 옳았다고 전해 줘. 나머지 둘은 눈 검사 좀 받아 보라고 하고.
@@ -405,8 +405,8 @@
 130. DENISE: Here, take a blueberry for the road, because you didn't eat one in there. I watched you not eat it.
     데니스: 자, 가는 길에 블루베리 하나 가져가. 안에서 하나도 안 먹었잖아. 안 먹는 거 내가 다 봤어.
 
-131. DECLAN: I'll take it for later, Denise. My stomach's been a little off since June.
-    데클런: 이따 먹을게, 데니스. 6월부터 속이 좀 안 좋아서.
+131. DECLAN: I'll take it for later. My stomach's been a little off since June.
+    데클런: 이따 먹을게. 6월부터 속이 좀 안 좋아서.
 
 132. DENISE: Since June. You keep saying that month like it's a place you can't get back from.
     데니스: 6월부터. 자기는 그 달을 꼭 돌아올 수 없는 장소처럼 말하네.

@@ -44,8 +44,8 @@
 010. OWEN: The summer league plays Tuesday nights at the rink in Mount Vernon, so I keep my gear in the gym and go straight from work. Everybody on my floor knows that, because I talk about hockey too much.
     오언: 여름 리그는 화요일 밤에 마운트버넌 링크에서 해요. 그래서 장비를 체육관에 두고 퇴근하면 바로 가요. 우리 층 사람들 다 알아요. 제가 하키 얘기를 너무 많이 하거든요.
 
-011. DECLAN: Okay, and what's missing from the bag, kid, if anything is?
-    데클런: 알았어. 그래서 가방에서 뭐가 없어졌어, 꼬맹아? 없어진 게 있다면.
+011. DECLAN: Okay. Is anything missing from the bag, kid?
+    데클런: 알았어. 가방에서 없어진 거 있어, 꼬맹아?
 
 012. OWEN: Nothing's missing, and that's the scary part. The rulebook is still there, the copy of the list is still inside it, and even my smelly socks are exactly where I left them.
     오언: 없어진 건 없어요. 그게 무서운 거예요. 규정집도 그대로 있고, 그 안에 명단 사본도 그대로 있고, 냄새나는 양말까지 제가 둔 자리 그대로예요.
@@ -116,8 +116,8 @@
 034. OWEN: Who's Ruiz, a person or a code?
     오언: 루이스가 누구예요? 사람이에요, 암호예요?
 
-035. DECLAN: It's a person, kid, and Ruiz runs the team that's been watching your building since June first.
-    데클런: 사람이야, 꼬맹아. 6월 1일부터 네 건물을 지켜보던 팀의 책임자.
+035. DECLAN: It's a person, kid. Ruiz runs the team that's been watching your building since June first.
+    데클런: 사람이야, 꼬맹아. 루이스는 6월 1일부터 네 건물을 지켜보던 팀의 책임자야.
 
 036. OWEN: There's a team? Nobody ever told me there was a team.
     오언: 팀이 있었어요? 팀 있다는 얘기는 아무도 안 했잖아요.
@@ -317,14 +317,14 @@
 101. OWEN: That's not the point. You said the pencil was the safe part.
     오언: 그게 문제가 아니에요. 연필은 안전한 쪽이라고 하셨잖아요.
 
-102. DECLAN: I did say that, kid.
-    데클런: 그랬지, 꼬맹아.
+102. DECLAN: I did say that.
+    데클런: 그랬지.
 
 103. OWEN: You said screens can change at three in the morning, but paper just sits there and tells the truth. Then somebody touched my paper, and I wasn't even in the room.
     오언: 화면은 새벽 3시에 바뀔 수 있지만, 종이는 가만히 앉아서 진실만 말한다고 하셨잖아요. 근데 누가 제 종이를 만졌어요. 전 그 방에 있지도 않았는데.
 
-104. DECLAN: I was wrong, or at least half wrong. Paper's safe from computers, kid, but it isn't safe from people, and I've known that since February, when somebody wrote in my own notebook while it was locked in a room.
-    데클런: 내가 틀렸어. 적어도 반은. 종이는 컴퓨터로부턴 안전해, 꼬맹아. 근데 사람으로부턴 아니야. 2월부터 알고 있었어. 잠긴 방에 있던 내 수첩에 누가 글씨를 썼을 때부터.
+104. DECLAN: I was wrong, or at least half wrong. Paper's safe from computers, but it isn't safe from people. I've known that since February, when somebody wrote in my own notebook while it was locked in a room.
+    데클런: 내가 틀렸어. 적어도 반은. 종이는 컴퓨터로부턴 안전해. 근데 사람으로부턴 아니야. 2월부터 알고 있었어. 잠긴 방에 있던 내 수첩에 누가 글씨를 썼을 때부터.
 
 105. OWEN: And you still let me carry a copy into their building.
     오언: 그런데도 사본을 그 건물에 들고 들어가게 두셨네요.
@@ -380,8 +380,8 @@
 122. GRACE: Declan, on Thursday you asked me to wait, and I waited, against my own judgment. Tonight a grey SUV followed Owen across Tysons while we were waiting for you to feel ready.
     그레이스: 데클런, 목요일에 기다려 달라고 했죠. 그래서 기다렸어요, 내 판단을 거슬러서. 오늘 밤 당신 마음의 준비를 기다리는 동안, 회색 SUV가 타이슨스를 가로질러 오언을 따라갔어요.
 
-123. DECLAN: I know, Grace, and I've been doing that math since six o'clock.
-    데클런: 알아요, 그레이스. 6시부터 그 계산만 하고 있어요.
+123. DECLAN: I know, Grace. I've thought about nothing else since six o'clock.
+    데클런: 알아요, 그레이스. 6시부터 그 생각만 하고 있어요.
 
 124. TESS: What happened on Thursday? Walsh, what did you find that I don't know about?
     테스: 목요일에 무슨 일 있었어? 월시, 내가 모르는 뭘 찾은 거야?

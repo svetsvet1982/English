@@ -38,14 +38,14 @@
 008. HOWARD: Is it really different? In my experience, surprise is just a theory that hasn't found its feet yet.
     하워드: 정말 다른가? 내 경험으론 놀라움이란 아직 제 발로 서지 못한 가설일 뿐이네.
 
-009. DECLAN: Okay, then let's skip the theory and you can just tell me what you were doing at dinner with Callum Reed.
+009. DECLAN: Okay, then let's skip the theory. Just tell me what you were doing at dinner with Callum Reed.
     데클런: 좋아요. 그럼 가설은 건너뛰고, 캘럼 리드랑 저녁은 왜 드셨는지 그냥 말해 주세요.
 
 010. HOWARD: Mostly I ate trout and listened to Callum complain about London. He sits on the board of a New York museum where I'm a patron, so we discuss donors, budgets and which wing gets new lights. It's dull as dishwater, I promise you.
     하워드: 주로 송어 먹으면서 캘럼이 런던 욕하는 걸 들었지. 캘럼이 뉴욕의 한 미술관 이사회에 있는데 나는 거기 후원자라서, 기부자며 예산이며 어느 전시관에 새 조명을 달지 같은 얘기를 하네. 정말이지 따분하기 짝이 없는 얘기야.
 
-011. DECLAN: A museum, of all things, is what brings you and Callum Reed to the same table?
-    데클런: 하필 미술관이 하워드랑 캘럼 리드를 한 테이블에 앉힌다고요?
+011. DECLAN: A museum? That's what brings you and Callum Reed to the same table?
+    데클런: 데클런: 미술관이요? 그게 하워드랑 캘럼 리드를 한 테이블에 앉힌 이유라고요?
 
 012. HOWARD: It's a museum of modern art, which I don't understand and Callum pretends to. Somebody has to read the budget, though, and I happen to enjoy it.
     하워드: 현대미술관이네. 나는 이해 못 하고 캘럼은 이해하는 척하는 그런 거. 그래도 누군가는 예산서를 읽어야 하는데, 마침 내가 그걸 즐기거든.
@@ -86,7 +86,7 @@
 024. HOWARD: Yes? Was there something else you wanted to ask me while I'm on the line?
     하워드: 응? 전화 끊기 전에 더 묻고 싶은 게 있나?
 
-025. DECLAN: No, it's nothing that can't wait, so I'll see you in two weeks.
+025. DECLAN: No, it's nothing that can't wait. I'll see you in two weeks.
     데클런: 아니에요, 기다려도 되는 얘기예요. 2주 뒤에 뵐게요.
 
 026. HOWARD: Two weeks it is, then. Goodbye, my boy, and give my love to Rose.
@@ -185,8 +185,8 @@
 057. NINA: Especially then, because people relax at birthday parties, and relaxed people make mistakes.
     니나: 그러니까 더요. 사람들은 생일 파티에서 긴장을 풀고, 긴장 푼 사람은 실수를 하거든요.
 
-058. DECLAN: That's exactly what I'm afraid of, and not only for him.
-    데클런: 내가 걱정하는 게 바로 그거야. 그 양반 때문만은 아니고.
+058. DECLAN: That's what I'm afraid of, and not only for him.
+    데클런: 데클런: 내가 걱정하는 게 그거야. 그 양반 때문만은 아니고.
 
 059. KATE: You're doing it again, and don't pretend you don't know what I mean.
     케이트: 또 그러네. 무슨 말인지 모르는 척하지 마.
@@ -203,7 +203,7 @@
 063. KATE: It's never nothing with you. That's why— Never mind. Not today. Today is about Rose.
     케이트: 당신한텐 별거 아닌 게 없어. 그러니까 우리가— 됐어. 오늘은 말자. 오늘은 로즈 날이니까.
 
-064. DECLAN: Today is about Rose, and I agree with you completely, so where do you want the cooler?
+064. DECLAN: Today is about Rose, agreed. So where do you want the cooler?
     데클런: 오늘은 로즈 날. 전적으로 동의해. 그래서 아이스박스는 어디 둘까?
 
 065. KATE: Put it by the fence. And you're on the grill, because last time Howard politely ate a burger that was on fire.
@@ -221,13 +221,13 @@
 069. KATE: He texted at noon about lemon cake and the good candles. What sixty-four-year-old man worries that much about birthday candles?
     케이트: 정오에 레몬 케이크랑 좋은 초 얘기로 문자 왔어. 어느 예순네 살 남자가 생일 초를 그렇게 걱정해?
 
-070. DECLAN: Howard worries about everything in the world, but he just does it quietly so nobody notices.
+070. DECLAN: Howard worries about everything. He just does it quietly, so nobody notices.
     데클런: 하워드는 세상 모든 걸 걱정해. 다만 아무도 모르게 조용히 할 뿐이지.
 
 071. KATE: Do you remember Eleanor's funeral, and what Rose did for him that day?
     케이트: 엘리너 장례식 기억나? 그날 로즈가 그 사람한테 해 준 거?
 
-072. DECLAN: Of course I remember it, Kate, because I don't think I'll ever forget that day.
+072. DECLAN: Of course I remember, Kate. I don't think I'll ever forget that day.
     데클런: 당연히 기억하지, 케이트. 그날은 평생 못 잊을 거야.
 
 073. KATE: Rose was eight, and she didn't understand any of it. She only knew that Uncle Howard was sad, so she drew him a picture of a trout wearing a bow tie.
@@ -239,7 +239,7 @@
 075. KATE: He kept it in his breast pocket through the whole service, and at the end of the eulogy he took it out and showed everybody. He buried his wife that day and still made our daughter feel useful.
     케이트: 장례 내내 그걸 가슴 주머니에 넣고 있다가, 추도사 끝에 꺼내서 모두한테 보여 줬어. 아내를 묻는 날에도 우리 딸이 쓸모 있는 사람이라고 느끼게 해 줬다고.
 
-076. DECLAN: I know, Kate, because I was there, standing right behind him.
+076. DECLAN: I know, Kate. I was there, standing right behind him.
     데클런: 알아, 케이트. 나도 거기 있었어. 바로 그 사람 뒤에 서 있었다고.
 
 077. KATE: So whatever the work thing is, don't bring it to this party, and don't bring it near Howard. He's the one person from your old life that I actually like.
@@ -296,8 +296,8 @@
 094. DECLAN: Howard.
     데클런: 하워드.
 
-095. HOWARD: You look like a man who hasn't slept properly in two weeks, but we'll fix that tomorrow. Rose, I believe this belongs to you.
-    하워드: 2주째 잠을 제대로 못 잔 얼굴이군. 그건 내일 고쳐 주지. 로즈, 이건 네 거인 것 같구나.
+095. HOWARD: You have the complexion of a man who's been reading spreadsheets by lamplight, but we'll fix that tomorrow. Rose, I believe this belongs to you.
+    하워드: 하워드: 밤새 등불 아래서 스프레드시트를 읽은 사람 안색이군. 그건 내일 고쳐 주지. 로즈, 이건 네 거인 것 같구나.
 
 096. ROSE: Oh my God, it's so heavy! Can I open it right now, in front of everybody?
     로즈: 세상에, 엄청 무거워! 지금 다들 보는 앞에서 뜯어도 돼?
@@ -311,7 +311,7 @@
 099. HOWARD: It's the first British edition, printed in London in nineteen sixty-three, with the original jacket. The paper's gone a little yellow, the way paper does when it's been waiting for the right reader.
     하워드: 영국 초판본이란다. 1963년 런던에서 찍은 거고, 원래 표지 그대로야. 종이가 좀 누렇게 됐지. 종이란 게 맞는 독자를 기다리다 보면 그렇게 된단다.
 
-100. DECLAN: Howard, that's too much, because a first edition like that is worth a few thousand dollars, easily.
+100. DECLAN: Howard, that's too much. A first edition like that is worth a few thousand dollars, easily.
     데클런: 하워드, 이건 너무해요. 그런 초판본이면 못해도 몇천 달러는 할 텐데.
 
 101. KATE: Don't you dare put a price on my daughter's present, not today.
@@ -326,7 +326,7 @@
 104. ROSE: What form are you talking about, and why would anybody need one for a present?
     로즈: 무슨 서류 얘기야? 선물 주는데 서류가 왜 필요해?
 
-105. DECLAN: It's a gift tax return. If you give one person more than a certain amount in a year, you have to report it, and although usually nobody pays a cent, the government still wants to know where big money goes.
+105. DECLAN: It's a gift tax return. If you give one person more than a certain amount in a year, you have to report it. Usually nobody pays a cent, but the government still wants to know where big money goes.
     데클런: 증여세 신고서야. 한 사람한테 1년에 일정 금액 넘게 주면 신고해야 돼. 보통은 한 푼도 안 내지만, 그래도 정부는 큰돈이 어디로 가는지 알고 싶어 하거든.
 
 106. ROSE: Dad, it's my birthday, so there's a strict rule against talking about taxes today.
@@ -347,8 +347,8 @@
 111. HOWARD: It's about a man who's sent out to do a dirty job by his own side, and who learns, rather late, that the people he trusted were using him the whole time. It's a sad book, and a very honest one.
     하워드: 자기 편이 시킨 더러운 일을 하러 나간 남자가, 꽤 늦게야, 자기가 믿었던 사람들이 처음부터 자길 이용하고 있었다는 걸 깨닫는 이야기란다. 슬픈 책이고, 아주 정직한 책이지.
 
-112. ROSE: That's dark, Uncle Howard, and it's a really dark book to give somebody for a birthday.
-    로즈: 우울하다, 삼촌. 생일 선물로 주기엔 진짜 우울한 책이야.
+112. ROSE: That's dark, Uncle Howard. That's a really heavy book to give somebody for a birthday.
+    로즈: 로즈: 어둡다, 삼촌. 생일 선물로 주기엔 진짜 무거운 책이야.
 
 113. HOWARD: You're sixteen, which means you're old enough for honest books. And since you have the "yes" side at regionals, you should know the best argument against your position, so you can beat it.
     하워드: 넌 열여섯이니까 정직한 책을 읽을 나이야. 게다가 지역 대회에서 찬성 쪽이니, 네 입장에 반대하는 최고의 논리를 알아야 그걸 이길 수 있단다.
@@ -401,7 +401,7 @@
 129. HOWARD: Good man. Now turn that burger over, before Kate starts calling it Cajun.
     하워드: 그래야지. 이제 그 햄버거 뒤집게. 케이트가 케이준이라고 부르기 전에.
 
-130. NINA: So? You've been quiet for six hours, and I've been staring at my phone, so did you ask him?
+130. NINA: So? You've been quiet for six hours, and I've been staring at my phone. Did you ask him?
     니나: 그래서요? 여섯 시간째 연락이 없어서 폰만 쳐다보고 있었는데, 물어봤어요?
 
 131. DECLAN: No.
@@ -413,7 +413,7 @@
 133. DECLAN: He brought my kid a first edition and made her cry, Nina, and he held his hands around the candles so the wind wouldn't blow them out. I just couldn't do it.
     데클런: 그 사람이 내 딸한테 초판본을 갖다줘서 울렸어, 니나. 바람에 초 꺼질까 봐 두 손으로 감싸 주고 있었고. 도저히 못 하겠더라.
 
-134. NINA: Okay, I get it, so then tell me what you noticed, because you always notice something.
+134. NINA: Okay, I get it. Then tell me what you noticed, because you always notice something.
     니나: 알았어요, 이해해요. 그럼 뭘 알아챘는지 말해 줘요. 당신은 늘 뭔가 알아채잖아요.
 
 135. DECLAN: That's the thing. He explained the museum, the trout and the chess, and he talked about the Hay-Adams like it was a little joke between us. But not once, in two weeks, did he ask me what I was doing there.

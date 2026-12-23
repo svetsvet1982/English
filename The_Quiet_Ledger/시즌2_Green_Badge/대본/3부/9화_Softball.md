@@ -224,8 +224,8 @@
 070. DENISE: That was the best throw I've made in sixteen years, hon, and you caught it like a man who'd been waiting since 2012 for somebody to throw him a second chance.
     데니스: 16년 동안 내가 던진 것 중에 최고의 송구였어, 자기야. 넌 2012년부터 누가 두 번째 기회를 던져 주길 기다린 사람처럼 잡더라.
 
-071. DECLAN: I have been waiting since 2012, Denise. Some debts take a long time, and some of them sit in the book for years, but in my experience they always get paid.
-    데클런: 2012년부터 기다린 거 맞아, 데니스. 어떤 빚은 오래 걸리고, 몇 년씩 장부에 그냥 앉아 있기도 해. 근데 내 경험상 결국엔 다 갚게 돼 있어.
+071. DECLAN: I have been waiting since 2012, Denise. Some debts sit in the book for years, but in my experience they always get paid.
+    데클런: 2012년부터 기다린 거 맞아, 데니스. 어떤 빚은 몇 년씩 장부에 그냥 앉아 있지. 근데 내 경험상 결국엔 다 갚게 돼 있어.
 
 072. PIKE: That was a clean catch, Mister Walsh, and I rarely say "clean."
     파이크: 깨끗한 캐치였습니다, 월시 씨. 제가 '깨끗하다'는 말은 잘 안 하거든요.
@@ -260,11 +260,11 @@
 082. MARTY: And two years later, you locked six of us in a conference room for the great template war of 2018.
     마티: 그리고 2년 뒤엔 2018년 그 위대한 양식 전쟁 때 우리 여섯 명을 회의실에 가둬 놨지.
 
-083. DENISE: Oh, don't start, Marty. That working group was the most boring three months of my life, and I was the one in charge of it, so I had to stay awake for every minute.
-    데니스: 어휴, 시작하지 마, 마티. 그 작업반은 내 인생에서 제일 지루한 석 달이었어. 근데 내가 책임자라서 1분도 졸 수가 없었다고.
+083. DENISE: Oh, don't start, Marty. That working group was the most boring three months of my life. I was the one in charge of it, so I had to stay awake for every minute.
+    데니스: 어휴, 시작하지 마, 마티. 그 작업반은 내 인생에서 제일 지루한 석 달이었어. 내가 책임자라서 1분도 졸 수가 없었다고.
 
-084. MARTY: We argued about one single box for two whole weeks, Walsh. I was sitting there for Legal, and to this day I still don't know what that box was even for.
-    마티: 칸 하나 갖고 꼬박 2주를 싸웠어, 월시. 난 법무실 대표로 앉아 있었는데, 지금까지도 그 칸이 대체 뭐 하는 건지 몰라.
+084. MARTY: We argued about one single box for two whole weeks, Walsh. I was sitting there for Legal, and to this day I don't know what that box was for.
+    마티: 칸 하나 갖고 꼬박 2주를 싸웠어, 월시. 난 법무실 대표로 앉아 있었는데, 지금까지도 그 칸이 뭐 하는 건지 몰라.
 
 085. DECLAN: That's the government's idea of a vacation. Who won, you or the box?
     데클런: 정부식 휴가네. 누가 이겼어, 너야 칸이야?

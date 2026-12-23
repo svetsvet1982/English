@@ -71,7 +71,7 @@
 019. LENA: Where's the game now? Say it in moves.
     레나: 지금 대국은 어디까지 왔어요? 수로 말해 줘요.
 
-020. DECLAN: We've each played fourteen moves. In January he called me in Erie, collect, and I pushed a pawn to c4, and he promised his answer in person.
+020. DECLAN: We've each played fourteen moves. In January he called me collect in Erie. I pushed a pawn to c4, and he promised his answer in person.
     데클런: 둘 다 14수씩 뒀어요. 1월에 이리에 있을 때 하워드가 수신자 부담으로 전화했고, 내가 폰을 c4로 밀었어요. 답은 직접 만나서 주겠다고 했고요.
 
 021. LENA: So he's had an answer waiting since January. That's eight months for one move.
@@ -89,8 +89,8 @@
 025. LENA: Not like the fish, Walsh. It comes from the throat, like you're clearing it before you disagree with someone. Khod. It also means a way through, a passage, like a secret tunnel under a castle.
     레나: 생선 말고요, 월시. 목에서 나와요. 누구한테 반대하기 전에 목을 가다듬는 것처럼요. 호드. 지나가는 길, 통로라는 뜻도 있어요. 성 밑의 비밀 굴 같은 거요.
 
-026. DECLAN: So every move is also a way through. That sounds exactly like Howard.
-    데클런: 그러니까 한 수 한 수가 길이기도 하다는 거네요. 딱 하워드 같은 말이에요.
+026. DECLAN: So every move is also a way through. That sounds just like Howard.
+    데클런: 그러니까 한 수 한 수가 길이기도 하다는 거네요. 꼭 하워드 같은 말이에요.
 
 027. LENA: My father played chess in our courtyard in Kharkiv with the neighbors on summer evenings. He used to say every khod is a door you can never close again.
     레나: 우리 아버지가 여름 저녁이면 하르키우 마당에서 이웃들이랑 체스를 두셨어요. 한 수 한 수가 다시는 닫을 수 없는 문이라고 늘 말씀하셨죠.

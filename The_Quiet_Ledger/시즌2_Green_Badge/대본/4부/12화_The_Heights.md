@@ -362,7 +362,7 @@
 116. FRANKIE: You insulted a saint, Dec. In this house, that's worse than rooting for the Yankees.
     프랭키: 너 성인을 모욕했다, 동생아. 이 집에선 그게 양키스 응원하는 것보다 나빠.
 
-117. DECLAN: Saint Anthony found it, Ma, and I'm grateful. But it was a green badge, and green means you're a guest, and I'd rather be a guest who can leave than family who has to stay.
+117. DECLAN: Saint Anthony found it, Ma, and I'm grateful. But it was a green badge, and green means you're a guest. I'd rather be a guest who can leave than family who has to stay.
     데클런: 성 안토니오가 찾아 주신 거 맞아요, 엄마. 감사해요. 근데 그건 녹색 배지였고, 녹색은 손님이라는 뜻이에요. 난 머물러야 하는 식구보다 떠날 수 있는 손님이 좋아요.
 
 118. EILEEN: That's a very nice sentence, and I didn't understand a word of it. Did you eat lunch?
@@ -449,7 +449,7 @@
 145. ROSE: So it doesn't matter what I write?
     로즈: 그러니까 뭘 쓰든 상관없다는 거야?
 
-146. DECLAN: I'm saying it matters tonight, and you get to decide again tomorrow. Accounting is a fine answer, and so is journalism, and Nina would be insufferable either way.
+146. DECLAN: I'm saying it matters tonight, and you get to decide again tomorrow. Accounting is a fine answer, and so is journalism. Nina would be insufferable either way.
     데클런: 오늘 밤엔 중요하고, 내일 또 정할 수 있다는 거야. 회계도 좋은 답이고, 저널리즘도 좋은 답이야. 어느 쪽이든 니나는 엄청 잘난 척하겠지만.
 
 147. KATE: Nina would be insufferable about journalism, and your father would be insufferable about accounting. Pick whatever annoys them both equally.

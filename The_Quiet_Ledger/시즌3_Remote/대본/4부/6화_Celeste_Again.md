@@ -44,8 +44,8 @@
 010. DECLAN: Because she knows Sentinel from the inside, and she knows the vice presidents. And last time she told me one true thing, which is a lot for Celeste.
     데클런: 센티널을 안에서부터 아니까요. 부사장들도 알고요. 그리고 지난번에 진짜 하나를 말해 줬거든요. 셀레스트한텐 많은 거예요.
 
-011. LENA: In Russian there's a word for a letter like that, primanka. It means bait, the little piece of food on the hook that looks exactly like dinner.
-    레나: 그런 편지를 뜻하는 러시아어 단어가 있어요. 프리만카. 미끼라는 뜻이에요. 낚싯바늘에 걸린, 딱 저녁밥처럼 보이는 작은 먹이요.
+011. LENA: In Russian there's a word for a letter like that, primanka. It means bait, the little piece of food on the hook that looks just like dinner.
+    레나: 그런 편지를 뜻하는 러시아어 단어가 있어요. 프리만카. 미끼라는 뜻이에요. 낚싯바늘에 걸린, 꼭 저녁밥처럼 보이는 작은 먹이요.
 
 012. DECLAN: Primanka. That sounds like a fancy dessert my mother would refuse to order.
     데클런: 프리만카. 우리 엄마가 절대 안 시킬 고급 디저트 이름 같네요.
@@ -314,7 +314,7 @@
 100. DECLAN: In Dorchester, we send white lilies to funerals.
     데클런: 도체스터에선 흰 백합을 장례식에 보내요.
 
-101. CELESTE: So do they in Virginia, Dec. That's why I'm telling you now, and not after my trial.
+101. CELESTE: So do people in Virginia, Dec. That's why I'm telling you now, and not after my trial.
     셀레스트: 버지니아도 그래요, 데클런. 그래서 재판 끝나고가 아니라 지금 말하는 거예요.
 
 102. DECLAN: Are you asking for protection? Because I can't promise that, and Lee would kill me for trying.

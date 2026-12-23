@@ -41,8 +41,8 @@
 009. LENA: It fits perfectly, Declan. You look like a history teacher with opinions.
     레나: 딱 맞네요, 데클런. 의견 많은 역사 선생님 같아요.
 
-010. DECLAN: That's the nicest thing anybody's said about my clothes since my First Communion, so thank you, Sofía.
-    데클런: 첫영성체 이후로 내 옷에 대해 들은 말 중에 제일 좋은 말이네요. 고마워요, 소피아.
+010. DECLAN: That's the nicest thing anybody's said about my clothes since my First Communion.
+    데클런: 첫영성체 이후로 내 옷에 대해 들은 말 중에 제일 좋은 말이네요.
 
 011. SOFIA: I also brought hojaldras for the car. It's fried bread, the way my grandmother made it on Sunday mornings.
     소피아: 차에서 드실 오할드라도 가져왔어요. 튀긴 빵인데, 할머니가 일요일 아침마다 해 주던 식이에요.
@@ -59,11 +59,11 @@
 015. DECLAN: So you ask for a gift, and then you hand them money anyway?
     데클런: 그러니까 선물 달라고 해 놓고 돈은 그냥 낸다고요?
 
-016. SOFIA: It's just a polite way to ask. And when everything is okay, we say "ofi," which is short for "oficial," so tell me, are we ofi?
+016. SOFIA: It's just a polite way to ask. And when everything is okay, we say "ofi," which is short for "oficial." So tell me, are we ofi?
     소피아: 그냥 공손하게 부탁하는 말이에요. 그리고 다 괜찮으면 "오피"라고 해요. "오피시알"을 줄인 말이에요. 그래서, 우리 오피예요?
 
-017. LENA: We're ofi, so is the registry far?
-    레나: 오피예요. 그럼 등기소는 멀어요?
+017. LENA: We're ofi. Is the registry far from here?
+    레나: 오피예요. 등기소는 여기서 멀어요?
 
 018. SOFIA: Twenty minutes, if the traffic is kind, and the doors open at eight.
     소피아: 차가 막히지 않으면 20분이요. 문은 8시에 열어요.
@@ -92,8 +92,8 @@
 026. SOFIA: Here, everyone takes out a phone and calls an aunt, which is much more relaxing.
     소피아: 여기선 다들 휴대폰 꺼내서 이모한테 전화해요. 훨씬 느긋하죠.
 
-027. DECLAN: Number fourteen at window seven is us, after only twelve minutes.
-    데클런: 14번, 7번 창구, 우리네요. 12분밖에 안 됐는데.
+027. DECLAN: That's us, number fourteen at window seven, and we only waited twelve minutes.
+    데클런: 우리 차례예요, 14번, 7번 창구. 12분밖에 안 기다렸어요.
 
 028. CLERK: Good morning, how can I help you? I can speak English, if it's easier for your friends.
     직원: 안녕하세요, 뭘 도와드릴까요? 친구분들이 편하시면 영어로 해도 돼요.
@@ -137,8 +137,8 @@
 041. LENA: You didn't show your badge once, Sofía, and the clerk has no idea who you are.
     레나: 한 번도 배지 안 보여 줬네요, 소피아. 저 직원은 당신이 누군지 몰라요.
 
-042. SOFIA: That's exactly the point, because today I'm just a citizen with a receipt.
-    소피아: 그게 핵심이에요. 오늘 전 그냥 영수증 든 시민이니까요.
+042. SOFIA: That's the whole point. Today I'm just a citizen with a receipt.
+    소피아: 그게 핵심이에요. 오늘 전 그냥 영수증 든 시민이에요.
 
 043. DECLAN: You were right about the cold, Sofía. It's like walking into a refrigerator that's been waiting for me since 1990.
     데클런: 추위 얘기는 당신 말이 맞았네요, 소피아. 1990년부터 날 기다린 냉장고 속으로 들어가는 것 같아요.
@@ -215,7 +215,7 @@
 067. SOFIA: Next comes the purpose: "To grant scholarships and educational assistance to promising young people in North America."
     소피아: 다음은 목적이에요. "북미의 유망한 젊은이들에게 장학금과 교육 지원을 제공한다."
 
-068. LENA: Those are exactly the words in Todd Arneson's letters, thirty years later.
+068. LENA: Those are the same words as in Todd Arneson's letters, thirty years later.
     레나: 30년 뒤 토드 아니슨한테 온 편지에 있던 말이랑 똑같네요.
 
 069. SOFIA: The initial endowment is ten thousand dollars. That's the legal minimum, not one dollar more.
@@ -245,8 +245,8 @@
 077. DECLAN: What about the founder? Yesterday you said a founder gives the money and walks away.
     데클런: 설립자는요? 어제 설립자는 돈을 내고 떠난다고 했잖아요.
 
-078. SOFIA: The founder is a company that the same law firm used for many foundations. It's a stand-in, a name standing in the place where a real person should be standing.
-    소피아: 설립자는 그 법률사무소가 여러 재단에 쓰던 회사예요. 대역이에요. 진짜 사람이 서 있어야 할 자리에 서 있는 이름이요.
+078. SOFIA: The founder is a company that the same law firm used for many foundations. It's a stand-in, a name in the place where a real person should be.
+    소피아: 설립자는 그 법률사무소가 여러 재단에 쓰던 회사예요. 대역이에요. 진짜 사람이 있어야 할 자리에 놓인 이름이요.
 
 079. LENA: A coat with no person inside. We've seen a lot of those this year.
     레나: 사람 없는 외투네요. 올해 그런 걸 많이 봤어요.
@@ -386,7 +386,7 @@
 124. LENA: The date matters to us for another reason, Sofía. I'm sorry, but I can't tell you yet.
     레나: 그 날짜가 우리한테 다른 이유로 중요해요, 소피아. 미안하지만 아직은 말할 수 없어요.
 
-125. SOFIA: In my job, I hear "I can't tell you yet" every week. I write it down, and I wait, so who's hungry?
+125. SOFIA: In my job, I hear "I can't tell you yet" every week. I write it down and I wait. So, who's hungry?
     소피아: 제 일에선 "아직은 말할 수 없어요"를 매주 들어요. 적어 두고 기다려요. 자, 배고픈 사람?
 
 126. DECLAN: That's the first thing anybody's said today that I can answer with confidence. What are we eating?

@@ -57,7 +57,7 @@
 015. HAMAD: Once a month, Qasr sends a large transfer to a wholesale gold trader on the second floor of this building. It has done that since November 2026.
     하마드: 콰스르가 한 달에 한 번 이 건물 2층 금 도매상에게 큰돈을 송금합니다. 2026년 11월부터 쭉 그랬습니다.
 
-016. DECLAN: A payroll company that buys gold is a dentist buying candy wholesale.
+016. DECLAN: A payroll company buying gold is like a dentist buying candy wholesale.
     데클런: 금을 사는 급여 회사라니, 사탕을 도매로 사는 치과 의사네요.
 
 017. MENON: Captain, come in, please, and sit wherever there's no gold. My grandfather opened this shop in 1971, and nobody has ever left it thirsty, so it's coffee or tea.
@@ -72,7 +72,7 @@
 020. DECLAN: Mister Menon, you're my new favorite person.
     데클런: 메논 씨, 방금 제일 좋아하는 사람이 되셨어요.
 
-021. MENON: Wait until you've seen the folder. It's twenty-eight orders, one a month, and every single one of them looks exactly the same.
+021. MENON: Wait until you've seen the folder. It's twenty-eight orders, one a month, and every one of them looks the same.
     메논: 파일 보시고 결정하세요. 주문 스물여덟 건, 한 달에 한 건인데, 하나같이 똑같이 생겼어요.
 
 022. LENA: Always on the same day of the month?
@@ -216,8 +216,8 @@
 068. RAFIQ: Thank you, Anwar bhai. Bhai means brother, sir, and he's been mine for eleven years.
     라피크: 고맙습니다, 안와르 바이. 바이는 형님이라는 뜻이에요. 11년째 제 형님이세요.
 
-069. DECLAN: I was wondering, thank you. Can I ask why you don't use a bank?
-    데클런: 궁금했어요, 고마워요. 왜 은행을 안 쓰는지 물어봐도 돼요?
+069. DECLAN: I was wondering about that, thank you. Can I ask why you don't use a bank?
+    데클런: 궁금했는데, 고마워요. 왜 은행을 안 쓰는지 물어봐도 돼요?
 
 070. RAFIQ: I finish laying tiles at seven, sir, when the banks are closed. My mother's village has no bank, and the banks take a bigger bite out of every dirham.
     라피크: 저는 일곱 시에 타일 일이 끝나요. 그땐 은행이 닫혀 있어요. 어머니 마을엔 은행이 없고요. 그리고 은행은 1디르함마다 더 크게 떼어 가요.
@@ -423,8 +423,8 @@
 137. LENA: Because I'm under review, Walsh. If I say a Russian word out loud in a police station this week, it goes into a file next to my name, and somebody else decides what it means.
     레나: 저는 감찰 중이니까요, 월시. 이번 주에 경찰서에서 러시아어 단어 하나를 소리 내서 말하면, 그게 내 이름 옆 파일에 들어가요. 그리고 그게 무슨 뜻인지는 다른 사람이 정하죠.
 
-138. DECLAN: So you told me instead, and now it's in my notebook, on the right page, in pencil, with a question mark, which is where I keep everything I'm not sure about yet.
-    데클런: 그래서 대신 나한테 말했고, 이제 그건 내 수첩에 있어요. 오른쪽 페이지에, 연필로, 물음표 달고요. 아직 확신 없는 건 다 거기 둬요.
+138. DECLAN: So you told me instead. Now it's in my notebook, on the right page, in pencil, with a question mark next to it.
+    데클런: 그래서 대신 나한테 말했고, 이제 그건 내 수첩에 있어요. 오른쪽 페이지에, 연필로, 물음표 달고요.
 
 139. LENA: When it means something, we tell Hamad together. I'm not hiding it from him. I'm just not handing anybody a reason.
     레나: 그게 뭔가를 뜻하게 되면, 하마드한테 같이 말해요. 숨기는 게 아니에요. 그냥 누구한테도 구실을 건네주지 않는 것뿐이에요.

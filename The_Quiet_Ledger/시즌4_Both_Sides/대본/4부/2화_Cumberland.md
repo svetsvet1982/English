@@ -23,8 +23,8 @@
 003. LENA: You told me at breakfast that you decided at three in the morning.
     레나: 아침 먹으면서 새벽 3시에 정했다고 했잖아요.
 
-004. DECLAN: At three in the morning, everything looks like a good idea. That's exactly how my brother Frankie ended up owning a boat, and he still can't explain it to my mother.
-    데클런: 새벽 3시엔 뭐든 좋은 생각 같아 보여요. 우리 형 프랭키가 딱 그렇게 배 주인이 됐는데, 아직도 엄마한테 설명을 못 해요.
+004. DECLAN: At three in the morning, everything looks like a good idea. That's how my brother Frankie ended up owning a boat, and he still can't explain it to my mother.
+    데클런: 새벽 3시엔 뭐든 좋은 생각 같아 보여요. 우리 형 프랭키가 그렇게 배 주인이 됐는데, 아직도 엄마한테 설명을 못 해요.
 
 005. LENA: Your car passed inspection in August. So why am I driving you to a federal prison again?
     레나: 당신 차 8월에 검사 통과했잖아요. 그런데 왜 내가 또 연방 교도소까지 태워다 주고 있죠?
@@ -134,10 +134,10 @@
 040. HOWARD: A Tuesday, my boy, and a whole year since the last Saturday. I had started to think you'd lost the card, or lost your nerve, and I couldn't decide which would disappoint me more.
     하워드: 화요일이구나, 얘야. 지난번 토요일 이후로 꼬박 1년이다. 카드를 잃어버렸나, 배짱을 잃어버렸나 생각하기 시작했는데, 어느 쪽이 더 실망스러울지 정하질 못했지.
 
-041. DECLAN: Hello, Howard, here's your black coffee, and the honey bun is in the microwave for fifty seconds, like last time.
+041. DECLAN: Hello, Howard. Here's your black coffee, and the honey bun is in the microwave for fifty seconds, like last time.
     데클런: 안녕하세요, 하워드. 블랙커피 여기 있고요, 허니번은 지난번처럼 전자레인지에 50초 돌리고 있어요.
 
-042. HOWARD: Still rounding up in my favor, I see, so sit down. You smell faintly of cheese, and I'd like to know why a man from Boston smells of cheese on a Tuesday.
+042. HOWARD: Still rounding up in my favor, I see. Sit down. You smell faintly of cheese, and I'd like to know why a man from Boston smells of cheese on a Tuesday.
     하워드: 여전히 내 쪽으로 반올림해 주는구나. 앉아라. 너한테서 희미하게 치즈 냄새가 나는데, 보스턴 사람한테서 화요일에 왜 치즈 냄새가 나는지 알고 싶구나.
 
 043. DECLAN: I brought you cheese curds from Wisconsin, but the officer said no, especially after last Christmas.
@@ -206,7 +206,7 @@
 064. HOWARD: And how are the two of you? Don't give me the version for your mother.
     하워드: 그럼 너희 둘은 어떠냐? 네 어머니한테 하는 버전 말고.
 
-065. DECLAN: Honestly, it's not great. In May I asked her to hold a story for a few weeks, she said no, and she was right, and we've both been very polite ever since.
+065. DECLAN: Honestly, it's not great. In May I asked her to hold a story for a few weeks, she said no, and she was right. We've both been very polite ever since.
     데클런: 솔직히 별로예요. 5월에 기사를 몇 주만 미뤄 달라고 했는데, 걔가 싫다고 했어요. 걔가 옳았고요. 그 뒤로 둘 다 아주 공손하게 지내요.
 
 066. HOWARD: You asked a reporter to wait. Reporters remember that the way bankers remember a bounced check, with the date and the amount and the name of the man who signed it.
@@ -329,7 +329,7 @@
 105. DECLAN: I remember it well. They moved me to a smaller desk, and the parking budget got a bigger one.
     데클런: 잘 기억해요. 저는 더 작은 책상으로 옮겨졌고, 주차 예산은 더 큰 책상을 받았죠.
 
-106. HOWARD: Nobody ever wants to hear it. That's exactly why they need somebody who can't stop counting.
+106. HOWARD: Nobody ever wants to hear it. That's why they need somebody who can't stop counting.
     하워드: 아무도 그런 얘긴 듣고 싶어 하지 않는다. 그러니까 세는 걸 멈추지 못하는 사람이 필요한 거고.
 
 107. OFFICER: Ten minutes, table eleven. Visitors, please start finishing your conversations.
@@ -395,7 +395,7 @@
 127. LENA: That's only the chess, Declan, and your pencil is still moving.
     레나: 그건 체스뿐이잖아요, 데클런. 그리고 연필이 아직 움직이고 있어요.
 
-128. DECLAN: "Howard, for free: 1993, the state championship for high schools, the quarterfinal photograph. Hands, not face."
+128. DECLAN: "Howard, for free: 1993, the high school state championship, the quarterfinal photograph. Hands, not face."
     데클런: "하워드, 공짜로: 1993년, 고교 주 선수권 대회, 8강전 사진. 얼굴 말고 손."
 
 129. LENA: For free? Howard Pruitt gave you something for free?

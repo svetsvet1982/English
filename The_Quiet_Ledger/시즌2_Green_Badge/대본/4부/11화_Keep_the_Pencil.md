@@ -182,8 +182,8 @@
 056. DENISE: She's going to Dulles, hon. She always kept a bag packed in her hall closet, and she used to joke that it was her retirement plan.
     데니스: 덜레스로 가는 거야, 자기야. 현관 벽장에 늘 가방을 싸 뒀거든. 그게 자기 은퇴 계획이라고 농담하곤 했어.
 
-057. DECLAN: And where does her retirement plan usually fly to, Denise?
-    데클런: 그 은퇴 계획은 보통 어디로 날아가는데, 데니스?
+057. DECLAN: And where does her retirement plan usually fly to?
+    데클런: 그 은퇴 계획은 보통 어디로 날아가는데?
 
 058. DENISE: It flies to Vienna, always. There's a flight at twelve-forty, and she likes the left window seat, because she says the Alps look better from there.
     데니스: 늘 빈으로 날아가. 12시 40분 비행기가 있어. 왼쪽 창가 자리를 좋아해. 알프스가 거기서 더 예쁘게 보인대.
@@ -299,8 +299,8 @@
 095. CELESTE: Tell Owen his pencil is in my top drawer, on the left, next to your chewed pen. I never sharpened it, and I never used it, because I knew it wasn't mine.
     셀레스트: 오언한테 전해 줘요. 연필은 내 맨 위 서랍 왼쪽, 당신이 씹은 펜 옆에 있다고요. 깎지도 않았고 쓰지도 않았어요. 내 것이 아니라는 걸 알았으니까요.
 
-096. DECLAN: That's the first time I've ever heard you give something back, Celeste.
-    데클런: 당신이 뭘 돌려준다는 말은 처음 들어 보네요, 셀레스트.
+096. DECLAN: That's the first time I've ever heard you give something back.
+    데클런: 당신이 뭘 돌려준다는 말은 처음 들어 보네요.
 
 097. CELESTE: Don't get used to it, Dec. Agent Ruiz, may I finish my coffee in the car? It cost me nine dollars, and it's actually good.
     셀레스트: 익숙해지진 마요, 데클런. 루이스 요원, 커피는 차에서 마저 마셔도 될까요? 9달러나 줬는데, 이게 진짜 맛있거든요.
@@ -341,7 +341,7 @@
 109. DECLAN: Welcome to accounting, kid. Important things always spend time in somebody else's column.
     데클런: 회계에 온 걸 환영한다, 꼬맹아. 소중한 건 늘 한동안 남의 칸에 가 있어.
 
-110. OWEN: That's either very wise or very depressing. Also, Calloway's office called, and she wants you at three o'clock, and she said, "Tell him to keep the tie on."
+110. OWEN: That's either very wise or very depressing. Also, Calloway's office called. She wants you at three o'clock, and she said, "Tell him to keep the tie on."
     오언: 그거 엄청 현명한 말이거나 엄청 우울한 말이네요. 그리고 캘러웨이 사무실에서 전화 왔어요. 3시에 오시래요. "넥타이 풀지 말라고 전해요."라고 하셨어요.
 
 111. DECLAN: She's never noticed my tie before, so this is either a promotion or a funeral.

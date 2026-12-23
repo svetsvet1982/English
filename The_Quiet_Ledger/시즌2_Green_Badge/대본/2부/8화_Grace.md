@@ -144,7 +144,7 @@
 043. DECLAN: In accounting, one small difference is noise, but five small differences that lean the same way are a pattern. It's like a cashier whose drawer is always a little short and never a little over.
     데클런: 회계에선 작은 차이 하나는 잡음이에요. 근데 작은 차이 다섯 개가 다 같은 쪽으로 기울면 패턴이죠. 금고가 늘 조금 모자라기만 하고 한 번도 남지 않는 계산원처럼요.
 
-044. GRACE: That's a good explanation, and it's exactly what I told myself at four this morning. Each thing alone proves nothing.
+044. GRACE: That's a good explanation, and it's what I told myself at four this morning. Each thing alone proves nothing.
     그레이스: 좋은 설명이네요. 오늘 새벽 4시에 제가 저한테 한 말이랑 똑같아요. 하나씩 놓고 보면 아무것도 증명 못 해요.
 
 045. DECLAN: But together they make you take a walk by an airport on a Saturday.

@@ -68,8 +68,8 @@
 018. OFFICER: Our coins are called balboas, but they're the same size and the same value as yours. Your quarters work in our machines, and ours work in yours.
     심사관: 우리 동전은 발보아라고 하는데, 크기도 가치도 미국 동전이랑 똑같아요. 미국 25센트가 우리 기계에서 되고, 우리 동전도 미국 기계에서 돼요.
 
-019. DECLAN: A country that welcomes my quarters, so I may never leave.
-    데클런: 내 25센트를 반겨 주는 나라라니. 안 돌아갈지도 모르겠네요.
+019. DECLAN: A country that takes my quarters? I might never leave.
+    데클런: 내 25센트를 받아 주는 나라라고요? 안 돌아갈지도 모르겠네요.
 
 020. LENA: Declan, wait, before we go through those doors, take off your jacket. I'm completely serious.
     레나: 데클런, 잠깐만요. 저 문 나가기 전에 재킷 벗어요. 진심이에요.
@@ -224,14 +224,14 @@
 070. SOFIA: That bank was bought in 2004, and its old records went to the new owner. I've already asked them. They have thirty days to answer, and they usually take twenty-nine.
     소피아: 그 은행은 2004년에 인수됐고, 옛 기록은 새 주인한테 넘어갔어요. 벌써 요청해 뒀어요. 30일 안에 답해야 하는데, 보통 29일 걸려요.
 
-071. DECLAN: Twenty-nine days, which is honestly almost respectful.
+071. DECLAN: Twenty-nine days. Honestly, that's almost respectful.
     데클런: 29일이라. 솔직히 그 정도면 거의 예의 바른 거네요.
 
 072. SOFIA: Now let's talk about the foundation itself. In Spanish we say fundación de interés privado, a private interest foundation. We created them with a law in 1995.
     소피아: 이제 재단 자체요. 스페인어로 푼다시온 데 인테레스 프리바도, 사립 이익 재단이라고 해요. 1995년에 법으로 만들었어요.
 
-073. DECLAN: I know the words, but I'd rather hear it from somebody who's actually read the law, instead of the summary I read on the plane.
-    데클런: 말은 알아요. 근데 비행기에서 읽은 요약본 말고, 법을 실제로 읽어 본 사람한테 듣고 싶어요.
+073. DECLAN: I know the words, but I'd rather hear it from somebody who's actually read the law, not from the summary I skimmed on the plane.
+    데클런: 말은 알아요. 근데 비행기에서 대충 훑어본 요약본 말고, 법을 실제로 읽어 본 사람한테 듣고 싶어요.
 
 074. SOFIA: Okay, so a company has shareholders. The shareholders own the company, so if you find them, you've found the owners. A foundation is different, because a foundation owns itself.
     소피아: 좋아요. 회사엔 주주가 있어요. 주주가 회사를 소유하니까, 주주를 찾으면 주인을 찾은 거예요. 재단은 달라요. 재단은 자기 자신을 소유해요.
@@ -275,7 +275,7 @@
 087. DECLAN: Closed, meaning the public can't see it, but people like you can.
     데클런: 비공개라는 건, 일반인은 못 보지만 당신 같은 사람은 볼 수 있다는 거죠.
 
-088. SOFIA: That's exactly right. The banks have to know their customers too, and they report to us. My country got tired of being the joke in other people's speeches, so we changed the rules.
+088. SOFIA: That's right. The banks have to know their customers too, and they report to us. My country got tired of being the joke in other people's speeches, so we changed the rules.
     소피아: 맞아요. 은행도 고객을 알아야 하고, 우리한테 보고해요. 우리나라는 남들 연설에서 농담거리가 되는 데 지쳐서 규칙을 바꿨어요.
 
 089. LENA: Then why did you need us here? Couldn't you check your closed registry?

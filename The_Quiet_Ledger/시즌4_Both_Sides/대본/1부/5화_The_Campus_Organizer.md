@@ -170,7 +170,7 @@
 052. CALEB: Because after the plaza, I watched the videos like everybody else. The guys who started the shoving weren't from our group. I'd never seen them before in my life.
     케일럽: 광장 일 뒤에 나도 다른 사람들처럼 영상을 봤거든. 밀치기 시작한 남자들은 우리 쪽 사람이 아니었어. 평생 한 번도 본 적 없는 사람들이었어.
 
-053. ROSE: I've watched those videos too, more times than I want to admit, and some of the guys who started it were wearing exactly the same boots.
+053. ROSE: I've watched those videos too, more times than I want to admit, and some of the guys who started it were wearing the same boots.
     로즈: 나도 그 영상 인정하기 싫을 만큼 많이 봤어. 시작한 남자들 중 몇 명은 똑같은 부츠를 신고 있었어.
 
 054. CALEB: That's exactly what scared me. I started thinking, what if Jen paid them too, and I was standing right next to them, paid by the same app?
@@ -185,7 +185,7 @@
 057. ROSE: How many people were on your team? Did they all get paid too?
     로즈: 팀에 몇 명이었어? 다들 돈 받았어?
 
-058. CALEB: Nine students, paid thirty-five dollars an hour through the same app. I told them it was a coalition stipend, because that's exactly what I believed.
+058. CALEB: Nine students, paid thirty-five dollars an hour through the same app. I told them it was a coalition stipend, because that's what I believed.
     케일럽: 학생 아홉 명. 같은 앱으로 시간당 35달러씩 받았어. 연합 지원금이라고 내가 말했어. 나도 정말 그렇게 믿었으니까.
 
 059. ROSE: Caleb, I have to ask this carefully. Did Jen ever tell you what to say, or what to do at the rally?
@@ -224,8 +224,8 @@
 070. CALEB: Let me think about it until tonight. I believe every word I've ever said about privacy, and I need people to know that part.
     케일럽: 오늘 밤까지 생각해 볼게. 사생활에 대해 내가 한 말은 한 마디도 빠짐없이 진심이야. 사람들이 그건 알아줬으면 해.
 
-071. ROSE: Then I'll write that part first, before the money, and I keep receipts.
-    로즈: 그럼 그 부분을 돈 얘기보다 먼저 쓸게. 난 영수증 챙기는 사람이야.
+071. ROSE: Then I'll write that part first, before the money. And don't worry, I keep receipts.
+    로즈: 그럼 그 부분을 돈 얘기보다 먼저 쓸게. 걱정 마, 난 영수증 챙기는 사람이야.
 
 072. MARCUS: You've been sitting at that desk for an hour without typing a single word. That's either writer's block or a real story.
     마커스: 그 책상에 한 시간째 앉아서 한 글자도 안 쳤어. 글이 막혔거나, 진짜 기삿거리거나.
@@ -236,8 +236,8 @@
 074. MARCUS: Who exactly paid him? Be careful with that sentence, Walsh, because it ruins people.
     마커스: 정확히 누가 줬는데? 그 문장 조심해, 월시. 사람을 망가뜨리는 문장이야.
 
-075. ROSE: By a gig app called TaskTide, three hundred dollars, as an "event assistant team lead." He thought it was a stipend from a privacy coalition.
-    로즈: TaskTide라는 긱 앱에서. 300달러. '이벤트 보조 팀장'으로. 케일럽은 사생활 보호 연합에서 주는 지원금인 줄 알았어.
+075. ROSE: A gig app called TaskTide paid him three hundred dollars as an "event assistant team lead." He thought it was a stipend from a privacy coalition.
+    로즈: TaskTide라는 긱 앱이 '이벤트 보조 팀장' 명목으로 300달러를 줬어. 케일럽은 사생활 보호 연합에서 주는 지원금인 줄 알았어.
 
 076. MARCUS: And what do we know about this coalition?
     마커스: 그 연합에 대해선 뭘 알아?
@@ -305,8 +305,8 @@
 097. ROSE: Even the dean who still avoids you?
     로즈: 아직도 널 피하는 학장님도?
 
-098. MARCUS: Especially the dean, so you need to decide now. Are you calling him tonight as a daughter or as a reporter?
-    마커스: 특히 학장님은. 그러니까 지금 정해. 오늘 밤에 딸로 전화할 거야, 기자로 전화할 거야?
+098. MARCUS: Especially the dean. Now you need to decide something. Are you calling him tonight as a daughter or as a reporter?
+    마커스: 특히 학장님은. 이제 하나 정해. 오늘 밤에 딸로 전화할 거야, 기자로 전화할 거야?
 
 099. ROSE: As his daughter, and I won't mention Larkspur to him yet.
     로즈: 딸로. Larkspur 얘기는 아직 안 꺼낼 거야.
@@ -335,8 +335,8 @@
 107. TARA: "Larkspur Payments, TaskTide, forty-two dollars." He put up two shelves and ate one of my mom's yogurts.
     타라: "Larkspur Payments, TaskTide, 42달러." 선반 두 개 달고 우리 엄마 요구르트 하나 먹었어.
 
-108. ROSE: So Larkspur just moves money for the app, which is normal. My dad would call that the plumbing.
-    로즈: 그럼 Larkspur는 그냥 앱 대신 돈을 옮기는 거네. 그건 정상이야. 우리 아빠라면 배관이라고 부를 거야.
+108. ROSE: So Larkspur is just the company that moves money for the app. My dad would call that the plumbing.
+    로즈: 그럼 Larkspur는 그냥 앱 대신 돈을 옮기는 회사네. 우리 아빠라면 배관이라고 부를 거야.
 
 109. TARA: Your phone is buzzing again, and somebody named Tommy just sent you a picture with a lot of text.
     타라: 폰 또 울린다. 토미라는 사람이 글씨 잔뜩 있는 사진을 보냈어.
@@ -392,7 +392,7 @@
 126. LENA: Hello, Rose, your father has eaten four slices.
     레나: 안녕, 로즈. 아빠가 벌써 네 조각 먹었어.
 
-127. ROSE: Hi, Lena, and four slices, Dad? Grandma would send you to confession.
+127. ROSE: Hi, Lena. Four slices, Dad? Grandma would send you to confession.
     로즈: 안녕, 레나. 아빠, 네 조각? 할머니가 알면 고해성사 보내.
 
 128. DECLAN: Your grandmother made me confess a cannoli in nineteen eighty-nine. So what are you working on? Still counting salad bars?

@@ -374,14 +374,14 @@
 120. LECHNER: Five, Herr Walsh. I only came to see that he paid in cash.
     레흐너: 다섯이에요, 월시 씨. 의뢰인이 현금으로 내는지 보러 왔을 뿐이에요.
 
-121. JOSEF: Four euros eighty, Herr Anselm. Thank you, five is exactly right.
-    요제프: 4유로 80센트입니다, 안셀름 씨. 감사합니다. 5유로면 딱 맞습니다.
+121. JOSEF: Four euros eighty, Herr Anselm. And five for me, thank you very much.
+    요제프: 4유로 80센트입니다, 안셀름 씨. 5유로 주시니, 정말 감사합니다.
 
 122. VIKTOR: Last summer I left you twenty euros on a bill of eleven, Josef. Today I tip like a man who isn't frightened, and you'll have to forgive me.
     빅토르: 지난여름엔 11유로에 20유로를 두고 갔지, 요제프. 오늘은 겁먹지 않은 사람처럼 팁을 주네. 용서하게.
 
-123. JOSEF: It's the correct tip, sir. Welcome back to the window.
-    요제프: 딱 맞는 팁입니다. 창가로 돌아오신 걸 환영합니다.
+123. JOSEF: It's a perfectly correct tip, sir. Welcome back to the window.
+    요제프: 아주 딱 맞는 팁입니다. 창가로 돌아오신 걸 환영합니다.
 
 124. NAGL: Mister Walsh, my train leaves in ten minutes. One thing first.
     나글: 월시 씨, 기차가 10분 뒤에 떠나요. 그 전에 하나만요.

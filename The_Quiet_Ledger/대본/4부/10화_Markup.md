@@ -30,7 +30,7 @@
 005. TESS: Then it stays in the bill. Now go, and don't try to be charming, because what he needs is somebody boring and exact.
     테스: 그럼 법안에 남는 거지. 이제 들어가. 매력 떨 생각은 하지 마. 그 사람한테 필요한 건 지루하고 정확한 사람이니까.
 
-006. SEN. MARSH: Mr. Walsh, Agent Ochoa, please close the door behind you. Mr. Chairman, this is the accountant I told you about.
+006. SEN. MARSH: Mister Walsh, Agent Ochoa, please close the door behind you. Mister Chairman, this is the accountant I told you about.
     마시 의원: 월시 씨, 오초아 요원, 들어오면서 문 좀 닫아 주세요. 위원장님, 이분이 제가 말씀드린 그 회계사예요.
 
 007. CHAIRMAN: Senator Marsh tells me you're from Boston and that you used to work at Langley, and I'm not sure which one worries me more.
@@ -54,8 +54,8 @@
 013. CHAIRMAN: Senator Marsh made that argument last week, and I'll tell you what I told her: a narrow law isn't a crime, since half the tax code is written for one company in somebody's state.
     위원장: 마시 의원이 지난주에 그 주장 했어요. 그때 한 말을 그대로 하죠. 범위가 좁은 법이 범죄는 아니에요. 세법 절반은 누군가의 지역구 회사 하나를 위해 쓰인 거니까.
 
-014. SEN. MARSH: Then let him show you who the company is, Tom, because that's exactly why he's here.
-    마시 의원: 그러니까 그 회사가 누군지 이분이 보여 드리게 해요, 톰. 바로 그래서 온 거니까요.
+014. SEN. MARSH: Then let him show you who the company is, Tom. That's why he's here.
+    마시 의원: 그러니까 그 회사가 누군지 이분이 보여 드리게 해요, 톰. 그러려고 온 거니까요.
 
 015. DECLAN: Ledra is the bank that Russian money uses to reach the dollar. If 14(c) passes, America can't put secondary sanctions on it, so its door to the dollar stays open.
     데클런: 레드라는 러시아 돈이 달러에 닿으려고 쓰는 은행입니다. 14(c)가 통과되면 미국은 그 은행에 2차 제재를 걸 수 없으니, 달러로 가는 문이 열린 채로 남는 거죠.
@@ -63,7 +63,7 @@
 016. CHAIRMAN: Remind me what secondary sanctions means, and say it in plain English, because I've had a long week.
     위원장: 2차 제재가 무슨 뜻인지 다시 설명해 줘요. 쉬운 말로요. 긴 한 주였거든요.
 
-017. DECLAN: Regular sanctions say Americans can't do business with you. Secondary sanctions say that anyone in the world who does business with you can't do business with America, so it's the big hammer.
+017. DECLAN: Regular sanctions say Americans can't do business with you. Secondary sanctions say that anyone in the world who does business with you can't do business with America. It's the big hammer.
     데클런: 일반 제재는 미국인이 당신과 거래하면 안 된다는 거고요. 2차 제재는 전 세계 누구든 당신과 거래하면 미국과는 거래 못 한다는 겁니다. 그러니까 제일 큰 망치죠.
 
 018. CHAIRMAN: All right, and who actually wrote the footnote?
@@ -96,7 +96,7 @@
 027. CHAIRMAN: Why should a pattern like that matter to me?
     위원장: 그런 패턴이 나한테 왜 중요하죠?
 
-028. DECLAN: Because it's a signature. The same network that moves money through Ledra used it in 2014, and it used it again to pay for the group lobbying for 14(c), so it's the same hand and the same habit.
+028. DECLAN: Because it's a signature. The same network that moves money through Ledra used it in 2014, and it used it again to pay for the group lobbying for 14(c). Same hand, same habit.
     데클런: 서명이니까요. 레드라를 통해 돈을 옮기는 바로 그 조직이 2014년에 그 패턴을 썼고, 14(c)를 위해 로비한 단체에 돈을 댈 때 또 썼습니다. 같은 손, 같은 습관이에요.
 
 029. CHAIRMAN: And what's on page three?
@@ -138,7 +138,7 @@
 041. SEN. MARSH: I'm not asking you to break with anyone. I'm asking you to strike two lines and save the other six hundred pages.
     마시 의원: 누구랑 갈라서라는 게 아니에요. 두 줄만 지우고 나머지 600쪽을 살리자는 거예요.
 
-042. CHAIRMAN: Mr. Walsh, what would you do if you were me, after two years on this bill?
+042. CHAIRMAN: Mister Walsh, what would you do if you were me, after two years on this bill?
     위원장: 월시 씨, 당신이 이 법안에 2년을 쓴 나라면 어떻게 하겠어요?
 
 043. DECLAN: I'd think about what happens if the story comes out in a year and my name is on the vote that kept 14(c), because in this town, the clause would outlive the bill.
@@ -162,7 +162,7 @@
 049. SEN. MARSH: I'm not asking you to speak, Tom. I'm asking you to vote.
     마시 의원: 발언해 달라는 게 아니에요, 톰. 투표해 달라는 거예요.
 
-050. CHAIRMAN: I heard you. Mr. Walsh, Agent Ochoa, thank you both, and I'll see you next door.
+050. CHAIRMAN: I heard you. Mister Walsh, Agent Ochoa, thank you both, and I'll see you next door.
     위원장: 들었어요. 월시 씨, 오초아 요원, 두 분 다 고마워요. 옆방에서 봅시다.
 
 051. NINA: There you are! How did it go in there, and did he say yes?
@@ -213,7 +213,7 @@
 066. NINA: And she doesn't even have every one of hers, because two of her own people took a lot of money from the crypto super PACs last year, and everybody knows it.
     니나: 그런데 자기 편 전부를 갖고 있지도 않아요. 같은 당 의원 두 명이 작년에 크립토 슈퍼팩에서 돈을 많이 받았거든요. 다들 알아요.
 
-067. DECLAN: Then she needs three or four of theirs. How do they actually vote, do they just raise their hands?
+067. DECLAN: Then she needs three or four of theirs. How do they actually vote? Do they just raise their hands?
     데클런: 그럼 저쪽에서 서너 명이 필요하겠네. 표결은 실제로 어떻게 해? 그냥 손 들어?
 
 068. NINA: On something this big, it's a roll call. The clerk reads every senator's name out loud, each one says "aye" or "no," and it goes on the record forever.
@@ -240,7 +240,7 @@
 075. CLERK: Amendment number seven is offered by Senator Marsh. On page four hundred and ten, it would strike Section 14(c) and the footnote that follows.
     서기: 수정안 7번, 마시 의원 제출입니다. 410쪽의 14(c)조와 이어지는 각주를 삭제하는 내용입니다.
 
-076. SEN. MARSH: Thank you, Mr. Chairman. My staff calls this the Price amendment, after Andre Price, who worked for this committee and who read this footnote before any of us did.
+076. SEN. MARSH: Thank you, Mister Chairman. My staff calls this the Price amendment, after Andre Price, who worked for this committee and who read this footnote before any of us did.
     마시 의원: 감사합니다, 위원장님. 우리 보좌진은 이걸 '프라이스 수정안'이라고 불러요. 이 위원회에서 일했고, 우리 중 누구보다 먼저 이 각주를 읽은 안드레 프라이스의 이름을 따서요.
 
 077. SEN. MARSH: Section 14(c) sounds general, but it is not. The footnote sets three conditions: an EU license, an American correspondent account opened before February 24, 2022, and forty percent of payments made in foreign stablecoins.
@@ -258,7 +258,7 @@
 081. CHAIRMAN: Is there further debate? The chair recognizes the Senator from the majority, Senator Boyd.
     위원장: 추가 토론 있습니까? 다수당의 보이드 의원께 발언권을 드립니다.
 
-082. SEN. BOYD: Thank you, Mr. Chairman. I respect the ranking member, but this amendment would be a serious mistake, and I want to explain why in three parts.
+082. SEN. BOYD: Thank you, Mister Chairman. I respect the ranking member, but this amendment would be a serious mistake, and I want to explain why in three parts.
     보이드 의원: 감사합니다, 위원장님. 랭킹 멤버를 존중하지만, 이 수정안은 심각한 실수가 될 겁니다. 왜 그런지 세 가지로 설명하겠습니다.
 
 083. SEN. BOYD: The first is peace. Negotiators are sitting at a table right now, trying to end a war, and Section 14(c) gives them something to offer: phased sanctions relief, step by step, if the other side moves.
@@ -267,8 +267,8 @@
 084. TESS: Sanctions relief sounds nice, but translate it for me.
     테스: 제재 완화라니 듣기엔 좋은데, 번역 좀 해 줘.
 
-085. DECLAN: It means you loosen the sanctions as a reward. It's a real tool, which is exactly why it makes such a good costume.
-    데클런: 보상으로 제재를 느슨하게 해 준다는 거야. 진짜 있는 도구라서, 바로 그래서 그렇게 좋은 변장이 되는 거고.
+085. DECLAN: It means you loosen the sanctions as a reward. It's a real tool, and that's why it makes such a good costume.
+    데클런: 보상으로 제재를 느슨하게 해 준다는 거야. 진짜 있는 도구라서, 그래서 그렇게 좋은 변장이 되는 거고.
 
 086. SEN. BOYD: The second is innovation. If American law punishes every foreign bank that settles payments in stablecoins, that business moves offshore, the builders leave, and the jobs leave with them.
     보이드 의원: 둘째는 혁신입니다. 미국 법이 스테이블코인으로 결제하는 해외 은행을 전부 처벌하면, 그 사업은 해외로 나가고, 만드는 사람들이 떠나고, 일자리도 같이 떠납니다.
@@ -285,7 +285,7 @@
 090. SEN. BOYD: If we strike this section, we tell the world that America would rather punish than lead, so I urge my colleagues to vote no.
     보이드 의원: 이 조항을 삭제하면 미국은 이끌기보다 처벌하길 택한다고 세상에 말하는 겁니다. 그러니 동료 여러분께 반대표를 호소합니다.
 
-091. DECLAN: Tess, people are looking at their phones, and I can see three of them on the left side.
+091. DECLAN: Tess, people are looking at their phones. I can see three of them on the left side.
     데클런: 테스, 사람들이 휴대폰을 보고 있어. 왼쪽에 세 명이 보여.
 
 092. TESS: It's ten thirty-one, which means Nina's story is up and they're reading it.
@@ -303,7 +303,7 @@
 096. SEN. MARSH: As for innovation, this footnote doesn't protect builders; it protects one bank's old account in New York. The consultant who wrote it said so himself: "The date protects our door in New York."
     마시 의원: 혁신에 관해 말하자면, 이 각주는 만드는 사람들이 아니라 은행 하나의 뉴욕 옛 계좌를 보호합니다. 이걸 쓴 컨설턴트가 직접 그렇게 말했어요. "그 날짜가 뉴욕에 있는 우리 문을 지켜 준다."
 
-097. SEN. BOYD: Mr. Chairman, I rise on a point of order. Is the Senator quoting from a newspaper story that was published four minutes ago?
+097. SEN. BOYD: Mister Chairman, I rise on a point of order. Is the Senator quoting from a newspaper story that was published four minutes ago?
     보이드 의원: 위원장님, 의사 진행 발언하겠습니다. 지금 의원께서 4분 전에 나온 신문 기사를 인용하시는 겁니까?
 
 098. TESS: What's a point of order, and why does he look so angry about it?
@@ -327,7 +327,7 @@
 104. CHAIRMAN: Seeing no further debate, the clerk will call the roll on amendment seven.
     위원장: 추가 토론이 없으니, 서기는 수정안 7번에 대해 호명하세요.
 
-105. TESS: Here we go, so you count the votes and I'll watch their faces.
+105. TESS: Here we go. You count the votes, and I'll watch their faces.
     테스: 시작이다. 넌 표를 세. 난 얼굴을 볼게.
 
 106. CLERK: Senator Boyd, how do you vote?
@@ -393,7 +393,7 @@
 126. DECLAN: If he votes no, it's a tie at twelve to twelve, and a tie fails, which means 14(c) stays in the bill.
     데클런: 반대하면 12 대 12 동점이야. 동점이면 부결이니까 14(c)는 법안에 남아.
 
-127. CLERK: Mr. Chairman, how do you vote?
+127. CLERK: Mister Chairman, how do you vote?
     서기: 위원장님, 어떻게 투표하십니까?
 
 128. CHAIRMAN: Aye.
@@ -426,7 +426,7 @@
 137. NINA: After lunch, they'll vote to report it, which means sending it to the full Senate. But it goes without 14(c), so the quiet clause is gone.
     니나: 점심 뒤에 '보고' 표결을 해요. 상원 본회의로 보낸다는 뜻이에요. 그런데 14(c) 없이 가니까, 조용한 조항은 사라진 거예요.
 
-138. SEN. MARSH: Ms. Kowalczyk, Mr. Walsh, Agent Ochoa, I have exactly one minute before the cameras find me, so don't congratulate me. Thirteen to eleven is narrow, and two votes would have changed it.
+138. SEN. MARSH: Miss Kowalczyk, Mister Walsh, Agent Ochoa, I have exactly one minute before the cameras find me, so don't congratulate me. Thirteen to eleven is narrow, and two votes would have changed it.
     마시 의원: 코왈칙 씨, 월시 씨, 오초아 요원, 카메라가 날 찾기 전까지 딱 1분 있으니 축하하지 마요. 13 대 11은 아슬아슬해요. 두 표면 바뀌었을 거예요.
 
 139. DECLAN: What was it that changed the chairman's mind, Senator?
@@ -438,10 +438,10 @@
 141. TESS: Senator, about the other matter, I need you to know that it isn't finished.
     테스: 의원님, 다른 건 말인데요, 그건 아직 안 끝났다는 걸 아셔야 해요.
 
-142. SEN. MARSH: I know it isn't. I'm going to call Mrs. Price now and tell her before she reads it, and then I'll go and smile at the cameras.
+142. SEN. MARSH: I know it isn't. I'm going to call Missus Price now and tell her before she reads it, and then I'll go and smile at the cameras.
     마시 의원: 알아요. 지금 프라이스 부인한테 전화해서 기사 읽기 전에 말씀드릴 거예요. 그다음에 카메라 앞에 가서 웃어야죠.
 
-143. NINA: She's gone, so okay, I'm going to cry in a stairwell for five minutes and then write the follow-up.
+143. NINA: She's gone. Okay, I'm going to cry in a stairwell for five minutes and then write the follow-up.
     니나: 가셨네. 좋아요, 계단에서 5분만 울고 후속 기사 쓸 거예요.
 
 144. TESS: Declan, what about your phone? You got it back from the box, right?

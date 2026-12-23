@@ -263,14 +263,14 @@
 083. CALLOWAY: I was right to bring you back, and I was wrong to think the danger would come from you. That's a good average for me.
     캘러웨이: 당신을 다시 부른 건 맞았고, 위험이 당신한테서 올 거라고 생각한 건 틀렸어요. 나한텐 괜찮은 타율이에요.
 
-084. DECLAN: That's the nicest thing anyone on the seventh floor has ever said to me.
-    데클런: 7층에서 누가 저한테 해 준 말 중에 제일 다정하네요.
+084. DECLAN: That's the kindest sentence anyone on the seventh floor has ever aimed at me.
+    데클런: 7층에서 누가 저한테 날린 말 중에 제일 친절한 말이네요.
 
 085. CALLOWAY: It wasn't a compliment, Declan.
     캘러웨이: 칭찬한 거 아니에요, 데클런.
 
-086. DECLAN: On the seventh floor, that's practically a hug.
-    데클런: 7층에선 그 정도면 거의 포옹이죠.
+086. DECLAN: Coming from the seventh floor, I'll take it as one anyway.
+    데클런: 7층에서 나온 말이면 그래도 칭찬으로 받을게요.
 
 087. CALLOWAY: Don't get used to it. This memo restores your access as of nine this morning. The Bureau has ended your administrative leave too, and Ray Kantor called me at seven to tell me so, which is the earliest he's ever been polite.
     캘러웨이: 익숙해지진 마세요. 이 메모로 오늘 아침 9시부로 접근 권한이 복구돼요. FBI도 행정 휴직을 끝냈고요. 레이 캔터가 7시에 전화해서 알려 줬는데, 그 사람이 그렇게 이른 시간에 예의 바른 건 처음이에요.

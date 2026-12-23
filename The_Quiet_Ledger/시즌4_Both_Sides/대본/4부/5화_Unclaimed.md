@@ -329,8 +329,8 @@
 105. DONNA: That's our scholarship, 1994. Every spring we give two seniors five hundred dollars for college. That year it was him and Carrie Dahl, and they were going steady, so the whole town cried.
     도나: 저희 장학금이에요, 1994년. 매년 봄에 고3 두 명한테 대학 학비로 500달러씩 줘요. 그해엔 그분이랑 캐리 달이었는데, 둘이 사귀는 사이여서 온 동네가 울었어요.
 
-106. DECLAN: They look happy, and embarrassed by that check. Carrie Dahl, you said?
-    데클런: 행복해 보이네요. 그 수표에 쑥스러워하고. 캐리 달이라고 하셨어요?
+106. DECLAN: They look happy, and a little embarrassed by that check. Carrie Dahl, you said?
+    데클런: 행복해 보이네요. 그 수표 때문에 좀 쑥스러워하고. 캐리 달이라고 하셨어요?
 
 107. DONNA: Carrie's a librarian at a middle school in Green Bay now. Her mother still banks with us, and Carrie drives her in at Christmas and never says a word about him.
     도나: 캐리는 지금 그린베이 중학교 사서예요. 어머니가 아직 저희랑 거래하셔서, 크리스마스에 어머니 모시고 오는데, 그분 얘기는 한마디도 안 해요.
@@ -407,8 +407,8 @@
 131. TESS: Fine. And Declan, eat your pizza. Lena says you skipped lunch, and you're no use to me hungry.
     테스: 좋아. 그리고 데클런, 피자 먹어. 레나가 그러는데 점심 걸렀다며. 배고픈 당신은 나한테 쓸모가 없어.
 
-132. LENA: She hung up. The waitress is coming back with the check, and she's looking at you like you're a strange man.
-    레나: 끊었어요. 종업원이 계산서 들고 다시 오는데, 당신을 이상한 남자 보듯 보고 있어요.
+132. LENA: She hung up. The waitress is coming back with the check, and she's looking at you like you're a little strange.
+    레나: 끊었어요. 종업원이 계산서 들고 다시 오는데, 당신을 좀 이상한 사람 보듯 보고 있어요.
 
 133. DECLAN: Fourteen dollars and fifty cents for a large pepperoni. I'm paying cash, and I'm writing it down, because every debit has a credit somewhere.
     데클런: 라지 페퍼로니가 14달러 50센트. 현금으로 내고, 적어 둘 거예요. 모든 차변에는 어딘가에 대변이 있으니까.

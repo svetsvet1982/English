@@ -125,7 +125,7 @@
 037. GRACE: It was completely public, and it still is. The library's copy shows the date it was added, and the guard watched me print it.
     그레이스: 완전히 공개된 자료였고, 지금도 그래요. 도서관 사본에 등록 날짜가 있고, 제가 출력하는 걸 경비원이 지켜봤어요.
 
-038. OKONKWO: Then read me the paragraph, please, slowly, exactly as it's printed.
+038. OKONKWO: Then read me the paragraph, please, slowly, just as it's printed.
     오콩코: 그럼 그 문단을 읽어 주세요. 천천히, 인쇄된 그대로요.
 
 039. GRACE: "A nation that permits foreign capitals to sit in judgment of its leadership, has already surrendered the first line of its sovereignty." That's page forty-one of the 2029 report.

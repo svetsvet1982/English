@@ -368,8 +368,8 @@
 118. NINA: Someone at the contracting office says a Wyoming company got the biggest emergency contract. Give me something I can print.
     니나: 계약 사무소 쪽 누가 와이오밍 회사가 제일 큰 비상 계약을 땄대요. 기사로 쓸 수 있는 걸 줘요.
 
-119. DECLAN: Everything you can print is already public, Nina. The contract website, the Wyoming business records, and the equipment list attached to the award, and all of it is yours.
-    데클런: 기사로 쓸 수 있는 건 이미 다 공개돼 있어요, 니나. 계약 웹사이트, 와이오밍 사업자 기록, 낙찰 공고에 붙은 장비 목록. 전부 당신 거예요.
+119. DECLAN: Everything you can print is already public, Nina. You can have the contract website, the Wyoming business records, and the equipment list attached to the award.
+    데클런: 기사로 쓸 수 있는 건 이미 다 공개돼 있어요, 니나. 계약 웹사이트, 와이오밍 사업자 기록, 낙찰 공고에 붙은 장비 목록, 전부 가져가세요.
 
 120. NINA: And what's not public? I can see it on your face, Declan. You've stopped joking.
     니나: 그럼 공개 안 된 건요? 얼굴에 다 보여요, 데클런. 농담을 멈췄잖아요.

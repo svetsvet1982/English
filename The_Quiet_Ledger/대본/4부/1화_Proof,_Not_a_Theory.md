@@ -15,10 +15,10 @@
 
 ## 대본
 
-001. MRS. PRICE: You came early, and the ovens aren't even warm yet, Mr. Declan, so come inside before the whole street sees you standing on my step.
+001. MRS. PRICE: You came early. The ovens aren't even warm yet, Mister Declan, so come inside before the whole street sees you standing on my step.
     프라이스 부인: 일찍 오셨네요, 데클런 씨. 오븐도 아직 안 데워졌으니까 온 동네가 우리 집 계단에 선 당신을 보기 전에 얼른 들어와요.
 
-002. DECLAN: I'm sorry for coming so early, Mrs. Price, but I left Arlington at five because nobody's on 95 on a holiday weekend.
+002. DECLAN: I'm sorry for coming so early, Missus Price, but I left Arlington at five because nobody's on 95 on a holiday weekend.
     데클런: 너무 일찍 와서 죄송합니다, 프라이스 부인. 연휴 주말엔 95번 도로에 아무도 없어서 알링턴에서 다섯 시에 나왔어요.
 
 003. MRS. PRICE: Then you haven't eaten anything, so sit down and have some of yesterday's rye, which is still better than anything they sell in Washington.
@@ -30,16 +30,16 @@
 005. MRS. PRICE: Then she raised you right. Your friend has been sitting in that green car across the street for twenty minutes, so tell me, is she shy?
     프라이스 부인: 그럼 제대로 키우신 거네. 친구분은 길 건너 저 초록색 차에 20분째 앉아 있던데, 수줍음 타는 분이에요?
 
-006. DECLAN: She's not shy, she's checking whether anybody followed me, which is something I taught her, and now she won't stop doing it.
+006. DECLAN: She's not shy. She's checking whether anybody followed me. I taught her that, and now she won't stop doing it.
     데클런: 수줍은 게 아니라 누가 절 미행했는지 확인하는 거예요. 제가 가르쳤는데 이젠 멈출 줄을 몰라요.
 
-007. NINA: Nobody followed you, unless you count one bread truck and a man with a very old dog. Good morning to you, Mrs. Price, and thank you for having us.
+007. NINA: Nobody followed you, unless you count one bread truck and a man with a very old dog. Good morning to you, Missus Price, and thank you for having us.
     니나: 아무도 안 따라왔어요. 빵 트럭 하나랑 아주 늙은 개 데리고 다니는 남자 하나 빼면요. 안녕하세요, 프라이스 부인. 불러 주셔서 고마워요.
 
 008. MRS. PRICE: Good morning, honey, and come in, both of you, but mind the flour on the floor because I haven't swept yet.
     프라이스 부인: 안녕, 아가씨. 둘 다 들어와요. 아직 안 쓸었으니까 바닥에 밀가루 조심하고.
 
-009. NINA: Is that real coffee on the stove, because if it is, I think he's actually going to cry.
+009. NINA: Is that real coffee on the stove? Because if it is, I think he's actually going to cry.
     니나: 저거 진짜 커피예요? 그렇다면 이 사람 진짜 울 것 같은데요.
 
 010. DECLAN: I don't cry. I review.
@@ -63,7 +63,7 @@
 016. DECLAN: He wasn't wrong.
     데클런: 틀린 말은 아니었네요.
 
-017. MRS. PRICE: The back room is ready, since I moved the sugar sacks and put out four chairs, and the Senator said she'd come through the alley at seven-thirty.
+017. MRS. PRICE: The back room is ready. I moved the sugar sacks and put out four chairs, and the Senator said she'd come through the alley at seven-thirty.
     프라이스 부인: 뒷방 준비됐어요. 설탕 포대 치우고 의자 네 개 내놨어요. 의원님은 일곱 시 반에 골목으로 오신대요.
 
 018. NINA: Did you say four chairs? I thought it was going to be just the two of us and her.
@@ -81,7 +81,7 @@
 022. NINA: You're bringing an FBI agent to a secret meeting with a senator in a bakery? That's either very smart or the worst idea you've ever had.
     니나: FBI 요원을 빵집에서 하는 상원의원 비밀 회의에 데려온다고요? 엄청 똑똑한 생각이거나, 당신이 낸 아이디어 중에 최악이거나 둘 중 하나네요.
 
-023. DECLAN: Honestly, it's probably both. So how's the freelance life treating you, because you sounded tired on the phone all through June?
+023. DECLAN: Honestly, it's probably both. So how's the freelance life treating you? You sounded tired on the phone all through June.
     데클런: 솔직히 아마 둘 다겠지. 그래서 프리랜서 생활은 어때? 6월 내내 전화 목소리가 지쳐 있던데.
 
 024. NINA: I'm tired and broke, because I have no salary, no health insurance, and no lawyer to read my drafts. But a big paper's investigations desk wants the story when it's ready.
@@ -114,8 +114,8 @@
 033. TESS: I know you're not proud, Declan, because I've seen the car you drive.
     테스: 네가 자존심 없는 거 알아. 네가 모는 차를 봤거든.
 
-034. NINA: Hi, Tess, but I have to ask whether you're here officially, because I need to know if I'm sitting next to a friend or a witness.
-    니나: 안녕하세요, 테스. 근데 공식적으로 온 건지 물어봐야겠어요. 내 옆에 앉은 사람이 친구인지 증인인지 알아야 하거든요.
+034. NINA: Hi, Tess. I have to ask, are you here officially? I need to know if I'm sitting next to a friend or a witness.
+    니나: 안녕하세요, 테스. 물어봐야겠어요. 공식적으로 온 거예요? 내 옆에 앉은 사람이 친구인지 증인인지 알아야 하거든요.
 
 035. TESS: I'm here on a Saturday, on my own time, in my own car. Officially, I'm at a cookout in Silver Spring.
     테스: 토요일에, 내 시간에, 내 차 타고 왔어. 공식적으론 실버 스프링에서 바비큐 파티 중이고.
@@ -138,7 +138,7 @@
 041. TESS: Samira's out of the ICU. She's talking in full sentences, and her first full sentence was a request for her laptop.
     테스: 사미라는 중환자실에서 나왔어. 문장으로 말을 해. 첫 문장이 자기 노트북 달라는 거였고.
 
-042. DECLAN: That sounds exactly like her, so tell me, did they actually give it to her?
+042. DECLAN: That sounds just like her. Did they actually give it to her?
     데클런: 딱 사미라답네. 그래서 진짜 줬어?
 
 043. TESS: No, they gave her pudding instead, and she was not grateful.
@@ -150,10 +150,10 @@
 045. DECLAN: She's in Lancaster, where Kate's sister has goats. Rose sends me goat photos with no words, which I think means she's angry but safe.
     데클런: 랭커스터에 있어. 케이트 언니네가 염소를 키우거든. 로즈가 말 한마디 없이 염소 사진만 보내는데, 내 생각엔 화났지만 안전하다는 뜻 같아.
 
-046. MRS. PRICE: She's here, because I can see the black car pulling into the alley. I'm going to box three cherry pies, since that's what she told her staff she was buying.
+046. MRS. PRICE: She's here. I can see the black car pulling into the alley. I'm going to box three cherry pies, since that's what she told her staff she was buying.
     프라이스 부인: 오셨어요. 골목에 검은 차 들어오는 게 보여요. 체리 파이 세 개 상자에 담으러 갈게요. 의원님이 보좌관들한테 그거 사러 간다고 했대요.
 
-047. SEN. MARSH: Good morning, everyone, I'm here buying pies for the Fourth of July, which happens to be true, so you have until they're boxed. Who's sitting in the fourth chair?
+047. SEN. MARSH: Good morning, everyone. I'm here buying pies for the Fourth of July, which happens to be true, so you have until they're boxed. Who's sitting in the fourth chair?
     마시 의원: 좋은 아침이에요. 독립기념일 파이를 사러 왔어요. 그건 사실이고요. 그러니까 상자에 다 담길 때까지 시간 드릴게요. 네 번째 의자에 앉은 분은 누구죠?
 
 048. TESS: I'm Special Agent Teresa Ochoa from the FBI Washington Field Office, and I'm here on my own time, Senator.
@@ -288,7 +288,7 @@
 091. DECLAN: I'm telling you the money keeps walking past his house.
     데클런: 돈이 자꾸 그 사람 집 앞을 지나간다는 겁니다.
 
-092. SEN. MARSH: Walking past a house isn't knocking on the door, Mr. Walsh.
+092. SEN. MARSH: Walking past a house isn't knocking on the door, Mister Walsh.
     마시 의원: 집 앞을 지나가는 거랑 문을 두드리는 건 달라요, 월시 씨.
 
 093. DECLAN: No, it isn't, but I have something else. In June he gave me a document that he said proved he was running Reed as a double agent, with the Agency's approval.
@@ -312,7 +312,7 @@
 099. DECLAN: At least two years, yes. He made one mistake, and only an accountant would ever see it.
     데클런: 네, 최소 2년이요. 실수 딱 하나를 했는데, 회계사 말고는 아무도 못 알아볼 실수였죠.
 
-100. SEN. MARSH: That's very clever, and I still can't use it, so please put it away and don't put that paper on my table.
+100. SEN. MARSH: That's very clever, and I still can't use it. Put it away, and don't put that paper on my table.
     마시 의원: 아주 영리하네요. 그래도 난 그걸 못 써요. 그러니까 집어넣어요. 그 종이 내 테이블에 올려놓지 마요.
 
 101. NINA: But it's a forged government document, Senator, so how is that not proof?
@@ -321,7 +321,7 @@
 102. SEN. MARSH: Think about it the way his lawyers will, and ask where it came from. It came from a private walk on an island with no witnesses, and he'll say he never saw it.
     마시 의원: 그 사람 변호사들처럼 생각해 봐요. 그게 어디서 나왔냐고요. 목격자도 없는 섬에서의 개인적인 산책에서 나왔고, 그 사람은 그런 거 본 적도 없다고 할 거예요.
 
-103. TESS: She's right, because in the end it's one man's word against another man's word.
+103. TESS: She's right. In the end, it's one man's word against another's.
     테스: 의원님 말이 맞아. 결국엔 한 사람 말 대 다른 한 사람 말이니까.
 
 104. SEN. MARSH: And one of those men is a retired analyst who can't explain his old work without breaking a lifetime secrecy agreement. A man who once had a quarter of a million dollars from Cyprus land in his account.
@@ -330,7 +330,7 @@
 105. DECLAN: That was a setup, and the FBI cleared me of it.
     데클런: 그건 누명이었고, FBI가 혐의를 풀어 줬어요.
 
-106. SEN. MARSH: I know, because I read about it, and so will every senator who wants this clause. It's evidence whose source can't speak, and in my world, that's a theory with a nice cover.
+106. SEN. MARSH: I know. I read about it, and so will every senator who wants this clause. It's evidence whose source can't speak, and in my world, that's a theory with a nice cover.
     마시 의원: 알아요. 읽었으니까요. 이 조항을 원하는 의원들도 전부 읽을 거예요. 출처가 말을 못 하는 증거고, 내 세계에선 그건 표지만 그럴듯한 가설이에요.
 
 107. DECLAN: Then tell me exactly what proof looks like, because I'm an accountant and I like a checklist.
@@ -345,8 +345,8 @@
 110. SEN. MARSH: Bring me one, and I'll file an amendment to strike 14(c). Bring me two, and I might win. Bring me three, and nobody can stop it.
     마시 의원: 하나를 가져오면 14조 c항 삭제 수정안을 내죠. 두 개면 이길 수도 있어요. 세 개면 아무도 못 막아요.
 
-111. TESS: So when exactly is the markup, and how much time do we have?
-    테스: 그럼 마크업이 정확히 언제고, 시간이 얼마나 있는 거죠?
+111. TESS: So when is the markup? How much time do we have?
+    테스: 그럼 마크업이 언제죠? 시간이 얼마나 있는 거예요?
 
 112. SEN. MARSH: July twenty-ninth, the committee's last business meeting before the August recess. A markup is where we go through a bill line by line, change it, and vote.
     마시 의원: 7월 29일. 8월 휴회 전 위원회의 마지막 의사 일정이에요. 마크업은 법안을 한 줄 한 줄 훑으면서 고치고 표결하는 자리고요.
@@ -366,13 +366,13 @@
 117. NINA: Senator, I've been sitting on this story since January, and it's killing me.
     니나: 의원님, 저 1월부터 이 기사 붙들고 있었어요. 미치겠다고요.
 
-118. SEN. MARSH: And Andre held his for three weeks, and he's dead. I'm not asking you to be patient, Ms. Kowalczyk, I'm asking you to be useful.
+118. SEN. MARSH: And Andre held his for three weeks, and he's dead. I'm not asking you to be patient, Miss Kowalczyk, I'm asking you to be useful.
     마시 의원: 안드레는 3주 붙들고 있었고, 죽었어요. 참으라는 게 아니에요, 코왈칙 씨. 쓸모 있으라는 거예요.
 
 119. NINA: Okay, I'll publish on the morning of the twenty-ninth, and not a day earlier.
     니나: 알겠어요. 29일 아침에 낼게요. 하루도 일찍 말고요.
 
-120. SEN. MARSH: Thank you, and now there's something else you're not telling me, Mr. Walsh, because your face is doing the thing Andre's used to do.
+120. SEN. MARSH: Thank you, and now there's something else you're not telling me, Mister Walsh, because your face is doing the thing Andre's used to do.
     마시 의원: 고마워요. 그리고 월시 씨, 아직 말 안 한 게 있죠. 얼굴이 안드레가 하던 그 표정을 하고 있어요.
 
 121. DECLAN: A colleague of mine is still in the hospital, and before she could even sit up, she told me he keeps two books, one for the Agency and one for God.
@@ -390,7 +390,7 @@
 125. DECLAN: He invited me fishing at his cabin on the Rapidan on July tenth, and he said, "Just us."
     데클런: 그 사람이 7월 10일에 라피던 강가 오두막으로 낚시하자고 했어요. "Just us." 우리 둘만이라고요.
 
-126. SEN. MARSH: Then go fishing, Mr. Walsh, but don't bring me back a fish story.
+126. SEN. MARSH: Then go fishing, Mister Walsh, but don't bring me back a fish story.
     마시 의원: 그럼 낚시 가세요, 월시 씨. 근데 허풍 같은 낚시 얘기는 가져오지 마요.
 
 127. TESS: If he goes, he doesn't go alone, and that's not up for discussion.
@@ -402,7 +402,7 @@
 129. MRS. PRICE: Here are three cherry pies, Senator, and a dozen thumbprints for your staff, because Andre always said they worked harder on raspberry.
     프라이스 부인: 체리 파이 세 개 여기 있어요, 의원님. 보좌관분들 드릴 엄지 쿠키 한 다스도요. 안드레가 늘 라즈베리를 먹으면 일을 더 열심히 한다고 했거든요.
 
-130. SEN. MARSH: He was right about that too. I told that young man, "Proof, not a theory," and he went out and died finding it, Mr. Walsh, so don't make me say it twice.
+130. SEN. MARSH: He was right about that too. I told that young man, "Proof, not a theory," and he went out and died finding it, Mister Walsh, so don't make me say it twice.
     마시 의원: 그것도 맞는 말이었네요. 난 그 젊은이한테 "가설 말고 증거"라고 했고, 그 애는 그걸 찾으러 나갔다가 죽었어요, 월시 씨. 그러니 두 번 말하게 만들지 마요.
 
 131. NINA: You're really going to sit alone in a cabin in the woods with him, after what happened to Andre and Samira?
@@ -414,10 +414,10 @@
 133. TESS: That's not the comfort you think it is, Declan, not even close.
     테스: 그거 네 생각만큼 위로되는 말 아니야, 데클런. 전혀.
 
-134. MRS. PRICE: Before you go, Mr. Declan, I have to ask you about that man with the bow tie. Is he the reason my son is dead?
+134. MRS. PRICE: Before you go, Mister Declan, I have to ask you about that man with the bow tie. Is he the reason my son is dead?
     프라이스 부인: 가기 전에요, 데클런 씨. 보타이 맨 그 남자에 대해 물어봐야겠어요. 그 사람 때문에 우리 아들이 죽은 거예요?
 
-135. DECLAN: I don't know yet, Mrs. Price, but I think he knows who is, and I won't lie to you about it.
+135. DECLAN: I don't know yet, Missus Price, but I think he knows who is, and I won't lie to you about it.
     데클런: 아직 모릅니다, 프라이스 부인. 하지만 누구 때문인지 그 사람은 아는 것 같아요. 그리고 그 일로 부인께 거짓말하진 않을 거예요.
 
 136. MRS. PRICE: Then go and find out. Take these cookies for the drive. Andre would want them eaten by somebody who's still working.

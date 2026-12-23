@@ -98,8 +98,8 @@
 028. NINA: Okay, then what's your plan? Are we going to sit here and spend fifty dollars on bad coffee?
     니나: 좋아요, 그럼 당신 계획은 뭔데요? 여기 앉아서 맛없는 커피에 50달러 쓰는 거?
 
-029. DECLAN: Exactly, because surveillance is ninety percent boredom. People think it's car chases and sunglasses, but mostly it's needing a bathroom and being afraid to go, because that's exactly when she walks out.
-    데클런: 바로 그거예요. 감시는 90퍼센트가 지루함이거든요. 사람들은 자동차 추격전에 선글라스인 줄 알지만, 대부분은 화장실 가고 싶은데 겁나서 못 가는 거예요. 꼭 그때 그 여자가 나오거든요.
+029. DECLAN: Pretty much, because surveillance is ninety percent boredom. People think it's car chases and sunglasses, but mostly it's needing a bathroom and being afraid to go, because that's exactly when she walks out.
+    데클런: 데클런: 대충 그래요. 감시는 90퍼센트가 지루함이거든요. 사람들은 자동차 추격전에 선글라스인 줄 알지만, 대부분은 화장실 가고 싶은데 겁나서 못 가는 거예요. 꼭 그때 그 여자가 나오거든요.
 
 030. NINA: She's not coming out today, is she? It's twelve-thirty already, and both days last week she was out by twelve.
     니나: 오늘은 안 나오죠? 벌써 12시 반이에요. 지난주엔 이틀 다 12시면 나왔는데.
@@ -110,8 +110,8 @@
 032. NINA: Tomorrow's Friday. People in this town don't do anything important on Fridays.
     니나: 내일 금요일이에요. 이 동네 사람들은 금요일엔 중요한 일 안 해요.
 
-033. DECLAN: That's exactly why they do important things on Fridays, because everybody else has already gone home early.
-    데클런: 바로 그래서 금요일에 중요한 일을 하는 거예요. 다른 사람들은 다 일찍 퇴근했으니까.
+033. DECLAN: That's why they do important things on Fridays. Everybody else has already gone home early.
+    데클런: 데클런: 그래서 금요일에 중요한 일을 하는 거예요. 다른 사람들은 다 일찍 퇴근했으니까.
 
 034. NINA: She's out, Declan, she's out! It's twelve-oh-eight, and she's wearing a black coat, with no bag and her phone in her hand.
     니나: 나왔어요, 데클런, 나왔어요! 12시 8분이고, 검은 코트에, 가방 없이 손에 휴대폰 들고 있어요.
@@ -143,7 +143,7 @@
 043. DECLAN: Reflections are free, and nobody ever thinks about them.
     데클런: 반사는 공짜고, 아무도 그걸 생각 안 하죠.
 
-044. NINA: There, she's going into Café Lisboa, which is the same place as last week.
+044. NINA: There, she's going into Café Lisboa, same as last week.
     니나: 저기요, 카페 리스보아로 들어가요. 지난주랑 같은 데예요.
 
 045. DECLAN: Okay, we'll wait across the street at the bus shelter. We'll stand there and pretend the bus is late, which in this city is very believable.
@@ -173,7 +173,7 @@
 053. DECLAN: Nina. Nina! I can't believe it, she's actually going in.
     데클런: 니나. 니나! 말도 안 돼, 진짜 들어가네.
 
-054. WAITER: Hi, welcome in. Is it just one today, and would you like the counter or a table?
+054. WAITER: Hi, welcome in. Just one today? Would you like the counter or a table?
     웨이터: 안녕하세요, 어서 오세요. 오늘 한 분이세요? 카운터가 좋으세요, 테이블이 좋으세요?
 
 055. NINA: The counter is fine, and I'll just have a coffee and the soup, please.
@@ -248,7 +248,7 @@
 078. LYDIA: There's another thing. My partners are asking whether we should register, since it's a foreign client with foreign money, and the law says we're supposed to file.
     리디아: 또 하나 있어요. 외국 고객에 외국 돈이니까, 파트너들이 등록해야 하는 거 아니냐고 물어요. 법적으로는 신고하게 돼 있거든요.
 
-079. AUSTRIAN MAN: And what do you think yourself, Lydia, should you register?
+079. AUSTRIAN MAN: And what do you think yourself, Lydia? Should you register?
     오스트리아 남자: 그럼 리디아, 당신 생각은 어떻습니까? 등록해야 합니까?
 
 080. LYDIA: Nobody got charged for that last year. Our lawyers say the Justice Department has other priorities right now, and they say it's a paperwork problem, not a prison problem.
@@ -278,7 +278,7 @@
 088. WAITER: Thank you, sir, and you have a good one out there.
     웨이터: 감사합니다, 손님. 좋은 하루 되세요.
 
-089. AUSTRIAN MAN: Danke. Ah, sorry, I mean thank you, and please keep the change.
+089. AUSTRIAN MAN: Danke. Ah, sorry, I mean thank you. Please keep the change.
     오스트리아 남자: 당케. 아, 미안해요, 고맙다는 말이었어요. 잔돈은 가지세요.
 
 090. DECLAN: He paid cash, and now he's out the door, heading toward Farragut West without looking back. People who don't look back already know nobody's there, or they've got somebody else doing the looking for them.
@@ -290,7 +290,7 @@
 092. LYDIA: Excuse me, I'm sorry to bother you, but have we met before?
     리디아: 실례합니다, 귀찮게 해서 죄송한데, 우리 전에 만난 적 있나요?
 
-093. NINA: I don't think so, but I get that a lot, because I've got one of those faces.
+093. NINA: I don't think so. I get that a lot; I've got one of those faces.
     니나: 아닐 거예요. 그런 말 많이 들어요. 흔한 얼굴이라서요.
 
 094. LYDIA: Hm, maybe that's it. Well, enjoy your soup.
@@ -353,13 +353,13 @@
 113. DECLAN: They're betting that nobody will, and so far they're winning the bet. Watch your head, because this garage was built for smaller Americans.
     데클런: 아무도 안 할 거라는 데 거는 거죠. 그리고 지금까진 이기고 있고. 머리 조심해요, 이 주차장은 더 작은 미국인들 쓰라고 지었나 봐.
 
-114. NINA: You drive a Subaru? Of course you drive a Subaru, and I should have guessed.
+114. NINA: You drive a Subaru? Of course you drive a Subaru. I should have guessed.
     니나: 스바루 타요? 당연히 스바루 타시겠지, 짐작했어야 했는데.
 
 115. DECLAN: It's got two hundred thousand miles on it, and it's never once asked me for anything. Put your seat belt on, because we're going home over the Roosevelt Bridge.
     데클런: 20만 마일 뛰었는데 한 번도 나한테 뭘 요구한 적이 없어요. 안전벨트 매요, 루스벨트 다리 건너서 집으로 가요.
 
-116. NINA: You've suddenly gone quiet, so tell me what it is.
+116. NINA: You've gone quiet all of a sudden. What is it?
     니나: 갑자기 조용해졌네요. 왜 그래요?
 
 117. DECLAN: There's a gray Honda Accord two cars behind us, and it was in the line to leave the garage, right behind us.
@@ -368,7 +368,7 @@
 118. NINA: There are a million gray Hondas in Washington, Declan.
     니나: 워싱턴에 회색 혼다는 백만 대는 있어요, 데클런.
 
-119. DECLAN: There are, and that's exactly why people use them. Don't turn around, just use the side mirror.
+119. DECLAN: There are, and that's why people use them. Don't turn around, just use the side mirror.
     데클런: 있죠. 그래서 사람들이 그 차를 쓰는 거예요. 돌아보지 말고, 사이드미러 봐요.
 
 120. NINA: I see it, but it's just a car. I think there's one person driving, but I can't see the face.
@@ -407,7 +407,7 @@
 131. DECLAN: The instructor said the same thing to me in 2005. Is he still there behind us?
     데클런: 2005년에 교관도 나한테 똑같은 말 했어요. 그 차 아직 뒤에 있어요?
 
-132. NINA: No, I don't see him anymore, because he kept going on the parkway. Oh my God, we actually lost him.
+132. NINA: No, I don't see him anymore. He kept going on the parkway. Oh my God, we actually lost him.
     니나: 아니요, 이제 안 보여요. 파크웨이로 계속 갔어요. 세상에, 진짜 따돌렸어요.
 
 133. DECLAN: Either we lost him, or he didn't need to follow us anymore, and that's what worries me.

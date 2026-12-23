@@ -110,14 +110,14 @@
 032. DENISE: With Hannah, hon. She has a bank record from 2016 that shows who paid the hospital in Ohio, and she showed it to me across a table in a hotel bar in Tysons, the way you'd show somebody a menu.
     데니스: 해나로, 자기야. 2016년에 오하이오 병원비를 누가 냈는지 보여 주는 은행 기록이 있어. 타이슨스 어느 호텔 바에서 테이블 너머로 그걸 보여 주더라. 메뉴판 보여 주듯이.
 
-033. DECLAN: When was this? Give me the month, Denise, because you never give me seasons.
-    데클런: 그게 언제야? 달로 말해 줘, 데니스. 데니스는 계절로 말한 적이 없잖아.
+033. DECLAN: When was this? Give me the month, Denise, not the season.
+    데클런: 그게 언제야? 계절 말고 달로 말해 줘, 데니스.
 
 034. DENISE: March of 2025, a Tuesday, the week after you two signed your buyout papers. She ordered a white wine she never touched, and she called me "hon," which nobody had ever done to me before.
     데니스: 2025년 3월, 화요일. 자기네 둘이 바이아웃 서류에 서명하고 일주일 뒤. 화이트 와인 시켜 놓고 입도 안 대더라. 그리고 나한테 "자기"라고 불렀어. 나한테 그렇게 부른 사람은 처음이었지.
 
-035. DECLAN: And what did she want in return, Denise, because blackmail always comes with an invoice?
-    데클런: 그래서 대가로 뭘 원했어, 데니스? 협박엔 늘 청구서가 따라오잖아.
+035. DECLAN: And what did she want in return? Blackmail always comes with an invoice.
+    데클런: 그래서 대가로 뭘 원했어? 협박엔 늘 청구서가 따라오잖아.
 
 036. DENISE: At first she only wanted me to keep quiet about her new company and to be "helpful" when its paperwork crossed my desk. She said the word helpful three times, hon, and I counted.
     데니스: 처음엔 그냥 새 회사 일에 입 다물고, 그 회사 서류가 내 책상에 오면 "협조적으로" 해 달라는 거였어. "협조적"이라는 말을 세 번 하더라, 자기야. 내가 셌어.
@@ -125,7 +125,7 @@
 037. DECLAN: Why tell me today, and not in 2025, or any Friday night since?
     데클런: 왜 오늘 말하는 거야? 2025년도 아니고, 그 뒤 어느 금요일 밤도 아니고.
 
-038. DENISE: Because she called me yesterday at four o'clock, hon, to say she'd had a lovely talk with you by the river. That's how she does it, because she tells you what she's already done so you'll wonder what she'll do next.
+038. DENISE: Because she called me yesterday at four o'clock, hon, to say she'd had a lovely talk with you by the river. That's how she does it. She tells you what she's already done so you'll wonder what she'll do next.
     데니스: 어제 4시에 그 여자가 전화했거든, 자기야. 강가에서 자기랑 즐거운 대화를 나눴다고. 그 여자는 늘 그런 식이야. 이미 한 일을 말해 줘서, 다음엔 뭘 할지 궁금하게 만들어.
 
 039. DECLAN: Did she tell you what we talked about, or did she just want you to imagine it?
@@ -134,8 +134,8 @@
 040. DENISE: She didn't have to, sweetheart. She told you I've been changing her filter from a computer on my floor, and that my badge opens the door to that room every time. Am I close?
     데니스: 말할 필요도 없었지, 자기야. 내가 우리 층 컴퓨터로 그 여자 필터를 고쳐 왔고, 그때마다 내 배지로 그 방 문을 열었다고 했겠지. 비슷해?
 
-041. DECLAN: I'm not allowed to tell you that, Denise.
-    데클런: 그건 말해 줄 수 없어, 데니스.
+041. DECLAN: I'm not allowed to tell you that.
+    데클런: 그건 말해 줄 수 없어.
 
 042. DENISE: You just did, hon. You've never been able to lie with your eyebrows, not since the first game in 2007.
     데니스: 방금 했잖아, 자기야. 자기 눈썹은 거짓말을 못 해. 2007년 첫 경기 때부터 그랬어.
@@ -176,8 +176,8 @@
 054. DENISE: And all I have is a muffin and twenty years, hon. Eat it while it's warm, because I'm not done yet.
     데니스: 근데 나한테 있는 건 머핀 하나랑 20년뿐이야, 자기야. 따뜻할 때 먹어. 아직 안 끝났으니까.
 
-055. DECLAN: It's a very good muffin, Denise, which isn't helping me think straight at all.
-    데클런: 진짜 맛있는 머핀이네, 데니스. 덕분에 머리가 하나도 안 돌아가.
+055. DECLAN: It's a very good muffin, which isn't helping me think straight at all.
+    데클런: 진짜 맛있는 머핀이네. 덕분에 머리가 하나도 안 돌아가.
 
 056. DENISE: Then let me help you with the draft, because I know that's the part that kept you up. Version two point three, box five, "Obligaton," with no second i.
     데니스: 그럼 초안 얘기로 도와줄게. 자기 잠 못 자게 한 게 그거라는 거 아니까. 2.3 버전, 5번 칸, "Obligaton", 두 번째 i 없는 거.
@@ -197,7 +197,7 @@
 061. DECLAN: The cover page says "working group only," Denise, and right under that it says "lead: D. Albright."
     데클런: 표지에 "작업반 전용"이라고 돼 있어, 데니스. 그리고 바로 밑에 "책임자: D. 올브라이트"라고 돼 있고.
 
-062. DENISE: It also says "Do not use," hon, and look how well that worked. A label on a folder is like the sign at the softball field that says no dogs, because everybody reads it and nobody obeys it.
+062. DENISE: It also says "Do not use," hon, and look how well that worked. A label on a folder is like the sign at the softball field that says no dogs. Everybody reads it, and nobody obeys it.
     데니스: "사용 금지"라고도 써 있지, 자기야. 그게 얼마나 잘 지켜졌는지 봐. 폴더에 붙은 딱지는 소프트볼 구장에 있는 '개 출입 금지' 표지판 같은 거야. 다들 읽고, 아무도 안 지켜.
 
 063. DECLAN: You were the lead, though, so you'd know who was opening your drafts.
@@ -212,8 +212,8 @@
 066. DENISE: The archive sends me a report every Friday, hon, and I told you that on the phone. I'd rather tell you what I know than have you find out later that I knew it.
     데니스: 기록 보관소가 금요일마다 나한테 보고서 보낸다고 전화로 말했잖아, 자기야. 내가 알고 있었다는 걸 자기가 나중에 알아내느니, 아는 건 내가 먼저 말하는 게 나아.
 
-067. DECLAN: Celeste knew I was in there too, Denise, right down to two hours and eleven minutes.
-    데클런: 셀레스트도 내가 거기 있었던 거 알더라, 데니스. 2시간 11분까지 정확히.
+067. DECLAN: Celeste knew I was in there too, right down to two hours and eleven minutes.
+    데클런: 셀레스트도 내가 거기 있었던 거 알더라. 2시간 11분까지 정확히.
 
 068. DENISE: Then she's reading my reports, or she's reading your badge, hon, and either way that woman is reading everything we do.
     데니스: 그럼 그 여자가 내 보고서를 읽고 있거나, 자기 배지를 읽고 있는 거네, 자기야. 어느 쪽이든 그 여잔 우리가 하는 걸 전부 읽고 있어.
@@ -236,8 +236,8 @@
 074. DENISE: I never saw a bank account, hon. Howard told me there was a fund for Agency families in trouble, some quiet thing he sat on the board of, and after that the bills just stopped coming.
     데니스: 난 은행 계좌 같은 건 본 적도 없어, 자기야. 하워드가 곤경에 처한 에이전시 가족들을 돕는 기금이 있다고 했어. 자기가 이사로 있는 조용한 거라고. 그러고 나니까 청구서가 그냥 안 오더라.
 
-075. DECLAN: Bills that size don't just stop, Denise, and you count money for a living.
-    데클런: 그 정도 청구서는 그냥 안 멈춰, 데니스. 돈 세는 게 데니스 직업이잖아.
+075. DECLAN: Bills that size don't just stop, and you count money for a living.
+    데클런: 그 정도 청구서는 그냥 안 멈춰. 돈 세는 게 데니스 직업이잖아.
 
 076. DENISE: I count other people's money, sweetheart. When it's your own child in a hospital bed with tubes in both arms, you don't audit the people who help you. You say thank you, and you don't ask which friend.
     데니스: 난 남의 돈을 세지, 자기야. 자기 애가 양팔에 관 꽂고 병원 침대에 누워 있으면, 도와주는 사람을 감사하진 않아. 고맙다고 하지. 어느 친구냐고는 안 물어.
@@ -263,7 +263,7 @@
 083. DECLAN: Samira told me about that chair in April, and I never once thought of you.
     데클런: 사미라가 4월에 그 의자 얘기를 했는데, 데니스일 거라곤 한 번도 생각 못 했어.
 
-084. DENISE: Now you know, and you heard it from me, at my own kitchen table, with a muffin. That's the difference between me and Celeste, hon, because I hand you things and she sells them to you.
+084. DENISE: Now you know, and you heard it from me, at my own kitchen table, with a muffin. That's the difference between me and Celeste, hon. I hand you things, and she sells them to you.
     데니스: 이제 알았지. 그것도 내 부엌 식탁에서, 머핀이랑 같이, 나한테 직접. 그게 나랑 셀레스트 차이야, 자기야. 난 건네주고, 그 여잔 팔아.
 
 085. DECLAN: Did Howard ever ask you about the approval forms, Denise? About the budget codes, and which box they go in?
@@ -332,8 +332,8 @@
 106. DENISE: Because by then I was ashamed of having stayed quiet for two years, hon, and shame keeps its own ledger. Every month you don't tell anybody, the interest goes up.
     데니스: 그때쯤엔 2년이나 입 다물고 있었던 게 부끄러웠으니까, 자기야. 부끄러움은 자기만의 장부가 있어. 아무한테도 말 안 하는 달마다 이자가 붙어.
 
-107. DECLAN: That's a good line, Denise, and I'm going to steal it for my notebook.
-    데클런: 좋은 말이네, 데니스. 내 수첩에 훔쳐 갈게.
+107. DECLAN: That's a good line, and I'm going to steal it for my notebook.
+    데클런: 좋은 말이네. 내 수첩에 훔쳐 갈게.
 
 108. DENISE: You've been stealing my lines for twenty years, hon, and you've never once given me credit.
     데니스: 20년 동안 내 대사 훔쳐 갔잖아, 자기야. 출처는 한 번도 안 밝히고.
@@ -356,8 +356,8 @@
 114. DENISE: Then tell them all of it, both halves, and tell them about the woman with the white wine. That's all I'm asking, sweetheart, that you tell them both sides.
     데니스: 그럼 다 말해. 양쪽 다. 화이트 와인 시켜 놓고 안 마신 여자 얘기도. 내가 부탁하는 건 그게 다야, 자기야. 양쪽 다 말해 달라는 거.
 
-115. DECLAN: Howard used to say something like that, Denise. Argue both sides, and believe one.
-    데클런: 하워드가 비슷한 말을 하곤 했지, 데니스. 양쪽 다 변론하고, 하나를 믿으라고.
+115. DECLAN: Howard used to say something like that. Argue both sides, and believe one.
+    데클런: 하워드가 비슷한 말을 하곤 했지. 양쪽 다 변론하고, 하나를 믿으라고.
 
 116. DENISE: Howard said a lot of things, hon, and he always believed whichever side was paying.
     데니스: 하워드는 말을 많이 했지, 자기야. 그리고 늘 돈 내는 쪽을 믿었어.
@@ -410,8 +410,8 @@
 132. DECLAN: More than I should have, and less than she already knew. Celeste called her yesterday at four, right after she left us at the falls.
     데클런: 해야 할 것보다는 많이, 그 사람이 이미 알던 것보다는 적게. 셀레스트가 어제 4시에 그 사람한테 전화했대. 폭포에서 우리랑 헤어지고 바로.
 
-133. TESS: So Celeste got to her first, which is exactly what Celeste does. What's Denise's version?
-    테스: 그러니까 셀레스트가 먼저 손을 썼네. 딱 셀레스트다워. 데니스 버전은 뭐야?
+133. TESS: So Celeste got to her first, which is what Celeste does. What's Denise's version?
+    테스: 그러니까 셀레스트가 먼저 손을 썼네. 셀레스트가 늘 하는 짓이지. 데니스 버전은 뭐야?
 
 134. DECLAN: Celeste has been blackmailing her since March of 2025 with Hannah's hospital bills. Forty people share those terminals, the door is on the way to the ladies' room, two hundred people could open that draft, and she never knew who really paid in Ohio.
     데클런: 셀레스트가 2025년 3월부터 해나 병원비로 협박해 왔대. 그 단말기는 마흔 명이 같이 쓰고, 그 문은 여자 화장실 가는 길이고, 그 초안은 2백 명이 열 수 있었고, 오하이오 병원비를 진짜 누가 냈는지는 몰랐대.

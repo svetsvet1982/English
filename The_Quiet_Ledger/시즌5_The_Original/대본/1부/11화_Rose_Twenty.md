@@ -215,7 +215,7 @@
 067. ROSE: Wait, who opened the door? Grandma never opens the door. Dad, you're actually here?
     로즈: 잠깐, 누가 문 열었어? 할머니는 문 절대 안 여는데. 아빠, 진짜 여기 있는 거야?
 
-068. DECLAN: Happy birthday to you, Rose. I've been here since four forty.
+068. DECLAN: Happy birthday, Rose. I've been here since four forty.
     데클런: 생일 축하해, 로즈. 4시 40분부터 와 있었어.
 
 069. ROSE: Mom, look, he's wearing an apron. Did somebody die, or is this a different man?
@@ -242,7 +242,7 @@
 076. KATE: Three hours on my knees, through Logan, and past a man with a very large dog. If it's even a little bit crushed, it's your fault.
     케이트: 세 시간 내 무릎 위에서, 로건 공항을 지나서, 아주 큰 개를 데리고 있는 남자도 지나서. 조금이라도 찌그러졌으면 당신 탓이야.
 
-077. LENA: Happy birthday to you, Rose. I'm Lena, the one who sent the cow.
+077. LENA: Happy birthday, Rose. I'm Lena, the one who sent the cow.
     레나: 생일 축하해요, 로즈. 나 레나예요. 소 엽서 보낸 사람.
 
 078. ROSE: The cow with the bell! It's still on our refrigerator. Tara says it watches her eat cereal, and she's decided she likes it.

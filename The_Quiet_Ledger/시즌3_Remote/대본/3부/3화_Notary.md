@@ -125,8 +125,8 @@
 037. MAIE: The business register is always very polite to me. Here is the folder. Please don't lick your fingers to turn the pages, Mister Walsh, because people do that, and I remember who they are.
     마이에: 기업 등록부는 늘 나한테 아주 예의 바르죠. 여기 서류철이에요. 손가락에 침 묻혀서 넘기지 마요, 월시 씨. 그러는 사람들이 있는데, 난 그게 누군지 다 기억해요.
 
-038. DECLAN: My mother would slap my hand for that, twice near a church bulletin.
-    데클런: 우리 엄마는 그러면 손등을 때렸어요. 성당 주보 근처면 두 번.
+038. DECLAN: My mother used to slap my hand for that, and twice as hard over the church bulletin.
+    데클런: 우리 엄마는 그러면 손등을 때렸어요. 성당 주보 앞에서는 두 배로 세게요.
 
 039. LENA: What's an in-kind contribution? It sounds like a church bake sale.
     레나: 현물 출자가 뭐예요? 성당 바자회처럼 들리는데요.
@@ -296,7 +296,7 @@
 094. MAIE: Why not? Your Russian sounds better than mine, and mine is very good.
     마이에: 왜요? 당신 러시아어가 내 것보다 나은데. 내 것도 아주 좋은데 말이죠.
 
-095. LENA: Until July, everything I translate from Russian needs a second person's name under mine. It's a rule in my office, and it's a long story, and not a nice one.
+095. LENA: Until July, everything I translate from Russian needs a second person's name under mine. It's a rule in my office. It's a long story, and not a nice one.
     레나: 7월까지는 제가 러시아어에서 옮기는 건 전부 제 이름 밑에 다른 사람 이름이 하나 더 있어야 해요. 우리 사무실 규칙이에요. 긴 얘기고, 좋은 얘기는 아니에요.
 
 096. MAIE: I worked fourteen years in an office where every document needed three names under mine. Nobody trusted anybody, and we all had beautiful handwriting.
@@ -332,7 +332,7 @@
 106. DECLAN: Owen, while you're up, run a name for me. Artyom Belov, with a Russian passport, and he was in Tallinn in November 2019.
     데클런: 오언, 일어난 김에 이름 하나 돌려 줘. 아르툠 벨로프, 러시아 여권이고, 2019년 11월에 탈린에 있었어.
 
-107. OWEN: I already ran it while Lena was talking. There are thousands, like Mike Sullivans in Boston.
+107. OWEN: I already ran it while Lena was talking. There are thousands of them, like the Mike Sullivans in Boston.
     오언: 레나 말하는 동안 벌써 돌렸어요. 수천 명이에요. 보스턴의 마이크 설리번처럼요.
 
 108. DECLAN: I went to school with four Mike Sullivans. One still owes me eleven dollars.

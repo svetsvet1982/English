@@ -17,7 +17,7 @@
 001. DECLAN: This is Walsh.
     데클런: 월시입니다.
 
-002. PAULA: Good morning, this is Paula Greene, the branch manager at Four Mile Run Credit Union in Clarendon. I'm calling about your checking account, Mr. Walsh, if you have a moment.
+002. PAULA: Good morning, this is Paula Greene, the branch manager at Four Mile Run Credit Union in Clarendon. I'm calling about your checking account, Mister Walsh, if you have a moment.
     폴라: 안녕하세요, 클라렌던 Four Mile Run 크레디트 유니언 지점장 폴라 그린입니다. 고객님 당좌 계좌 건으로 연락드렸어요, 월시 씨. 잠깐 시간 괜찮으시면요.
 
 003. DECLAN: If somebody stole my debit card again, they're going to be very disappointed when they check the balance.
@@ -26,13 +26,13 @@
 004. PAULA: It's nothing like that. We received an international wire into your account this morning, and our system held it for review, so I need to confirm a few things with you.
     폴라: 그런 건 아니에요. 오늘 아침 고객님 계좌로 해외 송금이 들어왔는데, 저희 시스템이 검토를 위해 보류했어요. 그래서 몇 가지 확인이 필요해요.
 
-005. DECLAN: A wire? Where did it come from, and how much was it? I don't get wires, Ms. Greene, because nobody ever sends me any.
+005. DECLAN: A wire? Where did it come from, and how much was it? I don't get wires, Miss Greene, because nobody ever sends me any.
     데클런: 송금이요? 어디서 왔고, 얼마예요? 난 송금 받을 일이 없어요, 그린 씨. 나한테 돈 보내는 사람이 없거든요.
 
 006. PAULA: It came from Cyprus, and it's for two hundred and fifty thousand dollars.
     폴라: 키프로스에서 왔고, 25만 달러입니다.
 
-007. DECLAN: My balance this morning, Ms. Greene, was four thousand three hundred and twelve dollars. Somebody's made a mistake, and I promise you it wasn't me.
+007. DECLAN: My balance this morning, Miss Greene, was four thousand three hundred and twelve dollars. Somebody's made a mistake, and I promise you it wasn't me.
     데클런: 오늘 아침 제 잔액은 4,312달러였어요, 그린 씨. 누가 실수한 거예요. 장담하는데 제가 한 건 아니고요.
 
 008. PAULA: That's why I'd like you to come in. There's also a note on your file from February about a voice message you left with our member line.
@@ -50,7 +50,7 @@
 012. PAULA: Thank you for coming so quickly, and please, sit down. Can I get you some coffee?
     폴라: 빨리 와 주셔서 감사해요. 앉으세요. 커피 드릴까요?
 
-013. DECLAN: No, thanks, because I've had credit union coffee before. Just show me the wire.
+013. DECLAN: No, thanks. I've had credit union coffee before. Just show me the wire.
     데클런: 아뇨, 괜찮아요. 크레디트 유니언 커피는 마셔 봤거든요. 송금 내역이나 보여 주세요.
 
 014. PAULA: Here's the incoming message, which arrived at 10:01 this morning. You probably know how to read these better than I do.
@@ -89,7 +89,7 @@
 025. DECLAN: Consulting is the word people use when they don't want to write down what the money was really for.
     데클런: 자문은 돈이 진짜 뭐에 대한 건지 적고 싶지 않을 때 쓰는 단어죠.
 
-026. PAULA: I have to ask you directly, Mr. Walsh, whether you have any agreement with this company, or any business in Cyprus at all.
+026. PAULA: I have to ask you directly, Mister Walsh, whether you have any agreement with this company, or any business in Cyprus at all.
     폴라: 직접 여쭤봐야겠어요, 월시 씨. 이 회사랑 무슨 계약이라도 있으신지, 키프로스에 하시는 사업이 조금이라도 있는지요.
 
 027. DECLAN: I have none, because I've never been to Cyprus and I've never done business there. I don't even like halloumi.
@@ -116,7 +116,7 @@
 034. PAULA: Is that like those deepfake videos of politicians that my son keeps sending me?
     폴라: 우리 아들이 자꾸 보내 주는 정치인 딥페이크 영상 같은 거예요?
 
-035. DECLAN: It's the same idea, just for your ears, so it's a deepfake you hear instead of watch. Ten years ago it took a studio, but now it takes a laptop and a bad attitude.
+035. DECLAN: Same idea, just for your ears: a deepfake you hear instead of watch. Ten years ago it took a studio, but now it takes a laptop and a bad attitude.
     데클런: 같은 원리인데 귀로 듣는 거예요. 보는 대신 듣는 딥페이크죠. 10년 전엔 스튜디오가 필요했지만, 지금은 노트북 한 대랑 못된 마음만 있으면 돼요.
 
 036. PAULA: Our staff member wrote a note on your account after the call, which says, "Member expects international wire and will provide transfer instructions."
@@ -134,7 +134,7 @@
 040. PAULA: So the instructions never came, and when the wire arrived, our system matched it to the note and flagged it.
     폴라: 그러니까 지시는 끝내 안 왔고, 송금이 도착하자 시스템이 그 메모랑 연결해서 표시를 한 거예요.
 
-041. DECLAN: It doesn't need instructions, because the voicemail isn't there to move the money, it's there to prove I knew it was coming. And there's one more thing: the message says "next month," which was February, but the money came in April.
+041. DECLAN: It doesn't need instructions. The voicemail isn't there to move the money; it's there to prove I knew it was coming. And there's one more thing: the message says "next month," which was February, but the money came in April.
     데클런: 지시는 필요 없어요. 그 음성 메시지는 돈을 옮기려는 게 아니라, 내가 그 돈이 올 걸 알고 있었다는 증거를 만들려는 거니까요. 그리고 하나 더요. 메시지엔 "다음 달"이라고 했는데, 그게 2월이었어요. 근데 돈은 4월에 왔죠.
 
 042. PAULA: Does the date difference really matter?
@@ -158,8 +158,8 @@
 048. PAULA: You don't want that? Most people would want it gone as fast as possible.
     폴라: 그걸 원하지 않으세요? 대부분은 최대한 빨리 없애고 싶어 하는데요.
 
-049. DECLAN: That's exactly the problem, because if you send it back, it disappears into Cyprus. The only thing left is a record that I had a quarter million dollars for one day and made it vanish.
-    데클런: 바로 그게 문제예요. 돌려보내면 키프로스 속으로 사라지거든요. 남는 건 내가 하루 동안 25만 달러를 갖고 있다가 그걸 없앴다는 기록뿐이죠.
+049. DECLAN: That's the problem. If you send it back, it disappears into Cyprus. The only thing left is a record that I had a quarter million dollars for one day and made it vanish.
+    데클런: 데클런: 그게 문제예요. 돌려보내면 키프로스 속으로 사라지거든요. 남는 건 내가 하루 동안 25만 달러를 갖고 있다가 그걸 없앴다는 기록뿐이죠.
 
 050. PAULA: I honestly hadn't thought of it that way.
     폴라: 솔직히 그렇게는 생각 못 했네요.
@@ -167,7 +167,7 @@
 051. DECLAN: I'd like you to freeze it and leave every dollar exactly where it is, with the wire message attached. Can you do that?
     데클런: 동결해 주세요. 송금 전문 붙은 그대로, 1달러도 빠짐없이 지금 있는 자리에 두시고요. 그렇게 해 주실 수 있어요?
 
-052. PAULA: We can place a hold on the funds. There's something else, though, Mr. Walsh, that I'm supposed to be careful about saying.
+052. PAULA: We can place a hold on the funds. There's something else, though, Mister Walsh, that I'm supposed to be careful about saying.
     폴라: 자금에 동결 조치를 걸 수 있어요. 근데 제가 말씀드릴 때 조심해야 하는 게 하나 더 있어요, 월시 씨.
 
 053. DECLAN: You mean a SAR, which stands for Suspicious Activity Report.
@@ -176,7 +176,7 @@
 054. PAULA: I can't tell you whether we're filing one, because we're not even allowed to tell the customer.
     폴라: 저희가 그걸 제출하는지 말씀드릴 수 없어요. 고객한테 알리는 것 자체가 금지돼 있거든요.
 
-055. DECLAN: I know, because when money looks wrong, a bank has to report it to the Treasury quietly, and I've read about ten thousand of them. So don't tell me, just file it, because I'd be insulted if you didn't.
+055. DECLAN: I know. When money looks wrong, a bank has to report it to the Treasury quietly, and I've read about ten thousand of those reports. So don't tell me. Just file it, because I'd be insulted if you didn't.
     데클런: 알아요. 돈이 수상해 보이면 은행은 재무부에 조용히 보고해야 하죠. 난 그런 보고서를 만 장쯤 읽었어요. 그러니까 말하지 말고 그냥 제출하세요. 안 하면 오히려 서운할 거예요.
 
 056. PAULA: That's the first time a customer has ever said that to me.
@@ -188,7 +188,7 @@
 058. PAULA: You want me there as a witness? Who are you calling?
     폴라: 저를 증인으로요? 누구한테 거시는데요?
 
-059. DECLAN: I want a witness and a clock, so can you tell me what time it is right now?
+059. DECLAN: I want a witness and a clock. What time is it right now?
     데클런: 증인이랑 시계가 필요해요. 지금 몇 시인지 말해 주실래요?
 
 060. PAULA: It's 10:31, but why does that matter?
@@ -215,7 +215,7 @@
 067. DECLAN: There's also a voice message in my voice, from February, telling the credit union to expect it, but I didn't make that call. I'm sitting in the branch manager's office, and the money is frozen.
     데클런: 2월에 내 목소리로 크레디트 유니언에 그 돈이 올 거라고 알리는 음성 메시지도 있는데, 난 그 전화 안 했어요. 지금 지점장실에 앉아 있고, 돈은 동결됐어요.
 
-068. TESS: Why are you calling me, Mr. Walsh, when most people in your position would call a lawyer first?
+068. TESS: Why are you calling me, Mister Walsh, when most people in your position would call a lawyer first?
     테스: 왜 나한테 전화하는 거죠, 월시 씨? 그런 처지면 대부분 변호사한테 먼저 전화할 텐데요.
 
 069. DECLAN: Because you're going to find out anyway, and I'd rather you heard it from me first, with a timestamp.
@@ -227,7 +227,7 @@
 071. DECLAN: That's already done, and the manager is sitting right here with me.
     데클런: 이미 했어요. 지점장님이 바로 옆에 앉아 계세요.
 
-072. TESS: Of course she is. Go home, because I'll be at your apartment at one, and don't talk to anybody before then.
+072. TESS: Of course she is. Go home. I'll be at your apartment at one, and don't talk to anybody before then.
     테스: 그러시겠죠. 집에 가요. 1시에 아파트로 갈 테니까, 그 전엔 아무하고도 얘기하지 마요.
 
 073. PAULA: You just called the FBI on yourself, and you did it in my office.
@@ -260,7 +260,7 @@
 082. DECLAN: Thank you, but unfortunately, a very smart person who planned it would do exactly that.
     데클런: 고마워요. 근데 안타깝게도, 아주 똑똑한 사람이 계획했다면 딱 그렇게 하겠죠.
 
-083. NINA: Why aren't you answering my texts? I sent you six, or actually seven, so are you okay?
+083. NINA: Why aren't you answering my texts? I sent you six, actually seven. Are you okay?
     니나: 왜 문자 답장을 안 해요? 여섯 개, 아니 일곱 개 보냈어요. 괜찮아요?
 
 084. DECLAN: Nina, I can't talk long, because something's happened, and I need you to listen without interrupting.
@@ -278,7 +278,7 @@
 088. DECLAN: Maybe it is. There's a voicemail too, in my voice, saying things I never said, and the FBI is coming to my apartment at one.
     데클런: 아마도. 음성 메시지도 있어. 내 목소리로, 내가 한 적 없는 말을 하는. 그리고 FBI가 1시에 우리 집에 와.
 
-089. NINA: The FBI? Is it the same woman from last month? Do you want me to find you a lawyer, because I know a good one in Dupont?
+089. NINA: The FBI? Is it the same woman from last month? Do you want me to find you a lawyer? I know a good one in Dupont.
     니나: FBI요? 지난달 그 여자요? 변호사 찾아 줄까요? 듀폰에 좋은 사람 하나 알아요.
 
 090. DECLAN: I called her myself, and I want you to do three things for me. Don't write this, don't call anyone about it, and stay away from me for a few days.
@@ -305,10 +305,10 @@
 097. NINA: It was eight, actually, because I sent another one while you were talking.
     니나: 사실 여덟 개예요. 당신 말하는 동안 하나 더 보냈거든요.
 
-098. TESS: There's no coffee this time, Mr. Walsh, because this isn't that kind of visit. And there's no partner either, since he's in court all week.
+098. TESS: There's no coffee this time, Mister Walsh, because this isn't that kind of visit. And there's no partner either, since he's in court all week.
     테스: 이번엔 커피 없어요, 월시 씨. 그런 방문이 아니라서요. 파트너도 없어요. 이번 주 내내 법정에 있거든요.
 
-099. DECLAN: I figured it wouldn't be, so come in, because I cleaned the couch off for you.
+099. DECLAN: I figured it wouldn't be. Come in; I cleaned off the couch for you.
     데클런: 그럴 줄 알았어요. 들어와요. 소파는 치워 뒀어요.
 
 100. TESS: I want the whole morning, from the moment the phone rang. Walk me through it.
@@ -317,7 +317,7 @@
 101. DECLAN: The wire arrives at 10:01, Paula Greene calls me at 10:04, I'm in her office by 10:20, and I call you at 10:31. The money hasn't moved one cent since then.
     데클런: 10시 1분에 송금 도착, 10시 4분에 폴라 그린이 나한테 전화, 10시 20분에 내가 지점장실에 도착, 10시 31분에 요원님한테 전화. 그 뒤로 돈은 1센트도 안 움직였어요.
 
-102. TESS: I talked to Ms. Greene on the way over, and she says you refused to send it back. She also says you asked her to file a report on you.
+102. TESS: I talked to Miss Greene on the way over, and she says you refused to send it back. She also says you asked her to file a report on you.
     테스: 오는 길에 그린 씨랑 통화했어요. 돈 돌려보내는 걸 거절하셨다고요. 그리고 당신에 대한 보고서를 제출하라고 했다던데요.
 
 103. DECLAN: I didn't ask her, I told her I'd be insulted if she didn't.
@@ -344,11 +344,11 @@
 110. TESS: It's not a yes either, so get used to that. Then there's a voicemail in your voice announcing the payment two months early, and if I were a prosecutor, I'd frame this and hang it on my wall.
     테스: 그렇다는 말도 아니죠. 익숙해지세요. 그리고 두 달 전에 그 돈을 예고하는 당신 목소리의 음성 메시지까지 있어요. 내가 검사라면 이걸 액자에 넣어 벽에 걸겠어요.
 
-111. DECLAN: Somebody already framed it, and that's my whole point, because it's too neat.
+111. DECLAN: Somebody already framed it, and that's my whole point. It's too neat.
     데클런: 누군가 이미 액자에 넣었죠. 내 말이 그거예요. 너무 깔끔하다는 거.
 
-112. TESS: You say it's too neat, so explain that to me.
-    테스: 너무 깔끔하다고요. 설명해 봐요.
+112. TESS: Too neat how? Explain that to me.
+    테스: 테스: 너무 깔끔하다니, 어떻게요? 설명해 봐요.
 
 113. DECLAN: People who sell secrets get paid in small, boring amounts, like cash, crypto, or a cousin's account overseas. Nobody gets a quarter million wired to his home credit union with his own name on it.
     데클런: 비밀을 파는 사람들은 작고 지루한 금액으로 받아요. 현금, 암호화폐, 해외에 있는 사촌 계좌 같은 걸로요. 자기 이름 찍힌 채로 동네 크레디트 유니언에 25만 달러를 송금받는 사람은 없어요.
@@ -365,7 +365,7 @@
 117. DECLAN: I'd never heard of it until this morning, so what do you have on them?
     데클런: 오늘 아침 전엔 한 번도 못 들었어요. 그쪽 자료 뭐 있어요?
 
-118. TESS: It's a shipping company in Limassol with two ships on paper and maybe none in the water, and it's been a Ledra customer for years. And how is it, Mr. Walsh, that you know Ledra?
+118. TESS: It's a shipping company in Limassol with two ships on paper and maybe none in the water, and it's been a Ledra customer for years. And how is it, Mister Walsh, that you know Ledra?
     테스: 리마솔의 해운 회사예요. 서류상 배 두 척, 실제론 물에 떠 있는 게 없을 수도 있고, 몇 년째 레드라 고객이에요. 레드라는 어떻게 아세요, 월시 씨?
 
 119. DECLAN: I know it from the newspapers.
@@ -398,7 +398,7 @@
 128. TESS: I have one more question. Why didn't you call anyone at the Agency, when you must still have friends there, and important ones?
     테스: 질문 하나 더요. 왜 에이전시 사람한테 전화 안 했어요? 아직 거기 친구들 있을 거 아니에요. 중요한 친구들.
 
-129. DECLAN: Because a retired analyst with a quarter million from Cyprus shouldn't be calling Langley for favors, since it looks like exactly what it isn't.
+129. DECLAN: Because a retired analyst with a quarter million from Cyprus shouldn't be calling Langley for favors. It would look like exactly what it isn't.
     데클런: 키프로스에서 25만 달러 받은 은퇴 분석관이 랭글리에 부탁 전화를 하면 안 되니까요. 딱 아닌 그대로 보이거든요.
 
 130. TESS: I'll be honest with you, Walsh, because I've done this for fourteen years. Either you're innocent or you're very, very good.

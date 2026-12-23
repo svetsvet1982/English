@@ -314,8 +314,8 @@
 100. GRACE: No. I need an accountant's opinion on a form, and you're the only accountant I currently trust a little.
     그레이스: 아니요. 서류 하나에 대해 회계사 의견이 필요해요. 그리고 지금 제가 조금이라도 믿는 회계사는 당신뿐이고요.
 
-101. DECLAN: "A little." That's the nicest thing you've said to me.
-    데클런: "조금이라도." 지금까지 저한테 하신 말 중에 제일 다정하네요.
+101. DECLAN: "A little." I'll take it, and I'm writing it down.
+    데클런: "조금이라도." 그거 받을게요. 적어 둘 거예요.
 
 102. GRACE: I mean it as a measurement, not a compliment. Since we walked at Gravelly Point, I keep coming back to what I said there. If someone wrote in your book, they knew your book.
     그레이스: 칭찬이 아니라 측정값이에요. 그레이블리 포인트에서 걷고 난 뒤로, 거기서 제가 한 말을 계속 곱씹고 있어요. 누가 당신 수첩에 썼다면, 그 사람은 당신 수첩을 알았던 거예요.

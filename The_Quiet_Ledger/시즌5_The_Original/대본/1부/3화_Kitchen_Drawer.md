@@ -275,8 +275,8 @@
 087. LENA: It's for comparison, Joan. An examiner will compare this card to other prints, as part of a federal investigation, and write down what he finds.
     레나: 비교용이에요, 조앤. 감정관이 연방 수사의 일부로 이 카드를 다른 지문들과 비교하고, 찾은 걸 기록할 거예요.
 
-088. JOAN: Other prints, whose prints?
-    조앤: 다른 지문이라니, 누구 지문이요?
+088. JOAN: Other prints? Whose prints would those be?
+    조앤: 다른 지문이라니요? 누구 지문인데요?
 
 089. LENA: I can't put that on this form, and I'm sorry. I promise you that nothing will be compared that wasn't collected legally, with a judge or with permission.
     레나: 그건 이 양식에 적을 수 없어요. 미안해요. 대신 판사 영장이나 본인 허락 없이 모은 건 하나도 비교하지 않겠다고 약속할게요.

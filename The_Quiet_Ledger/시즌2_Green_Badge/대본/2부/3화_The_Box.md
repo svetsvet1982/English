@@ -170,7 +170,7 @@
 052. DECLAN: Wait, you want me to say no to that? I told my daughter the Tooth Fairy paid five dollars a tooth, and it was me, every time, with my own money.
     데클런: 잠깐만요, 거기에 '아니오'라고 하라고요? 저 딸한테 이빨 요정이 이 하나에 5달러씩 준다고 했어요. 매번 제 돈으로 준 건 저였는데.
 
-053. PIKE: Keep the Tooth Fairy in your mind and answer no anyway. That little discomfort is exactly what I want to measure, so I can compare it with the questions that really matter.
+053. PIKE: Keep the Tooth Fairy in your mind and answer no anyway. That little discomfort is what I want to measure, so I can compare it with the questions that really matter.
     파이크: 이빨 요정은 마음속에 담아 두시고, 그래도 '아니오'라고 하세요. 그 작은 불편함이 바로 제가 재고 싶은 거예요. 그래야 정말 중요한 질문들이랑 비교할 수 있거든요.
 
 054. DECLAN: So you want a small, safe lie in my head as a measuring stick for the big ones. That's either brilliant or very sneaky.

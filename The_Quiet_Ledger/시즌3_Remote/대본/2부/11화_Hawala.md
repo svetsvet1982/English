@@ -203,7 +203,7 @@
 063. DECLAN: I'd trust your head over most banks I've audited. Go ahead.
     데클런: 제가 감사해 본 은행 대부분보다 시디키 씨 머리를 더 믿어요. 말씀하세요.
 
-064. ANWAR: There were twenty-nine months, every month without missing one, and the bags got heavier every year.
+064. ANWAR: It was twenty-nine months without missing a single one, and the bags got heavier every year.
     안와르: 스물아홉 달이었습니다. 한 달도 빠짐없이요. 그리고 가방은 해마다 무거워졌습니다.
 
 065. LENA: And how much was it altogether?
@@ -338,8 +338,8 @@
 108. PRENTICE: It means we found no evidence of misconduct. It also means we couldn't rule out every concern that was raised, so the file isn't closed.
     프렌티스: 비위의 증거는 찾지 못했다는 뜻이에요. 동시에 제기된 우려를 전부 배제하지도 못했다는 뜻이고요. 그래서 파일은 닫히지 않아요.
 
-109. DECLAN: So she's not guilty, but she's not cleared either, and her file goes back into a drawer with the door open.
-    데클런: 그러니까 유죄는 아닌데 무혐의도 아니고, 파일은 문 열린 서랍으로 다시 들어간다는 거네요.
+109. DECLAN: So she's not guilty, but she's not cleared either. Her file goes back in the drawer, and nobody closes it.
+    데클런: 그러니까 유죄는 아닌데 무혐의도 아니고, 파일은 서랍에 다시 들어가는데 아무도 서랍을 안 닫는다는 거네요.
 
 110. PRENTICE: That's unkind, Mister Walsh, but I can't say it's wrong.
     프렌티스: 박한 말씀이네요, 월시 씨. 하지만 틀렸다고는 못 하겠어요.

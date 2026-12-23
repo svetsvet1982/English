@@ -14,7 +14,7 @@
 
 ## 대본
 
-001. PARK: Eleven boxes, eleven seals, and every seal is exactly the way we left it on Saturday. Mister Walsh, would you like to watch me break the first one?
+001. PARK: Eleven boxes, eleven seals, and every seal is just as we left it on Saturday. Mister Walsh, would you like to watch me break the first one?
     박 경정: 상자 열한 개, 봉인 열한 개. 전부 토요일에 두고 간 그대로입니다. 월시 씨, 첫 번째 봉인 깨는 걸 보시겠습니까?
 
 002. DECLAN: I'd like to watch you break all eleven, Park. After the weekend I've had, a box full of paper with an unbroken seal is the most exciting thing that could happen to me.
@@ -38,7 +38,7 @@
 008. LENA: Anything illegal in either file?
     레나: 둘 중에 불법인 건 있어요?
 
-009. HAN: Nothing illegal on paper, Agent Sokol. That is exactly why I remembered the name.
+009. HAN: Nothing illegal on paper, Agent Sokol. That is why I remembered the name.
     한 연락관: 서류상으로는 없습니다, 소콜 요원. 그래서 이름을 기억한 겁니다.
 
 010. DECLAN: What does Zolotoy Rog mean? It sounds like a racehorse.
@@ -104,7 +104,7 @@
 030. HAN: Tallinn was November 2019, according to your report. This is one month later.
     한 연락관: 보고서에 따르면 탈린은 2019년 11월이었습니다. 이건 한 달 뒤군요.
 
-031. LENA: He signed this copy too, at the bottom, to accept the power. The name is slow and round again, like a schoolboy copying a word from the board that he's never seen before.
+031. LENA: He signed this copy too, at the bottom, to accept the power. The name is slow and round again, like a schoolboy copying an unfamiliar word from the board.
     레나: 이 사본에도 맨 밑에 권한을 받는다고 서명했어요. 이름이 또 느리고 둥글어요. 처음 보는 단어를 칠판에서 베끼는 남학생처럼.
 
 032. PARK: Is that evidence, Agent Sokol, before I write it down?

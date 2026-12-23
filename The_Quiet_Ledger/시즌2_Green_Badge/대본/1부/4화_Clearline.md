@@ -59,8 +59,8 @@
 015. OWEN: Wait, you played softball with the Deputy Comptroller?
     오언: 잠깐, 회계감사관실 부국장님이랑 소프트볼을 하셨어요?
 
-016. DECLAN: We were the Auditors, the best team in the agency league. She opened my access to the old files last week in ten minutes, which in that building is a miracle.
-    데클런: 우리 팀이 '디 오디터스'였어. 기관 리그 최강 팀. 지난주에 데니스가 옛날 파일 접근 권한을 10분 만에 열어 줬는데, 그 건물에선 그게 기적이야.
+016. DECLAN: We were the Auditors, the best team in the agency league. Last week she got me into the old files in ten minutes, which in that building is a miracle.
+    데클런: 우리 팀이 '디 오디터스'였어. 기관 리그 최강 팀. 지난주에 데니스가 10분 만에 옛날 파일을 볼 수 있게 해 줬는데, 그 건물에선 그게 기적이야.
 
 017. OWEN: So who are we meeting? The email just said "strategy team," which could mean anybody.
     오언: 그래서 누굴 만나는 거예요? 메일엔 그냥 "전략팀"이라고만 돼 있어서, 누구든 될 수 있어요.
@@ -122,8 +122,8 @@
 036. DECLAN: The math was wrong, because they forgot to count the pension adjustment. I told them so, and they gave me the envelope anyway.
     데클런: 계산이 틀렸어요. 연금 조정분을 빼먹었거든요. 그렇게 말했는데도 그냥 봉투를 주더라고요.
 
-037. CELESTE: That's exactly how I remember you, Dec, always right and always a little too early. Come upstairs, both of you, because Maya has been practicing her demo since seven.
-    셀레스트: 딱 내가 기억하는 당신이네요, 덱. 늘 옳고, 늘 조금 너무 일렀죠. 둘 다 올라가요. 마야가 일곱 시부터 시연 연습을 하고 있었거든요.
+037. CELESTE: That's how I remember you, Dec, always right and always a little too early. Come upstairs, both of you, because Maya has been practicing her demo since seven.
+    셀레스트: 내가 기억하는 당신 그대로네요, 덱. 늘 옳고, 늘 조금 너무 일렀죠. 둘 다 올라가요. 마야가 일곱 시부터 시연 연습을 하고 있었거든요.
 
 038. OWEN: Wait, you two worked together?
     오언: 잠깐, 두 분이 같이 일하셨어요?
@@ -326,7 +326,7 @@
 104. CELESTE: Everybody worked with Howard, and everybody liked him, including you, for a lot longer than I did. I sat in two of his meetings, and he told me my shoes were very sensible.
     셀레스트: 다들 하워드랑 일했고, 다들 그 사람을 좋아했죠. 당신은 나보다 훨씬 오래 좋아했고요. 난 그 사람 회의에 두 번 들어갔는데, 내 구두가 아주 실용적이라더군요.
 
-105. DECLAN: That sounds exactly like Howard. He could insult you and compliment you in the same sentence, and you'd thank him for both.
+105. DECLAN: That sounds just like Howard. He could insult you and compliment you in the same sentence, and you'd thank him for both.
     데클런: 딱 하워드네요. 한 문장 안에서 모욕이랑 칭찬을 같이 하고, 듣는 사람은 둘 다에 고맙다고 하게 만들었죠.
 
 106. CELESTE: You still play chess with him, don't you, Dec? In your head, I mean.
@@ -431,8 +431,8 @@
 139. OWEN: And in Tysons, they know your nickname before you walk through the door.
     오언: 그리고 타이슨스에선 문 열고 들어가기도 전에 별명까지 알고요.
 
-140. DECLAN: Exactly, and I can't decide which one scares me more. One building forgets your name, and the other one learns it before you arrive.
-    데클런: 바로 그거야. 그리고 어느 쪽이 더 무서운지 모르겠어. 한 건물은 네 이름을 잊어버리고, 다른 건물은 네가 도착하기도 전에 그걸 알아 두거든.
+140. DECLAN: Right, and I can't decide which one scares me more: the building that forgets your name, or the one that knows it before you're in the door.
+    데클런: 맞아. 그리고 어느 쪽이 더 무서운지 모르겠어. 이름을 잊어버리는 건물이랑, 문을 들어서기도 전에 이름을 아는 건물 중에.
 
 ---
 

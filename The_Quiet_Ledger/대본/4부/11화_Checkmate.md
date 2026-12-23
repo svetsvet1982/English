@@ -32,7 +32,7 @@
 006. DECLAN: Before I go in, tell me the watch is actually working.
     데클런: 들어가기 전에, 시계 제대로 작동한다고 말해 줘.
 
-007. TESS: Your dad's Timex is the best-dressed wire in Virginia, so we'll hear everything, and the van is parked behind his stone wall.
+007. TESS: Your dad's Timex is the best-dressed wire in Virginia. We'll hear everything, and the van is parked behind his stone wall.
     테스: 너희 아버지 타이멕스는 버지니아에서 제일 잘 차려입은 도청기야. 다 들릴 거고, 밴은 그 집 돌담 뒤에 세워 뒀어.
 
 008. DECLAN: He'll know it's there the second I walk in, because Howard always knows.
@@ -56,14 +56,14 @@
 014. DECLAN: Tess, whatever he says in there, remember that he held my daughter when she was the size of a loaf of bread.
     데클런: 테스, 저 안에서 무슨 말을 하든 기억해 줘. 그 사람은 내 딸이 식빵만 했을 때 안아 준 사람이야.
 
-015. TESS: I know, and that's why you go in first while I wait at the door, so go now.
+015. TESS: I know. That's why you go in first and I wait at the door, so go now.
     테스: 알아. 그래서 네가 먼저 들어가고 난 문 앞에서 기다리는 거야. 그러니까 이제 가.
 
 016. HOWARD: It's nine-forty-five exactly. You were always early for everything except your own career, and I believe I've said that before, haven't I?
     하워드: 정확히 9시 45분이군. 자넨 늘 모든 일에 일찍 왔지, 자기 경력만 빼고. 전에도 이 말 했던 것 같은데, 그렇지?
 
-017. DECLAN: You said it in March, standing in this same doorway, so hello again, Howard.
-    데클런: 3월에 하셨어요, 바로 이 현관에 서서. 그러니까 다시 안녕하세요, 하워드.
+017. DECLAN: You said it in March, standing in this same doorway. Hello again, Howard.
+    데클런: 3월에 하셨어요, 바로 이 현관에 서서. 다시 안녕하세요, 하워드.
 
 018. HOWARD: Come in, come in. The coffee is Dunkin' again, from the same gas station in Herndon, and the young man there knows me now. He calls me "Bow Tie."
     하워드: 들어오게, 어서. 커피는 또 던킨이야, 헌던의 그 주유소에서 샀지. 거기 청년이 이젠 날 알아보네. 날 "보타이"라고 부르더군.
@@ -104,8 +104,8 @@
 030. HOWARD: You're the closest thing to an heir I have. Michael got my nose and my weakness, and you got everything else.
     하워드: 내가 가진 후계자에 제일 가까운 사람이지. 마이클은 내 코랑 내 약점을 물려받았고, 자넨 나머지 전부를 받았어.
 
-031. DECLAN: You said your weakness, and I want to know what you mean by that.
-    데클런: 약점이라고 하셨는데, 그게 무슨 뜻인지 알고 싶어요.
+031. DECLAN: You said "your weakness." What do you mean by that?
+    데클런: '약점'이라고 하셨죠. 그게 무슨 뜻이에요?
 
 032. HOWARD: We'll get there, so have some patience while my bishop goes to c5. And drink your coffee, because it's bad when it's hot and terrible when it's cold.
     하워드: 거기까지 갈 거야, 내 비숍이 c5로 가는 동안 인내심을 좀 갖게. 그리고 커피 마시게. 뜨거울 땐 맛없고 식으면 끔찍하니까.
@@ -131,7 +131,7 @@
 039. HOWARD: Don't apologize, because you did exactly what I would have done, which is exactly what I taught you to do. I'll castle, and it's your move.
     하워드: 사과하지 말게. 자넨 내가 했을 일을 그대로 했어. 내가 가르친 그대로. 난 캐슬링하겠네. 자네 차례야.
 
-040. DECLAN: Did you know about it at the cabin, I mean?
+040. DECLAN: Did you know about it at the cabin?
     데클런: 그때 아셨어요? 오두막에서요.
 
 041. HOWARD: What do you think, after everything you've learned about me?
@@ -161,7 +161,7 @@
 049. HOWARD: Then start in the spring of 2016, when Michael called me from a parking garage in Atlantic City at three in the morning. He was crying so hard that I thought he'd been shot.
     하워드: 그럼 2016년 봄에서 시작하게. 마이클이 새벽 3시에 애틀랜틱시티의 주차장에서 전화를 했어. 하도 울어서 총이라도 맞은 줄 알았네.
 
-050. DECLAN: Go on, because I'm listening, and I promise I won't interrupt.
+050. DECLAN: Go on. I'm listening, and I promise I won't interrupt.
     데클런: 계속하세요. 듣고 있어요. 끼어들지 않는다고 약속할게요.
 
 051. HOWARD: He was twenty-seven, and he owed one point one million dollars, first from sports betting, then poker, and then to men who lend money to people who've already lost everything.
@@ -203,13 +203,13 @@
 063. HOWARD: In September, and it was only a date: when would Treasury announce the next list of Cypriot companies? It would be public in two days anyway, or that's what I told myself.
     하워드: 9월이었어. 날짜 하나뿐이었지. 재무부가 다음 키프로스 회사 명단을 언제 발표하나? 어차피 이틀 뒤면 공개될 거였어. 적어도 난 나 자신한테 그렇게 말했네.
 
-064. DECLAN: Two days is exactly the gap I kept finding.
-    데클런: 이틀이면 제가 계속 찾아낸 바로 그 간격이네요.
+064. DECLAN: Two days is the gap I kept finding.
+    데클런: 이틀이면 제가 계속 찾아낸 그 간격이네요.
 
 065. HOWARD: Yes, it was forty-eight hours. You found that number in Frankie's kitchen, I imagine, with a pencil and a terrible cup of coffee.
     하워드: 48시간, 그렇지. 그 숫자는 프랭키네 부엌에서 찾았겠지. 연필이랑 끔찍한 커피 한 잔이랑.
 
-066. DECLAN: It happened nineteen times in eight years, Howard, because Halyard traded forty-eight hours before Treasury every single time.
+066. DECLAN: It happened nineteen times in eight years, Howard. Halyard traded forty-eight hours before Treasury every single time.
     데클런: 8년 동안 열아홉 번이에요, 하워드. 핼야드는 매번 재무부 발표 48시간 전에 거래했어요.
 
 067. HOWARD: Callum, yes, and Callum was Viktor's idea as well, a greedy man with a fast trading desk. The dates came from me, the trades came from Callum, and a share of the profit came home to Virginia.
@@ -266,7 +266,7 @@
 084. DECLAN: You really believed that you were the one running it?
     데클런: 정말로 하워드가 운영하는 쪽이라고 믿으셨어요?
 
-085. HOWARD: Managing them was my word for it, since I believed I was managing Viktor. I gave him small true things so he'd give me bigger true things back, and I even wrote notes in the margins, like case files.
+085. HOWARD: "Managing" was my word for it, since I believed I was managing Viktor. I gave him small true things so he'd give me bigger true things back, and I even wrote notes in the margins, like case files.
     하워드: 내가 쓴 단어는 '관리'였어. 빅토르를 관리하고 있다고 믿었거든. 작은 진실을 주고 더 큰 진실을 받아 낸다고. 사건 파일처럼 여백에 메모까지 했네.
 
 086. DECLAN: And did you ever get anything bigger back from him?
@@ -278,8 +278,8 @@
 088. DECLAN: That's not managing, Howard. That's a man paying himself with his own receipts.
     데클런: 그건 관리가 아니에요, 하워드. 자기 영수증으로 자기한테 돈을 내는 거죠.
 
-089. HOWARD: Yes, that's it exactly, and you always explained things better than I did. My queen goes to e7.
-    하워드: 그래, 정확히 그거야. 자넨 늘 나보다 설명을 잘했지. 내 퀸은 e7로.
+089. HOWARD: Yes, that's it. You always explained things better than I did. My queen goes to e7.
+    하워드: 그래, 바로 그거야. 자넨 늘 나보다 설명을 잘했지. 내 퀸은 e7로.
 
 090. DECLAN: Pawn to a3.
     데클런: 폰 a3.
@@ -434,7 +434,7 @@
 140. DECLAN: Every debit has a credit somewhere, Howard, and you were the credit.
     데클런: 모든 차변엔 어딘가 대변이 있어요, 하워드. 그리고 하워드가 그 대변이었어요.
 
-141. HOWARD: I was the credit. Every dollar Viktor spent in this town landed on my side of the page, and I called it an operation, but it's your move now.
+141. HOWARD: I was the credit. Every dollar Viktor spent in this town landed on my side of the page, and I called it an operation. But it's your move now.
     하워드: 내가 대변이었지. 빅토르가 이 도시에서 쓴 돈은 한 푼도 빠짐없이 내 쪽 페이지에 떨어졌는데, 난 그걸 작전이라고 불렀어. 그건 그렇고, 이제 자네 차례야.
 
 142. DECLAN: Knight to f5.
@@ -452,13 +452,13 @@
 146. HOWARD: No, not anymore. There, I'm laying my king down. It took twenty years, my boy, and you beat me with a pawn I never took seriously, so write that in your notebook.
     하워드: 그래, 이젠 아니지. 자, 킹을 눕히겠네. 20년이 걸렸구나, 얘야. 자넨 내가 우습게 본 폰 하나로 날 이겼어. 그거 수첩에 적어 두게.
 
-147. TESS: Mr. Pruitt, this is the FBI, Special Agent Ochoa, and I need you to open the door, please.
+147. TESS: Mister Pruitt, this is the FBI, Special Agent Ochoa, and I need you to open the door, please.
     테스: 프루잇 씨, FBI 특별수사관 오초아입니다. 문 열어 주세요.
 
 148. HOWARD: She's right on time, one hour exactly, and I like her already.
     하워드: 딱 맞춰 왔군, 정확히 한 시간. 벌써 마음에 드는군.
 
-149. DECLAN: Stay here, Howard, and let me be the one who gets the door.
+149. DECLAN: Stay here, Howard. Let me get the door.
     데클런: 여기 계세요, 하워드. 문은 제가 열게요.
 
 150. HOWARD: No, it's my house, so let me do it. Tell Rose to read chapter four again. And finish your coffee, Declan, because it's terrible when it's cold.

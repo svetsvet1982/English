@@ -80,7 +80,7 @@
 022. OI: You can buy your own mug, Mister Walsh. I already pay for your coffee.
     오이: 머그컵은 직접 사세요, 월시 씨. 커피값은 이미 제가 내고 있잖아요.
 
-023. LENA: The damage was small, Declan. A few shop windows on a few streets in each city, and a bus shelter in Toledo, and nobody was badly hurt.
+023. LENA: The damage was small, Declan. A few shop windows on a few streets in each city, plus a bus shelter in Toledo. Nobody was badly hurt.
     레나: 피해는 작았어요, 데클런. 도시마다 몇 거리의 상점 유리창 몇 장, 그리고 톨레도의 버스 정류장 하나요. 크게 다친 사람은 없어요.
 
 024. DECLAN: And thousands of people who were just standing there, angry about something real, while nine men in new boots did the breaking.
@@ -338,8 +338,8 @@
 108. OWEN: You've paid cash for seven weeks, Declan. Doesn't your wallet get tired?
     오언: 7주째 현금이네요, 데클런. 지갑이 지치지 않아요?
 
-109. DECLAN: My wallet's never been this fit, Owen. The bank froze my card, and now I know exactly where every dollar goes, which is what I've told clients for thirty years.
-    데클런: 내 지갑이 이렇게 건강했던 적이 없어, 오언. 은행이 카드를 막아 버리니까 1달러가 어디로 가는지 정확히 알게 됐어. 내가 30년 동안 고객들한테 하던 말이 그거야.
+109. DECLAN: My wallet's never been this fit, Owen. The bank froze my card, and now I know where every dollar goes. I've been telling clients to do that for thirty years.
+    데클런: 내 지갑이 이렇게 건강했던 적이 없어, 오언. 은행이 카드를 막아 버리니까 1달러가 어디로 가는지 정확히 알게 됐어. 30년 동안 고객들한테 그렇게 하라고 해 왔는데 말이야.
 
 110. LENA: It's after nine. Phoenix should be getting dark around now.
     레나: 9시 넘었어요. 피닉스는 지금쯤 어두워지고 있겠네요.

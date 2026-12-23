@@ -167,8 +167,8 @@
 051. BETH: That phrase always does. Protection is a promise on paper, and right now the office that's supposed to keep that promise doesn't have a boss.
     베스: 그 말은 늘 그래요. 보호는 종이 위의 약속이고, 지금 그 약속을 지켜야 할 사무실엔 상사가 없거든요.
 
-052. SAMIRA: The Inspector General's chair has been empty since February, Declan. It's been almost four months, and nobody has even been nominated.
-    사미라: 감찰관 자리가 2월부터 비어 있어요, 선배. 거의 넉 달째인데 지명된 사람조차 없어요.
+052. SAMIRA: The Inspector General's chair has been empty since February. It's been almost four months, and nobody has even been nominated.
+    사미라: 감찰관 자리가 2월부터 비어 있어요. 거의 넉 달째인데 지명된 사람조차 없어요.
 
 053. BETH: Samira, that's getting close to testimony. Save it for the senators, please.
     베스: 사미라 씨, 그건 증언에 가까워요. 상원의원님들한테 아껴 두세요.
@@ -176,14 +176,14 @@
 054. SAMIRA: This is why I pay her, Declan, to stop my honesty at the wrong time.
     사미라: 이래서 이분한테 돈을 내는 거예요, 선배. 엉뚱한 때 솔직해지는 걸 막아 주시거든요.
 
-055. DECLAN: I could use someone like that for my whole life, especially around senators. Listen, can I give you something before you go in? Don't worry, Beth, because it isn't evidence of anything.
+055. DECLAN: I could use someone like that for my whole life, especially around senators. Listen, can I give you something before you go in? Don't worry, Beth, it isn't evidence of anything.
     데클런: 나도 평생 저런 분 하나 있으면 좋겠다. 특히 상원의원들 앞에서. 근데, 들어가기 전에 뭐 하나 줘도 될까? 걱정 마세요, 베스. 아무 증거도 아니에요.
 
 056. SAMIRA: If it's a pencil, I'll cry, and Beth will bill me for the time.
     사미라: 연필이면 울 거예요. 그럼 베스가 그 시간까지 청구할 거고요.
 
-057. DECLAN: Yes, it's a pencil, so write each question down before you answer it.
-    데클런: 응, 연필이야. 그러니까 대답하기 전에 질문을 하나씩 먼저 받아 적어.
+057. DECLAN: Yes, it's a pencil. Write each question down before you answer it.
+    데클런: 응, 연필이야. 대답하기 전에 질문을 하나씩 먼저 받아 적어.
 
 058. SAMIRA: Boring and true, like Denise always says. If I'm not out by eleven, they're asking about Howard.
     사미라: 데니스 말처럼 지루하고 사실대로. 11시까지 안 나오면 하워드 얘기 묻고 있는 거예요.
@@ -206,8 +206,8 @@
 064. DECLAN: Can you hear anything at all through that wall?
     데클런: 저 벽 너머로 뭐라도 들려?
 
-065. TESS: That's the point of a vault, so we read faces instead.
-    테스: 그게 금고의 핵심이야. 그러니까 대신 얼굴을 읽는 거지.
+065. TESS: No, that's the point of a vault. That's why we read faces instead.
+    테스: 아니, 그게 금고의 핵심이야. 그래서 대신 얼굴을 읽는 거지.
 
 066. CALVIN: Sorry to interrupt, but the chairman's office asked me to tell observers one thing. Did either of you speak to the press this morning?
     캘빈: 방해해서 죄송한데, 위원장실에서 참관인들한테 하나 전하라고 하셔서요. 오늘 아침 기자랑 얘기하신 분 있어요?
@@ -266,8 +266,8 @@
 084. TESS: The door's opening, and it's eleven-twelve. Look at her face before she sees us.
     테스: 문 열린다. 11시 12분. 우리 보기 전에 얼굴부터 봐.
 
-085. DECLAN: She's tired, but she doesn't look scared anymore, Tess.
-    데클런: 지쳤는데 더는 겁먹은 얼굴이 아니야, 테스.
+085. DECLAN: She's tired, but she doesn't look scared anymore.
+    데클런: 지쳤는데 더는 겁먹은 얼굴이 아니야.
 
 086. SAMIRA: Don't hug me, Declan, or I'll fall apart in front of the goose.
     사미라: 안지 마세요, 선배. 거위 앞에서 무너질 것 같아요.
@@ -317,10 +317,10 @@
 101. CELESTE: Dec, you're wearing the funeral tie. And Samira, it's been a long time. You look well, considering the year you've had.
     셀레스트: 덱, 그 장례식 넥타이 맸네요. 그리고 사미라 씨, 오랜만이에요. 올해 겪은 일 생각하면 좋아 보이네요.
 
-102. SAMIRA: I didn't expect you this early, because your hearing starts at one.
-    사미라: 이렇게 일찍 오실 줄 몰랐네요. 그쪽 청문회는 1시잖아요.
+102. SAMIRA: I didn't expect you this early. Your hearing doesn't start until one.
+    사미라: 이렇게 일찍 오실 줄 몰랐네요. 그쪽 청문회는 1시나 돼야 시작하잖아요.
 
-103. CELESTE: I always come early, because the water glasses tell me a lot.
+103. CELESTE: I always come early. You can learn a lot from where they put the water glasses.
     셀레스트: 전 늘 일찍 와요. 물컵 놓인 자리만 봐도 많은 걸 알 수 있거든요.
 
 104. DECLAN: They're on the witness table, right next to your microphone, Celeste.
@@ -350,8 +350,8 @@
 112. CELESTE: I didn't say I read it, Dec. I said I liked it. Owen starts a week from tomorrow, by the way, and I've already ordered him a better chair.
     셀레스트: 읽었다고는 안 했어요, 덱. 좋았다고 했죠. 그나저나 오언은 다음 주 목요일부터 출근해요. 더 좋은 의자를 벌써 주문해 놨어요.
 
-113. DECLAN: He likes cheap chairs, being from Minnesota.
-    데클런: 걔는 싼 의자 좋아해요. 미네소타 출신이라.
+113. DECLAN: He's from Minnesota, so he likes cheap chairs.
+    데클런: 걔는 미네소타 출신이라 싼 의자 좋아해요.
 
 114. CELESTE: Then he'll get a cheap one with a very good view.
     셀레스트: 그럼 싼 의자에 전망 아주 좋은 자리로 줄게요.
@@ -401,8 +401,8 @@
 129. DECLAN: So you told the truth and sent them to the slowest building in Virginia.
     데클런: 그러니까 진실을 말해 놓고, 버지니아에서 제일 느린 건물로 보냈네요.
 
-130. CELESTE: I sent them to your house, Dec. Your building is the one with all the doors and none of the answers, not mine. Give Owen my best, and tell him the coffee in Tysons is free.
-    셀레스트: 덱네 집으로 보낸 거죠. 문은 다 있는데 답은 하나도 없는 건 제 건물이 아니라 덱네 건물이잖아요. 오언한테 안부 전해 주고, 타이슨스 커피는 공짜라고 말해 줘요.
+130. CELESTE: I sent them to your house, Dec. Yours is the building with all the doors and none of the answers. Give Owen my best, and tell him the coffee in Tysons is free.
+    셀레스트: 덱네 집으로 보낸 거죠. 문은 다 있는데 답은 하나도 없는 건 덱네 건물이에요. 오언한테 안부 전해 주고, 타이슨스 커피는 공짜라고 말해 줘요.
 
 131. OFFICER: Here's locker fourteen, sir, and your phone has been buzzing for an hour.
     경찰관: 14번 사물함입니다. 휴대폰이 한 시간째 울리던데요.

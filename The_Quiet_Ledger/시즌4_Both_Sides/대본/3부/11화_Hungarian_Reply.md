@@ -220,7 +220,7 @@
 069. LENA: And in May 1997, Hungary says it never had a student by that name. Both papers agree, Inspector, from two different sides.
     레나: 그리고 1997년 5월에 헝가리는 그런 이름의 학생이 있었던 적이 없다고 하고요. 두 종이가 같은 말을 해요, 경감님. 서로 다른 두 쪽에서요.
 
-070. DECLAN: That's what I love about paper. The bindery and the Hungarian police have never met each other, and they're telling us exactly the same thing.
+070. DECLAN: That's what I love about paper. The bindery and the Hungarian police have never met each other, and they're telling us the same thing.
     데클런: 그래서 제가 종이를 좋아해요. 제본소랑 헝가리 경찰은 서로 만난 적도 없는데, 우리한테 똑같은 얘기를 하고 있잖아요.
 
 071. NAGL: Then let me say it plainly. A student who never existed went missing on my mountain.
@@ -262,8 +262,8 @@
 083. NAGL: Good. Now listen, both of you, because I'm going to be careful. I have one student who never existed, and he is missing. And I have one student who was rescued, who very much existed, and who went home.
     나글: 잘됐네요. 이제 두 분 다 잘 들으세요. 신중하게 말할 테니까요. 저한텐 존재한 적 없는 학생이 하나 있고, 그 학생은 실종됐어요. 그리고 구조된 학생이 하나 있는데, 그 학생은 분명히 존재했고, 집으로 돌아갔어요.
 
-084. DECLAN: Yes, Inspector. That's exactly what the file says.
-    데클런: 네, 경감님. 파일에 딱 그렇게 적혀 있죠.
+084. DECLAN: Yes, Inspector. That's what the file says.
+    데클런: 네, 경감님. 파일에 그렇게 적혀 있죠.
 
 085. NAGL: The file says what one tired gendarme wrote in a hard winter. I don't know yet what it means, and I won't guess in front of two Americans with notebooks.
     나글: 파일엔 지친 헌병 한 명이 혹독한 겨울에 쓴 내용이 적혀 있을 뿐이에요. 그게 무슨 뜻인지 아직 모르겠고, 수첩 든 미국인 두 명 앞에서 짐작하지도 않을 거예요.

@@ -164,7 +164,7 @@
 050. ROSE: He said he played one game with a man in Ohio that took almost three years. The man died before it was finished.
     로즈: 아저씨가 오하이오에 사는 어떤 사람이랑 거의 3년 걸린 대국을 뒀대. 그 사람은 대국이 끝나기 전에 죽었고.
 
-051. DECLAN: That's the saddest chess story I've ever heard, and it's exactly the kind of story Howard loves to tell a nine-year-old.
+051. DECLAN: That's the saddest chess story I've ever heard, and it's just the kind of story Howard loves to tell a nine-year-old.
     데클런: 아빠가 들어 본 체스 얘기 중에 제일 슬프다. 그리고 딱 하워드가 아홉 살짜리한테 즐겨 할 얘기고.
 
 052. ROSE: But don't you see it? That's exactly what he's doing now. He mailed you a move in September, and he's sitting in that jail waiting for you to answer.
@@ -278,7 +278,7 @@
 088. ROSE: So he didn't know the codes. Then how did he put the right new code on a fake memo?
     로즈: 그럼 아저씨는 코드를 몰랐다는 거네. 그런데 어떻게 가짜 메모에 맞는 새 코드를 넣었어?
 
-089. DECLAN: That's exactly the question I couldn't answer last summer. Somebody had to show him where the box was, which number went in it, and how the whole thing should look.
+089. DECLAN: That's the question I couldn't answer last summer. Somebody had to show him where the box was, which number went in it, and how the whole thing should look.
     데클런: 그게 바로 아빠가 작년 여름에 답 못 한 질문이야. 누군가 그 칸이 어디 있는지, 거기 무슨 숫자가 들어가는지, 전체가 어떻게 보여야 하는지 알려 줬어야 해.
 
 090. ROSE: So somebody taught him, like a teacher.

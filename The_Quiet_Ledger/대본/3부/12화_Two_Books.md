@@ -14,8 +14,8 @@
 
 ## 대본
 
-001. TESS: You look like you slept in your car last night, Walsh.
-    테스: 어젯밤에 차에서 잔 사람 같네요, 월시.
+001. TESS: Did you sleep in your car last night, Walsh? Because you look like it.
+    테스: 어젯밤에 차에서 잤어요, 월시? 딱 그래 보이는데.
 
 002. DECLAN: I did sleep in my car, on level four of the garage, and the security guard knows me by name now.
     데클런: 진짜 차에서 잤어. 주차 타워 4층에서. 이제 경비원이 내 이름도 알아.
@@ -23,7 +23,7 @@
 003. TESS: Here's a Dunkin'. I drove past three Starbucks to get it, so don't complain about the temperature.
     테스: 여기 던킨이요. 스타벅스 세 군데 지나쳐서 사 온 거니까 온도 갖고 불평하지 마요.
 
-004. DECLAN: You're a good person, Tess Ochoa, and although you're a strange one, you're still a good one.
+004. DECLAN: You're a good person, Tess Ochoa. A strange one, but a good one.
     데클런: 당신 좋은 사람이야, 테스 오초아. 좀 이상하긴 해도 좋은 사람.
 
 005. TESS: Mostly I'm a tired person. So what did the nurse tell you?
@@ -74,7 +74,7 @@
 020. DECLAN: Okay, and what's the second thing you wanted to tell me?
     데클런: 알았어. 그럼 두 번째로 하려던 말은 뭐야?
 
-021. TESS: Don't lead the witness. If you ask her, "Did Howard do this?", her brain will try to give you what you want, because people coming out of sedation are like that, so let her talk first.
+021. TESS: Don't lead the witness. If you ask her, "Did Howard do this?", her brain will try to give you what you want. People coming out of sedation are like that, so let her talk first.
     테스: 증인을 유도하지 마요. "하워드가 이랬어?"라고 물으면 그 사람 머리가 당신이 원하는 답을 주려고 할 거예요. 진정제에서 깨는 사람들은 원래 그래요. 그러니까 먼저 말하게 둬요.
 
 022. DECLAN: She's not a witness, Tess. She's my friend, and she almost died.
@@ -83,7 +83,7 @@
 023. TESS: In my world she's both, and the second one is exactly why the first one matters.
     테스: 내 세계에선 둘 다예요. 그리고 두 번째 때문에 첫 번째가 중요한 거고요.
 
-024. DENISE: Mr. Walsh, she's awake right now. You get ten minutes, and if her numbers drop, you're out, so please don't argue with me about it.
+024. DENISE: Mister Walsh, she's awake right now. You get ten minutes, and if her numbers drop, you're out, so please don't argue with me about it.
     데니스: 월시 씨, 지금 깨어 있어요. 10분이고요, 수치 떨어지면 바로 나가셔야 해요. 그러니까 저랑 싸우지 마세요.
 
 025. DECLAN: I won't argue, I promise, because I was raised by a Dorchester mother.
@@ -191,7 +191,7 @@
 059. SAMIRA: No.
     사미라: 아니요.
 
-060. DECLAN: Take your time, Samira, because there's no rush, so think about it first.
+060. DECLAN: Take your time, Samira. There's no rush, so think about it first.
     데클런: 천천히 해, 사미라. 급한 거 없으니까 먼저 생각해 봐.
 
 061. SAMIRA: I don't need to think. I spent years in that shop, and every operation crosses my desk — so I'd know the name.
@@ -203,7 +203,7 @@
 063. SAMIRA: Who was it that — said TALLOW to you?
     사미라: 누가 선배한테 — TALLOW라고 했어요?
 
-064. DECLAN: Howard did, on Roosevelt Island. He told me Reed was his double agent, Blue Ridge was the operation's money pipe, and everything was approved, and he even gave me a signed memo.
+064. DECLAN: Howard did, on Roosevelt Island. He told me Reed was his double agent, Blue Ridge was the operation's money pipe, and everything was approved. He even gave me a signed memo.
     데클런: 하워드가. 루스벨트 섬에서. 리드는 자기가 운영하는 이중 스파이고, 블루리지는 작전 자금 통로고, 전부 승인된 거라고 했어. 서명된 메모까지 줬고.
 
 065. SAMIRA: And the memo — is fake.
@@ -227,7 +227,7 @@
 071. SAMIRA: When I made branch chief — he gave me a book.
     사미라: 제가 과장이 됐을 때 — 그 사람이 책을 줬어요.
 
-072. DECLAN: I didn't know that, because he never told me he gave you anything.
+072. DECLAN: I didn't know that. He never told me he gave you anything.
     데클런: 그건 몰랐네. 너한테 뭘 줬다는 얘긴 한 번도 안 했거든.
 
 073. SAMIRA: Inside, he wrote, "For Samira, who listens better than she talks."
@@ -254,7 +254,7 @@
 080. DECLAN: And what do you think it means now?
     데클런: 그럼 지금은 무슨 뜻이라고 생각해?
 
-081. SAMIRA: Now I'm an accountant's student — so I know "books" means ledgers.
+081. SAMIRA: Now I've learned from an accountant — so I know "books" means ledgers.
     사미라: 지금은 저도 회계사한테 배운 사람이잖아요 — 그러니까 '북스'가 장부라는 거 알아요.
 
 082. DECLAN: Two ledgers, then, with one that the Agency can see and one that it can't.
@@ -299,7 +299,7 @@
 095. SAMIRA: Maybe it was a joke — and maybe it wasn't.
     사미라: 농담이었을지도 몰라요 — 아닐지도 모르고요.
 
-096. DENISE: Mr. Walsh, her heart rate's going up, so it's time to wrap it up.
+096. DENISE: Mister Walsh, her heart rate's going up, so it's time to wrap it up.
     데니스: 월시 씨, 심박수가 올라가고 있어요. 이제 마무리하세요.
 
 097. DECLAN: Could I please have just one more minute with her?
@@ -323,13 +323,13 @@
 103. SAMIRA: You're a — terrible liar, Declan.
     사미라: 선배는 — 거짓말 진짜 못 해요.
 
-104. DECLAN: That's the nicest thing anybody's said to me all month.
-    데클런: 이번 달에 들은 말 중에 제일 고마운 말이네.
+104. DECLAN: Coming from you, I'll take that as a compliment.
+    데클런: 너한테 그런 말 들으면 칭찬으로 받을게.
 
 105. TESS: Okay, you've been sitting in this car for five minutes with your hands on the wheel, and we're not moving, so talk to me.
     테스: 자, 이 차에서 핸들 잡고 5분째 앉아만 있잖아요. 차는 안 움직이고. 그러니까 말해 봐요.
 
-106. DECLAN: She never heard of TALLOW, even after all those years in that shop. It's not just a fake memo, Tess, because it's a fake operation.
+106. DECLAN: She never heard of TALLOW, even after all those years in that shop. It's not just a fake memo, Tess. It's a fake operation.
     데클런: 사미라는 TALLOW를 들어 본 적이 없대. 그 부서에 그렇게 오래 있었는데도. 메모만 가짜인 게 아니야, 테스. 작전 자체가 가짜야.
 
 107. TESS: That helps, and it actually helps a lot. What else did she tell you in there?
@@ -344,7 +344,7 @@
 110. DECLAN: When you do things you shouldn't with people who are more dangerous than you, you keep a record of the dates, names, and amounts, showing who paid and who got paid, and then you hide it.
     데클런: 하면 안 되는 일을 자기보다 더 위험한 사람들이랑 할 때는, 날짜랑 이름이랑 금액, 누가 줬고 누가 받았는지 기록을 남겨. 그리고 그걸 숨기는 거야.
 
-111. TESS: Why would anybody write down their own crimes, when that's the opposite of smart?
+111. TESS: Why would anybody write down their own crimes? That's the opposite of smart.
     테스: 왜 자기 범죄를 받아 적어요? 그건 똑똑한 거랑 정반대잖아요.
 
 112. DECLAN: Because the people you work with might decide that you're a problem, the way Samira was a problem and Andre was too, and the record is how you stay alive.
@@ -353,8 +353,8 @@
 113. TESS: So it's a dead man's switch, which means that if I die, the book comes out, and everybody goes down with me.
     테스: 그러니까 데드맨 스위치네요. 내가 죽으면 장부가 나오고, 다 같이 망하는 거.
 
-114. DECLAN: Exactly, and nobody would ever dare to touch you, as long as they believed the book was real.
-    데클런: 바로 그거야. 그리고 그 장부가 진짜라고 믿는 한, 아무도 감히 널 못 건드려.
+114. DECLAN: Right. Nobody would ever dare to touch you, as long as they believed the book was real.
+    데클런: 맞아. 그 장부가 진짜라고 믿는 한, 아무도 감히 널 못 건드려.
 
 115. TESS: And you think Howard has a book like that hidden somewhere.
     테스: 그리고 하워드가 그런 장부를 어딘가 숨겨 두고 있다고 생각하는 거고요.
@@ -374,8 +374,8 @@
 120. DECLAN: Maybe, or it's somewhere nobody would ever think to look, because it's sitting right out in the open. Howard always liked hiding things in plain sight.
     데클런: 그럴 수도. 아니면 아무도 찾아볼 생각을 안 하는 곳일 거야. 눈앞에 버젓이 놓여 있으니까. 하워드는 항상 대놓고 숨기는 걸 좋아했어.
 
-121. TESS: And what was all that about the fish that you two were talking about?
-    테스: 그럼 둘이 얘기하던 물고기 얘긴 다 뭐였어요?
+121. TESS: And what was all that about the fish? I could see your face through the glass.
+    테스: 그럼 물고기 얘긴 다 뭐였어요? 유리 너머로 당신 얼굴 다 보였어요.
 
 122. DECLAN: I don't know yet, but a man who measures every trout to the quarter inch is a man who likes exact numbers, so I'm writing it on the right side.
     데클런: 아직 몰라. 근데 송어를 전부 4분의 1인치까지 재는 사람은 정확한 숫자를 좋아하는 사람이야. 그러니까 오른쪽에 적어 둘게.

@@ -77,8 +77,8 @@
 021. MARCY: She's been dressed since seven, and she told the breakfast room she had an appointment. She said it the way other people say they're going to the courthouse.
     마시: 7시부터 옷 차려입고 계세요. 식당에서 약속이 있다고 하시더라고요. 다른 사람들이 법원 간다고 말하는 투로요.
 
-022. DECLAN: That's about right, in a way she'd understand better than I do.
-    데클런: 어떤 면에선 맞는 말이에요. 나보다 그분이 더 잘 아실 거고요.
+022. DECLAN: That's about right. She's been waiting for this day longer than any of us.
+    데클런: 딱 맞는 말이네요. 그분은 우리 누구보다 오래 이날을 기다리셨으니까.
 
 023. MARCY: The gentleman in the hallway needs your IDs again, and he'll write down your names and the time, same as before.
     마시: 복도에 계신 분이 신분증 다시 보자고 하실 거예요. 전처럼 이름과 시간을 적으실 거고요.
@@ -188,7 +188,7 @@
 058. JOAN: Forty years in a cafeteria, and I never once got a needle out of a child without telling him the truth first.
     조앤: 급식실에서 40년 일했는데, 아이한테 사실대로 말 안 하고 바늘을 뽑아낸 적은 한 번도 없어요.
 
-059. TOLLEFSON: Thank you, ma'am. I'm sealing it now, writing your name, the date, the time, and my own initials, and nobody opens this until the laboratory does.
+059. TOLLEFSON: Thank you, ma'am. I'm sealing it now and writing your name, the date, the time, and my initials. Nobody opens this until the laboratory does.
     톨레프슨: 고맙습니다, 선생님. 지금 봉인하고 있어요. 성함, 날짜, 시간, 그리고 제 이니셜을 적어요. 연구소가 열기 전까진 아무도 못 엽니다.
 
 060. LORNA: I'd like the receipt copy before you leave the building, and I'd like it signed by you and not by a stamp.
@@ -260,8 +260,8 @@
 082. LENA: Thank you for driving over, Mister Voss. We know this is a strange thing to be asked on a Thursday.
     레나: 와 주셔서 고맙습니다, 보스 씨. 목요일에 받기엔 이상한 부탁인 거 알아요.
 
-083. GARY: Call me Gary. Thirty-four years on a mail route in Manitowoc.
-    게리: 게리라고 하세요. 매니토웍에서 34년 우편 배달했어요.
+083. GARY: Call me Gary. Everybody on my route in Manitowoc always did.
+    게리: 게리라고 하세요. 매니토웍 배달 구역 사람들은 다 그렇게 불렀어요.
 
 084. DECLAN: What does a letter carrier learn in thirty-four years that the rest of us don't?
     데클런: 우체부가 34년 동안 배우는 걸 우리는 뭘 모를까요?
@@ -326,8 +326,8 @@
 104. GARY: Thirty-four years of dogs and sleet, and this is the strangest delivery I've ever made.
     게리: 34년 동안 개랑 진눈깨비를 겪었는데, 이게 제일 이상한 배달이네요.
 
-105. NADIA: Can everyone see me? I'm Nadia Ferreira, and I analyze DNA at the laboratory in Virginia, and I've been doing it for nineteen years.
-    나디아: 다들 보이세요? 나디아 페헤이라예요. 버지니아 연구소에서 DNA를 분석하고, 19년째 하고 있습니다.
+105. NADIA: Can everyone see me? I'm Nadia Ferreira, and I've been analyzing DNA at the laboratory in Virginia for nineteen years.
+    나디아: 다들 보이세요? 나디아 페헤이라예요. 버지니아 연구소에서 19년째 DNA를 분석하고 있습니다.
 
 106. JOAN: There's a child's drawing on the wall behind you, and the sun in it is purple.
     조앤: 뒤에 벽에 아이 그림이 붙어 있네요. 해가 보라색이에요.
@@ -368,11 +368,11 @@
 118. LORNA: Not from this room, and not from me. If anybody ever asks you, the answer is that you have a lawyer and her name is Lorna Pike.
     로나: 이 방에서는 안 나가요. 저한테서도요. 누가 물으면, 변호사가 있고 이름은 로나 파이크라고 대답하세요.
 
-119. TESS: Good afternoon, everybody. I'm Tess Ochoa, and someday I answer for all of this.
+119. TESS: Good afternoon, everybody. I'm Tess Ochoa, and someday I'm the one who answers for all of this.
     테스: 안녕하세요, 여러분. 테스 오초아입니다. 언젠가 이 모든 걸 책임질 사람이죠.
 
-120. JOAN: You send these two to my door. You have a kind voice for an officer.
-    조앤: 이 둘을 우리 집 문 앞에 보내는 사람이군요. 공무원치고 목소리가 상냥하네요.
+120. JOAN: So you're the one who sends these two to my door. You have a kind voice for somebody who gives orders.
+    조앤: 이 둘을 우리 집 문 앞에 보내는 사람이 당신이군요. 명령하는 사람치고 목소리가 상냥하네요.
 
 121. TESS: I give about four orders a day, Missus Lane, and three of them are about paperwork. Thank you for today, and I mean that in the way you'd want it meant.
     테스: 하루에 명령을 네 개쯤 내려요, 레인 선생님. 그중 셋은 서류 얘기고요. 오늘 고맙습니다. 선생님이 받아들이셨으면 하는 뜻 그대로요.
@@ -392,8 +392,8 @@
 126. NADIA: The man whose DNA is on that item cannot be your son. In my work we call that an exclusion, and it is not a close call.
     나디아: 그 물건에 DNA를 남긴 남자는 선생님의 아들일 수 없습니다. 제 일에서는 그걸 '배제'라고 부르고, 이건 아슬아슬한 결과가 아닙니다.
 
-127. JOAN: Thirty-three years, and a stranger in Virginia says it in nineteen words.
-    조앤: 33년 만에, 버지니아에 있는 모르는 사람이 열아홉 단어로 말해 주네요.
+127. JOAN: Thirty-three years, and a stranger in Virginia says it in one sentence.
+    조앤: 33년 만에, 버지니아에 있는 모르는 사람이 한 문장으로 말해 주네요.
 
 128. NADIA: Your nephew's sample did what we hoped. He sits on the same mother's line as you, which tells me our work hangs together and gives this case a reference that doesn't depend on any one person.
     나디아: 조카분 표본은 저희가 바라던 역할을 했습니다. 선생님과 같은 외가 계통에 있고, 그건 저희 작업이 앞뒤가 맞는다는 뜻이자 이 사건에 한 사람에게 기대지 않는 기준이 생겼다는 뜻이에요.

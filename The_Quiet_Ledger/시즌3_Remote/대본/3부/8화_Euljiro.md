@@ -77,7 +77,7 @@
 021. OWNER: You are American, so can you eat spicy?
     사장님: 미국 사람이지? 매운 거 먹을 줄 알아?
 
-022. DECLAN: Only a little, ma'am, because my mother thinks black pepper is dangerous, so I'm still in training.
+022. DECLAN: Only a little, ma'am. My mother thinks black pepper is dangerous, so I'm still in training.
     데클런: 조금만요, 사장님. 우리 엄마는 후추도 위험하다고 생각하셔서, 난 아직 훈련 중이에요.
 
 023. PARK: I will order for everyone. Grilled mackerel, a rolled omelet, and boiled pork with kimchi, and the kimchi is not very spicy tonight.
@@ -86,8 +86,8 @@
 024. OWNER: Not spicy for him, but a little spicy for her, because she looks strong.
     사장님: 이 사람은 안 맵게, 이 아가씨는 조금 맵게. 강해 보이니까.
 
-025. LENA: She's right about both of us, Walsh. I like her already.
-    레나: 사장님 말씀이 우리 둘 다 맞아요, 월시. 벌써 좋아졌어요.
+025. LENA: She's right about both of us, Walsh. She sized us up in one look.
+    레나: 사장님 말씀이 우리 둘 다 맞아요, 월시. 한눈에 우리를 파악하셨네요.
 
 026. DECLAN: In every country, people can tell in one second that I'm the weak one.
     데클런: 어느 나라 사람이든 내가 약한 쪽이라는 걸 1초 만에 알아봐요.
@@ -182,7 +182,7 @@
 056. PARK: That is how every senior person in Korea feels at dinner, Mister Walsh, so welcome.
     박 경정: 한국 어르신들이 저녁 자리에서 다 그렇게 느끼십니다, 월시 씨. 환영합니다.
 
-057. LENA: It's not so different at home, because in Ukraine and in Russia we have a word for this kind of evening, zastolye.
+057. LENA: It's not so different at home. In Ukraine and in Russia, we have a word for this kind of evening: zastolye.
     레나: 우리 쪽도 아주 다르지 않아요. 우크라이나랑 러시아엔 이런 저녁을 부르는 말이 있거든요. 자스톨리예.
 
 058. PARK: What does zastolye mean, exactly?
@@ -233,7 +233,7 @@
 073. LENA: She already answered you, which is fast for six in the morning.
     레나: 벌써 답장 왔네요. 아침 6시치곤 빠르네.
 
-074. DECLAN: She wrote, "Dad, seriously, it's looking at you," and then she sent me a picture of her cereal, so I think we're even, and I'm keeping both pictures.
+074. DECLAN: She wrote, "Dad, seriously, it's looking at you," and then she sent me a picture of her cereal. I think we're even, and I'm keeping both pictures.
     데클런: "아빠, 진심이야? 생선이 아빠 보고 있잖아." 그러고는 자기 시리얼 사진을 보냈어요. 비긴 것 같아요. 사진 둘 다 간직할 거예요.
 
 075. PARK: That is a good daughter. She answers her father, and she answers with evidence.
@@ -287,8 +287,8 @@
 091. PARK: That is a joke, but your face says there is a story behind it.
     박 경정: 농담인데, 얼굴을 보니 뒤에 이야기가 있네요.
 
-092. DECLAN: There's a bar on Adams Street in Dorchester called Mulvey's. My father drank there every Friday for thirty years, and Eddie behind the bar kept a tab book, exactly like this one.
-    데클런: 도체스터 애덤스 스트리트에 멀비스라는 술집이 있어요. 우리 아버지가 30년 동안 금요일마다 거기서 마셨는데, 바 안쪽의 에디가 외상 장부를 썼어요. 딱 이런 거.
+092. DECLAN: There's a bar on Adams Street in Dorchester called Mulvey's. My father drank there every Friday for thirty years, and Eddie behind the bar kept a tab book just like this one.
+    데클런: 도체스터 애덤스 스트리트에 멀비스라는 술집이 있어요. 우리 아버지가 30년 동안 금요일마다 거기서 마셨는데, 바 안쪽의 에디가 외상 장부를 썼어요. 이거랑 똑같은 거.
 
 093. LENA: Your father ran a tab? From what you've told me, he didn't trust anything he couldn't pay for in cash.
     레나: 아버님이 외상을 하셨어요? 들은 걸로는 현금으로 못 내는 건 안 믿으셨다던데.

@@ -202,7 +202,7 @@
 063. DECLAN: That's the only thing I know how to bring, Congresswoman. I'm an accountant, so I don't do stories very well.
     데클런: 그게 내가 가져올 줄 아는 유일한 거예요, 의원님. 회계사라서 이야기는 잘 못해요.
 
-064. OKONKWO: You just did one for forty minutes, Mister Walsh, and it was very good. That's exactly what worries me.
+064. OKONKWO: You just did one for forty minutes, Mister Walsh, and it was very good. That's what worries me.
     오콩코: 방금 40분 동안 하셨잖아요, 월시 씨. 아주 잘하셨고요. 바로 그게 걱정이에요.
 
 065. LENA: Is it the vote next week, Congresswoman? You look far away now.
@@ -256,8 +256,8 @@
 081. TESS: That's my phone, and it's the Congresswoman. Owen, mute the television, please.
     테스: 내 전화야. 의원님이셔. 오언, TV 소리 좀 꺼 줘.
 
-082. OKONKWO: Agent Ochoa, I'm calling from my car, so I'll be short.
-    오콩코: 오초아 요원, 차에서 거는 거라 짧게 할게요.
+082. OKONKWO: Agent Ochoa, I'm calling from my car, so I'll be short. I assume you're watching the news.
+    오콩코: 오초아 요원, 차에서 거는 거라 짧게 할게요. 뉴스 보고 계시죠?
 
 083. TESS: We are, ma'am. You're on speaker, and it's only the team in a closed room.
     테스: 보고 있습니다, 의원님. 스피커로 켜 놨고, 닫힌 방에 팀만 있습니다.
@@ -289,8 +289,8 @@
 092. TESS: Good morning, everybody, and happy new year. Owen, the door, then the blinds, then your phone in the drawer.
     테스: 다들 좋은 아침, 새해 복 많이 받아. 오언, 문, 그다음 블라인드, 그다음 휴대폰은 서랍에.
 
-093. OWEN: The door's closed, the blinds are down, and my phone is in the drawer next to Lena's. It's exactly eight in the morning.
-    오언: 문 닫았고, 블라인드 내렸고, 휴대폰은 레나 거 옆 서랍에 있어요. 딱 아침 8시예요.
+093. OWEN: The door's closed, the blinds are down, and my phone is in the drawer next to Lena's. It's eight o'clock on the dot.
+    오언: 문 닫았고, 블라인드 내렸고, 휴대폰은 레나 거 옆 서랍에 있어요. 8시 정각이에요.
 
 094. LENA: Two meetings at eight in the morning. My grandmother would be proud of us.
     레나: 아침 8시 회의가 두 번이네요. 우리 할머니가 자랑스러워하시겠어요.
@@ -352,8 +352,8 @@
 113. LENA: Fingerprints don't change, Tess. A child's fingers get bigger, but the pattern stays the same for the rest of his life.
     레나: 지문은 안 변해요, 테스. 아이 손가락은 커지지만, 무늬는 평생 그대로예요.
 
-114. TESS: We don't know if he was in the gym that week. We don't know if there was a card, or if anybody kept it for forty-six years.
-    테스: 그 주에 그 애가 체육관에 있었는지 몰라. 카드가 있었는지도, 누가 그걸 46년 동안 갖고 있었는지도 모르고.
+114. TESS: We don't know if he was in the gym that week. We don't know if there was a card, or if anybody kept it for forty-seven years.
+    테스: 그 주에 그 애가 체육관에 있었는지 몰라. 카드가 있었는지도, 누가 그걸 47년 동안 갖고 있었는지도 모르고.
 
 115. DECLAN: A woman who bought the same cheddar every Friday for forty years doesn't throw out a card with her son's fingers on it, Tess.
     데클런: 40년 동안 금요일마다 같은 체다를 산 사람은 아들 손가락이 찍힌 카드를 안 버려요, 테스.

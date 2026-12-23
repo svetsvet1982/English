@@ -26,7 +26,7 @@
 004. DECLAN: And neither of us asks about my mother's roof.
     데클런: 그리고 우리 둘 다 우리 엄마 지붕 얘긴 안 묻고.
 
-005. TESS: Nobody mentions family, because that's the first door Viktor will try to open. He's very polite about it, which makes it worse, so if he opens it, you let me close it.
+005. TESS: Nobody mentions family, because that's the first door Viktor will try to open. He's very polite about it, which makes it worse. If he opens it, you let me close it.
     테스: 가족 얘긴 아무도 안 꺼내. 빅토르가 제일 먼저 열려고 할 문이 그거니까. 그것도 아주 예의 바르게 열 거라서 더 나빠. 그 사람이 열면, 닫는 건 나한테 맡겨.
 
 006. DECLAN: Deal. How do you know this street so well? We've been here two days, and you're already giving directions.
@@ -41,7 +41,7 @@
 009. TESS: There's the café. Fisk says it opened before anyone in Dorchester owned a coffee machine.
     테스: 저기 카페다. 피스크 말로는 도체스터에서 누가 커피 머신을 갖기도 전에 문을 연 데래.
 
-010. DECLAN: It's got marble tables, red seats and waiters in black jackets. I'm wearing my only tie and I still feel underdressed, and even the sugar bowl looks like it went to law school.
+010. DECLAN: It's got marble tables, red seats and waiters in black jackets. I'm wearing my only tie and I still feel underdressed. Even the sugar bowl looks like it went to law school.
     데클런: 대리석 테이블에 빨간 의자에 검은 재킷 입은 웨이터들이네. 하나뿐인 넥타이를 맸는데도 허술하게 입고 온 기분이야. 설탕 그릇까지 로스쿨 나온 것 같아.
 
 011. WAITER: Good afternoon. You are the guests of Frau Doktor Lechner, I think. Please follow me to the back room.
@@ -83,8 +83,8 @@
 023. DECLAN: A free man who can't leave Europe. That's a big cage, but it's still a cage.
     데클런: 유럽을 못 벗어나는 자유인이요. 큰 우리긴 한데, 그래도 우리죠.
 
-024. VIKTOR: It is a very comfortable cage, Herr Walsh, with excellent cake. Good afternoon, and please do not stand up, because Anna tells me you have only been here ten minutes.
-    빅토르: 아주 편안한 우리입니다, 월시 씨. 케이크도 훌륭하고요. 안녕하십니까. 일어나지 마십시오. 아나 말로는 오신 지 10분밖에 안 됐다더군요.
+024. VIKTOR: It is a very comfortable cage, Herr Walsh, with excellent cake. Good afternoon, and please do not stand up, because you have only just sat down.
+    빅토르: 아주 편안한 우리입니다, 월시 씨. 케이크도 훌륭하고요. 안녕하십니까. 일어나지 마십시오. 방금 앉으셨잖습니까.
 
 025. DECLAN: I wasn't going to. Hello, Viktor. You look healthy for a man who can't go anywhere.
     데클런: 안 일어날 생각이었어요. 안녕하세요, 빅토르. 아무 데도 못 가는 사람치고 건강해 보이네요.
@@ -236,8 +236,8 @@
 074. DECLAN: He got them dirty. He just wore very nice gloves.
     데클런: 묻혔어요. 아주 좋은 장갑을 꼈을 뿐이지.
 
-075. VIKTOR: That is better than mine. Now I will give you two small things, and then Anna will stop me, because that is her job and she is very good at it.
-    빅토르: 제 표현보다 낫군요. 이제 작은 것 두 가지를 드리겠습니다. 그다음엔 아나가 저를 말리겠죠. 그게 아나의 일이고, 아나는 그 일을 아주 잘하니까요.
+075. VIKTOR: That is a better description than mine. Now I will give you two small things, and then Anna will stop me, because that is her job and she is very good at it.
+    빅토르: 제 설명보다 낫군요. 이제 작은 것 두 가지를 드리겠습니다. 그다음엔 아나가 저를 말리겠죠. 그게 아나의 일이고, 아나는 그 일을 아주 잘하니까요.
 
 076. LECHNER: I would like to stop you now, Viktor.
     레흐너: 지금 말리고 싶은데요, 빅토르.

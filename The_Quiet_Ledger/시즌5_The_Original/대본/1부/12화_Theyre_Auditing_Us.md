@@ -161,7 +161,7 @@
 049. DECLAN: And what did you tell them, Samira?
     데클런: 그래서 뭐라고 했어요, 사미라?
 
-050. SAMIRA: I said Grace doesn't talk about anybody. She's the only person in the building who never gossips, and that's exactly why they're nervous.
+050. SAMIRA: I said Grace doesn't talk about anybody. She's the only person in the building who never gossips, and that's why they're nervous.
     사미라: 그레이스는 누구 얘기도 안 한다고 했어요. 그 건물에서 뒷말을 한 번도 안 하는 유일한 사람이라고요. 바로 그래서 그쪽이 불안해하는 거고요.
 
 051. DECLAN: That's a good answer. I'd like that on my gravestone, except the opposite.

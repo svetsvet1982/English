@@ -14,7 +14,7 @@
 
 ## 대본
 
-001. BARTENDER: Look who finally came back. You haven't been in here for a year, and you look like a man who just got fired.
+001. BARTENDER: Look who finally came back. You haven't been in here for a year, and you've got the face of a guy who just got fired.
     바텐더: 이게 누구야, 드디어 왔네. 1년 동안 코빼기도 안 비치더니, 얼굴이 꼭 방금 잘린 사람 같아요.
 
 002. DECLAN: I'm not fired, I'm on leave, which is like being fired with a paycheck.
@@ -152,8 +152,8 @@
 046. NINA: So people will say you leaked it.
     니나: 그러니까 사람들이 당신이 흘렸다고 할 거라는 거네요.
 
-047. DECLAN: I don't think it, I know it. Hensley will be on cable within an hour, saying the suspended Pruitt guy took his revenge through a reporter, and nobody will ever believe me again.
-    데클런: 생각하는 게 아니라 알아. 한 시간도 안 돼서 헨슬리가 케이블에 나와 정직당한 프루잇 쪽 놈이 기자를 통해 복수했다고 떠들 거고, 그럼 아무도 다시는 내 말을 안 믿어.
+047. DECLAN: They won't just say it, they'll shout it. Hensley will be on cable within an hour, saying the suspended Pruitt guy took his revenge through a reporter, and nobody will ever believe me again.
+    데클런: 말만 하는 게 아니라 떠들어 댈 거야. 한 시간도 안 돼서 헨슬리가 케이블에 나와 정직당한 프루잇 쪽 놈이 기자를 통해 복수했다고 떠들 거고, 그럼 아무도 다시는 내 말을 안 믿어.
 
 048. NINA: That's not fair, because you didn't give me anything. I can say so in the story, in the first paragraph.
     니나: 그건 불공평해요. 당신은 나한테 아무것도 안 줬잖아요. 그걸 기사에 쓸 수 있어요. 첫 문단에요.
@@ -170,8 +170,8 @@
 052. NINA: Because the manager would put the missing money back the night before.
     니나: 점장이 전날 밤에 빈 돈을 채워 놓을 테니까요.
 
-053. DECLAN: Exactly, and the count would look perfect, and everybody would go home happy. A surprise cash count is the only kind that tells you the truth.
-    데클런: 바로 그거야. 그럼 숫자는 완벽해 보이고 다들 기분 좋게 퇴근하지. 불시 현금 실사만이 진실을 알려 줘.
+053. DECLAN: Right, so the count would look perfect and everybody would go home happy. A surprise cash count is the only kind that tells you the truth.
+    데클런: 맞아. 그럼 숫자는 완벽해 보이고 다들 기분 좋게 퇴근하지. 불시 현금 실사만이 진실을 알려 줘.
 
 054. NINA: So my story is an announced cash count. You're saying everybody I write about gets a warning and a week to clean up.
     니나: 그러니까 내 기사가 예고된 현금 실사라는 거네요. 내가 쓰는 사람들이 다 경고를 받고 일주일 동안 청소할 시간을 번다는 거고요.
@@ -185,7 +185,7 @@
 057. DECLAN: I can't answer that, and I'm not trying to be mysterious. If I could tell you, I'd draw it for you on a napkin right now.
     데클런: 그건 대답 못 해. 일부러 신비한 척하는 거 아니야. 말할 수만 있으면 지금 당장 냅킨에 그려 줬을 거야.
 
-058. NINA: You know what this feels like? It's exactly like last year, except now I'm sitting on your side of the table, and I hate the view.
+058. NINA: You know what this feels like? It's just like last year, except now I'm sitting on your side of the table, and I hate the view.
     니나: 이게 무슨 기분인지 알아? 딱 작년이랑 똑같아. 이번엔 내가 당신 자리에 앉아 있다는 것만 빼고. 여기서 보는 풍경, 진짜 싫다.
 
 059. DECLAN: I didn't love that view either. You kept saying, "Give me something I can print," and I kept giving you napkins.
@@ -338,8 +338,8 @@
 108. NINA: Last Thursday, Clearline's communications office emailed me. They asked for a meeting "before you publish anything inaccurate about the company."
     니나: 지난 목요일에 클리어라인 홍보실에서 메일이 왔어요. "회사에 대해 부정확한 내용을 게재하시기 전에" 만나자고요.
 
-109. DECLAN: Companies pay people to smell stories coming.
-    데클런: 회사들은 기사 냄새 맡으라고 사람을 쓰잖아.
+109. DECLAN: Companies pay people to smell stories coming, so that part's pretty normal.
+    데클런: 회사들은 기사 냄새 맡으라고 사람을 쓰잖아. 그 정도는 흔한 일이야.
 
 110. NINA: It isn't normal this time, because I never contacted Clearline. I hadn't called them, emailed them or asked them a single question.
     니나: 이번엔 흔한 일이 아니에요. 난 클리어라인에 연락한 적이 없거든요. 전화도, 메일도, 질문 하나도 안 했어요.

@@ -32,7 +32,7 @@
 006. OWEN: I've read it nine times since Friday night. It doesn't get longer.
     오언: 금요일 밤부터 아홉 번 읽었어요. 안 길어져요.
 
-007. TESS: That's what bothers me, Owen. It came in at six forty on Friday evening, after everybody had gone home, it's two sentences long, and it moves people across the country.
+007. TESS: That's what bothers me, Owen. It came in at six forty on Friday evening, after everybody had gone home. It's two sentences long, and it moves people across the country.
     테스: 그게 거슬리는 거야, 오언. 금요일 저녁 6시 40분, 다들 퇴근한 뒤에 왔어. 두 문장짜리인데, 사람들을 나라 반대편으로 옮겨.
 
 008. DECLAN: Read it out loud, Tess. Things sound different when somebody has to say them.
@@ -86,8 +86,8 @@
 024. DECLAN: That's how you hide a receipt, Grace. You don't burn it. You put it in a shoebox with forty-two other receipts and leave the box on the kitchen table.
     데클런: 영수증은 그렇게 숨기는 거예요, 그레이스. 태우지 않아요. 다른 영수증 마흔두 장이랑 신발 상자에 넣어서 부엌 식탁에 놔두는 거죠.
 
-025. GRACE: That's a reasonable description, and I don't enjoy that you made it.
-    그레이스: 합리적인 설명이네요. 월시 씨가 그걸 해냈다는 게 달갑진 않지만요.
+025. GRACE: That's an accurate description, and I don't enjoy hearing it from you.
+    그레이스: 정확한 설명이네요. 그 말을 월시 씨한테서 듣는 게 달갑진 않지만요.
 
 026. TESS: And they left me here. If they'd moved the agent in charge, somebody on the Hill would have called it what it is the same afternoon.
     테스: 그리고 나는 여기 남겼어. 담당 책임자를 옮겼으면 의회에서 누군가 그날 오후에 바로 그게 뭔지 불렀을 테니까.
@@ -137,8 +137,8 @@
 041. GRACE: "Federal security support to a city, at the request of state or local authorities, when unrest exceeds local capacity." There's nothing in here about investigators.
     그레이스: "소요가 지역의 대응 능력을 넘어설 때, 주 또는 지방 당국의 요청에 따라 도시에 연방 보안 지원을 한다." 여기엔 수사관 얘기가 하나도 없네요.
 
-042. DECLAN: And nobody asked, and there's no unrest, and the local capacity in Philadelphia is apparently counting parking spaces.
-    데클런: 그리고 아무도 요청 안 했고, 소요도 없고, 필라델피아의 지역 대응 능력은 보아하니 주차 공간을 세는 중이에요.
+042. DECLAN: Nobody asked, there's no unrest, and the local capacity in Philadelphia is apparently counting parking spaces.
+    데클런: 아무도 요청 안 했고, 소요도 없고, 필라델피아의 지역 대응 능력은 보아하니 주차 공간을 세는 중이에요.
 
 043. OWEN: They call it readiness staffing. It's in the cover email, not in the law.
     오언: 그걸 '대비 인력 배치'라고 불러요. 법이 아니라 첨부 이메일에 있는 말이에요.
@@ -338,8 +338,8 @@
 108. LENA: And today we got the invoice. Two sentences and a routing line.
     레나: 그리고 오늘 청구서를 받았네요. 문장 두 개랑 전달 경로 한 줄.
 
-109. DECLAN: And Tess's objection, and a lawyer at the elevator, and a congresswoman's letter in somebody's freezer. That's a thick folder for one Monday.
-    데클런: 그리고 테스의 이의서, 엘리베이터 앞의 변호사, 누군가의 냉동고에 든 의원 서한까지요. 월요일 하루치론 두꺼운 파일이에요.
+109. DECLAN: Plus Tess's objection, a lawyer at the elevator, and a congresswoman's letter in somebody's freezer. That's a thick folder for one Monday.
+    데클런: 거기다 테스의 이의서, 엘리베이터 앞의 변호사, 누군가의 냉동고에 든 의원 서한까지요. 월요일 하루치론 두꺼운 파일이에요.
 
 110. LENA: Declan, I need you to promise me something, and I need you not to make a joke about it.
     레나: 데클런, 약속해 줬으면 하는 게 있어요. 그리고 그걸로 농담하지 말아 줘요.
@@ -356,8 +356,8 @@
 114. LENA: In Vienna, you sat in a chair outside my door all night and pretended you were reading. Now I'm in Philadelphia, and I can't sit in a chair outside yours.
     레나: 빈에서 당신은 밤새 내 방문 밖 의자에 앉아 책 읽는 척했잖아요. 이제 난 필라델피아에 있어서 당신 문밖 의자에 앉을 수가 없어요.
 
-115. DECLAN: You can sit in a chair in Philadelphia and look at your phone. It's the same chair, Lena, only longer.
-    데클런: 필라델피아에서 의자에 앉아 전화기를 보면 돼요. 같은 의자예요, 레나. 좀 길 뿐이에요.
+115. DECLAN: You can sit in a chair in Philadelphia and look at your phone. It's the same chair, Lena, just farther away.
+    데클런: 필라델피아에서 의자에 앉아 전화기를 보면 돼요. 같은 의자예요, 레나. 좀 멀리 있을 뿐이에요.
 
 116. LENA: I've already started a list of what they give me, Declan. Left column, what they gave me to do. Right column, what I was doing before.
     레나: 그 사람들이 시키는 일로 벌써 목록 시작했어요, 데클런. 왼쪽 칸엔 그들이 시킨 일. 오른쪽 칸엔 그 전에 하던 일.

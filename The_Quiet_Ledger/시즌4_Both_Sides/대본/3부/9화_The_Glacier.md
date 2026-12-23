@@ -47,7 +47,7 @@
 011. LENA: Slow down, Declan. You walk up mountains like you're late for an audit.
     레나: 천천히 가요, 데클런. 산을 무슨 감사에 늦은 사람처럼 올라가네요.
 
-012. DECLAN: I'm carrying an apricot cake up a mountain, Lena, so this is careful.
+012. DECLAN: I'm carrying an apricot cake up a mountain, Lena. This is me being careful.
     데클런: 살구 케이크를 들고 산을 오르는 중이에요, 레나. 이게 조심하는 거예요.
 
 013. LENA: Nagl said there's nothing for us to do until Monday, and not to help.
@@ -68,14 +68,14 @@
 018. DECLAN: It's apricot. The bakery said nobody in Tyrol says no to apricot.
     데클런: 살구예요. 빵집에서 티롤에선 아무도 살구를 거절하지 않는댔어요.
 
-019. ALOIS: She is right. My wife made apricot cake every August for fifty-one years, so please sit down on the bench. It is old, but it holds.
+019. ALOIS: She is right. My wife made apricot cake every August for fifty-one years. Please, sit down on the bench. It is old, but it holds.
     알로이스: 맞는 말이에요. 우리 집사람이 51년 동안 8월마다 살구 케이크를 구웠어요. 벤치에 앉아요. 낡았지만 버텨요.
 
 020. LENA: Thank you for having us again, Herr Hechenberger.
     레나: 다시 맞아 주셔서 고마워요, 헤헨베르거 씨.
 
-021. ALOIS: Good, because yesterday was for the police and today is for the mountain. Look above the dark rocks there, and tell me what you see.
-    알로이스: 좋아요. 어제는 경찰의 날이었고 오늘은 산의 날이니까요. 저기 검은 바위들 위를 보고 뭐가 보이는지 말해 봐요.
+021. ALOIS: You are welcome here. Yesterday was for the police and today is for the mountain. Look above the dark rocks there, and tell me what you see.
+    알로이스: 잘 왔어요. 어제는 경찰의 날이었고 오늘은 산의 날이에요. 저기 검은 바위들 위를 보고 뭐가 보이는지 말해 봐요.
 
 022. DECLAN: I see the white part, and it looks close enough to walk to before lunch.
     데클런: 하얀 부분이 보여요. 점심 전에 걸어갈 수 있을 만큼 가까워 보이네요.
@@ -344,7 +344,7 @@
 110. LENA: She's stubborn like your father in the snow, Declan. Maybe that's why I like your mother so much.
     레나: 눈 오던 날의 당신 아버지처럼 고집 세죠, 데클런. 그래서 내가 당신 어머니를 그렇게 좋아하나 봐요.
 
-111. ALOIS: Now we eat the cake, because a cake is not for looking at, and it is not for the police. Give me the knife, since in this house the oldest man cuts.
+111. ALOIS: Now we eat the cake, because a cake is not for looking at, and it is not for the police. Give me the knife. In this house, the oldest man cuts.
     알로이스: 이제 케이크 먹어요. 케이크는 보라고 있는 것도, 경찰용도 아니에요. 칼 이리 줘요. 이 집에선 제일 나이 많은 남자가 자르니까.
 
 112. LENA: Declan, your phone is buzzing on the bench, right next to the cake.

@@ -131,8 +131,8 @@
 039. BONNIE: Then it goes in the coupon drawer, with everything important. My birth certificate is in there, under a coupon for detergent.
     보니: 그럼 쿠폰 서랍에 넣을게요. 중요한 건 다 거기 있어요. 내 출생증명서도 세제 쿠폰 밑에 있어요.
 
-040. LENA: That's exactly where a smart person hides a birth certificate. Nobody steals the detergent coupons.
-    레나: 똑똑한 사람이 출생증명서를 숨기는 바로 그 자리네요. 세제 쿠폰은 아무도 안 훔쳐요.
+040. LENA: That's where a smart person hides a birth certificate. Nobody steals the detergent coupons.
+    레나: 똑똑한 사람이 출생증명서를 숨기는 자리네요. 세제 쿠폰은 아무도 안 훔쳐요.
 
 041. BONNIE: All right, I've cried a little, and I've put it away. Now give me the other envelope, honey, the one that made you drive slow.
     보니: 됐어요, 조금 울었고, 넣어 뒀어요. 이제 다른 봉투 줘요. 당신을 천천히 운전하게 만든 거.
@@ -164,8 +164,8 @@
 050. BONNIE: And somebody in a kitchen fills each order.
     보니: 그리고 어딘가 주방에서 누가 주문을 하나씩 만들고요.
 
-051. LENA: That's exactly right. Near the end of the ledger, there are eighty-three orders in a row, all in the same week of October 2026.
-    레나: 정확해요. 장부 끝 무렵에 주문 83개가 연달아 있어요. 전부 2026년 10월의 같은 주예요.
+051. LENA: That's right. Near the end of the ledger, there are eighty-three orders in a row, all in the same week of October 2026.
+    레나: 맞아요. 장부 끝 무렵에 주문 83개가 연달아 있어요. 전부 2026년 10월의 같은 주예요.
 
 052. BONNIE: Eighty-three. That's the same number as my basement, honey.
     보니: 83개. 우리 지하실이랑 같은 숫자네요.
@@ -203,7 +203,7 @@
 063. DECLAN: What kind of trouble does a laptop give a woman in Erie?
     데클런: 노트북이 이리에 사는 아주머니를 어떻게 애먹여요?
 
-064. BONNIE: Thanksgiving of 2027, her light went red in the middle of my turkey. I wrote it down with the time, and I called the number, and nobody answered for four hours.
+064. BONNIE: Thanksgiving of 2027, her light went red in the middle of my turkey. I wrote it down with the time and called the number, and nobody answered for four hours.
     보니: 2027년 추수감사절에 칠면조 굽는 중에 그 애 빨간불이 들어왔어요. 시간까지 적어 놓고 그 번호로 전화했는데, 네 시간 동안 아무도 안 받았어요.
 
 065. LENA: The real Patrice Holloway is an intensive care nurse in Toledo.
@@ -296,7 +296,7 @@
 094. DECLAN: So what happened at the Lakeshore? Start wherever you want, Bonnie, like you're telling Dolly.
     데클런: 그래서 레이크쇼어에서 무슨 일이 있었어요? 아무 데서나 시작하세요, 보니. 돌리한테 얘기하듯이요.
 
-095. BONNIE: Teddy owned it for forty-two years, and he got old, and his kids live in North Carolina. They sold the lot to the car wash people in March of 2026.
+095. BONNIE: Teddy owned it for forty-two years. He got old, and his kids live in North Carolina. They sold the lot to the car wash people in March of 2026.
     보니: 테디가 42년 동안 했는데, 늙었고, 자식들은 노스캐롤라이나에 살아요. 2026년 3월에 그 땅을 세차장 사람들한테 팔았어요.
 
 096. LENA: When did they tell you, Bonnie? Did they give you any warning?
@@ -350,8 +350,8 @@
 112. LENA: Is that when the cats came? You said once that you don't like silence.
     레나: 고양이들이 그때 온 거예요? 조용한 거 싫다고 하셨잖아요.
 
-113. BONNIE: The next Monday, from the shelter on Peach Street. They were brothers, and the lady said nobody wanted the fat one, so I took him and his brother together.
-    보니: 그다음 월요일에요. 피치 스트리트 보호소에서요. 형제였는데, 거기 아주머니가 뚱뚱한 애는 아무도 안 데려간다고 해서 형이랑 같이 둘 다 데려왔어요.
+113. BONNIE: The next Monday, from the shelter on Peach Street. They were brothers, and the lady said nobody wanted the fat one, so I took them both.
+    보니: 그다음 월요일에요. 피치 스트리트 보호소에서요. 형제였는데, 거기 아주머니가 뚱뚱한 애는 아무도 안 데려간다고 해서 둘 다 데려왔어요.
 
 114. DECLAN: You told us in January they're named after what you love most.
     데클런: 1월에 제일 좋아하는 걸로 이름 지었다고 하셨잖아요.

@@ -32,7 +32,7 @@
 006. TESS: Walk me through it, Owen. Why eighteen months, and not two years?
     테스: 짚어 줘, 오언. 왜 2년이 아니라 18개월이야?
 
-007. OWEN: They worked at Civica for two years, that's true. But Civica only keeps the detailed logs for eighteen months, to save space, and anything older than that is just the times they logged in and out.
+007. OWEN: They worked at Civica for two years, that's true. But Civica only keeps detailed logs for eighteen months, to save space. Anything older than that is just the times they logged in and out.
     오언: 시비카에서 일한 건 2년 맞아요. 그런데 시비카는 저장 공간 때문에 상세 기록을 18개월만 보관해요. 그보다 오래된 건 로그인하고 로그아웃한 시각뿐이에요.
 
 008. GRACE: So you read from August 2027 to the day of the wipe in February. Every single line of it?
@@ -146,8 +146,8 @@
 044. OWEN: She's calling at ten. And there's one more thing I haven't told you.
     오언: 10시에 전화하세요. 그리고 아직 말씀 안 드린 게 하나 더 있어요.
 
-045. DECLAN: There's always one more thing with you, Owen, like a magician with sad tricks.
-    데클런: 넌 늘 하나 더 있어, 오언. 슬픈 마술만 하는 마술사처럼.
+045. DECLAN: There's always one more thing with you, Owen. You're like a magician who saves the saddest trick for last.
+    데클런: 넌 늘 하나 더 있어, 오언. 제일 슬픈 마술을 마지막까지 아껴 두는 마술사 같아.
 
 046. OWEN: After the wipe in February, both of them sent Civica an email on the same morning, asking for unpaid leave. It said, "Family emergency, I'll come back when I can," and the two emails had the same comma in the wrong place.
     오언: 2월 삭제 뒤에 둘 다 같은 날 아침에 시비카로 메일을 보내서 무급 휴직을 신청했어요. "가족 사정입니다, 가능할 때 돌아오겠습니다." 두 메일 다 같은 자리에 쉼표가 잘못 찍혀 있었어요.
@@ -278,7 +278,7 @@
 088. GRACE: Then what exactly are you going to say to her, Mister Walsh?
     그레이스: 그럼 정확히 뭐라고 할 건데요, 월시 씨?
 
-089. DECLAN: The truth, or the part of it I'm allowed to say. Then I'll let her decide for herself, because it's her name at the top of the story, not mine, and she's the one who has to live with it.
+089. DECLAN: The truth, or the part of it I'm allowed to say. Then I'll let her decide. It's her name at the top of the story, not mine, and she's the one who has to live with it.
     데클런: 진실이요. 아니면 그중 말해도 되는 부분만요. 그리고 니나가 스스로 정하게 둘 거예요. 기사 맨 위엔 내 이름이 아니라 니나 이름이 들어가고, 그걸 안고 살아야 하는 것도 니나니까요.
 
 090. TESS: Then Lena goes with you, because the rule is two people with the press. And you say nothing about the Friday report.
@@ -305,8 +305,8 @@
 097. LENA: I'll get my own coffee, thank you. Then nobody can write that I took anything.
     레나: 제 커피는 제가 살게요, 고마워요. 그럼 아무도 제가 뭘 받았다고 못 쓰죠.
 
-098. NINA: I like her already. Here's what I have, and you can just nod.
-    니나: 벌써 마음에 드네요. 내가 가진 걸 말할 테니 고개만 끄덕여요.
+098. NINA: Oh, I like her. Here's what I have, and you can just nod.
+    니나: 아, 마음에 드네요. 내가 가진 걸 말할 테니 고개만 끄덕여요.
 
 099. DECLAN: I don't nod, Nina. My neck stopped moving that way years ago.
     데클런: 난 고개 안 끄덕여요, 니나. 목이 몇 년 전부터 그쪽으로 안 움직여요.
@@ -419,7 +419,7 @@
 135. DECLAN: Then Nina's not waiting for me. She's expecting something, and so are the two men in Madison.
     데클런: 그럼 니나는 날 기다리는 게 아니네요. 뭔가를 기대하는 거죠. 매디슨의 두 남자도 마찬가지고요.
 
-136. OWEN: Declan, it's Owen. It's six forty-one, and he just logged in. The printer account, exactly like I said.
+136. OWEN: Declan, it's Owen. It's six forty-one, and he just logged in. The printer account, just like I said.
     오언: 데클런, 오언이에요. 6시 41분인데 방금 로그인했어요. 프린터 계정이요. 제가 말한 그대로요.
 
 137. DECLAN: What did he do, kid? Tell me everything, slowly, the way you'd tell Grace.

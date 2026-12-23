@@ -26,7 +26,7 @@
 004. DECLAN: I haven't been in a café since Vienna, and nobody in Vienna gave me anything except a very expensive glass of water.
     데클런: 빈 이후로 카페에 간 적이 없어. 그리고 빈에서는 아무도 나한테 뭘 안 줬어. 엄청 비싼 물 한 잔 말고는.
 
-005. ROSE: That's the thing, because the caption says "Vienna, May 2028." It already has two million views, and Congressman Hensley posted it in the middle of the convention speeches.
+005. ROSE: That's the thing. The caption says "Vienna, May 2028." It already has two million views, and Congressman Hensley posted it in the middle of the convention speeches.
     로즈: 바로 그거야. 자막에 "빈, 2028년 5월"이라고 적혀 있어. 벌써 조회 수가 200만이고, 헨슬리 의원이 전당대회 연설 한복판에 그걸 올렸어.
 
 006. DECLAN: Of course it was Hensley. What did he write?
@@ -230,8 +230,8 @@
 072. DECLAN: Only one barista ever wrote that on my cup, in the Clearline lobby in January.
     데클런: 내 컵에 그걸 쓴 바리스타는 딱 한 명이야. 1월에, Clearline 로비에서.
 
-073. OWEN: January twenty-fifth, and I was sitting right next to you. That's why I knew it, Declan, because the man in the gray suit is sitting in my chair.
-    오언: 1월 25일이요. 제가 바로 옆에 앉아 있었어요. 그래서 알아본 거예요, 데클런. 회색 양복 남자가 제 의자에 앉아 있거든요.
+073. OWEN: January twenty-fifth, and I was sitting right next to you. That's how I knew. The man in the gray suit is sitting in my chair.
+    오언: 1월 25일이요. 제가 바로 옆에 앉아 있었어요. 그래서 알아본 거예요. 회색 양복 남자가 제 의자에 앉아 있거든요.
 
 074. NINA: So they took a real video of you two and replaced Owen with a stranger?
     니나: 그러니까 두 사람이 찍힌 진짜 영상에서 오언 자리에 낯선 사람을 넣었다고요?
@@ -305,10 +305,10 @@
 097. OWEN: Maybe, but his left ear changes shape three times in forty seconds. Real ears don't do that, even in Washington.
     오언: 그럴 수도요. 근데 40초 동안 왼쪽 귀 모양이 세 번 바뀌어요. 진짜 귀는 그러지 않아요. 워싱턴에서도요.
 
-098. DECLAN: Best sentence ever said in this kitchen. Now the pen, because the pen bothers me most.
+098. DECLAN: That's the best sentence ever said in this kitchen. Now the pen, because the pen bothers me most.
     데클런: 이 부엌에서 나온 말 중에 최고다. 이제 펜. 제일 걸리는 게 펜이야.
 
-099. OWEN: It's a heavy silver pen with a little logo on the side, and the logo is too blurry to read. But it looks exactly like the pen they left in my locker in June.
+099. OWEN: It's a heavy silver pen with a little logo on the side, and the logo is too blurry to read. But it looks just like the pen they left in my locker in June.
     오언: 옆에 작은 로고가 있는 두꺼운 은색 펜이에요. 로고는 너무 흐려서 안 읽혀요. 근데 6월에 제 사물함에 놓고 간 펜이랑 똑같이 생겼어요.
 
 100. DECLAN: They took your pencil and left you a pen, and now they've put the same pen in my hand. Somebody over there has a very small sense of humor.

@@ -15,7 +15,7 @@
 
 ## 대본
 
-001. CANTOR: Sit down and make yourself comfortable, Mr. Walsh, because Agent Ochoa tells me you take your coffee black and your conspiracies with extra sugar.
+001. KANTOR: Sit down and make yourself comfortable, Mister Walsh. Agent Ochoa tells me you take your coffee black and your conspiracies with extra sugar.
     칸토어: 앉아서 편하게 계세요, 월시 씨. 오초아 요원 말로는 커피는 블랙으로, 음모론은 설탕 듬뿍 넣어서 드신다던데요.
 
 002. DECLAN: She's half right, because I take my coffee from Dunkin', and yours smells like a burning tire.
@@ -24,68 +24,68 @@
 003. TESS: He says that to everybody, Ray, because that's just how he says hello.
     테스: 이 사람 누구한테나 그래요, 레이. 이게 원래 이 사람 인사 방식이에요.
 
-004. CANTOR: I'm going to tell you what I see, and then you can tell me why I'm wrong, so do we have a deal?
+004. KANTOR: I'm going to tell you what I see, and then you can tell me why I'm wrong, so do we have a deal?
     칸토어: 제 눈에 뭐가 보이는지 말할 테니까, 그다음에 제가 왜 틀렸는지 말해 보세요. 됐죠?
 
 005. DECLAN: That's a deal, and I'll even try to keep my answers short.
     데클런: 좋아요. 대답도 짧게 하도록 해 보죠.
 
-006. CANTOR: I see a retired CIA analyst who took a buyout, a dead Senate staffer the police call an accident, and a forged memo nobody can use. I also see a quarter of a million dollars from Cyprus in your history.
+006. KANTOR: I see a retired CIA analyst who took a buyout, a dead Senate staffer the police call an accident, and a forged memo nobody can use. I also see a quarter of a million dollars from Cyprus in your history.
     칸토어: 바이아웃 받고 나간 CIA 은퇴 분석관, 경찰이 사고라고 한 상원 보좌관의 죽음, 아무도 못 쓰는 위조 메모가 보여요. 그리고 당신 이력에 있는 키프로스발 25만 달러도 보이고요.
 
 007. DECLAN: That's a good list, but you missed the nineteen trades.
     데클런: 목록 좋네요. 근데 19건 거래를 빼먹으셨어요.
 
-008. CANTOR: I didn't miss them, because New York has them, and New York also has a hedge fund with forty lawyers.
+008. KANTOR: I didn't miss them. New York has them, and New York also has a hedge fund with forty lawyers.
     칸토어: 안 빼먹었어요. 뉴욕 지국이 갖고 있으니까. 그리고 뉴욕엔 변호사 마흔 명 거느린 헤지펀드도 있고요.
 
 009. TESS: Ray, the memo was forged with a budget code that didn't exist until 2019, which means somebody on the inside wrote it. That's not a conspiracy, it's a document problem.
     테스: 레이, 그 메모는 2019년 전엔 있지도 않던 예산 코드로 위조됐어요. 내부 사람이 썼다는 뜻이죠. 그건 음모론이 아니라 문서 문제예요.
 
-010. CANTOR: It's a document that a CIA officer handed him on an island with nobody around, and do you know what a defense lawyer does with that?
+010. KANTOR: It's a document that a CIA officer handed him on an island with nobody around. Do you know what a defense lawyer does with that?
     칸토어: 주변에 아무도 없는 섬에서 CIA 간부가 건넸다는 문서잖아. 피고 측 변호사가 그걸로 뭘 하는지 알아?
 
 011. DECLAN: He asks why I'm still alive, if Howard's supposed to be so dangerous?
     데클런: 하워드가 그렇게 위험하다면 난 왜 아직 살아 있냐고 묻겠죠?
 
-012. CANTOR: That's funny, but no. He asks why you aren't the one who made it.
+012. KANTOR: That's funny, but no. He asks why you aren't the one who made it.
     칸토어: 재밌네요. 근데 아니에요. 그걸 만든 게 왜 당신이 아니냐고 묻죠.
 
 013. DECLAN: Because if I'd made it, I would have used the right code.
     데클런: 내가 만들었으면 맞는 코드를 썼을 테니까요.
 
-014. CANTOR: Agent Ochoa said you'd say that. Okay, so tell me about the fishing trip. Walk me through it.
+014. KANTOR: Agent Ochoa said you'd say that. Okay, so tell me about the fishing trip. Walk me through it.
     칸토어: 오초아 요원이 그렇게 말할 거라더군요. 좋아요, 그럼 낚시 여행 얘기를 해 봐요. 차근차근 설명해 보세요.
 
 015. TESS: That's my line.
     테스: 그거 내 대사인데요.
 
-016. CANTOR: I'm borrowing it.
+016. KANTOR: I'm borrowing it.
     칸토어: 빌려 쓰는 거야.
 
 017. DECLAN: He called me on June eighteenth and said, "Come fishing with me, Declan. Just us. No phones, no files, no FBI." It's on Saturday, July tenth, at his cabin on the Rapidan.
     데클런: 6월 18일에 전화해서 그러더군요. "낚시하러 오게, 데클런. 우리 둘만. 휴대폰도, 파일도, FBI도 없이." 7월 10일 토요일, 라피던 강가 그 사람 오두막에서요.
 
-018. CANTOR: He actually said "No FBI" out loud, on the phone?
+018. KANTOR: He actually said "No FBI" out loud, on the phone?
     칸토어: "FBI도 없이"라는 말을 전화로 입 밖에 냈다고요?
 
 019. DECLAN: He said it like a joke, but Howard's jokes usually aren't jokes.
     데클런: 농담처럼 했죠. 근데 하워드 농담은 대개 농담이 아니에요.
 
-020. CANTOR: But why now, three weeks before a Senate vote he may care about, does he want a whole day alone with you?
+020. KANTOR: But why now? Why does he want a whole day alone with you, three weeks before a Senate vote he may care about?
     칸토어: 근데 왜 하필 지금, 신경 쓸 만한 상원 표결을 3주 앞두고 당신이랑 하루 종일 단둘이 있고 싶어 할까요?
 
-021. DECLAN: It's the same reason he gave me that memo, because he wants to know what I know. And he wants to watch my face while I don't say it.
+021. DECLAN: It's the same reason he gave me that memo: he wants to know what I know. And he wants to watch my face while I don't say it.
     데클런: 그 메모를 준 거랑 같은 이유죠. 내가 뭘 아는지 알고 싶은 거예요. 그리고 내가 그걸 말 안 하는 동안 내 얼굴을 보고 싶은 거고요.
 
 022. TESS: So he's fishing for information, and so are we.
     테스: 그러니까 그 사람도 정보를 낚으려는 거죠. 우리도 그렇고요.
 
-023. CANTOR: What exactly are you asking me for, Agent Ochoa? Say it in words a prosecutor can sign.
+023. KANTOR: What exactly are you asking me for, Agent Ochoa? Say it in words a prosecutor can sign.
     칸토어: 정확히 나한테 뭘 요청하는 거야, 오초아 요원? 검사가 서명할 수 있는 말로 해 봐.
 
-024. TESS: It's called consensual monitoring, which means Mr. Walsh agrees to record his own conversation. He's one party to it, so his consent is enough, because Virginia is a one-party consent state.
-    테스: 동의 감청이라고 해요. 월시 씨가 자기 대화를 녹음하는 데 동의하는 거죠. 본인이 대화 당사자니까 본인 동의로 충분해요. 버지니아는 일방 동의 주거든요.
+024. TESS: It's called consensual monitoring, which means Mister Walsh agrees to record his own conversation. He's one party to it, and Virginia is a one-party consent state, so his consent is enough.
+    테스: 동의 감청이라고 해요. 월시 씨가 자기 대화를 녹음하는 데 동의하는 거죠. 본인이 대화 당사자이고 버지니아는 일방 동의 주니까, 본인 동의로 충분해요.
 
 025. DECLAN: And what does that mean for people who aren't lawyers?
     데클런: 그럼 변호사 아닌 사람한테는 그게 무슨 뜻인데요?
@@ -93,43 +93,43 @@
 026. TESS: It means you can record a conversation you're part of without telling the other person. You just can't record one you're not in.
     테스: 당신이 끼어 있는 대화는 상대한테 말 안 하고 녹음해도 된다는 거예요. 당신이 없는 대화만 녹음하면 안 되고요.
 
-027. CANTOR: It's called wearing a wire, Mr. Walsh, even though nobody uses actual wires anymore.
+027. KANTOR: It's called wearing a wire, Mister Walsh, even though nobody uses actual wires anymore.
     칸토어: 그걸 '와이어를 찬다'고 해요, 월시 씨. 요즘은 진짜 전선 쓰는 사람이 아무도 없는데도요.
 
 028. DECLAN: I know the phrase. I just never pictured it on my own body.
     데클런: 그 표현은 알아요. 그게 내 몸에 붙을 거라곤 생각 못 해 봤을 뿐이죠.
 
-029. CANTOR: Here's my problem. Howard Pruitt is a senior officer at the Central Intelligence Agency. Normally, a case like this starts with a phone call to their counterintelligence people.
+029. KANTOR: Here's my problem. Howard Pruitt is a senior officer at the Central Intelligence Agency. Normally, a case like this starts with a phone call to their counterintelligence people.
     칸토어: 제 고민은 이거예요. 하워드 프루잇은 중앙정보국 고위 간부예요. 보통 이런 사건은 거기 방첩 담당자들한테 전화 한 통 하는 걸로 시작하죠.
 
 030. DECLAN: If you make that call, he'll know about it before lunch. He trained half the people who'd pick up the phone.
     데클런: 그 전화를 하면 그 사람은 점심 전에 알게 될 거예요. 전화 받을 사람 절반을 그 사람이 키웠거든요.
 
-031. CANTOR: That's what Agent Ochoa said, nearly word for word, so do you two rehearse?
+031. KANTOR: That's what Agent Ochoa said, nearly word for word, so do you two rehearse?
     칸토어: 오초아 요원도 거의 토씨 하나 안 틀리고 그렇게 말했어요. 둘이 연습해요?
 
 032. TESS: No, we just read the same file, and it says the same thing to both of us.
     테스: 아니요, 같은 파일을 읽었을 뿐이에요. 둘 다 같은 내용을 본 거죠.
 
-033. CANTOR: So I'm not calling Langley, at least not yet. That decision is mine, and if it goes wrong, it's my name on it, which I don't enjoy.
+033. KANTOR: So I'm not calling Langley, at least not yet. That decision is mine, and if it goes wrong, it's my name on it, which I don't enjoy.
     칸토어: 그래서 랭글리엔 전화 안 해요. 적어도 아직은. 그건 내 결정이고, 잘못되면 내 이름이 걸려요. 그게 즐겁진 않네요.
 
 034. DECLAN: I appreciate that, and I really do mean it, sir.
     데클런: 고맙습니다. 진심이에요.
 
-035. CANTOR: Don't thank me yet, because I haven't said yes. I have conditions, and you're going to repeat them back to me.
+035. KANTOR: Don't thank me yet, because I haven't said yes. I have conditions, and you're going to repeat them back to me.
     칸토어: 아직 고마워하지 마요. 승인 안 했으니까. 조건이 있고, 당신이 그걸 나한테 그대로 다시 말하게 될 거예요.
 
 036. DECLAN: That's fine with me, because I'm an accountant and I love conditions.
     데클런: 전 괜찮아요. 회계사라서 조건 좋아하거든요.
 
-037. CANTOR: Number one is that it's one day, Saturday only, and if he invites you back, you come to me first.
+037. KANTOR: Number one is that it's one day, Saturday only, and if he invites you back, you come to me first.
     칸토어: 첫째, 하루예요. 토요일 하루만. 또 오라고 하면 나한테 먼저 와요.
 
 038. DECLAN: One day.
     데클런: 하루.
 
-039. CANTOR: Number two is that you are not an FBI agent, so you don't push, you don't threaten, and you don't trick him into saying anything. If he talks, he talks because he wants to.
+039. KANTOR: Number two is that you are not an FBI agent, so you don't push, you don't threaten, and you don't trick him into saying anything. If he talks, he talks because he wants to.
     칸토어: 둘째, 당신은 FBI 요원이 아니에요. 그러니까 몰아붙이지도, 협박하지도, 속여서 말하게 하지도 마요. 그 사람이 말한다면, 자기가 원해서 말하는 거여야 해요.
 
 040. TESS: If you push him into a statement, his lawyer calls it pressure, and a judge might throw the whole thing out.
@@ -138,13 +138,13 @@
 041. DECLAN: So what you're saying is that I just sit there and fish.
     데클런: 그러니까 그냥 앉아서 낚시만 하라는 거네.
 
-042. CANTOR: You sit there and fish. Number three is that he said no phones, so he'll be looking for anything that talks to the outside, and whatever you wear has to look like it belongs to you.
+042. KANTOR: You sit there and fish. Number three is that he said no phones, so he'll be looking for anything that talks to the outside, and whatever you wear has to look like it belongs to you.
     칸토어: 앉아서 낚시만 해요. 셋째, 휴대폰 없이 오라고 했으니 바깥이랑 통하는 건 뭐든 찾을 거예요. 그러니 뭘 차든 원래 당신 물건처럼 보여야 해요.
 
 043. TESS: Rao has a plan for that, which uses a tiny transmitter, a relay box hidden in Declan's car, and a backup recording inside the device itself.
     테스: 라오한테 방법이 있어요. 초소형 송신기, 데클런 차에 숨긴 중계기, 그리고 장치 안에 백업 녹음까지 쓰는 거죠.
 
-044. CANTOR: And where exactly are you going to be while all this happens?
+044. KANTOR: And where exactly are you going to be while all this happens?
     칸토어: 그럼 이게 다 진행되는 동안 자넨 정확히 어디 있을 건데?
 
 045. TESS: I'll be a few miles down the river road. There's no cell service up there, so the relay talks to me by radio, which means I can hear him but he can't hear me.
@@ -153,25 +153,25 @@
 046. DECLAN: So if something goes wrong, you hear it happen from four miles away.
     데클런: 그러니까 일이 잘못되면, 넌 6킬로 밖에서 그걸 듣고만 있는 거네.
 
-047. CANTOR: Now you understand why I don't like this. Number four is that if Saturday gives me nothing, it's over, so you go back to divorce cases and I forget your name.
+047. KANTOR: Now you understand why I don't like this. Number four is that if Saturday gives me nothing, it's over, so you go back to divorce cases and I forget your name.
     칸토어: 이제 내가 왜 이걸 싫어하는지 알겠죠. 넷째, 토요일에 아무것도 안 나오면 끝이에요. 당신은 이혼 사건으로 돌아가고, 난 당신 이름을 잊는 거예요.
 
-048. DECLAN: Let me repeat them: one day, no pushing, nothing that looks new, and nothing means nothing, so did I pass?
+048. DECLAN: Let me repeat them: one day, no pushing, nothing that looks new, and nothing means nothing. Did I pass?
     데클런: 다시 말해 볼게요. 하루, 몰아붙이지 않기, 새것처럼 보이는 거 금지, 아무것도 안 나오면 끝. 통과했어요?
 
-049. CANTOR: You passed, so that's a conditional yes. The AUSA signs it this afternoon.
+049. KANTOR: You passed, so that's a conditional yes. The AUSA signs it this afternoon.
     칸토어: 통과했어요. 그러니까 조건부 승인이에요. 오늘 오후에 AUSA가 서명할 거예요.
 
 050. TESS: That's the assistant United States attorney, who is the prosecutor that will have to defend whatever we bring back.
     테스: 연방 검사보 말이야. 우리가 뭘 가져오든 그걸 법정에서 지켜 내야 하는 검사지.
 
-051. CANTOR: Let me ask you one question off the record, Mr. Walsh, which is whether you actually want him to be guilty.
+051. KANTOR: Let me ask you one question off the record, Mister Walsh. Do you actually want him to be guilty?
     칸토어: 비공식적으로 하나만 물을게요, 월시 씨. 정말로 그 사람이 유죄이길 바라요?
 
 052. DECLAN: No, I want him to be the man I thought he was for twenty-three years. I'm just not allowed to want that anymore.
     데클런: 아니요. 23년 동안 내가 믿었던 그 사람이길 바라요. 다만 이제 그걸 바라면 안 되는 거죠.
 
-053. CANTOR: That's a good answer. Go see Rao downstairs, because he's going to ruin something you love.
+053. KANTOR: That's a good answer. Go see Rao downstairs, because he's going to ruin something you love.
     칸토어: 좋은 대답이네요. 아래층에 라오한테 가 봐요. 당신이 아끼는 걸 하나 망가뜨릴 거예요.
 
 054. RAO: I'm Dev Rao from technical operations, and Agent Ochoa says I have to be nice to you, which I usually am not.
@@ -210,8 +210,8 @@
 065. RAO: Everything here is older than I am. Wow, it has a manual wind and scratched glass, so is this the original strap?
     라오: 여기 있는 건 다 저보다 나이 많아요. 와, 수동 태엽에 긁힌 유리네요. 이거 원래 줄이에요?
 
-066. DECLAN: It's the third strap. It was my father's, and he drove a bus for the MBTA in Boston for twenty-eight years, with this on his wrist every single day.
-    데클런: 세 번째 줄이에요. 아버지 거였는데, 보스턴 MBTA에서 28년 동안 버스를 모셨어요. 하루도 빠짐없이 이게 손목에 있었죠.
+066. DECLAN: It's the third strap. It was my father's, and he drove a bus for the MBTA in Boston for thirty years, with this on his wrist every single day.
+    데클런: 세 번째 줄이에요. 아버지 거였는데, 보스턴 MBTA에서 30년 동안 버스를 운전하셨어요. 하루도 빠짐없이 이게 손목에 있었죠.
 
 067. TESS: You never told me that, not once in all those interviews.
     테스: 그 얘긴 한 번도 안 했잖아. 그 많은 조사 때도.
@@ -225,13 +225,13 @@
 070. DECLAN: I've worn it since May, when my brother found it in a kitchen drawer in Dorchester, wrapped in an old church bulletin.
     데클런: 5월부터요. 형이 도체스터 부엌 서랍에서 찾았는데, 오래된 성당 주보에 싸여 있더라고요.
 
-071. RAO: So that means Mr. Pruitt has never seen it.
+071. RAO: So that means Mister Pruitt has never seen it.
     라오: 그럼 프루잇 씨는 이 시계를 본 적이 없겠네요.
 
 072. DECLAN: No, he hasn't, and that's the problem, isn't it? It's something new on my wrist, a few weeks after he showed me a fake memo.
     데클런: 없죠. 그게 문제 아니에요? 가짜 메모를 보여 준 지 몇 주 만에 내 손목에 새 물건이 생긴 거니까.
 
-073. TESS: It's not a problem, it's a story, and the story's true. Your brother found your dad's watch, and you started wearing it, and nobody lies better than a man telling the truth.
+073. TESS: It's not a problem. It's a story, and the story's true: your brother found your dad's watch, so you started wearing it. Nobody lies better than a man telling the truth.
     테스: 문제 아니야. 사연이지. 그것도 진짜 사연. 형이 아버지 시계를 찾았고, 넌 그걸 차기 시작했어. 진실을 말하는 사람보다 거짓말 잘하는 사람은 없어.
 
 074. RAO: The case is deeper than modern watches. I can fit a microphone, a transmitter, and a memory chip behind the face, and the outside won't change.
@@ -258,7 +258,7 @@
 081. DECLAN: So I press it twice to start, but how do I stop it?
     데클런: 시작은 두 번 누르고. 근데 멈추는 건 어떻게 해요?
 
-082. RAO: You don't stop it, because you give it back to me and I stop it. That way nobody can say you edited anything.
+082. RAO: You don't stop it. You give it back to me and I stop it, so nobody can say you edited anything.
     라오: 안 멈추세요. 저한테 돌려주시면 제가 멈춰요. 그래야 아무도 당신이 뭘 편집했다고 말 못 하죠.
 
 083. TESS: That's called chain of custody, which means every hand that touches evidence gets written down. If the chain breaks, the recording is worth nothing in court.
@@ -267,8 +267,8 @@
 084. DECLAN: So it's like a ledger, where every debit and every credit gets signed and dated.
     데클런: 장부 같네. 차변 하나, 대변 하나에 전부 서명하고 날짜 적는.
 
-085. RAO: It's exactly like that, so try it now and say something, anything at all.
-    라오: 딱 그거예요. 지금 해 보세요. 아무 말이나요.
+085. RAO: Pretty much. Now try it, and say something, anything at all.
+    라오: 거의 그렇죠. 이제 해 보세요. 아무 말이나요.
 
 086. DECLAN: My name is Declan Walsh, and it's July seventh, and the coffee in this building is a federal crime.
     데클런: 내 이름은 데클런 월시, 오늘은 7월 7일, 그리고 이 건물 커피는 연방 범죄다.
@@ -279,7 +279,7 @@
 088. DECLAN: You're asking me to keep a fly fisherman away from a river.
     데클런: 플라이 낚시꾼을 강에서 떼어 놓으라는 거네요.
 
-089. RAO: I'm asking you to try, and it'll be ready tomorrow afternoon. And don't worry, Mr. Walsh, because the initials will still be there.
+089. RAO: I'm asking you to try, and it'll be ready tomorrow afternoon. And don't worry, Mister Walsh, because the initials will still be there.
     라오: 해 보시라는 거예요. 내일 오후면 준비돼요. 그리고 걱정 마세요, 월시 씨. 이니셜은 그대로 있을 거예요.
 
 090. TESS: Okay, we're parked, and there's nobody on the street but a guy jogging in jeans, which is suspicious but probably just Arlington.
@@ -363,7 +363,7 @@
 116. TESS: "Pennsylvania, of all places, so is something wrong at home?"
     테스: "하필 펜실베이니아? 집에 무슨 일 있나?"
 
-117. DECLAN: Kate wanted a summer with her sister, and Rose wanted out of Arlington, so you know how teenagers are.
+117. DECLAN: Kate wanted a summer with her sister, and Rose wanted out of Arlington. You know how teenagers are.
     데클런: 케이트가 언니랑 여름을 보내고 싶어 했고, 로즈는 알링턴을 벗어나고 싶어 했어요. 십대 애들 어떤지 아시잖아요.
 
 118. TESS: That was good, short and true enough, and you didn't explain too much. Liars always explain too much.

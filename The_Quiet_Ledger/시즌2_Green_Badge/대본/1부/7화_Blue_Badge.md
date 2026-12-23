@@ -347,8 +347,8 @@
 111. GRACE: So you went looking for proof that she lied. Is it personal?
     그레이스: 그래서 그 사람이 거짓말한 증거를 찾으러 간 거네요. 개인적인 감정이에요?
 
-112. DECLAN: I'm personal, but the numbers aren't. The model gave those payments scores over ninety, and nobody saw a single one.
-    데클런: 저는 감정적이어도 숫자는 아니에요. 모델이 그 송금들에 90점 넘게 줬는데, 아무도 단 한 건도 못 봤어요.
+112. DECLAN: Maybe I take it personally, but the numbers don't. The model gave those payments scores over ninety, and nobody saw a single one.
+    데클런: 제가 감정적일 순 있어도 숫자는 아니에요. 모델이 그 송금들에 90점 넘게 줬는데, 아무도 단 한 건도 못 봤어요.
 
 113. GRACE: I'll look at the numbers. That's a promise, and I don't make many.
     그레이스: 숫자는 볼게요. 약속이에요. 전 약속을 많이 안 해요.
@@ -365,7 +365,7 @@
 117. GRACE: That's one reason, and here's another. If this ends badly, the Agency will need a name that isn't hers, and every reporter in town already knows yours.
     그레이스: 그게 이유 하나고, 다른 이유도 있어요. 이게 나쁘게 끝나면 기관엔 부국장 이름이 아닌 다른 이름이 필요해요. 당신 이름은 이미 이 도시 기자들이 다 알고 있고요.
 
-118. DECLAN: So I'm a spare name, like the spare tire in the trunk that nobody thinks about. That's not a joke, by the way, because it's just a sad picture.
+118. DECLAN: So I'm a spare name, like the spare tire in the trunk that nobody thinks about. That's not a joke, by the way, just a sad picture.
     데클런: 그러니까 전 예비 이름이네요. 아무도 신경 안 쓰는 트렁크 속 예비 타이어처럼. 참고로 이건 농담 아니에요. 그냥 슬픈 그림이죠.
 
 119. GRACE: I didn't laugh, so we agree. Tell me about your notebooks.

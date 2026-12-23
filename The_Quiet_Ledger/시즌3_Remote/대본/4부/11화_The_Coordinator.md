@@ -129,8 +129,8 @@
 038. SUTTER: Twelve days ago, Declan, I told you I was a vendor. Please remember that I said it before any of this.
     서터: 12일 전에, 데클런, 제가 납품업자라고 말씀드렸죠. 이 모든 일이 있기 전에 그 말을 했다는 걸 기억해 주십시오.
 
-039. DECLAN: I remember, Graham. My uncle sold peanuts at Fenway for thirty years, and he was a vendor too. He never once sent a thank-you note to the fans.
-    데클런: 기억해요, 그레이엄. 우리 삼촌이 펜웨이에서 30년 동안 땅콩을 팔았는데, 그분도 납품업자였어요. 팬들한테 감사 쪽지를 보낸 적은 한 번도 없었죠.
+039. DECLAN: I remember, Graham. A kid on my street sold peanuts at Fenway every summer, and he was a vendor too. He never once sent a thank-you note to the fans.
+    데클런: 기억해요, 그레이엄. 우리 동네 애 하나가 여름마다 펜웨이에서 땅콩을 팔았는데, 걔도 납품업자였어요. 팬들한테 감사 쪽지를 보낸 적은 한 번도 없었죠.
 
 040. SUTTER: I'm sure my lawyer will explain that.
     서터: 그건 제 변호사가 설명해 주겠죠.
@@ -192,7 +192,7 @@
 059. DECLAN: So he paid for a fake voice. Explain to me how it works, and then I'll tell you what it costs.
     데클런: 그러니까 가짜 목소리에 돈을 냈다는 거네. 어떻게 돌아가는지 설명해 줘. 그럼 그게 얼마짜린지 내가 말해 줄게.
 
-060. OWEN: He talks into a microphone, and the software moves his voice lower or higher, and it adds a little noise. On the other end, it sounds like a different man.
+060. OWEN: He talks into a microphone, and the software moves his voice lower or higher and adds a little noise. On the other end, it sounds like a different man.
     오언: 마이크에 대고 말하면 프로그램이 목소리를 낮추거나 높이고, 잡음을 조금 섞어요. 받는 쪽에선 다른 남자처럼 들려요.
 
 061. DECLAN: It's Father Dunne's microphone at the parish carnival. It made a small man from Galway sound like the voice of God, and everybody still knew it was Father Dunne.

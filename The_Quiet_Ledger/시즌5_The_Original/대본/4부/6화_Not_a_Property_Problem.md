@@ -25,8 +25,8 @@
 004. FRANKIE: We landed at eight forty, and they had us on this corner by nine fifteen. My job is to tell people where to walk, which is basically what Ma's been doing to me since 1975.
     프랭키: 8시 40분에 착륙했는데, 9시 15분엔 벌써 이 모퉁이에 세워 놨어. 내 일은 사람들한테 어디로 걸으라고 알려 주는 거야. 엄마가 1975년부터 나한테 해 온 거랑 똑같지.
 
-005. DECLAN: Who gives you your orders tonight, Frankie? Say it exactly, like it's on paper.
-    데클런: 오늘 밤 누가 너한테 명령해, 프랭키? 종이에 적힌 것처럼 정확히 말해 봐.
+005. DECLAN: Who gives you your orders tonight, Frankie? Say it like it's written on paper.
+    데클런: 오늘 밤 누가 너한테 명령해, 프랭키? 종이에 적힌 것처럼 말해 봐.
 
 006. FRANKIE: The Capitol Police captain, through his lieutenant, and nobody else. Our sergeant read it to us twice on the plane.
     프랭키: 의회 경찰 대장이, 그쪽 경위를 통해서. 다른 사람은 없어. 우리 반장이 비행기에서 두 번이나 읽어 줬어.
@@ -49,8 +49,8 @@
 012. FRANKIE: And the federal guys are way over there, by the office buildings, next to their trucks. They haven't moved an inch since we got here, not even to stamp their feet.
     프랭키: 그리고 연방 군인들은 저기 멀리, 청사 건물 옆에 트럭이랑 같이 있어. 우리가 온 뒤로 한 치도 안 움직였어. 발 한 번 구르지도 않았어.
 
-013. DECLAN: I saw them at nine, standing at loading docks, not people.
-    데클런: 9시에 봤어. 사람들 앞이 아니라 하역장 앞에 서 있더라.
+013. DECLAN: I saw them at nine, and they're guarding loading docks, not people.
+    데클런: 9시에 봤어. 사람이 아니라 하역장을 지키고 있더라.
 
 014. FRANKIE: How many people do you think are here?
     프랭키: 여기 몇 명이나 있는 것 같아?
@@ -127,8 +127,8 @@
 038. DECLAN: Then I'll stand still and look harmless.
     데클런: 그럼 가만히 서서 무해해 보일게.
 
-039. CAPTAIN: This is the edge of our side, Colonel. From this fence to the steps, everything belongs to my officers and the people holding candles, and I'd like to keep it exactly that way until morning.
-    대장: 여기가 저희 쪽 끝입니다, 대령님. 이 울타리에서 계단까지는 전부 제 경관들과 촛불 든 사람들 몫입니다. 아침까지 딱 그렇게 두고 싶습니다.
+039. CAPTAIN: This is the edge of our side, Colonel. From this fence to the steps, everything belongs to my officers and the people holding candles, and I'd like to keep it that way until morning.
+    대장: 여기가 저희 쪽 끝입니다, 대령님. 이 울타리에서 계단까지는 전부 제 경관들과 촛불 든 사람들 몫입니다. 아침까지 그대로 두고 싶습니다.
 
 040. BAILEY: And on the other side of that fence is the federal office building, the garage, and the loading docks.
     베일리: 그리고 저 울타리 반대편이 연방 청사, 주차장, 하역장이군요.
@@ -394,14 +394,14 @@
 127. FRANKIE: Deck, look, the soldiers by the trucks are stepping back inside the fence.
     프랭키: 데크, 봐. 트럭 옆 군인들이 울타리 안으로 물러나고 있어.
 
-128. DECLAN: What time is it, Frankie? Tell me exactly, to the minute.
-    데클런: 몇 시야, 프랭키? 분 단위까지 정확히 말해.
+128. DECLAN: What time is it, Frankie? Give it to me to the minute.
+    데클런: 몇 시야, 프랭키? 분 단위까지 말해.
 
 129. FRANKIE: It's eleven fifty-eight on the dot. And my radio just said, "Federal partners moving inside. All units stand easy."
     프랭키: 딱 11시 58분. 그리고 방금 무전에서 "연방 협력 병력 실내로 이동. 전 인원 편히 대기"라고 했어.
 
-130. WOMAN: I can't tell good from bad tonight.
-    여자: 오늘 밤엔 좋은 건지 나쁜 건지 모르겠어요.
+130. WOMAN: Is that good or bad? I can't tell anymore tonight.
+    여자: 저게 좋은 거예요, 나쁜 거예요? 오늘 밤엔 도무지 모르겠어요.
 
 131. DECLAN: I think it's good, ma'am. I think somebody in one of those buildings just said no to something.
     데클런: 좋은 것 같아요, 부인. 저 건물들 중 하나에서 누군가 방금 뭔가에 아니라고 한 것 같아요.
@@ -412,7 +412,7 @@
 133. DECLAN: I don't know, and nobody standing here knows. But soldiers don't walk inside in the middle of a night like this one because they got cold, and they don't do it without an order.
     데클런: 모르겠어요. 여기 서 있는 아무도 몰라요. 하지만 이런 밤 한가운데 군인들이 추워서 안으로 들어가진 않죠. 명령 없이 그러지도 않고요.
 
-134. FRANKIE: The trucks are still there, Deck, but they're empty. The plaza's exactly the same, and most people didn't even look up.
+134. FRANKIE: The trucks are still there, Deck, but they're empty. The plaza looks just the same, and most people didn't even look up.
     프랭키: 트럭은 아직 있는데, 데크, 비어 있어. 광장은 똑같고, 사람들 대부분은 고개도 안 들었어.
 
 135. LENA: Declan, Owen says the trucks are empty on the camera. Is everybody all right down there?
@@ -439,8 +439,8 @@
 142. SERGEANT: Yes, ma'am, right away. Nobody out there will ever know we were asked, will they?
     상사: 알겠습니다, 대령님, 바로 하겠습니다. 저 밖의 누구도 우리가 그런 요청을 받았다는 걸 모르겠죠?
 
-143. BAILEY: No one will know tonight, Sergeant. They'll read it in the morning, like everybody else, and that's exactly how it should be.
-    베일리: 오늘 밤엔 아무도 모를 겁니다, 상사. 다른 사람들처럼 아침에 읽게 될 겁니다. 그게 딱 맞는 방식이고요.
+143. BAILEY: No one will know tonight, Sergeant. They'll read it in the morning, like everybody else, and that's how it should be.
+    베일리: 오늘 밤엔 아무도 모를 겁니다, 상사. 다른 사람들처럼 아침에 읽게 될 겁니다. 그게 맞는 방식이고요.
 
 ---
 

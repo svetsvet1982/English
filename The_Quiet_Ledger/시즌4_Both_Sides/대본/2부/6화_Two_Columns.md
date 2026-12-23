@@ -20,7 +20,7 @@
 002. DECLAN: The first call to prayer woke me up at four, and I didn't reach for the earplugs. I just lay there in the dark and listened, like it was somebody else's radio.
     데클런: 첫 기도 소리에 4시에 깼는데, 귀마개는 안 찾았어요. 그냥 어둠 속에 누워서 들었어요. 남의 집 라디오를 듣는 것처럼요.
 
-003. LENA: So you're ahead of the clerk's schedule.
+003. LENA: So you're already ahead of what the clerk predicted.
     레나: 그럼 프런트 직원 예상보다 빠르네요.
 
 004. DECLAN: What is all this? I asked for breakfast, and they brought a farmers' market.
@@ -293,8 +293,8 @@
 093. HAKAN: Then I'm sorry, Mister Walsh, because I helped them without knowing it. For forty years, I've tried very hard to make sure my money never hurts anybody.
     하칸: 그럼 죄송하군요, 월시 씨. 모르고 그 사람들을 도운 셈이니까요. 40년 동안 제 돈이 아무도 다치게 하지 않도록 무척 애써 왔는데.
 
-094. DECLAN: You didn't help them, Mister Yıldız. You're the only person in this whole story who wrote everything down, in ink and in pencil, and that's exactly why we're here.
-    데클런: 선생님은 그 사람들을 돕지 않았어요, 이을드즈 씨. 이 이야기 전체에서 모든 걸 잉크로, 연필로 적어 둔 사람은 선생님뿐이에요. 바로 그래서 우리가 여기 온 거고요.
+094. DECLAN: You didn't help them, Mister Yıldız. You're the only person in this whole story who wrote everything down, in ink and in pencil, and that's why we're here.
+    데클런: 선생님은 그 사람들을 돕지 않았어요, 이을드즈 씨. 이 이야기 전체에서 모든 걸 잉크로, 연필로 적어 둔 사람은 선생님뿐이에요. 그래서 우리가 여기 온 거고요.
 
 095. LENA: Mister Yıldız, do the customers sign anything when they change a large amount?
     레나: 이을드즈 씨, 큰 금액을 바꿀 때 손님들이 뭔가에 서명해요?

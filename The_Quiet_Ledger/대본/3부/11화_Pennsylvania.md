@@ -50,14 +50,14 @@
 012. DECLAN: I know, and that's why I'm not going to do it the old way this time.
     데클런: 알아. 그래서 이번엔 옛날 방식으로는 안 하려고.
 
-013. KATE: And what exactly is the old way, in your opinion?
-    케이트: 그래서 당신 생각에 옛날 방식이 정확히 뭔데?
+013. KATE: And what's the old way, exactly? I'd love to hear your version.
+    케이트: 그래서 옛날 방식이 정확히 뭔데? 당신 버전 좀 들어 보자.
 
 014. DECLAN: The old way is where I say "trust me," and you say "This is why we're divorced," and I leave, and you lock the door behind me.
     데클런: 옛날 방식은 내가 "날 믿어"라고 하고, 당신이 "이래서 우리가 이혼한 거야"라고 하고, 난 나가고, 당신은 내 뒤에서 문을 잠그는 거.
 
-015. KATE: I have to admit that's a pretty accurate summary of our marriage.
-    케이트: 우리 결혼 생활 요약으로는 꽤 정확하다는 건 인정할게.
+015. KATE: Okay, that's a pretty accurate summary of our marriage.
+    케이트: 좋아, 우리 결혼 생활 요약으로는 꽤 정확하네.
 
 016. DECLAN: So this time I'm going to tell you some of it. I can't tell you all of it, and I don't want you carrying all of it anyway, but you'll get some of it.
     데클런: 그래서 이번엔 일부를 말해 줄게. 전부는 말할 수도 없고, 당신이 그걸 다 짊어지는 것도 싫어. 그래도 일부는 말해 줄게.
@@ -137,7 +137,7 @@
 041. KATE: Then tell me who sent the lilies. There were white lilies at the nurses' station for Samira, with a card signed "H," and I put them in water myself.
     케이트: 그럼 백합은 누가 보냈는지 말해. 간호사실에 사미라 앞으로 흰 백합이 왔었어, "H"라고 서명된 카드랑. 내가 직접 물에 꽂았어.
 
-042. DECLAN: I'm not going to say a name in this kitchen. It's not because I don't trust you, but because if anybody ever asks you, I want you to be able to say I never told you.
+042. DECLAN: I'm not going to say a name in this kitchen. It's not that I don't trust you. If anybody ever asks you, I want you to be able to say I never told you.
     데클런: 이 부엌에서 이름은 안 말할 거야. 당신을 못 믿어서가 아니라, 누가 물어보면 내가 한 번도 말 안 했다고 당신이 말할 수 있었으면 해서.
 
 043. KATE: Oh my God, Dec, he held Rose when she was a day old.
@@ -170,7 +170,7 @@
 052. DECLAN: Tell her I'm being paranoid, since that's the one thing about me she's always believed.
     데클런: 내가 피해망상 부리는 거라고 해. 그건 언니가 나에 대해 항상 믿어 온 유일한 거니까.
 
-053. KATE: And what about the hospital, because I can't just disappear on them?
+053. KATE: And what about the hospital? I can't just disappear on them.
     케이트: 병원은 어떡해? 그냥 사라질 순 없잖아.
 
 054. DECLAN: Tell them it's a family emergency, which isn't even a lie.
@@ -182,7 +182,7 @@
 056. KATE: Maureen? It's me, and no, everybody's okay. Listen, can Rose and I come and stay with you for a little while, starting today?
     케이트: 언니? 나야. 아니, 다들 괜찮아. 있잖아, 나랑 로즈 오늘부터 잠깐 언니네서 지내도 돼?
 
-057. MAUREEN: Today? Katie, what happened? Is it Declan, because it's always Declan?
+057. MAUREEN: Today? Katie, what happened? Is it Declan? It's always Declan.
     모린: 오늘? 케이티, 무슨 일이야? 데클런이야? 항상 데클런이잖아.
 
 058. KATE: It's a long story, Reenie, and I'll tell you when we get there. Just make up the guest room for us.
@@ -281,7 +281,7 @@
 089. ROSE: Last weekend you let me beat you at chess, and you never let me beat you. And every time I said his name, your face did a thing.
     로즈: 지난 주말에 체스에서 나한테 져 줬잖아. 아빠는 절대 안 져 주는데. 그리고 내가 삼촌 이름 말할 때마다 아빠 얼굴이 이상해졌어.
 
-090. DECLAN: I didn't let you beat me, because you beat me fair and square when your knight came out of nowhere.
+090. DECLAN: I didn't let you beat me. You beat me fair and square when your knight came out of nowhere.
     데클런: 져 준 거 아니야. 네 나이트가 갑자기 튀어나왔을 때 네가 정정당당하게 이긴 거야.
 
 091. ROSE: Dad, you're doing the face right now, while we're talking.
@@ -293,7 +293,7 @@
 093. ROSE: What did he tell you that wasn't true?
     로즈: 사실이 아닌 게 뭐였는데?
 
-094. DECLAN: That part I can't say. It's not a secret I'm keeping from you, but a secret that's still being kept from me, because I'm still working out what it means.
+094. DECLAN: That part I can't say. It's not a secret I'm keeping from you. It's one that's still being kept from me, and I'm still working out what it means.
     데클런: 그건 말 못 해. 너한테 숨기는 비밀이라서가 아니라, 나한테도 아직 비밀이라서. 그게 무슨 뜻인지 아직 알아내는 중이야.
 
 095. ROSE: But he's my godfather, and he came to my birthday. He gave me the le Carré book, and he sends me a trout picture every Christmas.
@@ -305,7 +305,7 @@
 097. ROSE: When I was eight, I drew him a trout wearing a bow tie, and he kept it and showed it to everybody at Aunt Eleanor's funeral. Bad people don't do that.
     로즈: 내가 여덟 살 때 보타이 맨 송어 그려 줬는데, 삼촌이 그거 간직하다가 엘리너 숙모 장례식에서 사람들한테 다 보여 줬어. 나쁜 사람은 그런 거 안 해.
 
-098. DECLAN: I'm not saying he's a bad person, Rose, but that he lied to me, and those aren't always the same thing. Sometimes good people lie because they're scared, or because they made one bad choice long ago and are still paying for it.
+098. DECLAN: I'm not saying he's a bad person, Rose. I'm saying he lied to me, and those aren't always the same thing. Sometimes good people lie because they're scared, or because they made one bad choice long ago and are still paying for it.
     데클런: 삼촌이 나쁜 사람이라는 게 아니야, 로즈. 나한테 거짓말을 했다는 거지. 그 둘이 항상 같은 건 아니야. 가끔 좋은 사람도 겁이 나서, 아니면 오래전에 나쁜 선택을 하나 했는데 아직도 그 값을 치르고 있어서 거짓말을 해.
 
 099. ROSE: That sounds like a debate argument, like you're the one arguing his side.
@@ -338,7 +338,7 @@
 108. DECLAN: It's your book, Rose, so you get to decide.
     데클런: 네 책이야, 로즈. 그러니까 네가 정해.
 
-109. ROSE: Don't do that, and don't make it my decision, because that's so unfair.
+109. ROSE: Don't do that. Don't make it my decision, because that's so unfair.
     로즈: 그러지 마. 나한테 결정 떠넘기지 마. 그거 진짜 불공평해.
 
 110. DECLAN: It's the only fair thing I've got. I'm not going to tell you who to love, because that's not my job, and I'd be bad at it.
@@ -353,7 +353,7 @@
 113. ROSE: No, wait, I'm taking it out again. I'll put it on the shelf next to the debate trophies, and it'll still be here when we come back, right?
     로즈: 아니, 잠깐, 다시 뺄래. 책장에 디베이트 트로피 옆에 둘게. 우리 돌아와도 여기 그대로 있겠지, 그렇지?
 
-114. DECLAN: It'll be right here when you get back, and I promise you that.
+114. DECLAN: It'll be right here when you get back. I promise.
     데클런: 너 돌아올 때 바로 여기 있을 거야. 약속해.
 
 115. ROSE: I just don't want to read it right now, and that's all. It's not some kind of statement.

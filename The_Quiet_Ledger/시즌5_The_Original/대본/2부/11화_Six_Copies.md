@@ -302,7 +302,7 @@
 096. SAMIRA: I'm certain of what the documents say. I'm not telling you what it means or who did anything. That's your job, not mine.
     사미라: 문서에 뭐라고 쓰여 있는지는 확실해요. 그게 무슨 뜻인지, 누가 무슨 짓을 했는지는 말하지 않을게요. 그건 제 일이 아니라 당신 일이에요.
 
-097. INVESTIGATOR: That's exactly the right answer. People who come in here with a whole story worry me, but people who come in with one fact, I can work with.
+097. INVESTIGATOR: That's the right answer. People who come in here with a whole story worry me, but people who come in with one fact, I can work with.
     조사관: 정확히 맞는 대답이에요. 이야기를 통째로 들고 오는 사람은 걱정돼요. 하지만 사실 하나를 들고 오는 사람이랑은 일할 수 있죠.
 
 098. SAMIRA: What happens next? I'd like to understand the steps before I sign anything.
@@ -413,7 +413,7 @@
 133. GRACE: That's correct, Owen, and I find I don't mind. Somebody did it the right way, and the right way doesn't need me.
     그레이스: 맞아요, 오언. 그런데 이상하게 괜찮아요. 누군가 올바른 방법으로 했고, 올바른 방법엔 제가 필요 없어요.
 
-134. OWEN: I once read in a public book that the daily brief goes to only a handful of people, maybe six copies on a busy morning.
+134. OWEN: I once read in a book anybody can buy that the daily brief goes to only a handful of people, maybe six copies on a busy morning.
     오언: 공개된 책에서 읽었는데요, 일일 브리핑은 몇 사람한테만 간대요. 바쁜 아침에도 여섯 부쯤이요.
 
 135. DECLAN: Six copies, six different sentences. Only one sentence went to Moscow, and it's the one with his name on the cover. I'm putting that on the right side, Grace, in pencil.

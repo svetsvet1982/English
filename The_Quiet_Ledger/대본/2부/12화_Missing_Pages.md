@@ -14,7 +14,7 @@
 
 ## 대본
 
-001. NINA: So you actually came, and honestly, after last week, I figured you'd let my call go to voicemail.
+001. NINA: So you actually came. Honestly, after last week, I figured you'd let my call go to voicemail.
     니나: 진짜 왔네요. 솔직히 지난주 일 있고 나서, 내 전화 그냥 음성사서함으로 넘길 줄 알았어요.
 
 002. DECLAN: I thought about it, but then I remembered our deal: five thousand dollars, and you buy the coffee forever.
@@ -116,7 +116,7 @@
 034. DECLAN: Somewhere loud, and that's all I'm going to say about it.
     데클런: 시끄러운 데. 그거 말고는 말 안 할 거야.
 
-035. NINA: That's not an answer, so is it about the story?
+035. NINA: That's not an answer. Is it about the story?
     니나: 그건 대답이 아니잖아요. 기사 관련이에요?
 
 036. DECLAN: It's about an old friend who's scared. That's all I can say tonight.
@@ -131,7 +131,7 @@
 039. NINA: Okay, then promise me one thing. When you get home tonight, text me one word so I know you made it.
     니나: 알았어요, 그럼 하나만 약속해요. 오늘 밤 집에 도착하면 무사한지 알게 단어 하나만 문자로 보내요.
 
-040. DECLAN: And what word do you want me to send you?
+040. DECLAN: And what's the word?
     데클런: 무슨 단어를 보내면 되는데?
 
 041. NINA: "Dunks," because nobody in this city would ever text that by accident.
@@ -143,7 +143,7 @@
 043. NINA: Then I call the tired woman in the Safeway parking lot.
     니나: 그럼 세이프웨이 주차장의 그 피곤한 여자한테 전화하죠.
 
-044. DECLAN: It's a deal, and Nina, thank you for the terrible coffee.
+044. DECLAN: It's a deal. And Nina, thanks for the terrible coffee.
     데클런: 좋아. 그리고 니나, 끔찍한 커피 고마워.
 
 045. NINA: Go, before I start asking questions like a reporter again.
@@ -155,7 +155,7 @@
 047. DECLAN: It's in the glove box, turned off, and hello to you too, Samira.
     데클런: 글로브 박스에 꺼서 넣어 놨어. 나도 반갑다, 사미라.
 
-048. SAMIRA: Sorry, hi. I drove past the exit twice and came back down the Parkway the long way, which is a surveillance detection route. You taught me that.
+048. SAMIRA: Sorry, hi. I drove past the exit twice and came back down the Parkway the long way, like a proper surveillance detection route. You taught me that.
     사미라: 죄송해요, 안녕하세요. 출구를 두 번 지나쳤다가 파크웨이로 멀리 돌아서 왔어요. 미행 탐지 경로요. 선배가 가르쳐 줬잖아요.
 
 049. DECLAN: I taught you that in a training room while I was eating a muffin. Did anybody follow you?
@@ -176,7 +176,7 @@
 054. SAMIRA: Wait for the plane.
     사미라: 비행기 지나갈 때까지 기다려요.
 
-055. DECLAN: Okay, that was a big one. I checked the arrivals board before I left, and there are four landings left tonight, counting that one. The last comes in around eleven-fifteen, and then it's quiet out here until six a.m.
+055. DECLAN: Okay, that was a big one. I checked the arrivals board before I left, and there are four landings left tonight, counting that one. The last comes in around eleven-fifteen, and then it's quiet out here until six in the morning.
     데클런: 됐다, 큰 놈이었네. 나오기 전에 도착 안내판 확인했는데, 오늘 밤 착륙은 방금 그거 포함해서 네 대 남았어. 마지막이 11시 15분쯤 들어오고, 그다음엔 아침 6시까지 여기 조용해.
 
 056. SAMIRA: Then we talk fast, because when it's quiet, anybody can hear.
@@ -188,7 +188,7 @@
 058. SAMIRA: You told me once that nobody can hack paper, they can only steal it. And your number isn't safe. Your name was on an FBI file, Declan, and everybody in my building knows it.
     사미라: 선배가 그랬잖아요. 종이는 아무도 해킹 못 하고 훔칠 수밖에 없다고. 그리고 선배 번호는 안전하지 않아요. 선배 이름이 FBI 파일에 올랐었고, 우리 건물 사람들 다 알아요.
 
-059. DECLAN: It was, Samira, past tense, because it closed on Monday morning.
+059. DECLAN: It was, Samira, past tense. It closed on Monday morning.
     데클런: 올랐었지, 사미라. 과거형이야. 월요일 아침에 종결됐으니까.
 
 060. SAMIRA: I know. Howard announced it at the Monday staff meeting. He stood up and said, "Declan Walsh has been cleared, and I'd like that to be the last time anyone says his name in this room."
@@ -203,7 +203,7 @@
 063. DECLAN: Samira, what happened to make you feel like that?
     데클런: 사미라, 무슨 일이 있었길래 그랬어?
 
-064. SAMIRA: Wait, because here comes another plane.
+064. SAMIRA: Hold on, here comes another plane.
     사미라: 잠깐만요, 비행기 또 와요.
 
 065. SAMIRA: After we met in March, I couldn't stop thinking about it. The file was re-compartmented in November 2016, with four names on the list, so why does a dead operation need a smaller door?
@@ -269,7 +269,7 @@
 085. SAMIRA: Declan, listen to me. That's not the part that matters.
     사미라: 선배, 제 말 들어요. 중요한 건 그게 아니에요.
 
-086. DECLAN: Then tell me what the part that matters is.
+086. DECLAN: Then what's the part that matters?
     데클런: 그럼 중요한 게 뭔지 말해 봐.
 
 087. SAMIRA: The index keeps going after November 2016, after the operation was closed.
@@ -386,10 +386,10 @@
 124. DECLAN: It's the same year, and every road I take tonight ends in the same place.
     데클런: 같은 해네. 오늘 밤엔 어느 길로 가도 다 같은 데서 끝나.
 
-125. SAMIRA: Declan, my name is in that log now too, right under his: April sixteenth, nine-forty a.m., Samira Haddad, records review, four minutes.
+125. SAMIRA: Declan, my name is in that log now too, right under his: April sixteenth, nine-forty in the morning, Samira Haddad, records review, four minutes.
     사미라: 선배, 이제 그 로그에 제 이름도 있어요. 그분 이름 바로 밑에요. 4월 16일 오전 9시 40분, 사미라 하다드, 기록 검토, 4분.
 
-126. DECLAN: Four minutes is nothing, because it's routine, and your boss gave you that job.
+126. DECLAN: Four minutes is nothing. It's routine, and your boss gave you that job.
     데클런: 4분은 아무것도 아니야. 일상 업무고, 네 상사가 시킨 일이잖아.
 
 127. SAMIRA: Howard is my boss, Declan. And Howard reads logs. He taught both of us that the log is the first thing you read and the last thing anybody remembers.
@@ -401,10 +401,10 @@
 129. SAMIRA: This is the last time anyway. I decided in the car. I have a mother in Dearborn who still thinks I work at the State Department.
     사미라: 어차피 이번이 마지막이에요. 차 안에서 결심했어요. 디어본에 아직도 제가 국무부에서 일하는 줄 아는 엄마가 있어요.
 
-130. DECLAN: I'm sorry, Samira, because I'm the one who pulled you into this.
+130. DECLAN: I'm sorry, Samira. I'm the one who pulled you into this.
     데클런: 미안하다, 사미라. 널 여기 끌어들인 건 나야.
 
-131. SAMIRA: You didn't, because I came to you. I sat on this bench in March and told you about November 2016, and nobody made me do it.
+131. SAMIRA: You didn't. I came to you. I sat on this bench in March and told you about November 2016, and nobody made me do it.
     사미라: 아니에요. 제가 선배한테 온 거예요. 3월에 이 벤치에 앉아서 2016년 11월 얘기를 한 것도 저고, 아무도 시키지 않았어요.
 
 132. DECLAN: On Tuesday he walked me around Roosevelt Island and talked about Eleanor. He told me he'd always look out for me, and I believed every word.
@@ -455,7 +455,7 @@
 147. SAMIRA: You're opening that notebook here, in the dark, at this hour?
     사미라: 이 시간에, 이 어둠 속에서, 여기서 그 수첩을 펴는 거예요?
 
-148. DECLAN: It's a new page, and the left side is for facts: HERON's handling notes from December 2016 to 2019 are gone, and the last access was H. Pruitt, April fifth, at six-twelve p.m., one day before the deposit.
+148. DECLAN: It's a new page, and the left side is for facts: HERON's handling notes from December 2016 to 2019 are gone, and the last access was H. Pruitt, April fifth, at six-twelve in the evening, one day before the deposit.
     데클런: 새 페이지야. 왼쪽엔 사실. 헤론의 2016년 12월부터 2019년까지 관리 기록은 없어졌고, 마지막 접근은 H. 프루잇, 4월 5일 오후 6시 12분. 입금 하루 전.
 
 149. SAMIRA: And what are you going to write on the right side?

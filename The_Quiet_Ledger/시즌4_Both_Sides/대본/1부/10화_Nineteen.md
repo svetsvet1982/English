@@ -59,14 +59,14 @@
 015. KATE: That sounds like Frankie. Is your mother still fighting with him about the new law?
     케이트: 프랭키답네. 어머님은 아직도 새 법 때문에 형이랑 싸우셔?
 
-016. DECLAN: Every Sunday, between the roast and the pie. Ma wants everybody checked, and Frankie wants everybody left alone, and they both have a point.
+016. DECLAN: Every Sunday, between the roast and the pie. Ma wants everybody checked, Frankie wants everybody left alone, and they both have a point.
     데클런: 일요일마다. 고기랑 파이 사이에. 엄마는 다 확인하자고 하고, 프랭키는 다 내버려 두라고 하고. 둘 다 일리가 있어.
 
 017. KATE: Honestly, I'm on the fence. I want the scammers out of the system, but I don't want my face in some government file forever.
     케이트: 솔직히 난 반반이야. 사기꾼들은 시스템에서 몰아내고 싶은데, 내 얼굴이 정부 파일에 영원히 남는 건 싫어.
 
-018. DECLAN: That's most people, Kate. Most people are on the fence, and the fence never gets any television time, because nobody wants to watch two hours of a man saying, well, it depends.
-    데클런: 사람들 대부분이 그래, 케이트. 대부분 반반인데, 그 반반은 TV에 한 번도 안 나와. 두 시간 동안 '글쎄, 경우에 따라 다르지' 하는 남자를 보고 싶은 사람은 없으니까.
+018. DECLAN: That's most people, Kate. The fence just never gets any television time, because nobody wants to watch two hours of a man saying, well, it depends.
+    데클런: 사람들 대부분이 그래, 케이트. 다만 그 반반은 TV에 한 번도 안 나와. 두 시간 동안 '글쎄, 경우에 따라 다르지' 하는 남자를 보고 싶은 사람은 없으니까.
 
 019. KATE: I change my mind twice a day. It depends on whether I've just read about a hacker or just been to the passport office.
     케이트: 난 하루에 두 번 마음이 바뀌어. 방금 해커 기사를 읽었는지, 방금 여권 사무소에 다녀왔는지에 따라서.
@@ -248,7 +248,7 @@
 078. DECLAN: I'm on lights? In person? I haven't been on lights since before Dubai.
     데클런: 내가 불 담당이야? 직접? 두바이 전 이후로 불 담당 못 했는데.
 
-079. ROSE: You were in a fruit bowl last year, so yes, you're on lights, and don't mess it up, because Mom already lit them.
+079. ROSE: You were in a fruit bowl last year, so yes, you're on lights. Don't mess it up, because Mom already lit the candles.
     로즈: 작년엔 과일 그릇 속에 있었으니까, 그래, 아빠가 불 담당이야. 망치지 마. 엄마가 벌써 불 붙였어.
 
 080. DECLAN: Nineteen candles and one for luck, from your mother's box, not mine. I'm turning off the lights now.
@@ -296,8 +296,8 @@
 094. DECLAN: Good reporters get it right and get it first. Great reporters know which one matters more on a deadline.
     데클런: 좋은 기자는 맞게도 쓰고 먼저도 써. 훌륭한 기자는 마감 때 둘 중 뭐가 더 중요한지 알고.
 
-095. ROSE: That's funny that you said deadline, Dad, because that's the news. I used the recorder a lot this month. My story runs this Tuesday.
-    로즈: 아빠가 마감 얘기 하니까 웃기다. 그게 할 얘기거든. 이번 달에 녹음기 진짜 많이 썼어. 내 기사가 이번 화요일에 나가.
+095. ROSE: Funny you should say deadline, Dad, because that's the news. I used the recorder a lot this month, and my story runs this Tuesday.
+    로즈: 아빠가 마감 얘기 하니까 신기하다. 그게 할 얘기거든. 이번 달에 녹음기 진짜 많이 썼는데, 내 기사가 이번 화요일에 나가.
 
 096. DECLAN: A real story, Rosie?
     데클런: 진짜 기사야, 로지?

@@ -20,7 +20,7 @@
 002. DECLAN: Put it on the radiator, because that's the only flat thing up here that isn't covered.
     데클런: 라디에이터 위에 놔. 여기서 안 덮여 있는 평평한 데는 거기뿐이야.
 
-003. FRANKIE: Holy God. You taped paper over every wall, and while the last tenant left a couple of nail holes, you turned the place into a crime scene.
+003. FRANKIE: Holy God. You taped paper over every wall. The last tenant left a couple of nail holes, and you turned the place into a crime scene.
     프랭키: 세상에. 벽마다 종이를 다 붙여 놨네. 지난번 세입자는 못 자국 몇 개 남기고 갔는데, 넌 집을 범죄 현장으로 만들어 놨어.
 
 004. DECLAN: It's not a crime scene, it's a spreadsheet, and I just ran out of screen.
@@ -53,7 +53,7 @@
 013. FRANKIE: Hold on, where did you get eight years, when hedge funds don't put that stuff on the internet?
     프랭키: 잠깐. 8년 치를 어디서 구했어? 헤지펀드가 그런 걸 인터넷에 올리진 않잖아.
 
-014. DECLAN: From two places. The first is the same divorce file from Stamford, because the pitch deck was only the start, and her lawyer also attached five years of monthly letters to the fund's investors.
+014. DECLAN: From two places. The first is the same divorce file from Stamford. The pitch deck was only the start, because her lawyer also attached five years of monthly letters to the fund's investors.
     데클런: 두 군데서. 첫째는 그 스탬퍼드 이혼 서류야. 영업 자료는 시작일 뿐이었고, 그 아내 쪽 변호사가 펀드 투자자들한테 보낸 월간 편지 5년 치도 첨부해 놨더라고.
 
 015. FRANKIE: You mean letters like, "Dear rich guy, here's what we did with your money this month"?
@@ -71,7 +71,7 @@
 019. FRANKIE: Does it come with the name of the guy who made it?
     프랭키: 거래한 놈 이름도 나와?
 
-020. DECLAN: There are no names, and that's the catch. TRACE tells you somebody bought forty million dollars of Ledra bonds at 9:52 a.m., but it doesn't tell you who.
+020. DECLAN: There are no names, and that's the catch. TRACE tells you somebody bought forty million dollars of Ledra bonds at 9:52 in the morning, but it doesn't tell you who.
     데클런: 이름은 없어. 그게 함정이야. TRACE는 누가 오전 9시 52분에 레드라 채권을 4천만 달러어치 샀다고는 알려 주지만, 그게 누군지는 안 알려 줘.
 
 021. FRANKIE: Then how do you know it's Halyard and not somebody else?
@@ -125,7 +125,7 @@
 037. FRANKIE: That's cheating, and I remember teams that got fined for doing exactly that.
     프랭키: 그건 반칙이지. 딱 그거 하다 벌금 맞은 팀들 기억나.
 
-038. DECLAN: Right, because the batter isn't any better, he just knows the pitch before it's thrown. Halyard isn't a great hitter, Frankie, because somebody's banging on the trash can.
+038. DECLAN: Right. The batter isn't any better; he just knows the pitch before it's thrown. Halyard isn't a great hitter, Frankie. Somebody's banging on the trash can.
     데클런: 맞아. 타자가 잘 치는 게 아니라 공이 오기 전에 구종을 아는 것뿐이니까. 핼야드는 대단한 타자가 아니야, 형. 누가 쓰레기통을 두드려 주는 거지.
 
 039. FRANKIE: "Knowing the pitch before it's thrown." Okay, that part I get.
@@ -161,7 +161,7 @@
 049. FRANKIE: Okay, a judge would like that, and I could get a warrant with it.
     프랭키: 그래, 판사들이 좋아하겠다. 그거면 나 영장 받는다.
 
-050. DECLAN: I'm not a cop, Frankie, so nobody gives me warrants, and all I have is tape and a pencil.
+050. DECLAN: I'm not a cop, Frankie. Nobody gives me warrants, and all I have is tape and a pencil.
     데클런: 난 경찰이 아니야, 형. 아무도 나한테 영장 안 줘. 나한텐 테이프랑 연필뿐이야.
 
 051. LIAM: Nana says if you two don't come down by ten, she's locking the door and you can sleep on the porch.
@@ -269,8 +269,8 @@
 085. FRANKIE: That's like how a cop calls a guy "Red Hat" until he gets a real name.
     프랭키: 경찰이 진짜 이름 알아낼 때까지 그놈을 "빨간 모자"라고 부르는 거랑 같네.
 
-086. DECLAN: Exactly. e41 showed up on ForeCast in early 2025, and since then it's made eleven bets, and every single one was on a sanctions question.
-    데클런: 바로 그거야. e41은 2025년 초에 포캐스트에 나타났어. 그 뒤로 베팅을 열한 번 했는데, 하나도 빠짐없이 제재 관련 질문이었어.
+086. DECLAN: It's the same idea. e41 showed up on ForeCast in early 2025. Since then it's made eleven bets, and every single one was on a sanctions question.
+    데클런: 같은 원리야. e41은 2025년 초에 포캐스트에 나타났어. 그 뒤로 베팅을 열한 번 했는데, 하나도 빠짐없이 제재 관련 질문이었어.
 
 087. FRANKIE: Eleven bets, so how many of them did it win?
     프랭키: 열한 번이라. 그중 몇 번 이겼는데?
@@ -287,7 +287,7 @@
 091. FRANKIE: So it bets on the long shot, and the long shot comes in eleven times in a row.
     프랭키: 그러니까 아무도 안 거는 말에 걸었는데 그 말이 열한 번 연속으로 들어온다.
 
-092. DECLAN: It's won about three hundred forty thousand dollars, and every time it moves the money out within a day into other wallets, and then the trail goes cold.
+092. DECLAN: It's won about three hundred forty thousand dollars. Every time, it moves the money into other wallets within a day, and then the trail goes cold.
     데클런: 딴 돈이 대략 34만 달러야. 매번 하루 안에 돈을 다른 지갑들로 빼고, 그다음엔 흔적이 끊겨.
 
 093. FRANKIE: That's a guy who knows his horse is going to win, and doesn't hang around the track afterward.
@@ -317,7 +317,7 @@
 101. FRANKIE: Before?
     프랭키: 먼저?
 
-102. DECLAN: Yes, before, and if it was Reed, he'd make the big trade first, because bonds are where the real money is and ForeCast is pocket change next to that.
+102. DECLAN: Yes, before. If it was Reed, he'd make the big trade first, because bonds are where the real money is. Next to that, ForeCast is pocket change.
     데클런: 응, 먼저. 리드였으면 큰 거래부터 했겠지. 진짜 돈은 채권에 있고, 거기에 비하면 포캐스트는 푼돈이거든.
 
 103. FRANKIE: So somebody gets the news, makes his little bet that night, and then the next morning Reed trades.
@@ -410,13 +410,13 @@
 132. FRANKIE: You're not going to Greenwich alone, and I want that on the record.
     프랭키: 너 그리니치 혼자 못 간다. 이건 분명히 해 둔다.
 
-133. NINA: You're doing the voice, Declan, the quiet thinking voice, which means you're going, so call me after.
+133. NINA: You're doing the voice, Declan, the quiet thinking voice. That means you're going, so call me after.
     니나: 그 목소리 나오네요, 데클런. 조용히 생각하는 목소리. 갈 거라는 뜻이잖아요. 다녀와서 전화해요.
 
 134. FRANKIE: She's right that you're going, and I'm the one who's driving.
     프랭키: 저 사람 말대로 넌 간다. 그리고 운전은 내가 해.
 
-135. DECLAN: Then I'm calling him first, from the prepaid you bought me at CVS instead of my phone, and I'll do it outside, where it's quiet.
+135. DECLAN: Then I'm calling him first, on the prepaid you bought me at CVS, not on my phone. And I'll do it outside, where it's quiet.
     데클런: 그럼 먼저 전화할게. 내 폰 말고 형이 CVS에서 사 준 선불폰으로. 밖에서, 조용한 데서.
 
 136. REED: Callum Reed.
@@ -425,7 +425,7 @@
 137. DECLAN: It's Declan Walsh. You gave me your card in January and told me to call when the divorces got boring.
     데클런: 데클런 월시예요. 1월에 명함 주시면서 이혼 사건이 지루해지면 전화하라고 하셨잖아요.
 
-138. REED: Declan, from a 617 number, so you went home to Boston, which was a smart move. Washington's been hard on you this spring.
+138. REED: Declan, calling from a 617 number. So you went home to Boston, which was smart. Washington's been hard on you this spring.
     리드: 데클런. 617 번호네. 보스턴 집에 갔구나, 잘했어. 이번 봄에 워싱턴이 당신한테 좀 가혹했지.
 
 139. DECLAN: I've been doing some math, Callum, and it comes out to nineteen times. You know what I mean.

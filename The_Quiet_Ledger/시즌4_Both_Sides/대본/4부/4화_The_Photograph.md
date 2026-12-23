@@ -44,8 +44,8 @@
 010. DIANE: Some do, mostly for his graduation picture. Nobody ever asks about the chess.
     다이앤: 좀 있죠. 대부분 졸업 사진 때문에요. 체스에 대해선 아무도 안 물어요.
 
-011. DECLAN: I'd have thought the chess would be the fun part of the story, Diane.
-    데클런: 체스가 그 얘기에서 제일 재밌는 부분일 줄 알았는데요, 다이앤.
+011. DECLAN: I'd have thought the chess would be the fun part of the story.
+    데클런: 체스가 그 얘기에서 제일 재밌는 부분일 줄 알았는데요.
 
 012. DIANE: Honestly, it isn't a good picture, because you can't really see his face.
     다이앤: 솔직히 좋은 사진이 아니라서요. 얼굴이 잘 안 보이거든요.
@@ -290,7 +290,7 @@
 092. DIANE: Three copies, and here they are, still warm. Did you find the picture? It's a shame about his face, isn't it?
     다이앤: 세 장, 여기 있어요. 아직 따끈해요. 사진 찾으셨어요? 얼굴이 안 나와서 아쉽죠?
 
-093. DECLAN: We found what we came for. Here's seventy-five cents, and a receipt, please?
+093. DECLAN: We found what we came for. Here's seventy-five cents. Could I get a receipt, please?
     데클런: 찾으러 온 건 찾았어요. 여기 75센트요. 영수증 부탁해도 될까요?
 
 094. DIANE: A receipt for seventy-five cents? In thirty-one years, nobody has ever asked me for that.
@@ -320,7 +320,7 @@
 102. DIANE: Then drive safely, and come back in the summer, when the lake is blue and the brats are on the grill. In October, the wind off the lake is just rude.
     다이앤: 그럼 조심히 가시고, 여름에 또 오세요. 호수가 파랗고 그릴에 소시지가 올라갈 때요. 10월엔 호수 바람이 그냥 무례해요.
 
-103. DECLAN: We'll come back. Tell the council to fix the step before another sign.
+103. DECLAN: We'll come back. Tell the council to fix the step before they buy another sign.
     데클런: 다시 올게요. 시 의회에 표지판 또 사기 전에 계단부터 고치라고 전해 주세요.
 
 104. TESS: Put both pictures on the table, side by side, and don't talk yet.

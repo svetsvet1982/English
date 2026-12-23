@@ -203,7 +203,7 @@
 063. LENA: She's not hurt, and nobody's inside. There's no damage, no threat in words, nothing broken. Only flowers and a card.
     레나: 안 다치셨고, 안에 아무도 없어요. 부서진 것도, 말로 된 협박도, 깨진 것도 없어요. 꽃이랑 카드뿐이에요.
 
-064. TESS: Only flowers and a card, which is worse than a broken window.
+064. TESS: Only flowers and a card. That's worse than a broken window.
     테스: 꽃이랑 카드뿐. 그게 깨진 유리창보다 더 나쁘지.
 
 065. DECLAN: Yesterday by the canal, Viktor said the people he worked for never break windows. When they're unhappy, he said, they send something beautiful to someone you love.

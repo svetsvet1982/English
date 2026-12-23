@@ -35,7 +35,7 @@
 007. LENA: That's a strange sentence. If they balance, what's the problem?
     레나: 이상한 문장이네요. 맞아떨어지면 뭐가 문제예요?
 
-008. DECLAN: That's what I loved about it. Her books balance perfectly, to the penny, and that's exactly what's bothering her.
+008. DECLAN: That's what I loved about it. Her books balance perfectly, to the penny, and that's what's bothering her.
     데클런: 내가 그게 좋았어요. 장부가 1센트까지 완벽하게 맞는데, 바로 그게 그 사람을 괴롭히는 거예요.
 
 009. LENA: Explain bail to me before we get there. In my family, nobody ever got arrested, because my mother would have been worse than any judge.
@@ -101,8 +101,8 @@
 029. LENA: And all thirty-six letters went through the same mailman.
     레나: 그리고 서른여섯 통이 전부 같은 우체부를 거쳤고요.
 
-030. DECLAN: Thirty-six different names on the envelopes, one mailman in the middle, and that mailman lives in Wilmington, Delaware. Anyway, that's why I like fee lines.
-    데클런: 봉투에 이름은 서른여섯 개가 다 다른데, 중간 우체부는 하나예요. 그 우체부가 델라웨어 윌밍턴에 살고요. 아무튼, 그래서 내가 수수료 줄을 좋아해요.
+030. DECLAN: Thirty-six different names on the envelopes, one mailman in the middle, and that mailman lives in Wilmington, Delaware. That's why I always read the fee lines.
+    데클런: 봉투에 이름은 서른여섯 개가 다 다른데, 중간 우체부는 하나예요. 그 우체부가 델라웨어 윌밍턴에 살고요. 그래서 내가 수수료 줄을 꼭 읽는 거예요.
 
 031. OWEN: It's Owen. The train Wi-Fi keeps dropping me somewhere around Baltimore.
     오언: 오언이에요. 기차 와이파이가 볼티모어 근처에서 자꾸 끊겨서요.
@@ -218,8 +218,8 @@
 068. LORRAINE: Then I saw that every single one was twenty-five hundred dollars. Real people give odd numbers, Mister Walsh. They give fifty, or seventy-five, or thirty-three because it's their son's age.
     로레인: 그러다 한 장도 빠짐없이 2,500달러라는 걸 봤어요. 진짜 사람들은 이상한 숫자를 내요, 월시 씨. 50달러, 75달러, 아니면 아들 나이라서 33달러.
 
-069. DECLAN: That's exactly right. Real money is messy, because real people are messy.
-    데클런: 딱 맞아요. 진짜 돈은 지저분해요. 진짜 사람이 지저분하니까요.
+069. DECLAN: You're right about that. Real money is messy, because real people are messy.
+    데클런: 맞아요. 진짜 돈은 지저분해요. 진짜 사람이 지저분하니까요.
 
 070. LORRAINE: Then I went down to the fee lines, because I always check that the bank charged us correctly. They overcharged us once in twenty nineteen, and I've never forgiven them.
     로레인: 그다음에 수수료 줄로 내려갔어요. 은행이 제대로 떼 갔는지 늘 확인하거든요. 2019년에 한 번 더 떼 간 적이 있는데, 아직도 용서 안 했어요.

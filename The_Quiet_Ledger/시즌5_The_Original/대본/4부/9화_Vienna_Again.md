@@ -227,8 +227,8 @@
 071. VIKTOR: No one knew, Inspector. A clerk sees every paper and signs none. But a clerk who is clever keeps a copy for the day he needs to be expensive.
     빅토르: 아무도 몰랐습니다, 경감님. 사무원은 모든 종이를 보지만 아무것에도 서명하지 않습니다. 하지만 영리한 사무원은 자기가 비싸져야 할 날을 위해 사본을 남겨 두죠.
 
-072. DECLAN: I'm giving you only one page, Inspector. The rest of the book is about other people, and other people have lawyers too.
-    데클런: 한 쪽만 드립니다, 경감님. 나머지는 다른 사람들 얘기고, 다른 사람들도 변호사가 있으니까요.
+072. DECLAN: Expensive is the right word, Viktor. Are you giving the Inspector the whole book today?
+    데클런: 비싸진다는 말, 딱 맞네요, 빅토르. 오늘 경감님한테 장부를 통째로 주시는 거예요?
 
 073. VIKTOR: Only one page. The rest is about other people, and they have lawyers too.
     빅토르: 한 쪽만이요. 나머지는 다른 사람들 얘기고, 그 사람들도 변호사가 있으니까요.
@@ -332,8 +332,8 @@
 106. NAGL: Herr Anselm, will you give me the page and the envelope of receipts voluntarily, for my file, with a copy for Frau Lechner's safe?
     나글: 안셀름 씨, 이 쪽과 영수증 봉투를 자발적으로 제 파일에 주시겠어요? 레흐너 씨 금고에 넣을 사본도 만들고요.
 
-107. VIKTOR: Mister Walsh, make whatever calls you need to make. I have to telephone my ministry and then the Slovak side.
-    빅토르: 월시 씨, 필요한 전화 하세요. 저는 내무부에, 그다음엔 슬로바키아 쪽에 전화해야 해요.
+107. VIKTOR: Voluntarily, Inspector, and gladly. Anna will make the copy, and I'll sign whatever you put in front of me.
+    빅토르: 자발적으로, 기꺼이 드리겠습니다, 경감님. 사본은 안나가 만들 거고, 경감님이 내미는 건 뭐든 서명하겠습니다.
 
 108. NAGL: Mister Walsh, make your calls. I need my ministry and the Slovak side.
     나글: 월시 씨, 전화하세요. 저는 내무부와 슬로바키아 쪽에 연락해야 해요.
@@ -380,8 +380,8 @@
 122. DECLAN: Thursday morning. The Senate votes Thursday afternoon, Washington time.
     데클런: 목요일 아침이라. 상원은 워싱턴 시간 목요일 오후에 표결하는데.
 
-123. NAGL: Declan, it's two thirty here, and I'm already packing. Tess heard about it from Owen, and she's coming too.
-    나글: 데클런, 여긴 2시 반이고, 벌써 짐 싸고 있어요. 테스가 오언한테 듣고 같이 온대요.
+123. NAGL: I know, Mister Walsh. The law has its own calendar, and a Slovak judge doesn't read the American one.
+    나글: 알아요, 월시 씨. 법에는 법의 달력이 있어요. 슬로바키아 판사는 미국 달력을 보지 않아요.
 
 124. LENA: Declan, I'm packing. Tess heard from Owen, and she's coming too.
     레나: 데클런, 짐 싸고 있어요. 테스가 오언한테 듣고 같이 온대요.
@@ -389,8 +389,8 @@
 125. DECLAN: Tess isn't with the Bureau anymore, Lena. What's she going to do, carry your bag?
     데클런: 테스는 이제 FBI 사람이 아니잖아요, 레나. 뭘 하려고요, 가방 들어 주려고요?
 
-126. LENA: I'll meet you at the airport with a cup of bad coffee. And Lena, you haven't given me a word today.
-    레나: 공항에 맛없는 커피 한 잔 들고 마중 갈게요. 그리고 레나, 오늘 단어 아직 안 줬어요.
+126. LENA: She says she'll carry the receipts, Declan, and that you of all people will understand.
+    레나: 영수증을 들어 주겠대요, 데클런. 다른 사람은 몰라도 당신은 이해할 거라면서요.
 
 127. DECLAN: I'll meet you with bad coffee. You haven't given me a word today.
     데클런: 맛없는 커피 들고 마중 갈게요. 오늘 단어 아직 안 줬어요.

@@ -104,7 +104,7 @@
 030. DECLAN: You don't have to defend me to the whole street, Frankie.
     데클런: 거리 전체를 상대로 날 변호할 필요 없어, 형.
 
-031. FRANKIE: Thirty seconds is how a rumor starts on this street, Dec. Ma's been working the phones since Tuesday like it's the parish bake sale, and nobody hangs up on Ma.
+031. FRANKIE: On this street, Dec, a rumor only needs thirty seconds to start. Ma's been working the phones since Tuesday like it's the parish bake sale, and nobody hangs up on Ma.
     프랭키: 이 거리에선 30초면 소문이 시작돼, 데크. 엄마는 화요일부터 성당 빵 바자회라도 하는 것처럼 전화를 돌리고 있어. 엄마 전화는 아무도 못 끊고.
 
 032. DECLAN: That's what worries me. Ma at a bake sale is dangerous.
@@ -140,8 +140,8 @@
 042. NORA: Eileen, I didn't mean anything by it.
     노라: 아일린, 나쁜 뜻은 없었어.
 
-043. EILEEN: I know you are, and that's the trouble with repeating. Declan has been catching forged documents since he was twenty-three years old, and that's exactly why they're angry with him.
-    아일린: 알아. 그게 옮기는 말의 문제야. 데클런은 스물세 살 때부터 위조 문서를 잡아 왔어. 그 사람들이 데클런한테 화난 게 바로 그 때문이야.
+043. EILEEN: I know you didn't, and that's the trouble with repeating. Declan has been catching forged documents since he was twenty-three years old, and that's why they're angry with him.
+    아일린: 그런 뜻 아닌 거 알아. 그게 말을 옮기는 것의 문제야. 데클런은 스물세 살 때부터 위조 문서를 잡아 왔어. 그 사람들이 데클런한테 화난 게 바로 그 때문이야.
 
 044. FRANKIE: She's right, Nora. I've seen his work in court. When a forger sees my brother walk in, he asks his lawyer for a glass of water.
     프랭키: 엄마 말이 맞아요, 노라 아주머니. 법정에서 얘가 일하는 거 봤어요. 위조범들은 내 동생이 들어오는 걸 보면 변호사한테 물 한 잔 달라고 해요.
@@ -221,8 +221,8 @@
 069. EILEEN: Rose, sweetheart, give me a hug. Kate, you look wonderful, and you brought a pie, so you're forgiven for everything.
     아일린: 로즈, 우리 강아지, 안아 보자. 케이트, 아주 좋아 보이는구나. 게다가 파이까지 가져왔으니 다 용서해 줄게.
 
-070. KATE: I didn't know I needed forgiving, Eileen, but I'll take it. Hello, Declan. You look like a man who hasn't slept since Tuesday.
-    케이트: 용서받을 일이 있는 줄 몰랐는데요, 어머님, 그래도 받을게요. 안녕, 데클런. 화요일 이후로 한숨도 못 잔 사람 얼굴이네.
+070. KATE: I didn't know I needed forgiving, Eileen, but I'll take it. Hello, Declan. You look like you haven't slept since Tuesday.
+    케이트: 용서받을 일이 있는 줄 몰랐는데요, 어머님, 그래도 받을게요. 안녕, 데클런. 화요일 이후로 한숨도 못 잔 얼굴이네.
 
 071. DECLAN: I slept Thursday, about four hours. Hi, Rosie. You look taller.
     데클런: 목요일에 잤어. 네 시간쯤. 안녕, 로지. 키 컸네.

@@ -77,8 +77,8 @@
 021. ROSE: Like when Mom put a deposit on my prom dress?
     로즈: 엄마가 내 프롬 드레스에 계약금 건 거랑 비슷해?
 
-022. DECLAN: That's exactly how it works. And "obligation authority" is the permission to make those promises, up to a limit. Think of it as the credit limit on the office's credit card.
-    데클런: 딱 그렇게 돌아가. 그리고 '약정 권한'은 그런 약속을 할 수 있는 허락이야, 한도까지. 그 사무실 신용카드의 한도라고 생각하면 돼.
+022. DECLAN: That's how it works. And "obligation authority" is the permission to make those promises, up to a limit. Think of it as the credit limit on the office's credit card.
+    데클런: 그렇게 돌아가는 거야. 그리고 '약정 권한'은 그런 약속을 할 수 있는 허락이야, 한도까지. 그 사무실 신용카드의 한도라고 생각하면 돼.
 
 023. ROSE: So the box says that office was allowed to promise up to three million dollars. Fine, but why does a typo matter?
     로즈: 그러니까 그 사무실은 300만 달러까지 약속할 수 있었다는 칸이네. 알았어. 근데 오타가 왜 중요해?
@@ -230,8 +230,8 @@
 072. OKAFOR: There's a list of offices, not names: three seats for the Comptroller, and one each for Legal, Procurement and Security.
     오카포: 이름 말고 부서 목록이 있어요. 회계감사관실 세 자리, 법무실·조달·보안 각 한 자리.
 
-073. DECLAN: Offices instead of names. Howard did exactly the same thing with his meeting lists in 2016.
-    데클런: 이름 대신 부서. 하워드도 2016년에 회의 명단을 정확히 그렇게 만들었어요.
+073. DECLAN: Offices instead of names. Howard did the same thing with his meeting lists in 2016.
+    데클런: 이름 대신 부서. 하워드도 2016년에 회의 명단을 똑같이 만들었어요.
 
 074. OKAFOR: There's one name, though, at the bottom of the cover. It says, "Template working group — lead: D. Albright."
     오카포: 그래도 표지 맨 아래에 이름이 하나 있어요. "템플릿 작업반 — 책임자: D. 올브라이트."
@@ -278,8 +278,8 @@
 088. OKAFOR: You don't owe me anything. I learned in March that doing everything right doesn't protect you, but I still do it right, because it's the only part I control.
     오카포: 신세 진 거 없어요. 3월에 배웠어요. 모든 걸 제대로 해도 나를 지켜 주진 않는다는 걸요. 그래도 여전히 제대로 해요. 내가 통제할 수 있는 건 그것뿐이니까.
 
-089. DECLAN: Then I'll do it right too, Okafor, even if I hate where it goes.
-    데클런: 그럼 저도 제대로 할게요, 오카포. 그게 어디로 가든, 아무리 싫어도요.
+089. DECLAN: Then I'll do it right too, even if I hate where it goes.
+    데클런: 그럼 저도 제대로 할게요. 그게 어디로 가든, 아무리 싫어도요.
 
 090. GRACE: You're eleven minutes late, Declan, and you brought two coffees after noon.
     그레이스: 11분 늦었어요, 데클런. 그리고 정오 지나서 커피를 두 잔이나 들고 왔네요.
@@ -380,8 +380,8 @@
 122. GRACE: Then whoever wore the gloves sat at the east end of the second floor, and sat by Howard's window in 2016, and visited him in jail this spring. That's a lot of gloves.
     그레이스: 그럼 그 장갑 낀 사람은 2층 동쪽 끝에 앉았고, 2016년엔 하워드 창가에 앉았고, 올봄엔 구치소에 면회를 갔네요. 장갑이 참 많네요.
 
-123. DECLAN: I know it's a lot of gloves, Grace. I'm asking you for a few days, not a miracle.
-    데클런: 장갑이 많은 거 알아요, 그레이스. 기적을 달라는 게 아니라 며칠만 달라는 거예요.
+123. DECLAN: I know it's a lot of gloves. I'm asking you for a few days, not a miracle.
+    데클런: 장갑이 많은 거 알아요. 기적을 달라는 게 아니라 며칠만 달라는 거예요.
 
 124. GRACE: You promised Calloway she'd hear everything first, and this is the biggest thing either of us has found.
     그레이스: 캘러웨이한테 모든 걸 제일 먼저 알리겠다고 약속했잖아요. 그리고 이건 우리 둘이 찾은 것 중 제일 큰 거예요.

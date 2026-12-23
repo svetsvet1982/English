@@ -50,7 +50,7 @@
 012. DECLAN: And then you put the laptop on the freezer so you wouldn't step on it.
     데클런: 그리고 밟지 않으려고 노트북을 냉동고 위에 올려놨고요.
 
-013. BONNIE: Then I put some towels on it so it wouldn't get dusty, and the laundry basket on top, and then everything happened that night, and I forgot it completely.
+013. BONNIE: Then I put some towels on it so it wouldn't get dusty, with the laundry basket on top. Then everything happened that night, and I forgot all about it.
     보니: 그러고 먼지 앉지 말라고 수건을 덮고, 그 위에 빨래 바구니를 올렸어요. 그런데 그날 밤 그 일이 다 터져서 까맣게 잊어버렸어요.
 
 014. DECLAN: Bonnie, listen to me carefully. Don't plug it in, don't open it, and don't let anybody near it.
@@ -287,8 +287,8 @@
 091. LENA: So it's like Bonnie's oven, but more expensive and without the meatloaf pan.
     레나: 그러니까 보니 오븐 같은 거네요. 더 비싸고 미트로프 팬이 없을 뿐.
 
-092. OWEN: That's exactly right. Kestrel's lawyers signed the consent at noon, so we're allowed to open it, and since the battery is dead, I'm plugging it into the wall.
-    오언: 바로 그거예요. 케스트럴 변호사들이 정오에 동의서에 서명해서 열어 봐도 되고요. 배터리가 나갔으니 벽에 꽂을게요.
+092. OWEN: Pretty much. Kestrel's lawyers signed the consent at noon, so we're allowed to open it, and since the battery is dead, I'm plugging it into the wall.
+    오언: 대충 그렇죠. 케스트럴 변호사들이 정오에 동의서에 서명해서 열어 봐도 되고요. 배터리가 나갔으니 벽에 꽂을게요.
 
 093. LENA: So it goes into the rozetka, Walsh. Good words always come back the same day.
     레나: 그러니까 로제트카에 꽂는 거네요, 월시. 좋은 단어는 늘 그날 바로 돌아와요.
@@ -368,7 +368,7 @@
 118. TESS: Then you have a name and a country. Give me the travel request, Declan, and a pen I can't keep.
     테스: 그럼 이름이랑 나라가 생겼네. 출장 신청서 줘, 데클런. 그리고 내가 가져가면 안 되는 펜도.
 
-119. DECLAN: There are two travelers, Walsh and Sokol, going to Dubai. I crossed out "to be determined" with a lot of feeling.
+119. DECLAN: Two travelers, Walsh and Sokol, destination Dubai. I crossed out "to be determined" with a lot of feeling.
     데클런: 출장자 두 명, 월시랑 소콜, 목적지 두바이. "추후 결정"은 감정을 듬뿍 실어서 줄 그어 지웠어.
 
 120. TESS: I'm signing it now, but before I do, Lena, I need to talk to you, and I'd rather do it here than in my office.
@@ -449,7 +449,7 @@
 145. LENA: "Plug back in." She wrote herself a reminder and forgot it, and that's why we have Dubai.
     레나: "다시 꽂을 것." 자기한테 메모를 써 놓고 잊어버렸고, 그 덕에 우리가 두바이를 얻었네요.
 
-146. DECLAN: It's one small entry that nobody read, Lena. Somebody unplugged a laptop, and somebody else just sent you a letter, and those are both entries in somebody's book.
+146. DECLAN: It's one small entry that nobody read, Lena. Somebody unplugged a laptop, and somebody else just sent you a letter. Both are entries in somebody's book.
     데클런: 아무도 안 읽은 작은 한 줄이에요, 레나. 누구는 노트북 플러그를 뽑았고, 누구는 방금 당신한테 편지를 보냈어요. 둘 다 누군가의 장부에 적힌 한 줄이에요.
 
 147. LENA: Then where is the other side of my letter, Walsh?

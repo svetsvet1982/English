@@ -62,7 +62,7 @@
 016. DECLAN: Sud'ya. That sounds like somebody who doesn't laugh at my jokes.
     데클런: 수디야. 내 농담에 안 웃는 사람 같은 소리네요.
 
-017. LENA: It also means referee, in football. In Kharkiv nobody loves the referee, and everybody shouts at him, but nobody would ever play a match without one either.
+017. LENA: It also means referee, in football. In Kharkiv nobody loves the referee and everybody shouts at him, but nobody would ever play a match without one.
     레나: 축구에서 심판이라는 뜻도 돼요. 하르키우에선 아무도 심판을 안 좋아하고 다들 소리를 지르지만, 심판 없이 경기하려는 사람은 아무도 없어요.
 
 018. TESS: That's the best description of a judge I've heard all year, Lena.
@@ -269,8 +269,8 @@
 085. TESS: The White House just announced that the President will speak tonight at eight. Six minutes, they say, from the Oval Office.
     테스: 백악관이 방금 대통령이 오늘 밤 8시에 연설한다고 발표했어. 집무실에서 6분이래.
 
-086. OWEN: Six minutes for one injunction? He only gave nine for the whole election.
-    오언: 금지명령 하나에 6분이요? 선거 전체에도 9분밖에 안 썼는데요.
+086. OWEN: Six minutes for one injunction? His victory speech on election night was only nine.
+    오언: 금지명령 하나에 6분이요? 선거 날 밤 당선 연설도 9분밖에 안 했는데요.
 
 087. GRACE: He isn't speaking to the judge. He's speaking to every mayor who's watching tonight.
     그레이스: 판사한테 말하는 게 아니에요. 오늘 밤 보고 있는 모든 시장한테 말하는 거예요.
@@ -329,7 +329,7 @@
 105. PRESIDENT: To every officer who went to Dayton and came home without a single incident, thank you. You did your duty, and you did it with care.
     대통령(TV): 데이턴에 갔다가 단 한 건의 사고도 없이 돌아온 모든 요원 여러분, 감사합니다. 여러분은 임무를 다했고, 신중하게 해냈습니다.
 
-106. GRACE: That part is true, and he knows it. The officers behaved perfectly, guarded two buildings, and went home, which is exactly why he can thank them on television.
+106. GRACE: That part is true, and he knows it. The officers behaved perfectly, guarded two buildings, and went home. That's why he can thank them on television.
     그레이스: 그 부분은 사실이고, 본인도 알아요. 요원들은 완벽하게 행동했고, 건물 두 채를 지키고 집에 갔어요. 그러니까 TV에서 고맙다고 할 수 있는 거예요.
 
 107. PRESIDENT: Our country has always been safest when help arrives in time. Good night, and God bless America.

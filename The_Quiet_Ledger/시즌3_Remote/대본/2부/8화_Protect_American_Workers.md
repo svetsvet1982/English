@@ -68,8 +68,8 @@
 018. TESS: What's on the forty-first floor that's more important than the President of the United States?
     테스: 41층에 뭐가 있길래 미국 대통령보다 중요해?
 
-019. DECLAN: Nothing, Tess, and that's exactly the problem. It's an empty apartment in the Marina, and somebody pays for it like it's their mother's nursing home.
-    데클런: 아무것도 없어, 테스. 그게 바로 문제야. 마리나에 있는 빈 아파트인데, 누가 그걸 자기 엄마 요양원 비용처럼 꼬박꼬박 내고 있어.
+019. DECLAN: Nothing, Tess, and that's the problem. It's an empty apartment in the Marina, and somebody pays for it like it's their mother's nursing home.
+    데클런: 아무것도 없어, 테스. 그게 문제야. 마리나에 있는 빈 아파트인데, 누가 그걸 자기 엄마 요양원 비용처럼 꼬박꼬박 내고 있어.
 
 020. LENA: The service charge and the electricity are paid on the first of every month, and nobody has slept there in three years.
     레나: 관리비랑 전기요금이 매달 1일에 나가요. 그런데 3년 동안 거기서 잔 사람이 없어요.
@@ -329,7 +329,7 @@
 105. DECLAN: You want a joke in a report to headquarters? Tess, I've waited my whole career for this.
     데클런: 본부 보고서에 농담을 넣으라고? 테스, 내가 평생 이 순간을 기다렸어.
 
-106. TESS: It's not a joke, and that's exactly why it'll work.
+106. TESS: It's not a joke, and that's why it'll work.
     테스: 농담이 아니야. 그래서 먹히는 거고.
 
 107. OWEN: Can I ask something? With the new money, does the budget include a pencil sharpener?
@@ -395,8 +395,8 @@
 127. LENA: It's not a raise, Walsh. Tess said it's a budget with eyes.
     레나: 월급 인상이 아니에요, 월시. 테스가 눈 달린 예산이라고 했잖아요.
 
-128. DECLAN: Everybody got a budget tonight, Lena, the task force, the weekly report, and that apartment on forty-one.
-    데클런: 오늘 밤엔 다들 예산을 받았어, 레나. 태스크포스도, 주간 보고도, 그리고 41층 그 집도.
+128. DECLAN: Everybody got a budget tonight, Lena: the task force, the room, and that apartment on forty-one.
+    데클런: 오늘 밤엔 다들 예산을 받았어, 레나. 태스크포스도, 우리 방도, 그리고 41층 그 집도.
 
 129. LENA: The apartment's budget is older than ours, and it never needs a report.
     레나: 그 집 예산은 우리 것보다 오래됐어요. 그리고 보고서도 필요 없죠.

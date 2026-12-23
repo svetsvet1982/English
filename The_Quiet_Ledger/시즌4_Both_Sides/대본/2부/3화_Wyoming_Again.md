@@ -14,7 +14,7 @@
 
 ## 대본
 
-001. LENA: The pilot said "Welcome to Cheyenne," and then the plane dropped about fifty feet, and the man next to me didn't even look up from his newspaper. Is that normal here, Walsh?
+001. LENA: The pilot said "Welcome to Cheyenne," and then the plane dropped about fifty feet. The man next to me didn't even look up from his newspaper. Is that normal here, Walsh?
     레나: 기장이 "샤이엔에 오신 걸 환영합니다" 하더니 비행기가 15미터쯤 뚝 떨어졌어요. 근데 옆자리 남자는 신문에서 눈도 안 떼더라고요. 여기선 그게 정상이에요, 월시?
 
 002. DECLAN: The rental guy says that wasn't wind, just Wyoming clearing its throat.
@@ -257,8 +257,8 @@
 081. LENA: No, but it tells us where Alex Grant's hand went to school. It doesn't tell us who owns the hand, or who pays it.
     레나: 네. 하지만 Alex Grant의 손이 어디서 학교를 다녔는지는 알려 줘요. 그 손의 주인이 누군지도, 누가 그 손에 돈을 내는지도 알려 주지 않고요.
 
-082. DECLAN: I'm writing that on the left side, exactly the way you said it.
-    데클런: 그거 왼쪽에 적을게요. 당신이 말한 그대로.
+082. DECLAN: I'm writing that on the left side, word for word.
+    데클런: 그거 왼쪽에 적을게요. 한 글자도 안 바꾸고.
 
 083. LENA: And look at today's date, Declan. It's the fourteenth of May.
     레나: 그리고 오늘 날짜 봐요, 데클런. 5월 14일이에요.
@@ -278,7 +278,7 @@
 088. DECLAN: Do those nineteen companies ever get any mail?
     데클런: 그 열아홉 곳 앞으로 우편물이 오긴 해요?
 
-089. JUNE: That's funny you'd ask. For eleven months, there wasn't one letter for any of them. Not a tax notice, not a catalog, not even a menu from the pizza place on the corner.
+089. JUNE: Funny you should ask. For eleven months, there wasn't one letter for any of them. Not a tax notice, not a catalog, not even a menu from the pizza place on the corner.
     준: 그걸 묻다니 재밌네요. 열한 달 동안 그 회사들 앞으로 편지가 한 통도 없었어요. 세금 고지서도, 카탈로그도, 길모퉁이 피자집 메뉴판도요.
 
 090. LENA: And then something came.

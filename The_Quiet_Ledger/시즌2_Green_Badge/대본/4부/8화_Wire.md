@@ -120,8 +120,8 @@
 035. RUIZ: It's four-thirty. We should get you into your own car, so you arrive the way you always arrive.
     루이스: 4시 반이에요. 이제 본인 차에 타셔야 해요. 늘 도착하던 방식 그대로 도착하시게.
 
-036. DENISE: I always arrive seven minutes early, and Celeste always arrives four minutes late, so she can watch me waiting, and so I always look like the one who needs something.
-    데니스: 난 늘 7분 일찍 가고, 셀레스트는 늘 4분 늦게 와. 내가 기다리는 걸 보려고. 그래야 내가 늘 뭔가 아쉬운 쪽처럼 보이니까.
+036. DENISE: I always arrive seven minutes early, and Celeste always arrives four minutes late. That way she can watch me waiting, and I always look like the one who needs something.
+    데니스: 난 늘 7분 일찍 가고, 셀레스트는 늘 4분 늦게 와. 그래야 내가 기다리는 걸 볼 수 있고, 내가 늘 뭔가 아쉬운 쪽처럼 보이니까.
 
 037. DECLAN: Then be eight minutes early tonight, and let her watch you wait a little longer.
     데클런: 그럼 오늘은 8분 일찍 가. 좀 더 오래 기다리는 걸 보여 주라고.

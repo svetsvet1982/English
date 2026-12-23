@@ -41,8 +41,8 @@
 009. LENA: I couldn't sleep either, so I wanted to hear you before ten.
     레나: 나도 잠이 안 와서요. 10시 전에 목소리 듣고 싶었어요.
 
-010. DECLAN: Lena, it's two in the morning there.
-    데클런: 레나, 거긴 새벽 2시예요.
+010. DECLAN: Lena, you should be asleep.
+    데클런: 레나, 지금 자고 있어야 할 시간이잖아요.
 
 011. LENA: I'm on my kitchen floor with tea, and I'm going in at four to watch it with Owen. Raymond promised to open the door for us.
     레나: 부엌 바닥에 앉아서 차 마시고 있어요. 4시에 사무실 가서 오언이랑 같이 볼 거예요. 레이먼드가 문 열어 주겠다고 약속했어요.
@@ -119,8 +119,8 @@
 035. NAGL: The three objects stay with the case until the examination closes: the glove, the student card, and the pencil. This paper says where they are and who holds them.
     나글: 세 가지 물건은 조사가 끝날 때까지 사건 기록에 남습니다. 장갑, 학생증, 연필이요. 이 종이에는 그것들이 어디 있고 누가 보관하는지 적혀 있습니다.
 
-036. GARY: I signed for packages for thirty-four years, ma'am. I know exactly what a signature means when something isn't yours to keep yet, and I know you hand it over carefully.
-    게리: 34년 동안 소포에 서명했어요, 경감님. 아직 내 것이 아닌 물건에 서명한다는 게 무슨 뜻인지 정확히 알아요. 조심해서 넘겨야 한다는 것도요.
+036. GARY: I signed for packages for thirty-four years, ma'am. I know what it means to sign for something that isn't yours to keep yet.
+    게리: 34년 동안 소포에 서명했어요, 경감님. 아직 내 것이 아닌 물건에 서명한다는 게 무슨 뜻인지 알아요.
 
 037. NAGL: When the case closes, they'll go to his mother by courier, with another receipt. In Austria, we don't lose things twice.
     나글: 사건이 끝나면 또 다른 인수증과 함께 쿠리어로 어머님께 갑니다. 오스트리아는 같은 걸 두 번 잃어버리지 않습니다.
@@ -224,7 +224,7 @@
 070. GARY: She closed the folder and walked out. Nobody back home ends things like that.
     게리: 폴더를 덮고 나가 버렸어요. 우리 동네에선 아무도 그렇게 안 끝내요.
 
-071. DECLAN: Nobody back home finishes anything that fast, Gary. That was eleven minutes from start to finish, four of them were in German, and she never once looked at the cameras.
+071. DECLAN: Nobody back home finishes anything that fast, Gary. That was eleven minutes from start to finish, four of them in German, and she never once looked at the cameras.
     데클런: 우리 동네에선 아무도 뭘 그렇게 빨리 안 끝내죠, 게리. 처음부터 끝까지 11분, 그중 4분은 독일어였고, 경감님은 카메라를 한 번도 안 봤어요.
 
 072. ALOIS: Mister Voss, I am Alois Hechenberger, and I'm sorry my English is slow.

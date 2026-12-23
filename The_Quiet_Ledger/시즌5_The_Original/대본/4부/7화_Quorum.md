@@ -32,7 +32,7 @@
 006. DECLAN: A colonel who writes things down at midnight. I'd buy that colonel a coffee.
     데클런: 한밤중에 뭘 적어 두는 대령이라. 그 대령한테 커피 한잔 사고 싶네.
 
-007. FRANKIE: You haven't made one joke since I sat down, so you're scared.
+007. FRANKIE: You haven't made one joke since I sat down, which means you're scared.
     프랭키: 내가 앉은 뒤로 농담을 한 번도 안 했어. 그러니까 너 무서운 거지.
 
 008. DECLAN: I'm watching the steps on that television, Frankie, and I'm counting candles, because counting is what I do when I can't do anything else.
@@ -101,8 +101,8 @@
 029. OWEN: About fifty are in the air, and some of them are on the same plane as people who've been yelling at them on television for years.
     오언: 쉰 명쯤 하늘에 있어요. 그중 몇은 몇 년 동안 TV에서 자기한테 소리 지르던 사람들이랑 같은 비행기에 타고 있고요.
 
-030. DECLAN: That's the longest flight in the world, next to a guy you insulted.
-    데클런: 세상에서 제일 긴 비행이네. 자기가 욕했던 사람 옆자리라니.
+030. DECLAN: There's no longer flight in the world than one next to a guy you insulted.
+    데클런: 자기가 욕했던 사람 옆자리만큼 긴 비행은 세상에 없지.
 
 031. ANCHOR: We can now see Representative Haley Okonkwo at the desk below the Speaker's chair. She is one of the House managers for the impeachment, and she is holding a list of names.
     앵커: 지금 의장석 아래 탁자에 헤일리 오콩코 의원이 보입니다. 탄핵 소추위원 가운데 한 명이고, 의원 명단을 들고 있습니다.

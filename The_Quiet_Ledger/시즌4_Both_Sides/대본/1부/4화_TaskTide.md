@@ -47,8 +47,8 @@
 011. OWEN: Eleven people answered him. Most of them said they got paid on Tuesday, and one man left a review of the job.
     오언: 열한 명이 답을 달았어요. 대부분 화요일에 돈 받았다고 했고, 한 남자는 그 일에 리뷰를 남겼어요.
 
-012. DECLAN: Please tell me it was a bad review, Owen.
-    데클런: 제발 나쁜 리뷰였다고 해 줘, 오언.
+012. DECLAN: Please tell me it was a bad review.
+    데클런: 제발 나쁜 리뷰였다고 해 줘.
 
 013. OWEN: It says, "Easy money, good team lead, and I got to keep the boots, five stars."
     오언: 이렇게 쓰여 있어요. "쉬운 돈, 좋은 팀장, 부츠는 가져도 됨, 별 다섯 개."
@@ -59,8 +59,8 @@
 015. DECLAN: He gave five stars to a riot, Owen. My mother gives the parish fish fry three stars, and she's been going every Friday in Lent for forty years.
     데클런: 폭동에 별 다섯 개를 줬네, 오언. 우리 엄마는 본당 생선튀김 행사에 별 세 개 줘. 40년 동안 사순절 금요일마다 다녔는데도.
 
-016. TESS: Owen, I read your email at six this morning, so show me the job posts themselves and not the forum.
-    테스: 오언, 아침 6시에 메일 읽었어. 그러니까 게시판 말고 모집 글 자체를 보여 줘.
+016. TESS: Owen, I read your email at six this morning. Show me the actual job posts, not the forum.
+    테스: 오언, 아침 6시에 메일 읽었어. 게시판 말고 실제 모집 글을 보여 줘.
 
 017. OWEN: The posts were taken down on Saturday night, but two workers saved pictures of them and shared them on the forum. Here's Boston, both of them side by side.
     오언: 글은 토요일 밤에 내려갔어요. 근데 노동자 두 명이 사진으로 저장해서 게시판에 올렸어요. 이게 보스턴이에요. 두 개 나란히요.
@@ -107,7 +107,7 @@
 031. OWEN: It's the same in both cities. There were two posts each, one for each side of the same place, on the same Saturday, with the same words.
     오언: 두 도시 다 똑같아요. 도시마다 글이 두 개씩, 같은 장소의 양쪽에 하나씩, 같은 토요일에, 같은 문장으로요.
 
-032. LENA: Six job posts, three cities, and one client. In Russian we have a word for a job like this, one you do on the side for a little extra money, and the word is podrabotka.
+032. LENA: Six job posts, three cities, and one client. In Russian we have a word for a job like this, the kind you do on the side for a little extra money. It's podrabotka.
     레나: 모집 글 여섯 개, 도시 셋, 의뢰인 하나. 러시아어엔 이런 일을 가리키는 말이 있어요. 용돈 조금 벌려고 따로 하는 일인데, 포드라봇카라고 해요.
 
 033. DECLAN: So podrabotka is a side job, like when my mother sold Christmas wreaths door to door in the eighties.
@@ -137,8 +137,8 @@
 041. DECLAN: My brother paid more than that for a used boat that doesn't float. For less than Frankie's boat, somebody broke three plazas and put my brother's head on the news.
     데클런: 우리 형은 물에 뜨지도 않는 중고 배에 그보다 더 냈어. 형 배값도 안 되는 돈으로 누군가 광장 세 개를 무너뜨리고 형 머리를 뉴스에 내보냈어.
 
-042. LENA: That's what frightens me, Declan, because it isn't expensive and anybody could pay for it.
-    레나: 그게 무서운 거예요, 데클런. 비싸지 않으니까 누구라도 낼 수 있어요.
+042. LENA: That's what frightens me, Declan. It's so cheap that anybody could pay for it.
+    레나: 그게 무서운 거예요, 데클런. 너무 싸서 누구라도 낼 수 있어요.
 
 043. GRACE: Anybody could pay for one city, Lena, but it takes a particular kind of customer to pay for both sides in three cities on the same afternoon.
     그레이스: 도시 하나라면 누구나 낼 수 있죠, 레나. 근데 같은 오후에 세 도시에서 양쪽 모두에 돈을 내려면 특별한 종류의 고객이어야 해요.
@@ -197,7 +197,7 @@
 061. TESS: A robot isn't a person. You can talk to the robot, but if a human being answers, you close the app.
     테스: 로봇은 사람이 아니지. 로봇이랑은 얘기해도 돼. 근데 사람이 답하면 앱 닫아.
 
-062. DECLAN: That's fair enough, and I'll be polite to the robot, like my mother is polite to the parking meter.
+062. DECLAN: That's fair. I'll be polite to the robot, the way my mother is polite to the parking meter.
     데클런: 알겠어요. 로봇한테 예의 바르게 할게요. 우리 엄마가 주차 미터기한테 그러듯이.
 
 063. GRACE: Look, don't touch, Mister Walsh. In my world, the people who touch are the ones who end up on the evening news.
@@ -206,7 +206,7 @@
 064. OWEN: I'll set up the account this afternoon. What name do you want, Declan?
     오언: 오후에 계정 만들어 둘게요. 이름은 뭘로 할래요, 데클런?
 
-065. DECLAN: I want Dennis Flaherty, who was an altar boy with me at Saint Mark's and stole communion wine every single Sunday.
+065. DECLAN: Make it Dennis Flaherty. He was an altar boy with me at Saint Mark's, and he stole communion wine every single Sunday.
     데클런: 데니스 플래허티로 할래. 세인트 마크 성당에서 나랑 같이 복사였는데, 일요일마다 한 번도 안 빼고 미사주를 훔쳤어.
 
 066. LENA: So you're naming your fake self after a thief.
@@ -380,8 +380,8 @@
 122. DECLAN: That was good thinking, Owen.
     데클런: 잘했어, 오언.
 
-123. LENA: It's almost ten, Declan, your tea is cold, and mine is gone, so should we stop for tonight?
-    레나: 10시 다 됐어요, 데클런. 당신 차는 식었고, 내 건 다 마셨어요. 오늘은 그만할까요?
+123. LENA: It's almost ten, Declan. Your tea is cold and mine is gone, so should we stop for tonight?
+    레나: 10시 다 됐어요, 데클런. 당신 차는 식었고 내 건 다 마셨으니, 오늘은 그만할까요?
 
 124. DECLAN: Give me one minute. My phone just buzzed, and it's the app, not a person.
     데클런: 1분만요. 방금 휴대폰이 울렸는데, 사람 말고 앱이에요.

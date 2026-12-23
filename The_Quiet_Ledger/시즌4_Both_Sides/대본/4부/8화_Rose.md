@@ -35,7 +35,7 @@
 007. FRANKIE: You carried it very well, though. Tara still tells people about it.
     프랭키: 그래도 아주 잘 날랐잖아. 타라가 아직도 사람들한테 그 얘기를 한대.
 
-008. DECLAN: Tara tells people everything. That's why Rose likes her, because Rose never talks first.
+008. DECLAN: Tara tells people everything. That's why Rose likes her. Rose never talks first.
     데클런: 타라는 뭐든 사람들한테 얘기해. 그래서 로즈가 좋아하는 거야. 로즈는 먼저 말을 안 하니까.
 
 009. FRANKIE: Are you going to tell Rosie what you've been doing all fall? Ma says you've been in the Midwest so much you're starting to say "you betcha."
@@ -50,7 +50,7 @@
 012. DECLAN: That's the most balanced thing anybody's done all year.
     데클런: 올해 누가 한 일 중에 제일 균형 잡힌 일이네.
 
-013. FRANKIE: Here's the gate, so text me when you're done. And don't lose another argument without calling me, because I want to watch.
+013. FRANKIE: Here's the gate. Text me when you're done. And don't lose another argument without calling me, because I want to watch.
     프랭키: 정문이다. 끝나면 문자해. 그리고 또 말싸움에서 질 거면 나 부르고 져. 구경하고 싶으니까.
 
 014. DECLAN: I'm not here to argue, Frankie. I'm here to lose on purpose.
@@ -92,8 +92,8 @@
 026. MARCUS: I'll leave you the sofa. One cushion bites, so sit on the left.
     마커스: 소파는 양보할게요. 쿠션 하나가 무니까 왼쪽에 앉으세요.
 
-027. DECLAN: The left side is where I keep the facts anyway, so thank you, Marcus.
-    데클런: 어차피 왼쪽은 내가 사실을 두는 데예요. 고마워요, 마커스.
+027. DECLAN: The left side is where I keep the facts anyway.
+    데클런: 어차피 왼쪽은 내가 사실을 두는 데예요.
 
 028. ROSE: Hi, Dad, you came all the way up here for one day. And Uncle Frankie didn't even come up to say hello.
     로즈: 안녕, 아빠. 하루 있으려고 여기까지 왔네. 근데 프랭키 삼촌은 인사하러 올라오지도 않았어.
@@ -176,7 +176,7 @@
 054. ROSE: It's on the record. Marcus is watching through the glass, and he's going to put it in the staff newsletter.
     로즈: 온 더 레코드야. 마커스가 유리벽 너머로 보고 있어. 직원 소식지에 실을 거야.
 
-055. DECLAN: Let him, because it'll be the only good news in that newsletter all semester.
+055. DECLAN: Let him. It'll be the only good news in that newsletter all semester.
     데클런: 실으라고 해. 이번 학기 그 소식지에서 유일한 좋은 소식일 테니까.
 
 056. ROSE: Let's go outside. Everybody here is pretending not to listen, and badly.
@@ -332,8 +332,8 @@
 106. ROSE: And it's not a hold, Dad. Marcus doesn't hold stories for the government, and I'm not holding one. I'm just a reporter who isn't writing something, which happens every day.
     로즈: 그리고 이건 보도 보류가 아니야, 아빠. 마커스는 정부를 위해 기사를 미루지 않고, 나도 미루는 거 아니야. 그냥 뭔가를 안 쓰고 있는 기자일 뿐이야. 그런 건 매일 있는 일이고.
 
-107. DECLAN: That's exactly right. If Marcus asks, tell him in those words.
-    데클런: 딱 맞아. 마커스가 물으면 그 말 그대로 해.
+107. DECLAN: That's right. If Marcus asks, tell him in those words.
+    데클런: 맞아. 마커스가 물으면 그 말 그대로 해.
 
 108. ROSE: If Marcus asks, I'll tell him my father asked me for a favor and I said yes. He'll give me a speech, and I'll survive it.
     로즈: 마커스가 물으면, 아빠가 부탁했고 내가 들어줬다고 말할 거야. 그럼 연설을 한 번 하겠지. 난 살아남을 거고.
@@ -383,8 +383,8 @@
 123. DECLAN: She didn't ask why. She asked if anybody would get hurt.
     데클런: 왜냐고는 안 물었어요. 누가 다치게 되느냐고 물었어요.
 
-124. LENA: That was the right answer, because it's true. In Russian, daughter is doch'. My mother says it in a special voice when I win an argument with her.
-    레나: 맞는 대답이었어요. 사실이니까요. 러시아어로 딸은 도치예요. 엄마는 내가 말다툼에서 이기면 특별한 목소리로 그 말을 해요.
+124. LENA: That was the right question to ask. In Russian, daughter is doch'. My mother says it in a special voice when I win an argument with her.
+    레나: 딱 맞는 질문을 했네요. 러시아어로 딸은 도치예요. 엄마는 내가 말다툼에서 이기면 특별한 목소리로 그 말을 해요.
 
 125. DECLAN: Doch'. What does the special voice sound like?
     데클런: 도치. 그 특별한 목소리는 어떤데요?
@@ -416,7 +416,7 @@
 134. DECLAN: That's fair enough, Kate. Did she sound all right, not carrying anything heavy?
     데클런: 그건 맞네, 케이트. 괜찮게 들렸어? 무거운 거 지고 있는 것 같지는 않았어?
 
-135. KATE: She sounded like she'd made a promise. She gets very quiet and very proud when she's made one, exactly the same way you do, and it drives me crazy.
+135. KATE: She sounded like she'd made a promise. She gets very quiet and very proud when she's made one, the same way you do, and it drives me crazy.
     케이트: 약속을 한 사람처럼 들렸어. 약속하고 나면 아주 조용하고 아주 뿌듯해하잖아. 당신이랑 똑같이. 그게 날 미치게 해.
 
 136. DECLAN: She made a promise without asking me why. I didn't deserve that, Kate.

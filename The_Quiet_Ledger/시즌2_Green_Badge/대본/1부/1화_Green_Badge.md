@@ -110,7 +110,7 @@
 032. DECLAN: That's twenty-one years of files, Tess, and that includes me.
     데클런: 21년 치 파일이야, 테스. 거기엔 나도 들어가.
 
-033. TESS: That's exactly why Calloway wants you, because nobody knows his habits, his handwriting and his favorite budget codes better than you do.
+033. TESS: That's why Calloway wants you. Nobody knows his habits, his handwriting or his favorite budget codes better than you do.
     테스: 그래서 캘러웨이가 당신을 원하는 거야. 그 사람 습관이랑 필체랑 즐겨 쓰던 예산 코드를 당신보다 잘 아는 사람은 없으니까.
 
 034. DECLAN: And that's why somebody over there will think I'm the other gardener.
@@ -191,7 +191,7 @@
 059. ROSE: The position looks like it came from a real game, because there are pieces on the board that don't do anything. In a made-up problem, every single piece has a job.
     로즈: 이 포지션은 실제 대국에서 가져온 것 같아. 판 위에 아무 역할도 안 하는 기물들이 있거든. 지어낸 문제에서는 기물 하나하나가 다 할 일이 있어.
 
-060. DECLAN: That sounds exactly like something he taught you when you were nine.
+060. DECLAN: That sounds like something he taught you when you were nine.
     데클런: 네가 아홉 살 때 그 아저씨가 가르쳐 준 말이랑 똑같네.
 
 061. ROSE: He did teach me that. I'm going to find the real game, Dad, because if he hid something in it, I want to know what it is before you do.
@@ -209,8 +209,8 @@
 065. ROSE: Wait, is that some kind of spy thing?
     로즈: 잠깐, 그거 무슨 스파이 같은 거야?
 
-066. DECLAN: It's exactly a spy thing. Nobody in that building has a name, not even on the coffee, and I worked there for twenty-one years.
-    데클런: 딱 스파이 같은 거야. 그 건물에선 아무도 이름이 없어. 커피에도. 아빠는 거기서 21년을 일했고.
+066. DECLAN: Oh, it's a spy thing, all right. Nobody in that building has a name, not even on the coffee, and I worked there for twenty-one years.
+    데클런: 완전 스파이 같은 거지. 그 건물에선 아무도 이름이 없어. 커피에도. 아빠는 거기서 21년을 일했고.
 
 067. ROSE: Did anybody there even know your name?
     로즈: 거기서 아빠 이름 아는 사람은 있었어?
@@ -314,7 +314,7 @@
 100. OWEN: That sounds like something you'd put on a poster. Wait, is that a notebook? Are you actually writing with a pencil right now?
     오언: 포스터에 넣을 만한 말이네요. 잠깐, 그거 수첩이에요? 지금 진짜 연필로 쓰고 계신 거예요?
 
-101. DECLAN: It's a green notebook and a 2B pencil, which is the finest pencil ever made, and I've been using both since you were in kindergarten.
+101. DECLAN: It's a green notebook and a 2B pencil, the finest pencil ever made. I've been using both since you were in kindergarten.
     데클런: 초록 수첩이랑 2B 연필이야. 인류가 만든 최고의 연필이지. 네가 유치원 다닐 때부터 둘 다 써 왔어.
 
 102. OWEN: That's honestly kind of a cute hobby. We haven't had paper on this floor since 2026, but I won't tell security if you don't.
@@ -356,8 +356,8 @@
 114. DECLAN: And if the proof points up the stairs, to your floor?
     데클런: 증거가 계단 위, 부국장님 층을 가리키면요?
 
-115. CALLOWAY: Then you'll bring it to me, and I'll be the first to hear it. That's not a request, by the way, because it's the deal.
-    캘러웨이: 그럼 나한테 가져오세요. 내가 제일 먼저 듣겠습니다. 참고로 이건 부탁이 아니에요. 그게 조건이에요.
+115. CALLOWAY: Then you'll bring it to me, and I'll be the first to hear it. That isn't a request, by the way. It's the condition of your detail.
+    캘러웨이: 그럼 나한테 가져오세요. 내가 제일 먼저 듣겠습니다. 참고로 이건 부탁이 아니에요. 파견 조건이에요.
 
 116. DECLAN: Understood. One more question, and it's a practical one: is there anywhere in this building where I can get a decent cup of coffee?
     데클런: 알겠습니다. 하나만 더요, 실용적인 질문입니다. 이 건물에 제대로 된 커피 한 잔 마실 데가 있긴 합니까?

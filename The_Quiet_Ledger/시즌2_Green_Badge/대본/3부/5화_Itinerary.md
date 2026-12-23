@@ -143,8 +143,8 @@
 043. DECLAN: Don, I keep telling you, you're ruining my life with this coffee. I'm going to go home and hate everything I drink.
     데클런: 돈, 계속 말하잖아요. 이 커피 때문에 내 인생 망가지고 있다고. 집에 가면 마시는 거마다 다 싫어질 거예요.
 
-044. OWEN: Hi, Declan. Hi, Tess. Don let me wait on his screen, which was nice of him. It's five in the morning here, and I'm on the fourth floor with the lights off, so I probably look like a hostage.
-    오언: 안녕하세요, 데클런. 안녕하세요, 테스. 돈이 화면에서 기다리게 해 주셨어요. 고마운 분이에요. 여긴 새벽 5시예요. 불 꺼진 4층에 있어서 아마 인질처럼 보일 거예요.
+044. OWEN: Hi, Declan. Hi, Tess. Don set me up on his screen, which was nice of him. It's five in the morning here, and I'm on the fourth floor with the lights off, so I probably look like a hostage.
+    오언: 안녕하세요, 데클런. 안녕하세요, 테스. 돈이 자기 화면에 연결해 주셨어요. 고마운 분이에요. 여긴 새벽 5시예요. 불 꺼진 4층에 있어서 아마 인질처럼 보일 거예요.
 
 045. DECLAN: You look hungry, kid. Is the plant alive?
     데클런: 배고파 보인다, 꼬맹아. 화분은 살아 있냐?
@@ -311,8 +311,8 @@
 099. LEE: His son Michael comes every Sunday, which we knew. His lawyer comes too, but lawyers are kept in a separate log, so they don't count.
     리: 아들 마이클이 매주 일요일에 와요. 그건 알던 거고요. 변호사도 오는데, 변호사는 따로 기록하니까 여기엔 안 들어가요.
 
-100. TESS: So it's only Michael, unless you haven't told us something yet.
-    테스: 그럼 마이클뿐이네요. 아직 말 안 한 게 있는 게 아니라면요.
+100. TESS: So it's only Michael, unless the log says something else.
+    테스: 그럼 마이클뿐이네요. 기록에 다른 게 없다면요.
 
 101. LEE: It does. There's one more entry, twice this spring. It just says "church volunteer, faith services program," with a volunteer number and no name.
     리: 하나 더 있어요. 올봄에 두 번. 그냥 "교회 봉사자, 신앙 지원 프로그램"이라고만 돼 있고, 봉사자 번호만 있지 이름은 없어요.
@@ -395,14 +395,14 @@
 127. GRACE: It's the same role, Declan. One of seven people approved your phone, which means one of seven people could see exactly where you were sleeping.
     그레이스: 같은 역할이에요, 데클런. 일곱 명 중 하나가 당신 휴대폰을 승인했어요. 그러니까 일곱 명 중 하나는 당신이 어디서 자는지 정확히 볼 수 있었다는 뜻이에요.
 
-128. DECLAN: I've worked with that office for twenty years, Grace. I probably know all seven, and I've probably played softball with half of them.
-    데클런: 그 사무실이랑 20년을 일했어요, 그레이스. 일곱 명 다 아는 사람일 거고, 그중 절반이랑은 소프트볼도 했을 거예요.
+128. DECLAN: I've worked with that office for twenty years. I probably know all seven, and I've probably played softball with half of them.
+    데클런: 그 사무실이랑 20년을 일했어요. 일곱 명 다 아는 사람일 거고, 그중 절반이랑은 소프트볼도 했을 거예요.
 
 129. GRACE: I assumed you would. That's why you'll read the list in my room next week, with a pencil, and you won't say "half of Langley" ever again.
     그레이스: 그럴 거라고 생각했어요. 그래서 다음 주에 제 방에서 연필 들고 그 명단을 읽을 거예요. 그리고 다시는 "랭글리 절반"이라는 말 안 하는 거고요.
 
-130. DECLAN: Then I'll start counting now, Grace, standing at the carousel. Left side: one stamp, seven people, one ugly phone. Right side: which one of them read where I was sleeping, and who did they tell?
-    데클런: 그럼 지금부터 셀게요, 그레이스. 수하물 컨베이어 앞에 서서요. 왼쪽, 도장 하나, 사람 일곱, 못생긴 휴대폰 한 대. 오른쪽, 그중 누가 내가 어디서 자는지 읽었고, 그걸 누구한테 말했나?
+130. DECLAN: Then I'll start counting now, standing at the carousel. Left side: one stamp, seven people, one ugly phone. Right side: which one of them read where I was sleeping, and who did they tell?
+    데클런: 그럼 지금부터 셀게요. 수하물 컨베이어 앞에 서서요. 왼쪽, 도장 하나, 사람 일곱, 못생긴 휴대폰 한 대. 오른쪽, 그중 누가 내가 어디서 자는지 읽었고, 그걸 누구한테 말했나?
 
 ---
 

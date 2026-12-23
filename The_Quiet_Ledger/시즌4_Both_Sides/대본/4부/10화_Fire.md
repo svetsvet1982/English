@@ -53,7 +53,7 @@
 013. LENA: Which four cities, Owen? Say them for the people who just walked in.
     레나: 어느 네 도시, 오언? 방금 들어온 사람들 위해서 말해 줘.
 
-014. OWEN: It's the same three as March, Boston, Philadelphia and Phoenix, and one more city that wasn't on the list in the spring.
+014. OWEN: It's the same three as March: Boston, Philadelphia, and Phoenix. And there's one more city that wasn't on the list in the spring.
     오언: 3월이랑 같은 세 곳, 보스턴, 필라델피아, 피닉스요. 그리고 봄엔 명단에 없던 도시 하나가 더 있어요.
 
 015. TESS: The local police in all four have everything we have, since five this morning. Our job isn't the street tonight, and I want everybody to remember that.
@@ -335,8 +335,8 @@
 107. GRACE: Twenty-two out of sixty-five, so most of them are still in a closet somewhere.
     그레이스: 65켤레 중에 스물둘. 그러니까 대부분은 아직 어느 옷장 안에 있다는 거네요.
 
-108. DECLAN: That part bothers me, Grace, a lot.
-    데클런: 그게 신경 쓰여요, 그레이스. 많이요.
+108. DECLAN: That's the part that bothers me most, Grace.
+    데클런: 그게 제일 신경 쓰여요, 그레이스.
 
 109. LENA: Dormant isn't dead, Declan. Dormant is waiting, and that's true of boots, too.
     레나: 휴면은 죽은 게 아니에요, 데클런. 기다리는 거예요. 부츠도 마찬가지고요.

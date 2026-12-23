@@ -26,7 +26,7 @@
 004. HOLLIS: I wish it were a joke. We're ending your consulting agreement, effective today, and Legal is sending the letter this afternoon.
     홀리스: 장난이면 좋겠네요. 오늘부로 자문 계약을 종료합니다. 법무팀에서 오늘 오후에 서면을 보낼 거예요.
 
-005. DECLAN: Effective today is pretty fast, Greg, so can I at least ask why?
+005. DECLAN: Effective today is pretty fast, Greg. Can I at least ask why?
     데클런: 오늘부로면 꽤 빠르네요, 그레그. 이유라도 물어봐도 될까요?
 
 006. HOLLIS: The official reason is "clearance concerns." That's the exact phrase I was given, and honestly, it's most of what I know.
@@ -44,7 +44,7 @@
 010. HOLLIS: You know how it works now, because nobody waits five years for a new background check anymore. The system watches credit, travel, and police records all the time, and they call it continuous vetting.
     홀리스: 요즘 어떻게 돌아가는지 알잖아요. 이제 신원 조사를 5년마다 기다렸다 하지 않아요. 시스템이 신용, 출입국, 경찰 기록을 늘 지켜보는데, 그걸 '상시 심사'라고 부르죠.
 
-011. DECLAN: And on Tuesday your fancy system flagged me, is that what you're telling me?
+011. DECLAN: And on Tuesday your fancy system flagged me? Is that what you're telling me?
     데클런: 그리고 화요일에 그 잘난 시스템이 날 걸렀다, 그 말이에요?
 
 012. HOLLIS: That's how it reads. Our security officer got an "adverse information report" from another agency, and your clearance is now "under review." Until that's settled, we can't have you near our programs.
@@ -56,7 +56,7 @@
 014. HOLLIS: I don't know, Declan, and even if I did, I couldn't tell you. You know that better than I do.
     홀리스: 몰라요, 데클런. 안다 해도 말해 줄 수 없고요. 그건 당신이 나보다 더 잘 알잖아요.
 
-015. DECLAN: I do know that, and I'm sorry, because you're just the guy holding the phone.
+015. DECLAN: I do know that, and I'm sorry. You're just the guy holding the phone.
     데클런: 알죠. 미안해요. 당신은 그냥 전화기 든 사람일 뿐인데.
 
 016. HOLLIS: For what it's worth, I argued for you. I reminded them that you found that Hungarian owner hiding three companies deep behind our valve supplier in Ohio.
@@ -65,7 +65,7 @@
 017. DECLAN: It was actually four companies deep, and I know because I counted them twice.
     데클런: 사실 네 겹 밑이었어요. 두 번 셌으니까 알죠.
 
-018. HOLLIS: Four, you see, and that's exactly why I wanted to keep you. But the security office has the final word, not me.
+018. HOLLIS: Four, you see? That's why I wanted to keep you. But the security office has the final word, not me.
     홀리스: 네 겹. 봐요, 그래서 당신을 붙잡고 싶었던 거예요. 근데 최종 결정은 보안실 몫이지 내 몫이 아니에요.
 
 019. DECLAN: What happens to the March invoice, since I've already sent it?
@@ -113,7 +113,7 @@
 033. NINA: Okay, I've written that phrase in a dozen stories, and I still don't totally get it. What is a clearance, really?
     니나: 좋아요, 그 표현을 기사에 열 번은 넘게 썼는데 아직도 완전히 이해는 못 했어요. 보안 인가가 정확히 뭐예요?
 
-034. DECLAN: A security clearance is the government's permission to see secrets. It isn't a medal you keep forever, and it's more like a library card that somebody else pays for.
+034. DECLAN: A security clearance is the government's permission to see secrets. It isn't a medal you keep forever. It's more like a library card that somebody else pays for.
     데클런: 보안 인가는 정부가 비밀을 봐도 된다고 내주는 허가야. 평생 갖는 훈장 같은 게 아니고, 다른 사람이 회비를 내 주는 도서관 카드에 더 가깝지.
 
 035. NINA: Somebody else pays for it? Who does that, the government?
@@ -137,7 +137,7 @@
 041. NINA: Read it out loud, please, because I want to hear how they write.
     니나: 소리 내서 읽어 봐요, 제발요. 그쪽이 글을 어떻게 쓰는지 듣고 싶어요.
 
-042. DECLAN: It starts with "Dear Mr. Walsh," and then it says, "This letter serves to remind you of your lifetime obligation under the secrecy agreement you signed when you entered on duty in 2004."
+042. DECLAN: It starts with "Dear Mister Walsh," and then it says, "This letter serves to remind you of your lifetime obligation under the secrecy agreement you signed when you entered on duty in 2004."
     데클런: "월시 씨 귀하"로 시작해. 그리고 이래. "본 서한은 귀하가 2004년 입사 당시 서명한 비밀 유지 서약에 따른 평생의 의무를 상기시키기 위한 것입니다."
 
 043. NINA: Lifetime? Does that mean forever, like actually forever?
@@ -158,10 +158,10 @@
 048. DECLAN: They're not threatening, they're reminding, and that's the beauty of a letter like this. Every word is polite, every word is legal, and every single word is a fist.
     데클런: 협박이 아니야. 상기시키는 거지. 이런 편지의 묘미가 그거야. 단어 하나하나가 공손하고, 하나하나가 합법적인데, 그 하나하나가 다 주먹이거든.
 
-049. NINA: This is my fault, because that FBI agent came to your door because of me, and now there's this.
+049. NINA: This is my fault. That FBI agent came to your door because of me, and now there's this.
     니나: 이거 내 탓이에요. 그 FBI 요원도 나 때문에 당신 집 문 두드린 거고, 이제 이것까지.
 
-050. DECLAN: It's not your fault, because you're not the reason, you're the excuse, and there's a difference.
+050. DECLAN: It's not your fault. You're not the reason, you're the excuse, and there's a difference.
     데클런: 네 탓 아니야. 넌 이유가 아니라 핑계야. 그건 달라.
 
 051. NINA: Okay, Professor, what's the difference? Use small words, because I'm a journalist.
@@ -248,10 +248,10 @@
 078. DECLAN: Can we sit down in the kitchen, maybe? This isn't a doorway conversation.
     데클런: 부엌에 좀 앉을까? 현관에 서서 할 얘기가 아니야.
 
-079. KATE: Now I'm worried, so fine, we'll go to the kitchen and you'll talk.
+079. KATE: Okay, now I'm worried. Fine, we'll go to the kitchen, and you'll talk.
     케이트: 이제 걱정되네. 알았어, 부엌으로 가. 말해.
 
-080. DECLAN: Corvane dropped my contract today, because there's a problem with my security clearance, and it's under review.
+080. DECLAN: Corvane dropped my contract today. There's a problem with my security clearance, and it's under review.
     데클런: 오늘 코베인이 내 계약을 끊었어. 내 보안 인가에 문제가 생겨서 지금 심사 중이야.
 
 081. KATE: Your clearance? What kind of problem are we talking about here?
@@ -281,7 +281,7 @@
 089. KATE: Isn't it? They'll ask what you were worried about in 2016, and I'll say I have no idea, because you never told me.
     케이트: 그래? 2016년에 당신이 뭘 걱정했냐고 물어보겠지. 그럼 난 전혀 모른다고 할 거야. 당신이 한 번도 말 안 해 줬으니까.
 
-090. DECLAN: I wasn't allowed to tell you, and you know that, because you always knew that.
+090. DECLAN: I wasn't allowed to tell you. You know that; you always knew that.
     데클런: 말하면 안 되는 거였어. 알잖아. 당신은 늘 알고 있었어.
 
 091. KATE: I know what you weren't allowed to say, and I made peace with that years ago. It's the rest I can't stand.
@@ -293,7 +293,7 @@
 093. KATE: I mean the stuff you choose not to say! In January you told me to keep the alarm on at night, and you never told me why.
     케이트: 당신이 말 안 하기로 고른 것들 말이야! 1월엔 밤에 경보기 켜 두라고 했지. 왜 그런지는 끝까지 말 안 했고.
 
-094. DECLAN: That's because nothing happened, and I was just being careful, and that's all it was.
+094. DECLAN: Because nothing happened. I was just being careful, and that's all it was.
     데클런: 아무 일도 없었으니까. 그냥 조심한 거야. 그게 다였어.
 
 095. KATE: A young man died in Rock Creek Park, and you asked me about asthma, and now you've lost your job. Is this the same thing?
@@ -305,7 +305,7 @@
 097. KATE: Don't do that to me, because that's the voice you used in 2016.
     케이트: 나한테 그러지 마. 그거 2016년에 쓰던 목소리야.
 
-098. DECLAN: Okay, maybe it is, and probably it is, but I can't say more than that.
+098. DECLAN: Okay, maybe it is. Probably it is. But I can't say more than that.
     데클런: 알았어. 아마도. 거의 그럴 거야. 근데 그 이상은 말 못 해.
 
 099. KATE: Then call Howard.

@@ -7,8 +7,8 @@
 > - 배경: 2031년 2월 11일 화요일 오전 6시 50분, 테스의 차(I-95 남쪽, 도로 소금) → 오전 8시~9시 30분쯤, 콴티코 FBI 연구소 지문 감정실(큰 화면) → 오후 3시 40분쯤, 연구소 1층 카페(수프) → 같은 층 복도 → 저녁 7시 10분, FBI 워싱턴 지국 Room 5C
 > - 등장인물: Declan, Tess, Lena(전화·화상), Dwight, Grace · 새 단역 없음. DWIGHT은 1부 주요 인물 · 재감정 감정관(여성)은 이름도 대사도 없음
 > - 난이도: B1–B2 · 턴 수: 135
-> - 이번 화의 핵심 표현: "trying to be the calm one", "Otpechatok", "the side that can lose", "the paper wins", "one queue", "find candidates", "What you don't know can't lean on you.", "in that order, always", "a kitchen drawer", "hold a hand still", "rule out the friendly hands first", "a drawing on a balloon", "a scar shows up as a scar", "Thumbs are stubborn.", "a whorl / a loop", "not in the same family", "Stop right there.", "endings and forks", "a point", "not one of them agrees", "inconclusive", "exclusion", "These are two different people. I'd testify to that.", "That isn't on my bench.", "who isn't who", "blind verification", "slower and better", "a status update", "write down the weather", "by different doors", "count carefully", "in ink"
-> - 복선/연결: 1부 연속성 노트 6화 · 5화(2월 4일 프레스콧 영장: 문서 한 점, **지문만**, 결과는 판사에게 먼저 서면으로, 90일 봉인, 30일 안 반환 / 필 개러티의 제외용 지문 / 오언이 찾은 시 영상의 왼손 엄지 9초)에서 이어짐 · **방 규칙**: 차와 연구소에서는 "him"(테스: "This is a car, not the room."), 저녁 Room 5C에서 그레이스가 처음으로 이름을 허락한다(126) · 레나: "otpechatok"는 지난주 "pechat'"의 사촌. 손가락을 앞에 붙이면 지문 · **드와이트**: 2000년 시작(올봄 31년), 첫 출근 날 아내가 준 루페, 손자가 "balloon" 비유의 원작자, 톨레도 같은 출신지는 정하지 않음. 처리 순서는 들어온 순서 하나("one queue"). 컴퓨터는 후보를 찾고 사람이 결정한다. 의뢰 문서가 누구 것인지 묻지 않았다 · **1984년 카드**: 아동 실종 대비 키트, 열 손가락, 잉크, 열 칸 모두 끝에서 끝까지 굴린 지문, 엄지는 "beautiful", "Somebody held that child's hand very still." → 데클런: 3화의 회색 콧수염 경찰관, "the cleanest set he took all day". 봉투의 이름은 조앤이 부엌 식탁에서 씀. 조앤의 동의서는 지난달 · **선언문의 지문**: 앞면 왼쪽 아래 엄지 하나, 서명줄 근처 검지 하나(쓸 만한 것 두 개). 필 개러티의 지문은 없음("rule out the friendly hands first") · 처리로 아래 구석에 손톱보다 작은 희미한 자국 몇 개 → 박물관 반환 보고서에 기록, 30일 안 반환 · **결과**: 엄지는 무늬 유형이 다름(와상문 대 제상문), 검지는 둘 다 제상문이나 특징점 12개(능선 끝·갈라짐) 중 하나도 맞지 않음(3번: 카드는 계속 이어짐, 5번: 종이는 갈라짐인데 카드는 끝남). 카드 검지는 선명함 → "inconclusive" 아님 · 오늘날 미국에 고정된 '최소 점수'는 없다는 설명은 하지 않음(제목의 12는 드와이트가 표시한 수) · **한계**: "I can't tell you which one of them is anybody in particular." 이름은 서류와 증인에서 나온다(→ 7화 캐리 진술서, 2부 DNA) · **맹검 재감정**: 오후 다른 감정관(여성, "slower than I am and better"), 드와이트의 메모·표시 없이, 3시 40분 결과 같음(exclusion), 그녀의 특징점 중 셋이 드와이트와 다름. 4시 30분 두 사람 서명, 사본은 봉인해 판사실로, 하나는 테스에게. 카드는 연구소 금고 · **방해의 그림자**: 어제 본부의 한 부국장실이 감독관에게 '진행 상황'을 물음(31년 동안 처음). 감독관의 답: 끝나면 의뢰 요원과 영장 법원에, 1분도 먼저는 안 됨. 드와이트가 시간과 함께 기록 · 저녁: 보고서는 5시 15분 프레스콧 판사실 도착, 서기가 판사가 오늘 밤 읽는다고 전함 · 데클런: 처음으로 왼쪽에 **잉크**로 적음("Feb 11. Two different people.") · 그레이스: "one day it'll be my phone"(→ 9화 인가 검토) · 데클런 "kid" 0회 · 그레이스는 웃지 않음 · 체스 비유 없음
+> - 이번 화의 핵심 표현: "trying to be the calm one", "Otpechatok", "the side that can lose", "the paper wins", "take things in order", "find candidates", "What you don't know can't lean on you.", "in that order, always", "a kitchen drawer", "hold a hand still", "rule out the friendly hands first", "a drawing on a balloon", "a scar shows up as a scar", "Thumbs are stubborn.", "a whorl / a loop", "not in the same family", "Stop right there.", "endings and forks", "a point", "not one of them agrees", "inconclusive", "exclusion", "These are two different people. I'd testify to that.", "That isn't on my bench.", "who isn't who", "blind verification", "slower and better", "a status update", "write down the weather", "by different doors", "count carefully", "in ink"
+> - 복선/연결: 1부 연속성 노트 6화 · 5화(2월 4일 프레스콧 영장: 문서 한 점, **지문만**, 결과는 판사에게 먼저 서면으로, 90일 봉인, 30일 안 반환 / 필 개러티의 제외용 지문 / 오언이 찾은 시 영상의 왼손 엄지 9초)에서 이어짐 · **방 규칙**: 차와 연구소에서는 "him"(테스: "This is a car, not the room."), 저녁 Room 5C에서 그레이스가 처음으로 이름을 허락한다(126) · 레나: "otpechatok"는 지난주 "pechat'"의 사촌. 손가락을 앞에 붙이면 지문 · **드와이트**: 2000년 시작(올봄 31년), 첫 출근 날 아내가 준 루페, 손자가 "balloon" 비유의 원작자, 톨레도 같은 출신지는 정하지 않음. 처리 순서는 들어온 순서 하나("take things in order"). 컴퓨터는 후보를 찾고 사람이 결정한다. 의뢰 문서가 누구 것인지 묻지 않았다 · **1984년 카드**: 아동 실종 대비 키트, 열 손가락, 잉크, 열 칸 모두 끝에서 끝까지 굴린 지문, 엄지는 "beautiful", "Somebody held that child's hand very still." → 데클런: 3화의 회색 콧수염 경찰관, "the cleanest set he took all day". 봉투의 이름은 조앤이 부엌 식탁에서 씀. 조앤의 동의서는 지난달 · **선언문의 지문**: 앞면 왼쪽 아래 엄지 하나, 서명줄 근처 검지 하나(쓸 만한 것 두 개). 필 개러티의 지문은 없음("rule out the friendly hands first") · 처리로 아래 구석에 손톱보다 작은 희미한 자국 몇 개 → 박물관 반환 보고서에 기록, 30일 안 반환 · **결과**: 엄지는 무늬 유형이 다름(와상문 대 제상문), 검지는 둘 다 제상문이나 특징점 12개(능선 끝·갈라짐) 중 하나도 맞지 않음(3번: 카드는 계속 이어짐, 5번: 종이는 갈라짐인데 카드는 끝남). 카드 검지는 선명함 → "inconclusive" 아님 · 오늘날 미국에 고정된 '최소 점수'는 없다는 설명은 하지 않음(제목의 12는 드와이트가 표시한 수) · **한계**: "I can't tell you which one of them is anybody in particular." 이름은 서류와 증인에서 나온다(→ 7화 캐리 진술서, 2부 DNA) · **맹검 재감정**: 오후 다른 감정관(여성, "slower than I am and better"), 드와이트의 메모·표시 없이, 3시 40분 결과 같음(exclusion), 그녀의 특징점 중 셋이 드와이트와 다름. 4시 30분 두 사람 서명, 사본은 봉인해 판사실로, 하나는 테스에게. 카드는 연구소 금고 · **방해의 그림자**: 어제 본부의 한 부국장실이 감독관에게 '진행 상황'을 물음(31년 동안 처음). 감독관의 답: 끝나면 의뢰 요원과 영장 법원에, 1분도 먼저는 안 됨. 드와이트가 시간과 함께 기록 · 저녁: 보고서는 5시 15분 프레스콧 판사실 도착, 서기가 판사가 오늘 밤 읽는다고 전함 · 데클런: 처음으로 왼쪽에 **잉크**로 적음("Feb 11. Two different people.") · 그레이스: "one day it'll be my phone"(→ 9화 인가 검토) · 데클런 "kid" 0회 · 그레이스는 웃지 않음 · 체스 비유 없음
 
 ---
 
@@ -101,8 +101,8 @@
 029. DWIGHT: My list goes in one order, the order it came in. Yours came in last Tuesday, so today it's yours.
     드와이트: 내 일은 순서가 하나예요. 들어온 순서죠. 그쪽 건 지난주 화요일에 들어왔으니까, 오늘은 그쪽 차례예요.
 
-030. DECLAN: I like a man with one queue. I'm Declan, the accountant, and I promise not to touch anything unless you tell me to.
-    데클런: 줄이 하나뿐인 사람이 좋아요. 난 데클런, 회계사고요. 말씀하시기 전엔 아무것도 안 만질게요.
+030. DECLAN: I like a man who takes things in order. I'm Declan, the accountant, and I promise not to touch anything unless you tell me to.
+    데클런: 순서대로 하는 사람이 좋아요. 난 데클런, 회계사고요. 말씀하시기 전엔 아무것도 안 만질게요.
 
 031. DWIGHT: You can touch the chair. Everything else is evidence or my lunch.
     드와이트: 의자는 만져도 돼요. 다른 건 전부 증거물 아니면 내 점심이에요.
@@ -119,7 +119,7 @@
 035. DWIGHT: Every day. The computer finds candidates, and a person makes the decision. The machine is a very good librarian, but it isn't a judge.
     드와이트: 매일요. 컴퓨터는 후보를 찾고, 결정은 사람이 해요. 기계는 아주 좋은 사서지만 판사는 아니에요.
 
-036. TESS: Before you start, whatever you find, we'll take it exactly as you say it.
+036. TESS: Before you start, whatever you find, we'll take it just as you say it.
     테스: 시작하시기 전에요. 뭘 찾으시든, 말씀하신 그대로 받아들일게요.
 
 037. DWIGHT: Then here's my one thing. Nobody told me whose paper this is, and I asked them not to. I'd like to keep it that way until my report is signed.
@@ -425,7 +425,7 @@
 - **Otpechatok** — (러시아어) 옷페차톡: 자국, 지문 (010~013, 130)
 - **the side that can lose** — 질 수도 있는 쪽: 결과를 정해 놓지 않은 쪽 (020)
 - **The paper wins.** — 종이가 이긴다 (019)
-- **one queue** — 줄 하나: 순서가 하나뿐인 (029, 030)
+- **take things in order** — 순서대로 하다 (029, 030)
 - **find candidates** — 후보를 찾다 (035)
 - **What you don't know can't lean on you.** — 모르는 건 당신에게 기댈 수 없다: 모르면 영향받지 않는다 (038)
 - **in that order, always** — 언제나 그 순서로 (039)

@@ -179,8 +179,8 @@
 055. GRACE: You'd win that bet, Tess. Those lawyers never get their names in the paper, and they're the reason the paper has nothing violent to print this morning.
     그레이스: 그 내기는 이길 거예요, 테스. 그런 변호사들은 신문에 이름이 안 나와요. 근데 오늘 아침 신문에 폭력적인 기사가 없는 건 그 사람들 덕분이죠.
 
-056. DECLAN: So legal officers, under an order that might not be.
-    데클런: 그러니까 합법적인 인력이, 합법이 아닐 수도 있는 명령 아래 있는 거네요.
+056. DECLAN: So the officers are doing everything legally, under an order that might not be legal.
+    데클런: 그러니까 인력은 다 합법적으로 움직이는데, 명령 자체는 합법이 아닐 수도 있는 거네요.
 
 057. TESS: That's for a judge, not this room.
     테스: 그건 판사 몫이지, 이 방 몫이 아니야.

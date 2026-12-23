@@ -14,7 +14,7 @@
 
 ## 대본
 
-001. NINA: Your car's gone, your blinds are down, and the lady next door says you left at five a.m. with a duffel bag. Where are you?
+001. NINA: Your car's gone, your blinds are down, and the lady next door says you left at five in the morning with a duffel bag. Where are you?
     니나: 차도 없고, 블라인드는 내려져 있고, 옆집 아주머니는 당신이 새벽 5시에 더플백 들고 나갔대요. 어디예요?
 
 002. DECLAN: I'm in Delaware, where I just paid a toll to drive eleven miles through the whole state, which feels about right, somehow.
@@ -53,10 +53,10 @@
 013. NINA: And you're telling me that in Dorchester you can actually do math?
     니나: 그럼 도체스터에선 계산이 된다는 거예요?
 
-014. DECLAN: In Dorchester, my brother carries a gun, and nobody parks on our block without Mrs. Doherty writing down the plate.
+014. DECLAN: In Dorchester, my brother carries a gun, and nobody parks on our block without Missus Doherty writing down the plate.
     데클런: 도체스터에선 형이 총을 차고 다니고, 우리 골목에 차 대는 사람은 도허티 아줌마가 번호판을 다 적어 둬.
 
-015. NINA: Wait, who's Mrs. Doherty, and why does she care who parks on your block?
+015. NINA: Wait, who's Missus Doherty, and why does she care who parks on your block?
     니나: 잠깐, 도허티 아줌마가 누군데요? 왜 그 골목에 누가 차 대는지 신경 써요?
 
 016. DECLAN: She's an eighty-one-year-old woman who drives a Buick and steals parking spaces from homicide detectives, which makes her the best surveillance system in Massachusetts.
@@ -98,8 +98,8 @@
 028. NINA: Text me when you get there, and don't send "Dunks" this time, because I want you to be creative.
     니나: 도착하면 문자해요. 이번엔 "던크스" 말고요. 창의력 좀 발휘해 봐요.
 
-029. DECLAN: "Frappe," which is what we call a milkshake in Boston, and nobody outside Massachusetts would ever send that word by accident.
-    데클런: "프라페." 보스턴에선 밀크셰이크를 그렇게 부르는데, 매사추세츠 밖에선 아무도 그 단어를 실수로 안 보내.
+029. DECLAN: I'll send "frappe," which is what we call a milkshake in Boston. Nobody outside Massachusetts would ever send that word by accident.
+    데클런: "프라페"라고 보낼게. 보스턴에선 밀크셰이크를 그렇게 부르거든. 매사추세츠 밖에선 아무도 그 단어를 실수로 안 보내.
 
 030. NINA: A milkshake is called a frappe? Honestly, your whole city sounds like it was built as a code.
     니나: 밀크셰이크를 프라페라고 한다고요? 진짜, 당신네 도시는 통째로 암호로 만든 것 같네요.
@@ -110,7 +110,7 @@
 032. DECLAN: Walsh.
     데클런: 월시입니다.
 
-033. TESS: It's Ochoa, and I'm a little surprised, because nobody told me you were leaving town.
+033. TESS: It's Ochoa. I'm a little surprised, because nobody told me you were leaving town.
     테스: 오초아예요. 좀 놀랐네요. 도시를 떠난다는 얘기는 아무도 안 해 줘서요.
 
 034. DECLAN: I didn't know I had to tell you, since my case is closed, and you told me so yourself.
@@ -140,8 +140,8 @@
 042. DECLAN: You're drinking Dunks on your day off. That's the nicest thing anybody's said to me all week.
     데클런: 쉬는 날에 던크스를 마신다니. 이번 주에 들은 말 중에 제일 다정하네요.
 
-043. TESS: Don't get emotional, Walsh, because it's just coffee, so tell me why you're leaving.
-    테스: 감동받지 마요, 월시. 그냥 커피예요. 그래서, 왜 떠나는 거예요?
+043. TESS: Don't get emotional, Walsh, it's just coffee. Now tell me why you're really leaving.
+    테스: 감동받지 마요, 월시. 그냥 커피예요. 자, 진짜 왜 떠나는 거예요?
 
 044. DECLAN: My mother's seventy-four and I missed Easter, which in my family counts as a crime.
     데클런: 엄마가 일흔넷인데 제가 부활절에 안 갔거든요. 우리 집에선 그게 범죄예요.
@@ -173,7 +173,7 @@
 053. TESS: A triple-decker sounds like a sandwich, so what exactly is it?
     테스: 트리플데커라니 샌드위치 같은데, 정확히 그게 뭐예요?
 
-054. DECLAN: It's a house with three apartments stacked up like pancakes, and my mother's on the first floor, my brother's on the second, and I guess I'm on the third now.
+054. DECLAN: It's a house with three apartments stacked up like pancakes. My mother's on the first floor, my brother's on the second, and I guess I'm on the third now.
     데클런: 아파트 세 채가 팬케이크처럼 쌓여 있는 집이에요. 1층엔 엄마, 2층엔 형, 그리고 이제 3층엔 제가 사나 봐요.
 
 055. TESS: One more thing: the Boston field office is very proud of itself, so try not to give them a reason to meet you.
@@ -251,7 +251,7 @@
 079. DECLAN: It's fine, and the answer is yes, because I killed thousands of spreadsheets with a pencil.
     데클런: 괜찮아. 대답은 '있다'야. 스프레드시트 수천 개를 연필로 죽였거든.
 
-080. LIAM: Oh my God, that's such a dad joke, and you and Dad have exactly the same jokes.
+080. LIAM: Oh my God, that's such a dad joke. You and Dad have the same jokes.
     리엄: 와, 진짜. 완전 아재 개그네. 삼촌이랑 아빠랑 개그가 똑같아.
 
 081. DECLAN: Where do you think he got them from? I'm the smart one in this family.
@@ -290,11 +290,11 @@
 092. DECLAN: A few weeks, if that's okay with you, since Frankie says the third floor's empty.
     데클런: 괜찮으면 몇 주. 형 말로는 3층이 비었다며.
 
-093. EILEEN: The Nguyens moved to Quincy in March, and they were lovely people whose boy is a dentist now. It's empty, but it's clean, because I cleaned it on Thursday, on my knees.
-    아일린: 응우옌네가 3월에 퀸시로 이사 갔어. 좋은 사람들이었는데, 그 집 아들이 이제 치과 의사야. 비긴 했는데 깨끗해. 목요일에 내가 무릎 꿇고 다 닦았거든.
+093. EILEEN: The Nguyens moved to Quincy in March. Lovely people, and their boy's a dentist now. It's empty, but it's clean, because I cleaned it on Thursday, on my knees.
+    아일린: 응우옌네가 3월에 퀸시로 이사 갔어. 좋은 사람들이야. 그 집 아들은 이제 치과 의사고. 비긴 했는데 깨끗해. 목요일에 내가 무릎 꿇고 다 닦았거든.
 
-094. EILEEN: Frankie says you called him on a Tuesday night, and I want to know why a man calls his brother on a Tuesday night. Is something wrong, Declan, is it the government?
-    아일린: 프랭키 말로는 네가 화요일 밤에 전화했다며. 남자가 화요일 밤에 형한테 왜 전화를 하니? 무슨 일 있니, 데클런? 정부 일이야?
+094. EILEEN: Frankie says you called him on a Tuesday night. Since when does a man call his brother on a Tuesday night? Is something wrong, Declan? Is it the government?
+    아일린: 프랭키 말로는 네가 화요일 밤에 전화했다며. 언제부터 남자가 화요일 밤에 형한테 전화를 했니? 무슨 일 있니, 데클런? 정부 일이야?
 
 095. DECLAN: Nothing's wrong, Ma, because work is slow and I just wanted to come home. Is that allowed?
     데클런: 아무 일 없어, 엄마. 일이 한가해서 그냥 집에 오고 싶었어. 그것도 안 돼?
@@ -308,10 +308,10 @@
 098. EILEEN: I'm seventy-four, sweetheart, so everything is dark, now eat your potatoes. Declan, you'll come to Mass tomorrow at ten-thirty, because everybody wants to see you.
     아일린: 할미가 일흔넷이야, 아가. 다 어둡지. 감자나 먹어. 데클런, 내일 10시 반 미사 같이 가자. 다들 너 보고 싶어 해.
 
-099. DECLAN: When you say everybody, I'm guessing you mean Mrs. Doherty.
+099. DECLAN: When you say everybody, I'm guessing you mean Missus Doherty.
     데클런: 다들이라는 게 도허티 아줌마 얘기겠지.
 
-100. EILEEN: Mrs. Doherty asked about you at bingo, and I told her you were home for a rest. I said you count money for the government, you can't talk about it, and that's all I know.
+100. EILEEN: Missus Doherty asked about you at bingo, and I told her you were home for a rest. I said you count money for the government, you can't talk about it, and that's all I know.
     아일린: 도허티 아줌마가 빙고에서 네 안부 묻더라. 쉬러 집에 온다고 했지. 정부 돈 세는 일 하는데 그 얘긴 못 하고, 내가 아는 건 그게 다라고.
 
 101. EILEEN: Then I told her you were very important and very tired and that you need to eat, which is all true. Have more roast, and you too, Liam.
@@ -320,7 +320,7 @@
 102. FRANKIE: Watch the fourth step, because it's been squeaking since Dad was alive. I got two cold ones from the packie on the corner.
     프랭키: 넷째 계단 조심해. 아빠 살아 계실 때부터 삐걱거렸어. 모퉁이 주류 가게에서 시원한 거 두 병 사 왔다.
 
-103. DECLAN: The fourth step. In high school, I used to skip it at two a.m. so Ma wouldn't hear me come in.
+103. DECLAN: The fourth step. In high school, I used to skip it at two in the morning so Ma wouldn't hear me come in.
     데클런: 넷째 계단. 고등학교 땐 새벽 2시에 그거 건너뛰고 올라갔지. 엄마가 나 들어오는 소리 못 듣게.
 
 104. FRANKIE: She heard you anyway, because she always heard you. Now Ma's asleep and Liam took the T back to his dorm, so nobody's listening, and you can talk.
@@ -338,8 +338,8 @@
 108. FRANKIE: The jogger, yeah, and I know you never bought that story.
     프랭키: 조깅하다 죽었다는 그 친구. 그래, 넌 그 얘기 처음부터 안 믿었지.
 
-109. DECLAN: In February, I followed the hedge fund guy to a hotel in D.C. and watched who sat down across from him, and it was Howard.
-    데클런: 2월에 그 헤지펀드 놈을 D.C. 호텔까지 따라가서 누가 맞은편에 앉는지 봤어. 하워드였어.
+109. DECLAN: In February, I followed the hedge fund guy to a hotel in Washington and watched who sat down across from him, and it was Howard.
+    데클런: 2월에 그 헤지펀드 놈을 워싱턴 호텔까지 따라가서 누가 맞은편에 앉는지 봤어. 하워드였어.
 
 110. FRANKIE: Howard, as in Rosie's Howard? The bow tie at the christening who brought the silver cup?
     프랭키: 하워드라고? 로지의 그 하워드? 세례식 때 은잔 들고 온 보타이?
@@ -389,13 +389,13 @@
 125. FRANKIE: Now we're talking, so tell me what you need from me.
     프랭키: 이제 말이 통하네. 나한테 뭐가 필요한지 말해 봐.
 
-126. DECLAN: There's a company in Virginia called Blue Ridge Holdings that takes money from a man who works for the Cyprus bank, and nobody knows who owns it, because on paper there's only a registered agent.
+126. DECLAN: There's a company in Virginia called Blue Ridge Holdings. It takes money from a man who works for the Cyprus bank, and nobody knows who owns it, because on paper there's only a registered agent.
     데클런: 버지니아에 블루리지 홀딩스라는 회사가 있어. 키프로스 은행 일 하는 놈한테서 돈을 받는데, 주인이 누군지 아무도 몰라. 서류상엔 등록 대리인 하나뿐이거든.
 
 127. FRANKIE: A registered agent? Explain it like I'm a dummy.
     프랭키: 등록 대리인? 바보한테 하듯이 설명해 봐.
 
-128. DECLAN: Every company has to give the state one address where somebody will accept legal papers, so if you sue the company, the papers go there, and that person is the registered agent.
+128. DECLAN: Every company has to give the state one address where somebody will accept legal papers. If you sue the company, the papers go there, and that person is the registered agent.
     데클런: 회사는 다 주 정부에 법원 서류를 받아 줄 사람이 있는 주소를 하나 내야 해. 그 회사를 고소하면 서류가 거기로 가는 거고, 그 사람이 등록 대리인이야.
 
 129. FRANKIE: So basically it's a mailbox with a lawyer attached.

@@ -41,8 +41,8 @@
 009. SAMIRA: In March, my paycheck almost stopped, because a form about my leave status was missing one signature. Denise found it, walked it upstairs herself, and called me before I even noticed.
     사미라: 3월에 월급이 끊길 뻔했어요. 제 휴직 상태에 관한 서류에 서명 하나가 빠져 있었대요. 데니스가 그걸 찾아서 직접 위층까지 들고 올라갔고, 제가 알아채기도 전에 전화를 줬어요.
 
-010. DECLAN: That sounds exactly like her. She promised me in February she'd watch your checks.
-    데클런: 딱 데니스답네. 2월에 너 월급 챙기겠다고 나한테 약속했거든.
+010. DECLAN: Of course she did. She promised me back in February that she'd keep an eye on your checks.
+    데클런: 역시 데니스야. 2월에 너 월급 챙기겠다고 나한테 약속했거든.
 
 011. SAMIRA: When you're suspended, your phone gets very quiet. She's still the only person from the building who calls just to ask whether I'm eating.
     사미라: 정직당하면 전화가 아주 조용해져요. 건물 사람 중에 제가 밥은 먹는지 물어보려고만 전화하는 사람은 아직도 그분 하나예요.
@@ -374,8 +374,8 @@
 120. DECLAN: That's normal, though, isn't it? The Comptroller's office sends somebody to every budget meeting in the building, because they're the ones who check that the money exists.
     데클런: 그건 정상 아닌가? 회계감사관실은 건물 안 예산 회의마다 사람을 보내잖아. 돈이 진짜 있는지 확인하는 게 그 사람들 일이니까.
 
-121. SAMIRA: That's exactly what I thought, and that's why I never mentioned it to Okafor. But that chair never felt like a normal chair.
-    사미라: 저도 딱 그렇게 생각했어요. 그래서 오카포한테 말 안 했고요. 근데 그 의자는 한 번도 보통 의자 같지가 않았어요.
+121. SAMIRA: That's what I thought too, and that's why I never mentioned it to Okafor. But that chair never felt like a normal chair.
+    사미라: 저도 그렇게 생각했어요. 그래서 오카포한테 말 안 했고요. 근데 그 의자는 한 번도 보통 의자 같지가 않았어요.
 
 122. DECLAN: What do you mean? A chair's a chair.
     데클런: 무슨 뜻이야? 의자는 의자지.

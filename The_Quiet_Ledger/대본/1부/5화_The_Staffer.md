@@ -32,13 +32,13 @@
 006. DECLAN: That's six-fifty for a cup that tastes like the plant. Back home, for six-fifty, Dunks gives you a large, a donut, and a little respect.
     데클런: 화분 맛 나는 커피 한 잔에 6달러 50이라니. 고향 던킨에선 6달러 50이면 라지 한 잔에 도넛 하나, 그리고 약간의 존중까지 줘.
 
-007. NINA: Nobody in Washington gives you respect for six-fifty. You look terrible, by the way, so did you sleep at all after Saturday?
-    니나: 워싱턴에선 6달러 50에 존중 같은 거 안 줘요. 그건 그렇고 몰골이 말이 아니네요. 토요일 이후로 잠은 좀 잤어요?
+007. NINA: Nobody in Washington gives you respect for six-fifty. Your eyes are bloodshot, by the way. Did you sleep at all after Saturday?
+    니나: 니나: 워싱턴에선 6달러 50에 존중 같은 거 안 줘요. 그건 그렇고 눈이 시뻘게요. 토요일 이후로 잠은 좀 잤어요?
 
 008. DECLAN: I slept, but I just kept seeing Callum Reed's teeth. Nobody's teeth should be that white, Nina, because it just isn't natural.
     데클런: 자긴 잤는데, 캘럼 리드 이빨이 자꾸 떠오르더라. 사람 이가 그렇게 하얄 수는 없어, 니나. 그건 자연스럽지가 않다고.
 
-009. NINA: He liked you, you know, because he doesn't ask just anybody what their number is.
+009. NINA: He liked you, you know. He doesn't ask just anybody what their number is.
     니나: 그 사람 당신 마음에 들어 했어요. 아무한테나 "당신 가격은 얼마냐"고 묻진 않거든요.
 
 010. DECLAN: Trust me, he asks everybody. Guys like Reed collect people the same way they collect paintings, and they want to know the price before they decide where to hang you.
@@ -71,13 +71,13 @@
 019. NINA: He read my piece on the crypto super PACs. I wrote that everybody's looking at the super PACs and nobody's looking at the little nonprofit next to them, and he said he'd been thinking the same thing for weeks.
     니나: 내가 쓴 크립토 슈퍼팩 기사를 읽었대요. 다들 슈퍼팩만 보고 그 옆의 작은 비영리 단체는 아무도 안 본다고 썼는데, 자기도 몇 주째 똑같은 생각을 하고 있었대요.
 
-020. DECLAN: That's flattery, and flattery is how they always get you, so what does he actually want?
+020. DECLAN: That's flattery, and flattery is how they always get you. What does he actually want?
     데클런: 그건 칭찬이고, 다들 칭찬으로 낚는 거야. 그래서 그 사람이 진짜 원하는 게 뭔데?
 
 021. NINA: He wants to meet today at noon, in the basement cafeteria of the Dirksen Building. He says there's something in a bill that shouldn't be there.
     니나: 오늘 정오에 더크슨 빌딩 지하 카페테리아에서 만나재요. 법안 하나에 들어가면 안 되는 게 들어가 있대요.
 
-022. DECLAN: Which bill is he talking about, because there are about a hundred of them moving this month?
+022. DECLAN: Which bill does he mean? There are about a hundred of them moving this month.
     데클런: 무슨 법안 얘기야? 이번 달에 움직이는 법안만 백 개쯤 될 텐데.
 
 023. NINA: He means S. 2291, which is the Digital Capital Markets Access Act.
@@ -104,7 +104,7 @@
 030. DECLAN: And what if somebody wants to see exactly who a reporter brings to a meeting like that?
     데클런: 그럼 누가 기자가 그런 자리에 누굴 데려오는지 보고 싶어 하면?
 
-031. NINA: Then they'll see a tired guy from Boston holding a bad coffee. Relax, because as far as anyone knows, you're my financial consultant.
+031. NINA: Then they'll see a tired guy from Boston holding a bad coffee. Relax. As far as anyone knows, you're my financial consultant.
     니나: 그럼 맛없는 커피 든 피곤한 보스턴 아저씨를 보겠죠. 진정해요, 남들이 보기엔 당신은 그냥 내 금융 자문이니까.
 
 032. DECLAN: I'm your five-thousand-dollar consultant, and for senators I really should be charging double.
@@ -134,8 +134,8 @@
 040. NINA: Okay, we're in, and the cafeteria's downstairs. He said he'd be near the salad bar, wearing an Orioles cap.
     니나: 됐어요, 들어왔어요. 카페테리아는 아래층이고, 샐러드 바 근처에서 오리올스 모자 쓰고 있겠대요.
 
-041. DECLAN: He's an Orioles fan, which is great, because now I already don't trust him.
-    데클런: 오리올스 팬이라. 좋네. 덕분에 벌써부터 못 믿겠어.
+041. DECLAN: He's an Orioles fan? Great, so I already don't trust him.
+    데클런: 데클런: 오리올스 팬이라고? 좋네. 덕분에 벌써부터 못 믿겠어.
 
 042. ANDRE: You must be Nina, and you must be the accountant. I'm Andre, and I'm sorry about the hat, but it's the only way people find me in this crowd.
     안드레: 니나 씨죠? 그리고 이분이 회계사분이시고요. 안드레입니다. 모자는 죄송해요, 이 인파 속에서 저를 찾으려면 이게 제일 빨라서요.
@@ -188,8 +188,8 @@
 058. NINA: And how does your mother take it when you tell her that?
     니나: 그 얘기 들으면 어머님 반응은 어때요?
 
-059. ANDRE: She says she'll pray for me, and then she says it again, so that's twice.
-    안드레: 저를 위해 기도하시겠대요. 그러고 한 번 더 말씀하세요. 그러니까 두 번이요.
+059. ANDRE: She says she'll pray for me. Then she says it again, just to be safe.
+    안드레: 안드레: 저를 위해 기도하시겠대요. 그러고는 혹시 모르니까 한 번 더 말씀하세요.
 
 060. DECLAN: My mother would say the same thing. Okay, Andre, for the slow kid in the back, which is me, what is this bill actually supposed to do?
     데클런: 우리 엄마도 똑같이 말할 거예요. 좋아요, 안드레. 뒷자리에 앉은 둔한 학생, 그러니까 나를 위해서, 이 법안이 원래 뭘 하려는 건지 설명해 줄래요?
@@ -212,7 +212,7 @@
 066. DECLAN: A boring title is a locked door with no lock on it, because nobody even tries the handle.
     데클런: 지루한 제목은 자물쇠 없는 잠긴 문 같은 거예요. 아무도 손잡이를 돌려 볼 생각을 안 하거든.
 
-067. ANDRE: Exactly, and most of Section 14 is normal, because it says crypto companies have to follow sanctions law just like banks do, which is fine. But then there's subsection (c).
+067. ANDRE: Exactly. Most of Section 14 is normal: it says crypto companies have to follow sanctions law just like banks do, which is fine. But then there's subsection (c).
     안드레: 바로 그거예요. 14조 대부분은 평범해요. 크립토 회사도 은행처럼 제재법을 지켜야 한다는 거니까, 그건 좋아요. 그런데 그다음에 (c)항이 있어요.
 
 068. NINA: Go ahead and read it to us, slowly, so that I can follow it.
@@ -233,7 +233,7 @@
 073. DECLAN: It's for the friends and for the friends' bank, and for a foreign bank, losing access to the dollar is basically a death sentence, so nobody wants to be that friend.
     데클런: 친구들, 그리고 그 친구들의 은행까지. 외국 은행 입장에서 달러 접근을 잃는다는 건 사실상 사형 선고라서, 아무도 그런 친구가 되고 싶어 하지 않아.
 
-074. ANDRE: And 14(c) says those rules don't apply to one kind of company, which turns out to be a very, very specific kind.
+074. ANDRE: And 14(c) says those rules don't apply to one kind of company, a very, very specific kind.
     안드레: 그런데 14(c)는 그 규칙이 어떤 한 종류의 회사에는 적용 안 된다고 해요. 알고 보면 아주, 아주 구체적인 종류요.
 
 075. DECLAN: So it's an exemption, or what people in this town call a carve-out, for one special customer.
@@ -281,7 +281,7 @@
 089. DECLAN: So who sat down and typed that sentence?
     데클런: 그럼 누가 앉아서 그 문장을 쳤는데요?
 
-090. ANDRE: That's what I asked, too. The Senate has an office called Legislative Counsel, and they're the lawyers who actually draft the bills, who are neutral, careful, very nerdy people, so basically my kind of people.
+090. ANDRE: That's what I asked, too. The Senate has an office called Legislative Counsel. They're the lawyers who actually draft the bills: neutral, careful, very nerdy people, so basically my kind of people.
     안드레: 저도 그걸 물어봤어요. 상원엔 입법 고문실이라는 데가 있는데, 법안을 실제로 쓰는 변호사들이에요. 중립적이고 꼼꼼하고 엄청 너드 같은 사람들이라, 딱 제 부류죠.
 
 091. NINA: And what did they tell you when you asked them about it?
@@ -374,8 +374,8 @@
 120. DECLAN: Can we keep this copy, the page with the footnotes on it?
     데클런: 이 사본 가져가도 돼요? 각주 있는 페이지요?
 
-121. ANDRE: It's a public document that anyone in America can read, although nobody does, so go ahead and take it.
-    안드레: 미국 사람이면 누구나 읽을 수 있는 공개 문서예요. 아무도 안 읽을 뿐이죠. 가져가세요.
+121. ANDRE: Go ahead and take it. It's a public document that anyone in America can read, although nobody does.
+    안드레: 안드레: 가져가세요. 미국 사람이면 누구나 읽을 수 있는 공개 문서예요. 아무도 안 읽을 뿐이죠.
 
 122. MO: Declan, you're here twice in one week? People are going to start thinking you have friends.
     모: 데클런, 일주일에 두 번이나? 사람들이 너 친구 있는 줄 알겠다.
@@ -386,13 +386,13 @@
 124. NINA: I'm buying coffee, because that's the deal, and beer was never in the contract.
     니나: 내가 사는 건 커피예요. 그게 계약이고, 맥주는 계약서에 없었어요.
 
-125. MO: Coffee at ten at night in my bar is unbelievable, and honestly, the two of you deserve each other.
-    모: 밤 10시에 내 바에서 커피라니 기가 막혀서. 솔직히 둘이 아주 잘 어울린다.
+125. MO: Coffee at ten at night in my bar? Honestly, the two of you deserve each other.
+    모: 모: 밤 10시에 내 바에서 커피라고? 솔직히 둘이 아주 잘 어울린다.
 
 126. NINA: You've been staring at that page for an hour, so please say something.
     니나: 그 페이지만 한 시간째 보고 있잖아요. 제발 뭐라도 말해 봐요.
 
-127. DECLAN: Andre was right, because this isn't a definition, it's a key. Somebody measured one lock very carefully, and then they cut a key that fits that lock and nothing else in the world.
+127. DECLAN: Andre was right. This isn't a definition, it's a key. Somebody measured one lock very carefully, and then they cut a key that fits that lock and nothing else in the world.
     데클런: 안드레 말이 맞았어. 이건 정의가 아니라 열쇠야. 누군가 자물쇠 하나를 아주 꼼꼼하게 재고, 세상에서 그 자물쇠 하나에만 맞는 열쇠를 깎은 거야.
 
 128. NINA: Okay, then whose lock is it, if you had to guess?
@@ -401,7 +401,7 @@
 129. DECLAN: Give me two days. It's a bank somewhere outside this country, one that still has old friends inside the United States, and that's all I'll say tonight.
     데클런: 이틀만 줘. 미국 밖 어딘가의 은행인데, 미국 안에 아직 오래된 친구들이 있는 은행이야. 오늘 밤엔 거기까지만 말할게.
 
-130. NINA: Hold on, my phone's ringing, and it's Andre calling. Andre, are you okay?
+130. NINA: Hold on, it's Andre calling. Andre, are you okay?
     니나: 잠깐만요, 전화 와요. 안드레예요. 안드레, 괜찮아요?
 
 131. ANDRE: I'm fine, but listen. After you left, I went back into Legislative Counsel's intake folder and found the original file of 14(c), the Word document, which is the first version anyone sent them.

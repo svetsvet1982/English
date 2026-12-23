@@ -92,7 +92,7 @@
 026. TESS: And Moselle's driver is Moselle Partners, in Luxembourg City.
     테스: 그리고 Moselle의 운전자는 룩셈부르크시에 있는 Moselle Partners고.
 
-027. DECLAN: Exactly. The second kind is the limited partners, and they're the passengers. They put money in the box, they get money back if things go well, and they never touch the steering wheel.
+027. DECLAN: You got it. The second kind is the limited partners, and they're the passengers. They put money in the box, they get money back if things go well, and they never touch the steering wheel.
     데클런: 바로 그거야. 두 번째는 유한책임 파트너, 리미티드 파트너. 이 사람들은 승객이야. 상자에 돈을 넣고, 일이 잘 풀리면 돈을 돌려받고, 운전대는 절대 안 잡아.
 
 028. TESS: Why are they called limited? It sounds like they're on a small budget.
@@ -146,8 +146,8 @@
 044. TESS: Alzette Nine, Kirchberg Lane and Petrusse Hill, at three point one percent each. Owen explained that to me with a hockey metaphor I still don't understand.
     테스: 알제트 나인, 키르히베르크 레인, 페트뤼스 힐. 각각 3.1%씩. 오언이 하키 비유로 설명해 줬는데 아직도 이해 못 했어.
 
-045. DECLAN: Hockey is the only kind of metaphor Owen has. Those three companies have different names, but they share the same address, the same two directors and the same lawyer, and Moselle owns all three.
-    데클런: 오언한테 비유는 하키밖에 없어. 그 세 회사는 이름만 다르지 주소도 같고, 이사 둘도 같고, 변호사도 같아. 그리고 셋 다 Moselle 거고.
+045. DECLAN: Hockey is the only kind of metaphor Owen has. Those three companies have different names, but they share the same address, the same two directors and the same lawyer. Moselle owns all three.
+    데클런: 오언한테 비유는 하키밖에 없어. 그 세 회사는 이름만 다르지 주소도 같고, 이사 둘도 같고, 변호사도 같아. 셋 다 Moselle 거고.
 
 046. TESS: So Moselle owns nine point three percent of an American company that works for the CIA, and nobody has to say who's inside Moselle.
     테스: 그러니까 Moselle이 CIA 일을 하는 미국 회사 지분 9.3%를 갖고 있는데, Moselle 안에 누가 있는지는 아무도 말할 필요가 없다는 거네.
@@ -182,8 +182,8 @@
 056. TESS: Owen, it's Tess. Give us the short version first, please.
     테스: 오언, 테스야. 짧은 버전부터 말해 줘.
 
-057. OWEN: The short version is that I found Doris, Declan. I mean that I found her money, or at least where it went.
-    오언: 짧게 말하면, 도리스를 찾았어요, 데클런. 그러니까 그분 돈을 찾았다고요. 적어도 그 돈이 어디로 갔는지는요.
+057. OWEN: The short version is that I found Doris. Well, I found her money, or at least where it went.
+    오언: 짧게 말하면, 도리스를 찾았어요. 아니, 그분 돈을 찾았어요. 적어도 그 돈이 어디로 갔는지는요.
 
 058. DECLAN: Doris from Silver Spring? Her case went to somebody else.
     데클런: 실버스프링의 도리스? 그 사건은 다른 사람한테 넘어갔잖아.
@@ -236,8 +236,8 @@
 074. OWEN: On February third, it went by wire transfer to a bank account in Luxembourg. The account belongs to Moselle Growth.
     오언: 2월 3일에 룩셈부르크의 은행 계좌로 송금됐어요. 그 계좌 주인이 Moselle Growth예요.
 
-075. DECLAN: Say that again slowly, kid.
-    데클런: 다시 천천히 말해 봐, 꼬맹아.
+075. DECLAN: Hold on, kid. You mean Moselle Growth itself?
+    데클런: 잠깐, 꼬맹아. Moselle Growth 그 자체 말이야?
 
 076. OWEN: Doris's money, mixed with three hundred other people's, went from Maryland to Moselle in less than a month.
     오언: 도리스 돈이 다른 300명 돈이랑 섞여서, 한 달도 안 돼 메릴랜드에서 Moselle까지 갔어요.
@@ -290,8 +290,8 @@
 092. DECLAN: That's shredding the receipt and then the shredder. Who else knows, kid?
     데클런: 영수증 파쇄하고 파쇄기까지 파쇄한 거네. 또 누가 알아, 꼬맹아?
 
-093. OWEN: You two, Grace and the consultant. I waited on Calloway, because she's your first.
-    오언: 두 분, 그레이스, 그리고 그 자문이요. 캘러웨이는 기다렸어요. 선생님의 '제일 먼저'니까요.
+093. OWEN: You two, Grace and the consultant. I haven't told Calloway yet, because you promised her first.
+    오언: 두 분, 그레이스, 그리고 그 자문이요. 캘러웨이한텐 아직 말 안 했어요. 선생님이 '제일 먼저' 가져가겠다고 약속하셨으니까요.
 
 094. DECLAN: Write it up today and send it to Calloway first, then call Grace. You found it, so your name goes at the top.
     데클런: 오늘 정리해서 캘러웨이한테 먼저 보내고, 그다음에 그레이스한테 전화해. 네가 찾았으니까 네 이름이 맨 위에 가는 거야.

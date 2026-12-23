@@ -299,8 +299,8 @@
 095. CARRIE: I'm finished. I'd like to read it to you now, and please stop me if a sentence goes further than I can.
     캐리: 다 썼어요. 이제 읽어 드릴게요. 어떤 문장이 제가 갈 수 있는 데보다 더 멀리 가면 멈춰 주세요.
 
-096. TESS: Exactly right. Go ahead whenever you're ready.
-    테스: 딱 맞아요. 준비되시면 시작하세요.
+096. TESS: That's the right way to do it. Go ahead whenever you're ready.
+    테스: 그게 맞는 방법이에요. 준비되시면 시작하세요.
 
 097. CARRIE: "My name is Carrie Dahl. I am fifty-five years old, and I am a school librarian in Green Bay, Wisconsin. In high school in Sheboygan, I knew Everett Lane."
     캐리: "제 이름은 캐리 달입니다. 쉰다섯 살이고, 위스콘신주 그린베이에서 학교 사서로 일합니다. 셰보이건에서 고등학교에 다닐 때 에버렛 레인을 알았습니다."
@@ -377,8 +377,8 @@
 121. CARRIE: The boy I knew laughed before you finished a joke, because he'd already guessed the end. The voice on the phone waited politely until I was done, and then it laughed.
     캐리: 제가 알던 남자애는 농담이 끝나기 전에 웃었어요. 결말을 벌써 짐작했으니까요. 전화 속 목소리는 제가 말을 마칠 때까지 정중하게 기다렸다가, 그다음에 웃었어요.
 
-122. TESS: Write that, exactly the way you said it. Nobody else on earth could have noticed it.
-    테스: 그걸 쓰세요. 방금 말씀하신 그대로요. 세상에서 선생님 말고는 아무도 알아챌 수 없었던 거예요.
+122. TESS: Write that down just the way you said it. Nobody else on earth could have noticed it.
+    테스: 방금 말씀하신 그대로 적으세요. 세상에서 선생님 말고는 아무도 알아챌 수 없었던 거예요.
 
 123. CARRIE: I'll add it. Then the last paragraph, my favorite, because it's the shortest.
     캐리: 덧붙일게요. 그리고 마지막 문단이요. 제일 좋아하는 거예요. 제일 짧거든요.
@@ -404,8 +404,8 @@
 130. CARRIE: February eighteenth, 2031. I'm signing it in pen, Mister Walsh, because this time I don't want to be able to erase it.
     캐리: 2031년 2월 18일. 펜으로 서명할게요, 월시 씨. 이번엔 지울 수 없었으면 하거든요.
 
-131. DECLAN: First time anybody chose ink over a 2B and made me happy.
-    데클런: 2B 대신 잉크를 골랐는데 내가 기쁜 건 처음이에요.
+131. DECLAN: That's the first time somebody picking ink over a 2B pencil has ever made me happy.
+    데클런: 누가 2B 연필 대신 잉크를 골랐는데 내가 기쁜 건 처음이에요.
 
 132. TESS: I'll sign as the witness and make you a copy to keep.
     테스: 저는 증인으로 서명하고, 보관하실 사본을 만들어 드릴게요.

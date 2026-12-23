@@ -44,8 +44,8 @@
 010. DECLAN: So Tyler clocked in this morning in Erie, while he teaches dodgeball in Dayton.
     데클런: 그러니까 타일러는 오늘 아침 이리에서 출근 도장을 찍었고, 그 시간에 데이턴에서 피구를 가르치고 있는 거네요.
 
-011. TESS: That's exactly what I came down to talk about. Victims hear from the victim specialists, Walsh, not from a consultant with a whiteboard.
-    테스: 딱 그 얘기 하려고 내려왔어. 피해자 연락은 피해자 지원 담당이 해, 월시. 화이트보드 든 자문이 아니라.
+011. TESS: That's what I came down to talk about. Victims hear from the victim specialists, Walsh, not from a consultant with a whiteboard.
+    테스: 그 얘기 하려고 내려왔어. 피해자 연락은 피해자 지원 담당이 해, 월시. 화이트보드 든 자문이 아니라.
 
 012. DECLAN: I know the rules, Tess. I'm asking for three calls, that's all. They'll get a letter from us anyway, and I'd like a few of them to hear a voice first.
     데클런: 규칙 알아, 테스. 전화 세 통만 하겠다는 거야. 어차피 우리 쪽에서 편지가 갈 거고, 몇 명은 목소리부터 들었으면 해서.
@@ -110,8 +110,8 @@
 032. DECLAN: How much do you really make, Tyler? You don't have to tell me.
     데클런: 실제로는 얼마 버세요, 타일러? 말 안 하셔도 돼요.
 
-033. TYLER: Fifty-four thousand, plus I coach wrestling for free and a box of donuts at Christmas. Now they want taxes on the other hundred and twelve by April.
-    타일러: 5만 4천이요. 레슬링부 코치는 공짜로 하고, 크리스마스에 도넛 한 상자 받아요. 근데 이제 나머지 11만 2천에 대한 세금을 4월까지 내래요.
+033. TYLER: Fifty-four thousand, and I coach wrestling for a box of donuts at Christmas. Now they want taxes on the other hundred and twelve by April.
+    타일러: 5만 4천이요. 레슬링부 코치는 크리스마스 도넛 한 상자 받고 하고요. 근데 이제 나머지 11만 2천에 대한 세금을 4월까지 내래요.
 
 034. DECLAN: I can't make that letter disappear, Tyler. But I can make sure the right people know it isn't your money.
     데클런: 그 편지를 없애 드릴 순 없어요, 타일러. 하지만 그게 당신 돈이 아니라는 걸 알아야 할 사람들이 꼭 알게 할 순 있어요.
@@ -335,8 +335,8 @@
 107. PATRICE: I figured it was something like that. The bank turned down my mortgage last week, the day before we were supposed to close on a house.
     퍼트리스: 그런 거 아닐까 했어요. 지난주에 은행이 주택담보대출을 거절했거든요. 집 계약 마무리하기 바로 전날에요.
 
-108. LENA: Did the bank tell you exactly why they turned you down?
-    레나: 은행에서 거절한 이유를 정확히 말해 줬어요?
+108. LENA: Did the bank tell you why they turned you down?
+    레나: 은행에서 거절한 이유를 말해 줬어요?
 
 109. PATRICE: My file showed two employers in two states, and the numbers didn't match. The loan officer looked at me like I was trying to rob the place.
     퍼트리스: 제 서류에 두 주에 걸쳐 고용주가 둘이라고 나왔고, 숫자가 안 맞았대요. 대출 담당자가 저를 은행 털러 온 사람처럼 쳐다보더라고요.
@@ -380,7 +380,7 @@
 122. TESS: How did it go up here?
     테스: 여기 어떻게 됐어?
 
-123. DECLAN: A gym teacher, a sailor, and a nurse, and the same thieves ruined a month for each of them. I owe them more than a letter.
+123. DECLAN: A gym teacher, a sailor, and a nurse. The same thieves ruined a month for each of them, and I owe them more than a letter.
     데클런: 체육 선생, 해군, 간호사. 같은 도둑들이 그 사람들 한 달을 하나씩 망쳐 놨어. 편지 한 장보다 더 많이 빚졌어.
 
 124. TESS: Then here's something useful. Kestrel's lawyers agreed to send every hiring interview they recorded, including Tyler Brooks. It arrives Monday.

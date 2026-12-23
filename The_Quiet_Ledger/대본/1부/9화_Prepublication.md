@@ -23,7 +23,7 @@
 003. NINA: I'm paying for the coffee, Mo, not for the silence, because he's been giving me that for free since Friday.
     니나: 모, 난 커피값을 내는 거지 침묵값을 내는 게 아니에요. 그건 이 사람이 금요일부터 공짜로 주고 있거든요.
 
-004. MO: Uh-oh, that sounds like trouble, so I'll bring two coffees and then stay very far away from this booth.
+004. MO: Uh-oh, that sounds like trouble. I'll bring two coffees and then stay very far away from this booth.
     모: 어이쿠, 골치 아픈 얘기 같네. 커피 두 잔 갖다 놓고 이 자리에서 아주 멀리 떨어져 있을게.
 
 005. DECLAN: He's a smart man. Okay, Nina, sit down, and you can yell at me if you want, but let me explain first.
@@ -44,7 +44,7 @@
 010. NINA: Everybody signs an NDA these days, and my last job even made me sign one about the vending machines.
     니나: 요즘은 다들 비밀 유지 계약서 써요. 전 직장에선 자판기 관련해서도 하나 쓰게 했다니까요.
 
-011. DECLAN: This isn't a vending machine NDA, because it's a lifetime contract with the United States government. Anything classified that I learned on the job stays classified, inside my head, until I die.
+011. DECLAN: This isn't a vending machine NDA. It's a lifetime contract with the United States government. Anything classified that I learned on the job stays classified, inside my head, until I die.
     데클런: 이건 자판기 NDA가 아니에요. 미국 정부랑 맺은 평생 계약이니까. 일하면서 배운 기밀은 내가 죽을 때까지 기밀로, 내 머릿속에만 남아 있어야 해요.
 
 012. NINA: So what happens if you write a book? Retired spies write books all the time, and the airport bookstores are full of them.
@@ -149,7 +149,7 @@
 045. DECLAN: Thanks, Mo.
     데클런: 고마워, 모.
 
-046. NINA: Okay, I'm sorry, because that was a cheap trick and I knew it while I was doing it.
+046. NINA: Okay, I'm sorry. That was a cheap trick, and I knew it while I was doing it.
     니나: 알았어요, 미안해요. 치사한 수였고, 쓰면서도 알고 있었어요.
 
 047. DECLAN: It was a good trick, and that's the problem. You're good at this, and I'm out of practice.
@@ -221,7 +221,7 @@
 069. SAMIRA: Wait, are you calling me from your cell phone right now?
     사미라: 잠깐, 지금 휴대폰으로 거시는 거예요?
 
-070. DECLAN: Yeah, I'm on my cell, so why does that matter?
+070. DECLAN: Yeah, I'm on my cell. Why does that matter?
     데클런: 어, 휴대폰인데. 그게 왜?
 
 071. SAMIRA: No reason. I'm in the car, it's late, the parkway's empty, and I'm talking to an old friend, which is all this is.
@@ -290,7 +290,7 @@
 092. DECLAN: I don't know what you mean, Sam, because I'm just a guy who called to say hi.
     데클런: 무슨 말인지 모르겠는데, 샘. 난 그냥 안부 전화한 사람이야.
 
-093. SAMIRA: Good, then let's leave it at hi. It was really nice to hear your voice, so kiss Rose for me.
+093. SAMIRA: Good, then let's leave it at hi. It was really nice to hear your voice. Kiss Rose for me.
     사미라: 좋아요, 그럼 안부까지만 해요. 목소리 들어서 정말 좋았어요. 로즈한테 뽀뽀 전해 주세요.
 
 094. DECLAN: I will, and you drive safe on that empty parkway.
@@ -302,7 +302,7 @@
 096. DECLAN: I told you I'd be here, and I took the whole afternoon off, so the dentist with the boat can wait.
     데클런: 온다고 했잖아. 오후 통째로 비웠으니까 보트 있는 치과의사는 기다리면 돼.
 
-097. ROSE: Mom's on a twelve-hour shift, so you're my only fan today. Please don't clap at the wrong time, because I'm serious.
+097. ROSE: Mom's on a twelve-hour shift, so you're my only fan today. And please don't clap at the wrong time, I'm serious.
     로즈: 엄마는 12시간 근무라서 오늘은 아빠가 내 유일한 팬이야. 제발 엉뚱할 때 박수 치지 마. 진심이야.
 
 098. DECLAN: Okay, but then you have to tell me when the right time is.
@@ -323,7 +323,7 @@
 103. ROSE: I know, I'm the girl whose dad wouldn't tell her what he did at work for her whole childhood. The universe really has jokes.
     로즈: 그러니까. 아빠가 내 어린 시절 내내 회사에서 뭘 했는지도 말 안 해 준 애가. 우주가 진짜 농담을 하네.
 
-104. DECLAN: I did tell you what I did, kiddo, because I told you I worked with numbers.
+104. DECLAN: I did tell you what I did, kiddo. I told you I worked with numbers.
     데클런: 말해 줬잖아, 꼬맹아. 숫자 다루는 일 했다고.
 
 105. ROSE: You worked with numbers for the CIA, at Langley, for twenty-one years. "I worked with numbers" is not an answer, Dad, it's a cover story.
@@ -341,7 +341,7 @@
 109. ROSE: So twenty-five years isn't long enough, because the person might still be alive.
     로즈: 그러니까 그 사람이 아직 살아 있을 수도 있으니까 25년으론 부족하다는 거네.
 
-110. DECLAN: Or their kids might be alive, or their neighbors might remember. Secrets don't expire just because a calendar says so, so trust me on this one.
+110. DECLAN: Or their kids might be alive, or their neighbors might remember. Secrets don't expire just because a calendar says so. Trust me on this one.
     데클런: 아니면 그 사람 자식들이 살아 있거나, 이웃들이 기억할 수도 있지. 달력이 그렇다고 비밀이 만료되진 않아. 이건 믿어.
 
 111. ROSE: "Trust me" is literally the other team's best argument against us, Dad.

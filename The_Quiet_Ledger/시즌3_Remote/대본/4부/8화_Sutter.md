@@ -32,11 +32,11 @@
 006. DECLAN: I read three hundred on the plane and the rest at my kitchen table, with the fridge humming at me.
     데클런: 비행기에서 300쪽, 나머지는 부엌 식탁에서 읽었어요. 냉장고가 옆에서 웅웅거리는데.
 
-007. LEE: Good morning, everybody, and before Mister Sutter arrives, I need you to hear the rules, because his lawyers will be listening for mistakes.
+007. LEE: Good morning, everybody. Before Mister Sutter arrives, I need you to hear the rules, because his lawyers will be listening for mistakes.
     리 검사: 안녕하세요, 여러분. 서터 씨가 오기 전에 규칙을 들어 두세요. 저쪽 변호사들이 실수를 찾으려고 귀를 세울 테니까요.
 
-008. LENA: We're all listening, Marcus, so go ahead with the rules.
-    레나: 다 듣고 있어요, 마커스. 규칙 말씀하세요.
+008. LENA: We're all listening, Marcus. Go ahead, and don't skip any.
+    레나: 다 듣고 있어요, 마커스. 하나도 빼지 말고 말씀하세요.
 
 009. LEE: This is a voluntary interview. He isn't under arrest, he isn't under oath, and he can stand up and leave whenever he likes, with all three of his lawyers.
     리 검사: 이건 자발적 면담입니다. 체포된 것도 아니고 선서한 것도 아니에요. 언제든 일어나서 나갈 수 있어요. 변호사 셋을 다 데리고요.

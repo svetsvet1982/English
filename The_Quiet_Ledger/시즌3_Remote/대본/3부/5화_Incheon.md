@@ -110,14 +110,14 @@
 032. LENA: Lena Sokol. Thank you for coming out on a Sunday, Superintendent.
     레나: 레나 소콜이에요. 일요일에 나와 주셔서 감사해요, 경정님.
 
-033. PARK: It's about seventy minutes, if the bridge is kind. I came myself because I've been reading your reports for a month, and I wanted to see the people who wrote them.
-    박 경정: 다리가 순순히 보내 주면 70분쯤 걸립니다. 한 달 동안 두 분 보고서를 읽었는데, 쓴 분들 얼굴을 직접 보고 싶어서 제가 나왔습니다.
+033. PARK: It's only about seventy minutes from the city, if the bridge is kind. I came myself because I've been reading your reports for a month, and I wanted to see the people who wrote them.
+    박 경정: 다리가 순순히 보내 주면 시내에서 70분밖에 안 걸립니다. 한 달 동안 두 분 보고서를 읽었는데, 쓴 분들 얼굴을 직접 보고 싶어서 제가 나왔습니다.
 
 034. DECLAN: So, what's the verdict?
     데클런: 그래서, 판정은요?
 
-035. PARK: You look exactly like two people who flew for fourteen hours. That's reassuring, actually, because I don't trust investigators who land looking fresh.
-    박 경정: 딱 열네 시간 비행한 두 사람처럼 보이십니다. 사실 그게 안심이 돼요. 내리자마자 쌩쌩한 수사관은 제가 안 믿거든요.
+035. PARK: You look like two people who just flew for fourteen hours. That's reassuring, actually, because I don't trust investigators who land looking fresh.
+    박 경정: 방금 열네 시간 비행한 두 사람처럼 보이십니다. 사실 그게 안심이 돼요. 내리자마자 쌩쌩한 수사관은 제가 안 믿거든요.
 
 036. LENA: Your English is very precise, Superintendent. Did you study in the United States?
     레나: 영어가 아주 정확하시네요, 경정님. 미국에서 공부하셨어요?
@@ -335,10 +335,10 @@
 107. DECLAN: Twice in one year somebody spelled it right, and I still can't read either one.
     데클런: 1년에 두 번이나 누가 제대로 써 줬는데, 난 여전히 둘 다 못 읽네.
 
-108. LENA: It's twice, because in Tallinn they wrote it with a K. Dubai was in Arabic, and Seoul is in Hangul. You really need to learn an alphabet, Walsh.
-    레나: 두 번 맞아요. 탈린에선 K로 썼으니까. 두바이는 아랍어였고, 서울은 한글이고. 진짜 알파벳 하나는 배워야겠어요, 월시.
+108. LENA: Only twice, because in Tallinn they wrote it with a K. Dubai was in Arabic, and Seoul is in Hangul. You really need to learn an alphabet, Walsh.
+    레나: 딱 두 번이죠. 탈린에선 K로 썼으니까. 두바이는 아랍어였고, 서울은 한글이고. 진짜 알파벳 하나는 배워야겠어요, 월시.
 
-109. DECLAN: I'm forty-eight, Lena. I'm still learning the alphabet through reading glasses. And this coffee is too expensive and much too good, and I'm upset about both of those things at once.
+109. DECLAN: I'm forty-eight, Lena. I'm still learning the alphabet through reading glasses. And this coffee is too expensive and much too good, and I'm upset about both at once.
     데클런: 난 마흔여덟이에요, 레나. 아직 돋보기 끼고 알파벳 배우는 중이에요. 그리고 이 커피는 너무 비싸고 너무 맛있어서, 두 가지 다 동시에 속상해요.
 
 110. PARK: That's the correct reaction. By Thursday you'll stop converting prices, and by Friday you'll recommend this café to strangers.
@@ -389,8 +389,8 @@
 125. DECLAN: You mean the Civica contractor who got admin access because of a printer problem, and then quietly kept it.
     데클런: 시비카 하청 직원 말이군요. 프린터 문제 때문에 관리자 권한을 받고는 조용히 그대로 갖고 있던.
 
-126. PARK: Yes, the printer. Nobody in my twenty-six cases ever kept anything they weren't paid to keep, Mister Walsh. That difference has kept me awake for a month.
-    박 경정: 네, 그 프린터요. 제 스물여섯 건에서는 아무도 돈 받는 몫 이상을 챙기지 않았습니다, 월시 씨. 그 차이 때문에 한 달째 잠을 못 잡니다.
+126. PARK: Yes, the printer. Nobody in my twenty-six cases ever kept anything they weren't paid to keep, Mister Walsh. That difference has cost me a month of sleep.
+    박 경정: 네, 그 프린터요. 제 스물여섯 건에서는 아무도 돈 받는 몫 이상을 챙기지 않았습니다, 월시 씨. 그 차이 때문에 한 달째 잠을 설쳤습니다.
 
 127. LENA: Let's talk about that difference on Thursday, when the liaison from your intelligence service joins us. I'd rather say it once, and say it carefully.
     레나: 그 차이는 목요일에, 국정원 연락관이 합류하면 얘기해요. 한 번만, 조심스럽게 말하고 싶어요.

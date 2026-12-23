@@ -23,7 +23,7 @@
 003. OWEN: Did you watch the Sunday shows? If not, sit down first.
     오언: 일요일 시사 프로그램 보셨어요? 안 보셨으면 일단 앉으세요.
 
-004. DECLAN: I watched it twice, once on the couch and once at two in the morning.
+004. DECLAN: I watched them twice, once on the couch and once at two in the morning.
     데클런: 두 번 봤어. 한 번은 소파에서, 한 번은 새벽 두 시에.
 
 005. OWEN: Then you saw Representative Hensley. He's on the House Intelligence Committee, and he talked about "the Pruitt line" for eight minutes straight.
@@ -206,8 +206,8 @@
 064. SAMIRA: It changes everything, Declan. I'm angry, and I'm tired of being the person who stays calm while she's being punished.
     사미라: 다 바뀌어요, 데클런. 화가 나요. 벌 받으면서도 침착한 사람 노릇 하는 데 지쳤어요.
 
-065. DECLAN: Then be angry, and go ahead, because I'll hold your coffee, and I won't tell anybody you raised your voice.
-    데클런: 그럼 화내. 해 봐. 커피는 내가 들고 있을게. 네가 목소리 높였다고 아무한테도 말 안 해.
+065. DECLAN: Then go ahead and be angry. I'll hold your coffee, and I won't tell anybody you raised your voice.
+    데클런: 그럼 마음껏 화내. 커피는 내가 들고 있을게. 네가 목소리 높였다고 아무한테도 말 안 해.
 
 066. SAMIRA: Fine, you asked for it. I'm angry that a man who never read one page of my testimony can turn my name into a slogan. And I'm angry that it's working.
     사미라: 좋아요, 선배가 하라고 했으니까요. 제 증언을 한 쪽도 안 읽은 사람이 제 이름을 구호로 만들 수 있다는 게 화나요. 그리고 그게 먹힌다는 게 화나요.

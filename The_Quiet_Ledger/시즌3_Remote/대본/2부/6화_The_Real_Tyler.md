@@ -71,8 +71,8 @@
 019. TYLER: So nobody goes to jail today. They just decide if somebody might.
     타일러: 그러니까 오늘 감옥 가는 사람은 없네요. 누가 갈 수도 있는지만 정하는 거고.
 
-020. LEE: That's exactly it. There's no judge in the room and no defense lawyer, only me, the jurors, a court reporter, and you.
-    리 검사: 바로 그거예요. 그 방엔 판사도 없고 변호인도 없어요. 저, 배심원들, 법원 속기사, 그리고 당신뿐이에요.
+020. LEE: That's right. There's no judge in the room and no defense lawyer, only me, the jurors, a court reporter, and you.
+    리 검사: 맞아요. 그 방엔 판사도 없고 변호인도 없어요. 저, 배심원들, 법원 속기사, 그리고 당신뿐이에요.
 
 021. TYLER: Can Declan come in with me? He's kind of my guy here.
     타일러: 데클런도 같이 들어가면 안 돼요? 여기서 제 편 같은 사람인데.
@@ -326,7 +326,7 @@
 104. DECLAN: Your father was right about stories, Lena. But a woman I know in Erie says pencil is for people who are allowed to change their minds, and a crossword is the one place where you're supposed to.
     데클런: 이야기에 대해선 아버님 말씀이 맞아요, 레나. 근데 내가 아는 이리의 어떤 분은 연필이 마음을 바꿔도 되는 사람들을 위한 거래요. 그리고 십자말풀이는 마음을 바꾸라고 있는 유일한 곳이고요.
 
-105. TYLER: That's it exactly, bud. I want her to write something down again, even if it's wrong, and then erase it, and nobody gets hurt.
+105. TYLER: That's it exactly, bud. I want her to write something down again, even if it's wrong. Then she can erase it, and nobody gets hurt.
     타일러: 딱 그거예요, 형씨. 할머니가 다시 뭔가를 적으셨으면 좋겠어요. 틀려도요. 그리고 지우면 되고, 아무도 안 다치고.
 
 106. DECLAN: I'll send her two boxes, and a good eraser. Not the pink kind, because those smear.
@@ -383,7 +383,7 @@
 123. DECLAN: It's the first interview I've passed in two years. Put it on the record.
     데클런: 2년 만에 처음 통과한 면담이네요. 기록에 남겨 줘요.
 
-124. TYLER: I've got to go, bud. Thanks for the pie, the pencils, and for calling me back in February when you said you would.
+124. TYLER: I've got to go, bud. Thanks for the pie and the pencils, and for calling me back in February when you said you would.
     타일러: 이제 가야 돼요, 형씨. 파이랑 연필이랑, 2월에 다시 전화하겠다고 하고 정말 다시 전화해 준 거 고마워요.
 
 125. DECLAN: Thank you for coming, Tyler. Most people would've stayed home and stayed angry, but you put on a suit and told the truth instead.

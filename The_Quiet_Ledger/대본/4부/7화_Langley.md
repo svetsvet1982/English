@@ -14,7 +14,7 @@
 
 ## 대본
 
-001. TESS: This is as far as I go, because the Bureau got you through the gate, and the rest is your house, not mine.
+001. TESS: This is as far as I go. The Bureau got you through the gate, but the rest is your house, not mine.
     테스: 난 여기까지야. 정문 통과까진 FBI가 해 줬으니까, 나머진 네 집이지 내 집이 아니야.
 
 002. DECLAN: It stopped being my house two years ago, when they took my badge and gave me a box of donuts.
@@ -59,7 +59,7 @@
 015. DECLAN: It's a red badge that says "Escort Required." I put in twenty-one years here, and now I need a babysitter.
     데클런: "에스코트 필수"라고 적힌 빨간 배지네요. 여기서 21년을 일했는데, 이제 보모가 필요하네요.
 
-016. YATES: It's not personal, sir, because everybody without a blue badge gets one of me.
+016. YATES: It's not personal, sir. Everybody without a blue badge gets one of me.
     예이츠: 개인적인 건 아닙니다. 파란 배지 없는 분은 누구나 저 같은 사람이 붙거든요.
 
 017. DECLAN: I used to feel sorry for the visitors, and now I'm the visitor.
@@ -110,7 +110,7 @@
 032. CALLOWAY: Nine years later you take a buyout, you start talking to a reporter, the FBI opens a file on you, and now you want to tear down the man who saved you from it.
     캘러웨이: 9년 뒤 바이아웃을 받고, 기자와 얘기하기 시작하고, FBI가 당신 파일을 열고, 이제 와서 거기서 당신을 구해 준 사람을 무너뜨리고 싶어 하죠.
 
-033. DECLAN: That's a good story, because it's neat, it's simple, and it fits on one page. I'd believe it too, if I didn't have the numbers.
+033. DECLAN: That's a good story. It's neat, it's simple, and it fits on one page. I'd believe it too, if I didn't have the numbers.
     데클런: 좋은 이야기네요. 깔끔하고, 단순하고, 한 장에 들어가니까요. 저한테 숫자가 없었다면 저도 믿었을 겁니다.
 
 034. CALLOWAY: Everyone who sits in that chair brings me numbers.
@@ -128,7 +128,7 @@
 038. DECLAN: And I never filed a single complaint, not when they buried my memo, not when they closed the operation, and not when I left. Is that what a grudge looks like to you?
     데클런: 그리고 불만 한 번 제기한 적 없어요. 내 메모를 묻었을 때도, 작전을 닫았을 때도, 내가 나갈 때도요. 그게 앙심처럼 보이세요?
 
-039. CALLOWAY: Quiet people hold the longest grudges, and that's not an opinion, it's twenty-six years of counterintelligence.
+039. CALLOWAY: Quiet people hold the longest grudges. That's not an opinion; it's twenty-six years of counterintelligence.
     캘러웨이: 조용한 사람이 앙심을 제일 오래 품죠. 의견이 아니라 26년 방첩 경험이에요.
 
 040. DECLAN: If I had a grudge, ma'am, I'd have written a book.
@@ -302,7 +302,7 @@
 096. CALLOWAY: The last real one in this building ran for years, decades ago, and it ruined careers and found almost nothing. People still talk about it in the cafeteria like a war.
     캘러웨이: 이 건물의 마지막 진짜 두더지 사냥은 수십 년 전에 몇 년이나 계속됐어요. 경력을 망치고 찾아낸 건 거의 없었죠. 사람들은 아직도 식당에서 그걸 전쟁처럼 얘기해요.
 
-097. DECLAN: I'm not asking you to hunt anybody, because I'm giving you a name and three documents.
+097. DECLAN: I'm not asking you to hunt anybody. I'm giving you a name and three documents.
     데클런: 누굴 사냥하라는 게 아니에요. 이름 하나랑 문서 세 개를 드리는 거니까요.
 
 098. CALLOWAY: You're giving me the name of a man who was on the short list for Director. Half of the seventh floor learned this job from him, and I learned some of it from him myself.
@@ -314,7 +314,7 @@
 100. CALLOWAY: We've lost almost a third of our counterintelligence staff since the cuts, so what do you think a scandal does to a half-empty building?
     캘러웨이: 감축 이후로 방첩 인력의 3분의 1 가까이를 잃었어요. 반쯤 빈 건물에 스캔들이 터지면 어떻게 될 것 같아요?
 
-101. DECLAN: I know what happens when nobody's watching anybody, because it lets one man walk out the door with the sanctions calendar.
+101. DECLAN: I know what happens when nobody's watching anybody. One man walks out the door with the sanctions calendar.
     데클런: 아무도 아무를 안 볼 때 어떻게 되는지는 알아요. 한 사람이 제재 일정을 들고 문밖으로 걸어 나가게 되죠.
 
 102. CALLOWAY: Careful.
@@ -344,7 +344,7 @@
 110. DECLAN: I'm almost done, so just give me one more minute.
     데클런: 거의 끝났어요. 1분만 더 주세요.
 
-111. CALLOWAY: I said stop, because I heard you, and I don't need to hear any more.
+111. CALLOWAY: I said stop. I heard you, and I don't need to hear any more.
     캘러웨이: 그만하라고 했어요. 들었으니까요. 더 들을 필요 없어요.
 
 112. DECLAN: Okay, I'll stop talking now.
@@ -368,7 +368,7 @@
 118. DECLAN: Because I still think this place is worth something. I'd rather you clean your own house than watch the neighbors do it for you.
     데클런: 아직 이곳이 가치 있다고 생각하니까요. 이웃들이 대신 해 주는 걸 보느니 부국장님이 직접 집 청소를 하는 게 낫죠.
 
-119. DECLAN: That's the difference between us, ma'am, because you protect the building, and I'm trying to protect what the building is for.
+119. DECLAN: That's the difference between us, ma'am. You protect the building, and I'm trying to protect what the building is for.
     데클런: 그게 우리 차이예요, 부국장님. 부국장님은 건물을 지키지만, 저는 그 건물이 존재하는 이유를 지키려는 거예요.
 
 120. CALLOWAY: That's a very good line, so tell me, did you practice it in the car?
@@ -383,7 +383,7 @@
 123. DECLAN: I want three things: line 1207 in the registry, the access log for my 2019 lecture, and protection for the person who told me about the HERON file.
     데클런: 세 가지요. 등록부 1207번 줄, 제 2019년 강의 접근 로그, 그리고 헤론 파일 얘기를 해 준 사람에 대한 보호.
 
-124. CALLOWAY: I'll make two calls today, and the third depends on what the first two find. And if you're wrong, Mr. Walsh, you will never walk into this building again, not even with a red badge.
+124. CALLOWAY: I'll make two calls today, and the third depends on what the first two find. And if you're wrong, Mister Walsh, you will never walk into this building again, not even with a red badge.
     캘러웨이: 오늘 전화 두 통은 하죠. 세 번째는 앞의 두 개에서 뭐가 나오느냐에 달렸어요. 그리고 월시 씨, 당신이 틀렸다면 다시는 이 건물에 못 들어와요. 빨간 배지로도요.
 
 125. DECLAN: And what happens if I'm right?
@@ -401,8 +401,8 @@
 129. DECLAN: Howard.
     데클런: 하워드.
 
-130. HOWARD: They gave you the red badge, and that's a crime, my boy. You gave them twenty-one years, and they make you wear a sticker like a tourist.
-    하워드: 빨간 배지를 줬구나. 이건 범죄야, 얘야. 21년을 바쳤는데 관광객처럼 스티커를 붙이게 하다니.
+130. HOWARD: They gave you the red badge, and that's a crime. You gave them twenty-one years, and they make you wear a sticker like a tourist.
+    하워드: 빨간 배지를 줬구나. 이건 범죄야. 21년을 바쳤는데 관광객처럼 스티커를 붙이게 하다니.
 
 131. DECLAN: I was just visiting someone upstairs.
     데클런: 그냥 위층에 누굴 만나러 왔어요.
@@ -410,7 +410,7 @@
 132. HOWARD: Ruth's office, I'd guess, since she makes better coffee than I do, and she'll tell you so. How is Rose? She's gone quiet since the cow photo, and I hope it's only that she's sixteen.
     하워드: 루스 사무실이겠지. 그 사람 커피가 내 것보다 낫거든, 본인도 그렇게 말할 거고. 로즈는 어떠니? 소 사진 보낸 뒤로 조용하구나. 그냥 열여섯 살이라 그런 거면 좋겠다.
 
-133. DECLAN: She's busy, because it's summer, and you know how it is.
+133. DECLAN: She's busy. It's summer, and you know how it is.
     데클런: 바빠요. 여름이잖아요. 어떤지 아시잖아요.
 
 134. HOWARD: I do, and did you know the river's too warm in July? The trout go down deep where it's cold, and they wait, because they're very patient. They have to be.
@@ -422,10 +422,10 @@
 136. HOWARD: Let's play chess soon, before the month is out, because we have a game to finish. Officer, take care of him, because he's one of ours.
     하워드: 곧 체스 두자, 이달 가기 전에. 끝낼 판이 하나 있잖니. 요원, 이 친구 잘 모셔. 우리 사람이야.
 
-137. TESS: You look like you saw a ghost, so talk to me and tell me how it went.
-    테스: 유령 본 얼굴이네. 말해 봐. 어떻게 됐어?
+137. TESS: You came out of there as pale as paper. Talk to me, and tell me how it went.
+    테스: 종이처럼 하얗게 질려서 나왔네. 말해 봐. 어떻게 됐어?
 
-138. DECLAN: I saw Howard in the hallway outside her door, and he asked about Rose, and the trout, and chess. Then he walked into her office and closed the door. Wait, my phone is ringing, and it's her.
+138. DECLAN: I saw Howard in the hallway outside her door, and he asked about Rose, and the trout, and chess. Then he walked into her office and closed the door. Wait, my phone's ringing. It's her.
     데클런: 그 사람 방문 밖 복도에서 하워드 봤어. 로즈 안부랑 송어랑 체스 얘기를 하더라. 그러고는 그 방에 들어가서 문을 닫았어. 잠깐, 전화 온다. 그 사람이야.
 
 139. CALLOWAY: It's Ruth Calloway, and I pulled the December 2016 logbook myself. Line 1207 is a carpet request, and there is no TALLOW.

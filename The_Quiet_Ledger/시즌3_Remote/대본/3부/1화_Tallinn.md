@@ -38,7 +38,7 @@
 008. ROSE: Before you go, I need you to tell me where my acceptance letter is. Mom says you took a copy, and I want proof.
     로즈: 가기 전에 내 합격 통지서 어디 있는지 말해 줘. 엄마가 아빠가 사본 하나 가져갔다던데, 증거가 필요해.
 
-009. DECLAN: It's on my refrigerator, exactly where I promised. I put it up the day I came home from Dubai, before I even opened my suitcase or checked the mail.
+009. DECLAN: It's on my refrigerator, right where I promised. I put it up the day I came home from Dubai, before I even opened my suitcase or checked the mail.
     데클런: 내 냉장고에 붙어 있어. 약속한 바로 그 자리에. 두바이에서 돌아온 날, 가방 열기도 전에, 우편함 확인하기도 전에 붙였어.
 
 010. ROSE: Next to what? You have nothing on that refrigerator except a takeout menu from 2026.
@@ -209,8 +209,8 @@
 065. BARISTA: In Estonian we don't really use the letter C. It's a guest in our alphabet, so I wrote your name the way it sounds to me.
     카페 직원: 에스토니아어에선 C를 잘 안 써요. 우리 알파벳에선 손님 같은 글자거든요. 그래서 제 귀에 들리는 대로 썼어요.
 
-066. DECLAN: It's wrong, but it's beautiful. That's exactly the way my grandmother said it, every Sunday, when she called me in from the back of Saint Mark's.
-    데클런: 틀렸는데, 근사하네요. 우리 할머니가 일요일마다 성 마가 성당 뒷마당에서 나를 불러들이던 딱 그 발음이에요.
+066. DECLAN: It's wrong, but it's beautiful. That's the way my grandmother said it, every Sunday, when she called me in from the back of Saint Mark's.
+    데클런: 틀렸는데, 근사하네요. 우리 할머니가 일요일마다 성 마가 성당 뒷마당에서 나를 불러들이던 바로 그 발음이에요.
 
 067. LENA: Keep that cup, Walsh. It's the first document that sounds like you.
     레나: 그 컵 간직해요, 월시. 당신처럼 들리는 첫 번째 서류니까.
@@ -353,8 +353,8 @@
 113. KAI: I didn't say that. I said he never has to. Those are two different sentences, and I'll check both.
     카이: 그렇게 말 안 했어. 올 필요가 없다고 했지. 그건 서로 다른 두 문장이고, 둘 다 확인해 볼 거야.
 
-114. DECLAN: I like the way you read sentences. You sound like a man reading an expense report from my brother.
-    데클런: 문장 읽는 방식이 마음에 드네요. 우리 형 경비 보고서 읽는 사람처럼 들려요.
+114. DECLAN: I like the way you read sentences. It's how I read my brother's expense reports.
+    데클런: 문장 읽는 방식이 마음에 드네요. 내가 우리 형 경비 보고서 읽는 방식이랑 똑같아요.
 
 115. TESS: Can everybody hear me? It's ten in the morning here, and I've already had two meetings about meetings.
     테스: 다들 들려? 여긴 아침 10시인데, 벌써 회의에 관한 회의를 두 번 했어.
@@ -362,8 +362,8 @@
 116. LENA: We can hear you, Tess. This is Kai Tamm, from the Estonian police cybercrime bureau.
     레나: 들려요, 테스. 이쪽은 카이 탐이에요. 에스토니아 경찰 사이버범죄과.
 
-117. KAI: Tere, and your request was very complete, thank you.
-    카이: 테레. 요청서 아주 꼼꼼했어, 고마워.
+117. KAI: Tere. Thank you for the request. It was very complete.
+    카이: 테레. 요청서 고마워. 아주 꼼꼼하더라.
 
 118. TESS: I'm glad somebody reads my requests to the end. Declan, did you notice what I wrote on your travel form this time?
     테스: 내 요청서를 끝까지 읽는 사람이 있어서 다행이네. 데클런, 이번에 출장 신청서에 내가 뭐라고 썼는지 봤어?

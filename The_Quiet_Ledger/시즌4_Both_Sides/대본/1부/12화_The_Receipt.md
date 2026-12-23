@@ -257,7 +257,7 @@
 081. DECLAN: What did Caleb do? He was next to you.
     데클런: 케일럽은 뭐 했어? 네 옆에 있었잖아.
 
-082. ROSE: He didn't clap at all. He just sat there with his arms crossed and watched, and when it ended, he said, "So now I'm evidence," and he walked out.
+082. ROSE: He didn't clap at all. He just sat there with his arms crossed, and when it ended, he said, "So now I'm evidence," and walked out.
     로즈: 박수를 아예 안 쳤어. 팔짱 끼고 앉아서 보기만 하다가, 끝나니까 "이제 나는 증거네" 하고 나갔어.
 
 083. DECLAN: Go find him tomorrow, Rose, not as a reporter. Bring him a coffee and don't take any notes.
@@ -347,7 +347,7 @@
 111. NINA: Do you mean the President? He read a newspaper and a briefing, and he said what was true.
     니나: 대통령 말이에요? 신문이랑 브리핑을 읽고 사실을 말했잖아요.
 
-112. DECLAN: I didn't say him. When I know the name, you'll get the first call.
+112. DECLAN: I didn't say it was him. When I know the name, you'll get the first call.
     데클런: 대통령이라고 안 했어요. 이름을 알게 되면 첫 전화는 니나예요.
 
 113. NINA: You've said that before, Declan, and you kept your word, so I'm going to drink this terrible brown coffee now.

@@ -251,7 +251,7 @@
 079. LENA: Walsh, it's ten past nine here. Whatever she said in that speech, she's already said it.
     레나: 월시, 여기 9시 10분이에요. 로즈가 연설에서 뭐라고 했든, 이미 다 했겠네요.
 
-080. DECLAN: I know, Lena. I didn't look at the clock at eight, because if I'd looked, I'd have stopped reading, and then I'd have missed the speech and the books, which is the worst trade there is.
+080. DECLAN: I know, Lena. I didn't look at the clock at eight. If I'd looked, I'd have stopped reading, and then I'd have lost both the speech and the books. That's the worst trade there is.
     데클런: 알아요, 레나. 8시에 시계 안 봤어요. 봤으면 읽는 걸 멈췄을 거고, 그럼 연설도 장부도 다 놓쳤을 거예요. 그게 세상에서 제일 나쁜 거래예요.
 
 081. PARK: The safe is open. There's a stamp in a velvet box and a stack of documents in Russian and English.
@@ -272,8 +272,8 @@
 086. PARK: Then they get their own box, and every page gets counted.
     박 경정: 그럼 따로 상자에 넣고, 페이지를 전부 세겠습니다.
 
-087. DECLAN: Best sentence I've heard in Seoul. Count them, then count again.
-    데클런: 서울에서 들은 문장 중에 제일 좋네요. 세고, 한 번 더 세요.
+087. DECLAN: That's my kind of rule. Count them, then count again.
+    데클런: 내 마음에 쏙 드는 규칙이네요. 세고, 한 번 더 세요.
 
 088. YOON: Am I going to lose my job? I have a daughter in her second year of high school, and I don't know anything about Russia.
     윤 과장: 저 일자리 잃게 되나요? 고2 딸이 있는데, 저는 러시아에 대해서 아무것도 몰라요.

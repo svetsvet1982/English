@@ -194,8 +194,8 @@
 060. DECLAN: You fixed my lock at seven?
     데클런: 아침 일곱 시에 자물쇠를 고쳤어?
 
-061. FRANKIE: That's the problem. Somebody already wrote in your book, so lock your door.
-    프랭키: 그게 문제라는 거야. 누가 벌써 네 장부에 뭘 썼잖아. 그러니까 문은 잠가.
+061. FRANKIE: Somebody already got into your book, kid, so from now on you lock your door. A broken lock was an open invitation.
+    프랭키: 누가 벌써 네 장부에 손을 댔잖아. 그러니까 이제부턴 문 잠가. 고장 난 자물쇠는 들어오라고 초대한 거나 마찬가지야.
 
 062. DECLAN: They didn't come through that door, Frankie. The notebooks sat in a box in my closet for twenty years, and anybody who got near them could have done it anywhere.
     데클런: 그 문으로 들어온 게 아니야, 형. 수첩들은 20년 동안 옷장 상자 안에 있었어. 근처에 왔던 사람이면 누구든, 어디서든 할 수 있었다고.
@@ -245,8 +245,8 @@
 077. DECLAN: Once before, at a steakhouse in Georgetown. Be nice, because that's Celeste.
     데클런: 전에 한 번. 조지타운 스테이크집에서. 예의 바르게 굴어. 저 사람이 셀레스트야.
 
-078. CELESTE: Good morning, Dec. I hope you don't mind, because I still remember exactly how you take your coffee.
-    셀레스트: 좋은 아침이에요, 덱. 괜찮죠? 커피 어떻게 드시는지 아직 정확히 기억하거든요.
+078. CELESTE: Good morning, Dec. I hope you don't mind, because I still remember how you take your coffee.
+    셀레스트: 좋은 아침이에요, 덱. 괜찮죠? 커피 어떻게 드시는지 아직 기억하거든요.
 
 079. DECLAN: Clarendon's a long way from McLean, Celeste.
     데클런: 맥클린에서 클라렌던은 꽤 멀죠, 셀레스트.

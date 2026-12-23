@@ -38,7 +38,7 @@
 008. TESS: She left her building at ten thirty-one, and at ten forty-seven her white Camry went over the stone wall and down the slope toward the river. It fell about forty feet, into the trees.
     테스: 10시 31분에 건물에서 나왔는데, 10시 47분에 흰색 캠리가 돌담을 넘어서 강 쪽 비탈로 굴러떨어졌어요. 40피트쯤, 나무들 사이로 떨어졌어요.
 
-009. DECLAN: How do you even know all this, when it's not your case and it's not even your jurisdiction?
+009. DECLAN: How do you even know all this? It's not your case, and it's not even your jurisdiction.
     데클런: 당신 사건도 아니고 관할도 아닌데, 그걸 다 어떻게 알아요?
 
 010. TESS: The Parkway belongs to the U.S. Park Police, but when somebody with a clearance like hers ends up in a ditch, they call my office as a routine matter. I saw the name at eleven-forty.
@@ -83,20 +83,20 @@
 023. DECLAN: Someone ran her off the road.
     데클런: 누가 그 사람을 도로 밖으로 밀어낸 거네요.
 
-024. TESS: I didn't say that, Walsh. I said there's black paint on a white car, so listen to me and don't come down here.
+024. TESS: I didn't say that, Walsh. I said there's black paint on a white car. Now listen to me, and don't come down here.
     테스: 그렇게 말 안 했어요, 월시. 흰 차에 검은 페인트가 있다고 했지. 그러니까 내 말 듣고 여기 내려오지 마요.
 
 025. DECLAN: She looked at a file she wasn't supposed to look at, Tess, for four minutes, and the wrong person knew she'd looked. I'm coming down.
     데클런: 그 사람이 보면 안 되는 파일을 봤어요, 테스. 4분 동안이요. 그리고 알면 안 되는 사람이 그걸 알았고요. 나 내려갈 거예요.
 
-026. TESS: Then don't come as a detective. Come as a friend, sit in the waiting room, and keep your mouth shut, and I'll call you when I know more.
+026. TESS: Then don't come as a detective. Come as a friend. Sit in the waiting room and keep your mouth shut, and I'll call you when I know more.
     테스: 그럼 형사처럼 오지 말고 친구로 와요. 대기실에 앉아서 입 다물고 있어요. 더 알게 되면 전화할게요.
 
 027. FRANKIE: Who was that on the phone? You're as white as the bubbler at St. Mark's.
     프랭키: 방금 누구 전화야? 너 성 마가 성당 식수대만큼 하얘졌어.
 
-028. DECLAN: Frankie, I need my keys right now, so tell me if you've seen them.
-    데클런: 형, 지금 당장 내 열쇠가 필요해. 봤으면 말해 줘.
+028. DECLAN: Frankie, I need my keys right now. Have you seen them anywhere?
+    데클런: 형, 지금 당장 내 열쇠가 필요해. 어디 있는지 봤어?
 
 029. FRANKIE: They're in my pocket, because you're not driving the Pike at midnight on no sleep in a Subaru with two hundred thousand miles on it.
     프랭키: 내 주머니에 있지. 20만 마일 뛴 스바루로 잠도 안 자고 자정에 파이크를 달리게 둘 순 없으니까.
@@ -122,7 +122,7 @@
 036. KATE: I don't usually, but they pull me up here on weekends when they're short. You look like you slept in a plane seat.
     케이트: 평소엔 안 하는데, 주말에 사람 모자라면 여기로 불려 와. 당신 비행기 좌석에서 잔 사람 같아.
 
-037. DECLAN: I did, because I left Logan at six, landed at National at seven-thirty, and got a cab driver who talked about crypto the whole way.
+037. DECLAN: I did. I left Logan at six, landed at National at seven-thirty, and got a cab driver who talked about crypto the whole way.
     데클런: 그랬어. 6시에 로건에서 떠나서 7시 반에 내셔널에 내렸는데, 오는 내내 크립토 얘기만 하는 택시 기사를 만났지.
 
 038. KATE: You were in Boston? How long were you up there, and why didn't Rose say a word?
@@ -155,7 +155,7 @@
 047. DECLAN: Her mother lives in Dearborn, Michigan, and she's probably on a plane right now.
     데클런: 엄마는 미시간 디어본에 사셔. 아마 지금 비행기 안이실 거야.
 
-048. KATE: Hang on, let me look at something on her chart, and don't move.
+048. KATE: Hang on, let me check something on her chart. Don't move.
     케이트: 잠깐, 차트에서 뭐 좀 확인할게. 움직이지 마.
 
 049. DECLAN: I'm not going anywhere.
@@ -266,14 +266,14 @@
 084. KATE: You said that like it was a bad thing.
     케이트: 그걸 무슨 나쁜 일처럼 말하네.
 
-085. DECLAN: I'm just tired. What else can you tell me about last night, like whether anybody came in with her, or whether anybody asked about her?
-    데클런: 그냥 피곤해서 그래. 어젯밤에 대해 또 말해 줄 수 있는 거 있어? 같이 온 사람이 있었는지, 그 사람에 대해 물어본 사람이 있었는지.
+085. DECLAN: I'm just tired. What else can you tell me about last night? Did anybody come in with her, or call asking about her?
+    데클런: 그냥 피곤해서 그래. 어젯밤에 대해 또 말해 줄 수 있는 거 있어? 같이 온 사람이 있었는지, 전화로 물어본 사람이 있었는지.
 
 086. KATE: Now you're doing the other face, the one from 2016.
     케이트: 이번엔 다른 얼굴이네. 2016년 그 얼굴.
 
-087. DECLAN: Kate, please, I'm asking you because it really matters.
-    데클런: 케이트, 제발. 진짜 중요해서 묻는 거야.
+087. DECLAN: Kate, please. I wouldn't ask if it didn't really matter.
+    데클런: 케이트, 제발. 진짜 중요한 거 아니면 안 물어봐.
 
 088. KATE: The night nurse left a note. A man called the desk at six this morning and asked if she was awake yet, and whether she'd said anything, and he said he was her cousin.
     케이트: 야간 간호사가 메모를 남겼어. 오늘 아침 6시에 어떤 남자가 데스크로 전화해서, 그 환자 깨어났냐고, 무슨 말을 했냐고 물었대. 사촌이라고 했대.
@@ -347,7 +347,7 @@
 111. DECLAN: No, she came to me, and she said so herself. But I'm the one who taught her that if the numbers don't add up, you keep looking, and she learned it too well.
     데클런: 아니, 자기가 나한테 왔어. 본인이 그렇게 말했어. 근데 숫자가 안 맞으면 계속 들여다봐야 한다고 가르친 게 나고, 너무 잘 배운 거지.
 
-112. KATE: That's not a crime, Dec, because that's just teaching.
+112. KATE: That's not a crime, Dec. That's just teaching.
     케이트: 그건 죄가 아니야, 데크. 그냥 가르친 거지.
 
 113. DECLAN: And then I ran, telling myself she'd be safer if I was three hundred miles away. I left her alone in that building with her name in a log, right under the name of the person she was afraid of.
@@ -377,7 +377,7 @@
 121. DECLAN: I'll be back tomorrow, kid, and I'm not going anywhere this time.
     데클런: 내일 또 올게, 꼬맹이. 이번엔 아무 데도 안 가.
 
-122. KATE: Wait, Gina's waving at me from the desk, so something must have come for her. Stay here.
+122. KATE: Wait, Gina's waving at me from the desk. Something must have come for her, so stay here.
     케이트: 잠깐, 지나가 데스크에서 손짓하네. 뭐가 왔나 봐. 여기 있어.
 
 123. DECLAN: What is it, and who would be sending her anything?
@@ -401,7 +401,7 @@
 129. DECLAN: The crash was at ten forty-seven last night, and the hospital hasn't released her name. But by nine this morning, a florist in McLean already had an order with a card.
     데클런: 사고가 어젯밤 10시 47분이었고, 병원은 아직 이름도 공개 안 했어. 그런데 오늘 아침 9시에 맥린 꽃집에 벌써 카드까지 붙은 주문이 들어가 있었다고.
 
-130. KATE: Dec, her employer would get a call, because he's her boss, so of course he knew. You're scaring me, and you're scaring me about Howard.
+130. KATE: Dec, her employer would get a call. He's her boss, so of course he knew. You're scaring me, and now you're scaring me about Howard.
     케이트: 데크, 직장엔 연락이 갔겠지. 상사니까 당연히 알았을 거고. 당신 지금 나 무섭게 하고 있어. 그것도 하워드 일로.
 
 131. DECLAN: They're white lilies, Kate, and my mother puts white lilies on coffins.
@@ -413,7 +413,7 @@
 133. DECLAN: Who is the second envelope addressed to?
     데클런: 그 두 번째 봉투는 누구 앞으로 돼 있어?
 
-134. KATE: It says "Declan" in ink, from a fountain pen, I think, so it's addressed to you, Dec.
+134. KATE: It just says "Declan," in fountain pen ink, I think. It's for you, Dec.
     케이트: 잉크로 "데클런"이라고 쓰여 있어. 만년필인 것 같아. 당신 앞이야, 데크.
 
 135. DECLAN: Give it to me, Kate, please, and don't open it.
@@ -428,7 +428,7 @@
 138. KATE: What does it say? Read it to me, please.
     케이트: 뭐라고 쓰여 있어? 읽어 줘.
 
-139. DECLAN: "My boy. I knew you'd come, and I'm glad you did, so meet me on Roosevelt Island on Thursday at three o'clock. It's time you heard all of it, everything. — H."
+139. DECLAN: "My boy. I knew you'd come, and I'm glad you did. Meet me on Roosevelt Island on Thursday at three o'clock. It's time you heard all of it, everything. — H."
     데클런: "얘야. 네가 올 줄 알았다, 와 줘서 다행이구나. 목요일 3시에 루스벨트 섬에서 보자. 이제 네가 전부, 모든 걸 들을 때가 됐다. — H."
 
 140. KATE: Dec, what does he mean by "all of it"?

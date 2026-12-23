@@ -38,10 +38,10 @@
 008. NINA: The deal we made was for coffee, not for beer.
     니나: 우리 계약은 커피였지, 맥주가 아니었어요.
 
-009. DECLAN: This is a bar, and nobody orders coffee at a bar at nine p.m., so ask Mo if you don't believe me.
+009. DECLAN: This is a bar, and nobody orders coffee at a bar at nine at night, so ask Mo if you don't believe me.
     데클런: 여기 바예요. 밤 9시에 바에서 커피 시키는 사람은 없어요. 못 믿겠으면 모한테 물어봐요.
 
-010. MO: He did, once, and actually every night, but two beers are coming up.
+010. MO: He did, once, or actually every night, but two beers are coming right up.
     모: 이 친구는 시켰지, 한 번. 아니, 사실 매일 밤. 아무튼 맥주 두 잔 나간다.
 
 011. NINA: Okay, here's Callum Reed. He's fifty-two, he grew up outside Philadelphia, went to Yale, worked on Wall Street for ten years, and then started Halyard Point Capital in Greenwich.
@@ -53,13 +53,13 @@
 013. NINA: He's on the board of a museum in New York, he collects modern art, he gives a lot to his old college, and he has a sailboat that's longer than this bar.
     니나: 뉴욕 박물관 이사회에 있고, 현대 미술품을 모으고, 모교에 기부를 많이 하고, 이 바보다 긴 요트가 있어요.
 
-014. DECLAN: Everything's longer than this bar, and even Mo's stories are longer than this bar.
-    데클런: 이 바보다 짧은 건 없어요. 모가 하는 옛날얘기도 이 바보다 길어.
+014. DECLAN: Everything's longer than this bar, and that includes Mo's stories.
+    데클런: 데클런: 이 바보다 긴 건 다 길어요. 모가 하는 옛날얘기도 포함해서.
 
 015. MO: I heard that, and I'm charging you extra for it.
     모: 다 들린다. 그거 추가 요금 붙인다.
 
-016. NINA: Focus, because what I don't understand is what a hedge fund actually is. Everybody uses the word, and nobody ever explains it.
+016. NINA: Focus. What I don't understand is what a hedge fund actually is. Everybody uses the word, and nobody ever explains it.
     니나: 집중해요. 내가 모르겠는 건 헤지펀드가 정확히 뭐냐는 거예요. 다들 그 말을 쓰는데 설명해 주는 사람이 없어요.
 
 017. DECLAN: A hedge fund is a private investment fund for rich people and big institutions, like pension funds. It has fewer rules than a normal fund, so it can make bigger, stranger bets.
@@ -218,7 +218,7 @@
 068. LYDIA: You must be Declan Walsh, and I'm Lydia Farr. I make a point of meeting every new face, and we don't get many new faces in January.
     리디아: 데클런 월시 씨죠? 리디아 파입니다. 새로 오신 분은 꼭 직접 인사드리려고 해요. 1월엔 새 얼굴이 별로 없거든요.
 
-069. DECLAN: Thank you for having us, Lydia, and this is my guest, Nina.
+069. DECLAN: Thank you for having us, Lydia. This is my guest, Nina.
     데클런: 초대해 주셔서 감사합니다, 리디아 씨. 이쪽은 제 일행, 니나예요.
 
 070. LYDIA: Lovely to meet you, Nina. And what brings a forensic accountant to a dinner about financial innovation?
@@ -227,13 +227,13 @@
 071. DECLAN: It's curiosity, mostly, because half my clients are asking me about crypto now, and I'm tired of pretending I understand it. I figured I should hear it from the people writing the rules.
     데클런: 주로 호기심이죠. 요즘 제 고객 절반이 크립토 얘기를 물어보는데, 아는 척하는 것도 지쳤어요. 규칙 만드는 분들한테 직접 들어 보는 게 낫겠다 싶었어요.
 
-072. LYDIA: Oh, we don't write the rules, because the Senate writes the rules. We simply make sure they understand what they're writing.
+072. LYDIA: Oh, we don't write the rules. The Senate writes the rules. We simply make sure they understand what they're writing.
     리디아: 어머, 규칙은 저희가 만드는 게 아니에요. 규칙은 상원이 만들죠. 저희는 그분들이 뭘 쓰고 있는지 제대로 이해하시게 도와드릴 뿐이에요.
 
 073. DECLAN: That sounds like it must be a full-time job.
     데클런: 그것만 해도 하루 종일 걸리는 일이겠네요.
 
-074. LYDIA: You have no idea, because most senators still think a stablecoin is something you find in a barn.
+074. LYDIA: You have no idea. Most senators still think a stablecoin is something you find in a barn.
     리디아: 상상도 못 하실 거예요. 의원님들 대부분은 아직도 스테이블코인을 마구간에서 줍는 동전쯤으로 아시거든요.
 
 075. NINA: I read that AOM raised over forty million dollars in its first year, which is incredible for a new group, so who are your biggest supporters?
@@ -296,7 +296,7 @@
 094. REED: Right now, money moves faster than any law in this city. If Washington doesn't build that road, the capital goes to Singapore, to Dubai, and to London, and it doesn't come back.
     리드: 지금 돈은 이 도시의 어떤 법보다 빨리 움직입니다. 워싱턴이 그 길을 닦지 않으면 자본은 싱가포르로, 두바이로, 런던으로 가고, 돌아오지 않습니다.
 
-095. REED: This bill is that road, and I promise you that every line in it was written with one thing in mind, which is open markets for everyone. Thank you.
+095. REED: This bill is that road, and I promise you that every line in it was written with one thing in mind: open markets for everyone. Thank you.
     리드: 이 법안이 바로 그 길입니다. 그리고 약속드리죠. 이 법안의 모든 줄은 단 한 가지, 모두를 위한 열린 시장을 생각하며 쓰였습니다. 감사합니다.
 
 096. NINA: He said "every line in it" like a man who's read every single line.
@@ -314,7 +314,7 @@
 100. NINA: Okay, I have to admit that's a good line, too.
     니나: 와, 그것도 좋은 말인 건 인정해야겠네요.
 
-101. DECLAN: That one's not for print either, so where are you going?
+101. DECLAN: That one's not for print either. Wait, where are you going?
     데클런: 그것도 기사엔 안 돼요. 근데 어디 가요?
 
 102. NINA: I'm going to the ladies' room, because of rule number four, which says I have to write down "toll booth" before I forget it.
@@ -335,8 +335,8 @@
 107. DECLAN: That was a nice speech, Callum.
     데클런: 연설 좋던데요, 캘럼.
 
-108. REED: Thank you, and please call me Callum anytime. Lydia tells me you're the forensic accountant, and she said you looked like a man counting the silverware.
-    리드: 고마워요. 앞으로도 캘럼이라고 불러요. 리디아가 그러던데 당신이 그 포렌식 회계사라면서요. 은식기 개수 세는 사람처럼 보였대요.
+108. REED: Thank you. Lydia tells me you're the forensic accountant, and she said you looked like a man counting the silverware.
+    리드: 리드: 고마워요. 리디아가 그러던데 당신이 그 포렌식 회계사라면서요. 은식기 개수 세는 사람처럼 보였대요.
 
 109. DECLAN: It's an old habit, because I count everything, like forks, exits, and the number of times a guy says "open."
     데클런: 오래된 습관이에요. 포크, 비상구, 한 남자가 '열린'이라는 말을 몇 번 하는지까지 뭐든 세거든요.
@@ -371,13 +371,13 @@
 119. DECLAN: Tonight I'm eating a twenty-five-hundred-dollar piece of salmon, which, no offense, was a little dry.
     데클런: 오늘 밤엔 2,500달러짜리 연어를 먹고 있어요. 기분 나쁘게 듣진 마시고, 좀 퍽퍽하던데요.
 
-120. REED: None taken. I've told Lydia for years to change the caterer. Where's your guest, by the way, and was it Nina?
+120. REED: None taken. I've told Lydia for years to change the caterer. Where's your guest, by the way? Nina, was it?
     리드: 괜찮아요. 출장 요리 업체 바꾸라고 리디아한테 몇 년째 말하고 있거든요. 근데 일행분은 어디 있어요? 니나였던가?
 
-121. DECLAN: She went to powder her nose, and you remember names well.
+121. DECLAN: She went to powder her nose. You're good with names.
     데클런: 화장 고치러 갔어요. 이름을 잘 기억하시네요.
 
-122. REED: I remember everything about the people in my room, because it's much cheaper than finding out later. It's a funny thing, though, because she looks a lot like a reporter whose stories I once read.
+122. REED: I remember everything about the people in my room, because it's much cheaper than finding out later. Funny thing, though: she looks a lot like a reporter whose stories I've read.
     리드: 내 방에 들어온 사람에 대해선 다 기억해요. 나중에 알아내는 것보다 훨씬 싸게 먹히거든요. 근데 재밌네요. 저분, 예전에 기사를 읽은 어떤 기자랑 많이 닮았던데.
 
 123. DECLAN: Everybody looks like somebody. I look like my uncle Mickey, and he sold fake Celtics tickets for thirty years.
@@ -398,7 +398,7 @@
 128. REED: Most of them find out the thread is attached to a very large sweater, and it's not their sweater.
     리드: 대부분은 그 실밥이 엄청 큰 스웨터에 붙어 있다는 걸 알게 되죠. 그리고 그건 자기 스웨터가 아니고요.
 
-129. DECLAN: I'm from Boston, where we don't really do sweaters, because we do hoodies.
+129. DECLAN: I'm from Boston. We don't really do sweaters; we do hoodies.
     데클런: 난 보스턴 출신인데, 우린 스웨터 잘 안 입어요. 후드티 입지.
 
 130. REED: That's funny, and you're funny, and I could use a funny man who can count. What did they pay you at the end, in government, a hundred and sixty or a hundred and seventy?
@@ -419,7 +419,7 @@
 135. NINA: Declan, I'm sorry, but am I interrupting something here?
     니나: 데클런, 미안해요. 내가 뭐 방해했나요?
 
-136. REED: Not at all, Nina, because your date and I were just talking about sweaters.
+136. REED: Not at all, Nina. Your date and I were just talking about sweaters.
     리드: 전혀요, 니나 씨. 당신 파트너랑 스웨터 얘기를 하던 참이었어요.
 
 137. NINA: You two were talking about sweaters?

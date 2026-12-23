@@ -65,8 +65,8 @@
 017. TESS: That's the clearest explanation I've ever heard, and I hate this.
     테스: 내가 들어 본 설명 중에 제일 명쾌하다. 그리고 이 상황이 정말 싫어.
 
-018. DECLAN: I wish that too. What exactly is on your list, Grace?
-    데클런: 나도 그랬으면 좋겠다. 그 목록에 정확히 뭐가 적혀 있어요, 그레이스?
+018. DECLAN: That makes two of us. What exactly is on your list, Grace?
+    데클런: 나도 마찬가지야. 그 목록에 정확히 뭐가 적혀 있어요, 그레이스?
 
 019. GRACE: The warrant covers notebooks, papers and electronic devices that may contain financial information connected to Howard Pruitt or to a fund called Moselle Growth.
     그레이스: 영장 범위는 하워드 프루잇이나 모젤 그로스라는 펀드와 관련된 금융 정보가 들어 있을 수 있는 수첩, 서류, 전자 기기예요.

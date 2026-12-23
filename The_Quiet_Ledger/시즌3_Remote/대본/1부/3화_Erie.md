@@ -83,8 +83,8 @@
 023. LENA: You stressed it wrong again. It also means the woman who owns a cat.
     레나: 또 강세가 틀렸어요. 고양이 주인인 여자라는 뜻도 있어요.
 
-024. DECLAN: Then let's hope she has a cat. In my experience, a woman with a cat always tells you the truth eventually, because the cat already knows it anyway.
-    데클런: 그럼 그 사람한테 고양이가 있길 바랍시다. 내 경험상 고양이 키우는 여자는 결국엔 늘 사실을 말해요. 어차피 고양이가 이미 알고 있으니까.
+024. DECLAN: Then let's hope she has a cat. In my experience, a woman with a cat always tells you the truth eventually, because the cat already knows.
+    데클런: 그럼 그 사람한테 고양이가 있길 바랍시다. 내 경험상 고양이 키우는 여자는 결국엔 늘 사실을 말해요. 고양이가 이미 알고 있으니까.
 
 025. LENA: Is that the house with the blue shrine? Somebody's opening the front door already.
     레나: 저 파란 감실 있는 집이에요? 벌써 누가 현관문을 열고 있어요.
@@ -131,8 +131,8 @@
 039. BONNIE: I'm in remote IT support, honey, which sounds fancier than it is. I keep a tech company's computers plugged in.
     보니: 원격 IT 지원 일 해요, 허니. 말은 실제보다 그럴듯하죠. 어떤 기술 회사 컴퓨터 플러그를 꽂아 두는 일이에요.
 
-040. LENA: How did you find this job? Tell us exactly, even the small parts.
-    레나: 그 일은 어떻게 구하셨어요? 정확하게 말씀해 주세요. 사소한 부분까지요.
+040. LENA: How did you find this job? Tell us everything, even the small parts.
+    레나: 그 일은 어떻게 구하셨어요? 전부 말씀해 주세요. 사소한 부분까지요.
 
 041. BONNIE: After the diner closed, I looked for work online every night, and I saw an ad that said, "Work from home, no experience needed." I'd been on my feet for thirty-one years, honey, so that sounded like heaven.
     보니: 식당 닫고 나서 밤마다 인터넷으로 일자리를 찾았는데, "재택근무, 경력 무관"이라는 광고가 있더라고요. 31년을 서서 일했으니까요, 허니, 천국처럼 들렸죠.
@@ -227,7 +227,7 @@
 071. LENA: Yes, we think so. Every name here is a real person, and none of them know.
     레나: 네, 그렇게 보고 있어요. 여기 이름은 전부 진짜 사람이고, 아무도 몰라요.
 
-072. BONNIE: I talk to them, you know. Every morning I bring my coffee down and say good morning to the shelves, like they're regulars at the counter, and on Tuesdays I vacuum around them.
+072. BONNIE: I talk to them, you know. Every morning I bring my coffee down and say good morning to the shelves, like they're regulars at the counter. On Tuesdays I vacuum around them.
     보니: 내가 얘들한테 말도 걸어요. 아침마다 커피 들고 내려와서 선반에다 대고 좋은 아침이라고 해요. 카운터 단골손님들한테 하듯이요. 화요일엔 그 주변을 청소기로 돌리고요.
 
 073. DECLAN: That's fine, Bonnie. My mother talks to Saint Anthony every day.
@@ -308,7 +308,7 @@
 098. BONNIE: You can copy it, sure. But I need it back by Friday, honey, because Friday's when I write down the week.
     보니: 복사해요, 그럼요. 근데 금요일까진 돌려줘야 해요, 허니. 금요일에 한 주 치를 정리하거든요.
 
-099. DECLAN: You'll have it back tonight. Please keep writing in it, exactly the way you always have.
+099. DECLAN: You'll have it back tonight. Please keep writing in it, just the way you always have.
     데클런: 오늘 밤에 돌려받으실 거예요. 늘 하시던 그대로 계속 적어 주세요.
 
 100. LENA: Write down anything unusual, but don't change anything you normally do. Not the vacuuming, not the cats, not how you text back.
@@ -431,8 +431,8 @@
 139. HOWARD: I've heard better speeches and worse chess. Enough of that, though. How is Rose doing?
     하워드: 더 나은 연설도, 더 형편없는 체스도 들어 봤다. 그 얘긴 됐다. 로즈는 잘 지내니?
 
-140. DECLAN: She turns eighteen in March, and she's waiting to hear from Boston College. She checks the mailbox every afternoon like it owes her money and forgot to pay.
-    데클런: 3월에 열여덟 살이 되고, 보스턴 칼리지 소식을 기다리고 있어요. 오후마다 우편함을 확인하는데, 꼭 돈 빌려 가서 안 갚은 사람 보듯 해요.
+140. DECLAN: She turns eighteen in March, and she's waiting to hear from Boston College. She checks the mailbox every afternoon like it owes her money.
+    데클런: 3월에 열여덟 살이 되고, 보스턴 칼리지 소식을 기다리고 있어요. 오후마다 우편함을 확인하는데, 꼭 빚쟁이 보듯 해요.
 
 141. RECORDING: You have one minute remaining on this call from a federal prison.
     녹음 안내: 연방 교도소에서 걸려 온 이 통화는 1분 남았습니다.

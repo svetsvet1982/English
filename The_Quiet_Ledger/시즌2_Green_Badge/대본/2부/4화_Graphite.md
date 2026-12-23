@@ -20,8 +20,8 @@
 002. DECLAN: I'm writing down every pencil I've owned since college. It's a short list, because they were all the same pencil.
     데클런: 대학 때부터 가졌던 연필을 전부 적고 있어. 목록은 짧아. 전부 같은 연필이었거든.
 
-003. TESS: Good, because that's exactly what the lab is going to look at today. Hollis drove the original notebook down at six this morning.
-    테스: 잘됐네. 오늘 연구소에서 볼 게 바로 그거니까. 홀리스가 오늘 새벽 6시에 원본 수첩을 싣고 내려갔어.
+003. TESS: Good, because pencils are what the lab is going to look at today. Hollis drove the original notebook down at six this morning.
+    테스: 잘됐네. 오늘 연구소에서 볼 게 연필이니까. 홀리스가 오늘 새벽 6시에 원본 수첩을 싣고 내려갔어.
 
 004. DECLAN: Grace used to treat that notebook like the last donut in the building.
     데클런: 그레이스는 그 수첩을 건물에 마지막 남은 도넛처럼 다뤘잖아.
@@ -161,8 +161,8 @@
 049. DECLAN: It's thinner and grayer, and the graphite isn't sitting on top. It's down inside a little ditch, like somebody pressed hard.
     데클런: 더 가늘고 더 회색이에요. 그리고 흑연이 위에 올라앉아 있지 않고, 작은 도랑 안에 들어가 있네요. 누가 세게 누른 것처럼요.
 
-050. PRIYA: That's exactly what an HB line looks like. I checked every entry on page fifty-two and on the twenty pages before and after it.
-    프리야: 딱 HB 선이 그렇게 생겼어요. 52쪽에 있는 모든 줄이랑 그 앞뒤로 스무 쪽씩 전부 확인했어요.
+050. PRIYA: That's what an HB line looks like. I checked every entry on page fifty-two and on the twenty pages before and after it.
+    프리야: HB 선이 딱 그렇게 생겼어요. 52쪽에 있는 모든 줄이랑 그 앞뒤로 스무 쪽씩 전부 확인했어요.
 
 051. GRACE: What did you find on the other pages? Please give me a number.
     그레이스: 다른 페이지들에선 뭐가 나왔어요? 숫자로 말해 주세요.
@@ -332,8 +332,8 @@
 106. TESS: So a dozen people with beer looked at your sevens. That's not shorter.
     테스: 맥주 든 사람 열댓 명이 당신 7을 봤다는 거네. 그건 안 짧아졌잖아.
 
-107. DECLAN: No, it's a longer one, but it's a better one, and a better question is worth more than a short list.
-    데클런: 맞아, 더 길어졌어. 그래도 더 나은 명단이야. 짧은 명단보다 더 나은 질문이 값어치가 있거든.
+107. DECLAN: No, it's a longer list, but the question is better, and a better question is worth more than a short list.
+    데클런: 맞아, 명단은 더 길어졌어. 그래도 질문이 더 나아졌지. 짧은 명단보다 더 나은 질문이 값어치가 있거든.
 
 108. TESS: I want to tell you something, and I don't want a joke back. Can you do that for thirty seconds?
     테스: 할 말이 있는데, 농담으로 받아치지 마. 30초만 그럴 수 있어?
@@ -359,8 +359,8 @@
 115. DECLAN: I know what she wrote, too. She had her notebook open on the table, and I was sitting right across from her.
     데클런: 뭐라고 적었는지도 알아. 수첩을 탁자 위에 펴 놨고, 난 바로 그 맞은편에 앉아 있었거든.
 
-116. TESS: You read Grace Mbeki's notes upside down? Declan, that's exactly the kind of thing that got you suspended.
-    테스: 그레이스 엠베키 메모를 거꾸로 읽었다고? 데클런, 그게 바로 당신을 정직당하게 만든 그런 짓이야.
+116. TESS: You read Grace Mbeki's notes upside down? Declan, that's the kind of thing that got you suspended.
+    테스: 그레이스 엠베키 메모를 거꾸로 읽었다고? 데클런, 그런 짓 때문에 당신이 정직당한 거야.
 
 117. DECLAN: I didn't try to. When you sit across a desk from Howard for twenty years, you learn to read upside down whether you want to or not.
     데클런: 읽으려고 한 거 아니야. 하워드랑 20년을 책상 마주 보고 앉아 있으면, 원하든 원치 않든 거꾸로 읽는 법을 배우게 돼.

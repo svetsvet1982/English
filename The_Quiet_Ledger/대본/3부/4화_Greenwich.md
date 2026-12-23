@@ -29,7 +29,7 @@
 005. FRANKIE: Then five is a nice round number, so go ahead.
     프랭키: 그럼 다섯 번이면 딱 좋네. 읽어.
 
-006. DECLAN: It's one page with nineteen lines, showing the date of the trade, the date of the Treasury announcement, and the profit, and that's all I'm showing him.
+006. DECLAN: It's one page, nineteen lines: the date of the trade, the date of the Treasury announcement, and the profit. That's all I'm showing him.
     데클런: 열아홉 줄짜리 한 장이야. 거래 날짜, 재무부 발표 날짜, 그리고 번 돈. 그놈한테 보여 줄 건 그게 다야.
 
 007. FRANKIE: Good, but what about the betting thing, the wallet?
@@ -86,7 +86,7 @@
 024. DECLAN: So have I, and I haven't liked it any better as the week went on.
     데클런: 나도. 일주일 지나도 기분 나쁜 건 그대로더라.
 
-025. FRANKIE: That's not a greeting, it's a threat with a little bow on it, and he's telling you he knows where you sleep.
+025. FRANKIE: That's not a greeting. It's a threat with a little bow on it, telling you he knows where you sleep.
     프랭키: 그건 인사가 아니야. 리본 달아 포장한 협박이지. 네가 어디서 자는지 안다고 말하는 거야.
 
 026. DECLAN: Or he's just telling me that he can read an area code and a calendar.
@@ -131,16 +131,16 @@
 039. DOCKHAND: Good afternoon, sir. I'm afraid it's members and guests only on the docks today, so may I have your name?
     도크 직원: 안녕하세요, 손님. 죄송하지만 오늘 부두는 회원과 초대 손님만 들어가실 수 있습니다. 성함이 어떻게 되시죠?
 
-040. DECLAN: It's Walsh, and Mr. Reed said he'd leave my name at the gate.
+040. DECLAN: It's Walsh, and Mister Reed said he'd leave my name at the gate.
     데클런: 월시요. 리드 씨가 정문에 제 이름 남겨 둔다고 했는데요.
 
-041. DOCKHAND: Yes, sir, Mr. Walsh, he's expecting you. Asymmetric is the big sloop at the end of B Dock, and you can't miss her.
+041. DOCKHAND: Yes, sir, Mister Walsh, he's expecting you. Asymmetric is the big sloop at the end of B Dock, and you can't miss her.
     도크 직원: 네, 월시 씨. 기다리고 계세요. '어시메트릭'은 B 도크 끝에 있는 큰 범선인데, 못 찾으실 리가 없어요.
 
 042. DECLAN: Asymmetric? Is that really the name of the boat?
     데클런: 어시메트릭이요? 그게 진짜 배 이름이에요?
 
-043. DOCKHAND: Yes, sir, and I think it's a money word, because Mr. Reed says it means you can win a lot and only lose a little. And sir, please take your shoes off before you step on the deck, since it's teak.
+043. DOCKHAND: Yes, sir. I think it's a money word, because Mister Reed says it means you can win a lot and only lose a little. And sir, please take your shoes off before you step on the deck, since it's teak.
     도크 직원: 네. 돈 관련 용어인 것 같아요. 리드 씨 말로는 많이 딸 수 있고 잃을 땐 조금만 잃는 거래요. 그리고 손님, 갑판이 티크 원목이라 오르시기 전에 신발 벗으셔야 합니다.
 
 044. DECLAN: I'm from Dorchester, so the last boat I was on was the ferry to Spectacle Island.
@@ -155,7 +155,7 @@
 047. REED: My neighbors are all members. Champagne? It's a very good year, but I won't tell you which one, because you'll look up the price.
     리드: 이웃들도 다 회원이야. 샴페인? 아주 좋은 해 거야. 근데 몇 년산인지는 안 알려 줄래. 당신은 가격부터 찾아볼 테니까.
 
-048. DECLAN: I'll take a glass, and although I won't drink it, I'll hold it.
+048. DECLAN: I'll take a glass. I won't drink it, but I'll hold it.
     데클런: 한 잔 받죠. 마시진 않겠지만 들고는 있을게요.
 
 049. REED: Suit yourself. Nice hat, and I'm guessing it's your brother's: Francis Walsh, Boston homicide, parked by the tennis courts in a blue Ford with a dented back door.
@@ -182,7 +182,7 @@
 056. DECLAN: Is that supposed to be a threat, Callum?
     데클런: 그거 협박하는 거예요, 캘럼?
 
-057. REED: That's a description, and since you asked, here's the threat. I have eleven lawyers on retainer, and each one bills twelve hundred dollars an hour, and they get bored easily.
+057. REED: That's a description, and since you asked, here's the threat. I have eleven lawyers on retainer. Each one bills twelve hundred dollars an hour, and they get bored easily.
     리드: 그건 설명이고. 물어봤으니 협박은 이거야. 나한텐 상시 계약된 변호사가 열한 명 있어. 한 명당 시간에 1,200달러를 받는데, 다들 금방 심심해해.
 
 058. DECLAN: That's a lot of lawyers for one man with one boat.
@@ -200,14 +200,14 @@
 062. DECLAN: Are you finished, or is there more?
     데클런: 다 하셨어요, 아니면 더 있어요?
 
-063. REED: Almost. What do you want, Declan, because nobody drives two and a half hours to Greenwich just to say no?
+063. REED: Almost. What do you want, Declan? Nobody drives two and a half hours to Greenwich just to say no.
     리드: 거의. 원하는 게 뭐야, 데클런? 싫다는 말 하려고 그리니치까지 두 시간 반을 운전해 오는 사람은 없잖아.
 
 064. DECLAN: I want you to read one page, and then you can call your eleven lawyers.
     데클런: 한 장만 읽어 주셨으면 해요. 그다음에 변호사 열한 명한테 전화하시든가.
 
-065. REED: A page, how charming, because you actually printed it.
-    리드: 종이 한 장이라, 귀엽기도 하지. 진짜 출력해 왔네.
+065. REED: You actually printed a page? How charming, in this day and age.
+    리드: 진짜 종이 한 장을 출력해 왔어? 요즘 세상에, 귀엽기도 하지.
 
 066. DECLAN: There are nineteen lines, and each one is a trade in Ledra bonds. Next to it is the date Treasury announced a sanction or a license, and next to that is what you made.
     데클런: 열아홉 줄인데, 한 줄 한 줄이 레드라 채권 거래예요. 그 옆엔 재무부가 제재나 허가를 발표한 날짜가 있고, 그 옆엔 당신이 번 돈이 있어요.
@@ -233,7 +233,7 @@
 073. REED: What do you mean, the other four times?
     리드: 나머지 네 번이라니, 무슨 소리야?
 
-074. DECLAN: You made twenty-three trades in Ledra bonds. Nineteen came two days early and made you a fortune, while four came at random and lost money, so your analysts are only geniuses when the calendar says forty-eight hours.
+074. DECLAN: You made twenty-three trades in Ledra bonds. Nineteen came two days early and made you a fortune. Four came at random and lost money. So your analysts are only geniuses when the calendar says forty-eight hours.
     데클런: 레드라 채권 거래는 스물세 건이에요. 열아홉 건은 이틀 먼저 들어가서 떼돈을 벌었고, 네 건은 아무 때나 들어가서 돈을 잃었어요. 당신 애널리스트들은 달력이 48시간을 가리킬 때만 천재네요.
 
 075. REED: Where did you get our letters, when our investor letters are private?
@@ -272,7 +272,7 @@
 086. DECLAN: Seven of those bets match your trades, with the same sanction and the same two-day window.
     데클런: 그중 일곱 번이 당신 거래랑 겹쳐요. 같은 제재, 같은 이틀.
 
-087. REED: So you think it's me, but I don't play video games, Declan, because I trade bonds with real money.
+087. REED: So you think it's me? I don't play video games, Declan. I trade bonds with real money.
     리드: 그러니까 그게 나라고 생각하는구나. 근데 난 게임 안 해, 데클런. 진짜 돈으로 채권 거래하지.
 
 088. DECLAN: I know it's not you, because the wallet bets first.
@@ -365,7 +365,7 @@
 117. REED: Does yours? Did you ever ask yourself why this was so easy? A reporter walks into a bar with a folder, and you just happen to be the one man in Washington who can read it.
     리드: 당신 친구는? 왜 이렇게 쉬웠는지 스스로 물어본 적 있어? 기자가 폴더 들고 바에 걸어 들어왔는데, 마침 당신이 워싱턴에서 그걸 읽을 줄 아는 단 한 사람이었다?
 
-118. DECLAN: Nobody sent me, because I'm just a guy who can't let a number go.
+118. DECLAN: Nobody sent me. I'm just a guy who can't let a number go.
     데클런: 아무도 날 보내지 않았어요. 난 그냥 숫자 하나를 못 넘기는 사람일 뿐이에요.
 
 119. REED: That's exactly the kind of man that people send.
@@ -401,13 +401,13 @@
 129. FRANKIE: You took the hat off at the end, and I almost came running down there.
     프랭키: 너 마지막에 모자 벗었잖아. 하마터면 뛰어 내려갈 뻔했다.
 
-130. DECLAN: It was because I was hot, so just drive, Frankie, and get us back on 95.
+130. DECLAN: I was hot, that's all. Just drive, Frankie, and get us back on 95.
     데클런: 더워서 그랬어. 그러니까 그냥 운전해, 형. 95번으로 다시 올라타.
 
 131. FRANKIE: You look like you saw a ghost. I watched his hands, by the way, and he put that glass down and picked it up about six times.
     프랭키: 너 귀신 본 얼굴이다. 그리고 나 그놈 손 봤어. 잔을 내려놨다 들었다 한 여섯 번은 하더라.
 
-132. DECLAN: He said he isn't the one who knows things early, because he just has a friend who likes to fish.
+132. DECLAN: He said he isn't the one who knows things early. He just has a friend who likes to fish.
     데클런: 자기는 먼저 아는 사람이 아니래. 그냥 낚시 좋아하는 친구가 하나 있을 뿐이래.
 
 133. FRANKIE: So what? Half of New England fishes, and even Uncle Mickey fished, although mostly for beers.
@@ -434,7 +434,7 @@
 140. DECLAN: I want to believe it. That's not the same thing, but it's all I've got right now.
     데클런: 믿고 싶은 거야. 그게 같은 건 아니지만, 지금 나한텐 그것밖에 없어.
 
-141. TESS: Mr. Walsh, it's Ochoa, and I need to know where you are right now.
+141. TESS: Mister Walsh, it's Ochoa, and I need to know where you are right now.
     테스: 월시 씨, 오초아예요. 지금 어디 있는지 알아야겠어요.
 
 142. DECLAN: I'm on 95, somewhere near Stamford, and my brother's driving, so why do you ask?
@@ -446,7 +446,7 @@
 144. DECLAN: Then let me answer them, because I've got nineteen lines and a wallet, and I need somebody with a badge who isn't my brother.
     데클런: 그럼 내가 대답할게요. 나한텐 열아홉 줄짜리 표랑 지갑 하나가 있고, 형 말고 배지 단 사람이 필요하거든요.
 
-145. TESS: I have vacation days that I never take, so I'll be in Boston on Tuesday. Walk me through it, all of it. And Mr. Walsh? Stay off boats.
+145. TESS: I have vacation days that I never take, so I'll be in Boston on Tuesday. Walk me through it, all of it. And Mister Walsh? Stay off boats.
     테스: 저 한 번도 안 쓴 휴가가 있으니까 화요일에 보스턴 갈게요. 처음부터 다 설명해 줘요, 전부. 그리고 월시 씨? 배 근처엔 가지 마요.
 
 ---

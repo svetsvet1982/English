@@ -17,7 +17,7 @@
 001. DECLAN: Walsh.
     데클런: 월시입니다.
 
-002. TESS: Mr. Walsh, it's Special Agent Ochoa. Do you have a minute, or should I call back later?
+002. TESS: Mister Walsh, it's Special Agent Ochoa. Do you have a minute, or should I call back later?
     테스: 월시 씨, 오초아 특별수사관입니다. 잠깐 통화 괜찮으세요, 아니면 나중에 다시 걸까요?
 
 003. DECLAN: It's seven in the morning, so I've got nothing but minutes. Is this the part where you arrest me?
@@ -26,7 +26,7 @@
 004. TESS: No, this is the part where I read you a sentence that somebody handed me twenty minutes ago.
     테스: 아뇨, 20분 전에 누가 건네준 문장을 읽어 드리는 순서예요.
 
-005. DECLAN: Okay, hold on, because I think I'd better sit down for this one.
+005. DECLAN: Okay, hold on. I think I'd better sit down for this one.
     데클런: 좋아요, 잠깐만요. 이건 앉아서 들어야 할 것 같네요.
 
 006. TESS: "The matter concerning Declan Walsh has been reviewed and resolved. No further action will be taken by this office."
@@ -35,7 +35,7 @@
 007. DECLAN: That's it, it's just resolved? Nobody resolved anything, because two weeks ago somebody put a quarter of a million dollars from Cyprus into my credit union account.
     데클런: 그게 다예요, 그냥 종결? 아무것도 해결된 게 없잖아요. 2주 전에 누가 키프로스에서 25만 달러를 내 크레디트 유니언 계좌에 넣었다고요.
 
-008. TESS: I'm aware of that, Mr. Walsh, because I was in the room for all of it.
+008. TESS: I'm aware of that, Mister Walsh, because I was in the room for all of it.
     테스: 알아요, 월시 씨. 저도 처음부터 끝까지 그 방에 있었으니까요.
 
 009. DECLAN: So who resolved it, then? Because it sure wasn't me.
@@ -47,7 +47,7 @@
 011. DECLAN: He signed it on a Sunday night? Did he even read the file first?
     데클런: 일요일 밤에 서명했다고요? 그 전에 파일은 읽어 보기나 했대요?
 
-012. TESS: I can't speak to what the SAC reads, Mr. Walsh.
+012. TESS: I can't speak to what the SAC reads, Mister Walsh.
     테스: SAC가 뭘 읽는지는 제가 말씀드릴 수 없어요, 월시 씨.
 
 013. DECLAN: That sounded like a sentence somebody handed you too, Agent Ochoa.
@@ -71,7 +71,7 @@
 019. DECLAN: So are you going to find out who made it?
     데클런: 그래서 누가 만들었는지 찾아낼 거예요?
 
-020. TESS: The case is closed, Mr. Walsh, and closed cases don't send subpoenas.
+020. TESS: The case is closed, Mister Walsh, and closed cases don't send subpoenas.
     테스: 사건은 종결됐어요, 월시 씨. 종결된 사건은 소환장을 안 보내요.
 
 021. DECLAN: You don't sound very happy about it, Agent Ochoa.
@@ -83,11 +83,11 @@
 023. DECLAN: Agent Ochoa, wait, I have one more question for you—
     데클런: 오초아 수사관님, 잠깐만요, 하나만 더 물어볼—
 
-024. TESS: Have a good day, Mr. Walsh.
+024. TESS: Have a good day, Mister Walsh.
     테스: 좋은 하루 되세요, 월시 씨.
 
-025. HOWARD: Declan, I hope I'm not calling too early. You sound like a man who just got good news and doesn't trust it.
-    하워드: 데클런, 너무 이른 시간이 아니면 좋겠구나. 좋은 소식을 듣고도 그걸 못 믿는 사람 목소리네.
+025. HOWARD: Declan, I hope I'm not calling too early. I gather you've had some good news and you don't quite trust it.
+    하워드: 하워드: 데클런, 너무 이른 시간이 아니면 좋겠구나. 좋은 소식을 듣고도 영 못 믿겠다는 눈치구나.
 
 026. DECLAN: Howard? How did you— I only got the call myself twenty minutes ago.
     데클런: 하워드? 어떻게 아셨— 저도 20분 전에야 전화 받았는데요.
@@ -119,8 +119,8 @@
 035. HOWARD: I called a friend. I told him I'd known you for twenty-three years, that you turned yourself in within thirty minutes, and that guilty men don't do that. Then I told him I'd vouch for you.
     하워드: 친구한테 전화한 거지. 너를 23년 동안 알아 왔고, 넌 30분 만에 스스로 신고했고, 죄 있는 사람은 그렇게 안 한다고 말했어. 그리고 내가 너를 보증하겠다고 했지.
 
-036. DECLAN: When you say you'd "vouch for me," you mean you put your own name next to mine.
-    데클런: "보증한다"고 하신 건, 제 이름 옆에 하워드 이름을 올리셨다는 거네요.
+036. DECLAN: "Vouch for me" meaning what? You put your own name next to mine?
+    데클런: 데클런: "보증한다"는 게 무슨 뜻이에요? 제 이름 옆에 하워드 이름을 올리셨다는 거예요?
 
 037. HOWARD: Meaning I said, "If this man is a criminal, then I've been a fool since 2004, and I'm too old to admit that."
     하워드: 이렇게 말했다는 뜻이야. "이 사람이 범죄자라면 난 2004년부터 바보였던 거고, 그걸 인정하기엔 난 너무 늙었네."
@@ -131,13 +131,13 @@
 039. HOWARD: Say you'll walk with me tomorrow on Roosevelt Island at three o'clock. The cherry blossoms are almost finished, and so am I, so neither of us should wait.
     하워드: 내일 3시에 루스벨트 섬에서 나랑 산책하겠다고 해. 벚꽃도 거의 끝났고 나도 거의 끝났으니, 우리 둘 다 미룰 여유가 없지.
 
-040. DECLAN: You're not finished, Howard, because you're sixty-four, not ninety.
+040. DECLAN: You're not finished, Howard. You're sixty-four, not ninety.
     데클런: 끝나긴요, 하워드. 아흔도 아니고 예순넷이시잖아요.
 
 041. HOWARD: Sixty-four is when they start giving you plaques instead of work. I'll see you at three o'clock, so wear decent shoes.
     하워드: 예순넷이면 일 대신 감사패를 주기 시작하는 나이야. 3시에 보자. 제대로 된 신발 신고 와.
 
-042. DECLAN: I'll be there, Howard, and thank you, because I really mean that.
+042. DECLAN: I'll be there, Howard. And thank you, I really mean that.
     데클런: 갈게요, 하워드. 그리고 고마워요. 진심이에요.
 
 043. HOWARD: Don't thank me yet, my boy. Thank me after a decent night's sleep.
@@ -176,7 +176,7 @@
 054. DECLAN: Fair enough, I can't really argue with that one.
     데클런: 그건 그렇네요. 그 말엔 반박을 못 하겠어요.
 
-055. HOWARD: Now tell me honestly how you are, and not the Boston version, but the real one.
+055. HOWARD: Now tell me honestly how you are. Not the Boston version, the real one.
     하워드: 자, 솔직하게 말해 봐, 어떻게 지내는지. 보스턴 버전 말고 진짜로.
 
 056. DECLAN: Honestly, for two weeks I've checked my bank account like it's a smoke alarm. I lost the Corvane contract, Kate thinks I'm a disaster, and Rose heard us fight.
@@ -221,8 +221,8 @@
 069. HOWARD: Michael is doing better. He calls on Sundays. Some Sundays he even calls on time, and I've learned to count that as a victory.
     하워드: 마이클은 나아지고 있어. 일요일마다 전화해. 어떤 일요일엔 시간 맞춰 전화하기까지 하지. 난 그걸 승리로 치는 법을 배웠단다.
 
-070. DECLAN: That's good to hear, Howard, and I mean it.
-    데클런: 다행이에요, 하워드. 진심이에요.
+070. DECLAN: I'm glad, Howard. I really am.
+    데클런: 데클런: 다행이에요, 하워드. 정말로요.
 
 071. HOWARD: I know you do. Let's sit a minute, because this bench was Eleanor's favorite. She said you could hear the city and the river at the same time, and choose which one to listen to.
     하워드: 알아. 잠깐 앉자. 이 벤치가 엘리너가 제일 좋아하던 자리거든. 여기선 도시 소리랑 강물 소리가 한꺼번에 들려서, 어느 쪽을 들을지 고를 수 있다고 했지.
@@ -236,7 +236,7 @@
 074. DECLAN: Can I ask you something about the call? About the SAC?
     데클런: 그 전화에 대해 하나 물어봐도 돼요? SAC 말이에요.
 
-075. HOWARD: Of course you can, so ask me anything you like.
+075. HOWARD: Of course. Ask me anything you like.
     하워드: 물론이지. 뭐든 물어봐.
 
 076. DECLAN: Why take the risk? You're a year from retirement, and people still say your name when the director's job comes up. And you call the FBI for a guy with a Cyprus wire in his account?
@@ -263,8 +263,8 @@
 083. HOWARD: You asked seriously, so I'll answer seriously. Someone wanted you to look like a traitor, because a man with a quarter of a million dollars from Cyprus is a man nobody listens to, and I won't allow that.
     하워드: 진지하게 물었으니 진지하게 답하마. 누군가 널 반역자처럼 보이게 만들고 싶어 했어. 키프로스에서 25만 달러를 받은 사람 말은 아무도 안 들으니까. 난 그렇게 두지 않아.
 
-084. DECLAN: And who is this "someone" who wanted me to look like that?
-    데클런: 그럼 날 그렇게 보이게 만들고 싶어 한 그 "누군가"가 누군데요?
+084. DECLAN: And who's this "someone"?
+    데클런: 데클런: 그 "누군가"가 누군데요?
 
 085. HOWARD: I don't know, and that worries me more than anything else in this whole story.
     하워드: 모르겠다. 그리고 이 모든 일 중에 그게 제일 걱정이야.
@@ -287,13 +287,13 @@
 091. HOWARD: Then somebody in Cyprus has been reading about you, and you should stop giving them reasons. That's the other thing I wanted to say today, and you won't like it.
     하워드: 그렇다면 키프로스의 누군가가 너에 대해 읽고 있었다는 거고, 넌 그들한테 이유를 그만 줘야 해. 그게 오늘 하고 싶었던 또 다른 말이야. 듣기 싫겠지만.
 
-092. DECLAN: Go ahead and say it, because I'm listening.
+092. DECLAN: Go ahead. I'm listening.
     데클런: 말씀하세요. 듣고 있어요.
 
 093. HOWARD: Let it go: the reporter, the Delaware companies, the little nonprofit. You've been cleared, so go back to your dentists and your divorces, and take Rose to a ballgame.
     하워드: 이제 놓아. 그 기자, 델라웨어 회사들, 그 작은 비영리 단체. 넌 혐의를 벗었으니 치과의사랑 이혼 사건으로 돌아가고, 로즈 데리고 야구나 보러 가.
 
-094. DECLAN: Nina quit, by the way, because her editor spiked the story, so now she's freelance.
+094. DECLAN: Nina quit, by the way. Her editor spiked the story, so now she's freelance.
     데클런: 그런데 니나 그만뒀어요. 편집장이 기사를 보류시켜서요. 이제 프리랜서예요.
 
 095. HOWARD: Then she's braver than her editor, and I'm glad for her. But freelancers don't have lawyers, Declan, so don't let her make you her only protection.
@@ -302,7 +302,7 @@
 096. DECLAN: She'd laugh at that, because she thinks she's the one protecting me.
     데클런: 그 말 들으면 니나는 웃을 거예요. 자기가 날 지키는 줄 알거든요.
 
-097. HOWARD: Maybe she is, since we all think we're the one doing the protecting.
+097. HOWARD: Maybe she is. We all think we're the one doing the protecting.
     하워드: 그럴지도 모르지. 다들 자기가 지키는 쪽이라고 생각하니까.
 
 098. DECLAN: Can I ask one more thing? You can tell me to shut up.
@@ -371,7 +371,7 @@
 119. DECLAN: How do you know about that already, Mo? It was yesterday.
     데클런: 그걸 벌써 어떻게 알아, 모? 어제 일인데.
 
-120. MO: I've had twenty-six years behind this bar, so I know staffers talk, and you're smiling, which you never do. What'll it be, a coffee you can complain about?
+120. MO: Twenty-six years behind this bar, Declan. Staffers talk, and you're smiling, which you never do. What'll it be, a coffee you can complain about?
     모: 이 바에서 26년이야. 보좌관들은 떠들게 돼 있고, 넌 웃고 있잖아. 넌 절대 안 웃는데. 뭐 줄까, 투덜거릴 커피?
 
 121. DECLAN: A beer, whatever's cold. Hang on, that's my phone. Walsh.

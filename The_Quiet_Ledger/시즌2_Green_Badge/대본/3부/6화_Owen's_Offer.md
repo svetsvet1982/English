@@ -146,13 +146,13 @@
 044. OWEN: She offered me a job at Clearline as a data integrity analyst, starting June first, for almost twice my salary. She wrote the number on the back of her card in pencil.
     오언: 클리어라인 데이터 무결성 분석가 자리를 제안했어요. 6월 1일부터, 연봉은 지금의 거의 두 배요. 명함 뒤에 연필로 금액을 적었더라고요.
 
-045. DECLAN: In pencil. That's a joke for me, kid, and a good one.
-    데클런: 연필로. 그거 나한테 하는 농담이야, 꼬맹아. 꽤 괜찮은 농담이고.
+045. DECLAN: In pencil. That's a joke for me, and a good one.
+    데클런: 연필로. 그거 나한테 하는 농담이야. 꽤 괜찮은 농담이고.
 
 046. OWEN: She also knew about my student loans and my mom's roof.
     오언: 제 학자금 대출이랑 엄마네 지붕 얘기도 알더라고요.
 
-047. DECLAN: She knew about your mother. That's how she does it, kid, she reads you like a ledger and then she's kind about what she finds.
+047. DECLAN: She knew about your mother. That's how she does it, kid. She reads you like a ledger, and then she's kind about what she finds.
     데클런: 너희 엄마 얘기까지 알았다고. 그게 그 사람 방식이야, 꼬맹아. 사람을 장부처럼 읽고, 찾아낸 걸 갖고 다정하게 굴어.
 
 048. OWEN: She told me to ask you something. She wants to know why you still haven't answered her offer from February.
@@ -266,8 +266,8 @@
 084. CALLOWAY: You can help by not interrupting. Agent Ochoa, tell me the plan in plain English, as if I've never heard of the Bureau.
     캘러웨이: 끼어들지 않는 걸로 도와주세요. 오초아 요원, 계획을 쉬운 말로 말해 줘요. 내가 FBI를 처음 들어 보는 사람인 것처럼.
 
-085. TESS: Owen resigns from the Agency, on paper. He writes a resignation letter tomorrow, his last day is Friday, May twenty-sixth, and he turns in his badge like anyone who's leaving.
-    테스: 오언이 에이전시를 사직합니다. 서류상으로요. 내일 사직서를 쓰고, 마지막 출근은 5월 26일 금요일이고, 떠나는 다른 사람들처럼 배지를 반납합니다.
+085. TESS: Owen resigns from the Agency, on paper. He writes a resignation letter tomorrow, and his last day is Friday, May twenty-sixth. He turns in his badge like anyone who's leaving.
+    테스: 오언이 에이전시를 사직합니다. 서류상으로요. 내일 사직서를 쓰고, 마지막 출근은 5월 26일 금요일이에요. 떠나는 다른 사람들처럼 배지도 반납하고요.
 
 086. CALLOWAY: Why on paper and not just a story? Stories are cheaper.
     캘러웨이: 왜 그냥 이야기가 아니라 서류로 해요? 이야기가 더 싸잖아요.
@@ -314,8 +314,8 @@
 100. TESS: Especially then. Rule two, no copies, no photos and no files taken home, because anything you steal can't be used in court and could put you in jail.
     테스: 그럴 때 특히요. 규칙 둘, 복사도 사진도 파일 반출도 안 돼요. 훔친 건 법정에서 못 쓰고, 오언이 감옥에 갈 수도 있으니까.
 
-101. DECLAN: Rule two matters most, kid, because they'll be watching for exactly that.
-    데클런: 규칙 둘이 제일 중요해, 꼬맹아. 그쪽은 딱 그걸 노리고 지켜볼 거니까.
+101. DECLAN: Rule two matters most, because they'll be watching for exactly that.
+    데클런: 규칙 둘이 제일 중요해. 그쪽은 딱 그걸 노리고 지켜볼 거니까.
 
 102. TESS: Rule three, every Thursday night you call me on a phone we give you, and we talk about your week. Rule four, if you ever want out, you call that number and say, "I need a ride home."
     테스: 규칙 셋, 매주 목요일 밤에 우리가 준 전화로 나한테 전화해서 한 주 얘기를 해요. 규칙 넷, 언제든 빠지고 싶으면 그 번호로 전화해서 "집에 태워다 줄 사람이 필요해요"라고 해요.
@@ -407,8 +407,8 @@
 131. OWEN: No. Howard never told you the truth first. You told me everything before I even asked, and you told Calloway you were against it.
     오언: 아니에요. 하워드는 데클런한테 먼저 진실을 말해 준 적이 없잖아요. 데클런은 제가 묻기도 전에 다 말해 줬고, 캘러웨이한테도 반대한다고 했잖아요.
 
-132. DECLAN: That doesn't make it right, kid. It just makes it honest.
-    데클런: 그렇다고 옳은 일이 되는 건 아니야, 꼬맹아. 정직한 일이 될 뿐이지.
+132. DECLAN: That doesn't make it right. It just makes it honest.
+    데클런: 그렇다고 옳은 일이 되는 건 아니야. 정직한 일이 될 뿐이지.
 
 133. OWEN: Honest is what I came for. Here, take this, before I change my mind about crying in front of you.
     오언: 제가 원한 게 정직한 거예요. 여기요, 이거 받으세요. 데클런 앞에서 울지 말자는 결심이 바뀌기 전에요.

@@ -29,7 +29,7 @@
 005. DECLAN: Joan hears everything. She knew her son came home wrong after one breakfast.
     데클런: 조앤은 다 들어요. 아침 한 끼 만에 아들이 잘못 돌아왔다는 걸 안 사람이에요.
 
-006. LENA: That's exactly what scares me. Today's word is zvonok. It means a phone call, and also the ring a phone makes before anybody answers.
+006. LENA: That's what scares me. Today's word is zvonok. It means a phone call, and also the ring a phone makes before anybody answers.
     레나: 바로 그게 무서워요. 오늘의 단어는 '즈보노크'예요. 전화라는 뜻이고, 누가 받기 전에 전화기가 울리는 그 소리라는 뜻도 있어요.
 
 007. DECLAN: So it's the call and the ring together.
@@ -113,7 +113,7 @@
 033. LENA: Lorna's email had three rules in it. The phone goes on speaker, the conclusion comes first, and nobody says sorry until Joan allows it.
     레나: 로나 이메일에 규칙이 세 개 있었어요. 전화는 스피커로, 결론은 먼저, 그리고 조앤이 허락하기 전엔 아무도 미안하다는 말을 안 한다.
 
-034. DECLAN: That's exactly the first word I was planning to say.
+034. DECLAN: That was the first word I was planning to say.
     데클런: 그게 바로 내가 제일 먼저 하려던 말인데.
 
 035. LENA: Lorna wrote that Joan has heard "I'm sorry" for thirty-four years, from doctors and priests and reporters, and not one of them wrote anything down afterward.
@@ -242,7 +242,7 @@
 076. LENA: It was his left hand, Joan.
     레나: 왼손이었어요, 조앤.
 
-077. JOAN: Of course he was. After his father's accident, he kept score for the bowling team in pencil, at two dollars a day, and he wouldn't use a pen even when they gave him one.
+077. JOAN: Of course it was. After his father's accident, he kept score for the bowling team in pencil, at two dollars a day, and he wouldn't use a pen even when they gave him one.
     조앤: 당연하죠. 아버지 사고 뒤에 그 애는 하루 2달러 받고 볼링 팀 점수를 연필로 적었어요. 사람들이 펜을 줘도 안 썼어요.
 
 078. DECLAN: Gus at the Kettle Bowl said the boy's numbers were neater than his bowling.

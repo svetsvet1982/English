@@ -143,8 +143,8 @@
 043. TESS: Nineteen companies gave money to both sides of the same fight, on the same Tuesday.
     테스: 회사 열아홉 곳이 같은 싸움의 양쪽에 돈을 냈다는 거네. 같은 화요일에.
 
-044. DECLAN: It's like betting on both teams at Fenway. You can't lose, but you're not a fan anymore. You're the bookie.
-    데클런: 펜웨이에서 양쪽 팀에 다 거는 거랑 같아요. 질 수가 없죠. 근데 그럼 더 이상 팬이 아니에요. 마권업자죠.
+044. DECLAN: It's what I said in March. It's like betting on both teams at Fenway. You can't lose, but you're not a fan anymore. You're the bookie.
+    데클런: 3월에 말했던 거예요. 펜웨이에서 양쪽 팀에 다 거는 거랑 같아요. 질 수가 없죠. 근데 그럼 더 이상 팬이 아니에요. 마권업자죠.
 
 045. TESS: Before anybody gets excited, I'm going to say the same thing I said in March, and I'm going to keep saying it until November.
     테스: 누가 흥분하기 전에, 3월에 했던 말 또 할게. 11월까지 계속 할 거야.
@@ -218,8 +218,8 @@
 068. TESS: So our question isn't the coat. It's whose arm goes into the sleeve.
     테스: 그러니까 우리 문제는 외투가 아니네. 소매에 누구 팔이 들어가느냐지.
 
-069. DECLAN: That's it exactly, Tess. The real owner has a name in my business. We call it the beneficial owner, which just means the person who actually gets to spend the money.
-    데클런: 바로 그거예요, 테스. 진짜 주인을 우리 바닥에선 따로 불러요. 실소유자라고 하는데, 그냥 그 돈을 실제로 쓸 수 있는 사람이라는 뜻이에요.
+069. DECLAN: That's it, Tess. The real owner has a name in my business. We call it the beneficial owner, which just means the person who actually gets to spend the money.
+    데클런: 그거예요, 테스. 진짜 주인을 우리 바닥에선 따로 불러요. 실소유자라고 하는데, 그냥 그 돈을 실제로 쓸 수 있는 사람이라는 뜻이에요.
 
 070. OWEN: And for these nineteen, we don't have a single beneficial owner yet. The bank forms just have a signature from somebody called a manager, and most of the signatures look the same.
     오언: 그리고 이 열아홉 곳은 아직 실소유자가 한 명도 없어요. 은행 서류엔 매니저라는 사람의 서명만 있는데, 서명이 거의 다 똑같아 보여요.
@@ -242,7 +242,7 @@
 076. LENA: She'll say "don't be funny" before she says hello.
     레나: 인사도 하기 전에 "웃기려 하지 마세요"라고 할 거예요.
 
-077. DECLAN: Then I'll use up my jokes now. Owen, did you know Wyoming has more companies than cows? I've never checked it.
+077. DECLAN: Then I'll use up my jokes now. Owen, did you know Wyoming has more companies than cows? I've never actually checked.
     데클런: 그럼 지금 농담 다 써 둬야지. 오언, 와이오밍엔 소보다 회사가 더 많다는 거 알아? 확인은 한 번도 안 해 봤어.
 
 078. OWEN: I'm checking right now, because otherwise it'll bother me all day.
@@ -254,8 +254,8 @@
 080. LENA: She said it before hello, Walsh. You owe me a coffee.
     레나: 인사보다 먼저 말했어요, 월시. 커피 하나 빚졌어요.
 
-081. OWEN: In March, one account at Calloway Trust paid both bail funds. On April eleventh, the same account sent nineteen wires to nineteen Wyoming LLCs, and on April second, those same nineteen LLCs gave money to super PACs on both sides of the bill.
-    오언: 3월에 Calloway Trust의 계좌 하나가 두 보석금 단체에 돈을 댔어요. 4월 11일에 같은 계좌가 와이오밍 LLC 열아홉 곳에 송금을 보냈고, 4월 2일에는 그 열아홉 LLC가 법안 양쪽 슈퍼팩에 돈을 냈어요.
+081. OWEN: In March, one account at Calloway Trust paid both bail funds. On April eleventh, the same account sent nineteen wires to nineteen Wyoming LLCs. And on April second, those same nineteen LLCs gave money to super PACs on both sides of the bill.
+    오언: 3월에 Calloway Trust의 계좌 하나가 두 보석금 단체에 돈을 댔어요. 4월 11일에 같은 계좌가 와이오밍 LLC 열아홉 곳에 송금을 보냈고요. 그리고 4월 2일에는 그 열아홉 LLC가 법안 양쪽 슈퍼팩에 돈을 냈어요.
 
 082. GRACE: The second came before the eleventh, Owen. Say the dates again, slowly.
     그레이스: 2일이 11일보다 먼저예요, 오언. 날짜를 다시, 천천히 말해 주세요.

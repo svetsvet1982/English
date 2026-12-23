@@ -33,7 +33,7 @@
 006. GRACE: The door is open, Tess. I heard your car from the corner, and I heard Declan explaining bagels on my porch.
     그레이스: 문 열려 있어요, 테스. 모퉁이에서부터 차 소리가 들렸고, 데클런이 우리 집 현관에서 베이글 설명하는 것도 들렸어요.
 
-007. DECLAN: Good morning, Grace, and you're dressed for work, which is either very brave or very sad.
+007. DECLAN: Good morning, Grace. You're dressed for work, which is either very brave or very sad.
     데클런: 좋은 아침이에요, 그레이스. 출근 차림이시네요. 아주 용감하거나 아주 슬프거나 둘 중 하나네요.
 
 008. GRACE: I've dressed for work for thirty years, and a letter doesn't change my closet.
@@ -42,7 +42,7 @@
 009. TESS: Is that it on the table, next to the coffee?
     테스: 식탁 위 커피 옆에 있는 게 그거예요?
 
-010. GRACE: A courier brought it at six fifty. He needed my signature on a little screen, and he apologized twice, which was kind, and then he ran back to his van as if it might rain.
+010. GRACE: A courier brought it at six fifty. He needed my signature on a little screen. He apologized twice, which was kind, and then he ran back to his van as if it might rain.
     그레이스: 택배 기사가 6시 50분에 가져왔어요. 작은 화면에 서명을 받아야 했고, 두 번이나 사과했어요. 친절했죠. 그러고는 비라도 올 것처럼 자기 밴으로 뛰어갔어요.
 
 011. DECLAN: Couriers always apologize, because they're the only part of the government you can see.
@@ -99,7 +99,7 @@
 028. TESS: There you go, Lena. Now you can see all three of us.
     테스: 됐다, 레나. 이제 우리 셋 다 보일 거야.
 
-029. LENA: Good morning to you, Grace. Tess forwarded your two words, and I read the letter in her picture. I have a desk at eight thirty, so I'll be fast.
+029. LENA: Good morning, Grace. Tess forwarded your two words, and I read the letter in her picture. I have a desk at eight thirty, so I'll be fast.
     레나: 좋은 아침이에요, 그레이스. 테스가 두 단어를 전달해 줬고, 사진으로 편지도 읽었어요. 8시 반까지 책상에 가야 해서 빨리 할게요.
 
 030. GRACE: Be fast, then. You've brought a word, I assume.
@@ -186,7 +186,7 @@
 057. DECLAN: A suspended officer can't do much, but a retired citizen can read anything public.
     데클런: 정지된 요원은 할 수 있는 게 별로 없지만, 은퇴한 시민은 공개된 건 뭐든 읽을 수 있죠.
 
-058. GRACE: That's exactly correct, Declan. A citizen can read newspapers, court records, and company filings, and nobody needs to approve her lunch.
+058. GRACE: That's correct, Declan. A citizen can read newspapers, court records, and company filings, and nobody needs to approve her lunch.
     그레이스: 맞아요, 데클런. 시민은 신문도, 법원 기록도, 회사 서류도 읽을 수 있고, 점심 메뉴를 승인받을 필요도 없어요.
 
 059. LENA: They can't suspend a pension, either. My father always said the safest money is the money they already owe you.
@@ -306,7 +306,7 @@
 097. GRACE: There isn't much to talk about. At nine forty this morning I mailed my badge and signed my retirement papers. I'm a civilian with a library card.
     그레이스: 할 얘기가 별로 없어요. 오늘 아침 9시 40분에 배지를 부치고 퇴직 서류에 서명했어요. 난 도서관 카드 하나 있는 민간인이에요.
 
-098. OKONKWO: That's exactly what I need. The committee needs somebody who reads public records the way you used to read secrets.
+098. OKONKWO: That's what I need. The committee needs somebody who reads public records the way you used to read secrets.
     오콩코: 그게 바로 내가 필요한 거예요. 위원회엔 당신이 비밀을 읽던 방식으로 공개 기록을 읽을 사람이 필요해요.
 
 099. DECLAN: She's offering you a job, Grace. I can tell, because she's stopped looking at me.
@@ -363,8 +363,8 @@
 116. GRACE: Be quiet, Declan. Congresswoman, I'd like to say one thing for the record.
     그레이스: 조용히 해요, 데클런. 의원님, 기록에 남길 말이 하나 있어요.
 
-117. OKONKWO: It's always open in this office, so go ahead.
-    오콩코: 이 사무실에선 늘 열려 있어요. 말씀하세요.
+117. OKONKWO: The record is always open in this office, so go ahead.
+    오콩코: 이 사무실에선 기록이 늘 열려 있어요. 말씀하세요.
 
 118. GRACE: I spent thirty years keeping secrets. Now I'll spend a year keeping receipts.
     그레이스: 30년 동안 비밀을 지켰어요. 이제 1년 동안 영수증을 지킬 거예요.

@@ -15,7 +15,7 @@
 
 ## 대본
 
-001. GLORIA: Get in, and please don't slam the door, because it's a leased Volvo and the lease is in my name.
+001. GLORIA: Get in, and please don't slam the door. It's a leased Volvo, and the lease is in my name.
     글로리아: 타. 문 쾅 닫지 말고. 리스한 볼보인데 리스 계약서에 내 이름 들어가 있거든.
 
 002. DECLAN: We're meeting in a parking garage again, Gloria, and people are going to start talking about us.
@@ -24,8 +24,8 @@
 003. GLORIA: We're on level P3, and there are no cameras on this row, which I checked twice before you got here.
     글로리아: 여긴 지하 3층이고 이 줄엔 카메라가 없어. 너 오기 전에 두 번 확인했어.
 
-004. DECLAN: There's a pie sitting on your dashboard, so I have to ask whether it's a bribe or a threat.
-    데클런: 대시보드에 파이가 놓여 있네. 그러니까 물어봐야겠다. 뇌물이야, 협박이야?
+004. DECLAN: There's a pie sitting on your dashboard. Is that a bribe or a threat?
+    데클런: 대시보드에 파이가 놓여 있네. 뇌물이야, 협박이야?
 
 005. GLORIA: It's coconut cream, and since you paid for the last one back in March, this one's on me.
     글로리아: 코코넛 크림이야. 지난번 건 3월에 네가 냈으니까 이번 건 내가 사는 거야.
@@ -39,7 +39,7 @@
 008. DECLAN: I almost asked you a lot of things that day, and you answered half of them with your fork.
     데클런: 그날 물어보려다 만 게 한두 개야? 넌 그중 절반을 포크로 대답했지.
 
-009. GLORIA: You wanted to know whose building Ledra rents its room in, which means its correspondent account, the American bank that opens the door to the dollar.
+009. GLORIA: You wanted to know whose building Ledra rents its room in. You meant its correspondent account, the American bank that opens the door to the dollar.
     글로리아: 레드라가 누구네 건물에 방을 빌렸는지 알고 싶어 했잖아. 그러니까 환거래 계좌, 달러로 들어가는 문을 열어 주는 미국 은행 말이야.
 
 010. DECLAN: And you told me not to ask, and then you finished my meatloaf while I sat there watching.
@@ -90,7 +90,7 @@
 025. GLORIA: A lookback is when you stop watching today's money and go back through the old money, year by year, with fresh eyes. We checked every wire Ledra sent through us since 2016, which came to about two hundred thousand of them.
     글로리아: 소급 점검은 오늘 들어오는 돈 말고 옛날 돈을 한 해 한 해 새 눈으로 다시 보는 거야. 2016년 이후 레드라가 우리를 거쳐 보낸 송금을 전부 봤는데, 대략 20만 건이었어.
 
-026. DECLAN: That's a lot of fresh eyes, so how many people did it take to get through all that?
+026. DECLAN: That's a lot of fresh eyes. How many people did it take to get through all that?
     데클런: 새 눈이 엄청 필요했겠네. 그거 다 보는 데 사람이 몇이나 붙었어?
 
 027. GLORIA: It took three analysts four months, and most of it was boring, just shipping companies, fertilizer, and a yacht or two. And then we got to March 2018.
@@ -102,7 +102,7 @@
 029. GLORIA: There was a wire for four hundred and twelve thousand dollars that went out of Ledra's account at my bank, and the client who ordered it was Anselm Advisory in Vienna.
     글로리아: 41만 2,000달러짜리 송금이 우리 은행에 있는 레드라 계좌에서 나갔어. 그걸 지시한 고객은 빈의 안셀름 어드바이저리였고.
 
-030. DECLAN: That's Viktor's little firm in the first district, so tell me where the money went.
+030. DECLAN: That's Viktor's little firm in the first district. So where did the money go?
     데클런: 빈 1구에 있는 빅토르의 그 작은 회사네. 그래서 돈은 어디로 갔어?
 
 031. GLORIA: It went to Blue Ridge Holdings LLC, which has an account at a small bank in Richmond, and it arrived on Monday, March twelfth, 2018, at ten forty in the morning.
@@ -156,7 +156,7 @@
 047. GLORIA: Two weeks ago I took it to our SAR committee, which is where the bank decides whether something gets reported to the government.
     글로리아: 2주 전에 우리 SAR 위원회에 올렸어. 은행이 뭘 정부에 보고할지 정하는 데야.
 
-048. DECLAN: And what did they say, because I'm guessing nobody in that room thanked you?
+048. DECLAN: And what did they say? I'm guessing nobody in that room thanked you.
     데클런: 그래서 뭐래? 그 방에서 너한테 고맙다고 한 사람은 없었을 것 같은데.
 
 049. GLORIA: Legal said it was nine years old, and the relationship side said Ledra is a valued client. Then somebody said, very quietly, that a bill in the Senate might protect this account forever.
@@ -165,7 +165,7 @@
 050. DECLAN: That's 14(c), which covers any correspondent account opened before February 24, 2022, or what the bill calls a "legacy correspondent relationship."
     데클런: 그게 14(c)야. 2022년 2월 24일 이전에 개설된 환거래 계좌, 법안 표현으로는 '기존 환거래 관계'를 다 덮어 주는 조항.
 
-051. GLORIA: That's us, Declan, because the quiet clause isn't only about Cyprus. It's about keeping my bank's door open, which means somebody wrote a law for our fourth floor.
+051. GLORIA: That's us, Declan. The quiet clause isn't only about Cyprus. It's about keeping my bank's door open, which means somebody wrote a law for our fourth floor.
     글로리아: 그게 우리야, 데클런. 그 조용한 조항은 키프로스만의 얘기가 아니거든. 우리 은행 문을 계속 열어 두는 얘기야. 누가 우리 4층을 위해 법을 쓴 거라고.
 
 052. DECLAN: So when it came down to it, how did the committee vote?
@@ -240,7 +240,7 @@
 075. GLORIA: That's exactly why you go and look. You're an accountant, so go find the other side of the entry.
     글로리아: 그러니까 가서 보라는 거야. 넌 회계사잖아. 가서 그 분개의 반대쪽을 찾아.
 
-076. DECLAN: But what about you, and what happens when your bank finds out you talked?
+076. DECLAN: But what about you? What happens when your bank finds out you talked?
     데클런: 근데 넌? 네가 말한 걸 은행이 알면 어떻게 돼?
 
 077. GLORIA: The bank knows I filed, and that part's allowed. What they don't know is that I'm sitting in a garage with you and a pie.
@@ -279,7 +279,7 @@
 088. TESS: You texted me at eleven last night saying "Land records, bring your badge," and that's not a text people sleep on.
     테스: 어젯밤 11시에 "토지 기록, 배지 가져와"라고 문자 보냈잖아. 그런 문자 받고 잠이 와?
 
-089. NINA: Wait, are you telling me Tess knows something before I do, because that's a first.
+089. NINA: Wait, Tess knows something before I do? That's a first.
     니나: 잠깐만요, 테스가 나보다 먼저 뭘 안다고요? 이건 처음 있는 일이네요.
 
 090. DECLAN: Sit down, both of you. Nina, you're going to love this, because it's the most boring website in Virginia.
@@ -312,7 +312,7 @@
 099. NINA: That's the cabin, the one you went to with the watch on your wrist.
     니나: 그 오두막이네요. 손목에 시계 차고 갔던 데.
 
-100. DECLAN: The second, from the same day, is a deed of trust, which is how a mortgage works in Virginia, since the house is your promise to pay the loan back. The lender was Piedmont Valley Mortgage, for four hundred seventy-five thousand dollars.
+100. DECLAN: The second, from the same day, is a deed of trust. That's how a mortgage works in Virginia: the house is your promise to pay the loan back. The lender was Piedmont Valley Mortgage, for four hundred seventy-five thousand dollars.
     데클런: 두 번째는 같은 날짜의 담보 신탁 증서야. 버지니아에선 담보대출이 그렇게 돼. 집이 '대출 갚겠다'는 약속의 담보가 되는 거지. 대출 기관은 피드몬트 밸리 모기지, 금액은 47만 5,000달러.
 
 101. TESS: Does it give a loan number, because that's the part I care about?
@@ -345,7 +345,7 @@
 110. NINA: How do you know it was the whole loan? Maybe he just paid a little extra that month.
     니나: 대출 전부였는지 어떻게 알아요? 그달에 그냥 좀 더 냈을 수도 있잖아요.
 
-111. DECLAN: You don't get a certificate for a little extra, and the math works. A thirty-year loan of four seventy-five at four and a half percent still owes about four twelve after seven years, which I worked out on a napkin at 2 a.m.
+111. DECLAN: You don't get a certificate for a little extra, and the math works. A thirty-year loan of four seventy-five at four and a half percent still owes about four twelve after seven years, which I worked out on a napkin at two in the morning.
     데클런: 좀 더 냈다고 증명서가 나오진 않아. 그리고 계산도 맞아. 47만 5,000달러, 30년, 4.5퍼센트면 7년 뒤에 남은 빚이 41만 2,000달러쯤이야. 새벽 2시에 냅킨에 계산해 봤어.
 
 112. TESS: That napkin isn't going in front of a grand jury, Declan, no matter how good your math is.
@@ -411,7 +411,7 @@
 132. TESS: His art left for London yesterday in eleven crates, and nobody ships eleven crates for a weekend. New York wants him before the wheels go up.
     테스: 그 사람 미술품이 어제 상자 열한 개에 담겨 런던으로 떠났어. 주말 보내려고 상자 열한 개 부치는 사람은 없지. 뉴욕 지국은 바퀴 뜨기 전에 잡고 싶어 해.
 
-133. DECLAN: Who told him to run, because somebody must have whispered something?
+133. DECLAN: Who told him to run? Somebody must have whispered something.
     데클런: 누가 도망치라고 했대? 누가 귀띔해 줬겠지.
 
 134. TESS: Maybe nobody did, because Lydia stopped calling him back and a bank filed a report. Some men can feel the floor move before anybody says a word, so I'm driving up Sunday night.

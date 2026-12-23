@@ -26,7 +26,7 @@
 004. DECLAN: Enough fell off that it just says "Jesus Sav," like he's still deciding.
     데클런: "예수님이 구원하"까지만 남았어. 아직 고민 중이신 것처럼.
 
-005. TESS: Okay, comedian, in about six miles you hit a dead zone and lose cell service, and after that it's only the watch. I can hear you, but you can't hear me.
+005. TESS: Okay, comedian. In about six miles you hit a dead zone and lose cell service. After that it's only the watch, so I can hear you, but you can't hear me.
     테스: 알았어, 코미디언 양반. 한 10킬로쯤 가면 불통 지역이라 휴대폰 신호 끊겨. 그다음부턴 시계뿐이야. 난 네 말이 들리는데 넌 내 말이 안 들려.
 
 006. DECLAN: So it's a one-way radio, which is just like my marriage.
@@ -74,8 +74,8 @@
 020. DECLAN: It's good to see you, Howard, and it's good to be out of the city.
     데클런: 뵙게 돼서 좋네요, 하워드. 도시를 벗어나니까 좋고요.
 
-021. HOWARD: You look tired, my boy. Boston was supposed to make you fat and lazy, but instead you came back thin and thoughtful, and your mother must be furious.
-    하워드: 피곤해 보이는군, 얘야. 보스턴에 가면 살찌고 게을러져야 하는 건데, 오히려 마르고 생각 많은 얼굴로 돌아왔어. 자네 어머니가 화가 나셨겠군.
+021. HOWARD: You look tired. Boston was supposed to make you fat and lazy, but instead you came back thin and thoughtful, and your mother must be furious.
+    하워드: 피곤해 보이는군. 보스턴에 가면 살찌고 게을러져야 하는 건데, 오히려 마르고 생각 많은 얼굴로 돌아왔어. 자네 어머니가 화가 나셨겠군.
 
 022. DECLAN: She sent me back with three loaves of soda bread, which is how she worries.
     데클런: 소다 빵 세 덩이 들려서 보냈어요. 그게 엄마식 걱정이에요.
@@ -83,10 +83,10 @@
 023. HOWARD: Then bring one in. And what about your phone, Declan, since I did say no phones?
     하워드: 그럼 하나 들고 들어오게. 그리고 휴대폰은, 데클런? 휴대폰은 안 된다고 했지.
 
-024. DECLAN: It's switched off in my pocket, because I promised Rose pictures of trout, and there are no files and no FBI.
+024. DECLAN: It's switched off in my pocket. I promised Rose pictures of trout. No files, and no FBI.
     데클런: 꺼서 주머니에 넣었어요. 로즈한테 송어 사진 보내 주기로 약속했거든요. 서류도, FBI도 없어요.
 
-025. HOWARD: Then Rose shall have her trout. But that's new, isn't it, since you never used to wear a watch?
+025. HOWARD: Then Rose shall have her trout. But that's new, isn't it? You never used to wear a watch.
     하워드: 그럼 로즈한테 송어를 보여 줘야지. 그런데 그건 처음 보는군. 자넨 원래 시계를 안 찼잖나?
 
 026. DECLAN: It's my father's Timex, which Frankie found in a drawer in Dorchester. It loses two minutes a day, but I like it.
@@ -95,7 +95,7 @@
 027. HOWARD: That's a watch that's honest about being wrong, and your father would approve. Keep it out of the river, though, and here, these waders are yours today.
     하워드: 틀린 걸 솔직하게 인정하는 시계로군. 자네 아버지도 마음에 들어 하셨겠어. 그래도 강물엔 넣지 말게. 자, 오늘은 이 장화 바지가 자네 거야.
 
-028. DECLAN: Are these for me, because I thought the waders were for you?
+028. DECLAN: These are for me? I thought the waders were for you.
     데클런: 이거 제 거예요? 그 장화 바지는 하워드 건 줄 알았는데요.
 
 029. HOWARD: They're Michael's old pair, and they'll fit you if you don't breathe too much.
@@ -194,7 +194,7 @@
 060. HOWARD: I did. He's thirty-eight now, and he sells boats in Annapolis, which is very funny if you know him, because he gets seasick. He calls on Sundays, and he's gone eleven months without a bet.
     하워드: 그랬지. 이제 서른여덟인데, 애나폴리스에서 보트를 파네. 그 애를 알면 아주 웃긴 일이지. 뱃멀미를 하거든. 일요일마다 전화하고, 11개월째 도박을 안 했어.
 
-061. DECLAN: Eleven months is real, Howard, and that's a lot.
+061. DECLAN: Eleven months is real, Howard. That's a lot.
     데클런: 11개월이면 진짜 대단한 거예요, 하워드. 엄청난 거예요.
 
 062. HOWARD: It is a lot. I used to count his good days, but now I try not to count at all, because counting makes him nervous, and frankly it makes me nervous too.
@@ -224,7 +224,7 @@
 070. HOWARD: That's the fly book, so hand it here. You've heard me talk about it for twenty years and you've never seen the inside, which is poor hospitality.
     하워드: 플라이 북이지. 이리 주게. 20년 동안 내가 얘기하는 걸 들었으면서 속은 한 번도 못 봤잖나. 손님 대접이 영 아니었군.
 
-071. DECLAN: It's heavier than I thought it would be, so is that leather?
+071. DECLAN: It's heavier than I thought. Is that leather?
     데클런: 생각보다 무겁네요. 가죽이에요?
 
 072. HOWARD: Eleanor gave it to me the Christmas of 2016. The old books are in Great Falls, but this one lives here, with the river, so read the first page.
@@ -272,13 +272,13 @@
 086. HOWARD: Her last summer here. She sat right where you're sitting, with a blanket, in July. I stood in the river for an hour and never cast once. I just wanted to watch her watching the water.
     하워드: 그 사람이 여기 온 마지막 여름이었지. 7월에 담요를 덮고 바로 자네가 앉은 자리에 앉아 있었어. 난 강에 한 시간 서 있으면서 한 번도 안 던졌네. 그냥 강물을 보는 그 사람을 보고 싶었어.
 
-087. DECLAN: I'm sorry, Howard, because I didn't know it was that summer.
+087. DECLAN: I'm sorry, Howard. I didn't know it was that summer.
     데클런: 죄송해요, 하워드. 그 여름이었는지 몰랐어요.
 
 088. HOWARD: You were in Cyprus that year, more or less, or in your head, anyway, and everyone was somewhere else. Give it back now, before I get sentimental.
     하워드: 그해 자넨 대충 키프로스에 있었지. 적어도 머릿속은. 다들 딴 데 가 있었어. 이제 돌려주게. 내가 감상에 젖기 전에.
 
-089. DECLAN: Here you go, and thank you, because it's a beautiful book.
+089. DECLAN: Here you go. Thank you, Howard. It's a beautiful book.
     데클런: 여기요. 고마워요. 아름다운 수첩이에요.
 
 090. HOWARD: It's an old man's diary with fish in it. Now I'm going to take a nap, because I'm sixty-four and this is my cabin, so fish the lower riffle and I'll find you at five.
@@ -350,7 +350,7 @@
 112. HOWARD: Get the door for me, my boy, because my hands are full of Virginia.
     하워드: 문 좀 열어 주게, 얘야. 손에 버지니아가 한가득이야.
 
-113. DECLAN: I've got it, so watch the step. I found the whiskey behind the bleach, by the way.
+113. DECLAN: I've got it. Watch the step. I found the whiskey behind the bleach, by the way.
     데클런: 열었어요. 계단 조심하세요. 참, 위스키 표백제 뒤에서 찾았어요.
 
 114. HOWARD: Then pour two, because you look like a man who's been running.
@@ -359,7 +359,7 @@
 115. DECLAN: It's July, Howard, and everybody looks like that in July.
     데클런: 7월이잖아요, 하워드. 7월엔 다들 이런 얼굴이에요.
 
-116. HOWARD: That's fair enough, so sláinte, which is what your people say when they mean "to your health," isn't it?
+116. HOWARD: Fair enough, then. Sláinte—that's what your people say when they mean "to your health," isn't it?
     하워드: 그도 그렇군. 그럼 슬란차. 자네 쪽 사람들은 '건강을 위하여'라는 뜻으로 그렇게 말하지 않나?
 
 117. DECLAN: Sláinte, and you said it better than Frankie does.
@@ -401,7 +401,7 @@
 129. DECLAN: What happened to Michael in 2016?
     데클런: 2016년에 마이클한테 무슨 일이 있었는데요?
 
-130. HOWARD: It was what happens to every gambler eventually, because he lost more than he had. And I did what every father does, which is tell myself I had it under control.
+130. HOWARD: What happens to every gambler eventually: he lost more than he had. And I did what every father does, which is tell myself I had it under control.
     하워드: 모든 도박꾼한테 결국 일어나는 일이었지. 가진 것보다 많이 잃었어. 그리고 난 모든 아버지가 하는 일을 했고. 내가 다 통제하고 있다고 나 자신한테 말한 거야.
 
 131. DECLAN: And did you, Howard? Did you have it under control?
@@ -410,7 +410,7 @@
 132. HOWARD: He's alive, he sells boats, and he calls on Sundays. I'm not keeping score anymore, Declan, because I'm just grateful for the Sundays.
     하워드: 그 애는 살아 있고, 보트를 팔고, 일요일마다 전화하네. 난 이제 점수 안 매기네, 데클런. 그냥 일요일이 고마울 뿐이야.
 
-133. DECLAN: I'm glad to hear that, Howard, and I really mean it.
+133. DECLAN: I'm glad to hear that, Howard. I mean it.
     데클런: 다행이에요, 하워드. 진심이에요.
 
 134. HOWARD: I know you do, because you've always meant everything you said, which is your best quality and your most dangerous one. It's getting dark, and you have a long drive.

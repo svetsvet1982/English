@@ -65,8 +65,8 @@
 017. ROSE: It's highlighter on my hand, for my brief on energy subsidies. You didn't bring a hoodie, did you?
     로즈: 손에 묻은 건 형광펜이야. 에너지 보조금 자료 때문에. 설마 후드티 가져온 거 아니지?
 
-018. DECLAN: I didn't. Your mother stole that joke. Something came in the mail, though.
-    데클런: 안 가져왔어. 그 농담은 네 엄마가 가로챘고. 근데 우편으로 뭐가 왔다며.
+018. DECLAN: I didn't. Your mother already made that joke. Something came in the mail, though.
+    데클런: 안 가져왔어. 그 농담은 네 엄마가 벌써 했고. 근데 우편으로 뭐가 왔다며.
 
 019. ROSE: It's on the counter next to the cake, still sealed. A deal's a deal, but I've looked at the envelope about fifty times.
     로즈: 케이크 옆 조리대 위에 있어. 아직 안 뜯었어. 약속은 약속이니까. 근데 봉투는 한 쉰 번쯤 쳐다봤어.
@@ -323,7 +323,7 @@
 103. DECLAN: Well argued. So which side do you believe?
     데클런: 잘 변론했다. 그래서 어느 쪽을 믿어?
 
-104. ROSE: I believe yours. I just don't want to stop understanding his, because then I'd be exactly like the people who already decided you're guilty without reading anything.
+104. ROSE: I believe yours. I just don't want to stop understanding his, because then I'd be just like the people who already decided you're guilty without reading anything.
     로즈: 아빠 쪽을 믿어. 그냥 아저씨 쪽을 이해하는 걸 그만두고 싶지 않은 거야. 그러면 아무것도 안 읽고 벌써 아빠가 유죄라고 정한 사람들이랑 똑같아지니까.
 
 105. DECLAN: That's the smartest thing anybody's said about my case, and a seventeen-year-old said it over pancakes.

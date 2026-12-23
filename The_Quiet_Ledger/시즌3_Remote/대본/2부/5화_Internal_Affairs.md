@@ -71,8 +71,8 @@
 019. DECLAN: I'm not a bodyguard, Lena. I'm an accountant with a chair.
     데클런: 난 경호원이 아니에요, 레나. 의자 하나 가진 회계사지.
 
-020. LENA: That's exactly what I'm afraid of. Stay here with your Dubai paperwork, and let me go do my job.
-    레나: 제가 걱정하는 게 바로 그거예요. 여기서 두바이 서류나 보세요. 저는 가서 제 일 할게요.
+020. LENA: That's what I'm afraid of. Stay here with your Dubai paperwork, and let me go do my job.
+    레나: 제가 걱정하는 게 그거예요. 여기서 두바이 서류나 보세요. 저는 가서 제 일 할게요.
 
 021. DECLAN: Assistant Special Agent in Charge Ochoa, could I have a minute of your time, please?
     데클런: 오초아 부지국장보님, 잠시 시간 좀 내주실 수 있겠습니까?
@@ -92,8 +92,8 @@
 026. TESS: The rule is simple. She answers alone, and nobody looks angry for her.
     테스: 규칙은 간단해. 레나는 혼자 답하고, 아무도 대신 화난 얼굴을 할 수 없어.
 
-027. DECLAN: Last year, at six in the morning, you stood in my kitchen next to a search warrant. You said you were the Bureau that day, and you couldn't be both.
-    데클런: 작년에 새벽 6시, 당신은 수색 영장 옆에 서서 내 부엌에 있었지. 그날은 자기가 FBI라고 했어. 둘 다일 수는 없다고.
+027. DECLAN: Last year, at six in the morning, you stood in my kitchen next to a search warrant. You said that day you were the Bureau, not my friend, and you couldn't be both.
+    데클런: 작년에 새벽 6시, 당신은 수색 영장 옆에 서서 내 부엌에 있었지. 그날은 친구가 아니라 FBI라고 했어. 둘 다일 수는 없다고.
 
 028. TESS: I remember. You didn't talk to me for about a week.
     테스: 기억해. 너 한 일주일 나랑 말 안 했지.

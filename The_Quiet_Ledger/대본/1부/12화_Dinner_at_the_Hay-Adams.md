@@ -32,7 +32,7 @@
 006. DECLAN: Then he sees a tired guy in a bad tie, and I hope he's as bored by me as he was at the gala.
     데클런: 그럼 촌스러운 넥타이 맨 피곤한 남자를 보겠지. 갈라 때만큼 나한테 관심 없길 바라야지.
 
-007. NINA: That's exactly why you're wearing the reading glasses tonight, and it's not negotiable.
+007. NINA: That's why you're wearing the reading glasses tonight, and it's not negotiable.
     니나: 그러니까 오늘 밤엔 돋보기를 쓰라는 거예요. 협상 불가.
 
 008. DECLAN: But I only need them when I'm reading the fine print.
@@ -80,7 +80,7 @@
 022. DECLAN: They taught the field guys. I learned it once while I was sitting in a training room eating a muffin and somebody else did the walking, so lower your expectations.
     데클런: 현장 요원들한테 가르쳤지. 난 교육실에 앉아서 머핀 먹으면서 남이 걷는 걸 한 번 본 게 다야. 그러니까 기대는 낮춰.
 
-023. NINA: That's very comforting, Declan, and what if the gray Honda is there again?
+023. NINA: That's very comforting. And what if the gray Honda is there again?
     니나: 아주 든든하네요. 그 회색 혼다가 또 있으면요?
 
 024. DECLAN: Then I'll do what my brother told me and remember the color, the first two letters, and something stupid.
@@ -152,7 +152,7 @@
 046. DECLAN: I'm not a source, I'm the guy you owe twenty-six dollars, so promise me.
     데클런: 난 취재원 아니야. 너한테 26달러 받을 사람이지. 그러니까 약속해.
 
-047. NINA: Fine, I promise, so now go and do your boring walk.
+047. NINA: Fine, I promise. Now go do your boring walk.
     니나: 알았어요, 약속해요. 이제 가서 그 지루한 산책이나 해요.
 
 048. DECLAN: Hey, Nina, listen to me. Andre found the clause, so tonight let's find out who paid for it.
@@ -212,7 +212,7 @@
 066. ROSE: But is it true, or is he just teasing you?
     로즈: 근데 그거 사실이야, 아니면 삼촌이 놀리는 거야?
 
-067. DECLAN: It's true, because he's patient and I'm not, and that's the whole secret. Listen, kiddo, I've got to go, because I'm meeting somebody for dinner.
+067. DECLAN: It's true. He's patient and I'm not, and that's the whole secret. Listen, kiddo, I've got to go. I'm meeting somebody for dinner.
     데클런: 사실이야. 삼촌은 참을성이 있고 난 없거든. 그게 비결의 전부야. 들어 봐, 꼬맹아, 아빠 가야 해. 저녁 약속이 있어.
 
 068. ROSE: Wait, are you going on a date? Dad, where are you going?
@@ -242,7 +242,7 @@
 076. DECLAN: It doesn't help at all. What have you got on draft?
     데클런: 전혀 위로 안 돼요. 생맥주는 뭐 있어요?
 
-077. DANNY: Wait, I know that accent, so don't tell me. Is it Somerville, or Quincy? No, I'm sure it's Dorchester.
+077. DANNY: Wait, I know that accent. Don't tell me. Is it Somerville, or Quincy? No, I'm sure it's Dorchester.
     대니: 잠깐만요, 그 억양 알아요. 말하지 마세요. 서머빌? 퀸시? 아니다, 확실히 도체스터.
 
 078. DECLAN: It's Dorchester, and you've got a good ear. Where are you from?
@@ -251,7 +251,7 @@
 079. DANNY: I'm from Worcester, and after eleven years down here I still hear it in my sleep. I'll pour you a Sam Adams, and the coffee's on me, because nobody from home should pay twelve dollars for coffee.
     대니: 우스터요. 여기 온 지 11년인데 아직도 자다가 그 억양이 들려요. 샘 애덤스 한 잔 따라 드릴게요. 커피는 제가 쏩니다. 고향 사람이 커피에 12달러 내면 안 되죠.
 
-080. DECLAN: You just became my favorite person in Washington, so what's your name?
+080. DECLAN: You just became my favorite person in Washington. What's your name?
     데클런: 방금 워싱턴에서 제일 좋아하는 사람이 되셨어요. 이름이 뭐예요?
 
 081. DANNY: My name's Danny, and by the way, it's "Wuss-ter," in case you were about to say it wrong like everybody else down here.
@@ -260,7 +260,7 @@
 082. DECLAN: I would never do that. Danny, I'm going to be on the phone for a while with my daughter, who's fifteen.
     데클런: 절대 안 그래요. 대니, 나 한동안 딸이랑 통화 좀 할 거예요. 열다섯 살이에요.
 
-083. DANNY: Say no more, because I've got a sixteen-year-old. Take all the time you need.
+083. DANNY: Say no more. I've got a sixteen-year-old. Take all the time you need.
     대니: 말 안 하셔도 돼요. 저도 열여섯 살짜리 있어요. 얼마든지 천천히 하세요.
 
 084. NINA: Are you inside yet? I can see you through the window, or at least I can see a man in a bad tie.
@@ -281,7 +281,7 @@
 089. DECLAN: It's either a nice view or a warning, depending on what you're selling.
     데클런: 뭘 파느냐에 따라 좋은 경치일 수도 있고 경고일 수도 있지.
 
-090. NINA: It's seven-forty now, so is he going to be early or late?
+090. NINA: It's seven-forty now. Is he going to be early or late?
     니나: 이제 7시 40분이에요. 일찍 오려나, 늦으려나?
 
 091. DECLAN: Guys like Reed are never early, because being early means you need something.
@@ -308,8 +308,8 @@
 098. DECLAN: Okay. Breathe.
     데클런: 오케이. 숨 쉬어.
 
-099. NINA: I'm breathing just fine, so you're the one who should breathe.
-    니나: 난 잘 쉬고 있어요. 숨 쉬어야 할 사람은 당신이에요.
+099. NINA: I'm breathing just fine. You're the one who needs to breathe.
+    니나: 니나: 난 숨 잘 쉬고 있어요. 숨 쉬어야 할 사람은 당신이에요.
 
 100. REED: No, I don't care what London says, so tell them we're not selling until I say so. I'm walking into dinner now. Yes. Him.
     캘럼: 아니, 런던이 뭐라든 상관없으니까, 내가 말할 때까지 안 판다고 전해. 나 지금 저녁 먹으러 들어가. 그래. 그 사람.
@@ -341,7 +341,7 @@
 109. DECLAN: Is that right, every month? So is he a good tipper?
     데클런: 그래요, 매달? 그럼 팁은 잘 줘요?
 
-110. DANNY: Ha, no, it's twenty percent exactly, and he uses the calculator on his phone. His friend's the good tipper, who pays cash every time, old school, a real gentleman. He remembers my kid's name, and he asks about her college applications.
+110. DANNY: Ha, no, it's twenty percent exactly, and he uses the calculator on his phone. His friend's the good tipper. He pays cash every time, old school, a real gentleman. He remembers my kid's name, and he asks about her college applications.
     대니: 하, 아뇨. 딱 20퍼센트고, 휴대폰 계산기로 계산해요. 팁 잘 주는 건 그분 일행이에요. 매번 현금으로 주시는 옛날 스타일의 진짜 신사죠. 우리 딸 이름도 기억하시고, 대학 지원은 어떻게 돼 가냐고 물어봐 주세요.
 
 111. DECLAN: Is it the same friend every time he comes in?
@@ -353,8 +353,8 @@
 113. DECLAN: Trout. Huh.
     데클런: 송어라. 흠.
 
-114. NINA: What was that "huh" about, Declan, because I know that sound?
-    니나: 그 "흠"은 뭐예요, 데클런? 그 소리 내가 알거든요.
+114. NINA: What was that "huh" about? I know that sound.
+    니나: 니나: 그 "흠"은 뭐예요? 그 소리 내가 알거든요.
 
 115. DECLAN: It's nothing important. My old boss is a fly fisherman, so every time somebody says "trout," I think of him. He sent me a picture of one at Christmas, and he told me exactly how long it was.
     데클런: 아무것도 아냐. 내 옛 상사가 플라이 낚시광이라, 누가 "송어" 소리만 하면 그 양반 생각이 나. 크리스마스에 송어 사진을 보내 줬는데, 길이까지 정확히 알려 주더라.
@@ -395,7 +395,7 @@
 127. DECLAN: Nina, start your car, and if anybody gets out, you drive away. You don't wait for me, you just go.
     데클런: 니나, 시동 걸어. 누구라도 내리면 그냥 출발해. 나 기다리지 말고, 그냥 가.
 
-128. NINA: Nobody's getting out of it. Wait, okay, it's pulling out again, and now it's leaving, and it's gone.
+128. NINA: Nobody's getting out of it. Wait, okay, it's pulling out again. Now it's leaving, and it's gone.
     니나: 아무도 안 내려요. 잠깐만요, 아, 다시 빠져나가요. 이제 가요. 갔어요.
 
 129. DECLAN: Gone where?
@@ -461,7 +461,7 @@
 149. HOWARD: Declan. To old friends.
     하워드: 데클런. 옛 친구를 위하여.
 
-150. DECLAN: I'm turning to a new page, Nina. On the left side I'm writing eight-oh-four p.m., Howard Pruitt, table for two, with Callum Reed. But I don't know what goes on the right side.
+150. DECLAN: I'm turning to a new page, Nina. On the left side I'm writing eight-oh-four in the evening, Howard Pruitt, table for two, with Callum Reed. But I don't know what goes on the right side.
     데클런: 새 페이지 넘긴다, 니나. 왼쪽엔 오후 8시 4분, 하워드 프루잇, 2인석, 캘럼 리드와 함께라고 적을게. 근데 오른쪽엔 뭘 써야 할지 모르겠어.
 
 ---

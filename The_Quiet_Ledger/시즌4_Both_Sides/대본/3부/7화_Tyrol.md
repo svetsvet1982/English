@@ -44,8 +44,8 @@
 010. DECLAN: I'd ask anybody for a receipt. How's your mother this morning?
     데클런: 난 누구한테나 영수증 달라고 해요. 오늘 아침 어머님은 어떠세요?
 
-011. LENA: At seven. There's a police car outside her building now, all day and all night, and the officers wave at her when she goes out for bread.
-    레나: 일곱 시에요. 이제 엄마 건물 앞에 경찰차가 밤낮으로 서 있어요. 엄마가 빵 사러 나가면 경찰관들이 손을 흔들어 준대요.
+011. LENA: I called her at seven. There's a police car outside her building now, all day and all night, and the officers wave at her when she goes out for bread.
+    레나: 일곱 시에 통화했어요. 이제 엄마 건물 앞에 경찰차가 밤낮으로 서 있어요. 엄마가 빵 사러 나가면 경찰관들이 손을 흔들어 준대요.
 
 012. DECLAN: Does she wave back, or give them her lazy-student look?
     데클런: 어머님도 손 흔들어 주세요? 아니면 게으른 학생 보는 눈빛을 보내세요?
@@ -134,8 +134,8 @@
 040. NAGL: In Tallinn, perhaps. In Innsbruck, a lunch is a lunch. Come, my office is on the third floor, and the elevator is slow but very reliable.
     나글: 탈린에서는 그럴지도요. 인스브루크에서는 점심은 점심입니다. 가시죠. 제 사무실은 3층이고, 엘리베이터는 느리지만 아주 믿을 만합니다.
 
-041. DECLAN: Slow but very reliable. That's exactly how my mother describes me, on her good days.
-    데클런: 느리지만 아주 믿을 만하다. 우리 엄마가 기분 좋은 날 나를 딱 그렇게 말해요.
+041. DECLAN: Slow but very reliable. That's how my mother describes me, on her good days.
+    데클런: 느리지만 아주 믿을 만하다. 우리 엄마가 기분 좋은 날 나를 그렇게 말해요.
 
 042. NAGL: Here we are. Sit, please. The window faces the mountain, so visitors look at it instead of at me, and I prefer that.
     나글: 다 왔습니다. 앉으세요. 창이 산 쪽으로 나 있어서 손님들이 저 대신 산을 봐요. 저는 그게 더 좋습니다.
@@ -359,8 +359,8 @@
 115. LENA: Two days to find the words. He's been carrying something, then.
     레나: 말을 찾는 데 이틀. 그럼 뭔가를 오래 지고 살아온 분이네요.
 
-116. NAGL: Or a man who is seventy-nine and likes to clean his house before visitors come. In the valley, both are possible.
-    나글: 아니면 일흔아홉에 손님 오기 전에 집 청소하는 걸 좋아하는 사람이거나요. 계곡에서는 둘 다 가능합니다.
+116. NAGL: Or he's seventy-nine and likes to clean his house before visitors come. In the valley, both are possible.
+    나글: 아니면 일흔아홉이라 손님 오기 전에 집 청소를 하고 싶은 거거나요. 계곡에서는 둘 다 가능합니다.
 
 117. DECLAN: Inspector, there's one line we haven't talked about. On Kai's copy, the name of the rescued student was blacked out.
     데클런: 경감님, 아직 얘기 안 한 줄이 하나 있어요. 카이가 보내 준 사본에선 구조된 학생 이름이 검게 가려져 있었어요.

@@ -236,8 +236,8 @@
 074. ROSE: Nothing new. My dad asked me to wait two weeks, off the record, and I haven't said yes.
     로즈: 새로운 건 없어. 아빠가 비공식으로 2주만 기다려 달라고 했고, 난 아직 그러겠다고 안 했어.
 
-075. MARCUS: Thank you for telling me that right away. That's exactly what you're supposed to do.
-    마커스: 바로 말해 줘서 고마워. 딱 그렇게 하는 게 맞아.
+075. MARCUS: Thank you for telling me that right away. That's what you're supposed to do.
+    마커스: 바로 말해 줘서 고마워. 그렇게 하는 게 맞아.
 
 076. DECLAN: She tells you everything? I'm her father, and she won't even tell me what she's majoring in.
     데클런: 이 애가 마커스한텐 다 말해요? 난 아빠인데도 전공이 뭔지도 안 알려 주던데.
@@ -395,7 +395,7 @@
 127. KATE: She said you told her editor you'd never ask any other reporter. She was proud of you for that, in a strange way.
     케이트: 당신이 편집장한테 다른 기자한텐 절대 안 물었을 거라고 했다며. 로즈가 그게 좀 이상하게 자랑스러웠대.
 
-128. DECLAN: That's a strange thing to be proud of. My father tried to bend the rules for me, but he admitted it very nicely.
+128. DECLAN: That's a strange thing to be proud of. "My father tried to bend the rules for me, but he admitted it very nicely."
     데클런: 자랑스러워하기엔 이상한 거지. 아빠가 나 때문에 규칙을 굽히려고 했는데, 아주 깔끔하게 인정했다, 이거잖아.
 
 129. KATE: Do you want to know what I thought when she told me? I wasn't surprised for one second.

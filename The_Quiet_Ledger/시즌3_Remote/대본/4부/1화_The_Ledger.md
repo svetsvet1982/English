@@ -143,8 +143,8 @@
 043. DECLAN: The one who orders. The customer who places the order isn't always the person who gets the new name.
     데클런: 주문하는 사람. 주문을 넣는 고객이 꼭 새 이름을 받는 사람은 아니라는 거죠.
 
-044. LENA: Exactly. On most rows the zakazchik column is empty, or it's the same as the payer, so most people here ordered for themselves.
-    레나: 바로 그거예요. 대부분 줄에선 자카즈칙 칸이 비어 있거나 지불인이랑 같아요. 그러니까 여기 있는 사람 대부분은 자기 걸 직접 주문한 거예요.
+044. LENA: Right. On most rows the zakazchik column is empty, or it's the same as the payer, so most people here ordered for themselves.
+    레나: 맞아요. 대부분 줄에선 자카즈칙 칸이 비어 있거나 지불인이랑 같아요. 그러니까 여기 있는 사람 대부분은 자기 걸 직접 주문한 거예요.
 
 045. OWEN: While you were reading, Declan drew a whole table. What is that green paper? I've never seen paper with that many lines.
     오언: 읽으시는 동안 데클런이 표를 통째로 그렸어요. 그 초록색 종이 뭐예요? 줄이 그렇게 많은 종이는 처음 봐요.
@@ -167,11 +167,11 @@
 051. LENA: Stop competing and listen. I'm not going to read you every stroka, Walsh, only the ones that smell wrong. The first year is mostly passports and driver's licenses, paid in cash or with somebody's initials.
     레나: 경쟁 그만하고 들어요. 스트로카를 전부 읽어 주진 않을 거예요, 월시. 냄새가 이상한 것만요. 첫해는 대부분 여권이랑 운전면허증이고, 현금이나 누군가의 이니셜로 냈어요.
 
-052. DECLAN: That's people leaving town in a hurry. I'll make my marks while you skim, and you stop me when something smells wrong.
-    데클런: 급하게 동네 뜨는 사람들이네요. 레나가 훑는 동안 난 표시할게요. 뭔가 냄새가 이상하면 멈춰 줘요.
+052. DECLAN: That's people leaving town in a hurry. I'll make my marks while you skim, and you stop me when something looks off.
+    데클런: 급하게 동네 뜨는 사람들이네요. 레나가 훑는 동안 난 표시할게요. 뭔가 이상해 보이면 멈춰 줘요.
 
-053. LENA: One thing you should write down already is that the price column in the first two years is in Deutsche marks.
-    레나: 벌써 적어 둬야 할 게 하나 있어요. 처음 2년 동안은 가격 칸이 독일 마르크예요.
+053. LENA: Write this down now: in the first two years, the price column is in Deutsche marks.
+    레나: 이건 지금 적어 둬요. 처음 2년 동안은 가격 칸이 독일 마르크예요.
 
 054. OWEN: Deutsche marks? I don't think I've ever held one in my life.
     오언: 독일 마르크요? 전 평생 한 번도 손에 쥐어 본 적 없을 거예요.
@@ -419,8 +419,8 @@
 135. LENA: Come back for what? You said people buy a name once and disappear.
     레나: 뭐 하러 다시 나와요? 사람들은 이름 한 번 사고 사라진다면서요.
 
-136. DECLAN: That's my point. Customers don't come back to a forger, the same way nobody goes back to the man who sold him a stolen bicycle.
-    데클런: 내 말이 그거예요. 손님은 위조범한테 다시 안 와요. 훔친 자전거 판 사람한테 아무도 다시 안 가는 것처럼.
+136. DECLAN: That's my point. Customers don't go back to a forger, any more than you'd go back to the man who sold you a stolen bicycle.
+    데클런: 내 말이 그거예요. 손님은 위조범한테 다시 안 가요. 훔친 자전거 판 사람한테 다시 안 가는 것처럼.
 
 137. LENA: Then why does somebody come back every January?
     레나: 그럼 왜 누가 매년 1월마다 다시 와요?

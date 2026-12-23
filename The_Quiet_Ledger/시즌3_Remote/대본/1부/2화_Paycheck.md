@@ -113,11 +113,11 @@
 033. TESS: She reads everything. I also got us a room on the fifth floor, Room 5C. It has no windows, three whiteboards, and the smell of last year's pizza.
     테스: 다 읽어. 5층에 방도 하나 잡았어. Room 5C. 창문 없고, 화이트보드 세 개 있고, 작년 피자 냄새가 나.
 
-034. DECLAN: No windows and old pizza, so you really know how to make a man feel welcome.
-    데클런: 창문 없고 묵은 피자라. 사람 환영하는 법을 제대로 아네.
+034. DECLAN: Old pizza and no windows. You really know how to make a man feel welcome.
+    데클런: 묵은 피자에 창문도 없고. 사람 환영하는 법을 제대로 아네.
 
-035. TESS: It's a task force room, and windows are for people who don't have secrets. Be nice to her, Declan, because she doesn't laugh at bad jokes, and be there at ten.
-    테스: 태스크포스 방이야. 창문은 비밀 없는 사람들이나 쓰는 거고. 그 사람한테 잘해, 데클런. 썰렁한 농담엔 안 웃는 사람이야. 10시에 거기 가 있고.
+035. TESS: It's a task force room, and windows are for people who don't have secrets. Be there at ten, and be nice to her, Declan, because she doesn't laugh at bad jokes.
+    테스: 태스크포스 방이야. 창문은 비밀 없는 사람들이나 쓰는 거고. 10시에 거기 가 있어. 그리고 그 사람한테 잘해, 데클런. 썰렁한 농담엔 안 웃는 사람이니까.
 
 036. LENA: You're standing in front of the only working outlet. Are you Mister Walsh?
     레나: 유일하게 되는 콘센트 앞에 서 계시네요. 월시 씨예요?
@@ -128,8 +128,8 @@
 038. LENA: Ukrainian. Kharkiv.
     레나: 우크라이나요. 하르키우.
 
-039. DECLAN: I'm sorry. That was stupid, and it's exactly the kind of mistake I hate when other people make it. My mother would have hit me with a wooden spoon for that one. Let me start again.
-    데클런: 미안해요. 멍청한 말이었어요. 남이 하면 내가 제일 싫어하는 바로 그런 실수고요. 우리 엄마였으면 나무 주걱으로 한 대 때렸을 거예요. 처음부터 다시 할게요.
+039. DECLAN: I'm sorry. That was stupid, the kind of mistake I hate when other people make it. My mother would have hit me with a wooden spoon for that one. Let me start again.
+    데클런: 미안해요. 멍청한 말이었어요. 남이 하면 내가 제일 싫어하는 그런 실수요. 우리 엄마였으면 나무 주걱으로 한 대 때렸을 거예요. 처음부터 다시 할게요.
 
 040. LENA: Start again, then. I'm Lena Sokol, counterintelligence, the Russia squad. I read Russian for a living, which is not the same thing as being Russian.
     레나: 그럼 다시 하세요. 레나 소콜, 방첩반, 러시아 담당이에요. 러시아어를 읽는 게 직업이지만, 그게 러시아 사람이라는 뜻은 아니에요.
@@ -164,11 +164,11 @@
 050. LENA: I printed them, because I don't trust screens with evidence.
     레나: 출력해 왔어요. 증거는 화면을 안 믿어요.
 
-051. DECLAN: A woman who prints things, so Tess knew exactly what she was doing.
-    데클런: 출력하는 사람이라. 테스가 뭘 하는지 정확히 알았네.
+051. DECLAN: Tess knew exactly what she was doing when she picked a woman who prints things.
+    데클런: 출력하는 사람을 고르다니, 테스가 뭘 하는지 제대로 알았네.
 
-052. LENA: Say it in numbers first, Mister Walsh. What exactly are you looking at, before I tell you what I'm reading?
-    레나: 먼저 숫자로 말해 보세요, 월시 씨. 내가 뭘 읽고 있는지 말하기 전에, 그쪽은 정확히 뭘 보고 있는지.
+052. LENA: Say it in numbers first, Mister Walsh. What are you looking at, before I tell you what I'm reading?
+    레나: 먼저 숫자로 말해 보세요, 월시 씨. 내가 뭘 읽고 있는지 말하기 전에, 그쪽은 뭘 보고 있는지.
 
 053. DECLAN: Eighty-three paychecks every other Friday, and not one dollar has ever bought a cup of coffee. That's my side of the paper.
     데클런: 격주 금요일마다 월급 여든세 개. 그런데 커피 한 잔 산 1달러도 없어요. 그게 내 쪽 종이예요.
@@ -311,8 +311,8 @@
 099. DECLAN: Watching it leave on purpose. It feels like holding the door open for a burglar because you want to see what kind of car he drives, and then waving at him.
     데클런: 일부러 나가게 두는 거요. 도둑이 무슨 차를 타는지 보려고 도둑한테 문을 잡아 주고, 손까지 흔들어 주는 기분이에요.
 
-100. LENA: That's exactly what we're doing. And something else comes on Monday, so it isn't all bad news.
-    레나: 정확히 그걸 하는 거예요. 그리고 월요일에 또 뭐가 오니까, 나쁜 소식만 있는 건 아니에요.
+100. LENA: That's what we're doing. And something else comes on Monday, so it isn't all bad news.
+    레나: 그걸 하는 거예요. 그리고 월요일에 또 뭐가 오니까, 나쁜 소식만 있는 건 아니에요.
 
 101. DECLAN: The account-opening files from the banks. The applications, the copies of the IDs, and the addresses.
     데클런: 은행들의 계좌 개설 서류요. 신청서, 신분증 사본, 그리고 주소.
@@ -398,8 +398,8 @@
 128. CASHIER: Do you want a receipt, sir, or just the bag?
     계산원: 영수증 드릴까요, 손님? 아니면 봉투만 드릴까요?
 
-129. DECLAN: I always want a receipt. Could I get a receipt, please? I'd like proof that this really happened, for my records.
-    데클런: 영수증은 늘 받아요. 영수증 좀 주시겠어요? 이 일이 진짜 있었다는 증거를 기록으로 남기고 싶어서요.
+129. DECLAN: I always want a receipt. I'd like proof that this really happened, for my records.
+    데클런: 영수증은 늘 받아요. 이 일이 진짜 있었다는 증거를 기록으로 남기고 싶어서요.
 
 130. LENA: You keep receipts for reading glasses?
     레나: 돋보기 영수증까지 챙겨요?

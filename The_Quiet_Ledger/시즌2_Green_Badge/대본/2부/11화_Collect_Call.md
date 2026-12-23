@@ -98,7 +98,7 @@
 028. DENISE: There's no secret to it. You sit down, you let them put the cuff on your arm and the belts around your chest, and you breathe like you're lying on a beach.
     데니스: 비결은 무슨. 앉아서, 팔에 혈압 띠 감게 하고 가슴에 벨트 두르게 하고, 해변에 누워 있는 것처럼 숨 쉬면 돼.
 
-029. DECLAN: Mine sounded like a goose chase. What did they ask you?
+029. DECLAN: I breathed like a man being chased by geese. What did they ask you?
     데클런: 난 거위한테 쫓기는 사람 같았어. 너한텐 뭘 물어봤어?
 
 030. DENISE: The same things they always ask. Have you had unauthorized contact with a foreign national, have you ever given classified information to someone without a clearance, and have you ever lied to protect yourself.
@@ -107,13 +107,13 @@
 031. DECLAN: That last one's a trick question. Everybody has lied to protect themselves, even if it was only about eating the last muffin.
     데클런: 마지막 건 함정 질문이야. 누구나 자기 지키려고 거짓말한 적 있지. 마지막 머핀 먹은 거 하나라도.
 
-032. DENISE: That's exactly why they ask it, hon. You say no, then you think about the muffin and your heart jumps, and that's how they learn what a small lie looks like on you.
+032. DENISE: That's why they ask it, hon. You say no, then you think about the muffin and your heart jumps, and that's how they learn what a small lie looks like on you.
     데니스: 그러니까 묻는 거야, 자기야. 아니라고 대답하고 나서 머핀 생각이 나면 심장이 뛰잖아. 그걸로 자기한테 작은 거짓말이 어떻게 찍히는지 배우는 거야.
 
 033. DECLAN: That's a control question, right? My examiner explained it very slowly.
     데클런: 그게 대조 질문이지? 내 검사관이 아주 천천히 설명해 주더라.
 
-034. DENISE: Exactly, a control question. They compare the big questions to the little ones, so after ten of these I just answer everything in the same voice, nice and flat.
+034. DENISE: That's right, a control question. They compare the big questions to the little ones, so after ten of these I just answer everything in the same voice, nice and flat.
     데니스: 맞아, 대조 질문. 큰 질문이랑 작은 질문을 비교하는 거지. 그래서 열 번쯤 하고 나니까 그냥 전부 같은 목소리로 대답해. 차분하고 밋밋하게.
 
 035. DECLAN: Then show me how you do it. Pretend I'm the examiner, and tell me how your whole morning went.
@@ -134,7 +134,7 @@
 040. DECLAN: I'm absolutely a pickle person. You're very good at reading people.
     데클런: 완전 피클파예요. 사람 보는 눈이 대단하시네요.
 
-041. WAITRESS: Twenty-two years of waiting tables, so everybody's an open book.
+041. WAITRESS: After twenty-two years of waiting tables, everybody's an open book.
     종업원: 22년째 서빙하다 보니 다들 펼쳐 놓은 책 같아요.
 
 042. DENISE: You see what I mean? She should work at Langley. Now tell me about Rose, because I want to hear all about the birthday.
@@ -152,8 +152,8 @@
 046. DENISE: She wants a children's hospital, and she says she'll go wherever they'll take her. I keep telling her to stay close, but you know how kids are.
     데니스: 어린이 병원에 가고 싶대. 받아 주는 데면 어디든 가겠다고 하고. 가까이 있으라고 계속 말하는데, 애들이 어떤지 알잖아.
 
-047. DECLAN: I know exactly how they are. Rose already has a list of colleges, and every single one is at least five hundred miles away from me.
-    데클런: 아주 잘 알지. 로즈는 벌써 대학 목록이 있는데, 하나같이 나한테서 최소 800킬로미터는 떨어져 있어.
+047. DECLAN: I know how they are. Rose already has a list of colleges, and every single one is at least five hundred miles away from me.
+    데클런: 알지. 로즈는 벌써 대학 목록이 있는데, 하나같이 나한테서 최소 800킬로미터는 떨어져 있어.
 
 048. DENISE: And the Auditors start practice next month, so I need you healthy, because we still don't have a first baseman who's afraid of the ball.
     데니스: 그리고 '디 오디터스'가 다음 달에 연습 시작하니까 몸 챙겨. 공 무서워하는 1루수가 아직 없거든.
@@ -251,7 +251,7 @@
 079. FRANKIE: You erased something? You keep receipts for chewing gum.
     프랭키: 네가 뭘 지웠다고? 껌 영수증도 모아 두는 놈이.
 
-080. DECLAN: Since it was unfair. She's been the kindest person in that building for twenty years, and I'm sitting at home looking at everybody like they're on a list.
+080. DECLAN: Because it was unfair. She's been the kindest person in that building for twenty years, and I'm sitting at home looking at everybody like they're on a list.
     데클런: 불공평한 거였으니까. 20년 동안 그 건물에서 제일 다정한 사람이었는데, 난 집에 앉아서 다들 무슨 명단에 오른 사람처럼 보고 있어.
 
 081. FRANKIE: Welcome to being a cop, smart one. Everybody's on a list, and the trick is not to fall in love with the list.
@@ -260,8 +260,8 @@
 082. DECLAN: That's wise for a guy in socks and sandals, and you're right.
     데클런: 샌들에 양말 신는 사람치곤 현명하네. 형 말이 맞아.
 
-083. FRANKIE: Then stop thinking and go to bed. You sound like you haven't slept since February.
-    프랭키: 그럼 생각 그만하고 자. 2월 이후로 한숨도 못 잔 목소리야.
+083. FRANKIE: Then stop thinking and go to bed. You sound like you've been running on coffee and worry since February.
+    프랭키: 그럼 생각 그만하고 자. 2월부터 커피랑 걱정으로만 버틴 목소리야.
 
 084. DECLAN: Hold on, another call's coming in from a Virginia number.
     데클런: 잠깐, 버지니아 번호로 다른 전화 들어온다.
@@ -353,8 +353,8 @@
 113. TESS: You talked to Howard Pruitt without Marcus Lee? Declan, you're suspended, you're under investigation, and you just took a phone call from the man they think you work for.
     테스: 마커스 리 없이 하워드 프루잇이랑 얘기했다고? 데클런, 당신 정직 중이고 수사받는 중이야. 그런데 다들 당신이 그 밑에서 일했다고 생각하는 그 사람 전화를 받았다고?
 
-114. DECLAN: I know exactly how it looks. That's why you're hearing it from me at ten o'clock, and not from a jail recording on Wednesday.
-    데클런: 어떻게 보이는지 정확히 알아. 그러니까 수요일에 구치소 녹음으로 듣기 전에 지금 10시에 내 입으로 듣는 거잖아.
+114. DECLAN: I know how it looks. That's why you're hearing it from me at ten o'clock, and not from a jail recording on Wednesday.
+    데클런: 어떻게 보이는지 알아. 그러니까 수요일에 구치소 녹음으로 듣기 전에 지금 10시에 내 입으로 듣는 거잖아.
 
 115. TESS: Okay, then. Walk me through it, word by word, and don't make it funnier than it was.
     테스: 알았어. 한 마디 한 마디 차근차근 설명해 봐. 실제보다 웃기게 만들지 말고.

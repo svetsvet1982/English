@@ -347,7 +347,7 @@
 111. TESS: What would happen if we told them? If Kyle found out that Simone's money and his money came from the same place?
     테스: 우리가 말해 주면 어떻게 될까? 카일이 시몬 돈이랑 자기 돈이 같은 데서 나왔다는 걸 알게 되면?
 
-112. LENA: He would make a video about it, and so would she, and each of them would say the other side was behind it.
+112. LENA: He would make a video about it, and so would she. Then each of them would say the other side was behind it.
     레나: 카일은 그걸로 영상을 만들고, 시몬도 그럴 거예요. 그리고 둘 다 상대편이 배후라고 하겠죠.
 
 113. DECLAN: Then the customer gets one more great week of fighting, for free. We keep quiet, Tess. Not forever, just until we know whose wallet it is.
@@ -398,7 +398,7 @@
 128. LENA: And Simone was talking about that website before she ever owned a ring light.
     레나: 그리고 시몬은 링 조명 하나 없을 때부터 그 웹사이트 얘기를 했고요.
 
-129. NINA: You're exactly right, Lena. They're not lying. They're just being paid to say what they already believe.
+129. NINA: That's it, Lena. They're not lying. They're just being paid to say what they already believe.
     니나: 바로 그거예요, 레나. 그 사람들은 거짓말하는 게 아니에요. 원래 믿던 걸 말하는 데 돈을 받고 있을 뿐이에요.
 
 130. DECLAN: That's the part that bothers me most. It's much easier to catch a liar than to catch somebody telling the truth for money.

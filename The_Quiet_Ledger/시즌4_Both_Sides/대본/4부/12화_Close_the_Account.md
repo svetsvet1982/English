@@ -28,13 +28,13 @@
 005. LENA: You've been sharpening that pencil since seven, Declan.
     레나: 7시부터 그 연필을 깎고 있어요, 데클런.
 
-006. DECLAN: Then I'll keep the eraser. I've used it most this fall anyway.
-    데클런: 그럼 지우개를 갖죠. 어차피 이번 가을엔 그걸 제일 많이 썼어요.
+006. DECLAN: I'm saving the eraser. I've used it more than the point this fall.
+    데클런: 지우개는 아껴 둘 거예요. 이번 가을엔 연필심보다 그걸 더 많이 썼거든요.
 
 007. OWEN: Lena, what's today's word? You always have one before something big.
     오언: 레나, 오늘의 단어는 뭐예요? 큰일 앞에선 늘 하나 있잖아요.
 
-008. LENA: Not tonight, Owen, because I don't have a word today, and I didn't want to pick one just to pick one.
+008. LENA: Not tonight, Owen. I don't have a word today, and I didn't want to pick one just to pick one.
     레나: 오늘 밤은 없어요, 오언. 오늘은 단어가 없어요. 그냥 고르려고 아무거나 고르고 싶지 않았어요.
 
 009. OWEN: That's the first day without one since spring.
@@ -127,7 +127,7 @@
 038. PRESIDENT: But a lie doesn't need to be true to do damage. On Wednesday night, people who believed that file went into the streets, on both sides, and a few people went there to make sure it turned violent.
     대통령(TV): 하지만 거짓말은 사실이 아니어도 해를 끼칠 수 있습니다. 수요일 밤, 그 파일을 믿은 분들이 양쪽 모두 거리로 나왔고, 몇몇 사람들은 그것이 폭력으로 번지게 하려고 그곳에 갔습니다.
 
-039. OWEN: That's the same boots again. He doesn't say it, but that's what he means.
+039. OWEN: Those are the same boots again. He doesn't say it, but that's what he means.
     오언: 또 그 부츠들이에요. 말은 안 하지만 그 뜻이에요.
 
 040. PRESIDENT: Our police officers held the line in city after city. Today I spoke with mayors who told me their officers haven't slept since Tuesday, and some of those mayors asked me for help.
@@ -208,7 +208,7 @@
 065. ANCHOR: Others are asking what the words mean. Who decides when unrest has spread too far, and how long is "temporary"? Neither answer was in the speech tonight.
     앵커(TV): 단어의 뜻을 묻는 사람들도 있습니다. 소요가 너무 번졌다는 건 누가 정하는가, 그리고 '한시적'은 얼마 동안인가. 오늘 밤 연설에는 두 질문 모두 답이 없었습니다.
 
-066. LENA: That's exactly what I said. Nobody wrote down how long.
+066. LENA: That's what I said. Nobody wrote down how long.
     레나: 제가 한 말 그대로예요. 얼마 동안인지 아무도 안 적었어요.
 
 067. ANCHOR: We're joined now by Representative Haley Okonkwo, a member of the House Judiciary Committee, who supported the verification act in June.
@@ -247,8 +247,8 @@
 078. LENA: My mother says rules for emergencies are like bandages. You need them fast, and you need to know when to take them off.
     레나: 우리 엄마가 그러는데, 비상시 규칙은 붕대 같대요. 빨리 필요하고, 언제 떼야 하는지도 알아야 한대요.
 
-079. TESS: You're both right, and that's exactly what Okonkwo will be living with all next week.
-    테스: 둘 다 맞아. 그리고 그게 바로 오콩코 의원이 다음 주 내내 안고 살 문제야.
+079. TESS: You're both right, and that's what Okonkwo will be living with all next week.
+    테스: 둘 다 맞아. 그리고 그게 오콩코 의원이 다음 주 내내 안고 살 문제야.
 
 080. OWEN: Should I start a folder for it? Two tabs inside, one for each power.
     오언: 폴더 하나 만들까요? 안에 탭 두 개, 권한마다 하나씩요.
@@ -286,11 +286,11 @@
 091. FRANKIE: You sound strange, Declan. Are you okay down there?
     프랭키: 너 목소리가 이상하다, 데클런. 거기서 괜찮냐?
 
-092. DECLAN: It's been a long week, Frankie, so go home.
-    데클런: 긴 한 주였어, 형. 그러니까 집에 가.
+092. DECLAN: It's been a long week, Frankie. Go home and get some sleep.
+    데클런: 긴 한 주였어, 형. 집에 가서 좀 자.
 
-093. FRANKIE: You too, genius, so go to bed for once.
-    프랭키: 너도, 천재야. 한 번이라도 좀 자라.
+093. FRANKIE: You too, genius. Go to bed for once, will you?
+    프랭키: 너도, 천재야. 한 번이라도 좀 자라, 응?
 
 094. LENA: You haven't made a joke since he said good evening, Declan. Even your brother heard it from Boston.
     레나: 그 사람이 '안녕하십니까' 한 뒤로 농담을 한 번도 안 했어요, 데클런. 보스턴에서 형님도 그걸 들었잖아요.

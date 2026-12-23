@@ -158,7 +158,7 @@
 048. GEN: Result first, and then how we got there: the remains are consistent with being the son of Joan Lane.
     젠: 결과부터 말하고 어떻게 거기 갔는지 설명할게요. 유해는 조앤 레인의 아들인 것과 일치해요.
 
-049. LENA: Say that again, please. I want to write it exactly the way you said it.
+049. LENA: Say that again, please. I want to write it down word for word.
     레나: 다시 한 번 말해 주세요. 말씀하신 그대로 적고 싶어요.
 
 050. GEN: The remains are consistent with being the son of Joan Lane. And they're consistent with being a maternal relative of Gary Voss.
@@ -362,7 +362,7 @@
 116. ALOIS: The pencil was in his left hand. I would like his mother to know that he was holding it tight.
     알로이스: 연필은 왼손에 있었어요. 그 아이가 그걸 꼭 쥐고 있었다는 걸 어머니가 아셨으면 해요.
 
-117. LENA: I'll tell her, Herr Hechenberger. I'll tell her those words exactly.
+117. LENA: I'll tell her, Herr Hechenberger. I'll use your words, just as you said them.
     레나: 전해 드릴게요, 헤헨베르거 씨. 그 말 그대로요.
 
 118. OWEN: Declan, you've been quiet for a while. You haven't made a single joke since the second test.

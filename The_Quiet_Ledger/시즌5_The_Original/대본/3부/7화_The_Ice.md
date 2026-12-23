@@ -29,7 +29,7 @@
 005. RESI: Here's your coffee, Mister Walsh. It's strong, because up here the water boils too early and the coffee has to work harder.
     레지: 커피 여기요, 월시 씨. 진해요. 여기선 물이 너무 일찍 끓어서 커피가 더 열심히 일해야 하거든요.
 
-006. DECLAN: Thank you, Resi, because that's the first thing in a week I've understood completely.
+006. DECLAN: Thank you, Resi. That's the first thing in a week I've understood completely.
     데클런: 고마워요, 레지. 일주일 만에 처음으로 완전히 이해한 말이에요.
 
 007. LENA: Declan, you didn't sleep at all, did you? Your floor creaked every twenty minutes.
@@ -95,7 +95,7 @@
 027. LENA: Please call me Lena today, Brigitte. I'm not here as anybody's agent.
     레나: 오늘은 레나라고 불러 줘요, 브리기테. 누구의 요원으로 온 게 아니에요.
 
-028. NAGL: Then it's Lena today. But I'll say it exactly as I'd say it to an agent, because the rules are the same for everybody on my mountain.
+028. NAGL: Then it's Lena today. But I'll say it the way I'd say it to an agent, because the rules are the same for everybody on my mountain.
     나글: 그럼 오늘은 레나. 하지만 요원한테 하듯이 똑같이 말할게요. 내 산에서는 누구에게나 규칙이 같으니까요.
 
 029. DECLAN: My pencil's ready, facts on the left.
@@ -284,8 +284,8 @@
 090. DECLAN: I remember it well. I wrote it on the left side, because she said it like a fact.
     데클런: 잘 기억해요. 왼쪽에 적었어요. 사실처럼 말했으니까요.
 
-091. LENA: She said "when." Everybody else in that room would have said "if," and she said "when," and then she asked Lorna for a cookie.
-    레나: "찾을 때"라고 했어요. 그 방의 다른 사람이었으면 다 "찾으면"이라고 했을 텐데, 조앤은 "찾을 때"라고 하고는 로나한테 쿠키를 달라고 했죠.
+091. LENA: She said "when." Anybody else in that room would have said "if." Then she asked Lorna for a cookie, as if nothing had happened.
+    레나: "찾을 때"라고 했어요. 그 방의 다른 사람이었으면 다 "찾으면"이라고 했을 거예요. 그러고는 아무 일 없다는 듯 로나한테 쿠키를 달라고 했죠.
 
 092. DECLAN: She's been saying "when" for thirty-four years. Nobody else was writing it down.
     데클런: 34년 동안 "찾을 때"라고 말해 왔어요. 다른 누구도 그걸 안 적었을 뿐이에요.

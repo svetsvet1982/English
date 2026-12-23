@@ -62,7 +62,7 @@
 016. OKONKWO: Good morning, and thank you both for coming up here instead of asking me to come to you.
     오콩코: 좋은 아침입니다. 저한테 오라고 하지 않고 두 분이 올라와 주셔서 고맙습니다.
 
-017. TESS: You asked us on the telephone last night, ma'am, and you said eight words, and one of them was "paper."
+017. TESS: You called us last night, ma'am. You said eight words, and one of them was "paper."
     테스: 어젯밤에 전화로 부르셨잖아요. 여덟 단어 말씀하셨고, 그중 하나가 '종이'였어요.
 
 018. OKONKWO: I said, "Come up tomorrow at ten, we have paper," and I enjoyed saying it more than I should have.
@@ -116,8 +116,8 @@
 034. DECLAN: He's carrying it in by hand? Nobody carries paper anymore.
     데클런: 손으로 직접 들고 온다고요? 요즘 아무도 종이를 안 들고 다니죠.
 
-035. OKONKWO: That's him in the doorway now, and he's exactly on time.
-    오콩코: 지금 문간에 계신 분이에요. 정확히 제시간이네요.
+035. OKONKWO: That's him in the doorway now, and he's right on time.
+    오콩코: 지금 문간에 계신 분이에요. 딱 제시간이네요.
 
 036. OFFICIAL: Good morning. I have a sealed envelope for the committee, and I'd like to hand it over in front of a witness.
     공무원: 좋은 아침입니다. 위원회에 드릴 봉인 봉투가 있고, 증인 앞에서 건네고 싶습니다.
@@ -131,8 +131,8 @@
 039. OKONKWO: Sir, this committee has received a great many documents with nobody's name on them.
     오콩코: 선생님, 이 위원회는 아무 이름도 없는 문서를 아주 많이 받았습니다.
 
-040. OFFICIAL: Thirty-one years, and the only thing I own there is my signature.
-    공무원: 31년 일했습니다. 그 건물에서 제 것이라곤 제 서명뿐입니다.
+040. OFFICIAL: I've been at the Department thirty-one years, ma'am, and the only thing I own there is my signature.
+    공무원: 국무부에서 31년 일했습니다, 의원님. 그 건물에서 제 것이라곤 제 서명뿐입니다.
 
 041. TESS: Did you tell your supervisor you were coming?
     테스: 상관에게 오신다고 말씀하셨나요?
@@ -164,8 +164,8 @@
 050. OFFICIAL: You may ask, and I may not answer, which is how I've survived thirty-one years.
     공무원: 물어보십시오. 답하지 않을 수도 있고요. 그렇게 31년을 버텼습니다.
 
-051. DECLAN: Are you all right? You look like a man who hasn't slept.
-    데클런: 괜찮으세요? 잠을 못 주무신 분 같아 보여서요.
+051. DECLAN: Are you all right? You look like you were up most of the night.
+    데클런: 괜찮으세요? 밤을 거의 새우신 것 같아서요.
 
 052. OFFICIAL: I slept badly and I came anyway, and I'd rather not be thanked for doing my job.
     공무원: 잠은 설쳤고 그래도 왔습니다. 제 일을 한 걸로 고맙다는 말은 듣고 싶지 않습니다.
@@ -173,7 +173,7 @@
 053. OKONKWO: Then I won't thank you, sir. I'll do something more useful and put your letter in the permanent record.
     오콩코: 그럼 감사 인사는 않겠습니다. 더 쓸모 있는 걸 하죠. 선생님의 서한을 영구 기록에 넣겠습니다.
 
-054. OFFICIAL: That's all I wanted. Miss Reed, the seal is intact, and I'd like you to say so out loud before you open it, and I'd like that sentence in the record too.
+054. OFFICIAL: That's all I wanted. Miss Reed, the seal is intact. Please say so out loud before you open it, and put that sentence in the record too.
     공무원: 그거면 됩니다. 리드 씨, 봉인은 그대로입니다. 열기 전에 그렇다고 소리 내어 말씀해 주시고, 그 문장도 기록에 남겨 주세요.
 
 055. REED: The seal is intact, the envelope is undamaged, and I'm opening it at ten twenty-eight in the morning.
@@ -206,7 +206,7 @@
 064. DECLAN: So somebody didn't black out the bottom of my colleague's copy to protect a library. They blacked out a word in the middle of a sentence.
     데클런: 그러니까 누가 기록관을 지키려고 제 동료 사본의 아래쪽을 가린 게 아니네요. 문장 한가운데 단어를 가린 거예요.
 
-065. TESS: I want to be careful here, because a clerk can cut a copy badly and it means nothing at all, and I have watched a whole theory die because a copier cut off a margin.
+065. TESS: I want to be careful here, because a clerk can cut a copy badly and it means nothing at all. I've watched a whole theory die because a copier cut off a margin.
     테스: 여기선 조심하고 싶어요. 직원이 사본을 잘못 자를 수도 있고 그럼 아무 의미도 없으니까요. 복사기가 여백을 잘라 먹어서 이론 하나가 통째로 죽는 것도 봤고요.
 
 066. OKONKWO: Agreed, and that's why we're going to read the boring part next instead of talking about the interesting part.
@@ -263,8 +263,8 @@
 083. REED: It's in the safe in this room, ma'am, in the February folder, and I can have it on the table in ninety seconds.
     리드: 이 방 금고에 있습니다. 2월 폴더에요. 90초면 탁자에 올려 둘 수 있습니다.
 
-084. OKONKWO: Put it on the table, and put it next to the cable, and let four people look at both at the same time, and nobody says a word until Miss Reed has described both of them.
-    오콩코: 탁자에 올리세요. 전문 옆에 나란히요. 네 사람이 동시에 둘 다 보되, 리드 씨가 두 문서를 다 설명하기 전엔 아무도 말하지 않기로 하죠.
+084. OKONKWO: Put it on the table next to the cable, and let all four of us look at both at once. Nobody says a word until Miss Reed has described both of them.
+    오콩코: 탁자에 올리세요. 전문 옆에 나란히요. 우리 넷이 동시에 둘 다 봅시다. 리드 씨가 두 문서를 다 설명하기 전엔 아무도 말하지 않기로 하죠.
 
 085. DECLAN: This is the part of my job I actually love, and it looks like absolutely nothing from the outside.
     데클런: 이게 제 일에서 진짜 좋아하는 부분이에요. 밖에서 보면 아무것도 아닌 것처럼 보이지만요.
@@ -311,7 +311,7 @@
 099. TESS: Say what it isn't, too, because that's the part a judge asks about first.
     테스: 뭐가 아닌지도 말해. 판사가 제일 먼저 묻는 게 그거니까.
 
-100. DECLAN: It isn't a motive. A routing code tells you the route, not the reason, and a route can be routine, which is exactly the word my colleague was given twice.
+100. DECLAN: It isn't a motive. A routing code tells you the route, not the reason, and a route can be routine, which is the very word my colleague was given twice.
     데클런: 동기는 아니에요. 경로 코드는 경로를 말해 줄 뿐 이유를 말해 주진 않아요. 경로는 일상 업무일 수도 있고요. 제 동료가 두 번이나 들은 단어가 바로 그거죠.
 
 101. OKONKWO: That is the most useful thing anyone has said to me this month, and I've been in nineteen hearings.
@@ -326,7 +326,7 @@
 104. DECLAN: And if he says no?
     데클런: 거절하면요?
 
-105. OKONKWO: Then I sign a subpoena, and I'd rather do it after a refusal than before one, because the refusal is part of the record too, and I would like that refusal in writing on his own letterhead.
+105. OKONKWO: Then I sign a subpoena. I'd rather do it after a refusal than before one, because a refusal is part of the record too, and I'd like it in writing on his own letterhead.
     오콩코: 그럼 소환장에 서명합니다. 거절 전보다 거절 뒤에 하고 싶어요. 그 거절도 기록의 일부니까요. 그리고 그 거절을 그 사람 서식지에 서면으로 받고 싶고요.
 
 106. TESS: Will you get a signature from the other side of the room for the letter?
@@ -365,7 +365,7 @@
 117. TESS: Thank you for saying that out loud, ma'am, because people in my building are afraid this week.
     테스: 그렇게 말씀해 주셔서 감사해요. 이번 주에 저희 건물 사람들은 겁먹어 있거든요.
 
-118. OKONKWO: They should be careful, and they should not be afraid, and I know perfectly well how easy that is to say from this chair. They have a review and a mortgage, and I have a committee and a letterhead.
+118. OKONKWO: They should be careful, but they shouldn't be afraid. I know perfectly well how easy that is to say from this chair. They have a review and a mortgage, and I have a committee and a letterhead.
     오콩코: 조심해야지 겁먹을 필요는 없습니다. 이 의자에 앉아서 그런 말 하기가 얼마나 쉬운지도 잘 압니다. 그분들에겐 검토와 주택 대출이 있고, 저한테는 위원회와 서식지가 있으니까요.
 
 119. DECLAN: Miss Reed, may I have my phone and my notebook back?
@@ -395,7 +395,7 @@
 127. LENA: Then what was hidden in August was not a library.
     레나: 그럼 8월에 가려졌던 건 기록관이 아니었네요.
 
-128. DECLAN: That's it exactly, and I'd like you to say the Russian word now, because I've been saving the question all day.
+128. DECLAN: That's exactly it, and now I'd like the Russian word, because I've been saving the question all day.
     데클런: 바로 그거예요. 이제 러시아어 단어를 말해 줘요. 하루 종일 질문을 아껴 뒀어요.
 
 129. LENA: Telegramma. It means a telegram, the old kind, and my grandmother used it for any message that arrived with bad manners.

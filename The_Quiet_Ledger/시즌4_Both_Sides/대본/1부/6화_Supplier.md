@@ -122,7 +122,7 @@
 036. LENA: You look thinner, Mister Sutter. Are they feeding you?
     레나: 야위셨네요, 서터 씨. 밥은 줘요?
 
-037. SUTTER: They feed us at four thirty in the afternoon, which is dinner in here. I've become a man who eats supper at the same hour as my grandmother did.
+037. SUTTER: They feed us at four thirty in the afternoon, which is dinner in here. I've become a man who eats supper at the same hour my grandmother did.
     서터: 오후 4시 반에 줍니다. 여기선 그게 저녁이에요. 저는 할머니가 저녁 드시던 시간에 저녁을 먹는 사람이 됐습니다.
 
 038. ABERNATHY: For the record, this is an informal conversation. My client will not discuss the charges, his case, or anything about Sentinel Ridge.

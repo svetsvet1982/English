@@ -41,7 +41,7 @@
 009. MRS. HADDAD: That was the year she worked through the holiday and lied to me about it, and I remember, because a mother remembers every lie.
     하다드 부인: 명절에도 일하고 나한테 거짓말한 그해였죠. 기억나요. 엄마는 거짓말을 하나도 안 잊거든요.
 
-010. SAMIRA: Mama, please, he's not here to be interrogated, because that's my job. Declan, I'm on the back deck, so come out before she feeds you to death.
+010. SAMIRA: Mama, please, he's not here to be interrogated. That's my job. Declan, I'm on the back deck, so come out before she feeds you to death.
     사미라: 엄마, 제발. 심문받으러 온 사람 아니야. 그건 내 일이고. 선배, 저 뒷마당 데크에 있으니까 엄마가 먹이다 죽이기 전에 나와요.
 
 011. MRS. HADDAD: Go, and I'll bring the plate. Don't let her stand up, because the therapist said twenty minutes a day, and she does two hours.
@@ -62,8 +62,8 @@
 016. DECLAN: I'll just be my normal self, then. Nobody ever laughs at that.
     데클런: 그럼 그냥 평소대로 할게. 그건 아무도 안 웃거든.
 
-017. SAMIRA: Ow, see, that's exactly what I meant, so don't do that.
-    사미라: 아야, 봐요, 그게 바로 내 말이에요. 그러지 말라고요.
+017. SAMIRA: Ow, see, that's what I meant. Don't do that.
+    사미라: 아야, 봐요, 그 말이에요. 그러지 말라고요.
 
 018. DECLAN: Sorry about that. Does your mother really not know anything about the crash?
     데클런: 미안. 어머님은 사고에 대해 정말 아무것도 몰라?
@@ -80,7 +80,7 @@
 022. DECLAN: No, they don't, and nobody who follows you that far is drunk.
     데클런: 그래, 안 그러지. 그렇게 멀리 따라오는 사람이 취했을 리 없어.
 
-023. SAMIRA: Tell me about Langley, because Tess texted me one word, "Carpet," and I have no idea what that means.
+023. SAMIRA: Tell me about Langley. Tess texted me one word, "Carpet," and I have no idea what that means.
     사미라: 랭글리 얘기 해 줘요. 테스가 "카펫" 한 단어만 보냈는데, 무슨 뜻인지 전혀 모르겠어요.
 
 024. DECLAN: Howard's TALLOW memo has a registry number, line 1207 from December 2016. Calloway pulled the logbook herself, and line 1207 is a request to replace the carpet on the fourth floor.
@@ -95,11 +95,11 @@
 027. SAMIRA: So the Deputy Director knows the memo is fake.
     사미라: 그럼 부국장은 메모가 가짜인 걸 아는 거네요.
 
-028. DECLAN: She knows, and she called the Inspector General, which was about you, actually.
-    데클런: 알아. 그리고 감찰관실에 연락했어. 사실은 너 때문에.
+028. DECLAN: She knows. She also called the Inspector General, and that part was about you, actually.
+    데클런: 알아. 그리고 감찰관실에도 연락했어. 그건 사실 너 때문이야.
 
-029. SAMIRA: She can't know about me, because I never said my name.
-    사미라: 그 사람이 저를 알 리가 없어요. 제 이름 말한 적 없는데.
+029. SAMIRA: She can't know about me, because you never said my name.
+    사미라: 그 사람이 저를 알 리가 없어요. 선배가 제 이름 말한 적 없잖아요.
 
 030. DECLAN: She knows somebody inside opened the HERON index, because she's not stupid. She said the IG will protect that person, but only if that person talks to them directly.
     데클런: 내부의 누군가가 헤론 색인을 열었다는 건 알아. 바보가 아니거든. 감찰관실이 그 사람을 보호할 거래. 단, 그 사람이 직접 말할 때만.
@@ -107,8 +107,8 @@
 031. SAMIRA: They already called me yesterday morning, before I even texted you.
     사미라: 벌써 전화 왔어요. 어제 아침에, 제가 선배한테 문자하기도 전에.
 
-032. DECLAN: Who called you, and what exactly did they want?
-    데클런: 누가 전화했는데? 정확히 뭘 원했어?
+032. DECLAN: Who called you, and what did they want?
+    데클런: 누가 전화했는데? 뭘 원했어?
 
 033. SAMIRA: It was an investigator from the Office of Inspector General, a very polite woman named Okafor. She left a number and told me to call her whenever I was ready.
     사미라: 감찰관실 조사관이요. 오카포라는 아주 정중한 여자였어요. 번호를 남기고, 준비되면 언제든 전화하라고 하더라고요.
@@ -158,8 +158,8 @@
 048. DECLAN: The IG investigates fraud, abuse, and crimes inside the agency, and it reports to Congress too. That's the whole point, because nobody inside can make the report disappear.
     데클런: 감찰관은 기관 안의 사기, 직권 남용, 범죄를 조사하고, 의회에도 보고해. 그게 핵심이야. 내부의 누구도 그 보고서를 없앨 수 없거든.
 
-049. SAMIRA: And where exactly would all of that leave me?
-    사미라: 그럼 저는 정확히 어떻게 되는 거예요?
+049. SAMIRA: And where would all of that leave me?
+    사미라: 그럼 저는 어떻게 되는 거예요?
 
 050. DECLAN: You'd be a whistleblower, which means someone on the inside who reports wrongdoing through the proper channel. The law says they can't punish you for it, so no firing, no losing your clearance, and no sudden transfer to Nebraska.
     데클런: 넌 내부 고발자가 되는 거지. 내부에서 정식 경로로 비리를 보고하는 사람. 법적으로는 그걸 이유로 처벌 못 해. 해고도, 보안 인가 박탈도, 갑자기 네브래스카로 발령 내는 것도 안 돼.
@@ -221,7 +221,7 @@
 069. SAMIRA: And everyone clapped, all twenty-two people in that room. I counted them later from the attendance sheet, because that's how I am now.
     사미라: 그리고 다들 박수 쳤죠. 그 방에 스물두 명 전부. 나중에 출석부 보고 세어 봤어요. 제가 요즘 이래요.
 
-070. DECLAN: That's how you always were, because you counted the sandwiches at Gravelly Point.
+070. DECLAN: That's how you always were. You counted the sandwiches at Gravelly Point.
     데클런: 넌 원래 그랬어. 그레이블리 포인트에서 샌드위치 개수도 셌잖아.
 
 071. SAMIRA: Of those twenty-two people, eleven have left since then, through buyouts and early retirement, and one went to a bank in Charlotte for twice the money.
@@ -230,10 +230,10 @@
 072. DECLAN: Half.
     데클런: 절반이네.
 
-073. SAMIRA: Yes, half, and the ones who stayed are so tired, Declan. Nobody checks anybody's logs, and nobody asks why a dead file has three years of notes, so that's how he did it.
+073. SAMIRA: Yes, half, and the ones who stayed are so tired, Declan. Nobody checks anybody's logs, and nobody asks why a dead file has three years of notes. That's how he did it.
     사미라: 네, 절반이요. 남은 사람들은 너무 지쳤어요, 선배. 아무도 남의 로그를 안 보고, 끝난 파일에 왜 3년치 기록이 있냐고 아무도 안 물어요. 그 사람은 그렇게 해낸 거예요.
 
-074. DECLAN: It wasn't just that, because he was also very good at it.
+074. DECLAN: It wasn't just that. He was also very good at it.
     데클런: 그것만은 아니야. 그 사람이 워낙 잘하기도 했고.
 
 075. SAMIRA: He was the best, and that's the worst part. I learned everything from him, how to read a cable, how to brief a senator, and how to keep my face still.
@@ -278,7 +278,7 @@
 088. DECLAN: Okafor?
     데클런: 오카포?
 
-089. SAMIRA: Yes, I'm calling Okafor, because half my floor took the buyout. Somebody has to stay and tell the truth.
+089. SAMIRA: Yes, Okafor. Half my floor took the buyout. Somebody has to stay and tell the truth.
     사미라: 네, 오카포요. 우리 층 절반이 바이아웃 받고 나갔으니까요. 누군가는 남아서 진실을 말해야 해요.
 
 090. DECLAN: Are you sure about this? Take the weekend and sleep on it first.
@@ -362,7 +362,7 @@
 116. DECLAN: I noticed it at the cabin, in the fly book, where it was quarter, half, and three-quarters, page after page. I told Tess nobody's fish are that tidy.
     데클런: 오두막에서 플라이 북 보고 눈치챘어. 4분의 1, 2분의 1, 4분의 3, 페이지마다. 테스한테 누구 물고기도 그렇게 깔끔하진 않다고 했지.
 
-117. SAMIRA: And what did you decide it meant, Mr. Accountant?
+117. SAMIRA: And what did you decide it meant, Mister Accountant?
     사미라: 그래서 무슨 뜻이라고 결론 냈어요, 회계사님?
 
 118. DECLAN: I decided it was vanity, an old man who likes to be precise. I was reading it like a diary and looking for names, places, and meetings.
@@ -413,8 +413,8 @@
 133. DECLAN: I will, ma'am, and thank you. Tess, it's me, so clear your weekend, call Nina, and bring every wire we have.
     데클런: 그럴게요, 어머님. 감사합니다. 테스, 나야. 주말 비우고, 니나한테 전화하고, 우리가 가진 송금 기록 전부 가져와.
 
-134. TESS: Every wire, including Kestrel, Blue Ridge, Gloria's SAR, and the stutter dates? What exactly are we doing?
-    테스: 전부? 케스트럴, 블루리지, 글로리아 SAR, 말더듬이 날짜까지? 정확히 뭐 하려고?
+134. TESS: Every wire, including Kestrel, Blue Ridge, Gloria's SAR, and the stutter dates? What are we actually doing?
+    테스: 전부? 케스트럴, 블루리지, 글로리아 SAR, 말더듬이 날짜까지? 대체 뭐 하려고?
 
 135. DECLAN: We're measuring fish. Fourteen and a quarter, Tess. I don't think that's a trout. I think it's a wire.
     데클런: 물고기 재려고. 14와 4분의 1, 테스. 그거 송어가 아닌 것 같아. 송금 같아.

@@ -17,8 +17,8 @@
 001. OWEN: You've been staring at the same page for twenty minutes, Declan, and your pencil hasn't moved once.
     오언: 같은 페이지를 20분째 보고 계세요, 데클런. 연필이 한 번도 안 움직였어요.
 
-002. DECLAN: My body landed at Dulles last night, kid, but my brain is still somewhere over the Pacific, looking for its luggage, and nobody at the airport can help it.
-    데클런: 몸은 어젯밤 덜레스에 내렸어. 근데 머리는 아직 태평양 어디 위에서 자기 짐을 찾고 있어. 공항에선 아무도 못 도와주고.
+002. DECLAN: My body landed at Dulles last night, kid, but my brain is still somewhere over the Pacific, looking for its luggage.
+    데클런: 몸은 어젯밤 덜레스에 내렸어. 근데 머리는 아직 태평양 어디 위에서 자기 짐을 찾고 있어.
 
 003. LENA: In Seoul it's almost five tomorrow morning. Your brain is still on Park's schedule, and Park never sleeps.
     레나: 서울은 내일 새벽 5시가 다 됐어요. 머리가 아직 박 경정 일정표대로예요. 박 경정은 잠을 안 자고요.
@@ -131,13 +131,13 @@
 039. KATE: Then I like Lena. Here she comes, so stand up straight, and try not to make a joke in the first minute.
     케이트: 그럼 나 레나 좋아. 쟤 온다. 똑바로 서. 그리고 첫 1분 안에는 농담하지 마.
 
-040. ROSE: Hi, Dad, you look terrible, but you're wearing the shirt Grandma gave you for Christmas, which means you thought about it.
+040. ROSE: Hi, Dad. You look terrible, but you're wearing the shirt Grandma gave you for Christmas, which means you thought about it.
     로즈: 안녕, 아빠. 몰골이 엉망이네. 근데 할머니가 크리스마스에 준 셔츠 입었네. 고민했다는 뜻이지.
 
 041. DECLAN: I thought about it for twenty minutes, graduate.
     데클런: 20분 고민했어, 졸업생.
 
-042. ROSE: Thanks, Dad, so let's go, because I'm starving, and I already know what I'm ordering.
+042. ROSE: Thanks, Dad. Let's go, because I'm starving and I already know what I'm ordering.
     로즈: 고마워, 아빠. 가자. 배고파 죽겠어. 뭐 시킬지도 벌써 정했어.
 
 043. DECLAN: You picked the diner with the red booths, where we came after your debate tournaments.
@@ -284,8 +284,8 @@
 090. DECLAN: Some lines are just true, and you leave them alone.
     데클런: 어떤 줄은 그냥 사실이야. 그냥 두는 거지.
 
-091. ROSE: Okay, now I'm done, Dad, like I said I would be. So I'm going to eat this grilled cheese before it gets cold.
-    로즈: 좋아, 이제 됐어, 아빠. 된다고 했잖아. 그러니까 이 그릴드 치즈 식기 전에 먹을 거야.
+091. ROSE: Okay, I'm done now, Dad, like I said I'd be, and I'm going to eat this grilled cheese before it gets cold.
+    로즈: 좋아, 이제 됐어, 아빠. 된다고 했잖아. 이제 이 그릴드 치즈 식기 전에 먹을 거야.
 
 092. DECLAN: You haven't touched it in ten minutes. I've been watching it get sadder.
     데클런: 10분째 손도 안 댔잖아. 그게 점점 슬퍼지는 걸 보고 있었어.
@@ -356,8 +356,8 @@
 114. ROSE: It's the end of dinner, Dad. The present is officially just a present now.
     로즈: 저녁 끝났어, 아빠. 이제 선물은 공식적으로 그냥 선물이야.
 
-115. DECLAN: It's a notebook from Seoul. Park took me to a print shop in Euljiro, an old part of Seoul where they still print and bind things by hand, and the man there has been sewing notebooks for forty years.
-    데클런: 서울에서 사 온 공책이야. 박 경정이 을지로 인쇄소에 데려가 줬어. 아직도 손으로 인쇄하고 제본하는 서울 옛 동네야. 거기 아저씨가 40년째 공책을 꿰매셨대.
+115. DECLAN: It's a notebook from Seoul. Park took me to a print shop in Euljiro, an old neighborhood where they still print and bind things by hand, and the man there has been sewing notebooks for forty years.
+    데클런: 서울에서 사 온 공책이야. 박 경정이 을지로 인쇄소에 데려가 줬어. 아직도 손으로 인쇄하고 제본하는 옛 동네야. 거기 아저씨가 40년째 공책을 꿰매셨대.
 
 116. ROSE: It's sewn by hand. You can see the thread in the middle. Who sews a notebook in 2029?
     로즈: 손으로 꿰맸네. 가운데 실이 보여. 2029년에 누가 공책을 꿰매?

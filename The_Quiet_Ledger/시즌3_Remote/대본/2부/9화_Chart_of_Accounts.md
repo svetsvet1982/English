@@ -185,11 +185,11 @@
 057. HAMAD: I was hoping for a textbook.
     하마드: 교과서적인 정의를 기대했는데요.
 
-058. DECLAN: Every kitchen has a fork drawer, Captain. But where you keep the batteries and the takeout menus tells me exactly which house you grew up in, and who your mother was.
-    데클런: 어느 부엌이든 포크 서랍은 있죠, 경감님. 근데 건전지랑 배달 메뉴판을 어디 두느냐를 보면 어떤 집에서 자랐는지, 엄마가 누구였는지 정확히 알 수 있어요.
+058. DECLAN: Every kitchen has a fork drawer, Captain. But where you keep the batteries and the takeout menus tells me which house you grew up in, and who your mother was.
+    데클런: 어느 부엌이든 포크 서랍은 있죠, 경감님. 근데 건전지랑 배달 메뉴판을 어디 두느냐를 보면 어떤 집에서 자랐는지, 엄마가 누구였는지 알 수 있어요.
 
-059. LENA: Almost clever, Walsh. And this kitchen keeps its batteries somewhere very specific.
-    레나: 거의 똑똑하네요, 월시. 그리고 이 부엌은 건전지를 아주 특정한 곳에 둬요.
+059. LENA: Nice try, Walsh. But this kitchen keeps its batteries somewhere very specific.
+    레나: 좋은 시도네요, 월시. 근데 이 부엌은 건전지를 아주 특정한 곳에 둬요.
 
 060. DECLAN: I see a fifty-one, a sixty-two and a seventy-six. It's like reading a bus schedule in somebody else's city.
     데클런: 51, 62, 76이 보여요. 남의 도시 버스 시간표 읽는 기분이에요.

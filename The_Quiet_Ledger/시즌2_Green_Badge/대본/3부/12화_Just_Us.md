@@ -20,8 +20,8 @@
 002. DECLAN: I'm reading it for the commas, because Celeste never wastes a comma.
     데클런: 쉼표 보려고 읽는 거야. 셀레스트는 쉼표 하나 허투루 안 쓰거든.
 
-003. TESS: Grace approved the meeting, but no wire, because she'd find it.
-    테스: 그레이스가 만남은 승인했어. 근데 도청기는 없이. 들킬 테니까.
+003. TESS: Grace approved the meeting, but you can't wear a wire, because she'd find it.
+    테스: 그레이스가 만남은 승인했어. 근데 도청기는 못 차. 들킬 테니까.
 
 004. DECLAN: She hugs like an auditor, so she'd check every pocket.
     데클런: 그 여잔 감사관처럼 안아. 주머니 하나하나 다 뒤질걸.
@@ -95,8 +95,8 @@
 027. DECLAN: My mother told them I was a good boy and asked if they'd eaten.
     데클런: 우리 엄마는 내가 착한 애라고 하고, 밥은 먹었냐고 물었대요.
 
-028. CELESTE: She did, and the investigator said it was the nicest phone call of his whole year. Your mother is a treasure, Dec.
-    셀레스트: 그러셨죠. 조사관이 올해 받은 전화 중에 제일 좋았대요. 어머님은 보물이세요, 데클런.
+028. CELESTE: She did, and the investigator said it was the nicest phone call of his whole year. Your mother is a treasure.
+    셀레스트: 그러셨죠. 조사관이 올해 받은 전화 중에 제일 좋았대요. 어머님은 보물이세요.
 
 029. DECLAN: And was the locker just traffic too?
     데클런: 그럼 사물함도 그냥 교통 체증이었어요?
@@ -122,7 +122,7 @@
 036. CELESTE: Good, because that means I've been consistent. Walk with me to the edge, Dec, and look at that water.
     셀레스트: 다행이네요. 내가 한결같았다는 뜻이니까. 끝까지 같이 걸어요, 데클런. 저 물 좀 봐요.
 
-037. DECLAN: I'm looking, and it's brown and angry, and it's taking whole trees with it.
+037. DECLAN: I'm looking. It's brown and angry, and it's taking whole trees with it.
     데클런: 보고 있어요. 갈색이고, 화가 났고, 나무를 통째로 끌고 가네요.
 
 038. CELESTE: That's what Washington looks like from the inside, if you ask me. Everything goes over the edge eventually, and the only question is whether you're standing on the rock or floating in the water.
@@ -179,8 +179,8 @@
 055. DECLAN: Howard used those words in January, in a room with a guard and a prosecutor. How do you know them?
     데클런: 하워드가 1월에 그 말을 했어요. 교도관이랑 검사가 있는 방에서. 당신이 그걸 어떻게 알아요?
 
-056. CELESTE: Everybody who ever stood near Howard knew he loved his garden, Dec. And I'm offering you proof, not a theory.
-    셀레스트: 하워드 근처에 서 본 사람은 다 그가 정원을 아낀 걸 알아요, 데클런. 그리고 난 가설이 아니라 증거를 주겠다는 거예요.
+056. CELESTE: Everybody who ever stood near Howard knew he loved his garden. And I'm offering you proof, not a theory.
+    셀레스트: 하워드 근처에 서 본 사람은 다 그가 정원을 아낀 걸 알아요. 그리고 난 가설이 아니라 증거를 주겠다는 거예요.
 
 057. DECLAN: "Proof, not a theory." A senator said that to me once, last summer, and she was trying to save the country.
     데클런: "가설 말고 증거." 작년 여름에 어떤 상원의원이 나한테 그 말을 했었죠. 그분은 나라를 구하려던 거였고.
@@ -293,14 +293,14 @@
 093. DECLAN: So she'd still sign it for you, even after all of this?
     데클런: 이 모든 일이 있었는데도 그 사람이 당신을 위해 서명할 거라고요?
 
-094. CELESTE: She'd sign it because she's afraid of what I could show you. That's what fear does, Dec, because it makes very good employees.
+094. CELESTE: She'd sign it because she's afraid of what I could show you. That's what fear does, Dec. It makes very good employees.
     셀레스트: 내가 당신한테 뭘 보여 줄 수 있는지 무서우니까 서명하겠죠. 두려움이 그래요, 데클런. 아주 좋은 직원을 만들거든요.
 
 095. DECLAN: Howard used to say something like that about patience, not fear.
     데클런: 하워드도 비슷한 말을 했었죠. 두려움 말고 인내에 대해서.
 
-096. CELESTE: Howard was a gardener, and gardeners are patient. I'm more of a harvester, Dec, and harvesters know exactly when to cut.
-    셀레스트: 하워드는 정원사였고, 정원사는 참을성이 있죠. 난 수확하는 쪽이에요, 데클런. 수확하는 사람은 언제 베어야 하는지 정확히 알아요.
+096. CELESTE: Howard was a gardener, and gardeners are patient. I'm more of a harvester, and harvesters know exactly when to cut.
+    셀레스트: 하워드는 정원사였고, 정원사는 참을성이 있죠. 난 수확하는 쪽이에요. 수확하는 사람은 언제 베어야 하는지 정확히 알아요.
 
 097. DECLAN: That's a terrible thing to say about a woman who brings muffins to people's apartments.
     데클런: 남의 집에 머핀 들고 찾아가는 사람한테 할 말치곤 끔찍하네요.
@@ -332,7 +332,7 @@
 106. CELESTE: Spoken like a true accountant. I'll give you until the end of June, Dec, which is one week. After that, the offer floats away like one of those trees.
     셀레스트: 진짜 회계사다운 말이네요. 6월 말까지 줄게요, 데클런. 일주일이에요. 그 뒤엔 이 제안도 저 나무들처럼 떠내려가요.
 
-107. DECLAN: Thanks for the coffee, the only thing today I'm sure about.
+107. DECLAN: Thanks for the coffee. It's the only thing today I'm sure about.
     데클런: 커피 고마워요. 오늘 확실하다고 믿을 수 있는 건 그거 하나네요.
 
 108. CELESTE: You didn't say yes, and you didn't say no, which is exactly what you said in that coffee shop in March. Say hello to Rose for me, and good luck to her with the college essays.
@@ -377,8 +377,8 @@
 121. TESS: And now the woman who sells the filter hands you the same name. That's either the truth, or it's the best frame job I've ever seen.
     테스: 그리고 이제 그 필터 파는 여자가 똑같은 이름을 건넸고. 그건 진실이거나, 내가 본 것 중 최고의 누명 씌우기거나 둘 중 하나야.
 
-122. DECLAN: It might be both, Tess, and that's what scares me. A typo from 2018 is real, but a badge record from Celeste is only as honest as Celeste.
-    데클런: 둘 다일 수도 있어, 테스. 그게 무서운 거야. 2018년 오타는 진짜야. 근데 셀레스트가 주는 배지 기록은 딱 셀레스트만큼만 정직해.
+122. DECLAN: It might be both, and that's what scares me. A typo from 2018 is real, but a badge record from Celeste is only as honest as Celeste.
+    데클런: 둘 다일 수도 있어. 그게 무서운 거야. 2018년 오타는 진짜야. 근데 셀레스트가 주는 배지 기록은 딱 셀레스트만큼만 정직해.
 
 123. TESS: We tell Grace today, and Calloway's back on Monday. Until then, you don't call Denise, and you don't answer if she calls.
     테스: 그레이스한텐 오늘 말하고, 캘러웨이는 월요일에 돌아와. 그때까지 데니스한테 전화하지 마. 걔가 전화해도 받지 말고.
@@ -386,7 +386,7 @@
 124. DECLAN: She calls me every Friday night to talk about softball, so if I don't answer, she'll know something's wrong.
     데클런: 매주 금요일 밤마다 소프트볼 얘기하려고 전화해. 안 받으면 뭔가 잘못된 걸 알 거야.
 
-125. TESS: Then let her know something's wrong. A week ago she was your friend, and today she's a subject, and you have to keep those two things in separate columns.
+125. TESS: Then let her know something's wrong. A week ago she was your friend, and today she's a subject. You have to keep those two things in separate columns.
     테스: 그럼 알게 둬. 일주일 전엔 네 친구였고, 오늘은 수사 대상이야. 그 둘은 다른 칸에 따로 적어 둬야 해.
 
 126. DECLAN: I've kept her in the left column for twenty years, Tess, with the facts. Moving her to the right side is going to take more than an eraser.
@@ -401,8 +401,8 @@
 129. ROSE: Mom says you get weird when you find out something bad about somebody you like. Is this one of those times?
     로즈: 엄마가 그러는데, 아빠는 좋아하는 사람에 대해 안 좋은 걸 알게 되면 이상해진대. 지금이 그때야?
 
-130. DECLAN: Your mother knows me too well, which is exactly why she's your mother and not my wife anymore.
-    데클런: 네 엄마가 날 너무 잘 알아. 바로 그래서 이제 내 아내가 아니라 네 엄마로만 남은 거고.
+130. DECLAN: Your mother knows me too well, which is why she's your mother and not my wife anymore.
+    데클런: 네 엄마가 날 너무 잘 알아. 그래서 이제 내 아내가 아니라 네 엄마로만 남은 거고.
 
 131. ROSE: That's dark, Dad. Uncle Howard used to say, "Argue both sides, believe one." Have you argued both sides yet?
     로즈: 우울하다, 아빠. 하워드 아저씨가 늘 "양쪽 다 변론하고, 하나를 믿어라"라고 했잖아. 양쪽 다 변론해 봤어?

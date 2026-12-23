@@ -17,7 +17,7 @@
 001. DECLAN: It's seven in the morning, so unless you're my landlord, I'm not home and I'm not answering.
     데클런: 아침 7시니까, 집주인 아니면 나 집에 없고 문도 안 열어요.
 
-002. TESS: I'm not your landlord, Mr. Walsh, I'm Special Agent Teresa Ochoa with the FBI, and I brought coffee.
+002. TESS: I'm not your landlord, Mister Walsh, I'm Special Agent Teresa Ochoa with the FBI, and I brought coffee.
     테스: 집주인 아니에요, 월시 씨. FBI 특별수사관 테레사 오초아고, 커피도 가져왔어요.
 
 003. DECLAN: Then hold the badge up to the peephole, and bring it closer than that, because my eyes are forty-six years old.
@@ -59,7 +59,7 @@
 015. DECLAN: Is my divorce in the file too, or is it just my coffee?
     데클런: 내 이혼도 파일에 있어요, 아니면 커피 얘기만 있어요?
 
-016. TESS: That part isn't in the file, because the calendar told me everything I needed to know.
+016. TESS: That part isn't in the file. The calendar told me everything I needed to know.
     테스: 그건 파일에 없어요. 달력이 필요한 건 다 말해 줬거든요.
 
 017. DECLAN: Sit anywhere that isn't a box. So what's this really about, Agent Ochoa?
@@ -86,7 +86,7 @@
 024. TESS: It's "to whom," and I'm sorry, but my mother taught high school English in El Paso for thirty years. You've been talking to a reporter, Nina Kowalczyk, from The District Dispatch.
     테스: '누구에게'죠. 죄송해요, 우리 엄마가 엘패소에서 30년 동안 고등학교 영어 선생님이었거든요. 기자한테요. 디스트릭트 디스패치의 니나 코왈칙.
 
-025. DECLAN: Nina's a client, because I'm a forensic accountant now, and she hired me to look at a nonprofit's tax returns.
+025. DECLAN: Nina's a client. I'm a forensic accountant now, and she hired me to look at a nonprofit's tax returns.
     데클런: 니나는 고객이에요. 난 이제 포렌식 회계사고, 그 사람이 비영리 단체 세금 신고서를 봐 달라고 날 고용했어요.
 
 026. TESS: All right, I'd like to hear the whole thing from you instead of from a file. Walk me through it.
@@ -125,7 +125,7 @@
 037. DECLAN: I asked three times, but she's a reporter, and protecting sources is the one rule she never breaks.
     데클런: 세 번 물었어요. 근데 기자잖아요. 취재원 보호는 그 사람이 절대 안 깨는 단 하나의 규칙이에요.
 
-038. TESS: That's funny, because that's the one rule you're never supposed to break either, so keep going and don't skip anything.
+038. TESS: That's funny, because that's the one rule you're never supposed to break either. Keep going, and don't skip anything.
     테스: 재밌네요, 그건 당신도 절대 깨면 안 되는 규칙인데. 계속하세요, 빼먹지 말고.
 
 039. DECLAN: AOM is a 501(c)(4), which is a nonprofit that's allowed to do politics and doesn't have to tell anyone who its donors are.
@@ -137,7 +137,7 @@
 041. DECLAN: Then you know the next part. Most of the money came from three LLCs in Delaware that were born on the same day, with no owners anybody could see.
     데클런: 그럼 다음 얘기도 알겠네요. 돈 대부분이 델라웨어 LLC 세 개에서 왔는데, 같은 날 태어났고, 눈에 보이는 주인은 아무도 없었어요.
 
-042. TESS: So they were shell companies, which means there was nobody really inside them.
+042. TESS: Shell companies, then, with nobody really inside them.
     테스: 그러니까 유령 회사였네요. 안에 진짜 사람은 아무도 없는.
 
 043. DECLAN: They were shell companies, just paper with a mailing address. The Delaware companies were managed by a company in Wyoming, and the Wyoming company was fed by a company in New York.
@@ -161,10 +161,10 @@
 049. DECLAN: And people who are accountants start at the top and go line by line.
     데클런: 그리고 회계사는 맨 위에서 시작해서 한 줄씩 내려가죠.
 
-050. TESS: So I've noticed, but here's my problem, Mr. Walsh, which is that everything you've told me so far is public record.
+050. TESS: So I've noticed. But here's my problem, Mister Walsh: everything you've told me so far is public record.
     테스: 그런 것 같네요. 근데 제 고민은요, 월시 씨, 지금까지 말한 게 전부 공개 기록이라는 거예요.
 
-051. DECLAN: That's not a problem, that's the whole point, because anybody with a laptop could find it.
+051. DECLAN: That's not a problem, that's the whole point. Anybody with a laptop could find it.
     데클런: 그건 문제가 아니라 핵심이에요. 노트북만 있으면 누구나 찾을 수 있으니까.
 
 052. TESS: Then why does a reporter need a man who spent twenty-one years at the CIA to find it?
@@ -182,7 +182,7 @@
 056. TESS: The part where all she wanted was an accountant. She wanted an accountant who used to follow money for the Agency, and maybe she hoped some of the old work would come with him.
     테스: 그 사람이 원한 게 그냥 회계사였다는 부분이요. 그 사람은 예전에 에이전시를 위해 돈을 쫓던 회계사를 원했고, 옛날 일이 좀 딸려 오길 바랐을 수도 있죠.
 
-057. DECLAN: Then she hired the wrong guy, because the old work stays exactly where I left it.
+057. DECLAN: Then she hired the wrong guy, because the old work stays right where I left it.
     데클런: 그럼 사람 잘못 고른 거예요. 옛날 일은 내가 두고 온 자리에 그대로 있으니까.
 
 058. TESS: Are you sure it does? Let me remind you what you signed, because I read that too.
@@ -206,10 +206,10 @@
 064. TESS: And what about a reporter's need to know, which I'm sure she'd tell you is huge?
     테스: 그럼 기자의 '알아야 할 필요'는요? 그 사람은 엄청 크다고 하겠지만.
 
-065. DECLAN: A reporter always needs to know something, and that's exactly why it doesn't count.
-    데클런: 기자는 언제나 뭔가를 알아야 할 필요가 있죠. 그러니까 바로 그게 안 쳐주는 이유예요.
+065. DECLAN: A reporter always needs to know something, and that's why it doesn't count.
+    데클런: 데클런: 기자는 언제나 뭔가를 알아야 할 필요가 있죠. 그래서 안 쳐주는 거예요.
 
-066. TESS: Good, you get a gold star. Now tell me whether you've ever said anything to Ms. Kowalczyk about your old work, anything at all.
+066. TESS: Good, you get a gold star. Now tell me whether you've ever said anything to Miss Kowalczyk about your old work, anything at all.
     테스: 좋아요, 참 잘했어요. 이제 코왈칙 씨한테 옛날 일에 대해 뭐라도 말한 적이 있는지 말해 봐요. 뭐라도요.
 
 067. DECLAN: I told her I used to work for the Agency, but she already knew that before she sat down.
@@ -227,7 +227,7 @@
 071. DECLAN: That's it, and I didn't say where, when, or who was involved.
     데클런: 그게 다예요. 어디서, 언제, 누가 관련됐는지는 말 안 했어요.
 
-072. TESS: Come on, you know better than that, Mr. Walsh, because when you tell a reporter "I can't tell you where," you've just told her there's a where. Reporters live on sentences like that.
+072. TESS: Come on, you know better than that, Mister Walsh, because when you tell a reporter "I can't tell you where," you've just told her there's a where. Reporters live on sentences like that.
     테스: 이봐요, 월시 씨, 그것보단 잘 아시잖아요. 기자한테 "어디서인지는 말 못 해"라고 하는 순간, '어디'가 있다는 걸 말해 버린 거예요. 기자들은 그런 문장 하나로 먹고살아요.
 
 073. DECLAN: It's not a crime to have a face that's been somewhere before.
@@ -239,7 +239,7 @@
 075. DECLAN: She's never been in this apartment. Nobody's been in this apartment except my daughter, and she says it smells like cardboard.
     데클런: 그 사람은 이 아파트에 와 본 적도 없어요. 내 딸 말곤 아무도 안 왔어요. 딸은 여기서 골판지 냄새 난대요.
 
-076. TESS: She's right about that. Did you ever talk to Ms. Kowalczyk about a specific operation, whether it was a name, a country, or a bank?
+076. TESS: She's right about that. Did you ever talk to Miss Kowalczyk about a specific operation, whether it was a name, a country, or a bank?
     테스: 따님 말이 맞아요. 코왈칙 씨랑 특정 작전에 대해 얘기한 적 있어요? 이름이든, 나라든, 은행이든?
 
 077. DECLAN: I never gave her a name or an operation, and nothing I told her had a classification marking on it.
@@ -293,7 +293,7 @@
 093. DECLAN: I was chewing, because Dunkin' is serious coffee and you have to respect it.
     데클런: 씹고 있었어요. 던킨은 진지한 커피라 예의를 갖춰야 되거든요.
 
-094. TESS: I'm going to say this once, Mr. Walsh, and it's off the record, which in my job means it's still on the record somewhere. Protecting a friend is nice, but protecting a friend from me is a very bad idea.
+094. TESS: I'm going to say this once, Mister Walsh, and it's off the record, which in my job means it's still on the record somewhere. Protecting a friend is nice, but protecting a friend from me is a very bad idea.
     테스: 이건 한 번만 말할게요, 월시 씨. 비공식으로요. 제 일에서 비공식이란 건 어딘가엔 여전히 기록이 남는다는 뜻이지만요. 친구를 지키는 건 좋아요. 근데 저한테서 친구를 지키는 건 아주 나쁜 생각이에요.
 
 095. DECLAN: Am I being accused of something, Agent Ochoa? Because if I am, I'd like to finish my coffee and call a lawyer.
@@ -320,7 +320,7 @@
 102. TESS: You can ask, but I can't promise that I'll answer.
     테스: 묻는 건 자유예요. 대답한다는 약속은 못 하지만.
 
-103. DECLAN: There's been a gray Honda Accord near this building three times since February, so is that one yours?
+103. DECLAN: There's been a gray Honda Accord near this building three times since February. Is it yours?
     데클런: 2월부터 이 건물 근처에 회색 혼다 어코드가 세 번이나 있었어요. 그거 당신네예요?
 
 104. TESS: I don't discuss cars with people I'm interviewing. Did you get a plate?
@@ -347,7 +347,7 @@
 111. DECLAN: Somebody put my notebook in an FBI referral?
     데클런: 누가 FBI 이첩 서류에 내 수첩을 적었다고요?
 
-112. TESS: They put in your notebook, the pencil, and the way you take your coffee. Whoever wrote it has watched you work for a long time, so that's not an analyst with a bad feeling, it's someone who knows you.
+112. TESS: They put in your notebook, the pencil, and the way you take your coffee. Whoever wrote it has watched you work for a long time. That's not an analyst with a bad feeling; it's someone who knows you.
     테스: 수첩, 연필, 커피 마시는 방식까지 다 적었어요. 그걸 쓴 사람은 오랫동안 당신이 일하는 걸 지켜봤어요. 그러니까 촉이 안 좋은 분석관이 아니라, 당신을 아는 사람이에요.
 
 113. DECLAN: Then tell me who wrote it.
@@ -401,8 +401,8 @@
 129. DECLAN: Slow down, because nobody's coming for your notes. They're not interested in you, they're interested in whether I'm telling you things I shouldn't.
     데클런: 천천히 해. 아무도 네 노트 가지러 안 와. 너한텐 관심 없어. 내가 너한테 하면 안 되는 말을 하고 있는지가 궁금한 거야.
 
-130. NINA: And what did you actually say to her when she asked?
-    니나: 그래서 물어봤을 때 실제로 뭐라고 했어요?
+130. NINA: And what did you actually say to her?
+    니나: 니나: 그래서 실제로 뭐라고 했어요?
 
 131. DECLAN: I told her the truth, which was public records in the right order, and she liked the order. What she didn't like was the pause when she asked about my friends.
     데클런: 사실대로 말했지. 공개 기록을 제대로 된 순서로. 순서는 마음에 들어 했어. 마음에 안 들어 한 건 내 친구들 얘기 물어봤을 때 멈칫한 거고.

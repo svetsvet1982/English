@@ -23,7 +23,7 @@
 003. NINA: Nobody in this city says packie, Declan, not a single person.
     니나: 이 도시에서 패키라고 하는 사람 아무도 없어요, 데클런. 단 한 명도.
 
-004. DECLAN: That's why this city has problems. It's a nice place, although your plants look like they're in witness protection.
+004. DECLAN: That's why this city has problems. Nice place, though your plants look like they're in witness protection.
     데클런: 그러니까 이 도시가 문제인 거예요. 집 좋네요. 화분들은 무슨 증인 보호 프로그램에 들어간 것 같지만.
 
 005. NINA: They're dying because I'm never home. Sit anywhere that isn't covered in paper.
@@ -71,7 +71,7 @@
 019. NINA: Fine, it's a deal. And none of it goes in the story?
     니나: 좋아요, 약속해요. 그리고 기사엔 하나도 안 들어가는 거죠?
 
-020. DECLAN: None of it goes in, because you can't print this. You can only use it to know where to dig, since I'm just showing you the map.
+020. DECLAN: None of it goes in. You can't print this; you can only use it to know where to dig. I'm just showing you the map.
     데클런: 하나도 안 들어가요. 이건 한 줄도 못 쓰니까요. 어디를 파야 할지 아는 데만 쓸 수 있어요. 난 지도만 보여 주는 거니까.
 
 021. NINA: "Give me something I can print." That's what I always say, but tonight I'll take something I can't.
@@ -104,7 +104,7 @@
 030. DECLAN: A team of us found a whole road. Money from people in black bar was going through a bank in Cyprus and coming out the other side clean, in places it should never have reached.
     데클런: 우리 팀이 길 하나를 통째로 찾았어요. 검은 줄에 있는 사람들 돈이 키프로스의 한 은행을 거쳐서, 절대 닿으면 안 되는 곳들에 깨끗해진 채로 나오고 있었어요.
 
-031. NINA: A bank in Cyprus, and I think I can guess which one.
+031. NINA: A bank in Cyprus. I think I can guess which one.
     니나: 키프로스의 은행이라. 어느 은행인지 맞힐 수 있을 것 같은데요.
 
 032. DECLAN: Don't guess, because that's a black bar.
@@ -137,7 +137,7 @@
 041. NINA: And who actually talked to him? Was it you?
     니나: 그럼 실제로 그 사람이랑은 누가 얘기했어요? 당신이?
 
-042. DECLAN: No, because analysts don't meet sources, and that's the handler's job. The handler is the officer who recruits the asset, meets him, pays him, calms him down, and writes up everything he says.
+042. DECLAN: No. Analysts don't meet sources; that's the handler's job. The handler is the officer who recruits the asset, meets him, pays him, calms him down, and writes up everything he says.
     데클런: 아뇨. 분석관은 정보원을 안 만나요. 그건 '핸들러'가 할 일이에요. 핸들러는 그 자산을 포섭하고, 만나고, 돈 주고, 진정시키고, 그 사람이 한 말을 전부 보고서로 쓰는 요원이에요.
 
 043. NINA: So the handler is like his manager, or his agent, like in Hollywood.
@@ -161,7 +161,7 @@
 049. NINA: Sorry, okay. So the bird gives you information and you check it, but was it any good?
     니나: 미안해요, 알았어요. 그러니까 그 새가 정보를 주면 당신이 확인하고. 근데 정보는 좋았어요?
 
-050. DECLAN: That's the thing, because it was beautiful. For two years, every report checked out, from account numbers to company names to dates of transfers. We'd look in the data, and there it was, exactly like he said.
+050. DECLAN: That's the thing: it was beautiful. For two years, every report checked out, from account numbers to company names to dates of transfers. We'd look in the data, and there it was, exactly like he said.
     데클런: 그게 문제예요. 아름다웠거든요. 2년 동안 계좌 번호부터 회사 이름, 송금 날짜까지 보고서가 전부 다 맞았어요. 자료를 보면 딱 그 사람 말대로 거기 있었어요.
 
 051. NINA: That sounds like a dream source, or at least every reporter's dream.
@@ -176,7 +176,7 @@
 054. DECLAN: It went wrong slowly, which is the dangerous kind. I started noticing that every road he told us about was already dead by the time we got there.
     데클런: 천천히 틀어졌어요. 그게 위험한 거예요. 그 사람이 알려 준 길이 우리가 가 보면 전부 이미 죽어 있다는 걸 알아채기 시작했어요.
 
-055. NINA: What do you mean when you say the roads were dead?
+055. NINA: What do you mean, the roads were dead?
     니나: 길이 죽어 있었다는 게 무슨 뜻이에요?
 
 056. DECLAN: I mean they were closed, with empty accounts and dissolved companies. Everything he said was true, but it was only true yesterday.
@@ -191,7 +191,7 @@
 059. NINA: The stutter.
     니나: 말더듬이.
 
-060. DECLAN: The stutter, and I named it that myself, actually, late one night when I was on my fourth Dunks of the day.
+060. DECLAN: The stutter. I named it that myself, actually, late one night when I was on my fourth Dunks of the day.
     데클런: 말더듬이. 사실 그 이름 내가 붙였어요. 어느 날 밤늦게, 그날 네 번째 던킨 마시면서.
 
 061. NINA: Explain it to me again, the way you'd explain it to your daughter.
@@ -218,13 +218,13 @@
 068. DECLAN: By 2016 I had two years of the stutter on one side of my notebook and two years of the bird's reports on the other, and they never touched, not once.
     데클런: 2016년쯤엔 수첩 한쪽엔 2년 치 말더듬이가, 다른 쪽엔 2년 치 그 새의 보고서가 있었어요. 그런데 둘이 단 한 번도 안 만났어요.
 
-069. NINA: And what does that mean, exactly, when they never touched?
-    니나: 둘이 한 번도 안 만났다는 게 정확히 무슨 뜻이에요?
+069. NINA: And what does that mean, that they never touched?
+    니나: 니나: 둘이 한 번도 안 만났다는 게 무슨 뜻이에요?
 
 070. DECLAN: It means the money he told us about and the money that was really moving were two different rivers. He was showing us the river they'd already finished with, and feeding us the old water.
     데클런: 그 사람이 말해 준 돈이랑 실제로 움직이던 돈이 서로 다른 강이었다는 거예요. 저쪽이 이미 다 쓴 강을 우리한테 보여 주면서, 고인 물을 먹인 거죠.
 
-071. NINA: So what you're saying is he was lying to you the whole time.
+071. NINA: So he was lying to you the whole time.
     니나: 그러니까 그 사람이 내내 거짓말을 했다는 거네요.
 
 072. DECLAN: It's worse, because he was telling the truth on purpose. A good double agent gives the other side real but useless information, so they trust him, and while they're busy checking his true stories, the real money goes somewhere else.
@@ -260,8 +260,8 @@
 082. DECLAN: "I believe the source is playing us." I rewrote everything else ten times, but I never changed that line.
     데클런: "정보원이 우리를 갖고 놀고 있다고 판단합니다." 나머지는 열 번은 고쳐 썼는데, 그 문장만은 한 번도 안 바꿨어요.
 
-083. NINA: And then what did you do with it once it was finished?
-    니나: 그럼 다 쓰고 나서는 그걸 어떻게 했어요?
+083. NINA: And then what did you do with it?
+    니나: 니나: 그럼 그걸 어떻게 했어요?
 
 084. DECLAN: Then I sent it up the chain, which means you give it to your boss, and your boss decides what happens next.
     데클런: 윗선으로 올렸죠. 상관한테 주면, 그다음에 무슨 일이 일어날지는 상관이 결정하는 거예요.
@@ -278,7 +278,7 @@
 088. DECLAN: I asked once, and I was told, very kindly, that it had been read, that my concern was noted, and that a doubt you can't prove can get a man killed if it leaks the wrong way.
     데클런: 한 번 물어봤어요. 아주 다정하게 이런 대답을 들었죠. 읽었다, 우려는 잘 알겠다, 그리고 증명할 수 없는 의심은 엉뚱한 데로 새면 사람 하나를 죽일 수도 있다.
 
-089. NINA: Honestly, that's actually not a crazy answer.
+089. NINA: Honestly, that's not a crazy answer.
     니나: 솔직히 그거 이상한 대답은 아닌데요.
 
 090. DECLAN: It's a great answer, and that's why I took it, because it made me feel like a hothead.
@@ -350,7 +350,7 @@
 112. DECLAN: No, but I don't know the other thing either, and that's what I live with now: a maybe on one side of the page and a funeral on the other.
     데클런: 몰라요. 근데 그 반대도 몰라요. 그게 내가 지금 안고 사는 거예요. 장부 한쪽엔 '어쩌면', 다른 쪽엔 장례식.
 
-113. NINA: Declan, look at me, because you didn't push Andre into a creek.
+113. NINA: Declan, look at me. You didn't push Andre into a creek.
     니나: 데클런, 나 봐요. 당신이 안드레를 개울에 민 게 아니에요.
 
 114. DECLAN: No, I didn't. I just walked past the guy who was holding the door open.
@@ -416,7 +416,7 @@
 134. DECLAN: I told her a long, boring story, Mo, which is a gift that accountants have.
     데클런: 길고 지루한 이야기를 해 줬어, 모. 회계사들한테 있는 재능이지.
 
-135. NINA: He's lying, Mo, because it was a terrible story and I didn't sleep at all. And I brought outside coffee into your bar.
+135. NINA: He's lying, Mo. It was a terrible story, and I didn't sleep at all. And I brought outside coffee into your bar.
     니나: 거짓말이에요, 모. 끔찍한 이야기라서 한숨도 못 잤어요. 그리고 나 바깥 커피 들고 들어왔어요.
 
 136. MO: Dunkin', in my bar? I'll pretend I didn't see that cup, the same way I pretend I don't hear anything.

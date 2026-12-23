@@ -143,8 +143,8 @@
 043. DECLAN: Did you walk home with your father on nights like this?
     데클런: 이런 밤엔 아버지랑 같이 걸어서 집에 갔어요?
 
-044. LENA: Sometimes, when I was little. He held my hand and named the stars before they came out, so I would know exactly where to look when it got dark.
-    레나: 가끔요, 어릴 때. 아빠가 손을 잡고 별이 뜨기도 전에 이름을 알려 줬어요. 어두워지면 어디를 봐야 할지 정확히 알라고요.
+044. LENA: Sometimes, when I was little. He held my hand and named the stars before they came out, so I would know where to look when it got dark.
+    레나: 가끔요, 어릴 때. 아빠가 손을 잡고 별이 뜨기도 전에 이름을 알려 줬어요. 어두워지면 어디를 봐야 할지 알라고요.
 
 045. DECLAN: Only a bookkeeper names the stars before they show up. He wanted the column ready before the numbers came in.
     데클런: 별이 뜨기도 전에 이름을 붙이는 건 장부 보는 사람밖에 없어요. 숫자가 들어오기 전에 칸부터 준비해 두고 싶으셨던 거죠.
@@ -278,8 +278,8 @@
 088. LENA: He wanted the last page clean. A clean book with a clean soul, for once.
     레나: 아빠는 마지막 장이 깨끗하길 바랐어요. 이번만큼은 깨끗한 장부에 깨끗한 영혼.
 
-089. DECLAN: Lena, I've spent my whole life reading books that lie. Your father kept one that told the truth under a kitchen floor, and it cost him his job.
-    데클런: 레나, 난 평생 거짓말하는 장부만 읽으며 살았어요. 레나 아버지는 진실을 말하는 장부를 부엌 바닥 밑에 지켰고, 그 대가로 일자리를 잃으셨네요.
+089. DECLAN: Lena, I've spent my whole life reading books that lie. Your father kept an honest one under a kitchen floor, and it cost him his job.
+    데클런: 레나, 난 평생 거짓말하는 장부만 읽으며 살았어요. 레나 아버지는 정직한 장부 하나를 부엌 바닥 밑에 지켰고, 그 대가로 일자리를 잃으셨네요.
 
 090. LENA: He never called it a cost. He said a man who keeps two books ends up living two lives, and he only had time for one.
     레나: 아빠는 그걸 대가라고 부른 적 없어요. 장부를 두 벌 쓰는 사람은 결국 인생도 두 개를 살게 되는데, 자기는 하나 살 시간밖에 없다고 했어요.
@@ -419,8 +419,8 @@
 135. DECLAN: My phone is buzzing, and it's Kai at twenty to eleven on a Friday, so it's not about pastries.
     데클런: 전화 울리네요. 카이예요. 금요일 밤 11시 20분 전이니까 빵 얘기는 아니겠죠.
 
-136. KAI: Tere, analog guy, hello again. Sorry about your walk, but the man from Cyprus just got more interesting.
-    카이: 테레, 아날로그 아저씨, 또 안녕. 산책 방해해서 미안. 근데 키프로스 그 사람이 방금 더 재밌어졌어.
+136. KAI: Tere again, analog guy. Sorry about your walk, but the man from Cyprus just got more interesting.
+    카이: 또 테레, 아날로그 아저씨. 산책 방해해서 미안. 근데 키프로스 그 사람이 방금 더 재밌어졌어.
 
 137. DECLAN: Lena's here with me, Kai, and you're on speaker.
     데클런: 레나도 옆에 있어요, 카이. 스피커로 해 놨어요.

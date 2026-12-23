@@ -62,7 +62,7 @@
 016. DOCTOR: Keep it dry for two days, don't wear a helmet for a week, and don't go back to work until your own doctor looks at it and clears you.
     의사: 이틀 동안 물 닿지 않게 하시고, 일주일 동안 헬멧 쓰지 마시고, 주치의가 보고 괜찮다고 할 때까지 출근하지 마세요.
 
-017. FRANKIE: I'm on the parade detail tomorrow in Southie, Doc, because it's Saint Patrick's Day, and I've worked that parade every year for twenty years without missing one.
+017. FRANKIE: I'm on the parade detail in Southie tomorrow, Doc. It's Saint Patrick's Day, and I haven't missed that parade in twenty years.
     프랭키: 내일 사우스보스턴 퍼레이드 경비 근무예요, 선생님. 성 패트릭 데이잖아요. 20년 동안 한 해도 안 빠지고 그 퍼레이드 근무 했어요.
 
 018. DOCTOR: Then this will be the first year you watch it on television like everybody else.
@@ -191,7 +191,7 @@
 059. DECLAN: That's good advice. Did you get that from a book, or from your mother?
     데클런: 좋은 조언이네요. 책에서 배웠어요, 어머니한테서 배웠어요?
 
-060. LENA: From my mother, who never asked anybody for anything in her whole life, because she just waited quietly until we offered. Now go back to your family, Declan, and tell your mother I said hello.
+060. LENA: From my mother. She never asked anybody for anything in her whole life, so she just waited quietly until we offered. Now go back to your family, Declan, and tell your mother I said hello.
     레나: 어머니요. 평생 누구한테도 뭘 달라고 한 적이 없는 분이에요. 그냥 우리가 먼저 내밀 때까지 조용히 기다리셨죠. 이제 가족한테 돌아가요, 데클런. 어머님께 안부 전해 주고요.
 
 061. EILEEN: Happy Saint Patrick's Day, sweetheart. Sit down, because the corned beef has been in since six, and Mass was half empty.
@@ -203,8 +203,8 @@
 063. EILEEN: Father Mike said one prayer for the police and another one for everybody who was on that plaza, on both sides of the line, and the whole church looked down at their shoes.
     아일린: 마이크 신부님이 경찰을 위해 한 번 기도하시고, 그 광장에 있던 모든 사람, 저지선 양쪽 사람들을 위해 또 한 번 기도하셨어. 그랬더니 성당 사람들이 다 자기 신발만 내려다보더라.
 
-064. ROSE: Grandma, the parade's on TV, and it's still going, but there are police on every corner of Broadway, and the crowd looks a lot smaller than it did last year.
-    로즈: 할머니, TV에 퍼레이드 나와. 하긴 하는데, 브로드웨이 모퉁이마다 경찰이 서 있고, 사람은 작년보다 훨씬 적어 보여.
+064. ROSE: Grandma, the parade's still on TV. There are police on every corner of Broadway, and the crowd looks a lot smaller than it did last year.
+    로즈: 할머니, TV에 아직 퍼레이드 나와. 브로드웨이 모퉁이마다 경찰이 서 있고, 사람은 작년보다 훨씬 적어 보여.
 
 065. EILEEN: The bagpipes sound sad this year. They always sound sad, but this year they mean it.
     아일린: 올해는 백파이프 소리가 슬프다. 원래 늘 슬프게 들리긴 하는데, 올해는 진심이네.
@@ -242,7 +242,7 @@
 076. EILEEN: Don't start, Francis, not on Saint Patrick's Day, and not with stitches in your head.
     아일린: 시작하지 마, 프랜시스. 성 패트릭 데이에, 머리에 바늘 자국 달고서.
 
-077. FRANKIE: I'm not starting anything. I'm saying it out loud in my mother's kitchen, which is still a free country.
+077. FRANKIE: I'm not starting anything. I'm saying it out loud in my mother's kitchen, and last I checked, this is still a free country.
     프랭키: 아무것도 시작 안 해요. 엄마 부엌에서 소리 내서 말하는 것뿐이에요. 여긴 아직 자유 국가잖아요.
 
 078. EILEEN: That bill is right, and that man is right. You saw those laptops in Quincy with your own eyes.
@@ -299,7 +299,7 @@
 095. EILEEN: This is not the time for your arithmetic, Declan Walsh.
     아일린: 지금 네 산수 할 때 아니야, 데클런 월시.
 
-096. DECLAN: It's exactly the time. Frankie, how old are you now?
+096. DECLAN: It's the perfect time. Frankie, how old are you now?
     데클런: 지금이 딱 그때예요. 형, 지금 몇 살이지?
 
 097. FRANKIE: You know how old I am. You were at my fiftieth, and you left early.

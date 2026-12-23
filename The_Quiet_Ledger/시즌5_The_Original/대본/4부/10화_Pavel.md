@@ -23,7 +23,7 @@
 003. TESS: Hot is all I need after nine hours in a middle seat, Declan, so good morning to you too.
     테스: 가운데 좌석에서 아홉 시간 버텼으면 뜨거운 걸로 충분해, 데클런. 그러니까 너도 좋은 아침.
 
-004. DECLAN: Morning, Tess, you look exactly like a private citizen with a carry-on.
+004. DECLAN: Morning, Tess. You look like any private citizen with a carry-on.
     데클런: 좋은 아침이에요, 테스. 딱 기내용 가방 든 민간인 같네요.
 
 005. TESS: That's exactly what I am. No badge, no gun, and one bag that fits under the seat. I've never traveled this light in twenty years.
@@ -74,7 +74,7 @@
 020. DECLAN: Good, because the last time somebody hurried a judge in this story, it ended up in the Supreme Court.
     데클런: 좋네요. 이 이야기에서 마지막으로 누가 판사를 재촉했을 땐 대법원까지 갔으니까요.
 
-021. LENA: His schedule came out last night, Declan. The summit ends at four, and the dinner starts at eight, and between them it just says "private time."
+021. LENA: His schedule came out last night, Declan. The summit ends at four and the dinner starts at eight. In between, it just says "private time."
     레나: 어젯밤에 그 사람 일정표가 나왔어요, 데클런. 정상회의는 4시에 끝나고 만찬은 8시에 시작하는데, 그 사이엔 그냥 "개인 시간"이라고만 적혀 있어요.
 
 022. DECLAN: Four hours of private time, and he spends one of them with an accountant.
@@ -389,8 +389,8 @@
 125. GROMOV: Then let me pay this one. I always paid my own way, Mister Walsh. Even when it wasn't my money.
     그로모프: 그럼 이건 제가 내죠. 저는 늘 제 몫은 제가 냈습니다, 월시 씨. 제 돈이 아닐 때도요.
 
-126. JOSEF: That's ten euros fifty, thank you, sir, and it's exactly the correct tip.
-    요제프: 10유로 50센트, 감사합니다, 손님. 딱 맞는 팁입니다.
+126. JOSEF: Ten euros fifty. Thank you very much, sir.
+    요제프: 10유로 50센트군요. 정말 감사합니다, 손님.
 
 127. GROMOV: Danke, Josef, thank you for the water.
     그로모프: 당케, 요제프, 물 고마웠어요.
@@ -470,7 +470,7 @@
 - **the only true thing** — 유일한 진짜 (120)
 - **Nobody ever paid him back.** — 아무도 그에게 갚지 않았다 (124)
 - **I always paid my own way. Even when it wasn't my money.** — 늘 내 몫은 내가 냈다. 내 돈이 아닐 때도 (125)
-- **the correct tip** — 딱 맞는 팁 (126, 140)
+- **exactly the right tip** — 딱 맞는 팁 (140)
 - **Imya** — (러시아어) 이먀: 이름 (137)
 
 ## 다음 화 예고 (낭독하지 않음)

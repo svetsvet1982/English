@@ -164,8 +164,8 @@
 050. OWEN: So the obligation is the promise, and the spending comes later.
     오언: 그러니까 약정은 약속이고, 실제로 쓰는 건 나중이네요.
 
-051. DECLAN: Exactly, and accountants call the actual payment an outlay. The promise comes first, the check comes later, and a good auditor follows both of them.
-    데클런: 정확해. 회계사들은 실제 지급을 '지출'이라고 불러. 약속이 먼저고 수표는 나중이고, 좋은 감사관은 둘 다 쫓아가.
+051. DECLAN: Right, and accountants call the actual payment an outlay. The promise comes first, the check comes later, and a good auditor follows both of them.
+    데클런: 맞아. 회계사들은 실제 지급을 '지출'이라고 불러. 약속이 먼저고 수표는 나중이고, 좋은 감사관은 둘 다 쫓아가.
 
 052. DENISE: See, he still remembers. You should hear him after two beers at softball.
     데니스: 봐, 아직 기억하잖아. 소프트볼 끝나고 맥주 두 잔 마신 다음에 들어 봐야 하는데.
@@ -257,8 +257,8 @@
 081. DENISE: Okay, enough about shelves. How's Samira holding up? I sent a basket to her house in Falls Church on Tuesday, but she hasn't written back.
     데니스: 자, 선반 얘기는 그만. 사미라는 좀 어때? 화요일에 폴스처치 집으로 바구니 하나 보냈는데 답이 없어.
 
-082. DECLAN: She's home, waiting for a phone call that might take weeks. I said the basket was from you, since I can't bake.
-    데클런: 집에서 몇 주 걸릴지 모르는 전화를 기다리고 있어. 바구니는 네가 보낸 거라고 했어. 난 빵을 못 구우니까.
+082. DECLAN: She's home, waiting for a phone call that might take weeks. She thought the basket was from me, so I told her I can't bake.
+    데클런: 집에서 몇 주 걸릴지 모르는 전화를 기다리고 있어. 바구니를 내가 보낸 줄 알길래, 난 빵 못 굽는다고 말해 줬어.
 
 083. DENISE: Good, because you'd burn water. I mean it, Declan, it's ugly what they did to her, and it's ugly what that congressman is doing to all of you.
     데니스: 잘했어. 너는 물도 태울 사람이니까. 진심이야, 데클런. 그 사람들이 사미라한테 한 짓도 추하고, 그 하원의원이 너희 모두한테 하는 짓도 추해.
@@ -350,7 +350,7 @@
 112. ROSE: So is there something to worry about? You've been weird too, Dad, and it's a different kind of weird than usual.
     로즈: 그럼 걱정할 일이 있는 거야? 아빠도 이상했어. 평소랑은 다른 종류로 이상해.
 
-113. DECLAN: Things at work are complicated, and there's some of it I can't talk about, even with you. That part isn't my choice, kid.
+113. DECLAN: Things at work are complicated, and some of it I can't talk about, even with you. That part isn't my choice, kid.
     데클런: 회사 일이 좀 복잡해. 그중엔 너한테도 말 못 하는 것도 있고. 그건 아빠가 고를 수 있는 게 아니야.
 
 114. ROSE: You said that at lunch three weeks ago. So now you're the one with secrets.

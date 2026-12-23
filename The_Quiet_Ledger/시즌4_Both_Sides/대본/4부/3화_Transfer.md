@@ -149,8 +149,8 @@
 045. LENA: Maybe he was tired of German, after almost dying where people speak it.
     레나: 독일어에 질렸을 수도 있죠. 그 말을 쓰는 데서 죽을 뻔했으니까.
 
-046. OWEN: So did I, so I kept looking, and found him in another newsletter.
-    오언: 저도 그렇게 생각해서 계속 찾았고, 다른 소식지에서 찾았어요.
+046. OWEN: That's what I thought too, so I kept looking, and I found him in another newsletter.
+    오언: 저도 그렇게 생각했어요. 그래서 계속 찾았고, 다른 소식지에서 찾았어요.
 
 047. TESS: First tell me how you got it, Owen. Tell me there's no registrar.
     테스: 먼저 어떻게 구했는지 말해, 오언. 학적과는 없다고 말해 줘.
@@ -224,8 +224,8 @@
 070. MARLYS: Owen was the best labeler we ever had, and his labels are still perfect.
     말리스: 오언이 우리가 데리고 있던 애 중에 라벨을 제일 잘 붙였어요. 그 라벨들 아직도 완벽해요.
 
-071. OWEN: Thanks, Marlys, I'll call you on Sunday, I promise, and not for work.
-    오언: 고마워요, 말리스. 일요일에 전화할게요, 약속해요. 일 말고요.
+071. OWEN: Thanks, Marlys. I'll call you on Sunday, I promise, and it won't be about work.
+    오언: 고마워요, 말리스. 일요일에 전화할게요, 약속해요. 일 얘기는 안 하고요.
 
 072. MARLYS: Well, okay then, you take care, all of you. Owen, wear a hat when it gets cold, and tell your grandma I said hi. Okay, bye now, bye-bye.
     말리스: 그래, 그럼. 다들 몸조심해요. 오언, 추워지면 모자 쓰고, 할머니한테 안부 전해. 그래, 잘 있어, 안녕.
@@ -248,8 +248,8 @@
 078. LENA: In the original means in Russian, with no translations, from Pushkin to Chekhov.
     레나: 원문으로라는 건 러시아어로라는 뜻이에요. 번역 없이, 푸시킨부터 체호프까지.
 
-079. OWEN: That's exactly the course description. It says eight students took the seminar that spring, and two of them were economics majors.
-    오언: 딱 그게 과목 설명이에요. 그해 봄에 학생 여덟 명이 그 세미나를 들었고, 그중 둘이 경제학 전공이었대요.
+079. OWEN: That's almost word for word the course description. It says eight students took the seminar that spring, and two of them were economics majors.
+    오언: 과목 설명이랑 거의 토씨 하나 안 틀려요. 그해 봄에 학생 여덟 명이 그 세미나를 들었고, 그중 둘이 경제학 전공이었대요.
 
 080. TESS: And one of them is the student.
     테스: 그리고 그중 하나가 그 학생이고.

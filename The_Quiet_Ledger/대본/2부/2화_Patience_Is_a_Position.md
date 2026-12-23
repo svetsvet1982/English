@@ -35,7 +35,7 @@
 007. NINA: Reed doesn't write laws either, but he pays the people who do.
     니나: 리드도 법 안 써요. 근데 쓰는 사람들한테 돈은 내잖아요.
 
-008. DECLAN: That's a fair point, so I'll keep it in my pocket, and if the door opens, I'll use it.
+008. DECLAN: That's fair. I'll keep it in my pocket, and if the door opens, I'll use it.
     데클런: 일리 있네. 주머니에 넣어 둘게. 문이 열리면 쓰고.
 
 009. NINA: And watch his hands, because my grandmother always said you watch a man's hands when he talks about money.
@@ -89,14 +89,14 @@
 025. HOWARD: I met Callum ten years ago, at a patrons' dinner for a museum in New York. I was there because Eleanor loved the place, and he was there because rich men like to be seen near paintings.
     하워드: 캘럼은 10년 전에 뉴욕의 한 미술관 후원회 만찬에서 만났네. 난 엘리너가 그곳을 좋아해서 갔고, 그 친구는 부자들이 그림 근처에 서 있는 모습을 보이고 싶어 해서 왔지.
 
-026. DECLAN: And you've been friends ever since, for ten whole years?
-    데클런: 그때부터 쭉 친구였어요? 10년 내내요?
+026. DECLAN: And you've been friends ever since?
+    데클런: 데클런: 그때부터 쭉 친구였어요?
 
-027. HOWARD: Calling it friends is generous. Once a month he buys me trout and asks about the world, and I tell him what's in The Economist.
-    하워드: 친구라기엔 과하지. 한 달에 한 번 그 친구가 나한테 송어를 사 주고 세상 돌아가는 얘길 묻네. 난 이코노미스트에 나온 얘길 해 주고.
+027. HOWARD: Calling it friends is generous. Once a month he buys me trout and asks about the world, and I tell him what's in the business weeklies.
+    하워드: 친구라기엔 과하지. 한 달에 한 번 그 친구가 나한테 송어를 사 주고 세상 돌아가는 얘길 묻네. 난 경제 주간지에 나온 얘길 해 주고.
 
-028. DECLAN: You're telling me he pays for dinner so you can read him The Economist?
-    데클런: 이코노미스트 읽어 주는 대가로 그 사람이 저녁을 산다는 거예요?
+028. DECLAN: You're telling me he pays for dinner so you can read him the business weeklies?
+    데클런: 경제 주간지 읽어 주는 대가로 그 사람이 저녁을 산다는 거예요?
 
 029. HOWARD: Word for word, some nights, because Callum doesn't read. Hearing it from a government man makes him feel he's been told a secret.
     하워드: 어떤 날은 토씨 하나 안 바꾸고. 캘럼은 책을 안 읽거든. 정부 사람한테서 들으면 무슨 비밀이라도 들은 기분이 드는 거지.
@@ -113,8 +113,8 @@
 033. HOWARD: Ah, that's aggressive, and very Dorchester. Knight to c3. Now, here's the part you'll like even less.
     하워드: 아, 공격적이군. 아주 도체스터다워. 나이트 c3. 자, 이제 자네가 더 싫어할 부분이야.
 
-034. DECLAN: There's a part I'll like even less than hearing about The Economist?
-    데클런: 이코노미스트 얘기보다 더 싫은 부분이 있어요?
+034. DECLAN: There's a part I'll like even less than hearing about the business weeklies?
+    데클런: 경제 주간지 얘기보다 더 싫은 부분이 있어요?
 
 035. HOWARD: Callum told me you were at his dinner in January, the gala at the Wardman Club. He described a man from Boston who counted the forks and made a joke about hoodies, and I knew it was you before he finished the sentence.
     하워드: 캘럼이 1월에 자네가 자기 만찬에 왔었다고 하더군. 워드먼 클럽 갈라 말이야. 포크 개수를 세고 후드티 농담을 하던 보스턴 남자 얘기를 하는데, 말이 끝나기도 전에 자네란 걸 알았지.
@@ -149,7 +149,7 @@
 045. HOWARD: It's always dry, because Lydia Farr has used the same caterer for years. Now I'll ask you a question, and you can lie to me if you like. You're working with a reporter, aren't you?
     하워드: 늘 퍽퍽하지. 리디아 파가 몇 년째 같은 업체를 쓰거든. 이제 내가 하나 묻지. 거짓말해도 좋네. 자네, 기자랑 일하고 있지?
 
-046. DECLAN: Who told you that, and why would they think so?
+046. DECLAN: Who told you that? Why would anyone think so?
     데클런: 누가 그래요? 왜 그렇게 생각한대요?
 
 047. HOWARD: Callum says the young woman with you looked like a reporter whose work he'd once read. Callum is a fool about many things, but he never forgets a face that might cost him money.
@@ -167,7 +167,7 @@
 051. HOWARD: I'm not asking what you found, I'm reminding you of something. When you left, you were read out, and I want to know if you remember what that means.
     하워드: 뭘 찾았는지 묻는 게 아니야. 하나 상기시켜 주는 거지. 자네가 나갈 때 '리드 아웃'됐잖나. 그게 무슨 뜻인지 기억하나?
 
-052. DECLAN: Of course I remember, because I signed the papers on my last day.
+052. DECLAN: Of course I remember. I signed the papers on my last day.
     데클런: 당연히 기억하죠. 마지막 날 서류에 서명했는데요.
 
 053. HOWARD: Humor an old man and say it out loud. I like hearing you explain things, because you were always better at it than me.
@@ -191,8 +191,8 @@
 059. HOWARD: It's chess. Bishop to b5. And yes, it's a small warning, but it's about Callum, not about you. He has lawyers who enjoy their work.
     하워드: 체스지. 비숍 b5. 그리고 그래, 작은 경고야. 근데 자네가 아니라 캘럼에 대한 거네. 그 친구한텐 자기 일을 즐기는 변호사들이 있거든.
 
-060. DECLAN: What exactly do you mean by that, in plain English?
-    데클런: 그게 정확히 무슨 뜻이에요? 쉽게 말해서요.
+060. DECLAN: Meaning what, in plain English?
+    데클런: 데클런: 쉽게 말하면 무슨 뜻이에요?
 
 061. HOWARD: I mean he sues people for fun, the way other men play golf. If your reporter prints one sentence she can't prove, he won't argue with her, because he'll simply buy her afternoons for the next three years.
     하워드: 다른 남자들이 골프 치듯 그 친구는 재미로 소송을 건다는 뜻이야. 자네 기자가 증명 못 하는 문장 하나라도 내보내면, 캘럼은 말싸움 안 하네. 그냥 앞으로 3년 치 오후를 사 버리지.
@@ -263,7 +263,7 @@
 083. HOWARD: Not in this house, my boy. You don't have a need to know anymore, and neither of us can forget that on a Sunday.
     하워드: 이 집에선 안 되네, 얘야. 자넨 이제 '알 필요'가 없는 사람이야. 일요일이라고 우리 둘 다 그걸 잊을 순 없지.
 
-084. DECLAN: You're right, and I'm sorry, because I shouldn't have asked.
+084. DECLAN: You're right. I'm sorry, I shouldn't have asked.
     데클런: 맞아요, 죄송해요. 묻지 말았어야 했는데.
 
 085. HOWARD: Don't apologize for asking. Apologize for losing your knight, which you're about to do, because my bishop takes f6.
@@ -293,10 +293,10 @@
 093. HOWARD: Michael is doing better, and thank you for asking about him.
     하워드: 마이클은 나아지고 있네. 그 애 안부를 물어 줘서 고맙군.
 
-094. DECLAN: That's good, Howard, and I mean that, so tell him I said hi.
+094. DECLAN: That's good, Howard, I mean that. Tell him I said hi.
     데클런: 다행이네요, 하워드. 진심이에요. 제가 안부 전하더라고 해 주세요.
 
-095. HOWARD: I'm glad too. Now for something much more important: I caught a beautiful brown trout last Saturday, which was my first real fish of the year.
+095. HOWARD: I'm glad too. Now for something much more important: I caught a beautiful brown trout last Saturday, my first real fish of the year.
     하워드: 나도 다행이라 생각하네. 자, 이제 훨씬 더 중요한 얘기. 지난 토요일에 아주 멋진 브라운 송어를 잡았네. 올해 첫 진짜 물고기야.
 
 096. DECLAN: In March? Isn't the water still too cold for fishing?
@@ -326,7 +326,7 @@
 104. DECLAN: Mine has fewer fish and more lawyers in it, and a lot more question marks.
     데클런: 제 건 물고기는 적고 변호사는 많아요. 물음표는 훨씬 더 많고요.
 
-105. HOWARD: Write it down anyway, because memory is a liar with very good manners that agrees with whatever you want to believe. A number on paper doesn't care what you want.
+105. HOWARD: Write it down anyway. Memory is a liar with very good manners; it agrees with whatever you want to believe. A number on paper doesn't care what you want.
     하워드: 그래도 적게. 기억이란 아주 예의 바른 거짓말쟁이라서, 자네가 믿고 싶은 거라면 뭐든 맞장구쳐 주지. 종이 위 숫자는 자네가 뭘 원하든 신경 안 써.
 
 106. DECLAN: You taught me that in 2005, during my second week on the job.
@@ -359,7 +359,7 @@
 115. HOWARD: Give Rose my love, and tell her chapter four is the best part of the book. And Declan, sleep tonight, because whatever you were carrying when you came in, you can put it down now.
     하워드: 로즈한테 안부 전해 주고, 그 책은 4장이 제일 좋다고 하게. 그리고 데클런, 오늘 밤엔 자게. 들어올 때 뭘 짊어지고 왔든, 이제 내려놔도 돼.
 
-116. NINA: It's five-forty, and I was about to call the police, so how did it go?
+116. NINA: It's five-forty, and I was about to call the police. How did it go?
     니나: 5시 40분이에요. 경찰 부르기 직전이었어요. 그래서 어떻게 됐어요?
 
 117. DECLAN: I lost in thirty-one moves, and in between he explained everything.
@@ -368,8 +368,8 @@
 118. NINA: What do you mean by everything? Start at the beginning and don't skip anything.
     니나: 다라니 뭘요? 처음부터, 하나도 빼지 말고 말해 봐요.
 
-119. DECLAN: He met Reed ten years ago at a museum dinner in New York. Once a month, Reed buys him trout and asks about the world, and Howard tells him what's in The Economist. He says Security knows about every dinner because he files the paperwork.
-    데클런: 10년 전에 뉴욕 미술관 만찬에서 리드를 만났대. 한 달에 한 번 리드가 송어를 사 주면서 세상 얘길 묻고, 하워드는 이코노미스트에 나온 얘길 해 준대. 서류를 내니까 보안국도 저녁 하나하나 다 안대.
+119. DECLAN: He met Reed at a museum dinner ten years ago. Once a month, Reed buys him trout and asks about the world, and Howard tells him what's in the business weeklies. Security knows about every dinner, because he files the paperwork.
+    데클런: 10년 전에 뉴욕 미술관 만찬에서 리드를 만났대. 한 달에 한 번 리드가 송어를 사 주면서 세상 얘길 묻고, 하워드는 경제 주간지에 나온 얘길 해 준대. 서류를 내니까 보안국도 저녁 하나하나 다 안대.
 
 120. NINA: And you believe him, just like that?
     니나: 그리고 당신은 그걸 그냥 믿고요?
@@ -377,7 +377,7 @@
 121. DECLAN: I checked, Nina, on my phone in his driveway. The museum's donor list is online, and it shows Howard and Eleanor Pruitt as patrons going back ten years. That checks out.
     데클런: 확인했어, 니나. 그 집 진입로에서 휴대폰으로. 미술관 기부자 명단이 온라인에 있는데, 하워드와 엘리너 프루잇이 10년 전부터 후원자로 나와. 그건 맞아.
 
-122. NINA: What about the gala, and did Reed ever ask about you?
+122. NINA: What about the gala? Did Reed ever ask about you?
     니나: 갈라는요? 리드가 당신에 대해 물은 적 있대요?
 
 123. DECLAN: He told me before I could ask. Reed described me to him in January as the Boston guy who counted forks.
@@ -404,7 +404,7 @@
 130. NINA: You sound like somebody who just lost at chess twice in one afternoon.
     니나: 오후 한나절에 체스 두 판 연속 진 사람 같잖아요.
 
-131. DECLAN: Because I brought three questions, and I didn't have to ask any of them, since he answered every one before I opened my mouth. Howard never answers anything before you ask, and he hasn't once in twenty years.
+131. DECLAN: Because I brought three questions, and he answered every one before I opened my mouth. In twenty years, Howard has never once answered anything before you asked.
     데클런: 질문을 세 개 가져갔는데, 하나도 물을 필요가 없었으니까. 내가 입 열기도 전에 전부 대답했거든. 하워드는 묻기 전에 대답하는 사람이 아니야. 20년 동안 한 번도 그런 적 없어.
 
 132. NINA: Unless, of course, he already knew exactly what you'd ask.
@@ -416,7 +416,7 @@
 134. NINA: You said your old boss was the one who taught you that.
     니나: 그거 옛 상사한테 배웠다고 했잖아요.
 
-135. DECLAN: He did, because Howard taught me that. And today, everything he told me was true, from the museum to the dinners to the paperwork, and I checked every piece I could check.
+135. DECLAN: Right. Howard taught me that. And today, everything he told me was true, from the museum to the dinners to the paperwork, and I checked every piece I could check.
     데클런: 맞아, 하워드가 가르쳐 줬어. 그리고 오늘 그 사람이 한 말은 미술관부터 저녁, 서류까지 전부 사실이었어. 확인할 수 있는 건 다 확인했어.
 
 136. NINA: So then what's the other ten percent?

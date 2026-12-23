@@ -17,7 +17,7 @@
 001. LENA: Slow down, Declan. You're walking like the café might close before we get there.
     레나: 천천히 좀 가요, 데클런. 우리 도착하기 전에 카페가 문이라도 닫을 것처럼 걷네요.
 
-002. DECLAN: Tess said exactly that to me on this street two years ago. I walk fast here because last time, Viktor knew which hotel I slept in.
+002. DECLAN: Tess said the same thing to me on this street two years ago. I walk fast here because last time, Viktor knew which hotel I slept in.
     데클런: 2년 전에 이 길에서 테스가 나한테 똑같은 말을 했어. 여기선 빨리 걷게 돼. 지난번엔 빅토르가 내가 어느 호텔에서 자는지 알고 있었거든.
 
 003. LENA: That's why Tess booked us through the embassy this time. Even I don't know our hotel's real name.
@@ -398,8 +398,8 @@
 128. TESS: That's not nothing. That's a man telling you there's an invoice.
     테스: 그건 아무것도 아닌 게 아니야. 청구서가 있다고 말해 주는 거지.
 
-129. DECLAN: That's exactly how I heard it. He didn't say there was no paper, Tess. He said he won't discuss the paper.
-    데클런: 나도 딱 그렇게 들었어요. 종이가 없다고는 안 했어요, 테스. 그 종이에 대해 얘기 안 하겠다고 했지.
+129. DECLAN: That's how I heard it too. He didn't say there was no paper, Tess. He said he won't discuss the paper.
+    데클런: 나도 그렇게 들었어요. 종이가 없다고는 안 했어요, 테스. 그 종이에 대해 얘기 안 하겠다고 했지.
 
 130. TESS: Did Lechner end it early, the way she threatened to last time?
     테스: 레흐너가 지난번에 경고한 것처럼 일찍 끝냈어?

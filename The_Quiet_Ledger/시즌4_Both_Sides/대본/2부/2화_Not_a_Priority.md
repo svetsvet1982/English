@@ -227,7 +227,7 @@
 071. TESS: In eighteen years, I've had cases turned down a hundred times. They said it was too small, or too old, or too expensive.
     테스: 18년 동안 사건이 퇴짜 맞은 게 백 번은 돼. 너무 작다, 너무 오래됐다, 너무 비싸다, 그랬지.
 
-072. DECLAN: And this time nobody said those.
+072. DECLAN: And this time nobody said any of that.
     데클런: 근데 이번엔 그런 말을 아무도 안 했죠.
 
 073. TESS: Nobody ever told me a case was too political to open. He didn't say it either, not exactly, but I heard it in the hallway part.

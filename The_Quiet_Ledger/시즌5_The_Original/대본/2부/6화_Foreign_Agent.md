@@ -207,8 +207,8 @@
 064. LENA: I thought it meant you. I've been checking your street on my phone every night since November. I'm almost relieved that it only means a bank.
     레나: 당신을 말하는 줄 알았어요. 11월부터 매일 밤 휴대폰으로 당신 동네 거리를 확인했어요. 그냥 은행 얘기라니 거의 안심이 될 정도예요.
 
-065. DECLAN: You've never bought a bagel with fifteen cents.
-    데클런: 15센트로 베이글 사 본 적 없죠?
+065. DECLAN: Relieved? Lena, I paid for breakfast with my mother's parking money.
+    데클런: 안심이요? 레나, 난 오늘 아침을 엄마가 준 주차비로 사 먹었어요.
 
 066. LENA: It's not only a bank, and you know that. First they put a label on you on television, and then the label quietly opens doors for everybody else who wants a piece of you.
     레나: 그냥 은행이 아니에요. 당신도 알잖아요. 먼저 TV에서 꼬리표를 붙이고, 그다음엔 그 꼬리표가 당신을 노리는 다른 모든 사람한테 조용히 문을 열어 주는 거예요.
@@ -360,7 +360,7 @@
 115. DECLAN: Here's a fact you can print. The FBI's lab found that page was written in HB pencil, and I've used 2B since nineteen ninety-nine.
     데클런: 인쇄할 수 있는 사실 하나 줄게요. FBI 감식실은 그 페이지가 HB 연필로 쓰였다고 했어요. 난 1999년부터 2B만 써요.
 
-116. NINA: That's very specific and very boring, which is exactly what I need. Anything about the bank? I heard a rumor this morning.
+116. NINA: That's very specific and very boring, which is just what I need. Anything about the bank? I heard a rumor this morning.
     니나: 아주 구체적이고 아주 지루하네요. 딱 내가 필요한 거예요. 은행 얘기는요? 오늘 아침에 소문을 들었어요.
 
 117. DECLAN: Don't write about my bank yet, Nina. My lawyer sends a letter today. Write about it when they answer, or when they don't.
@@ -426,8 +426,8 @@
 137. LENA: Is Frankie really buying the meat?
     레나: 프랭키가 진짜 고기를 산다고요?
 
-138. DECLAN: Worry about the meat. Frankie grills until the fire department comes.
-    데클런: 고기를 걱정해요. 프랭키는 소방차가 올 때까지 굽거든요.
+138. DECLAN: He is, so worry about the meat. Frankie grills until the fire department comes.
+    데클런: 산대요. 그러니까 고기를 걱정해요. 프랭키는 소방차가 올 때까지 굽거든요.
 
 139. LENA: Say it in numbers, Declan. What does today look like in your book?
     레나: 숫자로 말해요, 데클런. 오늘은 당신 장부에 어떻게 적혀 있어요?

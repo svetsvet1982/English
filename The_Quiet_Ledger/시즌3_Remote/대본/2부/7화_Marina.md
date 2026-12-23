@@ -20,8 +20,8 @@
 002. DECLAN: Good morning, Captain. I see you brought a folder instead of excuses.
     데클런: 좋은 아침이에요, 경감님. 오늘은 핑계 대신 서류철을 들고 오셨네요.
 
-003. HAMAD: The folder is for you. Before you flew home, you brought me the receptionist's statement and the receipts from the gold souk, which is exactly what I asked for on the first day.
-    하마드: 이 서류철은 월시 씨 겁니다. 귀국하시기 전에 접수원 진술서와 금 시장 영수증을 가져오셨지요. 제가 첫날 부탁드린 게 정확히 그거였습니다.
+003. HAMAD: The folder is for you. Before you flew home, you brought me the receptionist's statement and the receipts from the gold souk, which is what I asked for on the first day.
+    하마드: 이 서류철은 월시 씨 겁니다. 귀국하시기 전에 접수원 진술서와 금 시장 영수증을 가져오셨지요. 제가 첫날 부탁드린 게 그거였습니다.
 
 004. LENA: You asked for evidence, and we brought it. We thought that was the problem.
     레나: 증거를 달라고 하셔서 가져왔죠. 저흰 그게 문제인 줄 알았어요.
@@ -92,8 +92,8 @@
 026. HAMAD: It means a good request opens more doors than a loud one, and a rude guest is remembered in this city for twenty years.
     하마드: 좋은 부탁이 큰소리보다 더 많은 문을 연다는 뜻입니다. 그리고 무례한 손님은 이 도시에서 20년 동안 기억됩니다.
 
-027. DECLAN: My mother runs her kitchen exactly the same way. You'd like her, and she'd make you eat three helpings to prove it.
-    데클런: 우리 엄마가 부엌을 딱 그렇게 운영해요. 경감님도 엄마를 좋아하실 거고, 엄마는 그걸 증명하라고 세 그릇을 먹이실 거예요.
+027. DECLAN: My mother runs her kitchen the same way. You'd like her, and she'd make you eat three helpings to prove it.
+    데클런: 우리 엄마가 부엌을 그렇게 운영해요. 경감님도 엄마를 좋아하실 거고, 엄마는 그걸 증명하라고 세 그릇을 먹이실 거예요.
 
 028. HAMAD: In my mother's house, it is four helpings, and you must refuse three times before you accept. And thank you, by the way, for the gold receipts, because my officers checked every one.
     하마드: 제 어머니 집에서는 네 그릇이고, 받기 전에 세 번은 사양해야 합니다. 그건 그렇고 금 영수증 고맙습니다. 우리 경관들이 하나하나 다 확인했습니다.
@@ -116,8 +116,8 @@
 034. DECLAN: Service charges are my favorite part of any building, Mister Mansour.
     데클런: 관리비는 어느 건물에서든 제가 제일 좋아하는 부분이에요, 만수르 씨.
 
-035. KARIM: You'd be surprised, because residents lie about them every single quarter.
-    카림: 놀라실 겁니다. 입주자들이 분기마다 그걸로 거짓말을 하거든요.
+035. KARIM: Then you'll like this building, because residents argue about them every single quarter.
+    카림: 그럼 이 건물이 마음에 드실 겁니다. 입주자들이 분기마다 그걸로 싸우거든요.
 
 036. LENA: How do service charges work here? Who pays what, and when?
     레나: 여기 관리비는 어떻게 돌아가요? 누가 뭘, 언제 내요?
@@ -155,8 +155,8 @@
 047. LENA: So the apartments came first, and Qasr was born later to pay for them.
     레나: 그러니까 아파트가 먼저 있었고, 콰스르는 그 돈을 내려고 나중에 태어난 거네요.
 
-048. DECLAN: It's not backwards for a family, though. You buy the house first, and then you get a second job to pay the mortgage. Who lives in each one, Mister Mansour?
-    데클런: 가족이라면 거꾸로가 아니지. 집을 먼저 사고, 그다음에 대출 갚으려고 부업을 구하잖아. 만수르 씨, 각 집에 누가 살아요?
+048. DECLAN: It sounds backwards, but families do it all the time. You buy the house first, and then you get a second job to pay the mortgage. Who lives in each one, Mister Mansour?
+    데클런: 거꾸로 같지만 가족들은 늘 그래. 집을 먼저 사고, 그다음에 대출 갚으려고 부업을 구하잖아. 만수르 씨, 각 집에 누가 살아요?
 
 049. KARIM: The thirty-eighth floor is rented to an engineer and his family from Hamburg, through an agency. They pay rent to the agency, and they have never met the owner.
     카림: 38층은 함부르크에서 온 엔지니어 가족이 중개업체를 통해 빌려 살고 있습니다. 월세는 중개업체에 내고, 집주인은 한 번도 본 적이 없어요.
@@ -245,8 +245,8 @@
 077. DECLAN: My grandmother kept plastic on her sofa for forty years, but at least she let the priest sit on it at Christmas.
     데클런: 우리 할머니도 소파에 비닐을 40년 씌워 두셨어요. 그래도 성탄절엔 신부님은 앉게 해 주셨죠.
 
-078. LENA: The clock on the oven is right, Walsh. It says ten fifteen, and that's exactly the time on my phone.
-    레나: 오븐 시계가 맞아요, 월시. 10시 15분인데, 제 휴대폰 시간이랑 정확히 같아요.
+078. LENA: The clock on the oven is right, Walsh. It says ten fifteen, the same as my phone.
+    레나: 오븐 시계가 맞아요, 월시. 10시 15분, 제 휴대폰 시간이랑 같아요.
 
 079. KARIM: The cleaners set it after every electrical inspection. It's on their checklist, together with the taps and the drains.
     카림: 전기 점검이 끝날 때마다 청소부들이 맞춰 둡니다. 체크리스트에 있어요. 수도꼭지랑 배수구랑 같이요.

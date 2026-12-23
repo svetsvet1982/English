@@ -32,7 +32,7 @@
 006. DECLAN: Six fifty for burnt water in a paper cup, and somewhere in Dorchester a Dunkin' manager just felt a sharp pain in his chest.
     데클런: 종이컵에 탄 물 담아 주고 6달러 50센트라니. 지금 도체스터 어딘가에서 던킨 점장 하나가 가슴을 움켜쥐었을 거다.
 
-007. NINA: You're welcome, and what happened to your office? It looks like a printer exploded in here while you weren't looking.
+007. NINA: You're welcome. What happened to your office? It looks like a printer exploded in here while you weren't looking.
     니나: 천만에요. 근데 사무실은 왜 이래요? 한눈판 사이에 프린터가 폭발한 것 같잖아요.
 
 008. DECLAN: It's organized, I promise. The left wall is Harbor Light, the right wall is Sheridan Basin, and the string running down the middle is the money.
@@ -50,8 +50,8 @@
 012. DECLAN: Since the funeral I've done exactly one thing, which is to track every wire transfer that left Harbor Light Advisors in New York and landed at Sheridan Basin Holdings in Wyoming, with the date, amount, bank and time of day.
     데클런: 장례식 이후로 딱 한 가지만 했어. 뉴욕의 하버 라이트 어드바이저스에서 나가서 와이오밍의 셰리든 베이슨 홀딩스에 도착한 전신 송금을 전부 추적했지. 날짜, 금액, 은행, 시각까지.
 
-013. NINA: Remind me what a wire is, exactly, in technical terms, because I know it's not a check, but that's about all I know.
-    니나: 전신 송금이 기술적으로 정확히 뭔지 다시 말해 줘요. 수표가 아니라는 건 아는데, 아는 게 딱 거기까지라서요.
+013. NINA: Remind me what a wire is, technically. I know it's not a check, but that's about all I know.
+    니나: 니나: 전신 송금이 기술적으로 뭔지 다시 말해 줘요. 수표가 아니라는 건 아는데, 아는 게 딱 거기까지라서요.
 
 014. DECLAN: It's not a check. A wire is a direct bank-to-bank transfer, so the money moves in hours, and every one leaves a record of who sent it, who got it, how much, and when.
     데클런: 수표 아니야. 전신 송금은 은행에서 은행으로 바로 보내는 거라서 돈이 몇 시간 만에 움직이고, 건마다 누가 보냈고 누가 받았고 얼마고 언제인지 기록이 남아.
@@ -77,14 +77,14 @@
 021. NINA: Well, I'm tired, but I'm not going home, so you might as well keep talking.
     니나: 뭐, 나 지치긴 했는데 집엔 안 가요. 그러니까 계속 말하는 게 좋을 거예요.
 
-022. DECLAN: Good, because this is where it gets weird, so take a look at this column with the amounts.
+022. DECLAN: Good, because this is where it gets weird. Take a look at this column with the amounts.
     데클런: 잘됐네, 여기서부터 이상해지거든. 이 금액 열 좀 봐.
 
 023. NINA: I see lots of zeros here, like two million, five hundred thousand, and three million even.
     니나: 0이 잔뜩 보이네요. 200만, 50만, 그리고 딱 300만.
 
-024. DECLAN: Exactly, they're round numbers. When people move money for a real business reason, they think in round numbers, like two million for this and half a million for that, because human brains like zeros.
-    데클런: 바로 그거야, 딱 떨어지는 숫자지. 사람들이 진짜 사업상 이유로 돈을 옮길 땐 이건 200만, 저건 50만, 이렇게 딱 떨어지게 생각해. 사람 머리는 0을 좋아하거든.
+024. DECLAN: Right, they're all round numbers. When people move money for a real business reason, they think in round numbers, like two million for this and half a million for that, because human brains like zeros.
+    데클런: 데클런: 그렇지, 전부 딱 떨어지는 숫자야. 사람들이 진짜 사업상 이유로 돈을 옮길 땐 이건 200만, 저건 50만, 이렇게 딱 떨어지게 생각해. 사람 머리는 0을 좋아하거든.
 
 025. NINA: Okay, I get that people like zeros, but where are you going with this?
     니나: 좋아요, 사람들이 0 좋아하는 건 알겠는데, 그래서 하려는 말이 뭐예요?
@@ -113,7 +113,7 @@
 033. NINA: Okay, that's strange, but is it strange-strange, or is it just the kind of strange that only an accountant would notice?
     니나: 좋아요, 이상하긴 하네요. 근데 진짜 이상한 거예요, 아니면 회계사만 알아채는 그런 이상함이에요?
 
-034. DECLAN: Keep scrolling and you'll see it. In June it's the same amount in three wires, two days apart, and September and November look exactly the same.
+034. DECLAN: Keep scrolling and you'll see it. In June it's the same amount in three wires, two days apart, and September and November look the same.
     데클런: 계속 내려 보면 보여. 6월에도 같은 금액이 이틀 간격으로 세 번 나가고, 9월이랑 11월도 똑같아.
 
 035. NINA: Oh my God, it's like a heartbeat that keeps coming back every few months.
@@ -146,7 +146,7 @@
 044. DECLAN: It's more like handwriting. You can change your name and wear gloves, but your handwriting follows you, and my old boss taught me that. He used to say every launderer thinks he's invisible, and every one of them signs his work without knowing it.
     데클런: 필체에 더 가깝지. 이름을 바꾸고 장갑을 껴도 필체는 따라와. 내 옛날 상사가 가르쳐 준 거야. 돈세탁하는 놈들은 다 자기가 안 보인다고 생각하는데, 하나같이 자기도 모르게 작품에 서명을 남긴다고 늘 그러셨지.
 
-045. NINA: Your old boss sounds smart, so is he still around, or did he retire too?
+045. NINA: Your old boss sounds smart. Is he still around, or did he retire too?
     니나: 그 옛날 상사, 똑똑한 분 같네요. 아직 현역이에요, 아니면 그분도 은퇴했어요?
 
 046. DECLAN: He's still around, and he's the best teacher I ever had. He could read a spreadsheet the way other people read a face, and he never raised his voice once in twenty years.
@@ -215,8 +215,8 @@
 067. NINA: You don't know that I'd print it, because honestly, you don't know me that well yet.
     니나: 내가 쓸지 안 쓸지 당신이 어떻게 알아요. 솔직히 아직 날 그렇게 잘 알지도 못하면서.
 
-068. DECLAN: Nina, you'd print it, because that's your job and you're good at it. Honestly, I'd be disappointed if you didn't.
-    데클런: 니나, 넌 쓸 거야. 그게 네 일이고 넌 그 일을 잘하니까. 솔직히 안 쓰면 실망할 거야.
+068. DECLAN: Nina, you'd print it, because that's your job and you're good at it. I'd be disappointed if you didn't.
+    데클런: 데클런: 니나, 넌 쓸 거야. 그게 네 일이고 넌 그 일을 잘하니까. 안 쓰면 오히려 실망할 거야.
 
 069. NINA: So that's what you really think of me, that I'm a reporter who'd burn her own partner for a headline.
     니나: 그러니까 그게 날 보는 진짜 시각이네요. 헤드라인 하나 때문에 자기 파트너를 팔아넘길 기자라는 거.
@@ -272,7 +272,7 @@
 086. DECLAN: Nina, it's after midnight, so at least let me walk you down to your car.
     데클런: 니나, 자정 넘었어. 차까지만이라도 데려다줄게.
 
-087. NINA: I locked the door on the way in, so I'm pretty sure I can unlock it on the way out, so goodnight, Declan.
+087. NINA: I locked the door on the way in, so I'm pretty sure I can unlock it on the way out. Goodnight, Declan.
     니나: 들어올 때 내가 문 잠갔으니까, 나갈 때도 내가 열 수 있어. 그러니까 잘 자, 데클런.
 
 088. DECLAN: Please text me when you get home, even if it's just one word.
@@ -281,7 +281,7 @@
 089. MO: Look at this, you're here before noon, so either you slept in your clothes or you didn't sleep at all.
     모: 이것 봐라, 정오도 안 됐는데 와 있네. 옷 입은 채로 잤거나 아예 못 잤거나 둘 중 하나겠다.
 
-090. DECLAN: It was option two, so I'll take a coffee, please, the worst you've got, because I deserve it.
+090. DECLAN: It was option two. Give me a coffee, the worst you've got, because I deserve it.
     데클런: 2번이야. 커피 줘, 제일 맛없는 걸로. 난 그래도 싸.
 
 091. MO: All my coffee is the worst I've got. So where's that reporter of yours today?
@@ -305,7 +305,7 @@
 097. MO: Staffers drink in here every night, and after two beers they tell each other everything. The ones who last are the ones who learn which secrets are theirs and which belong to somebody else.
     모: 보좌관들이 매일 밤 여기서 마시는데, 맥주 두 잔이면 서로한테 다 털어놔. 오래 버티는 애들은 어떤 비밀이 자기 거고 어떤 게 남의 건지 배운 애들이야.
 
-098. DECLAN: That's exactly my problem, Mo, because this one isn't mine, so I can't give it away.
+098. DECLAN: That's my problem, Mo. This one isn't mine, so I can't give it away.
     데클런: 그게 딱 내 문제야, 모. 이건 내 비밀이 아니라서, 내가 남한테 줄 수가 없어.
 
 099. MO: Then give her something that is yours. People don't need the whole story, Declan. They just need to know you're not lying to them.
@@ -329,7 +329,7 @@
 105. MO: Then he's honest and annoying. Most of my regulars are one or the other, but you're both, so drink your coffee.
     모: 그럼 정직하고 짜증 나는 놈이네. 내 단골들은 대부분 둘 중 하나인데, 넌 둘 다야. 커피나 마셔.
 
-106. DECLAN: This is honestly terrible, so how much do I owe you for it?
+106. DECLAN: This is honestly terrible. How much do I owe you?
     데클런: 이거 진짜 끔찍하다. 그래서 얼마야?
 
 107. MO: It's seven, same as last month, and you complain about it every single time.
@@ -371,7 +371,7 @@
 119. DECLAN: Number one is that whoever built this pattern has been using it for more than ten years. That's not a fund's habit, because funds hire new people and change banks and software, so this is one person's handwriting, and it hasn't changed.
     데클런: 첫째, 이 패턴을 만든 사람은 10년 넘게 이걸 써 왔어. 펀드의 습관이 아니야. 펀드는 사람도 새로 뽑고 은행도 소프트웨어도 바꾸거든. 그러니까 이건 한 사람의 필체고, 그게 안 변한 거야.
 
-120. NINA: So are you saying it's Callum Reed who's behind this?
+120. NINA: So are you saying Callum Reed is behind this?
     니나: 그럼 이 뒤에 있는 게 캘럼 리드라는 거예요?
 
 121. DECLAN: Maybe it is and maybe it isn't. Reed's the face on the money, but I'm not sure he's the hand on the pen.
@@ -389,7 +389,7 @@
 125. DECLAN: I didn't say anything about Cyprus, just so we're clear.
     데클런: 난 키프로스에 대해 아무 말도 안 했어. 분명히 해 두자고.
 
-126. NINA: You didn't have to say it, because your face said it for you.
+126. NINA: You didn't have to say it. Your face said it for you.
     니나: 말 안 해도 돼요. 얼굴이 대신 말해 줬으니까.
 
 127. DECLAN: Then my face needs its own secrecy agreement.
@@ -404,7 +404,7 @@
 130. NINA: That's not comforting at all, Declan.
     니나: 하나도 위로가 안 되네요, 데클런.
 
-131. DECLAN: It wasn't supposed to be comforting, because comfort isn't my department.
+131. DECLAN: It wasn't supposed to be. Comfort isn't my department.
     데클런: 위로하려고 한 말 아니야. 위로는 내 담당이 아니거든.
 
 132. NINA: Then explain the rules to me, not the file, just the rules. If I'm working with a man who can't finish his sentences, I want to know who's holding the eraser.

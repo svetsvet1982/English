@@ -44,7 +44,7 @@
 010. DECLAN: That's the whole thing? No footnotes, and no "on the other hand"?
     데클런: 그게 전부야? 각주도 없고, "다른 한편으로는"도 없고?
 
-011. OWEN: There's a page of citations underneath, but the opinion is those two sentences. The judge asked for it, and the government handed it over exactly as written.
+011. OWEN: There's a page of citations underneath, but the opinion is those two sentences. The judge asked for it, and the government handed it over as written.
     오언: 밑에 인용이 한 쪽 있긴 한데, 의견 자체는 그 두 문장이에요. 판사가 요구했고, 정부가 쓴 그대로 넘겼어요.
 
 012. DECLAN: So it isn't a leak. It's an exhibit the government filed against itself.
@@ -431,8 +431,8 @@
 139. LENA: Data, Declan. My grandmother would already like this judge.
     레나: 다타예요, 데클런. 우리 할머니는 벌써 이 판사가 마음에 들었을 거예요.
 
-140. DECLAN: Your grandmother would like the clerk more. The clerk didn't explain anything, just told everybody exactly what the page said.
-    데클런: 할머니는 서기실 직원을 더 좋아했을 거예요. 아무것도 설명 안 하고, 그 쪽에 뭐라고 적혀 있는지만 정확히 말했으니까요.
+140. DECLAN: Your grandmother would like the clerk more. The clerk explained nothing and simply told everybody what the page said.
+    데클런: 할머니는 서기실 직원을 더 좋아했을 거예요. 아무것도 설명 안 하고, 그 쪽에 뭐라고 적혀 있는지만 말했으니까요.
 
 141. LENA: Then say it the way you'll write it.
     레나: 그럼 적을 그대로 말해 봐요.

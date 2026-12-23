@@ -407,8 +407,8 @@
 131. LENA: Walsh, it's almost midnight. Why are you standing in the hallway with your phone? Is it Rose?
     레나: 월시, 거의 자정이에요. 왜 휴대폰 들고 복도에 서 있어요? 로즈예요?
 
-132. DECLAN: Deniz just called. She sounded like she'd found money in an old coat.
-    데클런: 방금 데니즈가 전화했어요. 낡은 외투에서 돈 찾은 사람 같은 목소리였어요.
+132. DECLAN: Deniz just called. She sounded like somebody who'd just won the church raffle.
+    데클런: 방금 데니즈가 전화했어요. 성당 경품 추첨에 막 당첨된 사람 같은 목소리였어요.
 
 133. LENA: At this hour? What did she say?
     레나: 이 시간에요? 뭐라고 했어요?

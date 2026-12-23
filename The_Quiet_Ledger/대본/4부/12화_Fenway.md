@@ -14,8 +14,8 @@
 
 ## 대본
 
-001. FRANKIE: There he is, the smart one! I got you a large regular, and if you say one word about D.C. coffee, I'm drinking it myself.
-    프랭키: 왔네, 우리 똑똑이! 라지 레귤러 사 놨다. D.C. 커피 얘기 한 마디만 하면 내가 마셔 버린다.
+001. FRANKIE: There he is, the smart one! I got you a large regular, and if you say one word about Washington coffee, I'm drinking it myself.
+    프랭키: 왔네, 우리 똑똑이! 라지 레귤러 사 놨다. 워싱턴 커피 얘기 한 마디만 하면 내가 마셔 버린다.
 
 002. DECLAN: That's a large regular from a real Dunks on Jersey Street, and I've been dreaming about it since Connecticut.
     데클런: 저지 스트리트 진짜 던킨에서 산 라지 레귤러네. 코네티컷에서부터 이 생각만 했어.
@@ -41,7 +41,7 @@
 009. DECLAN: She drove better than I do, because she used her turn signal, which nobody in Massachusetts has ever seen.
     데클런: 나보다 운전 잘하더라. 깜빡이도 켜더라고. 매사추세츠에선 아무도 그런 거 본 적 없는데.
 
-010. FRANKIE: A Walsh who signals? Ma's gonna light a candle. Speaking of Ma, she's calling right now, so hold on while I put her on the speaker.
+010. FRANKIE: A Walsh who signals? Ma's gonna light a candle. Speaking of Ma, she's calling right now, so hold on, I'll put her on speaker.
     프랭키: 깜빡이 켜는 월시라니? 엄마가 초 켜겠다. 엄마 얘기 나온 김에, 지금 엄마 전화 온다. 잠깐, 스피커로 돌릴게.
 
 011. EILEEN: Is that Declan I hear? And is my Rosie there with you?
@@ -65,7 +65,7 @@
 017. EILEEN: Don't you "seriously" me, Francis, because somebody has to pray for him. He came to your father's funeral in the rain, and he sent me flowers every year after, every single year.
     아일린: 나한테 "진짜로" 같은 소리 하지 마, 프랜시스. 누군가는 그 사람을 위해 기도해야지. 너희 아버지 장례식에 빗속을 뚫고 왔고, 그 뒤로 해마다 나한테 꽃을 보냈어. 한 해도 안 빠지고.
 
-018. DECLAN: It's okay, Frankie, because she's right, and somebody should.
+018. DECLAN: It's okay, Frankie. She's right, and somebody should.
     데클런: 괜찮아, 형. 엄마 말이 맞아. 누군가는 해야지.
 
 019. EILEEN: Good. Now go and enjoy the game, and wear a sweater.
@@ -110,7 +110,7 @@
 032. FRANKIE: In absentia is Latin for "the guy ran," if you ask me.
     프랭키: 내가 보기에 궐석은 라틴어로 "그놈 튀었다"는 뜻이야.
 
-033. DECLAN: Basically, yes, because they charge you even though you're not in the room. If he ever lands in a country that sends people back, he gets a very long flight.
+033. DECLAN: Basically, yes. They charge you even though you're not in the room. If he ever lands in a country that sends people back, he gets a very long flight.
     데클런: 대충 그렇지. 본인이 없어도 기소하는 거니까. 범죄인을 넘겨주는 나라에 한 번이라도 내리면, 아주 긴 비행을 하게 될 거야.
 
 034. ROSE: So he just stays in Vienna forever and eats cake?
@@ -167,7 +167,7 @@
 051. ROSE: A nine-year-old doing that kind of math explains everything about you.
     로즈: 아홉 살이 그런 계산을 했다니, 아빠에 대해 다 설명된다.
 
-052. FRANKIE: He also kept score, because Dad gave him the scorecard and a little pencil, and he wouldn't let anybody else touch it.
+052. FRANKIE: He also kept score. Dad gave him the scorecard and a little pencil, and he wouldn't let anybody else touch it.
     프랭키: 얘가 점수도 기록했어. 아빠가 기록지랑 작은 연필을 주면, 아무도 못 만지게 했지.
 
 053. ROSE: Wait, he used a pencil even back then?
@@ -245,7 +245,7 @@
 077. ROSE: I read it again on the train to Lancaster in August, and it's the part where he finally sees the whole board.
     로즈: 8월에 랭커스터 가는 기차에서 다시 읽었어. 주인공이 마침내 판 전체를 보는 부분이야.
 
-078. DECLAN: That sounds like Howard, because even his apologies come with homework.
+078. DECLAN: That sounds like Howard. Even his apologies come with homework.
     데클런: 하워드답네. 사과에도 숙제가 딸려 오니까.
 
 079. ROSE: There's more: "I've enclosed a small problem. White to move and mate in three. The answer is a piece you'll want to ignore."
@@ -257,17 +257,17 @@
 081. ROSE: I solved it in eleven minutes, and it's a pawn. Of course it's a pawn, because with him it's always the stupid little pawn.
     로즈: 11분 만에 풀었어. 폰이야. 당연히 폰이지. 삼촌은 늘 그 쪼그만 바보 같은 폰이니까.
 
-082. DECLAN: The pieces you laugh at are the ones that beat you, and he told me that in March, right after he checkmated me.
+082. DECLAN: The pieces you laugh at are the ones that beat you. He told me that in March, right after he checkmated me.
     데클런: 비웃는 말이 너를 이긴다. 3월에 날 체크메이트시키고 나서 바로 그 말을 했어.
 
-083. ROSE: And then you beat him in July with a pawn, because Tess told Mom all about it.
+083. ROSE: And then you beat him in July with a pawn. Tess told Mom all about it.
     로즈: 그리고 아빠는 7월에 폰으로 삼촌을 이겼지. 테스가 엄마한테 다 말해 줬대.
 
 084. DECLAN: He laid his king down, and that's not the same as me beating him.
     데클런: 삼촌이 킹을 눕힌 거야. 내가 이긴 거랑은 달라.
 
-085. ROSE: Dad, in chess it's exactly the same, because that's literally what resigning means. Take the win.
-    로즈: 아빠, 체스에선 완전히 똑같아. 기권이 원래 그 뜻이잖아. 이긴 걸로 쳐.
+085. ROSE: Dad, in chess it's the same thing. That's literally what resigning means, so take the win.
+    로즈: 아빠, 체스에선 똑같은 거야. 기권이 원래 그 뜻이잖아. 그러니까 이긴 걸로 쳐.
 
 086. DECLAN: Okay, I'll take the win. So what's the last line of the letter?
     데클런: 알았어, 이긴 걸로 칠게. 그래서 편지 마지막 줄은 뭐야?
@@ -299,8 +299,8 @@
 095. ROSE: I think I'll write back, and not just a cow photo this time, but a real chess problem that he can't solve in eleven minutes.
     로즈: 난 답장할 것 같아. 이번엔 소 사진 말고, 삼촌이 11분 만에 못 푸는 진짜 체스 문제로.
 
-096. DECLAN: That sounds exactly right, and I think he'd want nothing more.
-    데클런: 딱 맞는 생각 같다. 삼촌한텐 그보다 더 좋은 게 없을 거야.
+096. DECLAN: That sounds just right. I think he'd like that more than anything.
+    데클런: 딱 좋다. 삼촌한텐 그보다 더 좋은 게 없을 거야.
 
 097. FRANKIE: I've got three hot dogs, all mustard, and a lemonade for Rosie, because I'm the fun uncle. What did I miss?
     프랭키: 핫도그 세 개, 전부 머스터드. 로지는 레모네이드. 내가 재밌는 삼촌이니까. 나 없는 동안 뭐 있었어?
@@ -347,7 +347,7 @@
 111. TESS: Sleep on it, but that means one night, not one year. And Declan, here's a small piece of news: Samira finished with Okafor, the Inspector General's investigator, yesterday, after eleven days of testimony.
     테스: 하룻밤 자면서 생각해. 하룻밤이지 1년 말고. 그리고 데클런, 작은 소식 하나. 사미라가 어제 감찰관실 조사관 오카포한테 증언 다 마쳤어. 11일 동안 한 거야.
 
-112. DECLAN: Eleven days is a long time to talk, so is she okay?
+112. DECLAN: Eleven days is a long time to talk. Is she okay?
     데클런: 11일이면 오래 말한 건데, 괜찮대?
 
 113. TESS: She's tired, she's proud, and she's staying. Oh, and the access log on your 2019 lecture came back: Howard's office requested a copy in early January, right before Nina found you. Go enjoy your game.
@@ -395,8 +395,8 @@
 127. FRANKIE: It's the eighth inning, so stand up, Rosie, because it's the law.
     프랭키: 8회다. 일어나, 로지. 이건 법이야.
 
-128. DECLAN: Of course it's Nina, because she always knows when there's music. Hi, Nina.
-    데클런: 역시 니나네. 노래 나오는 걸 귀신같이 안다니까. 안녕, 니나.
+128. DECLAN: Of course it's Nina. She always calls right when the music starts. Hi, Nina.
+    데클런: 역시 니나네. 꼭 노래 나올 때 전화한다니까. 안녕, 니나.
 
 129. NINA: You texted "Dunks," and that's our safety signal!
     니나: "던크스"라고 보냈잖아요. 그거 우리 안전 신호예요!

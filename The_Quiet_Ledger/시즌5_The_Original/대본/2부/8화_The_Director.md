@@ -89,11 +89,11 @@
 025. ASSISTANT: Yes, sir. And the seventh floor would like to line the hallway at noon, if you'll allow it.
     비서: 알겠습니다. 그리고 7층 직원들이 정오에 복도에 줄지어 서고 싶어 합니다. 허락해 주신다면요.
 
-026. DIRECTOR: They can stand there if they bring their work. Nobody loses an hour on me.
+026. DIRECTOR: They can stand there if they bring their work. Nobody wastes an hour on me.
     국장: 일거리를 들고 나온다면 서도 된다고 해요. 나 때문에 한 시간 날리는 사람은 없어야 해요.
 
-027. TESS: What happens to my task force now, sir? I can take honest.
-    테스: 이제 제 태스크포스는 어떻게 됩니까, 국장님? 솔직한 건 견딜 수 있습니다.
+027. TESS: What happens to my task force now, sir? I can take an honest answer.
+    테스: 이제 제 태스크포스는 어떻게 됩니까, 국장님? 솔직한 답도 감당할 수 있습니다.
 
 028. DIRECTOR: An acting director takes this chair at noon. I don't know his orders, and I won't guess, but I'd tidy your desk before the afternoon.
     국장: 정오에 대행 국장이 이 자리에 앉아요. 그 사람이 무슨 지시를 받았는지 모르고 짐작도 안 할 거예요. 하지만 나라면 오후가 되기 전에 책상을 정리해 두겠어요.
@@ -122,8 +122,8 @@
 036. DIRECTOR: Walsh, the accountant. They called him a foreign agent on television two weeks ago, and I read his fourteen columns in March. Tell him I didn't believe the television.
     국장: 월시, 그 회계사 말이죠. 2주 전에 TV에서 그 사람을 외국 대리인이라고 불렀죠. 난 3월에 그 사람의 14열 장부를 읽었어요. TV 말은 안 믿었다고 전해 줘요.
 
-037. TESS: I'll tell him today, sir. It'll matter more than he shows.
-    테스: 오늘 전하겠습니다, 국장님. 겉으로 보이는 것보다 큰 의미일 거예요.
+037. TESS: I'll tell him today, sir. It'll mean more to him than he'll let on.
+    테스: 오늘 전하겠습니다, 국장님. 본인이 내색하는 것보다 훨씬 큰 의미일 거예요.
 
 038. DIRECTOR: Then go do your job while it's still yours. Take some coffee.
     국장: 그럼 아직 당신 일일 때 가서 해요. 커피 한 잔 가져가고.
@@ -383,7 +383,7 @@
 123. GRACE: Congresswoman, will the committee want a timeline of the public record as well? Statements, dates, and who said what on television?
     그레이스: 의원님, 위원회에 공개 기록 연대표도 필요하실까요? 성명, 날짜, 그리고 누가 TV에서 무슨 말을 했는지요.
 
-124. OKONKWO: That's exactly what I want from you, Grace. Bring it to my office on Thursday. Good night, all of you, and Tess, don't do anything brave tonight. Do something boring.
+124. OKONKWO: That's just what I want from you, Grace. Bring it to my office on Thursday. Good night, all of you, and Tess, don't do anything brave tonight. Do something boring.
     오콩코: 바로 그걸 원해요, 그레이스. 목요일에 내 사무실로 가져와요. 다들 잘 자요. 그리고 테스, 오늘 밤엔 용감한 일 하지 마요. 지루한 일을 해요.
 
 125. LENA: She's right about the boring part. Uvol'nenie came for the Director today, but it didn't come for the paper.

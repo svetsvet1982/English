@@ -128,8 +128,8 @@
 038. GRETCHEN: Every Saturday with his dad, until his dad passed. He'd stand right where you're standing and ask for the broken curds, because they were cheaper.
     그레첸: 아버지 돌아가시기 전까진 토요일마다 아버지랑 왔어요. 지금 아가씨가 서 있는 바로 거기 서서 부서진 커드를 달라고 했죠. 그게 더 쌌거든요.
 
-039. DECLAN: I'll take a pound of the broken ones, then. They taste exactly the same as the whole ones, and they come without the markup.
-    데클런: 그럼 부서진 걸로 1파운드 주세요. 온전한 거랑 맛은 똑같은데, 웃돈이 안 붙잖아요.
+039. DECLAN: I'll take a pound of the broken ones, then. They taste the same as the whole ones, and they come without the markup.
+    데클런: 그럼 부서진 걸로 1파운드 주세요. 온전한 거랑 맛은 같은데, 웃돈이 안 붙잖아요.
 
 040. GRETCHEN: That's what his father used to say. You'd have gotten along with him, I think, but he didn't stay with us long.
     그레첸: 그 애 아버지가 늘 그렇게 말했어요. 둘이 잘 맞았을 것 같은데, 그 양반은 우리 곁에 오래 있지 못했어요.
@@ -227,8 +227,8 @@
 071. GUS: Here's your scoresheet. On Tuesdays I still keep score by hand, for the old league. The machines are fine, but the old guys want to see it in pencil.
     거스: 여기 점수표요. 화요일엔 지금도 옛날 리그를 위해서 손으로 점수를 매겨요. 기계도 괜찮지만, 노인네들은 연필로 쓴 걸 보고 싶어 하거든요.
 
-072. DECLAN: A man after my own heart, Gus, with pencil and ruled columns.
-    데클런: 딱 내 스타일이시네요, 거스. 연필에, 자로 그은 칸이라.
+072. DECLAN: Pencil and ruled columns. Gus, you're a man after my own heart.
+    데클런: 연필에, 자로 그은 칸이라. 거스, 딱 내 스타일이시네요.
 
 073. GUS: You should have seen the Tuesday league in the eighties. Twelve teams, every lane full, and the smoke so thick you couldn't see the pins.
     거스: 80년대 화요일 리그를 봤어야 하는데. 열두 팀에, 레인이 꽉 찼고, 담배 연기가 너무 자욱해서 핀이 안 보였어요.
@@ -332,7 +332,7 @@
 106. LENA: There's a man by the side door in a dark suit, with a wire behind his ear. He's watching the parking lot, not the lake.
     레나: 옆문 옆에 짙은 정장 입은 남자가 있어요. 귀 뒤에 선이 있고요. 호수가 아니라 주차장을 보고 있어요.
 
-107. DECLAN: I see him. He's standing still like it's the whole job.
+107. DECLAN: I see him. He stands still like that's the whole job.
     데클런: 보여요. 가만히 서 있는 게 일의 전부인 것처럼 서 있네요.
 
 108. LENA: You're very quiet, Declan. Usually you'd have three jokes about him by now.
@@ -380,8 +380,8 @@
 122. LENA: Blacked out? On a copy that you got through the FBI?
     레나: 가려져 있다고요? FBI를 통해서 받은 사본인데요?
 
-123. TESS: Blacked out with a thick black marker, like a bad report card. I asked about it twice, up two different chains, and both times I got the same one-word answer: routine.
-    테스: 굵은 검은 펜으로, 망친 성적표처럼 가려 놨어. 서로 다른 보고 라인으로 두 번 물어봤는데, 두 번 다 같은 한 단어 대답이 돌아왔어. '일상 업무.'
+123. TESS: Blacked out with a thick marker, like a bad report card. I asked about it twice, up two different chains, and both times I got the same one-word answer: routine.
+    테스: 굵은 펜으로, 망친 성적표처럼 가려 놨어. 서로 다른 보고 라인으로 두 번 물어봤는데, 두 번 다 같은 한 단어 대답이 돌아왔어. '일상 업무.'
 
 124. DECLAN: Routine is what people say before you ask the second question.
     데클런: '일상 업무'는 두 번째 질문을 하기 전에 사람들이 하는 말이에요.

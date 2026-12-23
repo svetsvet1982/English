@@ -17,7 +17,7 @@
 001. DECLAN: Seven dollars for a coffee that tastes like somebody described Dunkin' to a guy who'd never been to Boston, and they call this a city.
     데클런: 보스턴에 한 번도 안 가 본 놈한테 누가 던킨 맛을 말로 설명해 준 것 같은 커피가 7달러라니. 이러고도 여길 도시라고 부르냐.
 
-002. MO: This is a bar, Declan, and nobody in their right mind orders coffee at a bar at ten p.m. on a Friday.
+002. MO: This is a bar, Declan, and nobody in their right mind orders coffee at a bar at ten at night on a Friday.
     모: 여기 바야, 데클런. 제정신인 사람은 금요일 밤 10시에 바에서 커피 안 시켜.
 
 003. DECLAN: I'm drinking coffee because I'm working, and I can't read bank statements after three beers.
@@ -56,13 +56,13 @@
 014. DECLAN: This is Walsh, and whoever you are, you're calling pretty late.
     데클런: 월시입니다. 누군지 몰라도 꽤 늦게 전화하시네요.
 
-015. MARCY: Declan, it's Marcy. Tell me you found something, because Dr. Pistone's lawyer just sent me forty pages explaining that his client is basically poor.
+015. MARCY: Declan, it's Marcy. Tell me you found something, because Doctor Pistone's lawyer just sent me forty pages explaining that his client is basically poor.
     마시: 데클런, 나 마시야. 뭐 찾았다고 말해 줘. 피스톤 박사 변호사가 방금 자기 의뢰인이 거의 빈털터리라는 설명을 40페이지나 보냈거든.
 
 016. DECLAN: Marcy, it's ten o'clock on a Friday, and even divorce lawyers are supposed to go home sometime.
     데클런: 마시, 금요일 밤 10시야. 이혼 변호사도 언젠가는 집에 가야 하는 거라고.
 
-017. MARCY: I'm still sitting at my desk, so don't you dare complain to me, and tell me what you've got.
+017. MARCY: I'm still at my desk, so don't you dare complain to me. Just tell me what you've got.
     마시: 난 아직 책상 앞에 앉아 있거든. 그러니까 나한테 불평할 생각 말고 뭐 있는지나 말해.
 
 018. DECLAN: The boat's owned by an LLC called Smile Harbor Marine, and his brother-in-law signed the papers. But the insurance on the boat comes out of the dentist's own practice account, every single month.
@@ -113,7 +113,7 @@
 033. DECLAN: Then it's a 501(c)(4), and the honest answer is that, legally, nobody has to tell you anything.
     데클런: 그럼 501(c)(4)겠네요. 솔직한 답은, 법적으로 아무도 당신한테 뭘 말해 줄 필요가 없다는 거예요.
 
-034. NINA: That's why I'm not asking a lawyer, and I'm asking a guy who used to find money for a living instead.
+034. NINA: That's why I'm not asking a lawyer. I'm asking a guy who used to find money for a living.
     니나: 그래서 변호사 말고, 돈 찾는 게 직업이었던 사람한테 묻는 거예요.
 
 035. DECLAN: Used to, past tense, because I'm retired now. I've got a dentist with a boat, and I'm not looking for trouble.
@@ -143,7 +143,7 @@
 043. DECLAN: You can buy it if you want, but that doesn't mean I'm listening.
     데클런: 사고 싶으면 사요. 그렇다고 내가 듣는다는 건 아니고.
 
-044. MO: He's listening, believe me, because he always says that and then he listens to every word.
+044. MO: He's listening, believe me. He always says that, and then he hangs on every word.
     모: 듣는 거야, 내 말 믿어. 맨날 저렇게 말하고는 한 마디도 안 빼고 다 들어.
 
 045. NINA: The group is called Americans for Open Markets, or AOM. They started in July of 2025, and eighteen months later they're one of the loudest voices around the Senate Banking Committee.
@@ -170,7 +170,7 @@
 052. DECLAN: That's the polite version. A 501(c)(4) is basically a charity that's allowed to do politics, and it doesn't have to tell you who gave it the money.
     데클런: 그건 점잖은 버전이고요. 501(c)(4)는 쉽게 말해 정치를 해도 되는 자선단체인데, 누가 돈을 줬는지 당신한테 말할 필요가 없어요.
 
-053. NINA: I know, and that's exactly why everybody calls it dark money.
+053. NINA: I know, and that's why everybody calls it dark money.
     니나: 알아요. 그래서 다들 다크머니라고 부르는 거잖아요.
 
 054. DECLAN: Dark money is money that walks into the room wearing a mask, and it's a perfectly legal mask, by the way, because Congress designed it.
@@ -248,7 +248,7 @@
 078. DECLAN: You're going to leave it here anyway, aren't you?
     데클런: 어차피 여기 두고 갈 거죠?
 
-079. NINA: Yes, I'm leaving it anyway, so have a good night and enjoy the coffee.
+079. NINA: Yes, I'm leaving it anyway. Have a good night, and enjoy the coffee.
     니나: 네, 어차피 두고 갈 거예요. 좋은 밤 보내고 커피 맛있게 드세요.
 
 080. DECLAN: Mo, do me a favor and throw this in the trash.
@@ -371,7 +371,7 @@
 119. ROSE: You ask "how's debate," and I say "fine," which isn't a conversation, Dad, it's a security checkpoint.
     로즈: 아빠는 "디베이트 어때?" 하고 나는 "괜찮아" 하잖아. 그건 대화가 아니야, 아빠. 보안 검색대지.
 
-120. DECLAN: That's fair, okay, so what are you arguing about?
+120. DECLAN: Okay, that's fair. So what are you arguing about?
     데클런: 인정. 좋아, 그럼 무슨 주제로 토론하는데?
 
 121. ROSE: I'll tell you after dessert. Wait, what's this folder that says "Americans for Open Markets"? Forty-one million dollars in one year, is this a client?
@@ -380,7 +380,7 @@
 122. DECLAN: It's nobody, just something a reporter left at the bar, and it's going in the recycling.
     데클런: 아무것도 아니야. 기자가 바에 두고 간 거고, 재활용 쓰레기로 갈 거야.
 
-123. ROSE: There's a sticky note on the front that says, "Mr. Walsh, my source says you'll say no, and then you'll read it anyway, after midnight, with a pencil."
+123. ROSE: There's a sticky note on the front that says, "Mister Walsh, my source says you'll say no, and then you'll read it anyway, after midnight, with a pencil."
     로즈: 앞에 포스트잇 붙어 있는데 이렇게 써 있어. "월시 씨, 제 소스가 그러는데 당신은 싫다고 할 거래요. 그러고는 결국 자정 넘어서 연필 들고 읽을 거래요."
 
 124. DECLAN: Give me that.

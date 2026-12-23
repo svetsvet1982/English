@@ -68,7 +68,7 @@
 018. DECLAN: Okay, I'm listening, so start wherever you need to.
     데클런: 알겠어요, 듣고 있어요. 필요한 데서부터 시작하세요.
 
-019. HOWARD: GLASS HARBOR didn't fail, Declan, because it ended in public so that something else could begin in private. On December fourteenth, 2016, the Deputy Director signed an authorization for a new operation called TALLOW.
+019. HOWARD: GLASS HARBOR didn't fail, Declan. It ended in public so that something else could begin in private. On December fourteenth, 2016, the Deputy Director signed an authorization for a new operation called TALLOW.
     하워드: 글래스 하버는 실패한 게 아니야, 데클런. 다른 무언가가 비공개로 시작될 수 있도록 공개적으로 끝난 거지. 2016년 12월 14일, 부국장이 탤로라는 새 작전 승인서에 서명했어.
 
 020. DECLAN: Tallow, like the stuff they use to make candles?
@@ -152,11 +152,11 @@
 046. DECLAN: There were nineteen trades over eight years, Howard, and every one of them came two days before Treasury moved. People lost money on the other side of those trades.
     데클런: 8년 동안 열아홉 번이에요, 하워드. 전부 재무부가 움직이기 이틀 전이었고요. 그 거래 반대편에서 돈 잃은 사람들이 있어요.
 
-047. HOWARD: Callum told me you'd counted all nineteen, because he called me from Greenwich, shaking. He said you counted his trades the way a priest counts sins.
-    하워드: 네가 열아홉 건을 다 셌다고 캘럼이 그러더라. 그리니치에서 떨면서 전화했거든. 네가 자기 거래를 신부가 죄를 세듯이 셌다고.
+047. HOWARD: Callum called me from Greenwich, shaking, and told me you'd counted all nineteen. He said you counted his trades the way a priest counts sins.
+    하워드: 캘럼이 그리니치에서 떨면서 전화했더라. 네가 열아홉 건을 다 셌다고. 네가 자기 거래를 신부가 죄를 세듯이 셌다고.
 
-048. DECLAN: So he's the friend who likes to fish, and when he said that, he meant you.
-    데클런: 그러니까 낚시 좋아하는 친구가 그거였네요. 그 말 할 때 하워드 얘기를 한 거였어요.
+048. DECLAN: So you're the friend who likes to fish. When Reed said that, he meant you.
+    데클런: 그러니까 낚시 좋아하는 친구가 하워드였네요. 리드가 그 말 할 때 하워드 얘기를 한 거였어요.
 
 049. HOWARD: Callum has never been able to resist a clever line, so yes, he meant me.
     하워드: 캘럼은 멋진 한마디를 참는 법이 없지. 그래, 내 얘기였어.
@@ -170,7 +170,7 @@
 052. DECLAN: So his trades work like a tracer would.
     데클런: 그러니까 그 사람 거래가 추적용 표지 역할을 하는 거네요.
 
-053. HOWARD: They work like dye in the water. You put dye in a river upstream, and you see where it comes out, so every trade is a little dye. Each time, the list of people who could have known gets shorter.
+053. HOWARD: They work like dye in the water. You put dye in a river upstream and watch where it comes out, and every trade is a little dye. Each time, the list of people who could have known gets shorter.
     하워드: 물에 푼 염료처럼 작동하지. 상류에 염료를 풀고 그게 어디서 나오는지 보는 거니까, 거래 하나하나가 염료 한 방울이야. 매번 미리 알 수 있었던 사람의 명단이 짧아지고.
 
 054. DECLAN: And how short has that list gotten by now?
@@ -194,8 +194,8 @@
 060. DECLAN: And what about your meetings with him at the Hay-Adams once a month, and all the talk about trout?
     데클런: 그럼 한 달에 한 번 헤이애덤스에서 그 사람이랑 만나신 거랑, 그 송어 얘기는요?
 
-061. HOWARD: Those are debriefings, which is when your agent tells you everything since the last meeting. Callum tells me who called him and what they wanted, and I tell him what's in The Economist. Both things I told you in March were true.
-    하워드: 그건 보고 청취야. 디브리핑이란 건 요원이 지난번 만남 이후 있었던 일을 전부 말하는 거지. 캘럼은 누가 전화했고 뭘 원했는지 말하고, 난 이코노미스트에 나온 얘기를 해 줘. 3월에 너한테 한 말은 둘 다 사실이었어.
+061. HOWARD: Those are debriefings, which is when your agent tells you everything since the last meeting. Callum tells me who called him and what they wanted, and I tell him what's in the business weeklies. Both things I told you in March were true.
+    하워드: 그건 보고 청취야. 디브리핑이란 건 요원이 지난번 만남 이후 있었던 일을 전부 말하는 거지. 캘럼은 누가 전화했고 뭘 원했는지 말하고, 난 경제 주간지에 나온 얘기를 해 줘. 3월에 너한테 한 말은 둘 다 사실이었어.
 
 062. DECLAN: They were true, but they weren't the truth.
     데클런: 사실이긴 했지만, 진실은 아니었죠.
@@ -218,8 +218,8 @@
 068. DECLAN: A cutout is a company that stands between the government and the money.
     데클런: 컷아웃은 정부와 돈 사이에 서 있는 회사죠.
 
-069. HOWARD: Exactly, because you cannot pay an informant in Nicosia with a government check that says "Central Intelligence Agency" across the top. Blue Ridge paid HERON, and it paid for the things a government can't be seen paying for.
-    하워드: 바로 그거야. 니코시아의 정보원한테 맨 위에 "중앙정보국"이라고 찍힌 정부 수표로 돈을 줄 순 없잖니. 블루리지가 헤론한테 돈을 줬고, 정부가 내는 걸로 보이면 안 되는 것들의 값을 치렀어.
+069. HOWARD: Yes. You cannot pay an informant in Nicosia with a government check that says "Central Intelligence Agency" across the top. Blue Ridge paid HERON, and it paid for the things a government can't be seen paying for.
+    하워드: 그래. 니코시아의 정보원한테 맨 위에 "중앙정보국"이라고 찍힌 정부 수표로 돈을 줄 순 없잖니. 블루리지가 헤론한테 돈을 줬고, 정부가 내는 걸로 보이면 안 되는 것들의 값을 치렀어.
 
 070. DECLAN: Money came into Blue Ridge from Viktor Anselm's company in Vienna, and I traced it myself.
     데클런: 블루리지로 들어온 돈은 빈에 있는 빅토르 안셀름 회사에서 왔어요. 제가 직접 추적했어요.
@@ -263,7 +263,7 @@
 083. HOWARD: I knew two weeks before, because HERON's old channel still talks now and then. They were going to make you look like a traitor, so that nobody would ever listen to you again.
     하워드: 2주 전에 알았어. 헤론의 옛 연락선이 아직도 가끔 소식을 전하거든. 그쪽은 널 반역자처럼 보이게 만들어서 다시는 아무도 네 말을 듣지 않게 할 생각이었어.
 
-084. DECLAN: And you just let them do it, so tell me why.
+084. DECLAN: And you just let them do it? Tell me why.
     데클런: 그런데 그냥 하게 두셨다고요. 왜 그러셨는지 말해 주세요.
 
 085. HOWARD: There are two reasons. If I'd stopped that wire, Viktor would have known we were inside his house, and TALLOW would have died that afternoon, which is the cold reason. The other reason is the one I need you to hear.
@@ -311,10 +311,10 @@
 099. HOWARD: Because I knew the wire was coming, and when the Bureau opens a file on someone, the first thing they do is ask for records. I wasn't going to let a source's name end up in an FBI evidence box.
     하워드: 송금이 올 걸 알았으니까. 그리고 FBI가 누군가에 대한 파일을 열면 제일 먼저 하는 게 기록 요청이야. 정보원 이름이 FBI 증거 상자에 들어가게 둘 순 없었어.
 
-100. DECLAN: And what about Samira, whose name is right under yours, for four minutes?
+100. DECLAN: And what about Samira? Her name is right under yours, for four minutes.
     데클런: 그럼 사미라는요? 그 애 이름이 하워드 이름 바로 밑에 있잖아요. 4분.
 
-101. HOWARD: I saw it the next morning, and the first thing I felt was pride, God help me. That's what a good analyst does, because she opens the door nobody else bothered to try.
+101. HOWARD: I saw it the next morning, and the first thing I felt was pride, God help me. That's what a good analyst does: she opens the door nobody else bothered to try.
     하워드: 다음 날 아침에 봤다. 그리고 맨 처음 든 감정은 자랑스러움이었어, 맙소사. 좋은 분석관은 그렇게 하는 거니까. 아무도 열어 볼 생각을 안 한 문을 열어 보는 거.
 
 102. DECLAN: And what was the second thing you felt?
@@ -329,7 +329,7 @@
 105. HOWARD: I should have moved her, and I should have sent her to London for a year and called it a reward, but I thought there was time. That's on me, Declan, and I'll carry it.
     하워드: 그 애를 옮겼어야 했어. 1년쯤 런던으로 보내 놓고 포상이라고 했어야 했는데, 시간이 있다고 생각했지. 그건 내 탓이다, 데클런. 내가 짊어질 거야.
 
-106. DECLAN: That's exactly what I said to Kate in the ICU, the exact same words.
+106. DECLAN: That's what I said to Kate in the ICU, word for word.
     데클런: 제가 중환자실에서 케이트한테 한 말이랑 똑같아요. 토씨 하나 안 틀리고.
 
 107. HOWARD: Then we're both carrying it, and it's heavy, so sit with me a minute.
@@ -353,10 +353,10 @@
 113. HOWARD: She said once, on this bench, "Whatever it is, I hope it's worth your hands." I still don't know if it was.
     하워드: 이 벤치에서 그 사람이 한 번 그러더라. "그게 뭐든, 당신 손만큼의 값어치가 있었으면 좋겠어." 그랬는지 난 아직도 모르겠다.
 
-114. DECLAN: I want to believe you so much that it scares me, and that's exactly when I'm supposed to stop and check the numbers.
+114. DECLAN: I want to believe you so much that it scares me, and that's when I'm supposed to stop and check the numbers.
     데클런: 너무 믿고 싶어서 무서울 정도예요. 그리고 딱 그럴 때가 멈춰서 숫자를 확인해야 할 때고요.
 
-115. HOWARD: I know, because I taught you that, too, so I brought you numbers.
+115. HOWARD: I know. I taught you that too, so I brought you numbers.
     하워드: 알아. 그것도 내가 가르쳤으니까. 그래서 숫자를 가져왔다.
 
 116. DECLAN: What's inside the envelope you're holding?
@@ -380,7 +380,7 @@
 122. DECLAN: What do you want from me, Howard? Nobody hands over a memo like this for free.
     데클런: 저한테 원하시는 게 뭐예요, 하워드? 이런 메모를 공짜로 넘기는 사람은 없어요.
 
-123. HOWARD: Spoken like a man from Dorchester, so here it is. Your friend at the Bureau sent your nineteen trades to New York, and if New York charges Callum this summer, TALLOW dies, and whoever is selling those dates walks away.
+123. HOWARD: Spoken like a man from Dorchester. Here it is. Your friend at the Bureau sent your nineteen trades to New York, and if New York charges Callum this summer, TALLOW dies, and whoever is selling those dates walks away.
     하워드: 도체스터 사람다운 말이구나. 그럼 말해 주마. FBI의 네 친구가 열아홉 건을 뉴욕으로 넘겼지. 뉴욕이 이번 여름에 캘럼을 기소하면 탤로는 끝나고, 그 날짜들을 팔아먹는 자는 그냥 빠져나가.
 
 124. DECLAN: So you want me to ask Tess to slow down.
@@ -407,7 +407,7 @@
 131. HOWARD: I didn't know Andre Price, and I wish I had. Whatever you decide, Declan, I'll always look out for you.
     하워드: 난 안드레 프라이스를 몰랐어. 알았더라면 좋았을 텐데. 네가 어떻게 결정하든, 데클런, 난 언제나 널 지켜 줄 거다.
 
-132. FRANKIE: Talk to me, because you sound like a guy who just got sold a car he can't afford.
+132. FRANKIE: Talk to me. You sound like a guy who just got sold a car he can't afford.
     프랭키: 말해 봐. 너 감당도 못 할 차 방금 사 온 놈 목소리야.
 
 133. DECLAN: I'm in the parking lot on the island, and the Parkway's right there. Two miles up is where Samira went over the wall.

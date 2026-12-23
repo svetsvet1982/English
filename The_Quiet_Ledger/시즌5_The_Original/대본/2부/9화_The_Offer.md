@@ -116,8 +116,8 @@
 034. ABERNATHY: That's partly why we're here, but let me say the rules first.
     애버내시: 그게 우리가 여기 온 이유의 일부예요. 그래도 규칙부터 말씀드릴게요.
 
-035. DECLAN: Go ahead. I've got nothing in my pockets but my hands, as the gentleman says.
-    데클런: 말씀하세요. 저분 말대로 주머니엔 손밖에 없어요.
+035. DECLAN: Go ahead. I've got nothing in my pockets but my hands. The gentleman at the desk made sure of that.
+    데클런: 말씀하세요. 주머니엔 손밖에 없어요. 입구에 계신 분이 확실히 챙기셨거든요.
 
 036. ABERNATHY: My client won't discuss his charges or his trial. He won't name any client of Sentinel Ridge. And he isn't asking you for anything.
     애버내시: 제 의뢰인은 혐의나 재판 얘기는 안 합니다. Sentinel Ridge의 어떤 고객 이름도 대지 않을 거예요. 그리고 당신에게 아무것도 요구하지 않아요.
@@ -203,8 +203,8 @@
 063. DECLAN: How does a stranger get in? I thought there was an approved list.
     데클런: 낯선 사람이 어떻게 들어와요? 승인된 명단이 있는 줄 알았는데.
 
-064. SUTTER: You do. Somehow he was already an approved visitor. The visitor log says he signed in as a family friend.
-    서터: 맞아요. 어째서인지 그 사람은 이미 승인된 면회객이었어요. 방문 기록엔 가족의 친구라고 적고 들어왔더군요.
+064. SUTTER: There is. Somehow he was already on it as an approved visitor. The visitor log says he signed in as a family friend.
+    서터: 있죠. 어째서인지 그 사람은 이미 승인된 면회객으로 올라 있었어요. 방문 기록엔 가족의 친구라고 적고 들어왔더군요.
 
 065. ABERNATHY: How he got on that list is a question for the inspector general, not for us. I've asked for the log, in writing.
     애버내시: 그 사람이 어떻게 명단에 올랐는지는 감찰관이 물을 질문이지 우리 몫이 아니에요. 방문 기록은 서면으로 요청해 뒀어요.
@@ -344,8 +344,8 @@
 110. SUTTER: Thank you. Please thank your mother for the candle, if she still lights it.
     서터: 감사합니다. 어머님이 아직 그 초를 켜신다면 감사하다고 전해 주세요.
 
-111. DECLAN: You're above the Red Sox bullpen now.
-    데클런: 이제 레드삭스 불펜보다 위예요.
+111. DECLAN: She still lights it. You're above the Red Sox bullpen now.
+    데클런: 아직도 켜세요. 이제 레드삭스 불펜보다 위예요.
 
 112. ABERNATHY: That's where we'll stop, Graham, and you said nothing I'll have to fix.
     애버내시: 여기서 멈추죠, 그레이엄. 제가 고칠 말은 하나도 안 했어요.
@@ -410,8 +410,8 @@
 132. LENA: You promised me slowly and in order, Declan. That took twelve minutes.
     레나: 천천히, 순서대로 말해 준다고 약속했잖아요, 데클런. 12분 걸렸어요.
 
-133. DECLAN: I'm tired, and the day was short in the middle. A man was offered a pardon for forgetting, and he chose to remember it on government paper.
-    데클런: 피곤해서 그래요. 그리고 하루가 가운데가 짧았어요. 한 남자가 잊는 대가로 사면을 제안받았는데, 정부 종이 위에 기억하는 쪽을 택했어요.
+133. DECLAN: I'm tired, and the short version doesn't need twelve minutes. A man was offered a pardon for forgetting, and he chose to remember it on government paper.
+    데클런: 피곤해서 그래요. 짧게 말하면 12분까지도 필요 없어요. 한 남자가 잊는 대가로 사면을 제안받았는데, 정부 종이 위에 기억하는 쪽을 택했어요.
 
 134. LENA: Pomilovanie with a string, just like my grandmother said, and he cut the string and mailed it to his wife.
     레나: 우리 할머니 말대로 끈 달린 포밀로바니예였네요. 그리고 그 사람은 끈을 잘라서 아내한테 부쳤고요.

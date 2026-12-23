@@ -206,8 +206,8 @@
 064. DECLAN: And a life, Lena, is a lot harder to question than a passport.
     데클런: 그리고 인생은요, 레나, 여권보다 의심하기가 훨씬 어려워요.
 
-065. KAI: That's exactly what's in the folder. It's one big file, like a spreadsheet, but very old-fashioned. Every row has a number, a date, a customer, and what they ordered.
-    카이: 폴더에 딱 그게 있어. 큰 파일 하나야. 스프레드시트 같은데, 엄청 옛날식이야. 줄마다 번호, 날짜, 고객, 그리고 뭘 주문했는지.
+065. KAI: That's what's in the folder. It's one big file, like a spreadsheet, but very old-fashioned. Every row has a number, a date, a customer, and what they ordered.
+    카이: 폴더에 그게 들어 있어. 큰 파일 하나야. 스프레드시트 같은데, 엄청 옛날식이야. 줄마다 번호, 날짜, 고객, 그리고 뭘 주문했는지.
 
 066. OWEN: What kinds of things did people order, Kai?
     오언: 사람들이 뭘 주문했어요, 카이?
@@ -302,7 +302,7 @@
 096. KAI: Eighty-three. Eighty-three rows in a row, with no gap. Is that the number, Owen?
     카이: 여든셋. 빈칸 없이 연달아 여든세 줄. 그 숫자 맞아, 오언?
 
-097. OWEN: That's exactly the number. That's every name from Bonnie's basement in Erie, and Bellmont State is the same fake school on Haskins's application.
+097. OWEN: That's the number. That's every name from Bonnie's basement in Erie, and Bellmont State is the same fake school on Haskins's application.
     오언: 그 숫자 맞아요. 이리 보니 지하실 이름 전부예요. 그리고 벨몬트 주립대는 해스킨스 지원서에 있던 그 가짜 학교고요.
 
 098. DECLAN: What's the price on Tyler's row, Kai? Just that one number.
@@ -350,7 +350,7 @@
 112. LENA: Kai, the eighty-three rows are near the bottom. How long is the book above them?
     레나: 카이, 여든세 줄이 맨 아래 근처라고 했죠. 그 위로 장부가 얼마나 길어요?
 
-113. KAI: It's long, Lena. The bar on the side of my screen is very small, and I've been scrolling up for a while, and it's still not at the top.
+113. KAI: It's long, Lena. The bar on the side of my screen is very small. I've been scrolling up for a while, and it's still not at the top.
     카이: 길어. 화면 옆 스크롤 막대가 엄청 작아. 한참 올리고 있는데 아직 꼭대기에 못 갔어.
 
 114. DECLAN: Kai, stop scrolling for a second, please.

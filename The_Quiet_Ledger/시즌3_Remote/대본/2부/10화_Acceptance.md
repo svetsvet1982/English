@@ -104,7 +104,7 @@
 030. NINA: And she read eight months of receipts to find out why, Kate. She found a retired mail carrier who volunteered to count the quarters, and he was putting them in the wrong bag.
     니나: 그리고 왜 그런지 알아내려고 여덟 달 치 영수증을 읽었어요, 케이트. 그러다 동전 세는 걸 자원봉사하던 은퇴한 집배원 할아버지를 찾았는데, 그분이 동전을 엉뚱한 자루에 넣고 있었던 거예요.
 
-031. ROSE: Nobody stole anything, Mom. He just had two bags that looked the same, and he was seventy-eight, and he was trying to help.
+031. ROSE: Nobody stole anything, Mom. He just had two bags that looked the same. He was seventy-eight, and he was trying to help.
     로즈: 아무도 훔친 거 없어. 할아버지한테 똑같이 생긴 자루가 두 개 있었고, 일흔여덟 살이었고, 도우려고 했던 거야.
 
 032. NINA: The essay is called "Who the Mistake Helps." Rose, are you going to call your father now, or do I have to do it?
@@ -176,8 +176,8 @@
 054. KATE: I know, Declan, but I was standing behind her, so technically I found out first.
     케이트: 알아, 데클런. 내가 얘 뒤에 서 있었으니까, 엄밀히 말하면 내가 제일 먼저 알았지.
 
-055. DECLAN: That's fair, Kate, you were standing right there. Rose, did you tell Grandma yet? Ma's going to light every candle in Dorchester, and a few in Quincy.
-    데클런: 그건 공평하지, 케이트. 바로 거기 서 있었으니까. 로즈, 할머니한테는 벌써 말했어? 엄마가 도체스터 초를 다 켜실 거야. 퀸시 것까지 몇 개.
+055. DECLAN: That's fair, Kate. Rose, did you tell Grandma yet? Ma's going to light every candle in Dorchester, and a few in Quincy.
+    데클런: 그건 공평하지, 케이트. 로즈, 할머니한테는 벌써 말했어? 엄마가 도체스터 초를 다 켜실 거야. 퀸시 것까지 몇 개.
 
 056. ROSE: Not yet, because Grandma's next, after you. You're the second person I called.
     로즈: 아직. 할머니는 아빠 다음이야. 아빠가 내가 두 번째로 전화한 사람이야.
@@ -347,7 +347,7 @@
 111. ROSE: Mom printed two copies. One's in an envelope for you.
     로즈: 엄마가 두 장 뽑았어. 하나는 아빠 주려고 봉투에 넣었어.
 
-112. DECLAN: Then the second copy goes on my fridge the day I land, right next to my copy of Howard's problem. That's a promise from me.
+112. DECLAN: Then the second copy goes on my fridge the day I land, right next to my copy of Howard's problem. That's a promise.
     데클런: 그럼 두 번째 장은 내가 도착하는 날 우리 냉장고에 붙일게. 내가 가진 하워드 문제 사본 바로 옆에. 약속이야.
 
 113. ROSE: Say it in pen, Dad. You put the card in the toolbox in pen, so this one has to be in pen too.

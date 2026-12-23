@@ -341,7 +341,7 @@
 109. TESS: The one with "Why Panama?" erased in the margin.
     테스: 여백에 "Why Panama?"가 지워져 있던 그거요.
 
-110. GRACE: I told them I remembered it, and that I asked for it through the proper door, and that the proper door took a month.
+110. GRACE: I told them I remembered it. I said I'd asked for it through the proper door, and that the proper door took a month.
     그레이스: 기억한다고 말했어요. 정식 경로로 요청했고, 그 정식 경로는 한 달이 걸렸다고요.
 
 111. DECLAN: Excuse me a minute. There's somebody standing outside that glass with a visitor's badge, and it's Samira.
@@ -431,8 +431,8 @@
 139. OKONKWO: Good. My letter goes out this afternoon, and I'll ask for the basis of the review within ten days. If they don't answer, that silence becomes a record.
     오콩코: 좋아요. 제 서한은 오늘 오후에 나가요. 열흘 안에 검토 근거를 달라고 할 거예요. 답이 없으면 그 침묵이 기록이 되죠.
 
-140. GRACE: Then everyone is writing letters now, which is exactly how this should go. Mister Walsh, write down seven forty. Somebody wanted that file before they wanted me.
-    그레이스: 그럼 이제 다들 편지를 쓰고 있네요. 이 일은 정확히 그렇게 가야 해요. 월시 씨, 7시 40분이라고 적어 두세요. 누군가 저보다 그 파일을 먼저 원했어요.
+140. GRACE: Then everyone is writing letters now, and that's how this should go. Mister Walsh, write down seven forty. Somebody wanted that file before they wanted me.
+    그레이스: 그럼 이제 다들 편지를 쓰고 있네요. 원래 이렇게 가야 하는 거예요. 월시 씨, 7시 40분이라고 적어 두세요. 누군가 저보다 그 파일을 먼저 원했어요.
 
 ## 핵심 표현 정리 (낭독하지 않음)
 

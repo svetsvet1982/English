@@ -26,8 +26,8 @@
 004. DECLAN: Panama spoiled me for a week, Owen, and then I came home and remembered who I am.
     데클런: 파나마가 날 일주일쯤 버려 놨지, 오언. 그러고 집에 와서 내가 누군지 다시 기억났어.
 
-005. OWEN: You already said plenty about it. Here's the recap now.
-    오언: 벌써 많이 말했잖아요. 지금 요약 나와요.
+005. OWEN: Lena already told me all about it. Here comes the recap now.
+    오언: 레나가 벌써 다 얘기해 줬어요. 이제 요약 나와요.
 
 006. ANCHOR: Late yesterday afternoon, the Senate passed the American Worker Verification Act, fifty-six votes to forty-three, with one senator absent.
     앵커: 어제 늦은 오후, 상원이 미국 노동자 확인법을 찬성 56표, 반대 43표로 통과시켰습니다. 상원 의원 한 명은 불참했습니다.
@@ -134,8 +134,8 @@
 040. DECLAN: I was thinking, Lena, and I think with my eyes closed.
     데클런: 생각 중이었어, 레나. 난 눈 감고 생각하거든.
 
-041. LENA: You think with your mouth open too. Show Tess the line, please, Declan.
-    레나: 입도 벌리고 생각하더라고요. 테스한테 그 줄 보여 줘요, 데클런.
+041. LENA: You think with your mouth open too. Show Tess the line, please.
+    레나: 입도 벌리고 생각하더라고요. 테스한테 그 줄 좀 보여 줘요.
 
 042. DECLAN: It says "February 1997," with a question mark. The fund was born on March third, so what happened right before?
     데클런: "1997년 2월"이라고 쓰고 물음표를 달았어요. 재단이 3월 3일에 태어났으니까, 그 바로 전에 무슨 일이 있었냐는 거죠.
@@ -266,8 +266,8 @@
 084. OWEN: So nichego also means "everything's fine, please don't ask"?
     오언: 그러니까 '니체보'는 '다 괜찮으니까 묻지 마'라는 뜻도 돼요?
 
-085. LENA: That's exactly it, Owen. You ask your mother how she is, she says "nichego," and in March you find out she fell on the ice in January.
-    레나: 바로 그거예요, 오언. 엄마한테 어떻게 지내냐고 물으면 "니체보"래요. 그러고 3월에 가서야 1월에 빙판에서 넘어졌다는 걸 알게 되죠.
+085. LENA: That's it, Owen. You ask your mother how she is, she says "nichego," and in March you find out she fell on the ice in January.
+    레나: 그거예요, 오언. 엄마한테 어떻게 지내냐고 물으면 "니체보"래요. 그러고 3월에 가서야 1월에 빙판에서 넘어졌다는 걸 알게 되죠.
 
 086. GRACE: Look at the right margin. Tilt it toward the lamp, Samira.
     그레이스: 오른쪽 여백을 봐요. 사미라, 스탠드 쪽으로 기울여 줘요.
@@ -305,8 +305,8 @@
 097. SAMIRA: You wouldn't have heard it, Owen. He retired before you were in high school. But in 2003, Warren Tate worked for Howard Pruitt, and Howard was his boss for six years.
     사미라: 들어 봤을 리 없죠, 오언. 당신이 고등학생이 되기도 전에 은퇴했으니까요. 그런데 2003년에 워런 테이트는 하워드 프루잇 밑에서 일했어요. 하워드가 6년 동안 그 사람 상관이었어요.
 
-098. DECLAN: So it was Howard's floor, of course, because every old road in that building goes past his door.
-    데클런: 결국 하워드네 층이었네. 당연하지. 그 건물의 옛날 길은 전부 그 사람 방 앞을 지나가니까.
+098. DECLAN: So it was Howard's floor. Every old road in that building seems to go past his door.
+    데클런: 결국 하워드네 층이었네. 그 건물의 옛날 길은 전부 그 사람 방 앞을 지나가는 것 같아.
 
 099. LENA: Declan, you just stopped breathing for a second.
     레나: 데클런, 방금 1초 동안 숨 안 쉬었어요.

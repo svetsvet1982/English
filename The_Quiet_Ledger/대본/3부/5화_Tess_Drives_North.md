@@ -32,7 +32,7 @@
 006. TESS: I'm in Boston, yes. I took two personal days, and my boss thinks I'm at a wedding in Philadelphia.
     테스: 네, 보스턴이에요. 개인 휴가 이틀 냈고, 우리 상관은 제가 필라델피아 결혼식에 간 줄 알아요.
 
-007. DECLAN: Why didn't you just fly up here? There's a shuttle that leaves every single hour, which would have been a lot easier on your back.
+007. DECLAN: Why didn't you just fly up here? There's a shuttle every hour, and it would've been a lot easier on your back.
     데클런: 왜 그냥 비행기 안 탔어요? 셔틀 편이 한 시간마다 있으니까 허리도 훨씬 덜 아팠을 텐데.
 
 008. TESS: Because flights leave paper, like a name on a passenger list, a credit card charge and a photo at the gate. My car only leaves gas receipts, and I paid for the gas in cash.
@@ -107,7 +107,7 @@
 031. CASHIER: Is that Frankie Walsh out there? Tell him he still owes me twenty bucks from the Bruins pool.
     점원: 저기 프랭키 월시야? 브루인스 내기에서 아직 나한테 20달러 갚을 거 있다고 전해 줘.
 
-032. DECLAN: I'll tell him. Let's grab that booth by the window, because the seat's cracked and it pinches, so nobody ever sits near it.
+032. DECLAN: I'll tell him. Let's grab that booth by the window. The seat's cracked and it pinches, so nobody ever sits near it.
     데클런: 전할게요. 저 창가 부스 잡아요. 의자가 갈라져서 살을 집거든요. 그래서 그 근처엔 아무도 안 앉아요.
 
 033. TESS: So nobody can hear us over there. Is that some kind of CIA tradecraft?
@@ -116,7 +116,7 @@
 034. DECLAN: No, it's just a cracked seat, but sometimes a cracked seat is all you really need.
     데클런: 아니요, 그냥 갈라진 의자예요. 근데 가끔은 갈라진 의자 하나면 충분하죠.
 
-035. TESS: Let me take a look at you, because you look a lot better than you did back in March.
+035. TESS: Let me look at you. You look a lot better than you did back in March.
     테스: 얼굴 좀 봐요. 3월보다 훨씬 나아 보이네요.
 
 036. DECLAN: My mother's been feeding me four times a day, so I've gained six pounds and lost one federal investigation.
@@ -137,8 +137,8 @@
 041. TESS: It's the first step before a full investigation. Agents can ask questions, check records and talk to people, but they can't do the big things yet, like wiretaps. They have to earn those.
     테스: 정식 수사 전의 첫 단계예요. 요원들이 질문하고, 기록 확인하고, 사람들 만나는 건 되는데, 도청 같은 큰 건 아직 못 해요. 그건 근거를 쌓아서 따내야 하거든요.
 
-042. DECLAN: And what exactly are they looking at up there in Greenwich?
-    데클런: 그래서 그리니치에서 정확히 뭘 들여다보는데요?
+042. DECLAN: And what are they looking at in Greenwich?
+    데클런: 그래서 그리니치에서 뭘 들여다보는데요?
 
 043. TESS: They're looking at securities fraud, which means trading on information you're not supposed to have. Somebody in New York noticed that Reed's fund keeps winning bets it shouldn't win.
     테스: 증권 사기를 보고 있어요. 가지면 안 되는 정보로 거래하는 거죠. 뉴욕의 누군가가 리드의 펀드가 이기면 안 되는 베팅을 계속 이긴다는 걸 알아챘어요.
@@ -161,8 +161,8 @@
 049. TESS: Walk me through it.
     테스: 처음부터 차근차근 설명해 봐요.
 
-050. DECLAN: Which part do you want me to walk you through, exactly?
-    데클런: 정확히 어느 부분을 설명해 달라는 거예요?
+050. DECLAN: Which part do you want me to walk you through?
+    데클런: 어느 부분을 설명해 달라는 거예요?
 
 051. TESS: Don't start with me. I mean the trades, because I heard you've been building something up in your brother's attic.
     테스: 시작하지 마요. 거래 얘기예요. 형님 집 다락방에서 뭘 만들고 있다고 들었거든요.
@@ -263,8 +263,8 @@
 083. TESS: That's fair enough. So what did he say to you?
     테스: 그건 그렇네요. 그래서 뭐라던데요?
 
-084. DECLAN: First he threatened me and said he'd bury me in lawyers. Then I showed him three dates, and his hand started shaking on his coffee cup.
-    데클런: 처음엔 변호사들로 날 묻어 버리겠다고 협박했어요. 그러다 내가 날짜 세 개를 보여 주니까 커피잔 든 손이 떨리기 시작하더라고요.
+084. DECLAN: First he threatened me and said he'd bury me in lawyers. Then I showed him the dates, and his hand started shaking on his champagne glass.
+    데클런: 처음엔 변호사들로 날 묻어 버리겠다고 협박했어요. 그러다 내가 날짜들을 보여 주니까 샴페인 잔 든 손이 떨리기 시작하더라고요.
 
 085. TESS: And what did he say once his hand started shaking?
     테스: 손이 떨리기 시작한 다음엔 뭐라던데요?
@@ -299,14 +299,14 @@
 095. TESS: I guessed back in April. An old friend from across the river doesn't make a file disappear in twelve days unless he's a very important friend.
     테스: 4월에 짐작했어요. 강 건너의 오랜 친구가 아주 높은 친구가 아니라면 파일을 12일 만에 없애 주진 못하죠.
 
-096. DECLAN: There's more, because Blue Ridge Holdings, the Virginia company where some of Ledra's money landed, uses a Richmond law firm called Haverford and Lisle as its registered agent.
+096. DECLAN: There's more. Blue Ridge Holdings, the Virginia company where some of Ledra's money landed, uses a Richmond law firm called Haverford and Lisle as its registered agent.
     데클런: 더 있어요. Ledra 돈 일부가 흘러 들어간 버지니아 회사 Blue Ridge Holdings가 리치먼드의 Haverford & Lisle이라는 법률 사무소를 등록 대리인으로 쓰거든요.
 
 097. TESS: A registered agent is just the address where a company gets its legal mail, right? Lawyers do that for thousands of companies.
     테스: 등록 대리인은 그냥 회사가 법적 우편물 받는 주소잖아요? 변호사들은 수천 개 회사한테 그거 해 줘요.
 
-098. DECLAN: Sure, but the partner is Peter Lisle, who was Howard's roommate at Yale and a groomsman at his wedding. It was in the newspaper, with a photo.
-    데클런: 그렇죠. 근데 대표가 피터 라일인데, 하워드의 예일 룸메이트였고 결혼식 들러리였어요. 신문에 났어요, 사진까지.
+098. DECLAN: Sure, but the partner is Peter Lisle, who was Howard's roommate at Yale and the best man at his wedding. It was in the newspaper, with a photo.
+    데클런: 그렇죠. 근데 대표가 피터 라일인데, 하워드의 예일 룸메이트였고 결혼식 때 신랑 들러리 대표였어요. 신문에 났어요, 사진까지.
 
 099. TESS: That's not a crime, though, it's just a coincidence in a tuxedo.
     테스: 근데 그건 범죄가 아니에요. 그냥 턱시도 입은 우연이죠.
@@ -350,7 +350,7 @@
 112. DECLAN: That's structuring, where you break big money into small pieces so nobody has to write it down.
     데클런: 쪼개기 입금이네요. 큰돈을 잘게 쪼개서 아무도 기록할 필요가 없게 만드는 거.
 
-113. TESS: The bookkeeper was a woman named Graciela Ruiz, who was fifty-four, had three grandkids and went to church every Sunday. Because she was scared, she kept a second set of books with the real numbers in a shoebox.
+113. TESS: The bookkeeper was a woman named Graciela Ruiz, who was fifty-four, had three grandkids and went to church every Sunday. She was scared, so she kept a second set of books with the real numbers in a shoebox.
     테스: 장부 담당이 그라시엘라 루이스라는 여자였어요. 쉰넷에, 손주 셋에, 일요일마다 성당에 가는 사람이었죠. 겁이 나서 진짜 숫자를 적은 두 번째 장부를 구두 상자에 따로 보관했어요.
 
 114. DECLAN: Let me guess, she decided to come to you with it.
@@ -377,8 +377,8 @@
 121. TESS: I know you do. So here's what I'm offering, and it's not official or even on paper. There are three rules, and the first is that I take your table to New York through the front door.
     테스: 알아요. 그러니까 제안할게요. 공식적인 것도 아니고 서류에도 없어요. 규칙이 세 개 있는데, 첫째, 당신 표는 내가 정식 절차로 뉴욕에 들고 가요.
 
-122. DECLAN: And what does through the front door mean, exactly?
-    데클런: 정식 절차로라는 게 정확히 무슨 뜻이에요?
+122. DECLAN: And what does "through the front door" mean?
+    데클런: 정식 절차로라는 게 무슨 뜻이에요?
 
 123. TESS: It means every number and every source, with exactly where it came from, because I don't lie on paper. Two: you never give me anything classified, and I never ask.
     테스: 숫자 하나하나, 출처 하나하나, 정확히 어디서 왔는지 다 밝힌다는 거예요. 난 서류에 거짓말 안 하니까요. 둘, 당신은 나한테 기밀은 절대 안 주고, 나도 절대 안 물어요.
@@ -398,7 +398,7 @@
 128. DECLAN: Tess it is, then, so tell me what happens now.
     데클런: 그럼 테스. 이제 어떻게 되는지 말해 줘.
 
-129. TESS: The case agent in New York wants to hear it from you on Monday the twenty-fourth, at ten a.m., at 26 Federal Plaza in Manhattan. I can't go, because my boss counts my days off.
+129. TESS: The case agent in New York wants to hear it from you on Monday the twenty-fourth, at ten in the morning, at 26 Federal Plaza in Manhattan. I can't go, because my boss counts my days off.
     테스: 뉴욕 담당 요원이 너한테 직접 듣고 싶대. 24일 월요일 오전 10시, 맨해튼 26 페더럴 플라자에서. 난 못 가. 우리 상관이 내 휴가 날짜를 세거든.
 
 130. FRANKIE: Morning to both of you. I'm not here, by the way, because I'm across the street in my car, just like she said.
@@ -410,8 +410,8 @@
 132. FRANKIE: And you're the Fed. Here's the deal, Agent: he's the smart one, but he's wicked dumb about people, so don't make me regret this.
     프랭키: 그쪽은 연방 요원이고. 잘 들어요, 요원 양반. 얘가 머리는 좋은데 사람 보는 눈은 진짜 꽝이니까, 내가 후회하게 만들지 마쇼.
 
-133. DECLAN: Hang on, it's my mother calling, so give me a second. Yes, Ma, I ate already, but what's wrong?
-    데클런: 잠깐, 엄마 전화야. 잠깐만. 응, 엄마, 먹었어. 근데 왜 그래?
+133. DECLAN: Hang on, it's my mother calling. Yes, Ma, I already ate, I promise. What's wrong?
+    데클런: 잠깐, 엄마 전화야. 응, 엄마, 먹었어, 진짜야. 왜 그래?
 
 134. EILEEN: A man just called the house phone for you. Very polite, with an accent, like a waiter at a fancy restaurant. He asked if you were home, and if you were eating well.
     아일린: 방금 어떤 남자가 집 전화로 너를 찾더라. 아주 점잖고, 고급 식당 웨이터처럼 억양이 있었어. 너 집에 있냐고, 밥은 잘 먹고 다니냐고 묻더라.

@@ -116,14 +116,14 @@
 034. WHITCOMB: I watched three last night, and they looked like normal kids on bad webcams.
     휘트컴: 어젯밤에 세 개를 봤는데, 화질 나쁜 웹캠 앞의 평범한 젊은이들로 보이던데요.
 
-035. OWEN: That's exactly how it's supposed to look, ma'am. If you slow down minute thirty-one of the Tyler Brooks interview, you'll see him grow a second nose.
+035. OWEN: That's how it's supposed to look, ma'am. If you slow down minute thirty-one of the Tyler Brooks interview, you'll see him grow a second nose.
     오언: 원래 그렇게 보이게 만든 거예요. 타일러 브룩스 면접 31분을 느리게 돌려 보시면, 코가 하나 더 생기는 게 보일 거예요.
 
 036. WHITCOMB: Every one of these people passed a federal background check, and we followed the rules.
     휘트컴: 이 사람들 전원이 연방 신원 조회를 통과했어요. 저희는 규정을 지켰고요.
 
-037. DECLAN: I believe you, and I've seen your paperwork, and it's beautiful. The background check looked at the names, and the names were real. They just belonged to other people.
-    데클런: 믿습니다. 서류도 봤는데 아주 훌륭했어요. 신원 조회는 이름을 봤고, 이름은 진짜였어요. 다만 그 이름 주인이 따로 있었을 뿐이죠.
+037. DECLAN: I believe you, and your paperwork is beautiful. The background check looked at the names, and the names were real. They just belonged to other people.
+    데클런: 믿습니다. 서류도 아주 훌륭하고요. 신원 조회는 이름을 봤고, 이름은 진짜였어요. 다만 그 이름 주인이 따로 있었을 뿐이죠.
 
 038. WHITCOMB: And who are you, sir? You're not on the list I was sent.
     휘트컴: 실례지만 누구시죠? 제가 받은 명단에는 없으신데요.
@@ -419,14 +419,14 @@
 135. GRACE: Someone has to be. Go find your partner and learn today's word.
     그레이스: 누군가는 그래야죠. 가서 파트너 찾고, 오늘의 단어도 배워요.
 
-136. LENA: The word for today is dostup, which means access. It's in half the Russian chat logs we have, if that makes you feel any better.
-    레나: 오늘의 단어는 도스툽, '접근'이라는 뜻이에요. 우리가 가진 러시아어 채팅 기록 절반에 나와요. 위로가 될지는 모르겠지만요.
+136. LENA: The word for today is dostup, which means access. It shows up in half the Russian chat logs we have.
+    레나: 오늘의 단어는 도스툽, '접근'이라는 뜻이에요. 우리가 가진 러시아어 채팅 기록 절반에 나와요.
 
 137. DECLAN: Dos-toop. Two people in Wisconsin with all the access in the world, and they haven't touched a thing.
     데클런: 도스툽. 위스콘신에 세상 모든 접근 권한을 가진 두 사람이 있는데, 아무것도 안 건드렸다니.
 
-138. LENA: You said it almost right, Walsh.
-    레나: 거의 맞게 발음했어요, 월시 씨.
+138. LENA: You're getting closer, Mister Walsh.
+    레나: 점점 비슷해지네요, 월시 씨.
 
 139. DECLAN: Then I'm going home on a high note. I'm going to badge out, which is the only part of this order I actually enjoy.
     데클런: 그럼 기분 좋게 퇴근할게요. 배지 찍고 나가야지. 이 명령에서 내가 유일하게 좋아하는 부분이에요.

@@ -83,8 +83,8 @@
 023. DECLAN: So who isn't the gym letting in these days?
     데클런: 그럼 요즘 그 헬스장은 누구를 안 받아요?
 
-024. KAI: Since 2022, Estonia stopped taking new applications from Russian and Belarusian citizens, and it stopped renewing their cards too.
-    카이: 2022년부터 에스토니아는 러시아랑 벨라루스 국적자의 신규 신청을 안 받아. 카드 갱신도 끊었고.
+024. KAI: In 2022, Estonia stopped taking new applications from Russian and Belarusian citizens, and it stopped renewing their cards too.
+    카이: 2022년에 에스토니아는 러시아랑 벨라루스 국적자의 신규 신청을 끊었어. 카드 갱신도 끊었고.
 
 025. LENA: Because of the war in Ukraine. I remember that week, because my mother called me from Kharkiv to ask if I was safe, which was completely backwards.
     레나: 우크라이나 전쟁 때문이죠. 그 주를 기억해요. 엄마가 하르키우에서 전화해서 나더러 안전하냐고 물었거든요. 완전히 거꾸로였죠.
@@ -95,8 +95,8 @@
 027. DECLAN: So some people were already inside the gym.
     데클런: 그러니까 몇몇은 이미 헬스장 안에 있었네요.
 
-028. KAI: Exactly, and we can't throw them out without a reason we can prove in court.
-    카이: 바로 그거야. 법정에서 증명할 수 있는 이유 없이는 내쫓을 수 없어.
+028. KAI: Right, and we can't throw them out without a reason we can prove in court.
+    카이: 맞아. 법정에서 증명할 수 있는 이유 없이는 내쫓을 수 없어.
 
 029. LENA: There's one thing I don't understand, Kai. If nobody ever has to come here, why does Põhja have an address in Tallinn at all, with a street and a number?
     레나: 하나 이해가 안 되는 게 있어요, 카이. 아무도 여기 올 필요가 없다면, 퍼흐야는 왜 탈린에 주소가 있는 거예요? 거리 이름이랑 번지까지?
@@ -140,8 +140,8 @@
 042. LENA: Walsh, you're making a face. You've been making it since the elevator.
     레나: 월시, 표정 짓고 있네요. 엘리베이터에서부터 계속.
 
-043. DECLAN: I'm trying to find the right picture for this place, and I think I've finally got it, so be patient with me for one second, because it's a good one.
-    데클런: 이 장소에 맞는 그림을 찾는 중이었는데, 드디어 찾은 것 같아요. 그러니까 잠깐만 참아 줘요. 괜찮은 거거든요.
+043. DECLAN: I'm trying to find the right picture for this place, and I think I've got it. Give me one second, because it's a good one.
+    데클런: 이 장소에 맞는 그림을 찾는 중이었는데, 찾은 것 같아요. 잠깐만요, 괜찮은 거거든요.
 
 044. KAI: Go ahead. I want to hear what Boston sees.
     카이: 해 봐. 보스턴은 뭘 보는지 듣고 싶어.

@@ -83,14 +83,14 @@
 023. TEA MAN: Forty lira for both, sir. On this boat, the sugar is always free.
     차 파는 사람: 두 잔에 40리라요, 손님. 이 배에선 설탕은 늘 공짜예요.
 
-024. LENA: No speech about the tea this time, Walsh? On Tuesday you gave Deniz a whole speech about it.
-    레나: 이번엔 차 연설 안 해요, 월시? 화요일엔 데니즈한테 아예 연설을 했잖아요.
+024. LENA: Still no speech about the tea, Walsh? On Tuesday you gave Deniz a whole lecture about it.
+    레나: 아직도 차 연설 안 해요, 월시? 화요일엔 데니즈한테 아예 강의를 했잖아요.
 
 025. DECLAN: I already gave my speech about the tea. Tonight I'm just a customer with a small glass and no opinions.
     데클런: 차 연설은 이미 했어요. 오늘 밤 난 그냥 작은 잔 하나 든, 의견 없는 손님이에요.
 
-026. TEA MAN: The small glass is correct, sir. A big glass gets cold before the conversation ends.
-    차 파는 사람: 작은 잔이 맞아요, 손님. 큰 잔은 이야기 끝나기 전에 식어요.
+026. TEA MAN: Small is right, sir. A big glass gets cold before the conversation ends.
+    차 파는 사람: 작은 잔이 제격이에요, 손님. 큰 잔은 이야기 끝나기 전에 식어요.
 
 027. LENA: Thank you. He'll remember that, I promise. He writes everything down in a little notebook.
     레나: 고마워요. 이 사람 그 말 기억할 거예요, 약속해요. 뭐든 작은 수첩에 적거든요.
@@ -167,7 +167,7 @@
 051. DECLAN: That's a hard thing to understand at thirty-six. Most honest people find it out much later, and it usually costs them more.
     데클런: 서른여섯에 그걸 알기는 어려운데. 정직한 사람들 대부분은 훨씬 나중에 알게 되고, 보통 대가도 더 크게 치르죠.
 
-052. LENA: It cost him his job in the end. In 1999 they let him go, and the young man took over both offices, and nobody complained about the handwriting.
+052. LENA: It cost him his job in the end. In 1999 they let him go. The young man took over both offices, and nobody complained about the handwriting.
     레나: 결국 일자리를 잃었어요. 1999년에 아버지를 내보냈고, 그 젊은이가 두 사무실을 다 맡았어요. 글씨를 두고 불평하는 사람은 아무도 없었고요.
 
 053. DECLAN: But your father kept writing the honest book anyway, even though nobody was ever going to read it. Who did he think he was keeping it for?
