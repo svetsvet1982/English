@@ -7,7 +7,7 @@
 > - 배경: 오벌 오피스, 법사위 표결 생중계(2037년 1월 26일 월 오전 10시) → 같은 곳, 벤의 표 계산 화이트보드(오후 4시) → 캐피톨 힐 6번가 SE 행크의 로우하우스 부엌(1월 27일 화 밤 10시) → 오벌 오피스, 상원 본회의 인준 표결(1월 28일 수 오후 2시 30분) → 관저, 행크의 전화(1월 29일 목 오전 7시). 한겨울.
 > - 등장인물: Dan, Aisha, Ben, June, Leila, Judge Patricia Okonjo(전화), Sen. Hal Prescott(전화), Sen. Martin Dowd(우리 쪽 펜실베이니아 상원의원, 전화·신규), CHAIR(법사위원장, 중계), Sen. Hank Pruitt, Agent Dana Whitfield, Vice President Isabel Torres, CLERK(상원 서기, 중계·신규), Elena
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "advice and consent", "the Judiciary Committee", "a tie vote", "report the nomination", "a motion to discharge", "cloture", "a simple majority", "the whip count", "break the tie", "the yeas and nays", "a ranking member", "I don't sell my vote."
+> - 이번 화의 핵심 표현: "call the roll", "a tie", "not reported favorably", "a motion to discharge", "the whip count", "doesn't sell his vote", "a ranking member", "vote present", "cloture", "a simple majority", "break the tie"
 > - 복선/연결: 2화 오콘조의 2034년 판결(코네티컷 경찰 총격) · 5부 로우하우스·몬태나 수자원 · 10부 10화 행크의 브랜트 지지 · 12화 주거·인프라 법안(행크의 반대 예고) · 15화 경찰 개혁 행정명령 · 12부 11화 행크의 공개 비판
 
 ---
@@ -38,7 +38,7 @@
 008. CHAIR: On this vote, the yeas are ten and the nays twelve. Wait, I have a correction.
     위원장: 이번 표결은 찬성 10, 반대 12입니다. 잠깐, 정정합니다.
 
-009. JUNE: Ten to twelve? No, that's not possible, because Dowd was the only one.
+009. JUNE: Ten to twelve? No, that's not possible. Dowd was the only one.
     준: 10 대 12요? 아니에요, 그럴 리 없어요. 다우드 한 명뿐이었잖아요.
 
 010. CHAIR: The yeas are eleven and the nays are eleven, so the committee is tied. The nomination is not reported favorably.
@@ -53,7 +53,7 @@
 013. DAN: So we lost one and found one, and it's still a tie. Ben, in English, what does "not reported favorably" mean?
     댄: 그러니까 하나 잃고 하나 찾았는데 그래도 동수네요. 벤, 쉬운 말로, "긍정적으로 보고되지 않는다"는 게 무슨 뜻이에요?
 
-014. BEN: It means the committee didn't say yes or no. In a fifty-fifty Senate, a tie doesn't kill her, because the leader can still bring her up.
+014. BEN: It means the committee didn't say yes or no. In a fifty-fifty Senate, a tie doesn't kill her. The leader can still bring her up.
     벤: 위원회가 찬성도 반대도 안 했다는 뜻입니다. 50 대 50 상원에선 동수로 지명이 죽진 않습니다. 원내대표가 그래도 올릴 수 있거든요.
 
 015. LEILA: How can he bring her up if the committee tied?
@@ -83,29 +83,29 @@
 023. DAN: How many votes am I short, Hal? Give me the exact number.
     댄: 몇 표 모자라요, 할? 정확한 숫자로요.
 
-024. PRESCOTT: There are fifty seats each. If Dowd votes no on the floor, you have forty-nine, and Lindahl gives you fifty. Torres breaks a tie at fifty-fifty, so you need one more from their side.
-    프레스콧: 의석은 각 쉰입니다. 다우드가 본회의에서도 반대하면 마흔아홉이고, 린달이 오면 쉰이죠. 50 대 50이면 토레스가 결정 투표를 하니까, 저쪽에서 하나 더 필요해요.
+024. PRESCOTT: There are fifty seats each. If Dowd votes no on the floor, you have forty-nine, and Lindahl gets you back to fifty. At fifty-fifty, Torres breaks the tie.
+    프레스콧: 의석은 각 쉰입니다. 다우드가 본회의에서도 반대하면 마흔아홉이고, 린달이 오면 다시 쉰이죠. 50 대 50이면 토레스가 결정 투표를 합니다.
 
 025. LEILA: Wait, Lindahl replaces Dowd, so that's fifty, and Torres breaks the tie. Don't we already have it?
     레일라: 잠깐요, 린달이 다우드 자리를 메우니까 쉰이고, 토레스가 결정 투표를 하잖아요. 이미 된 거 아니에요?
 
-026. PRESCOTT: Ms. Haddad, I like you, because you count like a hopeful person. But Senator Ferris on our side has gallbladder surgery Wednesday morning, so he can't vote, and we're at forty-nine.
-    프레스콧: 하다드 씨, 마음에 들어요. 희망적인 사람처럼 세네요. 하지만 우리 쪽 페리스 의원이 수요일 아침에 담낭 수술을 받아서 투표 못 해요. 마흔아홉이에요.
+026. PRESCOTT: Ms. Haddad, I like you. You count like a hopeful person. But Senator Ferris on our side called me an hour ago. The sheriffs in his state got to him too, so he's a no, and we're at forty-nine.
+    프레스콧: 하다드 씨, 마음에 들어요. 희망적인 사람처럼 세네요. 하지만 우리 쪽 페리스 의원이 한 시간 전에 전화했어요. 그 사람 주 보안관들도 손을 써서 반대래요. 마흔아홉이에요.
 
 027. DAN: Then we need one more from their side, besides Lindahl.
     댄: 그럼 린달 말고 저쪽에서 하나 더 필요하네요.
 
-028. PRESCOTT: You know which one, because you lived in his basement. Get Pruitt, or she's dead.
+028. PRESCOTT: You know which one. You lived in his basement. Get Pruitt, or she's dead.
     프레스콧: 누군지 아시잖아요. 그 사람 지하실에 사셨으니까. 프루잇을 데려오세요. 아니면 끝입니다.
 
-029. BEN: Sir, here's the whip count on the whiteboard. There are ninety-nine names, with forty-nine yes and fifty no, and one question mark, which is Pruitt.
-    벤: 대통령님, 화이트보드에 표 계산이 있습니다. 이름 아흔아홉에 찬성 마흔아홉, 반대 쉰, 그리고 물음표 하나, 프루잇입니다.
+029. BEN: Sir, here's the whip count on the whiteboard. There are a hundred names, with forty-nine yes, fifty no and one question mark, which is Pruitt.
+    벤: 대통령님, 화이트보드에 표 계산이 있습니다. 이름 백 개에 찬성 마흔아홉, 반대 쉰, 그리고 물음표 하나, 프루잇입니다.
 
-030. DAN: Why are there only ninety-nine names on the board?
-    댄: 왜 보드에 이름이 아흔아홉 개밖에 없어요?
+030. DAN: Why is Ferris's name circled in red?
+    댄: 페리스 이름엔 왜 빨간 동그라미가 있어요?
 
-031. BEN: Ferris is number one hundred, and he's in a hospital bed. I drew him with a little gallbladder, although it's not medically accurate.
-    벤: 페리스가 백 번째인데 병원 침대에 있어요. 작은 담낭이랑 같이 그렸는데, 의학적으로 정확하진 않아요.
+031. BEN: He flipped this morning, sir. I tried to draw a broken heart next to his name, but it came out looking like a gallbladder.
+    벤: 오늘 아침에 돌아섰거든요. 이름 옆에 깨진 하트를 그리려고 했는데, 담낭처럼 나왔어요.
 
 032. LEILA: What has Hank said in public, if anything at all?
     레일라: 행크가 공개적으로 뭐라고 했어요? 뭐라도 했어요?
@@ -143,10 +143,10 @@
 043. DAN: I go to his house, and I don't ask him for anything.
     댄: 그 사람 집에 가요. 그리고 아무것도 부탁 안 해요.
 
-044. BEN: Sir, presidents don't go to senators, because senators come to the president. That's—
+044. BEN: Sir, presidents don't go to senators. Senators come to the president. That's—
     벤: 대통령님, 대통령은 상원의원한테 안 갑니다. 상원의원이 대통령한테 오죠. 그건—
 
-045. DAN: That's not how a bill works, I know, Ben. But this isn't a bill, it's a friend.
+045. DAN: That's not how a bill works, I know, Ben. But this isn't a bill. It's a friend.
     댄: 법안은 그렇게 안 굴러간다, 알아요, 벤. 근데 이건 법안이 아니라 친구예요.
 
 046. WHITFIELD: Sir, it's a rowhouse on Sixth Street Southeast, and the street is narrow. I'll need four cars, two on the block and two at the corners.
@@ -161,10 +161,10 @@
 049. HANK: Well, well, the President of the United States is on my front steps, with four black cars and one unhappy agent.
     행크: 이야, 미합중국 대통령이 우리 집 앞 계단에 계시네. 검은 차 네 대랑 불만스러운 요원 한 명이랑.
 
-050. WHITFIELD: I'm not unhappy, Senator, because this is just my face. It's federal.
+050. WHITFIELD: I'm not unhappy, Senator. This is just my face. It's federal.
     휘트필드: 불만스럽지 않습니다, 의원님. 원래 이 얼굴입니다. 연방 얼굴입니다.
 
-051. HANK: I know, because I've seen it on TV. Come in, Dan, I mean Mr. President. The boiler's still broken, because some things don't change.
+051. HANK: I know. I've seen it on TV. Come in, Dan, I mean Mr. President. The boiler's still broken. Some things don't change.
     행크: 알아요, TV로 봤어요. 들어와, 댄, 아니 대통령님. 보일러는 아직 고장이야. 안 변하는 것도 있지.
 
 052. DAN: You still haven't fixed the boiler, after ten years?
@@ -173,7 +173,7 @@
 053. HANK: It's been eight, and I fixed it twice, but it breaks out of loyalty. Sit down. Do you want coffee? It's worse than Gus's, and I'm proud of that.
     행크: 8년이야. 두 번 고쳤는데 의리 때문에 고장 나. 앉아. 커피 줄까? 거스네보다 나쁜데, 그게 자랑이야.
 
-054. DAN: Nothing's worse than Gus's, because that's a law of nature.
+054. DAN: Nothing's worse than Gus's. That's a law of nature.
     댄: 거스네보다 나쁜 건 없어. 그건 자연법칙이야.
 
 055. HANK: Taste it, and then tell me. So you came here at ten p.m., the night before the discharge vote, with four cars. Go ahead and ask me.
@@ -185,17 +185,17 @@
 057. HANK: You drove four cars across town to not ask me?
     행크: 안 묻자고 차 네 대로 시내를 가로질러 왔어?
 
-058. DAN: I came because I miss this kitchen, and because if I asked you, you'd have to say no. If I offered you something, you'd have to say no louder.
-    댄: 이 부엌이 그리워서 왔어. 그리고 물으면 넌 반대할 수밖에 없을 테니까. 뭘 제안하면 더 크게 반대해야 할 거고.
+058. DAN: I came because I miss this kitchen. Besides, if I asked you, you'd have to say no, and if I offered you something, you'd have to say no louder.
+    댄: 이 부엌이 그리워서 왔어. 게다가 물으면 넌 반대할 수밖에 없고, 뭘 제안하면 더 크게 반대해야 할 거잖아.
 
-059. HANK: That's true, because Ben would have offered me a bridge.
+059. HANK: That's true. Ben would have offered me a bridge.
     행크: 맞는 말이야. 벤이었으면 다리를 제안했을 거야.
 
 060. DAN: He tried, but I stopped him in the hallway, politely this time.
     댄: 하려고 했는데 복도에서 말렸어. 이번엔 정중하게.
 
-061. HANK: Good, because I already have three bridges. What I need is to look my sheriff in the eye in April.
-    행크: 잘했어. 다리는 이미 세 개 있거든. 필요한 건 4월에 우리 보안관 눈을 쳐다볼 수 있는 거야.
+061. HANK: Good. I already have three bridges. What I need is to look my sheriff in the eye in April.
+    행크: 잘했어. 다리는 이미 세 개 있어. 필요한 건 4월에 우리 보안관 눈을 똑바로 볼 수 있는 거야.
 
 062. DAN: Tell me about your sheriff, the one back in Lewistown.
     댄: 너희 보안관 얘기 해 줘. 루이스타운에 있는 그 사람.
@@ -218,8 +218,8 @@
 068. DAN: In that Connecticut case, the man who was shot had a name too. He was Darryl Banks, he was twenty-three, and he was running away.
     댄: 그 코네티컷 사건에서 총 맞은 사람도 이름이 있어. 대릴 뱅크스, 스물셋, 도망가고 있었어.
 
-069. HANK: I know, because I read all forty pages of the opinion twice. Do you know what I noticed? She never once called the officer a bad man. She only said a jury should decide.
-    행크: 알아. 40쪽짜리 판결문을 두 번 읽었거든. 내가 뭘 알아챘는지 알아? 그 경찰관을 한 번도 나쁜 사람이라고 안 불렀어. 배심원이 판단해야 한다고만 했지.
+069. HANK: I know. I read all forty pages of the opinion twice. Do you know what I noticed? She never once called the officer a bad man. She only said a jury should decide.
+    행크: 알아. 40쪽짜리 판결문을 두 번 읽었어. 내가 뭘 알아챘는지 알아? 그 경찰관을 한 번도 나쁜 사람이라고 안 불렀어. 배심원이 판단해야 한다고만 했지.
 
 070. DAN: That's what I'd say about her too: a jury should decide, and you're the jury, Hank.
     댄: 나도 그 사람에 대해 그렇게 말할 거야. 배심원이 판단해야 한다고. 그리고 네가 배심원이야, 행크.
@@ -227,7 +227,7 @@
 071. HANK: You said you weren't going to ask me, Dan.
     행크: 나한테 안 묻는다며, 댄.
 
-072. DAN: I'm not asking you, Hank, I'm just describing it.
+072. DAN: I'm not asking you, Hank. I'm just describing it.
     댄: 묻는 거 아니야, 행크. 그냥 설명하는 거야.
 
 073. HANK: That's a lawyer's trick, and you know it is.
@@ -242,8 +242,8 @@
 076. DAN: Go ahead, I'm listening.
     댄: 말해 봐, 듣고 있어.
 
-077. HANK: If I vote yes, my leader takes away my seat as ranking member on the water subcommittee, because he told me this afternoon. I've worked eight years for that seat, and Montana's water runs through it.
-    행크: 내가 찬성하면 우리 원내대표가 수자원 소위원회 간사 자리를 빼앗을 거야. 오늘 오후에 말하더라. 그 자리 하려고 8년 일했고, 몬태나의 물이 다 그 자리를 거쳐.
+077. HANK: If I vote yes, my leader takes away my seat as ranking member on the water subcommittee. He told me so this afternoon. I've worked eight years for that seat, and Montana's water runs through it.
+    행크: 내가 찬성하면 우리 원내대표가 수자원 소위원회 간사 자리를 빼앗을 거야. 오늘 오후에 그렇게 말하더라. 그 자리 하려고 8년 일했고, 몬태나의 물이 다 그 자리를 거쳐.
 
 078. DAN: A ranking member is the top person from the minority side.
     댄: 간사는 소수당 쪽 최고 자리지.
@@ -254,8 +254,8 @@
 080. DAN: Hank, then don't do it. Vote no, and I'll find another way.
     댄: 행크, 그럼 하지 마. 반대해. 다른 방법 찾을게.
 
-081. HANK: There is no other way, because Ferris has a gallbladder, and I read Prescott's math too. And Dan, that's not the cost I'm worried about.
-    행크: 다른 방법 없어. 페리스는 담낭이고, 나도 프레스콧 계산 읽었어. 그리고 댄, 내가 걱정하는 건 그 대가가 아니야.
+081. HANK: There is no other way. Ferris flipped, and I read Prescott's math too. And Dan, that's not the cost I'm worried about.
+    행크: 다른 방법 없어. 페리스는 돌아섰고, 나도 프레스콧 계산 읽었어. 그리고 댄, 내가 걱정하는 건 그 대가가 아니야.
 
 082. DAN: Then what are you worried about, if it isn't that?
     댄: 그게 아니면 뭘 걱정하는데?
@@ -272,7 +272,7 @@
 086. DAN: That's the strangest deal anyone's ever offered me, and I've been offered plenty.
     댄: 내가 받아 본 거래 중에 제일 이상하다. 많이 받아 봤는데도.
 
-087. HANK: It's not a deal, because a deal has two sides and this has one. That's the point.
+087. HANK: It's not a deal. A deal has two sides, and this one has only one. That's the point.
     행크: 거래 아니야. 거래는 양쪽이 있는데 이건 한쪽뿐이잖아. 그게 요점이야.
 
 088. HANK: And one more thing, which isn't a price but a warning. In March you're sending a housing bill to Congress, and I've seen the draft. It has a part about zoning, with federal money if towns change their rules.
@@ -281,8 +281,8 @@
 089. DAN: You've seen the draft? Hank, it's not public yet.
     댄: 초안을 봤어? 행크, 그거 아직 공개 안 됐어.
 
-090. HANK: It's Washington, Dan, so nothing's not public. I'm going to fight that part hard, because Lewistown doesn't need Washington telling it where to put a duplex. I wanted you to hear it here first, not on the floor.
-    행크: 워싱턴이잖아, 댄. 공개 안 된 건 없어. 난 그 부분에 세게 맞설 거야. 루이스타운은 워싱턴이 2세대 주택을 어디 지으라고 하는 게 필요 없거든. 본회의 말고 여기서 먼저 듣게 하고 싶었어.
+090. HANK: It's Washington, Dan. Nothing stays private here. I'm going to fight that part hard, because Lewistown doesn't need Washington telling it where to put a duplex. I wanted you to hear it here first, not on the floor.
+    행크: 워싱턴이잖아, 댄. 여기선 비밀이 없어. 난 그 부분에 세게 맞설 거야. 루이스타운은 워싱턴이 2세대 주택을 어디 지으라고 할 필요가 없거든. 본회의 말고 여기서 먼저 듣게 하고 싶었어.
 
 091. DAN: Same time, same stop, like my father said.
     댄: 같은 시간, 같은 정류장. 우리 아버지 말처럼.
@@ -293,17 +293,17 @@
 093. DAN: It's worse than Gus's, Hank, and that's saying something.
     댄: 거스네보다 나빠, 행크. 그건 대단한 거야.
 
-094. HANK: I knew it, because I've been trying to beat him for eight years.
+094. HANK: I knew it. I've been trying to beat him for eight years.
     행크: 그럴 줄 알았어. 8년 동안 그 사람 이기려고 노력했거든.
 
 095. DAN: Hank, are you voting yes or not tomorrow?
     댄: 행크, 내일 찬성할 거야, 말 거야?
 
-096. HANK: I'll tell you tomorrow on the floor, like everybody else. You don't get to know first just because you're president, because that's how this works.
+096. HANK: I'll tell you tomorrow on the floor, like everybody else. You don't get to know first just because you're president. That's how this works.
     행크: 내일 본회의에서 다른 사람들처럼 말해 줄게. 대통령이라고 먼저 알 순 없어. 원래 그렇게 하는 거야.
 
-097. JUNE: It's Wednesday at two-thirty, and the discharge motion passed yesterday, fifty to forty-nine. Dowd voted yes on the procedure, but Hank voted "present," and everyone's going crazy.
-    준: 수요일 두 시 반이에요. 회부 해제 동의안은 어제 50 대 49로 통과했어요. 다우드는 절차엔 찬성했는데, 행크가 '출석'으로 투표해서 다들 난리예요.
+097. JUNE: It's Wednesday at two-thirty, and the discharge motion passed yesterday, fifty to forty-nine. Dowd voted yes on the procedure and Ferris voted no, but Hank voted "present," and everyone's going crazy.
+    준: 수요일 두 시 반이에요. 회부 해제 동의안은 어제 50 대 49로 통과했어요. 다우드는 절차엔 찬성하고 페리스는 반대했는데, 행크가 '출석'으로 투표해서 다들 난리예요.
 
 098. LEILA: What does "present" even mean? Is he there, but he doesn't exist?
     레일라: '출석'이 대체 무슨 뜻이에요? 있는데 없는 거예요?
@@ -320,8 +320,8 @@
 102. LEILA: And what happens if Hank votes present again today?
     레일라: 오늘 행크가 또 출석으로 투표하면 어떻게 돼요?
 
-103. BEN: Then it's forty-nine to fifty, and she loses, because present doesn't count for anyone.
-    벤: 그럼 49 대 50으로 지는 거예요. 출석은 누구한테도 안 쳐주니까요.
+103. BEN: Then it's forty-nine to fifty, and she loses. "Present" doesn't count for anyone.
+    벤: 그럼 49 대 50으로 져요. '출석'은 누구한테도 안 쳐주거든요.
 
 104. JUNE: Wait, Hank's asking to speak before the vote, and he never does that.
     준: 잠깐요, 행크가 표결 전에 발언 요청을 했어요. 절대 그런 적 없는 사람인데.
@@ -401,8 +401,8 @@
 129. DAN: That's a good instinct, and the building will notice it.
     댄: 좋은 직감이네요. 부처 사람들이 알아챌 거예요.
 
-130. OKONJO: It's not instinct, sir, it's a message to the building and to you. Also, I'll be writing a thank-you letter to Senator Pruitt, although he won't read it, because Montanans don't read thank-you letters.
-    오콘조: 직감이 아니라 부처와 대통령님께 보내는 메시지입니다. 그리고 프루잇 의원께 감사 편지를 쓸 겁니다. 안 읽으시겠지만요. 몬태나 사람들은 감사 편지를 안 읽으니까요.
+130. OKONJO: It's not instinct, sir. It's a message to the building and to you. Also, I'll be writing a thank-you letter to Senator Pruitt, although he won't read it. Montanans don't read thank-you letters.
+    오콘조: 직감이 아니라 부처와 대통령님께 보내는 메시지입니다. 그리고 프루잇 의원께 감사 편지를 쓸 겁니다. 안 읽으시겠지만요. 몬태나 사람들은 감사 편지를 안 읽어요.
 
 131. DAN: How do you know that about him already?
     댄: 그분에 대해 그걸 벌써 어떻게 알아요?
@@ -416,7 +416,7 @@
 134. HANK: Mr. President, my leader called at six, and I'm off the water subcommittee. Senator Voight from Wyoming is ranking member now. He's a good man, but he doesn't know a river from a ditch.
     행크: 대통령님, 우리 원내대표가 여섯 시에 전화했는데, 저는 수자원 소위원회에서 빠졌어요. 이제 간사는 와이오밍의 보이트 의원이에요. 좋은 사람인데, 강이랑 도랑도 구별 못 해요.
 
-135. DAN: Hank, I'm sorry, because I didn't want this for you.
+135. DAN: Hank, I'm sorry. I didn't want this for you.
     댄: 행크, 미안해. 너한테 이런 일이 생기길 원하지 않았어.
 
 136. HANK: I know, and that's why I'm calling. Did you write it down?
@@ -425,8 +425,8 @@
 137. DAN: I wrote it last night: "Hank Pruitt is owed nothing. D.R." It's in my desk, the Resolute desk.
     댄: 어젯밤에 적었어. "행크 프루잇에게 빚진 것 없음. D.R." 책상에 있어. 레졸루트 책상.
 
-138. HANK: Good. Now take it out and read it every time you think about thanking me in public. Because if you thank me in public, I lose Lewistown.
-    행크: 좋아. 이제 그거 꺼내서 공개적으로 나한테 고맙다고 하고 싶을 때마다 읽어. 공개적으로 고맙다고 하면 난 루이스타운을 잃으니까.
+138. HANK: Good. Now take it out and read it every time you think about thanking me in public. If you thank me in public, I lose Lewistown.
+    행크: 좋아. 이제 그거 꺼내서 공개적으로 나한테 고맙다고 하고 싶을 때마다 읽어. 공개적으로 고맙다고 하면 난 루이스타운을 잃어.
 
 139. DAN: So that's the price, that I can't even thank you.
     댄: 그러니까 그게 대가구나. 고맙다는 말도 못 하는 거.
@@ -449,14 +449,14 @@
 145. DAN: That's a better system than ours, honestly.
     댄: 솔직히 우리 제도보다 낫네.
 
-146. HANK: Most things in Montana are. Goodbye, Mr. President, and I'll see you on the floor in March, where I'll be the one saying "Not so fast."
-    행크: 몬태나 건 대부분 그래. 끊어, 대통령님. 3월에 본회의에서 보자. "그렇게 빨리는 안 된다"고 하는 사람이 나일 거야.
+146. HANK: Most things in Montana are. Goodbye, Mr. President. You'll see me on the floor in March, and I'll be the one saying "Not so fast."
+    행크: 몬태나 건 대부분 그래. 끊어, 대통령님. 3월에 본회의에서 날 보게 될 거야. "그렇게 빨리는 안 된다"고 하는 사람이 나일 거야.
 
-147. ELENA: He's not even on the committee anymore, Danny, because of you.
-    엘레나: 당신 때문에 이제 위원회에도 없잖아, 대니.
+147. ELENA: He's not even on the subcommittee anymore, Danny, and that's on you.
+    엘레나: 이제 소위원회에도 없잖아, 대니. 당신 때문에.
 
-148. DAN: He doesn't need the committee, because he has a kitchen with a broken boiler. That's where he does his real work.
-    댄: 위원회 없어도 돼. 보일러 고장 난 부엌이 있으니까. 진짜 일은 거기서 해.
+148. DAN: He doesn't need the subcommittee. He has a kitchen with a broken boiler, and that's where he does his real work.
+    댄: 소위원회 없어도 돼. 보일러 고장 난 부엌이 있잖아. 진짜 일은 거기서 해.
 
 149. ELENA: And you can't even thank him.
     엘레나: 그리고 당신은 고맙다는 말도 못 하고.
@@ -473,7 +473,7 @@
 - **not reported favorably** — (위원회가) 긍정적으로 보고하지 않음 / (010, 013)
 - **a motion to discharge** — 회부 해제 동의안(위원회에서 안건을 빼내는 것) / (016)
 - **the whip count** — 표 계산 / (029)
-- **I don't sell my vote.** — 난 표를 팔지 않는다 / (041)
+- **doesn't sell his vote** — 표를 팔지 않는다 / (041)
 - **That's the price of a friend.** — 그게 친구의 대가다 / (048)
 - **a ranking member** — (위원회의) 소수당 간사 / (077, 078)
 - **I'll tell you on the floor.** — 본회의에서 말하겠다 / (096)
