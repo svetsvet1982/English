@@ -7,7 +7,7 @@
 > - 배경: 워싱턴 K 스트리트 법률사무소 회의실, 검증 보고(2036년 7월 7일 월 오전 9시) → 애리조나 유마, 토레스 어머니의 부엌(7월 13일 일 오전 6시) → 같은 집 뒷마당 그늘(같은 날 오전 7시 30분) → 브롱크스 국선변호인 사무소, 일라이의 방(7월 15일 화 저녁 7시). 한여름, 사막의 열기.
 > - 등장인물: Dan, Aisha, Harriet Lowe(새 단역, 검증 책임 변호사), June, Marty, Agent Dana Whitfield, Gov. Isabel Torres, Lupe Torres(새 단역, 토레스의 어머니), Elena(전화), Eli Ward
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "vetting", "the questionnaire", "a shortlist", "a red flag", "a dealbreaker", "recuse", "an amended return", "vacate a conviction", "a wrongful conviction", "own it"
+> - 이번 화의 핵심 표현: "vetting", "an October surprise", "the questionnaire", "a shortlist", "a red flag", "recuse oneself", "an amended return", "vacate a conviction", "a wrongful conviction", "a dealbreaker"
 > - 복선/연결: 9부 11화 "안 한 사람을 보낸 적 있나" — "모르겠다, 아니길 바란다" · 라파엘의 고속도로 계약 · 토레스 어머니의 점수 · 일라이 워드 · 8화 전화 · 9화 전당대회(8월 20일 일라이 연설)
 
 ---
@@ -15,12 +15,12 @@
 ## 대본
 
 001. HARRIET: Senator, Ms. Bellamy, please sit down. The coffee is on the left and the bad news is on the right, and I'd start with the coffee.
-    해리엇: 상원의원님, 벨라미 씨, 앉으세요. 커피는 왼쪽, 나쁜 소식은 오른쪽에 있는데, 커피부터 드시길 권해요.
+    해리엇: 상원의원님, 벨러미 씨, 앉으세요. 커피는 왼쪽, 나쁜 소식은 오른쪽에 있는데, 커피부터 드시길 권해요.
 
 002. DAN: Ms. Lowe, Aisha tells me you've vetted three vice presidents.
     댄: 로 변호사님, 아이샤 말로는 부통령 셋을 검증하셨다고요.
 
-003. HARRIET: I vetted three who became vice presidents and eleven who didn't, and the eleven are more interesting, because I found the thing each one forgot to tell me.
+003. HARRIET: I vetted three who became vice presidents and eleven who didn't, and the eleven are more interesting. In each of them I found the thing they forgot to tell me.
     해리엇: 부통령이 된 셋, 안 된 열하나를 검증했어요. 그 열하나가 더 흥미롭죠. 다들 저한테 말하는 걸 잊은 걸 하나씩 찾아냈거든요.
 
 004. AISHA: Facts first. For the record, vetting means checking everything about a possible running mate before you pick them, so that nothing surprises you in October.
@@ -62,14 +62,14 @@
 016. DAN: Was that actually illegal, or just bad timing?
     댄: 그게 실제로 불법이었어요, 아니면 그냥 타이밍이 나빴던 거예요?
 
-017. HARRIET: Probably not, because his adviser made the sale and he says he didn't know. It's legal and ugly, which I'm told is your lawyer's favorite phrase.
+017. HARRIET: Probably not. His adviser made the sale, and he says he didn't know. It's legal and ugly, which I'm told is your lawyer's favorite phrase.
     해리엇: 아마 아닐 거예요. 자산 관리인이 판 거고 본인은 몰랐대요. 합법이지만 추한 거죠. 의원님 변호사가 좋아하는 표현이라고 들었어요.
 
 018. MARTY: Ira says that about everything, and he even said it about my divorce.
     마티: 아이라는 모든 거에 그 말 해. 내 이혼에도 그랬어.
 
-019. HARRIET: And then there's Governor Isabel Torres of Arizona, the one you came here to talk about. I've read everything, so I'll tell you what you already know, and then what you don't.
-    해리엇: 그리고 이 얘기 하러 오신 애리조나의 이사벨 토레스 주지사요. 전부 읽었으니, 이미 아시는 걸 먼저 말씀드리고 그다음에 모르시는 걸 말씀드릴게요.
+019. HARRIET: And then there's Governor Isabel Torres of Arizona, the one you came here to talk about. I've read everything. I'll tell you what you already know, and then what you don't.
+    해리엇: 그리고 이 얘기 하러 오신 애리조나의 이사벨 토레스 주지사요. 전부 읽었어요. 이미 아시는 걸 먼저 말씀드리고 그다음에 모르시는 걸 말씀드릴게요.
 
 020. DAN: Then start with what I already know, please.
     댄: 그럼 이미 아는 것부터 해 주세요.
@@ -83,13 +83,13 @@
 023. AISHA: And what did you find in the taxes?
     아이샤: 세금에선 뭘 찾으셨어요?
 
-024. HARRIET: There's one amended return from 2030, because she forgot eleven hundred dollars from a speech, and the penalty was forty-one dollars.
+024. HARRIET: There's one amended return from 2030: she forgot eleven hundred dollars from a speech, and the penalty was forty-one dollars.
     해리엇: 2030년 수정 신고가 하나 있어요. 강연료 1,100달러를 빠뜨렸는데, 가산세가 41달러였어요.
 
 025. MARTY: Forty-one dollars? I've paid more than that for a sandwich.
     마티: 41달러? 난 샌드위치 하나에 그보다 더 냈어.
 
-026. HARRIET: You have, Mr. Goldstein, because I've seen your receipts. Now, here's what you don't know.
+026. HARRIET: You have, Mr. Goldstein. I've seen your receipts. Now, here's what you don't know.
     해리엇: 그러셨죠, 골드스타인 씨. 영수증 봤거든요. 자, 이제 모르시는 거요.
 
 027. DAN: Go ahead.
@@ -101,7 +101,7 @@
 029. DAN: And?
     댄: 그리고요?
 
-030. HARRIET: In 2029 a judge vacated the conviction, because the fire science was wrong, and by then he had served fourteen years.
+030. HARRIET: In 2029 a judge vacated the conviction because the fire science was wrong. By then he had served fourteen years.
     해리엇: 2029년에 화재 감식 과학이 틀렸다는 이유로 판사가 유죄 판결을 무효로 했는데, 그땐 이미 14년을 복역한 뒤였어요.
 
 031. AISHA: So it was a wrongful conviction, just like Eli's case.
@@ -122,22 +122,22 @@
 036. HARRIET: She did, and that's why I'm worried and impressed at the same time. She wrote one line: "State v. Alcaraz. Ask me in person."
     해리엇: 썼어요. 그래서 걱정되면서 동시에 감탄스러워요. 한 줄 썼어요. "주 대 알카라스. 직접 물어보세요."
 
-037. MARTY: Kid, is it a dealbreaker? A dealbreaker means the thing that ends it, so I need a yes or a no.
+037. MARTY: Kid, is it a dealbreaker? A dealbreaker means the thing that ends it, and I need a yes or a no.
     마티: 얘야, 이게 결정적 결격 사유야? 판을 깨는 거냐고. 예 아니면 아니요로 대답해.
 
 038. DAN: I spent two years getting Eli Ward out of prison for something he didn't do, and now I'm supposed to put the prosecutor of another Eli one heartbeat from the presidency?
     댄: 전 일라이 워드가 하지도 않은 일로 갇힌 걸 꺼내느라 2년을 썼는데, 이제 또 다른 일라이를 기소한 검사를 대통령직 바로 다음 자리에 앉히라고요?
 
-039. HARRIET: That's the question, Senator, and I don't answer it, I just find it.
+039. HARRIET: That's the question, Senator. I don't answer it; I just find it.
     해리엇: 그게 질문이에요, 의원님. 전 대답 안 해요. 찾을 뿐이죠.
 
-040. AISHA: So ask her in person, because that's what she wrote.
+040. AISHA: Then ask her in person. That's what she wrote.
     아이샤: 그럼 직접 물어봐요. 그분이 그렇게 썼잖아요.
 
 041. DAN: Where is she this weekend, and can I get there quietly?
     댄: 이번 주말에 어디 있대요? 조용히 갈 수 있어요?
 
-042. HARRIET: She's in Yuma at her mother's house, because she goes every second Sunday, and it's in the file.
+042. HARRIET: She's in Yuma at her mother's house. She goes every second Sunday, and it's in the file.
     해리엇: 유마의 어머니 댁이요. 매달 둘째 일요일마다 가는데, 파일에 있어요.
 
 043. JUNE: Yuma in July? If the press sees you go, everybody will know who you're picking.
@@ -170,28 +170,28 @@
 052. DAN: Is the heat on?
     댄: 난방 켜졌어요?
 
-053. TORRES: In Yuma the heat is always on, because the heat is Arizona. Come in, because my mother made coffee and she's going to grade you.
+053. TORRES: In Yuma the heat is always on, since the heat is Arizona. Come in. My mother made coffee, and she's going to grade you.
     토레스: 유마에선 열기가 늘 켜져 있어요. 열기가 곧 애리조나니까요. 들어와요. 엄마가 커피 끓였는데, 당신 점수 매길 거예요.
 
-054. LUPE: Sit, but not in that chair, because that was my husband's. Sit over there. You're the one from New York.
+054. LUPE: Sit, but not in that chair. That was my husband's. Sit over there. You're the one from New York.
     루페: 앉아요. 그 의자 말고, 그건 남편 자리였어요. 저기 앉아요. 뉴욕에서 온 사람이군요.
 
 055. DAN: Yes, ma'am, I'm Dan Reardon. Thank you for having me, Mrs. Torres.
     댄: 네, 댄 레이든입니다. 초대해 주셔서 감사합니다, 토레스 부인.
 
-056. LUPE: I didn't have you, she did, and I'll give you a grade at the end. In Detroit you got an A for the electric bill and a C for the half hand.
+056. LUPE: I didn't have you; she did, and I'll give you a grade at the end. In Detroit you got an A for the electric bill and a C for the half hand.
     루페: 내가 초대한 거 아니고 쟤가 했어요. 끝나면 점수 줄게요. 디트로이트에선 전기 요금 A, 반쪽 손 C였어요.
 
-057. DAN: I've retired the electric bill line, because Senator Cole asked me to.
+057. DAN: I've retired the electric bill line. Senator Cole asked me to.
     댄: 전기 요금 대사는 은퇴시켰어요. 콜 의원이 부탁해서요.
 
-058. LUPE: Then you lost your A. Drink the coffee, which is strong, because Isabel's father drank it before the fields at four a.m.
-    루페: 그럼 A를 잃었네요. 커피 마셔요. 진해요. 이사벨 아버지가 새벽 네 시에 밭에 나가기 전에 마시던 거예요.
+058. LUPE: Then you lost your A. Drink the coffee. It's strong, the way Isabel's father drank it at four a.m. before the fields.
+    루페: 그럼 A를 잃었네요. 커피 마셔요. 진해요. 이사벨 아버지가 새벽 네 시에 밭에 나가기 전에 마시던 대로예요.
 
 059. WHITFIELD: Ma'am, I'll be outside in the shade, if there is any.
     휘트필드: 부인, 그늘이 있다면 밖 그늘에 있겠습니다.
 
-060. LUPE: There's a lemon tree, so stand under it, because if you faint, I'm not carrying you.
+060. LUPE: There's a lemon tree. Stand under it, and if you faint, I'm not carrying you.
     루페: 레몬 나무 있으니까 그 밑에 서요. 기절하면 안 업어 줄 거예요.
 
 061. TORRES: Dan, you came all this way while Ocampo wears a wig in Philadelphia, so it's not about my brother.
@@ -209,7 +209,7 @@
 065. TORRES: I did say that.
     토레스: 그렇게 말했죠.
 
-066. DAN: Isabel, that wasn't true, because you knew, and you'd known since 2029.
+066. DAN: Isabel, that wasn't true. You knew, and you'd known since 2029.
     댄: 이사벨, 그건 사실이 아니었어요. 2029년부터 알고 있었잖아요.
 
 067. TORRES: Yes, I knew. Manny Alcaraz spent fourteen years inside, and I was the one who stood in front of the jury and said, "This fire was set on purpose." I believed it, and I was wrong.
@@ -230,10 +230,10 @@
 072. DAN: And how exactly am I looking at you right now?
     댄: 내가 지금 정확히 어떻게 보고 있는데요?
 
-073. TORRES: Like a cross-examiner, because you're going very slow. Aisha told me once that when you get slow, you're angry.
-    토레스: 반대신문하는 사람처럼요. 아주 느려졌어요. 아이샤가 그러던데, 당신은 느려지면 화난 거라면서요.
+073. TORRES: Like a cross-examiner. You're talking very slowly. Aisha told me once that when you get slow, you're angry.
+    토레스: 반대신문하는 사람처럼요. 말이 아주 느려졌어요. 아이샤가 그러던데, 당신은 느려지면 화난 거라면서요.
 
-074. DAN: I'm not angry, I'm trying to understand. In 2030, in the deposition, you said the evidence supported the charge, so why not say you were sorry?
+074. DAN: I'm not angry. I'm trying to understand. In 2030, in the deposition, you said the evidence supported the charge, so why not say you were sorry?
     댄: 화난 거 아니에요. 이해하려는 거예요. 2030년 증언 녹취에서 증거가 기소를 뒷받침했다고 했는데, 왜 미안하다고 안 했어요?
 
 075. TORRES: The county lawyers told me not to, because it was a lawsuit, and an apology is evidence. Every word I said could cost the county money, so I said the true thing that was also the safe thing.
@@ -263,7 +263,7 @@
 083. TORRES: This lemon tree is the only shade in the county, and your agent is standing in it like she owns it.
     토레스: 이 레몬 나무가 카운티에서 유일한 그늘인데, 당신 요원이 자기 것처럼 서 있네요.
 
-084. WHITFIELD: Governor, I'll move to the car, which has air conditioning, and it's a very nice car.
+084. WHITFIELD: Governor, I'll move to the car. It has air conditioning, and it's a very nice car.
     휘트필드: 주지사님, 차로 가겠습니다. 에어컨이 있는 아주 좋은 차입니다.
 
 085. DAN: Isabel, do you know where Manny Alcaraz is now?
@@ -278,8 +278,8 @@
 088. TORRES: I know everything about him, and I've known it for seven years. I read his name in the paper every time it's in there, but I never knocked on his door.
     토레스: 그 사람에 대해선 다 알고, 7년 동안 알아 왔어요. 신문에 이름이 나올 때마다 읽었지만, 그 사람 문은 한 번도 안 두드렸어요.
 
-089. DAN: Here's my problem: if I pick you, this comes out, because it always comes out. If it comes out before you've said it yourself, it's a scandal, but if you say it first, it's a confession.
-    댄: 제 문제는 이거예요. 당신을 고르면 이 일은 나와요, 늘 나오니까요. 당신이 직접 말하기 전에 나오면 스캔들이지만, 먼저 말하면 고백이에요.
+089. DAN: Here's my problem: if I pick you, this comes out. It always comes out. If it comes out before you've said it yourself, it's a scandal, but if you say it first, it's a confession.
+    댄: 제 문제는 이거예요. 당신을 고르면 이 일은 나와요. 늘 나오죠. 당신이 직접 말하기 전에 나오면 스캔들이지만, 먼저 말하면 고백이에요.
 
 090. TORRES: Is that the political problem or the real one?
     토레스: 그건 정치적 문제예요, 진짜 문제예요?
@@ -287,11 +287,11 @@
 091. DAN: That's the political one. The real one is that a man spent fourteen years in a cell, and the person who put him there never said his name to his face.
     댄: 그건 정치적인 거예요. 진짜 문제는 한 남자가 14년을 감방에서 보냈는데, 그를 거기 보낸 사람이 그의 얼굴을 보고 이름을 불러 준 적이 없다는 거예요.
 
-092. TORRES: You're doing it again, going slow.
-    토레스: 또 그래요. 느려졌어요.
+092. TORRES: You're doing it again, talking slowly.
+    토레스: 또 그래요. 말이 느려졌어요.
 
-093. DAN: I'm not deciding anything today, and I want you to know that, because I didn't come to Yuma to say no.
-    댄: 오늘은 아무것도 결정 안 해요. 그걸 알아줬으면 해요. 거절하려고 유마에 온 게 아니에요.
+093. DAN: I'm not deciding anything today, and I want you to know that I didn't come to Yuma to say no.
+    댄: 오늘은 아무것도 결정 안 해요. 그리고 거절하려고 유마에 온 게 아니라는 걸 알아줬으면 해요.
 
 094. TORRES: Then why did you come all this way to Yuma?
     토레스: 그럼 유마까지 왜 왔어요?
@@ -302,10 +302,10 @@
 096. TORRES: So what you're really telling me is to go to Tucson.
     토레스: 그러니까 사실 투손에 가라는 말이군요.
 
-097. DAN: I'm not telling you anything, because if you go because I said so, it's theater.
+097. DAN: I'm not telling you anything. If you go because I said so, it's theater.
     댄: 아무것도 말 안 해요. 내가 시켜서 가면 그건 연극이니까요.
 
-098. TORRES: It's like your father on the bus, the same time and the same stop, and everybody knows that story now.
+098. TORRES: It's like your father's bus: the same time and the same stop. Everybody knows that story now.
     토레스: 당신 아버지 버스 얘기처럼요. 같은 시간, 같은 정류장. 이제 다들 그 얘기 알아요.
 
 099. DAN: Then you know I can't make you do it. If you do it, it has to be because you'd do it even if I picked Lindqvist.
@@ -317,14 +317,14 @@
 101. DAN: Even some people in Michigan don't know who he is.
     댄: 미시간 사람 일부도 그가 누군지 몰라요.
 
-102. TORRES: Ha, okay. I'm a little angry now, Dan, but not at you, at seven years.
-    토레스: 하, 좋아요. 이제 나 좀 화나요, 댄. 당신 말고 7년한테요.
+102. TORRES: Ha, okay. I'm a little angry now, Dan, not at you but at the last seven years.
+    토레스: 하, 좋아요. 이제 나 좀 화나요, 댄. 당신 말고 지난 7년한테요.
 
-103. DAN: Good, because being angry at seven years is a good place to start.
-    댄: 좋아요. 7년한테 화나는 건 시작하기 좋은 자리예요.
+103. DAN: Good. Being angry at seven years is a good place to start.
+    댄: 좋아요. 7년한테 화나는 건 좋은 출발점이에요.
 
-104. LUPE: Senator, I wrote your grade on the napkin, so don't argue.
-    루페: 상원의원, 당신 점수 냅킨에 적었으니 따지지 마요.
+104. LUPE: Senator, I wrote your grade on the napkin. Don't argue with it.
+    루페: 상원의원, 당신 점수 냅킨에 적었어요. 따지지 마요.
 
 105. DAN: A B-plus? Why not an A?
     댄: B플러스요? 왜 A가 아니에요?
@@ -341,7 +341,7 @@
 109. DAN: There are no lemon trees in Queens, Mrs. Torres, only a fruit stand on Ditmars.
     댄: 퀸즈엔 레몬 나무가 없어요, 토레스 부인. 디트마스에 과일 가게만 있죠.
 
-110. LUPE: Then mine win, so be sure to tell her that.
+110. LUPE: Then mine win. Be sure to tell her that.
     루페: 그럼 내 게 이긴 거네. 꼭 그렇게 전해요.
 
 111. WHITFIELD: Sir, we're wheels up in forty minutes, and Agent Ocampo has asked if he can take the wig off.
@@ -356,7 +356,7 @@
 114. DAN: I don't know. I like her, and I trust her more than anyone else on the list, but I keep thinking about Eli.
     댄: 모르겠어. 그 사람이 좋고, 명단에서 누구보다 믿어. 근데 계속 일라이 생각이 나.
 
-115. ELENA: Then ask Eli, not me and not Marty, because it's his to answer, not ours.
+115. ELENA: Then ask Eli, not me and not Marty. It's his question to answer, not ours.
     엘레나: 그럼 나도 마티도 말고 일라이한테 물어봐. 그건 우리가 아니라 일라이가 대답할 일이야.
 
 116. ELI: Dan, you came to the real Bronx, not the campaign Bronx. My office has no air conditioning, so you'll feel right at home.
@@ -365,13 +365,13 @@
 117. DAN: Is the air on?
     댄: 에어컨 켜져 있어?
 
-118. ELI: The air is a concept, which I learned from you. I have a client at eight.
+118. ELI: The air is a concept. I learned that from you. I have a client at eight.
     일라이: 에어컨은 개념이에요. 당신한테 배웠죠. 여덟 시에 의뢰인 와요.
 
 119. DAN: Eli, I need to ask you something, and I need you to answer as Eli, not as a public defender.
     댄: 일라이, 물어볼 게 있어. 국선변호인 말고 일라이로서 대답해 줘.
 
-120. ELI: Those are the same person now, which took me nine years. Go ahead.
+120. ELI: Those are the same person now, and it took me nine years to get there. Go ahead.
     일라이: 이제 둘은 같은 사람이에요. 그렇게 되는 데 9년 걸렸어요. 말해요.
 
 121. DAN: Suppose someone who sent a man like you to prison wanted to be vice president, and she'd never said sorry. What would you tell me?
@@ -383,7 +383,7 @@
 123. DAN: I didn't say that.
     댄: 그렇게 말 안 했어.
 
-124. ELI: You didn't have to, because I read about Manny Alcaraz in 2029. There's a list, and people like me read the list, so we all know each other's names.
+124. ELI: You didn't have to. I read about Manny Alcaraz in 2029. There's a list, and people like me read it, so we all know each other's names.
     일라이: 안 해도 돼요. 2029년에 매니 알카라스 기사 읽었어요. 명단이 있는데, 나 같은 사람들은 그 명단을 읽어서 서로 이름을 다 알아요.
 
 125. DAN: So what would you tell me?
@@ -395,7 +395,7 @@
 127. DAN: She did, in her mother's kitchen: "Manny Alcaraz. Fourteen years. I was wrong."
     댄: 했어. 어머니 부엌에서. "매니 알카라스. 14년. 내가 틀렸다."
 
-128. ELI: That's nice, but it's not enough, because she said it to you and she has to say it to him. Do you know why?
+128. ELI: That's nice, but it's not enough. She said it to you, and she has to say it to him. Do you know why?
     일라이: 좋네요. 근데 충분하진 않아요. 당신한테 말했지만 그 사람한테 말해야 해요. 왜인지 알아요?
 
 129. DAN: Tell me why.
@@ -455,11 +455,11 @@
 147. DAN: You mean from Manny.
     댄: 매니한테서 말이지.
 
-148. ELI: People like us talk, because we have a list, so I'll know before you do. My client's here, so go.
+148. ELI: People like us talk, since we have a list. I'll know before you do. My client's here, and you should go.
     일라이: 우리 같은 사람들은 명단이 있어서 서로 말을 해요. 당신보다 내가 먼저 알 거예요. 의뢰인 왔으니 가요.
 
-149. ELI: Tyrell, come in and sit down. I'm Eli, and I'm your lawyer, so tell me everything and take your time, because I'm listening.
-    일라이: 타이렐, 들어와서 앉아. 난 일라이고 네 변호사야. 천천히 다 말해 봐. 듣고 있어.
+149. ELI: Tyrell, come in and sit down. I'm Eli, and I'm your lawyer. Take your time and tell me everything while I listen.
+    일라이: 타이렐, 들어와서 앉아. 난 일라이고 네 변호사야. 천천히 다 말해 봐. 듣고 있을게.
 
 150. DAN: Let me say it plain, Eli: I'm not calling her, and I'm waiting for Tucson.
     댄: 쉽게 말할게, 일라이. 그 사람한테 전화 안 하고 투손을 기다릴게.
