@@ -7,7 +7,7 @@
 > - 배경: 포리스트 힐스 P.S. 101 투표소(2036년 11월 4일 화 오전 6시 30분) → 롱아일랜드시티 호텔 스위트룸, 개표 상황실(같은 날 밤 7시~새벽 3시 41분) → 플러싱 메도스 코로나 파크 유니스피어 앞 무대 뒤와 무대(11월 5일 수 새벽 4시 40분). 선거일.
 > - 등장인물: Dan, Elena, Rose, Kevin, Agent Dana Whitfield, POLL WORKER(새 단역), Aisha, June, Marty, Dev Kapoor, Owen Gallagher, Lily Tran, Zoe, Sam(전화), Gus(전화), Gov. Isabel Torres(전화), Lupe Torres(전화), Ben, Frank, AUDIENCE
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the polls close", "exit polls", "the AP calls a state", "a decision desk", "too close to call", "mail ballots", "an automatic recount", "cure a ballot", "the path to 270", "every vote counts"
+> - 이번 화의 핵심 표현: "the buffer zone", "call a state", "a decision desk", "exit polls", "too close to call", "mail ballots", "an automatic recount", "the margin", "cure a ballot", "Every vote counts."
 > - 복선/연결: 10화 "펜실베이니아와 애리조나" · 16화 "투표하러 간다" · 16화 토레스 "애리조나는 늘 느리다" · 18화 대통령 당선인
 
 ---
@@ -20,7 +20,7 @@
 002. DAN: It's Daniel Reardon, from Forest Hills, and I've voted here at P.S. 101 since 2014.
     댄: 대니얼 레이든이고, 포리스트 힐스에 살아요. 2014년부터 여기 P.S. 101에서 투표했어요.
 
-003. POLL WORKER: I know where you've voted, Senator, because I've been checking you in since 2014. Sign here, and same signature, please, because it's checked.
+003. POLL WORKER: I know where you've voted, Senator. I've been checking you in since 2014. Sign here, with the same signature, please, since we check it.
     투표 사무원: 어디서 투표하셨는지 알아요, 상원의원님. 2014년부터 제가 접수했거든요. 여기 서명하세요. 대조하니까 같은 서명으로요.
 
 004. DAN: Mrs. Lin, you've been here every single time, for every election?
@@ -32,7 +32,7 @@
 006. WHITFIELD: Ma'am, the pen is cleared, and thank you for your patience.
     휘트필드: 부인, 펜 확인 끝났습니다. 기다려 주셔서 감사합니다.
 
-007. POLL WORKER: It's a pen from the Board of Elections, so it's barely a pen. Booth three, Senator, and take your time, but not too much, because there's a line.
+007. POLL WORKER: It's a pen from the Board of Elections, which makes it barely a pen. Booth three, Senator, and take your time, but not too much. There's a line.
     투표 사무원: 선거관리위원회 펜이라 거의 펜도 아니죠. 3번 기표소요, 상원의원님. 천천히 하시되 너무 천천히는 말고요. 줄이 있으니까.
 
 008. ROSE: Danny, I'm behind you. I voted in Astoria at six-oh-one and I was first, and then Kevin drove me here to watch you.
@@ -59,10 +59,10 @@
 015. KEVIN: Danny, there are three reporters outside the buffer zone who want a picture of you coming out. I told them a hundred feet, and they're at ninety-nine, so I'm watching.
     케빈: 형, 완충 구역 밖에 형 나오는 사진 찍고 싶어 하는 기자 셋이 있어. 백 피트라고 했는데 99피트에 있어서 지켜보고 있어.
 
-016. DAN: Let them take it, because it's just a picture of a man coming out of a school.
+016. DAN: Let them take it. It's just a picture of a man coming out of a school.
     댄: 찍게 둬. 그냥 학교에서 나오는 남자 사진이잖아.
 
-017. POLL WORKER: Senator, here's your "I Voted" sticker, because every voter gets one, even you.
+017. POLL WORKER: Senator, here's your "I Voted" sticker. Every voter gets one, even you.
     투표 사무원: 상원의원님, "투표했어요" 스티커요. 모든 유권자가 받아요. 의원님도요.
 
 018. DAN: Thank you, Mrs. Lin, and I'll wear it all day.
@@ -71,28 +71,28 @@
 019. POLL WORKER: Wear it all night, because you'll need something to look at besides the numbers.
     투표 사무원: 밤새 붙이고 계세요. 숫자 말고 볼 게 필요하실 테니까.
 
-020. ROSE: Now go to the hotel and sleep, but eat first, and I'm watching at Gus's.
+020. ROSE: Now go to the hotel and sleep, but eat first. I'll be watching at Gus's.
     로즈: 이제 호텔 가서 자. 먼저 먹고. 난 거스네서 볼 거야.
 
 021. DAN: Ma, there's a suite for the family, with a television the size of a wall.
     댄: 엄마, 가족 스위트룸 있어. 벽만 한 텔레비전도 있고.
 
-022. ROSE: I don't watch on walls, I watch at Gus's, in booth four, because your father watched every election at Gus's, and I'm not changing now.
+022. ROSE: I don't watch on walls. I watch at Gus's, in booth four. Your father watched every election at Gus's, and I'm not changing now.
     로즈: 난 벽으로 안 봐. 거스네 4번 부스에서 봐. 네 아버지가 선거마다 거스네서 봤으니까 이제 와서 안 바꿔.
 
-023. KEVIN: I'll be with her, Danny, and the 114th will be outside the diner all night, because my guys asked for the shift.
+023. KEVIN: I'll be with her, Danny, and the 114th will be outside the diner all night. My guys asked for the shift.
     케빈: 내가 엄마랑 있을게, 형. 114 관할서가 밤새 다이너 밖에 있을 거야. 우리 애들이 그 근무 자원했어.
 
 024. ELENA: Rose, call us every hour, not every minute, every hour.
     엘레나: 로즈, 1분마다 말고 한 시간마다 전화해요.
 
-025. ROSE: I'll call when I want to, because I'm eighty-one years old. Go.
-    로즈: 내가 하고 싶을 때 할 거야. 난 여든한 살이야. 가.
+025. ROSE: I'll call when I want to, because I'm eighty-two years old. Go.
+    로즈: 내가 하고 싶을 때 할 거야. 난 여든두 살이야. 가.
 
-026. DEV: Okay, it's seven p.m., and polls have closed in six states, so welcome to election night. Here's the map and here's how this works, so everybody, please sit down.
-    데브: 좋아요, 저녁 일곱 시고 여섯 개 주 투표가 마감됐어요. 선거의 밤에 오신 걸 환영해요. 지도랑 어떻게 돌아가는지 설명할 테니 다들 제발 앉아요.
+026. DEV: Okay, it's seven p.m., and polls have closed in six states. Welcome to election night. Here's the map and how this works. Everybody, please sit down.
+    데브: 좋아요, 저녁 일곱 시고 여섯 개 주 투표가 마감됐어요. 선거의 밤에 오신 걸 환영해요. 지도랑 어떻게 돌아가는지 설명할게요. 다들 제발 앉아요.
 
-027. MARTY: Nobody sits on election night, because in 1988 I stood for nine hours.
+027. MARTY: Nobody sits on election night. In 1988 I stood for nine hours.
     마티: 선거의 밤엔 아무도 안 앉아. 1988년엔 아홉 시간 서 있었어.
 
 028. DEV: When polls close, the networks and the Associated Press start "calling" states. A call means they're sure who won that state, even if every vote isn't counted yet.
@@ -129,13 +129,13 @@
     데브: 여덟 시고, 펜실베이니아, 조지아, 미시간, 뉴햄프셔 투표가 마감돼요. 조지아랑 펜실베이니아는 판정 불가 접전, 미시간이랑 뉴햄프셔는 판정하기 일러요.
 
 039. JUNE: That's "too close to call" twice and "too early" twice. Okay, so here's the headline: "Nobody Knows Anything," which is every headline at eight p.m.
-    준: "판정 불가 접전" 두 번에 "판정 이름" 두 번이네요. 자, 헤드라인은 "아무도 아무것도 모른다"예요. 저녁 여덟 시엔 모든 헤드라인이 그래요.
+    준: "판정 불가 접전" 두 번에 "판정하기 이르다" 두 번이네요. 자, 헤드라인은 "아무도 아무것도 모른다"예요. 저녁 여덟 시엔 모든 헤드라인이 그래요.
 
 040. DAN: Too early and too close. What's the difference, Dev, in English?
-    댄: 판정 이름이랑 판정 불가 접전. 쉬운 말로 차이가 뭐예요, 데브?
+    댄: 판정하기 이르다랑 판정 불가 접전. 쉬운 말로 차이가 뭐예요, 데브?
 
 041. DEV: Too early means they haven't counted enough to know, but too close means they've counted enough to know it's very close, and too close is scarier.
-    데브: 판정 이름은 알 만큼 아직 못 셌다는 뜻이고, 판정 불가 접전은 아주 가깝다는 걸 알 만큼은 셌다는 뜻이에요. 접전이 더 무서워요.
+    데브: 판정하기 이르다는 건 알 만큼 아직 못 셌다는 뜻이고, 판정 불가 접전은 아주 가깝다는 걸 알 만큼은 셌다는 뜻이에요. 접전이 더 무서워요.
 
 042. GUS: Senator, it's Gus. Your mother is in booth four and she ordered tea, which she never does. Mrs. Kalogeropoulos is here too, and she wants you to know she voted at ten.
     거스: 상원의원님, 거스야. 네 엄마 4번 부스에 있는데 안 시키던 차를 시켰어. 칼로게로풀로스 부인도 왔는데, 열 시에 투표했다고 알려 달래.
@@ -143,7 +143,7 @@
 043. DAN: She ordered tea? Is my mother okay over there, Gus?
     댄: 차를 시켰다고요? 거기서 엄마 괜찮아요, 거스?
 
-044. GUS: She's nervous, because tea is what she drinks when she's nervous, and during the strike in 1980 she drank tea for eleven days. There are forty people here, and the diner is full, but nobody's ordering because everybody's watching.
+044. GUS: She's nervous. Tea is what she drinks when she's nervous, and during the strike in 1980 she drank tea for eleven days. There are forty people here, and the diner is full, but nobody's ordering because everybody's watching.
     거스: 긴장했어. 긴장하면 차를 마시거든. 1980년 파업 때 11일 동안 차를 마셨지. 여기 마흔 명이 있고 다이너가 꽉 찼는데, 다들 보느라 아무도 주문 안 해.
 
 045. DEV: It's nine o'clock, and they called New Hampshire for Reardon, with four electoral votes.
@@ -152,10 +152,10 @@
 046. AUDIENCE: Yes, New Hampshire came through for us!
     청중: 좋아, 뉴햄프셔가 해냈어!
 
-047. MARTY: That was Arthur, and I don't care what he says, because that was Arthur.
+047. MARTY: That was Arthur. I don't care what he says; that was Arthur.
     마티: 아서야. 뭐라고 하든 상관없어. 아서가 한 거야.
 
-048. DEV: And North Carolina went to Brandt with sixteen, as expected, so it's Reardon two oh-nine and Brandt two fifty-two.
+048. DEV: And North Carolina went to Brandt with sixteen, as expected. That's Reardon two oh-nine and Brandt two fifty-two.
     데브: 그리고 노스캐롤라이나는 예상대로 16표로 브랜트예요. 레이든 209, 브랜트 252.
 
 049. LILY: He's at two fifty-two, which is close to two seventy.
@@ -173,7 +173,7 @@
 053. OWEN: It's forty seconds: "Every vote counts, and we'll wait for every one, so go home and get some sleep." That's most of it.
     오언: 40초요. "모든 표가 소중하고 한 표도 빠짐없이 기다리겠으니, 집에 가서 주무세요." 그게 거의 다예요.
 
-054. ELENA: That's the one you'll need, because I can feel it.
+054. ELENA: That's the one you'll need. I can feel it.
     엘레나: 그게 필요할 거야. 느낌이 와.
 
 055. DEV: At eleven-thirty, AP calls Michigan for Reardon, with fifteen votes, by two points.
@@ -197,20 +197,20 @@
 061. TORRES: It's slow, on purpose. We count early ballots first, which are good for us, and then election-day votes, which are good for him. Then come the late early ballots, which take days.
     토레스: 일부러 느려요. 우리한테 좋은 사전 투표부터 세고, 그다음 저쪽한테 좋은 선거일 투표를 세요. 그다음 며칠 걸리는 늦은 사전 투표가 와요.
 
-062. ZOE: "Late early ballots" sounds like a contradiction, Governor, so is it one?
+062. ZOE: "Late early ballots" sounds like a contradiction, Governor. Is it one?
     조이: "늦은 사전 투표"는 모순 같은데요, 주지사님. 그런 거예요?
 
 063. TORRES: It's Arizona. People get their mail ballot early, fill it in, and then drop it off on election day, hundreds of thousands of them, and every signature gets checked by hand.
     토레스: 애리조나니까요. 사람들이 우편 투표지를 일찍 받아 채우고 선거일에 갖다 내는데, 수십만 장이고 서명 하나하나 손으로 확인해요.
 
-064. LUPE: Maricopa County gets a B-plus, Pima County an A, and Yuma County an A-minus, but Yuma should be an A, so I'm calling the county.
+064. LUPE: Maricopa County gets a B-plus, Pima County an A, and Yuma County an A-minus, but Yuma should be an A. I'm calling the county.
     루페: 마리코파 카운티는 B플러스, 피마 카운티는 A, 유마 카운티는 A마이너스예요. 근데 유마는 A여야지. 카운티에 전화할 거예요.
 
-065. TORRES: Mamá, you can't call the county, because they're busy counting.
+065. TORRES: Mamá, you can't call the county. They're busy counting.
     토레스: 엄마, 카운티에 전화하시면 안 돼요. 세느라 바빠요.
 
-066. LUPE: I can call anyone I want, because I'm a voter, so watch me.
-    루페: 난 유권자니까 누구한테든 전화할 수 있어. 두고 봐.
+066. LUPE: I'm a voter, and I can call anyone I want. Watch me.
+    루페: 난 유권자야. 누구한테든 전화할 수 있어. 두고 봐.
 
 067. DEV: At twelve-forty, Wisconsin goes to Reardon with ten votes, by under one point, which makes two thirty-four.
     데브: 12시 40분, 위스콘신이 1포인트 미만 차로 레이든이에요. 10표 해서 234예요.
@@ -218,10 +218,10 @@
 068. AUDIENCE: Yes, Wisconsin, thank you so much!
     청중: 좋아, 위스콘신, 정말 고마워!
 
-069. MARTY: That was Gladys in Milwaukee, because the heat is a fact.
-    마티: 밀워키의 글래디스가 한 거야. 난방은 사실이니까.
+069. MARTY: That was Gladys in Milwaukee. The heat is a fact.
+    마티: 밀워키의 글래디스가 한 거야. 난방은 사실이잖아.
 
-070. DEV: At one-ten, AP calls Georgia for Brandt, with sixteen votes, so Brandt has two sixty-eight.
+070. DEV: At one-ten, AP calls Georgia for Brandt, with sixteen votes. Brandt has two sixty-eight.
     데브: 1시 10분, AP가 조지아를 브랜트로 판정했어요. 16표 해서 브랜트 268이에요.
 
 071. AISHA: Two sixty-eight means he's only two votes away now.
@@ -230,7 +230,7 @@
 072. LILY: Two away? Oh no, he's only two votes away from winning.
     릴리: 2표요? 아, 안 돼. 이기기까지 2표밖에 안 남았대.
 
-073. DEV: Breathe, everybody, because here's what's left: Nevada, Pennsylvania, and Arizona. If Brandt wins any one of them, he's president, and if we win all three, we're at exactly two seventy.
+073. DEV: Breathe, everybody. Here's what's left: Nevada, Pennsylvania, and Arizona. If Brandt wins any one of them, he's president, and if we win all three, we're at exactly two seventy.
     데브: 다들 숨 쉬어요. 남은 건 네바다, 펜실베이니아, 애리조나예요. 브랜트가 그중 하나라도 이기면 대통령이고, 우리가 셋 다 이기면 딱 270이에요.
 
 074. DAN: So we need all three of them, every single one.
@@ -248,10 +248,10 @@
 078. DAN: Ma, are you still drinking tea over there at Gus's?
     댄: 엄마, 거스네서 아직 차 마시고 있어?
 
-079. ROSE: It's my fourth cup. Don't tell me about Nevada, because I don't know where Nevada is. Tell me about Pennsylvania, because your father drove a bus there once for a union thing.
+079. ROSE: It's my fourth cup. Don't tell me about Nevada; I don't know where Nevada is. Tell me about Pennsylvania. Your father drove a bus there once for a union thing.
     로즈: 네 번째 잔이야. 네바다는 어딘지도 모르니까 얘기하지 마. 펜실베이니아 얘기 해 줘. 네 아버지가 노조 일로 거기 버스 몰고 간 적 있어.
 
-080. DEV: At two-oh-five, AP calls Nevada for Reardon with six votes, so it's Reardon two forty and Brandt two sixty-eight.
+080. DEV: At two-oh-five, AP calls Nevada for Reardon with six votes. It's Reardon two forty and Brandt two sixty-eight.
     데브: 2시 5분, AP가 네바다를 레이든으로 판정했어요. 6표 해서 레이든 240, 브랜트 268이에요.
 
 081. AUDIENCE: Nevada came through, thank you, Nevada!
@@ -263,7 +263,7 @@
 083. ELENA: It's next to Arizona, Rose, in the desert, with lots of lights.
     엘레나: 애리조나 옆이에요, 로즈. 불빛이 많은 사막이요.
 
-084. ROSE: Good, it's next to Lupe, so Lupe will take care of it.
+084. ROSE: Good, it's next to Lupe. Lupe will take care of it.
     로즈: 좋아. 루페 옆이네. 루페가 알아서 하겠지.
 
 085. DEV: Here's where Pennsylvania and its nineteen votes are: with ninety-four percent counted, Brandt is ahead by fourteen thousand votes.
@@ -272,16 +272,16 @@
 086. LILY: Brandt is ahead by fourteen thousand in Pennsylvania? Dev, is that bad?
     릴리: 펜실베이니아에서 브랜트가 1만 4천 표 앞선다고요? 데브, 그거 나쁜 거예요?
 
-087. DEV: Wait, because what's left is mail ballots from Philadelphia and Pittsburgh. In Pennsylvania they can't start counting mail ballots until election morning, so they're last, and they're mostly ours.
+087. DEV: Wait. What's left is mail ballots from Philadelphia and Pittsburgh. In Pennsylvania they can't start counting mail ballots until election morning, so they're last, and they're mostly ours.
     데브: 기다려요. 남은 건 필라델피아랑 피츠버그 우편 투표예요. 펜실베이니아는 선거일 아침 전엔 우편 투표 개표를 못 해서 마지막인데, 대부분 우리 거예요.
 
 088. MARTY: How many of those mail ballots are left, Dev?
     마티: 그 우편 투표는 몇 표나 남았어, 데브?
 
-089. DEV: About a hundred and ten thousand are left. If we win them sixty to forty, we pass him, and if we win them fifty-five to forty-five, it's a tie.
-    데브: 약 11만 표 남았어요. 60 대 40으로 이기면 넘고, 55 대 45로 이기면 동률이에요.
+089. DEV: About a hundred and seventy thousand are left. If we win them sixty to forty, we pass him easily, and even fifty-five to forty-five gets us past him.
+    데브: 약 17만 표 남았어요. 60 대 40으로 이기면 여유 있게 넘고, 55 대 45여도 넘어요.
 
-090. ELENA: Danny, sit down, because you're standing again, and your mother would notice.
+090. ELENA: Danny, sit down. You're standing again, and your mother would notice.
     엘레나: 대니, 앉아. 또 서 있어. 어머님이 보시면 알아채실 거야.
 
 091. DAN: I can't sit down.
@@ -290,7 +290,7 @@
 092. ELENA: Then hold my hand standing up.
     엘레나: 그럼 서서 내 손 잡아.
 
-093. FRANK: Danny, I'm in the hallway and I'm not coming in, because there are too many people. I counted hats at Hell Gate, two thousand three hundred, and tonight I'm counting envelopes in Philadelphia, in my head.
+093. FRANK: Danny, I'm in the hallway, and I'm not coming in. There are too many people. I counted hats at Hell Gate, two thousand three hundred, and tonight I'm counting envelopes in Philadelphia, in my head.
     프랭크: 대니, 복도에 있는데 사람이 너무 많아서 안 들어갈 거야. 헬 게이트에서 모자 2,300개 셌잖아. 오늘 밤엔 머릿속으로 필라델피아 봉투를 세고 있어.
 
 094. BEN: Sir, it's Ben, and I'm in the hallway with Frank. He's counting out loud, and I'm checking his math, which is correct.
@@ -311,29 +311,29 @@
 099. DAN: Three hundred and twelve is a union hall, or Dale's mill on one shift.
     댄: 312면 노조 회관 하나, 데일네 제철소 한 교대조야.
 
-100. DEV: And there's more, because Philadelphia has another batch. But here's the thing to know: in Pennsylvania, if the final margin is half a percent or less, there's an automatic recount.
+100. DEV: And there's more: Philadelphia has another batch. But here's the thing to know: in Pennsylvania, if the final margin is half a percent or less, there's an automatic recount.
     데브: 그리고 더 있어요. 필라델피아에 한 묶음이 더 있거든요. 근데 알아 둬야 할 게 있어요. 펜실베이니아는 최종 격차가 0.5% 이하면 자동 재검표예요.
 
 101. ZOE: An automatic recount means they count every vote again by law, and no one has to ask.
     조이: 자동 재검표는 아무도 요청 안 해도 법에 따라 모든 표를 다시 세는 거야.
 
-102. DEV: Right, so it's not enough to be ahead, because we need to be ahead by more than half a percent, which is about thirty-five thousand votes.
+102. DEV: Right. Being ahead isn't enough; we need to be ahead by more than half a percent, which is about thirty-five thousand votes.
     데브: 맞아요. 그래서 앞서는 것만으론 부족하고, 0.5% 넘게, 대략 3만 5천 표 넘게 앞서야 해요.
 
 103. MARTY: Thirty-five thousand, and we're at three hundred, so I need a whole deli.
     마티: 3만 5천인데 우린 3백이야. 델리 하나가 통째로 필요해.
 
-104. DEV: At three-twenty-five, here's the last Philadelphia batch of fifty-seven thousand ballots, with Reardon at sixty-six percent.
-    데브: 3시 25분, 필라델피아 마지막 묶음 5만 7천 장이 들어왔는데 레이든 66%예요.
+104. DEV: At three-twenty-five, here's the last Philadelphia batch, a hundred and fifteen thousand ballots, with Reardon at sixty-eight percent.
+    데브: 3시 25분, 필라델피아 마지막 묶음 11만 5천 장이 들어왔는데 레이든 68%예요.
 
-105. LILY: Sixty-six percent! Dev, what's the margin now, after all that?
-    릴리: 66%요! 데브, 그 모든 걸 합치면 이제 격차가 얼마예요?
+105. LILY: Sixty-eight percent! Dev, what's the margin now, after all that?
+    릴리: 68%요! 데브, 그 모든 걸 합치면 이제 격차가 얼마예요?
 
 106. DEV: I'm calculating, and Reardon is ahead by forty-one thousand votes, which is zero point six two percent. That's above the recount line, by a little.
     데브: 계산 중인데, 레이든이 4만 1천 표 차, 0.62% 우세예요. 재검표 기준선 위예요. 조금이요.
 
-107. AISHA: Zero point six two, and facts first, that's not a recount. That's a win, if it holds.
-    아이샤: 0.62. 사실 먼저, 재검표 아니에요. 버티면 승리예요.
+107. AISHA: Facts first: zero point six two is not a recount. That's a win, if it holds.
+    아이샤: 사실 먼저, 0.62면 재검표 아니에요. 버티면 승리예요.
 
 108. DEV: At three-forty-one a.m., the AP officially calls Pennsylvania for Reardon.
     데브: 새벽 3시 41분, AP가 공식적으로 펜실베이니아를 레이든으로 판정했어요.
@@ -344,10 +344,10 @@
 110. DEV: That makes it Reardon two fifty-nine and Brandt two sixty-eight. Arizona has eleven, so whoever wins Arizona wins the presidency.
     데브: 그럼 레이든 259, 브랜트 268이에요. 애리조나가 11표니까, 애리조나를 이기는 쪽이 대통령이에요.
 
-111. ROSE: Danny! Gus is crying, Sal is crying, and Mrs. Kalogeropoulos is asleep. I'm not crying, because it's the tea.
+111. ROSE: Danny! Gus is crying, Sal is crying, and Mrs. Kalogeropoulos is asleep. I'm not crying; it's the tea.
     로즈: 대니! 거스가 울고, 샐도 울고, 칼로게로풀로스 부인은 자. 난 안 울어. 차 때문이야.
 
-112. GUS: Senator, it's Pennsylvania, and I'm not crying, it's the onions. There are onions this time, because I cut some so I'd have an excuse.
+112. GUS: Senator, it's Pennsylvania, and I'm not crying. It's the onions. There are onions this time; I cut some so I'd have an excuse.
     거스: 상원의원님, 펜실베이니아야. 나 안 울어. 양파 때문이야. 이번엔 핑계 대려고 양파를 좀 썰었거든.
 
 113. DAN: Gus, there's still one more state to go.
@@ -380,7 +380,7 @@
 122. TORRES: You won't know tonight, and maybe not until Thursday. Dan, listen to me: don't say anything you'll regret, and don't declare anything, because Arizona doesn't like being told what it did before it's done.
     토레스: 오늘 밤엔 몰라요. 어쩌면 목요일까지요. 댄, 내 말 들어요. 후회할 말 하지 말고 아무것도 선언하지 마요. 애리조나는 끝나기도 전에 뭘 했다고 말해 주는 걸 싫어해요.
 
-123. LUPE: Senator, listen to my daughter and go to sleep, because Arizona counts by hand, and hands are slow, but hands are honest.
+123. LUPE: Senator, listen to my daughter and go to sleep. Arizona counts by hand, and hands are slow, but hands are honest.
     루페: 상원의원, 내 딸 말 듣고 자요. 애리조나는 손으로 세는데, 손은 느리지만 정직해요.
 
 124. DAN: Thank you, Mrs. Torres. What's my grade tonight? Be honest.
@@ -389,13 +389,13 @@
 125. LUPE: Incomplete, just like Arizona.
     루페: 미완성. 애리조나처럼.
 
-126. MARTY: Kid, Brandt's people say he'll speak at four-thirty, so you should speak first or after, but never at the same time.
+126. MARTY: Kid, Brandt's people say he'll speak at four-thirty. Speak first or after, but never at the same time.
     마티: 얘야, 브랜트 쪽이 네 시 반에 연설한대. 먼저 하든지 나중에 하든지, 절대 동시에는 하지 마.
 
 127. AISHA: Dan, there are still nine thousand people at Flushing Meadows, in the cold under the Unisphere, who have been there since seven, so you have to say something.
     아이샤: 댄, 플러싱 메도스 유니스피어 아래 추운 데서 일곱 시부터 9천 명이 아직 있어요. 뭐라도 말씀하셔야 해요.
 
-128. JUNE: Flushing is my neighborhood, and my mother's nail shop is six blocks away. She's there, because she closed the shop, and she never closes the shop.
+128. JUNE: Flushing is my neighborhood, and my mother's nail shop is six blocks away. She's there tonight. She closed the shop, and she never closes the shop.
     준: 플러싱은 우리 동네고, 엄마 네일숍이 여섯 블록 거리예요. 엄마도 거기 있어요. 절대 안 닫는 가게를 닫았대요.
 
 129. OWEN: The third speech is ready, Senator, forty seconds of "We don't know yet."
@@ -413,13 +413,13 @@
 133. WHITFIELD: Sir, the motorcade is ready, and it's eleven minutes to Flushing Meadows. The crowd is cold, but calm.
     휘트필드: 의원님, 차량 행렬 준비됐고, 플러싱 메도스까지 11분입니다. 군중은 춥지만 차분합니다.
 
-134. ELENA: Danny, whatever you say, say it like you're tired, because you are, and they'll trust tired.
-    엘레나: 대니, 뭐라고 하든 지친 사람처럼 말해. 지쳤으니까. 사람들은 지친 사람을 믿어.
+134. ELENA: Danny, whatever you say, say it like you're tired. You are, and they'll trust tired.
+    엘레나: 대니, 뭐라고 하든 지친 사람처럼 말해. 지쳤잖아. 사람들은 지친 사람을 믿어.
 
 135. AUDIENCE: We're still here, Dan, and we're not going anywhere!
     청중: 우리 아직 여기 있어요, 댄, 아무 데도 안 가요!
 
-136. DAN: Good morning, Flushing. It's four-forty, and you've been here since seven, some of you since six, so thank you.
+136. DAN: Good morning, Flushing. It's four-forty, and you've been here since seven, some of you since six. Thank you.
     댄: 좋은 아침이에요, 플러싱. 4시 40분인데, 일곱 시부터, 몇몇 분은 여섯 시부터 계셨죠. 고맙습니다.
 
 137. AUDIENCE: We love you, Dan!
@@ -440,11 +440,11 @@
 142. DAN: In Arizona they count every envelope by hand, and if a signature doesn't match, somebody calls the voter and helps them fix it. Volunteers from both sides do it by hand, slowly and honestly.
     댄: 애리조나에선 봉투 하나하나를 손으로 세고, 서명이 안 맞으면 누군가 유권자한테 전화해서 고치게 도와줘요. 양쪽 자원봉사자들이 손으로, 천천히, 정직하게 해요.
 
-143. DAN: That's not a delay, it's democracy working the way it should. Every vote counts, and we'll wait for every one.
+143. DAN: That's not a delay. It's democracy working the way it should. Every vote counts, and we'll wait for every one.
     댄: 그건 지연이 아니라 민주주의가 제대로 작동하는 거예요. 모든 표가 소중하고, 한 표도 빠짐없이 기다리겠습니다.
 
-144. AUDIENCE: Every vote counts, so count every single one!
-    청중: 모든 표가 소중하니까 한 표도 빠짐없이 세라!
+144. AUDIENCE: Every vote counts! Count every single one!
+    청중: 모든 표가 소중하다! 한 표도 빠짐없이 세라!
 
 145. DAN: So here's what I want you to do: go home, get some sleep, and hug somebody. And if you see a volunteer from either side counting envelopes on the news, say thank you to the TV.
     댄: 그러니까 이렇게 해 주세요. 집에 가서 주무시고, 누군가 안아 주세요. 그리고 뉴스에서 어느 쪽이든 봉투 세는 자원봉사자를 보시면 텔레비전에 대고 고맙다고 하세요.
@@ -458,7 +458,7 @@
 148. DEV: Brandt just spoke for two minutes and said almost the same thing: "Folks, let's let Arizona count." He said "folks," but he meant it.
     데브: 브랜트가 방금 2분 연설했는데 거의 같은 말을 했어요. "여러분, 애리조나가 세게 둡시다." "여러분"이라고 했지만 진심이었어요.
 
-149. AISHA: Facts first, it's two fifty-nine to two sixty-eight, with Arizona's eleven and four hundred thousand ballots left. Feelings after, I can't feel anything, because I'm too tired.
+149. AISHA: Facts first: it's two fifty-nine to two sixty-eight, with Arizona's eleven and four hundred thousand ballots left. Feelings after: I'm too tired to feel anything.
     아이샤: 사실 먼저, 259 대 268이고, 애리조나 11표에 40만 장이 남았어요. 감정은 나중에, 너무 지쳐서 아무것도 못 느끼겠어요.
 
 150. DAN: Let me say it plain: we're one state away, and Arizona has the last word, and it's going to take its time.
@@ -472,7 +472,7 @@
 - **call a state** — (언론이) 주의 승자를 판정하다 / (028)
 - **a decision desk** — 판정 데스크 / (030)
 - **exit polls** — 출구 조사 / (030)
-- **too early to call / too close to call** — 판정 이르다 / 판정 불가 접전 / (038)
+- **too early to call / too close to call** — 판정하기 이르다 / 판정 불가 접전 / (038)
 - **the only path to 270** — 270으로 가는 유일한 길 / (075)
 - **mail ballots** — 우편 투표 / (087)
 - **an automatic recount** — 자동 재검표 / (100)
