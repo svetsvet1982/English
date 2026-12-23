@@ -7,17 +7,17 @@
 > - 배경: 애스토리아 114관할서 점호실(2042년 7월 18일 금 오전 7시) → 같은 관할서 앞 애스토리아 대로, 퇴임 행진(오후 3시) → 31번가 로즈의 부엌, 이삿짐 상자들(밤 9시)
 > - 등장인물: Dan, Kevin, Nicky, Elena, Zoe, Sam, Tommy Ruggero, Mike Brennan, Darnell Hayes, Lisa(케빈의 전처), Dispatcher(무전, 신규), Frank, Gus, Ben(전화), Agent Dana Whitfield, Officers
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "put in your papers", "a walk-out", "end of tour", "roll call", "the last transmission", "a pension", "a commanding officer", "Not everything's a case.", "This one was.", "have someone's back"
+> - 이번 화의 핵심 표현: "put in your papers", "a walk-out", "end of tour", "roll call", "a final transmission", "a union delegate", "a commanding officer", "Not everything's a case.", "This one was.", "We've got it from here."
 > - 복선/연결: 2부 대널 헤이스 사건·브레넌 1분 25초 · 11부 15화 캠프 데이비드 · 12화 케빈의 은퇴 발표 · 13화 31번가 이사·"7월에 할 말" · 16화 하워드
 
 ---
 
 ## 대본
 
-001. RUGGERO: It's Friday, July eighteenth, at seven a.m. in the One-Fourteen, so everybody sit down for roll call. It's the captain's last tour, so don't make it weird.
-    루제로: 7월 18일 금요일 오전 7시, 114 관할서야. 점호하니까 다들 앉아. 경감님 마지막 근무니까 이상하게 만들지 마.
+001. RUGGERO: It's Friday, July eighteenth, at seven a.m. in the One-Fourteen. Everybody sit down for roll call, and since it's the captain's last tour, don't make it weird.
+    루제로: 7월 18일 금요일 오전 7시, 114 관할서야. 다들 점호하게 앉아. 경감님 마지막 근무니까 이상하게 만들지 마.
 
-002. KEVIN: Tommy, you're the one making it weird, because you're wearing a tie.
+002. KEVIN: Tommy, you're the one making it weird. You're wearing a tie.
     케빈: 토미, 이상하게 만드는 건 너야. 넥타이 맸잖아.
 
 003. RUGGERO: I'm the union delegate, Captain, and delegates wear ties to funerals and retirements. It's the same tie.
@@ -26,7 +26,7 @@
 004. KEVIN: Roll call, same as always: Sector Adam has Thirty-first Avenue, and Sector Boy has Ditmars. Somebody's double-parked outside the Athena again, and it's probably Gus.
     케빈: 점호, 평소처럼. A 구역은 31번 애비뉴, B 구역은 디트마스. 누가 또 아테나 앞에 이중 주차했는데, 아마 거스일 거야.
 
-005. NICKY: Captain, it's not Gus this time, because it's the President's motorcade.
+005. NICKY: Captain, it's not Gus this time. It's the President's motorcade.
     니키: 경감님, 이번엔 거스 씨 아니에요. 대통령 차량 행렬이에요.
 
 006. KEVIN: Officer Reardon, did you just call your father "Captain" at roll call?
@@ -41,13 +41,13 @@
 009. DAN: Captain, can a civilian sit in the back of the room?
     댄: 경감님, 민간인이 뒤에 앉아도 됩니까?
 
-010. KEVIN: Danny, you're not a civilian, because you're the President and you have forty agents in my parking lot.
+010. KEVIN: Danny, you're not a civilian. You're the President, and you have forty agents in my parking lot.
     케빈: 형, 형은 민간인이 아니야. 대통령이고, 내 주차장에 요원이 마흔 명 있잖아.
 
-011. WHITFIELD: It's thirty-eight, Captain, because two of them are in the coffee room.
+011. WHITFIELD: It's thirty-eight, Captain. Two of them are in the coffee room.
     휘트필드: 서른여덟 명입니다, 경감님. 두 명은 커피 룸에 있습니다.
 
-012. KEVIN: Then sit in the back and don't talk, because you get one sentence at three and Tommy's counting.
+012. KEVIN: Then sit in the back and don't talk. You get one sentence at three, and Tommy's counting.
     케빈: 그럼 뒤에 앉아서 말하지 마. 세 시에 한 문장 허락이야. 토미가 셀 거야.
 
 013. RUGGERO: I'm counting, Mr. President, because in 2032 you talked for twenty minutes at my union hall. I timed it, and I still have the watch.
@@ -95,8 +95,8 @@
 027. ZOE: Grandma would have stood right here, in the chair, in the front row.
     조이: 할머니라면 바로 여기, 맨 앞줄 의자에 계셨을 거야.
 
-028. SAM: I brought her chair from the kitchen, and it's empty, because Nicky asked me to.
-    샘: 할머니 의자를 부엌에서 가져왔어. 비어 있어. 니키가 그러자고 했거든.
+028. SAM: I brought her chair from the kitchen, and I left it empty, the way Nicky asked.
+    샘: 할머니 의자를 부엌에서 가져왔어. 니키가 말한 대로 비워 뒀어.
 
 029. NICKY: She said she'd be here, maybe not in the chair, so I brought the chair just in case.
     니키: 할머니가 여기 오겠다고 하셨어. 의자에 앉아서는 아닐지도 모른다고. 그래서 혹시 몰라 의자를 가져왔어.
@@ -107,8 +107,8 @@
 031. DAN: Mike, it was one minute and twenty-five seconds, and I remember every second.
     댄: 마이크, 1분 25초였죠. 1초도 빠짐없이 기억해요.
 
-032. BRENNAN: I wrote "minimal force" in 2027. It wasn't minimal. Your brother told the truth about it. He was my best man. He still told the truth. I came up from Florida to see him walk out.
-    브레넌: 2027년에 '최소한의 물리력'이라고 썼지. 최소한이 아니었어. 네 동생이 그걸 사실대로 말했어. 내 결혼식 들러리였는데도. 그래도 사실을 말했지. 걔 걸어 나오는 거 보려고 플로리다에서 올라왔어.
+032. BRENNAN: In 2027, I wrote "minimal force," and it wasn't minimal. Your brother told the truth about it, even though he was my best man. I came up from Florida to see him walk out.
+    브레넌: 2027년에 '최소한의 물리력'이라고 썼지. 최소한이 아니었어. 네 동생은 내 결혼식 들러리였는데도 그걸 사실대로 말했어. 걔 걸어 나오는 거 보려고 플로리다에서 올라왔어.
 
 033. DAN: You sent him a Christmas card that said, "Your brother was right. Don't tell him."
     댄: 크리스마스카드 보내셨잖아요. "네 형이 옳았어. 형한텐 말하지 마."
@@ -146,7 +146,7 @@
 044. ELENA: Everybody in this story says that about you, Danny.
     엘레나: 이 이야기에 나오는 사람들은 다 당신에 대해 그 말을 해, 대니.
 
-045. RUGGERO: Okay, here he comes with the pipes, so everybody please be quiet.
+045. RUGGERO: Okay, here he comes with the pipes. Everybody, please be quiet.
     루제로: 좋아, 백파이프랑 같이 나오신다. 다들 조용히 해 주세요.
 
 046. SAM: What are they playing, Nicky? Is it a sad one?
@@ -158,7 +158,7 @@
 048. DISPATCHER: All units in Queens North, stand by for a final transmission for the One-Fourteen, Captain Kevin Reardon, shield number two-two-one-seven.
     무전 지령: 퀸즈 북부 전 차량, 114 관할서 케빈 레이든 경감, 배지 번호 2217의 마지막 교신을 위해 대기하라.
 
-049. KEVIN: Central, this is the One-Fourteen commanding officer, so go ahead.
+049. KEVIN: Central, this is the One-Fourteen commanding officer. Go ahead.
     케빈: 본부, 114 관할서장이다. 말하라.
 
 050. DISPATCHER: Captain Reardon, on behalf of the dispatchers of Queens North, thank you for thirty-four years. You never once yelled at us on the radio, which is rare.
@@ -176,13 +176,13 @@
 054. DISPATCHER: Captain Kevin Reardon, end of tour after thirty-four years. Central, out.
     무전 지령: 케빈 레이든 경감, 34년 근무 종료. 본부, 이상.
 
-055. OFFICERS: Long applause rolls down both sides of the street.
-    경찰관들: (길 양쪽으로 긴 박수가 이어진다)
+055. OFFICERS: Thank you, Captain! Thirty-four years, and we've got it from here!
+    경찰관들: 감사합니다, 경감님! 34년 수고하셨습니다! 이제 저희가 맡겠습니다!
 
-056. KEVIN: Okay, okay, stop clapping. Tommy, they're clapping, so make them stop.
-    케빈: 알았어, 알았어, 그만 쳐. 토미, 박수 치잖아. 그만하게 해.
+056. KEVIN: Okay, okay, stop clapping. Tommy, they're still clapping. Make them stop.
+    케빈: 알았어, 알았어, 그만 쳐. 토미, 아직 박수 치잖아. 그만하게 해.
 
-057. RUGGERO: I'm a union delegate, Captain, so I can't stop a work action, because it's in the contract.
+057. RUGGERO: I'm a union delegate, Captain. I can't stop a work action. It's in the contract.
     루제로: 전 노조 대의원입니다, 경감님. 단체 행동은 못 막아요. 계약서에 있거든요.
 
 058. KEVIN: Thank you, and I'll be short. My brother isn't the only one in my family who talks too much, but I'm the one who learned to stop.
@@ -192,7 +192,7 @@
     케빈: 우리 아버지는 26년 동안 버스를 몰았고, 어머니는 60년 동안 부엌을 꾸렸고, 형은 나라를 운영해. 난 114 관할서를 맡았지. 내 일이 제일 힘들었던 것 같아.
 
 060. OFFICERS: Ha! He's got that right, Captain, it was the hardest one!
-    경찰관들: 하! 맞는 말이에요, 서장님. 제일 힘든 일이었죠!
+    경찰관들: 하! 맞는 말이에요, 경감님. 제일 힘든 일이었죠!
 
 061. KEVIN: My brother and I disagreed about almost everything in this job for fifteen years, in kitchens, at Thanksgiving, and on a mountain in Maryland. He was right about some of it.
     케빈: 형이랑 나는 15년 동안 이 일에 관해 거의 모든 걸로 부딪쳤어. 부엌에서, 추수감사절에, 메릴랜드의 산에서. 형이 맞은 것도 좀 있었어.
@@ -201,13 +201,13 @@
     케빈: 하지만 어느 부분인지는 절대 안 말해 줄 거야.
 
 063. OFFICERS: Ha! Good for you, Captain, never tell him which parts!
-    경찰관들: 하! 잘하셨어요, 서장님. 어느 부분인지 절대 말하지 마요!
+    경찰관들: 하! 잘하셨어요, 경감님. 어느 부분인지 절대 말하지 마요!
 
-064. DAN: So that's the part I won't like, because he'll never tell me which parts I was right about.
+064. DAN: So that's the part I won't like. He'll never tell me which parts I was right about.
     댄: 그러니까 그게 내가 싫어할 부분이네. 내가 어디서 맞았는지 절대 안 말해 줄 테니까.
 
 065. ELENA: He told you back in May that you wouldn't like it.
-    엘레나: 5월에 형이 싫어할 거라고 했잖아.
+    엘레나: 5월에 케빈이 당신은 마음에 안 들 거라고 했잖아.
 
 066. KEVIN: My mother died in April, and she wanted to be here, although she said maybe not in the chair. So Sam brought the chair, and thank you, Sam.
     케빈: 우리 어머니는 4월에 돌아가셨어. 여기 오고 싶어 하셨지. 의자에 앉아서는 아닐지도 모른다고 하셨어. 그래서 샘이 의자를 가져왔어. 고마워, 샘.
@@ -215,7 +215,7 @@
 067. KEVIN: Ma, I put in my papers, and I'm going to sit down now, because you always said somebody in this family should. Here I go.
     케빈: 엄마, 은퇴 서류 냈어. 이제 앉을게. 이 집에서 누군가는 앉아야 한다고 늘 그랬잖아. 이제 앉는다.
 
-068. KEVIN: That's it, so go back to work, except Nicky. Nicky, you're on Ditmars, because somebody's double-parked outside the Athena.
+068. KEVIN: That's it. Go back to work, except Nicky. Nicky, you're on Ditmars. Somebody's double-parked outside the Athena.
     케빈: 이게 다야. 일하러 가. 니키만 빼고. 니키, 넌 디트마스야. 누가 아테나 앞에 이중 주차했어.
 
 069. GUS: It's me, Kevin, and I'll move it right now.
@@ -227,8 +227,8 @@
 071. DAN: Kevin wrote down what actually happened for thirty-four years, even when it cost him, and that's the best thing a brother, a cop, or a son can do.
     댄: 케빈은 34년 동안 실제로 일어난 일을 적었습니다. 대가를 치르면서도요. 그건 형제가, 경찰이, 아들이 할 수 있는 가장 좋은 일입니다.
 
-072. RUGGERO: That's twenty-nine words in one sentence, so I'll allow it, barely.
-    루제로: 한 문장에 스물아홉 단어. 허락하죠. 간신히.
+072. RUGGERO: That's twenty-eight words in one sentence, so I'll allow it, barely.
+    루제로: 한 문장에 스물여덟 단어. 허락하죠. 간신히.
 
 073. LISA: Kevin.
     리사: 케빈.
@@ -242,13 +242,13 @@
 076. KEVIN: She called you too, Lisa, all the way back in March?
     케빈: 엄마가 3월에 너한테도 전화했어, 리사?
 
-077. LISA: She called everybody, Kevin, because she had a list.
+077. LISA: She called everybody, Kevin. She had a list.
     리사: 다들한테 전화하셨어, 케빈. 명단이 있었거든.
 
 078. FRANK: That woman ran a better operation than the whole NYPD.
     프랭크: 그 여자는 뉴욕 경찰 전체보다 운영을 잘했어.
 
-079. KEVIN: It's nine p.m. in the kitchen on Thirty-first Street. Danny, put that box on the counter, but not that one, because that's Ma's spices, and nobody touches the spices.
+079. KEVIN: It's nine p.m. in the kitchen on Thirty-first Street. Danny, put that box on the counter, but not that one. That's Ma's spices, and nobody touches the spices.
     케빈: 밤 9시, 31번가 부엌이야. 형, 그 상자 조리대에 올려. 아니, 그거 말고. 그건 엄마 향신료야. 향신료는 아무도 못 건드려.
 
 080. DAN: You're keeping all of her spices? Even the old ones?
@@ -266,7 +266,7 @@
 084. ELENA: Kevin, Zoe and Sam took the van back, and Dana says we leave at eleven. You both have two hours, and I'll be upstairs.
     엘레나: 케빈, 조이랑 샘은 밴 타고 갔어. 데이나가 열한 시에 출발한대. 둘 다 두 시간 있어. 난 위층에 있을게.
 
-085. KEVIN: Elena's leaving us alone, which is bad, because it means she thinks we're going to fight.
+085. KEVIN: Elena's leaving us alone, and that's a bad sign. It means she thinks we're going to fight.
     케빈: 엘레나가 우리 둘만 두고 가네. 안 좋은 신호야. 우리가 싸울 거라고 생각한다는 뜻이거든.
 
 086. DAN: So are we going to fight tonight, Kevin, right here in Ma's kitchen?
@@ -275,7 +275,7 @@
 087. KEVIN: Eat first.
     케빈: 먼저 먹어.
 
-088. DAN: There's nothing to eat, because the fridge is empty, since you moved in today.
+088. DAN: There's nothing to eat. You moved in today, and the fridge is empty.
     댄: 먹을 게 없잖아. 오늘 이사 들어와서 냉장고가 텅 비었어.
 
 089. KEVIN: There's the lamb from Easter, still frozen, and I'm saving it.
@@ -287,7 +287,7 @@
 091. KEVIN: I don't know yet, and that's how you know it's important. Gus sent pastitsio, so eat that.
     케빈: 아직 몰라. 그래서 중요하다는 걸 아는 거야. 거스가 파스티치오 보냈어. 그거 먹어.
 
-092. DAN: Okay, I ate the pastitsio, so now let's fight.
+092. DAN: Okay, I ate the pastitsio. Now let's fight.
     댄: 알았어, 파스티치오 먹었어. 이제 싸우자.
 
 093. KEVIN: Okay, here's the fight. Since April, you've called me every single day at six, asking how I am.
@@ -308,8 +308,8 @@
 098. DAN: I'm just trying to find out if I let you down.
     댄: 내가 널 실망시켰는지 알아보려는 거야.
 
-099. KEVIN: You're trying to build a case. Evidence. Who was there, who called, who drove her to the doctor in February. You want a verdict. You want me to say "not guilty."
-    케빈: 사건을 만들려는 거잖아. 증거. 누가 있었는지, 누가 전화했는지, 2월에 누가 엄마를 병원에 태워 갔는지. 평결을 원하는 거지. 내가 '무죄'라고 말해 주길 원하는 거고.
+099. KEVIN: You're trying to build a case with evidence: who was there, who called, and who drove her to the doctor in February. You want a verdict, and you want me to say "not guilty."
+    케빈: 증거로 사건을 만들려는 거잖아. 누가 있었는지, 누가 전화했는지, 2월에 누가 엄마를 병원에 태워 갔는지. 평결을 원하는 거지. 내가 '무죄'라고 말해 주길 원하는 거고.
 
 100. DAN: Kevin, did I let you down? Just tell me the truth.
     댄: 케빈, 내가 널 실망시켰어? 그냥 사실대로 말해 줘.
@@ -341,7 +341,7 @@
 109. KEVIN: She said that?
     케빈: 엄마가 그렇게 말했어?
 
-110. DAN: Those were her words, and I wrote them on the pad in the car. I have the page, and I'll show you, because I can't lie to a cop. You'd know.
+110. DAN: Those were her words, and I wrote them on the pad in the car. I have the page, and I'll show you. I can't lie to a cop. You'd know.
     댄: 그 말 그대로야. 차 안에서 패드에 적었어. 그 페이지 갖고 있어. 보여 줄게. 경찰한테 거짓말 못 해. 넌 알 테니까.
 
 111. KEVIN: So that's why you've called at six, every single day since April.
@@ -353,7 +353,7 @@
 113. KEVIN: And how's the case going, Counselor?
     케빈: 그래서 사건은 어떻게 돼 가, 변호사님?
 
-114. DAN: Badly, because the witness pretends he's fine. The witness moves into his mother's house and keeps her spices, and he says "Eat first" with no food.
+114. DAN: Badly. The witness pretends he's fine. The witness moves into his mother's house and keeps her spices, and he says "Eat first" with no food.
     댄: 엉망이야. 증인이 괜찮은 척하거든. 증인은 엄마 집에 이사 와서 향신료를 간직하고, 먹을 것도 없으면서 "먼저 먹어"라고 해.
 
 115. KEVIN: The witness is fine, Counselor.
@@ -371,7 +371,7 @@
 119. KEVIN: Okay, okay, I'm not fine. I was here in February when she couldn't do the stairs, so I carried her up fourteen stairs every night, and she counted them out loud, like Bernice's husband.
     케빈: 알았어, 알았어. 안 괜찮아. 2월에 엄마가 계단을 못 오르실 때 내가 여기 있었어. 매일 밤 계단 열네 개를 안고 올라갔어. 엄마는 버니스 아주머니 남편처럼 소리 내서 셌고.
 
-120. DAN: I didn't know that, Kevin, because nobody ever told me.
+120. DAN: I didn't know that, Kevin. Nobody told me.
     댄: 그거 몰랐어, 케빈. 아무도 말 안 해 줬어.
 
 121. KEVIN: She told me not to tell you. She said, "Danny will cancel something important, so don't let him." So I didn't.
@@ -401,22 +401,22 @@
 129. DAN: I'm not crying.
     댄: 나 안 울어.
 
-130. KEVIN: It's the oregano, because it's very strong, and Ma bought it in 2019.
-    케빈: 오레가노 때문이야. 아주 독하거든. 엄마가 2019년에 산 거야.
+130. KEVIN: It's the oregano. Ma bought it in 2019, and it's very strong.
+    케빈: 오레가노 때문이야. 엄마가 2019년에 산 건데, 아주 독해.
 
 131. ELENA: I'm on the stairs, and I heard everything. It's not the oregano.
     엘레나: 나 계단에 있어. 다 들었어. 오레가노 때문 아니야.
 
 132. KEVIN: Elena, you said you'd be upstairs, didn't you?
-    케빈: 엘레나, 위층에 있겠다고 하지 않았어요?
+    케빈: 엘레나, 위층에 있겠다고 했잖아?
 
 133. ELENA: I said I'd be upstairs, but I didn't say how far up. There are fourteen stairs, and I'm on number nine.
-    엘레나: 위층에 있겠다고 했지, 얼마나 위인지는 말 안 했어요. 계단이 열네 개인데, 난 아홉 번째에 있어요.
+    엘레나: 위층에 있겠다고 했지, 얼마나 위인지는 말 안 했어. 계단이 열네 개인데, 난 아홉 번째에 있어.
 
 134. DAN: Nine is a good stair.
     댄: 아홉 번째 좋은 계단이지.
 
-135. ELENA: It creaks, because Rose told me in 2009, "Number nine creaks, and that's how I know who's coming home late."
+135. ELENA: It creaks. Rose told me in 2009, "Number nine creaks, and that's how I know who's coming home late."
     엘레나: 삐걱거려. 2009년에 어머님이 말씀해 주셨어. "아홉 번째가 삐걱거려. 그걸로 누가 늦게 들어오는지 알지."
 
 136. KEVIN: She knew every time I came home late in high school, because of number nine.
@@ -443,10 +443,10 @@
 143. BEN: He also wrote, "Tell Daniel I'll be bringing a correction of my own. He has one too. He just doesn't know it yet."
     벤: 그리고 이렇게도 쓰셨어요. "대니얼에게 내 정정을 가져가겠다고 전하게. 그에게도 하나 있지. 아직 모를 뿐."
 
-144. DAN: Of course he did, because that's Howard.
+144. DAN: Of course he did. That's Howard.
     댄: 당연히 그랬겠죠. 하워드니까.
 
-145. KEVIN: Danny, go home, because Dana's waiting, and it's eleven o'clock.
+145. KEVIN: Danny, go home. Dana's waiting, and it's eleven o'clock.
     케빈: 형, 집에 가. 데이나가 기다려. 열한 시야.
 
 146. DAN: And who turns on the porch light tomorrow, Kevin?
@@ -462,7 +462,7 @@
     케빈: 세상일이 다 사건은 아니야, 형.
 
 150. DAN: Let me say it plain. My brother walked out after thirty-four years, carried our mother up fourteen stairs every night, and closed my only case: not guilty. Now he turns on the light and calls at six.
-    댄: 쉽게 말할게. 내 동생은 34년 만에 퇴임 행진을 했고, 매일 밤 엄마를 안고 열네 계단을 올랐고, 내 유일한 사건을 종결했어. 무죄. 이제 그 애가 불을 켜고 여섯 시에 전화해.
+    댄: 쉽게 말할게요. 제 동생은 34년 만에 퇴임 행진을 했고, 매일 밤 엄마를 안고 열네 계단을 올랐고, 제 유일한 사건을 종결했어요. 무죄. 이제 그 애가 불을 켜고 여섯 시에 전화해요.
 
 ---
 
