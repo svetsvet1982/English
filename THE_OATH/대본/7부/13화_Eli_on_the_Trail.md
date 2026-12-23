@@ -434,8 +434,8 @@
 140. ELI: You took a little longer the second time, though.
     일라이: 그래도 두 번째엔 좀 더 걸렸죠.
 
-141. LORETTA: Sixteen years longer, and I kept the clippings, all of them.
-    로레타: 16년 더 걸렸지. 스크랩 다 모아 뒀어. 하나도 안 빼고.
+141. LORETTA: Thirteen years longer, and I kept the clippings, all of them.
+    로레타: 13년 더 걸렸지. 스크랩 다 모아 뒀어. 하나도 안 빼고.
 
 142. AISHA: Okay, facts first: the new poll came in while we were in Hollow, and it's Hartley forty-nine, Reardon forty-four. That's five points.
     아이샤: 자, 사실 먼저. 할로에 있는 동안 새 여론조사가 나왔어요. 하틀리 49, 레이든 44. 5포인트예요.
