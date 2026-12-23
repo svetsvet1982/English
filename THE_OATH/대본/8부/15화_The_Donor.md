@@ -7,7 +7,7 @@
 > - 배경: 하트 빌딩 7층 사무실, 기사 나온 아침(2034년 7월 11일 화 오전 6시 30분) → 상원 라디오·TV 기자실, 기자회견(같은 날 오전 11시) → 의사당 지하 복도, 프레스턴 에임스(오후 2시) → 펜실베이니아 애비뉴 '벨웨더' 뒤쪽 부스, 레베카와 프랭크(밤 9시). 한여름.
 > - 등장인물: Dan, Aisha, June, Ben, Frank, Marty(전화), Ira Feld(선거 변호사), Rebecca Stone, Preston Ames, Reporters, Elena(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "straw donor", "a contribution in the name of another", "disgorge", "the U.S. Treasury", "amend the FEC report", "compliance", "full disclosure", "That's not an excuse.", "a time bomb", "Think of it as a friendship."
+> - 이번 화의 핵심 표현: "straw donor", "a contribution in the name of another", "disgorge", "the U.S. Treasury", "amend the reports", "The report is accurate.", "boxes inside boxes", "That's not an excuse.", "a time bomb", "Think of it as a friendship."
 > - 복선/연결: 14화 레베카 일요일 전화 · 5부 8화 에임스 "Think of it as a friendship." · 7부 4화 연방 한도 3,900달러·허수아비 후원자·"Who paid for this?" · 6부·7부 51층·허드슨 메리디언·캘럼 프라이스 · 16화 아이오와
 
 ---
@@ -29,7 +29,7 @@
 005. AISHA: That last sentence, "For the people who did it," is Rebecca being fair.
     아이샤: 마지막 문장, "이를 저지른 사람들에게는." 레베카가 공정하게 쓴 거예요.
 
-006. DAN: Aisha, you ran the campaign, so did you know?
+006. DAN: Aisha, you ran the campaign. Did you know?
     댄: 아이샤, 선거 캠프를 운영했잖아요. 알았어요?
 
 007. AISHA: No, and that's worse. The fact is that I ran a campaign that took somebody else's money, and I didn't catch it, even though that's my job.
@@ -38,7 +38,7 @@
 008. DAN: We had forty thousand donors in one night, with fourteen dollars on average, and nobody can check every name.
     댄: 하룻밤에 후원자가 4만 명이었어요. 평균 14달러였고요. 이름을 하나하나 확인할 수 있는 사람은 없어요.
 
-009. AISHA: Don't defend me, because I'll defend myself later, feelings after. Right now we need Ira.
+009. AISHA: Don't defend me. I'll defend myself later, feelings after. Right now we need Ira.
     아이샤: 저 편들지 마세요. 제 변호는 나중에 제가 할게요. 감정은 나중에요. 지금은 아이라가 필요해요.
 
 010. IRA: I'm on the speaker, and after thirty years of election law I can tell you this is boring and dangerous.
@@ -56,14 +56,14 @@
 014. IRA: A rich man wanted to give more than the law allows, so he paid others to give it in their names, and that's a straw donor.
     아이라: 돈 많은 사람이 법이 허용하는 것보다 더 주고 싶었어요. 그래서 다른 사람들한테 돈을 줘서 그 사람들 이름으로 내게 했죠. 그게 허수아비 후원자예요.
 
-015. FRANK: Straw, like a scarecrow, because it looks like a person but isn't one.
+015. FRANK: Straw, like a scarecrow: it looks like a person, but it isn't one.
     프랭크: 허수아비라. 사람처럼 보이지만 사람이 아닌 거지.
 
 016. DAN: What do we do with the money now that we know?
     댄: 이제 알았으니 그 돈은 어떻게 해요?
 
-017. IRA: Here's what people get wrong: you can't return it to the forty-one, because it was never theirs, and that rewards the lawbreakers.
-    아이라: 사람들이 잘못 아는 게 이거예요. 41명한테 돌려주면 안 돼요. 원래 그 사람들 돈이 아니었으니까요. 그건 법 어긴 사람들한테 상을 주는 거예요.
+017. IRA: Here's what people get wrong: you can't return it to the forty-one. It was never theirs, and returning it rewards the lawbreakers.
+    아이라: 사람들이 잘못 아는 게 이거예요. 41명한테 돌려주면 안 돼요. 원래 그 사람들 돈이 아니었어요. 돌려주면 법 어긴 사람들한테 상을 주는 거예요.
 
 018. BEN: So it goes to the United States Treasury, sir, and the word is "disgorge." You give it up to the government, so nobody gets to keep it.
     벤: 그래서 미국 재무부로 가요, 상원의원님. "내놓는다"고 하죠. 정부에 넘기는 거예요. 아무도 가질 수 없게요.
@@ -71,7 +71,7 @@
 019. DAN: Do we give all of it, or just the nine?
     댄: 전부 내요, 아니면 아홉 명 것만요?
 
-020. IRA: Legally, it's the nine we know about, which is thirty-five thousand. The other thirty-two might be real donors, because Rebecca only has records for nine.
+020. IRA: Legally, it's the nine we know about, which is thirty-five thousand. The other thirty-two might be real donors, since Rebecca only has records for nine.
     아이라: 법적으로는 우리가 아는 아홉 명이요. 3만 5천 달러죠. 나머지 서른둘은 진짜 후원자일 수도 있어요. 레베카한테 있는 건 아홉 명 기록뿐이니까요.
 
 021. DAN: We give all forty-one, all of it, a hundred fifty-nine thousand nine hundred dollars, to the Treasury today.
@@ -83,7 +83,7 @@
 023. DAN: Then they can give again with their own money and in their own names, and I'll call each one.
     댄: 그럼 다시 후원하면 돼요. 자기 돈으로, 자기 이름으로요. 제가 한 명 한 명 전화할게요.
 
-024. MARTY: Boychik, it's Marty, so don't do a press conference. Put out two sentences, and it'll pass by August.
+024. MARTY: Boychik, it's Marty. Don't do a press conference. Put out two sentences, and it'll pass by August.
     마티: 얘야, 마티다. 기자회견 하지 마. 두 문장만 내. 8월이면 잊혀.
 
 025. DAN: Marty, I'm doing a press conference at eleven, with every document.
@@ -110,13 +110,13 @@
 032. DAN: I'm angry, but not at Rebecca. I'm angry at somebody I haven't met yet.
     댄: 화나. 레베카한테 말고. 아직 만나 보지도 못한 누군가한테.
 
-033. ELENA: Don't be angry on camera, because slow looks guilty, so be fast and be clear.
-    엘레나: 카메라 앞에선 화내지 마. 느리면 죄지은 것처럼 보여. 빨리, 분명하게.
+033. ELENA: Don't get angry on camera. When you're angry you get slow, and slow looks guilty. Be fast, and be clear.
+    엘레나: 카메라 앞에선 화내지 마. 넌 화나면 느려지잖아. 느리면 죄지은 것처럼 보여. 빨리, 분명하게.
 
 034. DAN: It's only Tuesday, Elena, and it's going to be a long week.
     댄: 아직 화요일이야, 엘레나. 긴 한 주가 될 거야.
 
-035. ELENA: Then come home Sunday, and bring the Treasury receipt, because I want to see it on the refrigerator.
+035. ELENA: Then come home Sunday and bring the Treasury receipt. I want to see it on the refrigerator.
     엘레나: 그럼 일요일에 집에 와. 재무부 영수증 가져오고. 냉장고에 붙은 거 보고 싶어.
 
 036. JUNE: It's eleven o'clock, and there are twelve cameras. Rebecca's in the second row, and she has another question.
@@ -143,7 +143,7 @@
 043. REPORTER: Senator, did you ever meet any of the forty-one?
     기자: 의원님, 그 41명 중 누구라도 만난 적 있습니까?
 
-044. DAN: I don't know, because I met thousands of people in 2032. I'll check every name against my schedule, and I'll tell you by Friday.
+044. DAN: I don't know. I met thousands of people in 2032. I'll check every name against my schedule, and I'll tell you by Friday.
     댄: 모르겠습니다. 2032년엔 수천 명을 만났거든요. 이름 하나하나를 제 일정과 대조해서 금요일까지 알려 드리겠습니다.
 
 045. REPORTER: Have you spoken with Preston Ames since this story broke?
@@ -161,7 +161,7 @@
 049. AUDIENCE: Ha! Shorter than three words? That would be just "No."
     청중: 하! 세 단어보다 짧게요? 그럼 그냥 "노"네요.
 
-050. DAN: I'm sorry, because I'm not supposed to make jokes today. Marty Goldstein told me not to smile, so next question.
+050. DAN: I'm sorry. I'm not supposed to make jokes today, since Marty Goldstein told me not to smile. Next question.
     댄: 죄송합니다. 오늘은 농담하면 안 되는데요. 마티 골드스타인이 웃지 말라고 했거든요. 다음 질문 받겠습니다.
 
 051. REBECCA: Senator, I'm Rebecca Stone from the Capitol Ledger, on the record.
@@ -179,10 +179,10 @@
 055. REBECCA: That sounds like your wife.
     레베카: 부인 말씀 같네요.
 
-056. DAN: It's my wife's rule, and she's a doctor, not a nurse, so she'd correct me.
-    댄: 아내 규칙 맞습니다. 아내는 간호사가 아니라 의사예요. 아마 제 말을 고쳐 줄 겁니다.
+056. DAN: It's my wife's rule. In her ER, if you can't prove what's in the syringe, you don't use it.
+    댄: 아내 규칙 맞습니다. 아내 응급실에선 주사기에 뭐가 들었는지 증명 못 하면 안 씁니다.
 
-057. REBECCA: Here's a follow-up. I have the names of four of the companies that repaid the nine, so do you know who paid the companies?
+057. REBECCA: Here's a follow-up. I have the names of four of the companies that repaid the nine. Do you know who paid the companies?
     레베카: 후속 질문입니다. 아홉 명에게 돈을 돌려준 회사 중 네 곳의 이름을 갖고 있습니다. 그 회사들한테 누가 돈을 줬는지 아십니까?
 
 058. DAN: No, do you?
@@ -191,7 +191,7 @@
 059. REBECCA: Not on the record, not yet.
     레베카: 공식적으로는 아니요. 아직은요.
 
-060. JUNE: That was the last question, so thank you, everyone. The documents are online, every page.
+060. JUNE: That was the last question. Thank you, everyone. The documents are online, every page.
     준: 마지막 질문이었습니다. 감사합니다, 여러분. 문서는 전부 온라인에 있습니다. 한 장도 빠짐없이요.
 
 061. AISHA: It was fourteen minutes, and you didn't get slow, and you didn't smile, except once, at the fruit basket. Marty will forgive the fruit basket.
@@ -203,16 +203,16 @@
 063. AMES: Senator, it's Preston Ames, and we haven't spoken in a while. I believe you sent back my fruit.
     에임스: 의원님, 프레스턴 에임스입니다. 오랜만이네요. 제 과일을 돌려보내셨죠.
 
-064. DAN: Mr. Ames, you're in the Capitol basement, where registered lobbyists can walk, as I know because I checked once.
-    댄: 에임스 씨, 의사당 지하에 계시네요. 등록된 로비스트는 여기 다닐 수 있죠. 한번 확인해 봐서 알아요.
+064. DAN: Mr. Ames, you're in the Capitol basement. Registered lobbyists are allowed down here; I checked once.
+    댄: 에임스 씨, 의사당 지하에 계시네요. 등록된 로비스트는 여기 다닐 수 있죠. 한번 확인해 봤어요.
 
 065. AMES: I wanted to say something in person, before, not after. Isn't that your little phrase?
     에임스: 직접 할 말이 있어서요. 나중 말고 미리. 의원님 말버릇 아닌가요?
 
-066. DAN: It's Dee Washington's phrase, not mine, so say it.
+066. DAN: It's Dee Washington's phrase, not mine. Go ahead and say it.
     댄: 그건 디 워싱턴 말이지 제 말이 아니에요. 하세요.
 
-067. AMES: I had nothing to do with those reimbursements. My clients' employees gave because they admired you, and if their companies did something foolish, that's on the companies, as my lawyers are very clear.
+067. AMES: I had nothing to do with those reimbursements. My clients' employees gave because they admired you, and if their companies did something foolish, that's on the companies. My lawyers are very clear about that.
     에임스: 저는 그 환급과 아무 관련이 없습니다. 제 고객사 직원들은 의원님을 존경해서 후원한 거예요. 회사들이 어리석은 짓을 했다면, 그건 회사 책임이죠. 제 변호사들이 아주 분명히 했습니다.
 
 068. DAN: The checks were signed by Ames Strategies, and Rebecca has copies.
@@ -221,10 +221,10 @@
 069. AMES: That was a junior accountant who's gone now. You didn't catch everything either, Senator.
     에임스: 그건 하급 회계 직원이었습니다. 이제 회사에 없어요. 의원님도 다 잡진 못하셨잖아요.
 
-070. DAN: No, I didn't, and I said that this morning on camera, so have you said it?
+070. DAN: No, I didn't, and I said so this morning on camera. Have you?
     댄: 네, 못 잡았죠. 오늘 아침 카메라 앞에서 그렇게 말했어요. 당신은 말했나요?
 
-071. AMES: I came to offer a statement that says "overeager supporters, a misunderstanding," because it'll make this smaller. Think of it as a friendship.
+071. AMES: I came to offer a statement: "overeager supporters, a misunderstanding." It'll make this smaller. Think of it as a friendship.
     에임스: 성명 하나를 제안하러 왔습니다. "지나치게 열성적인 지지자들, 오해." 이 일을 작게 만들어 줄 겁니다. 우정이라고 생각하시죠.
 
 072. DAN: There it is, "Think of it as a friendship," the same sentence six years later.
@@ -233,8 +233,8 @@
 073. AMES: It's a good sentence, and it's worked for twenty years.
     에임스: 좋은 문장이니까요. 20년 동안 통했어요.
 
-074. DAN: Here's mine: "No, thank you," three words. And there's one more thing, which is who paid the companies, Mr. Ames?
-    댄: 제 문장은 이거예요. "사양하겠습니다." 세 단어. 그리고 하나 더요. 그 회사들한텐 누가 돈을 줬죠, 에임스 씨?
+074. DAN: Here's mine: "No, thank you." And one more thing, Mr. Ames: who paid the companies?
+    댄: 제 문장은 이거예요. "사양하겠습니다." 그리고 하나 더요, 에임스 씨. 그 회사들한텐 누가 돈을 줬죠?
 
 075. AMES: I don't know what you mean.
     에임스: 무슨 말씀인지 모르겠네요.
@@ -245,7 +245,7 @@
 077. AMES: Senator, here's a piece of advice for free, and not as a friendship: don't ask questions you don't know the answer to.
     에임스: 의원님, 조언 하나 공짜로 드리죠. 우정 말고요. 답을 모르는 질문은 하지 마세요.
 
-078. DAN: That's my line too, because I taught it to a young associate in 2026. She's my chief of staff now, and she's standing behind you, and she heard all of it.
+078. DAN: That's my line too. I taught it to a young associate in 2026, who's now my chief of staff. She's standing behind you, and she heard all of it.
     댄: 그것도 제 대사예요. 2026년에 한 젊은 어소시에이트한테 가르쳐 줬죠. 그 사람이 지금 제 비서실장이에요. 당신 뒤에 서 있고, 다 들었어요.
 
 079. AISHA: I heard every word, Mr. Ames, and facts first, I wrote them down.
@@ -254,19 +254,19 @@
 080. AMES: Good afternoon, Senator and Ms. Bellamy.
     에임스: 좋은 오후 보내세요, 의원님, 벨러미 씨.
 
-081. AISHA: He didn't deny it, because he said "I don't know what you mean," which is a lawyer's sentence. That's not a denial.
+081. AISHA: He didn't deny it. He said "I don't know what you mean," which is a lawyer's sentence, not a denial.
     아이샤: 부인 안 했어요. "무슨 말씀인지 모르겠다"고 했잖아요. 그건 변호사 문장이에요. 부인이 아니에요.
 
 082. DAN: Did you learn that from me too, along with everything else?
     댄: 그것도 다른 것들처럼 나한테 배운 거예요?
 
-083. AISHA: I learned that from Grant Holloway in 2026, in the glass room. He never denied anything, he just didn't know what you meant.
+083. AISHA: I learned that from Grant Holloway in 2026, in the glass room. He never denied anything. He just didn't know what you meant.
     아이샤: 그건 2026년 유리방에서 그랜트 홀러웨이한테 배웠어요. 그 사람은 아무것도 부인한 적이 없어요. 그냥 무슨 말인지 몰랐을 뿐이죠.
 
-084. REBECCA: This is off the record, so sit down, both of you. I ordered for you, because Lorna says you complain.
+084. REBECCA: This is off the record, so sit down, both of you. I already ordered for you, since Lorna says you complain.
     레베카: 이건 비공식이에요. 두 분 다 앉으세요. 주문은 제가 해 뒀어요. 로나 말로는 의원님이 불평하신다고 해서요.
 
-085. DAN: Lorna is right about that, and she always is.
+085. DAN: Lorna's right about that. She always is.
     댄: 로나 말이 맞아요. 늘 맞죠.
 
 086. REBECCA: On the record I said "not yet," but off the record I'll show you why.
@@ -278,7 +278,7 @@
 088. DAN: Frank, please tell me you didn't do anything illegal down there.
     댄: 프랭크, 거기서 불법적인 건 안 했다고 제발 말해 줘요.
 
-089. FRANK: I bought a guy lunch, which is legal, because it was a hot dog under five dollars. He told me what's public, and Rebecca found the rest in the filings.
+089. FRANK: I bought a guy lunch, which is legal, since it was a hot dog under five dollars. He told me what's public, and Rebecca found the rest in the filings.
     프랭크: 한 사람한테 점심 사 줬어. 합법이야. 5달러 안 되는 핫도그였거든. 그 사람은 공개된 것만 말해 줬고, 나머진 레베카가 신고 서류에서 찾아냈어.
 
 090. REBECCA: Here's the chain: nine employees were repaid by four companies, and the four companies were repaid by Ames Strategies. Two days before that, Ames Strategies received a "consulting fee" of two hundred thousand dollars.
@@ -296,37 +296,37 @@
 094. DAN: So it's Callum Pryce, again, after all this time.
     댄: 그럼 또 캘럼 프라이스네요. 이렇게 오래 지났는데도.
 
-095. REBECCA: I can't prove Pryce knew, because the LLC has a manager who's a lawyer, and the lawyer won't talk. It's the same box as 2032, with boxes inside boxes.
-    레베카: 프라이스가 알았다는 건 증명 못 해요. 그 회사엔 관리자가 있는데 변호사고, 그 변호사는 입을 안 열어요. 2032년이랑 같은 상자예요. 상자 안의 상자죠.
+095. REBECCA: I can't prove Pryce knew. The LLC's manager is a lawyer, and the lawyer won't talk. It's the same box as 2032, with boxes inside boxes.
+    레베카: 프라이스가 알았다는 건 증명 못 해요. 그 회사 관리자가 변호사인데, 그 변호사는 입을 안 열어요. 2032년이랑 같은 상자예요. 상자 안의 상자죠.
 
-096. DAN: But why would Callum Pryce's money end up in my campaign, when he spent thirty million dollars trying to beat me?
+096. DAN: But why would Callum Pryce's money end up in my campaign? He spent thirty million dollars trying to beat me.
     댄: 근데 왜요? 왜 캘럼 프라이스 돈이 내 캠프에 들어와요? 날 떨어뜨리려고 3천만 달러나 쓴 사람인데요.
 
-097. FRANK: That's the question, and I've been thinking about it since four a.m. with a hot dog. Here's what I think: it wasn't a gift, it was a bomb.
-    프랭크: 그게 질문이지. 새벽 네 시부터 핫도그 들고 생각했어. 내 생각은 이래. 그건 선물이 아니었어. 폭탄이었지.
+097. FRANK: That's the question, and I've been thinking about it since four o'clock with a hot dog. Here's what I think: it wasn't a gift. It was a bomb.
+    프랭크: 그게 질문이지. 네 시부터 핫도그 들고 생각했어. 내 생각은 이래. 그건 선물이 아니었어. 폭탄이었지.
 
 098. DAN: A bomb?
     댄: 폭탄이요?
 
-099. FRANK: It's a time bomb, because you put illegal money in your enemy's campaign quietly, and you wait two or three years. Then somebody finds it at the worst possible moment, and your enemy explodes.
+099. FRANK: A time bomb. You put illegal money in your enemy's campaign quietly, and you wait two or three years. Then somebody finds it at the worst possible moment, and your enemy explodes.
     프랭크: 시한폭탄. 적의 캠프에 불법 자금을 조용히 넣어 두고, 2, 3년 기다리는 거야. 그러다 최악의 순간에 누군가 그걸 찾아내면, 적이 터지는 거지.
 
-100. REBECCA: Except it went off early, because one of the nine employees called me in May. She was angry, because she didn't like being used, and she's a nurse.
-    레베카: 근데 일찍 터졌죠. 아홉 명 중 한 명이 5월에 저한테 전화했거든요. 화가 나 있었어요. 이용당하는 게 싫었대요. 간호사예요.
+100. REBECCA: Except it went off early. One of the nine employees called me in May, angry about being used, and she's a nurse.
+    레베카: 근데 일찍 터졌죠. 아홉 명 중 한 명이 5월에 저한테 전화했어요. 이용당한 게 화가 났대요. 간호사예요.
 
 101. DAN: She's a nurse?
     댄: 간호사라고요?
 
 102. REBECCA: She works for a home care company, and her boss handed her thirty-nine hundred in cash. She told me, "I'd have given him fifty dollars of my own."
-    레베카: 재가 요양 회사에서 일해요. 사장이 현금 3,900달러를 건넸대요. 저한테 그러더군요. "제 돈으로 50달러는 냈을 거예요."
+    레베카: 재가 돌봄 회사에서 일해요. 사장이 현금 3,900달러를 건넸대요. 저한테 그러더군요. "제 돈으로 50달러는 냈을 거예요."
 
 103. DAN: Can I call her?
     댄: 제가 그분한테 전화해도 돼요?
 
-104. REBECCA: No, because she's my source, but I'll tell her you asked, and she'll like that.
+104. REBECCA: No. She's my source. But I'll tell her you asked, and she'll like that.
     레베카: 안 돼요. 제 취재원이에요. 하지만 물어보셨다고 전할게요. 좋아할 거예요.
 
-105. FRANK: It's about the worst possible moment, Senator, so think about when it would hurt you most. Would it be a Senate race, when you're not up until 2038?
+105. FRANK: It's about the worst possible moment, Senator. Think about when it would hurt you most. A Senate race? You're not up until 2038.
     프랭크: 최악의 순간이 문제야, 상원의원님. 언제 너한테 제일 타격이 클지 생각해 봐. 상원 선거? 넌 2038년까지 선거 없잖아.
 
 106. DAN: Then it doesn't make any sense at all, Frank.
@@ -341,22 +341,22 @@
 109. REBECCA: I believe you, off the record, but somebody on the fifty-first floor doesn't.
     레베카: 믿어요. 비공식으로요. 근데 51층의 누군가는 안 믿어요.
 
-110. FRANK: When a man spends money to hurt you early, it's because he's scared of what you'll do.
-    프랭크: 누가 돈을 써서 일찍부터 널 해치려 든다면, 네가 뭘 할지 겁나서야.
+110. FRANK: When a man spends money to hurt you this early, it means he's scared of what you'll do.
+    프랭크: 누가 돈을 써서 이렇게 일찍부터 널 해치려 든다면, 네가 뭘 할지 겁난다는 뜻이야.
 
-111. DAN: Frank, I'm a senator from New York, and I've been here eighteen months, so nobody's scared of me.
+111. DAN: Frank, I'm a senator from New York, and I've been here eighteen months. Nobody's scared of me.
     댄: 프랭크, 난 뉴욕 상원의원이고, 여기 온 지 18개월이에요. 아무도 날 안 무서워해요.
 
-112. FRANK: Callum Pryce is, and that's one, because one is a number.
+112. FRANK: Callum Pryce is. That's one, and one is a number.
     프랭크: 캘럼 프라이스는 무서워해. 그게 한 명이야. 하나도 숫자야.
 
-113. REBECCA: That's Ruth Abernathy's line: "One is a number, and barely is a feeling." Howard told me, because he tells everybody now, since he's become sentimental.
+113. REBECCA: That's Ruth Abernathy's line: "One is a number, and barely is a feeling." Howard told me. He tells everybody now; he's become sentimental.
     레베카: 루스 애버내시 대사네요. "하나도 숫자다. '겨우'는 감정이고." 하워드가 말해 줬어요. 요즘 다들한테 그 얘기를 해요. 감상적이 됐거든요.
 
 114. DAN: Can you publish the chain to the fifty-first floor?
     댄: 51층까지 이어지는 그 고리, 기사로 낼 수 있어요?
 
-115. REBECCA: Not yet, because I need the lawyer or a second source. I have one source and a hot dog, and my editor says that's not enough, and he's right.
+115. REBECCA: Not yet. I need the lawyer or a second source, and right now I have one source and a hot dog. My editor says that's not enough, and he's right.
     레베카: 아직은요. 그 변호사가 필요해요. 아니면 두 번째 취재원이요. 지금은 취재원 하나랑 핫도그 하나예요. 편집장은 그걸론 부족하대요. 그 말이 맞고요.
 
 116. FRANK: The Manhattan DA, Joanne Kemp, will want this. She did Marlow and Hollis, and she's been trying to get to the fifty-first floor for four years.
@@ -365,7 +365,7 @@
 117. DAN: Then give her everything today, before, not after.
     댄: 그럼 오늘 다 넘겨요. 나중 말고 미리요.
 
-118. FRANK: I already did, and Kemp says thank you. She also says to stop saying "before, not after," because it's annoying.
+118. FRANK: I already did, and Kemp says thank you. She also says to stop saying "before, not after." It's annoying.
     프랭크: 벌써 넘겼어. 켐프가 고맙대. 그리고 "나중 말고 미리" 소리 좀 그만하래. 짜증 난대.
 
 119. JUNE: Dan, sorry, I know it's late, but I have to show you the numbers from today.
@@ -374,11 +374,11 @@
 120. DAN: How bad is it?
     댄: 얼마나 나빠요?
 
-121. JUNE: It's not bad, because there are nine million views, and thirty-one thousand new donors today, at eleven dollars on average.
-    준: 나쁘지 않아요. 조회수 9백만이에요. 오늘 새 후원자가 3만 1천 명이고, 평균 11달러예요.
+121. JUNE: It's not bad at all. There are nine million views and thirty-one thousand new donors today, at eleven dollars on average.
+    준: 전혀 나쁘지 않아요. 조회수 9백만이에요. 오늘 새 후원자가 3만 1천 명이고, 평균 11달러예요.
 
-122. DAN: That's on the day I gave away a hundred sixty thousand dollars.
-    댄: 16만 달러를 내준 날에요.
+122. DAN: On the same day I gave away a hundred sixty thousand dollars?
+    댄: 16만 달러를 내준 바로 그날에요?
 
 123. JUNE: It's on the day you gave it away, and people are writing notes in the memo line, like "For the Treasury," "Who paid for this? I did," and "Eleven dollars, my own."
     준: 내주신 바로 그날에요. 사람들이 메모란에 글을 써요. "재무부를 위해." "누가 이 돈을 냈냐고? 내가." "11달러, 내 돈."
@@ -386,7 +386,7 @@
 124. AISHA: Eleven dollars is Victoria's number, and it's everyone's number now.
     아이샤: 11달러. 빅토리아 숫자네요. 이젠 모두의 숫자고요.
 
-125. JUNE: And three campaigns called today for November, because they want you in August.
+125. JUNE: And three campaigns called today about November. They want you in August.
     준: 그리고 오늘 11월 선거 캠프 세 곳에서 전화 왔어요. 8월에 와 달래요.
 
 126. DAN: Which campaigns called?
@@ -407,13 +407,13 @@
 131. REBECCA: I know that's what you'll say, and it'll be true, but it won't be everything. Somebody on the fifty-first floor will see you in Iowa, and they'll be glad they bought the bomb.
     레베카: 그렇게 말씀하실 거 알아요. 사실이겠죠. 하지만 전부는 아닐 거예요. 51층의 누군가가 아이오와에 간 의원님을 보고, 그 폭탄 사 두길 잘했다고 생각할 거예요.
 
-132. DAN: Then let them be glad, because it already went off. I already said "illegal money" with my own mouth on camera, so it's done.
+132. DAN: Then let them be glad. It already went off. I said "illegal money" with my own mouth, on camera, and it's done.
     댄: 그럼 좋아하라고 해요. 벌써 터졌으니까요. 내 입으로 카메라 앞에서 "불법 자금"이라고 이미 말했어요. 끝난 일이에요.
 
-133. FRANK: That's the part they didn't plan for, because a bomb works when you hide it. You didn't hide it, you set it off yourself at eleven a.m. with the documents online.
+133. FRANK: That's the part they didn't plan for. A bomb works when you hide it. You didn't hide it; you set it off yourself at eleven a.m., with the documents online.
     프랭크: 그게 그놈들이 계산 못 한 부분이야. 폭탄은 숨길 때 터지는 거거든. 넌 안 숨겼어. 오전 열한 시에 문서 다 올려놓고 네가 직접 터뜨렸지.
 
-134. REBECCA: Off the record, Senator, that's why I'm not angry anymore. I was angry this morning, because I thought you'd hide, but you didn't, again.
+134. REBECCA: Off the record, Senator, that's why I'm not angry anymore. I was angry this morning, since I thought you'd hide. But you didn't, again.
     레베카: 비공식으로요, 의원님. 그래서 이제 화가 안 나요. 오늘 아침엔 화났었어요. 숨으실 줄 알았거든요. 근데 안 숨으셨어요. 또요.
 
 135. DAN: Rebecca, you've been angry at me since 2027.
@@ -422,7 +422,7 @@
 136. REBECCA: That was professionally, which is different. Personally, I think you're the only senator who's ever said "the report is accurate" about himself.
     레베카: 직업적으로요. 그건 달라요. 개인적으론, 자기 자신에 대해 "보도는 정확합니다"라고 말한 상원의원은 의원님뿐이라고 생각해요.
 
-137. ELENA: Danny, it's eleven-fifteen, and you said you'd call, so good. I saw the clip, and you weren't slow.
+137. ELENA: Danny, it's eleven-fifteen, and you called like you said. Good. I saw the clip, and you weren't slow.
     엘레나: 대니, 열한 시 15분이네. 전화한다더니 했구나. 잘했어. 클립 봤어. 안 느렸어.
 
 138. DAN: I wasn't slow, and I was clear, like you said.
@@ -437,7 +437,7 @@
 141. ELENA: The fruit basket was funny, and Marty texted me that it was the right smile. He's never said that about a smile.
     엘레나: 과일 바구니는 웃겼어. 마티가 문자했더라. 딱 맞는 웃음이었대. 그 사람이 웃음 칭찬하는 거 처음 봐.
 
-142. DAN: Elena, Iowa called, because a woman running for the House wants me there in August.
+142. DAN: Elena, Iowa called. A woman running for the House wants me there in August.
     댄: 엘레나, 아이오와에서 전화 왔어. 하원에 출마한 여자분이 8월에 와 달래.
 
 143. ELENA: Iowa.
@@ -452,11 +452,11 @@
 146. DAN: It's a PDF.
     댄: 그거 PDF야.
 
-147. ELENA: Then print it, or Ben will print it, because the refrigerator doesn't take PDFs.
+147. ELENA: Then print it, or Ben will. The refrigerator doesn't take PDFs.
     엘레나: 그럼 출력해. 벤이 해 주겠지. 냉장고엔 PDF가 안 붙어.
 
 148. BEN: It's already printed, sir, in two copies, one for Forest Hills and one for your mother's basement.
-    벤: 벌써 출력했어요, 상원의원님. 두 장이요. 하나는 포리스트힐스용, 하나는 어머님 지하실용이에요.
+    벤: 벌써 출력했어요, 상원의원님. 두 장이요. 하나는 포리스트 힐스용, 하나는 어머님 지하실용이에요.
 
 149. FRANK: That's the basement refrigerator, where she keeps the important things.
     프랭크: 지하실 냉장고구나. 어머님이 중요한 거 넣어 두시는 데.
