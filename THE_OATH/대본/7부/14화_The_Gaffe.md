@@ -7,17 +7,17 @@
 > - 배경: 올버니 방송국 대기실(2032년 10월 13일 수 저녁 6시 30분) → 스튜디오, 본선 TV 토론 생중계(저녁 7시) → 방송국 주차장, 선거 버스 안(밤 8시 15분) → 올버니 모텔 주차장(자정). 10월 중순, 첫서리.
 > - 등장인물: Dan, Victoria, Aisha, June, Marty, Gil, Moderator Jim Dufresne(올버니 방송 진행자, 새 단역), Douglas Hartley, Producer(방송국 PD, 새 단역), Rebecca Stone, Elena(전화), Sam(전화), Audience
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "gaffe", "lightning round", "out of touch", "spin", "walk it back", "clarify", "It came out wrong.", "own it", "the clip is the story", "no excuses"
+> - 이번 화의 핵심 표현: "gaffe", "lightning round", "safety net", "spin", "clarify", "in context", "It's what I meant. It's not what I said.", "We don't need a student.", "Clever is what tired sounds like.", "no excuses"
 > - 복선/연결: 13화 일라이의 "Don't be clever." · 9화 하틀리의 '마지막 발언 양보' · 5화 "Buffalo never left." · 1화 월트·10화 아나 · 3화 빙엄턴 클립 · 15화 사과 투어
 
 ---
 
 ## 대본
 
-001. VICTORIA: Sit down and don't talk, because you've talked for fourteen hours today, with three events, a radio show, and a diner in Troy. How much did you sleep last night?
+001. VICTORIA: Sit down and don't talk. You've talked for fourteen hours today, with three events, a radio show, and a diner in Troy. How much did you sleep last night?
     빅토리아: 앉아. 말하지 마. 오늘 열네 시간이나 말했잖아. 행사 세 개, 라디오 하나, 트로이 다이너 하나. 어젯밤에 얼마나 잤어?
 
-002. DAN: Four hours, maybe, because the motel had a train behind it.
+002. DAN: Four hours, maybe. The motel had a train behind it.
     댄: 네 시간쯤. 모텔 뒤에 기찻길이 있었어.
 
 003. VICTORIA: Four hours is the problem, not Hartley. Do you know what you do when you're tired?
@@ -32,7 +32,7 @@
 006. DAN: Eli told me, "Don't be clever," on the bus.
     댄: 일라이가 버스에서 "영리하게 굴지 마"라고 했어.
 
-007. VICTORIA: Don't be clever, be boring, because boring is safe. Boring wins debates that you're behind in.
+007. VICTORIA: Don't be clever. Be boring, since boring is safe, and boring wins debates that you're behind in.
     빅토리아: 영리하게 굴지 마. 지루하게 해. 지루한 게 안전해. 지고 있는 토론은 지루함이 이겨.
 
 008. AISHA: Okay, facts first: it's sixty minutes with two podiums on the upstate station. Albany, Syracuse, Utica, and Watertown are all carrying it live, so two million people might watch.
@@ -59,7 +59,7 @@
 015. VICTORIA: A gaffe is when a politician accidentally says something true, or something that sounds true, or something that sounds terrible, and usually it's all three.
     빅토리아: 개프는 정치인이 실수로 진실을 말하는 거야. 아니면 진실처럼 들리는 거, 아니면 끔찍하게 들리는 거. 대개 셋 다고.
 
-016. PRODUCER: Congressman, it's five minutes, and please don't touch the podium, because it wobbles.
+016. PRODUCER: Congressman, it's five minutes, and please don't touch the podium. It wobbles.
     PD: 의원님, 5분 남았습니다. 연단은 만지지 마세요. 흔들려요.
 
 017. VICTORIA: Dan, one more thing: if he says "the city" again, don't fight it. Just say "I'm from the city, and I came here," and that's all, boring.
@@ -69,13 +69,13 @@
     댄: 지루하게, 알았어. 지루한 거 할 수 있어. 아마도.
 
 019. MODERATOR: Good evening from Albany, and I'm Jim Dufresne. Tonight is the only debate in the race for the United States Senate, with Governor Douglas Hartley and Congressman Dan Reardon.
-    진행자: 올버니에서 인사드립니다. 짐 듀프레인입니다. 오늘 밤은 미국 상원 선거의 유일한 토론입니다. 더글러스 하틀리 주지사, 댄 레이든 의원입니다.
+    진행자: 올버니에서 인사드립니다. 짐 뒤프렌입니다. 오늘 밤은 미국 상원 선거의 유일한 토론입니다. 더글러스 하틀리 주지사, 댄 레이든 의원입니다.
 
-020. MODERATOR: The first question is for you, Governor: upstate keeps losing young people, so why should they stay?
+020. MODERATOR: The first question is for you, Governor: upstate keeps losing young people. Why should they stay?
     진행자: 첫 질문은 주지사님께 드립니다. 업스테이트에서 젊은이들이 계속 떠나고 있습니다. 그들이 왜 남아야 합니까?
 
-021. HARTLEY: Because this is home. I'm from Glens Falls, and my kids left, but two of them came back, because I fixed the roads they drive home on. That's not a speech, that's a road.
-    하틀리: 여기가 고향이니까요. 저는 글렌스폴스 출신입니다. 제 아이들도 떠났는데 둘이 돌아왔어요. 집에 오는 길을 제가 고쳤거든요. 그건 연설이 아니라 도로입니다.
+021. HARTLEY: Because this is home. I'm from Glens Falls, and my kids left, but two of them came back, driving home on roads I fixed. That's not a speech, that's a road.
+    하틀리: 여기가 고향이니까요. 저는 글렌스폴스 출신입니다. 제 아이들도 떠났는데 둘이 돌아왔어요. 제가 고친 길로 집에 왔죠. 그건 연설이 아니라 도로입니다.
 
 022. MODERATOR: Congressman, it's the same question: why should young people stay?
     진행자: 의원님, 같은 질문입니다. 젊은이들이 왜 남아야 합니까?
@@ -86,13 +86,13 @@
 024. DAN: It should have faster trade enforcement, a maternity ward closer than seventy miles, and internet good enough to do homework somewhere other than a McDonald's parking lot.
     댄: 더 빠른 무역법 집행, 70마일보다 가까운 분만실, 그리고 맥도날드 주차장 말고 다른 데서도 숙제할 수 있을 만큼 좋은 인터넷입니다.
 
-025. AISHA: Good, that's specific and not clever at all, so good.
+025. AISHA: Good, that's specific and not clever at all.
     아이샤: 좋아요. 구체적이고, 하나도 영리하지 않고. 좋아요.
 
-026. MODERATOR: Governor, your opponent's campaign is running an ad about your 2028 veto of a nursing home staffing bill, so what's your response?
+026. MODERATOR: Governor, your opponent's campaign is running an ad about your 2028 veto of a nursing home staffing bill. What's your response?
     진행자: 주지사님, 상대 캠프가 주지사님의 2028년 요양원 인력 법안 거부권에 대한 광고를 내고 있습니다. 어떻게 답하시겠습니까?
 
-027. HARTLEY: It's a fair ad, and I said so publicly. I called the health department, and Bernadette Lyons was right, because the four percent went to the homes, not the aides. I should have written it differently.
+027. HARTLEY: It's a fair ad, and I said so publicly. I called the health department, and Bernadette Lyons was right: the four percent went to the homes, not the aides. I should have written it differently.
     하틀리: 공정한 광고입니다. 공개적으로도 그렇게 말했어요. 보건부에 전화해 봤는데 버나뎃 라이언스 씨 말이 맞았습니다. 4%는 조무사들이 아니라 요양원으로 갔어요. 다르게 썼어야 했습니다.
 
 028. HARTLEY: In the Senate I'd write it differently, so the money follows the worker, not the building. I learned that from his ad, so thank you, Congressman.
@@ -104,16 +104,16 @@
 030. MARTY: That's what good ones do: they steal your best idea and thank you on TV, and then you can't attack it.
     마티: 잘하는 사람들은 그래. 네 최고의 아이디어를 훔쳐 가서 TV에서 고맙다고 하지. 그럼 공격을 못 해.
 
-031. MODERATOR: Congressman, the Governor says you won the city but don't understand the rest of New York, so what's your answer?
+031. MODERATOR: Congressman, the Governor says you won the city but don't understand the rest of New York. What's your answer?
     진행자: 의원님, 주지사님은 의원님이 도시에선 이겼지만 나머지 뉴욕은 모른다고 하십니다. 답변은요?
 
 032. DAN: I'm from the city, and I came here, to a barn in Canton at six in the morning, a steel hall in Lackawanna, and a church in Hollow. I don't understand all of it yet, but I'm learning.
     댄: 저는 도시 출신이고, 여기 왔습니다. 새벽 여섯 시 캔턴의 헛간에, 래커워너의 철강 회관에, 할로의 교회에요. 아직 다 이해하진 못합니다. 배우는 중입니다.
 
-033. VICTORIA: That's boring and perfect, Dan, so keep going exactly like that.
+033. VICTORIA: That's boring and perfect, Dan. Keep going exactly like that.
     빅토리아: 지루해. 완벽해, 댄. 딱 그대로 계속해.
 
-034. HARTLEY: May I? I respect that, because I've seen the Congressman's bus in my towns. But I'll say this: learning is good, but we don't need a student in the Senate. We need somebody who already knows.
+034. HARTLEY: May I? I respect that, and I've seen the Congressman's bus in my towns. But I'll say this: learning is good, but we don't need a student in the Senate. We need somebody who already knows.
     하틀리: 제가 한마디 해도 될까요? 존중합니다. 제 동네들에서 의원님 버스를 봤어요. 그래도 이 말은 하죠. 배우는 건 좋습니다. 하지만 상원엔 학생이 필요 없습니다. 이미 아는 사람이 필요하죠.
 
 035. AUDIENCE: Ooh, the Governor came ready to fight tonight, didn't he?
@@ -125,7 +125,7 @@
 037. MODERATOR: Next, Congressman: Empire Common Sense, which is Callum Pryce, has spent thirty million dollars against you. Do you want the Governor to reject that money?
     진행자: 다음 질문입니다. 의원님, 엠파이어 커먼 센스, 즉 캘럼 프라이스가 의원님을 상대로 3천만 달러를 썼습니다. 주지사님이 그 돈을 거부하길 원하십니까?
 
-038. DAN: He can't reject it, because it's not his, and the law says they can't talk. I believe the Governor when he says he didn't ask for it, because he's been honest with me, even when it hurt him.
+038. DAN: He can't reject it, because it's not his, and the law says they can't talk. I believe the Governor when he says he didn't ask for it, since he's been honest with me, even when it hurt him.
     댄: 거부할 수 없습니다. 그분 돈이 아니니까요. 법적으로 그쪽과 대화도 못 합니다. 저는 요청하지 않았다는 주지사님 말씀을 믿습니다. 자신에게 손해일 때도 저한테 정직하셨거든요.
 
 039. HARTLEY: Thank you, and I'll return the favor. I don't want that money, and I've said Eli Ward's picture shouldn't be used by anybody, and I meant it.
@@ -158,7 +158,7 @@
 048. MODERATOR: Governor, Bills or Giants?
     진행자: 주지사님, 빌스요, 자이언츠요?
 
-049. HARTLEY: Bills, always, because I'd lose Erie County if I said anything else.
+049. HARTLEY: Bills, always. I'd lose Erie County if I said anything else.
     하틀리: 빌스. 언제나. 딴 데 말하면 이리 카운티를 잃어요.
 
 050. MODERATOR: Congressman, Mets or Yankees?
@@ -170,7 +170,7 @@
 052. VICTORIA: No, no jokes about winters. Don't.
     빅토리아: 안 돼. 겨울 농담 하지 마. 하지 마.
 
-053. AISHA: It was small and it was fine, so breathe, Victoria, just breathe.
+053. AISHA: It was small and it was fine. Breathe, Victoria, just breathe.
     아이샤: 작은 거였어요. 괜찮았어요. 숨 쉬어요, 빅토리아. 그냥 숨 쉬어요.
 
 054. MODERATOR: Here's the last lightning question for both of you, Congressman first. In one sentence, what's something about upstate New York you didn't understand before this campaign?
@@ -194,7 +194,7 @@
 060. AISHA: What? He said "why," and he meant why the government gave up—
     아이샤: 왜요? "왜"라고 했잖아요. 정부가 왜 포기했는지를 말한—
 
-061. VICTORIA: It doesn't matter what he meant, so listen to the room. The room went quiet, and when a room goes quiet like that, it heard something.
+061. VICTORIA: It doesn't matter what he meant. Listen to the room. The room went quiet, and when a room goes quiet like that, it heard something.
     빅토리아: 무슨 뜻이었는지는 상관없어. 방 분위기를 들어 봐. 조용해졌잖아. 방이 저렇게 조용해지면 뭔가를 들은 거야.
 
 062. MARTY: "They've given up" is three words. Oy, oy, oy, oy.
@@ -251,13 +251,13 @@
 079. DAN: A dairy farmer in Canton told me, "We're not a photograph." A guard in Hollow said sorry to a man he locked up for twelve years, and a nurse in Utica told the truth in her scrubs.
     댄: 캔턴의 낙농업자가 저한테 "우린 사진이 아니다"라고 했습니다. 할로의 교도관은 12년간 가둬 둔 사람에게 미안하다고 했고, 유티카의 간호사는 근무복 차림으로 진실을 말했습니다.
 
-080. DAN: I want to go to Washington for them, so let me say it plain: I'm asking for your vote. Thank you.
+080. DAN: I want to go to Washington for them, and let me say it plain: I'm asking for your vote. Thank you.
     댄: 저는 그분들을 위해 워싱턴에 가고 싶습니다. 쉽게 말하겠습니다. 여러분의 표를 부탁드립니다. 감사합니다.
 
 081. VICTORIA: He didn't fix it. He had two minutes, and he didn't fix it.
     빅토리아: 안 고쳤어. 2분이 있었는데 안 고쳤어.
 
-082. AISHA: He doesn't know, so look at his face. He doesn't know what happened.
+082. AISHA: He doesn't know. Look at his face. He doesn't know what happened.
     아이샤: 몰라요. 얼굴 봐요. 무슨 일이 있었는지 몰라요.
 
 083. MARTY: That's the worst kind of gaffe, the kind you don't hear yourself say.
@@ -293,13 +293,13 @@
 093. DAN: I said "why" after that: "That's what I didn't understand. Why."
     댄: 그 뒤에 "왜"라고 했잖아요. "그게 제가 몰랐던 거예요. 왜인지."
 
-094. JUNE: The clip stops before "why" in every version, because they cut it at "given up," like Binghamton and the coffee.
+094. JUNE: The clip stops before "why" in every version, since they cut it at "given up," like Binghamton and the coffee.
     준: 클립은 버전마다 "왜" 전에 끊겨요. "포기했다"에서 잘라요. 빙엄턴처럼요. 커피처럼요.
 
 095. DAN: Then we put out the whole sentence, with "why," like we did with Bernadette.
     댄: 그럼 문장 전체를 내보내요. "왜"까지. 버나뎃 때처럼요.
 
-096. MARTY: Boychik, the whole sentence is worse, much worse, so trust me.
+096. MARTY: Boychik, the whole sentence is worse, much worse. Trust me.
     마티: 보이칙, 문장 전체가 더 나빠. 훨씬 더. 날 믿어.
 
 097. DAN: How can the whole sentence be worse than the clip?
@@ -311,7 +311,7 @@
 099. AISHA: He's right, and I hate it, but he's right. This isn't the coffee clip, Dan, and it isn't out of context. In context, it's still bad.
     아이샤: 맞아요. 싫지만 맞아요. 이건 커피 클립이 아니에요, 댄. 맥락을 자른 게 아니에요. 맥락 안에서도 나빠요.
 
-100. VICTORIA: It's a real gaffe, not a fake one, because a fake gaffe is a cut. A real gaffe is when you said what you said, and you meant something kinder, and nobody can hear the kinder part.
+100. VICTORIA: It's a real gaffe, not a fake one. A fake gaffe is a cut. A real gaffe is when you said what you said, and you meant something kinder, and nobody can hear the kinder part.
     빅토리아: 진짜 말실수야. 가짜가 아니라. 가짜 말실수는 잘라 낸 거고, 진짜 말실수는 한 말 그대로인데 더 따뜻한 뜻이었고, 아무도 그 따뜻한 부분을 못 듣는 거야.
 
 101. DAN: Everybody's phone is buzzing at once, all of them.
@@ -332,7 +332,7 @@
 106. DAN: Stop, June, and stop reading.
     댄: 그만해요, 준. 그만 읽어요.
 
-107. JUNE: One more, because you need to hear this one, from Marie Duquette: "Dad turned off the TV. He didn't say anything, not even 'huh.'"
+107. JUNE: One more. You need to hear this one, from Marie Duquette: "Dad turned off the TV. He didn't say anything, not even 'huh.'"
     준: 하나만 더요. 이건 들어야 해요. 마리 듀켓이요. "아빠가 TV를 껐어요. 아무 말도 안 했어요. '흠'조차도요."
 
 108. DAN: Not even "huh."
@@ -350,7 +350,7 @@
 112. MARTY: That's spin, which in English means you tell people what you meant instead of what you said. It sometimes works, but not tonight.
     마티: 그게 스핀이야. 쉽게 말하면 네가 한 말 대신 네 뜻을 말해 주는 거지. 가끔은 먹혀. 오늘 밤은 아니야.
 
-113. DAN: Rebecca, give me a minute off the bus, because I need a minute.
+113. DAN: Rebecca, give me a minute off the bus first.
     댄: 레베카, 버스 밖에서 잠깐만요. 잠깐 시간이 필요해요.
 
 114. ELENA: Danny, I watched, and Sam watched. Sam's on the other line, and he wants to talk to you first, before me.
@@ -383,8 +383,8 @@
 123. DAN: Elena, I didn't hear myself. I said it, and I didn't hear it. Victoria heard it, Aisha heard it, and two million people heard it, but I didn't.
     댄: 엘레나, 내 말을 내가 못 들었어. 말해 놓고 못 들었어. 빅토리아도 들었고 아이샤도 들었고 2백만 명이 들었는데, 나만 못 들었어.
 
-124. ELENA: You were tired, because you slept four hours, and tired people don't hear themselves. I see it in the ER every night, with doctors who don't hear themselves, and that's when patients get hurt.
-    엘레나: 피곤했잖아. 네 시간 잤어. 피곤한 사람은 자기 말을 못 들어. 응급실에서 매일 밤 봐. 자기 말을 못 듣는 의사들. 그럴 때 환자가 다쳐.
+124. ELENA: You were tired after four hours of sleep, and tired people don't hear themselves. I see it in the ER every night, with doctors who don't hear themselves, and that's when patients get hurt.
+    엘레나: 네 시간 자서 피곤했잖아. 피곤한 사람은 자기 말을 못 들어. 응급실에서 매일 밤 봐. 자기 말을 못 듣는 의사들. 그럴 때 환자가 다쳐.
 
 125. DAN: And what do the good doctors do after that?
     댄: 그럼 좋은 의사들은 그 뒤에 어떻게 해?
@@ -401,13 +401,13 @@
 129. DAN: Then I'll go back tomorrow, starting at the barn in Canton.
     댄: 그럼 내일 돌아갈게. 캔턴 헛간부터.
 
-130. ELENA: Not tonight, because tonight you sleep, and then you go back. That's an order from a doctor and a wife, so come home when you can.
+130. ELENA: Not tonight. Tonight you sleep, and then you go back. That's an order from a doctor and a wife. Come home when you can.
     엘레나: 오늘 밤은 안 돼. 오늘 밤엔 자. 그다음에 가. 의사이자 아내로서 하는 명령이야. 올 수 있을 때 집에 와.
 
 131. DAN: Rebecca, on the record, are you ready?
     댄: 레베카, 공식적으로요. 준비됐어요?
 
-132. REBECCA: I'm ready, Congressman, so go ahead whenever you are.
+132. REBECCA: I'm ready, Congressman. Go ahead whenever you are.
     레베카: 준비됐어요, 의원님. 편할 때 말씀하세요.
 
 133. JUNE: Dan, use the statement, please: "decades of federal neglect." It's true, and it's what you meant.
@@ -440,7 +440,7 @@
 142. DAN: On the record, most campaigns would be right, but I'm doing it anyway.
     댄: 공식적으로요. 대부분 캠프 말이 맞을 거예요. 그래도 할 거예요.
 
-143. AISHA: Okay, facts first: in twenty days, we'll lose four points this week, maybe five, and Hartley goes up to ten, maybe more.
+143. AISHA: Okay, facts first: we have twenty days, and we'll lose four points this week, maybe five, with Hartley going up to ten, maybe more.
     아이샤: 자, 사실 먼저. 20일 남았어요. 이번 주에 4포인트, 어쩌면 5포인트 잃을 거예요. 하틀리는 10포인트 차, 아니면 그 이상으로 올라가고요.
 
 144. DAN: And then what happens after that, Aisha?
@@ -449,7 +449,7 @@
 145. AISHA: And then I don't know, because nobody's ever done this. Nobody's ever spent the last twenty days of a Senate race saying sorry, so there's no data.
     아이샤: 그다음은 몰라요. 이런 걸 한 사람이 없으니까요. 상원 선거 마지막 20일을 사과하는 데 쓴 사람은 아무도 없었어요. 데이터가 없어요.
 
-146. VICTORIA: Then you'll be the data. Dan, I'll drive back to the city tonight, because I'm not good at apology tours, and I've never been on one.
+146. VICTORIA: Then you'll be the data. Dan, I'll drive back to the city tonight. I'm not good at apology tours, and I've never been on one.
     빅토리아: 그럼 당신이 데이터가 되겠지. 댄, 난 오늘 밤 도시로 돌아갈게. 사과 투어는 내 전문이 아니야. 해 본 적도 없고.
 
 147. DAN: Thank you, Victoria. You told me not to be clever, and I was clever.
@@ -458,7 +458,7 @@
 148. VICTORIA: You were tired, and clever is what tired sounds like, so go to sleep.
     빅토리아: 피곤했던 거야. 영리함은 피곤함의 목소리야. 가서 자.
 
-149. GIL: Okay, it's the motel and then Canton, seven hours. I'll drive slow while you sleep, because your father snored at red lights, and you can snore on Route 11.
+149. GIL: Okay, it's the motel and then Canton, seven hours. I'll drive slow while you sleep. Your father snored at red lights, so you can snore on Route 11.
     길: 자, 모텔 갔다가 캔턴이야. 일곱 시간. 천천히 몰 테니까 자. 네 아버지는 빨간불에서 코 골았어. 넌 11번 국도에서 골아도 돼.
 
 150. DAN: Let me say it plain: three words, and two minutes I didn't use, with twenty days left. Tomorrow I go back to the barn and say I'm sorry to Walt's face.
