@@ -156,7 +156,7 @@
     백승호: 그래서 그 유권자들한테 뭐라고 하셨습니까, 의원님?
 
 048. DAN: I told them I'm for tariffs on steel that's dumped, meaning sold below cost illegally, but against tariffs on everything. A man in Lackawanna called me "half for it."
-    댄: 덤핑 철강, 그러니까 불법으로 원가보다 싸게 파는 철강엔 관세 찬성이라고 했어요. 하지만 전부에 관세 매기는 건 반대고요. 래커워나의 한 아저씨가 저더러 "반만 찬성"이래요.
+    댄: 덤핑 철강, 그러니까 불법으로 원가보다 싸게 파는 철강엔 관세 찬성이라고 했어요. 하지만 전부에 관세 매기는 건 반대고요. 래커워너의 한 아저씨가 저더러 "반만 찬성"이래요.
 
 049. BAEK: "Half for it" is actually very Korean. We are half for most things, because that's how a small country survives between big ones.
     백승호: "반만 찬성"이라니, 사실 아주 한국적이네요. 우린 대부분에 반만 찬성합니다. 큰 나라들 사이에서 작은 나라가 살아남는 방법이죠.
