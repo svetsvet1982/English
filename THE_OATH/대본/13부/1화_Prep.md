@@ -7,17 +7,17 @@
 > - 배경: 캐비닛 룸, 정상회의 브리핑북과 셰르파(2038년 4월 1일 목 오전 9시) → 맵 룸, 드라벤 역을 맡은 휘틀록과의 모의 회담(같은 날 오후 3시) → 오벌 오피스, 행크·샘의 전화(4월 2일 금 저녁 6시) → 관저 가족 부엌, 노란 패드의 질문 마흔한 개(4월 3일 토 밤 10시). 이른 봄, 워싱턴 벚꽃이 피기 시작.
 > - 등장인물: Dan, Aisha, June, Gen. (Ret.) Anne McAllister, Secretary Miriam Adler, Ambassador Nora Calder(신규, 국무부 정무차관·정상회의 셰르파), Gwen Tolliver, Ambassador Clare Whitlock, Irina Belova(국무부 통역관), Marty, Ben Whitaker, Sen. Hank Pruitt(전화), Sam(전화), Elena, Rose(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a briefing book", "a sherpa", "deliverables", "bracketed text", "talking points", "a leader profile", "a mock session", "stay seated", "Never ask a question you don't know the answer to.", "a gift for his mother"
+> - 이번 화의 핵심 표현: "a briefing book", "a sherpa", "deliverables", "bracketed text", "talking points", "a bilateral", "proxies", "a leader profile", "stay seated", "Give him a door first.", "Before, not after.", "raised by wolves"
 > - 복선/연결: 12부 18화 질문 41개·루스의 제1규칙 · 12부 18화 매캘리스터 "걸어 나갈 방법"(→5화 퇴장) · 12부 13화 샘의 CISA 인턴(→12화 산불) · 12부 18화 다우드-프루잇 56표 · 전력망 보안법 · 12부 6화 데스피나와 이카리아 · 13부 2화 서울 도착
 
 ---
 
 ## 대본
 
-001. AISHA: Mr. President, it's April first, and we're in the Cabinet Room at nine a.m., but no, nothing on today's schedule is a joke.
-    아이샤: 대통령님, 오늘은 4월 1일이고 오전 아홉 시 캐비닛 룸이지만, 아뇨, 오늘 일정엔 농담이 하나도 없어요.
+001. AISHA: Mr. President, it's nine a.m. on April first, and before anyone asks, nothing on today's schedule is a joke.
+    아이샤: 대통령님, 4월 1일 오전 아홉 시예요. 누가 묻기 전에 말씀드리는데, 오늘 일정엔 농담이 하나도 없어요.
 
-002. JUNE: I wanted to post one joke, but Aisha said no, because a summit is not a prank.
+002. JUNE: I wanted to post just one joke, but Aisha said a summit is not a prank.
     준: 전 농담 하나만 올리고 싶었는데, 아이샤가 정상회의는 장난이 아니라면서 안 된대요.
 
 003. DAN: What was the joke?
@@ -32,11 +32,11 @@
 006. DAN: Okay, I'll trust you on that, but what are those giant things on the table?
     댄: 좋아요, 그건 믿을게요. 그런데 탁자 위에 있는 저 거대한 건 뭐예요?
 
-007. AISHA: That's the briefing book, sir, which comes in three binders with six hundred and twelve pages.
-    아이샤: 브리핑북이에요, 대통령님. 바인더 세 권에 612쪽짜리요.
+007. AISHA: That's the briefing book, sir. It comes in three binders, with six hundred and twelve pages in all.
+    아이샤: 브리핑북이에요, 대통령님. 바인더 세 권에 전부 612쪽이에요.
 
 008. CALDER: Mr. President, I'm Nora Calder, Under Secretary of State, and for this trip I'm your sherpa.
-    콜더: 대통령님, 국무부 차관 노라 콜더입니다. 이번 순방에선 제가 대통령님의 셰르파예요.
+    콜더: 대통령님, 국무부 정무차관 노라 콜더입니다. 이번 순방에선 제가 대통령님의 셰르파예요.
 
 009. BEN: Sherpa? In English, please, Ambassador, because I'm picturing you with a backpack on a mountain.
     벤: 셰르파요? 쉬운 말로 부탁드려요, 대사님. 산에서 배낭 멘 모습이 떠오르거든요.
@@ -98,8 +98,8 @@
 028. DAN: Let's go to page two.
     댄: 2쪽으로 가죠.
 
-029. CALDER: Those are the deliverables, which is what we call the things you'll actually sign. In plain English, they're the things you bring home in your suitcase.
-    콜더: 성과물이에요. 대통령님이 실제로 서명하실 것들을 그렇게 불러요. 쉽게 말하면 여행 가방에 넣어 집에 가져가실 것들이죠.
+029. CALDER: Page two is the deliverables, sir. That's what we call the things you'll actually sign. In plain English, they're what you bring home in your suitcase.
+    콜더: 2쪽은 성과물이에요, 대통령님. 실제로 서명하실 것들을 그렇게 불러요. 쉽게 말하면 여행 가방에 넣어 집에 가져가실 것들이죠.
 
 030. CALDER: There are two of them. The first is free passage through the Strait of Kessa for every commercial ship, and the second is a cyber non-aggression agreement, which means no attacks on each other's power grids, hospitals, or water.
     콜더: 두 가지예요. 첫째는 모든 상선의 케사 해협 자유 통항이고, 둘째는 사이버 불가침 협정이에요. 서로의 전력망, 병원, 수도를 공격하지 않는다는 거죠.
@@ -119,32 +119,32 @@
 035. DAN: So there are three hundred and ninety-four words that we still don't agree on.
     댄: 그러니까 아직 합의 못 한 단어가 394개라는 거네요.
 
-036. CALDER: They're mostly phrases, and some are easy, but some are one word that's actually a war. The hardest one is on page nine, and it says "and its proxies."
+036. CALDER: They're mostly phrases, and some are easy, but some are a single word that's really a war. The hardest one is on page nine, and it says "and its proxies."
     콜더: 대부분 구절이에요. 쉬운 것도 있지만, 단어 하나가 사실상 전쟁인 것도 있어요. 제일 어려운 건 9쪽에 있는데, "그리고 그 대리 세력"이에요.
 
 037. DAN: Proxies are groups that do a government's work, so that the government can say, "Not us."
-    댄: 대리 세력. 정부 일을 대신 해 주는 집단이죠. 그래야 정부가 "우리 아니야"라고 할 수 있으니까.
+    댄: 대리 세력이란 정부 일을 대신 해 주는 집단이죠. 그래야 정부가 "우리 아니야"라고 할 수 있으니까요.
 
 038. CALDER: Like Black Tide, sir. If the text says Valdoria "and its proxies" won't attack us, Draven is admitting he has proxies. He'll never sign that.
     콜더: 블랙 타이드처럼요, 대통령님. 문안에 발도리아 "그리고 그 대리 세력"이 우릴 공격하지 않는다고 쓰면, 드라벤은 대리 세력이 있다고 인정하는 거예요. 절대 서명 안 할 거예요.
 
-039. DAN: Without it, the next Black Tide turns off New York, and he says, "Not me."
+039. DAN: Without it, the next Black Tide turns off the lights in New York, and he says, "Not me."
     댄: 그게 없으면 다음 블랙 타이드가 뉴욕 불을 끄고, 그 사람은 "난 아니오"라고 하겠죠.
 
 040. CALDER: That's why it's on page nine, sir, and it's also why I haven't slept.
     콜더: 그래서 9쪽에 있는 거예요, 대통령님. 그리고 그래서 제가 잠을 못 잤고요.
 
-041. ADLER: Page ten is the list Anne talked about, Mr. President, which covers what we will not discuss.
+041. ADLER: Page ten is the list Anne talked about, Mr. President: the things we will not discuss.
     애들러: 10쪽은 앤이 말한 목록이에요, 대통령님. 우리가 논의하지 않을 것들이요.
 
 042. MCALLISTER: We won't discuss Korean fertilizer, sanctions on the whole country, General Krast, the Sato trial, or anything about his elections. That's five doors, and they're all closed.
-    매캘리스터: 한국 비료, 국가 전체 제재, 크라스트 장군, 사토 재판, 그리고 그의 선거에 관한 건 뭐든 논의 안 해요. 문 다섯 개, 전부 닫혀 있어요.
+    매캘리스터: 한국 비료, 국가 전체 제재, 크라스트 장군, 사토 재판, 그리고 그쪽 선거에 관한 건 뭐든 논의 안 해요. 문 다섯 개, 전부 닫혀 있어요.
 
 043. DAN: His elections? Anne, there was only one candidate on the ballot.
-    댄: 그의 선거요? 앤, 투표용지에 후보가 한 명뿐이었어요.
+    댄: 그 사람 선거요? 앤, 투표용지에 후보가 한 명뿐이었어요.
 
-044. MCALLISTER: Which is exactly why we don't discuss it, sir. Not in this room in Seoul. You can say it on television when you're home.
-    매캘리스터: 그러니까 바로 논의하지 않는 거죠, 대통령님. 서울의 그 방에선 안 돼요. 집에 오셔서 텔레비전에서 말씀하세요.
+044. MCALLISTER: That's exactly why we don't discuss it, sir, not in a room in Seoul. You can say it on television when you're home.
+    매캘리스터: 그러니까 논의 안 하는 거예요, 대통령님. 서울 회담장에선 안 돼요. 돌아오셔서 텔레비전에서 말씀하세요.
 
 045. DAN: Talking points?
     댄: 발언 요지는요?
@@ -170,8 +170,8 @@
 052. DAN: What does a leader profile mean, in plain English?
     댄: 정상 인물 분석이 쉽게 말하면 뭐예요?
 
-053. TOLLIVER: It means how he sleeps, what he eats, who he trusts, and what makes him angry. A psychologist and twenty analysts have learned those things from twelve years of watching him.
-    톨리버: 어떻게 자는지, 뭘 먹는지, 누굴 믿는지, 뭐에 화내는지요. 심리학자 한 명과 분석관 스무 명이 12년 동안 그를 지켜보며 알아낸 것들이에요.
+053. TOLLIVER: It means how he sleeps, what he eats, who he trusts, and what makes him angry. A psychologist and twenty analysts put it together from twelve years of watching him.
+    톨리버: 어떻게 자는지, 뭘 먹는지, 누굴 믿는지, 뭐에 화내는지요. 심리학자 한 명과 분석관 스무 명이 12년 동안 그를 지켜보며 정리한 거예요.
 
 054. DAN: So it's like a witness file that you read before a deposition.
     댄: 그러니까 증언 녹취 전에 읽는 증인 파일 같은 거네요.
@@ -186,10 +186,10 @@
     톨리버: 그리고 아무도 눈치 못 채는 게 하나 더 있어요. 공개 석상에서 시계를 찬 적이 없어요. 12년 동안 한 번도요. 사진 4천 장을 확인했어요.
 
 058. DAN: "You Americans have watches. We have time." He said it on the phone in July.
-    댄: "당신네 미국인들은 시계가 있지. 우리에겐 시간이 있소." 7월 통화에서 그렇게 말했어요.
+    댄: "당신네 미국인들에겐 시계가 있소. 우리에겐 시간이 있지." 7월 통화에서 그렇게 말했어요.
 
 059. TOLLIVER: He doesn't just say it, sir. He dresses for it.
-    톨리버: 말만 하는 게 아닙니다, 대통령님. 그렇게 옷을 입어요.
+    톨리버: 말만 하는 게 아닙니다, 대통령님. 옷차림으로도 보여 주죠.
 
 060. DAN: What makes him angry?
     댄: 뭐 때문에 화가 나요?
@@ -200,8 +200,8 @@
 062. JUNE: All that over one laugh? That's a very expensive laugh for France.
     준: 웃음 한 번 때문에요? 프랑스한텐 엄청 비싼 웃음이네요.
 
-063. TOLLIVER: There's one more, sir. When he's losing an argument, he doesn't get louder, he stands up, and he's walked out of nine meetings that we know of.
-    톨리버: 하나 더 있어요. 논쟁에서 지고 있을 때 그는 목소리를 높이지 않아요. 일어서죠. 저희가 아는 것만 아홉 번 회의장을 나갔어요.
+063. TOLLIVER: There's one more, sir. When he's losing an argument, he doesn't get louder. He just stands up, and he's walked out of nine meetings that we know of.
+    톨리버: 하나 더 있어요. 논쟁에서 밀릴 때 그는 목소리를 높이지 않아요. 그냥 일어서죠. 저희가 아는 것만 아홉 번 회의장을 나갔어요.
 
 064. MCALLISTER: Nine times, sir, and that's exactly why I want us to practice today.
     매캘리스터: 아홉 번이에요, 대통령님. 그래서 오늘 연습하자는 거예요.
@@ -210,10 +210,10 @@
     댄: 뭘 연습해요? 저도 방에서 나가는 거요?
 
 066. MCALLISTER: Staying seated, sir. When he stands, the world watches the man still in his chair.
-    매캘리스터: 앉아 있는 거요, 대통령님. 그 사람이 일어나면, 세상은 아직 의자에 있는 사람을 봐요.
+    매캘리스터: 앉아 있는 거요, 대통령님. 그 사람이 일어나면 세상은 아직 의자에 앉아 있는 사람을 봐요.
 
-067. WHITLOCK: Which is why I'm here, Mr. President, because today I'm President Draven and Irina is my interpreter. Please be rude to me, since it's very good practice.
-    휘틀록: 그래서 제가 여기 있는 거예요, 대통령님. 오늘은 제가 드라벤 대통령이고 이리나가 제 통역이에요. 저한테 무례하게 해 주세요, 아주 좋은 연습이니까요.
+067. WHITLOCK: That's why I'm here, Mr. President. Today I'm President Draven, and Irina is my interpreter. Please be rude to me; it's very good practice.
+    휘틀록: 그래서 제가 여기 있는 거예요, 대통령님. 오늘은 제가 드라벤 대통령이고 이리나가 제 통역이에요. 저한테 무례하게 해 주세요. 아주 좋은 연습이 되거든요.
 
 068. IRINA: Good afternoon, Mr. President. We're using July's rules, which means short sentences, no idioms, and please, no jokes.
     이리나: 안녕하세요, 대통령님. 7월 규칙대로 해요. 짧은 문장, 관용구 금지, 그리고 제발 농담 금지요.
@@ -227,7 +227,7 @@
 071. MARTY: I brought a pastrami sandwich, and Aisha let me in because the sandwich was for her. Then I just followed the sandwich.
     마티: 파스트라미 샌드위치를 가져왔는데, 그게 아이샤 거라서 들여보내 줬지. 그다음엔 그냥 샌드위치를 따라왔고.
 
-072. AISHA: It's true, because I'm weak for pastrami. Sit in the corner, Marty, and you can be the press.
+072. AISHA: It's true. I have a weakness for pastrami. Sit in the corner, Marty, and you can be the press.
     아이샤: 사실이에요. 전 파스트라미에 약하거든요. 구석에 앉아요, 마티. 기자단 역 하세요.
 
 073. MARTY: The press, fine, I'll shout at the wrong time. I've been practicing that for eighty years.
@@ -236,8 +236,8 @@
 074. WHITLOCK: Mister Reardon, you have come a long way. In my country, the guest speaks first.
     휘틀록: 레이든 씨, 먼 길 오셨소. 우리나라에선 손님이 먼저 말하오.
 
-075. DAN: Thank you, Mr. President. I'd like to start with the Strait, where every ship under every flag should pass, with no boarding without warning.
-    댄: 감사합니다, 대통령님. 해협부터 시작하고 싶습니다. 어느 나라 국기를 단 배든 통과할 수 있어야 하고, 경고 없는 승선은 없어야 합니다.
+075. DAN: Thank you, Mr. President. I'd like to start with the Strait. Every ship under every flag should be able to pass, and no ship should be boarded without warning.
+    댄: 감사합니다, 대통령님. 해협부터 시작하고 싶습니다. 어느 나라 국기를 단 배든 통과할 수 있어야 하고, 경고 없이 배에 올라타는 일은 없어야 합니다.
 
 076. WHITLOCK: You speak about ships. I speak about my coast. Your destroyer sat outside my coast for one hundred and fifty-six days. You call that free passage?
     휘틀록: 당신은 배 얘기를 하는군. 난 내 해안 얘기를 하겠소. 당신네 구축함이 156일 동안 우리 해안 밖에 앉아 있었소. 그걸 자유 통항이라 부르오?
@@ -245,8 +245,8 @@
 077. DAN: I call it waiting for twenty-three people you took in the night.
     댄: 저는 그걸 당신이 밤에 데려간 스물세 명을 기다린 거라고 부릅니다.
 
-078. WHITLOCK: You see? Already you are angry, because Americans are always in a hurry to be angry.
-    휘틀록: 보시오? 벌써 화가 났잖소. 미국인들은 늘 화내는 데 서두르지.
+078. WHITLOCK: You see? Already you are angry. Americans are always in a hurry to be angry.
+    휘틀록: 보시오? 벌써 화가 났잖소. 미국인들은 늘 화부터 내려고 서두르지.
 
 079. DAN: I'm not angry, I'm specific, and there's a difference. Ask any jury.
     댄: 화난 거 아닙니다. 구체적인 겁니다. 차이가 있죠. 아무 배심원한테나 물어보세요.
@@ -257,11 +257,11 @@
 081. DAN: So I just told him to ask himself.
     댄: 그러니까 제가 그 사람한테 자기 자신한테 물어보라고 한 거네요.
 
-082. IRINA: Which he might enjoy, sir, or he might not, and that's the problem with idioms: you never know which.
+082. IRINA: He might enjoy that, sir, or he might not. That's the problem with idioms: you never know which.
     이리나: 그걸 좋아할 수도 있고, 아닐 수도 있죠. 그게 관용구의 문제예요. 어느 쪽일지 절대 몰라요.
 
-083. DAN: Okay, let me try another way. Mr. President, your mother sells cheese to sailors near the Strait, so what does she want?
-    댄: 좋아요, 다른 방식으로 해 보죠. 대통령님, 어머님이 해협 근처에서 선원들한테 치즈를 파시는데, 어머님은 뭘 원하십니까?
+083. DAN: Okay, let me try another way. Mr. President, your mother sells cheese to sailors near the Strait. What does she want?
+    댄: 좋아요, 다른 방식으로 해 보죠. 대통령님, 어머님이 해협 근처에서 선원들한테 치즈를 파시죠. 어머님은 뭘 원하십니까?
 
 084. WHITLOCK: You don't speak about my mother.
     휘틀록: 내 어머니 얘기는 하지 마시오.
@@ -281,34 +281,34 @@
 089. MARTY: President Draven! Is the summit over already? Did the American insult your mother?
     마티: 드라벤 대통령님! 벌써 정상회의 끝났습니까? 미국인이 어머님을 모욕했습니까?
 
-090. MCALLISTER: Freeze right there, everyone, because Mr. President, you just stood up out of your chair.
+090. MCALLISTER: Freeze right there, everyone. Mr. President, you just stood up out of your chair.
     매캘리스터: 다들 그대로 멈춰요. 대통령님, 방금 의자에서 일어나셨어요.
 
 091. DAN: I did? I honestly didn't even notice that I'd done it.
     댄: 제가요? 솔직히 일어난 줄도 몰랐어요.
 
-092. MCALLISTER: You stood up half a second after Clare did, sir, like a man in a courtroom when the judge stands. That's the picture he wants: two men standing, and two men equally angry.
-    매캘리스터: 클레어보다 0.5초 늦게 일어나셨어요. 판사가 일어설 때 법정의 사람처럼요. 그게 그가 원하는 그림이에요. 서 있는 두 남자, 똑같이 화난 두 남자.
+092. MCALLISTER: You stood up half a second after Clare did, sir, the way a courtroom rises for the judge. That's the picture he wants: two men on their feet, equally angry.
+    매캘리스터: 클레어보다 0.5초 늦게 일어나셨어요. 판사가 들어오면 법정 전체가 일어서듯이요. 그게 그가 원하는 그림이에요. 둘 다 일어서서 똑같이 화난 두 남자요.
 
 093. DAN: And the picture I want?
     댄: 제가 원하는 그림은요?
 
 094. MCALLISTER: One man walking out. One man still sitting at the table, with his pen, looking like he has all afternoon. Sit down, sir. We'll do it again.
-    매캘리스터: 걸어 나가는 한 남자. 펜을 들고 오후 내내 시간이 있는 것처럼 아직 식탁에 앉아 있는 한 남자. 앉으세요, 대통령님. 다시 할게요.
+    매캘리스터: 걸어 나가는 한 남자. 펜을 들고 오후 내내 시간이 있는 것처럼 아직 테이블에 앉아 있는 한 남자. 앉으세요, 대통령님. 다시 할게요.
 
 095. WHITLOCK: Mr. President. Can I say something as Clare, not as Draven? You made one mistake. You asked about his mother before you'd given him anything.
     휘틀록: 대통령님. 드라벤 말고 클레어로서 한마디 해도 될까요? 실수를 하나 하셨어요. 그 사람한테 아무것도 주기 전에 어머니 얘기를 물으셨죠.
 
 096. DAN: Ruth would say I asked the emotional question too early. You save that for the end, when the jury is already with you.
-    댄: 루스라면 감정적인 질문을 너무 일찍 했다고 했을 거예요. 그건 끝을 위해 아껴 두는 거죠. 배심원이 이미 내 편일 때.
+    댄: 루스라면 감정적인 질문을 너무 일찍 했다고 했을 거예요. 그런 건 끝까지 아껴 두는 거죠. 배심원이 이미 내 편이 됐을 때까지요.
 
 097. WHITLOCK: Exactly. Give him a door first. Then ask about the cheese.
     휘틀록: 바로 그거예요. 먼저 문을 하나 주세요. 그다음에 치즈를 물어보시고요.
 
-098. MARTY: Can I say something as Marty? You looked guilty when you stood up. You never look guilty. That's how I knew it was a good practice.
+098. MARTY: Can I say something as Marty? You looked guilty when you stood up. You never look guilty. That's how I knew it was good practice.
     마티: 나도 마티로서 한마디 해도 돼? 일어날 때 너 죄지은 사람 같았어. 넌 절대 죄지은 얼굴 안 하잖아. 그래서 좋은 연습인 줄 알았지.
 
-099. BEN: Mr. President, it's Friday, six p.m., and Senator Pruitt is on line one while your son is on line two. The Senator called first.
+099. BEN: Mr. President, it's Friday, six p.m. Senator Pruitt is on line one, and your son is on line two. The Senator called first.
     벤: 대통령님, 금요일 오후 여섯 시입니다. 프루잇 상원의원이 1번, 아드님이 2번이에요. 상원의원이 먼저 전화했어요.
 
 100. HANK: Mr. President. I'm calling about two things, and you're going to like one of them.
@@ -326,7 +326,7 @@
 104. HANK: Three more, yeah. And the Grid Security Act cleared committee today, fourteen to eight, with your college kid's sticky note about old passwords right there in Section four.
     행크: 셋 더, 맞아. 그리고 전력망 보안법이 오늘 위원회를 14 대 8로 통과했어. 네 대학생 아들의 오래된 비밀번호 포스트잇이 4조에 그대로 들어갔고.
 
-105. DAN: Don't tell him that. He'll want it in his résumé.
+105. DAN: Don't tell him that. He'll want it on his résumé.
     댄: 걔한테 말하지 마. 이력서에 넣고 싶어 할 거야.
 
 106. HANK: Now the one you won't like. Whatever you sign in Seoul, if it's a treaty, it comes to us, and it needs two-thirds, which is sixty-seven votes. I've read the draft.
@@ -341,8 +341,8 @@
 109. DAN: Before, not after. You stole that line from Rebecca's source, didn't you?
     댄: 나중 말고 먼저. 그거 레베카 취재원한테서 훔친 거지?
 
-110. HANK: I steal from everybody, because I'm from Montana. Go to Seoul and come home with something I can vote for. Line two's your boy, and I can hear him breathing.
-    행크: 난 다 훔쳐, 몬태나 출신이니까. 서울 가서 내가 찬성할 수 있는 걸 갖고 돌아와. 2번은 네 아들이야. 숨소리 들린다.
+110. HANK: I steal from everybody. It's a Montana thing. Go to Seoul and come home with something I can vote for. Line two's your boy, and I can hear him breathing.
+    행크: 난 다 훔쳐. 몬태나식이지. 서울 가서 내가 찬성할 수 있는 걸 갖고 돌아와. 2번은 네 아들이야. 숨소리 들린다.
 
 111. SAM: Dad, hi. I said yes to CISA, and I start June first, so please don't call my boss.
     샘: 아빠, 안녕. CISA 수락했어. 6월 1일에 시작하니까 제발 내 상사한테 전화하지 마.
@@ -350,13 +350,13 @@
 112. DAN: I won't call Priya Raman, I promise. Where are they putting you?
     댄: 프리야 라만한테 전화 안 할게, 약속해. 어디로 보낸대?
 
-113. SAM: Not Washington, but Sacramento, at the western office that handles power lines and wildfires. When it's windy out there, the utilities shut off the power so the lines don't start fires.
-    샘: 워싱턴 말고 새크라멘토야. 송전선이랑 산불 담당하는 서부 사무소. 거기선 바람이 불면 전력 회사들이 전기를 끊어, 송전선이 불을 내지 않게.
+113. SAM: Not Washington. Sacramento, at the western office that handles power lines and wildfires. When it's windy out there, the utilities shut off the power so the lines don't start fires.
+    샘: 워싱턴 말고 새크라멘토야. 송전선이랑 산불 담당하는 서부 사무소. 거기선 바람이 불면 전력 회사들이 전기를 끊어. 송전선 때문에 불이 나지 않게.
 
 114. DAN: And somebody has to make sure nobody can hack the switch.
     댄: 그리고 누군가는 아무도 그 스위치를 해킹 못 하게 해야 하고.
 
-115. SAM: That's me, well, actually that's my boss, and I get coffee. Dad, I wanted to tell you first, before Mom and before Grandma.
+115. SAM: That's me. Well, actually, that's my boss, and I get the coffee. Dad, I wanted to tell you first, before Mom and before Grandma.
     샘: 그게 나야. 음, 사실 그건 내 상사고 난 커피 심부름이야. 아빠, 먼저 말하고 싶었어. 엄마보다, 할머니보다 먼저.
 
 116. DAN: Sam. You're the first person all week who's told me something good before telling anyone else. I'm going to remember that.
@@ -389,7 +389,7 @@
 125. DAN: Saran gave me both: Krast's people, and the generals who are quiet now. Number three is "What did you think when New York went dark?"
     댄: 사란이 둘 다 줬어. 크라스트 쪽 사람들, 그리고 지금 조용한 장군들. 셋째는 "뉴욕이 정전됐을 때 무슨 생각을 했습니까?"
 
-126. ELENA: And that one is different, because you don't know that answer.
+126. ELENA: And that one's different. You don't know that answer.
     엘레나: 그건 다르네. 그 답은 모르잖아.
 
 127. DAN: No, and that's the one that breaks Ruth's rule, but I'm keeping it anyway. Sometimes you ask the question to watch the face, not to hear the answer.
@@ -425,7 +425,7 @@
 137. ROSE: She'll watch, I'll watch, and Gus will watch and say the picture is bad. Kevin is bringing the jar on Sunday, so don't let the Secret Service open it.
     로즈: 걔도 보고, 나도 보고, 거스도 보면서 화면이 안 좋다고 할 거야. 일요일에 케빈이 병 가져갈 거니까 경호원들이 열지 못하게 해.
 
-138. DAN: Ma, they're definitely going to open it, because they X-rayed a pickle in July.
+138. DAN: Ma, they're definitely going to open it. They X-rayed a pickle in July.
     댄: 엄마, 무조건 열 거야. 7월엔 피클도 엑스레이 찍었다고.
 
 139. ROSE: Then tell them a Greek mother will know if they put a finger in it. Eat something, then go to bed, and then go to Korea.
@@ -434,25 +434,25 @@
 140. ELENA: She's right. Every mother in this story is the same mother.
     엘레나: 어머님 말이 맞아. 이 이야기의 엄마들은 다 같은 엄마야.
 
-141. JUNE: Sir? Sorry, I knocked, but nobody heard me. I have news from Jeonju, and you're not going to like it, and also you are.
-    준: 대통령님? 죄송해요, 노크했는데 아무도 못 들으셨어요. 전주에서 소식이 왔는데, 싫어하실 거고, 또 좋아하실 거예요.
+141. JUNE: Sir? Sorry, I knocked, but nobody heard me. I have news from Jeonju. Part of it you're not going to like, and part of it you are.
+    준: 대통령님? 죄송해요, 노크했는데 아무도 못 들으셨어요. 전주에서 소식이 왔는데, 일부는 싫어하실 거고 일부는 좋아하실 거예요.
 
 142. DAN: Both at once, of course. Go ahead, June.
     댄: 둘 다군요, 역시. 말해 봐요, 준.
 
-143. JUNE: The Secret Service told the Korean side no. No trip to Jeonju. Not this time. Two hundred people, one blue gate, a market full of knives.
-    준: 경호국이 한국 측에 안 된다고 했어요. 전주행 없음. 이번엔 안 된대요. 사람 2백 명, 파란 대문 하나, 칼 가득한 시장.
+143. JUNE: The Secret Service told the Korean side there will be no trip to Jeonju this time. Their memo says two hundred people, one blue gate, and a market full of knives.
+    준: 경호국이 한국 측에 이번엔 전주행은 없다고 했어요. 메모엔 사람 2백 명에 파란 대문 하나, 칼 가득한 시장이라고 적혀 있대요.
 
 144. DAN: The market sells kongnamul, June. Not knives.
     댄: 그 시장은 콩나물을 팔아요, 준. 칼 말고.
 
-145. JUNE: They cut the kongnamul with knives, sir, which is what Agent Whitfield wrote. Anyway, my aunt called, and Halmeoni heard, and Halmeoni has made a decision.
-    준: 콩나물을 칼로 자르잖아요, 대통령님. 화이트필드 요원이 그렇게 썼어요. 어쨌든 이모가 전화했는데, 할머니가 들으셨고, 할머니가 결정을 하셨대요.
+145. JUNE: They cut the kongnamul with knives, sir. That's what Agent Whitfield wrote. Anyway, my aunt called, and Halmeoni heard, and Halmeoni has made a decision.
+    준: 콩나물을 칼로 자르잖아요, 대통령님. 휘트필드 요원이 그렇게 썼어요. 어쨌든 이모가 전화했는데, 할머니가 들으셨고, 할머니가 결정을 하셨대요.
 
 146. DAN: What decision?
     댄: 무슨 결정이요?
 
-147. JUNE: I don't know, because my aunt won't tell me. She just said, "Tell the President to eat breakfast on Wednesday, but not too much."
+147. JUNE: I don't know. My aunt won't tell me. She just said, "Tell the President to eat breakfast on Wednesday, but not too much."
     준: 몰라요. 이모가 말을 안 해 줘요. 그냥 "대통령님한테 수요일에 아침 드시라고 해. 너무 많이는 말고"라고만 했어요.
 
 148. ELENA: Not too much. That means somebody is bringing food.
@@ -462,7 +462,7 @@
     댄: 독재자한테 할 질문이 마흔한 개인데, 내가 답 못 하는 건 한국 할머니가 수요일에 뭘 계획하시는지네.
 
 150. DAN: Let me say it plain. I've read six hundred and twelve pages. I've practiced staying in my chair. I have five questions and a jar of honey. Monday, we fly to Seoul.
-    댄: 쉽게 말할게. 612쪽을 읽었어. 의자에 앉아 있는 걸 연습했고. 질문 다섯 개랑 꿀 한 병이 있어. 월요일에 서울로 날아가.
+    댄: 쉽게 말할게요. 612쪽을 읽었어. 의자에 앉아 있는 걸 연습했고. 질문 다섯 개랑 꿀 한 병이 있어. 월요일에 서울로 날아가.
 
 ---
 
