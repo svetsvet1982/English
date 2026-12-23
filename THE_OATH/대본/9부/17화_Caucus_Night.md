@@ -7,7 +7,7 @@
 > - 배경: 디모인 이스트 그랜드 애비뉴 사무소(2036년 2월 4일 월 오전 10시) → 재인즈빌 초등학교 체육관, 선거구 코커스(저녁 7시) → 디모인 호텔 연회장(밤 10시 30분) → 맨체스터행 전세기 안(새벽 1시 30분). 한겨울, 맑고 추운 밤.
 > - 등장인물: Dan, Aisha, June, Marty, Wes Haugland, Dev Kapoor, Lily Tran, Gene Lindgren, Pam Lutz(선거구 의장, 새 단역), Duane Ehlers, Marlene, Edith Ostrander, Carrie Ostrowski, WOMAN IN PIERCE CORNER(새 단역), Sen. Raymond Cole(전화), Gov. Isabel Torres(전화), Elena, Pete Dubois(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "caucus-goers", "first alignment", "viability threshold", "realignment", "state delegate equivalents", "turnout", "a strong second", "beat expectations", "concede", "Let me say it plain."
+> - 이번 화의 핵심 표현: "caucus weather", "first alignment", "viability threshold", "realignment", "state delegate equivalents", "turnout", "a strong second", "beat expectations", "percent reporting", "a target", "Let me say it plain."
 > - 복선/연결: 5화 마시의 코커스 설명·진의 질문 · 7화 진 = 첫 선거구 책임자 · 16화 캐리의 지지 선언 예고 · 14화 '두 번째 선택 31%' · 18화 뉴햄프셔(아서의 결정)
 
 ---
@@ -23,7 +23,7 @@
 003. DEV: You're third in one poll, but a poll is a photograph, and tonight is the movie.
     데브: 여론조사 하나에서 3위예요. 여론조사는 사진이고, 오늘 밤은 영화예요.
 
-004. DEV: All three are inside the margin. Torres moved up after the linemen, because people liked that she didn't take credit, and neither did you, so you split the credit.
+004. DEV: All three are inside the margin. Torres moved up after the linemen. People liked that she didn't take credit, and neither did you, which means you split it.
     데브: 셋 다 오차 범위 안이에요. 토레스는 수리공 일 이후로 올랐어요. 공을 안 가져간 게 좋았던 거죠. 의원님도 안 가져갔고요. 그래서 공을 나눠 가진 거예요.
 
 005. MARTY: Kid, listen to an old man. The Register poll is famous, but it's one poll of six hundred people on the phone, while tonight a hundred and seventy thousand people stand in gyms.
@@ -47,7 +47,7 @@
 011. DAN: What's the weather looking like out there tonight, Wes?
     댄: 오늘 밤 밖에 날씨는 어때, 웨스?
 
-012. WES: It's clear and nine degrees with no wind, which is caucus weather. Iowans don't stay home for nine degrees, they stay home for ice.
+012. WES: It's clear and nine degrees with no wind, which is caucus weather. Iowans don't stay home for nine degrees. They stay home for ice.
     웨스: 맑고 화씨 9도, 바람 없어요. 코커스 날씨죠. 아이오와 사람들은 9도엔 집에 안 있어요. 얼음 올 때 있죠.
 
 013. WES: We have one thousand two hundred and forty precinct captains, when in March we had zero. Gene had one, and now Gene has his grandson and four farmers.
@@ -90,18 +90,18 @@
     듀언: 줄 안 서 있으면요?
 
 026. PAM: Then you're watching on TV, Duane. I'm Pam Lutz, and I'm your precinct chair.
-    팸: 그럼 TV로 보는 거죠, 듀에인. 전 팸 러츠예요. 선거구 의장이고요.
+    팸: 그럼 TV로 보는 거죠, 듀언. 전 팸 러츠예요. 선거구 의장이고요.
 
 027. DUANE: Pam's been precinct chair since 2004. She's the school librarian, so she shushes.
     듀언: 팸은 2004년부터 선거구 의장이에요. 학교 사서라서 쉿 소리를 잘 내요.
 
 028. PAM: Shh, and thank you, Duane. First, I want to say that the senator from New York is standing in the back. He can watch, but he can't talk or caucus, because he's from New York.
-    팸: 쉿, 고마워요, 듀에인. 먼저 말씀드리면, 뉴욕에서 온 상원의원이 뒤에 서 계세요. 보실 순 있지만 말씀도 코커스 참여도 못 하세요. 뉴욕 분이니까요.
+    팸: 쉿, 고마워요, 듀언. 먼저 말씀드리면, 뉴욕에서 온 상원의원이 뒤에 서 계세요. 보실 순 있지만 말씀도 코커스 참여도 못 하세요. 뉴욕 분이니까요.
 
 029. DAN: Understood, ma'am, and I promise I'll be quiet back here.
     댄: 알겠습니다, 부인. 여기 뒤에서 조용히 있겠다고 약속드려요.
 
-030. WES: Senator, she means it, because in 2016 she made a congressman wait in the parking lot.
+030. WES: Senator, she means it. In 2016 she made a congressman wait in the parking lot.
     웨스: 의원님, 진심이에요. 2016년엔 하원의원을 주차장에서 기다리게 했어요.
 
 031. PAM: From what I've heard, that'll be a first. Okay, we have ninety-three people in this gym tonight.
@@ -116,8 +116,8 @@
 034. MARLENE: There's still a casserole, and it's mine, by the door.
     말린: 캐서롤은 아직 있어요. 제 거예요. 문 옆에요.
 
-035. PAM: Thank you, Marlene. Our precinct elects four delegates to the county convention, and here's how it works for the new people, because there are a lot of new people.
-    팸: 고마워요, 말린. 우리 선거구는 카운티 전당대회 대의원 넷을 뽑아요. 새로 오신 분들을 위해 방식을 설명할게요. 새로 오신 분이 많네요.
+035. PAM: Thank you, Marlene. Our precinct elects four delegates to the county convention, and here's how it works for the new people. There are a lot of you tonight.
+    팸: 고마워요, 말린. 우리 선거구는 카운티 전당대회 대의원 넷을 뽑아요. 새로 오신 분들을 위해 방식을 설명할게요. 오늘 새로 오신 분이 많네요.
 
 036. PAM: Step one is first alignment, when you walk to the corner of the candidate you support.
     팸: 1단계는 첫 번째 정렬이에요. 지지하는 후보의 구석으로 걸어가세요.
@@ -140,20 +140,20 @@
 042. DAN: Is he talking to anyone, or trying to?
     댄: 누구랑 얘기하고 있어, 아니면 하려고 해?
 
-043. WES: He's not saying anything, because he's just standing there.
-    웨스: 아무 말도 안 해요. 그냥 서 계세요.
+043. WES: He's not saying a word to anyone. He's just standing there and waiting.
+    웨스: 아무한테도 한마디 안 해요. 그냥 서서 기다리세요.
 
 044. DAN: Who's walking over to him, Wes? Tell me.
     댄: 누가 그쪽으로 가, 웨스? 말해 봐.
 
-045. WES: It's Duane, Marlene and Edith Ostrander on Luis's arm. Luis can't caucus, because he's not a citizen, so he walked her to the corner and then went back to the door.
-    웨스: 듀에인, 말린, 그리고 루이스 팔짱 낀 에디스 오스트랜더요. 루이스는 시민이 아니라 코커스를 못 해요. 그래서 구석까지 모셔다드리고 문 쪽으로 돌아갔어요.
+045. WES: It's Duane, Marlene and Edith Ostrander on Luis's arm. Luis can't caucus, since he's not a citizen. He walked her to the corner and then went back to the door.
+    웨스: 듀언, 말린, 그리고 루이스 팔짱 낀 이디스 오스트랜더요. 루이스는 시민이 아니라 코커스를 못 해요. 그래서 구석까지 모셔다드리고 문 쪽으로 돌아갔어요.
 
-046. DAN: He walked her there and went back. That's section seven.
+046. DAN: He walked her there and went back. That's Section 7.
     댄: 모셔다드리고 돌아갔구나. 그게 7조야.
 
-047. PAM: Okay, stop and stay in your corners, because we count out loud. I'll count, and my husband will check, although he's very slow.
-    팸: 자, 멈추세요. 구석에 그대로 계세요. 소리 내서 셀 거예요. 제가 세고 남편이 확인해요. 아주 느리지만요.
+047. PAM: Okay, stop and stay in your corners. We count out loud here. I'll count, and my husband will check, although he's very slow.
+    팸: 자, 멈추세요. 구석에 그대로 계세요. 여기선 소리 내서 세요. 제가 세고 남편이 확인해요. 아주 느리지만요.
 
 048. PAM: First alignment: Cole thirty-one, Reardon twenty-eight, Torres nineteen, Pierce nine, everyone else four and undecided two, for a total of ninety-three.
     팸: 첫 번째 정렬. 콜 31, 레이든 28, 토레스 19, 피어스 9, 기타 4, 미결정 2. 총 93명.
@@ -161,11 +161,11 @@
 049. DAN: Cole's ahead by three.
     댄: 콜이 3명 앞서네.
 
-050. WES: Three is nothing, so watch the water fountain. Pierce has nine, and nine is the whole night.
+050. WES: Three is nothing. Watch the water fountain. Pierce has nine, and nine is the whole night.
     웨스: 3명은 아무것도 아니에요. 식수대를 보세요. 피어스한테 9명 있어요. 그 9명이 오늘 밤 전부예요.
 
-051. WES: Wait, because this is the part, the viability part. Watch Pam.
-    웨스: 잠깐만요. 이게 그 부분이에요. 기준선 부분. 팸을 보세요.
+051. WES: Wait, here comes the part that matters, the viability part. Watch Pam.
+    웨스: 잠깐만요. 이제 중요한 부분이에요. 기준선 부분. 팸을 보세요.
 
 052. PAM: Now for viability. To be viable, a group needs fifteen percent of the room, and fifteen percent of ninety-three is thirteen point nine five, so we round up to fourteen people.
     팸: 이제 기준선이에요. 기준선을 통과하려면 방 인원의 15%가 필요해요. 93명의 15%는 13.95명이니까 올림해서 14명이에요.
@@ -185,7 +185,7 @@
 057. PAM: Or you can try to bring five more people to your corner to get to fourteen.
     팸: 아니면 다섯 명을 더 데려와서 14명을 채우셔도 돼요.
 
-058. PAM: That's realignment, the part where your neighbors try to talk you into their corner. Be polite, because you have fifteen minutes, starting now.
+058. PAM: That's realignment, the part where your neighbors try to talk you into their corner. Be polite. You have fifteen minutes, starting now.
     팸: 그게 재정렬이에요. 이웃들이 자기 구석으로 오라고 설득하는 시간이죠. 예의 지키세요. 15분, 지금 시작해요.
 
 059. DAN: Wes, what do we do now? Can I do anything?
@@ -209,7 +209,7 @@
 065. GENE: I asked that man in the back a question last March, at the griddle.
     진: 작년 3월에 저 뒤에 있는 남자한테 질문을 하나 했소. 철판 앞에서.
 
-066. WOMAN IN PIERCE CORNER: You mean the question, because everybody in town knows it: "What's it going to cost us?"
+066. WOMAN IN PIERCE CORNER: You mean the question. Everybody in town knows it: "What's it going to cost us?"
     피어스 구석의 여자: 그 질문이요. 마을 사람 다 알아요. "우리한테 뭘 치르게 할 거냐?"
 
 067. GENE: He answered it with two things I don't like, and he told me first. Then he told eighteen hundred people in Cedar Rapids the same two things, and he didn't make it sweeter.
@@ -236,11 +236,11 @@
 074. WOMAN IN PIERCE CORNER: She told me about that, and she laughed for two days. Okay, okay, Mr. Lindgren, I'll walk over, but I'm telling Pierce's people it was the combine.
     피어스 구석의 여자: 엄마가 그 얘기 했어요. 이틀 동안 웃으셨어요. 좋아요, 좋아요, 린드그렌 씨. 건너갈게요. 근데 피어스 쪽 사람들한텐 콤바인 때문이라고 할 거예요.
 
-075. WOMAN IN PIERCE CORNER: My father will never forgive me, because he hates that combine.
+075. WOMAN IN PIERCE CORNER: My father will never forgive me. He hates that combine.
     피어스 구석의 여자: 아빠가 절대 용서 안 할 거예요. 그 콤바인 싫어하거든요.
 
-076. GENE: Tell them whatever you want, because in Iowa, the reason is your business.
-    진: 하고 싶은 대로 말해요. 아이오와에선 이유는 본인 일이니까.
+076. GENE: Tell them whatever you want. In Iowa, the reason is your business.
+    진: 하고 싶은 대로 말해요. 아이오와에선 이유는 본인 일이오.
 
 077. WES: Senator, she's walking, and so are her husband and the two people next to them. That's four from Pierce, and Gene didn't even raise his voice.
     웨스: 의원님, 건너가요. 남편이랑 옆에 두 사람도요. 피어스 쪽에서 넷이에요. 진은 목소리도 안 높였어요.
@@ -254,7 +254,7 @@
 080. MARLENE: It's tater tot, and if you stand by the trophy case, you get the corner piece.
     말린: 테이터 톳이에요. 트로피 진열장 옆에 서면 모서리 조각 드려요.
 
-081. PAM: Marlene, no bribing with casserole, because that's an old rule. Time, fifteen minutes, so stop where you are for the final alignment.
+081. PAM: Marlene, no bribing with casserole. That's an old rule. Time's up, fifteen minutes, so stop where you are for the final alignment.
     팸: 말린, 캐서롤로 매수 금지예요. 오래된 규칙이에요. 시간 됐어요, 15분. 그 자리에 멈추세요. 최종 정렬이에요.
 
 082. PAM: Final count: Reardon thirty-five, Cole thirty-four and Torres twenty-three, which makes ninety-two.
@@ -272,22 +272,22 @@
 086. PAM: Now for the four delegates: Reardon gets two, Cole gets one and Torres gets one. The math is on the board, and my husband checked it twice.
     팸: 대의원 넷이요. 레이든 둘, 콜 하나, 토레스 하나. 계산은 칠판에 있어요. 남편이 두 번 확인했어요.
 
-087. LUIS: She asked me to stay by the door, because she said I'm her witness.
+087. LUIS: She asked me to stay by the door. She says I'm her witness.
     루이스: 문 옆에 있으라고 하셨어요. 제가 증인이래요.
 
-088. EDITH: Who won? I can't hear, so Luis, who won?
+088. EDITH: Who won? I can't hear. Luis, who won?
     이디스: 누가 이겼어? 안 들려. 루이스, 누가 이겼어?
 
 089. GENE: We did, Edith, by one, thanks to the Hartwig girl and her husband.
-    진: 우리가 이겼소, 에디스. 한 명 차이로. 하트윅네 딸이랑 남편 덕분에.
+    진: 우리가 이겼소, 이디스. 한 명 차이로. 하트윅네 딸이랑 남편 덕분에.
 
 090. DAN: Gene, thank you. I can talk now, right, Pam? It's over?
     댄: 진, 고마워요. 이제 말해도 되죠, 팸? 끝났죠?
 
-091. PAM: You can talk now, briefly, because I'm a librarian.
-    팸: 이제 말씀하셔도 돼요. 짧게요. 전 사서니까요.
+091. PAM: You can talk now, briefly. I'm a librarian, and I mean briefly.
+    팸: 이제 말씀하셔도 돼요. 짧게요. 전 사서예요. 진짜 짧게요.
 
-092. GENE: Don't thank me, thank the combine, because it broke down twice for this.
+092. GENE: Don't thank me. Thank the combine, which broke down twice for this.
     진: 나한테 고마워하지 마. 콤바인한테 고마워해. 이걸 위해 두 번 고장 났으니까.
 
 093. DEV: Okay, I'll explain the numbers, because the TV people are already getting it wrong.
@@ -299,7 +299,7 @@
 095. DEV: Iowa doesn't report how many people stood in each corner. It reports state delegate equivalents.
     데브: 아이오와는 각 구석에 몇 명 섰는지를 발표하지 않아요. 주 대의원 환산치를 발표해요.
 
-096. LILY: In English, please, because my mother is watching.
+096. LILY: In English, please. My mother is watching.
     릴리: 쉬운 말로요. 우리 엄마가 보고 있어요.
 
 097. DEV: Every precinct elects delegates, like Janesville's four, and the party turns all of those into one number for the whole state. That number wins Iowa, not the headcount.
@@ -338,14 +338,14 @@
 108. COLE: Dan, congratulations on a strong second, a very strong one. I wanted to call before the cameras did. Experience matters, but tonight, so did your farmers.
     콜: 댄, 축하하네. 강한 2위야. 아주 강해. 카메라보다 먼저 전화하고 싶었어. 경험이 중요하지. 하지만 오늘 밤엔 자네 농부들도 중요했어.
 
-109. DAN: Congratulations, Ray, because you won Iowa, and that's not nothing. Most people never do.
+109. DAN: Congratulations, Ray. You won Iowa, and that's not nothing. Most people never do.
     댄: 축하해요, 레이. 아이오와를 이기셨잖아요. 그건 아무것도 아닌 게 아니에요. 대부분은 못 해 보죠.
 
 110. COLE: In twenty-four years I finally won it, after getting two percent in 2012.
     콜: 24년 만에 드디어 이겼네. 2012년엔 2% 받았는데.
 
-111. DAN: I remember, because you told me.
-    댄: 기억해요. 말씀해 주셨잖아요.
+111. DAN: I remember that. You told me about it in the cloakroom a year ago.
+    댄: 기억해요. 1년 전에 휴게실에서 말씀해 주셨잖아요.
 
 112. COLE: Tonight I got twenty-nine, and I feel like I lost, which is your fault. I'll see you in New Hampshire.
     콜: 오늘 밤 29%를 받았는데 진 기분이야. 자네 탓이지. 뉴햄프셔에서 보세.
@@ -365,16 +365,16 @@
 117. TORRES: She grades on effort and results, so effort got an A and results got a C.
     토레스: 노력이랑 결과로 매기세요. 노력은 A, 결과는 C.
 
-118. TORRES: And I didn't send the linemen for tonight. I'll see you at the hotel bar in Manchester, because Mickey promised to close it for us.
+118. TORRES: And I didn't send the linemen for tonight. I'll see you at the hotel bar in Manchester. Mickey promised to close it for us.
     토레스: 그리고 수리공들은 오늘 밤 때문에 보낸 게 아니에요. 맨체스터 호텔 바에서 봬요. 미키가 우리 위해 문 닫을 때까지 열어 둔대요.
 
-119. CARRIE: Senator, go, because they're waiting in the ballroom, two thousand people.
-    캐리: 의원님, 가세요. 연회장에서 기다리고 있어요. 2천 명이요.
+119. CARRIE: Senator, go. Two thousand people are waiting in the ballroom.
+    캐리: 의원님, 가세요. 연회장에서 2천 명이 기다리고 있어요.
 
 120. DAN: And where's Gene?
     댄: 진은요?
 
-121. CARRIE: Gene's here, because his grandson drove him, but he refused to sit in the front.
+121. CARRIE: Gene's here. His grandson drove him, but he refused to sit in the front.
     캐리: 진도 와 있어요. 손자가 태워 왔어요. 근데 앞자리는 싫대요.
 
 122. DAN: Thank you, Iowa! You came out in nine degrees, a hundred and ninety-one thousand of you, and a lot of you came for the first time.
@@ -398,7 +398,7 @@
 128. GENE: Senator, I'm back here, so don't make me stand. You didn't burn anything tonight.
     진: 의원, 여기 뒤요. 일어나게 하지 마요. 오늘 밤엔 하나도 안 태웠구먼.
 
-129. DAN: Gene, come to New Hampshire, because Arthur Pelletier would like you. You ask the same kind of questions.
+129. DAN: Gene, come to New Hampshire. Arthur Pelletier would like you, since you ask the same kind of questions.
     댄: 진, 뉴햄프셔에 같이 가요. 아서 펠레티어가 좋아할 거예요. 두 분은 같은 종류의 질문을 하시거든요.
 
 130. GENE: I don't leave Iowa in February, because the cold in New Hampshire is wet and ours is honest. Tell Arthur to call me.
@@ -407,8 +407,8 @@
 131. ELENA: You said "next stop," like your father.
     엘레나: "다음 정류장"이라고 했네. 아버님처럼.
 
-132. DAN: I didn't plan it, because it just came out.
-    댄: 계획한 거 아니야. 그냥 나왔어.
+132. DAN: I didn't plan it at all. It just came out of my mouth.
+    댄: 전혀 계획 안 했어. 그냥 입에서 나왔어.
 
 133. ELENA: The best things you say just come out, and that's why you're bad at debates.
     엘레나: 당신이 하는 최고의 말은 그냥 나와. 그래서 토론을 못하는 거야.
@@ -425,19 +425,19 @@
 137. PETE: You went back a third time in December and told Tyler the third thing, but Arthur still hasn't said. Nora says he's "leaning toward thinking about deciding."
     피트: 12월에 세 번째로 가서 타일러한테 세 번째 얘기를 해 주셨죠. 근데 아서는 아직 말 안 했어요. 노라 말로는 "결정하는 걸 생각해 보는 쪽으로 기울고 있다"래요.
 
-138. MARTY: That's progress, because in New Hampshire that's practically a tattoo.
+138. MARTY: That's progress. In New Hampshire, that's practically a tattoo.
     마티: 그거 진전이야. 뉴햄프셔에선 그 정도면 거의 문신이야.
 
 139. PETE: There's one more thing: Cole is going to come at you now, because you're not the man on the edge anymore. You're the man who came in second, which means you're a target.
     피트: 하나 더요. 이제 콜이 의원님을 공격할 거예요. 이제 가장자리 사람이 아니잖아요. 2위 한 사람이에요. 표적이 됐다는 뜻이죠.
 
-140. DAN: Good. Ignored means dead. Attacked means alive. Marty taught me that.
-    댄: 좋아. 무시는 죽음이고, 공격은 살아 있다는 뜻이야. 마티한테 배웠어.
+140. DAN: Good. Ignored means you're dead, and attacked means you're alive. Marty taught me that.
+    댄: 좋아. 무시당하면 죽은 거고, 공격당하면 살아 있는 거야. 마티한테 배웠어.
 
-141. MARTY: I did, because I'm very smart. Go to sleep, since you have eight days and one shoe left.
+141. MARTY: I did, and I'm very smart. Go to sleep. You have eight days and one shoe left.
     마티: 내가 가르쳤지. 난 아주 똑똑하거든. 자. 8일이랑 신발 한 짝 남았어.
 
-142. ELENA: Your mother called at ten, Iowa time, so eleven in Astoria. She waited an extra hour on purpose, because she said you'd be busy.
+142. ELENA: Your mother called at ten Iowa time, which is eleven in Astoria. She waited an extra hour on purpose, because she said you'd be busy.
     엘레나: 어머니가 전화하셨어. 아이오와 시간 열 시, 애스토리아는 열한 시. 당신 바쁠 거라고 일부러 한 시간 더 기다리셨대.
 
 143. DAN: What did she say?
