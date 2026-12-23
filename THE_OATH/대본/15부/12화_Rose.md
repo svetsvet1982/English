@@ -461,8 +461,8 @@
 149. ROSE: I hate it, but it's true anyway, which is the worst kind of sentence. Go eat the lamb.
     로즈: 싫어. 그래도 맞는 말이야. 그게 제일 나쁜 종류의 문장이지. 가서 양고기 먹어.
 
-150. DAN: Let me say it plain. My mother cooked Easter from a chair, beat Kevin at eggs, and told Jeonju she'd be late. Then she told me to eat first and then go, the same words she gave my father every morning for thirty-nine years, and I'll keep hearing them.
-    댄: 쉽게 말할게요. 우리 엄마는 의자에서 부활절 요리를 하고, 달걀 싸움에서 케빈을 이기고, 전주에 늦을 거라고 전했어요. 그리고 저한테 먼저 먹고 가라고 했죠. 39년 동안 매일 아침 아버지한테 하던 말이에요. 전 계속 그 말을 듣게 될 거예요.
+150. DAN: Let me say it plain. My mother cooked Easter from a chair, beat Kevin at eggs, and told Jeonju she'd be late. Then she told me to eat first and then go, which she told my father every morning for thirty-nine years.
+    댄: 쉽게 말할게요. 우리 엄마는 의자에서 부활절 요리를 하고, 달걀 싸움에서 케빈을 이기고, 전주에 늦을 거라고 전했어요. 그리고 저한테 먼저 먹고 가라고 했죠. 39년 동안 매일 아침 아버지한테 하던 말이에요.
 
 ---
 
