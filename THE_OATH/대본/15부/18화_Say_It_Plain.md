@@ -7,20 +7,20 @@
 > - 배경: 뉴욕 유엔 본부, 총회장 뒤 대기실(2042년 9월 23일 화 오전 9시 40분) → 총회장, 일반 토의 연설(오전 10시 25분) → 총회장 밖 복도(오전 10시 50분) → 차량 행렬, 퀸즈보로 다리를 건너(오후 5시 30분) → 애스토리아 Athena Diner 4번 부스(오후 5시 45분) → 디트마스 대로 종점 계단 아래(오후 5시 52분)
 > - 등장인물: Dan, Elena, Zoe, Sam, Kevin, Nicky, Aisha, June, Owen, Ben, Leila, Gen. Anne McAllister, Secretary Miriam Adler, Viktor Saran, President of the General Assembly(신규), Carmen Ortiz, Andrei(난민 소년), Gus, Marty, Frank, Mrs. Kalogeropoulos, Agent Dana Whitfield, Conductor(N선 차장, 신규), Audience
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the General Assembly", "the podium", "the general debate", "take the floor", "I promised everybody.", "Write it down early.", "a motorcade", "pull over", "Come home.", "Last stop. That's where you start.", "We keep going."
+> - 이번 화의 핵심 표현: "the General Assembly", "the podium", "the general debate", "take the floor", "I promised everybody.", "Write it down early.", "a motorcade", "Same coffee. Same complaint.", "Come home.", "Last stop. That's where you start.", "We keep going."
 > - 복선/연결: 1부 1화 "Let me say it plain." · 1부 17화 자격증 액자 · 3부 루스·"Keep going. H." · 9부 '$2.90' · 11부·15부 1화 아버지의 성경 · 12·13화 로즈의 지운 단어 · 13부 3화·15부 12화 할머니와 '같이 혼자' · 16화 하워드 '뒷줄' · 17화 "Everybody."·빈 쪽 · 시리즈 전체의 거스 호칭(Counselor → Congressman → Senator → Mr. President → Danny)
 
 ---
 
 ## 대본
 
-001. WHITFIELD: It's Tuesday, September twenty-third, at nine-forty a.m. at United Nations headquarters in New York. Sir, this is the room behind the hall, and Brazil speaks at ten, so you speak second.
+001. WHITFIELD: It's Tuesday, September twenty-third, at nine-forty a.m. at United Nations headquarters in New York. Sir, this is the room behind the hall. Brazil speaks at ten, and you speak second.
     휘트필드: 9월 23일 화요일 오전 9시 40분, 뉴욕 유엔 본부입니다. 대통령님, 여기는 회의장 뒤편 방입니다. 브라질이 열 시에 연설하고, 대통령님은 두 번째입니다.
 
 002. OWEN: Sir, you have eleven pages and one blank. Do you want to fill the blank now, while we still have forty minutes?
     오언: 대통령님, 열한 쪽에 빈 쪽 하나예요. 아직 40분 있을 때 지금 채우실래요?
 
-003. DAN: No, not yet, Owen, because I'll know when I'm up there.
+003. DAN: No, not yet, Owen. I'll know when I'm up there.
     댄: 아니요, 아직이에요, 오언. 저기 올라가면 알게 될 거예요.
 
 004. OWEN: In six years, sir, I've never sent you up with a blank page.
@@ -32,8 +32,8 @@
 006. OWEN: That's a very calm thing to say to a speechwriter, Aisha.
     오언: 연설문 작가한테 하기엔 아주 침착한 말이네요, 아이샤.
 
-007. AISHA: I'm not calm, because I'm from the Bronx, and we look calm when we're terrified.
-    아이샤: 침착한 거 아니에요. 전 브롱크스 출신이라 겁먹었을 때 침착해 보이는 거예요.
+007. AISHA: I'm not calm, Owen. I'm from the Bronx, and we look calm when we're terrified.
+    아이샤: 침착한 거 아니에요, 오언. 전 브롱크스 출신이라 겁먹었을 때 침착해 보이는 거예요.
 
 008. JUNE: Here's the headline I wrote last night, just in case: "Reardon at the UN: One Word." I'm not telling anyone the word.
     준: 만약을 위해 어젯밤 써 둔 헤드라인이에요. "유엔의 레이든: 한 단어." 그 단어는 아무한테도 안 알려 줄 거예요.
@@ -41,7 +41,7 @@
 009. DAN: You told Gus, June, and Gus tells everybody everything.
     댄: 거스한테는 말했잖아요, 준. 거스는 모두한테 모든 걸 말해요.
 
-010. JUNE: Gus doesn't count, because Gus is family, and he promised not to tell anybody except Marty.
+010. JUNE: Gus doesn't count, since he's family, and he promised not to tell anybody except Marty.
     준: 거스 씨는 안 쳐요. 가족이니까요. 그리고 마티 아저씨 말고는 아무한테도 말 안 하기로 약속했어요.
 
 011. ADLER: Sir, here are a few facts about the room. The podium is green marble, and the speaker has a red light at fifteen minutes, which most leaders ignore.
@@ -50,14 +50,14 @@
 012. ADLER: There are a hundred and ninety-three countries here today. Valdoria's new President is in row twelve, and Saran is next to her, in normal socks, he says.
     애들러: 오늘 193개국이 와 있어요. 발도리아 새 대통령은 열두째 줄에 있고, 사란이 그 옆에 있어요. 본인 말로는 보통 양말을 신었대요.
 
-013. MCALLISTER: And sir, our guest gallery is full, because you invited six people and all of them came.
+013. MCALLISTER: And sir, our guest gallery is full. You invited six people, and all of them came.
     매캘리스터: 그리고 대통령님, 손님 방청석이 꽉 찼습니다. 여섯 명을 초대하셨는데 전원 왔습니다.
 
 014. DAN: Who?
     댄: 누가요?
 
 015. MCALLISTER: Carmen Ortiz is there, and Judge Ward with his mother, and Chuy. There's also Andrei, who's fifteen, and Bernice Bellamy, who asked when it ends.
-    매캘리스터: 카르멘 오르티스, 워드 판사와 어머니, 그리고 추이요. 열다섯 살 안드레이도 있고, 언제 끝나냐고 물으신 버니스 벨라미 여사님도 계십니다.
+    매캘리스터: 카르멘 오르티스, 워드 판사와 어머니, 그리고 추이요. 열다섯 살 안드레이도 있고, 언제 끝나냐고 물으신 버니스 벨러미 여사님도 계십니다.
 
 016. AISHA: Mama has church at seven, so she'd like you under fifteen minutes. Facts first.
     아이샤: 엄마가 일곱 시에 교회 가셔야 해서 15분 안으로 하셨으면 한대요. 사실 먼저요.
@@ -86,19 +86,19 @@
 024. SAM: Dad, can we just do this and get pizza on Ditmars afterward?
     샘: 아빠, 그냥 이거 하고 나서 디트마스에서 피자 먹으면 안 돼?
 
-025. DAN: Sam, we're not going to Ditmars, because it's not on the schedule.
+025. DAN: Sam, we're not going to Ditmars. It's not on the schedule.
     댄: 샘, 디트마스엔 안 가. 일정에 없어.
 
 026. KEVIN: Not everything's on the schedule, Danny, and you're the one who taught me that.
     케빈: 세상일이 다 일정에 있는 건 아니야, 형. 그거 형이 가르쳐 줬잖아.
 
-027. NICKY: Uncle Dan, I'm on traffic duty outside on First Avenue, so I'm the one who stops the cars.
+027. NICKY: Uncle Dan, I'm on traffic duty outside on First Avenue. I'm the one who stops the cars.
     니키: 삼촌, 저 밖에서 퍼스트 애비뉴 교통 정리해요. 차 세우는 게 저예요.
 
 028. PGA: It's ten twenty-four a.m. in the General Assembly Hall. I now invite the President of the United States to take the floor.
     총회 의장: 오전 10시 24분, 총회 회의장입니다. 이제 미합중국 대통령께 발언을 청합니다.
 
-029. JUNE: For the people at home, "take the floor" means it's your turn to speak, so the whole room belongs to you for fifteen minutes.
+029. JUNE: For the people at home, "take the floor" means it's your turn to speak, and the whole room belongs to you for fifteen minutes.
     준: 집에 계신 분들을 위해 말하면, '발언대에 선다'는 건 말할 차례라는 뜻이에요. 15분 동안 회의장 전체가 그 사람 거죠.
 
 030. AUDIENCE: Welcome, Mr. President, the floor is yours this morning.
@@ -149,7 +149,7 @@
 045. DAN: I don't mean just the people who voted for me, but everybody, including the ones who didn't and the ones who can't vote yet.
     댄: 저를 찍은 사람들만 말하는 게 아닙니다. 모두입니다. 찍지 않은 사람도, 아직 투표할 수 없는 사람도요.
 
-046. CHUY: That's me, because I can't vote yet, and not for a long time.
+046. CHUY: That's me, since I can't vote yet, and I won't for a long time.
     추이: 그게 저예요. 아직 투표 못 하거든요. 앞으로도 오랫동안요.
 
 047. DAN: And I've learned that if you promise everybody, you find out very quickly that everybody includes people in other countries, people you'll never meet.
@@ -158,7 +158,7 @@
 048. DAN: I want to tell you about three of them, and then I'll sit down, because my mother is watching from somewhere with a clock.
     댄: 그중 세 사람에 대해 말씀드리고 앉겠습니다. 어머니가 어딘가에서 시계를 들고 보고 계시거든요.
 
-049. AUDIENCE: The red light is watching him too, so he'd better hurry!
+049. AUDIENCE: The red light is watching him too, and he'd better hurry!
     청중: 빨간불도 지켜보고 있으니 서두르셔야겠네!
 
 050. DAN: The first is a scientist in Valdoria. During last year's coup, the soldiers guarding his reactor left at night, but he stayed.
@@ -191,8 +191,8 @@
 059. DAN: Her name is Anja Marek. Forty-seven people died in her city in those first weeks, and she knew eleven of them by name, so I want this room to know hers.
     댄: 그녀의 이름은 안야 마렉입니다. 처음 몇 주 동안 그녀의 도시에서 마흔일곱 명이 죽었고, 그중 열한 명은 그녀가 이름을 아는 사람이었습니다. 이 회의장이 그녀의 이름을 알았으면 합니다.
 
-060. AUDIENCE: Long applause rises from every section of the hall, and it doesn't stop.
-    청중: (회의장 곳곳에서 긴 박수가 일어나 멈추지 않는다)
+060. AUDIENCE: Anja Marek! Thank you, Doctor, thank you!
+    청중: 안야 마렉! 고마워요, 박사님, 고마워요!
 
 061. DAN: So I'm asking every country in this room for one thing. When you see something you don't understand, write it down early and tell the world. And when a country tells the truth first, don't punish it. Help it.
     댄: 그래서 이 회의장의 모든 나라에 한 가지를 부탁드립니다. 이해할 수 없는 걸 보면 일찍 적고 세상에 알리십시오. 그리고 어떤 나라가 먼저 진실을 말하면 벌하지 마십시오. 도우십시오.
@@ -200,7 +200,7 @@
 062. DAN: The third is a boy of fifteen on a fishing boat built for twelve and carrying sixty-one people, and he held on to his backpack.
     댄: 세 번째는 열두 명용 어선에 예순한 명이 탄 배 위의 열다섯 살 소년입니다. 그는 배낭을 꼭 붙들고 있었습니다.
 
-063. DAN: It had his school books in it, because he had an exam in March. A sea captain from Baltimore pulled him onto her deck, and her engineer taught him algebra in the galley, badly.
+063. DAN: It had his school books in it, since he had an exam in March. A sea captain from Baltimore pulled him onto her deck, and her engineer taught him algebra in the galley, badly.
     댄: 그 안엔 학교 책이 들어 있었습니다. 3월에 시험이 있었거든요. 볼티모어 출신 선장이 그를 갑판으로 끌어올렸고, 그 배의 기관사가 조리실에서 대수를 가르쳤습니다. 서툴게요.
 
 064. AUDIENCE: He says badly, and look at Andrei hiding his face over there!
@@ -237,12 +237,12 @@
     댄: 말은 이미 거기 있습니다. 1945년부터 있었습니다. 새 연설은 필요 없습니다. 모든 페이지를 읽고, 거기 담긴 모두에게 한 약속을 지키는 사람들이 필요합니다.
 
 075. DAN: Let me say it plain.
-    댄: 쉽게 말하겠습니다.
+    댄: 쉽게 말할게요.
 
 076. OWEN: This is it, the blank page, right here.
     오언: 바로 여기예요, 그 빈 페이지.
 
-077. AISHA: Owen, just breathe for a second, because he knows.
+077. AISHA: Owen, just breathe for a second. He knows.
     아이샤: 오언, 잠깐 숨 좀 쉬어요. 대통령님은 알아요.
 
 078. DAN: I promised everybody, and so did every person in this hall who ever raised a right hand. My mother crossed out the word so I would say it myself, and now you've heard it. Thank you.
@@ -278,8 +278,8 @@
 088. SARAN: You'll say, "I'm home," because you've been saying "nine miles" all morning, and a diplomat notices a number repeated. Go home, Mr. President.
     사란: "집에 왔다"고 하실 거예요. 오전 내내 "9마일"이라고 하셨거든요. 외교관은 반복되는 숫자를 알아채요. 집에 가세요, 대통령님.
 
-089. CARMEN: Mr. President, I'm not asking for anything. You said "everybody," and Mateo was in that word, because I heard him in it. That's all.
-    카르멘: 대통령님, 아무것도 부탁하지 않아요. "모두"라고 하셨죠. 마테오가 그 단어 안에 있었어요. 그 안에서 그 애를 들었어요. 그게 다예요.
+089. CARMEN: Mr. President, I'm not asking for anything. You said "everybody," and I heard Mateo in that word. That's all.
+    카르멘: 대통령님, 아무것도 부탁하지 않아요. "모두"라고 하셨죠. 그 단어 안에서 마테오를 들었어요. 그게 다예요.
 
 090. DAN: Mrs. Ortiz, he was always in it, from the very first day.
     댄: 오르티스 부인, 그 애는 처음부터 늘 그 안에 있었어요.
@@ -311,7 +311,7 @@
 099. DAN: How near?
     댄: 얼마나 근처예요?
 
-100. WHITFIELD: It's four minutes, sir, if we turn on Thirty-first, because I checked this morning.
+100. WHITFIELD: It's four minutes if we turn on Thirty-first, sir. I checked this morning.
     휘트필드: 31번가로 꺾으면 4분입니다, 대통령님. 오늘 아침에 확인했습니다.
 
 101. MCALLISTER: Hope is not a plan, Agent Whitfield, and you know that.
@@ -323,19 +323,19 @@
 103. WHITFIELD: It's five-thirty p.m. on the Queensboro Bridge, and we're moving, with four minutes, not five.
     휘트필드: 오후 5시 30분, 퀸즈보로 다리입니다. 이동 중입니다. 5분 말고 4분입니다.
 
-104. KEVIN: Danny, it's Kevin, and I'm on Thirty-first Street. The porch light goes on in twenty-two minutes, so do you want me to wait for you?
+104. KEVIN: Danny, it's Kevin, and I'm on Thirty-first Street. The porch light goes on in twenty-two minutes. Do you want me to wait for you?
     케빈: 형, 케빈이야. 31번가에 있어. 현관 불은 22분 뒤에 켜. 형 올 때까지 기다릴까?
 
-105. DAN: No, it should be Pop's time, so turn it on at five fifty-two.
-    댄: 아니, 아빠 시간에 해야지. 5시 52분에 켜.
+105. DAN: No, keep it at Pop's time and turn it on at five fifty-two.
+    댄: 아니, 아빠 시간 지켜. 5시 52분에 켜.
 
-106. NICKY: Uncle Dan, I'm at the corner of Ditmars and Thirty-first on traffic, because I asked for the post. The sergeant said, "Your uncle doesn't need you," and I said, "You don't know my uncle."
+106. NICKY: Uncle Dan, I'm at the corner of Ditmars and Thirty-first on traffic. I asked for the post, and when the sergeant said, "Your uncle doesn't need you," I said, "You don't know my uncle."
     니키: 삼촌, 저 디트마스랑 31번가 모퉁이에서 교통 정리해요. 이 자리 달라고 했거든요. 경사님이 "네 삼촌은 네가 필요 없어"라고 하길래, "제 삼촌을 모르시네요"라고 했어요.
 
-107. GUS: It's five forty-five p.m. at the Athena on Ditmars Boulevard, so everybody in, by Rose's rule. The family gets booth four, Marty gets booth three, and Mrs. Kalogeropoulos gets booth two.
+107. GUS: It's five forty-five p.m. at the Athena on Ditmars Boulevard. Everybody in, by Rose's rule. The family gets booth four, Marty gets booth three, and Mrs. Kalogeropoulos gets booth two.
     거스: 오후 5시 45분, 디트마스 대로 아테나야. 로즈 규칙대로 다들 들어와. 가족은 4번 부스, 마티는 3번, 칼로게로풀로스 부인은 2번.
 
-108. MARTY: I'm eighty-six, and I've been in booth three since noon, watching on Gus's TV. Kid, you didn't explain the word, which is good, because my free advice was taken.
+108. MARTY: I'm eighty-six, and I've been in booth three since noon, watching on Gus's TV. Kid, you didn't explain the word, and that's good. You took my free advice.
     마티: 난 여든여섯이고, 정오부터 3번 부스에서 거스 TV로 봤어. 얘야, 그 단어를 설명 안 했더라. 좋아. 내 무료 조언을 받아들였네.
 
 109. FRANK: I'm seventy-seven and came from Florida again. I've been lied to by better, but not today.
@@ -353,7 +353,7 @@
 113. ZOE: That's the first time anybody's ever answered that question with "yes."
     조이: 그 질문에 누가 '응'이라고 대답한 건 처음이야.
 
-114. GUS: Sit down, because the agent said four minutes, so I'll be fast. The usual?
+114. GUS: Sit down, and I'll be fast, since the agent said four minutes. The usual?
     거스: 앉아. 요원이 4분이라고 했으니 빨리 할게. 늘 먹던 걸로?
 
 115. DAN: Two eggs over easy, rye toast, and coffee I'll complain about.
@@ -368,7 +368,7 @@
 118. GUS: It's been two-ninety since 2035, like the subway and the campaign. Everybody pays two-ninety for your coffee, even you.
     거스: 2035년부터 네 커피는 2달러 90센트야. 지하철이랑 선거 운동처럼. 모두가 네 커피에 2달러 90센트를 내. 너도.
 
-119. DAN: Here, Gus, it's two dollars and ninety cents in exact change, so count it.
+119. DAN: Here, Gus, it's two dollars and ninety cents in exact change. Count it.
     댄: 여기, 거스. 정확히 2달러 90센트야. 세어 봐.
 
 120. GUS: It's the same coffee, Danny, the same since 1971.
@@ -380,7 +380,7 @@
 122. GUS: Same coffee. Same complaint. Your father said it for forty years.
     거스: 같은 커피. 같은 불평. 네 아버지도 40년 동안 그 말 했어.
 
-123. ELENA: Gus, say the rest, because Rose told me you would do it today.
+123. ELENA: Gus, say the rest. Rose told me you'd say it today.
     엘레나: 거스, 나머지도 말해요. 어머님이 오늘 그러실 거라고 하셨어요.
 
 124. GUS: …Danny.
@@ -416,7 +416,7 @@
 134. DAN: Dana, I need the stairs at the last stop, for thirty seconds, and then the car.
     댄: 데이나, 종점 계단에 30초만. 그다음 차로 갈게요.
 
-135. WHITFIELD: Thirty seconds, sir, and I'll go first, so stay close behind me.
+135. WHITFIELD: Thirty seconds, sir. I'll go first, and you stay close behind me.
     휘트필드: 30초입니다, 대통령님. 제가 먼저 가겠습니다. 바짝 따라오십시오.
 
 136. JUNE: It's five fifty-two p.m. at the bottom of the stairs on Ditmars Boulevard, the last stop of the N train.
@@ -462,7 +462,7 @@
     휘트필드: 대통령님, 이동합니다.
 
 150. DAN: Let me say it plain. We keep going.
-    댄: 쉽게 말할게. 우리는 계속 간다.
+    댄: 쉽게 말할게요. 우리는 계속 가요.
 
 ---
 
