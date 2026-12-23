@@ -32,7 +32,7 @@
 006. DAN: I have one page from the yellow pad, with three words on it.
     댄: 노란 패드 한 장 있어요. 세 단어 적혀 있어요.
 
-007. JUNE: Only three words? What are they? Tell me before we go in.
+007. JUNE: Only three words? Tell me what they are before we go in.
     준: 세 단어요? 뭔데요? 들어가기 전에 말해 줘요.
 
 008. DAN: You'll hear them inside, because if I say them out here, I'll use them up.
@@ -44,11 +44,11 @@
 010. JUNE: Russo told the plumber story again and got one laugh, but Leila got a standing ovation in the back.
     준: 루소는 배관공 얘기를 또 해서 한 번 웃겼어요. 레일라는 뒤쪽에서 기립박수 받았고요.
 
-011. YVONNE: You came, and that's good, so use the side door, because the front is for people who already won.
+011. YVONNE: You came, and that's good. Use the side door, since the front is for people who've already won.
     이본: 오셨네요. 좋아요. 옆문으로 들어오세요. 앞문은 이미 이긴 사람들용이에요.
 
-012. DAN: Yvonne, thank you for this, because I know you went out on a limb.
-    댄: 이본, 고마워요. 위험을 무릅쓰신 거 알아요.
+012. DAN: Yvonne, thank you for this. I know you went out on a limb for me.
+    댄: 이본, 고마워요. 절 위해 위험을 무릅쓰신 거 알아요.
 
 013. YVONNE: I didn't go out on a limb; I went out on Darnell, who's here because he wanted to see you.
     이본: 위험을 무릅쓴 게 아니라 대널을 믿은 거예요. 여기 와 있어요. 레이든 씨 보고 싶대서요.
@@ -56,11 +56,11 @@
 014. DARNELL: Mr. Reardon, hey, I'm a member now, part-time with my mom's agency on weekends, and I help Mrs. Feldstein with her groceries.
     대널: 레이든 씨, 안녕하세요. 저 이제 조합원이에요. 주말에 엄마 기관에서 파트타임으로요. 펠드스타인 할머니 장보기 도와드려요.
 
-015. DAN: Darnell, look at you on the dean's list, because your mother told me.
+015. DAN: Darnell, look at you, on the dean's list! Your mother told me.
     댄: 대널, 대단하네. 우등생 명단이라며. 어머니가 말씀하셨어.
 
-016. DARNELL: She tells everybody about it, and she even told the bus driver.
-    대널: 엄마는 다들한테 말해요. 버스 기사한테도 말했어요.
+016. DARNELL: She tells everybody about it. She even told the bus driver.
+    대널: 엄마는 만나는 사람마다 말해요. 버스 기사한테도 말했어요.
 
 017. MRS. FELDSTEIN: He's a good boy who carries my bags and doesn't steal my coupons. Are you the lawyer? You look tired.
     펠드스타인 부인: 착한 애야. 내 가방 들어 주고 쿠폰도 안 훔쳐. 당신이 그 변호사야? 피곤해 보이네.
@@ -68,7 +68,7 @@
 018. DAN: I'm the lawyer, and I am tired, but it's nice to meet you, Mrs. Feldstein.
     댄: 제가 그 변호사예요. 피곤한 것도 맞고요. 반갑습니다, 펠드스타인 할머니.
 
-019. MRS. FELDSTEIN: Yvonne brought me, and I'm ninety-four, so don't disappoint her, because she's the only one who knows where my pills are.
+019. MRS. FELDSTEIN: Yvonne brought me, and I'm ninety-four. Don't disappoint her, since she's the only one who knows where my pills are.
     펠드스타인 부인: 이본이 데려왔어. 난 아흔넷이야. 이본 실망시키지 마. 내 약 어디 있는지 아는 사람이 이본뿐이야.
 
 020. MARISELA: I'm Marisela Ortega, president of Local Five-Forty, and you have ten minutes, not eleven.
@@ -83,28 +83,28 @@
 023. DAN: Then I'll try my best to make Yvonne look smart.
     댄: 그럼 이본이 똑똑해 보이게 최선을 다할게요.
 
-024. MARISELA: Yvonne always looks smart, so make yourself look smart, and go.
-    마리셀라: 이본은 늘 똑똑해 보여요. 본인이 똑똑해 보이게 하세요. 가세요.
+024. MARISELA: Yvonne always looks smart, so worry about making yourself look smart, and go.
+    마리셀라: 이본은 늘 똑똑해 보여요. 본인이 똑똑해 보일 걱정이나 하세요. 가세요.
 
-025. RUSSO: Good luck, Dan, because it's a tough room. I brought doughnuts, and they laughed once.
+025. RUSSO: Good luck, Dan. It's a tough room. I brought doughnuts, and they laughed once.
     루소: 행운을 빌어요, 댄. 반응 냉랭해요. 난 도넛까지 가져왔는데 한 번 웃더라고.
 
-026. DAN: Thanks, Tony, and maybe it was the plumber story.
-    댄: 고마워요, 토니. 배관공 얘기 때문이었나 보죠.
+026. DAN: Thanks, Tony. Maybe it was the plumber story they didn't like.
+    댄: 고마워요, 토니. 배관공 얘기가 별로였나 보죠.
 
-027. RUSSO: The plumber story always works, so they're just tired tonight.
+027. RUSSO: The plumber story always works. They're just tired tonight.
     루소: 배관공 얘기는 항상 먹혀요. 오늘 다들 피곤한 거죠.
 
-028. LEILA: They're not tired, Tony, because they've heard it four times. Dan, they asked me the hardest questions I've had all year, so good luck, and I mean that.
+028. LEILA: They're not tired, Tony. They've just heard it four times. Dan, they asked me the hardest questions I've had all year. Good luck, and I mean that.
     레일라: 피곤한 게 아니에요, 토니. 네 번째 듣는 거라서죠. 댄, 올해 받은 질문 중에 제일 어려운 걸 물어봤어요. 행운을 빌어요. 진심이에요.
 
-029. DAN: Thanks, Leila. What did they ask you, so I can be ready?
+029. DAN: Thanks, Leila. What did they ask you? I'd like to be ready.
     댄: 고마워요, 레일라. 뭘 물어봤어요? 준비하게요.
 
-030. LEILA: They asked, "What will you do for us on day one?" They didn't mean year one, so have an answer.
+030. LEILA: They asked, "What will you do for us on day one?" They didn't mean year one. Have an answer ready.
     레일라: "첫날 우리를 위해 뭘 할 거예요?" 첫해가 아니라 첫날이요. 대답 준비해요.
 
-031. MARISELA: Our last speaker is third in the polls, and he used to work on Park Avenue, but Yvonne says he's okay, so here's Dan Reardon.
+031. MARISELA: Our last speaker is third in the polls and used to work on Park Avenue, but Yvonne says he's okay. Here's Dan Reardon.
     마리셀라: 마지막 연사입니다. 여론조사 3위고, 파크 애비뉴에서 일했던 분이에요. 이본이 괜찮은 사람이래요. 댄 레이든.
 
 032. AUDIENCE: Hm.
@@ -116,7 +116,7 @@
 034. DAN: That's right, I was on Park Avenue, on the forty-seventh floor, and I had a very good chair, which I'll tell you about in a minute.
     댄: 맞아요. 파크 애비뉴 47층이었어요. 아주 좋은 의자가 있었죠. 그 얘긴 조금 이따 할게요.
 
-035. DAN: First, here's what Marty Goldstein wrote me, eight minutes with three jokes, which he says is his best work since 1994.
+035. DAN: First, here's what Marty Goldstein wrote me: eight minutes with three jokes. He says it's his best work since 1994.
     댄: 먼저, 마티 골드스타인이 써 준 거예요. 8분에 농담 세 개. 본인 말로는 1994년 이후 최고작이래요.
 
 036. DAN: I'm going to put it on this chair, and I'm not going to read it. Yvonne told me you can hear a lawyer speech from the parking lot.
@@ -129,7 +129,7 @@
     이본: 제가 그렇게 말한 거 맞아요. 인정해요.
 
 039. DAN: Instead, I have one page with three words, and they're my father's words. He drove a bus in Queens for twenty-six years, he was a union delegate, and he used to say them before anything important.
-    댄: 대신 한 장짜리가 있어요. 세 단어. 제 아버지 말이에요. 퀸즈에서 26년 동안 버스를 모셨고 노조 대의원이었어요. 중요한 일 앞에서 늘 이 말을 하셨죠.
+    댄: 대신 한 장짜리가 있어요. 세 단어. 제 아버지 말이에요. 퀸즈에서 26년 동안 버스를 몰았고 노조 대의원이었어요. 중요한 일 앞에서 늘 이 말을 하셨죠.
 
 040. DAN: Let me say it plain.
     댄: 쉽게 말할게요.
@@ -137,7 +137,7 @@
 041. AUDIENCE: ...
     청중: ……
 
-042. DAN: That's it, those are the words: "Let me say it plain." I know it's actually five, but my father never counted, because he just talked.
+042. DAN: That's it, those are the words: "Let me say it plain." I know it's actually five, but my father never counted. He just talked.
     댄: 그게 다예요. 그 말이요. "Let me say it plain." 사실 다섯 단어인 거 알아요. 아버지는 세지 않으셨어요. 그냥 말하셨죠.
 
 043. AUDIENCE: Ha!
@@ -146,11 +146,11 @@
 044. DAN: So let me say it plain. Somebody sent a mailer to forty thousand houses last week that lists my old clients: a prison company, a landlord fund, and a payday lender.
     댄: 그러니까 쉽게 말할게요. 지난주에 누가 4만 가구에 우편물을 보냈어요. 제 예전 의뢰인 목록이에요. 교도소 회사, 건물주 펀드, 고리대금 업체.
 
-045. DAN: Every name on that list is true, because I worked for them. And I can't tell you what I did for them, or what they told me, not one word, not tonight, and not ever.
+045. DAN: Every name on that list is true. I did work for them. And I can't tell you what I did for them, or what they told me, not one word, not tonight, and not ever.
     댄: 그 목록의 이름은 다 사실이에요. 전 그 회사들 일을 했어요. 그리고 그들을 위해 뭘 했는지, 그들이 뭐라고 했는지는 말 못 해요. 한마디도요. 오늘 밤도, 앞으로도.
 
-046. MEMBER: Why not? What are you hiding, Mr. Park Avenue? Tell us!
-    조합원: 왜 못 해요? 뭘 숨기는 거예요, 파크 애비뉴 양반? 말해 봐요!
+046. MEMBER: Why not? What are you hiding, Mr. Park Avenue?
+    조합원: 왜 못 해요? 뭘 숨기는 거예요, 파크 애비뉴 양반?
 
 047. DAN: That's a good question, and I'll answer it with a question: who in this room has a key to somebody else's apartment?
     댄: 좋은 질문이에요. 질문으로 대답할게요. 이 방에서 남의 집 열쇠를 갖고 있는 분?
@@ -158,13 +158,13 @@
 048. AUDIENCE: ...
     청중: ……
 
-049. DAN: Raise your hand, go ahead, if you have a key to a client's apartment, somebody you take care of.
+049. DAN: Go ahead, raise your hand if you have a key to a client's apartment, somebody you take care of.
     댄: 손 들어 보세요. 어서요. 의뢰인 집, 돌봐 드리는 분 집 열쇠 갖고 계신 분.
 
-050. YVONNE: It's everybody, Mr. Reardon, so look around, because every single hand is up.
+050. YVONNE: It's everybody, Mr. Reardon. Look around; every single hand is up.
     이본: 다예요, 레이든 씨. 둘러보세요. 한 사람도 빠짐없이 손 들었어요.
 
-051. DAN: It's everybody, four hundred hands. You walk into people's homes every morning, and you see their medicine, their bills, their bathroom, and the fight they had with their son on the phone.
+051. DAN: That's everybody, four hundred hands. You walk into people's homes every morning, and you see their medicine, their bills, their bathroom, and the fight they had with their son on the phone.
     댄: 다네요. 손 4백 개. 여러분은 매일 아침 남의 집에 들어가죠. 약도 보고, 고지서도 보고, 욕실도 보고, 아들이랑 전화로 싸우는 것도 보죠.
 
 052. DAN: You know who's lonely, and you know who's sick and hasn't told their family, and you never tell anybody, do you?
@@ -173,7 +173,7 @@
 053. AUDIENCE: No, never!
     청중: 안 해요! 절대!
 
-054. MRS. FELDSTEIN: She never tells, because I've tested her by lying about my age twice.
+054. MRS. FELDSTEIN: She never tells. I tested her twice by lying about my age.
     펠드스타인 부인: 이본은 절대 말 안 해. 내가 시험해 봤어. 나이를 두 번이나 속였거든.
 
 055. AUDIENCE: Ha!
@@ -185,7 +185,7 @@
 057. MEMBER: That's right, he's got that right!
     조합원: 맞아, 그 말이 맞아!
 
-058. DAN: So a reporter asks me about my old clients, and I say "I can't." I'm not hiding, because I'm doing what you do every morning, which is keeping the key.
+058. DAN: So when a reporter asks me about my old clients and I say "I can't," I'm not hiding. I'm doing what you do every morning, which is keeping the key.
     댄: 그러니까 기자가 예전 의뢰인에 대해 묻고 제가 "못 합니다"라고 할 때, 숨는 게 아니에요. 여러분이 매일 아침 하는 걸 하는 거예요. 열쇠를 지키는 거죠.
 
 059. AUDIENCE: Yeah!
@@ -200,7 +200,7 @@
 062. MEMBER: Why'd he thank you? Judges don't thank anybody, not even my cousin.
     조합원: 왜 고맙대요? 판사들은 아무한테도 고맙다고 안 해요. 우리 사촌한테도요.
 
-063. DAN: I can't tell you why. But federal judges don't usually write thank-you notes to the lawyer for the prison company, so you can decide for yourself what that means.
+063. DAN: I can't tell you why. But federal judges don't usually write thank-you notes to the lawyer for the prison company. You can decide for yourself what that means.
     댄: 왜인지는 말 못 해요. 근데 연방 판사가 교도소 회사 변호사한테 감사 쪽지를 쓰는 일은 보통 없어요. 그게 무슨 뜻인지는 여러분이 판단하세요.
 
 064. AUDIENCE: Ohhh.
@@ -221,20 +221,20 @@
 069. MEMBER: What about overtime and twenty-four-hour shifts? Nobody ever talks about those.
     조합원: 초과 근무는요? 24시간 근무는요? 아무도 그 얘긴 안 해요.
 
-070. DAN: Overtime too, because Yvonne worked twelve hours today, and some of you do twenty-four-hour shifts and get paid for thirteen. That's not a shift. That's a trick.
+070. DAN: Overtime too. Yvonne worked twelve hours today, and some of you do twenty-four-hour shifts and get paid for thirteen. That's not a shift; that's a trick.
     댄: 초과 근무도요. 이본 씨는 오늘 열두 시간 일했어요. 여러분 중엔 24시간 근무하고 13시간 치만 받는 분도 있죠. 그건 근무가 아니에요. 속임수예요.
 
 071. AUDIENCE: That's right, twenty-four for thirteen!
     청중: 맞아! 24시간에 13시간 치!
 
-072. DAN: And there's one more thing, which is Yvonne's knees after twenty years of lifting people. She should have a lift machine in every home where she needs one, paid for, so it's not her knees doing the work.
-    댄: 그리고 하나 더요. 이본 씨 무릎이요. 20년 동안 사람을 들어 올렸어요. 필요한 집마다 리프트 기계가 있어야 해요. 비용은 지원받고요. 이본 씨 무릎이 아니라요.
+072. DAN: And there's one more thing: Yvonne's knees, after twenty years of lifting people. She should have a lift machine in every home where she needs one, paid for, so it's not her knees doing the work.
+    댄: 그리고 하나 더요. 이본 씨 무릎이요. 20년 동안 사람을 들어 올렸어요. 필요한 집마다 리프트 기계가 있어야 해요. 비용은 지원받고요. 이본 씨 무릎이 대신 일하지 않게요.
 
 073. YVONNE: Leave my knees out of this, Mr. Reardon, please.
     이본: 제 무릎은 빼 주세요, 레이든 씨.
 
-074. DAN: I can't, because they're the best argument I've got.
-    댄: 못 빼요. 제가 가진 최고의 논거거든요.
+074. DAN: I can't. They're the best argument I've got tonight.
+    댄: 못 빼요. 오늘 밤 제가 가진 최고의 논거거든요.
 
 075. AUDIENCE: Ha!
     청중: 하!
@@ -242,7 +242,7 @@
 076. MARISELA: You have two minutes left, Mr. Reardon, and I'm watching the clock.
     마리셀라: 2분 남았어요, 레이든 씨. 시계 보고 있어요.
 
-077. DAN: Two minutes, so here's the last thing. You heard about my chair on the forty-seventh floor, and it was a very good chair. I'm not going to lie, because I miss it sometimes.
+077. DAN: Two minutes, so here's the last thing. You heard about my chair on the forty-seventh floor, and it was a very good chair. I'm not going to lie: I miss it sometimes.
     댄: 2분이요. 마지막으로요. 47층 제 의자 얘기 들으셨죠. 아주 좋은 의자였어요. 거짓말 안 할게요. 가끔 그리워요.
 
 078. DAN: Now I sit in a spring chair in the Bronx that belonged to Ruth Abernathy, and it hurts. But every day, it reminds me who I work for now.
@@ -266,7 +266,7 @@
 084. MARISELA: Are there any questions? We have time for two, since he gave us twenty seconds.
     마리셀라: 질문 있으세요? 두 개 받을 시간 있어요. 20초를 돌려받았으니까요.
 
-085. MEMBER: Mr. Reardon, Tony takes money from the agency owners, and Leila doesn't, so what about you?
+085. MEMBER: Mr. Reardon, Tony takes money from the agency owners, and Leila doesn't. What about you?
     조합원: 레이든 씨, 토니는 기관 주인들한테서 돈을 받고 레일라는 안 받아요. 당신은요?
 
 086. DAN: I don't take any corporate PAC money, and I sent three checks back two weeks ago. One was from a prison phone company that my friend's mother paid for sixteen years.
@@ -278,7 +278,7 @@
 088. DAN: I'll come every year on this date for ten minutes, and Marisela can time me.
     댄: 매년 이날 와서 10분 할게요. 마리셀라 위원장님이 시간 재시면 되고요.
 
-089. MARISELA: I will, because I have a very good watch. Thank you, Mr. Reardon, and the board will vote now. Everybody else, there's cake in the back, and it's not Tony's doughnuts, but real cake.
+089. MARISELA: I will. I have a very good watch. Thank you, Mr. Reardon, and the board will vote now. Everybody else, there's cake in the back, and it's not Tony's doughnuts, but real cake.
     마리셀라: 잴게요. 아주 좋은 시계 있거든요. 감사합니다, 레이든 씨. 이제 이사회가 투표합니다. 나머지 분들은 뒤에 케이크 있어요. 토니 도넛 말고 진짜 케이크요.
 
 090. JUNE: Dan, I got all of it, the keys, the hands, the judge, and four hundred people yelling it back.
@@ -296,32 +296,32 @@
 094. MARTY: Danny, you put my speech on a chair in front of everybody.
     마티: 대니, 다들 보는 앞에서 내 연설문을 의자에 올려놨더라.
 
-095. DAN: I'm sorry, Marty, I really am.
-    댄: 미안해요, 마티. 진짜로요.
+095. DAN: I'm sorry, Marty. I really am, and I know how hard you worked on it.
+    댄: 미안해요, 마티. 진짜로요. 얼마나 공들였는지 알아요.
 
-096. MARTY: Don't be sorry, because it was a good chair, and that was the best speech I never wrote. The keys, though, where did you get the keys?
+096. MARTY: Don't be sorry. It was a good chair, and that was the best speech I never wrote. But the keys, where did you get the keys?
     마티: 미안해하지 마. 좋은 의자였어. 그리고 내가 안 쓴 연설 중 최고였어. 근데 열쇠. 열쇠는 어디서 생각해 냈어?
 
-097. DAN: I got it from Eli at the forum, when he said, "Say a person, not a rule," so I said four hundred people.
-    댄: 토론회 때 일라이한테서요. "규칙 말고 사람을 말하세요"라고 했거든요. 그래서 4백 명을 말했죠.
+097. DAN: From Eli, after the forum. He said, "Say a person, not a rule," so I said four hundred people.
+    댄: 토론회 끝나고 일라이한테서요. "규칙 말고 사람을 말하세요"라고 했거든요. 그래서 4백 명을 말했죠.
 
-098. AISHA: The forum rule just became the reason you'll win, so I'm writing that down.
-    아이샤: 토론회 규칙이 방금 이길 이유가 됐네요. 적어 둘게요.
+098. AISHA: Eli's advice just became the reason you'll win. I'm writing that down.
+    아이샤: 일라이의 조언이 방금 이길 이유가 됐네요. 적어 둘게요.
 
-099. DAN: We haven't won anything yet, Aisha, so don't write that down.
+099. DAN: We haven't won anything yet, Aisha. Don't write that down.
     댄: 아직 아무것도 안 이겼어요, 아이샤. 적지 마요.
 
 100. AISHA: Not yet, I know, but facts first and feelings after, and the board is still voting.
     아이샤: 아직이죠. 알아요. 사실 먼저, 감정은 나중에. 이사회는 아직 투표 중이에요.
 
-101. LEILA: Dan, that was good, damn it, and that was really good.
+101. LEILA: Dan, that was good. Damn it, that was really good.
     레일라: 댄, 좋았어요. 젠장. 진짜 좋았어요.
 
-102. DAN: Thank you, Leila, but your question was the best part, about day one.
-    댄: 고마워요, 레일라. 근데 레일라 씨 질문이 제일 좋은 부분이었어요. 첫날.
+102. DAN: Thank you, Leila. But your question about day one was the best part.
+    댄: 고마워요, 레일라. 근데 첫날에 대한 레일라 씨 질문이 제일 좋은 부분이었어요.
 
-103. LEILA: I know, because I gave you my best question, and you answered it better, so I'm going home to be angry.
-    레일라: 알아요. 제일 좋은 질문을 줬는데 당신이 더 잘 대답했잖아요. 집에 가서 화낼 거예요.
+103. LEILA: I know. I gave you my best question, and you answered it better than I did. So I'm going home to be angry.
+    레일라: 알아요. 제일 좋은 질문을 줬는데 당신이 나보다 더 잘 대답했잖아요. 집에 가서 화낼 거예요.
 
 104. DAN: Can I say one thing? The wages part of the Medicaid bill was your idea first, on page six of your housing plan.
     댄: 하나만 말해도 돼요? 메디케이드 법안 임금 부분은 원래 레일라 씨 아이디어였어요. 주거 공약 6쪽에 있었죠.
@@ -335,38 +335,38 @@
 107. LEILA: My plan only has eleven pages in it, Dan.
     레일라: 제 공약은 11쪽밖에 안 돼요, 댄.
 
-108. DAN: Then I read all of them twice.
-    댄: 그럼 전부 두 번 읽었죠.
+108. DAN: Then I read all eleven of them twice.
+    댄: 그럼 열한 쪽을 다 두 번 읽었죠.
 
 109. LEILA: Okay, now I'm less angry, a little. Good night, Dan.
     레일라: 좋아요. 이제 덜 화나요. 조금. 잘 자요, 댄.
 
-110. RUSSO: Dan, congratulations, because I think you just took my union. It took twenty years, and you took it in ten minutes.
-    루소: 댄, 축하해요. 방금 내 노조를 가져간 것 같네요. 20년 걸린 걸 10분 만에 가져갔어요.
+110. RUSSO: Dan, congratulations. I think you just took my union. It took me twenty years, and you took it in ten minutes.
+    루소: 댄, 축하해요. 방금 내 노조를 가져간 것 같네요. 난 20년 걸렸는데 10분 만에 가져갔어요.
 
-111. DAN: They haven't voted yet, Tony, so don't give up on your doughnuts.
+111. DAN: They haven't voted yet, Tony. Don't give up on your doughnuts.
     댄: 아직 투표 안 했어요, 토니. 도넛 포기하지 마요.
 
 112. RUSSO: I've been in this business for twenty-six years, and I know what a room sounds like when it's decided. That room decided, so I'm going to go eat a doughnut.
     루소: 이 바닥에 26년 있었어요. 방이 마음을 정했을 때 어떤 소리가 나는지 알아요. 저 방은 정했어요. 가서 도넛이나 먹을래요.
 
-113. MARISELA: Mr. Reardon, come here, because the board voted nine to three, and Local Five-Forty endorses Dan Reardon for Congress.
+113. MARISELA: Mr. Reardon, come here. The board voted nine to three, and Local Five-Forty endorses Dan Reardon for Congress.
     마리셀라: 레이든 씨, 이리 오세요. 이사회가 투표했어요. 9대 3. 540지부는 댄 레이든을 하원 후보로 지지합니다.
 
-114. DAN: Nine to three, and I honestly don't know what to say.
-    댄: 9대 3이라니. 정말 뭐라고 해야 할지 모르겠어요.
+114. DAN: Nine to three? I honestly don't know what to say.
+    댄: 9대 3이라니요. 정말 뭐라고 해야 할지 모르겠어요.
 
 115. MARISELA: Say thank you, and then go knock on doors. We have thirty thousand members, and four thousand of them live in your district, so we're going to send them to your office on Saturday.
     마리셀라: 고맙다고 하세요. 그다음엔 가서 문 두드리세요. 조합원이 3만 명인데 4천 명이 레이든 씨 지역구에 살아요. 토요일에 사무실로 보낼게요.
 
-116. YVONNE: I told you, so was Darnell, until he wasn't.
+116. YVONNE: I told you: so was Darnell, until he wasn't.
     이본: 제가 그랬잖아요. 대널도 그랬어요, 아니게 될 때까지는요.
 
 117. DARNELL: Mom, you're going to say that forever now, aren't you?
     대널: 엄마, 이제 그 말 평생 하겠네?
 
-118. YVONNE: Forever, because it's my new rule.
-    이본: 평생. 내 새 규칙이야.
+118. YVONNE: Forever, baby, since it's my new rule and I like it.
+    이본: 평생. 내 새 규칙이고, 마음에 들거든.
 
 119. JUNE: Dan, I need two minutes over here, away from Marty.
     준: 댄, 2분만요. 이쪽으로요. 마티 없는 데로.
@@ -377,7 +377,7 @@
 121. JUNE: Remember the "Later" folder and the first headline? I said I'd know it when I saw it.
     준: "나중에" 폴더 기억나요? 첫 헤드라인이요. 보면 알 거라고 했잖아요.
 
-122. DAN: You said in a room full of people who don't like me yet, when they start liking me.
+122. DAN: You said it would be in a room full of people who don't like me yet, when they start liking me.
     댄: 아직 날 안 좋아하는 사람들로 꽉 찬 방에서, 그 사람들이 좋아하기 시작할 때라고 했죠.
 
 123. JUNE: Four hundred people came for Tony and Leila, and they yelled your father's words back at you. I saw it, and you earned it.
@@ -401,53 +401,53 @@
 129. MARTY: Write today down too, "Marty was right," and underline it.
     마티: 오늘도 적어. "마티가 맞았다." 밑줄 쳐.
 
-130. AISHA: I'll write "the speech Marty didn't write," because that's more accurate.
+130. AISHA: I'll write "the speech Marty didn't write." That's more accurate.
     아이샤: "마티가 안 쓴 연설"이라고 쓸게요. 그게 더 정확하니까요.
 
-131. ROSE: Danny, it's ten thirty, so sit, because I made avgolemono, and don't argue. You look like you talked for ten minutes and lost five pounds.
+131. ROSE: Danny, it's ten thirty. Sit down. I made avgolemono, and don't argue. You look like you talked for ten minutes and lost five pounds.
     로즈: 대니, 열 시 반이야. 앉아. 아브골레모노 만들었어. 토 달지 마. 10분 말하고 2킬로는 빠진 얼굴이야.
 
 132. DAN: Nine minutes and forty seconds, Ma.
     댄: 9분 40초야, 엄마.
 
-133. ROSE: I saw it, because June sent it to my phone. Mrs. Kalogeropoulos showed me how to make it bigger, so I watched it four times.
+133. ROSE: I saw it. June sent it to my phone, and Mrs. Kalogeropoulos showed me how to make it bigger, so I watched it four times.
     로즈: 봤어. 준이 폰으로 보내 줬어. 칼로게로풀로스 부인이 크게 보는 법 알려 줘서 네 번 봤어.
 
 134. DAN: And?
     댄: 그래서?
 
-135. ROSE: And you put the paper on a chair, the way your father did in 1980. They gave him a paper, and he didn't read it, because he tore it up. You didn't tear it up, which is better manners.
-    로즈: 그리고 종이를 의자에 올려놨지. 네 아버지가 1980년에 그랬어. 누가 종이를 줬는데 안 읽고 찢어 버렸지. 넌 안 찢었어. 그게 더 예의 바른 거야.
+135. ROSE: And you put the paper on a chair, the way your father did in 1980. They handed him a paper to read, and he tore it up instead. You didn't tear it up, which is better manners.
+    로즈: 그리고 종이를 의자에 올려놨지. 네 아버지가 1980년에 그랬어. 누가 읽으라고 종이를 줬는데 찢어 버렸지. 넌 안 찢었어. 그게 더 예의 바른 거야.
 
 136. DAN: It was Marty's speech, Ma, and it wasn't a bribe.
     댄: 그건 마티 연설문이었어, 엄마. 뇌물이 아니라.
 
-137. ROSE: Everything somebody else writes for you is a little bit of a bribe, so eat, because your soup's getting cold.
-    로즈: 남이 대신 써 주는 건 다 조금은 뇌물이야. 먹어. 수프 식는다.
+137. ROSE: Everything somebody else writes for you is a little bit of a bribe. Now eat, before your soup gets cold.
+    로즈: 남이 대신 써 주는 건 다 조금은 뇌물이야. 먹어. 수프 식기 전에.
 
-138. DAN: Ma, when they yelled it back, "Say it plain," I heard Dad, and for a second, I swear I heard him.
+138. DAN: Ma, when they yelled it back, "Say it plain," I heard Dad. For a second, I swear I heard him.
     댄: 엄마, 사람들이 "쉽게 말해" 하고 따라 외칠 때 아빠 목소리가 들렸어. 잠깐이지만 맹세코 들렸어.
 
 139. ROSE: You heard four hundred tired people who wanted someone to talk to them like a person, and that was your father.
     로즈: 누가 자기들한테 사람처럼 말해 주길 바랐던 지친 사람 4백 명 소리를 들은 거야. 그게 네 아버지였어.
 
-140. DAN: That's a lot, Ma.
-    댄: 그거 엄청난 거네, 엄마.
+140. DAN: That's a lot to hear at ten thirty at night, Ma.
+    댄: 밤 열 시 반에 듣기엔 엄청난 얘기네, 엄마.
 
-141. ROSE: It's everything. Now, the phone is ringing, because Stathis has been calling since nine.
+141. ROSE: It's everything. Now get the phone, since Stathis has been calling since nine.
     로즈: 그게 전부야. 이제 전화 받아. 스타티스가 아홉 시부터 전화했어.
 
-142. STATHIS: Danny, I saw the video, because my grandson put it on the big television.
+142. STATHIS: Danny, I saw the video. My grandson put it on the big television.
     스타티스: 대니, 영상 봤다. 손자가 큰 텔레비전에 틀어 줬어.
 
-143. DAN: Mr. Stathis, thank you, but it's late, so shouldn't you be asleep?
+143. DAN: Mr. Stathis, thank you, but it's late. Shouldn't you be asleep?
     댄: 스타티스 씨, 감사해요. 근데 늦었는데 주무셔야 하지 않아요?
 
 144. STATHIS: It's late for you, but for me, it's a good time. Listen, I called our Local, the transit workers, your father's union, Local Eighty-Eight.
     스타티스: 너한텐 늦은 거고 나한텐 좋은 시간이야. 들어 봐. 우리 지부에 전화했어. 교통 노동자들. 네 아버지 노조. 88지부.
 
-145. DAN: Mr. Stathis, you've been retired for twenty years.
-    댄: 스타티스 씨, 은퇴하신 지 20년이잖아요.
+145. DAN: Mr. Stathis, you've been retired for twenty years now.
+    댄: 스타티스 씨, 은퇴하신 지 벌써 20년이잖아요.
 
 146. STATHIS: It's twenty-one, and they still answer when I call. The executive board meets in two weeks to decide on the endorsement. But Tony Russo's father did their legal work for thirty years, so they owe the Russos.
     스타티스: 21년이야. 그래도 내가 전화하면 받아. 집행위원회가 2주 뒤에 지지 후보를 정해. 근데 토니 루소 아버지가 30년 동안 거기 법률 일을 봐 줬거든. 루소 집안에 신세를 졌지.
@@ -455,8 +455,8 @@
 147. ROSE: Vinnie Russo did their legal work? I thought he ran the club.
     로즈: 비니 루소가 거기 법률 일을 했다고? 클럽 운영한 줄 알았는데.
 
-148. STATHIS: Vinnie did everything as a plumber, a night-school lawyer, and a club man. Danny, they owe Tony, but they knew your father, so bring the speech you didn't read.
-    스타티스: 비니는 다 했어. 배관공, 야간 로스쿨 변호사, 클럽맨. 대니, 거긴 토니한테 신세를 졌어. 근데 네 아버지를 알았지. 안 읽은 그 연설문 가져와.
+148. STATHIS: Vinnie did everything. He was a plumber, then a night-school lawyer, and a club man. Danny, they owe Tony, but they knew your father, so bring the speech you didn't read.
+    스타티스: 비니는 다 했어. 배관공이었다가 야간 로스쿨 나와서 변호사 하고, 클럽 일도 했지. 대니, 거긴 토니한테 신세를 졌어. 근데 네 아버지를 알았지. 안 읽은 그 연설문 가져와.
 
 149. DAN: Why should I bring the speech I didn't read?
     댄: 안 읽은 연설문은 왜 가져가요?
@@ -476,11 +476,11 @@
 - **confidentiality** — 비밀유지 / (056)
 - **Medicaid / reimbursement rate** — 메디케이드(저소득층 의료 지원) / 보상 단가 / (066)
 - **the federal share** — 연방 분담금 / (068)
-- **That's not a shift. That's a trick.** — 그건 근무가 아니라 속임수다 / (070)
+- **That's not a shift; that's a trick.** — 그건 근무가 아니라 속임수다 / (070)
 - **give time back** — (발언) 시간을 돌려주다 / (083, 084)
 - **I know what a room sounds like when it's decided.** — 방이 마음을 정했을 때 어떤 소리가 나는지 안다 / (112)
 - **endorse** — 지지 선언하다 / "Local Five-Forty endorses Dan Reardon for Congress." (113)
-- **You're not selling it. You're lending it.** — 파는 게 아니라 빌려주는 것이다 / (126)
+- **You're not selling it; you're lending it.** — 파는 게 아니라 빌려주는 것이다 / (126)
 - **executive board** — 집행위원회 / (146)
 
 ## 다음 화 예고 (낭독하지 않음)
