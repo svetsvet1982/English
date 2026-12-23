@@ -7,7 +7,7 @@
 > - 배경: 디모인 이스트 그랜드 애비뉴 아이오와 선거 사무소(2035년 11월 5일 월 저녁 6시) → 상원 우리 쪽 휴게실(11월 6일 화 오후 3시) → 맨해튼 52번가 사무용 건물 로비, 야간 청소 시간(11월 7일 수 밤 11시) → 같은 로비, 녹화(11월 11일 일 밤 11시) → 디모인 사무소(11월 13일 화 아침). 늦가을.
 > - 등장인물: Dan, Aisha, June, Marty, Wes Haugland, Dev Kapoor, AD VOICE(광고 내레이션), Grant Holloway(광고 속 인터뷰), Sen. Raymond Cole, Wendell Hooks, Carmen Ortiz, Frank, Joanne Kemp(전화), Lily Tran, Rebecca Stone(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "attack ad", "paid for by", "out of context", "disavow", "statute of limitations", "a pass-through", "nobody uses me", "one take", "Mateo Ortiz.", "Let me say it plain."
+> - 이번 화의 핵심 표현: "attack ad", "paid for by", "It's not a lie. It's a cut.", "pull an ad", "disavow", "statute of limitations", "a pass-through", "nobody uses me", "one take", "Mateo Ortiz.", "Let me say it plain."
 > - 복선/연결: 11화 토레스의 경고·레베카의 대본 · 8화 허드슨 메리디언 50만 달러 · 8부 9화 홀러웨이 위증 공소시효 2036년 6월 · 7화 데스티니 "광고 금지" · 13화 샘과 언론 · 10부 6화 콜의 승복 조건
 
 ---
@@ -18,7 +18,7 @@
     웨스: 여섯 시, 8번 채널이에요. 디모인에서 TV 있는 집은 다 이제 그걸 볼 거예요. 여기 난방 들어와요?
 
 002. JUNE: The heat is a field office, so it comes on when it feels like it, and right now it doesn't feel like it.
-    준: 난방은 지역 사무소 같아요. 내킬 때 켜지는데, 지금은 안 내키나 봐요.
+    준: 난방은 지역 사무소예요. 내킬 때 켜지는데, 지금은 안 내키나 봐요.
 
 003. WES: This office used to belong to a tax preparer, so in February it smells like panic. Now it smells like panic and coffee, and the heat's been off since Halloween.
     웨스: 여기 원래 세무사 사무실이었어요. 그래서 2월엔 공황 냄새가 나요. 지금은 공황이랑 커피 냄새가 나고요. 난방은 핼러윈 이후로 꺼져 있어요.
@@ -38,7 +38,7 @@
 008. HOLLOWAY: Dan was our lawyer, and he sat in our meetings. He knew how we ran our facilities, and he knew everything.
     홀러웨이: 댄은 우리 변호사였습니다. 우리 회의에 들어왔고, 우리가 시설을 어떻게 운영하는지 알았습니다. 그는 모든 걸 알았습니다.
 
-009. AD VOICE: Now he wants to be president, so ask yourself: what else does Dan Reardon know that he isn't telling you?
+009. AD VOICE: Now he wants to be president. Ask yourself: what else does Dan Reardon know that he isn't telling you?
     광고 내레이션: 이제 그가 대통령이 되려 합니다. 스스로에게 물어보십시오. 댄 레이든이 여러분에게 말하지 않고 알고 있는 건 또 뭘까요?
 
 010. AD VOICE: Paid for by Experience Matters PAC. Not authorized by any candidate or candidate's committee.
@@ -62,7 +62,7 @@
 016. MARTY: They cut the movie off before the hero shows up.
     마티: 영웅이 나타나기 전에 영화를 잘라 버리는 거야.
 
-017. JUNE: What about the "Paid for by" line at the end? That's the law, right, so they have to say who paid?
+017. JUNE: What about the "Paid for by" line at the end? That's the law, right? They have to say who paid?
     준: 마지막에 "제공" 그 줄은요? 그게 법이죠? 누가 돈 냈는지 밝혀야 하는 거잖아요?
 
 018. AISHA: They have to name the group, but not the people behind the group.
@@ -71,8 +71,8 @@
 019. JUNE: So who's actually behind it, if not the group?
     준: 그럼 단체 말고 실제로 뒤에 있는 건 누군데요?
 
-020. AISHA: It's Experience Matters PAC, and to find out who's behind that, you have to dig.
-    아이샤: 경험이 중요하다 팩이야. 그 뒤에 누가 있는지 알려면 파 봐야 해.
+020. AISHA: Whoever gave money to Experience Matters PAC. To find out who that is, you have to dig through the reports.
+    아이샤: 경험이 중요하다 팩에 돈을 낸 사람들이지. 그게 누군지 알려면 보고서를 파 봐야 해.
 
 021. WES: How many times is it going to run before the caucus?
     웨스: 코커스 전까지 몇 번이나 나가요?
@@ -89,10 +89,10 @@
 025. DAN: Eleven times? And how many times have they seen me?
     댄: 열한 번? 그럼 나는 몇 번이나 봤는데?
 
-026. DEV: In person, most of them have seen you zero times. That's the problem with a TV ad, because it meets people before you do.
+026. DEV: In person, most of them have seen you zero times. That's the problem with a TV ad: it meets people before you do.
     데브: 직접은 대부분 0번이요. 그게 TV 광고의 문제예요. 의원님보다 먼저 사람들을 만나거든요.
 
-027. WES: My phone's going, and it's Gene Lindgren. He never texts, because he hates texting.
+027. WES: My phone's going, and it's Gene Lindgren. He never texts. He hates texting.
     웨스: 전화 울려요. 진 린드그렌이에요. 문자를 절대 안 하는 사람인데. 문자 싫어하거든요.
 
 028. DAN: What does it say? Read me the whole thing.
@@ -101,7 +101,7 @@
 029. WES: "Saw it. I already knew, because you told me at the griddle. Still a captain." He spelled "captain" wrong three times.
     웨스: "봤소. 이미 알고 있었지. 철판 앞에서 말해 줬으니까. 여전히 책임자요." "책임자"를 세 번이나 틀리게 썼어요.
 
-030. MARTY: You see? That's what I mean by retail, because Gene heard it from you first.
+030. MARTY: You see? That's what I mean by retail. Gene heard it from you first.
     마티: 봤지? 그게 내가 말하는 소매야. 진은 너한테서 먼저 들었거든.
 
 031. JUNE: So what does that mean?
@@ -113,11 +113,11 @@
 033. DEV: Gene is one person, but about a hundred and seventy thousand people will caucus on our side, and most of them never stood at your griddle.
     데브: 진은 한 사람이에요. 우리 쪽 코커스에 나올 사람은 17만 명쯤인데, 대부분은 의원님 철판 앞에 서 본 적이 없어요.
 
-034. DAN: Then we answer it, but how do we do that?
-    댄: 그럼 대응해야지. 근데 어떻게 하지?
+034. DAN: Then we answer it. The question is how.
+    댄: 그럼 대응해야지. 문제는 어떻게냐야.
 
 035. JUNE: I have three drafts: one explains the memos, one explains attorney-client privilege and one explains why Holloway is a liar.
-    준: 초안 세 개 있어요. 하나는 메모를 설명하고, 하나는 변호사·의뢰인 비밀 유지 특권을 설명하고, 하나는 할로웨이가 왜 거짓말쟁이인지 설명해요.
+    준: 초안 세 개 있어요. 하나는 메모를 설명하고, 하나는 변호사·의뢰인 비밀 유지 특권을 설명하고, 하나는 홀러웨이가 왜 거짓말쟁이인지 설명해요.
 
 036. MARTY: All three start with "explains," and in politics, if you're explaining, you're losing.
     마티: 셋 다 "설명"으로 시작하네. 정치에선 설명하고 있으면 지고 있는 거야.
@@ -125,8 +125,8 @@
 037. DAN: Then I'll go to Washington tomorrow and ask Ray Cole to take it down.
     댄: 그럼 내일 워싱턴 가서 레이 콜한테 내려 달라고 할게.
 
-038. AISHA: He can't, because legally he can't talk to his own super PAC. You know that, since Ira explained it in June.
-    아이샤: 못 해요. 법적으로 자기 슈퍼팩이랑 얘기 못 하잖아요. 아시잖아요. 6월에 아이라가 설명했어요.
+038. AISHA: He can't. Legally, he can't talk to his own super PAC, and Ira explained that in June.
+    아이샤: 못 해요. 법적으로 자기 슈퍼팩이랑 얘기 못 하잖아요. 6월에 아이라가 설명했어요.
 
 039. DAN: He can't call them, but he can stand up in public and say he doesn't want it. That's legal, and I said I'd do it to Teague.
     댄: 전화는 못 하지. 하지만 공개적으로 일어나서 원하지 않는다고는 말할 수 있어. 그건 합법이야. 나도 티그한테 그러겠다고 했고.
@@ -134,7 +134,7 @@
 040. WENDELL: He's in the back, Senator, with the good coffee. He knew you'd come, so he asked me to pour two.
     웬델: 뒤쪽에 계세요, 의원님. 좋은 커피 드시면서요. 오실 줄 알고 두 잔 따라 달라고 하셨어요.
 
-041. COLE: Dan, sit down. I saw the ad, and before you say anything, you know I can't talk to them, because it's the law.
+041. COLE: Dan, sit down. I saw the ad, and before you say anything, you know I can't talk to them. It's the law.
     콜: 댄, 앉게. 광고 봤어. 자네가 뭐라 하기 전에 말하지만, 난 그쪽이랑 얘기 못 해. 법이니까.
 
 042. DAN: I know the law, Ray, and I'm not asking you to call them.
@@ -150,25 +150,25 @@
     콜: 뭐라고?
 
 046. DAN: Say that you don't want Mateo Ortiz's name in an ad, and that Grant Holloway doesn't speak for you. That's all I'm asking.
-    댄: 마테오 오르티스 이름이 광고에 나오는 걸 원하지 않는다고요. 그랜트 할로웨이가 당신을 대변하지 않는다고요. 그게 다예요.
+    댄: 마테오 오르티스 이름이 광고에 나오는 걸 원하지 않는다고요. 그랜트 홀러웨이가 레이를 대변하지 않는다고요. 그게 다예요.
 
 047. COLE: Everything in that ad is true. You were Castellan's lawyer, and you can't deny it.
     콜: 그 광고 내용은 다 사실이야. 자넨 캐슬런 변호사였어. 부인할 수 없지.
 
-048. DAN: I don't deny it, because I said it under the Hell Gate Bridge, in Detroit and in every room in Iowa. They cut the part where I quit.
-    댄: 부인 안 해요. 헬게이트 다리 밑에서도, 디트로이트에서도, 아이오와의 모든 방에서도 말했어요. 그쪽이 제가 그만둔 부분을 잘라 냈죠.
+048. DAN: I don't deny it. I said it under the Hell Gate Bridge, in Detroit and in every room in Iowa. They cut the part where I quit.
+    댄: 부인 안 해요. 헬 게이트 다리 밑에서도, 디트로이트에서도, 아이오와의 모든 방에서도 말했어요. 그쪽이 제가 그만둔 부분을 잘라 냈죠.
 
 049. COLE: Every ad cuts something. In twenty-four years, Dan, I've been cut a hundred times, and you'll survive.
     콜: 광고는 다 뭔가를 잘라. 24년이야, 댄. 난 백 번은 잘렸어. 자네도 살아남을 거야.
 
 050. DAN: Do you know who Grant Holloway is? He testified to the House under oath in 2031, and the Justice Department is still looking at whether he lied.
-    댄: 그랜트 할로웨이가 누군지 알아요? 2031년에 하원에서 선서하고 증언했어요. 법무부는 아직도 그가 거짓말했는지 조사 중이에요.
+    댄: 그랜트 홀러웨이가 누군지 알아요? 2031년에 하원에서 선서하고 증언했어요. 법무부는 아직도 그가 거짓말했는지 조사 중이에요.
 
 051. COLE: I didn't hire him.
     콜: 난 그 사람을 고용 안 했어.
 
-052. DAN: No, but it's your name on the PAC, "Experience Matters," and those are your words.
-    댄: 그렇죠. 하지만 그 팩에 당신 이름이 있잖아요. "경험이 중요하다." 당신 말이에요.
+052. DAN: No, but those are your words on the PAC, "Experience Matters."
+    댄: 그렇죠. 하지만 그 팩에 붙은 게 레이 말이잖아요. "경험이 중요하다."
 
 053. COLE: My words are everywhere.
     콜: 내 말은 어디에나 있지.
@@ -179,8 +179,8 @@
 055. COLE: I don't know who Hudson Meridian is.
     콜: 허드슨 메리디언이 누군지 몰라.
 
-056. DAN: I believe you, and that's the point: you don't know who's paying for your words. Ask Wendell about the coffee, because you get it poured, but you never see the pot.
-    댄: 믿어요. 그게 요점이에요. 당신 말에 누가 돈을 대는지 모른다는 거. 웬들한테 커피 얘기 물어보세요. 따라 주는 건 받지만 주전자는 못 보잖아요.
+056. DAN: I believe you, and that's the point: you don't know who's paying for your words. It's like Wendell's coffee. You get it poured, but you never see the pot.
+    댄: 믿어요. 그게 요점이에요. 레이 말에 누가 돈을 대는지 모른다는 거. 웬델 커피랑 같아요. 따라 주는 건 받지만 주전자는 못 보잖아요.
 
 057. WENDELL: I'm just pouring, Senators, and I didn't hear anything.
     웬델: 전 따르기만 해요, 의원님들. 아무것도 못 들었어요.
@@ -194,8 +194,8 @@
 060. COLE: Experience matters, Dan, and part of experience is knowing when to stay quiet.
     콜: 경험이 중요해, 댄. 언제 입 다물지 아는 것도 경험이야.
 
-061. DAN: Ray, in 2026 your super PAC's donors were my firm's clients, so I know how those rooms work. Somebody in that room picked Mateo's name because it would hurt.
-    댄: 레이, 2026년에 당신 슈퍼팩 후원자들은 우리 로펌 의뢰인이었어요. 그런 방이 어떻게 돌아가는지 알아요. 그 방의 누군가가 아플 거라는 걸 알고 마테오 이름을 골랐어요.
+061. DAN: Ray, in 2026 the people behind your super PAC were my firm's clients, so I know how those rooms work. Somebody in that room picked Mateo's name because it would hurt.
+    댄: 레이, 2026년에 그 슈퍼팩 뒤에 있는 사람들은 우리 로펌 의뢰인이었어요. 그런 방이 어떻게 돌아가는지 알아요. 그 방의 누군가가 아플 거라는 걸 알고 마테오 이름을 골랐어요.
 
 062. DAN: Then I'll say it for both of us. Thank you for the coffee, Ray.
     댄: 그럼 제가 둘 몫으로 말할게요. 커피 고마워요, 레이.
@@ -203,10 +203,10 @@
 063. CARMEN: Senator, you came to my building at eleven at night in a suit, so the security man thinks you're a lawyer.
     카르멘: 의원님, 밤 열한 시에 양복 입고 우리 건물에 오셨네요. 경비원이 변호사인 줄 알아요.
 
-064. DAN: I used to be one. Carmen, I'm so sorry, because I didn't know they would use his name.
+064. DAN: I used to be one. Carmen, I'm so sorry. I didn't know they would use his name.
     댄: 예전엔 그랬죠. 카르멘, 정말 미안해요. 그들이 그 애 이름을 쓸 줄 몰랐어요.
 
-065. CARMEN: I saw it, because my niece in Ohio sent it to me, then my cousin in Texas, then a woman from church. Everybody sends me my son's name.
+065. CARMEN: I saw it. My niece in Ohio sent it to me, then my cousin in Texas, then a woman from church. Everybody sends me my son's name.
     카르멘: 봤어요. 오하이오 조카가 보내 줬고, 그다음 텍사스 사촌, 그다음 성당 여자분이요. 다들 저한테 제 아들 이름을 보내요.
 
 066. FRANK: Mrs. Ortiz, I brought coffee from the cart on Fifty-second, and it's bad.
@@ -224,7 +224,7 @@
 070. FRANK: That's her, and she's looking at who paid for that ad and the money behind the PAC.
     프랭크: 그 사람이요. 그 광고를 누가 돈 냈는지, 팩 뒤의 돈을 보고 있어요.
 
-071. KEMP: Detective, put me on speaker. Mrs. Ortiz, I'm Joanne Kemp, and I'm sorry about your son. I'll be quick, because you're working.
+071. KEMP: Detective, put me on speaker. Mrs. Ortiz, I'm Joanne Kemp, and I'm sorry about your son. I'll be quick, since you're working.
     켐프: 형사님, 스피커로 돌려 주세요. 오르티스 부인, 조앤 켐프예요. 아드님 일 정말 안타까워요. 일하고 계시니 빨리 말할게요.
 
 072. CARMEN: I'm on break, and I have fourteen minutes.
@@ -240,7 +240,7 @@
     켐프: 같은 LLC, 같은 층이에요. 더 말할 순 없어요. 다만 그 건물이 두 번째 실수를 하길 4년 동안 기다려 왔다는 건 말할 수 있죠.
 
 076. CARMEN: And what about Holloway, the man in the ad? He lied in 2031.
-    카르멘: 그럼 할로웨이는요? 광고에 나온 남자요. 2031년에 거짓말했잖아요.
+    카르멘: 그럼 홀러웨이는요? 광고에 나온 남자요. 2031년에 거짓말했잖아요.
 
 077. FRANK: He did.
     프랭크: 그랬죠.
@@ -282,7 +282,7 @@
     카르멘: 왜요?
 
 090. DAN: Nobody's putting you in an ad, not after what they did to Mateo's name.
-    댄: 아무도 당신을 광고에 넣지 않아요. 그들이 마테오 이름으로 그런 짓을 한 뒤에는요.
+    댄: 아무도 카르멘을 광고에 넣지 않아요. 그들이 마테오 이름으로 그런 짓을 한 뒤에는요.
 
 091. CARMEN: Senator, you don't decide that. Nobody uses me, not them and not you. I decide.
     카르멘: 의원님, 그건 의원님이 정하는 게 아니에요. 아무도 날 이용 못 해요. 그들도, 의원님도. 내가 정해요.
@@ -296,7 +296,7 @@
 094. DAN: I know, and I think about that day every week.
     댄: 알아요. 매주 그날을 생각해요.
 
-095. CARMEN: Then you found the papers, and because you found them, I know how my son died. Because of you there's a nurse at Ridgefield every night now, and I checked by calling.
+095. CARMEN: Then you found the papers, and since you found them, I know how my son died. Because of you there's a nurse at Ridgefield every night now, and I checked by calling.
     카르멘: 그러다 서류를 찾아냈죠. 그 덕에 제 아들이 어떻게 죽었는지 알아요. 의원님 덕에 이제 리지필드엔 매일 밤 간호사가 있어요. 전화해서 확인했어요.
 
 096. FRANK: She calls every week, so the night nurse at Ridgefield knows her voice. The nurse's name is Precious.
@@ -329,7 +329,7 @@
 105. DAN: Okay, Sunday it is.
     댄: 알겠어요, 일요일에요.
 
-106. LILY: I have one camera, which is just my phone on a stand, and no lights, because she said no lights.
+106. LILY: I have one camera, which is just my phone on a stand, and no lights. She said no lights.
     릴리: 카메라는 하나예요. 거치대에 놓은 제 폰이요. 조명은 없어요. 조명은 안 된다고 하셨어요.
 
 107. JUNE: Mrs. Ortiz, whenever you're ready, take your time, and if you want to do it again, we can.
@@ -345,13 +345,13 @@
     카르멘: 댄 레이든이 캐슬런의 변호사였다는 광고가 있어요. 사실이에요. 광고가 말하지 않는 건 이거예요. 그는 그들이 숨긴 서류를 찾아냈고, 거짓말을 거부했고, 그만뒀어요. 그래서 제가 아들이 어떻게 죽었는지 알아요.
 
 111. CARMEN: The man in that ad is Grant Holloway, who ran Castellan. In 2031 I sat behind him while he told Congress things that weren't true, and he doesn't get to say my son's name.
-    카르멘: 그 광고에 나온 남자는 캐슬런을 운영한 그랜트 할로웨이예요. 2031년에 그 사람이 의회에서 사실이 아닌 말을 할 때 제가 뒤에 앉아 있었어요. 그 사람은 제 아들 이름을 말할 자격이 없어요.
+    카르멘: 그 광고에 나온 남자는 캐슬런을 운영한 그랜트 홀러웨이예요. 2031년에 그 사람이 의회에서 사실이 아닌 말을 할 때 제가 뒤에 앉아 있었어요. 그 사람은 제 아들 이름을 말할 자격이 없어요.
 
 112. CARMEN: I'm not telling you who to vote for. I'm telling you who to believe: Mateo Ortiz.
     카르멘: 누굴 찍으라는 게 아니에요. 누굴 믿으라는 거예요. 마테오 오르티스를요.
 
-113. LILY: That was fifty-eight seconds, and that's it. I'm not touching it, with no edits.
-    릴리: 58초예요. 그게 다예요. 손 안 댈게요. 편집 없이요.
+113. LILY: That was fifty-eight seconds, and that's it. I'm not touching it, and there won't be any edits.
+    릴리: 58초예요. 그게 다예요. 손 안 댈게요. 편집도 없어요.
 
 114. JUNE: Mrs. Ortiz, do you want us to add anything, like a title or words at the bottom?
     준: 오르티스 부인, 뭐 덧붙일까요? 제목이나 아래 자막 같은 거요?
@@ -368,13 +368,13 @@
 118. AISHA: It'll be on Iowa TV too, as our first TV ad, small and only for one week.
     아이샤: 아이오와 TV에도 나가요. 우리 첫 TV 광고예요. 작게, 일주일만요.
 
-119. CARMEN: Good, then the paper is honest. Now I have to finish the fourth floor, because the lawyers on four make a big mess.
+119. CARMEN: Good, then the paper is honest. Now I have to finish the fourth floor. The lawyers on four make a big mess.
     카르멘: 좋아요, 그럼 서류는 정직하네요. 이제 4층 마저 해야 해요. 4층 변호사들이 엄청 어지르거든요.
 
 120. DAN: Carmen, thank you.
     댄: 카르멘, 고마워요.
 
-121. CARMEN: Don't thank me, because it's not for you. It's for Mateo, and for Precious at Ridgefield, who answers the phone.
+121. CARMEN: Don't thank me. It's not for you. It's for Mateo, and for Precious at Ridgefield, who answers the phone.
     카르멘: 고마워하지 마세요. 의원님을 위한 게 아니에요. 마테오를 위한 거예요. 그리고 전화를 받아 주는 리지필드의 프레셔스를 위한 거고요.
 
 122. DEV: Bad news first: the Cole ad still has four million dollars behind it and ours has three hundred thousand, so money still talks.
@@ -402,24 +402,24 @@
     댄: 읽어 줘요.
 
 130. REBECCA: "Senator Cole did not approve and has never seen the advertisement in question. Mr. Holloway does not speak for this campaign."
-    레베카: "콜 의원은 문제의 광고를 승인하지 않았으며 본 적도 없습니다. 할로웨이 씨는 본 캠프를 대변하지 않습니다."
+    레베카: "콜 의원은 문제의 광고를 승인하지 않았으며 본 적도 없습니다. 홀러웨이 씨는 본 캠프를 대변하지 않습니다."
 
-131. MARTY: He disavowed Holloway, not the ad, but Holloway. That's the most a frontrunner will ever give you, so take it.
-    마티: 할로웨이를 부인했어. 광고가 아니라 할로웨이를. 선두 주자가 줄 수 있는 최대치야. 받아.
+131. MARTY: He disavowed Holloway, not the ad, but Holloway. That's the most a frontrunner will ever give you. Take it.
+    마티: 홀러웨이를 부인했어. 광고가 아니라 홀러웨이를. 선두 주자가 줄 수 있는 최대치야. 받아.
 
 132. REBECCA: And there's one more thing: the PAC is pulling the Holloway version.
-    레베카: 그리고 하나 더요. 팩이 할로웨이 버전을 내린대요.
+    레베카: 그리고 하나 더요. 팩이 홀러웨이 버전을 내린대요.
 
 133. DAN: They're pulling it?
     댄: 내린다고요?
 
 134. REBECCA: They're replacing it with a new one, with no Mateo and no Holloway, just your old letterhead.
-    레베카: 새 걸로 바꾼대요. 마테오도 할로웨이도 없이 의원님 옛 레터헤드만요.
+    레베카: 새 걸로 바꾼대요. 마테오도 홀러웨이도 없이 의원님 옛 레터헤드만요.
 
-135. DAN: Just the letterhead? Good, because I'm not afraid of the letterhead. I wrote my resignation on it.
+135. DAN: Just the letterhead? Good. I'm not afraid of the letterhead, because I wrote my resignation on it.
     댄: 레터헤드만? 좋아요. 레터헤드는 안 무서워요. 그 위에 사직서를 썼거든요.
 
-136. JUNE: Okay, so here's the headline, and there's only one, because every station used it: "Mateo Ortiz."
+136. JUNE: Okay, so here's the headline, and there's only one. Every station used it: "Mateo Ortiz."
     준: 자, 헤드라인이에요. 하나밖에 없어요. 모든 방송사가 썼어요. "마테오 오르티스."
 
 137. AISHA: It's two words again, like the signing, because she always uses two words.
@@ -431,7 +431,7 @@
 139. WES: Senator, Gene called out loud on the phone. He says four more farmers want to be captains, because the ad made them mad at Cole.
     웨스: 의원님, 진이 전화로 직접 말했어요. 농부 네 명이 더 책임자를 하고 싶대요. 광고 때문에 콜한테 화가 났대요.
 
-140. MARTY: That's what happens when you hit a man with a chair in Iowa, because the neighbors pick him up.
+140. MARTY: That's what happens when you hit a man with a chair in Iowa. The neighbors pick him up.
     마티: 아이오와에서 사람을 의자로 치면 그렇게 돼. 이웃들이 일으켜 세워 주거든.
 
 141. MARTY: In 1988 we'd have answered that ad with a louder ad, with two million dollars, angry music and a man with a deep voice. You answered it with a woman and a mop, so I'm retiring.
@@ -449,8 +449,8 @@
 145. DAN: Pictures of what?
     댄: 무슨 사진?
 
-146. JUNE: They're pictures of Sam at a party at Cornell last weekend. They found him, because somebody in Ithaca sold them.
-    준: 샘 사진이에요. 지난 주말 코넬 파티에서요. 샘을 찾아냈어요. 이타카의 누군가가 팔았대요.
+146. JUNE: They're pictures of Sam at a party at Cornell last weekend. Somebody in Ithaca sold them.
+    준: 샘 사진이에요. 지난 주말 코넬 파티에서요. 이타카의 누군가가 팔았대요.
 
 147. DAN: Where's Sam right now, and does anyone know he's okay?
     댄: 샘은 지금 어디 있어? 괜찮은지 아는 사람 있어?
@@ -458,11 +458,11 @@
 148. JUNE: He's in his dorm, and he doesn't know yet, because I didn't want to be the one to tell him.
     준: 기숙사에요. 아직 몰라요. 제가 말하는 사람이 되고 싶지 않았어요.
 
-149. AISHA: Facts first: Sam is eighteen and he's not a public figure, but a website can still print it, because that's legal. Whether it's decent is a different question.
-    아이샤: 사실 먼저요. 샘은 열여덟이고 공인이 아니에요. 그래도 웹사이트는 그걸 실을 수 있어요. 합법이니까요. 그게 품위 있는 일인지는 다른 문제고요.
+149. AISHA: Facts first: Sam is eighteen and he's not a public figure, but a website can still legally print it. Whether it's decent is a different question.
+    아이샤: 사실 먼저요. 샘은 열여덟이고 공인이 아니에요. 그래도 웹사이트가 그걸 싣는 건 합법이에요. 그게 품위 있는 일인지는 다른 문제고요.
 
 150. DAN: Let me say it plain. This week a man who lied to Congress used Mateo's name, and his mother took it back with fifty-eight seconds and a mop. And this morning, they found my son.
-    댄: 쉽게 말할게. 이번 주에 의회에서 거짓말한 남자가 마테오 이름을 썼고, 그 어머니가 58초와 대걸레로 그걸 되찾았어. 그리고 오늘 아침, 그들이 내 아들을 찾아냈어.
+    댄: 쉽게 말할게요. 이번 주에 의회에서 거짓말한 남자가 마테오 이름을 썼고, 그 어머니가 58초와 대걸레로 그걸 되찾았어요. 그리고 오늘 아침, 그들이 제 아들을 찾아냈어요.
 
 ---
 ## 핵심 표현 정리 (낭독하지 않음)
