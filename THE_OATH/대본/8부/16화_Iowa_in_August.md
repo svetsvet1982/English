@@ -5,10 +5,10 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 8부 16화 · 서사 기능: 예상 밖의 군중 — 남의 선거, 나의 무게
 > - 배경: 디모인 아이오와주 박람회, 버터 소 앞(2034년 8월 12일 토 오전 10시) → 박람회 연설 무대(정오) → 워털루 전기 노조 회관(8월 14일 월 저녁 7시) → 회관 주차장과 길 건너 다이너(밤 10시 30분). 한여름, 옥수수밭.
-> - 등장인물: Dan, Carrie Ostrowski(아이오와 2선거구 하원 후보, 고교 농업 교사, 새 단역), Wes Haugland(오스트로스키 캠프 본부장, 새 단역), Arlo Pedersen(시더폴스 외곽 양돈·옥수수 농부, 새 단역), Hal Brekke(워털루 소방 안전관, 새 단역), Dev Kapoor(디모인 여론조사가 — 언급만), Marty, June, Aisha, Marie Duquette(전화), Walt Duquette(문자), Audience
+> - 등장인물: Dan, Carrie Ostrowski(아이오와 2선거구 하원 후보, 고교 농업 교사, 새 단역), Wes Haugland(오스트로프스키 캠프 본부장, 새 단역), Arlo Pedersen(시더폴스 외곽 양돈·옥수수 농부, 새 단역), Hal Brekke(워털루 소방 안전관, 새 단역), Dev Kapoor(디모인 여론조사가 — 언급만), Marty, June, Aisha, Marie Duquette(전화), Walt Duquette(문자), Audience
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the midterms", "a swing district", "retail politics", "the butter cow", "a pork chop on a stick", "overflow crowd", "the fire marshal", "a surrogate", "Don't take my race.", "caucus"
-> - 복선/연결: 15화 오스트로스키의 두 번 전화·레베카 "최악의 순간" · 7부 10화 뉴욕 박람회·월트의 장화 · 7부 6화 낙농 비자 법안 7조·레일라와의 약속 · 9부 5화 아이오와 팬케이크 조찬 · 17화 속삭임
+> - 이번 화의 핵심 표현: "the midterms", "FFA", "retail politics", "the butter cow", "a pork chop on a stick", "the hardest crowd there is", "the fire marshal", "an open question", "Don't take my race.", "unprompted"
+> - 복선/연결: 15화 오스트로프스키의 두 번 전화·레베카 "최악의 순간" · 7부 10화 뉴욕 박람회·월트의 장화 · 7부 6화 낙농 비자 법안 7조·레일라와의 약속 · 9부 5화 아이오와 팬케이크 조찬 · 17화 속삭임
 
 ---
 
@@ -20,13 +20,13 @@
 002. DAN: They're not cowboy boots, they're dairy boots that a farmer in St. Lawrence County gave me. He said, "Come back dirty, or don't come back."
     댄: 카우보이 부츠 아니에요. 세인트로런스 카운티 농부가 준 낙농 장화예요. "더럽혀서 오든가, 오지 마라" 하더라고요.
 
-003. CARRIE: Then you're in the right place, because this is the butter cow, and it's been here since 1911.
+003. CARRIE: Then you're in the right place. This is the butter cow, and it's been here since 1911.
     캐리: 그럼 제대로 오셨네요. 이게 버터 소예요. 1911년부터 있었어요.
 
 004. DAN: New York's butter sculpture was eight hundred pounds, with a cow and a girl.
     댄: 뉴욕 버터 조각은 360킬로그램이었어요. 소 한 마리랑 소녀 하나요.
 
-005. CARRIE: Don't say that here, because in Iowa we don't compare butter.
+005. CARRIE: Don't say that here. In Iowa we don't compare butter.
     캐리: 여기서 그런 말 마세요. 아이오와에선 버터를 비교하지 않아요.
 
 006. MARTY: Listen to her, boychik. Rule one is to never compare anything to New York, and rule two is to eat everything on a stick.
@@ -41,13 +41,13 @@
 009. WES: Senator, I'm Wes Haugland, the campaign manager. Walk the fair for an hour, and then you're on the stage at noon for ten minutes.
     웨스: 상원의원님, 선거 본부장 웨스 호글런드입니다. 박람회 한 시간 도시고, 정오에 무대에서 10분 하시면 돼요.
 
-010. DAN: Ten minutes, and then Carrie, got it, because I can do ten.
+010. DAN: Ten minutes, and then Carrie. Got it, since I can do ten.
     댄: 10분, 그다음에 캐리. 알겠어요. 10분은 할 수 있어요.
 
 011. WES: The stage is open to anybody, so sometimes fifty people come, and sometimes five.
     웨스: 무대는 누구나 쓸 수 있어요. 그래서 어떤 땐 쉰 명이 오고, 어떤 땐 다섯 명이 와요.
 
-012. CARRIE: Tell him the truth, Wes, because he's going to find out anyway.
+012. CARRIE: Tell him the truth, Wes, since he's going to find out anyway.
     캐리: 사실대로 말씀드려, 웨스. 어차피 알게 되실 거야.
 
 013. WES: The truth is that I'm worried about too few people, sir. It's August and ninety-four degrees, and people come to the fair for the food, not for us.
@@ -59,7 +59,7 @@
 015. DAN: Fifteen kids at seven a.m. is the hardest crowd there is.
     댄: 아침 일곱 시의 애들 열다섯 명이야말로 가장 어려운 청중이에요.
 
-016. JUNE: Dan, sorry, and Wes, look at the stage, because something's wrong.
+016. JUNE: Dan, sorry, but Wes, look at the stage, because something's wrong.
     준: 댄, 죄송해요. 웨스, 무대 좀 보세요. 뭔가 이상해요.
 
 017. WES: Oh no, oh no, would you look at that crowd out there?
@@ -68,10 +68,10 @@
 018. DAN: What's wrong over there, Wes? Is it something bad?
     댄: 저기 무슨 일이에요, 웨스? 안 좋은 일이에요?
 
-019. WES: There are about three thousand people in front of the stage, and nobody's spoken yet, so they're waiting.
+019. WES: There are about three thousand people in front of the stage, and nobody's spoken yet. They're waiting.
     웨스: 무대 앞에 3천 명쯤 있어요. 아직 아무도 말 안 했는데, 기다리고 있어요.
 
-020. JUNE: They're not waiting for the raccoon guy, because nobody ever waits for him.
+020. JUNE: They're not waiting for the raccoon guy, since nobody ever waits for him.
     준: 너구리 아저씨 기다리는 건 아니에요. 그 사람은 아무도 안 기다리거든요.
 
 021. MARTY: Boychik, put down the pork chop, and don't smile too much.
@@ -83,8 +83,8 @@
 023. DAN: Some of it is for you, and we'll make the rest of it yours. Come up with me, and stand next to me the whole time.
     댄: 일부는 당신 거예요. 나머지도 당신 걸로 만들 거예요. 같이 올라가요. 끝까지 내 옆에 서 있어요.
 
-024. AUDIENCE: Carrie! Carrie! Go get them, Mrs. Ostrowski!
-    청중: 캐리! 캐리! 힘내요, 오스트로스키 선생님!
+024. AUDIENCE: Carrie! Go get them, Mrs. Ostrowski!
+    청중: 캐리! 힘내요, 오스트로프스키 선생님!
 
 025. DAN: Thank you, Iowa! I'm Dan Reardon from Queens, and I'm wearing a farmer's boots. He'd want me to tell you they're dirty now.
     댄: 고맙습니다, 아이오와! 퀸즈에서 온 댄 레이든입니다. 농부 장화를 신고 왔어요. 그분이라면 이제 더러워졌다고 전하라고 하실 겁니다.
@@ -98,7 +98,7 @@
 028. AUDIENCE: Carrie, Carrie, Carrie!
     청중: 캐리, 캐리, 캐리!
 
-029. CARRIE: That's the Waterloo East FFA in the blue jackets, and they drove here at five a.m. without me asking. I'm going to cry, so don't let me cry.
+029. CARRIE: That's the Waterloo East FFA in the blue jackets, and they drove here at five a.m. without me asking. I'm going to cry. Don't let me cry.
     캐리: 파란 재킷 입은 애들이 워털루 이스트 FFA예요. 부탁도 안 했는데 새벽 다섯 시에 차 몰고 왔어요. 울 것 같아요. 울지 않게 해 주세요.
 
 030. DAN: Last month my campaign got caught with money that wasn't clean, somebody else's money in other people's names. I didn't know, and I sent all of it to the Treasury.
@@ -116,13 +116,13 @@
 034. CARRIE: It was forty-five the second time, and she wants credit.
     캐리: 두 번째는 45달러였어요. 엄마가 인정받고 싶어 하세요.
 
-035. DAN: It was forty-five, so I stand corrected. Carrie, tell them why you're running, in your own words, not mine.
+035. DAN: That was forty-five, then, and I stand corrected. Carrie, tell them why you're running, in your own words, not mine.
     댄: 45달러라니, 정정하겠습니다. 캐리, 왜 출마했는지 말해 줘요. 내 말 말고 당신 말로요.
 
 036. CARRIE: I'm running because three of my best students left Iowa last year, after the clinic closed, the vet program closed, and the jobs left.
     캐리: 저는 작년에 제 최고의 학생 세 명이 아이오와를 떠났기 때문에 출마했습니다. 병원이 문을 닫고, 수의학 과정이 문을 닫고, 일자리가 떠났거든요.
 
-037. CARRIE: I'm tired of teaching kids to love a place that won't keep them, and that's my speech. I'm a teacher, so I keep it short, because the bell rings.
+037. CARRIE: I'm tired of teaching kids to love a place that won't keep them, and that's my speech. I'm a teacher, and I keep it short. The bell rings.
     캐리: 아이들을 붙잡아 주지도 않는 곳을 사랑하라고 가르치는 데 지쳤습니다. 그게 제 연설이에요. 전 교사라서 짧게 해요. 종이 울리거든요.
 
 038. AUDIENCE: That's right, Carrie! Keep our kids here in Iowa!
@@ -131,7 +131,7 @@
 039. MARTY: That's the clip, and it's her, not him: "A place that won't keep them."
     마티: 저게 클립이야. 저 남자 말고 저 여자. "아이들을 붙잡아 주지도 않는 곳."
 
-040. JUNE: I'm already cutting it, because I learned to cut whoever says the true thing.
+040. JUNE: I'm already cutting it. I've learned to cut whoever says the true thing.
     준: 벌써 자르고 있어요. 배웠거든요. 진실을 말하는 사람을 자르는 거예요.
 
 041. AISHA: Facts first: it's Monday night at the electrical workers' union hall in Waterloo, which holds two hundred, but Wes says the RSVPs are at eleven hundred.
@@ -152,7 +152,7 @@
 046. DAN: How many people are in the parking lot, roughly, Mr. Brekke?
     댄: 주차장엔 대략 몇 명이나 있어요, 브레키 씨?
 
-047. FIRE MARSHAL: I stopped counting at nineteen hundred, and now my son is counting, because he's better at it. He's in the FFA, in Mrs. Ostrowski's class.
+047. FIRE MARSHAL: I stopped counting at nineteen hundred, and now my son is counting. He's better at it, and he's in the FFA, in Mrs. Ostrowski's class.
     소방관: 1,900에서 세다 말았어요. 지금은 아들이 세고 있어요. 그 애가 더 잘 세거든요. FFA예요. 오스트로프스키 선생님 반이고요.
 
 048. CARRIE: Tyler? Tyler Brekke is counting? He failed my soil science quiz in March.
@@ -167,7 +167,7 @@
 051. DAN: It's for Carrie, Marty, not for me.
     댄: 캐리 보러 온 거예요, 마티. 저 말고요.
 
-052. MARTY: It's for Carrie, and it's for you, so both things are true. You keep saying that, so say it to yourself.
+052. MARTY: It's for Carrie, and it's for you. Both things are true, and you keep saying that, so say it to yourself.
     마티: 캐리 보러 왔지. 그리고 너 보러 왔고. 둘 다 사실이야. 너 늘 그 말 하잖아. 너 자신한테도 해.
 
 053. DAN: Can the parking lot hear me? Wave if you can. Okay, that's a first.
@@ -179,10 +179,10 @@
 055. DAN: I want to tell you about a sixty-six-year-old farmer in New York named Walt, who has voted for the other side his whole life. He gave me these boots.
     댄: 뉴욕의 한 농부 얘기를 하고 싶습니다. 이름은 월트고 예순여섯 살입니다. 평생 반대편에 투표한 분이죠. 이 장화를 저한테 준 분입니다.
 
-056. DAN: Walt has a man named Tomás from Guatemala who's worked for him for eleven years. Tomás milks two hundred forty cows twice a day, because cows don't have seasons, they have Tuesdays.
+056. DAN: Walt has a man named Tomás from Guatemala who's worked for him for eleven years. Tomás milks two hundred forty cows twice a day. Cows don't have seasons; they have Tuesdays.
     댄: 월트 농장엔 과테말라에서 온 토마스라는 사람이 11년째 일합니다. 토마스는 소 240마리의 젖을 하루 두 번 짭니다. 소한텐 계절이 없거든요. 화요일이 있을 뿐이죠.
 
-057. AUDIENCE: Ha! That's true, because my cows don't take weekends either!
+057. AUDIENCE: Ha! That's true, and my cows don't take weekends either!
     청중: 하! 맞아요. 우리 소들도 주말에 안 쉬어요!
 
 058. DAN: Last month the Senate passed a dairy worker visa bill for year-round work. If you leave a bad farm, you have ninety days to find another one, which is new, and that's good.
@@ -191,16 +191,16 @@
 059. DAN: I also offered an amendment that would give men like Tomás a path to become citizens. It lost forty-six to fifty-four, but I'll offer it again.
     댄: 저는 토마스 같은 사람들이 시민권을 얻을 길을 여는 수정안도 냈습니다. 46 대 54로 졌지만, 다시 낼 겁니다.
 
-060. ARLO: Senator, can I ask something? I've got a question, not a speech, because I hate speeches.
+060. ARLO: Senator, can I ask something? I've got a question, not a speech, since I hate speeches.
     알로: 상원의원님, 하나 물어봐도 돼요? 연설 말고 질문이요. 난 연설이 싫거든.
 
-061. DAN: Please go ahead, sir, because questions are always better than speeches.
-    댄: 하세요, 선생님. 어서요. 질문이 늘 연설보다 나아요.
+061. DAN: Please go ahead, sir. Questions are always better than speeches.
+    댄: 하세요, 선생님. 질문이 늘 연설보다 나아요.
 
 062. ARLO: I'm Arlo Pedersen, with hogs and corn outside Cedar Falls, for four generations. I've had two men from Mexico for ten years, and they're better at hogs than my sons, which my sons know.
     알로: 알로 페더슨이에요. 시더폴스 외곽에서 4대째 돼지랑 옥수수 키워요. 멕시코에서 온 일꾼이 둘 있는데 10년 됐어요. 우리 아들들보다 돼지를 잘 키워요. 아들들도 알고요.
 
-063. ARLO: Here's my question: you lost that amendment by eight votes, so who were the eight, and did anybody from Iowa vote against it?
+063. ARLO: Here's my question: you lost that amendment by eight votes. Who were the eight, and did anybody from Iowa vote against it?
     알로: 질문은 이거예요. 그 수정안을 여덟 표 차로 졌잖아요. 그 여덟이 누구예요? 아이오와 사람도 반대했어요?
 
 064. DAN: Both Iowa senators voted no on that amendment, sir.
@@ -209,11 +209,11 @@
 065. ARLO: Both of them, even the one I voted for, twice?
     알로: 둘 다요? 내가 두 번이나 찍어 준 사람까지?
 
-066. DAN: Both of them, but I won't say anything bad, because they're colleagues. Their votes are public, so call them.
-    댄: 두 분 다요. 하지만 나쁜 말은 안 하겠습니다. 동료들이니까요. 표결 기록은 공개돼 있습니다. 전화해 보세요.
+066. DAN: Both of them, but I won't say anything bad about colleagues. Their votes are public, so call them.
+    댄: 두 분 다요. 하지만 동료들에 대해 나쁜 말은 안 하겠습니다. 표결 기록은 공개돼 있으니 전화해 보세요.
 
-067. ARLO: I'm going to call tomorrow at six a.m., because that's when farmers call. Senators should be awake at six, so are you awake at six?
-    알로: 내일 새벽 여섯 시에 전화할 거예요. 농부들은 그때 전화하거든. 상원의원도 여섯 시엔 깨어 있어야지. 당신은 여섯 시에 깨어 있어요?
+067. ARLO: I'm going to call tomorrow at six a.m., when farmers call. Senators should be awake at six. Are you?
+    알로: 내일 새벽 여섯 시에 전화할 거예요. 농부들은 그때 전화하거든. 상원의원도 여섯 시엔 깨어 있어야지. 당신은 깨어 있어요?
 
 068. DAN: I'm awake at five, and I write at six on a yellow pad in a diner.
     댄: 다섯 시에 일어나요. 여섯 시엔 다이너에서 노란 패드에 글을 쓰고요.
@@ -224,7 +224,7 @@
 070. DAN: Half for it, as a man in Buffalo calls me.
     댄: 반만 찬성. 버펄로의 한 아저씨가 절 그렇게 불러요.
 
-071. ARLO: I've got one more question, and then I'll sit down, because everybody wants me to ask it, and my wife told me to ask it.
+071. ARLO: I've got one more question, and then I'll sit down. Everybody wants me to ask it, and my wife told me to.
     알로: 질문 하나만 더 하고 앉을게요. 다들 이걸 묻길 바라고, 우리 마누라도 물어보라고 했거든.
 
 072. DAN: Go ahead.
@@ -233,13 +233,13 @@
 073. ARLO: Are you running for president?
     알로: 대통령 출마할 거예요?
 
-074. AUDIENCE: Say yes, Senator! Tell the kid yes!
-    청중: 그렇다고 해요, 의원님! 애한테 그렇다고 해 줘요!
+074. AUDIENCE: Say yes, Senator, and tell him yes!
+    청중: 그렇다고 해요, 의원님! 그렇다고 해 줘요!
 
 075. MARTY: Don't answer that, just smile, but not too much.
     마티: 대답하지 마. 웃어. 너무 많이는 말고.
 
-076. DAN: Sir, right now I'm running to the car, while Carrie Ostrowski is running for Congress in the Second District in November. That's the only race in this room.
+076. DAN: Sir, right now I'm running to the car. Carrie Ostrowski is running for Congress in the Second District in November, and that's the only race in this room.
     댄: 선생님, 저는 지금 차로 뛰어가는 중입니다. 캐리 오스트로프스키는 11월에 2선거구 하원 선거에 뛰고 있고요. 이 방에 있는 선거는 그것뿐입니다.
 
 077. ARLO: That's not an answer, Senator.
@@ -263,13 +263,13 @@
 083. AUDIENCE: Arlo for Senate! That boy's got my vote!
     청중: 알로를 상원으로! 저 녀석한테 한 표!
 
-084. DAN: Marie, it's late in New York, so is everything okay? Is it Walt?
-    댄: 마리, 뉴욕은 늦은 시간인데 무슨 일 있어요? 월트 씨 때문이에요?
+084. DAN: Marie, it's late in New York. Is everything okay with Walt?
+    댄: 마리, 뉴욕은 늦은 시간인데 무슨 일 있어요? 월트 씨 괜찮아요?
 
-085. MARIE: Dad's fine, he's sleeping, but he told me to call you. Somebody posted the parking lot, and he watched it on his phone and said, "He's wearing my boots in Iowa, so call him."
+085. MARIE: Dad's fine and sleeping, but he told me to call you. Somebody posted the parking lot, and he watched it on his phone and said, "He's wearing my boots in Iowa, so call him."
     마리: 아빠는 괜찮아요. 주무세요. 근데 의원님께 전화하라고 하셨어요. 누가 주차장 영상을 올렸는데, 휴대폰으로 보시더니 "그 사람이 아이오와에서 내 장화 신고 있네. 전화해."라고 하셨어요.
 
-086. DAN: Tell him they're dirty now with Iowa dirt, because he'll approve.
+086. DAN: Tell him they're dirty now, with Iowa dirt. He'll approve.
     댄: 이제 아이오와 흙으로 더러워졌다고 전해 줘요. 좋아하실 거예요.
 
 087. MARIE: I'll tell him. There's something else, and I wanted you to hear it from me before you hear it from somebody at the Grange hall.
@@ -278,7 +278,7 @@
 088. DAN: Before, not after, which is exactly how it should be.
     댄: 나중 말고 미리. 딱 그래야 하는 거죠.
 
-089. MARIE: I'm officially taking the farm, because Dad signed the papers on Saturday. I'm the fifth generation and the first woman, and Dad said "huh" four times when he signed.
+089. MARIE: I'm officially taking the farm. Dad signed the papers on Saturday, and I'm the fifth generation and the first woman. He said "huh" four times when he signed.
     마리: 제가 공식적으로 농장을 물려받아요. 토요일에 아빠가 서류에 서명하셨어요. 제가 5대째고 첫 여자예요. 아빠는 서명하면서 "흠"을 네 번 하셨어요.
 
 090. DAN: Four times is a record, or close to one.
@@ -290,19 +290,19 @@
 092. DAN: You saw that already, all the way out in Canton?
     댄: 캔턴에서 그것까지 벌써 봤어요?
 
-093. MARIE: Everybody saw that, because Ana showed me. She's thirteen now and wants to go to vet school, and she says Iowa has a good one in Ames, so she's been looking at it all night.
+093. MARIE: Everybody saw that, since Ana showed me. She's thirteen now and wants to go to vet school, and she says Iowa has a good one in Ames, so she's been looking at it all night.
     마리: 다들 봤어요. 애나가 보여 줬어요. 이제 열세 살인데 수의대에 가고 싶대요. 아이오와 에임스에 좋은 데가 있다면서 밤새 그것만 보고 있어요.
 
 094. DAN: And what about Tomás? The visa bill passed the Senate, but the House still has to pass it, and Section 7 is still in it.
     댄: 토마스는요? 비자 법안이 상원은 통과했지만 하원이 아직 남았어요. 7조도 아직 들어 있고요.
 
-095. MARIE: Tomás knows, because he watched your amendment lose. He said, "Forty-six is more than zero," and then he went back to the barn, because it was Tuesday.
-    마리: 토마스도 알아요. 의원님 수정안이 지는 걸 봤어요. "46이 0보다는 많네요." 하고는 다시 외양간으로 갔어요. 화요일이었거든요.
+095. MARIE: Tomás knows. He watched your amendment lose and said, "Forty-six is more than zero." Then he went back to the barn, since it was Tuesday.
+    마리: 토마스도 알아요. 의원님 수정안이 지는 걸 보더니 "46이 0보다는 많네요." 하고는 다시 외양간으로 갔어요. 화요일이었거든요.
 
-096. DAN: That's right, because cows have Tuesdays, every single week.
-    댄: 맞아요. 소한텐 매주 화요일이 있으니까요.
+096. DAN: That's right. Cows have Tuesdays, every single week.
+    댄: 맞아요. 소한텐 매주 화요일이 있죠.
 
-097. MARIE: Dad wants to say one more thing, because he's awake now and texting, but he's slow at texting, so wait.
+097. MARIE: Dad wants to say one more thing. He's awake now and texting, but he's slow at it, so wait.
     마리: 아빠가 하나 더 하고 싶으시대요. 이제 깨서 문자 보내고 계세요. 문자가 느리셔서요. 잠깐만요.
 
 098. WALT: "Huh."
@@ -314,7 +314,7 @@
 100. DAN: Tell him I got it, and tell him I'm saying huh back.
     댄: 받았다고 전해 줘요. 나도 "흠"으로 답한다고요.
 
-101. MARIE: He knows you got it, because that's the point of "huh," and it doesn't need an answer. Good night, Senator, and don't let Iowa keep you, because Canton needs you in October for the dairy hearing.
+101. MARIE: He knows you got it. That's the point of "huh"; it doesn't need an answer. Good night, Senator, and don't let Iowa keep you. Canton needs you in October for the dairy hearing.
     마리: 받으신 거 아세요. "흠"은 원래 그런 거예요. 답이 필요 없어요. 안녕히 주무세요, 의원님. 아이오와에 붙잡히지 마세요. 10월에 캔턴 낙농 청문회에 오셔야 하니까요.
 
 102. CARRIE: Senator, can I talk to you out here by the trucks, not in front of everybody?
@@ -323,7 +323,7 @@
 103. DAN: Of course.
     댄: 물론이죠.
 
-104. CARRIE: Thank you for tonight, and I mean it, because there were twenty-one hundred people. I've never had more than ninety, and my volunteer list doubled in one night.
+104. CARRIE: Thank you for tonight, and I mean it. There were twenty-one hundred people, when I've never had more than ninety, and my volunteer list doubled in one night.
     캐리: 오늘 밤 고마워요. 진심이에요. 2,100명이었어요. 전 아흔 명 넘게 모아 본 적이 없어요. 하룻밤 만에 자원봉사자 명단이 두 배가 됐어요.
 
 105. DAN: That's really good news, Carrie, for you and for Waterloo.
@@ -335,23 +335,23 @@
 107. DAN: I said it was your race, and I said it twice.
     댄: 당신 선거라고 말했어요. 두 번이나요.
 
-108. CARRIE: You did, and you were very good, because you're always very good. That's the problem, because nobody remembers the person standing next to someone who's very good.
+108. CARRIE: You did, and you were very good. You're always very good, and that's the problem. Nobody remembers the person standing next to someone who's very good.
     캐리: 그러셨죠. 아주 잘하셨어요. 의원님은 늘 잘하시죠. 그게 문제예요. 아주 잘하는 사람 옆에 서 있는 사람은 아무도 기억 못 하거든요.
 
 109. DAN: What do you need, Carrie? I don't mean what you want, but what you need.
     댄: 뭐가 필요해요, 캐리? 원하는 거 말고, 필요한 거요.
 
-110. CARRIE: Don't come back before November, even though I know that sounds ungrateful. If you come back, it's your race, so don't take my race.
+110. CARRIE: Don't come back before November, even though I know that sounds ungrateful. If you come back, it becomes your race. Don't take my race.
     캐리: 11월 전엔 다시 오지 마세요. 배은망덕하게 들리는 거 알아요. 다시 오시면 의원님 선거가 돼요. 제 선거를 가져가지 마세요.
 
-111. DAN: That's not ungrateful, because that's the smartest thing anyone's said to me in Iowa.
+111. DAN: That's not ungrateful. It's the smartest thing anyone's said to me in Iowa.
     댄: 배은망덕한 거 아니에요. 아이오와에서 들은 말 중에 제일 똑똑한 말이에요.
 
 112. CARRIE: Really?
     캐리: 정말요?
 
-113. DAN: Really. A man from Pittsburgh says the first thing you tell people becomes what they trade, and you told me what you need, so I promise.
-    댄: 정말요. 피츠버그의 한 사람이 그러더군요. 처음 꺼낸 말이 거래 대상이 된다고요. 당신은 필요한 걸 말했어요. 약속할게요.
+113. DAN: Really. A man in the Senate once told me that whatever you ask for first becomes what they trade. You told me what you need, and I promise.
+    댄: 정말요. 상원의 한 사람이 그러더군요. 처음 꺼낸 요구가 거래 대상이 된다고요. 당신은 필요한 걸 말했어요. 약속할게요.
 
 114. CARRIE: And what happens after November, if I win?
     캐리: 그럼 11월 이후엔요? 제가 이기면요?
@@ -374,8 +374,8 @@
 120. JUNE: I can't put it down, because it's on fire. Rebecca texted, CNN called, the Register wants a quote, and a pollster from Des Moines called Aisha.
     준: 못 내려놔요. 불났어요. 레베카가 문자하고, CNN이 전화하고, 레지스터는 한마디 달래고, 디모인 여론조사원이 아이샤한테 전화했어요.
 
-121. AISHA: Facts first: a pollster named Dev Kapoor called about early Iowa polling, because something showed up.
-    아이샤: 사실 먼저요. 데브 카푸르라는 여론조사원이 아이오와 초기 여론 때문에 전화했어요. 뭔가 나왔대요.
+121. AISHA: Facts first: a pollster named Dev Kapoor called about early Iowa polling, and something showed up.
+    아이샤: 사실 먼저요. 데브 카푸어라는 여론조사원이 아이오와 초기 여론 때문에 전화했어요. 뭔가 나왔대요.
 
 122. DAN: What showed up in his numbers, Aisha?
     댄: 그 사람 숫자에 뭐가 나왔는데요, 아이샤?
@@ -386,7 +386,7 @@
 124. DAN: And?
     댄: 그래서요?
 
-125. AISHA: Four percent said your name unprompted, when most senators get zero. In twenty years he's never seen that before a first visit.
+125. AISHA: Four percent said your name unprompted. Most senators get zero, and in twenty years he's never seen that before a first visit.
     아이샤: 4%가 묻지도 않았는데 의원님 이름을 댔대요. 상원의원 대부분은 0%예요. 20년 동안 첫 방문 전에 그런 건 처음 봤대요.
 
 126. MARTY: Four percent, in August, two years out, unprompted. Boychik.
@@ -404,19 +404,19 @@
 130. MARTY: I used that voice once, in 2028, and look what happened. I'm seventy-eight, and I don't have many of those voices left, so I'm not wasting one tonight.
     마티: 그 목소리는 2028년에 한 번 썼어. 그리고 무슨 일이 일어났는지 봐. 나 일흔여덟이야. 그런 목소리 몇 번 안 남았어. 오늘 밤에 하나 낭비하진 않을 거야.
 
-131. AISHA: Dan, look at me, because I'm going to talk first as your chief of staff and then as Aisha.
+131. AISHA: Dan, look at me. I'm going to talk first as your chief of staff and then as Aisha.
     아이샤: 댄, 저 보세요. 먼저 비서실장으로 말하고, 그다음엔 아이샤로 말할게요.
 
 132. DAN: Go ahead, I'm listening.
     댄: 말해요. 듣고 있어요.
 
-133. AISHA: As chief of staff, I'm reminding you that we promised Carrie, so no more Iowa and no 2036 comments, none.
+133. AISHA: As chief of staff, I'm reminding you that we promised Carrie: no more Iowa, and no 2036 comments. None.
     아이샤: 비서실장으로서 말씀드려요. 캐리한테 약속했어요. 아이오와는 이제 끝이고, 2036년 얘기도 하면 안 돼요. 하나도요.
 
 134. DAN: Agreed, and what about as Aisha?
     댄: 동의해요. 그럼 아이샤로서는요?
 
-135. AISHA: As Aisha, I've never seen twenty-one hundred people in a parking lot hearing a Queens man talk about cows. And this is after, so this is the feelings part.
+135. AISHA: As Aisha, I've never seen twenty-one hundred people in a parking lot hearing a Queens man talk about cows. And this is after, which means it's the feelings part.
     아이샤: 아이샤로서는요, 주차장에 2,100명이 서서 퀸즈 남자가 소 얘기 하는 걸 듣는 건 처음 봤어요. 그리고 지금은 '나중'이에요. 감정 차례라는 거죠.
 
 136. JUNE: Okay, so here's the headline, and I'll say it once. Then I'll never say it again until you tell me I can.
@@ -428,19 +428,19 @@
 138. JUNE: It's "Two Thousand in a Parking Lot," and that's all, with no number after it and no year, just the parking lot.
     준: "주차장의 2천 명." 그게 다예요. 뒤에 숫자도 없고 연도도 없어요. 그냥 주차장이요.
 
-139. MARTY: The waitress is coming, so order the pie, Iowa pie, and don't compare it to anything.
+139. MARTY: The waitress is coming. Order the pie, Iowa pie, and don't compare it to anything.
     마티: 종업원 온다. 파이 시켜. 아이오와 파이. 아무것도랑 비교하지 말고.
 
 140. DAN: What kind of pie should I get? Do I get to choose?
     댄: 무슨 파이로 해요? 내가 고를 수 있어요?
 
-141. MARTY: Get whatever she says, because in Iowa you don't choose the pie, the pie chooses you. That's retail politics, one diner at a time and one pie at a time.
+141. MARTY: Get whatever she says. In Iowa you don't choose the pie; the pie chooses you. That's retail politics, one diner at a time and one pie at a time.
     마티: 저 여자가 말하는 걸로 해. 아이오와에선 네가 파이를 고르는 게 아니야. 파이가 널 고르지. 그게 소매 정치야. 다이너 하나씩, 파이 하나씩.
 
-142. AISHA: Your phone is ringing, and it's Elena, because it's eleven-thirty in New York, and she's on a break.
+142. AISHA: Your phone is ringing. It's Elena on her break, since it's eleven-thirty in New York.
     아이샤: 전화 울려요. 엘레나예요. 뉴욕은 열한 시 반이에요. 쉬는 시간이신가 봐요.
 
-143. ELENA: I saw the parking lot, because a man with a broken ankle in the waiting room showed me. He said, "Your husband's in Iowa," and I said, "I know where my husband is."
+143. ELENA: I saw the parking lot. A man with a broken ankle in the waiting room showed me, and he said, "Your husband's in Iowa." I said, "I know where my husband is."
     엘레나: 주차장 봤어. 대기실에서 발목 부러진 아저씨가 보여 주더라. "남편분 아이오와에 있네요" 하길래 "내 남편 어디 있는지 알아요"라고 했지.
 
 144. DAN: Elena, a man asked me out loud tonight if I'm running.
@@ -452,14 +452,14 @@
 146. DAN: It's the only answer I have tonight, Elena, I promise.
     댄: 오늘 밤 내가 가진 대답은 그것뿐이야, 엘레나. 진짜로.
 
-147. ELENA: I know, so come home Sunday, and we'll talk about the other answer in the kitchen, not on the phone and not in Iowa.
+147. ELENA: I know. Come home Sunday, and we'll talk about the other answer in the kitchen, not on the phone and not in Iowa.
     엘레나: 알아. 일요일에 집에 와. 다른 대답은 부엌에서 얘기하자. 전화로 말고, 아이오와에서도 말고.
 
 148. DAN: The other answer?
     댄: 다른 대답?
 
-149. ELENA: It's the one you're going to have eventually. I'm not asking for it yet, I'm just telling you I know it's coming, so eat your pie. Good night.
-    엘레나: 결국엔 네가 갖게 될 대답. 아직 달라는 건 아니야. 온다는 걸 안다고 말하는 거지. 파이 먹어. 잘 자.
+149. ELENA: It's the one you're going to have eventually. I'm not asking for it yet; I'm just telling you I know it's coming. Now eat your pie, and good night.
+    엘레나: 결국엔 네가 갖게 될 대답. 아직 달라는 건 아니야. 온다는 걸 안다고 말하는 거지. 이제 파이 먹어. 잘 자.
 
 150. DAN: Let me say it plain. I came to Iowa to help a teacher, and two thousand people stood in a parking lot. Four percent said my name without being asked, and I promised Carrie I won't come back.
     댄: 쉽게 말할게요. 한 선생님을 도우러 아이오와에 왔는데, 2천 명이 주차장에 서 있었어요. 4%가 묻지도 않았는데 내 이름을 댔고, 난 캐리한테 다시 오지 않겠다고 약속했어요.
@@ -474,7 +474,7 @@
 - **the hardest crowd there is** — 가장 어려운 청중 / (015)
 - **a place that won't keep them** — 그들을 남아 있게 해 주지 않는 곳 / (037)
 - **the fire marshal** — 소방 안전 책임자(건물 수용 인원을 정함) / (043~045)
-- **overflow crowd** — (건물 밖까지) 넘친 군중 / (046~050)
+- **Both things are true.** — 둘 다 사실이다 / (052)
 - **Cows don't have seasons. Cows have Tuesdays.** — 소한텐 계절이 없고 화요일이 있다(연중 노동) / (056, 096)
 - **lose an amendment by eight votes** — 수정안을 여덟 표 차로 지다 / (059, 063)
 - **I'm running to the car.** — 전 지금 차로 뛰어가는 중이에요(출마 질문 피하기) / (076)
