@@ -14,14 +14,14 @@
 
 ## 대본
 
-001. OWEN: Sir, this is the final draft, which runs forty-one minutes, because I cut eleven pages.
+001. OWEN: Sir, this is the final draft. I cut eleven pages, and it runs forty-one minutes.
     오언: 대통령님, 최종 원고예요. 열한 쪽을 잘라서 41분이에요.
 
 002. DAN: Owen, you cut the part about the turkey, and the part about Biscuit.
     댄: 오언, 칠면조 부분 잘랐네요. 비스킷 부분도요.
 
-003. OWEN: The turkey is a State of the Union about Thanksgiving, sir. This is a State of the Union about the country. Biscuit stays in Virginia.
-    오언: 칠면조는 추수감사절 국정연설이에요, 대통령님. 이건 나라에 관한 국정연설이고요. 비스킷은 버지니아에 남아요.
+003. OWEN: The turkey belongs in a speech about Thanksgiving, sir. This is a speech about the country. Biscuit stays in Virginia.
+    오언: 칠면조는 추수감사절 연설에나 어울려요, 대통령님. 이건 나라에 관한 연설이고요. 비스킷은 버지니아에 남아요.
 
 004. JUNE: Here's the headline, and you wrote it yourself: "Tested, and holding."
     준: 헤드라인은 이거예요. 대통령님이 직접 쓰셨죠. "시험받고, 버티고."
@@ -29,8 +29,8 @@
 005. DAN: Did the excerpts go out to the press already?
     댄: 발췌문이 벌써 기자들한테 나갔어요?
 
-006. JUNE: They went out at three, which is normal, because the press gets a few lines early.
-    준: 세 시에 나갔어요. 보통 그래요, 기자들은 몇 줄을 미리 받거든요.
+006. JUNE: They went out at three, which is normal. The press always gets a few lines early.
+    준: 세 시에 나갔어요. 보통 그래요. 기자들은 늘 몇 줄을 미리 받거든요.
 
 007. DAN: And where is my handwritten draft, the one on the yellow pad?
     댄: 그리고 노란 패드에 쓴 제 손글씨 초고는 어디 있어요?
@@ -41,10 +41,10 @@
 009. BEN: Sir, there's one formality before we go, which is the designated survivor, and tonight it's Secretary Liang.
     벤: 대통령님, 가기 전에 형식적인 거 하나요. 지정 생존자인데, 오늘 밤은 량 장관이에요.
 
-010. DAN: Explain it for Sam, because he's never heard of it.
+010. DAN: Explain it for Sam. I bet he's never heard of it.
     댄: 샘을 위해 설명해 줘요. 들어 본 적 없을 거예요.
 
-011. SAM: I've heard of it, Dad, because it's a TV show.
+011. SAM: I've heard of it, Dad. It's a TV show.
     샘: 들어 봤어, 아빠. TV 드라마잖아.
 
 012. BEN: It's real, Sam. Almost the whole government is in one room tonight. So one cabinet member stays far away, just in case.
@@ -53,7 +53,7 @@
 013. LIANG: Mr. President, I'm calling from a place I can't name, and they gave me noodles and a television, so I'll be watching. Please don't make me president.
     량: 대통령님, 이름 말할 수 없는 곳에서 전화드립니다. 국수랑 텔레비전을 줘서 보고 있을게요. 제발 절 대통령으로 만들지 마세요.
 
-014. DAN: Robert, I'll do my best, so enjoy the noodles.
+014. DAN: Robert, I'll do my best. Enjoy the noodles.
     댄: 로버트, 최선을 다할게요. 국수 맛있게 드세요.
 
 015. AISHA: Mr. President, facts first: in the First Lady's box are Captain Kostas and her mother, Yolanda Pierce from Elmhurst, Walter Haynes from Mobile, and your children.
@@ -62,10 +62,10 @@
 016. DAN: And what about Ma? Is she coming down from Astoria tonight?
     댄: 그리고 엄마는요? 오늘 밤 애스토리아에서 오세요?
 
-017. AISHA: Your mother refused, because she's in booth four at the diner, and she says the Capitol has no good chairs.
+017. AISHA: Your mother refused. She's in booth four at the diner, and she says the Capitol has no good chairs.
     아이샤: 어머님은 거절하셨어요. 다이너 4번 부스에 계시는데, 의사당엔 좋은 의자가 없대요.
 
-018. DAN: She's right about that, because I've sat in them.
+018. DAN: She's right about that. I've sat in them.
     댄: 그건 맞는 말이에요. 저도 앉아 봤거든요.
 
 019. AISHA: And feelings after: you look ready, like you looked in 2028, before the union hall.
@@ -74,11 +74,11 @@
 020. DAN: Is that a good thing, Aisha, or a warning?
     댄: 그거 좋은 거예요, 아이샤, 아니면 경고예요?
 
-021. AISHA: It's a good thing, sir, because you won that night.
+021. AISHA: It's a good thing, sir. You won that night.
     아이샤: 좋은 거예요, 대통령님. 그날 밤 이기셨잖아요.
 
-022. ELENA: Danny, come here, because your tie is wrong. In twenty-six years, it's always been wrong.
-    엘레나: 대니, 이리 와. 넥타이 잘못됐어. 26년 동안 늘 잘못돼 있어.
+022. ELENA: Danny, come here. Your tie is wrong, and in twenty-six years, it's always been wrong.
+    엘레나: 대니, 이리 와. 넥타이 잘못됐어. 26년 동안 늘 잘못돼 있었어.
 
 023. DAN: And you've fixed it every single time.
     댄: 그리고 당신이 매번 빠짐없이 고쳐 줬지.
@@ -86,8 +86,8 @@
 024. ELENA: That's the arrangement. Now go, and say it plain, and don't go over.
     엘레나: 그게 우리 약속이지. 이제 가. 쉽게 말하고, 시간 넘기지 마.
 
-025. OWEN: Sir, if you add a sentence, I'll know, because I'm watching the clock.
-    오언: 대통령님, 문장 더하시면 제가 알아요. 시계 보고 있을 거예요.
+025. OWEN: Sir, I'm watching the clock, and if you add a sentence, I'll know.
+    오언: 대통령님, 시계 보고 있을 거예요. 문장 더하시면 제가 알아요.
 
 026. DAN: Owen, I promise there won't be any new sentences.
     댄: 오언, 새 문장은 없을 거라고 약속해요.
@@ -95,8 +95,8 @@
 027. OWEN: You said that in Chicago and at the picnic, so I've stopped believing you.
     오언: 시카고에서도, 피크닉 때도 그러셨잖아요. 이제 안 믿어요.
 
-028. GUS: Rose, it's starting, because the TV is on, and everything is on.
-    거스: 로즈, 시작한다. TV도 켜졌고, 다 켜졌어.
+028. GUS: Rose, it's starting. The TV is on, and the lights are on too.
+    거스: 로즈, 시작한다. TV도 켜졌고, 불도 다 켜졌어.
 
 029. ROSE: Turn it up, Gus. And don't charge Eleni for her coffee tonight.
     로즈: 소리 키워, 거스. 그리고 오늘 밤엔 엘레니한테 커피값 받지 마.
@@ -113,16 +113,16 @@
 033. VANCE: Members of Congress, I have the high privilege and the distinct honor of presenting to you the President of the United States.
     밴스: 의원 여러분, 미합중국 대통령을 소개하게 된 것을 큰 특권이자 영예로 생각합니다.
 
-034. HANK: Dan, Mr. President, good luck. I'll stand when I agree and sit when I don't, so you'll know which.
-    행크: 댄, 대통령님, 행운을 빌어. 동의할 땐 일어나고 안 할 땐 앉아 있을 거니까, 어느 쪽인지 알게 될 거야.
+034. HANK: Dan, Mr. President, good luck. I'll stand when I agree and sit when I don't. That way you'll know which.
+    행크: 댄, 대통령님, 행운을 빌어. 동의할 땐 일어나고 안 할 땐 앉아 있을 거야. 그럼 어느 쪽인지 알겠지.
 
-035. DAN: You'll be sitting for most of it, Hank, because I know you.
-    댄: 거의 다 앉아 있겠네요, 행크. 당신을 아니까요.
+035. DAN: Then you'll be sitting for most of it, Hank. I know you.
+    댄: 그럼 거의 다 앉아 있겠네요, 행크. 당신을 아니까요.
 
 036. HANK: I'll stand for the captain. Everyone in this room will stand for her.
     행크: 선장 때는 일어날 거야. 이 방 사람들 다 그 사람 때는 일어설 거고.
 
-037. TORRES: Dan, breathe, because my mother is watching from Yuma with her red pen.
+037. TORRES: Dan, breathe. My mother is watching from Yuma with her red pen.
     토레스: 댄, 숨 쉬어요. 우리 엄마가 유마에서 빨간 펜 들고 보고 계세요.
 
 038. DAN: Madam Speaker, Madam Vice President, Members of Congress, and my fellow Americans.
@@ -143,7 +143,7 @@
 043. MEMBERS: Hear, hear!
     의원들: 옳소, 옳소!
 
-044. OWEN: He paused for three seconds, and it was perfect. I didn't write the pause, because he found it himself.
+044. OWEN: He paused for three seconds, and it was perfect. I didn't write that pause. He found it himself.
     오언: 3초 멈췄어요, 완벽해요. 그 멈춤은 제가 안 썼어요. 직접 찾으셨어요.
 
 045. DAN: On the Fourth of July, a foreign government took an American ship in the Strait of Kessa, with twenty-three sailors on board.
@@ -185,8 +185,8 @@
 057. DAN: Senator Pruitt has a bill that gives Congress thirty days to review any deal like that. I think it's too broad, and I'll tell him so, and I'll work with him until it isn't.
     댄: 프루잇 의원이 그런 거래를 의회가 30일 동안 검토하게 하는 법안을 냈습니다. 저는 너무 광범위하다고 생각하고, 그렇게 말할 겁니다. 그리고 그렇지 않게 될 때까지 함께 일할 겁니다.
 
-058. HANK: He said "too broad," which is good, because that's my line now, and he's doing it right.
-    행크: "너무 광범위하다"고 했네. 좋아, 이제 그게 내 대사야. 제대로 하고 있어.
+058. HANK: He said "too broad." Good. That's my line now, and he's doing it right.
+    행크: "너무 광범위하다"고 했네. 좋아. 이제 그게 내 대사야. 제대로 하고 있어.
 
 059. TORRES: Hank is sitting, but he's smiling, and I've never seen that before.
     토레스: 행크는 앉아 있는데 웃고 있네요. 그런 건 처음 봐요.
@@ -203,8 +203,8 @@
 063. ZOE: That's Nicky, and he's going to be unbearable now.
     조이: 니키 얘기다. 이제 못 견디게 굴겠네.
 
-064. SAM: He already is, because he texted me during the first sentence.
-    샘: 이미 그래. 첫 문장 때 문자 보냈거든.
+064. SAM: He already is. He texted me during the first sentence.
+    샘: 이미 그래. 첫 문장 때 문자 보냈어.
 
 065. DAN: A diner owner in Astoria made two hundred and twelve cups of coffee on a 1979 stove, for free, although he'll deny it.
     댄: 애스토리아의 한 다이너 주인은 1979년산 레인지로 커피 2백12잔을 공짜로 끓였습니다. 본인은 부인하겠지만요.
@@ -212,7 +212,7 @@
 066. GUS: I charged double, I charged double! Rose, tell them!
     거스: 두 배로 받았어, 두 배로 받았다고! 로즈, 말해 줘!
 
-067. ROSE: Sit down, Gus, because you charged nothing, and now the whole country knows.
+067. ROSE: Sit down, Gus. You charged nothing, and now the whole country knows.
     로즈: 앉아, 거스. 한 푼도 안 받았잖아. 이제 온 나라가 알아.
 
 068. DAN: And in an ICU in Queens, when the generator failed at one-forty in the morning, nine nurses, two doctors, and three Secret Service agents kept fourteen patients alive by squeezing bags of air with their hands.
@@ -245,7 +245,7 @@
 077. SAM: Dad, you said you wouldn't say it!
     샘: 아빠, 말 안 한다고 했잖아!
 
-078. ELENA: He didn't say your name, Sam, because he said "a college student," so he kept his promise.
+078. ELENA: He didn't say your name, Sam. He said "a college student," so he kept his promise.
     엘레나: 네 이름은 안 말했어, 샘. "한 대학생"이라고 했으니까 약속 지킨 거야.
 
 079. DAN: So tonight I'm asking Congress for a Grid Security Act, so that control systems are separated from the internet and every old password is closed, with money for the small utilities that can't afford it.
@@ -269,7 +269,7 @@
 085. DAN: I'm telling you this way because one day, a president will need you to believe him about something very serious, and I want you to have a reason to.
     댄: 이렇게 말씀드리는 이유는, 언젠가 어떤 대통령이 아주 심각한 일에 대해 여러분이 자기를 믿어 주길 필요로 할 것이고, 그때 여러분에게 믿을 이유가 있었으면 하기 때문입니다.
 
-086. ZOE: That's the best thing he's ever said, but don't tell him, because he'll make it weird.
+086. ZOE: That's the best thing he's ever said. Don't tell him, or he'll make it weird.
     조이: 아빠가 한 말 중에 최고야. 근데 말하지 마, 이상하게 만들 거야.
 
 087. DAN: Black Tide's servers are gone, and eleven of its members have been charged by name. And a general in Darovo has resigned for health reasons, so I wish him a full recovery, somewhere far from a computer.
@@ -278,17 +278,17 @@
 088. CHAMBER: Ha!
     본회의장: 하!
 
-089. OWEN: "Somewhere far from a computer" is not in the draft, because he added it.
+089. OWEN: "Somewhere far from a computer" is not in the draft. He added it.
     오언: "컴퓨터에서 먼 어딘가에서"는 원고에 없어요. 더하셨어요.
 
-090. JUNE: Owen, they laughed on both sides, so let it go.
+090. JUNE: Owen, they laughed on both sides. Let it go.
     준: 오언, 양쪽 다 웃었잖아요. 그냥 넘어가요.
 
 091. OWEN: I'll let it go in March, maybe, if he behaves.
     오언: 3월엔 넘어갈게요. 대통령님이 얌전히 계시면, 아마도요.
 
-092. DAN: Here at home, this year wasn't only storms, because we passed a housing and roads bill with votes from both sides. Twenty cities are testing rent vouchers right now, and in a year, we'll report honestly what worked and what didn't.
-    댄: 국내에선 올해가 폭풍만은 아니었습니다. 양쪽 표로 주거·도로 법안을 통과시켰거든요. 지금 20개 도시가 월세 바우처를 시험하고 있고, 1년 뒤에 뭐가 통했고 뭐가 안 통했는지 정직하게 보고하겠습니다.
+092. DAN: Here at home, this year wasn't only storms. We passed a housing and roads bill with votes from both sides. Twenty cities are testing rent vouchers right now, and in a year, we'll report honestly what worked and what didn't.
+    댄: 국내에선 올해가 폭풍만은 아니었습니다. 양쪽 표로 주거·도로 법안을 통과시켰습니다. 지금 20개 도시가 월세 바우처를 시험하고 있고, 1년 뒤에 뭐가 통했고 뭐가 안 통했는지 정직하게 보고하겠습니다.
 
 093. DAN: Last March, when a bank in Ohio failed, a few big funds pulled their money out hours before anyone else knew. The Securities and Exchange Commission charged one of them last week. The investigation into the other two continues.
     댄: 작년 3월 오하이오의 은행이 무너졌을 때, 몇몇 대형 펀드가 다른 누구보다 몇 시간 먼저 돈을 뺐습니다. 증권거래위원회가 지난주 그중 하나를 기소했습니다. 나머지 둘에 대한 조사는 계속됩니다.
@@ -302,7 +302,7 @@
 096. MEMBERS: Hear, hear!
     의원들: 옳소, 옳소!
 
-097. DAN: I'm almost done, because Owen is watching the clock, and he's already angry with me.
+097. DAN: I'm almost done. Owen is watching the clock, and he's already angry with me.
     댄: 거의 끝났습니다. 오언이 시계를 보고 있는데, 벌써 저한테 화가 나 있거든요.
 
 098. CHAMBER: Ha!
@@ -323,8 +323,8 @@
 103. GUS: Rose, you're crying.
     거스: 로즈, 울고 있잖아.
 
-104. ROSE: It's the coffee, because it's too strong, and you make it too strong when you're nervous.
-    로즈: 커피 때문이야, 너무 진해. 넌 긴장하면 커피를 너무 진하게 끓여.
+104. ROSE: It's the coffee. It's too strong, and you always make it too strong when you're nervous.
+    로즈: 커피 때문이야. 너무 진해. 넌 긴장하면 늘 커피를 너무 진하게 끓여.
 
 105. DAN: This year, I was scared too, in July and in December, and in January at four-thirty in the morning, when my mother's porch light went out for the first time since my father died.
     댄: 올해 저도 무서웠습니다. 7월에도, 12월에도, 그리고 1월 새벽 4시 반, 아버지가 돌아가신 뒤 처음으로 어머니 현관 불이 꺼졌을 때도요.
@@ -344,8 +344,8 @@
 110. CHAMBER: Hear, hear, Mr. President!
     본회의장: 옳소, 옳소, 대통령님!
 
-111. VANCE: Mr. President, that was forty-eight minutes, so you went over, but everyone does. The applause was real, and I can tell the difference, because I've heard both kinds for seven years.
-    밴스: 대통령님, 48분이었어요. 넘기셨지만 다들 그래요. 박수는 진짜였어요. 전 차이를 알아요, 7년 동안 두 종류를 다 들었거든요.
+111. VANCE: Mr. President, that was forty-eight minutes. You went over, but everyone does. The applause was real, and after seven years, I can tell the difference.
+    밴스: 대통령님, 48분이었어요. 넘기셨지만 다들 그래요. 박수는 진짜였어요. 7년이나 됐으니 전 그 차이를 알아요.
 
 112. DAN: Thank you, Madam Speaker.
     댄: 감사합니다, 의장님.
@@ -353,7 +353,7 @@
 113. VANCE: And remember our deal: next time, you call me first, and if I call you at midnight, you walk here.
     밴스: 그리고 우리 약속 기억하세요. 다음엔 저한테 먼저 전화하시고, 제가 자정에 부르면 여기로 걸어오시는 거예요.
 
-114. DAN: I remember, because sometimes loyalty is a walk.
+114. DAN: I remember. Sometimes loyalty is a walk.
     댄: 기억해요. 때로 충성은 걷는 거죠.
 
 115. HANK: Mr. President, you said "too broad," which is fine. Call me Thursday, and we'll make it narrower, and then you sign it in March and look surprised.
@@ -362,14 +362,14 @@
 116. DAN: I'll practice looking surprised in the mirror, Hank.
     댄: 거울 보고 놀란 척하는 거 연습할게요, 행크.
 
-117. HANK: Don't practice, because you'll overdo it. You're a lawyer, and you overdo everything.
-    행크: 연습하지 마, 과하게 할 거야. 넌 변호사라서 뭐든 과하게 해.
+117. HANK: Don't practice, or you'll overdo it. You're a lawyer, and you overdo everything.
+    행크: 연습하지 마. 과하게 할 거야. 넌 변호사라서 뭐든 과하게 해.
 
 118. KOSTAS: Mr. President, thank you for saying my crew's names, and not just mine.
     코스타스: 대통령님, 제 이름만이 아니라 선원들 이름을 말해 주셔서 감사합니다.
 
-119. DAN: Captain, I only said your order, crew first, because I learned it from you.
-    댄: 선장님, 저는 선장님의 순서를 말했을 뿐이에요. 선원들이 먼저. 선장님한테 배웠거든요.
+119. DAN: Captain, I only repeated your order: crew first. I learned it from you.
+    댄: 선장님, 저는 선장님의 순서를 그대로 말했을 뿐이에요. 선원들이 먼저. 선장님한테 배웠어요.
 
 120. KOSTAS: Sir, I'm going back to sea in April on a different ship, but not through the Strait, not yet, because my mother says I'm not allowed until there's a treaty.
     코스타스: 대통령님, 4월에 다른 배로 다시 바다로 갑니다. 하지만 아직 해협은 아니에요. 어머니가 조약이 생기기 전엔 안 된대요.
@@ -383,7 +383,7 @@
 123. DESPINA: I'm from Ikaria, so I have time. Ask your mother.
     데스피나: 전 이카리아 출신이라 시간 있어요. 어머님께 물어보세요.
 
-124. YOLANDA: Mr. President, Dr. Reardon, thank you, but I have to go, because my shift starts at eleven, and I'm taking the train.
+124. YOLANDA: Mr. President, Dr. Reardon, thank you, but I have to go. My shift starts at eleven, and I'm taking the train.
     욜란다: 대통령님, 레이든 박사님, 감사합니다. 하지만 가야 해요. 열한 시에 근무 시작이라 기차 타고 가요.
 
 125. ELENA: Yolanda. You just sat in the Capitol, and now you're working a night shift?
@@ -392,11 +392,11 @@
 126. YOLANDA: Somebody has to, and that's the whole point of the comment.
     욜란다: 누군가는 해야죠. 그게 그 의견의 요점이에요.
 
-127. ELENA: Danny, we're in the car at ten-twenty, and your phone is ringing, because it's your mother.
-    엘레나: 대니, 열 시 이십 분, 차 안이야. 전화 울려, 어머님이야.
+127. ELENA: Danny, it's ten-twenty, and your phone is ringing. It's your mother.
+    엘레나: 대니, 열 시 이십 분이야. 전화 울려. 어머님이야.
 
-128. ROSE: Danny, it was forty-eight minutes, which is seven minutes too long. The middle part about the bank was too long, because nobody in the diner understood the bank.
-    로즈: 대니, 48분이었어. 7분 너무 길었어. 은행 얘기한 중간 부분이 너무 길었어, 다이너에서 은행 얘기 알아들은 사람이 아무도 없었거든.
+128. ROSE: Danny, it was forty-eight minutes, which is seven minutes too long. The middle part about the bank was too long. Nobody in the diner understood the bank.
+    로즈: 대니, 48분이었어. 7분 너무 길었어. 은행 얘기한 중간 부분이 너무 길었어. 다이너에서 은행 얘기 알아들은 사람이 아무도 없었어.
 
 129. DAN: Ma, the bank part was only ninety seconds long, I promise.
     댄: 엄마, 은행 부분은 90초밖에 안 됐어, 정말이야.
@@ -413,10 +413,10 @@
 133. GUS: I will, but then somebody's grandmother will come in, and I won't, so you ruined my business model.
     거스: 그럴 거야. 그러다 누군가의 할머니가 들어오면 안 받겠지. 네가 내 사업 모델을 망쳤어.
 
-134. MRS. KALOGEROPOULOS: Danny, your speech was good, but the coffee is still terrible, because some things a president can't fix.
+134. MRS. KALOGEROPOULOS: Danny, your speech was good, but the coffee is still terrible. Some things a president can't fix.
     칼로게로풀로스 부인: 대니, 연설 좋았어. 근데 커피는 여전히 끔찍해. 대통령도 못 고치는 게 있지.
 
-135. DAN: Thank you, Mrs. Kalogeropoulos, because that's the best review I'll get tonight.
+135. DAN: Thank you, Mrs. Kalogeropoulos. That's the best review I'll get tonight.
     댄: 감사해요, 칼로게로풀로스 부인. 오늘 밤 받을 평 중 최고네요.
 
 136. ELENA: Danny, you did well, and I'll tell you the short answer on the balcony in July.
@@ -431,14 +431,14 @@
 139. AISHA: Mr. President, sorry, but there's one call from Ambassador Whitlock, and she says it's the kind of call you want in the car.
     아이샤: 대통령님, 죄송한데 휘틀록 대사 전화가 하나 있어요. 차 안에서 받으셔야 할 종류의 전화래요.
 
-140. WHITLOCK: Mr. President, congratulations, because I watched, and so did someone in Darovo. I heard through the church in Vienna ten minutes ago.
+140. WHITLOCK: Mr. President, congratulations. I watched, and so did someone in Darovo. I heard through the church in Vienna ten minutes ago.
     휘틀록: 대통령님, 축하드려요. 저도 봤고, 다로보의 누군가도 봤대요. 10분 전에 빈의 성당을 통해 들었어요.
 
 141. DAN: What did he say about the speech, Clare?
     댄: 그 사람이 연설에 대해 뭐라고 했어요, 클레어?
 
-142. WHITLOCK: One sentence. From Saran. "My President watched your speech with a translator. He said you are the first American who told him how sure he was. He wants to send you something."
-    휘틀록: 한 문장이요. 사란한테서요. "우리 대통령께서 통역과 함께 당신 연설을 보셨다. 자기가 얼마나 확신하는지 말해 준 첫 미국인이라고 하셨다. 당신에게 뭔가를 보내고 싶어 하신다."
+142. WHITLOCK: It came from Saran, word for word: "My President watched your speech with a translator. He said you are the first American who told him how sure he was. He wants to send you something."
+    휘틀록: 사란한테서 온 말 그대로예요. "우리 대통령께서 통역과 함께 당신 연설을 보셨다. 자기가 얼마나 확신하는지 말해 준 첫 미국인이라고 하셨다. 당신에게 뭔가를 보내고 싶어 하신다."
 
 143. DAN: He wants to send me something? What is it?
     댄: 저한테 뭔가를 보내고 싶다고요? 뭔데요?
