@@ -32,10 +32,10 @@
 006. DAN: "New detention capacity," and a large one, just like Victoria said. I remember.
     댄: "새 구금 수용 능력." 대규모라고 빅토리아가 그랬죠. 기억나요.
 
-007. AISHA: Facts first: this isn't a normal bill, so Ben, explain it like you did for me.
+007. AISHA: Facts first: this isn't a normal bill. Ben, explain it the way you explained it to me.
     아이샤: 사실 먼저요. 이건 평범한 법안이 아니에요. 벤, 저한테 했던 것처럼 설명해 줘요.
 
-008. BEN: Every year Congress has to pass twelve spending bills, called appropriations. There's one for defense, one for health, one for Homeland Security, and so on, because that's how the government gets money.
+008. BEN: Every year Congress has to pass twelve spending bills, called appropriations. There's one for defense, one for health, one for Homeland Security, and so on. That's how the government gets its money.
     벤: 의회는 매년 지출 법안 열두 개를 통과시켜야 해요. 세출 법안이라고 하죠. 국방, 보건, 국토안보 이런 식으로요. 정부는 그렇게 돈을 받아요.
 
 009. DAN: And what if they don't pass them by September thirtieth?
@@ -83,7 +83,7 @@
 023. DAN: Leila, tell me honestly what you want me to do.
     댄: 레일라, 솔직하게 내가 어떻게 하길 바라는지 말해 줘요.
 
-024. LEILA: I want you to vote yes, because it's thirteen thousand patients a year, children, and nurses for two years. I want you to vote yes.
+024. LEILA: I want you to vote yes. It's thirteen thousand patients a year, it's children, and it's nurses for two years. I want you to vote yes.
     레일라: 찬성하길 바라요. 연간 환자 1만 3천 명이에요. 아이들이고, 2년 치 간호사예요. 찬성하셨으면 해요.
 
 025. DAN: You want me to vote for forty thousand private beds.
@@ -110,7 +110,7 @@
 032. AISHA: Dan, Glenn Kasper is on your phone, and it's the whip count.
     아이샤: 댄, 글렌 캐스퍼 전화예요. 표 단속이에요.
 
-033. KASPER: Reardon, I'll be quick, because Thursday is final passage on the minibus and I'm counting. Are you a yes, a no, or a lean?
+033. KASPER: Reardon, I'll be quick. Thursday is final passage on the minibus, and I'm counting. Are you a yes, a no, or a lean?
     캐스퍼: 레이든, 짧게 할게요. 목요일이 미니버스 최종 통과 표결이에요. 지금 세는 중이에요. 찬성, 반대, 아니면 기울어짐?
 
 034. DAN: What's a lean?
@@ -128,20 +128,20 @@
 038. DAN: So I'm number four.
     댄: 그럼 내가 네 번째네요.
 
-039. KASPER: You're number four, and number five shuts down the government. And you have a clinic on page nine-oh-six, so think about that, before, not after.
+039. KASPER: You're number four, and number five shuts down the government. And you have a clinic on page nine-oh-six. Think about that, before, not after.
     캐스퍼: 네 번째죠. 다섯 번째면 정부가 셧다운돼요. 그리고 906쪽에 당신 클리닉이 있어요. 잘 생각해요. 후가 아니라 전에.
 
 040. DAN: Everybody in this building says that, every single person.
     댄: 이 건물 사람들은 다 그 말을 하네요. 한 명도 빠짐없이.
 
-041. KASPER: That's because it's the only rule that works, so good night.
+041. KASPER: That's because it's the only rule that works. Good night.
     캐스퍼: 그게 통하는 유일한 규칙이니까요. 잘 자요.
 
 042. NADIA: It's seven thirty, and she's ready for you. You have twenty minutes, but she'll use eleven, and she's in a good mood, which is not good for you.
     나디아: 일곱 시 반이에요. 기다리고 계세요. 20분인데 11분만 쓰실 거예요. 기분이 좋으신데, 그게 의원님한텐 안 좋아요.
 
-043. VANCE: Congressman, you came before, which is good, because Delores taught you that. Sit down, and the coffee is still bad.
-    밴스: 의원님, 미리 오셨네요. 좋아요. 델로리스가 가르쳤군요. 앉으세요. 커피는 여전히 맛없어요.
+043. VANCE: Congressman, you came before, not after. Good. Delores taught you that. Sit down, and yes, the coffee is still bad.
+    밴스: 의원님, 후가 아니라 전에 오셨네요. 좋아요. 델로리스가 가르쳤군요. 앉으세요. 네, 커피는 여전히 맛없어요.
 
 044. DAN: Madam Speaker, I came to tell you two things before the vote, as you asked.
     댄: 의장님, 말씀하신 대로 표결 전에 두 가지를 말씀드리러 왔습니다.
@@ -152,8 +152,8 @@
 046. DAN: First, on the rule for the minibus, I'll vote yes. I promised you the rules, and I keep promises, even the ones I don't like.
     댄: 첫째, 미니버스 규칙 표결엔 찬성하겠습니다. 규칙은 약속드렸고, 전 약속을 지킵니다. 마음에 안 드는 약속이라도요.
 
-047. VANCE: Good, so what's the second thing?
-    밴스: 좋아요. 그럼 두 번째는요?
+047. VANCE: Good. Now, what's the second thing you came to tell me?
+    밴스: 좋아요. 그럼 말하러 온 두 번째는요?
 
 048. DAN: Second, on final passage, I'll vote no because of the forty thousand beds on page four hundred and twelve. You told me I could vote my district on bills.
     댄: 둘째, 최종 통과엔 반대하겠습니다. 412쪽의 침상 4만 개 때문입니다. 법안은 지역구 뜻대로 투표해도 된다고 하셨으니까요.
@@ -164,8 +164,8 @@
 050. DAN: You didn't say that part.
     댄: 그 부분은 말씀 안 하셨잖아요.
 
-051. VANCE: I never say that part, and everybody learns it the same way, on a Thursday. Congressman, on this bill the rule and the bill are the same vote, and if it fails, the government closes on Monday.
-    밴스: 그 부분은 절대 말 안 해요. 다들 똑같은 방식으로 배우죠. 어느 목요일에. 의원님, 이 법안은 규칙과 법안이 같은 표결이에요. 부결되면 월요일에 정부가 문을 닫아요.
+051. VANCE: I never say that part, and everybody learns it the same way, on a Thursday. Congressman, on this bill a no vote is a vote against keeping the government open, and if it fails, the government closes on Monday.
+    밴스: 그 부분은 절대 말 안 해요. 다들 똑같은 방식으로 배우죠. 어느 목요일에. 의원님, 이 법안에 반대하는 건 정부를 계속 돌리는 데 반대하는 거예요. 부결되면 월요일에 정부가 문을 닫아요.
 
 052. DAN: The whip says you can lose four, and I'm four.
     댄: 원내총무 말이 넷까지 잃어도 된대요. 제가 넷째고요.
@@ -176,14 +176,14 @@
 054. DAN: Are you asking me what I want?
     댄: 저한테 뭘 원하냐고 물으시는 건가요?
 
-055. VANCE: No, because I already gave you what you want on page nine hundred and six: two million four hundred thousand dollars for a clinic in Mott Haven.
+055. VANCE: No. I already gave you what you want, on page nine hundred and six: two million four hundred thousand dollars for a clinic in Mott Haven.
     밴스: 아니요. 원하는 건 이미 드렸어요. 906쪽. 모트 헤이븐 클리닉 240만 달러.
 
 056. DAN: You put that in yourself?
     댄: 그걸 직접 넣으셨어요?
 
 057. VANCE: Your Ms. Haddad wrote a very good request, but a lot of members write good requests, and only some get funded. I decide which ones go in the package, Congressman, and I put yours in.
-    밴스: 해더드 씨가 아주 좋은 요청서를 썼더군요. 좋은 요청서를 쓰는 의원은 많아요. 예산을 받는 건 일부죠. 어떤 게 패키지에 들어갈지는 제가 정해요, 의원님. 당신 걸 넣었어요.
+    밴스: 하다드 씨가 아주 좋은 요청서를 썼더군요. 좋은 요청서를 쓰는 의원은 많아요. 예산을 받는 건 일부죠. 어떤 게 패키지에 들어갈지는 제가 정해요, 의원님. 당신 걸 넣었어요.
 
 058. DAN: So it was a gift.
     댄: 그러니까 선물이었네요.
@@ -200,13 +200,13 @@
 062. DAN: Is that a threat, Madam Speaker?
     댄: 그거 협박입니까, 의장님?
 
-063. VANCE: It's a description, because threats are for people who can't count.
+063. VANCE: It's a description. Threats are for people who can't count.
     밴스: 설명이에요. 협박은 셀 줄 모르는 사람들이 하는 거죠.
 
 064. DAN: Then let me say it plain: I'll vote yes on the rule, because I promised you, and I'll vote no on the bill, because I promised the Bronx. I can't keep both promises by voting yes twice.
     댄: 그럼 쉽게 말씀드리죠. 규칙엔 찬성하겠습니다, 의장님께 약속했으니까요. 법안엔 반대하겠습니다, 브롱크스에 약속했으니까요. 두 번 다 찬성해서는 두 약속을 다 지킬 수 없습니다.
 
-065. VANCE: You told me before, not after, and I'll remember that too, because I remember everything.
+065. VANCE: You told me before, not after, and I'll remember that, too. I remember everything.
     밴스: 후가 아니라 전에 말해 줬군요. 그것도 기억할게요. 난 다 기억하거든요.
 
 066. NADIA: She stood up after eleven minutes, like I said.
@@ -227,19 +227,19 @@
 071. CARLOS: I'm voting yes, and I'm sorry. The Agriculture part has the pecan research money, and El Paso has been waiting four years.
     카를로스: 전 찬성할 거예요. 미안해요. 농업 부분에 피칸 연구비가 있어요. 엘패소가 4년을 기다렸어요.
 
-072. DAN: Don't be sorry, Carlos, because you're voting your district, and I'm voting mine.
+072. DAN: Don't be sorry, Carlos. You're voting your district, and I'm voting mine.
     댄: 미안해하지 마요, 카를로스. 당신은 당신 지역구대로, 난 내 지역구대로 투표하는 거예요.
 
 073. CARLOS: So does that mean I'm doing the dishes this week, or you are?
     카를로스: 그럼 이번 주 설거지는 내가 해요, 당신이 해요?
 
-074. DAN: If it passes, I wash, because that's the rule.
-    댄: 통과되면 내가 닦아요. 그게 규칙이니까.
+074. DAN: If it passes, I wash the dishes. That's the rule, Carlos.
+    댄: 통과되면 설거지는 내가 해요. 그게 규칙이잖아요, 카를로스.
 
 075. BEN: Sir, the rule vote is open for fifteen minutes. This is the procedural vote that decides how the minibus comes to the floor.
     벤: 의원님, 규칙 표결 시작됐습니다. 15분이에요. 미니버스가 본회의에 어떻게 올라올지 정하는 절차 표결이에요.
 
-076. DAN: I'm voting yes, because I told her I would, and I keep promises.
+076. DAN: I'm voting yes. I told her I would, and I keep my promises.
     댄: 찬성할 거예요. 그러겠다고 했으니까. 난 약속은 지켜요.
 
 077. HANK: You're voting yes on the rule? I thought you hated this thing.
@@ -255,7 +255,7 @@
     댄: 여전히 제일 나쁜 부분 같아요. 그쪽은요? 전원 반대예요?
 
 081. HANK: All of them are voting no, because my leader thinks a shutdown hurts your side more. I think it hurts the post office guy in Glasgow, but I'm voting no anyway. It has too few beds for us and too many for you.
-    행크: 전원 반대야. 우리 지도자는 셧다운이 당신네 쪽에 더 타격이라고 생각해. 난 글래스고 우체국 직원한테 타격이라고 보지만. 그래도 반대할 거야. 우리한텐 침상이 너무 적고 당신네한텐 너무 많거든.
+    행크: 전원 반대야. 우리 지도자는 셧다운이 당신네 쪽에 더 타격이라고 생각해. 난 글래즈고 우체국 직원한테 타격이라고 보지만. 그래도 반대할 거야. 우리한텐 침상이 너무 적고 당신네한텐 너무 많거든.
 
 082. BEN: The rule passed, sir, two nineteen to two-eleven, and final passage is in ten minutes.
     벤: 규칙은 통과했습니다, 의원님. 219 대 211. 최종 통과 표결은 10분 뒤예요.
@@ -266,8 +266,8 @@
 084. DAN: Use the one that says no. And June, don't attack the Speaker, just say why.
     댄: 반대라고 하는 걸로 해. 그리고 준, 의장님 공격하지 마. 이유만 말해.
 
-085. JUNE: "I voted no because of page four hundred and twelve. Forty thousand beds, most of them private. I promised the Bronx." That's it. Twenty-two words.
-    준: "412쪽 때문에 반대했습니다. 침상 4만 개, 대부분 민간입니다. 브롱크스에 약속했습니다." 끝. 스물두 단어.
+085. JUNE: "I voted no because of page four hundred and twelve. Forty thousand beds, most of them private. I promised the Bronx." That's it: twenty-one words.
+    준: "412쪽 때문에 반대했습니다. 침상 4만 개, 대부분 민간입니다. 브롱크스에 약속했습니다." 끝. 스물한 단어.
 
 086. LEILA: Dan, wait, before you vote.
     레일라: 댄, 잠깐만요. 투표하기 전에요.
@@ -275,7 +275,7 @@
 087. DAN: Leila, I know, it's the clinic.
     댄: 레일라, 알아요. 클리닉이죠.
 
-088. LEILA: No, listen. On Monday I asked you to vote yes, and I'm taking it back. That's not because I stopped caring about the clinic, but because if you vote yes, I'll never be able to ask my question again with a straight face.
+088. LEILA: No, listen. On Monday I asked you to vote yes, and I'm taking it back. It's not that I stopped caring about the clinic. It's that if you vote yes, I'll never be able to ask my question again with a straight face.
     레일라: 아니요, 들어 봐요. 월요일에 찬성하라고 했던 거, 취소할게요. 클리닉이 중요하지 않아서가 아니에요. 의원님이 찬성하면 전 다시는 제 질문을 떳떳하게 못 할 거예요.
 
 089. DAN: Who does this actually help?
@@ -287,8 +287,8 @@
 091. DAN: Then you've used it now, your one wrong answer for 2029.
     댄: 그럼 이제 다 썼네요. 2029년 오답 한 번.
 
-092. BEN: Final passage is open, sir, so watch the board.
-    벤: 최종 통과 표결 시작입니다, 의원님. 전광판 보세요.
+092. BEN: Final passage is open, sir. Keep your eyes on the board.
+    벤: 최종 통과 표결 시작입니다, 의원님. 전광판에서 눈 떼지 마세요.
 
 093. AISHA: It's two hundred ten yes, two hundred five no, and eighteen not voting. Facts first: our side has three no's already, so you'd be four.
     아이샤: 찬성 210, 반대 205, 미투표 18. 사실 먼저요. 우리 쪽 반대가 벌써 셋이에요. 의원님이 넷째가 돼요.
@@ -305,17 +305,17 @@
 097. AISHA: It's two-sixteen yes and two-twelve no with one minute left. It's going to pass, Dan, because somebody on our side came back.
     아이샤: 찬성 216, 반대 212. 1분 남았어요. 통과될 거예요, 댄. 우리 쪽에서 누가 돌아왔어요.
 
-098. BEN: One of the three the whip lost changed to yes in the last minute, because someone made him an offer.
+098. BEN: One of the three the whip lost switched to yes in the last minute. Somebody made him an offer.
     벤: 원내총무가 잃었던 셋 중 하나가 마지막 1분에 찬성으로 바꿨어요. 누가 제안을 했나 봐요.
 
-099. BEN: The yeas are two hundred seventeen, the nays two hundred twelve. The bill passes.
-    벤: 찬성 217, 반대 212. 법안 통과예요.
+099. BEN: It's over, sir: two hundred seventeen to two hundred twelve. The bill passes.
+    벤: 끝났습니다, 의원님. 217 대 212. 법안 통과예요.
 
 100. CARLOS: It passed, so the government stays open, and you're washing dishes, Reardon.
     카를로스: 통과했어요. 정부는 계속 돌아가요. 그리고 설거지는 당신이에요, 레이든.
 
-101. DAN: I'll wash happily, because it passed without me, so nobody went home without a paycheck.
-    댄: 기꺼이 닦을게요. 나 없이 통과됐으니까 아무도 월급 없이 집에 안 갔잖아요.
+101. DAN: I'll wash happily. It passed without me, and nobody's going home without a paycheck.
+    댄: 기꺼이 닦을게요. 나 없이 통과됐고, 아무도 월급 없이 집에 안 가잖아요.
 
 102. HANK: And what happened to the beds in the end?
     행크: 그래서 결국 침상은 어떻게 됐어?
@@ -338,7 +338,7 @@
 108. DAN: Can't you just tell me on the phone?
     댄: 그냥 전화로 말해 주면 안 돼요?
 
-109. BEN: I'd rather show you, sir, because it's the kind of thing you should see on paper.
+109. BEN: I'd rather show you, sir. It's the kind of thing you should see on paper.
     벤: 직접 보여 드리고 싶어요, 의원님. 종이로 보셔야 하는 거라서요.
 
 110. DAN: Okay, I'm coming in.
@@ -347,7 +347,7 @@
 111. BEN: Here, on page nine ninety-one, is the list of projects for the Bronx, New York. Look where Mott Haven was.
     벤: 여기요. 991쪽, 뉴욕 브롱크스 사업 목록이에요. 모트 헤이븐이 있던 자리를 보세요.
 
-112. DAN: It's not there, because the list skips from Morrisania to Parkchester.
+112. DAN: It's not there. The list skips from Morrisania to Parkchester.
     댄: 없네요. 목록이 모리사니아에서 파크체스터로 건너뛰어요.
 
 113. BEN: It was struck, sir, removed, all two million four hundred thousand dollars. Every other project in the Bronx survived, every single one.
@@ -356,10 +356,10 @@
 114. DAN: So it was just ours.
     댄: 우리 것만이네요.
 
-115. BEN: Just ours, and there's no note, because there's never a note. It just isn't there anymore, like Mr. Odell at the VA.
+115. BEN: Just ours. There's no note, and there's never a note. It just isn't there anymore, like Mr. Odell at the VA.
     벤: 우리 것만이요. 메모도 없어요. 메모는 원래 없어요. 그냥 더 이상 없을 뿐이죠. 보훈부의 오델 씨처럼요.
 
-116. DAN: She told me, "Not every project survives the trip," and she didn't lie, because she described it.
+116. DAN: She told me, "Not every project survives the trip." She didn't lie. She described it.
     댄: 의장님이 말했어요. "모든 사업이 그 여정에서 살아남진 않는다." 거짓말이 아니었어요. 설명이었죠.
 
 117. LEILA: Is it gone? Ben texted me, so I took a cab from Adams Morgan in my pajamas. I need to know if it's really gone.
@@ -369,12 +369,12 @@
     댄: 없어졌어요, 레일라. 미안해요. 991쪽이에요.
 
 119. LEILA: That's two million four hundred thousand dollars, a pediatric wing, and two years of nurses. Yolanda already told her staff, and she ordered a sign.
-    레일라: 240만 달러. 소아 병동. 2년 치 간호사. 욜랜다가 벌써 직원들한테 말했어요. 간판도 주문했고요.
+    레일라: 240만 달러. 소아 병동. 2년 치 간호사. 욜란다가 벌써 직원들한테 말했어요. 간판도 주문했고요.
 
-120. DAN: I know, so I'll call her myself, before she hears it from someone else.
+120. DAN: I know. I'll call her myself, before she hears it from someone else.
     댄: 알아요. 내가 직접 전화할게요. 다른 데서 듣기 전에.
 
-121. LEILA: I'm angry, and I want you to know that, because I'm very angry.
+121. LEILA: I'm angry, and I want you to know it. I'm very angry.
     레일라: 화가 나요. 알아 두셨으면 해요. 아주 많이 화나요.
 
 122. DAN: Are you angry at me?
@@ -387,7 +387,7 @@
     댄: 떠날 거예요? 그게 조건이었잖아요. 내가 중요한 걸 거래로 넘기면.
 
 125. LEILA: You didn't trade it. Somebody took it, because you wouldn't trade. That's different. If you'd voted yes and kept the clinic, I'd be leaving. Now I'm just angry.
-    레일라: 거래한 게 아니잖아요. 당신이 거래를 안 하니까 누가 가져간 거죠. 그건 달라요. 찬성하고 보건소를 지켰으면 떠났을 거예요. 지금은 그냥 화날 뿐이에요.
+    레일라: 거래한 게 아니잖아요. 의원님이 거래를 안 하니까 누가 가져간 거죠. 그건 달라요. 찬성하고 보건소를 지켰으면 떠났을 거예요. 지금은 그냥 화날 뿐이에요.
 
 126. BEN: For what it's worth, ma'am, community project requests open again in February, for next year.
     벤: 참고로 말씀드리면, 지역 사업 요청은 2월에 다시 열려요. 내년 걸로요.
@@ -398,16 +398,16 @@
 128. BEN: I'll fix them, but you don't make many.
     벤: 고칠게요. 실수 별로 안 하시지만요.
 
-129. LEILA: Don't be nice to me right now, Ben, because I can't handle it.
+129. LEILA: Don't be nice to me right now, Ben. I can't handle it.
     레일라: 지금은 친절하게 하지 마요, 벤. 감당이 안 돼요.
 
 130. DAN: Yolanda, it's Dan Reardon, and I'm sorry to call so early on a Saturday. I have to tell you something before you read it.
-    댄: 욜랜다? 댄 레이든이에요. 토요일 아침 일찍 죄송해요. 기사로 읽기 전에 말씀드릴 게 있어요.
+    댄: 욜란다? 댄 레이든이에요. 토요일 아침 일찍 죄송해요. 기사로 읽기 전에 말씀드릴 게 있어요.
 
-131. YOLANDA: It's gone, isn't it? I can hear it in your voice, because I've been doing this thirty years, Congressman, and I know the sound.
+131. YOLANDA: It's gone, isn't it? I can hear it in your voice. I've been doing this for thirty years, Congressman, and I know the sound.
     욜란다: 없어졌죠? 목소리에서 들려요. 이 일 30년 했어요, 의원님. 그 소리 알아요.
 
-132. DAN: It's gone, because it was struck in the final version. I voted against the bill because of the detention beds, and I think that's why, but I can't prove it.
+132. DAN: It's gone. It was struck in the final version. I voted against the bill because of the detention beds, and I think that's why, but I can't prove it.
     댄: 없어졌어요. 최종안에서 삭제됐어요. 구금 침상 때문에 법안에 반대했는데, 그래서인 것 같아요. 증명은 못 하지만요.
 
 133. YOLANDA: You voted no on forty thousand beds, and they took our wing.
@@ -431,8 +431,8 @@
 139. DAN: The basement knows everything, and so does Alexander Avenue.
     댄: 지하실은 다 알죠. 알렉산더 애비뉴도요.
 
-140. DEE: Eleanor collected, that's all. She gave you a gift and you didn't vote for it, so she took it back. It's not personal, because it's the most personal thing in this building, and it's not personal.
-    디: 엘리너가 받아 간 거예요. 그게 다예요. 선물을 줬는데 당신이 찬성 안 했으니까 도로 가져간 거죠. 개인적인 거 아니에요. 이 건물에서 제일 개인적인 일인데, 개인적인 게 아니에요.
+140. DEE: Eleanor collected, that's all. She gave you a gift, you didn't vote for it, so she took it back. It's not personal. It's the most personal thing in this building, and it's still not personal.
+    디: 엘리너가 받아 간 거예요. 그게 다예요. 선물을 줬는데 당신이 찬성 안 했으니까 도로 가져간 거죠. 개인적인 거 아니에요. 이 건물에서 제일 개인적인 일인데, 그래도 개인적인 게 아니에요.
 
 141. DAN: Did I do the right thing, Dee?
     댄: 제가 옳은 일을 한 걸까요, 디?
@@ -446,11 +446,11 @@
 144. DEE: You told her before, not after, and she'll remember that longer than the no. In this town that's worth more than two million dollars, but you just can't spend it yet.
     디: 후가 아니라 전에 말했잖아요. 반대표보다 그걸 더 오래 기억할 거예요. 이 도시에선 그게 2백만 달러보다 가치 있어요. 아직 쓸 수가 없을 뿐이죠.
 
-145. AISHA: Dan, go home, because it's Saturday. The ten a.m. vote is a formality, so you can vote no again and be on the noon train.
-    아이샤: 댄, 집에 가세요. 토요일이에요. 열 시 표결은 형식이에요. 다시 반대하고 정오 기차 타시면 돼요.
+145. AISHA: Dan, go home. It's Saturday. The ten a.m. vote is a formality, and you can vote no again and still make the noon train.
+    아이샤: 댄, 집에 가세요. 토요일이에요. 열 시 표결은 형식이에요. 다시 반대하고도 정오 기차 타실 수 있어요.
 
-146. DAN: I'll vote no again and then go home, because Sunday is Elena's.
-    댄: 다시 반대하고 집에 갈게. 일요일은 엘레나 거니까.
+146. DAN: I'll vote no again and then go home. Sunday is Elena's.
+    댄: 다시 반대하고 집에 갈게. 일요일은 엘레나 거야.
 
 147. BEN: Sir, there's one more thing before you go. I saw it on the weather service at four a.m. There's a storm off the Carolinas that's turning north, and they're saying New York next weekend.
     벤: 의원님, 가시기 전에 하나만 더요. 새벽 네 시에 기상청에서 봤는데, 캐롤라이나 앞바다에 폭풍이 있어요. 북쪽으로 방향을 틀고 있고, 다음 주말에 뉴욕이래요.
@@ -458,7 +458,7 @@
 148. DAN: How big is it?
     댄: 얼마나 커요?
 
-149. BEN: It's big enough that FEMA has a page for it already. I printed it, sir, all thirty-one pages, so I'll read it on the train with you.
+149. BEN: It's big enough that FEMA has a page for it already. I printed it, sir, all thirty-one pages, and I'll read it with you on the train.
     벤: 연방재난관리청이 벌써 페이지를 만들 정도로요. 출력했어요, 의원님. 31쪽이요. 기차에서 같이 읽을게요.
 
 150. DAN: Then let me say it plain, Ben. We lost a clinic this morning, and next weekend we might lose a lot more, so bring the thirty-one pages.
