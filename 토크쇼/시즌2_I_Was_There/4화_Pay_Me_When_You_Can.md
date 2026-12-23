@@ -350,5 +350,5 @@
 | asked + 사람 + whether + 과거 | He asked me whether I was going to stop him. | 045 |
 | kept saying + 주어 + would | She kept saying she'd be back first thing. | 063 |
 | must have + p.p. (과거에 대한 강한 추정) | He must have thought I'd lost my mind. | 071 |
-| wouldn't have + p.p. (그랬을 리 없다) | I wouldn't have turned up empty-handed. | 091 |
+| wouldn't have + p.p. (그러지는 않았을 것이다) | I wouldn't have turned up empty-handed. | 091 |
 | If ... had p.p., would have p.p. | If you'd asked me at ten, I'd have told you exactly what kind of person he was. | 083 |

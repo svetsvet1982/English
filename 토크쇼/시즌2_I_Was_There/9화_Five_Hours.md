@@ -30,7 +30,7 @@
     오마르: 점심 먹었어요. 매달 첫째 수요일이라 늘 같이 점심을 먹거든요.
 
 006. JUNE: He had soup and complained about it. I had the fish and didn't.
-    준: 이 사람은 수프를 먹고 투덜댔고, 나는 생선을 먹고 조용히 있었지.
+    준: 이 사람은 수프를 먹고 투덜댔고, 저는 생선을 먹고 조용히 있었어요.
 
 007. THEO: Who pays?
     테오: 계산은 누가 해요?
@@ -45,13 +45,13 @@
     테오: 대니얼, 얼굴이 말이 아니에요. 잠은 잤어요?
 
 011. DANIEL: Enough. Late night, that's all.
-    대니얼: 잘 만큼요. 좀 늦게 잤을 뿐이에요.
+    대니얼: 잘 만큼. 좀 늦게 잤을 뿐이야.
 
 012. THEO: Did you listen to it again?
     테오: 그거 다시 들었어요?
 
 013. DANIEL: It's in my desk drawer. I've got a show to do.
-    대니얼: 책상 서랍에 있어요. 방송부터 해야죠.
+    대니얼: 책상 서랍에 있어. 방송부터 해야지.
 
 014. JUNE: Listen to what?
     준: 뭘 들어요?
@@ -63,7 +63,7 @@
     테오: 그리고 베스가 사무실로 전화했어요. 두 번요.
 
 017. DANIEL: If she calls again, I'm in the studio.
-    대니얼: 또 오면 스튜디오에 있다고 해 줘요.
+    대니얼: 또 오면 스튜디오에 있다고 해 줘.
 
 018. OMAR: Before we go in, one thing. When you ask who cried, she's going to say me.
     오마르: 들어가기 전에 하나만요. 누가 울었냐고 물으시면, 이분은 저라고 할 거예요.
@@ -88,7 +88,7 @@
 024. DANIEL: Did you know each other before that night?
     대니얼: 그날 밤 전에 서로 아는 사이였습니까?
 
-025. JUNE: Not at all, and we didn't hit it off at once. I'd been visiting my solicitor, who works far too late, and this man got in on the ninth floor.
+025. JUNE: Not at all, and we didn't hit it off at once. I'd been visiting my lawyer, who works far too late, and this man got in on the ninth floor.
     준: 전혀요. 처음부터 죽이 맞은 것도 아니었고요. 저는 야근이 지나치게 잦은 변호사를 만나고 오는 길이었고, 이 사람이 구 층에서 탔어요.
 
 026. OMAR: I held the door for her. That's the sum of what I'd done in her life.
@@ -148,7 +148,7 @@
 044. DANIEL: Mrs. Porter, what did you give him in return?
     대니얼: 포터 부인, 부인께서는 답례로 무엇을 들려주셨습니까?
 
-045. JUNE: I told him why I was seeing a solicitor so late on a Friday. My husband had died in the spring, and I couldn't bear to go through his papers at the kitchen table where he used to sit.
+045. JUNE: I told him why I was seeing a lawyer so late on a Friday. My husband had died in the spring, and I couldn't bear to go through his papers at the kitchen table where he used to sit.
     준: 금요일 그 늦은 시간에 변호사를 만난 이유를요. 남편이 봄에 세상을 떠났는데, 그이가 앉던 부엌 식탁에서는 도저히 서류를 들여다볼 수가 없었어요.
 
 046. DANIEL: I'm sorry. Did that bring you closer?
@@ -235,8 +235,8 @@
 073. DANIEL: So how did the lunches begin?
     대니얼: 그럼 점심 모임은 어떻게 시작됐습니까?
 
-074. JUNE: I found his handkerchief in my bag. It had been washed by no one for several months, so I looked up the accountants on the ninth floor.
-    준: 가방에서 이 사람 손수건을 발견했어요. 몇 달째 아무도 안 빤 상태라, 구 층의 회계 사무소를 찾아봤죠.
+074. JUNE: I found his handkerchief in my bag. Nobody had washed it in weeks, so I looked up the accountants on the ninth floor.
+    준: 가방에서 이 사람 손수건을 발견했어요. 몇 주째 안 빤 상태라, 구 층의 회계 사무소를 찾아봤죠.
 
 075. DANIEL: Did you ever call your brother, Mr. Haddad?
     대니얼: 하다드 씨, 형님께는 전화하셨습니까?
@@ -292,7 +292,7 @@
     대니얼: 제 일을 했을 뿐이에요.
 
 092. JUNE: Maybe. I must have dozed off for part of that night, you know. There's a stretch I simply don't have.
-    준: 그럴지도요. 그런데 나는 그날 밤 잠깐 졸았던 게 틀림없어요. 통째로 없는 구간이 있거든.
+    준: 그럴지도요. 그런데 나는 그날 밤 잠깐 졸았던 게 틀림없어요. 통째로 없는 구간이 있거든요.
 
 093. DANIEL: Does that worry you?
     대니얼: 그게 걱정되지 않으세요?
@@ -310,13 +310,13 @@
     테오: 대니얼, 이젠 베스가 저한테 문자했어요. "아빠가 일요일에 우리 둘 다 오라신다고 전해 주세요."
 
 098. DANIEL: Tell her I'm working.
-    대니얼: 일한다고 해요.
+    대니얼: 일한다고 해.
 
 099. THEO: You're not. I make the schedule.
     테오: 일 없잖아요. 일정은 제가 짜는데.
 
 100. DANIEL: Then don't tell her anything. I'll answer it myself. Just not tonight.
-    대니얼: 그럼 아무 말도 하지 마요. 내가 직접 답할게요. 다만 오늘 밤은 아니에요.
+    대니얼: 그럼 아무 말도 하지 마. 내가 직접 답할게. 다만 오늘 밤은 아니야.
 
 ---
 
@@ -332,7 +332,7 @@
 | 4 | open up (to) | 속마음을 털어놓다 | 043 |
 | 5 | bond over | ~을 계기로 친해지다 | 047 |
 | 6 | look out for | 살피고 챙기다 | 051, 052 |
-| 7 | She swears that ~ | 그는 ~라고 굳게 주장한다 | 058 |
+| 7 | She swears that ~ | 그 사람은 ~라고 굳게 주장한다 | 058 |
 | 8 | stay in touch | 계속 연락하고 지내다 | 081 |
 | 9 | must have dozed off | 깜빡 졸았던 게 틀림없다 | 092 |
 | 10 | hit it off | 금세 죽이 맞다 | 025 |

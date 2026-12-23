@@ -80,7 +80,7 @@
     대니얼: 안녕하십니까. 십삼 주 전, 이 프로그램의 첫 손님은 화면이 꺼지기 전 마지막으로 본 것을 들려주셨습니다.
 
 022. DANIEL: Tonight, he's come back. Samuel Reyes was the controller on duty. Samuel, welcome back.
-    대니얼: 오늘 그분이 다시 오셨습니다. 당직 관제사였던 새뮤얼 레예스 씨입니다. 새뮤얼, 다시 오신 걸 환영합니다.
+    대니얼: 오늘 그분이 다시 오셨습니다. 당직 관제사였던 새뮤얼 레이예스 씨입니다. 새뮤얼, 다시 오신 걸 환영합니다.
 
 023. SAMUEL: Thank you. I wish I could say it's nice to be here.
     새뮤얼: 감사합니다. 나와서 좋다고 말할 수 있으면 좋겠네요.
@@ -181,8 +181,8 @@
 055. SAMUEL: I did. By then, a yellow light from Northgate was the most usual thing in the room. I couldn't tell you that the first time.
     새뮤얼: 적었습니다. 그때는 노스게이트의 노란불이 그 방에서 제일 흔한 일이었어요. 처음 나왔을 때는 그 말을 못 했고요.
 
-056. DANIEL: Did you take the hint?
-    대니얼: 그 뜻을 받아들였습니까?
+056. DANIEL: Going back to your manager: did you take the hint?
+    대니얼: 관리자 얘기로 돌아가서, 그 뜻을 받아들이셨습니까?
 
 057. SAMUEL: Gratefully. That's the ugly part. I wanted to be told to shut up.
     새뮤얼: 고맙게 받았죠. 그게 추한 부분이에요. 입 다물라는 말을 듣고 싶었으니까요.
@@ -247,8 +247,8 @@
 077. DANIEL: You're setting the record straight. What do you expect to happen now?
     대니얼: 기록을 바로잡고 계신 겁니다. 이제 무슨 일이 있을 거라고 보십니까?
 
-078. SAMUEL: The review office may want to question me. Some neighbors may stop waving. I can't gloss over either of those. I've also got to tell my old crew, who had to learn it from a television.
-    새뮤얼: 감사실에서 저를 조사하려 할 수 있고, 어떤 이웃은 손 인사를 안 하겠죠. 어느 쪽도 대충 넘길 수는 없어요. 텔레비전을 보고 알게 됐을 옛 동료들에게도 말해야 하고요.
+078. SAMUEL: The review office may want to question me. Some neighbors may stop waving. I can't gloss over either of those. I've also got to tell my old crew, who are hearing it from a television.
+    새뮤얼: 감사실에서 저를 조사하려 할 수 있고, 어떤 이웃은 손 인사를 안 하겠죠. 어느 쪽도 대충 넘길 수는 없어요. 지금 텔레비전으로 듣고 있을 옛 동료들에게도 말해야 하고요.
 
 079. DANIEL: Is it worth it?
     대니얼: 그럴 가치가 있습니까?
@@ -269,7 +269,7 @@
     새뮤얼: 아직도 여덟 시 사십육 분을 생각하냐고는 안 물으셨네요. 별로 안 해요. 늘 여덟 시 칠 분이에요.
 
 085. DANIEL: Samuel Reyes, thank you. Next week, several of our guests return, and we'll ask whose memory is right. Good night.
-    대니얼: 새뮤얼 레예스 씨, 감사합니다. 다음 주에는 손님 몇 분이 다시 모여, 누구의 기억이 맞는지 묻겠습니다. 안녕히 계십시오.
+    대니얼: 새뮤얼 레이예스 씨, 감사합니다. 다음 주에는 손님 몇 분이 다시 모여, 누구의 기억이 맞는지 묻겠습니다. 안녕히 계십시오.
 
 ## ③ 방송 후
 
@@ -283,13 +283,13 @@
     테오: 얼마든지 계세요. 전 경리팀이랑 전기료 가지고 싸우러 갈게요.
 
 089. SAMUEL: What did your father say, after he said he liked your version?
-    새뮤얼: 아버님이 당신 얘기가 마음에 든다고 하신 다음에는 뭐라고 하셨어요?
+    새뮤얼: 아버님이 그 얘기가 마음에 든다고 하신 다음에는 뭐라고 하셨어요?
 
 090. DANIEL: He said the neighbor downstairs came up with water and a candle around ten. He was all right. He was also waiting. They played cards until the candle burned down, and he kept looking at the door.
     대니얼: 열 시쯤 아래층 이웃이 물이랑 초를 들고 올라왔대요. 괜찮으셨대요. 그리고 기다리셨대요. 초가 다 탈 때까지 카드를 치셨는데, 자꾸 문 쪽을 보셨대요.
 
 091. SAMUEL: For you.
-    새뮤얼: 당신을요.
+    새뮤얼: 대니얼을 기다리신 거네요.
 
 092. DANIEL: He left the door unlocked until daylight. That's the part I didn't know.
     대니얼: 날이 밝을 때까지 문을 안 잠그셨대요. 그건 제가 몰랐던 부분이에요.

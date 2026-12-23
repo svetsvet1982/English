@@ -54,13 +54,13 @@
     테오: 대니얼, 잠깐만요. 최종회 일정에 승인이 필요해요.
 
 014. DANIEL: Later. Has the engineer asked about the archive clip for tonight?
-    대니얼: 나중에요. 오늘 쓸 자료 화면은 기술 감독이 물어봤어요?
+    대니얼: 나중에. 엔지니어가 오늘 쓸 자료 음원 얘기 물어봤어?
 
 015. THEO: There isn't a clip tonight. Are you thinking of the tape?
     테오: 오늘은 자료가 없는데요. 테이프 생각하고 있어요?
 
 016. DANIEL: I'm not thinking of anything.
-    대니얼: 아무 생각도 안 해요.
+    대니얼: 아무 생각도 안 해.
 
 017. EDDIE: I recognize that face. I wore it for about ten years.
     에디: 그 표정 알아요. 제가 십 년쯤 하고 다녔거든요.
@@ -140,7 +140,7 @@
     에디: 일이 밀린 건 알았죠. 다섯 팀 몫을 세 팀이 했고, 다들 어딘가에서는 대충 넘어갔어요.
 
 042. DANIEL: Including you?
-    대니얼: 당신도 포함해서요?
+    대니얼: 월시 씨도 포함해서요?
 
 043. EDDIE: Including me. It was never a relay, I want to be clear about that. But I had once initialed a visual inspection from the window of my truck, so I'm in no position to act shocked.
     에디: 저도요. 계전기는 한 번도 아니었다는 건 분명히 해 두죠. 하지만 트럭 창문으로 보고 육안 점검란에 서명한 적이 있으니, 놀란 척할 자격은 없습니다.
@@ -182,7 +182,7 @@
     에디: 없습니다. 그래서 삭제 지시를 받았느냐고 물으시면 조심해서 답해야 해요. 제가 들은 지시는 깔끔하게 하라는 거였습니다.
 
 056. DANIEL: And you removed it.
-    대니얼: 그리고 당신이 삭제하셨군요.
+    대니얼: 그리고 직접 삭제하셨군요.
 
 057. EDDIE: I did, with my own finger. It took one key.
     에디: 제가요, 제 손가락으로요. 키 하나면 됐습니다.
@@ -206,7 +206,7 @@
     에디: 절반만 맞아요. 그 사람은 유월에 눈감았고, 저는 팔월에 눈감았습니다.
 
 064. DANIEL: His signature caused harm. Did your deletion?
-    대니얼: 그분의 서명은 피해를 낳았습니다. 당신의 삭제도 그랬습니까?
+    대니얼: 그분의 서명은 피해를 낳았습니다. 월시 씨가 지운 것도 그랬습니까?
 
 065. EDDIE: It didn't switch off a single light, because the lights were already back on. What it did mean was that for ten years nobody had to ask who else was skipping tests, or on which equipment.
     에디: 그때는 이미 불이 다시 들어왔으니 전등 하나 끈 건 없죠. 하지만 그 때문에 십 년 동안, 또 누가 어떤 설비의 시험을 건너뛰는지 아무도 묻지 않아도 됐어요.
@@ -224,7 +224,7 @@
     에디: 없습니다. 제 기억뿐인데, 그게 증거라고 하기 어렵다는 건 압니다.
 
 070. DANIEL: Then why should anyone believe you?
-    대니얼: 그렇다면 사람들이 왜 당신 말을 믿어야 합니까?
+    대니얼: 그렇다면 사람들이 왜 월시 씨 말을 믿어야 합니까?
 
 071. EDDIE: Ask for the test sheet. If the company still has it, there's a signature on the front and no numbers anywhere.
     에디: 시험지를 요구해 보세요. 회사에 아직 있다면, 앞면에 서명은 있고 수치는 어디에도 없을 겁니다.
@@ -295,28 +295,28 @@
     테오: 대니얼, 온라인판 때문에 편집자가 의견을 달래요. 잘라 낼 부분 있어요?
 
 093. DANIEL: Cut the part where I say I set off the minute the lights went. No, wait, that's from the first show.
-    대니얼: 불 나가자마자 출발했다고 한 부분 잘라 줘요. 아니, 잠깐, 그건 첫 방송이었지.
+    대니얼: 불 나가자마자 출발했다고 한 부분 잘라 줘. 아니, 잠깐, 그건 첫 방송이었지.
 
 094. THEO: You want something cut from the first episode? It's been online for weeks.
     테오: 첫 회에서 뭘 빼고 싶다고요? 올라간 지 몇 주나 됐는데.
 
 095. DANIEL: It's not wrong, exactly. It's just more detail than we need. Couldn't we leave it out?
-    대니얼: 꼭 틀렸다는 건 아니에요. 굳이 필요 없는 세부라는 거죠. 그냥 빼면 안 돼요?
+    대니얼: 꼭 틀렸다는 건 아니야. 굳이 필요 없는 세부라는 거지. 그냥 빼면 안 돼?
 
 096. THEO: So we'd keep it clean?
     테오: 깔끔하게 가자는 거예요?
 
 097. DANIEL: Don't. That's not what I said.
-    대니얼: 그러지 마요. 그런 말 안 했어요.
+    대니얼: 그러지 마. 그런 말 안 했어.
 
 098. THEO: No. You said "leave it out." Do you want me to do it?
     테오: 그렇죠. "빼자"고 했죠. 해 줄까요?
 
 099. DANIEL: No. Leave it where it is. Leave the whole thing exactly as I said it, and don't let me ask you again.
-    대니얼: 아니요. 그대로 둬요. 내가 말한 그대로 전부 두고, 내가 또 부탁해도 들어주지 마요.
+    대니얼: 아니. 그대로 둬. 내가 말한 그대로 전부 두고, 내가 또 부탁해도 들어주지 마.
 
 100. DANIEL: Beth's calling. It's still ringing. Theo, how long does a phone ring before it gives up?
-    대니얼: 베스 전화예요. 아직 울리네요. 테오, 전화는 몇 번이나 울리다가 포기하죠?
+    대니얼: 베스 전화야. 아직 울리네. 테오, 전화는 얼마나 울리다가 포기해?
 
 ---
 

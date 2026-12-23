@@ -76,7 +76,7 @@
 
 ## ② 본방송
 
-021. DANIEL: Good evening, and welcome to I Was There. Tonight's guest wasn't stuck in a lift or a tunnel that night.
+021. DANIEL: Good evening, and welcome to I Was There. Tonight's guest wasn't stuck in an elevator or a tunnel that night.
     대니얼: 안녕하십니까, 〈아이 워즈 데어〉입니다. 오늘의 손님은 그날 밤 승강기나 터널에 갇힌 분이 아닙니다.
 
 022. DANIEL: Nadia Okafor was a records clerk at the power company, and for ten years she has kept something. Welcome.
@@ -146,7 +146,7 @@
     나디아: 한 번도요. 그럴 필요가 없었죠. 저는 계약직이었고 재계약이 구월이었거든요.
 
 044. DANIEL: What exactly was at stake for you?
-    대니얼: 당신에게 정확히 무엇이 걸려 있었습니까?
+    대니얼: 나디아 씨에게 정확히 무엇이 걸려 있었습니까?
 
 045. NADIA: Rent, childcare, and my mother's prescriptions. I could have lost all of it over one sheet of paper. My daughter's father had left, so there was nobody to catch us.
     나디아: 집세, 보육비, 어머니 약값이요. 종이 한 장 때문에 전부 잃을 수도 있었어요. 아이 아빠는 떠난 뒤라 우리를 받쳐 줄 사람이 없었어요.
@@ -175,11 +175,11 @@
 053. DANIEL: And the second?
     대니얼: 두 번째는요?
 
-054. NADIA: When I heard that the man on duty had been blamed in the canteen. No one said it officially. They just stopped saving him a seat. A man who used to get a birthday cake ate alone by the vending machine.
+054. NADIA: When I heard that the man on duty had been blamed in the cafeteria. No one said it officially. They just stopped saving him a seat. A man who used to get a birthday cake ate alone by the vending machine.
     나디아: 당직이었던 분이 구내식당에서 탓을 듣고 있다는 걸 알았을 때요. 공식적으로 말한 사람은 없어요. 그냥 그분 자리를 안 맡아 주게 됐죠. 생일이면 케이크를 받던 분이 자판기 옆에서 혼자 밥을 먹었어요.
 
 055. DANIEL: Did you save him one?
-    대니얼: 당신은 자리를 맡아 주셨나요?
+    대니얼: 나디아 씨는 자리를 맡아 주셨나요?
 
 056. NADIA: No. I looked at my tray. I think about that tray more than I think about the log.
     나디아: 아뇨. 제 식판만 봤어요. 저는 기록보다 그 식판을 더 자주 생각해요.
@@ -221,7 +221,7 @@
     나디아: 아주 늦은 고발자죠. 호루라기는 경기가 안 끝났을 때 부는 거잖아요.
 
 069. DANIEL: Where is the log now, apart from in your hands?
-    대니얼: 당신 손에 있는 것 말고, 기록은 지금 어디 있습니까?
+    대니얼: 나디아 씨 손에 있는 것 말고, 기록은 지금 어디 있습니까?
 
 070. NADIA: With a lawyer, and on Monday with the city's review office. I wasn't going to stick my neck out with only one copy. I've had ten years to think about how things disappear in that building.
     나디아: 변호사에게 있고, 월요일에는 시 감사실로 갑니다. 사본 하나만 들고 목을 내놓을 생각은 없었어요. 그 건물에서 물건이 어떻게 사라지는지 생각할 시간이 십 년 있었거든요.
@@ -295,7 +295,7 @@
     대니얼: 십 년 동안 알고 있었어?
 
 093. BETH: I wrote it in my notebook: six fifteen. But you told it so well that I thought I must have got it wrong.
-    베스: 내 수첩에 적어 놨어, 여섯 시 십오 분. 근데 오빠가 하도 그럴듯하게 말해서, 내가 잘못 적었나 보다 했지.
+    베스: 내 공책에 적어 놨어, 여섯 시 십오 분. 근데 오빠가 하도 그럴듯하게 말해서, 내가 잘못 적었나 보다 했지.
 
 094. DANIEL: You didn't. I think I was at the bar until three.
     대니얼: 네가 맞아. 난 세 시까지 바에 있었던 것 같아.

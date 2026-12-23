@@ -65,8 +65,8 @@
 017. THEO: Fine by me. That gives our lawyer one less thing to faint about.
     테오: 저야 좋죠. 우리 변호사가 기절할 일이 하나 줄었네요.
 
-018. DANIEL: A maternity nurse told us she copied your voice that night. She'd just delivered a baby.
-    대니얼: 분만실 간호사 한 분이 그날 밤 선생님 목소리를 따라 했다고 하셨어요. 아기를 받은 직후였고요.
+018. DANIEL: A maternity nurse told us she copied your voice that night. She was delivering a baby at the time.
+    대니얼: 분만실 간호사 한 분이 그날 밤 선생님 목소리를 따라 했다고 하셨어요. 그때 아기를 받던 중이었고요.
 
 019. ROSIE: She copied me? Honey, I was copying my mother.
     로지: 내 목소리를 따라 했다고? 어머, 나는 우리 엄마를 따라 하고 있었는데.

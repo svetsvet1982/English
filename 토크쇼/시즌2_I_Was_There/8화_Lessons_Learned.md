@@ -57,19 +57,19 @@
     헬렌: 피해 갔으면 하는 건 많아요. 그래도 피하지 마세요.
 
 015. DANIEL: All right. Theo, has anything come for me? Rosie said she was sending something.
-    대니얼: 알겠습니다. 테오, 저한테 온 거 없어요? 로지가 뭘 보낸다고 했는데.
+    대니얼: 알겠습니다. 테오, 나한테 온 거 없어? 로지가 뭘 보낸다고 했는데.
 
 016. THEO: Rosie from the radio? There's an envelope at the front desk. It feels like a cassette.
     테오: 라디오의 로지요? 안내 데스크에 봉투가 있어요. 만져 보니 카세트테이프 같던데요.
 
 017. DANIEL: She's been going through her tapes. It's probably a clip for the finale.
-    대니얼: 예전 녹음들을 뒤지고 있거든요. 아마 최종회에 쓸 클립일 거예요.
+    대니얼: 예전 녹음들을 뒤지고 있거든. 아마 최종회에 쓸 클립일 거야.
 
 018. THEO: Do you want it now?
     테오: 지금 갖다줄까요?
 
 019. DANIEL: No, after. I've got a mayor to question.
-    대니얼: 아니요, 끝나고요. 지금은 추궁해야 할 시장님이 계셔서.
+    대니얼: 아니, 끝나고. 지금은 추궁해야 할 시장님이 계셔서.
 
 020. HELEN: Former. But by all means, question.
     헬렌: '전' 시장이요. 하지만 얼마든지 추궁하세요.
@@ -256,8 +256,8 @@
 080. DANIEL: Is there a risk that you're judging yourself with knowledge you didn't have?
     대니얼: 당시에는 몰랐던 것을 잣대로 지금의 자신을 판단할 위험은 없습니까?
 
-081. HELEN: A small one. But I did know it was thirty-six degrees, and I did know what I didn't know.
-    헬렌: 조금은 있죠. 하지만 기온이 삼십육 도라는 건 알았고, 제가 뭘 모르는지도 알았어요.
+081. HELEN: A small one. But I did know it was ninety-five degrees, and I did know what I didn't know.
+    헬렌: 조금은 있죠. 하지만 기온이 화씨 95도라는 건 알았고, 제가 뭘 모르는지도 알았어요.
 
 082. DANIEL: Many of us remember that night as something that simply happened to us.
     대니얼: 우리 대부분은 그날 밤을 그저 닥친 일로 기억합니다.
@@ -289,7 +289,7 @@
     테오: 자리 비켜 줄까요?
 
 091. DANIEL: No, stay. It won't be anything. Half the city called her that night.
-    대니얼: 아니, 있어요. 별거 아닐 거예요. 그날 밤 도시의 절반이 로지한테 전화했는데요.
+    대니얼: 아니, 있어. 별거 아닐 거야. 그날 밤 도시의 절반이 로지한테 전화했는데.
 
 092. ROSIE: (on tape) WPEL, you're on the line. Who's this, and where are you calling from?
     로지: (녹음) WPEL입니다, 연결됐어요. 누구시고 어디서 거시는 거죠?
@@ -300,23 +300,23 @@
 094. ROSIE: (on tape) Can you get over there, Danny?
     로지: (녹음) 거기 가 볼 수 있어요, 대니?
 
-095. DANIEL: (on tape) Yeah. Soon. I'll just wait till it cools down a bit.
-    대니얼: (녹음) 네. 좀 있다가요. 조금만 선선해지면 갈게요.
+095. DANIEL: (on tape, laughing) Yeah. Soon. I'll just wait till it cools down a bit.
+    대니얼: (녹음, 웃으며) 네. 좀 있다가요. 조금만 선선해지면 갈게요.
 
 096. THEO: Daniel?
     테오: 대니얼?
 
 097. DANIEL: That could be anyone. There must have been a hundred Dannys with fathers on the fifth floor.
-    대니얼: 누구일 수도 있어요. 오 층에 아버지가 사는 대니가 백 명은 됐을 거예요.
+    대니얼: 누구일 수도 있어. 오 층에 아버지가 사는 대니가 백 명은 됐을 거야.
 
 098. THEO: It could. He laughs like you, though.
-    테오: 그럴 수도 있죠. 그런데 웃는 게 당신 같아요.
+    테오: 그럴 수도 있죠. 그런데 웃는 게 대니얼 같아요.
 
 099. DANIEL: I was at his door before eleven. I remember the stairs. I remember my feet.
-    대니얼: 열한 시 전에 아버지 문 앞에 있었어요. 계단이 기억나요. 발이 아팠던 것도요.
+    대니얼: 열한 시 전에 아버지 문 앞에 있었어. 계단이 기억나. 발이 아팠던 것도.
 
 100. DANIEL: Play it again, Theo. No. Don't. Just turn it off and give me the tape.
-    대니얼: 다시 틀어 줘요, 테오. 아니, 틀지 마요. 그냥 끄고 테이프 줘요.
+    대니얼: 다시 틀어 줘. 아니, 틀지 마. 그냥 끄고 테이프 줘.
 
 ---
 

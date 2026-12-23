@@ -212,7 +212,7 @@
     애나: 손전등을 들고 있던 분이 울음을 터뜨려서, 불빛이 온 천장을 헤맸어요.
 
 066. DANIEL: And where was your doctor while all of this was happening? When did he arrive?
-    대니얼: 이 모든 일이 벌어지는 동안 의사는 언제 도착했습니까?
+    대니얼: 이 모든 일이 벌어지는 동안 의사는 어디 있었습니까? 언제 도착했죠?
 
 067. ANA: He rushed in at about half past eleven, just as the power came back on our floor. He looked around and asked if we needed him.
     애나: 열한 시 반쯤 뛰어 들어왔어요. 마침 우리 층에 전기가 다시 들어왔을 때였죠. 둘러보더니 자기가 필요하냐고 묻더라고요.

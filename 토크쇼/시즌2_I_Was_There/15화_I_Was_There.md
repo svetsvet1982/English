@@ -57,7 +57,7 @@
     대니얼: 바나나 반 개요. 테오, 왔어?
 
 015. THEO: Front row of the gallery. Your sister's holding his coat, and he's complaining about the seat.
-    테오: 방청석 맨 앞줄이요. 동생이 외투 들고 있고, 아버님은 자리 불평 중이셔요.
+    테오: 방청석 맨 앞줄이요. 동생이 외투 들고 있고, 아버님은 자리 불평 중이세요.
 
 016. SOPHIE: Are you nervous, Mr. Brooks?
     소피: 긴장되세요, 브룩스 씨?
@@ -89,7 +89,7 @@
     새뮤얼: 그랬겠죠. 지금은 감사실이 기록을 갖고 있고, 여덟 시 칠 분은 제 말과 일치합니다.
 
 025. DANIEL: Does it agree with everything you remember?
-    대니얼: 당신이 기억하는 것 전부와 일치합니까?
+    대니얼: 기억하시는 것 전부와도 일치합니까?
 
 026. SAMUEL: Not quite. I'd have sworn the call that distracted me was long. It lasted four minutes. The log has it starting at eight eleven and finishing at eight fifteen.
     새뮤얼: 그렇진 않아요. 저를 붙잡은 그 전화가 길었다고 맹세라도 했을 텐데, 사 분이었더군요. 기록에는 여덟 시 십일 분에 시작해 십오 분에 끝난 걸로 돼 있어요.
@@ -107,16 +107,16 @@
     타일러: 그렇게도 표현할 수 있겠네요.
 
 031. DANIEL: Tyler, what happened when the flashlight found you?
-    대니얼: 타일러, 손전등 빛이 당신을 비췄을 때 무슨 일이 있었습니까?
+    대니얼: 타일러, 손전등 불빛에 비쳤을 때 무슨 일이 있었습니까?
 
 032. TYLER: I sat down on the curb like I was told. I said it was insulin for Mrs. Alvarez, and she said, "Sure it is."
-    타일러: 시키는 대로 길가에 앉았어요. 앨버레즈 아주머니 인슐린이라고 했더니 경관님이 "퍽도 그러시겠지"라더군요.
+    타일러: 시키는 대로 길가에 앉았어요. 알바레스 아주머니 인슐린이라고 했더니 경관님이 "어련하시겠어"라더군요.
 
 033. DANIEL: Michelle?
     대니얼: 미셸은요?
 
 034. MICHELLE: I don't have "Sure it is." I have him shooting up at me, and I put it together from one quick movement in the dark.
-    미셸: 제 기억에 "퍽도 그러시겠지"는 없어요. 벌떡 솟구치던 모습은 있고요. 어둠 속의 빠른 움직임 하나를 가지고 짜 맞춘 거죠.
+    미셸: 제 기억에 "어련하시겠어"는 없어요. 벌떡 솟구치던 모습은 있고요. 어둠 속의 빠른 움직임 하나를 가지고 짜 맞춘 거죠.
 
 035. TYLER: The hood of your car was hot, and the bag was on it. I took one step.
     타일러: 차 보닛이 뜨거웠고 그 위에 봉투가 있었어요. 저는 한 발짝 뗐고요.
@@ -140,7 +140,7 @@
     미셸: 맞아요, 제가 바로잡겠습니다. 제가 본 건 한 사람이 일어서는 모습이었어요. '빠르게'는 제가 느낀 거지, 잰 것처럼 내놓을 수는 없죠.
 
 042. TYLER: And "Sure it is"? You told me that you'd heard me, so what did you think you said back?
-    타일러: 그럼 "퍽도 그러시겠지"는요? 제 말을 들었다고 하셨잖아요. 뭐라고 대꾸했다고 생각하세요?
+    타일러: 그럼 "어련하시겠어"는요? 제 말을 들었다고 하셨잖아요. 뭐라고 대꾸했다고 생각하세요?
 
 043. MICHELLE: If you've got it, I probably said it. That doesn't square with what I told myself about being careful. I'd been telling people for ten years that I check everything twice.
     미셸: 그쪽 기억에 있다면 아마 말했겠죠. 조심스럽게 일했다고 스스로 말해 온 것과는 맞지 않네요. 저는 십 년 동안 뭐든 두 번 확인하는 사람이라고 말하고 다녔거든요.
@@ -170,10 +170,10 @@
     타일러: 속도는 좋아요. 그 단어는 안 돼요.
 
 052. DANIEL: Rosie, you have something the rest of us don't. A recording.
-    대니얼: 로지, 당신에게는 우리에게 없는 것이 있죠. 녹음입니다.
+    대니얼: 로지, 우리에게는 없는 걸 갖고 계시죠. 녹음입니다.
 
-053. ROSIE: Boxes of them. Tape doesn't care how you'd like to have sounded.
-    로지: 몇 상자나 있죠. 테이프는 당신이 어떻게 들렸으면 좋았을지 따위는 신경 안 써요.
+053. ROSIE: A whole shoebox of them. Tape doesn't care how you'd like to have sounded.
+    로지: 신발 상자로 하나 가득이지. 테이프는 본인이 어떻게 들렸으면 좋았을지 따위는 신경 안 써.
 
 054. DANIEL: Would you play the one from ten past one?
     대니얼: 새벽 한 시 십 분 것을 틀어 주시겠습니까?
@@ -185,13 +185,13 @@
     대니얼: 트세요.
 
 057. ROSIE: Here's me. "WPEL, you're on the line. Who's this, and where are you calling from?"
-    로지: 먼저 나야. "WPEL입니다, 연결되셨어요. 누구시고, 어디서 거시는 거예요?"
+    로지: 먼저 나야. "WPEL입니다, 연결됐어요. 누구시고 어디서 거시는 거죠?"
 
 058. DANIEL: (on tape) It's Danny. I'm at the Anchor. I can't get hold of my dad, and he's on the fifth floor.
-    대니얼: (녹음) 대니예요. 앵커 바에 있어요. 아버지랑 연락이 안 되는데, 오 층에 계세요.
+    대니얼: (녹음) 대니예요. 앵커 바에 있어요. 아버지랑 연락이 안 돼요. 오 층에 사시는데.
 
-059. DANIEL: That's me. She asked if I could get over there, and I said, "Soon. I'll just wait till it cools down."
-    대니얼: 저 사람이 접니다. 가 볼 수 있겠냐고 묻자 저는 "곧요. 좀 시원해지면 갈게요"라고 했습니다.
+059. DANIEL: That's me. She asked if I could get over there, and I said, "Soon. I'll just wait till it cools down a bit."
+    대니얼: 저 사람이 접니다. 가 볼 수 있겠냐고 묻자 저는 "곧요. 조금만 선선해지면 갈게요"라고 했습니다.
 
 060. DANIEL: I told you I was at his door before eleven. I stayed at the Anchor until three, and got there after six. A neighbor had gone up long before me.
     대니얼: 저는 열한 시 전에 아버지 문 앞에 있었다고 말씀드렸습니다. 실은 세 시까지 앵커 바에 있다가 여섯 시가 넘어 도착했습니다. 이웃이 저보다 한참 먼저 올라가 보셨고요.
@@ -214,8 +214,8 @@
 066. DANIEL: Yes.
     대니얼: 네.
 
-067. TYLER: And then you sat there, week six, asking me if I'd really stolen anything.
-    타일러: 그러고는 육 주째에 거기 앉아서, 저한테 정말 아무것도 안 훔쳤냐고 물었고요.
+067. TYLER: And then you sat there, week six, asking me if I'd broken that door.
+    타일러: 그러고는 육 주째에 거기 앉아서, 저한테 그 문을 깼냐고 물었고요.
 
 068. DANIEL: I did. You have every right to be angry about that.
     대니얼: 그랬죠. 화내실 자격이 충분합니다.
@@ -236,13 +236,13 @@
     대니얼: 대부분의 날은요. 정말 간절히 믿고 싶었던 게 틀림없어요.
 
 074. SOPHIE: That's not the same as what happened to me. I got a man wrong. You got yourself wrong.
-    소피: 그건 저한테 일어난 일과는 달라요. 저는 사람을 잘못 알았고, 당신은 자기 자신을 잘못 알았어요.
+    소피: 그건 저한테 일어난 일과는 달라요. 저는 사람을 잘못 알았고, 브룩스 씨는 자기 자신을 잘못 알았어요.
 
 075. DANIEL: I accept that. I don't think I can call mine a mistake.
     대니얼: 인정합니다. 제 것은 실수라고 부를 수 없을 것 같아요.
 
 076. SAMUEL: Then let me ask what you'd ask me. If we can all be this wrong, is any of it worth keeping?
-    새뮤얼: 그럼 당신이라면 저한테 물었을 걸 묻죠. 우리 모두 이렇게까지 틀릴 수 있다면, 간직할 가치가 있는 게 있나요?
+    새뮤얼: 그럼 대니얼이라면 저한테 물었을 걸 묻죠. 우리 모두 이렇게까지 틀릴 수 있다면, 간직할 가치가 있는 게 있나요?
 
 077. DANIEL: I've thought about that all week. Alone, none of us had the whole night. I certainly didn't. Samuel had a screen, Michelle had a flashlight, and I had a version I liked.
     대니얼: 일주일 내내 그 생각을 했습니다. 혼자서는 누구도 그 밤 전체를 갖고 있지 않았어요. 저는 더더욱 그랬고요. 새뮤얼에게는 화면이, 미셸에게는 손전등이, 저에게는 마음에 드는 이야기가 있었죠.
@@ -274,7 +274,7 @@
 ## ③ 방송 후
 
 086. THEO: We're out. Nobody move for a second. I want to remember this room.
-    테오: 끝났습니다. 잠깐 아무도 움직이지 마요. 이 방을 기억해 두고 싶어.
+    테오: 끝났습니다. 잠깐 아무도 움직이지 마요. 이 방을 기억해 두고 싶어요.
 
 087. SOPHIE: You'll get it wrong.
     소피: 틀리게 기억하실 거예요.

@@ -62,8 +62,8 @@
 016. DANIEL: Tell her I'm on air.
     대니얼: 방송 중이라고 해.
 
-017. THEO: You're not. You're standing right here, turning a little memory stick over and over.
-    테오: 아니잖아요. 지금 여기 서서 조그만 메모리 스틱이나 만지작거리고 있으면서.
+017. THEO: You're not. You're standing right here, turning a little cassette over and over.
+    테오: 아니잖아요. 지금 여기 서서 조그만 카세트테이프나 만지작거리고 있으면서.
 
 018. DANIEL: It's Rosie's. I'll deal with it later.
     대니얼: 로지가 준 거야. 나중에 처리할게.
@@ -101,7 +101,7 @@
     로라: 창밖을 봤는데 다리가 안 보였을 때요. 그러고는 전화가 울렸고, 일요일까지 멈추지 않았어요. 피자 상자를 든 채 서 있던 게 기억나요.
 
 029. DANIEL: Your job was to speak for the company. What did you actually know at that point?
-    대니얼: 회사를 대변하는 게 당신의 일이었죠. 그 시점에 실제로 알고 있던 건 뭐였습니까?
+    대니얼: 회사를 대변하는 게 켄트 씨의 일이었죠. 그 시점에 실제로 알고 있던 건 뭐였습니까?
 
 030. LAURA: Almost nothing. I knew that something had failed at Northgate, and that engineers were on their way. That was everything on the card they handed me.
     로라: 거의 없었어요. 노스게이트에서 뭔가 고장이 났고 기술자들이 가고 있다는 정도였죠. 건네받은 메모 카드에는 그게 전부였어요.
@@ -229,11 +229,11 @@
 071. DANIEL: Why come forward now, on a television program?
     대니얼: 왜 지금, 그것도 텔레비전에 나와서 말씀하시는 겁니까?
 
-072. LAURA: I watched a man say that he had written a true line and seen it removed. I had removed a word. I recognized the gesture. He was describing something I'd done with my own hand.
-    로라: 어떤 분이 사실 한 줄을 썼는데 그게 지워지는 걸 봤다고 말하는 걸 들었어요. 저는 단어 하나를 지운 사람이고요. 그 손동작이 뭔지 알아봤어요. 제가 제 손으로 했던 일을 그분이 그대로 묘사하고 있었어요.
+072. LAURA: I watched a man say that he had written a true line and then removed it himself. I had removed a word. I recognized the gesture. He was describing something I'd done with my own hand.
+    로라: 어떤 분이 사실 한 줄을 썼는데 자기 손으로 지웠다고 말하는 걸 들었어요. 저는 단어 하나를 지운 사람이고요. 그 손동작이 뭔지 알아봤어요. 제가 제 손으로 했던 일을 그분이 그대로 묘사하고 있었어요.
 
 073. DANIEL: You toed the line for years. What would you say to someone doing your old job tonight?
-    대니얼: 수년 동안 회사 방침을 따르셨죠. 오늘 밤 당신의 예전 자리에서 일하는 분께는 뭐라고 하시겠습니까?
+    대니얼: 수년 동안 회사 방침을 따르셨죠. 오늘 밤 예전에 맡으셨던 자리에서 일하는 분께는 뭐라고 하시겠습니까?
 
 074. LAURA: Watch the adjectives. People think lies are large. Mine was one word long, and it was a word I took away.
     로라: 꾸밈말을 잘 보라고요. 사람들은 거짓말이 크다고 생각해요. 제 거짓말은 딱 한 단어 길이였고, 그것도 제가 뺀 단어였어요.
@@ -241,8 +241,8 @@
 075. DANIEL: Do you call it a lie?
     대니얼: 그걸 거짓말이라고 부르십니까?
 
-076. LAURA: For years I said "a choice of wording." Tonight I'll call it a lie, because I didn't know it was true and I said it as if I did. A guess that turns out right is still a lie if you sell it as knowledge.
-    로라: 오랫동안 '표현상의 선택'이라고 했어요. 오늘은 거짓말이라고 부르겠습니다. 사실인지 몰랐으면서 아는 것처럼 말했으니까요. 나중에 맞는 것으로 드러난 추측이라도, 아는 사실처럼 팔았다면 거짓말이에요.
+076. LAURA: For years I said I'd worded it carefully. Tonight I'll call it a lie, because I said it as if I knew, and I didn't. A guess that turns out right is still a lie if you sell it as knowledge.
+    로라: 오랫동안 '표현을 신중히 골랐을 뿐'이라고 했어요. 오늘은 거짓말이라고 부르겠습니다. 모르면서 아는 것처럼 말했으니까요. 나중에 맞는 것으로 드러난 추측이라도, 아는 사실처럼 팔았다면 거짓말이에요.
 
 077. DANIEL: If you could read that statement again, what would you say instead?
     대니얼: 그 성명을 다시 읽을 수 있다면, 대신 뭐라고 하시겠습니까?
@@ -328,7 +328,7 @@
 |---|---|---|---|
 | 1 | put out a statement | 성명을 내다 | 033 |
 | 2 | spin | 유리하게 포장하다 | 046 |
-| 3 | wording / word carefully | 표현(을 신중히 고르다) | 076 |
+| 3 | word carefully | 표현을 신중히 고르다 | 076 |
 | 4 | to the best of our knowledge | 저희가 아는 한 | 078 |
 | 5 | toe the line | 방침에 순순히 따르다 | 073 |
 | 6 | Legal advised that | 법무팀이 ~라고 권고했다 | 052 |

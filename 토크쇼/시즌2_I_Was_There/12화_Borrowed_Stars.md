@@ -149,7 +149,7 @@
     소피: 양초를 찾고 계셨어요. 어머니는 늘 제가 뭐든 다 알아차리는 아이라고 하셨고, 그래서 아무도 확인할 생각을 안 했죠.
 
 045. DANIEL: Had she ever heard your version?
-    대니얼: 어머님이 당신의 이야기를 들으신 적은 있나요?
+    대니얼: 어머님이 소피 씨의 이야기를 들으신 적은 있나요?
 
 046. SOPHIE: Dozens of times. She'd smile and say, "What a vivid memory."
     소피: 수십 번요. 그때마다 웃으면서 그러셨어요. "기억이 참 생생하구나."

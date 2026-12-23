@@ -60,7 +60,7 @@
     테오: 베스예요? 별일 없어요?
 
 016. DANIEL: She says, "Dad heard your promo. He says you turned up with coffee." I think he means that night.
-    대니얼: 이러네요. "아빠가 예고편 들었대. 오빠가 커피 들고 왔었다던데." 그날 밤 얘기인가 봐요.
+    대니얼: 이러네. "아빠가 예고편 들었대. 오빠가 커피 들고 왔었다던데." 그날 밤 얘기인가 봐.
 
 017. TYLER: Coffee? In that heat?
     타일러: 커피요? 그 더위에요?
@@ -316,7 +316,7 @@
     테오: 전화 또 울려요. 베스가 이러는데요. "다른 날 아니야. 아빠는 그날 아침 얘기야."
 
 100. DANIEL: Morning. Well, I was still there in the morning, wasn't I? Tyler, let me walk you to your van.
-    대니얼: 아침이라. 뭐, 아침에도 거기 있었으니까요, 안 그래요? 타일러, 차까지 같이 걸어 드릴게요.
+    대니얼: 아침이라. 뭐, 아침에도 거기 있었으니까, 안 그래? 타일러, 차까지 같이 걸어 드릴게요.
 
 ---
 

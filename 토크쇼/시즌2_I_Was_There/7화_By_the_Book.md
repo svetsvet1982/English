@@ -63,13 +63,13 @@
     테오: 다시 전화 안 했어요?
 
 017. DANIEL: I texted. Now she says, "I rang you at eleven that night. I remember music."
-    대니얼: 문자는 했어요. 이번엔 이러네요. "그날 밤 열한 시에 내가 전화했잖아. 음악 소리 났던 거 기억해."
+    대니얼: 문자는 했어. 이번엔 이러네. "그날 밤 열한 시에 내가 전화했잖아. 음악 소리 났던 거 기억해."
 
 018. THEO: Music? On your six-mile walk?
     테오: 음악이요? 육 마일 걷는 중에?
 
 019. DANIEL: Somebody's car radio, probably. There was a lot of that going on.
-    대니얼: 누구 차 라디오였겠죠. 그런 차가 많았으니까요.
+    대니얼: 누구 차 라디오였겠지. 그런 차가 많았으니까.
 
 020. MICHELLE: There was, actually. Okay, I've inspected the room. Let's go before I find a third exit.
     미셸: 실제로 많았어요. 자, 방은 다 점검했어요. 세 번째 출구를 찾기 전에 갑시다.
@@ -86,7 +86,7 @@
     미셸: 감사합니다. 저는 경찰서를 대표하는 게 아니라 제 개인 자격으로 말한다는 점을 밝혀 두겠습니다.
 
 024. DANIEL: Understood. What had your evening been like before you reached Dock Street and the pharmacy?
-    대니얼: 알겠습니다. 독 거리와 약국에 도착하기 전까지 어떤 저녁을 보내셨습니까?
+    대니얼: 알겠습니다. 도크가와 약국에 도착하기 전까지 어떤 저녁을 보내셨습니까?
 
 025. MICHELLE: We'd had thirty-odd calls in two hours. Alarms were failing all over the district, the radio kept cutting out, and there was a rumor that armed men were going door to door pretending to be from the power company.
     미셸: 두 시간 동안 신고가 서른 건 넘게 들어왔어요. 구역 곳곳에서 경보기가 먹통이 됐고, 무전은 자꾸 끊기고, 무장한 남자들이 전력회사 직원인 척 집집마다 돌아다닌다는 소문까지 돌았죠.
@@ -316,7 +316,7 @@
     테오: 저녁 내내 전화기를 엎어 놓고 있네요. 베스가 아직 기다리는 거 아니에요?
 
 100. DANIEL: Probably. What time does a diner with a gas stove open, do you think? No reason. Just wondering.
-    대니얼: 아마도요. 가스레인지 쓰는 식당은 몇 시쯤 열까요? 아니, 이유는 없어요. 그냥 궁금해서요.
+    대니얼: 아마도. 가스레인지 쓰는 식당은 몇 시쯤 열까? 아니, 이유는 없어. 그냥 궁금해서.
 
 ---
 

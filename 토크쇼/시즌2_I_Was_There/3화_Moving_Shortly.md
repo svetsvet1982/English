@@ -348,7 +348,7 @@
 | 형태 | 예문 | 턴 |
 |---|---|---|
 | told + 사람 + that + had p.p. / would | I told them that I'd been wrong and that I didn't know when we'd move. | 053 |
-| asked + how long / whether | I had no idea whether we'd be moving in five minutes or the next day. | 041 |
+| had no idea + whether (간접의문문) | I had no idea whether we'd be moving in five minutes or the next day. | 041 |
 | can't have + p.p. (그랬을 리 없다) | They can't have known how big it was yet. | 035 |
 | shouldn't have + p.p. (하지 말았어야 했다) | I shouldn't have made it sound like I knew. | 055 |
 | must have + p.p. (과거에 대한 강한 추정) | That must have been difficult. | 054 |
