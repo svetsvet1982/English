@@ -26,8 +26,8 @@
 004. ROURKE: Carl is right. I hated your treaty too.
     루크: 칼 말이 맞아요. 대통령님 조약도 싫어했죠.
 
-005. TORRES: Good, because Arizona doesn't do easy. Director Lucero, would you show us around?
-    토레스: 좋아요. 애리조나는 쉬운 걸 안 하거든요. 루세로 국장님, 안내 좀 해 주시겠어요?
+005. TORRES: Good. Arizona doesn't do easy. Director Lucero, would you show us around?
+    토레스: 좋아요. 애리조나는 쉬운 걸 안 하거든요. 루세로 소장님, 안내 좀 해 주시겠어요?
 
 006. LUCERO: Mr. President and Senator, I'm Ana Lucero, and I've run this port of entry for six of my twenty-two years with Customs and Border Protection. Please mind the trucks.
     루세로: 대통령님, 상원의원님, 애나 루세로입니다. 세관국경보호청에서 22년 일했고, 그중 6년을 이 입국항 책임자로 있었어요. 트럭 조심하세요.
@@ -41,28 +41,28 @@
 009. DAN: How many trucks a day come through this door?
     댄: 이 문으로 하루에 트럭이 몇 대 들어와요?
 
-010. LUCERO: In winter it's about fifteen hundred, carrying tomatoes, cucumbers, and peppers, so half the winter vegetables in America come through Nogales.
+010. LUCERO: In winter it's about fifteen hundred, carrying tomatoes, cucumbers, and peppers. Half the winter vegetables in America come through Nogales.
     루세로: 겨울엔 1,500대쯤이에요. 토마토, 오이, 고추를 싣고 오죠. 미국 겨울 채소의 절반이 노갈레스를 거쳐요.
 
 011. ROURKE: And the drugs come through too, like fentanyl, which is what I came to see.
     루크: 마약도 들어오죠. 펜타닐 같은 거요. 제가 보러 온 게 그거예요.
 
-012. LUCERO: Then you're in the right place, Senator, because most of the hard drugs we catch come through ports like this one. They're hidden in trucks and cars, not carried over the wall.
+012. LUCERO: Then you're in the right place, Senator. Most of the hard drugs we catch come through ports like this one, hidden in trucks and cars, not carried over the wall.
     루세로: 그럼 제대로 오셨어요, 의원님. 저희가 잡는 강한 마약은 대부분 이런 입국항으로 들어와요. 장벽을 넘어오는 게 아니라 트럭이나 차에 숨겨져 오죠.
 
 013. ROURKE: That's not what my voters believe, Director.
     루크: 우리 유권자들이 믿는 거랑은 다르네요, 소장님.
 
-014. LUCERO: I know, sir, because I get letters. Most of the drivers we catch are American citizens who are paid a few thousand dollars to drive one load.
+014. LUCERO: I know, sir. I get the letters. Most of the drivers we catch are American citizens who are paid a few thousand dollars to drive one load.
     루세로: 알아요, 의원님. 편지를 받거든요. 저희가 잡는 운전자 대부분은 한 번 운반하는 대가로 몇천 달러 받는 미국 시민이에요.
 
 015. DAN: Show us how you find it with the machine.
     댄: 그 기계로 어떻게 찾는지 보여 주세요.
 
-016. LUCERO: The scanner works like an X-ray for a truck. The truck drives through slowly, and we see the shape of everything inside, so tomatoes look like tomatoes and other things don't.
+016. LUCERO: The scanner works like an X-ray for a truck. The truck drives through slowly, and we see the shape of everything inside. Tomatoes look like tomatoes, and other things don't.
     루세로: 스캐너는 트럭용 엑스레이 같은 거예요. 트럭이 천천히 지나가면 안에 있는 모든 것의 모양이 보여요. 토마토는 토마토처럼 보이고, 다른 건 그렇게 안 보이죠.
 
-017. ROURKE: How many trucks do you scan, and is it all of them?
+017. ROURKE: How many trucks do you scan? Is it all of them?
     루크: 트럭을 몇 대나 스캔하죠? 전부 하나요?
 
 018. LUCERO: We scan about one in five, sir, because we have two scanners and one has been broken since October.
@@ -80,23 +80,23 @@
 022. ROURKE: What would it take to scan every single truck?
     루크: 트럭을 한 대도 빠짐없이 스캔하려면 뭐가 필요하죠?
 
-023. LUCERO: We'd need eight scanners here, more officers to read the screens, and a wider road so the line doesn't reach Mexico City. It's not exciting, because it's just money and people.
+023. LUCERO: We'd need eight scanners here, more officers to read the screens, and a wider road so the line doesn't reach Mexico City. It's not exciting. It's just money and people.
     루세로: 여기 스캐너 여덟 대, 화면을 판독할 요원 더, 그리고 줄이 멕시코시티까지 안 가게 더 넓은 도로요. 신나는 얘긴 아니에요. 그냥 돈이랑 사람이죠.
 
-024. DAN: Senator, you should write that down, because you'll need it and so will I.
+024. DAN: Senator, you should write that down. You'll need it, and so will I.
     댄: 상원의원님, 그거 적어 두세요. 의원님도 필요하고 저도 필요할 테니까요.
 
-025. ROURKE: I already did, Mr. President, because I write everything down. It's how I beat people.
+025. ROURKE: I already did, Mr. President. I write everything down, and that's how I beat people.
     루크: 벌써 적었습니다, 대통령님. 전 뭐든 다 적어요. 그게 제가 사람들을 이기는 방법이죠.
 
-026. TORRES: Everybody back in the cars, because the next stop is the desert.
+026. TORRES: Everybody back in the cars. The next stop is the desert.
     토레스: 다들 차에 타요. 다음은 사막이에요.
 
-027. WHITFIELD: It's noon near Sasabe, sir, so please stay on the road. The agents say the snakes are asleep in February, but I don't trust snakes.
+027. WHITFIELD: We're near Sasabe, sir, and it's noon. Please stay on the road. The agents say the snakes are asleep in February, but I don't trust snakes.
     휘트필드: 사사베 근처, 정오입니다, 대통령님. 도로에서 벗어나지 마세요. 요원들은 2월엔 뱀이 잔다고 하지만, 전 뱀을 안 믿습니다.
 
-028. ORTEGA: Mr. President, I'm Ramón Ortega, and I've been with the Border Patrol for nineteen years. This is a rescue beacon with a blue light on top, and there's a button.
-    오르테가: 대통령님, 라몬 오르테가입니다. 국경순찰대에서 19년 일했어요. 이건 구조 비컨인데, 위에 파란 불이 있고 버튼이 하나 있어요.
+028. ORTEGA: Mr. President, I'm Ramón Ortega, and I've been with the Border Patrol for nineteen years. This is a rescue beacon. It has a blue light on top and a button.
+    오르테가: 대통령님, 라몬 오르테가입니다. 국경순찰대에서 19년 일했어요. 이건 구조 신호탑인데, 위에 파란 불이 있고 버튼이 하나 있어요.
 
 029. DAN: What happens when someone pushes the button?
     댄: 누가 버튼을 누르면 어떻게 돼요?
@@ -113,19 +113,19 @@
 033. TORRES: When I was governor, I went to every one of those funerals I could, and the families didn't care what side I was on.
     토레스: 주지사 시절에 갈 수 있는 장례식은 다 갔어요. 유족들은 제가 어느 편인지 상관 안 했어요.
 
-034. ROURKE: Agent, I'll ask you straight, so tell me who's coming now, in winter.
+034. ROURKE: Agent, I'll ask you straight. Who's coming across now, in winter?
     루크: 요원, 솔직하게 묻겠습니다. 요즘 겨울엔 누가 넘어오죠?
 
-035. ORTEGA: Mostly families, and they don't run. They walk up to us and say one word, which is "asylum."
+035. ORTEGA: Mostly families, and they don't run. They walk up to us and say one word: "asylum."
     오르테가: 대부분 가족이에요. 도망치지 않아요. 저희한테 걸어와서 한 단어만 말하죠. "망명."
 
-036. ROURKE: And that's the loophole, because they say the magic word and they're in.
+036. ROURKE: And that's the loophole. They say the magic word, and they're in.
     루크: 그게 구멍이죠. 마법의 단어를 말하면 들어오는 거니까.
 
-037. DAN: It's not magic, Senator, because it's the law, our own law, which we signed after the Second World War.
-    댄: 마법이 아니에요, 의원님. 법이에요. 2차 대전 후에 우리가 서명한 우리 법이요.
+037. DAN: It's not magic, Senator. It's our own law, and it goes back to promises we made after the Second World War.
+    댄: 마법이 아니에요, 의원님. 우리 법이에요. 2차 대전 뒤에 우리가 한 약속에서 나온 거죠.
 
-038. TORRES: In English, both of you. Asylum is protection, so if you can show you'd be hurt at home for who you are, what you believe, or your family, you can ask us to keep you safe.
+038. TORRES: In English, both of you. Asylum is protection. If you can show you'd be hurt at home because of who you are, what you believe, or your family, you can ask us to keep you safe.
     토레스: 두 분 다 쉬운 말로 해요. 망명은 보호예요. 자기가 누구인지, 뭘 믿는지, 가족 때문에 고국에서 해를 입을 거라는 걸 보여 주면 우리한테 안전하게 지켜 달라고 요청할 수 있는 거예요.
 
 039. ROURKE: And who decides whether they're telling the truth?
@@ -143,13 +143,13 @@
 043. ROURKE: Five years is what I hate, Mr. President. It's not the families that bother me, it's the five years.
     루크: 5년, 그게 제가 싫어하는 거예요, 대통령님. 가족들이 아니라 그 5년이요.
 
-044. DAN: Then we agree on something, Senator, because I hate the five years too.
+044. DAN: Then we agree on something, Senator. I hate the five years too.
     댄: 그럼 우리가 합의하는 게 있네요, 의원님. 저도 그 5년이 싫어요.
 
 045. ROURKE: We hate it for different reasons, though.
     루크: 이유는 다르겠지만요.
 
-046. DAN: Maybe, but a judge doesn't care about our reasons, because a judge cares about the date.
+046. DAN: Maybe, but a judge doesn't care about our reasons. A judge cares about the date.
     댄: 그럴지도요. 하지만 판사는 우리 이유엔 관심 없어요. 판사가 신경 쓰는 건 날짜죠.
 
 047. TORRES: Then let's go see a judge in Tucson at three o'clock. Agent Ortega, thank you for your time.
@@ -158,10 +158,10 @@
 048. ORTEGA: Thank you, ma'am. There's one thing, Mr. President: whatever you write in Washington, please put real water out here in June.
     오르테가: 감사합니다, 부통령님. 대통령님, 하나만요. 워싱턴에서 뭘 쓰시든, 6월에 여기 진짜 물을 놔 주세요.
 
-049. DAN: I'll write water in June on the first page, and I promise you that.
+049. DAN: Water in June goes on the first page. I promise you that.
     댄: 6월의 물, 첫 쪽에 쓸게요. 약속해요.
 
-050. SEPULVEDA: It's three p.m. in Courtroom Four, so sit anywhere, Mr. President and Senator. I'm Judge Lorena Sepúlveda, and I have twelve minutes before forty-one hearings.
+050. SEPULVEDA: It's three o'clock, and this is Courtroom Four, so sit anywhere you like, Mr. President and Senator. I'm Judge Lorena Sepúlveda, and I have twelve minutes before forty-one hearings.
     세풀베다: 오후 3시, 4호 법정이에요. 대통령님, 상원의원님, 아무 데나 앉으세요. 로레나 세풀베다 판사입니다. 심리 41건 전에 12분 있어요.
 
 051. ROURKE: Forty-one hearings in one afternoon? How is that even possible?
@@ -179,8 +179,8 @@
 055. ROURKE: By 2044 there will be a different president.
     루크: 2044년이면 대통령이 바뀌어 있겠네요.
 
-056. DAN: Maybe by next January, Senator, since your side is trying.
-    댄: 내년 1월이면 바뀔 수도 있죠, 의원님. 그쪽에서 애쓰고 있으니까요.
+056. DAN: Maybe sooner than that, Senator. Your side is working on it.
+    댄: 그보다 일찍 바뀔 수도 있죠, 의원님. 그쪽에서 애쓰고 있으니까요.
 
 057. SEPULVEDA: I don't do politics, gentlemen, I do dates. That's the backlog: three million cases in the whole country and about seven hundred judges.
     세풀베다: 전 정치 안 해요, 여러분. 날짜를 하죠. 그게 적체예요. 전국에 사건 3백만 건, 판사는 7백 명쯤이에요.
@@ -212,25 +212,25 @@
 066. ROURKE: Doubling you means fourteen hundred judges, and that's not cheap.
     루크: 두 배면 판사 1,400명인데, 싸지 않네요.
 
-067. SEPULVEDA: Neither is five years, Senator. I have to go to my forty-one hearings, so good luck with your page.
+067. SEPULVEDA: Neither is five years, Senator. Now I have forty-one hearings to get to. Good luck with your page.
     세풀베다: 5년도 싸지 않아요, 의원님. 전 심리 41건 하러 가야 해요. 그 한 쪽, 행운을 빌어요.
 
-068. AISHA: She knew about the page, so how did she know about the page?
+068. AISHA: She knew about the page. How did she know about the page?
     아이샤: 그 한 쪽을 알고 있었어요. 어떻게 알았죠?
 
-069. TORRES: I told her, because she's from Yuma, and her mother and mine picked lettuce on the same crew. Everybody in Yuma knows everything.
+069. TORRES: I told her. She's from Yuma, and her mother and mine picked lettuce on the same crew. Everybody in Yuma knows everything.
     토레스: 제가 말했어요. 유마 출신이거든요. 그분 어머니랑 우리 엄마가 같은 작업조에서 상추를 땄어요. 유마에선 다들 모든 걸 알아요.
 
 070. ROURKE: Does your mother still pick lettuce, Madam Vice President?
     루크: 어머님이 아직도 상추를 따세요, 부통령님?
 
-071. TORRES: She's eighty, so now she supervises the lettuce with a red pen. You'll see for yourself, because she's making dinner.
-    토레스: 여든이셔서 이제 빨간 펜 들고 상추를 감독하세요. 직접 보시게 될 거예요. 저녁을 차리고 계시거든요.
+071. TORRES: She's eighty, so now she supervises the lettuce with a red pen. You'll see for yourself tonight, since she's making dinner.
+    토레스: 여든이셔서 이제 빨간 펜 들고 상추를 감독하세요. 오늘 밤 직접 보시게 될 거예요. 저녁을 차리고 계시거든요.
 
-072. LUPE: It's seven p.m., so come in, and keep your shoes on because it's Yuma. Dan, you sit there, and the senator from Texas sits there. Isabel, help me with the beans.
-    루페: 저녁 7시야. 들어와. 신발은 신고 있어, 여긴 유마니까. 댄은 저기 앉고, 텍사스 상원의원은 저기 앉아. 이사벨, 콩 좀 도와줘.
+072. LUPE: Come in, come in, it's already seven. Keep your shoes on, this is Yuma. Dan, you sit there, and the senator from Texas sits there. Isabel, help me with the beans.
+    루페: 어서 들어와요, 벌써 일곱 시예요. 신발은 신고 있어요, 여긴 유마니까. 댄은 저기 앉고, 텍사스 상원의원은 저기 앉아요. 이사벨, 콩 좀 도와줘.
 
-073. DAN: Thank you, Mrs. Torres. It's warm in here, so is the heat on?
+073. DAN: Thank you, Mrs. Torres. It's warm in here. Is the heat on?
     댄: 감사합니다, 토레스 여사님. 여기 따뜻하네요. 난방 켜져 있어요?
 
 074. LUPE: In Yuma, the heat is always on.
@@ -239,35 +239,35 @@
 075. DAN: I know, but I just wanted to hear somebody say it.
     댄: 알아요. 그냥 누가 그 말 하는 걸 듣고 싶었어요.
 
-076. LUPE: Senator, you voted against Isabel's treaty, and I watched, so I gave you a D.
-    루페: 상원의원, 이사벨 조약에 반대표 던졌지. 내가 봤어. 그래서 D 줬어.
+076. LUPE: Senator, you voted against Isabel's treaty. I watched the whole thing and gave you a D.
+    루페: 상원의원, 이사벨 조약에 반대표 던졌죠. 내가 다 봤어요. 그래서 D 줬어요.
 
 077. ROURKE: Ma'am, it wasn't her treaty, and a D seems a little harsh.
     루크: 여사님, 그건 부통령님 조약이 아니었어요. 그리고 D는 좀 가혹한데요.
 
 078. LUPE: It was a D-plus, and the plus was for your tie. Eat first, and then we'll see.
-    루페: D플러스였어. 플러스는 넥타이 점수고. 먼저 먹어. 그다음에 보자고.
+    루페: D플러스였어요. 플러스는 넥타이 점수고요. 먼저 먹어요. 그다음에 보자고요.
 
-079. TORRES: Mamá, Chuy from the crew is here, because I asked him to come.
+079. TORRES: Mamá, Chuy from the crew is here. I asked him to come.
     토레스: 엄마, 작업조 추이 왔어요. 제가 오라고 했어요.
 
-080. CHUY: Good evening, I'm Jesús Valdez, but everybody says Chuy. I've cut lettuce for nineteen years, and Mrs. Torres is my supervisor, who is very strict.
+080. CHUY: Good evening, I'm Jesús Valdez, but everybody says Chuy. I've cut lettuce for nineteen years, and Mrs. Torres is my supervisor. She's very strict.
     추이: 안녕하세요, 헤수스 발데스입니다. 다들 추이라고 불러요. 19년 동안 상추를 잘랐고, 토레스 여사님이 제 감독님이에요. 아주 엄하세요.
 
 081. LUPE: I'm strict because lettuce doesn't wait. Sit down, Chuy, and tell them.
     루페: 상추는 안 기다려 주니까 엄한 거야. 앉아, 추이. 얘기해 봐.
 
-082. CHUY: I came over the desert in 2020, and I didn't push the button because I was lucky. I have no papers, but my daughter was born in Yuma. She's eighteen and wants to be a nurse.
+082. CHUY: I came over the desert in 2020, and I was lucky enough never to push the button. I have no papers, but my daughter was born in Yuma. She's eighteen and wants to be a nurse.
     추이: 2020년에 사막을 건너왔어요. 운이 좋아서 버튼은 안 눌렀어요. 저는 서류가 없지만 딸은 유마에서 태어났어요. 열여덟 살이고 간호사가 되고 싶어 해요.
 
 083. ROURKE: Mr. Valdez, I have to ask. You broke the law to come here, so why should you get to stay?
     루크: 발데스 씨, 물어봐야겠습니다. 법을 어기고 여기 오셨는데, 왜 머물 자격이 있죠?
 
-084. CHUY: Sir, I don't know if I should. I only know I've paid taxes with a tax number every year since 2021, so the government takes my money but doesn't want my name.
+084. CHUY: Sir, I don't know if I should. I only know I've paid taxes with a tax number every year since 2021. The government takes my money, but it doesn't want my name.
     추이: 의원님, 제가 그래야 하는지는 모르겠어요. 아는 건 2021년부터 매년 납세 번호로 세금을 냈다는 것뿐이에요. 정부는 제 돈은 가져가는데 제 이름은 원하지 않아요.
 
-085. DAN: He has a taxpayer number without papers, Senator, and that's real, because millions of people do it.
-    댄: 서류 없이 납세자 번호가 있는 거예요, 의원님. 그건 실제예요. 수백만 명이 그렇게 해요.
+085. DAN: Senator, he pays taxes with no papers, and that's real. Millions of people do it.
+    댄: 의원님, 서류 없이 세금을 내는 거예요. 실제로 있는 일이에요. 수백만 명이 그렇게 해요.
 
 086. ROURKE: I know it's real, but I don't have to like it. Mr. Valdez, what would you give to stop hiding?
     루크: 실제인 건 압니다. 좋아할 필요는 없죠. 발데스 씨, 숨지 않으려면 뭘 내놓으시겠어요?
@@ -276,22 +276,22 @@
     추이: 벌금을 내겠어요. 밀린 세금이 있으면 그것도요. 지문이든 뭐든 다 확인받고, 그다음엔 기다리겠어요. 기다리는 건 잘하거든요.
 
 088. LUPE: He is good at it. Just ask my lettuce.
-    루페: 잘하지. 내 상추한테 물어봐.
+    루페: 잘하지. 내 상추한테 물어봐요.
 
-089. TORRES: Senator, that's the page right there, because Chuy just wrote it.
-    토레스: 상원의원님, 바로 저게 그 한 쪽이에요. 추이가 방금 썼어요.
+089. TORRES: Senator, that's the page right there. Chuy just wrote it for us.
+    토레스: 상원의원님, 바로 저게 그 한 쪽이에요. 추이가 방금 써 줬어요.
 
 090. ROURKE: He wrote half of it, and the other half is the border.
     루크: 절반을 썼죠. 나머지 절반은 국경이고요.
 
 091. TORRES: Then let's write both halves. Mamá, can I have the red pen and the big paper from the church raffle?
-    토레스: 그럼 두 쪽 다 써요. 엄마, 빨간 펜이랑 교회 추첨 때 쓴 큰 종이 좀 줄래요?
+    토레스: 그럼 둘 다 써요. 엄마, 빨간 펜이랑 교회 추첨 때 쓴 큰 종이 좀 줄래요?
 
-092. LUPE: The red pen is mine, so you may borrow it, but you give it back.
+092. LUPE: The red pen is mine. You can borrow it, but you give it back.
     루페: 빨간 펜은 내 거야. 빌려 갈 순 있는데 돌려줘.
 
 093. DAN: Isabel, you write. Title one is the border, and Senator, you start.
-    댄: 이사벨, 네가 써. 1편은 국경이야. 상원의원님이 먼저 하세요.
+    댄: 이사벨, 받아 적어요. 1편은 국경이에요. 상원의원님이 먼저 하세요.
 
 094. ROURKE: Double the immigration judges to fourteen hundred, with clerks and interpreters. Put scanners at every port for every truck, with more officers. And the broken one in Nogales gets fixed by Monday.
     루크: 이민 판사를 1,400명으로 두 배로 늘리고 서기와 통역사를 붙인다. 모든 입국항에 스캐너를 둬서 트럭을 전부 검사하고 요원도 늘린다. 그리고 노갈레스의 고장 난 스캐너는 월요일까지 고친다.
@@ -314,7 +314,7 @@
 100. AISHA: They're taxes you should have paid in past years but didn't, so you pay them now. It's not a gift if you pay for it.
     아이샤: 예전에 냈어야 하는데 안 낸 세금이에요. 그걸 지금 내는 거죠. 값을 치르면 선물이 아니에요.
 
-101. ROURKE: "Earned" is fine, because earned isn't amnesty.
+101. ROURKE: "Earned" I can live with. Earned isn't amnesty.
     루크: "획득"이라면 괜찮아요. 획득은 사면이 아니니까.
 
 102. DAN: And after ten years of legal status, they can apply for a green card, which is permanent residence, and after that citizenship, like anyone else.
@@ -333,16 +333,16 @@
     토레스: 줄 맨 뒤로 가는 거예요. 합법적으로 한 사람들 앞으로 아무도 새치기 못 해요. 그게 어렵게 온 대가예요.
 
 107. ROURKE: My mother could live with that.
-    루크: 우리 어머니는 그거면 견디실 수 있겠네요.
+    루크: 우리 어머니는 그거면 받아들이실 수 있겠네요.
 
-108. LUPE: Every mother hates waiting, but write it anyway. Isabel, make the letters bigger, because the senator is old.
-    루페: 엄마들은 다 기다리는 걸 싫어해. 그래도 써. 이사벨, 글씨 크게. 상원의원이 늙었잖아.
+108. LUPE: Every mother hates waiting, but write it anyway. Isabel, make the letters bigger. The senator is old.
+    루페: 엄마들은 다 기다리는 걸 싫어해요. 그래도 써. 이사벨, 글씨 크게. 상원의원이 늙었잖아.
 
 109. ROURKE: I'm fifty-eight, ma'am.
     루크: 쉰여덟입니다, 여사님.
 
 110. LUPE: That's what I said. Write.
-    루페: 그러니까. 써.
+    루페: 그러니까요. 써, 이사벨.
 
 111. DAN: Title three is farmworkers: a year-round guest worker visa for farms and dairies, and this time with no Section 7.
     댄: 3편은 농업 노동자예요. 농장이랑 낙농장을 위한 연중 임시 노동자 비자요. 이번엔 7조 없이요.
@@ -359,8 +359,8 @@
 115. CHUY: Sir, cows don't have a season the way lettuce does. Cows want milking every day, even on Christmas.
     추이: 의원님, 소는 상추처럼 철이 없어요. 소는 매일 젖을 짜야 해요. 크리스마스에도요.
 
-116. LUPE: He's right, because I milked cows in 1974, and they don't care about Christmas.
-    루페: 맞아. 내가 1974년에 소젖을 짰는데, 소는 크리스마스 신경 안 써.
+116. LUPE: He's right. I milked cows in 1974, and they don't care about Christmas.
+    루페: 맞아요. 내가 1974년에 소젖을 짰는데, 소는 크리스마스 신경 안 써요.
 
 117. ROURKE: Fine, then a year-round visa for dairies, and after five years of work they can enter Title two, in the same line and at the back of it.
     루크: 좋아요. 낙농장용 연중 비자로 하죠. 그리고 5년 일하면 2편으로 들어갈 수 있게요. 같은 줄, 그 맨 뒤로요.
@@ -368,8 +368,8 @@
 118. DAN: Senator, you just killed Section 7 in Lupe Torres's kitchen with her red pen.
     댄: 상원의원님, 방금 루페 토레스 여사님 부엌에서, 그분 빨간 펜으로 7조를 없애셨어요.
 
-119. ROURKE: Don't tell anyone in Texas. Now it's my part, because I need one more line in Title one, or I can't take this to Carl.
-    루크: 텍사스엔 말하지 마세요. 이제 제 몫이에요. 1편에 한 줄이 더 있어야 칼한테 이걸 가져갈 수 있어요.
+119. ROURKE: Don't tell anyone in Texas. Now it's my turn. I need one more line in Title one, or I can't take this to Carl.
+    루크: 텍사스엔 말하지 마세요. 이제 제 차례예요. 1편에 한 줄이 더 있어야 칼한테 이걸 가져갈 수 있어요.
 
 120. TORRES: What line, Senator?
     토레스: 무슨 줄이요, 의원님?
@@ -377,7 +377,7 @@
 121. ROURKE: Detention capacity, meaning enough beds to hold people who are waiting for a fast hearing. If hearings take six months, people need somewhere to be for six months.
     루크: 구금 수용 능력이요. 빠른 심리를 기다리는 사람들을 둘 침상이 충분해야 해요. 심리가 6개월 걸리면 사람들이 6개월 동안 있을 곳이 필요하죠.
 
-122. DAN: No, because I told Carl there would be no new private detention, and that was on my card.
+122. DAN: No. I told Carl there would be no new private detention, and it was on my card.
     댄: 안 돼요. 칼한테 새 민간 구금은 없다고 말했어요. 그게 제 카드에 있었어요.
 
 123. ROURKE: I didn't say private, I said beds. Carl told me about your card without telling me what was on it, and he said, "Ask for beds and watch his face."
@@ -390,7 +390,7 @@
     토레스: 그럼 대괄호에 넣어요. "구금 수용 능력, 필요에 따라." 대괄호는 아직 합의 안 했다는 뜻이에요. 나중에 다시 다루는 거죠.
 
 126. DAN: But who decides what's needed? That's the whole fight in two words, Isabel.
-    댄: 그런데 뭐가 필요한지는 누가 정해? 그 두 단어에 싸움 전체가 들어 있어, 이사벨.
+    댄: 그런데 뭐가 필요한지는 누가 정하죠? 그 두 단어에 싸움 전체가 들어 있어요, 이사벨.
 
 127. TORRES: I know, and that's why it's in brackets.
     토레스: 알아요. 그래서 대괄호에 넣은 거예요.
@@ -410,8 +410,8 @@
 132. DAN: D.R. Mrs. Torres, could we have our grade before we go?
     댄: D.R. 토레스 여사님, 가기 전에 점수 좀 주시겠어요?
 
-133. LUPE: The page gets a B, but the bracket is a minus, so it's a B-minus. Chuy gets an A, because Chuy wrote the good part.
-    루페: 이 종이는 B야. 대괄호는 마이너스, 그러니까 B마이너스. 추이는 A야. 좋은 부분은 추이가 썼으니까.
+133. LUPE: The page gets a B, and the bracket costs a minus, so it's a B-minus. Chuy gets an A, because Chuy wrote the good part.
+    루페: 이 종이는 B예요. 대괄호 때문에 마이너스라서 B마이너스. 추이는 A고요. 좋은 부분은 추이가 썼으니까.
 
 134. CHUY: Thank you, Mrs. Torres. After nineteen years, that's my first A.
     추이: 감사합니다, 여사님. 19년 만에 처음 받은 A예요.
@@ -419,8 +419,8 @@
 135. ROURKE: And what about me, ma'am? Am I still a D-plus?
     루크: 저는요, 여사님? 아직 D플러스예요?
 
-136. LUPE: You're a C now, because you ate the beans and you listened.
-    루페: 이젠 C야. 콩도 먹고 말도 들었으니까.
+136. LUPE: You're a C now. You ate the beans, and you listened.
+    루페: 이젠 C예요. 콩도 먹고 말도 들었으니까.
 
 137. WHITFIELD: Mr. President, it's ten p.m., and Ben is on the phone for you. He says it's not urgent, but he says it in an urgent voice.
     휘트필드: 대통령님, 밤 10시입니다. 벤 전화입니다. 급한 건 아니라는데, 목소리가 급합니다.
@@ -428,17 +428,17 @@
 138. BEN: Sir, I have two things. The budget deal is done, and Mabry's House votes next Wednesday, so there's no shutdown and nobody has to walk.
     벤: 대통령님, 두 가지요. 예산 합의가 끝났어요. 마브리의 하원이 다음 주 수요일에 표결해요. 셧다운 없고, 아무도 걸어갈 필요 없어요.
 
-139. DAN: That's good news, Ben, so why does your voice sound like bad news?
+139. DAN: That's good news, Ben. So why does your voice sound like bad news?
     댄: 좋은 소식이네요, 벤. 그런데 목소리는 왜 나쁜 소식 같아요?
 
 140. BEN: Because the second thing is Leila. Twenty minutes ago someone sent her a photo of the page from Yuma.
     벤: 두 번째가 레일라라서요. 20분 전에 누가 레일라한테 유마에서 쓴 그 종이 사진을 보냈어요.
 
-141. DAN: Who would send a photo, when we were sitting in a kitchen?
-    댄: 우린 부엌에 있었는데 누가 사진을 보냈겠어요?
+141. DAN: Who sent a photo? We were sitting in a kitchen.
+    댄: 누가 사진을 보내요? 우린 부엌에 앉아 있었는데.
 
-142. LUPE: I did, because I sent it to my church group, which prays for every page Isabel writes. Leila asked to join the group in 2037.
-    루페: 나야. 교회 모임에 보냈어. 이사벨이 쓰는 모든 글을 위해 기도하는 모임이야. 레일라가 2037년에 들어오겠다고 했어.
+142. LUPE: I did. I sent it to my church group, and we pray over every page Isabel writes. Leila asked to join the group in 2037.
+    루페: 나예요. 교회 모임에 보냈어요. 이사벨이 쓰는 글은 하나하나 놓고 기도하는 모임이에요. 레일라는 2037년에 들어오겠다고 했고요.
 
 143. TORRES: Mamá, that's a federal document.
     토레스: 엄마, 그거 연방 문서예요.
@@ -449,7 +449,7 @@
 145. BEN: Leila read everything, sir, including the brackets, and she's asking for a meeting tomorrow. Her words were, "Who does 'as needed' actually help?"
     벤: 레일라가 대괄호까지 다 읽었어요, 대통령님. 내일 면담을 요청했어요. 그대로 옮기면 "'필요에 따라'가 실제로 누구한테 도움이 되죠?"래요.
 
-146. DAN: That's my question, and she's asking me my own question.
+146. DAN: That's my question. She's asking me my own question.
     댄: 그거 내 질문이잖아요. 내 질문을 나한테 하고 있어요.
 
 147. AISHA: She's been asking it since 2028, sir, and you just borrowed it.
