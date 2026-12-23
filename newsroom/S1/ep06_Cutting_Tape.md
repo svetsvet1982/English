@@ -7,7 +7,7 @@
 @skill 요약해서 말하기
 @daily 세탁소 맡기기, 자판기
 @level B1–B2
-@summary Maya는 긴 녹음을 2분 30초짜리 리포트로 줄여야 한다. 핵심부터 말하는 요약법을 익히는 한편, Kelly Dunn의 한마디를 살릴지 자를지를 두고 팀이 맞선다. 세탁소와 고장 난 자판기 앞에서도 요약 연습은 이어진다.
+@summary 마야는 긴 녹음을 2분 30초짜리 리포트로 줄여야 한다. 핵심부터 말하는 요약법을 익히는 한편, 켈리 던의 한마디를 살릴지 자를지를 두고 팀이 맞선다. 세탁소와 고장 난 자판기 앞에서도 요약 연습은 이어진다.
 @expressions
 - [A2][일상] Can I drop this off? — 이거 맡겨도 될까요?
 - [B1][일상] When can I pick it up? — 언제 찾을 수 있어요?
@@ -105,7 +105,7 @@
     마야: 커피예요.
 
 
-> (Maya, 속으로) 핵심 먼저. 사실 두 개. 왜 중요한지.
+> (마야, 속으로) 핵심 먼저. 사실 두 개. 왜 중요한지.
 
 032. CLERK: Well? I'm listening, and so is the whole line.
     점원: 그래서요? 저도 듣고 있고, 줄 선 사람들도 다 듣고 있어요.
@@ -286,7 +286,7 @@
 110. JAMAL: I caught a correction. I'm putting this day on my calendar.
     자말: 제가 정정을 잡아냈어요. 오늘을 달력에 적어 둘 거예요.
 
-## Scene 11 — 집에서 듣는 귀 (Maya의 아파트)
+## Scene 11 — 집에서 듣는 귀 (마야의 아파트)
 
 111. DANA: You're talking to the toaster. Should I be worried?
     데이나: 토스터한테 말하고 있네요. 걱정해야 하는 거예요?
@@ -335,7 +335,7 @@
 129. TOMMY: As in no cutting. But hey, in a nutshell, you'll be fine.
     토미: 자를 수 없는 거요. 그래도, 간단히 말하면, 괜찮을 거예요.
 
-> (Maya, 속으로) 41분은 줄일 수 있었다. 생방송의 4분은 어떻게 채우지?
+> (마야, 속으로) 41분은 줄일 수 있었다. 생방송의 4분은 어떻게 채우지?
 
 130. MAYA: Long story short, I'm terrified.
     마야: 긴 얘기 줄이면, 무서워 죽겠어요.

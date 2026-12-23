@@ -242,7 +242,7 @@
 067. FARMER: You can use it. Say a fella on Route 8. My wife'd kill me if the church heard.
     농부: 써요. "8번 국도의 어떤 양반"이라고 해요. 교회 사람들이 들으면 아내가 날 가만 안 둬.
 
-## Scene 6 — 확인 (Denise의 책상)
+## Scene 6 — 확인 (데니즈의 책상)
 
 068. MAYA: Lou says refinery maintenance, the summer blend, and maybe tensions overseas. Can I say all three?
     마야: 루 씨 말로는 정유소 정비, 여름용 휘발유, 그리고 어쩌면 해외 긴장이래요. 셋 다 말해도 되나요?
@@ -309,7 +309,7 @@
     마커스: 오. 가족 방문, 병원 예약, 애들 연습. 그건 진짜 코너가 되겠는데.
 
 088. FRANK: Don't tell him that; he'll claim it. Three stations, by Friday. How about we follow the money on the county bus too, Denise?
-    프랭크: 그런 말 해 주지 마. 자기 거라고 우길 거야. 주유소 세 곳, 금요일까지. 데니즈, 카운티 버스도 돈의 흐름을 따라가 보면 어때요?
+    프랭크: 그런 말 해 주지 마. 자기 거라고 우길 거야. 주유소 세 곳, 금요일까지. 데니즈, 카운티 버스도 돈의 흐름을 따라가 보는 게 어때?
 
 089. DENISE: The county cut a route last year. I'll pull the budget line.
     데니즈: 작년에 카운티가 노선 하나를 없앴어요. 예산 항목을 찾아 볼게요.

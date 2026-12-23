@@ -7,7 +7,7 @@
 @skill 외신 인용·출처 표현, 수치 말하기
 @daily 동료 생일 점심(계산 나누기), 선물 고르기
 @level B2
-@summary 법원 판단 뒤에도 행정부가 다른 법적 수단으로 새 관세를 예고했다는 통신 속보가 들어온다. Maya는 국제부장 Miriam에게서 출처를 먼저 밝히고 수치를 귀로 들리게 말하는 법을 배운다. 그 사이 Tommy의 생일 점심과 선물 작전도 벌어진다.
+@summary 법원 판단 뒤에도 행정부가 다른 법적 수단으로 새 관세를 예고했다는 통신 속보가 들어온다. 마야는 국제부장 미리엄에게서 출처를 먼저 밝히고 수치를 귀로 들리게 말하는 법을 배운다. 그 사이 토미의 생일 점심과 선물 작전도 벌어진다.
 @expressions
 - [B2][인터뷰] According to wire reports, ... — 통신 보도에 따르면 ~
 - [B2][정정] That's not confirmed yet. — 아직 확인된 내용이 아니에요.
@@ -70,8 +70,8 @@
 013. FRANK: Neither does half the audience. That's why you'll be useful. Ask whatever a normal person would ask.
     프랭크: 청취자 절반도 몰라. 그래서 네가 쓸모 있는 거야. 보통 사람이 물을 법한 걸 물어.
 
-014. MAYA: Okay. And if something comes in from Nina about the June vote?
-    마야: 알겠어요. 그럼 6월 표결 건으로 니나한테서 뭐가 오면요?
+014. MAYA: Okay. And if something comes in from my nurse about the June vote?
+    마야: 알겠어요. 그럼 6월 표결 건으로 제 간호사한테서 뭐가 오면요?
 
 015. FRANK: Then you answer it. You've got two thumbs and one brain. Use all three.
     프랭크: 그럼 답하면 되지. 엄지 두 개에 머리 하나잖아. 셋 다 써.
@@ -196,7 +196,7 @@
     마커스: 예고치고는 지나치게 균형 잡혔네. "상황 봐서요"를 듣겠다고 채널 고정하는 사람은 없어.
 
 053. MAYA: What about, "New tariffs may be coming. What would they mean for Port Calder?"
-    마야: 이건 어때요? "새 관세가 올 수 있습니다. 포트 칼더에는 어떤 의미일까요?"
+    마야: 이건 어때요? "새 관세가 올 수 있습니다. 포트 콜더에는 어떤 의미일까요?"
 
 054. MARCUS: Huh. A question. I hate that it works.
     마커스: 허. 질문형이라. 먹힌다는 게 분하네.
@@ -206,7 +206,7 @@
 > (정오 단신이 나간 뒤, 부두 옆 식당. 토미 앞에 초 하나 꽂힌 파이가 놓인다.)
 
 055. JOANNE: Happy birthday, Tommy. Forty seconds at noon, clean as a whistle. That was your present from the news.
-    조앤: 생일 축하해, 토미. 정오 40초, 티끌 하나 없었어. 그게 뉴스가 주는 선물이야.
+    조앤: 생일 축하해요, 토미. 정오 40초, 티끌 하나 없었어요. 그게 뉴스가 주는 선물이에요.
 
 056. TOMMY: I'd trade it for a present from people. Just saying. Is this pie or a hostage situation?
     토미: 사람이 주는 선물이랑 바꾸고 싶네요. 그냥 그렇다고요. 이건 파이예요, 인질극이에요?
@@ -221,7 +221,7 @@
     토미: 마이크 두드리면서 "이거 켜진 거야?" 묻는 사람이 일주일만 없는 거요.
 
 060. JOANNE: Dream bigger. All right, the check's here. Who had the second basket of fries?
-    조앤: 꿈 좀 크게 꿔. 자, 계산서 왔다. 감자튀김 두 번째 바구니 누가 먹었어?
+    조앤: 꿈 좀 크게 꿔요. 자, 계산서 왔어요. 감자튀김 두 번째 바구니 누가 먹었어요?
 
 061. JAMAL: Define "had." I visited it several times.
     자말: '먹었다'의 정의부터요. 저는 몇 번 방문했을 뿐이에요.
@@ -233,13 +233,13 @@
     미리엄: 좋아요. 팁 포함 84달러니까 네 명이 21달러씩이네요.
 
 064. JOANNE: I'll put it on my card. Send it to me on the app, not in coins.
-    조앤: 내 카드로 긁을게. 동전 말고 앱으로 보내.
+    조앤: 내 카드로 긁을게요. 동전 말고 앱으로 보내요.
 
 065. MAYA: I'll send you my share right now, before rent finds out I have money.
     마야: 지금 바로 내 몫 보낼게요. 월세가 내 돈 있는 걸 눈치채기 전에.
 
-066. JOANNE: Got it. Three more to go, and one of them claims to be a visitor.
-    조앤: 받았어. 셋 남았는데, 그중 하나는 자기가 방문객이었대.
+066. JOANNE: Got it. Two more to go, and one of them claims he only visited.
+    조앤: 받았어요. 둘 남았는데, 그중 하나는 자기는 방문만 했다네요.
 
 067. MAYA: Miriam, how long were you a correspondent before you took the desk?
     마야: 미리엄, 데스크 맡기 전에 특파원은 얼마나 하셨어요?
@@ -254,7 +254,7 @@
     미리엄: 한 시간 뒤에 다시 방송에 나가서 그렇다고 말했죠. 그 뒤로는 늘 주장 앞에 이름을 붙여요.
 
 071. JOANNE: And I've been cutting her off at forty-five seconds ever since. We all heal differently.
-    조앤: 그리고 난 그때부터 45초에서 미리엄 말을 잘라 왔지. 치유법은 다 다른 법이야.
+    조앤: 그리고 난 그때부터 45초에서 미리엄 말을 잘라 왔죠. 치유법은 다 다른 법이에요.
 
 072. TOMMY: You're all very kind. I'm also still hearing about no presents.
     토미: 다들 정말 친절하네요. 선물 얘기는 여전히 안 들리고요.
@@ -293,7 +293,7 @@
 
 ## Scene 8 — 양쪽 목소리 (국제부 책상, 전화)
 
-> (오후. 마야와 미리엄이 스피커폰 앞에 앉는다. 첫 상대는 Harbor Gear & Axle 노조 대의원 루 베이커.)
+> (오후. 마야와 미리엄이 스피커폰 앞에 앉는다. 첫 상대는 Harbor Gear & Axle 노조 대의원 월트 베이커.)
 
 083. MIRIAM: Tomorrow's piece needs people, not just percentages. You're asking. Start with the union steward.
     미리엄: 내일 꼭지엔 퍼센트만 말고 사람이 필요해요. 질문은 당신이 해요. 노조 대의원부터.
@@ -301,14 +301,14 @@
 084. MAYA: Mr. Baker, thanks for calling back. If these tariffs happen, how does that affect you?
     마야: 베이커 씨, 다시 전화 주셔서 감사합니다. 관세가 실제로 시행되면 어떤 영향이 있습니까?
 
-085. LOU BAKER: We've got six hundred forty people at this plant. If imported axle parts cost more, maybe the company finally brings that line back here.
-    루 베이커: 우리 공장에 640명이 있어요. 수입 차축 부품값이 오르면, 회사가 드디어 그 라인을 여기로 되돌릴지도 모르죠.
+085. WALT BAKER: We've got six hundred forty people at this plant. If imported axle parts cost more, maybe the company finally brings that line back here.
+    월트 베이커: 우리 공장에 640명이 있어요. 수입 차축 부품값이 오르면, 회사가 드디어 그 라인을 여기로 되돌릴지도 모르죠.
 
 086. MAYA: Has the company told you it would do that?
     마야: 회사에서 그렇게 하겠다고 말한 적이 있나요?
 
-087. LOU BAKER: No, ma'am. That's my hope talking. Please don't put it on the radio as a promise.
-    루 베이커: 아뇨. 그건 제 바람이에요. 약속인 것처럼 방송에 내지는 말아 주세요.
+087. WALT BAKER: No, ma'am. That's my hope talking. Please don't put it on the radio as a promise.
+    월트 베이커: 아뇨. 그건 제 바람이에요. 약속인 것처럼 방송에 내지는 말아 주세요.
 
 > (두 번째 통화. 작은 자전거 제작소를 운영하는 론다 키멜.)
 
@@ -374,7 +374,7 @@
 ## Scene 10 — 큐시트 (편집 책상)
 
 107. JOANNE: If it's in at six, I need it on paper by five forty. Who's writing Marcus's questions?
-    조앤: 6시에 들어가면 5시 40분까지 원고가 나와야 해. 마커스 질문은 누가 써?
+    조앤: 6시에 들어가면 5시 40분까지 원고가 나와야 해요. 마커스 질문은 누가 써요?
 
 108. MAYA: I am. Three of them: what do we know, what does it mean here, and what happens next.
     마야: 제가요. 세 개예요. 지금까지 아는 것, 우리 지역에 주는 의미, 앞으로의 일.
@@ -396,7 +396,7 @@
 > (6시 정시 뉴스. 조앤이 인컴을 켠다. 마커스 옆에서 마야가 무역 소식을 전한다.)
 
 113. JOANNE: Maya, you have forty-five seconds. Breathe first, numbers second. Marcus, hand it to her.
-    조앤: 마야, 45초야. 숨부터 쉬고 숫자는 그다음. 마커스, 넘겨.
+    조앤: 마야, 45초예요. 숨부터 쉬고 숫자는 그다음. 마커스, 넘겨요.
 
 114. MARCUS: New tariffs may be on the way. Maya Collins has been following the story. Maya, what do we know?
     마커스: 새 관세가 예고됐습니다. 마야 콜린스 기자가 취재 중인데요. 마야, 지금까지 알려진 건 뭐죠?
@@ -423,7 +423,7 @@
     마야: 아직 알 수 없는 것은 정확한 품목 목록과 시행 시점, 그리고 이번에도 법정 다툼이 벌어질지입니다.
 
 122. JOANNE: And you're out at forty-four. Lovely. Smile, Marcus, the weather's next.
-    조앤: 44초에 끝. 훌륭해. 웃어, 마커스, 다음은 날씨야.
+    조앤: 44초에 끝. 훌륭해요. 웃어요, 마커스, 다음은 날씨예요.
 
 ## Scene 12 — 퇴근 무렵 (뉴스룸)
 
@@ -439,7 +439,7 @@
 > (자말이 큐시트로 싼 꾸러미를 토미의 콘솔 위에 올려놓는다.)
 
 126. TOMMY: Is this the rundown from yesterday? You shouldn't have. No, really, I edited this.
-    토미: 이거 어제 큐시트야? 뭘 이런 걸. 아니 진짜로, 이거 내가 편집했는데.
+    토미: 이거 어제 큐시트예요? 뭘 이런 걸. 아니 진짜로, 이거 내가 편집했는데요.
 
 127. JAMAL: Open it, you ungrateful audio wizard.
     자말: 열어나 봐요, 배은망덕한 음향 마법사님.
@@ -455,8 +455,8 @@
 130. FRANK: That face isn't about trade. What've you got?
     프랭크: 그 표정은 무역 때문이 아닌데. 뭐야?
 
-131. MAYA: Nina. The board packet goes out soon, and she says people are saying things.
-    마야: 니나예요. 이사회 자료가 곧 배포되는데, 사람들이 이런저런 말을 한대요.
+131. MAYA: My source. The board packet goes out soon, and she says people are saying things.
+    마야: 제보자예요. 이사회 자료가 곧 배포되는데, 사람들이 이런저런 말을 한대요.
 
 132. FRANK: "People are saying" is where trouble starts. Find out which people, kid, before somebody else decides they don't care.
     프랭크: "사람들이 그러더라"에서 사고가 시작돼. 어떤 사람들인지 알아내, 꼬마. 누가 그런 건 상관없다고 마음먹기 전에.

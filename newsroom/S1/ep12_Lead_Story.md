@@ -3,11 +3,11 @@
 @title Lead Story (톱뉴스)
 @season 1
 @ep 12
-@place Lantern Radio 뉴스룸·스튜디오, Ashby County General 회의실, 스포츠 바 The Corner Kick
+@place Lantern Radio 뉴스룸·스튜디오, 애슈비 카운티 종합병원 회의실, 스포츠 바 The Corner Kick
 @skill 결론 요약하기
 @daily 퇴근 후 동료 모임(팁·정산), 북중미 공동 개최 축구 대회 경기 중계 시청
 @level B2
-@summary 6월 병원 이사회가 분만실 폐쇄를 조건부로 12개월 유예한다. Maya는 완승이 아닌 결과를 결론부터 정확히 요약해 톱뉴스로 전하고, 퇴근 후 모임에서 Frank는 처음으로 Maya를 동료라고 부른다.
+@summary 6월 병원 이사회가 분만실 폐쇄를 조건부로 12개월 유예한다. 마야는 완승이 아닌 결과를 결론부터 정확히 요약해 톱뉴스로 전하고, 퇴근 후 모임에서 프랭크는 처음으로 마야를 동료라고 부른다.
 @expressions
 - [B2][인터뷰] Bottom line: ... — 결론은: ~
 - [B1][인터뷰] Here's what it means for you. — 여러분께 이게 뜻하는 바는 이렇습니다.
@@ -25,10 +25,10 @@
 
 ## Scene 1 — 표결 날 아침 (뉴스룸)
 
-> (6월 18일. 칠판 맨 위에 "BOARD VOTE 4 PM"이라고 적혀 있다.)
+> (6월 18일 목요일. 칠판 맨 위에 "BOARD VOTE 4 PM"이라고 적혀 있다.)
 
-001. CAROL ANN: Well, look who beat me in. How was your weekend, dear? Or did you spend it rehearsing?
-    캐럴 앤: 어머, 나보다 먼저 온 사람 좀 보게. 주말은 어땠니? 아니면 연습하느라 다 보냈어?
+001. CAROL ANN: Look who beat me in. I never asked, dear, how was your weekend? Or did you spend it rehearsing?
+    캐럴 앤: 나보다 먼저 온 사람 좀 보게. 못 물어봤는데, 주말은 어땠니? 아니면 연습하느라 다 보냈어?
 
 002. MAYA: Dana made me go to the lake. I lasted an hour before I started reading the board packet on a towel.
     마야: 데이나가 호수에 끌고 갔어요. 한 시간 버티다가 수건 위에서 이사회 자료를 읽기 시작했죠.
@@ -55,17 +55,17 @@
     마커스: 그리고 나는 침착하고 절제된 상태로, 흥분할 준비를 완벽히 해 두겠다는 걸 기록해 줘.
 
 010. JOANNE: Noted. Your excitement gets eight seconds. Maya gets ninety.
-    조앤: 기록했어. 마커스의 흥분은 8초, 마야는 90초야.
+    조앤: 기록했어요. 마커스의 흥분은 8초, 마야는 90초예요.
 
-## Scene 2 — 회의장 앞 (Ashby County General)
+## Scene 2 — 회의장 앞 (애슈비 카운티 종합병원)
 
 > (오후 3시 40분. 회의실 앞 복도에 주민들이 줄 서 있다. 마야가 마이크를 든다.)
 
 011. MAYA: Ms. Dunn, you spoke to us back in April. How are you feeling about tonight's vote?
     마야: 던 씨, 4월에 인터뷰해 주셨죠. 오늘 표결을 어떻게 보세요?
 
-012. KELLY DUNN: Nervous. My sister's due in November, and I keep doing the math on that drive.
-    켈리 던: 초조해요. 동생 예정일이 11월이라, 그 운전 시간을 자꾸 계산하게 돼요.
+012. KELLY DUNN: Nervous. I'm due in a month, and I keep doing the math on that drive.
+    켈리 던: 초조해요. 예정일이 한 달 남아서, 그 운전 시간을 자꾸 계산하게 돼요.
 
 013. MAYA: Is there anything that would make you feel better, short of keeping it open for good?
     마야: 영구 존치까지는 아니더라도, 마음이 놓일 만한 게 있을까요?
@@ -84,14 +84,14 @@
 017. MAYA: Mr. Pike, one quick question before you go in. Does management still recommend closing the unit?
     마야: 파이크 씨, 들어가시기 전에 짧게 하나만요. 경영진은 여전히 분만실 폐쇄를 권고합니까?
 
-018. GORDON PIKE: We're looking forward to a thoughtful discussion with our board.
-    고든 파이크: 이사회와의 사려 깊은 논의를 기대하고 있습니다.
+018. PIKE: We're looking forward to a thoughtful discussion with our board.
+    파이크: 이사회와의 사려 깊은 논의를 기대하고 있습니다.
 
 019. MAYA: I appreciate that. Is the recommendation still in front of them, yes or no?
     마야: 그 점은 알겠습니다. 그 권고안이 여전히 이사회에 올라 있습니까, 아닙니까?
 
-020. GORDON PIKE: It is. It has not been withdrawn. That's all I have for you right now.
-    고든 파이크: 올라 있습니다. 철회되지 않았어요. 지금 드릴 말씀은 그게 전부입니다.
+020. PIKE: It is. It has not been withdrawn. That's all I have for you right now.
+    파이크: 올라 있습니다. 철회되지 않았어요. 지금 드릴 말씀은 그게 전부입니다.
 
 021. JAMAL: Three months ago he'd have gotten away with "thoughtful discussion." I'm kind of proud of you.
     자말: 석 달 전이었으면 "사려 깊은 논의"로 빠져나갔을 텐데. 좀 자랑스럽네요.
@@ -284,7 +284,7 @@
 > (ON AIR 램프가 켜진다.)
 
 079. JOANNE: Theme's out in three. Marcus, straight to her. No confetti.
-    조앤: 시그널 3초 뒤 끝나. 마커스, 바로 마야한테. 색종이 금지.
+    조앤: 시그널 3초 뒤 끝나요. 마커스, 바로 마야한테. 색종이 금지.
 
 080. MARCUS: Good morning. Our lead story: a decision at Ashby County General. Maya Collins was there. Maya, where does it stand?
     마커스: 좋은 아침입니다. 첫 소식은 애슈비 카운티 종합병원의 결정입니다. 현장에 마야 콜린스 기자가 있었습니다. 마야, 상황이 어떻습니까?
@@ -311,7 +311,7 @@
     마야: 아닙니다. 앞으로의 일정은 이렇습니다. 첫 진행 보고는 9월이고, 조건을 못 채우면 폐쇄안이 다시 오를 수 있습니다.
 
 088. JOANNE: And clear. That was eighty-eight seconds, and not one of them wasted.
-    조앤: 끝. 88초였고, 1초도 안 버렸어.
+    조앤: 끝. 88초였고, 1초도 안 버렸어요.
 
 089. TOMMY: I had my finger on the dump button out of habit. Very disappointing morning for my finger.
     토미: 습관적으로 삭제 버튼에 손을 올려놨는데. 내 손가락한텐 아주 실망스러운 아침이었어요.
@@ -342,13 +342,13 @@
     마커스: 저것 봐! 후반 15분, 아직 동점이야. 초록 팀이 흐름을 완전히 잡았어.
 
 097. TOMMY: You didn't know they were playing until you saw the screen.
-    토미: 화면 보기 전엔 경기하는 줄도 몰랐으면서.
+    토미: 화면 보기 전엔 경기하는 줄도 몰랐으면서요.
 
 098. MARCUS: I'm a broadcaster. I can be passionate about anything with no notice.
     마커스: 난 방송인이야. 예고 없이 뭐에든 열정적일 수 있어.
 
 099. JOANNE: Miriam, you actually follow this. Who are we rooting for?
-    조앤: 미리엄, 당신은 진짜 챙겨 보잖아. 우리 누구 응원해?
+    조앤: 미리엄, 당신은 진짜 챙겨 보잖아요. 우리 누구 응원해요?
 
 100. MIRIAM: The one that's a goal behind in my office pool. Which, as of this second, is nobody.
     미리엄: 우리 부서 내기에서 한 골 뒤진 팀이요. 지금 이 순간 기준으로는 아무도 없고요.
@@ -373,7 +373,7 @@
     마야: 어, 뭐 틀렸어요? 9월 보고 부분은 정확히 말씀드릴게요. 결의안에는 그냥 '분기별'이라고만 돼 있어서요.
 
 106. FRANK: The chair said September from the dais. Denise has it on tape. Would you relax?
-    프랭크: 의장이 단상에서 9월이라고 했어. 데니즈가 녹음 갖고 있고. 긴장 좀 풀면 안 되겠나?
+    프랭크: 의장이 단상에서 9월이라고 했어. 데니즈가 녹음 갖고 있고. 긴장 좀 풀면 안 돼?
 
 107. MAYA: I'm working on it. I've been working on it since I called you Mr. Delaney.
     마야: 노력 중이에요. 딜레이니 씨라고 불렀던 날부터 계속요.
@@ -387,7 +387,7 @@
 110. FRANK: I thought, "I wouldn't change anything." I don't enjoy that feeling. Good work, Maya.
     프랭크: "고칠 데가 없네" 싶었지. 별로 즐기는 기분은 아니야. 잘했어, 마야.
 
-> (Maya, 속으로) 꼬마가 아니라 마야. 잘못 들은 게 아니었으면 좋겠다.
+> (마야, 속으로) 꼬마가 아니라 마야. 잘못 들은 게 아니었으면 좋겠다.
 
 111. MAYA: You didn't call me "kid." Are you feeling all right?
     마야: '꼬마'라고 안 하셨네요. 어디 편찮으세요?
@@ -426,8 +426,8 @@
 121. MAYA: I've got you. Eighteen dollars with tip. You can pay me back later.
     마야: 내가 낼게요. 팁 합쳐서 18달러. 나중에 갚아요.
 
-122. JAMAL: Friday. Unless my phone company charges me for a protection plan.
-    자말: 금요일에요. 통신사가 보호 상품 요금을 떼 가지 않는 한.
+122. JAMAL: Monday. Unless my phone company charges me for a protection plan.
+    자말: 월요일에요. 통신사가 보호 상품 요금을 떼 가지 않는 한.
 
 123. MAYA: Then you call them. I've got a confirmation number you can admire.
     마야: 그럼 전화해요. 감상할 수 있게 내 접수 번호 보여 줄게요.
@@ -441,7 +441,7 @@
 > (화면에서 마지막 승부차기 공이 골망을 흔든다. 바 전체가 함성을 지른다.)
 
 126. TOMMY: That's it! Game over. Green wins on penalties, and I'd like credit for never having doubted anyone.
-    토미: 끝났다! 초록 팀 승부차기 승. 아무도 의심한 적 없는 공은 나한테 돌려 줘.
+    토미: 끝났다! 초록 팀 승부차기 승. 아무도 의심한 적 없는 공은 나한테 돌려 줘요.
 
 127. MIRIAM: One team's going home, half this bar has no voice left, and my office pool is ruined. A full night.
     미리엄: 한 팀은 짐 싸고, 이 바 절반은 목이 쉬고, 내 부서 내기는 망했네. 알찬 밤이야.

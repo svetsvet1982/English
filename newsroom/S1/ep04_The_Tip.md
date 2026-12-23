@@ -3,11 +3,11 @@
 @title The Tip (제보)
 @season 1
 @ep 4
-@place Lantern Radio 뉴스룸, 녹음 부스, Maya의 아파트
+@place Lantern Radio 뉴스룸, 녹음 부스, 마야의 아파트
 @skill 출처 확인 질문
 @daily 룸메이트 면접, 임대 보증금 문의
 @level B1
-@summary Ashby County General의 간호사가 분만실 폐쇄를 암시하는 문자를 보내온다. Maya는 서두르다 제보자를 놓칠 뻔하지만, 직접 본 것과 들은 것을 가르는 질문을 배워 다시 통화한다. 한편 룸메이트 후보 Dana를 만나고 집주인에게 보증금을 묻는다.
+@summary 애슈비 카운티 종합병원의 간호사가 분만실 폐쇄를 암시하는 문자를 보내온다. 마야는 서두르다 제보자를 놓칠 뻔하지만, 직접 본 것과 들은 것을 가르는 질문을 배워 다시 통화한다. 한편 룸메이트 후보 데이나를 만나고 집주인에게 보증금을 묻는다.
 @expressions
 - [A2][일상] How was your weekend? — 주말 어땠어요?
 - [B1][인터뷰] How do you know that? — 그건 어떻게 아세요?
@@ -228,7 +228,7 @@
 085. JAMAL: I asked. He blocked me. I'm guessing that's a no.
     자말: 물어봤는데 차단당했어요. 없다는 뜻 같아요.
 
-## Scene 8 — 룸메이트 면접 (Maya의 아파트)
+## Scene 8 — 룸메이트 면접 (마야의 아파트)
 
 > (그날 저녁. 작은 주방에 머그잔 두 개. 데이나가 창밖을 내다본다.)
 

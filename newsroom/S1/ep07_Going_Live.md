@@ -3,11 +3,11 @@
 @title Going Live (생방송)
 @season 1
 @ep 7
-@place 클리블랜드 — Maya의 아파트, 시내 주차장, Lantern Radio 편집국과 스튜디오
+@place 클리블랜드 — 마야의 아파트, 시내 주차장, Lantern Radio 편집국과 스튜디오
 @skill 말이 막혔을 때 만회하는 표현 (buy time, restart, land on what you know)
 @daily 약속 취소 전화, 주차 요금 정산
 @level B1–B2
-@summary Maya가 병원 기사로 처음 생방송 마이크를 잡는다. Marcus의 예정에 없던 질문에 말이 완전히 막히자 Joanne이 인컴으로 끌어내 준다. 방송이 끝난 뒤 Maya는 막혔을 때 빠져나오는 세 단계를 익히고 다음 날 직접 써먹는다.
+@summary 마야가 병원 기사로 처음 생방송 마이크를 잡는다. 마커스의 예정에 없던 질문에 말이 완전히 막히자 조앤이 인컴으로 끌어내 준다. 방송이 끝난 뒤 마야는 막혔을 때 빠져나오는 세 단계를 익히고 다음 날 직접 써먹는다.
 @expressions
 - [B1][일상] I need to cancel my appointment. — 예약을 취소해야 해요.
 - [B1][예약] Is there anything open later in the week? — 이번 주 후반에 빈 시간 있나요?
@@ -24,9 +24,9 @@
 - [B2][반박] I wouldn't go that far. — 그렇게까지 말할 수는 없어요.
 - [B1][일상] I totally blanked. — 머리가 완전히 하얘졌어요.
 
-## Scene 1 — 새벽 4시 50분 (Maya의 아파트 부엌)
+## Scene 1 — 새벽 4시 50분 (마야의 아파트 부엌)
 
-> (4월의 월요일. Maya가 식탁에서 원고를 소리 내어 읽고 있다. Dana가 잠옷 차림으로 나온다.)
+> (4월의 월요일. 마야가 식탁에서 원고를 소리 내어 읽고 있다. 데이나가 잠옷 차림으로 나온다.)
 
 001. DANA: It's ten to five. Who are you talking to?
     데이나: 4시 50분이에요. 누구랑 얘기해요?
@@ -53,16 +53,16 @@
 
 ## Scene 2 — 마이크 앞에서 (편집국)
 
-> (5시 40분. Joanne이 진행표를 펼치고 Frank는 커피를 들고 서 있다.)
+> (5시 40분. 조앤이 진행표를 펼치고 프랭크는 커피를 들고 서 있다.)
 
 012. JOANNE: Morning. Your tape is in the B block at six forty-five, two thirty on the nose.
     조앤: 좋은 아침이에요. 마야 테이프는 6시 45분 B블록, 정확히 2분 30초예요.
 013. MAYA: Tommy kept the quote from Kelly Dunn?
     마야: 토미가 켈리 던 인용은 살렸죠?
 014. TOMMY: "Forty-seven minutes is a long time when you're in labor." It survived. You're welcome.
-    토미: "진통 중일 때 47분은 긴 시간이에요." 살아남았어. 고맙다는 말은 됐고.
+    토미: "진통 중일 때 47분은 긴 시간이에요." 살아남았어요. 고맙다는 말은 됐고요.
 015. FRANK: Marcus thinks a tape on its own feels cold. He wants you in the studio.
-    프랭크: 마커스가 테이프만 틀면 차갑다고 하더군. 자네가 스튜디오에 들어오길 원해.
+    프랭크: 마커스가 테이프만 틀면 차갑다고 하더군. 네가 스튜디오에 들어오길 원해.
 016. MARCUS: Why don't we do a two-way? I ask, she answers, and the listeners meet our new reporter.
     마커스: 대담으로 하면 어때요? 내가 묻고 마야가 답하면 청취자들이 새 기자를 만나는 거죠.
 017. MAYA: We said two questions, though. You sent them to me Friday.
@@ -84,7 +84,7 @@
 025. JOANNE: Only if you need me. Don't answer me, don't nod, and for heaven's sake don't say "okay" into the mic.
     조앤: 필요할 때만요. 나한테 대답하지 말고, 고개 끄덕이지 말고, 제발 마이크에 대고 "네"라고 하지 말아요.
 026. TOMMY: Marcus did that once. Said "I know, Joanne" right in the middle of an obituary.
-    토미: 마커스가 한 번 그랬지. 부고 읽다가 한가운데서 "알아, 조앤" 했어.
+    토미: 마커스가 한 번 그랬죠. 부고 읽다가 한가운데서 "알아, 조앤" 했어요.
 027. MARCUS: He was a very patient man. He'd have understood.
     마커스: 고인은 참을성 많은 분이었어. 이해하셨을 거야.
 028. JOANNE: Good. Studio A in ten minutes, and bring water, not coffee.
@@ -92,7 +92,7 @@
 
 ## Scene 3 — ON AIR (스튜디오 A)
 
-> (빨간 불이 켜진다. 리포트가 막 끝났다. Joanne은 유리 너머 조정실에 있다.)
+> (빨간 불이 켜진다. 리포트가 막 끝났다. 조앤은 유리 너머 조정실에 있다.)
 
 029. MARCUS: That was Maya Collins in Ashby County, and Maya's right here with me. Welcome to the hot seat!
     마커스: 애슈비 카운티에서 마야 콜린스 기자였습니다. 그리고 마야가 지금 제 옆에 있습니다. 뜨거운 자리에 오신 걸 환영합니다!
@@ -105,7 +105,7 @@
 033. MARCUS: And let me ask you what everybody's asking over breakfast. Is this place closing or not?
     마커스: 그럼 다들 아침 식탁에서 묻는 걸 여쭤보죠. 거기 문을 닫는 겁니까, 아닙니까?
 
-> (Maya, 속으로) 세 번째 질문도 아니고 두 번째부터 다르잖아. 원고 어디에도 없어.
+> (마야, 속으로) 세 번째 질문도 아니고 두 번째부터 다르잖아. 원고 어디에도 없어.
 
 034. MAYA: That's... the thing is... um. The hospital, they're... evaluating. Sorry.
     마야: 그게… 그러니까… 음. 병원이, 그쪽이… 검토… 죄송해요.
@@ -126,12 +126,12 @@
 
 ## Scene 4 — 불이 꺼진 뒤 (조정실)
 
-> (Maya가 헤드폰을 벗고 의자에 주저앉는다.)
+> (마야가 헤드폰을 벗고 의자에 주저앉는다.)
 
 042. MAYA: I totally blanked. On the radio. In front of the whole lakefront.
     마야: 머리가 완전히 하얘졌어요. 라디오에서요. 호숫가 주민 전체 앞에서.
 043. TOMMY: It was four seconds of silence. I've had longer pauses ordering a sandwich.
-    토미: 침묵은 4초였어. 난 샌드위치 주문하면서도 그보다 오래 멈춰.
+    토미: 침묵은 4초였어요. 난 샌드위치 주문하면서도 그보다 오래 멈춰요.
 044. MAYA: It felt like a week and a half.
     마야: 일주일 반은 된 것 같았어요.
 045. JOANNE: It always does. But listen, you came back, and what you came back with was accurate.
@@ -147,7 +147,7 @@
 050. MAYA: Did people actually notice, or are you all being nice?
     마야: 사람들이 정말 눈치챘어요, 아니면 다들 착하게 구는 거예요?
 051. TOMMY: Nobody in this building is nice before nine. Check the level meter, it barely flinched.
-    토미: 이 건물에 9시 전에 착한 사람은 없어. 레벨 미터 봐, 꿈쩍도 안 했어.
+    토미: 이 건물에 9시 전에 착한 사람은 없어요. 레벨 미터 봐요, 꿈쩍도 안 했어요.
 052. JOANNE: One more thing. When I talked to you, you repeated my words exactly. Next time, make them yours.
     조앤: 하나 더요. 내가 말할 때 마야는 내 말을 그대로 따라 했어요. 다음번엔 자기 말로 만들어요.
 053. MAYA: I'd like there not to be a next time.
@@ -159,7 +159,7 @@
 
 ## Scene 5 — 7시 32분 (편집국 복도, 전화)
 
-> (Maya가 치과 접수처에 전화를 건다.)
+> (마야가 치과 접수처에 전화를 건다.)
 
 056. RECEPTIONIST: Lakeshore Family Dental, good morning. How can I help you?
     접수원: 레이크쇼어 패밀리 치과입니다, 좋은 아침이에요. 무엇을 도와드릴까요?
@@ -184,7 +184,7 @@
 
 ## Scene 6 — 세 단계 (회의실)
 
-> (Carol Ann이 도넛 상자를 밀어 주며 앉는다.)
+> (캐럴 앤이 도넛 상자를 밀어 주며 앉는다.)
 
 066. CAROL ANN: Sit, honey. You want to hear about the time I forgot the governor's name?
     캐럴 앤: 앉아, 얘야. 내가 주지사 이름 까먹은 얘기 들려줄까?
@@ -219,7 +219,7 @@
 
 ## Scene 7 — 연습 (회의실)
 
-> (Jamal이 휴대전화를 마이크처럼 들이댄다.)
+> (자말이 휴대전화를 마이크처럼 들이댄다.)
 
 081. JAMAL: Okay, I'm Marcus. Folks, it's a gorgeous morning for chaos! Maya, who's to blame here?
     자말: 자, 제가 마커스예요. 여러분, 혼란스럽기 딱 좋은 아침입니다! 마야, 이거 누구 책임이죠?
@@ -246,7 +246,7 @@
 
 ## Scene 8 — 주차 요금 (시내 주차장 출구)
 
-> (오후 4시. 정산기 화면에 34달러가 떠 있다. Maya가 호출 버튼을 누른다.)
+> (오후 4시. 정산기 화면에 34달러가 떠 있다. 마야가 호출 버튼을 누른다.)
 
 092. ATTENDANT: Booth here. What's the problem?
     주차요원: 관리실입니다. 무슨 문제예요?
@@ -274,9 +274,10 @@
     마야: 정말 고맙습니다. 카드로 낼 수 있나요?
 104. ATTENDANT: Card or phone. Cash machine's been broken since February.
     주차요원: 카드나 휴대전화요. 현금 기계는 2월부터 고장이에요.
-## Scene 9 — 그날 밤 (Maya의 아파트)
 
-> (Dana가 포장해 온 국수를 그릇에 덜고 있다.)
+## Scene 9 — 그날 밤 (마야의 아파트)
+
+> (데이나가 포장해 온 국수를 그릇에 덜고 있다.)
 
 105. DANA: So my front desk tells me you canceled, and then they tell me you froze on the radio.
     데이나: 우리 접수처가 그러는데 마야가 예약을 취소했대요, 그러고는 라디오에서 얼었다고도 하더라고요.
@@ -303,14 +304,14 @@
 
 ## Scene 10 — 다음 날 아침, 다시 ON AIR (스튜디오 A)
 
-> (화요일 6시 45분. Marcus 앞의 진행표에는 Joanne의 빨간 글씨 "적힌 것만"이 보인다.)
+> (화요일 6시 45분. 마커스 앞의 진행표에는 조앤의 빨간 글씨 "적힌 것만"이 보인다.)
 
 116. MARCUS: Maya Collins is back, by popular demand. Maya, our phones lit up yesterday. What are people telling you?
     마커스: 성원에 힘입어 마야 콜린스 기자가 다시 나왔습니다. 어제 전화가 빗발쳤는데요, 사람들이 뭐라고 하던가요?
 117. MAYA: Mostly, they're asking about the drive. One woman told me her sister is expecting and...
     마야: 대부분 이동 거리를 물으세요. 어떤 분은 언니가 임신 중인데…
 
-> (Maya, 속으로) 잠깐, 방송에 써도 된다는 허락을 안 받았잖아.
+> (마야, 속으로) 잠깐, 방송에 써도 된다는 허락을 안 받았잖아.
 
 118. MARCUS: And...? Don't leave us hanging.
     마커스: 그리고요…? 애태우지 마시고요.

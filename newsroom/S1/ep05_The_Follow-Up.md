@@ -7,7 +7,7 @@
 @skill 재질문과 회피 대처
 @daily 약국 처방약 픽업, 보험 확인
 @level B1
-@summary 병원 홍보 책임자 Gordon Pike는 "모든 선택지를 검토 중"이라는 말만 되풀이한다. 첫 통화에서 물러선 Maya는 같은 질문을 세 가지로 바꿔 묻는 법을 익혀, 6월 이사회에서 다룬다는 공식 답변을 받아낸다. 그사이 약국에서는 보험 등록 문제로 흡입기를 바로 받지 못한다.
+@summary 병원 홍보 책임자 고든 파이크는 "모든 선택지를 검토 중"이라는 말만 되풀이한다. 첫 통화에서 물러선 마야는 같은 질문을 세 가지로 바꿔 묻는 법을 익혀, 6월 이사회에서 다룬다는 공식 답변을 받아낸다. 그사이 약국에서는 보험 등록 문제로 흡입기를 바로 받지 못한다.
 @expressions
 - [B1][인터뷰] Let me ask it another way. — 다르게 여쭤볼게요.
 - [B2][인터뷰] With respect, that wasn't my question. — 죄송하지만 그건 제 질문이 아니었어요.
@@ -150,8 +150,8 @@
     토미: 그리고 네 가지를 한꺼번에 물었죠. 그 사람은 마음에 드는 걸 골랐을 뿐이에요.
 053. MAYA: One question at a time. Three doors. I had them in my pocket and never took them out.
     마야: 한 번에 하나씩. 세 개의 문. 주머니에 넣고 갔는데 한 번도 안 꺼냈어요.
-054. TOMMY: Call him back. He left you nine minutes on the meter.
-    토미: 다시 걸어요. 미터기에 9분이 남았잖아요.
+054. TOMMY: Call him back. He left you eleven minutes on the meter.
+    토미: 다시 걸어요. 미터기에 11분이 남았잖아요.
 055. MAYA: I tried. His assistant says tomorrow at two. So I've got one night.
     마야: 걸어 봤어요. 비서가 내일 2시래요. 그러니까 하룻밤 있어요.
 056. TOMMY: One night's plenty. Go eat something, and breathe in your medicine before you breathe on my microphone.
@@ -185,7 +185,7 @@
     마야: 제 돈으로 내면 얼마예요?
 068. PHARMACIST: Ninety-four dollars. If the plan confirms this week, bring the receipt and we'll rebill it.
     약사: 94달러예요. 이번 주 안에 확인되면 영수증 가져오세요. 다시 청구해 드릴게요.
-069. MAYA: Ninety-four. Let me call them first. (속으로는 벌써 월세를 계산하며) I've got half an hour.
+069. MAYA: Ninety-four. Let me call them first. I've got half an hour.
     마야: 94달러라. 먼저 보험사에 전화해 볼게요. 30분 여유가 있어요.
 
 ## Scene 8 — 보험 확인 (약국 앞 벤치)
@@ -198,8 +198,8 @@
     보험 상담원: 이해합니다. 가입 정보 갱신은 접수 순서대로 처리됩니다.
 073. MAYA: With respect, that wasn't my question. Have you received mine?
     마야: 죄송하지만 그건 제 질문이 아니었어요. 제 것은 접수됐나요?
-074. INSURANCE AGENT: Let me check. Yes, your employer sent it on the fourth. It hasn't been activated.
-    보험 상담원: 확인해 보겠습니다. 네, 회사에서 4일에 보냈네요. 아직 활성화가 안 됐습니다.
+074. INSURANCE AGENT: Let me check. Yes, your employer sent it on the sixth. It hasn't been activated.
+    보험 상담원: 확인해 보겠습니다. 네, 회사에서 6일에 보냈네요. 아직 활성화가 안 됐습니다.
 075. MAYA: When will it be, and will it cover today?
     마야: 언제 활성화되고, 오늘 것도 적용되나요?
 076. INSURANCE AGENT: By Friday, and coverage goes back to April first. Keep your receipt.
@@ -209,7 +209,7 @@
 078. INSURANCE AGENT: Friday after two. Your reference number is seven, three, one, eight.
     보험 상담원: 금요일 2시 이후요. 접수 번호는 7318입니다.
 
-> (Maya, 속으로) 처음부터 이렇게 물었으면 됐는데. 파이크한테도.
+> (마야, 속으로) 처음부터 이렇게 물었으면 됐는데. 파이크한테도.
 
 079. MAYA: Seven, three, one, eight. Thank you, Kevin. You've been more useful than you know.
     마야: 7, 3, 1, 8. 고마워요, 케빈. 생각하시는 것보다 훨씬 도움이 됐어요.
@@ -319,7 +319,7 @@
 124. MAYA: Ninety-four dollars, one receipt, and a reference number. I'm following up Friday.
     마야: 94달러에 영수증 하나, 접수 번호 하나요. 금요일에 다시 확인할 거예요.
 
-## Scene 12 — 저녁 (Maya의 아파트)
+## Scene 12 — 저녁 (마야의 아파트)
 
 > (상자가 아직 벽에 쌓여 있다. 데이나가 포장해 온 국수를 덜어 준다.)
 

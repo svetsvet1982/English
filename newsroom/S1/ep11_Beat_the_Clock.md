@@ -3,11 +3,11 @@
 @title Beat the Clock? (서두를까, 확인할까)
 @season 1
 @ep 11
-@place 마야의 아파트, Lantern Radio 뉴스룸·스튜디오, Ashby County General 앞
+@place 마야의 아파트, Lantern Radio 뉴스룸·스튜디오, 애슈비 카운티 종합병원 앞
 @skill 시간을 요구하는 협상
 @daily 통신사 요금 문의 전화, 환불 요청
 @level B2
-@summary 경쟁사 Channel 9 News가 분만실 "폐쇄 확정"을 먼저 터뜨리자 Marcus는 당장 따라가자고 하고 Frank는 확인을 요구한다. Maya는 두 시간을 협상해 얻어 내고, 이사회 관계자를 통해 아직 표결 전이며 폐쇄 유예안이 검토 중이라는 사실을 확인한다.
+@summary 경쟁사 Channel 9 News가 분만실 "폐쇄 확정"을 먼저 터뜨리자 마커스는 당장 따라가자고 하고 프랭크는 확인을 요구한다. 마야는 두 시간을 협상해 얻어 내고, 이사회 관계자를 통해 아직 표결 전이며 폐쇄 유예안이 검토 중이라는 사실을 확인한다.
 @expressions
 - [B2][협상] Give me two hours. — 두 시간만 주세요.
 - [B2][협상] Here's what you get at eleven. — 11시에 드릴 건 이거예요.
@@ -25,7 +25,7 @@
 
 ## Scene 1 — 이른 아침 (마야의 아파트)
 
-> (6월 초 수요일, 새벽 5시 40분. 룸메이트 데이나가 시리얼 그릇을 들고 있다.)
+> (6월 초 월요일, 새벽 5시 40분. 룸메이트 데이나가 시리얼 그릇을 들고 있다. 두 사람은 이제 말을 놓는 사이다.)
 
 001. DANA: You're up early. How was your weekend, by the way? I've barely seen you since Friday.
     데이나: 일찍 일어났네. 그나저나 주말 어땠어? 금요일부터 거의 못 봤잖아.
@@ -74,13 +74,13 @@
     데니즈: 게시된 안건에는 6월 18일, "산과 서비스 논의 및 의결 가능". '가능'이에요. 그 전에 잡힌 회의는 없고요.
 
 015. MARCUS: Boards meet in private. They could've decided it over pancakes.
-    마커스: 이사회는 비공개로도 모여. 팬케이크 먹다 정했을 수도 있지.
+    마커스: 이사회는 비공개로도 모여요. 팬케이크 먹다 정했을 수도 있죠.
 
 016. FRANK: Then somebody will tell us which pancakes. Do we have it twice? Do we have it once?
     프랭크: 그럼 어느 팬케이크인지 누가 알려 주겠지. 두 군데 확인했어? 한 군데라도?
 
 017. MARCUS: Frank, people are waking up to this right now. If we say nothing, we look asleep.
-    마커스: 프랭크, 사람들이 지금 눈뜨자마자 이걸 듣고 있어. 우리가 아무 말 안 하면 자는 줄 알 거야.
+    마커스: 프랭크, 사람들이 지금 눈뜨자마자 이걸 듣고 있어요. 우리가 아무 말 안 하면 자는 줄 알 거예요.
 
 018. DENISE: And if we say "it's official" and it isn't, we look like we made it up. Which is worse?
     데니즈: "확정"이라 했다가 아니면 지어낸 꼴이 돼요. 어느 쪽이 더 나빠요?
@@ -163,19 +163,19 @@
 ## Scene 5 — 메시지 남기기 (뉴스룸, 오전 7시)
 
 042. JOANNE: You've bought your two hours. What are you doing with the three before they start?
-    조앤: 두 시간은 벌었고. 그게 시작되기 전 세 시간은 뭐 할 거야?
+    조앤: 두 시간은 벌었고요. 그게 시작되기 전 세 시간은 뭐 할 거예요?
 
 043. MAYA: Leaving messages. Mr. Pike, the board chair, the vice chair, and two members who answered me once.
     마야: 메시지를 남겨요. 파이크, 이사장, 부의장, 그리고 저한테 한 번이라도 답했던 이사 두 명이요.
 
 044. JOANNE: Don't leave five different messages. Ask the same narrow thing, so the answers line up.
-    조앤: 다섯 개를 제각각 남기지 마. 똑같이 좁은 걸 물어야 답끼리 맞춰 볼 수 있어.
+    조앤: 다섯 개를 제각각 남기지 마요. 똑같이 좁은 걸 물어야 답끼리 맞춰 볼 수 있어요.
 
 045. MAYA: "Has the board voted on obstetric services? Yes or no, and may I quote you?"
     마야: "이사회가 산과 서비스에 대해 표결했습니까? 예, 아니오로, 그리고 인용해도 될까요?"
 
 046. JOANNE: Good. Add when you need it. People will ignore a question, but they'll answer a clock.
-    조앤: 좋아. 언제까지 필요한지 덧붙여. 사람들은 질문은 무시해도 시계에는 답하거든.
+    조앤: 좋아요. 언제까지 필요한지 덧붙여요. 사람들은 질문은 무시해도 시계에는 답하거든요.
 
 047. JAMAL: I can watch the hospital's website and their socials. If anything moves, you get one text, not fourteen.
     자말: 병원 홈페이지랑 소셜 계정은 제가 볼게요. 뭐가 움직이면 문자는 딱 한 통, 열네 통 말고.
@@ -193,11 +193,11 @@
 
 > (병원 쪽에 메시지를 남긴 마야. 9시를 기다리며 통신사 NorthLine Wireless에 전화한다.)
 
-051. AGENT: NorthLine Wireless, this is Kevin. How can I help you today?
-    상담원: 노스라인 와이어리스, 케빈입니다. 무엇을 도와드릴까요?
+051. AGENT: NorthLine Wireless, this is Derek. How can I help you today?
+    상담원: 노스라인 와이어리스, 데릭입니다. 무엇을 도와드릴까요?
 
-052. MAYA: Hi, Kevin. I was charged for something I never signed up for, a protection plan, on my last three bills.
-    마야: 안녕하세요, 케빈. 신청한 적 없는 요금이 청구됐어요. 보호 상품이라고, 지난 석 달 청구서에요.
+052. MAYA: Hi, Derek. I was charged for something I never signed up for, a protection plan, on my last three bills.
+    마야: 안녕하세요, 데릭. 신청한 적 없는 요금이 청구됐어요. 보호 상품이라고, 지난 석 달 청구서에요.
 
 053. AGENT: I see it. It shows as added when the line was opened in March, ma'am.
     상담원: 확인됩니다. 3월에 회선을 개통할 때 추가된 것으로 나오네요, 고객님.
@@ -235,8 +235,8 @@
 064. JAMAL: A date, too? Hang on, your phone just buzzed. Is that them already?
     자말: 날짜까지요? 잠깐, 휴대전화 울렸어요. 벌써 그쪽이에요?
 
-065. MAYA: Kevin's email came already. "We've received your contract." Is that good, or is that just polite?
-    마야: 케빈 메일이 벌써 왔어요. "계약서를 접수했습니다." 이거 좋은 거예요, 그냥 예의예요?
+065. MAYA: Derek's email came already. "We've received your contract." Is that good, or is that just polite?
+    마야: 데릭 메일이 벌써 왔어요. "계약서를 접수했습니다." 이거 좋은 거예요, 그냥 예의예요?
 
 066. JAMAL: It's polite with a timestamp. Save it. That's your receipt if they suddenly forget you.
     자말: 시간 도장 찍힌 예의죠. 저장해 둬요. 그쪽이 갑자기 기억을 잃으면 그게 증거예요.
@@ -253,13 +253,13 @@
     버니: 후원사 두 곳도 나한테 같은 걸 물었어. 좀 더 정중하게. 우리가 우리 기사에서 진짜 뒤처진 거야?
 
 070. FRANK: We're behind on their story, Bernie. I don't know yet what ours is.
-    프랭크: 그쪽 기사에 뒤처진 거죠, 버니. 우리 기사가 뭔지는 아직 몰라요.
+    프랭크: 그쪽 기사에 뒤처진 거야, 버니. 우리 기사가 뭔지는 아직 몰라.
 
 071. BERNIE: I'm not telling you what to air. I'm telling you the phones are ringing.
     버니: 뭘 내보내라는 게 아니야. 전화가 울린다고 알려 주는 거지.
 
 072. MARCUS: Listen to the man. We could say "sources indicate." Everybody says "sources indicate."
-    마커스: 사장님 말 들어. "소식통에 따르면"이라고 하면 되잖아. 다들 그래.
+    마커스: 사장님 말씀 좀 들어요. "소식통에 따르면"이라고 하면 되잖아요. 다들 그래요.
 
 073. MAYA: Which sources? Being first isn't the same as being right, and we already can't be first.
     마야: 어떤 소식통이요? 먼저가 곧 정확은 아니에요. 게다가 우린 이미 먼저가 될 수도 없고요.
@@ -395,7 +395,7 @@
 ## Scene 11 — 11시 특보 (스튜디오)
 
 114. JOANNE: Special report in ten. Marcus, set it up without taking a victory lap. Maya, short and calm.
-    조앤: 10초 뒤 특별 보도. 마커스, 자축 행진 없이 깔아 줘. 마야는 짧고 차분하게.
+    조앤: 10초 뒤 특별 보도예요. 마커스, 자축 행진 없이 깔아 줘요. 마야는 짧고 차분하게.
 
 115. MARCUS: You may have heard this morning that Ashby County General is closing labor and delivery. Maya Collins checked. Maya?
     마커스: 오늘 아침 애슈비 카운티 종합병원이 분만실을 닫는다는 소식 들으셨을 겁니다. 마야 콜린스 기자가 확인했습니다. 마야?
@@ -410,7 +410,7 @@
     마야: 아니요, 그렇게도 말할 수 없습니다. 경영진은 폐쇄를 권고했습니다. 이사회는 6월 18일에 이 안건을 다룰 예정입니다.
 
 119. JOANNE: Clean. Back to music. Nobody touch anything.
-    조앤: 깔끔해. 음악으로. 아무것도 건드리지 마.
+    조앤: 깔끔해요. 음악으로. 아무것도 건드리지 마요.
 
 ## Scene 12 — 그날 저녁 (뉴스룸)
 

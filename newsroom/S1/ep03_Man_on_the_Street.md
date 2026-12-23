@@ -184,7 +184,7 @@
     마야: 저는, 음, 사실 편이에요. 그 사실들이, 음, 아직 들어오는 중이긴 하지만요.
 
 050. MAN: Yeah, that's what they all say. Turn that thing off. I'm not talking to a mouthpiece.
-    남자: 다들 그렇게 말하지. 그거 꺼요. 앵무새하고는 얘기 안 해.
+    남자: 다들 그렇게 말하지. 그거 꺼요. 남의 나팔수하고는 얘기 안 해.
 
 > (마야, 속으로: 사실 편이라니. 내가 생각해도 도망치는 소리였어.)
 
@@ -336,7 +336,7 @@
 096. MAYA: I sweated plenty. It's just cold enough that you can't see it.
     마야: 땀은 엄청 흘렸어요. 추워서 안 보였을 뿐이에요.
 
-## Scene 9 — 두 번 확인 (월요일, Denise의 책상)
+## Scene 9 — 두 번 확인 (월요일, 데니즈의 책상)
 
 097. DENISE: Source, date, and who else confirms. Start with forty-seven minutes.
     데니즈: 출처, 날짜, 그리고 또 누가 확인해 주는지. 47분부터 시작해요.
@@ -403,7 +403,7 @@
 117. FRANK: Done. Marcus reads it without the joke, and Maya cuts the tape with Tommy. Thirty seconds, not thirty-one.
     프랭크: 끝. 마커스는 농담 빼고 읽고, 마야는 토미랑 녹음을 잘라. 31초 말고 30초.
 
-## Scene 11 — 편집실 (Tommy의 부스)
+## Scene 11 — 편집실 (토미의 부스)
 
 118. TOMMY: You've got three minutes of Kelly and thirty seconds of air. Which sentence can't you live without?
     토미: 켈리 분량은 3분인데 방송은 30초예요. 도저히 못 버리는 문장이 뭐예요?

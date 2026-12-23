@@ -7,7 +7,7 @@
 @skill 정중하게 끼어들기 (name, acknowledge, redirect)
 @daily 은행 계좌 개설, 체크카드 수령
 @level B1–B2
-@summary Port Calder의 Mercer 시장이 생방송에 나오고, Maya는 Marcus와 함께 처음으로 인터뷰를 진행한다. 끝없이 이어지는 시장의 답변에 Maya는 번번이 밀리지만, Carol Ann에게 배운 "이름–인정–질문"으로 정중하게 말을 끊어 낸다.
+@summary 포트 콜더의 머서 시장이 생방송에 나오고, 마야는 마커스와 함께 처음으로 인터뷰를 진행한다. 끝없이 이어지는 시장의 답변에 마야는 번번이 밀리지만, 캐럴 앤에게 배운 "이름–인정–질문"으로 정중하게 말을 끊어 낸다.
 @expressions
 - [B1][일상] I'd like to open a checking account. — 입출금 계좌를 만들고 싶어요.
 - [B1][일상] Is there a monthly fee? — 월 수수료가 있나요?
@@ -26,7 +26,7 @@
 
 ## Scene 1 — 시장이 온다 (편집국 회의)
 
-> (5월 말 월요일. 화이트보드에 "THU 7:10 — MAYOR MERCER, 8 MIN".)
+> (5월 중순 월요일. 화이트보드에 "THU 7:10 — MAYOR MERCER, 8 MIN".)
 
 001. FRANK: Morning. Before anybody tells me about their weekend, we've got the mayor on Thursday.
     프랭크: 좋은 아침. 누가 주말 얘기를 꺼내기 전에, 목요일에 시장이 나온다.
@@ -61,7 +61,7 @@
 
 ## Scene 2 — 계좌 개설 (Erie Shore Savings 지점)
 
-> (월요일 점심. Ashby에서 쓰던 은행은 클리블랜드에 지점이 없다.)
+> (월요일 점심. 애슈비에서 쓰던 은행은 클리블랜드에 지점이 없다.)
 
 016. TELLER: Hi there, welcome in. What can I do for you today?
     창구직원: 어서 오세요. 오늘은 무엇을 도와드릴까요?
@@ -96,7 +96,7 @@
 
 ## Scene 3 — 끼어들기 수업 (회의실)
 
-> (화요일. Carol Ann이 주방 타이머를 식탁에 올려놓는다.)
+> (화요일. 캐럴 앤이 주방 타이머를 식탁에 올려놓는다.)
 
 031. CAROL ANN: I hear they're feeding you to Olivia. I've covered that woman for twelve years.
     캐럴 앤: 너를 올리비아한테 먹이로 던진다면서. 난 그 사람을 12년 취재했어.
@@ -131,7 +131,7 @@
 
 ## Scene 4 — 첫 번째 시도 (회의실)
 
-> (Jamal이 시장 역을 맡는다. Carol Ann이 타이머를 누른다.)
+> (자말이 시장 역을 맡는다. 캐럴 앤이 타이머를 누른다.)
 
 046. JAMAL: Thank you for that question. You know, when I was a little girl on the lakefront, my father drove a snowplow, and every winter—
     자말: 좋은 질문 감사합니다. 제가 호숫가에서 자란 어린 시절, 아버지가 제설차를 모셨는데, 겨울마다—
@@ -169,7 +169,7 @@
 061. JOANNE: Then there's another breath coming. Don't chase the one you missed.
     조앤: 다음 숨이 또 와요. 놓친 걸 쫓아가지 말아요.
 062. TOMMY: And if it all goes wrong, I can fix it in the mix. Oh, wait. It's live.
-    토미: 다 망하면 내가 믹싱에서 고쳐 줄게. 아, 잠깐. 생방송이지.
+    토미: 다 망하면 내가 믹싱에서 고쳐 줄게요. 아, 잠깐. 생방송이죠.
 063. MAYA: Thank you, Tommy. Very soothing.
     마야: 고마워요, 토미. 아주 안정되네요.
 
@@ -196,7 +196,7 @@
 072. MAYOR MERCER: Two. On a good night.
     머서 시장: 두 대요. 상황이 좋은 밤에요.
 
-> (Maya, 속으로) 됐다. 멈췄어. 그리고 숫자가 나왔어.
+> (마야, 속으로) 됐다. 멈췄어. 그리고 숫자가 나왔어.
 
 073. MARCUS: Two. Folks, let that sink in over your coffee.
     마커스: 두 대입니다. 여러분, 커피 드시면서 곱씹어 보시죠.
@@ -270,9 +270,10 @@
     마커스: 내 끝인사 들은 사람? "여기서 가장 먼저 들으셨습니다." 훌륭했지.
 105. CAROL ANN: You've said it every week since I met you, Marcus.
     캐럴 앤: 마커스, 널 만난 뒤로 매주 그 말을 했어.
+
 ## Scene 9 — 확인 전화 (편집국)
 
-> (7시 40분. Maya의 책상 전화가 울린다.)
+> (7시 40분. 마야의 책상 전화가 울린다.)
 
 106. DISPATCHER: County dispatch, returning your call. You asked about overnight coverage?
     상황실 직원: 카운티 상황실입니다, 전화 주셔서 회신드려요. 야간 운영 물으셨죠?
@@ -297,11 +298,11 @@
 116. JAMAL: The clip of "Is that a yes or a no?" is already doing numbers. People are quoting it at each other.
     자말: "예인가요 아니요인가요?" 클립이 벌써 조회수 터지고 있어요. 사람들이 서로한테 써먹고 있어요.
 117. MAYA: Is the whole answer in it, including the "yes, I will"?
-    마야: 답변이 다 들어 있어? "네, 올리겠습니다"까지?
+    마야: 답변이 다 들어 있어요? "네, 올리겠습니다"까지요?
 118. JAMAL: I cut it right after "not yet." It's punchier.
     자말: '아직'에서 바로 끊었어요. 그게 더 세거든요.
 119. MAYA: Please put the rest back. It makes her look like she refused, and she didn't.
-    마야: 뒷부분 다시 넣어 줘. 거부한 것처럼 보이는데, 거부한 게 아니잖아.
+    마야: 뒷부분 다시 넣어 줘요. 거부한 것처럼 보이는데, 거부한 게 아니잖아요.
 120. JAMAL: Fair. Longer version, coming up. Nobody's going to watch the end, but it'll be there.
     자말: 맞네요. 긴 버전으로 올릴게요. 끝까지 볼 사람은 없겠지만 있기는 할 거예요.
 121. DENISE: Somebody will. It's usually the mayor's lawyer.

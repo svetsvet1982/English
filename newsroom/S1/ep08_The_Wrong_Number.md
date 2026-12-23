@@ -3,11 +3,11 @@
 @title The Wrong Number (숫자 오류)
 @season 1
 @ep 8
-@place Maya의 아파트, Lantern Radio 편집국과 스튜디오
+@place 마야의 아파트, Lantern Radio 편집국과 스튜디오
 @skill 사과하고 바로잡기 (name the error, give the right fact, say what happens next, no excuses)
 @daily 집주인에게 수도 고장 신고, 수리 일정 잡기
 @level B1–B2
-@summary 단수로 잠을 설친 Maya가 생방송에서 작년 분만 412건을 214건으로 잘못 말한다. Denise가 바로 잡아내고, Maya는 변명을 걷어 낸 정정 문구를 직접 써서 읽은 뒤 화가 난 제보자에게도 사과한다.
+@summary 단수로 잠을 설친 마야가 생방송에서 작년 분만 412건을 214건으로 잘못 말한다. 데니즈가 바로 잡아내고, 마야는 변명을 걷어 낸 정정 문구를 직접 써서 읽은 뒤 화가 난 제보자에게도 사과한다.
 @expressions
 - [B1][항의] We've had no water since last night. — 어젯밤부터 물이 안 나와요.
 - [B1][예약] What time can someone come by? — 몇 시에 와 주실 수 있나요?
@@ -24,9 +24,9 @@
 - [B2][항의] Do you have any idea what that looks like? — 그게 어떻게 보이는지 알기나 해요?
 - [B2][반박] With respect, the number matters. — 말씀은 알겠지만 숫자는 중요해요.
 
-## Scene 1 — 물이 안 나온다 (Maya의 아파트, 저녁)
+## Scene 1 — 물이 안 나온다 (마야의 아파트, 저녁)
 
-> (5월의 월요일 밤. Maya가 수도꼭지를 돌리자 푸식 소리만 난다.)
+> (5월의 월요일 밤. 마야가 수도꼭지를 돌리자 푸식 소리만 난다.)
 
 001. DANA: Don't tell me. It's still dry?
     데이나: 말하지 마요. 아직도 안 나와요?
@@ -46,10 +46,10 @@
     마야: 둘 다요. 아랫집은 나온다니까 저희 배관만 문제인 것 같아요.
 009. MR. NOVAK: That's probably the valve. I'll get a plumber. What time can you be home tomorrow?
     노박 씨: 아마 밸브일 거예요. 배관공을 부를게요. 내일 몇 시에 집에 있어요?
-010. MAYA: I leave at four-thirty in the morning. What time can someone come by?
-    마야: 새벽 4시 반에 나가요. 몇 시에 와 주실 수 있나요?
-011. MR. NOVAK: Plumbers don't come at four-thirty, Miss Collins. Does anything between four and six work?
-    노박 씨: 배관공은 새벽 4시 반엔 안 와요, 콜린스 씨. 4시에서 6시 사이 괜찮아요?
+010. MAYA: I leave before five in the morning. What time can someone come by?
+    마야: 새벽 5시 전에 나가요. 몇 시에 와 주실 수 있나요?
+011. MR. NOVAK: Plumbers don't come at five in the morning, Miss Collins. Does anything between four and six work?
+    노박 씨: 배관공은 새벽 5시엔 안 와요, 콜린스 씨. 4시에서 6시 사이 괜찮아요?
 012. MAYA: Four to six is fine. And if we have to buy water, could you take it off next month's rent?
     마야: 4시에서 6시면 좋아요. 그리고 물을 사야 하면 다음 달 월세에서 빼 주실 수 있나요?
 013. MR. NOVAK: Bring me receipts and we'll talk. Reasonable receipts. No fancy water.
@@ -65,14 +65,14 @@
 
 ## Scene 2 — 잠 못 잔 아침 (편집국)
 
-> (화요일 5시 30분. Maya의 머리가 모자 속에 눌려 있다.)
+> (화요일 5시 30분. 마야의 머리가 모자 속에 눌려 있다.)
 
 018. TOMMY: Nice hat. Is that a fashion statement or a cry for help?
-    토미: 모자 좋네. 패션 선언이야, 구조 요청이야?
+    토미: 모자 좋네요. 패션 선언이에요, 구조 요청이에요?
 019. MAYA: No water. I washed my face with half a bottle of seltzer.
     마야: 단수예요. 탄산수 반 병으로 세수했어요.
 020. TOMMY: Sparkly. How much sleep did you get?
-    토미: 톡톡 튀겠네. 잠은 얼마나 잤어?
+    토미: 톡톡 튀겠네요. 잠은 얼마나 잤어요?
 021. MAYA: Three hours, maybe. I'm fine. It's a forty-second follow-up.
     마야: 세 시간쯤요. 괜찮아요. 40초짜리 후속이잖아요.
 022. DENISE: Did you bring me your script?
@@ -90,7 +90,7 @@
 028. DENISE: That's what worries me. You may actually be asleep.
     데니즈: 그게 걱정이에요. 정말 자고 있을지도 모르니까.
 029. TOMMY: There's coffee. There's also a couch in Studio B with my name on it, if you want to borrow it.
-    토미: 커피 있어. 스튜디오 B에 내 이름 박힌 소파도 있고, 빌리고 싶으면.
+    토미: 커피 있어요. 스튜디오 B에 내 이름 박힌 소파도 있고요, 빌리고 싶으면.
 030. MAYA: If I lie down now, I won't get up until Thursday.
     마야: 지금 누우면 목요일까지 못 일어나요.
 031. JOANNE: Are you good to go live? I can run you on tape instead.
@@ -113,7 +113,7 @@
 037. MARCUS: A long ride on a snowy night. Maya, thank you. Weather's up next.
     마커스: 눈 오는 밤엔 긴 길이겠네요. 마야, 고맙습니다. 다음은 날씨입니다.
 
-> (Maya, 속으로) 안 막혔어. 한 번도 안 더듬었어. 오늘 완벽했다.
+> (마야, 속으로) 안 막혔어. 한 번도 안 더듬었어. 오늘 완벽했다.
 
 038. DENISE: Maya. Step out here for a second, please.
     데니즈: 마야. 잠깐 이리 나와 봐요.
@@ -127,9 +127,9 @@
 041. MAYA: No, I said four twelve. I'm sure I said four twelve.
     마야: 아니에요, 412라고 했어요. 분명히 412라고 했어요.
 042. TOMMY: I've got the air check. Want to hear yourself?
-    토미: 방송 녹음 있어. 직접 들어 볼래?
+    토미: 방송 녹음 있어요. 직접 들어 볼래요?
 
-> (녹음 속 목소리: "Two hundred and fourteen babies." Maya가 눈을 감는다.)
+> (녹음 속 목소리: "Two hundred and fourteen babies." 마야가 눈을 감는다.)
 
 043. MAYA: Oh, no. I flipped the digits.
     마야: 아, 안 돼. 숫자를 뒤집었어요.
@@ -144,15 +144,15 @@
 048. MARCUS: It's one number, Denise. Half of them were probably in the shower.
     마커스: 숫자 하나잖아요, 데니즈. 절반은 아마 샤워 중이었을걸.
 049. MAYA: Not in my building. With respect, the number matters. Two fourteen makes the unit sound half as busy.
-    마야: 우리 건물은 아니에요. 말씀은 알겠지만 숫자는 중요해요. 214면 분만실이 절반만 바쁜 것처럼 들려요.
+    마야: 우리 건물에선 샤워 못 해요. 말씀은 알겠지만 숫자는 중요해요. 214면 분만실이 절반만 바쁜 것처럼 들려요.
 050. FRANK: Which is a pretty good argument for closing it. You made it for them, on our air.
-    프랭크: 그건 폐쇄하자는 꽤 좋은 논거지. 자네가 우리 방송에서 그쪽 대신 만들어 준 거야.
+    프랭크: 그건 폐쇄하자는 꽤 좋은 논거지. 네가 우리 방송에서 그쪽 대신 만들어 준 거야.
 051. MAYA: I know. That's on me.
     마야: 알아요. 제 책임이에요.
 052. FRANK: Fine. You've got seven minutes to write it, and Denise has one to tear it up.
     프랭크: 좋아. 7분 안에 써. 데니즈는 1분 안에 찢어 버릴 거고.
 
-## Scene 5 — 첫 번째 초안 (Denise의 책상)
+## Scene 5 — 첫 번째 초안 (데니즈의 책상)
 
 053. MAYA: Okay. "We'd like to apologize for any possible confusion some listeners may have experienced regarding a figure..."
     마야: 자. "일부 청취자께서 한 수치와 관련해 겪으셨을 수 있는 혼란에 대해 사과드리고자…"
@@ -271,14 +271,14 @@
 102. NINA: Make it two weeks.
     니나: 2주 뒤에요.
 
-## Scene 10 — 병원의 전화 (Frank의 방)
+## Scene 10 — 병원의 전화 (프랭크의 방)
 
 103. FRANK: Gordon Pike just called me. He says our reporting is careless and he's thinking about not answering us anymore.
     프랭크: 방금 고든 파이크가 전화했어. 우리 보도가 부주의하다면서, 앞으로 답변을 안 할까 생각 중이라더군.
 104. MAYA: Did he mention that the wrong number helped his side?
     마야: 틀린 숫자가 자기 쪽에 유리했다는 말도 하던가요?
 105. FRANK: Strangely, he skipped that part. What did you learn this morning?
-    프랭크: 희한하게도 그 부분은 건너뛰던데. 오늘 아침에 뭘 배웠나?
+    프랭크: 희한하게도 그 부분은 건너뛰던데. 오늘 아침에 뭘 배웠어?
 106. MAYA: To write numbers in big type, even the ones I know. And not to go on air on three hours of sleep without saying so.
     마야: 아는 숫자라도 큰 글씨로 써 두는 거요. 그리고 세 시간 자고 말도 없이 방송에 들어가지 않는 거요.
 107. FRANK: The second one's new. Next time, tell Joanne. We'd rather move you than correct you.
@@ -292,7 +292,7 @@
 111. FRANK: Twice in one hour. Call Pike back, kid. Apologize for the number and only for the number.
     프랭크: 한 시간에 두 번. 파이크한테 다시 전화해, 꼬마. 숫자에 대해서만 사과해.
 
-## Scene 11 — 파이크에게 (Maya의 책상, 전화)
+## Scene 11 — 파이크에게 (마야의 책상, 전화)
 
 112. PIKE: Pike. I assume this is about your arithmetic.
     파이크: 파이크입니다. 그쪽 산수 문제로 전화하셨겠죠.
@@ -304,18 +304,18 @@
     마야: 구체적인 게 있으면 오늘 확인하겠습니다. 이의를 제기하시는 수치나 인용이 있나요?
 116. PIKE: Not at this time.
     파이크: 현재로서는 없습니다.
-117. MAYA: Then while I have you, has the hospital drafted a schedule for July that leaves labor and delivery unstaffed?
-    마야: 그럼 통화된 김에 여쭐게요. 병원이 분만실에 인력이 없는 7월 근무표 초안을 만들었나요?
+117. MAYA: Then while I have you, can you tell me labor and delivery will be fully staffed in July?
+    마야: 그럼 통화된 김에 여쭐게요. 7월에 분만실 인력이 다 채워진다고 말씀해 주실 수 있나요?
 118. PIKE: We're evaluating all options.
     파이크: 모든 선택지를 검토하고 있습니다.
-119. MAYA: I'll put that down as not denying it.
-    마야: 부인하지 않으신 걸로 적겠습니다.
+119. MAYA: I'll put that down as not saying yes.
+    마야: '그렇다'고는 안 하신 걸로 적겠습니다.
 120. PIKE: You'll put it down as exactly what I said, Ms. Collins. You of all people.
     파이크: 제가 말한 그대로 적으셔야죠, 콜린스 씨. 다른 사람도 아니고 당신이라면.
 121. MAYA: Fair enough. Exactly what you said.
     마야: 그 말씀은 맞네요. 말씀하신 그대로 적겠습니다.
 
-## Scene 12 — 오후 5시 40분 (Maya의 아파트)
+## Scene 12 — 오후 5시 40분 (마야의 아파트)
 
 > (5시 40분. 배관공이 싱크대 밑에서 기어 나온다.)
 
