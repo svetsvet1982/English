@@ -450,8 +450,8 @@
 145. OSCAR: And you need a building for forty thousand knees.
     오스카: 그리고 당신은 무릎 4만 개 만들 건물이 필요하고요.
 
-146. GLORIA: Sam, it's your phone, and it's the man who sends five words at eleven at night.
-    글로리아: 샘, 전화 왔어. 밤 열한 시에 다섯 단어 보내는 그 남자야.
+146. GLORIA: Sam, it's your phone, and it's the man who sends four words at eleven at night.
+    글로리아: 샘, 전화 왔어. 밤 열한 시에 네 단어 보내는 그 남자야.
 
 147. JULIAN: Sam, it's Julian, and I just heard from three people in California that you told Orbis no in under six hours, which might be a record.
     줄리언: 샘, 줄리언이에요. 캘리포니아 사람 셋한테서 방금 들었는데, 여섯 시간도 안 돼서 오비스한테 '노'라고 했다면서요. 기록일지도 몰라요.

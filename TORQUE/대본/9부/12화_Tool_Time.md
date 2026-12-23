@@ -363,8 +363,8 @@
 116. EARL: Not one order, Gloria.
     얼: 하나도 없어, 글로리아.
 
-117. GLORIA: Not one, so I'm erasing it after two years and three months. Jayden, you do it, because you're the youngest.
-    글로리아: 하나도. 그래서 2년 3개월 만에 지울 거야. 제이든, 네가 해. 네가 제일 어리잖아.
+117. GLORIA: Not one. So I'm erasing it after a year and three months. Jayden, you do it. You're the youngest.
+    글로리아: 하나도. 그래서 1년 3개월 만에 지울 거야. 제이든, 네가 해. 네가 제일 어리잖아.
 
 118. JAYDEN: Me? Are you sure? The night cleaners are going to be so confused.
     제이든: 제가요? 확실해요? 야간 청소팀 엄청 헷갈려하겠는데.

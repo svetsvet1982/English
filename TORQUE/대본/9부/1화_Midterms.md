@@ -162,8 +162,8 @@
 049. SAM: That was the whole speech, and at the time I thought it was very wise.
     샘: 그게 연설 전부였어요. 그땐 아주 현명하다고 생각했는데.
 
-050. GLORIA: It was eleven words, baby. And then you went into your office and said yes to five thousand motors you couldn't afford.
-    글로리아: 열한 단어였어, 얘. 그러고는 사무실 들어가서 감당도 못 할 모터 오천 개에 '네'라고 했지.
+050. GLORIA: It was one sentence, baby. And then you went into your office and said yes to five thousand motors you couldn't afford.
+    글로리아: 한 문장이었어, 얘. 그러고는 사무실 들어가서 감당도 못 할 모터 오천 개에 '네'라고 했지.
 
 051. SAM: And we built them.
     샘: 그리고 만들었잖아요.
@@ -438,8 +438,8 @@
 141. SAM: That we still have motors to ship.
     샘: 그래도 모터는 출하해야 한다고요.
 
-142. EARL: That's eleven words again, and Gloria will be proud of you.
-    얼: 또 열한 단어네. 글로리아가 뿌듯해하겠다.
+142. EARL: That's one sentence again, and Gloria will be proud of you.
+    얼: 또 한 문장이네. 글로리아가 뿌듯해하겠다.
 
 143. SAM: You know what my dad says about Dayton? Two bike mechanics from here taught the world to fly, and nobody elected them. They just kept building.
     샘: 아버지가 데이턴에 대해 하는 말 알죠? 여기 자전거 정비공 둘이 세상에 나는 법을 가르쳤는데, 아무도 그 사람들을 뽑아 주지 않았다. 그냥 계속 만들었을 뿐이다.

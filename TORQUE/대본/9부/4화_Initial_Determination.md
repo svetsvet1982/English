@@ -75,8 +75,8 @@
 020. GLORIA: Just win or lose, because that's all I've wanted to hear for sixteen months.
     글로리아: 그냥 이겼는지 졌는지. 16개월 동안 내가 듣고 싶었던 건 그것뿐이야.
 
-021. WEN: It's fifteen months and six days, since we filed on August nineteenth of last year.
-    웬: 15개월 6일이에요. 작년 8월 19일에 제소했으니까요.
+021. WEN: It's fifteen months and four days. We filed on August nineteenth of last year.
+    웬: 15개월 4일이에요. 작년 8월 19일에 제소했으니까요.
 
 022. GLORIA: Thank you, Wen, that's very helpful.
     글로리아: 고마워, 웬, 아주 도움 되네.

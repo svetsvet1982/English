@@ -45,8 +45,8 @@
 010. SAM: That's Julian Ashford for you. A venture capitalist sends me three words at eleven at night, and somehow here I am in Pennsylvania.
     샘: 줄리언 애시퍼드답지. 벤처 투자자가 밤 열한 시에 세 단어를 보냈는데, 어쩌다 보니 내가 지금 펜실베이니아에 와 있네.
 
-011. WEN: It was five words, actually, if you count "Pittsburgh. Robots. You in?" the way I do.
-    웬: 사실 다섯 단어였어요. "피츠버그. 로봇. 할래?"를 제 식으로 세면요.
+011. WEN: It was four words, actually: "Pittsburgh. Robots. You in?" I counted.
+    웬: 사실 네 단어였어요. "피츠버그. 로봇. 할래?" 세어 봤어요.
 
 012. SAM: Thank you for that, Wen, really.
     샘: 그거 참 고마워요, 웬, 진심으로.
@@ -138,8 +138,8 @@
 041. OSCAR: Okay, coffee first, then the real conversation upstairs. The stairs are also from 1894, so hold the rail.
     오스카: 좋아요, 커피 먼저 마시고 위층에서 진짜 얘기해요. 계단도 1894년 거니까 난간 잡으세요.
 
-042. SAM: So, Oscar, Julian sent me five words. Why don't you give me the long version?
-    샘: 그래서요, 오스카, 줄리언은 나한테 다섯 단어를 보냈으니까 긴 버전으로 얘기해 줄래요?
+042. SAM: So, Oscar, Julian sent me four words. Why don't you give me the long version?
+    샘: 그래서요, 오스카, 줄리언은 나한테 네 단어를 보냈으니까 긴 버전으로 얘기해 줄래요?
 
 043. OSCAR: The long version is that everybody wants a humanoid, from warehouses to car plants to hospitals. They don't want a robot arm in a cage, they want something that walks into a building made for people and does a person's job.
     오스카: 긴 버전은, 물류 창고부터 자동차 공장, 병원까지 다들 휴머노이드를 원한다는 거예요. 우리 안에 갇힌 로봇 팔이 아니라, 사람을 위해 지은 건물에 걸어 들어가서 사람 일을 하는 걸 원해요.
