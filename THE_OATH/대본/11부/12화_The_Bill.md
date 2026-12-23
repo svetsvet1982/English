@@ -7,15 +7,15 @@
 > - 배경: 오벌 오피스, 하원의장 밴스의 방문(2037년 3월 16일 월 오전 10시) → 의사당 프레스콧 원내대표의 숨은 집무실(3월 18일 수 오후 6시) → 같은 방, 행크·레일라·벤과의 협상(3월 20일 금 밤 9시) → 오벌 오피스, 하원 본회의 표결(3월 26일 목 오후 4시) → 관저 가족 부엌(같은 날 밤). 초봄.
 > - 등장인물: Dan, Speaker Eleanor Vance, Ben, Aisha, Leila, June, Sen. Hal Prescott, Sen. Hank Pruitt, Elena
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a bill", "the whip count", "party discipline", "218", "the filibuster", "sixty votes for cloture", "budget reconciliation", "the Byrd rule", "the parliamentarian", "a carrot, not a stick", "a set-aside", "a pilot program", "Loyalty is a vote."
+> - 이번 화의 핵심 표현: "a bill", "218", "a hideaway", "the filibuster", "budget reconciliation", "the Byrd rule", "the parliamentarian", "strip it out", "a carrot, not a stick", "a set-aside", "a pilot program", "whipping", "Loyalty is a vote."
 > - 복선/연결: 8화 행크 "3월 주거 법안 용도 지역 조항에 맞서겠다" · 10화 하먼의 복도·소방서 문·병원 · 10부 11화 '용도 지역' · 브랜트 "오하이오 도로" · 17화 100일 인터뷰(상원 표결 대기) · 13부 15화 밴스와의 셧다운 담판
 
 ---
 
 ## 대본
 
-001. VANCE: Mr. President, I've been Speaker for six years, and four presidents have asked me for votes, but you're the first to offer me a rocking chair.
-    밴스: 대통령님, 의장 6년째인데 대통령 네 명이 표를 부탁했어요. 근데 흔들의자를 권한 건 대통령님이 처음이에요.
+001. VANCE: Mr. President, I've been Speaker for six years and in this town for thirty, and every president has asked me for votes. But you're the first to offer me a rocking chair.
+    밴스: 대통령님, 의장 6년째고 이 동네에선 30년째인데, 대통령마다 표를 부탁했어요. 근데 흔들의자를 권한 건 대통령님이 처음이에요.
 
 002. DAN: It was my father's favorite chair, and it helps people say what they mean.
     댄: 우리 아버지가 제일 좋아하시던 의자예요. 사람들이 진심을 말하게 도와주죠.
@@ -23,7 +23,7 @@
 003. VANCE: Then I'll say what I mean. Loyalty is a vote, Mr. President.
     밴스: 그럼 진심을 말할게요. 충성은 한 표예요, 대통령님.
 
-004. DAN: I remember, because you said that to me in 2030, right before you cut my district's budget.
+004. DAN: I remember. You said that to me in 2030, right before you cut my district's budget.
     댄: 기억해요. 2030년에 저한테 그렇게 말씀하셨죠. 제 지역구 예산을 깎기 바로 전에요.
 
 005. VANCE: And you voted against me anyway, which I respected, and then I cut your budget.
@@ -32,7 +32,7 @@
 006. DAN: Two things can be true, and I've been saying that all month.
     댄: 두 가지가 다 사실일 수 있죠. 이번 달 내내 그 말 하고 다녀요.
 
-007. VANCE: I heard, from a fourth grade teacher in Oklahoma. Here's the math, so Ben, show him.
+007. VANCE: I heard, from a fourth grade teacher in Oklahoma. Here's the math. Ben, show him.
     밴스: 들었어요. 오클라호마 4학년 선생님한테서 나왔다면서요. 계산은 이래요. 벤, 보여 드려요.
 
 008. BEN: Sir, there are four hundred thirty-five seats, and we have two twenty-one while they have two fourteen. You need two eighteen.
@@ -77,8 +77,8 @@
 021. DAN: Madam Speaker, you can pass it in the House with only our side, but it has to pass the Senate too.
     댄: 의장님, 하원에선 우리 쪽만으로 통과시키실 수 있지만, 상원도 통과해야 해요.
 
-022. VANCE: That's Hal Prescott's problem, Mr. President, not mine, at least not tonight.
-    밴스: 그건 할 프레스콧 문제예요, 대통령님. 제 문제 아니에요. 적어도 오늘 밤엔.
+022. VANCE: That's Hal Prescott's problem, Mr. President, not mine, at least not today.
+    밴스: 그건 할 프레스콧 문제예요, 대통령님. 제 문제 아니에요. 적어도 오늘은.
 
 023. DAN: It's my problem, because it's my bill and I'm the one who has to sign it.
     댄: 제 문제예요. 제 법안이고, 서명하는 건 저니까요.
@@ -86,11 +86,11 @@
 024. VANCE: Then talk to Hal, but remember who counts votes in this building.
     밴스: 그럼 할한테 가 보세요. 하지만 이 건물에서 표를 세는 게 누군지 기억하세요.
 
-025. BEN: I count, ma'am, and you decide, because that's the arrangement.
+025. BEN: I count, ma'am, and you decide. That's the arrangement.
     벤: 전 세고, 의장님은 정하시죠. 그게 원래 방식이에요.
 
-026. PRESCOTT: Welcome to my hideaway, Mr. President, because every senior senator has one. Mine was a broom closet, and I kept one broom for luck.
-    프레스콧: 제 숨은 집무실에 오신 걸 환영합니다, 대통령님. 고참 상원의원들은 다 하나씩 있어요. 제 건 빗자루 창고였는데, 행운을 위해 하나 남겨 뒀죠.
+026. PRESCOTT: Welcome to my hideaway, Mr. President. Every senior senator has one. Mine used to be a broom closet, and I kept one broom for luck.
+    프레스콧: 제 숨은 집무실에 오신 걸 환영합니다, 대통령님. 고참 상원의원들은 다 하나씩 있어요. 제 건 원래 빗자루 창고였는데, 행운을 위해 하나 남겨 뒀죠.
 
 027. DAN: I had a hideaway once, which was a closet, and Ben stood in the hall.
     댄: 저도 숨은 집무실 있었어요. 벽장이었는데 벤은 복도에 서 있었죠.
@@ -110,8 +110,8 @@
 032. PRESCOTT: There is, and reconciliation can't be filibustered, but it has a rule called the Byrd rule. Everything in the bill has to be about money, meaning taxes and spending, and nothing else.
     프레스콧: 있죠. 예산 조정은 필리버스터를 못 해요. 하지만 버드 룰이라는 규칙이 있어요. 법안 안의 모든 게 돈, 그러니까 세금과 지출에 관한 거여야 하고 그 외엔 안 돼요.
 
-033. BEN: The parliamentarian decides, because she's the Senate's referee. She asks, "Is this about money, or is money just the excuse?"
-    벤: 의사 규칙 담당관이 결정해요. 상원의 심판이니까요. "이게 돈에 관한 건가, 아니면 돈은 핑계일 뿐인가?"를 물어요.
+033. BEN: The parliamentarian decides. She's the Senate's referee, and she asks, "Is this about money, or is money just the excuse?"
+    벤: 의사 규칙 담당관이 결정해요. 상원의 심판이죠. 그분은 "이게 돈에 관한 건가, 아니면 돈은 핑계일 뿐인가?"를 물어요.
 
 034. DAN: And what happens to the zoning part under that rule?
     댄: 그럼 그 규칙에서 용도 지역 부분은 어떻게 돼요?
@@ -137,8 +137,8 @@
 041. PRESCOTT: Maybe, if Pruitt brings six and Lindahl brings one, and you find three more.
     프레스콧: 어쩌면요. 프루잇이 여섯, 린달이 하나를 데려오고, 세 명을 더 찾으시면.
 
-042. DAN: Nobody owes me anything, because I've been president for eight weeks.
-    댄: 아무도 저한테 빚진 거 없어요. 대통령 된 지 8주니까요.
+042. DAN: Nobody owes me anything yet. I've been president for eight weeks.
+    댄: 아직 아무도 저한테 빚진 거 없어요. 대통령 된 지 8주예요.
 
 043. PRESCOTT: Then start lending. Oklahoma has two senators on their side, and you went to Harmon.
     프레스콧: 그럼 빌려주기 시작하세요. 오클라호마엔 저쪽 상원의원이 둘 있고, 대통령님은 하먼에 가셨잖아요.
@@ -161,19 +161,19 @@
 049. DAN: Hank, I haven't said anything yet.
     댄: 행크, 아직 아무 말도 안 했어.
 
-050. HANK: I know, but I'm practicing, because it's all I'm allowed to say now.
+050. HANK: I know, but I'm practicing. It's all I'm allowed to say now.
     행크: 알아. 근데 연습 중이야. 이제 내가 할 수 있는 말이 이것뿐이거든.
 
 051. PRESCOTT: This is my hideaway, and nobody leaves until there's a deal, or until the broom falls.
     프레스콧: 여긴 제 숨은 집무실이에요. 합의될 때까지, 아니면 빗자루가 쓰러질 때까지 아무도 못 나가요.
 
-052. HANK: Here's Montana's problem. In Lewistown, we don't have a housing shortage because of zoning, but because nobody builds in a town of six thousand, since the builders are in Billings.
-    행크: 몬태나의 문제는 이거야. 루이스타운엔 용도 지역 때문이 아니라, 인구 6천 마을엔 아무도 안 지어서 집이 부족한 거야. 건설업자들은 빌링스에 있거든.
+052. HANK: Here's Montana's problem. In Lewistown, we don't have a housing shortage because of zoning. We have one because nobody builds in a town of six thousand, since the builders are all in Billings.
+    행크: 몬태나의 문제는 이거야. 루이스타운은 용도 지역 때문에 집이 부족한 게 아니야. 인구 6천 마을엔 아무도 안 지어서 부족한 거지. 건설업자들은 다 빌링스에 있거든.
 
 053. LEILA: So the bill doesn't help you at all in Montana.
     레일라: 그럼 이 법안은 몬태나에선 전혀 도움이 안 되네요.
 
-054. HANK: The bill helps Denver and Boston, and Washington takes Montana's tax money to do it, so that's why I'm against it.
+054. HANK: The bill helps Denver and Boston, and Washington takes Montana's tax money to do it. That's why I'm against it.
     행크: 이 법안은 덴버랑 보스턴을 도와. 그리고 워싱턴은 그러려고 몬태나 세금을 가져가고. 그래서 반대하는 거야.
 
 055. DAN: Then tell me what would actually help Lewistown.
@@ -185,8 +185,8 @@
 057. BEN: A set-aside is money saved for one group, sir, like a reserved seat.
     벤: 할당은 한 집단 몫으로 떼어 둔 돈이에요, 대통령님. 지정석처럼요.
 
-058. DAN: My father would've liked that comparison, Ben, because he drove a bus.
-    댄: 우리 아버지가 그 비유 좋아하셨겠네요, 벤. 버스를 모셨거든요.
+058. DAN: My father would've liked that comparison, Ben. He drove a bus, after all.
+    댄: 우리 아버지가 그 비유 좋아하셨겠네요, 벤. 버스를 모셨으니까요.
 
 059. LEILA: Twenty percent for small towns, so what's left for city renters paying half their paycheck?
     레일라: 작은 마을에 20%면, 월급 절반을 월세로 내는 도시 세입자들한텐 뭐가 남아요?
@@ -197,7 +197,7 @@
 061. LEILA: Then we actually agree on something, Senator.
     레일라: 그럼 우리 실제로 한 가지는 동의하네요, 의원님.
 
-062. HANK: Don't tell anyone, because it'll ruin both of us.
+062. HANK: Don't tell anyone. It'll ruin both of us.
     행크: 아무한테도 말하지 마. 우리 둘 다 망해.
 
 063. DAN: Leila, what do you need? Give me one thing, not twelve pages.
@@ -242,8 +242,8 @@
 076. BEN: It's Section four-oh-nine, Senator: storm-safe rooms in schools, for two billion dollars. It's there.
     벤: 409조입니다, 의원님. 학교 안전 대피실, 20억 달러. 들어 있습니다.
 
-077. HANK: Keep it there, because if it stays, both Oklahoma senators vote yes. They told me tonight that they're not doing it for you, they're doing it for the hallway.
-    행크: 계속 둬. 그게 남으면 오클라호마 상원의원 둘 다 찬성이야. 오늘 밤 나한테 말했는데, 너 때문이 아니라 그 복도 때문에 하는 거래.
+077. HANK: Keep it there. If it stays, both Oklahoma senators vote yes. They told me tonight they're not doing it for you. They're doing it for the hallway.
+    행크: 계속 둬. 그게 남으면 오클라호마 상원의원 둘 다 찬성이야. 오늘 밤 나한테 말했는데, 너 때문이 아니래. 그 복도 때문에 하는 거래.
 
 078. DAN: That's the best reason anyone's given me all year.
     댄: 올해 누가 나한테 준 이유 중에 최고다.
@@ -263,8 +263,8 @@
 083. DAN: You know Joe Szabo? How?
     댄: 조 서보를 알아? 어떻게?
 
-084. HANK: Everybody knows Joe Szabo now, because he's been on television. He's the man who wouldn't close Grandpa's account.
-    행크: 이제 다들 조 서보를 알아. TV에 나왔거든. 할아버지 계좌를 안 닫은 남자.
+084. HANK: Everybody knows Joe Szabo now. He's been on television, as the man who wouldn't close Grandpa's account.
+    행크: 이제 다들 조 서보를 알아. TV에 나왔거든. 할아버지 계좌를 안 닫은 남자로.
 
 085. PRESCOTT: Mr. President, that's a deal: voluntary zoning, a rural set-aside, the school rooms and Leila's pilot. It's sixty if Gaines comes, and now you have to tell the Speaker.
     프레스콧: 대통령님, 합의예요. 자율 용도 지역, 농촌 할당, 학교 대피실, 레일라의 시범 사업. 게인스가 오면 60표예요. 이제 의장한테 말씀하셔야죠.
@@ -275,14 +275,14 @@
 087. PRESCOTT: You tell her before she reads it in the paper, because Eleanor considers that disrespect.
     프레스콧: 신문에서 읽기 전에 말씀하세요. 엘리너는 그걸 무례라고 생각하거든요.
 
-088. HANK: Dan, one more thing, because I'm still voting no.
+088. HANK: Dan, one more thing: I'm still voting no.
     행크: 댄, 하나 더. 난 그래도 반대할 거야.
 
 089. DAN: What? You just wrote half the bill, Hank.
     댄: 뭐? 방금 법안 절반을 썼잖아, 행크.
 
-090. HANK: I wrote the half that helps Montana, and I'll bring my six. But I don't vote for a bill that funds rent vouchers in Rochester, like I told the lady, because my conscience is from Montana.
-    행크: 몬태나를 돕는 절반을 썼고, 여섯 명은 데려올게. 하지만 그 여자분한테 말했듯이 로체스터 월세 바우처에 돈 대는 법안엔 찬성 안 해. 내 양심은 몬태나 출신이니까.
+090. HANK: I wrote the half that helps Montana, and I'll bring my six. But like I told Ms. Haddad, I don't vote for a bill that funds rent vouchers in Rochester, because my conscience is from Montana.
+    행크: 몬태나를 돕는 절반을 썼고, 여섯 명은 데려올게. 하지만 하다드 씨한테 말했듯이 로체스터 월세 바우처에 돈 대는 법안엔 찬성 안 해. 내 양심은 몬태나 출신이니까.
 
 091. LEILA: So you'll get six people to vote yes on a bill that you'll vote no on.
     레일라: 그러니까 자기는 반대하는 법안에 여섯 명이 찬성하게 만든다는 거네요.
@@ -305,14 +305,14 @@
 097. VANCE: It is, and going to Pruitt first is worse. I promised my members strong zoning, and now I have to tell them you gave it to Montana.
     밴스: 맞아요. 그리고 프루잇한테 먼저 간 건 더 나빠요. 우리 의원들한테 강한 용도 지역을 약속했는데, 이제 대통령이 그걸 몬태나한테 줬다고 말해야 해요.
 
-098. DAN: I didn't give it away, I traded it for a bill that can pass the Senate. Your strong version passes the House and dies across the hall, and then nobody gets a house.
+098. DAN: I didn't give it away. I traded it for a bill that can pass the Senate. Your strong version passes the House and dies across the hall, and then nobody gets a house.
     댄: 줘 버린 게 아니라 상원을 통과할 수 있는 법안이랑 바꾼 거예요. 의장님의 강한 버전은 하원을 통과하고 복도 건너편에서 죽어요. 그러면 아무도 집을 못 얻죠.
 
 099. VANCE: You sound exactly like Hal, and that's not a compliment.
     밴스: 할이랑 똑같이 말하시네요. 칭찬 아니에요.
 
-100. DAN: I sound like a man with two votes, which is not a mandate, because two votes tells you to listen. I listened to Hank, and now I'm listening to you.
-    댄: 2표 가진 사람처럼 말하는 거예요. 그건 압도적 위임이 아니라 들으라는 거예요. 행크 말을 들었고, 이제 의장님 말을 듣고 있어요.
+100. DAN: I sound like a man who won by two votes. Two votes isn't a mandate. It tells you to listen, so I listened to Hank, and now I'm listening to you.
+    댄: 2표 차로 이긴 사람처럼 말하는 거예요. 2표는 압도적 위임이 아니라 들으라는 거예요. 그래서 행크 말을 들었고, 이제 의장님 말을 듣고 있어요.
 
 101. VANCE: Then hear this: I'll pass your bill with our side, but it will cost you something.
     밴스: 그럼 이걸 들으세요. 우리 쪽으로 법안 통과시켜 드릴게요. 하지만 대가가 있을 거예요.
@@ -326,13 +326,13 @@
 104. DAN: In person? You mean you want me to walk into the Capitol myself?
     댄: 직접요? 의사당에 제가 직접 걸어 들어가라는 거예요?
 
-105. VANCE: In person, because presidents don't come to the Capitol, they send people. One day I'll need you to walk in that door yourself, and you'll remember this conversation.
+105. VANCE: In person. Presidents don't come to the Capitol. They send people. One day I'll need you to walk in that door yourself, and you'll remember this conversation.
     밴스: 직접요. 대통령들은 의사당에 안 오고 사람을 보내죠. 언젠가 저 문으로 직접 걸어 들어와 주셔야 할 날이 올 거고, 그때 이 대화를 기억하실 거예요.
 
-106. DAN: Same time, same stop, so I'll come.
+106. DAN: Same time, same stop. I'll come.
     댄: 같은 시간, 같은 정류장. 갈게요.
 
-107. VANCE: That's your father's line, because I looked it up. And sometimes loyalty is a walk.
+107. VANCE: That's your father's line. I looked it up. And sometimes loyalty is a walk.
     밴스: 아버님 말씀이죠. 찾아봤어요. 그리고 가끔 충성은 걸음이기도 해요.
 
 108. JUNE: It's Thursday at four p.m., and the House is voting. Okay, so here's the situation: Vance has been on the floor for six hours, and she hasn't sat down once.
@@ -347,16 +347,16 @@
 111. LEILA: What about the four from the left? Have they voted yet?
     레일라: 왼쪽 넷은요? 벌써 투표했어요?
 
-112. BEN: Three voted yes, because of the voucher pilot, and one voted no, because she says a pilot is not a promise.
-    벤: 셋은 바우처 시범 사업 때문에 찬성했고, 하나는 시범은 약속이 아니라며 반대했어요.
+112. BEN: Three voted yes for the voucher pilot, and one voted no. She says a pilot is not a promise.
+    벤: 셋은 바우처 시범 사업 때문에 찬성했고, 하나는 반대했어요. 시범은 약속이 아니래요.
 
 113. LEILA: She's not wrong, so I'll call her tomorrow, with data.
     레일라: 틀린 말은 아니에요. 내일 데이터 들고 전화할게요.
 
-114. JUNE: It's two fourteen yes and two hundred and seven no, with ten left. Oh, oh, the four Oklahoma members from the other side just voted yes.
-    준: 찬성 214, 반대 207에 열 명 남았어요. 오, 오, 반대편 오클라호마 의원 넷이 방금 찬성했어요.
+114. JUNE: It's two fourteen yes and two hundred and seven no, with fourteen left. Oh, oh, the four Oklahoma members from the other side just voted yes.
+    준: 찬성 214, 반대 207에 열네 명 남았어요. 오, 오, 반대편 오클라호마 의원 넷이 방금 찬성했어요.
 
-115. BEN: That's because of the storm rooms in Section four-oh-nine, so they're voting for the hallway.
+115. BEN: It's the storm rooms in Section four-oh-nine. They're voting for the hallway.
     벤: 409조 대피실 때문이에요. 복도에 투표하는 거죠.
 
 116. AISHA: Two eighteen. That's a majority.
@@ -404,13 +404,13 @@
 130. DAN: I remember, Madam Speaker: the first call, and the walk.
     댄: 기억해요, 의장님. 첫 번째 전화, 그리고 걸음.
 
-131. VANCE: Good. Loyalty is a vote, Mr. President, and you got two hundred and twenty of them today. Go eat something, because your chief of staff tells me you don't.
+131. VANCE: Good. Loyalty is a vote, Mr. President, and you got two hundred and twenty of them today. Go eat something. Your chief of staff tells me you don't.
     밴스: 좋아요. 충성은 한 표예요, 대통령님. 오늘 220표 받으셨네요. 가서 뭐 좀 드세요. 비서실장 말로는 안 드신다면서요.
 
 132. ELENA: Two twenty! I watched with Mr. Ruffin, who's seen six presidents, and he says the first bill is the one they remember.
     엘레나: 220! 러핀 씨랑 같이 봤어. 대통령 여섯 명을 본 분인데, 첫 법안이 다들 기억하는 거래.
 
-133. DAN: It's not a law yet, because it has to get through the Senate in May, if a man named Gaines talks to a man named Szabo.
+133. DAN: It's not a law yet. It still has to get through the Senate in May, if a man named Gaines talks to a man named Szabo.
     댄: 아직 법이 아니야. 5월에 상원을 통과해야 해. 게인스라는 사람이 서보라는 사람이랑 얘기하면.
 
 134. ELENA: What's in it? Tell me the parts, the real ones.
@@ -428,8 +428,8 @@
 138. ELENA: And the hallway? Is that in there?
     엘레나: 그리고 복도는? 그것도 들어 있어?
 
-139. DAN: It's Section four-oh-nine, two billion dollars, and it got four votes from Oklahoma in the House, with two more in the Senate.
-    댄: 409조, 20억 달러야. 하원에서 오클라호마 표 넷을 얻었고, 상원에서 둘 더.
+139. DAN: It's Section four-oh-nine, two billion dollars. It got four votes from Oklahoma in the House, and it'll get two more in the Senate.
+    댄: 409조, 20억 달러야. 하원에서 오클라호마 표 넷을 얻었고, 상원에서 둘 더 얻을 거야.
 
 140. ELENA: A hallway that held fifty people got six votes, and Tom Yates should know that.
     엘레나: 쉰 명을 지킨 복도가 여섯 표를 얻었네. 톰 예이츠가 알아야 해.
@@ -449,14 +449,14 @@
 145. DAN: The clock's running, and the nurses' comments start in July. Whitcomb says there will be a lot.
     댄: 시계는 돌고 있어. 간호사 의견은 7월에 시작하는데, 휘트컴 말로는 엄청 많을 거래.
 
-146. ELENA: There will be four hundred thousand, because I've been making calls as a doctor, and Mr. Whitcomb said that was fine.
+146. ELENA: There will be four hundred thousand. I've been making calls as a doctor, and Mr. Whitcomb said that was fine.
     엘레나: 40만 개일 거야. 의사로서 전화 돌리고 있거든. 휘트컴 씨가 괜찮대.
 
 147. DAN: Elena, Hank voted no on his own half of the bill, and Vance passed my half while calling me disrespectful. And I think it was a good day.
     댄: 엘레나, 행크는 자기가 쓴 절반에 반대했고, 밴스는 나를 무례하다고 하면서 내 절반을 통과시켰어. 그리고 난 좋은 날이었다고 생각해.
 
-148. ELENA: That's Washington, because two things can be true.
-    엘레나: 그게 워싱턴이야. 두 가지가 다 사실일 수 있으니까.
+148. ELENA: That's Washington. Two things can be true.
+    엘레나: 그게 워싱턴이야. 두 가지가 다 사실일 수 있지.
 
 149. DAN: Three things, actually: Hank, Vance and a hallway.
     댄: 사실 세 가지야. 행크, 밴스, 그리고 복도.
@@ -481,7 +481,7 @@
 - **a pilot program** — 시범 사업 / (066, 067)
 - **whipping** — 표 단속 / (109)
 - **That's how a bill actually works.** — 법안은 실제로 그렇게 굴러간다 / (123, 124)
-- **Sometimes it's a walk.** — 가끔은 (직접) 걸어가는 것이다 / (107)
+- **Sometimes loyalty is a walk.** — 가끔 충성은 (직접) 걸어오는 것이다 / (107)
 
 ## 다음 화 예고 (낭독하지 않음)
 
