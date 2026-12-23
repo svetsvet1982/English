@@ -7,7 +7,7 @@
 > - 배경: 31번가 빵집 본부(2035년 6월 11일 월 오전 9시) → Athena Diner 4번 부스(6월 12일 화 오후 2시) → 포리스트 힐스 고등학교 졸업식(6월 26일 화 오전 10시) → 빵집 본부, 2분기 마감(6월 30일 토 밤 11시 40분). 초여름.
 > - 등장인물: Dan, Aisha, Marty, June, Lily Tran, Ira Feld(스피커폰·동석), Frank(전화), Warren Teague, Gus, Sam, Elena, Zoe, Marissa Kaplan(교장), Rose, Dev Kapoor(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "super PAC", "independent expenditure", "coordination", "in-kind contribution", "a cooling-off period", "disavow", "the maximum", "end-of-quarter deadline", "Whose campaign is it?", "Let me say it plain."
+> - 이번 화의 핵심 표현: "super PAC", "coordination", "in-kind contribution", "a cooling-off period", "disavow", "the maximum", "end-of-quarter deadline", "legal and ugly", "a distant fourth", "Whose campaign is it?", "Let me say it plain."
 > - 복선/연결: 7화 자정 전화 · 2화 피어스의 자금력 · 8부 15화 허드슨 메리디언(51층)·켐프 수사 · 12화 콜 측 슈퍼팩의 캐슬런 광고 · 15화 소액 후원 · 9화 엘레나 인터뷰
 
 ---
@@ -125,7 +125,7 @@
 037. FRANK: It's the same LLC that paid Ames two hundred thousand in 2032, and now it gives to Cole's super PAC, legally. Cole probably doesn't even know.
     프랭크: 2032년에 에임스한테 20만 달러 준 그 LLC야. 이제 콜 슈퍼팩에 후원하고 있어. 합법적으로. 콜은 아마 모를 거야.
 
-038. AISHA: That's because he's not allowed to know, which is the rule.
+038. AISHA: He's not allowed to know. That's the whole rule.
     아이샤: 알면 안 되니까요. 그게 규칙이에요.
 
 039. FRANK: That's the rule. I've been lied to by better, but I've never been lied to so legally. Kemp says hi.
@@ -170,19 +170,19 @@
 052. DAN: What was her name?
     댄: 어머니 이름이 뭐였어요?
 
-053. TEAGUE: It was Doreen, Doreen Teague, and she died in 2019. I watched your speech twice, and the second time I cried in my kitchen. My wife took a picture, because she's never seen me cry.
+053. TEAGUE: It was Doreen, Doreen Teague, and she died in 2019. I watched your speech twice, and the second time I cried in my kitchen. My wife took a picture, since she'd never seen me cry before.
     티그: 도린이요, 도린 티그. 2019년에 돌아가셨어요. 의원님 연설을 두 번 봤는데, 두 번째엔 부엌에서 울었어요. 아내가 사진을 찍었어요. 제가 우는 걸 처음 봤거든요.
 
 054. DAN: I'm very sorry about your mother, Mr. Teague.
     댄: 어머님 일은 정말 안됐어요, 티그 씨.
 
-055. TEAGUE: I started building batteries because the power in Odessa went out every summer, and my mother lost a freezer full of food.
-    티그: 제가 배터리를 만들기 시작한 건, 오데사에서 여름마다 정전이 돼서 어머니가 냉동고 음식을 다 버리셨기 때문이에요.
+055. TEAGUE: Thank you. I started building batteries because the power in Odessa went out every summer, and my mother lost a freezer full of food.
+    티그: 감사합니다. 제가 배터리를 만들기 시작한 건, 오데사에서 여름마다 정전이 돼서 어머니가 냉동고 음식을 다 버리셨기 때문이에요.
 
-056. TEAGUE: Thank you. So here's my offer: I'll start a super PAC with ten million to begin and more later. I've already got a name, "Night Shift America," and it'll run ads for you in Iowa and New Hampshire.
-    티그: 감사합니다. 그래서 제 제안은 이거예요. 슈퍼팩을 만들게요. 시작은 천만 달러, 나중에 더요. 이름도 벌써 정했어요. "나이트 시프트 아메리카." 아이오와랑 뉴햄프셔에서 의원님 광고를 틀 거예요.
+056. TEAGUE: So here's my offer: I'll start a super PAC with ten million to begin and more later. I've already got a name, "Night Shift America," and it'll run ads for you in Iowa and New Hampshire.
+    티그: 그래서 제 제안은 이거예요. 슈퍼팩을 만들게요. 시작은 천만 달러, 나중에 더요. 이름도 벌써 정했어요. "나이트 시프트 아메리카." 아이오와랑 뉴햄프셔에서 의원님 광고를 틀 거예요.
 
-057. IRA: Mr. Teague, I'm the campaign's lawyer, and I'm just going to listen, so please go on.
+057. IRA: Mr. Teague, I'm the campaign's lawyer, and I'm just going to listen. Please go on.
     아이라: 티그 씨, 전 캠프 변호사예요. 그냥 듣기만 할게요. 계속하세요.
 
 058. TEAGUE: All I'd ask is two small things, and the first is to come to one dinner in Houston.
@@ -197,8 +197,8 @@
 061. IRA: A candidate can attend and he can speak, but he can only ask your friends for the federal limit, which is about four thousand each and not more.
     아이라: 후보는 참석할 수 있고 연설도 할 수 있어요. 하지만 친구분들한텐 연방 한도까지만 요청할 수 있어요. 한 명당 4천 달러쯤이고, 그 이상은 안 돼요.
 
-062. TEAGUE: That's fine, because they'll give more on their own. The second is to share your ad calendar with my people, so we don't step on each other or run the same ad on the same day.
-    티그: 괜찮아요. 그 사람들은 알아서 더 낼 거예요. 둘째, 광고 일정을 우리 쪽이랑 공유해 주세요. 서로 겹치지 않게, 같은 날 같은 광고를 틀지 않게요.
+062. TEAGUE: That's fine. They'll give more to the super PAC on their own. The second is to share your ad calendar with my people, so we don't step on each other or run the same ad on the same day.
+    티그: 괜찮아요. 그 사람들은 알아서 슈퍼팩에 더 낼 거예요. 둘째, 광고 일정을 우리 쪽이랑 공유해 주세요. 서로 겹치지 않게, 같은 날 같은 광고를 틀지 않게요.
 
 063. IRA: Ow, sorry, that was my boot. Mr. Teague, that's coordination, and that second thing is a federal crime.
     아이라: 아, 죄송해요, 제 부츠였어요. 티그 씨, 그게 조율이에요. 그 두 번째는 연방 범죄예요.
@@ -221,7 +221,7 @@
 069. DAN: His name is Howard Whitmore, and he's a brilliant lawyer who used to say that whoever pays the bills owns the room. He meant it about clients, but I think it's true about campaigns too.
     댄: 하워드 휘트모어라는 뛰어난 변호사예요. 늘 돈 내는 사람이 방을 가진다고 했죠. 의뢰인 얘기였는데, 선거운동에도 맞는 말 같아요.
 
-070. TEAGUE: I don't want to own anything, because I just want to help.
+070. TEAGUE: I don't want to own anything. I just want to help.
     티그: 전 아무것도 소유하고 싶지 않아요. 그냥 돕고 싶을 뿐이에요.
 
 071. DAN: I believe you, I really do, but here's the math. Since Saturday, four thousand two hundred people gave us twenty-two dollars each, which comes to about ninety thousand dollars.
@@ -230,8 +230,8 @@
 072. TEAGUE: With respect, that's nothing.
     티그: 외람되지만, 그건 아무것도 아니에요.
 
-073. DAN: With respect, it's everything. If you spend ten million dollars, you'll have spent a hundred times more than all of them together, so whose campaign is it then?
-    댄: 외람되지만, 그게 전부예요. 당신이 천만 달러를 쓰면 그 사람들 전부를 합친 것보다 백 배를 쓰는 거예요. 그럼 이건 누구의 선거운동이죠?
+073. DAN: With respect, it's everything. If you spend ten million dollars, you'll have spent a hundred times more than all of them together. Then whose campaign is it?
+    댄: 외람되지만, 그게 전부예요. 티그 씨가 천만 달러를 쓰면 그 사람들 전부를 합친 것보다 백 배를 쓰는 거예요. 그럼 이건 누구의 선거운동이죠?
 
 074. TEAGUE: It's yours, since your name is on it.
     티그: 의원님 거죠. 의원님 이름이 적혀 있잖아요.
@@ -255,19 +255,19 @@
     댄: 그리고 전 그렇게 할 거예요. 바로 그날요. 죄송해요. 하지만 TV보다 여기서 직접 말씀드리는 게 나아요.
 
 081. TEAGUE: You'd disavow a super PAC named after your own speech?
-    티그: 당신 연설에서 따온 이름의 슈퍼팩을 부인하겠다고요?
+    티그: 의원님 연설에서 따온 이름의 슈퍼팩을 부인하겠다고요?
 
 082. DAN: Especially that one, because Destiny didn't ask to be anybody's ad and she made me promise. Your mother didn't ask either.
     댄: 특히 그거요. 데스티니는 누구의 광고도 되고 싶다고 한 적 없고, 저한테 약속을 받았어요. 어머님도 원하신 적 없고요.
 
 083. DAN: If you want to help Destiny, give to the nursing school at Kirkwood, with her name nowhere on it.
-    댄: 데스티니를 돕고 싶으시면 커크우드 간호학교에 기부하세요. 그녀 이름은 어디에도 넣지 마시고요.
+    댄: 데스티니를 돕고 싶으시면 커크우드 간호학교에 기부하세요. 데스티니 이름은 어디에도 넣지 마시고요.
 
 084. TEAGUE: That's the first time a politician has told me to give money somewhere other than to him.
     티그: 정치인이 자기 말고 다른 데 돈을 내라고 한 건 처음이네요.
 
-085. DAN: It's Kirkwood, so write it down.
-    댄: 커크우드예요. 적어 두세요.
+085. DAN: It's Kirkwood, K-I-R-K. Write it down.
+    댄: 커크우드예요, K-I-R-K. 적어 두세요.
 
 086. GUS: More coffee, Texas? You look like you need it.
     거스: 커피 더 줄까, 텍사스? 필요해 보이는데.
@@ -275,16 +275,16 @@
 087. TEAGUE: Yes, please. Senator, let me ask you something. Can I at least give the maximum, the four thousand, like everybody else?
     티그: 네, 주세요. 의원님, 하나만 여쭤볼게요. 적어도 다른 사람들처럼 최고 한도 4천 달러는 낼 수 있죠?
 
-088. IRA: He can, because anybody can, and it goes on the website with his name the same day.
+088. IRA: He can. Anybody can, and it goes on the website with his name the same day.
     아이라: 되죠. 누구든 돼요. 그리고 그날 바로 이름과 함께 웹사이트에 올라가요.
 
 089. DAN: Then yes, and thank you. Your name will be next to Duane's from Janesville, and Duane gave twenty-five.
-    댄: 그럼 좋아요, 감사합니다. 재인즈빌 듀에인 이름 옆에 올라갈 거예요. 듀에인은 25달러 냈어요.
+    댄: 그럼 좋아요, 감사합니다. 재인즈빌 듀언 이름 옆에 올라갈 거예요. 듀언은 25달러 냈어요.
 
 090. TEAGUE: I'll be the richest man on a list with Duane, and my mother would actually like that better. Gus, what do I owe you?
-    티그: 듀에인이랑 같은 명단에서 제일 부자가 되겠네요. 사실 어머니는 그쪽을 더 좋아하셨을 거예요. 거스, 얼마예요?
+    티그: 듀언이랑 같은 명단에서 제일 부자가 되겠네요. 사실 어머니는 그쪽을 더 좋아하셨을 거예요. 거스, 얼마예요?
 
-091. GUS: It's four dollars for the coffee. Don't tip big, because I don't trust a big tip.
+091. GUS: It's four dollars for the coffee. Don't tip big. I don't trust a big tip.
     거스: 커피 4달러야. 팁 크게 주지 마. 난 두둑한 팁은 안 믿어.
 
 092. GUS: He tipped forty dollars on a four-dollar coffee, so I gave it back.
@@ -293,7 +293,7 @@
 093. MARTY: You turned down ten million dollars in a diner, over four-dollar coffee.
     마티: 식당에서 4달러짜리 커피 앞에 놓고 천만 달러를 거절했구나.
 
-094. DAN: I turned down ten million dollars and accepted four thousand, so write that down, Aisha.
+094. DAN: I turned down ten million dollars and accepted four thousand. Write that down, Aisha.
     댄: 천만 달러는 거절하고 4천 달러는 받았어요. 그거 적어 둬, 아이샤.
 
 095. AISHA: I'm already writing it, with the date, time, booth and exact words, the same as Pierce. I'm starting a binder, and Ben would be proud.
@@ -311,13 +311,13 @@
 099. JUNE: Rebecca called, and she wants to know if we'd ever take super PAC money. I told her to read the binder.
     준: 레베카가 전화했어요. 우리가 슈퍼팩 돈을 받을 생각이 있냐고요. 바인더를 읽어 보라고 했어요.
 
-100. SAM: Dad, you're sitting in the back, which is good, so stay in the back.
+100. SAM: Dad, you're sitting in the back, and that's good. Stay in the back.
     샘: 아빠, 뒤에 앉았네. 좋아. 계속 뒤에 있어.
 
 101. DAN: I'm in the last row behind a tall family, so nobody can see me.
     댄: 맨 뒷줄에, 키 큰 가족 뒤에 있어. 아무도 날 못 봐.
 
-102. SAM: Mrs. Kaplan can see you, and she keeps looking back here, so she's going to say something.
+102. SAM: Mrs. Kaplan can see you. She keeps looking back here, and she's going to say something.
     샘: 캐플런 선생님은 아빠 볼 수 있어. 계속 여기를 돌아봐. 뭐라고 할 거야.
 
 103. KAPLAN: Senator, I won't announce you, because Sam asked me not to, back in May.
@@ -326,7 +326,7 @@
 104. DAN: He asked you not to? Sam did that himself?
     댄: 하지 말아 달라고요? 샘이 직접 그랬어요?
 
-105. KAPLAN: He asked in writing, with a signature line for you, because he's very thorough.
+105. KAPLAN: He asked in writing, with a signature line for you. He's very thorough.
     캐플런: 서면으로요. 의원님 서명란까지 넣어서요. 아주 꼼꼼한 아이예요.
 
 106. DAN: Did I sign it? I honestly don't remember doing that.
@@ -341,8 +341,8 @@
 109. DAN: The roof? He drew a roof on his graduation cap?
     댄: 지붕? 졸업 모자에 지붕을 그렸어?
 
-110. ELENA: It's a white roof with a thermometer, fourteen degrees cooler, like the science building. He's proud of it, so don't take a picture.
-    엘레나: 온도계 달린 하얀 지붕이야. 14도 더 시원한, 과학관 지붕. 자랑스러워하니까 사진 찍지 마.
+110. ELENA: It's a white roof with a thermometer, fourteen degrees cooler, like the science building. He's proud of it, but don't take a picture.
+    엘레나: 온도계 달린 하얀 지붕이야. 14도 더 시원한, 과학관 지붕. 자랑스러워하긴 하는데, 사진은 찍지 마.
 
 111. ZOE: I'm taking the picture, because I'm his sister and sisters are allowed. It's in the rules.
     조이: 난 찍을 거야. 누나니까. 누나는 돼. 규칙에 있어.
@@ -350,10 +350,10 @@
 112. KAPLAN: Samuel John Reardon, Cornell University, College of Engineering.
     캐플런: 새뮤얼 존 레이든. 코넬 대학교 공과대학.
 
-113. ELENA: He's not looking at us, because he's looking at the roof.
-    엘레나: 우릴 안 보네. 지붕을 보고 있어.
+113. ELENA: He's not looking at us. He's too busy being proud of that roof.
+    엘레나: 우릴 안 보네. 그 지붕 자랑하느라 바빠.
 
-114. DAN: That's okay, because he's exactly his size, and Ma would say so.
+114. DAN: That's okay. He's being exactly his size, and Ma would say so too.
     댄: 괜찮아. 딱 자기 크기대로잖아. 엄마도 그렇게 말할 거야.
 
 115. ELENA: In eighteen years I signed every permission slip but one, and you signed the last one. That's how it should end.
@@ -365,8 +365,8 @@
 117. DAN: By herself?
     댄: 혼자?
 
-118. ZOE: She told nobody, and she has a sign, because of course she has a sign.
-    조이: 아무한테도 말 안 했어. 팻말도 있어. 당연히 팻말이 있지.
+118. ZOE: She told nobody, and of course she has a sign.
+    조이: 아무한테도 말 안 했어. 그리고 당연히 팻말도 있지.
 
 119. DAN: What does the sign say?
     댄: 팻말에 뭐라고 적혀 있어?
@@ -392,8 +392,8 @@
 126. LILY: Okay, it's eleven-forty, and there are twenty minutes left in the quarter. This is the end-of-quarter deadline.
     릴리: 자, 11시 40분이에요. 분기 마감까지 20분 남았어요. 이게 분기 마감 기한이에요.
 
-127. DAN: Explain it for the people in the back, which is me, because I'm the people in the back.
-    댄: 뒤에 있는 사람들을 위해 설명해 줘요. 그게 나예요. 내가 뒤에 있는 사람들이에요.
+127. DAN: Explain it for the people in the back. Tonight, that's me.
+    댄: 뒤에 있는 사람들을 위해 설명해 줘요. 오늘 밤엔 그게 나예요.
 
 128. LILY: Every three months, campaigns report how much they raised, and reporters compare the numbers so everyone can decide who's serious. Midnight tonight is the end of the second quarter.
     릴리: 석 달마다 캠프들은 얼마를 모았는지 보고해요. 기자들이 숫자를 비교하고, 다들 누가 진지한 후보인지 판단하죠. 오늘 자정이 2분기 마감이에요.
@@ -401,8 +401,8 @@
 129. AISHA: And this is the quarter where we said no to ten million dollars, so the number is going to be very public. Reporters will look at us first and laugh, and then they'll look again.
     아이샤: 그리고 이번 분기에 우린 천만 달러를 거절했으니 숫자가 아주 주목받을 거예요. 기자들이 처음엔 우릴 보고 웃겠지만, 그다음엔 다시 보겠죠.
 
-130. JUNE: It got out, but not from us, since Teague told a reporter in Houston. He said, "He turned me down and took four thousand. I've never been so insulted, and I've never been so impressed."
-    준: 소문이 났어요. 우리 쪽은 아니고, 티그가 휴스턴 기자한테 말했어요. "그 사람이 날 거절하고 4천 달러만 받았다. 이렇게 모욕당한 것도, 이렇게 감동받은 것도 처음이다."
+130. JUNE: It got out, but not from us. Teague told a reporter in Houston himself, and he said, "He turned me down and took four thousand. I've never been so insulted, and I've never been so impressed."
+    준: 소문이 났어요. 우리 쪽은 아니고, 티그가 직접 휴스턴 기자한테 말했어요. "그 사람이 날 거절하고 4천 달러만 받았다. 이렇게 모욕당한 것도, 이렇게 감동받은 것도 처음이다."
 
 131. MARTY: That quote was worth more than his ten million, and I hate admitting that.
     마티: 그 인용문이 그 사람 천만 달러보다 값어치 있었어. 인정하기 싫지만.
