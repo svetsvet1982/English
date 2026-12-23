@@ -7,7 +7,7 @@
 > - 배경: 미줄라 공항 활주로와 행크의 트럭(2038년 6월 12일 토 오전 9시) → 블랙풋강, 할아버지의 낚싯대와 플라이 낚시(오후 1시~5시) → 프루잇 목장의 부엌, 졸린의 허클베리 파이(저녁 8시) → 목장 현관, 해 뜨기 전의 대화(6월 13일 일 새벽 5시 20분)
 > - 등장인물: Dan, Sen. Hank Pruitt, Jolene Pruitt, Agent Dana Whitfield, Agent Ocampo, Ben Whitaker(전화), Sam(영상 통화), Petty Officer Caleb Pruitt(신규, 행크의 손자·USS 린드그렌 승조원, 영상 통화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "fly fishing", "cast", "let the line load", "mend the line", "catch and release", "Don't fight the river.", "a red flag warning", "innocent passage", "on the record / off the record", "Don't sell my bill to buy your treaty."
+> - 이번 화의 핵심 표현: "fly fishing", "cast", "let the line load", "mend the line", "catch and release", "You never fight the river.", "a red flag warning", "distress", "on the record / off the record", "Don't sell my bill to buy your treaty."
 > - 복선/연결: 8화 "물고기 때문에 와라"·할아버지 낚싯대·"같은 세 의원" · 12부 4화 USS 린드그렌(21일 교대) · 12부 11화 할아버지의 1949년 눈보라·"The snow decides" · 12부 12화 말 비스킷 · 1화 샘 새크라멘토 인턴(→12화) · 10화 표 계산
 
 ---
@@ -44,7 +44,7 @@
 010. DAN: Ben called to say the committee voted on Wednesday, thirteen to nine, and that you voted yes.
     댄: 벤이 전화했는데, 위원회가 수요일에 13 대 9로 표결했고 너도 찬성했다며.
 
-011. HANK: I voted to send it to the floor, which isn't yes but "let's keep talking." Montana has two words for that, "maybe" and "later."
+011. HANK: I voted to send it to the floor. That isn't yes; it's "let's keep talking." Montana has two words for that, "maybe" and "later."
     행크: 본회의로 보내는 데 찬성한 거야. 그건 찬성이 아니라 "계속 얘기하자"는 거지. 몬태나엔 그걸 뜻하는 말이 두 개 있어. "아마"랑 "나중에."
 
 012. DAN: And today, Hank? What word does Montana use today?
@@ -62,8 +62,8 @@
 016. HANK: It's one p.m. on the Blackfoot, and this is my grandfather's bamboo rod, which he built in 1951.
     행크: 오후 한 시, 블랙풋강이야. 이건 할아버지가 1951년에 만드신 대나무 낚싯대야.
 
-017. DAN: It's beautiful, and it's also very light, so I'm afraid I'll break it.
-    댄: 아름답다. 아주 가볍기도 해서 부러뜨릴까 봐 무서워.
+017. DAN: It's beautiful, and it's so light that I'm afraid I'll break it.
+    댄: 아름답다. 너무 가벼워서 부러뜨릴까 봐 무서워.
 
 018. HANK: Good, be afraid, because most people who break a rod were trying too hard.
     행크: 좋아, 무서워해. 낚싯대 부러뜨리는 사람 대부분은 너무 애쓰다 그러거든.
@@ -74,8 +74,8 @@
 020. DAN: What are waders, in plain English, Dana, for the people at home?
     댄: 장화 바지가 뭐예요, 데이나? 집에 있는 사람들을 위해 쉽게요.
 
-021. WHITFIELD: Rubber pants up to my chest, sir. So I can stand in the river next to you. Agent Ocampo has a pair too. He looks happier than I do.
-    휘트필드: 가슴까지 오는 고무 바지입니다, 대통령님. 대통령님 옆에서 강에 서 있으려고요. 오캄포 요원도 하나 입었어요. 저보다 행복해 보입니다.
+021. WHITFIELD: They're rubber pants up to my chest, sir, so I can stand in the river next to you. Agent Ocampo has a pair too, and he looks happier than I do.
+    휘트필드: 가슴까지 오는 고무 바지입니다, 대통령님. 대통령님 옆에서 강에 서 있으려고요. 오캄포 요원도 하나 입었는데, 저보다 행복해 보입니다.
 
 022. OCAMPO: I grew up in Wyoming, sir. This is the best day of my career.
     오캄포: 저 와이오밍에서 자랐습니다, 대통령님. 제 경력 최고의 날입니다.
@@ -89,7 +89,7 @@
 025. HANK: The fish are hungry this week. That's not the same as easy. Ask any senator before lunch.
     행크: 이번 주엔 물고기가 배고프다는 거지. 쉬운 거랑은 달라. 점심 전 상원의원한테 물어봐.
 
-026. HANK: Okay, here's lesson one of fly fishing. You're not throwing the fly but the line, and the fly just goes along for the ride.
+026. HANK: Okay, here's lesson one of fly fishing. You're not throwing the fly; you're throwing the line, and the fly just goes along for the ride.
     행크: 좋아, 플라이 낚시 첫 번째 수업이야. 넌 미끼가 아니라 줄을 던지는 거고, 미끼는 그냥 따라가는 거야.
 
 027. DAN: So you throw the line and not the fly? That sounds backwards, Hank.
@@ -104,7 +104,7 @@
 030. HANK: You let it go all the way out behind you, straight, so that it has weight. If you go forward too soon, it falls in a pile at your feet, and every lawyer does that the first time.
     행크: 줄이 뒤로 끝까지 일자로 쭉 펴지게 두는 거야. 그래야 무게가 생기지. 너무 빨리 앞으로 가면 발밑에 엉켜 떨어지는데, 변호사들은 처음에 다 그래.
 
-031. DAN: Okay, so it's back to one o'clock, wait, and forward, like a metronome on a piano.
+031. DAN: Okay: back to one o'clock, wait, and forward, like a metronome on a piano.
     댄: 좋아, 그러니까 한 시까지 뒤로, 기다리고, 앞으로. 피아노 메트로놈처럼.
 
 032. HANK: And there it is, a pile at your feet, because you didn't wait.
@@ -119,7 +119,7 @@
 035. DAN: Okay, I'm counting one, two, and now I'm going forward.
     댄: 좋아, 하나, 둘 세고, 이제 앞으로 간다.
 
-036. HANK: That's better, so look at that: thirty feet, and the fly landed like a real bug. A Queens kid is casting on the Blackfoot, and my grandfather is laughing.
+036. HANK: That's better. Look at that: thirty feet, and the fly landed like a real bug. A Queens kid is casting on the Blackfoot, and my grandfather is laughing.
     행크: 낫네, 저거 봐. 30피트, 미끼가 진짜 벌레처럼 내려앉았어. 퀸즈 촌놈이 블랙풋강에서 캐스팅이라니, 할아버지가 웃고 계셔.
 
 037. DAN: Now what?
@@ -143,10 +143,10 @@
 043. DAN: Hank, I've got something on the line, and it's pulling hard!
     댄: 행크, 뭐가 걸렸어. 엄청 세게 당겨!
 
-044. HANK: Don't fight it, and don't pull! Let it run and keep the tip up, so the river tires him out, because you never fight the river.
+044. HANK: Don't fight it, and don't pull! Let it run and keep the tip up so the river tires him out. You never fight the river.
     행크: 싸우지 마, 당기지도 마! 달리게 두고 끝을 들고 있어. 강이 지치게 하게 둬. 강이랑은 절대 싸우는 거 아니야.
 
-045. WHITFIELD: Sir, please don't step forward, because there's a drop right there.
+045. WHITFIELD: Sir, please don't step forward. There's a drop right there.
     휘트필드: 대통령님, 앞으로 나가지 마십시오. 바로 거기서 깊어집니다.
 
 046. OCAMPO: I've got the net ready, sir, and I'm right behind you!
@@ -170,19 +170,19 @@
 052. DAN: He's not moving.
     댄: 안 움직여.
 
-053. HANK: Give him time. You're holding something that wants to be free, and you have to wait until it's strong enough, because you can't rush it.
+053. HANK: Give him time. You're holding something that wants to be free, and you have to wait until it's strong enough. You can't rush it.
     행크: 시간을 줘. 자유롭고 싶어 하는 걸 잡고 있는 거야. 충분히 힘이 생길 때까지 기다려야 해. 서두를 수 없거든.
 
 054. DAN: There he goes, swimming off into the current, and now he's gone.
     댄: 저기 간다, 물살 속으로 헤엄쳐 가네. 이제 가 버렸어.
 
-055. HANK: He's gone, and you did good, which isn't bad for a lawyer. That's the end of the lesson, so sit on that rock, because I want to talk.
-    행크: 갔네. 잘했어, 변호사치곤 나쁘지 않아. 수업은 끝이니 저 바위에 앉아. 얘기 좀 하자.
+055. HANK: He's gone, and you did good, which isn't bad for a lawyer. That's the end of the lesson. Sit on that rock; I want to talk.
+    행크: 갔네. 잘했어, 변호사치곤 나쁘지 않아. 수업은 끝이야. 저 바위에 앉아. 얘기 좀 하자.
 
 056. DAN: You said no treaty talk before dinner.
     댄: 저녁 전엔 조약 얘기 금지라며.
 
-057. HANK: I'm not going to talk about the treaty, but about my grandson.
+057. HANK: I'm not going to talk about the treaty. I'm going to talk about my grandson.
     행크: 조약 얘기 안 할 거야. 내 손자 얘기 할 거야.
 
 058. DAN: You mean Caleb, the one who joined the Navy?
@@ -200,13 +200,13 @@
 062. DAN: And now?
     댄: 그럼 지금은?
 
-063. HANK: Now I'm not in the Senate but on a rock. Danny, for twenty-one days, his job was to watch a radar screen while a coast watched him back, and he didn't sleep much.
+063. HANK: Now I'm not in the Senate; I'm on a rock. Danny, for twenty-one days, his job was to watch a radar screen while a coast watched him back, and he didn't sleep much.
     행크: 지금은 상원이 아니라 바위에 있잖아. 대니, 21일 동안 그 애 일은 해안이 자길 지켜보는 동안 레이더 화면을 지켜보는 거였어. 잠을 별로 못 잤지.
 
-064. DAN: Hank, I'm sorry, because I honestly didn't know about any of that.
+064. DAN: Hank, I'm sorry. I honestly didn't know about any of that.
     댄: 행크, 미안해. 솔직히 그런 건 하나도 몰랐어.
 
-065. HANK: Don't be sorry, because it was his job, and he was proud of it. He's on the next ship now, and when I read article two of your treaty, I thought about him and those twelve hours.
+065. HANK: Don't be sorry. It was his job, and he was proud of it. He's on the next ship now, and when I read article two of your treaty, I thought about him and those twelve hours.
     행크: 미안해하지 마. 그 애 일이었고, 자랑스러워했어. 지금은 다음 배에 있어. 네 조약 2조를 읽다가 그 애랑 그 12시간 생각을 했어.
 
 066. DAN: The treaty says twelve hours, except in distress, right?
@@ -230,25 +230,25 @@
 072. DAN: So that's another understanding.
     댄: 그럼 또 하나의 양해네.
 
-073. HANK: It's another understanding, not a reservation, because I'm not trying to kill it. I'm trying to make it safe for a kid who can't sleep.
+073. HANK: It's another understanding, not a reservation. I'm not trying to kill it. I'm trying to make it safe for a kid who can't sleep.
     행크: 또 하나의 양해야, 유보 말고. 죽이려는 거 아니야. 잠 못 자는 애한테 안전하게 만들려는 거지.
 
 074. DAN: Can I meet Caleb while I'm here in Montana?
     댄: 몬태나에 있는 동안 케일럽 만나 볼 수 있어?
 
-075. HANK: He's at sea, but Jolene set up a video call for tonight, after pie. He doesn't know you're coming, so don't be presidential, because he hates that.
+075. HANK: He's at sea, but Jolene set up a video call for tonight, after pie. He doesn't know you're coming, so don't be presidential. He hates that.
     행크: 바다에 있어. 근데 졸린이 오늘 밤 파이 먹고 나서 영상 통화를 잡아 놨어. 네가 오는 거 모르니까 대통령처럼 굴지 마. 걔 그거 싫어해.
 
-076. JOLENE: It's eight p.m., so sit down and have pie first. Then you can talk about anything, even the government.
+076. JOLENE: It's eight p.m. Sit down and have pie first. Then you can talk about anything, even the government.
     졸린: 저녁 여덟 시예요. 앉아서 파이부터 드세요. 그다음엔 뭐든 얘기해요, 정부 얘기까지도.
 
 077. DAN: Mrs. Pruitt, my mother says, "Eat first. Then we fight."
     댄: 프루잇 부인, 우리 어머니가 그러세요. "먼저 먹어. 싸움은 그다음."
 
-078. JOLENE: Your mother and I would get along. Hank said she told him he was wrong about you at Christmas, and nobody's called Hank wrong to his face in thirty-one years, so I loved it.
-    졸린: 어머님이랑 저랑 잘 맞겠네요. 행크 말이 크리스마스에 어머님이 당신에 관해선 행크가 틀렸다고 하셨다면서요. 31년 동안 행크한테 대놓고 틀렸다고 한 사람은 없어서 정말 좋았어요.
+078. JOLENE: Your mother and I would get along. Hank said she told him at Christmas that he was wrong about you, and nobody's called Hank wrong to his face in thirty-one years. I loved it.
+    졸린: 어머님이랑 저랑 잘 맞겠네요. 행크 말이 크리스마스에 어머님이 대통령님에 관해선 행크가 틀렸다고 하셨다면서요. 31년 동안 행크한테 대놓고 틀렸다고 한 사람은 없었어요. 정말 좋았어요.
 
-079. HANK: She said I was right about Congress and wrong about her son, so that's two things.
+079. HANK: She said I was right about Congress and wrong about her son. That's two things.
     행크: 의회에 관해선 맞았고 아들에 관해선 틀렸다고 하셨지. 두 가지야.
 
 080. JOLENE: It's huckleberry, from the hills behind the house. I picked them last August, when you were all worried about that ship, and I froze them, because they wait.
@@ -263,19 +263,19 @@
 083. DAN: A woman in Mobile froze a lemon cake for her husband for a hundred and thirty-five days, and when he came home, they ate it. She said, "Lemon keeps."
     댄: 모빌에 사는 한 여자가 남편을 위해 레몬 케이크를 135일 동안 얼려 뒀어요. 남편이 돌아오자 같이 먹었죠. "레몬은 버텨요"라고 했어요.
 
-084. JOLENE: Then she and I would get along too, so eat. And how's your boy, Sam, the one who rode Biscuit?
+084. JOLENE: Then she and I would get along too. Now eat. And how's your boy, Sam, the one who rode Biscuit?
     졸린: 그럼 그분이랑도 잘 맞겠네요. 드세요. 그리고 아드님은 어때요? 비스킷 탔던 샘이요.
 
-085. DAN: He's in Sacramento for an internship on power lines and wildfires, which he started June first.
+085. DAN: He's in Sacramento for an internship on power lines and wildfires. He started June first.
     댄: 새크라멘토에서 송전선이랑 산불 쪽 인턴을 하고 있어요. 6월 1일에 시작했어요.
 
 086. HANK: Biscuit's twenty-seven now and lives in the barn, and he still remembers the boy. He bit me yesterday, so he's healthy.
     행크: 비스킷은 이제 스물일곱이고 헛간에 있어. 아직도 그 애를 기억해. 어제 날 물었으니 건강한 거지.
 
-087. DAN: Can I call Sam, since he'd want to see Biscuit?
+087. DAN: Can I call Sam? He'd want to see Biscuit.
     댄: 샘한테 전화해도 돼? 비스킷 보고 싶어 할 거야.
 
-088. SAM: Dad? Is it eight p.m. in Montana? It's seven here, so why are you in a barn?
+088. SAM: Dad? Is it eight p.m. in Montana? It's seven here. Why are you in a barn?
     샘: 아빠? 몬태나 저녁 여덟 시야? 여긴 일곱 시인데, 왜 헛간에 있어?
 
 089. DAN: Sam, someone wants to say hello.
@@ -284,7 +284,7 @@
 090. SAM: Biscuit! Oh my God, he's so old and gray. Hi, Biscuit, you look good!
     샘: 비스킷! 세상에, 엄청 늙고 회색이 됐네. 안녕, 비스킷, 건강해 보인다!
 
-091. HANK: He bit me yesterday, son, so he's in great shape. How's California?
+091. HANK: He bit me yesterday, son. He's in great shape. How's California?
     행크: 어제 날 물었어, 얘야. 아주 건강하지. 캘리포니아는 어때?
 
 092. SAM: It's really dry, and my boss says the hills are like paper this year. We had a red flag warning on Tuesday.
@@ -299,7 +299,7 @@
 095. DAN: And you're the one who makes sure nobody hacks the switch.
     댄: 그리고 아무도 그 스위치를 해킹 못 하게 하는 게 너고.
 
-096. SAM: I make sure the coffee is hot for the people who make sure nobody hacks the switch. Dad, I have to go, because we have a drill. Bye, Biscuit.
+096. SAM: I make sure the coffee is hot for the people who make sure nobody hacks the switch. Dad, I have to go; we have a drill. Bye, Biscuit.
     샘: 난 스위치 해킹 못 하게 하는 사람들 커피가 뜨거운지 확인해. 아빠, 훈련 있어서 가야 해. 안녕, 비스킷.
 
 097. HANK: He's grown up, Danny.
@@ -308,26 +308,26 @@
 098. DAN: He's twenty-one, and he calls me first now, every time.
     댄: 스물하나야. 이젠 매번 나한테 먼저 전화해.
 
-099. JOLENE: Hank, it's time, because Caleb's finally on the line.
+099. JOLENE: Hank, it's time. Caleb's finally on the line.
     졸린: 행크, 시간 됐어요. 케일럽이 드디어 연결됐어요.
 
-100. CALEB: Grandpa, hi, I have ten minutes, and the signal's bad. Grandma said you had a guest, so who's... oh, no.
+100. CALEB: Grandpa, hi, I have ten minutes, and the signal's bad. Grandma said you had a guest. Who's... oh, no.
     케일럽: 할아버지, 안녕하세요. 10분 있는데 신호가 안 좋아요. 할머니가 손님 계시다고 했는데, 누구... 아, 안 돼.
 
-101. DAN: Petty Officer, please don't stand up, because I'm just a guest in your grandmother's kitchen.
+101. DAN: Petty Officer, please don't stand up. I'm just a guest in your grandmother's kitchen.
     댄: 하사, 일어나지 마요. 난 그냥 할머니 부엌의 손님이에요.
 
 102. CALEB: Sir, Mr. President, I'm, uh, I'm in a T-shirt. Grandpa, you didn't tell me!
     케일럽: 대통령님, 저, 어, 티셔츠 차림이에요. 할아버지, 말 안 해 주셨잖아요!
 
-103. HANK: You told me not to use you in the Senate, and this isn't the Senate, it's pie.
+103. HANK: You told me not to use you in the Senate, and this isn't the Senate. It's pie.
     행크: 상원에서 이용하지 말라며. 여긴 상원이 아니라 파이야.
 
 104. DAN: Caleb, your grandfather told me about the twenty-one days on the Lindgren last August. I wanted to say thank you, because I made that decision, and you carried it.
     댄: 케일럽, 할아버지가 작년 8월 린드그렌에서의 21일 얘기를 해 주셨어요. 고맙다고 말하고 싶었어요. 그 결정은 내가 했고, 그걸 짊어진 건 당신이었으니까요.
 
-105. CALEB: Sir, it was my job. And honestly, sir, the worst part wasn't them but the weather, because one night a storm came in, and we almost had to stay longer than we wanted.
-    케일럽: 대통령님, 제 일이었어요. 그리고 솔직히 제일 힘든 건 그쪽이 아니라 날씨였어요. 어느 밤 폭풍이 와서 원하는 것보다 더 오래 머물러야 할 뻔했거든요.
+105. CALEB: Sir, it was my job. And honestly, sir, the worst part wasn't them but the weather. One night a storm came in, and we almost had to stay longer than we wanted.
+    케일럽: 대통령님, 제 일이었어요. 그리고 솔직히 제일 힘든 건 그쪽이 아니라 날씨였어요. 어느 밤 폭풍이 와서 원하는 것보다 더 오래 머물러야 할 뻔했어요.
 
 106. HANK: Tell him about the storm.
     행크: 폭풍 얘기 해 드려.
@@ -353,19 +353,19 @@
 113. DAN: I heard it, and it's article four, in a storm. Caleb, your captain wrote our treaty before we did.
     댄: 들었어. 폭풍 속의 4조네. 케일럽, 당신 함장이 우리보다 먼저 우리 조약을 썼네요.
 
-114. CALEB: Sir, I have to go, because the signal's dropping. Grandpa, don't use me in the Senate.
+114. CALEB: Sir, I have to go; the signal's dropping. Grandpa, don't use me in the Senate.
     케일럽: 대통령님, 신호가 끊겨서 가야 해요. 할아버지, 상원에서 저 이용하지 마세요.
 
 115. HANK: I won't use you, son, but I'll use your captain instead.
     행크: 널 이용하진 않을게, 얘야. 대신 네 함장을 이용할게.
 
-116. JOLENE: It's five-twenty a.m. on the porch, and the coffee is bad, because Hank makes it. I won't apologize for it, since I stopped apologizing about thirty-one years ago.
-    졸린: 새벽 5시 20분, 현관이에요. 커피는 맛없어요, 행크가 만들었거든요. 사과 안 할 거예요. 31년 전에 사과는 그만뒀으니까요.
+116. JOLENE: It's five-twenty a.m. on the porch, and the coffee is bad, since Hank made it. I won't apologize; I stopped apologizing about thirty-one years ago.
+    졸린: 새벽 5시 20분, 현관이에요. 커피는 맛없어요, 행크가 만들었거든요. 사과 안 할 거예요. 31년 전쯤에 사과는 그만뒀으니까요.
 
 117. DAN: Mrs. Pruitt, it's the best bad coffee I've had since 2029.
     댄: 프루잇 부인, 2029년 이후로 마신 맛없는 커피 중에 최고예요.
 
-118. HANK: That's the rowhouse coffee from the same can, which I brought home in 2033. Danny, the sun's coming up, so now we can talk about the treaty.
+118. HANK: That's the rowhouse coffee from the same can, which I brought home in 2033. Danny, the sun's coming up. Now we can talk about the treaty.
     행크: 그거 같은 깡통에 든 로우하우스 커피야. 2033년에 집에 가져왔지. 대니, 해 뜬다. 이제 조약 얘기 해도 돼.
 
 119. DAN: So it's after dinner?
@@ -392,11 +392,11 @@
 126. DAN: All three are things Miriam already said she'd welcome.
     댄: 셋 다 미리엄이 환영하겠다고 이미 말한 것들이야.
 
-127. HANK: I know, and that's why I picked them. I'm not trying to win, Danny, but to be able to look Caleb in the eye.
+127. HANK: I know, and that's why I picked them. I'm not trying to win, Danny. I'm trying to be able to look Caleb in the eye.
     행크: 알아. 그래서 고른 거야. 이기려는 게 아니야, 대니. 케일럽 눈을 똑바로 볼 수 있으려는 거지.
 
 128. DAN: And what about the four votes Hal says you carry?
-    댄: 그럼 할이 말한 네가 가진 네 표는?
+    댄: 그럼 할이 말한 네 표는? 네가 몰고 온다던.
 
 129. HANK: Hal thinks I carry four, but I carry two, maybe three: Nebraska and one of the Kansas boys. I'll give a speech on the floor in July, and they'll follow the speech, not me.
     행크: 할은 내가 네 표를 가졌다고 생각하지만 두 표야, 셋일 수도 있고. 네브래스카랑 캔자스 친구 하나. 7월에 본회의에서 연설할 건데, 그 사람들은 나 말고 연설을 따라올 거야.
@@ -434,14 +434,14 @@
 140. DAN: Hank, if I say no, the treaty might die.
     댄: 행크, 내가 거절하면 조약이 죽을 수도 있어.
 
-141. HANK: Then find another way, because you're the President, and you find things. Hal counts, but you find.
+141. HANK: Then find another way. You're the President, and you find things. Hal counts, but you find.
     행크: 그럼 다른 방법을 찾아. 넌 대통령이고, 찾는 사람이잖아. 할은 세고, 넌 찾아.
 
 142. DAN: Hal said almost the same thing to me in May.
     댄: 할도 5월에 나한테 거의 같은 말을 했어.
 
-143. HANK: Hal and I agree on more than either of us would say in public, so don't tell him.
-    행크: 할이랑 나는 둘 다 공개적으로 말할 것보다 더 많은 데서 의견이 같아. 그 사람한테 말하지 마.
+143. HANK: Hal and I agree on more than either of us would say in public. Don't tell him.
+    행크: 할이랑 나는 둘 다 공개적으로 말하는 것보다 더 많은 데서 의견이 같아. 그 사람한테 말하지 마.
 
 144. DAN: Okay, I promise I won't trade your bill for the treaty, on the record or off.
     댄: 알았어, 약속해. 네 법안이랑 조약을 맞바꾸지 않을게. 공식이든 비공식이든.
@@ -452,7 +452,7 @@
 146. JOLENE: Hank, come and look at the light on the river this morning.
     졸린: 행크, 와서 오늘 아침 강 위의 빛 좀 봐요.
 
-147. HANK: My grandfather used to say the Blackfoot decides how fast you fish, not you, and you just mend your line.
+147. HANK: My grandfather used to say the Blackfoot decides how fast you fish, not you. You just mend your line.
     행크: 할아버지가 블랙풋강이 낚시 속도를 정하지 네가 정하는 게 아니라고 하셨어. 넌 그냥 줄을 고칠 뿐이고.
 
 148. DAN: So the snow decides, and the river decides, but never us.
@@ -462,7 +462,7 @@
     행크: 그리고 7월엔 상원이 정하지. 67이 필요해, 대니. 내가 둘, 어쩌면 셋을 데려올게. 나머진 내 법안 없이 네가 찾아야 해.
 
 150. DAN: Let me say it plain. I caught a fish and let it go, I met a sailor who can't sleep, and I made a promise on a porch. Now I need five votes I can't buy.
-    댄: 쉽게 말할게. 물고기를 잡고 놓아줬고, 잠 못 자는 선원을 만났고, 현관에서 약속을 했어. 이제 살 수 없는 다섯 표가 필요해.
+    댄: 쉽게 말할게요. 물고기를 잡고 놓아줬고, 잠 못 자는 선원을 만났고, 현관에서 약속을 했어. 이제 살 수 없는 다섯 표가 필요해.
 
 ---
 
@@ -472,7 +472,7 @@
 - **waders** — 가슴까지 오는 낚시용 장화 바지 / (019–021)
 - **cast / let the line load** — 던지다 / 줄에 힘이 실리게 기다리다 / (026–034)
 - **mend the line** — (흐르는 강에서) 줄을 고쳐 놓다 / (038–040)
-- **Don't fight the river.** — 강과 싸우지 마라 / (044)
+- **You never fight the river.** — 강과는 절대 싸우지 않는다 / (044)
 - **catch and release** — 잡았다 놓아주기 / (049–054)
 - **use someone (in the Senate)** — (상원에서) 누군가를 이용하다 / (061, 103, 114–115)
 - **distress** — 조난 / (066–073)
