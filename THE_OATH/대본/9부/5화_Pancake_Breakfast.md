@@ -53,14 +53,14 @@
 013. WES: That's the Ostrander bull, who gets out every March. He's got opinions too.
     웨스: 오스트랜더네 황소예요. 3월마다 탈출해요. 저 녀석도 의견이 있거든요.
 
-014. WES: Number three is to learn the names. If somebody tells you their name, use it twice before you leave, since people talk in a town of nine hundred. Iowa remembers names longer than it remembers speeches.
+014. WES: Number three is to learn the names. If somebody tells you their name, use it twice before you leave. In a town of nine hundred, people talk, and Iowa remembers names longer than it remembers speeches.
     웨스: 셋째, 이름을 외우세요. 누가 이름을 말하면 떠나기 전에 두 번 부르세요. 9백 명 마을에선 소문이 돌거든요. 아이오와는 연설보다 이름을 더 오래 기억해요.
 
 015. JUNE: What's the population of Janesville? I looked it up, and it said nine hundred and thirty.
     준: 재인즈빌 인구가 몇이에요? 찾아보니까 930명이라던데요.
 
-016. WES: It's nine-thirty-one, since Duane's granddaughter had a baby in January. Duane's the Lions Club president, and you'll meet him. He talks.
-    웨스: 931명이에요. 듀에인 손녀가 1월에 아기를 낳았거든요. 듀에인은 라이언스 클럽 회장이에요. 만나게 될 거예요. 말이 많아요.
+016. WES: It's nine thirty-one now. Duane's granddaughter had a baby in January. Duane's the Lions Club president, and you'll meet him. He talks.
+    웨스: 931명이에요. 듀언 손녀가 1월에 아기를 낳았거든요. 듀언은 라이언스 클럽 회장이에요. 만나게 될 거예요. 말이 많아요.
 
 017. DAN: And what about Gene Lindgren? Carrie said he has a question.
     댄: 그럼 진 린드그렌은? 캐리가 질문이 있다던데.
@@ -78,12 +78,12 @@
     마티: 안 돼. 말해 주면 넌 답을 준비할 거야. 진은 준비된 답을 주차장에서부터 냄새로 알아.
 
 022. DUANE: Senator, welcome to Janesville! I'm Duane Ehlers from the Lions Club. You're early, and nobody's early. The last guy was forty minutes late and blamed the snow.
-    듀언: 상원의원님, 재인즈빌에 오신 걸 환영해요! 라이언스 클럽 듀에인 엘러스예요. 일찍 오셨네요. 아무도 일찍 안 오는데. 지난번 사람은 40분 늦고 눈 탓을 했어요.
+    듀언: 상원의원님, 재인즈빌에 오신 걸 환영해요! 라이언스 클럽 듀언 엘러스예요. 일찍 오셨네요. 아무도 일찍 안 오는데. 지난번 사람은 40분 늦고 눈 탓을 했어요.
 
-023. DAN: Duane, it's good to meet you. I hear your granddaughter had a baby in January, so congratulations.
-    댄: 듀에인, 반가워요. 손녀분이 1월에 아기를 낳았다고 들었어요. 축하해요.
+023. DAN: Duane, it's good to meet you. I hear your granddaughter had a baby in January. Congratulations.
+    댄: 듀언, 반가워요. 손녀분이 1월에 아기를 낳았다고 들었어요. 축하해요.
 
-024. DUANE: How do you know that? It was Wes, wasn't it, because Wes tells everybody everything.
+024. DUANE: How do you know that? It was Wes, wasn't it? Wes tells everybody everything.
     듀언: 그걸 어떻게 알아요? 웨스죠? 웨스는 모든 사람한테 모든 걸 말하거든요.
 
 025. DAN: What's the baby's name?
@@ -92,14 +92,14 @@
 026. DUANE: It's Harper, seven pounds and four ounces, and she's got my nose, God help her.
     듀언: 하퍼예요. 7파운드 4온스. 제 코를 닮았어요, 불쌍하게도.
 
-027. DAN: Harper's a good name, Duane, so tell your granddaughter congratulations from me.
-    댄: 하퍼, 좋은 이름이네요, 듀에인. 손녀분께 제가 축하한다고 전해 주세요.
+027. DAN: Harper's a good name, Duane. Tell your granddaughter congratulations from me.
+    댄: 하퍼, 좋은 이름이네요, 듀언. 손녀분께 제가 축하한다고 전해 주세요.
 
 028. DUANE: You said my name twice, and I can tell Wes taught you that. Okay, you can come in. Pancakes are five dollars and eggs are extra, and the coffee's free, but it isn't good.
     듀언: 제 이름을 두 번 불렀네요. 웨스가 가르쳐 준 거 다 보여요. 좋아요, 들어오세요. 팬케이크는 5달러, 달걀은 따로예요. 커피는 공짜지만 맛은 없어요.
 
 029. DAN: Duane, I've had bad coffee in four states, and I'll pay for the eggs.
-    댄: 듀에인, 난 네 개 주에서 맛없는 커피를 마셔 봤어요. 달걀값은 낼게요.
+    댄: 듀언, 난 네 개 주에서 맛없는 커피를 마셔 봤어요. 달걀값은 낼게요.
 
 030. DUANE: You're paying? Candidates don't pay, and the last guy's staff forgot.
     듀언: 돈을 내신다고요? 후보들은 안 내요. 지난번 사람 직원들은 깜빡했고요.
@@ -119,7 +119,7 @@
 035. DAN: Congresswoman, are you here officially, or is this off the record?
     댄: 하원의원님, 공식적으로 오신 거예요, 아니면 비공식이에요?
 
-036. CARRIE: I'm here for pancakes, since I'm a member of this Lions Club. I'm not endorsing, I'm eating, and everybody in this room knows the difference.
+036. CARRIE: I'm here for pancakes. I'm a member of this Lions Club, and I'm not endorsing, I'm eating. Everybody in this room knows the difference.
     캐리: 팬케이크 먹으러 왔어요. 이 라이언스 클럽 회원이거든요. 지지 선언하는 게 아니라 먹는 거예요. 이 방 사람들은 다 그 차이를 알아요.
 
 037. DUANE: Senator, do you want to flip some? Every candidate flips one for the picture and then hands back the spatula.
@@ -128,13 +128,13 @@
 038. DAN: How many does a volunteer flip in a morning?
     댄: 자원봉사자는 아침에 몇 개나 뒤집어요?
 
-039. DUANE: I flip about two hundred, but Marlene does more, since she's been flipping since 1979.
+039. DUANE: I flip about two hundred, but Marlene does more. She's been flipping since 1979.
     듀언: 저는 2백 개쯤이요. 근데 말린은 더 해요. 1979년부터 뒤집어 왔거든요.
 
 040. DAN: Then give me an apron, and I'll flip until the line's gone, with no picture.
     댄: 그럼 앞치마 주세요. 줄이 다 없어질 때까지 뒤집을게요. 사진은 없이.
 
-041. MARLENE: The spatula's yours, Senator, but don't press down on them, because that's a sin here.
+041. MARLENE: The spatula's yours, Senator, but don't press down on them. That's a sin here.
     말린: 뒤집개는 의원님 거예요. 근데 위에서 누르지 마세요. 여기선 그게 죄예요.
 
 042. DAN: Marlene, how many pancakes do you think you've flipped since 1979?
@@ -173,7 +173,7 @@
 053. GENE: Marlene's always wrong about that, so it'll be twenty. Okay, I'll ask you here, then, because I don't stand up and ask in front of people. I ask at the griddle.
     진: 말린은 그건 늘 틀려. 20분 걸릴 거요. 좋소, 그럼 여기서 묻지. 난 사람들 앞에서 일어나서 안 물어. 철판 앞에서 묻지.
 
-054. DAN: Go ahead, Gene, because I'm not going anywhere.
+054. DAN: Go ahead, Gene. I'm not going anywhere.
     댄: 물어보세요, 진. 저 어디 안 가요.
 
 055. GENE: Since 1988, every one of you has come here and told me what you're going to do for Iowa, whether it's ethanol, trade, roads or broadband. I've heard it all.
@@ -203,10 +203,10 @@
 063. GENE: That'd be Ostrander's place. He's got two men from Guatemala who've been there eight years.
     진: 오스트랜더네구먼. 과테말라 사람 둘이 8년째 일하고 있지.
 
-064. DAN: Last year we passed a bill so dairy farms can get workers for the whole year, not just a season, and Iowa liked that part. But there was a section seven that I wrote, and it got cut.
+064. DAN: Last year we passed a bill so dairy farms can get workers for the whole year, not just a season, and Iowa liked that part. But there was a Section 7 that I wrote, and it got cut.
     댄: 작년에 낙농장이 한 철이 아니라 1년 내내 일꾼을 쓸 수 있게 하는 법안을 통과시켰어요. 그 부분은 아이오와가 좋아했죠. 근데 제가 쓴 7조가 있었는데 잘렸어요.
 
-065. GENE: What was in section seven?
+065. GENE: What was in Section 7?
     진: 7조엔 뭐가 있었소?
 
 066. DAN: It gave men like Ostrander's two a way to become citizens, after years of work, background checks and a fine. I put it back in as its own bill in January, and I'm going to keep pushing it.
@@ -224,7 +224,7 @@
 070. DAN: It's farm payments. Right now the biggest operations get the biggest checks, and some of them aren't even farmers but investors in Chicago with land in Iowa. Gene, you probably know which ones.
     댄: 농업 보조금이요. 지금은 제일 큰 농장이 제일 큰 수표를 받는데, 그중 일부는 농부도 아니에요. 아이오와에 땅을 가진 시카고 투자자들이죠. 진, 어디인지 아마 아실 거예요.
 
-071. GENE: That's true, since the Hendricks land is owned by a fund. Nobody's ever met the fund.
+071. GENE: That's true. The Hendricks land is owned by a fund, and nobody's ever met the fund.
     진: 맞소. 헨드릭스 땅은 펀드 소유요. 그 펀드를 만나 본 사람은 아무도 없지.
 
 072. DAN: I'd put a cap on it, a limit, so the money goes to families who actually farm. Your grandson would get the same, but your county would lose some, and the big guys would be very angry.
@@ -233,14 +233,14 @@
 073. GENE: The big guys give a lot of money to people running for president.
     진: 큰손들은 대통령 출마하는 사람들한테 돈을 많이 주지.
 
-074. DAN: They don't give it to me, since my average donation is thirty dollars.
+074. DAN: They don't give it to me. My average donation is thirty dollars.
     댄: 저한텐 안 줘요. 제 평균 후원금은 30달러거든요.
 
 075. GENE: Huh.
     진: 흠.
 
-076. DAN: Is "huh" good or bad? I've met a farmer in New York who says "huh," and it took me two years to learn what it meant.
-    댄: "흠"이 좋은 거예요, 나쁜 거예요? 뉴욕에서 "흠"이라고 하는 농부를 만났는데, 그게 무슨 뜻인지 알아내는 데 2년 걸렸어요.
+076. DAN: Is "huh" good or bad? I know a farmer in New York who says "huh," and it took me two years to learn what it meant.
+    댄: "흠"이 좋은 거예요, 나쁜 거예요? 뉴욕에 "흠"이라고 하는 농부가 있는데, 그게 무슨 뜻인지 알아내는 데 2년 걸렸어요.
 
 077. GENE: You just compared something to New York.
     진: 방금 뭘 뉴욕이랑 비교했구먼.
@@ -248,13 +248,13 @@
 078. DAN: I did, and Wes is going to kill me.
     댄: 그랬네요. 웨스한테 죽었다.
 
-079. GENE: Wes can wait, because that's an answer. I don't like it, and that's how I know it's an answer. In forty-seven years, that's the first one.
+079. GENE: Wes can wait. That was an answer. I don't like it, and that's how I know it's an answer. In forty-seven years, that's the first one.
     진: 웨스는 기다리라고 해. 그게 대답이오. 마음에 안 들어. 그래서 그게 대답인 줄 아는 거요. 47년 만에 처음이오.
 
 080. DAN: So does that mean you're going to caucus for me?
     댄: 그럼 코커스에서 저 찍어 주신다는 뜻이에요?
 
-081. GENE: I'll think about it, and in Iowa that's a compliment. It means I'll be thinking about it on the tractor, while most of them I forget before I get home.
+081. GENE: I'll think about it, and in Iowa that's a compliment. It means I'll be thinking about it on the tractor. Most of them I forget before I get home.
     진: 생각해 보겠소. 아이오와에선 그게 칭찬이오. 트랙터 위에서 생각하겠다는 뜻이지. 대부분은 집에 도착하기도 전에 잊어버리거든.
 
 082. DAN: What did Marty's candidate say to you back in 1988?
@@ -279,15 +279,15 @@
     마티: 지금은 팬케이크를 사 주겠어. 늙었고, 변했거든.
 
 089. JUNE: Okay, so here's the headline: I didn't take a picture, but Duane did, on his flip phone.
-    준: 자, 헤드라인은 이거예요. 전 사진 안 찍었는데, 듀에인이 폴더폰으로 찍었어요.
+    준: 자, 헤드라인은 이거예요. 전 사진 안 찍었는데, 듀언이 폴더폰으로 찍었어요.
 
 090. WES: Duane posted it on the Lions Club page, and it got forty-one likes, which in Janesville counts as viral.
-    웨스: 듀에인이 라이언스 클럽 페이지에 올렸는데 좋아요 41개예요. 재인즈빌에선 그게 대박이에요.
+    웨스: 듀언이 라이언스 클럽 페이지에 올렸는데 좋아요 41개예요. 재인즈빌에선 그게 대박이에요.
 
 091. CARRIE: What did you tell Gene? He's sitting in his truck and hasn't started it, and Gene always starts his truck before he gets in.
     캐리: 진한테 뭐라고 했어요? 트럭에 앉아서 시동도 안 걸고 있어요. 진은 늘 타기 전에 시동부터 거는데.
 
-092. DAN: I told him two things he won't like, which were section seven and a cap on farm payments.
+092. DAN: I told him two things he won't like: Section 7 and a cap on farm payments.
     댄: 싫어할 걸 두 가지 말했어요. 7조랑 농업 보조금 상한이요.
 
 093. CARRIE: You told an eighty-one-year-old Iowa farmer about immigration and farm payment caps, at a pancake breakfast, in my district?
@@ -305,13 +305,13 @@
 097. CARRIE: I don't know, because he's still sitting in the truck, and that's never happened. Wes, write that down.
     캐리: 모르겠어요. 아직 트럭에 앉아 있거든요. 그런 적은 한 번도 없었어요. 웨스, 그거 적어 둬.
 
-098. MARCY: Senator, I'm Marcy Vogel, the Black Hawk County chair. Sit down, because I have twenty minutes and I'm going to use nineteen of them.
+098. MARCY: Senator, I'm Marcy Vogel, the Black Hawk County chair. Sit down. I have twenty minutes, and I'm going to use nineteen of them.
     마시: 의원님, 블랙호크 카운티 의장 마시 보걸이에요. 앉으세요. 20분 있는데 그중 19분을 쓸 거예요.
 
 099. DAN: Go ahead. Wes says county chairs are the people who know where everybody lives.
     댄: 말씀하세요. 웨스 말로는 카운티 의장은 모두가 어디 사는지 아는 사람이래요.
 
-100. MARCY: Wes is right. I can't endorse, since county chairs stay neutral until the caucus, but I can tell you how it works. Most of you people from out of state don't know.
+100. MARCY: Wes is right. I can't endorse, because county chairs stay neutral until the caucus. But I can tell you how it works, which most of you people from out of state don't know.
     마시: 웨스 말이 맞아요. 지지 선언은 못 해요. 카운티 의장은 코커스까지 중립이거든요. 하지만 어떻게 돌아가는지는 말해 드릴 수 있어요. 다른 주에서 온 분들은 대부분 몰라요.
 
 101. DAN: I'll admit that I'm from out of state, and I don't know.
@@ -368,13 +368,13 @@
 118. MARCY: Or a volunteer's cousin is in Cole's corner, so we recount in front of everybody. That's Iowa: we trust each other, and we check.
     마시: 아니면 자원봉사자 사촌이 콜 구석에 있거나요. 그래서 모두 앞에서 다시 세요. 그게 아이오와예요. 서로 믿고, 확인해요.
 
-119. MARCY: Black Hawk County has sixty-four precincts, and Iowa has about seventeen hundred, so you'd better start shaking hands faster. And Senator, stop paying for your own eggs, because people talk.
+119. MARCY: Black Hawk County has sixty-four precincts, and Iowa has about seventeen hundred. You'd better start shaking hands faster. And Senator, stop paying for your own eggs. People talk.
     마시: 블랙호크 카운티엔 선거구가 64개, 아이오와 전체엔 1,700개쯤 있어요. 악수 더 빨리 하셔야겠네요. 그리고 의원님, 달걀값 직접 내지 마세요. 소문 나요.
 
 120. DAN: Is that a bad thing in Iowa?
     댄: 그게 아이오와에선 나쁜 거예요?
 
-121. MARCY: No, it's the first good thing I've heard about you, but it makes the others look cheap, and they'll be mad. I have one minute left, so thank you for coming in March.
+121. MARCY: No, it's the first good thing I've heard about you, but it makes the others look cheap, and they'll be mad. I have one minute left. Thank you for coming in March.
     마시: 아뇨, 의원님에 대해 들은 첫 좋은 얘기예요. 근데 다른 사람들이 쩨쩨해 보이니까 그 사람들이 화낼 거예요. 1분 남았네요. 3월에 와 주셔서 고마워요.
 
 122. ELENA: So, how were the pancakes?
@@ -395,10 +395,10 @@
 127. DAN: Or it's a man who's too angry to drive.
     댄: 아니면 너무 화나서 운전을 못 하는 남자거나.
 
-128. ELENA: Danny, I have something to tell you. A producer called the hospital, not my cell, because a network wants to interview me in prime time this summer. She said they want "the real Elena."
+128. ELENA: Danny, I have something to tell you. A producer called the hospital, not my cell. A network wants to interview me in prime time this summer, and she said they want "the real Elena."
     엘레나: 대니, 할 얘기가 있어. 프로듀서가 내 휴대폰 말고 병원으로 전화했어. 방송사에서 이번 여름 황금시간대에 날 인터뷰하고 싶대. "진짜 엘레나"를 원한대.
 
-129. DAN: Elena, you can say no, since you say no to everything.
+129. DAN: Elena, you can say no. You say no to everything.
     댄: 엘레나, 거절해도 돼. 당신은 뭐든 거절하잖아.
 
 130. DAN: Which network is it? Is it the one that called you "the senator's wife" last year?
@@ -407,8 +407,8 @@
 131. ELENA: It's that one, and they spelled my name wrong twice. I keep a list.
     엘레나: 거기야. 내 이름 철자를 두 번이나 틀렸어. 목록 만들어 놨어.
 
-132. ELENA: I know, and I said I'd think about it, like Gene. In Queens, that's also a compliment.
-    엘레나: 알아. 진처럼 생각해 보겠다고 했어. 퀸즈에서도 그건 칭찬이야.
+132. ELENA: And I know I can say no. I told them I'd think about it, like Gene, and in Queens that's also a compliment.
+    엘레나: 거절해도 되는 건 알아. 진처럼 생각해 보겠다고 했어. 퀸즈에서도 그건 칭찬이야.
 
 133. DAN: What would you say to them if you did it?
     댄: 하게 되면 그 사람들한테 뭐라고 할 거야?
@@ -428,11 +428,11 @@
 138. DAN: It was the only apron, and Marlene picked it.
     댄: 그게 유일한 앞치마였어. 말린이 골랐고.
 
-139. ZOE: Grandma's bucket is full again, because the roof is leaking onto my contracts book.
+139. ZOE: Grandma's bucket is full again. The roof is leaking onto my contracts book.
     조이: 할머니 양동이가 또 찼어. 지붕이 새서 내 계약법 책 위로 떨어져.
 
-140. DAN: I'll call Kevin, since Kevin fixes roofs.
-    댄: 케빈한테 전화할게. 케빈은 지붕 고치거든.
+140. DAN: I'll call Kevin. He's the one who fixes roofs.
+    댄: 케빈한테 전화할게. 지붕은 케빈이 고치잖아.
 
 141. ZOE: Carrie told me about Gene and the two things he won't like. You answered the question that was asked, so I'm checking that box.
     조이: 캐리가 진 얘기랑 싫어할 두 가지 얘기 해 줬어. 받은 질문에 대답했네. 그 칸엔 체크해 줄게.
@@ -449,7 +449,7 @@
 145. ZOE: Did it work?
     조이: 효과 있었어?
 
-146. DAN: I don't know yet, since he's thinking about it on the tractor. In Iowa, that's the best you get in March.
+146. DAN: I don't know yet. He's thinking about it on the tractor, and in Iowa that's the best you get in March.
     댄: 아직 몰라. 트랙터 위에서 생각 중이래. 아이오와에선 3월에 그게 최선이야.
 
 147. ZOE: That's not an answer, Dad.
