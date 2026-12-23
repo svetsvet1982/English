@@ -7,24 +7,24 @@
 > - 배경: 포리스트 힐스 투표소, 초등학교 체육관(2032년 6월 22일 화 오전 7시) → 31번가 옛 빵집 선거 본부, 개표 방송(같은 날 밤 9시~11시) → 빵집 앞 인도, 승리 연설(밤 11시 20분) → 빵집 계단(자정 넘어). 초여름.
 > - 등장인물: Dan, Elena, Sam, Rose, Kevin, Aisha, June, Marty, Gil, Gus, Yvonne Hayes, Terrence, Poll Worker(투표소 자원봉사자, 새 단역), Anchor(뉴스 진행자, 새 단역), Catherine Wynn(전화), Hank(전화), Zoe(전화), Audience
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "polls close", "early vote", "precinct", "the AP called it", "margin", "turnout", "concede", "concession call", "victory speech", "general election"
+> - 이번 화의 핵심 표현: "polls close", "early vote", "precinct", "calls the race", "margin", "turnout", "secret ballot", "absentee ballot", "Give her a hand.", "general election"
 > - 복선/연결: 7화 규칙 넷("진 사람이 먼저 전화한다") · 4화 "New York Forward"(→11화) · 2화 테런스 출마 · 6화 레일라의 "여전히 투표하겠다" · 3화 하틀리 · 9화 본선 상대 하틀리
 
 ---
 
 ## 대본
 
-001. POLL WORKER: Name, please?
+001. POLL WORKER: Can I have your name, please?
     투표소 직원: 성함이요?
 
 002. DAN: It's Daniel Reardon, on Seventy-first Street in Forest Hills, and I'm a little nervous.
     댄: 대니얼 레이든입니다. 포리스트 힐스 71번가요. 좀 떨리네요.
 
-003. POLL WORKER: Reardon, Reardon, here you are, so sign here. Wait, you're the—are you on the ballot?
+003. POLL WORKER: Reardon, Reardon, here you are, and you can sign right here. Wait, you're the—are you on the ballot?
     투표소 직원: 레이든, 레이든, 여기 있네요. 여기 서명하세요. 잠깐, 혹시—투표용지에 있는 분이에요?
 
-004. DAN: I'm on the second line, right under the Attorney General, because she's first.
-    댄: 두 번째 줄이에요. 법무장관 바로 밑에요. 그분이 첫 번째거든요.
+004. DAN: I'm on the second line, right under the Attorney General, who's on the first.
+    댄: 두 번째 줄이에요. 법무장관 바로 밑에요. 그분이 첫 줄이고요.
 
 005. POLL WORKER: Huh, I've been doing this for twenty-two years, and you're the first one who's ever been on my ballot and also in my line.
     투표소 직원: 흠, 이 일 22년 했는데 제 투표용지에도 있고 제 줄에도 서 있는 사람은 처음이에요.
@@ -32,10 +32,10 @@
 006. ELENA: He waited twenty minutes behind a man with a dog.
     엘레나: 이 사람 개 데리고 온 남자 뒤에서 20분 기다렸어요.
 
-007. SAM: The dog didn't vote, Mom, because the dog just sat in the booth.
+007. SAM: The dog didn't vote, Mom. It just sat in the booth.
     샘: 개는 투표 안 했어, 엄마. 그냥 기표소에 앉아 있었어.
 
-008. DAN: Sam, you can't come into the booth, so watch from the line.
+008. DAN: Sam, you can't come into the booth with me. Watch from the line.
     댄: 샘, 기표소엔 못 들어와. 줄에서 봐.
 
 009. SAM: I don't want to come in, I just want to know who you're voting for.
@@ -50,7 +50,7 @@
 012. DAN: Okay, I voted for me, but don't tell your mother.
     댄: 알았어, 나 찍었어. 엄마한텐 말하지 마.
 
-013. ELENA: I'm standing right here, Danny, so I heard you.
+013. ELENA: I'm standing right here, Danny, and I heard you.
     엘레나: 나 바로 여기 서 있어, 대니. 다 들었어.
 
 014. POLL WORKER: Sir, here's your "I Voted" sticker, but please don't put it on your forehead. The last candidate in this gym did that in 2024, and trust me, it was not a good photo.
@@ -59,34 +59,34 @@
 015. DAN: On my chest, I promise. Sam, does that mean no photos of me either?
     댄: 가슴에 붙일게요, 약속해요. 샘, 그럼 내 사진도 안 되는 거야?
 
-016. SAM: You can be in photos, because you're running and I'm not.
-    샘: 아빠는 사진 찍혀도 돼. 아빠는 출마했고 난 안 했으니까.
+016. SAM: You can be in photos. You're running, and I'm not.
+    샘: 아빠는 사진 찍혀도 돼. 아빠는 출마했고 난 안 했잖아.
 
-017. ELENA: Zoe called at six, because she voted by absentee ballot from Michigan two weeks ago. She wants you to know she mailed it early, "like a responsible adult."
+017. ELENA: Zoe called at six. She voted by absentee ballot from Michigan two weeks ago, and she wants you to know she mailed it early, "like a responsible adult."
     엘레나: 조이가 여섯 시에 전화했어. 2주 전에 미시간에서 부재자 투표 했대. 일찍 부쳤다는 걸 당신이 알았으면 한대. "책임감 있는 어른처럼."
 
-018. DAN: An absentee ballot, mailed from Ann Arbor two weeks early, so that's my daughter.
+018. DAN: An absentee ballot, mailed from Ann Arbor two weeks early. That's my daughter.
     댄: 부재자 투표를 앤아버에서 2주 일찍 부쳤다니. 역시 내 딸이야.
 
-019. ELENA: She says she's knocking doors this afternoon for a state senate race in Ypsilanti. She said, "Michigan doesn't vote in New York, but I knock anyway."
-    엘레나: 오늘 오후엔 입실랜티에서 주 상원 선거 때문에 집집마다 돈대. "미시간은 뉴욕에서 투표 안 하지만, 그래도 문은 두드려."
+019. ELENA: She says she's knocking doors this afternoon for a state senate race in Ypsilanti. She said, "I don't vote in Michigan, but I knock anyway."
+    엘레나: 오늘 오후엔 입실랜티에서 주 상원 선거 때문에 집집마다 돈대. "난 미시간에선 투표 못 하지만, 그래도 문은 두드려."
 
-020. SAM: She says that every time, so it's her catchphrase now, like yours.
+020. SAM: She says that every time. It's her catchphrase now, like yours.
     샘: 누나는 맨날 그 말 해. 이제 말버릇이야. 아빠처럼.
 
-021. ROSE: Danny! I voted at six, because I was first in line, and Kevin drove me. Then I sat in the line on my chair.
+021. ROSE: Danny! I voted at six. I was first in line, and Kevin drove me. Then I sat in the line on my chair.
     로즈: 대니! 나 여섯 시에 투표했어. 줄 맨 앞이었어. 케빈이 태워 줬고. 그러고 줄에서 내 의자에 앉아 있었지.
 
 022. KEVIN: She brought the diner chair, and the poll workers moved the line around her.
     케빈: 다이너 의자를 들고 왔어. 투표소 사람들이 엄마를 피해서 줄을 돌렸어.
 
-023. ROSE: Nobody moved anything, because in Astoria people are polite to women with chairs.
+023. ROSE: Nobody moved a thing, Kevin, since in Astoria people are polite to women with chairs.
     로즈: 아무도 아무것도 안 돌렸어. 애스토리아에선 의자 든 여자한테 다들 예의 바르거든.
 
-024. DAN: Ma, polls close at nine, so come at eight, and please sit down.
+024. DAN: Ma, polls close at nine. Come at eight, and please sit down.
     댄: 엄마, 투표는 아홉 시에 마감이에요. 여덟 시에 오세요. 그리고 제발 앉아 계세요.
 
-025. ROSE: I'll come at seven, because somebody has to bring food, and nobody wins on an empty stomach.
+025. ROSE: I'll come at seven. Somebody has to bring food, and nobody wins on an empty stomach.
     로즈: 일곱 시에 갈 거야. 누군가는 음식을 가져가야지. 빈속으로 이기는 사람은 없어.
 
 026. AISHA: Okay, facts first: it's eight fifty-nine, and polls close in one minute. Then all sixty-two counties start reporting, and the early votes come first, because they count those before tonight. Don't read too much into them.
@@ -98,28 +98,28 @@
 028. AISHA: It's the library, the school, and the senior center. New York has nine days of early voting, which is about a third of the vote.
     아이샤: 도서관, 학교, 노인회관이요. 뉴욕은 사전 투표가 9일이에요. 전체 표의 3분의 1쯤 돼요.
 
-029. MARTY: Early voters are older, and older voters like Wynn. So if we're behind at nine-thirty, nobody panics, nobody, because panic is for ten-thirty.
+029. MARTY: Early voters are older, and older voters like Wynn. So if we're behind at nine-thirty, nobody panics, nobody. Panic is for ten-thirty.
     마티: 사전 투표자는 나이가 많고, 나이 든 유권자는 윈을 좋아해. 그러니 아홉 시 반에 지고 있어도 아무도 당황하지 마. 아무도. 당황은 열 시 반에 하는 거야.
 
-030. JUNE: It's nine o'clock, and the polls are closed. The TV is on, so Gil, turn it up.
+030. JUNE: It's nine o'clock, and the polls are closed. The TV's on, Gil, and you can turn it up.
     준: 아홉 시예요. 투표 마감됐어요. TV 켰어요. 길, 소리 키워 줘요.
 
 031. ANCHOR: Polls have now closed across New York State, and in the Senate primary we're seeing the early vote totals come in. Attorney General Catherine Wynn takes an early lead tonight.
     진행자: 뉴욕주 전역에서 투표가 마감됐습니다. 상원 경선은 사전 투표 집계가 들어오고 있는데요, 오늘 밤 캐서린 윈 법무장관이 초반 우세를 보이고 있습니다.
 
-032. ROSE: An early lead means nothing, because your father was behind every hand of cards until the last one.
+032. ROSE: An early lead means nothing. Your father was behind in every hand of cards until the last one.
     로즈: 초반 우세는 아무것도 아니야. 네 아버지는 카드 칠 때 마지막 판 전까지 늘 지고 있었어.
 
 033. KEVIN: Ma, Dad lost every hand of cards, including the last one.
     케빈: 엄마, 아빠는 카드 판마다 다 졌어요. 마지막 판까지요.
 
-034. ROSE: That's not the point of the story, Kevin, so eat.
-    로즈: 그게 이 얘기의 요점이 아니잖아, 케빈. 먹어.
+034. ROSE: That's not the point of the story, Kevin. Just eat your food.
+    로즈: 그게 이 얘기의 요점이 아니잖아, 케빈. 밥이나 먹어.
 
 035. AISHA: It's nine-twenty, and the early vote is Wynn fifty-six, Reardon forty-four, mostly from the suburbs.
     아이샤: 9시 20분, 사전 투표는 윈 56, 레이든 44예요. 대부분 교외 지역이에요.
 
-036. MARTY: That's as expected, so nobody panic, nobody, and I mean it.
+036. MARTY: That's what we expected. Nobody panic, nobody, and I mean it.
     마티: 예상대로야. 아무도 당황하지 마. 아무도. 진심이야.
 
 037. GIL: Marty, you're sweating, and it's only nine-twenty.
@@ -137,10 +137,10 @@
 041. YVONNE: Come on, Bronx, come on! You can do better than that!
     이본: 힘내, 브롱크스! 힘내! 그것보단 잘할 수 있잖아!
 
-042. DAN: Yvonne, it's a TV, so it can't hear you.
+042. DAN: Yvonne, it's a TV, and it can't hear you.
     댄: 이본, 그건 TV예요. 못 들어요.
 
-043. YVONNE: The Bronx can hear me, because it's always been able to hear me. Local 540 knocked eleven thousand doors this week.
+043. YVONNE: The Bronx can hear me, and it always has. Local 540 knocked on eleven thousand doors this week.
     이본: 브롱크스는 내 말 들어요. 늘 들었어요. 540지부가 이번 주에만 1만 1천 집 문을 두드렸어요.
 
 044. TERRENCE: Congressman, sorry, Congressman! They just called the twenty-seventh, and I won with fifty-eight percent.
@@ -161,19 +161,19 @@
 049. DAN: Rosa keeps her promises, and so do I, in writing.
     댄: 로사는 약속 지켜요. 나도 그렇고요. 문서로.
 
-050. AISHA: It's ten-oh-five with fifty-one percent reporting, and it's Wynn fifty, Reardon fifty, so we're tied.
+050. AISHA: It's ten-oh-five with fifty-one percent reporting, and it's Wynn fifty, Reardon fifty. We're tied.
     아이샤: 10시 5분, 51% 보고. 윈 50, 레이든 50. 동률이에요.
 
-051. MARTY: Okay, now somebody can panic a little, but just one person, so Gil, you panic.
+051. MARTY: Okay, now somebody can panic a little, but just one person. Gil, you panic.
     마티: 좋아, 이제 한 사람은 좀 당황해도 돼. 딱 한 명. 길, 네가 당황해.
 
-052. GIL: I'm not panicking, because I drove a bus through the '96 blizzard, and this is nothing.
+052. GIL: I'm not panicking. I drove a bus through the '96 blizzard, and this is nothing.
     길: 나 안 당황해. 96년 눈보라 때 버스 몰았어. 이건 아무것도 아니야.
 
 053. JUNE: Upstate's coming in now with the small counties. Dan, look, look at St. Lawrence.
     준: 이제 업스테이트가 들어와요. 작은 카운티들이요. 댄, 봐요, 세인트로런스 봐요.
 
-054. DAN: St. Lawrence County is Reardon fifty-one, Wynn forty-nine, so we won a county with cows.
+054. DAN: St. Lawrence County is Reardon fifty-one, Wynn forty-nine. We won a county with cows.
     댄: 세인트로런스 카운티, 레이든 51, 윈 49. 소 있는 카운티에서 이겼어요.
 
 055. JUNE: You've got a text on your phone from "Duquette," and it says, "Huh."
@@ -209,7 +209,7 @@
 065. YVONNE: I told you that the Bronx can always hear me.
     이본: 내가 브롱크스는 늘 내 말을 듣는다고 했죠.
 
-066. MARTY: It's ten-thirty, so now I can tell you that I was panicking at nine-twenty, but not now.
+066. MARTY: Now that it's ten-thirty, I can tell you I was panicking at nine-twenty, but not now.
     마티: 열 시 반이니 이제 말해 주지. 아홉 시 20분엔 나 당황했어. 지금은 아니고.
 
 067. GIL: I knew it wasn't the yeast, Marty, I just knew it.
@@ -218,13 +218,13 @@
 068. ANCHOR: We can now project a winner in the Senate primary. With eighty-one percent of precincts reporting, the Associated Press calls the race for Congressman Dan Reardon.
     진행자: 이제 상원 경선 승자를 예측할 수 있습니다. 개표구 81% 보고 기준, AP 통신이 댄 레이든 의원의 승리를 선언했습니다.
 
-069. AUDIENCE: We won! Danny won! Somebody turn the music up!
+069. AUDIENCE: We won, Danny won, and somebody turn the music up!
     청중: 이겼다! 대니가 이겼어! 누가 음악 좀 키워!
 
-070. ROSE: Danny, Danny, sit down! No, stand up! I don't know, so Kevin, which one?
+070. ROSE: Danny, Danny, sit down! No, stand up! I don't know which! Kevin, which one?
     로즈: 대니! 대니! 앉아! 아니, 일어서! 모르겠다. 케빈, 어느 쪽이야?
 
-071. KEVIN: You sit, Ma, and he stands, because that's the rule.
+071. KEVIN: You sit, Ma, and he stands. That's the rule.
     케빈: 엄마는 앉고 형은 서요. 그게 규칙이에요.
 
 072. JUNE: "Calls the race" means the AP did the math, and the votes that are left can't change the winner. It's not official yet, it's math.
@@ -236,25 +236,25 @@
 074. DAN: Six points, against someone who's never lost a race before.
     댄: 6포인트. 한 번도 선거에서 져 본 적 없는 사람 상대로.
 
-075. MARTY: Against someone who's never lost, boychik, so you broke a streak. That's a very lonely thing to do to a person.
+075. MARTY: Against someone who's never lost, boychik, and you broke a streak. That's a very lonely thing to do to a person.
     마티: 한 번도 안 져 본 사람 상대로지. 보이칙, 넌 연승을 깬 거야. 사람한테 아주 외로운 짓이지.
 
-076. DAN: Should I call her, because it feels wrong to just sit here?
+076. DAN: Should I call her? It feels wrong to just sit here.
     댄: 전화해야 할까요? 그냥 앉아 있는 게 이상해서요.
 
-077. AISHA: No, because of rule four: whoever loses calls first, and you promised.
-    아이샤: 아뇨. 규칙 넷. 진 사람이 먼저 전화하기. 약속했잖아요.
+077. AISHA: Not yet. Rule four says whoever loses calls first, and you promised.
+    아이샤: 아직요. 규칙 넷, 진 사람이 먼저 전화하기. 약속했잖아요.
 
 078. DAN: It's been four minutes, and she's never this slow.
     댄: 4분 지났어요. 그 사람이 이렇게 느린 적이 없는데.
 
-079. AISHA: She prepares for everything, so she's preparing right now.
+079. AISHA: She prepares for everything, and she's preparing right now.
     아이샤: 그 사람은 뭐든 준비해요. 지금도 준비 중이겠죠.
 
 080. JUNE: Your phone, your phone says "Wynn" at ten-fifty-two, eight minutes after the call.
     준: 전화요, 전화. "윈"이에요. 10시 52분. 발표 8분 뒤예요.
 
-081. DAN: Attorney General.
+081. DAN: Attorney General, hello.
     댄: 법무장관님.
 
 082. WYNN: Congressman, it's rule four: I lost, so I'm calling first. I wanted to do it in under ten minutes, so I wrote "ten minutes" on an index card in February, just in case.
@@ -263,25 +263,25 @@
 083. DAN: You actually prepared for losing?
     댄: 지는 것까지 준비하셨어요?
 
-084. WYNN: I prepare for everything, but I never needed this card. It's been in my wallet for four months, so it's very wrinkled.
+084. WYNN: I prepare for everything, but I never needed this card. It's been in my wallet for four months, which is why it's so wrinkled.
     윈: 전 모든 걸 준비해요. 이 카드는 쓸 일이 없었죠. 넉 달 동안 지갑에 있어서 아주 구겨졌어요.
 
-085. DAN: I'm sorry, Catherine.
-    댄: 유감이에요, 캐서린.
+085. DAN: I'm sorry it went this way, Catherine.
+    댄: 이렇게 돼서 유감이에요, 캐서린.
 
-086. WYNN: Don't be, because you won, and that's not something to be sorry for. Here's what I want to say, in three things, because I like three.
+086. WYNN: Don't be. You won, and that's nothing to be sorry for. Here's what I want to say, in three things, because I like three.
     윈: 그러지 마세요. 이기셨잖아요. 미안해할 일이 아니에요. 하고 싶은 말이 있어요. 세 가지요. 전 셋이 좋거든요.
 
-087. DAN: Go ahead, please.
-    댄: 말씀하세요.
+087. DAN: Please go ahead, I'm listening.
+    댄: 말씀하세요. 듣고 있어요.
 
-088. WYNN: One: congratulations, because you ran a clean race. You didn't run the opioid ad, and my staff knows you had it, because Leila's research was good.
+088. WYNN: One: congratulations on a clean race. You didn't run the opioid ad, and my staff knows you had it, because Leila's research was good.
     윈: 하나. 축하해요. 깨끗한 선거를 하셨어요. 오피오이드 광고를 안 내셨죠. 그 광고가 있었다는 거 우리 보좌진도 알아요. 레일라 조사가 좋았거든요.
 
 089. WYNN: Two: tomorrow I'll endorse you on the Capitol steps in forty-one seconds. I won't say anything I don't mean, so it'll be short.
     윈: 둘. 내일 의사당 계단에서 의원님을 지지할 거예요. 41초 동안요. 진심이 아닌 말은 안 할 테니 짧을 거예요.
 
-090. DAN: Thank you, because that means a lot, more than you know.
+090. DAN: Thank you. That means a lot, more than you know.
     댄: 감사합니다. 정말 큰 의미예요. 아시는 것보다 훨씬요.
 
 091. WYNN: Three is the important one: New York Forward, the super PAC, wasn't for me, Dan. It was against you, and it'll keep going.
@@ -296,8 +296,8 @@
 094. DAN: What will you do now, tomorrow, I mean, after the steps?
     댄: 이제 뭐 하실 거예요? 내일, 계단 이후에요.
 
-095. WYNN: I'm still attorney general until December 2035—no, 2034. I'm tired, so I'm going to do my job.
-    윈: 전 여전히 법무장관이에요. 2035년 12월까지—아니, 2034년. 피곤하네요. 제 일을 할 거예요.
+095. WYNN: I'm still attorney general until December 2035—no, 2034. I'm tired, but I'm going to go do my job.
+    윈: 전 여전히 법무장관이에요. 2035년 12월까지—아니, 2034년. 피곤하네요. 그래도 제 일을 할 거예요.
 
 096. DAN: That's the first time I've heard you get a number wrong.
     댄: 장관님이 숫자 틀리는 거 처음 들어요.
@@ -308,11 +308,11 @@
 098. DAN: Rule five, agreed.
     댄: 규칙 다섯, 동의해요.
 
-099. WYNN: Good night, Senator-nominee, which is a terrible title, and nobody says it. I just wanted to be the first, so go give your speech.
+099. WYNN: Good night, Senator-nominee, which is a terrible title, and nobody says it. I just wanted to be the first. Go give your speech.
     윈: 안녕히 주무세요, 상원의원 후보님. 끔찍한 호칭이죠. 아무도 안 써요. 그냥 제가 처음이고 싶었어요. 가서 연설하세요.
 
-100. AISHA: Okay, there are four hundred people outside on the sidewalk, and 31st Street is closed, because the police closed it. They're Kevin's friends.
-    아이샤: 자, 밖에 인도에 4백 명이 있어요. 31번가는 막혔어요. 경찰이 막았어요. 케빈 친구들이요.
+100. AISHA: Okay, there are four hundred people outside on the sidewalk, and 31st Street is closed. The police closed it, and they're Kevin's friends.
+    아이샤: 자, 밖에 인도에 4백 명이 있어요. 31번가는 막혔어요. 경찰이 막았는데, 케빈 친구들이에요.
 
 101. KEVIN: They're not my friends, they're the precinct. They closed it because there are four hundred people on the sidewalk, and that's the law.
     케빈: 내 친구들 아니야. 관할 경찰서야. 인도에 4백 명이 있으니까 막은 거야. 그게 법이야.
@@ -356,16 +356,16 @@
 114. AUDIENCE: Tell 'em, Dan!
     청중: 말해 줘, 댄!
 
-115. DAN: So tomorrow I'm going back upstate, to the barns, the steel halls, and fourteen diners. Okay, thirteen, because I'm still in trouble with one of them.
+115. DAN: So tomorrow I'm going back upstate, to the barns, the steel halls, and fourteen diners. Okay, thirteen, since I'm still in trouble with one of them.
     댄: 그래서 내일 다시 업스테이트로 갑니다. 헛간으로, 철강 회관으로, 다이너 열네 곳으로. 아니, 열세 곳으로. 한 곳하곤 아직 사이가 안 좋거든요.
 
-116. GUS: Thirteen! Good! Say thirteen!
+116. GUS: That's right, say thirteen!
     거스: 열세 곳! 좋아! 열세 곳이라고 해!
 
 117. AUDIENCE: Ha! Don't push it, Danny, Gus is watching you!
     청중: 하! 무리하지 마, 대니. 거스가 보고 있다!
 
-118. DAN: Gus is here, so Gus, am I off probation?
+118. DAN: Gus is here tonight. Gus, am I off probation?
     댄: 거스가 왔네요. 거스, 저 근신 끝났어요?
 
 119. GUS: You're off probation, tonight only, and tomorrow we'll see.
@@ -378,7 +378,7 @@
     청중: 레이든! 레이든! 뉴욕 가서 이기자, 대니!
 
 122. JUNE: It's Zoe on video, in a parking lot in Ypsilanti, and she's still wearing her door-knocking shoes.
-    준: 조이 영상통화예요. 입실랜티 주차장이에요. 아직 가가호호 신발 신고 있어요.
+    준: 조이 영상 통화예요. 입실랜티 주차장이에요. 아직 문 두드리러 다닐 때 신는 신발 신고 있어요.
 
 123. ZOE: Dad, Dad, fifty-three! I watched on my phone at a gas station, and the cashier asked who I was cheering for. I said, "My dad, in New York," and he said, "Why are you in Michigan?"
     조이: 아빠! 아빠! 53이야! 주유소에서 폰으로 봤어. 계산원이 누굴 응원하냐길래 "뉴욕에 있는 우리 아빠요" 했더니 "그럼 왜 미시간에 있어요?" 하더라.
@@ -392,13 +392,13 @@
 126. DAN: Did he win his race?
     댄: 그 사람은 이겼어?
 
-127. ZOE: His primary's in August, because Michigan's slower. Dad, I'm proud of you, and that's not a catchphrase, it's just true.
+127. ZOE: His primary's in August, since Michigan's slower. Dad, I'm proud of you, and that's not a catchphrase, it's just true.
     조이: 그 사람 경선은 8월이야. 미시간은 느려. 아빠, 자랑스러워. 그건 말버릇이 아니라 그냥 사실이야.
 
-128. DAN: Thank you, Zoe, so go eat something, but not from the gas station.
+128. DAN: Thank you, Zoe. Now go eat something, but not from the gas station.
     댄: 고마워, 조이. 가서 뭐 좀 먹어. 주유소 말고.
 
-129. ZOE: It's too late, because I already ate a hot dog that was older than Sam.
+129. ZOE: It's too late for that. I already ate a hot dog that was older than Sam.
     조이: 늦었어. 벌써 샘보다 나이 많은 핫도그 먹었어.
 
 130. SAM: Hey!
@@ -407,10 +407,10 @@
 131. AISHA: Hank's on line two from Montana, and he's saying something about not wishing luck.
     아이샤: 행크 2번 라인이에요. 몬태나요. 행운을 안 빈다는 얘기를 하고 있어요.
 
-132. HANK: Reardon, I'm not wishing you luck, I'm just calling, because that was the deal.
-    행크: 레이든, 행운 비는 거 아니야. 그냥 전화하는 거야. 그게 약속이었잖아.
+132. HANK: Reardon, I'm not wishing you luck. I'm just calling, like we agreed.
+    행크: 레이든, 행운 비는 거 아니야. 그냥 전화하는 거야. 약속한 대로.
 
-133. DAN: That was the deal, so thank you for just calling.
+133. DAN: That was the deal. Thank you for just calling.
     댄: 그게 약속이었죠. 그냥 전화해 줘서 고마워요.
 
 134. HANK: Fifty-three percent made Jolene happy. She's not allowed to be happy for your side, so she made a pie for "the neighbor," and it's in the freezer for November.
@@ -419,16 +419,16 @@
 135. DAN: For November, either way?
     댄: 11월용이요? 어느 쪽이 되든?
 
-136. HANK: Either way, because if you win, it's a celebration, and if you lose, it's pie, and pie is pie. Good night, neighbor.
+136. HANK: It's for either way. If you win, it's a celebration, and if you lose, it's pie, and pie is pie. Good night, neighbor.
     행크: 어느 쪽이든. 이기면 축하고, 지면 파이지. 파이는 파이야. 잘 자, 이웃.
 
 137. ELENA: Danny, it's one in the morning, so sit with me on the step.
     엘레나: 대니, 새벽 한 시야. 계단에 나랑 앉자.
 
-138. DAN: Marty never leaves, so how did you get him out?
+138. DAN: Marty never leaves. How did you get him out?
     댄: 마티는 절대 안 가는데, 어떻게 보냈어?
 
-139. ELENA: Rose made him leave. She said, "Go home, Marty, because you'll panic again in the morning, so sleep first and then panic."
+139. ELENA: Rose made him leave. She said, "Go home, Marty. You'll panic again in the morning, so sleep first and then panic."
     엘레나: 로즈가 보냈어. "집에 가, 마티. 아침에 또 당황할 거잖아. 먼저 자고 그다음에 당황해."
 
 140. DAN: She has a rule for everything.
@@ -446,7 +446,7 @@
 144. DAN: Now I find out what Douglas Hartley is like. Gus says he's dangerous, because he knew the coffee rule without being told.
     댄: 이제 더글러스 하틀리가 어떤 사람인지 알아봐야지. 거스는 위험한 사람이래. 아무도 안 알려 줬는데 커피 규칙을 알았다고.
 
-145. ELENA: Then he's dangerous, because Gus is never wrong about coffee.
+145. ELENA: Then he's dangerous, since Gus is never wrong about coffee.
     엘레나: 그럼 위험한 거야. 거스는 커피에 관해선 절대 안 틀리니까.
 
 146. JUNE: Sorry, sorry, I know it's one in the morning, but this is the last thing. Hartley put out a statement at twelve fifty-eight on purpose, so it's the first thing people read.
@@ -461,7 +461,7 @@
 149. ELENA: "He won the city" is a knife too, just in a nicer coat.
     엘레나: "도시에서 이기셨네요." 그것도 칼이야. 더 좋은 옷을 입었을 뿐.
 
-150. DAN: Let me say it plain: six points, one wrinkled index card, and a pie in a Montana freezer. Now it's a man who knows the coffee rule, so come on, let's go home.
+150. DAN: Let me say it plain: six points, one wrinkled index card, and a pie in a Montana freezer. Now it's a man who knows the coffee rule. Come on, let's go home.
     댄: 쉽게 말할게. 6포인트, 구겨진 색인 카드 한 장, 몬태나 냉동실의 파이 하나. 이제는 커피 규칙을 아는 남자야. 가자, 집에 가자.
 
 ---
