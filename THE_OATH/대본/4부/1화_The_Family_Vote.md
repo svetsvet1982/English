@@ -311,8 +311,8 @@
 099. ELENA: I'll take the egg salad.
     엘레나: 전 달걀 샐러드 할게요.
 
-100. MARTY: Of course you will. Rose! Rose Reardon, it's been forty-seven years, and you look exactly the same.
-    마티: 당연하죠. 로즈! 로즈 레이든. 47년 만이네요. 하나도 안 변하셨어요.
+100. MARTY: Of course you will. Rose! Rose Reardon, it's been almost forty-eight years, and you look exactly the same.
+    마티: 당연하죠. 로즈! 로즈 레이든. 48년 가까이 됐네요. 하나도 안 변하셨어요.
 
 101. ROSE: You don't. You had hair back then. Sit down and behave yourself, Marty, since Mr. Stathis is still alive.
     로즈: 넌 변했어. 그땐 머리카락이 있었잖아. 앉아서 얌전히 굴어, 마티. 스타티스 씨 아직 살아 계시니까.
