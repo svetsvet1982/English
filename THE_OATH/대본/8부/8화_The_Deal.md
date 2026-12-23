@@ -7,14 +7,14 @@
 > - 배경: 의사당 S-230호 원내대표실(2033년 6월 17일 금 오후 5시) → 캐피톨 힐 행크의 로우하우스 부엌(같은 날 밤 11시) → 래커워너 철강 노조 지부 회관, 카일의 결혼 피로연(6월 25일 토 저녁 7시) → 상원 본회의장 표결(7월 12일 화 오후 5시 30분). 여름.
 > - 등장인물: Dan, Majority Leader Hal Prescott, Hank Pruitt, Aisha, Ben, June, Elena(전화), Leila Haddad(전화), Kyle Ziolkowski, Kayla Nowicki(카일의 신부, 외상 간호사, 새 단역), Stan Wojcik, Bobby Kaminski, Tanya Okafor, Senator Lucia Rivas, Wendell Hooks
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a leadership deal", "tie two bills together", "time agreement", "NDAA (the defense authorization bill)", "whip count", "Who does this actually help?", "the price of a vote", "a yes with conditions", "The yeas are 64, the nays are 36.", "Now it's heavy for the House."
+> - 이번 화의 핵심 표현: "I'm short.", "tie two bills together", "time agreement", "NDAA (the defense authorization bill)", "as written", "Who does this actually help?", "Now I own it.", "half for it", "The yeas are 64, the nays are 36.", "Now it's heavy for the House."
 > - 복선/연결: 7화 프레스콧 "이번엔 원하는 걸 말하겠다" · 1화 "원하는 걸 말하면 그가 거래 물건으로 만든다" · 7부 5화 래커워너 석 달마다 방문·카일의 6월 결혼·"반만 찬성" · 7부 6화 레일라 · 9화 서명식
 
 ---
 
 ## 대본
 
-001. PRESCOTT: Sit in the comfortable chair, because you've earned it. I'm told your legs are still filing complaints.
+001. PRESCOTT: Sit in the comfortable chair. You've earned it, and I'm told your legs are still filing complaints.
     프레스콧: 편한 의자에 앉으시오. 그럴 자격 있소. 다리가 아직 항의 중이라고 들었소.
 
 002. DAN: My legs are fine, Leader, although my left one is still thinking about it.
@@ -32,10 +32,10 @@
 006. DAN: I know what the NDAA is, Leader.
     댄: NDAA가 뭔지는 알아요, 원내대표님.
 
-007. PRESCOTT: Then you know it's never failed, sixty-two years in a row. This year I'm short, because I only have fifty-seven votes for cloture.
-    프레스콧: 그럼 한 번도 실패한 적 없다는 것도 알겠군. 62년 연속이오. 그런데 올해는 표가 모자라오. 토론 종결 찬성이 57표뿐이거든.
+007. PRESCOTT: Then you know it's never failed, sixty-two years in a row. This year I'm short. I only have fifty-seven votes for cloture.
+    프레스콧: 그럼 한 번도 실패한 적 없다는 것도 알겠군. 62년 연속이오. 그런데 올해는 표가 모자라오. 토론 종결 찬성이 57표뿐이오.
 
-008. DAN: Why are you short of votes this year, when it's never failed?
+008. DAN: If it's never failed, why are you short this year?
     댄: 한 번도 실패한 적 없는데, 올해는 왜 표가 모자라요?
 
 009. PRESCOTT: It's because of Section 2811, which lets the government use empty buildings on military bases as temporary detention centers run by contractors. Our side hates it, and their side wrote it.
@@ -68,20 +68,20 @@
 018. DAN: Their leader would agree to that for my bill?
     댄: 저쪽 원내대표가 내 법안에 그걸 동의한다고요?
 
-019. PRESCOTT: Their leader wants the defense bill more than he hates your bill, because 2811 is his section. So we tie the two together, and he gets his vote while you get yours.
+019. PRESCOTT: Their leader wants the defense bill more than he hates your bill, because 2811 is his section. So we tie the two together: he gets his vote, and you get yours.
     프레스콧: 저쪽 원내대표는 당신 법안을 싫어하는 것보다 국방 법안을 더 원하오. 2811조가 그 사람 조항이거든. 그래서 둘을 묶는 거요. 그 사람은 자기 표결을 얻고, 당신은 당신 표결을 얻고.
 
-020. DAN: And what about the votes for 214, since you need sixty for cloture?
+020. DAN: And what about the votes for 214? You need sixty for cloture.
     댄: 그럼 214 표는요? 토론 종결엔 60표가 필요하잖아요.
 
 021. PRESCOTT: I've counted: our forty-seven plus the four who called me makes fifty-one. Add Pruitt, Haldane, two from Texas on their side quietly, and five more who owe me, and that's sixty-one.
     프레스콧: 세어 봤소. 우리 47표에 전화한 넷 더하면 51표. 거기에 프루잇, 핼데인, 조용히 넘어올 저쪽 텍사스 둘, 나한테 빚진 다섯을 더하면 61표요.
 
-022. DAN: You counted before you called me in, so you already knew.
+022. DAN: You counted before you called me in. You already knew.
     댄: 저를 부르기 전에 벌써 세 보셨군요. 이미 알고 계셨던 거네요.
 
-023. PRESCOTT: I always count first, because that's the job: you lift and I count. So that's what I want, your yes on the defense bill, for cloture and final passage, in public.
-    프레스콧: 난 늘 먼저 세오. 그게 일이니까. 당신은 들고 난 세지. 그래서 내가 원하는 건 이거요. 국방 법안에 대한 당신의 찬성. 토론 종결과 최종 통과 둘 다. 공개적으로.
+023. PRESCOTT: I always count first. That's the job: you lift, and I count. So here's what I want: your yes on the defense bill, for cloture and final passage, in public.
+    프레스콧: 난 늘 먼저 세오. 그게 일이오. 당신은 들고 난 세지. 그래서 내가 원하는 건 이거요. 국방 법안에 대한 당신의 찬성. 토론 종결과 최종 통과 둘 다. 공개적으로.
 
 024. DAN: You want me to vote for detention so that I can pass a law about detention.
     댄: 구금에 관한 법을 통과시키려고 구금에 찬성하라는 거네요.
@@ -107,19 +107,19 @@
 031. DAN: Prescott finally told me what he wants.
     댄: 프레스콧이 드디어 원하는 걸 말해 줬어요.
 
-032. HANK: I know, because the whole Senate knows. My leader called me at eight, and he was happy, which is how I knew it was bad for you.
+032. HANK: I know. The whole Senate knows. My leader called me at eight, and he was happy, which is how I knew it was bad for you.
     행크: 알아. 상원 전체가 다 알아. 우리 원내대표가 여덟 시에 전화했는데 기분이 좋더라. 그래서 너한테 안 좋은 일인 줄 알았지.
 
 033. DAN: You're voting for the defense bill, I assume, like always.
     댄: 당신은 국방 법안에 찬성하겠죠. 늘 그랬듯이요.
 
-034. HANK: I always vote for the defense bill, because I'm on Armed Services, so I'm voting yes, 2811 and all.
+034. HANK: I always vote for the defense bill, since I'm on Armed Services. I'm voting yes, 2811 and all.
     행크: 난 국방 법안엔 늘 찬성해. 군사위원회니까. 찬성할 거야. 2811조까지 다.
 
 035. DAN: Do you actually like 2811?
     댄: 2811조가 진짜 마음에 들어요?
 
-036. HANK: No, because I think the government shouldn't hire companies to lock people up, not on bases and not anywhere. I'm a libertarian, Reardon, and I don't trust anybody with a key.
+036. HANK: No. I think the government shouldn't hire companies to lock people up, not on bases and not anywhere. I'm a libertarian, Reardon, and I don't trust anybody with a key.
     행크: 아니. 정부가 회사를 고용해서 사람을 가두면 안 된다고 생각해. 기지에서도, 어디서도. 난 자유지상주의자야, 레이든. 열쇠 쥔 사람은 아무도 안 믿어.
 
 037. DAN: Then why are you voting yes, if you hate it that much?
@@ -131,7 +131,7 @@
 039. DAN: And what happened after that one clean day?
     댄: 그 깨끗한 하루 다음엔 어떻게 됐는데요?
 
-040. HANK: Then a sergeant's wife in Great Falls called me, because their housing had mold, and the fix was in the bill I voted against. Clean lasts one day, but mold lasts longer.
+040. HANK: Then a sergeant's wife in Great Falls called me. Their housing had mold, and the money to fix it was in the bill I voted against. Clean lasts one day, but mold lasts longer.
     행크: 그다음에 그레이트폴스의 한 부사관 아내가 전화했어. 숙소에 곰팡이가 폈는데, 그걸 고칠 돈이 내가 반대한 법안에 있었던 거야. 깨끗한 건 하루 가. 곰팡이는 더 오래 가고.
 
 041. DAN: Clean lasts one day, and mold lasts longer.
@@ -143,7 +143,7 @@
 043. AISHA: Dan, your phone's ringing, and it's Leila from Rochester, even though I didn't tell her.
     아이샤: 댄, 전화 와요. 로체스터의 레일라예요. 전 말 안 했어요.
 
-044. LEILA: Everybody told me, because Washington leaks like your Bronx boiler. Hello, Senator, and I'm going to ask you the question, because you know which one.
+044. LEILA: Everybody told me, since Washington leaks like your Bronx boiler. Hello, Senator. I'm going to ask you the question, and you know which one.
     레일라: 다들 말해 줬어요. 워싱턴은 의원님 브롱크스 보일러처럼 새거든요. 안녕하세요, 의원님. 그 질문 할게요. 어떤 건지 아시죠.
 
 045. DAN: Ask it.
@@ -161,8 +161,8 @@
 049. DAN: Both of those things are true, Leila, and that's the problem.
     댄: 둘 다 사실이에요, 레일라. 그게 문제예요.
 
-050. LEILA: I know, which is why I'm calling instead of writing a statement. In 2032 I'd have written a statement, but I'm older now, because I'm forty.
-    레일라: 알아요. 그래서 성명 대신 전화한 거예요. 2032년이었으면 성명을 썼겠죠. 이젠 나이 먹었어요. 마흔이거든요.
+050. LEILA: I know, which is why I'm calling instead of writing a statement. In 2032 I'd have written one, but I'm forty now, and older.
+    레일라: 알아요. 그래서 성명 대신 전화한 거예요. 2032년이었으면 성명을 썼겠죠. 근데 이젠 마흔이고, 나이 먹었어요.
 
 051. DAN: Then help me, and tell me honestly what you would do, not as a statement.
     댄: 그럼 도와줘요. 레일라라면 어떻게 할지 솔직하게 말해 줘요. 성명 말고요.
@@ -182,8 +182,8 @@
 056. DAN: So the nurse rule wouldn't apply on the bases.
     댄: 그럼 기지에선 간호사 규정이 적용 안 되겠네요.
 
-057. BEN: Not as written, sir, because of one word. They'd be outside the fence of the law.
-    벤: 지금 문구대로라면 안 돼요, 상원의원님. 단어 하나 때문에요. 법의 울타리 밖에 있게 되는 거죠.
+057. BEN: Not as written, sir. That one word keeps them outside the fence of the law.
+    벤: 지금 문구대로라면 안 돼요, 상원의원님. 그 단어 하나 때문에 법의 울타리 밖에 있게 되는 거죠.
 
 058. LEILA: That's the question, and I'm not telling you what to do. I'm asking who it helps.
     레일라: 그게 그 질문이에요. 어떻게 하라는 게 아니에요. 누구한테 도움이 되냐고 묻는 거예요.
@@ -203,11 +203,11 @@
 063. LEILA: That's better than May of 2032, and I'll be checking. Good night, Senator.
     레일라: 2032년 5월보단 낫네요. 지켜볼게요. 안녕히 주무세요, 의원님.
 
-064. ELENA: So you told Prescott what you want? Hank texted me, because he's worried about you. He says you ate half a bagel and stared at the other half.
-    엘레나: 프레스콧한테 원하는 거 말했어? 행크가 문자했어. 너 걱정된대. 베이글 반 먹고 나머지 반을 쳐다만 봤다며.
+064. ELENA: So you told Prescott what you want? Hank texted me that he's worried about you. He says you ate half a bagel and stared at the other half.
+    엘레나: 프레스콧한테 원하는 거 말했어? 행크가 너 걱정된다고 문자했어. 베이글 반 먹고 나머지 반을 쳐다만 봤다며.
 
-065. DAN: I haven't told him yet, because it's on Monday, and it's one word: "Any federal department."
-    댄: 아직 말 안 했어. 월요일이야. 단어 하나야. "모든 연방 부처."
+065. DAN: Not yet. That's on Monday, and it's one word: "Any federal department."
+    댄: 아직. 월요일에 말할 거야. 단어 하나야. "모든 연방 부처."
 
 066. ELENA: In a hospital, one word is a dose, and the wrong dose means the wrong patient. You check it twice, and then you check it again.
     엘레나: 병원에선 단어 하나가 투약량이야. 용량이 틀리면 환자가 틀려지지. 두 번 확인하고, 그다음에 또 확인해.
@@ -215,7 +215,7 @@
 067. DAN: Ben has checked it four times already.
     댄: 벤이 벌써 네 번 확인했어.
 
-068. ELENA: Then go to Buffalo for the wedding, because you promised Kyle in October.
+068. ELENA: Then go to Buffalo for the wedding. You promised Kyle in October.
     엘레나: 그럼 버펄로 결혼식 가. 10월에 카일한테 약속했잖아.
 
 069. PRESCOTT: It's nine a.m. and you're on time, which is suspicious. So is it yes or no?
@@ -230,7 +230,7 @@
 072. DAN: I did.
     댄: 요구했어요.
 
-073. PRESCOTT: Good, because now I own it. That's the first thing you've ever asked me for, and I'll remember it, which isn't a threat either. It's a calendar.
+073. PRESCOTT: Good. Now I own it. That's the first thing you've ever asked me for, and I'll remember it, which isn't a threat either. It's a calendar.
     프레스콧: 좋소. 이제 그건 내 것이오. 당신이 나한테 처음으로 요구한 거니 기억해 두겠소. 이것도 협박 아니오. 일정표지.
 
 074. DAN: Will their leader take it?
@@ -239,8 +239,8 @@
 075. PRESCOTT: He'll complain, and then he'll take it, because your word is cheap, but your yes is expensive.
     프레스콧: 투덜대다가 받아들일 거요. 당신 단어는 싸고, 당신 찬성은 비싸니까.
 
-076. STAN: Senator, you came in June, just like you promised! It's been exactly three months, because I checked the minutes, and Marge checked the minutes too.
-    스탠: 상원의원님, 6월에 오셨네요! 약속하신 대로요! 딱 석 달 됐어요. 회의록 확인했어요. 마지도 회의록 확인했고요.
+076. STAN: Senator, you came in June, just like you promised! It's been exactly three months. I checked the minutes, and Marge checked them too.
+    스탠: 상원의원님, 6월에 오셨네요! 약속하신 대로요! 딱 석 달 됐어요. 회의록 확인했어요. 마지도 확인했고요.
 
 077. DAN: It's every three months, Stan, and that's in the minutes too.
     댄: 석 달에 한 번이에요, 스탠. 그것도 회의록에 있잖아요.
@@ -252,7 +252,7 @@
     카일: 상원의원님, 오셨네요! 케일라한테 오실 거라고 했더니, 안 오신다는 데 5달러 걸었어요.
 
 080. KAYLA: I lost the bet happily. Hi, I'm Kayla Nowicki, or Ziolkowski now, and I'm a trauma nurse on the night shift at the hospital on Grider Street, where Tanya trained me.
-    케일라: 기분 좋게 내기에 졌어요. 안녕하세요, 케일라 노비츠키예요. 이젠 지올코프스키고요. 그라이더 스트리트 병원 야간 외상 간호사인데, 거기서 타냐가 가르쳐 줬어요.
+    케일라: 기분 좋게 내기에 졌어요. 안녕하세요, 케일라 노위키예요. 이젠 지올코스키고요. 그라이더 스트리트 병원 야간 외상 간호사인데, 거기서 타냐가 가르쳐 줬어요.
 
 081. TANYA: She's the best I've trained in eleven years, but don't tell her, or she'll want a raise.
     타냐: 11년 동안 가르친 애들 중에 최고예요. 본인한텐 말하지 마세요. 월급 올려 달라고 할 거예요.
@@ -260,7 +260,7 @@
 082. DAN: Congratulations to both of you. Kyle, you stayed in Buffalo after all.
     댄: 두 분 다 축하해요. 카일, 결국 버펄로에 남았네요.
 
-083. KYLE: I stayed, because Kayla's here and my grandfather's here, and my job came back in March. Not all forty guys came back, only twenty-six, but twenty-six is a lot more than zero.
+083. KYLE: I stayed. Kayla's here, my grandfather's here, and my job came back in March. Not all forty guys came back, only twenty-six, but twenty-six is a lot more than zero.
     카일: 남았어요. 케일라도 여기 있고 할아버지도 여기 계시고, 3월에 일자리도 돌아왔어요. 마흔 명이 다 돌아온 건 아니고 스물여섯 명이지만, 스물여섯은 0보다 훨씬 많잖아요.
 
 084. DAN: Why did those jobs finally come back to the mill?
@@ -269,7 +269,7 @@
 085. KYLE: It was the dumping case. You said eighteen months and it took sixteen, because somebody from your office called Commerce every month.
     카일: 덤핑 소송 덕분이에요. 18개월이라고 하셨는데 16개월 걸렸어요. 의원님 사무실에서 누가 매달 상무부에 전화했대요.
 
-086. DAN: That was Ben every month, because he has a spreadsheet.
+086. DAN: That was Ben, every single month. He has a spreadsheet.
     댄: 그건 벤이에요. 매달 했어요. 스프레드시트가 있거든요.
 
 087. BOBBY: So it was Ben, fine. Tell Ben the wings are on me forever, with blue cheese, but if he asks for ranch, I'll take it back.
@@ -281,13 +281,13 @@
 089. DAN: How do you know about the defense bill all the way up here?
     댄: 여기 계신 분이 국방 법안을 어떻게 아세요?
 
-090. STAN: It's steel, because the navy buys ships, and ships are steel, so half of that bill is steel. Every steelworker in America reads the defense bill, because it's the only bill we read.
+090. STAN: It's steel. The navy buys ships, and ships are steel, so half of that bill is steel. Every steelworker in America reads the defense bill. It's the only bill we read.
     스탠: 철강이에요. 해군이 배를 사고, 배는 철강이니까 그 법안 반은 철강이죠. 미국 철강 노동자는 다 국방 법안을 읽어요. 우리가 읽는 유일한 법안이에요.
 
 091. DAN: I'm voting yes, even though there's a section I hate about detention on military bases. I got one word changed so my nurse rule covers it, and that's the deal.
     댄: 찬성할 거예요. 군 기지 구금에 관한, 제가 싫어하는 조항이 있긴 해요. 단어 하나를 바꿔서 제 간호사 규정이 거기까지 적용되게 했어요. 그게 거래예요.
 
-092. BOBBY: You said the first part, so now say the part you don't want to.
+092. BOBBY: You said the first part. Now say the part you don't want to say.
     바비: 첫 부분은 말했으니, 이제 말하기 싫은 부분도 말해요.
 
 093. DAN: The part I don't want to say is that I'm voting for more beds behind fences to get nurses inside them. I don't like it, but I'm doing it anyway.
@@ -311,29 +311,29 @@
 099. KAYLA: Every facility, and not every hundred people? So a place with eight hundred people gets one nurse at three in the morning?
     케일라: 시설마다요? 백 명당이 아니라요? 그럼 8백 명 있는 데도 새벽 세 시에 간호사 한 명이라는 거예요?
 
-100. TANYA: She's right, because one nurse for eight hundred people is just a sign on a door.
-    타냐: 맞는 말이에요. 8백 명에 간호사 한 명이면 그냥 문에 붙은 표지판이에요.
+100. TANYA: She's right. One nurse for eight hundred people is just a sign on a door.
+    타냐: 맞는 말이에요. 8백 명에 간호사 한 명이면 그냥 문에 붙은 간판이에요.
 
 101. DAN: Ben, is there a ratio anywhere in the bill?
     댄: 벤, 법안 어디에 비율이 있어요?
 
-102. BEN: There's a study, sir, because the bill asks for a study of ratios in two years and then a rule. Ratios were too expensive to get sixty votes back in 2031.
-    벤: 연구가 있어요, 상원의원님. 2년 안에 비율 연구를 하고 그다음에 규정을 만들라고 돼 있어요. 2031년엔 비율을 넣으면 60표를 못 얻을 만큼 비쌌거든요.
+102. BEN: There's only a study, sir. The bill asks for a study of ratios within two years, and then a rule. Back in 2031, ratios cost too much to get sixty votes.
+    벤: 연구뿐이에요, 상원의원님. 2년 안에 비율 연구를 하고 그다음에 규정을 만들라고 돼 있어요. 2031년엔 비율을 넣으면 60표를 못 얻을 만큼 비쌌거든요.
 
 103. KAYLA: A study, okay, but in the ER we say a study is what you order when you don't want to decide.
     케일라: 연구라. 알겠어요. 근데 응급실에선 연구는 결정하기 싫을 때 주문하는 거라고 해요.
 
-104. DAN: You're right, because it's a first step, and it's not enough. I'll say that out loud on the floor, with your name, if you let me.
+104. DAN: You're right. It's a first step, and it's not enough. I'll say that out loud on the floor, with your name, if you'll let me.
     댄: 맞아요. 첫걸음일 뿐이고 충분하지 않아요. 허락해 주면 본회의에서 소리 내서 그렇게 말할게요. 이름도 같이요.
 
-105. KAYLA: Say "a trauma nurse in Buffalo," not my name, because my name is for my patients. Tanya taught me that too.
+105. KAYLA: Say "a trauma nurse in Buffalo," not my name. My name belongs to my patients, and Tanya taught me that too.
     케일라: "버펄로의 한 외상 간호사"라고 해 주세요. 이름 말고요. 제 이름은 환자들 거예요. 그것도 타냐가 가르쳐 줬어요.
 
-106. STAN: Enough politics, because it's a wedding! Senator, go to table four, because Bobby's wife wants a dance.
-    스탠: 정치 얘기 그만! 결혼식이잖아요! 상원의원님, 4번 테이블로 가세요. 바비 아내가 춤추재요.
+106. STAN: Enough politics, it's a wedding! Senator, go to table four, where Bobby's wife is waiting for a dance.
+    스탠: 정치 얘기 그만, 결혼식이잖아요! 상원의원님, 4번 테이블로 가세요. 바비 아내가 춤추려고 기다려요.
 
-107. STAN: Everybody, quiet, because the godfather speaks! I've been Kyle's godfather for twenty-seven years and a steelworker for thirty-five, but tonight I'm only one of those.
-    스탠: 여러분, 조용! 대부가 말씀하신다! 카일 대부로 27년, 철강 노동자로 35년 살았어요. 오늘 밤엔 그중 하나만 할게요.
+107. STAN: Everybody, quiet, please! The godfather is going to speak. I've been Kyle's godfather for twenty-seven years and a steelworker for thirty-five, but tonight I'm only one of those.
+    스탠: 여러분, 조용히 좀! 대부가 한마디 하겠습니다. 카일 대부로 27년, 철강 노동자로 35년 살았어요. 오늘 밤엔 그중 하나만 할게요.
 
 108. AUDIENCE: Go, Stan! Let's hear it for the godfather!
     청중: 가라, 스탠! 대부님께 박수!
@@ -354,12 +354,12 @@
     댄: 그게 무슨 뜻이에요?
 
 114. BOBBY: It's Polish for "To your health." In Lackawanna everybody's Polish at weddings, even the Irish, and even you.
-    바비: 폴란드어로 "건강을 위하여"예요. 래커워나에선 결혼식 때 다들 폴란드 사람이 돼요. 아일랜드 사람도, 의원님도요.
+    바비: 폴란드어로 "건강을 위하여"예요. 래커워너에선 결혼식 때 다들 폴란드 사람이 돼요. 아일랜드 사람도, 의원님도요.
 
 115. DAN: Na zdrowie. Bobby, your wife is coming, and she's walking straight at me.
     댄: 나 즈드로비에. 바비, 부인 오시네요. 저한테 똑바로 걸어오세요.
 
-116. BOBBY: Then dance, but don't step on her feet, because they've suffered eleven years at Wegmans.
+116. BOBBY: Then dance, but don't step on her feet. They've suffered eleven years at Wegmans.
     바비: 그럼 추세요. 발은 밟지 마시고요. 웨그먼스에서 11년 고생한 발이에요.
 
 117. AISHA: Okay, facts first: it's July twelfth, and the defense bill passed last week sixty-one to thirty-nine. You voted yes, and four followed you, exactly like Prescott said.
@@ -374,7 +374,7 @@
 120. DAN: How's the count looking for us today, Ben?
     댄: 벤, 오늘 우리 표 계산은 어때요?
 
-121. BEN: It's sixty-one, sir, the same as Prescott's, because he's never wrong, which is unsettling.
+121. BEN: It's sixty-one, sir, the same as Prescott's. He's never wrong, which is unsettling.
     벤: 61표예요, 상원의원님. 프레스콧이랑 똑같아요. 그 사람은 절대 안 틀려요. 좀 섬뜩해요.
 
 122. WENDELL: Senator, the cloture vote is open for fifteen minutes, and your side's cloakroom has cake. Nobody knows who brought it, which happens on good days.
@@ -386,8 +386,8 @@
 124. AUDIENCE: Ha! We've heard, Senator, we've definitely heard!
     청중: 하! 들었죠, 의원님. 아주 확실히 들었어요!
 
-125. DAN: This bill isn't enough. Two weeks ago a trauma nurse in Buffalo told me that one nurse for eight hundred people is a sign on a door, and she's right, so the ratio has to come later.
-    댄: 이 법안으론 충분하지 않습니다. 2주 전 버펄로의 한 외상 간호사가 8백 명에 간호사 한 명이면 문에 붙은 표지판이라고 했습니다. 그녀 말이 맞습니다. 비율은 나중에라도 반드시 와야 합니다.
+125. DAN: This bill isn't enough. Two weeks ago a trauma nurse in Buffalo told me that one nurse for eight hundred people is a sign on a door. She's right, and the ratio has to come, even if it comes later.
+    댄: 이 법안으론 충분하지 않습니다. 2주 전 버펄로의 한 외상 간호사가 8백 명에 간호사 한 명이면 문에 붙은 간판이라고 했습니다. 그녀 말이 맞습니다. 비율은 나중에라도 반드시 와야 합니다.
 
 126. DAN: But tonight, for the first time, the law says somebody has to be there at night in every building where the government pays someone to hold a person, in any federal department, every night.
     댄: 하지만 오늘 밤 처음으로, 정부가 돈을 주고 사람을 붙잡아 두게 하는 모든 건물에 밤마다 누군가 있어야 한다고 법이 말합니다. 모든 연방 부처에서, 매일 밤요.
@@ -407,7 +407,7 @@
 131. RIVAS: On this vote, the yeas are sixty-two and the nays are thirty-eight. Three-fifths of the Senate having voted in the affirmative, the motion is agreed to.
     리바스: 이번 표결 결과 찬성 62, 반대 38입니다. 상원의 5분의 3이 찬성했으므로 동의안은 가결됐습니다.
 
-132. BEN: It's sixty-two, not sixty-one, so somebody switched, and Prescott was wrong by one. Sir, I need to sit down, and I'm allowed to sit.
+132. BEN: It's sixty-two, not sixty-one. Somebody switched, and Prescott was wrong by one. Sir, I need to sit down, and I'm allowed to sit.
     벤: 61이 아니라 62예요. 누가 돌아선 거예요. 프레스콧이 한 표 틀렸어요. 상원의원님, 저 좀 앉아야겠어요. 전 앉아도 되잖아요.
 
 133. JUNE: Who switched sides, and who was the extra one?
@@ -425,28 +425,28 @@
 137. RIVAS: On passage of the bill, the yeas are sixty-four and the nays are thirty-six, and the bill, as amended, is passed.
     리바스: 법안 통과에 대해 찬성 64, 반대 36입니다. 법안은 수정된 대로 통과됐습니다.
 
-138. AUDIENCE: Sixty-four! It passed, it really passed, so somebody call Buffalo!
-    청중: 64표! 통과됐어, 진짜 통과됐어. 누가 버펄로에 전화해!
+138. AUDIENCE: Sixty-four! It passed, it really passed! Somebody call Buffalo!
+    청중: 64표! 통과됐어, 진짜 통과됐어! 누가 버펄로에 전화해!
 
-139. PRESCOTT: It's sixty-four when I said sixty-one, and I'll be thinking about the three for weeks. Congratulations, Senator, because now it's heavy for the House.
+139. PRESCOTT: It's sixty-four when I said sixty-one, and I'll be thinking about those three for weeks. Congratulations, Senator. Now it's heavy for the House.
     프레스콧: 64표라니. 난 61이라고 했는데. 그 세 표를 몇 주는 생각하겠군. 축하하오, 의원. 이제 하원 쪽이 무겁소.
 
 140. DAN: The House passed it once, Leader, in 2031, with two forty-six.
     댄: 하원은 한 번 통과시켰어요, 원내대표님. 2031년에 246표로요.
 
-141. PRESCOTT: That was a different Congress, a different bill, and a different word. Vance will pass it, because she told me so, in September, she thinks, and then it goes to the President.
-    프레스콧: 그땐 다른 의회, 다른 법안, 다른 단어였소. 밴스가 통과시킬 거요. 나한테 그렇게 말했지. 9월쯤일 거라고. 그다음엔 대통령한테 가고.
+141. PRESCOTT: That was a different Congress, a different bill, and a different word. Vance will pass it. She told me so, and she thinks it'll be September. Then it goes to the President.
+    프레스콧: 그땐 다른 의회, 다른 법안, 다른 단어였소. 밴스가 통과시킬 거요. 나한테 그렇게 말했지. 9월쯤일 거라더군. 그다음엔 대통령한테 가고.
 
 142. DAN: And will the President sign it?
     댄: 대통령은 서명할까요?
 
-143. PRESCOTT: Harlan likes signing ceremonies, because he collects pens. He'll want the Ortiz woman there, and he'll want you there, so bring a tie, but not the baseball one.
-    프레스콧: 할런은 서명식을 좋아하오. 펜을 모으거든. 오르티스 부인도 부르고 싶어 할 거고, 당신도 부르고 싶어 할 거요. 넥타이 매고 오시오. 야구 넥타이 말고.
+143. PRESCOTT: Harlan likes signing ceremonies because he collects pens. He'll want the Ortiz woman there, and he'll want you there. Bring a tie, but not the baseball one.
+    프레스콧: 하를런은 서명식을 좋아하오. 펜을 모으거든. 오르티스 부인도 부르고 싶어 할 거고, 당신도 부르고 싶어 할 거요. 넥타이 매고 오시오. 야구 넥타이 말고.
 
 144. DAN: Leader, thank you for this.
     댄: 원내대표님, 감사합니다.
 
-145. PRESCOTT: Don't thank me, because I didn't lift anything, you did. I just counted wrong by three, so don't tell anyone that either.
+145. PRESCOTT: Don't thank me. I didn't lift anything; you did. I just counted wrong by three, and don't tell anyone that either.
     프레스콧: 고마워하지 마시오. 난 아무것도 안 들었소. 당신이 들었지. 난 세 표 틀리게 셌을 뿐이오. 그것도 아무한테 말하지 마시오.
 
 146. HANK: Reardon, let's take the subway, two stops, both last stops, and you can sit this time.
@@ -455,10 +455,10 @@
 147. DAN: Hank, you voted aye first, on the other side.
     댄: 행크, 반대편에서 제일 먼저 찬성했잖아요.
 
-148. HANK: I don't trust anybody with a key, so now somebody watches the people with keys at night. That's a libertarian bill, Reardon.
+148. HANK: I don't trust anybody with a key, and now somebody watches the people with keys at night. That's a libertarian bill, Reardon.
     행크: 난 열쇠 쥔 놈은 아무도 안 믿어. 이제 밤에 누군가 열쇠 쥔 놈들을 지켜보잖아. 그게 자유지상주의 법안이야, 레이든.
 
-149. AISHA: Carmen is calling your phone, and she never calls, because she sends envelopes.
+149. AISHA: Carmen is calling your phone, and she never calls. She sends envelopes.
     아이샤: 카르멘이 의원님 전화로 걸어요. 절대 전화 안 하시는 분인데. 늘 봉투를 보내시거든요.
 
 150. DAN: Let me say it plain. I voted for a section I hate, and I got the one word I needed. Sixty-four senators said somebody has to be there at night, and now Carmen Ortiz is calling, so I'm going to answer.
