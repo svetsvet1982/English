@@ -20,13 +20,13 @@
 002. MARISOL: It's May, Dan, and it's seventy-four degrees outside, so people are wearing shorts.
     마리솔: 5월이에요, 댄. 밖이 23도예요. 사람들 반바지 입고 다녀요.
 
-003. DAN: I know, but I just like asking, because it's a tradition now, like Gus.
+003. DAN: I know, but I just like asking. It's a tradition now, like Gus.
     댄: 알아요. 그냥 묻는 게 좋아서요. 이젠 전통이에요, 거스처럼.
 
-004. MARISOL: Fine, the heat is still a concept, and now so is the air conditioning. Sit down, because I need to show everybody something, and nobody's going to like it.
+004. MARISOL: Fine, the heat is still a concept, and now so is the air conditioning. Sit down. I need to show everybody something, and nobody's going to like it.
     마리솔: 그래요, 난방은 여전히 개념이고, 이젠 에어컨도 개념이에요. 앉아요. 다들한테 보여 줄 게 있는데, 아무도 안 좋아할 거예요.
 
-005. RUTH: Marisol has her budget face on, so everybody sit, and Frank, you too.
+005. RUTH: Marisol has her budget face on. Everybody sit, and Frank, you too.
     루스: 마리솔이 예산 얼굴 하고 있네. 다들 앉아. 프랭크, 너도.
 
 006. MARISOL: Okay, this is our bank account, this is payroll, this is rent, and this is the date we run out of money.
@@ -60,7 +60,7 @@
     준: 부족분이 차이라는 거죠? 가진 거랑 필요한 거 사이?
 
 016. AISHA: Exactly, and payroll means salaries, ours, yours, Frank's, and everybody's.
-    아이샤: 맞아요. 그리고 급여는 월급이에요. 우리 거, 당신 거, 프랭크 거, 모두 거.
+    아이샤: 맞아요. 그리고 급여는 월급이에요. 우리 거, 준 씨 거, 프랭크 거, 모두 거.
 
 017. FRANK: I have a pension, so pay the kids first, and I mean it.
     프랭크: 난 연금 있어. 애들부터 줘. 진심이야.
@@ -68,7 +68,7 @@
 018. RUTH: Nobody's not getting paid in this office. That's not one of my five rules, but it's a sixth one I just made.
     루스: 이 사무실에서 월급 못 받는 사람은 없어. 내 다섯 규칙엔 없지만 방금 여섯 번째로 만들었어.
 
-019. MARISOL: There's one more thing, because we have an offer that came in yesterday, and it's big.
+019. MARISOL: There's one more thing. An offer came in yesterday, and it's big.
     마리솔: 하나 더 있어요. 어제 제안이 하나 들어왔는데, 커요.
 
 020. DAN: How big are we talking about here, Marisol?
@@ -83,8 +83,8 @@
 023. FRANK: Why does a man with thirty billion dollars wear the same hoodie?
     프랭크: 3백억 달러 있는 사람이 왜 같은 후드티를 입어?
 
-024. JUNE: So people think he's humble, because it's a brand, and I used to do that for clients.
-    준: 사람들이 겸손하다고 생각하게요. 그게 브랜드예요. 저도 예전에 고객들한테 그거 해 줬어요.
+024. JUNE: So people think he's humble. It's a brand, and I used to build brands like that for clients.
+    준: 사람들이 겸손하다고 생각하게요. 그게 브랜드예요. 저도 예전에 고객들한테 그런 브랜드 만들어 줬어요.
 
 025. RUTH: He saw June's video of Gladys, and his foundation wants to meet today at three o'clock in Hudson Yards. Dan, you're coming with me.
     루스: 준이 만든 글래디스 영상을 봤대. 재단이 오늘 3시에 허드슨 야즈에서 만나재. 댄, 너도 같이 가.
@@ -114,12 +114,12 @@
     댄: 많은 사람이 무너졌죠. 그게 목적이었어요.
 
 034. PRYCE: And you, Dan, I read about you, Park Avenue to the Bronx. That's a great story, and it's a story people want to be part of.
-    프라이스: 그리고 댄, 당신 기사 읽었어요. 파크 애비뉴에서 브롱크스로. 멋진 이야기예요. 사람들이 함께하고 싶어 하는 이야기죠.
+    프라이스: 그리고 댄, 댄 기사 읽었어요. 파크 애비뉴에서 브롱크스로. 멋진 이야기예요. 사람들이 함께하고 싶어 하는 이야기죠.
 
 035. DAN: It's mostly a story about a broken elevator and a cold radiator.
     댄: 대부분은 고장 난 엘리베이터랑 차가운 라디에이터 이야기예요.
 
-036. PRYCE: Ha, see, that's good, because that's authentic. Sloane, give them the term sheet.
+036. PRYCE: Ha, see, that's good. That's authentic. Sloane, give them the term sheet.
     프라이스: 하, 봐요, 좋잖아요. 진짜 같아요. 슬론, 조건 합의서 드려.
 
 037. WHITLEY: It's two million over twenty-four months, paid quarterly, and in exchange we ask for three things. First, naming rights: "The Pryce Center for Justice, at the Abernathy."
@@ -128,22 +128,22 @@
 038. RUTH: Naming rights, meaning his name goes on my door.
     루스: 명칭권이라. 그러니까 이 사람 이름이 내 문에 붙는다는 거네.
 
-039. PRYCE: It goes above yours, technically, but in the same font, because I'm not a monster.
-    프라이스: 엄밀히 말하면 당신 이름 위에요. 근데 글꼴은 같아요. 저 괴물 아니에요.
+039. PRYCE: It goes above yours, technically, but in the same font. I'm not a monster.
+    프라이스: 엄밀히 말하면 루스 이름 위에요. 근데 글꼴은 같아요. 저 괴물 아니에요.
 
-040. WHITLEY: Second, one seat on your board for a foundation representative, probably me. Third, quarterly impact metrics, like cases opened, cases won, and families helped, because we like data.
+040. WHITLEY: Second, one seat on your board for a foundation representative, probably me. Third, quarterly impact metrics, like cases opened, cases won, and families helped. We like data.
     휘틀리: 둘째, 재단 대표에게 이사회 한 자리. 아마 제가 될 거예요. 셋째, 분기별 성과 지표. 접수 사건, 승소 사건, 도운 가족 수. 저희는 데이터를 좋아하거든요.
 
-041. RUTH: Cases won? We don't count wins, we count people.
-    루스: 승소 사건? 우린 이긴 걸 안 세. 사람을 세지.
+041. RUTH: We don't count cases won, Ms. Whitley. We count people.
+    루스: 우린 이긴 사건을 안 세요, 휘틀리 씨. 사람을 세지.
 
-042. PRYCE: Then count people, because I'm flexible. Look, I'm not trying to run your center, I just want to make sure the money has impact.
+042. PRYCE: Then count people, since I'm flexible. Look, I'm not trying to run your center. I just want to make sure the money has impact.
     프라이스: 그럼 사람을 세세요. 전 유연해요. 보세요, 센터를 운영하려는 게 아니에요. 돈이 효과가 있는지 확인하고 싶을 뿐이에요.
 
 043. DAN: Sloane, is there anything else? Any other documents that come with the term sheet?
     댄: 슬론, 다른 건 없어요? 조건 합의서랑 같이 오는 다른 서류요?
 
-044. WHITLEY: There's a short side letter, which is standard, because our lawyers always add one.
+044. WHITLEY: There's a short side letter, which is standard. Our lawyers always add one.
     휘틀리: 짧은 부속 서한이 있어요. 표준이에요. 저희 변호사들이 늘 하나씩 붙여요.
 
 045. DAN: Can I see the side letter before we go any further?
@@ -188,7 +188,7 @@
 058. PRYCE: You actually read city budget documents for fun?
     프라이스: 시 예산 문서를 재미로 읽어요?
 
-059. RUTH: I read everything boring, Mr. Pryce, because that's where people hide things.
+059. RUTH: I read everything boring, Mr. Pryce. That's where people hide things.
     루스: 지루한 건 다 읽어요, 프라이스 씨. 사람들이 거기 숨기거든요.
 
 060. DAN: So if we sue the NYPD, and the lawsuit is about body cameras that weren't turned on, that creates "reputational risk" for an affiliate. And we'd have to consult you first.
@@ -210,9 +210,9 @@
     프라이스: 좋아요, 좋아요. 어른답게 얘기하죠. 당신들은 돈이 필요하고 전 돈이 있어요. 브롱크스 가난한 사람들 도우라고 2백만 달러를 제안하는 거예요. 제 돈 받는 곳한테 고소당하기 싫은 게 그렇게 나빠요?
 
 066. DAN: We're not suing you. We're suing two officers and a city. Your product just happens to be in the middle.
-    댄: 당신을 고소하는 게 아니에요. 경찰관 둘이랑 시를 고소하는 거죠. 당신 제품이 마침 그 한가운데 있을 뿐이고요.
+    댄: 프라이스 씨를 고소하는 게 아니에요. 경찰관 둘이랑 시를 고소하는 거죠. 프라이스 씨 제품이 마침 그 한가운데 있을 뿐이고요.
 
-067. PRYCE: Then take the money and keep suing, because I'll never call.
+067. PRYCE: Then take the money and keep suing. I'll never call.
     프라이스: 그럼 돈 받고 계속 소송하세요. 전 절대 전화 안 할게요.
 
 068. RUTH: Then take out paragraph three.
@@ -222,13 +222,13 @@
     프라이스: 아쉽지만 제 변호사들이 허락 안 할 거예요.
 
 070. RUTH: Then your lawyers are the ones running your foundation, not you, and that's very sad, Mr. Pryce. You should talk to them.
-    루스: 그럼 재단을 운영하는 건 당신이 아니라 당신 변호사들이네. 참 슬프군요, 프라이스 씨. 그 사람들이랑 얘기해 봐.
+    루스: 그럼 재단을 운영하는 건 프라이스 씨가 아니라 변호사들이네요. 참 슬프군요, 프라이스 씨. 그분들이랑 얘기해 보세요.
 
-071. PRYCE: Ruth, can I be honest? Your center is going to close, because I've seen your numbers, and my people checked. You'll be out of money by July.
+071. PRYCE: Ruth, can I be honest? Your center is going to close. I've seen your numbers, and my people checked them. You'll be out of money by July.
     프라이스: 루스, 솔직히 말해도 될까요? 센터는 문 닫을 거예요. 숫자 봤어요. 우리 쪽에서 확인했어요. 7월이면 돈이 바닥나요.
 
 072. RUTH: It's June twenty-fifth, actually, so your people are slow.
-    루스: 사실 6월 25일이야. 당신네 사람들 느리네.
+    루스: 사실 6월 25일이에요. 그쪽 사람들 느리네요.
 
 073. PRYCE: And you'd rather close your doors than take my money, seriously?
     프라이스: 그런데 제 돈을 받느니 문을 닫겠다고요? 진심이에요?
@@ -239,10 +239,10 @@
 075. DAN: But we didn't drink any of the kombucha, Ruth.
     댄: 근데 우리 콤부차 한 모금도 안 마셨잖아요, 루스.
 
-076. RUTH: I know, but I'm being polite, because it's a habit. Come on, Dan.
-    루스: 알아. 예의 차리는 거야. 버릇이지. 가자, 댄.
+076. RUTH: I know, but I'm being polite out of habit. Come on, Dan.
+    루스: 알아. 버릇처럼 예의 차리는 거야. 가자, 댄.
 
-077. PRYCE: The offer stays open until Friday. Dan, you understand how the world works, because you were in it, so talk to her.
+077. PRYCE: The offer stays open until Friday. Dan, you know how the world works. You were in it. Talk to her.
     프라이스: 제안은 금요일까지 유효해요. 댄, 세상이 어떻게 돌아가는지 알잖아요. 그 안에 있었으니까. 설득해 봐요.
 
 078. DAN: I was in it, Mr. Pryce, and that's exactly why I left.
@@ -263,16 +263,16 @@
 083. ELENA: Then you were right. So why are you looking at our bank account?
     엘레나: 그럼 당신이 옳았네. 근데 왜 우리 은행 계좌를 보고 있어?
 
-084. DAN: Howard's check came in March. One point four million. After taxes, it's a little over a million. I could write a check tomorrow. Two hundred and ten thousand. The problem goes away.
-    댄: 하워드 수표가 3월에 들어왔잖아. 140만. 세금 떼고 백만 조금 넘어. 내일 수표 쓸 수 있어. 21만. 문제가 사라져.
+084. DAN: Howard's check came in March: one point four million. After taxes, it's a little over a million. I could write a check tomorrow for two hundred and ten thousand, and the problem goes away.
+    댄: 하워드 수표가 3월에 들어왔잖아. 140만. 세금 떼고 백만 조금 넘어. 내일 21만 달러짜리 수표를 쓸 수 있어. 그럼 문제가 사라져.
 
-085. ELENA: It's our check, not your check, from our account.
-    엘레나: 우리 돈이지. 당신 돈 아니고. 우리 계좌야.
+085. ELENA: It's our money, Dan, not your money. It's in our account.
+    엘레나: 우리 돈이야, 댄. 당신 돈 아니고. 우리 계좌에 있는 거야.
 
 086. DAN: Elena, I know it's our account. That's why I'm asking you.
     댄: 엘레나, 우리 계좌인 거 알아. 그래서 당신한테 묻는 거잖아.
 
-087. ELENA: You weren't asking, because you were looking at the app at eleven at night without me, so you were deciding.
+087. ELENA: You weren't asking. You were looking at the app at eleven at night without me, which means you were deciding.
     엘레나: 당신 안 물었어. 밤 열한 시에 나 없이 앱 보고 있었잖아. 혼자 결정하고 있던 거야.
 
 088. DAN: Okay, that's fair, so I'm asking you now.
@@ -281,7 +281,7 @@
 089. ELENA: Then here's my answer. It's not about the money. We can afford it. I worked eight extra night shifts so we could afford things. My question is why.
     엘레나: 그럼 내 대답은 이거야. 돈 문제가 아니야. 그 정도는 감당할 수 있어. 그러라고 야간 근무 여덟 번을 더 했으니까. 내 질문은 '왜'야.
 
-090. DAN: Because the center might close. Because Gladys and Darnell and Eli need it open.
+090. DAN: Because the center might close, and Gladys and Darnell and Eli need it open.
     댄: 센터가 문 닫을지도 모르니까. 글래디스랑 대널이랑 일라이한테 센터가 열려 있어야 하니까.
 
 091. ELENA: That's the reason you'd give a reporter. What's the real one?
@@ -308,8 +308,8 @@
 098. DAN: That's a very good cross-examination, Elena.
     댄: 아주 훌륭한 반대신문이네, 엘레나.
 
-099. ELENA: I learned from the best, so go to sleep, and you can ask her in the morning.
-    엘레나: 최고한테 배웠으니까. 자. 아침에 물어보면 돼.
+099. ELENA: I learned from the best. Now go to sleep, and you can ask her in the morning.
+    엘레나: 최고한테 배웠으니까. 이제 자. 아침에 물어보면 돼.
 
 100. RUTH: No.
     루스: 안 돼.
@@ -323,8 +323,8 @@
 103. DAN: Ruth, just listen: two hundred and ten thousand, as a gift, with no conditions, no name on the door, no side letter, nothing.
     댄: 루스, 들어 보세요. 21만 달러, 선물로요. 조건도 없고, 문에 이름도 없고, 부속 서한도 없어요. 아무것도요.
 
-104. RUTH: There's a condition, but you just can't see it, because it's in you. Sit down.
-    루스: 조건이 있어. 네 눈에 안 보일 뿐이지. 네 안에 있으니까. 앉아.
+104. RUTH: There's a condition you just can't see, because it's inside you. Sit down.
+    루스: 네 눈에 안 보이는 조건이 있어. 네 안에 있으니까. 앉아.
 
 105. DAN: What condition?
     댄: 무슨 조건이요?
@@ -350,7 +350,7 @@
 112. RUTH: Like the twenty-five-dollar checks. "Keep going." Eleven percent of our budget, and they're the only ones that never came with a side letter.
     루스: 25달러짜리 수표들처럼. "계속하세요." 우리 예산의 11퍼센트고, 부속 서한이 한 번도 붙어 오지 않은 건 그것뿐이야.
 
-113. JUNE: Sorry, sorry, I was listening at the door, because it's a very thin door. Can I pitch something?
+113. JUNE: Sorry, sorry, I was listening at the door. It's a very thin door. Can I pitch something?
     준: 죄송해요, 죄송해요. 문에서 엿들었어요. 문이 아주 얇아서요. 아이디어 하나 말해도 돼요?
 
 114. RUTH: Everybody listens at that door, so come in and pitch.
@@ -377,11 +377,11 @@
 121. JUNE: I did that math last night at my mom's kitchen table, and she checked it twice.
     준: 어젯밤 엄마 식탁에서 했어요. 엄마가 두 번 검산했어요.
 
-122. DAN: And what about my checkbook?
-    댄: 그럼 제 수표책은요?
+122. DAN: So what am I supposed to do with my checkbook, then?
+    댄: 그럼 제 수표책은 어떡하라고요?
 
-123. RUTH: Give twenty-five dollars, Dan, like everybody else. Then go tell Elena she was right, because she was, wasn't she?
-    루스: 25달러 내, 댄. 다른 사람들처럼. 그리고 엘레나한테 가서 당신이 옳았다고 해. 옳았지, 그렇지?
+123. RUTH: Give twenty-five dollars, Dan, like everybody else. Then go tell Elena she was right. She was, wasn't she?
+    루스: 25달러 내, 댄. 다른 사람들처럼. 그리고 엘레나한테 가서 엘레나가 옳았다고 해. 옳았지, 그렇지?
 
 124. DAN: How do you know she said anything?
     댄: 엘레나가 뭐라고 한 걸 어떻게 아세요?
@@ -389,11 +389,11 @@
 125. RUTH: Because you walked in at eight thirty, not eight. A man who decided alone comes in early. A man who argued with his wife comes in late.
     루스: 여덟 시가 아니라 여덟 시 반에 들어왔으니까. 혼자 결정한 남자는 일찍 오고, 아내랑 말다툼한 남자는 늦게 와.
 
-126. JUNE: It's been seventy-two hours, so are you ready? I'm going to read the numbers.
+126. JUNE: It's been seventy-two hours. Are you ready? I'm going to read the numbers.
     준: 72시간 지났어요. 준비됐어요? 숫자 읽을게요.
 
-127. MARISOL: Read them slowly, because my heart is old.
-    마리솔: 천천히 읽어요. 내 심장이 늙었어요.
+127. MARISOL: Read them slowly, please. My old heart can't take surprises.
+    마리솔: 천천히 읽어요. 늙은 심장이 깜짝 놀랄 일을 못 견뎌요.
 
 128. JUNE: We have three thousand one hundred and twelve donors in three days, with an average gift of thirty-one dollars, for a total of ninety-six thousand, four hundred and forty dollars.
     준: 사흘 만에 기부자 3,112명이에요. 평균 기부액 31달러. 총 9만 6천4백4십 달러요.
@@ -413,17 +413,17 @@
 133. JUNE: I know. The comments know too. Somebody wrote, "Please keep calling, Gladys. It's the only thing that works."
     준: 알아요. 댓글들도 알아요. 누가 "계속 전화하세요, 글래디스. 그게 유일하게 먹히는 거예요."라고 썼어요.
 
-134. DAN: That's my phone, and it's Gus, so hold on. Gus?
-    댄: 제 전화예요. 거스네요. 잠깐만요. 거스?
+134. DAN: Hold on, everybody, it's Gus calling from the diner. Gus?
+    댄: 잠깐만요, 다들. 다이너에서 거스가 전화했어요. 거스?
 
-135. GUS: Danny! I put a jar on the counter. Next to the register. A big pickle jar. I wrote "For Danny's heat" on it.
-    거스: 대니! 카운터에 병 하나 놨어. 계산대 옆에. 큰 피클 병. "대니네 난방용"이라고 써 놨어.
+135. GUS: Danny! I put a big pickle jar on the counter, next to the register, and I wrote "For Danny's heat" on it.
+    거스: 대니! 카운터 계산대 옆에 큰 피클 병 하나 놨어. "대니네 난방용"이라고 써 놨어.
 
 136. DAN: Gus, you really didn't have to do that.
     댄: 거스, 그렇게까지 안 하셔도 됐는데요.
 
-137. GUS: Mrs. Kalogeropoulos put in twenty dollars. She still thinks you were arrested. She says, "Every man deserves a second chance." Four hundred and twelve dollars so far. And a button.
-    거스: 칼로게로풀로스 부인이 20달러 넣었어. 아직도 네가 체포된 줄 알아. "누구나 두 번째 기회를 받을 자격이 있지." 하더라. 지금까지 412달러. 그리고 단추 하나.
+137. GUS: Mrs. Kalogeropoulos put in twenty dollars. She still thinks you were arrested. She says, "Every man deserves a second chance." So far it's four hundred and twelve dollars and a button.
+    거스: 칼로게로풀로스 부인이 20달러 넣었어. 아직도 네가 체포된 줄 알아. "누구나 두 번째 기회를 받을 자격이 있지." 하더라. 지금까지 412달러랑 단추 하나.
 
 138. DAN: Somebody put in a button?
     댄: 누가 단추를 넣었어요?
@@ -443,7 +443,7 @@
 143. RUTH: It's twenty-five dollars, exactly twenty-five, and not a penny more, because he knows what a bigger check would mean.
     루스: 25달러. 딱 25달러. 한 푼도 더 안 넣었어. 더 큰 수표가 무슨 의미인지 아는 거야.
 
-144. DAN: He's telling us he's watching. And that he understands the rules.
+144. DAN: He's telling us he's watching, and that he understands the rules.
     댄: 지켜보고 있다고 말하는 거네요. 그리고 규칙을 이해한다고.
 
 145. RUTH: Howard always understood the rules, and that was never his problem. Marisol, frame it, and don't cash it.
@@ -461,8 +461,8 @@
 149. DAN: This is Dan. Yes, this morning? All of them? Thank you, thank you, and I'll call the family. Everybody, the DA dismissed all charges against Darnell, resisting, obstruction, everything.
     댄: 댄입니다. 네, 오늘 아침이요? 전부요? 감사합니다, 정말 감사합니다. 가족한테 전화할게요. 여러분, 검찰이 대널 혐의를 전부 기각했어요. 체포 불응, 방해, 전부요.
 
-150. YVONNE: Mr. Reardon? It's Yvonne, and they called me too. Darnell's crying, and I'm crying, so listen to me: you said we wait until the charges are gone, and they're gone, so post the video.
-    이본: 레이든 씨? 이본이에요. 저한테도 전화 왔어요. 대널이 울어요. 저도 울어요. 들어 보세요. 혐의가 없어질 때까지 기다리자고 하셨죠. 없어졌어요. 영상 올려요.
+150. YVONNE: Mr. Reardon? It's Yvonne, and they called me too. Darnell's crying, and I'm crying, so listen to me. You said we'd wait until the charges were gone, and now they're gone. Post the video.
+    이본: 레이든 씨? 이본이에요. 저한테도 전화 왔어요. 대널이 울어요. 저도 울어요. 들어 보세요. 혐의가 없어질 때까지 기다리자고 하셨죠. 이제 없어졌어요. 영상 올려요.
 
 ---
 
