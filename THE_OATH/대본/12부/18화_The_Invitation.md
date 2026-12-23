@@ -7,7 +7,7 @@
 > - 배경: 블레어 하우스 응접실, 빅토르 사란과의 첫 공식 대면(2038년 3월 8일 월 오전 10시) → 오벌 오피스, 초대를 두고 벌어지는 논쟁과 한서연 대통령의 전화(오후 2시~저녁 7시) → 루스벨트 룸, 행크 법안 서명식(3월 10일 수 오전 11시) → 관저 가족 부엌, 전주에서 온 전화(3월 10일 밤 10시 — 전주 이튿날 낮 12시). 이른 봄.
 > - 등장인물: Dan, Deputy Foreign Minister Viktor Saran, Ambassador Clare Whitlock, Secretary Miriam Adler, Gen. (Ret.) Anne McAllister, Secretary of Defense Graham Pell, Aisha, June, President Han Seo-yeon(전화, 통역 경유), Mr. Oh(한국 측 통역), Sen. Hank Pruitt, Ben Whitaker, Elena, Halmeoni(준의 할머니, 전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "an invitation", "a summit", "a bilateral meeting", "neutral ground", "an agenda", "cyber non-aggression", "free passage", "a gesture of good faith", "Not yet. Yes.", "sign a bill", "look surprised", "Come alone."
+> - 이번 화의 핵심 표현: "an invitation", "a summit", "One door at a time.", "neutral ground", "an agenda", "non-aggression", "free passage", "a fair price for a horse", "Not yet. Today, it's yes.", "sign a bill", "look surprised", "Come alone."
 > - 복선/연결: 17화 '초대'(결혼식과 같은 단어) · 5화·10화 사란 "One door at a time"·다로보의 캐나다인 · 2화 한서연 "다음에 대통령님도 같이 오세요" · 11화·17화 행크 30일 검토 법안 "3월에 놀란 척" · 10부 18화 할머니 "그래도 혼자 와" · 13부 1화 준비 · 13부 2화 서울 · 13부 3화 할머니
 
 ---
@@ -20,7 +20,7 @@
 002. DAN: The cherry trees don't bloom until April, Clare, and everyone knows that.
     댄: 벚꽃은 4월이 돼야 피는데요, 클레어. 다들 알잖아요.
 
-003. WHITLOCK: He knows, because he said, "Then I'll see them not yet blooming, which is my specialty."
+003. WHITLOCK: He knows. He said, "Then I'll see them not yet blooming, which is my specialty."
     휘틀록: 알아요. "그럼 아직 안 핀 걸 보죠. 그게 제 전문이니까요"라고 했어요.
 
 004. SARAN: Mr. President, finally we have a room with a window. In Geneva we had a lake, and in Vienna I had a priest, but here you have a very old carpet.
@@ -29,7 +29,7 @@
 005. DAN: Deputy Minister, it's from 1824, and presidents have been tripping on it for two hundred years.
     댄: 차관님, 1824년 거예요. 대통령들이 2백 년 동안 거기 걸려 넘어졌죠.
 
-006. SARAN: Then it's a democratic carpet, because everyone trips equally.
+006. SARAN: Then it's a democratic carpet. Everyone trips equally.
     사란: 그럼 민주적인 카펫이네요. 다들 똑같이 걸려 넘어지니까.
 
 007. DAN: It's good to see you in person, and not through a church.
@@ -47,19 +47,19 @@
 011. DAN: Deputy Minister, you told Clare that your President wants to send me something, an invitation.
     댄: 차관님, 클레어한테 그쪽 대통령이 저한테 초대장을 보내고 싶어 한다고 하셨죠.
 
-012. SARAN: I brought it myself, and it's handwritten, because he doesn't trust email anymore. I wonder why.
+012. SARAN: I brought it myself, and it's handwritten. He doesn't trust email anymore. I wonder why.
     사란: 제가 직접 가져왔습니다. 손글씨예요. 이제 이메일은 안 믿으시거든요. 왜일까요.
 
 013. DAN: May I read it now, while you're both here?
     댄: 두 분 다 계실 때 지금 읽어도 될까요?
 
-014. SARAN: Please do. He wrote it himself in English, so forgive the grammar, because he learned in London in 1994, and he was a very bad student.
-    사란: 그러세요. 직접 영어로 쓰셨으니 문법은 양해해 주세요. 1994년에 런던에서 배우셨는데, 아주 나쁜 학생이었거든요.
+014. SARAN: Please do. He wrote it himself in English, so forgive the grammar. He studied in London in 1994, and he was a very bad student.
+    사란: 그러세요. 직접 영어로 쓰셨으니 문법은 양해해 주세요. 1994년에 런던에서 공부하셨는데, 아주 나쁜 학생이었거든요.
 
 015. DAN: "Mister Reardon. You did not turn off our lights. You told the truth about how sure you were. Two men who do this can perhaps sit at one table."
     댄: "레이든 씨. 당신은 우리 불을 끄지 않았소. 얼마나 확신하는지 진실을 말했소. 그렇게 하는 두 남자라면 어쩌면 한 식탁에 앉을 수 있을 것이오."
 
-016. DAN: "Not in Washington, and not in Darovo, but in Seoul, because President Han has offered her table. I accept her offer, if you do. Mirko Draven."
+016. DAN: "Not in Washington, and not in Darovo, but in Seoul. President Han has offered her table. I accept her offer, if you do. Mirko Draven."
     댄: "워싱턴도 다로보도 아닌 서울에서. 한 대통령이 자기 식탁을 내주겠다고 했소. 당신이 받아들인다면 나도 받아들이겠소. 미르코 드라벤."
 
 017. WHITLOCK: He's proposing Seoul, which is not what I expected.
@@ -113,7 +113,7 @@
 033. DAN: That's the one.
     댄: 바로 그거요.
 
-034. SARAN: This time, I need to say nothing, because my President will say it himself, and that's new. For twelve years he has let other men speak for him, but in Seoul, he wants to be in the room.
+034. SARAN: This time, I need to say nothing. My President will say it himself, and that's new. For twelve years he has let other men speak for him, but in Seoul, he wants to be in the room.
     사란: 이번엔 제가 아무 말도 할 필요가 없어요. 저희 대통령이 직접 하실 거고, 그게 새로운 거죠. 12년 동안 다른 사람들이 대신 말하게 하셨는데, 서울에선 그 방에 직접 있고 싶어 하세요.
 
 035. DAN: Why now, after twelve years?
@@ -125,7 +125,7 @@
 037. DAN: Deputy Minister, before I answer, I have to ask about the Canadian.
     댄: 차관님, 대답하기 전에 그 캐나다인에 대해 물어야겠어요.
 
-038. SARAN: I wondered when you'd ask, because you asked in 2034, and in July, and in January, and every time I said "not yet."
+038. SARAN: I wondered when you'd ask. You asked in 2034, in July, and in January, and every time I said "not yet."
     사란: 언제 물으실지 궁금했어요. 2034년에도, 7월에도, 1월에도 물으셨고, 매번 "아직은"이라고 했죠.
 
 039. DAN: And what about today, Viktor? Is it still not yet?
@@ -143,14 +143,14 @@
 043. WHITLOCK: I'll put it away now in a drawer, the good kind of drawer.
     휘틀록: 이제 서랍에 넣어 둘게요. 좋은 종류의 서랍에요.
 
-044. SARAN: One door at a time, Mr. President, as I told you, because if you open two doors at once, someone notices the draft. Krast is gone, and nobody noticed.
-    사란: 한 번에 문 하나씩이요, 대통령님. 말씀드렸죠, 문 두 개를 한꺼번에 열면 누군가 바람을 알아챈다고. 크라스트는 떠났고, 아무도 눈치 못 챘죠.
+044. SARAN: One door at a time, Mr. President, as I told you. If you open two doors at once, someone notices the draft. Krast is gone, and nobody noticed.
+    사란: 한 번에 문 하나씩이요, 대통령님. 말씀드렸죠. 문 두 개를 한꺼번에 열면 누군가 바람을 알아챈다고. 크라스트는 떠났고, 아무도 눈치 못 챘죠.
 
 045. DAN: Viktor, thank you for all of it.
     댄: 빅토르, 전부 다 고마워요.
 
-046. SARAN: Don't thank me, thank the priest, and come to Seoul. My President doesn't like to wait, because he says patience is a weapon, but only when he's the one holding it.
-    사란: 저한테 말고 신부님한테 고마워하시고, 서울로 오세요. 저희 대통령은 기다리는 걸 싫어하세요. 인내가 무기라고 하시지만, 그건 자기가 쥐고 있을 때뿐이거든요.
+046. SARAN: Don't thank me. Thank the priest, and come to Seoul. My President doesn't like to wait. He says patience is a weapon, but only when he's the one holding it.
+    사란: 저한테 말고 신부님한테 고마워하시고, 서울로 오세요. 저희 대통령은 기다리는 걸 싫어하세요. 인내가 무기라고 하시지만, 그건 자기가 쥐고 있을 때뿐이에요.
 
 047. ADLER: Mr. President, I've waited my whole career for a letter like this. A handwritten invitation from a man who has never invited anyone.
     애들러: 대통령님, 제 경력 내내 이런 편지를 기다렸어요. 아무도 초대한 적 없는 사람이 손으로 쓴 초대장이요.
@@ -206,10 +206,10 @@
 064. DAN: President Han, I accept, with thanks. I'm told you asked President Draven what his mother would say about the Strait.
     댄: 한 대통령님, 감사히 받겠습니다. 드라벤 대통령한테 해협에 대해 어머니가 뭐라고 하겠냐고 물으셨다고 들었습니다.
 
-065. OH: President Han says yes, because she asks every leader that question. She says it's the only question men can't prepare for.
+065. OH: President Han says yes. She asks every leader that question, and she says it's the only question men can't prepare for.
     통역 오: 한 대통령께서 그렇다고 하십니다. 모든 정상에게 그 질문을 하신답니다. 남자들이 준비할 수 없는 유일한 질문이라고 하십니다.
 
-066. DAN: She's right about that, so when would she like us to come?
+066. DAN: She's right about that. When would she like us to come?
     댄: 맞는 말씀이에요. 그럼 언제 오길 원하세요?
 
 067. OH: President Han proposes April, when the cherry blossoms are out in Seoul, and she says the Deputy Minister will finally see some trees that are already blooming.
@@ -224,10 +224,10 @@
 070. HAN: Geurigo Bak daebyeonin, kkok gachi oseyo, halmeoni-kke yaksokhasyeotjyo?
     한서연: 그리고 박 대변인, 꼭 같이 오세요. 할머니께 약속하셨죠?
 
-071. OH: And Ms. Park, please come too, because you made a promise to your grandmother, didn't you?
+071. OH: And Ms. Park, please come too. You made a promise to your grandmother, didn't you?
     통역 오: 그리고 박 대변인, 꼭 같이 오세요. 할머니께 약속하셨죠?
 
-072. JUNE: She knows about Halmeoni, and of course she knows, because everyone in Korea knows my grandmother now.
+072. JUNE: She knows about Halmeoni. Of course she does. Everyone in Korea knows my grandmother now.
     준: 할머니 얘길 아시네요. 당연히 아시겠죠. 이제 한국 사람들은 다 우리 할머니를 알아요.
 
 073. DAN: Tell President Han that Ms. Park will come, and so will I. And tell her I'm told I have to visit Jeonju alone.
@@ -236,16 +236,16 @@
 074. JUNE: I'm not translating that again, sir. That's between you and my grandmother.
     준: 그건 또 통역 안 할 거예요, 대통령님. 대통령님이랑 우리 할머니 사이 일이에요.
 
-075. OH: President Han says she understood without translation, because her grandmother was the same.
+075. OH: President Han says she understood without translation. Her grandmother was the same.
     통역 오: 한 대통령께서 통역 없이도 알아들으셨답니다. 자기 할머니도 똑같으셨대요.
 
 076. AISHA: Seoul in April means I'll start the advance team tomorrow, with two hundred people, planes, cars, hotels, translators, and noodles.
     아이샤: 4월에 서울이면 내일 선발대를 시작할게요. 2백 명에 비행기, 차, 호텔, 통역사, 컵라면까지요.
 
-077. DAN: Aisha, you said "tired" in December, so is this too much?
-    댄: 아이샤, 12월에 "지쳤다"고 했잖아요. 이게 너무 많아요?
+077. DAN: Aisha, you told me you were tired in December. Is this too much?
+    댄: 아이샤, 12월에 지쳤다고 했잖아요. 이게 너무 많아요?
 
-078. AISHA: I'm tired, and I'm coming to Seoul, and both are true. Don't make a speech about it, because that was my third condition.
+078. AISHA: I'm tired, and I'm coming to Seoul, and both are true. Don't make a speech about it. That was my third condition.
     아이샤: 지쳤어요. 그리고 서울 갈 거예요. 둘 다 사실이에요. 그걸로 연설하지 마세요. 그게 제 세 번째 조건이었잖아요.
 
 079. DAN: There won't be a speech, I promise.
@@ -269,7 +269,7 @@
 085. DAN: Senator Pruitt, thank you for coming to the White House today.
     댄: 프루잇 의원, 오늘 백악관에 와 줘서 고마워요.
 
-086. HANK: Don't thank me, because you'll ruin it, and remember your surprised face.
+086. HANK: Don't thank me, or you'll ruin it. And remember your surprised face.
     행크: 고마워하지 마, 다 망쳐. 그리고 놀란 얼굴 기억해.
 
 087. DAN: This bill was written by a senator from the other side of the aisle who disagreed with me on television. He was right about one thing: Congress should know before, not after.
@@ -278,13 +278,13 @@
 088. HANK: He's not looking surprised, Ben. Look at him, he's not looking surprised.
     행크: 놀란 얼굴을 안 하네, 벤. 봐, 놀란 얼굴을 안 해.
 
-089. BEN: Senator, he's a lawyer, so he can't do surprised, because he knows the ending of everything.
-    벤: 의원님, 변호사잖아요. 놀란 척을 못 해요, 모든 일의 결말을 알거든요.
+089. BEN: Senator, he's a lawyer. He can't do surprised, because he already knows how everything ends.
+    벤: 의원님, 변호사잖아요. 놀란 척을 못 해요. 모든 일의 결말을 이미 알거든요.
 
 090. DAN: I'm signing it with one pen, the one Aisha gave me in 2026, and its best signatures have all been for people who were waiting.
     댄: 아이샤가 2026년에 준 이 펜 한 자루로 서명합니다. 이 펜의 가장 좋은 서명은 전부 기다리던 사람들을 위한 거였어요.
 
-091. HANK: Sign it, and then don't look at me, because if you look at me, I'll smile, and then everyone will know.
+091. HANK: Sign it, and then don't look at me. If you look at me, I'll smile, and then everyone will know.
     행크: 서명해. 그리고 나 쳐다보지 마. 쳐다보면 내가 웃을 거고, 그럼 다들 알게 될 거야.
 
 092. DAN: It's signed, Senator, for the record.
@@ -296,17 +296,17 @@
 094. DAN: This pen belongs to Aisha, Hank.
     댄: 이 펜은 아이샤 거예요, 행크.
 
-095. AISHA: He can have the other one, because I brought a spare.
+095. AISHA: He can have the other one. I brought a spare.
     아이샤: 다른 걸 드리세요. 여분 가져왔어요.
 
 096. HANK: A spare pen is the most Washington thing I've ever been given.
     행크: 여분의 펜이라니, 내가 받아 본 것 중에 제일 워싱턴다운 거야.
 
-097. BEN: Sir, there's one more thing about the Dowd-Pruitt bill, because Senator Pruitt says he has fifty-six now.
-    벤: 대통령님, 다우드-프루잇 법안에 관해 하나 더요. 프루잇 의원이 이제 56표래요.
+097. BEN: Sir, there's one more thing. Senator Pruitt says the Dowd-Pruitt bill has fifty-six votes now.
+    벤: 대통령님, 하나 더요. 프루잇 의원 말로는 다우드-프루잇 법안이 이제 56표래요.
 
-098. HANK: It's fifty-six, because Voigt said yes on Monday after I showed him the hallway in Harmon. His daughter is a teacher, and he cried, so don't tell Wyoming.
-    행크: 56이야. 하먼의 그 복도를 보여 줬더니 보이트가 월요일에 찬성했어. 딸이 선생님이라 울더라. 와이오밍엔 말하지 마.
+098. HANK: It's fifty-six now. Voigt said yes on Monday, after I showed him the hallway in Harmon. His daughter is a teacher, and he cried, so don't tell Wyoming.
+    행크: 이제 56이야. 하먼의 그 복도를 보여 줬더니 보이트가 월요일에 찬성했어. 딸이 선생님이라 울더라. 와이오밍엔 말하지 마.
 
 099. DAN: That leaves four more votes for you to find, Hank.
     댄: 그럼 찾아야 할 표가 넷 남았네요, 행크.
@@ -347,8 +347,8 @@
 111. ELENA: And what he's afraid of.
     엘레나: 그리고 뭘 두려워하는지도.
 
-112. DAN: I already know that, because Saran told me he's afraid of his own building, and that's question one.
-    댄: 그건 이미 알아. 사란이 그 사람은 자기 건물을 무서워한다고 말해 줬거든. 그게 첫 번째 질문이야.
+112. DAN: I already know that. Saran told me he's afraid of his own building, and that's question one.
+    댄: 그건 이미 알아. 사란이 그 사람은 자기 건물을 무서워한다고 말해 줬어. 그게 첫 번째 질문이야.
 
 113. ELENA: Danny, can I say something, weight and not contents?
     엘레나: 대니, 하나 말해도 돼? 내용 말고 무게만.
@@ -362,7 +362,7 @@
 116. DAN: There were twenty-three people, eleven million lights, and a Canadian who ate two hamburgers, so it's been a heavy year.
     댄: 스물세 명, 1,100만 개의 불, 햄버거 두 개 먹은 캐나다인. 무거운 한 해였어.
 
-117. ELENA: That's what your father would call it, the weight, because he carried forty people a day.
+117. ELENA: That's what your father would call the weight. He carried forty people a day.
     엘레나: 아버님이라면 그걸 무게라고 하셨을 거야. 하루에 마흔 명을 태우셨잖아.
 
 118. DAN: He used to say the bus is heavier when it's empty, because you're thinking about who isn't on it.
@@ -374,7 +374,7 @@
 120. DAN: Tonight, everybody's on the bus, at least for one night.
     댄: 오늘 밤은 다 버스에 탔어. 적어도 하룻밤은.
 
-121. JUNE: Sir, I'm sorry, it's ten-twenty, and I'm in the hallway, because my grandmother is on the phone from Jeonju, where it's noon. She heard about Seoul.
+121. JUNE: Sir, I'm sorry, it's ten-twenty. I'm in the hallway with my grandmother on the phone from Jeonju, where it's noon. She heard about Seoul.
     준: 대통령님, 죄송해요. 열 시 이십 분인데 복도에 있어요. 전주에서 할머니가 전화하셨거든요, 거긴 정오예요. 서울 얘기를 들으셨대요.
 
 122. DAN: How did she hear, when it isn't public yet?
@@ -398,8 +398,8 @@
 128. JUNE: Sir, your Korean is actually good, better than mine on a bad day.
     준: 대통령님, 한국어 진짜 잘하시네요. 제가 컨디션 안 좋을 때보다 나아요.
 
-129. DAN: That's word number one thousand seven hundred and eighty-six, "chodae," which means invitation, and I learned it this morning, before Saran.
-    댄: 1,786번째 단어예요. "초대", 즉 invitation. 오늘 아침 사란 만나기 전에 배웠어요.
+129. DAN: That's word number one thousand seven hundred and eighty-six, "chodae," which means invitation. I learned it on Monday morning, before Saran.
+    댄: 1,786번째 단어예요. "초대", 즉 invitation. 월요일 아침 사란 만나기 전에 배웠어요.
 
 130. HALMEONI: Aigo, jal-haesseoyo. Geuraedo honja wa, Ajun-i-rang wa-do doeneunde Jeonju-eneun honja.
     할머니: 아이고, 잘했어요. 그래도 혼자 와. 아준이랑 와도 되는데 전주에는 혼자.
@@ -422,8 +422,8 @@
 136. JUNE: Sir, that's your mother's line.
     준: 대통령님, 그거 어머님 대사잖아요.
 
-137. DAN: Every mother in this story is the same mother, June, as Saran said this morning, so tell her I'll come alone.
-    댄: 이 이야기의 엄마들은 다 같은 엄마예요, 준. 오늘 아침 사란이 그렇게 말했죠. 혼자 가겠다고 전해 줘요.
+137. DAN: Every mother in this story is the same mother, June. I said that to Saran on Monday. Tell her I'll come alone.
+    댄: 이 이야기의 엄마들은 다 같은 엄마예요, 준. 월요일에 사란한테 그렇게 말했죠. 혼자 가겠다고 전해 줘요.
 
 138. HALMEONI: Gyeongho-wondeul-eun bakk-eseo gidaryeo, gimchi-rang.
     할머니: 경호원들은 밖에서 기다려, 김치랑.
@@ -455,14 +455,14 @@
 147. JUNE: It's too long, and Owen will cut it, but it's true.
     준: 너무 길어요. 오언이 자를 거예요. 하지만 사실이에요.
 
-148. DAN: Then let Owen cut it, because he's earned it.
+148. DAN: Then let Owen cut it. He's earned it.
     댄: 그럼 오언이 자르게 해요. 그럴 자격 있어요.
 
-149. ELENA: Danny, go to bed, because you have forty-one questions and one grandmother to prepare for.
+149. ELENA: Danny, go to bed. You have forty-one questions and one grandmother to prepare for.
     엘레나: 대니, 자러 가. 질문 마흔한 개랑 할머니 한 분을 준비해야 하잖아.
 
 150. DAN: Let me say it plain. Last July, someone took a ship, and this March, someone sent an invitation, and in between, we waited. Now we go to Seoul, and to Jeonju alone.
-    댄: 쉽게 말할게. 작년 7월에 누군가 배를 빼앗았고, 올해 3월에 누군가 초대장을 보냈어. 그 사이에 우린 기다렸고. 이제 서울로 가. 전주엔 혼자.
+    댄: 쉽게 말할게요. 작년 7월에 누군가 배를 빼앗았고, 올해 3월에 누군가 초대장을 보냈어. 그 사이에 우린 기다렸고. 이제 서울로 가. 전주엔 혼자.
 
 ---
 
