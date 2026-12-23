@@ -7,15 +7,15 @@
 > - 배경: 애스토리아 빵집 본부(2036년 10월 24일 금 밤 11시 40분) → 같은 곳, 신속 대응 상황실(10월 25일 토 새벽 1시~5시) → Athena Diner, 원테이크 영상(같은 날 오전 7시) → 빵집 본부(같은 날 오후 3시). 선거 열흘 전.
 > - 등장인물: Dan, June, Lily Tran, Aisha, Marty, Dev Kapoor, Owen Gallagher, Ira Feld, Dr. Tomasz Wójcik(새 단역, 영상 감식 전문가), Rebecca Stone, Elena, Agent Dana Whitfield, Gus, Mrs. Kalogeropoulos, Gov. Lucas Brandt(전화), Frank, Joanne Kemp(전화), Keisha Monroe(영상), Ray Dunbar(영상)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a deepfake", "rapid response", "go viral", "don't amplify", "content credentials", "a source clip", "lip sync", "a disclaimer", "debunk", "a shell company"
+> - 이번 화의 핵심 표현: "a deepfake", "rapid response", "Don't amplify.", "manipulated media", "lip sync", "content credentials", "a source clip", "side by side", "a shell company", "a search warrant"
 > - 복선/연결: 4화 켜진 마이크(이후 공식 영상 전부 서명) · 9부 12화 카르멘의 원테이크 · 14화 키샤·레이 · 6화 켐프의 허드슨 메리디언(51층) · 16화 종점 투어
 
 ---
 
 ## 대본
 
-001. LILY: June, wake up, because you're asleep on the bread counter. Look at your phone.
-    릴리: 준, 일어나요. 빵 진열대에서 자고 있어요. 휴대폰 봐요.
+001. LILY: June, wake up. You fell asleep on the bread counter. Look at your phone.
+    릴리: 준, 일어나요. 빵 진열대에서 잠들었어요. 휴대폰 봐요.
 
 002. JUNE: What time is it?
     준: 몇 시야?
@@ -47,7 +47,7 @@
 011. LILY: But it's his face, his voice, and his hands.
     릴리: 근데 그분 얼굴, 목소리, 손이에요.
 
-012. JUNE: It's not him, Lily, it's not him. He would never say "Four, eight, who cares," because he'd say four for twenty minutes.
+012. JUNE: It's not him, Lily. It's not him. He would never say "Four, eight, who cares," because he'd say four for twenty minutes.
     준: 그분 아니야, 릴리, 아니야. 그분은 절대 "넷이든 여덟이든 누가 신경 써요" 안 해. 넷이라는 말을 20분 동안 할 사람이야.
 
 013. LILY: I know that, and you know that, but a million people don't.
@@ -56,29 +56,29 @@
 014. JUNE: Okay, this is rapid response, so wake everybody up.
     준: 좋아, 신속 대응이야. 다 깨워.
 
-015. AISHA: I'm awake. Facts first, so where was Dan on October eighteenth?
+015. AISHA: I'm awake. Facts first: where was Dan on October eighteenth?
     아이샤: 깼어요. 사실 먼저, 10월 18일에 댄이 어디 있었죠?
 
 016. JUNE: October eighteenth was a Saturday, with two rallies in Michigan, Grand Rapids at noon and Detroit at six, and there are ten thousand photos.
     준: 10월 18일은 토요일이었고, 미시간 집회가 두 개 있었어요. 정오에 그랜드래피즈, 여섯 시에 디트로이트. 사진이 만 장은 있어요.
 
-017. AISHA: Then he wasn't in Greenwich, which is good, because that's fact one. Lily, how fast is it moving?
+017. AISHA: Then he wasn't in Greenwich. Good; that's fact one. Lily, how fast is it moving?
     아이샤: 그럼 그리니치에 없었네요. 좋아요, 그게 사실 하나예요. 릴리, 얼마나 빨리 퍼지고 있어요?
 
-018. LILY: It's at two million now, because a man with four million followers shared it ten minutes ago. He wrote, "Wow. If real."
-    릴리: 지금 2백만이에요. 팔로워 4백만 명인 남자가 10분 전에 공유했거든요. "와. 진짜라면."이라고 썼어요.
+018. LILY: It's at two million now. A man with four million followers shared it ten minutes ago and wrote, "Wow. If real."
+    릴리: 지금 2백만이에요. 팔로워 4백만 명인 남자가 10분 전에 공유하면서 "와. 진짜라면."이라고 썼어요.
 
 019. MARTY: "If real" are the two most dangerous words in politics, because he gets to spread it and pretend he didn't.
     마티: "진짜라면"은 정치에서 제일 위험한 두 단어야. 퍼뜨리면서 안 퍼뜨린 척할 수 있거든.
 
-020. DAN: I'm here, because Elena drove me, so show me.
+020. DAN: I'm here; Elena drove me. Show me.
     댄: 왔어요. 엘레나가 태워 줬어요. 보여 줘요.
 
 021. JUNE: Dan, you don't want to see it.
     준: 댄, 안 보시는 게 나아요.
 
-022. DAN: I want to see it, because I need to know what I'm answering.
-    댄: 볼래요. 내가 뭘 대답하는지 알아야 하니까요.
+022. DAN: I want to see it. I need to know what I'm answering.
+    댄: 볼래요. 내가 뭘 대답하는지 알아야 해요.
 
 023. ELENA: Danny, that's exactly your voice, even the way you say "honestly."
     엘레나: 대니, 그거 딱 당신 목소리야. "솔직히" 하는 방식까지.
@@ -86,26 +86,26 @@
 024. DAN: I've never said those words anywhere, not even in my sleep.
     댄: 그런 말 어디서도 한 적 없어. 잠결에도.
 
-025. ELENA: I know, because I've heard you in your sleep, and you argue about zoning.
+025. ELENA: I know. I've heard you talk in your sleep, and you argue about zoning.
     엘레나: 알아. 당신 잠꼬대 들어 봤는데, 용도 지역 갖고 따지더라.
 
 026. JUNE: It's a deepfake, which is a computer-made fake video, with real footage and new words.
     준: 딥페이크예요. 컴퓨터로 만든 가짜 영상인데, 진짜 화면에 새 말을 넣은 거죠.
 
-027. AISHA: It's ten days before the election, so that's not an accident, it's timing. They want it to be the last thing people remember.
+027. AISHA: It's ten days before the election. That's not an accident; it's timing. They want it to be the last thing people remember.
     아이샤: 선거 열흘 전이니 우연이 아니라 타이밍이에요. 사람들이 마지막으로 기억하는 게 이거였으면 하는 거죠.
 
 028. DAN: So what do we do? Do we post a statement that says "That's not me"?
     댄: 그럼 어떻게 해요? "그건 제가 아닙니다"라는 성명 올려요?
 
-029. JUNE: Not yet, because the first rule is don't amplify. Every time we repeat the lie, it spreads.
+029. JUNE: Not yet. The first rule is don't amplify. Every time we repeat the lie, it spreads.
     준: 아직요. 첫 번째 규칙은 증폭 금지예요. 우리가 거짓말을 반복할 때마다 퍼지거든요.
 
 030. OWEN: So we say it's fake without saying what it says.
     오언: 그러니까 뭐라고 하는지는 말하지 않고 가짜라고 말하자는 거네요.
 
-031. JUNE: Exactly, and the second rule is proof, not anger. If Dan goes on TV angry, people think, "He's angry, so maybe it's real," so we need something people can check.
-    준: 정확해요. 두 번째 규칙은 분노 말고 증거예요. 댄이 화난 채로 TV에 나가면 사람들은 "화났네, 진짜인가 봐" 하니까, 사람들이 확인할 수 있는 게 필요해요.
+031. JUNE: Exactly, and the second rule is proof, not anger. If Dan goes on TV angry, people think, "He's angry, so maybe it's real." We need something people can check.
+    준: 정확해요. 두 번째 규칙은 분노 말고 증거예요. 댄이 화난 채로 TV에 나가면 사람들은 "화났네, 진짜인가 봐" 해요. 사람들이 확인할 수 있는 게 필요해요.
 
 032. IRA: I'm on speaker in my pajamas, and my wife is not happy, so let me tell you what the law says, quickly.
     아이라: 잠옷 차림으로 스피커폰이에요. 아내가 안 좋아하니 법이 뭐라고 하는지 빨리 말할게요.
@@ -116,7 +116,7 @@
 034. DAN: Then what will stop it, if the law can't do it tonight?
     댄: 법이 오늘 밤 못 한다면 그럼 뭐가 멈춰요?
 
-035. IRA: The platforms will, because if we prove it's fake, they'll label it "manipulated media."
+035. IRA: The platforms will. If we prove it's fake, they'll label it "manipulated media."
     아이라: 플랫폼들이요. 가짜라는 걸 증명하면 "조작된 미디어" 딱지를 붙일 거예요.
 
 036. LILY: It's at three million now.
@@ -125,17 +125,17 @@
 037. AISHA: Then we need three teams: one for where he really was, one for what it was made from, and one for who made it.
     아이샤: 그럼 세 팀이 필요해요. 실제로 어디 있었는지, 뭘로 만들었는지, 누가 만들었는지.
 
-038. MARTY: I'll do team four, which is coffee, because I'm eighty and somebody has to keep us awake.
+038. MARTY: I'll do team four, which is coffee. I'm eighty, and somebody has to keep us awake.
     마티: 내가 4팀, 커피 맡을게. 난 여든이고, 누군가는 우릴 깨어 있게 해야지.
 
 039. DAN: I want to say something on camera right now.
     댄: 지금 당장 카메라 앞에서 뭔가 말하고 싶어요.
 
-040. JUNE: Not yet, Dan, because we need three facts first, so give us four hours.
+040. JUNE: Not yet, Dan. We need three facts first. Give us four hours.
     준: 아직요, 댄. 사실 세 개부터 필요해요. 네 시간만 주세요.
 
-041. WOJCIK: Good morning, although it's one-thirty, because Ms. Park called me at midnight. I study fake videos for a living, and this one is very good, but not perfect.
-    보이치크: 안녕하세요. 박 씨가 자정에 전화해서 새벽 한 시 반이지만요. 전 가짜 영상 분석이 직업인데, 이건 아주 잘 만들었지만 완벽하진 않아요.
+041. WOJCIK: Good morning, or good night. Ms. Park called me at midnight, and now it's one-thirty. I study fake videos for a living, and this one is very good, but not perfect.
+    보이치크: 안녕하세요, 아니 안녕히 주무세요인가요. 박 씨가 자정에 전화했는데 벌써 새벽 한 시 반이네요. 전 가짜 영상 분석이 직업인데, 이건 아주 잘 만들었지만 완벽하진 않아요.
 
 042. JUNE: Dr. Wójcik teaches at Columbia, and he helped prove the fake bank video last year. Tell them what you found.
     준: 보이치크 박사님은 컬럼비아에서 가르치시고, 작년에 가짜 은행 영상을 밝혀내는 걸 도우셨어요. 찾으신 걸 말씀해 주세요.
@@ -146,7 +146,7 @@
 044. DAN: My mouth certainly can't do that.
     댄: 제 입은 확실히 그렇게 못 하죠.
 
-045. WOJCIK: The second is the light, because your face is lit from the left and the wall from the right.
+045. WOJCIK: The second is the light: your face is lit from the left and the wall from the right.
     보이치크: 둘째는 조명이에요. 얼굴은 왼쪽에서, 벽은 오른쪽에서 빛이 와요.
 
 046. AISHA: And what's the third thing, Doctor, the one that matters?
@@ -161,7 +161,7 @@
 049. JUNE: After the hot mic, I decided we'd never again have a video of you that we couldn't prove was ours. Lily built it, so every clip has a seal, like a notary stamp.
     준: 켜진 마이크 사건 이후, 우리 것임을 증명 못 하는 의원님 영상은 다시는 없게 하자고 정했어요. 릴리가 만들어서 모든 클립엔 공증 도장 같은 봉인이 있어요.
 
-050. LILY: If anybody changes even one frame, the seal breaks, and the fake has no seal at all, because it came from nowhere.
+050. LILY: If anybody changes even one frame, the seal breaks, and the fake has no seal at all. It came from nowhere.
     릴리: 누가 프레임 하나만 바꿔도 봉인이 깨지는데, 가짜엔 봉인이 아예 없어요. 어디서도 안 왔으니까요.
 
 051. MARTY: A notary stamp on a video? In 1988 we had a guy with a Polaroid.
@@ -176,7 +176,7 @@
 054. DAN: Rebecca, is this on the record?
     댄: 레베카, 이거 공개적으로요?
 
-055. REBECCA: Not yet, so listen. The wall behind you in the fake is dark wood with a painting of a ship, and I know that wall. It's the Willard Hotel, at the 2034 press dinner.
+055. REBECCA: Not yet. Listen. The wall behind you in the fake is dark wood with a painting of a ship, and I know that wall. It's the Willard Hotel, at the 2034 press dinner.
     레베카: 아직요. 들어 봐요. 가짜 영상 속 뒤쪽 벽이 배 그림이 걸린 짙은 나무인데, 그 벽 알아요. 2034년 기자 만찬 때 윌러드 호텔이에요.
 
 056. DAN: The press dinner, where I gave a toast with a coffee joke.
@@ -185,8 +185,8 @@
 057. REBECCA: The Ledger filmed it, and it's in our archive, with the same suit, the same tie, and the same pen. I'm sending it to Dr. Wójcik now, and Dan, in the real one, you're talking about coffee.
     레베카: 레저가 찍어서 자료실에 있어요. 같은 양복, 같은 넥타이, 같은 펜이에요. 지금 보이치크 박사님께 보낼게요. 그리고 댄, 진짜 영상에선 커피 얘길 하고 있어요.
 
-058. WOJCIK: Got it, so give me twenty minutes.
-    보이치크: 받았어요. 20분만 주세요.
+058. WOJCIK: Got it. Give me twenty minutes, and I'll show you.
+    보이치크: 받았어요. 20분만 주시면 보여 드릴게요.
 
 059. ELENA: That tie is one I bought in 2033, and you spilled soup on it in 2035.
     엘레나: 그 넥타이, 2033년에 내가 사 줬는데 2035년에 당신이 국물 흘렸어.
@@ -197,7 +197,7 @@
 061. ELENA: Not unless you wore it with a soup stain to Greenwich, and Agent Whitfield would never let you leave the house like that.
     엘레나: 국물 얼룩 묻은 채로 그리니치에 맸다면 몰라도. 휘트필드 요원은 절대 그 꼴로 집을 못 나가게 할 거야.
 
-062. WHITFIELD: That's correct, ma'am, because I've made him change twice this month.
+062. WHITFIELD: That's correct, ma'am. I've made him change twice this month.
     휘트필드: 맞습니다, 사모님. 이번 달에만 두 번 갈아입게 했습니다.
 
 063. WOJCIK: It's done, and I put the real video from 2034 on the left and the fake on the right, so you can watch his hands move with the same pen at the same second.
@@ -209,7 +209,7 @@
 065. WOJCIK: And in the fake, the same hands, the same pen, and the same second say the other thing, because the computer took your body and gave it new words.
     보이치크: 그리고 가짜에선 같은 손, 같은 펜, 같은 초에 다른 말을 해요. 컴퓨터가 의원님 몸을 가져다가 새 말을 준 거예요.
 
-066. AISHA: That's fact two, because we know what it was made from.
+066. AISHA: That's fact two: we know what it was made from.
     아이샤: 그게 사실 둘이에요. 뭘로 만들었는지 아니까요.
 
 067. LILY: It's at seven million views.
@@ -248,11 +248,11 @@
 078. DAN: So it's a shell company.
     댄: 그러니까 페이퍼 컴퍼니네요.
 
-079. KEMP: A shell company has a name, an address, and nothing inside, but this one has eighty thousand dollars and a deepfake inside. That's not nothing, it's evidence. Go to sleep, because I won't.
+079. KEMP: A shell company has a name, an address, and nothing inside, but this one has eighty thousand dollars and a deepfake inside. That's not nothing; it's evidence. You should go to sleep. I won't.
     켐프: 페이퍼 컴퍼니는 이름이랑 주소는 있는데 안에 아무것도 없지만, 이건 8만 달러랑 딥페이크가 들어 있어요. 아무것도 아닌 게 아니라 증거죠. 주무세요. 전 안 잘 거예요.
 
-080. AISHA: That's fact three, and facts first. Now, Dan, you can talk.
-    아이샤: 그게 사실 셋이에요, 사실 먼저. 이제 말씀하셔도 돼요, 댄.
+080. AISHA: That's fact three, Dan. Now you can go ahead and talk.
+    아이샤: 그게 사실 셋이에요, 댄. 이제 말씀하셔도 돼요.
 
 081. GUS: Senator, it's seven in the morning on a Saturday, and you want to film something in my diner with a camera?
     거스: 상원의원님, 토요일 아침 일곱 시에 내 다이너에서 카메라로 뭘 찍고 싶다고?
@@ -263,20 +263,20 @@
 083. GUS: In booth four?
     거스: 4번 부스에서?
 
-084. DAN: In booth four with the eggs, because I want people to see where I really eat.
+084. DAN: In booth four, with the eggs. I want people to see where I really eat.
     댄: 달걀이랑 4번 부스에서요. 제가 진짜 어디서 먹는지 사람들이 봤으면 해요.
 
-085. GUS: I watched the fake one at five a.m., when Mrs. Kalogeropoulos called me. She said, "Gus, that's not Danny, because he talks too short in that."
+085. GUS: I watched the fake one at five a.m., when Mrs. Kalogeropoulos called me. She said, "Gus, that's not Danny. He talks too short in that."
     거스: 새벽 다섯 시에 칼로게로풀로스 부인이 전화해서 가짜 봤어. "거스, 저건 대니가 아니야. 저기선 말이 너무 짧아"라더라.
 
-086. MRS. KALOGEROPOULOS: It's true, because I said it. That man finished his sentence in ten seconds, and my Danny never finished anything in ten seconds, not even his eggs.
+086. MRS. KALOGEROPOULOS: It's true, and I said it. That man finished his sentence in ten seconds, and my Danny never finished anything in ten seconds, not even his eggs.
     칼로게로풀로스 부인: 사실이야, 내가 그랬어. 저 남자는 10초 만에 문장을 끝냈는데, 우리 대니는 10초 만에 끝낸 게 하나도 없어. 달걀도.
 
 087. JUNE: That's the headline, "Too Short to Be Him." Can I quote you?
     준: 그게 헤드라인이에요. "그 사람이라기엔 너무 짧다." 인용해도 돼요?
 
-088. MRS. KALOGEROPOULOS: You can quote me if you fix my eggs, because they're cold.
-    칼로게로풀로스 부인: 내 달걀 고쳐 주면 인용해도 돼. 식었거든.
+088. MRS. KALOGEROPOULOS: You can quote me if you fix my eggs. They're cold.
+    칼로게로풀로스 부인: 내 달걀 고쳐 주면 인용해도 돼. 식었어.
 
 089. GUS: She's been saying that for fifty-five years.
     거스: 55년째 저 소리야.
@@ -284,16 +284,16 @@
 090. OWEN: Senator, do you want a script for this, or not?
     오언: 의원님, 이거 원고 필요하세요, 아니세요?
 
-091. DAN: No, because if I read a script, people will think I'm reading. I'm going to say three facts and stop, like Keisha's nurse, like Ray.
-    댄: 아니요. 원고를 읽으면 사람들은 내가 읽는다고 생각할 거예요. 키샤의 간호사처럼, 레이처럼 사실 세 개 말하고 멈출게요.
+091. DAN: No. If I read a script, people will think I'm reading. I'm going to say three facts and stop, the way I did with Keisha and with Ray.
+    댄: 아니요. 원고를 읽으면 사람들은 내가 읽는다고 생각할 거예요. 키샤랑 레이한테 했던 것처럼 사실 세 개 말하고 멈출게요.
 
-092. OWEN: Three facts and then stop, and if you go over a minute, I'll throw a muffin at you, because Gus gave me permission.
+092. OWEN: Three facts and then stop, and if you go over a minute, I'll throw a muffin at you. Gus gave me permission.
     오언: 사실 셋, 그다음 멈춤이에요. 1분 넘으면 머핀 던질 거예요. 거스가 허락했어요.
 
-093. GUS: It's a day-old muffin, not today's, because I'm not crazy.
+093. GUS: It's a day-old muffin, not today's. I'm not crazy.
     거스: 어제 머핀이야. 오늘 거 말고. 나 미친 거 아니거든.
 
-094. LILY: I'm recording whenever you're ready, and it's signed, because the seal is on.
+094. LILY: I'm recording whenever you're ready. The seal is on, which means it'll be signed.
     릴리: 준비되시면 녹화할게요. 봉인 켜져 있으니 서명돼요.
 
 095. DAN: Good morning. It's seven a.m. in Astoria, Queens, and I'm at the diner where I eat almost every Sunday. My name is Dan Reardon.
@@ -317,11 +317,11 @@
 101. LILY: That was fifty-six seconds in one take, and it's signed.
     릴리: 원테이크로 56초였고, 서명 완료됐어요.
 
-102. OWEN: There's no muffin, so I'm putting the muffin down, because I'm actually a little emotional.
-    오언: 머핀 없어요. 머핀 내려놓을게요. 사실 좀 울컥해요.
+102. OWEN: No muffin needed. I'm putting it down, and I'm actually a little emotional.
+    오언: 머핀 필요 없네요. 내려놓을게요. 사실 좀 울컥해요.
 
-103. GUS: It's a day-old muffin, so don't cry on it, because it's already sad.
-    거스: 어제 머핀이니까 그 위에 울지 마. 이미 불쌍한 머핀이야.
+103. GUS: It's a day-old muffin. Don't cry on it; it's sad enough already.
+    거스: 어제 머핀이야. 그 위에 울지 마. 이미 충분히 불쌍해.
 
 104. JUNE: I'm posting it everywhere now, and Rebecca's piece goes up at the same time with the side-by-side. The Ledger has its own independent seal.
     준: 지금 전부 다 올려요. 레베카 기사도 나란히 비교한 영상이랑 동시에 올라가요. 레저도 자체 독립 봉인이 있어요.
@@ -329,7 +329,7 @@
 105. REBECCA: It's up, and the headline is mine this time: "We Have the Original."
     레베카: 올라갔어요. 이번 헤드라인은 제 거예요. "원본은 우리에게 있다."
 
-106. JUNE: That's four words, so she stole my job, but I don't care, because I love her.
+106. JUNE: That's four words. She stole my job, but I don't care. I love her.
     준: 네 단어네요. 내 일을 훔쳤지만 상관없어요. 사랑해요.
 
 107. WHITFIELD: Sir, there are about forty people outside the diner, mostly regulars, and a camera crew, so I'd like you to leave through the kitchen.
@@ -353,7 +353,7 @@
 113. MARTY: Nine percent is as low as it'll go, because nine percent of people think the moon landing was filmed in a studio in Burbank.
     마티: 9%면 더는 안 내려가. 9%는 달 착륙이 버뱅크 스튜디오에서 찍은 거라고 생각하거든.
 
-114. AISHA: Facts first, in one day we moved most people from "not sure" to "fake," and that's rapid response. Feelings after, June, you're amazing, so go sleep.
+114. AISHA: Facts first: in one day we moved most people from "not sure" to "fake," and that's rapid response. Feelings after: June, you're amazing, so go sleep.
     아이샤: 사실 먼저, 하루 만에 대부분 사람들을 "확신 없음"에서 "가짜"로 바꿨어요. 그게 신속 대응이에요. 감정은 나중에, 준, 대단해요. 가서 자요.
 
 115. JUNE: I'll sleep in November. Lily, show them the other two.
@@ -392,7 +392,7 @@
 126. BRANDT: I don't know who that is, but she's right. I put out a two-sentence statement an hour ago: "That video is fake. Nobody on my side should share it."
     브랜트: 그분이 누군지 모르지만 맞는 말이에요. 한 시간 전에 두 문장짜리 성명을 냈어요. "그 영상은 가짜다. 우리 쪽 누구도 공유해선 안 된다."
 
-127. DAN: Thank you, Governor, because you didn't have to do that.
+127. DAN: Thank you, Governor. You didn't have to do that.
     댄: 고맙습니다, 주지사님. 안 하셔도 되는 일이었어요.
 
 128. BRANDT: Yes, I did, because if I win, I want to win against you, not against a computer. And if somebody on my side did this, I want to know who, so I can fire them myself.
@@ -401,14 +401,14 @@
 129. DAN: Frank says it came from the fifty-first floor, the floor that's under investigation.
     댄: 프랭크 말로는 수사받는 그 층, 51층에서 나왔대요.
 
-130. BRANDT: Then it's not my side or your side, it's the fifty-first floor. Every party has a fifty-first floor somewhere, Senator, and I'll see you on Tuesday the fourth.
+130. BRANDT: Then it's not my side or your side. It's the fifty-first floor. Every party has a fifty-first floor somewhere, Senator, and I'll see you on Tuesday the fourth.
     브랜트: 그럼 우리 쪽도 당신 쪽도 아니고 51층이네요. 모든 당에 어딘가 51층이 있어요, 의원님. 4일 화요일에 봅시다.
 
 131. MARTY: He's a gentleman, and I hate a gentleman in a general election even more.
     마티: 신사야. 본선에서 신사는 더 질색이야.
 
-132. JUNE: Okay, so here's the headline: both candidates say it's fake, so now it's not a fight, it's just a crime.
-    준: 자, 헤드라인은 이거예요. 두 후보 다 가짜라고 했으니, 이제 싸움이 아니라 그냥 범죄예요.
+132. JUNE: Okay, so here's the headline: both candidates say it's fake. Now it's not a fight; it's just a crime.
+    준: 자, 헤드라인은 이거예요. 두 후보 다 가짜라고 했어요. 이제 싸움이 아니라 그냥 범죄예요.
 
 133. FRANK: And Kemp says she's going to a judge on Monday for a search warrant for the fifty-first floor. She told me to tell you, "Same floor. Third mistake. Last one."
     프랭크: 그리고 켐프가 월요일에 판사한테 51층 압수수색 영장을 받으러 간대. 너한테 "같은 층. 세 번째 실수. 마지막."이라고 전해 달래.
@@ -425,10 +425,10 @@
 137. DAN: I'm fine.
     댄: 괜찮아.
 
-138. ELENA: You're not fine, because you watched yourself say in your own voice that some people don't deserve care. I watched it too, and it made me sick.
+138. ELENA: You're not fine. You watched yourself say, in your own voice, that some people don't deserve care. I watched it too, and it made me sick.
     엘레나: 안 괜찮아. 당신 목소리로 어떤 사람들은 치료받을 자격이 없다고 말하는 걸 봤잖아. 나도 봤는데 속이 안 좋았어.
 
-139. DAN: The worst part wasn't the words, it was that it looked like me. For a second I thought, "Would people believe I'd say that?" And some did.
+139. DAN: The worst part wasn't the words. It was that it looked like me. For a second I thought, "Would people believe I'd say that?" And some did.
     댄: 최악은 말이 아니라 나처럼 보였다는 거야. 잠깐 "사람들이 내가 저런 말을 할 거라고 믿을까?" 생각했는데, 일부는 믿었어.
 
 140. ELENA: That's nine percent, and Marty says they're the moon landing people.
@@ -440,8 +440,8 @@
 142. ELENA: Then that's the only review that matters.
     엘레나: 그럼 그게 유일하게 중요한 평이네.
 
-143. AISHA: Dan, there are nine days left, so let's talk about the end.
-    아이샤: 댄, 9일 남았으니 마지막 얘기 해요.
+143. AISHA: Dan, there are nine days left. Let's talk about how it ends.
+    아이샤: 댄, 9일 남았어요. 어떻게 끝낼지 얘기해요.
 
 144. DEV: It's Arizona, Georgia, Wisconsin, Michigan, two stops in Pennsylvania, and New Hampshire, and then home. It ends Monday night, or actually, Tuesday morning.
     데브: 애리조나, 조지아, 위스콘신, 미시간, 펜실베이니아 두 곳, 뉴햄프셔, 그다음 집이에요. 월요일 밤에, 사실은 화요일 아침에 끝나요.
