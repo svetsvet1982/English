@@ -7,7 +7,7 @@
 > - 배경: 백악관 북쪽 현관과 현관 홀, 직원 인사(2037년 1월 20일 화 오후 7시) → 2층 관저, 무도회에서 돌아온 뒤(1월 21일 수 0시 10분) → 오벌 오피스, 하를런의 서랍 편지(0시 35분) → 2층 조약의 방·트루먼 발코니·관저 부엌·침실(새벽 1시~1시 40분). 한겨울.
 > - 등장인물: Dan, Elena, Zoe, Sam, Vernon Ashby(수석 안내관), Henry Ruffin(관저 집사, 신규), Agent Dana Whitfield, Luis Ocasio(관저 기계 설비 기술자, 신규), Kevin(전화), Rose(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the Residence", "the private quarters", "the staff", "the Lincoln Bedroom", "the Treaty Room", "the Truman Balcony", "the Resolute desk", "a guest in this house", "the thermostat", "The heat is… very much on."
+> - 이번 화의 핵심 표현: "the Residence", "Welcome home.", "the staff", "the Lincoln Bedroom", "the Treaty Room", "the Truman Balcony", "the Resolute desk", "a guest in this house", "the thermostat", "The heat is… very much on."
 > - 복선/연결: 3화 수석 안내관의 질문·스타인웨이 전구 · 5화 하를런의 서랍 편지·로즈의 "같은 시간" · 1부 이후의 난방 개그("The heat is a concept.") 완성 · 트루먼 발코니(→18화) · 7화 첫 행정명령
 
 ---
@@ -17,7 +17,7 @@
 001. ASHBY: Mr. President, Dr. Reardon, welcome home. I'm Vernon Ashby, and we spoke in December about pillows.
     애시비: 대통령님, 레이든 박사님, 집에 오신 걸 환영합니다. 버넌 애시비입니다. 12월에 베개 얘기를 나눴죠.
 
-002. DAN: Mr. Ashby, I remember, because you asked about firm and soft.
+002. DAN: Mr. Ashby, I remember. You asked me about firm and soft.
     댄: 애시비 씨, 기억해요. 단단한 거랑 부드러운 거 물어보셨죠.
 
 003. ASHBY: Both are on the bed, sir. The staff would like to say hello, but it won't take long, because they know you have three balls tonight.
@@ -92,8 +92,8 @@
 026. ELENA: My feet are killing me. I've worked twenty-hour shifts that hurt less than three balls in these shoes.
     엘레나: 발 아파 죽겠어. 이 신발 신고 무도회 세 개 하는 것보다 덜 아팠던 스무 시간 근무도 있었어.
 
-027. DAN: Kids, go to bed. Tomorrow Zoe goes back to Queens and Sam goes back to Ithaca, and I want breakfast with both of you first, at seven.
-    댄: 얘들아, 자러 가. 내일 조이는 퀸즈로, 샘은 이타카로 돌아가잖아. 그 전에 일곱 시에 둘이랑 아침 먹고 싶어.
+027. DAN: Kids, go to bed. In the morning Zoe goes back to Queens and Sam goes back to Ithaca, and I want breakfast with both of you first, at seven.
+    댄: 얘들아, 자러 가. 아침에 조이는 퀸즈로, 샘은 이타카로 돌아가잖아. 그 전에 일곱 시에 둘이랑 아침 먹고 싶어.
 
 028. ZOE: Seven is fine with me. So where's my room in this place?
     조이: 일곱 시 좋아. 그래서 여기서 내 방은 어디야?
@@ -110,16 +110,16 @@
 032. ELENA: Danny, where are you going with your coat on?
     엘레나: 대니, 코트 입고 어디 가?
 
-033. DAN: I'm going downstairs to the Oval, because Harlan left me something in the desk. He said to read it tonight and not before, and now it's tonight.
+033. DAN: I'm going down to the Oval. Harlan left me something in the desk. He said to read it tonight and not before, and now it's tonight.
     댄: 아래층 오벌 오피스에 가. 하를런이 책상에 뭘 남겼어. 그 전엔 말고 오늘 밤에 읽으라고 했는데, 지금이 오늘 밤이야.
 
-034. ELENA: Go, but then come back up, because we're exploring. You promised me it would be just us.
+034. ELENA: Go, but then come back up. We're exploring, and you promised me it would be just us.
     엘레나: 가. 근데 다시 올라와. 우리 탐험할 거야. 우리 둘만이라고 약속했잖아.
 
 035. DAN: Just us, plus six agents.
     댄: 우리 둘만. 요원 여섯 명 더해서.
 
-036. WHITFIELD: Two, sir, because in the Residence it's two. It's the one place in the world where I give you space.
+036. WHITFIELD: Two, sir. In the Residence, it's two. It's the one place in the world where I give you space.
     휘트필드: 두 명입니다. 관저 안에선 두 명이에요. 세상에서 제가 대통령님께 공간을 드리는 유일한 곳입니다.
 
 037. DAN: Agent Whitfield, it's twelve-thirty and the Oval Office is dark. Should I turn on a light?
@@ -131,7 +131,7 @@
 039. DAN: This is the Resolute desk, which was made from the wood of a British ship. My son wrote a report on it in fourth grade, and he got a B.
     댄: 이게 영국 배의 나무로 만든 레졸루트 책상이네요. 우리 아들이 4학년 때 이걸로 보고서를 써서 B 받았어요.
 
-040. WHITFIELD: I'll step outside, sir, and the door stays open six inches, because that's the rule.
+040. WHITFIELD: I'll step outside, sir. The door stays open six inches. That's the rule.
     휘트필드: 밖에 나가 있겠습니다. 문은 6인치 열어 둡니다. 그게 규칙입니다.
 
 041. DAN: There's one envelope in the top drawer, and all it says is, "To the President. From the President."
@@ -143,8 +143,8 @@
 043. DAN: "Some days this room will make you feel small, and some days it will make you feel big, but both feelings are wrong. You're exactly the size you were in Queens, so stay that size."
     댄: "어떤 날은 이 방이 자네를 작게, 어떤 날은 크게 느끼게 할 거야. 하지만 둘 다 틀린 느낌이야. 자넨 퀸즈에 있을 때와 똑같은 크기야. 그 크기를 지키게."
 
-044. DAN: "When it's bad, and it will be bad, call me. I won't tell anyone, and I won't give advice unless you ask, because former presidents are good at one thing, which is listening late at night."
-    댄: "힘들 때, 분명 힘들 거야, 전화하게. 아무한테도 말 안 하고, 묻지 않으면 조언도 안 하겠네. 전직 대통령들이 잘하는 게 하나 있는데, 밤늦게 들어 주는 거야."
+044. DAN: "When it's bad, and it will be bad, call me. I won't tell anyone, and I won't give advice unless you ask. Former presidents are good at exactly one thing, which is listening late at night."
+    댄: "힘들 때, 분명 힘들 거야, 전화하게. 아무한테도 말 안 하고, 묻지 않으면 조언도 안 하겠네. 전직 대통령들이 딱 하나 잘하는 게 있는데, 밤늦게 들어 주는 거야."
 
 045. DAN: "Good luck. The country picked a good man by two votes, and that's enough. It was always enough. Bill."
     댄: "행운을 비네. 나라가 2표 차로 좋은 사람을 골랐어. 그거면 충분해. 늘 충분했어. 빌."
@@ -158,13 +158,13 @@
 048. WHITFIELD: Sir, is everything all right? You laughed just now.
     휘트필드: 대통령님, 괜찮으십니까? 방금 웃으셨습니다.
 
-049. DAN: Everything's fine, because he wrote me about the heat. Of all things, it was the heat.
-    댄: 다 괜찮아요. 난방 얘기를 쓰셨거든요. 하필이면 난방이요.
+049. DAN: Everything's fine. He wrote to me about the heat. Of all things, it was the heat.
+    댄: 다 괜찮아요. 난방 얘기를 쓰셨어요. 하필이면 난방이요.
 
 050. WHITFIELD: That's a national security matter in this house, sir, and I'm not joking.
     휘트필드: 이 집에선 그게 국가 안보 문제입니다. 농담 아닙니다.
 
-051. DAN: I know you're not, because you never are, except those four times on Zoe's list.
+051. DAN: I know you're not. You never are, except for those four times on Zoe's list.
     댄: 알아요. 늘 진지하죠. 조이 목록에 있는 네 번 빼고요.
 
 052. ELENA: There you are. Okay, we're exploring, and I have a map. Mr. Ashby gave me a map of my own house, which is a first.
@@ -173,8 +173,8 @@
 053. DAN: So where do we start, with a map this big?
     댄: 지도가 이렇게 큰데 어디서부터 시작해?
 
-054. ELENA: We start here, in the Lincoln Bedroom, except it was never his bedroom, it was his office. He signed the Emancipation Proclamation in this room on New Year's Day in 1863.
-    엘레나: 여기서 시작하자. 링컨 침실. 근데 침실이었던 적은 없고 집무실이었대. 1863년 새해 첫날에 이 방에서 노예 해방 선언에 서명했대.
+054. ELENA: We start here, in the Lincoln Bedroom, except it was never really his bedroom. It was his office. He signed the Emancipation Proclamation in this room on New Year's Day in 1863.
+    엘레나: 여기서 시작하자. 링컨 침실. 근데 사실 침실이었던 적은 없고 집무실이었대. 1863년 새해 첫날에 이 방에서 노예 해방 선언에 서명했대.
 
 055. DAN: So it's really the Lincoln Office, with a bed in it.
     댄: 그러니까 사실은 침대 있는 링컨 집무실이네.
@@ -200,8 +200,8 @@
 062. ELENA: There's a family kitchen upstairs, and Mr. Ashby said nobody uses it. The real kitchen is in the basement with forty people.
     엘레나: 위층에 가족 부엌이 있는데, 애시비 씨 말로는 아무도 안 쓴대. 진짜 부엌은 지하에 마흔 명이랑 있고.
 
-063. DAN: Then we'll use it, because important things happen in kitchens nobody uses.
-    댄: 그럼 우리가 쓰자. 중요한 일은 아무도 안 쓰는 부엌에서 일어나니까.
+063. DAN: Then we'll use it. Important things happen in kitchens nobody uses.
+    댄: 그럼 우리가 쓰자. 중요한 일은 아무도 안 쓰는 부엌에서 일어나.
 
 064. ELENA: The map says that door is the Truman Balcony. Can we go out?
     엘레나: 지도에 저 문이 "트루먼 발코니"래. 나가도 돼?
@@ -239,7 +239,7 @@
 075. WHITFIELD: Ma'am, sir, you have two more minutes, and then I'll have to insist.
     휘트필드: 여사님, 대통령님, 2분 더 계시고, 그다음엔 고집을 부려야 합니다.
 
-076. ELENA: Let's go to the kitchen now, because I'm making tea.
+076. ELENA: Let's go to the kitchen now. I'm making tea.
     엘레나: 이제 부엌 가자. 차 끓일 거야.
 
 077. DAN: Is it going to be chamomile, like always?
@@ -248,7 +248,7 @@
 078. ELENA: I hate chamomile, but it's what we drink when you can't tell me things. So yes, it's chamomile, and let's find the kettle.
     엘레나: 캐모마일 싫어. 근데 당신이 나한테 말 못 할 때 마시는 거잖아. 그러니까 응, 캐모마일이야. 주전자 찾자.
 
-079. DAN: There are six cabinets, and there's nothing in any of them except one thing.
+079. DAN: There are six cabinets, and they're all empty except for one thing.
     댄: 찬장이 여섯 개인데, 하나만 빼고 다 비었어.
 
 080. ELENA: What is it? Come on, show me.
@@ -269,8 +269,8 @@
 085. DAN: What did he say about my father, Mr. Ashby?
     댄: 우리 아버지에 대해 뭐라고 했어요, 애시비 씨?
 
-086. ASHBY: He said your father was never rude to a cook in six years. He said that if you're ever rude to my cooks, he'll know, and I believe him.
-    애시비: 6년 동안 아버님이 요리사한테 한 번도 무례하지 않으셨다고요. 대통령님이 혹시 제 요리사들한테 무례하게 굴면 자기가 알게 될 거라고 하셨는데, 믿습니다.
+086. ASHBY: He said your father was never rude to a cook in forty years. He said that if you're ever rude to my cooks, he'll know, and I believe him.
+    애시비: 아버님이 40년 동안 요리사한테 한 번도 무례하지 않으셨다고요. 대통령님이 혹시 제 요리사들한테 무례하게 굴면 자기가 알게 될 거라고 하셨는데, 믿습니다.
 
 087. DAN: He has sources everywhere. Mr. Ashby, it's after one, so why are you still here?
     댄: 사방에 정보원이 있거든요. 애시비 씨, 한 시 넘었는데 왜 아직 계세요?
@@ -278,8 +278,8 @@
 088. ASHBY: The first night, the chief usher stays until the family is asleep. That's been true for a hundred years. Good night, Mr. President.
     애시비: 첫날 밤엔 수석 안내관이 가족분들이 주무실 때까지 남습니다. 100년 동안 그래 왔습니다. 안녕히 주무십시오, 대통령님.
 
-089. ELENA: Danny, it's one-fifteen, so come on to the bedroom.
-    엘레나: 대니, 한 시 십오 분이야. 침실 가자.
+089. ELENA: Danny, it's one-fifteen, so come to bed.
+    엘레나: 대니, 한 시 십오 분이야. 자러 가자.
 
 090. DAN: There it is, the lamp, right on my side of the bed.
     댄: 저기 있다. 스탠드. 바로 침대 내 쪽에.
@@ -329,8 +329,8 @@
 105. DAN: Mine's on too, Ma.
     댄: 나도 켰어, 엄마.
 
-106. ROSE: Good, now I can take my coat off. Good night, Mr. President, which is the only time I'll ever say it, so don't get used to it. Your father would laugh.
-    로즈: 좋아, 이제 코트 벗어도 되겠다. 잘 자, 대통령님. 이번 딱 한 번만 그렇게 부르는 거니까 익숙해지지 마. 네 아버지가 웃었을 거야.
+106. ROSE: Good, now I can take my coat off. Good night, Mr. President. That's the only time I'll ever say it, so don't get used to it. Your father would laugh.
+    로즈: 좋아, 이제 코트 벗어도 되겠다. 잘 자, 대통령님. 딱 한 번만 그렇게 부르는 거니까 익숙해지지 마. 네 아버지가 웃었을 거야.
 
 107. DAN: Good night, Ma. I love you.
     댄: 잘 자, 엄마. 사랑해.
@@ -350,14 +350,14 @@
 112. DAN: Elena, is it just me, or is it warm in here?
     댄: 엘레나, 나만 그래, 아니면 여기 더워?
 
-113. ELENA: It's not just you, because I'm sweating in a nightgown in January.
+113. ELENA: It's not just you. I'm sweating in a nightgown in January.
     엘레나: 당신만 그런 거 아니야. 1월에 잠옷 입고 땀 나.
 
-114. DAN: Harlan said the thermostat on the wall lies, and look at it, because it says sixty-eight.
+114. DAN: Harlan said the thermostat on the wall lies. Look at it, it says sixty-eight.
     댄: 하를런이 벽 온도 조절기는 거짓말한댔는데, 봐. 68도래.
 
-115. ELENA: It's not sixty-eight, it's eighty. I know what eighty feels like, because I worked a summer in a hospital with no air conditioning.
-    엘레나: 68도 아니야, 80도야. 80도가 어떤 느낌인지 알아. 에어컨 없는 병원에서 여름 한 철 일했거든.
+115. ELENA: It isn't sixty-eight in here, it's eighty. I know what eighty feels like, because I worked a summer in a hospital with no air conditioning.
+    엘레나: 여기 68도 아니야, 80도야. 80도가 어떤 느낌인지 알아. 에어컨 없는 병원에서 여름 한 철 일했거든.
 
 116. DAN: Should I press the button for Mr. Ruffin, even though it's one-thirty?
     댄: 한 시 반인데 러핀 씨 버튼 눌러도 될까?
@@ -377,8 +377,8 @@
 121. RUFFIN: The wall lies, sir, so I'll call the engineer. He's in the basement, and he's been waiting for this call since seven.
     러핀: 벽은 거짓말합니다. 기술자를 부르겠습니다. 지하에 있는데, 일곱 시부터 이 전화를 기다리고 있었습니다.
 
-122. OCASIO: Mr. President, I'm Luis Ocasio, and I've been the engineer in the basement for twenty years. I'm sorry about the heat, because it's my fault. Well, it's not really my fault, sir, it's your mother's.
-    오카시오: 대통령님, 루이스 오카시오입니다. 지하에서 20년째 기술자로 일하고 있습니다. 난방 죄송합니다. 제 잘못이에요. 음, 사실 제 잘못은 아니고, 어머님 잘못입니다.
+122. OCASIO: Mr. President, I'm Luis Ocasio, and I've been the engineer in the basement for twenty years. I'm sorry about the heat. It's my fault. Well, it's not really my fault, sir. It's your mother's.
+    오카시오: 대통령님, 루이스 오카시오입니다. 지하에서 20년째 기술자로 일하고 있습니다. 난방 죄송합니다. 제 잘못이에요. 음, 사실 제 잘못은 아니고, 어머님 탓입니다.
 
 123. DAN: My mother did this, from Astoria?
     댄: 우리 어머니가 애스토리아에서 이걸 하셨다고요?
@@ -395,7 +395,7 @@
 127. DAN: And you promised her.
     댄: 그래서 약속하셨군요.
 
-128. OCASIO: Sir, I'm from the Bronx, and my mother lived on the Grand Concourse, where the heat was a concept too. So I promised and set it to eighty, and I'm sorry, because I know that's a lot.
+128. OCASIO: Sir, I'm from the Bronx, and my mother lived on the Grand Concourse, where the heat was a concept too. So I promised and set it to eighty. I know that's a lot, and I'm sorry.
     오카시오: 대통령님, 저 브롱크스 출신입니다. 어머니가 그랜드 콩코스에 사셨는데, 거기도 난방이 개념이었어요. 그래서 약속하고 80도로 맞췄습니다. 많은 거 압니다. 죄송합니다.
 
 129. DAN: You lived on the Grand Concourse? What number?
@@ -422,13 +422,13 @@
 136. ELENA: Mr. Ocasio, can we compromise at seventy-two, for the president's mother and for yours?
     엘레나: 오카시오 씨, 대통령 어머님과 오카시오 씨 어머님을 위해서 72도로 타협할 수 있을까요?
 
-137. OCASIO: Seventy-two it is, ma'am, in twenty minutes. And don't touch the wall, because it lies.
+137. OCASIO: Seventy-two it is, ma'am, in twenty minutes. And don't touch the wall. It lies.
     오카시오: 72도로 하겠습니다, 여사님. 20분이면 돼요. 그리고 벽은 만지지 마세요. 거짓말하거든요.
 
 138. DAN: So I've been told, by a president, in writing.
     댄: 그렇다고 들었어요. 대통령한테서, 서면으로요.
 
-139. OCASIO: They all find out, sir. Good night, Mr. President, and welcome to the house, because it's warm now.
+139. OCASIO: They all find out, sir. Good night, Mr. President, and welcome to the house. It's warm now.
     오카시오: 다들 알게 되세요. 안녕히 주무십시오, 대통령님. 이 집에 오신 걸 환영합니다. 이제 따뜻해요.
 
 140. ELENA: Danny, come here and sit. The lamp is on and your mother's light is on. The tea is cold, and I'm sweating.
@@ -452,8 +452,8 @@
 146. ELENA: I know what you said every winter for ten years, but I'm asking about tonight.
     엘레나: 10년 동안 매년 겨울 당신이 뭐라고 했는지 알아. 근데 오늘 밤을 묻는 거야.
 
-147. DAN: Tonight my mother called the White House switchboard, and a man from the Grand Concourse set it to eighty. A president left me a warning in a desk, and your feet hurt while you're sweating in January.
-    댄: 오늘 밤 우리 엄마가 백악관 교환대에 전화했고, 그랜드 콩코스 출신 남자가 80도로 맞췄어. 대통령 한 명은 책상에 경고를 남겼고, 당신은 발이 아프면서 1월에 땀을 흘리고 있어.
+147. DAN: Tonight my mother called the White House switchboard, and a man from the Grand Concourse set it to eighty. A president left me a warning in a desk, and your feet hurt, and you're sweating in January.
+    댄: 오늘 밤 우리 엄마가 백악관 교환대에 전화했고, 그랜드 콩코스 출신 남자가 80도로 맞췄어. 대통령 한 명은 책상에 경고를 남겼고, 당신은 발이 아프고 1월에 땀을 흘리고 있어.
 
 148. ELENA: So is the heat on, or not?
     엘레나: 그래서 난방 켜져 있어, 안 켜져 있어?
