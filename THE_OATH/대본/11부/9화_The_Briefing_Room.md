@@ -7,7 +7,7 @@
 > - 배경: 웨스트 윙 대변인실, 첫 브리핑 15분 전(2037년 2월 2일 월 오후 12시 15분) → 제임스 S. 브레이디 브리핑룸, 준의 첫 브리핑(12시 30분) → 관저 맵 룸, 기자회견 모의 연습(2월 12일 목 오전 9시) → 이스트 룸, 대통령의 첫 기자회견(오전 11시) → 관저 가족 부엌, 평결 소식(같은 날 밤 7시 40분). 늦겨울.
 > - 등장인물: June, Lily, Aisha, Owen Gallagher, Gloria Teng(AP 백악관 출입 수석 기자, 신규), Chet Dawson(반대편 성향 매체 기자, 신규), Rebecca Stone, REPORTER(기자들), Dan, Marty, Frank DeLuca(전화), Elena, Carmen Ortiz(TV), June's mother Mrs. Park(전화·신규)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the press briefing", "the podium", "on the record / on background / off the record", "the front row", "I'll get back to you on that.", "I misspoke.", "We don't comment on ongoing cases.", "a mistrial", "prejudice the jury", "a plea agreement", "a press conference", "the lid"
+> - 이번 화의 핵심 표현: "the podium", "on the record / on background / off the record", "the front row", "I'll get back to you on that.", "I misspoke.", "We don't comment on ongoing cases.", "a mistrial", "take someone at his word", "a rounding error", "a plea agreement", "That's how you lose the next ten.", "the lid"
 > - 복선/연결: 2화 준의 대변인 수락 · 4화 하워드·카르멘 재판 방청 · 8화 다우드·행크 · 10부 15화 딥페이크·보스·51층 · 6부 홀러웨이 위증(2031년 증언) · 17화 레베카 100일 인터뷰
 
 ---
@@ -35,7 +35,7 @@
 007. AISHA: So for two weeks, the heat in the Briefing Room was a concept.
     아이샤: 그러니까 2주 동안 브리핑룸 난방은 개념이었네요.
 
-008. JUNE: Don't say it, please, because if I laugh now, I'll cry at the podium.
+008. JUNE: Don't say it, please. If I laugh now, I'll cry at the podium.
     준: 그 말 하지 마요, 제발. 지금 웃으면 연단에서 울 거예요.
 
 009. AISHA: Facts first. You know what they'll ask about: Okonjo, Hank, Valdoria and the trial.
@@ -56,7 +56,7 @@
 014. LILY: Five minutes left. Your mother texted that she closed the salon again.
     릴리: 5분 남았어요. 어머님이 가게 또 닫으셨다고 문자 왔어요.
 
-015. JUNE: She's closed the salon three times since November, so she's going to go bankrupt from pride.
+015. JUNE: She's closed the salon three times since November. She's going to go bankrupt from pride.
     준: 11월부터 세 번 닫으셨어요. 자랑스러워서 파산하시겠어요.
 
 016. AISHA: Here's my rule: if you don't know, say so, then find out and come back.
@@ -116,7 +116,7 @@
 034. JUNE: I admit he can't keep them alone, because most of them need Congress. That's not weakness, Chet, that's the Constitution.
     준: 혼자선 못 지킨다고 인정하는 거죠. 대부분 의회가 필요하니까요. 그건 약점이 아니에요, 쳇. 그게 헌법이에요.
 
-035. DAWSON: Fair enough, that's a good line, and I'll use it against you later.
+035. DAWSON: Fair enough. That's a good line, and I'll use it against you later.
     도슨: 인정해요. 좋은 대사네요. 나중에 당신한테 불리하게 쓸게요.
 
 036. JUNE: I'd expect nothing less from you. Rebecca, go ahead.
@@ -128,7 +128,7 @@
 038. JUNE: No, and as I said, we don't comment on ongoing cases.
     준: 없습니다. 그리고 말씀드렸듯이 진행 중인 사건엔 논평하지 않습니다.
 
-039. REBECCA: I didn't ask for a comment, I asked for a fact. Has anyone spoken to them?
+039. REBECCA: I didn't ask for a comment. I asked for a fact. Has anyone spoken to them?
     레베카: 논평을 요청한 게 아니라 사실을 물었어요. 누가 얘기했나요?
 
 040. JUNE: That's fair, and the answer is no. No one here has spoken to the prosecutors, because the attorney general told us in writing not to.
@@ -152,8 +152,8 @@
 046. REPORTER: That's exactly what President Harlan used to say, word for word.
     기자: 그건 하를런 대통령이 늘 하던 말 그대로, 토씨 하나 안 틀리네요.
 
-047. JUNE: It was true then, and it's still true, because some sentences outlive presidents.
-    준: 그때 사실이었고 지금도 사실입니다. 어떤 문장은 대통령보다 오래가니까요.
+047. JUNE: It was true then, and it's still true. Some sentences outlive presidents.
+    준: 그때 사실이었고 지금도 사실입니다. 어떤 문장은 대통령보다 오래갑니다.
 
 048. TENG: On the first order about private detention, how many people are in those facilities now?
     텡: 민간 구금에 관한 첫 번째 명령 말인데요, 지금 그 시설들에 몇 명이 있습니까?
@@ -164,7 +164,7 @@
 050. TENG: Thank you, June, that's helpful for my story.
     텡: 감사합니다, 준. 기사에 도움이 됐어요.
 
-051. JUNE: Okay, that's time, so thank you, everyone. Oh, wait, there's one more thing before I go, because I misspoke.
+051. JUNE: Okay, that's time, so thank you, everyone. Oh, wait, there's one more thing before I go. I misspoke.
     준: 자, 시간 됐네요. 감사합니다, 여러분. 아, 잠깐요, 가기 전에 하나 더요. 제가 잘못 말했어요.
 
 052. REPORTER: Huh? What did she get wrong?
@@ -179,8 +179,8 @@
 055. JUNE: Four hundred people are four hundred people, and they're not a rounding error. I'd rather correct it now than read about it in your story tonight.
     준: 4백 명은 4백 명이에요. 반올림 오차가 아니에요. 오늘 밤 기자님 기사에서 읽느니 지금 정정하는 게 나아요.
 
-056. TENG: I've been in this chair nine years, and that's a first, a same-day correction.
-    텡: 이 자리에서 9년인데, 같은 날 정정은 처음이에요.
+056. TENG: I've been in this chair for nine years, and that's the first same-day correction I've ever seen.
+    텡: 이 자리에서 9년인데, 같은 날 정정은 처음 봐요.
 
 057. JUNE: Then I'll try to make it a habit. Thank you, and that's the lid for today.
     준: 그럼 습관으로 만들어 볼게요. 감사합니다. 오늘은 여기까지입니다.
@@ -188,14 +188,14 @@
 058. LILY: You did it in forty-one minutes, with one "I'll get back to you," one correction and zero crying.
     릴리: 해냈어요. 41분 동안 "다시 말씀드리겠습니다" 한 번, 정정 한 번, 울음은 0.
 
-059. JUNE: I'm crying now, but that doesn't count, because the door's closed. What does "the lid" mean again? I said it, but I wasn't sure.
+059. JUNE: I'm crying now, but that doesn't count. The door's closed. What does "the lid" mean again? I said it, but I wasn't sure.
     준: 지금 울어요. 근데 문 닫혔으니까 안 쳐요. '리드'가 뭐였죠? 말해 놓고 확실하지 않았어요.
 
 060. AISHA: It means no more news today, so the reporters can go home, like a lid on a pot.
     아이샤: 오늘 더 이상 뉴스가 없으니 기자들 집에 가도 된다는 뜻이에요. 냄비 뚜껑처럼요.
 
-061. JUNE: Oh good, I used it correctly, because my mother is going to ask.
-    준: 아 다행이다, 제대로 썼네. 엄마가 물어보실 거거든요.
+061. JUNE: Oh, good, I used it correctly. My mother is going to ask.
+    준: 아 다행이다, 제대로 썼네. 엄마가 물어보실 거예요.
 
 062. MARTY: Okay, kid, I'm Rebecca Stone, and I'm in the front row. I've had too much coffee and not enough sleep, so here's my first question.
     마티: 자, 얘야, 난 레베카 스톤이고 맨 앞줄에 있어. 커피는 너무 많이 마셨고 잠은 부족해. 자, 첫 질문 간다.
@@ -206,7 +206,7 @@
 064. MARTY: In my head, she's always in the front row. Mr. President, on Tuesday a man named Voss pleaded guilty in New York.
     마티: 내 머릿속에선 늘 맨 앞줄이야. 대통령님, 화요일에 보스라는 남자가 뉴욕에서 유죄를 인정했습니다.
 
-065. OWEN: That's real, by the way, because it happened Tuesday, and everybody's going to ask.
+065. OWEN: That part's real, by the way. It happened on Tuesday, and everybody's going to ask.
     오언: 그건 진짜예요. 화요일에 있었던 일이라 다들 물어볼 거예요.
 
 066. MARTY: In his plea agreement, the government says "Individual One," a former corrections CEO, paid for the fake video.
@@ -227,25 +227,25 @@
 071. MARTY: Stop right there. Kid, that's correct, but it looks terrible, like you're hiding something.
     마티: 거기서 멈춰. 얘야, 그게 맞긴 한데, 엄청 나쁘게 보여. 뭘 숨기는 것처럼.
 
-072. DAN: So what do I do, when I can't say a word about that jury?
-    댄: 그 배심원단에 대해 한마디도 못 하는데, 그럼 어떻게 해요?
+072. DAN: So what do I do, if I can't say a word about a jury that's still out?
+    댄: 아직 숙의 중인 배심원단에 대해 한마디도 못 하면, 그럼 어떻게 해요?
 
-073. AISHA: You explain why you can't, in plain words. Don't give the reason a lawyer gives, but the reason a person understands.
+073. AISHA: You explain why you can't, in plain words. Not the reason a lawyer gives, but the reason a person understands.
     아이샤: 왜 못 하는지 쉬운 말로 설명하세요. 변호사가 대는 이유 말고, 사람이 알아듣는 이유로요.
 
-074. OWEN: Take ten seconds and no more, because if it's longer, it sounds like a comment.
-    오언: 10초, 그 이상은 안 돼요. 길어지면 논평처럼 들리니까요.
+074. OWEN: Take ten seconds and no more. Any longer, and it sounds like a comment.
+    오언: 10초, 그 이상은 안 돼요. 길어지면 논평처럼 들려요.
 
 075. DAN: Owen, I don't think I can explain the presumption of innocence in ten seconds.
     댄: 오언, 무죄 추정 원칙을 10초 안에 설명할 수 있을 것 같진 않아요.
 
-076. OWEN: You don't have to explain it, you have to show it, and there's a difference.
+076. OWEN: You don't have to explain it. You have to show it, and there's a difference.
     오언: 설명할 필요 없어요. 보여 주셔야죠. 차이가 있어요.
 
 077. AISHA: Dan, Frank's on the phone, and he says it's not about the case.
     아이샤: 댄, 프랭크 전화예요. 사건 얘기 아니래요.
 
-078. FRANK: Kid, Mr. President, whatever. I'm not calling about the case, because I'm not allowed to. I'm calling about something else.
+078. FRANK: Kid, Mr. President, whatever. I'm not calling about the case. I'm not allowed to. I'm calling about something else.
     프랭크: 얘야, 대통령님, 뭐든. 사건 때문에 전화한 거 아니야. 그러면 안 되니까. 다른 걸로 전화한 거야.
 
 079. DAN: What's the something else, Frank, if it isn't the case?
@@ -275,7 +275,7 @@
 087. REPORTER: Whoa, that never happens in here.
     기자: 와, 여기서 그런 일은 절대 없는데.
 
-088. REBECCA: Thank you, Gloria, because that's never happened before. Mr. President, on Tuesday a man named Voss pleaded guilty, and the government says the fake video of you was paid for by a former corrections executive.
+088. REBECCA: Thank you, Gloria. That's never happened to me before. Mr. President, on Tuesday a man named Voss pleaded guilty, and the government says the fake video of you was paid for by a former corrections executive.
     레베카: 고마워요, 글로리아. 이런 적 처음이에요. 대통령님, 화요일에 보스라는 남자가 유죄를 인정했고, 정부는 대통령님 가짜 영상 비용을 전직 교정 회사 임원이 댔다고 밝혔습니다.
 
 089. REBECCA: That description fits a man you once represented, whose trial is in jury deliberations across the river right now. Do you have any comment?
@@ -350,8 +350,8 @@
 112. JUNE: Sir, no, you have the Canadian prime minister at twelve-thirty, so I'm calling it.
     준: 대통령님, 안 돼요. 12시 반에 캐나다 총리 통화가 있어서 제가 끝낼게요.
 
-113. DAN: My press secretary is calling it, because she's in charge of this room and I'm only a guest here. Thank you, everyone.
-    댄: 제 대변인이 끝낸답니다. 이 방은 그녀 담당이고 저는 여기서 손님일 뿐이니까요. 감사합니다, 여러분.
+113. DAN: My press secretary is calling it. She's in charge of this room, and I'm only a guest here. Thank you, everyone.
+    댄: 제 대변인이 끝낸답니다. 이 방은 대변인 담당이고 저는 여기서 손님일 뿐이에요. 감사합니다, 여러분.
 
 114. REPORTER: Thank you, Mr. President!
     기자: 감사합니다, 대통령님!
@@ -365,7 +365,7 @@
 117. DAN: Was it really because of the milk, Marty?
     댄: 정말 우유 때문이었어요, 마티?
 
-118. MARTY: It was everything, but I blame the milk, because everyone needs a villain.
+118. MARTY: It was everything, but I blame the milk. Everyone needs a villain.
     마티: 다 때문이었지. 근데 난 우유 탓을 해. 누구나 악당이 필요하거든.
 
 119. ELENA: Danny, come here and look at the TV. It's Alexandria, and the jury came back.
@@ -374,14 +374,14 @@
 120. DAN: Now? This late at night?
     댄: 지금? 이렇게 늦은 밤에?
 
-121. ELENA: It's seven-forty, and they sent a note at six saying they have a verdict.
+121. ELENA: It's seven-forty, and they sent a note at six saying they had a verdict.
     엘레나: 7시 40분이야. 여섯 시에 평결이 나왔다고 쪽지 보냈대.
 
 122. DAN: I'm going to find out the same way everyone else does, on television. That's what I told Okonjo, with no calls and no early word.
     댄: 다른 사람들이랑 똑같이 텔레비전으로 알 거야. 오콘조한테 그렇게 말했어. 전화도 없이, 미리 듣는 것도 없이.
 
-123. ELENA: Then sit, and I'll hold your hand, because that's not against any rule.
-    엘레나: 그럼 앉아. 손 잡아 줄게. 그건 아무 규칙에도 안 걸리니까.
+123. ELENA: Then sit, and I'll hold your hand. That's not against any rule.
+    엘레나: 그럼 앉아. 손 잡아 줄게. 그건 아무 규칙에도 안 걸리잖아.
 
 124. REPORTER: We're live outside the federal courthouse in Alexandria, where the jury in United States versus Grant Holloway has reached a verdict on three counts.
     기자: 알렉산드리아 연방 법원 앞에서 생중계합니다. 미합중국 대 그랜트 홀러웨이 사건의 배심원단이 세 가지 혐의에 대해 평결에 이르렀습니다.
@@ -398,23 +398,23 @@
 128. ELENA: Danny, you're squeezing my hand really hard.
     엘레나: 대니, 내 손 엄청 세게 쥐고 있어.
 
-129. DAN: Sorry, I'm sorry, because I didn't know I was doing it.
+129. DAN: Sorry, I'm sorry. I didn't know I was doing it.
     댄: 미안, 미안해. 그러는 줄 몰랐어.
 
 130. REPORTER: Outside the courthouse, a woman who has attended every day of the trial is speaking to reporters. Carmen Ortiz. Her son died in a Castellan facility in 2026.
     기자: 법원 밖에서 재판에 매일 참석한 여성이 기자들에게 말하고 있습니다. 카르멘 오르티스. 아들이 2026년 캐슬런 시설에서 숨졌습니다.
 
-131. CARMEN: I sat in the second row for twenty-three days, because I came so somebody from Mateo's side was in the room.
+131. CARMEN: I sat in the second row for twenty-three days. I came so that somebody from Mateo's side would be in the room.
     카르멘: 23일 동안 둘째 줄에 앉았어요. 마테오 쪽 사람이 그 방에 있게 하려고 왔어요.
 
-132. CARMEN: The law worked the same for him today, but it didn't for my son in 2026. Maybe one day it will work the same for everyone. That's all, because I need to go to work.
+132. CARMEN: The law worked the same for him today, but it didn't for my son in 2026. Maybe one day it will work the same for everyone. That's all. I need to go to work.
     카르멘: 오늘은 법이 그 사람한테도 똑같이 작동했지만, 2026년에 제 아들한텐 안 그랬죠. 언젠가는 모두에게 똑같이 작동하겠죠. 그게 다예요. 일하러 가야 해요.
 
 133. ELENA: She's going to work tonight, after all that.
     엘레나: 그 일을 겪고도 오늘 밤 일하러 간대.
 
-134. DAN: Of course she is, because she's cleaned offices in Midtown at night for twenty years.
-    댄: 당연하지. 20년째 미드타운에서 밤에 사무실 청소하시거든.
+134. DAN: Of course she is. She's cleaned offices in Midtown at night for twenty years.
+    댄: 당연하지. 20년째 미드타운에서 밤에 사무실 청소하시잖아.
 
 135. ELENA: Did you see who was in the back row when the camera turned?
     엘레나: 카메라 돌아갈 때 맨 뒷줄에 누구 있었는지 봤어?
@@ -437,10 +437,10 @@
 141. ELENA: So what do you feel right now, Danny?
     엘레나: 그럼 지금 뭘 느끼는데, 대니?
 
-142. DAN: I feel like Carmen. I don't feel like I won, I feel like somebody from Mateo's side was finally in the room, and I wasn't allowed to be.
-    댄: 카르멘처럼 느껴. 이겼다는 느낌이 아니라, 마테오 쪽 누군가가 드디어 그 방에 있었다는 느낌이야. 그리고 나는 거기 있으면 안 됐고.
+142. DAN: I feel like Carmen. It doesn't feel like winning. It feels like somebody from Mateo's side was finally in the room, where I wasn't allowed to be.
+    댄: 카르멘처럼 느껴. 이긴 느낌이 아니라, 마테오 쪽 누군가가 드디어 그 방에 있었다는 느낌이야. 나는 거기 있으면 안 됐고.
 
-143. JUNE: Sir, I'm sorry, it's me on the house line. My mother wants to speak to you, and I told her no, but she called anyway, because she's very hard to say no to.
+143. JUNE: Sir, I'm sorry, it's me on the house line. My mother wants to speak to you, and I told her no, but she called anyway. She's very hard to say no to.
     준: 대통령님, 죄송해요. 관저 전화로 걸었어요. 엄마가 대통령님이랑 통화하고 싶대서 안 된다고 했는데, 그래도 거셨어요. 엄마한텐 안 된다고 하기 정말 어렵거든요.
 
 144. MRS. PARK: Mr. President, I'm June's mother. I watched her today in the salon with twelve customers, and nobody got their nails done.
@@ -449,11 +449,11 @@
 145. DAN: Mrs. Park, she was wonderful. She corrected a number before anyone noticed, and that's rare in Washington.
     댄: 박 여사님, 따님 정말 훌륭했어요. 아무도 알아채기 전에 숫자를 정정했는데, 워싱턴에선 드문 일이에요.
 
-146. MRS. PARK: I know, because I taught her. In the salon, if you charge the wrong price, you fix it before the customer leaves. Before. Not after. Otherwise, they don't come back.
+146. MRS. PARK: I know. I taught her. In the salon, if you charge the wrong price, you fix it before the customer leaves. Before. Not after. Otherwise, they don't come back.
     박 여사: 알아요. 제가 가르쳤거든요. 가게에서 가격을 잘못 받으면 손님이 나가기 전에 고쳐요. 전에. 후에 말고. 안 그러면 다시 안 와요.
 
-147. JUNE: Umma, that's enough, because he has a country to run.
-    준: 엄마, 그만해. 대통령님은 운영할 나라가 있어.
+147. JUNE: Umma, that's enough. He has a country to run.
+    준: 엄마, 그만해. 대통령님은 나라를 운영하셔야 해.
 
 148. MRS. PARK: He has a country, and I have a salon, but it's the same rule. Good night, Mr. President, and eat something.
     박 여사: 대통령님은 나라가 있고 난 가게가 있지만, 같은 규칙이에요. 안녕히 주무세요, 대통령님. 뭐라도 드세요.
