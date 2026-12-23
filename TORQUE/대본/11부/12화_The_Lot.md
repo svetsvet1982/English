@@ -81,7 +81,7 @@
 022. WEN: So you'd be switching sides.
     웬: 그러니까 편을 바꾸는 거네요.
 
-023. VICTORIA: I'd be choosing one, for the first time. At Calloway there weren't sides, there was only the stock price.
+023. VICTORIA: I'd be choosing one, for the first time. At Calloway there weren't sides. There was only the stock price.
     빅토리아: 처음으로 편을 고르는 거죠. 캘러웨이엔 편이 없었어요, 주가만 있었죠.
 
 024. GLORIA: Okay, let's talk money. What do you want?
@@ -135,7 +135,7 @@
 040. SAM: Okay, everybody in the trucks. My dad's been waiting at the lot since nine.
     샘: 좋아요, 다들 트럭에 타요. 아버지가 9시부터 부지에서 기다리고 계세요.
 
-041. STAN: You're late, and I've been here two hours. I talked to a rabbit, who's the only tenant.
+041. STAN: You're late, and I've been here two hours. I talked to a rabbit. He's the only tenant.
     스탠: 늦었다, 두 시간 기다렸어. 토끼랑 얘기했는데, 여기 세입자는 걔뿐이야.
 
 042. SAM: Dad, it's eleven, and you said eleven.
@@ -165,7 +165,7 @@
 050. VICTORIA: I'm the one with the coffee, but not from Calloway anymore.
     빅토리아: 커피 그 사람 맞아요. 근데 이제 캘러웨이는 아니에요.
 
-051. STAN: Sammy told me about your father, at the steel mill in Gary, Indiana, in 1986.
+051. STAN: Sammy told me about your father and the steel mill in Gary, Indiana, in 1986.
     스탠: 새미가 너희 아버지 얘기 해 줬다. 1986년 인디애나 개리 제철소.
 
 052. VICTORIA: It was a memo taped to the time clock, when I was eleven.
@@ -183,8 +183,8 @@
 056. VICTORIA: It was fine, until I read one I didn't write: "Bring everything. Delete this." Then I understood I'd become the memo.
     빅토리아: 괜찮았어요, 제가 안 쓴 메모 하나를 읽기 전까진요. "전부 가져와. 이건 지워." 그때 제가 메모가 됐다는 걸 알았죠.
 
-057. STAN: So what now, do you write a different kind of memo?
-    스탠: 그럼 이제 어쩔 건데, 다른 종류의 메모를 쓰나?
+057. STAN: So what now? You write a different kind of memo?
+    스탠: 그럼 이제 어쩔 건데? 다른 종류의 메모를 쓰나?
 
 058. VICTORIA: No more memos. I'm going to learn to wind copper, and Earl says Patty will be very hard on me.
     빅토리아: 메모는 그만이에요. 구리선 감는 걸 배울 건데, 얼 말로는 패티가 아주 엄하게 할 거래요.
@@ -216,7 +216,7 @@
 067. EARL: That rail spur brought steel to Moraine for forty years. I used to watch the cars come in on night shift.
     얼: 저 철도 지선이 40년 동안 모레인에 강철을 실어 왔어. 야간조 때 화차 들어오는 거 구경하곤 했지.
 
-068. WEN: If it works again, Daesung's laminations from Georgia could come by rail. Cheaper than trucks.
+068. WEN: If it works again, Daesung's laminations from Georgia could come by rail. That's cheaper than trucks.
     웬: 저게 다시 돌아가면 조지아의 대성 적층판을 철도로 받을 수 있어요. 트럭보다 싸요.
 
 069. SAM: We looked at four other sites, two in Springfield, one by the airport, and one in Indiana, and Indiana offered the most money.
@@ -270,7 +270,7 @@
 085. GLORIA: Stan, honey, that's the best business reason I've heard all month.
     글로리아: 스탠, 그게 이번 달에 들은 사업적 이유 중에 최고예요.
 
-086. WEN: There's another reason, which is people. Half our second shift lives within six miles of this fence, and many of their parents worked in that building.
+086. WEN: There's another reason: people. Half our second shift lives within six miles of this fence, and many of their parents worked in that building.
     웬: 이유가 하나 더 있어요, 사람이요. 우리 2교대 절반이 이 울타리에서 6마일 안에 살고, 그 사람들 부모 중 많은 분이 저 건물에서 일했어요.
 
 087. SAM: Then it's here, if the state and the city can meet us halfway. Dad, it's not final until it's in writing.
@@ -307,7 +307,7 @@
     도빈스: 15년간 75퍼센트고, 나머지 25퍼센트는 학군으로 가요. 그게 제 조건이에요, 손주들이 모레인 학교에 다니거든요.
 
 098. SAM: That's a good condition. I'd want the schools paid too, since my apprentices come from those schools.
-    샘: 좋은 조건이네요. 우리 견습생들이 그 학교 출신이라, 저도 학교는 돈을 받았으면 해요.
+    샘: 좋은 조건이네요. 우리 견습생들이 그 학교 출신이라, 저도 학교 몫은 꼭 가야 한다고 생각해요.
 
 099. MARLA: In return, we'd need commitments: two hundred and twenty new full-time jobs by the end of 2029, with an average wage of at least twenty-eight dollars an hour plus benefits. And there'd be a clawback.
     말라: 대신 약속이 필요해요. 2029년 말까지 신규 정규직 220명, 평균 시급 최소 28달러에 복리후생이요. 그리고 환수 조항이 있어요.
@@ -336,7 +336,7 @@
 107. MARLA: The standard language is all or nothing.
     말라: 표준 문구는 전부 아니면 전무예요.
 
-108. VICTORIA: Then here's what I'd suggest, which is proportional. If they reach ninety percent of the jobs, they keep ninety percent of the credit. Calloway got proportional in Lima, and Ferrox should get the same.
+108. VICTORIA: Then here's what I'd suggest: proportional. If they reach ninety percent of the jobs, they keep ninety percent of the credit. Calloway got proportional in Lima, and Ferrox should get the same.
     빅토리아: 그럼 비례 방식을 제안할게요. 일자리의 90퍼센트를 채우면 공제의 90퍼센트를 유지하는 거예요. 캘러웨이는 라이마에서 비례 방식을 받았으니, 페록스도 같은 걸 받아야 해요.
 
 109. MARLA: Calloway got proportional and then closed the warehouse.
@@ -349,7 +349,7 @@
     샘: 키니 씨, 하나만 말하고 그만할게요. 인디애나는 1,200만을 제안했는데, 우린 인디애나 안 가요. 그 숫자는 아셔야 할 것 같아서요.
 
 112. MARLA: You're not going to Indiana? Then why are you telling me?
-    말라: 인디애나 안 간다고요? 그럼 왜 말해 주세요?
+    말라: 인디애나 안 간다고요? 그럼 왜 말씀하시는 거예요?
 
 113. SAM: Because I'd want to know, if I were you. Now, can we talk about the rail spur?
     샘: 내가 당신이라면 알고 싶을 테니까요. 자, 철도 지선 얘기해도 될까요?
@@ -423,7 +423,7 @@
 136. ERIN: That's full circle, honey.
     에린: 한 바퀴 돌아온 거네, 여보.
 
-137. SAM: Wen says it's not a circle, it's a spiral, where you come back to the same place, but higher up.
+137. SAM: Wen says it's not a circle, it's a spiral. You come back to the same place, but higher up.
     샘: 웬은 원이 아니라 나선이래. 같은 자리로 돌아오는데, 더 높은 데로.
 
 138. ERIN: Wen's usually right. Come inside, it's almost ten, and you said you'd be in bed by ten on Mondays.

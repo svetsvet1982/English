@@ -15,7 +15,7 @@
 
 ## 대본
 
-001. EARL: Morning, everybody. Come on and gather around.
+001. EARL: Morning, everybody, come on and gather around.
     얼: 좋은 아침. 다들 모여.
 
 002. SAM: Morning, everybody. Okay, what spins today?
@@ -30,7 +30,7 @@
 005. WEN: It's ready. Testing finished last night.
     웬: 준비됐어요. 어젯밤에 테스트 끝났어요.
 
-006. SAM: Great. Anything else? Tyler, you usually have something.
+006. SAM: Great. Anything else, Tyler? You usually have something.
     샘: 좋아요. 다른 건? 타일러, 너 보통 뭐 하나씩 있잖아.
 
 007. TYLER: Nope, nothing, it's all good.
@@ -123,7 +123,7 @@
 036. SAM: Right, there's some good news. The charter flight from Atlanta landed in Korea this morning, so Mr. Oh, Jihoon, and the other seven are home with their families. They got the cards, and Jayden, Mr. Oh kept yours.
     샘: 맞다, 좋은 소식이 있어요. 애틀랜타에서 출발한 전세기가 오늘 아침 한국에 도착했어요. 오 기사님, 지훈 씨, 나머지 일곱 명이 가족 품으로 돌아갔어요. 카드도 받았고요. 제이든, 오 기사님이 네 카드는 간직하셨대.
 
-037. JAYDEN: He really kept mine? I wrote it really fast.
+037. JAYDEN: He really kept mine, even though I wrote it really fast?
     제이든: 정말요? 제 걸 간직하셨어요? 엄청 급하게 썼는데.
 
 038. SAM: He said, "Young man, good handwriting," which is a big compliment from Mr. Oh.
@@ -141,7 +141,7 @@
 042. WEN: It's your building, Sam.
     웬: 샘 건물이잖아요.
 
-043. SAM: It's your lab, though. How bad is it? I don't mean the blog, I mean you.
+043. SAM: It's your lab, though, so how bad is it? I don't mean the blog, I mean you.
     샘: 그래도 웬 실험실이죠. 얼마나 안 좋아요? 블로그 말고, 웬 말이에요.
 
 044. WEN: Look at my phone. There are sixty-three messages since Wednesday, mostly from numbers I don't know.
@@ -327,7 +327,7 @@
 104. MEGAN: Okay, we're off the record now, so can I tell you something?
     메건: 좋아요. 이제 비공식이에요. 말씀드릴 게 있는데요.
 
-105. SAM: Off the record, then. Go ahead, I'm listening.
+105. SAM: Off the record, then, so go ahead. I'm listening.
     샘: 비공식이요. 말해요, 듣고 있어요.
 
 106. MEGAN: I looked up who registered "Industrial Integrity Watch," and it's hidden behind a privacy service, but the site uses the same web designer as a public relations firm in Washington, the same firm that called me in August.
