@@ -7,7 +7,7 @@
 > - 배경: 오벌 오피스, 입찰 검토(2041년 2월 26일 화 오전 9시) → 브리핑 룸, 준의 브리핑(같은 날 오후 1시) → 오벌 오피스 옆 개인 서재, 카르멘 오르티스(2월 28일 목 오전 7시) → 루스벨트 룸, 결정(같은 날 오전 10시) → 관저 부엌(밤 11시)
 > - 등장인물: Dan, Ben, Leila, Simon Achterberg, Secretary Lena Ortiz-Hale, Secretary Graham Pell, June, Rebecca Stone, Gloria Teng, Carmen Ortiz, Frank(전화), Aisha(전화), Elena, Agent Dana Whitfield
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a bid", "the lowest bidder", "a procurement", "a bid protest", "a conflict of interest", "a loophole", "an executive order", "debarment", "the letter of the law vs. the spirit of the law", "a verdict"
+> - 이번 화의 핵심 표현: "a bid", "the lowest bidder", "a procurement", "a bid protest", "a conflict of interest", "a loophole", "an executive order", "recuse", "the letter of the law vs. the spirit of the law", "a verdict"
 > - 복선/연결: 1부 Project Thrift·리지필드·마테오 오르티스 · 6부 카르멘의 신발 상자 · 14부 3·8·9화 배스천(계약 2043년 만료·갱신 없음, 영리 신규 계약 금지) · 13부 18화 홀러웨이 '개인 1' 기소 · 2화 펠의 군 주거 · 7화 감염병 조기 경보
 
 ---
@@ -26,7 +26,7 @@
 004. DAN: How can anyone open a center in nineteen days?
     댄: 어떻게 19일 만에 센터를 열 수 있어요?
 
-005. ORTIZ-HALE: It's because they already have the buildings, and they're empty. Their detention contracts are shrinking under the new law, and they can't renew them, so they have beds with nobody in them.
+005. ORTIZ-HALE: They already have the buildings, and the buildings are empty. Their detention contracts are shrinking under the new law and can't be renewed, so they have beds with nobody in them.
     오르티스헤일: 이미 건물이 있거든요. 빈 건물이요. 새 법 때문에 구금 계약이 줄고 있고 갱신도 못 하니까, 사람 없는 침대가 있는 거예요.
 
 006. LEILA: Of course they do. We emptied their buildings, and now they want us to fill them.
@@ -77,17 +77,17 @@
 021. DAN: A conflict? Does that work against them, or for them?
     댄: 충돌이요? 그게 그쪽한테 불리한 거예요, 유리한 거예요?
 
-022. SIMON: Both, depending on who's talking. Bastion will say you hate them because of what you saw. Your critics will say you're punishing them for your own past.
-    사이먼: 누가 말하느냐에 따라 둘 다요. 배스천은 대통령님이 본 것 때문에 자기들을 싫어한다고 할 거예요. 비판하는 쪽은 자기 과거 때문에 그들을 벌한다고 할 거고요.
+022. SIMON: Both, depending on who's talking. Bastion will say you hate them over what you saw. Your critics will say you're punishing them for your own past.
+    사이먼: 누가 말하느냐에 따라 둘 다요. 배스천은 대통령님이 본 것 때문에 자기들을 싫어한다고 할 거예요. 비판하는 쪽은 대통령님이 자기 과거 때문에 그들을 벌한다고 할 거고요.
 
 023. DAN: And what does the law actually say about that?
     댄: 그럼 법은 실제로 그것에 대해 뭐라고 해요?
 
-024. SIMON: The law doesn't make you recuse, because you're the president. But you can't just say "Not Bastion" because you don't like them, since that's not how a procurement works.
+024. SIMON: As president, you aren't required to recuse yourself. But you can't just say "Not Bastion" because you don't like them. That's not how a procurement works.
     사이먼: 대통령이시니까 법이 회피를 요구하진 않아요. 하지만 싫다는 이유로 그냥 "배스천은 안 돼"라고 할 순 없어요. 조달은 그렇게 안 돌아가거든요.
 
-025. BEN: A procurement means the rules for how the government buys things, which are very boring and very important.
-    벤: 조달은 정부가 물건을 사는 규칙이에요. 아주 지루하고 아주 중요하죠.
+025. BEN: A procurement is the way the government buys things, and the rules for it are very boring and very important.
+    벤: 조달은 정부가 물건을 사는 방식이에요. 그 규칙은 아주 지루하고 아주 중요하죠.
 
 026. SIMON: If you reject the lowest bid for no lawful reason, Bastion files a bid protest, which is a formal complaint. They'd probably win, and the refugees would wait longer.
     사이먼: 법적 이유 없이 최저가 입찰을 거부하면 배스천이 입찰 이의, 즉 공식 항의를 제기해요. 아마 이길 거고, 난민들은 더 오래 기다리게 되죠.
@@ -107,11 +107,11 @@
 031. ORTIZ-HALE: It's Royce Kendrick, who came from a hotel company, and he's asked to meet you.
     오르티스헤일: 호텔 회사 출신인 로이스 켄드릭이요. 대통령님을 만나고 싶대요.
 
-032. SIMON: And the answer is no, because presidents don't meet bidders, not even to say no.
+032. SIMON: And the answer is no. Presidents don't meet bidders, not even to say no.
     사이먼: 답은 '안 된다'예요. 대통령은 입찰자를 안 만나요. 거절하려고 해도요.
 
-033. DAN: Then he can write me a letter, because everybody can write me a letter.
-    댄: 그럼 편지를 쓰면 되죠. 누구나 나한테 편지를 쓸 수 있으니까.
+033. DAN: Then he can write me a letter. Anybody can write me a letter.
+    댄: 그럼 편지를 쓰면 되죠. 누구나 나한테 편지를 쓸 수 있어요.
 
 034. BEN: He already did, and it's polite. It says "dignity" four times.
     벤: 벌써 썼어요. 정중하고, '존엄'이 네 번 나와요.
@@ -125,7 +125,7 @@
 037. TENG: June, the jury in Alexandria returned a verdict this morning: Grant Holloway is guilty on three counts of paying for the 2036 deepfake video. Does the President have a reaction?
     텡: 준, 알렉산드리아 배심이 오늘 아침 평결을 냈어요. 그랜트 홀러웨이가 2036년 딥페이크 영상 비용을 댄 세 건 모두 유죄예요. 대통령 반응이 있나요?
 
-038. JUNE: No, because the President doesn't comment on criminal cases. It's been his rule since day one.
+038. JUNE: No. The President doesn't comment on criminal cases, and that's been his rule since day one.
     준: 없어요. 대통령님은 형사 사건에 논평 안 하세요. 첫날부터의 원칙이에요.
 
 039. TENG: Even when the case is about a fake video of him?
@@ -134,8 +134,8 @@
 040. JUNE: Especially then. He said, quote, "When the case is about me, the best thing I can do is nothing," end quote.
     준: 특히 그럴 때요. 인용할게요. "사건이 나에 관한 것일 때 내가 할 수 있는 최선은 아무것도 안 하는 것이다." 인용 끝.
 
-041. REBECCA: Rebecca Stone, with a different question. Bastion bid on the refugee centers using Holloway's old buildings, so is the White House considering it?
-    레베카: 레베카 스톤입니다. 다른 질문이요. 배스천이 홀러웨이의 옛 건물로 난민 센터 입찰에 들어왔는데, 백악관이 검토 중인가요?
+041. REBECCA: Rebecca Stone, with a different question. Bastion has bid on the refugee centers with Holloway's old buildings. Is the White House considering that bid?
+    레베카: 레베카 스톤입니다. 다른 질문이요. 배스천이 홀러웨이의 옛 건물로 난민 센터 입찰에 들어왔는데, 백악관이 그 입찰을 검토 중인가요?
 
 042. JUNE: Homeland Security is reviewing three bids, and there's a process. The President hasn't decided anything.
     준: 국토안보부가 입찰 세 건을 검토 중이고, 절차가 있어요. 대통령님은 아무것도 결정하지 않으셨어요.
@@ -173,7 +173,7 @@
 053. CARMEN: Mr. President, I came straight from cleaning, so I'm sorry about the shoes.
     카르멘: 대통령님, 청소 끝나고 바로 와서 신발이 이래요. 죄송해요.
 
-054. DAN: Mrs. Ortiz, please sit down, because your shoes are fine. Have you eaten?
+054. DAN: Mrs. Ortiz, please sit down. Your shoes are fine. Have you eaten?
     댄: 오르티스 부인, 앉으세요. 신발 괜찮아요. 식사는 하셨어요?
 
 055. CARMEN: Your mother asked me that on the phone last night, and then she told me to ask you. So, have you eaten?
@@ -191,13 +191,13 @@
 059. DAN: It's one of four sites in their bid, and nothing's been decided.
     댄: 입찰서의 부지 네 곳 중 하나예요. 결정된 건 없어요.
 
-060. CARMEN: I know, and I'm not here to ask you for anything. I want you to know that first, because I never ask you for anything.
+060. CARMEN: I know, and I'm not here to ask you for anything. I want you to know that first. I never ask you for anything.
     카르멘: 알아요. 뭘 부탁하러 온 게 아니에요. 그걸 먼저 아셨으면 해요. 전 대통령님한테 뭘 부탁한 적 없잖아요.
 
 061. DAN: No, you never have, not once in sixteen years.
     댄: 없죠. 16년 동안 한 번도요.
 
-062. CARMEN: I'm here so you see my face when you decide, and that's all, because somebody in this building should see a face. The bid has numbers, but numbers don't have faces, and numbers don't clean banks.
+062. CARMEN: I'm here so you see my face when you decide, and that's all. Somebody in this building should see a face. The bid has numbers, but numbers don't have faces, and numbers don't clean banks.
     카르멘: 결정하실 때 제 얼굴을 보시라고 온 거예요. 그게 다예요. 이 건물의 누군가는 얼굴을 봐야 하잖아요. 입찰서엔 숫자가 있지만, 숫자엔 얼굴이 없고 은행 청소도 안 하죠.
 
 063. DAN: I see it.
@@ -206,8 +206,8 @@
 064. CARMEN: Mateo would be forty this year, and I still count. The Bastion contracts end in 2043, and I count that too. In two more years, the last one is gone.
     카르멘: 마테오가 올해 마흔이 됐을 거예요. 아직 세요. 배스천 계약은 2043년에 끝나는데, 그것도 세요. 2년 더 지나면 마지막 계약도 없어져요.
 
-065. CARMEN: And now they want a new one, with children, in his building, maybe on the same floor. I don't know which floor, because nobody ever told me.
-    카르멘: 그런데 이제 아이들을 데리고, 그 애 건물에서, 어쩌면 같은 층에서 새 계약을 원하네요. 어느 층인지 몰라요. 아무도 말해 준 적이 없거든요.
+065. CARMEN: And now they want a new one, with children, in his building, maybe on the same floor. I don't know which floor. Nobody ever told me.
+    카르멘: 그런데 이제 그 애 건물에서, 어쩌면 같은 층에서 아이들을 데리고 새 계약을 하겠다네요. 어느 층인지 몰라요. 아무도 말해 준 적이 없거든요.
 
 066. DAN: It was the second floor, in the east wing, Room two-fourteen.
     댄: 2층, 동쪽 동, 214호였어요.
@@ -221,7 +221,7 @@
 069. CARMEN: Two-fourteen.
     카르멘: 214호.
 
-070. CARMEN: Thank you, because nobody ever gave me the room before. It's not a small thing.
+070. CARMEN: Thank you. Nobody ever gave me the room number before, and that's not a small thing.
     카르멘: 고마워요. 아무도 방 번호를 준 적이 없었거든요. 작은 일이 아니에요.
 
 071. DAN: Mrs. Ortiz, can I ask you something? You don't have to answer it.
@@ -236,22 +236,22 @@
 074. CARMEN: Nothing is enough, Mr. President, because Mateo is still dead. But empty is better than full, because empty means nobody else's son.
     카르멘: 충분한 건 없어요, 대통령님. 마테오는 여전히 죽었으니까요. 하지만 빈 게 찬 것보다 나아요. 비어 있으면 다른 누구의 아들도 아니니까요.
 
-075. CARMEN: I have to go, because I clean a bank on Thursdays at noon. The bank doesn't know I've been to the White House, so please don't tell them, or they'd ask questions.
-    카르멘: 가 봐야 해요. 목요일 정오엔 은행 청소를 하거든요. 은행은 제가 백악관에 온 줄 몰라요. 말하지 마세요. 질문할 거예요.
+075. CARMEN: I have to go. I clean a bank on Thursdays at noon. The bank doesn't know I've been to the White House, so please don't tell them, or they'll ask questions.
+    카르멘: 가 봐야 해요. 목요일 정오엔 은행 청소를 하거든요. 은행은 제가 백악관에 온 줄 몰라요. 말하지 마세요. 이것저것 물어볼 거예요.
 
 076. DAN: Mrs. Ortiz, thank you for coming all this way.
     댄: 오르티스 부인, 이 먼 길 와 주셔서 고마워요.
 
-077. CARMEN: Please eat something, because your mother will ask me tonight.
+077. CARMEN: Please eat something. Your mother is going to ask me tonight.
     카르멘: 뭐 좀 드세요. 오늘 밤 어머님이 저한테 물어보실 거예요.
 
 078. BEN: It's ten a.m. in the Roosevelt Room, sir, with Simon, Lena, Leila, and the Secretary of Defense. You asked for Graham, but he doesn't know why.
     벤: 오전 10시, 루스벨트 룸입니다. 대통령님, 사이먼, 레나, 레일라, 그리고 국방장관님이에요. 그레이엄을 부르셨는데, 본인은 이유를 몰라요.
 
-079. PELL: I never know why, Ben, I just come, which is a military habit.
+079. PELL: I never know why, Ben. I just show up, which is a military habit.
     펠: 난 늘 이유를 몰라, 벤. 그냥 와. 군인 버릇이지.
 
-080. DAN: Simon, I'm not going to say "Not Bastion," because you told me I can't.
+080. DAN: Simon, I'm not going to say "Not Bastion." You told me I can't.
     댄: 사이먼, "배스천은 안 돼"라고 하지 않을게요. 그럴 수 없다고 했잖아요.
 
 081. SIMON: Thank you, sir, for listening to your lawyer for once.
@@ -284,11 +284,11 @@
 090. DAN: If you write it down, somebody has to honor it.
     댄: 적어 두면 누군가는 지켜야 하죠.
 
-091. ORTIZ-HALE: Sir, this doesn't fix the time problem, because the nonprofits need six to ten weeks and the planes land in three.
+091. ORTIZ-HALE: Sir, this doesn't fix the time problem. The nonprofits need six to ten weeks, and the planes land in three.
     오르티스헤일: 대통령님, 이걸로 시간 문제는 안 풀려요. 비영리 단체들은 6주에서 10주가 필요한데, 비행기는 3주 뒤에 내려요.
 
-092. DAN: Graham, that's why you're here, because of your one thing, military housing.
-    댄: 그레이엄, 그래서 당신이 여기 있는 거예요. 당신의 하나, 군 주거 때문에요.
+092. DAN: Graham, that's why you're here: your one thing, military housing.
+    댄: 그레이엄, 그래서 여기 와 달라고 한 거예요. 그레이엄의 하나, 군 주거 때문에요.
 
 093. PELL: You mean the mold and the broken heat. Yes, sir, I remember my one thing.
     펠: 곰팡이랑 고장 난 난방 말씀이군요. 네, 대통령님, 제 하나 기억합니다.
@@ -320,7 +320,7 @@
 102. DAN: Then put a note on every radiator in Valdorian, with "Fixed by" and a name.
     댄: 그럼 라디에이터마다 발도리아어로 "고친 사람"이랑 이름을 적은 쪽지를 붙여요.
 
-103. LEILA: Marisol names her radiators, which Aisha told me about.
+103. LEILA: Aisha told me that Marisol names her radiators.
     레일라: 마리솔은 라디에이터에 이름을 붙인대요. 아이샤가 말해 줬어요.
 
 104. AISHA: Sir, it's Aisha, and I'm not calling about work, I'm calling about radiators. Leila texted me, and Marisol wants to help name them.
@@ -356,13 +356,13 @@
 114. BEN: Sir, Kendrick has already put out a statement. "Bastion will review its options." That means they'll protest.
     벤: 대통령님, 켄드릭이 벌써 성명을 냈어요. "배스천은 선택지를 검토할 것이다." 이의를 제기하겠다는 뜻이에요.
 
-115. DAN: Let them protest, because everybody gets a lawyer.
+115. DAN: Let them protest. Everybody gets a lawyer.
     댄: 이의 제기하라고 해요. 누구에게나 변호사는 있으니까.
 
 116. SIMON: Even Bastion, sir, after everything they did?
     사이먼: 그 모든 일을 하고도 배스천까지요, 대통령님?
 
-117. DAN: Especially Bastion, because that's the whole system. A man I used to work for said that, and he was right about that part.
+117. DAN: Especially Bastion. That's the whole system. A man I used to work for said that, and he was right about that part.
     댄: 특히 배스천이요. 그게 제도 전부예요. 예전에 내가 모시던 분이 한 말인데, 그 부분은 맞았죠.
 
 118. ELENA: It's eleven p.m., Danny, and I can see you signed something today with a face in front of you.
@@ -401,7 +401,7 @@
 129. DAN: Everybody in this house seems to say that now.
     댄: 이 집에선 이제 다들 그 말을 하는 것 같네.
 
-130. ELENA: That's because it's a good house. Eat, because I have something to show you after.
+130. ELENA: That's because it's a good house. Eat. I have something to show you after.
     엘레나: 좋은 집이니까 그렇지. 먹어. 다 먹고 보여 줄 게 있어.
 
 131. DAN: What is it?
@@ -425,8 +425,8 @@
 137. DAN: Is it something, or is it nothing?
     댄: 뭔가 있는 거야, 아무것도 아닌 거야?
 
-138. ELENA: Probably not, because most of these are nothing, like a bad flu or a water problem. But young and healthy bothers me, since pneumonia likes the old.
-    엘레나: 아마 아닐 거야. 대부분은 독한 독감이나 수질 문제 같은 거지. 하지만 젊고 건강하다는 게 신경 쓰여. 폐렴은 노인을 좋아하거든.
+138. ELENA: Probably nothing. Most of these turn out to be a bad flu or a water problem. But young and healthy bothers me, since pneumonia usually goes after the old.
+    엘레나: 아마 아무것도 아닐 거야. 대부분은 독한 독감이나 수질 문제로 밝혀지거든. 하지만 젊고 건강하다는 게 신경 쓰여. 폐렴은 보통 노인한테 걸리거든.
 
 139. DAN: What do you want me to do about it, Elena?
     댄: 그거 가지고 내가 뭘 했으면 좋겠어, 엘레나?
@@ -449,20 +449,20 @@
 145. DAN: Elena, should I be the one to call someone?
     댄: 엘레나, 내가 누구한테 전화해야 해?
 
-146. ELENA: No, because you're the president, and if you call, it becomes news. If I call, it's a doctor asking a doctor a question, so let me ask the question first.
+146. ELENA: No. You're the president, and if you call, it becomes news. If I call, it's a doctor asking a doctor a question, so let me ask the question first.
     엘레나: 아니. 당신은 대통령이라 당신이 전화하면 뉴스가 돼. 내가 전화하면 의사가 의사한테 질문하는 거고. 그러니까 내가 먼저 질문할게.
 
 147. DAN: And who are you going to call this late at night?
     댄: 이 밤늦게 누구한테 걸 건데?
 
-148. ELENA: I'll call a friend from residency who works at the CDC in Atlanta now. She'll be awake, because we were both bad at sleeping.
-    엘레나: 레지던트 때 친구한테. 지금 애틀랜타 질병통제예방센터에서 일해. 깨어 있을 거야. 우리 둘 다 잠을 잘 못 잤거든.
+148. ELENA: I'll call a friend from residency who works at the CDC in Atlanta now. She'll be awake. We were both always bad at sleeping.
+    엘레나: 레지던트 때 친구한테. 지금 애틀랜타 질병통제예방센터에서 일해. 깨어 있을 거야. 우리 둘 다 원래 잠을 잘 못 잤거든.
 
 149. DAN: Tell me what she says, whatever time it is.
     댄: 몇 시든 그 친구가 뭐라는지 말해 줘.
 
 150. DAN: Let me say it plain. This morning a mother asked for nothing and got a room number fifteen years late. Tonight my wife read one post from across the ocean, and she's asking the question first.
-    댄: 쉽게 말할게. 오늘 아침 한 어머니가 아무것도 부탁하지 않고 15년 늦게 방 번호를 받았어. 오늘 밤 내 아내는 바다 건너에서 온 게시물 하나를 읽고, 질문을 먼저 하고 있어.
+    댄: 쉽게 말할게요. 오늘 아침 한 어머니가 아무것도 부탁하지 않고 15년 늦게 방 번호를 받았어요. 오늘 밤 제 아내는 바다 건너에서 온 게시물 하나를 읽고, 질문을 먼저 하고 있어요.
 
 ---
 
