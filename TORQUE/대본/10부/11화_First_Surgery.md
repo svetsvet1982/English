@@ -24,13 +24,13 @@
 003. SAM: You took the day off, and you never take a day off.
     샘: 휴가 냈네. 당신 휴가 절대 안 내잖아.
 
-004. ERIN: I took the day off so I could sit in the gallery like a normal person. Not as a nurse, but as a wife whose husband built something.
+004. ERIN: I took the day off so I could sit in the gallery like a normal person, not as a nurse, but as a wife whose husband built something.
     에린: 보통 사람처럼 관찰석에 앉으려고 휴가 냈어. 간호사가 아니라, 남편이 뭘 만든 아내로서.
 
 005. SAM: As a wife whose husband built a little piece of something.
     샘: 남편이 뭔가의 작은 조각을 만든 아내로서.
 
-006. ERIN: Don't do that, and don't make it small so it doesn't hurt if it goes wrong.
+006. ERIN: Don't do that. Don't make it small so it won't hurt if it goes wrong.
     에린: 그러지 마. 잘못되면 덜 아프려고 작게 말하지 마.
 
 007. SAM: How did you know that's what I was doing?
@@ -39,17 +39,17 @@
 008. ERIN: It's been twenty-two years, Sam. I know what your face does before you lose a customer.
     에린: 22년이야, 샘. 고객 잃기 전에 당신 얼굴이 어떻게 되는지 알아.
 
-009. KARIM: Good morning, and you're both here, good. Mr. Kowalski, did you sleep?
+009. KARIM: Good morning, and good, you're both here. Mr. Kowalski, did you sleep?
     카림: 좋은 아침이에요. 두 분 다 오셨네요, 좋아요. 코왈스키 대표님, 주무셨어요?
 
-010. SAM: About three hours, and I dreamed about Betsy, so how about you?
+010. SAM: About three hours, and I dreamed about Betsy. How about you?
     샘: 세 시간쯤요. 그리고 베치 꿈을 꿨어요. 박사님은요?
 
-011. KARIM: About the same. I used to sleep perfectly before surgery. But now that I'm not the one operating, I don't sleep at all.
+011. KARIM: About the same. I used to sleep perfectly before surgery, but now that I'm not the one operating, I don't sleep at all.
     카림: 비슷해요. 예전엔 수술 전에 아주 잘 잤는데, 이제 제가 수술하는 사람이 아니니까 한숨도 못 자네요.
 
-012. ERIN: That's the family side of the door. Welcome, because it's worse over here.
-    에린: 그게 문 바깥, 가족 쪽이에요. 환영해요. 이쪽이 더 힘들거든요.
+012. ERIN: Welcome to the family side of the door. It's worse over here.
+    에린: 문 바깥, 가족 쪽에 온 걸 환영해요. 이쪽이 더 힘들거든요.
 
 013. KARIM: Mrs. Kowalski, I believe you. I stood on the other side for twelve years and never understood what it was like over here until I stopped.
     카림: 코왈스키 부인, 믿어요. 12년 동안 문 안쪽에 서 있었는데, 그만두고 나서야 이쪽이 어떤지 알게 됐어요.
@@ -81,13 +81,13 @@
 022. GENE: She's grading papers in the hospital gown. She has twenty-six essays on "The Great Gatsby" due back on Friday. She says anesthesia is no excuse.
     진: 환자복 입고 시험지 채점하고 있어요. 금요일까지 돌려줘야 할 《위대한 개츠비》 에세이가 스물여섯 개인데, 마취는 핑계가 안 된대요.
 
-023. SAM: That's Mrs. Patterson, because Lily said she never accepted an excuse in four years.
+023. SAM: That's Mrs. Patterson. Lily says she never accepted an excuse in four years.
     샘: 패터슨 선생님답네요. 릴리 말로는 4년 동안 핑계를 한 번도 안 받아 주셨대요.
 
 024. GENE: She wants to see you. She asked the nurse if the "Ferrox man" could come in for one minute, and the nurse said one minute.
     진: 당신 보고 싶대요. 간호사한테 '페록스 아저씨'가 1분만 들어와도 되냐고 물었더니 1분이래요.
 
-025. CAROL: Mr. Kowalski, come here and sit. I only have one minute and I've been planning what to say since February.
+025. CAROL: Mr. Kowalski, come here and sit. I only have one minute, and I've been planning what to say since February.
     캐럴: 코왈스키 씨, 이리 와서 앉아요. 1분밖에 없는데 2월부터 무슨 말 할지 계획했거든요.
 
 026. SAM: Mrs. Patterson, how are you feeling?
@@ -129,25 +129,25 @@
 038. MARSH: Exactly like that. Carol, you'll go to sleep, and when you wake up, part of your colon will be gone, and so will the cancer, I hope. Do you have any questions?
     마시: 딱 그렇게요. 캐럴, 이제 잠드실 거고, 깨어나면 대장 일부가 없어져 있을 거예요. 암도요, 그러길 바라요. 질문 있으세요?
 
-039. CAROL: Just one, which is whether I can bring the essays.
+039. CAROL: Just one: can I bring the essays with me?
     캐럴: 하나만요. 에세이 가져가도 돼요?
 
 040. MARSH: No, you can't.
     마시: 안 돼요.
 
-041. KARIM: Okay, this is the gallery, where you can see everything through the glass, and the screen on the left shows what the surgeon sees through the camera. The screen on the right shows the arms.
+041. KARIM: Okay, this is the gallery, where you can see everything through the glass. The screen on the left shows what the surgeon sees through the camera, and the screen on the right shows the arms.
     카림: 자, 여기가 관찰석이에요. 유리 너머로 다 보여요. 왼쪽 화면은 외과의가 카메라로 보는 장면이고, 오른쪽 화면은 팔들이에요.
 
 042. SAM: Where's Owen? I thought he'd be up here with us.
     샘: 오언은 어디 있어요? 여기 우리랑 같이 있을 줄 알았는데.
 
-043. KARIM: Down there by the wall in blue scrubs, as our company representative. He can't touch the patient. But he's there if the surgical team has a question about the robot.
+043. KARIM: Down there by the wall in blue scrubs, as our company representative. He can't touch the patient, but he's there if the surgical team has a question about the robot.
     카림: 저 아래 벽 옆에 파란 수술복이요. 저희 회사 담당자로 있는 거예요. 환자는 못 만지지만, 수술팀이 로봇에 대해 질문이 있을 때를 위해 있어요.
 
-044. ERIN: The circulating nurse is Pam, whom I know. She's the best in the building. Carol's in good hands.
+044. ERIN: The circulating nurse is Pam, and I know her. She's the best in the building, so Carol's in good hands.
     에린: 순회 간호사가 팸인데, 아는 사람이에요. 이 건물에서 최고니까 캐럴은 좋은 손에 맡겨졌어요.
 
-045. SAM: What are they doing now that everyone stopped?
+045. SAM: Everyone just stopped, so what are they doing now?
     샘: 다들 멈췄는데 지금 뭐 하는 거예요?
 
 046. KARIM: That's the time-out, where everyone stops before the first cut. They say the patient's name, the procedure, and which side of the body out loud, and everyone has to agree.
@@ -156,10 +156,10 @@
 047. SAM: That's like reading the logbook out loud.
     샘: 기록 대장을 소리 내서 읽는 거랑 같네요.
 
-048. KARIM: Exactly like that, and in plain English, it's a moment to make sure nobody's about to make a very confident mistake.
+048. KARIM: Exactly like that. In plain English, it's a moment to make sure nobody's about to make a very confident mistake.
     카림: 딱 그거예요. 쉬운 말로 하면, 아무도 아주 자신만만한 실수를 하려는 게 아닌지 확인하는 순간이에요.
 
-049. ERIN: She's under anesthesia now. Look at the monitor, with a heart rate of seventy-two, good pressure, and oxygen at ninety-nine. She's sleeping like a baby.
+049. ERIN: She's under anesthesia now. Look at the monitor: heart rate seventy-two, good pressure, and oxygen at ninety-nine. She's sleeping like a baby.
     에린: 이제 마취됐어요. 모니터 봐요. 심박수 72, 혈압 좋고, 산소 99. 아기처럼 자고 있어.
 
 050. SAM: You can read that from up here, through the glass?
@@ -171,7 +171,7 @@
 052. KARIM: Now they make four small openings, each about the size of a fingertip. Then they bring the robot in and attach the arms, which we call docking.
     카림: 이제 손가락 끝 크기쯤 되는 작은 구멍 네 개를 내요. 그다음에 로봇을 들여와서 팔을 연결하는데, 그걸 도킹이라고 해요.
 
-053. SAM: The arms are moving, and that's arm two, the elbow, which is M-zero-one-four.
+053. SAM: The arms are moving. That's arm two, the elbow, and that's M-zero-one-four.
     샘: 팔이 움직여요. 저게 2번 팔 팔꿈치, M-014예요.
 
 054. ERIN: You know the serial number?
@@ -198,7 +198,7 @@
 061. SAM: Nothing. It's just... moving. Smooth. No hiccup. No jump.
     샘: 아무것도요. 그냥... 움직여요. 부드럽게요. 딸꾹질도 없고, 튀는 것도 없고.
 
-062. KARIM: No hiccup. In February, in my lab, you saw the hiccup on the big screen, magnified twenty times, and this screen is magnified ten. If it were there, you'd see it.
+062. KARIM: No hiccup. In February, in my lab, you saw the hiccup on the big screen, magnified twenty times. This screen is magnified ten, so if it were there, you'd see it.
     카림: 딸꾹질 없음. 2월에 제 연구소에서 스무 배 확대한 큰 화면으로 딸꾹질 보셨죠. 이 화면은 열 배니까, 있었다면 보였을 거예요.
 
 063. ERIN: Sam, breathe. You stopped breathing again.
@@ -216,7 +216,7 @@
 067. SAM: What's around them that she can't touch?
     샘: 주변에 건드리면 안 되는 게 뭐예요?
 
-068. KARIM: The ureter, which carries urine from the kidney, and the duodenum, part of the small intestine, and if she touches either one by mistake, Carol has a very bad month.
+068. KARIM: The ureter, which carries urine from the kidney, and the duodenum, part of the small intestine. If she touches either one by mistake, Carol has a very bad month.
     카림: 신장에서 소변을 나르는 요관이랑 소장의 일부인 십이지장이요. 실수로 둘 중 하나라도 건드리면 캐럴은 아주 끔찍한 한 달을 보내게 돼요.
 
 069. ERIN: That's where your eight degrees and nine microns matter.
@@ -228,13 +228,13 @@
 071. ERIN: You said them in your sleep, twice.
     에린: 잠꼬대로 두 번이나 말했어.
 
-072. KARIM: She's dissecting around the artery now, very close to the duodenum, a few millimeters, and this is the moment a surgeon's hand shakes, if it's going to shake.
+072. KARIM: She's dissecting around the artery now, just a few millimeters from the duodenum. This is the moment a surgeon's hand shakes, if it's going to shake.
     카림: 지금 동맥 주변을 박리하고 있어요. 십이지장까지 몇 밀리미터밖에 안 돼요. 손이 떨릴 거라면 지금 이 순간 떨리는 거예요.
 
 073. SAM: Is that why you stopped, a moment like this one?
     샘: 이런 순간 때문에 그만두신 거예요?
 
-074. KARIM: This exact moment, with a different patient, a gallbladder, when my hand moved half a millimeter, and nothing happened, but I knew. Watch arm two.
+074. KARIM: This exact moment, with a different patient and a gallbladder. My hand moved half a millimeter, and nothing happened, but I knew. Watch arm two.
     카림: 바로 이 순간이요. 다른 환자, 쓸개 수술이었는데 손이 0.5밀리 움직였어요. 아무 일도 없었지만 전 알았죠. 2번 팔 보세요.
 
 075. SAM: It's not moving, it's holding, like a heron in the water.
@@ -243,7 +243,7 @@
 076. ERIN: Wait, what's that? There's blood on the screen.
     에린: 잠깐, 저거 뭐야? 화면에 피가 있어.
 
-077. KARIM: A small vessel is bleeding, but look at Dr. Marsh, because she's calm. Watch what she does.
+077. KARIM: A small vessel is bleeding, but look at Dr. Marsh. She's calm, so watch what she does.
     카림: 작은 혈관에서 출혈이 났어요. 근데 마시 선생님 보세요, 침착하잖아요. 뭘 하는지 보세요.
 
 078. SAM: The left arm is holding the tissue back without moving, and the right arm is going in with a clip, slowly, slowly.
@@ -261,13 +261,13 @@
 082. SAM: Something's beeping down there. What's that beep, and is that us?
     샘: 저 아래 뭐가 삐 소리 내요. 저 소리 뭐예요? 우리예요?
 
-083. ERIN: Sam, that's the anesthesia machine, and that's the "I'm fine" beep. She's due for another dose, and you learn the difference.
+083. ERIN: Sam, that's the anesthesia machine, and that's the "I'm fine" beep, because she's due for another dose. You learn the difference.
     에린: 샘, 그건 마취기야. 약 한 번 더 들어갈 때 됐다는 '괜찮아' 삐 소리야. 차이를 배우게 돼.
 
 084. SAM: The "I'm fine" beep, huh.
     샘: '괜찮아' 삐 소리라.
 
-085. ERIN: You taught me that, you know, not in so many words. I learned it by watching you listen to Betsy all these years. It's the same thing.
+085. ERIN: You taught me that, you know, though not in so many words. I learned it by watching you listen to Betsy all these years. It's the same thing.
     에린: 사실 당신이 가르쳐 준 거야. 말로 한 건 아니고, 몇 년 동안 당신이 베치 소리 듣는 걸 보면서. 같은 거거든.
 
 086. KARIM: Wait, Dr. Marsh is pausing, and she's saying something to Owen.
@@ -294,13 +294,13 @@
 093. SAM: So the robot is telling the truth.
     샘: 로봇이 사실을 말해 준다라.
 
-094. KARIM: The old motors had so much cogging that we had to filter the force signal heavily. Surgeons felt less, but with your motors the signal is cleaner. She's feeling more than she's used to.
+094. KARIM: The old motors had so much cogging that we had to filter the force signal heavily, so surgeons felt less. With your motors the signal is cleaner, and she's feeling more than she's used to.
     카림: 예전 모터는 코깅이 심해서 힘 신호를 강하게 걸러야 했고, 그래서 외과의가 덜 느꼈어요. 그쪽 모터로는 신호가 더 깨끗해서 익숙한 것보다 더 많이 느끼는 거예요.
 
 095. ERIN: So the problem is that it works too well.
     에린: 그러니까 문제가 너무 잘 돼서라는 거네.
 
-096. KARIM: The problem is that it works better than what she trained on. But she'll get used to it in about ten minutes. Surgeons always want to feel more, they just don't expect it.
+096. KARIM: The problem is that it works better than what she trained on, and she'll get used to it in about ten minutes. Surgeons always want to feel more, they just don't expect it.
     카림: 문제는 연습 때보다 더 잘 된다는 거예요. 10분쯤이면 익숙해질 거예요. 외과의들은 늘 더 많이 느끼고 싶어 하는데, 예상을 못 할 뿐이죠.
 
 097. SAM: Erin, you can let go of my hand now.
@@ -330,7 +330,7 @@
 105. SAM: Nothing anyone will remember.
     샘: 아무도 기억하지 않을 일.
 
-106. KARIM: That's the best thing a surgical device can be, which is forgettable. If anyone remembers your motor, it's because it did something wrong.
+106. KARIM: That's the best thing a surgical device can be: forgettable. If anyone remembers your motor, it's because it did something wrong.
     카림: 수술 기기가 될 수 있는 최고의 모습이 그거예요, 잊히는 것. 누가 그쪽 모터를 기억한다면, 그건 뭔가 잘못했기 때문이에요.
 
 107. ERIN: Dr. Karim, look at your hand.
@@ -342,13 +342,13 @@
 109. ERIN: May I hold it?
     에린: 잡아도 될까요?
 
-110. KARIM: Please, and thank you. It's funny. My hand is shaking against the glass, and down there, my robot's hand didn't move once.
+110. KARIM: Please, and thank you. It's funny, my hand is shaking against the glass, but down there, my robot's hand didn't move once.
     카림: 그럼요, 고마워요. 우습네요. 제 손은 유리에 대고 떨리는데, 저 아래 제 로봇의 손은 한 번도 안 움직였어요.
 
 111. SAM: Your hands, made steadier.
     샘: 박사님의 손을, 더 안정적으로.
 
-112. KARIM: Everyone's hands, because that was always the idea. Mr. Kowalski, when I emailed you in January, I wasn't sure you'd come, since people told me you were busy with a lawsuit.
+112. KARIM: Everyone's hands, because that was always the idea. Mr. Kowalski, when I emailed you in January, I wasn't sure you'd come, because people told me you were busy with a lawsuit.
     카림: 모두의 손이요. 처음부터 그게 생각이었어요. 코왈스키 대표님, 1월에 이메일 보낼 때 오실지 확신이 없었어요. 소송 때문에 바쁘시다고들 했거든요.
 
 113. SAM: I was busy being angry, but my father told me to build something instead. I guess this is what he meant.
@@ -366,7 +366,7 @@
 117. ERIN: After twenty years in an ER, you learn the difference.
     에린: 응급실 20년이면 차이를 배우게 돼요.
 
-118. SAM: Look down there. The team is clapping, and Owen's crying, Owen is definitely crying.
+118. SAM: Look down there. The team is clapping, and Owen's crying, he's definitely crying.
     샘: 저 아래 봐요. 팀이 박수 쳐요. 오언이 울어요, 확실히 울고 있어요.
 
 119. KARIM: Owen cries at commercials, but today he's allowed.
@@ -375,7 +375,7 @@
 120. ERIN: Pam just looked up at the gallery and gave me a thumbs up, which she's never done. She thinks gallery people are tourists.
     에린: 팸이 방금 관찰석을 올려다보고 엄지 척 했어. 그런 적 한 번도 없는데. 관찰석 사람들은 관광객이라고 생각하거든.
 
-121. SAM: Are we tourists, when we've been up here for three hours?
+121. SAM: We've been up here for three hours. Are we tourists?
     샘: 세 시간이나 여기 있었는데 우리가 관광객이야?
 
 122. ERIN: Today we're family, which is a different thing.
@@ -396,7 +396,7 @@
 127. ERIN: Gene, that's wonderful. Sunday is very fast for colon surgery.
     에린: 진, 정말 잘됐어요. 일요일이면 대장 수술치고 아주 빨라요.
 
-128. GENE: The doctor said the small holes help, with less pain and faster recovery. My brother had the same surgery eleven years ago, the old way, with a big cut. He was in the hospital ten days.
+128. GENE: The doctor said the small holes help: less pain and a faster recovery. My brother had the same surgery eleven years ago, the old way, with a big cut, and he was in the hospital ten days.
     진: 구멍이 작아서 덜 아프고 회복도 빠르대요. 우리 형이 11년 전에 같은 수술을 옛날 방식으로 크게 절개해서 받았는데, 열흘 입원했거든요.
 
 129. SAM: I'm so glad, Gene, really. Sunday is wonderful news.
@@ -408,8 +408,8 @@
 131. SAM: That's fair, and I'd have said the same thing.
     샘: 당연하죠. 저라도 똑같이 말했을 거예요.
 
-132. GENE: She said, "Gene, somebody has to be first, and I'd rather it be someone who knows the family." Thirty-four years married. She's never once been wrong about people.
-    진: 캐럴이 그러더라고요. "진, 누군가는 첫 번째가 돼야 해. 그럼 그 집안을 아는 사람이 되는 게 낫지." 결혼 34년. 사람 보는 눈은 한 번도 틀린 적 없어요.
+132. GENE: She said, "Gene, somebody has to be first, and I'd rather it be someone who knows the family." We've been married thirty-four years, and she's never once been wrong about people.
+    진: 캐럴이 그러더라고요. "진, 누군가는 첫 번째가 돼야 해. 그럼 그 집안을 아는 사람이 되는 게 낫지." 결혼 34년인데, 사람 보는 눈은 한 번도 틀린 적 없어요.
 
 133. ERIN: She can see you now for five minutes, both of you. She asked for "the Ferrox man and his nurse."
     에린: 이제 두 분 다 5분 만날 수 있대요. '페록스 아저씨랑 그 간호사'를 찾으신대요.
@@ -423,13 +423,13 @@
 136. CAROL: Good, because I'd have given it a C-minus.
     캐럴: 잘했네. 했으면 C마이너스 줬을 거예요.
 
-137. ERIN: How do you feel, Carol, and do you have any pain right now?
+137. ERIN: How do you feel, Carol? Do you have any pain right now?
     에린: 좀 어떠세요, 캐럴? 지금 아프신 데 있어요?
 
 138. CAROL: Like somebody borrowed my stomach and returned it slightly used. Is that Lily on your phone?
     캐럴: 누가 내 배를 빌려 갔다가 조금 써서 돌려준 느낌이에요. 폰에 그거 릴리예요?
 
-139. LILY: Mrs. Patterson, hi! Dad said I could call for one minute. I'm in the hallway outside my physics lab, so are you okay?
+139. LILY: Mrs. Patterson, hi! Dad said I could call for one minute. I'm in the hallway outside my physics lab. Are you okay?
     릴리: 패터슨 선생님, 안녕하세요! 아빠가 1분만 전화해도 된대서요. 저 물리 실험실 밖 복도예요. 괜찮으세요?
 
 140. CAROL: Lily Kowalski, I'm fine, and your father's motor held still inside me for three hours. Write that down, and start with the person.
@@ -456,10 +456,10 @@
 147. ERIN: But was it worth it?
     에린: 그래도 그럴 가치가 있었어?
 
-148. SAM: It was worth every minute, and worth the clean room and the six hundred sixty thousand dollars and Patty's sheet of paper.
+148. SAM: It was worth every minute. It was worth the clean room, the six hundred sixty thousand dollars, and Patty's sheet of paper.
     샘: 1분 1분 다 가치 있었어. 클린룸이랑 66만 달러랑 패티의 종이 한 장까지 전부.
 
-149. ERIN: Good, then remember this feeling. When Karim's purchasing contract is signed, you and I are having dinner, just us. I have something to tell you. I need you to listen the way you watched that arm.
+149. ERIN: Good, then remember this feeling. When Karim's purchasing contract is signed, you and I are having dinner, just us. I have something to tell you, and I need you to listen the way you watched that arm.
     에린: 좋아, 그럼 이 기분 기억해 둬. 카림 박사 구매 계약 서명되면 당신이랑 나 둘이서만 저녁 먹어. 할 얘기가 있어. 당신이 그 팔을 지켜본 것처럼 내 얘기를 들어 줬으면 해.
 
 150. SAM: Without fixing it in the first ten seconds.

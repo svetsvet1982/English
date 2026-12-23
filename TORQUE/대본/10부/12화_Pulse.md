@@ -18,19 +18,19 @@
 001. EARL: Morning, everybody. Gather around Betsy and make room. We have a special guest, walking in on his own legs.
     얼: 다들 좋은 아침. 베치 앞으로 모이고 자리 좀 비켜. 특별 손님이 자기 다리로 걸어서 오셨으니까.
 
-002. STAN: Don't clap. If you clap, I'll cry. Then Erin will say my blood pressure went up.
+002. STAN: Don't clap. If you clap, I'll cry, and then Erin will say my blood pressure went up.
     스탠: 박수 치지 마라. 박수 치면 울 거고, 그럼 에린이 혈압 올랐다고 할 거다.
 
 003. PATTY: Stan, you're driving again? Did Erin say that was okay?
     패티: 스탠, 다시 운전하세요? 에린이 괜찮다고 했어요?
 
-004. STAN: I got cleared on Monday, and Dr. Rao said, "No lifting, no shoveling, no arguing with your son," so I said two out of three.
-    스탠: 월요일에 허락받았다. 라오 선생이 "들지 말고, 삽질하지 말고, 아들이랑 싸우지 마세요" 하길래, 셋 중 둘만 하겠다고 했지.
+004. STAN: I got cleared on Monday. Dr. Rao said, "No lifting, no shoveling, no arguing with your son," and I said I'd do two out of three.
+    스탠: 월요일에 허락받았다. 라오 선생이 "들지 말고, 삽질하지 말고, 아들이랑 싸우지 마세요" 하길래, 셋 중 둘만 지키겠다고 했지.
 
 005. SAM: Dad, you parked in the far lot again, didn't you?
     샘: 아버지, 또 먼 주차장에 대셨죠?
 
-006. STAN: I parked in the far lot on purpose, because cardiac rehab says walk. I've done twenty-two of the thirty-six sessions, and the nurses call me "the Professor" because I correct their treadmill math.
+006. STAN: I parked in the far lot on purpose, because cardiac rehab says to walk. I've done twenty-two of the thirty-six sessions, and the nurses call me "the Professor" because I correct their treadmill math.
     스탠: 일부러 먼 데 댔다. 심장 재활에서 걸으라더라. 서른여섯 번 중에 스물두 번 했는데, 간호사들이 날 '교수님'이라고 불러. 러닝머신 계산을 내가 고쳐 주거든.
 
 007. GLORIA: Stan, before you go anywhere, look at my board, under the runway.
@@ -42,7 +42,7 @@
 009. EARL: That's Donna's dish from the day you fell, washed. It's been sitting on Betsy's shelf for two months, waiting for you.
     얼: 형님 쓰러진 날 도나 접시야. 씻어서 두 달 동안 베치 선반에서 형님 기다리고 있었지.
 
-010. STAN: Give it here. I'm taking it to Lou's for lunch, since I still owe that woman a whole pie. I'm going to pay her in installments, one bite at a time.
+010. STAN: Give it here. I'm taking it to Lou's for lunch, because I still owe that woman a whole pie. I'm going to pay her in installments, one bite at a time.
     스탠: 이리 줘라. 점심에 루네에 가져간다. 그 여자한테 파이 한 판 빚졌는데, 한 입씩 할부로 갚을 거다.
 
 011. GLORIA: That's not how paying back works, Stan.
@@ -60,7 +60,7 @@
 015. EARL: Drill motors for Ironjaw on both shifts, because their spring sale's next week. Twenty more elbow motors for Cleveland. And the first two of Wen's thumb motors go on Betsy this afternoon, with Georgia laminations and Pittsburgh steel.
     얼: 아이언조 드릴 모터는 다음 주 봄 세일 때문에 두 교대 다. 클리블랜드 팔꿈치 모터 스무 개 더. 그리고 조지아 적층판에 피츠버그 강판으로 만든 웬의 엄지 모터 첫 두 개가 오늘 오후에 베치에 올라가.
 
-016. WEN: The laminations arrived on time on April twentieth, because Mr. Oh drove them up himself, and he wouldn't let a trucking company touch them.
+016. WEN: The laminations arrived on time on April twentieth, because Mr. Oh drove them up himself. He wouldn't let a trucking company touch them.
     웬: 적층판은 4월 20일에 제때 도착했어요. 오 기사님이 운송 회사엔 손도 못 대게 하고 직접 몰고 오셨거든요.
 
 017. TYLER: And Rick at Three Rivers asked me to tell you, quote, "Tell Kowalski it's nice to sell steel to somebody who doesn't make me sign a two-year exclusive."
@@ -69,7 +69,7 @@
 018. SAM: Teresa, what about the two motors from February? Oh, right, she's not here.
     샘: 테리사, 2월 그 모터 두 개는요? 아, 맞다, 없지.
 
-019. PATTY: Teresa's in Cleveland today. She told me to say it: M-zero-zero-eight ran a hundred hours, perfect, and M-zero-zero-seven was torn down, with the bearings and encoder clean under the microscope. The motors were fine all along.
+019. PATTY: Teresa's in Cleveland today, and she told me to tell you: M-zero-zero-eight ran a hundred hours, perfect, and M-zero-zero-seven was torn down, and the bearings and encoder were clean under the microscope. The motors were fine all along.
     패티: 테리사는 오늘 클리블랜드에 있어서 저보고 말하래요. M-008은 100시간 시험 완벽, M-007은 분해해서 현미경으로 봤는데 베어링이랑 인코더 깨끗. 모터는 처음부터 괜찮았대요.
 
 020. EARL: The motors were fine, but the paper wasn't, and now the paper's fine too.
@@ -78,7 +78,7 @@
 021. SAM: And how's our new backup lead doing?
     샘: 그리고 우리 새 부반장은 어때요?
 
-022. PATTY: Nervous and proud. I bought a fancy new notebook that's only for outside the clean room, which Teresa approved.
+022. PATTY: Nervous and proud. I bought a fancy new notebook that's only for outside the clean room, and Teresa approved it.
     패티: 떨리고 자랑스러워요. 클린룸 밖에서만 쓰는 좋은 공책도 새로 샀어요. 테리사가 승인했고요.
 
 023. WEN: One more thing, not about motors but about people. Earl and I finished the summer co-op interviews yesterday with four students from Purdue, and we're taking two.
@@ -87,13 +87,13 @@
 024. SAM: Don't tell me. I recused myself, so I'm not supposed to know.
     샘: 말하지 마요. 난 빠지기로 했으니까 알면 안 돼요.
 
-025. WEN: You're not supposed to influence it. But you're allowed to know the result, which is that Lily ranked second. She's in, and the other one ranked first.
+025. WEN: You're not supposed to influence it, but you're allowed to know the result. Lily ranked second, so she's in, and the other one ranked first.
     웬: 영향을 주면 안 되는 거지, 결과는 아셔도 돼요. 릴리가 2등이라 합격이고, 다른 학생이 1등이에요.
 
-026. EARL: The other kid beat her on the circuits question. But Lily beat everybody on the root cause question. She brought the Christmas Eve report, eleven pages, in order.
+026. EARL: The other kid beat her on the circuits question, but Lily beat everybody on the root cause question. She brought the Christmas Eve report, eleven pages, in order.
     얼: 다른 애가 회로 문제에서 이겼는데, 릴리는 근본 원인 문제에서 다 이겼어. 크리스마스이브 보고서 열한 장을 시간순으로 가져왔더라.
 
-027. SAM: Second, good. Second is good, since second means nobody can say I did it.
+027. SAM: Second, good. Second is good, because second means nobody can say I did it.
     샘: 2등이라, 좋아. 2등이면 아무도 내가 손썼다고 못 하니까.
 
 028. STAN: My granddaughter, in this building, for a paycheck. I'm going to need to sit down.
@@ -111,7 +111,7 @@
 032. TYLER: And Sam, your one o'clock is in Columbus with Lakeland Health, and Dr. Karim's already on her way. She texted me a picture of her outfit and asked if it looks "trustworthy but not desperate."
     타일러: 그리고 샘, 한 시 일정은 콜럼버스 레이크랜드 헬스예요. 카림 박사님은 벌써 출발하셨는데, 옷 사진 보내면서 "믿음직하지만 절박해 보이지 않느냐"고 물으셨어요.
 
-033. SAM: What did you say, and please tell me you were polite.
+033. SAM: What did you say? And please tell me you were polite.
     샘: 뭐라고 했어? 제발 예의 바르게 했다고 해.
 
 034. TYLER: I said she looks like a surgeon who's about to sell twelve hospitals a robot. She said, "Eighteen robots, Tyler. Twelve hospitals."
@@ -132,25 +132,25 @@
 039. SAM: An A from Mrs. Patterson is harder to get than FDA clearance.
     샘: 패터슨 선생님한테 A 받기가 FDA 허가보다 어려운데.
 
-040. EARL: That's what Lily said. Go, and don't be late. But be early, like that FDA lady.
+040. EARL: That's what Lily said. Go, and don't be late. Be early, like that FDA lady.
     얼: 릴리도 그러더라. 가. 늦지 말고, 그 FDA 아줌마처럼 일찍 가.
 
-041. RENEE: Dr. Karim, Mr. Kowalski, Dr. Marsh, welcome, I'm Renee Caldwell, and I run contracting for Lakeland. Please sit. But I'll warn you, I've already read everything. Let's skip the slides.
+041. RENEE: Dr. Karim, Mr. Kowalski, Dr. Marsh, welcome. I'm Renee Caldwell, and I run contracting for Lakeland. Please sit. I'll warn you, though: I've already read everything, so let's skip the slides.
     르네: 카림 박사님, 코왈스키 대표님, 마시 선생님, 환영해요. 레이크랜드 계약 담당 르네 콜드웰입니다. 앉으세요. 미리 말씀드리는데, 이미 다 읽었으니 슬라이드는 건너뛰죠.
 
-042. KARIM: Thank you. I was hoping you'd say that, since I hate my slides.
+042. KARIM: Thank you. I was hoping you'd say that, because I hate my slides.
     카림: 감사해요. 그 말씀 하시길 바랐어요. 제 슬라이드 정말 싫거든요.
 
 043. SAM: I've never been in a meeting like this. Can somebody tell me who Lakeland is, in plain English, because I build motors?
     샘: 이런 회의는 처음이라, 레이크랜드가 뭔지 누가 쉬운 말로 좀 알려 줄래요? 전 모터 만드는 사람이라서요.
 
-044. RENEE: In plain English? Hospitals don't usually buy things alone. They join groups to buy together and get a better price, which is group purchasing, and Lakeland is one of those groups, with forty-one hospitals in four states.
+044. RENEE: In plain English? Hospitals don't usually buy things alone. They join groups to buy together and get a better price. That's group purchasing, and Lakeland is one of those groups, with forty-one hospitals in four states.
     르네: 쉬운 말로요? 병원들은 보통 혼자 사지 않고, 같이 사서 더 좋은 가격을 받으려고 그룹에 들어가요. 그게 공동 구매고, 레이크랜드가 그런 그룹 중 하나예요. 4개 주에 병원 41곳이에요.
 
 045. SAM: So it's like a co-op for hospitals.
     샘: 그러니까 병원들의 협동조합 같은 거네요.
 
-046. RENEE: Exactly like a co-op, where I negotiate the contract once. Then each hospital decides whether to use it, and twelve of our hospitals want Heron, including St. Columba.
+046. RENEE: Exactly like a co-op. I negotiate the contract once, and then each hospital decides whether to use it. Twelve of our hospitals want Heron, including St. Columba.
     르네: 딱 협동조합이에요. 계약은 제가 한 번 협상하고, 병원마다 쓸지 말지 정해요. 저희 병원 중 세인트 콜럼바 포함 열두 곳이 헤런을 원해요.
 
 047. MARSH: And before they could decide, it had to go through our value analysis committee, which is surgeons, nurses, finance people, and infection control in one room, arguing.
@@ -174,13 +174,13 @@
 053. MARSH: She wouldn't, and that's why people trust her.
     마시: 안 하셨겠죠. 그래서 사람들이 사모님을 믿어요.
 
-054. RENEE: Here's where we are, and adoption is the word I care about, not "Will a hospital buy one?" but "Will they actually use it every week?" A robot that sits unused costs a hospital money every day.
+054. RENEE: Here's where we are. The word I care about is adoption: not "Will a hospital buy one?" but "Will they actually use it every week?" A robot that sits unused costs a hospital money every day.
     르네: 상황은 이래요. 제가 신경 쓰는 단어는 '도입'이에요. "병원이 한 대 살까?"가 아니라 "실제로 매주 쓸까?"요. 안 쓰고 서 있는 로봇은 병원한테 매일 돈을 잃게 하거든요.
 
-055. KARIM: Which is why we include training for every surgical team, and a service technician within four hours, at every site.
+055. KARIM: That's why we include training for every surgical team, and a service technician within four hours, at every site.
     카림: 그래서 모든 수술팀 교육이랑 모든 병원 네 시간 내 서비스 기술자 출동을 포함하는 거예요.
 
-056. RENEE: I saw that, and I liked it. But now the hard part, which is price and risk. Dr. Karim, your proposal is one point two million per robot, locked for three years, for eighteen robots over three years.
+056. RENEE: I saw that, and I liked it. But now for the hard part: price and risk. Dr. Karim, your proposal is one point two million per robot, locked for three years, for eighteen robots over three years.
     르네: 봤어요, 좋았어요. 근데 이제 어려운 부분, 가격과 위험이요. 카림 박사님, 제안가가 로봇당 120만에 3년 고정, 3년간 로봇 열여덟 대죠.
 
 057. KARIM: Yes, that's right.
@@ -189,11 +189,11 @@
 058. RENEE: My committee wants one point one. They want to know what happens if your costs go up, with the new tariffs, for example. I don't want a phone call in a year saying, "Sorry, the price changed."
     르네: 위원회는 110만을 원하고, 예를 들어 새 관세처럼 박사님 원가가 오르면 어떻게 되는지 알고 싶어 해요. 1년 뒤에 "죄송하지만 가격이 바뀌었어요" 하는 전화는 받고 싶지 않거든요.
 
-059. KARIM: One point one is below what I can survive at. I'll be honest that we're not profitable yet.
+059. KARIM: One point one is below what I can survive at. I'll be honest: we're not profitable yet.
     카림: 110만은 저희가 버틸 수 있는 선 아래예요. 솔직히 저희 아직 흑자가 아니에요.
 
-060. RENEE: I appreciate honesty, but it doesn't change my committee.
-    르네: 솔직함은 고마워요. 그렇다고 위원회가 바뀌진 않아요.
+060. RENEE: I appreciate honesty, but it doesn't change my committee's mind.
+    르네: 솔직함은 고마워요. 그렇다고 위원회 생각이 바뀌진 않아요.
 
 061. SAM: Can I say something, even though I'm the motor guy and I know I'm not the one signing?
     샘: 한마디 해도 될까요? 전 모터 쪽 사람이라 서명할 사람이 아닌 건 알지만요.
@@ -213,14 +213,14 @@
 066. RENEE: That's just her proposal again.
     르네: 그건 그냥 박사님 제안 그대로잖아요.
 
-067. SAM: With one change, which is that if tariffs on finished devices go above a certain level, either side can reopen the price, and if tariffs go down, you get the savings too.
+067. SAM: With one change: if tariffs on finished devices go above a certain level, either side can reopen the price. And if tariffs go down, you get the savings too.
     샘: 하나만 바꿔서요. 완제품 관세가 일정 수준을 넘으면 양쪽 누구든 가격을 다시 열 수 있게 하는 거예요. 관세가 내려가면 그쪽도 절감분을 받고요.
 
 068. RENEE: A reopener clause in both directions, hm.
     르네: 양방향 재협상 조항이라, 흠.
 
-069. KARIM: And I'll do something for the committee, one point one eight instead of one point two, which is twenty thousand per robot. For eighteen robots, that's three hundred sixty thousand, and my finance person will cry, but I'll do it.
-    카림: 그리고 위원회를 위해 하나 할게요. 120만 말고 118만, 로봇당 2만이요. 열여덟 대면 36만이에요. 저희 재무 담당이 울겠지만 할게요.
+069. KARIM: And I'll do something for the committee: one point one eight instead of one point two, which is twenty thousand off per robot. For eighteen robots, that's three hundred sixty thousand, and my finance person will cry, but I'll do it.
+    카림: 그리고 위원회를 위해 하나 할게요. 120만 말고 118만, 로봇당 2만 깎는 거예요. 열여덟 대면 36만이에요. 저희 재무 담당이 울겠지만 할게요.
 
 070. RENEE: And what does Ferrox give?
     르네: 그럼 페록스는 뭘 내놓죠?
@@ -231,19 +231,19 @@
 072. RENEE: Who? Give me a name, because my nurses always ask for a name.
     르네: 누가요? 이름을 대 주세요. 간호사들은 늘 이름을 물어요.
 
-073. SAM: Tyler, who's agreed, well, he hasn't actually agreed, but he will.
+073. SAM: Tyler, who has agreed. Well, he hasn't actually agreed yet, but he will.
     샘: 타일러요. 동의했어요. 실은 아직 동의 안 했는데, 할 거예요.
 
-074. RENEE: My nurses will love that. Our nursing council's first question was, "Who answers the phone at night?", and every vendor says "our call center," but nobody says a name.
+074. RENEE: My nurses will love that. Our nursing council's first question was, "Who answers the phone at night?" Every vendor says "our call center," but nobody gives a name.
     르네: 간호사들이 좋아하겠네요. 간호 위원회 첫 질문이 "밤에 누가 전화 받냐"였거든요. 업체들은 다 "콜센터"라고 하지, 이름을 대는 사람은 없어요.
 
-075. MARSH: There's one more thing the committee asked about. I'll say it, since I'm on it. It's the FDA inspection. We heard there was a finding.
+075. MARSH: There's one more thing the committee asked about, and I'll say it, since I'm on the committee: the FDA inspection. We heard there was a finding.
     마시: 위원회가 물어본 게 하나 더 있는데, 제가 위원이니까 말할게요. FDA 실사요. 지적 사항이 있었다고 들었어요.
 
 076. KARIM: There was one observation on us, not on Ferrox. Our incoming inspection missed a record, and the record it missed was Ferrox's own report of their own problem, which they told us about before the FDA arrived.
     카림: 페록스가 아니라 저희한테 관찰 사항 하나가 있었어요. 저희 수입 검사에서 기록 하나를 놓쳤는데, 그게 페록스가 자기 문제를 스스로 보고한 기록이었어요. FDA가 오기 전에 저희한테 말해 줬고요.
 
-077. RENEE: I read the response and the CAPA, "Leave first. Paperwork later," and I'm going to steal that for our own emergency procedures.
+077. RENEE: I read the response and the CAPA, "Leave first, paperwork later," and I'm going to steal that for our own emergency procedures.
     르네: 답변서랑 CAPA 읽었어요. "먼저 나가고, 서류는 나중에." 저희 응급 절차에 그거 훔쳐 써야겠어요.
 
 078. SAM: Please don't say "steal" around us. We have lawyers.
@@ -270,7 +270,7 @@
 085. RENEE: Then the first two robots go to St. Columba and our hospital in Fort Wayne in August, when your little thumb motors are cleared.
     르네: 그럼 첫 두 대는 그 작은 엄지 모터들이 허가되면 8월에 세인트 콜럼바랑 포트웨인 병원으로 가요.
 
-086. SAM: How do you know about the thumb motors, when that was in a margin?
+086. SAM: How do you know about the thumb motors? That was just a note in a margin.
     샘: 엄지 모터는 어떻게 아세요? 그건 여백에 적은 건데.
 
 087. RENEE: Mr. Kowalski, I read everything, including the notes in the margins.
@@ -300,16 +300,16 @@
 095. ERIN: I triage for a living, Sam. I plan everything. Sit down, and tell me how it went.
     에린: 나 트리아지가 직업이야, 샘. 다 계획하지. 앉아서 어떻게 됐는지 말해 봐.
 
-096. SAM: Twelve hospitals and eighteen robots, signed, and Dr. Marsh told me you're on the nursing council, and that you recused yourself because of me.
+096. SAM: Twelve hospitals and eighteen robots, signed. And Dr. Marsh told me you're on the nursing council, and that you recused yourself because of me.
     샘: 병원 열두 곳, 로봇 열여덟 대, 서명했어. 근데 마시 선생님이 그러던데, 당신이 간호 위원회 위원이고 나 때문에 표결에서 빠졌다며.
 
-097. ERIN: For two years, and you never asked what I do on Thursday afternoons.
+097. ERIN: I have been for two years, and you never asked what I do on Thursday afternoons.
     에린: 2년째야. 당신은 내가 목요일 오후마다 뭐 하는지 한 번도 안 물어봤어.
 
 098. SAM: I thought you were at lunch with Gloria.
     샘: 글로리아랑 점심 먹는 줄 알았지.
 
-099. ERIN: That's every other Thursday, and the other Thursdays, I'm in a conference room with forty nurses deciding what equipment this hospital buys, including, it turns out, robots with your motors in them.
+099. ERIN: That's every other Thursday. On the other Thursdays, I'm in a conference room with forty nurses deciding what equipment this hospital buys, including, it turns out, robots with your motors in them.
     에린: 그건 격주 목요일이고, 나머지 목요일엔 간호사 마흔 명이랑 회의실에서 이 병원이 무슨 장비를 살지 정해. 알고 보니 당신 모터 든 로봇까지 포함해서.
 
 100. SAM: Erin, I'm sorry. I should have asked a long time ago.
@@ -318,7 +318,7 @@
 101. ERIN: That's actually not what I want to talk about. It's close, but it's not it.
     에린: 사실 내가 하고 싶은 얘긴 그게 아니야. 비슷하긴 한데, 그게 아니야.
 
-102. SAM: Okay, I'm listening, with no fixing for ten seconds.
+102. SAM: Okay, I'm listening, and no fixing for ten seconds.
     샘: 알았어, 듣고 있어. 10초 동안 해결하려 들지 않고.
 
 103. ERIN: Make it a whole minute.
@@ -327,7 +327,7 @@
 104. SAM: Okay, a whole minute.
     샘: 알았어, 1분.
 
-105. ERIN: In January, I applied to the part-time nurse practitioner program at Wright State, three years of nights and weekends, which I've wanted to do since Lily was born. But I kept waiting for a good year, and there's never a good year.
+105. ERIN: In January, I applied to the part-time nurse practitioner program at Wright State. It's three years of nights and weekends, and I've wanted to do it since Lily was born, but I kept waiting for a good year, and there's never a good year.
     에린: 1월에 라이트 주립대 전문간호사 과정 파트타임에 지원했어. 3년 동안 야간이랑 주말이야. 릴리 태어났을 때부터 하고 싶었는데, 좋은 해를 계속 기다렸지. 좋은 해는 절대 안 와.
 
 106. SAM: You applied back in January?
@@ -345,19 +345,19 @@
 110. SAM: Erin, I...
     샘: 에린, 나...
 
-111. ERIN: I'm still in my minute. Here's the thing: for twenty years, I've been the one who catches, Lily's fevers, your father's heart and his insurance, and your bad nights. I'm good at it, but I don't want to only catch anymore.
-    에린: 아직 내 1분이야. 이거야. 20년 동안 난 받아 내는 사람이었어. 릴리 열, 아버님 심장이랑 보험, 당신의 힘든 밤까지. 잘해. 근데 이제 받아 내기만 하고 싶지 않아.
+111. ERIN: I'm still in my minute. Here's the thing: for twenty years, I've been the one who catches everything, Lily's fevers, your father's heart and his insurance, and your bad nights. I'm good at it, but I don't want to only catch anymore.
+    에린: 아직 내 1분이야. 이거야. 20년 동안 난 다 받아 내는 사람이었어. 릴리 열, 아버님 심장이랑 보험, 당신의 힘든 밤까지. 잘해. 근데 이제 받아 내기만 하고 싶지 않아.
 
 112. SAM: Okay, I hear you.
     샘: 알았어, 듣고 있어.
 
-113. ERIN: I see you trying, Sam, I really do. Since your father fell, you've been different, you stopped checking the docket, you came to the gallery. You held my hand so hard I lost two fingers.
+113. ERIN: I see you trying, Sam, I really do. Since your father fell, you've been different. You stopped checking the docket, and you came to the gallery, and you held my hand so hard I lost two fingers.
     에린: 당신이 애쓰는 거 보여, 샘, 정말로. 아버님 쓰러지신 뒤로 당신 달라졌어. 사건 기록 확인 그만뒀고, 관찰석에 왔고, 내 손가락 두 개 감각 없어질 만큼 세게 잡았지.
 
 114. SAM: I'm sorry about the fingers.
     샘: 손가락은 미안해.
 
-115. ERIN: I see you trying. Now see me. That's all, that's the whole speech, and my minute's up.
+115. ERIN: I see you trying. Now see me. That's all, the whole speech, and my minute's up.
     에린: 당신이 애쓰는 거 보여. 이제 나를 봐 줘. 그게 다야, 할 말 전부야. 내 1분 끝났어.
 
 116. SAM: Can I talk now?
@@ -366,7 +366,7 @@
 117. ERIN: You can talk, but carefully.
     에린: 해도 돼. 조심해서.
 
-118. SAM: My first instinct is to say "We can pay the tuition," which is the fixing. I'm not going to say it, even though we can.
+118. SAM: My first instinct is to say "We can pay the tuition," which is the fixing, so I'm not going to say it, even though we can.
     샘: 첫 반응은 "등록금 우리가 낼 수 있어"라고 말하는 건데, 그게 해결하려 드는 거지. 그러니까 그 말 안 할게. 낼 수 있긴 하지만.
 
 119. ERIN: I know we can. I already did the math, and Gloria helped, on a Thursday.
@@ -381,13 +381,13 @@
 122. SAM: Here's what I want to ask instead: Erin, what do you need from me, specifically, like a spec sheet?
     샘: 대신 이걸 묻고 싶어. 에린, 나한테서 구체적으로, 사양서처럼, 뭐가 필요해?
 
-123. ERIN: Like a spec sheet, okay. Three nights a week, you're home by six, not "around six," but six, and on those nights, you cook or you order, I don't care, but I study.
-    에린: 사양서처럼이라, 좋아. 일주일에 사흘은 여섯 시까지 집에 와. '여섯 시쯤'이 아니라 여섯 시. 그날 밤엔 당신이 요리하든 시켜 먹든 상관없는데, 난 공부해.
+123. ERIN: Like a spec sheet, okay. One, three nights a week, you're home by six, not "around six," but six. On those nights, you cook or you order, I don't care, but I study.
+    에린: 사양서처럼이라, 좋아. 하나, 일주일에 사흘은 여섯 시까지 집에 와. '여섯 시쯤'이 아니라 여섯 시. 그날 밤엔 당신이 요리하든 시켜 먹든 상관없는데, 난 공부해.
 
 124. SAM: Three nights a week, got it.
     샘: 일주일에 사흘, 알았어.
 
-125. ERIN: Two, your father's appointments become yours, with rehab, Dr. Rao, and the insurance calls. I'll teach you the words, although you already know "prior authorization." And three, Sunday dinners are sacred again, with no phones and no exceptions, not for Calloway, not for Washington.
+125. ERIN: Two, your father's appointments become yours, including rehab, Dr. Rao, and the insurance calls. I'll teach you the words, although you already know "prior authorization." And three, Sunday dinners are sacred again, with no phones and no exceptions, not for Calloway, not for Washington.
     에린: 둘, 아버님 진료는 이제 당신 몫이야. 재활, 라오 선생님, 보험 통화. 단어는 내가 가르쳐 줄게, '사전 승인'은 이미 알잖아. 그리고 셋, 일요일 저녁은 다시 신성해. 폰 금지, 예외 없음. 캘러웨이 때문에도, 워싱턴 때문에도.
 
 126. SAM: Can I meet you halfway on one of them?
@@ -396,8 +396,8 @@
 127. ERIN: Which one? Careful, Sam.
     에린: 어느 거? 조심해, 샘.
 
-128. SAM: Not halfway down, but halfway up. Three nights home by six on Tuesday, Thursday, and Sunday, and on Saturdays, I'll take your shift on the house, with the groceries, the laundry, and my dad. You get one whole day that's just yours.
-    샘: 깎자는 게 아니라 올리자는 거야. 화요일, 목요일, 일요일 사흘은 여섯 시 귀가. 그리고 토요일엔 장보기, 빨래, 아버지까지 집안일 당번을 내가 할게. 당신은 온전히 당신 거인 하루를 갖는 거야.
+128. SAM: Not halfway down, but halfway up. Three nights home by six, on Tuesday, Thursday, and Sunday, and on Saturdays, I'll take over the house, with the groceries, the laundry, and my dad. You get one whole day that's just yours.
+    샘: 깎자는 게 아니라 올리자는 거야. 화요일, 목요일, 일요일 사흘은 여섯 시 귀가. 그리고 토요일엔 장보기, 빨래, 아버지까지 집안일은 내가 맡을게. 당신은 온전히 당신 거인 하루를 갖는 거야.
 
 129. ERIN: That's not meeting me halfway, Sam, that's going past me.
     에린: 그건 중간에서 만나는 게 아니야, 샘. 날 지나쳐 가는 거지.
@@ -408,7 +408,7 @@
 131. ERIN: You're going to be terrible at laundry.
     에린: 당신 빨래는 엉망일 거야.
 
-132. SAM: I'll learn. I learned clean room gowning in four minutes twelve seconds, well, Earl did.
+132. SAM: I'll learn. I learned to gown up for the clean room in four minutes and twelve seconds. Well, Earl did.
     샘: 배울게. 클린룸 방진복도 4분 12초에 입는 법 배웠잖아. 음, 얼이 배웠지.
 
 133. ERIN: Sam Kowalski, are you going to make me cry in a Korean restaurant?
@@ -417,8 +417,8 @@
 134. MRS. CHOI: Crying is allowed. Phones are not. Eat. The fish is getting cold.
     최 사장: 우는 건 돼요. 폰은 안 돼요. 드세요. 생선 식어요.
 
-135. ERIN: Quality time, Sam, is what they call it in the magazines. But I always hated the phrase, like time comes in grades.
-    에린: 퀄리티 타임, 샘. 잡지에선 그렇게 부르더라. 근데 난 그 말 늘 싫었어. 시간에 등급이 있는 것처럼.
+135. ERIN: That's what the magazines call quality time, Sam, but I always hated the phrase, as if time comes in grades.
+    에린: 잡지에선 그걸 퀄리티 타임이라고 부르더라, 샘. 근데 난 그 말 늘 싫었어. 시간에 등급이 있는 것처럼.
 
 136. SAM: So what do you call it?
     샘: 그럼 당신은 뭐라고 불러?
@@ -438,7 +438,7 @@
 141. ERIN: Your phone just buzzed in your pocket. I heard it.
     에린: 당신 폰 방금 주머니에서 울렸어. 들었어.
 
-142. SAM: I didn't look. Mrs. Choi would kill me. Do you want me to look?
+142. SAM: I didn't look, because Mrs. Choi would kill me. Do you want me to look?
     샘: 안 봤어. 최 사장님이 날 죽일 거라서. 볼까?
 
 143. ERIN: We're home, so you can look. I want to see your face when you do.
@@ -450,8 +450,8 @@
 145. ERIN: What does it say? Read it to me.
     에린: 뭐라고 왔어? 읽어 줘.
 
-146. SAM: It says, "Pittsburgh. Robots. You in?" and that's it, three words and a question mark.
-    샘: "피츠버그. 로봇. 할래?" 그게 다야. 세 단어랑 물음표 하나.
+146. SAM: It says, "Pittsburgh. Robots. You in?" That's it, four words and a question mark.
+    샘: "피츠버그. 로봇. 할래?" 그게 다야. 네 단어랑 물음표 하나.
 
 147. ERIN: There's your face, the new-market face, and I know that face.
     에린: 저기 당신 얼굴 나왔다, 새 시장 얼굴. 그 얼굴 알아.
