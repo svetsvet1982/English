@@ -161,8 +161,8 @@
 041. DENISE: And "well-stirred" is the hard part. Who picked up the phone, and how they weighted it. Helen sent the method sheet.
     데니즈: '잘 저었느냐'가 어려운 부분이에요. 누가 전화를 받았고 가중치를 어떻게 줬는지요. 헬렌이 조사 방법 자료를 보냈어요.
 
-042. MAYA: Phone and online, last Thursday through Sunday, registered voters only. So it was taken before the weekend was over.
-    마야: 전화와 온라인, 지난 목요일부터 일요일까지, 등록 유권자만이에요. 그러니까 주말이 끝나기 전 조사네요.
+042. MAYA: Phone and online, last Thursday through Sunday, registered voters only. So it's already a few days old.
+    마야: 전화와 온라인, 지난 목요일부터 일요일까지, 등록 유권자만이에요. 그러니까 벌써 며칠 지난 조사네요.
 
 043. DENISE: Which means anything since Sunday night isn't in it. Say the dates. A poll is a photograph, and photographs have dates.
     데니즈: 그러니까 일요일 밤 이후의 일은 안 담겨 있어요. 날짜를 말해요. 여론조사는 사진이고, 사진에는 날짜가 있어요.
@@ -432,8 +432,8 @@
 123. MAYA: Excuse me, is this yours? It's been done a while. Would you mind if I moved your stuff?
     마야: 저기요, 이거 선생님 거예요? 다 된 지 좀 됐는데, 빨래를 좀 옮겨도 될까요?
 
-124. CUSTOMER: Go ahead, put it in the blue basket. Say, you're the flour lady. From the radio.
-    손님: 그래요, 파란 바구니에 담아 줘요. 가만, 밀가루 아가씨네. 라디오에 나온.
+124. CUSTOMER: Go ahead, put it in the blue basket. Say, you're the scale lady. From the radio.
+    손님: 그래요, 파란 바구니에 담아 줘요. 가만, 저울 아가씨네. 라디오에 나온.
 
 125. MAYA: I was hoping to be known for something else, but yes.
     마야: 다른 걸로 유명해지길 바랐는데, 네, 맞아요.

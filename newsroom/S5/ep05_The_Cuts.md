@@ -39,7 +39,7 @@
     마야: 후회 냄새요. 점심때 반품하러 갈 거예요. 조앤은요? 늘 저보다 먼저 오시잖아요.
 
 005. TOMMY: She's been in the control room since five. She ran the whole rehearsal without one joke about my headphones.
-    토미: 5시부터 조정실에 있었어요. 내 헤드폰 농담 한 번 없이 리허설을 다 돌렸어.
+    토미: 5시부터 조정실에 있었어요. 내 헤드폰 농담 한 번 없이 리허설을 다 돌렸어요.
 
 006. JAMAL: Okay, so, I heard Grant's already cut her job. The software does the rundown starting April.
     자말: 있잖아요, 그랜트가 벌써 조앤 자리를 없앴대요. 4월부터 큐시트는 소프트웨어가 짠대요.
@@ -67,8 +67,8 @@
 013. GRANT: The producer position is on the list. No decision's been made. The group also wants DraftDesk on rundowns, logs and transcripts once the sixty days end.
     그랜트: 프로듀서 직책이 목록에 있습니다. 결정된 건 없어요. 그리고 60일 시범이 끝나면 큐시트, 방송 기록, 녹취록까지 DraftDesk를 쓰자는 게 그룹 생각입니다.
 
-014. JOANNE: The producer position. You can say my name, Grant. I'm the only one.
-    조앤: '프로듀서 직책'. 내 이름 말해도 돼요, 그랜트. 나 하나뿐이니까.
+014. JOANNE: The producer position. You can say my name, Grant. I'm the only weekday producer.
+    조앤: '프로듀서 직책'. 내 이름 말해도 돼요, 그랜트. 평일 프로듀서는 나 하나뿐이니까.
 
 015. GRANT: Joanne. Yes. I'm sorry. The tool doesn't replace anyone's judgment. It only assists.
     그랜트: 조앤. 네. 미안합니다. 이 도구는 누구의 판단도 대신하지 않아요. 거들 뿐입니다.
@@ -412,8 +412,8 @@
 
 ## Scene 10 — 주차장 (금요일 저녁)
 
-119. MARCUS: Before you ask, no. I'm not joining anything. I've negotiated my own contract for eighteen years.
-    마커스: 묻기 전에 말하는데, 안 해. 어디에도 가입 안 해. 18년 동안 내 계약은 내가 협상했어.
+119. MARCUS: Before you ask, no. I'm not joining anything. I've negotiated my own contract for twenty years.
+    마커스: 묻기 전에 말하는데, 안 해. 어디에도 가입 안 해. 20년 동안 내 계약은 내가 협상했어.
 
 120. MAYA: I didn't ask. Who negotiates Joanne's?
     마야: 안 물어봤어요. 조앤 계약은 누가 협상해요?

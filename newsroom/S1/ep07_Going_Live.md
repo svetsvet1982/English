@@ -64,7 +64,7 @@
 015. FRANK: Marcus thinks a tape on its own feels cold. He wants you in the studio.
     프랭크: 마커스가 테이프만 틀면 차갑다고 하더군. 네가 스튜디오에 들어오길 원해.
 016. MARCUS: Why don't we do a two-way? I ask, she answers, and the listeners meet our new reporter.
-    마커스: 대담으로 하면 어때요? 내가 묻고 마야가 답하면 청취자들이 새 기자를 만나는 거죠.
+    마커스: 대담으로 하면 어때? 내가 묻고 마야가 답하면 청취자들이 새 기자를 만나는 거지.
 017. MAYA: We said two questions, though. You sent them to me Friday.
     마야: 그래도 질문은 두 개라고 했잖아요. 금요일에 보내 주셨고요.
 018. MARCUS: And I'll ask them. Unless the conversation takes us somewhere magical.
@@ -254,8 +254,8 @@
     마야: 안녕하세요. 기계에 34달러라고 뜨는데, 요금이 더 청구된 것 같아요.
 094. ATTENDANT: What time did you come in?
     주차요원: 몇 시에 들어오셨어요?
-095. MAYA: Around five this morning. The sign says early birds pay twelve if they're in before eight.
-    마야: 새벽 5시쯤요. 안내판에는 8시 전에 들어오면 조조 요금 12달러라고 돼 있고요.
+095. MAYA: Around five this morning, in a borrowed car. The sign says early birds pay twelve if they're in before eight.
+    마야: 새벽 5시쯤에 빌린 차로 왔어요. 안내판에는 8시 전에 들어오면 조조 요금 12달러라고 돼 있고요.
 096. ATTENDANT: Early bird only works if you press the blue button when you pull the ticket.
     주차요원: 조조 요금은 주차권 뽑을 때 파란 버튼을 눌러야 적용돼요.
 097. MAYA: There's a blue button? It was dark, and I was rehearsing.

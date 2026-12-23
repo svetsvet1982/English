@@ -55,7 +55,7 @@
 012. FRANK: And what will he say?
     프랭크: 그 사람은 뭐라고 할까?
 013. MARCUS: I'll save you the fifteen minutes. "We're evaluating all options." He's said it about parking.
-    마커스: 15분 아껴 줄게요. "모든 선택지를 검토 중입니다." 주차장 문제에도 그렇게 말한 사람이에요.
+    마커스: 15분 아껴 줄게. "모든 선택지를 검토 중입니다." 주차장 문제에도 그렇게 말한 사람이야.
 014. MAYA: So I ask until he says something else.
     마야: 그럼 다른 말이 나올 때까지 물어야죠.
 015. FRANK: Not the same way. He can repeat himself longer than you can. And nothing that points back to your nurse.

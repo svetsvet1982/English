@@ -41,7 +41,7 @@
 006. FRANK: That's why you're not doing it alone. Collins sits in.
     프랭크: 그래서 혼자 안 하는 거야. 콜린스가 같이 앉아.
 007. MARCUS: Frank, I've been interviewing mayors since before she could drive.
-    마커스: 프랭크, 난 마야가 운전을 배우기 전부터 시장들을 인터뷰했어요.
+    마커스: 프랭크, 난 마야가 운전을 배우기 전부터 시장들을 인터뷰했어.
 008. FRANK: And she knows the hospital numbers. Most of the time.
     프랭크: 그리고 마야는 병원 수치를 알지. 대체로는.
 009. MAYA: I deserved that. What if we split it up? Marcus does the big picture, and I take the hospital.

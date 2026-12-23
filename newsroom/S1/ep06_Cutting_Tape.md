@@ -203,7 +203,7 @@
 073. FRANK: Why is there a truck noise coming through my wall?
     프랭크: 왜 내 벽 너머로 트럭 소리가 들려?
 074. MARCUS: We're debating art, Frank.
-    마커스: 예술을 논하는 중이에요, 프랭크.
+    마커스: 예술을 논하는 중이야, 프랭크.
 075. FRANK: Debate quieter. Collins, the angry man. Does he stay?
     프랭크: 조용히 논해. 콜린스, 화난 남자는 남기나?
 076. MAYA: No. Long story short, he's blaming people, and nothing he said can be checked.

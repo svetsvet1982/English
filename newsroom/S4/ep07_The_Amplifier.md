@@ -292,7 +292,7 @@
 > (데니즈가 빨간 펜 뚜껑을 입에 문 채 원고를 따라 읽는다. 자말은 통화 중이라 자리를 비웠다.)
 
 082. DENISE: Read me the origin paragraph. Slowly, as if you didn't write it.
-    데니즈: 출처 문단 읽어 봐요. 남이 쓴 것처럼 천천히.
+    데니즈: 출처 문단 읽어 봐. 남이 쓴 것처럼 천천히.
 
 083. MAYA: "The earliest copy we've found was posted the evening of November fifteenth, on a page run by a Neighbors United volunteer."
     마야: "저희가 찾은 가장 이른 사본은 11월 15일 저녁, 네이버스 유나이티드 자원봉사자가 운영하는 페이지에 올라왔습니다."
@@ -304,37 +304,37 @@
     마야: "삭제된 게시물은 볼 수 없으며, 누가 만들었는지 보여 주는 자료는 없습니다."
 
 086. DENISE: Good. Those two travel together. The first one alone sounds like a fingerprint.
-    데니즈: 좋아요. 그 둘은 같이 다녀야 해요. 첫 문장만 있으면 지문처럼 들려요.
+    데니즈: 좋아. 그 둘은 같이 다녀야 해. 첫 문장만 있으면 지문처럼 들려.
 
 087. MAYA: Do we need the volunteer part at all?
     마야: 자원봉사자 얘기가 꼭 필요할까요?
 
 088. DENISE: It's accurate, it's relevant to how it spread, and it names no person. With the second sentence, I can defend it.
-    데니즈: 정확하고, 확산 경로와 관련 있고, 개인 이름은 없어요. 둘째 문장이 있으면 방어할 수 있어요.
+    데니즈: 정확하고, 확산 경로와 관련 있고, 개인 이름은 없어. 둘째 문장이 있으면 방어할 수 있어.
 
 089. MAYA: And the reposts? "Hundreds that we could see."
     마야: 재게시는요? "확인 가능한 것만 수백 건"이요.
 
 090. DENISE: Fine. Change "exploded" to "spread." Nothing exploded.
-    데니즈: 좋아요. '폭발했다'는 '퍼졌다'로 바꿔요. 폭발한 건 없으니까.
+    데니즈: 좋아. '폭발했다'는 '퍼졌다'로 바꿔. 폭발한 건 없으니까.
 
 091. MAYA: You're a hard person to be dramatic around.
     마야: 데니즈 앞에서는 극적이기가 힘들어요.
 
 092. DENISE: Thank you. Here are your initials. If anything changes in substance, bring it back.
-    데니즈: 고마워요. 여기 서명. 내용이 바뀌면 다시 가져와요.
+    데니즈: 고마워. 여기 서명. 내용이 바뀌면 다시 가져와.
 
 093. MAYA: In substance. Got it.
     마야: 내용이요. 알겠어요.
 
 094. DENISE: And Maya, both camps will read this looking for the sentence they can use. Read it once as each of them.
-    데니즈: 그리고 마야, 양 진영 다 써먹을 문장을 찾으면서 읽을 거예요. 각자의 입장에서 한 번씩 읽어 봐요.
+    데니즈: 그리고 마야, 양 진영 다 써먹을 문장을 찾으면서 읽을 거야. 각자의 입장에서 한 번씩 읽어 봐.
 
 095. MAYA: As LVN, I'd grab the volunteer. As PCNU, I'd grab "two camps," and say we're calling them equal to the liars.
     마야: LVN이라면 자원봉사자를 잡겠죠. PCNU라면 '두 진영'을 잡고, 자기들을 거짓말쟁이와 같은 급으로 놓았다고 할 거고요.
 
 096. DENISE: They'll each be annoyed. That's allowed. Being misled isn't.
-    데니즈: 둘 다 불쾌하겠죠. 그건 괜찮아요. 오해하게 만드는 건 안 되고.
+    데니즈: 둘 다 불쾌하겠지. 그건 괜찮아. 오해하게 만드는 건 안 되고.
 
 ## Scene 7 — 10초 (편집실, 4시 48분)
 
@@ -374,13 +374,13 @@
     마야: 데니즈, 출처 문장을 다듬었어요. 한 번만 봐 줄래요?
 
 108. DENISE: I've got the forensics lab on hold. Is it the same facts?
-    데니즈: 지금 포렌식 랩을 대기시켜 놨어요. 사실관계는 같아요?
+    데니즈: 지금 포렌식 랩을 대기시켜 놨어. 사실관계는 같아?
 
 109. MAYA: Same date, same page. Just shorter.
     마야: 같은 날짜, 같은 페이지예요. 짧아졌을 뿐이에요.
 
 110. DENISE: Then go.
-    데니즈: 그럼 가요.
+    데니즈: 그럼 가.
 
 111. JOANNE: Two minutes. Studio, both of you.
     조앤: 2분 전. 둘 다 스튜디오로.

@@ -35,8 +35,8 @@
 003. MARCUS: And did you?
     마커스: 썼어?
 
-004. MAYA: I was reading traffic on the air at six forty-one. You were right there.
-    마야: 6시 41분에는 방송에서 교통 정보를 읽고 있었어요. 바로 옆에 계셨잖아요.
+004. MAYA: I was reading traffic on the air at six thirty-eight. You were right there.
+    마야: 6시 38분에는 방송에서 교통 정보를 읽고 있었어요. 바로 옆에 계셨잖아요.
 
 005. MARCUS: I'm a terrible alibi. I never listen to traffic.
     마커스: 난 알리바이로는 꽝이야. 교통 정보는 안 듣거든.

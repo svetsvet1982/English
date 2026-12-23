@@ -322,8 +322,8 @@
 091. TOMMY: I count fifteen. My own included, both of them.
     토미: 열다섯이네요. 내 손 포함, 두 손 다.
 
-092. ELENA: One hand each, Tommy. Fifteen in favor, three against. The agreement is ratified by the members.
-    엘레나: 1인 1손이에요, 토미. 찬성 15, 반대 3. 조합원 비준이 통과됐습니다.
+092. ELENA: One hand each, Tommy. Fifteen in favor, three against, one not voting. The agreement is ratified by the members.
+    엘레나: 1인 1손이에요, 토미. 찬성 15, 반대 3, 불참 1. 조합원 비준이 통과됐습니다.
 
 
 ## Scene 7 — 방송 (A 스튜디오, 금요일 아침)

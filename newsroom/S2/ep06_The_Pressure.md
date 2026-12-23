@@ -458,8 +458,8 @@
 132. DANA: Tonight it is. Are you going to quit this story?
     데이나: 오늘 밤은. 이 취재 그만둘 거야?
 
-133. MAYA: No. There's a two-year-old on Maple Street, and nobody's told his mother anything.
-    마야: 아니. 메이플 스트리트에 두 살짜리가 있는데, 걔 엄마한테 아무도 아무 말을 안 해 줬어.
+133. MAYA: No. There's a two-year-old on Maple Street, and his mother is still waiting for answers.
+    마야: 아니. 메이플 스트리트에 두 살짜리가 있는데, 걔 엄마는 아직도 답을 기다리고 있어.
 
 134. DANA: Then we make rules. You text me when you leave work, and nobody buzzes a stranger in.
     데이나: 그럼 규칙을 정하자. 퇴근할 때 나한테 문자하고, 모르는 사람한테는 아무도 현관 안 열어 주기.

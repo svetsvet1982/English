@@ -18,7 +18,7 @@
 - [B2][제안] Don't reply, and don't delete. — 답하지도 말고 지우지도 마세요.
 - [C1][제안] What would help most right now? — 지금 가장 도움이 되는 게 뭐예요?
 - [B2][항의] That's not something you just shrug off. — 그냥 넘겨 버릴 일이 아니야.
-- [B2][예약] Do you have a table for six? — 6명 자리 있나요?
+- [B2][예약] Do you have a table for seven? — 7명 자리 있나요?
 - [B2][일상] Could we get the sauce on the side? — 소스는 따로 주실 수 있어요?
 - [C1][협상] I can agree to that, on one condition. — 그건 받아들일게요, 조건 하나만 붙이고요.
 - [B2][일상] Text me when you're inside. — 안에 들어가면 문자 해.
@@ -82,7 +82,7 @@
     마야: 일이 있어요. 화난 모르는 사람 몇 명 때문에 가기엔 멀어요.
 
 018. MOM: You said "a few" the way you said it when you were nine and broke the lamp.
-    엄마: 아홉 살 때 전등 깨고 "몇 조각"이라고 하던 말투네.
+    엄마: 그 "몇 명"이라는 말, 아홉 살 때 전등 깨고 "몇 조각" 안 났다던 말투네.
 
 019. MAYA: All right, more than a few. I'll call you tonight, once I know what the police say.
     마야: 알았어요, 몇 명보단 많아요. 경찰 얘기 듣고 밤에 전화할게요.
@@ -99,7 +99,7 @@
     마야: 너도 읽을 필요는 없는데. 몇 개나 돼?
 
 023. JAMAL: A few hundred rude ones. Eleven I'd call threats. Six from accounts that lean Lakefront Voters, five that lean Neighbors United.
-    자말: 무례한 건 몇백 개요. 위협이라고 부를 만한 건 11개. 레이크프런트 유권자 쪽 성향 계정이 6개, 포트 콜더 이웃 연합 쪽이 5개예요.
+    자말: 무례한 건 몇백 개요. 위협이라고 부를 만한 건 11개. 레이크프런트 유권자 쪽 성향 계정이 6개, 포트 콜더 네이버스 유나이티드 쪽이 5개예요.
 
 024. TOMMY: Well, look at that. Something they finally have in common.
     토미: 이것 봐. 드디어 둘 사이에 공통점이 생겼네.
@@ -294,10 +294,10 @@
 084. DENISE: It's me and a young man who labels everything. You'll have it by three.
     데니즈: 저하고, 뭐든지 라벨을 붙이는 젊은 친구요. 3시까지 받으실 거예요.
 
-## Scene 8 — 여섯 자리 (Night Heron 식당, 금요일 저녁)
+## Scene 8 — 일곱 자리 (Night Heron 식당, 금요일 저녁)
 
-085. JAMAL: Do you have a table for six? Preferably one where nobody's back is to the window.
-    자말: 6명 자리 있나요? 가능하면 아무도 창을 등지지 않는 자리로요.
+085. JAMAL: Do you have a table for seven? Preferably one where nobody's back is to the window.
+    자말: 7명 자리 있나요? 가능하면 아무도 창을 등지지 않는 자리로요.
 
 086. SERVER: Booth in the back. I'll bring water. Anything I should know before you look at the menu?
     종업원: 뒤쪽 부스가 있어요. 물 갖다 드릴게요. 메뉴 보시기 전에 알아 둘 게 있을까요?
@@ -413,7 +413,7 @@
 > (1월 24일 월요일. 주소 게시물 대부분이 내려갔다. 새 메시지는 줄었지만 끊기지는 않았다.)
 
 121. JAMAL: Lakefront's asking whether we'll say the threats came from the Neighbors side. Neighbors is asking the reverse.
-    자말: 레이크프런트 쪽은 위협이 이웃 연합 쪽에서 왔다고 말할 거냐고 묻고, 이웃 연합은 그 반대를 물어요.
+    자말: 레이크프런트 쪽은 위협이 네이버스 유나이티드 쪽에서 왔다고 말할 거냐고 묻고, 네이버스 유나이티드는 그 반대를 물어요.
 
 122. DENISE: One sentence, if we say anything. A reporter here received threats from accounts across the political spectrum, and police are looking into it.
     데니즈: 뭘 말한다면 한 문장이야. 본사 기자가 정치 성향을 가리지 않는 여러 계정에서 위협을 받았고, 경찰이 조사 중이다.

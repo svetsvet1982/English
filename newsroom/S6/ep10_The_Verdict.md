@@ -140,7 +140,7 @@
     데니즈: 그래도 말해. "투명하게 밝혀 두자면, 랜턴 라디오는 이 사건의 피고입니다." 매번 첫 문장으로.
 
 036. JAMAL: I've got posts queued for both results. The Lakefront and Neighbors accounts have theirs queued too, I'd bet.
-    자말: 두 결과용 게시물을 다 예약해 놨어요. 레이크프런트랑 이웃 연합 계정들도 분명 준비해 놨겠죠.
+    자말: 두 결과용 게시물을 다 예약해 놨어요. 레이크프런트랑 네이버스 유나이티드 계정들도 분명 준비해 놨겠죠.
 
 037. DENISE: Ours go out after a person has read the verdict form. Not after a person has heard somebody shout in a hallway.
     데니즈: 우리 건 누가 평결 양식을 확인한 다음에 나가. 복도에서 누가 외치는 걸 들은 다음이 아니라.
@@ -369,13 +369,13 @@
 ## Scene 9 — 오후 5시 (A 스튜디오)
 
 105. JOANNE: Marcus, ninety seconds for the verdict, then thirty of Maya on tape from the steps. Stand by.
-    조앤: 마커스, 평결 90초, 그다음 계단에서 딴 마야 녹음 30초. 대기하세요.
+    조앤: 마커스, 평결 90초, 그다음 계단에서 딴 마야 녹음 30초. 대기해.
 
 106. MARCUS: In the interest of full disclosure, Lantern Radio is a defendant in this case. A jury today found in our favor and Ms. Collins's.
     마커스: 투명하게 밝혀 두자면, 랜턴 라디오는 이 사건의 피고입니다. 배심은 오늘 저희와 콜린스 기자의 손을 들어 주었습니다.
 
 107. JOANNE: Good. Don't swell. Next line.
-    조앤: 좋아요. 부풀리지 마요. 다음 줄.
+    조앤: 좋아. 부풀리지 마. 다음 줄.
 
 108. MARCUS: Jurors found that the company's chief executive had not proved our 2026 report false, or that it was aired with actual malice.
     마커스: 배심원단은 회사 최고경영자가 저희의 2026년 보도가 허위라는 것도, 현실적 악의로 방송됐다는 것도 입증하지 못했다고 판단했습니다.
@@ -402,7 +402,7 @@
     마커스: "명예 회복"은 끝내 못 했네.
 
 116. JOANNE: Say it in the car.
-    조앤: 차에서 해요.
+    조앤: 차에서 해.
 
 ## Scene 10 — 파이 한 조각 (저녁의 카페)
 

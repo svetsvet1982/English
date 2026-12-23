@@ -128,8 +128,8 @@
 030. MAYA: How old is he?
     마야: 몇 살이에요?
 
-031. RYAN: Nine. We got him when my daughter was seven. He still sleeps outside her door.
-    라이언: 아홉 살. 딸이 일곱 살 때 데려왔어요. 지금도 딸 방문 앞에서 자요.
+031. RYAN: Nine. We got him when my daughter was eight. He still sleeps outside her door.
+    라이언: 아홉 살. 딸이 여덟 살 때 데려왔어요. 지금도 딸 방문 앞에서 자요.
 
 032. MAYA: He seems like he takes his job seriously.
     마야: 자기 일을 진지하게 하는 것 같네요.
@@ -292,8 +292,8 @@
 
 > (식탁 위에 정수 주전자가 놓여 있다. 마테오는 바닥에서 컵 쌓기를 한다.)
 
-081. ANGELA RUIZ: Don't use my name. I know what I said. My landlord texted, and my mother says I'll never be able to sell a thing here.
-    앤절라 루이즈: 제 이름 쓰지 마세요. 제가 뭐랬는지 알아요. 집주인한테 문자가 왔고, 엄마는 여기선 이제 아무것도 못 팔 거래요.
+081. ANGELA RUIZ: Don't use my name. I know what I said. My landlord texted, and my mother says I'll never live this down around here.
+    앤절라 루이즈: 제 이름 쓰지 마세요. 제가 뭐랬는지 알아요. 집주인한테 문자가 왔고, 엄마는 이 동네에서 평생 뒷말 들을 거래요.
 
 082. MAYA: Okay. It sounds like you're most worried about what happens to you here after Friday.
     마야: 네. 제일 걱정되는 건 금요일 이후에 여기서 무슨 일을 겪을지인 것 같네요.

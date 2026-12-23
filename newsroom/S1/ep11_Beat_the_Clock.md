@@ -80,7 +80,7 @@
     프랭크: 그럼 어느 팬케이크인지 누가 알려 주겠지. 두 군데 확인했어? 한 군데라도?
 
 017. MARCUS: Frank, people are waking up to this right now. If we say nothing, we look asleep.
-    마커스: 프랭크, 사람들이 지금 눈뜨자마자 이걸 듣고 있어요. 우리가 아무 말 안 하면 자는 줄 알 거예요.
+    마커스: 프랭크, 사람들이 지금 눈뜨자마자 이걸 듣고 있어. 우리가 아무 말 안 하면 자는 줄 알 거야.
 
 018. DENISE: And if we say "it's official" and it isn't, we look like we made it up. Which is worse?
     데니즈: "확정"이라 했다가 아니면 지어낸 꼴이 돼요. 어느 쪽이 더 나빠요?

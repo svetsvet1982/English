@@ -24,7 +24,7 @@
 - [B2][협상] Is there any way to waive the fee? — 수수료를 면제해 줄 방법이 있을까요?
 - [B1][일상] Could you put me through to a supervisor? — 상급자에게 연결해 주시겠어요?
 
-## Scene 1 — 월요일 편집회의 (뉴스룸, 10월 5일)
+## Scene 1 — 월요일 편집회의 (뉴스룸, 10월 12일)
 
 > (화이트보드에 새 여론조사 숫자가 적혀 있다. 프랭크가 커피를 들고 들어온다.)
 

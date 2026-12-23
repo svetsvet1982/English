@@ -298,13 +298,13 @@
     마야: 크래커는 먹을게요. 말대꾸 안 하는 게 필요해요.
 
 083. TOMMY: Ask me how the comparison audio's going. Go on. I've got six speeches of his on a drive.
-    토미: 비교 음성 어떻게 돼 가냐고 물어봐. 어서. 장관 연설 여섯 개를 저장해 놨거든.
+    토미: 비교 음성 어떻게 돼 가냐고 물어보세요. 어서요. 장관 연설 여섯 개를 저장해 놨거든요.
 
 084. MAYA: I didn't ask.
     마야: 안 물어봤는데요.
 
 085. TOMMY: You were about to. A trade forum, two press briefings, three ribbon cuttings. Same man, different rooms.
-    토미: 물어보려던 참이었잖아. 무역 포럼 하나, 브리핑 둘, 준공식 셋. 같은 사람, 다른 공간.
+    토미: 물어보려던 참이었잖아요. 무역 포럼 하나, 브리핑 둘, 준공식 셋. 같은 사람, 다른 공간.
 
 086. CAROL ANN: Get one where he's tired. Nobody sounds like their ribbon cutting at the end of a long day.
     캐럴 앤: 지쳤을 때 것도 구해. 긴 하루 끝에 준공식처럼 말하는 사람은 없단다.
@@ -323,7 +323,7 @@
 > (종업원이 계산서를 놓고 간다. 마야가 한 줄씩 짚어 본다.)
 
 090. TOMMY: Look at you. You're reading a diner check like it's a leaked memo.
-    토미: 너 좀 봐. 식당 계산서를 유출 문건처럼 읽네.
+    토미: 마야 좀 봐요. 식당 계산서를 유출 문건처럼 읽네요.
 
 091. MAYA: Let's fact-check it line by line. One patty melt, one soup, coffee, tea... and a steak salad.
     마야: 한 줄씩 사실 확인해 봐요. 패티 멜트 하나, 수프 하나, 커피, 아이스티… 그리고 스테이크 샐러드.
@@ -350,7 +350,7 @@
     종업원: 맞네요, 저쪽에 가 있어요. 1분이면 새 계산서 드릴게요.
 
 099. TOMMY: Original document, metadata, and the other table's response. Denise would cry.
-    토미: 원본 문서, 메타데이터, 다른 테이블의 반론까지. 데니즈가 보면 울겠다.
+    토미: 원본 문서, 메타데이터, 다른 테이블의 반론까지. 데니즈가 보면 울겠어요.
 
 ## Scene 9 — 장관실 재통화 (뉴스룸, 오후 2시)
 

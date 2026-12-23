@@ -31,8 +31,8 @@
 001. TOMMY: How was your weekend? Did you sleep, or did you rehearse?
     토미: 주말 어땠어요? 잠은 잤어요, 아니면 리허설했어요?
 
-002. MAYA: Both, badly. And I found a desk online, so at least one thing this week has a fixed price.
-    마야: 둘 다 했는데 둘 다 엉망이었어요. 그리고 인터넷에서 책상을 하나 찾았어요. 이번 주에 가격이 정해진 게 하나는 있는 거죠.
+002. MAYA: Both, badly. And I found a desk online to replace my wobbly one, so at least one thing this week has a fixed price.
+    마야: 둘 다 했는데 둘 다 엉망이었어요. 그리고 삐걱대는 책상을 바꾸려고 인터넷에서 하나 찾았어요. 이번 주에 가격이 정해진 게 하나는 있는 거죠.
 
 003. TOMMY: Nothing has a fixed price on that site. They put sixty so you'll feel clever at fifty.
     토미: 그 사이트에 정가가 어딨어요. 50에 사면서 똑똑해진 기분 들라고 60이라고 써 놓는 거예요.

@@ -101,8 +101,8 @@
 022. MAYA: I've already tried talking to him. He was friendly and then he kept going.
     마야: 그 사람이랑은 이미 얘기해 봤어요. 친절하더니 그냥 계속했어요.
 
-023. GUS: The lease says quiet from ten to seven. I'll text him the page tonight and come by at five tomorrow.
-    거스: 임대 계약서에 10시부터 7시까지 정숙이라고 돼 있어요. 오늘 밤 그 페이지를 문자로 보내고 내일 5시에 들를게요.
+023. GUS: The lease says quiet from ten to seven. I'll text him the page tonight and come by at noon tomorrow.
+    거스: 임대 계약서에 10시부터 7시까지 정숙이라고 돼 있어요. 오늘 밤 그 페이지를 문자로 보내고 내일 낮 12시에 들를게요.
 
 024. MAYA: Can we be there? I'd rather settle it than collect complaints.
     마야: 저희도 같이 있어도 돼요? 불만을 쌓느니 해결하고 싶어서요.
@@ -395,7 +395,7 @@
 
 ## Scene 10 — 관리인의 중재 (아파트 복도)
 
-> (오후 5시. 거스가 임대 계약서를 접어 셔츠 주머니에서 꺼낸다.)
+> (낮 12시. 거스가 임대 계약서를 접어 셔츠 주머니에서 꺼낸다.)
 
 113. GUS: Page four. Quiet hours, ten to seven. Everybody signed it, including the athlete.
     거스: 4쪽. 정숙 시간 10시부터 7시. 운동선수분까지 다 서명했어요.

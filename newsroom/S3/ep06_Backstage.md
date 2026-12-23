@@ -104,8 +104,8 @@
 023. MARCUS: Says the young man with a campaign sticker on his computer.
     마커스: 컴퓨터에 선거 스티커 붙인 청년이 할 소리는 아니지.
 
-024. JAMAL: It's my laptop. I'm apartment hunting, and rents are up two hundred dollars. I'm allowed a sticker.
-    자말: 제 노트북이에요. 집 구하는 중인데 월세가 200달러씩 올랐다고요. 스티커 정도는 붙여도 되잖아요.
+024. JAMAL: It's my laptop. I just got an apartment, and rents are up two hundred dollars. I'm allowed a sticker.
+    자말: 제 노트북이에요. 이제 막 집을 구했는데 월세가 200달러씩 올랐다고요. 스티커 정도는 붙여도 되잖아요.
 
 025. MARCUS: And I'm allowed a drum.
     마커스: 그럼 난 북 좀 쳐도 되겠네.

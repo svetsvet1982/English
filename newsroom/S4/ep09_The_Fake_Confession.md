@@ -79,37 +79,37 @@
 > (데니즈가 색인 카드에 세 줄을 적는다.)
 
 016. DENISE: Don't go in to catch him. Go in to get his account, all of it, before you test any piece.
-    데니즈: 잡으려고 들어가지 말아요. 어느 부분이든 시험하기 전에, 그 사람 설명을 통째로 받아 와요.
+    데니즈: 잡으려고 들어가지 마. 어느 부분이든 시험하기 전에, 그 사람 설명을 통째로 받아 와.
 
 017. MAYA: And if he says something that's obviously wrong in the first minute?
     마야: 첫 1분에 대놓고 틀린 말을 하면요?
 
 018. DENISE: You write it down and you keep your face still. Interrupt early and he repairs the story as he goes.
-    데니즈: 적어 두고 표정은 그대로. 일찍 끼어들면 이야기를 하면서 고쳐 나가요.
+    데니즈: 적어 두고 표정은 그대로. 일찍 끼어들면 이야기를 하면서 고쳐 나가.
 
 019. MAYA: So let him finish, then give him his own words back.
     마야: 그러니까 끝까지 듣고, 그 사람 말을 그대로 돌려주는 거네요.
 
 020. DENISE: His exact words. Put one fact beside them. Then ask him to square the two, and stop talking.
-    데니즈: 정확히 그 사람 말로요. 옆에 사실 하나를 놓아요. 그러고는 둘이 어떻게 맞는지 물어보고, 입을 다물어요.
+    데니즈: 정확히 그 사람 말로. 옆에 사실 하나를 놓아. 그러고는 둘이 어떻게 맞는지 물어보고, 입을 다물어.
 
 021. MAYA: Stopping is the part I'm bad at.
     마야: 입 다무는 게 제가 제일 못하는 건데.
 
 022. DENISE: Everyone is. Now, what can he know from the public record?
-    데니즈: 다들 그래요. 자, 공개된 것만으로 그 사람이 알 수 있는 건 뭐죠?
+    데니즈: 다들 그래. 자, 공개된 것만으로 그 사람이 알 수 있는 건 뭐지?
 
 023. MAYA: The length, thirty-eight seconds. The topics. Whatever Channel 9 played. Our piece on how it spread.
     마야: 길이 38초. 다룬 주제. 채널 9이 튼 내용. 확산에 관한 우리 보도요.
 
 024. DENISE: So none of that counts for him. What would only the maker know?
-    데니즈: 그럼 그건 전부 그 사람 점수가 안 돼요. 만든 사람만 알 만한 건 뭘까요?
+    데니즈: 그럼 그건 전부 그 사람 점수가 안 돼. 만든 사람만 알 만한 건 뭘까?
 
 025. MAYA: What it was built with, what source audio went in, and what the first version sounded like.
     마야: 뭘로 만들었는지, 어떤 원본 음성을 넣었는지, 첫 버전이 어땠는지요.
 
 026. DENISE: Ask for those, and ask for the file. A person who made something usually has leftovers.
-    데니즈: 그걸 물어보고, 파일을 달라고 해요. 뭔가를 만든 사람에겐 보통 부스러기가 남아요.
+    데니즈: 그걸 물어보고, 파일을 달라고 해. 뭔가를 만든 사람에겐 보통 부스러기가 남아.
 
 027. JAMAL: He mentioned an app in a follow-up. EchoBooth. I'll pull its release notes while you're out.
     자말: 후속 메일에 앱 이름을 말했어요. '에코부스'요. 나가 계신 동안 업데이트 내역을 뽑아 둘게요.
@@ -283,13 +283,13 @@
     마야: 또 그랬어요. 캐럴 앤이 천장 가지고 하는 걸 지켜본 그대로요.
 
 078. DENISE: You had a good fact and you threw it at him. What happened to his story?
-    데니즈: 좋은 사실을 쥐고서 던져 버렸어요. 그 바람에 그 사람 이야기는 어떻게 됐죠?
+    데니즈: 좋은 사실을 쥐고서 던져 버렸어. 그 바람에 그 사람 이야기는 어떻게 됐지?
 
 079. MAYA: It moved. Monday became Sunday, and I never got the rest.
     마야: 움직였어요. 월요일이 일요일이 됐고, 나머지는 못 들었어요.
 
 080. DENISE: So get the rest. Don't mention the date again until he's finished.
-    데니즈: 그럼 나머지를 받아요. 말이 끝날 때까지 날짜는 다시 꺼내지 말고.
+    데니즈: 그럼 나머지를 받아. 말이 끝날 때까지 날짜는 다시 꺼내지 말고.
 
 081. JAMAL: Release notes. EchoBooth's free version caps every export at fifteen seconds and tacks a spoken tag on the end.
     자말: 업데이트 내역이에요. 에코부스 무료판은 내보내기가 15초까지고 끝에 안내 음성이 붙어요.
@@ -301,7 +301,7 @@
     자말: 12월 1일 출시요. 그전엔 돈 낼 데가 아예 없었어요.
 
 084. DENISE: Keep that in your pocket. Let him tell you which one he used.
-    데니즈: 주머니에 넣어 둬요. 어느 쪽을 썼는지 본인이 말하게 하고.
+    데니즈: 주머니에 넣어 둬. 어느 쪽을 썼는지 본인이 말하게 하고.
 
 ## Scene 7 — 자백, 두 번째 (인터뷰실)
 

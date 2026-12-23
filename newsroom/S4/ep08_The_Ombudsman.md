@@ -36,7 +36,7 @@
     앤 마리: 저는 사장님께 직접 보고하고, 확인한 내용은 공개합니다. 기사를 배정하지도 않고, 막을 수도 없어요.
 
 003. MARCUS: So you just arrive afterward and tell us how we did. Like weather for yesterday.
-    마커스: 그러니까 다 끝난 뒤에 와서 어땠는지 말해 주는 거군. 어제 날씨 예보처럼.
+    마커스: 그러니까 다 끝난 뒤에 와서 어땠는지 말해 주는 거군요. 어제 날씨 예보처럼.
 
 004. ANN MARIE: Something like that. Yesterday's weather matters if you got wet. I have two people who did.
     앤 마리: 비슷해요. 비를 맞은 사람에게는 어제 날씨가 중요하죠. 맞은 분이 두 명 있습니다.
@@ -48,13 +48,13 @@
     앤 마리: 아니요, 지난 수요일 12월 2일 건이에요. 두 분이 진행한 'Open Games' 코너요.
 
 007. MARCUS: The drug-friendly meet. Ninety seconds between traffic and a furniture ad. Who on earth was hurt?
-    마커스: 약물 허용 대회 말이군. 교통 정보랑 가구 광고 사이의 90초였는데. 대체 누가 상처를 받아?
+    마커스: 약물 허용 대회 말이군. 교통 정보랑 가구 광고 사이의 90초였는데. 대체 누가 상처를 받아요?
 
 008. ANN MARIE: A high school swim coach and the father of a weightlifter. She says you celebrated it. He says you laughed at it.
     앤 마리: 고등학교 수영 코치 한 분과 역도 선수의 아버지예요. 한 분은 여러분이 찬양했다 하고, 한 분은 비웃었다 합니다.
 
 009. MARCUS: Well, there you go. If both ends are angry, we were in the middle. File closed.
-    마커스: 그럼 됐네. 양쪽 끝이 다 화났으면 우린 가운데에 있었던 거야. 사건 종결.
+    마커스: 그럼 됐네요. 양쪽 끝이 다 화났으면 우린 가운데에 있었던 거죠. 사건 종결.
 
 010. ANN MARIE: That's the most popular theory in this business, and the laziest. You can be wrong in two directions.
     앤 마리: 이 업계에서 제일 인기 있는 이론이고, 제일 게으른 이론이죠. 두 방향으로 동시에 틀릴 수도 있어요.
@@ -290,7 +290,7 @@
     앤 마리: 당신은 연설 하나, 해명 하나, 조건문 하나를 했어요. 그러고는 자기 음량 문제로 다퉜죠.
 
 081. MARCUS: What's wrong with the conditional? Every company in America uses it.
-    마커스: 조건문이 뭐가 문제야? 미국의 모든 회사가 쓰는데.
+    마커스: 조건문이 뭐가 문제죠? 미국의 모든 회사가 쓰는데요.
 
 082. MAYA: "If anyone was offended" puts the problem in her. As if the word were fine and her ears weren't.
     마야: "불쾌한 분이 있었다면"은 문제를 그분한테 넘기는 거예요. 단어는 멀쩡한데 그분 귀가 이상하다는 것처럼.
@@ -299,7 +299,7 @@
     앤 마리: 맞아요. 이 순서로 해 봐요. 뭘 들었는지 묻고, 그대로 되말하고, 자기 단어를 지목하고, 뭐가 바뀌는지 말해요.
 
 084. MARCUS: And where do I explain what I meant?
-    마커스: 내 의도는 어디서 설명해?
+    마커스: 내 의도는 어디서 설명해요?
 
 085. ANN MARIE: Nowhere, unless they ask. Your intention is interesting mostly to you.
     앤 마리: 물어보지 않으면 아무 데서도요. 의도는 주로 본인에게만 흥미로워요.

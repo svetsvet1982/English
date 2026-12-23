@@ -37,8 +37,8 @@
 003. JAMAL: That screen's been cracked since August. It was basically asking to die.
     자말: 그 화면 8월부터 금 갔잖아요. 죽여 달라고 빌던 수준이었어요.
 
-004. MAYA: It can ask all it likes. I have a car loan. How was your first week in the new place?
-    마야: 빌든 말든. 난 자동차 대출이 있어. 새 집에서 첫 주는 어땠어?
+004. MAYA: It can ask all it likes. I have a car loan. How's life in the new place?
+    마야: 빌든 말든. 난 자동차 대출이 있어. 새 집 생활은 어때?
 
 005. JAMAL: I own one pan and I've burned it twice. Also, the radiator knocks like it wants to come in.
     자말: 냄비 하나 있는데 두 번 태웠어요. 라디에이터는 들여보내 달라는 것처럼 두드리고요.
@@ -159,7 +159,7 @@
     마커스: "어쩌면 가짜인 녹음, 어쩌면 추적." 피가 끓는군.
 
 041. DENISE: Don't get ahead of the evidence, Marcus. It's been three days, and our lab work isn't back.
-    데니즈: 증거보다 앞서가지 마, 마커스. 사흘밖에 안 됐고 분석 결과도 안 나왔어.
+    데니즈: 증거보다 앞서가지 마요, 마커스. 사흘밖에 안 됐고 분석 결과도 안 나왔어요.
 
 042. MARCUS: Meanwhile, the other camp has made up its mind. Lakefront Voters Network says Neighbors United cooked it.
     마커스: 그사이 저쪽은 이미 결론을 냈어. 레이크프런트 유권자 네트워크는 네이버스 유나이티드가 만들었다던데.

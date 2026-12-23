@@ -75,8 +75,8 @@
 015. ELECTIONS CLERK: There's an open house at ten thirty. You two can be the whole group.
     선관위 직원: 10시 30분에 공개 견학이 있어요. 두 분이 견학단 전부가 되시겠네요.
 
-016. JAMAL: While we wait, I just moved. How do I update my address?
-    자말: 기다리는 동안 여쭤 볼게요. 막 이사했어요. 주소는 어떻게 바꾸죠?
+016. JAMAL: While we wait, I just moved. How do I update my address? The old place never got warm.
+    자말: 기다리는 동안 여쭤 볼게요. 막 이사했어요. 주소는 어떻게 바꾸죠? 예전 집은 통 따뜻해지질 않았거든요.
 
 017. ELECTIONS CLERK: Fill out this form, or do it online. Do it this week and you're set for May.
     선관위 직원: 이 양식을 쓰시거나 온라인으로 하세요. 이번 주에 하시면 5월 투표는 문제없어요.
@@ -173,8 +173,8 @@
 045. MARCUS: I wasn't finished.
     마커스: 아직 말 안 끝났어.
 
-046. JAMAL: Some of us don't have eighteen years and a billboard with our face on it.
-    자말: 18년 경력에 얼굴 박힌 광고판이 없는 사람도 있거든요.
+046. JAMAL: Some of us don't have twenty years and a billboard with our face on it.
+    자말: 20년 경력에 얼굴 박힌 광고판이 없는 사람도 있거든요.
 
 047. MARCUS: That billboard came down in 2024.
     마커스: 그 광고판은 2024년에 내려갔어.

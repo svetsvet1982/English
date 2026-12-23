@@ -383,8 +383,8 @@
 107. MAYA: Row in peace. You didn't happen to see a package by the door, did you? Around two o'clock?
     마야: 편히 저으세요. 혹시 문 앞에서 택배 못 보셨어요? 2시쯤에?
 
-108. KYLE: I left at one for second shift. Wasn't there then. Why, you think I took it?
-    카일: 2교대라 1시에 나갔어요. 그땐 없었고요. 왜요, 제가 가져갔다고 생각해요?
+108. KYLE: I left at one for work and got back at eight. It wasn't there when I left. Why, you think I took it?
+    카일: 1시에 일 나갔다가 8시에 왔어요. 나갈 땐 없었고요. 왜요, 제가 가져갔다고 생각해요?
 
 109. MAYA: I didn't mean to sound like I was accusing you. I'm just trying to narrow down the time.
     마야: 의심하는 것처럼 들렸다면 그럴 뜻은 아니었어요. 시간을 좁혀 보려는 거예요.

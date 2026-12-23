@@ -274,7 +274,7 @@
     기자: 충분히 이해해요. 그래도 비보도로 하는 말인데, 걱정되는 목소리네요. 취재원도 걱정하고 있나요?
 
 076. MAYA: He's got a lot more to — let me stop myself there.
-    마야: 그 사람은 훨씬 더 잃을 게… 거기서 말을 멈출게요.
+    마야: 그 남자는 훨씬 더 잃을 게… 거기서 말을 멈출게요.
 
 077. REPORTER: "He," huh?
     기자: '그 사람'이라, 남자군요?
@@ -368,8 +368,8 @@
 104. MAYA: No. We're fighting it, and our lawyer's filing this week. I can't promise how a judge will rule.
     마야: 아니요. 싸우는 중이고, 변호사가 이번 주에 신청서를 내요. 판사가 어떻게 결정할지는 약속할 수 없어요.
 
-105. RYAN: My wife saw "subpoena" in my search history. I had to think of something.
-    라이언: 아내가 내 검색 기록에서 '소환장'을 봤어요. 뭐라도 둘러대야 했죠.
+105. RYAN: My wife, Beth, saw "subpoena" in my search history. I had to think of something.
+    라이언: 아내 베스가 내 검색 기록에서 '소환장'을 봤어요. 뭐라도 둘러대야 했죠.
 
 106. MAYA: I'm sorry. What you tell Beth is your decision. Just don't delete anything on my account.
     마야: 미안해요. 베스에게 뭘 말할지는 당신이 정할 일이에요. 다만 저 때문이라고 아무것도 지우진 마세요.

@@ -439,8 +439,8 @@
 
 ## Scene 10 — 월요일 (뉴스룸, 12월 13일)
 
-125. OSTRANDER: Better on Friday's recording. You still explain when you like the listener.
-    오스트랜더: 금요일 녹음분은 나아졌습니다. 듣는 사람이 마음에 들면 여전히 설명을 하시더군요.
+125. OSTRANDER: Better on Thursday's recording. You still explain when you like the listener.
+    오스트랜더: 목요일 녹음분은 나아졌습니다. 듣는 사람이 마음에 들면 여전히 설명을 하시더군요.
 
 126. MAYA: Then I'll try to dislike Ms. Whitaker.
     마야: 그럼 휘태커 변호사를 싫어해 볼게요.

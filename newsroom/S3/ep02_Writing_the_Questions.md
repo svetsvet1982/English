@@ -331,8 +331,8 @@
 093. MAYA: Candidate One. What would you do about the cost of living in Port Calder?
     마야: 1번 후보님. 포트 콜더의 생활비 문제는 어떻게 하시겠습니까?
 
-094. TOMMY: Great question. I love living. I've been doing it for thirty-three years, and I'm strongly against the cost.
-    토미: 좋은 질문입니다. 저는 생활을 사랑합니다. 33년째 하고 있고, 비용에는 강력히 반대합니다.
+094. TOMMY: Great question. I love living. I've been doing it for thirty-four years, and I'm strongly against the cost.
+    토미: 좋은 질문입니다. 저는 생활을 사랑합니다. 34년째 하고 있고, 비용에는 강력히 반대합니다.
 
 095. MAYA: Name one cost the city controls, and what you'd change.
     마야: 시가 통제하는 비용 하나와, 뭘 바꿀지 말씀해 주세요.

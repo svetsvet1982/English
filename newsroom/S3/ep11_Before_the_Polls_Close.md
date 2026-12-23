@@ -413,7 +413,7 @@
     마야: 대기 시간은 꼭 받고 싶어요, 헬렌. 분위기는 포럼에서 온 것이라도 빼야 해요.
 
 116. HELEN PARK: We're nonpartisan. Nobody could accuse us of pushing.
-    헬렌 박: 우리는 무당파예요. 누구를 민다는 말은 못 할 텐데요.
+    헬렌 박: 우리는 비당파예요. 누구를 민다는 말은 못 할 텐데요.
 
 117. MAYA: You aren't pushing. But "young voters everywhere" still tells a listener who might be ahead. Here's why we hold back: they can't unhear it.
     마야: 미시는 건 아니에요. 그래도 "어딜 가나 젊은 유권자"라는 말은 누가 앞설지를 암시해요. 아끼는 이유는, 들은 건 안 들은 게 안 되기 때문이에요.
@@ -462,17 +462,17 @@
 130. MAYA: I called her this afternoon. I gave the rule, the reason and the offer. She said it was nicer than "I can't."
     마야: 오후에 전화했어요. 규칙, 이유, 대안을 말했더니 "안 돼요"보다 낫대요.
 
-131. JAMAL: I posted the line photo with the wait time. Somebody commented, "Finally, just the information."
+131. CAROL ANN: High praise from a person who works behind a counter.
+    캐럴 앤: 창구 뒤에서 일하는 사람한테선 대단한 칭찬이다.
+
+132. JAMAL: I posted the line photo with the wait time. Somebody commented, "Finally, just the information."
     자말: 줄 사진에 대기 시간만 붙여서 올렸어요. 누가 댓글에 "드디어 정보만 있네"라고 했어요.
 
-132. MAYA: One person?
+133. MAYA: One person?
     마야: 한 명?
 
-133. JAMAL: One. And then a guy asked who we're secretly for.
+134. JAMAL: One. And then a guy asked who we're secretly for.
     자말: 한 명이요. 그다음에 어떤 사람이 우리가 몰래 누구 편이냐고 물었고요.
-
-134. CAROL ANN: High praise from a person who works behind a counter.
-    캐럴 앤: 창구 뒤에서 일하는 사람한테선 대단한 칭찬이다.
 
 135. FRANK: Good. Now forget the rule. In thirty seconds you've got a new problem, which is numbers that aren't finished.
     프랭크: 좋아. 이제 그 규칙은 잊어. 30초 뒤엔 새 문제가 생겨. 덜 끝난 숫자야.

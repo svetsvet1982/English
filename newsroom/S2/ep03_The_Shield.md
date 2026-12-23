@@ -131,8 +131,8 @@
 
 > (자말이 나가자 데니즈가 문을 닫는다.)
 
-033. DENISE: Frank told me about Dock Street this morning. With their permission, I hear.
-    데니즈: 오늘 아침에 프랭크한테 도크 스트리트 얘기 들었어요. 본인 허락하에, 라고요.
+033. DENISE: Frank and I went over Dock Street again this morning. With their permission, I hear.
+    데니즈: 오늘 아침에 프랭크랑 도크 스트리트 건을 다시 짚어 봤어요. 본인 허락하에, 라고요.
 
 034. MAYA: Yes. The question came from there. "If a judge asks you, will you give them my name?"
     마야: 네. 그 질문이 거기서 나왔어요. "판사가 물으면 내 이름을 댈 겁니까?"
@@ -186,8 +186,8 @@
 
 > (마야가 흡입기를 흔들어 본다. 거의 비었다. 병원에 전화를 건다.)
 
-050. SCHEDULER: Lakeview Family Clinic, this is Priya. How can I help you?
-    예약 담당: 레이크뷰 가정의원 프리야입니다. 무엇을 도와드릴까요?
+050. SCHEDULER: Lakeview Family Clinic, this is Tess. How can I help you?
+    예약 담당: 레이크뷰 가정의원 테스입니다. 무엇을 도와드릴까요?
 
 051. MAYA: Hi, I'd like to schedule an appointment. My asthma inhaler's running low and there are no refills left.
     마야: 안녕하세요, 진료 예약을 하고 싶어요. 천식 흡입기가 거의 다 떨어졌는데 리필 처방이 안 남았어요.

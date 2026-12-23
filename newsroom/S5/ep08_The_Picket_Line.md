@@ -311,8 +311,8 @@
 089. TOMMY: Go.
     토미: 해 봐요.
 
-090. MAYA: Management's had six weeks of patience. Polite costs them nothing, and the people with the least seniority pay for delay.
-    마야: 사측은 6주 동안 우리 인내심을 누렸어. 공손함은 저쪽에 아무 비용도 안 되고, 지연의 값은 연차 낮은 사람이 치러.
+090. MAYA: Management's had three weeks of patience. Polite costs them nothing, and the people with the least seniority pay for delay.
+    마야: 사측은 3주 동안 우리 인내심을 누렸어. 공손함은 저쪽에 아무 비용도 안 되고, 지연의 값은 연차 낮은 사람이 치러.
 
 091. TOMMY: Yeah. That's better than I said it.
     토미: 네. 내가 말한 것보다 낫네요.

@@ -28,8 +28,8 @@
 
 > (2028년 1월 12일 수요일. 창밖에 진눈깨비가 내린다. 마야는 토스트를 앞에 두고 손도 대지 않는다.)
 
-001. DANA: You've been buttering that toast for five minutes. How was your weekend, by the way? We barely crossed paths.
-    데이나: 토스트에 버터를 5분째 바르고 있어. 그나저나 주말은 어땠어? 거의 마주치지도 못했잖아.
+001. DANA: You've been buttering that toast for five minutes. How was your weekend, by the way? We never got around to it.
+    데이나: 토스트에 버터를 5분째 바르고 있어. 그나저나 주말은 어땠어? 그 얘긴 할 틈도 없었잖아.
 002. MAYA: Quiet. I slept, I did laundry, and I rehearsed saying "yes" without adding anything after it.
     마야: 조용했어. 자고, 빨래하고, "네" 뒤에 아무것도 안 붙이는 연습을 했어.
 003. DANA: How did that go?

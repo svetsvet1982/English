@@ -43,8 +43,8 @@
 005. TOMMY: Delivery for you. It's heavy, it's cream-colored and there's a law firm in the corner.
     토미: 배달 왔어요. 묵직하고, 크림색이고, 구석에 로펌 이름이 있네요.
 
-006. MAYA: Whitaker and Lowe. I sent the company four questions. This isn't four answers, is it?
-    마야: 휘태커 앤드 로. 회사에 질문 네 개를 보냈는데요. 이게 답 네 개는 아니겠죠?
+006. MAYA: Whitaker and Lowe. I sent the company three questions. This isn't three answers, is it?
+    마야: 휘태커 앤드 로. 회사에 질문 세 개를 보냈는데요. 이게 답 세 개는 아니겠죠?
 
 007. TOMMY: Nothing on paper that nice ever says "great questions."
     토미: 저렇게 좋은 종이에 "훌륭한 질문이네요"라고 적혀 오는 법은 없죠.
@@ -176,8 +176,8 @@
 046. OSTRANDER: Very good. Courteous, narrow, and awkward to ignore. Now give me the date.
     오스트랜더: 아주 좋습니다. 정중하고, 좁고, 무시하기 곤란하지요. 이제 날짜를 주십시오.
 
-047. FRANK: Wednesday, noon. That leaves Thursday to fold in whatever they say.
-    프랭크: 수요일 정오. 그럼 뭐라고 하든 목요일에 반영할 수 있어.
+047. FRANK: Wednesday, noon. That's two days past Monday, and it still leaves Thursday to fold in whatever they say.
+    프랭크: 수요일 정오. 월요일보다 이틀 늘리는 거지만, 그래도 목요일에 뭐라고 하든 반영할 수 있어.
 
 048. MAYA: "We will consider any response received by noon on Wednesday."
     마야: "수요일 정오까지 접수된 답변은 모두 검토하겠습니다."

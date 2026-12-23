@@ -66,8 +66,8 @@
 012. OSTRANDER: This is discovery. Each side may ask the other for what bears on the case. We've held everything since last summer. Now we gather it.
     오스트랜더: 이것이 증거개시입니다. 양측은 사건과 관련된 것을 상대에게 요청할 수 있습니다. 지난여름부터 전부 보관해 왔고, 이제 모읍니다.
 
-013. TOMMY: The broadcast system deletes raw audio after ninety days. I pulled that week out last September, when the subpoena mess was still warm.
-    토미: 방송 시스템은 원본 녹음을 90일 뒤에 지워요. 지난 9월에 그 주 분량을 따로 빼 놨어요. 소환장 소동이 아직 식기 전이라.
+013. TOMMY: The broadcast system deletes raw audio after ninety days. I pulled that week out last September, when the subpoena mess was barely cold.
+    토미: 방송 시스템은 원본 녹음을 90일 뒤에 지워요. 지난 9월에 그 주 분량을 따로 빼 놨어요. 소환장 소동이 채 식기도 전이라.
 
 014. OSTRANDER: Excellent. Where is it now?
     오스트랜더: 훌륭합니다. 지금 어디 있습니까?

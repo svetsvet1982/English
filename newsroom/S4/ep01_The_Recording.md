@@ -86,7 +86,7 @@
     마야: 방금 버스에서 만났어. 벌써 싸움 하나 붙였고.
 
 018. TOMMY: Morning to you too. How was your weekend, Maya? Mine ended at eleven last night, when my phone started buzzing.
-    토미: 너도 좋은 아침. 주말 어땠어, 마야? 내 주말은 어젯밤 11시에 전화가 울리면서 끝났어.
+    토미: 좋은 아침이에요. 주말 어땠어요, 마야? 제 주말은 어젯밤 11시에 전화가 울리면서 끝났어요.
 
 019. MAYA: Mine just ended on the number six bus. How was yours before eleven, Jamal?
     마야: 제 건 방금 6번 버스에서 끝났어요. 자말, 11시 전까지는 어땠어?
@@ -275,7 +275,7 @@
 > (토미가 녹음을 화면에 띄워 놓고 샌드위치를 먹는다. 마야와 마커스가 문틀에 기대선다.)
 
 075. TOMMY: Before anyone asks: no, I can't tell by looking. It's a squiggle. Real people and fake people both make squiggles.
-    토미: 누가 묻기 전에 말할게. 아니, 눈으로 봐서는 몰라. 그냥 구불구불한 선이야. 진짜 사람도 가짜 사람도 구불구불해.
+    토미: 누가 묻기 전에 말할게요. 아니, 눈으로 봐서는 몰라요. 그냥 구불구불한 선이에요. 진짜 사람도 가짜 사람도 구불구불해요.
 
 076. MARCUS: You've edited me for eleven years. You know what a real human voice sounds like.
     마커스: 11년 동안 내 목소리를 편집했잖아. 진짜 사람 목소리가 어떤지 알 거 아냐.
@@ -287,7 +287,7 @@
     마야: 토미 귀에 이상한 건 없어요?
 
 079. TOMMY: It's short, it's noisy, and it's been squashed by every phone it passed through. That's all I'd swear to.
-    토미: 짧고, 잡음 많고, 거쳐 온 전화마다 한 번씩 눌렸어. 내가 장담할 수 있는 건 거기까지야.
+    토미: 짧고, 잡음 많고, 거쳐 온 전화마다 한 번씩 눌렸어요. 제가 장담할 수 있는 건 거기까지예요.
 
 080. MARCUS: So you're not ruling anything out. Including real.
     마커스: 그럼 아무것도 배제 못 한다는 거군. 진짜일 가능성까지.
@@ -357,8 +357,8 @@
 099. MAYA: I'm not taking sides. You're both worried about something, and you've each got a different answer for it.
     마야: 저는 누구 편도 아니에요. 두 분 다 걱정하는 게 있고, 답이 다른 거잖아요.
 
-100. MAN IN CAP: I'm worried because my brother works at Calder Stamping, and they only just started calling people back.
-    모자 쓴 남자: 내 동생이 콜더 스탬핑에서 일해서 걱정하는 거예요. 이제 겨우 사람들을 다시 부르기 시작했다고.
+100. MAN IN CAP: I'm worried because my brother got laid off when Calder Stamping closed, and he's only just found steady work again.
+    모자 쓴 남자: 내 동생이 캘더 스탬핑 문 닫을 때 잘려서 걱정하는 거예요. 이제 겨우 다시 자리를 잡았다고.
 
 101. MAYA: That makes sense. Here's what I can tell you: the clip is out there, and his office says it's fabricated. Nobody here knows yet.
     마야: 그럴 만하네요. 말씀드릴 수 있는 건 이거예요. 그 음성이 돌고 있고, 장관실은 조작이라고 해요. 여기 누구도 아직 몰라요.
