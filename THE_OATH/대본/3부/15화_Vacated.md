@@ -7,7 +7,7 @@
 > - 배경: 킹스브리지, 루스의 아파트 엘리베이터 앞과 댄의 차(12월 2일 목 오전 8시) → 브롱크스 카운티 법원 청사 델가도 판사 법정(오전 10시) → 161번가 쪽 법원 옆문 밖 인도(오후 2시 40분). 2027년 12월 초, 맑고 매섭게 추운 날.
 > - 등장인물: Ruth, Lorraine Pitts, Dan, Aisha, Frank, Loretta, Eli, Justice Delgado, Celia Navarro, ADA Philip Tran, Court Officer Grady, Tasha, Marisa Vasquez, Sister Mae, Rev. Odom, June, Kevin, Rebecca Stone, Zoe
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "on consent", "the People move to vacate", "dismiss the indictment", "released forthwith", "exonerated", "We were wrong.", "On behalf of…", "processing", "property bag", "Time's the only thing they couldn't take."
+> - 이번 화의 핵심 표현: "on consent", "the People move to vacate", "dismiss the indictment", "released forthwith", "We were wrong.", "On behalf of…", "processing", "You'll get the hang of it.", "Time's the only thing they couldn't take."
 > - 복선/연결: 루스의 휠체어와 '나중에 열어 볼' 봉투(→3부 17·18화) · 나바로의 "우리가 틀렸습니다" · 판사가 부른 일라이의 이름 · 마리사와 일라이 · 아버지의 코트 · 일라이의 첫 발언 "Time's the only thing…"(→10부 9화) · "The last stop."(→3부 16화)
 
 ---
