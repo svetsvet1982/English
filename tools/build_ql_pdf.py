@@ -1,7 +1,7 @@
 """Build PDFs for THE QUIET LEDGER: one per part plus a combined full-series PDF.
 
-Usage: python3 tools/build_ql_pdf.py [1|2]   (season, default 1)
-Output: The_Quiet_Ledger/pdf/ (season 1) or The_Quiet_Ledger/pdf/시즌2/.
+Usage: python3 tools/build_ql_pdf.py [1-5]   (season, default 1)
+Output: The_Quiet_Ledger/pdf/ (season 1) or The_Quiet_Ledger/pdf/시즌N/.
 Reuses the episode renderer from build_pdf.py.
 """
 import pathlib, subprocess, sys, tempfile
@@ -19,6 +19,21 @@ SEASONS = {
             parts={1: "Green Badge (녹색 배지)", 2: "Polygraph (거짓말 탐지기)",
                    3: "Vienna (빈)", 4: "Balance (대차)"},
             meta="CIA 첩보 스릴러 영어 대화문"),
+    3: dict(scripts=SERIES / "시즌3_Remote" / "대본", out=SERIES / "pdf" / "시즌3",
+            label="THE QUIET LEDGER S3: REMOTE",
+            parts={1: "Laptop Farm (노트북 농장)", 2: "Free Zone (자유구역)",
+                   3: "E-Resident (전자 영주권)", 4: "Customer 0001 (고객 0001)"},
+            meta="원격 침투 첩보 스릴러 영어 대화문"),
+    4: dict(scripts=SERIES / "시즌4_Both_Sides" / "대본", out=SERIES / "pdf" / "시즌4",
+            label="THE QUIET LEDGER S4: BOTH SIDES OF THE STREET",
+            parts={1: "Both Sides (양쪽)", 2: "Straw Men (허수아비)",
+                   3: "Innsbruck (인스브루크)", 4: "Passbook (통장)"},
+            meta="정치 자금 첩보 스릴러 영어 대화문"),
+    5: dict(scripts=SERIES / "시즌5_The_Original" / "대본", out=SERIES / "pdf" / "시즌5",
+            label="THE QUIET LEDGER S5: THE ORIGINAL",
+            parts={1: "The Fingerprint (지문)", 2: "The Cup (종이컵)",
+                   3: "The Glacier (빙하)", 4: "The Original (원본)"},
+            meta="헌정 위기 첩보 스릴러 영어 대화문"),
 }
 SEASON = int(sys.argv[1]) if len(sys.argv) > 1 else 1
 CFG = SEASONS[SEASON]
@@ -50,7 +65,7 @@ def write(tmp, name, body, dst):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    stem = "THE_QUIET_LEDGER" if SEASON == 1 else "THE_QUIET_LEDGER_S2"
+    stem = "THE_QUIET_LEDGER" if SEASON == 1 else f"THE_QUIET_LEDGER_S{SEASON}"
     with tempfile.TemporaryDirectory() as tmp:
         bodies = {n: part_html(n) for n in PARTS}
         for n, body in bodies.items():
