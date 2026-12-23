@@ -7,7 +7,7 @@
 > - 배경: 시카고 전당대회장 무대 뒤, 엘레나의 연설(2036년 8월 18일 화 밤 9시) → 대회장 본회의장, 콜의 연설과 주별 호명 투표(8월 19일 수 밤 9시~11시) → 무대 뒤와 무대, 일라이의 연설(8월 20일 목 밤 9시) → 무대, 수락 연설(같은 날 밤 10시 30분). 한여름 시카고.
 > - 등장인물: Dan, Elena, Owen Gallagher, Aisha, June, Marty, Agent Dana Whitfield, CHAIR(전당대회 의장, 새 단역), Sen. Raymond Cole, Rhonda Kessler, Gene Lindgren, Sal Benedetto, Eli Ward, Loretta Ward, Rose, Lupe Torres, Gov. Isabel Torres, Zoe, Sam, Kevin, AUDIENCE
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the keynote", "the roll call", "cast votes", "put someone over the top", "the floor", "a delegation", "pass (in a roll call)", "by acclamation", "an acceptance speech", "the nominee"
+> - 이번 화의 핵심 표현: "stand in someone's corner", "the roll call", "cast votes", "pass (in a roll call)", "put someone over the top", "a native son", "the nominee", "accept the nomination", "with humility and gratitude", "Read the file."
 > - 복선/연결: 9부 9화 엘레나의 'I'm not sure' · 6화 콜의 조건(수요일 9시 이후) · 3부 일라이 석방 · 9부 3화 헬 게이트 소개 연설 · 9부 13화 냉장고 규칙 "Sam calls first." · 7·8화 루페의 레몬 대 로즈의 파스티치오
 
 ---
@@ -17,7 +17,7 @@
 001. OWEN: Dr. Reardon, we have four minutes. Can I see the speech one more time, just to check for adjectives?
     오언: 레이든 박사님, 4분 남았어요. 형용사 확인만 하게 연설문 한 번만 더 볼 수 있을까요?
 
-002. ELENA: No, Owen, it's on my green pad, and it stays on my green pad, because you've already read it three times.
+002. ELENA: No, Owen. It's on my green pad, and it stays on my green pad. You've already read it three times.
     엘레나: 안 돼요, 오언. 내 초록 패드에 있고 계속 거기 있을 거예요. 벌써 세 번이나 읽었잖아요.
 
 003. OWEN: I read it three times and cut one word, and you put it back.
@@ -29,13 +29,13 @@
 005. DAN: She won't let me see it either. I've been married to her for twenty-five years, and I've never seen the green pad.
     댄: 나한테도 안 보여 줘. 25년을 같이 살았는데 초록 패드는 한 번도 못 봤어.
 
-006. ELENA: You've seen it, you just don't read green, because you only read yellow.
+006. ELENA: You've seen it. You just don't read green; you only read yellow.
     엘레나: 봤잖아. 초록색은 안 읽을 뿐이지. 당신은 노란색만 읽잖아.
 
 007. WHITFIELD: Ma'am, it's twelve steps up at stage right, and the teleprompter is on, if you want it.
     휘트필드: 사모님, 무대 오른쪽 계단 열두 개입니다. 원하시면 텔레프롬프터는 켜져 있습니다.
 
-008. ELENA: I don't want it, thank you, Dana, because I'd rather look at the people.
+008. ELENA: I don't want it, thank you, Dana. I'd rather look at the people.
     엘레나: 필요 없어요, 고마워요, 데이나. 사람들을 보고 싶어요.
 
 009. WHITFIELD: You're welcome, ma'am, and good luck out there. Cadence is moving to stage right.
@@ -44,8 +44,8 @@
 010. DAN: She lets you call her Dana, but she doesn't let me call her Dana.
     댄: 당신은 데이나라고 부르게 해 주네. 나한텐 못 부르게 하는데.
 
-011. ELENA: I asked like a doctor and you asked like a senator, which is what Gus told me.
-    엘레나: 난 의사처럼 물었고 당신은 상원의원처럼 물었지. 거스가 말해 줬어.
+011. ELENA: I asked like a doctor and you asked like a senator. That's what Gus told me.
+    엘레나: 난 의사처럼 물었고 당신은 상원의원처럼 물었지. 거스가 그러더라.
 
 012. CHAIR: Ladies and gentlemen, please welcome an emergency physician from Elmhurst Hospital in Queens, New York, Dr. Elena Reardon!
     의장: 신사 숙녀 여러분, 뉴욕 퀸즈 엘름허스트 병원의 응급의학과 의사, 엘레나 레이든 박사를 환영해 주십시오!
@@ -59,7 +59,7 @@
 015. AUDIENCE: Ha!
     청중: 하!
 
-016. ELENA: Last summer, I said on TV that I'm not sure he'd be a good president.
+016. ELENA: Last summer, I said on TV that I wasn't sure he'd be a good president.
     엘레나: 작년 여름, 전 TV에서 이 사람이 좋은 대통령이 될지 확신 못 한다고 했어요.
 
 017. ELENA: I'm still not sure, because I'm a doctor, and doctors who are always sure are the ones you should be afraid of. But here's what I am sure of.
@@ -74,8 +74,8 @@
 020. AUDIENCE: Aww!
     청중: 아!
 
-021. ELENA: I'm sure that the night our son was born, he held a nurse's hand during her break and asked her name, and he still sends her a card every Christmas. Her name is Grace.
-    엘레나: 아들이 태어난 밤, 이 사람이 쉬는 시간의 간호사 손을 잡고 이름을 물었고, 지금도 크리스마스마다 카드를 보낸다는 것도 확신해요. 그분 이름은 그레이스예요.
+021. ELENA: I'm sure that the night our son was born, he thanked a nurse on her break and asked her name, and he still sends her a card every Christmas. Her name is Grace.
+    엘레나: 아들이 태어난 밤, 이 사람이 쉬는 시간의 간호사한테 고맙다고 하면서 이름을 물었고, 지금도 크리스마스마다 카드를 보낸다는 것도 확신해요. 그분 이름은 그레이스예요.
 
 022. ELENA: And I'm sure of one more thing: every night in this country, a nurse is taking care of eight patients when she should have four. She's tired, but she stays anyway.
     엘레나: 그리고 하나 더 확신해요. 이 나라에선 매일 밤 간호사 한 명이 환자 넷을 봐야 하는데 여덟을 보고 있어요. 지쳐 있지만 그래도 남아요.
@@ -92,7 +92,7 @@
 026. AUDIENCE: We'll check with you, Elena, every single number!
     청중: 같이 확인할게요, 엘레나, 숫자 하나하나!
 
-027. ELENA: I didn't want this life, and I'm not sure I want it now. But I've watched him for twenty-five years, and when the work gets heavy, he gets better, which is rare, because I see a lot of people under weight.
+027. ELENA: I didn't want this life, and I'm not sure I want it now. But I've watched him for twenty-five years, and when the work gets heavy, he gets better. That's rare, and I see a lot of people under weight.
     엘레나: 전 이런 삶을 원하지 않았고, 지금도 원하는지 확신 못 해요. 하지만 25년 동안 지켜봤는데, 일이 무거워질수록 이 사람은 나아져요. 그건 드문 일이에요. 전 무게에 짓눌린 사람을 많이 보거든요.
 
 028. ELENA: So I'm not here to tell you he's perfect. I'm here to tell you he's honest, he's tired, and he comes home. Thank you, and now everybody please sit down, for your blood pressure.
@@ -101,14 +101,14 @@
 029. AUDIENCE: Thank you, Dr. Reardon, we hear you loud and clear!
     청중: 고마워요, 레이든 박사님, 잘 들었어요!
 
-030. OWEN: That was seven minutes and forty seconds, and she said "tired" three times. I was wrong, because it was the best word in the speech.
-    오언: 7분 40초였고, "지친"을 세 번 말하셨어요. 제가 틀렸어요. 연설에서 제일 좋은 단어였어요.
+030. OWEN: That was seven minutes and forty seconds, and she said "tired" three times. I was wrong about that word. It was the best one in the speech.
+    오언: 7분 40초였고, "지친"을 세 번 말하셨어요. 그 단어는 제가 틀렸어요. 연설에서 제일 좋은 단어였어요.
 
-031. DAN: You were magnificent, and I mean it, because I couldn't stop watching you.
+031. DAN: You were magnificent. I mean it; I couldn't stop watching you.
     댄: 당신 정말 굉장했어. 진심이야. 눈을 뗄 수가 없었어.
 
-032. ELENA: Don't use adjectives, because Owen's listening. Did you hear the part about the number?
-    엘레나: 형용사 쓰지 마. 오언이 듣고 있어. 숫자 부분 들었어?
+032. ELENA: Don't use adjectives while Owen's listening. Did you hear the part about the number?
+    엘레나: 오언 듣고 있는데 형용사 쓰지 마. 숫자 부분 들었어?
 
 033. DAN: I heard it, and so did twenty thousand people here and twenty million at home.
     댄: 들었어. 여기 2만 명, 집에서 2천만 명도 들었고.
@@ -128,7 +128,7 @@
 038. ELENA: I already have a job, Marty, at Elmhurst on Saturday at seven a.m.
     엘레나: 이미 일 있어요, 마티. 토요일 아침 일곱 시 엘름허스트요.
 
-039. COLE: To everyone in my corner, thank you. Now I'm asking you to do something harder, which is to stand in his.
+039. COLE: To everyone in my corner, thank you. Now I'm asking you to do something harder: stand in his.
     콜: 제 구석에 서 주신 모든 분, 고맙습니다. 이제 더 어려운 걸 부탁드립니다. 그의 구석에 서 주십시오.
 
 040. AUDIENCE: Ray, Ray, thank you for everything, Ray!
@@ -161,13 +161,13 @@
 049. DAN: Sam, you're here in the box, with the cameras!
     댄: 샘, 카메라 있는 가족석에 왔네!
 
-050. SAM: I called first, on Monday, because I called Mom, and that counts. I wanted to see this, so don't make it a thing, Dad.
+050. SAM: I called first. I called Mom on Monday, and that counts. I wanted to see this, so don't make it a thing, Dad.
     샘: 내가 먼저 전화했어. 월요일에 엄마한테. 그것도 쳐. 이거 보고 싶었어. 그러니 별일로 만들지 마, 아빠.
 
 051. DAN: I won't make it a thing, I promise, not even a little.
     댄: 별일로 안 만들게. 약속해, 조금도.
 
-052. ELENA: He's making it a thing on the inside, so look at his face.
+052. ELENA: He's making it a thing on the inside. Look at his face.
     엘레나: 속으로는 별일로 만들고 있어. 얼굴 봐.
 
 053. CHAIR: The chair now recognizes the great state of Iowa for its votes!
@@ -191,19 +191,19 @@
 059. AUDIENCE: Ha, did you hear that, he paid for his own eggs!
     청중: 하, 들었어? 자기 달걀값을 직접 냈대!
 
-060. DAN: He said Cole first, because Cole got more in Iowa, so Gene's honest even on national television.
-    댄: 콜을 먼저 말했어. 아이오와에선 콜이 더 많이 받았거든. 진은 전국 방송에서도 정직해.
+060. DAN: He said Cole first since Cole got more in Iowa. Gene's honest even on national television.
+    댄: 콜을 먼저 말했어. 아이오와에선 콜이 더 많이 받았으니까. 진은 전국 방송에서도 정직해.
 
-061. AISHA: Facts first: it's the order of the results, so he's following the rules, the way Gene always does.
+061. AISHA: Facts first: it's the order of the results. He's following the rules, the way Gene always does.
     아이샤: 사실 먼저. 결과 순서예요. 진은 늘 그렇듯 규칙대로 하시는 거예요.
 
 062. CHAIR: The chair recognizes the great state of New Hampshire, which votes next!
     의장: 의장은 다음 순서인 위대한 뉴햄프셔주에 발언권을 드립니다!
 
-063. JUNE: Arthur's not on the floor, because he says his vote is none of our business.
+063. JUNE: Arthur's not on the floor. He says his vote is none of our business.
     준: 아서는 대회장에 없어요. 자기 표는 우리가 알 바 아니래요.
 
-064. DAN: Of course he said that, because Arthur would never let anyone see him vote.
+064. DAN: Of course he did. Arthur would never let anyone see him vote.
     댄: 당연히 그러셨겠지. 아서는 자기 투표하는 걸 절대 아무한테도 안 보여 줘.
 
 065. CHAIR: The chair now recognizes the great state of South Carolina for its votes!
@@ -233,7 +233,7 @@
 073. ZOE: You know the number? You never told anyone you were watching.
     조이: 너 그 숫자 알아? 보고 있다고 아무한테도 말 안 했잖아.
 
-074. SAM: I'm an engineer, so I know every number, but I just don't say them out loud.
+074. SAM: I'm an engineer. I know every number; I just don't say them out loud.
     샘: 난 공대생이라 숫자는 다 알아. 소리 내서 말을 안 할 뿐이지.
 
 075. CHAIR: The chair now recognizes the great state of New York for its votes!
@@ -263,19 +263,19 @@
 083. DAN: He's called me Danny since I was four years old, Ma.
     댄: 내가 네 살 때부터 대니라고 불렀잖아, 엄마.
 
-084. ROSE: Not on television. Your father would be standing, but I'm not standing because of my knees, so Kevin, stand for your father.
+084. ROSE: Not on television. Your father would be standing, but with my knees I can't, so Kevin, stand for your father.
     로즈: 텔레비전에선 아니었지. 네 아버지라면 서 있었을 거야. 난 무릎 때문에 못 서니까 케빈, 아버지 대신 서.
 
-085. KEVIN: I'm standing, Ma, and I've been standing since Iowa, so my legs hurt.
+085. KEVIN: I'm standing, Ma. I've been standing since Iowa, and my legs hurt.
     케빈: 서 있어, 엄마. 아이오와 때부터 서 있어서 다리 아파.
 
 086. ELI: Lorraine, my hands are shaking. In 2011 my hands didn't shake when the jury came back, but tonight they're shaking.
     일라이: 로레인, 손이 떨려요. 2011년에 배심원이 돌아왔을 때도 안 떨렸는데, 오늘 밤엔 떨려요.
 
-087. LORETTA: That's not Lorraine, baby, that's your mother, because Lorraine has the stopwatch.
-    로레타: 그건 로레인이 아니라 엄마야, 얘야. 스톱워치는 로레인이 들고 있어.
+087. LORETTA: I'm not Lorraine, baby. I'm your mother, and Lorraine's the one with the stopwatch.
+    로레타: 난 로레인이 아니라 엄마야, 얘야. 스톱워치는 로레인이 들고 있어.
 
-088. ELI: Sorry, Mom, I'm nervous, and I'm not supposed to be nervous, because I've done three hundred trials.
+088. ELI: Sorry, Mom. I'm nervous, and after three hundred trials, I'm not supposed to be.
     일라이: 미안해요, 엄마. 긴장했어요. 재판을 3백 번 했으니 긴장하면 안 되는데.
 
 089. LORETTA: You did fifteen years, so nine minutes is nothing. I brought the scrapbook in my bag, and if you get lost, look at the bag.
@@ -311,7 +311,7 @@
 099. ELI: Now I'm a public defender with nineteen minutes per client, and I listen, because that's the whole job.
     일라이: 이제 전 의뢰인당 19분인 국선변호인이고, 들어요. 그게 일의 전부니까요.
 
-100. ELI: People ask me why I trust Dan Reardon, and it's not because he got me out, because lawyers get people out. It's because he finishes listening before he starts talking, and you can't fake that for nine years.
+100. ELI: People ask me why I trust Dan Reardon. It's not that he got me out, since lawyers get people out. It's because he finishes listening before he starts talking, and you can't fake that for nine years.
     일라이: 사람들이 왜 댄 레이든을 믿냐고 물어요. 절 꺼내 줘서가 아니에요. 변호사는 원래 사람을 꺼내니까요. 말을 시작하기 전에 끝까지 듣기 때문이에요. 9년 동안 그걸 꾸밀 순 없어요.
 
 101. AUDIENCE: That's right, Eli, you tell them!
@@ -326,8 +326,8 @@
 104. AUDIENCE: God bless you, Loretta, God bless your scrapbook!
     청중: 복 받으세요, 로레타, 스크랩북에도 복을!
 
-105. ELI: I was nineteen and nobody believed me, but tonight I'm forty-four and the whole country is listening. That's not my story, it's what a country can be, if somebody reads the file.
-    일라이: 열아홉 살 땐 아무도 절 안 믿었지만, 오늘 밤 전 마흔넷이고 온 나라가 듣고 있어요. 그건 제 이야기가 아니라, 누군가 파일을 읽는다면 나라가 될 수 있는 모습이에요.
+105. ELI: I was nineteen and nobody believed me, but tonight I'm forty-four and the whole country is listening. That isn't just my story. It's what a country can be, if somebody reads the file.
+    일라이: 열아홉 살 땐 아무도 절 안 믿었지만, 오늘 밤 전 마흔넷이고 온 나라가 듣고 있어요. 그건 제 이야기만이 아니라, 누군가 파일을 읽는다면 나라가 될 수 있는 모습이에요.
 
 106. ELI: Read the file, and vote for the man who reads the file. Thank you.
     일라이: 파일을 읽으세요. 그리고 파일을 읽는 사람을 찍으세요. 고맙습니다.
@@ -338,7 +338,7 @@
 108. OWEN: That was eight minutes and fifty-one seconds, under nine, and he didn't need me at all.
     오언: 8분 51초, 9분 아래였어요. 저는 전혀 필요 없었네요.
 
-109. DAN: I need you, Owen, because I have four pages, and you said two.
+109. DAN: I need you, Owen. I have four pages, and you said two.
     댄: 난 필요해요, 오언. 네 쪽이에요. 두 쪽이라면서요.
 
 110. OWEN: You have four pages because two of them are the yellow pad, and I'm not touching the yellow pad tonight. Nobody touches the yellow pad tonight.
@@ -353,10 +353,10 @@
 113. OWEN: I told them it's the one with "plain" in it, because it's always the one with "plain" in it.
     오언: "plain"이 들어간 문장이라고 말해 줬어요. 늘 "plain"이 들어간 문장이니까요.
 
-114. ROSE: Danny, come here and bend down, because your tie is crooked. Your father's was always crooked, and I fixed it every morning for thirty-one years.
-    로즈: 대니, 이리 와서 숙여. 넥타이 비뚤어졌어. 네 아버지 것도 늘 비뚤어져서 31년 동안 매일 아침 내가 고쳤어.
+114. ROSE: Danny, come here and bend down. Your tie is crooked. Your father's was always crooked, and I fixed it every morning for forty-one years.
+    로즈: 대니, 이리 와서 숙여. 넥타이 비뚤어졌어. 네 아버지 것도 늘 비뚤어져서 41년 동안 매일 아침 내가 고쳤어.
 
-115. LUPE: Rose, let me do it, because I fixed my husband's tie for forty years with Arizona hands.
+115. LUPE: Rose, let me do it. I fixed my husband's tie for forty years with Arizona hands.
     루페: 로즈, 내가 할게요. 40년 동안 애리조나 손으로 남편 넥타이 고쳤어요.
 
 116. ROSE: Lupe, Queens hands are faster, so watch. There, it's done. Now eat a piece of pastitsio, and then we'll talk about lemons.
@@ -380,8 +380,8 @@
 122. DAN: In the Bronx, the heat was a concept, but tonight the heat is twenty thousand of you, and I'll take it.
     댄: 브롱크스에선 난방이 개념이었지만, 오늘 밤엔 여러분 2만 명이 난방이네요. 받겠습니다.
 
-123. DAN: Two years ago, I had a yellow pad and an idea, and then I had one percent.
-    댄: 2년 전 전 노란 패드와 생각 하나뿐이었고, 그다음엔 1%였어요.
+123. DAN: Eighteen months ago, I had a yellow pad and an idea, and then I had one percent.
+    댄: 1년 반 전 전 노란 패드와 생각 하나뿐이었고, 그다음엔 1%였어요.
 
 124. AUDIENCE: Second floor, Dan, you were stuck on the second floor!
     청중: 2층, 댄, 2층에 갇혀 있었잖아!
@@ -437,7 +437,7 @@
 141. AUDIENCE: Tell 'em, Dan, tell 'em all!
     청중: 말해 줘, 댄, 다 말해 줘!
 
-142. DAN: A million people gave me two ninety, which is the fare for one ride. You didn't buy this campaign, you rode it, and now I'm asking you to ride it all the way to November.
+142. DAN: A million people gave me two ninety, which is the fare for one ride. You didn't buy this campaign. You rode it, and now I'm asking you to ride it all the way to November.
     댄: 백만 명이 저한테 한 번 타는 요금인 2달러 90센트를 주셨어요. 여러분은 이 선거운동을 산 게 아니라 탄 거예요. 이제 11월까지 끝까지 타 달라고 부탁드립니다.
 
 143. AUDIENCE: We'll ride it all the way to November!
@@ -455,13 +455,13 @@
 147. WHITFIELD: Family, go now. Cadence, Conductor's family is moving, so watch the steps.
     휘트필드: 가족분들, 지금 가십시오. 케이던스, 컨덕터 가족 이동합니다. 계단 조심하십시오.
 
-148. SAM: Dad, I'm coming out on the stage, because I decided, and this is me calling first.
+148. SAM: Dad, I'm coming out on the stage. I decided, and this is me calling first.
     샘: 아빠, 나 무대에 나갈게. 내가 정했어. 이게 내가 먼저 전화하는 거야.
 
 149. DAN: Sam, you don't have to do this, and you know that, right? Nobody's making you.
     댄: 샘, 안 그래도 돼. 알지? 아무도 시키는 거 아니야.
 
-150. SAM: I know, and that's why I'm doing it. Say the line, Dad, because the balloon man is waiting. Let me say it plain: we're going to win.
+150. SAM: I know, and that's why I'm doing it. Say the line, Dad. The balloon man is waiting. Let me say it plain: we're going to win.
     샘: 알아. 그래서 하는 거야. 그 대사 해, 아빠. 풍선 담당 기다리잖아. 쉽게 말할게. 우리가 이길 거야.
 
 ---
