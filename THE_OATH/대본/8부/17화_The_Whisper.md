@@ -7,7 +7,7 @@
 > - 배경: 상원 지하철과 우리 쪽 휴게실(2034년 10월 3일 화 오후 2시) → S-230호 프레스콧(같은 날 오후 5시) → 레저 신문 일요 대담 스튜디오, 생방송(11월 5일 일 오전 9시) → 31번가 빵집 옛 선거 본부, 중간선거 개표의 밤(11월 7일 화 밤 11시). 가을.
 > - 등장인물: Dan, Hank Pruitt, Senator Nathan Byrne, Wendell Hooks, Majority Leader Hal Prescott, Rebecca Stone, Lena Ochoa(레저 일요 대담 프로듀서, 새 단역), Aisha, June, Ben, Marty, Frank, Elena, Carrie Ostrowski(전화), Zoe
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the whisper", "rule out", "a Shermanesque statement", "serve a full term", "exploratory", "a lame duck", "the midterms", "hold the majority", "a tiebreaking vote", "I don't know."
+> - 이번 화의 핵심 표현: "the whisper", "rule out", "a Shermanesque statement", "There are no jokes, only signals.", "keep the door open", "minority leader", "the midterms", "hold the majority", "a tiebreaking vote", "I don't know."
 > - 복선/연결: 16화 4%·"차까지 뛰어간다"·캐리 "내 선거 가져가지 마"·엘레나 "다른 대답" · 7부 16화 조이의 "I don't know" · 6부 14화 프레스콧 · 18화 로즈의 여든 · 9부 1화 탐색
 
 ---
@@ -29,7 +29,7 @@
 005. HANK: That's what the coffee machine has been saying since August, since Iowa.
     행크: 커피 머신이 8월부터 그 소리야. 아이오와 이후로.
 
-006. DAN: It was a parking lot, and people like parking lots, so it doesn't mean anything.
+006. DAN: It was a parking lot, and people like parking lots. It doesn't mean anything.
     댄: 그냥 주차장이었어요. 사람들은 주차장을 좋아하잖아요. 아무 의미 없어요.
 
 007. HANK: In Montana, if two thousand people stand in a parking lot, it means somebody's giving away free trucks, and nobody was giving away trucks.
@@ -38,7 +38,7 @@
 008. WENDELL: Senator, Senator Byrne is in the back, and he said, "The junior senator, alone."
     웬델: 의원님, 번 의원님이 뒤쪽에 계세요. "후임 상원의원, 혼자 오라"고 하셨어요.
 
-009. BYRNE: Dan, sit down and close the door. Wendell, thank you, and you can stay, because you hear everything anyway.
+009. BYRNE: Dan, sit down and close the door. Wendell, thank you, and you can stay, since you hear everything anyway.
     번: 댄, 앉아요. 문 닫고요. 웬델, 고마워요. 있어도 돼요. 어차피 다 듣잖아요.
 
 010. WENDELL: I've been here thirty-two years, sir, and I hear everything, but I repeat nothing.
@@ -47,7 +47,7 @@
 011. BYRNE: Dan, there's a whisper, and three senators, two governors, and my wife have mentioned it.
     번: 댄, 속삭임이 있어요. 상원의원 셋, 주지사 둘, 그리고 내 아내가 그 얘길 했어요.
 
-012. DAN: Nathan, I've been here twenty-one months, and I'm ninety-second, because I'm a junior senator.
+012. DAN: Nathan, I've been here twenty-one months. I'm ninety-second, a junior senator.
     댄: 네이선, 저 여기 온 지 21개월이에요. 92등이고요. 후임 상원의원이잖아요.
 
 013. BYRNE: I know, and that's why I asked to see you. Here's the thing: everyone in this building has looked in a mirror and seen a president, every single one, including me, in 2028.
@@ -57,7 +57,7 @@
     댄: 2028년에 무슨 일이 있었는데요? 그 얘긴 한 번도 안 하셨잖아요.
 
 015. BYRNE: I went to Iowa twice, and forty people came, and one of them was my sister.
-    번: 아이오와에 두 번 갔어요. 마흔 명이 왔는데, 그중 하나가 내 누나였죠.
+    번: 아이오와에 두 번 갔어요. 마흔 명이 왔는데, 그중 하나가 내 여동생이었죠.
 
 016. BYRNE: You're the first one I've seen where the mirror looked back, with two thousand people in a parking lot. I don't know if that's good news for you, but I'm telling you it's real.
     번: 거울이 되돌아본 사람은 당신이 처음이에요. 주차장의 2천 명이요. 그게 당신한테 좋은 소식인지는 모르겠어요. 진짜라는 걸 말해 주는 거예요.
@@ -68,8 +68,8 @@
 018. BYRNE: Because I'm the senior senator from New York, and if you do something, I'll be asked about it every day. I'd like to be asked about it before, not after.
     번: 내가 뉴욕 선임 상원의원이니까요. 당신이 뭘 하면 매일 나한테 물어볼 거예요. 나중 말고 미리 질문받고 싶어서요.
 
-019. DAN: There's nothing to ask about, Nathan, because I'm not doing anything.
-    댄: 물어볼 것도 없어요, 네이선. 전 아무것도 안 하고 있거든요.
+019. DAN: There's nothing to ask about, Nathan. I'm not doing anything.
+    댄: 물어볼 것도 없어요, 네이선. 전 아무것도 안 하고 있어요.
 
 020. BYRNE: Here's one thing: a whisper is the most dangerous thing in this building, because you can't answer it. You have to wait until someone says it out loud.
     번: 하나만 말할게요. 이 건물에서 제일 위험한 건 속삭임이에요. 대답할 수가 없거든요. 누가 소리 내서 말할 때까지 기다려야 해요.
@@ -83,13 +83,13 @@
 023. WENDELL: The other side's cloakroom attendant is my cousin Doris, and we have lunch on Thursdays. We repeat nothing to anyone but each other.
     웬델: 반대편 휴게실 담당이 제 사촌 도리스예요. 목요일마다 점심을 먹죠. 우린 아무것도 옮기지 않아요. 서로한테 말고는요.
 
-024. PRESCOTT: Sit in the comfortable chair, because you won't stay long. I have one thing to say, and then you go.
-    프레스콧: 편한 의자에 앉으시오. 오래 안 있을 거니까. 할 말 하나만 하고 가시오.
+024. PRESCOTT: Sit in the comfortable chair. You won't be staying long, since I have one thing to say, and then you go.
+    프레스콧: 편한 의자에 앉으시오. 오래 안 있을 거요. 할 말 하나만 하고 가시오.
 
 025. DAN: Leader.
     댄: 원내대표님.
 
-026. PRESCOTT: Don't do it, not before the midterms. We're defending fourteen seats, and if we lose two, we lose the majority, so one word about 2036, and every race is about you.
+026. PRESCOTT: Don't do it, not before the midterms. We're defending fourteen seats, and if we lose two, we lose the majority. One word about 2036, and every race becomes about you.
     프레스콧: 하지 마시오. 중간선거 전엔. 우린 열네 석을 지키는 중이오. 두 석 잃으면 다수당을 잃지. 2036년 얘기 한마디만 해도 모든 선거가 당신 얘기가 돼 버리오.
 
 027. DAN: I haven't said a word, Leader, not one, since August.
@@ -104,8 +104,8 @@
 030. PRESCOTT: In this building there are no jokes about the White House, only signals. Some are loud and some are quiet, and yours was medium.
     프레스콧: 이 건물에선 백악관에 관한 농담은 없소. 신호만 있지. 큰 신호도 있고 작은 신호도 있는데, 당신 건 중간이었소.
 
-031. DAN: Leader, I'm not running for anything, except to Thursday.
-    댄: 원내대표님, 전 아무것도 출마 안 해요. 목요일까지 달려가는 것만 빼고요.
+031. DAN: Leader, I'm not running for anything, except for the Thursday train.
+    댄: 원내대표님, 전 아무것도 출마 안 해요. 목요일 기차 타러 뛰는 것만 빼고요.
 
 032. PRESCOTT: Good, then say nothing until November eighth. After that you can say whatever you want, because I'll be busy counting what's left of my majority.
     프레스콧: 좋소. 그럼 11월 8일까지 아무 말 마시오. 그 뒤엔 하고 싶은 말 다 해도 되오. 난 남은 다수당 의석 세느라 바쁠 테니까.
@@ -113,17 +113,17 @@
 033. DAN: And what if a reporter asks me directly, on camera?
     댄: 기자가 카메라 앞에서 대놓고 물으면요?
 
-034. PRESCOTT: Then say what every senator says, "I'm focused on my job," which is four words. Nobody believes them, but everybody accepts them, and that's the deal.
+034. PRESCOTT: Then say what every senator says: "I'm focused on my job." Nobody believes it, but everybody accepts it, and that's the deal.
     프레스콧: 그럼 상원의원들이 다 하는 말을 하시오. "제 일에 집중하고 있습니다." 아무도 안 믿지만 다들 받아들이지. 그게 관례요.
 
-035. DAN: So nobody believes them, Leader, not even the senators who say them.
+035. DAN: So nobody believes it, Leader, not even the senators who say it.
     댄: 그러니까 아무도 안 믿는다는 거네요, 원내대표님. 그 말을 하는 상원의원들조차도요.
 
-036. PRESCOTT: That's why they work, because a lie everybody knows is a lie isn't a lie, it's manners, and Washington runs on manners.
+036. PRESCOTT: That's why it works. A lie everybody knows is a lie isn't a lie; it's manners. Washington runs on manners.
     프레스콧: 그래서 통하는 거요. 다들 거짓말인 걸 아는 거짓말은 거짓말이 아니오. 예의지. 워싱턴은 예의로 돌아가오.
 
-037. BEN: Sir, there's a phrase for when a politician says no and means it.
-    벤: 상원의원님, 정치인이 "안 한다"고 하면서 진짜 그 뜻일 때 쓰는 말이 있어요.
+037. BEN: Sir, there's a phrase for when a politician says no and means it: a Shermanesque statement.
+    벤: 상원의원님, 정치인이 "안 한다"고 하면서 진짜 그 뜻일 때 쓰는 말이 있어요. 셔먼식 선언이요.
 
 038. DAN: You mean Sherman, the Civil War general, don't you?
     댄: 남북전쟁 때 셔먼 장군 말이죠?
@@ -143,7 +143,7 @@
 043. AISHA: Facts first: we said yes in September, before the parking lot and before the whisper. If we cancel now, that's the headline.
     아이샤: 사실 먼저요. 9월에 출연하기로 했어요. 주차장 일도, 속삭임도 생기기 전에요. 지금 취소하면 그게 헤드라인이 돼요.
 
-044. MARTY: Boychik, it's two days before a midterm, on live television, with Rebecca Stone, so that's not an interview. That's a cross-examination with lights.
+044. MARTY: Boychik, it's two days before a midterm, on live television, with Rebecca Stone. That's not an interview. It's a cross-examination with lights.
     마티: 얘야, 중간선거 이틀 전에 생방송으로 레베카 스톤이랑이야. 그건 인터뷰가 아니야. 조명 달린 반대신문이지.
 
 045. DAN: Then I'll answer like a witness, short and true.
@@ -155,22 +155,22 @@
 047. DAN: Only the ones who lie end up going to jail, Marty.
     댄: 감옥 가는 건 거짓말한 증인뿐이에요, 마티.
 
-048. MARTY: And the ones who tell the truth at the wrong time do too, so ask your friend Eli.
+048. MARTY: So do the ones who tell the truth at the wrong time. Ask your friend Eli.
     마티: 엉뚱한 때 진실을 말한 증인도 가. 네 친구 일라이한테 물어봐.
 
-049. OCHOA: I'm Lena Ochoa, the producer, and you're in chair two. Look at Rebecca, not at us, because we're live in four minutes.
+049. OCHOA: I'm Lena Ochoa, the producer, and you're in chair two. Look at Rebecca, not at us. We're live in four minutes.
     오초아: 프로듀서 레나 오초아예요. 2번 의자예요. 저희 말고 레베카를 보세요. 4분 뒤 생방송이에요.
 
-050. REBECCA: Senator, thank you for not canceling, because everybody told me you'd cancel.
+050. REBECCA: Senator, thank you for not canceling. Everybody told me you would.
     레베카: 의원님, 취소 안 해 주셔서 감사해요. 다들 취소하실 거라고 했거든요.
 
 051. DAN: Marty told me to cancel twice, in capital letters.
     댄: 마티가 취소하라고 두 번이나 그랬어요. 대문자로요.
 
-052. REBECCA: Marty told me you'd cancel, and he bet me twenty dollars, so I'm going to enjoy collecting.
+052. REBECCA: Marty told me you'd cancel, and he bet me twenty dollars. I'm going to enjoy collecting.
     레베카: 마티가 저한텐 의원님이 취소할 거라고 했어요. 20달러 걸었죠. 받으러 가는 게 즐거울 거예요.
 
-053. OCHOA: Thirty seconds, so quiet, please. Don't touch the microphone, Senator, because it hears your heartbeat.
+053. OCHOA: Thirty seconds. Quiet, please. Don't touch the microphone, Senator; it hears your heartbeat.
     오초아: 30초 남았어요. 조용히요. 의원님, 마이크 만지지 마세요. 심장 소리까지 들려요.
 
 054. DAN: Then it's going to hear a lot, and I'm warning you now.
@@ -185,11 +185,11 @@
 057. REBECCA: Most important things in Washington don't, and we'll get to that. Let's start with Tuesday and the midterms: what happens if your side loses the Senate?
     레베카: 워싱턴에서 중요한 건 대부분 창문이 없죠. 그 얘기도 할 거예요. 화요일 중간선거부터 시작하죠. 의원님 쪽이 상원을 잃으면 어떻게 되나요?
 
-058. DAN: Then the other side picks the leader, the committees, and what comes to the floor, so bills like the home care bill wait longer. That's what a majority is, the calendar.
-    댄: 그럼 반대편이 원내대표, 위원회, 본회의 안건을 정합니다. 재가 요양 법안 같은 건 더 오래 기다리게 되죠. 다수당이란 그런 겁니다. 일정표요.
+058. DAN: Then the other side picks the leader, the committees, and what comes to the floor, so bills like the home care bill wait longer. That's what a majority is: the calendar.
+    댄: 그럼 반대편이 원내대표, 위원회, 본회의 안건을 정합니다. 재가 돌봄 법안 같은 건 더 오래 기다리게 되죠. 다수당이란 그런 겁니다. 일정표요.
 
-059. REBECCA: The home care bill passed the health committee in April, twelve to ten, and it's on the calendar, so will it get a vote this year?
-    레베카: 재가 요양 법안은 4월에 보건위원회를 12 대 10으로 통과해서 일정에 올라가 있어요. 올해 표결이 될까요?
+059. REBECCA: The home care bill passed the health committee in April, twelve to ten, and it's on the calendar. Will it get a vote this year?
+    레베카: 재가 돌봄 법안은 4월에 보건위원회를 12 대 10으로 통과해서 일정에 올라가 있어요. 올해 표결이 될까요?
 
 060. DAN: If we hold the Senate, I think so, in December. A governor in Glens Falls calls me every spring to ask, and I'd like to give him a real answer next March.
     댄: 상원을 지키면 그럴 거라고 봅니다. 12월에요. 글렌스폴스의 한 주지사가 봄마다 전화로 물어보세요. 내년 3월엔 그분께 진짜 대답을 드리고 싶습니다.
@@ -203,7 +203,7 @@
 063. REBECCA: Senator, in July your campaign returned a hundred sixty thousand dollars in illegal contributions. Have you learned anything more about where that money came from?
     레베카: 의원님, 7월에 의원님 캠프가 불법 후원금 16만 달러를 반환했죠. 그 돈이 어디서 왔는지 더 알아내신 게 있나요?
 
-064. DAN: I can't talk about that, because there's an investigation in Manhattan, and I gave them everything I had. I'll say one thing, which is that money doesn't start in the middle.
+064. DAN: I can't talk about that. There's an investigation in Manhattan, and I gave them everything I had. I'll say one thing: money doesn't start in the middle.
     댄: 그건 말씀드릴 수 없습니다. 맨해튼에서 수사 중이고, 제가 가진 건 다 넘겼습니다. 하나만 말하죠. 돈은 중간에서 시작하지 않습니다.
 
 065. REBECCA: What does that mean, Senator, for our viewers?
@@ -239,8 +239,8 @@
 075. REBECCA: That's what every senator says.
     레베카: 상원의원들은 다 그렇게 말하죠.
 
-076. DAN: I know, because a very smart man told me to say it. He said nobody believes it, and everybody accepts it.
-    댄: 압니다. 아주 똑똑한 분이 그렇게 말하라고 했거든요. 아무도 안 믿지만 다들 받아들인다고요.
+076. DAN: I know. A very smart man told me to say it, and he said nobody believes it, but everybody accepts it.
+    댄: 압니다. 아주 똑똑한 분이 그렇게 말하라고 했어요. 아무도 안 믿지만 다들 받아들인다고요.
 
 077. REBECCA: Do you believe it?
     레베카: 의원님은 믿으세요?
@@ -302,10 +302,10 @@
 096. OCHOA: And we're out for two minutes. Senator, in twenty years in television, I've never heard a senator say "I don't know" about the presidency, live.
     오초아: 자, 2분 광고 나갑니다. 의원님, 방송 20년 동안 상원의원이 생방송에서 대선에 대해 "모르겠다"고 하는 건 처음 들어요.
 
-097. REBECCA: Off the record, that was the worst answer for your party and the best answer I've ever gotten, so both things are true.
+097. REBECCA: Off the record, that was the worst answer for your party and the best answer I've ever gotten. Both things are true.
     레베카: 비공식으로요. 의원님 당한텐 최악의 대답이었고, 제가 받은 대답 중엔 최고였어요. 둘 다 사실이에요.
 
-098. DAN: Then Marty owes you twenty dollars, so collect it in person, because he hates that.
+098. DAN: Then Marty owes you twenty dollars. Collect it in person; he hates that.
     댄: 그럼 마티가 20달러 빚졌네요. 직접 받으러 가세요. 그 사람 그거 싫어해요.
 
 099. REBECCA: Marty owes me twenty dollars, and Prescott is going to want your head on a plate, with fries.
@@ -329,7 +329,7 @@
 105. DAN: It's not a campaign, Marty, it's just an honest answer.
     댄: 선거 운동 아니에요, 마티. 그냥 정직한 대답이에요.
 
-106. MARTY: In this country those are the same thing about once every forty years, so ask your father. Wait, you can't, so ask your mother.
+106. MARTY: In this country those are the same thing about once every forty years. Ask your father. Wait, you can't. Ask your mother.
     마티: 이 나라에선 그 둘이 40년에 한 번쯤 같은 게 돼. 네 아버지한테 물어봐. 아, 못 하지. 어머니한테 물어봐.
 
 107. AISHA: Facts first: it's eleven p.m. on Tuesday, election night, and we're in the old bakery on Thirty-first Street, which still smells like flour, and it always will.
@@ -342,7 +342,7 @@
     댄: 벤, 둘 다 지면 어떻게 돼요?
 
 110. BEN: It's forty-nine to fifty-one, and we lose the majority, so Prescott becomes the minority leader, and the home care bill goes back to "not now."
-    벤: 49 대 51이에요. 다수당을 잃어요. 프레스콧은 소수당 원내대표가 되고, 재가 요양 법안은 다시 "지금은 아님"이 돼요.
+    벤: 49 대 51이에요. 다수당을 잃어요. 프레스콧은 소수당 원내대표가 되고, 재가 돌봄 법안은 다시 "지금은 아님"이 돼요.
 
 111. DAN: And what if we win just one of the two?
     댄: 그럼 둘 중 하나만 이기면요?
@@ -353,7 +353,7 @@
 113. FRANK: One is a number, and barely is a feeling.
     프랭크: 하나도 숫자고, '겨우'는 감정이지.
 
-114. JUNE: Nevada was just called for our side, because Lucia Rivas's colleague held the seat by eleven thousand.
+114. JUNE: Nevada was just called for our side. Lucia Rivas's colleague held the seat by eleven thousand.
     준: 네바다 방금 나왔어요. 우리 쪽이에요. 루시아 리바스 의원 동료가 1만 1천 표 차로 의석을 지켰어요.
 
 115. BEN: So it's fifty-fifty, if Georgia goes the other way, and we keep the majority with the Vice President's vote.
@@ -371,11 +371,11 @@
 119. DAN: Carrie?
     댄: 캐리?
 
-120. JUNE: Carrie Ostrowski won by twenty-four hundred votes, Dan, she won! And your phone is ringing, because it's her.
+120. JUNE: Carrie Ostrowski won by twenty-four hundred votes, Dan, she won! And your phone is ringing. It's her.
     준: 캐리 오스트로프스키가 2,400표 차로 이겼어요, 댄. 이겼어요! 그리고 전화 울려요. 캐리예요.
 
-121. CARRIE: You stayed away, Senator, not once coming back, and by October reporters stopped asking me about you.
-    캐리: 안 오셨네요, 의원님. 한 번도요. 10월쯤 되니까 기자들이 의원님 얘길 안 묻더라고요.
+121. CARRIE: You stayed away, Senator, like you promised, and by October reporters stopped asking me about you.
+    캐리: 약속대로 안 오셨네요, 의원님. 10월쯤 되니까 기자들이 의원님 얘길 안 묻더라고요.
 
 122. DAN: It was your race, and you won it.
     댄: 당신 선거였어요. 당신이 이긴 거고요.
@@ -392,7 +392,7 @@
 126. CARRIE: In Iowa "I don't know" is a straight answer, because farmers say it about the weather every day. Senator, you promised to carry my boxes into the basement of the Cannon Building.
     캐리: 아이오와에선 "모르겠다"가 똑바른 대답이에요. 농부들은 매일 날씨에 대해 그렇게 말하거든요. 의원님, 캐넌 빌딩 지하까지 제 짐 상자 날라 주신다고 약속하셨죠.
 
-127. DAN: I'll be there in January with Hank, because he carries.
+127. DAN: I'll be there in January with Hank. Hank carries.
     댄: 1월에 행크랑 같이 갈게요. 행크는 잘 날라요.
 
 128. CARRIE: And after that, will you come back to Iowa, not for me, but for you?
@@ -407,10 +407,10 @@
 131. ZOE: Dad, you said it on TV: "My daughter said 'I don't know' in Rochester." I was in the library, and Hannah screamed, even though she's not even here. She called from Michigan to scream.
     조이: 아빠, TV에서 그 말 했잖아. "우리 딸이 로체스터에서 '모르겠다'고 했다." 나 도서관에 있었는데 해나가 소리 질렀어. 여기 있지도 않은데. 미시간에서 소리 지르려고 전화했어.
 
-132. DAN: I'm sorry, because I should have asked you first.
-    댄: 미안해. 너한테 먼저 물어봤어야 했는데.
+132. DAN: I'm sorry, Zoe. I should have asked you first, before I said it on TV.
+    댄: 미안해, 조이. TV에서 말하기 전에 너한테 먼저 물어봤어야 했는데.
 
-133. ZOE: You should have, but you didn't, and I'm letting it go, because it was true. It was also the best answer you've ever given, better than Ohio.
+133. ZOE: You should have, but you didn't, and I'm letting it go, since it was true. It was also the best answer you've ever given, better than Ohio.
     조이: 그랬어야지. 근데 안 했잖아. 그냥 넘어갈게. 사실이었으니까. 그리고 아빠가 한 대답 중에 최고였어. 오하이오 때보다 나았어.
 
 134. DAN: Better than Ohio, Zoe? That's a high bar.
@@ -431,7 +431,7 @@
 139. DAN: Was it the wrong answer?
     댄: 틀린 대답이었어?
 
-140. ELENA: It was the true answer, because you gave the country the same answer you gave me, not a better one. That's why I'm not angry.
+140. ELENA: It was the true answer. You gave the country the same answer you gave me, not a better one, and that's why I'm not angry.
     엘레나: 진짜 대답이었어. 나한테 한 대답을 나라에도 똑같이 한 거잖아. 더 그럴듯한 걸 주지 않고. 그래서 화 안 나.
 
 141. DAN: You were going to be angry?
@@ -449,14 +449,14 @@
 145. DAN: What did you say to him, Elena?
     댄: 엘레나, 그 사람한테 뭐라고 했어?
 
-146. ELENA: I said, "Probably both, so good night, Leader," and he laughed, which I didn't know he could do.
+146. ELENA: I said, "Probably both. Good night, Leader." And he laughed, which I didn't know he could do.
     엘레나: "아마 둘 다겠죠. 안녕히 주무세요, 원내대표님." 했더니 웃더라. 그 사람이 웃을 줄 아는 줄 몰랐어.
 
 147. DAN: Elena, I said on TV that my mother would hear it first, on December third.
     댄: 엘레나, 내가 TV에서 12월 3일에 엄마가 제일 먼저 들을 거라고 했잖아.
 
-148. ELENA: I heard, and your mother heard, because she called me at ten-oh-five. She said, "Tell Danny I'm not answering any questions until my birthday, not even his."
-    엘레나: 들었어. 어머님도 들으셨고. 열 시 5분에 나한테 전화하셨어. "대니한테 전해라. 내 생일까지 아무 질문에도 대답 안 한다고. 걔 질문도."
+148. ELENA: I heard, and so did your mother. She called me at ten-oh-five and said, "Tell Danny I'm not answering any questions until my birthday, not even his."
+    엘레나: 들었어. 어머님도 들으셨고. 열 시 5분에 나한테 전화하셔서 그러시더라. "대니한테 전해라. 내 생일까지 아무 질문에도 대답 안 한다고. 걔 질문도."
 
 149. DAN: She actually said that?
     댄: 엄마가 진짜 그렇게 말했어?
