@@ -7,7 +7,7 @@
 > - 배경: 애스토리아 31번가 로즈의 집, 열대성 폭풍 코린이 상륙한 밤(2029년 10월 6일 토 밤 11시) → 헌츠 포인트 배리 스트리트의 침수된 지하 셋방들과 FEMA 사전 피해 조사팀(10월 8일 월 오전 10시) → 모트 헤이븐 지역구 사무실, 반쪽짜리 재난 선포(10월 11일 목 오후 4시) → 헌츠 포인트 재난 복구 센터 개소(10월 18일 목 오전 9시). 가을.
 > - 등장인물: Dan, Rose, Kevin, Elena(전화), Terrence, Rosa Quiñones, Carla Benning(FEMA 연방 조정관, 단역), Ada Feliciano(피해자 유족, 단역), Rep. Bernadette Kiley(로커웨이 지역 의원, 단역), Eli Ward, Gladys Moore, Yvonne Hayes, Ben, June, Aisha, Rebecca Stone(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "storm surge", "flash flooding", "basement apartment", "preliminary damage assessment", "major disaster declaration", "Public Assistance / Individual Assistance", "register with FEMA", "occupancy", "proof of ownership", "denial letter", "appeal", "amend the declaration", "Disaster Recovery Center"
+> - 이번 화의 핵심 표현: "storm surge", "basement apartment", "address records", "preliminary damage assessment", "major disaster declaration", "Public Assistance / Individual Assistance", "register with FEMA", "proof of occupancy", "denial letter", "appeal", "amend the declaration", "Disaster Recovery Center"
 > - 복선/연결: 벤의 31쪽(11화) · 로커웨이 방갈로(4부 13화) · 로즈의 지하실과 존의 노조 점퍼 · 클래런스 오델의 "다음 사람" · 글래디스의 세입자 조직 방식 · 540지부 · 레베카 스톤의 워싱턴 이직과 Castellan 계약(→13화)
 
 ---
@@ -17,28 +17,28 @@
 001. ROSE: Danny, water's coming under the basement door, and it sounds like a bath filling.
     로즈: 대니, 지하실 문 밑으로 물이 들어와. 욕조에 물 받는 소리가 나.
 
-002. DAN: Ma, sit down and stay upstairs, because Kevin's down there.
+002. DAN: Ma, sit down and stay upstairs. Kevin's down there.
     댄: 엄마, 앉아. 위층에 있어. 케빈이 내려가 있어.
 
-003. KEVIN: Danny, it's up to my knees, and the washing machine is floating! I'm getting the boxes, so Ma, which boxes are important?
+003. KEVIN: Danny, it's up to my knees, and the washing machine is floating! I'm getting the boxes. Ma, which ones are important?
     케빈: 형! 무릎까지 찼어! 세탁기가 둥둥 떠다녀. 상자 꺼낼게. 엄마, 어떤 상자가 중요해?
 
 004. ROSE: All of them! No, the blue one, with your father's union jacket, and the pictures. The rest is junk, and the rest was always junk.
     로즈: 전부! 아니, 파란 거. 아버지 노조 재킷 든 거. 그리고 사진. 나머진 잡동사니야. 원래부터 잡동사니였어.
 
-005. DAN: I'm coming down, so Kevin, hand me the blue one.
+005. DAN: I'm coming down. Kevin, hand me the blue one.
     댄: 나 내려간다. 케빈, 파란 상자 줘.
 
-006. KEVIN: I got it, and it's wet on the bottom, but Dad's jacket is on top, so it's dry, Ma.
+006. KEVIN: I got it. It's wet on the bottom, but Dad's jacket was on top, and it's dry, Ma.
     케빈: 챙겼어. 바닥은 젖었는데 아빠 재킷은 위에 있었어. 안 젖었어, 엄마.
 
 007. ROSE: Of course it's dry. He wore it in the rain for thirty years. That jacket knows how to stay dry.
     로즈: 당연히 멀쩡하지. 그 사람이 30년을 빗속에서 입었어. 그 점퍼는 젖지 않는 법을 알아.
 
-008. DAN: Elena, it's me, and we're at Ma's, where the basement's flooding. How is it there?
+008. DAN: Elena, it's me. I'm at Ma's, and the basement's flooding. How is it there?
     댄: 엘레나, 나야. 엄마 집인데 지하실이 잠기고 있어. 거긴 어때?
 
-009. ELENA: We have forty people in the hallway, including two from a basement in Woodside. The water came up through the floor drain in ten minutes. Dan, it's the basements, it's always the basements.
+009. ELENA: We have forty people in the hallway, including two from a basement in Woodside. The water came up through the floor drain in ten minutes. Dan, it's the basements. It's always the basements.
     엘레나: 복도에 마흔 명이야. 우드사이드 지하에서 온 사람도 둘 있어. 10분 만에 배수구로 물이 올라왔대. 댄, 지하야. 늘 지하라고.
 
 010. DAN: What about the kids?
@@ -47,7 +47,7 @@
 011. ELENA: They're with my mother in Washington Heights, where Zoe's texting storm statistics and Sam's asleep. Go help people, and call me at six.
     엘레나: 워싱턴 하이츠 우리 엄마 집에 있어. 조이는 폭풍 통계 문자로 보내고 있고 샘은 자. 가서 사람들 도와. 여섯 시에 전화하고.
 
-012. KEVIN: Danny, my radio says they need units on Twenty-First Street near the Astoria Houses. A family's stuck in a basement, so I'm going.
+012. KEVIN: Danny, my radio says they need units on Twenty-First Street near the Astoria Houses. A family's stuck in a basement. I'm going.
     케빈: 형, 무전 왔어. 애스토리아 하우스 근처 21번가에 인력 필요하대. 한 가족이 지하에 갇혔대. 나 간다.
 
 013. ROSE: Kevin, you're going out in this? Look at the street!
@@ -59,31 +59,31 @@
 015. ROSE: I'm seventy-five years old, and I'm not stupid. I'll wait until the water goes down and then I'll go for the pictures.
     로즈: 나 일흔다섯이야. 바보 아니야. 물 빠질 때까지 기다렸다가 사진 가지러 갈 거야.
 
-016. DAN: Ma, the storm surge is still coming, because the river is over the seawall at Hallets Point. June just sent me the city alert.
-    댄: 엄마, 폭풍 해일이 아직 오고 있어. 핼리츠 포인트에서 강물이 방파제를 넘었대. 준이 방금 시 경보 보내 줬어.
+016. DAN: Ma, the storm surge is still coming. The river's already over the seawall at Hallets Point. June just sent me the city alert.
+    댄: 엄마, 폭풍 해일이 아직 오고 있어. 핼리츠 포인트에서 강물이 벌써 방파제를 넘었대. 준이 방금 시 경보 보내 줬어.
 
 017. ROSE: Storm surge, huh. Your father used to say the East River was a liar. It looks like a river, but it's really the ocean wearing a disguise.
     로즈: 폭풍 해일이라. 네 아버지가 이스트강은 거짓말쟁이라고 했지. 강처럼 보이지만 사실은 변장한 바다라고.
 
-018. DAN: Dad was right, because it's a tidal strait, which Ben told me last week.
+018. DAN: Dad was right. It's a tidal strait. Ben told me that last week.
     댄: 아버지 말이 맞았어. 조수 해협이거든. 지난주에 벤이 알려 줬어.
 
-019. ROSE: Your father didn't need Ben, because he had twenty-six years on the Q69. Sit down, and I'll make coffee.
+019. ROSE: Your father didn't need Ben. He had twenty-six years on the Q69. Sit down, and I'll make coffee.
     로즈: 네 아버지는 벤이 필요 없었어. Q69를 26년 몰았으니까. 앉아. 커피 끓일게.
 
 020. DAN: Ma, I'm going to need to go to the Bronx in the morning, to the Hunts Point basements. Terrence says some of them have three families.
-    댄: 엄마, 아침에 브롱크스 가 봐야 해. 헌츠 포인트 지하 집들. 테렌스 말이 한 지하에 세 가족이 사는 데도 있대.
+    댄: 엄마, 아침에 브롱크스 가 봐야 해. 헌츠 포인트 지하 집들. 테런스 말이 한 지하에 세 가족이 사는 데도 있대.
 
-021. ROSE: Go, but eat first, and then you go fight.
-    로즈: 가. 근데 먹고 가. 그다음에 싸우러 가.
+021. ROSE: Go, but eat first. Then you go fight for those people.
+    로즈: 가. 근데 먹고 가. 그다음에 그 사람들 위해 싸우러 가.
 
 022. KEVIN: We got them out, a mother and two kids, with the water at the little one's chin.
     케빈: 구했어. 엄마랑 애 둘. 막내 턱까지 물이 찼더라.
 
-023. ROSE: Kevin, come here and sit down, because you're shaking.
-    로즈: 케빈, 이리 와서 앉아. 너 떨고 있어.
+023. ROSE: Kevin, come here and sit down next to me. You're shaking.
+    로즈: 케빈, 이리 와서 내 옆에 앉아. 너 떨고 있어.
 
-024. KEVIN: I'm just cold, Ma, that's all, because the water was cold.
+024. KEVIN: I'm just cold, Ma, that's all. The water was cold.
     케빈: 그냥 추워서 그래, 엄마. 물이 차가웠어.
 
 025. ROSE: You shake because you're your father's son, and he shook after bad nights too.
@@ -98,8 +98,8 @@
 028. DAN: No record means that for the government, they don't exist.
     댄: 기록이 없으면 정부한텐 존재하지 않는 거네.
 
-029. KEVIN: They exist, Danny, because I carried one of them up the stairs.
-    케빈: 존재해, 형. 내가 그중 하나를 안고 계단을 올라왔어.
+029. KEVIN: They exist, Danny. I carried one of them up the stairs myself.
+    케빈: 존재해, 형. 내가 그중 하나를 직접 안고 계단을 올라왔어.
 
 030. TERRENCE: This is Barry Street, where every building has a basement unit, and the water went to the ceiling.
     테런스: 여기가 배리 스트리트예요. 건물마다 지하 셋방이 있는데, 물이 천장까지 찼어요.
@@ -122,7 +122,7 @@
 036. DAN: Ms. Feliciano, I'm so sorry. I don't have anything good to say, so I'm just sorry.
     댄: 펠리시아노 씨, 정말 죄송합니다. 좋은 말은 드릴 게 없네요. 그냥 죄송합니다.
 
-037. ADA: Don't say anything good, just do something. They're going to say he didn't live there, because I know it, and they're going to say there's no lease.
+037. ADA: Don't say anything good. Just do something. They're going to say he didn't live there. I know it. They're going to say there's no lease.
     에이다: 좋은 말은 하지 마세요. 뭘 좀 해 주세요. 아버지가 거기 안 살았다고 할 거예요. 전 알아요. 계약서가 없다고 할 거예요.
 
 038. BENNING: Congressman Reardon? I'm Carla Benning from FEMA, the federal coordinating officer for New York. My team is doing the preliminary damage assessment with the state today.
@@ -167,19 +167,19 @@
 051. BENNING: If you give me addresses, I'll send inspectors. I can't promise the result, but I can promise the knock.
     베닝: 주소를 주시면 조사관을 보낼게요. 결과는 약속 못 해요. 하지만 문 두드리는 건 약속할 수 있어요.
 
-052. DAN: Then I'll get addresses, so Terrence, how many people can we get by tomorrow?
-    댄: 그럼 주소를 구해 올게요. 테렌스, 내일까지 몇 명 모을 수 있어요?
+052. DAN: Then I'll get you addresses. Terrence, how many people can we get by tomorrow?
+    댄: 그럼 주소를 구해 올게요. 테런스, 내일까지 몇 명 모을 수 있어요?
 
 053. TERRENCE: Our staff is twelve, but Aunt Dee knows every church on Hunts Point Avenue. And you know a woman named Gladys.
     테런스: 우리 직원은 열둘이에요. 그런데 디 이모가 헌츠 포인트 애비뉴 교회를 다 알아요. 그리고 의원님은 글래디스라는 분을 아시잖아요.
 
-054. GLADYS: Congressman, I'm eighty-one, so I don't do basements, and my knees are worse than Yvonne's. But I know how to count people who don't want to be counted, because I did it for three winters.
+054. GLADYS: Congressman, I'm eighty-one, so I don't do basements, and my knees are worse than Yvonne's. But I know how to count people who don't want to be counted. I did it for three winters.
     글래디스: 의원님, 난 여든한 살이에요. 지하는 못 내려가요. 무릎이 이본보다 안 좋아요. 그래도 세어지기 싫어하는 사람들을 세는 법은 알아요. 세 번의 겨울 동안 해 봤거든요.
 
 055. DAN: How do you do it?
     댄: 어떻게 하세요?
 
-056. GLADYS: You don't knock with a clipboard, you knock with soup, and you bring somebody they already trust. Then they open the door, and then they talk.
+056. GLADYS: You don't knock with a clipboard. You knock with soup, and you bring somebody they already trust. Then they open the door, and then they talk.
     글래디스: 클립보드 들고 두드리면 안 돼요. 수프 들고 두드려요. 그리고 그 사람들이 이미 믿는 사람을 데려가요. 그러면 문을 열고, 그러면 말을 해요.
 
 057. YVONNE: Local 540 is sending forty members who know which doors to knock on, and which people are cousins.
@@ -197,7 +197,7 @@
 061. DAN: Then that's our job, not my job but ours, everybody here.
     댄: 그럼 그게 우리 일이네. 내 일이 아니라 우리 일. 여기 있는 모두의.
 
-062. GLADYS: I'll make the soup, and it'll be lentil, because nobody says no to lentil.
+062. GLADYS: I'll make the soup, and it'll be lentil. Nobody says no to lentil.
     글래디스: 수프는 내가 끓일게요. 렌틸콩으로. 렌틸콩은 아무도 거절 안 해요.
 
 063. BEN: Sir, the President signed the major disaster declaration an hour ago, and I have it.
@@ -227,7 +227,7 @@
 071. DAN: We rented one of those bungalows on Ninety-Seventh Street last summer, and my son built a sandcastle with a moat.
     댄: 작년 여름에 97번가 방갈로 하나를 빌렸었어요. 아들이 해자 있는 모래성을 쌓았죠.
 
-072. KILEY: Then you know. Listen, the declaration can be amended, because FEMA can add counties later if the numbers change. I did it in 2027 for a nor'easter. You need numbers, and you need a lot of noise.
+072. KILEY: Then you know. Listen, the declaration can be amended. FEMA can add counties later if the numbers change. I did it in 2027 for a nor'easter. You need numbers, and you need a lot of noise.
     카일리: 그럼 아시겠네요. 들어 봐요. 재난 선포는 수정할 수 있어요. 숫자가 바뀌면 나중에 카운티를 추가할 수 있거든요. 난 2027년 북동풍 폭풍 때 해 봤어요. 숫자가 필요하고, 소음이 많이 필요해요.
 
 073. DAN: How much noise do I need?
@@ -248,23 +248,23 @@
 078. DAN: How did you get the addresses if they aren't on the list?
     댄: 목록에 없는데 주소를 어떻게 구했어요?
 
-079. ROSA: The doors have numbers, Congressman, because somebody painted them, like "Eleven-forty B, Basement." The city doesn't know they exist, but the mailman does.
-    로사: 문에 번호가 있어요, 의원님. 누가 페인트로 써 놨거든요. "1140 B, 지하." 시는 그런 집이 있는 줄 모르지만, 집배원은 알아요.
+079. ROSA: The doors have numbers, Congressman. Somebody painted them on, like "Eleven-forty B, Basement." The city doesn't know they exist, but the mailman does.
+    로사: 문에 번호가 있어요, 의원님. 누가 페인트로 써 놨어요. "1140 B, 지하." 시는 그런 집이 있는 줄 모르지만, 집배원은 알아요.
 
 080. DAN: The mailman knew all along.
     댄: 집배원은 알고 있었네요.
 
 081. GLADYS: I sent Terrence to the post office on Hunts Point Avenue, where the carrier for that route is named Wanda. She's been delivering to "Eleven-forty B" for nine years, and she gave us her list.
-    글래디스: 테렌스를 헌츠 포인트 애비뉴 우체국에 보냈어요. 그 구역 집배원이 원다예요. 9년 동안 "1140 B"에 우편을 배달했대요. 자기 명단을 줬어요.
+    글래디스: 테런스를 헌츠 포인트 애비뉴 우체국에 보냈어요. 그 구역 집배원이 완다예요. 9년 동안 "1140 B"에 우편을 배달했대요. 자기 명단을 줬어요.
 
-082. JUNE: Okay, so here's the headline: "The Mailman Knew." That's the story, because the government couldn't find them, but the mail carrier found them every day.
+082. JUNE: Okay, so here's the headline: "The Mailman Knew." That's the story: the government couldn't find them, but the mail carrier found them every day.
     준: 자, 헤드라인은 이거예요. "집배원은 알았다." 그게 기사예요. 정부는 못 찾았는데 집배원은 매일 찾았잖아요.
 
 083. DAN: June, don't put Wanda's name out. Federal employees can get in trouble for things like that, so ask her first, in writing.
-    댄: 준, 원다 이름은 내지 마. 연방 공무원은 그런 일로 곤란해질 수 있어. 먼저 물어봐. 서면으로.
+    댄: 준, 완다 이름은 내지 마. 연방 공무원은 그런 일로 곤란해질 수 있어. 먼저 물어봐. 서면으로.
 
-084. JUNE: Two hats, in writing, I know, because I'm always learning.
-    준: 모자 두 개, 서면으로. 알아요. 늘 배우는 중이에요.
+084. JUNE: In writing, I know. I'm still learning how this place works.
+    준: 서면으로. 알아요. 여기 돌아가는 방식을 아직 배우는 중이에요.
 
 085. ELI: There's one more problem. People can register now in Queens but not in the Bronx. And when they can, FEMA asks for proof of occupancy, which means proof you live there.
     일라이: 문제가 하나 더 있어요. 퀸즈는 지금 등록할 수 있는데 브롱크스는 못 해요. 그리고 할 수 있게 돼도 재난관리청은 거주 증명을 요구해요. 거기 산다는 증거요.
@@ -275,8 +275,8 @@
 087. ELI: They have no lease and no utility bills in their name, because they pay cash rent. The landlords won't sign anything, since the units are illegal. So FEMA sends a denial letter that says, "Occupancy not verified."
     일라이: 계약서도 없고 본인 명의 공과금 고지서도 없어요. 월세를 현금으로 내니까요. 집이 불법이라 집주인들은 아무것도 서명 안 해 줘요. 그래서 재난관리청이 거절 통지서를 보내요. "거주 미확인."
 
-088. DAN: There has to be another way to prove it, because there's always another kind of proof.
-    댄: 증명할 다른 방법이 있을 거야. 증거는 늘 다른 종류가 있으니까.
+088. DAN: There has to be another way to prove it. There's always another kind of proof.
+    댄: 증명할 다른 방법이 있을 거야. 증거는 늘 다른 종류가 있어.
 
 089. ELI: There is. FEMA accepts other documents, like a school record with the address, a letter from a church, a doctor's bill, or a mail carrier's statement. But nobody tells people that.
     일라이: 있어요. 재난관리청은 다른 서류도 받아요. 주소 적힌 학교 기록, 교회 편지, 병원 청구서, 집배원 진술서. 그런데 아무도 사람들한테 그걸 안 알려 줘요.
@@ -287,14 +287,14 @@
 091. AISHA: Facts first: Ms. Benning will meet you tomorrow at eight a.m., so bring the numbers on paper.
     아이샤: 사실 먼저요. 베닝 씨가 내일 오전 여덟 시에 만나재요. 숫자는 종이로 가져오세요.
 
-092. DAN: On paper, like Ben says, because some things you should see on paper.
-    댄: 종이로. 벤 말처럼. 어떤 건 종이로 봐야 하니까.
+092. DAN: On paper, like Ben says. Some things you should see on paper.
+    댄: 종이로. 벤 말처럼. 어떤 건 종이로 봐야 해.
 
 093. BENNING: That's one thousand one hundred and forty, with addresses and photos. Congressman, our assessment showed four on Barry Street, and you're showing me twenty-eight.
     베닝: 1,140건, 주소랑 사진까지. 의원님, 저희 조사로는 배리 스트리트가 네 곳이었는데, 스물여덟 곳을 보여 주시네요.
 
-094. DAN: It's thirty-one, Ms. Benning, but three of them were empty, because the families had already left for relatives in Yonkers. We didn't count them, so we counted only the doors where someone answered.
-    댄: 서른한 곳이에요, 베닝 씨. 그중 셋은 비어 있었어요. 가족들이 벌써 용커스 친척 집으로 갔거든요. 그건 안 셌어요. 누가 대답한 문만 셌어요.
+094. DAN: It's thirty-one, Ms. Benning, but three of them were empty. The families had already gone to relatives in Yonkers. We only counted doors where somebody answered.
+    댄: 서른한 곳이에요, 베닝 씨. 그중 셋은 비어 있었어요. 가족들이 벌써 용커스 친척 집으로 갔거든요. 누가 대답한 문만 셌어요.
 
 095. BENNING: So you were stricter than my team.
     베닝: 저희 팀보다 엄격하셨네요.
@@ -311,13 +311,13 @@
 099. BENNING: I can't change the rules, Congressman. But I can tell my inspectors to ask for other documents at the door before they write "not verified," and I can put that in writing.
     베닝: 규칙은 못 바꿔요, 의원님. 그래도 조사관들한테 "미확인"이라고 쓰기 전에 현장에서 다른 서류를 요청하라고 지시할 수 있어요. 그리고 그걸 서면으로 남길 수 있고요.
 
-100. DAN: In writing, and before, not after, so thank you.
-    댄: 서면으로, 후가 아니라 전에. 감사합니다.
+100. DAN: In writing, and before, not after. Thank you, Ms. Benning, really.
+    댄: 서면으로, 후가 아니라 전에. 정말 감사합니다, 베닝 씨.
 
-101. BENNING: Thank the mail carrier, because in twenty-two years at FEMA, nobody ever brought me a mailman's list.
+101. BENNING: Thank the mail carrier. In twenty-two years at FEMA, nobody ever brought me a mailman's list.
     베닝: 집배원한테 감사하세요. 재난관리청에서 22년 일했는데, 집배원 명단을 가져온 사람은 처음이에요.
 
-102. DAN: Ma, it's me, so did you register with FEMA? Queens is approved, and your basement qualifies.
+102. DAN: Ma, it's me. Did you register with FEMA? Queens is approved, and your basement qualifies.
     댄: 엄마, 나야. 재난관리청에 등록했어? 퀸즈는 승인됐고, 엄마 지하도 해당돼.
 
 103. ROSE: I'm not registering, Danny.
@@ -356,11 +356,11 @@
 114. DAN: Tell him thank you for me.
     댄: 고맙다고 전해 줘.
 
-115. ROSE: Tell him yourself on Saturday. And tell him his coffee was good during the storm, because he wants to hear it, just once.
+115. ROSE: Tell him yourself on Saturday. And tell him his coffee was good during the storm. He wants to hear it, just once.
     로즈: 토요일에 직접 말해. 그리고 폭풍 때 커피 맛있었다고 해 줘. 그 말 듣고 싶어 해. 딱 한 번만.
 
-116. BEN: Sir, it's Thursday at nine a.m., and the amendment came through last night. Bronx County is approved for Individual Assistance.
-    벤: 의원님, 목요일 오전 아홉 시입니다. 어젯밤 수정안이 나왔어요. 브롱크스 카운티, 개인 지원 승인이에요.
+116. BEN: Sir, it's Thursday morning, and the amendment came through last night. Bronx County is approved for Individual Assistance.
+    벤: 의원님, 목요일 아침입니다. 어젯밤 수정 선포가 나왔어요. 브롱크스 카운티, 개인 지원 승인이에요.
 
 117. DAN: Did they take all eleven forty?
     댄: 1,140건 다 받아들였어요?
@@ -374,11 +374,11 @@
 120. DAN: Three hundred people, at eight fifty in the morning.
     댄: 3백 명이라니. 아침 여덟 시 오십 분에.
 
-121. ROSA: They came because they heard it from people they trust, like Wanda, Gladys, the churches, and Yvonne's members. They didn't hear it from us.
-    로사: 믿는 사람들한테서 들어서 온 거예요. 원다, 글래디스 할머니, 교회들, 이본네 조합원들. 우리한테서 들은 게 아니에요.
+121. ROSA: They heard it from people they trust: Wanda, Gladys, the churches, and Yvonne's members. They didn't hear it from us.
+    로사: 믿는 사람들한테서 들은 거예요. 완다, 글래디스 할머니, 교회들, 이본네 조합원들. 우리한테서 들은 게 아니에요.
 
-122. DAN: That's better, because that's the way it should be.
-    댄: 그게 더 낫네요. 원래 그래야 하는 거예요.
+122. DAN: That's better than hearing it from us. That's the way it should be.
+    댄: 우리한테 듣는 것보다 그게 낫죠. 원래 그래야 하는 거예요.
 
 123. GLADYS: Congressman, the soup line is on the left and the FEMA line is on the right. Eli's lawyers are in the middle, for the scary questions.
     글래디스: 의원님, 수프 줄은 왼쪽, 재난관리청 줄은 오른쪽이에요. 일라이 변호사들은 가운데 있어요. 무서운 질문 담당이죠.
@@ -389,8 +389,8 @@
 125. DAN: If they get a denial letter, can they appeal?
     댄: 거절 통지서를 받으면 이의 신청할 수 있어?
 
-126. ELI: They have sixty days, but most people don't, because they think the letter is the end. It's not, it's a first answer, and Ruth used to say a "no" from the government is just a rough draft.
-    일라이: 60일 있어요. 근데 대부분은 안 해요. 그 편지가 끝인 줄 알거든요. 아니에요. 첫 번째 대답일 뿐이에요. 루스가 늘 정부의 "아니요"는 초안일 뿐이라고 했죠.
+126. ELI: They have sixty days, but most people don't appeal. They think the letter is the end. It's not. It's a first answer, and Ruth used to say a "no" from the government is just a rough draft.
+    일라이: 60일 있어요. 근데 대부분은 이의 신청을 안 해요. 그 편지가 끝인 줄 알거든요. 아니에요. 첫 번째 대답일 뿐이에요. 루스가 늘 정부의 "아니요"는 초안일 뿐이라고 했죠.
 
 127. DAN: She said that to me in 2027, about housing court.
     댄: 2027년에 나한테도 그 말 했어. 주택 법원 얘기 하면서.
@@ -413,8 +413,8 @@
 133. ADA: She wrote "verified," just one word, and then she said she was sorry for my loss. Nobody from the government ever said that.
     에이다: "확인"이라고 썼어요. 딱 한 단어. 그러고는 삼가 조의를 표한다고 했어요. 정부 사람한테서 그런 말 처음 들었어요.
 
-134. DAN: He counted, Ms. Feliciano, because he was always here, and now it's in writing.
-    댄: 아버님은 셈에 들어갔어요, 펠리시아노 씨. 늘 여기 계셨으니까요. 이제 서면으로 남았어요.
+134. DAN: He counted, Ms. Feliciano. He was always here, and now it's in writing.
+    댄: 아버님은 셈에 들어갔어요, 펠리시아노 씨. 늘 여기 계셨고, 이제 서면으로 남았어요.
 
 135. ADA: It doesn't bring him back, and you know that.
     에이다: 그래도 아버지가 돌아오진 않아요. 아시잖아요.
@@ -422,7 +422,7 @@
 136. DAN: I know. A man I met in the spring told me to fix it so the next guy doesn't need a congressman. I'm going to try, for the next family in a basement.
     댄: 알아요. 봄에 만난 분이 다음 사람은 의원이 필요 없게 고치라고 했어요. 노력할게요. 지하에 사는 다음 가족을 위해서요.
 
-137. ADA: Then try, because my father was an usher, and he liked helping people find their seats.
+137. ADA: Then try. My father was an usher, and he liked helping people find their seats.
     에이다: 그럼 노력하세요. 우리 아버지는 안내 봉사자였어요. 사람들이 자리 찾는 걸 돕는 걸 좋아했죠.
 
 138. JUNE: Dan, it's a Washington number on your phone, and she says you know her: Rebecca Stone.
@@ -437,13 +437,13 @@
 141. REBECCA: I moved in August to The Capitol Ledger, where I cover Homeland Security and federal contracts now. It's a bigger city with worse coffee, but the same job.
     레베카: 8월에 옮겼어요. 캐피톨 레저요. 이제 국토안보랑 연방 계약을 취재해요. 도시는 더 크고, 커피는 더 맛없고, 일은 똑같아요.
 
-142. DAN: Everybody's coffee is worse than somebody else's, so what do you need?
+142. DAN: Everybody's coffee is worse than somebody else's. What do you need?
     댄: 누구 커피든 다른 누구 커피보단 맛없죠. 뭐가 필요해요?
 
-143. REBECCA: I need to see you in person next week, because it's about the forty thousand beds.
+143. REBECCA: I need to see you in person next week. It's about the forty thousand beds.
     레베카: 다음 주에 직접 뵈어야 해요. 침상 4만 개 문제예요.
 
-144. DAN: The beds passed, and I voted no, which everybody knows.
+144. DAN: The beds passed, and I voted no. Everybody knows that.
     댄: 침상은 통과됐어요. 난 반대했고. 다들 알잖아요.
 
 145. REBECCA: Everybody knows the beds passed, but nobody knows who got the contracts yet. ICE awarded the first round on Tuesday, while you were counting basements.
