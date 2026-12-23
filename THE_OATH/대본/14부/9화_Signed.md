@@ -20,13 +20,13 @@
 002. DAN: I'm not standing in front of it, Ben, I'm just standing near it.
     댄: 앞에 서 있는 거 아니에요, 벤. 근처에 서 있는 거지.
 
-003. AISHA: Sit down, sir, because facts come first. What exactly are we watching?
+003. AISHA: Sit down, sir. Facts come first. What exactly are we watching?
     아이샤: 앉으세요, 대통령님. 사실 먼저예요. 우리가 정확히 뭘 보는 거죠?
 
 004. BEN: It's a recorded vote, where every member puts a card in a machine and presses yes, no, or present. The names show up on the big board, green for yes and red for no.
     벤: 기록 표결이에요. 의원마다 기계에 카드를 넣고 찬성, 반대, 기권 중 하나를 눌러요. 이름이 큰 전광판에 뜨는데, 초록은 찬성, 빨강은 반대예요.
 
-005. JUNE: That's the yeas and nays, Ben, so explain it for the people at home.
+005. JUNE: That's the yeas and nays, Ben. Explain it for the people at home.
     준: 그게 찬반이죠, 벤. 집에 있는 분들을 위해 설명해 줘요.
 
 006. BEN: "Yeas" means yes and "nays" means no, which is very old English, and Congress loves very old English. We need two hundred and eighteen yeas.
@@ -35,7 +35,7 @@
 007. LEILA: And we need a hundred and twelve of theirs, or Carl won't count it as his.
     레일라: 그리고 저쪽에서 112표가 나와야 해요. 아니면 칼은 자기 법안으로 안 쳐요.
 
-008. DAN: Leila, you're here, and I thought you'd watch from your office.
+008. DAN: Leila, you're here. I thought you'd watch from your office.
     댄: 레일라, 왔네요. 사무실에서 볼 줄 알았는데.
 
 009. LEILA: I wanted to see your face when the numbers come in.
@@ -68,7 +68,7 @@
 018. BEN: Their side waits, because the nervous ones wait until the end to see if it passes without them.
     벤: 저쪽은 기다려요. 불안한 사람들은 끝까지 기다리면서 자기 없이도 통과되는지 봐요.
 
-019. DAN: Why would they wait for that, when the clock is running?
+019. DAN: Why would they wait for that? The clock is running.
     댄: 시간이 가는데 왜 그걸 기다려요?
 
 020. BEN: Because if it passes without them, they can vote no and go home safe. If it needs them, they have to decide who they are.
@@ -86,7 +86,7 @@
 024. BEN: It's a hundred and nine, now a hundred and ten. Sir, it passes either way now, but Carl wants a hundred and twelve, or it's ours and not his.
     벤: 109, 이제 110이요. 대통령님, 이제 어쨌든 통과는 돼요. 그런데 칼은 112를 원해요. 아니면 칼 것이 아니라 우리 것이 돼요.
 
-025. LEILA: The sheep, so where are the sheep?
+025. LEILA: What about the sheep? Where are the sheep?
     레일라: 양은요? 양들은 어디 있어요?
 
 026. JUNE: Idaho is green, and Wyoming is green, which makes a hundred and twelve, but Utah hasn't voted.
@@ -98,7 +98,7 @@
 028. BEN: There are ten seconds left, and Utah is walking to the machine very slowly, because he's making a point.
     벤: 10초 남았어요. 유타 의원이 기계 쪽으로 아주 천천히 걸어가고 있어요. 뭔가 보여 주려는 거죠.
 
-029. JUNE: Green, so that's one hundred and thirteen!
+029. JUNE: Green! That's one hundred and thirteen!
     준: 초록! 113이에요!
 
 030. BEN: That's the gavel, and it's final: two hundred and twenty-nine yeas and two hundred and two nays, with a hundred and thirteen from their side and a hundred and sixteen from ours.
@@ -113,8 +113,8 @@
 033. DAN: Your face did something just now, Leila.
     댄: 방금 얼굴이 변했어요, 레일라.
 
-034. LEILA: It's allowed to, sir, today.
-    레일라: 오늘은 그래도 돼요, 대통령님.
+034. LEILA: Today my face is allowed to do something, sir.
+    레일라: 오늘은 제 얼굴도 그래도 돼요, 대통령님.
 
 035. BEN: It's Thursday at two-thirty p.m., and the Senate passed it sixty-six to thirty-four, which is two more than June, because two of Rourke's friends crossed over.
     벤: 목요일 오후 2시 반이에요. 상원이 66 대 34로 통과시켰어요. 6월보다 두 표 많아요. 루크 친구 둘이 넘어왔거든요.
@@ -123,12 +123,12 @@
     준: 집에 있는 분들을 위해서요, 넘어왔다는 건 상대편이랑 같이 투표했다는 뜻이에요.
 
 037. HANK: Danny, I'm calling from the cloakroom, and Wendell's holding the phone. Wade bought those two friends lunch, and he paid for it himself, which he told everyone.
-    행크: 대니, 대기실에서 전화하는 거야. 웬델이 전화기 들고 있어. 웨이드가 그 친구 둘한테 점심을 샀는데, 자기 돈으로 냈대. 다들한테 그렇게 말하더라.
+    행크: 대니, 대기실에서 전화하는 거야. 웬델이 전화기 들고 있어. 웨이드가 그 친구 둘한테 점심을 샀는데, 자기 돈으로 냈대. 모두한테 그렇게 말하더라.
 
 038. DAN: Everyone in Washington is paying for their own lunch this year.
     댄: 올해 워싱턴에선 다들 자기 점심값을 자기가 내네.
 
-039. HANK: It's the Marty effect. Danny, the sheepherder fix is in, so my ranchers are going to cry, because Montana men cry at sheep. It's a tradition.
+039. HANK: It's the Marty effect. Danny, the sheepherder fix is in, and my ranchers are going to cry. Montana men cry about sheep. It's a tradition.
     행크: 마티 효과지. 대니, 양치기 수정안이 들어갔어. 우리 목장 주인들 울 거야. 몬태나 남자들은 양 때문에 울어. 전통이야.
 
 040. DAN: Everything in Montana is a tradition, Hank, as far as I can tell.
@@ -143,16 +143,16 @@
 043. MABRY: Mr. President, it was a hundred and thirteen, and I wanted you to hear it from me instead of from the board. Utah was showing off.
     마브리: 대통령님, 113이었어요. 전광판 말고 저한테서 직접 들으셨으면 했어요. 유타는 잘난 척한 거예요.
 
-044. DAN: Thank you, Carl, because you kept your rule and still got it done.
+044. DAN: Thank you, Carl. You kept your rule and still got it done.
     댄: 고마워요, 칼. 규칙도 지키고 일도 해내셨네요.
 
 045. MABRY: I kept my rule, and I passed your bill. My members will be angry for a week, then the farmers will call them, and then they'll be quiet.
     마브리: 규칙도 지키고 대통령님 법안도 통과시켰죠. 우리 의원들은 일주일쯤 화낼 거예요. 그러다 농부들이 전화하면 조용해질 거고요.
 
-046. DAN: The signing is on Tuesday, so will you come?
-    댄: 서명식이 화요일인데, 오실 거예요?
+046. DAN: The signing is on Tuesday morning, Carl. Will you come?
+    댄: 서명식이 화요일 아침인데, 오실 거예요, 칼?
 
-047. MABRY: No, sir, as I said at Blair House, so don't make me stand behind you. I'll be in the House, counting something else.
+047. MABRY: No, sir. Like I said at Blair House, don't make me stand behind you. I'll be in the House, counting something else.
     마브리: 아뇨, 대통령님. 블레어 하우스에서 말씀드렸잖아요. 뒤에 세우지 마세요. 전 하원에서 다른 걸 세고 있을게요.
 
 048. DAN: Then I'll say your name at the signing, which I'm allowed to do.
@@ -176,7 +176,7 @@
 054. DAN: And who's in the second row, behind them?
     댄: 그럼 그 뒤 둘째 줄은요?
 
-055. AISHA: Lupe Torres with her red pen, and Senator Rourke, while Senator Pruitt asked for the back. And Mrs. Ortiz, Carmen, asked for the second row, because she always sits in the second row.
+055. AISHA: Lupe Torres with her red pen, and Senator Rourke. Senator Pruitt asked for the back. And Mrs. Ortiz, Carmen, asked for the second row. She always sits in the second row.
     아이샤: 빨간 펜 든 루페 토레스 여사님이랑 루크 의원님이요. 프루잇 의원님은 뒷줄을 원했어요. 그리고 오르티스 부인, 카르멘이 둘째 줄을 원했어요. 늘 둘째 줄에 앉으시거든요.
 
 056. DAN: Carmen came all this way for the cap.
@@ -194,11 +194,11 @@
 060. DAN: It was a very good "good morning," Chuy, and the elevator agreed.
     댄: 아주 좋은 "굿모닝"이었어요, 추이. 엘리베이터도 동의했을 거예요.
 
-061. CHUY: Mrs. Torres gave me the day off, which she never does. She said, "Go, because the lettuce will wait one day."
+061. CHUY: Mrs. Torres gave me the day off, which she never does. She said, "Go. The lettuce can wait one day."
     추이: 토레스 여사님이 하루 쉬게 해 주셨어요. 절대 안 쉬게 하시는 분인데요. "가. 상추는 하루는 기다려 줄 거야"라고 하셨어요.
 
-062. LUPE: I didn't say that. I said, "Go, but come back tomorrow." Dan, sit down, because you're making the room nervous.
-    루페: 그런 말 안 했어. "가, 그런데 내일은 돌아와"라고 했지. 댄, 앉아. 네가 방 분위기를 불안하게 만들잖아.
+062. LUPE: I didn't say that. I said, "Go, but come back tomorrow." Dan, sit down. You're making the room nervous.
+    루페: 그런 말 안 했어. "가, 그런데 내일은 돌아와"라고 했지. 댄, 앉아요. 방 분위기가 불안해지잖아요.
 
 063. TEODORO: Mr. President, I'm Teo Montes, from the roof. You told me to get off the roof, so I got off the roof.
     테오도로: 대통령님, 테오 몬테스예요. 지붕 위의 그 사람이요. 지붕에서 내려오라고 하셔서 내려왔어요.
@@ -206,11 +206,11 @@
 064. DAN: Thank you for coming down, Mr. Montes. How long was the bus ride?
     댄: 내려와 줘서 고마워요, 몬테스 씨. 버스는 얼마나 걸렸어요?
 
-065. GRACIELA: It was four hours, and he slept while I didn't, because I read the bill. I read the part about thirty days and the bond hearing nine times.
-    그라시엘라: 네 시간이요. 남편은 잤고 저는 못 잤어요. 법안을 읽었거든요. 30일, 보석 심리 부분을 아홉 번 읽었어요.
+065. GRACIELA: It was four hours. He slept, and I didn't. I read the bill instead, and I read the part about thirty days and the bond hearing nine times.
+    그라시엘라: 네 시간이요. 남편은 잤고 저는 못 잤어요. 대신 법안을 읽었어요. 30일, 보석 심리 부분을 아홉 번 읽었어요.
 
-066. ORTEGA: Mr. President, I'm Agent Ortega, and I read page one. You kept your promise, because water in June and rescue beacons are on page one, line four.
-    오르테가: 대통령님, 오르테가 요원입니다. 첫 쪽 읽었어요. 약속 지키셨네요. 6월의 물이랑 구조 비컨이 첫 쪽 넷째 줄에 있어요.
+066. ORTEGA: Mr. President, I'm Agent Ortega, and I read page one. You kept your promise: water in June and rescue beacons are on page one, line four.
+    오르테가: 대통령님, 오르테가 요원입니다. 첫 쪽 읽었어요. 약속 지키셨네요. 6월의 물이랑 구조 신호탑이 첫 쪽 넷째 줄에 있어요.
 
 067. DAN: Senator Rourke wanted it on line one, but Lupe said line four was fine.
     댄: 루크 의원은 첫째 줄에 넣고 싶어 했는데, 루페 여사님이 넷째 줄이면 된다고 하셨어요.
@@ -227,20 +227,20 @@
 071. DAN: In four years it won't be anybody's building, because the contract ends in 2043 with no renewal.
     댄: 4년 뒤면 누구의 건물도 아닐 거예요. 계약이 2043년에 끝나고 갱신이 없으니까요.
 
-072. CARMEN: In 2043 Mateo would be forty-two, so I'm counting. I'm not angry, so sign it, because I have to go to work at four.
-    카르멘: 2043년이면 마테오가 마흔둘이에요. 세고 있어요. 화난 거 아니에요. 서명하세요. 4시에 출근해야 해요.
+072. CARMEN: In 2043 Mateo would be forty-two. I'm counting, but I'm not angry. Sign it, please. I have to be at work at four.
+    카르멘: 2043년이면 마테오가 마흔둘이에요. 세고 있지만 화난 건 아니에요. 서명하세요. 4시에 출근해야 해요.
 
-073. JUNE: Sir, take your position, because we have two minutes. The desk is ready with one pen, the 2026 pen, because you said no extra pens.
+073. JUNE: Sir, take your position. We have two minutes. The desk is ready with one pen, the 2026 pen, since you said no extra pens.
     준: 대통령님, 자리 잡으세요. 2분 남았어요. 책상 준비됐어요. 펜은 하나, 2026년 펜이요. 여분 펜은 없다고 하셨죠.
 
-074. DAN: My first year here, I signed a bill with twenty pens and gave them all away, which I didn't like, because it felt like cutting a cake into twenty pieces.
+074. DAN: My first year here, I signed a bill with twenty pens and gave them all away. I didn't like it. It felt like cutting a cake into twenty pieces.
     댄: 여기 첫해에 펜 스무 개로 법안에 서명하고 다 나눠 줬는데, 싫었어요. 케이크를 스무 조각으로 자르는 기분이었거든요.
 
 075. AISHA: Sir, where's Leila?
     아이샤: 대통령님, 레일라는요?
 
-076. JUNE: She's in the back row, in the last seat next to Senator Pruitt, and she's standing because she won't sit.
-    준: 맨 뒷줄 마지막 자리, 프루잇 의원님 옆이에요. 서 있어요. 안 앉겠대요.
+076. JUNE: She's in the back row, in the last seat next to Senator Pruitt. She won't sit down; she's standing.
+    준: 맨 뒷줄 마지막 자리, 프루잇 의원님 옆이에요. 안 앉겠대요. 서 있어요.
 
 077. DAN: She said she'd stand where she can see who's in front.
     댄: 앞에 누가 있는지 보이는 데 서 있겠다고 했죠.
@@ -263,11 +263,11 @@
 083. DAN: It is your line, Judge, and I borrowed it. This law puts a scanner on every truck at every port, and water in the desert in June, on page one, line four.
     댄: 판사님 대사 맞습니다. 빌렸어요. 이 법은 모든 입국항의 모든 트럭에 스캐너를, 그리고 6월 사막에 물을 둡니다. 첫 쪽 넷째 줄입니다.
 
-084. DAN: It gives people who've lived here for years a way to stop hiding. They register, pay a fine and their taxes, and wait at the back of the line, so they earn it.
+084. DAN: It gives people who've lived here for years a way to stop hiding. They register, pay a fine and their taxes, and wait at the back of the line. That's how they earn it.
     댄: 이 법은 여기서 몇 년씩 살아온 사람들에게 숨지 않아도 되는 길을 줍니다. 등록하고, 벌금과 세금을 내고, 줄 맨 뒤에서 기다립니다. 그렇게 획득하는 겁니다.
 
 085. LUPE: The back of the line was Isabel's idea.
-    루페: 줄 맨 뒤는 이사벨 아이디어였어.
+    루페: 줄 맨 뒤는 이사벨 아이디어였어요.
 
 086. DAN: It was, Mrs. Torres. And it caps the number of locked beds at forty thousand, not one more, with no new contracts for companies that run them for profit.
     댄: 맞습니다, 토레스 여사님. 그리고 잠긴 침상은 4만 개로 제한합니다. 하나도 더는 안 됩니다. 영리로 운영하는 회사와는 새 계약도 없습니다.
@@ -281,16 +281,16 @@
 089. HANK: Hear, hear. Turn the sound off, Carl.
     행크: 옳소. 소리 꺼, 칼.
 
-090. DAN: People will ask if this law is for my campaign, and it does help me, which I won't pretend it doesn't. But it helps a girl in nursing school more, and she'll be here long after I'm gone.
-    댄: 이 법이 제 선거용이냐고 묻는 분들이 있을 겁니다. 제게 도움이 됩니다. 아닌 척하지 않겠습니다. 하지만 간호학교에 다니는 소녀에게 더 도움이 됩니다. 그 소녀는 제가 떠난 뒤에도 오래 여기 있을 겁니다.
+090. DAN: People will ask if this law is for my campaign. It does help me, and I won't pretend it doesn't. But it helps a girl in nursing school more, and she'll be here long after I'm gone.
+    댄: 이 법이 제 선거용이냐고 묻는 분들이 있을 겁니다. 제게 도움이 됩니다. 아닌 척하지 않겠습니다. 하지만 간호학교에 다니는 학생에게 더 도움이 됩니다. 그 학생은 제가 떠난 뒤에도 오래 여기 있을 겁니다.
 
 091. MARISELA: That's me. Sorry, but he means me.
     마리셀라: 저예요. 죄송해요, 저를 말씀하시는 거예요.
 
 092. DAN: I do mean you, Marisela. Let me say it plain: this is the law now.
-    댄: 당신 맞아요, 마리셀라. 쉽게 말하겠습니다. 이제 이것이 법입니다.
+    댄: 네, 마리셀라 얘기예요. 쉽게 말하겠습니다. 이제 이것이 법입니다.
 
-093. JUNE: It's signed at eleven-nineteen a.m. with the 2026 pen, which makes thirty-three initials now.
+093. JUNE: It's signed at eleven-nineteen a.m. with the 2026 pen. That makes thirty-three sets of initials.
     준: 오전 11시 19분, 서명됐어요. 2026년 펜으로요. 이제 이니셜 서른세 번째예요.
 
 094. CHUY: Is that it? Is it done, with just a pen?
@@ -309,51 +309,51 @@
     추이: 제 이름은 헤수스 발데스입니다. 오늘 저한테 이름이 생겼어요. 고맙습니다.
 
 099. LUPE: That gets an A. Chuy, that's two A's in one year, so don't get used to it.
-    루페: A야. 그건 A다. 추이, 1년에 A 두 번이야. 익숙해지지 마.
+    루페: A야. 추이, 1년에 A 두 번이야. 익숙해지지 마.
 
 100. ROURKE: And what about me, Mrs. Torres? The bill passed, and you said the plus was coming.
     루크: 저는요, 토레스 여사님? 법안 통과됐어요. 플러스가 붙을 거라고 하셨잖아요.
 
-101. LUPE: You get a real B, because you sat in the second row and didn't talk, which is worth a plus by itself.
-    루페: 진짜 B야. 둘째 줄에 앉아서 말을 안 했잖아. 그것만으로도 플러스감이야.
+101. LUPE: You get a real B, because you sat in the second row and didn't talk. That's worth a plus by itself.
+    루페: 진짜 B예요. 둘째 줄에 앉아서 말을 안 했잖아요. 그것만으로도 플러스감이에요.
 
-102. ROURKE: A B from Lupe Torres, so don't tell anyone in Texas.
+102. ROURKE: A B from Lupe Torres. Don't tell anyone in Texas.
     루크: 루페 토레스한테서 B라니. 텍사스엔 말하지 마세요.
 
 103. TORRES: Wade, she's already sent it to the church group, so everybody in Texas knows by now.
     토레스: 웨이드, 엄마가 벌써 교회 모임에 보냈어요. 지금쯤 텍사스 사람들 다 알아요.
 
-104. SEPULVEDA: Mr. President, I have forty-one hearings tomorrow in Tucson, so when do the new judges start?
+104. SEPULVEDA: Mr. President, I have forty-one hearings tomorrow in Tucson. When do the new judges start?
     세풀베다: 대통령님, 내일 투손에서 심리가 41건이에요. 새 판사들은 언제 시작해요?
 
 105. BEN: The first two hundred start in the spring, Judge, because hiring takes time, and then two hundred more come every six months.
     벤: 첫 200명은 봄에 시작해요, 판사님. 채용에 시간이 걸려서요. 그다음엔 6개월마다 200명씩이요.
 
-106. SEPULVEDA: Spring, then, so come back in three years, like I said.
-    세풀베다: 그럼 봄이네요. 제가 말한 대로 3년 뒤에 다시 오세요.
+106. SEPULVEDA: Spring, then. And come back in three years, like I said.
+    세풀베다: 그럼 봄이네요. 그리고 제가 말한 대로 3년 뒤에 다시 오세요.
 
 107. AISHA: Sir, Leila is leaving through the back door.
     아이샤: 대통령님, 레일라가 뒷문으로 나가고 있어요.
 
-108. DAN: Let her go, because she'll come to the Oval afterward.
+108. DAN: Let her go. She'll come to the Oval afterward.
     댄: 그냥 둬요. 나중에 오벌로 올 거예요.
 
-109. LEILA: It's one p.m., and you were right, because I came. I always come afterward.
+109. LEILA: It's one p.m., and you were right. I came. I always come afterward.
     레일라: 오후 1시예요. 맞으셨어요. 왔어요. 전 늘 나중에 와요.
 
 110. DAN: You stood in the back the whole time, and Hank said you didn't move.
     댄: 내내 뒤에 서 있었죠. 행크 말로는 꼼짝도 안 했다던데.
 
-111. LEILA: I wanted to see who was in front. The front row was Chuy, Teo, and a judge with files, without one politician, and Aisha did that.
+111. LEILA: I wanted to see who was in front. The front row was Chuy, Teo, and a judge with files, and not one politician. Aisha did that.
     레일라: 앞에 누가 있는지 보고 싶었어요. 맨 앞줄은 추이, 테오, 서류 든 판사였어요. 정치인은 하나도 없었죠. 아이샤가 그렇게 한 거예요.
 
-112. DAN: She did. Please sit down, Leila, because I want to give you something back.
+112. DAN: She did. Please sit down, Leila. I want to give you something back.
     댄: 맞아요. 앉아요, 레일라. 돌려줄 게 있어요.
 
 113. LEILA: It's the letter.
     레일라: 그 편지네요.
 
-114. DAN: It's the letter, which has been in this drawer since February. I opened the drawer every morning and saw the date every morning.
+114. DAN: It's the letter. It's been in this drawer since February. I opened the drawer every morning and saw the date every morning.
     댄: 그 편지예요. 2월부터 이 서랍에 있었어요. 매일 아침 서랍을 열었고, 매일 아침 날짜를 봤어요.
 
 115. LEILA: Every morning? You didn't have to look at it every morning.
@@ -365,7 +365,7 @@
 117. LEILA: You put my letter in the pen drawer on purpose.
     레일라: 제 편지를 일부러 펜 서랍에 넣으셨군요.
 
-118. DAN: It was Aisha's idea, because she said, "Put it where he can't avoid it." Here, it's yours.
+118. DAN: It was Aisha's idea. She said, "Put it where he can't avoid it." Here, it's yours.
     댄: 아이샤 아이디어예요. "피할 수 없는 데 넣어 두세요"라고 했어요. 자, 레일라 거예요.
 
 119. LEILA: Can I read it? I wrote it at four a.m., and I don't remember what I said.
@@ -380,13 +380,13 @@
 122. DAN: It's good, and I'd keep it.
     댄: 좋은데요. 나라면 간직하겠어요.
 
-123. LEILA: No, I'm going to do this, so watch.
+123. LEILA: No. Watch what I'm going to do.
     레일라: 아뇨, 이렇게 할 거예요. 보세요.
 
 124. DAN: You're tearing it up.
     댄: 찢는 거예요?
 
-125. LEILA: I'm tearing it in half, and then in half again. You keep one half, and I keep the other, so next time I write one, you'll know I mean it, because I kept this half.
+125. LEILA: I'm tearing it in half, and then in half again. You keep one half, and I keep the other. Next time I write one, you'll know I mean it, because I kept this half.
     레일라: 반으로 찢고, 또 반으로요. 한쪽은 대통령님이, 다른 쪽은 제가 가져요. 다음에 또 쓰면 제가 진심인 걸 아시게요. 이 반쪽을 간직했으니까요.
 
 126. DAN: You're planning a next time.
@@ -410,7 +410,7 @@
 132. DAN: That's eleven, and you counted Mateo.
     댄: 열하나네요. 마테오도 세었군요.
 
-133. LEILA: Carmen counts him, so I count him. There's a twelfth, but I'm not going to say it, because you know who it is.
+133. LEILA: Carmen counts him, so I count him. There's a twelfth, but I'm not going to say it. You know who it is.
     레일라: 카르멘이 세니까 저도 세요. 열두 번째도 있어요. 말은 안 할게요. 누군지 아시잖아요.
 
 134. DAN: It's me, in November.
@@ -431,14 +431,14 @@
 139. DAN: It's my father's local. Ma wants to make food for eight hundred people, and Gus wants to make the coffee. When I told him it's a federal event, he said, "So? It's my coffee."
     댄: 아버지 지부예요. 엄마는 800명분 음식을 하고 싶어 하고, 거스는 커피를 하고 싶어 해요. 연방 행사라고 했더니 "그래서? 내 커피야"라더군요.
 
-140. AISHA: Sir, there's one thing I need to talk to you about before October eighth. Not today, because it's a good day, but next week.
+140. AISHA: Sir, there's one thing I need to talk to you about before October eighth. Not today, since it's a good day. Next week.
     아이샤: 대통령님, 10월 8일 전에 드릴 말씀이 하나 있어요. 오늘은 말고요. 좋은 날이니까. 다음 주에요.
 
 141. DAN: Is it about your mother?
     댄: 어머님 일이에요?
 
-142. AISHA: I don't know yet, because she hasn't told me. Her neighbor Mrs. Pettigrew called to say my mother is taking the stairs one at a time with both hands.
-    아이샤: 아직 몰라요. 말씀을 안 하셨어요. 이웃 페티그루 부인이 전화했어요. 어머니가 두 손으로 난간을 잡고 계단을 한 칸씩 오르신대요.
+142. AISHA: I don't know yet. She hasn't told me anything. Her neighbor Mrs. Pettigrew called to say my mother is taking the stairs one at a time with both hands.
+    아이샤: 아직 몰라요. 아무 말씀도 안 하셨어요. 이웃 페티그루 부인이 전화했어요. 어머니가 두 손으로 난간을 잡고 계단을 한 칸씩 오르신대요.
 
 143. LEILA: Aisha, go today, and don't wait for next week.
     레일라: 아이샤, 오늘 가요. 다음 주까지 기다리지 말고요.
@@ -447,22 +447,22 @@
     아이샤: 좋은 날이잖아요, 레일라. 좋은 날을 망치고 싶지 않아요.
 
 145. DAN: Aisha, it's condition one, Harlem, so go tonight. That's not a request. It's in your handwriting on your mother's table.
-    댄: 아이샤, 조건 1번, 할렘이에요. 오늘 밤 가요. 부탁이 아니에요. 어머님 식탁 위에 당신 손글씨로 쓴 거잖아요.
+    댄: 아이샤, 조건 1번, 할렘이에요. 오늘 밤 가요. 부탁이 아니에요. 어머님 식탁 위에 아이샤 손글씨로 쓴 거잖아요.
 
 146. AISHA: You're using my own contract against me.
     아이샤: 제 계약서로 저를 몰아붙이시네요.
 
-147. DAN: I learned from the best, so go, because Ben has the building.
+147. DAN: I learned from the best. Go. Ben has the building.
     댄: 최고한테서 배웠죠. 가요. 건물은 벤이 맡을 거예요.
 
-148. AISHA: Ben has the building, okay. I'm going, because facts come first and feelings after.
+148. AISHA: Ben has the building, okay. I'm going. Facts first, feelings after.
     아이샤: 벤이 건물을 맡는다. 알겠어요. 갈게요. 사실 먼저, 감정은 나중에.
 
 149. LEILA: She's scared, sir, and I've never seen Aisha scared before.
     레일라: 무서워해요, 대통령님. 아이샤가 무서워하는 건 처음 봐요.
 
-150. DAN: Let me say it plain. This morning a man who cuts lettuce got his name back, and a woman tore a letter in half, so it's a good day. But Aisha is on a train to Harlem, afraid of a staircase.
-    댄: 쉽게 말할게요. 오늘 아침, 상추 따는 사람이 자기 이름을 되찾았고, 한 여자는 편지를 반으로 찢었어요. 좋은 날이에요. 그런데 아이샤는 계단 하나가 두려워 할렘행 기차에 타고 있어요.
+150. DAN: Let me say it plain. This morning a man who cuts lettuce got his name back, and a woman tore a letter in half. It was a good day. But Aisha is on a train to Harlem, afraid of a staircase.
+    댄: 쉽게 말할게요. 오늘 아침, 상추 따는 사람이 자기 이름을 되찾았고, 한 여자는 편지를 반으로 찢었어요. 좋은 날이었죠. 그런데 아이샤는 계단 하나가 두려워 할렘행 기차에 타고 있어요.
 
 ---
 
