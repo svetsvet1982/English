@@ -35,8 +35,8 @@
 007. KEVIN: Elena, what do I do with the porch light?
     케빈: 엘레나, 현관 불은 어떻게 해?
 
-008. ELENA: Leave it on, Kevin. Leave the porch light on. Always.
-    엘레나: 켜 둬요, 케빈. 현관 불 켜 둬요. 늘.
+008. ELENA: Leave it on, Kevin. Leave the porch light on, always.
+    엘레나: 켜 둬, 케빈. 현관 불 켜 둬. 늘.
 
 009. DAN: "Go to work, John." She sent him off to work.
     댄: "일하러 가, 존." 엄마가 아빠를 일터로 보냈구나.
