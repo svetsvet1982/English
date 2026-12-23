@@ -7,7 +7,7 @@
 > - 배경: 의사당 방문자 센터 지하, 외교위원회 SCIF 앞 사물함(2033년 1월 27일 목 오전 9시 40분) → SCIF 내부 비공개 브리핑(오전 10시~11시 50분) → 더크슨 지하 SD-B40 임시 사무실(오후 1시) → 포리스트 힐스 부엌(같은 날 밤 11시 20분). 겨울.
 > - 등장인물: Dan, Aisha, June, Ben, Frank, Elena, Sam, Chairman Lionel Ashby(외교위원장, 우리 쪽, 로드아일랜드, 새 단역), Senator Corinne Haldane(외교위 간사, 반대편, 캔자스, 새 단역), Deputy Assistant Secretary Meredith Sato(국무부 유럽국 부차관보, 새 단역), "Mr. Gray"(정보기관 분석관 — 가명, 새 단역)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "classified", "SCIF", "need to know", "read in", "sources and methods", "on background", "detained", "a watch list", "tamper-evident", "I can't tell you."
+> - 이번 화의 핵심 표현: "classified", "SCIF", "ranking member", "a watch list", "sources and methods", "travel advisory", "CODEL", "junket", "blue slip", "I can't tell you anything."
 > - 복선/연결: 1화 프레스콧 "패드는 두고" · 바이블 발도리아(흑해·케사 해협·드라벤·사란) 첫 등장 → 6화 기자 억류·12화 제네바 · 4화 CODEL 서울 · 3화 휠런 판사 지명
 
 ---
@@ -38,14 +38,14 @@
 008. DAN: And what about you, Ben? Are you coming in?
     댄: 벤은요? 같이 들어가요?
 
-009. BEN: No, sir, because I'm not cleared for this one, and it's only senators and two committee staff. I'll be out here guarding your pad.
+009. BEN: No, sir. I'm not cleared for this one, since it's only senators and two committee staff. I'll be out here guarding your pad.
     벤: 아뇨, 상원의원님. 이번 건 제가 허가가 없어요. 상원의원이랑 위원회 직원 두 명만 들어가요. 전 여기서 패드를 지키고 있을게요.
 
 010. ASHBY: Senator Reardon, I'm Lionel Ashby from Rhode Island, and I chair this committee. Is this your first time in the SCIF?
     애슈비: 레이든 의원, 로드아일랜드의 라이어널 애슈비요. 이 위원회 위원장이에요. SCIF는 처음이에요?
 
-011. DAN: It's my first time, Mr. Chairman, so what do the letters actually stand for?
-    댄: 처음입니다, 위원장님. 그런데 그 글자들이 실제로 뭘 뜻하는 거예요?
+011. DAN: It is, Mr. Chairman. What do the letters actually stand for?
+    댄: 처음입니다, 위원장님. 그 글자들이 실제로 뭘 뜻하는 거예요?
 
 012. ASHBY: They stand for Sensitive Compartmented Information Facility, but nobody says that, because nobody can say that before coffee.
     애슈비: 민감 구획 정보 시설의 약자요. 근데 아무도 그렇게 말 안 해요. 커피 마시기 전엔 아무도 발음을 못 하거든.
@@ -62,8 +62,8 @@
 016. DAN: A friend of mine always says we're in the same room on different sides.
     댄: 제 친구가 늘 그래요. 같은 방, 다른 편이라고요.
 
-017. HALDANE: That's Pruitt, I know, because he says it in our cloakroom too, and nobody laughs. Go in and sit near the back, because the front chairs are worse.
-    핼데인: 프루잇이죠. 알아요. 우리 휴게실에서도 그 말 하는데 아무도 안 웃어요. 들어가서 뒤쪽에 앉아요. 앞자리 의자가 더 나빠요.
+017. HALDANE: That's Pruitt. He says it in our cloakroom too, and nobody laughs. Go in and sit near the back, because the front chairs are worse.
+    핼데인: 프루잇이죠. 우리 휴게실에서도 그 말 하는데 아무도 안 웃어요. 들어가서 뒤쪽에 앉아요. 앞자리 의자가 더 나빠요.
 
 018. ASHBY: Ladies and gentlemen, this briefing is classified at the top secret level. Nothing leaves this room, not your notes, not your words, and not your opinions in the hallway.
     애슈비: 신사 숙녀 여러분, 이 브리핑은 일급 기밀로 분류돼 있습니다. 아무것도 이 방을 나가지 않습니다. 메모도, 말도, 복도에서의 의견도요.
@@ -101,8 +101,8 @@
 029. DAN: What did he do in December, after the protests?
     댄: 12월 시위 이후에 그 사람은 뭘 했어요?
 
-030. SATO: He did nothing, and that's what worried us, because in my experience a man like Draven doesn't do nothing. He waits, and he says patience is a weapon, which he's said on television.
-    사토: 아무것도 안 했습니다. 그게 저희를 걱정시켰죠. 제 경험상 드라벤 같은 사람은 가만히 있지 않거든요. 기다리는 겁니다. 인내가 무기라고 TV에서 직접 말하기도 했고요.
+030. SATO: He did nothing, and that's what worried us. In my experience, a man like Draven doesn't just do nothing. He waits, and he has even said on television that patience is a weapon.
+    사토: 아무것도 안 했습니다. 그게 저희를 걱정시켰죠. 제 경험상 드라벤 같은 사람은 그냥 가만히 있지 않습니다. 기다리는 겁니다. 인내가 무기라고 TV에서 직접 말하기도 했고요.
 
 031. ASHBY: When we need to talk, who do we talk to in that government?
     애슈비: 우리가 대화해야 할 때, 그 정부에선 누구랑 얘기합니까?
@@ -113,11 +113,11 @@
 033. DAN: I've always thought that answering the phone is underrated.
     댄: 전 늘 전화 받는 게 과소평가돼 있다고 생각했어요.
 
-034. HALDANE: That's spoken like a man whose mother calls every night, because Pruitt told me.
-    핼데인: 매일 밤 어머니가 전화하는 남자다운 말이네요. 프루잇이 말해 줬어요.
+034. HALDANE: Spoken like a man whose mother calls every night. Pruitt told me about her.
+    핼데인: 매일 밤 어머니가 전화하는 남자다운 말이네요. 프루잇이 얘기해 줬어요.
 
-035. DAN: Actually, I'm the one who calls her at ten o'clock, and it matters who calls.
-    댄: 사실 열 시에 제가 엄마한테 거는 거예요. 누가 거느냐가 중요하거든요.
+035. DAN: She calls me at ten o'clock every night, and I always pick up. It matters who answers.
+    댄: 매일 밤 열 시에 엄마가 걸면 전 늘 받아요. 누가 받느냐가 중요하거든요.
 
 036. ASHBY: Mr. Gray, let's get to the part we actually came here for.
     애슈비: 그레이 씨, 우리가 실제로 여기 온 이유로 넘어갑시다.
@@ -176,8 +176,8 @@
 054. ASHBY: Senator Reardon, that's enough.
     애슈비: 레이든 의원, 그만하시오.
 
-055. GRAY: It's all right, Mr. Chairman, because I'll answer. I have a daughter, Senator, and if she were on that list, I'd want someone to call her, but I'd also understand why nobody did, so it's both things.
-    그레이: 괜찮습니다, 위원장님. 답하겠습니다. 전 딸이 있습니다, 의원님. 그 애가 명단에 있다면 누군가 전화해 주길 바랄 겁니다. 그리고 아무도 안 한 이유도 이해할 겁니다. 둘 다요.
+055. GRAY: It's all right, Mr. Chairman. I'll answer. I have a daughter, Senator, and if she were on that list, I'd want someone to call her. But I'd also understand why nobody did, so it's both things.
+    그레이: 괜찮습니다, 위원장님. 답하겠습니다. 전 딸이 있습니다, 의원님. 그 애가 명단에 있다면 누군가 전화해 주길 바랄 겁니다. 하지만 아무도 안 한 이유도 이해할 겁니다. 둘 다요.
 
 056. DAN: Both things are true.
     댄: 둘 다 사실이네요.
@@ -185,20 +185,20 @@
 057. GRAY: In this room, Senator, both things are usually true, which is why the chairs are bad. Nobody should be comfortable in here.
     그레이: 이 방에선 보통 둘 다 사실입니다, 의원님. 그래서 의자가 나쁜 거죠. 여기선 아무도 편하면 안 됩니다.
 
-058. HALDANE: He's right, because I've spent eleven years in this room, and I've never once left feeling good.
+058. HALDANE: He's right. I've spent eleven years in this room, and I've never once left it feeling good.
     핼데인: 그 말이 맞아요. 이 방에서 11년을 보냈는데, 기분 좋게 나간 적이 한 번도 없어요.
 
 059. ASHBY: There's one more item before we close, which is Korea and the alliance talks. The committee is sending a delegation to Seoul in April, during the Easter recess.
     애슈비: 끝내기 전에 하나 더 있습니다. 한국과 동맹 협의 건이에요. 위원회가 4월 부활절 휴회 동안 서울에 대표단을 보냅니다.
 
-060. ASHBY: Senator Haldane and I are going, plus one or two members. Senator Reardon, you've been here three weeks and you've already asked better questions than people who've been here three terms, so would you come?
+060. ASHBY: Senator Haldane and I are going, plus one or two members. Senator Reardon, you've been here three weeks and you've already asked better questions than people who've been here three terms. Would you come with us?
     애슈비: 핼데인 의원과 제가 가고, 의원 한두 명이 더 갑니다. 레이든 의원, 온 지 3주인데 벌써 세 번 연임한 사람들보다 좋은 질문을 했어요. 같이 가겠어요?
 
-061. DAN: To Seoul? Yes, because my communications director's grandmother lives in Jeonju, and I'll never hear the end of it if I say no.
-    댄: 서울이요? 네, 가겠습니다. 우리 홍보국장 할머니가 전주에 사시거든요. 안 간다고 하면 평생 그 소리 들을 거예요.
+061. DAN: To Seoul? Yes. My communications director's grandmother lives in Jeonju, and I'll never hear the end of it if I say no.
+    댄: 서울이요? 네, 가겠습니다. 우리 홍보국장 할머니가 전주에 사시는데, 안 간다고 하면 평생 그 소리 들을 거예요.
 
-062. HALDANE: Bring her along, because good staff is the difference between a trip and a vacation.
-    핼데인: 그 사람도 데려와요. 좋은 보좌진이 출장과 휴가를 가르거든요.
+062. HALDANE: Bring her along. Good staff is the difference between a trip and a vacation.
+    핼데인: 그 사람도 데려와요. 좋은 보좌진이 있어야 출장이 휴가가 안 되거든요.
 
 063. DAN: And what's a CODEL, in English?
     댄: 그런데 CODEL이 뭐예요? 쉬운 말로요.
@@ -215,16 +215,16 @@
 067. DAN: Yes, what about it?
     댄: 네, 그게 왜요?
 
-068. GRAY: I've asked that question too, for nineteen years, so keep asking it. The day people in this building stop asking it, I'll start to worry.
+068. GRAY: I've been asking that question myself for nineteen years. Keep asking it. The day people in this building stop asking it, I'll start to worry.
     그레이: 저도 그 질문을 19년 동안 했습니다. 계속 물으세요. 이 건물 사람들이 그 질문을 멈추는 날, 전 걱정하기 시작할 겁니다.
 
-069. BEN: Sir, here's your pad from locker fourteen, and nobody touched it, because I watched it like a baby.
+069. BEN: Sir, here's your pad from locker fourteen. Nobody touched it, since I watched it like a baby.
     벤: 상원의원님, 14번 사물함에서 꺼낸 패드예요. 아무도 안 만졌어요. 아기처럼 지켜봤거든요.
 
 070. DAN: Thank you, Ben, for guarding it like that.
     댄: 그렇게 지켜 줘서 고마워요, 벤.
 
-071. BEN: Are you all right, sir? You look like you did after the Ortiz deposition in 2026, because Frank told me about that look.
+071. BEN: Are you all right, sir? You look the way you did after the Ortiz deposition in 2026. Frank told me about that look.
     벤: 괜찮으세요, 상원의원님? 2026년 오르티스 증언 녹취 끝나고 지으셨던 표정 같아요. 프랭크가 그 표정 얘기를 해 줬거든요.
 
 072. DAN: I'm fine, but I can't tell you anything, and I just need to walk.
@@ -245,8 +245,8 @@
 077. JUNE: I know he can't, but I'm checking whether his face can, and it can't either, which is new.
     준: 말 못 하시는 거 알아요. 얼굴이 대신 말하나 보는 거예요. 근데 얼굴도 안 하네요. 이건 처음이에요.
 
-078. DAN: Prescott told me not to let my face come out, so I'm practicing.
-    댄: 프레스콧이 표정이 새어 나오지 않게 하랬어요. 그래서 연습 중이에요.
+078. DAN: Prescott told me to keep my face to myself, so I'm practicing.
+    댄: 프레스콧이 표정은 혼자 간직하랬어요. 그래서 연습 중이에요.
 
 079. DAN: There's one thing I can tell you, though. June, the committee's sending a delegation to Seoul in April, and I'm going, so you're coming with me.
     댄: 하나는 말해 줄 수 있어요. 준, 위원회가 4월에 서울로 대표단을 보내요. 내가 가니까 준도 같이 가요.
@@ -257,20 +257,20 @@
 081. DAN: Is there a fake one I should know about?
     댄: 내가 모르는 가짜 서울도 있어요?
 
-082. JUNE: I have to call my mother, or no, I have to call my grandmother. Actually my mother has to call my grandmother, because my grandmother doesn't answer when I call, since she thinks I'm selling something.
+082. JUNE: I have to call my mother. No, I have to call my grandmother. Actually, my mother has to call my grandmother, because my grandmother doesn't answer when I call. She thinks I'm selling something.
     준: 엄마한테 전화해야겠어요. 아니, 할머니한테요. 아니다, 엄마가 할머니한테 해야 돼요. 제가 걸면 할머니가 안 받으시거든요. 뭐 파는 줄 아세요.
 
-083. AISHA: Facts first, because it's a work trip full of meetings at the National Assembly, the embassy, and maybe the DMZ. You'll get one free day, if we're lucky.
+083. AISHA: Facts first. It's a work trip full of meetings at the National Assembly, the embassy, and maybe the DMZ, and you'll get one free day if we're lucky.
     아이샤: 사실 먼저요. 회의투성이 업무 출장이에요. 국회, 대사관, 어쩌면 DMZ까지요. 운 좋으면 자유 시간이 하루 있을 거예요.
 
-084. JUNE: One free day is enough, because Jeonju is only ninety minutes on the fast train.
-    준: 하루면 충분해요. 전주는 고속열차로 90분밖에 안 걸리거든요.
+084. JUNE: One free day is enough. Jeonju is only ninety minutes away on the fast train.
+    준: 하루면 충분해요. 전주는 고속열차로 90분밖에 안 걸려요.
 
-085. FRANK: While you're all crying about Korea, I've got news. Graham Hollis got sentenced this morning in Manhattan, and he got eighteen months.
-    프랭크: 다들 한국 얘기로 우는 동안 소식 하나. 그레이엄 홀리스가 오늘 아침 맨해튼에서 선고받았어. 18개월이야.
+085. FRANK: While you're all getting excited about Korea, I've got news. Graham Hollis was sentenced this morning in Manhattan, and he got eighteen months.
+    프랭크: 다들 한국 얘기로 들떠 있는 동안 소식 하나. 그레이엄 홀리스가 오늘 아침 맨해튼에서 선고받았어. 18개월이야.
 
-086. DAN: Eighteen months, and that's just for the records?
-    댄: 18개월이요? 그것도 기록 건으로만요?
+086. DAN: Eighteen months, just for the records?
+    댄: 18개월이요? 기록 건으로만요?
 
 087. FRANK: It was for the records, two counts of falsifying business records. He stood up and apologized to the court, but he didn't apologize to anybody else, and he didn't say Pryce's name once.
     프랭크: 기록 건이야. 업무 기록 위조 두 건. 일어나서 법원엔 사과했는데, 다른 누구한테도 사과 안 했어. 프라이스 이름은 한 번도 안 꺼냈고.
@@ -284,7 +284,7 @@
 090. FRANK: The fifty-first floor is still open for business, with the same lawyer and the same view of the river. Some men don't have to ask, which is what Rebecca said in October.
     프랭크: 51층은 여전히 영업 중이야. 같은 변호사에, 같은 강 전망. 어떤 놈들은 부탁할 필요도 없다는 거지. 레베카가 10월에 한 말이야.
 
-091. DAN: Write it all down, Frank, with dates and names, because we're not on that floor yet.
+091. DAN: Write it all down, Frank, with dates and names. We haven't gotten to that floor yet.
     댄: 다 적어 둬요, 프랭크. 날짜랑 이름까지요. 우린 아직 그 층까지 못 갔어요.
 
 092. FRANK: I write everything down, because I'm the only one in this office who's allowed to bring his notebook everywhere.
@@ -296,13 +296,13 @@
 094. DAN: The last vote was at five, so I took the seven o'clock train.
     댄: 마지막 표결이 다섯 시라서 일곱 시 기차 탔어.
 
-095. ELENA: You took a train home on a Thursday, so sit down and tell me what happened.
+095. ELENA: You took a train home on a Thursday. Sit down and tell me what happened.
     엘레나: 목요일에 기차 타고 집에 왔다니. 앉아. 무슨 일 있었어?
 
-096. DAN: Nothing happened, because I just sat in a room.
-    댄: 아무 일도 없었어. 그냥 방에 앉아 있었어.
+096. DAN: Nothing happened. I just sat in a room all morning.
+    댄: 아무 일도 없었어. 오전 내내 방에 앉아 있었을 뿐이야.
 
-097. ELENA: You mean the secret room, because Ben told me last week. He sends me your schedule, and he thinks I don't know he sends it, but I know.
+097. ELENA: You mean the secret room. Ben told me about it last week. He sends me your schedule and thinks I don't know he sends it, but I know.
     엘레나: 비밀의 방 말이지. 벤이 지난주에 말해 줬어. 벤이 네 일정을 나한테 보내거든. 내가 모르는 줄 아는데, 다 알아.
 
 098. DAN: I can't tell you anything, Elena, not one word, and not even the name of the country.
@@ -317,28 +317,28 @@
 101. ELENA: Danny, I've been a doctor for twenty years. I know a hundred things about my patients that I can't tell you, like who's sick, who's dying, and who lied to their wife.
     엘레나: 대니, 나 의사 20년째야. 환자들에 대해 너한테 말 못 하는 게 백 가지는 돼. 누가 아픈지, 누가 죽어 가는지, 누가 아내한테 거짓말했는지.
 
-102. ELENA: I carry it home every night in a little room in my head with a locked door. Welcome to my job, because you're just late.
+102. ELENA: I carry it home every night in a little room in my head with a locked door. Welcome to my job. You're just late.
     엘레나: 매일 밤 그걸 머릿속 작은 방에 넣고 문 잠가서 집에 가져와. 내 일에 온 걸 환영해. 너만 늦게 온 거야.
 
 103. DAN: How do you carry it around every single day?
     댄: 그걸 어떻게 매일 들고 다녀?
 
-104. ELENA: Badly, sometimes. I don't need to know what's in the room, but I need to know if the room is getting too full, so that's the only question I'll ask. Is it too full?
+104. ELENA: Badly, sometimes. I don't need to know what's in the room, but I need to know if it's getting too full. That's the only question I'll ask: Is it too full?
     엘레나: 가끔은 엉망으로. 방 안에 뭐가 있는지는 알 필요 없어. 방이 너무 차고 있는지만 알면 돼. 내가 물을 건 그것뿐이야. 너무 찼어?
 
-105. DAN: Not yet, but I saw how full it could get, because a man in there has been carrying it for nineteen years.
+105. DAN: Not yet. But I saw how full it can get, because one man in there has been carrying his for nineteen years.
     댄: 아직은 아니야. 근데 얼마나 찰 수 있는지 봤어. 거기 있던 한 사람은 19년째 그걸 들고 다니더라.
 
 106. ELENA: Then you'll need someone to tell you when it's too full, and that's me. That's the job I'm taking, and it's unpaid.
     엘레나: 그럼 너무 찼을 때 말해 줄 사람이 필요하겠네. 그게 나야. 내가 그 일 맡을게. 무보수로.
 
-107. SAM: Is it a secret room? Ben said it was a secret room, so did you see a red phone?
+107. SAM: Is it a secret room? Ben said it was a secret room. Did you see a red phone?
     샘: 비밀의 방이야? 벤이 비밀의 방이래. 빨간 전화 봤어?
 
-108. DAN: Sam, it's midnight, so why are you awake?
-    댄: 샘, 자정이야. 왜 안 자?
+108. DAN: Sam, it's midnight. Why are you still awake?
+    댄: 샘, 자정이야. 왜 아직 안 자?
 
-109. SAM: I've been sixteen since the fourteenth, and sixteen-year-olds are awake at midnight. It's biology, because we did it in school.
+109. SAM: I've been sixteen since the fourteenth, and sixteen-year-olds are awake at midnight. It's biology. We learned it in school.
     샘: 14일부터 열여섯 살이잖아. 열여섯은 자정에 깨어 있는 거야. 생물학이야. 학교에서 배웠어.
 
 110. DAN: There was no red phone, just bad chairs and a notebook you can't take home.
@@ -374,7 +374,7 @@
 120. ELENA: He takes a page every week, and you haven't noticed that your pad is getting thinner.
     엘레나: 쟤 매주 한 장씩 가져가. 패드가 얇아지는 거 몰랐지?
 
-121. SAM: Night, Dad, and don't tell Zoe I was up, because she'll explain sleep science.
+121. SAM: Night, Dad. Don't tell Zoe I was up, or she'll explain sleep science.
     샘: 잘 자, 아빠. 조이한테 나 안 잤다고 말하지 마. 수면 과학 설명할 거야.
 
 122. ELENA: You know what you look like? You look like your father at the kitchen table after a union meeting, the way your mother described it once.
@@ -389,7 +389,7 @@
 125. DAN: That's exactly it, except I don't know when Monday is.
     댄: 딱 그거야. 근데 난 월요일이 언젠지 몰라.
 
-126. ELENA: Then write down something you're allowed to write, because your pad's right there.
+126. ELENA: Then write down something you're allowed to write. Your pad's right there.
     엘레나: 그럼 써도 되는 걸 써. 패드가 바로 거기 있잖아.
 
 127. DAN: I can't write any of it down.
@@ -410,13 +410,13 @@
 132. ELENA: That's the most you've told me about your job in a year, and you didn't tell me anything.
     엘레나: 1년 만에 일 얘기를 제일 많이 해 줬네. 근데 아무것도 말 안 했어.
 
-133. DAN: Your phone's buzzing and so is mine, so why is everyone buzzing at midnight?
+133. DAN: Your phone's buzzing, and so is mine. Why is everyone buzzing at midnight?
     댄: 당신 전화 울리네. 내 것도. 자정에 왜 다들 울려?
 
-134. ELENA: Mine is the hospital and yours is Ben, who doesn't sleep, so you should check on him.
-    엘레나: 내 건 병원이고 네 건 벤이야. 벤은 잠을 안 자. 좀 챙겨 봐.
+134. ELENA: Mine is the hospital, and yours is Ben. That man doesn't sleep, and somebody should check on him.
+    엘레나: 내 건 병원이고 네 건 벤이야. 벤은 잠을 안 자. 누가 좀 챙겨 봐야 해.
 
-135. BEN: Sir, I'm sorry, because I know it's late, and I wouldn't call, but the White House sent the judicial nominations at eleven-forty. They always send them late, and nobody knows why.
+135. BEN: Sir, I'm sorry. I know it's late, and I wouldn't call, but the White House sent the judicial nominations at eleven-forty. They always send them late, and nobody knows why.
     벤: 상원의원님, 죄송해요. 늦은 거 알아요. 안 걸려고 했는데, 백악관이 열한 시 40분에 판사 지명 명단을 보냈어요. 늘 늦게 보내요. 왜인지는 아무도 몰라요.
 
 136. DAN: So it's judges, okay. Is anyone on the list from New York?
@@ -425,7 +425,7 @@
 137. BEN: There are two for the Southern District, sir, which is the federal district court in Manhattan. That means you and Senator Byrne each get a blue slip.
     벤: 남부지구에 두 명이요, 상원의원님. 맨해튼 연방지방법원이요. 그러니까 의원님이랑 번 의원님이 각각 블루 슬립을 받으시는 거죠.
 
-138. DAN: Remind me what a blue slip is, Ben, because it's been a while.
+138. DAN: Remind me what a blue slip is, Ben. It's been a while.
     댄: 벤, 블루 슬립이 뭐였는지 다시 말해 줘요. 한참 됐잖아요.
 
 139. BEN: It's an actual blue piece of paper, sir, which Judiciary sends to the two senators from the nominee's state. You return it if you're okay with the nominee, and if you don't return it, it's a problem.
@@ -446,7 +446,7 @@
 144. DAN: Did you say First Department, Ben? Tell me her name, and say it slowly.
     댄: 제1부라고 했어요, 벤? 이름 말해 줘요. 천천히요.
 
-145. BEN: It's Justice Margaret Whelan, sir. Is something wrong, because you went quiet?
+145. BEN: It's Justice Margaret Whelan, sir. Is something wrong? You went quiet.
     벤: 마거릿 휠런 판사님이에요, 상원의원님. 무슨 문제 있으세요? 갑자기 조용해지셨어요.
 
 146. DAN: It was People v. Ward in 2013, and I argued it. She asked me what evidence I had, and I didn't have any, so she wrote a two-page decision.
@@ -474,7 +474,7 @@
 - **travel advisory / "Reconsider travel"** — 여행 경보 / 여행 재고 / (044)
 - **a watch list** — 감시 명단 / (037~039)
 - **sources and methods** — (정보의) 출처와 수단 / (047~048)
-- **Both things are true.** — 둘 다 사실이다 / (055~057)
+- **Both things are true.** — 둘 다 사실이다 / (056~057)
 - **Nobody should be comfortable in here.** — 여기선 아무도 편하면 안 된다 / (057)
 - **CODEL (congressional delegation)** — 의회 대표단 / (062~064)
 - **junket** — (세금으로 가는) 외유 / (064)
