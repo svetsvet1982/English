@@ -7,14 +7,14 @@
 > - 배경: 31번가 선거 본부(2032년 9월 7일 화 오전 8시) → 포리스트 힐스 샘의 방 앞(9월 8일 수 새벽 3시) → 본부 뒷방(9월 9일 목 오후) → 본부, 하틀리의 전화(9월 13일 월 밤). 초가을.
 > - 등장인물: Dan, Aisha, June, Marty, Gil, Sam, Elena, Callum Pryce(TV 인터뷰), Anchor, Ad Voice(광고 내레이션, 새 단역), Bernadette Lyons(유티카 요양원 간호조무사, 새 단역), Douglas Hartley(전화), Audience
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "attack ad", "out of context", "the whole sentence", "major funding", "disclaimer", "test an ad", "focus group", "go up on TV", "That's not a lie. It's a cut.", "Facts first. Feelings after."
+> - 이번 화의 핵심 표현: "a slingshot against a tank", "out of context", "the whole sentence", "major funding", "disclaimer", "test an ad", "focus group", "go up on TV", "That's not a lie. It's a cut.", "Facts first. Feelings after."
 > - 복선/연결: 4화 "Who paid for this?" · 9화 "Empire Common Sense"·하틀리의 2028년 거부권 · 3화 코니네 커피 클립(잘린 말) · 6부 16화 샘의 조건 ②(나쁜 광고는 먼저 샘에게)·밈 41개 · 1부 16화 허위 확인서 거부 · 12화 경찰 노조
 
 ---
 
 ## 대본
 
-001. JUNE: Okay, nobody sit, because this is a standing-up kind of morning. Empire Common Sense went up on TV at six with thirty million dollars, statewide, in every market.
+001. JUNE: Okay, nobody sit. This is a standing-up kind of morning. Empire Common Sense went up on TV at six with thirty million dollars, statewide, in every market.
     준: 자, 아무도 앉지 마요. 서서 들어야 하는 아침이에요. 엠파이어 커먼 센스가 여섯 시에 TV 광고를 시작했어요. 3천만 달러, 주 전역, 모든 방송권이요.
 
 002. DAN: Thirty million is ten times what they spent last year.
@@ -23,7 +23,7 @@
 003. GIL: "Went up on TV" means the ad started, right?
     길: "TV 광고를 시작했다"는 건 광고가 나가기 시작했다는 거지?
 
-004. JUNE: It means it's running every hour on every channel your mother watches, so watch.
+004. JUNE: It means it's running every hour on every channel your mother watches. Watch.
     준: 매시간 나간다는 거예요. 어머님이 보시는 모든 채널에서요. 보세요.
 
 005. AD VOICE: Dan Reardon is a big-city lawyer who's never lived north of the Bronx. He wants to close our prisons and detention centers, and twelve thousand jobs will be gone.
@@ -32,11 +32,11 @@
 006. AD VOICE: He says "let me say it plain," so let's say it plain: Reardon is wrong for New York.
     광고 내레이션: 그는 "쉽게 말하겠다"고 합니다. 그럼 쉽게 말하죠. 레이든은 뉴욕에 맞지 않습니다.
 
-007. AISHA: That's not true, because the bill doesn't close anything. It says nurses and twenty-four hours, and we wrote a whole section to protect jobs, the Cobb section.
+007. AISHA: That's not true. The bill doesn't close anything; it's about nurses and twenty-four hours, and we wrote a whole section to protect jobs, the Cobb section.
     아이샤: 그거 사실 아니에요. 법안은 아무것도 안 닫아요. 간호사랑 24시간 얘기예요. 일자리 보호 조항도 통째로 썼어요. 코브 조항이요.
 
-008. MARTY: It doesn't matter if it's true, because it's on TV every hour. Watch the end, at the bottom of the screen, because that's the new part.
-    마티: 사실인지는 상관없어. 매시간 TV에 나오니까. 끝부분 봐. 화면 아래쪽. 그게 새로운 부분이야.
+008. MARTY: It doesn't matter if it's true when it's on TV every hour. Watch the end, at the bottom of the screen. That's the new part.
+    마티: 매시간 TV에 나오면 사실인지는 상관없어. 끝부분 봐. 화면 아래쪽. 그게 새로운 부분이야.
 
 009. JUNE: It says "Major funding by Callum Pryce," with his own name on the screen.
     준: "주요 자금 제공: 캘럼 프라이스." 자기 이름을 화면에 넣었어요.
@@ -47,29 +47,29 @@
 011. JUNE: That's called the disclaimer, and the law says the ad has to say who paid. Usually it's a fake-sounding name, but this time he added his own.
     준: 그걸 고지 문구라고 해요. 법적으로 광고엔 누가 돈을 냈는지 나와야 하거든요. 보통은 가짜 같은 이름인데 이번엔 자기 이름을 넣었어요.
 
-012. MARTY: Boychik, he killed our four words, because to "Who paid for this?" he answered, "I did."
+012. MARTY: Boychik, he killed our four words. To "Who paid for this?" he answered, "I did."
     마티: 보이칙, 우리 네 단어를 죽였어. "누가 돈 냈냐고?"에 "내가"라고 답한 거야.
 
-013. JUNE: He was on TV last night too, so watch this.
+013. JUNE: He was on TV last night too. Watch this.
     준: 어젯밤엔 TV에도 나왔어요. 이거 보세요.
 
 014. ANCHOR: Mr. Pryce, why put your own name on these ads now?
     진행자: 프라이스 씨, 왜 이제 와서 광고에 본인 이름을 넣으셨습니까?
 
-015. CALLUM: Because people kept asking, "Who paid for this?" and that's a fair question, so I did. I'm proud of it, because I think Dan Reardon is dangerous for this state, and that's free speech.
-    캘럼: 사람들이 자꾸 "누가 돈 냈냐"고 물어서요. 정당한 질문이죠. 그래서 제가 냈습니다. 자랑스럽습니다. 댄 레이든은 이 주에 위험하다고 생각하거든요. 그게 표현의 자유입니다.
+015. CALLUM: People kept asking, "Who paid for this?" and that's a fair question. The answer is, I did. I'm proud of it, because I think Dan Reardon is dangerous for this state, and that's free speech.
+    캘럼: 사람들이 자꾸 "누가 돈 냈냐"고 물었죠. 정당한 질문입니다. 답은, 제가 냈습니다. 자랑스럽습니다. 댄 레이든은 이 주에 위험하다고 생각하거든요. 그게 표현의 자유입니다.
 
-016. ANCHOR: And what about the 2028 forgery case, since your CFO, Graham Hollis, goes on trial next month?
+016. ANCHOR: And what about the 2028 forgery case? Your CFO, Graham Hollis, goes on trial next month.
     진행자: 그럼 2028년 위조 사건은요? 재무책임자 그레이엄 홀리스가 다음 달 재판을 받는데요.
 
 017. CALLUM: I had no knowledge of what Graham did, and I've said that many times. Graham is on leave, and I've moved on, and I'd like Dan Reardon to move on too.
     캘럼: 그레이엄이 한 일은 저는 아는 바 없습니다. 여러 번 말씀드렸죠. 그레이엄은 휴직 중이고 저는 털고 일어섰습니다. 댄 레이든도 그랬으면 좋겠네요.
 
-018. DAN: "No knowledge" again, because he has more no knowledge than anyone I've ever met.
+018. DAN: "No knowledge" again. He has more no knowledge than anyone I've ever met.
     댄: 또 "아는 바 없음"이네. 내가 만난 누구보다 '아는 바 없음'이 많아요.
 
-019. AISHA: Facts first: in the new poll it's Hartley fifty, Reardon forty-two, so we gained three since July.
-    아이샤: 사실 먼저. 새 여론조사에서 하틀리 50, 레이든 42예요. 7월보다 3포인트 올랐어요.
+019. AISHA: Facts first: in the new poll it's Hartley fifty, Reardon forty-two, so we've closed three points since July.
+    아이샤: 사실 먼저. 새 여론조사에서 하틀리 50, 레이든 42예요. 7월보다 격차를 3포인트 좁혔어요.
 
 020. AISHA: But that's thirty million dollars of this every hour until November, and we have eleven million. We need an answer, and I have one.
     아이샤: 그런데 11월까지 매시간 이런 게 3천만 달러어치예요. 우린 1,100만 있어요. 대응이 필요해요. 그리고 저한테 하나 있어요.
@@ -113,7 +113,7 @@
 033. AISHA: Dan, please don't do this, not this week, not now.
     아이샤: 댄, 제발 이러지 마요. 이번 주엔, 지금은요.
 
-034. DAN: Aisha, what's the whole sentence? You have the tape, so read it to me.
+034. DAN: Aisha, what's the whole sentence? You have the tape. Read it to me.
     댄: 아이샤, 문장 전체가 뭐예요? 테이프 있잖아요. 읽어 줘요.
 
 035. AISHA: "Hiring nurses by state order is a luxury we can't afford this year. We'll pay for them through Medicaid rates instead, starting in January."
@@ -128,8 +128,8 @@
 038. DAN: And Margaret Hale, was it because of the veto?
     댄: 그럼 마거릿 헤일은요? 거부권 때문이었어요?
 
-039. AISHA: The state report says the home was short-staffed that night, but it doesn't say why. The veto was eight months earlier, so you can't prove it, and you can't disprove it.
-    아이샤: 주 보고서엔 그날 밤 요양원 인력이 부족했다고 나와요. 이유는 안 나오고요. 거부권은 여덟 달 전이었어요. 증명도 못 하고 반증도 못 해요.
+039. AISHA: The state report says the home was short-staffed that night, but it doesn't say why. With the veto eight months earlier, you can't prove it, and you can't disprove it.
+    아이샤: 주 보고서엔 그날 밤 요양원 인력이 부족했다고 나와요. 이유는 안 나오고요. 거부권은 여덟 달 전이었으니 증명도 못 하고 반증도 못 해요.
 
 040. DAN: Then we can't run it, not like this, and not with her.
     댄: 그럼 못 내보내요. 이런 식으론요. 그분을 이용해선요.
@@ -146,7 +146,7 @@
 044. DAN: I know, and that's why we can't do it back.
     댄: 알아요. 그래서 우리가 똑같이 하면 안 되는 거예요.
 
-045. AISHA: That's why we have to do it back, because nobody hears the whole sentence on TV, Dan, nobody. You learned that in Binghamton.
+045. AISHA: That's why we have to do it back. Nobody hears the whole sentence on TV, Dan, nobody. You learned that in Binghamton.
     아이샤: 그래서 똑같이 해야 하는 거예요. TV에선 아무도 문장 전체를 안 들어요, 댄. 아무도요. 빙엄턴에서 배웠잖아요.
 
 046. DAN: In Binghamton I said "in weeks," and they cut it to "best coffee in New York," and Gus didn't speak to me for a week. That's what we'd be doing to Hartley, with a dead woman.
@@ -164,7 +164,7 @@
 050. DAN: Both things are true, then.
     댄: 그럼 둘 다 사실이네요.
 
-051. MARTY: Both things are true, but don't use Mrs. Pryzbylski against me, because she's a very nice woman.
+051. MARTY: Both things are true, but don't use Mrs. Pryzbylski against me. She's a very nice woman.
     마티: 둘 다 사실이지. 그래도 프리즈빌스키 부인으로 날 공격하진 마. 아주 좋은 분이니까.
 
 052. AISHA: Dan, facts first, feelings after. Fact: we're down eight. Fact: they're spending thirty million to lie about you. Fact: this ad works.
@@ -173,10 +173,10 @@
 053. AISHA: Feeling: you don't like how it looks, and that's a feeling. I'm the campaign manager, so my job is to stop your feelings from losing this race.
     아이샤: 감정: 당신은 이게 어떻게 보이는지가 싫은 거예요. 그건 감정이에요. 전 선거본부장이고, 제 일은 당신 감정 때문에 이 선거를 지지 않게 하는 거예요.
 
-054. DAN: It's not a feeling, because the whole sentence is a fact, and the four percent is a fact. You're leaving out facts, and that's the problem with your facts.
+054. DAN: It's not a feeling. The whole sentence is a fact, and the four percent is a fact. You're leaving out facts, and that's the problem with your facts.
     댄: 감정이 아니에요. 문장 전체도 사실이고 4%도 사실이에요. 당신은 사실을 빼고 있어요. 그게 당신 사실의 문제예요.
 
-055. AISHA: Don't tell me what facts are, because I found the memo, at eleven-forty-eight.
+055. AISHA: Don't tell me what facts are. I'm the one who found the memo, at eleven-forty-eight.
     아이샤: 사실이 뭔지 나한테 가르치지 마요. 그 메모 찾은 게 나예요. 11시 48분에.
 
 056. DAN: Then you know what a document looks like when someone cuts it.
@@ -185,13 +185,13 @@
 057. AISHA: That's not fair.
     아이샤: 그건 공정하지 않아요.
 
-058. DAN: It's not, and I'm sorry, because that wasn't fair.
+058. DAN: It's not, and I'm sorry. That wasn't fair.
     댄: 맞아요. 미안해요. 그건 공정하지 않았어요.
 
 059. AISHA: I'm taking a walk around the block, and Gil, don't follow me with the bus.
     아이샤: 블록 한 바퀴 걷고 올게요. 길, 버스로 따라오지 마요.
 
-060. GIL: I wasn't going to, because I was going to buy a muffin.
+060. GIL: I wasn't going to. I was going to buy a muffin.
     길: 안 따라가. 머핀 사러 가려던 참이야.
 
 061. JUNE: Dan, sorry, there's the other thing. Empire Common Sense has a second ad that goes up Thursday, but it's online already, and under condition two, Sam sees it first.
@@ -203,7 +203,7 @@
 063. JUNE: It uses the meme from the group chat, with your face on the guard, saying "Let me say it plain. Everybody out."
     준: 단톡방 밈을 썼어요. 교도관 몸에 당신 얼굴. "쉽게 말할게. 다들 나가."
 
-064. DAN: That's the one Mason shared, and the one Sam laughed at so nobody would know.
+064. DAN: That's the one Mason shared, the one Sam laughed at so nobody would know.
     댄: 메이슨이 퍼뜨린 거네요. 샘이 아무도 모르게 하려고 같이 웃었던 거.
 
 065. ELENA: It's three a.m., and you're standing outside his door again, in two different socks again.
@@ -239,14 +239,14 @@
 075. DAN: You sound exactly like Walt when you say that.
     댄: 그렇게 말하니까 딱 월트 씨 같네.
 
-076. SAM: I learned it from Ana, because she texts me about Pickle. Pickle gained eleven pounds.
+076. SAM: I learned it from Ana. She texts me about Pickle, and Pickle gained eleven pounds.
     샘: 아나한테 배웠어. 피클 얘기로 문자 하거든. 피클이 11파운드 쪘대.
 
 077. DAN: Wait, you text Ana now, every day?
     댄: 잠깐, 너 요즘 아나랑 매일 문자 해?
 
-078. SAM: About the calf, Dad, so don't make it weird. Okay, the ad: I've seen the meme forty-one times, because I counted, and this is forty-two. It's okay.
-    샘: 송아지 얘기야, 아빠. 이상하게 만들지 마. 됐고, 광고. 그 밈 마흔한 번 봤어. 세어 봤거든. 이게 마흔두 번째야. 괜찮아.
+078. SAM: About the calf, Dad, so don't make it weird. Okay, the ad: I've seen the meme forty-one times, I counted, and this is forty-two. It's okay.
+    샘: 송아지 얘기야, 아빠. 이상하게 만들지 마. 됐고, 광고. 그 밈 마흔한 번 봤어. 세어 봤어. 이게 마흔두 번째야. 괜찮아.
 
 079. DAN: It's really okay, Sam? You're not just saying that?
     댄: 진짜 괜찮아, 샘? 그냥 하는 말 아니고?
@@ -263,7 +263,7 @@
 083. DAN: You never told me that.
     댄: 그런 얘기 한 번도 안 했잖아.
 
-084. SAM: You never asked, because you asked about the games, three out of three.
+084. SAM: You never asked. You asked about the games, three out of three.
     샘: 안 물어봤잖아. 아빤 경기 얘기만 물었지. 세 경기 중 세 경기.
 
 085. DAN: Sam, can I ask you something, not about this ad, but about ours?
@@ -281,16 +281,16 @@
 089. DAN: Like the meme, your face on a body that isn't yours.
     댄: 그 밈처럼. 네 얼굴을 네 것이 아닌 몸에 붙인 거.
 
-090. SAM: Then don't, because if you make one, I have to watch yours too. That's condition two: bad ads come to me first, even yours.
+090. SAM: Then don't. If you make one, I have to watch yours too. That's condition two: bad ads come to me first, even yours.
     샘: 그럼 하지 마. 아빠가 만들면 나는 그것도 봐야 해. 그게 조건 2번이야. 나쁜 광고는 나한테 먼저 와. 아빠 것도.
 
 091. DAN: I didn't think about that.
     댄: 그건 생각 못 했네.
 
-092. SAM: I did, in February, because I wrote "bad ads," not "their bad ads."
+092. SAM: I did, in February. I wrote "bad ads," not "their bad ads."
     샘: 난 했어. 2월에. "나쁜 광고"라고 썼지, "저쪽의 나쁜 광고"라고 안 썼어.
 
-093. ELENA: He's right, because I just checked, and it says "bad ads" in his handwriting.
+093. ELENA: He's right. I just checked, and it says "bad ads" in his handwriting.
     엘레나: 쟤 말이 맞아. 방금 확인했어. 쟤 글씨로 "나쁜 광고"라고 돼 있어.
 
 094. SAM: Can I go back to sleep now? I have a quiz on cells, and mitochondria is the powerhouse of the cell, which is all I know.
@@ -302,19 +302,19 @@
 096. SAM: Dad, your socks don't match.
     샘: 아빠, 양말 짝짝이야.
 
-097. AISHA: You came back early, because it's Thursday and you said Friday.
+097. AISHA: You came back early. It's Thursday, and you said Friday.
     아이샤: 일찍 왔네요. 목요일인데. 금요일이라더니.
 
-098. DAN: I came to say I'm sorry, properly, because the memo line was cheap.
+098. DAN: I came to say I'm sorry, properly. The memo line was cheap.
     댄: 제대로 사과하러 왔어요. 메모 얘기는 치사했어요.
 
 099. AISHA: I walked around the block eleven times on Tuesday, and Gil followed me with the bus anyway, very slowly, with the window open, eating a muffin.
     아이샤: 화요일에 블록을 열한 바퀴 돌았어요. 그런데 길이 버스로 따라오더라고요. 아주 천천히, 창문 열고, 머핀 먹으면서요.
 
-100. GIL: I was worried because you looked angry, and angry people walk into traffic.
+100. GIL: I was worried. You looked angry, and angry people walk into traffic.
     길: 걱정됐어. 화나 보였거든. 화난 사람은 찻길로 걸어 들어가.
 
-101. AISHA: I wasn't angry at you, Dan. I was angry because you were right, and because being right is going to cost us both.
+101. AISHA: I wasn't angry at you, Dan. I was angry because you were right, and being right is going to cost us both.
     아이샤: 당신한테 화난 거 아니었어요, 댄. 당신이 옳아서 화났어요. 옳은 게 우리 둘 다한테 대가를 치르게 할 테니까요.
 
 102. DAN: I talked to Sam at three a.m. under condition two, and he said if we make a bad ad, he has to watch ours too.
@@ -326,14 +326,14 @@
 104. DAN: So here's what I want: not nothing, but something. Put the whole sentence on screen, and then let a real person talk.
     댄: 그래서 내가 원하는 건 이거예요. 아무것도 안 하는 게 아니라 뭔가를 하는 거. 화면에 문장 전체를 띄우고, 진짜 사람이 말하게 해요.
 
-105. AISHA: The whole sentence is weaker, because it sounds reasonable, and that's why he said it.
+105. AISHA: The whole sentence is weaker. It sounds reasonable, and that's why he said it.
     아이샤: 문장 전체는 약해요. 합리적으로 들리거든요. 그래서 그 사람이 그렇게 말한 거고요.
 
 106. DAN: Then find someone who knows if four percent was enough, a real person.
     댄: 그럼 4%가 충분했는지 아는 사람을 찾아요. 진짜 사람으로.
 
-107. AISHA: I already did on Wednesday night, while you were at Sam's door. Her name is Bernadette Lyons, and she's in the back room, because she drove from Utica.
-    아이샤: 벌써 찾았어요. 수요일 밤에, 당신이 샘 방 앞에 있을 때요. 버나뎃 라이언스예요. 뒷방에 있어요. 유티카에서 운전해 왔어요.
+107. AISHA: I already did, late Tuesday night, while you were standing at Sam's door. Her name is Bernadette Lyons, and she's in the back room. She drove from Utica.
+    아이샤: 벌써 찾았어요. 화요일 밤늦게, 당신이 샘 방 앞에 서 있을 때요. 버나뎃 라이언스예요. 뒷방에 있어요. 유티카에서 운전해 왔어요.
 
 108. DAN: You found her already, before I even asked?
     댄: 내가 부탁하기도 전에 벌써 찾았어요?
@@ -359,7 +359,7 @@
 115. DAN: Was it because of the veto, do you think?
     댄: 거부권 때문이었다고 생각하세요?
 
-116. BERNADETTE: I don't know, because I'm not a politician. I know this: the four percent came in January, and we got one more aide for three months. Then she quit, and nobody replaced her.
+116. BERNADETTE: I don't know. I'm not a politician. I know this: the four percent came in January, and we got one more aide for three months. Then she quit, and nobody replaced her.
     버나뎃: 모르겠어요. 전 정치인이 아니니까요. 이건 알아요. 4%는 1월에 왔고, 석 달 동안 조무사가 한 명 늘었어요. 그러다 그 사람이 그만뒀고 아무도 안 채웠어요.
 
 117. BERNADETTE: The money went to the home, not to us, and the home decided. The Governor didn't say where, he just said "Medicaid rates," and that's the part nobody asks about.
@@ -374,19 +374,19 @@
 120. BERNADETTE: Including that? Why would you want that part, when it makes it weaker?
     버나뎃: 그것까지요? 왜 그 부분을 원하세요? 약해지잖아요.
 
-121. DAN: Because it's true, and because the Governor is going to watch this ad. I want him to know we didn't cut anything.
+121. DAN: Because it's true, and the Governor is going to watch this ad. I want him to know we didn't cut anything.
     댄: 사실이니까요. 그리고 주지사가 이 광고를 볼 테니까요. 우리가 아무것도 자르지 않았다는 걸 알았으면 해요.
 
-122. BERNADETTE: Okay, but I'm wearing my scrubs, and I'm not doing my hair. Margaret never saw me with my hair done, so it would be weird.
+122. BERNADETTE: Okay, but I'm wearing my scrubs, and I'm not doing my hair. Margaret never saw me with my hair done, and it would feel weird.
     버나뎃: 알겠어요. 근데 근무복 입고 할 거고 머리는 안 할 거예요. 마거릿은 제가 머리 한 걸 한 번도 못 봤거든요. 이상할 거예요.
 
-123. JUNE: Scrubs, no hair, and one take, so that's the most honest ad I've ever made.
+123. JUNE: Scrubs, no hair, and one take. That's the most honest ad I've ever made.
     준: 근무복, 머리 손질 없음, 한 번에. 제가 만든 광고 중 제일 정직하네요.
 
 124. MARTY: It'll do worse in the focus group, six out of twelve, maybe seven.
     마티: 포커스 그룹에선 덜 먹힐 거야. 열둘 중 여섯, 많아야 일곱.
 
-125. AISHA: It already did, because I tested it Wednesday too, and it got seven out of twelve. I knew he'd pick this one, but I just wanted to lose the argument properly.
+125. AISHA: It already did. I tested it Wednesday too, and it got seven out of twelve. I knew he'd pick this one, but I just wanted to lose the argument properly.
     아이샤: 벌써 해 봤어요. 수요일에 이것도 테스트했거든요. 열둘 중 일곱이요. 이걸 고를 줄 알았어요. 그냥 논쟁에서 제대로 지고 싶었던 거예요.
 
 126. DAN: Why would you want that, after all that fighting?
@@ -410,7 +410,7 @@
 132. MARTY: It's one point two million against thirty, a slingshot against a tank.
     마티: 120만 대 3천만. 탱크 상대로 새총이지.
 
-133. GIL: David used a slingshot, and he won, because it's in the Bible, your father's Bible, Danny.
+133. GIL: David used a slingshot, and he won. It's in the Bible, your father's Bible, Danny.
     길: 다윗이 새총 썼잖아. 이겼고. 성경에 나와. 네 아버지 성경에, 대니.
 
 134. JUNE: Dan, your phone says "Hartley," on his personal number.
@@ -437,8 +437,8 @@
 141. DAN: Is it true?
     댄: 사실이에요?
 
-142. HARTLEY: I'll find out on Monday, because I'll call the health department myself. That's a fair ad, Congressman, the fairest one anybody's run against me, but I'm still going to beat you.
-    하틀리: 월요일에 알아볼게요. 보건부에 직접 전화할 거예요. 공정한 광고예요, 의원님. 날 상대로 누가 낸 광고 중 제일 공정해요. 그래도 난 의원님을 이길 거예요.
+142. HARTLEY: I'll find out tomorrow, since I'm calling the health department myself. That's a fair ad, Congressman, the fairest one anybody's run against me, but I'm still going to beat you.
+    하틀리: 내일 알아볼게요. 보건부에 직접 전화할 거예요. 공정한 광고예요, 의원님. 날 상대로 누가 낸 광고 중 제일 공정해요. 그래도 난 의원님을 이길 거예요.
 
 143. DAN: I know.
     댄: 알아요.
@@ -449,13 +449,13 @@
 145. DAN: Thank you, Governor.
     댄: 감사합니다, 주지사님.
 
-146. HARTLEY: Don't thank me, because next week the police union endorses, and their board votes Tuesday. I'm going to win that one. Your brother's a lieutenant, isn't he?
+146. HARTLEY: Don't thank me. Next week the police union endorses, and their board votes Tuesday. I'm going to win that one. Your brother's a lieutenant, isn't he?
     하틀리: 고마워하지 마요. 다음 주에 경찰 노조가 지지 선언을 해요. 화요일에 이사회 표결이고요. 그건 내가 이길 거예요. 동생이 경위죠?
 
 147. DAN: How do you know that?
     댄: 그걸 어떻게 아세요?
 
-148. HARTLEY: I remember everything, Congressman, because it's my only talent. Good night.
+148. HARTLEY: I remember everything, Congressman. It's my only talent. Good night.
     하틀리: 난 다 기억해요, 의원님. 그게 내 유일한 재주예요. 안녕히 주무세요.
 
 149. AISHA: The police union votes Tuesday, and that means Kevin.
