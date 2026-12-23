@@ -14,38 +14,38 @@
 
 ## 대본
 
-001. JUNE: Mr. Reardon? Ms. Bellamy? Over here! I already ordered, and I hope that's okay, because if you wait for the menu here, you'll be waiting until Lunar New Year.
+001. JUNE: Mr. Reardon? Ms. Bellamy? Over here! I already ordered, and I hope that's okay. If you wait for a menu here, you'll be waiting until Lunar New Year.
     준: 레이든 씨? 벨라미 씨? 여기요! 제가 벌써 주문했어요, 괜찮으시면 좋겠어요. 여기서 메뉴 기다리다간 설날까지 기다리셔야 하거든요.
 
 002. DAN: You must be June. Lunar New Year is next week, isn't it?
     댄: 준 씨군요. 설날이 다음 주 아니에요?
 
-003. JUNE: Exactly, that's how slow the menu is. Sit, sit, because you're going to love this place.
+003. JUNE: Exactly — that's how slow the menus are here. Sit, sit, you're going to love this place.
     준: 바로 그거예요, 메뉴가 그만큼 느려요. 앉으세요, 앉으세요. 여기 진짜 좋아하실 거예요.
 
-004. AISHA: You ordered for us before the interview even started, and that's bold.
-    아이샤: 면접 시작도 전에 우리 걸 주문했네요. 대담하네요.
+004. AISHA: You ordered for us before the interview even started? That's bold.
+    아이샤: 면접 시작도 전에 우리 걸 주문했어요? 대담하네요.
 
 005. JUNE: It's not bold, it's efficient. I ordered the kimchi mandu, the pork and chive, and one plate of the steamed ones for the table. Mrs. Cho, these are the lawyers!
     준: 대담한 게 아니라 효율적인 거예요. 김치만두, 돼지고기 부추만두, 그리고 같이 먹을 찐만두 한 접시 시켰어요. 조 사장님, 이분들이 그 변호사님들이에요!
 
-006. CHO: So you're the lawyers. Sit down, because June says you work for free.
-    조 사장: 변호사들이구나. 앉아요. 준이 그러는데 공짜로 일한다며.
+006. CHO: So you're the lawyers. June says you work for free. Sit down, sit down.
+    조 사장: 변호사들이구나. 준이 그러는데 공짜로 일한다며. 앉아요, 앉아.
 
-007. DAN: It's not for free, just for very little, and you can ask my wife about that.
+007. DAN: Not for free, just for very little. You can ask my wife about that.
     댄: 공짜는 아니고요, 아주 조금 받고 해요. 제 아내한테 물어보세요.
 
 008. CHO: That's the same thing. The mandu are not free, but for you, I put extra kimchi.
-    조 사장: 그게 그거지. 만두는 공짜 아니야. 그래도 당신들한텐 김치 더 넣어 줄게.
+    조 사장: 그게 그거지. 만두는 공짜 아니야. 그래도 변호사님들한텐 김치 더 넣어 줄게.
 
-009. AISHA: Ruth told us you chose the place, so why did you pick here?
+009. AISHA: Ruth told us you picked the place. Why here?
     아이샤: 루스가 장소는 준 씨가 골랐다던데, 왜 여기로 했어요?
 
 010. JUNE: There are three reasons: it has the best mandu on Northern Boulevard, Mrs. Cho is from Jeonju like my grandmother, and my parents' salon is right next door.
     준: 이유는 세 가지예요. 노던 대로에서 만두가 제일 맛있고, 조 사장님이 저희 할머니처럼 전주 분이시고, 부모님 가게가 바로 옆이에요.
 
-011. DAN: So you planned for the interview to go badly already, just in case?
-    댄: 그러니까 면접 망칠 때를 벌써 대비한 거예요, 혹시 몰라서?
+011. DAN: So you've already planned for the interview going badly, just in case?
+    댄: 그러니까 면접 망칠 때를 벌써 대비해 둔 거예요, 혹시 몰라서?
 
 012. JUNE: I plan for everything. Okay, so here's the headline. I'm the best paralegal you're going to interview this year, and I'm the only one who sent a video.
     준: 전 모든 걸 계획해요. 자, 헤드라인은 이거예요. 전 올해 두 분이 면접 볼 패럴리걸 중 최고고, 영상 보낸 사람은 저 하나예요.
@@ -56,10 +56,10 @@
 014. JUNE: Only four? I edited it nineteen times, so I was hoping for more.
     준: 네 번밖에요? 전 열아홉 번 편집했는데, 더 보셨길 바랐어요.
 
-015. DAN: Most people send a cover letter, two pages long and very formal, so why did you send a video?
+015. DAN: Most people send a cover letter, two pages long and very formal. Why did you send a video?
     댄: 대부분은 자기소개서를 보내요. 두 장짜리, 아주 격식 있게요. 왜 영상을 보냈어요?
 
-016. JUNE: Because nobody reads cover letters, but everybody watches thirty seconds. And because your center doesn't have a single video on the internet, which I checked.
+016. JUNE: Because nobody reads cover letters, but everybody watches thirty seconds. And because your center doesn't have a single video on the internet. I checked.
     준: 자기소개서는 아무도 안 읽지만, 30초는 다들 보거든요. 그리고 센터 영상이 인터넷에 하나도 없어서요. 제가 확인했어요.
 
 017. AISHA: Does the center have anything at all on the internet?
@@ -101,13 +101,13 @@
 029. CHO: Here's the kimchi, the pork and chive, and the steamed ones, and they're very hot. June, your mother's at the window.
     조 사장: 김치, 돼지고기 부추, 찐만두. 아주 뜨거워. 준, 너희 엄마 창문에 있다.
 
-030. JUNE: Of course she is, but don't wave, because if you wave, she'll come over.
-    준: 당연히 그러시겠죠. 손 흔들지 마세요. 흔들면 건너오세요.
+030. JUNE: Of course she is. Don't wave. If you wave, she'll come over.
+    준: 당연히 그러시겠죠. 손 흔들지 마세요. 흔들면 건너오실 거예요.
 
 031. AISHA: Can I give you a little test? Ruth said we could.
     아이샤: 간단한 시험 하나 봐도 될까요? 루스가 해도 된대요.
 
-032. JUNE: Please, because I love tests, and I was the kid who reminded the teacher about the homework.
+032. JUNE: Please! I love tests. I was the kid who reminded the teacher about the homework.
     준: 해 주세요. 저 시험 좋아해요. 선생님한테 숙제 있다고 알려 주던 애였거든요.
 
 033. AISHA: Explain "habeas corpus" in one sentence, as if you were talking to a twelve-year-old.
@@ -125,7 +125,7 @@
 037. DAN: Page two was mine, I'm afraid.
     댄: 2쪽은 아쉽게도 제가 쓴 거예요.
 
-038. JUNE: I figured, because it had the word "aforementioned," and twelve-year-olds don't know "aforementioned." Neither do most adults.
+038. JUNE: I figured. It had the word "aforementioned," and twelve-year-olds don't know "aforementioned." Neither do most adults.
     준: 그럴 줄 알았어요. "전술한"이라는 단어가 있었거든요. 열두 살은 "전술한"을 몰라요. 어른도 대부분 모르고요.
 
 039. DAN: Okay, it's my turn, and I'm going to ask you something hard. Why do you want to work for almost nothing in a building with no heat?
@@ -140,14 +140,14 @@
 042. JUNE: The headline is, "When I was thirteen, I was my mother's lawyer." The whole story is longer. You might need more mandu.
     준: 헤드라인은 "열세 살 때 전 엄마의 변호사였다."예요. 전체 이야기는 더 길어요. 만두가 더 필요하실 수도 있어요.
 
-043. CHO: More mandu is coming, because I heard.
+043. CHO: More mandu is coming. I heard everything.
     조 사장: 만두 더 나와. 다 들었어.
 
 044. JUNE: She hears everything. Okay, my parents came from Korea in 2005, and my dad drove a delivery van while my mom did nails at a salon in Great Neck, out on Long Island.
     준: 사장님은 다 들으세요. 자, 부모님은 2005년에 한국에서 오셨어요. 아빠는 배달 밴을 몰았고, 엄마는 롱아일랜드 그레이트넥의 네일숍에서 일했어요.
 
-045. AISHA: How long did your mother work there for that owner?
-    아이샤: 어머니는 그 사장 밑에서 얼마나 일하셨어요?
+045. AISHA: How long did your mother work there?
+    아이샤: 어머니는 거기서 얼마나 일하셨어요?
 
 046. JUNE: She worked there four years, eleven hours a day, six days a week, and she got sixty dollars a day, flat, with no overtime and no tips, because the owner kept the tips in a drawer.
     준: 4년이요. 하루 11시간, 일주일에 6일. 하루 60달러 고정이었어요. 초과근무 수당도 팁도 없이요. 사장이 팁을 서랍에 넣어 뒀거든요.
@@ -155,7 +155,7 @@
 047. DAN: Sixty dollars for eleven hours. That's less than six dollars an hour.
     댄: 열한 시간에 60달러. 시간당 6달러도 안 되네요.
 
-048. JUNE: It was five forty-five, because I did the math when I was thirteen, on the back of my homework. The minimum wage was seven twenty-five, and that's when I knew something was wrong.
+048. JUNE: It was five forty-five. I did the math when I was thirteen, on the back of my homework. The minimum wage was seven twenty-five, and that's when I knew something was wrong.
     준: 5달러 45센트였어요. 열세 살 때 숙제 뒷면에 계산해 봤거든요. 최저임금은 7달러 25센트였어요. 그때 뭔가 잘못됐다는 걸 알았죠.
 
 049. AISHA: That's wage theft, which means paying less than the law requires, or keeping money that belongs to the workers.
@@ -185,14 +185,14 @@
 057. AISHA: But you didn't stop, did you?
     아이샤: 그래도 멈추지 않았죠?
 
-058. JUNE: I didn't stop, because I called the investigator every Monday for two years. Her name was Ms. Ferreira, and by the end she knew my voice and would say, "June, the answer is still no news."
-    준: 안 멈췄어요. 2년 동안 매주 월요일 조사관한테 전화했어요. 페레이라 씨였는데, 나중엔 제 목소리를 알아서 "준, 대답은 여전히 소식 없음이야." 하셨어요.
+058. JUNE: I didn't stop. I called the investigator every Monday for two years. Her name was Ms. Ferreira, and by the end she knew my voice and would say, "June, the answer is still no news."
+    준: 안 멈췄어요. 2년 동안 매주 월요일 조사관한테 전화했어요. 페헤이라 씨였는데, 나중엔 제 목소리를 알아서 "준, 대답은 여전히 소식 없음이야." 하셨어요.
 
 059. DAN: And then what happened, after two years of Mondays?
     댄: 2년 동안 월요일마다 그러다가, 그다음엔 어떻게 됐어요?
 
-060. JUNE: And then one Monday, she said, "June, sit down." The state ordered the owner to pay back wages. Eleven thousand four hundred dollars. For my mom and for two other women.
-    준: 그러다 어느 월요일에 "준, 앉아 봐." 하셨어요. 주 정부가 사장한테 밀린 임금을 지급하라고 명령했대요. 1만 1천4백 달러. 저희 엄마랑 다른 여자 두 분 몫까지.
+060. JUNE: And then one Monday, she said, "June, sit down." The state ordered the owner to pay eleven thousand four hundred dollars in back wages, for my mom and two other women.
+    준: 그러다 어느 월요일에 "준, 앉아 봐." 하셨어요. 주 정부가 사장한테 밀린 임금 1만 1천4백 달러를 지급하라고 명령했대요. 저희 엄마랑 다른 여자 두 분 몫까지요.
 
 061. AISHA: Back pay means the money you should have been paid all along.
     아이샤: 체불 임금은 원래 받았어야 했던 돈이에요.
@@ -203,7 +203,7 @@
 063. DAN: She checks the law every single January, by herself?
     댄: 매년 1월마다 직접 법을 확인하신다고요?
 
-064. JUNE: She checks when the minimum wage changes, and she makes me read it to her in Korean, every year at the kitchen table, because it's our tradition.
+064. JUNE: She checks when the minimum wage changes, and she makes me read it to her in Korean, every year at the kitchen table. It's our family tradition.
     준: 최저임금 바뀔 때요. 저한테 한국어로 읽어 달래요. 매년 부엌 식탁에서요. 우리 집 전통이에요.
 
 065. AISHA: That's beautiful, and also very specific, which I love.
@@ -212,7 +212,7 @@
 066. JUNE: So that's the whole story. When I was thirteen, I was my mom's lawyer, and I was terrible at it, and it took two years. I want to learn how to do it faster.
     준: 그게 전체 이야기예요. 열세 살 때 전 엄마의 변호사였고, 형편없었고, 2년이 걸렸어요. 더 빨리 하는 법을 배우고 싶어요.
 
-067. DAN: You weren't terrible at it, June, because you won.
+067. DAN: You weren't terrible at it, June. You won.
     댄: 못한 거 아니에요, 준. 이겼잖아요.
 
 068. JUNE: I won slowly, and slowly is a kind of losing. Ask the women who got evicted while they waited.
@@ -239,13 +239,13 @@
 075. AISHA: Especially not off the record. Off the record is where most lawyers get in trouble.
     아이샤: 비공식이면 더더욱이요. 변호사들은 대개 비공식에서 사고를 쳐요.
 
-076. JUNE: Okay, good answer, because that was my test. If you'd told me, I wouldn't trust you with my mom's story.
+076. JUNE: Okay, good answer. That was my test. If you'd told me, I wouldn't trust you with my mom's story.
     준: 오케이, 좋은 대답이에요. 그게 제 시험이었거든요. 말해 주셨으면 우리 엄마 얘기를 못 맡겼을 거예요.
 
 077. DAN: Wait, you were testing us?
     댄: 잠깐, 우리를 시험한 거예요?
 
-078. JUNE: Everybody tests everybody, Mr. Reardon, because that's how Flushing works.
+078. JUNE: Everybody tests everybody, Mr. Reardon. That's how Flushing works.
     준: 다들 서로 시험해요, 레이든 씨. 플러싱은 그렇게 돌아가요.
 
 079. CHO: June, your mother is coming, and she has her coat on. I tried to stop her.
@@ -260,7 +260,7 @@
 082. DAN: I've never been on TV, but it's very nice to meet you, Mrs. Park.
     댄: 텔레비전엔 나간 적 없어요. 그래도 정말 반갑습니다, 박 여사님.
 
-083. MRS. PARK: June should be pharmacist, because pharmacist is good job, clean and inside and warm.
+083. MRS. PARK: June should be pharmacist. Pharmacist is good job, clean and inside and warm.
     준 엄마: 준은 약사 해야 돼요. 약사가 좋은 직업이야. 깨끗하고, 실내고, 따뜻하고.
 
 084. JUNE: That's one.
@@ -290,13 +290,13 @@
 092. MRS. PARK: She told you? June, why you tell, when it's old story?
     준 엄마: 얘기했어? 준, 왜 말했어, 다 옛날 얘긴데?
 
-093. JUNE: Because it's the reason, Omma, it's the whole reason I want this.
+093. JUNE: Because it's the reason, Omma. It's the whole reason I want this.
     준: 그게 이유니까, 엄마. 내가 이걸 하고 싶은 이유 전부야.
 
 094. MRS. PARK: Okay, you come next door and sit, and I do your hands while I tell you. My English, June fix it.
     준 엄마: 알았어요. 옆집 와서 앉아요. 손 해 주면서 얘기할게. 내 영어는 준이 고쳐 줘.
 
-095. MRS. PARK: Sit here and give me hand — ooh, very bad, because you don't use cream, and lawyers never use cream. Okay, Great Neck, four years, I work hard and I don't complain, because Korean ladies don't complain.
+095. MRS. PARK: Sit here and give me hand — ooh, very bad. You don't use cream, and lawyers never use cream. Okay, Great Neck, four years. I work hard and I don't complain, because Korean ladies don't complain.
     준 엄마: 여기 앉아요. 손 줘. 아이고, 엉망이네. 크림 안 바르지. 변호사들은 크림을 절대 안 발라. 자, 그레이트넥, 4년. 열심히 일하고 불평 안 했어. 한국 아줌마들은 불평 안 해.
 
 096. JUNE: She means she was afraid. If she complained, she thought they'd send us back. We had green cards. She didn't believe it.
@@ -330,15 +330,15 @@
     준 엄마: 해고당했을 때 화장실에서 울었어. 준이 들었지, 들은 거 알아. 다음 날부터 노동부 여자한테 전화해. 2년 동안 매주 월요일. 매주 월요일.
 
 106. AISHA: She told us about that, and about Ms. Ferreira.
-    아이샤: 그 얘기 해 줬어요. 페레이라 씨 얘기도요.
+    아이샤: 그 얘기 해 줬어요. 페헤이라 씨 얘기도요.
 
 107. MRS. PARK: Ms. Ferreira came to the salon opening, and I did her nails free, and every month it's still free, for nine years.
-    준 엄마: 페레이라 씨! 가게 개업식에 왔어. 손톱 공짜로 해 줬지. 9년째 매달, 아직도 공짜야.
+    준 엄마: 페헤이라 씨! 가게 개업식에 왔어. 손톱 공짜로 해 줬지. 9년째 매달, 아직도 공짜야.
 
 108. JUNE: She has the best nails in the New York State Department of Labor.
     준: 뉴욕주 노동부에서 손톱이 제일 예쁜 분이에요.
 
-109. MRS. PARK: Mr. Lawyer, I want pharmacist, because pharmacist is warm. But when nobody listened to me, my daughter listened, and that is her job, not pharmacist. You understand?
+109. MRS. PARK: Mr. Lawyer, I want pharmacist. Pharmacist is warm. But when nobody listened to me, my daughter listened, and that is her job, not pharmacist. You understand?
     준 엄마: 변호사 양반, 난 약사를 원해. 약사는 따뜻하니까. 근데 아무도 내 말 안 들을 때 우리 딸은 들었어. 그게 쟤 일이야, 약사가 아니라. 알아들어요?
 
 110. DAN: I understand completely, Mrs. Park.
@@ -350,11 +350,11 @@
 112. JUNE: Omma, I'm twenty-seven years old.
     준: 엄마, 나 스물일곱이야.
 
-113. MRS. PARK: At twenty-seven, ten o'clock, and at forty, ten o'clock, because this is the rule.
+113. MRS. PARK: When you are twenty-seven, ten o'clock, and when you are forty, ten o'clock. This is the rule.
     준 엄마: 스물일곱이어도 열 시, 마흔이어도 열 시. 이게 규칙이야.
 
-114. DAN: The office closes at six anyway, Mrs. Park, because that's when the heat goes off.
-    댄: 사무실은 어차피 여섯 시에 닫아요, 박 여사님. 그때 난방이 꺼지거든요.
+114. DAN: The office closes at six anyway, Mrs. Park. After six, the building gets too cold.
+    댄: 사무실은 어차피 여섯 시에 닫아요, 박 여사님. 여섯 시 넘으면 건물이 너무 추워지거든요.
 
 115. MRS. PARK: No heat? June, you hear that? No heat, but pharmacy has heat.
     준 엄마: 난방이 없어? 준, 들었어? 난방이 없대. 약국은 난방 있는데.
@@ -380,34 +380,34 @@
 122. AISHA: Me? Oh, no, Mrs. Park, you really don't have to—
     아이샤: 저요? 아, 아니에요, 박 여사님, 진짜 안 해 주셔도—
 
-123. MRS. PARK: Sit down, because in this salon, I am the judge.
+123. MRS. PARK: Sit down. In this salon, I am the judge.
     준 엄마: 앉아. 이 가게에선 내가 판사야.
 
 124. JUNE: She's not kidding, so you'd better sit.
     준: 농담 아니에요. 앉는 게 좋아요.
 
 125. DAN: June, while your mother tortures my colleague, can I ask you something about the job? What's the first thing you'd do on Monday?
-    댄: 준 씨, 어머니가 내 동료를 고문하시는 동안 일에 관해 하나 물어봐도 돼요? 월요일에 제일 먼저 뭘 할 거예요?
+    댄: 준 씨, 어머니가 제 동료를 고문하시는 동안 일에 관해 하나 물어봐도 돼요? 월요일에 제일 먼저 뭘 할 거예요?
 
-126. JUNE: Honestly? I'd fix the account with one post a week, real cases with permission, and short videos, because people should know you exist before they get the eviction notice, not after.
+126. JUNE: Honestly? I'd fix your account: one post a week, real cases with permission, and short videos. People should know you exist before they get the eviction notice, not after.
     준: 솔직히요? 계정을 고칠 거예요. 일주일에 하나씩, 허락받은 실제 사건으로, 짧은 영상으로요. 사람들이 퇴거 통지를 받기 전에 센터가 있다는 걸 알아야 해요. 받고 나서가 아니라.
 
 127. DAN: Ruth might hate that idea, so be ready for a fight.
     댄: 루스는 그 아이디어 싫어할 수도 있어요. 한판 할 준비 해 둬요.
 
-128. JUNE: Ruth doesn't hate it, she's scared of it, and that's different.
-    준: 루스는 싫어하는 게 아니라 무서워하는 거예요. 그건 달라요.
+128. JUNE: Ruth won't hate it. She'll be scared of it, and that's different.
+    준: 루스는 싫어하진 않을 거예요. 무서워하겠죠. 그건 달라요.
 
 129. DAN: And what's the second thing you'd do?
     댄: 그럼 두 번째로 할 일은 뭐예요?
 
-130. JUNE: The second thing is learning everything Marisol knows. Because from what I've heard, if Marisol gets hit by a bus, the whole center stops.
+130. JUNE: The second thing is learning everything Marisol knows. From what I've heard, if Marisol gets hit by a bus, the whole center stops.
     준: 두 번째는 마리솔 씨가 아는 걸 다 배우는 거요. 들은 바로는 마리솔 씨가 버스에 치이면 센터 전체가 멈춘다던데요.
 
-131. DAN: That's true, very true. Oh, that's my phone, and speaking of Marisol, it's her. Hello?
-    댄: 맞아요, 정말 맞아요. 아, 전화 왔네요. 마리솔 얘기 하니까 마리솔이에요. 여보세요?
+131. DAN: That's true, very true. Oh — speaking of Marisol, that's her calling right now. Hello?
+    댄: 맞아요, 정말 맞아요. 아, 마리솔 얘기 하니까 마리솔한테서 전화가 오네요. 여보세요?
 
-132. MARISOL: Dan, sorry to call you on a Saturday, but it's rule one. Gladys Moore called from Walton Avenue, because the boiler died completely last night, and it's not "thinking" anymore, it's dead.
+132. MARISOL: Dan, sorry to call you on a Saturday, but it's rule one. Gladys Moore called from Walton Avenue. The boiler died completely last night, and it's not "thinking" anymore. It's dead.
     마리솔: 댄, 토요일에 전화해서 미안해요. 근데 규칙 하나예요. 월턴 애비뉴의 글래디스 무어가 전화했는데, 어젯밤 보일러가 완전히 죽었대요. "생각 중"이 아니라 죽었어요.
 
 133. DAN: How cold is it inside the building right now?
@@ -440,8 +440,8 @@
 142. MARISOL: Nobody learns everything I know. Tell her to bring gloves.
     마리솔: 내가 아는 걸 다 배우는 사람은 없어요. 장갑 챙기라고 해요.
 
-143. JUNE: Was that about a case? Do we have a case, and is it tomorrow? Because I can do tomorrow.
-    준: 사건 얘기였어요? 우리 사건 생긴 거예요? 내일이에요? 저 내일 돼요.
+143. JUNE: Was that about a case? Do we have a case, and is it tomorrow? I'm totally free tomorrow.
+    준: 사건 얘기였어요? 우리 사건 생긴 거예요? 내일이에요? 저 내일 완전 비어요.
 
 144. DAN: It's a building on Walton Avenue in the Bronx with no heat, forty-two families, and a landlord who is a voicemail.
     댄: 브롱크스 월턴 애비뉴에 있는 건물인데, 난방 없고, 마흔두 가구에, 집주인이 음성사서함이에요.
@@ -449,16 +449,16 @@
 145. JUNE: A landlord who is a voicemail. Okay, so here's the headline. "Forty-Two Families, Zero Heat, One Voicemail."
     준: 음성 사서함인 집주인. 자, 헤드라인은 이거예요. "42가구, 난방 0, 음성 사서함 1."
 
-146. DAN: Not yet, because there are no posts until the tenants say yes. Rule two at our office is that clients have names, so we ask before we use them.
-    댄: 아직은 안 돼요. 세입자들이 허락하기 전엔 게시물 없어요. 우리 사무실 규칙 둘, 의뢰인에겐 이름이 있다. 쓰기 전에 물어봐요.
+146. DAN: Not yet. There are no posts until the tenants say yes. Rule two at our office is that clients have names, so we ask before we use them.
+    댄: 아직은 안 돼요. 세입자들이 허락하기 전엔 게시물 없어요. 우리 사무실 규칙 둘, 의뢰인에겐 이름이 있다. 그러니까 쓰기 전에 물어봐요.
 
-147. JUNE: Got it, so ask first and post after. I'm writing that down.
+147. JUNE: Got it: ask first, and post after. I'm writing that down.
     준: 알겠어요. 먼저 묻고, 나중에 올린다. 적어 둘게요.
 
 148. AISHA: You and I are going to get along just fine, June.
     아이샤: 준, 우리 둘은 아주 잘 지낼 거예요.
 
-149. MRS. PARK: Finished, look how beautiful. Now you can be lawyer with nice hands. June, tomorrow you wear the long underwear, because it's the Bronx.
+149. MRS. PARK: Finished, look how beautiful. Now you can be lawyer with nice hands. June, tomorrow you wear the long underwear. It's the Bronx.
     준 엄마: 다 됐다, 봐, 예쁘지. 이제 손 고운 변호사 할 수 있어. 준, 내일 내복 입어. 브롱크스잖아.
 
 150. JUNE: Omma, I'm twenty-seven. Okay, fine, I'll wear the long underwear.
