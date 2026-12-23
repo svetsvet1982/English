@@ -7,7 +7,7 @@
 > - 배경: 미니애폴리스 호텔 스위트룸(2036년 3월 4일 화 오전 8시) → 같은 호텔 지하 연회실 '상황실'(오후 4시) → 같은 곳, 개표의 밤(밤 9시~11시 30분) → 호텔 연회장 무대 뒤와 무대(자정 직전). 초봄, 미네소타의 눈 녹은 물.
 > - 등장인물: Dan, Owen Gallagher(첫 등장), Aisha, June, Marty, Dev Kapoor, Lily Tran, Agent Dana Whitfield, Elena, Ben(전화), Gov. Isabel Torres(전화), Sen. Raymond Cole(전화), Sam(문자), AUDIENCE
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "Super Tuesday", "winner-take-all", "district-level delegates", "the delegate count", "automatic delegates", "a contested convention", "a second ballot", "the magic number", "too early to call", "Shorter. Always shorter."
+> - 이번 화의 핵심 표현: "Super Tuesday", "winner-take-all", "by congressional district", "the delegate count", "automatic delegates", "a contested convention", "a second ballot", "too early to call", "mail ballots", "Shorter. Always shorter."
 > - 복선/연결: 2화 "세 사람이 그린 지도" · 오언 갤러거 합류 · 레이든 본인도 자동 대의원 · 토레스 3월 18일 애리조나 · 4화 켜진 마이크("모든 마이크는 켜져 있다")
 
 ---
@@ -23,14 +23,14 @@
 003. AISHA: Dan, this is Owen Gallagher, our new speechwriter, who started on Friday. He wrote for the mayor of Chicago for six years.
     아이샤: 댄, 금요일부터 일한 새 연설문 작가 오언 갤러거예요. 시카고 시장 연설을 6년 썼어요.
 
-004. OWEN: It was five years and eleven months, because I left before the six-year speech. Senator, your draft for tonight is four pages, and page four is all explanation.
+004. OWEN: It was five years and eleven months. I left before the six-year speech. Senator, your draft for tonight is four pages, and page four is all explanation.
     오언: 5년 11개월이요. 6주년 연설 전에 그만뒀거든요. 의원님, 오늘 밤 초고가 네 쪽인데 4쪽은 전부 설명이에요.
 
 005. DAN: Page four is always explanation, and my team even has a name for it.
     댄: 4쪽은 늘 설명이에요. 우리 팀이 이름까지 붙였어요.
 
-006. MARTY: We call it "the lawyer page," because it's where applause goes to die.
-    마티: "변호사 페이지"라고 불러. 박수가 죽으러 가는 곳이거든.
+006. MARTY: We call it "the lawyer page." It's where applause goes to die.
+    마티: "변호사 페이지"라고 불러. 박수가 죽으러 가는 곳이지.
 
 007. OWEN: I'm cutting it, and this sentence on page two as well. It has three commas and a semicolon, and nobody has ever cheered for a semicolon.
     오언: 그거 잘라 낼게요. 2쪽 이 문장도요. 쉼표 세 개에 세미콜론 하나인데, 세미콜론에 환호한 사람은 역사상 없어요.
@@ -53,11 +53,11 @@
 013. JUNE: Okay, so here's the headline: our speechwriter edits his own emails about editing.
     준: 자, 헤드라인은 이거예요. 우리 연설문 작가는 편집에 관한 자기 이메일도 편집해요.
 
-014. OWEN: Ms. Park, I've read your headlines since Iowa, and "Reardon Loses Shoe, Finds Voter" was perfect. It was six words, and I was jealous of it for a whole week.
-    오언: 박 씨, 아이오와 때부터 당신 헤드라인 읽었는데, "레이든, 신발 잃고 유권자 찾다"는 완벽했어요. 여섯 단어로요. 일주일 내내 질투했어요.
+014. OWEN: Ms. Park, I've read your headlines since Iowa, and "Reardon Loses Shoe, Finds Voter" was perfect. It was five words, and I was jealous of it for a whole week.
+    오언: 박 씨, 아이오와 때부터 헤드라인 다 읽었는데, "레이든, 신발 잃고 유권자 찾다"는 완벽했어요. 다섯 단어로요. 일주일 내내 질투했어요.
 
-015. JUNE: We never actually used that one, because we saved it.
-    준: 그건 실제로 안 썼어요. 아껴 뒀거든요.
+015. JUNE: We never actually ran that one. We were saving it.
+    준: 그건 실제로 안 썼어요. 아껴 두고 있었거든요.
 
 016. OWEN: I read your saved folder too, and it's the best writing in this building.
     오언: 아껴 둔 폴더도 읽었어요. 이 건물에서 제일 좋은 글이에요.
@@ -71,8 +71,8 @@
 019. DAN: Two pages? I've never given a speech that short in my life.
     댄: 두 쪽이요? 평생 그렇게 짧은 연설은 해 본 적이 없어요.
 
-020. OWEN: You gave one in Iowa, six minutes with no notes. The microphone cut you off, and it was the best thing you ever said, so I want that every time.
-    오언: 아이오와에서 하셨잖아요. 메모 없이 6분. 마이크가 끊겼는데 그게 의원님이 한 말 중 최고였어요. 매번 그걸 원해요.
+020. OWEN: You gave one in Iowa, six minutes with no notes. The microphone cut you off, and it was the best thing you ever said. That's what I want every time.
+    오언: 아이오와에서 하셨잖아요. 메모 없이 6분. 마이크가 끊겼는데 그게 의원님이 한 말 중 최고였어요. 매번 그런 걸 원해요.
 
 021. WHITFIELD: Senator, excuse me. The ballroom has been swept for tonight's twelve hundred people, and it has one stage, two exits, and a kitchen behind the curtain.
     휘트필드: 의원님, 실례합니다. 오늘 밤 1,200명이 들어올 연회장은 수색 완료했습니다. 무대 하나, 출구 둘, 커튼 뒤에 주방이 있습니다.
@@ -86,7 +86,7 @@
 024. WHITFIELD: Sir.
     휘트필드: 안녕하십니까.
 
-025. AISHA: That's the shortest conversation anyone has had in this campaign, so write it down, June.
+025. AISHA: That's the shortest conversation anyone has had in this campaign. Write it down, June.
     아이샤: 이 캠프에서 제일 짧은 대화였어요. 적어 둬요, 준.
 
 026. DEV: Okay, welcome to the war room. It's a basement that used to be a ballroom for weddings, and there's still a disco ball that we can't turn off.
@@ -95,8 +95,8 @@
 027. LILY: I tried, but it's on the same switch as the coffee machine.
     릴리: 해 봤는데 커피 머신이랑 같은 스위치예요.
 
-028. MARTY: Leave it on, because every war room needs a disco ball. In 1988 we had a fish tank, and the fish died before the results came in.
-    마티: 켜 둬. 상황실엔 미러볼이 필요해. 1988년엔 어항이 있었는데 결과 나오기 전에 물고기가 죽었지.
+028. MARTY: Leave it on. Every war room needs a disco ball. In 1988 we had a fish tank, and the fish died before the results came in.
+    마티: 켜 둬. 상황실엔 미러볼이 있어야지. 1988년엔 어항이 있었는데 결과 나오기 전에 물고기가 죽었어.
 
 029. DAN: Dev, walk me through it like I'm a voter instead of a senator.
     댄: 데브, 상원의원 말고 유권자한테 하듯 차근차근 설명해 줘요.
@@ -110,26 +110,26 @@
 032. DEV: In our party, yes, but the other side has some winner-take-all states. Winner-take-all means that if you win by one vote, you get every delegate, and we don't do that.
     데브: 우리 당은 그래요. 근데 저쪽은 승자 독식 주가 좀 있어요. 승자 독식은 한 표 차로 이겨도 대의원을 전부 가져가는 건데, 우린 그렇게 안 해요.
 
-033. DEV: And it's not just statewide, because most delegates are given out by congressional district. You need fifteen percent statewide and fifteen percent in each district separately.
-    데브: 그리고 주 전체만이 아니에요. 대부분의 대의원은 하원 선거구별로 나눠요. 주 전체에서 15%, 각 선거구에서 따로 15%가 필요해요.
+033. DEV: And it's not just statewide. Most delegates are handed out by congressional district, so you need fifteen percent statewide and fifteen percent in each district separately.
+    데브: 그리고 주 전체만이 아니에요. 대부분의 대의원은 하원 선거구별로 나눠요. 그래서 주 전체에서 15%, 각 선거구에서 따로 15%가 필요해요.
 
 034. DAN: So I can lose a state and still win delegates in it.
     댄: 그러니까 주에서 져도 그 주에서 대의원은 딸 수 있다는 거네요.
 
-035. DEV: Exactly, so you can lose Texas by six and win a hundred delegates, or win Vermont by twenty and win nine. Tonight the map will lie to you, but the delegate count won't.
+035. DEV: Exactly. You can lose Texas by six and win a hundred delegates, or win Vermont by twenty and win nine. Tonight the map will lie to you, but the delegate count won't.
     데브: 정확해요. 텍사스에서 6포인트 지고 대의원 백 명을 얻을 수도 있고, 버몬트에서 20포인트 이기고 아홉 명 얻을 수도 있어요. 오늘 밤 지도는 거짓말을 해도 대의원 수는 안 해요.
 
 036. JUNE: "The map will lie." Can I use that one?
     준: "지도는 거짓말을 한다." 그거 써도 돼요?
 
-037. OWEN: No, because it's four words and it sounds like we lost.
-    오언: 안 돼요. 네 단어인데 우리가 진 것처럼 들려요.
+037. OWEN: No. It's short, but it sounds like we lost.
+    오언: 안 돼요. 짧긴 한데 우리가 진 것처럼 들려요.
 
 038. MARTY: He's good, and I hate that he's good. Dev, tell him about the other delegates, the ones nobody understands.
     마티: 잘하네. 잘해서 짜증 나. 데브, 다른 대의원 얘기해 줘. 아무도 이해 못 하는 그 사람들.
 
-039. DEV: Those are automatic delegates, and there are about seven hundred and forty of them: party leaders, governors, and members of Congress. They're not elected in primaries, because they get a vote through their job.
-    데브: 자동 대의원이요. 약 740명인데, 당 지도부, 주지사, 의원들이에요. 경선에서 뽑히는 게 아니라 직책 때문에 표를 받죠.
+039. DEV: Those are automatic delegates, and there are about seven hundred and forty of them: party leaders, governors, and members of Congress. They're not elected in primaries; their job gives them a vote.
+    데브: 자동 대의원이요. 약 740명인데, 당 지도부, 주지사, 의원들이에요. 경선에서 뽑히는 게 아니라 직책 덕분에 표를 갖죠.
 
 040. DAN: Wait, I'm a member of Congress. Am I one of them?
     댄: 잠깐, 나도 의원인데. 나도 그중 하나예요?
@@ -167,17 +167,17 @@
 051. DAN: Ben, quick question: did you know I'm an automatic delegate?
     댄: 벤, 질문 하나. 내가 자동 대의원인 거 알았어요?
 
-052. BEN: Yes, sir, since 2033. I didn't tell you, because you'd want to read the party rules, and they're three hundred pages long.
+052. BEN: Yes, sir, since 2033. I didn't tell you because you'd want to read the party rules, and they're three hundred pages long.
     벤: 네, 의원님, 2033년부터요. 말씀 안 드린 건 당 규칙을 읽고 싶어 하실 텐데, 그게 3백 쪽이라서요.
 
 053. DAN: I'd read them.
     댄: 읽을 거예요.
 
-054. BEN: That's not how a campaign works, sir, so go win.
+054. BEN: That's not how a campaign works, sir. Go win.
     벤: 선거운동은 그렇게 안 굴러갑니다, 의원님. 가서 이기세요.
 
-055. DEV: Polls are closing at eight p.m. Eastern, and here are the first calls. Virginia, Tennessee, and Alabama go to Cole, and North Carolina is too early to call.
-    데브: 동부 시간 오후 8시 투표 마감이고, 첫 판정 나왔어요. 버지니아, 테네시, 앨라배마는 콜이고, 노스캐롤라이나는 판정하기 일러요.
+055. DEV: Polls closed at eight p.m. Eastern, and here are the first calls. Virginia, Tennessee, and Alabama go to Cole, and North Carolina is too early to call.
+    데브: 동부 시간 오후 8시에 투표가 마감됐고, 첫 판정 나왔어요. 버지니아, 테네시, 앨라배마는 콜이고, 노스캐롤라이나는 판정하기 일러요.
 
 056. JUNE: That's three red pins for Cole. Lily, why are his pins red?
     준: 콜 핀 빨간 거 셋이네. 릴리, 왜 콜 핀이 빨간색이야?
@@ -185,7 +185,7 @@
 057. LILY: I ran out of colors, so ours are blue, hers are orange, and his are red. It doesn't mean anything.
     릴리: 색이 모자라서 우리는 파랑, 토레스는 주황, 콜은 빨강이에요. 아무 의미 없어요.
 
-058. MARTY: Everything on a map means something to somebody, so change his pins to green, Lily.
+058. MARTY: Everything on a map means something to somebody. Change his pins to green, Lily.
     마티: 지도 위 모든 건 누군가에겐 의미가 있어. 그 사람 핀 초록으로 바꿔, 릴리.
 
 059. DEV: Massachusetts goes to Reardon, and they called it in four minutes. Vermont is Reardon too, and Maine is too close to call.
@@ -227,8 +227,8 @@
 071. OWEN: Gene Lindgren is right, but only once from the stage, because twice from a stage is a chant.
     오언: 진 린드그렌이 맞아요. 하지만 무대에선 한 번만요. 무대에서 두 번이면 구호예요.
 
-072. AISHA: Facts first. It's ten o'clock, and polls in Texas just closed in El Paso. It's the second biggest prize of the night.
-    아이샤: 사실 먼저. 열 시고, 텍사스 엘패소 투표가 막 끝났어요. 오늘 밤 두 번째로 큰 판이에요.
+072. AISHA: Facts first. It's ten o'clock, and the last polls in Texas just closed, out in El Paso. It's the second biggest prize of the night.
+    아이샤: 사실 먼저. 열 시고, 텍사스 엘패소에서 마지막 투표가 막 끝났어요. 오늘 밤 두 번째로 큰 판이에요.
 
 073. DEV: In the early vote in Texas, Cole has thirty-eight, we have thirty-one, and Torres has twenty-six. Houston is good for us, the border counties are hers, and the Dallas suburbs are his.
     데브: 텍사스 사전 투표는 콜 38, 우리 31, 토레스 26이에요. 휴스턴은 우리한테 좋고, 국경 카운티는 토레스, 댈러스 교외는 콜 거예요.
@@ -257,7 +257,7 @@
 081. DEV: It's because of mail ballots. Californians can mail their ballot on election day, and it still counts if it arrives within a week, and every one is checked by hand, signature by signature.
     데브: 우편 투표 때문이에요. 캘리포니아 사람들은 선거 당일에 보내도 일주일 안에 도착하면 유효하고, 서명 하나하나 손으로 확인해요.
 
-082. ELENA: That's not slow, it's careful, and I'd rather have careful.
+082. ELENA: That's not slow. It's careful, and I'd rather have careful.
     엘레나: 그건 느린 게 아니라 신중한 거야. 난 신중한 게 좋아.
 
 083. DEV: In tonight's early count in California, Torres has thirty-four, we have thirty-two, and Cole has twenty-nine, so it's too early to call. It might be the most important two points of the whole year.
@@ -276,16 +276,16 @@
     데브: 텍사스에서 우린 약 95명, 콜은 약 120명, 토레스는 약 80명이에요. 그러니까 콜은 6포인트 차로 주를 이기고 우리보다 25명 더 가져가는 거예요.
 
 088. DAN: Only twenty-five. The headline will say he won Texas, but the math says he won twenty-five people.
-    댄: 겨우 25명. 헤드라인은 그가 텍사스를 이겼다고 하겠지만, 계산은 25명을 이겼다고 하네.
+    댄: 겨우 25명. 헤드라인은 콜이 텍사스를 이겼다고 하겠지만, 계산으로는 25명을 이긴 거네.
 
 089. JUNE: The headline will say he won eight states, and he did win eight states.
     준: 헤드라인은 콜이 8개 주를 이겼다고 할 거예요. 실제로 이겼고요.
 
-090. OWEN: Then don't fight the headline, make your own: "We're still here, and we're closer."
+090. OWEN: Then don't fight the headline. Make your own: "We're still here, and we're closer."
     오언: 그럼 헤드라인이랑 싸우지 말고 직접 만드세요. "우린 아직 여기 있고, 더 가까워졌다."
 
-091. JUNE: That's seven words, Owen, and headlines are my job.
-    준: 그거 일곱 단어예요, 오언. 헤드라인은 내 일이에요.
+091. JUNE: That's six words, Owen, and headlines are my job.
+    준: 그거 여섯 단어예요, 오언. 헤드라인은 내 일이에요.
 
 092. OWEN: Then cut it to five, and it's yours.
     오언: 그럼 다섯 단어로 줄이세요. 당신 거예요.
@@ -296,8 +296,8 @@
 094. OWEN: You win, and I'm putting it in the speech.
     오언: 이겼어요. 연설에 넣을게요.
 
-095. DEV: It's eleven-thirty, so here's the night. Cole won eight states, and we won four: Massachusetts, Vermont, Minnesota, and Maine, which they just called. Torres won Colorado and Utah, and she's leading California.
-    데브: 열한 시 반이니 오늘 밤 정리할게요. 콜이 8개 주, 우리는 매사추세츠, 버몬트, 미네소타, 그리고 방금 판정 난 메인까지 넷이에요. 토레스는 콜로라도와 유타를 이겼고 캘리포니아 선두예요.
+095. DEV: It's eleven-thirty. Here's the night: Cole won eight states, and we won four, Massachusetts, Vermont, Minnesota, and Maine, which they just called. Torres won Colorado and Utah, and she's leading California.
+    데브: 열한 시 반이에요. 오늘 밤 정리할게요. 콜이 8개 주, 우리는 매사추세츠, 버몬트, 미네소타, 그리고 방금 판정 난 메인까지 넷이에요. 토레스는 콜로라도와 유타를 이겼고 캘리포니아 선두예요.
 
 096. DEV: My best estimate of the delegates, with California still counting, is that Cole has about seven hundred, we have about six hundred and ten, and Torres has about five hundred.
     데브: 캘리포니아 개표 중인 상태에서 제 최선의 추정치는 콜 약 7백, 우리 약 610, 토레스 약 5백이에요.
@@ -344,19 +344,19 @@
 110. DAN: Tell her I'm still working on it. Good night, Governor.
     댄: 아직 노력 중이라고 전해 주세요. 잘 자요, 주지사님.
 
-111. LILY: Senator Cole is on line two, and he waited for her to hang up, because he always knows.
+111. LILY: Senator Cole is on line two. He waited for her to hang up; he always knows.
     릴리: 콜 상원의원 2번 라인이요. 토레스가 끊을 때까지 기다렸대요. 늘 알아요.
 
 112. COLE: Dan, I won eight states, but I'll let you do the math, since you're the lawyer.
     콜: 댄, 난 8개 주를 이겼지만 계산은 자네한테 맡기지. 변호사잖나.
 
-113. DAN: You won eight states and you're about ninety delegates ahead, Senator, so congratulations on a real lead.
+113. DAN: You won eight states and you're about ninety delegates ahead, Senator. Congratulations on a real lead.
     댄: 8개 주에 대의원 약 90명 앞서셨네요, 의원님. 진짜 선두예요, 축하드려요.
 
 114. COLE: It's a lead, but it's not a majority. You know the rules about the second ballot, and I've been on the rules committee since 2014.
     콜: 선두지만 과반은 아니야. 2차 투표 규칙 알지. 난 2014년부터 규칙위원회에 있었어.
 
-115. DAN: I know, because Marty says that on a second ballot, lunch wins.
+115. DAN: I know. Marty says that on a second ballot, lunch wins.
     댄: 알아요. 마티가 2차 투표에선 점심이 이긴대요.
 
 116. COLE: Marty Goldstein is a wise man, so tell him I'm buying.
@@ -371,11 +371,11 @@
 119. DAN: You cut the lawyer page.
     댄: 변호사 페이지 잘랐네요.
 
-120. OWEN: I cut the lawyer page, two adjectives, and a joke about Vermont that only Vermont would like, so what's left is true and short.
+120. OWEN: I cut the lawyer page, two adjectives, and a joke about Vermont that only Vermont would like. What's left is true and short.
     오언: 변호사 페이지, 형용사 두 개, 버몬트만 좋아할 버몬트 농담을 잘랐어요. 남은 건 사실이고 짧아요.
 
 121. WHITFIELD: Sir, you'll go up the six steps at stage left, and when you're done, you come back the same way instead of through the crowd.
-    휘트필드: 의원님, 무대 왼쪽 계단 여섯 개로 올라가시고, 끝나시면 군중 사이 말고 같은 길로 돌아오십시오.
+    휘트필드: 의원님, 무대 왼쪽 계단 여섯 칸으로 올라가시고, 끝나시면 군중 사이 말고 같은 길로 돌아오십시오.
 
 122. DAN: In Iowa, I always went through the crowd.
     댄: 아이오와에선 늘 군중 사이로 갔는데요.
@@ -404,8 +404,8 @@
 130. AUDIENCE: Boo!
     청중: 우우!
 
-131. DAN: No, don't boo, because he earned them. Governor Torres had a big night out West too, and in this party nobody wins by booing.
-    댄: 아니요, 야유하지 마세요. 그분이 얻은 거예요. 토레스 주지사도 서부에서 큰 밤을 보내셨고, 우리 당에선 야유로 이기는 사람 없어요.
+131. DAN: No, please don't boo. He earned those states. Governor Torres had a big night out West too, and in this party nobody wins by booing.
+    댄: 아니요, 야유하지 마세요. 그분이 얻은 주들이에요. 토레스 주지사도 서부에서 큰 밤을 보내셨고, 우리 당에선 야유로 이기는 사람 없어요.
 
 132. AUDIENCE: Okay, okay, we'll stop booing for you!
     청중: 알았어요, 알았어요, 야유 그만할게요!
@@ -437,8 +437,8 @@
 141. JUNE: They're chanting my headline, Owen, and those are my three words.
     준: 내 헤드라인을 외치고 있어요, 오언. 저거 내 세 단어예요.
 
-142. OWEN: I told you that twice from a stage is a chant.
-    오언: 무대에서 두 번이면 구호라고 했잖아요.
+142. OWEN: I told you: say it twice from a stage, and it's a chant.
+    오언: 무대에서 두 번 말하면 구호라고 했잖아요.
 
 143. DAN: How was it? Was it too long?
     댄: 어땠어요? 너무 길었어요?
