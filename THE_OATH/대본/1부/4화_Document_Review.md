@@ -17,7 +17,7 @@
 001. NEIL: Welcome to the thirty-first floor, Mr. Reardon, and please mind the cables and the smell. We ordered Thai food on Monday, and the room has decided to keep it.
     닐: 31층에 오신 걸 환영합니다, 레이든 변호사님. 케이블이랑 냄새 조심하세요. 월요일에 태국 음식을 시켰는데, 방이 그 냄새를 간직하기로 했나 봐요.
 
-002. DAN: I remember this room, because I spent my first summer here, and there used to be a window.
+002. DAN: I remember this room. I spent my first summer here, and there used to be a window.
     댄: 이 방 기억나요. 첫 여름을 여기서 보냈거든요. 예전엔 창문이 있었는데.
 
 003. NEIL: There's still a window. We put a server rack in front of it. The server rack needed the view more than we did.
@@ -48,16 +48,16 @@
     댄: 그리고 '해당'은 무슨 뜻이지? 새로 온 사람들을 위해서.
 
 012. AISHA: Responsive means it answers one of the other side's document requests. If Ruth asked for it, and it's in our files, it's responsive, and we have to hand it over.
-    아이샤: 상대편 문서 요청 중 하나에 해당한다는 뜻이에요. 루스 변호사가 요청했고 우리 파일에 있으면 관련 문서고, 넘겨야 해요.
+    아이샤: 상대편 문서 요청 중 하나에 해당한다는 뜻이에요. 루스 변호사가 요청했고 우리 파일에 있으면 해당 문서고, 넘겨야 해요.
 
 013. DAN: Unless it's privileged.
     댄: 특권 대상이 아니라면.
 
-014. AISHA: Unless it's privileged, and then we keep it and list it on a privilege log, so the other side knows it exists. That's the deal.
-    아이샤: 특권 문서가 아니라면요. 특권 문서면 우리가 갖고 있고 특권 목록에 올려서, 상대방이 그 존재를 알게 해요. 그게 규칙이에요.
+014. AISHA: Unless it's privileged. Then we keep it and list it on a privilege log so the other side knows it exists. That's the deal.
+    아이샤: 특권 문서가 아니라면요. 특권 문서면 우리가 갖고 있되 특권 목록에 올려서, 상대방이 그 존재를 알게 해요. 그게 규칙이에요.
 
-015. NEIL: That's the deal, because we don't hide things, we just organize them very slowly.
-    닐: 그게 규칙이죠. 우린 숨기지 않아요. 그냥 아주 천천히 정리할 뿐이죠.
+015. NEIL: That's the deal, and we never hide things. We just organize them very slowly.
+    닐: 그게 규칙이죠. 우린 절대 숨기지 않아요. 그냥 아주 천천히 정리할 뿐이죠.
 
 016. DAN: How many hot documents so far?
     댄: 지금까지 핫 문서는 몇 건이에요?
@@ -74,13 +74,13 @@
 020. AISHA: The rest are mine. I asked Neil to send me anything about medical staffing, and I've been going through them since Monday.
     아이샤: 나머진 제가 맡았어요. 닐한테 의료 인력 관련된 건 전부 보내 달라고 해서 월요일부터 보고 있어요.
 
-021. DAN: Since Monday, so tell me honestly, did you sleep at all?
-    댄: 월요일부터? 솔직히 말해 봐, 잠은 잤어?
+021. DAN: Since Monday? Tell me honestly, did you sleep at all this week?
+    댄: 월요일부터? 솔직히 말해 봐, 이번 주에 잠은 잤어?
 
 022. AISHA: I'm a third-year associate, Dan, and we've been over this.
     아이샤: 전 3년 차 어소시에이트예요, 댄. 이 얘기 했잖아요.
 
-023. NEIL: She sleeps here, Mr. Reardon, and I've seen her under the table by the shredder, with a coat over her head, like a witness in a mob movie.
+023. NEIL: She sleeps here, Mr. Reardon. I've seen her under the table by the shredder with a coat over her head, like a witness in a mob movie.
     닐: 여기서 자요, 레이든 변호사님. 제가 봤어요. 파쇄기 옆 테이블 밑에서 코트를 머리에 뒤집어쓰고요. 마피아 영화 속 증인처럼요.
 
 024. AISHA: That happened once, Neil, and it was during a deadline.
@@ -89,7 +89,7 @@
 025. DAN: What's the tone in here? I mean your reviewers. What do they say when they read this stuff all day?
     댄: 여기 분위기는 어때요? 검토하시는 분들이요. 이런 걸 하루 종일 읽으면서 뭐라고 해요?
 
-026. NEIL: Honestly, most of them don't say much, because they get paid by the hour to click boxes, and they're good at not having opinions.
+026. NEIL: Honestly, most of them don't say much. They get paid by the hour to click boxes, and they're good at not having opinions.
     닐: 솔직히요? 대부분 별말 안 해요. 시간당 돈 받고 박스 누르는 사람들이라, 의견 안 갖는 데 능숙하죠.
 
 027. DAN: That's a skill, and not an easy one to learn.
@@ -101,13 +101,13 @@
 029. DAN: Did she?
     댄: 했어요?
 
-030. NEIL: She walked around the block twice, and then she came back and coded another four hundred documents, because that's the job.
-    닐: 블록을 두 바퀴 돌았어요. 그러고 돌아와서 문서 4백 건을 더 코딩했죠. 그게 이 일이에요.
+030. NEIL: She walked around the block twice. Then she came back and coded another four hundred documents. That's the job down here.
+    닐: 블록을 두 바퀴 돌았어요. 그러고 돌아와서 문서 4백 건을 더 코딩했죠. 여기선 그게 일이에요.
 
 031. AISHA: Can we take this upstairs? I don't want to do it in front of the team.
     아이샤: 위층에서 얘기해도 될까요? 팀원들 앞에서는 하기 싫어서요.
 
-032. DAN: Sure. Neil, thank you, and order the team something that isn't Thai, and put it on the Castellan matter.
+032. DAN: Sure. Neil, thank you. Order the team something that isn't Thai, and put it on the Castellan matter.
     댄: 그래. 닐, 고마워요. 팀한테 태국 음식 말고 다른 거 시켜 주세요. Castellan 건으로 달아 두고요.
 
 033. NEIL: Pizza? Can I really bill pizza to a client?
@@ -119,7 +119,7 @@
 035. NEIL: That's beautiful, and that's exactly why you're a partner.
     닐: 아름답네요. 그래서 파트너신 거군요.
 
-036. AISHA: I found fourteen emails, and I printed them, because I wanted you to read them on paper and not on a screen while you're answering texts.
+036. AISHA: I found fourteen emails, and I printed them. I wanted you to read them on paper, not on a screen while you're answering texts.
     아이샤: 이메일 열네 통 찾았어요. 출력했어요. 문자 답장하면서 화면으로 보지 마시고 종이로 읽으셨으면 해서요.
 
 037. DAN: That's a very specific reason, Aisha, even for you.
@@ -128,8 +128,8 @@
 038. AISHA: I've worked with you for three years. It's a very specific problem.
     아이샤: 3년 같이 일했잖아요. 꽤 구체적인 문제예요.
 
-039. DAN: That's fair, so walk me through it from the beginning.
-    댄: 인정. 처음부터 설명해 봐.
+039. DAN: That's fair. Walk me through it from the beginning, one email at a time.
+    댄: 인정. 처음부터 하나씩 설명해 봐.
 
 040. AISHA: They're all from Ron Dwyer, the chief operating officer, between February and April of 2024. They go to the three facility directors and to Beth Carrow, the regional director.
     아이샤: 전부 최고운영책임자 론 드와이어가 2024년 2월부터 4월 사이에 보낸 거예요. 시설 책임자 세 명이랑 지역 책임자 베스 캐로한테 갔고요.
@@ -143,7 +143,7 @@
 043. DAN: No nurses at all?
     댄: 간호사가 아예 없었다고?
 
-044. AISHA: Read the third one, because that's the clearest of them all.
+044. AISHA: Read the third one. It's the clearest of them all.
     아이샤: 세 번째 걸 읽어 보세요. 그게 제일 분명해요.
 
 045. DAN: "Effective Q2, overnight RN coverage at Ridgefield, Carver Point and Stillwater will be discontinued. Overnight medical needs will be handled by MedLink Direct telehealth, with on-site response by security staff."
@@ -152,7 +152,7 @@
 046. AISHA: Security staff means the guards, so if someone has an asthma attack at two in the morning, a guard calls a doctor on a video screen.
     아이샤: 보안 직원이면 경비원이요. 그러니까 누가 새벽 두 시에 천식 발작이 오면, 경비원이 화상 화면으로 의사를 부르는 거예요.
 
-047. DAN: Telehealth isn't unusual, because hospitals use it too, and my wife complains about it every week.
+047. DAN: Telehealth isn't unusual. Hospitals use it too, and my wife complains about it every week.
     댄: 원격진료는 드문 게 아니야. 병원에서도 써. 우리 아내가 매주 불평해.
 
 048. AISHA: Hospitals use it with nurses in the building. Keep going to number nine.
@@ -167,8 +167,8 @@
 051. DAN: Okay.
     댄: 그래.
 
-052. AISHA: Okay? That's it, that's all you're going to say?
-    아이샤: 알았다고요? 그게 다예요? 하실 말씀이 그거뿐이에요?
+052. AISHA: Okay? That's all you're going to say about it?
+    아이샤: 알았다고요? 하실 말씀이 그거뿐이에요?
 
 053. DAN: No, that's not it. Sit down for a second. I want to say something, and I want you to hear it the right way.
     댄: 아니, 그게 다가 아니야. 잠깐 앉아. 할 말이 있는데, 제대로 들어 줬으면 해.
@@ -197,22 +197,22 @@
 061. DAN: Or maybe not, and that's exactly why we find out, instead of guessing. You did your job when you found them, and my job is to understand them before anybody else does.
     댄: 아닐 수도 있지. 그러니까 짐작하지 말고 알아내는 거야. 넌 찾아냈으니 네 일을 한 거고, 내 일은 다른 누구보다 먼저 그걸 이해하는 거야.
 
-062. AISHA: And these go to Ruth, so we're producing them?
-    아이샤: 그럼 이거 루스한테 가는 거죠? 제출하는 거예요?
+062. AISHA: And these go to Ruth? We're producing all fourteen of them?
+    아이샤: 그럼 이거 루스한테 가는 거죠? 열네 통 전부 제출하는 거예요?
 
 063. DAN: Of course we're producing them. They're responsive and they're not privileged. Nobody's hiding anything. We just want to know what they mean before she tells the judge what they mean.
     댄: 당연히 제출하지. 관련 문서고 특권 대상도 아니야. 아무도 아무것도 숨기지 않아. 그쪽이 판사한테 그게 무슨 뜻인지 말하기 전에 우리가 먼저 알고 싶은 것뿐이야.
 
-064. AISHA: Okay, because I really needed to hear you say that.
-    아이샤: 알겠어요. 그 말 꼭 듣고 싶었거든요.
+064. AISHA: Okay. I really needed to hear you say that out loud.
+    아이샤: 알겠어요. 그 말을 직접 꼭 듣고 싶었거든요.
 
 065. DAN: Is that why you printed them? So I'd have to say it out loud?
     댄: 그래서 출력한 거야? 내가 소리 내서 말하게 하려고?
 
-066. AISHA: Partly, and partly it's because my printer at home is broken.
+066. AISHA: Partly. The other part is that my printer at home is broken.
     아이샤: 반은 그래서고, 반은 집 프린터가 고장 나서요.
 
-067. DAN: Let's get some context, so I'm calling Kessler right now.
+067. DAN: Let's get some context. I'm calling Kessler right now.
     댄: 맥락 좀 알아보자. 지금 케슬러한테 전화할게.
 
 068. KESSLER: Dan, is this about the deposition schedule? Because Victoria already sent me four emails about the deposition schedule.
@@ -221,19 +221,19 @@
 069. DAN: It's about Ron Dwyer's emails from 2024 and the overnight nursing change, and I've got Aisha Bellamy here with me.
     댄: 론 드와이어의 2024년 이메일, 야간 간호 인력 변경 건이에요. 아이샤 벨러미도 같이 있어요.
 
-070. KESSLER: Ah, the telehealth transition, and I wondered when those would come up.
+070. KESSLER: Ah, the telehealth transition. I wondered when those emails would come up.
     케슬러: 아, 원격진료 전환이요. 언제 나오나 했어요.
 
 071. DAN: They've come up, and I'd like to understand them before the other side reads them. So what happened?
     댄: 나왔어요. 상대방이 읽기 전에 이해하고 싶습니다. 무슨 일이 있었던 거죠?
 
-072. KESSLER: What happened is industry standard, Dan. Half the facilities in the country moved to telehealth overnight in the last five years. It's cheaper and frankly, the doctors on the screen are better trained than a night nurse.
+072. KESSLER: What happened is industry standard, Dan. Half the facilities in the country moved to telehealth overnight in the last five years. It's cheaper, and frankly, the doctors on the screen are better trained than a night nurse.
     케슬러: 업계 표준을 따른 거예요, 댄. 지난 5년 사이에 전국 시설 절반이 야간에 원격진료로 바꿨어요. 더 싸고, 솔직히 화면 속 의사들이 야간 간호사보다 훈련도 더 잘 받았고요.
 
 073. DAN: So when you say "industry standard," you mean everybody does it?
     댄: '업계 표준'이라는 건, 다들 그렇게 한다는 뜻이에요?
 
-074. KESSLER: Everybody does it, and the federal contract allows it, because our contracting officer signed off. We have the letter, and I'll send it to you.
+074. KESSLER: Everybody does it, and the federal contract allows it. Our contracting officer signed off. We have the letter, and I'll send it to you.
     케슬러: 다들 하고, 연방 계약상으로도 허용돼요. 계약 담당관이 승인했어요. 그 서한이 있으니 보내 드릴게요.
 
 075. AISHA: Mr. Kessler, can I ask about the "security staff" part? Were the guards trained for medical emergencies?
@@ -269,8 +269,8 @@
 085. DAN: I'm not scared, I'm curious, and in my experience, those turn out to be the same thing about half the time.
     댄: 겁먹은 게 아니라 궁금한 거예요. 제 경험상 그 둘은 절반쯤은 같은 거더라고요.
 
-086. KESSLER: Then I'll make you less curious, and we'll talk soon.
-    케슬러: 그럼 덜 궁금하게 해 드리죠. 곧 통화해요.
+086. KESSLER: Then I'll make you less curious. We'll talk soon, Dan.
+    케슬러: 그럼 덜 궁금하게 해 드리죠. 곧 통화해요, 댄.
 
 087. AISHA: "Within the contract's limits." That's not what the sentence says.
     아이샤: '계약 한도 안에서.' 문장은 그렇게 안 말하는데요.
@@ -281,7 +281,7 @@
 089. AISHA: That's a very comfortable space for a lawyer to live in.
     아이샤: 변호사가 살기엔 아주 편한 공간이네요.
 
-090. DAN: It's not comfortable, it's just familiar, like the coffee at Gus's.
+090. DAN: It's not comfortable. It's just familiar, like the coffee at Gus's.
     댄: 편한 게 아니라 익숙한 거야. 거스네 커피처럼.
 
 091. AISHA: I don't know who Gus is, but I'm guessing he's from Queens.
@@ -317,7 +317,7 @@
 101. AISHA: You're still here, even though everyone on this floor went home hours ago.
     아이샤: 아직 계시네요. 이 층 사람들은 몇 시간 전에 다 갔는데.
 
-102. DAN: So are you, and it's nine-thirty, so what happened to "home is a rumor"?
+102. DAN: So are you, and it's nine-thirty. What happened to "home is a rumor"?
     댄: 너도 그렇잖아. 아홉 시 반이야. "집은 소문"은 어떻게 된 거야?
 
 103. AISHA: The rumor got worse. Kessler sent the contracting officer's letter. It's one paragraph, and it doesn't say anything about nurses. It just says the contract price was adjusted.
@@ -335,10 +335,10 @@
 107. AISHA: Can I ask about that frame on your wall, the one next to the window?
     아이샤: 저거 여쭤봐도 돼요? 벽에, 창문 옆에 있는 액자요.
 
-108. DAN: That's my bar admission, the certificate from the Appellate Division, and you have one too, somewhere.
+108. DAN: That's my bar admission certificate from the Appellate Division. You have one too, somewhere.
     댄: 변호사 자격증이야. 항소법원에서 받은 거. 너도 어딘가에 있을 거야.
 
-109. AISHA: Mine's in a drawer with my tax returns. Most partners hang their diplomas from Columbia or Harvard, but you hung the bar certificate, so why?
+109. AISHA: Mine's in a drawer with my tax returns. Most partners hang their diplomas from Columbia or Harvard, but you hung your bar certificate. Why?
     아이샤: 제 건 세금 신고서랑 같이 서랍에 있어요. 파트너들은 대부분 컬럼비아나 하버드 졸업장을 거는데, 변호사님은 자격증을 거셨잖아요. 왜요?
 
 110. DAN: Because the diploma says I went to school. The certificate says I took an oath. They're not the same thing.
@@ -365,10 +365,10 @@
 117. AISHA: What does he say?
     아이샤: 뭐라고 하세요?
 
-118. DAN: Usually that I'm working too late. But it's your turn, because you said you'd tell me some other time, when it's not billable, and it's nine-thirty and I stopped billing an hour ago.
+118. DAN: Usually that I'm working too late. But it's your turn. You said you'd tell me some other time, when it's not billable. It's nine-thirty, and I stopped billing an hour ago.
     댄: 보통은 너무 늦게까지 일한다고 하시지. 근데 이제 네 차례야. 청구 시간 아닐 때 말해 준다고 했잖아. 아홉 시 반이고, 난 한 시간 전에 청구 끝냈어.
 
-119. AISHA: My mother was a nurse at Harlem Hospital for thirty years, mostly on nights, because she worked nights so she could be home when I got out of school.
+119. AISHA: My mother was a nurse at Harlem Hospital for thirty years, mostly on nights. She worked nights so she could be home when I got out of school.
     아이샤: 저희 엄마가 할렘 병원에서 30년 간호사였어요. 주로 밤 근무요. 제가 학교 끝날 때 집에 있으려고 밤에 일하셨어요.
 
 120. DAN: Ah.
@@ -386,7 +386,7 @@
 124. DAN: You can read as both. Most good lawyers do. They just don't admit it in meetings.
     댄: 둘 다로 읽어도 돼. 좋은 변호사는 대부분 그래. 회의에서 인정을 안 할 뿐이지.
 
-125. AISHA: My mother had a rule for that, too, which she said every night before her shift: facts first. Feelings after.
+125. AISHA: My mother had a rule for that, too. She said it every night before her shift: facts first. Feelings after.
     아이샤: 엄마는 그것도 규칙이 있었어요. 매일 밤 근무 전에 하던 말이요. 사실 먼저, 감정은 나중에.
 
 126. DAN: That's a good rule.
@@ -395,29 +395,29 @@
 127. AISHA: It's a nurse's rule. You check the pulse before you panic. So I'm checking the pulse. And the pulse says the company's explanation doesn't match its own documents.
     아이샤: 간호사 규칙이에요. 당황하기 전에 맥박부터 확인하라는 거죠. 그래서 맥박을 확인하는 중이에요. 그런데 맥박이 말하길, 회사 설명이 회사 문서랑 안 맞아요.
 
-128. DAN: Not yet, because the pulse says we don't have all the information yet, and that's different.
-    댄: 아직은 아니야. 맥박이 말해 주는 건 아직 정보가 다 없다는 거야. 그건 다른 얘기야.
+128. DAN: Not yet, Aisha. The pulse says we don't have all the information yet, and that's different.
+    댄: 아직은 아니야, 아이샤. 맥박이 말해 주는 건 아직 정보가 다 없다는 거야. 그건 다른 얘기야.
 
-129. AISHA: Okay, not yet, but can I keep looking into it?
+129. AISHA: Okay, not yet. But can I keep looking into it?
     아이샤: 알겠어요, 아직은요. 계속 파 봐도 돼요?
 
 130. DAN: You're on the case. Looking is literally your job. Just don't sleep under the table again.
     댄: 넌 이 사건 담당이야. 찾는 게 말 그대로 네 일이야. 그냥 테이블 밑에서 또 자지만 마.
 
-131. AISHA: No promises, but good night, Dan.
-    아이샤: 약속은 못 해요. 안녕히 가세요, 댄.
+131. AISHA: No promises, but I'll try to sleep in an actual bed. Good night, Dan.
+    아이샤: 약속은 못 해요. 그래도 진짜 침대에서 자 볼게요. 안녕히 가세요, 댄.
 
 132. DAN: Good night.
     댄: 잘 가.
 
-133. AISHA: Sorry, I'm back, because I was in the elevator and something was bothering me, so I opened the review platform on my phone.
-    아이샤: 죄송해요, 다시 왔어요. 엘리베이터에 있는데 뭔가 걸려서, 휴대폰으로 검토 플랫폼을 열어 봤어요.
+133. AISHA: Sorry, I'm back. Something was bothering me in the elevator, so I opened the review platform on my phone.
+    아이샤: 죄송해요, 다시 왔어요. 엘리베이터에서 뭔가 걸려서, 휴대폰으로 검토 플랫폼을 열어 봤어요.
 
-134. DAN: You opened it in the elevator, of course you did.
-    댄: 엘리베이터에서 열었다고. 당연히 그랬겠지.
+134. DAN: You opened it in the elevator at nine-thirty at night. Of course you did.
+    댄: 밤 아홉 시 반에 엘리베이터에서 열었다고. 당연히 그랬겠지.
 
-135. AISHA: It's email number twelve, from Dwyer to Beth Carrow in March 2024, which I read this afternoon, but I didn't think about the last line until just now.
-    아이샤: 12번 이메일이요. 드와이어가 베스 캐로우한테 2024년 3월에 보낸 거요. 오후에 읽었는데, 마지막 줄은 방금에서야 생각났어요.
+135. AISHA: It's email number twelve, from Dwyer to Beth Carrow in March 2024. I read it this afternoon, but I didn't think about the last line until just now.
+    아이샤: 12번 이메일이요. 드와이어가 베스 캐로한테 2024년 3월에 보낸 거요. 오후에 읽었는데, 마지막 줄은 방금에서야 생각났어요.
 
 136. DAN: What's the last line?
     댄: 마지막 줄이 뭔데?
@@ -428,7 +428,7 @@
 138. DAN: Project Thrift.
     댄: Project Thrift.
 
-139. AISHA: Thrift, like saving money or being careful with money, so have you ever heard that name?
+139. AISHA: Thrift, as in saving money, being careful with money. Have you ever heard that name?
     아이샤: 스리프트. 돈을 아낀다, 돈을 조심해서 쓴다는 뜻이요. 그 이름 들어 보신 적 있어요?
 
 140. DAN: Never, not in the meeting and not in any of the briefing materials Kessler sent over.
@@ -437,7 +437,7 @@
 141. AISHA: And "Martin" has to be Martin Kessler, the general counsel.
     아이샤: 그리고 '마틴'은 법무총괄 마틴 케슬러겠죠.
 
-142. DAN: Probably, but is the memo itself in the review set?
+142. DAN: Probably. But is the memo itself in the review set?
     댄: 아마도. 근데 그 메모 자체가 검토 대상에 있어?
 
 143. AISHA: That's the second thing. I searched for it. There's a document with the title "Project Thrift" in Dwyer's custodial file. But it's locked.
