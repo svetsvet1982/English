@@ -7,7 +7,7 @@
 > - 배경: 디트로이트 호텔 스위트, 토론 준비(2035년 9월 19일 수 오후 2시) → 디트로이트 폭스 극장 무대 뒤(저녁 7시 30분) → 폭스 극장 토론 무대(밤 8시~10시) → 극장 지하 스핀 룸(밤 10시 15분). 초가을.
 > - 등장인물: Dan, Aisha, June, Marty, Zoe, Dev Kapoor, Sen. Raymond Cole, Gov. Isabel Torres, Jonathan Pierce, FOUNDER, Jessica Lund(진행자, 새 단역), Marcus Bell(진행자, 새 단역), Rebecca Stone, AUDIENCE
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "podium placement", "speaking time", "rebuttal", "get named", "lightning round", "a show of hands", "the spin room", "the electric bill", "Hope is not a plan.", "Let me say it plain."
+> - 이번 화의 핵심 표현: "podium placement", "with interest", "rebuttal", "get named", "lightning round", "a show of hands", "the spin room", "the electric bill", "Hope is not a plan.", "Let me say it plain."
 > - 복선/연결: 9화 토론 자격 · 2화 콜의 "전등 스위치" · 8부 5화 매캘리스터 "Hope is not a plan." · 12화 콜 측 캐슬런 공격 · 11화 토레스와의 호텔 바
 
 ---
@@ -47,8 +47,8 @@
 011. MARTY: Do the math, kid. Ten people get a hundred minutes, so if it's fair, you get ten minutes, but it's never fair.
     마티: 계산해 봐, 얘야. 열 명이 100분이야. 공평하면 10분씩인데, 절대 공평하지 않아.
 
-012. DEV: Podium placement goes by the polls, with the highest in the middle, so Cole is center.
-    데브: 연단 배치는 여론조사순이에요. 제일 높은 사람이 가운데요. 콜이 중앙이에요.
+012. DEV: Podium placement goes by the polls, with the highest in the middle. That puts Cole at center.
+    데브: 연단 배치는 여론조사순이에요. 제일 높은 사람이 가운데요. 그래서 콜이 중앙이에요.
 
 013. DAN: And where does that leave me on the stage?
     댄: 그럼 난 무대 어디쯤이야?
@@ -62,8 +62,8 @@
 016. DEV: It's the man nobody can pronounce. He's at one point one percent, and he almost didn't make it.
     데브: 아무도 이름 발음 못 하는 그 사람이요. 1.1%라서 하마터면 못 들어올 뻔했어요.
 
-017. AISHA: Here's the problem with the edge: the moderators look at the middle and so do the cameras, so you'll get the fewest questions.
-    아이샤: 가장자리의 문제는 이거예요. 진행자들도 가운데를 보고 카메라도 가운데를 봐요. 그래서 질문을 제일 적게 받을 거예요.
+017. AISHA: Here's the problem with the edge: the moderators look at the middle, and so do the cameras. You'll get the fewest questions.
+    아이샤: 가장자리의 문제는 이거예요. 진행자들도 가운데를 보고 카메라도 가운데를 봐요. 질문을 제일 적게 받을 거예요.
 
 018. DAN: So how am I supposed to get more time than that?
     댄: 그럼 어떻게 그것보다 시간을 더 받아요?
@@ -74,20 +74,20 @@
 020. ZOE: Thirty seconds for what, exactly, Marty?
     조이: 정확히 뭘 하는 30초예요, 마티?
 
-021. MARTY: It's to answer, and that's called a rebuttal. So the trick is to make someone attack you.
-    마티: 대답하는 30초. 그걸 반론이라고 해. 그러니까 요령은 누가 널 공격하게 만드는 거야.
+021. MARTY: To answer back. That's called a rebuttal, and the trick is to make someone attack you.
+    마티: 받아치는 30초. 그걸 반론이라고 해. 그러니까 요령은 누가 널 공격하게 만드는 거야.
 
 022. ZOE: That's insane. You want people to attack you?
     조이: 말도 안 돼. 사람들이 공격하길 바란다고요?
 
-023. MARTY: In a ten-person debate, being ignored is worse than being attacked. Ignored means dead. Attacked means alive.
-    마티: 열 명짜리 토론에선 무시당하는 게 공격당하는 것보다 나빠. 무시는 죽음이고, 공격은 살아 있다는 뜻이야.
+023. MARTY: In a ten-person debate, being ignored is worse than being attacked. Ignored means you're dead, and attacked means you're alive.
+    마티: 열 명짜리 토론에선 무시당하는 게 공격당하는 것보다 나빠. 무시당하면 죽은 거고, 공격당하면 살아 있는 거야.
 
 024. DAN: I'm not going to start a fight with Ray Cole just to get thirty seconds.
     댄: 30초 받으려고 레이 콜이랑 싸움 걸진 않을 거예요.
 
-025. MARTY: I know, and I'm not asking you to, because somebody will attack you anyway. It'll probably be Pierce, so be ready.
-    마티: 알아. 그러라는 거 아니야. 어차피 누군가 널 공격할 테니까. 아마 피어스일 거야. 준비해 둬.
+025. MARTY: I know, and I'm not asking you to. Somebody will attack you anyway, and it'll probably be Pierce. Be ready.
+    마티: 알아. 그러라는 거 아니야. 어차피 누군가 널 공격할 거고, 아마 피어스일 거야. 준비해 둬.
 
 026. JUNE: And then there's the lightning round, where they ask a yes-or-no question by a show of hands. Everybody raises their hand or doesn't.
     준: 그리고 번개 라운드가 있어요. 예/아니요 질문을 손 들기로 해요. 다들 손을 들거나 안 들거나요.
@@ -104,7 +104,7 @@
 030. DAN: One blank sheet is my favorite kind of page these days.
     댄: 빈 종이 한 장이라. 요즘 내가 제일 좋아하는 종류의 페이지네.
 
-031. MARTY: Don't get cute, because Rebecca's read your memoir draft, and she'll ask about that page.
+031. MARTY: Don't get cute. Rebecca's read your memoir draft, and she'll ask about that page.
     마티: 잘난 척하지 마. 레베카가 네 회고록 초고를 읽었어. 그 페이지에 대해 물을 거야.
 
 032. ZOE: Okay, try again: the biggest problem, sixty seconds, one problem. Go.
@@ -113,11 +113,11 @@
 033. DAN: The biggest problem is that people don't believe the government sees them, and everything else comes after that.
     댄: 가장 큰 문제는 사람들이 정부가 자기를 본다고 믿지 않는다는 거예요. 다른 건 다 그다음이에요.
 
-034. JUNE: That was nineteen seconds, so you have forty-one left.
+034. JUNE: That was nineteen seconds. You have forty-one left.
     준: 19초예요. 41초 남았어요.
 
-035. DAN: Then I'll use them. Destiny carried eighteen hundred plates in Cedar Rapids, and nobody said her name, while Gene asked a question for forty-seven years, and nobody answered. I want a government that says the name and answers the question.
-    댄: 그럼 쓸게요. 데스티니는 시더래피즈에서 1,800접시를 날랐는데 아무도 이름을 안 불렀어요. 진은 47년 동안 질문했는데 아무도 대답 안 했고요. 전 이름을 부르고 질문에 대답하는 정부를 원해요.
+035. DAN: Then I'll use them. Destiny carried eighteen hundred plates in Cedar Rapids, and nobody said her name. Gene asked the same question for forty-seven years, and nobody answered him. I want a government that says the name and answers the question.
+    댄: 그럼 쓸게요. 데스티니는 시더래피즈에서 1,800접시를 날랐는데 아무도 이름을 안 불렀어요. 진은 47년 동안 같은 질문을 했는데 아무도 대답 안 했고요. 전 이름을 부르고 질문에 대답하는 정부를 원해요.
 
 036. JUNE: That was fifty-four seconds. Okay, that's the one.
     준: 54초예요. 좋아요, 바로 그거예요.
@@ -125,19 +125,19 @@
 037. ZOE: That answered the question, so I'm checking the box.
     조이: 질문에 대답했어. 칸에 체크할게.
 
-038. TORRES: Senator, there are nine podiums down and one to go. They put me in the middle, because I'm the woman from the border state.
-    토레스: 의원님, 연단 아홉 개 지나서 하나 남았네요. 저는 국경 주에서 온 여자라서 가운데 세웠대요.
+038. TORRES: Senator, I walked past nine podiums to find you. They put me in the middle for being the woman from the border state.
+    토레스: 의원님, 연단 아홉 개를 지나서 찾아왔어요. 저는 국경 주에서 온 여자라서 가운데 세웠대요.
 
-039. DAN: Governor, they put me on the end, because I'm at three percent.
+039. DAN: Governor, they put me on the end for being at three percent.
     댄: 주지사님, 전 3%라서 끝에 세웠대요.
 
-040. TORRES: Three is a real number, and nine is a real number, but thirty-six is a marching band. Have you seen the lights? You can't see anybody, so it's like talking to the sun.
-    토레스: 3은 진짜 숫자예요. 9도 진짜 숫자고요. 36은 악대예요. 조명 보셨어요? 아무도 안 보여요. 태양한테 말하는 것 같아요.
+040. TORRES: Three is a real number, and nine is a real number, but thirty-six is a marching band. Have you seen the lights? You can't see anybody out there. It's like talking to the sun.
+    토레스: 3은 진짜 숫자예요. 9도 진짜 숫자고요. 36은 악대예요. 조명 보셨어요? 거기선 아무도 안 보여요. 태양한테 말하는 것 같아요.
 
 041. DAN: My wife told me to find one face, but I won't be able to see her.
     댄: 아내가 얼굴 하나를 찾으라고 했는데, 아내가 안 보이겠네요.
 
-042. TORRES: Also, never drink the water they give you, because it's warm. It's always warm.
+042. TORRES: Also, never drink the water they give you. It's warm, and it's always warm.
     토레스: 그리고 거기서 주는 물은 절대 마시지 마세요. 미지근해요. 늘 미지근해요.
 
 043. DAN: Thanks for the tip, Governor.
@@ -146,7 +146,7 @@
 044. TORRES: Then find the camera's red light, and talk to it like it's your mother. That's what I do, and since my mother is very critical, it works.
     토레스: 그다음엔 카메라 빨간 불을 찾아서 어머니라고 생각하고 말하세요. 저는 그렇게 해요. 우리 엄마가 엄청 깐깐하셔서 효과가 있어요.
 
-045. PIERCE: Senator Reardon, good luck tonight, since you're going to need it on the edge.
+045. PIERCE: Senator Reardon, good luck tonight. You'll need it out on the edge.
     피어스: 레이든 의원님, 오늘 밤 행운을 빌어요. 가장자리에선 운이 필요할 거예요.
 
 046. DAN: Thank you, Mr. Secretary. Are you still refusing the toast?
@@ -159,15 +159,15 @@
     창업자: 안녕하세요, 맨 끝 10번 연단이에요. 저랑 의원님이네요, 세상의 끝에서.
 
 049. DAN: It's good to see you. My communications director sends her regards, and she practiced your name again.
-    댄: 반가워요. 우리 홍보국장이 안부 전하래요. 당신 이름을 또 연습했대요.
+    댄: 반가워요. 우리 홍보국장이 안부 전하래요. 그쪽 이름을 또 연습했대요.
 
-050. FOUNDER: Tell her she's still the only one, because not even the moderators can do it. They're going to call me "and also."
-    창업자: 아직도 그분밖에 없다고 전해 주세요. 진행자들도 못 해요. 저를 "그리고 또"라고 부를 거예요.
+050. FOUNDER: Tell her she's still the only one. Not even the moderators can do it, so they're going to call me "and also."
+    창업자: 아직도 그분밖에 없다고 전해 주세요. 진행자들도 못 해요. 그래서 저를 "그리고 또"라고 부를 거예요.
 
 051. LUND: Good evening from the Fox Theatre in Detroit. I'm Jessica Lund.
     런드: 디트로이트 폭스 극장에서 인사드립니다. 제시카 런드입니다.
 
-052. BELL: And I'm Marcus Bell, with ten candidates and two hours, so let's get started. Senator Cole, you're the frontrunner and the economy is slowing, so what would you do in your first hundred days?
+052. BELL: And I'm Marcus Bell. We have ten candidates and two hours, so let's get started. Senator Cole, you're the frontrunner, and the economy is slowing. What would you do in your first hundred days?
     벨: 저는 마커스 벨입니다. 후보 열 명, 두 시간, 시작하겠습니다. 콜 의원님, 선두 주자시고 경제가 둔화되고 있습니다. 첫 100일에 무엇을 하시겠습니까?
 
 053. COLE: Thank you, Marcus. In my first hundred days, I'd do what I've done for twenty-four years, which is sit down with both sides and get things done. Experience matters, and I know where the light switches are.
@@ -206,7 +206,7 @@
 064. BELL: Fair enough, and you have thirty seconds left if you'd like them.
     벨: 일리 있습니다. 원하시면 30초 남았습니다.
 
-065. DAN: I'll give them back, because my daughter says I talk too long. She's in the audience, timing me.
+065. DAN: I'll give them back. My daughter says I talk too long, and she's in the audience timing me.
     댄: 돌려드릴게요. 제 딸이 제가 말이 너무 길대요. 객석에서 시간 재고 있어요.
 
 066. ZOE: That was twenty-nine seconds, which is under. Good.
@@ -218,8 +218,8 @@
 068. PIERCE: Absolutely, and I'll say this. Some people on this stage have spent their careers making excuses for companies that hurt people. Senator Reardon defended Castellan, while I built ships.
     피어스: 당연합니다. 그리고 이 말은 하겠습니다. 이 무대의 어떤 사람들은 사람을 해친 회사들을 변명해 주며 경력을 쌓았죠. 레이든 의원은 캐슬런을 변호했고, 저는 배를 만들었습니다.
 
-069. MARTY: There it is, because he named you. That's thirty seconds, so go, kid.
-    마티: 나왔다. 네 이름 불렀어. 30초야. 가, 얘야.
+069. MARTY: There it is. He just named you, and that gives you thirty seconds.
+    마티: 나왔다. 방금 네 이름 불렀어. 30초 생겼다.
 
 070. LUND: Senator Reardon, you were named, so you have thirty seconds to respond.
     런드: 레이든 의원님, 이름이 언급됐습니다. 30초 반론 시간입니다.
@@ -230,8 +230,8 @@
 072. PIERCE: You quit after you got caught.
     피어스: 들킨 다음에 그만뒀죠.
 
-073. DAN: Nobody caught me, because I refused to sign a lie. You built ships, sir, and I stopped one.
-    댄: 아무도 절 잡지 않았어요. 전 거짓말에 서명하길 거부했습니다. 당신은 배를 만들었고, 저는 배 한 척을 멈춰 세웠죠.
+073. DAN: Nobody caught me. I refused to sign a lie. You built ships, sir, and I stopped one.
+    댄: 아무도 절 잡지 않았어요. 전 거짓말에 서명하길 거부했습니다. 장관님은 배를 만들었고, 저는 배 한 척을 멈춰 세웠죠.
 
 074. AUDIENCE: Ooh!
     청중: 오오!
@@ -239,8 +239,8 @@
 075. ZOE: That was twenty-six seconds, and he answered the question that was asked. The question was "you defended Castellan," and he said yes.
     조이: 26초. 그리고 받은 질문에 대답했어. 질문은 "캐슬런을 변호했다"였고, 아빠는 그렇다고 했어.
 
-076. BELL: Let's turn to foreign policy and Valdoria, where President Draven has troops near the Strait of Kessa. Senator Reardon, you sit on Foreign Relations, so what would you do?
-    벨: 외교 정책, 발도리아로 넘어가겠습니다. 드레이븐 대통령이 케사 해협 근처에 병력을 배치했습니다. 레이든 의원님, 외교위원회 소속이시죠. 어떻게 하시겠습니까?
+076. BELL: Let's turn to foreign policy and Valdoria, where President Draven has troops near the Strait of Kessa. Senator Reardon, you sit on Foreign Relations. What would you do?
+    벨: 외교 정책, 발도리아로 넘어가겠습니다. 드라벤 대통령이 케사 해협 근처에 병력을 배치했습니다. 레이든 의원님, 외교위원회 소속이시죠. 어떻게 하시겠습니까?
 
 077. DAN: First, I wouldn't make a threat I'm not ready to carry out. A general told me at the DMZ two years ago, "Hope is not a plan," so I'd do the boring things first.
     댄: 첫째, 실행할 준비가 안 된 위협은 하지 않겠습니다. 2년 전 비무장지대에서 한 장군이 "희망은 계획이 아니다"라고 했죠. 그래서 지루한 것부터 하겠습니다.
@@ -255,13 +255,13 @@
     댄: 그 해협의 함정들에 계획이 있는지 확인하겠습니다. 그리고 다로보로 통하는 문 하나를 조용히 열어 두겠습니다. 아직 그곳 감옥에 사람들이 있으니까요.
 
 081. LUND: Senator Reardon, a quick follow-up: are you saying you'd talk to Draven directly?
-    런드: 레이든 의원님, 간단한 추가 질문입니다. 드레이븐과 직접 대화하겠다는 말씀입니까?
+    런드: 레이든 의원님, 간단한 추가 질문입니다. 드라벤과 직접 대화하겠다는 말씀입니까?
 
 082. DAN: I'm saying I'd let the right people talk to the right people, quietly.
     댄: 적절한 사람들이 적절한 사람들과 조용히 대화하게 하겠다는 겁니다.
 
 083. COLE: Marcus, if I may, "keep a door open" is not a policy but a hope. I've sat across from men like Draven, and you don't open doors. You hold the line.
-    콜: 마커스, 한마디 하자면, "문을 열어 둔다"는 정책이 아니라 희망입니다. 저는 드레이븐 같은 자들과 마주 앉아 봤습니다. 문을 여는 게 아니라 선을 지켜야 합니다.
+    콜: 마커스, 한마디 하자면, "문을 열어 둔다"는 정책이 아니라 희망입니다. 저는 드라벤 같은 자들과 마주 앉아 봤습니다. 문을 여는 게 아니라 선을 지켜야 합니다.
 
 084. LUND: Senator Reardon, you were named indirectly, so you have thirty seconds.
     런드: 레이든 의원님, 간접적으로 언급되셨습니다. 30초입니다.
@@ -272,13 +272,13 @@
 086. AUDIENCE: Whoa.
     청중: 와.
 
-087. MARTY: He didn't say it was him, and he didn't say Geneva. Good, very good, because the ones who know, know.
+087. MARTY: He didn't say it was him, and he didn't say Geneva. Good, very good. The ones who know, know.
     마티: 자기라고 안 했고, 제네바라고도 안 했어. 좋아, 아주 좋아. 아는 사람은 알거든.
 
-088. LUND: It's time for the lightning round, by show of hands, so please keep your hands up until I say so. Would you sign a bill to raise the federal minimum wage to twenty dollars?
+088. LUND: It's time for the lightning round, by show of hands. Please keep your hands up until I say so. Would you sign a bill to raise the federal minimum wage to twenty dollars?
     런드: 번개 라운드입니다. 손 들기로 하겠습니다. 제가 말할 때까지 손을 들고 계세요. 연방 최저임금을 20달러로 올리는 법안에 서명하시겠습니까?
 
-089. BELL: That's seven hands, with no hand from Senator Cole or Mr. Pierce. Senator Reardon, your hand is halfway up, so what does that mean?
+089. BELL: That's seven hands, with no hand from Senator Cole or Mr. Pierce. Senator Reardon, your hand is halfway up. What does that mean?
     벨: 일곱 명이 손을 드셨습니다. 콜 의원님과 피어스 씨는 안 드셨고요. 레이든 의원님, 손이 반쯤 올라가 있는데, 무슨 뜻입니까?
 
 090. DAN: It means I'd sign a bill that raises it, but I haven't read that bill, and nobody up here has, because it doesn't exist. I don't raise my hand for a bill I haven't read.
@@ -302,13 +302,13 @@
 096. BELL: That's four hands: Senator Reardon, Governor Torres and two others. Senator Cole?
     벨: 네 분입니다. 레이든 의원님, 토레스 주지사님, 그리고 두 분 더. 콜 의원님?
 
-097. COLE: I caddied one summer at a country club, so does that count?
+097. COLE: I caddied one summer at a country club. Does that count?
     콜: 여름 한철 컨트리클럽에서 캐디를 했는데, 그것도 칩니까?
 
 098. AUDIENCE: Ha!
     청중: 하!
 
-099. BELL: Senator Reardon, your hand went up first, so where was it?
+099. BELL: Senator Reardon, your hand went up first. Where did you work?
     벨: 레이든 의원님, 제일 먼저 손을 드셨는데, 어디서 일하셨습니까?
 
 100. DAN: It was the Athena Diner in Astoria, where I was a busboy for four summers at three dollars and ten cents an hour. Gus still says I was the worst busboy in Queens, and my son has the title now.
@@ -317,13 +317,13 @@
 101. LUND: It's time for closing statements, thirty seconds each, going from the edges to the center. Senator Reardon, you're second.
     런드: 마무리 발언입니다. 각자 30초, 가장자리부터 중앙 순서입니다. 레이든 의원님은 두 번째입니다.
 
-102. FOUNDER: Thank you, and I'm the one nobody can pronounce, which is okay, because you'll learn it, just like most people learned how to say "Google." Good night, Detroit.
-    창업자: 고맙습니다. 전 아무도 발음 못 하는 사람이에요. 괜찮아요, 배우게 될 거예요. 다들 "구글"도 배웠잖아요. 안녕히 주무세요, 디트로이트.
+102. FOUNDER: Thank you. I'm the one nobody can pronounce, and that's okay with me. You'll learn it, the same way people learned to say "Google." Good night, Detroit.
+    창업자: 고맙습니다. 전 아무도 발음 못 하는 사람이에요. 전 괜찮아요. 배우게 될 거예요. 다들 "구글"도 배웠잖아요. 안녕히 주무세요, 디트로이트.
 
 103. AUDIENCE: Ha!
     청중: 하!
 
-104. DAN: Thank you. Senator Cole likes to say he knows where the light switches are, and I believe him, because he does.
+104. DAN: Thank you. Senator Cole likes to say he knows where the light switches are, and I believe him, since he really does.
     댄: 고맙습니다. 콜 의원은 전등 스위치가 어디 있는지 안다고 말하길 좋아하죠. 전 그 말을 믿습니다. 정말 아니까요.
 
 105. DAN: Let me say it plain. Everybody on this stage knows where the light switches are, but I want to know who's paying the electric bill. It's you, and a hundred and fifty thousand of you are paying mine. Thank you, Detroit.
@@ -341,8 +341,8 @@
 109. JUNE: Two reporters asked me if the half hand was planned, but nobody plans a half hand.
     준: 기자 두 명이 반쯤 든 손이 계획된 거냐고 물었어요. 반쯤 든 손을 계획하는 사람은 없어요.
 
-110. AISHA: This is the spin room, so facts first. Every campaign sends people down here to tell reporters their candidate won, and that's called spin.
-    아이샤: 여기가 스핀 룸이에요. 사실 먼저. 캠프마다 사람을 보내서 기자들한테 자기 후보가 이겼다고 말해요. 그걸 스핀이라고 해요.
+110. AISHA: Facts first: this is the spin room. Every campaign sends people down here to tell reporters their candidate won, and that's called spin.
+    아이샤: 사실 먼저. 여기가 스핀 룸이에요. 캠프마다 사람을 보내서 기자들한테 자기 후보가 이겼다고 말해요. 그걸 스핀이라고 해요.
 
 111. DAN: Does anybody down here actually believe a word of it?
     댄: 여기서 그 말을 한 마디라도 믿는 사람이 있어?
@@ -353,7 +353,7 @@
 113. AISHA: Rebecca's alone over there with no camera, which is either good or bad.
     아이샤: 레베카가 저기 혼자 있어요. 카메라도 없이요. 좋은 건지 나쁜 건지 모르겠네요.
 
-114. REBECCA: Senator, Rebecca Stone from the Ledger. You don't usually come to the spin room yourself, since candidates send their staff.
+114. REBECCA: Senator, Rebecca Stone from the Ledger. You don't usually see candidates in the spin room themselves. They send their staff.
     레베카: 의원님, 레저의 레베카 스톤이에요. 후보가 직접 스핀 룸에 오는 일은 드문데요. 보통은 직원을 보내잖아요.
 
 115. DAN: My staff is better at spin than I am. I'm here because I don't want to send somebody to say I won, when I don't know if I won.
@@ -368,19 +368,19 @@
 118. REBECCA: And how long did Cole get to talk tonight?
     레베카: 그럼 콜은 오늘 밤 얼마나 말했어요?
 
-119. DAN: He talked for fourteen, so he had more time, but I had better lines. You decide what that's worth.
+119. DAN: He talked for fourteen. He had more time, but I had better lines, and you can decide what that's worth.
     댄: 14분이요. 그쪽이 시간이 더 많았고, 전 대사가 더 좋았죠. 그게 얼마나 가치 있는지는 기자님이 판단하세요.
 
 120. REBECCA: Off the record first, then on. Off the record, that was the best thirty seconds I've seen from you, and on the record I have one question.
     레베카: 비공개 먼저, 그다음 공개요. 비공개로는, 지금까지 본 의원님의 30초 중 최고였어요. 공개로는 질문 하나 있어요.
 
-121. REBECCA: It's one question, about Valdoria. You said "somebody kept a door open," so was it you?
+121. REBECCA: It's one question, about Valdoria. You said "somebody kept a door open." Was it you?
     레베카: 질문 하나요, 발도리아에 대해서요. "누군가 문을 열어 뒀다"고 하셨죠. 그게 의원님이었어요?
 
-122. DAN: I said what I said, because some things you do so you don't have to talk about them.
+122. DAN: I said what I said. Some things you do so that you never have to talk about them.
     댄: 제가 한 말이 전부예요. 어떤 일은 말할 필요가 없게 하려고 하는 거니까요.
 
-123. REBECCA: That's your father's line, since I read the memoir draft and the blank page.
+123. REBECCA: That's your father's line. I read the memoir draft, including the blank page.
     레베카: 그건 아버님 말씀이네요. 회고록 초고 읽었어요. 빈 페이지도요.
 
 124. DAN: Then you know the answer, and you know I won't say it. Good night, Rebecca.
@@ -422,7 +422,7 @@
 136. DAN: Is that a compliment or a warning?
     댄: 그거 칭찬이에요, 경고예요?
 
-137. TORRES: It's both, because Arizona always does both. I said in Cedar Rapids we should get a drink, but not tonight. We'll both be in Manchester next month, so I'll find you at the hotel bar.
+137. TORRES: It's both. Arizona always does both. I said in Cedar Rapids that we should get a drink, but not tonight. We'll both be in Manchester next month, so I'll find you at the hotel bar.
     토레스: 둘 다요. 애리조나는 늘 둘 다 하거든요. 시더래피즈에서 한잔하자고 했죠. 오늘 밤은 말고요. 다음 달에 둘 다 맨체스터에 있을 테니 호텔 바에서 찾을게요.
 
 138. DAN: Governor, can I ask why you're being so nice to me?
@@ -437,10 +437,10 @@
 141. TORRES: Bring nobody, with no staff and no spin, just two people who are tired of the edges. Good night, Senator.
     토레스: 아무도 데려오지 마세요. 직원도, 포장도 없이. 가장자리에 지친 두 사람만요. 잘 자요, 의원님.
 
-142. ZOE: Dad, you did it, because you answered every question that was asked, except the minimum wage, which was half.
+142. ZOE: Dad, you did it. You answered every question that was asked, except the minimum wage, which was half.
     조이: 아빠, 해냈어. 받은 질문에 다 대답했어. 최저임금만 빼고. 그건 반이었지.
 
-143. DAN: Half is honest, so ask Mr. Baek in Seoul, since half yes is very Korean.
+143. DAN: Half is honest. Ask Mr. Baek in Seoul, who says a half yes is very Korean.
     댄: 반은 정직한 거야. 서울의 백 선생님한테 물어봐. 반쯤 예는 아주 한국적이래.
 
 144. ZOE: Professor Ruiz texted that the half hand was technically admissible.
@@ -455,7 +455,7 @@
 147. ZOE: What's the word of the day? June says you've been skipping.
     조이: 오늘의 단어는? 준이 아빠가 빼먹고 있대.
 
-148. DAN: I skipped two, so it's number eight hundred and eighty-five, "ban," which means half. June picked it before the debate, so she's a witch.
+148. DAN: I skipped two, so it's number eight hundred and eighty-five, "ban," which means half. June picked it before the debate, which makes her a witch.
     댄: 두 개 빼먹었어. 그래서 885번, "반." 절반이라는 뜻이야. 준이 토론 전에 골랐어. 마녀야.
 
 149. ZOE: Grandma called to say you stood up straight, and she also said Cole's tie was ugly.
@@ -470,7 +470,7 @@
 - **podium placement** — 연단 배치(여론조사순) / (012)
 - **get named** — (다른 후보에게) 이름이 불리다 → 반론 기회 / (019)
 - **a rebuttal** — 반론 / (021)
-- **Ignored means dead. Attacked means alive.** — 무시는 죽음, 공격은 살아 있다는 뜻 / (023)
+- **Ignored means you're dead, and attacked means you're alive.** — 무시당하면 죽은 것, 공격당하면 살아 있는 것 / (023)
 - **a show of hands** — 손 들기(로 의사 표시) / (026)
 - **lightning round** — 번개 라운드(짧은 예/아니요 질문) / (026)
 - **Complicated doesn't fit on a screen.** — 복잡한 건 화면에 안 들어간다 / (028)
