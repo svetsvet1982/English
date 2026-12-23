@@ -8,7 +8,7 @@
 > - 등장인물: Dan, Aisha, June, Leila, Marty, Terrence, Elena, Sam, Rose, Kevin, Coach Bellini(샘의 JV 감독, 새 단역), Attorney General Catherine Wynn(뉴욕주 법무장관, 경선 상대, 새 등장)
 > - 난이도: B1–B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "undefeated", "the party's designation", "endorsement", "oppo research", "frontrunner", "go negative", "on the record / off the record", "Show me the file.", "off limits", "I prepare."
-> - 복선/연결: 6부 15화 윈의 "검토" 성명·1,100만 달러 · 테런스의 하원 27선거구 출마(→8화) · 샘의 조건 ③ 목요일 경기 세 번 · 윈의 제약회사 합의(→7화 토론) · 51층과 슈퍼 PAC(→4화) · Castellan 공격(→7화)
+> - 복선/연결: 6부 15화 윈의 "검토" 성명·1,100만 달러 · 테런스의 하원 27선거구 출마(→8화) · 샘의 조건 ③ 목요일 경기 세 번 · 윈의 제약회사 합의(→7화 토론) · 51층과 슈퍼팩(→4화) · Castellan 공격(→7화)
 
 ---
 
@@ -417,7 +417,7 @@
     댄: 제가 자초했네요.
 
 135. WYNN: You did. One last thing, and it isn't a rule, it's a warning: last week someone offered to start a super PAC for me, with a lot of money behind it.
-    윈: 그러셨죠. 마지막으로 규칙 말고 경고 하나요. 지난주에 누가 저를 위해 슈퍼 PAC을 만들겠다고 했어요. 돈이 엄청 많은.
+    윈: 그러셨죠. 마지막으로 규칙 말고 경고 하나요. 지난주에 누가 저를 위해 슈퍼팩을 만들겠다고 했어요. 돈이 엄청 많은.
 
 136. DAN: Who?
     댄: 누가요?
@@ -429,7 +429,7 @@
     댄: 말씀해 주셔서 감사합니다.
 
 139. WYNN: Don't thank me, since it doesn't change anything. A super PAC doesn't need my permission, and it can spend for me as long as it doesn't talk to me. That's the law.
-    윈: 고마워하지 마세요. 달라지는 건 없으니까요. 슈퍼 PAC은 제 허락이 필요 없어요. 저랑 대화만 안 하면 저를 위해 돈을 쓸 수 있어요. 그게 법이에요.
+    윈: 고마워하지 마세요. 달라지는 건 없으니까요. 슈퍼팩은 제 허락이 필요 없어요. 저랑 대화만 안 하면 저를 위해 돈을 쓸 수 있어요. 그게 법이에요.
 
 140. DAN: So they'll do it anyway, for you but without you.
     댄: 그럼 어차피 하겠네요. 장관님을 위해, 장관님 없이.
