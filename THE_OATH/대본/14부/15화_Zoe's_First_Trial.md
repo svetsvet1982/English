@@ -14,46 +14,46 @@
 
 ## 대본
 
-001. ELI: It's Monday, April sixteenth, eight-thirty a.m. on One-sixty-first Street in the Bronx. Zoe, breathe, because you're first chair, and that means you breathe first.
+001. ELI: It's Monday, April sixteenth, eight-thirty a.m. on One-sixty-first Street in the Bronx. Zoe, breathe. You're first chair, and that means you breathe first.
     일라이: 4월 16일 월요일 오전 8시 반, 브롱크스 161번가야. 조이, 숨 쉬어. 네가 주임 변호사야. 숨도 네가 먼저 쉬는 거야.
 
-002. ZOE: I'm breathing, Eli, but I'm breathing too much, so is that possible?
-    조이: 숨 쉬고 있어요, 일라이. 너무 많이 쉬어요. 그럴 수도 있어요?
+002. ZOE: I'm breathing, Eli, but I think I'm breathing too much. Is that possible?
+    조이: 숨 쉬고 있어요, 일라이. 근데 너무 많이 쉬는 것 같아요. 그럴 수도 있어요?
 
 003. ELI: In 2027 my lawyer breathed so much in this hallway that he almost fainted. That was your father, who was terrible at breathing and great at everything else.
     일라이: 2027년에 내 변호사가 이 복도에서 숨을 너무 많이 쉬어서 기절할 뻔했어. 네 아버지야. 숨 쉬는 건 엉망이었는데 다른 건 다 잘했지.
 
-004. ZOE: Don't tell me about my father today, because today I'm not his daughter. I'm Malik's lawyer.
+004. ZOE: Don't tell me about my father today. Today I'm not his daughter. I'm Malik's lawyer.
     조이: 오늘은 아빠 얘기 하지 마요. 오늘 난 아빠 딸이 아니에요. 말릭의 변호사예요.
 
 005. ELI: Good, that's the right answer. Where's your security this morning?
     일라이: 좋아, 그게 맞는 대답이야. 오늘 아침 경호원은 어디 있어?
 
-006. ZOE: I declined it in 2038 when I started here, which you know, because my clients don't talk to a lawyer with an agent behind her.
+006. ZOE: I turned it down in 2038 when I started here, as you know. My clients don't talk to a lawyer with an agent behind her.
     조이: 2038년에 여기 처음 올 때 거절했잖아요. 알면서. 뒤에 요원 달고 다니는 변호사한텐 의뢰인들이 말을 안 해요.
 
-007. ELI: And where is your father today, Zoe, if he isn't here?
-    일라이: 그럼 아버지는 오늘 어디 계셔, 조이? 여기 안 오시고?
+007. ELI: And where's your father today, Zoe? Not here, I hope.
+    일라이: 그럼 아버지는 오늘 어디 계셔, 조이? 여기 안 오시는 거지?
 
-008. ZOE: He's in Wisconsin, because Aisha sent him to Milwaukee on purpose, with three events and a hotel room with a TV. He promised in front of my grandmother, so it counts.
+008. ZOE: He's in Milwaukee, Wisconsin. Aisha sent him there on purpose, with three events and a hotel room with a TV. He promised in front of my grandmother, so it counts.
     조이: 위스콘신이요. 아이샤가 일부러 밀워키로 보냈어요. 행사 세 개에, 텔레비전 있는 호텔 방까지요. 할머니 앞에서 약속했으니 유효해요.
 
 009. ELI: There's a TV? This judge doesn't allow cameras in court.
     일라이: 텔레비전이라고? 이 판사는 법정에 카메라를 못 들이게 하잖아.
 
-010. ZOE: He doesn't allow cameras in the room, but the state's pilot program streams the audio and one fixed camera on the lawyers, never the jury or the witnesses' faces. Judge Fitch said yes because of the press.
-    조이: 방 안 카메라는 안 돼요. 그런데 주 시범 사업으로 음성이랑 변호인석에 고정된 카메라 한 대만 중계해요. 배심원이나 증인 얼굴은 절대 안 나오고요. 피치 판사가 언론 때문에 허락했어요.
+010. ZOE: He doesn't allow cameras in the room, but the state's pilot program streams the audio and one fixed camera on the lawyers, never the jury or the witnesses' faces. Judge Fitch agreed, with all the press outside.
+    조이: 방 안 카메라는 안 돼요. 그런데 주 시범 사업으로 음성이랑 변호인석에 고정된 카메라 한 대만 중계해요. 배심원이나 증인 얼굴은 절대 안 나오고요. 언론이 몰려와서 피치 판사가 허락했어요.
 
-011. ELI: That's because there are forty reporters outside, because of your last name.
-    일라이: 밖에 기자가 40명이라서 그렇지. 네 성 때문에.
+011. ELI: That's because there are forty reporters outside, all here for your last name.
+    일라이: 밖에 기자가 40명이라서 그렇지. 다 네 성 때문에 온 거고.
 
-012. ZOE: It's because of my last name, and Malik didn't ask for that.
+012. ZOE: It's my last name, and Malik didn't ask for that.
     조이: 제 성 때문이에요. 말릭은 그걸 원한 적 없는데요.
 
 013. MALIK: Ms. Reardon, I'm here. My mom tied my tie, and it's too tight.
     말릭: 레이든 변호사님, 왔어요. 엄마가 넥타이 매 줬는데 너무 꽉 껴요.
 
-014. ZOE: It's fine, Malik, so loosen it one inch, not two, because juries notice two.
+014. ZOE: It's fine, Malik, just loosen it one inch, not two. Juries notice two.
     조이: 괜찮아, 말릭. 1인치만 풀어. 2인치는 말고. 배심원들은 2인치는 알아채.
 
 015. DENISE: Ms. Reardon, I'm Denise Owens, his mother. He didn't do it, and I know you know, but I just have to say it out loud every morning.
@@ -62,7 +62,7 @@
 016. ZOE: Say it every morning, Mrs. Owens, and I'll say it in there. Malik, what did I tell you about the jury?
     조이: 매일 아침 말씀하세요, 오언스 부인. 전 저 안에서 말할게요. 말릭, 배심원들에 대해 내가 뭐라고 했지?
 
-017. MALIK: You told me to look at them and not at the floor, because they need to see my face, since the witness only saw it for three seconds.
+017. MALIK: You told me to look at them and not at the floor. They need to see my face, since the witness only saw it for three seconds.
     말릭: 바닥 말고 그 사람들을 보라고요. 제 얼굴을 봐야 하니까요. 목격자는 3초밖에 못 봤으니까요.
 
 018. ZOE: Three seconds is our whole case, three seconds and a subway turnstile.
@@ -77,10 +77,10 @@
 021. ELI: Explain a photo array for the jury, the way you'd say it in there.
     일라이: 배심원들한테 사진 대조를 설명해 봐. 저 안에서 말하듯이.
 
-022. ZOE: The police show you six photos, and you pick one. If you're wrong, you usually don't know you're wrong, because you just feel sure.
+022. ZOE: The police show you six photos, and you pick one. If you're wrong, you usually don't know it. You just feel sure.
     조이: 경찰이 사진 여섯 장을 보여 주면 하나를 골라요. 틀려도 보통은 틀린 줄 몰라요. 그냥 확신이 들거든요.
 
-023. ELI: I know about feeling sure, because a witness felt sure about me in 2011, and she took it back sixteen years later. Keep going.
+023. ELI: I know about feeling sure. A witness felt sure about me in 2011, and she took it back sixteen years later. Okay, keep going.
     일라이: 확신이 드는 게 뭔지 알지. 2011년에 어떤 증인이 나에 대해 확신했거든. 16년 뒤에 철회했지만. 계속해.
 
 024. ZOE: At eight fifty-eight p.m., Malik tapped his phone at the turnstile at One-forty-ninth Street, four minutes before the robbery and two miles away. The subway keeps a record of every tap.
@@ -89,10 +89,10 @@
 025. ELI: The prosecutor will say someone else used his phone.
     일라이: 검사는 다른 사람이 그 휴대폰을 썼다고 할 거야.
 
-026. ZOE: Then she'll have to prove it, because that's the burden of proof, and it's on her, not on Malik or me.
+026. ZOE: Then she'll have to prove it. That's the burden of proof, and it's on her, not on Malik or me.
     조이: 그럼 검사가 증명해야죠. 그게 입증 책임이에요. 검사한테 있어요. 말릭도, 저도 아니고요.
 
-027. ELI: Good. One last thing: when you cross-examine the clerk, what's the rule?
+027. ELI: That's good. One last thing: when you cross-examine the clerk, what's the rule?
     일라이: 좋아. 마지막으로 하나. 점원을 반대신문할 때 규칙이 뭐지?
 
 028. ZOE: Never ask a question you don't know the answer to. That was my father's rule, and Ruth's rule before him, and before that every lawyer who ever lost.
@@ -101,11 +101,11 @@
 029. ELI: Then go in there and breathe, first chair.
     일라이: 그럼 들어가서 숨 쉬어, 주임 변호사.
 
-030. DAN: Zoe, it's me on Tuesday at ten p.m. in Milwaukee. I'm not calling about the case, I promise, because I know I can't.
-    댄: 조이, 나야. 화요일 밤 10시, 밀워키야. 사건 때문에 전화한 거 아니야. 약속해. 그러면 안 되는 거 알아.
+030. DAN: Zoe, it's me, Dad. It's ten o'clock on Tuesday night in Milwaukee. I'm not calling about the case, I promise. I know I can't.
+    댄: 조이, 나야. 밀워키, 화요일 밤 10시야. 사건 때문에 전화한 거 아니야. 약속해. 그러면 안 되는 거 알아.
 
-031. ZOE: Hi, Dad, and you can't, because of attorney-client privilege. I can't tell you anything Malik told me, not even the President.
-    조이: 안녕, 아빠. 안 돼. 변호사-의뢰인 비밀 유지 특권이야. 말릭이 한 말은 아무것도 말 못 해. 대통령한테도.
+031. ZOE: Hi, Dad. You're right, you can't. Attorney-client privilege means I can't tell anybody what Malik told me, not even the President.
+    조이: 안녕, 아빠. 맞아, 안 돼. 변호사-의뢰인 비밀 유지 특권 때문에 말릭이 한 말은 아무한테도 말 못 해. 대통령한테도.
 
 032. DAN: Especially not the President. I'm only asking how you are.
     댄: 대통령한텐 더더욱 안 되지. 그냥 너 어떤지만 묻는 거야.
@@ -119,10 +119,10 @@
 035. ZOE: At the end I couldn't stop myself, so I asked, "Mr. Rivera, are you as sure today as you were two weeks after the robbery?"
     조이: 마지막에 참을 수가 없었어. "리베라 씨, 지금도 강도 사건 2주 뒤만큼 확신하세요?"라고 물었어.
 
-036. DAN: Zoe, that's a dangerous question, because he could say yes very loudly.
-    댄: 조이, 그건 위험한 질문이야. 아주 크게 그렇다고 할 수도 있잖아.
+036. DAN: Zoe, that's a dangerous question. He could have said yes very loudly.
+    댄: 조이, 그건 위험한 질문이야. 아주 크게 그렇다고 할 수도 있었잖아.
 
-037. ZOE: I know, and Eli almost fell off his chair. But I saw his face before I asked, because he looked at Malik for a long time, like a man who wasn't sure anymore.
+037. ZOE: I know, and Eli almost fell off his chair. But I watched his face before I asked. He looked at Malik for a long time, like a man who wasn't sure anymore.
     조이: 알아. 일라이가 의자에서 떨어질 뻔했어. 그런데 묻기 전에 그 사람 얼굴을 봤어. 말릭을 한참 보더라. 더는 확신 못 하는 사람 같았어.
 
 038. DAN: And what did he say when you asked him?
@@ -140,7 +140,7 @@
 042. DAN: Your mother has been teaching all of us that for years.
     댄: 네 엄마는 몇 년째 우리 모두한테 그걸 가르치고 있지.
 
-043. ZOE: Dad, closing is on Thursday, and I'm doing it alone. Eli said he won't even sit next to me, because he'll sit behind me, the way you sat behind him in 2027.
+043. ZOE: Dad, closing is on Thursday, and I'm doing it alone. Eli says he won't even sit next to me. He'll sit behind me, the way you sat behind him in 2027.
     조이: 아빠, 목요일이 최종 변론이야. 혼자 해. 일라이는 옆에도 안 앉겠대. 뒤에 앉겠대. 2027년에 아빠가 일라이 뒤에 앉았던 것처럼.
 
 044. DAN: I sat next to him in 2027, not behind him.
@@ -158,17 +158,17 @@
 048. DAN: Aisha moved two events, so I'll be in the room alone with the TV.
     댄: 아이샤가 행사 두 개를 옮겼어. 텔레비전 있는 방에 혼자 있을 거야.
 
-049. ZOE: Not alone, so don't be alone. Have Aisha or Dana there, someone who'll stop you from calling me during the break.
-    조이: 혼자 말고. 혼자 있지 마. 아이샤나 데이나랑 같이 있어. 쉬는 시간에 나한테 전화 못 하게 말려 줄 사람이랑.
+049. ZOE: Don't be alone, Dad. Have Aisha or Dana there, someone who'll stop you from calling me during the break.
+    조이: 혼자 있지 마, 아빠. 아이샤나 데이나랑 같이 있어. 쉬는 시간에 나한테 전화 못 하게 말려 줄 사람이랑.
 
 050. DAN: You really think I'd call you during the break?
     댄: 정말 내가 쉬는 시간에 전화할 거라고 생각해?
 
-051. ZOE: I know you would, because you'd want to tell me something about my closing. Whatever it is, don't, and don't help me.
+051. ZOE: I know you would. You'd want to tell me something about my closing. Whatever it is, don't, and don't help me.
     조이: 할 거 알아. 내 최종 변론에 대해 뭔가 말해 주고 싶을 거야. 그게 뭐든 하지 마. 도와주지 마.
 
-052. DAN: Okay, I won't help you, and I'll just watch.
-    댄: 알았어. 안 도와줄게. 그냥 볼게.
+052. DAN: Okay. I won't help you; I'll just sit and watch.
+    댄: 알았어. 안 도와줄게. 그냥 앉아서 볼게.
 
 053. ZOE: Just watching is the hardest thing for you, and I know it. Good night, Dad.
     조이: 그냥 보는 게 아빠한텐 제일 어려운 거 알아. 잘 자, 아빠.
@@ -203,19 +203,19 @@
 063. DAN: Shh.
     댄: 쉿.
 
-064. ZOE: You might know my last name, but please forget it, because it has nothing to do with this room. The only name that matters in this room is Malik's.
+064. ZOE: You might know my last name, but please forget it. It has nothing to do with this room. The only name that matters in this room is Malik's.
     조이: 제 성을 아실지도 모르겠습니다. 잊어 주세요. 이 법정과는 아무 상관이 없습니다. 이 법정에서 중요한 이름은 말릭뿐입니다.
 
-065. ZOE: Four days ago, Ms. Kim stood here and told you a story about a young man in a gray hoodie who walked into a store and took four hundred dollars. That's true, because someone did that. The question is who.
-    조이: 나흘 전 김 검사가 여기 서서 이야기를 했습니다. 회색 후드티를 입은 젊은 남자가 가게에 들어가 400달러를 가져갔다고요. 그건 사실입니다. 누군가 그랬죠. 문제는 그게 누구냐는 겁니다.
+065. ZOE: On Monday, Ms. Kim stood here and told you a story about a young man in a gray hoodie who walked into a store and took four hundred dollars. That part is true; someone did that. The question is who.
+    조이: 월요일에 김 검사가 여기 서서 이야기를 했습니다. 회색 후드티를 입은 젊은 남자가 가게에 들어가 400달러를 가져갔다고요. 그 부분은 사실입니다. 누군가 그랬죠. 문제는 그게 누구냐는 겁니다.
 
-066. ZOE: Mr. Rivera saw that man for three seconds, in the dark, with a hood on. Mr. Rivera was afraid, and I don't blame him, because I would be afraid too.
+066. ZOE: Mr. Rivera saw that man for three seconds, in the dark, with a hood on. Mr. Rivera was afraid, and I don't blame him. I would have been afraid too.
     조이: 리베라 씨는 그 남자를 3초 봤습니다. 어두웠고, 남자는 후드를 쓰고 있었죠. 리베라 씨는 두려웠습니다. 탓하지 않습니다. 저라도 두려웠을 겁니다.
 
 067. ZOE: Two weeks later, Mr. Rivera looked at six photographs and picked Malik, and he felt sure. On Tuesday he told you he's less sure now, and he said Malik looks younger than he remembers.
     조이: 2주 뒤 리베라 씨는 사진 여섯 장을 보고 말릭을 골랐고, 확신했습니다. 화요일에 그는 이제 덜 확신한다고 말했습니다. 말릭이 기억보다 어려 보인다고요.
 
-068. DAN: She's going slowly, which is good, because slower is good.
+068. DAN: She's taking it slowly, and that's good. Slower is better.
     댄: 천천히 하네요. 좋아요. 천천히가 좋아요.
 
 069. AISHA: Sir, you're talking to the TV again.
@@ -236,7 +236,7 @@
 074. AISHA: That's the burden of proof, and she's putting it back on the prosecutor.
     아이샤: 입증 책임이에요. 검사한테 다시 넘기고 있어요.
 
-075. DAN: Shh, I know, because I taught her that in the car when she was twelve.
+075. DAN: Shh, I know. I taught her that in the car when she was twelve.
     댄: 쉿, 알아요. 열두 살 때 차 안에서 내가 가르쳤어요.
 
 076. ZOE: Judge Fitch will explain reasonable doubt. In plain words, if you have a real reason to doubt, one you can explain to yourself, you must vote not guilty. That's not a favor. That's the law.
@@ -254,7 +254,7 @@
 080. ZOE: The subway wrote it down at eight fifty-eight p.m. at One-forty-ninth Street. A machine with no reason to lie wrote down where Malik was, and I'm asking you to honor it.
     조이: 지하철이 적어 두었습니다. 밤 8시 58분, 149번가. 거짓말할 이유가 없는 기계가 말릭이 어디 있었는지 적었습니다. 그걸 지켜 달라고 부탁드립니다.
 
-081. ZOE: One more thing. For three days Malik sat at this table and looked at you, not at the floor, because I asked him to. The only person who ever looked at the robber's face looked for three seconds.
+081. ZOE: One more thing. For three days Malik sat at this table and looked at you, not at the floor. I asked him to. The only person who ever looked at the robber's face looked for three seconds.
     조이: 하나 더 말씀드리겠습니다. 사흘 동안 말릭은 이 자리에 앉아 바닥이 아니라 여러분을 봤습니다. 제가 부탁했거든요. 강도의 얼굴을 본 유일한 사람은 3초 동안 봤을 뿐이니까요.
 
 082. ZOE: You've looked at Malik for three days, so look at him one more time. Then go into that room, and talk about the turnstile.
@@ -275,8 +275,8 @@
 087. DAN: Just one text with one word.
     댄: 문자 하나만. 한 단어만.
 
-088. AISHA: No, sir, because it's fifteen minutes, and she has to sit there without looking at her phone either. You can do what she can do.
-    아이샤: 안 돼요, 대통령님. 15분이에요. 조이도 거기 앉아서 전화기 안 보고 있어야 해요. 조이가 할 수 있으면 대통령님도 할 수 있어요.
+088. AISHA: No, sir, not a chance. It's fifteen minutes, and she has to sit there without her phone too. You can do what she can do.
+    아이샤: 안 돼요, 대통령님. 15분이에요. 조이도 거기 앉아서 전화기 없이 있어야 해요. 조이가 할 수 있으면 대통령님도 할 수 있어요.
 
 089. WHITFIELD: Sir, may I say something off the record, if that's allowed?
     휘트필드: 대통령님, 괜찮으시다면 비공개로 한마디 해도 될까요?
@@ -284,7 +284,7 @@
 090. DAN: Dana, you never say anything off the record, not in four years.
     댄: 데이나, 당신은 비공개로 뭘 말한 적이 없잖아요. 4년 동안 한 번도.
 
-091. WHITFIELD: I'm saying it now, sir. My father was a public defender in Baltimore for thirty years, and I watched him close once when I was ten. She was better.
+091. WHITFIELD: I'm saying it now, sir. My father was a public defender in Baltimore for thirty years, and I watched him close once when I was ten. Your daughter was better.
     휘트필드: 지금 말하는 겁니다, 대통령님. 제 아버지는 볼티모어에서 30년 동안 국선변호사였어요. 열 살 때 아버지 최종 변론을 한 번 봤어요. 따님이 더 잘했어요.
 
 092. DAN: Your father was a public defender, and in four years you never told me?
@@ -293,8 +293,8 @@
 093. WHITFIELD: You never asked, sir, off the record.
     휘트필드: 안 물어보셨잖아요, 대통령님. 비공개로요.
 
-094. AISHA: Dana is smiling, sir, so look, because that's twice in one year.
-    아이샤: 데이나가 웃고 있어요, 대통령님. 보세요. 올해만 두 번째예요.
+094. AISHA: Look, sir, Dana is smiling. That's twice in one year.
+    아이샤: 보세요, 대통령님. 데이나가 웃고 있어요. 올해만 두 번째예요.
 
 095. WHITFIELD: I'm adjusting my earpiece, ma'am.
     휘트필드: 이어피스를 조정하는 겁니다.
@@ -302,11 +302,11 @@
 096. KIM: Thank you, Your Honor. Members of the jury, Ms. Reardon gave you a very good speech, but speeches aren't evidence. Mr. Rivera picked Malik Owens, and he felt sure.
     김: 감사합니다, 재판장님. 배심원 여러분, 레이든 변호사는 아주 좋은 연설을 했습니다. 하지만 연설은 증거가 아닙니다. 리베라 씨는 말릭 오언스를 골랐고, 확신했습니다.
 
-097. AISHA: She's good too, sir, because the prosecutor is very good at this.
-    아이샤: 그 사람도 잘해요, 대통령님. 검사가 이걸 아주 잘하네요.
+097. AISHA: She's good too, sir. This prosecutor really knows what she's doing.
+    아이샤: 그 사람도 잘해요, 대통령님. 이 검사, 정말 잘하네요.
 
-098. DAN: She's very good, and she's doing her job, because somebody has to. That's also the system.
-    댄: 아주 잘하죠. 자기 일을 하는 거예요. 누군가는 해야 하니까요. 그것도 제도예요.
+098. DAN: She's very good, and she's doing her job. Somebody has to, and that's also the system.
+    댄: 아주 잘하죠. 자기 일을 하는 거예요. 누군가는 해야 하고, 그것도 제도예요.
 
 099. KIM: A phone can be in anybody's pocket, and the defendant's cousin borrowed it that month, as his own mother told the police. Phones don't have faces.
     김: 휴대폰은 누구 주머니에든 있을 수 있습니다. 그달에 피고인의 사촌이 그 휴대폰을 빌렸다고, 피고인 어머니가 직접 경찰에 말했습니다. 휴대폰엔 얼굴이 없습니다.
@@ -314,11 +314,11 @@
 100. DAN: Zoe didn't mention the cousin in her closing.
     댄: 조이가 최종 변론에서 사촌 얘긴 안 했는데.
 
-101. AISHA: Sir, don't, because you're not helping, you're only watching.
+101. AISHA: Sir, don't do that. You're not helping; you're only watching.
     아이샤: 대통령님, 그러지 마세요. 돕는 게 아니라 보기만 하시는 거예요.
 
-102. DAN: I'm watching, but I'm just watching very hard.
-    댄: 보고 있어요. 그냥 아주 열심히 보는 거예요.
+102. DAN: I am watching, Aisha. I'm just watching it very hard.
+    댄: 보고 있어요, 아이샤. 그냥 아주 열심히 보는 거예요.
 
 103. FITCH: Members of the jury, you'll now go to the jury room and take as long as you need. Ms. Reardon and Ms. Kim, stay close to the courthouse.
     피치: 배심원 여러분, 이제 평의실로 가십시오. 필요한 만큼 시간을 쓰십시오. 레이든 변호사, 김 검사, 법원 근처에 계세요.
@@ -347,46 +347,46 @@
 111. DAN: Zoe.
     댄: 조이.
 
-112. ZOE: Not guilty on every count. Mrs. Owens screamed, and they said it twice.
-    조이: 모든 혐의에서 무죄야. 오언스 부인이 소리 질렀어. 두 번 말했어.
+112. ZOE: Not guilty on every count. Mrs. Owens screamed, so the judge had them read it twice.
+    조이: 모든 혐의에서 무죄야. 오언스 부인이 소리를 질러서 판사가 평결을 두 번 읽게 했어.
 
 113. DAN: Not guilty.
     댄: 무죄.
 
-114. ZOE: Not guilty. Dad, are you crying? You're crying, because I can hear it.
+114. ZOE: Not guilty. Dad, are you crying? You're crying. I can hear it.
     조이: 무죄. 아빠, 울어? 울고 있네. 다 들려.
 
 115. DAN: It's allergies, April allergies, and Ben says they're very real.
     댄: 알레르기야. 4월 알레르기. 벤이 진짜 있는 거래.
 
-116. ZOE: You're stealing Ben's line. Dad, Malik wants to say something to you, so is that okay?
+116. ZOE: You're stealing Ben's line. Dad, Malik wants to say something to you. Is that okay?
     조이: 벤 대사 훔치네. 아빠, 말릭이 할 말이 있대. 괜찮아?
 
-117. DAN: Of course it's okay, so put him on the phone.
-    댄: 당연히 괜찮지. 바꿔 줘.
+117. DAN: Of course it's okay, Zoe. Put him on the phone.
+    댄: 당연히 괜찮지, 조이. 바꿔 줘.
 
 118. MALIK: Mr. President? It's Malik Owens. Your daughter is the best lawyer in the world, and she made me look at the jury for three days, so my neck hurts.
     말릭: 대통령님? 말릭 오언스예요. 따님이 세상에서 제일 좋은 변호사예요. 사흘 동안 배심원들을 보게 해서 목이 아파요.
 
-119. DAN: Congratulations, Malik, and loosen your tie two inches now, because it's allowed.
-    댄: 축하해요, 말릭. 이제 넥타이 2인치 풀어요. 이제 괜찮아요.
+119. DAN: Congratulations, Malik. You can loosen your tie two inches now; it's allowed.
+    댄: 축하해요, 말릭. 이제 넥타이 2인치 풀어도 돼요. 이제 괜찮아요.
 
 120. MALIK: How do you know about the inch, sir?
     말릭: 인치 얘기를 어떻게 아세요, 대통령님?
 
-121. DAN: Because I told her about the inch in 2027, in a hallway, before a man named Eli walked out of prison.
-    댄: 2027년에 복도에서 내가 그 얘길 해 줬거든요. 일라이라는 사람이 감옥에서 걸어 나오기 전에요.
+121. DAN: I learned about the inch myself in 2027, in a hallway, before a man named Eli walked out of prison.
+    댄: 나도 2027년에 복도에서 그 인치 얘길 배웠거든요. 일라이라는 사람이 감옥에서 걸어 나오기 전에요.
 
 122. DENISE: Mr. President, I'm Denise Owens, his mother. I said "He didn't do it" every morning for a year, and today the jury said it.
     데니스: 대통령님, 말릭 엄마 데니스 오언스예요. 1년 동안 매일 아침 "우리 애가 안 했어요"라고 했어요. 오늘 배심원들이 그 말을 했어요.
 
-123. DAN: Mrs. Owens, thank you for saying it out loud every morning, because somebody had to.
+123. DAN: Mrs. Owens, thank you for saying it out loud every morning. Somebody had to.
     댄: 오언스 부인, 매일 아침 소리 내서 말해 주셔서 고맙습니다. 누군가는 그래야 했어요.
 
 124. DENISE: You heard the prosecutor talk about the cousin, my nephew who borrowed the phone. I told the police that because it was true, and I wasn't going to lie for either of them.
     데니스: 검사가 사촌 얘기 하는 거 들으셨죠. 제 조카요. 그 휴대폰을 빌렸어요. 사실이라서 경찰에 말했어요. 둘 중 누구를 위해서도 거짓말할 생각은 없었어요.
 
-125. DAN: That's why the jury believed you, because you didn't lie for anyone.
+125. DAN: That's why the jury believed you. You didn't lie for anyone.
     댄: 그래서 배심원들이 부인을 믿은 거예요. 누구를 위해서도 거짓말하지 않으셨으니까요.
 
 126. DENISE: Ms. Reardon said that too: "Tell the truth even when it hurts us, because juries can smell it." She's very young to know that.
@@ -395,7 +395,7 @@
 127. DAN: She learned it from her grandmother, in a kitchen.
     댄: 할머니한테서 배웠어요. 부엌에서요.
 
-128. ELI: Mr. President, it's Eli. Your daughter didn't need me, because I sat behind her for four days without saying one word, and I didn't slide my chair back once.
+128. ELI: Mr. President, it's Eli. Your daughter didn't need me. I sat behind her for four days without saying one word, and I didn't slide my chair back once.
     일라이: 대통령님, 일라이예요. 따님은 제가 필요 없었어요. 나흘 동안 뒤에 앉아서 한마디도 안 했어요. 의자도 한 번도 뒤로 안 밀었고요.
 
 129. DAN: Eli, I did not slide my chair back in 2027.
@@ -407,7 +407,7 @@
 131. DAN: Fine, I slid my chair back. How was she really, Eli?
     댄: 좋아, 의자 밀었어. 조이 진짜 어땠어, 일라이?
 
-132. ELI: On Tuesday she asked one question she didn't know the answer to, and I almost died. But she read his face first, and she was right. Nobody teaches that, because you either see it or you don't.
+132. ELI: On Tuesday she asked one question she didn't know the answer to, and I almost died. But she read his face first, and she was right. Nobody can teach that. You either see it or you don't.
     일라이: 화요일에 답을 모르는 질문을 하나 했어. 죽는 줄 알았지. 그런데 얼굴부터 읽었고, 그게 맞았어. 그건 아무도 못 가르쳐. 보이거나 안 보이거나야.
 
 133. DAN: And she sees it.
@@ -419,10 +419,10 @@
 135. ZOE: Dad, I'm back, and there are forty reporters who want me to say something about you.
     조이: 아빠, 나 왔어. 기자가 40명인데 다들 아빠에 대해 뭔가 말하래.
 
-136. DAN: Don't, and say something about Malik instead.
-    댄: 하지 마. 대신 말릭 얘길 해.
+136. DAN: Don't do that. Say something about Malik instead of me.
+    댄: 하지 마. 나 말고 말릭 얘길 해.
 
-137. ZOE: I already did. I said, "The jury looked at Malik, and that's all I asked them to do." Then a reporter asked if you watched.
+137. ZOE: I already did that. I said, "The jury looked at Malik, and that's all I asked them to do." Then a reporter asked if you watched.
     조이: 벌써 했어. "배심원들이 말릭을 봤어요. 제가 부탁한 건 그게 전부예요"라고 했어. 그다음에 기자가 아빠가 봤냐고 물었어.
 
 138. DAN: What did you say to that reporter?
@@ -434,8 +434,8 @@
 140. DAN: That's an answer, Zoe.
     댄: 그건 대답이야, 조이.
 
-141. ZOE: That's my line, so you can't take my line.
-    조이: 그거 내 대사야. 내 대사 가져가면 안 돼.
+141. ZOE: That's my line, Dad. You can't take my line.
+    조이: 그거 내 대사야, 아빠. 내 대사 가져가면 안 돼.
 
 142. DAN: You took Pop's line in your closing, with the transfers.
     댄: 너도 최종 변론에서 할아버지 대사 가져갔잖아. 환승권.
@@ -452,10 +452,10 @@
 146. DAN: You were better than me.
     댄: 네가 나보다 잘했어.
 
-147. ZOE: Dad, that's not a thing about my closing, because that's a feeling.
-    조이: 아빠, 그건 내 최종 변론에 대한 얘기가 아니라 감정이잖아.
+147. ZOE: Dad, that's not about my closing. That's just a feeling.
+    조이: 아빠, 그건 내 최종 변론 얘기가 아니라 감정이잖아.
 
-148. DAN: Facts first, feelings after, which is Aisha's rule, and the verdict was the fact.
+148. DAN: Facts first, feelings after. That's Aisha's rule, and the verdict was the fact.
     댄: 사실 먼저, 감정은 나중에. 아이샤 규칙이야. 평결이 사실이었어.
 
 149. AISHA: Sir, your face is doing something, and Dana is smiling, which is three times in one year.
