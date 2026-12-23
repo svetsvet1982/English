@@ -7,7 +7,7 @@
 > - 배경: 상황실, 공격 주체 평가 보고(2038년 1월 22일 금 오전 9시) → 같은 방, 보복 사이버 작전 선택지(오전 11시) → 오벌 오피스 옆 작은 서재, 빈 성당을 거친 사란과의 보안 통화(1월 23일 토 오후 2시) → 상황실과 관저 부엌, 작전의 밤(1월 25일 월 밤 7시~1월 26일 화 새벽 1시). 한겨울.
 > - 등장인물: Dan, Director Marcus Fenn, Gwen Tolliver(CIA 분석관, 11부 1화의 브리핑 담당), Gen. Samuel Brightwater(사이버사령부 사령관, 새 단역), Secretary of Defense Graham Pell, Gen. (Ret.) Anne McAllister, Secretary Miriam Adler, Attorney General Patricia Okonjo, Secretary Robert Liang, Leila Haddad, Aisha, Ambassador Clare Whitlock, Deputy Foreign Minister Viktor Saran, Owen Gallagher, Elena
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "attribution", "confidence level: low / moderate / high", "a false flag", "a fingerprint in the code", "a digital wallet", "an alternative explanation", "a proportional response", "an offensive cyber operation", "take down a server", "an indictment", "targeted sanctions", "collateral damage"
+> - 이번 화의 핵심 표현: "attribution", "confidence level: low / moderate / high", "a false flag", "a fingerprint in the code", "a digital wallet", "an alternative explanation", "a proportional response", "A building is not a confession.", "take down a server", "an indictment", "targeted sanctions", "for health reasons"
 > - 복선/연결: 13화 '낮은 확신'·블랙 타이드·드라벤의 선제 성명 · 11부 1화 확신 수준 3단어("중간 = 기울었지만 평결 전 배심원")·톨리버 "독자가 믿는 걸 말하는 브리핑이 가장 위험" · 10·11화 일반 허가 14호·다로보 어린이 병원 · 5화 크라스트 · 17화 국정연설 · 18화 서울 초대
 
 ---
@@ -23,8 +23,8 @@
 003. FENN: Gwen Tolliver led the analysis, and she briefed you every morning before the inauguration, so she knows it better than I do.
     펜: 분석은 그웬 톨리버가 이끌었습니다. 취임 전 매일 아침 대통령님께 브리핑했던 사람이라 저보다 잘 압니다.
 
-004. TOLLIVER: Good morning, sir. Last time you asked thirty-four questions, so I've prepared for forty.
-    톨리버: 안녕하십니까, 대통령님. 지난번엔 질문을 서른네 개 하셨으니, 마흔 개 준비했습니다.
+004. TOLLIVER: Good morning, sir. Last time you asked thirty-four questions. This time I've prepared for forty.
+    톨리버: 안녕하십니까, 대통령님. 지난번엔 질문을 서른네 개 하셨죠. 이번엔 마흔 개 준비했습니다.
 
 005. DAN: Ms. Tolliver, you told me the most dangerous briefing is the one that tells the reader what he already believes. Is this one of those?
     댄: 톨리버 씨, 가장 위험한 브리핑은 듣는 사람이 이미 믿는 걸 말해 주는 거라고 했죠. 이게 그런 거예요?
@@ -32,7 +32,7 @@
 006. TOLLIVER: That's why I asked to present it, sir, because everyone in this building already believes it was Valdoria. So I want you to argue with me.
     톨리버: 그래서 제가 발표하겠다고 한 겁니다, 대통령님. 이 건물 모두가 이미 발도리아라고 믿고 있으니까요. 그러니까 저랑 따져 주셨으면 합니다.
 
-007. DAN: That's my favorite kind of invitation, Ms. Tolliver, so please start.
+007. DAN: That's my favorite kind of invitation, Ms. Tolliver. Please start.
     댄: 제가 제일 좋아하는 종류의 초대네요, 톨리버 씨. 시작해 줘요.
 
 008. TOLLIVER: First, there's attribution, which is the word for figuring out who did an attack. In a cyberattack it's hard, because the attacker can hide behind other people's computers.
@@ -47,8 +47,8 @@
 011. DAN: Remind me what low, moderate, and high mean, in three words each.
     댄: 낮음, 중간, 높음이 무슨 뜻인지 각각 세 단어로 다시 알려 줘요.
 
-012. TOLLIVER: Low means "possible, not proven," and moderate means "likely, with gaps." High means "very likely, solid," but high is never "certain," because we don't use that word.
-    톨리버: 낮음은 "가능하지만 증명 안 됨", 중간은 "가능성 높음, 빈틈 있음"입니다. 높음은 "가능성 매우 높음, 탄탄함"이지만, 높음도 "확실"은 아닙니다. 그 단어는 안 쓰거든요.
+012. TOLLIVER: Low means "possible, not proven," and moderate means "likely, with gaps." High means "very likely, solid," but high is never "certain." We don't use that word.
+    톨리버: 낮음은 "가능하지만 증명 안 됨", 중간은 "가능성 높음, 빈틈 있음"입니다. 높음은 "가능성 매우 높음, 탄탄함"이지만, 높음도 "확실"은 아닙니다. 저희는 그 단어를 안 씁니다.
 
 013. DAN: In my old job, moderate was a jury that leans but hasn't voted. What's high?
     댄: 예전 직장에선 중간은 기울었지만 아직 표결 안 한 배심원이었어요. 높음은 뭐예요?
@@ -56,7 +56,7 @@
 014. TOLLIVER: High is the jury that has voted, sir, but there's still an appeal.
     톨리버: 높음은 표결을 마친 배심원입니다, 대통령님. 하지만 아직 항소가 남아 있죠.
 
-015. DAN: Good, so give me question one, and your reasons.
+015. DAN: Good. Give me question one, and your reasons.
     댄: 좋아요. 첫 번째 질문이랑 근거를 줘요.
 
 016. TOLLIVER: Question one is whether Black Tide carried out the attack, and the answer is yes, with high confidence.
@@ -86,7 +86,7 @@
 024. TOLLIVER: Unless that happened, which is why it's high, not certain. You found the gap in nine seconds, sir, and it took my team two days.
     톨리버: 그렇다면 모르죠. 그래서 확실이 아니라 높음입니다. 9초 만에 빈틈을 찾으셨네요, 대통령님. 저희 팀은 이틀 걸렸습니다.
 
-025. DAN: I've had practice with juries, so give me question two.
+025. DAN: I've had practice with juries. Give me question two.
     댄: 배심원들 상대로 연습했으니까요. 두 번째 질문 줘요.
 
 026. TOLLIVER: Question two is whether Valdorian military intelligence directed Black Tide, and that's moderate confidence: likely, with gaps.
@@ -110,7 +110,7 @@
 032. TOLLIVER: We have no direct order, no message that says, "Krast to Black Tide, turn off New York." A building is not a confession, sir, and you'd tell me that.
     톨리버: 직접적인 명령이 없습니다. "크라스트가 블랙 타이드에게, 뉴욕을 꺼라" 같은 메시지는 없어요. 건물은 자백이 아닙니다, 대통령님. 대통령님이라면 그렇게 말씀하시겠죠.
 
-033. DAN: I would, so thank you for saying it first. Now give me question three.
+033. DAN: I would. Thank you for saying it first. Now give me question three.
     댄: 그렇게 말하겠죠. 먼저 말해 줘서 고마워요. 이제 세 번째 질문 줘요.
 
 034. TOLLIVER: Question three is whether President Draven ordered it, and that's low confidence: possible, not proven.
@@ -170,7 +170,7 @@
 052. LEILA: I'm sorry, Secretary, but it's my only question, and I ask it about everything. Who does it help to turn off the lights in Darovo?
     레일라: 죄송해요, 장관님. 제 유일한 질문이라 모든 일에 대해 물어요. 다로보의 불을 끄면 누구한테 도움이 되죠?
 
-053. PELL: It helps the next American city, because they'll remember Darovo in the dark.
+053. PELL: It helps the next American city. They'll remember Darovo in the dark.
     펠: 다음 미국 도시한테 도움이 되죠. 어둠 속의 다로보를 기억할 테니까요.
 
 054. LEILA: And who does it hurt?
@@ -197,16 +197,16 @@
 061. DAN: Graham, for the record, your view is written down, and thank you for saying it here and not in a coffee shop.
     댄: 그레이엄, 기록을 위해 말하면 장관 의견은 적혔어요. 커피숍 말고 여기서 말해 줘서 고마워요.
 
-062. PELL: For the record, sir, I'd never go to a coffee shop, because I drink coffee at my desk.
+062. PELL: For the record, sir, I'd never go to a coffee shop. I drink my coffee at my desk.
     펠: 기록을 위해 말씀드리면, 대통령님, 전 절대 커피숍에 안 갑니다. 커피는 제 책상에서 마시거든요.
 
 063. MCALLISTER: Sir, here's my view: option three is a mistake, not because it's too strong, but because it hits the wrong people. Krast doesn't live in the dark, but children do.
     매캘리스터: 대통령님, 제 의견입니다. 셋째는 실수입니다. 너무 강해서가 아니라, 엉뚱한 사람들을 치니까요. 크라스트는 어둠 속에 살지 않지만, 아이들은 살아요.
 
-064. MCALLISTER: But option one alone is too small, because Black Tide will be back in six months with a new name. I'd do one and two: take down the criminals, and let Krast's people know we were inside their house.
-    매캘리스터: 하지만 첫째만으론 너무 작아요. 블랙 타이드는 이름만 바꿔서 6개월 뒤에 돌아올 테니까요. 저라면 첫째와 둘째를 하겠습니다. 범죄자들은 무력화하고, 크라스트 쪽에 우리가 그들 집 안에 있었다는 걸 알리는 거죠.
+064. MCALLISTER: But option one alone is too small. Black Tide will be back in six months with a new name. I'd do one and two: take down the criminals, and let Krast's people know we were inside their house.
+    매캘리스터: 하지만 첫째만으론 너무 작아요. 블랙 타이드는 6개월 뒤에 이름만 바꿔서 돌아올 거예요. 저라면 첫째와 둘째를 하겠습니다. 범죄자들은 무력화하고, 크라스트 쪽에 우리가 그들 집 안에 있었다는 걸 알리는 거죠.
 
-065. ADLER: Option two worries me, Anne, because if we go into their intelligence network, Draven will call it an act of war, even if we only leave a note.
+065. ADLER: Option two worries me, Anne. If we go into their intelligence network, Draven will call it an act of war, even if we only leave a note.
     애들러: 둘째가 걱정돼요, 앤. 그쪽 정보기관 네트워크에 들어가면 쪽지만 남겨도 드라벤이 전쟁 행위라고 할 거예요.
 
 066. MCALLISTER: Miriam, they turned off New York, so a note is the politest thing we can do.
@@ -215,13 +215,13 @@
 067. OKONJO: Mr. President, may I add something that's mine and not yours?
     오콘조: 대통령님, 대통령님 몫 말고 제 몫인 걸 하나 덧붙여도 될까요?
 
-068. DAN: Please, Pat, go ahead, because that's what you're here for.
+068. DAN: Please, Pat, go ahead. That's what you're here for.
     댄: 그래요, 팻, 하세요. 그러라고 계신 거니까요.
 
 069. OKONJO: The Justice Department is preparing indictments, which are charges in a federal court, against eleven members of Black Tide, by name and with photographs.
     오콘조: 법무부가 블랙 타이드 조직원 열한 명을 상대로 실명과 사진을 넣어 연방 법원 기소장을 준비 중입니다.
 
-070. DAN: They'll never stand trial here, because they're in Valdoria.
+070. DAN: Since they're in Valdoria, they'll never stand trial here.
     댄: 발도리아에 있으니까 여기서 재판받을 일은 절대 없겠죠.
 
 071. OKONJO: No, but they'll never travel again, not to Paris, not to London, not to a beach, so their world gets very small.
@@ -233,7 +233,7 @@
 073. DAN: And what about General License Fourteen and the insulin?
     댄: 그리고 일반 허가 14호랑 인슐린은요?
 
-074. LIANG: That's your decision, sir. Senator Pruitt's office called this morning, because he wants it revoked. He says we can't feed a country that turned off New York.
+074. LIANG: That's your decision, sir. Senator Pruitt's office called this morning to say he wants it revoked. He says we can't feed a country that turned off New York.
     량: 그건 대통령님 결정입니다. 프루잇 의원 사무실에서 오늘 아침 철회를 원한다고 전화가 왔어요. 뉴욕을 끈 나라를 먹여 살릴 순 없다고요.
 
 075. DAN: The children's hospital didn't turn off New York, so the license stays.
@@ -242,8 +242,8 @@
 076. LEILA: Thank you, Mr. President.
     레일라: 고맙습니다, 대통령님.
 
-077. DAN: Here's my decision: option one, on Monday night, Darovo time, so every Black Tide server, every wallet, and every tool is gone.
-    댄: 제 결정은 이래요. 첫째, 다로보 시간으로 월요일 밤에 블랙 타이드의 모든 서버, 모든 지갑, 모든 도구를 없애요.
+077. DAN: Here's my decision: option one goes ahead on Monday night, Darovo time. Every Black Tide server, every wallet, and every tool is gone.
+    댄: 제 결정은 이래요. 첫째는 다로보 시간으로 월요일 밤에 진행해요. 블랙 타이드의 모든 서버, 모든 지갑, 모든 도구를 없애요.
 
 078. DAN: Option two is a yes, but with no damage and a note only. They need to know we were there, but they don't need to lose a single file.
     댄: 둘째도 예. 하지만 피해 없이 쪽지만 남겨요. 우리가 거기 있었다는 건 알아야 하지만, 파일 하나도 잃을 필요는 없어요.
@@ -254,8 +254,8 @@
 080. BRIGHTWATER: Understood, sir, options one and two on Monday, and I'll brief the Gang of Eight before we move.
     브라이트워터: 알겠습니다, 대통령님. 월요일에 첫째와 둘째. 움직이기 전에 8인방에 보고하겠습니다.
 
-081. DAN: Before, not after, because Hank taught me that one on television in December.
-    댄: 나중 말고 먼저. 행크가 12월에 TV에서 가르쳐 줬거든요.
+081. DAN: Before, not after. Hank reminded me of that one on television in December.
+    댄: 나중 말고 먼저. 행크가 12월에 TV에서 다시 일깨워 줬죠.
 
 082. ADLER: And publicly, sir, what do we say about Valdoria?
     애들러: 그리고 공개적으로는요, 대통령님? 발도리아에 대해 뭐라고 하죠?
@@ -263,8 +263,8 @@
 083. DAN: We say exactly what Ms. Tolliver said, with three answers and three confidence levels: Black Tide is high, Krast's ministry is moderate, and Draven is low. We say all three out loud.
     댄: 톨리버 씨가 말한 그대로요. 답 셋, 확신 수준 셋. 블랙 타이드는 높음, 크라스트 부처는 중간, 드라벤은 낮음. 셋 다 소리 내서 말해요.
 
-084. TOLLIVER: Sir, no president has ever said a confidence level out loud, because they usually just say "we know."
-    톨리버: 대통령님, 확신 수준을 소리 내서 말한 대통령은 없었습니다. 보통 그냥 "우리는 안다"고 하거든요.
+084. TOLLIVER: Sir, no president has ever said a confidence level out loud. They usually just say "we know."
+    톨리버: 대통령님, 확신 수준을 소리 내서 말한 대통령은 없었습니다. 보통 그냥 "우리는 안다"고 하죠.
 
 085. DAN: Then I'll be the first. If I say "we know" and I'm wrong, the next president can't be believed. That's what I learned in Denver.
     댄: 그럼 제가 처음이 되죠. "우리는 안다"고 했다가 틀리면, 다음 대통령은 믿음을 못 받아요. 그게 제가 덴버에서 배운 거예요.
@@ -278,8 +278,8 @@
 088. DAN: Deputy Minister, did your President order it?
     댄: 차관님, 그쪽 대통령이 명령했어요?
 
-089. SARAN: No, because he learned at the same time you did, on television.
-    사란: 아니요. 대통령님과 같은 시간에 텔레비전으로 아셨어요.
+089. SARAN: No. He learned about it when you did, on television.
+    사란: 아니요. 대통령님과 같은 때 텔레비전으로 아셨어요.
 
 090. DAN: And is he angry at Krast for doing it?
     댄: 그리고 크라스트가 그 짓을 해서 화가 났어요?
@@ -296,20 +296,20 @@
 094. DAN: You answered a question nobody asked, and that's what made us suspicious.
     댄: 아무도 안 한 질문에 답하셨죠. 그게 우리를 의심하게 만들었어요.
 
-095. SARAN: I know, because I'm a diplomat, not a lawyer. Mr. President, I called to ask you one thing: don't turn off our lights.
-    사란: 압니다. 전 변호사가 아니라 외교관이라서요. 대통령님, 하나 부탁하려고 전화했습니다. 저희 불을 끄지 마십시오.
+095. SARAN: I know. I'm a diplomat, not a lawyer. Mr. President, I called to ask you one thing: don't turn off our lights.
+    사란: 압니다. 전 변호사가 아니라 외교관이니까요. 대통령님, 하나 부탁하려고 전화했습니다. 저희 불을 끄지 마십시오.
 
 096. DAN: Why should I listen to you, Deputy Minister?
     댄: 제가 왜 차관님 말을 들어야 해요?
 
-097. SARAN: Because if you turn off Darovo, Krast wins and gets the war he wanted. My President will have to fight you to look strong, and the children's hospital goes dark first, because it always does.
-    사란: 다로보를 끄시면 크라스트가 이기고, 그가 원한 전쟁을 얻으니까요. 저희 대통령은 강해 보이려고 대통령님과 싸워야 할 거고, 어린이 병원이 제일 먼저 꺼집니다. 늘 그러니까요.
+097. SARAN: Because if you turn off Darovo, Krast wins and gets the war he wanted. My President will have to fight you to look strong, and the children's hospital goes dark first. It always does.
+    사란: 다로보를 끄시면 크라스트가 이기고, 그가 원한 전쟁을 얻으니까요. 저희 대통령은 강해 보이려고 대통령님과 싸워야 할 거고, 어린이 병원이 제일 먼저 꺼집니다. 늘 그래요.
 
 098. DAN: We decided yesterday that we're not turning off your lights.
     댄: 어제 그쪽 불은 안 끄기로 결정했어요.
 
-099. SARAN: Thank you. Then what are you doing? I'm not asking for details, I'm asking so I'm not surprised.
-    사란: 감사합니다. 그럼 뭘 하실 겁니까? 세부 사항이 아니라, 놀라지 않으려고 묻는 거예요.
+099. SARAN: Thank you. Then what are you doing? I'm not asking for details. I'm asking so I'm not surprised.
+    사란: 감사합니다. 그럼 뭘 하실 겁니까? 세부 사항을 묻는 게 아닙니다. 놀라지 않으려고 묻는 거예요.
 
 100. DAN: Monday night, a criminal group will stop existing on the internet. And some people in your defense ministry will find a note. Nobody will lose a single file.
     댄: 월요일 밤, 한 범죄 조직이 인터넷에서 존재하지 않게 될 거예요. 그리고 귀국 국방부의 몇몇 사람들이 쪽지를 발견할 거고요. 아무도 파일 하나 잃지 않을 거예요.
@@ -320,13 +320,13 @@
 102. DAN: Is that going to be a problem for you, Viktor?
     댄: 그게 차관님한테 문제가 될까요, 빅토르?
 
-103. SARAN: No, it's a gift, because when my President sees that Krast let the Americans into his house, Krast will have a very bad week, and my week will improve.
+103. SARAN: No, it's a gift. When my President sees that Krast let the Americans into his house, Krast will have a very bad week, and my week will improve.
     사란: 아니요, 선물이죠. 크라스트가 미국인들을 자기 집에 들어오게 했다는 걸 저희 대통령이 보시면, 크라스트는 아주 나쁜 한 주를 보내고 제 한 주는 나아질 테니까요.
 
 104. DAN: Deputy Minister, why are you telling me all this?
     댄: 차관님, 왜 이걸 다 저한테 말해 주는 거예요?
 
-105. SARAN: Because I'm tired of men in uniforms deciding things for my country. And because my President said something last night that I'm not supposed to tell you, not yet.
+105. SARAN: Because I'm tired of men in uniforms deciding things for my country. And my President said something last night that I'm not supposed to tell you, not yet.
     사란: 제복 입은 남자들이 우리나라 일을 정하는 데 지쳤으니까요. 그리고 어젯밤 저희 대통령께서 말씀하신 게 있는데, 아직은 말씀드리면 안 되는 거예요.
 
 106. DAN: "Not yet" — those are your favorite words.
@@ -338,7 +338,7 @@
 108. DAN: He wants to meet me? Where?
     댄: 저를 만나고 싶다고요? 어디서요?
 
-109. SARAN: Not yet, Mr. President, because the priest is knocking. Good luck on Monday, and be polite in Krast's house, and wipe your feet.
+109. SARAN: Not yet, Mr. President. The priest is knocking. Good luck on Monday, and be polite in Krast's house, and wipe your feet.
     사란: 아직은요, 대통령님. 신부님이 노크하네요. 월요일에 행운을 빕니다. 크라스트 집에선 예의 바르게 하시고, 발 닦고 들어가세요.
 
 110. WHITLOCK: He's gone, Mr. President. Did you hear what I heard?
@@ -386,7 +386,7 @@
 124. MCALLISTER: That's three sentences, sir.
     매캘리스터: 세 문장인데요, 대통령님.
 
-125. DAN: Owen would be upset, because I added one.
+125. DAN: Owen would be upset. I added one.
     댄: 오언이 속상해하겠네요. 제가 하나 더했거든요.
 
 126. BRIGHTWATER: Option two is complete, and the note is on the desktop of every computer in the intelligence directorate in Velna, and at the Defense Ministry in Darovo, including one office on the top floor.
@@ -398,28 +398,28 @@
 128. BRIGHTWATER: I didn't say that, sir, but the office has a very large window.
     브라이트워터: 제가 그렇게 말하진 않았습니다, 대통령님. 하지만 그 사무실엔 아주 큰 창문이 있죠.
 
-129. FENN: Sir, the civilian impact is zero, because the power in Darovo is on, and so is the children's hospital, and we're watching it.
+129. FENN: Sir, the civilian impact is zero. The power in Darovo is on, and so is the children's hospital, and we're watching it.
     펜: 대통령님, 민간 피해는 없습니다. 다로보 전력은 켜져 있고, 어린이 병원도 켜져 있어요. 지켜보고 있습니다.
 
 130. DAN: Keep watching it all night.
     댄: 밤새 계속 지켜봐요.
 
-131. ELENA: It's one a.m., and you have your yellow pad, so is it good or bad?
+131. ELENA: It's one a.m., and you've got your yellow pad. Is it good or bad?
     엘레나: 새벽 한 시인데 노란 패드 들고 있네. 좋은 일이야, 나쁜 일이야?
 
 132. DAN: It's the State of the Union next Tuesday, and I haven't written a word.
     댄: 다음 주 화요일이 국정연설인데, 한 글자도 안 썼어.
 
-133. ELENA: You've written something, because I can see the first line.
+133. ELENA: You've written something. I can see the first line.
     엘레나: 뭔가 썼잖아. 첫 줄이 보여.
 
-134. DAN: "The state of our union is tested." That's all I have, and Owen will hate it, because it's too short to be a sentence.
+134. DAN: "The state of our union is tested." That's all I have. Owen will hate it, since it's too short to be a sentence.
     댄: "우리 연방의 상태는 시험받고 있습니다." 그게 다야. 오언이 싫어할 거야, 문장이라기엔 너무 짧아서.
 
 135. OWEN: Too short? Sir, I've been waiting two years for you to write something too short.
     오언: 너무 짧다고요? 대통령님, 대통령님이 너무 짧은 걸 쓰시길 2년 동안 기다렸어요.
 
-136. ELENA: Owen, it's one in the morning, so why are you in my kitchen?
+136. ELENA: Owen, it's one in the morning. Why are you in my kitchen?
     엘레나: 오언, 새벽 한 시인데 왜 우리 부엌에 있어요?
 
 137. OWEN: Aisha called me and said the President was holding a yellow pad. She said, "Go, before he writes a paragraph."
@@ -428,7 +428,7 @@
 138. DAN: "The state of our union is tested." What comes next, Owen?
     댄: "우리 연방의 상태는 시험받고 있습니다." 다음엔 뭐가 와요, 오언?
 
-139. OWEN: You tell me, sir, because you lived it, and I just cut it.
+139. OWEN: You tell me, sir. You lived it, and I just cut it.
     오언: 대통령님이 말씀해 주세요. 직접 겪으셨잖아요. 전 자르기만 해요.
 
 140. DAN: There were twenty-three people and eleven million in the dark, a captain who said crew first, a man in Astoria with a gas stove, and my wife with a bag in her hands.
@@ -437,7 +437,7 @@
 141. OWEN: That's the speech, sir, the whole speech, and now we just need the second line.
     오언: 그게 연설이에요, 대통령님, 연설 전체요. 이제 두 번째 줄만 있으면 돼요.
 
-142. ELENA: Danny, tell him the second line, because you said it to me in the parking lot.
+142. ELENA: Danny, tell him the second line. You said it to me in the parking lot.
     엘레나: 대니, 두 번째 줄 말해 줘. 주차장에서 나한테 했잖아.
 
 143. DAN: I said, "The city came back by hand."
@@ -449,7 +449,7 @@
 145. DAN: "And it is holding."
     댄: "그리고 버티고 있습니다."
 
-146. OWEN: "The state of our union is tested. And it is holding." That's it, sir, so don't touch it, because I'm leaving before you add a third sentence.
+146. OWEN: "The state of our union is tested. And it is holding." That's it, sir. Don't touch it. I'm leaving before you add a third sentence.
     오언: "우리 연방의 상태는 시험받고 있습니다. 그리고 버티고 있습니다." 그거예요, 대통령님. 건드리지 마세요. 세 번째 문장 더하시기 전에 갈게요.
 
 147. AISHA: Mr. President, I'm sorry, but it's two-ten a.m., and Director Fenn has a public message from Darovo on state television.
@@ -462,7 +462,7 @@
     엘레나: 건강상의 이유라고, 대니? 레일라라면 그런 건 없다고 하겠네.
 
 150. DAN: Let me say it plain. We didn't turn off a single light in Darovo, and we left one note, and a general found out his health was suddenly very bad.
-    댄: 쉽게 말할게. 우린 다로보에서 불 하나 안 끄고 쪽지 하나 남겼을 뿐인데, 한 장군이 갑자기 건강이 아주 나빠졌다는 걸 알게 됐어.
+    댄: 쉽게 말할게요. 우린 다로보에서 불 하나 안 끄고 쪽지 하나 남겼을 뿐인데, 한 장군이 갑자기 건강이 아주 나빠졌다는 걸 알게 됐어.
 
 ---
 
@@ -475,10 +475,10 @@
 - **A building is not a confession.** — 건물은 자백이 아니다 / (032)
 - **an alternative explanation** — 다른 설명, 대안 가설 / (037, 038)
 - **a proportional response** — 비례적 대응 / (048)
-- **an offensive cyber operation / take down servers** — 공격적 사이버 작전 / 서버를 무력화하다 / (044)
+- **take down servers** — 서버를 무력화하다 / (044, 064)
 - **an indictment** — 기소(장) / (069)
 - **targeted sanctions** — 표적 제재(특정 개인 대상) / (072)
-- **collateral damage / civilian impact** — 부수적 피해 / 민간 피해 / (058, 129)
+- **civilian impact** — 민간 피해 / (129)
 - **Wipe your feet.** — 발 닦고 들어가라 / (109)
 - **for health reasons** — 건강상의 이유로(사임의 완곡 표현) / (148, 149)
 - **The state of our union is tested. And it is holding.** — 우리 연방의 상태는 시험받고 있습니다. 그리고 버티고 있습니다 / (134, 146)
