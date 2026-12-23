@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 9화 · 서사 기능: 빙하 뒤의 첫 서류 / 빅토르 안셀름(62)이 나글 경감의 사건에 자발적 참고인 진술서를 쓴다 / 1997년 4월 1일 인스브루크 병원 수납 영수증(486,300실링)의 **'a line and a loop'가 자기 서명**이라고 인정한다 / 돈은 사무소 돈이 아니라 **"a client"의 현금**이었다 / 빅토르는 환자를 **"the Americans' most expensive student"**로만 알았다(다른 이름은 모른다) / **"I was twenty-eight. I am sixty-two. I would like to be honest once before I am seventy."** / 카페 암젤에서 빅토르가 다시 **창가 자리**에 앉는다 / 레나의 러시아어 단어 **"Podpis'"**(서명)
-> - 배경: 2031년 10월 28일 화요일 오전 7시 40분, 빈 링 거리(데클런, 서역 근처 싼 펜션에서 걸어감, 레나와 통화, 워싱턴 새벽 1시 40분) → 9시 30분, 안나 레흐너 변호사 사무실(링 안쪽 오래된 건물 3층, 전화부스만 한 승강기, 긴 호두나무 탁자) → 오후 1시, 카페 암젤(녹색 차양, 창가 자리) → 저녁 6시 반, 빈 서역 승강장(나글의 인스브루크행 열차) → 같은 시각 레나와 통화(워싱턴 낮 12시 반, 감찰관실)
+> - 배경: 2031년 10월 28일 화요일 오전 7시 40분, 빈 링 거리(데클런, 서역 근처 싼 펜션에서 걸어감, 레나와 통화, 워싱턴 새벽 2시 40분(유럽만 서머타임이 끝나 시차 5시간)) → 9시 30분, 안나 레흐너 변호사 사무실(링 안쪽 오래된 건물 3층, 전화부스만 한 승강기, 긴 호두나무 탁자) → 오후 1시, 카페 암젤(녹색 차양, 창가 자리) → 저녁 6시 반, 빈 서역 승강장(나글의 인스브루크행 열차) → 같은 시각 레나와 통화(워싱턴 오후 1시 반, 감찰관실)
 > - 등장인물: Declan, Lena(전화), Nagl, Lechner, Viktor, Josef, Oi(전화, 짧게) · 새 단역 없음
 > - 난이도: B1–B2 · 턴 수: 135
 > - 이번 화의 핵심 표현: "on my own dime", "a witness to the witness", "Podpis'", "voluntary statement", "You may decline to answer.", "a cashier's window", "count it twice", "a client's cash", "the most expensive student", "a line and a loop", "Handwriting is opinion.", "for comparison", "sign every page", "honest once before I am seventy", "three drawers", "I would like to be boring.", "Ask me in the winter.", "back by the window", "the correct tip", "with page numbers"
@@ -14,17 +14,17 @@
 
 ## 대본
 
-001. LENA: Declan, it's one forty in the morning here, and I set two alarms so I wouldn't miss your walk. Tell me where you are right now.
-    레나: 데클런, 여긴 새벽 1시 40분이에요. 당신 걷는 시간 놓치기 싫어서 알람을 두 개 맞췄어요. 지금 어디예요?
+001. LENA: Declan, it's two forty in the morning here, and I set two alarms so I wouldn't miss your walk. Tell me where you are right now.
+    레나: 데클런, 여긴 새벽 2시 40분이에요. 당신 걷는 시간 놓치기 싫어서 알람을 두 개 맞췄어요. 지금 어디예요?
 
-002. DECLAN: I'm on the Ring, Lena, walking past a building that looks like a wedding cake with a parking ticket.
-    데클런: 링 거리예요, 레나. 주차 딱지 붙은 웨딩 케이크처럼 생긴 건물 앞을 지나고 있어요.
+002. DECLAN: I'm on the Ring, Lena, passing a building that looks like a wedding cake.
+    데클런: 링 거리예요, 레나. 웨딩 케이크처럼 생긴 건물 앞을 지나는 중이에요.
 
-003. LENA: Did you sleep at all? You landed at six last night, and that hotel near the west station sounded terrible.
-    레나: 잠은 좀 잤어요? 어젯밤 6시에 내렸잖아요. 서역 근처 그 호텔은 얘기만 들어도 끔찍하던데.
+003. LENA: Did you sleep at all? That pension near the west station sounded terrible.
+    레나: 잠은 좀 잤어요? 서역 근처 그 펜션, 얘기만 들어도 끔찍하던데.
 
-004. DECLAN: It's not a hotel. It's a pension with one towel, a radiator that knocks like a landlord, and a very honest price.
-    데클런: 호텔 아니에요. 펜션이에요. 수건 한 장에, 집주인처럼 두드려 대는 라디에이터에, 아주 정직한 가격.
+004. DECLAN: One towel, a radiator that knocks like a landlord, and a very honest price.
+    데클런: 수건 한 장, 집주인처럼 두드려 대는 라디에이터, 그리고 아주 정직한 가격이요.
 
 005. LENA: Did you pay for it with the Dorchester card, like the flight?
     레나: 비행기 표처럼 도체스터 카드로 냈어요?
@@ -38,17 +38,17 @@
 008. DECLAN: She'll get them by Thursday, numbered, and in pencil she can't accuse of anything.
     데클런: 목요일까지 드릴 거예요. 번호 매기고, 트집 잡을 데 없는 연필로요.
 
-009. LENA: I still don't understand one thing. Why did Viktor ask for you? He could sign a statement for Brigitte without any American in the room.
-    레나: 아직도 하나는 이해가 안 돼요. 빅토르는 왜 당신을 불렀을까요? 브리기테 앞에서 서명하는 데 미국 사람이 꼭 있어야 하는 건 아니잖아요.
+009. LENA: I still don't understand one thing. Why did Viktor ask for you? He could sign a statement for Inspector Nagl without any American in the room.
+    레나: 아직도 하나는 이해가 안 돼요. 빅토르는 왜 당신을 불렀을까요? 나글 경감 앞에서 서명하는 데 미국 사람이 꼭 있어야 하는 건 아니잖아요.
 
 010. DECLAN: Frau Lechner's letter said he wanted "a witness to the witness." I think he wants somebody in the room who's heard him say no before.
     데클런: 레흐너 씨 편지엔 '증인의 증인'을 원한다고 돼 있었어요. 전에 그가 '아니요'라고 하는 걸 들어 본 사람이 방에 있길 바라는 것 같아요.
 
-011. LENA: Then here's a word for today, and you'll hear the real thing in about two hours.
-    레나: 그럼 오늘의 단어요. 두 시간쯤 뒤엔 진짜를 보게 될 거예요.
+011. LENA: Then here's a word for today. You'll see the real thing in two hours.
+    레나: 그럼 오늘의 단어요. 두 시간 뒤엔 진짜를 보게 될 거예요.
 
-012. DECLAN: I'm ready, Lena. I've had three coffees, and none of them came with my name on the cup.
-    데클런: 준비됐어요, 레나. 커피를 세 잔 마셨는데, 컵에 내 이름이 적힌 건 하나도 없었어요.
+012. DECLAN: I'm ready. I've had three coffees and no name on any cup.
+    데클런: 준비됐어요. 커피 세 잔 마셨는데, 컵에 이름 적힌 건 하나도 없었어요.
 
 013. LENA: The word is podpis'. It means a signature, the mark you put at the bottom that says this part is mine.
     레나: 단어는 포드피스예요. '서명'이라는 뜻이에요. 맨 아래 적어서 '이건 내 거다'라고 말하는 표시요.
@@ -59,17 +59,17 @@
 015. LENA: In Kharkiv my father said a podpis' was the only part of a letter that couldn't lie. Everything above it could be somebody else's words.
     레나: 하르키우에서 아버지는 포드피스가 편지에서 거짓말을 못 하는 유일한 부분이라고 했어요. 그 위는 다 남의 말일 수 있다고요.
 
-016. DECLAN: Your father would have liked my old boss. He read every contract from the bottom up.
-    데클런: 당신 아버지는 우리 옛날 사장을 좋아했겠네요. 계약서를 전부 아래에서부터 읽었거든요.
+016. DECLAN: Your father would have liked my old boss. He read contracts bottom up.
+    데클런: 당신 아버지는 우리 옛날 사장을 좋아했겠네요. 계약서를 아래부터 읽었거든요.
 
 017. LENA: Declan, one more thing. Last summer Viktor's eyes went to the date before the address, every time. Watch where they go today.
     레나: 데클런, 하나만 더요. 지난여름에 빅토르의 눈은 매번 주소보다 날짜에 먼저 갔어요. 오늘은 어디로 가는지 봐요.
 
-018. DECLAN: I'll watch his eyes, and I'll watch his hands, and I'll try to keep my jokes under ten.
-    데클런: 눈도 보고 손도 볼게요. 농담은 열 개 아래로 해 볼게요.
+018. DECLAN: I'll watch his eyes and his hands, and keep my jokes under ten.
+    데클런: 눈이랑 손을 볼게요. 농담은 열 개 아래로 하고요.
 
-019. LENA: Frau Lechner counted eleven last time. Go to sleep after this, and call me when it's signed.
-    레나: 레흐너 씨가 지난번에 열한 개 셌어요. 그럼 이따 서명 끝나면 전화해요. 난 이제 다시 잘게요.
+019. LENA: Frau Lechner counted eleven last time. Call me when it's signed.
+    레나: 레흐너 씨가 지난번엔 열한 개 셌어요. 서명 끝나면 전화해요.
 
 020. DECLAN: Go back to sleep, Lena. I'll call you when there's ink on it.
     데클런: 다시 자요, 레나. 잉크 묻으면 전화할게요.
@@ -92,14 +92,14 @@
 026. LECHNER: Inspector Nagl, Herr Walsh, welcome. Please come in and sit at the long table, and please don't touch the papers that are already on it.
     레흐너: 나글 경감님, 월시 씨, 어서 오세요. 긴 탁자에 앉으시고, 이미 놓여 있는 서류엔 손대지 말아 주세요.
 
-027. DECLAN: Good morning, Frau Lechner. I promise to keep my hands in my lap, like at my First Communion.
-    데클런: 좋은 아침이에요, 레흐너 씨. 첫영성체 때처럼 손은 무릎 위에 두겠다고 약속할게요.
+027. DECLAN: Good morning. My hands stay in my lap, like at First Communion.
+    데클런: 좋은 아침이에요. 첫영성체 때처럼 손은 무릎 위에 둘게요.
 
 028. LECHNER: That is one, Herr Walsh. I see you have not changed.
     레흐너: 하나예요, 월시 씨. 변하지 않으셨군요.
 
-029. NAGL: Frau Doktor, before your client arrives, may I say how this will work, so that nobody is surprised?
-    나글: 박사님, 의뢰인이 오시기 전에 어떻게 진행할지 말씀드려도 될까요? 아무도 놀라지 않게요.
+029. NAGL: Frau Doktor, may I explain how this will work before he arrives?
+    나글: 박사님, 의뢰인이 오시기 전에 진행 방식을 설명해도 될까요?
 
 030. LECHNER: Please do. I prefer rules to surprises, especially before lunch.
     레흐너: 그러세요. 저는 놀라움보다 규칙이 좋아요. 특히 점심 전에는요.
@@ -113,38 +113,38 @@
 033. NAGL: Mister Walsh is here because your client asked for him in writing. He may listen, and he may take notes, but he may not ask questions unless I allow it.
     나글: 월시 씨가 여기 계신 건 의뢰인이 서면으로 요청했기 때문이에요. 듣고 메모하는 건 되지만, 제가 허락하지 않으면 질문은 안 돼요.
 
-034. DECLAN: I'm used to that rule, Inspector. It's how my mother ran Sunday dinner for forty years.
-    데클런: 그 규칙엔 익숙해요, 경감님. 우리 엄마가 40년 동안 일요일 저녁을 그렇게 운영했거든요.
+034. DECLAN: I know that rule. My mother ran Sunday dinner that way for forty years.
+    데클런: 그 규칙 알아요. 우리 엄마가 40년 동안 일요일 저녁을 그렇게 운영했거든요.
 
 035. LECHNER: Two, Herr Walsh. And the statement will cover one document only, the receipt from April 1997. Not one inch more.
     레흐너: 둘이에요, 월시 씨. 그리고 진술은 문서 하나만 다룹니다. 1997년 4월 영수증이요. 단 1센티미터도 더는 안 돼요.
 
-036. VIKTOR: Anna, you make it sound like a dentist's appointment. Good morning, Inspector, and good morning, Herr Walsh.
-    빅토르: 안나, 무슨 치과 예약처럼 말하는군. 안녕하십니까, 경감님. 안녕하십니까, 월시 씨.
+036. VIKTOR: Anna, you make it sound like the dentist. Good morning to you both.
+    빅토르: 안나, 무슨 치과처럼 말하는군. 두 분 다 안녕하십니까.
 
-037. DECLAN: Good morning, Viktor. You're walking without the cane today.
-    데클런: 안녕하세요, 빅토르. 오늘은 지팡이 없이 걸으시네요.
+037. DECLAN: You're walking without the cane today, Viktor.
+    데클런: 오늘은 지팡이 없이 걸으시네요, 빅토르.
 
 038. VIKTOR: The new knee and I finally signed a peace treaty, Herr Walsh. It took fourteen months and a very expensive physiotherapist.
     빅토르: 새 무릎이랑 드디어 평화 조약을 맺었습니다, 월시 씨. 14개월이랑 아주 비싼 물리치료사가 들었죠.
 
-039. NAGL: Herr Anselm, thank you for coming. Before we begin, do you understand that you may stop at any time?
-    나글: 안셀름 씨, 와 주셔서 감사합니다. 시작하기 전에, 언제든 멈출 수 있다는 걸 이해하시죠?
+039. NAGL: Herr Anselm, thank you. You understand that you may stop at any time?
+    나글: 안셀름 씨, 감사합니다. 언제든 멈출 수 있다는 건 이해하시죠?
 
 040. VIKTOR: I understand, Inspector. I have spent thirty years stopping at the right time. Today I would like to try the other thing.
     빅토르: 이해합니다, 경감님. 저는 30년 동안 적당한 때 멈추며 살았습니다. 오늘은 반대쪽을 해 보고 싶군요.
 
-041. LECHNER: Viktor, I advised you in writing not to come today, and I will advise you again when we finish.
-    레흐너: 빅토르, 오늘 오지 말라고 서면으로 조언했고, 끝나면 다시 조언할 거예요.
+041. LECHNER: Viktor, I advised you in writing not to come today.
+    레흐너: 빅토르, 오늘 오지 말라고 서면으로 조언했어요.
 
-042. VIKTOR: And I will frame both letters, Anna. Shall we begin?
-    빅토르: 그럼 그 편지 두 통을 액자에 넣지, 안나. 시작할까요?
+042. VIKTOR: And I will frame your letter, Anna. Shall we begin?
+    빅토르: 그 편지는 액자에 넣지, 안나. 시작할까요?
 
 043. NAGL: I'm putting a copy of a document on the table. It's a cashier's receipt from the hospital in Innsbruck, dated the first of April, 1997.
     나글: 탁자 위에 문서 사본을 하나 놓겠습니다. 인스브루크 병원의 수납 영수증이고, 날짜는 1997년 4월 1일이에요.
 
-044. DECLAN: His eyes went to the date first. Lena told me to watch.
-    데클런: 날짜에 먼저 눈이 갔어요. 레나가 잘 보라고 했거든요.
+044. DECLAN: His eyes went to the date first.
+    데클런: 날짜에 먼저 눈이 갔네요.
 
 045. NAGL: Mister Walsh, that was a comment, not a question, so I'll allow it once.
     나글: 월시 씨, 그건 질문이 아니라 의견이니까 한 번은 봐 드릴게요.
@@ -158,8 +158,8 @@
 048. VIKTOR: I recognize it, Inspector. I stood at that window, and the woman behind the glass counted the notes slower than anyone I have ever met.
     빅토르: 알아봅니다, 경감님. 제가 그 창구 앞에 서 있었고, 유리 뒤의 여자분은 제가 만난 누구보다 지폐를 천천히 셌습니다.
 
-049. NAGL: At the bottom, on the line for the person paying, there's a signature. Is that your signature?
-    나글: 맨 아래, 지불한 사람 칸에 서명이 있어요. 그게 당신 서명입니까?
+049. NAGL: At the bottom, there's a signature. Is that your signature?
+    나글: 맨 아래에 서명이 있어요. 그게 당신 서명입니까?
 
 050. LECHNER: Viktor, you don't have to answer that question. Think about it for one moment.
     레흐너: 빅토르, 그 질문엔 대답하지 않아도 돼요. 잠깐만 생각해 봐요.
@@ -200,8 +200,8 @@
 062. VIKTOR: I was twenty-eight, Anna, with one suit and a great deal of cash. A young man with that much money counts it until his hands stop shaking.
     빅토르: 스물여덟이었어, 안나. 정장은 한 벌에 현금은 엄청 많았지. 그만한 돈을 든 젊은 남자는 손이 떨리지 않을 때까지 세는 거야.
 
-063. NAGL: The hospital's visitor record for the same day has one line: "friend of the family." Did you write that line?
-    나글: 같은 날 병원 방문자 기록에 한 줄이 있어요. '가족의 친구.' 그 줄을 당신이 썼습니까?
+063. NAGL: The visitor book that day says "friend of the family." Did you write that?
+    나글: 그날 방문자 기록엔 '가족의 친구'라고 적혀 있어요. 그걸 당신이 썼습니까?
 
 064. VIKTOR: I wrote it, Inspector, because I was told to write it. I was not anybody's friend, and I had never met the family.
     빅토르: 제가 썼습니다, 경감님. 그렇게 쓰라고 들었으니까요. 저는 누구의 친구도 아니었고, 그 가족을 만난 적도 없었습니다.
@@ -218,8 +218,8 @@
 068. VIKTOR: That is a very Austrian question, and I respect it. I knew almost nothing. The partner called him "the Americans' most expensive student," and he laughed when he said it.
     빅토르: 아주 오스트리아다운 질문이군요. 존중합니다. 거의 아무것도 몰랐습니다. 파트너는 그를 '미국 사람들의 가장 비싼 학생'이라고 불렀고, 그 말을 하면서 웃었어요.
 
-069. NAGL: "The Americans' most expensive student." Did you understand what that meant?
-    나글: '미국 사람들의 가장 비싼 학생.' 그게 무슨 뜻인지 이해하셨습니까?
+069. NAGL: Did you understand what that meant?
+    나글: 그게 무슨 뜻인지 이해하셨습니까?
 
 070. VIKTOR: I understood that it was a joke, and that I was not supposed to ask what the joke was about. In that office, the best clerks were the ones who never asked.
     빅토르: 농담이라는 건 알았습니다. 그리고 그게 무슨 농담인지 물으면 안 된다는 것도요. 그 사무소에서 제일 좋은 사무원은 절대 묻지 않는 사람이었습니다.
@@ -230,11 +230,11 @@
 072. VIKTOR: Only the name on the bill, Inspector, the American name. If he had another name, nobody ever trusted me with it.
     빅토르: 청구서에 적힌 이름뿐입니다, 경감님. 미국 이름이요. 다른 이름이 있었다 해도, 아무도 그걸 제게 맡길 만큼 믿지 않았습니다.
 
-073. DECLAN: That's two sentences, and the second one sounded almost disappointed.
-    데클런: 문장 두 개인데, 두 번째는 거의 서운하게 들렸어요.
+073. DECLAN: The second sentence sounded almost disappointed.
+    데클런: 두 번째 문장은 거의 서운하게 들렸어요.
 
-074. LECHNER: Three, Herr Walsh, and the Inspector is looking at you.
-    레흐너: 셋이에요, 월시 씨. 경감님이 쳐다보고 계세요.
+074. LECHNER: Three, Herr Walsh. The Inspector is watching you.
+    레흐너: 셋이에요, 월시 씨. 경감님이 보고 계세요.
 
 075. NAGL: Herr Anselm, I have to ask one more thing. Why are you telling me this now, after so many years of saying nothing?
     나글: 안셀름 씨, 하나 더 여쭤야겠어요. 그렇게 오랫동안 아무 말 안 하시다가, 왜 지금 말씀하시는 겁니까?
@@ -248,8 +248,8 @@
 078. VIKTOR: It was beautifully calm. But my signature is many things, Inspector, and it is not a forgery. It is Austrian, it is badly made, and it is mine.
     빅토르: 아름다울 만큼 차분했죠. 하지만 제 서명은 많은 것이어도, 위조는 아닙니다, 경감님. 오스트리아산이고, 엉성하고, 제 겁니다.
 
-079. LECHNER: Viktor, that is a reason, and the statement doesn't need reasons. Let's keep it to the receipt.
-    레흐너: 빅토르, 그건 이유예요. 진술서엔 이유가 필요 없어요. 영수증 얘기만 해요.
+079. LECHNER: Viktor, the statement doesn't need reasons. Keep it to the receipt.
+    레흐너: 빅토르, 진술서엔 이유가 필요 없어요. 영수증 얘기만 해요.
 
 080. VIKTOR: Then write this one down too, Inspector, because it is short. I was twenty-eight. I am sixty-two. I would like to be honest once before I am seventy.
     빅토르: 그럼 이것도 적어 주세요, 경감님. 짧으니까요. 저는 스물여덟이었습니다. 지금은 예순둘입니다. 일흔이 되기 전에 한 번은 정직하고 싶습니다.
@@ -284,7 +284,7 @@
 090. DECLAN: That's a serious mustache, Viktor. It looks like it has its own lawyer.
     데클런: 콧수염이 진지하네요, 빅토르. 자기 변호사가 따로 있을 것 같아요.
 
-091. LECHNER: Four, Herr Walsh. I'll allow it, because it's accurate.
+091. LECHNER: Four, Herr Walsh. Accurate, so I'll allow it.
     레흐너: 넷이에요, 월시 씨. 정확하니까 봐 드리죠.
 
 092. NAGL: I'll read the statement back to you in German, Herr Anselm. Then Frau Lechner's office will give you the English translation, and you'll sign every page of both.
@@ -293,8 +293,8 @@
 093. VIKTOR: Both languages. Two summers ago I told Agent Sokol that German is for conversation and English is for contracts.
     빅토르: 두 언어 다요. 재작년 여름에 소콜 요원에게 독일어는 대화용이고 영어는 계약용이라고 했죠.
 
-094. DECLAN: I remember that, Viktor. You said one sentence was a contract you signed a long time ago.
-    데클런: 기억나요, 빅토르. 어떤 문장 하나는 오래전에 서명한 계약이라고 했잖아요.
+094. DECLAN: I remember, Viktor. You said that sentence was an old contract.
+    데클런: 기억나요, 빅토르. 그 문장은 오래된 계약이라고 했잖아요.
 
 095. VIKTOR: Today I am signing a different contract, Herr Walsh, in both languages, so that nobody can say I didn't understand it.
     빅토르: 오늘은 다른 계약에 서명합니다, 월시 씨. 두 언어로요. 제가 이해하지 못했다고 아무도 말할 수 없게.
@@ -326,20 +326,20 @@
 104. JOSEF: Herr Anselm, good afternoon. The back room is free, and I can prepare the table by the wall, as usual since the spring.
     요제프: 안셀름 씨, 안녕하십니까. 안쪽 방이 비어 있습니다. 봄부터 늘 그러셨듯 벽 쪽 자리를 준비해 드릴까요?
 
-105. VIKTOR: No, Josef. Today I'll sit by the window, with a small brown and two newspapers, like before.
-    빅토르: 아니, 요제프. 오늘은 창가에 앉겠네. 작은 브라우너에 신문 두 개, 예전처럼.
+105. VIKTOR: No, Josef. The window today, with a small brown and two newspapers.
+    빅토르: 아니, 요제프. 오늘은 창가로 하지. 작은 브라우너에 신문 두 개.
 
-106. JOSEF: By the window, sir? Of course. And for the gentleman who appreciates water, and the lady from the police?
-    요제프: 창가 말씀이십니까? 물론이죠. 물을 아끼시는 신사분과 경찰 숙녀분께는요?
+106. JOSEF: The window, sir? Of course. And what may I bring your guests?
+    요제프: 창가 말씀이십니까? 물론이죠. 손님들께는 뭘 가져다드릴까요?
 
-107. NAGL: A small black for me, please, and I'll pay for my own, because I'm here on duty.
-    나글: 저는 작은 블랙 하나요. 그리고 제 건 제가 낼게요. 근무 중이라서요.
+107. NAGL: A small black, please. I'll pay my own, because I'm on duty.
+    나글: 작은 블랙 하나 주세요. 근무 중이라 제 건 제가 낼게요.
 
 108. DECLAN: A small black and the water, Josef. Last time the water was the best thing that happened to me in Vienna.
     데클런: 작은 블랙이랑 물이요, 요제프. 지난번엔 물이 빈에서 나한테 일어난 제일 좋은 일이었어요.
 
-109. JOSEF: The water remembers you too, sir. Herr Anselm, the newspapers, still warm from the delivery boy.
-    요제프: 물도 손님을 기억합니다. 안셀름 씨, 신문입니다. 배달하는 아이 손에서 아직 따뜻해요.
+109. JOSEF: The water remembers you too, sir. And your newspapers, Herr Anselm.
+    요제프: 물도 손님을 기억합니다. 신문 여기 있습니다, 안셀름 씨.
 
 110. VIKTOR: Thank you, Josef. You can see the whole street from this chair, Herr Walsh, and the whole street can see me.
     빅토르: 고맙네, 요제프. 이 의자에선 거리 전체가 보입니다, 월시 씨. 거리 전체에서도 제가 보이고요.
@@ -353,8 +353,8 @@
 113. NAGL: Herr Anselm, if anyone contacts you about today, call my office directly, not the local station. I'll write the number on the back of my card.
     나글: 안셀름 씨, 오늘 일로 누가 연락해 오면 동네 경찰서 말고 제 사무실로 바로 전화하세요. 명함 뒤에 번호를 적어 드릴게요.
 
-114. VIKTOR: You are very correct, Inspector. I've been told that's your best quality, and also your most annoying one.
-    빅토르: 아주 깍듯하시군요, 경감님. 그게 경감님의 제일 좋은 점이자 제일 성가신 점이라고 들었습니다.
+114. VIKTOR: You are very correct, Inspector. I hear it's also your most annoying quality.
+    빅토르: 아주 깍듯하시군요, 경감님. 그게 제일 성가신 점이기도 하다고 들었습니다.
 
 115. NAGL: My chief says both things on the same day, often in the same sentence.
     나글: 우리 국장님은 같은 날 두 말을 다 해요. 같은 문장 안에서도 자주요.
@@ -371,50 +371,84 @@
 119. DECLAN: It's my credit union, Viktor, but my mother does approve every purchase in spirit.
     데클런: 내 신협이에요, 빅토르. 그래도 모든 결제는 엄마가 마음속으로 승인해요.
 
-120. LECHNER: Five, Herr Walsh. I came only to check that my client paid in cash and didn't sign anything else.
-    레흐너: 다섯이에요, 월시 씨. 의뢰인이 현금으로 내고 다른 데 서명 안 하는지 확인하러 들렀을 뿐이에요.
+120. LECHNER: Five, Herr Walsh. I only came to see that he paid in cash.
+    레흐너: 다섯이에요, 월시 씨. 의뢰인이 현금으로 내는지 보러 왔을 뿐이에요.
 
-121. JOSEF: Four euros eighty, Herr Anselm, for the small brown. Thank you, sir, five euros is exactly right.
-    요제프: 작은 브라우너, 4유로 80센트입니다, 안셀름 씨. 감사합니다. 5유로면 딱 맞습니다.
+121. JOSEF: Four euros eighty, Herr Anselm. Thank you, five is exactly right.
+    요제프: 4유로 80센트입니다, 안셀름 씨. 감사합니다. 5유로면 딱 맞습니다.
 
 122. VIKTOR: Last summer I left you twenty euros on a bill of eleven, Josef. Today I tip like a man who isn't frightened, and you'll have to forgive me.
     빅토르: 지난여름엔 11유로에 20유로를 두고 갔지, 요제프. 오늘은 겁먹지 않은 사람처럼 팁을 주네. 용서하게.
 
-123. JOSEF: It's the correct tip, sir, and I'm very happy to see it. Welcome back to the window.
-    요제프: 딱 맞는 팁입니다. 그걸 보니 아주 기쁩니다. 창가로 돌아오신 걸 환영합니다.
+123. JOSEF: It's the correct tip, sir. Welcome back to the window.
+    요제프: 딱 맞는 팁입니다. 창가로 돌아오신 걸 환영합니다.
 
-124. NAGL: Mister Walsh, my train leaves in ten minutes, and I want to say one thing before the doors close.
-    나글: 월시 씨, 기차가 10분 뒤에 출발해요. 문 닫히기 전에 하나 말해 두고 싶어요.
+124. NAGL: Mister Walsh, my train leaves in ten minutes. One thing first.
+    나글: 월시 씨, 기차가 10분 뒤에 떠나요. 그 전에 하나만요.
 
-125. DECLAN: Go ahead, Inspector. I've got a visitor badge in Washington, so I'm good at standing by doors.
-    데클런: 말씀하세요, 경감님. 워싱턴에서 방문객 출입증 차고 다녀서, 문 옆에 서 있는 건 잘해요.
+125. DECLAN: Go ahead, Inspector. Visitors in Washington get very good at standing by doors.
+    데클런: 말씀하세요, 경감님. 워싱턴 방문객은 문 옆에 서 있는 데 아주 능숙해지거든요.
 
 126. NAGL: Today a man signed his name to one true thing. Please don't let anyone in your country turn it into more than that, or less.
     나글: 오늘 한 사람이 진실 한 가지에 이름을 적었어요. 당신 나라의 누구도 그걸 그보다 크게도, 작게도 만들지 못하게 해 주세요.
 
-127. DECLAN: More or less is exactly what I'm paid to stop, Inspector. I'll send my notes to the Inspector General, and nobody else.
-    데클런: 크게든 작게든, 그걸 막는 게 내 일이에요, 경감님. 메모는 감찰관님께만 보낼게요.
+127. DECLAN: More or less is exactly what I've spent my life stopping, Inspector. I'll send my notes to the Inspector General, and nobody else.
+    데클런: 크게든 작게든, 그걸 막는 게 내 평생 일이었어요, 경감님. 메모는 감찰관님께만 보낼게요.
 
-128. LENA: Declan, it's twelve thirty here, and the Inspector General is standing next to my desk. Is there ink on it?
-    레나: 데클런, 여긴 12시 반이고, 감찰관님이 제 책상 옆에 서 계세요. 잉크 묻었어요?
+128. NAGL: Then we'll speak when the institute calls. Find a pension with two towels.
+    나글: 그럼 연구소 연락 오면 얘기해요. 수건 두 장 주는 펜션 찾으세요.
 
-129. DECLAN: There's ink on twelve pages, Lena, in two languages. The line and the loop are his, and he said so out loud.
+129. LENA: Declan, it's one thirty here, and the Inspector General is standing next to my desk. Is there ink on it?
+    레나: 데클런, 여긴 1시 반이고, 감찰관님이 제 책상 옆에 서 계세요. 잉크 묻었어요?
+
+130. DECLAN: There's ink on twelve pages, Lena, in two languages. The line and the loop are his, and he said so out loud.
     데클런: 열두 쪽에 잉크가 묻었어요, 레나. 두 언어로요. 선과 고리는 그의 것이고, 본인이 소리 내서 그렇게 말했어요.
 
-130. OI: Mister Walsh, this is Margaret Oi. I don't need the statement, because it belongs to an Austrian case. I need your notes, and the time you arrived.
+131. OI: Mister Walsh, this is Margaret Oi. I don't need the statement, because it belongs to an Austrian case. I need your notes, and the time you arrived.
     오이: 월시 씨, 마거릿 오이예요. 진술서는 필요 없어요. 오스트리아 사건 거니까요. 필요한 건 당신 메모, 그리고 도착한 시각이에요.
 
-131. DECLAN: Nine twenty-eight in the morning, Inspector General, and I left the room at eleven fifty-four. The notes are numbered from one to nine.
+132. DECLAN: Nine twenty-eight in the morning, Inspector General, and I left the room at eleven fifty-four. The notes are numbered from one to nine.
     데클런: 오전 9시 28분입니다, 감찰관님. 방에서 나온 건 11시 54분이고요. 메모는 1번부터 9번까지 번호를 매겼어요.
 
-132. OI: Good. Send them on Thursday, as Agent Sokol says you promised. And Mister Walsh, keep the receipt for your coffee.
-    오이: 좋아요. 소콜 요원 말로는 목요일에 보내겠다고 약속했다죠. 그렇게 하세요. 그리고 월시 씨, 커피 영수증은 챙기세요.
+133. OI: Good. Send them Thursday. And Mister Walsh, keep your coffee receipt.
+    오이: 좋아요. 목요일에 보내세요. 그리고 월시 씨, 커피 영수증은 챙기세요.
 
-133. LENA: You only made five jokes, Declan. Frau Lechner must think you're sick.
-    레나: 농담을 다섯 개밖에 안 했네요, 데클런. 레흐너 씨는 당신이 아픈 줄 알겠어요.
-
-134. DECLAN: She thinks I'm improving, Lena. But here's the part I'll write on the right side tonight, in small letters.
-    데클런: 내가 나아지고 있다고 생각할 거예요, 레나. 근데 오늘 밤 오른쪽 칸에 작은 글씨로 적을 게 하나 있어요.
+134. LENA: You only made five jokes today, Declan, and Frau Lechner must think you're sick. So what goes on the right side of your notebook tonight?
+    레나: 오늘 농담을 다섯 개밖에 안 했네요, 데클런. 레흐너 씨는 당신이 아픈 줄 알겠어요. 그래서 오늘 밤 수첩 오른쪽 칸엔 뭘 적을 거예요?
 
 135. DECLAN: For thirty-four years, Viktor signed for other people. Today he signed for himself, sat by the window, and tipped exactly the right amount.
     데클런: 34년 동안 빅토르는 남을 위해 서명했어요. 오늘은 자기를 위해 서명하고, 창가에 앉고, 딱 맞는 팁을 줬어요.
+
+
+## 핵심 표현 정리 (낭독하지 않음)
+
+- **on my own dime** — 내 돈으로, 자비로 (006)
+- **with page numbers** — 쪽 번호를 붙여서 (007)
+- **a witness to the witness** — 증인을 지켜보는 증인 (010)
+- **Podpis'** — (러시아어) 포드피스: 서명 (013, 014, 015)
+- **read something bottom up** — 아래에서부터 거꾸로 읽다 (016)
+- **sign a peace treaty** — 평화 조약을 맺다: 화해하다 (038)
+- **a voluntary witness statement** — 자발적 참고인 진술 (031)
+- **decline a question** — 질문에 답하기를 거절하다 (032)
+- **Not one inch more.** — 단 한 치도 더는 안 된다 (035)
+- **a cashier's receipt** — 수납 창구 영수증 (043)
+- **a line and a loop** — 선 하나와 고리 하나(서명 모양) (051)
+- **a client's cash** — 고객의 현금 (053)
+- **count it twice** — 두 번 세다 (057, 058)
+- **the Americans' most expensive student** — 미국 사람들의 가장 비싼 학생 (068)
+- **go back to being furniture** — 다시 가구로 돌아가다: 조용히 있다 (083)
+- **for comparison** — 비교용으로 (085)
+- **Handwriting is opinion.** — 필체는 의견이다 (087)
+- **I would like to be honest once before I am seventy.** — 일흔이 되기 전에 한 번은 정직하고 싶다 (080)
+- **sign every page** — 모든 쪽에 서명하다 (092)
+- **a statement in three drawers** — 서랍 세 개에 든 진술서 (098)
+- **I would like to be boring.** — 지루해지고 싶다: 조용히 살고 싶다 (098)
+- **the next inch** — 그다음 한 치 (100)
+- **Ask me in the winter.** — 겨울에 물어보세요 (101)
+- **expensive to touch** — 건드리기엔 비싼 (112)
+- **the correct tip** — 딱 맞는 팁 (123)
+- **Welcome back to the window.** — 창가로 돌아오신 걸 환영합니다 (123)
+
+## 다음 화 예고 (낭독하지 않음)
+
+- 3부 10화 Mother and Son. 11월 18일 화요일, 인스브루크 법의학연구소. 미국인 유전학자 젠 페이크가 나글에게, 그리고 화면 너머 워싱턴의 감찰관실에 결과를 설명한다. 서른네 해 동안 산에 있던 청년과, 위스콘신의 한 어머니.
