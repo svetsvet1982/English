@@ -7,7 +7,7 @@
 > - 배경: 애스토리아 버스 차고지 옆 교통 노동자 88지부 회관 뒷방(2028년 6월 8일 목 오후 5시 30분) → 같은 회관 본회의장, 집행위원회와 조합원 약 2백 명(6시 30분) → 회관 앞 인도, 차고지 불빛 아래(밤 9시). 초여름.
 > - 등장인물: Dan, Rose, Mr. Stathis, Eddie Walsh(은퇴 기사, 1980년 커피를 준 월시 순경의 아들, 새 단역), Carl Dowd(88지부 위원장, 새 단역), Gloria Banks(88지부 연금 이사, 새 단역), Tony Russo, Marty, Aisha, June, Kevin
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "local", "executive board", "trustee", "pension fund", "returns", "vote no", "a debt of honor", "rank and file", "hold the floor", "milk crate", "unanimous"
+> - 이번 화의 핵심 표현: "local", "executive board", "trustee", "pension fund", "returns", "vote no", "a debt of honor", "rank and file", "hold the floor", "milk crate", "a show of hands"
 > - 복선/연결: 1980년 우유 상자(1부 14화)와 존 레이든의 이름표 · 월시 순경의 커피(2부 8화) · 비니 루소의 30년 법률 업무 = 루소 집안에 진 신세 · 시 연금 기금 펀드 IV 10월 투표(3부 6화)와 연금 이사 글로리아 뱅크스(→4부 16화) · 여론조사 반등 · 경선 TV 토론 예고(→4부 10화)
 
 ---
@@ -20,7 +20,7 @@
 002. ROSE: If it's the coffee you threw at Marty, I don't want to see it.
     로즈: 마티한테 던진 커피면 보고 싶지 않아.
 
-003. STATHIS: It's better than coffee, so look on the shelf, above the trophies.
+003. STATHIS: It's better than coffee. Look on the shelf, above the trophies.
     스타티스: 커피보다 좋은 거야. 저기 선반 봐. 트로피 위에.
 
 004. DAN: It's an old milk crate, but wait, is that the one—?
@@ -44,10 +44,10 @@
 010. ROSE: You never told me, Stathis, not once in forty-eight years.
     로즈: 한 번도 말 안 했잖아, 스타티스. 48년 동안 한 번도.
 
-011. STATHIS: You never came to the hall, Rose, because you said the hall was for men who don't come home for dinner.
+011. STATHIS: You never came to the hall, Rose. You said the hall was for men who don't come home for dinner.
     스타티스: 넌 회관에 안 왔잖아, 로즈. 회관은 저녁 먹으러 집에 안 오는 남자들 데라면서.
 
-012. ROSE: It was, and it still is, so look at all these men.
+012. ROSE: It was, and it still is. Look at all these men.
     로즈: 그랬지. 지금도 그래. 이 남자들 좀 봐.
 
 013. EDDIE: Mrs. Reardon, I don't know if you remember me, but I'm Eddie Walsh, and I drove the Q32 for twenty-eight years.
@@ -68,7 +68,7 @@
 018. DAN: I'll drink anything you give me tonight, Mr. Walsh, I promise.
     댄: 오늘 밤엔 주시는 건 뭐든 마실게요, 월시 씨. 약속해요.
 
-019. EDDIE: Good, because the coffee here is terrible, even worse than the Athena.
+019. EDDIE: Good. The coffee here is terrible, even worse than the Athena's.
     에디: 좋아요. 여기 커피 끔찍하거든요. 아테나보다 더해요.
 
 020. ROSE: Nothing in this city is worse than the Athena's coffee, Eddie.
@@ -83,7 +83,7 @@
 023. CARL: The board is eleven votes, and right now, six want Tony Russo. It's not because they love Tony, but because of his father.
     칼: 이사회는 열한 표예요. 지금은 여섯 명이 토니 루소를 원해요. 토니를 좋아해서가 아니라 아버지 때문에요.
 
-024. DAN: You mean Vinnie Russo, because Mr. Stathis told me he did your legal work for thirty years.
+024. DAN: You mean Vinnie Russo. Mr. Stathis told me he did your legal work for thirty years.
     댄: 비니 루소 말씀이죠. 스타티스 씨가 30년 동안 여기 법률 일을 봤다고 하셨어요.
 
 025. CARL: For thirty years, Vinnie handled every grievance we filed and every driver fired for something stupid. He did it at half his rate, and sometimes for nothing.
@@ -101,7 +101,7 @@
 029. CARL: And Gloria, our trustee on the city pension board, will ask you a question, and not a friendly one.
     칼: 그리고 시 연금 이사회 우리 쪽 이사인 글로리아가 질문할 거예요. 친절한 질문은 아니고요.
 
-030. DAN: You mean Fund IV, the Larchmont fund, because I've read the slides.
+030. DAN: You mean Fund IV, the Larchmont fund. I've read the slides.
     댄: 펀드 IV 말씀이죠. 라치몬트 펀드요. 슬라이드 읽어 봤어요.
 
 031. CARL: You know about Fund IV?
@@ -110,10 +110,10 @@
 032. DAN: I was in the room when Gladys Moore spoke to the board last August, for two minutes and fifty-eight seconds, with a thermometer.
     댄: 작년 8월에 글래디스 무어 씨가 이사회에서 발언할 때 그 자리에 있었어요. 2분 58초. 온도계 들고요.
 
-033. CARL: Then you know the vote's in October, and our pensions are in that fund, so Gloria still won't be friendly.
+033. CARL: Then you know the vote's in October, and you know our pensions are in that fund. Gloria still won't be friendly.
     칼: 그럼 투표가 10월인 것도, 우리 연금이 그 펀드에 들어 있는 것도 아시겠네요. 그래도 글로리아는 친절하지 않을 거예요.
 
-034. MARTY: Danny, a word, because Tony's here early, and he's shaking hands in the hallway like it's a wedding.
+034. MARTY: Danny, a word. Tony's here early, and he's shaking hands in the hallway like it's a wedding.
     마티: 대니, 잠깐. 토니가 일찍 왔어. 복도에서 결혼식처럼 악수하고 다녀.
 
 035. DAN: Let him shake hands, because in a way, it's his father's union too.
@@ -122,16 +122,16 @@
 036. MARTY: That's a very generous thing to say, so don't say it out there.
     마티: 아주 너그러운 말이네. 밖에선 하지 마.
 
-037. RUSSO: Dan and Mrs. Reardon, you came to my father's union with your mother, which is smart.
-    루소: 댄, 레이든 부인. 우리 아버지 노조에 어머니랑 같이 왔네요. 똑똑하네.
+037. RUSSO: Dan, Mrs. Reardon. You brought your mother to my father's union, Dan, which is smart.
+    루소: 댄, 레이든 부인. 우리 아버지 노조에 어머니를 모시고 왔네요. 똑똑하네.
 
-038. ROSE: It's my husband's union, Tony, because your father was the lawyer, but my husband drove the bus.
+038. ROSE: It's my husband's union, Tony. Your father was the lawyer, but my husband drove the bus.
     로즈: 우리 남편 노조야, 토니. 네 아버지는 변호사였고 우리 남편은 버스를 몰았어.
 
 039. RUSSO: Fair enough, Mrs. Reardon, and since both of them are gone, let's let them share it tonight.
     루소: 맞는 말씀이에요, 레이든 부인. 두 분 다 가셨으니 오늘 밤은 나눠 갖게 하죠.
 
-040. ROSE: Hm, that was nice, and I don't trust it, but it was nice.
+040. ROSE: Hm. That was nice, and I don't trust it, but it was nice.
     로즈: 흠. 좋은 말이네. 안 믿기지만 좋은 말이었어.
 
 041. CARL: Okay, brothers and sisters, this is the executive board of Local Eighty-Eight. The rank and file can watch, but nobody throws things.
@@ -158,10 +158,10 @@
 048. MEMBER: That's true, he really did that for us drivers!
     조합원: 맞아! 진짜 우리 기사들 위해 그거 했어!
 
-049. RUSSO: That's my record, which is a law, not a viral video, so look it up. Thank you.
+049. RUSSO: That's my record, a law and not a viral video, so look it up. Thank you.
     루소: 그게 제 실적입니다. 화제의 영상이 아니라 법이요. 찾아보세요. 감사합니다.
 
-050. AISHA: He's good, because that assault law is real, and drivers love it.
+050. AISHA: He's good. That assault law is real, and drivers love it.
     아이샤: 잘하네요. 그 폭행 처벌법은 진짜예요. 기사들이 좋아해요.
 
 051. CARL: Thank you, Tony. Mr. Reardon, you have five minutes now.
@@ -174,12 +174,12 @@
     루소: 천만에요.
 
 054. DAN: My father was John Reardon, and some of you knew him. He drove the Q69 and the Q19 for twenty-six years, and he was a delegate who never got promoted.
-    댄: 제 아버지는 존 레이든이에요. 아시는 분도 있을 거예요. Q69랑 Q19를 26년 모셨고, 한 번도 승진 안 한 대의원이었어요.
+    댄: 제 아버지는 존 레이든이에요. 아시는 분도 있을 거예요. Q69랑 Q19를 26년 몰았고, 한 번도 승진 안 한 대의원이었어요.
 
 055. MEMBER: John, I knew John!
     조합원: 존! 나 존 알았어!
 
-056. DAN: I'm not going to ask you to vote for me because of my father either, because I can't. Tony's father did your legal work for thirty years, but my father just stood on a milk crate once.
+056. DAN: I'm not going to ask you to vote for me because of my father either. I can't. Tony's father did your legal work for thirty years; my father just stood on a milk crate once.
     댄: 저도 아버지 때문에 뽑아 달라고 하지 않을게요. 그럴 수가 없어요. 토니 아버지는 30년 동안 여러분 법률 일을 했지만 우리 아버지는 우유 상자 위에 한 번 섰을 뿐이에요.
 
 057. STATHIS: Once was enough!
@@ -188,8 +188,8 @@
 058. DAN: I'll tell you what I believe, and you can decide. I believe a bus driver's pension is a promise, not an investment. It's a promise somebody made to you when you were twenty-three.
     댄: 제가 믿는 걸 말씀드릴 테니 판단하세요. 버스 기사의 연금은 투자가 아니라 약속이라고 믿어요. 여러분이 스물셋일 때 누군가 한 약속이요.
 
-059. DAN: And I believe that promise shouldn't be paid for by kicking Gladys Moore out of her apartment. That's all, because that's my five minutes, so I'll take Gloria's question now.
-    댄: 그리고 그 약속을 글래디스 무어 씨를 집에서 쫓아내서 지키면 안 된다고 믿어요. 그게 다예요. 제 5분은 끝이에요. 이제 글로리아 씨 질문 받을게요.
+059. DAN: And I believe that promise shouldn't be paid for by kicking Gladys Moore out of her apartment. That's all I have, so I'll take Gloria's question now.
+    댄: 그리고 그 약속을 글래디스 무어 씨를 집에서 쫓아내서 지키면 안 된다고 믿어요. 그게 다예요. 이제 글로리아 씨 질문 받을게요.
 
 060. CARL: That was two minutes.
     칼: 2분이었는데요.
@@ -200,8 +200,8 @@
 062. GLORIA: Mr. Reardon, I'm Gloria Banks, with thirty-one years on the M60 and the Bx15 and six years as this Local's trustee on the city pension board.
     글로리아: 레이든 씨, 글로리아 뱅크스예요. M60이랑 Bx15를 31년 몰았고, 이 지부 몫 시 연금 이사로 6년 일했어요.
 
-063. DAN: Ms. Banks.
-    댄: 뱅크스 씨.
+063. DAN: Ms. Banks, it's good to meet you.
+    댄: 뱅크스 씨, 반갑습니다.
 
 064. GLORIA: A trustee is legally responsible for protecting the money for all three hundred thousand people, not just my members. Do you understand that?
     글로리아: 이사는 법적으로 돈을 지킬 책임이 있어요. 우리 조합원만이 아니라 30만 명 전부를 위해서요. 이해하세요?
@@ -209,7 +209,7 @@
 065. DAN: I do, and it's called a fiduciary duty, which means you have to put their interests first.
     댄: 이해해요. 수탁 의무라고 하죠. 그분들 이익을 최우선으로 해야 한다는 거요.
 
-066. GLORIA: Then here's my question. Larchmont Fund IV promises returns of nine percent a year, while our other investments make six. That three percent is real money, because it's my members' retirement.
+066. GLORIA: Then here's my question. Larchmont Fund IV promises returns of nine percent a year, while our other investments make six. That three percent is real money. It's my members' retirement.
     글로리아: 그럼 질문할게요. 라치몬트 펀드 IV는 연 9퍼센트 수익을 약속해요. 다른 투자는 6퍼센트고요. 그 3퍼센트는 진짜 돈이에요. 우리 조합원들 노후예요.
 
 067. GLORIA: In October, I vote. If I vote no, and the pension makes less money, and the city has to cut something, it's on me. So would you vote no?
@@ -218,7 +218,7 @@
 068. AUDIENCE: ...
     청중: ……
 
-069. MARTY: Don't answer that, so say you'd "study it," or say "fiduciary," or say anything.
+069. MARTY: Don't answer that. Say you'll "study it," or say "fiduciary," or say anything.
     마티: 대답하지 마. "검토하겠다"고 해. "수탁"이라고 하든가. 아무거나.
 
 070. DAN: Yes, I would vote no.
@@ -230,7 +230,7 @@
 072. MEMBER: That's my retirement you're talking about up there, mister!
     조합원: 거기서 지금 내 노후 얘기하는 거야, 이 양반아!
 
-073. DAN: You're right, sir, it is, and I'm not going to pretend there's no cost. If you vote no, maybe the fund makes less, and that's real, so I won't tell you otherwise.
+073. DAN: You're right, sir, it is, and I'm not going to pretend there's no cost. If the vote is no, maybe the fund makes less. That's real, and I won't tell you otherwise.
     댄: 맞아요, 선생님. 그렇죠. 대가가 없는 척 안 할게요. 반대하면 수익이 줄 수도 있어요. 그건 진짜예요. 아니라고 하지 않을게요.
 
 074. GLORIA: Then why?
@@ -239,8 +239,8 @@
 075. DAN: Because I read slide nine, Fund III's plan: "Target unit turnover, twelve percent annually." Turnover means tenants leaving, twelve percent of the people every year.
     댄: 슬라이드 9쪽을 읽었거든요. 펀드 III 계획이요. "목표 세대 교체율 연 12퍼센트." 교체란 세입자가 나간다는 뜻이에요. 매년 12퍼센트씩요.
 
-076. DAN: Where does the extra three percent come from? It comes from the rent of the next tenant, who pays double. It also comes from Gladys, who sat at forty-seven degrees until she left, or didn't.
-    댄: 추가 3퍼센트가 어디서 나올까요? 두 배를 내는 다음 세입자 월세에서 나와요. 그리고 나가거나 버틸 때까지 8도에서 앉아 있던 글래디스 씨한테서요.
+076. DAN: Where does the extra three percent come from? It comes from the rent of the next tenant, who pays double. It also comes from people like Gladys, who are left at forty-seven degrees until they give up and move out.
+    댄: 추가 3퍼센트가 어디서 나올까요? 두 배를 내는 다음 세입자 월세에서 나와요. 그리고 글래디스 씨 같은 사람들한테서요. 지쳐서 나갈 때까지 8도에서 버티게 내버려 둔 사람들이요.
 
 077. DAN: Some of those tenants are bus drivers, and some are your mothers. I don't think your pension should be paid by your mother's landlord turning off her heat.
     댄: 그 세입자들 중엔 버스 기사도 있고 여러분 어머니도 있어요. 여러분 연금이 어머니 집주인이 난방을 끄는 걸로 채워지면 안 된다고 생각해요.
@@ -251,7 +251,7 @@
 079. DAN: Then she's exactly who I mean, sir.
     댄: 그럼 바로 그분 얘기예요, 선생님.
 
-080. GLORIA: Mr. Reardon, that's a nice speech, but I asked a legal question. Can a trustee vote no for a reason like that, or isn't my duty only to the money?
+080. GLORIA: Mr. Reardon, that's a nice speech, but I asked a legal question. Can a trustee vote no for a reason like that? Isn't my duty only to the money?
     글로리아: 레이든 씨, 좋은 연설이네요. 근데 전 법적인 질문을 했어요. 이사가 그런 이유로 반대해도 되나요? 제 의무는 돈에만 있는 거 아닌가요?
 
 081. DAN: That's a fair question, and you're right to ask. So here's the honest legal answer: your duty is to the members' long-term interest, not just this year's number.
@@ -260,13 +260,13 @@
 082. DAN: You're allowed to ask whether a fund's strategy creates risk, like lawsuits, fines, and bad headlines. Larchmont paid forty-five thousand dollars in penalties at one building last year, and that's a risk to the money too.
     댄: 펀드 전략이 위험을 만드는지 물어볼 수 있어요. 소송, 벌금, 나쁜 기사 같은 거요. 라치몬트는 작년에 건물 하나에서만 벌금 4만 5천 달러를 냈어요. 그것도 돈에 대한 위험이죠.
 
-083. AISHA: That's correct, because the Bronx housing court order is public, with civil penalties of forty-five thousand.
+083. AISHA: That's correct. The Bronx housing court order is public, with civil penalties of forty-five thousand.
     아이샤: 맞아요. 브롱크스 주택 법원 명령은 공개예요. 민사 벌금 4만 5천 달러.
 
 084. GLORIA: So you're saying I can vote no on Fund IV and still do my job.
     글로리아: 그러니까 펀드 IV에 반대하면서도 제 일을 할 수 있다는 거네요.
 
-085. DAN: I'm saying you can vote no and explain it in writing, with risk, not feelings, or facts first, as my campaign manager would say.
+085. DAN: I'm saying you can vote no and explain it in writing: risk, not feelings. Or, as my campaign manager would say, facts first.
     댄: 반대하고 서면으로 설명할 수 있다는 거예요. 감정 말고 위험으로요. 우리 선거본부장 말로는 사실 먼저죠.
 
 086. AISHA: And feelings after.
@@ -278,8 +278,8 @@
 088. RUSSO: Gloria, I'd want to study it carefully. I'm very sympathetic to the tenants, and I'm very sympathetic to the retirees. It's a hard balance, so I'd want to hear from the experts.
     루소: 글로리아, 신중하게 검토하고 싶어요. 세입자들에게도 깊이 공감하고 은퇴자들에게도 깊이 공감해요. 어려운 균형이죠. 전문가 의견을 듣고 싶네요.
 
-089. GLORIA: That's a no answer, Tony.
-    글로리아: 그건 대답이 아니에요, 토니.
+089. GLORIA: That's not an answer, Tony, and you know it.
+    글로리아: 그건 대답이 아니에요, 토니. 본인도 알잖아요.
 
 090. RUSSO: It's a careful answer, Gloria.
     루소: 신중한 대답이에요, 글로리아.
@@ -290,8 +290,8 @@
 092. AUDIENCE: Ha!
     청중: 하!
 
-093. MEMBER: But what about Vinnie, because he stood by us!
-    조합원: 근데 비니는? 비니는 우리 편이었잖아!
+093. MEMBER: But what about Vinnie? Vinnie stood by us for thirty years!
+    조합원: 근데 비니는? 비니는 30년 동안 우리 편이었잖아!
 
 094. STATHIS: Can I hold the floor, Carl? I'm eighty-two, and I was a delegate before most of you were born.
     스타티스: 발언해도 되나, 칼? 난 여든둘이고 여기 대부분이 태어나기 전부터 대의원이었어.
@@ -299,7 +299,7 @@
 095. CARL: The floor is yours, Mr. Stathis, since nobody's ever been able to stop you anyway.
     칼: 발언하세요, 스타티스 씨. 어차피 아무도 못 말렸잖아요.
 
-096. STATHIS: I loved Vinnie Russo, because he got my nephew's job back in 1991, and I wore the jacket to his funeral.
+096. STATHIS: I loved Vinnie Russo. He got my nephew's job back in 1991, and I wore the jacket to his funeral.
     스타티스: 난 비니 루소를 사랑했어. 1991년에 내 조카 일자리를 찾아 줬지. 그 친구 장례식에 점퍼 입고 갔어.
 
 097. STATHIS: But I'll tell you what Vinnie said to me in 1980, on day nine at the garage, after John tore up the paper. Vinnie was there as a young lawyer.
@@ -308,8 +308,8 @@
 098. STATHIS: The paper was about the pension. The city wanted to cut the pension for new hires, not us, but the kids who weren't hired yet. So John tore it up for people he'd never met.
     스타티스: 그 서류는 연금에 관한 거였어. 시가 신입 연금을 깎으려고 했거든. 우리 말고, 아직 채용도 안 된 애들. 존은 만나 본 적도 없는 사람들을 위해 그걸 찢은 거야.
 
-099. STATHIS: And Vinnie said, "That man just protected the pensions of guys who aren't born yet, and that's the whole union, right there." I remember because he cried, and Vinnie cried.
-    스타티스: 그리고 비니가 그랬어. "저 사람이 방금 아직 태어나지도 않은 사람들 연금을 지켰어. 저게 노조 전부야." 기억하는 건 그 친구가 울었기 때문이야. 비니가 울었어.
+099. STATHIS: And Vinnie said, "That man just protected the pensions of guys who aren't born yet. That's the whole union, right there." I remember it because Vinnie was crying when he said it.
+    스타티스: 그리고 비니가 그랬어. "저 사람이 방금 아직 태어나지도 않은 사람들 연금을 지켰어. 저게 노조 전부야." 내가 그걸 기억하는 건 비니가 울면서 그 말을 했기 때문이야.
 
 100. RUSSO: My father cried at everything, at weddings, baseball, and commercials.
     루소: 우리 아버지는 뭐에든 울었어요. 결혼식, 야구, 광고에도요.
@@ -320,26 +320,26 @@
 102. CARL: Thank you, Mr. Stathis.
     칼: 고맙습니다, 스타티스 씨.
 
-103. STATHIS: I'm not done, because there's one more thing. Danny, the milk crate's behind the curtain. If they vote for you, you stand on it, and if they don't, you carry it to your car. Either way, it goes home with a Reardon.
+103. STATHIS: I'm not done. There's one more thing. Danny, the milk crate's behind the curtain. If they vote for you, you stand on it, and if they don't, you carry it to your car. Either way, it goes home with a Reardon.
     스타티스: 안 끝났어. 하나 더. 대니, 우유 상자는 커튼 뒤에 있어. 너한테 투표하면 그 위에 서고, 안 하면 차까지 들고 가. 어느 쪽이든 레이든 집안 사람이 가져가는 거야.
 
 104. ROSE: Stathis, you'll make me cry in a union hall, and John would never forgive you.
     로즈: 스타티스, 노조 회관에서 나 울리겠다. 존이 절대 용서 안 할 거야.
 
-105. STATHIS: Your husband cried in this hall twice, Rose, in 1998 and 2003. You never knew, because that's a union secret, but now it's not.
+105. STATHIS: Your husband cried in this hall twice, Rose, in 1998 and 2003. You never knew. It was a union secret, but now it's not.
     스타티스: 네 남편도 이 회관에서 두 번 울었어, 로즈. 1998년이랑 2003년. 넌 몰랐지. 노조 비밀이었거든. 이제 아니지만.
 
-106. CARL: The board will vote now by hand, so everybody stays, and nobody throws anything.
+106. CARL: The board will now vote by a show of hands. Everybody stays seated, and nobody throws anything.
     칼: 이사회가 이제 거수로 투표합니다. 다들 자리 지키시고, 아무것도 던지지 마세요.
 
-107. KEVIN: Danny, sorry I'm late, because I came in the back off duty, so did I miss it?
+107. KEVIN: Danny, sorry I'm late. I came in the back, off duty. Did I miss it?
     케빈: 형, 늦어서 미안. 비번이라 뒤로 들어왔어. 놓쳤어?
 
-108. DAN: They're voting now. You're out of uniform?
-    댄: 지금 투표 중이야. 제복 안 입었네?
+108. DAN: They're voting right now. Wait, you're out of uniform?
+    댄: 지금 투표 중이야. 잠깐, 제복 안 입었네?
 
-109. KEVIN: I can't wear it to political events because of department rules. So tonight I'm just a guy whose father drove a bus.
-    케빈: 정치 행사엔 못 입어. 경찰청 규정이야. 그래서 오늘 밤엔 그냥 아버지가 버스 몰았던 남자야.
+109. KEVIN: Department rules say no uniform at political events. So tonight I'm just a guy whose father drove a bus.
+    케빈: 정치 행사엔 제복 못 입어. 경찰청 규정이야. 그래서 오늘 밤엔 그냥 아버지가 버스 몰았던 남자야.
 
 110. EDDIE: Sergeant Reardon, I'm Eddie Walsh, and my father was Officer Walsh, the one with the coffee.
     에디: 레이든 경사님, 에디 월시예요. 제 아버지가 월시 경관이었어요. 커피 갖다주던.
@@ -353,19 +353,19 @@
 113. KEVIN: Everybody in this family frames the wrong paper.
     케빈: 이 집안은 다들 엉뚱한 종이를 액자에 넣네.
 
-114. CARL: Okay, here's the vote of the executive board, so who's for Assemblyman Russo?
+114. CARL: Okay, the executive board will now vote. Who's for Assemblyman Russo?
     칼: 자, 집행위원회 투표입니다. 루소 주 하원의원 찬성?
 
-115. AISHA: I count three hands, then four, so that's four.
-    아이샤: 세 명, 네 명. 네 명이에요.
+115. AISHA: I count three hands, no, four. That makes four for Russo.
+    아이샤: 세 명, 아니, 네 명. 루소 쪽 네 명이에요.
 
 116. CARL: And who's in favor of Mr. Reardon, by a show of hands?
     칼: 레이든 씨 찬성하시는 분, 손 들어 주세요.
 
-117. AISHA: I count five, six, seven, so it's seven to four.
+117. AISHA: I count five, six, seven hands. It's seven to four.
     아이샤: 다섯, 여섯, 일곱. 7대 4예요.
 
-118. CARL: It's seven to four, so Local Eighty-Eight endorses Dan Reardon for Congress. Gloria, did you vote?
+118. CARL: The vote is seven to four, and Local Eighty-Eight endorses Dan Reardon for Congress. Gloria, did you vote?
     칼: 7대 4. 88지부는 댄 레이든을 하원 후보로 지지합니다. 글로리아, 투표했어요?
 
 119. GLORIA: I voted for the man who answered my question. And I'll tell you something else, Carl: in October, I'm voting no on Fund IV, in writing, with risk, not feelings.
@@ -377,10 +377,10 @@
 121. RUSSO: Dan, congratulations on two unions in two weeks, but this was my father's union, so that one hurts a little.
     루소: 댄, 축하해요. 2주 만에 노조 두 개네. 근데 여긴 우리 아버지 노조라서 좀 아프네요.
 
-122. DAN: Tony, I meant what I said about the assault law, so thank you for it.
+122. DAN: Tony, I meant what I said about the assault law. Thank you for it.
     댄: 토니, 폭행 처벌법 얘기는 진심이었어요. 고마워요.
 
-123. RUSSO: I know you meant it, and that's what makes it hurt, because if you were faking, I could hate you. Good night, Mrs. Reardon.
+123. RUSSO: I know you meant it, and that's what hurts. If you were faking, I could hate you. Good night, Mrs. Reardon.
     루소: 진심인 거 알아요. 그래서 아픈 거예요. 가짜였으면 미워할 수 있을 텐데. 안녕히 가세요, 레이든 부인.
 
 124. ROSE: Good night, Tony. Your father was a good man who cried at the right things.
@@ -389,7 +389,7 @@
 125. CARL: Mr. Reardon, Mr. Stathis brought something out, and it's in front of the stage.
     칼: 레이든 씨, 스타티스 씨가 뭘 가지고 나오셨어요. 무대 앞에 있어요.
 
-126. STATHIS: Stand on it, Danny, for one minute, and that's all, because your father talked for four.
+126. STATHIS: Stand on it, Danny, for one minute. That's all. Your father talked for four.
     스타티스: 올라가, 대니. 1분만. 그거면 돼. 네 아버지는 4분 했어.
 
 127. DAN: Ma, is it okay if I stand on it?
@@ -401,16 +401,16 @@
 129. DAN: It's not as tall as I thought, because when I was a kid, I thought my father was standing on a building.
     댄: 생각보다 안 높네요. 어렸을 땐 아버지가 건물 위에 서 계신 줄 알았어요.
 
-130. DAN: Let me say it plain and thank you. My father said no to a promotion so that people he'd never meet could retire. Some of you are those people, so I'll try to be worth his no.
-    댄: 쉽게 말할게요. 감사합니다. 제 아버지는 만나 보지도 못할 사람들이 은퇴할 수 있도록 승진을 거절했어요. 여러분 중에 그분들이 계세요. 아버지의 그 거절에 걸맞은 사람이 되도록 노력할게요.
+130. DAN: Let me say it plain and thank you. My father said no to the city so that people he'd never meet could retire. Some of you are those people, so I'll try to be worth his no.
+    댄: 쉽게 말할게요. 감사합니다. 제 아버지는 만나 보지도 못할 사람들이 은퇴할 수 있도록 시에 거절했어요. 여러분 중에 그분들이 계세요. 아버지의 그 거절에 걸맞은 사람이 되도록 노력할게요.
 
 131. AUDIENCE: Say it plain, Danny, say it plain!
     청중: 쉽게 말해, 대니! 쉽게 말해!
 
-132. DAN: That's my minute. I'm giving forty seconds back.
+132. DAN: That's my minute, and I'm giving forty seconds back.
     댄: 제 1분 끝. 40초 돌려드릴게요.
 
-133. CARL: Give it to the bar, because the first round's on the Local, and you buy the second.
+133. CARL: Give it to the bar. The first round's on the Local, and you buy the second.
     칼: 그 시간은 바에 줘요. 첫 잔은 지부가 사고 두 번째는 레이든 씨가 사요.
 
 134. MARTY: Is that a contribution? Aisha, is a beer a contribution?
@@ -419,19 +419,19 @@
 135. AISHA: If the Local buys beer for the room, it's their own event, so it's fine. But if they buy Dan a car, call me.
     아이샤: 지부가 방 전체에 맥주를 사는 건 자기들 행사니까 괜찮아요. 댄한테 차를 사 주면 저한테 전화하세요.
 
-136. KEVIN: Danny, come outside and look at that, the depot lights and the buses coming in.
+136. KEVIN: Danny, come outside and look at that: the depot lights, and the buses coming in.
     케빈: 형, 밖에 나와 봐. 저거 봐. 차고지 불빛. 버스들 들어온다.
 
 137. DAN: Dad used to park his bus right there, in the third bay, every night at eleven.
     댄: 아빠가 저기 버스 세우셨지. 세 번째 칸. 매일 밤 열한 시에.
 
-138. KEVIN: And then he'd walk home on Thirty-First Street with his lunch bag, while I used to wait on the stoop.
+138. KEVIN: And then he'd walk home on Thirty-First Street with his lunch bag, and I'd be waiting for him on the stoop.
     케빈: 그리고 도시락 가방 들고 31번가로 걸어오셨지. 난 현관 계단에서 기다렸고.
 
 139. ROSE: Both of you waited on the stoop, and Danny pretended he was reading, but he was waiting.
     로즈: 너희 둘 다 계단에서 기다렸어. 대니는 책 읽는 척했지만 기다리고 있었지.
 
-140. STATHIS: Danny, take the crate, because it's yours now, and a Reardon takes it home.
+140. STATHIS: Danny, take the crate. It's yours now, and a Reardon takes it home.
     스타티스: 대니, 상자 가져가. 이제 네 거야. 레이든 집안 사람이 가져가는 거야.
 
 141. DAN: Mr. Stathis, it belongs here in the hall, where people can see it.
@@ -446,10 +446,10 @@
 144. DAN: Tell me.
     댄: 말해 줘요.
 
-145. AISHA: It's Russo thirty, Reardon twenty-seven, Haddad twenty-five, and undecided eighteen, so that's twelve points in three weeks.
+145. AISHA: It's Russo thirty, Reardon twenty-seven, Haddad twenty-five, and undecided eighteen. That's up twelve points in three weeks.
     아이샤: 루소 30, 레이든 27, 하다드 25, 부동층 18. 3주 만에 12포인트 올랐어요.
 
-146. MARTY: Twenty-seven, up from fifteen, and I've seen that once, with Koch in 1977, when I had hair.
+146. MARTY: Twenty-seven, up from fifteen. I've seen that once before, with Koch in 1977, when I had hair.
     마티: 15에서 27이라. 딱 한 번 봤어. 1977년 코크. 그땐 머리카락이 있었지.
 
 147. JUNE: And the debate is next Thursday on Metro Nine, live, with all three candidates for ninety minutes.
@@ -458,11 +458,11 @@
 148. MARTY: Now Leila stops being nice. She's been third for a week, and she hates it, so she'll come at you on live TV. Debate prep starts tomorrow at seven.
     마티: 이제 레일라가 친절을 끊을 거야. 일주일째 3위라 싫어 죽겠거든. 생방송에서 자네한테 달려들 거야. 토론 준비는 내일 일곱 시부터야.
 
-149. ROSE: Tomorrow is Friday, and he has pizza with Sam on Friday, because that's a condition.
+149. ROSE: Tomorrow is Friday. He has pizza with Sam on Fridays, and that's a condition.
     로즈: 내일은 금요일이야. 금요일엔 샘이랑 피자 먹어. 그게 조건이야.
 
-150. MARTY: Then we do debate prep with pizza. Rose, I've lost arguments to governors, but I'm not losing one to you in a parking lot. It's seven o'clock, and bring Sam.
-    마티: 그럼 피자 먹으면서 토론 준비 하자. 로즈, 주지사들한테 말싸움 져 봤지만 주차장에서 너한텐 안 져. 일곱 시. 샘 데려와.
+150. MARTY: Then we do debate prep with pizza. Rose, I've lost arguments to governors, so I'm not going to fight you in a parking lot. Seven o'clock, and bring Sam.
+    마티: 그럼 피자 먹으면서 토론 준비 하자. 로즈, 주지사들한테도 말싸움 져 봤으니 주차장에서 너랑 싸울 생각은 없어. 일곱 시. 샘 데려와.
 
 ---
 
