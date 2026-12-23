@@ -14,14 +14,14 @@
 
 ## 대본
 
-001. AISHA: Good morning, and you're early, which is strange, because you're never early. Did something happen?
-    아이샤: 좋은 아침이에요. 일찍 오셨네요, 이상하다, 절대 일찍 안 오시잖아요. 무슨 일 있었어요?
+001. AISHA: Good morning. You're early, which is strange, since you're never early. Did something happen?
+    아이샤: 좋은 아침이에요. 일찍 오셨네요? 이상하다, 일찍 오시는 법이 없는데. 무슨 일 있었어요?
 
 002. DAN: Something did happen, Aisha, and its name was Saturday.
     댄: 일이 있긴 했지, 아이샤. 이름하여 토요일.
 
-003. AISHA: You mean your son's game, so you went? Please tell me you went, because I've been worried about it all weekend for some reason.
-    아이샤: 아드님 경기요? 가셨어요? 제발 가셨다고 해 주세요. 왠지 주말 내내 그게 걱정됐거든요.
+003. AISHA: You mean your son's game? Please tell me you went. For some reason, I've been worried about it all weekend.
+    아이샤: 아드님 경기요? 제발 가셨다고 해 주세요. 왠지 주말 내내 그게 걱정됐거든요.
 
 004. DAN: I went, and I sat in a folding chair on the third-base side with a bag of sunflower seeds, the whole suburban dad package.
     댄: 갔지. 3루 쪽 접이식 의자에 해바라기씨 한 봉지 들고 앉아서, 교외 아빠 풀세트로.
@@ -32,16 +32,16 @@
 006. DAN: And in the fourth inning, Sam hit a real double down the left-field line, and the kid ran like somebody was chasing him with a bill.
     댄: 그리고 4회에 샘이 좌익선상으로 진짜 2루타를 쳤어. 누가 청구서 들고 쫓아오는 것처럼 뛰더라.
 
-007. AISHA: That's amazing, and did he see you there in the stands?
-    아이샤: 대박이에요. 관중석에 계신 거 봤어요?
+007. AISHA: That's amazing! Did he see you in the stands?
+    아이샤: 대박이에요! 관중석에 계신 거 봤어요?
 
-008. DAN: He saw me, and he pointed at me from second base, and I'm not going to pretend I didn't almost cry in a public park in Queens.
+008. DAN: He saw me. He pointed at me from second base, and I'm not going to pretend I didn't almost cry in a public park in Queens.
     댄: 봤지. 2루에서 나를 가리키더라. 퀸즈 공원 한복판에서 울 뻔한 거, 아닌 척은 안 할게.
 
 009. AISHA: So it was a perfect day, then, start to finish?
     아이샤: 그럼 처음부터 끝까지 완벽한 하루였네요?
 
-010. DAN: Almost, because I stepped out to the parking lot for one call with Howard, and my daughter timed it at eleven minutes. She's giving me half credit.
+010. DAN: Almost. I stepped out to the parking lot for one call with Howard, and my daughter timed it at eleven minutes. She's giving me half credit.
     댄: 거의. 하워드 전화 한 통 받으러 주차장에 나갔는데, 딸이 시간을 쟀어. 11분. 점수는 반만 준대.
 
 011. AISHA: Half credit is still credit, and honestly, from a fourteen-year-old, I'd take it.
@@ -80,8 +80,8 @@
 022. DAN: Okay, so who's going to be in the room with us this morning?
     댄: 좋아. 오늘 아침 회의에는 누가 들어와?
 
-023. AISHA: Grant Holloway, the CEO, and Martin Kessler, their general counsel, plus Howard, and Victoria, who, according to Peggy, asked to be invited.
-    아이샤: CEO 그랜트 홀러웨이, 법무총괄 마틴 케슬러, 하워드 변호사님, 그리고 빅토리아요. 페기 말로는 본인이 초대해 달라고 했대요.
+023. AISHA: Grant Holloway, the CEO, and Martin Kessler, their general counsel. Plus Howard and Victoria, who asked to be invited, according to Peggy.
+    아이샤: CEO 그랜트 홀러웨이, 법무총괄 마틴 케슬러, 그리고 하워드 변호사님하고 빅토리아요. 페기 말로는 빅토리아는 본인이 초대해 달라고 했대요.
 
 024. DAN: Of course she did.
     댄: 당연히 그랬겠지.
@@ -89,7 +89,7 @@
 025. AISHA: Should I be worried about that, or is that just how she is?
     아이샤: 그거 걱정해야 해요, 아니면 원래 그런 분이에요?
 
-026. DAN: Victoria isn't a problem you worry about, because she's weather, and you just bring an umbrella.
+026. DAN: Victoria isn't a problem you worry about. She's weather, and you just bring an umbrella.
     댄: 빅토리아는 걱정하는 문제가 아니야. 날씨 같은 거지. 우산만 챙기면 돼.
 
 027. AISHA: What's your umbrella?
@@ -116,7 +116,7 @@
 034. DAN: My client paid less than the problem would have cost. That's the only math that matters in a settlement.
     댄: 제 의뢰인은 그 문제가 치르게 했을 비용보다 적게 냈습니다. 합의에서 중요한 계산은 그것뿐이에요.
 
-035. GRANT: I like that, and I want it written down, Martin, so I can use it.
+035. GRANT: I like that. Write it down, Martin, so I can use it.
     그랜트: 그 말 좋네요. 적어 둬요, 마틴. 나도 써먹게.
 
 036. KESSLER: I've heard you say it before, Grant, about four times this year.
@@ -137,16 +137,16 @@
 041. GRANT: That's right, we're a contractor. We run facilities. We don't run feelings. People don't like detention, and I understand that, but I didn't write the immigration laws, and neither did my nurses.
     그랜트: 맞아요, 계약업체죠. 우리는 시설을 운영합니다. 감정을 운영하진 않죠. 사람들이 구금을 싫어하는 건 이해합니다. 하지만 이민법을 쓴 건 제가 아니고, 우리 간호사들도 아니에요.
 
-042. VICTORIA: Grant says that at every board meeting, and the board loves it, although the press loves it a lot less.
+042. VICTORIA: Grant says that at every board meeting. The board loves it, though the press loves it a lot less.
     빅토리아: 그랜트는 이사회 때마다 그 말을 해. 이사회는 아주 좋아하고. 언론은 훨씬 덜 좋아하지만.
 
 043. GRANT: Victoria has been our shield for two years. I was surprised to hear she was being replaced.
     그랜트: 빅토리아는 2년 동안 우리 방패였죠. 교체된다고 들어서 놀랐습니다.
 
-044. HOWARD: Not replaced, Grant, reinforced, because Victoria stays on the account while Daniel leads the litigation.
-    하워드: 교체가 아니라 보강이야, 그랜트. 빅토리아는 계속 이 고객을 맡고, 대니얼이 소송을 이끄는 거지.
+044. HOWARD: Not replaced, Grant—reinforced. Victoria stays on the account while Daniel leads the litigation.
+    하워드: 교체가 아니라 보강입니다, 그랜트. 빅토리아는 계속 이 고객을 맡고, 대니얼이 소송을 이끄는 거죠.
 
-045. VICTORIA: Reinforced is a lovely word for it, Howard, and I'll try very hard to feel reinforced.
+045. VICTORIA: Reinforced is a lovely word for it, Howard. I'll try very hard to feel reinforced.
     빅토리아: 보강. 참 예쁜 단어네요, 하워드. 보강된 기분 느끼도록 열심히 노력해 볼게요.
 
 046. DAN: Mr. Holloway, I'd like to start with where the case actually is, not where the newspapers say it is. Martin, where are we on discovery?
@@ -161,14 +161,14 @@
 049. KESSLER: A custodian is just a person whose files we collect, Grant. Their email, their laptop, their shared drives. It's not a janitor.
     케슬러: 보관인은 그냥 우리가 파일을 수집하는 사람이에요, 그랜트. 그 사람 이메일, 노트북, 공유 드라이브요. 청소부가 아니라.
 
-050. GRANT: Good, because I thought we were collecting the janitors' email, and I was going to ask why.
+050. GRANT: Good. I thought we were collecting the janitors' email, and I was about to ask why.
     그랜트: 다행이네요. 청소부 이메일을 왜 모으나 물어보려던 참이었어요.
 
 051. DAN: Who are the important custodians, meaning the people whose names show up when things go wrong?
     댄: 중요한 보관인은 누구죠? 일이 틀어질 때 이름이 나오는 사람들 말이에요.
 
 052. KESSLER: Ron Dwyer, our chief operating officer, the three facility directors, and the regional director for the Northeast, Beth Carrow. And Grant, of course.
-    케슬러: 최고운영책임자 론 드와이어, 시설장 세 명, 북동부 지역 책임자 베스 캐로우요. 그리고 물론 그랜트도요.
+    케슬러: 최고운영책임자 론 드와이어, 시설장 세 명, 북동부 지역 책임자 베스 캐로요. 그리고 물론 그랜트도요.
 
 053. GRANT: I don't write emails. I write two lines and ask for a phone call.
     그랜트: 전 이메일을 안 씁니다. 두 줄 쓰고 전화하자고 하죠.
@@ -191,34 +191,34 @@
 059. KESSLER: December eleventh. Under Judge Pike's order, production has to be complete by then, and lead counsel has to sign a certification saying it's complete.
     케슬러: 12월 11일이요. 파이크 판사 명령에 따르면 그때까지 제출을 완료해야 하고, 수석 변호인이 완료됐다는 확인서에 서명해야 합니다.
 
-060. DAN: Lead counsel, so that means it's my signature on the certification.
+060. DAN: Lead counsel. So that's my signature on the certification.
     댄: 수석 변호인. 그러니까 확인서엔 제 서명이 들어가는 거네요.
 
 061. HOWARD: It's a formality, Daniel. You've signed a hundred of them.
     하워드: 형식적인 절차야, 대니얼. 백 번은 서명해 봤잖아.
 
-062. DAN: I have, and I've also read every one before I signed it. It's an old habit from my father, who never signed anything at the dealership without reading the back.
-    댄: 그렇죠. 그리고 서명하기 전에 하나하나 다 읽었어요. 아버지한테 배운 오래된 습관이에요. 아버지는 대리점에서 뒷면 안 읽고는 뭐든 서명 안 하셨거든요.
+062. DAN: I have, and I've read every one before I signed it. It's an old habit from my father, who never signed anything at a car dealership without reading the back.
+    댄: 그렇죠. 그리고 서명하기 전에 하나하나 다 읽었어요. 아버지한테 배운 오래된 습관이에요. 아버지는 자동차 대리점에서도 뒷면을 안 읽고는 절대 서명 안 하셨거든요.
 
-063. GRANT: A careful man, and I like careful, because careful is cheaper.
+063. GRANT: A careful man. I like careful. Careful is cheaper.
     그랜트: 신중한 분이시군요. 난 신중한 게 좋아요. 신중한 게 싸게 먹히거든요.
 
 064. DAN: Then let's be careful about strategy. Victoria, you've lived with this case for two years. What's the plan you'd want me to keep?
     댄: 그럼 전략도 신중하게 가죠. 빅토리아, 넌 이 사건이랑 2년을 살았잖아. 내가 유지했으면 하는 계획이 뭐야?
 
-065. VICTORIA: Oh, you're asking me, how generous of you, Dan.
+065. VICTORIA: Oh, you're asking me? How generous of you, Dan.
     빅토리아: 어머, 나한테 묻는 거야? 참 너그럽기도 하지, 댄.
 
-066. DAN: I'm asking because you know things I don't, and that's not generosity, that's efficiency.
+066. DAN: I'm asking because you know things I don't. That's not generosity. It's efficiency.
     댄: 네가 내가 모르는 걸 아니까 묻는 거야. 너그러운 게 아니라 효율적인 거지.
 
-067. VICTORIA: Fine, the plan fits in two words. Delay and exhaust.
+067. VICTORIA: Fine. The plan fits in two words: delay and exhaust.
     빅토리아: 좋아. 계획은 두 단어면 돼. 지연시키고 지치게 하기.
 
-068. GRANT: That's my favorite part of every meeting, when we talk about winning.
+068. GRANT: This is my favorite part of every meeting, the part where we talk about winning.
     그랜트: 회의마다 내가 제일 좋아하는 부분이에요. 이기는 얘기.
 
-069. VICTORIA: The Abernathy Center has three lawyers and one paralegal. They're working on grants and donations, and every month this case lasts costs them money they don't have.
+069. VICTORIA: The Abernathy Center has three lawyers and one paralegal. They run on grants and donations, and every month this case lasts costs them money they don't have.
     빅토리아: 애버내시 센터는 변호사 셋에 패럴리걸 하나야. 보조금이랑 기부금으로 버티고, 이 사건이 한 달 길어질 때마다 그쪽은 없는 돈이 나가.
 
 070. VICTORIA: So we challenge every expert, we fight every deposition date, and we file a motion every time they breathe. Eventually they settle for something small, or they simply run out of oxygen.
@@ -230,7 +230,7 @@
 072. VICTORIA: In English, that means we win. Sorry if it isn't poetic enough for you.
     빅토리아: 쉬운 말로 하면, 우리가 이긴다는 거지. 너한텐 시적이지 않아서 미안하네.
 
-073. DAN: It works, and I won't pretend it doesn't work, but I do have one question about it, Mr. Holloway.
+073. DAN: It works, and I won't pretend it doesn't. But I do have one question about it, Mr. Holloway.
     댄: 효과는 있어요. 없다고 우기진 않을게요. 그런데 한 가지 질문이 있습니다, 홀러웨이 씨.
 
 074. GRANT: Go ahead.
@@ -272,14 +272,14 @@
 086. DAN: Understood.
     댄: 알겠습니다.
 
-087. GRANT: Can I ask you something personal, Mr. Reardon? Howard tells me you're from Astoria. Your father drove a bus.
-    그랜트: 개인적인 거 하나 물어도 될까요, 레이든 변호사님? 하워드 말로는 애스토리아 출신이시라고요. 아버님이 버스를 모셨다고.
+087. GRANT: Can I ask you something personal, Mr. Reardon? Howard tells me you're from Astoria and that your father drove a bus.
+    그랜트: 개인적인 거 하나 물어도 될까요, 레이든 변호사님? 하워드 말로는 애스토리아 출신이시고, 아버님이 버스를 운전하셨다고요.
 
 088. DAN: The Q19 and the Q69, for twenty-six years. He was also a union delegate, which made him very popular at home and very unpopular with management.
-    댄: Q19하고 Q69를 26년 동안 모셨어요. 노조 대의원이기도 하셔서, 집에서는 아주 인기 있고 경영진한테는 아주 인기 없으셨죠.
+    댄: Q19하고 Q69를 26년 동안 운전하셨어요. 노조 대의원이기도 하셔서, 집에서는 아주 인기 있고 경영진한테는 아주 인기 없으셨죠.
 
-089. GRANT: So you understand working people, and that's good, because juries in the Southern District are working people who'll see you and think, he's one of us.
-    그랜트: 그럼 일하는 사람들을 아시겠네요. 좋습니다. 남부지구 배심원들이 일하는 사람들이거든요. 변호사님을 보면 '우리 편이구나' 하겠죠.
+089. GRANT: So you understand working people. That's good, because juries in the Southern District are working people, and they'll see you and think, he's one of us.
+    그랜트: 그럼 일하는 사람들을 아시겠네요. 좋습니다. 남부지법 배심원들이 일하는 사람들이거든요. 변호사님을 보면 '우리 편이구나' 하겠죠.
 
 090. DAN: I'd like them to think the evidence is on our side. Being one of them is just a bonus.
     댄: 저는 배심원들이 증거가 우리 편이라고 생각했으면 합니다. 그들 중 하나라는 건 그냥 덤이고요.
@@ -290,7 +290,7 @@
 092. HOWARD: I think that's a good place to stop. Peggy will set up a weekly call. Grant, I'll walk you to the elevator.
     하워드: 여기서 마무리하면 좋겠네요. 주간 통화는 페기가 잡을 겁니다. 그랜트, 엘리베이터까지 모셔다드리죠.
 
-093. GRANT: Get some sparkling water, Howard, the good kind, because I'll be back.
+093. GRANT: Get some sparkling water, Howard, the good kind. I'll be back.
     그랜트: 탄산수 좀 사 둬요, 하워드. 좋은 걸로. 또 올 테니까.
 
 094. VICTORIA: Nicely done, Dan. "The good and the ugly." He'll repeat that at his next board meeting and pretend he thought of it.
@@ -335,13 +335,13 @@
 107. AISHA: Dan.
     아이샤: 댄.
 
-108. DAN: Sorry, that was a bad joke. I make bad jokes when a document is better than I expected, which is a defense mechanism.
+108. DAN: Sorry, that was a bad joke. I make bad jokes when a document is better than I expected. It's a defense mechanism.
     댄: 미안, 썰렁한 농담이었어. 문서가 생각보다 잘 쓰였으면 썰렁한 농담이 나와. 방어기제야.
 
 109. AISHA: Is that a legal term?
     아이샤: 그거 법률 용어예요?
 
-110. DAN: It's a Reardon family term that my mother invented. So who signed this?
+110. DAN: It's a Reardon family term, invented by my mother. So, who signed this?
     댄: 레이든 집안 용어야. 우리 엄마가 만들었어. 그래서, 이거 누가 서명했어?
 
 111. AISHA: Ruth Abernathy, Esquire, The Abernathy Center for Justice, Grand Concourse, the Bronx. There's a phone number, too. An actual landline.
@@ -350,7 +350,7 @@
 112. DAN: Call it.
     댄: 걸어 봐.
 
-113. AISHA: Right now, when we just got the case? Shouldn't we wait until we have something to say?
+113. AISHA: Right now? We just got the case. Shouldn't we wait until we have something to say?
     아이샤: 지금요? 방금 사건 받았잖아요. 할 말이 생길 때까지 기다려야 하지 않아요?
 
 114. DAN: The scheduling order says the lawyers have to meet and confer on the deposition calendar. Meet and confer means we talk before we fight, so the judge doesn't have to babysit us.
@@ -359,7 +359,7 @@
 115. AISHA: And also, if I know you, you want to hear her voice.
     아이샤: 그리고 제가 아는 변호사님이라면, 그분 목소리도 듣고 싶으신 거죠.
 
-116. DAN: And also I want to hear her voice, so put it on speaker.
+116. DAN: And I also want to hear her voice. Put it on speaker.
     댄: 그리고 목소리도 듣고 싶고. 스피커로 해.
 
 117. RUTH: You've reached the Abernathy Center, and if this is about the radiator, I already know.
@@ -369,7 +369,7 @@
     댄: 애버내시 변호사님, Whitmore Crane의 댄 레이든입니다. 오르티스 사건에서 Castellan 수석 변호인을 맡게 돼서, 인사드리려고 전화했습니다.
 
 119. RUTH: So you're Dan Reardon, the one who corrected Margaret Katz's page numbers last week.
-    루스: 댄 레이든. 지난주에 마거릿 캐츠 쪽수 정정해 준 그 사람이군.
+    루스: 댄 레이든이라. 지난주에 마거릿 캐츠 쪽수 정정해 준 그 사람이군.
 
 120. DAN: Does everybody in New York know about that?
     댄: 뉴욕 사람들은 다 그 얘길 알아요?
@@ -377,29 +377,29 @@
 121. RUTH: Margaret and I went to law school together. She called me that night. She wasn't angry, by the way. She was impressed, which annoyed her much more.
     루스: 마거릿이랑 나랑 로스쿨 동기야. 그날 밤 나한테 전화했더라. 참고로 화난 건 아니었어. 감탄했지. 그게 훨씬 더 짜증 났던 거고.
 
-122. DAN: I sent her flowers, on a colleague's advice, which I'm told was the right call.
+122. DAN: I sent her flowers on a colleague's advice. I'm told it was the right call.
     댄: 동료 조언 듣고 꽃 보냈어요. 그게 맞는 선택이었다고 하더라고요.
 
-123. RUTH: Good, because a note would have been worse. So what can I do for you, Mr. Reardon?
-    루스: 잘했네. 메모였으면 더 나빴을 거야. 그래서 무슨 일이죠, 레이든 변호사?
+123. RUTH: Good. A note would have been worse. So what can I do for you, Mr. Reardon?
+    루스: 잘했네. 메모였으면 더 나빴을 거야. 그래서, 무슨 일이지, 레이든 변호사?
 
 124. DAN: I'm calling about two things. First, we should meet and confer on the deposition calendar, and I'd like to start with the named plaintiffs in October.
     댄: 두 가지 때문에 전화드렸어요. 첫째, 증언 녹취 일정을 사전 협의해야 하는데, 10월에 대표 원고들부터 시작하고 싶습니다.
 
 125. RUTH: You mean you'd like to depose Carmen Ortiz, don't you?
-    루스: 카르멘 오르티스를 증언대에 세우고 싶다는 거군요, 그렇죠?
+    루스: 카르멘 오르티스를 증언대에 세우고 싶다는 거군. 그렇지?
 
 126. DAN: She's the lead plaintiff. We have the right to ask her questions under oath.
     댄: 대표 원고시잖아요. 선서하에 질문할 권리가 저희한테 있습니다.
 
 127. RUTH: You do, and she'll answer them, because she's been waiting eighteen months for someone from Castellan's side to ask her anything at all.
-    루스: 있죠. 그리고 그 사람은 대답할 거예요. Castellan 쪽 누구라도 뭐든 물어봐 주길 18개월째 기다렸으니까.
+    루스: 있지. 그리고 그 사람은 대답할 거야. Castellan 쪽 누구라도 뭐든 물어봐 주길 18개월째 기다렸으니까.
 
 128. DAN: What about October sixth?
     댄: 10월 6일은 어떠세요?
 
 129. RUTH: October sixth is fine, and I assume it's your office, since you have better chairs. What's the second thing?
-    루스: 10월 6일 괜찮아요. 장소는 그쪽 사무실이겠죠, 의자가 더 좋으니까. 두 번째는요?
+    루스: 10월 6일 괜찮아. 장소는 그쪽 사무실이겠지, 의자가 더 좋으니까. 두 번째는?
 
 130. DAN: The second thing is just a question. Your complaint is very well written. I'm wondering why a case this strong hasn't settled already.
     댄: 두 번째는 그냥 질문이에요. 소장이 아주 잘 쓰였더라고요. 이렇게 강한 사건이 왜 아직 합의가 안 됐는지 궁금해서요.
@@ -407,7 +407,7 @@
 131. RUTH: Is that a settlement offer, Mr. Reardon?
     루스: 그거 합의 제안이야, 레이든 변호사?
 
-132. DAN: No, it's just curiosity, off the record, if that phrase means anything between us.
+132. DAN: No, it's just curiosity. Off the record, if that phrase means anything between us.
     댄: 아니요, 그냥 궁금해서요. 비공식으로요, 우리 사이에 그 말이 의미가 있다면요.
 
 133. RUTH: Nothing is off the record with your client, so I'll tell you what I'd say on the record. It hasn't settled because Castellan has never offered a single dollar, and I don't think they ever planned to.
@@ -416,14 +416,14 @@
 134. DAN: That may change.
     댄: 그건 바뀔 수도 있죠.
 
-135. RUTH: Let me guess the plan: you delay me, you bury me in motions, and you wait until my funders lose interest and my lawyers take jobs that pay rent.
-    루스: 계획을 맞혀 볼까요. 날 지연시키고, 신청서로 파묻고, 후원자들이 관심을 잃고 우리 변호사들이 월세 나오는 직장으로 갈 때까지 기다리는 거죠.
+135. RUTH: Let me guess the plan. You delay me, you bury me in motions, and you wait until my funders lose interest and my lawyers take jobs that pay the rent.
+    루스: 계획을 맞혀 볼까. 날 지연시키고, 신청서로 파묻고, 후원자들이 관심을 잃고 우리 변호사들이 월세 나오는 직장으로 갈 때까지 기다리는 거지.
 
 136. DAN: I can't discuss my client's strategy, Ms. Abernathy, and you know that.
     댄: 의뢰인 전략은 말씀드릴 수 없습니다, 애버내시 변호사님. 아시잖아요.
 
-137. RUTH: You don't have to. I've had the same strategy used on me by four firms, and I'm still here. Delay is the one thing I have plenty of.
-    루스: 안 해도 돼. 똑같은 전략을 로펌 네 군데가 나한테 썼고, 난 아직 여기 있어. 지연이라면 나도 넘치게 갖고 있거든.
+137. RUTH: You don't have to. Four firms have used the same strategy on me, and I'm still here. Patience is the one thing I have plenty of.
+    루스: 안 해도 돼. 똑같은 전략을 로펌 네 군데가 나한테 썼고, 난 아직 여기 있어. 인내심이라면 나도 넘치게 있거든.
 
 138. DAN: That's fair.
     댄: 그 말씀 맞네요.
@@ -435,19 +435,19 @@
     댄: 저 마흔둘이에요.
 
 141. RUTH: That's a boy, from where I'm sitting. Read paragraph forty-seven of my complaint, and read it slowly. Then ask your client who decided there should be no nurse at Ridgefield after midnight.
-    루스: 내 자리에서 보면 소년이지. 내 소장 47항 읽어 봐요, 천천히. 그리고 의뢰인한테 리지필드에 자정 이후 간호사를 두지 말자고 누가 정했는지 물어봐요.
+    루스: 내 자리에서 보면 소년이지. 내 소장 47항 읽어 봐, 천천히. 그리고 의뢰인한테 리지필드에 자정 이후 간호사를 두지 말자고 누가 정했는지 물어봐.
 
 142. DAN: If there's a question in there, you can ask it in discovery.
     댄: 거기 질문이 있다면 증거개시 때 하시면 됩니다.
 
-143. RUTH: Oh, I will. I'm just giving you a head start, because I'd rather fight a lawyer who knows what he's defending, and it's more interesting that way.
-    루스: 물론 할 거예요. 그냥 먼저 출발하게 해 주는 거지. 자기가 뭘 변호하는지 아는 변호사랑 싸우는 게 낫거든. 그게 더 재밌고.
+143. RUTH: Oh, I will. I'm just giving you a head start. I'd rather fight a lawyer who knows what he's defending, and it's more interesting that way.
+    루스: 물론 할 거야. 그냥 먼저 출발하게 해 주는 거지. 자기가 뭘 변호하는지 아는 변호사랑 싸우는 게 낫거든. 그게 더 재밌고.
 
-144. DAN: Then it's October sixth at ten a.m., and my assistant will send the notice.
+144. DAN: Then it's October sixth at ten a.m. My assistant will send the notice.
     댄: 그럼 10월 6일 오전 10시로 하죠. 제 비서가 통지서 보낼 겁니다.
 
-145. RUTH: I'll be there, Mr. Reardon, and please wear a better suit than the brown one, because I hear it's a legend.
-    루스: 갈게요, 레이든 변호사. 그 갈색 정장보단 나은 걸로 입고 와요. 전설이라던데.
+145. RUTH: I'll be there, Mr. Reardon. And please wear something better than the brown suit. I hear it's a legend.
+    루스: 갈게, 레이든 변호사. 그 갈색 정장보단 나은 걸로 입고 와. 전설이라던데.
 
 146. AISHA: She knows about the brown suit. How does she know about the brown suit?
     아이샤: 갈색 정장을 알아요. 그분이 갈색 정장을 어떻게 알아요?
@@ -475,7 +475,7 @@
 - **rolling production** — 순차 제출(검토하는 대로 묶음으로 문서를 넘김) / (057)
 - **certification** — (증거개시 완료) 확인서 / "lead counsel has to sign a certification" (059)
 - **It's a formality.** — 형식적인 절차일 뿐이야 / (061)
-- **delay and exhaust** — 지연시키고 지치게 하다 / "Delay and exhaust." (067)
+- **delay and exhaust** — 지연시키고 지치게 하다 / "The plan fits in two words: delay and exhaust." (067)
 - **In English, that means…** — 쉬운 말로 하면 ~라는 뜻이야 / (071, 072)
 - **with our eyes open** — 알 건 다 알고서, 상황을 직시한 채로 / (081)
 - **For what it's worth,** — 참고로, 별건 아니지만 / (096)
