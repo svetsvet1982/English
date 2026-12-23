@@ -7,7 +7,7 @@
 > - 배경: 남산 정상회의 호텔 대기실(2038년 4월 8일 목 오전 8시 40분) → 회담장, 악수·풀 취재·확대 양자 회담(오전 9시~10시 50분) → 복도 휴식(오전 11시) → 작은 서재, 통역 없는 단독 회담(오전 11시 30분~오후 12시 40분)
 > - 등장인물: Dan, Aisha, June, Irina Belova, Gloria Teng(AP), Chet Dawson, President Mirko Draven, Deputy Minister Viktor Saran, General Oren Mirov(신규, 발도리아 총참모장), Interpreter(발도리아 측 통역), Secretary Miriam Adler, Gen. (Ret.) Anne McAllister, Ambassador Nora Calder, Ambassador Clare Whitlock
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a pool spray", "an opening statement", "a leading question", "Yes or no?", "a concession", "a non-starter", "send everyone out", "off the record", "save face", "does not grow old"
+> - 이번 화의 핵심 표현: "a pool spray", "an opening statement", "a leading question", "a trap with good manners", "a concession", "a non-starter", "send everyone out", "off the record", "save face", "does not grow old"
 > - 복선/연결: 1화 질문 다섯 개·"먼저 문을 주고 그다음 치즈"·"stay seated" · 2화 "All foreign naval vessels"·한서연의 신발 · 3화 "말 많이 하지 마"·"밥 먹여"·24시간 통보 · 12부 3화 드라벤은 영어를 안다 · 5화 퇴장
 
 ---
@@ -17,10 +17,10 @@
 001. AISHA: It's eight-forty in the holding room, sir, and in twenty minutes you shake his hand. Do you want coffee?
     아이샤: 8시 40분, 대기실이에요. 대통령님, 20분 뒤에 그 사람이랑 악수하세요. 커피 드실래요?
 
-002. DAN: Is it bad coffee? Please tell me it's bad coffee, because I need something normal today.
+002. DAN: Is it bad coffee? Please tell me it's bad coffee. I need something normal today.
     댄: 맛없는 커피예요? 제발 맛없다고 해 줘요. 오늘은 뭔가 평소 같은 게 필요해요.
 
-003. AISHA: It's Korean hotel coffee, sir, which is very good, so there's nothing to complain about. That's why I'm worried.
+003. AISHA: It's Korean hotel coffee, sir, and it's very good, so there's nothing to complain about. That's why I'm worried.
     아이샤: 한국 호텔 커피예요, 대통령님. 아주 맛있어서 불평할 게 없어요. 그래서 걱정이에요.
 
 004. JUNE: Sir, about the pool spray: when you shake hands, reporters come in for ninety seconds.
@@ -35,7 +35,7 @@
 007. DAN: Who's in the pool today, and is there anybody who likes me?
     댄: 오늘 풀엔 누가 있어요? 날 좋아하는 사람 있어요?
 
-008. JUNE: Gloria Teng from the AP is there, and so is Chet Dawson, because it was his turn, sir.
+008. JUNE: Gloria Teng from the AP is there, and so is Chet Dawson. It was his turn, sir.
     준: AP의 글로리아 텡이 있고, 쳇 도슨도 있어요. 그 사람 차례였거든요, 대통령님.
 
 009. IRINA: Mr. President, he understands every English word, but he'll still wait for my translation so that he has time to think.
@@ -44,17 +44,17 @@
 010. DAN: Then I'll use the time too. Irina, what's the Valdorian word for "yes"?
     댄: 그럼 저도 그 시간을 쓰죠. 이리나, 발도리아어로 "예"가 뭐예요?
 
-011. IRINA: It's "da," like in many languages in that part of the world, but why do you ask?
+011. IRINA: It's "da," as in many languages in that part of the world. Why do you ask?
     이리나: "다"예요. 그 지역 많은 언어처럼요. 그런데 왜 물으세요?
 
 012. DAN: Because I'm going to try to get him to say it a few times this morning, before he notices.
     댄: 오늘 아침에 그 사람이 그 말을 몇 번 하게 만들어 보려고요. 눈치채기 전에요.
 
-013. MCALLISTER: Sir, remember what we practiced, which is that if he stands, you sit.
+013. MCALLISTER: Sir, remember what we practiced: if he stands, you sit.
     매캘리스터: 대통령님, 연습한 거 기억하세요. 그 사람이 일어나면 앉아 계시는 거예요.
 
-014. DAN: If he stands, I sit, if he talks, I listen, and if he's hungry, I feed him. I've had three teachers this week, Anne.
-    댄: 그 사람이 일어나면 앉고, 말하면 듣고, 배고프면 먹이고. 이번 주에 선생님이 세 분이었어요, 앤.
+014. DAN: If he stands, I sit. If he talks, I listen, and if he's hungry, I feed him. I've had three teachers this week, Anne.
+    댄: 그 사람이 일어나면 앉고, 말하면 듣고, 배고파하면 먹이고. 이번 주에 선생님이 세 분이었어요, 앤.
 
 015. MCALLISTER: Who's the third?
     매캘리스터: 세 번째는 누구예요?
@@ -69,9 +69,9 @@
     댄: 드라벤 대통령님.
 
 019. DRAVEN: Your hand is warm, and a warm hand means a man drank his coffee.
-    드라벤: 손이 따뜻하군. 손이 따뜻하면 커피를 마신 거라 하오.
+    드라벤: 손이 따뜻하군. 손이 따뜻하면 커피를 마셨다는 뜻이지.
 
-020. DAN: Then I drank my coffee, and it was very good, so I had nothing to complain about.
+020. DAN: Then I drank my coffee. It was very good, and I had nothing to complain about.
     댄: 그럼 커피를 마신 거죠. 아주 맛있어서 불평할 게 없었습니다.
 
 021. TENG: President Draven, I'm Gloria Teng from the AP. Will there be free passage for all ships, including American warships?
@@ -83,10 +83,10 @@
 023. DAWSON: President Reardon, I'm Chet Dawson. Will you apologize for January's cyberattack on Valdoria?
     도슨: 레이든 대통령님, 쳇 도슨입니다. 1월 발도리아 사이버 공격에 대해 사과하실 겁니까?
 
-024. DAN: Chet, nobody's lights went off in Valdoria in January. In New York, eleven million people's did, in nine degrees. I'll let you decide who owes the apology.
-    댄: 쳇, 1월에 발도리아에선 아무도 불이 꺼지지 않았어요. 뉴욕에선 1,100만 명이 꺼졌죠, 화씨 9도에. 누가 사과해야 하는지는 당신이 판단하세요.
+024. DAN: Chet, nobody's lights went off in Valdoria in January. In New York, eleven million people lost theirs, in nine-degree weather. I'll let you decide who owes the apology.
+    댄: 쳇, 1월에 발도리아에선 아무도 불이 꺼지지 않았어요. 뉴욕에선 1,100만 명이 정전을 겪었죠, 화씨 9도 날씨에요. 누가 사과해야 하는지는 직접 판단하세요.
 
-025. JUNE: Thank you, everyone, that's the spray, so the pool needs to step out now. Chet, that means you too.
+025. JUNE: Thank you, everyone. That's the spray, and the pool needs to step out now. Chet, that means you too.
     준: 감사합니다, 여러분, 스프레이 끝났어요. 풀은 이제 나가 주세요. 쳇, 당신도 포함이에요.
 
 026. DRAVEN: Your spokeswoman is very fast, like a soldier, and I could use her.
@@ -107,19 +107,19 @@
 031. INTERPRETER: The President has finished.
     통역관: 대통령께서 발언을 마치셨습니다.
 
-032. DAN: Thank you. First, I want to give you something, and it's not a gift but a concession.
+032. DAN: Thank you. First, I want to give you something. It's not a gift; it's a concession.
     댄: 감사합니다. 먼저 드릴 게 있습니다. 선물이 아니라 양보입니다.
 
 033. ADLER: A concession means something we give up on purpose, sir.
     애들러: 양보는 우리가 일부러 포기하는 걸 말하죠, 대통령님.
 
-034. DAN: Our destroyers will not sit outside your coast anymore. They will pass through the Strait like any other ship and keep going, with no parking, and that's a promise.
+034. DAN: Our destroyers will not sit outside your coast anymore. They will pass through the Strait like any other ship and keep going. No parking, and that's a promise.
     댄: 우리 구축함은 더는 귀국 해안 밖에 앉아 있지 않을 겁니다. 다른 배처럼 해협을 통과해서 계속 갈 겁니다. 주차 금지, 그건 약속입니다.
 
-035. IRINA: Sir, I'll translate "no parking" as "they will not stay," because parking will confuse them.
+035. IRINA: Sir, I'll translate "no parking" as "they will not stay." Parking will confuse them.
     이리나: 대통령님, "주차 금지"는 "머무르지 않는다"로 통역할게요. 주차라고 하면 헷갈려해요.
 
-036. DRAVEN: I understood "no parking," because we have parking in Valdoria, and we even have tickets.
+036. DRAVEN: I understood "no parking." We have parking in Valdoria, and we even have tickets.
     드라벤: "주차 금지"는 알아들었소. 발도리아에도 주차가 있소. 딱지도 있지.
 
 037. DAN: Then you understood my next point too, which is that passing through is not parking. Mr. President, can I ask you some short questions?
@@ -158,37 +158,37 @@
 048. DRAVEN: In my country, we call it a trap with good manners.
     드라벤: 우리나라에선 그걸 예의 바른 덫이라 부르오.
 
-049. MCALLISTER: He's laughing, sir, so write that down, Nora: nine-thirty-one, and he's laughing.
+049. MCALLISTER: He's laughing, sir. Write that down, Nora: nine-thirty-one, and he's laughing.
     매캘리스터: 웃고 있어요, 대통령님. 적어요, 노라. 9시 31분, 웃고 있다고요.
 
-050. DAN: Then let me skip to the large thing. A ship that passes through is a guest who leaves, and you've already said da to that, so our destroyers will be guests who leave.
+050. DAN: Then let me skip to the large thing. A ship that passes through is a guest who leaves. You've already said da to that, so our destroyers will be guests who leave.
     댄: 그럼 큰 걸로 건너뛰죠. 통과하는 배는 떠나는 손님이고, 대통령님은 이미 그거에 "다"라고 하셨어요. 그러니 우리 구축함은 떠나는 손님이 될 겁니다.
 
 051. DRAVEN: Your destroyers are not cheese customers.
     드라벤: 당신 구축함은 치즈 손님이 아니오.
 
-052. DAN: No, they're worse customers, because they never buy anything.
-    댄: 아니죠. 더 나쁜 손님이죠, 아무것도 안 사니까요.
+052. DAN: No, they're worse customers. They never buy anything.
+    댄: 아니죠. 더 나쁜 손님이죠. 아무것도 안 사니까요.
 
 053. IRINA: Sir, please, I'm begging you, no more jokes in this room.
     이리나: 대통령님, 제발요, 부탁이에요. 이 방에선 더 이상 농담하지 마세요.
 
-054. DRAVEN: Let him, because it's the second time he has made me laugh. The first was about lunch.
+054. DRAVEN: Let him. It's the second time he has made me laugh. The first was about lunch.
     드라벤: 두시오. 날 웃긴 게 두 번째요. 첫 번째는 점심 얘기였지.
 
-055. MIROV: Mister President, the naval sentence is not a joke, because it is the General Staff's position.
+055. MIROV: Mister President, the naval sentence is not a joke. It is the General Staff's position.
     미로프: 대통령님, 군함 문장은 농담이 아닙니다. 총참모부의 입장입니다.
 
-056. DRAVEN: This is General Mirov, my chief of the General Staff, and he doesn't laugh, because he was trained not to.
-    드라벤: 미로프 장군이오, 내 총참모장이지. 안 웃소, 안 웃도록 훈련받았으니까.
+056. DRAVEN: This is General Mirov, my chief of the General Staff, and he doesn't laugh. He was trained not to.
+    드라벤: 미로프 장군이오, 내 총참모장이지. 안 웃소. 안 웃도록 훈련받았거든.
 
 057. DAN: General, I understand the position. In plain English, your generals want no American warships in that water at all, ever.
     댄: 장군님, 입장은 이해합니다. 쉽게 말하면 귀국 장군들은 그 바다에 미국 군함이 영원히, 아예 없길 원하는 거죠.
 
-058. MIROV: That is correct, Mister President, and it means not today and not ever.
-    미로프: 맞습니다, 대통령님. 오늘도, 앞으로도 안 된다는 뜻입니다.
+058. MIROV: That is correct, Mister President: not today, and not ever.
+    미로프: 맞습니다, 대통령님. 오늘도, 앞으로도 안 됩니다.
 
-059. ADLER: And for us, General, that's a non-starter. A sentence we can't even begin to discuss. If American ships can't pass, then free passage doesn't mean anything.
+059. ADLER: And for us, General, that's a non-starter, a sentence we can't even begin to discuss. If American ships can't pass, then free passage doesn't mean anything.
     애들러: 그리고 저희한텐, 장군님, 그건 논의 불가예요. 이야기를 시작조차 할 수 없는 문장이요. 미국 배가 지나갈 수 없다면 자유 통항은 아무 의미가 없어요.
 
 060. MIROV: Then perhaps, Madam Secretary, there is no free passage at all.
@@ -200,14 +200,14 @@
 062. MIROV: In Valdoria, we have no cherry trees, Ambassador, so I cannot judge.
     미로프: 발도리아엔 벚나무가 없습니다, 대사님. 그러니 저는 판단할 수 없군요.
 
-063. WHITLOCK: Then trust us that they fall every year, General, and it's very sad.
-    휘틀록: 그럼 매년 진다는 건 믿으셔야겠네요, 장군님. 아주 슬프죠.
+063. WHITLOCK: Then trust us when we say they fall every year, General. It's very sad.
+    휘틀록: 그럼 매년 진다는 저희 말을 믿으세요, 장군님. 아주 슬프죠.
 
 064. DRAVEN: Enough of this. Mister Reardon, I want to propose something that is not in your binder.
     드라벤: 그만하시오. 레이든 씨, 당신 바인더에 없는 걸 제안하고 싶소.
 
-065. DAN: Nothing is in my binder that isn't in my binder, Mr. President. I read all six hundred and twelve pages.
-    댄: 바인더에 없는 건 바인더에 없죠, 대통령님. 612쪽 다 읽었습니다.
+065. DAN: There's nothing in my binder that I haven't read, Mr. President. I read all six hundred and twelve pages.
+    댄: 제 바인더에 제가 안 읽은 건 없습니다, 대통령님. 612쪽 다 읽었어요.
 
 066. DRAVEN: Then this will surprise you. I want everyone out, your people and my people, even the interpreters, so that it is only you and I, for thirty minutes, in English.
     드라벤: 그럼 이건 놀라겠군. 모두 나가시오. 당신 사람들, 내 사람들, 통역관까지. 당신과 나 둘만, 30분, 영어로.
@@ -221,16 +221,16 @@
 069. MCALLISTER: And no witness, sir. If he says tomorrow that you promised him something in that room, it's your word against his.
     매캘리스터: 그리고 증인도 없어요, 대통령님. 내일 그 사람이 그 방에서 대통령님이 뭘 약속했다고 하면 대통령님 말 대 그 사람 말이에요.
 
-070. ADLER: Anne, it's also the first time in twelve years he's asked to be alone with anyone, as Saran told me. He hasn't done it with his own ministers, or even with Saran.
-    애들러: 앤, 그건 그 사람이 12년 만에 처음으로 누구랑 단둘이 있겠다고 한 거기도 해요. 사란이 말해 줬어요. 자기 장관들하고도, 사란하고도 안 그랬대요.
+070. ADLER: Anne, it's also the first time in twelve years he's asked to be alone with anyone. Saran told me he hasn't done it with his own ministers, or even with Saran.
+    애들러: 앤, 그건 그 사람이 12년 만에 처음으로 누구랑 단둘이 있겠다고 한 거기도 해요. 사란 말로는 자기 장관들하고도, 사란하고도 안 그랬대요.
 
-071. WHITLOCK: He doesn't want his own people to hear what he's going to say. That's not a trap but fear, and I've seen it before.
+071. WHITLOCK: He doesn't want his own people to hear what he's going to say. That's not a trap; it's fear, and I've seen it before.
     휘틀록: 자기 사람들이 자기가 할 말을 듣는 걸 원치 않는 거예요. 그건 덫이 아니라 두려움이에요. 전에 본 적 있어요.
 
 072. DAN: Where's Saran?
     댄: 사란은 어디 있어요?
 
-073. SARAN: I'm here, Mr. President, behind the plant, because I'm very good at plants.
+073. SARAN: I'm here, Mr. President, behind the plant. I'm very good at plants.
     사란: 여기요, 대통령님, 화분 뒤에요. 전 화분을 아주 잘 이용하죠.
 
 074. DAN: Viktor, off the record, why does he want me alone?
@@ -248,7 +248,7 @@
 078. DAN: Anne, what about your rule? Never meet a witness without a witness.
     댄: 앤, 앤의 규칙은요? 증인 없이 증인을 만나지 마라.
 
-079. MCALLISTER: That's Ruth's rule, sir, while mine is "hope is not a plan."
+079. MCALLISTER: That's Ruth's rule, sir. Mine is "Hope is not a plan."
     매캘리스터: 그건 루스의 규칙이에요, 대통령님. 제 건 "희망은 계획이 아니다"고요.
 
 080. DAN: Then here's the plan. I go in for thirty minutes, and I say nothing I wouldn't say on television. When I come out, I tell all of you everything, word for word.
@@ -263,29 +263,29 @@
 083. AISHA: Sir, what about the honey? Do you want to take it in?
     아이샤: 대통령님, 꿀은요? 가지고 들어가실래요?
 
-084. DAN: Bring it, because President Han says a mother's gift isn't politics, and we're about to find out.
+084. DAN: Bring it. President Han says a mother's gift isn't politics, and we're about to find out.
     댄: 가져와요. 한 대통령이 엄마의 선물은 정치가 아니라고 했으니, 이제 알아봅시다.
 
-085. DRAVEN: Sit. No, not that chair, because that chair is for the winner, and neither of us has won.
+085. DRAVEN: Sit. No, not that chair. That chair is for the winner, and neither of us has won.
     드라벤: 앉으시오. 아니, 그 의자 말고. 그건 이긴 사람 의자요. 우리 중 누구도 안 이겼소.
 
 086. DAN: Where's the loser's chair?
     댄: 진 사람 의자는 어디예요?
 
-087. DRAVEN: Both of these, which is why they're the same size. Your English is fast, so I'll ask you to slow down, because even I need time.
-    드라벤: 이 둘 다요. 그래서 크기가 같은 거지. 당신 영어는 빠르니 천천히 하라고 할 거요. 나도 시간이 필요하니까.
+087. DRAVEN: Both of these, which is why they're the same size. Your English is fast. I'll ask you to slow down, since even I need time.
+    드라벤: 이 둘 다요. 그래서 크기가 같은 거지. 당신 영어는 빠르니 천천히 하라고 하겠소. 나도 시간이 필요하니까.
 
 088. DAN: A Korean grandmother told me yesterday not to talk too much, so I'll try.
     댄: 어제 한국 할머니 한 분이 말을 많이 하지 말라고 하셨어요. 노력해 볼게요.
 
-089. DRAVEN: That's good advice, because grandmothers have the best intelligence services in the world, better than yours and better than mine.
+089. DRAVEN: That's good advice. Grandmothers have the best intelligence services in the world, better than yours and better than mine.
     드라벤: 좋은 조언이오. 할머니들은 세계 최고의 정보기관을 갖고 있지. 당신네보다도, 우리 것보다도 낫소.
 
 090. DAN: Before we start, this is for your mother, and it's not from me. It's from my mother, and from a woman in Baltimore whose daughter was the captain of the Hudson Star.
     댄: 시작하기 전에, 이건 어머님께 드리는 겁니다. 제가 드리는 게 아니에요. 제 어머니, 그리고 허드슨 스타호 선장의 어머니인 볼티모어의 한 여성이 드리는 거예요.
 
 091. DRAVEN: The captain's mother sent this?
-    드라벤: 선장의 어머니가?
+    드라벤: 선장의 어머니가 이걸 보냈소?
 
 092. DAN: Her name is Despina Kostas, and she's from Ikaria, a Greek island where her cousin keeps bees. It's thyme honey, and she says cheese and honey are friends.
     댄: 데스피나 코스타스라는 분이고, 사촌이 벌을 치는 그리스 섬 이카리아 출신이에요. 백리향 꿀입니다. 치즈와 꿀은 친구라고 하더군요.
@@ -299,16 +299,16 @@
 095. DRAVEN: Mister Reardon, this is not fair.
     드라벤: 레이든 씨, 이건 공정하지 않소.
 
-096. DAN: It's not a trap, Mr. President, it's a jar, and somebody told me to let it stay a jar.
-    댄: 덫이 아닙니다, 대통령님, 병이에요. 누가 그냥 병으로 남게 두라고 했거든요.
+096. DAN: It's not a trap, Mr. President. It's a jar, and somebody told me to let it stay a jar.
+    댄: 덫이 아닙니다, 대통령님. 병이에요. 누가 그냥 병으로 남게 두라고 했거든요.
 
 097. DRAVEN: My mother will cry, and then she will say the honey in our village is better, and both will be true.
     드라벤: 어머니가 울겠군. 그러고 나서 우리 마을 꿀이 더 낫다고 하겠지. 둘 다 사실일 거요.
 
-098. DAN: Two things can be true, which is what we say at home now.
+098. DAN: Two things can be true. That's what we say at home now.
     댄: 둘 다 사실일 수 있죠. 요즘 우리 쪽에서 그렇게 말해요.
 
-099. DRAVEN: Then ask your question, because Saran told me you have five. Saran tells me everything eventually, and he thinks I don't know when.
+099. DRAVEN: Then ask your question. Saran told me you have five. Saran tells me everything eventually, and he thinks I don't know when.
     드라벤: 그럼 질문하시오. 다섯 개 있다고 사란이 말해 줬소. 사란은 결국 모든 걸 말해 주지. 언제 말하는지 내가 모르는 줄 알지만.
 
 100. DAN: Here's question one: what are you afraid of in your own building?
@@ -338,8 +338,8 @@
 108. DRAVEN: It's for the quiet men. If I go home without it, I must go home with something that looks like it.
     드라벤: 조용한 자들을 위한 거요. 그게 없이 집에 가면, 그것처럼 보이는 걸 갖고 가야 하오.
 
-109. DAN: You need something that looks like it, not the same thing, but something that lets you save face.
-    댄: 그것처럼 보이는 것, 같은 게 아니라 체면을 세워 주는 게 필요하시군요.
+109. DAN: You need something that looks like it. Not the same thing, but something that lets you save face.
+    댄: 그것처럼 보이는 게 필요하시군요. 같은 게 아니라 체면을 세워 주는 거요.
 
 110. DRAVEN: Save face, yes, you have this phrase in English. In Valdorian, we say "keep your hat on in the wind."
     드라벤: 체면을 세우다, 그렇소. 영어엔 그런 말이 있지. 발도리아어로는 "바람 속에서 모자를 쓰고 있다"고 하오.
@@ -347,11 +347,11 @@
 111. DAN: That's an idiom. Irina would be very upset with both of us right now.
     댄: 그거 관용구잖아요. 이리나가 지금 우리 둘 다한테 엄청 화낼 거예요.
 
-112. DRAVEN: Irina isn't here, which is why I sent her out.
+112. DRAVEN: Irina isn't here. That's why I sent her out.
     드라벤: 이리나는 여기 없소. 그래서 내보낸 거요.
 
-113. DAN: Mr. President, here's what I can give you. It isn't "all foreign naval vessels leave," but "no foreign naval vessel shall remain in the Strait except while passing through."
-    댄: 대통령님, 드릴 수 있는 건 이겁니다. "모든 외국 군함은 떠난다"가 아니라 "어떤 외국 군함도 통과 중인 경우를 제외하고는 해협에 머무르지 않는다."
+113. DAN: Mr. President, here's what I can give you. It isn't "all foreign naval vessels leave." It's "no foreign naval vessel shall remain in the Strait except while passing through."
+    댄: 대통령님, 드릴 수 있는 건 이겁니다. "모든 외국 군함은 떠난다"가 아니라 "어떤 외국 군함도 통과 중인 경우를 제외하고는 해협에 머무르지 않는다"입니다.
 
 114. DRAVEN: Say it again, slowly.
     드라벤: 다시 말하시오, 천천히.
@@ -362,13 +362,13 @@
 116. DRAVEN: So it's the same sentence, read by two audiences.
     드라벤: 그러니까 같은 문장을 두 청중이 읽는다는 거군.
 
-117. DAN: Like your interpreter in July, who softened three of your words and you let him. Saran said you knew exactly who was listening.
+117. DAN: Like your interpreter in July, who softened three of your words, and you let him. Saran said you knew exactly who was listening.
     댄: 7월에 당신 통역관이 당신 단어 세 개를 순화했을 때 그냥 두셨던 것처럼요. 사란이 그러던데, 누가 듣고 있는지 정확히 아셨다고요.
 
 118. DRAVEN: Saran talks too much.
     드라벤: 사란은 말이 너무 많군.
 
-119. DAN: Only to people he trusts. I'm skipping question two, so here's question three: what did you think when New York went dark?
+119. DAN: Only to people he trusts. I'm skipping question two. Here's question three: what did you think when New York went dark?
     댄: 믿는 사람한테만요. 두 번째는 건너뛰고 세 번째 질문입니다. 뉴욕이 깜깜해졌을 때 무슨 생각을 하셨습니까?
 
 120. DRAVEN: You don't know the answer to that one, and I can see it, because a lawyer who doesn't know the answer has a different face.
@@ -377,14 +377,14 @@
 121. DAN: No, I don't know it, and that's exactly why I asked.
     댄: 네, 모릅니다. 그래서 물은 거예요.
 
-122. DRAVEN: I was asleep, because Krast didn't wake me. My mother called at five in the morning and said, "Mirko, the Americans are in the dark, so what did you do?"
+122. DRAVEN: I was asleep, because Krast didn't wake me. My mother called at five in the morning and said, "Mirko, the Americans are in the dark. What did you do?"
     드라벤: 난 자고 있었소. 크라스트가 날 깨우지 않았지. 새벽 다섯 시에 어머니가 전화해서 말했소. "미르코, 미국 사람들이 깜깜하대. 너 뭘 한 거니?"
 
 123. DAN: And what did you tell her?
     댄: 그래서 뭐라고 하셨어요?
 
-124. DRAVEN: I said, "Nothing, Mama," and it was true. Then I thought that now he would turn off my lights, and in my mother's village there is a small hospital with an old generator.
-    드라벤: "아무것도 안 했어요, 엄마"라고 했고, 사실이었지. 그러고 나서 이제 그 사람이 우리 불을 끄겠구나 생각했소. 어머니 마을엔 낡은 발전기가 있는 작은 병원이 하나 있소.
+124. DRAVEN: I said, "Nothing, Mama," and it was true. Then I thought, now he will turn off my lights. In my mother's village there is a small hospital with an old generator.
+    드라벤: "아무것도 안 했어요, 엄마"라고 했고, 사실이었지. 그러고 나서 생각했소. 이제 그 사람이 우리 불을 끄겠구나. 어머니 마을엔 낡은 발전기를 쓰는 작은 병원이 하나 있소.
 
 125. DRAVEN: For three days, I waited for the lights to go out in that village, but they didn't. You sent a note to a computer instead, which was very polite and very frightening.
     드라벤: 사흘 동안 그 마을 불이 꺼지길 기다렸지만 안 꺼졌소. 대신 당신은 컴퓨터에 쪽지를 보냈지. 아주 정중하고, 아주 무서웠소.
@@ -422,8 +422,8 @@
 136. DAN: Thirty minutes is up, Mr. President.
     댄: 30분 다 됐습니다, 대통령님.
 
-137. DRAVEN: It is forty, because I'm keeping my time. One more thing, and then you'll tell your people everything, word for word, as I know you will.
-    드라벤: 40분이오, 내 시간을 지키는 거요. 하나만 더 하고, 그다음 당신은 사람들한테 다 말하겠지, 한 마디도 빼지 않고. 그럴 줄 아오.
+137. DRAVEN: It is forty. The extra ten are my time. One more thing, and then you'll tell your people everything, word for word, as I know you will.
+    드라벤: 40분이오. 더한 10분은 내 시간이지. 하나만 더 하고, 그다음 당신은 사람들한테 다 말하겠지, 한 마디도 빼지 않고. 그럴 줄 아오.
 
 138. DAN: I promised them that I would, so yes, I will.
     댄: 그러겠다고 약속했으니까, 네, 그럴 겁니다.
@@ -440,16 +440,16 @@
 142. AISHA: It's twelve-forty, sir, and you were in there for seventy minutes. Anne is pacing, and Miriam is pretending not to pace.
     아이샤: 12시 40분이에요, 대통령님. 70분 계셨어요. 앤은 서성이고 있고, 미리엄은 안 서성이는 척하고 있어요.
 
-143. DAN: Get everyone, Nora, Clare, Anne, and Miriam, because I promised to tell you everything he said, word for word.
+143. DAN: Get everyone: Nora, Clare, Anne, and Miriam. I promised to tell you everything he said, word for word.
     댄: 다 불러요. 노라, 클레어, 앤, 미리엄. 그 사람이 한 말 전부, 한 마디도 빼지 않고 말하기로 약속했어요.
 
 144. MCALLISTER: First, sir, did you agree to anything in there?
     매캘리스터: 먼저요, 대통령님, 안에서 뭐 동의하신 거 있어요?
 
-145. DAN: I agreed to one sentence on warships for two audiences, and twenty-four hours on cyber. Nora, write it down before I forget the commas.
+145. DAN: I agreed to one sentence on warships, written for two audiences, and to twenty-four hours on cyber. Nora, write it down before I forget the commas.
     댄: 군함에 관한 문장 하나를 두 청중용으로, 그리고 사이버는 24시간. 노라, 쉼표 잊어버리기 전에 적어요.
 
-146. CALDER: Sir, if he signs those two things, we're down to about forty brackets, and that's not a draft anymore, because it's an accord.
+146. CALDER: Sir, if he signs those two things, we're down to about forty brackets, and that's not a draft anymore. It's an accord.
     콜더: 대통령님, 그 두 가지에 서명하면 괄호가 40개쯤으로 줄어요. 그럼 더 이상 초안이 아니라 협정이죠.
 
 147. DAN: There's a catch, though. He says he'll be a different man at three o'clock, because General Mirov writes a report every night.
@@ -461,7 +461,7 @@
 149. AISHA: June wants to know what to tell the press about this morning.
     아이샤: 준이 오늘 아침 일에 대해 언론에 뭐라고 할지 알고 싶대요.
 
-150. DAN: Let me say it plain. Tell them the two presidents met alone for seventy minutes and that it was useful. Don't tell them about the honey, because that stays a jar.
+150. DAN: Let me say it plain. Tell them the two presidents met alone for seventy minutes and that it was useful. Don't tell them about the honey. That stays a jar.
     댄: 쉽게 말할게요. 두 대통령이 70분 동안 단독으로 만났고 유익했다고 하세요. 꿀 얘기는 하지 마세요. 그건 병으로 남겨 두죠.
 
 ---
