@@ -7,7 +7,7 @@
 > - 배경: 47층 복도와 댄의 사무실(오전 9시 40분) → 47층 유리 회의실(오전 10시~11시 반) → 하워드의 사무실(정오). 2026년 11월 19일 목요일.
 > - 등장인물: Dan, Aisha, Victoria, Howard, Grant Holloway, Martin Kessler, Peggy
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "report up", "possession, custody, or control", "stolen documents", "a draft is still a record", "chairman of the board", "Let me say it plain.", "That's a threat.", "walk the client", "buy time", "Make it his idea."
+> - 이번 화의 핵심 표현: "report up", "possession, custody, or control", "a disgruntled employee", "chairman of the board", "Let me say it plain.", "That's a threat.", "on speed dial", "walk someone there", "Make it his idea."
 > - 복선/연결: 그랜트의 연 4천만 달러 협박과 "다른 로펌으로 월요일까지" · 그랜트는 CEO 겸 이사회 의장, 이사 7명(→1.13 보고 경로) · 케슬러의 '훔친 개인 파일' 논리 vs 댄의 '소유·보관·통제'(연방민사소송규칙 34조) · 하워드의 타협안(원본 보고서는 제출, 이메일은 특권 목록) · 하워드: "12월 11일에 네가 서명 못 하면 빅토리아가 한다"(→1부 16화) · 빅토리아의 법적 정직함 · "Everybody gets a lawyer" — "변호사한테도요?"
 
 ---
@@ -15,9 +15,9 @@
 ## 대본
 
 001. AISHA: The binder's ready. The July email and Grant's reply are in tab one, and Beth Carrow's note is in tab two. Tabs three, four, and five are the original incident reports, next to the revised versions.
-    아이샤: 바인더 준비됐어요. 1번 탭은 7월 이메일이랑 그랜트 답장, 2번 탭은 베스 캐로우 메모. 3, 4, 5번 탭은 원본 사고 보고서고, 수정본이랑 나란히 있어요.
+    아이샤: 바인더 준비됐어요. 1번 탭은 7월 이메일이랑 그랜트 답장, 2번 탭은 베스 캐로 메모. 3, 4, 5번 탭은 원본 사고 보고서고, 수정본이랑 나란히 있어요.
 
-002. DAN: Side by side is good, because people believe what they can compare.
+002. DAN: Side by side is good. People believe what they can compare.
     댄: 나란히. 좋아. 사람들은 비교할 수 있는 걸 믿거든.
 
 003. AISHA: Tab six is the draft cover letter for a supplemental production. If they agree, we can send everything to Ruth by Monday.
@@ -26,10 +26,10 @@
 004. DAN: "If they agree," and I like your optimism, Aisha.
     댄: "동의하면." 네 낙관주의 마음에 든다, 아이샤.
 
-005. AISHA: It's not optimism, it's a draft, and drafts are allowed to be optimistic.
+005. AISHA: It's not optimism. It's a draft, and drafts are allowed to be optimistic.
     아이샤: 낙관주의가 아니라 초안이에요. 초안은 낙관적이어도 돼요.
 
-006. VICTORIA: Good morning, and I hear we're having a funeral at ten, so should I have worn black?
+006. VICTORIA: Good morning. I hear we're having a funeral at ten, so should I have worn black?
     빅토리아: 좋은 아침. 열 시에 장례식이 있다던데. 검은 옷 입고 올 걸 그랬나?
 
 007. DAN: Howard told you about it last night, didn't he?
@@ -53,14 +53,14 @@
 013. DAN: An option for what?
     댄: 뭘 위한 선택지?
 
-014. VICTORIA: For whatever happens if you say no to the man who pays for this floor, so shall we?
+014. VICTORIA: For whatever happens if you say no to the man who pays for this floor. Shall we?
     빅토리아: 이 층 값을 내는 남자한테 네가 '아니요'라고 했을 때 벌어질 일을 위해서. 들어갈까?
 
-015. PEGGY: They're all inside. Mr. Holloway brought his own sparkling water this time, because he said he'd stopped trusting us.
+015. PEGGY: They're all inside. Mr. Holloway brought his own sparkling water this time. He said he'd stopped trusting us.
     페기: 다들 안에 계세요. 홀러웨이 씨는 이번엔 탄산수를 직접 가져오셨어요. 우리를 더는 못 믿겠대요.
 
-016. DAN: He's a smart man, and if I were him, I wouldn't trust us either after this morning.
-    댄: 똑똑한 분이네요. 제가 그분이라도 오늘 아침 이후엔 우릴 못 믿을 거예요.
+016. DAN: He's a smart man. If I were him, I wouldn't trust us either after what he's about to hear.
+    댄: 똑똑한 분이네요. 제가 그분이라도 곧 듣게 될 얘기를 듣고 나면 우릴 못 믿을 거예요.
 
 017. GRANT: Howard says you have something to show me, Mr. Reardon. I flew in from Nashville for it, so I hope it's interesting.
     그랜트: 하워드 말로는 보여 줄 게 있다고요, 레이든 변호사님. 그것 때문에 내슈빌에서 날아왔으니 흥미로운 거였으면 좋겠네요.
@@ -71,7 +71,7 @@
 019. GRANT: And who's the young lady sitting next to you?
     그랜트: 그리고 옆에 앉은 젊은 분은 누구죠?
 
-020. DAN: This is Aisha Bellamy, who's on the case and found the documents, so she's staying.
+020. DAN: This is Aisha Bellamy. She's on the case and found the documents, so she's staying.
     댄: 아이샤 벨러미입니다. 이 사건 팀이고, 문서를 찾아낸 사람이에요. 같이 있을 겁니다.
 
 021. KESSLER: Howard, I'd prefer to keep this meeting to partners and the client, if you don't mind.
@@ -83,7 +83,7 @@
 023. KESSLER: Meaning what?
     케슬러: 그게 무슨 뜻이죠?
 
-024. HOWARD: Meaning she hasn't had lunch with any reporters, so go ahead, Daniel.
+024. HOWARD: Meaning she hasn't had lunch with any reporters. Go ahead, Daniel.
     하워드: 기자들이랑 점심 먹은 적이 없다는 뜻이야. 시작해, 대니얼.
 
 025. DAN: Mr. Holloway, I'm your lawyer. Under the ethics rules, when I learn something that could seriously hurt the company, I have to report it to the company's leadership. That's what this meeting is.
@@ -93,25 +93,25 @@
     그랜트: 내 회사에 대해 나한테 보고하시겠다.
 
 027. DAN: I'm reporting to the company, through you. My client is Castellan Corrections, not Grant Holloway personally, and not Martin.
-    댄: 당신을 통해 회사에 보고하는 겁니다. 제 의뢰인은 Castellan Corrections예요. 그랜트 홀러웨이 개인도, 마틴도 아니고요.
+    댄: 홀러웨이 씨를 통해 회사에 보고하는 겁니다. 제 의뢰인은 Castellan Corrections예요. 그랜트 홀러웨이 개인도, 마틴도 아니고요.
 
 028. GRANT: The company and I have been very close for twenty-two years, so go ahead.
     그랜트: 회사와 저는 22년 동안 아주 가까웠죠. 계속하세요.
 
 029. DAN: Tab one is dated July eighth, 2025. Ron Dwyer told Beth Carrow to remove "no medical staff on duty" from three incident reports before they went to the government. He told her not to keep the originals, and he said Martin had reviewed it.
-    댄: 1번 탭. 2025년 7월 8일. 론 드와이어가 베스 캐로우한테 사고 보고서 세 건이 정부로 가기 전에 "근무 중인 의료진 없음"을 지우라고 했습니다. 원본은 보관하지 말라고 했고, 마틴이 검토했다고 했죠.
+    댄: 1번 탭. 2025년 7월 8일. 론 드와이어가 베스 캐로한테 사고 보고서 세 건이 정부로 가기 전에 "근무 중인 의료진 없음"을 지우라고 했습니다. 원본은 보관하지 말라고 했고, 마틴이 검토했다고 했죠.
 
 030. GRANT: I know what Ron wrote. Ron writes a great deal, Mr. Reardon, and most of it is about money, which is his job.
     그랜트: 론이 뭘 썼는지 압니다. 론은 많이 써요, 레이든 변호사님. 대부분 돈 얘기고, 그게 그 사람 일이죠.
 
-031. DAN: Then you know what you wrote back: "Agreed, keep it tight, Thrift stays internal."
+031. DAN: Then you know what you wrote back: "Agreed. Keep it tight. Thrift stays internal."
     댄: 그럼 본인이 뭐라고 답장했는지도 아시겠네요. "동의. 단단히 해 둬. 스리프트는 내부에서만."
 
-032. GRANT: That's five words, and you've built a whole morning out of five words.
-    그랜트: 다섯 단어예요. 다섯 단어로 아침 한나절을 만드셨네요.
+032. GRANT: That's seven words, and you've built a whole morning out of seven words.
+    그랜트: 일곱 단어예요. 일곱 단어로 아침 한나절을 만드셨네요.
 
-033. DAN: In tabs three through five, Mateo Ortiz asked for help at one-thirty in the morning. The telehealth connection failed twice, and there was no nurse. The ambulance came at two-oh-four, but your version says "EMS summoned promptly."
-    댄: 3번부터 5번 탭을 보시면, 마테오 오르티스는 새벽 1시 반에 도움을 청했습니다. 원격진료 연결은 두 번 실패했고, 간호사는 없었습니다. 구급차는 2시 4분에 불렀는데, 귀사 버전엔 "구급대 신속히 호출"이라고 써 있습니다.
+033. DAN: In tabs three through five, Mateo Ortiz asked for help at one-thirty in the morning. The telehealth connection failed twice, and there was no nurse. Nobody called an ambulance until two-oh-four, but your version says "EMS summoned promptly."
+    댄: 3번부터 5번 탭을 보시면, 마테오 오르티스는 새벽 1시 반에 도움을 청했습니다. 원격진료 연결은 두 번 실패했고, 간호사는 없었습니다. 구급차는 2시 4분에야 불렀는데, 귀사 버전엔 "구급대 신속히 호출"이라고 써 있습니다.
 
 034. GRANT: Thirty minutes is prompt in a detention facility in Orange County at two in the morning. You've never been to Ridgefield, Mr. Reardon. The nearest hospital is eleven miles away.
     그랜트: 새벽 두 시 오렌지 카운티 구금시설에서 30분이면 신속한 겁니다. 리지필드에 가 본 적 없으시죠, 레이든 변호사님. 제일 가까운 병원이 11마일 떨어져 있어요.
@@ -122,8 +122,8 @@
 036. GRANT: Because the truth, Mr. Reardon, is read by people who've never worked a night in their lives.
     그랜트: 왜냐하면 진실이라는 건, 레이든 변호사님, 평생 밤에 일해 본 적 없는 사람들이 읽거든요.
 
-037. DAN: My wife says the same thing. About you.
-    댄: 제 아내도 똑같은 말을 해요. 귀하에 대해서요.
+037. DAN: My wife says the same thing about you.
+    댄: 제 아내도 귀하에 대해 똑같은 말을 해요.
 
 038. HOWARD: Daniel.
     하워드: 대니얼.
@@ -132,39 +132,39 @@
     댄: 죄송합니다. 법적인 문제는 이겁니다. 이 문서들은 애버내시 변호사의 요청 대상이에요. 원본 보고서는 교도관들이 쓴 업무 기록이니 특권 대상이 아니고요. 이메일도 범죄·사기 예외에 해당하니 특권 대상이 아닙니다.
 
 040. KESSLER: That's your opinion, Dan, and with respect, you've had this case for about two months.
-    케슬러: 그건 당신 의견이죠, 댄. 실례지만, 이 사건 맡은 지 두 달쯤 됐잖아요.
+    케슬러: 그건 댄 의견이죠. 실례지만, 이 사건 맡은 지 두 달쯤 됐잖아요.
 
 041. DAN: It's also the opinion of Leonard Fisk, the firm's general counsel.
     댄: 회사 법무총괄 레너드 피스크의 의견이기도 해요.
 
-042. KESSLER: Leonard Fisk works for Whitmore Crane, but I work for Castellan. My view is that the email reflects my legal review and that the exception doesn't apply. Nobody committed a crime when they edited a draft.
+042. KESSLER: Leonard Fisk works for Whitmore Crane. I work for Castellan. My view is that the email reflects my legal review and that the exception doesn't apply. Nobody committed a crime when they edited a draft.
     케슬러: 레너드 피스크는 Whitmore Crane을 위해 일하죠. 난 Castellan을 위해 일하고요. 내 견해는 그 이메일이 내 법률 검토를 반영한 거고, 예외는 적용되지 않는다는 거예요. 초안을 고친 건 범죄가 아니니까요.
 
-043. DAN: A draft signed by facility staff and then rewritten before it went to the government is not a draft, Martin. It's a record that was changed. And "do not retain the originals" is not editing, it's destruction.
+043. DAN: A draft signed by facility staff and then rewritten before it went to the government is not a draft, Martin. It's a record that was changed. And "do not retain the originals" is not editing. It's destruction.
     댄: 시설 직원이 서명한 뒤 정부로 가기 전에 다시 쓴 건 초안이 아니에요, 마틴. 바뀐 기록이죠. 그리고 "원본은 보관하지 말 것"은 편집이 아니라 파기예요.
 
-044. KESSLER: Nothing was destroyed, Dan, because you have the originals right there.
+044. KESSLER: Nothing was destroyed, Dan. You have the originals right there.
     케슬러: 파기된 건 없어요, 댄. 원본이 바로 거기 있잖아요.
 
 045. DAN: Because one person refused to destroy them. That's not a defense. That's luck.
     댄: 한 사람이 파기를 거부했으니까요. 그건 방어 논리가 아니에요. 운이죠.
 
-046. KESSLER: Which brings me to the real point. Beth Carrow saved those files in a folder called "Personal" and took company documents for her own private purposes. That folder is not a company record, it's a disgruntled employee's personal collection.
-    케슬러: 그게 진짜 요점이에요. 베스 캐로우는 그 파일들을 '개인' 폴더에 저장했어요. 회사 문서를 사적인 목적으로 가져간 거죠. 그 폴더는 회사 기록이 아니라 불만 품은 직원의 개인 수집품이에요.
+046. KESSLER: Which brings me to the real point. Beth Carrow saved those files in a folder called "Personal" and took company documents for her own private purposes. That folder is not a company record. It's a disgruntled employee's personal collection.
+    케슬러: 그게 진짜 요점이에요. 베스 캐로는 그 파일들을 '개인' 폴더에 저장했어요. 회사 문서를 사적인 목적으로 가져간 거죠. 그 폴더는 회사 기록이 아니라 불만 품은 직원의 개인 수집품이에요.
 
-047. GRANT: Thank you, Martin, because that's what I've been trying to say.
+047. GRANT: Thank you, Martin. That's what I've been trying to say.
     그랜트: 고마워요, 마틴. 내가 하고 싶던 말이 그거예요.
 
 048. DAN: The folder was on a company laptop. Our vendor collected it under our discovery process from the company's own backup servers. Under Rule 34, we have to produce documents in the company's possession, custody, or control.
     댄: 그 폴더는 회사 노트북에 있었어요. 우리 업체가 증거개시 절차에 따라 회사 자체 백업 서버에서 수집했고요. 규칙 34조에 따라 회사가 소유·보관·통제하는 문서는 제출해야 합니다.
 
-049. GRANT: In English, please, because I'm a contractor, not a lawyer.
+049. GRANT: In English, please. I'm a contractor, not a lawyer.
     그랜트: 쉬운 말로 해 주세요. 난 계약업체 사장이지 변호사가 아니에요.
 
 050. DAN: If it's on your laptop, it's yours. If it's yours and they asked for it, you hand it over, no matter what the folder is called.
-    댄: 당신 노트북에 있으면 당신 거예요. 당신 거고 상대가 요청했으면 넘겨야 하죠. 폴더 이름이 뭐든 상관없어요.
+    댄: 회사 노트북에 있으면 회사 거예요. 회사 거고 상대가 요청했으면 넘겨야 하죠. 폴더 이름이 뭐든 상관없어요.
 
-051. VICTORIA: He's right about that, Grant, and you should listen.
+051. VICTORIA: He's right about that, Grant. You should listen.
     빅토리아: 그건 댄 말이 맞아요, 그랜트. 들으셔야 해요.
 
 052. GRANT: Victoria, I thought you were on my side in this.
@@ -173,10 +173,10 @@
 053. VICTORIA: I'm on your side, Grant. That's why I'm telling you the folder argument won't survive ten minutes in front of Judge Pike. If you want to fight, fight on privilege for the email, not the laptop. Otherwise you'll lose and look like you're hiding.
     빅토리아: 당신 편이에요, 그랜트. 그래서 폴더 논리는 파이크 판사 앞에서 10분도 못 버틴다고 말하는 거예요. 싸우고 싶으면 노트북 말고 이메일 특권으로 싸워요. 안 그러면 지고, 숨기는 것처럼 보일 거예요.
 
-054. HOWARD: Thank you, Victoria, that's helpful. Let me offer a way forward before everyone says things they'll have to remember.
+054. HOWARD: Thank you, Victoria. That's helpful. Let me offer a way forward before everyone says things they'll have to remember.
     하워드: 고마워, 빅토리아. 도움이 됐어. 다들 기억해야 할 말을 하기 전에, 내가 앞으로의 방향을 제안하지.
 
-055. GRANT: Please, Howard, because you're the only adult in this room.
+055. GRANT: Please, Howard. You're the only adult in this room.
     그랜트: 그래요, 하워드. 이 방에서 어른은 당신뿐이니까.
 
 056. HOWARD: The original incident reports are business records. Daniel is right, and Victoria is right, and I think Martin knows it. We produce them, with the revised versions, as part of the normal production.
@@ -188,7 +188,7 @@
 058. HOWARD: I'm not finished, Martin. The July email is a closer question, because your name is on it. So we log it, honestly, and Judge Pike reads it in camera. If she says it's privileged, it stays private, and if not, we produce it.
     하워드: 아직 안 끝났어, 마틴. 7월 이메일은 좀 더 애매해. 자네 이름이 있으니까. 그러니 정직하게 목록에 올리고, 파이크 판사가 비공개로 열람하게 해. 특권이라고 하면 비공개로 남고, 아니면 제출하지.
 
-059. DAN: Howard, the email is the instruction to falsify the reports, so it's not a close question.
+059. DAN: Howard, the email is the instruction to falsify the reports. It's not a close question.
     댄: 하워드, 그 이메일은 보고서를 조작하라는 지시예요. 애매한 문제가 아니에요.
 
 060. HOWARD: To you, it's not. But to a reasonable lawyer for Castellan, it might be, and that's what a judge is for, Daniel. You've heard me say it before.
@@ -210,7 +210,7 @@
     그랜트: 아무것도 안 나가요. 보고서도, 이메일도. 목록에도, 판사 집무실에도. 그 파일들은 화가 나서 회사를 떠난 직원이 가져간 거예요. 나가는 길에 회사를 망치게 두진 않을 겁니다.
 
 066. DAN: Mr. Holloway, it's not your choice.
-    댄: 홀러웨이 씨, 그건 귀하가 선택할 수 있는 게 아닙니다.
+    댄: 홀러웨이 씨, 그건 홀러웨이 씨가 선택할 수 있는 게 아닙니다.
 
 067. GRANT: Everything is my choice, Mr. Reardon. I'm the chief executive officer, and I'm also the chairman of the board.
     그랜트: 모든 게 제 선택입니다, 레이든 변호사님. 전 최고경영자고, 이사회 의장이기도 하니까요.
@@ -224,13 +224,13 @@
 070. DAN: Then I'll write to all seven.
     댄: 그럼 일곱 명 모두에게 쓰겠습니다.
 
-071. GRANT: You can do that, and they'll forward it to me. Four of them owe me their seats, and the other three play golf with me. And by the time they do, you won't be my lawyer.
-    그랜트: 그러세요. 그럼 그 사람들이 나한테 전달하겠죠. 넷은 나 덕에 그 자리에 있고, 나머지 셋은 나랑 골프 쳐요. 그리고 그때쯤이면 당신은 내 변호사가 아닐 겁니다.
+071. GRANT: You can do that, and they'll forward it to me. Four of them owe me their seats, and the other three play golf with me. By the time they do, you won't be my lawyer.
+    그랜트: 그러세요. 그럼 그 사람들이 나한테 전달하겠죠. 넷은 나 덕에 그 자리에 있고, 나머지 셋은 나랑 골프 쳐요. 그리고 그때쯤이면 변호사님은 내 변호사가 아닐 겁니다.
 
 072. DAN: That's a threat.
     댄: 그건 협박이네요.
 
-073. GRANT: It's a forecast, because I don't make threats. I make forecasts and then I'm right.
+073. GRANT: It's a forecast. I don't make threats. I make forecasts, and then I'm right.
     그랜트: 예보입니다. 난 협박 안 해요. 예보를 하고, 그게 맞죠.
 
 074. GRANT: Let me give you another forecast, since you like numbers. Castellan pays this firm forty million dollars a year. That's eleven facilities, six states, the litigation, the contracts, and the regulatory work. Sixty of your lawyers bill my company every week.
@@ -248,14 +248,14 @@
 078. GRANT: You'd be surprised what lawyers in New York can do for forty million dollars a year.
     그랜트: 연 4천만 달러면 뉴욕 변호사들이 뭘 할 수 있는지 알면 놀랄 겁니다.
 
-079. DAN: I wouldn't be surprised, but I'd be disgusted, and there's a difference.
+079. DAN: I wouldn't be surprised. I'd be disgusted, and there's a difference.
     댄: 놀라진 않을 겁니다. 역겨울 뿐이죠. 그건 다른 거예요.
 
-080. KESSLER: Dan, that's enough, and you know it's enough.
+080. KESSLER: Dan, that's enough. You know it's enough.
     케슬러: 댄, 그만해요. 그만할 때인 거 알잖아요.
 
 081. DAN: Martin, your name is on that email, where it says "Martin has reviewed." Before you tell me what's enough, you should probably talk to a lawyer of your own.
-    댄: 마틴, 그 이메일에 당신 이름이 있어요. "마틴 검토 완료." 뭐가 그만인지 말하기 전에, 본인 변호사부터 만나 보는 게 좋을 거예요.
+    댄: 마틴, 그 이메일에 마틴 이름이 있어요. "마틴 검토 완료." 뭐가 그만인지 말하기 전에, 본인 변호사부터 만나 보는 게 좋을 거예요.
 
 082. KESSLER: Are you threatening me?
     케슬러: 지금 저 협박하는 거예요?
@@ -267,13 +267,13 @@
     빅토리아: 자, 다들 탄산수는 충분히 마신 것 같네요.
 
 085. GRANT: Mr. Reardon, I came here this morning thinking you were the best lawyer I could buy. Howard said juries trust you, and I can see why. You have a very trustworthy face, the kind of face that's very expensive to lose.
-    그랜트: 레이든 변호사님, 오늘 아침 여기 올 땐 당신이 내가 살 수 있는 최고의 변호사라고 생각했어요. 하워드가 배심원들이 당신을 믿는다고 했죠. 왜인지 알겠네요. 아주 믿음직한 얼굴이에요. 잃으면 아주 비싼 얼굴.
+    그랜트: 레이든 변호사님, 오늘 아침 여기 올 땐 변호사님이 내가 살 수 있는 최고의 변호사라고 생각했어요. 하워드가 배심원들이 변호사님을 믿는다고 했죠. 왜인지 알겠네요. 아주 믿음직한 얼굴이에요. 잃으면 아주 비싼 얼굴.
 
 086. DAN: Is that a forecast too?
     댄: 그것도 예보인가요?
 
 087. GRANT: That's just a compliment. Here's the last thing: on December eleventh, somebody signs a piece of paper saying our production is complete. Your name is on that line, Mr. Reardon, not mine.
-    그랜트: 그냥 칭찬이에요. 마지막으로 하나. 12월 11일에 누군가 우리 제출이 완료됐다는 서류에 서명합니다. 그 줄엔 당신 이름이 있어요, 레이든 변호사님. 내 이름이 아니라.
+    그랜트: 그냥 칭찬이에요. 마지막으로 하나. 12월 11일에 누군가 우리 제출이 완료됐다는 서류에 서명합니다. 그 줄엔 변호사님 이름이 있어요, 레이든 변호사님. 내 이름이 아니라.
 
 088. DAN: I know exactly where my name is, Mr. Holloway.
     댄: 제 이름이 어디 있는지는 정확히 압니다, 홀러웨이 씨.
@@ -293,7 +293,7 @@
 093. HOWARD: Martin.
     하워드: 마틴.
 
-094. AISHA: He knows about your mother's roof, Dan, and that scares me.
+094. AISHA: He knows about your mother's roof, Dan. That scares me.
     아이샤: 어머님 지붕까지 알고 있어요, 댄. 그게 무서워요.
 
 095. DAN: Write down the time, Aisha. It's eleven twenty-six. Write down everything he said, as close to the words as you can.
@@ -302,19 +302,19 @@
 096. AISHA: I've been writing the whole time, and I have "very expensive to lose" underlined twice.
     아이샤: 내내 적고 있었어요. "잃으면 아주 비싼"에 밑줄 두 번 쳤어요.
 
-097. VICTORIA: Well, that was a funeral, although whose, I'm not sure yet.
+097. VICTORIA: Well, that was a funeral. Whose, I'm not sure yet.
     빅토리아: 자, 장례식이었네. 누구 장례식인지는 아직 모르겠지만.
 
 098. DAN: Thank you for what you said in there about the laptop.
     댄: 안에서 노트북 얘기 해 준 거 고마워.
 
-099. VICTORIA: Don't thank me. I said it because it's true, and because I'd rather tell him in this room than explain it to Judge Pike with my name on the brief. That's not courage, it's self-preservation with good manners.
+099. VICTORIA: Don't thank me. I said it because it's true, and because I'd rather tell him in this room than explain it to Judge Pike with my name on the brief. That's not courage. It's self-preservation with good manners.
     빅토리아: 고마워하지 마. 사실이라서 말한 거고, 내 이름 들어간 서면으로 파이크 판사한테 설명하느니 이 방에서 말하는 게 나아서야. 그건 용기가 아니라 예의 바른 자기 보존이야.
 
 100. HOWARD: Daniel, I want you in my office now. Victoria, Ms. Bellamy, thank you both.
     하워드: 대니얼, 지금 내 사무실로 와. 빅토리아, 벨러미 변호사, 둘 다 고마워.
 
-101. HOWARD: Sit down, but not in the good chair. Sit in the other one, because I'm not feeling generous.
+101. HOWARD: Sit down, but not in the good chair. Sit in the other one. I'm not feeling generous.
     하워드: 앉아. 아니, 좋은 의자 말고. 다른 데 앉아. 너그러운 기분이 아니야.
 
 102. DAN: I understand. I'd probably put me in the other chair too, if I were you.
@@ -350,8 +350,8 @@
 112. DAN: And if he doesn't say yes?
     댄: 승낙 안 하면요?
 
-113. HOWARD: Then we have a different conversation, so give me time, Daniel. The deadline is December eleventh, which is three weeks, so let me work on him.
-    하워드: 그럼 다른 대화를 하겠지. 시간을 줘, 대니얼. 마감이 12월 11일이야. 3주야. 내가 설득해 볼게.
+113. HOWARD: Then we have a different conversation. So give me time, Daniel. The deadline is December eleventh, three weeks from now, so let me work on him.
+    하워드: 그럼 다른 대화를 하겠지. 시간을 줘, 대니얼. 마감이 12월 11일이야. 3주 남았어. 내가 설득해 볼게.
 
 114. DAN: And while you work on him, the production keeps going without those documents.
     댄: 그리고 하워드가 설득하는 동안 제출은 그 문서들 없이 계속되고요.
@@ -377,10 +377,10 @@
 121. HOWARD: Victoria will sign. She's been on the matter for two years, and she's capable of making her own judgment about the privilege questions.
     하워드: 빅토리아. 그 사건을 2년 동안 맡았어. 특권 문제에 대해 스스로 판단할 능력이 있어.
 
-122. DAN: Victoria knows what's in those documents, because she was in the room.
+122. DAN: Victoria knows what's in those documents. She was in the room.
     댄: 빅토리아는 그 문서에 뭐가 있는지 알아요. 그 방에 있었잖아요.
 
-123. HOWARD: Victoria will do what the firm asks her to do, because that's what partners do.
+123. HOWARD: Victoria will do what the firm asks her to do. That's what partners do.
     하워드: 빅토리아는 회사가 요청하는 걸 할 거야. 파트너는 그런 거야.
 
 124. DAN: And what would the firm ask her to do, Howard? Sign a certification saying the production is complete, when she sat at that table and saw the originals?
@@ -401,7 +401,7 @@
 129. HOWARD: You'd report your own firm to a federal judge, Daniel?
     하워드: 자기 회사를 연방 판사한테 신고하겠다는 거야, 대니얼?
 
-130. DAN: I'd correct a false statement to a court, because that's what the rule says, and I didn't write it.
+130. DAN: I'd correct a false statement to a court. That's what the rule says, and I didn't write it.
     댄: 법원에 한 거짓 진술을 바로잡는 거예요. 규칙이 그렇게 말하니까요. 제가 쓴 규칙도 아니고요.
 
 131. HOWARD: No, men like me wrote it, a long time ago, in rooms like this one. So I know what it says, Daniel.
@@ -410,7 +410,7 @@
 132. DAN: Then you know I'm not threatening you or the firm, Howard.
     댄: 그럼 제가 하워드나 회사를 협박하는 게 아니란 것도 아시겠네요.
 
-133. HOWARD: I know you're not, and that's what makes it worse, because a threat I could negotiate with.
+133. HOWARD: I know you're not, and that's what makes it worse. A threat I could negotiate with.
     하워드: 알아. 그래서 더 나쁜 거야. 협박이면 협상이라도 할 텐데.
 
 134. DAN: Can I ask you something? Why did you give me this case, and I mean the real reason?
@@ -431,7 +431,7 @@
 139. HOWARD: Because now I'm the managing partner of a firm with nine hundred lawyers. Sixty of them feed their families on Castellan. I have to think about them before I think about you, or about me.
     하워드: 지금 난 변호사 9백 명 회사의 대표 파트너야. 그중 60명이 Castellan으로 가족을 먹여 살려. 자네나 나보다 그 사람들을 먼저 생각해야 해.
 
-140. DAN: Everybody gets a lawyer, Howard, because that's the whole system.
+140. DAN: Everybody gets a lawyer, Howard. That's the whole system.
     댄: 누구에게나 변호사는 있다면서요, 하워드. 그게 제도 전부라고.
 
 141. HOWARD: Yes.
@@ -455,10 +455,10 @@
 147. HOWARD: I've never met her, but I've been arguing with her through you for fifteen years. Tell her the roof is on me if Grant ever mentions it again.
     하워드: 만나 본 적은 없지만 자네를 통해 15년을 그분이랑 싸워 왔지. 그랜트가 또 그 얘길 꺼내면 지붕은 내가 책임진다고 전해.
 
-148. DAN: She'd never take it, because she'd rather put a bucket under the leak for thirty years.
+148. DAN: She'd never take it. She'd rather put a bucket under the leak for thirty years.
     댄: 절대 안 받으실 거예요. 30년 동안 새는 데 양동이를 받쳐 두는 게 낫다고 하실 거예요.
 
-149. HOWARD: I know, and that's why I can offer. Go, Daniel, and next time, the good chair, if there is a next time.
+149. HOWARD: I know, and that's why I can offer. Go, Daniel. Next time, the good chair, if there is a next time.
     하워드: 알아. 그러니까 제안할 수 있는 거지. 가, 대니얼. 다음엔 좋은 의자야. 다음이 있다면.
 
 150. PEGGY: Before you go, Mr. Reardon, Ms. Bellamy asked me to tell you she's in the stairwell. She said you'd know which one.
