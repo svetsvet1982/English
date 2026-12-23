@@ -171,7 +171,7 @@
     아이샤: 늦어서 죄송해요. 신분증은 두 번, 커피는 한 번 검사하더라고요.
 
 053. WHITFIELD: Ms. Bellamy. Good morning, ma'am.
-    휘트필드: 벨라미 씨. 안녕하십니까.
+    휘트필드: 벨러미 씨. 안녕하십니까.
 
 054. AISHA: Just one "ma'am" this time? That's progress. On the phone it was four.
     아이샤: 이번엔 "부인"이 한 번뿐이네요? 발전했어요. 전화로는 네 번이었거든요.

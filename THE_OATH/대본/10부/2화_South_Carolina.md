@@ -75,7 +75,7 @@
     아이샤: 그해 선생님이 아파서 대신 맡으셨대요. 지금은 아흔둘이세요.
 
 021. GREER: Aisha Bellamy, Ida's granddaughter! Come here, baby, and let me look at you. You've got your grandmother's chin.
-    그레이어: 아이샤 벨라미, 아이다 손녀구나! 이리 와, 얘야. 좀 보자. 할머니 턱을 꼭 닮았네.
+    그레이어: 아이샤 벨러미, 아이다 손녀구나! 이리 와, 얘야. 좀 보자. 할머니 턱을 꼭 닮았네.
 
 022. AISHA: Yes, ma'am, Mother Greer. Grandma Ida talked about you every Sunday until she passed.
     아이샤: 네, 그레이어 어머니. 아이다 할머니가 돌아가실 때까지 일요일마다 어머니 얘기를 하셨어요.
