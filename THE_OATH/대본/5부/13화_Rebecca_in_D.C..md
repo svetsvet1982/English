@@ -23,10 +23,10 @@
 003. LORNA: The only thing I don't know is why everybody complains about my coffee. Is it two eggs over easy?
     로나: 모르는 건 하나뿐이에요. 왜 다들 내 커피를 불평하는지. 달걀 두 개 오버 이지?
 
-004. DAN: And rye toast, please. Thank you, Lorna, because you're a lifesaver.
+004. DAN: And rye toast, please. Thank you, Lorna. You're a lifesaver.
     댄: 호밀 토스트도요. 고마워요, 로나. 생명의 은인이에요.
 
-005. REBECCA: You look tired, Congressman, and basements will do that to you. Sit down, because I brought paper.
+005. REBECCA: You look tired, Congressman, and basements will do that to you. Sit down. I brought paper.
     레베카: 피곤해 보이네요, 의원님. 지하 집들 다니면 그렇죠. 앉으세요. 종이 가져왔어요.
 
 006. DAN: So, Rebecca. How is Washington treating you after the Bronx?
@@ -65,7 +65,7 @@
 017. REBECCA: So you know Ridgefield, then. I can see it on your face.
     레베카: 리지필드 아시는군요. 얼굴에 다 보여요.
 
-018. DAN: Everybody who's read a certain budget from 2014 knows Ridgefield, so go on.
+018. DAN: Everybody who's read a certain budget from 2014 knows Ridgefield. Go on.
     댄: 2014년 어떤 예산안을 읽어 본 사람은 다 리지필드를 알죠. 계속해요.
 
 019. REBECCA: Page two is Ridgefield's inspection reports, which I got through FOIA, the Freedom of Information Act. It took me nine months, but they're public now.
@@ -110,7 +110,7 @@
 032. DAN: And what's the other thing? You said on the phone there was another name.
     댄: 다른 건요? 전화로 다른 이름이 있다고 했잖아요.
 
-033. REBECCA: That's page three, which is not public. It's on background, so do you know what that means?
+033. REBECCA: That's page three, which is not public. It's on background. Do you know what that means?
     레베카: 3쪽이요. 이건 공개된 게 아니에요. 배경 정보예요. 무슨 뜻인지 아시죠?
 
 034. DAN: You can tell me, but I can't say you told me. And you won't print it yet.
@@ -131,8 +131,8 @@
 039. REBECCA: Callum Pryce's family office is on the fifty-first floor of that building, but so are four other companies, and the same floor is not the same person. I need a second source.
     레베카: 캘럼 프라이스의 패밀리 오피스가 그 건물 51층에 있어요. 그런데 다른 회사 네 곳도 같은 층이에요. 같은 층이 같은 사람은 아니죠. 두 번째 취재원이 필요해요.
 
-040. DAN: Pryce hates me because of Darnell, and because of the cameras.
-    댄: 프라이스는 날 싫어해요. 대넬 때문에. 카메라 때문에.
+040. DAN: Pryce hates me because of what happened with Darnell and the cameras.
+    댄: 프라이스는 날 싫어해요. 대넬 일이랑 카메라 건 때문에.
 
 041. REBECCA: Frank told me what Pryce said: "Billionaires don't hold grudges, they fund them." It's a good line, but it's not evidence.
     레베카: 프랭크가 프라이스가 한 말을 알려 줬어요. "억만장자는 원한을 품지 않는다. 원한에 돈을 댄다." 좋은 대사죠. 그래도 증거는 아니에요.
@@ -170,7 +170,7 @@
 052. BEN: Exactly, sir. And if you ever get a bigger role, like chairing something, that's a different question, and you'd want an opinion from the Ethics Committee first.
     벤: 바로 그겁니다, 의원님. 나중에 위원장 같은 더 큰 역할을 맡으시면 그건 다른 문제예요. 그땐 윤리위원회 의견을 먼저 받으셔야 해요.
 
-053. DAN: Let's worry about that when I'm chairing something, because today I'm number fourteen at the end of the table.
+053. DAN: Let's worry about that when I'm chairing something. Today I'm number fourteen at the end of the table.
     댄: 그건 내가 뭘 맡게 되면 걱정하죠. 오늘은 테이블 끝 14번이니까.
 
 054. JUNE: Okay, so here's the headline: Rebecca's story runs at six and the hearing is at ten, so by ten every reporter in that room has read it. You don't have to explain anything, you just have to ask.
@@ -179,7 +179,7 @@
 055. DAN: Did Rebecca give you the story early, June?
     댄: 준, 레베카가 기사를 미리 줬어?
 
-056. JUNE: No, she told me the time, six a.m., which is sort of an embargo, because she tells you when but not what. She's very ethical, and it's annoying.
+056. JUNE: No, she told me the time, six a.m. It's sort of an embargo: she tells you when, but not what. She's very ethical, and it's annoying.
     준: 아니요. 시간만 알려 줬어요. 오전 여섯 시. 일종의 보도 유예죠. 언제인지만 말하고 뭔지는 안 말해요. 아주 윤리적이에요. 짜증 나게.
 
 057. LEILA: Dan, this is the fight, isn't it? It's the one Dee told you about in January, the one that starts with a C.
@@ -188,7 +188,7 @@
 058. DAN: It started a long time before January, in 2026, actually.
     댄: 1월보다 훨씬 전에 시작됐어요. 사실 2026년에.
 
-059. LEILA: Then don't waste it. You'll have five minutes, so what's your first question?
+059. LEILA: Then don't waste it. You'll have five minutes. What's your first question?
     레일라: 그럼 낭비하지 마세요. 5분 있어요. 첫 질문이 뭐예요?
 
 060. DAN: I don't know yet, because that's how cross works: you write down what you need the witness to say, and then you listen.
@@ -203,7 +203,7 @@
 063. BEN: One, Ridgefield failed two inspections, and two, it got a new contract anyway. Three, somebody decided that, and four, he'll tell us who, in writing.
     벤: 하나, 리지필드는 점검에서 두 번 떨어졌다. 둘, 그런데도 새 계약을 받았다. 셋, 누군가 그걸 결정했다. 넷, 그게 누군지 서면으로 알려 주겠다.
 
-064. DAN: Ben, that's a perfect cross, so where did you learn that?
+064. DAN: Ben, that's a perfect cross. Where did you learn that?
     댄: 벤, 완벽한 반대신문이네요. 그거 어디서 배웠어요?
 
 065. BEN: I watched your Kowalski cross on the courthouse video eleven times before I applied for this job.
@@ -218,7 +218,7 @@
 068. BEN: That's Anita Rao, the subcommittee chair from our side. She's fair, and she gives everybody their full five minutes, even freshmen.
     벤: 저분이 아니타 라오, 우리 쪽 소위원장이에요. 공정한 분이에요. 초선한테도 5분을 꽉 채워 줘요.
 
-069. DAN: It's ten oh four, and I'm fourteenth, so when will I go?
+069. DAN: It's ten oh four, and I'm fourteenth. When do I go?
     댄: 열 시 사 분이고 난 열네 번째예요. 언제쯤 차례가 와요?
 
 070. BEN: If everybody uses five minutes, it'll be about twelve thirty, sir. The witness will be tired and the cameras will be gone, like I told you in January.
@@ -233,7 +233,7 @@
 073. TOLLIVER: The new capacity funded by Congress allows us to meet our mission safely and humanely, and every facility we use must meet our national detention standards.
     톨리버: 의회가 예산을 준 신규 수용 능력 덕분에 저희는 안전하고 인도적으로 임무를 수행할 수 있습니다. 저희가 쓰는 모든 시설은 국가 구금 기준을 충족해야 합니다.
 
-074. LEILA: He just said "every facility must meet our standards" in his opening statement, so Ben, write that down.
+074. LEILA: He just said "every facility must meet our standards" in his opening statement. Ben, write that down.
     레일라: 방금 "모든 시설은 기준을 충족해야 한다"고 했어요. 모두발언에서요. 벤, 적어 둬요.
 
 075. BEN: I already wrote it down, with the time, ten twenty-two.
@@ -245,13 +245,13 @@
 077. DAN: I wasn't going to thank you, I was going to ask how much is left.
     댄: 고마워할 생각 없었어요. 얼마나 남는지 물어보려던 거예요.
 
-078. HANK: It'll be thirty seconds, maybe forty, because I talk slow, which is a Montana thing.
+078. HANK: It'll be thirty seconds, maybe forty. I talk slow. It's a Montana thing.
     행크: 30초, 어쩌면 40초. 난 말이 느리거든. 몬태나 특성이야.
 
 079. RAO: The chair recognizes the gentleman from New York, Mr. Reardon, for five minutes. And thirty-eight seconds yielded by the gentleman from Montana.
     라오: 위원장은 뉴욕주의 레이든 위원께 5분, 그리고 몬태나주 위원이 양보한 38초를 드립니다.
 
-080. DAN: Thank you, Madam Chair. Mr. Tolliver, thank you for staying, because it's twelve forty and you've been answering questions for two and a half hours, so I'll be quick.
+080. DAN: Thank you, Madam Chair. Mr. Tolliver, thank you for staying. It's twelve forty, and you've been answering questions for two and a half hours, so I'll be quick.
     댄: 감사합니다, 위원장님. 톨리버 씨, 남아 주셔서 감사합니다. 열두 시 사십 분이고 두 시간 반째 답변하고 계시니 빨리 하겠습니다.
 
 081. TOLLIVER: I appreciate that, Congressman, very much.
@@ -287,7 +287,7 @@
 091. TOLLIVER: I'd have to look at the document first.
     톨리버: 문서를 먼저 봐야겠습니다.
 
-092. DAN: It's in front of you, on page one, in the box at the top, so take your time.
+092. DAN: It's in front of you, on page one, in the box at the top. Take your time.
     댄: 앞에 있습니다. 1쪽, 맨 위 칸이요. 천천히 보세요.
 
 093. TOLLIVER: Yes, it says "does not meet standards," for medical staffing.
@@ -371,8 +371,8 @@
 119. LEILA: He never said the name, not once. He never said "Castellan."
     레일라: 이름은 한 번도 안 말했어요. "Castellan"이라고 한 번도요.
 
-120. AISHA: He didn't have to, because Rebecca's headline says it and the contract website says it. He only used what's public.
-    아이샤: 그럴 필요가 없었어요. 레베카 헤드라인에 있고, 계약 사이트에 있으니까요. 공개된 것만 쓰셨어요.
+120. AISHA: He didn't have to. Rebecca's headline says it, and so does the contract website. He only used what's public.
+    아이샤: 그럴 필요가 없었어요. 레베카 헤드라인에 있고, 계약 사이트에도 있으니까요. 공개된 것만 쓰셨어요.
 
 121. BEN: That was four lines, sir, and he said all four, with the last one in writing within thirty days.
     벤: 네 줄이었어요, 의원님. 네 줄 다 말하게 했어요. 마지막 건 30일 안에 서면으로.
@@ -383,10 +383,10 @@
 123. BEN: You asked it, sir, and I just counted the lines.
     벤: 질문은 의원님이 하셨죠. 전 줄만 셌어요.
 
-124. HANK: That poor man had been in that chair since ten, and you waited till he was hungry. That's cattle math too, because you never sell a steer to a man who's just eaten.
+124. HANK: That poor man had been in that chair since ten, and you waited till he was hungry. That's cattle math too: you never sell a steer to a man who's just eaten.
     행크: 불쌍한 양반. 열 시부터 그 의자에 앉아 있었는데, 배고플 때까지 기다렸구먼. 그것도 소 셈법이야. 밥 먹은 사람한텐 소를 팔면 안 되거든.
 
-125. DAN: I didn't plan it that way, because I was fourteenth.
+125. DAN: I didn't plan it that way. I was fourteenth.
     댄: 그렇게 계획한 거 아니에요. 열네 번째였을 뿐이에요.
 
 126. VICTORIA: Congressman, may I have a moment?
@@ -401,13 +401,13 @@
 129. DAN: I didn't say your client's name, not once, Victoria.
     댄: 네 의뢰인 이름은 한 번도 안 말했어, 빅토리아.
 
-130. VICTORIA: No, you used FOIA documents and a contract website, and you never said anything you learned on the forty-seventh floor. It was very careful, so Howard would be proud, and I'm annoyed.
+130. VICTORIA: No, you used FOIA documents and a contract website, and you never said anything you learned on the forty-seventh floor. It was very careful. Howard would be proud, and I'm annoyed.
     빅토리아: 그래. 정보공개 문서랑 계약 사이트만 썼지. 47층에서 알게 된 건 하나도 안 말했고. 아주 신중했어. 하워드가 뿌듯해하겠다. 난 짜증 나고.
 
 131. DAN: Why would that annoy you, Victoria?
     댄: 그게 왜 짜증 나, 빅토리아?
 
-132. VICTORIA: Because now I can't say you used secrets, and my board will ask me why I can't say it. Careful, Dan, because my client has lawyers who aren't me.
+132. VICTORIA: Because now I can't say you used secrets, and my board will ask me why I can't say it. Careful, Dan. My client has lawyers who aren't me.
     빅토리아: 이제 네가 비밀을 썼다고 말할 수가 없잖아. 이사회는 왜 그 말을 못 하냐고 물을 거고. 조심해, 댄. 우리 의뢰인한텐 나 말고 다른 변호사들도 있어.
 
 133. DAN: What does that mean?
@@ -419,7 +419,7 @@
 135. DAN: You never actually say anything, Victoria, and you never have.
     댄: 넌 실제로는 아무 말도 안 하지, 빅토리아. 늘 그랬어.
 
-136. VICTORIA: I say exactly enough, because that's my job now. And Dan, when the answer to the contracting officer question comes in thirty days, I'd read it very carefully.
+136. VICTORIA: I say exactly enough. That's my job now. And Dan, when the answer to the contracting officer question comes in thirty days, I'd read it very carefully.
     빅토리아: 난 딱 필요한 만큼 말해. 그게 이제 내 일이야. 그리고 댄, 계약 담당관 질문에 대한 답이 30일 뒤에 오면 아주 꼼꼼히 읽어 봐.
 
 137. DAN: Why should I read it so carefully?
@@ -434,8 +434,8 @@
 140. DAN: She's been scaring me since 2017, and you get used to it.
     댄: 2017년부터 날 무섭게 했어요. 익숙해져요.
 
-141. HANK: Here, sit down, because it's a beach out here at fifty-two degrees. Rebecca's story has four hundred thousand readers, and your bill has three new cosponsors since lunch, because I checked.
-    행크: 여기 앉아. 밖이 해변이야. 영상 11도. 레베카 기사 독자가 40만이야. 그리고 점심 이후로 당신 법안에 공동발의자 셋이 새로 붙었어. 확인했지.
+141. HANK: Here, sit down. At fifty-two degrees, it's a beach out here. Rebecca's story has four hundred thousand readers, and your bill has three new cosponsors since lunch. I checked.
+    행크: 여기 앉아. 영상 11도면 해변이지. 레베카 기사 독자가 40만이야. 그리고 점심 이후로 당신 법안에 공동발의자 셋이 새로 붙었어. 확인했지.
 
 142. DAN: Three more makes five, which is more than double.
     댄: 셋이면 다섯이네요. 두 배가 넘었어요.
@@ -458,8 +458,8 @@
 148. DAN: You mean in Washington?
     댄: 워싱턴에서?
 
-149. ELENA: In Washington, ten minutes from your rowhouse, and they want an answer by Christmas. Come home Friday, and we'll talk Saturday, because Sunday is still ours.
-    엘레나: 워싱턴에서. 당신 로우하우스에서 10분 거리야. 크리스마스까지 답을 달래. 금요일에 집에 와. 토요일에 얘기하자. 일요일은 여전히 우리 거니까.
+149. ELENA: In Washington, ten minutes from your rowhouse, and they want an answer by Christmas. Come home Friday, and we'll talk Saturday. Sunday is still ours.
+    엘레나: 워싱턴에서. 당신 로우하우스에서 10분 거리야. 크리스마스까지 답을 달래. 금요일에 집에 와. 토요일에 얘기하자. 일요일은 여전히 우리 거야.
 
 150. DAN: Saturday it is. And Elena, whatever you decide, I want you to decide it for you, not for me. Let me say it plain: you're the one who taught me that.
     댄: 토요일에 얘기하자. 그리고 엘레나, 뭘 정하든 날 위해서가 아니라 당신을 위해서 정해. 쉽게 말할게. 그걸 나한테 가르쳐 준 게 당신이야.
