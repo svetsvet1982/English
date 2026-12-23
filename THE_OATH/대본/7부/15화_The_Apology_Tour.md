@@ -7,17 +7,17 @@
 > - 배경: 캔턴 듀켓 농장 헛간(2032년 10월 14일 목 새벽 6시) → 빙엄턴 코니네 카운터(10월 16일 토 새벽 5시) → 래커워너 철강 노조 회관(10월 20일 수 저녁) → 선거 버스 안(10월 24일 일 밤). 10월 하순.
 > - 등장인물: Dan, Walt Duquette, Marie Duquette, Tomás, Ana, Gil, Connie Ferrante, Trucker(트럭 기사, 새 단역), Aisha, June, Marty, Stan Wojcik, Bobby Kaminski, Kyle Ziolkowski, Douglas Hartley(전화), Elena(전화), Audience
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "apology tour", "own it", "take it", "no excuses", "make amends", "bounce back", "the polls are moving", "momentum", "earn it back", "You came back."
+> - 이번 화의 핵심 표현: "I'm sorry. I'm here.", "cow math", "Apologies aren't ads.", "Apologize with your hands.", "no excuses", "Is that giving up?", "talk back", "stubborn", "That's not math I understand.", "This time it counts."
 > - 복선/연결: 14화 실언·샘과 엘레나의 조언 · 1화 월트 아버지의 1983년 · 3화 코니네 클립 · 5화 "석 달마다" 약속·카일의 고민 · 16화 로체스터 마지막 주말
 
 ---
 
 ## 대본
 
-001. GIL: We're in Canton, and it's five fifty-eight. You didn't snore, so that means you didn't sleep.
+001. GIL: We're in Canton, and it's five fifty-eight. You didn't snore, which means you didn't sleep.
     길: 캔턴이야. 5시 58분. 코를 안 골았으니 안 잤다는 거지.
 
-002. DAN: I didn't sleep, because I wrote on the pad all night, and then I crossed it all out.
+002. DAN: I didn't sleep. I wrote on the pad all night, and then I crossed it all out.
     댄: 못 잤어요. 밤새 패드에 썼다가 다 지웠어요.
 
 003. AISHA: What did you write all night, and is there anything we can use?
@@ -32,14 +32,14 @@
 006. DAN: Four words are left: "I'm sorry. I'm here."
     댄: 네 단어요. "미안합니다. 왔습니다."
 
-007. JUNE: There are no cameras, I promise, because I left mine on the bus, and Gil's watching it.
+007. JUNE: There are no cameras, I promise. I left mine on the bus, and Gil's watching it.
     준: 카메라 없어요. 약속해요. 제 건 버스에 두고 왔어요. 길이 지키고 있어요.
 
-008. GIL: I'm watching it, and I'm also eating a muffin, so I'm doing both.
-    길: 지키고 있어. 머핀도 먹는 중이고. 둘 다 하는 거야.
+008. GIL: I'm watching it, and I'm also eating a muffin. I can do both.
+    길: 지키고 있어. 머핀도 먹는 중이고. 둘 다 할 수 있어.
 
-009. WALT: You're here on a Thursday at six a.m., and you're on time, so that's good.
-    월트: 왔군. 목요일 새벽 여섯 시. 제시간에. 좋소.
+009. WALT: You're here on a Thursday at six a.m., and you're on time. That's a good start.
+    월트: 왔군. 목요일 새벽 여섯 시. 제시간에. 좋은 시작이오.
 
 010. DAN: I'm here. Mr. Duquette, I said your town gave up, on TV, in front of two million people. That was wrong, and I'm sorry.
     댄: 왔습니다. 듀켓 씨, 제가 TV에서 2백만 명 앞에서 이 마을이 포기했다고 했습니다. 잘못된 말이었습니다. 죄송합니다.
@@ -47,14 +47,14 @@
 011. WALT: Huh.
     월트: 흠.
 
-012. MARIE: That's the first "huh" since Wednesday, because he didn't say anything on Wednesday or Thursday, until now.
-    마리: 수요일 이후 첫 "흠"이에요. 수요일에도 목요일에도 아무 말 안 했거든요. 지금까지요.
+012. MARIE: That's his first "huh" since the debate. He hasn't said a word about it since Wednesday night.
+    마리: 토론 이후 첫 "흠"이에요. 수요일 밤부터 그 얘긴 한마디도 안 했거든요.
 
-013. WALT: Marie, let me talk, because it's my barn and it's my turn.
+013. WALT: Marie, let me talk. It's my barn, and it's my turn.
     월트: 마리, 내가 말하게 해 줘라. 내 헛간이고 내 차례다.
 
-014. MARIE: Sorry, Dad, I'll be quiet, because I'm just counting.
-    마리: 죄송해요, 아빠. 조용히 할게요. 그냥 세는 중이에요.
+014. MARIE: Sorry, Dad, I'll be quiet. I'm only counting the huhs.
+    마리: 죄송해요, 아빠. 조용히 할게요. 그냥 "흠" 세는 중이에요.
 
 015. WALT: You didn't say "what I meant," and every man on TV does.
     월트: "제 뜻은"이라고 안 하는군. TV에 나오는 놈들은 다 하던데.
@@ -62,7 +62,7 @@
 016. DAN: My wife says nobody cares what I meant, only what I said.
     댄: 아내가 그러는데 아무도 제 뜻엔 관심 없대요. 제가 한 말에만 관심 있지.
 
-017. WALT: She's a smart woman, so sit down, but not on the bucket, because that's for the calves. Sit on the bale.
+017. WALT: She's a smart woman. Sit down, but not on the bucket, since that's for the calves. Sit on the bale.
     월트: 똑똑한 여자군. 앉아요. 양동이 말고. 그건 송아지용이오. 건초 더미에 앉아요.
 
 018. WALT: In 1983, when my father dumped his milk on Route 11, a big shot from the city went on TV and said dairy farmers were "whining." That was the word, "whining."
@@ -74,7 +74,7 @@
 020. WALT: Nothing happened, and that's the point. He never said sorry, and he never came. My father never forgave him, and he said that word at the dinner table until he died in 1999.
     월트: 아무 일도 없었소. 그게 문제지. 사과도 안 했고 오지도 않았소. 아버지는 끝내 용서 안 했지. 1999년에 돌아가실 때까지 저녁 식탁에서 그 단어를 입에 올렸소.
 
-021. DAN: I'm sorry, because that's a terrible thing to carry for sixteen years.
+021. DAN: I'm sorry to hear it. That's a terrible thing to carry for sixteen years.
     댄: 안타깝네요. 16년 동안 짊어지기엔 끔찍한 거예요.
 
 022. WALT: Don't be sorry for that, be sorry for yours, and you did. And you came, on a Thursday at six, which that man never did, and that's the difference.
@@ -83,7 +83,7 @@
 023. DAN: But does coming here actually make up for it?
     댄: 그래도 여기 온 걸로 정말 만회가 될까요?
 
-024. WALT: No, because nothing makes up for it, and that's not how it works. But it's a start, and now you have to do it about two hundred more times, in two hundred more towns.
+024. WALT: No. Nothing makes up for it, and that's not how it works. But it's a start, and now you have to do it about two hundred more times, in two hundred more towns.
     월트: 아니. 아무것도 만회 못 하오. 그런 식으론 안 되지. 그래도 시작은 되오. 이제 2백 번쯤 더 해야 하오. 마을 2백 곳에서.
 
 025. DAN: Two hundred towns in nineteen days is a lot.
@@ -92,22 +92,22 @@
 026. WALT: Hartley plowed two hundred, as you heard him say, so now you go say sorry to two hundred. That's fair, and that's cow math.
     월트: 하틀리가 2백 곳을 치웠다잖소. 들었지. 그러니 당신은 2백 곳에 사과하러 가요. 그게 공평하오. 소 셈법이지.
 
-027. TOMAS: Sir, Ana is here, because she came before school. She wants to talk to you, and she's in the calf pen with Pickle.
+027. TOMAS: Sir, Ana is here. She came before school, and she wants to talk to you. She's in the calf pen with Pickle.
     토마스: 선생님, 아나가 왔어요. 학교 가기 전에요. 선생님이랑 얘기하고 싶대요. 송아지 우리에 피클이랑 있어요.
 
 028. ANA: You said we gave up.
     아나: 아저씨가 우리가 포기했다고 했어요.
 
-029. DAN: I did, and I'm sorry, Ana, because it was wrong, very wrong.
+029. DAN: I did, and I'm sorry, Ana. It was wrong, very wrong.
     댄: 그랬지. 미안해, 아나. 틀린 말이었어. 아주 많이.
 
 030. ANA: Pickle didn't give up. She was sick in September with her stomach, and the vet was seventy miles away, so I stayed up with her two nights. She didn't give up, and I didn't give up.
     아나: 피클은 포기 안 했어요. 9월에 배가 아팠어요. 수의사는 70마일 떨어져 있었고요. 제가 이틀 밤을 같이 새웠어요. 피클도 포기 안 했고 저도 포기 안 했어요.
 
-031. DAN: I know, and I can see it, because she's twelve pounds heavier. Sam told me.
-    댄: 알아. 보여. 12파운드나 쪘잖아. 샘이 말해 줬어.
+031. DAN: I know, and I can see it. She's twelve pounds heavier, Sam told me.
+    댄: 알아. 보여. 12파운드나 쪘다고 샘이 말해 줬어.
 
-032. ANA: It's eleven, because Sam always rounds up. He says it's a baseball thing.
+032. ANA: It's eleven. Sam always rounds up, and he says it's a baseball thing.
     아나: 11이에요. 샘은 맨날 반올림해요. 야구 버릇이래요.
 
 033. DAN: Ana, I was wrong, and I'm not going to explain it, I'm just going to say it. Your town didn't give up, you didn't, and Pickle didn't.
@@ -119,41 +119,41 @@
 035. DAN: You never needed my permission for that, Ana.
     댄: 그건 내 허락 필요 없었어, 아나.
 
-036. ANA: I know, but I stopped because of you, so I'm starting because of you.
+036. ANA: I know, but you're the reason I stopped, so you're the reason I'm starting again.
     아나: 알아요. 그래도 아저씨 때문에 끊었으니까 아저씨 때문에 다시 하는 거예요.
 
-037. WALT: She's been reading the sections like me, so she'll be trouble.
+037. WALT: She's been reading the sections like me. She'll be trouble.
     월트: 쟤도 나처럼 조항을 읽소. 골칫거리가 될 거요.
 
-038. MARIE: She already is, because she explained "portability" to her whole class.
+038. MARIE: She already is. She explained "portability" to her whole class.
     마리: 벌써 골칫거리예요. 반 애들 전체한테 "이동성"을 설명했어요.
 
-039. WALT: One more thing: I'm still not telling you my vote, because the booth is the booth.
+039. WALT: One more thing: I'm still not telling you my vote. The booth is the booth.
     월트: 하나 더. 내 표는 여전히 말 안 하오. 기표소는 기표소요.
 
-040. DAN: I know, and I'm not asking, because I'd never ask you that.
+040. DAN: I know, and I'm not asking. I'd never ask you that.
     댄: 알아요. 안 물어요. 그런 건 절대 안 물어요.
 
 041. WALT: But I'll tell you this: on Wednesday I turned off the TV, and today I'm turning it back on. That's all I'm saying.
     월트: 그래도 이건 말하지. 수요일에 TV를 껐소. 오늘 다시 켤 거요. 내가 할 말은 그게 다요.
 
-042. MARIE: That's a lot for him, so write that down.
+042. MARIE: That's a lot for him. You should write that down.
     마리: 아빠치고는 엄청 많이 한 거예요. 적어 두세요.
 
 043. DAN: I won't write it down, I'll remember it, because a friend told me writing is for things you're going to forget.
     댄: 안 적을게요. 기억할게요. 친구가 적는 건 잊어버릴 것들을 위한 거라고 했거든요.
 
-044. WALT: That's a good friend. Now go, because it's two hundred towns, and you've done one, so it's one hundred ninety-nine.
+044. WALT: That's a good friend. Now go. It's two hundred towns, and you've done one, so it's one hundred ninety-nine.
     월트: 좋은 친구군. 이제 가요. 2백 곳이오. 한 곳 했으니 199곳 남았소.
 
-045. GIL: One hundred ninety-nine, because I counted the towns on the map. Some of them only have a gas station, so does a gas station count as a town?
+045. GIL: One hundred ninety-nine. I counted the towns on the map, and some of them only have a gas station. Does a gas station count as a town?
     길: 199곳. 지도에서 마을을 세어 봤어. 어떤 데는 주유소 하나뿐이던데. 주유소도 마을로 쳐?
 
-046. WALT: Up here, a gas station with a bait shop is a town, so ask anybody.
+046. WALT: Up here, a gas station with a bait shop is a town. Go ahead and ask anybody.
     월트: 여기선 미끼 가게 딸린 주유소면 마을이오. 아무한테나 물어봐요.
 
-047. AISHA: Okay, facts first: today it's Gouverneur, Potsdam, Massena, and Ogdensburg, so four towns, four diners, and four "I'm sorry"s.
-    아이샤: 자, 사실 먼저. 오늘은 거버너, 포츠댐, 매세나, 오그던스버그예요. 마을 네 곳, 다이너 네 곳, "죄송합니다" 네 번.
+047. AISHA: Okay, facts first: today it's Gouverneur, Potsdam, Massena, and Ogdensburg. That's four towns, four diners, and four "I'm sorry"s.
+    아이샤: 자, 사실 먼저. 오늘은 고버너, 포츠댐, 매세나, 오그던스버그예요. 마을 네 곳, 다이너 네 곳, "죄송합니다" 네 번.
 
 048. DAN: And the cameras? Are we bringing a crew today?
     댄: 카메라는요? 오늘 촬영팀 데려가요?
@@ -164,13 +164,13 @@
 050. DAN: That's my rule, because apologies aren't ads.
     댄: 그게 내 규칙이에요. 사과는 광고가 아니니까.
 
-051. CONNIE: You're late, because it's five-oh-two, and I open at five.
+051. CONNIE: You're late. It's five-oh-two, and I open at five.
     코니: 늦었어요. 5시 2분이에요. 난 다섯 시에 열어요.
 
 052. DAN: Connie, I'm sorry, not for being late, but for the other thing.
     댄: 코니, 미안해요. 늦은 거 말고 다른 일로요.
 
-053. CONNIE: Don't apologize at my counter, because people are eating. Apologize with your hands, so grab the pot and pour coffee, because the truckers are waiting.
+053. CONNIE: Don't apologize at my counter. People are eating. Apologize with your hands: grab the pot and pour coffee, since the truckers are waiting.
     코니: 내 카운터에서 사과하지 마요. 사람들 밥 먹잖아요. 손으로 사과해요. 주전자 잡고 커피 따라요. 트럭 기사들 기다려요.
 
 054. DAN: You want me to pour coffee, really, behind your counter?
@@ -182,8 +182,8 @@
 056. AISHA: Dan, we have Elmira at eight, and it's an hour away.
     아이샤: 댄, 여덟 시에 엘마이라예요. 한 시간 거리고요.
 
-057. DAN: Move Elmira, because I'm pouring coffee.
-    댄: 엘마이라 옮겨요. 나 커피 따르는 중이에요.
+057. DAN: Move Elmira to later. I'm pouring coffee.
+    댄: 엘마이라 미뤄요. 나 커피 따르는 중이에요.
 
 058. TRUCKER: Hey, you're the guy, the "given up" guy from TV.
     트럭 기사: 어이, 당신 그 사람이네. TV에 나온 "포기" 그 사람.
@@ -191,7 +191,7 @@
 059. DAN: I'm the guy, that's me. Coffee? Black or with milk?
     댄: 그 사람 맞아요. 저예요. 커피요? 블랙, 아니면 우유 넣어요?
 
-060. TRUCKER: Black, and don't spill it, because you look like you've never poured coffee in your life.
+060. TRUCKER: Black, and don't spill it. You look like you've never poured coffee in your life.
     트럭 기사: 블랙. 쏟지 마. 평생 커피 한 번 안 따라 본 사람 같은데.
 
 061. DAN: I've complained about coffee for forty years, but I've never poured it, so you're right.
@@ -200,10 +200,10 @@
 062. TRUCKER: Huh, so you're not going to give me a speech?
     트럭 기사: 흠. 연설 안 해?
 
-063. DAN: No. I said something wrong on TV, and I'm sorry, and that's all. And here's your coffee, half a cup, because I'm learning.
+063. DAN: No. I said something wrong on TV, and I'm sorry, and that's all. And here's your coffee, half a cup, since I'm learning.
     댄: 안 해요. TV에서 잘못 말했고, 죄송해요. 그게 다예요. 여기 커피요. 반 잔이요. 배우는 중이라서요.
 
-064. TRUCKER: Half a cup is honest. I drive Route 17 from Binghamton to the city every day, so do you know how many towns I go through?
+064. TRUCKER: Half a cup is honest. I drive Route 17 from Binghamton to the city every day. Do you know how many towns I go through?
     트럭 기사: 반 잔이라. 솔직하네. 난 매일 17번 도로로 빙엄턴에서 도시까지 다녀. 마을을 몇 개 지나는지 알아?
 
 065. DAN: How many? I've only ever seen the highway signs.
@@ -212,13 +212,13 @@
 066. TRUCKER: Forty-one, and some of them look like they've given up, I'll be honest, with empty stores and closed mills. You weren't totally wrong.
     트럭 기사: 마흔하나. 솔직히 어떤 데는 포기한 것 같아. 빈 가게, 문 닫은 공장. 당신이 완전히 틀린 건 아니야.
 
-067. DAN: But? Go ahead, because there's always a "but" up here.
+067. DAN: But what? Go ahead, there's always a "but" up here.
     댄: 그런데요? 말씀하세요. 여기선 늘 "그런데"가 있으니까요.
 
 068. TRUCKER: But you don't say it. You can think it, but you don't say it on TV, because the people inside those empty stores didn't give up. They're still open, like Connie.
     트럭 기사: 그런데 그걸 말하면 안 돼. 생각은 해도 TV에서 말하면 안 돼. 그 빈 가게 안에 있는 사람들은 포기 안 했거든. 아직 열고 있어. 코니처럼.
 
-069. CONNIE: I'm always open at five a.m., since 1994. Pour, Congressman, because table six needs a refill.
+069. CONNIE: I'm always open at five a.m., since 1994. Pour, Congressman. Table six needs a refill.
     코니: 난 늘 열어요. 새벽 다섯 시, 1994년부터. 따라요, 의원님. 6번 테이블 리필이요.
 
 070. DAN: Table six, yes, ma'am, right away.
@@ -227,16 +227,16 @@
 071. JUNE: Dan, table six is filming you, and they didn't ask.
     준: 댄, 6번 테이블이 당신 찍고 있어요. 허락도 안 받고요.
 
-072. DAN: Let them, because I'm pouring coffee, and it's not a secret.
+072. DAN: Let them film it. I'm pouring coffee, and it's not a secret.
     댄: 찍게 둬요. 커피 따르는 중이에요. 비밀도 아니고.
 
-073. CONNIE: It's seven o'clock, so you can stop. You spilled four times, and Dorothy spills zero, and you owe me for one mug, because you broke it.
-    코니: 일곱 시예요. 그만해도 돼요. 네 번 쏟았어요. 도로시는 한 번도 안 쏟아요. 머그잔 하나 물어내요. 깨뜨렸잖아요.
+073. CONNIE: It's seven o'clock, so you can stop. You spilled four times, and Dorothy spills zero, and you owe me for the mug you broke.
+    코니: 일곱 시예요. 그만해도 돼요. 네 번 쏟았어요. 도로시는 한 번도 안 쏟아요. 깨뜨린 머그잔 물어내요.
 
 074. DAN: How much do I owe you for the mug, four dollars like the pie?
     댄: 머그잔 값은 얼마예요? 파이처럼 4달러요?
 
-075. CONNIE: Six, because it was a good mug. Now say sorry to the counter, out loud.
+075. CONNIE: Six dollars for that one. It was a good mug. Now say sorry to the counter, out loud.
     코니: 6달러. 좋은 머그잔이었어요. 이제 사과해요. 카운터 보고, 소리 내서.
 
 076. DAN: I said some towns gave up, and I was wrong. Connie opens at five every day, and she has since 1994. That's not giving up, it's the opposite, and I'm sorry.
@@ -245,16 +245,16 @@
 077. AUDIENCE: Huh, well, I'll give him credit, that was a real apology.
     청중: 흠, 인정할 건 해야지. 저건 진짜 사과였네.
 
-078. CONNIE: Okay, here's pie, strawberry, four dollars, plus six for the mug, so ten dollars. And you still owe me a flood visit.
+078. CONNIE: Okay, here's pie, strawberry, four dollars, plus six for the mug, which makes ten. And you still owe me a flood visit.
     코니: 좋아요, 파이. 딸기. 4달러에 머그잔 6달러 해서 10달러. 그리고 홍수 때 오기로 한 거 아직 남았어요.
 
-079. DAN: I haven't forgotten, so I'll come when the river rises.
+079. DAN: I haven't forgotten. I'll come when the river rises.
     댄: 안 잊었어요. 강물 불어나면 올게요.
 
-080. CONNIE: Good, because the river doesn't forget either, Congressman.
+080. CONNIE: I'm glad, since the river doesn't forget either, Congressman.
     코니: 좋아요. 강도 안 잊거든요, 의원님.
 
-081. JUNE: Dan, the video from table six is up, because somebody posted it: "Senate candidate pours coffee badly in Binghamton for two hours, says sorry." It has four hundred thousand views.
+081. JUNE: Dan, the video from table six is up. Somebody posted it: "Senate candidate pours coffee badly in Binghamton for two hours, says sorry." It has four hundred thousand views.
     준: 댄, 6번 테이블 영상 올라왔어요. 누가 올렸어요. "상원 후보, 빙엄턴에서 두 시간 동안 커피를 서툴게 따르고 사과하다." 조회수 40만이에요.
 
 082. MARTY: Boychik, we didn't make it, somebody else made it, and that's the only kind that works, like "We did" in May.
@@ -269,13 +269,13 @@
 085. GIL: My muffins don't smell.
     길: 내 머핀은 냄새 안 나.
 
-086. STAN: Congressman, you're early, because it's been five months, not three. You said every three months if you won, but you haven't won.
-    스탠: 의원 양반, 일찍 왔군. 석 달이 아니라 다섯 달 됐소. 이기면 석 달마다 온다고 했는데 아직 안 이겼잖소.
+086. STAN: Congressman, you're early. You said every three months if you won, but you haven't won yet.
+    스탠: 의원 양반, 일찍 왔군. 이기면 석 달마다 온다고 했는데 아직 안 이겼잖소.
 
 087. DAN: I'm not here for the three months, I'm here for what I said on TV. Can I stand up there? There'll be no speech, I'll just stand.
     댄: 석 달 때문에 온 게 아니라 TV에서 한 말 때문에 왔어요. 저기 서 있어도 될까요? 연설은 안 하고 그냥 서 있을게요.
 
-088. STAN: Bobby wants to talk first, because he's been waiting a week. He wrote it down on a napkin from the wing place.
+088. STAN: Bobby wants to talk first. He's been waiting a week, and he wrote it down on a napkin from the wing place.
     스탠: 바비가 먼저 말하고 싶대. 일주일을 기다렸어. 윙 가게 냅킨에 적어 왔지.
 
 089. BOBBY: Reardon, you stood here in May and said, "Buffalo never left." I told my wife, and she cried and said, "Finally somebody said it right."
@@ -287,7 +287,7 @@
 091. DAN: I'm sorry, Mr. Kaminski, truly, with no excuses.
     댄: 죄송합니다, 카민스키 씨. 진심으로요. 변명 없이요.
 
-092. BOBBY: I'm not done, because I have a whole napkin, both sides, and you're going to stand there.
+092. BOBBY: I'm not done yet. I have a whole napkin, both sides, and you're going to stand there.
     바비: 아직 안 끝났소. 냅킨 한 장이 꽉 찼어. 양면이오. 당신은 거기 서 있어야 하오.
 
 093. DAN: I'll stand here, Mr. Kaminski, for as long as it takes.
@@ -296,7 +296,7 @@
 094. BOBBY: You said we gave up. My wife bagged groceries at Wegmans for eleven years, starting at sixty-two, with bad knees, because of what they did to the pension. Is that giving up?
     바비: 우리가 포기했다고? 마누라는 무릎도 안 좋은데 예순둘부터 11년 동안 웨그먼스에서 장바구니를 담았소. 연금을 그렇게 해 놨으니까. 그게 포기요?
 
-095. BOBBY: Stan has kept this local alive for thirty-four years with forty percent of the members, so is that giving up? Kyle's still here at twenty-six, so is that giving up?
+095. BOBBY: Stan has kept this local alive for thirty-four years with forty percent of the members. Is that giving up? Kyle's still here at twenty-six. Is that giving up?
     바비: 스탠은 조합원 40%로 34년 동안 이 지부를 지켰소. 그게 포기요? 카일은 스물여섯인데 아직 여기 있소. 그게 포기요?
 
 096. AUDIENCE: No!
@@ -308,7 +308,7 @@
 098. AUDIENCE: No!
     청중: 아니야!
 
-099. BOBBY: That's my napkin, both sides, so now you can talk.
+099. BOBBY: That's my napkin, both sides. Now you can talk.
     바비: 그게 내 냅킨이오. 양면. 이제 말해도 되오.
 
 100. DAN: You're right about all of it, every line on the napkin. I'm not going to say what I meant, because you heard what I said. I was wrong, and I'm sorry.
@@ -323,14 +323,14 @@
 103. BOBBY: Huh.
     바비: 흠.
 
-104. STAN: You stood there for nineteen minutes and didn't say anything. In thirty-four years I've never seen a politician do that, because they always interrupt.
+104. STAN: You stood there for nineteen minutes and didn't say anything. In thirty-four years I've never seen a politician do that. They always interrupt you.
     스탠: 19분 동안 서서 아무 말도 안 했어. 34년 동안 정치인이 그러는 건 처음 봤소. 다들 끼어들거든.
 
 105. DAN: A friend from Montana says listening is the job, listening first.
     댄: 몬태나 친구가 그러는데 듣는 게 일이래요. 듣는 게 먼저.
 
 106. KYLE: Congressman, can I tell you something? I took your advice in May and talked to her, not about the mill.
-    카일: 의원님, 하나 말씀드려도 돼요? 5월에 조언하신 대로 여자친구랑 얘기했어요. 공장 얘기 말고요.
+    카일: 의원님, 하나 말씀드려도 돼요? 5월에 조언하신 대로 여자 친구랑 얘기했어요. 공장 얘기 말고요.
 
 107. DAN: And? What happened after you finally talked to her?
     댄: 그래서요? 드디어 얘기하고 나서 어떻게 됐어요?
@@ -344,7 +344,7 @@
 110. KYLE: We decided because we knew what we wanted, not because we were scared, like you said. So when you said "given up," I thought, no, I decided, and that's not giving up.
     카일: 원하는 걸 알아서 결정했어요. 무서워서가 아니라요. 의원님 말씀대로요. 그래서 "포기했다"고 하셨을 때 생각했죠. 아니야, 난 결정한 거야. 그건 포기가 아니야.
 
-111. DAN: You're right, because you decided, and that's the opposite of giving up.
+111. DAN: You're right about that. You decided, and that's the opposite of giving up.
     댄: 맞아요. 결정한 거죠. 그건 포기의 반대예요.
 
 112. KYLE: I know. You can come to the wedding if you win, and if you lose you can still come. But you have to eat the wings, with blue cheese.
@@ -386,7 +386,7 @@
 124. JUNE: And here's the crazy part: in the poll they asked, "Which candidate is more honest?" and it's Reardon fifty-one, Hartley forty-six, after the gaffe, because of the gaffe.
     준: 그리고 놀라운 부분이요. "어느 후보가 더 정직한가"라는 질문에 레이든 51, 하틀리 46이에요. 말실수 이후에요. 말실수 때문에요.
 
-125. MARTY: In fifty years, I've never seen a candidate get more honest-looking by making a mistake. Usually it's the opposite, because usually a mistake is a mistake.
+125. MARTY: In fifty years, I've never seen a candidate get more honest-looking by making a mistake. Usually it's the opposite, since a mistake is usually just a mistake.
     마티: 50년 동안 실수해서 더 정직해 보이는 후보는 처음 봐. 보통은 반대야. 보통 실수는 실수지.
 
 126. AISHA: It's not the mistake, it's what he did after: twenty-three towns in ten days, with no "what I meant." It was coffee, napkins, and a calf.
@@ -398,10 +398,10 @@
 128. AISHA: I know, and that's what makes it the only thing that worked. Facts first, feelings after, so here's the feeling: I'm proud of you, but don't tell anyone.
     아이샤: 알아요. 그래서 유일하게 먹힌 거예요. 사실 먼저, 감정은 나중에. 이제 감정이요. 당신이 자랑스러워요. 아무한테도 말하지 마요.
 
-129. JUNE: Your phone says Hartley, again, because he calls more than your mother.
+129. JUNE: Your phone says Hartley, again. He calls more than your mother does.
     준: 전화요. 하틀리예요. 또. 어머님보다 전화 많이 하네요.
 
-130. HARTLEY: Congressman, I watched the Lackawanna video, all nineteen minutes, because my wife made me. She said, "Watch the man stand there."
+130. HARTLEY: Congressman, I watched the Lackawanna video, all nineteen minutes. My wife made me. She said, "Watch the man stand there."
     하틀리: 의원님, 래커워너 영상 봤어요. 19분 전부. 아내가 보라고 해서요. "저 사람 서 있는 거 봐" 하더군요.
 
 131. DAN: Governor.
@@ -419,7 +419,7 @@
 135. DAN: A farmer told me it's cow math: you say sorry to as many towns as the other guy plowed.
     댄: 어떤 농부가 그건 소 셈법이래요. 상대가 눈 치운 마을 수만큼 사과하는 거요.
 
-136. HARTLEY: That's Walt Duquette, because it has to be Walt. Walt invented cow math in 2027, about my plow, when he said I only did Route 11.
+136. HARTLEY: That's Walt Duquette. It has to be Walt. Walt invented cow math in 2027, about my plow, when he said I only did Route 11.
     하틀리: 월트 듀켓이군. 월트일 수밖에 없지. 월트가 2027년에 소 셈법을 만들었어요. 내 제설차 얘기로요. 11번 국도만 치웠다고.
 
 137. DAN: He's still saying it, every chance he gets.
@@ -440,14 +440,14 @@
 142. HARTLEY: Good night, Congressman, and bring an umbrella. I should have shared mine in Kingston.
     하틀리: 안녕히 주무세요, 의원님. 우산 챙겨요. 킹스턴에서 내 걸 나눠 썼어야 했는데.
 
-143. ELENA: Danny, I'm on speaker, and Sam's here. And Zoe called, because she's coming from Michigan for the last weekend, to Rochester.
-    엘레나: 대니, 스피커야. 샘도 여기 있어. 그리고 조이가 전화했어. 미시간에서 온대. 마지막 주말에, 로체스터로.
+143. ELENA: Danny, I'm on speaker, and Sam's here. And Zoe called to say she's coming from Michigan for the last weekend, to Rochester.
+    엘레나: 대니, 스피커야. 샘도 여기 있어. 그리고 조이가 전화했어. 마지막 주말에 미시간에서 로체스터로 온대.
 
 144. DAN: Zoe's coming? But she has midterms this week in Ann Arbor.
     댄: 조이가 온다고? 이번 주에 앤아버에서 중간고사 있잖아.
 
-145. ELENA: She says, "Michigan doesn't vote in New York, but Rochester does. I'll knock anyway, and this time it counts."
-    엘레나: "미시간은 뉴욕에서 투표 안 하지만 로체스터는 하잖아. 어쨌든 문 두드릴 거야. 이번엔 쳐 주는 거야."
+145. ELENA: She says, "Rochester does vote. I'll knock anyway, and this time it counts."
+    엘레나: "로체스터는 투표하잖아. 어쨌든 문 두드릴 거야. 이번엔 쳐 주는 거야."
 
 146. SAM: And Ana texted me that Walt turned the TV back on. She says he watched the Binghamton video, the coffee one, and he said "huh" twice.
     샘: 그리고 아나가 문자 했어. 월트 아저씨가 TV 다시 켰대. 빙엄턴 영상, 그 커피 영상 보고 "흠"을 두 번 했대.
@@ -458,7 +458,7 @@
 148. SAM: Twice is good, right? Ana says twice is good.
     샘: 두 번이면 좋은 거지? 아나가 두 번이면 좋은 거래.
 
-149. ELENA: Come home Sunday, after Rochester, for one Sunday, because it's on the refrigerator.
+149. ELENA: Come home Sunday, after Rochester, for one Sunday, since it's on the refrigerator.
     엘레나: 일요일엔 집에 와. 로체스터 끝나고. 일요일 하루만. 냉장고에 적혀 있어.
 
 150. DAN: Let me say it plain: twenty-three towns, one broken mug, nineteen minutes of napkin, and three points. On Saturday it's rain in Rochester, so I'm bringing an umbrella.
@@ -478,7 +478,7 @@
 - **I'll stand here.** — 여기 서 있겠다(듣겠다) / (093)
 - **Doesn't talk back** — 말대꾸하지 않다 / (115)
 - **Stubborn. Like a Buffalo winter.** — 버펄로 겨울처럼 고집스러운 / (119)
-- **the polls are moving** — 여론조사가 움직인다 / (121~124)
+- **Which candidate is more honest?** — 어느 후보가 더 정직한가(여론조사 질문) / (124)
 - **That's not math I understand.** — 내가 이해하는 셈법이 아니다 / (134)
 - **This time it counts.** — 이번엔 (표로) 쳐 준다 / (145)
 - **Twice is good.** — 두 번이면 좋은 거다 / (148)
