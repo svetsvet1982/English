@@ -7,7 +7,7 @@
 > - 배경: 포리스트 힐스 부엌, 증언 준비(2034년 2월 12일 일 밤 8시) → 하트 빌딩 7층 댄의 사무실 TV 앞(2월 14일 화 오전 10시) → 더크슨 430호 상원 보건·교육·노동·연금위원회(HELP) 청문회장(같은 시각) → 청문회장 밖 복도(오후 12시 20분) → 하트 빌딩 앞, 하틀리의 두 번째 봄 전화(3월 20일 월 아침). 늦겨울.
 > - 등장인물: Elena, Dan, Sam, Zoe(전화·문자), Yolanda Pierce(엘름허스트 응급실 야간 수간호사, 새 단역), Aisha, June, Ben, Frank, Chairman Theodore Wexler(HELP 위원장, 우리 쪽, 미네소타, 새 단역), Senator Dale Boone(HELP 위원, 반대편, 켄터키, 새 단역), Senator Lucia Rivas, Douglas Hartley(전화), Ambassador Clare Whitlock(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "testify", "a witness", "boarding", "a staffing ratio", "burnout", "home care aide", "discharge", "the money follows the worker", "conflict of interest", "Doctor, not Mrs."
+> - 이번 화의 핵심 표현: "testify", "a witness", "boarding", "for the record", "burnout", "home care aide", "discharge", "the money follows the worker", "a secure line", "Doctor, not Mrs."
 > - 복선/연결: 2부 14화 엘레나의 응급실 · 4부 15화 엘레나의 선 긋기 · 7부 16화 모니크·펠드먼 씨·재가 돌봄 인력법 · 7부 18화·3화 하틀리의 매년 봄 전화 · 8화 케일라 "문에 붙은 간판" · 12화 제네바
 
 ---
@@ -23,7 +23,7 @@
 003. ELENA: You can read it on Tuesday with everyone else, on C-SPAN, like a citizen.
     엘레나: 화요일에 다른 사람들이랑 같이 읽어. C-SPAN으로. 일반 시민처럼.
 
-004. YOLANDA: She's right, Senator, because if you touch it, somebody will say you wrote it. Then it's your testimony with her face on it.
+004. YOLANDA: She's right, Senator. If you touch it, somebody will say you wrote it, and then it's your testimony with her face on it.
     욜란다: 맞는 말씀이에요, 상원의원님. 손대시면 누가 의원님이 썼다고 할 거예요. 그럼 박사님 얼굴만 붙은 의원님 증언이 되는 거죠.
 
 005. ELENA: This is Yolanda Pierce, night charge nurse at Elmhurst for twenty-five years, and she's prepping me, not you.
@@ -32,7 +32,7 @@
 006. DAN: Then what can I do?
     댄: 그럼 난 뭘 해?
 
-007. ELENA: Make the coffee, and make it badly, like Gus, because it'll remind me of home.
+007. ELENA: Make the coffee, and make it badly, the way Gus does. It'll remind me of home.
     엘레나: 커피 타. 맛없게. 거스처럼. 그래야 집 생각이 나지.
 
 008. YOLANDA: Okay, Doctor, let's go from the top with five minutes. What's the first sentence?
@@ -56,10 +56,10 @@
 014. ELENA: It's beautiful, but I can't use it, because it's about heat, not staff. I'm keeping it, though.
     엘레나: 예쁘다. 근데 못 써. 더위 얘기지 인력 얘기가 아니라서. 그래도 엄마가 간직할게.
 
-015. SAM: That's fine, because I made it for you, not for them.
+015. SAM: That's fine. I made it for you, not for them.
     샘: 괜찮아. 엄마 주려고 만든 거야. 그 사람들 말고.
 
-016. YOLANDA: Doctor, the main word is boarding, so explain it like I'm a senator.
+016. YOLANDA: Doctor, the main word is boarding. Explain it like I'm a senator.
     욜란다: 박사님, 핵심 단어는 보딩이에요. 제가 상원의원이라 생각하고 설명해 보세요.
 
 017. ELENA: Boarding is when a patient is sick enough to be admitted, but there's no bed upstairs, so they stay in the ER on a stretcher in the hallway for hours, and sometimes for days.
@@ -71,7 +71,7 @@
 019. ELENA: Usually there's a bed, but there's no nurse for it, and a bed without a nurse is furniture.
     엘레나: 보통은 병상이 있어요. 맡을 간호사가 없을 뿐이죠. 간호사 없는 병상은 가구예요.
 
-020. YOLANDA: Write that down, "A bed without a nurse is furniture," because that's your clip.
+020. YOLANDA: Write that down: "A bed without a nurse is furniture." That's your clip.
     욜란다: 그거 적어 두세요. "간호사 없는 병상은 가구다." 그게 박사님 클립이에요.
 
 021. DAN: That's very good, and I wish I'd written it.
@@ -95,10 +95,10 @@
 027. ELENA: And what if they keep asking?
     엘레나: 계속 물어보면?
 
-028. ZOE: Then say it again, slower, because you do slow when you're right, and that's scarier.
+028. ZOE: Then say it again, slower. You get slow when you're right, and that's scarier.
     조이: 그럼 다시 말해. 더 천천히. 엄마는 옳을 때 천천히 말하잖아. 그게 더 무서워.
 
-029. ELENA: Where did you learn that, Zoe, because it wasn't from me?
+029. ELENA: Where did you learn that, Zoe? It wasn't from me.
     엘레나: 조이, 그런 건 어디서 배웠어? 나한테서 배운 건 아닐 텐데.
 
 030. ZOE: I learned it from watching you two for twenty-one years. Bye, and don't cry, or okay, cry a little.
@@ -113,7 +113,7 @@
 033. ELENA: You sit in your office in front of the TV with Frank, and Frank can sit behind you.
     엘레나: 네 사무실 TV 앞에 프랭크랑 앉아. 프랭크가 네 뒤에 앉으면 되겠네.
 
-034. FRANK: Is the heat on? It's February, so why is the window open?
+034. FRANK: Is the heat on? It's February. Why is the window open?
     프랭크: 난방 돼? 2월인데 창문은 왜 열려 있어?
 
 035. BEN: The Hart Building controls the heat, sir, not the office. It's ninety degrees in here, and the only control we have is the window.
@@ -125,16 +125,16 @@
 037. BEN: The heat is in committee, sir, and there's a hearing next month.
     벤: 난방은 위원회에 계류 중이에요, 상원의원님. 다음 달에 청문회가 있어요.
 
-038. FRANK: In the Bronx it was a concept, and in the basement it was seniority, but now it's in committee, so you've moved up, Senator.
+038. FRANK: In the Bronx it was a concept, and in the basement it was seniority. Now it's in committee, which means you've moved up, Senator.
     프랭크: 브롱크스에선 개념이었고, 지하에선 서열이었는데, 이젠 위원회에 계류 중이네. 출세했어, 상원의원님.
 
-039. AISHA: Quiet, because it's starting. She's not looking at the camera, she's looking at a green pad.
+039. AISHA: Quiet, it's starting. She's not looking at the camera. She's looking at a green pad.
     아이샤: 조용히요. 시작해요. 카메라를 안 보시네요. 초록색 패드를 보고 계세요.
 
 040. DAN: Green? She's always used yellow, ever since I've known her.
     댄: 초록? 내가 아는 한 엘레나는 늘 노란색을 썼는데.
 
-041. AISHA: She changed last week, because she said yellow is yours.
+041. AISHA: She switched last week. She said yellow is yours.
     아이샤: 지난주에 바꾸셨어요. 노란색은 의원님 거라고 하시더라고요.
 
 042. WEXLER: The committee will come to order. Today's hearing is on the emergency care workforce, and our first witness is Dr. Elena Reardon of Elmhurst Hospital in Queens.
@@ -161,10 +161,10 @@
 049. DAN: Elena wrote it, and Yolanda told her to write it down.
     댄: 엘레나가 썼어요. 욜란다는 적어 두라고 했고요.
 
-050. ELENA: When Mr. Alvarez was finally ready to go home, he couldn't, because he needed a home care aide to help him bathe and take his pills. There was none, so he stayed nine more days.
-    엘레나: 알바레스 씨가 마침내 퇴원할 준비가 됐을 때, 집에 갈 수 없었습니다. 목욕하고 약 먹는 걸 도와줄 재가 요양 보호사가 필요했는데 아무도 없었거든요. 그래서 9일을 더 머물렀습니다.
+050. ELENA: When Mr. Alvarez was finally ready to go home, he couldn't. He needed a home care aide to help him bathe and take his pills, and there was none, so he stayed nine more days.
+    엘레나: 알바레스 씨가 마침내 퇴원할 준비가 됐을 때, 집에 갈 수 없었습니다. 목욕하고 약 먹는 걸 도와줄 재가 요양 보호사가 필요했는데 아무도 없었습니다. 그래서 9일을 더 머물렀습니다.
 
-051. ELENA: That was nine days in a hospital bed he didn't need, which meant someone downstairs waited in my hallway for that bed. It's one line, so if one person can't leave, nobody can come in.
+051. ELENA: That was nine days in a hospital bed he didn't need, which meant someone downstairs waited in my hallway for that bed. It's one line: if one person can't leave, nobody can come in.
     엘레나: 필요 없는 병상에서 9일을 보낸 겁니다. 그 말은 아래층 누군가가 그 병상을 기다리며 제 복도에 있었다는 뜻이죠. 줄은 하나입니다. 한 사람이 못 나가면 아무도 못 들어옵니다.
 
 052. ELENA: I'm not asking for money for my hospital. I'm asking for the money to follow the worker, the nurse and the aide, not the building.
@@ -176,7 +176,7 @@
 054. DAN: It's everybody's line now, and that's how you know it's true.
     댄: 이제 다들 하는 말이에요. 그래서 사실인 줄 아는 거죠.
 
-055. ELENA: The young nurses in my ER are leaving, not because of the money, but because they can't do the job right. Burnout isn't being tired, it's being ashamed every night.
+055. ELENA: The young nurses in my ER are leaving, not because of the money, but because they can't do the job right. Burnout isn't being tired. It's being ashamed every night.
     엘레나: 제 응급실 젊은 간호사들이 떠나고 있습니다. 돈 때문이 아니라 일을 제대로 할 수 없어서입니다. 번아웃은 피곤한 게 아닙니다. 매일 밤 부끄러운 겁니다.
 
 056. ELENA: That's my testimony, and I'm happy to answer questions, but I'm due back by seven.
@@ -185,7 +185,7 @@
 057. WEXLER: Thank you, Doctor, and we'll get you back by seven. Senator Boone, you're recognized.
     웩슬러: 감사합니다, 박사님. 일곱 시까지 돌아가시게 해 드리죠. 분 의원님, 발언하십시오.
 
-058. BOONE: Thank you, Mr. Chairman. Doctor, I'll be honest, because it's a little convenient to have a senator's wife testifying for her husband's bill.
+058. BOONE: Thank you, Mr. Chairman. Doctor, I'll be honest. It's a little convenient to have a senator's wife testifying for her husband's bill.
     분: 감사합니다, 위원장님. 박사님, 솔직히 말씀드리죠. 상원의원 부인이 남편 법안을 위해 증언하는 건 좀 공교롭네요.
 
 059. AISHA: There it is, right on time.
@@ -194,7 +194,7 @@
 060. WEXLER: Senator, the witness asked—
     웩슬러: 의원님, 증인께서 요청하신—
 
-061. ELENA: It's all right, Mr. Chairman, because I'll answer.
+061. ELENA: It's all right, Mr. Chairman. I'll answer.
     엘레나: 괜찮습니다, 위원장님. 제가 답하겠습니다.
 
 062. ELENA: Senator, I'm here as a doctor, and I was invited by this committee, not by my husband. He found out I was testifying from the schedule.
@@ -203,7 +203,7 @@
 063. BOONE: With respect, Doctor, did he help you write your statement?
     분: 외람되지만 박사님, 남편분이 진술서 쓰는 걸 도왔습니까?
 
-064. ELENA: No, Senator, he made coffee, badly, and that was his only job.
+064. ELENA: No, Senator. He made coffee, badly, and that was his only job.
     엘레나: 아닙니다, 의원님. 커피를 탔습니다. 맛없게요. 그게 남편의 유일한 일이었습니다.
 
 065. AUDIENCE: Ha! Every doctor's husband makes bad coffee, Senator!
@@ -224,13 +224,13 @@
 070. JUNE: There's a text from Zoe: "SLOWER. YES. That's the scary one."
     준: 조이한테 문자 왔어요. "더 천천히. 그거야. 그게 무서운 거야."
 
-071. BOONE: Let me ask it another way, Doctor. Kentucky has rural hospitals with three nurses for a whole county, so would this bill help them, or is it a New York bill?
+071. BOONE: Let me ask it another way, Doctor. Kentucky has rural hospitals with three nurses for a whole county. Would this bill help them, or is it a New York bill?
     분: 다르게 여쭙겠습니다, 박사님. 켄터키엔 카운티 전체에 간호사가 세 명뿐인 시골 병원들이 있습니다. 이 법안이 그들을 도울까요, 아니면 뉴욕용 법안입니까?
 
 072. ELENA: That's a better question, and thank you for it.
     엘레나: 더 좋은 질문입니다. 감사합니다.
 
-073. ELENA: Rural hospitals are worse off than mine, because a rural hospital has one ER doctor at night, and if she's sick, the ER closes. The bill pays for nurses and aides where they're missing, and Kentucky is missing more than Queens.
+073. ELENA: Rural hospitals are worse off than mine. A rural hospital has one ER doctor at night, and if she's sick, the ER closes. The bill pays for nurses and aides where they're missing, and Kentucky is missing more than Queens.
     엘레나: 시골 병원은 저희보다 사정이 나쁩니다. 밤에 응급실 의사가 한 명뿐이라 그 의사가 아프면 응급실이 닫힙니다. 이 법안은 간호사와 요양 보호사가 부족한 곳에 돈을 댑니다. 켄터키는 퀸즈보다 더 부족하죠.
 
 074. BOONE: You actually know Kentucky, Doctor?
@@ -257,25 +257,25 @@
 081. ELENA: I did panic, Senator, but only inside. Darlene didn't, which is why I remember her name.
     엘레나: 저 당황했어요, 의원님. 속으로요. 달린은 안 했죠. 그래서 그 이름을 기억하는 겁니다.
 
-082. BOONE: I yield back, Mr. Chairman. And Doctor, I apologize for "convenient," because that wasn't fair.
+082. BOONE: I yield back, Mr. Chairman. And Doctor, I apologize for "convenient." That wasn't fair.
     분: 시간을 반납합니다, 위원장님. 그리고 박사님, "공교롭다"는 말은 사과드립니다. 공정하지 않았습니다.
 
 083. FRANK: Did that just happen? Did a senator from the other side just apologize on camera?
     프랭크: 방금 무슨 일이야? 반대편 상원의원이 카메라 앞에서 사과한 거야?
 
-084. BEN: It happens twice a year, sir, usually because of a cousin, since Kentucky is full of cousins.
+084. BEN: It happens about twice a year, sir, usually over a cousin. Kentucky is full of cousins.
     벤: 1년에 두 번쯤 있어요, 의원님. 보통 사촌 때문이에요. 켄터키는 사촌투성이거든요.
 
 085. WEXLER: Senator Rivas, you're recognized.
     웩슬러: 리바스 의원님, 발언하십시오.
 
 086. RIVAS: Thank you, Mr. Chairman. Dr. Reardon, I'm the lead sponsor of the Senate version of the Home Care Workforce Act. My father was a hotel worker, and my mother was a home care aide.
-    리바스: 감사합니다, 위원장님. 레이든 박사님, 저는 재가 요양 인력법 상원안의 대표 발의자입니다. 아버지는 호텔 노동자였고, 어머니는 재가 요양 보호사였습니다.
+    리바스: 감사합니다, 위원장님. 레이든 박사님, 저는 재가 돌봄 인력법 상원안의 대표 발의자입니다. 아버지는 호텔 노동자였고, 어머니는 재가 요양 보호사였습니다.
 
 087. ELENA: Then you already know.
     엘레나: 그럼 이미 아시겠네요.
 
-088. RIVAS: I know, because she made eleven dollars an hour in 2009. She had a client who called her "the girl" for six years, when she was fifty.
+088. RIVAS: I know. She made eleven dollars an hour in 2009, and she had a client who called her "the girl" for six years, when she was fifty.
     리바스: 압니다. 2009년에 어머니는 시급 11달러를 받았습니다. 6년 동안 어머니를 "그 애"라고 부른 고객이 있었죠. 어머니가 쉰 살이었는데요.
 
 089. RIVAS: Doctor, about Mr. Alvarez's nine extra days: if the aide had been there, what would it have cost, the aide versus the hospital bed?
@@ -302,23 +302,23 @@
 096. AISHA: She didn't look at the camera once in two hours, and I've never seen anybody do that, including you.
     아이샤: 두 시간 동안 카메라를 한 번도 안 보셨어요. 그런 사람 처음 봐요. 의원님 포함해서요.
 
-097. DAN: She doesn't care about the camera, because she cares about the man by the ice machine.
+097. DAN: She doesn't care about the camera. She cares about the man by the ice machine.
     댄: 엘레나는 카메라엔 관심 없어요. 제빙기 옆 그 남자한테 관심이 있죠.
 
 098. ELENA: You're here in the hallway, even though I said stay in your office.
     엘레나: 복도에 나와 있네. 사무실에 있으라고 했잖아.
 
-099. DAN: The hearing is over, and your rules were for the hearing, because Ben checked.
+099. DAN: The hearing's over, and your rules were for the hearing. Ben checked.
     댄: 청문회 끝났잖아. 당신 규칙은 청문회 동안만이었어. 벤이 확인했어.
 
 100. ELENA: Of course Ben checked. So how was it, honestly, not as a senator?
     엘레나: 당연히 벤이 확인했겠지. 그래서 어땠어? 솔직하게. 상원의원 말고.
 
-101. DAN: As a husband? You were better than me at everything, because you were slower, and you were right. Zoe texted "the scary one."
+101. DAN: As a husband? You were better than me at everything. You were slower, and you were right. Zoe texted "the scary one."
     댄: 남편으로서? 모든 면에서 나보다 나았어. 더 천천히 말했고, 옳았어. 조이가 "무서운 거"라고 문자 보냈더라.
 
-102. ELENA: Boone's wife's cousin is Darlene, and I didn't know, I swear.
-    엘레나: 분 의원 아내 사촌이 달린이라니. 몰랐어. 맹세해.
+102. ELENA: Darlene is Boone's wife's cousin. I didn't know, I swear.
+    엘레나: 달린이 분 의원 아내 사촌이라니. 몰랐어. 맹세해.
 
 103. DAN: Nobody would believe that if it were me, but they believe it because it's you.
     댄: 나였으면 아무도 안 믿었을 거야. 당신이니까 믿는 거지.
@@ -326,10 +326,10 @@
 104. BOONE: Dr. Reardon, excuse me, but I won't keep you. I called Darlene during the break, and she cried, and she wants your phone number.
     분: 레이든 박사님, 실례합니다. 오래 안 붙잡을게요. 쉬는 시간에 달린한테 전화했더니 울더군요. 박사님 전화번호를 달라네요.
 
-105. ELENA: Give her my hospital number, because I'm there more than I'm home.
+105. ELENA: Give her my hospital number. I'm there more than I'm home.
     엘레나: 병원 번호를 주세요. 집보다 거기 더 많이 있거든요.
 
-106. BOONE: And Senator Reardon, I'm still voting against your bill, probably, but I'll read every page, because Darlene will make me.
+106. BOONE: And Senator Reardon, I'm still voting against your bill, probably, but I'll read every page. Darlene will make me.
     분: 그리고 레이든 의원, 난 아마 그래도 당신 법안에 반대할 거요. 하지만 한 쪽도 빼지 않고 읽겠소. 달린이 시킬 테니까.
 
 107. DAN: It's Senator Rivas's bill, and I'm a co-sponsor. The money follows the worker.
@@ -350,19 +350,19 @@
 112. ELENA: Marisol is a good name. We have a Marisol in the Bronx, and she runs everything.
     엘레나: 마리솔, 좋은 이름이네요. 브롱크스에도 마리솔이 있어요. 모든 걸 다 맡아서 해요.
 
-113. RIVAS: All Marisols run everything, because it's in the name. Senator, Wexler says the bill has markup in April and then the floor, so maybe this year, maybe.
+113. RIVAS: All Marisols run everything; it's in the name. Senator, Wexler says the bill gets a markup in April and then goes to the floor. Maybe this year, maybe.
     리바스: 마리솔은 다 모든 걸 맡아요. 이름에 그렇게 들어 있어요. 의원님, 웩슬러 말로는 4월에 법안 심사, 그다음 본회의래요. 올해 될 수도 있어요. 어쩌면요.
 
 114. DAN: Maybe is better than "not now."
     댄: "어쩌면"이 "지금은 아님"보다 낫죠.
 
-115. ELENA: I have to go, because my train is at one and my shift is at seven. Mr. Alvarez went home on Monday, and I want to call him from the train, because he asked me to tell him how it went.
+115. ELENA: I have to go. My train is at one, and my shift is at seven. Mr. Alvarez went home on Monday, and I'm calling him from the train, since he asked me to tell him how it went.
     엘레나: 가야 돼. 기차가 한 시고 근무가 일곱 시야. 알바레스 씨가 월요일에 퇴원했는데, 기차에서 전화하려고. 어떻게 됐는지 알려 달라고 했거든.
 
-116. DAN: You told the Senate his name, so does he know?
+116. DAN: You told the Senate his name. Does he know?
     댄: 상원에서 그분 이름을 말했잖아. 본인도 알아?
 
-117. ELENA: I asked him first in the hallway, before he left. He said, "Tell them about the ice machine, because it's very loud."
+117. ELENA: I asked him first in the hallway, before he left. He said, "Tell them about the ice machine. It's very loud."
     엘레나: 퇴원하기 전에 복도에서 먼저 물어봤어. "제빙기 얘기 해 줘요. 엄청 시끄럽다고." 하더라.
 
 118. DAN: Elena, I have one question: why the green pad?
@@ -374,34 +374,34 @@
 120. DAN: But you're not a lawyer, Elena, last time I checked.
     댄: 근데 당신은 변호사가 아니잖아, 엘레나. 내가 알기론.
 
-121. ELENA: Today I was, because I cross-examined a senator and won, which Ben said too. Go back to work, Senator, and come home Sunday.
+121. ELENA: Today I was. I cross-examined a senator and won, and Ben said so too. Go back to work, Senator, and come home Sunday.
     엘레나: 오늘은 변호사였어. 상원의원을 반대신문해서 이겼잖아. 벤도 그러더라. 일하러 가, 상원의원님. 일요일엔 집에 와.
 
-122. HARTLEY: Senator, it's the third spring, or well, my second call, on March twentieth. I said every spring, so did you see the calendar?
-    하틀리: 상원의원, 세 번째 봄이오. 아니, 내 두 번째 전화지. 3월 20일. 봄마다 한다고 했잖소. 달력 봤소?
+122. HARTLEY: Senator, it's March twentieth, and this is my second spring call. I said every spring. Did you see the calendar?
+    하틀리: 상원의원, 3월 20일이오. 두 번째 봄 전화지. 봄마다 한다고 했잖소. 달력 봤소?
 
 123. DAN: Governor, I know, it's the fishing calendar.
     댄: 주지사님, 알아요. 낚시 달력이죠.
 
-124. HARTLEY: It's the important one. So where is Bernadette's bill, and no map this time?
+124. HARTLEY: It's the important one. So where is Bernadette's bill? And no map this time.
     하틀리: 그게 중요한 달력이오. 그래서 버나뎃 법안은 어디 있소? 이번엔 지도 말고.
 
 125. DAN: Markup is in the health committee on April twenty-sixth, with Senator Rivas of Nevada as lead sponsor, whose mother was a home care aide. The House passed it in December, two thirty-eight to one ninety-five.
     댄: 4월 26일 보건위원회에서 심사해요. 대표 발의자는 네바다의 리바스 의원이고, 어머니가 재가 요양 보호사였어요. 하원은 12월에 238 대 195로 통과시켰고요.
 
-126. HARTLEY: That's not a map, that's an address, so good. My wife watched your wife twice, and she said, "Doug, that's who you should have been afraid of."
+126. HARTLEY: That's not a map. That's an address, and good. My wife watched your wife twice, and she said, "Doug, that's who you should have been afraid of."
     하틀리: 그건 지도가 아니라 주소군. 좋소. 내 아내가 당신 부인을 두 번이나 봤소. "더그, 당신이 무서워했어야 할 사람은 저 사람이야"라고 하더군.
 
 127. DAN: Everybody's afraid of her, and now Kentucky is afraid of her too.
     댄: 다들 엘레나를 무서워해요. 이젠 켄터키도요.
 
-128. HARTLEY: "A bed without a nurse is furniture" is on my refrigerator, because my granddaughter printed it. She's sixteen, and she says it's a meme now.
+128. HARTLEY: "A bed without a nurse is furniture" is on my refrigerator. My granddaughter printed it out, and she's sixteen, and she says it's a meme now.
     하틀리: "간호사 없는 병상은 가구다." 우리 냉장고에 붙어 있소. 손녀가 출력해 줬지. 열여섯 살인데, 그게 이제 밈이라더군.
 
 129. DAN: My son made her a heat chart, and she couldn't use it, but she kept it.
     댄: 우리 아들이 엘레나한테 더위 차트를 만들어 줬어요. 쓰진 못했지만 간직하고 있어요.
 
-130. HARTLEY: Tell your son heat is the next hearing, because upstate gets hot too now. Glens Falls hit a hundred last July, which is a hundred in Glens Falls, where I plowed snow in 2027.
+130. HARTLEY: Tell your son heat is the next hearing. Upstate gets hot now too. Glens Falls hit a hundred last July, which is a hundred in Glens Falls, where I plowed snow in 2027.
     하틀리: 아들한테 더위가 다음 청문회라고 전하시오. 이젠 업스테이트도 덥소. 지난 7월에 글렌스폴스가 38도를 찍었지. 글렌스폴스에서 38도라니. 2027년엔 내가 거기서 눈을 치웠는데.
 
 131. DAN: I'll tell him tonight, and he'll make another chart.
@@ -425,7 +425,7 @@
 137. FRANK: A secure line? Since when do we have a secure line?
     프랭크: 보안 전화? 우리한테 언제부터 보안 전화가 있었어?
 
-138. BEN: We've had one since November, sir, because Foreign Relations members get one. It's in the closet next to the window that controls the heat.
+138. BEN: We've had one since November, sir. Foreign Relations members get one, and it's in the closet next to the window that controls the heat.
     벤: 11월부터 있어요, 의원님. 외교위원은 하나씩 받거든요. 난방을 조절하는 그 창문 옆 벽장에 있어요.
 
 139. DAN: Ambassador, I'm in the closet, literally, with the secure phone.
@@ -443,8 +443,8 @@
 143. DAN: Me.
     댄: 저요.
 
-144. WHITLOCK: Yes, you, and the President has approved it in writing. You'll go as an observer, and you won't negotiate, because I will. You'll listen, which is what he wants from you, because he says you listen.
-    휘틀록: 네, 의원님이요. 대통령께서 서면으로 승인하셨어요. 참관인으로 가시는 거고, 협상은 안 하세요. 제가 할 거예요. 의원님은 들으시면 돼요. 그쪽이 원하는 게 그거예요. 의원님은 들을 줄 안다고 하더군요.
+144. WHITLOCK: Yes, you, and the President has approved it in writing. You'll go as an observer. I'll negotiate, and you'll listen, which is what he wants from you. He says you listen.
+    휘틀록: 네, 의원님이요. 대통령께서 서면으로 승인하셨어요. 참관인으로 가시는 거예요. 협상은 제가 하고, 의원님은 들으시면 돼요. 그쪽이 원하는 게 그거예요. 의원님은 들을 줄 안다고 하더군요.
 
 145. DAN: When is it?
     댄: 언제예요?
