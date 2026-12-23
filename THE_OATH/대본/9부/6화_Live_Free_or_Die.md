@@ -20,7 +20,7 @@
 002. DAN: It says "Live Free or Die," and it's on every plate up here, Pete.
     댄: "자유 아니면 죽음을." 여기선 모든 번호판에 다 있네, 피트.
 
-003. PETE: It's on every plate on every car, every day. People here put a threat on their bumper, so remember that tonight.
+003. PETE: It's on every plate on every car, every day. People here put a threat on their bumpers. Remember that tonight.
     피트: 모든 차, 모든 번호판에, 매일요. 여기 사람들은 범퍼에 협박을 붙이고 다녀요. 오늘 밤 그걸 기억하세요.
 
 004. AISHA: Pete has been our New Hampshire director for six weeks. He grew up in Nashua, and he doesn't smile on purpose.
@@ -65,7 +65,7 @@
 017. DAN: They want to compare.
     댄: 비교하려고.
 
-018. PETE: They want to compare. New Hampshire has been first in the nation for a hundred years, it's in the state law, and they take it personally.
+018. PETE: They want to compare. New Hampshire has been first in the nation for a hundred years. It's in the state law, and they take it personally.
     피트: 비교하려고요. 뉴햄프셔는 백 년 동안 전국 최초 경선지였어요. 주법에도 있고, 다들 그걸 자기 일처럼 여겨요.
 
 019. DAN: Pete, how many town halls does a candidate usually do up here?
@@ -92,7 +92,7 @@
 026. PETE: They complain about the mud, then they fix the road, and then they complain about the road.
     피트: 진흙 불평하고, 길 고치고, 그다음엔 길 불평해요.
 
-027. AISHA: Pete, tell him about the diner rule, because he needs the diner rule.
+027. AISHA: Pete, tell him the diner rule. He needs the diner rule.
     아이샤: 피트, 식당 규칙 말해 줘요. 저분은 식당 규칙이 필요해요.
 
 028. PETE: Never order the lobster roll in April, because it's from last summer.
@@ -102,7 +102,7 @@
     피트: 그리고 보너스요. 절대 "매사추세츠"를 좋게 말하지 마세요. 그쪽 사람들은 여기 와서 술 사는 것만 허락해요.
 
 030. NORA: Good evening, I'm Nora Quimby, the town moderator. That means I run town meeting every March, and tonight I run this.
-    노라: 안녕하세요, 타운 모더레이터 노라 퀸비예요. 매년 3월 주민 총회를 진행하는 사람이죠. 오늘 밤은 이걸 진행해요.
+    노라: 안녕하세요, 타운 모더레이터 노라 큄비예요. 매년 3월 주민 총회를 진행하는 사람이죠. 오늘 밤은 이걸 진행해요.
 
 031. AUDIENCE: Hi, Nora!
     청중: 안녕, 노라!
@@ -131,8 +131,8 @@
 039. ARTHUR: I'm Arthur Pelletier, seventy-four, a machinist for forty years and now retired. I've got one question, and I asked Torres the same one on Thursday.
     아서: 아서 펠레티어요. 일흔넷이고 40년간 기계공으로 일하다 은퇴했소. 질문 하나 있는데, 목요일에 토레스한테도 똑같이 물었지.
 
-040. DAN: Go ahead, Arthur, because I'm listening to every word.
-    댄: 말씀하세요, 아서. 한 마디도 안 놓치고 듣고 있어요.
+040. DAN: I'm listening to every word, Arthur, so go ahead.
+    댄: 한 마디도 안 놓치고 듣고 있어요, 아서. 말씀하세요.
 
 041. ARTHUR: Live free or die is our motto, and every one of you comes up here and tells me what the government's going to do for me. My question is, which part of free are you going to take?
     아서: 우리 모토는 자유 아니면 죽음이오. 당신네들은 하나같이 여기 와서 정부가 나한테 뭘 해 줄지 말하지. 내 질문은 이거요. 자유 중 어느 부분을 가져갈 거요?
@@ -143,26 +143,26 @@
 043. DAN: That's a fair question, and it's a version of one I got in Iowa last month, when a farmer asked what I'd do that he wouldn't like.
     댄: 공정한 질문이에요. 지난달 아이오와에서 받은 질문이랑 비슷하네요. 한 농부가 자기가 싫어할 일로 뭘 할 거냐고 물었거든요.
 
-044. ARTHUR: I don't care about Iowa, because Iowa has caucuses. Answer mine.
+044. ARTHUR: I don't care about Iowa. All Iowa has is caucuses, so answer my question.
     아서: 아이오와는 관심 없소. 거긴 코커스나 하는 데지. 내 질문에 대답해요.
 
 045. AUDIENCE: Ha!
     청중: 하!
 
-046. DAN: Fair enough, so let me say it plain. If I'm president, I'll make some rules you won't like. Here's one: if a company wants government money to lock people up, it has to let inspectors in without warning.
+046. DAN: Fair enough. Let me say it plain. If I'm president, I'll make some rules you won't like. Here's one: if a company wants government money to lock people up, it has to let inspectors in without warning.
     댄: 좋아요, 쉽게 말할게요. 제가 대통령이 되면 싫어하실 규칙을 좀 만들 거예요. 예를 들면, 정부 돈 받고 사람을 가두는 회사는 예고 없이 감독관을 들여보내야 해요.
 
 047. ARTHUR: That's a rule for a company, not for me.
     아서: 그건 회사한테 하는 규칙이지, 나한테가 아니잖소.
 
-048. DAN: You're right, so here's the honest answer for you. I'll take a little of your money in taxes and use it to pay home care workers more, since you might need one someday.
-    댄: 맞아요. 그럼 당신한테 해당하는 정직한 대답은 이거예요. 세금으로 당신 돈을 조금 가져가서 재가 돌봄 노동자 임금을 올리는 데 쓸 거예요. 언젠가 당신도 필요할 수 있으니까요.
+048. DAN: You're right. Here's the honest answer for you: I'll take a little of your money in taxes and use it to pay home care workers more, because you might need one someday.
+    댄: 맞아요. 그럼 아서한테 해당하는 정직한 대답은 이거예요. 세금으로 아서 돈을 조금 가져가서 재가 돌봄 노동자 임금을 올리는 데 쓸 거예요. 언젠가 아서도 필요할 수 있으니까요.
 
 049. ARTHUR: I don't need anybody.
     아서: 난 아무도 필요 없소.
 
-050. DAN: Neither did my mother, who's eighty and says the same thing. And then she calls me every night at ten to make sure I'm alive.
-    댄: 저희 어머니도 그러셨어요. 여든이신데 똑같이 말씀하세요. 그러고는 매일 밤 열 시에 제가 살아 있는지 확인하려고 전화하시죠.
+050. DAN: My mother says the same thing, and she's eighty. Then she calls me every night at ten to make sure I'm alive.
+    댄: 저희 어머니도 똑같이 말씀하세요. 여든이신데요. 그러고는 매일 밤 열 시에 제가 살아 있는지 확인하려고 전화하시죠.
 
 051. AUDIENCE: Ha! That's my mother!
     청중: 하! 우리 엄마네!
@@ -185,7 +185,7 @@
 057. DAN: Nine hundred dollars in one month?
     댄: 한 달에 9백 달러요?
 
-058. LINDA: Yes, in one month, and my rent went up three hundred last year. My question is simple: everybody says they'll lower costs, but how, exactly? Torres said "competition," so what does that mean?
+058. LINDA: Yes, in one month, and my rent went up three hundred last year. My question is simple: everybody says they'll lower costs, but how, exactly? Torres said "competition." What does that mean?
     린다: 네, 한 달에요. 작년엔 집세도 3백 올랐어요. 제 질문은 간단해요. 다들 생활비를 낮추겠다는데, 정확히 어떻게요? 토레스는 "경쟁"이라던데, 그게 무슨 뜻이에요?
 
 059. DAN: I don't know what she meant, but I can tell you what I mean, and you can decide if it's better.
@@ -215,10 +215,10 @@
 067. DAN: I know, and I'm sorry, but that's the true answer. I could give you a faster one, but it wouldn't be true.
     댄: 알아요, 죄송해요. 하지만 그게 진짜 대답이에요. 더 빠른 대답을 드릴 수도 있지만, 그건 사실이 아닐 거예요.
 
-068. LINDA: You said it takes years, and nobody else said years, so thank you for that.
+068. LINDA: You said it takes years. Nobody else said years, and I thank you for that.
     린다: 몇 년 걸린다고 하셨죠. 다른 사람은 아무도 몇 년이라고 안 했어요. 그 점 고마워요.
 
-069. NORA: Next is the young man in the back with the hat. Take the hat off, Tyler, because you're in a town hall.
+069. NORA: Next is the young man in the back with the hat. Take the hat off, Tyler. You're in a town hall.
     노라: 다음은 뒤에 모자 쓴 젊은이. 모자 벗어, 타일러. 타운홀이잖아.
 
 070. AUDIENCE: Ha!
@@ -251,7 +251,7 @@
 079. YOUNG MAN: That's it? "I don't know"?
     젊은 남자: 그게 다예요? "모르겠다"?
 
-080. DAN: That's not all of it, because I know some things work, like treatment people can actually get the same week, and medicine that reverses an overdose in every school. Those help, but they don't solve it.
+080. DAN: That's not all of it. I know some things work, like treatment people can actually get the same week and medicine that reverses an overdose in every school. Those help, but they don't solve it.
     댄: 그게 다는 아니에요. 효과 있는 것도 알아요. 같은 주에 실제로 받을 수 있는 치료, 모든 학교에 비치된 과다 복용 해독제 같은 거요. 도움은 되지만, 해결책은 아니에요.
 
 081. DAN: Anybody who comes up here and says he has the whole answer to fentanyl is selling you something. I'd rather tell you I'm still learning, and then come back and tell you what I learned.
@@ -260,7 +260,7 @@
 082. NORA: Senator, that was close to a speech, and I had my hand on the bell.
     노라: 의원님, 그건 연설에 가까웠어요. 제 손이 종에 가 있었다고요.
 
-083. DAN: I saw, so thank you for not ringing it.
+083. DAN: I saw it. Thank you for not ringing it.
     댄: 봤어요. 안 울려 주셔서 고마워요.
 
 084. ARTHUR: You talk like a lawyer.
@@ -275,10 +275,10 @@
 087. ARTHUR: Stop faster, because we've got a lot of lawyers in Concord already.
     아서: 더 빨리 그만둬요. 콩코드엔 이미 변호사가 넘쳐나니까.
 
-088. NORA: I'll take the last question myself, as moderator's privilege. Senator, we've seen you for an hour, so why should anybody in this room come back to see you again?
+088. NORA: I'll take the last question myself, as moderator's privilege. Senator, we've watched you for an hour. Why should anybody in this room come back to see you again?
     노라: 마지막 질문은 제가 할게요. 진행자 특권이에요. 의원님, 한 시간 동안 봤는데, 이 방 사람들이 왜 의원님을 다시 보러 와야 하죠?
 
-089. DAN: Because I said "I don't know" tonight, and next time I'll tell you what I found out. That's a promise you can check, while most promises you can't.
+089. DAN: Because I said "I don't know" tonight, and next time I'll tell you what I found out. That's a promise you can check, and most promises aren't.
     댄: 오늘 밤 제가 "모르겠다"고 했고, 다음엔 알아낸 걸 말씀드릴 거니까요. 그건 확인할 수 있는 약속이에요. 대부분의 약속은 확인할 수 없죠.
 
 090. NORA: Hm, that's the first answer tonight I'd write in the town minutes. Thank you, Senator, and mind the mud on the way out.
@@ -287,8 +287,8 @@
 091. NORA: There's one more rule before you go. In this town, we write down what candidates promise, and in February we read it back to them.
     노라: 가시기 전에 규칙 하나 더요. 이 마을에선 후보들이 약속한 걸 적어 둬요. 그리고 2월에 그걸 다시 읽어 주죠.
 
-092. PETE: Okay, don't move, because you're stuck.
-    피트: 자, 움직이지 마세요. 빠졌어요.
+092. PETE: Okay, don't move, Senator. You're stuck up to your ankle.
+    피트: 자, 움직이지 마세요, 의원님. 발목까지 빠졌어요.
 
 093. DAN: My left foot is gone, Pete, and I can't see my left shoe.
     댄: 왼발이 없어졌어, 피트. 왼쪽 신발이 안 보여.
@@ -302,10 +302,10 @@
 096. ARTHUR: Hold still, New York, and grab my arm. Pull up, not out, up.
     아서: 가만있어, 뉴욕. 내 팔 잡아요. 바깥 말고 위로 당겨, 위로.
 
-097. DAN: Thank you, Arthur, because I didn't expect you to stay.
+097. DAN: Thank you, Arthur. I didn't expect you to stay.
     댄: 고마워요, 아서. 계실 줄은 몰랐어요.
 
-098. ARTHUR: I always stay, since I like to see how they act in the parking lot. Torres got in her car and left in two minutes.
+098. ARTHUR: I always stay. I like to see how they act in the parking lot, and Torres got in her car and left in two minutes.
     아서: 난 늘 남아요. 주차장에서 어떻게 행동하는지 보는 게 좋거든. 토레스는 2분 만에 차 타고 가 버렸소.
 
 099. DAN: And how am I acting so far?
@@ -320,7 +320,7 @@
 102. ARTHUR: Your friend's smart. About Jake, you asked his name, and nobody asks his name. Torres said "the epidemic" and Cole said "the crisis," but you said "Jake."
     아서: 친구가 똑똑하구먼. 제이크 말인데, 당신은 그 애 이름을 물었소. 아무도 이름은 안 물어. 토레스는 "유행병", 콜은 "위기"라고 했지. 당신은 "제이크"라고 했고.
 
-103. DAN: My wife taught me that, because in the emergency room she always uses the name. She says the name is the person. The rest is a chart.
+103. DAN: My wife taught me that. In the emergency room, she always uses the name. She says the name is the person, and the rest is a chart.
     댄: 아내한테 배웠어요. 응급실에서 늘 이름을 부르거든요. 아내 말로는 이름이 사람이고, 나머지는 차트래요.
 
 104. ARTHUR: Your wife's smart too, and probably smarter than you.
@@ -338,7 +338,7 @@
 108. DAN: I'm sorry, Arthur, and I didn't know he was your grandson when I asked.
     댄: 정말 안됐어요, 아서. 물어볼 때는 손자인 줄 몰랐어요.
 
-109. ARTHUR: That's why it counted, because you didn't know who was listening.
+109. ARTHUR: That's why it counted. You didn't know who was listening.
     아서: 그래서 의미가 있었던 거요. 누가 듣고 있는지 몰랐으니까.
 
 110. DAN: Then I'll keep doing it. Arthur, will you vote for me?
@@ -356,7 +356,7 @@
 114. DAN: Three more times, then, and I promise I'll bring better shoes next time.
     댄: 세 번 더요. 다음엔 더 좋은 신발 신고 올게요, 약속해요.
 
-115. ARTHUR: Bring boots, and come back with an answer for Tyler. He's going to be at every one, since he has nothing else to do.
+115. ARTHUR: Bring boots, and come back with an answer for Tyler. He's going to be at every one. He's got nothing else to do.
     아서: 장화 신고 와요. 그리고 타일러한테 줄 대답 갖고 와요. 그 애는 매번 올 거요. 할 일이 없거든.
 
 116. PETE: Senator, I found your shoe, but it's not a shoe anymore. It's a fossil.
@@ -372,7 +372,7 @@
     준: 맞아요, 아서가 싫어하겠죠. 2월까지 아껴 둘게요.
 
 120. BEN: Senator, there are two things from Washington, and I'll give you the good news first, even though you prefer bad. Judge Whelan was confirmed this afternoon, seventy-one to twenty-seven.
-    벤: 의원님, 워싱턴 소식 두 가지예요. 나쁜 걸 더 좋아하시지만 좋은 소식부터요. 웰런 판사가 오늘 오후 71대 27로 인준됐어요.
+    벤: 의원님, 워싱턴 소식 두 가지예요. 나쁜 걸 더 좋아하시지만 좋은 소식부터요. 휠런 판사가 오늘 오후 71대 27로 인준됐어요.
 
 121. DAN: Seventy-one votes! Did she call Eli?
     댄: 71표! 일라이한테 전화했대?
@@ -392,8 +392,8 @@
 126. BEN: It's the home care bill. The Senate passed it in March, fifty-six to forty-four, and the House has scheduled it for May. Speaker Vance says she has the votes, but she always says that.
     벤: 재가 돌봄 법안이요. 상원은 3월에 56대 44로 통과시켰고, 하원은 5월로 잡았어요. 밴스 의장은 표가 있다고 하는데, 늘 그렇게 말하죠.
 
-127. DAN: Ben, you sound tired, even over the phone.
-    댄: 벤, 전화로 들어도 피곤해 보여.
+127. DAN: Ben, you sound tired, and I can hear it even over the phone.
+    댄: 벤, 피곤한 게 전화로도 들려.
 
 128. BEN: I'm chief of staff, sir, and I'm the one who tells the press office you're in New Hampshire "on personal time." It's very tiring to be legal.
     벤: 전 비서실장이에요, 의원님. 그리고 의원님이 "개인 시간"으로 뉴햄프셔에 계신다고 공보실에 말하는 것도 저예요. 합법적으로 사는 건 정말 피곤해요.
@@ -401,7 +401,7 @@
 129. ELENA: I hear you lost a shoe.
     엘레나: 신발 잃어버렸다며.
 
-130. DAN: How do you know that, when June didn't post it?
+130. DAN: How do you know that? June didn't post it.
     댄: 그걸 어떻게 알아? 준이 안 올렸는데.
 
 131. ELENA: Aisha texted me, and then Pete texted me, although I've never met Pete. He sent me a photo of the shoe and called it a fossil.
@@ -413,8 +413,8 @@
 133. ELENA: Pete says a seventy-four-year-old man pulled you out of the mud.
     엘레나: 피트 말로는 일흔네 살 아저씨가 당신을 진흙에서 꺼내 줬다며.
 
-134. ELENA: Did you eat real food, and not a granola bar in a rental car?
-    엘레나: 진짜 밥은 먹었어? 렌터카 안에서 그래놀라 바 말고?
+134. ELENA: And did you eat real food, not a granola bar in a rental car?
+    엘레나: 그리고 진짜 밥은 먹었어? 렌터카 안에서 그래놀라 바 말고?
 
 135. DAN: Pete bought me a lobster roll from last summer, but I didn't eat it.
     댄: 피트가 작년 여름 랍스터 롤을 사 줬는데, 안 먹었어.
@@ -431,7 +431,7 @@
 139. ELENA: You do talk like a lawyer.
     엘레나: 당신 변호사처럼 말하잖아.
 
-140. DAN: I know. Then I asked the boy his cousin's name, and the man said nobody else had asked, so I told him you taught me that.
+140. DAN: I know. Then I asked the boy his cousin's name, and the man said nobody else had asked. I told him you taught me that.
     댄: 알아. 그다음에 그 애한테 사촌 이름을 물었더니, 그 아저씨가 아무도 안 물었다는 거야. 그래서 당신한테 배웠다고 했어.
 
 141. ELENA: The name is the person. The rest is a chart.
@@ -443,8 +443,8 @@
 143. ELENA: June gave you "mud"?
     엘레나: 준이 "진흙"을 줬어?
 
-144. DAN: She said her grandmother would like it, since it's honest. And there's a Korean saying about a lotus that grows out of mud.
-    댄: 할머니가 좋아하실 거래. 정직한 단어라서. 그리고 진흙에서 피어나는 연꽃에 관한 한국 속담이 있대.
+144. DAN: She said her grandmother would like an honest word like that. And there's a Korean saying about a lotus that grows out of mud.
+    댄: 할머니가 이런 정직한 단어를 좋아하실 거래. 그리고 진흙에서 피어나는 연꽃에 관한 한국 속담이 있대.
 
 145. ELENA: Are you the lotus?
     엘레나: 당신이 연꽃이야?
