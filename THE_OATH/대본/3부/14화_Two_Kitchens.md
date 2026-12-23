@@ -80,11 +80,11 @@
 022. ROSE: I heard that, Kevin. Every single word of it, from the stove.
     로즈: 다 들었다, 케빈. 레인지 앞에서 한 마디도 안 빼고.
 
-023. ZOE: Grandma, where's the extra plate going? You put out eleven plates. There are ten of us.
-    조이: 할머니, 남는 접시는 어디 놓을 거야? 접시 열한 개 꺼냈잖아. 우린 열 명인데.
+023. ZOE: Grandma, where's the extra plate going? You put out nine plates. There are eight of us.
+    조이: 할머니, 남는 접시는 어디 놓을 거야? 접시 아홉 개 꺼냈잖아. 우린 여덟 명인데.
 
-024. ROSE: The eleventh plate goes at the end of the table, next to John's chair, where nobody sits.
-    로즈: 열한 번째 접시는 식탁 끝에 놓는 거야. 존 의자 옆에. 아무도 안 앉는 자리.
+024. ROSE: The ninth plate goes at the end of the table, next to John's chair, where nobody sits.
+    로즈: 아홉 번째 접시는 식탁 끝에 놓는 거야. 존 의자 옆에. 아무도 안 앉는 자리.
 
 025. ZOE: Is it for Grandpa? He already has a chair that nobody sits in.
     조이: 할아버지 거야? 할아버지는 아무도 안 앉는 의자가 벌써 있잖아.

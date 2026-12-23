@@ -185,8 +185,8 @@
 057. DAN: You already know about that? About Frank and Ray in 1991?
     댄: 그것까지 벌써 아세요? 1991년의 프랭크랑 레이 얘기까지요?
 
-058. NAVARRO: I've read every page, Mr. Reardon, including the part where he signed out a ten-dollar parking space in 2011. I know a lot of things. Go downstairs and tell him the lab said the name first.
-    나바로: 전 모든 페이지를 읽었어요, 레이든 변호사님. 2011년에 10달러짜리 주차 공간 쓴다고 서명한 부분까지요. 많은 걸 알아요. 내려가서 그분께 감식실이 이름을 먼저 말했다고 전하세요.
+058. NAVARRO: I've read every page, Mr. Reardon, including the part where he asked for a new partner in 1996. I know a lot of things. Go downstairs and tell him the lab said the name first.
+    나바로: 전 모든 페이지를 읽었어요, 레이든 변호사님. 1996년에 파트너를 바꿔 달라고 요청한 부분까지요. 많은 걸 알아요. 내려가서 그분께 감식실이 이름을 먼저 말했다고 전하세요.
 
 059. AISHA: Dan, can I say one fact and one feeling, in that order?
     아이샤: 댄, 사실 하나랑 감정 하나 말해도 돼요? 그 순서로요?
@@ -278,8 +278,8 @@
 088. DAN: Frank, are you okay? You haven't moved at all.
     댄: 프랭크, 괜찮아요? 전혀 안 움직이시네요.
 
-089. FRANK: No, yes, I don't know. I'm sixty-two years old, sitting in a car on 26th Street, and I feel like I'm twenty-eight, in a car under the Bruckner, signing something I didn't see.
-    프랭크: 아니. 응. 모르겠어. 난 예순둘이고 26번가 차 안에 앉아 있는데, 스물여덟 살로 돌아가서 브루크너 고가 밑 차 안에서 보지도 않은 걸 서명하는 기분이야.
+089. FRANK: No, yes, I don't know. I'm sixty-two years old, sitting in a car on 26th Street, and I feel like I'm twenty-six, in a car under the Bruckner, signing something I didn't see.
+    프랭크: 아니. 응. 모르겠어. 난 예순둘이고 26번가 차 안에 앉아 있는데, 스물여섯 살로 돌아가서 브루크너 고가 밑 차 안에서 보지도 않은 걸 서명하는 기분이야.
 
 090. DAN: But you're not that man anymore, Frank, and you know it.
     댄: 하지만 이제 그 사람 아니잖아요, 프랭크. 아시잖아요.
