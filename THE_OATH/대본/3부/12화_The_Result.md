@@ -7,7 +7,7 @@
 > - 배경: 맨해튼 이스트 26번가 시 검시관실(OCME) 법의생물학과 회의실(11월 4일 목 오전 10시) → OCME 앞 인도와 프랭크의 차(오전 11시 30분) → 애버내시 센터(오후 3시~5시, 창문은 새 유리). 2027년 11월 초.
 > - 등장인물: Dr. Nadia Petrovic, ADA Philip Tran, Dan, Aisha, Investigator Pagán, Celia Navarro(지검 유죄판결 재검토팀장, 새 단역), Frank, Hector Ruiz(전화, 새 단역), Ruth, June, Marisol, Loretta(전화), Eli(전화), Rebecca Stone(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "single-source profile", "excluded", "match", "hit", "CODIS", "confirmation sample", "one in a quadrillion", "reinvestigation", "consent to vacate", "We were wrong.", "I owe you a letter."
+> - 이번 화의 핵심 표현: "single-source profile", "excluded", "match", "hit", "confirmation sample", "one in a quadrillion", "reinvestigation", "file jointly", "dorsal", "We were wrong.", "I owe you a letter."
 > - 복선/연결: 모자 땀받이·머리카락 = 같은 남성, 일라이·레이 배제 · 주 데이터베이스 일치 — 앤드리 서턴(→3부 15화) · 교정국 기록: 오른손 별 문신 · CIU 재수사 착수, 동의 여부 수 주 내(→3부 14·15화) · 프랭크가 헥터 루이스에게 전화 · 레베카 스톤의 첫 전화(→3부 13화)
 
 ---
@@ -20,7 +20,7 @@
 002. TRAN: Doctor, before you start, I asked someone else to join us.
     트랜: 박사님, 시작하시기 전에 한 분 더 모셨어요.
 
-003. DAN: Who did you invite, Mr. Tran, and why didn't you tell us?
+003. DAN: Who did you invite, Mr. Tran? And why didn't you tell us?
     댄: 누굴 초대하셨어요, 트랜 검사님? 왜 저희한테 말 안 하셨어요?
 
 004. TRAN: I invited Celia Navarro, the chief of the Conviction Integrity Unit. I told you in July I'd walk the hat down the hall, so I decided to bring the hall to the hat.
@@ -29,10 +29,10 @@
 005. AISHA: Mr. Tran, does that mean you already know the result?
     아이샤: 트랜 검사님, 그럼 결과를 이미 아신다는 거예요?
 
-006. TRAN: No, it means I'm ready for both answers, and if it's Eli's DNA, she leaves in five minutes.
+006. TRAN: No, it means I'm ready for both answers. If it's Eli's DNA, she leaves in five minutes.
     트랜: 아니요. 둘 중 어떤 답이든 준비됐다는 뜻이에요. 일라이 DNA면 그분은 5분 만에 나갈 거예요.
 
-007. NAVARRO: I'm here, and I'm sorry, because the elevator in this building is a philosophy. I'm Celia Navarro, and Mr. Reardon, I've read your motion twice. Doctor, go ahead.
+007. NAVARRO: I'm here, and I'm sorry. The elevator in this building is a philosophy. I'm Celia Navarro, and Mr. Reardon, I've read your motion twice. Doctor, go ahead.
     나바로: 왔어요. 죄송해요. 이 건물 엘리베이터는 철학이에요. 셀리아 나바로입니다. 레이든 변호사님, 신청서 두 번 읽었어요. 박사님, 시작하세요.
 
 008. PETROVIC: I'll give you the results first, then explain them in plain English.
@@ -65,23 +65,23 @@
 017. TRAN: Doctor, our position has been that a hat on a sidewalk could belong to anyone. Do we know who this man is?
     트랜: 박사님, 저희 입장은 보도 위 모자는 누구 것이든 될 수 있다는 거였어요. 이 남자가 누군지 압니까?
 
-018. PETROVIC: That's item four, because Judge Delgado's order allowed a search of the state DNA databank if we found a foreign profile, and we ran it on Monday.
+018. PETROVIC: That's item four. Judge Delgado's order allowed a search of the state DNA databank if we found a foreign profile, and we ran it on Monday.
     페트로비치: 그게 4번 항목이에요. 델가도 판사 명령에 외부 프로필이 나오면 주 DNA 데이터베이스를 검색할 수 있게 돼 있었어요. 월요일에 돌렸어요.
 
 019. NAVARRO: And?
     나바로: 그래서요?
 
-020. PETROVIC: We got a hit, one match, a man convicted in 2013 of armed robbery, whose profile entered the databank at sentencing.
+020. PETROVIC: We got a hit, one match: a man convicted in 2013 of armed robbery, whose profile entered the databank at sentencing.
     페트로비치: 일치가 나왔어요. 한 건. 2013년 무장강도로 유죄 판결을 받은 남자예요. 선고 때 프로필이 데이터베이스에 들어갔어요.
 
 021. AISHA: A hit means the computer found a match, a real person.
     아이샤: 일치라는 건 컴퓨터가 맞는 사람을 찾았다는 거예요. 실존 인물이요.
 
-022. PETROVIC: Exactly, and the name is Andre Sutton, born in 1982, and currently at Eastfield Correctional Facility.
-    페트로비치: 맞아요. 이름은 앤드레 서튼. 1982년생. 현재 이스트필드 교도소에 있어요.
+022. PETROVIC: Exactly. The name is Andre Sutton, born in 1982, currently at Eastfield Correctional Facility.
+    페트로비치: 맞아요. 이름은 앤드리 서턴. 1982년생. 현재 이스트필드 교도소에 있어요.
 
 023. DAN: Andre Sutton.
-    댄: 앤드레 서튼.
+    댄: 앤드리 서턴.
 
 024. TRAN: You don't sound surprised, Mr. Reardon, not even a little.
     트랜: 안 놀라시네요, 레이든 변호사님. 조금도요.
@@ -95,11 +95,11 @@
 027. DAN: Our investigator made a rule. Nobody says the name until the lab says it first. If we'd said "Sutton," and then the lab said "Sutton," you'd have told the judge we steered it.
     댄: 저희 조사관이 규칙을 세웠어요. 감식실이 먼저 말하기 전엔 아무도 그 이름을 말하지 않는다. 저희가 "서턴"이라고 하고 감식실이 "서턴"이라고 했으면, 검사님은 판사님께 저희가 몰아갔다고 하셨겠죠.
 
-028. TRAN: I would have, so that's a smart rule, annoying but smart.
+028. TRAN: I would have. That's a smart rule, annoying but smart.
     트랜: 그랬겠죠. 똑똑한 규칙이네요. 짜증 나지만 똑똑해요.
 
-029. NAVARRO: There's more, because Mrs. Ward wrote to this office about Andre Sutton in April 2012, before the trial.
-    나바로: 더 있어요. 워드 부인이 2012년 4월, 재판 전에 앤드레 서튼에 대해 우리 검찰청에 편지를 썼어요.
+029. NAVARRO: There's more. Mrs. Ward wrote to this office about Andre Sutton in April 2012, before the trial.
+    나바로: 더 있어요. 워드 부인이 2012년 4월, 재판 전에 앤드리 서턴에 대해 우리 검찰청에 편지를 썼어요.
 
 030. DAN: And got a form letter back. "Thank you for your interest."
     댄: 그리고 양식 편지를 받았죠. "관심 가져 주셔서 감사합니다."
@@ -110,10 +110,10 @@
 032. PETROVIC: Before anyone goes further, one scientific point. A databank hit is a strong lead. It's not the final word. We need a confirmation sample. A fresh cheek swab from Mr. Sutton, taken under a court order and tested here.
     페트로비치: 더 나가기 전에 과학적인 점 하나요. 데이터베이스 일치는 강력한 단서예요. 최종 결론은 아니고요. 확인 시료가 필요해요. 법원 명령으로 서턴 씨에게서 새로 채취한 구강 면봉을 여기서 감정해야 해요.
 
-033. AISHA: Why do that, if the computer already matched him? Why test again?
+033. AISHA: Why, if the computer already matched him? Why test again?
     아이샤: 왜요? 컴퓨터가 이미 일치를 찾았는데 왜 또 검사해요?
 
-034. PETROVIC: Because databanks can have errors, like a label, a typo, or a sample switched in 2013, and you've already seen what a temp with wet paper can do. We confirm with a new sample, and then it's solid.
+034. PETROVIC: Because databanks can have errors, like a mislabel, a typo, or a sample switched in 2013. And you've already seen what a temp with wet paper can do. We confirm with a new sample, and then it's solid.
     페트로비치: 데이터베이스에도 오류가 있을 수 있거든요. 라벨, 오타, 2013년에 바뀐 시료. 젖은 서류 든 임시직이 뭘 할 수 있는지 이미 보셨잖아요. 새 시료로 확인해야 확실해져요.
 
 035. DAN: And how solid would the result be after that?
@@ -125,7 +125,7 @@
 037. AISHA: A quadrillion is a one with fifteen zeros after it.
     아이샤: 천조는 1 뒤에 0이 열다섯 개예요.
 
-038. PAGAN: I'm writing that down, fifteen zeros, because Mr. Tran will want that.
+038. PAGAN: I'm writing that down: fifteen zeros. Mr. Tran will want that.
     파간: 적을게요. 0이 열다섯 개. 트랜 검사님이 원하실 거예요.
 
 039. NAVARRO: Phil, and Mr. Reardon, here's what's going to happen, and I want to say it clearly in this room, while the doctor is a witness.
@@ -137,7 +137,7 @@
 041. DAN: In July, Mr. Tran told me you don't review cases in litigation.
     댄: 7월에 트랜 검사님은 소송 중인 사건은 재검토 안 한다고 하셨는데요.
 
-042. NAVARRO: Mr. Tran also said we'd look if something new came in, and something new came in, a hat with fifteen zeros.
+042. NAVARRO: Mr. Tran also said we'd look if something new came in, and something new came in: a hat with fifteen zeros.
     나바로: 새로운 게 들어오면 본다고도 했죠. 새로운 게 들어왔어요. 0이 열다섯 개 달린 모자요.
 
 043. DAN: How long will all of that take, Ms. Navarro?
@@ -149,7 +149,7 @@
 045. DAN: That's our rule too at the center, Ms. Navarro.
     댄: 그거 저희 센터 규칙이기도 해요, 나바로 팀장님.
 
-046. NAVARRO: I know, because Ruth Abernathy taught it to me in 2004, when I was her intern for one summer. She told me I'd make a good prosecutor if I ever learned to say "We were wrong."
+046. NAVARRO: I know. Ruth Abernathy taught it to me in 2004, when I was her intern for one summer. She told me I'd make a good prosecutor if I ever learned to say "We were wrong."
     나바로: 알아요. 2004년에 루스 애버내시가 가르쳐 줬어요. 한여름 동안 그분 인턴이었거든요. "우리가 틀렸다"고 말하는 법을 배우면 좋은 검사가 될 거라고 하셨어요.
 
 047. DAN: Did you learn it? To say "We were wrong"?
@@ -161,19 +161,19 @@
 049. TRAN: Mr. Reardon, can I say something, not as the People, but as Phil?
     트랜: 레이든 변호사님, 한마디 해도 될까요? 검찰로서가 아니라 필로서요.
 
-050. DAN: Go ahead, Phil, because I'm listening to both of you.
+050. DAN: Go ahead, Phil. I'm listening to both of you.
     댄: 말씀하세요, 필. 두 분 다 듣고 있어요.
 
 051. TRAN: I sat in that courtroom in 2012 as a student and took notes, and I wrote "clean case" in the margin. I still have the notebook.
-    트랜: 2012년에 학생으로 그 법정에 앉아서 메모했어요. 여백에 "깨끗한 사건"이라고 썼죠. 그 노트 아직 갖고 있어요.
+    트랜: 2012년에 학생으로 그 법정에 앉아서 메모했어요. 여백에 "깔끔한 사건"이라고 썼죠. 그 노트 아직 갖고 있어요.
 
 052. DAN: What are you going to do with it now, Mr. Tran?
     댄: 이제 그걸 어떻게 하실 거예요?
 
 053. TRAN: I'll keep it on my desk next to my bar certificate, so I remember what "clean" looks like from the outside.
-    트랜: 책상에 둘 거예요. 변호사 자격증 옆에요. "깨끗하다"는 게 밖에서 보면 어떤지 기억하려고요.
+    트랜: 책상에 둘 거예요. 변호사 자격증 옆에요. "깔끔하다"는 게 밖에서 보면 어떤지 기억하려고요.
 
-054. PETROVIC: There's one more thing, because the judge asked about the tattoo, and DNA can't tell you that, so you'll need prison records.
+054. PETROVIC: There's one more thing. The judge asked about the tattoo, and DNA can't tell you that, so you'll need prison records.
     페트로비치: 하나 더요. 판사님이 문신에 대해 물으셨는데 DNA로는 그건 알 수 없어요. 교도소 기록이 필요해요.
 
 055. DAN: Our investigator is downstairs. He's already working on it.
@@ -182,16 +182,16 @@
 056. NAVARRO: That must be the famous investigator, Frank DeLuca, Ray Kowalski's old partner.
     나바로: 그 유명한 조사관이군요. 프랭크 델루카. 레이 코왈스키의 옛 파트너.
 
-057. DAN: You know about that already, about Frank and Ray in 1991?
+057. DAN: You already know about that? About Frank and Ray in 1991?
     댄: 그것까지 벌써 아세요? 1991년의 프랭크랑 레이 얘기까지요?
 
-058. NAVARRO: I've read every page, Mr. Reardon, including the part about him signing out a ten-dollar parking space in 2011, so I know a lot of things. Go downstairs and tell him the lab said the name first.
-    나바로: 전 모든 페이지를 읽었어요, 레이든 변호사님. 2011년에 10달러짜리 주차 공간 쓴다고 서명한 부분까지요. 많은 걸 알아요. 내려가서 그분께 연구소가 이름을 먼저 말했다고 전하세요.
+058. NAVARRO: I've read every page, Mr. Reardon, including the part where he signed out a ten-dollar parking space in 2011. I know a lot of things. Go downstairs and tell him the lab said the name first.
+    나바로: 전 모든 페이지를 읽었어요, 레이든 변호사님. 2011년에 10달러짜리 주차 공간 쓴다고 서명한 부분까지요. 많은 걸 알아요. 내려가서 그분께 감식실이 이름을 먼저 말했다고 전하세요.
 
 059. AISHA: Dan, can I say one fact and one feeling, in that order?
     아이샤: 댄, 사실 하나랑 감정 하나 말해도 돼요? 그 순서로요?
 
-060. DAN: In that order, Aisha, because that's how you always do it.
+060. DAN: In that order, Aisha. That's how you always do it.
     댄: 그 순서로요, 아이샤. 늘 그렇게 하잖아요.
 
 061. AISHA: The fact is that Eli Ward did not wear that hat. The feeling is that I need to go to the bathroom and cry for exactly four minutes, like the lineup.
@@ -200,7 +200,7 @@
 062. DAN: Take four minutes, Aisha. Take five if you need them.
     댄: 4분 써요, 아이샤. 필요하면 5분 써요.
 
-063. AISHA: Four minutes is enough, Dan, because I'm very efficient about crying.
+063. AISHA: Four minutes is enough, Dan. I'm very efficient about crying.
     아이샤: 4분이면 돼요, 댄. 전 우는 것도 아주 효율적이거든요.
 
 064. PETROVIC: Unofficially, Mr. Reardon, when I saw the hair under the microscope, the root was still perfect after sixteen years in a box, as if it was waiting.
@@ -209,10 +209,10 @@
 065. DAN: Sergeant Mulvaney's father said evidence is a promise to someone you'll never meet.
     댄: 멀베이니 경사 아버지가 증거는 평생 못 만날 누군가와의 약속이라고 했대요.
 
-066. PETROVIC: Then somebody kept the promise, not me, because I just read it out loud.
+066. PETROVIC: Then somebody kept the promise, and it wasn't me. I just read it out loud.
     페트로비치: 그럼 누군가 약속을 지킨 거네요. 제가 아니라요. 전 그냥 소리 내서 읽었을 뿐이에요.
 
-067. DAN: That's what Ruth says lawyers are for, reading out loud.
+067. DAN: That's what Ruth says lawyers are for: reading out loud.
     댄: 루스는 변호사가 그러라고 있는 거래요. 소리 내서 읽으라고.
 
 068. PETROVIC: Then maybe we're in the same business, you and I.
@@ -224,7 +224,7 @@
 070. DAN: "Jointly" is a new word for us, Mr. Tran, and I like it.
     댄: "공동으로"는 저희한텐 새 단어네요, 트랜 검사님. 마음에 들어요.
 
-071. FRANK: Get in, because it's freezing, and tell me in the car, since I don't want to hear it on a sidewalk.
+071. FRANK: Get in, it's freezing. Tell me in the car, since I don't want to hear it on a sidewalk.
     프랭크: 타. 춥다. 차에서 말해. 보도에서 듣고 싶진 않아.
 
 072. DAN: Frank.
@@ -234,13 +234,13 @@
     프랭크: 그냥 쉽게 말해.
 
 074. DAN: One man wore the hat, not Eli and not Ray, and the databank found a match on Monday. The lab said the name first, and it's Andre Sutton.
-    댄: 모자는 한 남자가 썼어요. 일라이도 레이도 아니에요. 월요일에 데이터베이스에서 일치가 나왔어요. 연구소가 이름을 먼저 말했어요. 앤드레 서튼이에요.
+    댄: 모자는 한 남자가 썼어요. 일라이도 레이도 아니에요. 월요일에 데이터베이스에서 일치가 나왔어요. 감식실이 이름을 먼저 말했어요. 앤드리 서턴이에요.
 
-075. FRANK: The lab said it first, not us and not Loretta, but the lab.
-    프랭크: 연구소가 먼저 말했다. 우리도 아니고 로레타도 아니고, 연구소가.
+075. FRANK: The lab said it first. Not us, not Loretta, but the lab.
+    프랭크: 감식실이 먼저 말했다. 우리도 아니고 로레타도 아니고, 감식실이.
 
 076. DAN: The lab said it first, and Tran brought the head of the Conviction Integrity Unit, who's opening a full reinvestigation today.
-    댄: 연구소가 먼저 말했어요. 그리고 트랜이 유죄판결 재검토팀장을 데려왔어요. 오늘 전면 재수사를 시작한대요.
+    댄: 감식실이 먼저 말했어요. 그리고 트랜이 유죄판결 재검토팀장을 데려왔어요. 오늘 전면 재수사를 시작한대요.
 
 077. FRANK: Okay.
     프랭크: 알았어.
@@ -248,20 +248,20 @@
 078. DAN: Okay?
     댄: 알았다고요?
 
-079. FRANK: Okay is the face that doesn't run. You taught me that one in July. Give me a minute. I'm going to look at the steering wheel for a minute.
-    프랭크: "그래"는 도망 안 가는 표정이야. 7월에 네가 가르쳐 줬잖아. 1분만 줘. 1분 동안 핸들 좀 쳐다볼게.
+079. FRANK: Okay is the face that doesn't run. I told you that in July. Give me a minute. I'm going to look at the steering wheel for a minute.
+    프랭크: "알겠어요"는 도망 안 가는 얼굴이야. 7월에 내가 말했잖아. 1분만 줘. 1분 동안 핸들 좀 쳐다볼게.
 
 080. DAN: Take your time, Frank.
     댄: 천천히 하세요, 프랭크.
 
-081. FRANK: Don't say that, because Tasha's right, so don't ever say that again.
+081. FRANK: Don't say that. Tasha's right, so don't ever say that again.
     프랭크: 그 말 하지 마. 타샤 말이 맞아. 다신 그 말 하지 마.
 
 082. DAN: Sorry, I forgot, and I won't say it again.
     댄: 죄송해요, 깜빡했어요. 다신 안 할게요.
 
-083. FRANK: Here, my friend in records called back an hour ago with Sutton's intake form from 2013, under scars, marks, and tattoos.
-    프랭크: 여기. 기록과 친구가 한 시간 전에 다시 전화했어. 2013년 서튼 입소 서류야. 흉터, 표식, 문신 항목.
+083. FRANK: Here. My friend in records called back an hour ago with Sutton's intake form from 2013, under scars, marks, and tattoos.
+    프랭크: 여기. 기록과 친구가 한 시간 전에 다시 전화했어. 2013년 서턴 입소 서류야. 흉터, 표식, 문신 항목.
 
 084. DAN: Read it to me, Frank, slowly, the way it's written.
     댄: 읽어 줘요, 프랭크. 천천히, 쓰인 그대로요.
@@ -275,7 +275,7 @@
 087. FRANK: A fifteen-year-old girl saw that star for one second, sixteen years ago. And she got the color right. Ray had her for three days, and she still got the color right.
     프랭크: 열다섯 살 여자애가 16년 전에 그 별을 1초 봤어. 그런데 색깔까지 맞혔어. 레이가 사흘이나 그 애를 붙잡고 있었는데도 색깔을 맞혔다고.
 
-088. DAN: Frank, are you okay, because you haven't moved at all?
+088. DAN: Frank, are you okay? You haven't moved at all.
     댄: 프랭크, 괜찮아요? 전혀 안 움직이시네요.
 
 089. FRANK: No, yes, I don't know. I'm sixty-two years old, sitting in a car on 26th Street, and I feel like I'm twenty-eight, in a car under the Bruckner, signing something I didn't see.
@@ -284,14 +284,14 @@
 090. DAN: But you're not that man anymore, Frank, and you know it.
     댄: 하지만 이제 그 사람 아니잖아요, 프랭크. 아시잖아요.
 
-091. FRANK: No, I'm not, because this time I saw it. Dan, I'm going to make a phone call, and you're going to sit there and not say anything.
+091. FRANK: No, I'm not. This time I saw it. Dan, I'm going to make a phone call, and you're going to sit there and not say anything.
     프랭크: 그래, 아니지. 이번엔 내가 봤어. 댄, 전화 한 통 할게. 넌 거기 앉아서 아무 말도 하지 마.
 
 092. DAN: Who are you calling, Frank? It's a work day.
     댄: 누구한테 전화하는데요, 프랭크? 평일인데.
 
-093. FRANK: A body shop on Westchester Avenue. I've had the number in my phone since August. Ray gave me the idea. He looked him up. I'm going to call him.
-    프랭크: 웨스트체스터 애비뉴의 차 정비소. 8월부터 번호를 휴대폰에 넣어 뒀어. 레이 덕에 생각났지. 걔가 찾아봤잖아. 난 전화를 할 거야.
+093. FRANK: A body shop on Westchester Avenue. I've had the number in my phone since August, and Ray gave me the idea, since he looked him up.
+    프랭크: 웨스트체스터 애비뉴의 차 정비소. 8월부터 번호를 휴대폰에 넣어 뒀어. 레이 덕에 생각났지. 걔가 찾아봤잖아.
 
 094. HECTOR: Ruiz Auto Body, Hector speaking.
     헥터: 루이스 정비소, 헥터입니다.
@@ -314,64 +314,64 @@
 100. HECTOR: It was four years, Detective, and my mother died while I was inside.
     헥터: 4년이었어요, 형사님. 내가 안에 있는 동안 어머니가 돌아가셨어요.
 
-101. FRANK: I know, and I'm sorry, because that's what the letter says, although it says it badly, since I was thirty-three. I'll read it to you anyway.
+101. FRANK: I know, and I'm sorry. That's what the letter says, although it says it badly, since I was thirty-three. I'll read it to you anyway.
     프랭크: 압니다. 죄송합니다. 편지에 그게 쓰여 있어요. 서툴게요. 서른셋이었으니까. 그래도 읽어 드릴게요.
 
-102. HECTOR: Come on Saturday, because I close at two, and don't bring a lawyer.
+102. HECTOR: Come on Saturday. I close at two. And don't bring a lawyer.
     헥터: 토요일에 와요. 2시에 문 닫아요. 변호사는 데려오지 말고.
 
 103. FRANK: No lawyer, Mr. Ruiz, just me and the letter.
     프랭크: 변호사 없이요, 루이스 씨. 저랑 편지만요.
 
-104. HECTOR: And Detective, bring coffee, black, because I'm not making you any.
+104. HECTOR: And Detective, bring coffee, black. I'm not making you any.
     헥터: 그리고 형사님, 커피 가져와요. 블랙으로. 난 안 타 줄 거니까.
 
-105. FRANK: Black it is, Mr. Ruiz, and I'll bring it on Saturday.
+105. FRANK: Black it is, Mr. Ruiz. I'll bring it on Saturday.
     프랭크: 블랙으로요, 루이스 씨. 토요일에 가져갈게요.
 
 106. DAN: Frank.
     댄: 프랭크.
 
-107. FRANK: Don't say anything, because I told you, not a word.
+107. FRANK: Don't say anything. I told you, not a word.
     프랭크: 아무 말도 하지 마. 말했잖아. 한마디도.
 
 108. DAN: Okay.
     댄: 알았어요.
 
-109. FRANK: That's the face, good. Now let's go to the Bronx, because Ruth should hear it from you, not from a text.
+109. FRANK: That's the face, good. Now let's go to the Bronx. Ruth should hear it from you, not from a text.
     프랭크: 그 얼굴이야. 좋아. 이제 브롱크스로 가자. 루스는 문자 말고 너한테 직접 들어야 해.
 
 110. DAN: She'll want to hear it sitting in the spring chair.
     댄: 용수철 의자에 앉아서 듣고 싶어 하실 거예요.
 
-111. MARISOL: The new window works, and it closes all the way, but I don't trust it.
+111. MARISOL: The new window works. It closes all the way, but I don't trust it.
     마리솔: 새 창문 잘 돼요. 끝까지 닫혀요. 근데 못 믿겠어요.
 
-112. DAN: Where's Ruth this afternoon, Marisol, and is she feeling okay?
+112. DAN: Where's Ruth this afternoon, Marisol? Is she feeling okay?
     댄: 마리솔, 루스 오늘 오후에 어디 계세요? 괜찮으세요?
 
 113. MARISOL: In the spring chair. She said she knew from your footsteps on the stairs. She said, "He's walking like a man with good news who's afraid to drop it."
     마리솔: 용수철 의자에요. 계단 발소리로 알았대요. "좋은 소식을 떨어뜨릴까 봐 겁내는 남자처럼 걷네."라고 하셨어요.
 
-114. RUTH: Well? Say it plain, because I don't have time for suspense anymore.
+114. RUTH: Well? Say it plain. I don't have time for suspense anymore.
     루스: 그래서? 쉽게 말해. 나 이제 뜸 들일 시간 없어.
 
-115. DAN: The hat isn't Eli's, because one man wore it, and the databank matched him to Andre Sutton, who has a five-point star on his right hand. The DA's opening a full reinvestigation, and Celia Navarro, your old intern, says hello.
-    댄: 모자는 일라이 것이 아니에요. 한 남자가 썼고, 데이터베이스에서 앤드레 서튼으로 일치했어요. 오른손에 꼭짓점 다섯 개짜리 별이 있대요. 검찰이 전면 재수사를 시작하고, 루스 인턴이었던 셀리아 나바로가 안부 전하래요.
+115. DAN: The hat isn't Eli's. One man wore it, and the databank matched him to Andre Sutton, who has a five-point star on his right hand. The DA's opening a full reinvestigation, and Celia Navarro, your old intern, says hello.
+    댄: 모자는 일라이 것이 아니에요. 한 남자가 썼고, 데이터베이스에서 앤드리 서턴으로 일치했어요. 오른손에 꼭짓점 다섯 개짜리 별이 있대요. 검찰이 전면 재수사를 시작하고, 루스 인턴이었던 셀리아 나바로가 안부 전하래요.
 
 116. RUTH: Celia, from 2004. She was terrible at filing and wonderful at arguing, so I told her to go be a prosecutor, because someone had to.
     루스: 셀리아. 2004년. 서류 정리는 끔찍하고 논쟁은 훌륭했지. 그래서 검사가 되라고 했어. 누군가는 해야 하니까.
 
-117. JUNE: Okay, so here's the headline. No, I'm not writing a headline, I'm going to sit on the floor.
+117. JUNE: Okay, so here's the headline. No, I'm not writing a headline. I'm going to sit on the floor.
     준: 자, 헤드라인은... 아니요. 헤드라인 안 쓸래요. 바닥에 앉을래요.
 
-118. RUTH: Sit on the floor, June, because floors are for good news. Dan, come closer, because I'm not going to shout, since I can't shout anymore.
+118. RUTH: Sit on the floor, June. Floors are for good news. Dan, come closer. I'm not going to shout, since I can't shout anymore.
     루스: 바닥에 앉아, 준. 바닥은 좋은 소식을 위한 거야. 댄, 가까이 와. 소리 안 지를 거야. 이제 못 질러.
 
 119. DAN: I'm right here, Ruth, and I'm listening to every word.
     댄: 여기 있어요, 루스. 한 마디도 안 놓치고 듣고 있어요.
 
-120. RUTH: This is where people say "I told you so," but I won't. I'll say something else, which is don't stop here.
+120. RUTH: This is where people say "I told you so," but I won't. I'll say something else: don't stop here.
     루스: 여기서 다들 "내가 그랬잖아"라고 하지. 난 안 해. 다른 말을 할게. 여기서 멈추지 마.
 
 121. DAN: What do you mean?
@@ -398,16 +398,16 @@
 128. DAN: Mrs. Ward, can you get Book One, the first blue one?
     댄: 워드 부인, 1권 좀 가져오실 수 있어요? 첫 번째 파란 거요.
 
-129. LORETTA: I don't need to get it, because I know what's on page twenty-two, March fourteenth, 2012. Say his name, because somebody official has to say his name.
+129. LORETTA: I don't need to get it. I know what's on page twenty-two, March fourteenth, 2012. Say his name. Somebody official has to say his name.
     로레타: 가져올 필요 없어요. 22쪽에 뭐가 있는지 알아요. 2012년 3월 14일. 그 이름을 말해 줘요. 공식적인 누군가가 그 이름을 말해야 해요.
 
-130. DAN: The lab said it today, Andre Sutton, because his DNA is on the hat, not Eli's.
-    댄: 오늘 연구소가 말했어요. 앤드레 서튼. 모자에 있는 건 그 사람 DNA예요. 일라이가 아니라요.
+130. DAN: The lab said it today: Andre Sutton. His DNA is on the hat, not Eli's.
+    댄: 오늘 감식실이 말했어요. 앤드리 서턴. 모자에 있는 건 그 사람 DNA예요. 일라이가 아니라요.
 
 131. LORETTA: It took sixteen years, fifteen books, and one red circle.
     로레타: 16년. 열다섯 권. 빨간 동그라미 하나.
 
-132. DAN: It was one red circle, and you found him first, Mrs. Ward, back in 2012.
+132. DAN: One red circle, and you found him first, Mrs. Ward, back in 2012.
     댄: 빨간 동그라미 하나였죠. 부인이 제일 먼저 찾으셨어요, 워드 부인. 2012년에요.
 
 133. LORETTA: I'm going to sit down now on the couch, the Yankees couch. Then I'm going to call Mae, then the whole church, and then I'm going to cry, in that order.
@@ -419,7 +419,7 @@
 135. LORETTA: I learned it from Ruth. Tell her it was worth the stamps.
     로레타: 루스한테 배웠어요. 우표값 할 만했다고 전해 줘요.
 
-136. MARISOL: Dan, Harlow is on line two, because a counselor set up a legal call, and Eli's on.
+136. MARISOL: Dan, Harlow is on line two. A counselor set up a legal call, and Eli's on.
     마리솔: 댄, 2번 라인에 할로예요. 상담사가 변호인 통화를 연결했대요. 일라이예요.
 
 137. ELI: Dan, they pulled me out of the law library, and the counselor said "your lawyer, urgent," but nobody says "urgent" in here unless somebody died.
@@ -440,16 +440,16 @@
 142. DAN: There's a match to a man with a star on his hand, and the DA's opening a full review, but Ruth says don't celebrate.
     댄: 일치가 나왔어요. 손에 별이 있는 남자요. 검찰이 전면 재검토를 시작해요. 근데 루스는 축하하지 말래요.
 
-143. ELI: I'm not celebrating, I'm counting, because I've been counting since I was nineteen, and now I know what number I'm counting to.
+143. ELI: I'm not celebrating. I'm counting. I've been counting since I was nineteen, and now I know what number I'm counting to.
     일라이: 축하 안 해요. 세고 있어요. 열아홉 살 때부터 세 왔어요. 이제 어디까지 세야 하는지 알겠네요.
 
 144. DAN: Eli, did you know him at all, this Andre Sutton?
-    댄: 일라이, 그 앤드레 서튼이라는 사람 조금이라도 알았어요?
+    댄: 일라이, 그 앤드리 서턴이라는 사람 조금이라도 알았어요?
 
-145. ELI: Everybody knew of him, an older guy from Morrisania who was scary, so we used to cross the street. I never talked to him once, but I guess I didn't have to, because he talked for me.
-    일라이: 다들 그 사람 얘긴 알았어요. 모리세이니아 출신 나이 많은 형이었는데 무서웠어요. 길을 건너서 피해 다녔죠. 한 번도 말 섞은 적 없어요. 그럴 필요도 없었나 봐요. 그 사람이 나 대신 말했으니까.
+145. ELI: Everybody knew of him. He was an older guy from Morrisania, and he was scary, so we used to cross the street. I never talked to him once, but I guess I didn't have to. He talked for me.
+    일라이: 다들 그 사람 얘긴 알았어요. 모리세니아 출신 나이 많은 형이었는데 무서웠어요. 길을 건너서 피해 다녔죠. 한 번도 말 섞은 적 없어요. 그럴 필요도 없었나 봐요. 그 사람이 나 대신 말했으니까.
 
-146. JUNE: Dan, my phone's ringing, and it's a reporter, Rebecca Stone from the Courier, who says she's heard "something about a hat."
+146. JUNE: Dan, my phone's ringing. It's a reporter, Rebecca Stone from the Courier, and she says she's heard "something about a hat."
     준: 댄, 제 전화요. 기자예요. 쿠리어의 레베카 스톤. "모자에 관한 뭔가"를 들었대요.
 
 147. DAN: How?
@@ -458,7 +458,7 @@
 148. JUNE: She won't say. She says she doesn't want the hat, she wants you, for a profile called "The man who left Park Avenue for the Bronx," and she's been working on it since June.
     준: 말 안 해요. 모자가 아니라 댄을 원한대요. 인물 기사요. "파크 애비뉴를 떠나 브롱크스로 간 남자." 6월부터 준비했대요.
 
-149. RUTH: Rebecca Stone is good, and she's not your friend, and she's not your enemy, she's a reporter. Talk to her carefully, Dan, because she'll find the parts you don't want her to find.
+149. RUTH: Rebecca Stone is good. She's not your friend, and she's not your enemy; she's a reporter. Talk to her carefully, Dan, because she'll find the parts you don't want her to find.
     루스: 레베카 스톤. 잘하는 기자야. 네 친구도 적도 아니야. 기자지. 얘기해, 댄. 조심해서. 네가 안 들켰으면 하는 부분을 찾아낼 거야.
 
 150. DAN: Which parts do you mean, Ruth, the firm or Eli?
@@ -485,4 +485,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 3부 13화. 기자 레베카 스톤의 인터뷰 '대형 로펌의 탈주자'. 그녀는 일라이보다 Castellan을 묻는다. 그리고 11월, 아마라 디알로의 망명 심리.
+- 3부 13화. 기자 레베카 스톤의 기사 '전향자'. 그녀는 일라이보다 Castellan을 묻는다. 그리고 11월, 아마라 디알로의 망명 심리.
