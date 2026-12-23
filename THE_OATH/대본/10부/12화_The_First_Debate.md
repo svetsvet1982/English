@@ -7,7 +7,7 @@
 > - 배경: 덴버 대학 토론장 대기실(2036년 9월 30일 화 저녁 6시 30분, 산악 시간) → 토론 무대(저녁 7시~8시 30분) → 같은 건물 스핀 룸과 호텔 스위트룸(같은 날 밤 10시~자정) → Athena Diner(10월 1일 수 오전 7시, 뉴욕). 초가을, 로키산맥의 첫 추위.
 > - 등장인물: Dan, Elena, Aisha, June, Owen Gallagher, Marty, Dev Kapoor, Agent Dana Whitfield, MODERATOR(레이철 린드홈, 새 단역), Gov. Lucas Brandt, AUDIENCE, Rebecca Stone, Rose(전화), Gus, Kevin
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "the moderator", "a rebuttal", "the coin toss", "a one-liner", "the spin room", "an instant poll", "a knockout", "win on points", "lose the room", "a bad night"
+> - 이번 화의 핵심 표현: "call the toss", "the moderator", "a rebuttal", "a one-liner", "know which room you're in", "an instant poll", "a knockout", "lose on points", "the spin room", "won on substance"
 > - 복선/연결: 11화 오언의 "세 번째 문장"·마티의 경고·"망치 파는 남자" · 14화 타운홀 반전 · 13화 케사 해협(10월 2일)
 
 ---
@@ -35,8 +35,8 @@
 007. OWEN: Senator, no binders go past this door, only a pen and blank paper.
     오언: 의원님, 이 문 너머로는 바인더 금지예요. 펜과 빈 종이만 돼요.
 
-008. DAN: I know the rule, Owen, because I read all forty pages.
-    댄: 규칙 알아요, 오언. 40쪽 다 읽었으니까요.
+008. DAN: I know the rule, Owen. I read all forty pages.
+    댄: 규칙 알아요, 오언. 40쪽 다 읽었어요.
 
 009. OWEN: I know you did, and that's exactly what scares me, Senator.
     오언: 다 읽으신 거 알아요. 그게 바로 무서운 거예요, 의원님.
@@ -53,7 +53,7 @@
 013. BRANDT: Second, and let the senator go first, because he's got more to say.
     브랜트: 나중에요. 의원님 먼저 하시죠. 하실 말이 더 많으시잖아요.
 
-014. MARTY: There it is, he's already doing it before the cameras are on. Kid, he just set the trap and told you where it is.
+014. MARTY: There it is. He's already doing it before the cameras are on. Kid, he just set the trap and told you where it is.
     마티: 저거 봐, 카메라 켜지기도 전에 벌써 하고 있어. 얘야, 방금 덫을 놓고 어디 있는지까지 알려 줬어.
 
 015. DAN: I can see the trap, Marty, clear as day.
@@ -74,11 +74,11 @@
 020. MODERATOR: Good evening from the University of Denver. Senator Reardon, the first question is yours.
     사회자: 덴버 대학에서 인사드립니다. 레이든 의원님, 첫 질문은 의원님께 드립니다.
 
-021. MODERATOR: Families are paying more for almost everything, so why should a voter trust you to bring costs down? You have two minutes.
+021. MODERATOR: Families are paying more for almost everything. Why should a voter trust you to bring costs down? You have two minutes.
     사회자: 가정들이 거의 모든 것에 더 많은 돈을 내고 있습니다. 왜 유권자들이 의원님께 물가를 낮출 거라고 믿어야 합니까? 2분입니다.
 
-022. DAN: Thank you, Rachel. There are three things, housing, health care, and energy, so let me take them one at a time.
-    댄: 고마워요, 레이철. 주거, 의료, 에너지 세 가지가 있으니 하나씩 하겠습니다.
+022. DAN: Thank you, Rachel. There are three things: housing, health care, and energy. Let me take them one at a time.
+    댄: 고마워요, 레이철. 주거, 의료, 에너지 세 가지가 있습니다. 하나씩 하겠습니다.
 
 023. OWEN: No, no, he said "one at a time," which means three answers.
     오언: 안 돼, 안 돼. "하나씩"이래. 대답이 세 개라는 거잖아.
@@ -110,7 +110,7 @@
 032. MODERATOR: The audience will please remain silent. Senator, would you like a thirty-second rebuttal?
     사회자: 방청객 여러분, 조용히 해 주십시오. 의원님, 30초 반론하시겠습니까?
 
-033. DAN: Yes. The governor says he'll cut Washington, but in Ohio in 2035, he cut rural hospitals by eighteen percent. That's not Washington, it's a hospital in a small town.
+033. DAN: Yes. The governor says he'll cut Washington, but in Ohio in 2035, he cut rural hospitals by eighteen percent. That's not Washington; it's a hospital in a small town.
     댄: 네. 주지사님은 워싱턴을 줄이겠다고 하시지만, 2035년 오하이오에서 시골 병원 예산을 18% 삭감하셨어요. 그건 워싱턴이 아니라 작은 마을의 병원이죠.
 
 034. DAN: And the fourth largest hospital system in his state reported that two emergency rooms reduced overnight staffing as a direct result of the cut, according to its own filing—
@@ -140,13 +140,13 @@
 042. AUDIENCE: Ha, not on television, he says!
     청중: 하, 텔레비전에선 안 읽었대!
 
-043. MODERATOR: Please, let's move to the next topic, which is health care. Senator Reardon, you've proposed what you call a "fire station" model for rural hospitals, so explain it in two minutes.
+043. MODERATOR: Please, let's move to the next topic, which is health care. Senator Reardon, you've proposed what you call a "fire station" model for rural hospitals. Please explain it in two minutes.
     사회자: 부탁드립니다, 다음 주제인 의료로 넘어가죠. 레이든 의원님, 시골 병원을 위한 이른바 "소방서" 모델을 제안하셨는데, 2분 안에 설명해 주십시오.
 
-044. DAN: A fire station doesn't get paid by the fire, it gets paid to be there.
+044. DAN: A fire station doesn't get paid by the fire. It gets paid to be there.
     댄: 소방서는 불 끈 횟수로 돈을 받는 게 아니라 거기 있는 것으로 받습니다.
 
-045. ELENA: Stop there, Danny, stop right there, because that's the whole thing.
+045. ELENA: Stop there, Danny, right there. That's the whole thing.
     엘레나: 거기서 멈춰, 대니, 바로 거기서. 그게 전부야.
 
 046. DAN: Under the current system, Medicaid and private insurers pay hospitals per procedure, which means a hospital that delivers ten babies a month loses money on every one of them.
@@ -161,7 +161,7 @@
 049. DAN: It would be funded partly by closing a tax provision on—
     댄: 재원은 일부를 다음 세법 조항을 폐지해서—
 
-050. MODERATOR: That's time, Senator, so it's over to you, Governor.
+050. MODERATOR: That's time, Senator. Governor, it's over to you.
     사회자: 시간입니다, 의원님. 주지사님께 넘기겠습니다.
 
 051. BRANDT: Folks, I asked my wife what a fire station model was, and she said, "Lucas, I think he wants to pay hospitals for sitting there." I said, "Carol, that's Washington."
@@ -170,11 +170,11 @@
 052. AUDIENCE: Ha, he says that's Washington!
     청중: 하, 그게 워싱턴이래!
 
-053. DAN: That's not what it is, because a fire station isn't sitting there, it's ready. There's a difference between sitting and being ready.
+053. DAN: That's not what it is. A fire station isn't sitting there; it's ready. There's a difference between sitting and being ready.
     댄: 그게 아닙니다. 소방서는 앉아 있는 게 아니라 준비돼 있는 거예요. 앉아 있는 것과 준비된 것은 다릅니다.
 
-054. MARTY: That's good, that's short, so now stop. Please stop.
-    마티: 좋아, 짧아. 이제 멈춰. 제발 멈춰.
+054. MARTY: That's good, and that's short. Now stop talking, please.
+    마티: 좋아, 짧아. 이제 그만 말해, 제발.
 
 055. DAN: And frankly, Governor, if your rural hospitals in Ohio had been ready in 2035, the two ER closures in Hocking and Meigs counties might not have happened. I have the numbers here—
     댄: 그리고 솔직히, 주지사님, 2035년에 오하이오 시골 병원들이 준비돼 있었다면, 호킹 카운티와 메이그스 카운티 응급실 두 곳의 폐쇄는 없었을지도 모릅니다. 여기 숫자가 있는데—
@@ -191,11 +191,11 @@
 059. AISHA: Sixty-one million people just watched a man make fun of a blank piece of paper, and it worked.
     아이샤: 6,100만 명이 방금 한 남자가 빈 종이를 놀리는 걸 봤는데, 그게 먹혔어요.
 
-060. MODERATOR: Let's move to national security and the Strait of Kessa. Governor Brandt, you go first this time. Valdoria has troops near the coast, so what would you do?
-    사회자: 국가 안보와 케사 해협으로 넘어가죠. 브랜트 주지사님, 이번엔 먼저 하십시오. 발도리아가 해안 근처에 병력을 두고 있는데, 어떻게 하시겠습니까?
+060. MODERATOR: Let's move to national security and the Strait of Kessa. Governor Brandt, you go first this time. Valdoria has troops near the coast. What would you do?
+    사회자: 국가 안보와 케사 해협으로 넘어가죠. 브랜트 주지사님, 이번엔 먼저 하십시오. 발도리아가 해안 근처에 병력을 두고 있습니다. 어떻게 하시겠습니까?
 
-061. BRANDT: Folks, bullies understand one thing. I'll keep our ships in the Strait, I'll stand with our allies, and I won't blink, and that's it, because it's simple.
-    브랜트: 여러분, 깡패는 한 가지만 알아요. 해협에 우리 함정을 두고, 동맹과 함께 서고, 눈 하나 깜짝 안 할 겁니다. 그게 다예요. 간단하니까요.
+061. BRANDT: Folks, bullies understand one thing. I'll keep our ships in the Strait, stand with our allies, and not blink. That's it, and it's simple.
+    브랜트: 여러분, 깡패는 한 가지만 알아요. 해협에 우리 함정을 두고, 동맹과 함께 서고, 눈 하나 깜짝 안 할 겁니다. 그게 다예요. 간단하죠.
 
 062. MODERATOR: Senator, it's your turn to answer the same question.
     사회자: 의원님, 같은 질문에 답하실 차례입니다.
@@ -206,8 +206,8 @@
 064. DAN: Noah Felton spent three hundred eighty-six days in Valdoria, and he came home because somebody kept a door open.
     댄: 노아 펠턴은 발도리아에서 386일을 보냈고, 누군가 문을 열어 뒀기 때문에 돌아왔습니다.
 
-065. MARTY: Felton is good, because that's a name. Stop there. Please, God, let him stop there.
-    마티: 펠턴, 좋아. 이름이잖아. 거기서 멈춰. 제발, 하느님, 거기서 멈추게 해 주세요.
+065. MARTY: Felton is good; that's a name. Please, God, let him stop right there.
+    마티: 펠턴, 좋아. 이름이잖아. 제발, 하느님, 거기서 멈추게 해 주세요.
 
 066. DAN: The Strait is twenty-two miles wide at its narrowest point, and about eleven percent of the region's grain moves through it, so any military action has to account for the shipping lanes, the—
     댄: 해협은 가장 좁은 곳이 22마일이고 그 지역 곡물의 약 11%가 그곳을 통과하니, 어떤 군사 행동이든 항로를 고려해야 하고, 또—
@@ -227,7 +227,7 @@
 071. OWEN: That's the one-liner they'll play for a week.
     오언: 저게 일주일 내내 틀어 댈 한 줄짜리 결정타예요.
 
-072. BRANDT: I'm not going to argue with the senator's numbers, because he's smarter than me, and I'll say that out loud. But you don't need to be the smartest man in the room, you need to know which room you're in.
+072. BRANDT: I'm not going to argue with the senator's numbers, because he's smarter than me, and I'll say that out loud. But you don't need to be the smartest man in the room. You need to know which room you're in.
     브랜트: 의원님 숫자를 두고 다투진 않겠습니다. 저보다 똑똑하시다는 거 소리 내서 말할게요. 하지만 방에서 제일 똑똑할 필요는 없어요. 지금 어느 방에 있는지 알아야 하죠.
 
 073. ELENA: Oh, Danny.
@@ -248,7 +248,7 @@
 078. MODERATOR: We have time for closing statements of ninety seconds each, and since Governor Brandt won the toss, he goes last. Senator Reardon, please begin.
     사회자: 각 90초씩 마무리 발언 시간이 있고, 동전 던지기에서 이기신 브랜트 주지사님이 마지막입니다. 레이든 의원님, 시작해 주십시오.
 
-079. DAN: Thank you, Rachel. Tonight I gave you a lot of numbers, because that's who I am, and I read everything. My father drove a bus, and he read the route map every morning, even after thirty years.
+079. DAN: Thank you, Rachel. Tonight I gave you a lot of numbers. That's who I am: I read everything. My father drove a bus, and he read the route map every morning, even after thirty years.
     댄: 고마워요, 레이철. 오늘 밤 숫자를 많이 드렸죠. 그게 저예요. 전 전부 읽어요. 아버지는 버스를 모셨는데, 30년이 지나도 매일 아침 노선도를 읽으셨어요.
 
 080. DAN: I believe the details matter. I believe a nurse in Pennsylvania who's watching eight patients tonight deserves a president who knows what her hospital's budget looks like.
@@ -257,7 +257,7 @@
 081. DAN: Let me say it plain. I'm not the simplest candidate, but I'm the one who's done the reading, and I'm asking you to trust that. Thank you.
     댄: 쉽게 말할게요. 전 가장 단순한 후보는 아니지만 공부를 해 온 후보예요. 그걸 믿어 달라고 부탁드립니다. 고맙습니다.
 
-082. OWEN: He didn't say a name, not one name in ninety seconds, because "a nurse" is not a name.
+082. OWEN: He didn't say a name, not one in ninety seconds. "A nurse" is not a name.
     오언: 이름을 안 말했어요. 90초 동안 하나도요. "간호사"는 이름이 아니에요.
 
 083. MODERATOR: Governor Brandt, you have ninety seconds for your closing statement.
@@ -272,7 +272,7 @@
 086. AUDIENCE: …
     청중: …
 
-087. MODERATOR: That concludes the first presidential debate, so thank you, gentlemen, and good night from Denver.
+087. MODERATOR: That concludes the first presidential debate. Thank you, gentlemen, and good night from Denver.
     사회자: 이것으로 첫 번째 대통령 후보 토론을 마칩니다. 두 분 감사합니다. 덴버에서 인사드렸습니다.
 
 088. BRANDT: Good debate, Senator. You read more than I did, so you'll beat me on the reading.
@@ -281,7 +281,7 @@
 089. DAN: Good debate, Governor, and you'll beat me on the watch.
     댄: 좋은 토론이었어요, 주지사님. 시계로는 절 이기시겠네요.
 
-090. BRANDT: Carol wrote that one too. Tell your wife she gave a great speech in Chicago, because Carol cried, but don't tell anybody.
+090. BRANDT: Carol wrote that one too. Tell your wife she gave a great speech in Chicago. Carol cried, but don't tell anybody that.
     브랜트: 그것도 캐럴이 썼어요. 사모님께 시카고 연설 훌륭했다고 전해 주세요. 캐럴이 울었거든요. 아무한테도 말하지 마요.
 
 091. DEV: Here's the instant poll of one thousand debate watchers on who won: Brandt has fifty-eight, Reardon thirty-one, and eleven percent call it a tie.
@@ -296,10 +296,10 @@
 094. DAN: And who knows more about the issues? Did anyone ask that?
     댄: 그럼 누가 현안을 더 잘 아는가는요? 그건 물어봤어요?
 
-095. DEV: That's you, at seventy-three, so you won the question that nobody uses to decide.
+095. DEV: That's you, at seventy-three. You won the question that nobody uses to decide.
     데브: 의원님이에요, 73. 아무도 결정할 때 안 쓰는 질문에서 이기셨어요.
 
-096. MARTY: Kid, this isn't a knockout, because a knockout is when you can't get up, and you can get up. But you lost on points, every round.
+096. MARTY: Kid, this isn't a knockout. A knockout is when you can't get up, and you can get up. But you lost on points, every round.
     마티: 얘야, 이건 KO가 아니야. KO는 일어날 수 없을 때인데 넌 일어날 수 있어. 근데 모든 라운드에서 판정패야.
 
 097. JUNE: The spin room is full, and everybody's waiting for you to come in and say you won.
@@ -314,61 +314,61 @@
 100. DAN: Then I'm going in there to say that I lost.
     댄: 그럼 내가 들어가서 졌다고 말할게.
 
-101. AISHA: Dan, no, you can't say that, because it'll be the only headline.
-    아이샤: 댄, 안 돼요. 그렇게 말하면 그게 유일한 헤드라인이 될 거예요.
+101. AISHA: No, Dan, you can't. If you say that, it'll be the only headline.
+    아이샤: 안 돼요, 댄. 그렇게 말하면 그게 유일한 헤드라인이 될 거예요.
 
 102. DAN: Aisha, everybody watched it, and sixty-one million people saw me lose. If I go in there and say I won, I'm the only person in America who doesn't know it.
     댄: 아이샤, 다들 봤어요. 6,100만 명이 내가 지는 걸 봤어요. 들어가서 이겼다고 하면 미국에서 그걸 모르는 사람은 나 하나예요.
 
-103. MARTY: He's right, so don't spin a loss this big, because people can smell it. Go in, say one sentence, and leave.
-    마티: 저 친구 말이 맞아. 이렇게 큰 패배는 포장하지 마. 사람들이 냄새 맡아. 들어가서 한 문장 하고 나와.
+103. MARTY: Aisha, he's right. Don't spin a loss this big; people can smell it. Go in, say one sentence, and leave.
+    마티: 아이샤, 저 친구 말이 맞아. 이렇게 큰 패배는 포장하지 마. 사람들이 냄새 맡아. 들어가서 한 문장 하고 나와.
 
 104. OWEN: One sentence, please, I'm begging you, just one.
     오언: 한 문장, 제발요, 빌게요, 딱 하나만요.
 
-105. REBECCA: Senator, it's Rebecca Stone. You came to the spin room yourself, so did you win?
+105. REBECCA: Senator, it's Rebecca Stone. You came to the spin room yourself. Did you win?
     레베카: 의원님, 레베카 스톤입니다. 스핀 룸에 직접 오셨는데, 이기셨나요?
 
-106. DAN: No. Governor Brandt won tonight, because he was better, and I'll be better in St. Louis.
-    댄: 아니요. 오늘 밤은 브랜트 주지사님이 더 잘하셔서 이겼습니다. 세인트루이스에선 제가 더 잘할 겁니다.
+106. DAN: No. Governor Brandt won tonight. He was better, and I'll be better in St. Louis.
+    댄: 아니요. 오늘 밤은 브랜트 주지사님이 이겼습니다. 그분이 더 잘했고, 세인트루이스에선 제가 더 잘할 겁니다.
 
 107. REBECCA: That's it? That's all you're going to say?
     레베카: 그게 다예요? 그것만 말씀하실 거예요?
 
-108. DAN: That's it, because I talked enough tonight.
+108. DAN: That's it. I talked enough tonight.
     댄: 그게 다예요. 오늘 밤 충분히 말했으니까요.
 
 109. REBECCA: And I can put that on the record, Senator?
     레베카: 그거 공개적으로 써도 되는 거죠, 의원님?
 
-110. DAN: It's on the record, Rebecca, so spell "better" right.
-    댄: 공개적으로요, 레베카. "더 잘"은 맞게 써 주세요.
+110. DAN: It's on the record, Rebecca. Just spell "better" right.
+    댄: 공개적으로요, 레베카. "더 잘"만 맞게 써 주세요.
 
 111. JUNE: Okay, so here's the headline: Rebecca's piece just posted as "Reardon: 'He Was Better.'" That's four words, and it's the shortest thing you said all night.
     준: 자, 헤드라인은 이거예요. 레베카 기사가 방금 "레이든: '그가 더 잘했다'"로 올라왔어요. 네 단어인데, 오늘 밤 하신 말 중 제일 짧아요.
 
-112. OWEN: And it was the best, because your best line tonight was in the spin room.
+112. OWEN: And it was the best thing you said. Your best line tonight came in the spin room.
     오언: 그리고 제일 좋았어요. 오늘 밤 최고의 대사가 스핀 룸에서 나왔네요.
 
-113. ELENA: Danny, back to the hotel now, because you're standing.
-    엘레나: 대니, 지금 호텔로 가. 서 있잖아.
+113. ELENA: Danny, you're standing up again. Let's get you back to the hotel.
+    엘레나: 대니, 또 서 있잖아. 이제 호텔로 가자.
 
-114. DAN: I'm sorry to all of you, because every one of you told me for two weeks: Owen, Marty, Elena, Zoe, the nurse in the dial group, and Gus.
+114. DAN: I'm sorry, all of you. Every one of you told me for two weeks: Owen, Marty, Elena, Zoe, the nurse in the dial group, and Gus.
     댄: 다들 미안해요. 2주 동안 한 명 한 명 다 말해 줬잖아요. 오언, 마티, 엘레나, 조이, 다이얼 그룹의 간호사, 거스까지.
 
-115. MARTY: Kid, sit down, because everybody loses one, and it's better to lose the first one than the last one.
-    마티: 얘야, 앉아. 다들 한 번은 져. 마지막 거보다 첫 번째 지는 게 나아.
+115. MARTY: Kid, sit down for a second. Everybody loses one, and it's better to lose the first one than the last one.
+    마티: 얘야, 잠깐 앉아. 다들 한 번은 져. 마지막 거보다 첫 번째 지는 게 나아.
 
 116. DAN: I heard every one of you, and I did it anyway. Every time he said "folks," I reached for a number, like a reflex.
     댄: 다 들었는데 그래도 그렇게 했어요. 그 사람이 "여러분" 할 때마다 반사작용처럼 숫자로 손을 뻗었어요.
 
-117. ELENA: That's what fear does, because it takes away the new thing you learned and gives you back the old thing you're good at.
+117. ELENA: That's what fear does. It takes away the new thing you learned and gives you back the old thing you're good at.
     엘레나: 두려움이 그래. 새로 배운 걸 빼앗고 원래 잘하던 옛것을 돌려주지.
 
 118. DAN: Is that a medical fact, or just something you believe?
     댄: 그거 의학적 사실이야, 아니면 그냥 당신 생각이야?
 
-119. ELENA: It's an emergency room fact, because a tired resident goes back to what she learned first, and you learned depositions first.
+119. ELENA: It's an emergency room fact. A tired resident goes back to what she learned first, and you learned depositions first.
     엘레나: 응급실 사실이지. 지친 레지던트는 처음 배운 걸로 돌아가는데, 당신은 증언 녹취를 처음 배웠잖아.
 
 120. ROSE: Danny, it's midnight in Queens, and I watched. Even Mrs. Pappas was quiet.
@@ -377,14 +377,14 @@
 121. DAN: Ma, I lost.
     댄: 엄마, 나 졌어.
 
-122. ROSE: I know you lost, because I have eyes. You stood up straight, but you didn't say it plain, so your father would say half, and half is a C.
-    로즈: 진 거 알아. 눈 있어. 넌 똑바로 섰지만 쉽게 말하진 않았어. 네 아버지라면 반이라고 했을 거고, 반은 C야.
+122. ROSE: I could see you lost with my own eyes. You stood up straight, but you didn't say it plain. Your father would call that half, and half is a C.
+    로즈: 진 거 내 눈으로 봤어. 넌 똑바로 섰지만 쉽게 말하진 않았어. 네 아버지라면 반이라고 했을 거고, 반은 C야.
 
-123. DAN: Isabel's mother gave me a C-plus last week, so you're tougher.
+123. DAN: Isabel's mother gave me a C-plus last week. You're tougher than she is.
     댄: 이사벨 어머니는 지난주에 C플러스 줬어. 엄마가 더 짜네.
 
-124. ROSE: Lupe is generous, but I'm Greek, so come home tomorrow. Eat first. Then we fight.
-    로즈: 루페는 후하지만 난 그리스 사람이야. 그러니 내일 집에 와. 먼저 먹어. 싸움은 그다음.
+124. ROSE: Lupe is generous, but I'm Greek, and I want you home tomorrow. Eat first. Then we fight.
+    로즈: 루페는 후하지만 난 그리스 사람이야. 내일 집에 와. 먼저 먹어. 싸움은 그다음.
 
 125. GUS: Senator, you lost.
     거스: 상원의원님, 졌네.
@@ -395,7 +395,7 @@
 127. GUS: You lost badly, and you looked like a man reading the menu out loud to the waiter.
     거스: 크게 졌어. 웨이터한테 메뉴판을 소리 내서 읽어 주는 남자 같았어.
 
-128. KEVIN: Gus, take it easy, because he flew all night.
+128. KEVIN: Gus, take it easy on him. He flew all night.
     케빈: 거스, 살살 해. 밤새 비행기 타고 왔어.
 
 129. GUS: Kevin, he's a grown man, so he can hear "badly," and so could his father. In 1980, during the strike, your father lost a vote at the union hall, and when he came in here I said "badly."
@@ -404,7 +404,7 @@
 130. DAN: And what did my father say back to you that day?
     댄: 그날 아빠는 거스한테 뭐라고 했어요?
 
-131. GUS: He said, "Two eggs over easy, Gus, and I'll win the next one." He did win the next vote, two weeks later, so eat.
+131. GUS: He said, "Two eggs over easy, Gus, and I'll win the next one." Two weeks later, he did win the next vote. So eat your eggs.
     거스: "달걀 두 개 반숙, 거스. 다음 건 이길 거야." 그리고 2주 뒤 다음 투표에서 정말 이겼어. 그러니 먹어.
 
 132. DAN: The next one is a town hall in St. Louis, two weeks from now.
@@ -428,28 +428,28 @@
 138. DAN: Good morning, Mrs. Kalogeropoulos, and everybody agrees with you this morning.
     댄: 안녕하세요, 칼로게로풀로스 부인. 오늘 아침엔 다들 부인과 같은 의견이에요.
 
-139. MRS. KALOGEROPOULOS: But the other one has a wife who writes his jokes, and I could tell. A man doesn't think of the watch line by himself, because a woman thinks of that.
+139. MRS. KALOGEROPOULOS: But the other one has a wife who writes his jokes, and I could tell. A man doesn't think of the watch line by himself. A woman thinks of that.
     칼로게로풀로스 부인: 근데 저쪽은 아내가 농담을 써 줘. 딱 보면 알아. 남자는 시계 대사를 혼자 못 생각해. 그건 여자가 생각하는 거야.
 
-140. DAN: That's true, because his wife Carol wrote it.
+140. DAN: You're right. His wife Carol wrote it.
     댄: 맞아요. 아내 캐럴이 썼대요.
 
-141. MRS. KALOGEROPOULOS: You have a wife too, so use her, and use your mother, because your mother could write a line that would make that man cry.
+141. MRS. KALOGEROPOULOS: You have a wife too, so use her. Use your mother, too. Your mother could write a line that would make that man cry.
     칼로게로풀로스 부인: 너도 아내 있잖아. 써먹어. 네 엄마도 써먹고. 네 엄마는 그 남자를 울릴 대사를 쓸 수 있어.
 
-142. GUS: Here are your eggs over easy, rye toast, and the coffee. Complain, because I want to know you're still you.
-    거스: 반숙 달걀, 호밀 토스트, 그리고 커피야. 불평해. 네가 아직 너인지 알고 싶어.
+142. GUS: Here are your eggs over easy, rye toast, and the coffee. Go ahead and complain. I want to know you're still you.
+    거스: 반숙 달걀, 호밀 토스트, 그리고 커피야. 어서 불평해. 네가 아직 너인지 알고 싶어.
 
 143. DAN: The coffee is terrible, Gus.
     댄: 커피 형편없어요, 거스.
 
-144. GUS: Good, then you're fine, because a man who can still complain can still win.
+144. GUS: Good, then you're fine. A man who can still complain can still win.
     거스: 좋아, 그럼 괜찮은 거야. 아직 불평할 수 있는 남자는 아직 이길 수 있어.
 
 145. WHITFIELD: Sir, excuse me, but Ms. Bellamy is outside on the phone with Ben Whitaker, and she says it's urgent.
-    휘트필드: 의원님, 실례합니다. 벨라미 씨가 밖에서 벤 휘태커 씨와 통화 중인데 급하답니다.
+    휘트필드: 의원님, 실례합니다. 벨러미 씨가 밖에서 벤 휘태커 씨와 통화 중인데 급하답니다.
 
-146. AISHA: Dan, sorry, but Ben got a call at six this morning from General McAllister, who's retired, so it's not official. She says satellite pictures show Valdorian troops moving to the coast, and it's not two battalions, it's a lot more.
+146. AISHA: Dan, sorry, but Ben got a call at six this morning from General McAllister. She's retired, so it's not official. She says satellite pictures show Valdorian troops moving to the coast, and it's not two battalions. It's a lot more.
     아이샤: 댄, 죄송해요. 벤이 오늘 아침 여섯 시에 매캘리스터 장군한테 전화를 받았는데, 퇴역하셨으니 공식은 아니에요. 위성 사진에 발도리아 병력이 해안으로 이동하는 게 보이는데, 대대 두 개가 아니라 훨씬 많대요.
 
 147. DAN: When?
