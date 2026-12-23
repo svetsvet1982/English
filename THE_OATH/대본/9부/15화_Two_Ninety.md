@@ -7,7 +7,7 @@
 > - 배경: 31번가 빵집 본부(2035년 12월 3일 월 오전 8시) → 디트마스 대로 역 입구 앞 인도(12월 5일 수 새벽 5시 30분) → 빵집 본부, 웹사이트 다운과 빅토리아의 방문(12월 13일 목 오전) → Athena Diner 4번 부스, 하워드와의 여덟 번째 12월 저녁(12월 16일 일 저녁 7시) → 빵집 본부, 연말 마감(12월 31일 월 밤 11시 40분). 한겨울.
 > - 등장인물: Dan, Aisha, June, Marty, Lily Tran, Ira Feld(스피커폰), Gus, Sal Benedetto(존의 옛 노조 동료, 81, 새 단역), Kevin, Rose, Victoria Ashford, Howard Whitmore, Dev Kapoor(전화), Ben(전화), Elena
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "$2.90 for Dan", "small-dollar donors", "itemize", "go viral", "the fare", "matching", "can you afford it", "the end of the year", "a million donors", "Let me say it plain."
+> - 이번 화의 핵심 표현: "$2.90 for Dan", "small donations", "itemize", "the union treasury", "the fare", "You can't afford me.", "It's not rude. It's arithmetic.", "the end of the quarter", "outside the margin", "Let me say it plain."
 > - 복선/연결: 14화 2달러 90센트 412명·3백만 달러 목표 · 1화 하워드 "최고 한도 수표 — 감당할 수 있겠나" · 3부 반복 모티프 '지하철 요금' · 16화 아이오와 얼음 폭풍 · 11부 4화 하워드의 편지
 
 ---
@@ -29,7 +29,7 @@
 005. LILY: It's nine thousand, and nobody asked them. They just started doing it.
     릴리: 9천 명이요. 아무도 안 시켰어요. 그냥 시작했어요.
 
-006. JUNE: Okay, so here's the headline, except I didn't write it, because they did: "Two-ninety for Dan." It's on the memo lines thousands of times.
+006. JUNE: Okay, so here's the headline, except I didn't write it. They did: "Two-ninety for Dan." It's on the memo lines thousands of times.
     준: 자, 헤드라인이에요. 근데 제가 쓴 게 아니라 그 사람들이 썼어요. "댄을 위한 2달러 90센트." 메모란에 수천 번 적혀 있어요.
 
 007. MARTY: Okay, let me be the old man. Two ninety is lovely, but it's also two dollars and ninety cents, and you need three million dollars in four weeks.
@@ -68,7 +68,7 @@
 018. IRA: A million names on a website? My eyes hurt just thinking about it. Fine, it's legal, it's just boring.
     아이라: 웹사이트에 이름 백만 개요? 생각만 해도 눈이 아프네요. 좋아요, 합법이에요. 그냥 지루할 뿐이죠.
 
-019. DAN: Boring is safe, because you told me that.
+019. DAN: Boring is safe. You told me that yourself.
     댄: 지루한 게 안전하다. 당신이 그랬잖아요.
 
 020. IRA: I did, and I regret saying it to a man who listens.
@@ -83,7 +83,7 @@
 023. JUNE: Why so early, when it's still pitch dark out there?
     준: 왜 그렇게 일찍요? 밖이 아직 칠흑같이 깜깜할 땐데.
 
-024. DAN: That's when the first shift goes to work, so we stand outside the station with coffee.
+024. DAN: That's when the first shift goes to work. We'll stand outside the station with coffee.
     댄: 첫 교대 근무자들이 출근하는 시간이니까. 역 밖에서 커피 들고 서 있는 거야.
 
 025. AISHA: We'll be outside on the sidewalk, not inside, since Kevin checked the rules. You can't block the entrance or sell anything.
@@ -98,7 +98,7 @@
 028. GUS: It's five-thirty in December, so I opened at five instead of six. In forty years I've never opened at five.
     거스: 12월에 새벽 5시 반이라. 여섯 시 말고 다섯 시에 문 열었어. 40년 동안 다섯 시에 연 적은 없었는데.
 
-029. DAN: Gus, you didn't have to, because we could have bought coffee somewhere else.
+029. DAN: Gus, you didn't have to. We could have bought coffee somewhere else.
     댄: 거스, 안 그래도 됐는데. 다른 데서 커피 사도 됐어.
 
 030. GUS: Somewhere else, at the last stop? This is my coffee, and it's terrible, so it's the right coffee for this.
@@ -125,10 +125,10 @@
 037. DAN: Sal, you came to my father's funeral. You were the one who couldn't stop crying.
     댄: 샐, 아버지 장례식에 오셨잖아요. 울음을 못 그치시던 분이 아저씨였어요.
 
-038. SAL: I'm eighty-one, so I cry at commercials now. Listen, I gave two ninety on my phone, because my granddaughter showed me how, and then I told the guys at the union hall.
-    샐: 여든하나야. 이젠 광고 보고도 울어. 들어 봐. 휴대폰으로 2달러 90센트 냈어. 손녀가 방법을 알려 줬지. 그러고는 노조 회관 친구들한테 말했어.
+038. SAL: I'm eighty-one, so I cry at commercials now. Listen, I gave two ninety on my phone after my granddaughter showed me how, and then I told the guys at the union hall.
+    샐: 여든하나야. 이젠 광고 보고도 울어. 들어 봐. 손녀가 방법을 알려 줘서 휴대폰으로 2달러 90센트 냈어. 그러고는 노조 회관 친구들한테 말했어.
 
-039. DAN: Sal, the union can't give money to a campaign from the union treasury, because that's the law.
+039. DAN: Sal, the union can't give money to a campaign from the union treasury. That's the law.
     댄: 샐, 노조는 노조 기금으로 선거 캠프에 돈을 못 줘요. 법이에요.
 
 040. SAL: The union didn't give anything. Two hundred and six guys gave two ninety each out of their own pockets. They're retired drivers, your father's guys, and some of them haven't voted since 1988.
@@ -137,10 +137,10 @@
 041. DAN: Two hundred and six? Sal, that's six hundred dollars.
     댄: 206명이요? 샐, 그럼 6백 달러네요.
 
-042. SAL: It's five hundred and ninety-seven dollars and forty cents, because I counted. Your father would have counted too, since he liked numbers that came out exact.
+042. SAL: It's five hundred and ninety-seven dollars and forty cents. I counted, and your father would have counted too, since he liked numbers that came out exact.
     샐: 597달러 40센트야. 내가 셌어. 네 아버지도 셌을 거야. 딱 떨어지는 숫자를 좋아했거든.
 
-043. JUNE: Dan, look, because the first train is coming in and people are stopping.
+043. JUNE: Dan, look. The first train is coming in, and people are stopping.
     준: 댄, 봐요. 첫차가 들어와요. 사람들이 멈춰요.
 
 044. DAN: Are they actually stopping for us, or just for the coffee?
@@ -173,13 +173,13 @@
 053. ROSE: Your father stood here in worse. Sal, you're crying again.
     로즈: 네 아버지는 더 추울 때도 여기 서 있었어. 샐, 또 우네.
 
-054. SAL: I'm eighty-one, Rose, so it's allowed.
-    샐: 여든하나야, 로즈. 울어도 돼.
+054. SAL: I'm eighty-one, Rose, and at eighty-one it's allowed.
+    샐: 여든하나야, 로즈. 여든하나면 울어도 돼.
 
 055. SAL: Your father fixed my brakes once in the depot at three a.m., and he never told the supervisor. That's the kind of man he was.
     샐: 네 아버지가 새벽 세 시에 차고에서 내 브레이크를 고쳐 준 적이 있어. 감독관한텐 한 번도 말 안 했지. 그런 사람이었어.
 
-056. LILY: It's Thursday morning, and the website is down, because we broke it with too many two-ninetys.
+056. LILY: It's Thursday morning, and the website is down. We broke it with too many two-ninetys.
     릴리: 목요일 아침인데 웹사이트가 다운됐어요. 2달러 90센트가 너무 많이 들어와서 망가졌어요.
 
 057. AISHA: How many is too many for one little campaign website?
@@ -194,7 +194,7 @@
 060. LILY: It was the one with the dog, and the dog gave two ninety too, on air.
     릴리: 개 데리고 나오는 쪽이요. 개도 방송 중에 2달러 90센트 냈어요.
 
-061. IRA: Dogs can't donate, so please tell me the dog didn't donate, because animals are not eligible contributors.
+061. IRA: Dogs can't donate. Please tell me the dog didn't donate, since animals are not eligible contributors.
     아이라: 개는 후원 못 해요. 제발 개가 후원 안 했다고 해 주세요. 동물은 후원 자격이 없어요.
 
 062. LILY: The host paid in the dog's name, so I'm taking it off the list. Ira, breathe.
@@ -206,7 +206,7 @@
 064. VICTORIA: Hello, Dan. Careful, your halo is showing. Is the heat on in here? It feels like 2027.
     빅토리아: 안녕, 댄. 조심해. 후광 보인다. 여기 난방 돼? 2027년 같은 기분인데.
 
-065. DAN: Victoria, the heat is a memory of an oven, so sit by the space heater.
+065. DAN: Victoria, the heat is a memory of an oven. Sit by the space heater.
     댄: 빅토리아, 난방은 오븐에 대한 추억이야. 전기난로 옆에 앉아.
 
 066. VICTORIA: I brought you the first copy of something that comes out in January, with twelve lawyers in twelve chapters.
@@ -242,7 +242,7 @@
 076. VICTORIA: Don't thank me, Marty, just buy the book. It's twenty-eight dollars, not two ninety.
     빅토리아: 고마워하지 마요, 마티. 책이나 사요. 28달러예요. 2달러 90센트 아니고.
 
-077. LILY: The website's back up, and nine thousand two-ninetys came in while it was down, because people kept trying.
+077. LILY: The website's back up, and nine thousand two-ninetys came in while it was down. People kept trying.
     릴리: 웹사이트 복구됐어요. 다운된 동안에도 2달러 90센트가 9천 건 들어왔어요. 사람들이 계속 시도했거든요.
 
 078. HOWARD: I arrived at six-fifteen, and I've been complaining to Gus for forty-five minutes.
@@ -251,7 +251,7 @@
 079. DAN: Why would you do that to poor Gus on a Sunday?
     댄: 일요일에 불쌍한 거스한테 왜 그러셨어요?
 
-080. HOWARD: It's practice, because it's our eighth year and I wanted to be in shape.
+080. HOWARD: It's practice. This is our eighth year, and I wanted to be in shape.
     하워드: 연습이야. 올해로 8년째잖아. 몸 좀 풀어 두고 싶었어.
 
 081. GUS: He complained about the coffee, the radiator and the music, but I don't have music.
@@ -263,7 +263,7 @@
 083. DAN: It's been eight years, Howard, since 2028 was the first one, and I still remember you tried to pay.
     댄: 8년이네요, 하워드. 2028년이 처음이었죠. 그때 계산하려고 하셨던 거 아직 기억해요.
 
-084. HOWARD: And you wouldn't let me, so it's eleven dollars each every year. Inflation has been very kind to our dinner, because it's still eleven dollars.
+084. HOWARD: And you wouldn't let me, so it's eleven dollars each every year. Inflation has been very kind to our dinner, which still costs eleven dollars.
     하워드: 그리고 자넨 못 하게 했지. 매년 한 사람당 11달러. 인플레이션이 우리 저녁엔 아주 친절했어. 아직도 11달러니까.
 
 085. GUS: It's not eleven, it's fourteen, but I charge you eleven. Don't tell anybody.
@@ -296,7 +296,7 @@
 094. HOWARD: It's not rude. It's arithmetic. So I've decided. Gus, may I have the pen?
     하워드: 무례한 게 아니야. 산수지. 그래서 결정했어. 거스, 펜 좀 줄 수 있나?
 
-095. GUS: It's my pen, so bring it back.
+095. GUS: It's my pen, and I want it back.
     거스: 내 펜이야. 돌려줘.
 
 096. HOWARD: I did it online, the way my granddaughter showed me, but I wanted to write it down too, on a napkin: two dollars and ninety cents, Howard Whitmore, memo line "One ride."
@@ -312,10 +312,10 @@
     댄: 올해 받을 선물 중에 최고예요.
 
 100. HOWARD: There's something else, a different gift that isn't money. Grant Holloway called me in October, before the ad.
-    하워드: 하나 더 있어. 다른 선물이야. 돈 말고. 그랜트 할로웨이가 10월에 전화했어. 광고 나가기 전에.
+    하워드: 하나 더 있어. 다른 선물이야. 돈 말고. 그랜트 홀러웨이가 10월에 전화했어. 광고 나가기 전에.
 
 101. DAN: Holloway called you himself, before the ad even aired?
-    댄: 할로웨이가 직접 전화했어요? 광고 나가기도 전에?
+    댄: 홀러웨이가 직접 전화했어요? 광고 나가기도 전에?
 
 102. HOWARD: He asked me to go on camera too, as your old boss, and say you knew everything in 2026 and sat in every meeting. He offered to pay my legal fees, although I don't have any.
     하워드: 나도 카메라 앞에 서 달라더군. 옛 상사로서 자네가 2026년에 모든 걸 알았고 모든 회의에 들어왔다고 말해 달라고. 내 변호사비를 대 주겠대. 난 변호사비 들 일도 없는데.
@@ -329,14 +329,14 @@
 105. DAN: He's not your client anymore.
     댄: 이제 의뢰인 아니잖아요.
 
-106. HOWARD: He was never my client, but the firm's client, and I was the firm. That's a distinction I've only understood in retirement.
+106. HOWARD: He was never my client. He was the firm's client, and I was the firm. That's a distinction I've only understood in retirement.
     하워드: 내 의뢰인이었던 적은 없어. 회사 의뢰인이었지. 그리고 내가 회사였고. 은퇴하고 나서야 그 차이를 알았어.
 
 107. GUS: Here's your pen, Mr. Whitmore.
     거스: 펜 여기, 휘트모어 씨.
 
 108. HOWARD: Victoria sent me the second copy of her book, and I'm chapter four. I deserve chapter four, and I read it twice and then called her.
-    하워드: 빅토리아가 책 두 번째 권을 보냈어. 내가 4장이더군. 4장 받을 만하지. 두 번 읽고 그녀한테 전화했어.
+    하워드: 빅토리아가 책 두 번째 권을 보냈어. 내가 4장이더군. 4장 받을 만하지. 두 번 읽고 빅토리아한테 전화했어.
 
 109. HOWARD: I said, "You were right in 2026, and I was wrong." It took me nine years to say eleven words.
     하워드: "2026년엔 네가 옳았고 내가 틀렸어"라고 했지. 열한 단어 말하는 데 9년이 걸렸네.
@@ -347,10 +347,10 @@
 111. DAN: A letter about what, Howard? You can't leave it there.
     댄: 무슨 편지요, 하워드? 거기서 끊으시면 안 되죠.
 
-112. HOWARD: It's about why I picked you for Castellan in 2026. You've always thought you know why, but you don't. Eat your eggs, because Gus made them over easy even though I ordered them scrambled for you.
+112. HOWARD: It's about why I picked you for Castellan in 2026. You've always thought you know why, but you don't. Eat your eggs. I ordered them scrambled for you, and Gus made them over easy anyway.
     하워드: 2026년에 왜 자네를 캐슬런 건에 골랐는지에 관한 거야. 자넨 늘 그 이유를 안다고 생각했지만 몰라. 달걀 먹게. 내가 스크램블로 시켰는데 거스가 반숙으로 만들었더군.
 
-113. GUS: I know what he eats, after thirty years, so you don't order for him.
+113. GUS: After thirty years I know what he eats. You don't order for him.
     거스: 30년이야. 쟤가 뭘 먹는지는 내가 알아. 당신이 대신 시키는 거 아니야.
 
 114. GUS: Every year he orders for you, and every year I ignore him.
@@ -359,10 +359,10 @@
 115. LILY: Okay, it's eleven-forty, twenty minutes to midnight, the end of the year and the end of the quarter.
     릴리: 자, 11시 40분이에요. 자정까지 20분. 연말이자 분기 말이에요.
 
-116. AISHA: Facts first, Lily, so tell me where we are.
-    아이샤: 사실 먼저, 릴리. 우리 어디까지 왔는지 말해 줘.
+116. AISHA: Facts first, Lily. Where are we?
+    아이샤: 사실 먼저, 릴리. 우리 어디까지 왔어?
 
-117. LILY: We're at three million, eight hundred thousand, because we passed the goal on December twenty-second.
+117. LILY: We're at three million, eight hundred thousand. We passed the goal on December twenty-second.
     릴리: 380만 달러예요. 12월 22일에 목표를 넘었어요.
 
 118. MARTY: What?
@@ -374,7 +374,7 @@
 120. MARTY: You passed three million and didn't tell anybody for nine days?
     마티: 3백만을 넘었는데 9일 동안 아무한테도 말 안 했다고?
 
-121. LILY: I checked it eleven times, because I thought the website was broken. I called the bank, and the bank said, "Ma'am, stop calling."
+121. LILY: I checked it eleven times. I thought the website was broken. When I called the bank, the bank said, "Ma'am, stop calling."
     릴리: 열한 번 확인했어요. 웹사이트가 고장 난 줄 알았어요. 은행에 전화했더니 "고객님, 그만 전화하세요"라고 하더라고요.
 
 122. JUNE: How many of them were exactly two dollars and ninety cents?
@@ -387,7 +387,7 @@
     댄: 64만 번 타는 값이라니.
 
 125. LILY: And here's the number I care about, which is total donors since Hell Gate.
-    릴리: 그리고 제가 신경 쓰는 숫자는 이거예요. 헬게이트 이후 총 후원자 수.
+    릴리: 그리고 제가 신경 쓰는 숫자는 이거예요. 헬 게이트 이후 총 후원자 수.
 
 126. DAN: Tell me.
     댄: 말해 줘.
@@ -416,14 +416,14 @@
 134. AISHA: Second in Iowa, with five weeks to go.
     아이샤: 아이오와 2위. 5주 남기고.
 
-135. DEV: Don't celebrate, because Cole is still ahead by nine, and there's a storm on the long-range forecast for mid-January. It's ice, and Iowa hates ice more than ads, so watch the weather, Senator.
+135. DEV: Don't celebrate. Cole is still ahead by nine, and there's a storm on the long-range forecast for mid-January. It's ice, and Iowa hates ice more than ads, so watch the weather, Senator.
     데브: 축하하지 마세요. 콜이 아직 9포인트 앞서요. 그리고 장기 예보에 1월 중순 폭풍이 있어요. 얼음이요. 아이오와는 광고보다 얼음을 더 싫어해요. 날씨 보세요, 의원님.
 
 136. BEN: Senator, it's Ben, your chief of staff. It's midnight, so I'm allowed to call about politics on my personal phone. Happy New Year.
     벤: 의원님, 벤이에요. 비서실장. 자정이니까 개인 전화로 정치 얘기 해도 돼요. 새해 복 많이 받으세요.
 
 137. DAN: Happy New Year, Ben. You sound happy, and you never sound happy.
-    댄: 새해 복 많이 받아, 벤. 기분 좋아 보이네. 넌 기분 좋아 보인 적이 없는데.
+    댄: 새해 복 많이 받아, 벤. 목소리가 밝네. 넌 밝은 적이 없는데.
 
 138. BEN: I gave two ninety on December fifth, but I didn't tell you. It's on the website under my name, and it's the first political donation of my life.
     벤: 12월 5일에 2달러 90센트 냈어요. 말씀은 안 드렸어요. 웹사이트에 제 이름으로 있어요. 제 인생 첫 정치 후원이에요.
@@ -434,7 +434,7 @@
 140. BEN: Never, because staff aren't supposed to look like they're buying anything. But two ninety isn't buying anything, it's a ride. I checked the rules, and I printed them.
     벤: 한 번도요. 직원은 뭔가를 사는 것처럼 보이면 안 되거든요. 근데 2달러 90센트는 뭘 사는 게 아니라 한 번 타는 값이에요. 규칙 확인했어요. 출력까지 했고요.
 
-141. ELENA: Danny, it's midnight, so come here, away from the laptops.
+141. ELENA: Danny, it's midnight. Come here, away from the laptops.
     엘레나: 대니, 자정이야. 이리 와. 노트북에서 떨어져.
 
 142. DAN: Elena, a million people, and six hundred and forty thousand rides.
@@ -449,10 +449,10 @@
 145. ELENA: Sam texted that he gave two ninety too, and his memo line says "Not an interview."
     엘레나: 샘도 문자 했어. 2달러 90센트 냈대. 메모는 "인터뷰 아님."
 
-146. DAN: That's my son, because he found the loophole in his own rule.
+146. DAN: That's my son. He found the loophole in his own rule.
     댄: 역시 내 아들이야. 자기 규칙의 빈틈을 찾아냈네.
 
-147. ELENA: I gave it to the man at the last stop, so he can ride home. Happy New Year, Danny.
+147. ELENA: I gave it to the man at the last stop so that he can ride home. Happy New Year, Danny.
     엘레나: 종점에 있는 남자한테 준 거야. 집에 타고 올 수 있게. 새해 복 많이 받아, 대니.
 
 148. DAN: The word of the day is the first one of the year, which June gave me at midnight. It's "yogeum," which means fare, the price of a ride, and she says it's an easy word.
