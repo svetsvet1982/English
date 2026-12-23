@@ -20,7 +20,7 @@
 002. DAN: Nobody's been arrested, Leonard, at least not yet, as far as I know.
     댄: 아무도 체포 안 됐어요, 레너드. 적어도 제가 알기론 아직은요.
 
-003. FISK: That's a relief, because you'd be surprised how often that's the first thing people tell me. Would you like coffee? I have a machine that makes it badly but quietly.
+003. FISK: That's a relief. You'd be surprised how often that's the first thing people tell me. Would you like coffee? I have a machine that makes it badly but quietly.
     피스크: 다행이네요. 사람들이 나한테 처음 하는 말이 그거인 경우가 얼마나 많은지 알면 놀랄 거예요. 커피 줄까요? 맛은 없지만 조용히 내려 주는 기계가 있어요.
 
 004. DAN: I've had enough coffee for two people, and I haven't slept.
@@ -29,19 +29,19 @@
 005. FISK: I can see that. You're also wearing a tuxedo shirt under a suit jacket. That suggests you went home only long enough to grab the jacket.
     피스크: 보여요. 정장 재킷 안에 턱시도 셔츠를 입고 있네요. 재킷만 챙길 만큼만 집에 들렀나 보네요.
 
-006. DAN: I didn't go home, because I keep a jacket in my office.
+006. DAN: I didn't go home. I keep a jacket in my office.
     댄: 집에 안 갔어요. 사무실에 재킷을 하나 둬요.
 
-007. FISK: Of course you do. All right, before you say anything, I'm going to tell you who I am in this room, because people forget. I'm the firm's general counsel, and my client is the firm, not you personally.
-    피스크: 그렇겠죠. 좋아요, 말하기 전에 이 방에서 내가 누군지부터 말할게요. 다들 잊으니까요. 난 회사 법무총괄이에요. 내 의뢰인은 회사예요. 당신 개인이 아니라.
+007. FISK: Of course you do. All right, before you say anything, I'm going to tell you who I am in this room, since people forget. I'm the firm's general counsel, and my client is the firm, not you personally.
+    피스크: 그렇겠죠. 좋아요, 말하기 전에 이 방에서 내가 누군지부터 말할게요. 다들 잊으니까요. 난 회사 법무총괄이에요. 내 의뢰인은 회사예요. 댄 개인이 아니라.
 
-008. DAN: I understand, because you work for the building, not for the people in it.
+008. DAN: I understand. You work for the building, not for the people in it.
     댄: 알아요. 건물을 위해 일하시는 거죠. 그 안의 사람들이 아니라.
 
-009. FISK: Good. The rules allow you to tell me your client's confidential information, because you're asking for advice about your own ethical duties. That's allowed. What you tell me stays inside the firm. But if it affects the firm, I may have to tell Howard.
-    피스크: 좋아요. 규칙상 의뢰인의 비밀 정보를 나한테 말해도 돼요. 당신 자신의 윤리적 의무에 관한 조언을 구하는 거니까요. 그건 허용돼요. 여기서 한 말은 회사 안에 머물러요. 하지만 회사에 영향을 준다면 하워드한테 말해야 할 수도 있어요.
+009. FISK: Good. The rules allow you to tell me your client's confidential information, because you're asking for advice about your own ethical duties. What you tell me stays inside the firm. But if it affects the firm, I may have to tell Howard.
+    피스크: 좋아요. 규칙상 의뢰인의 비밀 정보를 나한테 말해도 돼요. 본인의 윤리적 의무에 관한 조언을 구하는 거니까요. 여기서 한 말은 회사 안에 머물러요. 하지만 회사에 영향을 준다면 하워드한테 말해야 할 수도 있어요.
 
-010. DAN: I assumed you'd have to tell Howard, Leonard, so go ahead.
+010. DAN: I assumed you'd have to tell Howard, Leonard. Go ahead.
     댄: 하워드한테 말해야 하실 거라고 생각했어요, 레너드. 그러세요.
 
 011. FISK: Then you've already thought about this more than most people who sit in that chair. Go ahead and start from the beginning.
@@ -65,7 +65,7 @@
 017. FISK: And the CEO's reaction?
     피스크: 그리고 CEO 반응은요?
 
-018. DAN: It was one line, which said, "Agreed, keep it tight."
+018. DAN: It was one line: "Agreed. Keep it tight."
     댄: 한 줄이었어요. "동의. 단단히 해 둬."
 
 019. FISK: Do the originals still exist?
@@ -75,7 +75,7 @@
     댄: 지역 책임자가 개인 폴더에 보관해 뒀어요. 마음이 불편하다는 메모랑 같이요. 저희가 전부 갖고 있어요. 이메일, 답장, 원본 보고서 세 건 다요.
 
 021. FISK: Does anyone else know about this, besides you and the associate?
-    피스크: 당신이랑 어소시에이트 말고 이걸 아는 사람 있어요?
+    피스크: 댄이랑 어소시에이트 말고 이걸 아는 사람 있어요?
 
 022. DAN: One reviewer flagged it, but she doesn't know what it means in context. As far as I know, nobody at the client knows we've found it.
     댄: 검토자 한 명이 표시했는데, 맥락상 무슨 의미인지는 몰라요. 제가 알기로 의뢰인 쪽은 아무도 우리가 찾은 걸 몰라요.
@@ -92,8 +92,8 @@
 026. DAN: No, I didn't think it was, and that's why I came straight here.
     댄: 네, 그렇지 않다고 생각했어요. 그래서 바로 여기로 왔어요.
 
-027. FISK: Let's do this like a law school exam, where I ask you questions and you answer them. I know you know the answers, but I want you to hear yourself say them.
-    피스크: 로스쿨 시험처럼 해 봐요. 내가 질문하고 당신이 대답하는 거예요. 답을 아는 건 알아요. 당신이 직접 말하는 걸 스스로 들었으면 해서요.
+027. FISK: Let's do this like a law school exam, where I ask the questions and you answer them. I know you know the answers, but I want you to hear yourself say them.
+    피스크: 로스쿨 시험처럼 해 봐요. 내가 질문하고 댄이 대답하는 거예요. 답을 아는 건 알아요. 직접 말하는 걸 스스로 들었으면 해서요.
 
 028. DAN: That's the second time someone's said that to me in twelve hours.
     댄: 열두 시간 만에 그 말을 두 번째 듣네요.
@@ -101,13 +101,13 @@
 029. FISK: Then you've been talking to smart people. Here's question one: what's the difference between confidentiality and privilege?
     피스크: 그럼 똑똑한 사람들이랑 얘기한 거네요. 1번 문제. 비밀유지 의무와 특권의 차이는?
 
-030. DAN: Confidentiality is my duty not to reveal anything about my client's business. It's very broad, because it covers almost everything I learn while representing them.
+030. DAN: Confidentiality is my duty not to reveal anything about my client's business. It's very broad. It covers almost everything I learn while representing them.
     댄: 비밀유지는 의뢰인 일에 대해 아무것도 밝히지 않을 제 의무예요. 아주 넓어요. 변호하면서 알게 되는 거의 모든 걸 포함하죠.
 
 031. FISK: And privilege? How is that different, in your own words?
-    피스크: 그럼 특권은? 그건 어떻게 다른데요, 당신 말로?
+    피스크: 그럼 특권은? 그건 어떻게 다른데요, 본인 말로?
 
-032. DAN: Privilege is narrower, because it's a rule of evidence. It means a court can't force anyone to hand over a lawyer-client communication. The communication has to be made to get legal advice.
+032. DAN: Privilege is narrower, since it's a rule of evidence. It means a court can't force anyone to hand over a lawyer-client communication. The communication has to be made to get legal advice.
     댄: 특권은 더 좁아요. 증거법상의 규칙이에요. 변호사와 의뢰인 사이에 오간 통신을 법원이 강제로 제출시킬 수 없다는 뜻이죠. 법률 자문을 받으려고 한 통신이어야 하고요.
 
 033. FISK: In English, for the associate you'll explain this to later.
@@ -116,14 +116,14 @@
 034. DAN: Confidentiality means I keep my mouth shut. Privilege means the judge can't make us open the drawer.
     댄: 비밀유지는 제가 입을 다무는 거고, 특권은 판사가 서랍을 열라고 시킬 수 없는 거예요.
 
-035. FISK: Good, so here's question two: is the July email privileged?
+035. FISK: Good. Here's question two: is the July email privileged?
     피스크: 좋아요. 2번 문제. 7월 이메일은 특권 대상인가요?
 
 036. DAN: Castellan will say yes, because the general counsel was copied, and the email says "Martin has reviewed." They'll say it reflects legal advice.
     댄: Castellan은 그렇다고 하겠죠. 법무총괄이 참조였고, 이메일에 "마틴 검토 완료"라고 써 있으니까요. 법률 자문이 반영됐다고 할 거예요.
 
 037. FISK: And what do you say?
-    피스크: 그럼 당신은 뭐라고 해요?
+    피스크: 그럼 댄은 뭐라고 해요?
 
 038. DAN: I say it doesn't matter, because of the crime-fraud exception.
     댄: 상관없다고 하죠. 범죄·사기 예외 때문에요.
@@ -152,7 +152,7 @@
 046. DAN: And the original incident reports aren't privileged at all. They're business records that facility staff wrote, with no lawyer involved.
     댄: 그리고 원본 사고 보고서는 아예 특권 대상이 아니에요. 업무 기록이니까요. 시설 직원이 썼고, 변호사는 관여하지 않았어요.
 
-047. FISK: Correct, so here's question three: is the email responsive?
+047. FISK: Correct. Here's question three: is the email responsive?
     피스크: 맞아요. 3번 문제. 그 이메일은 요청 대상인가요?
 
 048. DAN: Ruth Abernathy's requests ask for every document about the deaths, every incident report, and every communication about medical staffing. It's responsive to at least three requests.
@@ -170,7 +170,7 @@
 052. DAN: It has to be produced.
     댄: 제출해야 해요.
 
-053. FISK: It has to be produced, and you can't hide it. It's not a judgment call, Dan, because it's a responsive document. It goes in the production, and so do the originals and the reply from the CEO.
+053. FISK: It has to be produced, and you can't hide it. It's not a judgment call, Dan. It's a responsive document. It goes in the production, and so do the originals and the reply from the CEO.
     피스크: 제출해야 해요. 숨길 수 없어요. 판단의 문제가 아니에요, 댄. 요청 대상 문서니까요. 제출분에 들어가요. 원본도, CEO 답장도요.
 
 054. DAN: What if the client says no?
@@ -188,10 +188,10 @@
 058. DAN: Under Rule 26(g) and Judge Pike's order, I certify that, to the best of my knowledge, after a reasonable inquiry, the production is complete and correct.
     댄: 연방민사소송규칙 26조 (g)항과 파이크 판사 명령에 따라, 합리적인 조사를 거친 후 제가 아는 한 제출이 완전하고 정확하다는 걸 확인한다는 내용이에요.
 
-059. FISK: "After a reasonable inquiry," and you've made the inquiry, so you know the document exists. If the client refuses to produce it, can you sign?
-    피스크: "합리적인 조사 후." 당신은 조사를 했어요. 문서가 있다는 걸 알아요. 의뢰인이 제출을 거부하면, 서명할 수 있어요?
+059. FISK: "After a reasonable inquiry." You've made the inquiry, so you know the document exists. If the client refuses to produce it, can you sign?
+    피스크: "합리적인 조사 후." 댄은 조사를 했고, 문서가 있다는 걸 알아요. 의뢰인이 제출을 거부하면, 서명할 수 있어요?
 
-060. DAN: No, because if I sign, I'm telling a federal judge something I know is false.
+060. DAN: No. If I sign, I'm telling a federal judge something I know is false.
     댄: 아니요. 서명하면 연방 판사한테 거짓인 줄 아는 말을 하는 거예요.
 
 061. FISK: And if someone else signs, another partner who hasn't seen it?
@@ -200,14 +200,14 @@
 062. DAN: That's the part I was going to ask you about.
     댄: 그게 제가 여쭤보려던 부분이에요.
 
-063. FISK: Then listen carefully, because this is the part partners always want to forget. Rule 3.4 says a lawyer can't suppress evidence the client has a legal obligation to produce. Suppress means hide, so you can't participate in hiding it.
+063. FISK: Then listen carefully. This is the part partners always want to forget. Rule 3.4 says a lawyer can't suppress evidence the client has a legal obligation to produce. Suppress means hide, so you can't take part in hiding it.
     피스크: 그럼 잘 들어요. 파트너들이 늘 잊고 싶어 하는 부분이니까. 규칙 3.4조는 의뢰인이 제출할 법적 의무가 있는 증거를 변호사가 은닉할 수 없다고 해요. 은닉은 숨긴다는 뜻이에요. 숨기는 데 가담할 수 없어요.
 
 064. DAN: And 3.3.
     댄: 그리고 3.3.
 
-065. FISK: And 3.3, yes. A lawyer may know that a false statement has been made to a court in his case. Then he has to take reasonable remedial measures, up to and including telling the court, even if the information is confidential.
-    피스크: 그리고 3.3조. 자기가 맡은 사건에서 법원에 거짓 진술이 이뤄졌다는 걸 변호사가 알 수 있죠. 그러면 합리적인 시정 조치를 해야 해요. 법원에 알리는 것까지 포함해서요. 그 정보가 기밀이라도요.
+065. FISK: And 3.3, yes. If a lawyer knows that a false statement has been made to a court in his case, he has to take reasonable remedial measures, up to and including telling the court, even if the information is confidential.
+    피스크: 그리고 3.3조. 자기가 맡은 사건에서 법원에 거짓 진술이 이뤄졌다는 걸 알면, 변호사는 합리적인 시정 조치를 해야 해요. 법원에 알리는 것까지 포함해서요. 그 정보가 기밀이라도요.
 
 066. DAN: Remedial measures, meaning I have to fix it myself.
     댄: 시정 조치라. 제가 직접 바로잡아야 한다는 거네요.
@@ -218,16 +218,16 @@
 068. DAN: What about everything else they did to the reports in 2025? Do I have to report that to the government?
     댄: 나머지는요? 2025년에 보고서에 한 짓이요. 그걸 정부에 신고해야 하나요?
 
-069. FISK: No, because you're not a prosecutor. What the client did in the past is confidential, even if it was a crime. You're not required to call the contracting office, and in fact, as a general rule, you're not allowed to.
-    피스크: 아니요. 당신은 검사가 아니에요. 의뢰인이 과거에 한 일은 범죄라도 기밀이에요. 계약 사무소에 전화할 의무는 없어요. 사실 원칙적으로는 해서도 안 되고요.
+069. FISK: No. You're not a prosecutor. What the client did in the past is confidential, even if it was a crime. You're not required to call the contracting office, and in fact, as a general rule, you're not allowed to.
+    피스크: 아니요. 댄은 검사가 아니에요. 의뢰인이 과거에 한 일은 범죄라도 기밀이에요. 계약 사무소에 전화할 의무는 없어요. 사실 원칙적으로는 해서도 안 되고요.
 
-070. DAN: That feels backwards, because people died, and I'm the one who has to stay quiet.
+070. DAN: That feels backwards. People died, and I'm the one who has to stay quiet.
     댄: 거꾸로 된 것 같아요. 사람이 죽었는데, 입 다물어야 하는 건 저라니.
 
 071. FISK: It feels backwards to everyone the first time, but think about why. If clients thought their lawyers would report them, they'd stop telling their lawyers the truth. Then nobody would get good advice, and more people would break the law.
     피스크: 처음엔 다들 거꾸로 같다고 느껴요. 그래도 이유를 생각해 봐요. 변호사가 신고할 거라고 생각하면 의뢰인들은 변호사한테 진실을 말하지 않을 거예요. 그럼 아무도 좋은 조언을 못 받고, 더 많은 사람이 법을 어기겠죠.
 
-072. DAN: So the rule is that I don't have to expose what they did, but I just can't help them hide it now.
+072. DAN: So the rule is that I don't have to expose what they did. I just can't help them hide it now.
     댄: 그러니까 규칙은, 그들이 한 짓을 폭로할 필요는 없지만, 지금 숨기는 걸 도와서는 안 된다는 거네요.
 
 073. FISK: That's the rule: past conduct is confidential, but in a present lawsuit, you tell the truth. And the lawsuit asked for exactly these documents.
@@ -237,12 +237,12 @@
     댄: 그럼 5번 문제. 제가 먼저 뭘 해야 하죠?
 
 075. FISK: You report up, under Rule 1.13. Your client is the company, not Grant Holloway or Martin Kessler. When the people running it do something illegal that could hurt it, you go to higher authority. That's the CEO, and if necessary, the board.
-    피스크: 상부에 보고해요. 규칙 1.13조. 당신 의뢰인은 회사지, 그랜트 홀러웨이도 마틴 케슬러도 아니에요. 회사를 운영하는 사람들이 회사에 해가 될 불법을 저지르면, 더 높은 권한자에게 가요. CEO, 그리고 필요하면 이사회.
+    피스크: 상부에 보고해요. 규칙 1.13조. 댄의 의뢰인은 회사지, 그랜트 홀러웨이도 마틴 케슬러도 아니에요. 회사를 운영하는 사람들이 회사에 해가 될 불법을 저지르면, 더 높은 권한자에게 가요. CEO, 그리고 필요하면 이사회.
 
 076. DAN: But the CEO is the one who wrote "Agreed, keep it tight."
     댄: 근데 "동의. 단단히 해 둬."라고 쓴 게 CEO예요.
 
-077. FISK: Then the CEO isn't higher authority, is he, because he's part of the problem. You tell him anyway, because that's the process, and if he refuses, you go to the board.
+077. FISK: Then the CEO isn't higher authority, is he? He's part of the problem. You tell him anyway, since that's the process, and if he refuses, you go to the board.
     피스크: 그럼 CEO는 더 높은 권한자가 아니네요. 문제의 일부니까. 그래도 말은 해요. 그게 절차니까요. 거부하면 이사회로 가요.
 
 078. DAN: And if the board refuses?
@@ -263,11 +263,11 @@
 083. FISK: Those are the ones I remember. Is there anything else you need from me?
     피스크: 그런 사람들이 내가 기억하는 사람들이죠. 또 필요한 거 있어요?
 
-084. DAN: One more thing, because you said you'd have to tell Howard.
+084. DAN: One more thing. You said you'd have to tell Howard.
     댄: 하나 더요. 하워드한테 말해야 한다고 하셨죠.
 
-085. FISK: I'll tell him this afternoon, because that's my job. If I were you, Dan, I'd want him to hear it from me before he hears it from Castellan. I'd also write down everything we discussed today, with the time, on paper.
-    피스크: 오늘 오후에 말할 거예요. 그게 내 일이니까. 내가 당신이라면, 댄, Castellan보다 나한테서 먼저 듣길 바랄 거예요. 그리고 오늘 얘기한 걸 시간까지 전부 적어 둬요. 종이에.
+085. FISK: I'll tell him this afternoon. That's my job. If I were you, Dan, I'd want him to hear it from me before he hears it from Castellan. I'd also write down everything we discussed today, with the time, on paper.
+    피스크: 오늘 오후에 말할 거예요. 그게 내 일이니까. 내가 댄이라면, Castellan보다 나한테서 먼저 듣길 바랄 거예요. 그리고 오늘 얘기한 걸 시간까지 전부 적어 둬요. 종이에.
 
 086. AISHA: You told me to meet you in the stairwell between forty-six and forty-seven. Are we in a spy movie now?
     아이샤: 46층이랑 47층 사이 계단에서 보자고 하셨잖아요. 우리 이제 스파이 영화 찍어요?
@@ -278,17 +278,17 @@
 088. AISHA: What did he say? Can you tell me, or is that privileged too?
     아이샤: 뭐라고 하셨어요? 말해 주실 수 있어요, 아니면 그것도 특권이에요?
 
-089. DAN: Fisk said to include you, because you're on the team and you found it. I'm going to tell you exactly what he said, and you're going to write it down.
-    댄: 피스크가 너도 포함하래. 팀원이고 네가 찾았으니까. 그러니 그가 한 말 그대로 전할게. 받아 적어.
+089. DAN: Fisk said to include you, since you're on the team and you found it. I'm going to tell you exactly what he said, and you're going to write it down.
+    댄: 피스크가 너도 포함하래. 팀원이고 네가 찾았으니까. 그가 한 말 그대로 전할게. 받아 적어.
 
 090. AISHA: I've got my pad right here, so go ahead.
     아이샤: 리걸 패드 여기 있어요. 말씀하세요.
 
-091. DAN: The email and the original reports are responsive to Ruth's requests. They're not privileged, because the crime-fraud exception applies, and because the reports are business records.
-    댄: 이메일과 원본 보고서는 루스의 요청 대상이야. 특권 대상이 아니야. 범죄·사기 예외가 적용되고, 보고서는 업무 기록이니까.
+091. DAN: The email and the original reports are responsive to Ruth's requests. They're not privileged. The crime-fraud exception applies, and the reports are business records anyway.
+    댄: 이메일과 원본 보고서는 루스의 요청 대상이야. 특권 대상이 아니야. 범죄·사기 예외가 적용되고, 보고서는 어차피 업무 기록이니까.
 
-092. AISHA: Not privileged, okay, because of crime-fraud and business records, and I've got it.
-    아이샤: 특권 아님. 알겠어요. 범죄·사기 예외랑 업무 기록 때문에요. 적었어요.
+092. AISHA: Not privileged: crime-fraud and business records. Okay, I've got it.
+    아이샤: 특권 아님. 범죄·사기 예외랑 업무 기록. 알겠어요, 적었어요.
 
 093. DAN: They have to be produced, and we can't hide them. If the client refuses, I can't sign the certification. If someone files a false certification, the rules require remedial measures, and that can mean telling Judge Pike.
     댄: 제출해야 하고, 숨길 수 없어. 의뢰인이 거부하면 난 확인서에 서명 못 해. 누가 거짓 확인서를 내면 규칙상 시정 조치를 해야 하고, 그건 파이크 판사한테 알리는 것일 수도 있어.
@@ -314,25 +314,25 @@
 100. AISHA: Grant will say no.
     아이샤: 그랜트는 거부할 거예요.
 
-101. DAN: Probably, but remember, facts first, and then we'll see.
+101. DAN: Probably. But remember, facts first, and then we'll see.
     댄: 아마도. 근데 기억해, 사실 먼저. 그다음에 보자.
 
-102. AISHA: Facts first, so here's one. I looked up Beth Carrow this morning, and she's not at Castellan anymore. She resigned in February.
-    아이샤: 사실 먼저. 그럼 하나 드릴게요. 오늘 아침에 베스 캐로우를 찾아봤어요. 이제 Castellan에 없어요. 2월에 사직했어요.
+102. AISHA: Facts first? Then here's one. I looked up Beth Carrow this morning, and she's not at Castellan anymore. She resigned in February.
+    아이샤: 사실 먼저요? 그럼 하나 드릴게요. 오늘 아침에 베스 캐로를 찾아봤어요. 이제 Castellan에 없어요. 2월에 사직했어요.
 
 103. DAN: She left in February, right after the Ortiz complaint was filed.
     댄: 2월에 나갔다고. 오르티스 소장 접수 직후네.
 
-104. AISHA: It was two weeks after. She works for a hospital group in Albany now, in patient safety, with the title "Director of Patient Safety."
-    아이샤: 2주 뒤에요. 지금은 올버니의 병원 그룹에서 일해요. 환자 안전 분야요. 직함이 "환자안전 책임자"예요.
+104. AISHA: It was two weeks after. She works for a hospital group in Albany now, and her title is "Director of Patient Safety."
+    아이샤: 2주 뒤에요. 지금은 올버니의 병원 그룹에서 일해요. 직함이 "환자안전 책임자"예요.
 
 105. DAN: Patient safety, which is either a coincidence or a confession.
     댄: 환자 안전이라. 우연이거나 고백이거나.
 
-106. AISHA: I think she went somewhere she could sleep at night, so can we contact her?
+106. AISHA: I think she went somewhere she could sleep at night. Can we contact her?
     아이샤: 밤에 잠잘 수 있는 데로 간 것 같아요. 연락해 봐도 돼요?
 
-107. DAN: No, not yet, because she's a former employee of our client, and she may have her own lawyer. If we call her now, it looks like we're trying to shape her story.
+107. DAN: No, not yet. She's a former employee of our client, and she may have her own lawyer. If we call her now, it looks like we're trying to shape her story.
     댄: 아니, 아직은. 우리 의뢰인의 전 직원이고, 본인 변호사가 있을 수도 있어. 지금 전화하면 우리가 그 사람 이야기를 만들어 가려는 것처럼 보여.
 
 108. AISHA: Or it looks like we're trying to find out the truth.
@@ -362,7 +362,7 @@
 116. HOWARD: Close the door, Daniel. Leonard was here at three. He looked like a man who had eaten something very sour and was too polite to spit it out.
     하워드: 문 닫아, 대니얼. 레너드가 세 시에 왔었어. 아주 신 걸 먹고도 예의 바르게 뱉지 못하는 사람 표정이더군.
 
-117. DAN: Then you know, because he told me he'd come to you this afternoon.
+117. DAN: Then you know. He told me he'd come to you this afternoon.
     댄: 그럼 아시겠네요. 오늘 오후에 찾아뵙겠다고 했거든요.
 
 118. HOWARD: I know what Leonard told me, but I'd like to hear it from you. Leonard has a talent for making everything sound like a deposition.
@@ -377,7 +377,7 @@
 121. DAN: She kept them, and we have all three of them now.
     댄: 그 사람이 보관했어요. 세 건 다 이제 저희한테 있어요.
 
-122. HOWARD: Of course she kept them, because somebody always keeps them. It's the most reliable fact about human nature I've learned in forty years of practice.
+122. HOWARD: Of course she kept them. Somebody always keeps them. It's the most reliable fact about human nature I've learned in forty years of practice.
     하워드: 당연히 보관했겠지. 누군가는 꼭 보관하거든. 40년 변호사 생활에서 배운, 인간 본성에 관한 가장 확실한 사실이야.
 
 123. DAN: Leonard says it has to be produced, Howard, all of it.
@@ -386,16 +386,16 @@
 124. HOWARD: Leonard is right, and of course it will be produced.
     하워드: 레너드 말이 맞아. 당연히 제출될 거야.
 
-125. DAN: It will, just like that, with no argument from you at all?
+125. DAN: It will? Just like that, with no argument from you at all?
     댄: 제출된다고요? 그냥 그렇게요? 반대 하나 없이?
 
 126. HOWARD: You look surprised. Daniel, what did you think I'd say, that we'd burn it in the fireplace on Seventy-Fourth Street? I've been a lawyer for forty years, and I've never hidden a document. I'm not going to start for Grant Holloway.
     하워드: 놀란 얼굴이군. 대니얼, 내가 뭐라고 할 줄 알았나? 74번가 벽난로에 태우자고? 40년 변호사 생활에 문서 하나 숨긴 적 없어. 그랜트 홀러웨이 때문에 시작할 생각도 없고.
 
-127. DAN: I'm sorry, because I didn't sleep, and I think I expected a fight.
+127. DAN: I'm sorry. I didn't sleep, and I think I expected a fight.
     댄: 죄송해요. 잠을 못 자서요. 싸움을 예상했나 봐요.
 
-128. HOWARD: There will be a fight, just not with me, and not about whether, because the fight is about how.
+128. HOWARD: There will be a fight, just not with me. And it won't be about whether. It'll be about how.
     하워드: 싸움은 있을 거야. 나랑은 아니고, 할지 말지에 대해서도 아니야. 어떻게 할지에 대한 싸움이지.
 
 129. DAN: How? What is there to argue about, if we agree it goes in?
@@ -407,7 +407,7 @@
 131. DAN: You want to put it on the privilege log, just like Thrift.
     댄: 특권 목록에 올리고 싶으신 거네요. 스리프트처럼.
 
-132. HOWARD: I want to give the client the chance to make its argument. That's not hiding, Daniel, because a log is not a fireplace. A log tells the other side the document exists.
+132. HOWARD: I want to give the client the chance to make its argument. That's not hiding, Daniel. A log is not a fireplace, and a log tells the other side the document exists.
     하워드: 의뢰인한테 주장할 기회를 주고 싶은 거야. 그건 숨기는 게 아니야, 대니얼. 목록은 벽난로가 아니야. 목록은 문서가 있다는 걸 상대방한테 알려 주지.
 
 133. DAN: A log with a description that says what, exactly? "Email regarding incident reports, copied to General Counsel"? And the originals? You can't log business records written by guards.
@@ -422,7 +422,7 @@
 136. HOWARD: I'll be there, and so will Victoria and Martin. I suspect Martin will need his own lawyer before this is over.
     하워드: 나도 있을 거야. 빅토리아도. 마틴도. 마틴은 이게 끝나기 전에 자기 변호사가 필요할 것 같지만.
 
-137. DAN: Thursday is six days from now, so that's six days of acting normal.
+137. DAN: Thursday is six days from now. That's six days of acting normal.
     댄: 목요일이면 엿새 뒤네요. 엿새 동안 평소처럼 굴어야 하는 거고요.
 
 138. HOWARD: Third, and this is the one I need you to hear: until Thursday, nothing changes. You keep working, you keep reviewing, and you keep the production schedule. You don't say one word about this to anyone outside this building.
@@ -431,20 +431,20 @@
 139. DAN: I know the rules, Howard, probably better than most people here.
     댄: 규칙은 알아요, 하워드. 아마 여기 누구보다 잘요.
 
-140. HOWARD: I know you know the rules, but I'm saying it out loud anyway. I've known you for fifteen years, and I know what your face looks like when you've decided something. Not Ruth Abernathy, not your wife, not your mother in Astoria.
-    하워드: 아는 거 알아. 그래도 소리 내서 말하는 거야. 15년을 봐 와서, 자네가 뭔가 결정했을 때 얼굴이 어떤지 알거든. 루스 애버내시도, 자네 아내도, 애스토리아 어머니도 안 돼.
+140. HOWARD: I know you know the rules, but I'm saying it out loud anyway: not Ruth Abernathy, not your wife, not your mother in Astoria. I've known you for fifteen years, and I know what your face looks like when you've decided something.
+    하워드: 아는 거 알아. 그래도 소리 내서 말하는 거야. 루스 애버내시도, 자네 아내도, 애스토리아 어머니도 안 돼. 15년을 봐 와서, 자네가 뭔가 결정했을 때 얼굴이 어떤지 알거든.
 
 141. DAN: You've never met my mother.
     댄: 우리 엄마 만나 본 적도 없으시잖아요.
 
-142. HOWARD: I've met her through you, many times, because every time you push back in a meeting, I meet her. Who else knows?
+142. HOWARD: I've met her through you, many times. Every time you push back in a meeting, I meet her. Who else knows?
     하워드: 자네를 통해 여러 번 만났지. 회의에서 자네가 반박할 때마다 그분을 만나. 또 누가 알지?
 
-143. DAN: Aisha Bellamy knows, because she's the one who found it.
+143. DAN: Aisha Bellamy knows. She's the one who found it.
     댄: 아이샤 벨러미요. 찾아낸 게 그 친구예요.
 
-144. HOWARD: The associate from Harlem, who's talented, very talented, so keep it that way. That's two people in this firm, plus Leonard and me. And Daniel?
-    하워드: 할렘 출신 어소시에이트. 재능 있지. 아주 재능 있어. 그 상태로 유지해. 회사에선 두 명, 그리고 레너드와 나. 그리고 대니얼?
+144. HOWARD: The associate from Harlem. She's talented, very talented. Keep it at that: two people in this firm, plus Leonard and me. And Daniel?
+    하워드: 할렘 출신 어소시에이트. 재능 있지, 아주. 거기서 더 늘리지 마. 회사에선 두 명, 그리고 레너드와 나. 그리고 대니얼?
 
 145. DAN: Yes? Is there something else I should know before Thursday?
     댄: 네? 목요일 전에 알아야 할 게 또 있어요?
@@ -455,13 +455,13 @@
 147. DAN: What does that mean?
     댄: 그게 무슨 뜻이에요?
 
-148. HOWARD: It means go home and sleep, Daniel, because you're asking good questions with a very tired face. Save the face for Thursday, because Grant reads faces.
+148. HOWARD: It means go home and sleep, Daniel. You're asking good questions with a very tired face. Save the face for Thursday, because Grant reads faces.
     하워드: 집에 가서 자라는 뜻이야, 대니얼. 아주 피곤한 얼굴로 좋은 질문을 하고 있어. 얼굴은 목요일을 위해 아껴 둬. 그랜트는 얼굴을 읽어.
 
 149. DAN: So I've been told.
     댄: 그렇다고 들었어요.
 
-150. HOWARD: By Victoria, I assume, and she's right about that, at least. Good night, Daniel, and I'll see you Thursday at ten, so bring the originals.
+150. HOWARD: By Victoria, I assume, and she's right about that, at least. Good night, Daniel. I'll see you Thursday at ten, and bring the originals.
     하워드: 빅토리아한테서겠지. 적어도 그건 맞는 말이야. 잘 가, 대니얼. 목요일 열 시에 보지. 원본 가져와.
 
 ---
