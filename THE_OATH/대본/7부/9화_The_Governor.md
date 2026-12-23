@@ -7,7 +7,7 @@
 > - 배경: 새러토가스프링스 브로드웨이, 7월 4일 퍼레이드 출발 지점(2032년 7월 4일 일 오전 9시) → 31번가 선거 본부(7월 6일 화 오전) → 워싱턴 하원 본회의장·레이번 복도(7월 8일 목 오후) → 레이번 복도, 하틀리의 전화(같은 날 저녁). 한여름.
 > - 등장인물: Dan, Aisha, June, Marty, Gil, Elena, Sam, Former Governor Douglas Hartley(본선 상대, 새 등장), Parade Marshal(퍼레이드 진행 담당, 새 단역), Ben Whitaker, Presiding Officer Marion Teague(하원 의장 대행), Clarence Odell(전화), Rebecca Stone, Audience
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "favorability", "double digits", "front-runner", "name ID", "contrast, not attack", "voice vote", "the gentleman yields", "the ayes have it", "Plow first. Talk later.", "one debate"
+> - 이번 화의 핵심 표현: "favorability", "double digits", "limitation amendment", "Reardon who?", "contrast, not attack", "voice vote", "the gentleman yields", "the ayes have it", "Plow first. Talk later.", "one debate"
 > - 복선/연결: 3화 거스의 하틀리 평("위험한 남자") · 8화 하틀리 성명 · 보훈부 데이터 대조(6부 3화·18화 오델 "나머지 절반") · 14화 올버니 TV 토론
 
 ---
@@ -23,7 +23,7 @@
 003. PARADE MARSHAL: It's the same reason you don't stand behind cows, sir, and I'm told you've learned about cows.
     퍼레이드 진행자: 소 뒤에 안 서는 거랑 같은 이유죠. 소에 대해선 배우셨다고 들었어요.
 
-004. GIL: Everybody knows about the cow, because Forty-one is famous. She has more followers than me.
+004. GIL: Everybody knows about the cow. Forty-one is famous, and she has more followers than me.
     길: 그 소는 다 알아. 41번 유명하잖아. 나보다 팔로워가 많아.
 
 005. AISHA: Okay, facts first: Saratoga Springs means horse racing, old money, new money, and farmers. It votes for the other side, but not by much, and Hartley's spot is right in front of yours.
@@ -32,17 +32,17 @@
 006. DAN: He said he'd save me a spot, and he did, right behind him.
     댄: 자리 맡아 두겠다더니 진짜 그랬네요. 자기 바로 뒤에.
 
-007. MARTY: That's the knife, boychik, because in every photo he's first and you're after.
+007. MARTY: That's the knife, boychik: in every photo, he's first and you come after.
     마티: 그게 칼이야, 보이칙. 사진마다 그 사람이 먼저고 넌 그다음이지.
 
 008. HARTLEY: Congressman, there you are! I'm Doug Hartley, and we met once in 2029 at a bridge opening in Kingston. You stood in the rain while I had an umbrella, and I should have shared it.
     하틀리: 의원님! 여기 계셨네. 더그 하틀리예요. 2029년 킹스턴 다리 개통식에서 한 번 만났지요. 의원님은 비 맞고 서 있었는데 난 우산이 있었어요. 나눠 썼어야 했는데.
 
-009. DAN: Governor, I remember, because you gave a very short speech.
+009. DAN: Governor, I remember. You gave a very short speech.
     댄: 주지사님, 기억나요. 연설을 아주 짧게 하셨죠.
 
-010. HARTLEY: I give short speeches in the rain and long ones when it's warm, because that's upstate.
-    하틀리: 비 오면 짧게, 따뜻하면 길게. 그게 업스테이트예요.
+010. HARTLEY: I give short speeches in the rain and long ones when it's warm. That's just how upstate works.
+    하틀리: 비 오면 짧게, 따뜻하면 길게. 업스테이트는 원래 그래요.
 
 011. DAN: I've heard you have another secret: "Plow first. Talk later."
     댄: 비결이 하나 더 있다고 들었어요. "먼저 치우고, 말은 나중에."
@@ -59,13 +59,13 @@
 015. MARTY: You actually remember 1994, when you were just a kid?
     마티: 1994년을 기억한다고? 그땐 애였을 텐데?
 
-016. HARTLEY: I remember everything, Mr. Goldstein, because it's my only talent. I'm not smart, I just remember.
+016. HARTLEY: I remember everything, Mr. Goldstein. It's my only talent. I'm not smart, I just remember.
     하틀리: 전 다 기억해요, 골드스타인 씨. 그게 제 유일한 재주예요. 똑똑하진 않고 그냥 기억하는 거죠.
 
-017. AISHA: That's a lie, because he's very smart. Remembering is how smart people pretend not to be.
+017. AISHA: That's a lie. He's very smart, and remembering is how smart people pretend not to be.
     아이샤: 그건 거짓말이에요. 아주 똑똑해요. 기억력은 똑똑한 사람이 안 똑똑한 척하는 방법이에요.
 
-018. HARTLEY: And you're Aisha Bellamy from Harlem and Whitmore Crane, who found a document in 2026. I read about it, and it was good work, so I'd hire you.
+018. HARTLEY: And you're Aisha Bellamy from Harlem and Whitmore Crane, who found a document in 2026. I read about it, and it was good work. I'd hire you.
     하틀리: 그리고 당신은 아이샤 벨라미. 할렘, 휘트모어 크레인. 2026년에 문서를 찾아냈죠. 기사 읽었어요. 잘했어요. 채용하고 싶네요.
 
 019. AISHA: You can't afford me, Governor.
@@ -95,19 +95,19 @@
 027. JUNE: "Plow the forms." Oh no, that's a good line.
     준: "서류를 치워 버린다." 아 이런, 좋은 문장이네요.
 
-028. HARTLEY: Thank you, Ms. Park, and I liked "Who paid for this?" because it's four words.
+028. HARTLEY: Thank you, Ms. Park. I liked "Who paid for this?" It's four words.
     하틀리: 고마워요, 박 씨. 난 "누가 돈 냈냐고?"가 좋던데요. 네 단어잖아요.
 
-029. JUNE: He knows my name and he knows my line, so I feel very strange.
+029. JUNE: He knows my name and he knows my line, and I feel very strange.
     준: 제 이름도 알고 제 문장도 알아요. 기분이 너무 이상해요.
 
 030. PARADE MARSHAL: Governor, Congressman, two minutes! Governor, you're behind the fire truck, Congressman, you're behind the Governor, and please stay away from the horses.
     퍼레이드 진행자: 주지사님! 의원님! 2분 남았습니다. 주지사님은 소방차 뒤, 의원님은 주지사님 뒤입니다. 그리고 제발 말들한테서 떨어지세요.
 
-031. HARTLEY: One more thing, Congressman: my wife is in the hospital, but it's nothing serious, just a knee. She told me to say hello to your mother, because she read about the chair.
+031. HARTLEY: One more thing, Congressman: my wife is in the hospital, but it's nothing serious, just a knee. She told me to say hello to your mother, since she read about the chair.
     하틀리: 하나만 더요, 의원님. 아내가 병원에 있어요. 별건 아니고 무릎이요. 의원님 어머님께 안부 전해 달래요. 의자 얘기를 읽었대요.
 
-032. DAN: My mother will like that, so tell your wife I hope the knee heals fast.
+032. DAN: My mother will like that. Tell your wife I hope the knee heals fast.
     댄: 어머니가 좋아하시겠네요. 무릎이 빨리 낫길 바란다고 전해 주세요.
 
 033. HARTLEY: I'll tell her you said "fast." Damn it, everybody likes you, so let's walk.
@@ -125,7 +125,7 @@
 037. AUDIENCE: Hey, "Name one"! Name one!
     청중: 어이, "한 명만 대 봐"! 한 명만 대 봐!
 
-038. DAN: Okay, that's something and that's a start, so I'll take it.
+038. DAN: Okay, that's something, and it's a start. I'll take it.
     댄: 좋아요, 그래도 뭔가 있네요. 시작이에요. 받아들일게요.
 
 039. AUDIENCE: Name one horse! Name one horse!
@@ -143,10 +143,10 @@
 043. DAN: My father bet two dollars on him in 1973 and lost the two dollars, and he talked about it for forty years.
     댄: 아버지가 1973년에 그 말한테 2달러 걸었다가 날렸거든요. 그 얘기를 40년 하셨어요.
 
-044. AISHA: Okay, it's a bad Tuesday, so everybody sit, but not on the flour. The state university poll is the first general election poll, and it's Hartley fifty-two, Reardon forty-one.
+044. AISHA: Okay, it's a bad Tuesday. Everybody sit, but not on the flour. The state university poll is the first general election poll, and it's Hartley fifty-two, Reardon forty-one.
     아이샤: 자, 안 좋은 화요일이에요. 다들 앉아요, 밀가루 말고. 주립대 여론조사가 첫 본선 조사인데, 하틀리 52, 레이든 41이에요.
 
-045. GIL: Eleven points sounds like a lot, so is that bad?
+045. GIL: Eleven points sounds like a lot to me, so is that bad?
     길: 11포인트면 많은 것 같은데, 그거 나쁜 거야?
 
 046. MARTY: That's double digits, which means more than ten. In politics, double digits means people already decided, and you're asking them to change their minds.
@@ -155,7 +155,7 @@
 047. AISHA: And then there's favorability, which is how many people like you as a person. Hartley is sixty-three percent favorable, the highest of any politician in the state.
     아이샤: 그리고 호감도요. 사람으로서 얼마나 좋아하느냐예요. 하틀리는 호감 63%. 주 정치인 중 최고예요.
 
-048. DAN: And what about mine, since I'm afraid to ask?
+048. DAN: And what about mine, since I'm almost afraid to ask?
     댄: 그럼 내 건요? 묻기도 무섭네요.
 
 049. AISHA: You're forty-four favorable, thirty-one unfavorable, and twenty-five "never heard of him." Most of the twenty-five are north of Albany.
@@ -176,19 +176,19 @@
 054. DAN: Okay, then what's his record, not his personality, but his record?
     댄: 좋아요. 그럼 기록은요? 성격 말고 기록이요.
 
-055. JUNE: He's good on roads, because he fixed the Thruway and two hundred bridges with no tax increases.
+055. JUNE: He's good on roads. He fixed the Thruway and two hundred bridges with no tax increases.
     준: 도로는 잘했어요. 스루웨이 고치고 다리 2백 개 고쳤어요. 세금도 안 올리고요.
 
 056. AISHA: And in 2028 he vetoed a nursing home staffing bill that set minimum nurses per patient, because he said it cost too much. That's the one thing.
     아이샤: 그리고 2028년에 요양원 인력 법안에 거부권을 썼어요. 환자당 최소 간호사 수를 정하는 법안이요. 돈이 너무 든다고요. 그게 딱 하나예요.
 
-057. DAN: A nurse bill, so he vetoed a nurse bill.
-    댄: 간호사 법안이라. 간호사 법안에 거부권을 썼네요.
+057. DAN: So the one thing he vetoed was a bill about nurses.
+    댄: 간호사 법안이라. 하필 간호사 법안에 거부권을 썼네요.
 
-058. MARTY: Boychik, I see your face, so don't make the race about that veto, not yet.
+058. MARTY: Boychik, I see your face. Don't make the race about that veto, not yet.
     마티: 보이칙, 네 표정 보인다. 그 거부권으로 선거를 몰고 가지 마. 아직은.
 
-059. DAN: Why not, when it's nurses, which is what I've fought for in the House?
+059. DAN: Why not? It's nurses, and that's what I've fought for in the House.
     댄: 왜요? 간호사 문제잖아요. 제가 하원에서 싸워 온 거고요.
 
 060. MARTY: Because if you attack the weather, people defend the weather. It's contrast, not attack, which in English means don't say he's bad, say what you'd do differently, and let people draw the line.
@@ -203,13 +203,13 @@
 063. MARTY: Waiting for what, exactly, with all that money?
     마티: 그 돈 다 들고 정확히 뭘 기다리는데?
 
-064. JUNE: For us to make a mistake, because that's what money does when it's patient.
+064. JUNE: For us to make a mistake. That's what money does when it's patient.
     준: 우리가 실수하기를요. 참을성 있는 돈은 그렇게 해요.
 
-065. DAN: Then let's not make one this week. On Thursday I have to be in Washington, because there's still one thing I can do in the House.
+065. DAN: Then let's not make one this week. On Thursday I have to be in Washington, since there's still one thing I can do in the House.
     댄: 그럼 이번 주엔 실수하지 말죠. 목요일엔 워싱턴에 가야 해요. 하원에서 아직 할 수 있는 게 하나 있거든요.
 
-066. AISHA: That's the VA amendment, and Ben calls about it every day, because he's excited, for Ben.
+066. AISHA: That's the VA amendment. Ben calls about it every day, and he's excited, for Ben.
     아이샤: 보훈부 수정안이요. 벤이 매일 그걸로 전화해요. 신났어요, 벤치고는요.
 
 067. BEN: Congressman, you're here, good. It's two-fifteen, and the VA funding bill is on the floor. Your amendment is number nine, with five minutes of debate and then a voice vote.
@@ -230,7 +230,7 @@
 072. BEN: That's unless the VA calls the veteran first, sends a letter, and waits thirty days. A human being has to check before the money stops.
     벤: 보훈부가 먼저 그분께 전화하고, 편지를 보내고, 30일을 기다리지 않는 한이요. 돈이 끊기기 전에 사람이 확인해야 하는 거죠.
 
-073. DAN: Call first, so that's the whole thing, isn't it, Ben?
+073. DAN: Call first, and that's the whole thing, isn't it, Ben?
     댄: 먼저 전화하라. 그게 전부죠, 벤?
 
 074. BEN: That's the whole thing, and it's called a limitation amendment. You can't change the law in a funding bill, but you can say what the money can't be used for.
@@ -260,7 +260,7 @@
 082. DAN: Last year the VA had four thousand of these mistakes, and they promised a plan. The plan came in September, and it's a good plan, but it's not a fix.
     댄: 작년에 보훈부에서 이런 실수가 4천 건 있었고, 계획을 약속했습니다. 계획은 9월에 나왔습니다. 좋은 계획이지만 해결책은 아닙니다.
 
-083. DAN: This amendment is a small fix: call first, write first, and wait thirty days. Then if he's really gone, stop the money, because a human being checks, and that's all.
+083. DAN: This amendment is a small fix: call first, write first, and wait thirty days. Then if he's really gone, stop the money. A human being checks, and that's all.
     댄: 이 수정안은 작은 해결책입니다. 먼저 전화하고, 먼저 편지하고, 30일을 기다린다. 그래도 정말 돌아가셨다면 그때 돈을 끊는다. 사람이 확인하는 것, 그게 전부입니다.
 
 084. DAN: Mr. Odell is watching from the Bronx, and he told me not to write it down but to do it. So I'm doing it, and I yield back.
@@ -269,7 +269,7 @@
 085. TEAGUE: The gentleman yields back. Does anyone seek recognition in opposition?
     티그: 의원께서 발언을 마치셨습니다. 반대 발언하실 분 계십니까?
 
-086. BEN: This is the scary part, because if somebody stands up, it becomes a fight. If nobody stands up, it's a voice vote.
+086. BEN: This is the scary part. If somebody stands up, it becomes a fight, and if nobody stands up, it's a voice vote.
     벤: 이게 무서운 부분이에요. 누가 일어서면 싸움이 되고, 아무도 안 일어서면 구두 표결이에요.
 
 087. DAN: What's a voice vote again? Remind me.
@@ -290,10 +290,10 @@
 092. TEAGUE: In the opinion of the chair, the ayes have it, and the amendment is agreed to.
     티그: 의장이 보기에 찬성이 우세합니다. 수정안은 가결되었습니다.
 
-093. BEN: That's it, because it passed. It took four years and ninety seconds, and nobody said no.
+093. BEN: That's it, and it passed, after four years and ninety seconds, and nobody said no.
     벤: 끝났어요. 통과됐어요. 4년하고 90초. 아무도 반대 안 했어요.
 
-094. DAN: Nobody said no? Not one?
+094. DAN: Nobody said no, not even one person?
     댄: 아무도 반대 안 했어요? 한 명도?
 
 095. BEN: Not one, because nobody wants to be the person who voted to cut off living veterans, not in an election year.
@@ -308,13 +308,13 @@
 098. DAN: So it's only half.
     댄: 그럼 반뿐이네요.
 
-099. BEN: It's half, and the other half is in the Senate again, because everything is in the Senate, sir.
+099. BEN: It's half, and the other half is in the Senate again. Everything is in the Senate, sir.
     벤: 반이에요. 나머지 반은 또 상원에 있어요. 모든 게 상원에 있어요, 의원님.
 
-100. DAN: Then I'd better get there soon, so call Clarence for me.
+100. DAN: Then I'd better get there soon. Call Clarence for me.
     댄: 그럼 빨리 거기 가야겠네요. 클래런스한테 전화 좀 해 줘요.
 
-101. CLARENCE: Congressman, I watched on the computer at the Bronx office, because Rosa set it up. Three veterans were with me, and one of them cried, but not me.
+101. CLARENCE: Congressman, I watched on the computer at the Bronx office, which Rosa set up. Three veterans were with me, and one of them cried, but not me.
     클래런스: 의원 양반, 봤소. 브롱크스 사무실 컴퓨터로. 로사가 틀어 줬지. 참전 용사 셋이 같이 있었는데 하나가 울었소. 난 아니고.
 
 102. DAN: It passed, Mr. Odell, by voice vote, and nobody said no.
@@ -323,7 +323,7 @@
 103. CLARENCE: I heard "the ayes have it," and I liked that. In the Army we said "Hooah," which is the same thing, only louder.
     클래런스: "찬성이 우세합니다" 들었소. 그거 좋더군. 군대에선 "후아"라고 했지. 같은 거요. 더 클 뿐.
 
-104. DAN: Ben says it's only half, because the Senate still has to pass it.
+104. DAN: Ben says it's only half, since the Senate still has to pass it.
     댄: 벤이 반뿐이래요. 상원이 아직 통과시켜야 해서요.
 
 105. CLARENCE: Then it's half of the other half, so a quarter. I was in Germany in '73, and you learn to count small.
@@ -332,16 +332,16 @@
 106. DAN: Germany? You never told me about Germany.
     댄: 독일이요? 독일 얘긴 한 번도 안 하셨잖아요.
 
-107. CLARENCE: You never asked, because you asked about the computer. The computer said I was dead, but I wasn't.
+107. CLARENCE: You never asked me about it. You asked about the computer. The computer said I was dead, but I wasn't.
     클래런스: 안 물었으니까. 당신은 컴퓨터 얘기만 물었지. 컴퓨터는 내가 죽었다고 했소. 난 안 죽었고.
 
 108. DAN: I'll ask when I'm back in the Bronx, over coffee.
     댄: 브롱크스 돌아가면 여쭤볼게요. 커피 마시면서요.
 
-109. CLARENCE: Bring Gus's, the terrible one, because the office coffee is worse, since Pat the boiler makes it.
+109. CLARENCE: Bring Gus's, the terrible one. The office coffee is worse, since Pat the boiler makes it.
     클래런스: 거스네 걸로 가져와요. 그 끔찍한 거. 사무실 커피는 더 나빠. 보일러 팻이 만들거든.
 
-110. REBECCA: Congressman, Rebecca Stone, on the record. You just passed an amendment in the House while running for the Senate, so is this campaigning on the floor?
+110. REBECCA: Congressman, Rebecca Stone, on the record. You just passed an amendment in the House while running for the Senate. Is this campaigning on the floor?
     레베카: 의원님, 레베카 스톤이에요. 공식 질문이요. 상원 출마 중에 하원에서 수정안을 통과시키셨는데, 본회의장에서 선거운동 하시는 건가요?
 
 111. DAN: On the record, it's my job until January, and I was elected to do it. If it helps me in November, fine, and if it hurts me, it still helps Mr. Odell.
@@ -359,23 +359,23 @@
 115. DAN: And are you actually going to write it?
     댄: 그래서 진짜 쓸 거예요?
 
-116. REBECCA: Of course, because it's true. That's his trick: he only does things that are true and look good, and it's very hard to cover.
-    레베카: 당연하죠. 사실이니까요. 그게 그 사람 수법이에요. 사실이면서 보기 좋은 일만 해요. 취재하기 엄청 어려워요.
+116. REBECCA: Of course. It's true, and that's his trick: he only does things that are true and look good, which makes him very hard to cover.
+    레베카: 당연하죠. 사실이니까요. 그게 그 사람 수법이에요. 사실이면서 보기 좋은 일만 해요. 그래서 취재하기 엄청 어려워요.
 
-117. HARTLEY: Congressman, it's Doug Hartley, so is this a good time? I can call back, since my wife says I always call at bad times.
+117. HARTLEY: Congressman, it's Doug Hartley. Is this a good time? I can call back, since my wife says I always call at bad times.
     하틀리: 의원님, 더그 하틀리예요. 지금 괜찮아요? 다시 걸어도 돼요. 아내 말로는 내가 늘 안 좋은 때 전화한대요.
 
-118. DAN: It's fine, Governor, so how's her knee?
-    댄: 괜찮아요, 주지사님. 무릎은 좀 어떠세요?
+118. DAN: It's fine, Governor, and how is your wife's knee doing?
+    댄: 괜찮아요, 주지사님. 부인 무릎은 좀 어떠세요?
 
-119. HARTLEY: It's better, and she's walking. She said to thank you for "fast," and she also said you passed something today for the veterans, because she watched C-SPAN in the hospital.
+119. HARTLEY: It's better, and she's walking. She said to thank you for "fast," and she also said you passed something today for the veterans. She watched C-SPAN in the hospital.
     하틀리: 좋아졌어요. 걷고 있어요. "빨리" 고맙다고 전해 달래요. 그리고 오늘 참전 용사 관련해서 뭘 통과시켰다면서요. 병원에서 C-SPAN을 봤대요.
 
 120. DAN: Your wife actually watches C-SPAN, Governor, on purpose?
     댄: 부인께서 C-SPAN을 일부러 보세요, 주지사님?
 
-121. HARTLEY: Only in hospitals, because she says it's the only thing more boring than the ceiling. Congratulations, because that's a good amendment, and I'd have signed it.
-    하틀리: 병원에서만요. 천장보다 지루한 게 그것뿐이래요. 축하해요. 좋은 수정안이에요. 나라도 서명했을 거예요.
+121. HARTLEY: Only when she's in the hospital. She says it's the only thing more boring than the ceiling. Congratulations, that's a good amendment, and I'd have signed it.
+    하틀리: 병원에 있을 때만요. 천장보다 지루한 게 그것뿐이래요. 축하해요. 좋은 수정안이에요. 나라도 서명했을 거예요.
 
 122. DAN: Thank you. Rebecca says you're calling me about debates tonight.
     댄: 감사합니다. 레베카 말로는 오늘 밤 토론 건으로 전화하신다던데요.
@@ -416,8 +416,8 @@
 134. DAN: Except for one of us, in November.
     댄: 우리 중 한 명만 빼고요. 11월에.
 
-135. HARTLEY: Except one of us, and that's the part I'm not polite about. Good night, Congressman, and say hello to your mother. And tell Gus the coffee was terrible, because he'll understand.
-    하틀리: 우리 중 한 명만 빼고. 그 부분은 내가 예의 차리지 않을 거예요. 안녕히 주무세요, 의원님. 어머님께 안부 전해 주시고, 거스한테 커피 끔찍했다고 전해 줘요. 알아들을 거예요.
+135. HARTLEY: Except one of us, and that's the part I'm not polite about. Good night, Congressman, and say hello to your mother. And tell Gus the coffee was terrible. He'll know what it means.
+    하틀리: 우리 중 한 명만 빼고. 그 부분은 내가 예의 차리지 않을 거예요. 안녕히 주무세요, 의원님. 어머님께 안부 전해 주시고, 거스한테 커피 끔찍했다고 전해 줘요. 무슨 뜻인지 알 거예요.
 
 136. AISHA: Well? I heard half, and you said "I accept." Why did you accept only one?
     아이샤: 그래서요? 반만 들었는데 "받아들이겠다"고 했잖아요. 왜 한 번을 받았어요?
@@ -431,7 +431,7 @@
 139. DAN: Then one is too many, and that's the risk.
     댄: 그럼 한 번도 너무 많은 거죠. 그게 위험이에요.
 
-140. MARTY: Boychik, I'm calling from the deli, because Rebecca already posted it: "Hartley, Reardon Agree to One Debate." Do you know what the comments say?
+140. MARTY: Boychik, I'm calling from the deli. Rebecca already posted it: "Hartley, Reardon Agree to One Debate." Do you know what the comments say?
     마티: 보이칙, 델리에서 전화한다. 레베카가 벌써 올렸어. "하틀리·레이든, 토론 1회 합의." 댓글이 뭐라는지 알아?
 
 141. DAN: What do the comments say, Marty?
@@ -452,11 +452,11 @@
 146. AISHA: Are those boots still clean?
     아이샤: 그 장화 아직 깨끗해요?
 
-147. DAN: They're in my closet, and Elena says they smell like the barn, but I haven't let her wash them.
-    댄: 내 옷장에 있어요. 엘레나가 헛간 냄새 난대요. 근데 못 빨게 했어요.
+147. DAN: They're in a closet, and Elena says they smell like the barn, but I haven't let her wash them.
+    댄: 옷장에 있어요. 엘레나가 헛간 냄새 난대요. 근데 못 빨게 했어요.
 
-148. ELENA: He hasn't, because I tried twice and he hid them in Sam's room. Sam says he can smell them through the door.
-    엘레나: 못 빨게 했어. 두 번 시도했는데 샘 방에 숨겼더라. 샘이 문 너머로도 냄새 난대.
+148. ELENA: He hasn't. I tried twice, and he hid them in Sam's closet. Sam says he can smell them through the door.
+    엘레나: 못 빨게 했어. 두 번 시도했더니 샘 방 옷장에 숨겼더라. 샘이 문 너머로도 냄새 난대.
 
 149. SAM: I can, and it's like a cow is living with us, a small, invisible cow.
     샘: 나는 맡아. 소가 같이 사는 것 같아. 작고 안 보이는 소.
