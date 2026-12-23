@@ -462,7 +462,7 @@
     엘레나: 대니, 그 사람은 증인이 아니야.
 
 150. DAN: Let me say it plain. Everybody's a witness to something, and on Thursday, I find out what he's seen and what he's afraid of.
-    댄: 쉽게 말할게. 누구나 뭔가의 증인이야. 목요일에 그 사람이 뭘 봤는지, 그리고 뭘 두려워하는지 알아낼 거야.
+    댄: 쉽게 말할게요. 누구나 뭔가의 증인이야. 목요일에 그 사람이 뭘 봤는지, 그리고 뭘 두려워하는지 알아낼 거야.
 
 ---
 

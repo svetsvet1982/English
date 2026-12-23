@@ -462,7 +462,7 @@
     댄: 월터 헤인스는 오늘 밤 케이블 뉴스가 날 뭐라고 부르든 신경 안 써. 약을 받았으니까.
 
 150. DAN: Let me say it plain. I said please, and a man got his heart medicine, so if that's weak, I'll be weak again tomorrow.
-    댄: 쉽게 말할게. 내가 부탁한다고 했고, 그래서 한 사람이 심장약을 받았어. 그게 약한 거라면, 내일도 약할 거야.
+    댄: 쉽게 말할게요. 내가 부탁한다고 했고, 그래서 한 사람이 심장약을 받았어. 그게 약한 거라면, 내일도 약할 거야.
 
 ---
 

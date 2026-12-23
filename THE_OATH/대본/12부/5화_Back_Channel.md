@@ -462,7 +462,7 @@
     엘레나: 그렇지, 워싱턴이지. 그게 더 나빠.
 
 150. DAN: Let me say it plain. Twenty-three people called home tonight, and thirty people know why. I'm going to need every one of those thirty to keep quiet until October.
-    댄: 쉽게 말할게. 오늘 밤 스물세 명이 집에 전화했고, 서른 명이 그 이유를 알아. 그리고 10월까지 그 서른 명 전원이 입을 다물어야 해.
+    댄: 쉽게 말할게요. 오늘 밤 스물세 명이 집에 전화했고, 서른 명이 그 이유를 알아. 그리고 10월까지 그 서른 명 전원이 입을 다물어야 해.
 
 ---
 
