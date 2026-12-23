@@ -194,8 +194,8 @@
 060. MARTY: That's true, and Nina says it's probably legally true too.
     마티: 맞는 말이야. 니나는 아마 법적으로도 맞을 거래.
 
-061. ROSE: Everybody sit down. I'll only say it once. Eat first. Then we fight. That's been the rule in this kitchen since 1959. Nicky, that means you too.
-    로즈: 다들 앉아. 한 번만 말할 거야. 먼저 먹어. 싸움은 그다음. 1959년부터 이 부엌의 규칙이야. 니키, 너도 포함이야.
+061. ROSE: Everybody sit down. I'll only say it once. Eat first. Then we fight. It was my mother's rule, and it's been the rule in this kitchen since 1983. Nicky, that means you too.
+    로즈: 다들 앉아. 한 번만 말할 거야. 먼저 먹어. 싸움은 그다음. 우리 엄마 규칙이었고, 1983년부터 이 부엌의 규칙이야. 니키, 너도 포함이야.
 
 062. NICKY: Grandma, what are we going to be fighting about today?
     니키: 할머니, 오늘은 뭘 가지고 싸우는 거야?
@@ -347,8 +347,8 @@
 111. MARTY: I was at the diner, and it's the same table. Gus moved it.
     마티: 다이너에 있었지. 같은 식탁이야. 거스가 옮겼거든.
 
-112. GUS: I didn't move it, my father did, in 1979, for your wedding reception, Rose. Don't you remember?
-    거스: 내가 옮긴 거 아니야. 1979년에 우리 아버지가 옮겼지. 로즈, 네 결혼 피로연 때문에. 기억 안 나?
+112. GUS: I didn't move it, my father did, in 1978, for your wedding reception, Rose. Don't you remember?
+    거스: 내가 옮긴 거 아니야. 1978년에 우리 아버지가 옮겼지. 로즈, 네 결혼 피로연 때문에. 기억 안 나?
 
 113. ROSE: I remember. John danced on it badly, and your father charged us for the table.
     로즈: 기억나. 존이 그 위에서 엉망으로 춤췄고, 너희 아버지가 식탁 값을 청구했지.

@@ -161,8 +161,8 @@
 049. ELENA: That's one, Danny, and I'm counting again tonight, like always.
     엘레나: 그게 한 번이야, 대니. 오늘 밤도 늘 그렇듯 세고 있어.
 
-050. NIKOS: It's Saturday at ten a.m. in Saint Demetrios, for Rose Eleni Reardon, who was born on Thirty-first Street in 1954. She was baptized in this church and married here in 1979, and today, she comes home here.
-    니코스: 토요일 오전 10시, 성 디미트리오스 성당입니다. 로즈 엘레니 레이든, 1954년 31번가에서 태어났습니다. 이 성당에서 세례를 받고 1979년에 혼인했으며, 오늘 이곳으로 돌아옵니다.
+050. NIKOS: It's Saturday at ten a.m. in Saint Demetrios, for Rose Eleni Reardon, who was born on Thirty-first Street in 1954. She was baptized in this church and married here in 1978, and today, she comes home here.
+    니코스: 토요일 오전 10시, 성 디미트리오스 성당입니다. 로즈 엘레니 레이든, 1954년 31번가에서 태어났습니다. 이 성당에서 세례를 받고 1978년에 혼인했으며, 오늘 이곳으로 돌아옵니다.
 
 051. CONGREGATION: Kyrie eleison, Kyrie eleison, Kyrie eleison.
     회중: 키리에 엘레이손, 키리에 엘레이손, 키리에 엘레이손.
