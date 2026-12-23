@@ -7,7 +7,7 @@
 > - 배경: 세인트루이스 워싱턴 대학 토론장 무대, 현장 점검(2036년 10월 14일 화 오후 4시) → 같은 무대, 타운홀 토론(같은 날 밤 8시~9시 30분) → 무대 뒤 대기실(밤 10시) → 버지니아 헨리코 카운티 재향군인회관(10월 16일 목 밤 9시 40분). 가을.
 > - 등장인물: Dan, Elena, Owen Gallagher, Aisha, June, Marty, Dev Kapoor, Agent Dana Whitfield, MODERATOR(앙드레 윌크스, 새 단역), Gov. Lucas Brandt, Keisha Monroe(새 단역, 간호사), Ray Dunbar(새 단역, 트럭 운전사), Denise(새 단역, 퍼거슨의 교사), AUDIENCE, Rose(전화), Lupe Torres(문자), Patsy Holcomb, Wayne Tibbs
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "a town hall debate", "undecided voters", "a staffing ratio", "a mandate", "in plain English", "a turning point", "connect with", "a moment", "the same stop", "Folks" vs. a name
+> - 이번 화의 핵심 표현: "a town hall debate", "undecided voters", "a staffing ratio", "That's my number.", "a mandate", "in plain English", "a complicated issue", "the fine print", "a swing", "Folks" vs. a name
 > - 복선/연결: 9부 9화·10부 9화 엘레나의 간호사 비율 약속(연구 10월 종료) · 10화 거스 "그가 'folks' 하면 넌 이름" · 12화 "연단은 증인석" · 4화 팻시 "10월 9시 40분에 오면 커피"
 
 ---
@@ -77,11 +77,11 @@
 021. MARTY: Tonight's the last one that matters, because the third debate is in Vegas on a Wednesday against baseball, and nobody watches the third debate.
     마티: 중요한 건 오늘 밤이 마지막이야. 3차 토론은 라스베이거스에서 수요일에 야구랑 붙는데, 아무도 3차 토론은 안 봐.
 
-022. ROSE: Danny, I'm calling before, not after, because Gus is here and he wants the phone.
+022. ROSE: Danny, I'm calling before, not after. Gus is here, and he wants the phone.
     로즈: 대니, 끝나고 말고 전에 전화하는 거야. 거스가 여기 있는데 전화 달래.
 
-023. GUS: Senator, I read that there's no podium tonight, so walk to them. When he says "folks," you say a name, and that's all, so go.
-    거스: 상원의원님, 오늘은 연단 없다고 읽었어. 그러니 걸어가. 그 사람이 "여러분" 하면 넌 이름을 말해. 그게 다야. 가.
+023. GUS: Senator, I read there's no podium tonight, so walk to them. When he says "folks," you say a name, and that's all you need.
+    거스: 상원의원님, 오늘은 연단 없다고 읽었어. 그러니 걸어가. 그 사람이 "여러분" 하면 넌 이름을 말해. 그거면 돼.
 
 024. DAN: That's all you've got for me tonight, Gus, after all this?
     댄: 이 모든 게 걸렸는데 오늘 밤 해 줄 말이 그게 다예요, 거스?
@@ -89,7 +89,7 @@
 025. GUS: Your father won the next vote with two eggs and one sentence, and you have a whole night, which is too much. Use less.
     거스: 네 아버지는 달걀 두 개랑 한 문장으로 다음 투표를 이겼어. 넌 밤 하나를 통째로 갖고 있는데, 그건 너무 많아. 덜 써.
 
-026. ROSE: Danny, stand up straight, say it plain, and breathe, because Elena told me you forget to breathe.
+026. ROSE: Danny, stand up straight, say it plain, and breathe. Elena told me you forget to breathe.
     로즈: 대니, 똑바로 서서 쉽게 말하고, 숨 쉬어. 엘레나가 너 숨 쉬는 거 잊는다더라.
 
 027. WHITFIELD: Sir, it's five minutes. Cadence, your seat is in the family section, in the third row.
@@ -104,7 +104,7 @@
 030. MODERATOR: The candidates have two minutes to answer and one minute to respond, and the first question goes to Senator Reardon. Ma'am, go ahead.
     사회자: 후보들은 답변 2분, 반론 1분이고, 첫 질문은 레이든 의원님께 갑니다. 선생님, 질문하세요.
 
-031. DENISE: Senator, I'm a teacher in Ferguson, and my rent went up four hundred dollars this year. What are you going to do about it? Short, please, because I watched Denver.
+031. DENISE: Senator, I'm a teacher in Ferguson, and my rent went up four hundred dollars this year. What are you going to do about it? Keep it short, please, since I watched Denver.
     드니즈: 의원님, 전 퍼거슨의 교사인데 올해 월세가 4백 달러 올랐어요. 어떻게 하실 거예요? 덴버 봤으니까 짧게 부탁해요.
 
 032. AUDIENCE: Ha, she watched Denver!
@@ -119,7 +119,7 @@
 035. DAN: Denise, the president can't set your rent, and anybody who says he can is lying. What I can do is help your city build more apartments, because more apartments means lower rent, but it takes a few years.
     댄: 드니즈, 대통령은 월세를 정할 수 없고, 정할 수 있다는 사람은 거짓말하는 거예요. 제가 할 수 있는 건 도시가 아파트를 더 짓도록 돕는 거예요. 아파트가 많아지면 월세가 내려가지만, 몇 년 걸려요.
 
-036. DAN: That's not what you want to hear, because you want it next month. I can't give you next month, but I can give you the truth, and the truth is a few years.
+036. DAN: That's not what you want to hear. You want it next month. I can't give you next month, but I can give you the truth, and the truth is a few years.
     댄: 듣고 싶은 말은 아니죠. 다음 달을 원하시니까요. 다음 달은 못 드리지만 진실은 드릴 수 있고, 진실은 몇 년이에요.
 
 037. OWEN: That was thirty-nine seconds, and he stopped. Somebody hold me.
@@ -143,10 +143,10 @@
 043. AUDIENCE: Ha, now he's going to steal it from him!
     청중: 하, 이제 그걸 훔치겠대!
 
-044. MARTY: He agreed with him on live television, so kid, that's either genius or a breakdown.
+044. MARTY: He agreed with him on live television. Kid, that's either genius or a breakdown.
     마티: 생방송에서 상대한테 동의했어. 얘야, 그건 천재거나 멘붕이거나야.
 
-045. AISHA: It's honest, so look at the teacher. She's nodding at both of them, and that's a vote that's still open.
+045. AISHA: It's honest. Look at the teacher: she's nodding at both of them, and that's a vote that's still open.
     아이샤: 정직한 거예요. 그 선생님 보세요. 두 사람한테 다 고개 끄덕이는데, 아직 열려 있는 표예요.
 
 046. MODERATOR: Next question, from the lady in the second row. Go ahead, please.
@@ -197,10 +197,10 @@
 061. MODERATOR: Governor Brandt, what is your number for Keisha tonight?
     사회자: 브랜트 주지사님, 오늘 밤 키샤 씨에게 드릴 숫자는요?
 
-062. BRANDT: Folks, I respect nurses, because my mother was a nurse. But I don't think Washington should tell every hospital in America how to staff, because a hospital in Ohio isn't a hospital in New York.
-    브랜트: 여러분, 전 간호사를 존경합니다. 제 어머니도 간호사셨거든요. 하지만 오하이오의 병원은 뉴욕의 병원이 아니니, 워싱턴이 미국의 모든 병원에 인력 배치를 지시해선 안 된다고 봅니다.
+062. BRANDT: Folks, I respect nurses, because my mother was a nurse. But I don't think Washington should tell every hospital in America how to staff. A hospital in Ohio isn't a hospital in New York.
+    브랜트: 여러분, 전 간호사를 존경합니다. 제 어머니도 간호사셨거든요. 하지만 워싱턴이 미국의 모든 병원에 인력 배치를 지시해선 안 된다고 봅니다. 오하이오의 병원은 뉴욕의 병원이 아니에요.
 
-063. BRANDT: If you put a number in a law, small hospitals will close because they can't afford it. That's not simple, it's a mandate, a rule from Washington with no money attached.
+063. BRANDT: If you put a number in a law, small hospitals will close because they can't afford it. That's not simple. It's a mandate, a rule from Washington with no money attached.
     브랜트: 숫자를 법에 넣으면 작은 병원들은 감당 못 해서 문을 닫을 겁니다. 그건 간단한 게 아니라 의무 규정이에요. 돈은 안 붙은 워싱턴의 규칙이죠.
 
 064. KEISHA: Governor, with respect, I asked you for your number.
@@ -221,16 +221,16 @@
 069. MODERATOR: Senator, you have a minute to respond to the governor.
     사회자: 의원님, 주지사님께 반론할 1분이 있습니다.
 
-070. DAN: The governor's right that small hospitals can't afford it alone, so the number comes with money, and that's the fire station. Keisha, I'm not going to explain the fire station, because you already know it.
+070. DAN: The governor's right that small hospitals can't afford it alone, so the number comes with money, and that's the fire station. Keisha, I'm not going to explain the fire station. You already know it.
     댄: 작은 병원은 혼자 감당 못 한다는 주지사님 말씀은 맞아요. 그래서 숫자엔 돈이 같이 가요. 그게 소방서예요. 키샤, 소방서는 설명 안 할게요. 이미 아시잖아요.
 
-071. KEISHA: I know it, because I watched Denver, and I got "fire station" in two words.
+071. KEISHA: I know it. I watched Denver, and I got "fire station" in two words.
     키샤: 알아요. 덴버 봤거든요. "소방서"는 두 단어로 알아들었어요.
 
 072. DAN: You really got the whole idea in just two words?
     댄: 정말 두 단어만으로 전체 아이디어를 알아들으셨어요?
 
-073. KEISHA: I'm a nurse, so we don't have time for more, and tonight you didn't explain it.
+073. KEISHA: I'm a nurse; we don't have time for more. And tonight you didn't explain it.
     키샤: 간호사라 더 들을 시간이 없어요. 오늘 밤엔 설명 안 하셨네요.
 
 074. AUDIENCE: Ha, he didn't explain it this time!
@@ -239,8 +239,8 @@
 075. MODERATOR: Next question, from the gentleman in the front row. Go ahead.
     사회자: 다음 질문, 앞줄 선생님. 질문하세요.
 
-076. RAY: My name's Ray Dunbar, and I've driven a truck for thirty years. I got laid off in August, because the company sold the routes to an app.
-    레이: 레이 던바입니다. 30년 트럭을 몰았어요. 회사가 노선을 앱에 팔아서 8월에 잘렸어요.
+076. RAY: My name's Ray Dunbar, and I've driven a truck for thirty years. I got laid off in August when the company sold the routes to an app.
+    레이: 레이 던바입니다. 30년 트럭을 몰았어요. 회사가 노선을 앱에 팔면서 8월에 잘렸어요.
 
 077. RAY: My question's for the senator, and I want it in plain English, with no numbers and no studies. If you win, what's different in my life in four years? Just tell me.
     레이: 질문은 의원님께 드리는데, 숫자도 연구도 말고 쉬운 말로 해 주세요. 의원님이 이기면 4년 뒤 제 삶에서 뭐가 달라집니까? 그냥 말해 주세요.
@@ -260,8 +260,8 @@
 082. RAY: Okay.
     레이: 좋아요.
 
-083. DAN: One, if you get sick, there's a hospital near you that's open at night. Two, if your wife is in that hospital, her nurse has four patients, not eight.
-    댄: 하나, 아프시면 근처에 밤에도 여는 병원이 있을 거예요. 둘, 부인이 그 병원에 계시면 간호사가 맡은 환자는 여덟이 아니라 넷일 거예요.
+083. DAN: One, Ray, if you get sick, there's a hospital near you that's open at night. Two, if your wife is in that hospital, her nurse has four patients, not eight.
+    댄: 하나, 레이, 아프시면 근처에 밤에도 여는 병원이 있을 거예요. 둘, 부인이 그 병원에 계시면 간호사가 맡은 환자는 여덟이 아니라 넷일 거예요.
 
 084. RAY: And what's number three, Senator, the one for me?
     레이: 그리고 셋째는요, 의원님, 저를 위한 거?
@@ -272,8 +272,8 @@
 086. RAY: That's it? That's really all you're going to tell me?
     레이: 그게 다예요? 정말 그것만 말씀하실 거예요?
 
-087. DAN: That's it, and if I'm wrong in four years, you come find me at the same time and the same stop. My father drove a bus, and he always came back to the same stop.
-    댄: 그게 다예요. 4년 뒤에 제가 틀렸으면 같은 시간, 같은 정류장으로 절 찾아오세요. 우리 아버지가 버스를 모셨는데, 늘 같은 정류장으로 돌아오셨어요.
+087. DAN: That's it, Ray, and if I'm wrong in four years, you come find me at the same time and the same stop. My father drove a bus, and he always came back to the same stop.
+    댄: 그게 다예요, 레이. 4년 뒤에 제가 틀렸으면 같은 시간, 같은 정류장으로 절 찾아오세요. 우리 아버지가 버스를 모셨는데, 늘 같은 정류장으로 돌아오셨어요.
 
 088. RAY: Huh, okay.
     레이: 허, 알겠어요.
@@ -296,7 +296,7 @@
 094. BRANDT: I'm sorry?
     브랜트: 뭐라고요?
 
-095. RAY: My name is Ray, and I'm not folks, I'm Ray.
+095. RAY: My name is Ray. I'm not "folks"; I'm Ray.
     레이: 제 이름은 레이예요. 전 '여러분'이 아니라 레이예요.
 
 096. AUDIENCE: Ohhh, he said his name is Ray!
@@ -308,13 +308,13 @@
 098. RAY: How?
     레이: 어떻게요?
 
-099. BRANDT: Well, it's simple, because we'll—it's a complicated issue, Ray, with a lot of parts.
+099. BRANDT: Well, it's simple. We'll—it's a complicated issue, Ray, with a lot of parts.
     브랜트: 음, 간단해요. 우리가—복잡한 문제예요, 레이. 여러 부분이 있죠.
 
 100. AUDIENCE: Ha, now all of a sudden it's very complicated!
     청중: 하, 이제 갑자기 아주 복잡하대!
 
-101. JUNE: He said "complicated," Brandt actually said "complicated." Okay, so here's the headline: "It's Ray," in two words, and it's over. I love Ray.
+101. JUNE: He said "complicated." Brandt actually said "complicated." Okay, so here's the headline: "It's Ray," in two words, and it's over. I love Ray.
     준: "복잡하다"래요. 브랜트가 진짜 "복잡하다"고 했어요. 자, 헤드라인은 "레이입니다", 두 단어예요. 끝났어요. 레이 사랑해요.
 
 102. OWEN: Gus did this, a man in a Queens diner, from four states away.
@@ -344,23 +344,23 @@
 110. DAN: It is a name, Ray, and it's a good one.
     댄: 이름이잖아요, 레이. 좋은 이름이에요.
 
-111. RAY: Not on TV, because on TV I'm "folks." Tonight I was Ray, so tell your father's bus I said that.
+111. RAY: Not on TV. On TV I'm "folks." Tonight I was Ray, and you can tell your father's bus I said that.
     레이: TV에선 아니에요. TV에선 전 "여러분"이에요. 오늘 밤엔 레이였으니, 아버님 버스한테 그렇게 전해 주세요.
 
-112. BRANDT: Senator, that was a good night for you, because you walked to him. I should have walked to him, and Carol's going to say that in the car.
-    브랜트: 의원님, 좋은 밤이었네요. 그 사람한테 걸어가셨잖아요. 저도 걸어가야 했는데, 캐럴이 차에서 그 말 할 거예요.
+112. BRANDT: Senator, that was a good night for you. You walked to him, and I should have. Carol's going to say that in the car.
+    브랜트: 의원님, 좋은 밤이었네요. 그 사람한테 걸어가셨잖아요. 저도 그랬어야 했는데, 캐럴이 차에서 그 말 할 거예요.
 
-113. DAN: You were right about the permits, and I meant it when I said I'm going to steal it.
+113. DAN: You were right about the permits, and I meant it when I said I'd steal it.
     댄: 허가 얘기는 맞으셨어요. 훔치겠다는 거 진심이었어요.
 
-114. BRANDT: Steal it, because my grandfather said if somebody steals your idea, it means it was a good idea. Then you raise the price.
+114. BRANDT: Steal it. My grandfather said that if somebody steals your idea, it was a good idea. Then you raise the price.
     브랜트: 훔치세요. 할아버지가 누가 네 아이디어를 훔치면 좋은 아이디어라는 뜻이라고 하셨거든요. 그다음엔 값을 올리라고요.
 
 115. DEV: In the instant poll on who won, it's Reardon fifty-two and Brandt forty-one, and among undecided voters, Reardon has fifty-five.
     데브: 누가 이겼나 즉석 조사에서 레이든 52, 브랜트 41이고, 부동층에선 레이든 55예요.
 
-116. AISHA: Facts first, that's a twenty-four-point swing from Denver. Feelings after, I'm going to sit down on the floor now.
-    아이샤: 사실 먼저, 덴버보다 24포인트 뒤집혔어요. 감정은 나중에, 저 이제 바닥에 앉을게요.
+116. AISHA: Facts first: that's a thirty-eight-point swing from Denver. Feelings after: I'm going to sit down on the floor now.
+    아이샤: 사실 먼저, 덴버보다 38포인트 뒤집혔어요. 감정은 나중에, 저 이제 바닥에 앉을게요.
 
 117. ELENA: You said four in front of everybody, and then you stopped.
     엘레나: 모두 앞에서 넷이라고 하고, 멈췄어.
@@ -386,19 +386,19 @@
 124. ROSE: He knows. He says, "The coffee's still terrible," and that means he loves you.
     로즈: 알아. "커피는 여전히 형편없다"래. 그건 널 사랑한다는 뜻이야.
 
-125. JUNE: Lupe texted that it's a B-plus for the night, an A for Ray, and an A-plus for four, because you finally stopped. She signed it L.T.
+125. JUNE: Lupe texted that it's a B-plus for the night, an A for Ray, and an A-plus for four, since you finally stopped. She signed it L.T.
     준: 루페가 문자했어요. 오늘 밤 B플러스, 레이는 A, 넷은 A플러스래요. 드디어 멈췄다고요. L.T.라고 서명했어요.
 
-126. MARTY: Kid, that's two debates, one loss and one win, with twenty days left. In 1988 we never won a single debate, so I'm going to Vegas just to see what it feels like to be ahead.
-    마티: 얘야, 토론 두 번에 1패 1승, 20일 남았어. 1988년엔 토론 한 번도 못 이겼으니, 앞서가는 기분이 어떤지 보려고 라스베이거스 갈 거야.
+126. MARTY: Kid, that's two debates, one loss and one win, with three weeks left. In 1988 we never won a single debate, so I'm going to Vegas just to see what it feels like to be ahead.
+    마티: 얘야, 토론 두 번에 1패 1승, 3주 남았어. 1988년엔 토론 한 번도 못 이겼으니, 앞서가는 기분이 어떤지 보려고 라스베이거스 갈 거야.
 
-127. AISHA: Vegas is the twenty-second, but before that, it's Virginia on Thursday at nine-forty, because you promised Patsy Holcomb.
+127. AISHA: Vegas is the twenty-second, but before that, it's Virginia on Thursday at nine-forty. You promised Patsy Holcomb.
     아이샤: 라스베이거스는 22일이에요. 근데 그 전에 목요일 9시 40분 버지니아예요. 팻시 홀컴한테 약속하셨잖아요.
 
 128. DAN: She said if I came back in October at nine-forty, she'd make coffee.
     댄: 10월에 9시 40분에 다시 오면 커피 끓여 주겠다고 했어요.
 
-129. MARTY: Virginia isn't a battleground, so it's not on Dev's list, or anybody's list.
+129. MARTY: Virginia isn't a battleground. It's not on Dev's list or anybody's list.
     마티: 버지니아는 경합 주가 아니야. 데브 명단에도, 누구 명단에도 없어.
 
 130. DAN: Then it's a real visit, and nobody can call it a stop.
@@ -407,22 +407,22 @@
 131. PATSY: It's nine-forty, and you came, in October. Wayne, he came.
     팻시: 9시 40분이고, 10월에 왔네. 웨인, 왔어.
 
-132. WAYNE: I see him, Patsy, because I'm right here. But the heat's too high, so who turned the heat up?
-    웨인: 보여, 팻시. 나 여기 있잖아. 근데 난방이 너무 세. 누가 올렸어?
+132. WAYNE: I see him, Patsy. I'm standing right here. But the heat's way too high. Who turned it up?
+    웨인: 보여, 팻시. 나 여기 서 있잖아. 근데 난방이 너무 세. 누가 올렸어?
 
-133. PATSY: I did, for the senator, because he's from New York and they're always cold. Sit down, because the coffee's on.
+133. PATSY: I did, for the senator. He's from New York, and they're always cold. Sit down; the coffee's on.
     팻시: 내가 상원의원 때문에. 뉴욕 사람이라 맨날 추워하잖아. 앉아. 커피 올려 놨어.
 
 134. DAN: Mrs. Holcomb, is the heat on? Usually, where I'm from, the answer is no.
     댄: 홀컴 부인, 난방 켜졌어요? 제가 사는 데선 보통 대답이 '아니요'예요.
 
-135. PATSY: In this post the heat is Wayne, who controls the thermostat, and I control the coffee. Here, it's terrible, so complain.
-    팻시: 이 회관에선 난방이 웨인이야. 온도 조절기는 웨인이, 커피는 내가 맡지. 여기, 형편없으니까 불평해.
+135. PATSY: In this post the heat is Wayne, who controls the thermostat, and I control the coffee. Here's a cup. It's terrible, and you should complain.
+    팻시: 이 회관에선 난방이 웨인이야. 온도 조절기는 웨인이, 커피는 내가 맡지. 여기 한 잔. 형편없으니까 불평해.
 
 136. DAN: It's terrible, thank you, and it's the best terrible coffee I've had this month.
     댄: 형편없네요, 고마워요. 이번 달 마신 형편없는 커피 중 최고예요.
 
-137. WAYNE: She's been practicing since March, and she made it worse on purpose, because she said you'd like it.
+137. WAYNE: She's been practicing since March, and she made it worse on purpose. She said you'd like it.
     웨인: 3월부터 연습했어. 당신이 좋아할 거라면서 일부러 더 형편없이 만들었어.
 
 138. PATSY: I watched the town hall with the ladies from church. You said the truck driver's name, Ray, three times, and Ray Cole would have said it once.
@@ -478,7 +478,7 @@
 - **I'm not folks. I'm Ray.** — 난 '여러분'이 아니라 레이다 / (095)
 - **a complicated issue** — 복잡한 문제 / (099)
 - **the fine print** — 깨알 같은 글씨(세부 조항) / (105)
-- **a twenty-four-point swing** — 24포인트의 반전 / (116)
+- **a thirty-eight-point swing** — 38포인트의 반전 / (116)
 - **raise the price** — 값을 올리다 / (114)
 - **Same time. Same stop.** — 같은 시간, 같은 정류장 / (147)
 
