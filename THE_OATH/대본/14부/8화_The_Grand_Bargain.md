@@ -14,11 +14,11 @@
 
 ## 대본
 
-001. BEN: It's Friday, September ninth, seven p.m. at Blair House. Sir, everyone's here, but nobody's sitting down, because they're all waiting to see where the others sit.
+001. BEN: It's Friday, September ninth, seven p.m. at Blair House. Sir, everyone's here, but nobody's sitting down. They're all waiting to see where the others sit.
     벤: 9월 9일 금요일 저녁 7시, 블레어 하우스예요. 대통령님, 다들 왔는데 아무도 안 앉아요. 다른 사람들이 어디 앉는지 보려고 기다리고 있어요.
 
-002. DAN: Then I'll sit first, next to the window. Carl, you can sit wherever you want.
-    댄: 그럼 내가 먼저 앉을게요. 창가 옆에요. 칼, 원하는 데 앉으세요.
+002. DAN: Then I'll sit first, by the window. Carl, you can sit wherever you want.
+    댄: 그럼 내가 먼저 앉을게요. 창가에요. 칼, 원하는 데 앉으세요.
 
 003. MABRY: I'll sit across from you, where I can see your face.
     마브리: 맞은편에 앉을게요. 대통령님 얼굴이 보이는 데요.
@@ -35,7 +35,7 @@
 007. MABRY: The official conference committee meets on Monday, and it'll take twenty minutes. Tonight is where the real work happens, with no cameras and no staff taking notes for the newspapers.
     마브리: 공식 양원 협의회는 월요일에 열리고 20분이면 끝나요. 진짜 일은 오늘 밤에 하는 거예요. 카메라도 없고, 신문에 줄 메모를 하는 직원도 없이요.
 
-008. BEN: For the people at home, the Senate passed one bill in June, and the House passed another in July, 219 to 212. The conference writes one bill out of the two.
+008. BEN: For the people at home, the Senate passed one bill in June, and the House passed another in July, two hundred nineteen to two hundred twelve. The conference writes one bill out of the two.
     벤: 집에 있는 분들을 위해서요. 상원이 6월에 법안 하나를 통과시켰고, 하원이 7월에 219 대 212로 다른 법안을 통과시켰어요. 협의회가 그 둘로 법안 하나를 써요.
 
 009. DAN: And who are the people who sit on it?
@@ -47,19 +47,19 @@
 011. HACKETT: I'm Dwayne Hackett from Georgia, and I chair House Judiciary. I took out your cap in July, Mr. President, and I'd like to say I'm sorry, but I'm not.
     해킷: 조지아의 드웨인 해킷입니다. 하원 법사위원장이에요. 7월에 대통령님 상한선을 뺀 게 저예요. 미안하다고 하고 싶은데, 안 미안하네요.
 
-012. LEILA: It's not his cap, because it's mine.
+012. LEILA: It's not his cap. It's mine.
     레일라: 그건 대통령님 상한선이 아니에요. 제 거예요.
 
 013. HACKETT: Then I'm not sorry to you either, ma'am.
-    해킷: 그럼 당신한테도 안 미안합니다, 부인.
+    해킷: 그럼 해더드 씨한테도 안 미안합니다.
 
 014. TORRES: Before we start, let me introduce two people who live on the border.
     토레스: 시작하기 전에 국경에 사는 두 분을 소개할게요.
 
-015. BARROW: I'm Colleen Barrow from Texas, and I'm from the other side of the aisle, Mr. President. I didn't vote for you, but I'm here because my border towns are broke.
-    배로: 텍사스의 콜린 배로예요. 저쪽 편이에요, 대통령님. 대통령님을 안 찍었어요. 우리 국경 마을들이 파산 상태라서 왔어요.
+015. BARROW: I'm Colleen Barrow from Texas, and I'm from the other side of the aisle, Mr. President. I didn't vote for you, but my border towns are broke, and that's why I'm here.
+    배로: 텍사스의 콜린 배로예요. 저쪽 편이에요, 대통령님. 대통령님을 안 찍었어요. 그래도 우리 국경 마을들이 파산 상태라서 왔어요.
 
-016. BEGAY: I'm Nora Begay from Arizona, and I'm from your side, so I did vote for you. I'm here because my border hospitals are broke, and Colleen and I agree on that, but only that.
+016. BEGAY: I'm Nora Begay from Arizona, and I'm from your side. I did vote for you. I'm here for my border hospitals, which are broke, and Colleen and I agree on that, but only that.
     비게이: 애리조나의 노라 비게이예요. 대통령님 편이고, 대통령님을 찍었어요. 우리 국경 병원들이 파산 상태라서 왔어요. 콜린이랑 저는 그것만 의견이 같아요. 딱 그것만요.
 
 017. DAN: Welcome, both of you. There's one rule tonight that I learned in Seoul: nothing is agreed until everything is agreed.
@@ -71,13 +71,13 @@
 019. DAN: It means that if we agree on beds at ten o'clock and fall apart on visas at four, the beds go back on the table, so no one walks out with half a deal.
     댄: 10시에 침상에 합의했다가 4시에 비자에서 깨지면, 침상도 다시 테이블에 올라간다는 뜻이에요. 그러니 반쪽짜리 합의를 들고 나가는 사람은 없어요.
 
-020. HANK: It's like a jury that decides all the charges at once, which you said in Seoul.
+020. HANK: It's like a jury deciding all the charges at once. You said that in Seoul.
     행크: 배심원이 모든 혐의를 한꺼번에 판단하는 거랑 같네. 서울에서 그렇게 말했잖아.
 
 021. DAN: Rule two is that Ruffin made the coffee, and it's terrible, as ordered.
     댄: 두 번째 규칙, 커피는 러핀이 탔어요. 주문대로 끔찍해요.
 
-022. MABRY: Thank you, sir, because I won't trust anything that tastes good tonight.
+022. MABRY: Thank you, sir. Tonight I won't trust anything that tastes good.
     마브리: 감사합니다, 대통령님. 오늘 밤엔 맛있는 건 아무것도 안 믿을 거예요.
 
 023. AISHA: Ben, show them the board.
@@ -89,7 +89,7 @@
 025. HACKETT: Let's do the small ones first, to warm up the engine.
     해킷: 작은 것부터 하죠. 엔진 좀 데우게요.
 
-026. DAN: Your grandmother and my father would have gotten along, because they both said that.
+026. DAN: Your grandmother and my father would have gotten along. They both said that.
     댄: 당신 할머니랑 우리 아버지는 잘 통하셨겠네요. 둘 다 그 말을 했거든요.
 
 027. BEN: It's nine p.m., sir, and the seven small ones are done after two hours. Mr. Hackett gave up four commas, and Senator Rourke gave up a date.
@@ -104,7 +104,7 @@
 030. MABRY: It's E-Verify, where every employer in the country checks every new worker's papers on a government computer. My members need it, because it's how they say "no more hiring people off the books."
     마브리: E-Verify요. 전국 모든 고용주가 신규 직원 서류를 정부 컴퓨터로 확인하는 거예요. 우리 의원들한텐 필요해요. "장부 밖 고용은 이제 끝"이라고 말할 수 있는 방법이거든요.
 
-031. LEILA: And our side hates it, because the computer makes mistakes. Citizens get flagged, and most of them are named Hernández or Nguyen.
+031. LEILA: And our side hates it. The computer makes mistakes: citizens get flagged, and most of them are named Hernández or Nguyen.
     레일라: 그리고 우리 쪽은 그걸 싫어해요. 컴퓨터가 실수를 하거든요. 시민인데 걸리는 사람들이 있고, 대부분 이름이 에르난데스나 응우옌이에요.
 
 032. BEN: In English, E-Verify means you type a worker's name and number into a government website, and it says yes or no. It's usually right, but sometimes it isn't.
@@ -116,7 +116,7 @@
 034. DAN: So yes to E-Verify, but phased in, with big companies first and small farms last.
     댄: E-Verify는 찬성이에요. 단, 단계적으로요. 대기업 먼저, 작은 농장은 마지막에요.
 
-035. MABRY: Phased in means slowly, so what do you want for it?
+035. MABRY: Phased in means slowly. What do you want for it?
     마브리: 단계적이란 건 천천히라는 거죠. 그 대가로 뭘 원하세요?
 
 036. DAN: I want two things. If the computer says no, the worker gets thirty days to fix it before anyone can fire him, and a human being answers the phone, not a machine.
@@ -125,17 +125,17 @@
 037. LEILA: Thirty days and a human is something I can live with, if the human speaks Spanish.
     레일라: 30일이랑 사람이면 참을 수 있어요. 그 사람이 스페인어를 한다면요.
 
-038. HACKETT: And Vietnamese, because my district has eleven thousand Vietnamese shrimpers, and I'd like to keep them.
+038. HACKETT: And Vietnamese. My district has eleven thousand Vietnamese shrimpers, and I'd like to keep them.
     해킷: 베트남어도요. 제 지역구에 베트남계 새우잡이가 1만 1천 명 있어요. 그분들을 지키고 싶어요.
 
-039. ROURKE: Dwayne just agreed with Leila Haddad, so write that down, Ben.
+039. ROURKE: Dwayne just agreed with Leila Haddad. Write that down, Ben.
     루크: 드웨인이 방금 레일라 해더드랑 의견이 같았어요. 벤, 적어 둬요.
 
-040. BEN: I write everything down, Senator, because it's my one joy.
+040. BEN: I write everything down, Senator. It's my one joy.
     벤: 전 뭐든 다 적어요, 의원님. 그게 제 유일한 낙이에요.
 
-041. MABRY: Fine: E-Verify phased in, thirty days, and a human who speaks Spanish and Vietnamese. It stays in brackets until the end, because nothing is agreed.
-    마브리: 좋아요. E-Verify 단계적 시행, 30일, 스페인어와 베트남어 하는 사람. 끝날 때까지 대괄호예요. 아무것도 합의된 게 아니니까.
+041. MABRY: Fine: E-Verify phased in, thirty days, and a human who speaks Spanish and Vietnamese. It stays in brackets until the end, since nothing is agreed yet.
+    마브리: 좋아요. E-Verify 단계적 시행, 30일, 스페인어와 베트남어 하는 사람. 끝날 때까지 대괄호예요. 아직 아무것도 합의된 게 아니니까.
 
 042. DAN: The second big one is the money for the states, which means the governors.
     댄: 두 번째 큰 건 주 정부 예산이에요. 주지사들 문제죠.
@@ -146,8 +146,8 @@
 044. TORRES: Reimbursed means paid back, for money a state spends doing a federal job.
     토레스: 상환이란 주가 연방 일을 하느라 쓴 돈을 돌려받는다는 거예요.
 
-045. BEGAY: And then there are my hospitals. In Yuma and Nogales, people come across hurt from the heat or with legs broken falling from the wall. The hospital treats them, nobody pays, and two hospitals might close.
-    비게이: 그리고 제 병원들이요. 유마랑 노갈레스엔 더위 때문에, 장벽에서 떨어져 다리가 부러진 채로 넘어오는 사람들이 있어요. 병원이 치료하는데 아무도 돈을 안 내요. 두 곳이 문을 닫을지도 몰라요.
+045. BEGAY: And then there are my hospitals. In Yuma and Nogales, people come across sick from the heat or with legs they broke falling from the wall. The hospital treats them, nobody pays, and two hospitals might close.
+    비게이: 그리고 제 병원들이요. 유마랑 노갈레스엔 더위 먹은 채로, 장벽에서 떨어져 다리가 부러진 채로 넘어오는 사람들이 있어요. 병원이 치료하는데 아무도 돈을 안 내요. 두 곳이 문을 닫을지도 몰라요.
 
 046. HACKETT: The House bill had no money for states, and that was on purpose.
     해킷: 하원 법안엔 주 정부 예산이 없었어요. 일부러요.
@@ -161,7 +161,7 @@
 049. DAN: Here's the trade: a fund for the border states of Texas, Arizona, New Mexico, and California, with half for police and buses and half for hospitals. Colleen gets her buses, and Nora gets her hospitals.
     댄: 이렇게 바꾸죠. 텍사스, 애리조나, 뉴멕시코, 캘리포니아 국경 주를 위한 기금이요. 절반은 경찰과 버스, 절반은 병원에요. 콜린은 버스를 얻고 노라는 병원을 얻어요.
 
-050. MABRY: And what about Dwayne, who's the one who has to sell it?
+050. MABRY: And what about Dwayne? He's the one who has to sell it.
     마브리: 그럼 드웨인은요? 그걸 팔아야 하는 사람인데요.
 
 051. DAN: Dwayne gets to say the states got paid back, which is the headline every member from a border district wants. It's a sweetener.
@@ -174,12 +174,12 @@
     마브리: 러핀 커피엔 설탕이 한 근은 필요하겠네요. 좋아요, 기금은 대괄호에.
 
 054. DAN: The third one is the back of the line, and Isabel, you wrote it.
-    댄: 세 번째는 줄 맨 뒤예요. 이사벨, 당신이 썼죠.
+    댄: 세 번째는 줄 맨 뒤예요. 이사벨, 이사벨이 썼죠.
 
-055. TORRES: The Senate bill says ten years of legal status, then a green card at the back of the line, while the House bill says thirteen years.
+055. TORRES: The Senate bill says ten years of legal status, then a green card at the back of the line. The House bill says thirteen years.
     토레스: 상원 법안은 합법적 지위 10년 뒤 줄 맨 뒤에서 영주권이에요. 하원 법안은 13년이고요.
 
-056. HACKETT: Thirteen means three more years, because my members want it to feel earned, and ten feels fast.
+056. HACKETT: Thirteen means three more years. My members want it to feel earned, and ten feels fast.
     해킷: 13년이면 3년 더예요. 우리 의원들은 그게 획득한 것처럼 느껴지길 원해요. 10년은 빨라 보여요.
 
 057. LEILA: Chuy has been here nineteen years, so if he waits thirteen more, he'll be seventy-one when he gets a green card. That's not earned. That's a life sentence with a nice name.
@@ -188,8 +188,8 @@
 058. HACKETT: Who is Chuy?
     해킷: 추이가 누굽니까?
 
-059. ROURKE: He's a lettuce cutter in Yuma, Dwayne, who wrote half the first page while I was there. He's very persuasive, and so is Mrs. Torres.
-    루크: 유마의 상추 따는 사람이에요, 드웨인. 제가 있을 때 첫 쪽 절반을 썼어요. 아주 설득력 있는 사람이에요. 토레스 여사님도 그렇고요.
+059. ROURKE: He cuts lettuce in Yuma, Dwayne, and he wrote half the first page while I was there. He's very persuasive, and so is Mrs. Torres.
+    루크: 유마에서 상추 따는 사람이에요, 드웨인. 제가 있을 때 첫 쪽 절반을 썼어요. 아주 설득력 있는 사람이에요. 토레스 여사님도 그렇고요.
 
 060. TORRES: My mother gave you a C, Wade.
     토레스: 우리 엄마가 당신한테 C 줬잖아요, 웨이드.
@@ -209,7 +209,7 @@
 065. HACKETT: I'd fail, so don't tell my district. Ten years and the tests go in brackets.
     해킷: 전 떨어질 거예요. 지역구엔 말하지 마세요. 10년이랑 시험, 대괄호에 넣읍시다.
 
-066. MABRY: Number four is the beds, which we've been avoiding for four hours, and that's how I know it's the real one.
+066. MABRY: Number four is the beds. We've been avoiding them for four hours, and that's how I know it's the real one.
     마브리: 네 번째는 침상이에요. 네 시간 동안 피해 왔죠. 그래서 그게 진짜 문제인 걸 알아요.
 
 067. LEILA: The cap stays at forty thousand, and that's my line.
@@ -221,13 +221,13 @@
 069. BEN: A poison pill is a clause you put in a bill that makes the other side vote against the whole thing, even if they like the rest.
     벤: 독약 조항은 나머지가 마음에 들어도 상대편이 법안 전체에 반대하게 만드는 조항이에요.
 
-070. HACKETT: Exactly, and thank you, Mr. Whitaker, because you explain things very calmly.
+070. HACKETT: Exactly. Thank you, Mr. Whitaker. You explain things very calmly.
     해킷: 정확해요. 고마워요, 휘태커 씨. 아주 차분하게 설명하시네요.
 
 071. BEN: I've had twenty years of practice, sir.
     벤: 20년 연습했거든요, 위원장님.
 
-072. DAN: It's midnight, Carl, so how many votes does the cap really cost you?
+072. DAN: It's midnight, Carl. How many votes does the cap really cost you?
     댄: 자정이에요, 칼. 상한선 때문에 진짜로 몇 표 잃어요?
 
 073. MABRY: Off the record, Dwayne says forty, but it's twenty-two, because Dwayne likes round numbers. With a cap I have a hundred and nine of my own, and without it a hundred and thirty-one.
@@ -249,21 +249,21 @@
     레일라: 안 돼요. 4만이요. 지금 숫자요. 침상 하나도 더는 안 돼요.
 
 079. HACKETT: Then there's no bill, ma'am, and I'm sorry. Actually, this time I am sorry.
-    해킷: 그럼 법안은 없어요, 부인. 미안해요. 이번엔 진짜 미안합니다.
+    해킷: 그럼 법안은 없어요, 해더드 씨. 미안해요. 이번엔 진짜 미안합니다.
 
-080. LEILA: I'm going outside, because I need air. Nobody follow me, especially not the President.
+080. LEILA: I'm going outside. I need air. Nobody follow me, especially not the President.
     레일라: 밖에 나갈게요. 바람 좀 쐬야겠어요. 아무도 따라오지 마세요. 특히 대통령님은요.
 
 081. TORRES: Dan, don't.
-    토레스: 댄, 하지 마.
+    토레스: 댄, 가지 마요.
 
-082. DAN: I won't, because she said especially not me.
-    댄: 안 할게. 특히 나는 안 된다고 했잖아.
+082. DAN: I won't. She said especially not me.
+    댄: 안 가요. 특히 나는 안 된다고 했잖아요.
 
-083. HANK: She didn't say especially not me, so I'm going to go sit on a step, because Montana men sit on steps. It's a tradition.
+083. HANK: She didn't say especially not me, so I'm going to go sit on a step. Montana men sit on steps, and it's a tradition.
     행크: 나는 특히 안 된다고 안 했어. 계단에 가서 좀 앉을래. 몬태나 남자들은 계단에 앉아. 전통이야.
 
-084. HANK: It's one-thirty a.m., so do you mind if I sit, Ms. Haddad? These are good steps, better than mine, which have a dog on them.
+084. HANK: It's one-thirty in the morning. Do you mind if I sit, Ms. Haddad? These are good steps, better than mine, which have a dog on them.
     행크: 새벽 1시 반이네요. 앉아도 될까요, 해더드 씨? 좋은 계단이네요. 우리 집 계단보다 나아요. 우리 집 계단엔 개가 있거든요.
 
 085. LEILA: Senator, I said nobody.
@@ -281,7 +281,7 @@
 089. LEILA: It's Dowd-Pruitt, which passed sixty to forty in December.
     레일라: 다우드-프루잇이요. 12월에 60 대 40으로 통과됐죠.
 
-090. HANK: Last year the President needed sixty-seven votes for his treaty, and he could have sold my bill to buy them, because Hal offered him the deal in a closet.
+090. HANK: Last year the President needed sixty-seven votes for his treaty, and he could have sold my bill to buy them. Hal offered him that deal in a closet.
     행크: 작년에 대통령은 조약에 67표가 필요했어요. 내 법안을 팔아서 그 표를 살 수도 있었죠. 할이 벽장에서 그 거래를 제안했거든요.
 
 091. LEILA: I heard about that, and he said no.
@@ -293,7 +293,7 @@
 093. LEILA: Why are you telling me this?
     레일라: 왜 저한테 이 얘기를 하세요?
 
-094. HANK: Because he's not going to sell your cap to buy Carl's three votes, since I know him. He'll lose the bill first, and then Chuy, Teo, and three million people wait.
+094. HANK: Because he won't sell your cap to buy Carl's three votes. I know him. He'll lose the bill first, and then Chuy, Teo, and three million people wait.
     행크: 대통령이 칼의 세 표를 사려고 당신 상한선을 팔진 않을 거니까요. 난 그 사람을 알아요. 먼저 법안을 잃겠죠. 그럼 추이도, 테오도, 3백만 명도 기다려야 해요.
 
 095. LEILA: So you want me to give up the cap, so he doesn't have to.
@@ -302,13 +302,13 @@
 096. HANK: No, I want you to find three votes. Do you know anyone on Carl's side who owes you?
     행크: 아니요. 세 표를 찾으라는 거예요. 칼 쪽에 아는 사람 있어요? 당신한테 빚진 사람이요?
 
-097. LEILA: Nobody on Carl's side owes me anything, Senator, because they hate me. They put my face on a mailer in 2038.
+097. LEILA: Nobody on Carl's side owes me anything, Senator. They hate me. They put my face on a mailer in 2038.
     레일라: 칼 쪽엔 저한테 빚진 사람 없어요, 의원님. 다들 절 싫어해요. 2038년엔 우편물에 제 얼굴을 넣었어요.
 
 098. HANK: Then think about who they owe. What does a man from a farm district need that isn't in this bill?
     행크: 그럼 그 사람들이 누구한테 빚졌는지 생각해 봐요. 농촌 지역구 남자한테 필요한데 이 법안에 없는 게 뭘까요?
 
-099. LEILA: Farmworkers got the visa, and dairies got theirs, so what else is there?
+099. LEILA: Farmworkers got their visa, and the dairies got theirs. What else is there?
     레일라: 농업 노동자는 비자를 받았고 낙농장도 받았잖아요. 뭐가 더 있어요?
 
 100. HANK: Sheep and ranches. My sheepherders are on a special visa, so every three years they have to go home to Peru for three months. The sheep don't go to Peru, so who watches the sheep?
@@ -335,20 +335,20 @@
 107. LEILA: Senator, you've voted against everything I believe in for twenty years, and you just found me three votes.
     레일라: 의원님, 20년 동안 제가 믿는 모든 것에 반대표를 던지셨는데, 방금 저한테 세 표를 찾아 주셨네요.
 
-108. HANK: I didn't find them, the sheep did. Go inside, because it's cold, and Washington cold is damp, while Montana cold is better.
+108. HANK: I didn't find them, the sheep did. Go inside. It's cold, and Washington cold is damp. Montana cold is better.
     행크: 내가 찾은 게 아니라 양이 찾았죠. 들어가요. 추워요. 워싱턴 추위는 눅눅해요. 몬태나 추위가 낫죠.
 
 109. LEILA: Mr. Speaker, can I talk to you alone? Not the President, just you.
     레일라: 의장님, 따로 얘기할 수 있을까요? 대통령님 말고 의장님이랑요.
 
-110. MABRY: Ms. Haddad, in twenty years no one from your side has ever asked to talk to me alone, so yes.
-    마브리: 해더드 씨, 20년 동안 그쪽 편에서 저랑 따로 얘기하자고 한 사람은 한 명도 없었어요. 좋아요.
+110. MABRY: Ms. Haddad, in twenty years no one from your side has ever asked to talk to me alone. Yes, of course.
+    마브리: 해더드 씨, 20년 동안 그쪽 편에서 저랑 따로 얘기하자고 한 사람은 한 명도 없었어요. 좋아요, 그러죠.
 
 111. AISHA: Sir, she went to Carl and not to you. Do you know what Hank told her?
     아이샤: 대통령님, 레일라가 대통령님 말고 칼한테 갔어요. 행크가 뭐라고 했는지 아세요?
 
-112. DAN: No, and I'm not going to ask, because that's the point.
-    댄: 몰라요. 그리고 안 물을 거예요. 그게 핵심이니까.
+112. DAN: No, and I'm not going to ask. That's the point.
+    댄: 몰라요. 그리고 안 물을 거예요. 그게 핵심이에요.
 
 113. HANK: Danny, good coffee. I mean terrible, very terrible. I'm going to sleep in a chair.
     행크: 대니, 커피 좋다. 아니, 끔찍하다고. 아주 끔찍해. 난 의자에서 잘게.
@@ -365,7 +365,7 @@
 117. MABRY: Mr. President, Ms. Haddad has made me an offer, and I want to say first that she made it, not you, because my members will ask.
     마브리: 대통령님, 해더드 씨가 제안을 했어요. 먼저 말해 두는데, 대통령님이 아니라 해더드 씨가 한 거예요. 우리 의원들이 물어볼 테니까요.
 
-118. DAN: Understood, so what's the offer?
+118. DAN: Understood. What's the offer?
     댄: 알겠어요. 제안이 뭐예요?
 
 119. LEILA: Senator Pruitt's sheepherder fix goes back in, and the cap stays at forty thousand with no new private contracts. Old private contracts can run to the end, but there are no renewals.
@@ -377,7 +377,7 @@
 121. LEILA: And then they're gone. I gave up "immediately." I kept "never again."
     레일라: 그러고 나면 없어지죠. "즉시"는 포기했어요. "다시는 없음"은 지켰고요.
 
-122. MABRY: And I get three votes from Idaho, Wyoming, and Utah. I called them at five, and they were awake, because sheep people are always awake.
+122. MABRY: And I get three votes from Idaho, Wyoming, and Utah. I called them at five, and they were awake. Sheep people are always awake.
     마브리: 그리고 전 아이다호, 와이오밍, 유타에서 세 표를 얻어요. 5시에 전화했는데 깨어 있더군요. 양 키우는 사람들은 늘 깨어 있어요.
 
 123. AISHA: That makes exactly a hundred and twelve, which is Carl's rule.
@@ -389,10 +389,10 @@
 125. HACKETT: I'll vote against it on the floor, Mr. President, but I'll sign the conference report so it gets there. That's the most I can do.
     해킷: 전 본회의에선 반대표를 던질 거예요, 대통령님. 하지만 거기까지 가도록 협의회 보고서엔 서명할게요. 그게 제가 할 수 있는 최대예요.
 
-126. DAN: That's a lot, Mr. Chairman, so thank you.
+126. DAN: That's a lot, Mr. Chairman. Thank you.
     댄: 그거면 많은 거예요, 위원장님. 고맙습니다.
 
-127. HACKETT: Don't thank me, thank my grandmother, because she liked engines warm.
+127. HACKETT: Don't thank me. Thank my grandmother, who liked her engines warm.
     해킷: 저한테 고마워하지 말고 할머니한테 고마워하세요. 엔진을 데워 두는 걸 좋아하셨거든요.
 
 128. DAN: Then everything is agreed, all eleven. Ben?
@@ -407,16 +407,16 @@
 131. LEILA: Do you remember what I said in February, that brackets come off at two in the morning?
     레일라: 2월에 제가 한 말 기억하세요? 대괄호는 새벽 두 시에 벗겨진다고요.
 
-132. DAN: It's five-forty, so we beat it by three hours.
-    댄: 5시 40분이에요. 세 시간 이겼네요.
+132. DAN: It's five-forty, so we missed it by almost four hours. Close enough.
+    댄: 5시 40분이에요. 네 시간 가까이 늦었네요. 그 정도면 됐죠.
 
 133. BARROW: Mr. President, I still didn't vote for you, but my border towns will get paid, and I'll say so on Texas television.
     배로: 대통령님, 전 여전히 대통령님을 안 찍었어요. 하지만 우리 국경 마을들은 돈을 받게 됐으니, 텍사스 텔레비전에서 그렇게 말할게요.
 
-134. DAN: Say you still didn't vote for me, because it'll help.
+134. DAN: Please say you still didn't vote for me. It'll help.
     댄: 여전히 안 찍었다고 꼭 말해 줘요. 도움이 될 거예요.
 
-135. BEGAY: My two hospitals stay open, so I'm calling them now.
+135. BEGAY: My two hospitals stay open. I'm calling them now.
     비게이: 우리 병원 두 곳이 계속 문을 열어요. 지금 전화할게요.
 
 136. TORRES: Wade, my mother is up at three a.m. in Yuma, watching the news, and she wants to know.
@@ -428,8 +428,8 @@
 138. TORRES: She says it's a B-minus, and the plus is coming if it passes.
     토레스: B마이너스래요. 통과되면 플러스가 붙을 거래요.
 
-139. ROURKE: A B-minus up from a C is something I'll take.
-    루크: C에서 B마이너스면 받아들일게요.
+139. ROURKE: Up from a C to a B-minus? I'll take it.
+    루크: C에서 B마이너스요? 받아들일게요.
 
 140. MABRY: Mr. President, could I have a word by the window?
     마브리: 대통령님, 창가에서 잠깐 얘기할 수 있을까요?
@@ -461,8 +461,8 @@
 149. HANK: Is it over? Did the sheep vote? I had a dream about sheep.
     행크: 끝났어? 양들이 투표했어? 양 꿈 꿨어.
 
-150. DAN: Let me say it plain. Tonight eleven people who don't agree on much traded one clause at a time until the sun came up. A man from Montana found three votes in a sheep, and Leila kept her line.
-    댄: 쉽게 말할게요. 오늘 밤, 의견이 별로 맞지 않는 열한 명이 해가 뜰 때까지 조항 하나씩 맞바꿨어요. 몬태나에서 온 남자는 양에서 세 표를 찾았고, 레일라는 자기 선을 지켰어요.
+150. DAN: Let me say it plain. Tonight eleven people who don't agree on much traded one clause at a time until the sun came up. A man from Montana found three votes in a flock of sheep, and Leila kept her line.
+    댄: 쉽게 말할게요. 오늘 밤, 의견이 별로 맞지 않는 열한 명이 해가 뜰 때까지 조항 하나씩 맞바꿨어요. 몬태나에서 온 남자는 양 떼에서 세 표를 찾았고, 레일라는 자기 선을 지켰어요.
 
 ---
 
