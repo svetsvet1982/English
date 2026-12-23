@@ -106,8 +106,8 @@
 030. DANIEL: And the one on line three didn't.
     대니얼: 그런데 3번 선로의 것은 그러지 못했군요.
 
-031. EDDIE: It didn't. It had been due for testing in June.
-    에디: 못 했죠. 그건 유월에 시험을 받았어야 하는 장비였습니다.
+031. EDDIE: It didn't. A backup further away cut the line in the end, but far too late. That relay had been due for testing in June.
+    에디: 못 했죠. 결국 더 멀리 있던 예비 장치가 선로를 끊긴 했는데, 너무 늦었어요. 그 계전기는 유월에 시험을 받았어야 하는 장비였습니다.
 
 032. DANIEL: Was it tested?
     대니얼: 시험은 했습니까?

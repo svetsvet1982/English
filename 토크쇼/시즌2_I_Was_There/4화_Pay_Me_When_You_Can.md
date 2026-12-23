@@ -256,8 +256,8 @@
 080. DANIEL: What did that night teach you about people?
     대니얼: 그날 밤은 사람에 대해 무엇을 가르쳐 주었습니까?
 
-081. JIN: That the same man can grab nine cases of water at ten o'clock and then carry ice up six floors for a complete stranger at midnight. I watched him do both of those things.
-    진: 같은 사람이 열 시에는 물 아홉 상자를 움켜쥐고, 자정에는 생판 모르는 사람을 위해 육 층까지 얼음을 나를 수 있다는 거요. 둘 다 제 눈으로 봤어요.
+081. JIN: That the same man can grab nine cases of water at ten o'clock and then carry two of them up six floors for a complete stranger at midnight. I watched him do both of those things.
+    진: 같은 사람이 열 시에는 물 아홉 상자를 움켜쥐고, 자정에는 생판 모르는 사람을 위해 그중 두 상자를 육 층까지 나를 수 있다는 거요. 둘 다 제 눈으로 봤어요.
 
 082. DANIEL: The man with the water?
     대니얼: 그 물 남자분이요?

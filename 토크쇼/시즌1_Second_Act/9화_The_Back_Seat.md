@@ -241,8 +241,8 @@
 075. GRACE: One last request. Is there a passenger's voice you still carry with you?
     그레이스: 마지막으로 부탁드립니다. 지금도 마음에 품고 계신 손님의 목소리가 있습니까?
 
-076. LUIS: Mrs. Lindqvist. She died last spring. I can do her exactly, but I don't.
-    루이스: 린드크비스트 부인이요. 지난봄에 돌아가셨어요. 똑같이 낼 수 있지만 안 합니다.
+076. LUIS: Mrs. Lindqvist. She died two winters ago. I can do her exactly, but I don't.
+    루이스: 린드크비스트 부인이요. 재작년 겨울에 돌아가셨어요. 똑같이 낼 수 있지만 안 합니다.
 
 077. GRACE: Why not?
     그레이스: 왜 안 하십니까?
