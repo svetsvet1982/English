@@ -23,11 +23,11 @@
 003. AISHA: Good morning, Mr. Feeney, I'm Aisha Bellamy, for the candidate. This is the candidate, and although he's also a lawyer, today he's not allowed to talk.
     아이샤: 안녕하세요, 피니 씨. 후보 측 아이샤 벨러미입니다. 이분이 후보고요. 변호사이기도 하지만 오늘은 말하면 안 돼요.
 
-004. DAN: She's serious about that, because she made me sign something.
+004. DAN: She's serious about that. She made me sign something.
     댄: 진지하게 하는 말이에요. 저한테 뭘 서명하게 했거든요.
 
 005. MAZUR: I'm Bernie Mazur, for the objector, and we filed specifications on two thousand two hundred fourteen signatures.
-    머주르: 이의 제기인 측 버니 메이저입니다. 서명 2,214개에 대해 세부 이의서를 냈습니다.
+    머주르: 이의 제기인 측 버니 머주르입니다. 서명 2,214개에 대해 세부 이의서를 냈습니다.
 
 006. DAN: That's two thousand two hundred and fourteen out of four thousand one hundred and three.
     댄: 4,103개 중에 2,214개라고요.
@@ -44,7 +44,7 @@
 010. FEENEY: Then, within six days, he files specifications, which is the list of every signature he thinks is bad, with the page, line, and reason. Then my staff checks every line.
     피니: 그다음 6일 안에 세부 이의서를 내요. 문제 있다고 보는 서명 전부를 쪽, 줄, 사유까지 적은 목록이죠. 그럼 우리 직원들이 한 줄씩 다 확인합니다.
 
-011. ROSE: I'm not a lawyer, I'm the mother, so is my signature on his list?
+011. ROSE: I'm not a lawyer, I'm the mother. Is my signature on his list?
     로즈: 난 변호사 아니고 엄마예요. 내 서명도 저 사람 목록에 있어요?
 
 012. FEENEY: Ma'am, could you tell me your name, please, so I can find your line?
@@ -54,7 +54,7 @@
     로즈: 31번가 로즈 레이든이에요. 서명 1번. 1권 1쪽 1번 줄.
 
 014. FEENEY: Volume one, page one, line one says "Signature does not match registration." Mr. Mazur?
-    피니: 1권 1쪽 1번 줄. "서명이 등록 서명과 불일치." 메이저 씨?
+    피니: 1권 1쪽 1번 줄. "서명이 등록 서명과 불일치." 머주르 씨?
 
 015. MAZUR: The registration card shows a different signature, which is much neater, Mr. Feeney.
     머주르: 등록 카드엔 다른 서명이 있습니다. 훨씬 깔끔해요, 피니 씨.
@@ -62,10 +62,10 @@
 016. ROSE: I signed that card in 1974, when I was twenty-seven and my hand was younger! And it was also seventeen degrees on February twenty-ninth!
     로즈: 그 카드는 1974년에 썼어요! 스물일곱이었고 손도 젊었다고요! 그리고 2월 29일엔 영하 8도였어요!
 
-017. FEENEY: Ma'am, please, because I've got the card right here. It has the same loop on the R and the same little hook on the D. So the objection is overruled, and the signature is valid.
+017. FEENEY: Ma'am, please, I've got the card right here. It has the same loop on the R and the same little hook on the D, so the objection is overruled. The signature is valid.
     피니: 부인, 진정하세요. 카드 여기 있어요. R의 고리도 같고 D의 작은 갈고리도 같네요. 이의 기각. 서명 유효합니다.
 
-018. ROSE: Thank you, because you're a good man. Is he a good man, Danny?
+018. ROSE: Thank you, you're a good man. Is he a good man, Danny?
     로즈: 고마워요. 좋은 분이네. 이분 좋은 사람이지, 대니?
 
 019. DAN: He's a very good man, Ma.
@@ -81,7 +81,7 @@
     아이샤: 전부 2월 29일 날짜예요. 이의서엔 정확히 "존재하지 않는 날짜"라고 적혀 있어요.
 
 023. FEENEY: Mr. Mazur, you do realize that it's 2028 this year?
-    피니: 메이저 씨, 올해가 2028년인 거 아시죠?
+    피니: 머주르 씨, 올해가 2028년인 거 아시죠?
 
 024. MAZUR: My associate prepared that section, and he's very young, very young indeed.
     머주르: 그 부분은 제 어소시에이트가 준비했어요. 아주 어려요. 정말 어려요.
@@ -89,8 +89,8 @@
 025. FEENEY: Tell your associate it's a leap year, which happens every four years. The objection is overruled on all three hundred and six, and I'm writing this one down for my retirement party.
     피니: 어소시에이트한테 윤년이라고 전하세요. 4년마다 와요. 3백6개 전부 이의 기각. 이건 은퇴 파티용으로 적어 둘게요.
 
-026. ROSE: It's a day that doesn't exist, and I told you, Danny, nobody can say I signed on the wrong day.
-    로즈: 없는 날이라니까. 내가 말했잖아, 대니. 아무도 내가 날짜 잘못 썼다고 못 한다고.
+026. ROSE: A day that hardly exists, and I told you, Danny: nobody can say I signed on the wrong day.
+    로즈: 거의 없는 날이라니까. 내가 말했잖아, 대니. 아무도 내가 날짜 잘못 썼다고 못 한다고.
 
 027. MAZUR: The rest of our objections are serious: wrong address, not registered in the party, and signed twice. And our strongest one is that they signed Mr. Russo's petition first.
     머주르: 나머지 이의는 심각합니다. 주소 오류, 당 미등록, 중복 서명. 그리고 가장 강력한 건 루소 씨 청원에 먼저 서명한 경우입니다.
@@ -107,11 +107,11 @@
 031. AISHA: Like in court, but with worse coffee.
     아이샤: 법정처럼요. 커피만 더 맛없고요.
 
-032. FEENEY: That's true, the coffee's terrible. Okay, the objections reviewed are two thousand two hundred and fourteen, with one thousand four hundred and two sustained and eight hundred and twelve overruled.
-    피니: 맞아요, 커피 끔찍하죠. 자, 검토한 이의 2,214건, 인용 1,402건, 기각 812건.
+032. FEENEY: That's true, the coffee's terrible. Okay, of the two thousand two hundred and fourteen objections reviewed, one thousand four hundred and two are sustained, and eight hundred and twelve are overruled.
+    피니: 맞아요, 커피 끔찍하죠. 자, 검토한 이의 2,214건 중 인용 1,402건, 기각 812건입니다.
 
-033. DAN: Fourteen hundred are gone, and that's a lot of signatures.
-    댄: 1,400개가 날아갔네요. 많은 서명인데.
+033. DAN: Fourteen hundred gone? That's a lot of signatures.
+    댄: 1,400개가 날아갔다고요? 많은 서명인데.
 
 034. AISHA: You're talking again, but yes. Of the fourteen hundred, about six hundred signed Russo's petition first. His paid petitioners were out at six in the morning, same as us.
     아이샤: 또 말하시네요. 근데 맞아요. 1,400개 중 6백 개쯤은 루소 청원에 먼저 서명했어요. 그쪽 유급 서명원들도 우리처럼 아침 여섯 시에 나왔거든요.
@@ -119,7 +119,7 @@
 035. FEENEY: So the total filed is four thousand one hundred and three, minus fourteen hundred and two, which leaves two thousand seven hundred and one valid signatures.
     피니: 그러니까 접수된 총 4,103개에서 1,402개를 빼면 유효 서명은 2,701개입니다.
 
-036. FEENEY: The requirement is twelve hundred and fifty, and the candidate has more than twice that, so the petition is valid. Mr. Reardon, you're on the ballot, and congratulations.
+036. FEENEY: The requirement is twelve hundred and fifty, and the candidate has more than twice that, so the petition is valid. Mr. Reardon, you're on the ballot. Congratulations.
     피니: 요건은 1,250개고 후보는 그 두 배 이상이에요. 청원 유효합니다. 레이든 씨, 투표용지에 올랐습니다. 축하합니다.
 
 037. ROSE: He's on the ballot! Danny, you're on the ballot! Can I clap, or is clapping not allowed here?
@@ -134,13 +134,13 @@
 040. AISHA: In New York, the trial court is called the Supreme Court, so please don't ask.
     아이샤: 뉴욕에선 1심 법원을 대법원이라고 불러요. 묻지 마세요.
 
-041. RUSSO: Bernie, don't bother, because he has twice the number and a judge will laugh at us. Dan, congratulations, and I mean it, because your mother is very impressive.
-    루소: 버니, 그만둬. 두 배나 있잖아. 판사가 비웃을 거야. 댄, 축하해요. 진심이에요. 어머님 정말 대단하시네요.
+041. RUSSO: Bernie, don't bother. He has twice what he needs, and a judge will laugh at us. Dan, congratulations, and I mean it. Your mother is very impressive.
+    루소: 버니, 그만둬. 필요한 것의 두 배나 있잖아. 판사가 비웃을 거야. 댄, 축하해요. 진심이에요. 어머님 정말 대단하시네요.
 
-042. DAN: Thank you, Tony, but you challenged my mother's signature, though.
+042. DAN: Thank you, Tony. You did challenge my mother's signature, though.
     댄: 고마워요, 토니. 근데 우리 엄마 서명에 이의 제기했잖아요.
 
-043. RUSSO: Bernie did, because I would never challenge a mother, since that's how you lose Astoria.
+043. RUSSO: Bernie did. I would never challenge a mother. That's how you lose Astoria.
     루소: 버니가 한 거예요. 난 절대 어머니한테 이의 제기 안 해요. 그러면 애스토리아를 잃거든.
 
 044. ROSE: Then fire Bernie.
@@ -149,22 +149,22 @@
 045. RUSSO: Mrs. Reardon, I'll think about it, and Bernie, you heard her.
     루소: 레이든 부인, 생각해 볼게요. 버니, 들었지?
 
-046. LEILA: I survived too, if anybody cares, with sixteen hundred eleven valid, even though Tony tried to take nine hundred.
-    레일라: 나도 살아남았어요, 관심 있는 사람 있으면. 유효 1,611개. 토니가 9백 개를 빼려고 했는데.
+046. LEILA: I survived too, if anybody cares, with sixteen hundred and eleven valid signatures, even though Tony tried to take nine hundred.
+    레일라: 나도 살아남았어요, 관심 있는 사람 있으면. 유효 1,611개. 토니가 9백 개를 빼려고 했는데도요.
 
 047. DAN: Congratulations, Leila. So it's three of us.
     댄: 축하해요, 레일라. 그럼 우리 셋이네요.
 
-048. LEILA: There are three of us: Tony, who's the machine, you, who's the lawyer, and me, because I actually live here.
-    레일라: 셋이죠. 머신 토니, 변호사 당신, 그리고 여기 실제로 사는 나.
+048. LEILA: There are three of us: Tony the machine, you the lawyer, and me, the one who actually lives in the district.
+    레일라: 셋이죠. 머신 토니, 변호사 당신, 그리고 지역구에 실제로 사는 나.
 
-049. DAN: I was born here, Leila, on Thirty-First Street, three blocks from this room.
-    댄: 전 여기서 태어났어요, 레일라. 이 방에서 세 블록 떨어진 31번가에서요.
+049. DAN: I was born in this district, Leila, on Thirty-First Street in Astoria.
+    댄: 전 이 지역구에서 태어났어요, 레일라. 애스토리아 31번가에서요.
 
-050. LEILA: Born is not the same as lives, so ask the census, or ask Forest Hills.
+050. LEILA: Born is not the same as lives. Ask the census, or ask Forest Hills.
     레일라: 태어난 것과 사는 건 달라요. 인구조사에 물어보세요. 포리스트 힐스에 물어보든가.
 
-051. ROSE: Young lady, he lives eight stops from where he was born. His children are in Queens, and his mother is on Thirty-First Street, so that's living here.
+051. ROSE: Young lady, he lives eight stops from where he was born. His children are in Queens, and his mother is on Thirty-First Street. That counts as living here.
     로즈: 아가씨, 이 애는 태어난 데서 여덟 정거장 떨어진 데 살아. 애들도 퀸즈에 있고 엄마는 31번가에 있어. 그게 여기 사는 거야.
 
 052. LEILA: With respect, Mrs. Reardon, the rent on Thirty-First Street is my problem, not his.
@@ -176,10 +176,10 @@
 054. LEILA: That's the nicest thing a Greek mother has ever said to me.
     레일라: 그리스 어머니한테서 들은 말 중에 제일 친절한 말이네요.
 
-055. AISHA: Dan, your phone just buzzed with a text from a Bronx number.
+055. AISHA: Dan, your phone just buzzed. It's a text from a Bronx number.
     아이샤: 댄, 방금 전화 울렸어요. 브롱크스 번호에서 문자 왔어요.
 
-056. DAN: It says, "You survived. Come Thursday at four o'clock to Alexander Avenue, and bring nothing, because I have food. D.W."
+056. DAN: It says, "You survived. Come Thursday at four o'clock to Alexander Avenue, and bring nothing, since I have food. D.W."
     댄: "살아남았네요. 목요일 네 시에 알렉산더 애비뉴로 와요. 아무것도 가져오지 마요. 음식 있어요. — D.W."
 
 057. ROSE: Bring nothing? You never bring nothing, so I'll make koulourakia.
@@ -188,14 +188,14 @@
 058. AISHA: Rose, if she says to bring nothing, maybe she means it.
     아이샤: 어머님, 아무것도 가져오지 말라고 하면 진짜 그런 뜻일 수도 있잖아요.
 
-059. ROSE: Every woman over seventy who says "bring nothing" is testing you, so trust me.
-    로즈: "아무것도 가져오지 마"라고 하는 일흔 넘은 여자는 다 시험하는 거야. 내 말 믿어.
+059. ROSE: Trust me, every woman over seventy who says "bring nothing" is testing you.
+    로즈: 내 말 믿어. "아무것도 가져오지 마"라고 하는 일흔 넘은 여자는 다 시험하는 거야.
 
 060. DAN: Then I'll bring koulourakia.
     댄: 그럼 쿨루라키아 가져갈게.
 
-061. TERRENCE: Mr. Reardon? I'm Terrence, her grandnephew, and also her aide and her driver. Come in and take your shoes off, because she's particular about the floors.
-    테런스: 레이든 씨? 테런스예요. 이모할머니 조카손자고, 보좌관이고, 운전기사예요. 들어오세요. 신발 벗으시고요. 바닥에 까다로우세요.
+061. TERRENCE: Mr. Reardon? I'm Terrence, her grandnephew, and also her aide and her driver. Please come in, and take your shoes off. She's particular about the floors.
+    테런스: 레이든 씨? 테런스예요. 조카손자고, 보좌관이고, 운전기사예요. 들어오세요. 신발 벗으시고요. 바닥에 까다로우시거든요.
 
 062. DAN: Of course. I brought cookies, because my mother said if I came empty-handed, I'd fail.
     댄: 물론이죠. 쿠키 가져왔어요. 엄마가 빈손으로 가면 떨어진다고 해서요.
@@ -206,14 +206,14 @@
 064. DAN: Congresswoman Washington, thank you so much for seeing me today.
     댄: 워싱턴 의원님, 오늘 만나 주셔서 정말 감사합니다.
 
-065. DEE: Call me Dee, because everybody does except the Speaker, who calls me "the gentlewoman from New York." Sit in that chair, not that one, because that one was my husband's.
+065. DEE: Call me Dee. Everybody does except the Speaker, who calls me "the gentlewoman from New York." Sit in that chair. Not that one; that one was my husband's.
     디: 디라고 불러요. 의장 빼고 다 그렇게 불러요. 의장은 "뉴욕 출신 여성 의원님"이라고 하죠. 저 의자에 앉아요. 그거 말고. 그건 남편 거였어요.
 
-066. DAN: Everybody has a chair nobody sits in, and my father has one at my mother's table.
-    댄: 누구나 아무도 안 앉는 의자가 있죠. 우리 아버지도 엄마 식탁에 하나 있어요.
+066. DAN: Every family has a chair nobody sits in. My father's is at my mother's table.
+    댄: 집집마다 아무도 안 앉는 의자가 있죠. 우리 아버지 의자는 엄마 식탁에 있어요.
 
 067. DEE: Then you understand old women, which is half of politics. Terrence, bring the real coffee.
-    디: 그럼 할머니들을 이해하겠네. 그게 정치의 절반이에요. 테런스, 진짜 커피 가져와.
+    디: 그럼 할머니들을 이해하겠네요. 그게 정치의 절반이에요. 테런스, 진짜 커피 가져와.
 
 068. TERRENCE: Yes, Aunt Dee.
     테런스: 네, 이모할머니.
@@ -224,32 +224,32 @@
 070. DAN: Are you ever going to sell it to one of them?
     댄: 그 사람들 중 누구한테 파실 생각은 있으세요?
 
-071. DEE: Honey, I'm dying in that kitchen, and then Terrence sells it and retires.
-    디: 자기, 난 저 부엌에서 죽을 거예요. 그다음에 테런스가 팔고 은퇴하겠지.
+071. DEE: Honey, I'm going to die in that kitchen. Then Terrence can sell it and retire.
+    디: 자기, 난 저 부엌에서 죽을 거예요. 그다음에 테런스가 팔고 은퇴하면 되지.
 
 072. TERRENCE: She says that every single week, Mr. Reardon, so don't worry.
     테런스: 매주 그 말씀 하세요, 레이든 씨. 걱정 마세요.
 
-073. DEE: And every week it's still true. Now, you want my endorsement, because everybody wants my endorsement: Tony wants it, and that young woman with the purple signs wants it.
+073. DEE: And every week it's still true. Now, you want my endorsement. Everybody wants my endorsement: Tony wants it, and that young woman with the purple signs wants it.
     디: 매주 여전히 사실이고. 자, 내 지지를 원하죠. 다들 원해요. 토니도 원하고 보라색 팻말 그 아가씨도 원하고.
 
 074. DAN: I'd be honored, but I didn't come to ask for it today.
     댄: 영광이겠죠. 근데 오늘 그거 부탁하러 온 건 아니에요.
 
-075. DEE: Of course you did, because everybody who sits in that chair asks. Some of them ask with their mouth, and some ask with cookies.
+075. DEE: Of course you did. Everybody who sits in that chair asks. Some of them ask with their mouths, and some ask with cookies.
     디: 당연히 그거 때문에 왔죠. 저 의자에 앉는 사람은 다 부탁해요. 입으로 하는 사람도 있고 쿠키로 하는 사람도 있고.
 
-076. DAN: That's fair, so let me say it plain: I'd like your endorsement, and if you say no, I'd still like your advice.
+076. DAN: That's fair. Then let me say it plain: I'd like your endorsement, and if you say no, I'd still like your advice.
     댄: 인정할게요. 그럼 쉽게 말할게요. 지지해 주셨으면 해요. 안 된다고 하셔도 조언은 듣고 싶어요.
 
-077. DEE: That's better. Advice comes first, because it's free. Honey, Washington runs on two things: favors and grudges.
-    디: 그게 낫네. 조언 먼저, 공짜니까. 자기, 워싱턴은 두 가지로 굴러가요. 신세와 원한.
+077. DEE: That's better. Advice comes first, since it's free. Honey, Washington runs on two things: favors and grudges.
+    디: 그게 낫네요. 조언 먼저. 공짜니까. 자기, 워싱턴은 두 가지로 굴러가요. 신세와 원한.
 
 078. DAN: Favors and grudges, you said?
     댄: 신세와 원한이요?
 
 079. DEE: Favors are what people owe you, and grudges are what they'll never forgive. So everybody down there keeps two lists, one in each pocket.
-    디: 신세는 사람들이 나한테 빚진 거고, 원한은 절대 용서 안 할 거예요. 거기 사람들은 다 목록 두 개를 갖고 다녀요. 주머니마다 하나씩.
+    디: 신세는 사람들이 나한테 빚진 거고, 원한은 절대 용서 안 하는 거예요. 그래서 거기 사람들은 다 목록 두 개를 갖고 다녀요. 주머니마다 하나씩.
 
 080. DEE: The trick is that the lists have the same names, because somebody who owes you on Monday hates you on Thursday. You learn to carry both and smile.
     디: 요령은 두 목록에 같은 이름이 있다는 거예요. 월요일에 신세 진 사람이 목요일엔 날 미워하거든. 둘 다 들고 웃는 법을 배우는 거죠.
@@ -260,7 +260,7 @@
 082. DEE: Neither, yet, which is why I can talk to you. Let me tell you about my lists, and then you'll understand why I'm going to disappoint you.
     디: 아직 어디에도 없어요. 그래서 얘기할 수 있는 거고. 내 목록 얘길 해 줄게요. 그럼 내가 왜 실망시킬지 이해할 거예요.
 
-083. DEE: In 2006, in my first race, nobody would carry my petitions. A Black woman from Mott Haven running for Congress made the clubs laugh at me.
+083. DEE: In 2006, in my first race, nobody would carry my petitions. The clubs laughed at the idea of a Black woman from Mott Haven running for Congress.
     디: 2006년 첫 선거 때 아무도 내 청원지를 들어 주지 않았어요. 모트 헤이븐 출신 흑인 여자가 하원에 나간다니 클럽들이 비웃었죠.
 
 084. DEE: Except for one man, Vinnie Russo, Tony's father, who ran the Steinway club back then. He gave me forty volunteers and his own car, and he said, "Dee, you're going to win, and I want to say I was first."
@@ -287,14 +287,14 @@
 091. DAN: Did you eat it?
     댄: 드셨어요?
 
-092. DEE: Of course I ate it, because it was Feldman's, but I've never forgiven him in thirty years.
-    디: 당연히 먹었죠. 펠드먼네 거였으니까. 근데 30년 동안 용서한 적 없어요.
+092. DEE: Of course I ate it, since it was Feldman's. But I've never forgiven him, not in thirty years.
+    디: 당연히 먹었죠. 펠드먼네 거였으니까. 근데 30년 동안 한 번도 용서 안 했어요.
 
 093. DAN: So Tony's your favor, Marty's your grudge, and I'm holding cookies in between.
     댄: 그러니까 토니는 신세, 마티는 원한, 전 그 사이에서 쿠키 들고 있는 거네요.
 
-094. DEE: Now you understand Washington, and you learn fast, just like Ruth Abernathy said you did.
-    디: 이제 워싱턴을 이해하네요. 빨리 배우네. 루스 애버내시가 그렇다고 했는데.
+094. DEE: Now you understand Washington. You learn fast, just like Ruth Abernathy said.
+    디: 이제 워싱턴을 이해하네요. 루스 애버내시 말대로 빨리 배우네요.
 
 095. DAN: You knew Ruth?
     댄: 루스를 아셨어요?
@@ -302,19 +302,19 @@
 096. DEE: Ruth sued me in 2011, though not me personally. It was the federal building I worked to bring to the Bronx. The contractor cut corners on the heating, and she called me as a witness.
     디: 루스가 날 고소했어요. 2011년에. 나 개인은 아니고 내가 브롱크스에 유치한 연방 건물이었죠. 시공사가 난방에서 날림 공사를 했고, 루스가 날 증인으로 불렀어요.
 
-097. DAN: The heat, of course it was the heat, because it's always the heat.
-    댄: 난방이요. 당연히 난방이죠. 늘 난방이에요.
+097. DAN: The heat? Of course it was the heat, since it's always the heat.
+    댄: 난방이요? 당연히 난방이죠. 늘 난방이에요.
 
 098. DEE: With Ruth it was always the heat. She was very rude to me on the stand, but afterward she took me to lunch, and we were friends for seventeen years.
     디: 루스랑은 늘 난방이었지. 증언대에서 나한테 아주 무례했는데, 끝나고 점심을 사 주더라고요. 그 뒤로 17년 친구였어요.
 
-099. DEE: She called me in December from the hospice. She said, "Dee, there's a lawyer who'll come knocking, so be hard on him, because he likes it."
+099. DEE: She called me in December from the hospice. She said, "Dee, a lawyer's going to come knocking. Be hard on him, since he likes it."
     디: 12월에 호스피스에서 전화했어요. "디, 변호사 하나가 찾아갈 거야. 세게 대해. 그 사람 그런 거 좋아해."
 
 100. DAN: She told everybody about me, like she was writing a letter to the whole city.
-    댄: 저에 대해 다들한테 말했네요. 도시 전체에 편지를 쓴 것처럼.
+    댄: 저에 대해 여기저기 다 말하고 다니셨네요. 도시 전체에 편지를 쓴 것처럼.
 
-101. DEE: Ruth was organized. Now, here's my decision: I'm staying neutral in the primary, for now, so I won't endorse Tony, and I won't endorse you.
+101. DEE: Ruth was organized. Now, here's my decision. I'm staying neutral in the primary, for now. I won't endorse Tony, and I won't endorse you.
     디: 루스는 꼼꼼했어요. 자, 내 결정이에요. 경선에선 중립을 지킬 거예요. 당분간은. 토니도, 당신도 지지 안 해요.
 
 102. DAN: Because of Vinnie.
@@ -335,7 +335,7 @@
 107. DEE: Ruth wasn't running, so let me ask you instead: what's the worst thing they'll say?
     디: 루스는 출마 안 했잖아요. 대신 내가 물어볼게요. 사람들이 할 최악의 말이 뭐예요?
 
-108. DAN: They'll say Castellan, because I defended them for three months, until I found out.
+108. DAN: They'll say Castellan. I defended them for three months, until I found out.
     댄: Castellan이요. 알게 될 때까지 석 달 동안 그 회사를 변호했어요.
 
 109. DEE: And what did they do?
@@ -347,11 +347,11 @@
 111. DEE: Even now, and even to me, and even to get my endorsement?
     디: 지금도? 나한테도? 내 지지를 얻으려고 해도?
 
-112. DAN: Especially to get your endorsement, because if I'd break my oath to get your vote, you shouldn't give it to me.
+112. DAN: Especially to get your endorsement. If I broke my oath to get your vote, you shouldn't give it to me.
     댄: 특히 지지를 얻으려고 할 때요. 의원님 표를 얻으려고 선서를 깬다면 저한테 주시면 안 되잖아요.
 
-113. DEE: Hm. Terrence, write that down, because that's the first thing a candidate has said in this kitchen that I didn't expect.
-    디: 흠. 테런스, 적어 둬. 이 부엌에서 후보가 한 말 중에 내가 예상 못 한 첫 번째 말이야.
+113. DEE: Hm. Terrence, write that down. That's the first thing a candidate has said in this kitchen that I didn't expect.
+    디: 흠. 테런스, 적어 둬. 이 부엌에서 후보가 한 말 중에 내가 예상 못 한 건 이게 처음이야.
 
 114. TERRENCE: Writing it down, Aunt Dee.
     테런스: 적고 있어요, 이모할머니.
@@ -362,19 +362,19 @@
 116. DAN: Ridgefield was in that bill that you voted for?
     댄: 의원님이 찬성한 그 법안에 리지필드가 있었다고요?
 
-117. DEE: I didn't read page four hundred and twelve, because nobody reads page four hundred and twelve, and that's how it works down there. Somebody should read page four hundred and twelve, Daniel.
-    디: 412쪽을 안 읽었어요. 아무도 412쪽은 안 읽어요. 거기선 그렇게 돌아가요. 누군가는 412쪽을 읽어야 해요, 대니얼.
+117. DEE: I didn't read page four hundred and twelve. Nobody reads page four hundred and twelve; that's how it works down there. But somebody should read it, Daniel.
+    디: 412쪽을 안 읽었어요. 아무도 412쪽은 안 읽어요. 거기선 그렇게 돌아가요. 근데 누군가는 읽어야 해요, 대니얼.
 
 118. DAN: I'll read it, every single page of it.
     댄: 제가 읽을게요. 한 쪽도 빠짐없이.
 
-119. DEE: Don't promise, because everybody promises. Here's what I want: come back when you've been hit, really hit, not by a petition challenge, but by a real punch.
+119. DEE: Don't promise, since everybody promises. Here's what I want: come back when you've been hit, really hit, not by a petition challenge, but by a real punch.
     디: 약속하지 마요. 다들 약속하니까. 내가 원하는 건 이거예요. 맞고 나서 다시 와요. 진짜로 맞고. 청원 이의 같은 거 말고 진짜 주먹이요.
 
-120. DEE: I want to see how you take a punch, because that tells me more than any speech. Now eat a cookie with me, because your mother made too many, the way they always do.
-    디: 어떻게 주먹을 견디는지 보고 싶어요. 어떤 연설보다 그게 더 많은 걸 말해 주거든. 이제 나랑 쿠키 먹어요. 어머님이 너무 많이 만드셨네. 늘 그렇지.
+120. DEE: I want to see how you take a punch, because that tells me more than any speech. Now eat a cookie with me. Your mother made too many, the way mothers always do.
+    디: 어떻게 주먹을 견디는지 보고 싶어요. 어떤 연설보다 그게 더 많은 걸 말해 주거든. 이제 나랑 쿠키 먹어요. 어머님이 너무 많이 만드셨네. 엄마들은 늘 그렇지.
 
-121. GUS: Counselor, you're late, because it's eight o'clock, and you want two eggs at eight at night? Fine, I don't judge. Marty, you want pastrami? I don't have pastrami.
+121. GUS: Counselor, you're late. It's eight o'clock, and you want two eggs at eight at night? Fine, I don't judge. Marty, you want pastrami? I don't have pastrami.
     거스: 변호사님, 늦었네. 여덟 시야. 밤 여덟 시에 달걀 두 개? 좋아, 뭐라 안 해. 마티, 파스트라미? 파스트라미 없어.
 
 122. MARTY: I'll have whatever won't kill me tonight, Gus, anything at all.
@@ -383,8 +383,8 @@
 123. GUS: Nothing on this menu fits that description, so I'll bring rice pudding.
     거스: 이 메뉴엔 그런 거 없어. 라이스 푸딩 줄게.
 
-124. DAN: Dee is staying neutral because of Tony's father, and because of you, Marty, in 1998, with a pastrami sandwich and a note.
-    댄: 디가 중립을 지킨대요. 토니 아버지 때문에. 그리고 마티 때문에. 1998년, 파스트라미 샌드위치랑 쪽지요.
+124. DAN: Dee's staying neutral. It's partly Tony's father, and partly you, Marty: 1998, a pastrami sandwich, and a note.
+    댄: 디가 중립을 지킨대요. 반은 토니 아버지 때문이고, 반은 마티 때문이에요. 1998년, 파스트라미 샌드위치랑 쪽지요.
 
 125. MARTY: She told you about the sandwich? She still remembers the sandwich after all this time?
     마티: 샌드위치 얘길 했어? 아직도 그 샌드위치를 기억해?
@@ -392,17 +392,17 @@
 126. DAN: She said she ate it and never forgave you, both in the same sentence.
     댄: 먹었고 용서 안 했대요. 한 문장으로.
 
-127. MARTY: That's Dee, who eats the sandwich and keeps the grudge, and that's why she's lasted twenty-two years.
+127. MARTY: That's Dee. She eats the sandwich and keeps the grudge, and that's how she's lasted twenty-two years.
     마티: 그게 디야. 샌드위치는 먹고 원한은 간직하지. 그래서 22년을 버틴 거야.
 
 128. DAN: Marty, you promised me a story in April, with a sandwich, about a man in 1994 who went to prison.
     댄: 마티, 4월에 얘기 해 준다고 했잖아요. 샌드위치랑 같이. 1994년에 감옥 간 남자 얘기요.
 
-129. MARTY: Rule one is your rule, so I tell you before they do. Okay, Gus, bring two rice puddings, because this needs dessert.
-    마티: 규칙 하나, 자네 규칙. 남들보다 먼저 말해 준다. 좋아. 거스, 라이스 푸딩 두 개. 이건 디저트가 필요해.
+129. MARTY: Rule one is your rule: I tell you before they do. Okay, Gus, bring two rice puddings. This one needs dessert.
+    마티: 규칙 하나, 자네 규칙. 남들보다 먼저 말해 준다. 좋아. 거스, 라이스 푸딩 두 개. 이건 디저트가 필요한 얘기야.
 
 130. MARTY: In 1994, I ran a campaign for a very charming city councilman from Jackson Heights. I didn't know he was taking cash from a contractor in paper bags.
-    마티: 1994년에 잭슨 하이츠 출신 시의원 선거를 맡았어. 아주 매력적인 사람이었지. 그 사람이 시공업자한테서 종이 가방으로 현금을 받는 줄은 몰랐어.
+    마티: 1994년에 잭슨 하이츠 출신 시의원 선거를 맡았어. 아주 매력적인 사람이었지. 그 사람이 시공업자한테서 종이봉투로 현금을 받는 줄은 몰랐어.
 
 131. DAN: You didn't know?
     댄: 모르셨어요?
@@ -416,7 +416,7 @@
 134. DAN: What kind of reputation?
     댄: 무슨 평판이요?
 
-135. MARTY: Two kinds, because the good people heard I testified, and the bad people heard I carried the bag, and both are true. Since then, I have one rule above all my rules.
+135. MARTY: Two kinds. The good people heard I testified, the bad people heard I carried the bag, and both are true. Since then, I have one rule above all my rules.
     마티: 두 가지. 좋은 사람들은 내가 증언했다는 걸 들었고, 나쁜 사람들은 내가 가방을 들었다는 걸 들었어. 둘 다 사실이야. 그 뒤로 내 모든 규칙 위에 규칙 하나가 있어.
 
 136. DAN: Which is?
@@ -437,31 +437,31 @@
 141. JUNE: Gus, you can't give five thousand, because the limit is thirty-five hundred per election. The primary is one election and the general is another.
     준: 거스, 5천은 못 내요. 한도가 선거당 3,500달러예요. 경선이 한 선거고 본선이 또 한 선거고요.
 
-142. GUS: So I give thirty-five hundred now and thirty-five hundred in the fall, which is seven thousand, so that's even better.
+142. GUS: So I give thirty-five hundred now and thirty-five hundred in the fall. That's seven thousand, which is even better.
     거스: 그럼 지금 3,500 내고 가을에 3,500 내면 7천이네. 더 좋잖아.
 
-143. DAN: Gus, no, because that's your daughter's tuition.
+143. DAN: Gus, no, that money is your daughter's tuition.
     댄: 거스, 안 돼요. 그거 딸 등록금이잖아요.
 
-144. GUS: My daughter's at Queens College, and it's cheap, and you went there too, so look at you.
+144. GUS: My daughter's at Queens College, which is cheap. You went there too, and look at you now.
     거스: 우리 딸은 퀸즈 칼리지야. 싸. 자네도 거기 나왔잖아. 지금 자네 봐.
 
 145. MARTY: Gus, think about the sign. If you put up a big one, half your customers are Tony Russo people, and they'll eat somewhere else.
     마티: 거스, 팻말도 생각해 봐. 크게 붙이면 손님 절반이 토니 루소 쪽이라 다른 데서 먹을 거야.
 
-146. GUS: Where would they go? There's nowhere else, because my coffee's terrible and they still come, and that's loyalty.
+146. GUS: Where would they go? My coffee's terrible, and they still come. That's loyalty.
     거스: 어디로? 갈 데가 없어. 내 커피가 끔찍한데도 오잖아. 그게 의리야.
 
 147. DAN: Gus, a small sign and a hundred dollars would be plenty.
     댄: 거스, 작은 팻말이랑 백 달러면 충분해요.
 
-148. GUS: A medium sign and two hundred dollars, and you eat here every Saturday until June, so is it a deal?
+148. GUS: A medium sign and two hundred dollars, and you eat here every Saturday until June. Deal?
     거스: 중간 팻말에 2백 달러. 그리고 6월까지 토요일마다 여기서 먹어. 됐지?
 
-149. DAN: It's a deal for Saturdays, because Sundays I'm home.
+149. DAN: Saturdays, it's a deal. On Sundays, I'm home.
     댄: 토요일은 좋아요. 일요일엔 집에 있어요.
 
-150. GUS: I know, because your wife told me when she called the diner. She said, "Gus, if he's here on a Sunday, don't serve him," and I'm more afraid of her than of the Health Department.
+150. GUS: I know. Your wife called the diner and told me. She said, "Gus, if he's here on a Sunday, don't serve him," and I'm more afraid of her than of the Health Department.
     거스: 알아. 자네 부인이 다이너로 전화했어. "거스, 그 사람 일요일에 오면 음식 주지 마세요." 난 보건국보다 그 사람이 더 무서워.
 
 ---
