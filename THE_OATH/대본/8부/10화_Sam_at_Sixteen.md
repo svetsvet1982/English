@@ -32,8 +32,8 @@
 006. DAN: What was he doing on the roof at ten at night?
     댄: 밤 열 시에 옥상에서 뭘 하고 있었어요?
 
-007. KAPLAN: He was installing this, a homemade weather station with sensors, a solar panel, and lots of duct tape.
-    캐플런: 이걸 설치하고 있었어요. 직접 만든 기상 관측기요. 센서랑 태양광 패널에 테이프가 잔뜩 붙어 있죠.
+007. KAPLAN: This has been up there since the middle of September, a homemade weather station with sensors, a solar panel, and lots of duct tape. He went up on Monday to change the batteries.
+    캐플런: 이게 9월 중순부터 거기 있었어요. 직접 만든 기상 관측기요. 센서랑 태양광 패널에 테이프가 잔뜩 붙어 있죠. 월요일엔 배터리를 갈러 올라간 거예요.
 
 008. DAN: A weather station.
     댄: 기상 관측기라니.
@@ -80,8 +80,8 @@
 022. DAN: I said "this weekend" three times, three weekends in a row.
     댄: 내가 "이번 주말에"를 세 번이나 했구나. 3주 연속으로.
 
-023. SAM: Three times. I counted, and you know I count. The project is due in November and the data needs six weeks, so I went up without it.
-    샘: 세 번이야. 세어 봤어. 나 세는 거 알잖아. 프로젝트 마감이 11월이고 데이터가 6주 필요해서, 서명 없이 올라간 거야.
+023. SAM: Three times. I counted, and you know I count. The project is due in November and the data needs six weeks, so after the first one I went up without it.
+    샘: 세 번이야. 세어 봤어. 나 세는 거 알잖아. 프로젝트 마감이 11월이고 데이터가 6주 필요해서, 첫 번째 이후로 서명 없이 올라간 거야.
 
 024. DAN: And then you told Mr. Haddix I signed it.
     댄: 그러고 나서 해딕스 선생님한테 내가 서명했다고 했고.
