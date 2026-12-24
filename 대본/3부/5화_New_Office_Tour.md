@@ -4,11 +4,11 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 5화 · 서사 기능: 확장 / 상실의 예감
-> - 배경: 허드슨 야드 인근 신축 오피스 타워 32층(화요일 오전) → West 21st Street 로프트 4층(같은 날 밤) → 로프트(다음 날 아침). 2027년 4월 초, 봄비.
+> - 배경: 허드슨 야드 인근 신축 오피스 타워 32층(화요일 오전) → West 21st Street 로프트 4층(같은 날 밤) → 로프트(다음 날 아침). 2027년 3월 하순, 봄비.
 > - 등장인물: Donna(부동산 중개인, 단역), Ethan, Maya, Rita, Leo, Nate, Mr. Goldberg
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 핵심 표현: "open floor plan", "plan for", "on tap", "Growth costs money.", "make rent", "on one condition", "in no hurry", "That's the beauty of..."
-> - 복선/연결: 엘리베이터 개그의 반전("It's actually working.") · 보드 뒤 벽에 숨은 월터의 연필 낙서 "W.H. + R.S., March 1997. We made rent."(→3부 14화 귀환) · 리타의 조건: 진짜 보드와 빨간 커피메이커는 함께 간다 · 골드버그가 4층을 비워 두기로 함(→3부 13화·14화) · 네이트의 '인플루언서' 호출(→3부 6화 Influencer Division)
+> - 복선/연결: 엘리베이터 개그의 반전("It's actually working.") · 보드 뒤 벽에 숨은 월터의 연필 낙서 "W.H. + R.S., March 1999. We made rent."(→3부 14화 귀환) · 리타의 조건: 진짜 보드와 빨간 커피메이커는 함께 간다 · 골드버그가 4층을 비워 두기로 함(→3부 13화·14화) · 네이트의 '인플루언서' 호출(→3부 6화 Influencer Division)
 
 ---
 
@@ -224,8 +224,8 @@
 070. RITA: You know what's on that wall? Behind the board? Lift that corner. Go on.
     리타: 저 벽에 뭐가 있는지 알아? 보드 뒤에? 저 모서리 좀 들어 봐. 어서.
 
-071. ETHAN: There's writing. In pencil. "W.H. plus R.S., March 1997. We made rent."
-    이선: 글씨가 있네요. 연필로. "W.H. + R.S., 1997년 3월. 월세 냈다."
+071. ETHAN: There's writing. In pencil. "W.H. plus R.S., March 1999. We made rent."
+    이선: 글씨가 있네요. 연필로. "W.H. + R.S., 1999년 3월. 월세 냈다."
 
 072. RITA: Your father wrote that the first month we made rent without borrowing from anybody. He climbed on a chair, I held it, and we both laughed like idiots.
     리타: 누구한테 빌리지 않고 처음으로 월세 낸 달에 네 아버지가 쓴 거야. 의자 위에 올라가서. 의자는 내가 잡았고, 둘이서 바보처럼 웃었지.
@@ -320,7 +320,7 @@
 102. MR. GOLDBERG: Don't bother. Nobody fixes that toilet; three plumbers have tried since 1985. It's like a monument.
     골드버그: 신경 쓰지 마. 그 변기는 아무도 못 고쳐. 1985년부터 배관공 셋이 도전했지. 거의 기념물이야.
 
-103. ETHAN: Will you rent out the fourth floor quickly? It's a good space, even if the elevator has a personality.
+103. ETHAN: Are you going to rent out the fourth floor right away? It's a good space, even if the elevator has a personality.
     이선: 4층은 금방 세놓으실 거예요? 엘리베이터 성격이 좀 있긴 해도 좋은 공간인데.
 
 104. MR. GOLDBERG: I could. A tech company called last month, young people in hoodies. They wanted it for the "vibes," whatever that means.
@@ -357,7 +357,7 @@
     골드버그: 진정할 거야, 늘 그래. 일주일만 줘. 그리고 2번가 그 빵집에서 루겔라흐 좀 사 가고.
 
 115. LEO: Ethan! Sorry, Mr. Goldberg. Ethan, Nate's on line two. He sounds really excited.
-    레오: 이선! 죄송해요, 골드버그 씨. 이선, 네이트가 2번 라인에 있어요. 엄청 신났던데요.
+    레오: 이선! 죄송해요, 골드버그 씨. 이선, 네이트가 2번 라인에 있어요. 엄청 신난 목소리예요.
 
 116. ETHAN: He always sounds excited, Leo. That's his whole thing.
     이선: 그 사람은 맨날 신났잖아, 레오. 그게 그 사람 트레이드마크야.

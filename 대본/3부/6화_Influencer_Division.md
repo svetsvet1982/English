@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 6화 · 서사 기능: 확장 / 정체성 흔들림
-> - 배경: 허드슨 야드 새 사무실 32층, 이사 3일째(오전 회의) → 같은 사무실 콘텐츠 스튜디오(오후) → 같은 사무실(밤 11시). 2027년 4월 중순.
+> - 배경: 허드슨 야드 새 사무실 32층, 이사 3일째(오전 회의) → 같은 사무실 콘텐츠 스튜디오(오후) → 같은 사무실(밤 11시). 2027년 3월 말.
 > - 등장인물: Nate, Rita, Ethan, Leo, Maya, Brooke Lane(인플루언서, 단역), Kai, Jules
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 핵심 표현: "the creator economy", "ballpark", "brand deal", "sponsored post", "collab", "set aside", "say no to", "keep one eye on"

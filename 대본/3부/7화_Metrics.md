@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 7화 · 서사 기능: 갈등 고조 / 균열
-> - 배경: 허드슨 야드 사무실 유리 회의실(월요일 오전) → 마야의 자리(오후 3시) → 이선의 유리벽 코너 사무실(저녁). 2027년 4월 하순.
+> - 배경: 허드슨 야드 사무실 유리 회의실(월요일 오전) → 마야의 자리(오후 3시) → 이선의 유리벽 코너 사무실(저녁). 2027년 3월 마지막 주(8화와 같은 주).
 > - 등장인물: Trevor(케슬러 애널리스트, 단역), Nate, Maya, Leo, Rita, Ethan, Priya
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 핵심 표현: "dashboard", "bottom quartile", "trending flat", "retroactively", "trim", "release a contract", "It's not personal. It's business.", "read lips"
@@ -59,8 +59,8 @@
 015. TREVOR: Number one, Jules Mercer. A score of ninety-four. Six bookings in March, strong social, low costs.
     트레버: 1위, 줄스 머서. 94점. 3월에 부킹 여섯 건, SNS 반응 좋고, 비용 적고.
 
-016. RITA: That's our bus girl. A year ago she had one sweater and a backpack, and now look at her.
-    리타: 우리 버스 소녀네. 1년 전엔 스웨터 한 벌이랑 배낭 하나뿐이었는데, 지금 저것 좀 봐.
+016. RITA: That's our bus girl. Last fall she had one sweater and a backpack, and now look at her.
+    리타: 우리 버스 소녀네. 작년 가을엔 스웨터 한 벌이랑 배낭 하나뿐이었는데, 지금 저것 좀 봐.
 
 017. TREVOR: Numbers two through ten are mostly established models who've been with Hale for years. Very healthy, very predictable.
     트레버: 2위부터 10위는 대부분 헤일에 몇 년째 있는 기성 모델들입니다. 아주 건강하고, 아주 예측 가능하죠.
@@ -161,8 +161,8 @@
 049. ETHAN: And what does focus mean, Nate? In numbers, please.
     이선: 그럼 집중이 무슨 뜻이죠, 네이트? 숫자로 말해 주세요.
 
-050. NATE: The May checkpoint is in seven weeks. We need fifteen percent growth to hit it, and right now we're at six.
-    네이트: 5월 중간 점검이 7주 남았어요. 통과하려면 15퍼센트 성장이 필요한데, 지금 6퍼센트예요.
+050. NATE: The May checkpoint is five weeks away. We need fifteen percent growth to hit it, and right now we're at six.
+    네이트: 5월 중간 점검이 5주 남았어요. 통과하려면 15퍼센트 성장이 필요한데, 지금 6퍼센트예요.
 
 051. ETHAN: I know where we are, Nate. I look at the same numbers every night.
     이선: 우리가 어디쯤인지는 알아요, 네이트. 저도 매일 밤 같은 숫자 봐요.
@@ -234,7 +234,7 @@
     프리야: 마야, 무슨 일 있어요? 다들 저를 이상하게 쳐다봐요. 저만 모르는 걸 아는 것처럼요.
 
 074. MAYA: Nobody's looking at you weird. This office is made of glass. Everybody looks at everybody.
-    마야: 아무도 이상하게 안 봐. 이 사무실이 유리로 돼 있어서 그래. 다들 다들을 쳐다봐.
+    마야: 아무도 이상하게 안 봐. 이 사무실이 유리로 돼 있어서 그래. 다들 서로 쳐다보는 거야.
 
 075. PRIYA: My shoot got canceled. And I heard Leo talking about "the red ones" on the phone. Am I a red one, Maya?
     프리야: 제 촬영이 취소됐어요. 그리고 레오가 통화하면서 "빨간 애들" 얘기하는 걸 들었어요. 저 빨간 애예요, 마야?
@@ -354,7 +354,7 @@
     이선: 마야, 5월을 놓치면 네이트가 경영권에 더 가까워져. 그리고 그 사람이 경영권을 쥐면, 모델 셋이 아니라 전부야. 우리까지.
 
 114. MAYA: So you cut three to save thirty-five. That's his math, Ethan, not yours. You're speaking his language now, and you don't even hear yourself doing it.
-    마야: 그러니까 서른다섯을 살리려고 셋을 자른다. 그건 그 사람 계산법이지 이선 거가 아니에요. 이제 그 사람 말을 쓰는데, 본인이 그러는 것도 못 듣네요.
+    마야: 그러니까 서른다섯을 살리려고 셋을 자른다. 그건 그 사람 계산법이지 이선 거가 아니에요. 이제 그 사람 말을 쓰는데, 본인은 그것도 모르고요.
 
 115. ETHAN: It's the only language the contract speaks, Maya. I didn't write it, but I signed it.
     이선: 계약서가 아는 말이 그것뿐이야, 마야. 내가 쓴 건 아니지만, 서명은 내가 했어.
@@ -365,8 +365,8 @@
 117. ETHAN: You shouldn't have promised that.
     이선: 그런 약속은 하지 말았어야지.
 
-118. MAYA: You promised me first. In March, before you signed. "I'll protect them. Me. Not a clause." Do you remember saying that?
-    마야: 당신이 먼저 약속했잖아요. 3월에, 서명하기 전에. "내가 지킬게. 조항이 아니라 내가." 그 말 한 거 기억나요?
+118. MAYA: You promised me first. Two weeks ago, before you signed. "I'll protect them. Me. Not a clause." Do you remember saying that?
+    마야: 이선이 먼저 약속했잖아요. 2주 전에, 서명하기 전에. "내가 지킬게. 조항이 아니라 내가." 그 말 한 거 기억나요?
 
 119. ETHAN: I meant it, I really did. But what if saying no costs us everything, including the people we're trying to protect?
     이선: 진심이었어, 정말로. 근데 '노'라고 했다가 전부 잃게 되면? 우리가 지키려는 사람들까지?

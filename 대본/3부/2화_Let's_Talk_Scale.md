@@ -7,7 +7,7 @@
 > - 배경: Hale Models 사무실(목요일 아침) → Kessler Capital, 허드슨 야드 타워 51층(점심) → Hale 사무실(저녁). 2027년 3월 초.
 > - 등장인물: Ethan, Leo, Maya, Rita, Nate, Hannah
 > - 난이도: B1–B2 · 턴 수: 120
-> - 이번 화의 핵심 표현: "do a deep dive", "brand heat", "do one's homework", "ballpark", "growth capital", "stake", "hear someone out", "I've seen this movie."
+> - 이번 화의 핵심 표현: "do a deep dive", "brand heat", "do one's homework", "make payroll", "growth capital", "stake", "hear someone out", "I've seen this movie."
 > - 복선/연결: 네이트가 "L.A.의 탤런트 회사" 하나를 보유(→3부 12화 합병 계획) · "모델이 아니라 이름을 원한다"(→3부 12화 브랜드 폐기) · 클레어 언급 "Too much Claire." · 한밤의 텀시트 도착(→3부 3화 Term Sheet)
 
 ---
@@ -56,8 +56,8 @@
 014. ETHAN: Because of the article. He says we have "brand heat," which I think means people are talking about us.
     이선: 기사 때문이지. 우리한테 "브랜드 열기"가 있대. 내 생각엔 사람들이 우리 얘기를 한다는 뜻 같아.
 
-015. MAYA: Brand heat. Last week we were a dying agency. Now we're brand heat.
-    마야: 브랜드 열기. 지난주엔 죽어 가는 에이전시였는데. 이젠 브랜드 열기래.
+015. MAYA: Brand heat. On Monday we were a dying agency. Now we're brand heat.
+    마야: 브랜드 열기. 월요일엔 죽어 가는 에이전시였는데. 이젠 브랜드 열기래.
 
 016. LEO: Honestly, that's how the internet works. You're trash until you're iconic, and sometimes the switch happens overnight.
     레오: 솔직히 인터넷이 원래 그래요. 레전드 되기 직전까진 쓰레기 취급이고, 그게 가끔 하룻밤 새 뒤집히죠.
@@ -129,7 +129,7 @@
     이선: 드물고 비싸죠. 저희 사무장이 그러더라고요. 대개 계산기를 든 채로요.
 
 039. NATE: Rita Salazar, twenty-seven years with your father, and from what I hear, nobody gets a dollar past her. I did my homework too.
-    네이트: 리타 살라자르, 아버님 옆에서 27년. 듣자 하니 그분 몰래 1달러도 못 빠져나간다던데요. 저도 숙제는 해 왔습니다.
+    네이트: 리타 살라자르, 아버님 옆에서 27년. 듣자 하니 1달러도 그분 눈을 못 피해 간다던데요. 저도 숙제는 해 왔습니다.
 
 040. ETHAN: You've been busy.
     이선: 바쁘셨네요.
@@ -257,7 +257,7 @@
 081. MAYA: Okay, and what does he want for it in return?
     마야: 좋아요, 그럼 그 대가로 뭘 원한대요?
 
-082. ETHAN: A seat on a board. Growth, which basically means a lot more of everything. A new office. A digital team.
+082. ETHAN: A seat on the board. Growth, which basically means a lot more of everything. A new office. A digital team.
     이선: 이사회 자리 하나. 성장, 그러니까 기본적으로 뭐든 훨씬 더 많이. 새 사무실. 디지털 팀.
 
 083. MAYA: Which board? Our board is a whiteboard with magnets.

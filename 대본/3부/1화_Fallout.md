@@ -371,8 +371,8 @@
 119. ETHAN: Payroll's on the fifteenth, and I've got forty-two thousand reasons to show up. I'm going.
     이선: 15일이 월급날이고, 저한텐 가야 할 이유가 4만 2천 개나 있어요. 가야죠.
 
-120. NORA: Then be careful, Ethan. Money that fast usually wants something back, and by the time you find out what it is, you've usually already signed.
-    노라: 그럼 조심해요, 이선. 그렇게 빨리 오는 돈은 대개 뭔가를 돌려받길 원하거든요. 그게 뭔지 알게 될 때쯤엔 대개 이미 서명한 뒤고요.
+120. NORA: Then be careful, Ethan. Money that fast usually wants something back, and by the time you find out what it is, you've already signed.
+    노라: 그럼 조심해요, 이선. 그렇게 빨리 오는 돈은 대개 뭔가를 돌려받길 원하거든요. 그게 뭔지 알게 될 때쯤엔 이미 서명한 뒤고요.
 
 ---
 

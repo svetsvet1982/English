@@ -143,7 +143,7 @@
 043. HANNAH: Then here's advice. Get model protections in writing, not in a handshake over sushi. And tell Dad. In person, before he hears it from Rita or anybody else.
     해나: 그럼 조언 하나 할게. 모델 보호 조항을 문서로 받아. 스시 먹으면서 악수로 말고. 그리고 아빠한테 말해. 직접 만나서, 리타나 다른 사람한테 듣기 전에.
 
-044. WALTER: Two of my kids on a Sunday. Somebody's dying, or somebody wants something.
+044. WALTER: Both my kids on a Sunday. Somebody's dying, or somebody wants something.
     월터: 일요일에 내 새끼 둘이 다 왔네. 누가 죽어 가거나, 누가 뭘 원하거나.
 
 045. HANNAH: Nobody's dying, Dad. How's physical therapy going this week?
@@ -309,7 +309,7 @@
     이선: 잠깐. 전화 왔다. 네이트, 스피커폰이에요. 팀원들도 같이 있어요.
 
 099. NATE: Team Hale! Love it. Morning, everybody. Ethan, I got your sister's email, all four pages of it. Very thorough.
-    네이트: 팀 헤일! 좋네요. 다들 좋은 아침. 이선 씨, 여동생분 이메일 받았어요. 네 페이지나 되던데요. 아주 꼼꼼하시던데요.
+    네이트: 팀 헤일! 좋네요. 다들 좋은 아침. 이선 씨, 여동생분 이메일 받았어요. 네 페이지나 되더군요. 아주 꼼꼼하세요.
 
 100. ETHAN: She's thorough. We want a clause protecting the models: payment within sixty days of every job, and no forced cuts.
     이선: 꼼꼼하죠. 모델 보호 조항을 원해요. 모든 일에 대해 출연료 60일 내 지급, 그리고 강제 방출 금지.

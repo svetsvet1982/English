@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 4화 · 서사 기능: 전환점(돈의 유입)
-> - 배경: Hale 사무실(금요일 아침) → Kessler Capital 51층 회의실(오후 2시) → Hale 사무실(오후 5시). 2027년 3월 하순.
+> - 배경: Hale 사무실(금요일 아침) → Kessler Capital 51층 회의실(오후 2시) → Hale 사무실(오후 5시). 2027년 3월 중순.
 > - 등장인물: Rita, Ethan, Leo, Jules, Nate, Hannah, Maya, Mr. Goldberg
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 핵심 표현: "take care of", "signature page", "advise someone to", "same-day wire", "I don't do Mondays.", "collect", "Money is fast."
@@ -213,7 +213,7 @@
     이선: 네이트는 오늘 원하고, 리타는 어제 원해. 은행은 지난달에 원했고.
 
 067. HANNAH: Ethan, I've been a lawyer for ten years, and I've never once told a client to sign something I haven't fully read. I'm not starting with my own brother.
-    해나: 오빠, 나 변호사 10년 했는데, 내가 끝까지 안 읽은 걸 의뢰인한테 서명하라고 한 적은 한 번도 없어. 우리 오빠한테서 처음 시작할 생각도 없고.
+    해나: 오빠, 나 변호사 10년 했는데, 내가 끝까지 안 읽은 걸 의뢰인한테 서명하라고 한 적은 한 번도 없어. 친오빠라고 예외로 할 생각도 없고.
 
 068. ETHAN: Then don't tell me to. I'm deciding.
     이선: 그럼 하라고 하지 마. 결정은 내가 해.
@@ -317,7 +317,7 @@
 101. MAYA: So it's done.
     마야: 그럼 끝났네요.
 
-102. ETHAN: You're back. It's done. The payment terms got in: sixty days, in writing, for every model on the board.
+102. ETHAN: You're back. It's done. The payment terms made it in: sixty days, in writing, for every model on the board.
     이선: 왔구나. 끝났어. 지급 조건 들어갔어. 보드에 있는 모델 전원, 60일, 서면으로.
 
 103. MAYA: That's good. That's really good, actually. For the girls, especially the new ones who can't wait three months for a check.
