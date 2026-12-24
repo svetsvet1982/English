@@ -18,7 +18,7 @@
     리타: 자, 여러분. 파티 목록이야. 이틀 남았어. 4천 달러. 아무도 내 클립보드 건드리지 마.
 
 002. LEO: Can I at least read it, or is that against the rules too?
-    레오: 읽는 것도 안 돼요, 아니면 그것도 규칙 위반이에요?
+    레오: 적어도 읽어 보는 건 돼요? 아니면 그것도 규칙 위반이에요?
 
 003. RITA: You can look at it from a respectful distance.
     리타: 예의 바른 거리에서 보는 건 허락하지.
@@ -77,7 +77,7 @@
 021. ETHAN: Mr. Goldberg. Is the elevator working?
     이선: 골드버그 씨. 엘리베이터 돼요?
 
-022. MR. GOLDBERG: Define working. It stopped between two and three this morning, with my cat food inside it, and it hasn't moved an inch since.
+022. MR. GOLDBERG: Define working. It stopped between the second and third floors this morning, with my cat food inside it, and it hasn't moved an inch since.
     골드버그: '된다'의 기준이 뭔데? 오늘 아침 2층이랑 3층 사이에서 멈췄어. 내 고양이 사료 실은 채로. 그 뒤로 1센티도 안 움직였어.
 
 023. MAYA: Your guy? From Boca?
@@ -92,8 +92,8 @@
 026. KAI: Relax, Rita. I carried Walter up those stairs when the elevator was out, so I can definitely carry two hundred people. Maybe not all at once.
     카이: 진정해요, 리타. 엘리베이터 고장 났을 때 저 월터도 업고 계단 올랐잖아요. 200명도 충분히 나를 수 있어요. 한꺼번에는 말고요.
 
-027. TESSA: I'll help. Back home, I carried hay bales every summer, and trust me, people are a lot lighter than hay.
-    테사: 저도 도울게요. 고향에서 여름마다 건초 더미 날랐어요. 진짜로, 사람이 건초보다 훨씬 가벼워요.
+027. TESSA: I'll help. Back home, I carried hay bales every summer, and trust me, people are easier than hay. At least they walk.
+    테사: 저도 도울게요. 고향에서 여름마다 건초 더미 날랐어요. 진짜로, 사람이 건초보다 쉬워요. 적어도 자기 발로 걷잖아요.
 
 028. KAI: Bet. Tessa, you and me. Team Stairs.
     카이: 콜. 테사, 너랑 나. 계단 팀.
@@ -111,7 +111,7 @@
     리타: 그럼 넌 뭐 하는데?
 
 033. ETHAN: I stay out of Rita's way.
-    이선: 저는 리타 앞길을 막지 않아요.
+    이선: 저는 리타한테 걸리적거리지 않기요.
 
 034. RITA: Finally. A Hale who listens.
     리타: 드디어. 말 듣는 헤일이 나왔네.
@@ -314,7 +314,7 @@
 100. ETHAN: I sign first, and then you sign, with the same pen. That's the plan, unless you've got a better one.
     이선: 내가 먼저 서명하고, 그다음에 네가 서명해. 같은 펜으로. 그게 계획이야. 너한테 더 좋은 계획이 없다면.
 
-101. MAYA: He never let anybody touch it. Rita told me that, not even you.
+101. MAYA: He never let anybody touch it, not even you. Rita told me.
     마야: 아무한테도 손 못 대게 하셨다며. 리타가 그랬어. 너도 못 만졌다고.
 
 102. ETHAN: Once. I drew a horse with it when I was eight, and that horse is framed now. It's going up on the wall tomorrow, right next to the comp cards.

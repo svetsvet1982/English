@@ -24,7 +24,7 @@
     노라: 피처 에디터야, 그건 다르지. 기자들이 나보다 더 열심히 일해. 앉아. 와인이랑 피자 반 판 있어.
 
 004. ETHAN: You said "lease" and "us" in the same sentence, so I got off the train and ran the two blocks from the subway without stopping once.
-    이선: 네가 '임대'랑 '우리'를 한 문장에 말했잖아. 그래서 전철에서 내리자마자 지하철역에서 두 블록을 한 번도 안 쉬고 뛰어왔어.
+    이선: 네가 '임대'랑 '우리'를 한 문장에 말했잖아. 그래서 지하철에서 내리자마자 역에서부터 두 블록을 한 번도 안 쉬고 뛰어왔어.
 
 005. NORA: My landlord's raising the rent by eighteen percent, starting November first, and he told me like he was doing me a favor.
     노라: 집주인이 11월 1일부터 월세를 18퍼센트 올린대. 무슨 선심 쓰는 것처럼 말하더라.
@@ -87,13 +87,13 @@
     이선: 그건 급한 일이었어. 모델 하나 비자가 막혔고, 누군가는 해결해야 했다고.
 
 025. NORA: I know. They're always emergencies, every single one of them, and honestly, that's kind of what worries me about all this.
-    노라: 알아. 항상 급한 일이지, 하나도 빠짐없이. 솔직히 그게 이 모든 것에서 좀 걱정되는 부분이야.
+    노라: 알아. 항상 급한 일이지, 하나도 빠짐없이. 솔직히 이 얘기에서 내가 좀 걱정되는 게 바로 그거야.
 
 026. ETHAN: What do you mean?
     이선: 무슨 뜻이야?
 
 027. NORA: What I'm saying is that I'd be moving into a place you don't really live in, and I'd be the one waiting up for you every night.
-    노라: 내 말은, 네가 실제로 살지도 않는 집으로 이사 오는 것 같다는 거야. 그리고 매일 밤 안 자고 널 기다리는 건 내가 되겠지.
+    노라: 내 말은, 네가 실제로 살지도 않는 집에 내가 들어오게 된다는 거야. 그리고 매일 밤 안 자고 널 기다리는 건 내가 되겠지.
 
 028. ETHAN: I live here. My name's on the mortgage, and trust me, the bank reminds me about it every single month.
     이선: 여기 살아. 대출 서류에 내 이름 있어. 진짜야, 은행이 매달 꼬박꼬박 상기시켜 줘.
@@ -110,11 +110,11 @@
 032. ETHAN: Thirty seconds, I promise, and then the phone goes away. Hey, Maya. What's up?
     이선: 30초면 돼, 약속해. 그다음엔 폰 치울게. 어, 마야. 무슨 일이야?
 
-033. MAYA: Sorry, quick one. Paolo's fitting got moved to tomorrow at ten a.m., and on top of that, Dani has the flu.
-    마야: 미안, 짧게. 파올로 피팅이 내일 오전 10시로 바뀌었는데, 게다가 대니가 독감이야.
+033. MAYA: Sorry, quick one. Paolo's fitting got moved to Saturday at ten a.m., and on top of that, Dani has the flu.
+    마야: 미안, 짧게. 파올로 피팅이 토요일 오전 10시로 바뀌었는데, 게다가 대니가 독감이야.
 
-034. ETHAN: Tomorrow's Saturday. Okay, I'll handle Paolo myself. Just text me the options you've got for replacing Dani.
-    이선: 내일 토요일인데. 알았어, 파올로는 내가 직접 맡을게. 대니 대신 쓸 대안만 문자로 보내 줘.
+034. ETHAN: On a Saturday? Okay, I'll handle Paolo myself. Just text me the options you've got for replacing Dani.
+    이선: 토요일에? 알았어, 파올로는 내가 직접 맡을게. 대니 대신 쓸 대안만 문자로 보내 줘.
 
 035. MAYA: I can handle Paolo, you know, even if you don't think so. ...Fine. Noted.
     마야: 파올로는 나도 감당할 수 있거든. 네가 그렇게 생각 안 해도. …알았어. 접수.
@@ -126,7 +126,7 @@
     이선: 미안. 파리 패션위크 주간이라 우리 애들 절반이 지금 파리에 있어. 그래서 다 불바다고, 다들 당장 답을 달래.
 
 038. NORA: Everything's always on fire, Ethan. You're a very busy firefighter, and I'm starting to think you like it that way.
-    노라: 항상 다 불바다잖아, 이선. 넌 정말 바쁜 소방관이야. 그리고 넌 그게 좋은 것 같다는 생각이 들기 시작했어.
+    노라: 항상 다 불바다잖아, 이선. 넌 정말 바쁜 소방관이야. 그리고 네가 그걸 즐기는 것 같다는 생각이 들기 시작했어.
 
 039. ETHAN: Can I at least get a yes or no on moving in before the next fire starts?
     이선: 적어도 다음 불 나기 전에 이사 건, 된다 안 된다 대답은 들을 수 있을까?
@@ -216,7 +216,7 @@
     해나: 네가 아빠처럼 일하니까 그렇지. 넌 못 봐도 노라는 보이거든. 알지?
 
 068. ETHAN: That's not fair.
-    이선: 그건 좀 아니다.
+    이선: 그건 좀 너무하다.
 
 069. HANNAH: Dad missed my high school graduation for a jeans casting. I kept looking for him in the crowd. Remember that?
     해나: 아빠는 청바지 캐스팅 때문에 내 고등학교 졸업식도 빠졌어. 난 계속 관중석에서 아빠를 찾았고. 기억나?
@@ -308,8 +308,8 @@
 098. ETHAN: And now I'm running his company, sitting at his desk, and doing the exact same thing he did.
     이선: 그리고 지금은 아빠 회사 맡아서, 아빠 책상에 앉아서, 아빠랑 똑같은 짓을 하고 있고.
 
-099. NORA: Why do you think you do it? Honestly, not the answer you'd give a client.
-    노라: 왜 그런다고 생각해? 솔직하게. 클라이언트한테 하는 대답 말고.
+099. NORA: Why do you think you do it? The honest answer, not the one you'd give a client.
+    노라: 왜 그런다고 생각해? 솔직한 대답으로. 클라이언트한테 하는 대답 말고.
 
 100. ETHAN: Because if I stop, I'm scared it all falls apart. The board, the models, everything my dad built over thirty years.
     이선: 내가 멈추면 다 무너질까 봐 무서워서. 보드, 모델들, 아빠가 30년 동안 쌓은 전부 다.

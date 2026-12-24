@@ -66,7 +66,7 @@
     마야: 바로 여기. 그다음에 나. 모든 계약에 내 서명이 들어가. 합류를 환영해, 애나.
 
 018. LEO: Okay! Four comp cards, which Marcus printed this morning. Ana goes top right, and then Grace, Maddie, and Simone go in the last three empty squares, right where Walter would have put them.
-    레오: 자! 마커스가 오늘 아침에 뽑은 콤프 카드 네 장. 애나는 오른쪽 위, 그리고 그레이스, 매디, 시몬은 마지막 빈칸 세 개에요. 월터가 붙였을 바로 그 자리에.
+    레오: 자! 마커스가 오늘 아침에 뽑은 콤프 카드 네 장. 애나는 오른쪽 위, 그리고 그레이스, 매디, 시몬은 마지막 빈칸 세 개에 들어가요. 월터가 붙였을 바로 그 자리에.
 
 019. RITA: Wait. Wait, Leo. Let me watch this. Put the last one up slowly, because I've been waiting thirty-one years to see it.
     리타: 잠깐. 잠깐만, 레오. 나 좀 보자. 마지막 건 천천히 붙여. 이걸 보려고 31년을 기다렸으니까.
@@ -156,10 +156,10 @@
     네이트: 리타 초대장에 "우리가 아직 서 있는 걸 보러 오세요"라고 써 있더군요. 솔직히, 좋은 협박은 존중하죠. 특히 좋은 종이에 쓴 거라면.
 
 048. NATE: No hard feelings about last spring. You were right. I was... efficient.
-    네이트: 작년 봄 일은 앙금 없어요. 당신이 옳았어요. 난… 효율적이었고.
+    네이트: 지난봄 일은 앙금 없어요. 당신이 옳았어요. 난… 효율적이었고.
 
-049. ETHAN: That's the nicest thing you've ever said about yourself.
-    이선: 그거 당신이 자기 자신에 대해 한 말 중에 제일 착한 말이네요.
+049. ETHAN: That's the most honest thing you've ever said about yourself.
+    이선: 그거 당신이 자기 자신에 대해 한 말 중에 제일 솔직한 말이네요.
 
 050. NATE: Let's talk scale. But not today, because today, I'm just here to eat sliders.
     네이트: 스케일 얘기 좀 하죠. 근데 오늘 말고요. 오늘은 그냥 슬라이더 먹으러 왔으니까.
@@ -393,8 +393,8 @@
 - **would have p.p.** — (과거에 대해) ~했을 거야 / "Dad would have hated the music, but he would have loved every single minute of this." (037)
 - **whether … or …** — ~이든 ~이든 / "whether they've been here for a week or for twenty years" (108)
 
-## 시리즈를 마치며 (낭독하지 않음)
+## 5부를 마치며 (낭독하지 않음)
 
-- 1부 1화, 이선은 반쯤 빈 보드 앞에서 "The board is half empty."라고 말했다. 70화가 지난 지금, 보드는 84칸이 모두 찼고 한 장의 카드가 붙일 곳을 찾고 있다. "We need a bigger board."는 끝이 아니라 다음 장부의 첫 줄이다.
+- 1부 1화, 이선은 반쯤 빈 보드 앞에서 "The board is half empty."라고 말했다. 70화가 지난 지금, 보드는 84칸이 모두 찼고 한 장의 카드가 붙일 곳을 찾고 있다. "We need a bigger board."는 끝이 아니라 다음 장의 첫 줄이다 — 이야기는 6부 「Two Cities」에서 파리로 이어진다.
 - 월터의 몽블랑 펜은 서랍을 나와 두 번 서명했다. 한 번은 아들의 손으로, 한 번은 파트너의 손으로. "Here's the play."는 이제 마야의 말이 되었고, 엘리베이터는 마지막 밤에도 결국 멈췄다.
-- 이 시리즈로 연습한 표현들 — booking, option, go-see, comp card, usage, buyout, Fair Book — 은 패션 업계의 말이지만, 그 밑에 흐르는 말은 하나다. "It was always personal." 사람이 먼저라는 것. 그동안 함께 걸어 주셔서 감사합니다.
+- 이 시리즈로 연습한 표현들 — booking, option, go-see, comp card, usage, buyout, Fair Book — 은 패션 업계의 말이지만, 그 밑에 흐르는 말은 하나다. "It was always personal." 사람이 먼저라는 것. 여기까지 함께 걸어 주셔서 감사합니다.

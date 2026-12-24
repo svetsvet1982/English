@@ -15,7 +15,7 @@
 ## 대본
 
 001. MAYA: It's eight-forty. You told everyone nine. Why am I here at eight-forty?
-    마야: 8시 40분이야. 다들한테는 9시라며. 내가 왜 8시 40분에 여기 있는 건데?
+    마야: 8시 40분이야. 다른 사람들한테는 9시라며. 내가 왜 8시 40분에 여기 있는 건데?
 
 002. ETHAN: Condition number five. You hear it first, before anyone else. Here, coffee from Sal's, not Rita's, because this is important.
     이선: 조건 5번. 누구보다 먼저 네가 듣는 거. 자, 샐네 커피. 리타 커피 아니고. 중요한 얘기니까.
@@ -59,8 +59,8 @@
 015. ETHAN: Here, we hold it, you and me, and we go fifty-fifty on every hard decision, even the ones I'd secretly rather make all on my own.
     이선: 여기서는 우리가 쥐지. 너랑 나. 어려운 결정은 전부 반반이야. 속으로는 나 혼자 다 하고 싶은 결정까지도.
 
-016. MAYA: Noted. But what about the debt? Claire's deal would've cleared a million dollars, Ethan. Your apartment, everything. That's not nothing.
-    마야: 접수. 근데 빚은? 클레어 딜이었으면 백만 달러가 없어졌을 거야, 이선. 네 아파트, 전부. 그거 작은 거 아니야.
+016. MAYA: Noted. But what about the debt? Claire's deal would've wiped out a million dollars in debt, Ethan. Your apartment, everything. That's not nothing.
+    마야: 접수. 근데 빚은? 클레어 딜이었으면 빚 백만 달러가 없어졌을 거야, 이선. 네 아파트, 전부. 그게 적은 돈이 아니야.
 
 017. ETHAN: I know. So we pay it back the slow way, one booking at a time, like Dad did in '96.
     이선: 알아. 그러니까 느린 방법으로 갚는 거지. 예약 하나씩. 아빠가 96년에 그랬던 것처럼.
@@ -71,10 +71,10 @@
 019. ETHAN: The fax machine's broken. So, mostly nerve.
     이선: 팩스기는 고장 났으니까. 주로 배짱으로.
 
-020. RITA: Good morning! Why are you two whispering by the board? Is someone fired?
+020. RITA: Good morning! Why are you two whispering by the board? Did somebody get fired?
     리타: 좋은 아침! 둘이 왜 보드 옆에서 속닥거려? 누구 잘렸어?
 
-021. MAYA: Nobody's fired, Rita. Get everyone. It's nine.
+021. MAYA: Nobody got fired, Rita. Get everyone. It's nine.
     마야: 아무도 안 잘렸어요, 리타. 다들 불러 줘요. 9시예요.
 
 022. LEO: Everyone's here! Kai, Tessa, Sasha. And Hannah's on speaker from her office.
@@ -104,7 +104,7 @@
 030. LEO: Four. I ran the numbers again last night, three different ways, and they all came out the same. Low-key, I didn't sleep.
     레오: 4년이요. 어젯밤에 세 가지 방법으로 다시 계산했는데 다 똑같이 나왔어요. 은근 잠 못 잤어요.
 
-031. TESSA: Can I say something? I'm new. But I'm not nice, I'm reliable.
+031. TESSA: Can I say something? I'm new. But I'm not nice. I'm reliable.
     테사: 저 한마디 해도 돼요? 신입이긴 한데요. 전 착하진 않아도 믿을 만해요.
 
 032. MAYA: Go ahead, Tessa.
@@ -183,7 +183,7 @@
     클레어: 내 말 중간에 전화를 끊었어. 4백만 달러를 제안하던 중이었는데, 그냥 끊어 버리더라.
 
 057. ETHAN: That sounds right. I'm saying it nicer, but it's the same answer.
-    이선: 그럴 만하네요. 저는 좀 더 정중하게 말하는 거고요. 대답은 같아요.
+    이선: 아빠답네요. 저는 좀 더 정중하게 말하는 거고요. 대답은 같아요.
 
 058. CLAIRE: It's not personal, Ethan. It's fashion. You should know that by now.
     클레어: 사적인 감정 아니야, 이선. 패션일 뿐이지. 이제 알 때도 됐잖아.
@@ -257,7 +257,7 @@
 081. HELENE: Bonsoir, New York. It's midnight here, and I've had a very long day, so this had better be worth it.
     엘렌: 봉수아르, 뉴욕. 여긴 자정이고, 오늘 아주 긴 하루였어요. 그러니 그만한 가치가 있어야 할 텐데요.
 
-082. ETHAN: Hélène. Thank you for waiting. I know I said two weeks and it became five. I'm sorry about that.
+082. ETHAN: Hélène. Thank you for waiting. I know I said two weeks and it turned into five. I'm sorry about that.
     이선: 엘렌. 기다려 줘서 고마워요. 2주라고 했는데 5주가 됐네요. 그 점 미안해요.
 
 083. HELENE: I heard about your father, and I'm very sorry. Honestly, if you had asked, I would have waited even longer.
@@ -276,7 +276,7 @@
     이선: 아니요, 못 가요. 그리고 솔직히, 갈 수 있다 해도 파트너십을 잘 굴리려면 제가 거기 상주해야 한다고는 생각 안 해요.
 
 088. HELENE: A partnership lives or dies in its first year. I told you that the very first time we spoke, Ethan, and I still believe it today.
-    엘렌: 파트너십은 첫해에 살거나 죽어요. 우리가 맨 처음 얘기했을 때 말했잖아요, 이선. 오늘도 여전히 그렇게 믿어요.
+    엘렌: 파트너십의 성패는 첫해에 갈려요. 우리가 맨 처음 얘기했을 때 말했잖아요, 이선. 오늘도 여전히 그렇게 믿어요.
 
 089. ETHAN: I agree, and that's exactly why I'm making a counteroffer. "One book, two cities." Those were your words, not mine.
     이선: 동의해요. 그래서 바로 역제안을 하는 거예요. '하나의 북, 두 도시.' 제 말이 아니라 당신이 한 말이에요.
@@ -383,7 +383,7 @@
 - **run the numbers** — 수치를 계산해 보다 / "I ran the numbers again last night." (030)
 - **on equal terms** — 동등한 조건으로 / "But we want the partnership. On equal terms." (036)
 - **take turns** — 번갈아 하다 / "We take turns. One week a month in Paris." (037, 091)
-- **walk away from** — ~을 포기하고 떠나다 / "You understand what you're walking away from?" (047)
+- **walk away from** — ~을 포기하고 떠나다 / "Do you understand what you're walking away from?" (047)
 - **gut (a company)** — (회사의) 속을 다 파내다, 알맹이를 빼다 / "Dallas buys Vanta. They'll gut it." (049)
 - **hang up on someone** — ~의 전화를 일방적으로 끊다 / "He hung up on me. Mid-sentence." (056)
 - **That's our cue** — 우리가 나설(나갈) 타이밍이다 / "That's our cue." (070)

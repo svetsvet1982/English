@@ -69,10 +69,10 @@
     노라: 안 와도 되는 거 알아. 가고 싶어서 그래. 자, 열쇠 어디 있어?
 
 019. ETHAN: He met you properly on Sunday. A real dinner, the way he wanted it, and he actually laughed. I'm so glad he got to do that.
-    이선: 아빠가 일요일에 너 제대로 만나셨잖아. 원하시던 대로 진짜 저녁 식사로. 진짜로 웃으셨어. 그걸 하셔서 정말 다행이야.
+    이선: 아빠가 일요일에 너 제대로 만나셨잖아. 원하시던 대로 진짜 저녁 식사로. 진짜로 웃으셨어. 그거라도 하셔서 정말 다행이야.
 
 020. NORA: He told me I'd keep you honest. And then he told me to make sure you eat breakfast, which he said very seriously.
-    노라: 내가 너를 정직하게 붙잡아 줄 거래. 그러고는 아침 꼭 먹이라고 하셨어. 아주 진지하게.
+    노라: 내가 너 정신 차리게 해 줄 거래. 그러고는 아침 꼭 먹이라고 하셨어. 아주 진지하게.
 
 021. ETHAN: He never ate breakfast in his life. Not once, not even on Sundays.
     이선: 자기는 평생 아침 안 드셨으면서. 한 번도, 일요일에도.
@@ -90,7 +90,7 @@
     골드버그: 내가 어디 있겠나? 79년부터 알던 친구야. 96년에 여기 들어왔을 때는 입주 첫 달부터 월세를 밀렸지.
 
 026. ETHAN: That sounds right.
-    이선: 그럴 만하네요.
+    이선: 아빠답네요.
 
 027. MR. GOLDBERG: Here's something funny. The elevator's working today, for the first time all month, and nobody even touched it.
     골드버그: 웃긴 얘기 하나 해 주지. 오늘 엘리베이터가 되네. 이번 달 들어 처음으로. 아무도 손도 안 댔는데.
@@ -119,7 +119,7 @@
 035. ETHAN: You didn't have to.
     이선: 안 그러셔도 됐는데.
 
-036. RITA: Twenty-seven years I opened this door, honey. Twenty-seven years, and every single day, he'd come in at ten o'clock and complain about my coffee like it was my fault.
+036. RITA: Twenty-seven years I've opened this door, honey. Twenty-seven years, and every single day, he'd come in at ten o'clock and complain about my coffee like it was my fault.
     리타: 27년 동안 내가 이 문을 열었어, 얘. 27년 동안 하루도 빠짐없이 그 양반은 10시에 와서 내 커피 타박을 했지. 무슨 내 잘못인 것처럼.
 
 037. ETHAN: Your coffee is terrible, Rita. Everybody in this building knows it.
@@ -197,7 +197,7 @@
 061. RITA: Sal! I knew it. I always knew his cholesterol numbers were lying to me.
     리타: 샐! 그럴 줄 알았어. 그 콜레스테롤 수치가 나한테 거짓말하는 줄 진작 알았다니까.
 
-062. SAL: Numbers lie sometimes, Rita, especially when somebody like Sal is involved.
+062. SAL: Numbers lie sometimes, Rita, especially when somebody like me is involved.
     샐: 숫자도 가끔 거짓말해, 리타. 특히 나 같은 사람이 끼면.
 
 063. KAI: He'd want us to eat it while it's hot, though. Bet.
@@ -246,7 +246,7 @@
     클레어: 네 아버지는 날 싫어하셨고, 이 업계 사람들 다 알게 하셨지. 그래도 나조차 인정할 수밖에 없어. 진짜배기 중의 마지막 분이셨어.
 
 078. ETHAN: Thank you, Claire. That means something.
-    이선: 고마워요, 클레어. 의미 있는 말이네요.
+    이선: 고마워요, 클레어. 클레어한테 그런 말 들으니 남다르네요.
 
 079. CLAIRE: And the thirty days can wait. Take the time you need, and I mean that. It's not a strategy, I promise, even if it sounds like one.
     클레어: 그리고 30일 기한은 미뤄도 돼. 필요한 만큼 시간 가져. 진심이야. 전략처럼 들려도 전략 아니야. 약속해.
@@ -290,8 +290,8 @@
 092. NORA: I made coffee. I found it in a can that I'm pretty sure is older than Leo.
     노라: 커피 탔어. 아무래도 레오보다 나이 많은 것 같은 깡통에서 찾았어.
 
-093. HANNAH: Don't drink that, seriously. Rita, did you bring it with you?
-    해나: 그거 진짜 마시지 마요. 리타, 그거 가져왔어?
+093. HANNAH: Don't drink that, seriously. Rita, did you bring the envelope?
+    해나: 그거 진짜 마시지 마요. 리타, 봉투 가져왔어?
 
 094. RITA: I brought it. He gave it to me back in the spring, right after the second stroke, when he still thought nobody noticed how scared he was.
     리타: 가져왔어. 봄에, 두 번째 쓰러지신 직후에 나한테 주셨어. 무서워하는 걸 아무도 모르는 줄 아셨을 때.

@@ -48,7 +48,7 @@
     레오: 둘 다 대표님 거예요. 당연히 뇌물이죠. 오늘 20분만 시간 내 주셔야 하거든요.
 
 012. ETHAN: Twenty minutes for what? You look like you haven't slept.
-    이선: 무슨 20분? 너 잠 한숨도 못 잔 얼굴인데.
+    이선: 뭐 하는 데 20분? 너 잠 한숨도 못 잔 얼굴인데.
 
 013. LEO: I slept. Like, three hours. Over the whole weekend.
     레오: 잤어요. 한 세 시간? 주말 통틀어서요.
@@ -150,10 +150,10 @@
     리타: 3만 8천? 휴대폰으로? 소파에 앉아서?
 
 046. LEO: Standing, mostly. Good lighting. Anyway, Hale's share of that was zero.
-    레오: 주로 서서요. 조명 좋은 데서. 아무튼, 그중에 Hale 몫은 0원이었어요.
+    레오: 주로 서서요. 조명 좋은 데서. 아무튼, 그중에 Hale 몫은 한 푼도 없었어요.
 
-047. LEO: The thing is, it's not in his contract, so all his social deals go straight to the model, which means he gets no help and no protection at all.
-    레오: 문제는 그게 계약서에 없다는 거예요. 그래서 소셜 협찬은 전부 모델한테 바로 가요. 도움도 보호도 전혀 못 받는다는 뜻이죠.
+047. LEO: The thing is, it's not in his contract, so he handles all his social deals alone, which means he gets no help and no protection at all.
+    레오: 문제는 그게 계약서에 없다는 거예요. 그래서 소셜 협찬은 전부 형 혼자 처리해요. 도움도 보호도 전혀 못 받는다는 뜻이죠.
 
 048. MAYA: And that's a problem because...?
     마야: 그게 왜 문젠데?
@@ -164,8 +164,8 @@
 050. LEO: If Kai had signed it, he would've lost the sneaker campaign completely. Luckily, I caught it while I was eating a sandwich on my lunch break.
     레오: 카이 형이 그거 서명했으면 운동화 캠페인은 완전히 날아갔을 거예요. 다행히 제가 점심시간에 샌드위치 먹다가 잡아냈죠.
 
-051. ETHAN: Huh. Classic usage trap. Nobody reads the fine print.
-    이선: 흠. 전형적인 사용권 함정이네. 아무도 깨알 조항은 안 읽거든.
+051. ETHAN: Huh. Classic exclusivity trap. Nobody reads the fine print.
+    이선: 흠. 전형적인 독점 조항 함정이네. 아무도 깨알 조항은 안 읽거든.
 
 052. LEO: Exactly. So here's my idea: a hybrid division for models who are also creators, people who work in front of a camera and on their phones.
     레오: 바로 그거예요. 그래서 제 아이디어는요, 모델이자 크리에이터인 사람들을 위한 하이브리드 사업부예요. 카메라 앞에서도, 휴대폰으로도 일하는 사람들이요.
@@ -180,7 +180,7 @@
     레오: 기억하죠. 제가 맡았잖아요. 벽에 그대로 처박았고요.
 
 056. MAYA: Nate wanted follower counts and fake engagement, and he had kids posting ten times a day like it was a factory.
-    마야: 네이트는 팔로워 수랑 가짜 참여율만 원했어. 애들한테 하루에 열 번씩 올리게 하고, 무슨 공장처럼.
+    마야: 네이트는 팔로워 수랑 가짜 참여율만 원했어. 무슨 공장 돌리듯이 애들한테 하루에 열 번씩 올리게 했고.
 
 057. MAYA: One of our girls cried in the bathroom because her numbers dropped, and I'm not doing that again, Leo, no matter how good the slides look.
     마야: 우리 애 하나는 숫자 떨어졌다고 화장실에서 울었어. 난 그거 다시 안 해, 레오. 슬라이드가 아무리 그럴듯해도.
@@ -237,7 +237,7 @@
     이선: 왜 너야? 설득해 봐. 2분 남았다.
 
 075. LEO: Uh. Okay. Because I've already made every mistake you can make, and I made them last spring, with Nate's money.
-    레오: 어. 네. 왜냐면 저는 할 수 있는 실수를 이미 다 해 봤거든요. 작년 봄에, 네이트 돈으로요.
+    레오: 어. 네. 왜냐면 저는 할 수 있는 실수를 이미 다 해 봤거든요. 지난봄에, 네이트 돈으로요.
 
 076. LEO: I know exactly what it looks like when it goes wrong, and I know where all the traps are, because I walked into most of them myself.
     레오: 잘못되면 어떤 모습인지 정확히 알아요. 함정이 다 어디 있는지도 알고요. 대부분 제가 직접 빠져 봤거든요.
@@ -282,7 +282,7 @@
     레오: 아버님은 어떠세요? 리타가 어제 코니아일랜드 다녀오셨다던데, 솔직히 그게 가능하실 줄 몰랐어요.
 
 090. ETHAN: He made me ride the Cyclone in the front car, and he laughed the whole way down. Then, as if that wasn't enough, he had two hot dogs.
-    이선: 나더러 사이클론 맨 앞 칸에 타래. 내려가는 내내 웃으시더라. 그걸로도 모자랐는지 핫도그를 두 개나 드셨어.
+    이선: 나더러 사이클론 맨 앞 칸에 타라고 하시더니, 내려가는 내내 웃으시더라. 그걸로도 모자랐는지 핫도그를 두 개나 드셨어.
 
 091. ETHAN: Actually, I called him this afternoon, right after you left the conference room, to ask him about your pitch.
     이선: 사실 오늘 오후에 네가 회의실 나가자마자 아버지한테 전화했어. 네 제안에 대해 여쭤보려고.
@@ -305,8 +305,8 @@
 097. ETHAN: That was me calling my father, then Hannah, to ask about the contracts, and then Rita, who went through your whole budget line by line with a red pen.
     이선: 내가 아버지한테 전화하고, 그다음에 계약 건으로 해나한테, 그다음엔 리타한테 전화한 거였지. 리타는 빨간 펜 들고 네 예산을 한 줄 한 줄 다 봤어.
 
-098. ETHAN: Rita cut your number to eighty, by the way. She says you overpaid for the software and that she could've found it cheaper.
-    이선: 참고로 리타가 네 금액을 8만으로 깎았어. 소프트웨어를 너무 비싸게 잡았대. 자기라면 더 싸게 구했을 거래.
+098. ETHAN: Rita cut your number to eighty, by the way. She says you budgeted way too much for the software and that she can find it cheaper.
+    이선: 참고로 리타가 네 금액을 8만으로 깎았어. 소프트웨어를 너무 비싸게 잡았대. 자기가 더 싸게 구할 수 있대.
 
 099. LEO: Wait. Wait, wait, wait. Are you saying yes?
     레오: 잠깐. 잠깐만요, 잠깐만. 지금 승낙하시는 거예요?
@@ -332,11 +332,11 @@
 106. LEO: That's not a condition. That's the whole point.
     레오: 그건 조건도 아니죠. 그게 핵심인데요.
 
-107. ETHAN: And Maya gets veto power on anything that smells like Nate, because, honestly, after last spring, I trust her nose a lot more than I trust my own.
-    이선: 그리고 네이트 냄새 나는 건 뭐든 마야가 거부권 가져. 솔직히 작년 봄 이후로 마야 코를 내 코보다 훨씬 더 믿거든.
+107. ETHAN: And Maya gets veto power over anything that smells like Nate, because, honestly, after last spring, I trust her nose a lot more than I trust my own.
+    이선: 그리고 네이트 냄새 나는 건 뭐든 마야가 거부권 가져. 솔직히 지난봄 이후로 마야 코를 내 코보다 훨씬 더 믿거든.
 
 108. LEO: Fair. She has a very good nose for Nate.
-    레오: 공정하네요. 마야 누나 네이트 냄새 진짜 잘 맡아요.
+    레오: 인정이요. 마야 누나는 네이트 냄새 진짜 잘 맡아요.
 
 109. LEO: Can I call my mom? She still thinks I work at "the model company, doing computer."
     레오: 엄마한테 전화해도 돼요? 아직도 제가 '모델 회사에서 컴퓨터 하는' 줄 아세요.
@@ -351,10 +351,10 @@
     이선: 건강보험 있어. 페어 북이잖아, 기억 안 나?
 
 113. LEO: Ethan. Seriously, thank you. After what happened last spring, I honestly didn't think you'd ever trust me with something this big again, and I wouldn't have blamed you.
-    레오: 이선. 진심으로 감사해요. 작년 봄 일 이후로 솔직히 이렇게 큰일을 다시 맡겨 주실 줄 몰랐어요. 그러셨어도 원망 안 했을 거예요.
+    레오: 이선. 진심으로 감사해요. 지난봄 일 이후로 솔직히 이렇게 큰일을 다시 맡겨 주실 줄 몰랐어요. 그러셨어도 원망 안 했을 거예요.
 
 114. ETHAN: Last spring was my mistake, not yours. I'm the one who signed the deal with Nate, and all you did was believe me when I said it would work.
-    이선: 작년 봄은 내 실수지, 네 실수가 아니야. 네이트랑 계약한 건 나고, 넌 잘될 거라는 내 말을 믿었을 뿐이야.
+    이선: 지난봄 일은 내 실수지, 네 실수가 아니야. 네이트랑 계약한 건 나고, 넌 잘될 거라는 내 말을 믿었을 뿐이야.
 
 115. LEO: Okay, I'm gonna eat my fries before I start crying in the Olympia.
     레오: 됐어요, 올림피아에서 울기 전에 감자튀김이나 먹을래요.
@@ -388,7 +388,7 @@
 - **side project** — 본업 외의 곁다리 프로젝트 / "Not a side project." (100)
 - **report to** — ~에게 보고하다, ~의 지휘를 받다 / "you report to me and Maya, not to some investor" (101)
 - **low-key / high-key** — 은근히 / 대놓고 (구어) / "Low-key, that's huge. ... Actually, high-key." (104)
-- **veto power** — 거부권 / "Maya gets veto power on anything that smells like Nate" (107)
+- **veto power** — 거부권 / "Maya gets veto power over anything that smells like Nate" (107)
 - **The thing is, ...** — 문제는/요점은 ~라는 거다 (말을 꺼낼 때) / "The thing is, it's not in his contract" (047)
 - **If ... had p.p., ... would have p.p. / I wish I'd p.p.** — 과거 사실의 반대 가정·후회 / "If Kai had signed it, he would've lost the sneaker campaign" (050), "I wish I'd said no to Nate back then." (058)
 

@@ -92,8 +92,8 @@
 026. MR. GOLDBERG: Terrible soup, which he made himself, God help us. But Ruthie ate every drop, just to make him happy, because that's the kind of woman she was.
     골드버그: 끔찍한 수프였어. 직접 끓였거든, 맙소사. 그래도 루시는 그 친구 기분 좋으라고 한 방울도 안 남기고 먹었지. 그런 사람이었으니까.
 
-027. MR. GOLDBERG: Ruthie's gone now, and now Walter's gone too. I'm seventy-five years old now, and honestly, I always thought that I'd be the one to go first.
-    골드버그: 루시는 이제 없어. 이제 월터도 갔고. 난 이제 일흔다섯이야. 솔직히 늘 내가 먼저 갈 줄 알았지.
+027. MR. GOLDBERG: Ruthie's gone, and now Walter's gone too. I'm seventy-five years old, and honestly, I always thought that I'd be the one to go first.
+    골드버그: 루시는 먼저 갔고, 이제 월터도 갔어. 난 일흔다섯이야. 솔직히 늘 내가 먼저 갈 줄 알았지.
 
 028. MR. GOLDBERG: But Walter cut the line. Typical. He never waited for anything in his life, not even a green light.
     골드버그: 근데 월터가 새치기를 했어. 그 친구답지. 평생 뭘 기다린 적이 없었으니까. 신호등 초록불조차도.
@@ -284,8 +284,8 @@
 090. CLAIRE: Nobody does. It's not personal. It's... well. Today it is personal.
     클레어: 아무도 몰라. 사적인 감정 아니야. 이건… 글쎄. 오늘은 사적인 거네.
 
-091. CLAIRE: About my offer. My investors gave me until October fifteenth, and after that, if you say no, it goes to Dallas.
-    클레어: 내 제안 말인데. 투자자들이 10월 15일까지 기한을 줬어. 그 후에 네가 거절하면 댈러스로 넘어가.
+091. CLAIRE: About my offer. My investors gave me until October fifteenth, and if I don't have a yes by then, it goes to Dallas.
+    클레어: 내 제안 말인데. 투자자들이 10월 15일까지 기한을 줬어. 그때까지 네 승낙을 못 받으면 댈러스로 넘어가.
 
 092. ETHAN: You'll have my answer before then. I promise.
     이선: 그 전에 대답 드릴게요. 약속해요.
@@ -383,7 +383,7 @@
 - **cut the line** — 새치기하다 / "But Walter cut the line. Typical." (028)
 - **Rest easy** — 편히 쉬어요 (고인에게) / "Rest easy, my friend." (029, 080, 081)
 - **No pressure** — 부담 하나도 안 되네 (반어) / "No pressure, Walter." (032)
-- **I told you so** — 거 봐, 내가 뭐랬어 / "I expected him to say" ... "I told you so" (041)
+- **I told you so** — 거 봐, 내가 뭐랬어 / "I expected him to say 'I told you so.'" (041)
 - **Sue me** — 고소하든가 (그래서 어쩔 건데) / "Walter, I'm telling them. Sue me." (054)
 - **hold someone to it** — (약속을) 꼭 지키게 하다 / "I'm going to hold you to it." (079)
 - **back on the job** — 업무에 복귀한 / "Walter, back on the job. Noted." (100)
