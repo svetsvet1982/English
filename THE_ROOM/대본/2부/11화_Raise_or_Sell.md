@@ -78,7 +78,7 @@
 021. OWEN: Not always. But when a competitor buys you, the savings they promise their investors usually come from closing whichever plants overlap. Tolland already has a plant in Ohio that makes what we make in Schenectady.
     오언: 꼭 그렇진 않아요. 하지만 경쟁사가 사들이면, 그쪽이 투자자들한테 약속하는 비용 절감은 대개 겹치는 공장을 닫아서 나와요. 톨랜드는 우리가 스키넥터디에서 만드는 걸 이미 오하이오 공장에서 만들고 있고요.
 
-022. GRACE: A sale doesn't raise money for Beckett. It pays the shareholders and hands the company away. That's selling, not raising.
+022. GRACE: A sale doesn't raise money for Beckett. It pays the shareholders and hands the company over. That's selling, not raising.
     그레이스: 매각은 베켓을 위해 돈을 모으는 게 아니야. 주주들한테 돈 주고 회사를 넘기는 거지. 그건 조달이 아니라 파는 거야.
 
 023. OWEN: Which leaves row four.
@@ -228,7 +228,7 @@
 071. ANDREW: Grace, is he right?
     앤드루: 그레이스, 이 사람 말이 맞아요?
 
-072. GRACE: The scrap rate in Long Island City went from fifteen percent to six since June. Gainsharing has paid the workers about four hundred thousand dollars so far, and saved us more than one point two million.
+072. GRACE: The scrap rate in Long Island City has dropped from fifteen percent to six since June. Gainsharing has paid the workers about four hundred thousand dollars so far, and saved us more than one point two million.
     그레이스: 롱아일랜드시티 불량률이 6월 이후 15퍼센트에서 6퍼센트로 떨어졌어요. 성과 공유로 지금까지 직원들한테 40만 달러쯤 나갔고, 회사는 120만 달러 넘게 아꼈어요.
 
 073. ANDREW: Then it stays. Five years, no closures. I'll put both in the term sheet.
@@ -256,7 +256,7 @@
     그레이스: 들은 적 있어요. 주로 저한테서, 보통 7호선에서요.
 
 081. ANDREW: Fine. Then I want a say in choosing your successor. That's not a favor, that's just good business.
-    앤드루: 좋아요. 그럼 후임자 선정엔 나도 한마디 하게 해 줘요. 그건 부탁이 아니라 그냥 상식적인 사업이에요.
+    앤드루: 좋아요. 그럼 후임자 선정엔 나도 한마디 하게 해 줘요. 그건 부탁이 아니라 그냥 당연한 사업 판단이에요.
 
 082. OWEN: Done. So is this the favor? The term sheet?
     오언: 좋습니다. 그럼 이게 그 빚 갚는 거예요? 텀시트가?
@@ -300,8 +300,8 @@
 095. TREVOR: To Ridgeline, you mean. Forty-three percent, Dad. They'll own more of Grandpa's company than you do.
     트레버: 릿지라인을 위하여겠죠. 43퍼센트예요, 아빠. 할아버지 회사를 아빠보다 그 사람들이 더 많이 갖게 된다고요.
 
-096. HAL: Better forty-three percent of something than thirty-eight percent of nothing.
-    할: 아무것도 아닌 것의 38퍼센트보단, 뭐라도 되는 것의 43퍼센트가 낫지.
+096. HAL: Better thirty-three percent of something than thirty-eight percent of nothing.
+    할: 아무것도 아닌 것의 38퍼센트보단, 뭐라도 되는 것의 33퍼센트가 낫지.
 
 097. TREVOR: And my fifteen percent turns into thirteen, and nobody even asked me. That's dilution, right, Grace? I looked it up.
     트레버: 그리고 내 15퍼센트는 13퍼센트가 되는데, 아무도 나한테 묻지도 않았어. 그게 희석이죠, 그레이스? 찾아봤어요.
@@ -310,7 +310,7 @@
     그레이스: 그게 희석 맞아요. 그래도 라인이 돌아가면, 트레버 씨의 13퍼센트가 지금의 15퍼센트보다 가치가 더 커질 거예요.
 
 099. TREVOR: If. Everything with you people is "if."
-    트레버: '돌아가면'. 당신들은 전부 '만약'이야.
+    트레버: '만약'. 당신들은 뭐든 다 '만약'이야.
 
 100. OWEN: That's true. Nobody can promise you the line works, Trevor. What we can promise is that without it, Beckett is a fourteen-percent-margin supplier that Tolland eats in three years.
     오언: 맞아요. 라인이 돌아간다고 아무도 약속 못 해요, 트레버. 우리가 약속할 수 있는 건, 그게 없으면 베켓은 3년 안에 톨랜드한테 먹히는 마진 14퍼센트짜리 업체라는 거예요.
@@ -321,7 +321,7 @@
 102. MARION: Trevor, it's Christmas.
     매리언: 트레버, 크리스마스야.
 
-103. TREVOR: I know what day it is, Mom. That's the problem. Ever since September, I'm the guy who sits in the back of the sales meetings. And now Dad signs away the company at dinner, and the outsider gets a toast.
+103. TREVOR: I know what day it is, Mom. That's the problem. Ever since September, I've been the guy who sits in the back of the sales meetings. And now Dad signs away the company at dinner, and the outsider gets a toast.
     트레버: 무슨 날인지 알아요, 엄마. 그게 문제라고요. 9월부터 난 영업 회의 맨 뒷자리에 앉는 사람이 됐어요. 근데 이제 아빠는 저녁 식탁에서 회사를 넘기는 서명을 하고, 외부인은 건배를 받네.
 
 104. HAL: Nobody's signing away anything. And you sit in the back because of what you did, not because of who he is.

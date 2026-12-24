@@ -42,7 +42,7 @@
 009. GRACE: And which was it? Not long enough, or not hot enough?
     그레이스: 그래서 어느 쪽이에요? 시간이 모자랐어요, 온도가 모자랐어요?
 
-010. CARL: Both, unfortunately. The thermocouple on furnace two had drifted. It was telling us eleven hundred degrees when the real number was closer to one thousand sixty.
+010. CARL: Both, unfortunately. The thermocouple on furnace two had drifted. It was telling us eleven hundred degrees when the real number was closer to ten-sixty.
     칼: 안타깝게도 둘 다요. 2호기 열전대가 틀어져 있었어요. 화면엔 1,100도라고 떴는데 실제로는 1,060도 가까이였어요.
 
 011. OWEN: Thermocouple meaning the temperature sensor.
@@ -87,7 +87,7 @@
 024. OWEN: What does the field data say? Did the recall actually catch anything?
     오언: 현장 데이터는요? 리콜로 실제로 잡아낸 게 있어요?
 
-025. GRACE: Of the twelve hundred, we've replaced ten hundred and fifty so far. Two of the valves the crews pulled out were already weeping, which means a slow leak at the crack. One was in New Haven, right above a pediatric ward.
+025. GRACE: Of the twelve hundred, we've replaced one thousand and fifty so far. Two of the valves the crews pulled out were already weeping, which means a slow leak at the crack. One was in New Haven, right above a pediatric ward.
     그레이스: 1,200개 중에 지금까지 1,050개를 교체했어요. 작업팀이 떼어 낸 것 중 두 개는 벌써 '울고' 있었어요. 균열에서 물이 천천히 샌다는 뜻이에요. 하나는 뉴헤이븐이었는데, 바로 소아 병동 위였어요.
 
 026. DEE: Two. If we'd done what Rob wanted and waited six months, those two would've been the first headline.
@@ -132,7 +132,7 @@
 039. WARREN: Go ahead. I've cleared my afternoon for this.
     워런: 하세요. 오늘 오후는 이것 때문에 비워 뒀습니다.
 
-040. OWEN: Three weeks ago, we found cracks in retained samples from a lot of twelve hundred valves. We called Linda the next morning. As of yesterday, ten hundred and fifty are out of the field, and the rest will be done by Friday.
+040. OWEN: Three weeks ago, we found cracks in retained samples from a lot of twelve hundred valves. We called Linda the next morning. As of yesterday, one thousand and fifty are out of the field, and the rest will be done by Friday.
     오언: 3주 전, 밸브 1,200개 로트의 보관 샘플에서 균열을 발견했습니다. 다음 날 아침 린다에게 전화했고요. 어제 기준으로 1,050개를 현장에서 회수했고, 나머지는 금요일까지 끝납니다.
 
 041. WARREN: Any failures in service?
@@ -229,7 +229,7 @@
     린다: 그레이스는 베켓 CFO예요. 급여 처리를 지켜보느라 전화로 참석했어요.
 
 072. GRACE: Thank you. Mr. Pell, if Tolland is six percent below our current price, they're below cost on that program. I know because we were below cost on it for four years, until Linda and Owen renegotiated in June. Somebody always pays for a price like that eventually, and it's usually the customer.
-    그레이스: 감사합니다. 펠 부사장님, 톨랜드가 지금 저희 가격보다 6퍼센트 싸다면, 그 사업에서 원가 이하라는 뜻입니다. 저희가 6월에 린다와 오언이 재협상하기 전까지 4년 동안 원가 이하로 납품했으니까 압니다. 그런 가격은 결국 누군가 대가를 치르는데, 보통 그게 고객이에요.
+    그레이스: 감사합니다. 펠 부사장님, 톨랜드가 지금 저희 가격보다 6퍼센트 싸다면, 그 사업에서 원가 이하라는 뜻입니다. 6월에 린다와 오언이 재협상하기 전까지 저희가 4년 동안 원가 이하로 납품했으니까 압니다. 그런 가격은 결국 누군가 대가를 치르는데, 보통 그게 고객이에요.
 
 073. WARREN: That's a convenient argument for the supplier who just had a recall.
     워런: 방금 리콜 낸 공급업체 입장에선 참 편리한 논리네요.
@@ -241,7 +241,7 @@
     워런: 듣고 있습니다.
 
 076. GRACE: Two things. First, a five-year warranty on every replacement valve, double our normal term. Second, a quality holdback: you keep three percent of every payment for the next twelve months, and release it only if our defect rate stays under your target.
-    그레이스: 두 가지입니다. 첫째, 교체 밸브 전부에 5년 보증. 평소의 두 배예요. 둘째, 품질 보증금입니다. 앞으로 12개월 동안 대금마다 3퍼센트를 붙잡아 두시고, 불량률이 목표치 아래로 유지될 때만 풀어 주시는 거죠.
+    그레이스: 두 가지입니다. 첫째, 교체 밸브 전부에 5년 보증. 평소의 두 배예요. 둘째, 품질 보증금입니다. 앞으로 12개월 동안 대금마다 3퍼센트를 유보해 두시고, 불량률이 목표치 아래로 유지될 때만 풀어 주시는 거죠.
 
 077. WARREN: You're offering to let us hold your money.
     워런: 그쪽 돈을 우리가 쥐고 있게 해 주겠다는 거군요.
@@ -303,7 +303,7 @@
 096. LINDA: Owen. Wait up a second.
     린다: 오언. 잠깐만요.
 
-097. OWEN: Linda. Thank you for in there. I know you didn't have to fight for us.
+097. OWEN: Linda. Thanks for what you did in there. I know you didn't have to fight for us.
     오언: 린다. 안에서 고마웠습니다. 저희 편 안 들어 주셔도 됐는데.
 
 098. LINDA: I didn't fight for you. I just didn't fight against you. There's a difference.
@@ -352,7 +352,7 @@
     켄: 오늘 밤에 도면 보낼게요. 그리고 코왈스키 씨, 화요일에 5마이크론이면 딱 제가 듣고 싶던 대답이에요.
 
 113. DEE: Make it a Wednesday. Tuesdays I'm in meetings with people like you.
-    디: 수요일로 하죠. 화요일엔 당신 같은 사람들이랑 회의하거든요.
+    디: 수요일로 하죠. 화요일엔 켄 씨 같은 분들이랑 회의하거든요.
 
 114. OWEN: Well. That's a foot in the door.
     오언: 자. 문틈에 발 하나 들이민 거네요.

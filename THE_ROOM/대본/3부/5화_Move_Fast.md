@@ -33,8 +33,8 @@
 006. OWEN: It means: are your controls good enough that strangers can trust your numbers? Once you're public, thousands of investors buy shares based on what you report, and if those numbers are wrong, it's not embarrassing. It's securities fraud.
     오언: 모르는 사람들이 이 회사 숫자를 믿을 수 있을 만큼 내부통제가 갖춰졌느냐는 거야. 상장하고 나면 수천 명의 투자자가 회사가 발표한 숫자를 보고 주식을 사. 그 숫자가 틀리면 창피한 정도가 아니라 증권 사기가 되는 거지.
 
-007. RYAN: Which is why we're here. Revenue went from nineteen million in 2026 to forty-one million last year. A hundred and ten percent growth. The bankers literally high-fived.
-    라이언: 그래서 이 자리가 있는 거죠. 매출이 2026년 1,900만 달러에서 작년 4,100만 달러가 됐어요. 110퍼센트 성장. 은행가들이 진짜로 하이파이브를 했다니까요.
+007. RYAN: Which is why we're here. Revenue went from nineteen million in 2026 to forty-one million last year. A hundred and sixteen percent growth. The bankers literally high-fived.
+    라이언: 그래서 이 자리가 있는 거죠. 매출이 2026년 1,900만 달러에서 작년 4,100만 달러가 됐어요. 116퍼센트 성장. 은행가들이 진짜로 하이파이브를 했다니까요.
 
 008. GRACE: What does Ledgerly do, exactly? In one sentence.
     그레이스: 레저리가 정확히 뭘 하는 회사죠? 한 문장으로요.
@@ -114,8 +114,8 @@
 033. OWEN: So what's the real question?
     오언: 그래서 진짜 질문이 뭐지?
 
-034. GRACE: Whether that forty-one million is revenue, or just signatures. A hundred and ten percent growth with that much yellow on the wall is too good to be true.
-    그레이스: 그 4,100만 달러가 매출이냐, 그냥 서명이냐. 벽에 노란색이 저렇게 많은데 110퍼센트 성장이라니, 너무 좋아서 믿기 어려워.
+034. GRACE: Whether that forty-one million is revenue, or just signatures. A hundred and sixteen percent growth with that much yellow on the wall is too good to be true.
+    그레이스: 그 4,100만 달러가 매출이냐, 그냥 서명이냐. 벽에 노란색이 저렇게 많은데 116퍼센트 성장이라니, 너무 좋아서 믿기 어려워.
 
 035. JAMAL: My grandma says that about every guy on TV who sells knives.
     자말: 우리 할머니가 TV에서 칼 파는 아저씨들 볼 때마다 하는 말이에요.
@@ -150,8 +150,8 @@
 045. JAMAL: Quick math. Forty-one, minus nine point six, minus most of three point four. It's, like, twenty-eight?
     자말: 빨리 계산하면요. 41에서 9.6 빼고, 3.4 중에 대부분 빼면, 28 정도?
 
-046. GRACE: Twenty-eight point four. Real growth isn't a hundred and ten percent. It's about forty-nine.
-    그레이스: 2,840만. 진짜 성장률은 110퍼센트가 아니라 49퍼센트 정도예요.
+046. GRACE: Twenty-eight point four. Real growth isn't a hundred and sixteen percent. It's about forty-nine.
+    그레이스: 2,840만. 진짜 성장률은 116퍼센트가 아니라 49퍼센트 정도예요.
 
 047. OWEN: Forty-nine percent is still a great company.
     오언: 49퍼센트여도 여전히 훌륭한 회사야.
@@ -166,7 +166,7 @@
     오언: 아직. 타일러부터 만나 보자. 숫자는 무슨 일이 있었는지 말해 주고, 사람은 왜 그랬는지 말해 주니까.
 
 051. TYLER: Hey, guys. Ryan said be nice to the auditors. I'm always nice. What's up?
-    타일러: 안녕하세요. 라이언이 감사하시는 분들한테 잘하래요. 전 늘 잘하죠. 무슨 일이에요?
+    타일러: 안녕하세요. 라이언이 감사 나오신 분들한테 잘하래요. 전 늘 잘하죠. 무슨 일이에요?
 
 052. GRACE: Tyler, how are your sales reps paid?
     그레이스: 타일러, 영업 사원들 급여는 어떻게 줘요?
@@ -195,8 +195,8 @@
 060. JAMAL: Sorry, what's a side letter?
     자말: 죄송한데, 부속 합의서가 뭐예요?
 
-061. GRACE: It's a separate agreement that changes the main contract, usually kept out of the main file. This one means the deal isn't a firm commitment at all, so you can't count it as revenue, even after go-live.
-    그레이스: 본계약 내용을 바꾸는 별도 합의서인데, 보통 본 파일 밖에 따로 보관돼요. 이 합의서가 있으면 그 계약은 확정된 약속이 아니니까, 서비스가 시작된 뒤라도 매출로 잡을 수 없어요.
+061. GRACE: It's a separate agreement that changes the main contract, usually kept out of the main file. This one means the deal isn't a firm commitment at all, so you can't count it as revenue until go-live, no matter what the main contract says.
+    그레이스: 본계약 내용을 바꾸는 별도 합의서인데, 보통 본 파일 밖에 따로 보관돼요. 이 합의서가 있으면 그 계약은 확정된 약속이 아니니까, 서비스가 시작되기 전엔 본계약에 뭐라고 쓰여 있든 매출로 잡을 수 없어요.
 
 062. TYLER: Look, I'm not an accountant. I sell things. If finance booked it wrong, talk to finance.
     타일러: 이봐요, 전 회계사가 아니에요. 전 파는 사람이에요. 재무팀이 잘못 잡았으면 재무팀이랑 얘기하세요.
@@ -288,8 +288,8 @@
 091. JAMAL: Three hundred ninety thousand dollars. My grandma's roof leaks, my mom's car is held together with tape, and I'd be out of debt in one day.
     자말: 39만 달러요. 할머니 집 지붕은 새고, 엄마 차는 테이프로 겨우 붙어 있고, 전 하루 만에 빚에서 벗어날 수 있어요.
 
-092. OWEN: I know. If someone had offered me that at twenty-six, right after my dad's plant closed, I'm not sure what I would've done. But if you take it, every number you found this week becomes a number found by someone who owns Ledgerly stock.
-    오언: 알아. 내가 스물여섯 살 때, 아버지 공장 문 닫은 직후에 누가 그런 제안을 했으면 내가 어떻게 했을지 장담 못 해. 그래도 네가 그걸 받으면, 이번 주에 네가 찾은 숫자는 전부 레저리 주식을 가진 사람이 찾은 숫자가 돼.
+092. OWEN: I know. If someone had offered me that at twenty-six, back on Army pay, I'm not sure what I would've done. But if you take it, every number you found this week becomes a number found by someone who owns Ledgerly stock.
+    오언: 알아. 내가 스물여섯 살 때, 군인 월급으로 살던 시절에 누가 그런 제안을 했으면 내가 어떻게 했을지 장담 못 해. 그래도 네가 그걸 받으면, 이번 주에 네가 찾은 숫자는 전부 레저리 주식을 가진 사람이 찾은 숫자가 돼.
 
 093. JAMAL: Independence. Vince's ten percent.
     자말: 독립성. 빈스의 10퍼센트.
@@ -364,7 +364,7 @@
     자말: 네, 위원장님?
 
 117. CAROLINE: When I was your age, a client gave me a Rolex. I gave it back and never regretted it once. You'll pay off those loans the boring way. It's slower. It's better.
-    캐럴라인: 내가 당신 나이였을 때 한 고객이 롤렉스를 줬어요. 돌려줬고, 한 번도 후회한 적 없어요. 그 대출은 지루한 방식으로 갚게 될 거예요. 더 느려요. 그래도 더 나아요.
+    캐럴라인: 내가 라이트 씨 나이였을 때 한 고객이 롤렉스를 줬어요. 돌려줬고, 한 번도 후회한 적 없어요. 그 대출은 지루한 방식으로 갚게 될 거예요. 더 느려요. 그래도 더 나아요.
 
 118. JAMAL: The boring, legal way. It's kind of our motto.
     자말: 지루하고 합법적인 방식. 그게 저희 좌우명 비슷한 거예요.

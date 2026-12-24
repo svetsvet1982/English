@@ -70,13 +70,13 @@
     오언: 저도 그러고 싶습니다. 그리고 이사회가 승인할 수 있는 안을 가져오겠습니다.
 
 019. VICTORIA: That isn't quite what I asked for.
-    빅토리아: 그건 내가 한 부탁이랑 좀 다른데.
+    빅토리아: 그건 내가 시킨 거랑 좀 다른데.
 
 020. OWEN: I know. Thank you for the coffee I didn't drink.
     오언: 압니다. 안 마신 커피 감사합니다.
 
 021. JAMAL: How did it go? You have the face my grandmother makes when the pastor goes over an hour.
-    자말: 어떻게 됐어요? 목사님 설교가 한 시간 넘어갈 때 우리 할머니 표정이에요.
+    자말: 어떻게 됐어요? 목사님 설교가 한 시간 넘어갈 때 우리 할머니가 짓는 표정이에요.
 
 022. OWEN: She wants a hundred seventy layoffs. I want to look at everything first. Grace, can you get their ledger?
     오언: 170명 감원을 원하셔. 난 먼저 전부 보고 싶고. 그레이스, 거기 장부 받을 수 있어?
@@ -111,8 +111,8 @@
 032. OWEN: Go.
     오언: 해 봐.
 
-033. GRACE: Printing and paper. Forty-two million dollars a year, all with one printer in Pennsylvania. The contract was signed in 2014 for five years, and it's been set to auto-renew ever since. Nobody has put it out to bid in twelve years.
-    그레이스: 인쇄와 용지요. 연 4,200만 달러인데, 전부 펜실베이니아의 인쇄소 한 곳이에요. 계약은 2014년에 5년짜리로 맺었는데, 그 뒤로 계속 자동 갱신이에요. 12년 동안 아무도 입찰에 부친 적이 없어요.
+033. GRACE: Printing and paper. Forty-two million dollars a year, all with one printer in Pennsylvania. The contract was signed in 2014 for five years, and it's been set to auto-renew ever since. Nobody has put it out to bid in over twelve years.
+    그레이스: 인쇄와 용지요. 연 4,200만 달러인데, 전부 펜실베이니아의 인쇄소 한 곳이에요. 계약은 2014년에 5년짜리로 맺었는데, 그 뒤로 계속 자동 갱신이에요. 12년 넘게 아무도 입찰에 부친 적이 없어요.
 
 034. JAMAL: Wait, auto-renew? Like my gym membership?
     자말: 잠깐만요, 자동 갱신이요? 제 헬스장 회원권처럼요?
@@ -193,7 +193,7 @@
     소피아: 알아, 자말. 말해.
 
 060. JAMAL: Software. They pay for forty-six different subscriptions, and there's a lot of overlap. Three separate design suites, five project management tools, and two video conference systems. And then, and this one's my favorite, they're still paying for a fax service.
-    자말: 소프트웨어요. 구독 서비스를 마흔여섯 개나 쓰는데, 겹치는 게 엄청 많아요. 디자인 툴이 세 개, 프로젝트 관리 툴이 다섯 개, 화상회의 시스템이 두 개요. 그리고, 이게 제일 좋아하는 건데요, 아직도 팩스 서비스 요금을 내고 있어요.
+    자말: 소프트웨어요. 구독 서비스를 마흔여섯 개나 쓰는데, 겹치는 게 엄청 많아요. 디자인 툴이 세 개, 프로젝트 관리 툴이 다섯 개, 화상회의 시스템이 두 개요. 그리고, 이건 제가 제일 좋아하는 건데요, 아직도 팩스 서비스 요금을 내고 있어요.
 
 061. GRACE: How much does all that add up to?
     그레이스: 다 합치면 얼마예요?
@@ -202,7 +202,7 @@
     자말: 종류별로 하나씩만 남기면 연 230만 달러 아낄 수 있어요. 차량 서비스도 140만 달러 더 있고요. 매일 밤 검은 세단 타고 퇴근하는 편집자들이 있어요.
 
 063. SOFIA: To be fair, some of them live in Westchester.
-    소피아: 공정하게 말하면, 그중 몇은 웨스트체스터에 살아요.
+    소피아: 그래도 편들어 주자면, 그중 몇은 웨스트체스터에 살아요.
 
 064. JAMAL: One lives on West 46th Street. That's two blocks away.
     자말: 한 명은 웨스트 46번가에 살아요. 두 블록 거리예요.
@@ -342,8 +342,8 @@
 109. VICTORIA: Don't be clever with me. Grace can get away with that. You can't.
     빅토리아: 나한테 잔머리 굴리지 마. 그레이스는 그래도 넘어가. 넌 안 돼.
 
-110. OWEN: Vic, if we'd written the headcount plan, Robert would have fired a hundred nineteen people he didn't need to fire. And six months from now, when the printing contract was still eight million over market, somebody else would have found it.
-    오언: 빅, 우리가 감원안을 썼으면 로버트는 안 잘라도 될 119명을 잘랐을 거예요. 그리고 6개월 뒤에도 인쇄 계약은 여전히 시세보다 800만 달러 비쌀 거고, 그건 결국 다른 누군가가 찾아냈겠죠.
+110. OWEN: Vic, if we'd written the headcount plan, Robert would have fired a hundred nineteen people he didn't need to fire. And six months later, with the printing contract still eight million over market, somebody else would have found it.
+    오언: 빅, 우리가 감원안을 썼으면 로버트는 안 잘라도 될 119명을 잘랐을 거예요. 그리고 6개월 뒤, 인쇄 계약이 여전히 시세보다 800만 달러 비싼 걸 결국 다른 누군가가 찾아냈겠죠.
 
 111. VICTORIA: And that somebody would have been paid for it. That's how this works.
     빅토리아: 그리고 그 누군가가 그걸로 돈을 받았겠지. 이 일은 원래 그렇게 돌아가.

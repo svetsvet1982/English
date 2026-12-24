@@ -43,7 +43,7 @@
     할: 연설 아니야. 가위야. 나랑 같이 테이프 잘라.
 
 010. GRACE: Before you cut anything, Hal, can I give everyone one number?
-    그레이스: 자르기 전에요, 할, 다들한테 숫자 하나만 말해도 될까요?
+    그레이스: 자르기 전에요, 할, 모두한테 숫자 하나만 말해도 될까요?
 
 011. HAL: She always has one number. Go ahead, Grace.
     할: 이 사람은 늘 숫자가 하나 있어. 해 봐, 그레이스.
@@ -240,8 +240,8 @@
 075. FRANK: What does it say? Or is that private?
     프랭크: 뭐라고 썼는데? 아니면 비밀이야?
 
-076. OWEN: It says, "This belonged to Dale Brandt, who worked twenty-two years at a plant that closed. Whoever opens this, ask them what the real question is before they lock the gate."
-    오언: 이렇게 썼어요. "이것은 문을 닫은 공장에서 22년을 일한 데일 브랜트의 것입니다. 이걸 여는 사람은, 그들이 정문을 잠그기 전에 진짜 질문이 뭔지 물어보세요."
+076. OWEN: It says, "This belonged to Dale Brandt, who worked twenty-two years at a plant that closed. Whoever opens this: before anyone locks the gate, ask them what the real question is."
+    오언: 이렇게 썼어요. "이것은 문을 닫은 공장에서 22년을 일한 데일 브랜트의 것입니다. 이걸 여는 분께. 누구든 정문을 잠그려 하거든, 그 전에 진짜 질문이 뭔지 물어보세요."
 
 077. FRANK: That's a good note. Short. Your father would've liked short.
     프랭크: 좋은 쪽지네. 짧고. 너희 아버지도 짧은 걸 좋아했겠지.
@@ -285,7 +285,7 @@
 090. OWEN: That's how the business works. Somebody pays, somebody writes.
     오언: 그 업계가 원래 그래. 누가 돈 내면, 누가 써 주는 거지.
 
-091. GRACE: Exactly, and that's what bothers me. Every company in New York can buy a Victoria. But what they can't buy is someone who'll tell them the truth even when they're the ones paying. I want to do that. Real audits, not the kind you can pay for an answer.
+091. GRACE: Exactly, and that's what bothers me. Every company in New York can buy a Victoria. But what they can't buy is someone who'll tell them the truth even when they're the ones paying. I want to do that. Real audits, not the kind where you pay for the answer.
     그레이스: 바로 그거야. 그게 날 괴롭혀. 뉴욕의 어떤 회사든 빅토리아는 살 수 있어. 근데 못 사는 게 있지. 자기가 돈을 내는데도 진실을 말해 주는 사람. 난 그걸 하고 싶어. 진짜 감사. 돈 내면 답이 나오는 그런 거 말고.
 
 092. OWEN: An audit money can't buy.

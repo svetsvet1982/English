@@ -97,7 +97,7 @@
     오언: 오늘 그건 제 일이 아닙니다. 제 일은 진행하는 거예요.
 
 028. JAMAL: Facilitate. So, you're not the judge, you're more like the referee?
-    자말: 진행이요. 그러니까 심판관이 아니라 경기 심판 같은 거예요?
+    자말: 진행이요. 그러니까 재판관이 아니라 심판 같은 거예요?
 
 029. OWEN: Close. A facilitator doesn't decide anything. I run the process, I make sure everyone's heard, and I help the room reach a decision that the people in it actually own.
     오언: 비슷해. 진행자는 아무것도 결정하지 않아. 과정을 운영하고, 모두의 말이 들리게 하고, 방 안의 사람들이 진짜 자기 것으로 여기는 결정에 도달하도록 돕는 거지.
@@ -153,7 +153,7 @@
 046. ANIL: Two people were arrested, Joe.
     아닐: 두 명이 체포됐잖아요, 조.
 
-047. OWEN: Let's look at the square. This is an impact versus effort matrix. The vertical line is impact, meaning how much this would help the team. The horizontal line is effort, which means how much money, time, and pain it would take.
+047. OWEN: Let's look at the square. This is an impact versus effort matrix. The vertical axis is impact, meaning how much this would help the team. The horizontal axis is effort, which means how much money, time, and pain it would take.
     오언: 네모를 보시죠. 이건 영향력 대 실행 난이도 매트릭스입니다. 세로축은 영향력, 그러니까 팀에 얼마나 도움이 되느냐예요. 가로축은 실행 난이도, 즉 돈과 시간과 고생이 얼마나 드느냐고요.
 
 048. JAMAL: So top left is high impact, low effort. Those are the easy wins, right?
@@ -183,8 +183,8 @@
 056. SOFIA: Okay, food and prices. Terry's notes say "four-dollar hot dogs," "free parking for families," "kids under twelve free on Tuesdays." Those are cheap, and families keep asking for them.
     소피아: 좋아요, 음식과 가격이요. 테리 메모에 "핫도그 4달러", "가족 무료 주차", "화요일 12세 미만 무료"가 있어요. 싸게 할 수 있고, 가족 손님들이 계속 요구하는 것들이에요.
 
-057. ANIL: Cheap? If we cut hot dogs from nine to four, we lose money on every one.
-    아닐: 싸다고요? 핫도그를 9달러에서 4달러로 내리면 하나 팔 때마다 손해예요.
+057. ANIL: Cheap? If we cut hot dogs from nine to four, we give up five dollars on every one.
+    아닐: 싸다고요? 핫도그를 9달러에서 4달러로 내리면 하나 팔 때마다 5달러씩 날리는 거예요.
 
 058. GRACE: Not necessarily. Can I do the math out loud?
     그레이스: 꼭 그렇진 않아요. 소리 내서 계산해 봐도 될까요?
@@ -246,7 +246,7 @@
 077. SOFIA: Only the important ones.
     소피아: 중요한 것만요.
 
-078. JAMAL: Okay, results. Four-dollar hot dogs, eleven dots. Kids free on Tuesdays, nine. Free family parking, seven. Fireworks every Friday, six. And "win the championship" got four, all from Joe, plus one from Terry.
+078. JAMAL: Okay, results. Four-dollar hot dogs, eleven dots. Kids free on Tuesdays, nine. Free family parking, seven. Fireworks every Friday, six. And "win the championship" got five, four from Joe and one from Terry.
     자말: 좋아요, 결과예요. 4달러 핫도그 열한 개. 화요일 어린이 무료 아홉 개. 가족 무료 주차 일곱 개. 매주 금요일 불꽃놀이 여섯 개. 그리고 "우승하기"는 다섯 개인데, 넷은 조 거고 하나는 테리 거예요.
 
 079. BIG JOE: Terry, you gave me a dot?
@@ -277,7 +277,7 @@
     빅 조: 그거 전광판에 띄워. 그리고 테리, 8월에도 꼴찌면 네 탓 할 거다.
 
 088. TERRY: That's fair. Honestly, I'd blame me too, Joe.
-    테리: 공평하네요. 솔직히 저라도 제 탓 할 거예요, 조.
+    테리: 그럴 만하죠. 솔직히 저라도 제 탓 할 거예요, 조.
 
 089. RICHIE: Sofia! My baby! And you brought the whole company! Sit, sit, everybody gets a frank on the house.
     리치: 소피아! 우리 딸! 회사 사람들을 다 데려왔네! 앉아, 앉아. 다들 핫도그 하나씩 서비스야.
@@ -324,7 +324,7 @@
 103. OWEN: Excuse me, I have to take this. It's Victoria.
     오언: 실례합니다, 이거 받아야 해서요. 빅토리아예요.
 
-104. VICTORIA: I hear you spent the day in Staten Island with Big Joe Callahan and a box of stickers.
+104. VICTORIA: I hear you spent the day on Staten Island with Big Joe Callahan and a box of stickers.
     빅토리아: 오늘 하루를 스태튼아일랜드에서 빅 조 캘러핸이랑 스티커 한 상자랑 보냈다며.
 
 105. OWEN: Word travels fast.
@@ -346,7 +346,7 @@
     빅토리아: 둘째, 그걸 해결해 줄 게 있어. 그래나이트 피크 캐피털이 롱아일랜드시티의 베켓 인더스트리라는 밸브 제조업체 지분 35퍼센트를 갖고 있어. 원가 절감 연구를 원해. 월요일에 시작하고, 네가 이끌었으면 해.
 
 111. OWEN: A manufacturer. In Queens.
-    오언: 제조업체네요. 퀸스에 있는.
+    오언: 제조업체네요. 퀸즈에 있는.
 
 112. VICTORIA: I thought you'd like that, given your background. It's a simple job, Owen. The answer is fairly obvious, and the client already knows what they need. Land Beckett, and you're a principal by year-end. I'll make sure of it.
     빅토리아: 네 배경을 생각하면 좋아할 줄 알았어. 간단한 일이야, 오언. 답은 꽤 뻔하고, 고객은 자기가 뭘 원하는지 이미 알아. 베켓 건만 잘 끝내면 연말에 프린시펄이야. 내가 확실히 해 줄게.
@@ -361,7 +361,7 @@
     그레이스: 뭘 원하셨어요?
 
 116. OWEN: A new project. A valve company in Queens, a private equity client, and a promotion.
-    오언: 새 프로젝트. 퀸스의 밸브 회사, 사모펀드 고객, 그리고 승진.
+    오언: 새 프로젝트. 퀸즈의 밸브 회사, 사모펀드 고객, 그리고 승진.
 
 117. GRACE: That sounds like good news. Why do you look like that?
     그레이스: 좋은 소식 같은데요. 근데 표정이 왜 그래요?

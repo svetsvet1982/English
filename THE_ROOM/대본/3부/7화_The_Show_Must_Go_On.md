@@ -46,7 +46,7 @@
     그레이스: 그럼 제작자도 빨리 회수하고 싶겠네요.
 
 011. ELAINE: You'd think. Look at the weekly grosses. That's total ticket sales each week, published every Monday. We've grossed about one point three five million a week, almost every week.
-    일레인: 그렇게 생각하겠죠. 주간 매출을 보세요. 매주 표가 얼마나 팔렸는지 매주 월요일에 발표되는 숫자예요. 우린 거의 매주 135만 달러 정도를 벌었어요.
+    일레인: 그렇게 생각하겠죠. 주간 매출을 보세요. 한 주 동안 판 표 금액 합계인데, 매주 월요일에 발표돼요. 우린 거의 매주 135만 달러 정도를 벌었어요.
 
 012. JAMAL: So seventy-eight weeks times one point three five. That's a hundred and five million in tickets?
     자말: 그럼 78주 곱하기 135만. 표 판 돈만 1억 5백만 달러예요?
@@ -97,7 +97,7 @@
     자말: 혹시 공연 볼 수 있어요? 조사 차원에서요?
 
 028. ELAINE: Every auditor asks that. I'll get you house seats for your last week.
-    일레인: 감사하는 사람들은 다 그걸 물어요. 감사 마지막 주에 하우스 시트를 구해 줄게요.
+    일레인: 감사인들은 다 그걸 물어요. 감사 마지막 주에 하우스 시트를 구해 줄게요.
 
 029. JAMAL: House seats? Is that good?
     자말: 하우스 시트요? 좋은 거예요?
@@ -180,8 +180,8 @@
 055. OWEN: Nobody's blaming you, Gus. We just need to see what you see.
     오언: 아무도 거스 씨 탓 안 해요. 거스 씨가 보는 걸 저희도 봐야 할 뿐이에요.
 
-056. JAMAL: Office rent is six thousand times seventy-six weeks, that's four fifty-six. The assistant's another one thirty-seven. And then also, a "marketing consultant" who's Marty's son-in-law, four grand a week, for an Instagram that's posted nine times this year.
-    자말: 사무실 임대료가 6천 곱하기 76주니까 45만 6천. 비서 급여가 또 13만 7천. 그리고요, "마케팅 컨설턴트"가 있는데 마티 사위예요. 주당 4천 달러를 받는데, 인스타그램엔 올해 게시물이 아홉 개뿐이에요.
+056. JAMAL: Office rent is six thousand times seventy-six weeks, that's four fifty-six. The assistant's another one thirty-seven. And then also, a "marketing consultant" who's Marty's son-in-law, eight grand a week, for an Instagram account that's posted nine times this year.
+    자말: 사무실 임대료가 6천 곱하기 76주니까 45만 6천. 비서 급여가 또 13만 7천. 그리고요, "마케팅 컨설턴트"가 있는데 마티 사위예요. 주당 8천 달러를 받는데, 인스타그램엔 올해 게시물이 아홉 개뿐이에요.
 
 057. GRACE: That's double-billing. Charging the show separately for things the fee already pays for.
     그레이스: 그게 이중 청구예요. 수수료에 이미 포함된 걸 공연에 따로 또 청구하는 거죠.
@@ -259,10 +259,10 @@
     오언: 처음 두 달은 인정합니다. 그런데 76주가 지난 지금도 청구되고 있어요.
 
 082. MARTY: Some things become permanent. That's theater.
-    마티: 어떤 건 영구적이 되기도 하죠. 그게 연극이에요.
+    마티: 어떤 건 영구적이 되기도 하죠. 그게 공연계예요.
 
-083. GRACE: And your son-in-law's company, four thousand a week since opening, for an Instagram account that posts about once a month.
-    그레이스: 그리고 사위 회사요. 개막 때부터 매주 4천 달러인데, 인스타그램은 한 달에 한 번꼴로 올라와요.
+083. GRACE: And your son-in-law's company, eight thousand a week since opening, for an Instagram account that posts about once a month.
+    그레이스: 그리고 사위 회사요. 개막 때부터 매주 8천 달러인데, 인스타그램은 한 달에 한 번꼴로 올라와요.
 
 084. MARTY: Danny is very talented.
     마티: 대니는 아주 재능 있어요.
@@ -285,8 +285,8 @@
 090. MARTY: Nobody ever says that. When the wheel broke, the Ledger called it "Sheehan's Folly."
     마티: 그런 말 해 주는 사람 없었는데. 관람차가 부서졌을 때 <레저>는 "시핸의 헛발질"이라고 썼어요.
 
-091. OWEN: Which is exactly why the rest matters. The double-billing comes to about one point one five million. Under the investors' agreement, it should be repaid, with interest, to their distributions.
-    오언: 그래서 나머지가 더 중요한 겁니다. 이중 청구액은 약 115만 달러예요. 투자 계약에 따라 이자까지 붙여 투자자 배분금으로 돌려주셔야 합니다.
+091. OWEN: Which is exactly why the rest matters. The double-billing comes to about one point one five million. Under the investors' agreement, it has to be paid back to the investors, with interest.
+    오언: 그래서 나머지가 더 중요한 겁니다. 이중 청구액은 약 115만 달러예요. 투자 계약에 따라 이자까지 붙여 투자자들에게 돌려주셔야 합니다.
 
 092. MARTY: And if I say no?
     마티: 싫다고 하면요?
@@ -328,7 +328,7 @@
     오언: 하우스 시트, H열. 방금 이 공연 감사를 끝냈거든.
 
 105. SOFIA: You audited Wonder Wheel? Of course you did. Was it bad?
-    소피아: <원더 휠>을 감사했다고요? 하긴, 그러시겠지. 많이 안 좋았어요?
+    소피아: <원더 휠>을 감사했다고요? 하긴, 그랬겠죠. 많이 안 좋았어요?
 
 106. OWEN: Half bad. The accident was real. The producer's son-in-law was not. We said both.
     오언: 반만. 사고는 진짜였고, 제작자 사위는 아니었어. 우린 둘 다 말했고.

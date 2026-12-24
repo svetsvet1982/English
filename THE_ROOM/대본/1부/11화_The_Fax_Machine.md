@@ -18,8 +18,8 @@
 001. IRV: You hear that? That's an order coming in. Nineteen ninety-seven, Panasonic, and she has never missed a day.
     어브: 들려요? 주문 들어오는 소리예요. 1997년식 파나소닉인데, 하루도 쉰 적이 없어요.
 
-002. LEAH: She missed three days in August, Grandpa. She ran out of paper over the Labor Day weekend.
-    리아: 8월에 사흘 쉬었잖아요, 할아버지. 노동절 연휴에 종이가 떨어졌잖아요.
+002. LEAH: She missed three days in September, Grandpa. She ran out of paper over Labor Day weekend.
+    리아: 9월에 사흘 쉬었잖아요, 할아버지. 노동절 연휴에 종이가 떨어졌잖아요.
 
 003. IRV: That wasn't her fault. That was Ozzie's fault.
     어브: 그건 얘 잘못이 아니지. 오지 잘못이지.
@@ -28,7 +28,7 @@
     오언: 로즌 사장님, 불러 주셔서 감사합니다. 이쪽은 그레이스, 소피아, 자말입니다.
 
 005. IRV: Irv. Nobody calls me Mr. Rosen except the IRS. Watch your step, kid, that's a roll of Italian wool, and it costs more than your suit.
-    어브: 어브라고 불러요. 날 로즌 씨라고 부르는 건 국세청뿐이니까. 발밑 조심해요, 젊은이. 그거 이탈리아산 울 원단 한 롤인데 자네 양복보다 비싸요.
+    어브: 어브라고 불러요. 날 로즌 씨라고 부르는 건 국세청뿐이니까. 발밑 조심해요, 젊은이. 그거 이탈리아산 울 원단 한 롤인데 그 양복보다 비싸요.
 
 006. JAMAL: Sorry. There are just... so many rolls.
     자말: 죄송해요. 그냥… 롤이 너무 많아서요.
@@ -96,8 +96,8 @@
 027. IRV: Write that down, she's smart too.
     어브: 그거 적어 둬요. 이 아가씨도 똑똑하네.
 
-028. LEAH: Can I say something? The fax machine is the only thing in this building that works, and it's from the year before I was born.
-    리아: 저 한마디 해도 돼요? 이 건물에서 제대로 돌아가는 건 팩스기 하나뿐인데, 그게 제가 태어나기 1년 전 거예요.
+028. LEAH: Can I say something? The fax machine is the only thing in this building that works, and it's older than I am.
+    리아: 저 한마디 해도 돼요? 이 건물에서 제대로 돌아가는 건 팩스기 하나뿐인데, 그게 저보다 나이가 많아요.
 
 029. IRV: If it ain't broke, don't fix it.
     어브: 고장 안 났으면 고치지 마라.
@@ -130,7 +130,7 @@
     그레이스: 그냥 둬요. 고객사엔 29년 된 팩스기가 완벽하게 돌아가는데, 여기 프로젝터는 기껏해야 10년 됐는데 한 번도 안 켜졌어요. 거기서 배울 게 있어요.
 
 039. JAMAL: Okay, I'll bite. What's the lesson there, exactly?
-    자말: 좋아요, 넘어가 줄게요. 그게 정확히 무슨 교훈인데요?
+    자말: 좋아요, 물어볼게요. 그게 정확히 무슨 교훈인데요?
 
 040. GRACE: Never buy anything that needs a remote.
     그레이스: 리모컨 필요한 건 절대 사지 마라.
@@ -153,14 +153,14 @@
 046. SOFIA: Phyllis. It's ten-oh-two. I'm dialing.
     소피아: 필리스요. 10시 2분이에요. 걸게요.
 
-047. PHYLLIS: Hello, this is Phyllis's. If you're selling something, I already have it.
-    필리스: 네, 필리스네입니다. 뭐 파시는 거면 이미 있어요.
+047. PHYLLIS: Hello, Phyllis's Costumes. If you're selling something, I already have it.
+    필리스: 네, 필리스 의상실입니다. 뭐 파시는 거면 이미 있어요.
 
 048. SOFIA: Hi, Phyllis, my name is Sofia, and I'm working with Irv Rosen. He said you're his most important customer.
     소피아: 안녕하세요, 필리스. 저는 소피아고요, 어브 로즌 사장님이랑 일하고 있어요. 사장님 제일 중요한 손님이라고 하시더라고요.
 
 049. PHYLLIS: He says that to everybody. But he's right about me. What's going on? Is he sick?
-    필리스: 그 양반 다들한테 그 말 해요. 근데 나한테는 맞는 말이지. 무슨 일이에요? 아프대요?
+    필리스: 그 양반 누구한테나 그 말 해요. 근데 나한테는 맞는 말이지. 무슨 일이에요? 아프대요?
 
 050. SOFIA: He's fine. We're asking customers how they like to place orders. You've been faxing Irv for thirty years, right?
     소피아: 건강하세요. 고객분들께 주문을 어떻게 넣는 게 좋으신지 여쭤보고 있어요. 30년 동안 어브 사장님께 팩스로 주문하셨죠?
@@ -201,7 +201,7 @@
 062. JAMAL: No, no, you're fine. I'm Jamal. We're helping Rosen Textiles, and we noticed your orders went down last year. Can I ask why?
     자말: 아뇨, 아뇨, 괜찮아요. 저는 자말이에요. 로즌 텍스타일을 돕고 있는데, 작년에 주문이 줄어서요. 이유를 여쭤봐도 될까요?
 
-063. RAFI: Honestly? I love Irv. He taught me twill from sateen when I was a student. But designers work at night, and at midnight I can't fax a guy who's asleep. So I order from a supplier in Secaucus that has an app.
+063. RAFI: Honestly? I love Irv. He taught me how to tell twill from sateen when I was a student. But designers work at night, and at midnight I can't fax a guy who's asleep. So I order from a supplier in Secaucus that has an app.
     라피: 솔직히요? 어브 정말 좋아해요. 학생 때 능직이랑 새틴 구분하는 법을 가르쳐 준 분이에요. 근데 디자이너는 밤에 일하잖아요. 자정에 자고 있는 분한테 팩스를 보낼 순 없죠. 그래서 앱이 있는 시코커스 업체에서 주문해요.
 
 064. JAMAL: Is their fabric better than Irv's, at least?
@@ -256,7 +256,7 @@
     오언: 아니. 그레이트넥에서 치아 교정의 하신대. 그게 또 따로 사연이 있나 봐.
 
 081. IRV: Sit, sit. My late wife's recipe. Brisket. If you don't take seconds, I'll take it personally.
-    어브: 앉아요, 앉아. 돌아가신 집사람 요리법이에요. 양지머리 찜. 두 번 안 덜어 먹으면 섭섭하게 생각할 거야.
+    어브: 앉아요, 앉아. 돌아가신 집사람 요리법이에요. 양지머리 찜. 한 번 더 안 덜어 드시면 섭섭할 거예요.
 
 082. DAVID: He means that, by the way. I once said no to seconds in 1994. He brought it up at my wedding.
     데이비드: 참고로 진심이에요. 제가 1994년에 한 번 더 덜어 먹는 걸 거절했는데, 그걸 제 결혼식에서 꺼내셨어요.
@@ -309,8 +309,8 @@
 098. IRV: What does that mean?
     어브: 그게 무슨 소리야?
 
-099. LEAH: I got an offer, Grandpa. From a startup in Brooklyn. I haven't said yes. I didn't want to say yes. I want to run Rosen Textiles someday, but I can't run it from inside your head.
-    리아: 저 제안 받았어요, 할아버지. 브루클린 스타트업에서요. 아직 수락 안 했어요. 수락하고 싶지 않았어요. 언젠가 로즌 텍스타일을 맡고 싶은데, 할아버지 머릿속 안에서는 운영할 수가 없잖아요.
+099. LEAH: I got an offer, Grandpa. From a startup in Brooklyn. I haven't said yes. I don't want to say yes. I want to run Rosen Textiles someday, but I can't run it from inside your head.
+    리아: 저 제안 받았어요, 할아버지. 브루클린 스타트업에서요. 아직 수락 안 했어요. 수락하고 싶지 않아요. 언젠가 로즌 텍스타일을 맡고 싶은데, 할아버지 머릿속 안에서는 운영할 수가 없잖아요.
 
 100. IRV: You never told me any of this, sweetheart.
     어브: 너 그런 얘기 한 번도 안 했잖니, 얘야.
@@ -366,8 +366,8 @@
 117. SOFIA: Owen, you're going to want to see this. Leah just got a text from Ozzie at the warehouse. Apparently the fax went off a few minutes ago.
     소피아: 오언, 이거 보셔야겠어요. 리아한테 창고의 오지가 문자를 보냈는데, 몇 분 전에 팩스가 왔대요.
 
-118. LEAH: It's from Phyllis. "Irv. Heard you're finally going online. About time. Still faxing. Yankees need pitching. C."
-    리아: 필리스예요. "어브. 드디어 온라인으로 간다며. 늦었지. 난 여전히 팩스로 보냄. 양키스는 투수가 필요해. C."
+118. LEAH: It's from Phyllis. "Irv. Heard you're finally going online. About time. Still faxing. Yankees need pitching. P."
+    리아: 필리스예요. "어브. 드디어 온라인으로 간다며. 늦었지. 난 여전히 팩스로 보냄. 양키스는 투수가 필요해. P."
 
 119. IRV: How does she already know? We decided four minutes ago.
     어브: 벌써 어떻게 알아? 결정한 지 4분밖에 안 됐는데.

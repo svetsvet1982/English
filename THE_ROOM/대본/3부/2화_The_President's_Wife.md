@@ -36,11 +36,11 @@
 007. PIKE: That my salary went up.
     파이크: 제 연봉이 올랐다고요.
 
-008. GRACE: Four sixty five years ago. Nine twenty last year, with the housing allowance and deferred pay.
+008. GRACE: Four-sixty, five years ago. Nine-twenty last year, with the housing allowance and deferred compensation.
     그레이스: 5년 전 46만 달러. 작년엔 주거 수당과 이연 보상을 합쳐 92만 달러요.
 
-009. PIKE: You say it as if it were a crime. The board's compensation committee approved every dollar.
-    파이크: 무슨 범죄라도 되는 것처럼 말씀하시는군요. 이사회 보상위원회가 한 푼 한 푼 다 승인했습니다.
+009. PIKE: You say it as if it were a crime. The board's compensation committee approved every dollar, based on a study by an outside consultant.
+    파이크: 무슨 범죄라도 되는 것처럼 말씀하시는군요. 이사회 보상위원회가 외부 컨설턴트의 연구를 근거로 한 푼 한 푼 다 승인했습니다.
 
 010. OWEN: Which consultant?
     오언: 어느 컨설턴트요?
@@ -66,8 +66,8 @@
 017. PIKE: Of course. Our finance office will send everything, although our systems are old.
     파이크: 물론이죠. 재무팀이 다 보내 드릴 겁니다. 시스템이 좀 낡긴 했지만요.
 
-018. GRACE: How much time?
-    그레이스: 얼마나요?
+018. GRACE: How long?
+    그레이스: 얼마나 걸리죠?
 
 019. PIKE: A few weeks. Perhaps more. Summer is a slow season for staff.
     파이크: 몇 주요. 어쩌면 더. 여름엔 직원들이 좀 느슨하거든요.
@@ -124,7 +124,7 @@
     프리야: 솔직히요? 노스홀을 약속해 놓고 안 지었다고요. 캠퍼스 투어 때 보여 줬거든요. 옥상 정원에서 웃고 있는 학생들 그림이요. 제가 이 학교를 고른 이유 중 하나가 그 그림이었어요.
 
 037. JAMAL: They showed me that picture too. Six years ago. Same students, same roof.
-    자말: 나한테도 그 그림 보여 줬어요. 6년 전에. 똑같은 학생들, 똑같은 옥상.
+    자말: 저한테도 그 그림 보여 줬어요. 6년 전에. 똑같은 학생들, 똑같은 옥상.
 
 038. PRIYA: Right? And every year we ask, and every year it's "costs went up." But somehow there's a gala every month. Donor dinners, a jazz night, a wine tasting for alumni.
     프리야: 그렇죠? 매년 물어보면 매년 "공사비가 올랐다"래요. 그런데 어떻게 된 게 행사는 매달 있어요. 기부자 만찬, 재즈의 밤, 동문 와인 시음회.
@@ -246,7 +246,7 @@
 077. GRACE: Do you still have those emails?
     그레이스: 그 이메일들 아직 갖고 계세요?
 
-078. ALAN: Printed, on my personal email, and on a flash drive in my kitchen drawer. I'm an accountant. I keep a paper trail on everything, including my own cowardice.
+078. ALAN: Printed out, in my personal email, and on a flash drive in my kitchen drawer. I'm an accountant. I keep a paper trail of everything, including my own cowardice.
     앨런: 출력본으로, 개인 메일로, 그리고 부엌 서랍 속 USB에요. 전 회계사예요. 모든 일에 서류 기록을 남기죠. 제 비겁함까지도요.
 
 079. JAMAL: A paper trail, like documents that show who did what and when?
@@ -301,10 +301,10 @@
     마거릿: 변호사들이 보도자료 없이 정정할 수 있어요.
 
 096. OWEN: I understand why you want that. But what you're describing is sweeping it under the rug, and the rug is exactly where this problem grew for four years.
-    오언: 왜 그러시려는지 이해합니다. 하지만 말씀하신 건 덮고 넘어가자는 거예요. 그리고 이 문제가 4년 동안 자란 곳이 바로 그 덮개 밑이고요.
+    오언: 왜 그러시려는지 이해합니다. 하지만 말씀하신 건 카펫 밑으로 쓸어 넣고 덮자는 거예요. 그리고 이 문제가 4년 동안 자란 곳이 바로 그 카펫 밑이고요.
 
 097. MARGARET: That's unfair. I didn't know.
-    마거릿: 그건 부당해요. 난 몰랐어요.
+    마거릿: 그건 너무하시네요. 난 몰랐어요.
 
 098. OWEN: I believe you. Nobody on the board knew, because nobody asked. If you handle it quietly now, the next president learns that the worst thing that can happen is a quiet exit and a nice letter.
     오언: 믿습니다. 이사회에선 아무도 몰랐죠. 아무도 묻지 않았으니까요. 지금 조용히 처리하시면, 다음 총장은 최악의 경우라 봐야 조용한 퇴장과 근사한 편지 한 장이라는 걸 배우게 됩니다.
@@ -352,7 +352,7 @@
     자말: "대청소"라는 게 엉망으로 만든 사람들을 내보낸다는 뜻이에요?
 
 113. MARGARET: It means everything, young man. The contracts, the forms, and a board that never asked questions.
-    마거릿: 전부 다라는 뜻이에요, 젊은이. 계약서, 서약서, 그리고 질문할 줄 몰랐던 이사회까지.
+    마거릿: 전부 다라는 뜻이에요, 젊은이. 계약서, 신고서, 그리고 질문할 줄 몰랐던 이사회까지.
 
 114. MARGARET: And North Hall. I want a real number on my desk in thirty days. Not a rendering.
     마거릿: 그리고 노스홀. 30일 안에 진짜 숫자를 제 책상에 올려 주세요. 조감도 말고요.
@@ -367,7 +367,7 @@
     프리야: 진짜 계획이요? 그림 말고?
 
 118. JAMAL: Not a picture. But you're right. Believe it when they break ground.
-    자말: 그림 말고요. 그래도 프리야 말이 맞아요. 첫 삽 뜨는 거 보면 믿어요.
+    자말: 그림 말고요. 그래도 프리야 말이 맞아요. 첫 삽 뜨는 거 보면 믿을게요.
 
 119. GRACE: Owen, Sofia just texted. Vic asked about us again today. By name.
     그레이스: 오언, 소피아한테 문자 왔어. 빅이 오늘 또 우리 얘기 물었대. 이름까지 대면서.

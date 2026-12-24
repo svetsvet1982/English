@@ -88,7 +88,7 @@
     오언: 7천만? 그래나이트한텐 9,400만, 트레버한텐 9,300만 기준으로 쳐 주면서?
 
 025. GRACE: Exactly. The swing votes get a premium, everyone else gets a lowball offer. A classic two-tier hostile takeover.
-    그레이스: 바로 그거야. 표를 흔들 사람들은 웃돈을 받고, 나머지는 헐값 제안을 받지. 전형적인 2단계 적대적 인수야.
+    그레이스: 바로 그거야. 표를 좌우할 사람들은 웃돈을 받고, 나머지는 헐값 제안을 받지. 전형적인 2단계 적대적 인수야.
 
 026. PRIYA: "Hostile" because nobody invited them?
     프리야: 아무도 안 불렀으니까 '적대적'인 거예요?
@@ -222,8 +222,8 @@
 069. OWEN: He signed an option. He hasn't voted.
     오언: 옵션에 서명한 거죠. 아직 투표는 안 했어요.
 
-070. VICTORIA: You sound like someone who's counting on a son to betray his father's money for his father's feelings. In my experience, that's a bad bet.
-    빅토리아: 아들이 아버지 마음 때문에 자기 돈을 포기하길 기대하는 사람처럼 말하네. 내 경험상 그건 질 베팅이야.
+070. VICTORIA: You sound like someone who's counting on a son to walk away from his own money to spare his father's feelings. In my experience, that's a bad bet.
+    빅토리아: 아들이 아버지 마음 상하지 않게 하려고 자기 돈을 포기하길 기대하는 사람처럼 말하네. 내 경험상 그건 질 베팅이야.
 
 071. OWEN: You've never met Trevor.
     오언: 트레버를 만나 본 적도 없잖아요.
@@ -331,7 +331,7 @@
     오언: 그러니까 돈은 표결에서 이겨야만 의미가 있네요.
 
 106. ANDREW: Exactly. Win the room on February tenth, and I'll write the check on the eleventh.
-    앤드루: 바로 그거죠. 2월 10일에 그 방을 잡으면, 11일에 수표 쓸게요.
+    앤드루: 바로 그거죠. 2월 10일에 그 방 안 사람들을 설득해 내면, 11일에 수표 쓸게요.
 
 107. HAL: I'll talk to Trevor. He's my son. He'll listen to me.
     할: 트레버는 내가 얘기하마. 내 아들이야. 내 말은 들을 거다.
@@ -361,7 +361,7 @@
     그레이스: '회의에서 놀라는 사람이 있어선 안 된다.' 그거 빅토리아 말이잖아.
 
 116. OWEN: It is. She taught me how to pre-wire a room. I'm just using it on her.
-    오언: 맞아. 방을 사전에 다져 두는 법은 그 사람한테 배웠지. 그걸 그 사람한테 쓰는 것뿐이야.
+    오언: 맞아. 회의 전에 사전 조율하는 법은 그 사람한테 배웠지. 그걸 그 사람한테 쓰는 것뿐이야.
 
 117. HAL: So what do we do? Play hardball? Dig up something on Tolland?
     할: 그래서 어떻게 할 건데? 거칠게 나가? 톨랜드 약점이라도 캐?

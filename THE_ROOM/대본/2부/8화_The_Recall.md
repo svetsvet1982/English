@@ -9,7 +9,7 @@
 > - 난이도: B1–B2+ · 턴 수: 120
 > - 이번 화의 비즈니스 포인트: 위기 관리, 자진 리콜, 투명성의 비용과 가치, 보관 샘플·파괴 시험, 리콜 비용 추산
 > - 이번 화의 핵심 표현: "recall", "get ahead of it", "damage control", "own the mistake", "worst-case scenario", "full transparency", "the buck stops here"
-> - 복선/연결: 1,200개 밸브와 열처리로 2호기(→9화 원인 분석) · 린다가 언급한 클리블랜드의 경쟁사 Tolland Controls(→9화 대체 공급업체, 12화 적대적 인수) · 롭 타나카의 반대 기록(→11·12화 Granite Peak 지분 매각) · 은행 약정 유예(2부 6화)와 4분기 적자
+> - 복선/연결: 1,200개 밸브와 열처리로 2호기(→9화 원인 분석) · 린다가 언급한 클리블랜드의 경쟁사 Tolland Controls(→9화 대체 공급업체, 12화 적대적 인수) · 롭 타나카의 반대 기록(→11·12화 Granite Peak 지분 매각) · 은행 약정 유예(2부 6화)와 3분기 적자
 
 ---
 
@@ -57,7 +57,7 @@
 014. OWEN: Don't be sorry. And it's Owen. Tell me what you saw, and tell me what you don't know yet.
     오언: 죄송할 거 없어요. 그리고 그냥 오언이라고 해요. 본 걸 말해 주고, 아직 모르는 것도 말해 줘요.
 
-015. CARL: What I saw is three cracks, all starting at the same spot, all under the rated pressure. What I don't know is whether it's three bad valves or twelve hundred bad valves waiting for a pressure spike.
+015. CARL: What I saw is three cracks, all starting at the same spot, all below rated pressure. What I don't know is whether it's three bad valves or twelve hundred bad valves waiting for a pressure spike.
     칼: 제가 본 건 균열 세 개예요. 전부 같은 자리에서 시작했고, 전부 정격 압력보다 낮은 데서 터졌어요. 모르는 건 이게 불량 밸브 세 개인지, 아니면 압력이 한 번 튀기만 기다리는 불량 밸브 1,200개인지예요.
 
 016. OWEN: How long until you know?
@@ -82,7 +82,7 @@
     오언: 대충 얼마?
 
 023. GRACE: Too early. But if we replace all twelve hundred in the field, with crews, freight, and overtime at the hospitals, it won't be under two million.
-    그레이스: 아직 일러. 근데 현장에서 1,200개를 전부 교체하면, 작업팀에 운송비에 병원 야간 수당까지, 200만 달러 밑으로는 안 떨어져.
+    그레이스: 아직 일러. 근데 현장에서 1,200개를 전부 교체하면, 작업팀에 운송비에 병원 현장 초과근무 수당까지, 200만 달러 밑으로는 안 떨어져.
 
 024. OWEN: And if one of them fails?
     오언: 그럼 그중 하나라도 터지면?
@@ -111,8 +111,8 @@
 032. OWEN: The one I'm about to schedule. Rob Tanaka is going to hear about this from us, not from a rumor at the plant.
     오언: 지금 막 잡으려는 거. 롭 타나카는 공장에 도는 소문이 아니라 우리한테 직접 들어야 해.
 
-033. GRACE: He's going to push back hard. You know that, right? The bank waiver we got in August assumed a profitable fourth quarter, and this blows a hole in it.
-    그레이스: 엄청 반대할 거야. 알지? 8월에 받은 은행 약정 유예는 4분기 흑자를 전제로 한 건데, 이게 거기 구멍을 뻥 뚫는 거야.
+033. GRACE: He's going to push back hard. You know that, right? The bank waiver we got in August assumed a profitable third quarter, and this blows a hole in it.
+    그레이스: 엄청 반대할 거야. 알지? 8월에 받은 은행 약정 유예는 3분기 흑자를 전제로 한 건데, 이게 거기 구멍을 뻥 뚫는 거야.
 
 034. OWEN: I know. That's exactly why we have to get ahead of it.
     오언: 알아. 그러니까 더더욱 우리가 먼저 치고 나가야지.
@@ -124,7 +124,7 @@
     오언: 그럼요.
 
 037. DEE: Those valves came out of my plant. Whatever happened in that furnace, it happened on my watch, and I'm not going to hide behind a test report.
-    디: 그 밸브들은 내 공장에서 나갔어. 그 열처리로에서 무슨 일이 있었든 내가 책임질 때 생긴 일이고, 난 시험 보고서 뒤에 숨을 생각 없어.
+    디: 그 밸브들은 내 공장에서 나갔어. 그 열처리로에서 무슨 일이 있었든 내가 책임자로 있을 때 생긴 일이고, 난 시험 보고서 뒤에 숨을 생각 없어.
 
 038. OWEN: Nobody's hiding, Dee. We'll figure out the why later. Right now the only question is what we do in the next forty-eight hours.
     오언: 아무도 안 숨어요, 디. 이유는 나중에 찾읍시다. 지금 질문은 하나예요. 앞으로 48시간 동안 뭘 하느냐.
@@ -159,7 +159,7 @@
 048. ROB: Before we jump to "recall," let's talk about what three out of twenty actually means.
     롭: '리콜'로 넘어가기 전에, 스물에 셋이 실제로 무슨 의미인지부터 얘기하죠.
 
-049. GRACE: It means fifteen percent of the samples failed under rated pressure. If that rate holds across the lot, we're talking about a hundred and eighty valves that could crack in service.
+049. GRACE: It means fifteen percent of the samples failed below rated pressure. If that rate holds across the lot, we're talking about a hundred and eighty valves that could crack in service.
     그레이스: 샘플의 15퍼센트가 정격 압력 이하에서 실패했다는 뜻입니다. 그 비율이 로트 전체에 그대로 적용되면, 사용 중에 깨질 수 있는 밸브가 180개라는 얘기예요.
 
 050. ROB: If it holds. That's a big if.
@@ -207,11 +207,11 @@
 064. ROB: Grace, what's the actual number?
     롭: 그레이스, 실제 숫자는요?
 
-065. GRACE: Two point six million. That's about four hundred and ten thousand for replacement valves, one point three million for field crews working nights, two hundred thousand in freight, and roughly six hundred thousand to reimburse Aldridge for its own labor.
-    그레이스: 260만 달러입니다. 교체 밸브에 약 41만, 야간 현장 작업팀에 130만, 운송비 20만, 그리고 알드리지 자체 인건비 보전에 약 60만 달러요.
+065. GRACE: Two point six million. That's about five hundred thousand for replacement valves, one point three million for field crews working nights, two hundred thousand in freight, and roughly six hundred thousand to reimburse Aldridge for its own labor.
+    그레이스: 260만 달러입니다. 교체 밸브에 약 50만, 야간 현장 작업팀에 130만, 운송비 20만, 그리고 알드리지 자체 인건비 보전에 약 60만 달러요.
 
-066. ROB: Two point six million in the fourth quarter. That turns a small profit into a loss.
-    롭: 4분기에 260만 달러라. 작은 흑자가 적자로 뒤집히네요.
+066. ROB: Two point six million in the third quarter. That turns a small profit into a loss.
+    롭: 3분기에 260만 달러라. 작은 흑자가 적자로 뒤집히네요.
 
 067. GRACE: Correct. We'd lose about one point nine million for the quarter, and I'd have to go back to Steven Feldman at the bank and explain why.
     그레이스: 맞습니다. 분기 손실이 190만 달러쯤 되고, 저는 은행의 스티븐 펠드먼한테 다시 가서 이유를 설명해야겠죠.
@@ -222,7 +222,7 @@
 069. GRACE: Comfortable, no. But I'd rather walk into the bank with a recall plan than walk in after a lawsuit, because the first conversation is about money and the second one is about whether he can trust anything I say.
     그레이스: 괜찮진 않죠. 그래도 소송 터진 뒤에 은행에 들어가느니 리콜 계획을 들고 들어가는 게 나아요. 앞의 대화는 돈 얘기지만, 뒤의 대화는 제가 하는 말을 하나라도 믿을 수 있느냐는 얘기거든요.
 
-070. ROB: Hal, you're the chairman. Where are you?
+070. ROB: Hal, you're the chairman. Where are you on this?
     롭: 할, 회장님이시잖아요. 어느 쪽이세요?
 
 071. HAL: My father had a saying. "If it's got our name on it, it's got our name on it." Simple.
@@ -253,7 +253,7 @@
     오언: 그건 당신 권리고, 그렇게 하셔야죠. 프랭크 말대로, 서면으로 남기세요.
 
 080. ROB: Don't quote the union to me.
-    롭: 나한테 노조 말 인용하지 마세요.
+    롭: 저한테 노조 말 인용하지 마세요.
 
 081. GRACE: Rob, one more thing for the record. If we do the quiet swap, our insurance carrier could deny coverage, since we'd be choosing not to disclose a known defect. I read the policy last night. Page forty-one.
     그레이스: 롭, 기록 삼아 하나 더요. 조용히 교체하면 보험사가 보상을 거부할 수 있어요. 알려진 결함을 알리지 않기로 선택한 셈이니까요. 어젯밤에 약관 읽었어요. 41쪽이에요.

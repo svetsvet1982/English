@@ -25,7 +25,7 @@
     그레이스: 꺼 보고, 켜 보고, 좋게 부탁도 했어. 사람한테도 그렇게까지는 안 해.
 
 004. KENJI: Morning, Brandt and Liu! Or is it Liu and Brandt today? I need to know for the directory board downstairs.
-    켄지: 좋은 아침이에요, 브랜트 앤 리우! 아니면 오늘은 리우 앤 브랜트인가요? 1층 안내판에 써야 해서요.
+    켄지: 안녕하세요, 브랜트 앤 리우! 아니면 오늘은 리우 앤 브랜트인가요? 1층 안내판에 써야 해서요.
 
 005. GRACE: Liu and Brandt.
     그레이스: 리우 앤 브랜트요.
@@ -78,7 +78,7 @@
 021. GRACE: You had a promotion coming in June. You told us at Christmas.
     그레이스: 6월에 승진 앞두고 있었잖아요. 크리스마스 때 그랬으면서.
 
-022. JAMAL: They were. And then my new manager asked me to change a churn number in a client deck, just a little, "for the story," and I sat there thinking about how you would've looked at me, Grace, with that red pen in your hand.
+022. JAMAL: It was. And then my new manager asked me to change a churn number in a client deck, just a little, "for the story," and I sat there thinking about how you would've looked at me, Grace, with that red pen in your hand.
     자말: 될 뻔했죠. 그런데 새 매니저가 고객 보고서에 있는 이탈률 숫자를 "스토리를 위해서" 살짝만 바꾸라는 거예요. 거기 앉아서 생각했어요. 그레이스가 빨간 펜 들고 저를 어떤 눈으로 볼지.
 
 023. OWEN: We can't match your salary, Jamal.
@@ -181,7 +181,7 @@
     빈스: 좋아요. 이제 누가 날 털어 가는지 찾아 줘요. 납품이 새벽 5시에 시작하는데, 내 집을 걸고 장담하지, 거기야.
 
 056. BOBBY: You're the auditors? It's four fifty-five. Nobody's ever early to this kitchen except the rats.
-    바비: 감사하신다는 분들이에요? 4시 55분인데. 이 주방에 일찍 오는 건 쥐밖에 없었는데.
+    바비: 감사 나오신 분들이에요? 4시 55분인데. 이 주방에 일찍 오는 건 쥐밖에 없었는데.
 
 057. JAMAL: Please tell me that's a joke.
     자말: 제발 농담이라고 해 주세요.
@@ -294,7 +294,7 @@
 093. EDDIE: That's a packing issue. I'll call them.
     에디: 포장 문제네요. 제가 전화할게요.
 
-094. GRACE: It was every box we weighed, at three restaurants, over four mornings. And in your vendor file, there isn't a single competing quote from another produce supplier since the day you switched to them.
+094. GRACE: It was every box we weighed, at three restaurants, over four mornings. And in your vendor file, there hasn't been a single competing quote from another produce supplier since the day you switched to them.
     그레이스: 저희가 단 박스 전부가 그랬어요. 식당 세 곳에서, 나흘 아침 동안요. 그리고 거래처 파일을 보면, 그 업체로 바꾼 날 이후로 다른 청과 업체 견적이 단 한 장도 없어요.
 
 095. EDDIE: Because they're reliable. They show up at five a.m. in the snow. I made a business decision.
@@ -348,8 +348,8 @@
 111. VINCE: That's it? One page?
     빈스: 그게 다예요? 한 장?
 
-112. OWEN: About eight hundred thousand from this vendor alone, starting next month. The other points are portion control and waste, which is in the appendix, because honestly, that part is on your chefs, not on a crook.
-    오언: 이 업체 하나로만 다음 달부터 80만 달러쯤이요. 나머지 포인트는 양 조절과 폐기 문제라 부록에 넣었습니다. 솔직히 그건 사기꾼이 아니라 셰프들 몫이거든요.
+112. OWEN: That's it. It's worth about eight hundred thousand a year from this vendor alone, starting next month. The other points are portion control and waste, which is in the appendix, because honestly, that part is on your chefs, not on a crook.
+    오언: 그게 다예요. 이 업체 하나로만 다음 달부터 1년에 80만 달러쯤 아낄 수 있어요. 나머지 포인트는 양 조절과 폐기 문제라 부록에 넣었습니다. 솔직히 그건 사기꾼이 아니라 셰프들 몫이거든요.
 
 113. VINCE: Hal was right about you. I'm telling everybody I know, and they all have problems.
     빈스: 할 말이 맞았네. 아는 사람들한테 다 얘기할 거야. 다들 문제가 있거든.
@@ -357,7 +357,7 @@
 114. HASSAN: My friends! The usual, my friend? And who is this? The young one with all the slides?
     하산: 친구들! 늘 먹던 걸로? 그리고 이게 누구야? 슬라이드 잔뜩 만들던 그 꼬마 아냐?
 
-115. JAMAL: I'm not with the slides anymore, Hassan. I'm with them now. An employee. Of founders.
+115. JAMAL: I'm done with slides, Hassan. I'm with them now. An employee. Of founders.
     자말: 이제 슬라이드 안 해요, 하산. 이 사람들이랑 일해요. 직원이요. 창업자들의.
 
 116. HASSAN: Then today we celebrate. Three chicken over rice, and it's on me. What's the company called?

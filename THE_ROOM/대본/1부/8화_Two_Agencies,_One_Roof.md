@@ -81,7 +81,7 @@
 022. NINA: It just happened. Although, if I'm honest, nobody has tried very hard to make it un-happen.
     니나: 어쩌다 그렇게 됐죠. 솔직히 말하면, 그걸 되돌리려고 애쓴 사람도 아무도 없지만요.
 
-023. OLIVER: There you are. They told me you'd be on five, which in this building usually means you'd be lost.
+023. OLIVER: There you are. They told me you'd be on five, which in this building usually means you're lost.
     올리버: 여기 계셨군요. 5층에 계신다길래 왔는데, 이 건물에서 5층이라는 건 보통 길을 잃었다는 뜻이거든요.
 
 024. NINA: Oliver, they've been here eight minutes.
@@ -120,8 +120,8 @@
 035. NINA: And the people who were supposed to create them are updating their LinkedIn profiles.
     니나: 그리고 그 시너지를 만들어야 할 사람들은 링크드인 프로필을 업데이트하고 있고요.
 
-036. JAMAL: Okay, can I ask a dumb question? Synergies. I hear that word in every deal story, and I've never been sure what it actually means.
-    자말: 저기, 바보 같은 질문 하나 해도 돼요? 시너지요. 인수 기사마다 나오는 말인데, 정확히 무슨 뜻인지 한 번도 확신이 없었어요.
+036. JAMAL: Okay, can I ask a dumb question? Synergies. I hear that word in every merger story, and I've never been sure what it actually means.
+    자말: 저기, 바보 같은 질문 하나 해도 돼요? 시너지요. 합병 기사마다 나오는 말인데, 정확히 무슨 뜻인지 한 번도 확신이 없었어요.
 
 037. SOFIA: It's the extra value two companies are supposed to create together that neither could create alone. Here, it meant Metricore selling data to Nina's clients and Nina's people doing creative work for Oliver's.
     소피아: 두 회사가 합치면 각자 따로는 못 만드는 추가 가치가 생긴다는 거야. 여기선 Metricore가 니나 쪽 고객한테 데이터를 팔고, 니나 쪽 사람들이 올리버 쪽 고객의 크리에이티브를 맡는다는 뜻이었지.
@@ -133,7 +133,7 @@
     소피아: 스프레드시트에서? 항상. 탕비실에서? 그걸 알아내려고 내가 온 거야. 첫 인터뷰 10분 뒤야. 옆에 앉아서 받아 적고, 내가 쳐다보기 전엔 아무 말도 하지 마.
 
 040. KEISHA: So is this the part where you ask me why I'm unhappy and I pretend I'm not?
-    키샤: 그래서 지금이 제가 왜 불행한지 물어보시고 저는 안 그런 척하는 순서인가요?
+    키샤: 그래서 지금이 제가 왜 불만인지 물어보시고 저는 아닌 척하는 순서인가요?
 
 041. SOFIA: No. This is the part where you tell me about the last day you actually liked coming to work here.
     소피아: 아뇨. 지금은 여기 출근하는 게 진짜 좋았던 마지막 날 얘기를 해 주시는 순서예요.
@@ -271,7 +271,7 @@
     올리버: 좀 가혹하게 들리네요.
 
 086. OWEN: It's meant to be accurate, not harsh. Sofia, tell them what you heard.
-    오언: 가혹하라는 게 아니라 정확하라는 겁니다. 소피아, 들은 걸 말씀드려.
+    오언: 가혹하려는 게 아니라 정확하려는 겁니다. 소피아, 들은 걸 말씀드려.
 
 087. SOFIA: I talked to twenty-two people. Almost every one of them told me a story about "them," and the word "them" meant the other floor. Not a competitor, not a client. The people forty feet below or above them.
     소피아: 스물두 명과 얘기했어요. 거의 모두가 "저쪽 사람들" 이야기를 했는데, 그 "저쪽"은 다른 층을 뜻했어요. 경쟁사도 아니고 고객도 아니고요. 자기 위아래 12미터 떨어진 사람들이요.
@@ -331,7 +331,7 @@
     올리버: 그럼 더 어려운 한 가지는요?
 
 106. OWEN: You can't have pods that mix people if the top of the company doesn't mix. Right now, every decision gets appealed to the other floor, because there's always another CEO who might say yes. A company with one roof needs one person at the top.
-    오언: 회사 꼭대기가 안 섞이는데 사람을 섞는 팀을 만들 수는 없습니다. 지금은 모든 결정이 다른 층으로 재심 청구가 돼요. 다른 대표가 허락해 줄 수도 있으니까요. 지붕이 하나인 회사는 꼭대기에 한 사람이 있어야 합니다.
+    오언: 회사 꼭대기가 안 섞이는데 사람을 섞는 팀을 만들 수는 없습니다. 지금은 모든 결정을 다른 층에 다시 들고 가요. 허락해 줄지도 모르는 대표가 한 명 더 있으니까요. 지붕이 하나인 회사는 꼭대기에 한 사람이 있어야 합니다.
 
 107. NINA: So which one of us do you want gone?
     니나: 그래서 우리 중 누가 없어지길 바라는 거예요?

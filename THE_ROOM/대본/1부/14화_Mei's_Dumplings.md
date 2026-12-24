@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 14화 · 서사 기능: 시즌 피날레
-> - 배경: 퀸스 플러싱 메인 스트리트 "Mei's Dumplings"(3월 6일 토요일 아침) → 메인 스트리트 보도와 2층 건물주 사무실(오후) → 다시 만두가게(해 질 녘) → 메인 스트리트 7호선 역 승강장(밤). 2027년 3월 첫 주, 아직 쌀쌀한 이른 봄.
+> - 배경: 퀸즈 플러싱 메인 스트리트 "Mei's Dumplings"(3월 6일 토요일 아침) → 메인 스트리트 보도와 2층 건물주 사무실(오후) → 다시 만두가게(해 질 녘) → 메인 스트리트 7호선 역 승강장(밤). 2027년 3월 첫 주, 아직 쌀쌀한 이른 봄.
 > - 등장인물: Owen, Grace, Jamal, Sofia, Mei Liu(그레이스의 엄마, 만두가게 사장), Hal Beckett, Howard Lam(건물주, 단역), Dottie(19년 단골, 단역)
 > - 난이도: B1–B2+ · 턴 수: 120
 > - 이번 화의 비즈니스 포인트: 소상공인 손익분기 분석, 유동인구와 전환율, 임대 갱신 협상(상대의 이해관계·실효 임대료), 매출 다각화(냉동만두 도매), 커리어 결정(임시 CEO)
@@ -232,7 +232,7 @@
     오언: 자말이 찾아봤어요. 이 블록에 빈 점포가 네 개라는 것도 셌고요.
 
 073. HOWARD: ...Fifteen percent. Ten years. And she never raises her prices on the soup dumplings. My kids would kill me.
-    하워드: …15퍼센트. 10년. 그리고 소룽바오 값은 절대 올리지 말 것. 우리 애들이 날 죽일 거예요.
+    하워드: …15퍼센트. 10년. 그리고 샤오룽바오 값은 절대 올리지 말 것. 우리 애들이 날 죽일 거예요.
 
 074. OWEN: I'll pass that along. I think she'll agree.
     오언: 그 말씀 전해 드리겠습니다. 동의하실 것 같아요.
@@ -241,7 +241,7 @@
     하워드: 이상한 컨설턴트시네요, 브랜트 씨.
 
 076. MEI: Fifteen percent? For ten years? Owen, I could kiss you. I won't, but I could.
-    메이: 15퍼센트? 10년? 오언, 뽀뽀라도 해 주고 싶네. 안 하겠지만, 할 수도 있었어.
+    메이: 15퍼센트? 10년? 오언, 뽀뽀라도 해 주고 싶네. 안 할 거지만, 하고 싶을 정도야.
 
 077. GRACE: And Golden Harvest wants to start with three hundred bags a week. I called them while you were upstairs. That's about six thousand dollars a month in margin, once you hire one more person to fold.
     그레이스: 그리고 골든 하베스트가 일주일에 3백 봉지로 시작하고 싶대요. 오언이 위층에 있는 동안 전화했어요. 만두 빚을 사람 한 명만 더 쓰면 한 달에 6천 달러쯤 남아요.
@@ -253,7 +253,7 @@
     소피아: 오언, 밖에 작업 장갑 낀 남자가 메뉴판이 자기를 모욕했다는 듯이 쳐다보고 있어요.
 
 080. HAL: Brandt. I've been looking all over for you. Frank Russo gave me your number. You didn't answer.
-    할: 브랜트. 자네를 온 데 찾아다녔어. 프랭크 루소가 번호를 주더군. 전화를 안 받던데.
+    할: 브랜트. 자네를 여기저기 찾아다녔어. 프랭크 루소가 번호를 주더군. 전화를 안 받던데.
 
 081. OWEN: Mr. Beckett. I was told not to contact you again.
     오언: 베켓 회장님. 다시는 연락하지 말라는 말을 들어서요.
@@ -270,7 +270,7 @@
 085. DOTTIE: Still some of us left.
     도티: 아직 우리 몇 명 남아 있어요.
 
-086. HAL: I'll get to it. After the board meeting, Granite Peak pushed hard. They don't trust me to run the place alone, and frankly, neither do I. So the board agreed to bring in an outside CEO for twelve months, and I become chairman.
+086. HAL: Let me get to the point. After the board meeting, Granite Peak pushed hard. They don't trust me to run the place alone, and frankly, neither do I. So the board agreed to bring in an outside CEO for twelve months, and I become chairman.
     할: 본론으로 가지. 이사회 이후로 그래나이트 피크가 세게 밀어붙였어. 내가 혼자 회사를 운영하는 걸 못 믿는 거지. 솔직히 나도 못 믿고. 그래서 이사회가 12개월 동안 외부 CEO를 데려오기로 했고, 난 회장이 돼.
 
 087. JAMAL: Sorry, an outside CEO for twelve months. Is that what they call an interim CEO?
@@ -312,8 +312,8 @@
 099. HAL: Then I'm asking. You start April fifth, if you want it. Twelve months. Think about it, but don't think too long. My father used to say a good decision made late is a bad decision.
     할: 그럼 지금 묻지. 원하면 4월 5일부터야. 12개월. 생각해 봐. 근데 너무 오래 생각하진 마. 우리 아버지가 늦게 내린 좋은 결정은 나쁜 결정이라고 하셨거든.
 
-100. MEI: Grace. Walk him to the train. Both of them. Go.
-    메이: 그레이스. 이분들 역까지 바래다 드려. 둘 다. 가.
+100. MEI: Grace. Walk him to the train. Go, both of you.
+    메이: 그레이스. 이 사람 역까지 바래다줘. 둘 다 가.
 
 101. OWEN: Hal drove. It's just us on the platform.
     오언: 할은 차 몰고 왔어. 승강장엔 우리 둘뿐이야.
@@ -336,8 +336,8 @@
 107. OWEN: That's all true.
     오언: 다 맞는 말이야.
 
-108. GRACE: And on Friday, when you stood up in that boardroom, I didn't think about any of it. I just handed out the page.
-    그레이스: 그런데 금요일에 네가 그 이사회실에서 일어섰을 때, 난 그런 거 하나도 생각 안 했어. 그냥 그 한 장을 나눠 줬지.
+108. GRACE: And last week, when you stood up in that boardroom, I didn't think about any of it. I just handed out the page.
+    그레이스: 그런데 지난주에 네가 그 이사회실에서 일어섰을 때, 난 그런 거 하나도 생각 안 했어. 그냥 그 한 장을 나눠 줬지.
 
 109. OWEN: Why?
     오언: 왜?

@@ -220,7 +220,7 @@
     자말: 그 얘기를 주주총회에서 해 주실 수 있어요?
 
 069. DOMINGO: Mijo, I work for the building. Harriet signs my holiday bonus. If I stand up in that lobby, maybe next year I'm standing in a different lobby.
-    도밍고: 이 사람아, 난 이 건물에서 일해. 내 연말 보너스에 사인하는 게 해리엇이야. 내가 저 로비에서 일어나면, 내년엔 다른 건물 로비에 서 있을지도 몰라.
+    도밍고: 젊은 친구, 난 이 건물에서 일해. 내 연말 보너스에 사인하는 게 해리엇이야. 내가 저 로비에서 일어나면, 내년엔 다른 건물 로비에 서 있을지도 몰라.
 
 070. JAMAL: I understand. I won't use your name unless you tell me I can.
     자말: 이해해요. 허락하시기 전엔 이름 안 쓸게요.
@@ -241,7 +241,7 @@
     도밍고: 22년 만에 드디어 누가 내 기록부를 읽네.
 
 076. HARRIET: Good evening, everyone, and welcome to our annual shareholders' meeting, in our beautiful new lobby. Before we begin, I understand a small group has hired consultants. Young ones.
-    해리엇: 여러분, 좋은 저녁입니다. 아름다운 새 로비에서 열리는 연례 주주총회에 오신 걸 환영해요. 시작하기 전에, 일부 소수가 컨설턴트를 고용했다고 들었어요. 아주 젊은 분들을요.
+    해리엇: 여러분, 좋은 저녁입니다. 아름다운 새 로비에서 열리는 연례 주주총회에 오신 걸 환영해요. 시작하기 전에, 몇몇 분이 컨설턴트를 고용했다고 들었어요. 아주 젊은 분들을요.
 
 077. MIRIAM: Auditors, Harriet. We hired auditors.
     미리엄: 감사인이에요, 해리엇. 우린 감사인을 고용했어요.
@@ -285,17 +285,17 @@
 090. HARRIET: Domingo.
     해리엇: 도밍고.
 
-091. DOMINGO: Twenty-two years, I open the door for everybody in this room. I can't hold the door for this anymore. The boxes said Ohio, and the workers left at two o'clock every day. It's all in my book.
+091. DOMINGO: For twenty-two years, I've opened the door for everybody in this room. I can't hold the door for this anymore. The boxes said Ohio, and the workers left at two o'clock every day. It's all in my book.
     도밍고: 22년 동안 이 방에 있는 모든 분께 문을 열어 드렸습니다. 그런데 이것까지 문을 열어 줄 순 없어요. 상자엔 오하이오라고 쓰여 있었고, 인부들은 매일 두 시에 갔어요. 전부 제 기록부에 있습니다.
 
-092. JAMAL: Thank you, Domingo. The door log shows the crews averaged four hours on site, while FPG billed eight. And there's a ten percent "supervision fee" that FPG paid to its own sister company.
-    자말: 고마워요, 도밍고. 출입 기록부를 보면 작업반은 하루 평균 네 시간 있었는데, FPG는 여덟 시간을 청구했습니다. 거기다 FPG가 자기 자매회사에 낸 10퍼센트 "감독 수수료"도 있고요.
+092. JAMAL: Thank you, Domingo. The door log shows the crews averaged four hours on site, while FPG billed eight. And on top of that, Fisher Property Group charged you a ten percent "supervision fee" for supervising its own sister company.
+    자말: 고마워요, 도밍고. 출입 기록부를 보면 작업반은 하루 평균 네 시간 있었는데, FPG는 여덟 시간을 청구했습니다. 거기다 피셔 프로퍼티 그룹은 자기 자매회사를 감독한다며 여러분께 10퍼센트 "감독 수수료"까지 받았습니다.
 
 093. HARRIET: This is a witch hunt. This boy is twenty-six. He was paid out of a shoebox. He has no idea how hard it is to run a building of a hundred and twelve families.
     해리엇: 이건 마녀사냥이에요. 이 애는 스물여섯 살이에요. 신발 상자에서 돈을 받았고요. 112가구짜리 건물을 운영하는 게 얼마나 힘든지 하나도 몰라요.
 
-094. JAMAL: You're right, I've never run a building. But I can read a contract, and every one of these passed with your vote for your nephew's company, without a declared conflict. That's self-dealing, and your neighbors have been paying for it every month.
-    자말: 맞습니다. 전 건물을 운영해 본 적이 없어요. 그래도 계약서는 읽을 줄 압니다. 이 계약들은 전부 이사장님이 이해충돌을 밝히지 않은 채 조카 회사에 찬성표를 던져서 통과됐어요. 그게 자기거래고, 이웃분들이 매달 그 값을 치러 온 겁니다.
+094. JAMAL: You're right, I've never run a building. But I can read a contract, and every one of these contracts went to your nephew's company with your vote, and you never declared a conflict. That's self-dealing, and your neighbors have been paying for it every month.
+    자말: 맞습니다. 전 건물을 운영해 본 적이 없어요. 그래도 계약서는 읽을 줄 압니다. 이 계약들은 전부 이사장님의 찬성표로 조카 회사에 갔고, 이사장님은 이해충돌을 한 번도 밝히지 않으셨어요. 그게 자기거래고, 이웃분들이 매달 그 값을 치러 온 겁니다.
 
 095. HARRIET: Oh, please. Everyone in New York does business with people they know. That's how this city works.
     해리엇: 아이고, 그만해요. 뉴욕에선 다들 아는 사람이랑 일해요. 이 도시가 원래 그래요.
@@ -381,7 +381,7 @@
 
 - **maintenance fees** — (코업·아파트의) 관리비. 코업에선 건물 법인 비용 중 내 몫 (008, 009)
 - **chip in** — (여럿이) 돈을 조금씩 보태다 / 신발 상자에 모은 감사비 (015)
-- **sister company** — 자매회사, 계열사 / 관리회사와 같은 사무실을 쓰는 공사업체 (038, 083)
+- **sister company** — 자매회사, 계열사 / 관리회사와 같은 사무실을 쓰는 공사업체 (038, 083, 092)
 - **put a price on** — ~에 값을 매기다 / "You can't put a price on taste." (042)
 - **competitive bidding** — 경쟁 입찰. 여러 업체에 같은 일의 견적을 받는 것 (048)
 - **self-dealing** — 자기거래. 수탁자가 자기나 가족의 이익을 위해 거래하는 것 (048, 049, 050, 094)

@@ -160,7 +160,7 @@
     글로리아: 보험 일만 34년 했어요. 마음에 안 드는 거엔 익숙해요.
 
 049. GRACE: I pulled every small property claim from last year, meaning anything under five thousand dollars. There were about ninety thousand of them. Eighteen percent were never paid, and it wasn't because they were denied. The customer just stopped calling.
-    그레이스: 작년 소액 재물 청구 건을 전부 뽑아 봤어요. 5천 달러 미만 건이요. 9만 건 정도였는데, 18퍼센트가 끝내 지급되지 않았어요. 거절돼서가 아니에요. 고객이 그냥 전화를 끊고 포기한 거예요.
+    그레이스: 작년 소액 재물 청구 건을 전부 뽑아 봤어요. 5천 달러 미만 건이요. 9만 건 정도였는데, 18퍼센트가 끝내 지급되지 않았어요. 거절돼서가 아니에요. 고객이 그냥 더는 전화를 안 한 거예요.
 
 050. SOFIA: They gave up.
     소피아: 포기한 거네요.
@@ -184,7 +184,7 @@
     자말: 그럼 뭐가 문제예요?
 
 057. OWEN: The question is what it costs them later. If you only look at this year, the delay is a thirty-seven-million-dollar gift. The real question is what happens next year, when those sixteen thousand people get their renewal notice.
-    오언: 문제는 그게 나중에 얼마짜리가 되느냐야. 올해만 보면 지연은 3,700만 달러짜리 선물이지. 진짜 질문은 내년에 그 1만 6천 명이 갱신 안내문을 받았을 때 무슨 일이 일어나느냐고.
+    오언: 문제는 그게 나중에 얼마나 비싸게 먹히느냐야. 올해만 보면 지연은 3,700만 달러짜리 선물이지. 진짜 질문은 내년에 그 1만 6천 명이 갱신 안내문을 받았을 때 무슨 일이 일어나느냐고.
 
 058. GRACE: I can answer that. Customers who file a claim and have a bad experience don't renew forty-one percent of the time. Customers with no claim at all only leave twelve percent of the time.
     그레이스: 그건 제가 답할 수 있어요. 청구를 했다가 나쁜 경험을 한 고객은 41퍼센트가 갱신을 안 해요. 청구를 아예 안 한 고객은 12퍼센트만 떠나고요.
@@ -211,7 +211,7 @@
     오언: 9일만 고객 입장이 돼 보면, 숫자가 더 이상 그냥 숫자가 아니게 됩니다.
 
 066. GLORIA: Executives don't do feelings. Our CFO, Malcolm Kane, will ask why you want to give thirty-seven million back.
-    글로리아: 임원들은 감정 같은 거 안 해요. 우리 CFO 맬컴 케인은 왜 3,700만 달러를 돌려주고 싶냐고 물을 거예요.
+    글로리아: 임원들한테 감정은 안 통해요. 우리 CFO 맬컴 케인은 왜 3,700만 달러를 돌려주고 싶냐고 물을 거예요.
 
 067. GRACE: Then we'll show him what it costs to keep it. I need two more days to calculate lifetime value.
     그레이스: 그럼 그걸 갖고 있는 데 드는 비용을 보여 드려야죠. 고객 생애가치를 계산하려면 이틀 더 필요해요.
@@ -243,7 +243,7 @@
 076. MALCOLM: Let me save everybody some time. I don't dispute the wait times. I dispute that we have a problem.
     맬컴: 다들 시간 좀 아껴 드리죠. 대기 시간은 반박 안 합니다. 우리한테 문제가 있다는 걸 반박하는 거죠.
 
-077. GLORIA: Malcolm, complaints are up three times.
+077. GLORIA: Malcolm, complaints have tripled.
     글로리아: 맬컴, 민원이 세 배로 늘었어요.
 
 078. MALCOLM: And our loss ratio is down three points over the same period. For the consultants, loss ratio is what we pay out in claims divided by what we take in from premiums. Lower is better. Our shareholders are very happy.
@@ -261,8 +261,8 @@
 082. MALCOLM: Go ahead.
     맬컴: 하세요.
 
-083. GRACE: Last year, about sixteen thousand customers abandoned their claims, and you kept thirty-seven million dollars. That's the part in your loss ratio. Here's the part that isn't.
-    그레이스: 작년에 고객 약 1만 6천 명이 청구를 포기했고, 회사는 3,700만 달러를 지켰어요. 그게 손해율에 들어간 부분이고요. 지금부터는 안 들어간 부분이에요.
+083. GRACE: Last year, about sixteen thousand customers abandoned their claims, and you kept thirty-seven million dollars. That's the part that shows up in your loss ratio. Here's the part that doesn't.
+    그레이스: 작년에 고객 약 1만 6천 명이 청구를 포기했고, 회사는 3,700만 달러를 지켰어요. 그게 손해율에 잡히는 부분이고요. 지금부터는 안 잡히는 부분이에요.
 
 084. MALCOLM: I'm listening.
     맬컴: 듣고 있어요.
@@ -310,7 +310,7 @@
     그레이스: 같은 인력을 다르게 짜는 거예요. 지금 접수, 서류, 후속 처리에 2백 명쯤 있는데, 그중 85명을 청구 담당자로 재교육해요. 추가 비용은 연 700만 달러 정도고, 대부분 교육비랑 시스템 변경 비용이에요.
 
 099. MALCOLM: Seven million to protect thirty-one, in your pessimistic case.
-    맬컴: 비관적으로 잡은 경우에도 3,100만 달러를 지키려고 700만 달러를 쓴다.
+    맬컴: 리우 씨가 비관적으로 잡은 경우로 쳐도, 3,100만 달러를 지키려고 700만 달러를 쓰는 거군요.
 
 100. GRACE: Yes. In your pessimistic case.
     그레이스: 네. CFO님 기준으로 비관적인 경우에요.
@@ -333,8 +333,8 @@
 106. MALCOLM: Six days versus five weeks? For the same kind of claim?
     맬컴: 엿새 대 5주요? 똑같은 종류의 청구인데요?
 
-107. DESIREE: My customers also send me Christmas cards. I got eleven this year.
-    데지레: 그리고 제 고객들은 크리스마스 카드도 보내 줘요. 올해는 열한 장 받았어요.
+107. DESIREE: My customers also send me Christmas cards. I got eleven this past Christmas.
+    데지레: 그리고 제 고객들은 크리스마스 카드도 보내 줘요. 이번 크리스마스엔 열한 장 받았어요.
 
 108. MALCOLM: Okay. I'll make you a deal, Gloria. Run it as a pilot in two regions for six months, with Ms. Lyons training the first group. If the renewal numbers move the way Ms. Liu says they will, I'll fund it company-wide.
     맬컴: 좋습니다. 글로리아, 이렇게 하죠. 두 지역에서 6개월간 시범 운영하고, 첫 그룹 교육은 라이언스 씨가 맡아요. 갱신율이 리우 씨 말대로 움직이면 전사 예산을 대겠습니다.
@@ -352,7 +352,7 @@
     자말: 오언, 목요일에 제가 합법이냐고 물었을 때, 왜 그게 문제가 아니라고 하셨어요?
 
 113. OWEN: Because almost everything that ruins a company is legal. If you stop at "Is it legal?", you'll always find a reason to do nothing. The better question is whether you'd be comfortable explaining it to the person it happened to.
-    오언: 회사를 망치는 일은 거의 다 합법이거든. "합법인가?"에서 멈추면 아무것도 안 할 핑계는 언제든 찾아. 더 나은 질문은, 그 일을 당한 사람한테 직접 설명할 때 떳떳하냐는 거야.
+    오언: 회사를 망치는 일은 거의 다 합법이거든. "합법인가?"에서 멈추면 아무것도 안 할 핑계는 언제든 찾게 돼. 더 나은 질문은, 그 일을 당한 사람한테 직접 설명할 때 떳떳하냐는 거야.
 
 114. JAMAL: Like Mrs. Pettigrew.
     자말: 페티그루 부인 같은 사람한테요.
@@ -364,7 +364,7 @@
     그레이스: 그 얘기가 나와서 말인데, 자말 씨, 오늘 아침에 청구가 승인됐어요. 2,300달러짜리 수표가 우편으로 가고 있대요.
 
 117. JAMAL: For a fake rug! What do I do with it?
-    자말: 가짜 러그에요! 그걸로 뭘 해요?
+    자말: 가짜 러그인데요! 그걸로 뭘 해요?
 
 118. GRACE: You void it and send it back to Gloria, and I'll be checking.
     그레이스: 무효 처리해서 글로리아한테 돌려보내요. 확인할 거예요.

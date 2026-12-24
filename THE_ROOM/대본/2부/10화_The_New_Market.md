@@ -175,7 +175,7 @@
     오언: 반이면 꽤 비관적인데.
 
 054. GRACE: Half is what happened to every AI forecast I saw at my old firm. Forecasts are always right about the direction and wrong about the timing.
-    그레이스: 반은 내가 전 직장에서 본 AI 예측들이 다 그렇게 됐던 숫자야. 예측은 방향은 늘 맞고 타이밍은 늘 틀려.
+    그레이스: 내가 전 직장에서 본 AI 예측은 하나같이 반토막이 났어. 예측은 방향은 늘 맞고 타이밍은 늘 틀려.
 
 055. OWEN: So what are you saying? Don't do it?
     오언: 그래서 하지 말자는 거야?
@@ -240,11 +240,11 @@
 075. OWEN: I think twelve percent is too high. We're not a startup. Our real cost of borrowing is closer to nine.
     오언: 난 12퍼센트가 너무 높다고 봐. 우리가 스타트업도 아니고. 실제 차입 비용은 9퍼센트에 가까워.
 
-076. GRACE: Our cost of borrowing is nine for the bank. But the bank isn't going to lend us twenty million, so the rest has to come from equity, and equity is expensive. Twelve is generous.
+076. GRACE: Our cost of borrowing from the bank is nine. But the bank isn't going to lend us twenty million, so the rest has to come from equity, and equity is expensive. Twelve is generous.
     그레이스: 은행 차입은 9퍼센트지. 근데 은행이 우리한테 2천만을 빌려주진 않아. 나머지는 지분 투자로 와야 하는데, 지분은 비싸. 12퍼센트도 후한 거야.
 
 077. OWEN: Then let's agree to disagree on the rate and run it both ways.
-    오언: 그럼 할인율은 의견이 다른 걸로 하고, 두 가지로 다 돌려 보자.
+    오언: 그럼 할인율은 서로 생각이 다르다는 걸 인정하고, 두 가지로 다 돌려 보자.
 
 078. GRACE: Fine. At nine percent, the base case is nineteen million, and the downside is minus six. Happy?
     그레이스: 좋아. 9퍼센트면 기본 시나리오가 1,900만이고 하방이 마이너스 600만이야. 만족해?
@@ -358,7 +358,7 @@
     그레이스: 완전히. 12퍼센트. 그건 목숨 걸고 지킬 거야.
 
 115. OWEN: Then we agree to disagree, and we take phase one to the board before Thanksgiving. Hal will like that nobody fell in love.
-    오언: 그럼 그건 서로 다른 걸로 하고, 1단계를 추수감사절 전에 이사회에 올리자. 아무도 홀딱 안 반했으니 할이 좋아하겠다.
+    오언: 그럼 그건 서로 다르다는 걸 인정하고, 1단계를 추수감사절 전에 이사회에 올리자. 아무도 홀딱 안 반했으니 할이 좋아하겠다.
 
 116. GRACE: Owen, there's one problem I didn't put on the slide. Phase one we can fund ourselves. Phase two, the twelve million, we can't, not from the bank and not from cash. Somebody has to invest real money in Beckett.
     그레이스: 오언, 슬라이드에 안 넣은 문제가 하나 있어. 1단계는 우리 힘으로 할 수 있어. 근데 2단계 1,200만은 못 해. 은행으로도 안 되고 현금으로도 안 돼. 누군가 베켓에 진짜 돈을 넣어야 해.

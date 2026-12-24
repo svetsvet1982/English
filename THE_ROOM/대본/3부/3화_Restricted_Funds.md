@@ -121,7 +121,7 @@
     오언: 그럼 할렘에 가서 누가 틀렸는지 알아보자.
 
 036. DESHAWN: You're the auditors? You don't look like auditors. Auditors wear ties.
-    드숀: 감사하는 사람들이에요? 안 그래 보이는데. 감사하는 사람들은 넥타이 매잖아요.
+    드숀: 감사 나온 사람들이에요? 안 그래 보이는데. 감사관들은 넥타이 매잖아요.
 
 037. JAMAL: We wore ties once. It didn't help.
     자말: 한때 맸었어. 별 도움 안 되더라.
@@ -180,8 +180,8 @@
 055. TANYA: Look at my shoes, Ms. Liu. I haven't taken a raise in three years.
     타냐: 제 신발 좀 보세요, 리우 씨. 3년째 급여 인상도 안 받았어요.
 
-056. GRACE: I will. Not because I don't believe you, but because the foundation won't believe either of us without them.
-    그레이스: 확인할 거예요. 못 믿어서가 아니라, 그게 없으면 재단이 우리 둘 다 안 믿을 테니까요.
+056. GRACE: I'll still check the payroll records. Not because I don't believe you, but because the foundation won't believe either of us without them.
+    그레이스: 그래도 급여 기록은 확인할 거예요. 못 믿어서가 아니라, 그게 없으면 재단이 우리 둘 다 안 믿을 테니까요.
 
 057. TANYA: That's fair. Here. Every bank statement. It's all in one account, because we only have one account.
     타냐: 맞는 말이에요. 여기요. 은행 내역 전부요. 계좌가 하나뿐이라 다 거기 있어요.
@@ -324,8 +324,8 @@
 103. GRACE: It's four days, because it's always four days. And we have thirty-one thousand in the bank. We're two months away from becoming a nonprofit ourselves, except nobody gives grants to auditors.
     그레이스: 나흘이야. 늘 나흘이 되니까. 그리고 통장엔 3만 1천 달러뿐이야. 우리도 두 달이면 비영리단체 신세야. 감사인한텐 아무도 보조금 안 준다는 것만 빼면.
 
-104. OWEN: We just got forty thousand from the foundation. We can afford to be decent.
-    오언: 방금 재단에서 4만 달러 받았잖아. 이 정도 인심은 쓸 수 있어.
+104. OWEN: We just billed the foundation forty thousand. We can afford to be decent.
+    오언: 방금 재단에 4만 달러 청구했잖아. 이 정도 인심은 쓸 수 있어.
 
 105. GRACE: We can afford it once. But last month you offered Vince a discount, and last week you told a dentist in Astoria you'd look at her books "over coffee." Coffee isn't free, Owen.
     그레이스: 한 번은 쓸 수 있지. 그런데 지난달엔 빈스한테 할인해 주려 했고, 지난주엔 아스토리아 치과의사한테 "커피 한잔하면서" 장부 봐 주겠다고 했잖아. 커피는 공짜가 아니야, 오언.
@@ -339,7 +339,7 @@
 108. OWEN: That's not fair.
     오언: 그건 불공평해.
 
-109. GRACE: It's not fair. It's arithmetic.
+109. GRACE: It's not about fair. It's arithmetic.
     그레이스: 공평의 문제가 아니야. 산수야.
 
 110. OWEN: You sound like Pike.

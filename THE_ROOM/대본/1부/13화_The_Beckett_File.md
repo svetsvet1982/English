@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 13화 · 서사 기능: 시즌 클라이맥스
-> - 배경: W&C 38B 회의실(2월 15일 월요일 아침 브리핑) → 퀸스 롱아일랜드시티 Beckett Industries 1공장 작업장과 휴게실(그 주) → W&C 38층 빅토리아의 코너 사무실(2월 24일 수요일 밤) → Beckett 본사 2층 이사회실(2월 26일 금요일 오전) → 6번가와 50번가 하산의 카트(같은 날 밤). 2027년 2월 중순~말, 진눈깨비.
+> - 배경: W&C 38B 회의실(2월 15일 월요일 아침 브리핑) → 퀸즈 롱아일랜드시티 Beckett Industries 1공장 작업장과 휴게실(그 주) → W&C 38층 빅토리아의 코너 사무실(2월 24일 수요일 밤) → Beckett 본사 2층 이사회실(2월 26일 금요일 오전) → 6번가와 50번가 하산의 카트(같은 날 밤). 2027년 2월 중순~말, 진눈깨비.
 > - 등장인물: Owen, Grace, Jamal, Sofia, Victoria, Hal Beckett(Beckett Industries 회장 겸 CEO), Rob Tanaka(Granite Peak Capital 파트너), Frank Russo(노조 지부 Local 447 위원장), Trevor Beckett(영업 부사장), Hassan, Manny Ochoa(31년 차 CNC 기계공, 단역)
 > - 난이도: B1–B2+ · 턴 수: 120
 > - 이번 화의 비즈니스 포인트: 근본 원인 분석, 불량률과 정비 예산, 계약별 수익성(원가 이하 계약), 의뢰인과 수혜자의 불일치, 직업윤리와 독립성
@@ -22,13 +22,13 @@
     자말: "지속 가능한 원가 구조"가 무슨 뜻이에요? 그러니까, 쉬운 말로요.
 
 003. VICTORIA: It means the Queens plant closes and production moves to Schenectady. The answer is closure. Find the path.
-    빅토리아: 퀸스 공장을 닫고 생산을 스키넥터디로 옮긴다는 뜻이야. 답은 폐쇄야. 길을 찾아.
+    빅토리아: 퀸즈 공장을 닫고 생산을 스키넥터디로 옮긴다는 뜻이야. 답은 폐쇄야. 길을 찾아.
 
 004. GRACE: We haven't even seen the plant yet, Victoria.
     그레이스: 저흰 아직 공장을 보지도 못했어요, 빅토리아.
 
 005. VICTORIA: You don't need to see it to know that it's a sixty-year-old building full of union labor on some of the most valuable land in Queens. Rob Tanaka has done this before, and so have I.
-    빅토리아: 보지 않아도 알 수 있지. 퀸스에서 손꼽히게 비싼 땅 위에 노조원들로 꽉 찬 60년 된 건물이라는 거. 롭 타나카도 이런 일을 해 봤고, 나도 해 봤어.
+    빅토리아: 보지 않아도 알 수 있지. 퀸즈에서 손꼽히게 비싼 땅 위에 노조원들로 꽉 찬 60년 된 건물이라는 거. 롭 타나카도 이런 일을 해 봤고, 나도 해 봤어.
 
 006. OWEN: So it's a foregone conclusion.
     오언: 그러니까 이미 정해진 결론이네요.
@@ -82,7 +82,7 @@
     자말: 저 작업화 없는데요. 운동화랑 로퍼 한 켤레가 다예요.
 
 023. VICTORIA: You're not going, Jamal. You'll build the model here. Owen and Grace go to Queens.
-    빅토리아: 넌 안 가, 자말. 여기서 모델을 만들어. 오언이랑 그레이스가 퀸스로 가.
+    빅토리아: 넌 안 가, 자말. 여기서 모델을 만들어. 오언이랑 그레이스가 퀸즈로 가.
 
 024. SOFIA: I'm on Atlantic Shield's pilot all month, but call me if you need someone to interview the floor.
     소피아: 전 이번 달 내내 애틀랜틱 실드 시범 운영 건이에요. 그래도 현장 인터뷰할 사람 필요하면 전화해요.
@@ -120,8 +120,8 @@
 035. OWEN: So why is it fifteen percent?
     오언: 그럼 왜 15퍼센트예요?
 
-036. FRANK: Ask Manny. He's been on machine six since before you were born.
-    프랭크: 매니한테 물어봐. 당신 태어나기 전부터 6번 기계를 지킨 사람이야.
+036. FRANK: Ask Manny. He's been on machine six since you were in preschool.
+    프랭크: 매니한테 물어봐. 당신이 유치원 다닐 때부터 6번 기계를 지킨 사람이야.
 
 037. MANNY: Since 1996. Come here. Listen to the spindle. Hear that whine? That bearing should have been replaced two years ago. When it heats up, the tolerance drifts, and the part comes out a few thousandths of an inch off.
     매니: 1996년부터요. 이리 와 봐요. 스핀들 소리 들어 봐요. 저 끽끽거리는 소리 들려요? 2년 전에 갈았어야 할 베어링이에요. 열이 오르면 공차가 틀어지고, 부품이 1,000분의 몇 인치씩 어긋나서 나와요.
@@ -145,7 +145,7 @@
     프랭크: 누구겠어? 들어와서 정비비를 깎았고, 불량이 늘었고, 원가가 올랐고, 이제 당신들을 보내서 우리가 너무 비싸다고 말하게 하는 거지.
 
 044. MANNY: I keep a log, by the way. Every scrapped part, every day, since 2022. My wife says it's a sickness.
-    매니: 그리고 저 기록장 써요. 2022년부터 매일, 폐기한 부품 하나하나 다요. 우리 마누라는 그게 병이래요.
+    매니: 그리고 저 기록장 써요. 2022년부터 매일, 폐기한 부품 하나하나 다요. 우리 집사람은 그게 병이래요.
 
 045. GRACE: Manny, can I see that log?
     그레이스: 매니 씨, 그 기록장 볼 수 있을까요?
@@ -219,8 +219,8 @@
 068. VICTORIA: None of it is wrong. You've blamed our client for the problem they hired us to solve.
     빅토리아: 틀린 데는 없어. 넌 우리 고객이 해결해 달라고 맡긴 문제를 그 고객 탓으로 돌렸어.
 
-069. OWEN: Granite Peak cut maintenance forty percent, and scrap went from four to fifteen. That's a root cause.
-    오언: 그래나이트 피크가 정비비를 40퍼센트 깎았고, 불량률이 4에서 15가 됐어요. 그건 근본 원인이에요.
+069. OWEN: Granite Peak cut maintenance forty percent, and scrap went from four to fifteen. That's not blame. That's a root cause.
+    오언: 그래나이트 피크가 정비비를 40퍼센트 깎았고, 불량률이 4에서 15가 됐어요. 그건 탓하는 게 아니에요. 근본 원인이에요.
 
 070. VICTORIA: Then put it in an appendix. Lead with labor costs, the pension, and the land. Mention the scrap as an "operational opportunity" that the new owner of the site can worry about. You know how to do this, Owen.
     빅토리아: 그럼 부록에 넣어. 인건비, 연금, 땅으로 시작해. 불량은 그 부지의 새 주인이 신경 쓸 "운영 개선 기회" 정도로 언급하고. 이런 거 어떻게 하는지 알잖아, 오언.
@@ -286,7 +286,7 @@
     할: 트레버, 조용히 해. 계속해, 젊은이.
 
 091. OWEN: Thank you, Mr. Beckett. Slide four shows labor cost per unit. Queens is about eighteen percent higher.
-    오언: 감사합니다, 베켓 회장님. 4번 슬라이드는 단위당 인건비입니다. 퀸스가 18퍼센트 정도 높습니다.
+    오언: 감사합니다, 베켓 회장님. 4번 슬라이드는 단위당 인건비입니다. 퀸즈가 18퍼센트 정도 높습니다.
 
 092. HAL: Eighteen percent. Huh. Can I ask you something, son? Did you go down to the floor?
     할: 18퍼센트라. 흠. 하나 물어봐도 되나, 젊은이? 현장에 내려가 봤나?
@@ -316,16 +316,16 @@
     롭: 오언, 슬라이드대로 하는 게 좋겠는데요.
 
 101. OWEN: I'm sorry, Rob. I'm going off script, because Mr. Beckett asked a direct question and deserves a direct answer. Labor in Queens is eighteen percent higher, that's true. But it's not the labor that's hurting this plant. Grace, would you hand out your page?
-    오언: 죄송합니다, 롭. 대본에서 벗어나겠습니다. 베켓 회장님이 직접적인 질문을 하셨으니 직접적인 답을 들으셔야죠. 퀸스 인건비가 18퍼센트 높은 건 사실입니다. 하지만 이 공장을 아프게 하는 건 인건비가 아닙니다. 그레이스, 그 한 장 나눠 줄래?
+    오언: 죄송합니다, 롭. 대본에서 벗어나겠습니다. 베켓 회장님이 직접적인 질문을 하셨으니 직접적인 답을 들으셔야죠. 퀸즈 인건비가 18퍼센트 높은 건 사실입니다. 하지만 이 공장을 아프게 하는 건 인건비가 아닙니다. 그레이스, 그 한 장 나눠 줄래?
 
-102. GRACE: First, the scrap rate. It's fifteen percent at Long Island City, against an industry average of three to four. Manny Ochoa's daily log shows exactly when it started rising, in the second quarter of 2023, right after the maintenance budget was cut by forty percent. Scrap is costing you about six point one million dollars a year.
-    그레이스: 첫째, 불량률입니다. 롱아일랜드시티는 15퍼센트인데 업계 평균은 3에서 4퍼센트예요. 매니 오초아 씨의 일일 기록장을 보면 오르기 시작한 시점이 정확히 나와요. 2023년 2분기, 정비 예산이 40퍼센트 삭감된 직후예요. 불량으로 연 610만 달러쯤 나가고 있습니다.
+102. GRACE: First, the scrap rate. It's fifteen percent at Long Island City, against an industry average of three to four. Manny Ochoa's daily log shows exactly when it started rising, in the second quarter of 2023, right after the maintenance budget was cut by forty percent. Scrap is costing you about seven point two million dollars a year.
+    그레이스: 첫째, 불량률입니다. 롱아일랜드시티는 15퍼센트인데 업계 평균은 3에서 4퍼센트예요. 매니 오초아 씨의 일일 기록장을 보면 오르기 시작한 시점이 정확히 나와요. 2023년 2분기, 정비 예산이 40퍼센트 삭감된 직후예요. 불량으로 연 720만 달러쯤 나가고 있습니다.
 
 103. ROB: That's an operational detail.
     롭: 그건 운영상의 세부 사항이죠.
 
-104. GRACE: It's over seven million dollars. Second, Aldridge. It's thirty percent of revenue, and with no steel clause, it loses about two million a year. Fixing the machines costs three point six million, once. Renegotiating Aldridge costs one difficult phone call.
-    그레이스: 700만 달러가 넘어요. 둘째, 알드리지. 매출의 30퍼센트인데 철강 조항이 없어서 연 200만 달러쯤 손해예요. 기계 고치는 데는 360만 달러가 한 번 들고요. 알드리지 재협상에는 힘든 전화 한 통이 들어요.
+104. GRACE: It's over seven million dollars a year. Second, Aldridge. It's thirty percent of revenue, and with no steel clause, it loses about two million a year. Fixing the machines costs three point six million, once. Renegotiating Aldridge costs one difficult phone call.
+    그레이스: 연 700만 달러가 넘는 돈이에요. 둘째, 알드리지. 매출의 30퍼센트인데 철강 조항이 없어서 연 200만 달러쯤 손해예요. 기계 고치는 데는 360만 달러가 한 번 들고요. 알드리지 재협상에는 힘든 전화 한 통이 들어요.
 
 105. TREVOR: I signed that contract to win the account. It was the right call at the time.
     트레버: 그 계약은 거래처를 따려고 내가 서명한 거야. 그땐 옳은 판단이었어.

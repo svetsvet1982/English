@@ -100,7 +100,7 @@
     로이: 72시간이에요. 그다음엔 이름을 주세요.
 
 029. OWEN: You'll get the truth. If it has names in it, it'll have names.
-    오언: 진실을 드리겠습니다. 거기에 이름이 있다면, 이름도 있겠죠.
+    오언: 진실을 드리겠습니다. 그 진실에 이름이 들어 있다면, 이름도 드리죠.
 
 030. JAMAL: She really wants to fire somebody.
     자말: 저분 진짜 누구 하나 자르고 싶어 하네요.
@@ -118,16 +118,16 @@
     그레이스: 빌리는 거야. 진짜 질문은 "누가 느리냐"가 아니야. "환자가 어디서 가만히 앉아 있고, 앉아서 뭘 기다리느냐"지.
 
 035. OWEN: That's the question. Okay. Start the clocks.
-    오언: 그게 질문이네. 좋아. 시계 켜자.
+    오언: 그게 질문이네. 좋아. 시간 재기 시작하자.
 
 036. CAMILLE: You're the stopwatch people? Stand against the wall, and if somebody starts bleeding, move.
     커밀: 스톱워치 부대예요? 벽에 붙어 서요. 누가 피 흘리기 시작하면 비키고.
 
 037. JAMAL: Yes, ma'am. Wall. No touching. Bleeding, move.
-    자말: 네, 선생님. 벽. 만지지 않기. 피 나면 비키기.
+    자말: 네, 여사님. 벽. 만지지 않기. 피 나면 비키기.
 
 038. CAMILLE: And don't call me ma'am. I'm thirty-nine.
-    커밀: 그리고 마님 같은 소리 하지 마요. 나 서른아홉이에요.
+    커밀: 그리고 여사님 소리 하지 마요. 나 서른아홉이에요.
 
 039. OWEN: Ms. Joseph, we're not here to grade your nurses. We're here to find out where the time goes, and we need you to tell us when we're wrong.
     오언: 조지프 선생님, 저희는 간호사분들을 평가하러 온 게 아닙니다. 시간이 어디로 가는지 알아보러 왔고, 저희가 틀리면 틀렸다고 말씀해 주셔야 해요.
@@ -187,7 +187,7 @@
     자말: 그럼 환자들은 언제 퇴원해요?
 
 058. HECTOR: That's the other problem. Doctors write discharge orders around noon, pharmacy takes two hours, and then the family has to come with a car, and they're stuck on the Grand Central. So everybody leaves between three and six.
-    헥터: 그게 또 문제예요. 의사들이 정오쯤 퇴원 지시를 쓰고, 약국이 두 시간 걸리고, 그다음엔 가족이 차를 가지고 와야 하는데 그랜드 센트럴 도로에서 막혀요. 그래서 다들 3시에서 6시 사이에 나가요.
+    헥터: 그게 또 문제예요. 의사들이 정오쯤 퇴원 지시를 쓰고, 약국이 두 시간 걸리고, 그다음엔 가족이 차를 가지고 와야 하는데 그랜드 센트럴 파크웨이에서 막혀요. 그래서 다들 3시에서 6시 사이에 나가요.
 
 059. GRACE: I pulled the data. Sixty-eight percent of discharges happen after two p.m.
     그레이스: 데이터 뽑아 봤어요. 퇴원의 68퍼센트가 오후 2시 이후예요.

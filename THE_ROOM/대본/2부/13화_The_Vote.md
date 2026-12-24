@@ -42,8 +42,8 @@
 009. TREVOR: It's a nice mortgage, too. Fourteen million dollars pays it off nine times.
     트레버: 대출도 좋아. 1,400만 달러면 그거 아홉 번 갚아.
 
-010. OWEN: No. But thank you for being honest about it. Fourteen million is real money, and I'm not going to pretend it isn't.
-    오언: 아니요. 그래도 솔직하게 말해 줘서 고마워요. 1,400만은 진짜 큰돈이고, 아닌 척하지 않을게요.
+010. OWEN: I believe it. And thank you for being honest about it. Fourteen million is real money, and I'm not going to pretend it isn't.
+    오언: 그렇겠죠. 그리고 솔직하게 말해 줘서 고마워요. 1,400만은 진짜 큰돈이고, 아닌 척하지 않을게요.
 
 011. TREVOR: Then what are you going to pretend?
     트레버: 그럼 뭘 아닌 척할 건데?
@@ -141,8 +141,8 @@
 042. PRIYA: Grace, sorry. What's a quorum?
     프리야: 그레이스, 죄송한데요. 정족수가 뭐예요?
 
-043. GRACE: The minimum shares that must be represented for a vote to count. Today it's everyone, in person or by proxy.
-    그레이스: 표결이 유효하려면 참석해야 하는 최소 주식 수예요. 오늘은 전원이에요. 직접 왔거나 위임장으로요.
+043. GRACE: The minimum number of shares that must be represented for a vote to count. Today every share is here, in person or by proxy.
+    그레이스: 표결이 유효하려면 참석해야 하는 최소 주식 수예요. 오늘은 모든 주식이 다 참석했어요. 직접 왔거나 위임장으로요.
 
 044. PRIYA: And proxy?
     프리야: 위임장은요?
@@ -297,8 +297,8 @@
 094. GERALD: So noted. This meeting is adjourned.
     제럴드: 기록하겠습니다. 이것으로 총회를 마칩니다.
 
-095. DEE: That's it? I drove four hours to hear a man say "so noted" three times?
-    디: 이게 끝이야? 남자 하나가 '기록하겠습니다' 세 번 하는 거 들으려고 네 시간을 운전했어?
+095. DEE: That's it? I drove four hours to hear a man say "so noted" twice?
+    디: 이게 끝이야? 남자 하나가 '기록하겠습니다' 두 번 하는 거 들으려고 네 시간을 운전했어?
 
 096. FRANK: Welcome to democracy, Dee.
     프랭크: 민주주의에 온 걸 환영해, 디.
@@ -334,7 +334,7 @@
     오언: 그러니까, 마음이 바뀐 거네요.
 
 107. TREVOR: Don't call it that. I want the number, Owen. Thirty thousand valves. If I miss it, you can say you told me so, from wherever you are.
-    트레버: 그렇게 부르지 마. 난 그 숫자를 원해, 오언. 밸브 3만 개. 못 맞추면, 당신이 어디 있든 거기서 내가 그랬잖아 하고 말해도 돼.
+    트레버: 그렇게 부르지 마. 난 그 숫자를 원해, 오언. 밸브 3만 개. 못 맞추면, 당신이 어디 있든 거기서 '내가 뭐랬어' 하고 말해도 돼.
 
 108. OWEN: Deal. Now go find your father. He's pretending to fix the fax machine so nobody sees his face.
     오언: 좋아요. 이제 아버지 찾아가 봐요. 얼굴 안 보이려고 팩스기 고치는 척하고 계세요.
