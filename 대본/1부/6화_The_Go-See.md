@@ -21,7 +21,7 @@
     줄스: 하루에 열 군데요? 사람들이 그걸 어떻게 정신 안 놓고 해요?
 
 003. MAYA: With comfortable shoes and no ego. Show me your bag, because what you carry matters more than you'd think.
-    마야: 편한 신발이랑 자존심 버리고요. 가방 보여 줘요. 뭘 들고 다니는지가 생각보다 중요하거든요.
+    마야: 편한 신발 신고, 자존심은 내려놓고요. 가방 보여 줘요. 뭘 들고 다니는지가 생각보다 중요하거든요.
 
 004. JULES: Um, the iPad with my pictures, heels, a black tank top, a granola bar...
     줄스: 음, 사진 들어 있는 아이패드, 힐, 검은 민소매, 그래놀라 바…
@@ -149,7 +149,7 @@
 045. ETHAN: Put her on.
     이선: 바꿔 줘.
 
-046. JULES: Hi, Ethan. Sorry. I'm doing really bad. Five places, five "no." I keep thinking that maybe everyone back home was right about me, and I'm just a tall girl who doesn't belong here.
+046. JULES: Hi, Ethan. Sorry. I'm doing really bad. Five places, five "no"s. I keep thinking that maybe everyone back home was right about me, and I'm just a tall girl who doesn't belong here.
     줄스: 안녕하세요, 이선. 죄송해요. 진짜 망하고 있어요. 다섯 군데, 다섯 번 "노." 고향 사람들 말이 맞았나, 저는 그냥 여기 어울리지 않는 키 큰 애인가 계속 생각하게 돼요.
 
 047. ETHAN: Jules, listen to me. Do you know how many go-sees Sasha did before she booked her first job?
@@ -158,8 +158,8 @@
 048. JULES: No. How many?
     줄스: 아뇨. 몇 번이요?
 
-049. ETHAN: Thirty-one. I counted, because I was the one carrying her bag around the city that whole summer.
-    이선: 서른한 번. 내가 셌어요. 그해 여름 내내 도시를 돌면서 사샤 가방을 들고 다닌 게 나였거든요.
+049. ETHAN: Thirty-one. My dad still brags about it, because he carried her bag around the city himself that whole summer.
+    이선: 서른한 번. 아버지가 아직도 자랑하세요. 그해 여름 내내 직접 사샤 가방 들고 도시를 돌아다니셨거든요.
 
 050. JULES: Thirty-one? Really?
     줄스: 서른한 번이요? 진짜요?
@@ -315,7 +315,7 @@
     레오: 대박! 이거 지금 당장 올려야 돼요! "고시 10번: 옵션!"
 
 101. MAYA: Don't post anything, Leo. Listen, both of you, because this is important. An option is not a booking.
-    마야: 아무것도 올리지 마, 레오. 둘 다 잘 들어, 중요한 거니까. 옵션은 확정이 아니야.
+    마야: 아무것도 올리지 마, 레오. 두 사람 다 잘 들어요, 중요한 거니까. 옵션은 확정이 아니에요.
 
 102. JULES: What's the difference?
     줄스: 뭐가 달라요?
@@ -350,8 +350,8 @@
 112. RITA: For a first job, it's very good, honey. Some girls wait a year for a rate like that. Numbers don't lie.
     리타: 첫 일로는 아주 좋은 거야, 얘. 어떤 애들은 그런 출연료 받으려고 1년을 기다려. 숫자는 거짓말 안 해.
 
-113. JULES: I have to call my mom. And Mrs. Patterson. I mean, tell her. Well, she's a cow.
-    줄스: 엄마한테 전화해야겠어요. 그리고 패터슨 부인한테도. 아니, 말해 줘야… 아, 소지만요.
+113. JULES: I have to call my mom. And tell Mrs. Patterson. I mean, she's a cow, but still.
+    줄스: 엄마한테 전화해야겠어요. 그리고 패터슨 부인한테도 알려야지. 아니, 소긴 하지만요.
 
 114. LEO: Ethan, can I show you something weird? It's about the stream, and I'm not sure what it means.
     레오: 이선, 이상한 거 하나 보여 드려도 돼요? 방송 관련인데, 이게 무슨 뜻인지 모르겠어요.
@@ -359,8 +359,8 @@
 115. ETHAN: Sure. What's up?
     이선: 그래. 뭔데?
 
-116. LEO: Look at the viewer list. This one account watched the whole thing, from the first minute to the very last. All seven hours, without leaving even once, not even during the pizza break.
-    레오: 시청자 목록 보세요. 이 계정 하나가 처음 1분부터 맨 마지막까지 다 봤어요. 일곱 시간 전부, 피자 먹으며 쉴 때도 한 번도 안 나가고요.
+116. LEO: Look at the viewer list. This one account watched the whole thing, from the first minute to the very last. All seven hours, without leaving even once, and it was the first one back after every break.
+    레오: 시청자 목록 보세요. 이 계정 하나가 처음 1분부터 맨 마지막까지 다 봤어요. 일곱 시간 전부, 한 번도 안 나가고요. 쉬었다 다시 켤 때마다 제일 먼저 들어와 있었어요.
 
 117. ETHAN: "Booker_NYC_88." No photo, no posts, nothing. So what? Lots of people lurk.
     이선: "Booker_NYC_88." 사진도 없고, 게시물도 없고, 아무것도. 그래서? 눈팅하는 사람 많잖아.

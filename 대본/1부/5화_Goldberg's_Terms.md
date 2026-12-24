@@ -7,7 +7,7 @@
 > - 배경: Sal's Deli(월요일 아침) → 첼시, 골드버그의 브라운스톤 아파트(오전~점심) → 어퍼 이스트 사이드 재활원(저녁). 2026년 11월 초.
 > - 등장인물: Ethan, Sal, Rita, Mr. Goldberg, Walter, Maya(전화)
 > - 난이도: B1–B2 · 턴 수: 120
-> - 이번 화의 핵심 표현: "grace period", "eviction", "back rent", "make an offer", "meet someone halfway", "Your move.", "a man of his word", "go back (a long way)"
+> - 이번 화의 핵심 표현: "in installments", "get eaten alive", "back rent", "make an offer", "meet someone halfway", "Your move.", "a man of his word", "go back (a long way)"
 > - 복선/연결: 1부 4화 골드버그 변호사의 최종 통지 · 60일 유예(→1부 13화 은행, 1부 14화) · 골드버그와 월터의 우정(→3부 13화 골드버그의 의외의 도움, 5부 11화 추도사) · 마야가 잡은 고시 10곳(→1부 6화 The Go-See)
 
 ---
@@ -215,8 +215,8 @@
 067. ETHAN: Pawn to e4. The classic.
     이선: 폰 e4. 정석이죠.
 
-068. GOLDBERG: Your father always opened the same way, for thirty years. No imagination.
-    골드버그: 자네 아버지도 30년 동안 항상 똑같이 시작했지. 상상력이 없어.
+068. GOLDBERG: Your father always opened the same way, for forty years. No imagination.
+    골드버그: 자네 아버지도 40년 동안 항상 똑같이 시작했지. 상상력이 없어.
 
 069. ETHAN: Maybe it runs in the family.
     이선: 집안 내력인가 보죠.
@@ -273,7 +273,7 @@
     골드버그: 90일은 너무 길어. 자네가 마음에 들긴 하지만 하워드가 절대 안 받아들일 거야.
 
 087. ETHAN: Then meet me halfway. What can you accept?
-    이선: 그럼 중간에서 만나요. 어디까지 받아들이실 수 있어요?
+    이선: 그럼 서로 조금씩 양보하죠. 어디까지 받아들이실 수 있어요?
 
 088. GOLDBERG: Sixty days. In sixty days, I need to see a plan, a real plan, on paper, with numbers that Howard can't laugh at when he reads them.
     골드버그: 60일. 60일 안에 계획을 봐야겠어. 진짜 계획, 종이로. 하워드가 읽고 비웃지 못할 숫자로.
@@ -347,8 +347,8 @@
 111. WALTER: ...That old goat. Tell him I'm practicing. Tell him I'll be there by spring, and that he should start worrying now.
     월터: …그 늙은 염소 같으니. 연습 중이라고 전해. 봄까지는 간다고, 지금부터 걱정하라고 해.
 
-112. ETHAN: You'll tell him yourself. He's calling you tomorrow, he said so, and he sounded like he was looking forward to it.
-    이선: 직접 말씀하세요. 내일 전화하신대요. 그러셨는데, 꽤 기대하시는 것 같았어요.
+112. ETHAN: You'll tell him yourself. He said he's calling you tomorrow, and he sounded like he was looking forward to it.
+    이선: 직접 말씀하세요. 내일 전화하시겠대요. 꽤 기대하시는 눈치던데요.
 
 113. WALTER: Ethan. Sixty days goes fast, faster than you think, especially in December. What's the play?
     월터: 이선. 60일은 금방 간다. 네 생각보다 빨리, 특히 12월엔. 작전이 뭐냐?
@@ -359,7 +359,7 @@
 115. WALTER: Work faster. Your phone's ringing. Answer it. It's rude.
     월터: 더 빨리 짜. 네 전화 울린다. 받아. 무례하잖아.
 
-116. MAYA: Ethan, it's Maya. I booked ten go-sees for Jules on Thursday, all over Manhattan, back to back.
+116. MAYA: Ethan, it's Maya. I set up ten go-sees for Jules on Thursday, all over Manhattan, back to back.
     마야: 이선 씨, 마야예요. 목요일에 줄스 고시 열 개 잡았어요. 맨해튼 전역으로, 연달아서요.
 
 117. ETHAN: Ten? In one day? That's a lot for a first-timer, Maya, especially one who still gets lost on the subway.

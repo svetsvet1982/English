@@ -168,7 +168,7 @@
     이선: 근데 왜 우리죠? 내일이라도 이 도시의 어느 대형 에이전시든 부를 수 있잖아요. 아마 대부분은 신호 한 번 만에 받을걸요.
 
 052. HELENE: The big agencies just had a very bad summer. Partly because of you, honestly.
-    엘렌: 대형 에이전시들은 이번 여름을 아주 나쁘게 보냈죠. 솔직히 일부는 당신들 덕분이에요.
+    엘렌: 대형 에이전시들은 이번 여름에 아주 힘든 시간을 보냈죠. 솔직히 일부는 당신들 때문이고요.
 
 053. MAYA: She's not wrong.
     마야: 틀린 말은 아니네.
@@ -177,7 +177,7 @@
     엘렌: 그리고 그 '페어 북'도 있죠. 우리 모델들이 기사를 읽었어요, 한 명도 빠짐없이. 이제 왜 파리에선 같은 조건을 못 받냐고 저한테 묻더군요.
 
 055. ETHAN: That's not a small thing to hear. Thank you.
-    이선: 그런 말 듣는 거 작은 일 아니네요. 고마워요.
+    이선: 그런 말을 들으니 정말 뜻깊네요. 고마워요.
 
 056. HELENE: There is one condition, Ethan. And I think you will not like it.
     엘렌: 조건이 하나 있어요, 이선. 아마 마음에 안 들 거예요.
@@ -215,8 +215,8 @@
 067. ETHAN: Understood. Thank you, Hélène.
     이선: 알겠어요. 고마워요, 엘렌.
 
-068. HELENE: À bientôt. Oh, and Ethan? Please fix your Wi-Fi.
-    엘렌: 아 비앵토. 아, 그리고 이선? 와이파이 좀 고쳐요.
+068. HELENE: À bientôt— see you soon. Oh, and Ethan? Please fix your Wi-Fi.
+    엘렌: 아 비앵토— 또 봐요. 아, 그리고 이선? 와이파이 좀 고쳐요.
 
 069. LEO: Okay, low-key, that's huge. That's the biggest call this office has ever had, and I'm pretty sure I'll be telling my kids about it someday.
     레오: 와, 은근 대박인데요. 이 사무실 역사상 제일 큰 통화예요. 언젠가 제 애들한테 이 얘기 하게 될 게 분명해요.
@@ -281,8 +281,8 @@
 089. NORA: Okay. I'll give you that one. So what do you actually want?
     노라: 그래. 그건 인정해 줄게. 그래서 진짜 원하는 게 뭔데?
 
-090. ETHAN: I don't know. If you'd asked me ten years ago, I would've been on a plane tonight without even calling my dad.
-    이선: 모르겠어. 10년 전에 물어봤으면, 아빠한테 전화도 안 하고 오늘 밤 비행기 탔을 거야.
+090. ETHAN: I don't know. If you'd asked me ten years ago, I would've been on a plane that same night without even calling my dad.
+    이선: 모르겠어. 10년 전에 물어봤으면, 아빠한테 전화도 안 하고 그날 밤 바로 비행기 탔을 거야.
 
 091. NORA: And now?
     노라: 그럼 지금은?
@@ -390,7 +390,7 @@
 - **I'll give you that.** — 그건 인정할게 / (089)
 - **on your shoulders** — 네 책임으로 / "The company's on your shoulders now." (107)
 - **hold the book** — 에이전시의 모델 명단(북)을 책임지고 운영하다 / 월터의 조언 (111)
-- **If you'd asked me…, I would've…** — (과거 가정) ~했더라면 …했을 거야 / "If you'd asked me ten years ago, I would've been on a plane tonight" (090)
+- **If you'd asked me…, I would've…** — (과거 가정) ~했더라면 …했을 거야 / "If you'd asked me ten years ago, I would've been on a plane that same night" (090)
 - **What I'm saying is…** — 내 말은 ~라는 거야 / "What I'm saying is, ask me properly once you actually know what you want" (097)
 
 ## 다음 화 예고 (낭독하지 않음)

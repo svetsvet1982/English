@@ -29,8 +29,8 @@
 005. ETHAN: She's not a vampire, Rita.
     이선: 클레어는 뱀파이어가 아니야, 리타.
 
-006. RITA: She drained this company for twenty years, honey, through Greg and through everybody else she could get her hands on. Tell me how that's different.
-    리타: 20년 동안 이 회사 피를 빨았어, 얘. 그렉을 통해서, 손에 닿는 사람은 다 이용해서. 뭐가 다른지 말해 봐.
+006. RITA: She drained this company for years, honey, through Greg and through everybody else she could get her hands on. Tell me how that's different.
+    리타: 몇 년 동안 이 회사 피를 빨았어, 얘. 그렉을 통해서, 손에 닿는 사람은 다 이용해서. 뭐가 다른지 말해 봐.
 
 007. ETHAN: Look, Vanta's in real trouble. Half their models walked after Nora's story came out, and the ones who stayed are asking questions. She's desperate.
     이선: 봐, Vanta는 지금 진짜 곤경이야. 노라 기사 나오고 모델 절반이 나갔고, 남은 애들도 이것저것 묻고 있어. 절박하다고.
@@ -87,7 +87,7 @@
     이선: 탔고, 무한 리필이에요. 좋아하실 거예요.
 
 025. CLAIRE: I've had a long summer, Ethan. Burnt and bottomless sounds about right.
-    클레어: 긴 여름이었어, 이선. 타고 끝없는 거, 딱 맞네.
+    클레어: 긴 여름이었어, 이선. 탔고 끝이 없다라, 딱 내 얘기네.
 
 026. ETHAN: I read about it. Everyone did. It was hard to miss.
     이선: 기사 봤어요. 다들 봤죠. 놓치기가 힘들었으니까.
@@ -126,7 +126,7 @@
     클레어: 헤일-반타. 네 이름이 먼저야. 내가 네 이름을 먼저 말했다는 거, 알아줬으면 해.
 
 038. ETHAN: I noticed. I'm still waiting for the part where you're joking.
-    이선: 알아들었어요. 아직 농담이라고 하실 부분을 기다리는 중이에요.
+    이선: 알아챘어요. 아직 농담이라고 하실 부분을 기다리는 중이에요.
 
 039. CLAIRE: You'd be CEO, with full control of the book. I'd step back and become chair of the board, and I'd only handle the big houses, the ones who still take my calls.
     클레어: 넌 CEO, 북은 전부 네가 쥐고. 난 물러나서 이사회 의장 맡고, 대형 하우스들만 관리할게. 아직 내 전화 받아 주는 곳들.
@@ -158,8 +158,8 @@
 048. ETHAN: How do you know about that? I haven't told anyone outside my family.
     이선: 그걸 어떻게 알아요? 가족 말고는 아무한테도 말 안 했는데.
 
-049. CLAIRE: Darling, Greg Lawson told me everything about Hale for three years. You know that. It was in every paper this summer.
-    클레어: 자기야, 그렉 로슨이 3년 동안 Hale에 대해 다 말해 줬잖아. 알면서. 이번 여름에 신문마다 다 나왔는데.
+049. CLAIRE: Darling, Greg Lawson told me everything about Hale for three years. Do you really think I stopped paying attention the day he left?
+    클레어: 자기야, 그렉 로슨이 3년 동안 Hale에 대해 다 말해 줬어. 걔가 떠난 날부터 내가 관심을 끊었을 것 같아?
 
 050. ETHAN: You say that like it's nothing, like it was just business.
     이선: 그걸 아무것도 아닌 것처럼 말하네요. 그냥 비즈니스였던 것처럼.

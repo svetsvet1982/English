@@ -83,8 +83,8 @@
 023. LEO: You didn't plan where she sleeps?
     레오: 어디서 잘지 계획 안 하셨어요?
 
-024. ETHAN: In my defense, I found out she was coming four hours ago, while I was eating lunch. Rita? Hey, it's me. I have a question.
-    이선: 변명하자면, 온다는 거 네 시간 전에 점심 먹다가 알았어. 리타? 응, 나야. 물어볼 게 있는데.
+024. ETHAN: In my defense, I only found out she was coming a few hours ago. Rita? Hey, it's me. I have a question.
+    이선: 변명하자면, 온다는 거 몇 시간 전에야 알았어. 리타? 응, 나야. 물어볼 게 있는데.
 
 025. RITA: The answer is yes. I already made the bed in the spare room. Jackson Heights, on the seven train.
     리타: 대답은 예스야. 남는 방에 침대 벌써 정리해 놨어. 잭슨하이츠. 7호선.
@@ -102,7 +102,7 @@
     레오: 돼지고기 구이요. 푸에르토리코식, 위에 껍질이 바삭해요. 믿으세요, 펜실베이니아로 다신 돌아가고 싶지 않을 거예요.
 
 030. TESSA: I have to go back eventually, though. My uncle needs help with the milking on weekends, and he's not getting any younger.
-    테사: 그래도 언젠간 돌아가야 해요. 주말엔 삼촌 젖 짜는 거 도와야 하는데, 삼촌도 나이가 있어서요.
+    테사: 그래도 언젠간 돌아가야 해요. 주말엔 삼촌네 소젖 짜는 거 도와야 하는데, 삼촌도 나이가 있어서요.
 
 031. ETHAN: Let's take it one day at a time, okay? Tomorrow morning, you'll meet Maya, who's the real boss, no matter what my business card says.
     이선: 하루하루 가 보자, 알았지? 내일 아침엔 마야를 만날 거야. 내 명함에 뭐라고 쓰여 있든, 진짜 보스는 그쪽이야.
@@ -117,7 +117,7 @@
     테사: 좋네요. 저 1월에, 깜깜할 때, 새벽 5시에 소젖 짜요. 쉽게 안 무서워해요.
 
 035. LEO: She doesn't scare easy. Okay, I'm a fan.
-    레오: 쉽게 안 무서워한대. 좋아, 나 팬 됐어요.
+    레오: 쉽게 안 무서워한대요. 좋아요, 저 팬 됐어요.
 
 036. TESSA: Last question. Why did you stop Jules that night? Here, at this gate, out of all the people?
     테사: 마지막 질문. 그날 밤에 왜 줄스를 불러 세웠어요? 여기, 이 게이트에서, 그 많은 사람 중에?
@@ -176,7 +176,7 @@
 054. ETHAN: Over by the board?
     이선: 보드 쪽에서?
 
-055. MAYA: She has a great face, with real bones, the kind you can't fake with makeup. But she's stiff, Ethan, like she's waiting for someone to yell at her. And she's not Jules.
+055. MAYA: She has a great face, with real bone structure, the kind you can't fake with makeup. But she's stiff, Ethan, like she's waiting for someone to yell at her. And she's not Jules.
     마야: 얼굴 좋아. 화장으로 흉내 못 내는 진짜 골격이야. 근데 뻣뻣해, 이선. 누가 소리 지르길 기다리는 사람처럼. 그리고 줄스가 아니야.
 
 056. ETHAN: She doesn't need to be Jules. Jules is in Paris.
@@ -359,8 +359,8 @@
 115. TESSA: She's going to cry when she sees this. She cries at everything, even commercials for car insurance.
     테사: 줄스가 이거 보면 울 거예요. 걘 다 보고 울어요. 자동차 보험 광고 보고도요.
 
-116. MAYA: Ten months ago, she was the bus girl, standing at that gate with nowhere to go. Now she's sending us bus girls of her own. That's how it's supposed to work.
-    마야: 열 달 전엔 걔가 갈 데도 없이 그 게이트에 서 있던 버스 소녀였는데. 이젠 자기가 우리한테 버스 소녀를 보내네. 원래 이렇게 돌아가야 하는 거야.
+116. MAYA: Less than a year ago, she was the bus girl, standing at that gate with nowhere to go. Now she's sending us bus girls of her own. That's how it's supposed to work.
+    마야: 1년도 안 됐어. 그땐 걔가 갈 데도 없이 그 게이트에 서 있던 버스 소녀였는데. 이젠 자기가 우리한테 버스 소녀를 보내네. 원래 이렇게 돌아가야 하는 거야.
 
 117. ETHAN: Pay it forward. Dad would love this. Hang on, it's him. Hey, Dad.
     이선: 받은 걸 다음 사람한테. 아빠가 좋아하겠다. 잠깐, 아빠 전화네. 응, 아빠.

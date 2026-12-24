@@ -17,8 +17,8 @@
 001. ETHAN: Rita? I brought coffee, like you told me to. And Sal threw in two bagels for free, because apparently I look like a guy who hasn't eaten since yesterday.
     이선: 리타? 시킨 대로 커피 사 왔어요. 샐이 베이글 두 개도 공짜로 넣어 줬어요. 제가 어제부터 아무것도 못 먹은 사람처럼 보였나 봐요.
 
-002. RITA: Sal's a good man. Lock the door, mijo, because what I'm about to show you, nobody else needs to hear.
-    리타: 샐은 좋은 사람이야. 문 잠가, 아들. 내가 지금 보여 줄 건 다른 사람은 들을 필요 없거든.
+002. RITA: Sal's a good man. Lock the door, mijo, because what I'm about to show you, nobody else needs to see.
+    리타: 샐은 좋은 사람이야. 문 잠가, 아들. 내가 지금 보여 줄 건 다른 사람은 볼 필요 없거든.
 
 003. ETHAN: Everybody's gone. Even Maya left at eight.
     이선: 다 갔어요. 마야도 8시에 퇴근했고요.
@@ -47,8 +47,8 @@
 011. ETHAN: Four months? How much is the rent here?
     이선: 넉 달이요? 여기 임대료가 얼마예요?
 
-012. RITA: Thirty-eight thousand a month, which means we owe him a hundred and fifty-two thousand dollars right now.
-    리타: 한 달에 3만 8천. 그러니까 지금 그 사람한테 15만 2천 달러를 빚지고 있는 거야.
+012. RITA: Thirty-eight thousand a month, which means we owe the landlord a hundred and fifty-two thousand dollars right now.
+    리타: 한 달에 3만 8천. 그러니까 지금 건물주한테 15만 2천 달러를 빚지고 있는 거야.
 
 013. ETHAN: And Goldberg hasn't kicked us out?
     이선: 그런데 골드버그 씨가 아직 안 쫓아냈어요?
@@ -65,7 +65,7 @@
 017. ETHAN: How much is still on it?
     이선: 아직 얼마 남았어요?
 
-018. RITA: One point one million. And the interest rate went up twice since then, so the payments keep getting bigger.
+018. RITA: One point one million. And the interest rate has gone up twice since then, so the payments keep getting bigger.
     리타: 110만. 그리고 그 뒤로 이자율이 두 번이나 올라서 상환액이 계속 커지고 있어.
 
 019. ETHAN: One point one. Okay. Keep going. I'm writing it all down, so I don't forget anything.
@@ -90,7 +90,7 @@
     이선: 좋네요. 환상적이에요. 다음은요?
 
 026. RITA: This is the one that keeps me up at night. We owe the models.
-    리타: 이게 나를 밤마다 잠 못 자게 하는 거야. 모델들한테 줄 돈이 밀렸어.
+    리타: 이게 내가 밤마다 잠 못 자는 이유야. 모델들한테 줄 돈이 밀렸어.
 
 027. ETHAN: Wait. Are you telling me the clients paid us for the work, and we never paid the models who actually did it?
     이선: 잠깐만요. 그러니까 클라이언트는 일한 대가를 우리한테 줬는데, 정작 그 일을 한 모델들한테는 안 줬다는 거예요?
@@ -108,7 +108,7 @@
     이선: 미안해요. 리타 탓하는 거 아니에요, 진짜로. 그냥 이해하려는 거예요. 모델들한테 얼마나 줘야 돼요?
 
 032. RITA: Three hundred forty thousand. And Sasha alone is owed almost ninety, which she reminds me about every other week.
-    리타: 34만. 그리고 사샤 혼자만 거의 9만인데, 걔가 2주에 한 번씩 그걸 나한테 상기시켜.
+    리타: 34만. 그리고 사샤 혼자만 거의 9만인데, 걔가 2주에 한 번씩 그 얘기를 꺼내.
 
 033. ETHAN: Ninety thousand dollars to Sasha. And she's still here?
     이선: 사샤한테 9만 달러. 그런데도 아직 남아 있어요?
@@ -179,7 +179,7 @@
 055. ETHAN: Rita, can I ask you something? And I want you to be honest with me, even if it hurts. Should we sell?
     이선: 리타, 하나 물어봐도 돼요? 아프더라도 솔직하게 말해 줬으면 해요. 팔아야 할까요?
 
-056. RITA: Don't ask me that, mijo. I've been here twenty-seven years, and I watched you grow up in this office, doing your homework at that desk. I'm not honest about this place.
+056. RITA: Don't ask me that, mijo. I've been here twenty-seven years, and I watched you grow up in this office, doing your homework at that desk. I can't be honest about this place.
     리타: 그건 묻지 마, 아들. 난 여기 27년 있었고, 네가 저 책상에서 숙제하면서 이 사무실에서 크는 걸 다 봤어. 이곳에 대해선 솔직할 수가 없어.
 
 057. ETHAN: That's the most honest answer I've heard all day.
@@ -252,7 +252,7 @@
     이선: 아직 없어. 뭘 결정하기 전에 아버지랑 얘기해 보고 싶어. 아직 아버지 회사니까.
 
 080. HANNAH: Fine. We'll go together, this afternoon. But I'm bringing the numbers, because he won't believe it unless he sees them.
-    해나: 좋아. 같이 가, 오늘 오후에. 근데 나 숫자 들고 갈 거야. 눈으로 안 보면 아빠는 안 믿을 테니까.
+    해나: 좋아. 오늘 오후에 같이 가. 근데 나 숫자 들고 갈 거야. 눈으로 안 보면 아빠는 안 믿을 테니까.
 
 081. ETHAN: Of course you are.
     이선: 당연히 그러시겠지.
@@ -366,7 +366,7 @@
     레오: 이선? 레오예요. 전화해서 죄송해요. 사샤가 방금 사무실에 이선 찾으러 왔었는데, 좀 날이 서 있는 것 같았어요.
 
 118. ETHAN: Sasha? What did she want?
-    이선: 사샤가? 뭘 원하는데?
+    이선: 사샤가? 무슨 일로?
 
 119. LEO: She didn't say. But she wore sunglasses inside the whole time. Low-key, that's never a good sign.
     레오: 말 안 했어요. 근데 실내에서 내내 선글라스 끼고 있었어요. 은근 그거 좋은 징조 아닌데요.

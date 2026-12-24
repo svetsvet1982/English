@@ -162,7 +162,7 @@
     이선: 알겠어요. 그럼 남아 있는 건 누구예요? 주요 모델부터, 실제로 회사를 먹여 살리는 사람들부터 얘기해 줘요.
 
 050. MAYA: Sasha Petrova, obviously. She brings in about forty percent of our bookings, which means that if she ever walks, we're in serious trouble.
-    마야: 당연히 사샤 페트로바죠. 우리 예약의 40% 정도가 사샤예요. 그러니까 사샤가 나가 버리면 우린 진짜 큰일 나는 거죠.
+    마야: 당연히 사샤 페트로바죠. 우리 부킹의 40% 정도가 사샤 몫이에요. 그러니까 사샤가 나가 버리면 우린 진짜 큰일 나는 거죠.
 
 051. ETHAN: Forty percent from one model? That's dangerous. An agency that depends on one girl that much is always one phone call away from disaster.
     이선: 모델 한 명한테서 40%요? 그거 위험한데요. 한 사람한테 그렇게 기대는 에이전시는 늘 전화 한 통이면 망할 수 있는 상태예요.
@@ -284,8 +284,8 @@
 090. ETHAN: Nothing will go wrong. Bianca's good, right?
     이선: 잘못될 일 없어요. 비앙카 잘하잖아요, 아니에요?
 
-091. MAYA: Bianca's great, but that's not the point. We don't give away rates, because once you do it for one client, every client expects it.
-    마야: 비앙카는 훌륭하죠. 근데 그게 요점이 아니에요. 우린 출연료 공짜로 안 줘요. 한 클라이언트한테 해 주면 다들 그걸 기대하거든요.
+091. MAYA: Bianca's great, but that's not the point. We don't give away free days, because once you do it for one client, every client expects it.
+    마야: 비앙카는 훌륭하죠. 근데 그게 요점이 아니에요. 우린 하루치를 공짜로 안 해 줘요. 한 클라이언트한테 해 주면 다들 그걸 기대하거든요.
 
 092. ETHAN: I didn't give anything away. I bought us twenty-four hours, which is more than we had when I walked in this morning.
     이선: 아무것도 안 줬어요. 24시간을 번 거지. 오늘 아침 제가 들어올 때는 그것도 없었잖아요.
@@ -317,7 +317,7 @@
 101. AGENT: Welcome to New York. There's benches upstairs. Next!
     매표원: 뉴욕에 온 걸 환영해. 위층에 벤치 있어. 다음 분!
 
-102. ETHAN: Hey, sorry to bother you. Are you okay? I couldn't help hearing that you missed your bus.
+102. ETHAN: Hey, sorry to bother you. Are you okay? I couldn't help overhearing that you missed your bus.
     이선: 저기, 실례해요. 괜찮아요? 버스 놓쳤다는 얘기가 어쩌다 들려서요.
 
 103. JULES: I'm fine. My mom told me not to talk to strangers in the city, especially guys who come up to me at night.

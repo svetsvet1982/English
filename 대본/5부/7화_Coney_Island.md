@@ -14,8 +14,8 @@
 
 ## 대본
 
-001. WALTER: Look at this. The D train. Same seats, same smell, fifty years later, and it still rattles like it's about to fall apart.
-    월터: 이것 봐라. D선. 똑같은 자리, 똑같은 냄새, 50년이 지났는데. 아직도 곧 부서질 것처럼 덜컹거리네.
+001. WALTER: Look at this. The D train. Same seats, same smell, sixty years later, and it still rattles like it's about to fall apart.
+    월터: 이것 봐라. D선. 똑같은 자리, 똑같은 냄새, 60년이 지났는데. 아직도 곧 부서질 것처럼 덜컹거리네.
 
 002. ETHAN: The seats aren't the same, Dad. These are from like 2010.
     이선: 자리는 안 똑같아, 아빠. 이거 2010년쯤 거야.
@@ -39,7 +39,7 @@
     이선: 할아버지는 어떤 분이었어? 프랭크 할아버지 말이야. 아빠는 할아버지 얘기를 거의 안 하잖아. 추수감사절에도.
 
 009. WALTER: He drove a bus in the Bronx for thirty years. He talked to everybody who got on. Strangers, dogs, pigeons, it didn't matter to him one bit.
-    월터: 브롱크스에서 30년 동안 버스를 모셨지. 타는 사람마다 말을 걸었어. 모르는 사람이든, 개든, 비둘기든, 조금도 상관없었지.
+    월터: 브롱크스에서 30년 동안 버스를 몰았지. 타는 사람마다 말을 걸었어. 모르는 사람이든, 개든, 비둘기든, 조금도 상관없었지.
 
 010. ETHAN: So that's where you get it from. I always wondered.
     이선: 아, 아빠가 그거 할아버지한테서 물려받은 거구나. 늘 궁금했어.
@@ -149,8 +149,8 @@
 045. ETHAN: She cried for an hour. And she still hates seagulls, by the way. She crosses the street to avoid them.
     이선: 해나 한 시간 울었어. 참고로 아직도 갈매기 싫어해. 갈매기 피하려고 길도 건너.
 
-046. WALTER: She sued one, I think. Out of court.
-    월터: 하나 고소했을걸. 법정 밖에서.
+046. WALTER: She sued one, I think. Settled out of court.
+    월터: 하나 고소했을걸. 합의로 끝났지만.
 
 047. ETHAN: Ha! I'm telling her you said that.
     이선: 하! 아빠가 그렇게 말했다고 걔한테 이른다.
@@ -185,8 +185,8 @@
 057. ETHAN: You never told me that. In all these years, you never said a word.
     이선: 그 얘기 한 번도 안 했잖아. 그 긴 세월 동안 한 마디도.
 
-058. WALTER: You were working for her at the time. What was I going to say? "Your boss wants to buy your old man"? You'd have been stuck in the middle.
-    월터: 넌 그때 그 여자 밑에서 일하고 있었잖아. 내가 뭐라고 하겠냐? "네 상사가 네 아빠를 사겠단다"? 넌 중간에 끼어 버렸을 거다.
+058. WALTER: A few years later, you went to work for her. What was I going to say? "Your boss once tried to buy your old man"? You'd have been stuck in the middle.
+    월터: 몇 년 뒤에 네가 그 여자 밑으로 들어갔잖아. 내가 뭐라고 하겠냐? "네 상사가 예전에 네 아빠를 사려고 했단다"? 넌 중간에 끼어 버렸을 거다.
 
 059. ETHAN: Why did you say no?
     이선: 왜 거절했어?
@@ -215,7 +215,7 @@
 067. OPERATOR: I believe you, sir. But see the sign right there? No riders with heart conditions, back problems, or recent strokes. I'd lose my job.
     직원: 믿어요, 손님. 근데 바로 저 표지판 보이시죠? 심장 질환, 허리 문제, 최근 뇌졸중 있는 분은 탑승 불가예요. 저 잘려요.
 
-068. WALTER: "Recent." My last one was in April. That's five months ago. That's ancient history.
+068. WALTER: "Recent." My last one was in April. That was five months ago. That's ancient history.
     월터: "최근"이라. 마지막 게 4월이었어. 다섯 달 전이야. 그건 옛날 옛적 일이지.
 
 069. OPERATOR: April is recent, sir. I'm really sorry. Rules are rules.

@@ -36,7 +36,7 @@
     캐런: 캐런이에요. 버스로 두 시간 반 왔으니까 전부 다 보기 전엔 안 갈 거예요. 서류도요, 헤일 씨.
 
 008. ETHAN: Of course. Hi, Jules. You made it.
-    이선: 물론이죠. 안녕, 줄스. 왔네요.
+    이선: 물론이죠. 안녕하세요, 줄스. 왔네요.
 
 009. JULES: Hi. Um, I didn't miss the bus this time, because Mom made us leave the house at five a.m., just to be safe. I think we were the first ones at the station.
     줄스: 안녕하세요. 음, 이번엔 버스 안 놓쳤어요. 엄마가 혹시 모른다고 새벽 5시에 집에서 출발하자고 해서요. 아마 저희가 터미널에 제일 먼저 왔을 거예요.
@@ -51,10 +51,10 @@
     이선: 다들 소개해 드릴게요. 여긴 리타, 사무실 총괄이자 사실상 저희 모두를 관리하는 분이에요. 그리고 여긴 레오.
 
 013. RITA: Sit down, honey. Coffee? Water? You look hungry after that long bus ride. Leo, get the cookies, the good ones.
-    리타: 앉아요, 자기. 커피? 물? 그 먼 길 버스 타고 와서 배고파 보이네. 레오, 쿠키 가져와, 좋은 걸로.
+    리타: 앉아, 얘. 커피? 물? 그 먼 길 버스 타고 와서 배고파 보이네. 레오, 쿠키 가져와, 좋은 걸로.
 
 014. LEO: On it. Hi, Jules! Low-key, everybody's been talking about the bus girl.
-    레오: 바로 갈게요. 안녕, 줄스! 은근 다들 버스 소녀 얘기만 했어요.
+    레오: 바로 할게요. 안녕, 줄스! 은근 다들 버스 소녀 얘기만 했어요.
 
 015. JULES: The bus girl? That's me? Is that... normal?
     줄스: 버스 소녀요? 그게 저예요? 그거… 정상이에요?
@@ -245,7 +245,7 @@
 077. MARCUS: Mrs. Patterson is a cow?
     마커스: 패터슨 부인이 소라고?
 
-078. JULES: She kicked our neighbor once, really hard, when she leaned over the fence. So we named her after our neighbor.
+078. JULES: She kicked our neighbor really hard once, when the poor lady leaned over the fence. So we named her after our neighbor.
     줄스: 이웃 아줌마가 울타리 너머로 몸을 숙였을 때 한 번 세게 찼거든요. 그래서 그 아줌마 이름을 붙였어요.
 
 079. MARCUS: Ha! Hold that. Right there. Don't move. That's it. That's the face.
@@ -278,7 +278,7 @@
 088. ETHAN: "Huh" good or "huh" bad?
     이선: 좋은 "흠"이에요, 나쁜 "흠"이에요?
 
-089. MAYA: Don't push it. ...Okay. That one. Forty-three. That's a girl.
+089. MAYA: Don't push it. ...Okay. That one. Forty-three. That's a model.
     마야: 오버하지 마요. …좋아요. 저거. 43번. 저건 모델이에요.
 
 090. LEO: Oh my God, can I post that? Like, a teaser? "New face coming soon"? It would do so well, I'm not even joking.
@@ -317,14 +317,14 @@
 101. KAREN: How long is the contract?
     캐런: 계약 기간은 얼마나 돼요?
 
-102. ETHAN: Most agencies ask for three years. We'll do two. After that, if you're not happy with how we've treated her, you're free to walk away, and you decide.
+102. ETHAN: Most agencies ask for three years. We'll do two. After that, if you're not happy with how we've treated her, you're free to walk away. It's your call.
     이선: 대부분 에이전시는 3년을 요구해요. 저희는 2년으로 할게요. 그 뒤에 저희가 줄스를 대한 방식이 마음에 안 드시면 자유롭게 떠나셔도 돼요. 직접 결정하시는 거죠.
 
 103. MAYA: Two? Ethan. We always do three.
     마야: 2년이요? 이선 씨. 우린 항상 3년이잖아요.
 
 104. ETHAN: Then we're trying something new. If we want people to trust us again after the year we've had, we have to give them a reason. Fair is fair.
-    이선: 그럼 새로운 걸 해 보는 거죠. 올해 같은 해를 보내고 사람들이 우릴 다시 믿게 하려면 이유를 줘야 하잖아요. 공정한 게 공정한 거예요.
+    이선: 그럼 새로운 걸 해 보는 거죠. 올해 같은 해를 보내고 사람들이 우릴 다시 믿게 하려면 이유를 줘야 하잖아요. 공정해야죠.
 
 105. KAREN: I want my lawyer to read it first. Well, my brother-in-law. He does wills, mostly, but he's very careful.
     캐런: 우리 변호사한테 먼저 보여 줘야겠어요. 뭐, 제 시동생이에요. 주로 유언장 일을 하지만 아주 꼼꼼해요.

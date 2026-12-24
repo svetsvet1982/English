@@ -51,7 +51,7 @@
     마야: 클레어는 30일 기다릴 수 있어, 이선. 줄스는 못 기다려. 스무 살에 말도 안 통하는 도시에 혼자 있으니까. 마지막으로 통화한 게 언제야?
 
 013. ETHAN: Last week, I think? She sounded fine. She told me that everything was "amazing," and I believed her.
-    이선: 지난주였나? 괜찮아 보였는데. 다 "너무 좋아요"라고 해서 그런 줄 알았지.
+    이선: 지난주였나? 괜찮은 것 같던데. 다 "너무 좋아요"라고 해서 그런 줄 알았지.
 
 014. MAYA: Jules says "amazing" when she means "terrible." You know that. She did it all through her first month here.
     마야: 줄스가 "너무 좋아요"라고 하면 "최악이에요"라는 뜻이야. 알잖아. 여기 온 첫 달 내내 그랬어.
@@ -83,7 +83,7 @@
 023. RITA: Thai or Olympia?
     리타: 태국 음식, 아니면 올림피아?
 
-024. ETHAN: Not Olympia. After that lunch, I'm off the Olympia for a while.
+024. ETHAN: Not Olympia. After that lunch, I'm off Olympia for a while.
     이선: 올림피아는 말고. 그 점심 이후로 당분간 올림피아는 끊었어.
 
 025. RITA: Because of the vampire. Got it. Thai it is.
@@ -113,7 +113,7 @@
 033. ETHAN: At least you're used to that, after a year of our elevator.
     이선: 그래도 그건 익숙하잖아. 우리 엘리베이터랑 1년 지냈으니.
 
-034. JULES: Ha. Yeah. I thought of Rita every time I climbed it.
+034. JULES: Ha. Yeah. I thought of Rita every time I climbed those stairs.
     줄스: 하. 네. 올라갈 때마다 리타 생각났어요.
 
 035. JULES: My roommate is a model from Poland. She's really nice, but she only talks to her boyfriend, on FaceTime, all night, in Polish. So it's kind of like living alone, but louder.
@@ -251,8 +251,8 @@
 079. JULES: You won't get tired of me?
     줄스: 저 귀찮아지지 않을까요?
 
-080. MAYA: Jules, I've known you since you got off that bus with one ticket stub and one pair of shoes. I've never gotten tired of you, and I'm not going to start now.
-    마야: 줄스, 버스표 한 장이랑 신발 한 켤레 들고 그 버스에서 내렸을 때부터 널 알았어. 한 번도 안 귀찮았고, 지금 와서 귀찮아질 일도 없어.
+080. MAYA: Jules, I've known you since you showed up with one bus ticket stub and one pair of shoes. I've never gotten tired of you, and I'm not going to start now.
+    마야: 줄스, 버스표 한 장이랑 신발 한 켤레 들고 처음 나타났을 때부터 널 알았어. 한 번도 안 귀찮았고, 지금 와서 귀찮아질 일도 없어.
 
 081. JULES: Thank you. Sorry. I'm crying again. Happy crying, I think.
     줄스: 고마워요. 죄송해요. 또 울어요. 좋아서 우는 거 같아요.
@@ -317,7 +317,7 @@
 101. MAYA: She wants to be our partner in Paris, right? Then let's see what a partner actually does when one of our girls needs help over there.
     마야: 파리에서 우리 파트너가 되고 싶다며? 그럼 우리 애가 거기서 도움이 필요할 때 파트너가 실제로 뭘 하는지 한번 보자고.
 
-102. HELENE: Ethan. It's not two weeks yet. Don't tell me you have an answer already.
+102. HELENE: Ethan. It hasn't been two weeks yet. Don't tell me you have an answer already.
     엘렌: 이선. 아직 2주 안 됐는데. 벌써 대답이 있다고 하진 마요.
 
 103. ETHAN: Not yet, I'm afraid. I'm calling for a favor. One of our models is in Paris on her own, and she's having a hard time. Jules Mercer.
@@ -333,7 +333,7 @@
     엘렌: 마고를 보낼게요. 우리 최고의 스카우트예요. 스물여섯, 리옹 출신, 말이 너무 많아요. 딱 그 아이한테 필요한 거죠.
 
 107. ETHAN: That sounds perfect. What do I owe you?
-    이선: 완벽하네요. 제가 뭘 빚지는 거죠?
+    이선: 완벽하네요. 이 신세는 어떻게 갚으면 될까요?
 
 108. HELENE: Nothing. Consider it a free sample of the partnership, so you know what you'd be getting. À bientôt, Ethan.
     엘렌: 아무것도요. 파트너십 무료 샘플이라고 생각하세요. 뭘 얻게 될지 알 수 있게요. 아 비앵토, 이선.

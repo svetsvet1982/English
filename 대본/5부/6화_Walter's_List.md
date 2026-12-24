@@ -180,7 +180,7 @@
     월터: 완벽해. 케첩이 너무 많아. 완벽해.
 
 056. SAL: Your son comes in here every morning, you know. Same order, every day, at seven-thirty, and he always eats it standing up. He has no idea I know it's yours.
-    샐: 당신 아들, 매일 아침 여기 와요. 같은 주문으로, 매일 7시 반에, 꼭 서서 먹어요. 그게 당신 메뉴인 거 내가 아는 줄 꿈에도 모르더라고.
+    샐: 당신 아들, 매일 아침 여기 와. 같은 주문으로, 매일 7시 반에, 꼭 서서 먹어. 그게 당신 메뉴인 거 내가 아는 줄은 꿈에도 모르더라고.
 
 057. ETHAN: Sal!
     이선: 샐!
@@ -195,7 +195,7 @@
     월터: 의미 있지. 샐, 의미 있는 거야.
 
 061. SAL: It's a whole thing, Walter.
-    샐: 의미 있는 거죠, 월터.
+    샐: 의미 있는 거지, 월터.
 
 062. WALTER: Okay. I need to sit now. Slowly, kid. Slowly.
     월터: 됐다. 이제 앉아야겠다. 천천히, 얘야. 천천히.
@@ -219,7 +219,7 @@
     월터: 이건 예술 작품이야. 다음 행선지, 21번가. 골드버그가 기다린다.
 
 069. SAL: Walter! Come back soon, huh?
-    샐: 월터! 또 와요, 응?
+    샐: 월터! 또 와, 응?
 
 070. WALTER: Keep the counter warm, Sal.
     월터: 카운터 따뜻하게 데워 놔, 샐.
@@ -240,7 +240,7 @@
     카이: 저 브롱크스 5층 계단 건물에 40파운드 상자 배달하던 사람이에요. 하루에 스무 개씩도요. 콜. 가요, 사장님.
 
 076. WALTER: Careful with the merchandise, kid. I'm vintage.
-    월터: 조심해라, 녀석아. 나 빈티지다.
+    월터: 귀한 물건이니 조심히 다뤄라, 녀석아. 나 빈티지다.
 
 077. KAI: Vintage is worth more, Mr. Hale. That's what my abuela always says about her couch, and nobody's allowed to sit on it.
     카이: 빈티지가 더 비싸요, 사장님. 우리 할머니가 늘 소파 보고 그러시는데, 아무도 거기 못 앉게 해요.
@@ -272,8 +272,8 @@
 086. MR. GOLDBERG: Like always. You never change.
     골드버그: 늘 그렇듯. 자넨 변하질 않아.
 
-087. LEO: Wait, why did Mr. Goldberg just move his queen there? I don't even play chess, and even I know that's a terrible move. Is he okay?
-    레오: 잠깐, 골드버그 씨가 왜 퀸을 저기로 옮겼어요? 저 체스도 안 두는데, 그런 저도 그게 최악의 수인 건 알겠어요. 괜찮으신 거예요?
+087. LEO: Wait, why did Mr. Goldberg just move his queen there? I don't even play chess, and I know that's a terrible move. Is he okay?
+    레오: 잠깐, 골드버그 씨가 왜 퀸을 저기로 옮겼어요? 저 체스도 안 두는데, 저도 그게 최악의 수인 건 알겠어요. 괜찮으신 거예요?
 
 088. MAYA: Leo. Quiet.
     마야: 레오. 조용.
@@ -308,8 +308,8 @@
 098. WALTER: Check.
     월터: 체크.
 
-099. MR. GOLDBERG: Hm. Check? Hm. ...And mate. You old dog. You actually did it. Six months of thinking paid off.
-    골드버그: 흠. 체크라고? 흠. …그리고 메이트. 이 늙은 여우 같으니. 진짜 해냈군. 반년 생각한 보람이 있었어.
+099. MR. GOLDBERG: Hm. Check? Hm. ...That's mate. You old dog. You actually did it. Six months of thinking paid off.
+    골드버그: 흠. 체크라고? 흠. …체크메이트로군. 이 늙은 여우 같으니. 진짜 해냈군. 반년 생각한 보람이 있었어.
 
 100. WALTER: Number two. Crossed off. Pen, Ethan. Pen!
     월터: 2번. 지웠다. 펜, 이선. 펜!
@@ -345,7 +345,7 @@
     월터: 난 이런 거 잘 못해. 한 번도 잘한 적 없지. 그러니 한 번만 말한다. 고맙다, 리타. 진심으로. 고맙다.
 
 111. RITA: Ay, Walter. You old idiot. Look what you did to my makeup. I just put this on.
-    리타: 아이, 월터. 이 늙은 바보. 내 화장 어떻게 된 거 봐. 방금 한 건데.
+    리타: 아이, 월터. 이 늙은 바보. 내 화장 다 번진 것 좀 봐. 방금 한 건데.
 
 112. WALTER: No jokes, the list says. Right there, in my handwriting. You broke the rule first.
     월터: 목록에 농담 없이라고 했다. 바로 거기, 내 글씨로. 규칙은 네가 먼저 깼어.
@@ -366,7 +366,7 @@
     월터: 일요일. 코니아일랜드. 너랑 나 둘이서. 지하철 타고 종점까지 간다. 우리 아버지가 나한테 그랬던 것처럼.
 
 118. ETHAN: Dad, the Cyclone? Seriously? If anything happens to you, your doctor will kill me.
-    이선: 아빠, 사이클론은? 진심이야? 아빠한테 무슨 일 생기면 의사 선생님이 날 죽일 거야.
+    이선: 아빠, 사이클론까지? 진심이야? 아빠한테 무슨 일 생기면 의사 선생님이 날 죽일 거야.
 
 119. WALTER: Then he'll have to get in line, won't he? Rita's first.
     월터: 그럼 줄 서야겠지, 안 그래? 리타가 먼저니까.

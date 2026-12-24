@@ -30,7 +30,7 @@
     사샤: 오트밀크 코르타도. 아주 뜨겁게. 여기 사람들 나 알아.
 
 006. ETHAN: Of course they do. Okay. Leo said you came by the office yesterday, wearing sunglasses indoors, and that you didn't want to leave a message for anybody.
-    이선: 당연하지. 그래. 레오가 그러는데 어제 실내에서 선글라스 끼고 사무실 왔었다며. 누구한테도 메시지 안 남기려고 했다던데.
+    이선: 당연하지. 그래. 레오가 그러는데 어제 실내에서 선글라스 끼고 사무실 왔었다며. 아무한테도 메시지 안 남기고 갔다던데.
 
 007. SASHA: My eyes were puffy, because I didn't sleep at all. I had to make a decision, and it wasn't an easy one.
     사샤: 눈이 부었었어. 한숨도 못 잤거든. 결정을 내려야 했는데, 쉬운 결정이 아니었어.
@@ -45,7 +45,7 @@
     이선: …그렇구나. 언제 그렇게 된 거야?
 
 011. SASHA: Claire called me two weeks ago. The day after Walter's stroke, when nobody even knew if he was going to be okay.
-    사샤: 클레어가 2주 전에 전화했어. 월터 쓰러지고 바로 다음 날, 그가 괜찮을지 아무도 모르던 때에.
+    사샤: 클레어가 2주 전에 전화했어. 월터 쓰러지고 바로 다음 날, 괜찮아질지 아무도 모르던 때에.
 
 012. ETHAN: The day after. Wow. That's fast, even for Claire.
     이선: 바로 다음 날. 와. 클레어치고도 빠르네.
@@ -107,8 +107,8 @@
 031. SASHA: Walter found me when I was seventeen, at the Short Hills mall, eating a pretzel and feeling ugly. Did you know that?
     사샤: 월터가 나를 열일곱 살 때 발견했어. 쇼트 힐스 쇼핑몰에서, 프레첼 먹으면서 내가 못생겼다고 생각하던 때에. 알고 있었어?
 
-032. ETHAN: I was there. I was a college kid carrying his bags, and I remember thinking he'd completely lost his mind, walking up to a kid at the food court. You had braces.
-    이선: 나도 거기 있었어. 대학생이었고 아버지 가방 들고 다녔는데, 푸드코트에서 웬 애한테 다가가는 걸 보고 아버지가 완전히 정신이 나간 줄 알았던 게 기억나. 너 교정기 끼고 있었어.
+032. ETHAN: He's told me that story a hundred times. He called me that night and said he'd just walked up to a kid at the food court and found the one. You had braces.
+    이선: 그 얘기 백 번은 들었어. 그날 밤 아버지가 전화해서, 푸드코트에서 웬 애한테 다가갔는데 진짜를 찾았다고 하시더라. 너 교정기 끼고 있었다며.
 
 033. SASHA: Oh my God. Don't tell anyone about the braces.
     사샤: 맙소사. 교정기 얘기는 아무한테도 하지 마.
@@ -135,7 +135,7 @@
     이선: 반타로 간대요. 30일 전에 통보하긴 하는데 사실 의미 없어요. 어젯밤에 거기랑 서명했거든요.
 
 041. LEO: No way. Seriously? That's, like, forty percent of our bookings, just gone, in one morning.
-    레오: 말도 안 돼. 진짜요? 그거 우리 예약의 40%잖아요. 아침 한나절 만에 그냥 날아간 거예요.
+    레오: 말도 안 돼. 진짜요? 그거 우리 부킹의 40%잖아요. 아침 한나절 만에 그냥 날아간 거예요.
 
 042. RITA: Ay, Dios mío. And I still owe her ninety thousand. I was going to pay her first, the minute we had anything.
     리타: 아이고, 세상에. 그리고 아직 9만이나 못 줬는데. 돈 생기면 제일 먼저 걔부터 주려고 했는데.
@@ -162,7 +162,7 @@
     이선: 그건… 다음에 얘기할게요.
 
 050. MAYA: Convenient.
-    마야: 편리하네요.
+    마야: 참 편하시네요.
 
 051. LEO: Guys, her post just went up. "New chapter. New home." With a Vanta tag, obviously.
     레오: 저기요, 방금 사샤 게시물 올라왔어요. "새 챕터. 새 집." 당연히 반타 태그까지.
@@ -186,7 +186,7 @@
     이선: 좋아. 반타에 갈게요.
 
 058. MAYA: To do what? Beg?
-    마야: 가서 뭐 하게요? 빌게요?
+    마야: 가서 뭐 하게요? 빌러 가요?
 
 059. ETHAN: To look Claire in the eye. She called Sasha the day after Dad's stroke, and if she's going to do something like that, I want her to explain it to my face.
     이선: 클레어 눈을 보려고요. 아버지 쓰러진 다음 날 사샤한테 전화했대요. 그런 짓을 할 거면 내 앞에서 직접 설명하게 하고 싶어요.
@@ -347,8 +347,8 @@
 111. MAYA: I'll do it. Somebody has to take her down from the board, and I'd rather it be someone who actually liked her than someone who's just angry.
     마야: 제가 할게요. 누군가는 보드에서 사샤를 내려야 하니까, 그냥 화난 사람보다는 사샤를 진짜 좋아했던 사람이 하는 게 나아요.
 
-112. LEO: Seven years of Sasha on that board. Feels like the end of an era.
-    레오: 7년 동안 저 보드에 사샤가 있었는데. 한 시대가 끝나는 느낌이에요.
+112. LEO: Eleven years of Sasha on that board. Feels like the end of an era.
+    레오: 11년 동안 저 보드에 사샤가 있었는데. 한 시대가 끝나는 느낌이에요.
 
 113. ETHAN: Keep her photo, Maya. Don't throw it away. Put it in Dad's desk drawer, where it's safe.
     이선: 사진은 버리지 마요, 마야. 아버지 책상 서랍에, 안전하게 넣어 둬요.
@@ -369,7 +369,7 @@
     리타: 펜실베이니아에 아는 사람이 누가 있어? 소리 내서 읽어 봐, 아들. 다들 궁금해 죽겠어.
 
 119. ETHAN: "Hi. This is Jules Mercer. From the bus station. I Googled you. You're real."
-    이선: "안녕하세요. 줄스 머서예요. 버스 터미널의. 검색해 봤어요. 진짜 사람이네요."
+    이선: "안녕하세요. 줄스 머서예요. 버스 터미널에서 만난. 검색해 봤어요. 진짜 사람이네요."
 
 120. ETHAN: "My mom wants to meet you. Is Friday okay?"
     이선: "엄마가 만나 보고 싶대요. 금요일 괜찮아요?"

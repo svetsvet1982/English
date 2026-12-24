@@ -135,7 +135,7 @@
     이선: 오늘 렌에 가서 결정한 사람이랑 얘기하고 싶어요. 이걸 그냥 넘어가면 이 동네 클라이언트들이 다 우릴 만만하게 볼 거예요.
 
 041. MAYA: You? Alone? They'll smile, say they're sorry, and show you the door before you've even sat down.
-    마야: 이선 씨가요? 혼자서? 앉기도 전에 웃으면서 미안하다 하고 문 열어 줄걸요.
+    마야: 이선 씨가요? 혼자서? 앉기도 전에 웃으면서 미안하다 하고 내보낼걸요.
 
 042. ETHAN: Probably. So come with me.
     이선: 아마 그렇겠죠. 그러니까 같이 가요.
@@ -144,13 +144,13 @@
     마야: 저요?
 
 044. ETHAN: You've worked with Wren for five years, and they respect you. They don't know me at all, and the little they've heard probably came from Vanta.
-    이선: 렌이랑 5년 동안 일했잖아요. 마야를 존중하고요. 저는 전혀 몰라요. 들은 게 조금 있다면 아마 반타한테서 들었을 거고요.
+    이선: 렌이랑 5년 동안 일했잖아요. 마야를 존중하고요. 저는 전혀 모르고요. 저에 대해 들은 게 조금 있다면 아마 반타한테서 들었을 거예요.
 
 045. MAYA: ...Fine. But I do the talking. You just stand there and look serious.
     마야: …좋아요. 대신 말은 제가 해요. 이선 씨는 그냥 서서 진지한 표정만 짓고요.
 
 046. ETHAN: I can do serious.
-    이선: 진지한 거 할 수 있어요.
+    이선: 진지한 표정쯤은 할 수 있어요.
 
 047. MAYA: We'll see. Leo, hold the phones while we're gone. Rita, keep Jules busy so she doesn't sit there reading comments.
     마야: 두고 보죠. 레오, 우리 없는 동안 전화 받고 있어. 리타, 줄스가 앉아서 댓글만 읽지 않게 좀 바쁘게 해 줘요.
@@ -176,7 +176,7 @@
 054. GRANT: Of course. Maya's been sending us great girls for years. Look, I'm sorry about how things worked out with Jules.
     그랜트: 물론이죠. 마야가 몇 년째 좋은 모델들을 보내 줬죠. 저기, 줄스 일이 그렇게 된 건 미안해요.
 
-055. MAYA: Grant, I'll be direct, because I know you're busy. Jules was first option, since Thursday, and you booked a second option without even picking up the phone to call me.
+055. MAYA: Grant, I'll be direct, because I know you're busy. Jules had been first option since Thursday, and you booked a second option without even picking up the phone to call me.
     마야: 그랜트, 바쁘신 거 아니까 직설적으로 말할게요. 줄스가 목요일부터 1순위 옵션이었는데, 저한테 전화 한 통 없이 2순위를 확정했죠.
 
 056. GRANT: It was a business decision. Kira's more experienced, and we needed someone who wouldn't need much direction.
@@ -293,7 +293,7 @@
 093. ETHAN: You were incredible in there, Maya.
     이선: 아까 정말 대단했어요, 마야.
 
-094. MAYA: I was angry in there. It's different.
+094. MAYA: I was angry in there. That's different.
     마야: 아까는 화가 났던 거예요. 그건 달라요.
 
 095. ETHAN: "He's not going anywhere." You said that. About me.
@@ -345,7 +345,7 @@
     마야: …그래요. 말해 줘서 고마워요. 오늘 두 번째 솔직한 말이네요.
 
 111. ETHAN: So are we good? You and me?
-    이선: 그럼 우리 괜찮은 거예요? 마야랑 나?
+    이선: 그럼 우리 괜찮은 거예요? 마야랑 저?
 
 112. MAYA: We're not "good." We're... better. Don't push it.
     마야: "괜찮은" 건 아니고요. 그냥… 나아진 거예요. 오버하지 마요.
@@ -354,7 +354,7 @@
     이선: 접수.
 
 114. MAYA: Hey. That's my line.
-    마야: 잠깐만요. 그거 내 대사거든요.
+    마야: 저기요. 그거 제 대사거든요.
 
 115. ETHAN: Hold on. It's Hannah. ...Hey, Hannah. What's up?
     이선: 잠깐만요. 해나예요. …어, 해나. 무슨 일이야?

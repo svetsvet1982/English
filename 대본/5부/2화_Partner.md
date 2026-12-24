@@ -35,7 +35,7 @@
 007. ETHAN: No. I mean, okay, Paris made me say it out loud. But the truth is I should've said it a year ago, back when you were holding this place together with tape.
     이선: 아니. 아니, 그래, 파리 때문에 입 밖으로 꺼낸 건 맞아. 근데 사실 1년 전에 했어야 하는 말이야. 네가 이 회사를 테이프로 겨우 붙잡고 있던 그때.
 
-008. MAYA: This spring I quit, remember? Or did you conveniently forget that part?
+008. MAYA: I quit this spring, remember? Or did you conveniently forget that part?
     마야: 올봄엔 내가 그만뒀잖아, 기억 안 나? 아니면 그 부분은 편하게 잊어버렸어?
 
 009. ETHAN: I remember. You quit because I made a bad call and didn't listen to you, even though you told me exactly what would happen.
@@ -123,7 +123,7 @@
     샐: 좋은 아침, 마야. 늘 먹던 걸로?
 
 037. MAYA: The usual, Sal. And whatever Rita's having.
-    마야: 늘 먹던 거요, 샐. 그리고 리타 거는 리타 먹는 걸로요.
+    마야: 늘 먹던 거요, 샐. 그리고 리타 드실 것도요.
 
 038. RITA: Bacon, egg, and cheese. Salt, pepper, ketchup. And you're paying, apparently.
     리타: 베이컨 에그 앤 치즈. 소금, 후추, 케첩. 그리고 보아하니 네가 사는 거고.
@@ -141,7 +141,7 @@
     리타: 아이, 디오스 미오. 샐! 샐, 들었어?
 
 043. SAL: I heard. The whole block heard. Congratulations, kid.
-    샐: 들었어요. 온 동네가 다 들었어. 축하해, 아가씨.
+    샐: 들었어. 온 동네가 다 들었어. 축하해, 아가씨.
 
 044. MAYA: I didn't say yes yet, Sal. Keep it down, please.
     마야: 아직 예스 안 했어요, 샐. 제발 목소리 좀 낮춰요.
@@ -159,7 +159,7 @@
     리타: 파리 때문일 수도 있지. 근데 옳은 일일 수도 있고. 둘 다 사실일 수 있어, 얘. 내가 겪어 보니 대개는 둘 다 사실이더라.
 
 049. MAYA: My mom's been a nurse at Elmhurst for thirty years. She's worked every holiday and every double shift they gave her, and nobody ever offered her a piece of the hospital.
-    마야: 우리 엄마는 엘름허스트 병원 간호사로 30년 일했어요. 명절마다, 맡겨진 이중 근무마다 다 했는데, 아무도 병원 지분 같은 거 준 적 없어요.
+    마야: 우리 엄마는 엘름허스트 병원 간호사로 30년 일했어요. 명절 근무든 연속 근무든 시키는 대로 다 했는데, 아무도 병원 지분 같은 거 준 적 없어요.
 
 050. RITA: So take it for her too. And let me tell you something. You know what Walter offered me back in 2001?
     리타: 그럼 엄마 몫까지 받아. 그리고 내가 하나 말해 줄게. 2001년에 월터가 나한테 뭘 제안했는지 알아?
@@ -183,10 +183,10 @@
     리타: 읽어. 샐, 라디오 좀 줄여 줘.
 
 057. SAL: It's the Mets game recap. Trust me, it's already depressing enough without the volume.
-    샐: 메츠 경기 요약이에요. 믿어요, 볼륨 없어도 충분히 우울해.
+    샐: 메츠 경기 요약이야. 내 말 믿어, 볼륨 없어도 충분히 우울해.
 
 058. MAYA: Number one. Fair Book goes in the partnership agreement. In writing. Forever, so nobody can quietly change it later.
-    마야: 첫째. 페어 북을 파트너 계약서에 넣는다. 글로. 영원히. 나중에 아무도 몰래 못 바꾸게.
+    마야: 첫째. 페어 북을 파트너 계약서에 넣는다. 서면으로. 영원히. 나중에 아무도 몰래 못 바꾸게.
 
 059. RITA: Good. Next.
     리타: 좋아. 다음.
@@ -273,7 +273,7 @@
     해나: 올봄에 두 달 나갔었잖아, 오빠. 좋든 싫든 그건 기록에 남아 있어.
 
 087. MAYA: And I came back when you were drowning, when nobody else would've picked up the phone. That's on the record too, if you look.
-    마야: 그리고 당신네가 물에 빠졌을 때, 아무도 전화 안 받았을 그때 돌아왔죠. 찾아보면 그것도 기록에 있어요.
+    마야: 그리고 다들 물에 빠져 허우적댈 때, 아무도 전화 안 받았을 그때 돌아왔죠. 찾아보면 그것도 기록에 있어요.
 
 088. HANNAH: Okay. Let's meet halfway. We count your past years, which means there's no cliff, and fifty percent vests on day one. That's already generous.
     해나: 좋아. 중간에서 만나자. 지난 근속을 인정할게. 그러니까 클리프는 없고, 첫날 50퍼센트 베스팅. 그것만 해도 후한 거야.
@@ -354,7 +354,7 @@
     마야: 악수해. 근데 이선, 확실히 해 두자면, 이렇다고 내가 네 말에 더 동의하겠다는 뜻은 아니야.
 
 114. ETHAN: God, I hope not. Then what would I need you for?
-    이선: 제발 그러지 마. 그럼 내가 널 왜 필요로 하겠어?
+    이선: 제발 그러지 마. 그럼 네가 왜 필요하겠어?
 
 115. RITA: Ethan, your phone. It's buzzing. It's been buzzing.
     리타: 이선, 전화. 울리잖아. 아까부터 울렸어.
@@ -368,8 +368,8 @@
 118. ETHAN: Claire. What do you want?
     이선: 클레어. 원하는 게 뭐예요?
 
-119. CLAIRE: Lunch. Tomorrow. Just the two of us, somewhere quiet. I have an offer you should hear before Paris does, and before you make any promises you can't keep.
-    클레어: 점심. 내일. 우리 둘만, 조용한 데서. 파리보다 먼저, 그리고 네가 못 지킬 약속을 하기 전에 들어야 할 제안이 있어.
+119. CLAIRE: Lunch. Tomorrow. Just the two of us, somewhere quiet. I have an offer you should hear before you answer Paris, and before you make any promises you can't keep.
+    클레어: 점심. 내일. 우리 둘만, 조용한 데서. 파리에 대답하기 전에, 그리고 네가 못 지킬 약속을 하기 전에 들어야 할 제안이 있어.
 
 120. MAYA: Ethan? Who was that? Why do you look like you just saw a ghost?
     마야: 이선? 누구였어? 왜 귀신이라도 본 표정이야?
