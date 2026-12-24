@@ -86,13 +86,13 @@
 024. JULES: That's not what I meant, Maya. I meant... by myself. Without any of you.
     줄스: 그런 뜻이 아니었어요, 마야 언니. 제 말은… 혼자라는 거요. 여러분 아무도 없이.
 
-025. ETHAN: Hey. Before we go on, can I say something about page twenty-one first?
+025. ETHAN: Hey. Before we go on, can I say something about page twenty-one?
     이선: 저기. 넘어가기 전에, 21페이지 얘기 먼저 해도 될까?
 
 026. HANNAH: Go ahead. It's your favorite page. You've read it about twenty times.
     해나: 해. 네가 제일 좋아하는 페이지잖아. 한 스무 번은 읽었지.
 
-027. ETHAN: Page twenty-one says Hale Models remains your mother agency. For the whole term, which means every booking, every payment, and every problem still goes through us.
+027. ETHAN: Page twenty-one says Hale Models remains your mother agency for the whole term, which means every booking, every payment, and every problem still goes through us.
     이선: 21페이지에는 헤일 모델스가 계약 기간 내내 네 마더 에이전시로 남는다고 돼 있어. 모든 부킹, 모든 지급, 모든 문제가 여전히 우리를 거친다는 뜻이야.
 
 028. JULES: What does that actually mean? In normal words, please.
@@ -117,7 +117,7 @@
     이선: 언제든.
 
 035. JULES: Do you want me to sign? Like, for Hale? Because I know what that money means for everybody here, after this year, and I don't want to be the reason things go wrong.
-    줄스: 제가 사인하길 원해요? 헤일을 위해서요? 올해 일을 겪고 나서 그 돈이 여기 다들한테 어떤 의미인지 알거든요. 저 때문에 일이 틀어지는 건 싫어요.
+    줄스: 제가 사인하길 원해요? 헤일을 위해서요? 올해 일을 겪고 나서 그 돈이 여기 모두한테 어떤 의미인지 알거든요. 저 때문에 일이 틀어지는 건 싫어요.
 
 036. ETHAN: Jules. Look at me. It's your call. Not mine, not Hale's. Yours. If I'd wanted a model who signs whatever I put in front of her, I wouldn't have handed you my card at Port Authority.
     이선: 줄스. 날 봐. 네가 정하는 거야. 내가 아니라, 헤일도 아니라. 네가. 내가 내미는 건 뭐든 사인하는 모델을 원했다면, 포트 오소리티에서 너한테 명함을 주지 않았을 거야.
@@ -192,7 +192,7 @@
     줄스: 저예요. 소 얘기 죄송해요.
 
 060. CELINE: Don't be sorry. Inès watched your video eleven times, which she has never done for anyone. Then she sang "Jolene" in the office, in front of the whole team.
-    셀린: 죄송할 거 없어요. 이네스가 당신 영상을 열한 번 봤어요. 누구한테도 그런 적 없는데. 그러고는 팀 전체 앞에서 사무실에서 "졸린"을 불렀죠.
+    셀린: 죄송할 거 없어요. 이네스가 당신 영상을 열한 번 봤어요. 누구한테도 그런 적 없는데. 그러고는 사무실에서 팀 전원이 보는 앞에서 "졸린"을 불렀죠.
 
 061. JULES: Really? Is that... normal?
     줄스: 진짜요? 그거… 정상이에요?
@@ -200,7 +200,7 @@
 062. CELINE: Not for Inès, no. Inès does not sing, not even at Christmas parties. That is why we chose you.
     셀린: 이네스한테는 아니죠. 이네스는 노래를 안 해요. 크리스마스 파티에서도요. 그래서 당신을 고른 거예요.
 
-063. CELINE: The other girls were beautiful, of course. But you were beautiful, and you told the truth without trying to impress us, which in our business is much more rare than beauty.
+063. CELINE: The other girls were beautiful, of course. But you were beautiful, and you told the truth without trying to impress us, which in our business is much rarer than beauty.
     셀린: 물론 다른 후보들도 아름다웠어요. 근데 당신은 아름다웠고, 우리한테 잘 보이려 애쓰지 않고 진실을 말했죠. 우리 업계에선 그게 아름다움보다 훨씬 더 드물거든요.
 
 064. MAYA: She does that. It's a problem sometimes. Not today.
@@ -311,7 +311,7 @@
 099. MR. GOLDBERG: Walter. Look at you. Riding in style.
     골드버그: 월터. 이 사람 좀 보게. 폼 나게 타고 왔네.
 
-100. WALTER: Sol. You fixed the elevator. I asked you for thirty-one years, and you wait until I'm in a wheelchair.
+100. WALTER: Sol. You fixed the elevator. I asked you for thirty-one years, and you waited until I was in a wheelchair.
     월터: 솔. 엘리베이터 고쳤네. 31년을 부탁했는데, 내가 휠체어 타고 나서야 고치냐.
 
 101. MR. GOLDBERG: You never asked nicely.
@@ -344,7 +344,7 @@
 110. WALTER: In '96, we had a fax machine and nerve. Tonight, we got a roof, and a board that's almost full, and all of you, which is more than I ever hoped for.
     월터: 96년엔 팩스 한 대랑 배짱뿐이었지. 오늘 밤엔 옥상도 있고, 거의 다 찬 보드도 있고, 너희 모두가 있다. 내가 바랐던 것보다 훨씬 많아.
 
-111. WALTER: And my son, who made some bad plays this year, I won't lie. But he also made some very good ones, and he made them when it counted.
+111. WALTER: And my son. I won't lie, he made some bad plays this year. But he also made some very good ones, and he made them when it counted.
     월터: 그리고 내 아들. 거짓말 안 하마, 올해 작전 몇 개는 망쳤지. 근데 몇 개는 아주 잘 짰고, 그것도 중요한 순간에 잘 짰다.
 
 112. ETHAN: Thanks, Dad. I think.
