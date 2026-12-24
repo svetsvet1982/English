@@ -142,7 +142,7 @@
     소피아: 그레이스, 한 장짜리 팩트 시트요. 왼쪽엔 주장, 오른쪽엔 사실, 옆에 서류 번호.
 
 043. GRACE: One page. Ironic, but fine. Claim one, the "Osei household" owed the taxes. False. The lien was against Kwame as an officer of his company. It attached to the house because the house is jointly owned. Document seven.
-    그레이스: 한 장. 아이러니하지만 좋아요. 주장 하나, "오세이 가구"가 세금을 체납했다. 거짓. 유치권은 회사 임원인 콰메 앞으로 걸렸어요. 집이 공동 명의라 집에 걸린 거고요. 서류 7번.
+    그레이스: 한 장. 아이러니하지만 좋아요. 주장 하나, "오세이 가구"가 세금을 체납했다. 거짓. 압류는 회사 임원인 콰메 앞으로 걸렸어요. 집이 공동 명의라 집에 걸린 거고요. 서류 7번.
 
 044. GRACE: Claim two, silent partner. False. Her name appears on zero corporate filings. Documents two through four.
     그레이스: 주장 둘, 숨은 동업자. 거짓. 법인 서류에 이름이 한 번도 안 나와요. 서류 2번부터 4번.
@@ -355,7 +355,7 @@
     오언: 사과 아니야. 약속이야. 다음에 이야기가 우리 달력을 안 기다려 준다고 말하면, 처음 말할 때 들을게.
 
 114. SOFIA: I'll hold you to that. And Owen, you were half right. If we'd released it in March, the first thing people learned about her would have been a tax lien. You just didn't count on someone like Vic.
-    소피아: 그 약속 지키게 할 거예요. 그리고 오언, 반은 맞았어요. 3월에 공개했으면 사람들이 그녀에 대해 처음 알게 된 게 세금 유치권이었을 거예요. 다만 빅 같은 사람은 계산에 넣지 못했던 거죠.
+    소피아: 그 약속 지키게 할 거예요. 그리고 오언, 반은 맞았어요. 3월에 공개했으면 사람들이 그녀에 대해 처음 알게 된 게 세금 압류였을 거예요. 다만 빅 같은 사람은 계산에 넣지 못했던 거죠.
 
 115. OWEN: I should have. I know exactly how she thinks. She waits for the moment when the truth costs you the most, and that's when she spends it.
     오언: 넣었어야 했어. 그녀가 어떻게 생각하는지 정확히 아는데. 진실이 가장 비싸지는 순간을 기다렸다가, 바로 그때 써먹는 사람이야.

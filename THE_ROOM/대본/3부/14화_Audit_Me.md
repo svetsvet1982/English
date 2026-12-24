@@ -9,7 +9,7 @@
 > - 난이도: B1–B2+ · 턴 수: 120
 > - 이번 화의 비즈니스 포인트: 후보 검증(vetting), 자체 취약점 감사, 공개 원칙, 기회비용과 커리어 전환
 > - 이번 화의 핵심 표현: "vet a candidate", "tax lien", "full disclosure", "throw one's hat in the ring", "long shot", "count me in"
-> - 복선/연결: 콰메 개인 앞 원천징수세 체납 2019년 6만 4,300달러(원청 파산으로 14만 달러 미수), 공동 명의 집에 유치권, 2021년 3월 가산금 포함 7만 1,800달러 완납, 케이트 2021년 재산 공개서 14쪽에 기재 · 콰메가 11개월간 숨김, 케이트는 2020년 재융자 때 은행에서 알게 됨(→4부 5·7화) · 공개 시점은 미정(→4부 5화) · 빅토리아와 리처드 할로런의 점심(→4부 11화) · 회사 잠정 휴업 결정(→4부 14화 오언의 복귀) · 케이트의 부엌(→4부 1화 냅킨 이슈 트리)
+> - 복선/연결: 콰메 개인 앞 원천징수세 체납 2019년 6만 4,300달러(원청 파산으로 14만 달러 미수), 공동 명의 집에 압류, 2021년 3월 가산금 포함 7만 1,800달러 완납, 케이트 2021년 재산 공개서 14쪽에 기재 · 콰메가 11개월간 숨김, 케이트는 2020년 재융자 때 은행에서 알게 됨(→4부 5·7화) · 공개 시점은 미정(→4부 5화) · 빅토리아와 리처드 할로런의 점심(→4부 11화) · 회사 잠정 휴업 결정(→4부 14화 오언의 복귀) · 케이트의 부엌(→4부 1화 냅킨 이슈 트리)
 
 ---
 
@@ -145,7 +145,7 @@
     자말: 조세 영장이 뭐예요? 누가 체포되는 것 같은데요.
 
 044. GRACE: Nobody gets arrested. If you don't pay state taxes, the state files a warrant that works as a tax lien, a legal claim on your property. This one attached to their house.
-    그레이스: 아무도 체포 안 돼. 주 세금을 안 내면 주가 영장을 발부하는데, 그게 조세 유치권 역할을 해. 재산에 걸리는 법적 권리지. 이건 두 사람 공동 명의 집에 걸렸어.
+    그레이스: 아무도 체포 안 돼. 주 세금을 안 내면 주가 영장을 발부하는데, 그게 조세 압류 역할을 해. 재산에 걸리는 법적 권리지. 이건 두 사람 공동 명의 집에 걸렸어.
 
 045. SOFIA: Is it public? Could a reporter find it?
     소피아: 그거 공개 기록이에요? 기자가 찾을 수 있어요?
@@ -238,7 +238,7 @@
     케이트: 제일 나쁜 것부터 말해 주세요. 전 늘 학생들한테 제일 큰 실수부터 확인하게 했어요.
 
 075. GRACE: The worst thing is the 2019 tax lien. Sixty-four thousand three hundred, paid in 2021, on page fourteen of your own disclosure. It will be found.
-    그레이스: 제일 나쁜 건 2019년 조세 유치권이에요. 6만 4,300달러, 2021년 납부, 의원님 본인 재산 공개서 14쪽에 있어요. 반드시 발견될 거예요.
+    그레이스: 제일 나쁜 건 2019년 조세 압류예요. 6만 4,300달러, 2021년 납부, 의원님 본인 재산 공개서 14쪽에 있어요. 반드시 발견될 거예요.
 
 076. KATE: I know. I put it there. What isn't on page fourteen is that Kwame kept it from me for eleven months.
     케이트: 알아요. 제가 거기 적었으니까요. 14쪽에 없는 건, 콰메가 11개월 동안 저한테 숨겼다는 사실이에요.
@@ -259,7 +259,7 @@
     소피아: 의심스러울 정도로 깨끗하세요.
 
 082. KATE: What do you recommend about the lien?
-    케이트: 유치권은 어떻게 하라고 권하시겠어요?
+    케이트: 압류는 어떻게 하라고 권하시겠어요?
 
 083. OWEN: Full disclosure. If you run, you tell it yourself, completely, before anyone else can. When and how is a campaign decision, but hiding it can't be one of the options.
     오언: 완전한 공개요. 출마하신다면 다른 누구보다 먼저 직접, 남김없이 말하세요. 언제 어떻게 할지는 캠프가 정할 일이지만, 숨기는 건 선택지에 있으면 안 돼요.
@@ -383,7 +383,7 @@
 - **vet a candidate** — 후보를 검증하다 / 수의사 비유 (012–014)
 - **back room** — 밀실 (012, 015)
 - **I'd expect nothing less.** — 그 이하는 기대도 안 해요, 당연히 그래야죠 (029)
-- **tax lien** — 조세 유치권. 세금을 낼 때까지 재산에 걸리는 법적 권리 (043–044, 075)
+- **tax lien** — 세금 압류(조세 담보권). 체납 세금을 낼 때까지 정부가 재산에 거는 법적 권리 (043–044, 075)
 - **hold a grudge** — 뒤끝이 있다, 앙심을 품다 (072)
 - **full disclosure** — 완전한 공개 (083)
 - **throw one's hat in the ring** — 출마를 선언하다, 경쟁에 뛰어들다 (087–089)

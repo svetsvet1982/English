@@ -118,10 +118,10 @@
     소피아: 다들 이게 나올 줄 알았잖아요. 누가 소리 내서 말해 줘요. 다 같이 같은 사실을 놓고 보게요.
 
 035. GRACE: In 2019, Kwame's company owed the state sixty-four thousand three hundred dollars in withholding taxes. The state filed a tax lien against him personally, and because the house is in both their names, it attached to the house.
-    그레이스: 2019년에 콰메의 회사가 주정부에 원천징수세 6만 4,300달러를 체납했어요. 주정부가 콰메 개인 앞으로 세금 유치권을 걸었는데, 집이 두 사람 공동 명의라 집에도 걸렸죠.
+    그레이스: 2019년에 콰메의 회사가 주정부에 원천징수세 6만 4,300달러를 체납했어요. 주정부가 콰메 개인 앞으로 세금 압류를 걸었는데, 집이 두 사람 공동 명의라 집에도 걸렸죠.
 
 036. JAMAL: Wait, what's a tax lien, exactly? I know it's bad, but I don't know why.
-    자말: 잠깐, 세금 유치권이 정확히 뭐예요? 나쁜 건 아는데 왜 나쁜지는 몰라요.
+    자말: 잠깐, 세금 압류가 정확히 뭐예요? 나쁜 건 아는데 왜 나쁜지는 몰라요.
 
 037. GRACE: It's a legal claim the government puts on your property when you owe taxes. You can't sell or refinance the house until it's paid. Kwame paid all of it in March 2021, with penalties, seventy-one thousand eight hundred in total.
     그레이스: 세금을 안 내면 정부가 재산에 거는 법적 권리예요. 다 낼 때까지 집을 팔거나 재융자할 수 없죠. 콰메는 2021년 3월에 가산금까지 전부 냈어요. 총 7만 1,800달러요.
@@ -190,13 +190,13 @@
     콰메: 지금? 내 작업장에서?
 
 059. KATE: I want to do it once, honestly, before a reporter does it for us. You didn't tell me about the lien for eleven months. I found out because the bank called about our refinance.
-    케이트: 기자가 대신 해 주기 전에, 한 번은 솔직하게 하고 싶어요. 당신은 유치권 얘기를 11개월 동안 나한테 안 했어요. 재융자 때문에 은행에서 전화가 와서 알게 됐죠.
+    케이트: 기자가 대신 해 주기 전에, 한 번은 솔직하게 하고 싶어요. 당신은 압류 얘기를 11개월 동안 나한테 안 했어요. 재융자 때문에 은행에서 전화가 와서 알게 됐죠.
 
 060. KWAME: I was going to fix it before you ever had to know.
     콰메: 당신이 알게 되기 전에 해결하려고 했어.
 
 061. KATE: I worked in the budget office. I read liens for a living. Do you know what it felt like to find one with my own name on the house?
-    케이트: 나는 예산국에서 일했어요. 유치권 읽는 게 내 직업이었다고요. 우리 집에, 내 이름이 걸린 걸 찾아냈을 때 기분이 어땠는지 알아요?
+    케이트: 나는 예산국에서 일했어요. 압류 기록 읽는 게 내 직업이었다고요. 우리 집에, 내 이름이 걸린 걸 찾아냈을 때 기분이 어땠는지 알아요?
 
 062. KWAME: I know. You told me. You told me for a whole year.
     콰메: 알아. 당신이 말했잖아. 1년 내내 말했지.
@@ -232,7 +232,7 @@
     콰메: 한 명도 빠짐없이. 아무도 안 그만뒀어. 그다음 해에 월급이 늦었을 때도 한 명도.
 
 073. KATE: Kwame, that's the story. Not the lien. The twelve men who stayed.
-    케이트: 콰메, 그게 이야기예요. 유치권이 아니라, 남아 준 열두 명.
+    케이트: 콰메, 그게 이야기예요. 압류가 아니라, 남아 준 열두 명.
 
 074. KWAME: That's not a story. That's just what you do.
     콰메: 그건 이야기가 아니야. 그냥 당연히 하는 거지.
@@ -292,7 +292,7 @@
     자말: 22퍼센트요. 9에서 올랐어요.
 
 093. OWEN: So seventy-eight percent of primary voters still don't know who she is. If we release this today, then for most of the city, the very first thing they ever learn about Kate Osei is that her family had a tax lien.
-    오언: 그러니까 경선 유권자 78퍼센트가 아직 그녀가 누군지 몰라. 오늘 이걸 공개하면, 도시 대부분에게 케이트 오세이에 대해 처음 알게 되는 게 가족의 세금 유치권이 되는 거야.
+    오언: 그러니까 경선 유권자 78퍼센트가 아직 그녀가 누군지 몰라. 오늘 이걸 공개하면, 도시 대부분에게 케이트 오세이에 대해 처음 알게 되는 게 가족의 세금 압류가 되는 거야.
 
 094. SOFIA: Not if we frame it right.
     소피아: 틀을 잘 잡으면 아니죠.
@@ -307,7 +307,7 @@
     오언: 여기선 시기가 전부야. 시의 첫 매칭펀드 지급이 4월 중순에 들어와. 그 돈으로 4월 말에 첫 광고를 내고, 교사이자 감사관으로 케이트를 소개해. 첫 토론은 5월 15일이고.
 
 098. OWEN: By June first, most voters will have met her. Then we tell the lien story ourselves, with documents, with Luis and the men, and with Kwame on camera. By then, it's a chapter in her story, not the first page.
-    오언: 6월 1일쯤이면 유권자 대부분이 그녀를 만났을 거야. 그때 우리가 직접 유치권 이야기를 하는 거지. 서류랑, 루이스와 직원들, 그리고 카메라 앞의 콰메와 함께. 그때쯤이면 첫 페이지가 아니라 그녀 이야기의 한 장이 돼.
+    오언: 6월 1일쯤이면 유권자 대부분이 그녀를 만났을 거야. 그때 우리가 직접 압류 이야기를 하는 거지. 서류랑, 루이스와 직원들, 그리고 카메라 앞의 콰메와 함께. 그때쯤이면 첫 페이지가 아니라 그녀 이야기의 한 장이 돼.
 
 099. SOFIA: And if someone finds it in April?
     소피아: 근데 누가 4월에 찾으면요?
@@ -337,7 +337,7 @@
     소피아: 40퍼센트는 작지 않아요, 오언.
 
 108. OWEN: No. But releasing it now makes it a hundred percent certain that most voters meet her through a tax lien.
-    오언: 그렇지. 하지만 지금 공개하면 유권자 대부분이 세금 유치권으로 그녀를 처음 만나는 게 100퍼센트 확실해져.
+    오언: 그렇지. 하지만 지금 공개하면 유권자 대부분이 세금 압류로 그녀를 처음 만나는 게 100퍼센트 확실해져.
 
 109. KATE: All right. I've heard both sides, and I'd like to hear from the one person who hasn't spoken. Kwame?
     케이트: 좋아요. 양쪽 다 들었고, 아직 말 안 한 한 사람의 얘기를 듣고 싶네요. 콰메?
@@ -382,7 +382,7 @@
 - **opposition research** — 반대 조사. 상대 후보의 과거를 파헤치는 일 (005)
 - **vulnerability study** — 자체 취약점 조사. 적의 눈으로 우리 후보를 먼저 조사하는 것 (007)
 - **skeleton in the closet** — 숨겨 둔 약점, 감추고 싶은 과거 / 39번 항목, 콰메의 체납 기록 (031)
-- **tax lien** — 세금 유치권. 체납 시 정부가 재산에 거는 법적 권리 (035, 036, 037)
+- **tax lien** — 세금 압류(조세 담보권). 체납 시 정부가 재산에 거는 법적 권리 (035, 036, 037)
 - **held in trust** — (남의 돈을) 맡아 두는 / 원천징수세의 성격 (052)
 - **get ahead of the story** — 이야기를 앞질러 가다, 먼저 공개해 주도권을 잡다 (088)
 - **inoculate** — (나쁜 소식에) 미리 면역시키다, 예방접종하다 (089)
