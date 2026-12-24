@@ -132,8 +132,8 @@
 039. BRANDON: And the person who's teaching them?
     브랜던: 그럼 가르치는 사람은?
 
-040. JENNY: Sits next to them. That's how I learned. Zoe sat three desks away and came over every time I was stuck.
-    제니: 그 옆에 앉아. 나도 그렇게 배웠어. 조이가 세 자리 떨어져 앉아서 내가 막힐 때마다 와 줬잖아.
+040. JENNY: Sits next to them and shows them the ropes. That's how I learned. Zoe sat three desks away and came over every time I was stuck.
+    제니: 그 옆에 앉아서 요령을 가르쳐 줘. 나도 그렇게 배웠어. 조이가 세 자리 떨어져 앉아서 내가 막힐 때마다 와 줬잖아.
 
 041. ZOE: I'm still three desks away. Customer Insights Lead. Full time. With a raise that someone made sure was fair.
     조이: 난 아직도 세 자리 떨어져 있어. 고객 인사이트 리드. 전일제. 누가 공정한지 확인해 준 연봉 인상까지.
@@ -147,8 +147,8 @@
 044. JENNY: Her badge didn't work. She held her coffee with both hands. She said sorry three times in the lobby.
     제니: 출입증이 안 됐어요. 커피를 두 손으로 들고 있었고. 로비에서 세 번 죄송하다고 했어요.
 
-045. ZOE: Oh, I love her already. I'm starting a new count.
-    조이: 아, 벌써 좋다. 새 집계 시작해야겠다.
+045. ZOE: Oh, I love her already. Full circle. I'm starting a new count.
+    조이: 아, 벌써 좋다. 한 바퀴 돌아 제자리네. 새 집계 시작해야겠다.
 
 046. JENNY: Okay, everyone. Welcome to the Fig room. Mia, this is your team. Brandon Pierce, Associate Manager. Routes and new accounts. Zoe Martinez, Customer Insights Lead.
     제니: 자, 여러분. 피그 회의실에 온 걸 환영해요. 미아, 이쪽이 미아 팀이에요. 브랜던 피어스, 어소시에이트 매니저. 배송 경로랑 신규 거래처. 조이 마르티네스, 고객 인사이트 리드.
@@ -225,8 +225,8 @@
 070. MIA: You're giving me this? Your first notebook?
     미아: 이걸 저한테 주신다고요? 첫 수첩을요?
 
-071. JENNY: It's full. Every word I didn't know. Every name. Every rule. The pallet. The SKU. Hector, Gus, Kayla, Rosa. It helped me. Now it should help you.
-    제니: 꽉 찼어요. 제가 몰랐던 모든 단어. 모든 이름. 모든 규칙. 팰릿. SKU. 엑토르 씨, 거스 씨, 케일라, 로사 씨. 저를 도와줬어요. 이제 미아를 도와야죠.
+071. JENNY: It's full. Every word I didn't know. Every name. Every rule. The pallet. The SKU. Hector, Gus, Kayla, Rosa. It helped me. Now I'm paying it forward.
+    제니: 꽉 찼어요. 제가 몰랐던 모든 단어. 모든 이름. 모든 규칙. 팰릿. SKU. 엑토르 씨, 거스 씨, 케일라, 로사 씨. 저를 도와줬어요. 이제 제가 받은 걸 미아한테 돌려줄 차례예요.
 
 072. MIA: Who's Kayla?
     미아: 케일라가 누구예요?
@@ -385,14 +385,14 @@
 - **exaggerate** — 과장하다 (028)
 - **for as long as it takes** — 얼마가 걸리든 (030)
 - **Welcome aboard.** — 입사 환영해요 (033)
-- **show someone the ropes** — ~에게 일을 가르쳐 주다 (전반)
-- **pay it forward** — 받은 도움을 다른 사람에게 갚다 (전반)
+- **show someone the ropes** — ~에게 일의 요령을 가르쳐 주다 (040)
+- **full circle** — 한 바퀴 돌아 제자리로 (045)
 - **job posting** — 채용 공고 (054)
+- **pay it forward** — 받은 도움을 다른 사람에게 갚다 (071)
 - **Don't be afraid to ask.** — 질문하는 걸 두려워하지 마 (076)
 - **circle back** — 나중에 다시 얘기하다 / 이 팀에선 "날짜를 정한 진짜 나중" (082~084)
 - **Bottom line?** — 결론은? (085~088)
 - **Don't count the years. Count the people you fed.** — 햇수를 세지 말고 먹인 사람을 세라 / 매기 어머니의 말 (105)
-- **full circle** — 한 바퀴 돌아 제자리로 (전반)
 - **Okay. We can do this.** — 좋아. 우리가 할 수 있어 (120)
 
 ## 직장 생존 팁 (낭독하지 않음)

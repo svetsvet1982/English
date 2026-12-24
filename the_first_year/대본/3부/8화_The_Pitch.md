@@ -192,8 +192,8 @@
 059. HOWARD: But I'll tell you what I'll ask. Everyone knows I'll ask it. "What's the margin?" Have an answer.
     하워드: 근데 내가 뭘 물어볼지는 말해 줄게요. 다들 내가 그걸 물을 거라는 거 알아요. "마진은요?" 대답을 준비해 둬요.
 
-060. BRANDON: Okay. I'm Maggie. I'm Howard. I'm Frank. I'm all three. Go. Ten minutes. I'm going to poke holes in it.
-    브랜던: 좋아. 내가 매기야. 내가 하워드야. 내가 프랭크야. 셋 다야. 시작해. 10분. 구멍을 다 찔러 볼 거야.
+060. BRANDON: Okay. I'm Maggie. I'm Howard. I'm Frank. All three. Ten minutes. First question: what problem are you solving? Go. I'm going to poke holes in it.
+    브랜던: 좋아. 내가 매기야. 내가 하워드야. 내가 프랭크야. 셋 다. 10분. 첫 질문: 어떤 문제를 해결하려는 거야? 시작해. 구멍을 다 찔러 볼 거야.
 
 061. JENNY: Poke holes in it. Find the weak parts. Okay. Here's my pitch.
     제니: 구멍 찌르기. 약한 부분 찾기. 좋아. 내 피치야.
@@ -213,8 +213,8 @@
 066. JENNY: You're right. Real numbers. Okay. Next part. The value proposition. Why would anyone buy it?
     제니: 맞아. 진짜 숫자. 좋아. 다음. 가치 제안. 누가 왜 살까?
 
-067. BRANDON: I'm Maggie now. "Why would a hospital pay for granola?"
-    브랜던: 이제 나 매기야. "병원이 왜 그래놀라에 돈을 내요?"
+067. BRANDON: I'm Maggie now. "So your target customer is the hospital? Why would a hospital pay for granola?"
+    브랜던: 이제 나 매기야. "그러니까 목표 고객이 병원이라고요? 병원이 왜 그래놀라에 돈을 내요?"
 
 068. JENNY: Because hungry nurses make mistakes. Because tired staff quit. Hospitals spend a lot of money replacing nurses who quit. A box of healthy food in the break room costs less than one nurse leaving.
     제니: 배고픈 간호사는 실수를 하니까요. 지친 직원은 그만두니까요. 병원은 그만둔 간호사를 대체하는 데 큰돈을 써요. 휴게실의 건강한 음식 상자는 간호사 한 명이 떠나는 것보다 싸요.
@@ -273,11 +273,11 @@
 086. JENNY: Okay. I'll think about it.
     제니: 알았어. 생각해 볼게.
 
-087. BRANDON: You have one week. And Jenny? It's a really good idea. I mean it. That's why I'm being so mean.
-    브랜던: 일주일 남았어. 그리고 제니? 진짜 좋은 아이디어야. 진심이야. 그래서 이렇게 못되게 구는 거야.
+087. BRANDON: You have one week. Rehearse it every night. And Jenny? It's a really good idea. I mean it. That's why I'm being so mean.
+    브랜던: 일주일 남았어. 매일 밤 리허설해. 그리고 제니? 진짜 좋은 아이디어야. 진심이야. 그래서 이렇게 못되게 구는 거야.
 
-088. OWEN: Okay. Show me your slide. Just one. Maggie said one page.
-    오웬: 좋아요. 슬라이드 보여 줘요. 딱 한 장. 매기 대표님이 한 장이라고 했잖아요.
+088. OWEN: Okay. Show me your pitch deck. Just one slide, right? Maggie said one page.
+    오웬: 좋아요. 피치 덱 보여 줘요. 슬라이드 딱 한 장 맞죠? 매기 대표님이 한 장이라고 했잖아요.
 
 089. JENNY: Here. Be honest.
     제니: 여기요. 솔직하게 말해요.
@@ -288,8 +288,8 @@
 091. JENNY: That's literally what I just said.
     제니: 방금 내가 그 말 했잖아요.
 
-092. OWEN: Right. Okay. It's full of words. Six boxes of text. Market size, margin, pilot, delivery, cost. It looks like a homework assignment. Nobody will remember it.
-    오웬: 그렇죠. 좋아요. 글자로 꽉 찼어요. 글 상자 여섯 개. 시장 규모, 마진, 시범 사업, 배송, 비용. 숙제처럼 보여요. 아무도 기억 못 할 거예요.
+092. OWEN: Right. Okay. It's full of words. Five boxes of text. Market size, margin, pilot, delivery, cost. It looks like a homework assignment. Nobody will remember it.
+    오웬: 그렇죠. 좋아요. 글자로 꽉 찼어요. 글 상자 다섯 개. 시장 규모, 마진, 시범 사업, 배송, 비용. 숙제처럼 보여요. 아무도 기억 못 할 거예요.
 
 093. JENNY: But all the numbers are important.
     제니: 근데 숫자가 다 중요해요.
@@ -300,8 +300,8 @@
 095. JENNY: Rosa's hands. Shaking at four a.m. Because she hasn't eaten since eleven.
     제니: 로사 씨의 손. 새벽 네 시에 떨리는 손. 밤 열한 시 이후로 아무것도 못 먹어서.
 
-096. OWEN: Then lead with the story. Start with Rosa. Not with Bramble. Not with market size. With one nurse at four a.m.
-    오웬: 그럼 이야기로 시작해요. 로사 씨로 시작해요. 브램블 말고. 시장 규모 말고. 새벽 네 시의 간호사 한 명으로.
+096. OWEN: Then lead with the story. Rosa is your hook. Not Bramble. Not market size. One nurse at four a.m.
+    오웬: 그럼 이야기로 시작해요. 로사 씨가 훅이에요. 브램블 말고. 시장 규모 말고. 새벽 네 시의 간호사 한 명으로.
 
 097. JENNY: What goes on the slide?
     제니: 그럼 슬라이드엔 뭐가 들어가요?
@@ -383,13 +383,19 @@
 - **deadline** — 마감 (002)
 - **pitch** — (아이디어를) 제안하다, 피칭 (009)
 - **night off** — 쉬는 날 밤 (018)
+- **What problem are you solving?** — 어떤 문제를 해결하려는 거야? / 피치의 첫 질문 (060)
 - **value proposition** — 가치 제안(고객이 왜 사야 하는지) (066)
+- **target customer** — 목표 고객 (067)
+- **market size** — 시장 규모 (092, 096)
 - **wellness budget** — (직원) 복지 예산 (040~041)
 - **honor system** — 양심 판매(알아서 돈을 내는 방식) / honor-system snack bar 양심 매점 (042)
 - **pilot** — 시범 사업 (045, 070)
 - **poke holes in (something)** — 약점을 찔러 보다, 허점을 찾다 (060~061)
 - **Prove it.** — 증명해 봐 (069)
 - **That's a hole.** — 그게 허점이야 (079)
+- **rehearse** — 리허설하다, 예행연습하다 (087)
+- **pitch deck** — 피치 덱(발표용 슬라이드 자료) (088)
+- **hook** — 훅(청중을 사로잡는 첫 장면·문장) (096)
 - **Lead with the story.** — 이야기로 시작해라 (096)
 - **Lead with the story. Close with the number.** — 이야기로 시작하고 숫자로 끝내라 / 아빠의 말 (112)
 - **I'm the one who listened.** — 제가 들은 사람입니다 (120)

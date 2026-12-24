@@ -54,8 +54,8 @@
 013. ZOE: "I need you to be reliable." Wow. Okay, boss. I'll be reliable. I'll send the summary by noon.
     조이: "믿을 만한 사람이어야 해요." 와. 알겠습니다, 상사님. 믿을 만한 사람이 될게요. 정오까지 요약 보낼게요.
 
-014. JENNY: Zoe, wait. Please. That's not what I meant.
-    제니: 조이, 잠깐만요. 제발요. 그런 뜻이 아니었어요.
+014. JENNY: Zoe, wait. Please. It's not personal.
+    제니: 조이, 잠깐만요. 제발요. 개인적인 감정으로 하는 말이 아니에요.
 
 015. ZOE: I'm going to my marketing desk. My other half. Where nobody talks to me like that.
     조이: 나 마케팅팀 자리로 갈게. 나머지 절반. 아무도 나한테 그렇게 말 안 하는 데로.
@@ -159,8 +159,8 @@
 048. JENNY: No adjectives. Like my skip-level page.
     제니: 형용사 없이. 스킵 레벨 때 제 문서처럼요.
 
-049. SANDRA: No adjectives. No "unreliable." No "always" or "never." And then the most important part. After the impact, you stop talking. And you ask a question. "What's going on?" And you listen.
-    샌드라: 형용사 없이. "믿을 수 없다" 같은 거 없이. "항상"이나 "절대"도 없이. 그리고 제일 중요한 부분. 영향을 말한 다음엔 말을 멈춰요. 그리고 질문해요. "무슨 일 있어요?" 그리고 들어요.
+049. SANDRA: No adjectives. No "unreliable." No "always" or "never." Address the issue, not the person. And then the most important part. After the impact, you stop talking. And you ask a question. "What's going on?" And you listen.
+    샌드라: 형용사 없이. "믿을 수 없다" 같은 거 없이. "항상"이나 "절대"도 없이. 사람이 아니라 문제를 다뤄요. 그리고 제일 중요한 부분. 영향을 말한 다음엔 말을 멈춰요. 그리고 질문해요. "무슨 일 있어요?" 그리고 들어요.
 
 050. JENNY: And if she doesn't want to talk to me? After this morning?
     제니: 근데 조이가 저랑 얘기하기 싫어하면요? 오늘 아침 일 이후로?
@@ -183,8 +183,8 @@
 056. ZOE: You wanted to walk? Along the river? In ninety-degree heat?
     조이: 걷자고? 강변을? 32도 더위에?
 
-057. JENNY: I didn't want to talk in the office. Not again. Zoe, before anything else, I need to apologize. For yesterday. I mean, this morning. For this morning.
-    제니: 사무실에선 얘기하고 싶지 않았어요. 또 그러긴 싫어서요. 조이, 다른 무엇보다 먼저 사과해야 해요. 어제. 아니, 오늘 아침. 오늘 아침 일에 대해.
+057. JENNY: I didn't want to talk in the office. Not again. Zoe, before anything else, I need to apologize. For yesterday morning. For all of it.
+    제니: 사무실에선 얘기하고 싶지 않았어요. 또 그러긴 싫어서요. 조이, 다른 무엇보다 먼저 사과해야 해요. 어제 아침 일이요. 전부 다요.
 
 058. ZOE: Okay. I'm listening. Go ahead.
     조이: 그래. 듣고 있어. 해 봐.
@@ -291,8 +291,8 @@
 092. JENNY: Caroline told me my job isn't to be the best person on the team. It's to make the team good. You're good when you're presenting the nurses' words. So that's where you should be.
     제니: 캐롤라인이 제 일은 팀에서 제일 잘하는 사람이 되는 게 아니라 팀을 잘하게 만드는 거래요. 조이는 간호사들 말을 전할 때 제일 잘해요. 그러니까 조이는 거기 있어야죠.
 
-093. ZOE: Jenny. This morning, you sounded like Todd.
-    조이: 제니. 오늘 아침엔 토드처럼 들렸어.
+093. ZOE: Jenny. Yesterday, you sounded like Todd.
+    조이: 제니. 어제는 토드처럼 들렸어.
 
 094. JENNY: I know. Brandon told me.
     제니: 알아요. 브랜던이 말해 줬어요.
@@ -348,8 +348,8 @@
 111. CARMEN: That's my daughter. Stubborn, like her abuela. Jenny, are you giving her too much work?
     카르멘: 그게 내 딸이야. 할머니 닮아서 고집이 세. 제니, 너 걔한테 일 너무 많이 주니?
 
-112. JENNY: I was. I didn't know. Starting today, she comes in at ten. And our intern is doing the photos. And she keeps the part she loves.
-    제니: 그랬어요. 몰랐어요. 오늘부터 열 시에 출근해요. 그리고 사진은 인턴이 찍고요. 그리고 조이가 좋아하는 일은 계속해요.
+112. JENNY: I was. I didn't know. Starting Tuesday, she comes in at ten. And our intern is doing the photos. And she keeps the part she loves.
+    제니: 그랬어요. 몰랐어요. 화요일부터 열 시에 출근해요. 그리고 사진은 인턴이 찍고요. 그리고 조이가 좋아하는 일은 계속해요.
 
 113. CARMEN: Good girl. Abuela says you're coming for the Fourth of July? On the roof in Astoria?
     카르멘: 착하다. 할머니가 그러는데 독립기념일에 온다며? 아스토리아 옥상에?
@@ -372,8 +372,8 @@
 119. JENNY: Thank you for telling me. Rule one.
     제니: 말해 줘서 고마워요. 규칙 하나.
 
-120. ZOE: Rule one. Bad news the same day. Even when you're stubborn. Okay. See you Monday. At ten.
-    조이: 규칙 하나. 나쁜 소식은 그날. 고집이 세도. 좋아. 월요일에 봐. 열 시에.
+120. ZOE: Rule one. Bad news the same day. Even when you're stubborn. Okay. See you Tuesday. At ten.
+    조이: 규칙 하나. 나쁜 소식은 그날. 고집이 세도. 좋아. 화요일에 봐. 열 시에.
 
 ---
 
@@ -382,10 +382,12 @@
 - **I'm stuck.** — 막혔어요 (001)
 - **can't make it** — (약속에) 못 가다 (005)
 - **mess up** — 망치다 (019)
+- **It's not personal.** — 개인적인 감정이 아니에요 (014)
 - **Praise in public. Feedback in private.** — 칭찬은 공개적으로, 피드백은 따로 (039)
 - **constructive feedback** — 건설적인 피드백 (045)
 - **SBI (Situation, Behavior, Impact)** — 상황·행동·영향으로 피드백하는 틀 (045~049)
 - **What's going on?** — 무슨 일 있어요? (049, 066)
+- **address the issue** — (사람이 아니라) 문제를 다루다 (049)
 - **I should have asked first.** — 먼저 물어봤어야 했어요 (061)
 - **drown** — (일에) 가라앉다, 파묻히다 (073)
 - **How can I support you?** — 제가 어떻게 도울 수 있을까요? (078)

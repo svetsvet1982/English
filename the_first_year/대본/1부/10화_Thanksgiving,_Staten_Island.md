@@ -114,8 +114,8 @@
 033. JENNY: I don't know. That's the problem. Some days I love it. Like the day in Brooklyn in the rain, or the day Hector said yes. And some days I hate it so much I can't breathe.
     제니: 모르겠어요. 그게 문제예요. 어떤 날은 너무 좋아요. 비 오던 날 브루클린이나, 엑토르가 승낙한 날처럼요. 근데 어떤 날은 숨을 못 쉴 정도로 싫어요.
 
-034. ZOE: That's not a reason to quit. That's a reason to eat pernil. We're almost there. Brace yourself.
-    조이: 그건 그만둘 이유가 아니야. 페르닐 먹을 이유지. 거의 다 왔어. 마음 단단히 먹어.
+034. ZOE: That's not a reason to quit. That's just a rough patch. And rough patches need pernil. We're almost there. Brace yourself.
+    조이: 그건 그만둘 이유가 아니야. 그냥 힘든 시기일 뿐이지. 힘든 시기엔 페르닐이 약이야. 거의 다 왔어. 마음 단단히 먹어.
 
 035. JENNY: What's pernil?
     제니: 페르닐이 뭐예요?
@@ -386,6 +386,7 @@
 - **I'm not gonna lie.** — 거짓말 안 할게, 솔직히 말하면 (023)
 - **the grind** — 고되고 반복되는 일상, 직장 생활 (026)
 - **homesick** — 집이 그리운, 향수병에 걸린 (027)
+- **rough patch** — (일시적으로) 힘든 시기, 고비 (034)
 - **Brace yourself.** — 마음 단단히 먹어 (034)
 - **What do you do?** — 무슨 일 하세요? / 처음 만난 사람과의 스몰토크 (043)
 - **take someone seriously** — ~를 진지하게 대하다 (046)

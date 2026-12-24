@@ -174,8 +174,8 @@
 053. HOWARD: Some people outside the company want to understand our business very well. They've asked for a lot of data. Every number, every contract, every customer. In finance, we call that due diligence.
     하워드: 회사 밖의 어떤 사람들이 우리 사업을 아주 잘 이해하고 싶어 해요. 자료를 많이 요청했어요. 모든 숫자, 모든 계약, 모든 고객. 재무에선 그걸 실사라고 해요.
 
-054. JENNY: Due diligence. When someone checks everything before they buy something.
-    제니: 실사. 누가 뭘 사기 전에 전부 확인하는 거.
+054. JENNY: Due diligence. Like before an acquisition. When someone checks everything before they buy.
+    제니: 실사. 인수하기 전에 하는 거요. 누가 뭘 사기 전에 전부 확인하는 거.
 
 055. HOWARD: Before they decide anything. I didn't say "buy." You didn't hear "buy."
     하워드: 뭘 결정하기 전에요. 난 "산다"고 안 했어요. 제니도 "산다"는 말 안 들은 거예요.
@@ -391,6 +391,7 @@
 - **read between the lines** — 행간을 읽다, 숨은 뜻을 알아채다 (042)
 - **keep your head down** — 눈에 띄지 않게 조용히 일하다 (044~045)
 - **due diligence** — (인수 전) 실사 (053~054)
+- **acquisition** — (기업) 인수 (054)
 - **round up** — 반올림하다, 숫자를 부풀리다 (063~064)
 - **That's literally the definition of ___.** — 그게 말 그대로 ~의 정의다 (102)
 

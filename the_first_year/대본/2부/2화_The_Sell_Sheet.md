@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Zoe, Todd, Caroline, Owen(화상), Lauren, Nina
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 서로 다른 피드백 정리하기, 외부 업체에 피드백 주기, 판단하고 이유 설명하기
-> - 이번 화의 핵심 표현: "sell sheet", "It's not quite there yet.", "What if we tried—?", "nitpick", "must-have vs. nice-to-have", "round of revisions", "sign off on", "on brand"
+> - 이번 화의 핵심 표현: "sell sheet", "It's not quite there yet.", "What if we tried—?", "nitpick", "must-have / nice-to-have", "round of revisions", "sign off on", "on brand"
 > - 복선/연결: 토드의 "가장 빠르게 성장하는" 주장 → 법무팀이 막음(토드가 검토 없이 밀어붙이는 습관 → 2부 8화 라벨) · 제니가 직접 판단하고 캐롤라인에게 이유를 설명(→리더십의 씨앗) · 오웬과의 거리감 · 크리스마스 귀향(→2부 4화)
 
 ---
@@ -174,8 +174,8 @@
 053. JENNY: Because the product is the star, not the logo. Patty isn't buying Bramble. She already buys Bramble. She's deciding about Fizz. So Fizz should be the biggest thing on the page.
     제니: 주인공은 로고가 아니라 제품이니까요. 패티는 브램블을 사는 게 아니에요. 이미 브램블은 사고 있잖아요. 지금은 피즈를 살지 말지 정하는 거예요. 그러니까 페이지에서 피즈가 제일 커야 해요.
 
-054. CAROLINE: That's a good reason. Send it. And tell Todd yourself. Don't let him find out from Owen.
-    캐롤라인: 좋은 이유예요. 보내요. 그리고 토드한테는 직접 말해요. 오웬한테서 알게 하지 말고.
+054. CAROLINE: That's a good reason. I'll sign off on that. Send it. And tell Todd yourself. Don't let him find out from Owen.
+    캐롤라인: 좋은 이유예요. 그렇게 가는 걸로 승인할게요. 보내요. 그리고 토드한테는 직접 말해요. 오웬한테서 알게 하지 말고.
 
 055. JENNY: Tell Todd myself. Okay.
     제니: 토드한테 직접 말하기. 네.
@@ -183,8 +183,8 @@
 056. CAROLINE: And Jenny? You just did in five minutes what most managers take two weeks to do. Don't tell anyone I said that.
     캐롤라인: 그리고 제니? 대부분의 매니저가 2주 걸려서 하는 일을 방금 5분 만에 했어요. 내가 그 말 했다고 아무한테도 말하지 마요.
 
-057. LAUREN: I'm fine with it. Honestly, I like it better than my brief. The sunsets were for the TV ad, not for Greenway. But can we keep one thing?
-    로런: 난 괜찮아요. 솔직히 내 브리프보다 더 좋아요. 노을은 TV 광고용이었지, 그린웨이용이 아니었어요. 근데 하나만 남길 수 있을까요?
+057. LAUREN: I'm fine with it. Honestly, I like it better than my brief. The sunsets were for the TV ad, not for Greenway. But can I nitpick one thing?
+    로런: 난 괜찮아요. 솔직히 내 브리프보다 더 좋아요. 노을은 TV 광고용이었지, 그린웨이용이 아니었어요. 근데 사소한 거 하나만 짚어도 될까요?
 
 058. JENNY: Sure. What is it?
     제니: 그럼요. 뭐요?
@@ -386,6 +386,8 @@
 - **make a call** — 결정을 내리다 (044, 101)
 - **back someone up** — ~를 지지해 주다 (044)
 - **think out loud** — 생각을 소리 내어 말하다 (045)
+- **sign off on (something)** — (공식적으로) 승인하다 (054)
+- **nitpick** — 사소한 것을 지적하다, 트집 잡다 (057)
 - **on brand** — 브랜드다운, 브랜드 이미지에 맞는 (061)
 - **must-have / nice-to-have** — 필수 항목 / 있으면 좋은 항목 (062~064)
 - **round of revisions** — 수정 한 차례 (064)

@@ -189,11 +189,11 @@
 058. HOWARD: That's a real number. Write both. Sales and profit. Bosses like sales. I like profit. Caroline likes both. What's next?
     하워드: 그게 진짜 숫자예요. 둘 다 써요. 매출이랑 이익. 상사들은 매출을 좋아해요. 난 이익을 좋아하고. 캐롤라인은 둘 다 좋아해요. 다음은요?
 
-059. JENNY: Delgado's Market. A new account from a cold call. They ordered ten boxes, then fifteen, then twenty more after Thanksgiving. That's forty-five boxes in one month.
-    제니: 델가도스 마켓이요. 콜드콜로 딴 신규 거래처예요. 열 상자, 그다음에 열다섯 상자, 추수감사절 후에 스무 상자 더 주문했어요. 한 달에 마흔다섯 상자예요.
+059. JENNY: Delgado's Market. A new account from a cold call. They started with ten boxes, changed it to fifteen that same afternoon, then ordered twenty more after Thanksgiving. That's thirty-five boxes in one month.
+    제니: 델가도스 마켓이요. 콜드콜로 딴 신규 거래처예요. 처음엔 열 상자였는데 그날 오후에 열다섯 상자로 늘렸고, 추수감사절 후에 스무 상자를 더 주문했어요. 한 달에 서른다섯 상자예요.
 
-060. HOWARD: Forty-five boxes. At regular price?
-    하워드: 마흔다섯 상자. 정상가로요?
+060. HOWARD: Thirty-five boxes. At regular price?
+    하워드: 서른다섯 상자. 정상가로요?
 
 061. JENNY: At regular price. No discount.
     제니: 정상가로요. 할인 없이요.
@@ -201,11 +201,11 @@
 062. HOWARD: Then write that. "At full margin." Brandon's deals had twenty percent off. Yours had zero. That's the difference between a real customer and an expensive one.
     하워드: 그럼 그렇게 써요. "정상 마진으로." 브랜던 계약은 20퍼센트 할인이었죠. 제니 씨 건 0이고요. 그게 진짜 고객이랑 비싼 고객의 차이예요.
 
-063. JENNY: It's small, though. Forty-five boxes is only about eleven hundred dollars.
-    제니: 근데 작아요. 마흔다섯 상자면 1,100달러 정도밖에 안 돼요.
+063. JENNY: It's small, though. Thirty-five boxes is only about nine hundred dollars.
+    제니: 근데 작아요. 서른다섯 상자면 900달러 정도밖에 안 돼요.
 
-064. HOWARD: Every big account was small once. Greenway started with three stores in 2014. Write the number. And write that it's growing every week.
-    하워드: 큰 거래처도 다 처음엔 작았어요. 그린웨이도 2014년에 매장 세 곳으로 시작했어요. 숫자 써요. 그리고 매주 늘고 있다고 써요.
+064. HOWARD: Every big account was small once. Greenway started with three stores in 2014. Write the number, and write that it's growing every week. Three months in, and you already have a track record.
+    하워드: 큰 거래처도 다 처음엔 작았어요. 그린웨이도 2014년에 매장 세 곳으로 시작했어요. 숫자 쓰고, 매주 늘고 있다고도 써요. 석 달 만에 벌써 실적이 쌓였잖아요.
 
 065. JENNY: Okay. Third one. The Greenway order with the wrong SKU. That was my mistake. Should I even put it in?
     제니: 좋아요. 세 번째요. SKU가 잘못된 그린웨이 주문이요. 그건 제 실수였어요. 그걸 넣어야 할까요?
@@ -389,6 +389,7 @@
 - **STAR (Situation, Task, Action, Result)** — 성과를 정리하는 틀 (043)
 - **quantify** — 수치로 나타내다 (051~052)
 - **at full margin** — 정상 마진으로, 할인 없이 (062)
+- **track record** — (지금까지 쌓은) 실적, 성과 이력 (064)
 - **areas for improvement** — 개선이 필요한 부분 (068, 101)
 - **team player** — 팀을 위해 일하는 사람 (094)
 - **set the tone** — 분위기를 정하다 (098)

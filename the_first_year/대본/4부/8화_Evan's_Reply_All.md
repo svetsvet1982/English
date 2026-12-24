@@ -195,8 +195,8 @@
 060. CAROLINE: I did teach you that. During the label crisis.
     캐롤라인: 그렇게 가르쳤죠. 라벨 사고 때.
 
-061. JENNY: And Caroline, this was my responsibility. Not Evan's. He's an intern. Eight weeks. I gave him the pricing thread without explaining that the two threads look almost the same. That's on me.
-    제니: 그리고 캐롤라인, 이건 제 책임이에요. 에반 책임이 아니라. 에반은 인턴이에요. 8주 차. 두 스레드가 거의 똑같아 보인다는 설명도 없이 가격 스레드를 줬어요. 그건 제 잘못이에요.
+061. JENNY: And Caroline, this was my responsibility. Not Evan's. He's an intern. Eight weeks in. He's still on the learning curve. I gave him the pricing thread without explaining that the two threads look almost the same. That's on me.
+    제니: 그리고 캐롤라인, 이건 제 책임이에요. 에반 책임이 아니라. 에반은 인턴이에요. 8주 차예요. 아직 배우는 단계예요. 두 스레드가 거의 똑같아 보인다는 설명도 없이 가격 스레드를 줬어요. 그건 제 잘못이에요.
 
 062. CAROLINE: You're taking responsibility for your intern's mistake.
     캐롤라인: 인턴 실수를 자기가 책임지겠다는 거네요.
@@ -246,8 +246,8 @@
 077. HOWARD: Then we're lucky. Most buyers would use it. Jenny, can I talk to Evan? Myself?
     하워드: 그럼 우린 운이 좋네요. 바이어 대부분은 쓸 거예요. 제니, 에반이랑 얘기해도 돼요? 내가 직접?
 
-078. JENNY: Howard, please don't be hard on him. He feels terrible.
-    제니: 하워드, 에반한테 너무 엄하게 하지 말아 주세요. 엄청 괴로워하고 있어요.
+078. JENNY: Howard, please don't be hard on him. Cut him some slack. He feels terrible.
+    제니: 하워드, 에반한테 너무 엄하게 하지 말아 주세요. 좀 봐주세요. 엄청 괴로워하고 있어요.
 
 079. HOWARD: I'm not going to be hard on him. Trust me.
     하워드: 엄하게 안 할 거예요. 날 믿어요.
@@ -282,8 +282,8 @@
 089. EVAN: She won?
     에반: 1등 했어요?
 
-090. HOWARD: First place. I was a calculator. I came in third. My daughter made it. Drink your coffee. And next time, check the "To" line three times. Then send.
-    하워드: 1등. 난 계산기였어요. 3등 했고. 딸이 만들어 줬죠. 커피 마셔요. 그리고 다음엔 "받는 사람" 칸을 세 번 확인해요. 그다음에 보내요.
+090. HOWARD: First place. I was a calculator. I came in third. My daughter made it. Drink your coffee. And next time, double-check the recipients. Three times. Then send.
+    하워드: 1등. 난 계산기였어요. 3등 했고. 딸이 만들어 줬죠. 커피 마셔요. 그리고 다음엔 받는 사람을 꼭 다시 확인해요. 세 번. 그다음에 보내요.
 
 091. EVAN: Three times. Like Jenny.
     에반: 세 번. 제니처럼요.
@@ -324,8 +324,8 @@
 103. JENNY: Because of the spaceship. Evan, today was a teachable moment. That means a mistake that teaches you something. What did it teach you?
     제니: 우주선 때문에요. 에반, 오늘은 배움의 순간이었어요. 뭔가를 가르쳐 주는 실수라는 뜻이에요. 뭘 배웠어요?
 
-104. EVAN: Check the "To" line three times. Keep internal emails and customer emails separate. Never paste a note that says "do not share" into a reply.
-    에반: "받는 사람" 칸을 세 번 확인한다. 내부 메일이랑 고객 메일을 분리한다. "공유 금지"라고 쓰인 메모는 절대 답장에 붙여 넣지 않는다.
+104. EVAN: Check the "To" line three times. Keep internal and external emails separate. Never paste a note that says "do not share" into a reply.
+    에반: "받는 사람" 칸을 세 번 확인한다. 내부 메일이랑 외부 메일을 분리한다. "공유 금지"라고 쓰인 메모는 절대 답장에 붙여 넣지 않는다.
 
 105. JENNY: Good. What else?
     제니: 좋아요. 또요?
@@ -384,13 +384,16 @@
 - **floor (price)** — 최저가, 하한선 (011)
 - **Do not share outside ___.** — ~ 외부 공유 금지 (011)
 - **thread** — (메일) 스레드, 대화 묶음 (010, 019)
-- **internal vs. external** — 내부용 대 외부용 (036)
 - **I'd rather you hear it from me than ___.** — ~하시는 것보다 저한테서 들으시는 게 나아요 (044)
 - **judge (someone) on the work** — 일로 평가하다 (040)
+- **learning curve** — 배우는 과정, 익숙해지는 기간 (061)
 - **take responsibility (for)** — (~을) 책임지다 (062)
 - **have someone's back** — ~의 편이 되어 주다, 지켜 주다 (063)
 - **be hard on someone** — ~에게 엄하게 대하다 (078~079)
+- **cut someone some slack** — ~을 좀 봐주다, 너그럽게 대하다 (078)
+- **double-check the recipients** — 받는 사람을 다시 확인하다 (090)
 - **teachable moment** — 배움의 순간, 가르칠 기회 (103)
+- **internal vs. external** — 내부용 대 외부용 (036, 104)
 - **We've all been there.** — 다들 겪어 봤어요 (114)
 - **Welcome to the club.** — 너도 이제 같은 처지야, 클럽에 온 걸 환영해 (114)
 

@@ -51,8 +51,8 @@
 012. JENNY: Please.
     제니: 그럼요.
 
-013. GLORIA: We already have a vendor. A vending company. They have a contract with all twelve of our hospitals until 2028. Every vending machine in every building is theirs. Why would I switch?
-    글로리아: 우린 이미 업체가 있어요. 자판기 회사. 2028년까지 병원 열두 곳 전부와 계약이 돼 있어요. 모든 건물의 모든 자판기가 그 회사 거예요. 내가 왜 바꾸겠어요?
+013. GLORIA: We already have an incumbent vendor. A vending company. They have a contract with all twelve of our hospitals until 2028. Every vending machine in every building is theirs. Why would I switch?
+    글로리아: 우린 이미 기존 업체가 있어요. 자판기 회사. 2028년까지 병원 열두 곳 전부와 계약이 돼 있어요. 모든 건물의 모든 자판기가 그 회사 거예요. 내가 왜 바꾸겠어요?
 
 014. BRANDON: That's a great question. And I think the numbers will show you why. In eight weeks, we delivered about ten thousand five hundred packs to nine break rooms. Ninety-six percent were used. Our margin is—
     브랜던: 좋은 질문이에요. 그리고 숫자가 그 이유를 보여 드릴 거예요. 8주 동안 휴게실 아홉 곳에 약 1만 500팩을 배송했어요. 96퍼센트가 사용됐어요. 우리 마진은—

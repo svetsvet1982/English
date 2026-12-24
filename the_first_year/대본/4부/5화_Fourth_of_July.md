@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Evan, Nina, Zoe, Brandon, Owen, Tasha
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 직장 밖 — 동료들과 쉬기, 후배 챙기기, 일 얘기를 멈추기
-> - 이번 화의 핵심 표현: "off the clock", "blow off steam", "catch up", "mend fences", "homesick", "Give it a year.", "talk shop", "You talk about work like it's a person you love."
+> - 이번 화의 핵심 표현: "off the clock", "blow off steam", "catch (someone) up", "mend fences", "homesick", "Give it a year.", "talk shop", "You talk about work like it's a person you love."
 > - 복선/연결: 에반의 향수병 — 1부 10화 조이 할머니의 "1년만 버텨 봐"를 제니가 물려줌 · 브랜던의 글로리아 발표 공포(→4부 7화) · 타샤가 마운트 사이나이 도입을 묻다(→새 잠재 고객) · 오웬의 8월 메인 초대 · 카르멘 회복 중
 
 ---
@@ -57,8 +57,8 @@
 014. ZOE: Four people. One woman offered me twenty dollars. I said no. This pernil is not for sale. It's for love.
     조이: 네 명. 어떤 아주머니는 20달러를 주겠다더라. 거절했어. 이 페르닐은 파는 게 아니야. 사랑으로 주는 거야.
 
-015. NINA: How's your mom, Zoe?
-    니나: 어머님은 어떠셔, 조이?
+015. NINA: So I heard you two mended fences. How's your mom, Zoe?
+    니나: 너희 둘 화해했다며. 어머님은 어떠셔, 조이?
 
 016. ZOE: Better. She walked to the kitchen by herself this morning. With a walker. But by herself. And she yelled at me for helping too much. So she's definitely getting better.
     조이: 나아지셨어. 오늘 아침에 혼자 부엌까지 걸어가셨어. 보행기를 쓰긴 했지만. 혼자서. 그리고 내가 너무 많이 도와준다고 소리 지르셨어. 그러니까 확실히 나아지고 있는 거지.
@@ -66,8 +66,8 @@
 017. JENNY: That's great, Zoe. Really great.
     제니: 정말 다행이에요, 조이. 진짜로요.
 
-018. ZOE: And the ten o'clock start is saving my life. Thank you. I mean it.
-    조이: 그리고 열 시 출근이 나를 살리고 있어. 고마워. 진심이야.
+018. ZOE: And the ten o'clock start is going to save my life. Thank you. I mean it.
+    조이: 그리고 열 시 출근이 나를 살릴 거야. 고마워. 진심이야.
 
 019. BRANDON: Hey! I brought sparklers. And my dad's cooler. He has a very expensive cooler.
     브랜던: 안녕! 불꽃막대 가져왔어. 그리고 아빠 아이스박스도. 엄청 비싼 아이스박스야.
@@ -108,8 +108,8 @@
 031. JENNY: That's exactly what she did for me. In November. The first piece.
     제니: 저한테도 딱 그렇게 해 주셨어요. 11월에. 첫 조각.
 
-032. OWEN: Sorry I'm late. The G train. You know.
-    오웬: 늦어서 미안해요. G 트레인. 알잖아요.
+032. OWEN: Sorry I'm late. The G train. You know. Somebody catch me up.
+    오웬: 늦어서 미안해요. G 트레인. 알잖아요. 누가 그동안 얘기 좀 해 줘요.
 
 033. NINA: Owen! The famous Owen! From the group chat!
     니나: 오웬! 그 유명한 오웬! 단톡방의!
@@ -129,8 +129,8 @@
 038. OWEN: Signed, in the corner. You taught me that.
     오웬: 구석에 서명했어요. 제니가 가르쳐 줬잖아요.
 
-039. BRANDON: Okay, everyone. Can I make a rule? For tonight?
-    브랜던: 자, 다들. 규칙 하나 만들어도 돼? 오늘 밤용으로?
+039. BRANDON: Okay, everyone. We're here to blow off steam. So can I make a rule? For tonight?
+    브랜던: 자, 다들. 우리 스트레스 풀러 온 거잖아. 그러니까 규칙 하나 만들어도 돼? 오늘 밤용으로?
 
 040. ZOE: You? Making rules?
     조이: 네가? 규칙을 만들어?
@@ -381,7 +381,10 @@
 
 - **bring nothing except your appetite** — 식욕만 가져와요(빈손으로 와요) (011)
 - **check** — (목록 확인) 됐다, 체크 (012)
+- **mend fences** — (틀어진 관계를) 회복하다, 화해하다 (015)
 - **I'll take ___.** — ~면 됐어, 그걸로 만족해 (023)
+- **catch (someone) up** — (놓친 이야기를) ~에게 알려 주다 (032)
+- **blow off steam** — 스트레스를 풀다, 기분 전환하다 (039)
 - **talk shop** — (사적인 자리에서) 일 얘기를 하다 (041)
 - **off the clock** — 근무 시간이 끝난, 일하지 않는 (041~042)
 - **cruel** — 잔인한 (044)

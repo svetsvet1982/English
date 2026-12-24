@@ -24,8 +24,8 @@
 003. FRANK: The pizza comes at two a.m. You have to earn it. Here's the situation. We have ten thousand cans left. Every can needs one sticker. In the right place. Straight.
     프랭크: 피자는 새벽 두 시에 와. 얻으려면 일해야 해. 상황은 이래. 캔이 1만 개 남았어. 캔마다 스티커 하나. 정확한 자리에. 똑바로.
 
-004. FRANK: My team already did thirty thousand this week. Tonight, we finish. The trucks leave on Saturday morning. Jenny's in charge of the plan. Jenny?
-    프랭크: 우리 팀이 이번 주에 이미 3만 개 했어. 오늘 밤에 끝낸다. 트럭은 토요일 아침에 떠나. 계획 담당은 제니야. 제니?
+004. FRANK: My team already did thirty thousand this week. Tonight is crunch time. We finish. The trucks leave on Saturday morning. Jenny's in charge of the plan. Jenny?
+    프랭크: 우리 팀이 이번 주에 이미 3만 개 했어. 오늘 밤이 막판 고비야. 끝을 낸다. 트럭은 토요일 아침에 떠나. 계획 담당은 제니야. 제니?
 
 005. JENNY: Thank you, Frank. Hi, everyone. Thank you so much for coming. I know it's all hands on deck tonight, and I know some of you switched shifts or cancelled plans.
     제니: 감사해요, 프랭크. 안녕하세요, 여러분. 와 주셔서 정말 감사해요. 오늘 밤은 다 같이 해야 하는 날이라는 거 알아요. 그리고 근무 바꾸거나 약속 취소하신 분들도 있는 거 알아요.
@@ -111,14 +111,14 @@
 032. JENNY: She's mine. Get your own nurse.
     제니: 내 거예요. 간호사는 각자 구해요.
 
-033. HOWARD: Ten o'clock. We've done three thousand two hundred cans in four hours. That's eight hundred an hour.
-    하워드: 열 시예요. 네 시간 동안 캔 3,200개 했어요. 시간당 800개네요.
+033. HOWARD: Ten o'clock. We've done three thousand two hundred cans in four hours. That's a pace of eight hundred an hour.
+    하워드: 열 시예요. 네 시간 동안 캔 3,200개 했어요. 시간당 800개 속도네요.
 
 034. JENNY: Eight hundred an hour. We have six thousand eight hundred left. That's eight and a half more hours. We'd finish at six-thirty in the morning.
     제니: 시간당 800개. 6,800개 남았어요. 그럼 여덟 시간 반 더. 아침 여섯 시 반에 끝나요.
 
-035. BRANDON: Six-thirty? I thought we'd be done by two.
-    브랜던: 여섯 시 반? 두 시엔 끝날 줄 알았는데.
+035. BRANDON: Six-thirty? So we're pulling an all-nighter? I thought we'd be done by two.
+    브랜던: 여섯 시 반? 그럼 밤새는 거예요? 두 시엔 끝날 줄 알았는데.
 
 036. HOWARD: And people slow down after midnight. That's not a guess. That's data. Every month-end close, my team is slower after midnight.
     하워드: 그리고 사람들은 자정 넘으면 느려져요. 그건 추측이 아니에요. 데이터예요. 월말 결산 때마다 우리 팀은 자정 넘으면 느려져요.
@@ -183,8 +183,8 @@
 056. JENNY: That's not fair. Not to you, and not to your team.
     제니: 그건 공정하지 않아요. 프랭크한테도, 팀분들한테도요.
 
-057. FRANK: No, it's not. But look around. Who's here? Finance. Marketing. Sales. A nurse who doesn't even work for us. They came because you asked. That's worth more than fair.
-    프랭크: 그래, 공정하지 않지. 근데 둘러봐. 누가 와 있어? 재무팀. 마케팅팀. 영업팀. 우리 회사도 아닌 간호사까지. 네가 부탁해서 온 거야. 그건 공정한 것보다 더 가치 있어.
+057. FRANK: No, it's not. But look around. Who's here? Finance. Marketing. Sales. A nurse who doesn't even work for us. They came to pitch in because you asked. That's worth more than fair.
+    프랭크: 그래, 공정하지 않지. 근데 둘러봐. 누가 와 있어? 재무팀. 마케팅팀. 영업팀. 우리 회사도 아닌 간호사까지. 네가 부탁해서 거들러 온 거야. 그건 공정한 것보다 더 가치 있어.
 
 058. CAROLINE: Is this where the coffee is? I heard there's a machine from 1998.
     캐롤라인: 여기가 커피 있는 데예요? 1998년산 기계가 있다던데.
@@ -380,15 +380,18 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **listen up** — 다들 잘 들어 (001)
+- **crunch time** — 막판 고비, 가장 바쁜 결정적 시기 (004)
 - **all hands on deck** — 모두가 힘을 모아야 하는 상황 (005)
 - **station** — 작업대, 작업 구역 (007~008)
 - **quality check** — 품질 검사 (008, 112)
 - **It's on.** — 해 보자고, 붙어 보자 / 경쟁 시작 (041)
 - **Noted.** — 알겠어요 (022)
-- **pace** — 속도 / "시간당 800개" (033~036)
+- **pace** — 속도 / "a pace of eight hundred an hour" (033)
+- **pull an all-nighter** — 밤을 새우다 (035)
 - **speed up** — 속도를 올리다 (037)
 - **can't make it** — (약속 장소에) 못 가다 (053)
 - **That's how it is.** — 원래 그래 (055)
+- **pitch in** — 거들다, 힘을 보태다 (057)
 - **settle (an argument)** — (논쟁을) 정리하다 (087)
 - **We're in this together.** — 우리는 함께야 (096)
 - **post-mortem (meeting)** — 사후 회의 (103)

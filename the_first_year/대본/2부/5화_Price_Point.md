@@ -30,8 +30,8 @@
 005. ZOE: Your mom is a genius. Tell her I said so. Okay, what's this week?
     조이: 너네 엄마 천재다. 내가 그랬다고 전해 줘. 자, 이번 주엔 뭐 해?
 
-006. JENNY: Two big things. The label has to be approved by Friday. And the pricing meeting is next Tuesday. Todd wants three twenty-nine. Howard wants three seventy-nine.
-    제니: 큰 거 두 개요. 라벨이 금요일까지 승인돼야 하고. 가격 회의가 다음 주 화요일이에요. 토드는 3달러 29센트를 원하고, 하워드는 3달러 79센트를 원해요.
+006. JENNY: Two big things. The label has to be approved by Friday. And the pricing meeting is next Tuesday. Todd wants a three twenty-nine price point. Howard wants three seventy-nine.
+    제니: 큰 거 두 개요. 라벨이 금요일까지 승인돼야 하고. 가격 회의가 다음 주 화요일이에요. 토드는 판매가 3달러 29센트를 원하고, 하워드는 3달러 79센트를 원해요.
 
 007. ZOE: Fifty cents apart. That's going to be a fight.
     조이: 50센트 차이네. 싸움 나겠다.
@@ -144,11 +144,11 @@
 043. CAROLINE: Okay. We're going in circles. Jenny, you've been very quiet. And you have a folder in front of you. What's in it?
     캐롤라인: 좋아요. 제자리를 맴돌고 있네요. 제니, 계속 조용했죠. 앞에 폴더도 있고. 그 안에 뭐가 있어요?
 
-044. JENNY: Can I jump in?
-    제니: 잠깐 끼어들어도 될까요?
+044. JENNY: Some research. Before I gave an opinion, I wanted to back it up with data.
+    제니: 조사한 거요. 의견을 내기 전에 데이터로 뒷받침하고 싶었어요.
 
-045. CAROLINE: You already did. Go.
-    캐롤라인: 이미 끼어들었어요. 해요.
+045. CAROLINE: Then let's see the data. Go.
+    캐롤라인: 그럼 데이터 좀 봅시다. 해 봐요.
 
 046. JENNY: Building on what everyone said, I think everyone is a little bit right. So I went to the stores. I looked at every drink in the aisle where Fizz will be. Here's the list.
     제니: 다들 하신 말씀에 덧붙이자면, 다 조금씩 맞는 것 같아요. 그래서 매장에 갔어요. 피즈가 들어갈 코너의 음료를 전부 봤어요. 여기 목록이에요.
@@ -243,8 +243,8 @@
 076. CAROLINE: Lauren?
     캐롤라인: 로런?
 
-077. LAUREN: Three forty-nine still feels premium. I'm happy.
-    로런: 3달러 49센트도 여전히 고급스러워요. 만족해요.
+077. LAUREN: Three forty-nine is the sweet spot. Still premium. I'm happy.
+    로런: 3달러 49센트가 딱 좋은 지점이에요. 여전히 고급스럽고. 만족해요.
 
 078. CAROLINE: Todd?
     캐롤라인: 토드?
@@ -379,7 +379,7 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **price point** — (책정된) 가격대, 판매 가격 (006 등)
+- **price point** — (책정된) 가격대, 판매 가격 (006)
 - **COGS (cost of goods sold)** — 매출원가 (032~033)
 - **wholesale price** — 도매가 (034)
 - **healthy (margin)** — 건전한 수준의 (마진) (035)
@@ -387,10 +387,12 @@
 - **get in the door** — (거래처에) 들어가다, 문을 열다 (037)
 - **premium** — 고급(스러운) (041, 056)
 - **go in circles** — 제자리를 맴돌다 (043)
+- **back it up with data** — 데이터로 뒷받침하다 (044)
 - **intro promo** — 출시 기념 판촉 (058)
 - **trade spend** — (유통사에 지원하는) 판촉 비용 (060)
 - **velocity target** — 회전율 목표 (067, 099)
 - **pay back** — (투자·비용을) 회수하다 (069)
+- **sweet spot** — 딱 좋은 지점, 최적점 (077)
 - **I'm in.** — 동의해요, 찬성이에요 (079)
 - **I'd rather you find the mistake than ___.** — ~보다 당신이 실수를 찾는 게 낫다 (090)
 - **on purpose** — 일부러 (100~101)

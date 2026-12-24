@@ -189,8 +189,8 @@
 058. JENNY: I trust them. I really do.
     제니: 전 그 사람들을 믿어요. 정말로요.
 
-059. CAROLINE: Then show them. Delegate. Give them the whole job, not half of it. If Brandon owns the routes, he owns them. Even when he does it differently than you would.
-    캐롤라인: 그럼 보여 줘요. 위임해요. 일의 절반 말고 전부를 줘요. 브랜던이 배송 경로 담당이면, 그건 브랜던 거예요. 제니가 할 방식과 다르더라도요.
+059. CAROLINE: Then show them. Delegate. Give them ownership of the whole job, not half of it. If Brandon owns the routes, he owns them. Even when he does it differently than you would.
+    캐롤라인: 그럼 보여 줘요. 위임해요. 일의 절반 말고 전부를 온전히 맡겨요. 브랜던이 배송 경로 담당이면, 그건 브랜던 거예요. 제니가 할 방식과 다르더라도요.
 
 060. JENNY: Even when it's wrong?
     제니: 틀렸을 때도요?
@@ -303,8 +303,8 @@
 096. JENNY: Questions are cheap, Evan. Write it down.
     제니: 질문은 싸요, 에반. 적어요.
 
-097. ZOE: Okay. I have a question. How many hours are you working this week?
-    조이: 좋아. 나도 질문 있어. 이번 주에 몇 시간 일해?
+097. ZOE: Okay. I have a question. How much bandwidth do you have this week? In hours.
+    조이: 좋아. 나도 질문 있어. 이번 주에 여력이 얼마나 돼? 시간으로.
 
 098. JENNY: After today? Forty-five. Caroline ordered me to go home at six.
     제니: 오늘 이후로? 45시간. 캐롤라인이 여섯 시에 퇴근하라고 지시했어요.
@@ -387,9 +387,11 @@
 - **learn (something) the hard way** — 힘들게(실패를 통해) 배우다 (052, 066)
 - **Your job isn't to be the best person on the team. It's to make them good.** — 네 일은 팀에서 제일 잘하는 게 아니라 그들을 잘하게 만드는 것 (053)
 - **delegate** — (일을) 위임하다 (059, 073)
+- **ownership** — (일을) 온전히 맡음, 주인 의식 (059)
 - **hand off** — (일을) 넘기다 (071)
 - **let go (of something)** — (~을) 내려놓다 (071, 120)
 - **I trust you with this.** — 이건 너를 믿고 맡길게 (090)
+- **bandwidth** — (일을 더 맡을) 여력 (097)
 - **surveillance** — 감시 (100~101)
 - **ten a.m. sharp** — 오전 열 시 정각 (102)
 - **call in sick** — 병가를 내다 (117)

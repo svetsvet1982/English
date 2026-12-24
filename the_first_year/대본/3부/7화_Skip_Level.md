@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Zoe, Caroline, Howard, Sandra, Todd, Brandon, Maggie
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 상사의 상사에게 보고하기, 비난 대신 사실 전달하기, 보복이 두려울 때
-> - 이번 화의 핵심 표현: "skip-level", "go over someone's head", "stick your neck out", "on the record", "discretion", "retaliation", "I'm not accusing anyone; I'm sharing what I found.", "If you're wrong, you know what this means?"
+> - 이번 화의 핵심 표현: "skip-level", "go over someone's head", "stick your neck out", "on the record", "discretion", "retaliation", "I'm not accusing anyone; I'm sharing what I found.", "If you're wrong, you know what this means for you?"
 > - 복선/연결: 조이의 사과 횟수 — 이 면담에서 0회(1부 4화부터의 집계) · 하워드 "5차 버전은 승인한 적 없다" · 목요일 토드 발표는 하워드 버전으로 교체(→3부 10화 내부 조사·퇴사) · 매기의 Innovation Day 공지(→3부 8화)
 
 ---

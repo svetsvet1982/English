@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Brandon, Zoe, Evan, Gloria(메일), Hank(전화), Patty(전화), Raj, Caroline, Mom, Dad
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 결과 보고, 큰 계약 확정, 다른 팀 거래처 존중하기, 가족에게 성과 알리기
-> - 이번 화의 핵심 표현: "The numbers speak for themselves.", "beat the forecast", "annual contract", "sole-source", "scale up", "rollout", "renewal", "That's Raj's account.", "Proud of you."
+> - 이번 화의 핵심 표현: "The numbers speak for themselves.", "beat the target", "annual contract", "sole-source", "scale up", "rollout", "renewal", "That's Raj's account.", "Proud of you."
 > - 복선/연결: 글로리아의 결정 — RFP 대신 단독 계약(휴게실은 자판기 계약 밖, 증명된 업체는 브램블뿐) · 키스톤 우선 협상권 60일 기한 직전 확정 · 패티의 리테일 버전 문의 → 라즈에게 연결 · 엄마가 콜럼버스 병원의 킴에게 상자를 전달(3부 5화) · 아빠의 첫 "Proud of you" · 다음 주 연간 평가(→4부 11화)
 
 ---
@@ -57,8 +57,8 @@
 014. EVAN: And you gave me a blue notebook. It's almost full.
     에반: 그리고 파란 수첩을 주셨죠. 거의 다 찼어요.
 
-015. BRANDON: So we send this to Gloria tonight. And then we wait.
-    브랜던: 그럼 오늘 밤에 이걸 글로리아 씨한테 보내고. 그다음엔 기다리는 거네.
+015. BRANDON: So we send this to Gloria tonight. The numbers speak for themselves. And then we wait.
+    브랜던: 그럼 오늘 밤에 이걸 글로리아 씨한테 보내고. 숫자가 다 말해 주니까. 그다음엔 기다리는 거네.
 
 016. JENNY: We send it tonight. Evan sends it. From his account. With his name on the report. Read the "To" line three times.
     제니: 오늘 밤에 보내요. 에반이 보내요. 에반 계정으로. 보고서에 에반 이름 넣어서. "받는 사람" 칸 세 번 읽고요.
@@ -114,8 +114,8 @@
 033. EVAN: Sole-source. One vendor. Us?
     에반: 단독 계약. 업체 하나. 우리요?
 
-034. ZOE: "So here is my decision. Mercy Hill Health would like to sign a one-year contract with Bramble Works for all twelve hospitals. Starting October first. Renewal every year, if the numbers stay like this."
-    조이: "그래서 내 결정은 이거예요. 머시 힐 헬스는 병원 열두 곳 전체에 대해 브램블 웍스와 1년 계약을 맺고 싶어요. 10월 1일부터. 숫자가 이대로 유지되면 매년 갱신."
+034. ZOE: "So here is my decision. Mercy Hill Health would like to sign an annual contract with Bramble Works for all twelve hospitals. Starting October first. Renewal every year, if the numbers stay like this."
+    조이: "그래서 내 결정은 이거예요. 머시 힐 헬스는 병원 열두 곳 전체에 대해 브램블 웍스와 연간 계약을 맺고 싶어요. 10월 1일부터. 숫자가 이대로 유지되면 매년 갱신."
 
 035. BRANDON: Twelve hospitals.
     브랜던: 병원 열두 곳.
@@ -150,8 +150,8 @@
 045. HANK: Jenny Walsh. You're calling four days early. Ray said you would.
     행크: 제니 월시. 나흘 일찍 전화했네요. 레이가 그럴 거라고 했어요.
 
-046. JENNY: Hank, Mercy Hill just signed. Twelve hospitals. Starting October first. You have the right of first refusal. Do you want it?
-    제니: 행크 씨, 머시 힐이 방금 계약했어요. 병원 열두 곳. 10월 1일부터요. 우선 협상권이 있으시잖아요. 원하세요?
+046. JENNY: Hank, Mercy Hill just signed. Twelve hospitals. The rollout starts October first. You have the right of first refusal. Do you want it?
+    제니: 행크 씨, 머시 힐이 방금 계약했어요. 병원 열두 곳. 10월 1일부터 도입이 시작돼요. 우선 협상권이 있으시잖아요. 원하세요?
 
 047. HANK: How many packs a week?
     행크: 일주일에 몇 팩이에요?
@@ -237,8 +237,8 @@
 074. PATTY: In the Northeast? About forty. I already checked.
     패티: 북동부에서? 약 40곳. 이미 확인했어요.
 
-075. RAJ: Forty stores. Okay. Jenny, can Keystone make extra packs? For retail?
-    라즈: 매장 40곳. 좋아요. 제니, 키스톤이 소매용으로 팩을 더 만들 수 있어요?
+075. RAJ: Forty stores. Okay. Jenny, can Keystone scale up? Make extra packs for retail?
+    라즈: 매장 40곳. 좋아요. 제니, 키스톤이 생산을 늘릴 수 있어요? 소매용으로 팩을 더 만들 수 있어요?
 
 076. JENNY: I'd have to ask Frank and Hank first. I don't want to promise anything before I call them.
     제니: 먼저 프랭크랑 행크 씨한테 물어봐야 해요. 전화하기 전엔 아무것도 약속하고 싶지 않아요.
@@ -276,8 +276,8 @@
 087. CAROLINE: I learned it from someone. Raj also told me you gave Patty's idea to him. In front of Patty. On speaker.
     캐롤라인: 누구한테 배웠어요. 그리고 라즈가 그러는데 패티 아이디어를 라즈한테 넘겼다면서요. 패티 앞에서. 스피커로.
 
-088. JENNY: It's his account.
-    제니: 라즈 거래처잖아요.
+088. JENNY: That's Raj's account.
+    제니: 그건 라즈 거래처잖아요.
 
 089. CAROLINE: Most people would have kept it. Especially on the best day of their career. Your one-year review is next Wednesday. September eighth. Your anniversary. Be ready.
     캐롤라인: 대부분은 가졌을 거예요. 특히 커리어 최고의 날에. 1년 평가는 다음 주 수요일이에요. 9월 8일. 입사 1주년. 준비해요.
@@ -380,15 +380,18 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **beat the target** — 목표를 넘다 (004)
-- **The numbers speak for themselves.** — 숫자가 다 말해 준다 (전반)
+- **The numbers speak for themselves.** — 숫자가 다 말해 준다 (015)
 - **change one's mind** — 마음을 바꾸다 (029)
 - **sole-source (contract)** — 단독 계약(경쟁 입찰 없이 한 업체와 맺는 계약) (032)
+- **annual contract** — 연간 계약 (034)
 - **renewal** — (계약) 갱신 (034)
+- **rollout** — (단계적) 도입, 출시 (046)
 - **right of first refusal** — 우선 협상권 (046)
 - **newsfeed** — (SNS) 피드 (056)
 - **retail version** — 소매용 버전 (060)
-- **That's ___'s account.** — 그건 ~의 거래처예요 (063, 067)
+- **That's ___'s account.** — 그건 ~의 거래처예요 (088; 변형 063, 067, 069)
 - **put someone on speaker** — 스피커폰으로 연결하다 (070)
+- **scale up** — 규모를 키우다, 생산을 늘리다 (075)
 - **send an invite** — (회의) 초대장을 보내다 (091)
 - **on the road** — 출장 중인, 이동 중인 (111)
 - **Proud of you.** — 자랑스럽다 (117~119)

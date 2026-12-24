@@ -186,11 +186,11 @@
 057. MAGGIE: Merry Christmas, both of you. Now, if you'll excuse me, I'm going to go try an empanada before they're all gone.
     매기: 두 사람 다 메리 크리스마스. 이제 실례할게요. 다 없어지기 전에 엠파나다 하나 먹어 봐야겠어요.
 
-058. BRANDON: What just happened?
-    브랜던: 방금 무슨 일이 일어난 거야?
+058. BRANDON: What just happened? Did you just cover for me?
+    브랜던: 방금 무슨 일이 일어난 거야? 네가 나 감싸 준 거야?
 
-059. JENNY: You were about to tell the CEO that your bosses are terrible. On your third drink. At the holiday party. And now you're in charge of food.
-    제니: 너 방금 CEO한테 네 상사들이 형편없다고 말하려고 했어. 세 잔째에. 연말 파티에서. 그리고 이제 넌 음식 담당이 됐고.
+059. JENNY: I changed the subject. You were about to tell the CEO that your bosses are terrible. On your third drink. At the holiday party. And now you're in charge of food.
+    제니: 화제를 돌린 거야. 너 방금 CEO한테 네 상사들이 형편없다고 말하려고 했어. 세 잔째에. 연말 파티에서. 그리고 이제 넌 음식 담당이 됐고.
 
 060. BRANDON: I need some air.
     브랜던: 바람 좀 쐬어야겠다.
@@ -258,8 +258,8 @@
 081. JENNY: He'd like you. He likes people who try too hard.
     제니: 아빠가 널 좋아할 거야. 너무 애쓰는 사람을 좋아하시거든.
 
-082. BRANDON: Thanks. I think. Hey, Jenny. Seriously. You saved me back there. If I had said all that to Maggie, I'd be done. I owe you one.
-    브랜던: 고마워. 칭찬인 것 같아. 야, 제니. 진지하게. 아까 네가 날 살렸어. 그거 매기 대표님한테 다 말했으면 난 끝이었을 거야. 너한테 빚졌다.
+082. BRANDON: Thanks. I think. Hey, Jenny. Seriously. You saved me back there. You even let me save face. If I had said all that to Maggie, I'd be done. I owe you one.
+    브랜던: 고마워. 칭찬인 것 같아. 야, 제니. 진지하게. 아까 네가 날 살렸어. 체면까지 지켜 줬고. 그거 매기 대표님한테 다 말했으면 난 끝이었을 거야. 너한테 빚졌다.
 
 083. JENNY: You don't owe me anything. But Brandon? Some of what you said was true. About Todd. You just said it at the wrong time, to the wrong person, after the wrong number of drinks.
     제니: 빚진 거 없어. 근데 브랜던? 네가 한 말 중에 일부는 사실이었어. 토드에 대해서. 그냥 잘못된 때에, 잘못된 사람한테, 잘못된 잔 수 뒤에 말한 거지.
@@ -386,11 +386,11 @@
 - **It's really coming together.** — 잘 잡혀 가고 있다, 완성돼 가고 있다 (021)
 - **slow down** — 속도를 늦추다, 천천히 마시다 (030)
 - **play favorites** — 편애하다 (039)
-- **cover for someone** — ~를 감싸 주다, 대신 둘러대다 (046)
-- **change the subject** — 화제를 돌리다 (046)
 - **put someone in charge of** — ~를 담당으로 맡기다 (055)
-- **save face** — 체면을 지키다 (058~059)
+- **cover for someone** — ~를 감싸 주다, 대신 둘러대다 (058)
+- **change the subject** — 화제를 돌리다 (059)
 - **I owe you one.** — 너한테 빚졌다 (082, 119)
+- **save face** — 체면을 지키다 (082)
 - **That stays between us.** — 우리끼리만 아는 걸로 하자 (086~087)
 - **pay someone back** — 은혜를 갚다 (120)
 

@@ -66,8 +66,8 @@
 017. JENNY: Six months. So March first isn't a goal. It's a deadline.
     제니: 6개월이요. 그러니까 3월 1일은 목표가 아니라 마감이네요.
 
-018. CAROLINE: It's a wall. We don't move it. Everything else moves around it. Todd, tell everyone where we are with Greenway.
-    캐롤라인: 벽이에요. 우린 그걸 못 옮겨요. 나머지가 다 그 주변으로 움직이는 거예요. 토드, 그린웨이랑 어디까지 왔는지 모두한테 설명해 줘요.
+018. CAROLINE: It's a wall. We don't move it. Everything else moves around it. Todd, walk everyone through the Greenway account plan.
+    캐롤라인: 벽이에요. 우린 그걸 못 옮겨요. 나머지가 다 그 주변으로 움직이는 거예요. 토드, 그린웨이 거래처 공략 계획이 어디까지 왔는지 모두한테 설명해 줘요.
 
 019. TODD: Sure. So, Patty knows Fizz is coming. She's interested, but she hasn't said yes. We have a meeting at Greenway's office in Paramus on January twenty-first. That's the big sell-in meeting.
     토드: 네. 패티는 피즈가 나온다는 걸 알아요. 관심은 있는데, 아직 승낙은 안 했어요. 1월 21일에 파라머스 그린웨이 사무실에서 미팅이 있어요. 그게 큰 입점 미팅이에요.
@@ -382,6 +382,7 @@
 - **kickoff (meeting)** — 프로젝트 시작 회의 (009)
 - **the floor is yours** — 이제 말씀하세요, 발표 시작하세요 (009)
 - **shelf reset** — 매장 진열대 개편 (014~016)
+- **account plan** — 거래처 공략 계획, 특정 거래처(유통사)를 대상으로 한 판매 전략 (018)
 - **sell-in / sell-through** — 입점 판매(유통사에 파는 것) / 소비자 판매 (020~021)
 - **deliverable** — 제출해야 하는 결과물, 산출물 (024, 027)
 - **milestone** — 중요한 중간 목표 시점 (024, 027)

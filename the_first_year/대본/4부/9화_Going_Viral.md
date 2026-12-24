@@ -87,8 +87,8 @@
 024. JENNY: Frank, how many packs do we have? Right now?
     제니: 프랭크, 지금 팩이 몇 개 있어요?
 
-025. FRANK: Keystone made fifteen thousand on August third. Three hospitals use about five thousand four hundred a week. So right now, I have about ten thousand left. That's two weeks. Maybe a little less.
-    프랭크: 키스톤이 8월 3일에 1만 5천 개 만들었어. 병원 세 곳에서 일주일에 약 5,400개를 써. 그러니까 지금 약 1만 개 남았어. 2주 치야. 조금 덜할 수도 있고.
+025. FRANK: Keystone made fifteen thousand last Tuesday. Three hospitals use about five thousand four hundred a week. So right now, I have about ten thousand left. That's two weeks. Maybe a little less.
+    프랭크: 키스톤이 지난주 화요일에 1만 5천 개 만들었어. 병원 세 곳에서 일주일에 약 5,400개를 써. 그러니까 지금 약 1만 개 남았어. 2주 치야. 조금 덜할 수도 있고.
 
 026. EVAN: Two weeks. For three hospitals. Not sixty-three.
     에반: 2주. 병원 세 곳 기준. 63곳이 아니라.
@@ -129,8 +129,8 @@
 038. BRANDON: We make a waitlist. A list of hospitals that want us, in order. We tell them the truth. "We're in a pilot with three hospitals right now. We'll know more in September. You're on the list. We'll contact you first when we're ready."
     브랜던: 대기 명단을 만들어. 우리를 원하는 병원 목록, 순서대로. 사실대로 말하는 거야. "지금은 병원 세 곳과 시범 사업 중입니다. 9월이면 더 자세히 알 수 있습니다. 명단에 올려 두었습니다. 준비되면 가장 먼저 연락드리겠습니다."
 
-039. JENNY: Good. That's honest. And it doesn't promise a date. Evan, can you build the waitlist? In the tracker? Hospital name, state, number of night staff, contact person, date they emailed.
-    제니: 좋아. 솔직하고. 날짜를 약속하지도 않고. 에반, 대기 명단 만들어 줄래요? 추적표에요. 병원 이름, 주, 야간 직원 수, 담당자, 메일 보낸 날짜.
+039. JENNY: Good. That's how we manage expectations. It's honest, and it doesn't promise a date. Evan, can you build the waitlist? In the tracker? Hospital name, state, number of night staff, contact person, date they emailed.
+    제니: 좋아. 그게 기대를 관리하는 방법이야. 솔직하고, 날짜를 약속하지도 않고. 에반, 대기 명단 만들어 줄래요? 추적표에요. 병원 이름, 주, 야간 직원 수, 담당자, 메일 보낸 날짜.
 
 040. EVAN: On it. With my name at the top.
     에반: 바로 할게요. 맨 위에 제 이름 넣어서요.
@@ -384,6 +384,7 @@
 - **happy crisis** — 행복한 위기(좋은 일 때문에 생긴 문제) (031)
 - **overpromise and underdeliver** — 과하게 약속하고 덜 해 주다 (037)
 - **waitlist** — 대기 명단 (038~040)
+- **manage expectations** — 기대치를 관리하다, 기대를 현실에 맞추다 (039)
 - **get ahead of the story** — 사람들이 추측하기 전에 먼저 말하다 (042)
 - **statement** — 공식 입장(문) (060)
 - **communications team** — 홍보팀 (051)

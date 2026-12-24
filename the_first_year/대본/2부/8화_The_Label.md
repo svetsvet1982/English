@@ -69,8 +69,8 @@
 018. JENNY: Lauren, I'm so sorry to interrupt. I need to ask you about the Fizz label. Version three had an allergen line. "Produced in a facility that also processes tree nuts." Version four doesn't. Did legal take it out?
     제니: 로런, 끼어들어서 정말 죄송해요. 피즈 라벨에 대해 여쭤봐야 해요. 3차 버전엔 알레르기 문구가 있었어요. "견과류를 가공하는 시설에서 제조." 4차 버전엔 없어요. 법무팀이 뺐어요?
 
-019. LAUREN: What? No. Legal would never take that out. Keystone makes almond milk drinks on the same line. That line is required. By law. And by Greenway.
-    로런: 뭐라고요? 아니요. 법무팀은 절대 그걸 안 빼요. 키스톤이 같은 라인에서 아몬드 우유 음료를 만들거든요. 그 문구는 필수예요. 법적으로요. 그리고 그린웨이 규정상으로도요.
+019. LAUREN: What? No. Legal would never take that out. Keystone makes almond milk drinks on the same line. That allergen statement is required. By law. And by Greenway.
+    로런: 뭐라고요? 아니요. 법무팀은 절대 그걸 안 빼요. 키스톤이 같은 라인에서 아몬드 우유 음료를 만들거든요. 그 알레르기 표시 문구는 필수예요. 법적으로요. 그리고 그린웨이 규정상으로도요.
 
 020. JENNY: Then why isn't it on version four?
     제니: 그럼 왜 4차 버전엔 없어요?
@@ -87,8 +87,8 @@
 024. JENNY: And Todd approved it from his phone at eleven fifty-eight.
     제니: 그리고 토드는 휴대폰으로 11시 58분에 승인했고요.
 
-025. LAUREN: He was supposed to check it. That's the whole point of the sales sign-off. Greenway has its own label rules, and sales is supposed to make sure we follow them.
-    로런: 확인했어야 했어요. 영업팀 승인의 핵심이 그거예요. 그린웨이엔 자체 라벨 규정이 있고, 우리가 그걸 지키는지 영업팀이 확인해야 하거든요.
+025. LAUREN: He was supposed to check it. That's the whole point of the sales sign-off. Greenway has its own label rules, and sales is supposed to check compliance with them.
+    로런: 확인했어야 했어요. 영업팀 승인의 핵심이 그거예요. 그린웨이엔 자체 라벨 규정이 있고, 그 규정 준수 여부를 영업팀이 확인해야 하거든요.
 
 026. JENNY: How many cans are printed?
     제니: 캔이 몇 개나 인쇄됐어요?
@@ -108,8 +108,8 @@
 031. LAUREN: I already know the answer. We can't. If someone with a nut allergy drinks it and has a reaction, we're responsible. And Greenway will pull every can off the shelf.
     로런: 답은 이미 알아요. 안 돼요. 견과류 알레르기 있는 사람이 마시고 반응이 오면 우리 책임이에요. 그리고 그린웨이가 캔을 전부 선반에서 빼 버릴 거예요.
 
-032. JENNY: Then we need to tell Caroline. Today. Now.
-    제니: 그럼 캐롤라인한테 말해야 해요. 오늘. 지금요.
+032. JENNY: Then we need to escalate this to Caroline. Today. Now.
+    제니: 그럼 캐롤라인한테 보고를 올려야 해요. 오늘. 지금요.
 
 033. LAUREN: I'll tell my boss in marketing. Will you tell Caroline?
     로런: 난 마케팅팀 상사한테 말할게요. 캐롤라인한텐 제니가 말할래요?
@@ -249,10 +249,10 @@
 078. JENNY: He thought we should launch anyway and fix the label quietly on the next production run. I didn't agree. That's why I'm here.
     제니: 어쨌든 출시하고 다음 생산분에서 라벨을 조용히 고치자고 하셨어요. 전 동의 안 했어요. 그래서 여기 온 거예요.
 
-079. CAROLINE: Okay. Thank you for telling me. And thank you for telling me now. Most people wait until Monday. They hope it goes away.
-    캐롤라인: 알겠어요. 말해 줘서 고마워요. 그리고 지금 말해 줘서 고마워요. 대부분은 월요일까지 기다려요. 문제가 사라지길 바라면서요.
+079. CAROLINE: Okay. Thank you for raising a red flag. And thank you for raising it now. Most people wait until Monday. They hope it goes away.
+    캐롤라인: 알겠어요. 경고등을 켜 줘서 고마워요. 그리고 지금 켜 줘서 고마워요. 대부분은 월요일까지 기다려요. 문제가 사라지길 바라면서요.
 
-080. JENNY: You said if something turns red, tell you that day.
+080. JENNY: You said if something turns red, to tell you that day.
     제니: 뭔가 빨간불이 되면 그날 바로 말하라고 하셨잖아요.
 
 081. CAROLINE: I did. Okay. You came in with a problem. Did you bring any answers?
@@ -369,8 +369,8 @@
 118. NINA: Catching it is the hard part. Making it is easy. Everybody makes mistakes. Only some people are brave enough to say them out loud.
     니나: 잡아내는 게 어려운 거야. 실수하는 건 쉬워. 누구나 실수해. 근데 그걸 소리 내서 말할 용기가 있는 사람은 몇 명뿐이야.
 
-119. JENNY: Frank wants everyone in Secaucus next Thursday night. Forty thousand stickers. Will you come? If you're not working?
-    제니: 프랭크가 다음 주 목요일 밤에 다들 시코커스로 오래. 스티커 4만 개. 올래? 근무 없으면?
+119. JENNY: Frank wants everyone in Secaucus on the eighteenth. Thursday night. Forty thousand stickers. Will you come? If you're not working?
+    제니: 프랭크가 18일 목요일 밤에 다들 시코커스로 오래. 스티커 4만 개. 올래? 근무 없으면?
 
 120. NINA: I'll switch shifts. For you, I'll put stickers on cans. Just promise me one thing. Read the stickers three times.
     니나: 근무 바꿀게. 널 위해서라면 캔에 스티커도 붙이지. 하나만 약속해. 스티커도 세 번 읽어.
@@ -380,17 +380,21 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **production run** — (한 차례의) 생산분 (001)
-- **allergen line / allergen statement** — 알레르기 유발 성분 표시 문구 (010, 018)
+- **allergen line / allergen statement** — 알레르기 유발 성분 표시 문구 (010, 018, 019)
 - **sign-off** — 최종 승인 (023, 025)
+- **compliance** — (규정) 준수 / "check compliance with ~" (025)
+- **escalate** — (문제를) 윗선에 보고하다 (032)
 - **That's on (someone).** — 그건 ~의 책임이다 (039)
 - **go over someone's head** — (직속 상사를) 건너뛰고 윗선에 보고하다 (057, 113)
 - **I wanted you to hear it from me.** — 저한테서 먼저 들으셨으면 해서요 (066)
 - **Tell me now, not later.** — 나중 말고 지금 말해요 (067)
+- **raise a red flag** — 경고등을 켜다, 문제를 제기하다 (079)
 - **reprint** — 다시 인쇄하다 (082)
 - **We're ___ short.** — ~만큼 모자라다 (089)
 - **all-hands (night)** — 전원이 투입되는 (밤샘 작업) (094)
 - **What do you need from me?** — 나한테 필요한 게 뭐예요? (099~101)
 - **move on** — (해결하고) 넘어가다 (099)
+- **catch something** — (실수·문제를) 잡아내다 (105, 117)
 - **switch shifts** — 근무를 바꾸다 (120)
 
 ## 직장 생존 팁 (낭독하지 않음)

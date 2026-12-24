@@ -45,14 +45,14 @@
 010. FRANK: MOQ. Minimum order quantity. The smallest amount they'll make for you. If you want less, they say no. Because setting up the machine costs them time and money.
     프랭크: MOQ. 최소 주문 수량. 그쪽이 만들어 줄 가장 적은 양. 그보다 적게 원하면 거절해. 기계를 세팅하는 데 시간이랑 돈이 드니까.
 
-011. JENNY: Fifty thousand packs is about seven months for us right now. At eighteen hundred a week.
-    제니: 5만 팩이면 지금 우리한텐 약 7개월 치예요. 주 1,800팩 기준으로.
+011. JENNY: Fifty thousand packs is about six months for us right now. At eighteen hundred a week.
+    제니: 5만 팩이면 지금 우리한텐 약 6개월 치예요. 주 1,800팩 기준으로.
 
 012. FRANK: And how long do the packs last? Before they go bad?
     프랭크: 그럼 팩은 얼마나 가? 상하기 전에?
 
-013. JENNY: The bars have a shelf life of six months. Fizz is nine months. So in seven months, some of the bars would expire before anyone could eat them.
-    제니: 바는 유통기한이 6개월이에요. 피즈는 9개월이고요. 그러니까 7개월이면 바 일부는 누가 먹기도 전에 유통기한이 지나요.
+013. JENNY: The bars have a shelf life of six months. Fizz is nine months. So near the end, some of the bars would expire before anyone could eat them.
+    제니: 바는 유통기한이 6개월이에요. 피즈는 9개월이고요. 그러니까 막바지엔 바 일부가 누가 먹기도 전에 유통기한이 지나요.
 
 014. FRANK: And how much money is fifty thousand packs?
     프랭크: 그리고 5만 팩이면 돈이 얼마야?
@@ -264,8 +264,8 @@
 083. HANK: The first chance. At eight hundred thousand packs a year.
     행크: 첫 기회. 1년에 80만 팩의.
 
-084. JENNY: So here's my offer. Fifteen thousand packs a month, on Tuesdays. We split the setup cost, fifteen hundred each. Twenty-five cents a pack. And if the hospitals sign, Keystone gets the right of first refusal on the whole year.
-    제니: 그래서 제 제안은 이거예요. 한 달에 1만 5천 팩, 화요일에. 세팅 비용은 반반, 각자 1,500달러. 팩당 25센트. 그리고 병원들이 서명하면 키스톤이 1년 물량 전체에 대한 우선 협상권을 가져요.
+084. JENNY: So here are my terms. Fifteen thousand packs a month, on Tuesdays. We split the setup cost, fifteen hundred each. Twenty-five cents a pack. And if the hospitals sign, Keystone gets the right of first refusal on the whole year.
+    제니: 그래서 제 조건은 이거예요. 한 달에 1만 5천 팩, 화요일에. 세팅 비용은 반반, 각자 1,500달러. 팩당 25센트. 그리고 병원들이 서명하면 키스톤이 1년 물량 전체에 대한 우선 협상권을 가져요.
 
 085. HANK: And if the hospitals don't sign?
     행크: 그럼 병원들이 서명 안 하면요?
@@ -391,6 +391,7 @@
 - **split (the cost)** — (비용을) 나누다 (071)
 - **meet in the middle** — 중간에서 타협하다 (071)
 - **right of first refusal** — 우선 협상권 (082)
+- **terms** — (계약·거래) 조건 (084)
 - **Final.** — 최종 제안이에요 (077)
 - **Never trust a customer who doesn't walk away.** — 일어설 줄 모르는 고객은 믿지 마라 (101)
 

@@ -21,8 +21,8 @@
 002. JENNY: I printed everything. Six copies of the sell sheet, the buyer deck, and my notes on the pilot stores. Just in case.
     제니: 다 출력했어요. 세일즈 시트 여섯 부, 바이어용 프레젠테이션, 그리고 시범 운영 매장 메모요. 혹시 몰라서요.
 
-003. TODD: Great. Here's how today works. I do the talking. You take notes. Patty doesn't like a lot of voices in the room. She likes one voice. Mine.
-    토드: 좋아요. 오늘은 이렇게 해요. 말은 내가 해요. 제니는 메모해요. 패티는 회의실에 목소리가 많은 걸 싫어해요. 목소리 하나를 좋아하죠. 내 목소리.
+003. TODD: Great. Here's how this sell-in meeting works. I do the talking. You take notes. Patty doesn't like a lot of voices in the room. She likes one voice. Mine.
+    토드: 좋아요. 이번 입점 미팅은 이렇게 해요. 말은 내가 해요. 제니는 메모해요. 패티는 회의실에 목소리가 많은 걸 싫어해요. 목소리 하나를 좋아하죠. 내 목소리.
 
 004. JENNY: Okay. I'll take notes.
     제니: 네. 메모할게요.
@@ -33,8 +33,8 @@
 006. JENNY: Got it. Can I ask what you think she'll ask about?
     제니: 알겠어요. 패티가 뭘 물어볼 것 같은지 여쭤봐도 될까요?
 
-007. TODD: The price, the promo, the slotting fee. The usual. Patty's been a buyer for thirty years. She's seen every pitch in the world. You have to make her feel like this one is different.
-    토드: 가격, 판촉, 입점비. 늘 똑같아요. 패티는 30년 차 바이어예요. 세상의 모든 피치를 다 봤죠. 이번 건 다르다고 느끼게 해야 해요.
+007. TODD: The price, the promo, the slotting fee. The usual. Patty's been a buyer for thirty years. She's seen every pitch in the world. You have to make a case that this one is different.
+    토드: 가격, 판촉, 입점비. 늘 똑같아요. 패티는 30년 차 바이어예요. 세상의 모든 피치를 다 봤죠. 이번 건 다르다는 걸 설득력 있게 보여 줘야 해요.
 
 008. JENNY: Sorry, the slotting fee. Can you explain that one more time? I read about it, but I want to make sure.
     제니: 죄송한데, 입점비요. 한 번만 더 설명해 주실래요? 읽어 보긴 했는데 확실히 하고 싶어서요.
@@ -144,8 +144,8 @@
 043. JENNY: Since November second, sales of Bramble Bars in the twenty-three pilot stores are up thirty-one percent. In the other Northeast stores, they're up four percent. The difference is the Thursday delivery.
     제니: 11월 2일 이후로 시범 운영 매장 23곳의 브램블 바 매출이 31퍼센트 늘었어요. 나머지 북동부 매장은 4퍼센트 늘었고요. 그 차이가 목요일 배송이에요.
 
-044. PATTY: Thirty-one percent. In ten weeks.
-    패티: 31퍼센트. 10주 만에.
+044. PATTY: Thirty-one percent. In eleven weeks.
+    패티: 31퍼센트. 11주 만에.
 
 045. JENNY: And the out-of-stocks went down. Before November, those stores were empty about four days a week. Now it's less than one. The store managers are happy, because customers stopped asking, "Where are the bars?"
     제니: 그리고 품절이 줄었어요. 11월 전엔 그 매장들이 일주일에 약 나흘은 비어 있었어요. 지금은 하루도 안 돼요. 점장님들도 좋아하세요. 손님들이 "바는 어디 있어요?"라고 묻지 않게 됐으니까요.
@@ -198,8 +198,8 @@
 061. TODD: Using our number.
     토드: 우리 숫자를 쓰는 거죠.
 
-062. PATTY: Fine. Eight weeks of promo, twenty-three endcaps. That's fair. Now, slotting fees.
-    패티: 좋아요. 판촉 8주, 엔드캡 23개. 공정하네요. 이제 입점비요.
+062. PATTY: Fine. Eight weeks of promo, twenty-three endcaps. And an in-store demo in each of those stores. Now, slotting fees.
+    패티: 좋아요. 판촉 8주, 엔드캡 23개. 그리고 그 매장마다 매장 시식 행사도 해요. 이제 입점비요.
 
 063. TODD: About that. We were hoping, given our relationship, and the pilot, maybe you could reduce the slotting fee. Or waive it.
     토드: 그것 말인데요. 우리 관계도 있고, 시범 운영도 있으니까, 혹시 입점비를 좀 줄여 주시거나. 면제해 주실 수 있을까 해서요.
@@ -225,8 +225,8 @@
 070. PATTY: How many stores?
     패티: 매장 몇 곳이요?
 
-071. JENNY: I'd have to check. I don't want to guess a number in front of you. Can I get back to you on that? By tomorrow morning?
-    제니: 확인해 봐야 해요. 패티 씨 앞에서 숫자를 추측하고 싶지 않아요. 그건 나중에 답드려도 될까요? 내일 아침까지요?
+071. JENNY: I'd have to check. I don't want to guess a number in front of you. I'll get back to you on that by tomorrow morning.
+    제니: 확인해 봐야 해요. 패티 씨 앞에서 숫자를 추측하고 싶지 않아요. 그건 내일 아침까지 답드릴게요.
 
 072. PATTY: You don't want to guess. Todd, how long have you been bringing me pitches?
     패티: 추측하고 싶지 않다. 토드, 나한테 피치 들고 온 지 얼마나 됐죠?
@@ -379,13 +379,17 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
+- **sell-in (meeting)** — 입점 판매, (유통사에 신제품을 들이기 위한) 입점 미팅 (003)
 - **I'll take it from there.** — 그다음은 내가 할게요 (005)
+- **make a case** — (근거를 들어) 설득하다, 주장을 펴다 (007)
 - **slotting fee** — 입점비(신제품을 진열하는 대가로 유통사에 내는 돈) (008~009, 064)
+- **velocity** — 회전율, 판매 속도 (014, 034)
 - **fair warning** — 미리 말해 두는데 (021)
 - **in a mood** — 기분이 안 좋은 (021~022)
 - **Show me velocity.** — 회전율(얼마나 빨리 팔리는지)을 보여 줘요 / 패티의 말버릇 (033, 089)
 - **out-of-stock** — 품절 (045)
 - **in return** — 그 대가로 (055)
+- **in-store demo** — 매장 시식 행사 (062)
 - **waive (a fee)** — (수수료를) 면제하다 (063~064)
 - **non-starter** — 논의할 가치도 없는 것 (064)
 - **I'll get back to you on that.** — 그건 나중에 답드릴게요 (071)
@@ -396,7 +400,7 @@
 
 ## 직장 생존 팁 (낭독하지 않음)
 
-- 바이어 앞에서 모르는 숫자를 추측해서 말하지 않는다. "Can I get back to you on that?"이라고 하고, 약속한 시간에 정확한 숫자를 보낸다.
+- 바이어 앞에서 모르는 숫자를 추측해서 말하지 않는다. "I'll get back to you on that."이라고 하고, 약속한 시간에 정확한 숫자를 보낸다.
 - 고객에게 수량이나 날짜를 약속하기 전에, 그걸 실제로 만들어 낼 부서에 먼저 확인한다. 여유분을 남겨 둔 약속이어야 지킬 수 있다.
 
 ## 다음 화 예고 (낭독하지 않음)

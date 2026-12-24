@@ -42,8 +42,8 @@
 009. JENNY: Oh. Oh my God. Zoe, look.
     제니: 아. 세상에. 조이, 봐요.
 
-010. ZOE: It's the endcap. It's our endcap.
-    조이: 엔드캡이다. 우리 엔드캡이야.
+010. ZOE: It's the endcap. It's our endcap. Okay, six-thirty was worth it.
+    조이: 엔드캡이다. 우리 엔드캡이야. 좋아, 여섯 시 반에 나온 보람이 있네.
 
 011. GUS: The whole thing. Right at the front of aisle seven. Peach, lemon ginger, blackberry. And the little sign. "Half the sugar. Two ninety-nine intro price."
     거스: 전부 다요. 7번 통로 바로 앞에. 복숭아, 레몬 생강, 블랙베리. 그리고 작은 안내판도. "설탕은 절반. 출시가 2.99달러."
@@ -105,8 +105,8 @@
 030. GUS: Thank you for listening. Now, before you go, take a can. On the house. You should drink the first one in front of your own endcap.
     거스: 들어 줘서 고마워요. 자, 가기 전에 캔 하나 가져가요. 공짜예요. 첫 캔은 자기 엔드캡 앞에서 마셔야지.
 
-031. MOM: Jenny! Is it today? Is it on the shelf? I've been waiting since five a.m. Ohio time.
-    엄마: 제니! 오늘이야? 선반에 올라갔어? 오하이오 시간으로 새벽 다섯 시부터 기다렸어.
+031. MOM: Jenny! Is it today? Is it on the shelf? I've been waiting since five a.m.
+    엄마: 제니! 오늘이야? 선반에 올라갔어? 새벽 다섯 시부터 기다렸어.
 
 032. JENNY: It's on the shelf, Mom. I'm sitting on a bench outside the store right now. I can see the endcap through the window. It's at the end of the aisle, where everybody walks past.
     제니: 선반에 올라갔어, 엄마. 지금 매장 밖 벤치에 앉아 있어. 창문으로 엔드캡이 보여. 통로 끝에 있어. 다들 지나가는 데.
@@ -192,7 +192,7 @@
 059. BRANDON: Caroline's waiting for you. She said nobody opens the email from Patty until you're back.
     브랜던: 캐롤라인이 너 기다리고 있어. 네가 돌아올 때까지 아무도 패티 메일 열지 말래.
 
-060. CAROLINE: Jenny. Good. Everyone's here. Howard, Brandon, Zoe. Frank's on the phone. Lauren's on the phone. Patty sent the day-one numbers ten minutes ago. Jenny, you read it.
+060. CAROLINE: Jenny. Good. Everyone's here. Howard, Brandon, Zoe. Frank's on the phone. Lauren's on the phone. Patty sent the first-day numbers ten minutes ago. Jenny, you read it.
     캐롤라인: 제니. 좋아요. 다 모였네요. 하워드, 브랜던, 조이. 프랭크는 전화로. 로런도 전화로. 패티가 10분 전에 첫날 실적을 보냈어요. 제니, 읽어 봐요.
 
 061. JENNY: Me?
@@ -213,8 +213,8 @@
 066. ZOE: Woo! Eight thousand two hundred! Best first day in four years!
     조이: 우! 8,200! 4년 만에 최고의 첫날!
 
-067. BRANDON: Fifty-one cans per store! Our target was eighteen per week!
-    브랜던: 매장당 51캔! 우리 목표는 일주일에 18캔이었는데!
+067. BRANDON: Fifty-one cans per store! We beat the target! It was eighteen per week!
+    브랜던: 매장당 51캔! 목표를 넘었어요! 목표가 일주일에 18캔이었는데!
 
 068. HOWARD: Wait. Don't celebrate yet.
     하워드: 잠깐. 아직 축하하지 마요.
@@ -222,8 +222,8 @@
 069. ZOE: Howard! Come on!
     조이: 하워드! 왜 그래요!
 
-070. HOWARD: I'm serious. Day one is always big. People are curious. And the price is two ninety-nine. The real test is after the promo ends, when it's three forty-nine. That's in April. Patty said it herself.
-    하워드: 진지하게 하는 말이에요. 첫날은 항상 커요. 사람들이 궁금해하니까. 그리고 가격이 2달러 99센트잖아요. 진짜 시험은 판촉이 끝나고 3달러 49센트가 될 때예요. 그게 4월이에요. 패티도 직접 그렇게 말했잖아요.
+070. HOWARD: I'm serious. Day one is always big. People are curious. And the price is two ninety-nine. The real test is sell-through after the promo ends, when it's three forty-nine. That's in April. Patty said it herself.
+    하워드: 진지하게 하는 말이에요. 첫날은 항상 커요. 사람들이 궁금해하니까. 그리고 가격이 2달러 99센트잖아요. 진짜 시험은 판촉이 끝나고 3달러 49센트가 됐을 때의 판매율이에요. 그게 4월이에요. 패티도 직접 그렇게 말했잖아요.
 
 071. JENNY: Howard is right. Day one is not velocity. Velocity is week ten. I'll track it every Monday. Eighteen cans per store per week, after the promo.
     제니: 하워드 말이 맞아요. 첫날은 회전율이 아니에요. 회전율은 10주 차예요. 매주 월요일마다 추적할게요. 판촉 후 매장당 주 18캔.
@@ -246,8 +246,8 @@
 077. JENNY: I can hear you, Frank.
     제니: 들려요, 프랭크.
 
-078. FRANK: Forty years, I've seen a lot of launches. Most of them, sales promises everything and the warehouse stays up all night. This one, we stayed up all night together. That's the first time. Good job, kid.
-    프랭크: 40년 동안 출시를 많이 봤어. 대부분은 영업이 다 약속하고 창고가 밤새지. 이번엔 같이 밤샜어. 그건 처음이야. 잘했다, 꼬마.
+078. FRANK: Forty years, I've seen a lot of launches. Most of them, sales promises everything and the warehouse stays up all night. This one, we stayed up all night together. That's the first time. And it paid off. Good job, kid.
+    프랭크: 40년 동안 출시를 많이 봤어. 대부분은 영업이 다 약속하고 창고가 밤새지. 이번엔 같이 밤샜어. 그건 처음이야. 그리고 결실을 맺었지. 잘했다, 꼬마.
 
 079. LAUREN: And from marketing, thank you. For reading the cans. Three times.
     로런: 그리고 마케팅팀에서도 고마워요. 캔을 읽어 줘서요. 세 번씩.
@@ -382,13 +382,17 @@
 - **launch day** — 출시일 (088)
 - **on the house** — 무료로, 가게가 내는 (030)
 - **intro price** — 출시 기념 가격 (011)
+- **worth it** — ~한 보람이 있는 (010)
 - **eye level / facings** — 눈높이 / 진열 줄 수 (016~017)
 - **planogram** — 진열 배치도 (017)
 - **sell out (of something)** — ~이 다 팔리다 (064, 097)
-- **day-one numbers** — 첫날 실적 (060)
+- **first-day numbers** — 첫날 실적 (060)
+- **beat the target** — 목표를 넘어서다 (067)
 - **Don't celebrate yet.** — 아직 축하하지 마요 (068)
 - **The real test is ___.** — 진짜 시험은 ~이다 (070)
+- **sell-through** — (입고 대비) 판매율, 실제로 팔려 나가는 정도 (070)
 - **track (something)** — 추적하다, 꾸준히 확인하다 (071)
+- **It paid off.** — 결실을 봤다, 보람이 있었다 (078)
 - **deliver** — (약속한 것을) 해내다 (083)
 - **invoice** — 청구서 (103)
 - **Not a work coffee.** — 업무로 마시는 커피가 아니에요 (107~112)

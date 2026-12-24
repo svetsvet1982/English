@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 10화 · 입사 25주차 · 서사 기능: 혼자 하는 피칭, 신사업의 씨앗
-> - 배경: 재비츠 센터 'Northeast Food Expo' 브램블 부스(아침 개장) → 부스(정오, 혼자) → 부스(오후 2시, 경쟁사 방문) → 부스(오후 4시, 병원 식당 매니저) → 전시장 출구(폐장, 오웬). 2027년 2월 24일 수요일.
+> - 배경: 재비츠 센터 'Northeast Food Expo' 브램블 부스(아침 개장) → 부스(오후 1시 넘어, 혼자) → 부스(오후 2시, 경쟁사 방문) → 부스(오후 4시, 병원 식당 매니저) → 전시장 출구(폐장, 오웬). 2027년 2월 24일 수요일.
 > - 등장인물: Jenny, Zoe, Todd, Brandon, Gary Lund(허드슨 밸리 프레시 바이어, 단역), Kyle(크레스트필드 영업사원, 단역), Bev Thornton(머시 힐 병원 엘름허스트 급식 매니저, 단역), Owen
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 박람회 부스 응대, 30초 피치, 잠재 고객 파악, 경쟁사의 정보 캐기 피하기
 > - 이번 화의 핵심 표현: "booth", "foot traffic", "pitch", "lead", "qualify a lead", "follow up", "I'll shoot you an email.", "I can't share that.", "Let's grab a coffee."
-> - 복선/연결: 허드슨 밸리 프레시 후속 미팅(→3부) · 머시 힐 병원(엘름허스트) 급식 매니저 베브 — 엑토르가 번호를 준 사람(1부 12화) → "우리 병원엔 이런 게 없다"(→3부 4~5화 Bramble Works) · 조이의 4번 규칙 "프로젝트가 끝날 때까지 에이전시 사람과 사귀지 마"(→2부 12화 오웬의 커피 제안)
+> - 복선/연결: 허드슨 밸리 프레시 후속 미팅(→3부) · 머시 힐 병원(엘름허스트) 급식 매니저 베브 — 엑토르가 12월에 제니의 번호를 건네준 사람(1부 12화) → "우리 병원엔 이런 게 없다"(→3부 4~5화 Bramble Works) · 조이의 4번 규칙 "프로젝트가 끝날 때까지 에이전시 사람과 사귀지 마"(→2부 12화 오웬의 커피 제안)
 
 ---
 
@@ -21,8 +21,8 @@
 002. JENNY: And the cans have stickers. I checked every one this morning. Three times.
     제니: 그리고 캔마다 스티커 붙어 있어요. 오늘 아침에 하나하나 다 확인했어요. 세 번씩.
 
-003. ZOE: Of course you did. The doors open at nine. There are eleven thousand people coming today. Buyers, distributors, store owners, and people from every food company in the Northeast.
-    조이: 당연히 그랬겠지. 문은 아홉 시에 열려. 오늘 만 천 명이 와. 바이어, 유통업자, 가게 사장님들, 그리고 북동부의 모든 식품 회사 사람들.
+003. ZOE: Of course you did. The doors open at nine. Eleven thousand people are coming today. That's a lot of foot traffic. Buyers, distributors, store owners, and people from every food company in the Northeast.
+    조이: 당연히 그랬겠지. 문은 아홉 시에 열려. 오늘 만 천 명이 와. 유동 인구가 엄청나. 바이어, 유통업자, 가게 사장님들, 그리고 북동부의 모든 식품 회사 사람들.
 
 004. JENNY: Eleven thousand. And three of us at the booth.
     제니: 만 천 명. 그리고 부스엔 우리 셋.
@@ -63,8 +63,8 @@
 016. JENNY: Not all of them. Just the right ones.
     제니: 다는 아니고요. 맞는 사람들이랑만요.
 
-017. ZOE: Okay. Booth rules. Rule one: don't sit down. People don't stop at a booth where someone's sitting. Rule two: don't look at your phone. Rule three: ask a question before you pitch.
-    조이: 좋아. 부스 규칙. 하나: 앉지 마. 누가 앉아 있는 부스엔 사람들이 안 멈춰. 둘: 휴대폰 보지 마. 셋: 피치하기 전에 질문부터 해.
+017. ZOE: Okay. Booth rules. Rule one: don't sit down. People don't stop at a booth where someone's sitting. Rule two: don't look at your phone. Rule three: ask a question before you pitch. That's how you qualify a lead.
+    조이: 좋아. 부스 규칙. 하나: 앉지 마. 누가 앉아 있는 부스엔 사람들이 안 멈춰. 둘: 휴대폰 보지 마. 셋: 피치하기 전에 질문부터 해. 그래야 진짜 고객이 될 사람인지 알 수 있어.
 
 018. JENNY: Ask a question first. My dad's rule.
     제니: 질문부터 하기. 아빠 규칙이에요.
@@ -78,8 +78,8 @@
 021. ZOE: That's good. Short. Clear. Now smile while you say it. You're not giving a presentation. You're giving away free drinks.
     조이: 좋다. 짧고. 명확하고. 이제 웃으면서 말해. 발표하는 거 아니야. 공짜 음료 나눠 주는 거야.
 
-022. JENNY: Twelve-fifteen. Zoe's gone. Okay. Don't sit. Don't look at your phone. Smile.
-    제니: 열두 시 십오 분. 조이 갔다. 좋아. 앉지 말고. 휴대폰 보지 말고. 웃자.
+022. JENNY: One-fifteen. Zoe's gone. Okay. Don't sit. Don't look at your phone. Smile.
+    제니: 한 시 십오 분. 조이 갔다. 좋아. 앉지 말고. 휴대폰 보지 말고. 웃자.
 
 023. GARY: Excuse me. Is this the granola company? Bramble?
     게리: 실례합니다. 여기가 그 그래놀라 회사예요? 브램블?
@@ -183,8 +183,8 @@
 056. JENNY: I almost told you. I really wanted to. But a guy at a holiday party once taught me that some things stay between us.
     제니: 거의 말할 뻔했어요. 진짜 말하고 싶었어요. 근데 연말 파티에서 어떤 애가 어떤 건 우리끼리만 알아야 한다고 가르쳐 줬거든요.
 
-057. KYLE: Well, here's something I can share. I've been at Crestfield for nine years. If you ever want to leave Bramble, we pay thirty percent more. Here's my card.
-    카일: 그럼 내가 말해 줄 수 있는 걸 하나 줄게요. 난 크레스트필드에 9년 있었어요. 혹시 브램블을 떠나고 싶으면, 우린 30퍼센트 더 줘요. 여기 내 명함이요.
+057. KYLE: Well, here's something I can share. I've been at Crestfield for nine years. If you ever want to leave Bramble, we pay thirty percent more. Here's my card. Let's grab a coffee sometime.
+    카일: 그럼 내가 말해 줄 수 있는 걸 하나 줄게요. 난 크레스트필드에 9년 있었어요. 혹시 브램블을 떠나고 싶으면, 우린 30퍼센트 더 줘요. 여기 내 명함이요. 언제 커피 한잔해요.
 
 058. JENNY: Thank you. I'm happy where I am. But I'll keep the card. For the record.
     제니: 감사해요. 지금 있는 곳에서 행복해요. 근데 명함은 갖고 있을게요. 기록용으로요.
@@ -363,8 +363,8 @@
 116. JENNY: March first. Five days.
     제니: 3월 1일. 닷새.
 
-117. ZOE: Five days. You can wait five days. You waited forty-seven cold calls for Hector.
-    조이: 닷새. 닷새는 기다릴 수 있잖아. 엑토르 때는 콜드콜 마흔일곱 통을 기다렸는데.
+117. ZOE: Five days. You can wait five days. You got through forty-seven rejections before Hector.
+    조이: 닷새. 닷새는 기다릴 수 있잖아. 엑토르 전에 거절을 마흔일곱 번이나 버텼잖아.
 
 118. JENNY: That's not the same thing.
     제니: 그건 같은 게 아니에요.
@@ -380,16 +380,18 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **booth** — (박람회) 부스 (001, 017)
+- **foot traffic** — 유동 인구, 오가는 방문객 수 (003)
 - **change of plans** — 계획 변경 (005)
 - **health-conscious** — 건강을 중시하는 (029)
 - **decision maker** — 결정권자 (036~037)
 - **follow up (with someone)** — 후속 연락을 하다 (040)
 - **I'll shoot you an email.** — 메일 보낼게요 (040)
 - **lead** — 잠재 고객 (044, 094)
-- **qualify a lead** — 잠재 고객이 진짜 고객이 될지 질문으로 확인하다 (026~039)
+- **qualify a lead** — 잠재 고객이 진짜 고객이 될지 질문으로 확인하다 (017, 실제 적용 026~039)
 - **lanyard** — 목걸이 줄(출입증용) (050)
 - **Busted.** — 들켰다 (051)
 - **I can't share that.** — 그건 말씀드릴 수 없어요 (052)
+- **Let's grab a coffee.** — 커피 한잔해요 (057)
 - **fishing for (information)** — (정보를) 캐내려 하다 (060)
 - **procurement** — 구매(부서), 조달 (079)
 - **word for word** — 토씨 하나 안 틀리고 (084)

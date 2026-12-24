@@ -87,8 +87,8 @@
 024. BRANDON: And if you order this week, I can give you twenty percent off your first order. Yes? Great! I'll send you the paperwork right now.
     브랜던: 그리고 이번 주에 주문하시면 첫 주문 20퍼센트 할인해 드릴 수 있어요. 네? 좋습니다! 지금 바로 서류 보내 드릴게요.
 
-025. BRANDON: And that's one. Before lunch.
-    브랜던: 그리고 한 건. 점심 전에.
+025. BRANDON: And that's how you close the deal. Before lunch.
+    브랜던: 계약은 이렇게 따내는 거야. 점심 전에.
 
 026. JENNY: Brandon, can you even give twenty percent off? Did Todd say we could do that?
     제니: 브랜던, 너 20퍼센트 할인해 줘도 되는 거야? 토드가 그래도 된다고 했어?
@@ -135,8 +135,8 @@
 040. TODD: Two! That's great, Brandon. Seriously. That's better than I did. Jenny?
     토드: 두 건! 대단해요, 브랜던. 진심으로. 나보다 잘했네. 제니는?
 
-041. JENNY: Forty-seven calls. Forty-seven nos. Three numbers didn't work. Two people hung up before I finished my name.
-    제니: 47통. 47번 거절. 세 번호는 연결이 안 됐어요. 두 분은 제 이름 다 말하기도 전에 끊었어요.
+041. JENNY: Forty-seven calls. Forty-seven no's. Zero yeses. Two people hung up before I could even finish my name.
+    제니: 47통. 47번 거절. 승낙은 0건. 두 분은 제 이름 다 말하기도 전에 끊었어요.
 
 042. TODD: Zero. Okay. Well, that's normal. Most people get zero. Tomorrow's another day. You have until Wednesday afternoon.
     토드: 0건. 그래요. 뭐, 그게 정상이에요. 대부분 0건이에요. 내일은 또 새로운 날이니까. 수요일 오후까지 시간 있어요.
@@ -225,8 +225,8 @@
 070. HECTOR: Hector Delgado. Owner, manager, cashier, and the guy who fixes the lights. Who's this?
     엑토르: 엑토르 델가도예요. 사장이자 매니저이자 계산원이자 전등 고치는 사람이죠. 누구세요?
 
-071. JENNY: My name is Jenny. I work for a food company in Manhattan. I'm not going to try to sell you anything right now. I'm actually just curious. Can I ask you about your store?
-    제니: 저는 제니라고 해요. 맨해튼에 있는 식품 회사에서 일해요. 지금 뭘 팔려는 건 아니고요. 그냥 궁금해서요. 가게에 대해 여쭤봐도 될까요?
+071. JENNY: My name is Jenny. I work for a food company in Manhattan. I'm not going to try to sell you anything right now. I'm actually just curious. Tell me about your store.
+    제니: 저는 제니라고 해요. 맨해튼에 있는 식품 회사에서 일해요. 지금 뭘 팔려는 건 아니고요. 그냥 궁금해서요. 가게 얘기 좀 들려주세요.
 
 072. HECTOR: About my store? Nobody ever asks about my store. They just want me to buy their stuff.
     엑토르: 우리 가게에 대해서요? 아무도 우리 가게에 대해선 안 물어봐요. 다들 자기 물건 사라고만 하지.
@@ -354,8 +354,8 @@
 113. TODD: Classic Howard. Jenny?
     토드: 하워드답네. 제니는?
 
-114. JENNY: One. Delgado's Market, ten boxes, regular price. The paperwork's done. And I'm calling him again in two weeks.
-    제니: 한 건이요. 델가도스 마켓, 열 상자, 정상가. 서류 끝났어요. 그리고 2주 뒤에 다시 전화드릴 거예요.
+114. JENNY: One. Delgado's Market, ten boxes, regular price. The paperwork's done. And my first follow-up call is in two weeks.
+    제니: 한 건이요. 델가도스 마켓, 열 상자, 정상가. 서류 끝났어요. 그리고 2주 뒤에 첫 후속 전화를 드릴 거예요.
 
 115. TODD: Ten boxes. Cute. Honestly, that's like two hundred and fifty dollars. But a yes is a yes. Lunch is on me, Jenny. Anywhere in Manhattan.
     토드: 열 상자라. 귀엽네. 솔직히 그거 한 250달러예요. 그래도 승낙은 승낙이지. 점심은 내가 살게요, 제니. 맨해튼 어디든.
@@ -380,6 +380,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **cold call** — 모르는 사람에게 거는 영업 전화 (003~004)
+- **close the deal** — 계약을 성사시키다, 거래를 따내다 (025)
 - **hang up (on someone)** — (상대의 말 도중에) 전화를 끊다 (007, 016)
 - **Not interested.** — 관심 없어요 / 가장 흔한 거절 (015)
 - **gatekeeper** — (결정권자에게 가는 길을 막는) 전화 받는 사람, 비서 (018)
@@ -387,11 +388,12 @@
 - **I'll keep it short.** — 짧게 말씀드릴게요 (022)
 - **Is now a bad time?** — 지금 통화하기 곤란하세요? (028)
 - **Call me never.** — 영영 전화하지 마요 / '나중에 전화해'를 비튼 농담 (032)
-- **Tell me about your store / Can I ask about your store?** — 가게에 대해 여쭤봐도 될까요? (071)
+- **Tell me about your store.** — 가게 얘기 좀 들려주세요 / 팔기 전에 먼저 상대에 대해 묻는 말 (071)
 - **in and out** — 잠깐 들렀다 바로 나가는 (076)
 - **night shift** — 야간 근무 (078)
 - **take over** — (가업 등을) 물려받다 (086)
 - **paperwork** — 계약·주문 서류 (100, 114)
+- **follow-up call** — 후속 전화, 사후 확인 전화 (114)
 - **A yes is a yes.** — 승낙은 승낙이다 (115)
 
 ## 직장 생존 팁 (낭독하지 않음)

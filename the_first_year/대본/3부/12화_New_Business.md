@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Zoe, Maggie, Caroline, Raj, Brandon, Frank, Luz, Owen, Mom, Dad
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 회사의 큰 결정 듣기, 승진 면담, 감사 표현, 새 역할 받아들이기
-> - 이번 화의 핵심 표현: "stay private", "promotion", "raise", "business development", "step into a role", "You earned it.", "new chapter", "Who's your first customer?"
+> - 이번 화의 핵심 표현: "stay private", "promotion", "raise", "business development", "step into the role", "You earned it.", "new chapter", "Who's your first customer?"
 > - 복선/연결: 매기의 칼더 거절 — 포스트잇 낭독 · 신사업 개발팀 신설, 캐롤라인 수석 부사장 승진, 라즈 정식 영업 디렉터 · 제니 어소시에이트 매니저(연봉 7만 8천), 할당량 40만 달러 조정 · 브랜던 크레스트필드 거절, 합류 자원(→4부 1화 첫 팀) · 엄마의 "Did you eat?"(각 부 마지막 화) · 4부의 과제: 머시 힐 12곳 계약, 구매 총괄 글로리아
 
 ---
@@ -159,8 +159,8 @@
 048. JENNY: Thank you. For the stretch assignment in December. For the dotted line. For "Bottom line?" For the snow day. For believing me in April. For all of it.
     제니: 감사해요. 12월의 도전 과제. 점선 보고. "결론은?" 눈 오던 날. 4월에 제 말을 믿어 주신 거. 전부 다요.
 
-049. CAROLINE: You earned it. Every part. Now step into the role. It's going to be harder than being a coordinator. You'll have to make decisions alone. You'll have to say no to people.
-    캐롤라인: 다 제니가 얻어 낸 거예요. 하나하나. 이제 그 역할에 들어가요. 코디네이터보다 힘들 거예요. 혼자 결정해야 하고. 사람들한테 거절도 해야 할 거예요.
+049. CAROLINE: You earned it. Every part. This is a new chapter. Now step into the role. It's going to be harder than being a coordinator. You'll have to make decisions alone. You'll have to say no to people.
+    캐롤라인: 다 제니가 얻어 낸 거예요. 하나하나. 이제 새로운 장이 시작된 거예요. 그 역할에 들어가요. 코디네이터보다 힘들 거예요. 혼자 결정해야 하고. 사람들한테 거절도 해야 할 거예요.
 
 050. JENNY: I'm learning to say no. "I can do A or B, but not both."
     제니: 거절하는 거 배우고 있어요. "A나 B는 할 수 있지만 둘 다는 안 돼요."
@@ -385,10 +385,11 @@
 - **Not acting. Permanent.** — 대행이 아니라 정식 (019)
 - **business development** — 신사업 개발 (021)
 - **mid-year promotions** — 연중 승진 (024)
-- **promote / promotion** — 승진시키다 / 승진 (030~032)
+- **promote / promotion** — 승진시키다 / 승진 (030, 034, 055)
 - **raise** — 연봉 인상 (034)
 - **You're on track.** — 순조롭게 가고 있어요 (040)
 - **You earned it.** — 네가 얻어 낸 거야 (049)
+- **new chapter** — 새로운 장, 새 출발 (049)
 - **step into the role** — 그 역할을 맡다, 역할에 들어서다 (049)
 - **fair and square** — 정정당당하게 (058)
 - **first on (someone's) list** — ~의 명단 1순위 (070)

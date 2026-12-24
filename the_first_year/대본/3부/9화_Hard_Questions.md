@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Zoe, Kelly, Maggie, Howard, Frank, Todd, Brandon, Caroline
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 피칭, 날카로운 질문에 즉석으로 답하기, 모르는 것 인정하기, 승인받기
-> - 이번 화의 핵심 표현: "think on your feet", "fair point", "I'll get back to you on that.", "greenlight", "pilot budget", "worst case", "Make it simple.", "Why you?"
+> - 이번 화의 핵심 표현: "think on your feet", "fair point", "Can I get back to you on that?", "greenlight", "pilot funding", "worst case", "Make it simple.", "Why you?"
 > - 복선/연결: 매기의 질문 "Why you?" — "I'm the one who listened."(3부 8화 아빠) · 프랭크의 질문 — 병원 식품 안전 규정(→제니가 금요일까지 답하기로) · 시범 예산 1만 8천 달러, 머시 힐 휴게실 3곳, 8주(→4부) · 시범 사업은 캐롤라인에게 보고(→3부 12화 신사업 개발팀) · 토드의 반응(→3부 10화)
 
 ---
@@ -42,8 +42,8 @@
 009. JENNY: That's actually funny. And kind of smart.
     제니: 그거 사실 웃기다. 그리고 좀 똑똑하고.
 
-010. KELLY: Tell that to Howard. Good luck, Jenny. They're hungry. And I don't mean for snacks.
-    켈리: 하워드한테 말해. 행운을 빌어, 제니. 다들 배고파. 간식 말하는 거 아니야.
+010. KELLY: Tell that to Howard. Good luck, Jenny. Think on your feet. They're hungry. And I don't mean for snacks.
+    켈리: 하워드한테 말해. 행운을 빌어, 제니. 순발력 있게 대답해. 다들 배고파. 간식 말하는 거 아니야.
 
 011. MAGGIE: Jenny Walsh. Come in. Sit down, or stand, whatever you like. You have ten minutes. Then we'll ask questions. Ready?
     매기: 제니 월시. 들어와요. 앉든지 서든지 편한 대로 해요. 10분 있어요. 그다음에 질문할게요. 준비됐어요?
@@ -81,8 +81,8 @@
 022. JENNY: The hospital pays from its employee wellness budget. The food is free for the night staff. Bev Thornton at Mercy Hill has offered three break rooms for a pilot.
     제니: 비용은 병원이 직원 복지 예산에서 내요. 야간 직원들한텐 무료고요. 머시 힐의 베브 손턴 씨가 시범 사업용으로 휴게실 세 곳을 내주겠다고 했어요.
 
-023. JENNY: I'm asking for eight weeks and a budget of eighteen thousand dollars. If it works, Mercy Hill has twelve hospitals. If it doesn't work, we stop, and we learn something. Thank you.
-    제니: 8주와 1만 8천 달러의 예산을 요청드려요. 잘되면 머시 힐엔 병원이 열두 곳 있어요. 안 되면 멈추고, 뭔가를 배우는 거예요. 감사합니다.
+023. JENNY: I'm asking for eight weeks and a budget of eighteen thousand dollars. If it works, Mercy Hill has twelve hospitals. Worst case, it doesn't work. We stop, and we learn something. Thank you.
+    제니: 8주와 1만 8천 달러의 예산을 요청드려요. 잘되면 머시 힐엔 병원이 열두 곳 있어요. 최악의 경우엔 안 되는 거죠. 그럼 멈추고, 뭔가를 배우는 거예요. 감사합니다.
 
 024. MAGGIE: That was eight minutes. You finished early.
     매기: 8분이었어요. 일찍 끝냈네요.
@@ -285,8 +285,8 @@
 090. JENNY: Oh my God.
     제니: 세상에.
 
-091. ZOE: You did it! You did it!
-    조이: 해냈다! 해냈어!
+091. ZOE: They greenlit it! You did it!
+    조이: 승인 났어! 해냈어!
 
 092. BRANDON: Wait, there's more. "Jenny's pilot will report to Caroline Brennan, VP of Sales. Bramble was started by my mother, who fed dockworkers at four-thirty in the morning. Today, someone reminded me why. Make it simple. Maggie."
     브랜던: 잠깐, 더 있어. "제니의 시범 사업은 영업 부사장 캐롤라인 브레넌에게 보고합니다. 브램블은 새벽 네 시 반에 부두 노동자들을 먹이던 우리 어머니가 시작했습니다. 오늘, 누군가 그 이유를 다시 일깨워 줬습니다. 간단하게 해 봐요. 매기."
@@ -380,15 +380,17 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **You're on at two.** — 두 시에 네 차례야 (003)
+- **worst case** — 최악의 경우 (023)
 - **finish early** — 일찍 끝내다 (024)
 - **Fair point.** — 맞는 말씀이에요 (039)
 - **I hate people who guess.** — 추측하는 사람은 싫어요 / 하워드 (040)
 - **Can I get back to you on that?** — 그건 나중에 답드려도 될까요? (049)
 - **She knows what she doesn't know.** — 자기가 모르는 게 뭔지 안다 (052)
 - **Why you?** — 왜 당신이에요? / 매기의 질문 (053)
-- **think on your feet** — 즉석에서 생각하다 (전반)
+- **think on your feet** — 즉석에서 생각하다, 순발력 있게 대처하다 (010)
 - **pilot funding** — 시범 사업 예산 (087)
-- **greenlight** — 승인하다, 허락하다 (전반)
+- **greenlight** — 승인하다, 허락하다 / 과거형 greenlit (091)
+- **Make it simple.** — 단순하게 하라 / 매기의 서명 문구 (092)
 - **report to** — ~에게 보고하다 (092, 097)
 - **Don't take it personally.** — 개인적으로 받아들이지 마요 (102)
 - **the edge of what you know** — 자기가 아는 것의 한계 (108~109)

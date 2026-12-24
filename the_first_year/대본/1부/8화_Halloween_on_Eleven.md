@@ -60,8 +60,8 @@
 015. ZOE: Walk around, talk to people you don't know, especially people from other departments. Parties are the only time the people upstairs act like normal humans.
     조이: 돌아다니면서 모르는 사람들, 특히 다른 부서 사람들이랑 얘기해. 위층 사람들이 평범한 인간처럼 구는 건 파티 때뿐이야.
 
-016. JENNY: What do I even say to them? "Hi, I'm the reply-all girl"?
-    제니: 근데 무슨 말을 해요? "안녕하세요, 전체 회신 그 애예요"?
+016. JENNY: I'm terrible at small talk. What do I even say? "Hi, I'm the reply-all girl"?
+    제니: 저 스몰토크 진짜 못해요. 무슨 말을 해요? "안녕하세요, 전체 회신 그 애예요"?
 
 017. ZOE: Honestly, the shirt does that for you. It breaks the ice. Then you ask them a question. The best one is, "What are you working on these days?" People love talking about themselves.
     조이: 솔직히 그건 티셔츠가 알아서 해 줘. 어색함을 깨 주지. 그다음에 질문을 해. 제일 좋은 건 "요즘 뭐 하고 계세요?"야. 사람들은 자기 얘기 하는 걸 좋아해.
@@ -380,6 +380,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **mingle** — (파티에서) 여러 사람과 어울리다 (013~015)
+- **small talk** — (가벼운) 잡담, 스몰토크 (016)
 - **break the ice** — 어색한 분위기를 깨다 (017)
 - **What are you working on these days?** — 요즘 뭐 하고 계세요? / 스몰토크 질문 (017, 043)
 - **elevator pitch** — 짧은 시간(30초) 안에 자신이나 아이디어를 소개하는 말 (019~021)
@@ -400,4 +401,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 토드의 '신입 통과의례'. 퀸즈와 브롱크스의 동네 마트 50곳에 하루 종일 콜드콜. 마흔일곱 번의 거절 — 1부 9화 **Cold Call**.
+- 토드의 '신입 통과의례'. 퀸즈와 브롱크스의 동네 마트 50곳에 하루 종일 콜드콜. 마흔일곱 통의 전화, 승낙은 0건 — 1부 9화 **Cold Call**.

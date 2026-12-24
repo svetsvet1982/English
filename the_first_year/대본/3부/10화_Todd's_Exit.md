@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Bev, Rosa, Todd, Sandra, Zoe, Brandon, Caroline, Reggie
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 보복 시도에 대응하기, 동료의 퇴사, 어색한 작별 인사
-> - 이번 화의 핵심 표현: "pursue other opportunities", "part ways", "effective immediately", "clean slate", "no hard feelings", "Good luck out there.", "retaliation", "Let's loop in Sandra."
+> - 이번 화의 핵심 표현: "pursue other opportunities", "part ways", "effective immediately", "clean slate", "no hard feelings", "Good luck out there.", "retaliation", "Can we loop in Sandra?"
 > - 복선/연결: 첫 시범 배달 — 로사의 반응(→3부 11화 칼더 방문, 4부) · 토드가 허드슨 밸리를 빼앗으려 함 → 43페이지 · 라즈가 키 어카운트 대행 · 토드의 진짜 조언 "할당량이 너를 나로 만들게 두지 마"(→4부 제니가 매니저가 될 때) · 토드의 출입증 반납
 
 ---
@@ -168,8 +168,8 @@
 051. BRANDON: "Pursue other opportunities." That's what they say when—
     브랜던: "다른 기회를 찾아." 그건 보통—
 
-052. JENNY: I know what they say. Everyone knows.
-    제니: 무슨 뜻인지 알아. 다들 알지.
+052. JENNY: I know what it means. They decided to part ways. Everyone knows.
+    제니: 무슨 뜻인지 알아. 회사랑 갈라서기로 한 거지. 다들 알아.
 
 053. JENNY: "Raj Mehta will lead the Key Accounts team as acting director, in addition to Regional and Natural. Brandon and Jenny will report to Raj, starting Monday. Please thank Todd for his five years at Bramble."
     제니: "라즈 메타가 지역·자연식품 팀과 함께 키 어카운트 팀을 디렉터 대행으로 이끕니다. 브랜던과 제니는 월요일부터 라즈에게 보고합니다. 브램블에서 5년간 일한 토드에게 감사 인사를 전해 주세요."
@@ -386,7 +386,7 @@
 - **internal investigation** — 내부 조사 (047)
 - **effective immediately** — 즉시 시행 (049)
 - **pursue other opportunities** — 다른 기회를 찾다 / 퇴사를 완곡하게 이르는 말 (050~051)
-- **part ways** — 갈라서다, 헤어지다 (전반)
+- **part ways** — 갈라서다, 헤어지다 / 퇴사·해고를 완곡하게 이르는 말 (052)
 - **It feels like weather.** — 날씨 같은 기분이다(내가 한 일이 아니라 일어난 일) / 캐롤라인 (066~068)
 - **Don't let the quota make you me.** — 할당량이 너를 나로 만들게 두지 마 / 토드의 조언 (089)
 - **clean slate** — 깨끗한 새 출발 (098~099)

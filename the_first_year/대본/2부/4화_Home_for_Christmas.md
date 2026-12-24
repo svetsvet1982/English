@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Mom, Dad
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 휴가 중 업무 연락에 대응하기, 경계 설정, 부재중 자동 응답
-> - 이번 화의 핵심 표현: "PTO", "out of office", "work-life balance", "set boundaries", "unplug", "It can wait until Monday.", "early retirement package", "consolidate"
+> - 이번 화의 핵심 표현: "PTO", "out of office", "work-life balance", "set a boundary", "unplug", "It can wait until Monday.", "early retirement package", "consolidate"
 > - 복선/연결: 아빠 회사의 콜럼버스 지역 영업소 통폐합 → 아빠의 선택(→3부 5화 아빠가 쓰러짐) · 아빠의 "농부들은 날 원하는데 회사는 안 물어봤다"(→독립 영업의 꿈) · 엄마의 급식실 이야기 — 아이들이 굶고 오는 아침(→Bramble Works의 또 다른 씨앗) · 토드의 크리스마스이브 메일(→2부 6화 토드의 태도) · "Work hard, but come home."
 
 ---
@@ -180,8 +180,8 @@
 055. MOM: Then write back and tell him the truth. Politely. You're on vacation. Nothing has changed. You'll send it Monday morning. If Caroline is the woman you told me about, she'll understand.
     엄마: 그럼 답장해서 사실대로 말해. 정중하게. 넌 휴가 중이고. 바뀐 건 없고. 월요일 아침에 보내겠다고. 캐롤라인이 네가 말한 그런 사람이면 이해할 거야.
 
-056. JENNY: Mom, when did you learn to give work advice?
-    제니: 엄마, 언제 직장 조언하는 법을 배웠어?
+056. JENNY: Mom, since when do you give advice on work-life balance?
+    제니: 엄마, 언제부터 일과 삶의 균형 같은 조언을 다 했어?
 
 057. MOM: Twenty-two years in a school cafeteria. Every principal I ever had wanted something done "by tomorrow." I learned which tomorrows were real.
     엄마: 학교 급식실에서 22년. 내가 모신 교장 선생님마다 뭐든 "내일까지" 해 달라고 했어. 어떤 '내일'이 진짜인지 배웠지.
@@ -216,7 +216,7 @@
 067. JENNY: Terrified. And a little bit free.
     제니: 무서워. 그리고 조금 자유로워.
 
-068. MOM: That's what a boundary feels like the first time. It gets easier. Now give me the phone. You'll get it back on the twenty-seventh.
+068. MOM: That's what setting a boundary feels like the first time. It gets easier. Now give me the phone. You'll get it back on the twenty-seventh.
     엄마: 처음 선을 그을 땐 원래 그런 기분이야. 점점 쉬워져. 이제 휴대폰 줘. 27일에 돌려줄게.
 
 069. JENNY: Mom!
@@ -354,8 +354,8 @@
 113. JENNY: Phone. Notebook. And a laptop I didn't open once.
     제니: 휴대폰. 수첩. 그리고 한 번도 안 연 노트북.
 
-114. MOM: Not once? I'm so proud of you. Did you eat? Take this. Leftover pot roast. In a sandwich.
-    엄마: 한 번도? 너무 자랑스럽다. 밥은 먹었니? 이거 가져가. 남은 팟 로스트. 샌드위치로.
+114. MOM: Not once? You actually unplugged. I'm so proud of you. Did you eat? Take this. Leftover pot roast. In a sandwich.
+    엄마: 한 번도? 진짜로 일에서 싹 손을 뗐구나. 너무 자랑스럽다. 밥은 먹었니? 이거 가져가. 남은 팟 로스트. 샌드위치로.
 
 115. JENNY: Mom, I can't take pot roast through security.
     제니: 엄마, 팟 로스트는 보안 검색 통과 못 해.
@@ -381,18 +381,20 @@
 
 - **early shift** — 새벽 근무, 이른 교대 근무 (023)
 - **quick favor** — 간단한 부탁 (038)
+- **It can wait until Monday.** — 월요일까지 기다려도 된다 (053)
+- **work-life balance** — 일과 삶의 균형, 워라밸 (056)
+- **Which tomorrows are real** — 어떤 '내일'이 진짜 마감인지 / 엄마의 말 (057)
 - **PTO (paid time off)** — 유급 휴가 (060)
 - **first thing Monday morning** — 월요일 아침 일찍 (061)
 - **out-of-office reply** — 부재중 자동 응답 (063~065)
 - **limited access to email** — 메일 확인이 어려움 (065)
 - **set a boundary** — 선을 긋다, 경계를 정하다 (068)
-- **It can wait until Monday.** — 월요일까지 기다려도 된다 (053)
-- **Which tomorrows are real** — 어떤 '내일'이 진짜 마감인지 / 엄마의 말 (057)
 - **consolidate** — 통합하다 (077~078)
 - **early retirement package** — 조기 퇴직 패키지 (079, 082)
 - **from a script** — 대본을 읽듯이, 정해진 말만 (085)
-- **call on (a customer)** — (고객을) 방문하다, 찾아가다 (098)
 - **work for yourself** — 독립해서 일하다, 자영업을 하다 (096, 117)
+- **call on (a customer)** — (고객을) 방문하다, 찾아가다 (098)
+- **unplug** — (일에서) 완전히 손을 떼다, 연락을 끊고 쉬다 (114)
 
 ## 직장 생존 팁 (낭독하지 않음)
 

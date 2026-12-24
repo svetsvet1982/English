@@ -382,7 +382,8 @@
 - **clean (something) up** — (문서를) 깔끔하게 다듬다 (013)
 - **The numbers are final.** — 숫자는 확정이다 (015)
 - **pending** — (결정이) 대기 중인 (030)
-- **in talks** — 협상 중인 (032, 041)
+- **sanity check** — (상식선에서) 한번 점검해 보기 (029)
+- **confirmed vs. in talks** — 확정 vs. 협상 중 (025, 028, 032~033)
 - **That doesn't add up.** — 앞뒤가 안 맞아요 (034)
 - **file history** — 파일 변경 기록 (035)
 - **Not even close.** — 근처도 안 갔다 (041)
@@ -393,6 +394,7 @@
 - **have it backwards** — 거꾸로 알다 (093)
 - **go behind someone's back** — ~ 몰래 하다 (111)
 - **skip-level meeting** — (직속 상사를 건너뛰고) 상사의 상사와 하는 면담 (115)
+- **Your name's on this company too.** — 이 회사엔 네 이름도 걸려 있어 (099~100)
 - **do the right thing** — 옳은 일을 하다 (101)
 
 ## 직장 생존 팁 (낭독하지 않음)

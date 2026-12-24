@@ -69,8 +69,8 @@
 018. CAROLINE: Okay. Thank you, Todd. Jenny. Your turn.
     캐롤라인: 알겠어요. 고마워요, 토드. 제니. 이제 제니 차례예요.
 
-019. JENNY: Thank you. So, first, I want to say that I agree with part of Todd's review. In the October pipeline meeting, I didn't speak up, and I should have. That was a mistake, and I learned from it.
-    제니: 감사합니다. 먼저, 토드 씨 평가 중 일부에 동의한다고 말씀드리고 싶어요. 10월 파이프라인 회의에서 저는 발언하지 않았고, 했어야 했어요. 그건 실수였고, 거기서 배웠어요.
+019. JENNY: Thank you. So, first, for the record, I agree with part of Todd's review. In the October pipeline meeting, I didn't speak up, and I should have. That was a mistake, and I learned from it.
+    제니: 감사합니다. 먼저, 분명히 말씀드리자면 토드 씨 평가 중 일부에는 동의해요. 10월 파이프라인 회의에서 저는 발언하지 않았고, 했어야 했어요. 그건 실수였고, 거기서 배웠어요.
 
 020. CAROLINE: Go on.
     캐롤라인: 계속해요.
@@ -381,6 +381,7 @@
 
 - **It's a conversation, not a trial.** — 재판이 아니라 대화다 (008)
 - **Noted.** — 알겠어요(기록해 둘게요) (012)
+- **for the record** — 분명히 말해 두자면, 공식적으로 밝히자면 (019)
 - **Bottom line?** — 결론은? (025)
 - **I'd do it the same way again.** — 다시 해도 똑같이 할 거예요 (027)
 - **pull the file details** — 파일 정보(작성자·작성 시각)를 뽑다 (031)

@@ -150,8 +150,8 @@
 045. HOWARD: I checked that number. It's correct.
     하워드: 그 숫자 확인했어요. 맞아요.
 
-046. VANCE: Fifty-three percent on three hundred packs a week is about eight hundred and fifty dollars of profit. Per week. That doesn't pay one salary.
-    밴스: 주 300팩에 53퍼센트면 이익이 주당 약 850달러예요. 그걸로는 월급 하나도 못 줘요.
+046. VANCE: Fifty-three percent on three hundred packs a week is about eight hundred and seventy dollars of profit. Per week. That doesn't pay one salary.
+    밴스: 주 300팩에 53퍼센트면 이익이 주당 약 870달러예요. 그걸로는 월급 하나도 못 줘요.
 
 047. JENNY: You're right. Three break rooms doesn't pay a salary. It's a pilot. It's supposed to be small. But here's what matters. Grocery stores reorder when they feel like it. Hospitals reorder every week. It's recurring revenue.
     제니: 맞아요. 휴게실 세 곳으로는 월급 못 줘요. 시범 사업이니까요. 작아야 정상이에요. 근데 중요한 건 이거예요. 식료품점은 내킬 때 재주문해요. 병원은 매주 재주문해요. 반복 매출이에요.
@@ -189,8 +189,8 @@
 058. JENNY: With my hands. And on Friday afternoons, I put the packs together in our warehouse in Secaucus. With a forklift driver named Luz.
     제니: 손으로요. 그리고 금요일 오후엔 시코커스 창고에서 팩을 조립해요. 루스라는 지게차 운전원이랑요.
 
-059. VANCE: That's charming. But it doesn't scale. You can't fill coolers in twelve hospitals by yourself. That's the problem with projects like this. They work when one passionate person does everything. Then that person gets tired.
-    밴스: 매력적이네요. 근데 확장이 안 돼요. 혼자서 병원 열두 곳 냉장고를 채울 순 없어요. 이런 프로젝트의 문제가 그거예요. 열정적인 한 사람이 다 할 때만 돼요. 그러다 그 사람이 지치죠.
+059. VANCE: That's charming. But it isn't scalable. You can't fill coolers in twelve hospitals by yourself. That's the problem with projects like this. They work when one passionate person does everything. Then that person gets tired.
+    밴스: 매력적이네요. 근데 확장성이 없어요. 혼자서 병원 열두 곳 냉장고를 채울 순 없어요. 이런 프로젝트의 문제가 그거예요. 열정적인 한 사람이 다 할 때만 돼요. 그러다 그 사람이 지치죠.
 
 060. JENNY: You're right again. It doesn't scale today. Today, it's me. That's why I'm doing it myself, so I learn exactly how long it takes, what breaks, and what people want. In eight weeks, it won't be me. It'll be a route.
     제니: 또 맞는 말씀이에요. 오늘은 확장이 안 돼요. 오늘은 저예요. 그래서 제가 직접 하는 거예요. 정확히 얼마나 걸리는지, 뭐가 고장 나는지, 사람들이 뭘 원하는지 배우려고요. 8주 뒤엔 제가 아닐 거예요. 배송 경로가 되겠죠.
@@ -219,17 +219,17 @@
 068. JENNY: Greenway was a pilot once too. Howard told me. In 2014, it was three stores. Now it's a third of our business. How long did that take?
     제니: 그린웨이도 한때는 시범 사업이었어요. 하워드가 알려 줬어요. 2014년엔 매장 세 곳이었대요. 지금은 우리 사업의 3분의 1이에요. 그게 얼마나 걸렸을까요?
 
-069. HOWARD: Twelve years.
-    하워드: 12년이요.
+069. HOWARD: Thirteen years.
+    하워드: 13년이요.
 
-070. JENNY: Twelve years. If someone had looked at Greenway's ROI in 2014, after two weeks, would they have kept it?
-    제니: 12년이요. 2014년에 누가 2주 만에 그린웨이의 ROI를 봤다면, 그걸 계속했을까요?
+070. JENNY: Thirteen years. If someone had looked at Greenway's ROI in 2014, after two weeks, would they have kept it?
+    제니: 13년이요. 2014년에 누가 2주 만에 그린웨이의 ROI를 봤다면, 그걸 계속했을까요?
 
-071. VANCE: Probably not. But we don't have twelve years. Calder's model is five years. We buy, we grow, we sell.
-    밴스: 아마 아니겠죠. 근데 우린 12년이 없어요. 칼더의 방식은 5년이에요. 사고, 키우고, 팔고.
+071. VANCE: Probably not. But we don't have thirteen years. Calder's model is five years. We buy, we grow, we sell.
+    밴스: 아마 아니겠죠. 근데 우린 13년이 없어요. 칼더의 방식은 5년이에요. 사고, 키우고, 팔고.
 
-072. JENNY: Then Bramble Works probably doesn't fit Calder's model. I understand that. But I don't think that means it doesn't fit Bramble's.
-    제니: 그럼 브램블 웍스는 아마 칼더의 방식엔 안 맞겠네요. 이해해요. 근데 그게 브램블의 방식에도 안 맞는다는 뜻은 아니라고 생각해요.
+072. JENNY: Then Bramble Works probably doesn't fit Calder's model. It's a long game, and I understand that. But I don't think that means it doesn't fit Bramble's.
+    제니: 그럼 브램블 웍스는 아마 칼더의 방식엔 안 맞겠네요. 장기전이니까요. 그건 이해해요. 근데 그게 브램블의 방식에도 안 맞는다는 뜻은 아니라고 생각해요.
 
 073. VANCE: That's a very interesting thing to say in front of your CEO. And a possible investor.
     밴스: 자기 CEO랑 잠재 투자자 앞에서 하기엔 아주 흥미로운 말이네요.
@@ -264,8 +264,8 @@
 083. JENNY: Oh no.
     제니: 아, 안 돼.
 
-084. MAGGIE: Don't worry. It wasn't a real sorry. And you didn't need it. Can I ask you something? It's a strange question.
-    매기: 걱정 마요. 진짜 사과는 아니었어요. 그리고 할 필요도 없었고요. 하나 물어봐도 돼요? 이상한 질문이에요.
+084. MAGGIE: Don't worry. It wasn't a real sorry. And you held your ground. Can I ask you something? It's a strange question.
+    매기: 걱정 마요. 진짜 사과는 아니었어요. 그리고 물러서지 않았잖아요. 하나 물어봐도 돼요? 이상한 질문이에요.
 
 085. JENNY: Please.
     제니: 그럼요.
@@ -387,12 +387,12 @@
 - **nostalgia** — 향수, 옛것에 대한 그리움 (036~038)
 - **recurring revenue** — 반복 매출, 정기적으로 들어오는 수익 (047~048)
 - **That's a lot of ifs.** — 가정이 너무 많네요 (053~054)
-- **scale** — 확장되다, 규모를 키우다 (059~060)
+- **scalable / scale** — 확장 가능한 / 확장되다, 규모를 키우다 (059~060)
 - **route** — (정기) 배송 경로 (060~062)
 - **ROI (return on investment)** — 투자 수익률 (065)
 - **fit (someone's) model** — ~의 사업 방식에 맞다 (072)
-- **hold your ground** — 물러서지 않다, 입장을 지키다 (전반)
-- **long game** — 장기전, 길게 보는 전략 (전반)
+- **long game** — 장기전, 길게 보는 전략 (072)
+- **hold your ground** — 물러서지 않다, 입장을 지키다 / 과거형 held your ground (084)
 
 ## 직장 생존 팁 (낭독하지 않음)
 

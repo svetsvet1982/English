@@ -78,17 +78,17 @@
 021. RAY: One day between them. You had a week of buffer. Now you have one day.
     레이: 그 사이가 하루예요. 일주일 여유가 있었는데. 이제 하루 남았어요.
 
-022. JENNY: The storm just ate our buffer.
-    제니: 폭설이 우리 여유 기간을 다 먹어 버렸네요.
+022. JENNY: The storm just ate into our buffer. Almost all of it.
+    제니: 폭설이 우리 여유 기간을 잡아먹었네요. 거의 다요.
 
 023. RAY: That's one way to say it. I'm sorry, Jenny. It's nobody's fault. It's weather. But somebody on your side needs to make some decisions today.
     레이: 그렇게도 말할 수 있겠네요. 미안해요, 제니 씨. 누구 잘못도 아니에요. 날씨죠. 근데 그쪽에서 누군가 오늘 결정을 좀 내려야 해요.
 
-024. JENNY: What kind of decisions?
-    제니: 어떤 결정이요?
+024. JENNY: What kind of decisions? Do we push back the date?
+    제니: 어떤 결정이요? 날짜를 미뤄야 하나요?
 
-025. RAY: I have two options. I'll email them to you. But I need an answer by five p.m. today, because I have to tell my workers about their weekend shifts.
-    레이: 선택지가 두 개 있어요. 메일로 보낼게요. 근데 오늘 오후 5시까지 답을 줘야 해요. 직원들한테 주말 근무 얘기를 해야 하거든요.
+025. RAY: Not if we can help it. I have two contingency plans. I'll email them to you. But I need an answer by five p.m. today, because I have to tell my workers about their weekend shifts.
+    레이: 웬만하면 그건 피해야죠. 비상 대책이 두 가지 있어요. 메일로 보낼게요. 근데 오늘 오후 5시까지 답을 줘야 해요. 직원들한테 주말 근무 얘기를 해야 하거든요.
 
 026. JENNY: Five p.m. Okay. Send me the options. I'll call you back.
     제니: 오후 5시. 알겠어요. 선택지 보내 주세요. 다시 전화드릴게요.
@@ -108,7 +108,7 @@
 031. NINA: What if he doesn't answer?
     니나: 안 받으면?
 
-032. JENNY: Then I call Frank. And then... Caroline. She said if something turns red, tell her that day.
+032. JENNY: Then I call Frank. And then... Caroline. She said if something turns red, to tell her that day.
     제니: 그럼 프랭크한테 전화하지. 그다음엔… 캐롤라인. 뭔가 빨간불이 되면 그날 바로 말하라고 했어.
 
 033. NINA: Is it red?
@@ -219,8 +219,8 @@
 068. JENNY: I don't know. I've called him twice and texted three times since eight-thirty. No answer.
     제니: 모르겠어요. 여덟 시 반부터 전화 두 번, 문자 세 번 했어요. 답이 없어요.
 
-069. CAROLINE: Okay. We'll talk about that separately. Let's take that offline. For now, I'm approving option one. Howard, can you approve the eight thousand?
-    캐롤라인: 알겠어요. 그건 따로 얘기하죠. 그건 이 자리 말고 나중에. 지금은 1번을 승인할게요. 하워드, 8천 달러 승인해 줄 수 있어요?
+069. CAROLINE: Okay. We'll talk about that separately. Let's take this offline. For now, I'm approving option one. Howard, can you approve the eight thousand?
+    캐롤라인: 알겠어요. 그건 따로 얘기하죠. 이 자리 말고 나중에요. 지금은 1번을 승인할게요. 하워드, 8천 달러 승인해 줄 수 있어요?
 
 070. HOWARD: Approved. Put it in writing, Jenny. Today.
     하워드: 승인해요. 서면으로 남겨요, 제니. 오늘.
@@ -381,7 +381,9 @@
 
 - **work from home** — 재택근무하다 (004)
 - **I haven't heard from ___.** — ~에게서 연락이 없다 (014)
-- **eat (into) the buffer** — 여유 기간을 잡아먹다 (022)
+- **eat into the buffer** — 여유 기간을 잡아먹다 (022)
+- **push back the date** — 날짜를 미루다 (024)
+- **contingency plan** — 비상 대책, 대안 (025)
 - **overtime** — 초과 근무 (038, 082)
 - **split shipment** — 분할 배송 (041)
 - **worst-case scenario** — 최악의 시나리오 (042~044)
@@ -389,7 +391,7 @@
 - **You're on mute.** — 음소거 되어 있어요 (051)
 - **impact** — 영향 / "What's the margin impact?" (060)
 - **production run** — (한 차례의) 생산분 (061)
-- **Let's take that offline.** — 그건 이 자리 말고 따로 얘기하죠 (069)
+- **Let's take this offline.** — 그건 이 자리 말고 따로 얘기하죠 (069)
 - **put it in writing** — 서면으로 남기다 (070)
 - **buy back the buffer** — (비용을 들여) 여유 기간을 되찾다 (066)
 - **I don't like surprises.** — 깜짝 놀랄 일은 싫다 (112~113)

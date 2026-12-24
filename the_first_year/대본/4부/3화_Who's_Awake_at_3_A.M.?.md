@@ -153,7 +153,7 @@
 046. BRANDON: Me?
     브랜던: 내가?
 
-047. JENNY: You own new accounts. This is new accounts. I'll write on the board. You lead.
+047. JENNY: You own new accounts. This is new accounts. I'll write on the board. You facilitate.
     제니: 신규 거래처 담당이잖아. 이게 신규 거래처야. 내가 화이트보드에 쓸게. 네가 진행해.
 
 048. BRANDON: Okay. Okay. Um. To narrow down, we need criteria. Rules for choosing. What makes an ideal customer for Bramble Works?
@@ -228,8 +228,8 @@
 071. ZOE: But Reggie's idea is bigger. Sixty buildings.
     조이: 근데 레지 씨 아이디어가 더 커. 빌딩 예순 개.
 
-072. BRANDON: It's bigger. And it's harder. One guard per building isn't many people. And we'd need a whole new route in Manhattan.
-    브랜던: 더 크지. 그리고 더 어려워. 빌딩마다 경비 한 명이면 사람이 많지 않아. 그리고 맨해튼에 완전히 새 노선이 필요하고.
+072. BRANDON: It's bigger. And it's harder. A few guards and a cleaning crew per building. That's not many people. And we'd need a whole new route in Manhattan.
+    브랜던: 더 크지. 그리고 더 어려워. 빌딩마다 경비 몇 명이랑 청소팀 정도면 사람이 많지 않아. 그리고 맨해튼에 완전히 새 노선이 필요하고.
 
 073. ZOE: So what do we do? Jenny?
     조이: 그래서 어떻게 해? 제니?
@@ -385,6 +385,7 @@
 - **decision maker** — 결정권자 (035)
 - **target segment** — 목표 고객군 (045)
 - **narrow down** — 범위를 좁히다 (045)
+- **facilitate** — (회의를) 진행하다, 이끌다 (047)
 - **criteria** — 기준 (단수형 criterion) (048~056)
 - **ideal customer** — 이상적인 고객 (048)
 - **score** — 점수를 매기다 (056)

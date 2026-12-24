@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Reggie, Evan, Caroline, Brandon, Zoe, Mom
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 첫 팀 회의, 기대치와 팀 규칙 정하기, 동기였던 사람을 팀원으로 맞기, 신입 맞이
-> - 이번 화의 핵심 표현: "direct report", "one-on-one", "set expectations", "team norms", "open-door", "What do you need from me?", "own it", "Don't be afraid to ask."
+> - 이번 화의 핵심 표현: "direct report", "one-on-one", "set expectations", "team norms", "open-door", "What do you need from me?", "own (something)", "Don't be afraid to ask."
 > - 복선/연결: 에반의 빨간 출입증 — 1부 1화의 거울(→4부 12화 미아) · 팀 규칙 "나쁜 소식은 그날, 이름은 일한 사람에게" — 토드의 조언(3부 10화) · 브랜던의 "진짜 내 것이 필요해"(→4부 2화 위임) · 조이 겸직의 부담(→4부 4화) · 시범 4주 차 600팩 전량 소진, 휴게실 9곳 확대
 
 ---
@@ -114,11 +114,11 @@
 033. EVAN: Why is it weird? Sorry. I'm new.
     에반: 왜 이상해요? 죄송해요. 제가 신입이라서.
 
-034. ZOE: Because ten months ago, Jenny asked me how to use the coffee machine. And now she's my boss. Half of my boss.
-    조이: 열 달 전에 제니가 나한테 커피머신 쓰는 법을 물어봤거든. 근데 이제 내 상사야. 절반짜리 상사.
+034. ZOE: Because nine months ago, Jenny asked me how to use the coffee machine. And now she's my boss. Half of my boss.
+    조이: 아홉 달 전에 제니가 나한테 커피머신 쓰는 법을 물어봤거든. 근데 이제 내 상사야. 절반짜리 상사.
 
-035. BRANDON: And ten months ago, I took her idea in a pipeline meeting. Now I report to her.
-    브랜던: 그리고 열 달 전에 난 파이프라인 회의에서 얘 아이디어를 가져갔어. 근데 이제 내가 얘한테 보고해.
+035. BRANDON: And last fall, I took her idea in a pipeline meeting. Now I report to her.
+    브랜던: 그리고 작년 가을에 난 파이프라인 회의에서 얘 아이디어를 가져갔어. 근데 이제 내가 얘한테 보고해.
 
 036. JENNY: Okay. Can I start? Thank you all for being here. Evan, welcome. I'm going to be honest. This is my first team meeting as a manager. I'm nervous. Zoe will probably count my sorries.
     제니: 좋아요. 시작해도 될까요? 다들 와 줘서 고마워요. 에반, 환영해요. 솔직하게 말할게요. 이게 매니저로서 첫 팀 회의예요. 긴장돼요. 조이가 아마 제 사과 횟수를 셀 거예요.
@@ -201,8 +201,8 @@
 062. EVAN: Um. I need someone to tell me when I'm doing something wrong. Before it gets big. At my last internship, nobody told me anything, and then on the last day, they said I did everything wrong.
     에반: 음. 제가 뭔가 잘못하고 있을 때 누가 말해 줬으면 해요. 커지기 전에요. 지난 인턴십에선 아무도 아무 말도 안 하다가, 마지막 날에 제가 다 잘못했다고 했어요.
 
-063. JENNY: That's terrible. I promise that won't happen here. Every week, we'll have a one-on-one. Thirty minutes. If something's wrong, you'll hear it there. Not on the last day.
-    제니: 끔찍하다. 여기선 그런 일 없을 거라고 약속해요. 매주 1:1을 해요. 30분. 뭔가 잘못되면 거기서 듣게 될 거예요. 마지막 날이 아니라.
+063. JENNY: That's terrible. I promise that won't happen here. Every week, we'll have a one-on-one. If something's wrong, you'll hear it there. Not on the last day. And I have an open-door policy. Anytime.
+    제니: 끔찍하다. 여기선 그런 일 없을 거라고 약속해요. 매주 1:1을 해요. 뭔가 잘못되면 거기서 듣게 될 거예요. 마지막 날이 아니라. 그리고 저는 언제든 찾아와도 돼요. 아무 때나요.
 
 064. BRANDON: I'll go last. I'll tell you in our one-on-one.
     브랜던: 난 마지막에 할게. 1:1 때 말할게.
@@ -231,8 +231,8 @@
 072. JENNY: It's Owen's. But it's a good one. Go ahead.
     제니: 오웬 거야. 근데 좋은 규칙이지. 말해.
 
-073. BRANDON: I'm happy for you. Really. But this is hard. Ten months ago, we started on the same day. Now you're my manager. My dad asked, "How does it feel to work for the Ohio State girl?"
-    브랜던: 너 잘돼서 기뻐. 진짜로. 근데 이거 힘들다. 열 달 전에 같은 날 시작했잖아. 근데 이제 네가 내 매니저야. 아빠가 "오하이오 주립대 여자애 밑에서 일하는 기분이 어떠냐?"고 물으셨어.
+073. BRANDON: I'm happy for you. Really. But this is hard. Nine months ago, we started on the same day. Now you're my manager. My dad asked, "How does it feel to work for the Ohio State girl?"
+    브랜던: 너 잘돼서 기뻐. 진짜로. 근데 이거 힘들다. 아홉 달 전에 같은 날 시작했잖아. 근데 이제 네가 내 매니저야. 아빠가 "오하이오 주립대 여자애 밑에서 일하는 기분이 어떠냐?"고 물으셨어.
 
 074. JENNY: What did you say?
     제니: 뭐라고 했어?
@@ -391,6 +391,7 @@
 - **What do you need from me?** — 나한테 필요한 게 뭐예요? (058)
 - **drown** — (일에) 파묻히다, 가라앉다 (059)
 - **one-on-one** — 1:1 면담 (063)
+- **open-door (policy)** — 언제든 찾아와도 되는 (방침) (063)
 - **redo (someone's) work** — (남의) 일을 다시 하다 (079~081)
 - **Don't be afraid to ask.** — 질문하는 걸 두려워하지 마 (098)
 - **Questions are cheap.** — 질문은 싸다 (098~099)

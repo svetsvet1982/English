@@ -380,6 +380,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **reorg (reorganization)** — 조직 개편 (002~003)
+- **org chart** — 조직도 (001, 003)
 - **effective today** — 오늘부로 시행 (002)
 - **acting director** — 디렉터 대행 (004, 023)
 - **report to** — ~에게 보고하다, ~의 부하 직원이다 (008)
@@ -391,6 +392,7 @@
 - **What does success look like?** — 성공은 어떤 모습이에요?, 기대하는 결과가 뭐예요? (057)
 - **quota** — 판매 할당량 (059~060)
 - **stretch** — (능력 이상으로) 무리하다, 늘이다 (064)
+- **Can we put that in writing?** — 그걸 서면으로 남길 수 있을까요? (075)
 - **write it up** — (문서로) 정리하다 (077)
 - **set someone up to fail** — ~가 실패하도록 판을 짜다 (113)
 

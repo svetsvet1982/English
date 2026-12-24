@@ -81,8 +81,8 @@
 022. JENNY: Thank you, Sandra. Six days left.
     제니: 감사해요, 샌드라. 엿새 남았어요.
 
-023. CAROLINE: Okay. This is your annual review. Like in December, it's a conversation, not a trial. We'll start with your 360 feedback. Then your goals. Then something I want to tell you. Then a decision.
-    캐롤라인: 좋아요. 이건 연간 평가예요. 12월처럼 재판이 아니라 대화예요. 360도 피드백부터 시작할게요. 그다음 목표. 그다음 내가 말해 주고 싶은 것. 그다음 결정.
+023. CAROLINE: Okay. This is your annual review. Like in December, it's a conversation, not a trial. We'll start with your 360 feedback. Strengths and areas for growth. Then your goals. Then something I want to tell you. Then a decision.
+    캐롤라인: 좋아요. 이건 연간 평가예요. 12월처럼 재판이 아니라 대화예요. 360도 피드백부터 시작할게요. 강점과 성장이 필요한 부분. 그다음 목표. 그다음 내가 말해 주고 싶은 것. 그다음 결정.
 
 024. JENNY: 360 feedback. From everyone around me.
     제니: 360도 피드백. 제 주변 모든 사람한테서.
@@ -231,8 +231,8 @@
 072. JENNY: Ninety-eight thousand.
     제니: 9만 8천.
 
-073. CAROLINE: Coordinator to manager in one year. That's never happened at Bramble. Not even close.
-    캐롤라인: 코디네이터에서 매니저까지 1년. 브램블에선 처음 있는 일이에요. 근처도 간 사람이 없어요.
+073. CAROLINE: Coordinator to manager in one year. Nobody's career path at Bramble has moved that fast. Not even close.
+    캐롤라인: 코디네이터에서 매니저까지 1년. 브램블에서 경력을 그렇게 빨리 밟은 사람은 없어요. 근처도 간 사람이 없어요.
 
 074. JENNY: Thank you. Thank you, Caroline. And Sandra. I'm really grateful. And I'd like to talk about the number.
     제니: 감사해요. 감사합니다, 캐롤라인. 그리고 샌드라. 정말 감사해요. 그리고 숫자에 대해 얘기하고 싶어요.
@@ -270,8 +270,8 @@
 085. SANDRA: For the scope of this role, a hundred and ten is at the top of our band for a first-year manager. A hundred and five is in the middle.
     샌드라: 이 역할의 범위로 보면 11만은 1년 차 매니저 연봉 범위의 맨 위예요. 10만 5천이 중간이고요.
 
-086. CAROLINE: A hundred and five. And a review in six months, not twelve. If Bramble Works grows past twelve hospitals by March, we go to a hundred and ten. In writing.
-    캐롤라인: 10만 5천. 그리고 평가는 12개월 말고 6개월 뒤에. 3월까지 브램블 웍스가 병원 열두 곳을 넘어서 크면 11만으로 가요. 서면으로.
+086. CAROLINE: Here's our counteroffer. A hundred and five. And a review in six months, not twelve. If Bramble Works grows past twelve hospitals by March, we go to a hundred and ten. In writing.
+    캐롤라인: 우리 역제안은 이거예요. 10만 5천. 그리고 평가는 12개월 말고 6개월 뒤에. 3월까지 브램블 웍스가 병원 열두 곳을 넘어서 크면 11만으로 가요. 서면으로.
 
 087. JENNY: A hundred and five. A review in six months. A hundred and ten if we grow by March. In writing.
     제니: 10만 5천. 6개월 뒤 평가. 3월까지 크면 11만. 서면으로.
@@ -294,8 +294,8 @@
 093. JENNY: Then I want to ask about one more thing. Zoe. Full-time in Business Development. Customer Insights Lead. Is that a promotion?
     제니: 그럼 하나 더 여쭤보고 싶어요. 조이요. 신사업 개발팀 전일제. 고객 인사이트 리드. 그게 승진이에요?
 
-094. SANDRA: It's a new title. With a raise.
-    샌드라: 새 직함이에요. 연봉 인상도 있고요.
+094. SANDRA: It's a title bump. With a raise.
+    샌드라: 직함이 한 단계 올라가는 거예요. 연봉 인상도 있고요.
 
 095. JENNY: Can I see the number? Before she does? I want to make sure it's fair.
     제니: 그 숫자를 볼 수 있을까요? 조이가 보기 전에요? 공정한지 확인하고 싶어요.
@@ -382,15 +382,16 @@
 - **market rate** — 시장 시세 (008)
 - **I'd like to talk about the number.** — 숫자(연봉)에 대해 얘기하고 싶어요 (011, 074)
 - **360 feedback** — 360도 피드백(상사·동료·부하·고객의 평가) (023~025)
-- **areas for growth** — 성장이 필요한 부분 (034)
+- **strengths and areas for growth** — 강점과 성장이 필요한 부분 (023, 034)
 - **annoyingly fair** — 짜증 날 정도로 공정한 (039)
 - **pass down** — (대대로) 전하다 (060)
 - **effective (date)** — ~부로 (066)
 - **compensation** — 보상(연봉·보너스 등) (071)
-- **band (salary band)** — 연봉 범위 (085)
+- **career path** — 경력 경로 (073)
 - **Is there any flexibility?** — 조정할 여지가 있을까요? (081)
-- **title bump** — 직함 승격 (전반)
-- **career path** — 경력 경로 (전반)
+- **band (salary band)** — 연봉 범위 (085)
+- **counteroffer** — 역제안, 맞제안 (086)
+- **title bump** — 직함 승격 (094)
 - **Act surprised.** — 놀란 척해 (102)
 - **lose one's mind** — 난리가 나다, 정신을 못 차리다 (105)
 

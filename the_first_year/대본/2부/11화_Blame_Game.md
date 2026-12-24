@@ -354,8 +354,8 @@
 113. REGGIE: You told a buyer about my grandmother?
     레지: 바이어한테 우리 할머니 얘기를 했어요?
 
-114. JENNY: He loved it. He said it was the best description he'd heard all day.
-    제니: 엄청 좋아했어요. 하루 종일 들은 설명 중에 최고였대요.
+114. JENNY: He smiled. Then he tried the lemon ginger and said the college kids would like it.
+    제니: 웃더라고요. 그러고는 레몬 생강을 마셔 보더니 대학생들이 좋아하겠대요.
 
 115. REGGIE: Well. My grandmother would be very proud. She sold ginger beer on the street in Kingston for forty years. She always said the best things are made for tired people.
     레지: 아이고. 우리 할머니가 엄청 자랑스러워하시겠네. 킹스턴 길거리에서 40년 동안 진저 비어를 파셨거든요. 최고의 물건은 지친 사람들을 위해 만들어진다고 늘 말씀하셨어요.

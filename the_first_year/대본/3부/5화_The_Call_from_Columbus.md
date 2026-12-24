@@ -57,8 +57,8 @@
 014. NINA: Pack a bag. I'll find you a flight. Don't think about work. I'll call a cab.
     니나: 짐 싸. 내가 비행기 찾아 줄게. 일 생각하지 마. 택시 부를게.
 
-015. JENNY: Brandon? It's Jenny. I'm at LaGuardia. My dad's in the hospital in Ohio. A heart attack. A small one. He's okay, but I'm going home.
-    제니: 브랜던? 제니야. 나 라과디아야. 아빠가 오하이오에서 병원에 입원하셨어. 심장마비. 가벼운 거. 괜찮으신데, 나 집에 가.
+015. JENNY: Brandon? It's Jenny. I'm at LaGuardia. Family emergency. My dad's in the hospital in Ohio. A heart attack. A small one. He's okay, but I'm going home.
+    제니: 브랜던? 제니야. 나 라과디아야. 집에 급한 일이 생겼어. 아빠가 오하이오에서 병원에 입원하셨어. 심장마비. 가벼운 거. 괜찮으신데, 나 집에 가.
 
 016. BRANDON: Oh no. Jenny, I'm so sorry. Go. Don't worry about anything here. What do you need?
     브랜던: 아, 이런. 제니, 정말 안됐다. 가. 여기 일은 아무 걱정 하지 마. 뭐가 필요해?
@@ -87,8 +87,8 @@
 024. BRANDON: "Promo price." Got it. Anything else?
     브랜던: "판촉가." 알겠어. 또 있어?
 
-025. JENNY: Can you tell Todd? I'll email him too, but I don't know if he'll read it.
-    제니: 토드한테 말해 줄 수 있어? 나도 메일 보낼 건데, 읽을지 모르겠어.
+025. JENNY: Can you tell Todd I'll be out of the office for a few days? I'll email him too, but I don't know if he'll read it.
+    제니: 토드한테 나 며칠 자리 비운다고 말해 줄 수 있어? 나도 메일 보낼 건데, 읽을지 모르겠어.
 
 026. BRANDON: I'll tell him. In person. And Jenny? Don't check your email. Seriously. I've got this.
     브랜던: 말할게. 직접. 그리고 제니? 메일 확인하지 마. 진심이야. 내가 할게.
@@ -228,8 +228,8 @@
 071. JENNY: I'm making an exception.
     제니: 예외로 하는 거야.
 
-072. DAD: Your boss let you go? The one who emails on Christmas Eve?
-    아빠: 상사가 보내 줬어? 크리스마스이브에 메일 보내는 그 사람?
+072. DAD: Your boss let you take time off? The one who emails on Christmas Eve?
+    아빠: 상사가 휴가를 내 줬어? 크리스마스이브에 메일 보내는 그 사람?
 
 073. JENNY: His boss did. Caroline. She said, "Take the week. That's an order."
     제니: 그 사람 상사가. 캐롤라인이. "이번 주는 쉬어요. 이건 지시예요"라고 했어.
@@ -381,14 +381,17 @@
 
 - **stay calm** — 침착하게 있다 (002)
 - **Work can wait.** — 일은 나중에 해도 된다 (009)
+- **family emergency** — 집안의 급한 일 (015)
 - **cover for someone** — ~의 일을 대신 해 주다 (017)
 - **hand off** — (업무를) 넘기다, 인계하다 (017)
+- **out of the office** — 자리를 비운, 부재중인 (025)
 - **I've got this.** — 내가 할게, 내가 맡을게 (026)
 - **We're even.** — 이제 비겼다, 빚진 거 없다 (028)
 - **Take the week. That's an order.** — 이번 주는 쉬어요. 이건 지시예요 (032~034)
 - **keep someone posted** — ~에게 계속 소식을 알리다 (036)
 - **stable** — (환자 상태가) 안정적인 (040)
 - **stent** — 스텐트(혈관을 넓히는 작은 관) (040)
+- **take time off** — 휴가를 내다, 쉬다 (072)
 - **the guy who shows up** — (필요할 때) 나타나는 사람 (076)
 - **make an exception** — 예외로 하다 (071)
 - **Find the customer nobody's calling on.** — 아무도 찾아가지 않는 고객을 찾아라 / 아빠의 두 번째 규칙 (078~082)

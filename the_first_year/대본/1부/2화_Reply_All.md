@@ -120,8 +120,8 @@
 035. JENNY: Okay. Recap email first. Coffee second. Okay. I can do this.
     제니: 좋아. 요약 메일 먼저. 커피는 그다음. 좋아. 할 수 있어.
 
-036. JENNY: "Hi Dana, it was great to connect on Friday. Just to recap, the next delivery is scheduled for October second, per our contract..."
-    제니: "데이나 씨, 안녕하세요. 금요일에 연락 주셔서 반가웠습니다. 간단히 정리하자면, 다음 배송은 계약서대로 10월 2일로 예정되어 있고…"
+036. JENNY: "Hi Dana, thanks for taking Todd's call on Friday. Just to recap, the next delivery is scheduled for October second, per our contract..."
+    제니: "데이나 씨, 안녕하세요. 금요일에 토드 씨와 통화해 주셔서 감사합니다. 간단히 정리하자면, 다음 배송은 계약서대로 10월 2일로 예정되어 있고…"
 
 037. JENNY: Okay. That's good. Read it three times. One. Two. Three. Send.
     제니: 좋아. 괜찮네. 세 번 읽자. 하나. 둘. 셋. 전송.
