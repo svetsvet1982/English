@@ -200,7 +200,7 @@
 062. ETHAN: I did say that.
     이선: 제가 그렇게 말했죠.
 
-063. HELENE: Then act like it. I'm calling the client. I'm cancelling Camille. Today.
+063. HELENE: Then act like it. I'm calling the client. I'm canceling Camille. Today.
     엘렌: 그럼 그렇게 행동해요. 내가 클라이언트한테 전화할게요. 카미유는 취소해요. 오늘.
 
 064. ETHAN: Fine. Cancel it. You're right about Camille. But you could have told me without the lecture. I'm not one of your interns.
@@ -251,7 +251,7 @@
 079. JULES: She's scary. But fair. Like Maya, but she whispers.
     줄스: 무서워요. 근데 공정해요. 마야 같은데 속삭이는 마야요.
 
-080. ETHAN: We had a fight, about an email and a model. The thing is, I think she was right. I acted exactly like a Vanta booker.
+080. ETHAN: We had a fight about an email and a model. The thing is, I think she was right. I acted exactly like a Vanta booker.
     이선: 우리 싸웠어. 이메일이랑 모델 하나 때문에. 문제는, 엘렌 말이 맞았던 것 같다는 거야. 내가 딱 Vanta 부커처럼 굴었어.
 
 081. JULES: Can I tell you something? Something Margaux taught me my first week?
@@ -297,10 +297,10 @@
     엘렌: 들었어요. 소피가 당신 억양이 끔찍하대요. 근데 마음에 들었대요.
 
 095. ETHAN: I owe you an apology. About Camille. I looked at the calendar, and I saw an empty box. I didn't see a person whose mother is sick.
-    이선: 사과드릴 게 있어요. 카미유 일이요. 저는 캘린더를 보고 빈칸을 봤어요. 어머니가 아픈 한 사람을 못 봤어요.
+    이선: 사과드릴 게 있어요. 카미유 일이요. 저는 캘린더를 보고 빈칸을 봤어요. 그 뒤에 어머니가 아프신 사람이 있다는 건 못 봤어요.
 
-096. ETHAN: And the worst part is that's exactly what I always say Claire did to her models. I did it on day three in Paris.
-    이선: 그리고 제일 최악인 건, 그게 제가 늘 클레어가 모델들한테 그랬다고 하던 바로 그거라는 거예요. 저는 파리 온 지 사흘 만에 그랬고요.
+096. ETHAN: And the worst part is that's exactly what I always say Claire did to her models. I did it on day two in Paris.
+    이선: 그리고 최악인 건, 그게 클레어가 모델들한테 그랬다고 제가 늘 말하던 바로 그 짓이라는 거예요. 저는 파리 온 지 이틀 만에 그랬고요.
 
 097. HELENE: Thank you. That was a good apology. Short. No list.
     엘렌: 고마워요. 좋은 사과였어요. 짧고. 목록도 없고요.
@@ -363,7 +363,7 @@
     이선: 레오, 무슨 일인데?
 
 117. LEO: Kai finally opened the envelope. He carried it around for ten days without opening it. Then last night, a black car showed up outside his mom's building in the Bronx.
-    레오: 카이 형이 드디어 봉투를 열었어요. 열흘 동안 안 열고 들고만 다녔거든요. 그러고 어젯밤에 브롱크스 형네 엄마 건물 앞에 검은 차가 왔대요.
+    레오: 카이 형이 드디어 봉투를 열었어요. 열흘 동안 안 열고 들고만 다녔거든요. 그러고 어젯밤에 브롱크스에 있는 형네 엄마 건물 앞에 검은 차가 왔대요.
 
 118. LEO: The driver had a card. "Tucker Graves. Brazos Holdings. Let's have breakfast, partner."
     레오: 기사가 명함을 들고 있었대요. "터커 그레이브스. 브라조스 홀딩스. 아침이나 같이 합시다, 파트너."
@@ -388,7 +388,7 @@
 - **backwards** — 거꾸로 된 / "Jules, this is backwards." (076)
 - **in a hurry** — 서두르는, 급한 / "You're always in a hurry." (087, 088)
 - **bonjour first** — 무엇이든 '봉주르'로 시작하는 파리의 예절 / (083, 091)
-- **final offer** — 마지막 제안 / "Ninety minutes. Final offer." (104)
+- **final offer** — 마지막 제안 / "That's my final offer." (104)
 - **Off the record** — 비공개로 (노라의 말버릇을 엘렌이 빌림) / (109, 111)
 
 ## 다음 화 예고 (낭독하지 않음)

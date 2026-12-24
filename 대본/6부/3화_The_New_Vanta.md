@@ -77,7 +77,7 @@
 021. KAI: Ethan, that's my mom's whole life in one envelope. She works nights, and Danny wants to go to college. Not community college. A real one, with a campus.
     카이: 이선, 그거 우리 엄마 인생 전부가 봉투 하나에 들어 있는 거예요. 엄마는 밤에 일하고, 대니는 대학 가고 싶어 해요. 전문대 말고, 캠퍼스 있는 진짜 대학이요.
 
-022. MAYA: I know, Kai. I'm not going to pretend that's a small number, because it isn't. If somebody offered me that at your age, I would have cried.
+022. MAYA: I know, Kai. I'm not going to pretend that's a small number, because it isn't. If somebody had offered me that at your age, I would have cried.
     마야: 알아, 카이. 그게 작은 숫자인 척하진 않을게. 작지 않으니까. 네 나이 때 누가 나한테 그런 제안을 했으면 난 울었을 거야.
 
 023. KAI: And here's the crazy part. Because of the Fair Book, I can leave Hale anytime I want. Thirty days' notice, no fee. Right?
@@ -224,8 +224,8 @@
 070. MAYA: You think? You were there for a week.
     마야: 아마도? 너 거기 일주일 있었잖아.
 
-071. ETHAN: I learned bonjour and lunch. I didn't learn the shareholders.
-    이선: 봉주르랑 점심을 배웠지. 주주 명단은 못 배웠어.
+071. ETHAN: I learned bonjour and lunch. I didn't learn who the shareholders are.
+    이선: 봉주르랑 점심은 배웠지. 주주가 누군지는 못 배웠어.
 
 072. MAYA: Then call Hélène. Before eight, her time. You know the rule.
     마야: 그럼 엘렌한테 전화해. 그쪽 시간 8시 전에. 규칙 알잖아.
@@ -378,7 +378,7 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **do one's homework** — 사전 조사를 철저히 하다 / "That's homework. Good salespeople do homework." (017)
+- **do one's homework** — 사전 조사를 철저히 하다 / "Good salespeople do their homework." (017)
 - **gift-wrap** — 선물 포장하다 (=손쉽게 넘겨주다) / "They practically gift-wrapped you." (025)
 - **Your call** — 네가 결정할 일 / "This is your call, Kai." (030)
 - **Guilty.** — (농담으로) 맞아요, 접니다 / (037)

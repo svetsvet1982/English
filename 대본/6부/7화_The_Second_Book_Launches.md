@@ -149,8 +149,8 @@
 045. ETHAN: How many people have seen it?
     이선: 몇 명이나 봤어?
 
-046. LEO: Four hundred thousand. And it's been six hours. Somebody tagged us in it, because I posted her contract last night with a big smile.
-    레오: 40만 명이요. 여섯 시간 만에요. 누가 우리를 태그했어요. 제가 어젯밤에 릴리 계약서를 활짝 웃으면서 올렸거든요.
+046. LEO: Four hundred thousand. And it's been six hours. Somebody tagged us in it, because I posted a photo of her signing last night, with a big smile.
+    레오: 40만 명이요. 여섯 시간 만에요. 누가 우리를 태그했어요. 제가 어젯밤에 릴리 서명하는 사진을 활짝 웃으면서 올렸거든요.
 
 047. ETHAN: Okay. Don't post anything. Don't answer anything. I'll be at the office in forty minutes.
     이선: 알았어. 아무것도 올리지 마. 아무것도 답하지 마. 40분 안에 사무실 갈게.
@@ -173,8 +173,8 @@
 053. RITA: Twenty-four hours. On a Friday. Before Christmas. Where have I heard this before?
     리타: 24시간. 금요일에. 크리스마스 전에. 이거 어디서 들어 봤더라?
 
-054. ETHAN: Okay. Let's think about this calmly. Leo, nobody's blaming you. You couldn't have known about a video from four years ago.
-    이선: 좋아. 침착하게 생각해 보자. 레오, 아무도 널 탓하지 않아. 4년 전 영상을 네가 알 수는 없었어.
+054. ETHAN: Okay. Let's think about this calmly. Leo, nobody's blaming you. You couldn't have known about a video from five years ago.
+    이선: 좋아. 침착하게 생각해 보자. 레오, 아무도 널 탓하지 않아. 5년 전 영상을 네가 알 수는 없었어.
 
 055. LEO: I should have known. Rule three. A human reads everything. I read her contract. I didn't read her life.
     레오: 알았어야 했어요. 규칙 3. 사람이 다 읽는다. 전 릴리 계약서는 읽었어요. 릴리 인생은 안 읽었어요.
@@ -218,8 +218,8 @@
 068. LEO: First, I talk to Lily. In person, not on the phone. I want to hear it from her before anybody writes a single word about her.
     레오: 첫째, 릴리랑 얘기해요. 전화 말고 직접 만나서요. 누가 릴리에 대해 한 글자라도 쓰기 전에 본인한테서 듣고 싶어요.
 
-069. LEO: Second, if she's sorry, she says it in her own words. No PR statement. No lawyer. The model owns the account, so she owns the apology too.
-    레오: 둘째, 미안하다면 자기 말로 하는 거예요. 홍보용 성명 없이. 변호사 없이. 계정이 모델 거니까, 사과도 본인 거예요.
+069. LEO: Second, if she's sorry, she says it in her own words. No PR statement. No lawyer. She owns the account, so she owns the apology, too.
+    레오: 둘째, 미안하다면 자기 말로 하는 거예요. 홍보용 성명 없이. 변호사 없이. 계정이 본인 거니까, 사과도 본인 거예요.
 
 070. LEO: And third, I read the Glow Theory contract again. Every line. Before we answer them, I want to know exactly what they can and can't do.
     레오: 그리고 셋째, 글로우 시어리 계약서를 다시 읽어요. 한 줄도 빼지 않고요. 답하기 전에 그쪽이 뭘 할 수 있고 뭘 못 하는지 정확히 알고 싶어요.
@@ -363,7 +363,7 @@
     리타: 얘, 이 사무실에선 그게 그거야. 이제 집에 가. 금요일이야.
 
 117. MAYA: And you. Ethan. You fly to Paris on Monday. Christmas week. Is Nora still coming?
-    마야: 그리고 너. 이선. 월요일에 파리 가지. 크리스마스 주간. 노라 아직 같이 가?
+    마야: 그리고 너. 이선. 월요일에 파리 가지. 크리스마스 주간. 노라는 그대로 오는 거지?
 
 118. ETHAN: She lands on the twenty-third. Hélène found us a restaurant.
     이선: 23일에 도착해. 엘렌이 식당도 찾아 놨어.
@@ -380,7 +380,7 @@
 
 - **check** — (목록 점검하며) 확인, 됐고 / "Chairs, check. Sal's sliders, check." (001)
 - **countdown** — 카운트다운 / "I posted a countdown." (003)
-- **own (one's account / apology)** — ~을 소유하다, 스스로 책임지다 / "The model owns the account, so she owns the apology too." (024, 069)
+- **own (one's account / apology)** — ~을 소유하다, 스스로 책임지다 / "She owns the account, so she owns the apology, too." (024, 069)
 - **offline week** — 휴대폰 없이 쉬는 주 / (028)
 - **make fun of** — 놀리다, 조롱하다 / "she's making fun of a girl from her school" (044, 078)
 - **tag someone** — (SNS에서) 태그하다 / "Somebody tagged us in it." (046)

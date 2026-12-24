@@ -126,7 +126,7 @@
     레오: 좋아, 2층! 테사, 괜찮아? 숨도 안 차 보이네.
 
 038. TESSA: This is lighter than a hay bale, and it doesn't have ticks. Back home, we carried forty bales before breakfast, so honestly, this is a vacation.
-    테사: 건초 더미보다 가볍고 진드기도 없어요. 고향에선 아침 먹기 전에 건초 마흔 개를 날랐어요. 솔직히 이건 휴가예요.
+    테사: 건초 뭉치보다 가볍고 진드기도 없어요. 고향에선 아침 먹기 전에 건초 뭉치 마흔 개를 날랐어요. 솔직히 이건 휴가예요.
 
 039. ETHAN: Third floor. Turn! Turn it! Watch the light!
     이선: 3층. 돌려! 돌려! 전등 조심!
@@ -156,7 +156,7 @@
     리타: 테사, 얘. 이리 와. 네 카드. 첫 칸은 네 거야.
 
 048. TESSA: Me? Why me? I've been here two months. Jules should get the first square, or Kai, because they're the ones who actually built this place.
-    테사: 저요? 왜 저예요? 저 여기 온 지 두 달밖에 안 됐어요. 첫 칸은 줄스나 카이 형이 해야죠. 여기를 진짜 일군 사람들이잖아요.
+    테사: 저요? 왜 저예요? 저 여기 온 지 두 달밖에 안 됐어요. 첫 칸은 줄스나 카이 오빠가 해야죠. 여기를 진짜 일군 사람들이잖아요.
 
 049. MAYA: Because on Saturday, your card was the one that had nowhere to go. The new board exists because of you, so you go first. Square eighty-five.
     마야: 토요일에 붙일 데가 없던 카드가 네 거였으니까. 새 보드는 너 때문에 생긴 거야. 그러니까 네가 첫 번째야. 85번 칸.
@@ -228,7 +228,7 @@
     마야: 안건 3번. 돈. 리타?
 
 072. RITA: Numbers don't lie, honey. We still owe about a million dollars. If we pay it off in four years, like Maya promised everybody at the party, that's forty-eight months.
-    리타: 숫자는 거짓말 안 해, 얘. 아직 빚이 백만 달러쯤이야. 마야가 파티에서 다들 앞에서 약속한 대로 4년 안에 갚으려면 48개월이야.
+    리타: 숫자는 거짓말 안 해, 얘. 아직 빚이 백만 달러쯤이야. 마야가 파티 때 모두 앞에서 약속한 대로 4년 안에 갚으려면 48개월이야.
 
 073. RITA: So we pay about twenty-one thousand dollars a month. Every single month. No excuses, no surprises, and no more parties.
     리타: 그러니까 매달 2만 1천 달러쯤 갚는 거야. 한 달도 빠짐없이. 핑계도, 깜짝 놀랄 일도, 파티도 이제 없어.
@@ -266,11 +266,11 @@
 084. ETHAN: To what?
     이선: 뭐로?
 
-085. LEO: VNTA. No vowels. Just V-N-T-A.
-    레오: VNTA. 모음 없이. 그냥 V-N-T-A.
+085. LEO: VNTA. They dropped a vowel. Just V-N-T-A.
+    레오: VNTA. 모음 하나를 뺐어요. 그냥 V-N-T-A.
 
-086. RITA: They bought a company and couldn't afford the vowels?
-    리타: 회사를 사 놓고 모음 살 돈은 없었대?
+086. RITA: They bought a company and couldn't afford both vowels?
+    리타: 회사를 사 놓고 모음 두 개 살 돈은 없었대?
 
 087. LEO: It's supposed to be "modern," Rita. There's a launch party in two weeks at the old Spring Street office, and everybody in the industry is talking about it.
     레오: '모던'한 거래요, 리타. 2주 뒤에 옛날 스프링 스트리트 사무실에서 출범 파티가 있는데, 업계 사람들이 다 그 얘기예요.
@@ -308,8 +308,8 @@
 098. ETHAN: Welcome home. Officially. November first. Your boxes came on time.
     이선: 집에 온 걸 환영해. 공식적으로. 11월 1일. 짐이 제때 왔네.
 
-099. NORA: And you're leaving for Paris on Sunday, which is exactly one week after I move in. I just want to say that out loud so we both hear it.
-    노라: 그리고 넌 일요일에 파리로 떠나지. 내가 이사 오고 딱 일주일 만에. 우리 둘 다 들으라고 그냥 소리 내서 말해 보는 거야.
+099. NORA: And you're leaving for Paris on Sunday, which is less than a week after I move in. I just want to say that out loud so we both hear it.
+    노라: 그리고 넌 일요일에 파리로 떠나지. 내가 이사 오고 일주일도 안 돼서. 우리 둘 다 들으라고 그냥 소리 내서 말해 보는 거야.
 
 100. ETHAN: It's one week, and then I'm home. Three nights a week by eight, like I promised. If I break that, you can give away my side of the closet.
     이선: 일주일이야. 그다음엔 집이고. 약속한 대로 일주일에 사흘은 8시까지 귀가. 그거 어기면 내 옷장 자리 남한테 줘도 돼.
@@ -369,7 +369,7 @@
     노라: 그게 많은 거야? 모델한테?
 
 119. ETHAN: Two hundred fifty thousand dollars, just to sign his name. That's more than three of his Pace campaigns put together, and it took him a year to get one.
-    이선: 25만 달러. 이름만 쓰면. 카이 페이스 캠페인 세 개를 합친 것보다 많아. 그것 하나 따는 데 1년 걸렸는데.
+    이선: 25만 달러. 이름만 쓰면. 카이가 한 페이스 캠페인 세 개를 합친 것보다 많아. 그것 하나 따는 데 1년 걸렸는데.
 
 120. MAYA: It's his mail and his choice. I'll give it to him tomorrow morning, with a coffee from Sal's. And then, I guess, we find out who we really are.
     마야: 걔 우편물이고 걔 선택이야. 내일 아침에 샐네 커피랑 같이 줄게. 그리고 그다음엔, 아마, 우리가 진짜 어떤 사람들인지 알게 되겠지.
@@ -380,12 +380,12 @@
 
 - **make it (three)** — (주문을) ~로 바꿔 주세요 / "Make it three coffees." (004)
 - **metaphor** — 비유 / "I said it as a metaphor, Rita." (012)
-- **Define working.** — '된다'의 기준이 뭔데? (엘리베이터 개그) / "It works. It doesn't work miracles." (022)
+- **Define working.** — '된다'의 기준이 뭔데? (엘리베이터 개그) / "It works, but it doesn't work miracles." (022)
 - **on an angle** — 비스듬히 / "Let me try it on an angle. Corner first." (023)
 - **reporting for duty** — 출근 신고합니다, 대기 완료 / "Team Stairs, reporting for duty." (028)
 - **lift with your legs** — (허리 말고) 다리 힘으로 들어 / (034)
 - **agenda** — 회의 안건 / "A meeting? With an agenda?" (055, 059, 092, 093)
-- **over budget** — 예산 초과 / "Two hundred over budget. I'm still angry." (075)
+- **over budget** — 예산 초과 / "That's two hundred over budget." (075)
 - **Close means...?** — '거의 됐다'는 게 무슨 뜻이야? / (078, 079)
 - **roll-up** — 롤업, 빚으로 회사를 사 모아 합치는 전략 / "That's how a roll-up works." (090)
 - **signing bonus** — 계약금, 서명 보너스 / "They're offering big signing bonuses." (089)

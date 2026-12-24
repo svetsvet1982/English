@@ -75,7 +75,7 @@
     카이: 거절했죠. 레오가 23페이지를 읽었고, 나머지는 엄마가 했어요.
 
 021. TESSA: His mom is scarier than Maya. I've only heard stories, and I'm still scared.
-    테사: 카이 형 엄마는 마야보다 무서워요. 얘기만 들었는데도 무서워요.
+    테사: 카이 오빠 엄마는 마야보다 무서워요. 얘기만 들었는데도 무서워요.
 
 022. HELENE: Then I'd like to meet his mother. In Paris, we need more mothers like that.
     엘렌: 그럼 그 어머니를 만나 보고 싶네요. 파리엔 그런 어머니가 더 필요해요.
@@ -110,8 +110,8 @@
 032. ETHAN: So like Maya and my dad.
     이선: 마야랑 우리 아빠 같네요.
 
-033. MAYA: Except I didn't buy my shares with bonuses. Ethan gave me my twenty percent.
-    마야: 근데 전 보너스로 지분을 사진 않았어요. 이선이 20퍼센트를 줬죠.
+033. MAYA: Except I didn't have to buy my shares. Ethan gave me my twenty percent.
+    마야: 근데 전 지분을 살 필요가 없었어요. 이선이 20퍼센트를 줬죠.
 
 034. ETHAN: I didn't give it to you. You earned it, over eight years and a lot of bad coffee.
     이선: 준 거 아니야. 네가 번 거지. 8년 동안, 맛없는 커피 엄청 마시면서.
@@ -189,10 +189,10 @@
     이선: 봉주르, 푸르니에 부인. 제가 이선이에요. 이렇게 해 주셔서 감사해요.
 
 059. MADAME FOURNIER: I don't. But I wanted to see your face. You have his eyebrows. Unfortunate. He had terrible eyebrows.
-    푸르니에 부인: 안 좋아해요. 근데 당신 얼굴이 보고 싶었어요. 그 사람 눈썹을 닮았네요. 안됐어요. 그 사람 눈썹은 끔찍했거든요.
+    푸르니에 부인: 원래 영상통화는 안 해요. 근데 당신 얼굴이 보고 싶었어요. 그 사람 눈썹을 닮았네요. 안됐어요. 그 사람 눈썹은 끔찍했거든요.
 
-060. ETHAN: Everybody says that. Dad said it was his only free gift.
-    이선: 다들 그렇게 말해요. 아빠는 그게 유일한 공짜 선물이라고 했어요.
+060. ETHAN: Everybody says that. Dad said they were the only thing he ever gave me for free.
+    이선: 다들 그렇게 말해요. 아빠는 그게 자기가 저한테 공짜로 준 유일한 거라고 했어요.
 
 061. MADAME FOURNIER: That sounds like Walter. Is it true he died in his own bed, after a day at Coney Island?
     푸르니에 부인: 월터답네요. 코니아일랜드에 다녀오고 나서 자기 침대에서 갔다는 게 사실인가요?
@@ -222,7 +222,7 @@
     마고: 저는 들어 드리잖아요, 부인! 매주 목요일마다요!
 
 070. MADAME FOURNIER: You listen, Margaux, but you also talk. That's different. Mr. Graves only listened. That's a talent. Or a strategy.
-    푸르니에 부인: 듣긴 하지, 마고. 근데 말도 하잖니. 그건 달라요. 그레이브스 씨는 듣기만 했어요. 그건 재능이죠. 아니면 전략이거나.
+    푸르니에 부인: 듣긴 하죠, 마고. 근데 말도 하잖아요. 그건 달라요. 그레이브스 씨는 듣기만 했어요. 그건 재능이죠. 아니면 전략이거나.
 
 071. ETHAN: Madame, with respect, it's a strategy. He did his homework on Kai, too. He knew his little brother's name before they met.
     이선: 부인, 실례지만 그건 전략이에요. 카이에 대해서도 숙제를 해 왔어요. 만나기도 전에 카이 남동생 이름까지 알았어요.
@@ -369,7 +369,7 @@
     마야: 아니요. 걘 벌써 스프레드시트 만들었을 거예요.
 
 119. MAYA: One night. Tomorrow, I tell Ethan. Partners don't keep secrets.
-    마야: 하룻밤이요. 내일은 이선한테 말할 거예요. 파트너는 비밀을 안 만들어요.
+    마야: 하룻밤이요. 내일은 이선한테 말할 거예요. 파트너끼린 비밀이 없어요.
 
 120. HELENE: I know. That's why I told you. Before I said yes by accident.
     엘렌: 알아요. 그래서 말한 거예요. 내가 실수로 '네'라고 하기 전에.

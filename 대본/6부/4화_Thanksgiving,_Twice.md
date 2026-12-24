@@ -62,8 +62,8 @@
 016. RITA: And Ethan. I found something. In the legal pad. Last night.
     리타: 그리고 이선. 뭘 찾았어. 노란 메모장에서. 어젯밤에.
 
-017. ETHAN: The list? We finished the list. Number seven was the last one.
-    이선: 그 목록요? 다 끝냈잖아요. 7번이 마지막이었어요.
+017. ETHAN: The list? We finished the list. Number eight was the last one.
+    이선: 그 목록요? 다 끝냈잖아요. 8번이 마지막이었어요.
 
 018. RITA: There's a last page. At the very back of the pad, behind the cardboard. I almost threw it away, because I thought it was empty.
     리타: 마지막 장이 있어. 메모장 맨 뒤, 판지 뒤쪽에. 하마터면 버릴 뻔했어. 빈 건 줄 알았거든.
@@ -165,7 +165,7 @@
     리타: 마야, 뭐 만들었어? 보여 줘. 그 새 좀 보여 줘.
 
 051. MAYA: Okay. Don't laugh. French ovens are the size of a microwave, so I couldn't fit a real turkey. So... this is a chicken. A very nice chicken.
-    마야: 좋아요. 웃지 마요. 프랑스 오븐은 전자레인지만 해서 진짜 칠면조가 안 들어갔어. 그래서… 이건 닭이야. 아주 괜찮은 닭.
+    마야: 좋아요. 웃지 마요. 프랑스 오븐은 전자레인지만 해서 진짜 칠면조가 안 들어갔어요. 그래서… 이건 닭이에요. 아주 괜찮은 닭.
 
 052. KAI: Yo, that's a chicken! Maya made a chicken!
     카이: 요, 저거 닭이다! 마야가 닭 만들었어!
@@ -186,7 +186,7 @@
     오카포 부인: 마야. 우리 딸. 카메라 돌려 봐. 얼굴 좀 보자.
 
 058. MAYA: Mom? You're at the loft? I thought you were working a double.
-    마야: 엄마? 로프트에 있어? 이중 근무하는 줄 알았는데.
+    마야: 엄마? 로프트에 있어? 연속 근무하는 줄 알았는데.
 
 059. MRS. OKAFOR: I traded with Bernice. I told her, "My daughter is in Paris, so I'm going to her office to eat with her people." She cried a little, because her son is in Ohio and never calls.
     오카포 부인: 버니스랑 바꿨지. "우리 딸이 파리에 있으니까 딸 사무실에 가서 걔 사람들이랑 밥 먹을 거야" 했더니 걔가 좀 울더라. 걔 아들은 오하이오에 있는데 전화를 통 안 하거든.
@@ -258,7 +258,7 @@
     리타: "다섯. 파리에 전화한다. 그때쯤 줄스가 있는 어디든. 이 가족은 명절에 아무도 혼자 밥 안 먹는다."
 
 082. JULES: He wrote that? About me? He only met me a few times, and he still... Okay. Now I'm crying. Margaux, the napkins.
-    줄스: 그분이 그렇게 쓰셨어요? 저에 대해서요? 몇 번밖에 안 만나셨는데도… 좋아요. 이제 제가 울어요. 마고, 냅킨.
+    줄스: 그분이 그렇게 쓰셨어요? 저에 대해서요? 몇 번밖에 안 만나셨는데도… 아, 이제 저도 눈물 나요. 마고, 냅킨.
 
 083. MARGAUX: We have no napkins. We have a baguette. Voilà.
     마고: 냅킨 없어. 바게트 있어. 자.
@@ -362,11 +362,11 @@
 116. ETHAN: On Thanksgiving night?
     이선: 추수감사절 밤에?
 
-117. LEO: The client's in Minnesota, and I guess they don't celebrate the way we do. It's a winter coat catalog, two days, starting December sixth.
-    레오: 클라이언트가 미네소타래요. 우리처럼 명절을 보내진 않나 봐요. 겨울 코트 카탈로그고, 이틀, 12월 6일부터요.
+117. LEO: The client's in Minnesota, and I guess coat people don't take Thanksgiving off. It's a winter coat catalog, two days, starting December sixth.
+    레오: 클라이언트가 미네소타래요. 코트 파는 사람들은 추수감사절에도 안 쉬나 봐요. 겨울 코트 카탈로그고, 이틀, 12월 6일부터요.
 
 118. NORA: Minnesota? Winter coats? Those are my people. When it's twenty below and the wind comes off the lake, they take coats very seriously. My grandmother owned eleven of them. It's basically a religion.
-    노라: 미네소타? 겨울 코트? 우리 동네 사람들이네. 영하 20도에 호수에서 바람이 불면 거기 사람들은 코트에 엄청 진지해져. 우리 할머니는 코트가 열한 벌이었어. 거의 종교야.
+    노라: 미네소타? 겨울 코트? 우리 동네 사람들이네. 영하 30도 가까이 떨어지고 호수에서 바람이 불면 거기 사람들은 코트에 엄청 진지해져. 우리 할머니는 코트가 열한 벌이었어. 거의 종교야.
 
 119. LEO: The art director looked at Tessa's photos and said she seemed "a little cold." And then, for some reason, she booked her anyway.
     레오: 아트 디렉터가 테사 사진을 보고 "좀 차갑다"고 했대요. 그러고는 무슨 이유인지 결국 부킹했대요.
@@ -383,11 +383,11 @@
 - **Food first, crying second.** — 먹는 게 먼저, 우는 건 나중 (월터 규칙) / (020)
 - **place of honor** — 귀빈석, 상석 / "Right here, in the middle. The place of honor." (039)
 - **Don't judge me.** — 뭐라고 하지 마, 판단하지 마 / (043)
-- **work a double** — 연속 이중 근무하다 / "I thought you were working a double." (058)
+- **work a double** — (교대 근무를) 두 번 연달아 하다 / "I thought you were working a double." (058)
 - **trade (a shift) with someone** — ~와 근무를 바꾸다 / "I traded with Bernice." (059)
 - **You didn't miss it. You moved it.** — 빠진 게 아니라 옮긴 거야 / (061)
 - **say grace** — 식사 전 감사 기도를 하다 / "Morty says grace." (076)
-- **fire hazard** — 화재 위험 / "He'd call seventy a fire hazard anyway." (094)
+- **fire hazard** — 화재 위험 / "He would call it a fire hazard." (094)
 - **Start your own.** — 네 것을 시작해 / 월터의 마지막 장 (085, 107)
 - **take something seriously** — ~을 진지하게 여기다 / "They take coats very seriously." (118)
 

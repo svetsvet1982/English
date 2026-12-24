@@ -195,7 +195,7 @@
     테사: 욕심 많아 보이기 싫어요. 첫날인데요.
 
 061. MAYA: Tessa. Getting paid for your work isn't greedy. It's the Fair Book. If you don't ask, the next girl won't get paid either. Now eat your sandwich.
-    마야: 테사. 일한 만큼 받는 건 욕심이 아니야. 그게 페어 북이야. 네가 안 받으면 다음 애도 못 받아. 이제 샌드위치 먹어.
+    마야: 테사. 일한 만큼 받는 건 욕심이 아니야. 그게 페어 북이야. 네가 달라고 안 하면 다음 애도 못 받아. 이제 샌드위치 먹어.
 
 062. MAYA: Beth? Maya Okafor, from Hale. Tessa's doing Skylar's looks, which is great. We'll bill those at her day rate, as a half day extra.
     마야: 베스? 헤일의 마야 오카포예요. 테사가 스카일러 룩까지 하고 있죠. 잘된 일이에요. 그건 테사 일당 기준으로 반나절 추가 청구할게요.
@@ -284,8 +284,8 @@
 090. RITA: She's home! Sit, sit! How was it? Did they feed you? Did anyone yell?
     리타: 왔다! 앉아, 앉아! 어땠어? 밥은 줬어? 누가 소리 질렀어?
 
-091. TESSA: Nobody yelled. I did nineteen looks, and a girl from VNTA was late because her booker lied. So I gave her a cow compliment.
-    테사: 아무도 안 질렀어요. 룩 열아홉 개 했어요. VNTA 애가 부커가 거짓말해서 늦게 왔어요. 그래서 소 칭찬을 해 줬어요.
+091. TESSA: Nobody yelled. I did nine looks, and a girl from VNTA was late because her booker lied. So I gave her a cow compliment.
+    테사: 아무도 안 질렀어요. 룩 아홉 개 했어요. VNTA 애가 부커가 거짓말해서 늦게 왔어요. 그래서 소 칭찬을 해 줬어요.
 
 092. RITA: A cow compliment. Okay. And the scarf?
     리타: 소 칭찬이라. 그래. 목도리는?
@@ -353,7 +353,7 @@
 113. MAYA: Ethan? It's eleven. It's a home-by-eight night!
     마야: 이선? 11시야. 오늘 8시 귀가하는 날이잖아!
 
-114. ETHAN: I'm going. But Margaux just texted. From Paris. At 5 a.m.
+114. ETHAN: I'm going. But Margaux just texted. From Paris. At five a.m.
     이선: 갈 거야. 근데 마고가 방금 문자했어. 파리에서. 새벽 5시에.
 
 115. MAYA: Margaux texts at five a.m.? That's very Leo.
@@ -386,9 +386,9 @@
 - **bill (something) at a rate** — ~ 기준으로 청구하다 / "We'll bill those at her day rate." (062)
 - **I see where she gets it.** — 누구한테 배웠는지 알겠네 / (065)
 - **I'm not nice. I'm reliable.** — 착하진 않지만 믿을 만하다 (테사의 말버릇) / (072)
-- **kick someone when they're down** — 엎친 데 덮치다 (테사판: 진흙탕에 빠진 소를 차지 마라) / (075)
+- **kick someone when they're down** — 어려운 처지의 사람을 더 괴롭히다 (테사판: 진흙탕에 빠진 소를 차지 마라) / (075)
 - **That's a wrap.** — 촬영 끝 / (083)
-- **first option** — 1순위 가예약 / "It's a first option. March." (086)
+- **first option** — 1순위 가예약 / "It's a first option, for March." (086)
 - **a vibe** — 분위기 있다 (요즘 구어) / (093, 094)
 
 ## 다음 화 예고 (낭독하지 않음)
