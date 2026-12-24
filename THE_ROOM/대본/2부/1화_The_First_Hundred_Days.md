@@ -88,7 +88,7 @@
     마리솔: 100일이요? 왜 하필 100일이에요? 회장님은 늘 여기 일은 걸릴 만큼 걸린다고 하셨는데.
 
 025. OWEN: It's an old idea from politics and turnarounds. The first hundred days is when people are still deciding who you are, so whatever you do, or fail to do, in that window sets the tone for the whole year.
-    오언: 정치랑 기업 회생에서 나온 오래된 개념이에요. 첫 100일은 사람들이 아직 저를 어떤 사람인지 판단하는 기간이라서, 그동안 뭘 하느냐, 혹은 뭘 못 하느냐가 1년 전체의 분위기를 정하거든요.
+    오언: 정치랑 기업 회생에서 나온 오래된 개념이에요. 첫 100일은 사람들이 아직 제가 어떤 사람인지 판단하는 기간이라서, 그동안 뭘 하느냐, 혹은 뭘 못 하느냐가 1년 전체의 분위기를 정하거든요.
 
 026. GRACE: In our case, it's also about how long we can afford to be wrong. I'll have the real number for you tonight, once I've checked it twice.
     그레이스: 우리 경우엔 얼마나 오래 틀려도 버틸 수 있느냐의 문제이기도 해. 진짜 숫자는 두 번 확인하고 오늘 밤에 줄게.
@@ -139,10 +139,10 @@
     오언: 아니오.
 
 042. BRENDA: Brenda Sykes, shipping. No offense, but the last time people from Manhattan walked this floor with clipboards, their slide said "closure." You were one of them.
-    브렌다: 출하 담당 브렌다 사이크스예요. 기분 나쁘게 듣지 마시고요, 지난번에 맨해튼 사람들이 클립보드 들고 여길 돌아다녔을 때 그 사람들 슬라이드에 '폐쇄'라고 써 있었어요. 그쪽도 그중 한 명이었고요.
+    브렌다: 출하 담당 브렌다 사이크스예요. 기분 나쁘게 듣지 마시고요, 지난번에 맨해튼 사람들이 클립보드 들고 여길 돌아다녔을 때 그 사람들 슬라이드에 '폐쇄'라고 쓰여 있었어요. 그쪽도 그중 한 명이었고요.
 
 043. OWEN: I was. And you're right not to trust me just because I said one word into a microphone.
-    오언: 맞습니다. 그리고 제가 마이크에 대고 한 단어 했다고 저를 믿지 않으시는 게 당연합니다.
+    오언: 맞습니다. 그리고 제가 마이크에 대고 한마디 했다고 덜컥 믿지 않으시는 게 맞습니다.
 
 044. BRENDA: So why should we?
     브렌다: 그럼 왜 믿어야 하는데요?
@@ -244,7 +244,7 @@
     테디: 진짜 오셨네요. 양복 입은 사람들은 대부분 2교대가 있는 줄도 몰라요.
 
 077. OWEN: Frank said to watch line three, so I watched it for two hours. Every time the coolant heats up after the dinner break, the bores drift out of tolerance and the parts end up in the red bin.
-    오언: 프랭크가 3번 라인을 보라고 해서 두 시간 동안 지켜봤어요. 저녁 휴식 끝나고 절삭유가 뜨거워질 때마다 구멍 치수가 공차를 벗어나고, 그 부품들이 빨간 통으로 들어가더라고요.
+    오언: 프랭크가 3번 라인을 보라고 해서 두 시간 동안 지켜봤어요. 저녁 휴식 끝나고 절삭유가 뜨거워질 때마다 내경 치수가 공차를 벗어나고, 그 부품들이 빨간 통으로 들어가더라고요.
 
 078. TEDDY: Been like that for two years. We put in a ticket every month.
     테디: 2년째 그래요. 매달 수리 요청서 넣어요.
@@ -292,7 +292,7 @@
     오언: 그랬지. 문제야?
 
 093. GRACE: Not that one. That one pays for itself. But sit down. The rest isn't pretty.
-    그레이스: 그건 아니야. 그건 금방 본전 뽑아. 근데 앉아 봐. 나머지가 별로 예쁘지 않거든.
+    그레이스: 그건 아니야. 그건 금방 본전 뽑아. 근데 앉아 봐. 나머지는 상황이 별로 안 좋거든.
 
 094. OWEN: Okay. Give it to me straight.
     오언: 알았어. 돌려 말하지 말고 말해 줘.
@@ -309,14 +309,14 @@
 098. OWEN: What about the revolver?
     오언: 리볼버는?
 
-099. GRACE: The credit line's drawn to eleven and a half of twelve million. That's not a cushion.
+099. GRACE: We've drawn eleven and a half of the twelve million on the credit line. That's not a cushion.
     그레이스: 한도 대출은 1,200만 중에 1,150만 달러를 이미 썼어. 그건 쿠션이 못 돼.
 
 100. OWEN: So when I tell people we have a cash runway, I'm really saying we have until January before the plane hits the end of the strip.
-    오언: 그러니까 사람들한테 현금 활주로가 있다고 하면, 사실은 비행기가 활주로 끝에 닿기까지 1월까지밖에 시간이 없다는 얘기네.
+    오언: 그러니까 사람들한테 현금 활주로가 있다고 하면, 사실은 비행기가 활주로 끝에 닿을 때까지 1월까지밖에 안 남았다는 얘기네.
 
-101. GRACE: That's exactly what runway means. Months until the money's gone, assuming we keep doing what we're doing, which is the one assumption I'd like to make false.
-    그레이스: 활주로가 딱 그 뜻이야. 지금 하던 대로 계속한다고 가정했을 때 돈이 떨어지기까지 남은 개월 수. 그리고 그 가정이야말로 내가 틀리게 만들고 싶은 거고.
+101. GRACE: That's exactly what runway means. Months until the money's gone, assuming we keep doing what we're doing, which is exactly the assumption I want to prove wrong.
+    그레이스: 활주로가 딱 그 뜻이야. 지금 하던 대로 계속한다고 가정했을 때 돈이 떨어지기까지 남은 개월 수. 그리고 내가 꼭 틀렸다고 증명하고 싶은 게 바로 그 가정이야.
 
 102. OWEN: Then here's the tree. At the top: how does Beckett survive past January? Under that, three branches that don't overlap: bring more cash in, send less cash out, and buy ourselves time.
     오언: 그럼 나무를 그려 보자. 맨 위엔 '베켓이 1월 이후에도 살아남으려면?' 그 아래 서로 안 겹치는 가지 세 개. 현금을 더 들이고, 현금을 덜 내보내고, 시간을 버는 것.
@@ -327,8 +327,8 @@
 104. OWEN: Who signed it?
     오언: 누가 서명했어?
 
-105. GRACE: Trevor. And the customers who aren't underwater are taking seventy-one days to pay invoices that say net thirty.
-    그레이스: 트레버. 그리고 손해 안 보는 고객들은 30일 안에 내라고 적힌 청구서를 71일 걸려서 내고 있어.
+105. GRACE: Trevor. And the customers we actually make money on are taking seventy-one days to pay invoices that say net thirty.
+    그레이스: 트레버. 그리고 돈이 되는 고객들은 30일 안에 내라고 적힌 청구서를 71일 걸려서 내고 있어.
 
 106. OWEN: And less cash out is the scrap, plus whatever we owe our suppliers.
     오언: 현금을 덜 내보내는 건 불량이랑, 공급업체에 줄 돈 문제고.

@@ -7,7 +7,7 @@
 > - 배경: LIC 본사 재무팀 회의실(월요일 밤 11시) → 파크 애비뉴 Ironbridge Bank 31층 부실채권 관리팀 회의실(화요일 오전 10시) → 플러싱 메인 스트리트 Mei's Dumplings(화요일 저녁). 2027년 8월 16일(월)~17일(화), 무더위.
 > - 등장인물: Grace, Owen, Priya, Steven Feldman, Mei Liu, Megan(펠드먼의 여신 분석가, 단역)
 > - 난이도: B1–B2+ · 턴 수: 120
-> - 이번 화의 비즈니스 포인트: 대출 약정(covenant), 약정 위반·유예(waiver), 부채 대비 EBITDA, 부실채권 관리(workout), 약정 재설정, 신뢰의 가치
+> - 이번 화의 비즈니스 포인트: 대출 약정(covenant), 약정 위반·유예(waiver), EBITDA 대비 부채 비율, 부실채권 관리(workout), 약정 재설정, 신뢰의 가치
 > - 이번 화의 핵심 표현: "covenant breach", "waiver", "call the loan", "debt-to-EBITDA", "good faith", "credibility is currency"
 > - 복선/연결: 2화의 약정 위반 예고와 "이기든 지든 저녁은 내가 산다" 약속 · 4화 알드리지 15% 인상(9월 1일 발효)이 협상 근거 · 그레이스의 빨간 펜 메모 "Don't talk. Let me." · 은행 신뢰(→11화 자금 조달) · 메이(→4부 3화)
 
@@ -22,7 +22,7 @@
     그레이스: 한 번만 더. 오언, 넌 스티븐 펠드먼이야. 최대한 불쾌하게 굴어.
 
 003. OWEN: I've been unpleasant for two hours. I'm running out of material.
-    오언: 두 시간째 불쾌하게 굴고 있어. 소재가 떨어져 가.
+    오언: 두 시간째 불쾌하게 굴고 있어. 레퍼토리가 바닥나고 있어.
 
 004. GRACE: Feldman won't run out. He's run the bank's workout group for eleven years. Priya, read me the breach one more time, the way he'll say it.
     그레이스: 펠드먼은 안 떨어져. 그 은행 부실채권 관리팀을 11년째 맡고 있어. 프리야, 약정 위반 내용 한 번만 더 읽어 줘. 그 사람이 말할 것처럼.
@@ -40,7 +40,7 @@
     프리야: 알겠어요. 6월 30일 기준 총부채 3,800만 달러, 최근 12개월 EBITDA는 920만 달러예요.
 
 009. OWEN: And EBITDA, for the record, is what?
-    오언: 그리고 기록을 위해, EBITDA는 뭐지?
+    오언: 그리고 확인차 묻는 건데, EBITDA는 뭐지?
 
 010. PRIYA: Earnings before interest, taxes, depreciation, and amortization. Basically, how much cash the business makes from operations before the bank and the government take their share.
     프리야: 이자, 세금, 감가상각비, 무형자산상각비를 빼기 전 이익이요. 쉽게 말하면 은행이랑 정부가 자기 몫을 떼 가기 전에 사업이 영업으로 버는 현금이에요.
@@ -94,7 +94,7 @@
     그레이스: 아니요. 인상적이셔야 할 건 제가 5월에 13주 예측표를 보내 드렸고, 실제 현금이 매주 그 예측의 2% 이내였다는 사실이에요.
 
 027. OWEN: Okay, stop. That's the line. That's the one you lead with tomorrow.
-    오언: 좋아, 그만. 그게 그 대사야. 내일은 그걸로 시작해.
+    오언: 좋아, 그만. 바로 그 대사야. 내일은 그걸로 시작해.
 
 028. GRACE: Why that one, and not the Aldridge contract?
     그레이스: 왜 그거야? 알드리지 계약 말고?
@@ -130,7 +130,7 @@
     그레이스: 물이면 돼요. 감사합니다.
 
 039. STEVEN: I'll be direct. Your compliance certificate shows debt-to-EBITDA of four point one times against a covenant of three point five. That is a breach, and it gives us the right to call the loan.
-    스티븐: 단도직입적으로 말씀드리죠. 귀사의 약정 준수 확인서를 보면 부채 대비 EBITDA가 4.1배이고, 약정 기준은 3.5배입니다. 그건 위반이고, 저희는 대출을 회수할 권리가 생깁니다.
+    스티븐: 단도직입적으로 말씀드리죠. 귀사의 약정 준수 확인서를 보면 EBITDA 대비 부채 비율이 4.1배이고, 약정 기준은 3.5배입니다. 그건 위반이고, 저희는 대출을 회수할 권리가 생깁니다.
 
 040. GRACE: We understand that. It's why we told you about it in July, three weeks before the certificate was due.
     그레이스: 알고 있습니다. 그래서 확인서 마감 3주 전인 7월에 미리 말씀드린 거고요.
@@ -380,7 +380,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **workout group** — (은행의) 부실채권 관리팀 / "Workout bankers want to get it back." (004, 006)
-- **debt-to-EBITDA** — 부채 대비 EBITDA 배수, 부채가 연간 영업현금 창출력의 몇 배인지 / 4.1배 대 기준 3.5배 (010, 012)
+- **debt-to-EBITDA** — EBITDA 대비 부채 배수, 부채가 연간 영업현금 창출력의 몇 배인지 / 4.1배 대 기준 3.5배 (012, 039)
 - **covenant breach** — 대출 약정 위반 (013, 039)
 - **call the loan** — 대출을 회수하다, 만기 전 전액 상환을 요구하다 (014, 016, 039)
 - **sixty cents on the dollar** — 1달러당 60센트, 원금의 60% 회수 / 청산 시 회수율 (018, 076)

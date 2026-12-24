@@ -16,7 +16,7 @@
 ## 대본
 
 001. DEE: You're early. The suits from the city usually show up at ten, take pictures, and leave by two.
-    디: 일찍 왔네. 시내에서 오는 양복쟁이들은 보통 열 시에 와서 사진 찍고 두 시면 가.
+    디: 일찍 왔네. 뉴욕시에서 오는 양복쟁이들은 보통 열 시에 와서 사진 찍고 두 시면 가.
 
 002. OWEN: I'm not leaving by two. I'm here until Friday.
     오언: 전 두 시에 안 가요. 금요일까지 있을 거예요.
@@ -51,7 +51,7 @@
 012. OWEN: Kaizen. It's Japanese for "change for the better." You pick one problem, put the people who do the work in a room for a week, and let them fix it.
     오언: 카이젠이요. 일본어로 '더 나은 쪽으로의 변화'라는 뜻이에요. 문제 하나를 골라서, 그 일을 직접 하는 사람들을 일주일 동안 한 방에 모아 놓고 직접 고치게 하는 거죠.
 
-013. DEE: We had one of those in 2014. Some consultants came up with a Six Sigma binder. It's still on my shelf, if you want to see it.
+013. DEE: We had one of those in 2014. Some consultants showed up with a Six Sigma binder. It's still on my shelf, if you want to see it.
     디: 2014년에도 그런 거 했어. 컨설턴트들이 식스 시그마 바인더를 들고 왔지. 보고 싶으면 아직 내 선반에 있어.
 
 014. OWEN: Did anyone read it?
@@ -208,16 +208,16 @@
     디: 내 마음대로 할 수 있어. 내 공장이니까. 그래, 좋아. 내 생각 듣고 싶어?
 
 065. OWEN: Very much.
-    오언: 정말요.
+    오언: 정말 듣고 싶어요.
 
 066. DEE: Put the gauges back at every machine. The operator checks the first piece and every twenty-fifth piece after that. The lab only handles the hard measurements, like the bores on the hospital valves.
-    디: 게이지를 기계마다 다시 놓는 거야. 작업자가 첫 부품이랑 그 뒤로 25개마다 하나씩 검사해. 검사실은 병원용 밸브 구멍 치수 같은 까다로운 측정만 맡고.
+    디: 게이지를 기계마다 다시 놓는 거야. 작업자가 첫 부품이랑 그 뒤로 25개마다 하나씩 검사해. 검사실은 병원용 밸브 내경 같은 까다로운 측정만 맡고.
 
 067. KAYLA: That's what my mom did when she worked here. She had her own gauge with her name scratched on it.
     케일라: 우리 엄마가 여기서 일할 때 그렇게 했어요. 자기 이름 새긴 게이지가 따로 있었어요.
 
 068. DEE: Your mom was one of my best. Stan, how many old gauges do we still have?
-    디: 너희 엄마는 우리 최고 중 하나였지. 스탠, 옛날 게이지 아직 몇 개 남았어?
+    디: 너희 엄마는 우리 공장 최고 작업자였지. 스탠, 옛날 게이지 아직 몇 개 남았어?
 
 069. STAN: Thirty-something, in the crib. Some of them need recalibrating, but most are fine.
     스탠: 공구실에 서른 몇 개. 몇 개는 다시 교정해야 하는데, 대부분 멀쩡해.
@@ -250,7 +250,7 @@
     디: 8월 일정에 올려 놨어. 교정 업체가 밀려 있고, 오하이오에서 부품도 와야 해.
 
 079. OWEN: Move it up if you can, Dee. If there's any doubt about a furnace that treats hospital valves, I'd rather pay a rush fee than guess.
-    오언: 가능하면 앞당겨 주세요, 디. 병원용 밸브를 열처리하는 로에 조금이라도 의심이 있다면, 추측하느니 급행료를 내는 게 나아요.
+    오언: 가능하면 앞당겨 주세요, 디. 병원용 밸브를 처리하는 열처리로에 조금이라도 의심이 있다면, 추측하느니 급행료를 내는 게 나아요.
 
 080. DEE: I'll call them. And while we're talking about heat treat, Stan, tell him about the soak.
     디: 전화는 해 볼게. 그리고 열처리 얘기 나온 김에, 스탠, 템퍼링 시간 얘기 좀 해 봐.

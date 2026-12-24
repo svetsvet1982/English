@@ -78,8 +78,8 @@
 021. PRIYA: And what's our walk-away point?
     프리야: 그럼 우리 마지노선은요?
 
-022. GRACE: Eleven percent. Below an eleven percent price increase, the contract still loses money on a full-cost basis, and we're better off taking the pain of losing them.
-    그레이스: 11%요. 가격 인상이 11%가 안 되면 전부원가 기준으로 여전히 손해고, 차라리 고객을 잃는 고통을 감수하는 게 나아요.
+022. GRACE: Eleven percent. Six percent only gets us to break-even on a full-cost basis, and below eleven the contract can't pay for the overtime and maintenance it needs, so we're better off taking the pain of losing them.
+    그레이스: 11%요. 6%는 전부원가 기준으로 겨우 손익분기고, 11%가 안 되면 그 계약에 필요한 잔업이랑 정비 비용을 못 대요. 그러니 차라리 고객을 잃는 고통을 감수하는 게 나아요.
 
 023. OWEN: And we open at twenty-two.
     오언: 그리고 우린 22%로 시작하고.
@@ -216,14 +216,14 @@
 067. OWEN: So, with respect, the two suppliers who were in this room last month couldn't ship you a hospital valve until next spring.
     오언: 그럼 송구하지만, 지난달 이 방에 왔던 두 업체는 내년 봄 전에는 병원용 밸브를 납품할 수 없다는 거네요.
 
-068. LINDA: I never said they could ship you anything tomorrow, Mr. Brandt.
+068. LINDA: I never said they could ship anything tomorrow, Mr. Brandt.
     린다: 내일 당장 뭘 납품할 수 있다고는 한 적 없어요, 브랜트 씨.
 
 069. OWEN: No, you didn't. But if you had another supplier ready, you would have switched two years ago, when our deliveries started slipping. I think you need us almost as much as we need you.
-    오언: 네, 그렇게 말씀하진 않으셨죠. 그런데 다른 공급업체가 준비돼 있었다면 2년 전 저희 납기가 밀리기 시작했을 때 이미 바꾸셨을 겁니다. 귀사도 저희가 귀사를 필요로 하는 것만큼 저희가 필요하신 것 같은데요.
+    오언: 네, 그렇게 말씀하진 않으셨죠. 그런데 다른 공급업체가 준비돼 있었다면 2년 전 저희 납기가 밀리기 시작했을 때 이미 바꾸셨을 겁니다. 저희가 귀사를 필요로 하는 만큼, 귀사도 거의 그만큼 저희가 필요하신 것 같은데요.
 
 070. LINDA: Are you calling my bluff, Mr. Brandt?
-    린다: 지금 제 허세를 까발리시는 건가요, 브랜트 씨?
+    린다: 지금 제가 허세를 부린다고 맞받아치시는 건가요, 브랜트 씨?
 
 071. OWEN: I'm saying neither of us is bluffing about what we need, and that's a better place to negotiate from.
     오언: 우리 둘 다 필요한 것에 대해선 허세를 부리는 게 아니라는 거죠. 그게 협상하기엔 더 나은 출발점이고요.
@@ -237,8 +237,8 @@
 074. LINDA: All right. Off the record, my CFO would like me to come back with a number under ten.
     린다: 좋아요. 비공식적으로 말하면, 저희 CFO는 제가 10% 미만으로 들고 오길 바라요.
 
-075. OWEN: And I need a number above eleven, or the contract keeps bleeding, and I walk out of here today.
-    오언: 그리고 저는 11%를 넘는 숫자가 필요합니다. 아니면 계약이 계속 피를 흘리고, 저는 오늘 여기서 일어나 나갑니다.
+075. OWEN: And I need a number above eleven, or this contract doesn't work for us, and I walk out of here today.
+    오언: 그리고 저는 11%를 넘는 숫자가 필요합니다. 아니면 이 계약은 저희한테 의미가 없고, 저는 오늘 여기서 일어나 나갑니다.
 
 076. LINDA: You'd really walk away from thirty percent of your revenue?
     린다: 정말로 매출의 30%를 두고 걸어 나가시겠다고요?
@@ -294,8 +294,8 @@
 093. OWEN: I appreciate that more than you know, Ms. Garrison.
     오언: 그 말씀, 생각하시는 것보다 훨씬 감사하게 듣겠습니다, 부사장님.
 
-094. LINDA: Don't appreciate it yet. Just never surprise me. If something goes wrong with my valves, I want to hear it from you before I hear it from anyone else.
-    린다: 아직 감사하지 마세요. 그냥 절대 저를 놀라게 하지 마세요. 제 밸브에 문제가 생기면, 다른 누구보다 당신한테서 먼저 듣고 싶어요.
+094. LINDA: Don't thank me yet. Just never surprise me. If something goes wrong with my valves, I want to hear it from you before I hear it from anyone else.
+    린다: 아직 고마워하지 마세요. 그냥 절대 저를 놀라게 하지 마세요. 제 밸브에 문제가 생기면, 다른 누구보다 당신한테서 먼저 듣고 싶어요.
 
 095. OWEN: You have my word.
     오언: 약속드리겠습니다.

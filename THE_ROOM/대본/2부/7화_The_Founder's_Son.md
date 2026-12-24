@@ -28,7 +28,7 @@
     오언: 잠깐만요. 무슨 크레딧이요? 미드스테이트에 크레딧 승인한 적 없는데요.
 
 005. TREVOR: It's a loyalty credit. Midstate has been with us for thirty years. It's standard relationship management.
-    트레버: 충성 고객 크레딧이야. 미드스테이트는 30년 된 고객이야. 흔한 관계 관리지.
+    트레버: 충성 고객 크레딧이야. 미드스테이트는 30년 된 고객이야. 기본적인 고객 관계 관리고.
 
 006. PRIYA: Sorry, can I say something? I wasn't going to bring this up today, but it's related.
     프리야: 죄송한데, 한마디 해도 될까요? 오늘 꺼낼 생각은 없었는데, 관련이 있어서요.
@@ -72,7 +72,7 @@
 019. OWEN: The fax? It's Monday.
     오언: 팩스요? 오늘 월요일인데.
 
-020. MARISOL: It came in Tuesday and got stuck in the tray. I found it this morning.
+020. MARISOL: It came in last Tuesday and got stuck in the tray. I found it this morning.
     마리솔: 지난 화요일에 들어왔는데 트레이에 걸려 있었어요. 오늘 아침에 찾았어요.
 
 021. TREVOR: Give it to me, Marisol.
@@ -82,7 +82,7 @@
     오언: 소리 내서 읽어 주세요.
 
 023. MARISOL: It's from Mr. Vukovich at Lakeshore Fittings. "Trevor, thank you for the arrangement. I understand the new man is gone in March and prices will go back to normal after that. Until then, we'll keep it between us."
-    마리솔: 레이크쇼어 피팅스의 부코비치 씨가 보낸 거예요. "트레버, 그 약속 고맙네. 새로 온 사람은 3월이면 떠나고 그 뒤엔 가격이 원래대로 돌아간다고 알고 있겠네. 그때까진 우리끼리 비밀로 하지."
+    마리솔: 레이크쇼어 피팅스의 부코비치 씨가 보낸 거예요. "트레버, 그 약속 고맙네. 새로 온 사람은 3월이면 떠나고 그 뒤엔 가격이 원래대로 돌아간다고 알고 있네. 그때까진 우리끼리 비밀로 하지."
 
 024. DOUG: Oh, boy. I'm going to go stand somewhere else now.
     더그: 아이고. 저는 이제 다른 데 가서 서 있을게요.
@@ -133,7 +133,7 @@
     오언: 가격 인상은 7%였어요. 철강이 22% 오르는 동안 5년간 한 번도 안 바꾼 끝에요. 떠난 고객 없어요. 미드스테이트는 주문을 두 배로 늘리고 있고요.
 
 040. TREVOR: Because I gave them the credit. You think they'd stay at full price? You don't know these people.
-    트레버: 내가 크레딧을 줬으니까 그렇지. 제값 받고도 남았을 것 같아? 당신은 이 사람들 몰라.
+    트레버: 내가 크레딧을 줬으니까 그렇지. 제값 다 내라고 해도 그 사람들이 남아 있었을 것 같아? 당신은 이 사람들 몰라.
 
 041. OWEN: Then why didn't you tell me that in July? If you believed the increase would cost us customers, you could have walked into my office and made your case.
     오언: 그럼 7월에 왜 말 안 했어요? 가격 인상 때문에 고객을 잃을 거라고 믿었으면, 제 사무실에 와서 근거를 대고 주장하면 됐잖아요.
@@ -159,7 +159,7 @@
 048. TREVOR: You don't understand anything. You put a lunch pail on your desk and think you're one of us.
     트레버: 당신은 아무것도 몰라. 책상에 도시락통 하나 올려놓고 우리 편이 된 줄 알지.
 
-049. OWEN: Maybe it doesn't. But here's what I do understand. You went behind my back, you undermined a decision the board approved, and you did it in a way that hid it from finance.
+049. OWEN: Maybe I don't. But here's what I do understand. You went behind my back, you undermined a decision the board approved, and you did it in a way that hid it from finance.
     오언: 그럴지도 모르죠. 근데 제가 아는 건 이거예요. 당신은 제 뒤에서 일을 꾸몄고, 이사회가 승인한 결정을 무력화했고, 그걸 재무팀이 모르게 했어요.
 
 050. TREVOR: "Undermined." That's a big word for a credit memo.
@@ -247,7 +247,7 @@
     오언: 이게 원래 작업대예요?
 
 078. HAL: 1946. In a garage across the street. See the initials? J.B. First valve.
-    할: 1946년. 길 건너 차고에서. 이니셜 보여? J.B. 첫 밸브 만든 날.
+    할: 1946년. 길 건너 차고에서. 이니셜 보여? J.B. 여기서 첫 밸브를 만들었지.
 
 079. OWEN: Hal, I need to talk to you about Trevor.
     오언: 회장님, 트레버 일로 말씀드릴 게 있어요.
@@ -343,7 +343,7 @@
     오언: 2월 이사회 이후로 계속 궁금했어요.
 
 110. HAL: Because in twenty-five years, he's never once told me I was wrong. Not once. A man who never tells you you're wrong can sell anything. He can't run anything.
-    할: 25년 동안 걔가 나한테 틀렸다고 한 적이 한 번도 없어서야. 단 한 번도. 틀렸다고 말 안 하는 사람은 뭐든 팔 수는 있어. 근데 뭐든 운영은 못 해.
+    할: 25년 동안 걔가 나한테 틀렸다고 한 적이 한 번도 없어서야. 단 한 번도. 틀렸다고 말 안 하는 사람은 뭐든 팔 수는 있어. 근데 아무것도 운영은 못 해.
 
 111. OWEN: He told me I was wrong today. Several times.
     오언: 오늘 저한테는 틀렸다고 했어요. 여러 번요.

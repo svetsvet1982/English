@@ -22,7 +22,7 @@
     프리야: 죄송한데, 먼저 바보 같은 질문 하나 해도 될까요?
 
 003. GRACE: There are no stupid questions in this room. Only expensive answers. Go ahead.
-    그레이스: 이 방에 바보 같은 질문은 없어요. 비싼 대답만 있지. 해 보세요.
+    그레이스: 이 방에 바보 같은 질문은 없어요. 비싼 대답만 있을 뿐이죠. 해 보세요.
 
 004. PRIYA: Why thirteen weeks? Our monthly reports already show the whole year.
     프리야: 왜 13주예요? 월간 보고서에 이미 1년 치가 다 나와 있잖아요.
@@ -51,8 +51,8 @@
 012. PRIYA: My professor at Queens College used to say profit is king. Is that wrong?
     프리야: 퀸즈 칼리지 교수님은 이익이 왕이라고 하셨거든요. 그게 틀린 거예요?
 
-013. GRACE: Profit is an opinion. Cash is a fact. You can be profitable on paper and broke by Tuesday.
-    그레이스: 이익은 의견이고, 현금은 사실이에요. 서류상 흑자여도 화요일에 빈털터리가 될 수 있죠.
+013. GRACE: Profit is an opinion. Cash is a fact, which is why cash is king. You can be profitable on paper and broke by Tuesday.
+    그레이스: 이익은 의견이고, 현금은 사실이에요. 그래서 현금이 왕이죠. 서류상 흑자여도 화요일에 빈털터리가 될 수 있고요.
 
 014. MARISOL: Speaking of Tuesday, the fax machine received something this morning, which is strange, because it's Thursday.
     마리솔: 화요일 얘기 나와서 말인데요, 오늘 아침에 팩스기가 뭘 받았어요. 이상하죠, 오늘 목요일인데.
@@ -130,7 +130,7 @@
     프리야: 허브가 일찍 주는 걸 좋아했거든요. 그래야 업체들이 좋아한다고요.
 
 039. GRACE: Herb was very generous with money that wasn't his. We need to stretch our payables, which means paying suppliers later, but on terms they actually agree to.
-    그레이스: 허브는 자기 돈 아닌 돈에 참 너그러웠네요. 매입채무를 늘려야 해요. 공급업체에 더 늦게 주는 거죠. 단, 상대가 실제로 동의한 조건으로요.
+    그레이스: 허브는 자기 돈 아닌 돈에 참 너그러웠네요. 매입채무 지급 기간을 늘려야 해요. 공급업체에 더 늦게 주는 거죠. 단, 상대가 실제로 동의한 조건으로요.
 
 040. PRIYA: Isn't that a little unfair to them?
     프리야: 그건 좀 그쪽한테 불공평하지 않아요?
@@ -165,8 +165,8 @@
 050. GUS: That's the worst excuse I've heard in thirty-one years.
     거스: 31년 동안 들은 핑계 중에 최악이네.
 
-051. GRACE: It's also true, which is why I'd never make it up. The password was reset this morning, and I can wire the full amount before three o'clock.
-    그레이스: 사실이기도 해요. 그래서 지어낼 수가 없죠. 비밀번호는 오늘 아침에 재설정했고, 세 시 전에 전액 송금할 수 있어요.
+051. GRACE: It's also true. Nobody would make up an excuse that bad. The password was reset this morning, and I can wire the full amount before three o'clock.
+    그레이스: 사실이기도 해요. 그렇게 형편없는 핑계를 지어낼 사람은 없죠. 비밀번호는 오늘 아침에 재설정했고, 세 시 전에 전액 송금할 수 있어요.
 
 052. GUS: Good. And after that, I want you on cash in advance. You pay, then I ship.
     거스: 좋아. 그리고 그다음부턴 선불로 해. 돈 먼저 내면 그때 보내 줄게.
@@ -181,7 +181,7 @@
     그레이스: 그건 어디서 들으셨어요?
 
 056. GUS: From your own guy. Trevor Beckett told my sales rep at a trade show. Said to be careful.
-    거스: 당신네 사람한테서. 트레버 베켓이 무역 박람회에서 우리 영업 담당한테 말했대. 조심하라고.
+    거스: 당신네 사람한테서. 트레버 베켓이 업계 전시회에서 우리 영업 담당한테 말했대. 조심하라고.
 
 057. OWEN: He said what?
     오언: 그 사람이 뭐라고 했다고요?
@@ -207,8 +207,8 @@
 064. GUS: I'm listening.
     거스: 들어 보지.
 
-065. GRACE: Three things. First, you get the four thirty today. Second, for the next twelve months, Pappas is our only supplier of 316 stainless bar, in writing. That's a guaranteed thirteen million in sales.
-    그레이스: 세 가지예요. 첫째, 43만 달러는 오늘 드려요. 둘째, 앞으로 12개월 동안 316 스테인리스 봉강은 파파스에서만 삽니다. 서면으로요. 확정 매출 1,300만 달러예요.
+065. GRACE: Three things. First, you get the four thirty today. Second, for the next twelve months, Pappas is our only supplier of 316 stainless bar, in writing. That's a guaranteed twelve million in sales.
+    그레이스: 세 가지예요. 첫째, 43만 달러는 오늘 드려요. 둘째, 앞으로 12개월 동안 316 스테인리스 봉강은 파파스에서만 삽니다. 서면으로요. 확정 매출 1,200만 달러예요.
 
 066. GUS: And third?
     거스: 셋째는?
@@ -232,7 +232,7 @@
     거스: 너무 많이. 그쪽 사람들은 장 보듯이 주문해. 월요일에 2톤, 목요일에 3톤.
 
 073. GRACE: Starting in May, we'll order in full truckloads only, twenty tons at a time, on a fixed schedule. Your freight cost on our account drops by at least a third.
-    그레이스: 5월부터는 트럭 한 대 꽉 채워서만 주문할게요. 한 번에 20톤씩, 정해진 일정으로요. 저희 쪽 운송비가 최소 3분의 1은 줄어드실 거예요.
+    그레이스: 5월부터는 트럭 한 대 꽉 채워서만 주문할게요. 한 번에 20톤씩, 정해진 일정으로요. 저희 건 운송비가 최소 3분의 1은 줄어들 거예요.
 
 074. GUS: You've already done the math on my freight?
     거스: 내 운송비까지 벌써 계산해 놨어?
@@ -313,7 +313,7 @@
     그레이스: 서류상으론 그래. 근데 그건 일회성 현금이야. 우린 여전히 한 달에 65만 달러씩 잃고 있고, 난 절벽을 좀 더 먼 데로 옮기는 것뿐이야.
 
 100. OWEN: Then what does it really buy us?
-    오언: 그럼 진짜로 사는 건 뭐야?
+    오언: 그럼 그게 진짜로 벌어 주는 건 뭐야?
 
 101. GRACE: Time to fix the things that are actually broken: the Aldridge price, the scrap, and the union contract. Working capital keeps the lights on. It doesn't fix the wiring.
     그레이스: 진짜 고장 난 걸 고칠 시간. 알드리지 가격, 불량, 그리고 노조 협약. 운전자본은 불을 켜 두는 거야. 배선을 고치진 못해.
@@ -340,7 +340,7 @@
     오언: 어떤 약정?
 
 109. GRACE: Debt to EBITDA. Our loan agreement says our debt can't be more than three and a half times our annual operating earnings, and by June we'll be closer to four.
-    그레이스: 부채 대비 EBITDA. 대출 계약서에 부채가 연간 영업이익의 3.5배를 넘으면 안 된다고 돼 있는데, 6월이면 4배에 가까워질 거야.
+    그레이스: EBITDA 대비 부채 비율. 대출 계약서에 부채가 연간 영업이익의 3.5배를 넘으면 안 된다고 돼 있는데, 6월이면 4배에 가까워질 거야.
 
 110. OWEN: And if we break it?
     오언: 그걸 어기면?
@@ -369,8 +369,8 @@
 118. OWEN: Deal. And when you talk to the bank, you let me buy you dinner afterward, win or lose.
     오언: 좋아. 그리고 네가 은행이랑 얘기하고 나면, 이기든 지든 저녁은 내가 살게.
 
-119. GRACE: Fine. But not tonight. The 7 train's waiting, and my mother has saved me dumplings since six.
-    그레이스: 좋아. 근데 오늘은 안 돼. 7호선이 기다리고, 엄마가 여섯 시부터 만두를 남겨 놓으셨거든.
+119. GRACE: Fine. But not tonight. The 7 train's waiting, and my mother's been saving dumplings for me since six.
+    그레이스: 좋아. 근데 오늘은 안 돼. 7호선이 기다리고, 엄마가 여섯 시부터 만두를 남겨 두고 기다리시거든.
 
 120. OWEN: Tell Mei the temp says hello.
     오언: 메이 아주머니께 임시직이 안부 전한다고 해 줘.
@@ -386,11 +386,11 @@
 - **receivables** — 매출채권, 고객이 우리에게 줄 돈 / 2,160만 달러, 회수일수 71일 (018, 020)
 - **net 30 / net 60** — 청구일로부터 30일·60일 안에 전액 지급하는 조건 / 프리야의 설명과 거스와의 협상 (022, 024, 067)
 - **twelve cents on the dollar** — 1달러당 12센트, 원가의 12% 수준 회수 / 단종 부품 재고 처분 (035)
-- **stretch our payables** — (합의를 통해) 매입채무 지급을 늦추다 / "Stretching with an agreement is business." (039, 041)
+- **stretch our payables** — (합의를 통해) 매입채무 지급을 늦추다 / "With an agreement, it's business." (039, 041)
 - **cash in advance** — 선불 거래 / 거스의 요구 (052, 061)
 - **make it worth someone's while** — 상대에게도 이득이 되게 해 주다 / "Let me make sixty worth your while." (071)
 - **keep the lights on** — 회사를 겨우 굴러가게 하다, 최소한의 운영을 유지하다 / "Working capital keeps the lights on." (101, 102)
-- **covenant** — 대출 약정상의 재무 기준 / 부채 대비 EBITDA 3.5배 (107, 109)
+- **covenant** — 대출 약정상의 재무 기준 / EBITDA 대비 부채 3.5배 (107, 109)
 
 ## 다음 화 예고 (낭독하지 않음)
 

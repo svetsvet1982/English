@@ -40,7 +40,7 @@
     할: 우리 아버지 때부터 해 온 거야. 우린 그냥 '프랭크랑 앉는다'고 불렀지.
 
 009. ROB: Whatever you call it, the math is simple. This company is losing six hundred fifty thousand dollars a month. You don't give raises when you're bleeding.
-    롭: 뭐라고 부르든 계산은 간단해요. 이 회사는 한 달에 65만 달러씩 잃고 있어요. 피 흘리는 중에 임금을 올려 주진 않죠.
+    롭: 뭐라고 부르든 계산은 간단해요. 이 회사는 한 달에 65만 달러씩 잃고 있어요. 출혈이 계속되는데 임금을 올려 주진 않죠.
 
 010. OWEN: Can I show you a different kind of math?
     오언: 다른 방식의 계산을 보여 드려도 될까요?
@@ -150,8 +150,8 @@
 045. OWEN: Granite Peak wanted a three-year freeze. I told them a freeze would end in a strike, and the board agreed to let me offer something else.
     오언: 그래니트 피크는 3년 동결을 원했습니다. 동결하면 파업으로 끝날 거라고 말했고, 이사회가 다른 걸 제안하도록 허락했어요.
 
-046. DWAYNE: A freeze? I had a baby in March. Do they know what diapers cost in Queens?
-    드웨인: 동결이요? 저 3월에 아기 낳았어요. 퀸즈에서 기저귀 값이 얼만지 알기나 해요?
+046. DWAYNE: A freeze? We had a baby in March. Do they know what diapers cost in Queens?
+    드웨인: 동결이요? 저희 집에 3월에 아기가 태어났어요. 퀸즈에서 기저귀 값이 얼만지 알기나 해요?
 
 047. OWEN: I don't think they do. That's partly why I'm here instead of them.
     오언: 모를 거예요. 그 사람들 대신 제가 여기 온 이유도 그거고요.
@@ -312,8 +312,8 @@
 099. OWEN: Okay. Run the numbers for me. What did I just promise?
     오언: 좋아. 숫자 좀 돌려 줘. 내가 방금 뭘 약속한 거야?
 
-100. GRACE: I'm driving across the Queensboro Bridge, Owen. Hold the wheel steady with your words, please.
-    그레이스: 나 지금 퀸즈버로 다리 건너는 중이야, 오언. 말로라도 핸들 좀 잡아 줘.
+100. GRACE: I'm driving across the Queensboro Bridge, Owen. You do the math out loud, and I'll check it.
+    그레이스: 나 지금 퀸즈버로 다리 건너는 중이야, 오언. 네가 소리 내서 계산해. 내가 맞는지 봐 줄게.
 
 101. OWEN: Okay. Union payroll is what, nineteen million?
     오언: 알았어. 노조원 급여 총액이 얼마지, 1,900만?
