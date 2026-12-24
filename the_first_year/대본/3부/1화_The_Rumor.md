@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Zoe, Brandon, Todd, Maggie, Caroline, Employee(전사 회의 질문자, 단역), Howard, Owen, Nina, Mom(전화)
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 사내 소문 대응, 전사 회의에서 행간 읽기, 불확실할 때 일에 집중하기
-> - 이번 화의 핵심 표현: "rumor mill", "private equity", "acquisition", "due diligence", "all-hands", "read between the lines", "I can't comment on that.", "keep your head down", "round up"
+> - 이번 화의 핵심 표현: "rumor mill", "private equity", "acquisition", "due diligence", "all-hands", "read between the lines", "I can't comment on rumors.", "keep your head down", "round up"
 > - 복선/연결: 칼더 파트너스의 실사 — 하워드가 자료 요청(→3부 6화 토드의 숫자 부풀리기) · 토드의 "인수되면 코디네이터부터 잘린다"(→3부 2화 조직 개편) · 피즈 첫 주 회전율 매장당 31캔(판촉가) · 오웬의 그림 — 비 오는 날 노란 수첩을 든 여자 · 니나: "회사가 팔릴지도 모르면 아이디어가 더 중요해진다"(→3부 8화 Innovation Day)
 
 ---
@@ -52,7 +52,7 @@
     브랜던: 둘이 칼더 얘기하는 거야? 나한테 정보 있는데.
 
 013. ZOE: Of course you do. Your dad knows everyone.
-    조이: 당연히 있겠지. 너네 아빠는 모두를 아시잖아.
+    조이: 당연히 있겠지. 너네 아빠는 모르는 사람이 없잖아.
 
 014. BRANDON: My dad says Calder has been looking at food companies in the Northeast for a year. He says they like family companies, because the families are usually tired and want to sell.
     브랜던: 우리 아빠 말로는 칼더가 1년째 북동부 식품 회사들을 보고 있대. 가족 회사를 좋아한대. 가족들이 보통 지쳐서 팔고 싶어 하니까.
@@ -73,7 +73,7 @@
     토드: 그렇겠죠. 제니, 피즈 주간 실적 열 시까지 줘요. 패티가 원해요. 그리고 요즘 캐롤라인이 제일 아낀다면서요. 축하해요.
 
 020. JENNY: I'm not anyone's favorite. I'll send the numbers by ten.
-    제니: 전 누구의 아낌을 받는 사람 아니에요. 실적은 열 시까지 보낼게요.
+    제니: 전 누구 총애받는 사람 아니에요. 실적은 열 시까지 보낼게요.
 
 021. TODD: Enjoy it while it lasts. If Calder buys us, they'll look at the org chart and cut the people who are easiest to replace. You know who's easiest to replace? Coordinators.
     토드: 즐길 수 있을 때 즐겨요. 칼더가 우릴 사면 조직도를 보고 제일 대체하기 쉬운 사람부터 자를 거예요. 제일 대체하기 쉬운 게 누군지 알아요? 코디네이터예요.
@@ -106,7 +106,7 @@
     매기: 둘째. 이번 주에 소문이 좀 돌았던 거 알아요. 내 사무실에 온 방문객에 대해서요. 그 얘기를 하고 싶어요.
 
 031. JENNY: Here it comes.
-    제니: 온다.
+    제니: 드디어 나온다.
 
 032. MAGGIE: Bramble is a private company. My parents built it, and my family has owned it for forty-eight years. As the CEO, I talk to many people. Banks, partners, investors. That's part of my job.
     매기: 브램블은 비상장 회사예요. 우리 부모님이 세웠고, 우리 가족이 48년 동안 소유해 왔어요. CEO로서 나는 많은 사람과 얘기해요. 은행, 파트너, 투자자. 그게 내 일의 일부예요.
@@ -127,7 +127,7 @@
     직원: 감사합니다.
 
 038. MAGGIE: One more thing. My father used to say, "The company isn't the building. It's the people who show up at two a.m." Two weeks ago, fifteen of you showed up at two a.m. in Secaucus. I haven't forgotten that. Thank you all.
-    매기: 하나 더. 우리 아버지가 늘 "회사는 건물이 아니야. 새벽 두 시에 나타나는 사람들이 회사야"라고 하셨어요. 2주 전에 여러분 중 열다섯 명이 새벽 두 시에 세컨커스에 나타났어요. 난 그걸 잊지 않았어요. 모두 고마워요.
+    매기: 하나 더. 우리 아버지가 늘 "회사는 건물이 아니야. 새벽 두 시에 나타나는 사람들이 회사야"라고 하셨어요. 2주 전에 여러분 중 열다섯 명이 새벽 두 시에 시코커스에 나타났어요. 난 그걸 잊지 않았어요. 모두 고마워요.
 
 039. ZOE: Okay. What did that mean?
     조이: 좋아. 그게 무슨 뜻이야?
@@ -208,7 +208,7 @@
     제니: 반올림. 숫자를 실제보다 크게 보이게 하는 거.
 
 065. HOWARD: Exactly. Thirty-one at two ninety-nine is not thirty-one at three forty-nine. Write it down.
-    하워드: 바로 그거예요. 2달러 99센트에서의 31캔은 3달러 49센트에서의 31캔이 아니에요. 적어 둬요.
+    하워드: 바로 그거예요. 2달러 99센트일 때 31캔이랑 3달러 49센트일 때 31캔은 달라요. 적어 둬요.
 
 066. JENNY: I'm writing it down.
     제니: 적고 있어요.
@@ -240,8 +240,8 @@
 075. OWEN: You can talk about anything. Just not as my client.
     오웬: 뭐든 얘기해도 돼요. 그냥 내 고객으로서 말고요.
 
-076. JENNY: There's a rumor that a private equity company wants to buy Bramble. Our CEO had an all-hands today and didn't say yes or no. Everyone's updating their LinkedIn. And my manager told me coordinators are the first ones to go.
-    제니: 사모펀드 회사가 브램블을 사려 한다는 소문이 있어요. 오늘 CEO가 전사 회의를 했는데 그렇다고도 아니라고도 안 했어요. 다들 링크드인을 업데이트하고 있고요. 그리고 제 매니저가 코디네이터부터 잘린다고 했어요.
+076. JENNY: There's a rumor that a private equity company wants to buy Bramble. Our CEO had an all-hands yesterday and didn't say yes or no. Everyone's updating their LinkedIn. And my manager told me coordinators are the first ones to go.
+    제니: 사모펀드 회사가 브램블을 사려 한다는 소문이 있어요. 어제 CEO가 전사 회의를 했는데 그렇다고도 아니라고도 안 했어요. 다들 링크드인을 업데이트하고 있고요. 그리고 제 매니저가 코디네이터부터 잘린다고 했어요.
 
 077. OWEN: That's a lot for one week. Are you scared?
     오웬: 한 주에 겪기엔 많네요. 무서워요?
@@ -342,13 +342,13 @@
 109. JENNY: You always do.
     제니: 넌 항상 하잖아.
 
-110. NINA: When a hospital is in trouble, the nurses who keep their heads down are fine. But the nurses who find a better way to do things, those are the ones who get promoted. Trouble is when people start listening to new ideas.
+110. NINA: When a hospital is in trouble, the nurses who keep their heads down are fine. But the nurses who find a better way to do things, those are the ones who get promoted. Hard times are when people start listening to new ideas.
     니나: 병원이 어려울 때 고개 숙이고 있는 간호사들은 괜찮아. 근데 더 나은 방법을 찾아내는 간호사들, 그 사람들이 승진해. 어려울 때 사람들이 새로운 아이디어에 귀를 기울이기 시작하거든.
 
 111. JENNY: So if Bramble might be sold...
     제니: 그러니까 브램블이 팔릴지도 모른다면…
 
-112. NINA: Then maybe ideas matter more now, not less. You keep writing things in that notebook. Vending machines. Nurses. Your mom's cafeteria. What's it up to?
+112. NINA: Then maybe ideas matter more now, not less. You keep writing things in that notebook. Vending machines. Nurses. Your mom's cafeteria. What's the count up to?
     니나: 그럼 아이디어가 덜 중요한 게 아니라 더 중요해지는 거지. 너 계속 그 수첩에 뭘 적잖아. 자판기. 간호사. 너네 엄마 급식실. 지금 몇 개까지 됐어?
 
 113. JENNY: Six. Six times. Hector's nurses, Mom's kids, your floor, Maggie's dockworkers, Bev at the hospital, and Reggie's grandmother.

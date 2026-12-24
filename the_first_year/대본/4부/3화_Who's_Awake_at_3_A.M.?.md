@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 3화 · 입사 43주차 · 서사 기능: 고객군 정하기, 팀이 결정하다
-> - 배경: 로비(월요일 아침, 레지) → 회의실 Fig(오전, 화이트보드 회의) → 같은 회의실(점심, 데이터 검토) → 세컨커스 창고(수요일 밤 11시, 야간조) → 로비(목요일 아침, 레지에게 보고). 2027년 6월 28일~7월 1일.
+> - 배경: 로비(월요일 아침, 레지) → 회의실 Fig(오전, 화이트보드 회의) → 같은 회의실(점심, 데이터 검토) → 시코커스 창고(수요일 밤 11시, 야간조) → 로비(목요일 아침, 레지에게 보고). 2027년 6월 28일~7월 1일.
 > - 등장인물: Jenny, Reggie, Brandon, Zoe, Evan, Frank, Luz
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 아이디어 모으기, 기준으로 우선순위 정하기, 팀이 결정하도록 진행하기
 > - 이번 화의 핵심 표현: "brainstorm", "target segment", "ideal customer", "criteria", "shortlist", "narrow down", "low-hanging fruit", "facilitate", "Let's park that."
-> - 복선/연결: 레지의 30년 야간 경비 경험 — 빌딩 관리회사 아이디어(→4부 12화 이후의 다음 시장) · 조이의 설문 결과 312명 응답, "따뜻한 것"과 "디카페인" 요청 · 에반 추적표: 새벽 2~4시 소비 집중, 복숭아가 먼저 떨어짐(→4부 9화 재고) · 세컨커스 야간조 시범(→4부 10화) · 글로리아 미팅 7월 15일
+> - 복선/연결: 레지의 30년 야간 경비 경험 — 빌딩 관리회사 아이디어(→4부 12화 이후의 다음 시장) · 조이의 설문 결과 312명 응답, "따뜻한 것"과 "디카페인" 요청 · 에반 추적표: 새벽 2~4시 소비 집중, 복숭아가 먼저 떨어짐(→4부 9화 재고) · 시코커스 야간조 시범(→4부 10화) · 글로리아 미팅 7월 15일
 
 ---
 
@@ -46,7 +46,7 @@
     제니: 레지 씨가 전문가잖아요. 규칙 셋. 먼저 듣는다.
 
 011. REGGIE: I'll ask my supervisor. If he says yes, I'll come at ten-thirty. On my break.
-    레지: 내 상관한테 물어볼게요. 된다고 하면 열 시 반에 갈게요. 쉬는 시간에.
+    레지: 내 상사한테 물어볼게요. 된다고 하면 열 시 반에 갈게요. 쉬는 시간에.
 
 012. JENNY: Okay, everyone. Today is a brainstorm. That means every idea is welcome. No idea is stupid. We write everything on the whiteboard first. We judge later.
     제니: 자, 여러분. 오늘은 브레인스토밍이에요. 모든 아이디어를 환영한다는 뜻이에요. 바보 같은 아이디어는 없어요. 일단 전부 화이트보드에 적어요. 판단은 나중에 하고요.
@@ -70,7 +70,7 @@
     제니: 좋아요. 계속해요. 병원 밖에선요?
 
 019. BRANDON: Warehouse workers. Frank's night shift in Secaucus. And every other warehouse in New Jersey.
-    브랜던: 창고 직원들. 세컨커스 프랭크네 야간조. 그리고 뉴저지의 다른 창고들 전부.
+    브랜던: 창고 직원들. 시코커스 프랭크네 야간조. 그리고 뉴저지의 다른 창고들 전부.
 
 020. EVAN: Airport workers. My cousin works at JFK. He loads bags onto planes. Overnight shifts.
     에반: 공항 직원들. 제 사촌이 JFK에서 일해요. 비행기에 짐 싣는 일이요. 밤샘 근무예요.
@@ -121,7 +121,7 @@
     레지: 맨해튼에? 수천 개. 그리고 여러분이 모르는 게 있어요. 그 빌딩 대부분은 큰 관리회사 몇 곳이 운영해요. 회사 하나가 빌딩 예순 개를 관리하기도 해요. 그 예순 개 빌딩의 야간 인력을 다 관리하는 사람? 그 사람이 결정권자예요.
 
 036. BRANDON: One person decides for sixty buildings. Like Gloria for twelve hospitals.
-    브랜던: 한 사람이 빌딩 예순 개를 결정하네. 글로리아 씨가 병원 열두 곳을 결정하는 것처럼.
+    브랜던: 한 사람이 빌딩 예순 개의 결정권을 쥐고 있네. 글로리아 씨가 병원 열두 곳을 맡은 것처럼.
 
 037. REGGIE: Exactly like that. I know the man who runs nights for the company that manages this building. Thirty years in the business. I could introduce you. Someday.
     레지: 딱 그거예요. 이 빌딩을 관리하는 회사의 야간 담당자를 내가 알아요. 이 업계 30년 차예요. 소개해 줄 수 있어요. 언젠가.
@@ -144,8 +144,8 @@
 043. JENNY: The people who do the job always know more than the people in offices. My dad says that. Okay. Look at the whiteboard. How many do we have?
     제니: 일을 하는 사람들이 항상 사무실 사람들보다 더 많이 알아요. 아빠가 그러세요. 좋아요. 화이트보드 봐요. 몇 개예요?
 
-044. EVAN: Fourteen. Nurses, ER doctors, hospital cleaners, warehouse workers, airport workers, subway workers, taxi drivers, 911 dispatchers, bakers, hotel staff, security guards, building cleaners, elevator repair, and computer room people.
-    에반: 열네 개요. 간호사, 응급실 의사, 병원 청소 직원, 창고 직원, 공항 직원, 지하철 직원, 택시 기사, 911 상황실, 제빵사, 호텔 직원, 경비원, 빌딩 청소 직원, 엘리베이터 수리, 그리고 컴퓨터실 사람들.
+044. EVAN: Fourteen. Nurses, ER doctors, hospital cleaners, warehouse workers, airport workers, subway workers, taxi drivers, 911 dispatchers, bakers, hotel staff, security guards, building cleaners, elevator repair crews, and computer room people.
+    에반: 열네 개요. 간호사, 응급실 의사, 병원 청소 직원, 창고 직원, 공항 직원, 지하철 직원, 택시 기사, 911 상황실, 제빵사, 호텔 직원, 경비원, 빌딩 청소 직원, 엘리베이터 수리 기사, 그리고 컴퓨터실 사람들.
 
 045. JENNY: Fourteen target segments. A segment is a group of customers with the same needs. We can't do fourteen. We have four people and one summer. So now we narrow down. Brandon, can you lead this part?
     제니: 목표 고객군 열네 개. 고객군은 같은 필요를 가진 고객 집단이에요. 열네 개는 못 해요. 우린 네 명이고 여름 한 번뿐이에요. 그러니까 이제 좁혀야 해요. 브랜던, 이 부분 진행해 줄래?
@@ -154,33 +154,33 @@
     브랜던: 내가?
 
 047. JENNY: You own new accounts. This is new accounts. I'll write on the board. You lead.
-    제니: 신규 거래처 담당이잖아. 이게 신규 거래처야. 내가 칠판에 쓸게. 네가 진행해.
+    제니: 신규 거래처 담당이잖아. 이게 신규 거래처야. 내가 화이트보드에 쓸게. 네가 진행해.
 
 048. BRANDON: Okay. Okay. Um. To narrow down, we need criteria. Rules for choosing. What makes an ideal customer for Bramble Works?
-    브랜던: 알았어. 알았어. 음. 좁히려면 기준이 필요해. 고르는 규칙. 브램블 웍스한테 이상적인 고객은 뭐가 다를까?
+    브랜던: 알았어. 알았어. 음. 좁히려면 기준이 필요해. 고르는 규칙. 브램블 웍스한테 이상적인 고객의 조건은 뭘까?
 
 049. ZOE: Lots of people in one place. If it's one guard in a building, it's not worth a delivery.
     조이: 한 장소에 사람이 많아야 해. 빌딩에 경비 한 명이면 배달할 가치가 없어.
 
-050. BRANDON: Good. Criteria one: a lot of night workers in one place. What else?
+050. BRANDON: Good. Criterion one: a lot of night workers in one place. What else?
     브랜던: 좋아. 기준 하나: 한 장소에 야간 근무자가 많을 것. 또?
 
 051. EVAN: They can't leave. Like the nurses. If they can walk to a store, they don't need us.
     에반: 나갈 수가 없어야 해요. 간호사들처럼요. 가게까지 걸어갈 수 있으면 우리가 필요 없잖아요.
 
-052. BRANDON: Criteria two: they can't leave the building. Taxi drivers can leave. So taxi drivers are out. Sorry, Hector.
+052. BRANDON: Criterion two: they can't leave the building. Taxi drivers can leave. So taxi drivers are out. Sorry, Hector.
     브랜던: 기준 둘: 건물을 떠날 수 없을 것. 택시 기사는 떠날 수 있어. 그러니까 택시 기사는 탈락. 미안해요, 엑토르 씨.
 
 053. ZOE: Someone has to pay. With a budget. Not the workers. The night shift doesn't have extra money.
     조이: 누군가 돈을 내야 해. 예산을 가진 쪽이. 근로자들 말고. 야간 근무자들은 여윳돈이 없어.
 
-054. BRANDON: Criteria three: someone with a budget pays. Like Mercy Hill's wellness budget. Jenny, anything?
+054. BRANDON: Criterion three: someone with a budget pays. Like Mercy Hill's wellness budget. Jenny, anything?
     브랜던: 기준 셋: 예산 있는 쪽이 낼 것. 머시 힐 복지 예산처럼. 제니, 더 있어?
 
-055. JENNY: Can I add one? Criteria four: we can get there. If Frank's trucks already drive nearby, it's easy. If it's an airport with security checks for every truck, it's hard.
+055. JENNY: Can I add one? Criterion four: we can get there. If Frank's trucks already drive nearby, it's easy. If it's an airport with security checks for every truck, it's hard.
     제니: 하나 더해도 돼? 기준 넷: 우리가 갈 수 있을 것. 프랭크네 트럭이 이미 근처로 다니면 쉬워. 트럭마다 보안 검색을 하는 공항이면 어렵고.
 
-056. BRANDON: Criteria four: we can deliver easily. Okay. Four criteria. Let's score each one. Evan, can you make a quick table? One to three for each criteria.
+056. BRANDON: Criterion four: we can deliver easily. Okay. Four criteria. Let's score each one. Evan, can you make a quick table? One to three for each criterion.
     브랜던: 기준 넷: 쉽게 배달할 수 있을 것. 좋아. 기준 네 개. 하나씩 점수를 매기자. 에반, 표 하나 금방 만들어 줄래? 기준마다 1점에서 3점.
 
 057. EVAN: On it. Give me five minutes.
@@ -214,7 +214,7 @@
     조이: 빌딩. 레지 씨가 아는 사람 있잖아.
 
 067. EVAN: Warehouses. We already have one. Our own. In Secaucus.
-    에반: 창고요. 이미 하나 있잖아요. 우리 거요. 세컨커스에.
+    에반: 창고요. 이미 하나 있잖아요. 우리 거요. 시코커스에.
 
 068. BRANDON: Our own warehouse. Frank's night shift. That's interesting. That's low-hanging fruit.
     브랜던: 우리 창고. 프랭크네 야간조. 그거 흥미롭다. 그게 따기 쉬운 과일이야.
@@ -235,7 +235,7 @@
     조이: 그래서 어떻게 해? 제니?
 
 074. JENNY: Don't ask me. Brandon's leading. What do you think, Brandon?
-    제니: 나한테 묻지 마요. 브랜던이 진행 중이에요. 브랜던 생각은?
+    제니: 저한테 묻지 마요. 브랜던이 진행 중이에요. 브랜던 생각은?
 
 075. BRANDON: Hospitals first. Gloria. All our energy. Then the warehouse as a small test in July, because it's easy and it gives us a second type of customer to show Gloria. Buildings in the fall. When we have more people.
     브랜던: 병원이 1순위. 글로리아. 에너지 전부. 그다음 창고를 7월에 작은 시험으로. 쉬우니까. 그리고 글로리아 씨한테 보여 줄 두 번째 고객 유형이 생기니까. 빌딩은 가을에. 사람이 더 생기면.
@@ -247,7 +247,7 @@
     조이: 동의해. 근데 가을 계획엔 레지 씨가 들어갔으면 해. 이름까지 넣어서.
 
 078. JENNY: Rule two. Names go on the work of the people who did it. Reggie's idea. Reggie's name.
-    제니: 규칙 둘. 이름은 일한 사람의 작업에. 레지 씨 아이디어. 레지 씨 이름.
+    제니: 규칙 둘. 일에는 일한 사람의 이름을. 레지 씨 아이디어. 레지 씨 이름.
 
 079. EVAN: I agree. Can I add something? From the tracker?
     에반: 동의해요. 하나 더해도 돼요? 추적표에서요?
@@ -261,7 +261,7 @@
 082. JENNY: Two to four a.m. Exactly what Leon said at the pizza night. And peach first.
     제니: 새벽 두 시부터 네 시. 피자 먹던 날 레온 씨가 한 말이랑 똑같네요. 그리고 복숭아가 먼저.
 
-083. EVAN: So maybe we put more peach. Forty percent peach instead of thirty-three.
+083. EVAN: So maybe we put in more peach. Forty percent peach instead of thirty-three.
     에반: 그러니까 복숭아를 더 넣으면 어떨까요. 33퍼센트 대신 40퍼센트로.
 
 084. JENNY: Evan, that's a great idea. Brandon, can you change the pack mix for Thursday's delivery?
@@ -346,7 +346,7 @@
     레지: 제니 양. 회의 어땠어요? 월요일에? 화이트보드 있던?
 
 111. JENNY: Reggie, we made a plan. Hospitals first. Then warehouses. We started a test in Secaucus last night. And in the fall, buildings. Security guards and cleaning crews. Your idea.
-    제니: 레지 씨, 계획 세웠어요. 병원이 먼저. 그다음 창고. 어젯밤에 세컨커스에서 시험을 시작했어요. 그리고 가을엔 빌딩. 경비원이랑 청소 직원들. 레지 씨 아이디어요.
+    제니: 레지 씨, 계획 세웠어요. 병원이 먼저. 그다음 창고. 어젯밤에 시코커스에서 시험을 시작했어요. 그리고 가을엔 빌딩. 경비원이랑 청소 직원들. 레지 씨 아이디어요.
 
 112. REGGIE: My idea? In the plan?
     레지: 내 아이디어가요? 계획에?
@@ -358,7 +358,7 @@
     레지: 내 이름. 브램블 계획에.
 
 115. JENNY: Rule two. Names go on the work of the people who did it.
-    제니: 규칙 둘. 이름은 일한 사람의 작업에.
+    제니: 규칙 둘. 일에는 일한 사람의 이름을.
 
 116. REGGIE: Miss Jenny, I've been at this desk for nineteen years. I've seen a lot of people walk past me. Most of them never knew my last name.
     레지: 제니 양, 이 데스크에 19년 있었어요. 많은 사람이 내 앞을 지나가는 걸 봤죠. 대부분은 내 성도 몰랐어요.
@@ -385,7 +385,7 @@
 - **decision maker** — 결정권자 (035)
 - **target segment** — 목표 고객군 (045)
 - **narrow down** — 범위를 좁히다 (045)
-- **criteria** — 기준 (048~056)
+- **criteria** — 기준 (단수형 criterion) (048~056)
 - **ideal customer** — 이상적인 고객 (048)
 - **score** — 점수를 매기다 (056)
 - **shortlist** — 최종 후보 (061)

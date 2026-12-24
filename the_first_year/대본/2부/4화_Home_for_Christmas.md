@@ -60,8 +60,8 @@
 015. MOM: It's not good. But it's not the end of the world. Peel your carrots. How's work? Tell me something good.
     엄마: 좋은 건 아니야. 근데 세상이 끝나는 것도 아니야. 당근 벗겨. 일은 어때? 좋은 얘기 좀 해 줘.
 
-016. JENNY: Something good. Okay. Last week, my boss's boss told me to make a big decision about a sales document. Two managers didn't agree, and she asked me to choose.
-    제니: 좋은 얘기. 좋아. 지난주에 상사의 상사가 영업 자료에 대해 큰 결정을 내리라고 했어. 매니저 두 명 의견이 달랐는데, 나보고 고르라고 했어.
+016. JENNY: Something good. Okay. This week, my boss's boss told me to make a big decision about a sales document. Two managers didn't agree, and she asked me to choose.
+    제니: 좋은 얘기. 좋아. 이번 주에 상사의 상사가 영업 자료에 대해 큰 결정을 내리라고 했어. 매니저 두 명 의견이 달랐는데, 나보고 고르라고 했어.
 
 017. MOM: She asked you? The new girl?
     엄마: 너한테 물어봤다고? 신입한테?
@@ -274,7 +274,7 @@
     제니: 그래서 추수감사절에 그렇게 조용했구나.
 
 087. DAD: I didn't want to ruin your dinner with Zoe's family. You sounded so happy.
-    아빠: 조이네 가족이랑 먹는 저녁을 망치고 싶지 않았어. 네 목소리가 너무 행복해 보여서.
+    아빠: 조이네 가족이랑 먹는 저녁을 망치고 싶지 않았어. 네 목소리가 너무 행복하게 들려서.
 
 088. JENNY: Dad. Can I ask you some questions? Like you taught me? And then I'll just listen?
     제니: 아빠. 질문 몇 개 해도 돼? 아빠가 가르쳐 준 것처럼? 그다음엔 그냥 들을게.
@@ -301,7 +301,7 @@
     아빠: 고객들은 들어 주는 사람을 원해. 회사는 더 싼 사람을 원하고.
 
 096. JENNY: Dad, what if you didn't need the company? What if the farmers just called you? You know everything about tractors. You know all of them. What if you worked for yourself?
-    제니: 아빠, 회사가 필요 없으면? 농부들이 그냥 아빠한테 전화하면? 아빠는 트랙터에 대해 다 알잖아. 그 사람들도 다 알고. 아빠가 아빠 자신을 위해 일하면?
+    제니: 아빠, 회사가 필요 없으면? 농부들이 그냥 아빠한테 전화하면? 아빠는 트랙터에 대해 다 알잖아. 그 사람들도 다 알고. 아빠가 독립해서 일하면?
 
 097. DAD: Like a consultant? At my age?
     아빠: 컨설턴트처럼? 이 나이에?

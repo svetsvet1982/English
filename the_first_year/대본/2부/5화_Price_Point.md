@@ -163,7 +163,7 @@
     토드: 2달러 79센트! 거봐요? 크레스트필드가 훨씬 싸잖아요.
 
 050. JENNY: But Crestfield Sparkle has the same sugar as soda. Fizz has half. We're not the same product. We shouldn't have the same price.
-    제니: 근데 크레스트필드 스파클은 설탕이 탄산음료랑 똑같아요. 피즈는 절반이고요. 우린 같은 제품이 아니에요. 같은 가격일 필요가 없어요.
+    제니: 근데 크레스트필드 스파클은 설탕이 탄산음료랑 똑같아요. 피즈는 절반이고요. 우린 같은 제품이 아니에요. 같은 가격이면 안 돼요.
 
 051. CAROLINE: Go on.
     캐롤라인: 계속해요.
@@ -229,7 +229,7 @@
     토드: 좋아요, 근데 패티는 6주보다 더 길게 해 달라고 할 거예요. 바이어들은 항상 판촉을 더 길게 원하거든요.
 
 072. JENNY: Then that's something you can negotiate, Todd. You know Patty. If she asks for eight weeks, maybe we say yes, but only if Greenway gives us an endcap in the twenty-three pilot stores.
-    제니: 그럼 그건 토드 씨가 협상하실 수 있는 부분이에요. 패티를 아시잖아요. 8주를 요구하면 그렇다고 하되, 그린웨이가 시범 운영 매장 23곳에서 엔드캡을 주는 조건으로요.
+    제니: 그럼 그건 토드 씨가 협상하실 수 있는 부분이에요. 패티를 아시잖아요. 8주를 요구하면 들어주되, 그린웨이가 시범 운영 매장 23곳에서 엔드캡을 주는 조건으로요.
 
 073. TODD: An endcap. Trade the extra weeks for an endcap. Huh. That's actually not bad.
     토드: 엔드캡. 추가 기간이랑 엔드캡을 맞바꾼다. 흠. 사실 나쁘지 않은데.
@@ -294,7 +294,7 @@
 093. HOWARD: Forty-three regular, twenty-one during the promo. You said both. You didn't hide the bad number. That's rare.
     하워드: 정상가 43퍼센트, 판촉 기간 21퍼센트. 둘 다 말했어요. 나쁜 숫자를 숨기지 않았죠. 그건 드물어요.
 
-094. JENNY: If I hid it, you would have found it. On page two.
+094. JENNY: If I'd hidden it, you would have found it. On page two.
     제니: 숨겼으면 찾아내셨을 거잖아요. 2페이지에서.
 
 095. HOWARD: On page two. Here. Coffee.

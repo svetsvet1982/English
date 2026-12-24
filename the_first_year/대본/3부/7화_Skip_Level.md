@@ -18,8 +18,8 @@
 001. ZOE: Seven-forty. You're early. Your meeting is at eight.
     조이: 일곱 시 사십 분. 일찍 왔네. 미팅 여덟 시잖아.
 
-002. JENNY: I couldn't sleep. Caroline answered my email at eleven last night. "Eight a.m. My office. Bring what you have." That's it. Nine words.
-    제니: 잠이 안 와서요. 캐롤라인이 어젯밤 열한 시에 답장했어요. "오전 8시. 내 사무실. 가진 거 가져와요." 그게 다예요. 아홉 단어.
+002. JENNY: I couldn't sleep. Caroline answered my email at eleven last night. "Tomorrow, eight a.m. My office. Bring what you have." That's it. Nine words.
+    제니: 잠이 안 와서요. 캐롤라인이 어젯밤 열한 시에 답장했어요. "내일 오전 8시. 내 사무실. 가진 거 가져와요." 그게 다예요. 아홉 단어.
 
 003. ZOE: Nine words is a lot for Caroline. Okay. What are you bringing?
     조이: 캐롤라인한테 아홉 단어면 많은 거야. 좋아. 뭘 가져가?
@@ -82,7 +82,7 @@
     제니: 둘째 줄. 피즈 확대. 2차 버전: "160개 매장 이상은 4월 회전율 테스트 대기." 5차 버전: "300개 매장, 확정."
 
 023. JENNY: Line three. Fizz velocity. Both versions say thirty-one cans per store per week. Version two says "at promo price." Version five doesn't.
-    제니: 셋째 줄. 피즈 회전율. 두 버전 다 매장당 주 31캔이에요. 2차 버전엔 "판촉가 기준"이라고 써 있어요. 5차 버전엔 없어요.
+    제니: 셋째 줄. 피즈 회전율. 두 버전 다 매장당 주 31캔이에요. 2차 버전엔 "판촉가 기준"이라고 쓰여 있어요. 5차 버전엔 없어요.
 
 024. JENNY: Line four. Shopwell. Version two: "In talks. Possible start in Q3. One point five million." Version five: "Signed. Four million per year."
     제니: 넷째 줄. 숍웰. 2차 버전: "협상 중. 3분기 시작 가능. 150만 달러." 5차 버전: "계약 완료. 연 400만 달러."
@@ -138,7 +138,7 @@
 041. CAROLINE: And you're still here.
     캐롤라인: 그런데도 여기 왔네요.
 
-042. JENNY: Frank told me about 2009. A company bought our competitor because of numbers that weren't real. When the numbers didn't happen, they closed the warehouse. Two hundred people. Not the managers. The forklift drivers.
+042. JENNY: Frank told me about 2009. A company bought our competitor because of numbers that weren't real. When the numbers didn't come true, they closed the warehouse. Two hundred people. Not the managers. The forklift drivers.
     제니: 프랭크가 2009년 얘기를 해 줬어요. 어떤 회사가 진짜가 아닌 숫자 때문에 우리 경쟁사를 샀대요. 숫자가 안 나오자 창고를 닫았대요. 200명. 매니저들 말고. 지게차 운전하는 사람들이요.
 
 043. JENNY: If I'm wrong, I lose my job. If I'm right and I say nothing, maybe Luz loses hers. And Frank's whole team. I'd rather stick my neck out than watch that happen.
@@ -168,7 +168,7 @@
 051. JENNY: I made the comparison. The numbers on the right are from version five. Todd's version.
     제니: 비교표는 제가 만들었어요. 오른쪽 숫자는 5차 버전, 토드 버전에서 나온 거예요.
 
-052. HOWARD: I approved version two. On March twenty-ninth. I never saw version three, four, or five. Nobody sent them to me.
+052. HOWARD: I approved version two. On March twenty-ninth. I never saw versions three, four, or five. Nobody sent them to me.
     하워드: 난 2차 버전을 승인했어요. 3월 29일에. 3차, 4차, 5차는 본 적이 없어요. 아무도 안 보냈어요.
 
 053. CAROLINE: Calder's team has seen at least one of them. At the warehouse on Monday.
@@ -271,7 +271,7 @@
     조이: 그래서? 그래서? 오전 내내 없었잖아. 무슨 일이야? 사과 몇 번 했어?
 
 086. JENNY: I can't tell you what happened. Caroline asked for discretion. Especially from you.
-    제니: 무슨 일인지는 말 못 해요. 캐롤라인이 신중해 달래요. 특히 조이한테는.
+    제니: 무슨 일인지는 말 못 해요. 캐롤라인이 비밀을 지켜 달래요. 특히 조이한테는.
 
 087. ZOE: Especially from me? That's fair, honestly. Okay. But the sorries. You can tell me the sorries.
     조이: 특히 나한테? 솔직히 그건 맞는 말이네. 좋아. 근데 사과. 사과 횟수는 말해 줄 수 있잖아.
@@ -318,7 +318,7 @@
 101. JENNY: I talked to you first, Todd. On Monday. I told you I didn't feel comfortable. You told me the numbers were your job. So I went to the person whose job it is to check your job.
     제니: 먼저 토드 씨랑 얘기했어요. 월요일에요. 불편하다고 말씀드렸어요. 숫자는 토드 씨 일이라고 하셨죠. 그래서 토드 씨 일을 확인하는 게 일인 사람한테 간 거예요.
 
-102. TODD: Do you know what you did? Calder's team looked at version two and asked me why my forecast "changed so much since last week." In front of everyone. I looked like an idiot.
+102. TODD: Do you know what you did? Calder's team looked at version two and asked me why my forecast "had changed so much since last week." In front of everyone. I looked like an idiot.
     토드: 무슨 짓을 한 건지 알아요? 칼더 팀이 2차 버전을 보고 내 예상치가 "지난주 이후로 왜 이렇게 많이 바뀌었냐"고 물었어요. 모두 앞에서. 내가 바보처럼 보였다고요.
 
 103. JENNY: It didn't change. Version two was the real one. The one Howard approved.

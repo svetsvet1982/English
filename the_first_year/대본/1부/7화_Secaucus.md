@@ -1,10 +1,10 @@
 # THE FIRST YEAR — 1부 7화
 
-## Secaucus (세컨커스)
+## Secaucus (시코커스)
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 7화 · 입사 7주차 · 서사 기능: 현장 동맹, 실수 인정
-> - 배경: 세일즈 로(아침) → 뉴저지 트랜싯 열차(통화) → 세컨커스 물류창고 사무실 → 창고 바닥 → 창고 휴게실(1998년산 커피머신) → 세일즈 로(저녁). 2026년 10월 20일 화요일.
+> - 배경: 세일즈 로(아침) → 뉴저지 트랜싯 열차(통화) → 시코커스 물류창고 사무실 → 창고 바닥 → 창고 휴게실(1998년산 커피머신) → 세일즈 로(저녁). 2026년 10월 20일 화요일.
 > - 등장인물: Jenny, Todd, Dana(그린웨이 바이어 어시스턴트, 전화), Frank, Luz Ortega(지게차 운전원, 단역), Brandon
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 다른 부서와 협업, 실수 인정, 문제 해결 보고
@@ -34,7 +34,7 @@
     제니: 알겠어요. 제가 뭘 하면 될까요?
 
 007. TODD: Go to Secaucus. Today. Find out what went wrong at the warehouse and get the right boxes on a truck. Frank DeLuca runs the place.
-    토드: 세컨커스에 가요. 오늘. 창고에서 뭐가 잘못됐는지 알아내고 맞는 상자를 트럭에 싣게 해요. 거긴 프랭크 드루카가 맡고 있어요.
+    토드: 시코커스에 가요. 오늘. 창고에서 뭐가 잘못됐는지 알아내고 맞는 상자를 트럭에 싣게 해요. 거긴 프랭크 드루카가 맡고 있어요.
 
 008. JENNY: I know Frank. Well, I talked to him on the phone once. About the coffee machine.
     제니: 프랭크 알아요. 음, 전화로 한 번 얘기했어요. 커피머신 때문에요.
@@ -67,7 +67,7 @@
     제니: 아직 모르겠어요. 못 하는 걸 약속드리고 싶진 않아요. 창고랑 먼저 얘기해 보고 진짜 답을 드릴게요.
 
 018. DANA: Huh. That's new. Okay. Before three.
-    데이나: 흠. 그건 처음 듣는 말이네. 알겠어요. 세 시 전에요.
+    데이나: 흠. 그건 처음 듣는 말이네요. 알겠어요. 세 시 전에요.
 
 019. FRANK: You're the spaceship kid. You're smaller than I thought.
     프랭크: 네가 그 우주선 꼬마구나. 생각보다 작네.
@@ -99,8 +99,8 @@
 028. JENNY: "Four-four-one-seven." And that's... cinnamon oat?
     제니: "4417." 그리고 그게… 시나몬 오트예요?
 
-029. FRANK: Four-four-one-seven is cinnamon oat. Honey almond used to be four-four-one-seven, until September. Then we switched honey almond to the new ten-pack box, and it got a new number. Four-four-two-nine.
-    프랭크: 4417은 시나몬 오트야. 꿀 아몬드도 9월까지는 4417이었어. 그다음에 꿀 아몬드를 새 10개입 상자로 바꾸면서 새 번호를 받았지. 4429.
+029. FRANK: Four-four-one-seven is cinnamon oat now. Honey almond used to be four-four-one-seven, until September. Then we switched honey almond to the new ten-pack box, and it got a new number. Four-four-two-nine.
+    프랭크: 4417은 지금은 시나몬 오트야. 꿀 아몬드도 9월까지는 4417이었어. 그다음에 꿀 아몬드를 새 10개입 상자로 바꾸면서 새 번호를 받았지. 4429.
 
 030. JENNY: So someone used the old number.
     제니: 그러니까 누가 예전 번호를 쓴 거네요.
@@ -166,7 +166,7 @@
     제니: 뭘요?
 
 051. FRANK: The floor. Where the boxes are. You can't fix a problem you've never seen. Put this vest on. And watch out for the forklifts. They don't stop for anybody.
-    프랭크: 창고 바닥. 상자들이 있는 데. 한 번도 본 적 없는 문제는 해결 못 해. 이 조끼 입어. 그리고 지게차 조심해. 아무 앞에서도 안 멈춰.
+    프랭크: 창고 바닥. 상자들이 있는 데. 한 번도 본 적 없는 문제는 해결 못 해. 이 조끼 입어. 그리고 지게차 조심해. 누가 있어도 안 멈춰.
 
 052. JENNY: Wow. This place is huge. It's like a city made of boxes.
     제니: 와. 여기 엄청 크네요. 상자로 만든 도시 같아요.
@@ -223,7 +223,7 @@
     제니: 그럼 오늘 보낼 수 있어요?
 
 070. FRANK: Not today. And here's where you learn about lead time. Lead time is how long it takes from the moment we say "go" to the moment the boxes arrive at the store.
-    프랭크: 오늘은 안 돼. 이제 리드 타임을 배울 차례야. 리드 타임은 우리가 "출발" 하는 순간부터 상자가 매장에 도착하는 순간까지 걸리는 시간이야.
+    프랭크: 오늘은 안 돼. 이제 리드 타임을 배울 차례야. 리드 타임은 우리가 "출발"이라고 하는 순간부터 상자가 매장에 도착하는 순간까지 걸리는 시간이야.
 
 071. JENNY: And how long is it?
     제니: 그게 얼마나 걸려요?
@@ -280,7 +280,7 @@
     제니: 먼저 원인이요. 저희 실수였어요. 주문이 예전 제품 코드로 입력됐는데, 입력한 사람이 저예요. 죄송해요. 다시는 이런 일 없을 거예요.
 
 089. DANA: You're telling me it was you? Most people would blame the warehouse.
-    데이나: 당신이었다고 말하는 거예요? 보통은 창고 탓을 할 텐데.
+    데이나: 제니 씨였다고요? 보통은 창고 탓을 할 텐데.
 
 090. JENNY: The warehouse did exactly what we told them. Second, the fix. Twelve hundred boxes of honey almond will leave our warehouse Thursday morning and reach your stores by the weekend.
     제니: 창고는 저희가 시킨 대로 정확히 했어요. 다음은 해결책이요. 꿀 아몬드 1,200상자가 목요일 아침에 저희 창고에서 출발해서 주말까지 매장에 도착할 거예요.
@@ -288,14 +288,14 @@
 091. DANA: By the weekend. Patty's going to be very happy. And the cinnamon oat?
     데이나: 주말까지. 패티가 아주 좋아하겠네요. 그럼 시나몬 오트는요?
 
-092. JENNY: We'll take it back on the same truck. You won't pay for any of it. I'll send you all of this in writing in an hour, so you have it.
+092. JENNY: We'll take it back on the same truck. You won't pay for any of it. I'll send you all of this in writing within an hour, so you have it.
     제니: 같은 트럭으로 다시 가져갈게요. 그 비용은 전혀 안 내셔도 돼요. 한 시간 안에 전부 서면으로 보내 드릴게요. 기록으로 갖고 계시게요.
 
 093. DANA: Jenny, this is the clearest answer I've gotten from Bramble all year. Thank you. I'll tell Patty.
     데이나: 제니 씨, 올해 브램블한테 받은 답 중에 제일 명확하네요. 고마워요. 패티한테 전할게요.
 
 094. FRANK: Not bad, kid. You didn't hide behind anybody. Not me, not Todd, not the computer.
-    프랭크: 나쁘지 않네, 꼬마. 아무 뒤에도 안 숨었어. 나도, 토드도, 컴퓨터도.
+    프랭크: 나쁘지 않네, 꼬마. 누구 뒤에도 안 숨었어. 나도, 토드도, 컴퓨터도.
 
 095. JENNY: My dad's a salesman. Thirty years. He always says the warehouse guys are the ones who really keep the customer happy.
     제니: 저희 아빠가 영업사원이에요. 30년째요. 창고 사람들이 진짜로 고객을 만족시키는 사람들이라고 항상 말씀하세요.
@@ -307,7 +307,7 @@
     제니: 트랙터요. 오하이오에서요.
 
 098. FRANK: Tractors. That's real sales. You can't sell a tractor with a nice chart. You have to know the farmer. Tell him Frank in Secaucus says hi.
-    프랭크: 트랙터라. 그게 진짜 영업이지. 트랙터는 예쁜 차트로 못 팔아. 농부를 알아야 돼. 세컨커스의 프랭크가 안부 전한다고 해 줘.
+    프랭크: 트랙터라. 그게 진짜 영업이지. 트랙터는 예쁜 차트로 못 팔아. 농부를 알아야 돼. 시코커스의 프랭크가 안부 전한다고 해 줘.
 
 099. JENNY: I will. And Frank, can I ask you something? Why does everyone in sales think you hate them?
     제니: 전할게요. 그리고 프랭크, 하나 여쭤봐도 돼요? 영업팀 사람들은 왜 다 프랭크가 자기들을 싫어한다고 생각해요?
@@ -348,11 +348,11 @@
 111. TODD: The price sheet from June? That's the one I gave you.
     토드: 6월 가격표? 그거 내가 준 건데.
 
-112. JENNY: I know. So we should probably update it, so nobody on the team makes the same mistake.
+112. JENNY: I know. We should probably update it so nobody on the team makes the same mistake.
     제니: 알아요. 그래서 업데이트해야 할 것 같아요. 팀에서 아무도 같은 실수 안 하게요.
 
 113. TODD: Okay. Sure. Let's just... not make a big deal of the SKU thing with Caroline, okay? Problem solved, customer happy. That's the story.
-    토드: 그래요. 좋아요. 그냥… 캐롤라인한테 SKU 얘기는 크게 만들지 맙시다, 네? 문제 해결, 고객 만족. 그게 이야기예요.
+    토드: 그래요. 좋아요. 그냥… 캐롤라인 앞에서 SKU 얘기는 크게 키우지 맙시다, 네? 문제 해결, 고객 만족. 그렇게 가는 거예요.
 
 114. JENNY: I already sent a recap to Dana. I explained what happened and what we're doing to fix it. I copied you and Frank.
     제니: 데이나 씨한테 벌써 요약 메일 보냈어요. 무슨 일이 있었고 어떻게 해결하는지 설명했어요. 토드 씨랑 프랭크 참조로 넣었어요.

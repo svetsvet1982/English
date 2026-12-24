@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 6화 · 입사 32주차 · 서사 기능: 윤리적 딜레마
-> - 배경: 로비(월요일 아침, 복귀) → 세일즈 로(토드의 부탁) → 회의실 Fig(자료 비교) → 비상계단(브랜던) → 세컨커스 창고 하역장(화요일 오후, 프랭크·루스) → 아스토리아 아파트(밤, 니나). 2027년 4월 12일~13일.
+> - 배경: 로비(월요일 아침, 복귀) → 세일즈 로(토드의 부탁) → 회의실 Fig(자료 비교) → 비상계단(브랜던) → 시코커스 창고 하역장(화요일 오후, 프랭크·루스) → 아스토리아 아파트(밤, 니나). 2027년 4월 12일~13일.
 > - 등장인물: Jenny, Reggie, Todd, Zoe, Brandon, Frank, Luz, Nina
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 부풀려진 숫자 발견, 상사에게 확인하기, 말할지 말지 고민하기
@@ -100,7 +100,7 @@
     제니: 슬라이드 9. "숍웰: 신규 거래처. 계약 완료. 연 400만 달러." 계약 완료? 브랜던이 지난주에 숍웰은 아직 협상 중이라고 했는데.
 
 029. JENNY: Okay. Sanity check. Is there an older version? Version two. "Approved by Howard Lin, March twenty-ninth." Let me open it.
-    제니: 좋아. 상식 점검. 예전 버전 있나? 2차 버전. "하워드 린 승인, 3월 29일." 열어 보자.
+    제니: 좋아. 제대로 된 건지 확인부터. 예전 버전 있나? 2차 버전. "하워드 린 승인, 3월 29일." 열어 보자.
 
 030. JENNY: Version two, slide seven. "Greenway 2027 forecast: plus eight percent. Fizz expansion beyond a hundred and sixty stores: pending April velocity test."
     제니: 2차 버전, 슬라이드 7. "그린웨이 2027년 예상: 8퍼센트 증가. 피즈 160개 매장 이상 확대: 4월 회전율 테스트 결과 대기."
@@ -178,7 +178,7 @@
     토드: 그건 예상이에요, 제니. 예상은 미래에 관한 거고요. 피즈가 이렇게 계속 팔리면 300곳은 아주 현실적이에요.
 
 055. JENNY: But it says "confirmed." Not "possible." "Confirmed" means Patty said yes.
-    제니: 근데 "확정"이라고 써 있어요. "가능"이 아니라. "확정"은 패티가 승낙했다는 뜻이잖아요.
+    제니: 근데 "확정"이라고 적혀 있어요. "가능"이 아니라. "확정"은 패티가 승낙했다는 뜻이잖아요.
 
 056. TODD: It's a word. Calder's people understand how forecasts work.
     토드: 그냥 단어예요. 칼더 사람들은 예상이 어떻게 돌아가는지 알아요.
@@ -286,7 +286,7 @@
     제니: 그러니까 칼더가 45퍼센트 때문에 브램블을 사는데 진짜 숫자가 8퍼센트면…
 
 091. FRANK: Then somebody pays for the difference. And it's never the guy in the nice suit.
-    프랭크: 누군가 그 차이를 대가로 치르겠지. 그리고 그건 절대 좋은 정장 입은 사람이 아니야.
+    프랭크: 누군가는 그 차이만큼 대가를 치르겠지. 그리고 그건 절대 좋은 정장 입은 사람이 아니야.
 
 092. JENNY: Todd said if I make trouble this week, I'll make trouble for everyone.
     제니: 토드가 이번 주에 문제 일으키면 모두한테 문제를 일으키는 거래요.

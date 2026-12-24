@@ -52,7 +52,7 @@
     제니: 임팩트. 네. 근데 제 자기 평가서랑 토드 평가가 안 맞으면 어떻게 돼요?
 
 013. SANDRA: Then that's what the meeting is for. That's why Caroline is there. Don't be afraid of disagreement, Jenny. Be afraid of having nothing to show.
-    샌드라: 그럼 그걸 위해 면담이 있는 거예요. 그래서 캐롤라인이 들어가는 거고요. 의견이 다른 걸 두려워하지 마요, 제니. 보여 줄 게 없는 걸 두려워해요.
+    샌드라: 그럼 그러라고 면담이 있는 거예요. 그래서 캐롤라인이 들어가는 거고요. 의견이 다른 걸 두려워하지 마요, 제니. 보여 줄 게 없는 걸 두려워해요.
 
 014. JENNY: I have something to show. I have a folder.
     제니: 보여 줄 거 있어요. 폴더가 있어요.
@@ -67,7 +67,7 @@
     샌드라: 이런. 누가 내 말을 진짜 듣네요. 처음이에요. 행운을 빌어요, 제니.
 
 018. ZOE: Okay, I can see it on your face. You read it. Todd's draft. How bad?
-    조이: 됐어, 얼굴에 다 써 있어. 읽었구나. 토드 초안. 얼마나 나빠?
+    조이: 됐어, 얼굴에 다 쓰여 있어. 읽었구나. 토드 초안. 얼마나 나빠?
 
 019. JENNY: Come here. Read it. Out loud. I can't read it again.
     제니: 이리 와요. 읽어 봐요. 소리 내서. 전 다시 못 읽겠어요.
@@ -214,7 +214,7 @@
     하워드: 실수 이후에 무슨 일이 있었어요?
 
 067. JENNY: I went to Secaucus, found the cause, got twelve hundred boxes on a truck in two days, and the cinnamon oat came back without any cost to Greenway. And we updated the price sheet, so it won't happen again.
-    제니: 세컨커스에 가서 원인을 찾았고, 이틀 만에 1,200상자를 트럭에 실었고, 시나몬 오트는 그린웨이 비용 없이 회수했어요. 그리고 가격표를 업데이트해서 다시는 이런 일 없게 했어요.
+    제니: 시코커스에 가서 원인을 찾았고, 이틀 만에 1,200상자를 트럭에 실었고, 시나몬 오트는 그린웨이 비용 없이 회수했어요. 그리고 가격표를 업데이트해서 다시는 이런 일 없게 했어요.
 
 068. HOWARD: Then put it in. Under "areas for improvement," write the mistake. Under "accomplishments," write how you fixed it. Caroline doesn't trust people who never make mistakes. She trusts people who fix them.
     하워드: 그럼 넣어요. "개선이 필요한 부분"에 실수를 쓰고, "성과"에 어떻게 해결했는지 써요. 캐롤라인은 실수 안 하는 사람을 안 믿어요. 실수를 고치는 사람을 믿죠.
@@ -223,7 +223,7 @@
     제니: 캐롤라인에 대해 어떻게 그렇게 잘 아세요?
 
 070. HOWARD: I've worked with her for fifteen years. She was a coordinator once too, you know. Different floor, different boss. She doesn't talk about it.
-    하워드: 15년 같이 일했어요. 캐롤라인도 한때 코디네이터였어요, 알아요? 다른 층, 다른 상사 밑에서. 그 얘긴 안 해요.
+    하워드: 15년 같이 일했어요. 있잖아요, 캐롤라인도 한때 코디네이터였어요. 다른 층, 다른 상사 밑에서. 그 얘긴 안 해요.
 
 071. JENNY: Caroline was a coordinator?
     제니: 캐롤라인이 코디네이터였어요?
@@ -301,7 +301,7 @@
     제니: 브루클린 메모 얘기하시는 거예요?
 
 096. TODD: I'm talking about the team. The Brooklyn memo was a team win. We talked about this. If you write it like it was only you, it makes the whole team look bad. Including you.
-    토드: 팀 얘기를 하는 거예요. 브루클린 메모는 팀의 성과였어요. 우리 이 얘기 했잖아요. 그게 제니 씨 혼자 한 것처럼 쓰면 팀 전체가 안 좋아 보여요. 제니 씨까지 포함해서.
+    토드: 팀 얘기를 하는 거예요. 브루클린 메모는 팀의 성과였어요. 우리 이 얘기 했잖아요. 그걸 제니 씨 혼자 한 것처럼 쓰면 팀 전체가 안 좋아 보여요. 제니 씨까지 포함해서.
 
 097. JENNY: I didn't write that it was only me. I wrote what I did and the date I sent it to you. That's all.
     제니: 저 혼자 했다고 쓰지 않았어요. 제가 한 것과 토드 씨에게 보낸 날짜를 썼어요. 그게 다예요.
@@ -360,7 +360,7 @@
 115. ZOE: That's what initiative feels like. Ironic, right?
     조이: 주도성이 원래 그런 기분이야. 아이러니하지?
 
-116. REGGIE: Miss Jenny. Going home? You look like you finished a marathon.
+116. REGGIE: Miss Jenny. Going home? You look like you just finished a marathon.
     레지: 제니 양. 퇴근해요? 마라톤 끝낸 사람 같네요.
 
 117. JENNY: I finished my self-assessment. My ninety-day review is on Monday.
@@ -373,7 +373,7 @@
     제니: 아직 빨간불이요. 석 달째인데 아직도 안 돼요. 샌드라 씨는 "알려진 문제"래요.
 
 120. REGGIE: Tell you what. If you pass on Monday, I bet it turns green on Tuesday. Buildings know things. Go home, Miss Jenny. Rest.
-    레지: 이렇게 하죠. 월요일에 통과하면, 내기하는데 화요일엔 초록불 켜질 거예요. 건물도 다 알아요. 집에 가요, 제니 양. 쉬어요.
+    레지: 이렇게 하죠. 월요일에 통과하면, 장담하는데 화요일엔 초록불 켜질 거예요. 건물도 다 알아요. 집에 가요, 제니 양. 쉬어요.
 
 ---
 

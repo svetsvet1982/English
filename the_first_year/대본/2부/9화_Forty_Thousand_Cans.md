@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 9화 · 입사 24주차 · 서사 기능: 팀이 되다
-> - 배경: 세컨커스 창고(목요일 오후 6시 집합) → 작업 라인 → 휴게실(밤 10시, 1998년산 커피머신) → 작업 라인(자정) → 휴게실(새벽 2시 피자) → 작업 라인(새벽 4시 반, 마지막 캔) → 창고 하역장(동틀 무렵). 2027년 2월 18일 목요일 밤~19일 금요일 새벽.
+> - 배경: 시코커스 창고(목요일 오후 6시 집합) → 작업 라인 → 휴게실(밤 10시, 1998년산 커피머신) → 작업 라인(자정) → 휴게실(새벽 2시 피자) → 작업 라인(새벽 4시 반, 마지막 캔) → 창고 하역장(동틀 무렵). 2027년 2월 18일 목요일 밤~19일 금요일 새벽.
 > - 등장인물: Jenny, Frank, Luz, Zoe, Brandon, Howard, Nina, Lauren, Caroline
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 긴급 공동 작업, 팀 사기 유지, 감사 표현하기
@@ -49,13 +49,13 @@
     니나: 나 약 라벨 확인하는 게 직업이야. 스티커 정도는 확인할 수 있지.
 
 012. LAUREN: Where do you want me?
-    로런: 나는 어디 있을까요?
+    로런: 나는 어디서 할까요?
 
 013. JENNY: Stickers, with me and Zoe. You designed it. You know exactly where it goes.
     제니: 스티커요, 저랑 조이랑. 디자인한 분이잖아요. 정확히 어디 붙는지 아시니까요.
 
 014. LAUREN: I designed the label that caused this whole night. Putting stickers on it is the least I can do.
-    로런: 오늘 밤을 만든 라벨을 디자인한 사람이죠. 스티커 붙이는 건 내가 할 수 있는 최소한이에요.
+    로런: 오늘 밤 이 사태를 만든 라벨을 디자인한 사람이죠. 스티커 붙이는 건 내가 할 수 있는 최소한이에요.
 
 015. BRANDON: And me? Please don't say "box opening." That sounds boring.
     브랜던: 그럼 나는? 제발 "상자 열기"라고 하지 마. 지루하게 들려.
@@ -73,7 +73,7 @@
     브랜던: 병목. 좋아. 그건 중요하게 들리네. 맡을게.
 
 020. FRANK: Vests on, everybody. And watch out for Luz. She doesn't stop for anybody. Not even the CFO.
-    프랭크: 다들 조끼 입어. 그리고 루스 조심해. 아무 앞에서도 안 멈춰. CFO 앞에서도.
+    프랭크: 다들 조끼 입어. 그리고 루스 조심해. 누구 앞에서도 안 멈춰. CFO 앞에서도.
 
 021. LUZ: Especially not the CFO.
     루스: CFO 앞에선 특히 안 멈추죠.
@@ -193,13 +193,13 @@
     제니: 캐롤라인! 오셨네요! 여기까지 오실 줄 몰랐어요.
 
 060. CAROLINE: I'm on the launch team too. And I'm wearing jeans, so don't tell anyone. Frank, give me a vest. Where do you need me, Jenny?
-    캐롤라인: 나도 출시팀이에요. 그리고 청바지 입었으니까 아무한테도 말하지 마요. 프랭크, 조끼 줘요. 제니, 나 어디가 필요해요?
+    캐롤라인: 나도 출시팀이에요. 그리고 청바지 입었으니까 아무한테도 말하지 마요. 프랭크, 조끼 줘요. 제니, 나 어디로 가면 돼요?
 
 061. JENNY: You're asking me? You're the VP. I thought you'd tell me.
     제니: 저한테 물어보시는 거예요? 부사장님이시잖아요. 알려 주실 줄 알았어요.
 
 062. CAROLINE: You own the plan. Owners assign people. Where do you need me?
-    캐롤라인: 계획 담당자잖아요. 담당자가 사람을 배치하는 거예요. 나 어디가 필요해요?
+    캐롤라인: 계획 담당자잖아요. 담당자가 사람을 배치하는 거예요. 나 어디로 가면 돼요?
 
 063. JENNY: Quality check. With Nina. She's very strict.
     제니: 품질 검사요. 니나랑요. 엄청 엄격해요.
@@ -300,7 +300,7 @@
 095. ZOE: Maggie put stickers on boxes? Our Maggie?
     조이: 매기 대표님이 상자에 스티커를 붙였다고요? 우리 매기 대표님이요?
 
-096. FRANK: Your Maggie. And at four in the morning, Henry stood on that loading dock, right there, and said something I never forgot. He said, "We're in this together. The company isn't the building. It's the people who show up at two a.m."
+096. FRANK: Your Maggie. And at four in the morning, Henry stood on that loading dock, right there, and said something I've never forgotten. He said, "We're in this together. The company isn't the building. It's the people who show up at two a.m."
     프랭크: 너네 매기. 그리고 새벽 네 시에 헨리가 저기, 바로 저 하역장에 서서 내가 절대 못 잊는 말을 했어. "우리는 함께야. 회사는 건물이 아니야. 새벽 두 시에 나타나는 사람들이 회사야."
 
 097. NINA: That's beautiful.
@@ -334,7 +334,7 @@
     제니: 그걸 갖고 있었어?
 
 107. BRANDON: I keep everything now. Somebody taught me to document everything. You remember what you said at Christmas? "If you want to pay me back, tell the truth when it matters."
-    브랜던: 이젠 다 갖고 있어. 누가 나한테 전부 기록하라고 가르쳤거든. 크리스마스 때 너가 한 말 기억나? "갚고 싶으면 중요할 때 진실을 말해 줘."
+    브랜던: 이젠 다 보관해 둬. 누가 나한테 전부 기록하라고 가르쳤거든. 크리스마스 때 네가 한 말 기억나? "갚고 싶으면 중요할 때 진실을 말해 줘."
 
 108. JENNY: I remember. I meant it, too.
     제니: 기억나. 진심이었어.
@@ -372,7 +372,7 @@
 119. CAROLINE: For about thirty seconds. Then she said, "Thank you for telling me first. Crestfield had the same problem two years ago, and I found out from a customer." And then she asked who found it.
     캐롤라인: 30초쯤요. 그다음엔 "먼저 말해 줘서 고마워요. 크레스트필드도 2년 전에 똑같은 문제가 있었는데, 난 소비자한테서 알게 됐어요"라고 했어요. 그리고 누가 찾아냈는지 물었어요.
 
-120. CAROLINE: I told her the girl in the rain. She laughed. Go home, Jenny. Sleep. You did good. You all did. Henry Bramble would have been proud of this team.
+120. CAROLINE: I told her it was the girl in the rain. She laughed. Go home, Jenny. Sleep. You did good. You all did. Henry Bramble would have been proud of this team.
     캐롤라인: 비 맞은 아가씨라고 했어요. 웃더군요. 집에 가요, 제니. 자요. 잘했어요. 다들 잘했어요. 헨리 브램블이 이 팀을 자랑스러워했을 거예요.
 
 ---

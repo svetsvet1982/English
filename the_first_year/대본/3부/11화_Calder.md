@@ -28,7 +28,7 @@
     제니: 매주요? 토드는 2주에 한 번이었는데.
 
 005. RAJ: I'm not Todd. And honestly, I've watched you since September. You don't need much from me. But when you need something, I want to know quickly. Every week is quickly.
-    라즈: 난 토드가 아니에요. 그리고 솔직히 9월부터 제니를 지켜봤어요. 나한테 필요한 게 많지 않아요. 근데 뭔가 필요할 땐 빨리 알고 싶어요. 매주면 빠른 거죠.
+    라즈: 난 토드가 아니에요. 그리고 솔직히 9월부터 제니를 지켜봤어요. 제니는 나한테서 필요한 게 별로 없어요. 근데 뭔가 필요할 땐 빨리 알고 싶어요. 매주면 빠른 거죠.
 
 006. JENNY: Okay. Then here's what I have. Forty stores, plus Hudson Valley. We're at a hundred and ninety thousand dollars, after five months. To reach five hundred thousand by December, I need to grow faster.
     제니: 알겠어요. 그럼 제가 가진 거 말씀드릴게요. 매장 40곳에 허드슨 밸리까지. 다섯 달 만에 19만 달러예요. 12월까지 50만 달러를 맞추려면 더 빨리 키워야 해요.
@@ -57,7 +57,7 @@
 014. JENNY: Me? With Calder?
     제니: 제가요? 칼더랑요?
 
-015. RAJ: You. Be ready. I hear he's very polite and very hard.
+015. RAJ: You. Be ready. I hear he's very polite and very tough.
     라즈: 제니요. 준비해요. 아주 정중하고 아주 냉정한 사람이라던데.
 
 016. BEV: Jenny. Look at the cooler. Before you open it.
@@ -187,7 +187,7 @@
     밴스: 당신이. 직접. 손으로.
 
 058. JENNY: With my hands. And on Friday afternoons, I put the packs together in our warehouse in Secaucus. With a forklift driver named Luz.
-    제니: 손으로요. 그리고 금요일 오후엔 세컨커스 창고에서 팩을 조립해요. 루스라는 지게차 운전원이랑요.
+    제니: 손으로요. 그리고 금요일 오후엔 시코커스 창고에서 팩을 조립해요. 루스라는 지게차 운전원이랑요.
 
 059. VANCE: That's charming. But it doesn't scale. You can't fill coolers in twelve hospitals by yourself. That's the problem with projects like this. They work when one passionate person does everything. Then that person gets tired.
     밴스: 매력적이네요. 근데 확장이 안 돼요. 혼자서 병원 열두 곳 냉장고를 채울 순 없어요. 이런 프로젝트의 문제가 그거예요. 열정적인 한 사람이 다 할 때만 돼요. 그러다 그 사람이 지치죠.
@@ -300,7 +300,7 @@
 095. ZOE: Okay. You have to tell me. Not the secret stuff. Just the face. What did Richard Vance's face look like?
     조이: 좋아. 말해 줘야 돼. 비밀 얘기 말고. 그냥 얼굴. 리처드 밴스 얼굴이 어땠어?
 
-096. JENNY: Polite. Very polite. And very hard. Like a wall made of nice manners.
+096. JENNY: Polite. Very polite. And very tough. Like a wall made of nice manners.
     제니: 정중했어요. 아주 정중했어요. 그리고 아주 냉정했고요. 좋은 매너로 만든 벽 같았어요.
 
 097. ZOE: Did he like Bramble Works?

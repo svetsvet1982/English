@@ -73,7 +73,7 @@
     브랜던: 다섯 시에 보낼 수도 있어. 구매팀 사람들은 항상 다섯 시에 보내.
 
 020. JENNY: Maybe. We'll know when we know. Let's do our work. Brandon, how's the waitlist?
-    제니: 그럴지도. 알게 되면 알게 되겠죠. 우리 일 하자. 브랜던, 대기 명단은 어때?
+    제니: 그럴지도. 알게 되면 알게 되겠죠. 우리 할 일 해요. 브랜던, 대기 명단은 어때?
 
 021. BRANDON: A hundred and twelve hospitals. Twenty-nine states. And Mount Sinai is at the top. Tasha's nurse manager emailed me again on Friday.
     브랜던: 병원 112곳. 29개 주. 그리고 마운트 사이나이가 맨 위야. 타샤 씨네 수간호사가 금요일에 또 메일 보냈어.
@@ -100,7 +100,7 @@
     조이: "사용률 95퍼센트. 만족도 88퍼센트. 그리고 31퍼센트에서 4퍼센트. 마지막 숫자를 어제 오후에 우리 CFO한테 보여 줬어요. 한참 동안 아무 말도 안 하더군요."
 
 029. ZOE: "In July, I told you I would start an RFP for all twelve hospitals in September. I've changed my mind."
-    조이: "7월에 9월에 병원 열두 곳 전체 RFP를 시작하겠다고 했죠. 마음을 바꿨어요."
+    조이: "7월에는 9월에 병원 열두 곳 전체 RFP를 시작하겠다고 했죠. 마음을 바꿨어요."
 
 030. BRANDON: Changed her mind? No. No, no, no.
     브랜던: 마음을 바꿨다고? 안 돼. 안 돼, 안 돼, 안 돼.
@@ -130,13 +130,13 @@
     브랜던: 병원 열두 곳. 열두 곳! 해냈어! 월시, 우리가 해냈어!
 
 039. ZOE: I'm crying. I'm definitely crying.
-    조이: 나 울어. 확실히 울고 있어.
+    조이: 나 울어. 진짜 울고 있어.
 
 040. JENNY: We did it. All of us. Brandon, your delivery plan. Zoe, the nurses' voices. Evan, the data. And Rosa. And Marisol. And Bev.
     제니: 우리가 해냈어요. 다 같이요. 브랜던, 네 배송 계획. 조이, 간호사들의 목소리. 에반, 데이터. 그리고 로사 씨. 그리고 마리솔 씨. 그리고 베브 씨.
 
 041. EVAN: And Gil. At the dock.
-    에반: 그리고 길 씨. 하역장의.
+    에반: 그리고 하역장의 길 씨.
 
 042. BRANDON: And Dwayne. And Hector's coffee.
     브랜던: 그리고 드웨인. 그리고 엑토르 씨 커피.
@@ -202,7 +202,7 @@
     패티: 얘기해 볼 수 있어요? 이번 주에?
 
 063. JENNY: Patty, I'd love to. But I need to be honest with you. Greenway is Raj Mehta's account now. He's our Director of Sales. I'm in Business Development. I don't want to talk to you about a Greenway product without him.
-    제니: 패티 씨, 너무 좋아요. 근데 솔직하게 말씀드려야 해요. 그린웨이는 이제 라즈 메타의 거래처예요. 저희 영업 디렉터예요. 저는 신사업 개발팀이고요. 라즈 없이 그린웨이 제품 얘기를 하고 싶진 않아요.
+    제니: 패티 씨, 저도 그러고 싶어요. 근데 솔직하게 말씀드려야 해요. 그린웨이는 이제 라즈 메타의 거래처예요. 저희 영업 디렉터예요. 저는 신사업 개발팀이고요. 라즈 없이 그린웨이 제품 얘기를 하고 싶진 않아요.
 
 064. PATTY: You're telling me to call someone else?
     패티: 다른 사람한테 전화하라는 거예요?

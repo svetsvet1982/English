@@ -82,7 +82,7 @@
     제니: 그리고 블랙베리가 커지면서…
 
 023. LAUREN: It pushed the text down. And the last line fell off the edge of the label. I didn't see it. I was rushing to make the deadline. I sent version four to Todd for the final sign-off, because legal had already approved.
-    로런: 글자가 밑으로 밀렸어요. 그리고 마지막 줄이 라벨 끝 밖으로 떨어졌어요. 못 봤어요. 마감 맞추려고 서두르고 있었거든요. 법무팀은 이미 승인했으니까 4차 버전을 토드한테 최종 승인받으려고 보냈어요.
+    로런: 글자가 밑으로 밀렸어요. 그리고 마지막 줄이 라벨 밖으로 밀려났어요. 못 봤어요. 마감 맞추려고 서두르고 있었거든요. 법무팀은 이미 승인했으니까 4차 버전을 토드한테 최종 승인받으려고 보냈어요.
 
 024. JENNY: And Todd approved it from his phone at eleven fifty-eight.
     제니: 그리고 토드는 휴대폰으로 11시 58분에 승인했고요.
@@ -154,7 +154,7 @@
     제니: 전부요. 5만 개 인쇄. 지금 4만 개 채우는 중이에요.
 
 047. TODD: Here's what we do. We don't panic. We don't make it a big thing. We launch on March first, like we planned. And after the launch, we quietly fix the label on the next production run.
-    토드: 이렇게 하죠. 당황하지 말고. 크게 만들지 말고. 계획대로 3월 1일에 출시해요. 그리고 출시 후에 다음 생산분 라벨을 조용히 고치는 거예요.
+    토드: 이렇게 하죠. 당황하지 말고. 일 크게 만들지 말고. 계획대로 3월 1일에 출시해요. 그리고 출시 후에 다음 생산분 라벨을 조용히 고치는 거예요.
 
 048. JENNY: And the forty thousand cans? With no allergen line?
     제니: 그럼 4만 캔은요? 알레르기 문구 없이요?
@@ -175,7 +175,7 @@
     토드: 뭐라고요?
 
 054. JENNY: My roommate is an ER nurse. She told me about a kid last year who ate a cookie at a birthday party. The package didn't say it had nuts. He stopped breathing. He lived, but only because the ambulance was fast.
-    제니: 제 룸메이트가 응급실 간호사예요. 작년에 생일 파티에서 쿠키를 먹은 아이 얘기를 해 줬어요. 포장에 견과류가 들어 있다는 말이 없었대요. 아이가 숨을 안 쉬었대요. 살긴 했는데, 구급차가 빨리 와서 산 거래요.
+    제니: 제 룸메이트가 응급실 간호사예요. 작년에 생일 파티에서 쿠키를 먹은 아이 얘기를 해 줬어요. 포장에 견과류가 들어 있다는 말이 없었대요. 아이가 숨이 멎었대요. 살긴 했는데, 구급차가 빨리 와서 산 거래요.
 
 055. TODD: That's different. That's a cookie.
     토드: 그건 다르잖아요. 쿠키잖아요.
@@ -274,7 +274,7 @@
     프랭크: 꼬마. 뭐가 잘못됐어? 캐롤라인 사무실에서 전화하는 건 뭔가 잘못됐을 때뿐이잖아.
 
 087. JENNY: Frank, the allergen line is missing from the Fizz label. All the cans. Can we put stickers on forty thousand cans in Secaucus before February twentieth?
-    제니: 프랭크, 피즈 라벨에서 알레르기 문구가 빠졌어요. 캔 전부요. 2월 20일 전에 세컨커스에서 캔 4만 개에 스티커를 붙일 수 있을까요?
+    제니: 프랭크, 피즈 라벨에서 알레르기 문구가 빠졌어요. 캔 전부요. 2월 20일 전에 시코커스에서 캔 4만 개에 스티커를 붙일 수 있을까요?
 
 088. FRANK: Forty thousand. The cans arrive on the fourteenth. That's a Sunday. Trucks leave on the twentieth. That gives us six days. My team can do maybe five thousand a day by hand, if nothing else happens.
     프랭크: 4만 개라. 캔은 14일에 도착하지. 일요일이야. 트럭은 20일에 떠나고. 엿새 있네. 우리 팀이 손으로 하면 다른 일이 없다는 전제로 하루 5천 개쯤 할 수 있어.
@@ -319,7 +319,7 @@
     캐롤라인: 이제 계획 담당자는 제니예요. 담당자는 필요한 걸 요청해요. 돈, 사람, 허가. 뭐가 필요해요?
 
 102. JENNY: Three things. Permission to ask everyone on the floor to come to Secaucus for the all-hands night. A budget for the stickers and pizza. And for you to tell Todd that I'm not trying to hurt him.
-    제니: 세 가지요. 전원 투입 밤샘 작업에 11층 모두를 세컨커스로 불러도 된다는 허가. 스티커랑 피자 예산. 그리고 제가 토드를 해치려는 게 아니라고 토드한테 말씀해 주시는 거요.
+    제니: 세 가지요. 전원 투입 밤샘 작업에 11층 모두를 시코커스로 불러도 된다는 허가. 스티커랑 피자 예산. 그리고 제가 토드를 해치려는 게 아니라고 토드한테 말씀해 주시는 거요.
 
 103. CAROLINE: The first two, yes. The third one isn't my job. That's between you and Todd. But I'll tell him one thing.
     캐롤라인: 앞의 두 개는 돼요. 세 번째는 내 일이 아니에요. 그건 제니랑 토드 사이의 일이에요. 근데 토드한테 한 가지는 말할게요.
@@ -370,7 +370,7 @@
     니나: 잡아내는 게 어려운 거야. 실수하는 건 쉬워. 누구나 실수해. 근데 그걸 소리 내서 말할 용기가 있는 사람은 몇 명뿐이야.
 
 119. JENNY: Frank wants everyone in Secaucus next Thursday night. Forty thousand stickers. Will you come? If you're not working?
-    제니: 프랭크가 다음 주 목요일 밤에 다들 세컨커스로 오래. 스티커 4만 개. 올래? 근무 없으면?
+    제니: 프랭크가 다음 주 목요일 밤에 다들 시코커스로 오래. 스티커 4만 개. 올래? 근무 없으면?
 
 120. NINA: I'll switch shifts. For you, I'll put stickers on cans. Just promise me one thing. Read the stickers three times.
     니나: 근무 바꿀게. 널 위해서라면 캔에 스티커도 붙이지. 하나만 약속해. 스티커도 세 번 읽어.
@@ -400,4 +400,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 2월 18일 목요일 밤, 세컨커스 창고. 남은 캔 1만 개, 스티커 1만 장, 그리고 넥타이를 푼 CFO. 새벽 두 시의 피자 — 2부 9화 **Forty Thousand Cans**.
+- 2월 18일 목요일 밤, 시코커스 창고. 남은 캔 1만 개, 스티커 1만 장, 그리고 넥타이를 푼 CFO. 새벽 두 시의 피자 — 2부 9화 **Forty Thousand Cans**.

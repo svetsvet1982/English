@@ -135,7 +135,7 @@
 040. JENNY: April. Okay. Gary, I can't promise you anything today. That's not my decision. But I'd love to follow up with you. Can I get your card? I'll shoot you an email tomorrow with our sell sheet and pricing.
     제니: 4월. 알겠어요. 게리 씨, 오늘은 아무것도 약속드릴 수 없어요. 제가 결정하는 게 아니라서요. 근데 후속 연락을 드리고 싶어요. 명함 주시겠어요? 내일 세일즈 시트랑 가격 정보를 메일로 보내 드릴게요.
 
-041. GARY: Here. You know, I've been to forty booths today. You're the first person who asked about my customers before telling me about your product.
+041. GARY: Here. You know, I've been to forty booths today. You're the first person to ask about my customers before telling me about your product.
     게리: 여기요. 있잖아요, 오늘 부스 마흔 곳을 돌았는데. 자기 제품 얘기 전에 우리 손님에 대해 물어본 사람은 당신이 처음이에요.
 
 042. JENNY: My dad sold tractors for thirty years. He always says to ask about the farm first.
@@ -196,7 +196,7 @@
     제니: 크레스트필드. 카일. 매장 수랑 가격 캐려고 함. 말 안 함. 일자리 제안. 30퍼센트 더. 흥미롭네.
 
 061. BEV: Excuse me, dear. Are you the young woman from Bramble? Jenny?
-    베브: 실례해요, 아가씨. 브램블에서 온 젊은 아가씨예요? 제니?
+    베브: 실례해요, 아가씨. 브램블에서 온 젊은 분이에요? 제니?
 
 062. JENNY: Yes, I'm Jenny. Have we met?
     제니: 네, 제니예요. 우리 만난 적 있나요?
@@ -268,7 +268,7 @@
     제니: 저희 CEO 어머님이 똑같은 말씀을 하셨대요. 거의 토씨 하나 안 틀리고요.
 
 085. BEV: Well. Smart mothers think alike. Good luck with your launch, Jenny. And call me. I mean it.
-    베브: 이런. 현명한 엄마들은 생각이 같은가 봐요. 출시 잘되길 바라요, 제니. 그리고 전화해요. 진심이에요.
+    베브: 어머. 현명한 엄마들은 생각이 같은가 봐요. 출시 잘되길 바라요, 제니. 그리고 전화해요. 진심이에요.
 
 086. JENNY: "Bev Thornton. Mercy Hill, Elmhurst. Food service. Twelve hundred night staff. Cafeteria closes at eight. Three vending machines, two broken. Twelve hospitals. Gloria, procurement, former night nurse."
     제니: "베브 손턴. 머시 힐, 엘름허스트. 급식. 야간 직원 1,200명. 구내식당 8시 마감. 자판기 세 대, 두 대 고장. 병원 12곳. 글로리아, 구매팀, 전직 야간 간호사."
@@ -325,7 +325,7 @@
     오웬: 아니요. 막 가려던 참이었어요. 3월 1일 잘되길 바라요, 제니 씨. 그날 아침에 그린웨이 갈 거예요. 캔 세러.
 
 104. JENNY: Bye, Owen. Thank you for the coffee.
-    제니: 안녕, 오웬. 커피 고마워요.
+    제니: 잘 가요, 오웬. 커피 고마워요.
 
 105. ZOE: Okay. What did I interrupt? Tell me everything.
     조이: 좋아. 내가 뭘 방해한 거야? 다 말해 봐.

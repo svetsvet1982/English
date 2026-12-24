@@ -37,7 +37,7 @@
     레지: 오늘은 빨간불. 내일은 초록불. 내가 말했잖아요. 건물도 다 알아요. 올라가요. 그리고 제니 양? 허리 펴요. 그럴 자격 있어요.
 
 008. CAROLINE: Okay. Let's start. Jenny, thank you for coming. Todd, thank you. This is a ninety-day review. It's a conversation, not a trial. Nobody is in trouble.
-    캐롤라인: 자. 시작하죠. 제니, 와 줘서 고마워요. 토드도 고마워요. 이건 90일 평가예요. 재판이 아니라 대화예요. 아무도 곤란한 상황 아니에요.
+    캐롤라인: 자. 시작하죠. 제니, 와 줘서 고마워요. 토드도 고마워요. 이건 90일 평가예요. 재판이 아니라 대화예요. 곤란해질 사람 아무도 없어요.
 
 009. JENNY: Okay. I'm ready. I think.
     제니: 네. 준비됐어요. 아마도요.
@@ -61,7 +61,7 @@
     토드: 예시요. 그럼요. 음. 초반에, 첫 주에, 별로 한 게 없었어요. 그냥 뭘 읽으면서 노트북 기다리고 있었죠.
 
 016. CAROLINE: Her laptop was sent to Secaucus by mistake. IT told me. What else?
-    캐롤라인: 그 노트북은 실수로 세컨커스에 갔었죠. IT팀이 말해 줬어요. 또 뭐 있어요?
+    캐롤라인: 그 노트북은 실수로 시코커스에 갔었죠. IT팀이 말해 줬어요. 또 뭐 있어요?
 
 017. TODD: And the pipeline meeting in October. Brandon brought up the out-of-stock idea. Jenny didn't say anything. That's the kind of moment I'm talking about.
     토드: 그리고 10월 파이프라인 회의요. 브랜던이 품절 아이디어를 꺼냈고, 제니는 아무 말도 안 했어요. 제가 말하는 게 그런 순간이에요.
@@ -111,10 +111,10 @@
 032. TODD: That's... the file details. Okay.
     토드: 그건… 파일 정보네요. 네.
 
-033. CAROLINE: And on October thirteenth, at eight p.m., I emailed Jenny directly. I asked her where the quote from the high school student came from. She answered in four minutes. Her name, the girl's name, the date, the store.
-    캐롤라인: 그리고 10월 13일 밤 8시에 내가 제니한테 직접 메일을 보냈어요. 고등학생 인용구가 어디서 나왔는지 물었죠. 4분 만에 답이 왔어요. 자기 이름, 그 학생 이름, 날짜, 매장.
+033. CAROLINE: And on October thirteenth, at eight p.m., I emailed Jenny directly. I asked her where the quote from the high school student came from. She answered in four minutes. The girl's name, the date, the store.
+    캐롤라인: 그리고 10월 13일 밤 8시에 내가 제니한테 직접 메일을 보냈어요. 고등학생 인용구가 어디서 나왔는지 물었죠. 4분 만에 답이 왔어요. 그 학생 이름, 날짜, 매장.
 
-034. CAROLINE: Then, on October twenty-seventh, Frank DeLuca called me. In fifteen years, he's never called me about a coordinator. He said you owned a mistake and fixed it in two days.
+034. CAROLINE: Then, on October twenty-seventh, Frank DeLuca called me. In fifteen years, he's never called me about a coordinator. He said you owned your mistake and fixed it in two days.
     캐롤라인: 그다음 10월 27일엔 프랭크 드루카가 전화했어요. 15년 동안 코디네이터 얘기로 전화한 적이 없는 사람이에요. 제니가 실수를 인정하고 이틀 만에 해결했다더군요.
 
 035. CAROLINE: And last week, Patty's assistant at Greenway, Dana, told me something interesting. She said a store manager in Park Slope called their office about "a girl in the rain with a yellow notebook." Dana asked me who that was.
@@ -157,7 +157,7 @@
     캐롤라인: 뭐가 바뀌었어요?
 
 048. JENNY: My roommate is an ER nurse. She says when she sees something, she has to say it clearly, or nobody will. So I wrote what I saw. Thirty-two thousand in profit. A new account. A two-day fix.
-    제니: 제 룸메이트가 응급실 간호사예요. 뭔가를 보면 분명하게 말해야 한대요. 안 그러면 아무도 안 말하니까. 그래서 제가 본 걸 썼어요. 이익 3만 2천 달러. 신규 거래처. 이틀 만의 해결.
+    제니: 제 룸메이트가 응급실 간호사예요. 뭔가를 보면 분명하게 말해야 한대요. 안 그러면 아무도 말 안 하니까. 그래서 제가 본 걸 썼어요. 이익 3만 2천 달러. 신규 거래처. 이틀 만의 해결.
 
 049. CAROLINE: Third question. The hard one. The SKU mistake. Twenty stores got the wrong product. If Frank hadn't found a half-empty truck, what would you have done?
     캐롤라인: 세 번째 질문. 어려운 거예요. SKU 실수. 매장 스무 곳에 엉뚱한 제품이 갔어요. 프랭크가 반쯤 빈 트럭을 못 찾았으면 어떻게 했을 거예요?
@@ -199,7 +199,7 @@
     캐롤라인: 소리 내서요. 정상 마진 고객이 어떤 목소리인지 듣고 싶어요.
 
 062. JENNY: "Jenny, the nurses finished all twenty boxes in eight days. I need thirty for December. Also, the manager of the cafeteria at Elmhurst Hospital came in and asked where I get your bars. I gave her your number. Hope that's okay. Hector."
-    제니: "제니 씨, 간호사들이 스무 상자를 8일 만에 다 먹었어요. 12월엔 서른 상자가 필요해요. 그리고 엘름허스트 병원 구내식당 매니저가 와서 이 바를 어디서 구하냐고 물어봤어요. 당신 번호를 줬어요. 괜찮길 바라요. 엑토르."
+    제니: "제니 씨, 간호사들이 스무 상자를 8일 만에 다 먹었어요. 12월엔 서른 상자가 필요해요. 그리고 엘름허스트 병원 구내식당 매니저가 와서 이 바를 어디서 구하냐고 물어봤어요. 제니 씨 번호를 줬어요. 괜찮길 바라요. 엑토르."
 
 063. CAROLINE: The hospital cafeteria. Interesting.
     캐롤라인: 병원 구내식당이라. 흥미롭네요.
@@ -231,7 +231,7 @@
 072. JENNY: A stretch assignment. Something that makes you grow.
     제니: 도전 과제. 사람을 성장시키는 일.
 
-073. CAROLINE: Something that stretches you until it hurts a little. Daily work, you report to Todd. For the launch, you have a dotted line to me.
+073. CAROLINE: Something that stretches you until it hurts a little. For daily work, you report to Todd. For the launch, you have a dotted line to me.
     캐롤라인: 조금 아플 때까지 늘려 주는 일이죠. 일상 업무는 토드한테 보고해요. 출시 건은 나한테 점선 보고예요.
 
 074. TODD: That's a great idea, Caroline. Actually, I was going to suggest the same thing.
@@ -352,7 +352,7 @@
     아빠: 평가 얘기해 봐. 뭐라고 했어?
 
 113. JENNY: At first, I talked too much. I was explaining every date and every detail. And my boss's boss stopped me and said, "Bottom line?"
-    제니: 처음엔 말을 너무 많이 했어. 날짜랑 세부 사항을 하나하나 다 설명하고 있었거든. 그랬더니 상사의 상사가 멈추고 "결론은?" 하더라.
+    제니: 처음엔 말을 너무 많이 했어. 날짜랑 세부 사항을 하나하나 다 설명하고 있었거든. 그랬더니 상사의 상사가 내 말을 끊고 "결론은?" 하더라.
 
 114. DAD: And?
     아빠: 그래서?

@@ -124,7 +124,7 @@
     제니: 프랭크가 손에 흙 묻히는 법을 가르쳐 줬어요.
 
 037. FRANK: Ha. Don't blame me for this.
-    프랭크: 하. 이걸로 내 탓 하지 마.
+    프랭크: 하. 이걸로 내 탓하지 마.
 
 038. HOWARD: Last question. What happens after eight weeks? If it works, you can't fill coolers in twelve hospitals by yourself.
     하워드: 마지막 질문. 8주 뒤엔 어떻게 돼요? 잘되면 혼자서 병원 열두 곳 냉장고를 채울 순 없잖아요.
@@ -142,7 +142,7 @@
     프랭크: 내 차례네. 꼬마야, 우리 라인은 식료품점용 10개입을 만들어. 바랑 캔이랑 견과류를 한 팩으로 만들진 않아. 그걸 누가 합쳐?
 
 043. JENNY: For the pilot, it's about three hundred packs a week. I'd put them together by hand, in Secaucus, on Friday afternoons. If that's okay with you.
-    제니: 시범 사업 동안은 일주일에 약 300팩이에요. 금요일 오후에 세컨커스에서 제가 손으로 합칠게요. 프랭크가 괜찮으시면요.
+    제니: 시범 사업 동안은 일주일에 약 300팩이에요. 금요일 오후에 시코커스에서 제가 손으로 합칠게요. 프랭크가 괜찮으시면요.
 
 044. FRANK: Three hundred by hand. You'd need a table and a corner of my warehouse.
     프랭크: 손으로 300개. 테이블 하나랑 내 창고 한구석이 필요하겠네.
@@ -225,7 +225,7 @@
 070. ZOE: Well? Well? You were in there for twenty-two minutes. Kelly was in there for eleven.
     조이: 그래서? 그래서? 22분이나 있었어. 켈리는 11분 있었는데.
 
-071. JENNY: Howard asked the margin. I knew it. Frank asked about food safety rules. I didn't know it. I told him I'd get back to him by Friday.
+071. JENNY: Howard asked about the margin. I knew the answer. Frank asked about food safety rules. I didn't know the answer. I told him I'd get back to him by Friday.
     제니: 하워드가 마진을 물었어요. 알았어요. 프랭크가 식품 안전 규정을 물었어요. 몰랐어요. 금요일까지 답드리겠다고 했어요.
 
 072. ZOE: You said "I don't know"? In front of Maggie?
@@ -337,7 +337,7 @@
     제니: 수첩 때문에요? 어머님 말씀 때문에?
 
 108. CAROLINE: That helped. But Howard told me something after you left. He said, "She was the only one today who said 'I don't know.' Everyone else guessed." Maggie trusts people who know the edge of what they know.
-    캐롤라인: 그것도 도움이 됐죠. 근데 제니가 나간 뒤에 하워드가 이런 말을 했대요. "오늘 '모르겠어요'라고 한 사람은 저 사람뿐이었어요. 다른 사람들은 다 추측했죠." 매기는 자기가 아는 것의 한계를 아는 사람을 믿어요.
+    캐롤라인: 그것도 도움이 됐죠. 근데 제니가 나간 뒤에 하워드가 이런 말을 했어요. "오늘 '모르겠어요'라고 한 사람은 저 사람뿐이었어요. 다른 사람들은 다 추측했죠." 매기는 자기가 아는 것의 한계를 아는 사람을 믿어요.
 
 109. JENNY: The edge of what they know.
     제니: 자기가 아는 것의 한계.

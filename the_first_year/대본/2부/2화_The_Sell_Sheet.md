@@ -28,7 +28,7 @@
     조이: 그게 다야? 노을은 어디 있어? 로런 브리프엔 노을이 한 네 개는 있었는데.
 
 005. JENNY: No sunsets. Look. At the top, it says, "Half the sugar. For the three o'clock crowd." Then three cans. Then three boxes. Why they'll buy it. What Greenway makes. What we'll do to help.
-    제니: 노을 없어요. 봐요. 맨 위에 "설탕은 절반. 오후 세 시 손님들을 위해"라고 써 있고. 그다음 캔 세 개. 그다음 상자 세 개. 소비자가 살 이유. 그린웨이가 버는 돈. 우리가 도울 것.
+    제니: 노을 없어요. 봐요. 맨 위에 "설탕은 절반. 오후 세 시 손님들을 위해"라고 쓰여 있고. 그다음 캔 세 개. 그다음 상자 세 개. 소비자가 살 이유. 그린웨이가 버는 돈. 우리가 도울 것.
 
 006. ZOE: Huh. It's kind of perfect. It doesn't look like an ad. It looks like a reason.
     조이: 흠. 좀 완벽한데. 광고처럼 안 보여. 이유처럼 보여.
@@ -60,7 +60,7 @@
 015. JENNY: Pops. Okay. Can you tell me more? What would make it pop for you?
     제니: 튀는 거. 네. 좀 더 말씀해 주실래요? 뭐가 있으면 튀어 보일까요?
 
-016. TODD: Bigger logo, for starts. Twice as big. Brighter colors. Maybe one of the sunset photos from Lauren's brief in the background. Make it feel like summer.
+016. TODD: Bigger logo, for starters. Twice as big. Brighter colors. Maybe one of the sunset photos from Lauren's brief in the background. Make it feel like summer.
     토드: 우선 로고를 크게. 두 배로. 색은 더 밝게. 배경에 로런 브리프의 노을 사진 하나 넣고. 여름 느낌 나게.
 
 017. JENNY: Summer. On March first.
@@ -181,7 +181,7 @@
     제니: 토드한테 직접 말하기. 네.
 
 056. CAROLINE: And Jenny? You just did in five minutes what most managers take two weeks to do. Don't tell anyone I said that.
-    캐롤라인: 그리고 제니? 방금 5분 만에 대부분의 매니저들이 2주 걸리는 일을 했어요. 내가 그 말 했다고 아무한테도 말하지 마요.
+    캐롤라인: 그리고 제니? 대부분의 매니저가 2주 걸려서 하는 일을 방금 5분 만에 했어요. 내가 그 말 했다고 아무한테도 말하지 마요.
 
 057. LAUREN: I'm fine with it. Honestly, I like it better than my brief. The sunsets were for the TV ad, not for Greenway. But can we keep one thing?
     로런: 난 괜찮아요. 솔직히 내 브리프보다 더 좋아요. 노을은 TV 광고용이었지, 그린웨이용이 아니었어요. 근데 하나만 남길 수 있을까요?
@@ -189,7 +189,7 @@
 058. JENNY: Sure. What is it?
     제니: 그럼요. 뭐요?
 
-059. LAUREN: The little blackberry. On the cans. Owen made it too small. It's our symbol. It's on every Bramble box since 1979.
+059. LAUREN: The little blackberry. On the cans. Owen made it too small. It's our symbol. It's been on every Bramble box since 1979.
     로런: 작은 블랙베리요. 캔에 있는 거. 오웬이 너무 작게 했어요. 그게 우리 상징이에요. 1979년부터 모든 브램블 상자에 있었어요.
 
 060. JENNY: The blackberry. On every box. Kayla knew it too. She called it "the ones with the little blackberry on the box."
@@ -214,7 +214,7 @@
     제니: 그럼요. 근데 공은 오웬한테요. 다들 보통 다른 피드백을 준다고 말한 게 오웬이거든요.
 
 067. OWEN: Hi. Can you hear me? You're frozen. Oh, there you are. You're in the Fig room again?
-    오웬: 안녕하세요. 들려요? 화면이 멈췄어요. 아, 이제 보이네. 또 피그 회의실이에요?
+    오웬: 안녕하세요. 들려요? 화면이 멈췄어요. 아, 이제 보이네요. 또 피그 회의실이에요?
 
 068. JENNY: Somebody cancelled again. I think the Fig room likes me.
     제니: 누가 또 취소했어요. 피그 회의실이 저를 좋아하나 봐요.
@@ -370,7 +370,7 @@
     제니: 알았어. 캐리어에 넣어 둘게. 건물에 불나지 않는 한 안 열게.
 
 119. NINA: Good. So how was today? You look happy and scared at the same time.
-    니나: 좋아. 그래서 오늘 어땠어? 기쁘면서 무서운 얼굴이야.
+    니나: 좋아. 그래서 오늘 어땠어? 기쁘면서도 겁먹은 얼굴이야.
 
 120. JENNY: My boss's boss told me to make a decision, and I made it, and nobody died. Then the agency guy said my email was on his wall. Next to a curtain.
     제니: 상사의 상사가 결정하라고 해서 결정했는데, 아무도 안 죽었어. 그리고 에이전시 사람이 내 메일을 자기 벽에 붙였대. 커튼 옆에.

@@ -36,8 +36,8 @@
 007. JENNY: You'll see. You'll never be the same.
     제니: 곧 알게 돼요. 다시는 예전으로 못 돌아갈 거예요.
 
-008. EVAN: Are you sure? I don't want to be weird. I'm your intern.
-    에반: 진짜요? 이상하게 되고 싶지 않아요. 전 인턴이잖아요.
+008. EVAN: Are you sure? I don't want to make it weird. I'm your intern.
+    에반: 진짜요? 분위기 어색하게 만들고 싶지 않아요. 전 인턴이잖아요.
 
 009. JENNY: Evan, last Thanksgiving, I couldn't afford to fly home. I was alone in New York. And Zoe invited me to her family's house in Staten Island. Twenty-two people. I didn't know any of them. It was one of the best days of my year.
     제니: 에반, 작년 추수감사절에 저는 비행기값이 없어서 집에 못 갔어요. 뉴욕에 혼자였죠. 그때 조이가 스태튼아일랜드 가족 모임에 초대해 줬어요. 스물두 명. 한 명도 몰랐어요. 그게 제 1년 중 최고의 날 중 하나였어요.
@@ -78,7 +78,7 @@
 021. BRANDON: Good things?
     브랜던: 좋은 얘기?
 
-022. NINA: Mixed things. You stole her idea in October. You saved her in February. Overall, positive.
+022. NINA: Mixed reviews. You stole her idea in October. You saved her in February. Overall, positive.
     니나: 반반. 10월엔 얘 아이디어를 훔쳤고. 2월엔 얘를 구했고. 전체적으론 긍정적.
 
 023. BRANDON: I'll take positive.
@@ -136,7 +136,7 @@
     조이: 네가? 규칙을 만들어?
 
 041. BRANDON: Tonight, nobody talks shop. "Talk shop" means talking about work. No Gloria. No coolers. No trackers. No pack mix. We're off the clock.
-    브랜던: 오늘 밤엔 아무도 일 얘기 하지 마. "talk shop"은 일 얘기를 한다는 뜻이야. 글로리아 없이. 냉장고 없이. 추적표 없이. 팩 구성 없이. 우린 근무 시간 끝났어.
+    브랜던: 오늘 밤엔 아무도 일 얘기 하지 마. "talk shop"은 일 얘기를 한다는 뜻이야. 글로리아 금지. 냉장고 금지. 추적표 금지. 팩 구성 금지. 우린 근무 시간 끝났어.
 
 042. EVAN: Off the clock. Not working.
     에반: 근무 시간 끝. 일 안 하는 거.
@@ -163,7 +163,7 @@
     조이: 그래서, 에반. 미시간 얘기 좀 해 봐. 거기선 사람들이 뭐 해?
 
 050. EVAN: Um. Lakes. A lot of lakes. My family has a small cabin on Lake Michigan. Every Fourth of July, my whole family goes there. My grandpa makes fireworks with my uncles. Small ones. Illegal ones, probably.
-    에반: 음. 호수요. 호수가 엄청 많아요. 우리 가족이 미시간 호수에 작은 오두막이 있어요. 독립기념일마다 가족 전체가 거기 가요. 할아버지가 삼촌들이랑 불꽃놀이를 만들어요. 작은 거요. 아마 불법일 거예요.
+    에반: 음. 호수요. 호수가 엄청 많아요. 우리 가족은 미시간 호숫가에 작은 오두막이 있어요. 독립기념일마다 가족 전체가 거기 가요. 할아버지가 삼촌들이랑 폭죽을 만들어요. 작은 거요. 아마 불법일 거예요.
 
 051. NINA: So this is your first Fourth of July without them.
     니나: 그럼 이번이 가족 없이 보내는 첫 독립기념일이네.
@@ -178,7 +178,7 @@
     에반: 조금요. 바보 같죠? 스무 살인데. 뉴욕에 너무 오고 싶었어요.
 
 055. JENNY: It's not stupid. Last November, I smelled someone cooking onions in our building, and I almost cried, because it smelled like my mom's kitchen.
-    제니: 안 바보 같아요. 작년 11월에 우리 건물에서 누가 양파 볶는 냄새가 났는데 우리 엄마 부엌 냄새 같아서 거의 울 뻔했어요.
+    제니: 바보 같지 않아요. 작년 11월에 우리 건물에서 누가 양파 볶는 냄새가 났는데 우리 엄마 부엌 냄새 같아서 거의 울 뻔했어요.
 
 056. EVAN: You did? You?
     에반: 그랬어요? 제니가요?
@@ -193,7 +193,7 @@
     에반: 뭐 때문에 마음이 바뀌었어요?
 
 060. JENNY: Zoe's grandmother. She came from Puerto Rico in 1968, at nineteen. She cried every night for a year. Her mother wrote one line. "Give it a year. If you still want to come home, I will be waiting."
-    제니: 조이 할머니요. 1968년에 열아홉 살에 푸에르토리코에서 오셨어요. 1년 동안 매일 밤 우셨대요. 할머니 어머님이 한 줄을 쓰셨대요. "1년만 버텨 봐. 그래도 집에 오고 싶으면 기다리고 있을게."
+    제니: 조이 할머니요. 1968년에 열아홉 살에 푸에르토리코에서 오셨어요. 1년 동안 매일 밤 우셨대요. 할머니의 어머니가 한 줄을 써 보내셨대요. "1년만 버텨 봐. 그래도 집에 오고 싶으면 기다리고 있을게."
 
 061. EVAN: Give it a year.
     에반: 1년만 버텨 봐.
@@ -244,7 +244,7 @@
     브랜던: 조심해요. 일 얘기면 크레스트필드 스파클이에요.
 
 077. TASHA: It's not about your work. It's about mine. The nurse manager on our floor at Mount Sinai heard about the coolers at Mercy Hill. From a nurse who works at both hospitals. She wants to know if Bramble can come to Mount Sinai.
-    타샤: 당신들 일 얘기가 아니라 내 일 얘기예요. 마운트 사이나이 우리 층 수간호사가 머시 힐 냉장고 얘기를 들었대요. 두 병원에서 다 일하는 간호사한테서요. 브램블이 마운트 사이나이에도 올 수 있냐고 알고 싶어 해요.
+    타샤: 여러분 일 얘기가 아니라 내 일 얘기예요. 마운트 사이나이 우리 층 수간호사가 머시 힐 냉장고 얘기를 들었대요. 두 병원에서 다 일하는 간호사한테서요. 브램블이 마운트 사이나이에도 올 수 있냐고 알고 싶어 해요.
 
 078. JENNY: Mount Sinai? Your hospital?
     제니: 마운트 사이나이? 타샤 씨 병원이요?
@@ -373,7 +373,7 @@
     에반: 제니? 6주. 6주만 버텨 볼게요. 그다음에 결정할게요.
 
 120. JENNY: That's all anyone can do. Get home safe, Evan. See you Tuesday. Off the clock until then.
-    제니: 그게 누구든 할 수 있는 전부예요. 조심히 들어가요, 에반. 화요일에 봐요. 그때까진 근무 시간 끝이에요.
+    제니: 누구라도 그 이상은 못 해요. 조심히 들어가요, 에반. 화요일에 봐요. 그때까진 근무 시간 끝이에요.
 
 ---
 
@@ -389,7 +389,7 @@
 - **Give it a year.** — 1년만 버텨 봐 (060~061)
 - **light up** — (얼굴이) 환해지다 (092)
 - **You talk about work like it's a person you love.** — 일 얘기를 사랑하는 사람 얘기하듯 한다 (092)
-- **make room for** — ~을 위한 자리를 만들다 (094~095)
+- **room for** — ~을 위한 자리(여유) (094~095)
 - **mess up** — 망치다 (110)
 - **Get home safe.** — 조심히 들어가 (120)
 

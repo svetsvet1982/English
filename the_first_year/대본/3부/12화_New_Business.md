@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 12화 · 입사 39주차 · 서사 기능: 3부 결말, 첫 승진
-> - 배경: 12층 대회의실(금요일 오전 10시, 전사 회의) → 12층 캐롤라인 사무실(승진 면담) → 비상계단(브랜던) → 세컨커스 창고(오후, 팩 조립) → 그린포인트 옥상(저녁, 오웬과 첫 정식 데이트) → 귀갓길 지하철(부모님 전화). 2027년 6월 4일 금요일. 초여름.
+> - 배경: 12층 대회의실(금요일 오전 10시, 전사 회의) → 12층 캐롤라인 사무실(승진 면담) → 비상계단(브랜던) → 시코커스 창고(오후, 팩 조립) → 그린포인트 옥상(저녁, 오웬과 첫 정식 데이트) → 귀갓길 지하철(부모님 전화). 2027년 6월 4일 금요일. 초여름.
 > - 등장인물: Jenny, Zoe, Maggie, Caroline, Raj, Brandon, Frank, Luz, Owen, Mom, Dad
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 회사의 큰 결정 듣기, 승진 면담, 감사 표현, 새 역할 받아들이기
@@ -16,7 +16,7 @@
 ## 대본
 
 001. ZOE: The whole company is here. Even the people who work from home came in. Even Frank came from Secaucus. Frank never comes to all-hands meetings.
-    조이: 회사 전체가 왔어. 재택근무하는 사람들까지 출근했어. 프랭크도 세컨커스에서 왔어. 프랭크는 전사 회의에 절대 안 오는데.
+    조이: 회사 전체가 왔어. 재택근무하는 사람들까지 출근했어. 프랭크도 시코커스에서 왔어. 프랭크는 전사 회의에 절대 안 오는데.
 
 002. JENNY: Maggie said she'd decide today. About everything.
     제니: 매기 대표님이 오늘 결정한다고 했어요. 모든 것에 대해.
@@ -28,9 +28,9 @@
     제니: 하워드는 항상 넥타이 매잖아요.
 
 005. ZOE: Not since Secaucus. He took it off for the stickers, and now he only wears it on important days.
-    조이: 세컨커스 이후론 아니야. 스티커 붙일 때 풀고 나서는 중요한 날에만 매.
+    조이: 시코커스 이후론 아니야. 스티커 붙일 때 풀고 나서는 중요한 날에만 매.
 
-006. MAGGIE: Good morning, everyone. Please sit. Thank you all for being here. I know there have been a lot of rumors for three months. Today, I promised you'd hear the truth from me. Not from the rumor mill. From me.
+006. MAGGIE: Good morning, everyone. Please sit. Thank you all for being here. I know there have been a lot of rumors for three months. I promised you'd hear the truth from me today. Not from the rumor mill. From me.
     매기: 다들 좋은 아침이에요. 앉아요. 와 줘서 모두 고마워요. 석 달 동안 소문이 많았던 거 알아요. 오늘은 소문이 아니라 나한테서 진실을 듣게 될 거라고 약속했죠. 나한테서요.
 
 007. MAGGIE: Here's the truth. Since February, Bramble has been talking to Calder Partners. A private equity firm. They offered to buy a large part of our company.
@@ -103,7 +103,7 @@
     제니: 그런 것 같아요. 근데 추측하고 싶진 않아요. 하워드가 추측은 위험하대요.
 
 030. CAROLINE: Ha. Good. Then I'll tell you. Bottom line: you're being promoted.
-    캐롤라인: 하. 좋아요. 그럼 내가 말할게요. 결론은: 제니는 승진이에요.
+    캐롤라인: 하. 좋아요. 그럼 내가 말할게요. 결론은: 제니는 승진해요.
 
 031. JENNY: I am?
     제니: 제가요?
@@ -117,7 +117,7 @@
 034. CAROLINE: Your salary goes from fifty-eight thousand to seventy-eight thousand. That's the standard raise for a promotion to associate manager. It's not Crestfield money. But it's real.
     캐롤라인: 연봉은 5만 8천에서 7만 8천이 돼요. 어소시에이트 매니저 승진의 표준 인상분이에요. 크레스트필드만큼은 아니에요. 그래도 진짜 돈이에요.
 
-035. JENNY: Seventy-eight thousand. I can pay my student loans in five years instead of ten.
+035. JENNY: Seventy-eight thousand. I can pay off my student loans in five years instead of ten.
     제니: 7만 8천. 학자금 대출을 10년이 아니라 5년 안에 갚을 수 있어요.
 
 036. CAROLINE: Don't tell Zoe your salary.
@@ -249,7 +249,7 @@
 078. JENNY: I brought two dozen. And a cake. With "Thank you, Luz" on it.
     제니: 두 다스 가져왔어요. 그리고 케이크도. "고마워요, 루스"라고 쓴 거요.
 
-079. LUZ: A cake with my name? Frank, look! Nobody from sales ever brought me a cake with my name.
+079. LUZ: A cake with my name? Frank, look! Nobody from sales ever brought me a cake with my name on it.
     루스: 내 이름이 쓰인 케이크? 프랭크, 봐요! 영업팀에서 내 이름 쓴 케이크 가져온 사람은 아무도 없었어요.
 
 080. FRANK: She's not sales anymore. She's business development.
@@ -270,8 +270,8 @@
 085. OWEN: You made it. I was worried you'd fall asleep on the train. Zoe said you've been up since five.
     오웬: 왔네요. 지하철에서 잠들까 봐 걱정했어요. 조이 씨가 다섯 시부터 깨어 있었다던데.
 
-086. JENNY: Five a.m. Coolers at Mercy Hill, then the all-hands, then a promotion, then six hundred packs in Secaucus. I'm so tired. And so happy.
-    제니: 새벽 다섯 시. 머시 힐 냉장고, 그다음 전사 회의, 그다음 승진, 그다음 세컨커스에서 600팩. 너무 피곤해요. 그리고 너무 행복해요.
+086. JENNY: Five a.m. Coolers at Mercy Hill, then the all-hands, then a promotion, then three hundred packs in Secaucus. I'm so tired. And so happy.
+    제니: 새벽 다섯 시. 머시 힐 냉장고, 그다음 전사 회의, 그다음 승진, 그다음 시코커스에서 300팩. 너무 피곤해요. 그리고 너무 행복해요.
 
 087. OWEN: Then sit. I made dinner. Pasta. And the view is free.
     오웬: 그럼 앉아요. 저녁 만들었어요. 파스타. 그리고 경치는 공짜예요.

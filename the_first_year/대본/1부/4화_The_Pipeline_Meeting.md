@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Brandon, Caroline, Todd, Raj Mehta(중부 대서양 지역 매니저, 단역), Kelly O'Neil(자연식품 채널 담당, 단역), Zoe, 만두집 직원(단역)
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 회의에서 발언하기, 끼어들기
-> - 이번 화의 핵심 표현: "pipeline", "forecast", "quota", "on track", "chime in", "piggyback on", "Can I jump in?", "Building on what ___ said"
+> - 이번 화의 핵심 표현: "pipeline", "forecast", "quota", "on track", "close the gap", "piggyback on", "Can I jump in?", "Building on what ___ said"
 > - 복선/연결: 제니의 품절 가설(1부 3화) → 매장 방문 지시(→1부 5화 Store Walk) · '사과 횟수' 집계 시작(→3부 7화 0회) · 브랜던의 "말 안 하면 다른 사람이 말한다"(→브랜던의 동맹 전환, 2부 3화)
 
 ---
@@ -115,7 +115,7 @@
     캐롤라인: 그게 사실이면 빈 선반 위에 진짜 돈이 놓여 있는 거네요. 좋은 생각이에요. 이 회의실에서 원하는 게 바로 그런 생각이에요.
 
 034. TODD: Great catch, Brandon. Love it. That's why we hired you two.
-    토드: 잘 잡았어, 브랜던. 좋아. 이래서 둘을 뽑은 거라니까.
+    토드: 잘 잡았어요, 브랜던. 좋네요. 이래서 둘을 뽑은 거라니까.
 
 035. CAROLINE: Todd, I want someone to look into this. Not a spreadsheet. Someone in the stores, looking at the actual shelves.
     캐롤라인: 토드, 이거 누가 좀 알아봤으면 해요. 엑셀 말고요. 매장에 가서 실제 선반을 보는 사람이요.
@@ -124,7 +124,7 @@
     토드: 바로 할게요. 누가 할지 정해서 수요일에 보고드릴게요.
 
 037. CAROLINE: Good. Next. Supply update from Frank's team. Frank's on the phone from Secaucus. Frank, can you hear us?
-    캐롤라인: 좋아요. 다음. 프랭크 팀 공급 현황이요. 프랭크가 세컨커스에서 전화로 들어와 있어요. 프랭크, 들려요?
+    캐롤라인: 좋아요. 다음. 프랭크 팀 공급 현황이요. 프랭크가 시코커스에서 전화로 들어와 있어요. 프랭크, 들려요?
 
 038. JENNY: Twenty-three. It's twenty-three stores.
     제니: 스물세 곳이야. 스물세 곳이라고.
@@ -267,7 +267,7 @@
 084. JENNY: The next pipeline meeting is next Monday.
     제니: 다음 파이프라인 회의는 다음 주 월요일이에요.
 
-085. ZOE: Todd does a team huddle every afternoon at four. Start there. It's smaller. Practice on the small rooms first.
+085. ZOE: Todd does a team huddle every afternoon at four. Start there. It's smaller. Practice in the small rooms first.
     조이: 토드가 매일 오후 네 시에 팀 허들을 하잖아. 거기서 시작해. 더 작잖아. 작은 자리에서 먼저 연습해.
 
 086. JENNY: Okay. Four o'clock. Small room, small people. I can do this.
@@ -373,7 +373,7 @@
     조이: 회의 밖에서는?
 
 120. JENNY: Sorry. I'm not answering that.
-    제니: 죄송하지만. 그건 대답 안 할래요.
+    제니: 죄송해요. 그건 대답 안 할래요.
 
 ---
 

@@ -268,7 +268,7 @@
     제니: 감사합니다, 캐롤라인.
 
 085. CAROLINE: Don't thank me. Thank the girl in the rain. Okay. Howard, you're buying. Let's go before you change your mind.
-    캐롤라인: 나한테 고마워하지 마요. 비 맞은 아가씨한테 고마워해요. 자. 하워드, 당신이 사는 거예요. 마음 바뀌기 전에 가죠.
+    캐롤라인: 나한테 고마워하지 마요. 비 맞은 아가씨한테 고마워해요. 자. 하워드가 사는 거예요. 마음 바뀌기 전에 가죠.
 
 086. BRANDON: Hey. Where's Todd? Patty addressed the email to him too.
     브랜던: 근데. 토드는 어디 있어? 패티가 메일을 토드한테도 보냈는데.
@@ -333,7 +333,7 @@
 106. JENNY: What were you saying?
     제니: 무슨 말을 하던 중이었는데요?
 
-107. OWEN: I came to the expo to see you. And I'd like to take you for a coffee. Not a work coffee. Just a coffee. Next week, if you're free.
+107. OWEN: I came to the expo to see you. And I'd like to take you out for coffee. Not a work coffee. Just a coffee. Next week, if you're free.
     오웬: 박람회엔 제니 씨 보러 갔어요. 그리고 커피 한잔하고 싶어요. 업무 커피 말고. 그냥 커피. 다음 주에 시간 되면.
 
 108. JENNY: Not a work coffee.

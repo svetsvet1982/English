@@ -91,7 +91,7 @@
     샌드라: 아니요. 그냥 그 사람이 일등 하고 싶었던 거예요. 그리고 분명히 해 두자면, 제니 씨는 딱 제시간에 왔어요.
 
 026. BRANDON: Hey. You must be the other new hire. Brandon Pierce, Sales. Cornell, class of '26.
-    브랜던: 안녕. 네가 다른 신입이구나. 브랜던 피어스, 영업팀. 코넬, 26학번 졸업.
+    브랜던: 안녕. 네가 다른 신입이구나. 브랜던 피어스, 영업팀. 코넬, 26년 졸업.
 
 027. JENNY: Jenny Walsh. Also Sales. Ohio State, also '26.
     제니: 제니 월시. 나도 영업팀. 오하이오 주립대, 나도 26년 졸업.
@@ -238,7 +238,7 @@
     조이: 영업팀 신입이지? 그 커피머신을 거의 3분째 노려보고 있길래.
 
 075. JENNY: Sorry! It has twenty buttons, and none of them say "coffee."
-    제니: 죄송해요! 버튼이 스무 개인데 "커피"라고 써 있는 게 하나도 없어서요.
+    제니: 죄송해요! 버튼이 스무 개인데 "커피"라고 쓰여 있는 게 하나도 없어서요.
 
 076. ZOE: It's the gray one on the bottom. Everybody cries the first week. I'm Zoe, from marketing. Social media and content, which basically means I make granola bars look cool on Instagram.
     조이: 맨 아래 회색 버튼이야. 다들 첫 주엔 울어. 난 조이, 마케팅팀. 소셜미디어랑 콘텐츠 담당이야. 쉽게 말하면 그래놀라 바를 인스타에서 멋있어 보이게 만드는 사람.

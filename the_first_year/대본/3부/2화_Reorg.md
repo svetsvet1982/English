@@ -112,7 +112,7 @@
     제니: 조직도 봤어요. 토드가 디렉터 대행이고요. 그리고 저는 이제 캐롤라인한테 점선 보고가 없어요.
 
 033. CAROLINE: The Fizz launch is finished. The dotted line was for the launch. That part is normal.
-    캐롤라인: 피즈 출시는 끝났잖아요. 점선 보고는 출시 때문이었어요. 그 부분은 정상이에요.
+    캐롤라인: 피즈 출시는 끝났잖아요. 점선 보고는 출시 때문이었어요. 그건 원래 그런 거예요.
 
 034. JENNY: And Todd? After the label? After the post-mortem? You said, "Let me handle it."
     제니: 그럼 토드는요? 라벨 사고 이후에? 사후 회의 이후에? "내가 처리할게요"라고 하셨잖아요.
@@ -193,13 +193,13 @@
     제니: 얼마나요? 이제 저한테 할당량이 있어요?
 
 060. TODD: Ha. You're very direct today. Sure. Let's say... the forty accounts did about three hundred thousand dollars last year. Your quota is five hundred thousand this year.
-    토드: 하. 오늘 아주 직설적이네요. 좋아요. 그러니까… 그 40곳이 작년에 약 30만 달러를 했어요. 올해 제니 할당량은 50만 달러예요.
+    토드: 하. 오늘 아주 직설적이네요. 좋아요. 그러니까… 그 40곳이 작년에 약 30만 달러 매출을 냈어요. 올해 제니 할당량은 50만 달러예요.
 
 061. JENNY: Five hundred thousand? That's sixty-seven percent growth.
     제니: 50만 달러요? 그건 67퍼센트 성장이에요.
 
 062. TODD: You did the math fast.
-    토드: 계산 빠르네.
+    토드: 계산 빠르네요.
 
 063. JENNY: Raj's quota is four percent growth. Kelly's is eleven. Sixty-seven percent is very high. Can I ask how you got that number?
     제니: 라즈 할당량은 4퍼센트 성장이에요. 켈리는 11퍼센트고요. 67퍼센트는 아주 높아요. 그 숫자가 어떻게 나왔는지 여쭤봐도 될까요?
@@ -211,7 +211,7 @@
     제니: 도전 과제랑 할당량은 달라요. 할당량을 못 맞추면 그게 제 평가에 들어가요.
 
 066. TODD: Then don't miss it.
-    토드: 그럼 못 맞추지 마요.
+    토드: 그럼 맞추면 되죠.
 
 067. JENNY: Okay. Todd, I'll try my best. But can we agree on a few things? If I'm going to have this quota, I'll need some support.
     제니: 알겠어요. 토드 씨, 최선을 다할게요. 근데 몇 가지만 합의할 수 있을까요? 이 할당량을 맡으려면 지원이 좀 필요해요.
@@ -262,7 +262,7 @@
     토드: 좋아요. 보내요. 답장할게요.
 
 083. JENNY: Thank you, Todd. One more question. Will we have regular one-on-ones? Like, every week?
-    제니: 감사해요, 토드 씨. 질문 하나 더요. 정기적으로 1:1을 할까요? 매주처럼요?
+    제니: 감사해요, 토드 씨. 질문 하나 더요. 정기적으로 1:1을 할까요? 예를 들면 매주요?
 
 084. TODD: Every two weeks. I'm a director now. My calendar is full.
     토드: 2주에 한 번. 나 이제 디렉터예요. 일정이 꽉 찼어요.
@@ -318,8 +318,8 @@
 101. JENNY: First week of April. I'm writing it down.
     제니: 4월 첫째 주. 적어 둘게요.
 
-102. GARY: Jenny, one more thing. Why are you calling me from your desk at five-thirty? I thought you big-city people went home at five.
-    게리: 제니 씨, 하나 더. 왜 다섯 시 반에 자리에서 전화를 받아요? 대도시 사람들은 다섯 시에 퇴근하는 줄 알았는데.
+102. GARY: Jenny, one more thing. Why are you still at your desk at five-thirty? I thought you big-city people went home at five.
+    게리: 제니 씨, 하나 더. 왜 다섯 시 반까지 자리에 있어요? 대도시 사람들은 다섯 시에 퇴근하는 줄 알았는데.
 
 103. JENNY: It's been a long day. We had a reorg.
     제니: 긴 하루였어요. 조직 개편이 있었거든요.

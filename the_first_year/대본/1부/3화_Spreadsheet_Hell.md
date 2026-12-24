@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Todd, Brandon, Howard, Nina, Mom
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 촉박한 마감, 도움 요청하기, 데이터 정리
-> - 이번 화의 핵심 표현: "by EOD", "first thing Monday", "pivot table", "run the numbers", "sanity check", "ballpark", "I'm stuck on—", "What's the margin?"
+> - 이번 화의 핵심 표현: "first thing Monday", "store by store", "pivot table", "clean the data", "sanity check", "ballpark", "I'm stuck on—", "What's the margin?"
 > - 복선/연결: 수요일마다 품절되는 매장 23곳(→1부 5화 Store Walk) · 하워드의 "What's the margin?"(→2부 5화 Price Point) · 토드가 제니의 분석을 제대로 안 봄(→1부 6화 공 가로채기) · 브랜던의 아버지 햄프턴 별장
 
 ---
@@ -69,7 +69,7 @@
 018. BRANDON: Did Todd just give you homework? On a Friday at five?
     브랜던: 토드가 방금 너한테 숙제 줬어? 금요일 다섯 시에?
 
-019. JENNY: He gave me a store-by-store analysis of Greenway. For Monday morning.
+019. JENNY: He wants a store-by-store analysis of Greenway. For Monday morning.
     제니: 그린웨이 매장별 분석. 월요일 아침까지.
 
 020. BRANDON: Wow. That's actually a big deal. That's the kind of thing Caroline looks at. What did he ask for, exactly? Charts? Rankings?
@@ -202,7 +202,7 @@
     제니: 행. 값. 아, 그 상자들이 그거였구나. 브랜던은 그냥 "상자 안에 끌어다 놓으면 돼"라고만 했어요.
 
 063. HOWARD: That's technically true and completely useless.
-    하워드: 기술적으로는 맞는데 완전히 쓸모없는 설명이네요.
+    하워드: 엄밀히 말하면 맞는데 완전히 쓸모없는 설명이네요.
 
 064. JENNY: Okay, so now I can see every store. Total sales, total orders. And I can sort them from highest to lowest. This is amazing.
     제니: 이제 모든 매장이 보여요. 총 판매량, 총 주문량. 그리고 높은 순에서 낮은 순으로 정렬할 수도 있어요. 대박이에요.
@@ -259,7 +259,7 @@
     하워드: 컵라면은 다 식었네요. 그래도 괜찮은 거래였어요. 집에 가요, 제니. 데이터는 내일도 여기 있어요.
 
 082. NINA: Why are you on the couch with your laptop at eleven a.m. on a Saturday? You look like me after a double shift.
-    니나: 토요일 오전 열한 시에 왜 노트북 들고 소파에 있어? 이틀 연속 근무 끝난 나 같은 얼굴이네.
+    니나: 토요일 오전 열한 시에 왜 노트북 들고 소파에 있어? 연속 두 탕 근무 끝난 나 같은 얼굴이네.
 
 083. JENNY: I'm finishing my analysis. A guy from finance helped me last night. The CFO, actually. He ate cold noodles and taught me how to match socks.
     제니: 분석 마무리하는 중이야. 어젯밤에 재무팀 분이 도와줬어. 사실 CFO야. 식은 컵라면 먹으면서 양말 짝 맞추는 법을 알려 줬어.
@@ -345,7 +345,7 @@
 110. JENNY: Great, actually. Someone taught me. Someone who actually explained what the boxes are for.
     제니: 사실 잘됐어. 누가 가르쳐 줬거든. 상자가 뭐에 쓰이는지 진짜로 설명해 준 사람이.
 
-111. BRANDON: Ouch. Okay, I deserve that. Hey, I made a little analysis of my own this weekend. Just the top twenty Greenway stores. In case Caroline wants a second opinion.
+111. BRANDON: Ouch. Okay, I deserve that. Hey, I did a little analysis of my own this weekend. Just the top twenty Greenway stores. In case Caroline wants a second opinion.
     브랜던: 아야. 그래, 그 말 들어도 싸다. 야, 나도 이번 주말에 간단한 분석 하나 했어. 그린웨이 상위 20개 매장만. 혹시 캐롤라인이 다른 의견도 원할까 봐.
 
 112. JENNY: You did what? You were in the Hamptons.

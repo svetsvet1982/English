@@ -169,19 +169,19 @@
     제니: 우리는 브램블 웍스예요. 밤에 일하는 사람들을 먹여요. 간호사, 청소 직원, 경비원, 창고 직원. 아무도 아무것도 안 파는 새벽 세 시에 깨어 있는 사람들이요.
 
 052. MIA: I saw the video. Marisol. In the ICU. My mom sent it to me. She's a nurse. In Tucson. Night shift. Twenty-two years.
-    미아: 영상 봤어요. 마리솔 씨. 중환자실. 엄마가 보내 줬어요. 엄마가 간호사예요. 투손에서. 야간 근무. 22년 째요.
+    미아: 영상 봤어요. 마리솔 씨. 중환자실. 엄마가 보내 줬어요. 엄마가 간호사예요. 투손에서. 야간 근무. 22년째요.
 
 053. ZOE: Your mom is a night nurse?
     조이: 어머님이 야간 간호사셔?
 
 054. MIA: That's why I applied. When I saw the job posting, it said, "Business Development, Bramble Works. Healthy food for people who work at night." I thought, that's my mom.
-    미아: 그래서 지원했어요. 채용 공고를 봤는데 "신사업 개발팀, 브램블 웍스. 밤에 일하는 사람들을 위한 건강한 음식"이라고 써 있었어요. 그래서 생각했죠. 그거 우리 엄마잖아.
+    미아: 그래서 지원했어요. 채용 공고를 봤는데 "신사업 개발팀, 브램블 웍스. 밤에 일하는 사람들을 위한 건강한 음식"이라고 쓰여 있었어요. 그래서 생각했죠. 그거 우리 엄마잖아.
 
 055. BRANDON: Then you already know more than we did.
     브랜던: 그럼 넌 이미 우리가 알던 것보다 더 많이 알고 있네.
 
 056. JENNY: Brandon's right. Okay. Our rules. There are three. Rule one. Bad news the same day. If something goes wrong, tell me that day. I won't be angry about the problem. Only about hearing it late.
-    제니: 브랜던 말이 맞아요. 좋아요. 우리 규칙. 세 개예요. 규칙 하나. 나쁜 소식은 그날. 뭔가 잘못되면 그날 말해 줘요. 문제 때문에 화내진 않아요. 늦게 들으면 그때만요.
+    제니: 브랜던 말이 맞아요. 좋아요. 우리 규칙. 세 개예요. 규칙 하나. 나쁜 소식은 그날. 뭔가 잘못되면 그날 말해 줘요. 문제 때문에 화내진 않아요. 늦게 들었을 때만 화내요.
 
 057. MIA: Bad news the same day.
     미아: 나쁜 소식은 그날.
@@ -199,7 +199,7 @@
     미아: 우리 엄마요? 우리 엄마한테 물어보고 싶으세요?
 
 062. JENNY: Tucson is on our waitlist. Banner Hospital emailed us in August. If your mom would talk to us someday, I'd love to listen.
-    제니: 투손이 우리 대기 명단에 있어요. 8월에 그곳 병원에서 메일이 왔어요. 언젠가 어머님이 저희랑 얘기해 주신다면 정말 듣고 싶어요.
+    제니: 투손이 우리 대기 명단에 있어요. 8월에 배너 병원에서 메일이 왔어요. 언젠가 어머님이 저희랑 얘기해 주신다면 정말 듣고 싶어요.
 
 063. MIA: She'd love that. Nobody ever asks her anything. That's what she always says.
     미아: 엄마가 엄청 좋아하실 거예요. 아무도 엄마한테 뭘 안 물어본대요. 엄마가 항상 그렇게 말해요.
@@ -349,7 +349,7 @@
     제니: 창고는 절대 안 잊어요. 금요일에 미아 데려갈게요. 루스 씨 만나러요. 엠파나다 들고요.
 
 112. FRANK: Good. Make sure she gets her hands dirty.
-    프랭크: 좋아. 꼭 손에 흙 묻히게 해.
+    프랭크: 좋아. 꼭 직접 손 더럽혀 가며 해 보게 해.
 
 113. JENNY: Mia. It's six o'clock. Go home. Seriously. You did great today.
     제니: 미아. 여섯 시예요. 집에 가요. 진심으로요. 오늘 잘했어요.
@@ -367,7 +367,7 @@
     미아: 그래놀라 바 세 개 먹었어요. 탕비실에 공짜로 있더라고요.
 
 118. JENNY: Three granola bars is not dinner. Go eat something real. That's what my mom would say. And Mia? Listen more than you talk. And when it's your turn, say it short. You'll be fine.
-    제니: 그래놀라 바 세 개는 저녁이 아니에요. 가서 제대로 된 거 먹어요. 우리 엄마라면 그렇게 말했을 거예요. 그리고 미아? 말하는 것보다 더 많이 들어요. 그리고 미아 차례가 오면 짧게 말해요. 괜찮을 거예요.
+    제니: 그래놀라 바 세 개는 저녁이 아니에요. 가서 제대로 된 거 먹어요. 우리 엄마라면 그렇게 말할 거예요. 그리고 미아? 말하는 것보다 더 많이 들어요. 그리고 미아 차례가 오면 짧게 말해요. 괜찮을 거예요.
 
 119. MOM: Jenny! One year! How was it? Your first day as a manager? Did you eat?
     엄마: 제니! 1년! 어땠어? 매니저로서 첫날? 밥은 먹었니?

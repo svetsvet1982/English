@@ -45,7 +45,7 @@
 010. JENNY: Oh my God. You're the coffee machine. You're the spaceship.
     제니: 세상에. 커피머신이네. 우주선이네.
 
-011. ZOE: "Would you like oat foam?" I made the touch screen out of a pizza box. And look at you! "Reply All." We're a couple's costume, and we didn't even plan it.
+011. ZOE: "Would you like oat foam?" I made the touch screen out of a pizza box. And look at you! "Reply All." We're a couples costume, and we didn't even plan it.
     조이: "오트 폼 원하세요?" 터치스크린은 피자 상자로 만들었어. 그리고 너 좀 봐! "전체 회신." 우리 계획도 안 했는데 커플 의상이네.
 
 012. JENNY: We're the spaceship email. The whole story.
@@ -342,14 +342,14 @@
 109. JENNY: He can have the costume. I have the story.
     제니: 의상은 가져가라고 해요. 저한텐 이야기가 있으니까요.
 
-110. CAROLINE: Congratulations. The prize is a fifty-dollar gift card for the Greek bakery near your train. Somebody told me you live in Astoria.
+110. CAROLINE: Congratulations. The prize is a fifty-dollar gift card for the Greek bakery near your stop. Somebody told me you live in Astoria.
     캐롤라인: 축하해요. 상품은 제니 씨 지하철역 근처 그리스 빵집 50달러짜리 기프트 카드예요. 누가 그러는데 아스토리아 산다면서요.
 
 111. JENNY: Thank you, Caroline. Who told you?
     제니: 감사해요, 캐롤라인. 누가 그래요?
 
-112. CAROLINE: Frank. He called me on Tuesday. He's never called me about a coordinator before. He said you came out to Secaucus and owned a mistake. In person.
-    캐롤라인: 프랭크요. 화요일에 나한테 전화했어요. 코디네이터 얘기로 전화한 건 처음이에요. 제니 씨가 세컨커스까지 와서 실수를 인정했대요. 직접.
+112. CAROLINE: Frank. He called me on Tuesday. He's never called me about a coordinator before. He said you came out to Secaucus and owned her mistake. In person.
+    캐롤라인: 프랭크요. 화요일에 나한테 전화했어요. 코디네이터 얘기로 전화한 건 처음이에요. 제니 씨가 시코커스까지 와서 실수를 인정했대요. 직접.
 
 113. JENNY: It was my mistake. An old SKU number.
     제니: 제 실수였어요. 예전 SKU 번호요.
@@ -372,7 +372,7 @@
 119. JENNY: Yes?
     제니: 네?
 
-120. CAROLINE: Don't let it go to your head. A good Halloween doesn't pass probation. Your ninety-day review is in five weeks. Bottom line: keep earning it.
+120. CAROLINE: Don't let it go to your head. A good Halloween won't get you through probation. Your ninety-day review is in five weeks. Bottom line: keep earning it.
     캐롤라인: 우쭐해하지 말아요. 핼러윈 잘 보냈다고 수습 통과하는 거 아니에요. 90일 평가가 5주 남았어요. 결론은, 계속 증명해요.
 
 ---

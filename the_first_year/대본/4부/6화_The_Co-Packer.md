@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 6화 · 입사 44주차 · 서사 기능: 첫 공급업체 협상
-> - 배경: 프랭크의 차(화요일 오전, 세컨커스 → 펜실베이니아 앨런타운, I-78 도로) → 키스톤 비버리지 회의실(오전 11시) → 생산 라인 견학 → 회의실(협상 재개) → 귀갓길 차 안(하워드와 통화). 2027년 7월 6일 화요일.
+> - 배경: 프랭크의 차(화요일 오전, 시코커스 → 펜실베이니아 앨런타운, I-78 도로) → 키스톤 비버리지 회의실(오전 11시) → 생산 라인 견학 → 회의실(협상 재개) → 귀갓길 차 안(하워드와 통화). 2027년 7월 6일 화요일.
 > - 등장인물: Jenny, Frank, Evan, Ray Novak, Hank Ostrowski(키스톤 비버리지 사장, 단역), Howard(전화)
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 공급업체 협상 준비, 최소주문수량 협상, 거절할 준비하기, 조건 맞바꾸기
 > - 이번 화의 핵심 표현: "MOQ (minimum order quantity)", "leverage", "walk away", "meet in the middle", "What would it take to—?", "setup cost", "terms", "shelf life", "right of first refusal"
-> - 복선/연결: 눈 오던 날 제니가 마감 전에 전화한 일을 레이가 기억(2부 7화) · 키스톤의 화요일 유휴 라인 · 글로리아 서명 시 연간 물량 우선권 — 60일 조건(→4부 7화, 10화) · 팩당 원가 2.85달러, 마진 48% · 에반이 협상을 지켜보며 배움
+> - 복선/연결: 눈 오던 날 제니가 마감 전에 전화한 일을 레이가 기억(2부 7화) · 키스톤의 화요일 유휴 라인 · 글로리아 서명 시 연간 물량 우선권 — 60일 조건(→4부 7화, 10화) · 팩당 원가 2.85달러(세팅 비용 포함 2.95달러), 마진 약 46% · 에반이 협상을 지켜보며 배움
 
 ---
 
@@ -51,7 +51,7 @@
 012. FRANK: And how long do the packs last? Before they go bad?
     프랭크: 그럼 팩은 얼마나 가? 상하기 전에?
 
-013. JENNY: The bars have a shelf life of six months. Fizz is nine months. So in seven months, some of the bars would expire before anyone eats them.
+013. JENNY: The bars have a shelf life of six months. Fizz is nine months. So in seven months, some of the bars would expire before anyone could eat them.
     제니: 바는 유통기한이 6개월이에요. 피즈는 9개월이고요. 그러니까 7개월이면 바 일부는 누가 먹기도 전에 유통기한이 지나요.
 
 014. FRANK: And how much money is fifty thousand packs?
@@ -76,7 +76,7 @@
     프랭크: 레이가 "5만 아니면 안 돼요"라고 하면, 네 계획은 뭐야? 계획이 없으면 뭐든 승낙하게 돼. 겁나니까.
 
 021. JENNY: Then we keep packing by hand. And we hire two temporary workers for Secaucus. Luz said her cousin is looking for work. It would cost about thirty-five cents per pack.
-    제니: 그럼 계속 손으로 조립해요. 그리고 세컨커스에 임시직 두 명을 고용하고요. 루스 씨가 사촌이 일자리를 찾고 있대요. 팩당 약 35센트 들 거예요.
+    제니: 그럼 계속 손으로 조립해요. 그리고 시코커스에 임시직 두 명을 고용하고요. 루스 씨가 사촌이 일자리를 찾고 있대요. 팩당 약 35센트 들 거예요.
 
 022. FRANK: Good. That's your walk-away. If Keystone's deal is worse than that, you walk away. You stand up, you say thank you, and you leave.
     프랭크: 좋아. 그게 네 퇴장 기준이야. 키스톤 조건이 그것보다 나쁘면 일어서는 거야. 일어나서, 고맙다고 하고, 나가는 거지.
@@ -133,7 +133,7 @@
     레이: "선생님." 마음에 드네. 제니 씨, 행크 오스트로프스키를 소개할게요. 키스톤 사장이에요. 1962년에 아버님이 세우셨어요.
 
 040. HANK: Jenny Walsh. Ray talks about you. In January, during the snowstorm, you called him back early. Before the deadline. He told me that three times.
-    행크: 제니 월시. 레이가 당신 얘기를 해요. 1월 눈폭풍 때 마감 전에 다시 전화해 줬다면서요. 나한테 세 번이나 말했어요.
+    행크: 제니 월시. 레이가 제니 씨 얘기를 해요. 1월 눈폭풍 때 마감 전에 다시 전화해 줬다면서요. 나한테 세 번이나 말했어요.
 
 041. JENNY: Ray needed an answer by five. I didn't want him to wait.
     제니: 레이 씨가 다섯 시까지 답이 필요했잖아요. 기다리게 하고 싶지 않았어요.
@@ -166,7 +166,7 @@
     행크: 그래서 뭐가 필요해요?
 
 051. JENNY: We need about seven thousand two hundred packs a month right now. Each pack has a bar, a can of Fizz, and a bag of nuts. In a sealed, labeled bag.
-    제니: 지금은 한 달에 약 7,200팩이 필요해요. 팩마다 바 하나, 피즈 한 캔, 견과류 한 봉지. 밀봉하고 라벨 붙인 봉지에요.
+    제니: 지금은 한 달에 약 7,200팩이 필요해요. 팩마다 바 하나, 피즈 한 캔, 견과류 한 봉지. 밀봉하고 라벨 붙인 봉지에 담아서요.
 
 052. RAY: Seven thousand two hundred. And our MOQ is fifty thousand.
     레이: 7,200개. 그리고 우리 MOQ는 5만 개예요.
@@ -190,7 +190,7 @@
     제니: …
 
 059. HANK: Okay. Look. Maybe we could do forty thousand. Just this once. If you pay the full setup cost.
-    행크: 좋아요. 이봐요. 4만 개까진 해 볼 수도 있어요. 이번 한 번만. 세팅 비용을 전부 내면.
+    행크: 좋아요. 있잖아요. 4만 개까진 해 볼 수도 있어요. 이번 한 번만. 세팅 비용을 전부 내면.
 
 060. EVAN: She didn't say anything for five seconds. And he went down ten thousand.
     에반: 5초 동안 아무 말도 안 했는데. 만 개나 내려갔어요.
@@ -271,13 +271,13 @@
     행크: 그럼 병원들이 서명 안 하면요?
 
 086. JENNY: Then we go back to packing by hand in Secaucus, and you've lost nothing. Your line was sitting there anyway.
-    제니: 그럼 우린 세컨커스에서 다시 손으로 조립하고, 그쪽은 잃은 게 없어요. 어차피 라인이 놀고 있었으니까요.
+    제니: 그럼 우린 시코커스에서 다시 손으로 조립하고, 그쪽은 잃은 게 없어요. 어차피 라인이 놀고 있었으니까요.
 
 087. HANK: Twenty-five cents is too low.
     행크: 25센트는 너무 낮아요.
 
 088. JENNY: Then I understand. Thank you for your time, Hank. This was really helpful. We'll keep packing by hand for now. Frank, Evan, should we go?
-    제니: 그럼 이해해요. 시간 내 주셔서 감사해요, 행크 씨. 정말 도움이 됐어요. 당분간은 계속 손으로 조립할게요. 프랭크, 에반, 갈까요?
+    제니: 그렇다면 어쩔 수 없죠. 시간 내 주셔서 감사해요, 행크 씨. 정말 도움이 됐어요. 당분간은 계속 손으로 조립할게요. 프랭크, 에반, 갈까요?
 
 089. EVAN: We're leaving?
     에반: 가는 거예요?
@@ -310,7 +310,7 @@
     제니: 60일. 공정하네요. 오늘 서면으로 보내 드릴게요.
 
 099. HANK: In writing. Ray said you'd say that.
-    행크: 서면으로. 레이가 당신이 그렇게 말할 거라고 했어요.
+    행크: 서면으로. 레이가 제니 씨가 그렇게 말할 거라고 했어요.
 
 100. RAY: She always says that.
     레이: 항상 그렇게 말해요.
@@ -333,7 +333,7 @@
 106. FRANK: I taught you the words. You did the hard part. You asked what they needed before you said what you needed. Most people never do that.
     프랭크: 난 말을 가르쳐 줬을 뿐이야. 어려운 건 네가 했어. 네가 뭐가 필요한지 말하기 전에 그쪽이 뭐가 필요한지 물어봤잖아. 대부분은 절대 그렇게 안 해.
 
-107. EVAN: Were you really going to leave? If he didn't say wait?
+107. EVAN: Were you really going to leave? If he hadn't said wait?
     에반: 진짜로 나가려고 했어요? 행크 씨가 잠깐 기다리라고 안 했으면요?
 
 108. JENNY: Really. Luz's cousin is starting on Friday either way. We'd be fine.

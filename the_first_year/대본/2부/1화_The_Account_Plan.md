@@ -67,7 +67,7 @@
     제니: 6개월이요. 그러니까 3월 1일은 목표가 아니라 마감이네요.
 
 018. CAROLINE: It's a wall. We don't move it. Everything else moves around it. Todd, tell everyone where we are with Greenway.
-    캐롤라인: 벽이에요. 우린 그걸 못 옮겨요. 나머지가 다 그 주변으로 움직이는 거예요. 토드, 그린웨이랑 어디까지 왔는지 다들한테 말해 줘요.
+    캐롤라인: 벽이에요. 우린 그걸 못 옮겨요. 나머지가 다 그 주변으로 움직이는 거예요. 토드, 그린웨이랑 어디까지 왔는지 모두한테 설명해 줘요.
 
 019. TODD: Sure. So, Patty knows Fizz is coming. She's interested, but she hasn't said yes. We have a meeting at Greenway's office in Paramus on January twenty-first. That's the big sell-in meeting.
     토드: 네. 패티는 피즈가 나온다는 걸 알아요. 관심은 있는데, 아직 승낙은 안 했어요. 1월 21일에 파라머스 그린웨이 사무실에서 미팅이 있어요. 그게 큰 입점 미팅이에요.
@@ -118,10 +118,10 @@
     프랭크: 듣고 있어, 꼬마야. 말해.
 
 035. JENNY: If the cans need to be in the stores on March first, when do they need to leave Secaucus?
-    제니: 캔이 3월 1일에 매장에 있어야 하면, 세컨커스에서 언제 출발해야 해요?
+    제니: 캔이 3월 1일에 매장에 있어야 하면, 시코커스에서 언제 출발해야 해요?
 
 036. FRANK: Greenway wants new products in their own warehouse one week before a reset. Then they send them out to the stores. So our trucks leave Secaucus on February twentieth. Latest.
-    프랭크: 그린웨이는 개편 일주일 전에 신제품이 자기네 창고에 들어와 있길 원해. 그다음에 매장으로 보내지. 그러니까 우리 트럭은 2월 20일에 세컨커스를 떠나야 해. 늦어도.
+    프랭크: 그린웨이는 개편 일주일 전에 신제품이 자기네 창고에 들어와 있길 원해. 그다음에 매장으로 보내지. 그러니까 우리 트럭은 2월 20일에 시코커스를 떠나야 해. 늦어도.
 
 037. JENNY: February twentieth. Trucks leave. Owner: Frank. And before that?
     제니: 2월 20일. 트럭 출발. 담당자: 프랭크. 그 전엔요?
@@ -136,7 +136,7 @@
     프랭크: 항상 뭔가 잘못되니까. 트럭이 고장 나. 눈이 와. 누가 라벨을 잘못 인쇄해. 여유 기간은 네 목숨을 구해 주는 일주일이야.
 
 041. JENNY: February thirteenth. Cans arrive in Secaucus. And before that, Keystone has to make them. How long does that take?
-    제니: 2월 13일. 캔 세컨커스 도착. 그 전엔 키스톤이 만들어야 하죠. 그건 얼마나 걸려요?
+    제니: 2월 13일. 캔 시코커스 도착. 그 전엔 키스톤이 만들어야 하죠. 그건 얼마나 걸려요?
 
 042. FRANK: Production takes about two weeks. But they can't start until they have the empty cans. The empty cans are printed by a can company in Ohio, actually. Your home state.
     프랭크: 생산은 2주 정도 걸려. 근데 빈 캔이 있어야 시작할 수 있어. 빈 캔은 사실 오하이오에 있는 캔 회사에서 인쇄해. 너네 고향이지.
@@ -178,7 +178,7 @@
     제니: 여유가 없으니까요. 라벨이 하루만 늦어도 캔이 늦고, 생산이 늦고, 트럭이 늦고, 3월 1일을 놓쳐요. 첫 번째 도미노예요.
 
 055. CAROLINE: Good. That's exactly how I want you to think.
-    캐롤라인: 좋아요. 딱 그렇게 생각하길 원했어요.
+    캐롤라인: 좋아요. 내가 바라는 게 딱 그런 사고방식이에요.
 
 056. ZOE: Can I jump in? Social media launch. We need product photos by February first, so we can start posting two weeks before the shelves. Owner: me.
     조이: 잠깐 끼어들어도 될까요? 소셜미디어 출시요. 2월 1일까지 제품 사진이 필요해요. 그래야 진열 2주 전부터 게시를 시작할 수 있어요. 담당자: 저요.
@@ -276,7 +276,7 @@
 087. JENNY: Nothing! Sorry. Nothing. Okay. What does a buyer need to see?
     제니: 아무것도 아니에요! 죄송해요. 아무것도. 자. 바이어는 뭘 봐야 해요?
 
-088. OWEN: From my experience? Three things. Why customers will buy it. How much money Greenway will make. And what Bramble will do to help it sell. Ads, demos, promotions. All on one page.
+088. OWEN: In my experience? Three things. Why customers will buy it. How much money Greenway will make. And what Bramble will do to help it sell. Ads, demos, promotions. All on one page.
     오웬: 제 경험상요? 세 가지요. 소비자가 왜 살 건지. 그린웨이가 얼마나 벌 건지. 그리고 브램블이 잘 팔리게 뭘 도울 건지. 광고, 시식, 판촉. 전부 한 장에.
 
 089. JENNY: One page. Everyone in this company loves one page.
@@ -310,7 +310,7 @@
     오웬: 일주일 여유라. 운영팀 사람이랑 얘기했구나.
 
 099. JENNY: Frank. In Secaucus. He says the buffer is the week that saves your life.
-    제니: 프랭크요. 세컨커스에 계세요. 여유 기간은 목숨을 구해 주는 일주일이래요.
+    제니: 프랭크요. 시코커스에 계세요. 여유 기간은 목숨을 구해 주는 일주일이래요.
 
 100. OWEN: Frank is right. Okay. First draft before Christmas, December twenty-second. Then a round of revisions in early January. Final by the fourteenth. Does that work?
     오웬: 프랭크 씨 말이 맞아요. 좋아요. 초안은 크리스마스 전 12월 22일. 그다음 1월 초에 한 차례 수정. 최종본은 14일. 괜찮아요?
@@ -340,7 +340,7 @@
     오웬: 보통은 그 정도면 충분해요. 대부분의 고객은 5분 만에 짜증 나게 하거든요.
 
 109. MOM: Jenny! You sound like you're in a tunnel. Are you on the train? Did you eat?
-    엄마: 제니! 터널에 있는 것 같은 소리다. 지하철이야? 밥은 먹었니?
+    엄마: 제니! 목소리가 꼭 터널 안에 있는 것 같네. 지하철이야? 밥은 먹었니?
 
 110. JENNY: I'm on the N train, Mom. I had a sandwich at my desk. I'm building a timeline for the new product.
     제니: N 트레인이야, 엄마. 자리에서 샌드위치 먹었어. 신제품 일정표 만드는 중이야.
@@ -354,7 +354,7 @@
 113. MOM: Like Thanksgiving dinner. If the turkey goes in late, everything is late. The potatoes, the pie, everything.
     엄마: 추수감사절 저녁 같네. 칠면조가 늦게 들어가면 다 늦어. 감자, 파이, 전부.
 
-114. JENNY: Exactly like Thanksgiving dinner, Mom. The turkey is a label. And it has to go in the oven by January eighth.
+114. JENNY: Exactly like Thanksgiving dinner, Mom. The turkey is the label. And it has to go in the oven by January eighth.
     제니: 딱 추수감사절 저녁이야, 엄마. 칠면조가 라벨이고. 1월 8일까지 오븐에 들어가야 해.
 
 115. MOM: I have no idea what that means. But it sounds important. Are you coming home for Christmas? Your father keeps asking.
@@ -372,8 +372,8 @@
 119. MOM: He's okay. There's some news from his company. He wants to tell you himself. At Christmas. Don't worry about it now. Just eat.
     엄마: 괜찮아. 회사에서 무슨 소식이 좀 있어. 아빠가 직접 말하고 싶대. 크리스마스에. 지금은 걱정하지 마. 그냥 밥 먹어.
 
-120. JENNY: Okay, Mom. I'll eat. Twelve weeks until March first. Okay. I can do this.
-    제니: 알았어, 엄마. 먹을게. 3월 1일까지 12주. 좋아. 할 수 있어.
+120. JENNY: Okay, Mom. I'll eat. Eleven weeks until March first. Okay. I can do this.
+    제니: 알았어, 엄마. 먹을게. 3월 1일까지 11주. 좋아. 할 수 있어.
 
 ---
 

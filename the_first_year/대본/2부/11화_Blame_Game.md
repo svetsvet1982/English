@@ -67,7 +67,7 @@
     제니: 빈틈이라고 했지, 근본 원인이라고는 안 했어요.
 
 018. TODD: Let me finish. The timeline is supposed to protect us from exactly this kind of thing. If the timeline had said "legal approves final file," Lauren would have sent it to legal. And we wouldn't be here.
-    토드: 끝까지 들어요. 일정표는 바로 이런 일에서 우리를 지켜 주라고 있는 거예요. 일정표에 "법무팀이 최종 파일 승인"이라고 써 있었으면, 로런이 법무팀에 보냈을 거예요. 그럼 우리가 여기 있지도 않겠죠.
+    토드: 끝까지 들어요. 일정표는 바로 이런 일에서 우리를 지켜 주라고 있는 거예요. 일정표에 "법무팀이 최종 파일 승인"이라고 쓰여 있었으면, 로런이 법무팀에 보냈을 거예요. 그럼 우리가 여기 있지도 않겠죠.
 
 019. TODD: So, in my opinion, the lesson learned is about project management. We gave a big launch timeline to a coordinator who's been here five months. That's a lot of responsibility. Maybe too much.
     토드: 그러니까 제 생각에 교훈은 프로젝트 관리에 관한 거예요. 입사 5개월 된 코디네이터한테 큰 출시 일정을 맡겼잖아요. 책임이 크죠. 너무 컸을 수도 있고요.
@@ -103,16 +103,16 @@
     토드: 그건 제니 버전이죠.
 
 030. JENNY: At ten fifty-two, I told Caroline. And the first thing I said was that I had talked to Todd first.
-    제니: 10시 52분에 캐롤라인한테 말씀드렸어요. 그리고 제일 먼저 토드랑 먼저 얘기했다고 했어요.
+    제니: 10시 52분에 캐롤라인한테 말씀드렸어요. 그리고 첫마디가 토드랑 먼저 얘기했다는 거였어요.
 
 031. CAROLINE: That's correct. Those were her first words after "bottom line."
     캐롤라인: 맞아요. "결론은" 다음에 한 첫마디가 그거였어요.
 
 032. TODD: Okay, but there was no one else in the stairwell. It's her word against mine.
-    토드: 그래요, 근데 비상계단엔 아무도 없었잖아요. 제니 말이랑 내 말이 다를 뿐이에요.
+    토드: 그래요, 근데 비상계단엔 아무도 없었잖아요. 제니 말 대 내 말일 뿐이에요.
 
 033. FRANK: Can I say something? From Secaucus?
-    프랭크: 나 한마디 해도 돼? 세컨커스에서?
+    프랭크: 나 한마디 해도 돼? 시코커스에서?
 
 034. LAUREN: Go ahead, Frank.
     로런: 말씀하세요, 프랭크.
@@ -121,9 +121,9 @@
     프랭크: 2월 5일 10시 55분에 제니가 캐롤라인 사무실에서 나한테 전화했어. 캐롤라인도 통화에 있었고. 그다음에 내가 11시 반에 스티커 얘기로 토드한테 전화했지.
 
 036. FRANK: And Todd said, and I wrote it down because it surprised me, "I told her not to make it a big thing." Those were his exact words.
-    프랭크: 그랬더니 토드가 이렇게 말했어. 놀라서 적어 뒀어. "크게 만들지 말라고 했는데." 정확히 그렇게 말했어.
+    프랭크: 그랬더니 토드가 이렇게 말했어. 놀라서 적어 뒀어. "일 크게 만들지 말라고 했는데." 정확히 그렇게 말했어.
 
-037. TODD: Frank, that was out of context.
+037. TODD: Frank, that was taken out of context.
     토드: 프랭크, 그건 맥락 없이 떼어 낸 말이에요.
 
 038. FRANK: I'm sixty-one years old, Todd. I know context.
@@ -294,7 +294,7 @@
 093. JENNY: "Did you close anything big?"
     제니: "뭐 큰 거 성사시켰니?"
 
-094. BRANDON: No. He said, "In thirty years, I never once stayed up all night with my CFO. Your company sounds better than mine." That's the nicest thing he's ever said to me.
+094. BRANDON: No. He said, "In thirty years, I've never once stayed up all night with my CFO. Your company sounds better than mine." That's the nicest thing he's ever said to me.
     브랜던: 아니. "30년 동안 우리 CFO랑 밤새 일해 본 적이 한 번도 없다. 네 회사가 내 회사보다 나아 보이는구나"라고 하셨어. 지금까지 아빠가 나한테 해 준 말 중에 제일 좋은 말이야.
 
 095. JENNY: That's a really good thing to hear.
@@ -354,11 +354,11 @@
 113. REGGIE: You told a buyer about my grandmother?
     레지: 바이어한테 우리 할머니 얘기를 했어요?
 
-114. JENNY: He loved it. He said it was the best description he heard all day.
+114. JENNY: He loved it. He said it was the best description he'd heard all day.
     제니: 엄청 좋아했어요. 하루 종일 들은 설명 중에 최고였대요.
 
 115. REGGIE: Well. My grandmother would be very proud. She sold ginger beer on the street in Kingston for forty years. She always said the best things are made for tired people.
-    레지: 이런. 우리 할머니가 엄청 자랑스러워하시겠네. 킹스턴 길거리에서 40년 동안 진저 비어를 파셨거든요. 최고의 물건은 지친 사람들을 위해 만들어진다고 늘 말씀하셨어요.
+    레지: 아이고. 우리 할머니가 엄청 자랑스러워하시겠네. 킹스턴 길거리에서 40년 동안 진저 비어를 파셨거든요. 최고의 물건은 지친 사람들을 위해 만들어진다고 늘 말씀하셨어요.
 
 116. JENNY: For tired people?
     제니: 지친 사람들을 위해서요?

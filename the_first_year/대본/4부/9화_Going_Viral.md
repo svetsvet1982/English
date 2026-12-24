@@ -127,7 +127,7 @@
     제니: 그러셨죠. 지금 우리가 할 수 있는 최악은 과하게 약속하고 덜 해 주는 거예요. 많이 약속하고 조금 해 주는 거요. 브랜던, 병원 63곳한텐 뭐라고 해야 해?
 
 038. BRANDON: We make a waitlist. A list of hospitals that want us, in order. We tell them the truth. "We're in a pilot with three hospitals right now. We'll know more in September. You're on the list. We'll contact you first when we're ready."
-    브랜던: 대기 명단을 만들어. 우리를 원하는 병원 목록, 순서대로. 사실대로 말하는 거야. "지금은 병원 세 곳과 시범 사업 중입니다. 9월에 더 알게 됩니다. 명단에 올려 두었습니다. 준비되면 가장 먼저 연락드리겠습니다."
+    브랜던: 대기 명단을 만들어. 우리를 원하는 병원 목록, 순서대로. 사실대로 말하는 거야. "지금은 병원 세 곳과 시범 사업 중입니다. 9월이면 더 자세히 알 수 있습니다. 명단에 올려 두었습니다. 준비되면 가장 먼저 연락드리겠습니다."
 
 039. JENNY: Good. That's honest. And it doesn't promise a date. Evan, can you build the waitlist? In the tracker? Hospital name, state, number of night staff, contact person, date they emailed.
     제니: 좋아. 솔직하고. 날짜를 약속하지도 않고. 에반, 대기 명단 만들어 줄래요? 추적표에요. 병원 이름, 주, 야간 직원 수, 담당자, 메일 보낸 날짜.
@@ -139,7 +139,7 @@
     제니: 그리고 조이, 소셜미디어. 뭐라고 해요?
 
 042. ZOE: We get ahead of the story. That means we speak first, before people make up their own version. One short post. From Bramble. Today. Honest and warm.
-    조이: 이야기를 앞서가야 해. 사람들이 자기들 버전을 지어내기 전에 우리가 먼저 말하는 거야. 짧은 게시물 하나. 브램블 이름으로. 오늘. 솔직하고 따뜻하게.
+    조이: 우리가 먼저 치고 나가야 해. 사람들이 자기들 버전을 지어내기 전에 우리가 먼저 말하는 거야. 짧은 게시물 하나. 브램블 이름으로. 오늘. 솔직하고 따뜻하게.
 
 043. JENNY: Can you write a draft? I'll read it. Then we take it to Caroline and Maggie.
     제니: 초안 써 줄래요? 제가 읽을게요. 그다음에 캐롤라인이랑 매기 대표님한테 가져가요.
@@ -175,7 +175,7 @@
     글로리아: 우리 간호사를 지키려고 전화한 거예요?
 
 054. JENNY: She's the reason sixty-three hospitals emailed us. I don't want her to pay for that.
-    제니: 병원 63곳이 우리한테 메일을 보낸 게 그분 덕분이에요. 그분이 그 대가를 치르길 원하지 않아요.
+    제니: 병원 63곳이 우리한테 메일을 보낸 게 그분 덕분이에요. 그것 때문에 그분이 곤란해지는 건 원치 않아요.
 
 055. GLORIA: Don't worry about Marisol. Our policy says staff can film in break rooms if there are no patients in the video. There were no patients. Only a cooler and a tired nurse. I already told communications to leave her alone.
     글로리아: 마리솔은 걱정 마요. 우리 규정상 영상에 환자가 없으면 직원이 휴게실에서 촬영할 수 있어요. 환자는 없었어요. 냉장고랑 지친 간호사뿐이었죠. 홍보팀엔 이미 마리솔을 건드리지 말라고 했어요.
@@ -214,19 +214,19 @@
     매기: 읽어 줘요.
 
 067. ZOE: "To every night-shift worker who watched Marisol's video: thank you. We see you. Bramble Works is a small pilot in three Mercy Hill hospitals in New York. We're not available anywhere else yet. We don't want to promise what we can't deliver."
-    조이: "마리솔 씨의 영상을 본 모든 야간 근무자 여러분께: 감사합니다. 여러분을 보고 있습니다. 브램블 웍스는 뉴욕 머시 힐 병원 세 곳에서 진행 중인 작은 시범 사업입니다. 아직 다른 곳에선 이용하실 수 없습니다. 지킬 수 없는 약속은 하고 싶지 않습니다."
+    조이: "마리솔 씨의 영상을 본 모든 야간 근무자 여러분께: 감사합니다. 여러분의 수고를 알고 있습니다. 브램블 웍스는 뉴욕 머시 힐 병원 세 곳에서 진행 중인 작은 시범 사업입니다. 아직 다른 곳에선 이용하실 수 없습니다. 지킬 수 없는 약속은 하고 싶지 않습니다."
 
 068. ZOE: "If you'd like Bramble Works at your workplace, ask your manager to join our waitlist. We'll share more in September. Until then, take care of yourselves. Eat something. You deserve it. With love, from a small family company in New York."
-    조이: "여러분의 직장에 브램블 웍스가 오길 원하시면 관리자분께 대기 명단에 등록해 달라고 해 주세요. 9월에 더 알려 드리겠습니다. 그때까지 몸 잘 챙기세요. 뭐 좀 드세요. 그럴 자격이 있으세요. 뉴욕의 작은 가족 회사가 사랑을 담아."
+    조이: "여러분의 직장에 브램블 웍스가 오길 원하시면 관리자분께 대기 명단에 등록해 달라고 해 주세요. 9월에 더 알려 드리겠습니다. 그때까지 몸 잘 챙기세요. 뭐 좀 드세요. 충분히 그러실 만합니다. 뉴욕의 작은 가족 회사가 사랑을 담아."
 
 069. MAGGIE: "We don't want to promise what we can't deliver."
     매기: "지킬 수 없는 약속은 하고 싶지 않습니다."
 
 070. CAROLINE: That line will make some people angry. They want it now.
-    캐롤라인: 그 문장은 어떤 사람들을 화나게 할 거예요. 지금 당장 원하니까요.
+    캐롤라인: 그 문장 보고 화내는 사람도 있을 거예요. 지금 당장 원하니까요.
 
 071. JENNY: Some people will be angry today. But if we promise and fail, everyone will be angry in October. I'd rather be honest now than sorry later.
-    제니: 오늘은 어떤 사람들이 화를 내겠죠. 근데 약속하고 실패하면 10월엔 모두가 화를 낼 거예요. 나중에 미안해하느니 지금 솔직한 게 나아요.
+    제니: 오늘은 화내는 사람도 있겠죠. 근데 약속하고 실패하면 10월엔 모두가 화를 낼 거예요. 나중에 미안해하느니 지금 솔직한 게 나아요.
 
 072. MAGGIE: What does Frank say?
     매기: 프랭크는 뭐래요?
@@ -358,7 +358,7 @@
     에반: 페르닐보다 나은 건 없죠. 근데 거의 비슷해요.
 
 115. BRANDON: Walsh. Today, you didn't do anyone's work. I noticed. You asked questions, you made the rules, and then you let us do our parts.
-    브랜던: 월시. 오늘 넌 아무 일도 대신 안 했어. 알아챘어. 질문하고, 규칙 만들고, 그다음엔 우리가 각자 할 일을 하게 놔뒀어.
+    브랜던: 월시. 오늘 넌 누구 일도 대신 안 했어. 알아챘어. 질문하고, 규칙 만들고, 그다음엔 우리가 각자 할 일을 하게 놔뒀어.
 
 116. JENNY: You read four hundred and twelve emails before I woke up. I didn't need to do anything.
     제니: 넌 내가 일어나기도 전에 메일 412통을 읽었잖아. 내가 할 게 없었어.
@@ -369,11 +369,11 @@
 118. ZOE: Okay. Group chat. "Save Jenny from Jenny." Nina just texted. "Is Jenny home yet?"
     조이: 좋아. 단톡방. "제니로부터 제니 구하기." 니나가 방금 문자했어. "제니 아직 집에 안 왔어?"
 
-119. JENNY: Tell her I'm on the N train in twenty minutes.
+119. JENNY: Tell her I'll be on the N train in twenty minutes.
     제니: 20분 뒤에 N 트레인 탄다고 해 줘요.
 
 120. ZOE: And Owen says, "Tell her three million people watched the video. And I'm still the only one who painted her." Okay. Go home, manager.
-    조이: 그리고 오웬이 "300만 명이 영상을 봤다고 전해 줘요. 근데 제니를 그린 사람은 아직 나뿐이라고"래. 좋아. 집에 가, 매니저.
+    조이: 그리고 오웬이 "300만 명이 영상을 봤다고 전해 줘요. 근데 제니를 그린 사람은 아직 나뿐이라고요"래. 좋아. 집에 가, 매니저.
 
 ---
 

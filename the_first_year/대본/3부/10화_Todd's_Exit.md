@@ -111,11 +111,11 @@
 032. TODD: No. It stays the same. Five hundred thousand.
     토드: 아니요. 그대로예요. 50만 달러.
 
-033. SANDRA: So you'd take away an account she brought in, that counts toward her quota, without lowering the quota, one week after she reported a concern about you. Todd, I'm going to read you page forty-three.
-    샌드라: 그러니까 제니가 따 온 거래처, 할당량에 포함되는 거래처를, 할당량은 그대로 두고 빼앗겠다는 거네요. 제니가 토드에 대한 우려를 보고한 지 일주일 만에요. 토드, 43페이지를 읽어 줄게요.
+033. SANDRA: So you'd take away an account she brought in, that counts toward her quota, without lowering the quota, a month after she reported a concern about you. Todd, I'm going to read you page forty-three.
+    샌드라: 그러니까 제니가 따 온 거래처, 할당량에 포함되는 거래처를, 할당량은 그대로 두고 빼앗겠다는 거네요. 제니가 토드에 대한 우려를 보고한 지 한 달 만에요. 토드, 43페이지를 읽어 줄게요.
 
 034. TODD: That's not necessary, Sandra. I know what it says.
-    토드: 그럴 필요 없어요, 샌드라. 뭐라고 써 있는지 알아요.
+    토드: 그럴 필요 없어요, 샌드라. 뭐라고 쓰여 있는지 알아요.
 
 035. SANDRA: "Any employee who reports a concern in good faith is protected from retaliation. This includes changes to their role, accounts, schedule, or review."
     샌드라: "선의로 우려 사항을 보고한 직원은 보복으로부터 보호된다. 여기엔 역할, 거래처, 일정, 평가의 변경이 포함된다."
@@ -124,7 +124,7 @@
     토드: 이건 보복이 아니에요. 관리예요.
 
 037. SANDRA: Then let's not make any changes to Jenny's accounts this month. Just to be safe. Let's document that. Agreed?
-    샌드라: 그럼 이번 달엔 제니 거래처를 아무것도 바꾸지 맙시다. 혹시 모르니까요. 그거 기록해 둘게요. 동의하죠?
+    샌드라: 그럼 이번 달엔 제니 거래처를 아무것도 바꾸지 맙시다. 혹시 모르니까요. 그건 기록해 둡시다. 동의하죠?
 
 038. TODD: Fine. Agreed. No changes this month.
     토드: 좋아요. 동의해요. 이번 달엔 변경 없음.
@@ -142,7 +142,7 @@
     제니: 변호사요? 회사 밖에서? 왜요?
 
 043. ZOE: From the firm that does Bramble's legal work. For big things. Like when we bought the warehouse in Secaucus. That's how big this is.
-    조이: 브램블 법무를 맡는 로펌에서. 큰일 있을 때. 세컨커스 창고 샀을 때 같은. 그만큼 큰일이라는 거야.
+    조이: 브램블 법무를 맡는 로펌에서. 큰일 있을 때. 시코커스 창고 샀을 때 같은. 그만큼 큰일이라는 거야.
 
 044. JENNY: Zoe, I can't talk about it. Caroline asked for discretion.
     제니: 조이, 저 그 얘기 못 해요. 캐롤라인이 비밀 유지하랬어요.
@@ -186,8 +186,8 @@
 057. JENNY: I'm not happy. I thought I'd feel happy. Or relieved. I just feel strange.
     제니: 안 기뻐. 기쁠 줄 알았는데. 아니면 안심되든가. 그냥 기분이 이상해.
 
-058. BRANDON: He took your memo. He tried to blame you for the label. He fudged the numbers. And yesterday he tried to take Hudson Valley.
-    브랜던: 토드는 네 메모를 가져갔어. 라벨 사고를 네 탓으로 돌리려 했고. 숫자를 조작했고. 그리고 어제는 허드슨 밸리를 빼앗으려 했어.
+058. BRANDON: He took your memo. He tried to blame you for the label. He fudged the numbers. And on Monday he tried to take Hudson Valley.
+    브랜던: 토드는 네 메모를 가져갔어. 라벨 사고를 네 탓으로 돌리려 했고. 숫자를 조작했고. 그리고 월요일엔 허드슨 밸리를 빼앗으려 했어.
 
 059. JENNY: I know. But he also hired me. He picked my résumé. He sent me to Brooklyn. Even if he did it for the wrong reasons, I learned a lot from those things.
     제니: 알아. 근데 날 뽑은 것도 토드야. 내 이력서를 골랐어. 날 브루클린에 보냈고. 잘못된 이유로 그랬더라도, 난 그것들에서 많이 배웠어.
@@ -253,10 +253,10 @@
     토드: 내가 코디네이터였을 때 첫 상사가 내가 한 걸 전부 자기 공으로 했어요. 내 첫 큰 아이디어도 자기 걸로 발표했고. 엄청 화났었죠. 그다음엔 그게 살아남는 방법이라는 걸 배웠어요.
 
 080. JENNY: That's what you did with my Brooklyn memo.
-    제니: 그게 제 브루클린 메모에 하신 거네요.
+    제니: 제 브루클린 메모에 하신 게 그거네요.
 
 081. TODD: That's what I did with your Brooklyn memo. And then the quota got bigger every year. And every year, the numbers had to be better. And one day you look up, and you're the guy who changes "in talks" to "signed" because you're scared.
-    토드: 그게 내가 제니 브루클린 메모에 한 거예요. 그다음엔 할당량이 매년 커졌어요. 매년 숫자가 더 좋아야 했고. 그러다 어느 날 정신 차려 보면, 겁나서 "협상 중"을 "계약 완료"로 바꾸는 사람이 돼 있는 거죠.
+    토드: 제니 브루클린 메모에 내가 한 게 그거예요. 그다음엔 할당량이 매년 커졌어요. 매년 숫자가 더 좋아야 했고. 그러다 어느 날 정신 차려 보면, 겁나서 "협상 중"을 "계약 완료"로 바꾸는 사람이 돼 있는 거죠.
 
 082. JENNY: Scared of what?
     제니: 뭐가 겁났는데요?
@@ -340,7 +340,7 @@
     제니: 레지 씨. 토드 출입증도 한 번도 안 찍혔어요?
 
 109. REGGIE: Five years. Red every morning. I never told you. I thought it would make you feel better about yours, but I didn't want to gossip.
-    레지: 5년 동안. 매일 아침 빨간불. 말 안 했어요. 아가씨 출입증 때문에 위로가 될 줄 알았지만, 뒷말하고 싶지 않았거든요.
+    레지: 5년 동안. 매일 아침 빨간불. 말 안 했어요. 아가씨 출입증 일로 위로가 될 줄 알았지만, 뒷말하고 싶지 않았거든요.
 
 110. JENNY: You said, "Buildings know things."
     제니: "건물도 다 안다"고 하셨잖아요.
@@ -364,7 +364,7 @@
     제니: 캐롤라인이 이기는 기분이 아니라 날씨 같은 기분일 거래요. 날씨.
 
 117. REGGIE: Caroline's right. Storms come, storms go. Tomorrow you fill coolers at the hospital, right? That's not weather. That's sunshine.
-    레지: 캐롤라인 말이 맞아요. 폭풍은 왔다 가요. 내일은 병원에서 냉장고 채우죠? 그건 날씨가 아니에요. 햇빛이지.
+    레지: 캐롤라인 말이 맞아요. 폭풍은 왔다 가요. 내일은 병원에서 냉장고 채우죠? 그건 날씨가 아니에요. 햇빛이죠.
 
 118. JENNY: Monday. Rosa took a lemon ginger. She said she was going to cry.
     제니: 월요일에요. 로사 씨가 레몬 생강을 가져갔어요. 울 것 같다고 했어요.

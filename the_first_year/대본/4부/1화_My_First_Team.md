@@ -19,7 +19,7 @@
     레지: 좋은 아침, 제니 양. 아니, 이제 매니저 제니라고 불러야 하나?
 
 002. JENNY: Associate Manager. And just Jenny is fine. Reggie, who's that? By the turnstile?
-    제니: 어소시에이트 매니저예요. 그리고 그냥 제니면 돼요. 레지 씨, 저 사람 누구예요? 개찰구 옆에?
+    제니: 어소시에이트 매니저예요. 그리고 그냥 제니면 돼요. 레지 씨, 저 사람 누구예요? 출입 게이트 옆에?
 
 003. REGGIE: New summer intern. He's tapped his badge six times. Still red. He's holding his coffee with both hands.
     레지: 새 여름 인턴. 출입증을 여섯 번 찍었어요. 아직 빨간불. 커피를 두 손으로 들고 있고.
@@ -64,7 +64,7 @@
     캐롤라인: 앉아요. 시범 4주 차. 결론은?
 
 017. JENNY: Bottom line: six hundred packs last week, twice a week, three break rooms. All six hundred were taken. Twenty-three sticky notes became sixty-one. And Bev wants every floor.
-    제니: 결론은: 지난주 600팩, 주 2회, 휴게실 세 곳. 600팩 전부 나갔어요. 포스트잇 스물세 장이 예순한 장이 됐고요. 그리고 베브 씨가 모든 층에 원하세요.
+    제니: 결론은: 지난주 600팩, 주 2회, 휴게실 세 곳. 600팩 전부 나갔어요. 포스트잇 스물세 장이 예순한 장이 됐고요. 그리고 베브 씨는 모든 층에 놓고 싶어 하세요.
 
 018. CAROLINE: Every floor. How many break rooms is that?
     캐롤라인: 모든 층. 그럼 휴게실이 몇 곳이에요?
@@ -106,7 +106,7 @@
     캐롤라인: 이제 수석 부사장이에요. 피그 회의실 정도는 예약할 수 있죠. 조언 하나. 첫 회의에선 기대치를 정해요. 그 사람들한테 뭘 기대하는지 말하고. 그 사람들이 제니한테 뭘 기대하는지 물어봐요.
 
 031. ZOE: So. This is weird.
-    조이: 그래서. 이거 이상하다.
+    조이: 음. 이거 이상하다.
 
 032. BRANDON: Very weird.
     브랜던: 엄청 이상해.
@@ -136,7 +136,7 @@
     브랜던: 목표 하나. 좋다. 명확해.
 
 041. JENNY: Second, roles. Brandon, you own the routes and new accounts. How we get eighteen hundred packs to nine break rooms without me on a train at six a.m. And after Gloria, who's next.
-    제니: 둘째, 역할. 브랜던은 배송 경로랑 신규 거래처 담당이에요. 내가 새벽 여섯 시에 지하철 안 타고도 휴게실 아홉 곳에 1,800팩을 어떻게 보낼지. 그리고 글로리아 씨 다음엔 누구인지.
+    제니: 둘째, 역할. 브랜던은 배송 경로랑 신규 거래처 담당이에요. 제가 새벽 여섯 시에 지하철 안 타고도 휴게실 아홉 곳에 1,800팩을 어떻게 보낼지. 그리고 글로리아 씨 다음엔 누구인지.
 
 042. BRANDON: Routes and new accounts. Okay.
     브랜던: 배송 경로랑 신규 거래처. 알겠어.
@@ -145,10 +145,10 @@
     제니: 조이는 고객의 목소리 담당이에요. 포스트잇. 야간 직원 대상 짧은 설문. 사진. 이야기. 간호사들이 느끼는 걸 글로리아 씨도 느끼는 데 필요한 전부요.
 
 044. ZOE: The voice of the customer. I can do that. Half the time.
-    조이: 고객의 목소리. 할 수 있어. 절반의 시간 동안.
+    조이: 고객의 목소리. 할 수 있어. 시간의 절반만.
 
 045. JENNY: Evan, you own the tracker. Every pack, every break room, every day. How many we put in, how many were taken, what flavor ran out first. And on Fridays, you help pack in Secaucus with Luz.
-    제니: 에반은 추적표 담당이에요. 모든 팩, 모든 휴게실, 매일. 몇 개 넣었고, 몇 개 나갔고, 어떤 맛이 먼저 떨어졌는지. 그리고 금요일엔 세컨커스에서 루스 씨랑 포장을 도와요.
+    제니: 에반은 추적표 담당이에요. 모든 팩, 모든 휴게실, 매일. 몇 개 넣었고, 몇 개 나갔고, 어떤 맛이 먼저 떨어졌는지. 그리고 금요일엔 시코커스에서 루스 씨랑 포장을 도와요.
 
 046. EVAN: The tracker. A spreadsheet? I'm good at spreadsheets. I think. Do you use pivot tables?
     에반: 추적표요. 엑셀이요? 저 엑셀 잘해요. 아마도요. 피벗 테이블 쓰세요?
@@ -163,13 +163,13 @@
     조이: 세 개뿐이야? 캐롤라인은 한 마흔 개는 있는데.
 
 050. JENNY: Rule one. Bad news the same day. If something goes wrong, tell me that day. I won't be angry about the problem. Only about hearing it late.
-    제니: 규칙 하나. 나쁜 소식은 그날. 뭔가 잘못되면 그날 말해 주세요. 문제 때문에 화내진 않을 거예요. 늦게 들으면 그때만요.
+    제니: 규칙 하나. 나쁜 소식은 그날. 뭔가 잘못되면 그날 말해 주세요. 문제 때문에 화내진 않을 거예요. 화나는 건 늦게 들었을 때뿐이에요.
 
 051. BRANDON: Bad news the same day. Like the label.
     브랜던: 나쁜 소식은 그날. 라벨 때처럼.
 
 052. JENNY: Like the label. Rule two. Names go on the work of the people who did it. If Evan builds a great tracker, it says "Evan Brooks" at the top. When I show it to Caroline, I say Evan made it.
-    제니: 라벨 때처럼. 규칙 둘. 이름은 그 일을 한 사람의 작업에 붙인다. 에반이 멋진 추적표를 만들면 맨 위에 "에반 브룩스"라고 써요. 캐롤라인한테 보여 줄 때 에반이 만들었다고 말할 거예요.
+    제니: 라벨 때처럼. 규칙 둘. 일에는 그 일을 한 사람의 이름을 붙인다. 에반이 멋진 추적표를 만들면 맨 위에 "에반 브룩스"라고 써요. 캐롤라인한테 보여 줄 때 에반이 만들었다고 말할 거예요.
 
 053. ZOE: Girl. That's beautiful. That's for Todd, isn't it?
     조이: 야. 그거 멋있다. 그거 토드 때문이지?
@@ -300,7 +300,7 @@
 095. EVAN: You didn't know "bottom line"?
     에반: "bottom line"을 모르셨어요?
 
-096. JENNY: I knew what it meant. I didn't know what it meant here. The VP of sales asked me "Bottom line?" on my first day, and I answered with four sentences.
+096. JENNY: I knew what it meant. I didn't know what it meant here. The VP of sales asked me, "Bottom line?" on my first day, and I answered with four sentences.
     제니: 뜻은 알았어요. 여기서 무슨 뜻인지는 몰랐죠. 첫날 영업 부사장이 "결론은?" 하고 물었는데 네 문장으로 대답했어요.
 
 097. EVAN: What happened?
@@ -316,10 +316,10 @@
     제니: 수첩 있어요?
 
 101. EVAN: I have my phone.
-    에반: 휴대폰이 있어요.
+    에반: 휴대폰은 있어요.
 
 102. JENNY: Here. Take this one. It's new. Blue, not yellow. Yellow is mine.
-    제니: 여기요. 이거 가져요. 새 거예요. 노란색 말고 파란색. 노란색은 내 거예요.
+    제니: 여기요. 이거 가져요. 새 거예요. 노란색 말고 파란색. 노란색은 제 거예요.
 
 103. EVAN: You carry an extra notebook?
     에반: 여분 수첩을 갖고 다니세요?
@@ -364,7 +364,7 @@
     제니: 걔 일을 다시 하는 거? 아니면 믿는 거?
 
 117. MOM: Both. Honey, I've known you for twenty-three years. You reorganized my kitchen cabinets when you were eight because I put the cups "in the wrong place."
-    엄마: 둘 다. 얘, 엄마가 널 23년 동안 알았어. 너 여덟 살 때 엄마가 컵을 "잘못된 데" 뒀다고 부엌 찬장을 다 다시 정리했잖아.
+    엄마: 둘 다. 얘, 엄마가 널 23년 동안 봐 왔어. 너 여덟 살 때 엄마가 컵을 "잘못된 데" 뒀다고 부엌 찬장을 다 다시 정리했잖아.
 
 118. JENNY: The cups were in the wrong place.
     제니: 컵이 잘못된 데 있었어.
@@ -379,7 +379,7 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **turnstile** — 개찰구, 출입구 회전문 (002)
+- **turnstile** — 출입 게이트, 회전식 출입구 (002)
 - **Welcome aboard.** — 입사 환영해요 (011)
 - **direct report** — 직속 부하 직원 (026)
 - **set expectations** — 기대치를 정하다 (030)

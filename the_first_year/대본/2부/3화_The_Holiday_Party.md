@@ -157,7 +157,7 @@
     매기: 제니 월시! 엘리베이터에서 만난. 엠파나다요? 그건 어디서 왔어요?
 
 048. JENNY: Union City, New Jersey. I brought them for the warehouse team. Luz, who runs the forklifts in Secaucus, has been waiting since October.
-    제니: 뉴저지 유니언 시티요. 창고 팀 드리려고 가져왔어요. 세컨커스에서 지게차 담당하시는 루스 씨가 10월부터 기다리고 계셨거든요.
+    제니: 뉴저지 유니언 시티요. 창고 팀 드리려고 가져왔어요. 시코커스에서 지게차 담당하시는 루스 씨가 10월부터 기다리고 계셨거든요.
 
 049. MAGGIE: Since October? That's a long time to wait for an empanada.
     매기: 10월부터요? 엠파나다 하나 기다리기엔 긴 시간이네요.
@@ -198,8 +198,8 @@
 061. JENNY: Come on. There's a stairwell by the elevators. It's quiet. And it's cold, which will help.
     제니: 가자. 엘리베이터 옆에 비상계단 있어. 조용해. 그리고 추워서 도움 될 거야.
 
-062. BRANDON: Here. Water. Zoe gave it to me. She said, "Tell him to drink all of it, or I'll tell everyone about this."
-    브랜던: 여기. 물. 조이가 줬어. "다 마시라고 해. 안 그러면 이 일 다 소문낼 거야"래.
+062. BRANDON: Water. Zoe handed it to me on the way out. She said, "Drink all of it, or I'll tell everyone about this."
+    브랜던: 물. 나오는데 조이가 줬어. "다 마셔. 안 그러면 이 일 다 소문낼 거야"래.
 
 063. JENNY: That's very Zoe. Drink it.
     제니: 완전 조이답다. 마셔.
@@ -207,8 +207,8 @@
 064. BRANDON: Jenny. Why did you do that? You could have just let me do it. I would have embarrassed myself, and you'd have one less competitor.
     브랜던: 제니. 왜 그랬어? 그냥 내가 하게 놔둬도 됐잖아. 내가 망신당했으면 넌 경쟁자 하나 줄었을 텐데.
 
-065. JENNY: Because you said the truth for me. In October, when Todd stole my memo. You said if anyone asked, you'd tell them it was mine. That's a weird way to compete.
-    제니: 네가 날 위해 진실을 말해 줬으니까. 10월에 토드가 내 메모 훔쳤을 때. 누가 물어보면 그게 내 거라고 말해 주겠다고 했잖아. 그거 이상한 경쟁 방식이야.
+065. JENNY: Because you had my back. In October, when Todd stole my memo. You said if anyone asked, you'd tell them it was mine. That's a weird way to compete.
+    제니: 네가 내 편 들어 줬으니까. 10월에 토드가 내 메모 훔쳤을 때. 누가 물어보면 그게 내 거라고 말해 주겠다고 했잖아. 그거 이상한 경쟁 방식이야.
 
 066. BRANDON: I didn't actually do anything. I just said I would.
     브랜던: 난 실제로 한 건 없어. 그냥 하겠다고 말만 했지.
@@ -336,8 +336,8 @@
 107. JENNY: Not even must-haves and nice-to-haves?
     제니: 필수 항목이랑 있으면 좋은 것도요?
 
-108. OWEN: Especially not those. Can I carry your suitcase down to the street? The elevator's been stuck once already today.
-    오웬: 특히 그건 더요. 캐리어 길까지 들어 줘도 돼요? 엘리베이터가 오늘 벌써 한 번 멈췄대요.
+108. OWEN: Especially not those. Can I carry your suitcase down to the street? The elevator already got stuck once today.
+    오웬: 특히 그건 더요. 캐리어 길까지 들어 줘도 돼요? 엘리베이터가 오늘 벌써 한 번 멈췄거든요.
 
 109. JENNY: You don't have to.
     제니: 안 그러셔도 돼요.

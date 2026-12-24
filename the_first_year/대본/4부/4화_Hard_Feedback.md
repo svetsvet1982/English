@@ -40,7 +40,7 @@
     조이: 지금? 여기서? 다들 보는 앞에서?
 
 009. JENNY: The summary was due Monday. It's Thursday. Evan can't finish his slides without it. And yesterday, he waited an hour at the hospital, and you didn't come. Gloria is in two weeks. I need you to be reliable. This is a problem.
-    제니: 요약은 월요일까지였어요. 오늘 목요일이에요. 에반은 그거 없이 슬라이드를 못 끝내요. 그리고 어제 에반이 병원에서 한 시간 기다렸는데 조이는 안 왔어요. 글로리아 씨 미팅이 2주 남았어요. 믿을 수 있게 해 줘야 해요. 이건 문제예요.
+    제니: 요약은 월요일까지였어요. 오늘 목요일이에요. 에반은 그거 없이 슬라이드를 못 끝내요. 그리고 어제 에반이 병원에서 한 시간 기다렸는데 조이는 안 왔어요. 글로리아 씨 미팅이 2주 남았어요. 조이가 믿을 만한 사람이어야 해요. 이건 문제예요.
 
 010. EVAN: Um. I'm going to get coffee.
     에반: 음. 저 커피 좀 가져올게요.
@@ -52,7 +52,7 @@
     제니: 조이, 그런 뜻이—
 
 013. ZOE: "I need you to be reliable." Wow. Okay, boss. I'll be reliable. I'll send the summary by noon.
-    조이: "믿을 수 있게 해 줘야 해요." 와. 알겠습니다, 상사님. 믿을 수 있게 할게요. 정오까지 요약 보낼게요.
+    조이: "믿을 만한 사람이어야 해요." 와. 알겠습니다, 상사님. 믿을 만한 사람이 될게요. 정오까지 요약 보낼게요.
 
 014. JENNY: Zoe, wait. Please. That's not what I meant.
     제니: 조이, 잠깐만요. 제발요. 그런 뜻이 아니었어요.
@@ -115,10 +115,10 @@
     샌드라: 무슨 일이 있었는지 말해 봐요. 사실만.
 
 034. JENNY: Zoe missed two deadlines. A survey summary and a photo shoot. I told her in the middle of sales row, in front of our intern. I said, "I need you to be reliable. This is a problem." She walked away.
-    제니: 조이가 마감을 두 번 놓쳤어요. 설문 요약이랑 사진 촬영. 그걸 세일즈 로 한가운데서, 인턴 앞에서 말했어요. "믿을 수 있게 해 줘야 해요. 이건 문제예요"라고요. 조이가 가 버렸어요.
+    제니: 조이가 마감을 두 번 놓쳤어요. 설문 요약이랑 사진 촬영. 그걸 세일즈 로 한가운데서, 인턴 앞에서 말했어요. "조이가 믿을 만한 사람이어야 해요. 이건 문제예요"라고요. 조이가 가 버렸어요.
 
 035. SANDRA: Okay. I want to say first, it's good that you came here. Most new managers don't. They pretend it didn't happen.
-    샌드라: 좋아요. 먼저 말하고 싶은 건, 여기 온 건 잘한 거예요. 신입 매니저 대부분은 안 와요. 아무 일 없었던 척하죠.
+    샌드라: 좋아요. 먼저 말해 두고 싶은 게 있어요. 여기 온 건 잘한 거예요. 신입 매니저 대부분은 안 와요. 아무 일 없었던 척하죠.
 
 036. JENNY: What did I do wrong? She did miss the deadlines. That part was true.
     제니: 제가 뭘 잘못했어요? 조이가 마감을 놓친 건 맞잖아요. 그 부분은 사실이에요.
@@ -136,7 +136,7 @@
     제니: 아, 안 돼. 그건 생각 못 했어요.
 
 041. SANDRA: Two. You said, "I need you to be reliable." That's not about what she did. That's about who she is. It sounds like you think she's an unreliable person.
-    샌드라: 둘. "믿을 수 있게 해 줘야 해요"라고 했죠. 그건 조이가 한 행동이 아니라 조이가 어떤 사람인지에 대한 말이에요. 조이를 믿을 수 없는 사람이라고 생각하는 것처럼 들려요.
+    샌드라: 둘. "믿을 만한 사람이어야 해요"라고 했죠. 그건 조이가 한 행동이 아니라 조이가 어떤 사람인지에 대한 말이에요. 조이를 믿을 수 없는 사람이라고 생각하는 것처럼 들려요.
 
 042. JENNY: I don't think that. She's the most reliable person I know. That's why it was so strange.
     제니: 그렇게 생각 안 해요. 제가 아는 사람 중에 제일 믿을 만한 사람이에요. 그래서 이상했던 거예요.
@@ -190,7 +190,7 @@
     조이: 그래. 듣고 있어. 해 봐.
 
 059. JENNY: I gave you feedback in front of Evan, on sales row. That was wrong. And I said "I need you to be reliable," like you're an unreliable person. You're not. You're the most reliable person I know.
-    제니: 에반 앞에서, 세일즈 로에서 피드백을 줬어요. 그건 잘못이었어요. 그리고 조이가 믿을 수 없는 사람인 것처럼 "믿을 수 있게 해 줘야 해요"라고 했어요. 조이는 그런 사람 아니에요. 제가 아는 사람 중에 제일 믿을 만한 사람이에요.
+    제니: 에반 앞에서, 세일즈 로에서 피드백을 줬어요. 그건 잘못이었어요. 그리고 조이가 믿을 수 없는 사람인 것처럼 "믿을 만한 사람이어야 해요"라고 했어요. 조이는 그런 사람 아니에요. 제가 아는 사람 중에 제일 믿을 만한 사람이에요.
 
 060. ZOE: That's a good apology.
     조이: 좋은 사과네.
@@ -258,7 +258,7 @@
 081. ZOE: Okay. One. The photo shoot. Can Evan do it? I'll tell him exactly what to shoot. Which angles. Which sticky notes. But he goes. Not me.
     조이: 좋아. 하나. 사진 촬영. 에반이 할 수 있을까? 뭘 찍어야 할지 내가 정확히 알려 줄게. 어떤 각도. 어떤 포스트잇. 근데 가는 건 걔야. 내가 아니라.
 
-082. JENNY: Yes. Evan does the photos, with your direction. Your name on the shot list. What else?
+082. JENNY: Yes. Evan does the photos, under your direction. Your name on the shot list. What else?
     제니: 좋아요. 에반이 사진을 찍고, 조이가 지시해요. 촬영 목록엔 조이 이름. 또요?
 
 083. ZOE: Two. Can I start at ten instead of nine? For the next month? So I can help my mom in the morning without running for the ferry?
@@ -283,12 +283,12 @@
     조이: 셋. 내가 진짜 원하는 거. 글로리아 씨한테 고객의 목소리 발표는 계속하고 싶어. 가라앉고 있어도. 그 부분은 내 거야. 간호사들의 말. 그건 포기하고 싶지 않아.
 
 090. JENNY: Then it stays yours. You present. Everything else, we move around you.
-    제니: 그럼 계속 조이 거예요. 조이가 발표해요. 나머지는 조이에 맞춰서 옮길게요.
+    제니: 그럼 계속 조이 거예요. 조이가 발표해요. 나머지는 조이에 맞춰서 조정할게요.
 
 091. ZOE: You'd do that?
     조이: 그렇게 해 줄 거야?
 
-092. JENNY: Caroline told me my job isn't to be the best person on the team. It's to make the team good. You're good when you're presenting nurses' words. So that's where you should be.
+092. JENNY: Caroline told me my job isn't to be the best person on the team. It's to make the team good. You're good when you're presenting the nurses' words. So that's where you should be.
     제니: 캐롤라인이 제 일은 팀에서 제일 잘하는 사람이 되는 게 아니라 팀을 잘하게 만드는 거래요. 조이는 간호사들 말을 전할 때 제일 잘해요. 그러니까 조이는 거기 있어야죠.
 
 093. ZOE: Jenny. This morning, you sounded like Todd.
@@ -334,7 +334,7 @@
     조이: 엄마? 나 페리 타는 데야. 집에 가. 뭐 필요한 거 있어? 제니가 인사하고 싶대. 바꿔 줄게.
 
 107. CARMEN: Jenny! Mija! Zoe says you're her boss now. Is that true?
-    카르멘: 제니! 얘야! 조이가 네가 이제 상사래. 진짜야?
+    카르멘: 제니! 얘야! 조이가 그러는데 네가 이제 걔 상사라며? 진짜야?
 
 108. JENNY: Half her boss, Mrs. Martinez. Carmen. How are you feeling?
     제니: 절반짜리 상사예요, 마르티네스 부인. 카르멘. 몸은 좀 어떠세요?
@@ -401,4 +401,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 휴게실 아홉 곳, 주 1,800팩을 손으로 조립하는 건 한계다. 펜실베이니아의 키스톤 비버리지를 찾아간 제니와 프랭크. 최소주문수량이라는 벽 — 4부 5화 **The Co-Packer**.
+- 독립기념일, 아스토리아 옥상. 뉴욕에서 처음 명절을 혼자 맞을 뻔한 인턴 에반에게 제니가 조이 할머니의 말을 물려준다. "1년만 버텨 봐." — 4부 5화 **Fourth of July**.

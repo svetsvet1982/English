@@ -40,7 +40,7 @@
     엄마: 얘, 안 와도 돼. 일 있잖아. 아빠 괜찮을 거야.
 
 009. JENNY: Mom. I'm coming. Work can wait.
-    제니: 엄마. 갈게. 일은 기다려도 돼.
+    제니: 엄마. 갈게. 일은 나중에 해도 돼.
 
 010. NINA: I heard you through the wall. What happened? Is it your dad?
     니나: 벽 너머로 다 들었어. 무슨 일이야? 아빠야?
@@ -49,7 +49,7 @@
     제니: 가벼운 심장마비래. 농장에서. 깨어 있대. 나 집에 가.
 
 012. NINA: Okay. Listen to me. I'm a nurse. A small heart attack where he's awake and talking and complaining is the best kind. People recover from those. Do you hear me? People recover.
-    니나: 그래. 내 말 들어. 나 간호사야. 깨어 있고, 말하고, 투덜대는 가벼운 심장마비는 제일 나은 경우야. 사람들은 그런 거에서 회복해. 내 말 들려? 회복한다고.
+    니나: 그래. 내 말 들어. 나 간호사야. 깨어 있고, 말하고, 투덜대는 가벼운 심장마비는 제일 나은 경우야. 그런 건 다들 회복해. 내 말 들려? 회복한다고.
 
 013. JENNY: People recover.
     제니: 회복한다.
@@ -58,7 +58,7 @@
     니나: 짐 싸. 내가 비행기 찾아 줄게. 일 생각하지 마. 택시 부를게.
 
 015. JENNY: Brandon? It's Jenny. I'm at LaGuardia. My dad's in the hospital in Ohio. A heart attack. A small one. He's okay, but I'm going home.
-    제니: 브랜던? 제니야. 나 라과디아야. 아빠가 오하이오에서 병원에 계셔. 심장마비. 가벼운 거. 괜찮으신데, 나 집에 가.
+    제니: 브랜던? 제니야. 나 라과디아야. 아빠가 오하이오에서 병원에 입원하셨어. 심장마비. 가벼운 거. 괜찮으신데, 나 집에 가.
 
 016. BRANDON: Oh no. Jenny, I'm so sorry. Go. Don't worry about anything here. What do you need?
     브랜던: 아, 이런. 제니, 정말 안됐다. 가. 여기 일은 아무 걱정 하지 마. 뭐가 필요해?
@@ -136,7 +136,7 @@
     엄마: 안정적이래. 의사들이 그렇게 말해. 안정적. 오늘 오후에 스텐트를 넣었어. 심장 동맥 하나를 열어 주는 아주 작은 관. 사나흘 입원할 거래.
 
 041. JENNY: A stent. Okay. Nina says people recover from this.
-    제니: 스텐트. 그렇구나. 니나가 이런 거에선 사람들이 회복한대.
+    제니: 스텐트. 그렇구나. 니나가 이런 건 다들 회복한대.
 
 042. MOM: Nina's right. The doctor said if Tom Miller had waited an hour, it could have been much worse. Tom saved his life.
     엄마: 니나 말이 맞아. 의사가 톰 밀러 씨가 한 시간만 늦었어도 훨씬 나빠졌을 거래. 톰 씨가 아빠 목숨을 구한 거야.
@@ -178,7 +178,7 @@
     제니: 저한텐 그런 말 한 번도 안 하셨는데.
 
 055. KIM: Dads never tell their daughters. They tell the nurses. Trust me. Okay. I'll take the crackers. It's either this or nothing until seven.
-    킴: 아빠들은 딸한텐 절대 말 안 해요. 간호사한테 말하죠. 믿어요. 좋아요. 크래커로 할게요. 일곱 시까지 이거 아니면 아무것도 없어요.
+    킴: 아빠들은 딸한텐 절대 말 안 해요. 간호사한테 말하죠. 제 말 믿으세요. 좋아요. 크래커로 할게요. 일곱 시까지 이거 아니면 아무것도 없어요.
 
 056. JENNY: Is it always like this? At night?
     제니: 밤엔 항상 이래요?
@@ -189,7 +189,7 @@
 058. JENNY: Nineteen years.
     제니: 19년이요.
 
-059. KIM: Hospitals are open twenty-four hours. But the food is only open for business hours. Like the world forgot we exist after dark.
+059. KIM: Hospitals are open twenty-four hours. But the food is only open during business hours. Like the world forgot we exist after dark.
     킴: 병원은 24시간 열려 있어요. 근데 음식은 업무 시간에만 열려 있죠. 해가 지면 세상이 우리가 존재하는 걸 잊어버린 것처럼요.
 
 060. JENNY: Here. Take this. It's a granola bar. Honey almond. My company makes it. I always carry a few.
@@ -307,7 +307,7 @@
     제니: 모르겠어. 브램블… 브램블 앳 워크? 브램블 웍스.
 
 098. DAD: Bramble Works. I like that. It works. Ha.
-    아빠: 브램블 웍스. 마음에 든다. 잘 될 것 같네. 하.
+    아빠: 브램블 웍스. 마음에 든다. 잘될 것 같네. 하.
 
 099. JENNY: Dad, that's a terrible joke.
     제니: 아빠, 그거 최악의 농담이야.
@@ -380,7 +380,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **stay calm** — 침착하게 있다 (002)
-- **Work can wait.** — 일은 기다려도 된다 (009)
+- **Work can wait.** — 일은 나중에 해도 된다 (009)
 - **cover for someone** — ~의 일을 대신 해 주다 (017)
 - **hand off** — (업무를) 넘기다, 인계하다 (017)
 - **I've got this.** — 내가 할게, 내가 맡을게 (026)

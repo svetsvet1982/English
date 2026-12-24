@@ -138,14 +138,14 @@
 041. JENNY: So the wellness budget could pay for the boxes.
     제니: 그럼 복지 예산으로 상자 값을 낼 수 있겠네요.
 
-042. BEV: Exactly. Or the second way: the hospital pays for the box, and the staff pay a small price per item. Like an honest snack bar. You put three dollars in a jar.
+042. BEV: Exactly. Or the second way: the hospital pays for the box, and the staff pay a small price per item. Like an honor-system snack bar. You put three dollars in a jar.
     베브: 바로 그거예요. 아니면 두 번째 방법: 병원이 상자 비용을 내고, 직원들이 하나당 조금씩 내는 거예요. 양심 매점처럼요. 통에 3달러 넣는 거죠.
 
 043. JENNY: Which one would Gloria, in procurement, like better?
     제니: 구매팀 글로리아 씨는 어느 쪽을 더 좋아할까요?
 
 044. BEV: Gloria? The wellness budget. She was a night nurse. She knows nurses won't stop to find three dollars at four a.m. Make it free for the staff. Let the hospital pay.
-    베브: 글로리아? 복지 예산이요. 그 사람 야간 간호사였잖아요. 새벽 네 시에 간호사들이 3달러 찾으려고 멈추지 않는다는 거 알아요. 직원들한텐 무료로 해요. 병원이 내게 하고요.
+    베브: 글로리아? 복지 예산이요. 그 사람 야간 간호사였거든요. 새벽 네 시에 간호사들이 3달러 찾으려고 멈추지 않는다는 거 알아요. 직원들한텐 무료로 해요. 병원이 내게 하고요.
 
 045. JENNY: Free for the staff. Paid by the hospital. Okay. Bev, if Bramble says yes to a pilot, would you try it? At Mercy Hill?
     제니: 직원들한텐 무료. 병원이 결제. 알겠어요. 베브 씨, 브램블이 시범 사업을 승인하면 해 보시겠어요? 머시 힐에서요?
@@ -325,7 +325,7 @@
     오웬: 매기 대표님이 간단하게 하라고 했잖아요. 난 들었어요. 그건 제니한테 배웠어요.
 
 104. JENNY: Can I pay you? For the design?
-    제니: 디자인 비용 줄게요.
+    제니: 돈 드려도 돼요? 디자인 비용이요.
 
 105. OWEN: Absolutely not. This is not a work slide. It's a "not a work coffee" slide.
     오웬: 절대 안 돼요. 이건 업무 슬라이드가 아니에요. "업무 커피 아닌 것" 슬라이드예요.
@@ -333,7 +333,7 @@
 106. JENNY: Then I'll buy you dinner.
     제니: 그럼 저녁 살게요.
 
-107. OWEN: Now that I'll accept.
+107. OWEN: Now, that I'll accept.
     오웬: 그건 받을게요.
 
 108. DAD: Kiddo! It's ten o'clock. You're calling late. Big day on Wednesday, right?
@@ -385,7 +385,7 @@
 - **night off** — 쉬는 날 밤 (018)
 - **value proposition** — 가치 제안(고객이 왜 사야 하는지) (066)
 - **wellness budget** — (직원) 복지 예산 (040~041)
-- **honor system / honest snack bar** — 양심 매점(알아서 돈을 내는 방식) (042)
+- **honor system** — 양심 판매(알아서 돈을 내는 방식) / honor-system snack bar 양심 매점 (042)
 - **pilot** — 시범 사업 (045, 070)
 - **poke holes in (something)** — 약점을 찔러 보다, 허점을 찾다 (060~061)
 - **Prove it.** — 증명해 봐 (069)

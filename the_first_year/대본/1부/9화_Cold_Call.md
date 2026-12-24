@@ -246,8 +246,8 @@
 077. JENNY: Five in the morning. Okay.
     제니: 새벽 다섯 시. 네.
 
-078. HECTOR: Then around seven, seven-thirty, the nurses come. From Elmhurst Hospital, it's a few blocks away. They just finished the night shift. Twelve hours. They're exhausted.
-    엑토르: 그다음 일곱 시, 일곱 시 반쯤엔 간호사들이 와요. 엘름허스트 병원이 몇 블록 떨어져 있거든. 막 야간 근무 끝난 사람들이에요. 열두 시간. 다들 녹초가 돼 있어요.
+078. HECTOR: Then around seven, seven-thirty, the nurses come. From Elmhurst Hospital. It's a few blocks away. They just finished the night shift. Twelve hours. They're exhausted.
+    엑토르: 그다음 일곱 시, 일곱 시 반쯤엔 간호사들이 와요. 엘름허스트 병원이 몇 블록 떨어져 있거든요. 막 야간 근무 끝난 사람들이에요. 열두 시간. 다들 녹초가 돼 있어요.
 
 079. JENNY: What do the nurses buy?
     제니: 간호사들은 뭘 사요?
@@ -306,8 +306,8 @@
 097. JENNY: No discount. Just the regular price. But I'll call you every two weeks to see how it's going. And if Rosa likes them, I want to hear about it.
     제니: 할인은 없어요. 그냥 정상가예요. 대신 2주마다 전화드려서 어떤지 여쭤볼게요. 그리고 로사 씨가 좋아하시면 꼭 듣고 싶어요.
 
-098. HECTOR: Why did I say no to him, and I'm going to say yes to you?
-    엑토르: 왜 그 사람한텐 거절했는데 당신한텐 승낙하려는 걸까?
+098. HECTOR: Why did I say no to him and yes to you?
+    엑토르: 왜 그 사람한텐 거절했는데 그쪽한텐 승낙하는 걸까?
 
 099. JENNY: Because I asked about your store?
     제니: 제가 가게에 대해 물어봐서요?
@@ -340,13 +340,13 @@
     브랜던: 저 두 건이요. 음, 두 건이었어요.
 
 109. TODD: Had?
-    토드: 이었다고요?
+    토드: 두 건이었다고요?
 
 110. BRANDON: Howard called me this morning. He saw the paperwork. He said we can't give twenty percent off and free shipping to stores that small, because we'd lose money on every box. So both orders are cancelled until I fix the price.
     브랜던: 하워드가 오늘 아침에 전화했어요. 서류를 봤대요. 그렇게 작은 가게에 20퍼센트 할인에 무료 배송까지 해 주면 상자마다 손해라서 안 된대요. 그래서 가격 고칠 때까지 두 건 다 취소예요.
 
 111. TODD: Ouch. What did Howard say, exactly?
-    토드: 아야. 하워드가 정확히 뭐라고 했어요?
+    토드: 아이고. 하워드가 정확히 뭐라고 했어요?
 
 112. BRANDON: "What's the margin?" And I didn't have an answer.
     브랜던: "마진은요?" 근데 전 대답을 못 했어요.
@@ -367,10 +367,10 @@
     토드: 공짜 점심을 동네 가게 구경하는 데 쓰고 싶다고요? 특이하네요, 월시.
 
 118. JENNY: My phone. It's Hector. Hello? Hi, Hector! Is everything okay?
-    제니: 휴대폰. 엑토르다. 여보세요? 엑토르, 안녕하세요! 무슨 일 있어요?
+    제니: 전화다. 엑토르다. 여보세요? 엑토르, 안녕하세요! 무슨 일 있어요?
 
 119. HECTOR: Everything's fine. I told Rosa about your bars this morning. She told the other nurses. Can you make it fifteen boxes instead of ten?
-    엑토르: 다 괜찮아요. 오늘 아침에 로사한테 당신네 바 얘기를 했거든요. 로사가 다른 간호사들한테 말했대요. 열 상자 말고 열다섯 상자로 해 줄 수 있어요?
+    엑토르: 다 괜찮아요. 오늘 아침에 로사한테 제니 씨네 바 얘기를 했거든요. 로사가 다른 간호사들한테 말했대요. 열 상자 말고 열다섯 상자로 해 줄 수 있어요?
 
 120. JENNY: Fifteen boxes. Yes. Absolutely. Hector, can I ask you one more question? What time do the nurses finish their shift? I want to write it down.
     제니: 열다섯 상자요. 네. 물론이죠. 엑토르, 하나만 더 여쭤봐도 될까요? 간호사분들 근무가 몇 시에 끝나요? 적어 두고 싶어서요.

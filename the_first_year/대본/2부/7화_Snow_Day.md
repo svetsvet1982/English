@@ -70,10 +70,10 @@
     제니: 2월 3일. 엿새나 늦네요.
 
 019. RAY: Six days late. And if we start production on the fourth instead of the twenty-ninth, everything moves. Two weeks of production puts us at February eighteenth. Then a day to ship to Secaucus.
-    레이: 엿새 늦죠. 그리고 29일 대신 4일에 생산을 시작하면 전부 밀려요. 생산 2주면 2월 18일이에요. 그다음 세컨커스로 보내는 데 하루.
+    레이: 엿새 늦죠. 그리고 29일 대신 4일에 생산을 시작하면 전부 밀려요. 생산 2주면 2월 18일이에요. 그다음 시코커스로 보내는 데 하루.
 
 020. JENNY: So the cans arrive in Secaucus on February nineteenth. Instead of the thirteenth. And the trucks to Greenway leave on the twentieth.
-    제니: 그럼 캔이 13일 대신 2월 19일에 세컨커스에 도착하네요. 그리고 그린웨이행 트럭은 20일에 출발하고요.
+    제니: 그럼 캔이 13일 대신 2월 19일에 시코커스에 도착하네요. 그리고 그린웨이행 트럭은 20일에 출발하고요.
 
 021. RAY: One day between them. You had a week of buffer. Now you have one day.
     레이: 그 사이가 하루예요. 일주일 여유가 있었는데. 이제 하루 남았어요.
@@ -127,12 +127,12 @@
     프랭크: 읽어. 나 스태튼아일랜드 집 부엌이야. 창고에 못 가. 시간 있어.
 
 038. JENNY: Option one. Keystone runs extra shifts on two weekends. Saturdays and Sundays. They finish production in nine days instead of fourteen. The cans arrive in Secaucus on February fourteenth. Overtime cost: eight thousand dollars.
-    제니: 1번. 키스톤이 주말 두 번 추가 근무를 해요. 토요일이랑 일요일. 생산을 14일이 아니라 9일 만에 끝내요. 캔은 2월 14일에 세컨커스에 도착해요. 초과 근무 비용: 8천 달러.
+    제니: 1번. 키스톤이 주말 두 번 추가 근무를 해요. 토요일이랑 일요일. 생산을 14일이 아니라 9일 만에 끝내요. 캔은 2월 14일에 시코커스에 도착해요. 초과 근무 비용: 8천 달러.
 
 039. FRANK: That gets us back almost the whole week. What's option two?
     프랭크: 그럼 일주일 거의 다 되찾네. 2번은?
 
-040. JENNY: Option two. No overtime. Keystone produces normally. But they make the first twenty thousand cans first and ship them early, on February twelfth. Those go to the twenty-three endcap stores. The rest arrive on the nineteenth.
+040. JENNY: Option two. No overtime. Keystone produces normally. But they make the first twenty thousand cans and ship them early, on February twelfth. Those go to the twenty-three endcap stores. The rest arrive on the nineteenth.
     제니: 2번. 초과 근무 없이. 키스톤이 평소대로 생산해요. 대신 첫 2만 캔을 먼저 만들어서 2월 12일에 일찍 보내요. 그건 엔드캡 매장 23곳으로 가고요. 나머지는 19일에 도착해요.
 
 041. FRANK: A split shipment. It's cheaper. But the other hundred and thirty-seven stores have only one day of buffer. If one truck breaks down, a hundred and thirty-seven stores have empty shelves on March first.
@@ -144,8 +144,8 @@
 043. FRANK: Good question. Option one, worst case: Keystone's workers don't show up on the weekend because of more snow, and we lose two days. We still have five days of buffer.
     프랭크: 좋은 질문이야. 1번 최악의 경우: 눈이 더 와서 키스톤 직원들이 주말에 안 나오면 이틀을 잃어. 그래도 여유가 닷새 남아.
 
-044. FRANK: Option two, worst case: one truck, one flat tire, one more storm, and we miss Patty's reset in most of the stores. Then she remembers that forever.
-    프랭크: 2번 최악의 경우: 트럭 한 대, 펑크 하나, 폭설 한 번 더면 대부분의 매장에서 패티의 진열대 개편을 놓쳐. 그럼 패티는 그걸 평생 기억하지.
+044. FRANK: Option two, worst case: one truck, one flat tire, one more storm, and we miss Patty's reset in most of the stores. And she'll remember that forever.
+    프랭크: 2번 최악의 경우: 트럭 한 대, 펑크 하나, 폭설 한 번 더면 대부분의 매장에서 패티의 진열대 개편을 놓쳐. 그럼 패티는 그걸 평생 기억할 거야.
 
 045. JENNY: So option one costs eight thousand dollars. And option two could cost us Greenway.
     제니: 그러니까 1번은 8천 달러가 들고. 2번은 그린웨이를 잃을 수도 있네요.
@@ -216,7 +216,7 @@
 067. CAROLINE: Where's Todd?
     캐롤라인: 토드는 어디 있어요?
 
-068. JENNY: I don't know. I called him twice and texted three times since eight-thirty. No answer.
+068. JENNY: I don't know. I've called him twice and texted three times since eight-thirty. No answer.
     제니: 모르겠어요. 여덟 시 반부터 전화 두 번, 문자 세 번 했어요. 답이 없어요.
 
 069. CAROLINE: Okay. We'll talk about that separately. Let's take that offline. For now, I'm approving option one. Howard, can you approve the eight thousand?
@@ -264,7 +264,7 @@
 083. JENNY: You said five p.m. It's twelve-thirty.
     제니: 오후 5시라고 하셨잖아요. 지금 열두 시 반이에요.
 
-084. RAY: Most people hear "five p.m." and call me at six. You're the first person from Bramble who called early.
+084. RAY: Most people hear "five p.m." and call me at six. You're the first person from Bramble to call early.
     레이: 대부분은 "오후 5시"라고 하면 여섯 시에 전화해요. 브램블에서 일찍 전화한 사람은 처음이에요.
 
 085. JENNY: Then I hope I'm not the last. Thank you, Ray. And thank your team for working on the weekend.
@@ -364,7 +364,7 @@
     토드: 알았어요. 알았어요. 괜찮아요. 내가 전화할게요. 고마워요, 제니. 따뜻하게 지내요.
 
 117. JENNY: Okay. Timeline. Cans arrive in Secaucus February fourteenth. Buffer: six days. Yellow.
-    제니: 좋아. 일정표. 캔 세컨커스 도착 2월 14일. 여유: 엿새. 노란불.
+    제니: 좋아. 일정표. 캔 시코커스 도착 2월 14일. 여유: 엿새. 노란불.
 
 118. JENNY: And a new line. Not for Fizz. Just for me. "Nina's floor. Vending machine broken since Christmas. Nobody fixes anything for people who work at three a.m."
     제니: 그리고 새로운 줄 하나. 피즈 거 말고. 그냥 내 거. "니나네 층. 크리스마스부터 자판기 고장. 새벽 세 시에 일하는 사람들을 위해선 아무도 뭘 안 고쳐 준다."

@@ -9,7 +9,7 @@
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 기존 업체가 있는 고객 설득하기, 숫자로 밀어붙이는 동료 멈추기, 상대의 성공 기준 묻기, 역제안
 > - 이번 화의 핵심 표현: "procurement", "incumbent vendor", "RFP (request for proposal)", "proof of concept", "counter-proposal", "low-risk", "What would success look like for you?", "Nurses first, then numbers."
-> - 복선/연결: 글로리아가 20년 전 새벽 4시에 쓰러졌을 때 로사가 발견(4부 2화 "신세") · 시범 결과 — 휴게실 9곳, 8주, 약 1만 500팩 중 96% 사용 · 세컨커스 야간조 2주 시험 결과 · 역제안: 병원 3곳 6주 유료 확대, 8월 31일 결정(→4부 10화) · 키스톤 60일 조건과 맞물림
+> - 복선/연결: 글로리아가 20년 전 새벽 4시에 쓰러졌을 때 로사가 발견(4부 2화 "신세") · 시범 결과 — 휴게실 9곳, 8주, 약 1만 500팩 중 96% 사용 · 시코커스 야간조 2주 시험 결과 · 역제안: 병원 3곳 6주 유료 확대, 8월 31일 결정(→4부 10화) · 키스톤 60일 조건과 맞물림
 
 ---
 
@@ -115,7 +115,7 @@
     브랜던: 로사 씨가 전화했어요? 제가 부탁한 거 아니에요. 진짜예요.
 
 034. GLORIA: Nobody asks Rosa to do anything. She just does it. Okay. You asked me about the night shift. Now I'll ask you something. What do you know about the night shift that I don't?
-    글로리아: 로사한테 뭘 부탁하는 사람은 없어요. 그냥 해요. 좋아요. 야간 근무에 대해 물어봤죠. 이제 내가 물어볼게요. 야간 근무에 대해 내가 모르는 걸 당신들이 뭘 알아요?
+    글로리아: 로사한테 뭘 부탁하는 사람은 없어요. 그냥 해요. 좋아요. 야간 근무에 대해 물어봤죠. 이제 내가 물어볼게요. 야간 근무에 대해 여러분은 알고 나는 모르는 게 뭐예요?
 
 035. JENNY: Nothing. You know more than we do. But we can tell you what your night staff told us. In the last eight weeks. Zoe?
     제니: 아무것도요. 글로리아 씨가 저희보다 많이 아세요. 근데 지난 8주 동안 야간 직원분들이 저희한테 한 말은 전해 드릴 수 있어요. 조이?
@@ -178,7 +178,7 @@
     브랜던: 하역장에 가서 여쭤봤어요. 계획 세우기 전에요. 우리 상사한테 규칙이 있어요. 먼저 듣는다.
 
 055. BRANDON: For twelve hospitals, we'd use the trucks that already deliver to forty corner stores. Seven of your hospitals are less than a mile from a store on our route. The other five need a new route.
-    브랜던: 병원 열두 곳은 동네 가게 40곳에 이미 배송하는 트럭을 쓸 거예요. 병원 일곱 곳은 우리 노선 가게에서 1마일도 안 떨어져 있어요. 나머지 다섯 곳은 새 노선이 필요하고요.
+    브랜던: 병원 열두 곳에는 동네 가게 40곳에 이미 배송하는 트럭을 쓸 거예요. 병원 일곱 곳은 우리 노선 가게에서 1마일도 안 떨어져 있어요. 나머지 다섯 곳은 새 노선이 필요하고요.
 
 056. BRANDON: And the packs. Last week, we signed with our co-packer in Pennsylvania. Their machine can make fifteen thousand packs a month now, and more if we grow. No more packing by hand.
     브랜던: 그리고 팩. 지난주에 펜실베이니아 위탁생산업체랑 계약했어요. 그쪽 기계로 지금 한 달에 1만 5천 팩을 만들 수 있고, 커지면 더 만들 수 있어요. 이제 손으로 조립 안 해요.
@@ -190,7 +190,7 @@
     브랜던: 3주 동안요. 매일.
 
 059. GLORIA: Okay. Here's my problem. And it's a real problem. Not a negotiation trick. I have a vending contract until 2028. And for any contract with all twelve hospitals, procurement rules say I have to do an RFP.
-    글로리아: 좋아요. 내 문제는 이거예요. 그리고 진짜 문제예요. 협상 기술이 아니라. 2028년까지 자판기 계약이 있어요. 그리고 병원 열두 곳 전체와 하는 계약은 구매 규정상 RFP를 해야 해요.
+    글로리아: 좋아요. 내 문제는 이거예요. 그리고 진짜 문제예요. 협상용 술수가 아니라. 2028년까지 자판기 계약이 있어요. 그리고 병원 열두 곳 전체와 하는 계약은 구매 규정상 RFP를 해야 해요.
 
 060. EVAN: RFP?
     에반: RFP요?
@@ -229,7 +229,7 @@
     제니: 먼저, 자판기 계약이요. 저희는 자판기를 대체하려는 게 아니에요. 자판기는 복도랑 로비에 있잖아요. 저희는 휴게실에 있어요. 병동 안에요. 자판기 회사가 없는 곳이요. 맞나요?
 
 072. GLORIA: The contract covers vending machines in public areas. Break rooms aren't in the contract. Huh. You read the contract?
-    글로리아: 계약은 공공장소 자판기만 다뤄요. 휴게실은 계약에 없어요. 흠. 계약서를 읽었어요?
+    글로리아: 계약은 공용 공간 자판기만 다뤄요. 휴게실은 계약에 없어요. 흠. 계약서를 읽었어요?
 
 073. JENNY: Bev sent me a copy in June. I read it three times. Break rooms aren't on any page.
     제니: 6월에 베브 씨가 사본을 보내 줬어요. 세 번 읽었어요. 휴게실은 어느 페이지에도 없어요.
@@ -313,7 +313,7 @@
     제니: 물론이죠.
 
 100. GLORIA: When your colleague started with numbers, I almost ended the meeting. Twenty vendors a year start with numbers. Then you stopped him and asked about my worst night. Nobody has ever asked me that.
-    글로리아: 동료분이 숫자부터 시작했을 때 미팅을 끝낼 뻔했어요. 1년에 업체 스무 곳이 숫자부터 시작하거든요. 근데 당신이 그 사람을 멈추고 내 최악의 밤을 물었어요. 그런 걸 물어본 사람은 처음이에요.
+    글로리아: 동료분이 숫자부터 시작했을 때 미팅을 끝낼 뻔했어요. 1년에 업체 스무 곳이 숫자부터 시작하거든요. 근데 제니가 동료분을 말리고 내 최악의 밤을 물었어요. 그런 걸 물어본 사람은 처음이에요.
 
 101. BRANDON: That was my fault. I was nervous.
     브랜던: 그건 제 잘못이었어요. 긴장해서요.

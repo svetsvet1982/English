@@ -49,10 +49,10 @@
     조이: 그러니까. 그리고 우리 가족은 엄청 많고, 시끄럽고, 스물두 명밖에 안 되는데 항상 쉰 명분을 요리해. 한 명 더 와도 아무도 눈치 못 채.
 
 012. JENNY: Are you sure your mom won't mind?
-    제니: 진짜 어머니가 괜찮아하실까요?
+    제니: 어머니가 진짜 괜찮으실까요?
 
 013. ZOE: My mom will be offended if you don't come. Now that I've told her about you, she's already planning what to feed you. Take the ferry with me. Thursday, eleven o'clock.
-    조이: 네가 안 오면 우리 엄마 서운해하셔. 너 얘기를 벌써 해서, 뭐 먹일지 계획 중이셔. 나랑 페리 타고 가자. 목요일 열한 시.
+    조이: 네가 안 오면 우리 엄마 서운해하셔. 네 얘기를 벌써 해서, 뭐 먹일지 계획 중이셔. 나랑 페리 타고 가자. 목요일 열한 시.
 
 014. JENNY: The Staten Island Ferry. I've never been on it.
     제니: 스태튼아일랜드 페리. 한 번도 안 타 봤어요.
@@ -79,7 +79,7 @@
     제니: 네.
 
 022. ZOE: How are you actually doing? Not the "I'm fine" answer. The real one.
-    조이: 너 실제로 어때? "괜찮아요" 말고. 진짜 대답으로.
+    조이: 너 진짜 어떻게 지내? "괜찮아요" 말고. 진짜 대답으로.
 
 023. JENNY: Honestly? I'm tired, Zoe. I'm so tired. I'm not gonna lie, these twelve weeks have been the hardest of my life.
     제니: 솔직히요? 피곤해요, 조이. 너무 피곤해요. 거짓말 안 할게요. 이 12주가 제 인생에서 제일 힘들었어요.
@@ -151,7 +151,7 @@
     대니: 영업! 좋네. 난 차 팔아. 하일런 대로에 있는 도요타 대리점. 너한텐 뭐가 제일 힘들어?
 
 046. JENNY: The hardest part? Probably getting people to listen to me. I'm new, and I'm young, and I'm from Ohio, so nobody takes me seriously yet.
-    제니: 제일 힘든 거요? 아마 사람들이 제 말을 듣게 하는 거요. 신입이고, 어리고, 오하이오 출신이라서 아직 아무도 저를 진지하게 안 받아 줘요.
+    제니: 제일 힘든 거요? 아마 사람들이 제 말을 듣게 하는 거요. 신입이고, 어리고, 오하이오 출신이라서 아직 아무도 저를 진지하게 대해 주지 않아요.
 
 047. DANNY: Same. When I started, every customer asked to talk to someone older. I was twenty-two. I had a baby face. One guy asked me if my dad worked there.
     대니: 나도 그랬어. 처음 시작했을 때 손님마다 나이 많은 사람이랑 얘기하겠다고 했어. 스물두 살이었고, 동안이었거든. 어떤 아저씨는 우리 아빠가 거기서 일하냐고 물어봤어.
@@ -334,7 +334,7 @@
     제니: 1년만 버텨 봐라.
 
 107. ABUELA: The first year is always like this. For everybody. Danny, Zoe, me, your father too, I bet. The first year, you're not living. You're just learning how to live here.
-    할머니: 첫해는 누구나 다 이래. 대니도, 조이도, 나도, 내기하는데 너네 아빠도. 첫해엔 사는 게 아니야. 여기서 사는 법을 배우는 거지.
+    할머니: 첫해는 누구나 다 이래. 대니도, 조이도, 나도, 아마 너네 아빠도 그랬을걸. 첫해엔 사는 게 아니야. 여기서 사는 법을 배우는 거지.
 
 108. JENNY: How long have I been here? Twelve weeks. That's not even a quarter of a year.
     제니: 제가 여기 온 지 얼마나 됐지? 12주. 1년의 4분의 1도 안 되네요.
@@ -370,7 +370,7 @@
     조이: 추수감사절에?
 
 119. JENNY: "Happy Thanksgiving, Jenny from Bramble. Rosa brought four nurses this week. All of them bought your bars. I need twenty more boxes on Monday. Don't forget to call me. Hector."
-    제니: "추수감사절 잘 보내요, 브램블의 제니 씨. 로사가 이번 주에 간호사 네 명을 데려왔어요. 다들 당신네 바를 샀어요. 월요일에 스무 상자 더 필요해요. 전화하는 거 잊지 말고요. 엑토르."
+    제니: "추수감사절 잘 보내요, 브램블의 제니 씨. 로사가 이번 주에 간호사 네 명을 데려왔어요. 다들 제니 씨네 바를 샀어요. 월요일에 스무 상자 더 필요해요. 전화하는 거 잊지 말고요. 엑토르."
 
 120. JENNY: Twenty more boxes. Okay. Forty weeks. I can do this.
     제니: 스무 상자 더. 좋아. 40주. 할 수 있어.

@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Brandon, Melissa Grant(헤드헌터, 단역), Dad, Hector, Rosa(머시 힐 간호사, 단역), Zoe, Todd
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 이직 제안 받기, 고민하기, 정중하게 거절하기, 관계 유지하기
-> - 이번 화의 핵심 표현: "poach", "recruiter", "headhunter", "counteroffer", "sleep on it", "I'm flattered, but—", "burn bridges", "keep the door open", "golden handcuffs"
+> - 이번 화의 핵심 표현: "poach", "recruiter", "headhunter", "counteroffer", "sleep on it", "I'm flattered, but—", "burn bridges"
 > - 복선/연결: 아빠의 마지막 출근일 3월 31일(→3부 5화) · 로사와 첫 대화 — 야간 근무자의 하루(→3부 4화, Bramble Works) · 브랜던이 결정을 미룸(→3부 12화 크레스트필드 거절) · 토드의 맞제안 10%
 
 ---
@@ -52,7 +52,7 @@
     제니: "젊은 사람 두 명"?
 
 013. BRANDON: That's the other thing. They want both of us. They asked if you'd come too. The recruiter's name is Melissa. She's going to call you this afternoon.
-    브랜던: 그게 또 다른 거야. 우리 둘 다 원해. 너도 오겠냐고 물어봤어. 헤드헌터 이름은 멜리사야. 오늘 오후에 너한테 전화할 거야.
+    브랜던: 그리고 또 하나 있어. 우리 둘 다 원해. 너도 오겠냐고 물어봤어. 헤드헌터 이름은 멜리사야. 오늘 오후에 너한테 전화할 거야.
 
 014. JENNY: They're trying to poach us. Both of us.
     제니: 우리를 빼 가려는 거네. 둘 다.
@@ -60,7 +60,7 @@
 015. BRANDON: That's the word for it. Poach. Like an egg. Jenny, think about it. Todd gave you an impossible quota. Caroline is on a special project. Calder might buy the company and fire half the floor. Crestfield is huge. It's safe.
     브랜던: 딱 그 단어지. 빼 가기. 달걀 데치듯이. 제니, 생각해 봐. 토드는 너한테 불가능한 할당량을 줬어. 캐롤라인은 특별 프로젝트 중이고. 칼더가 회사를 사서 층의 절반을 자를 수도 있어. 크레스트필드는 엄청 커. 안전하잖아.
 
-016. JENNY: Crestfield Sparkle has the same sugar as soda. Kayla says it tastes like cardboard.
+016. JENNY: Crestfield Sparkle has as much sugar as soda. Kayla says it tastes like cardboard.
     제니: 크레스트필드 스파클은 설탕이 탄산음료랑 똑같아. 케일라는 골판지 맛이래.
 
 017. BRANDON: I'm not asking you to drink it. I'm asking you to sell it. For thirty percent more.
@@ -97,7 +97,7 @@
     제니: 그린웨이요? 누구요?
 
 028. MELISSA: I can't tell you that. But they said you're the person at Bramble who actually knows what's happening in the stores.
-    멜리사: 그건 말씀드릴 수 없어요. 근데 제니 씨가 브램블에서 매장에서 무슨 일이 일어나는지 실제로 아는 사람이라고 했대요.
+    멜리사: 그건 말씀드릴 수 없어요. 근데 브램블에서 매장 상황을 실제로 아는 사람은 제니 씨라고 하더라고요.
 
 029. JENNY: What's the role?
     제니: 어떤 자리예요?
@@ -162,8 +162,8 @@
 049. JENNY: Who will I learn from?
     제니: 누구한테 배울 수 있을까?
 
-050. DAD: At the big company, my boss was a guy who'd never been on a farm. At my company, my boss was the guy who taught me "listen more than you talk." I stayed. Thirty-two years. Best decision I ever made, until this week.
-    아빠: 큰 회사에선 내 상사가 농장에 한 번도 안 가 본 사람이었어. 우리 회사에선 "말하는 것보다 더 많이 들어라"를 가르쳐 준 사람이 상사였고. 그래서 남았지. 32년. 이번 주 전까지는 아빠 인생 최고의 결정이었어.
+050. DAD: At the big company, my boss would've been a guy who'd never been on a farm. At my company, my boss was the guy who taught me "listen more than you talk." I stayed. Thirty-two years. Best decision I ever made, until this week.
+    아빠: 큰 회사에 갔으면 상사가 농장에 한 번도 안 가 본 사람이었을 거야. 우리 회사에선 "말하는 것보다 더 많이 들어라"를 가르쳐 준 사람이 상사였고. 그래서 남았지. 32년. 이번 주 전까지는 아빠 인생 최고의 결정이었어.
 
 051. JENNY: Until this week.
     제니: 이번 주 전까지는.
@@ -181,19 +181,19 @@
     엑토르: 브램블의 제니 씨! 토요일에? 아침 일곱 시에? 길 잃었어요?
 
 056. JENNY: I'm not lost. I'm your account manager now. Well, sort of. You're one of my forty stores. I wanted to see the nurses.
-    제니: 안 잃었어요. 이제 제가 엑토르 씨 거래처 담당이에요. 음, 비슷한 거요. 제 매장 40곳 중 하나세요. 간호사분들 보고 싶었어요.
+    제니: 길 안 잃었어요. 이제 제가 엑토르 씨 거래처 담당이에요. 음, 비슷한 거요. 제 매장 40곳 중 하나세요. 간호사분들 보고 싶었어요.
 
 057. HECTOR: Then you're right on time. Here they come. The night shift. Rosa! Come here. This is Jenny. The granola girl.
     엑토르: 그럼 딱 맞춰 왔네. 저기 온다. 야간 근무조. 로사! 이리 와요. 이쪽이 제니예요. 그래놀라 아가씨.
 
 058. ROSA: You're Jenny? Hector talks about you all the time. "Jenny from Bramble this, Jenny from Bramble that."
-    로사: 당신이 제니예요? 엑토르가 맨날 당신 얘기를 해요. "브램블의 제니가 이랬고, 브램블의 제니가 저랬고."
+    로사: 제니 씨예요? 엑토르가 맨날 제니 씨 얘기를 해요. "브램블의 제니가 이랬고, 브램블의 제니가 저랬고."
 
 059. JENNY: Hi, Rosa. It's so nice to finally meet you. You're the reason the bars are next to the register.
     제니: 안녕하세요, 로사 씨. 드디어 만나서 정말 반가워요. 계산대 옆에 바가 있는 게 로사 씨 덕분이에요.
 
 060. ROSA: I'm glad they are. I just finished twelve hours. I haven't eaten since eleven o'clock last night. Can I tell you something? These bars saved my life this winter.
-    로사: 있어서 다행이에요. 방금 열두 시간 끝났어요. 어젯밤 열한 시 이후로 아무것도 못 먹었어요. 하나 말해도 돼요? 이 바들이 올겨울에 내 목숨을 구했어요.
+    로사: 있어서 다행이에요. 방금 열두 시간 근무 끝났어요. 어젯밤 열한 시 이후로 아무것도 못 먹었어요. 하나 말해도 돼요? 이 바들이 올겨울에 내 목숨을 구했어요.
 
 061. JENNY: Since eleven o'clock? Why so long?
     제니: 열한 시 이후로요? 왜 그렇게 오래요?
@@ -226,10 +226,10 @@
     제니: 왜 그런 걸 물어보세요?
 
 071. HECTOR: Because every sales guy who ever called me left after six months. A new guy calls. He doesn't know my name. He doesn't know Rosa. He asks me if I want a discount. So I'm asking. If you leave, who do we call?
-    엑토르: 나한테 전화했던 영업사원들은 다 6개월 만에 떠났거든요. 새 사람이 전화해요. 내 이름도 몰라요. 로사도 모르고. 할인 원하냐고만 물어요. 그래서 묻는 거예요. 당신이 떠나면 우린 누구한테 전화해요?
+    엑토르: 나한테 전화했던 영업사원들은 다 6개월 만에 떠났거든요. 새 사람이 전화해요. 내 이름도 몰라요. 로사도 모르고. 할인 원하냐고만 물어요. 그래서 묻는 거예요. 제니 씨가 떠나면 우린 누구한테 전화해요?
 
 072. JENNY: "If you leave, who do we call?"
-    제니: "당신이 떠나면 우린 누구한테 전화해요?"
+    제니: "제니 씨가 떠나면 우린 누구한테 전화해요?"
 
 073. HECTOR: Is that a strange question?
     엑토르: 이상한 질문이에요?
@@ -244,7 +244,7 @@
     제니: 트랙터를 파세요. 농부들한테. 32년이요. 회사가 아빠 사무소를 닫는데, 농부들이 "우린 누구한테 전화하나?"라고 물었대요. 그래서 아빠가 그분들을 위해 자기 사업을 시작하세요.
 
 077. HECTOR: Your dad sounds like a good man. And you sound like his daughter.
-    엑토르: 아버님이 좋은 분 같네요. 그리고 당신은 그분 딸 같고요.
+    엑토르: 아버님이 좋은 분 같네요. 그리고 제니 씨는 딱 그분 딸이네요.
 
 078. JENNY: Hector, I'm not leaving. I'll still be here in six months. And you'll still be able to call me.
     제니: 엑토르 씨, 저 안 떠나요. 6개월 뒤에도 여기 있을 거예요. 그리고 그때도 저한테 전화하실 수 있어요.
@@ -298,12 +298,12 @@
     브랜던: 30퍼센트를 거절했다고?
 
 095. JENNY: My dad asked me, "Who will you learn from?" Then Hector asked me, "If you leave, who do we call?" I didn't have a good answer for either question. Except Bramble.
-    제니: 아빠가 "누구한테 배울 수 있을까?"라고 물었어. 그다음엔 엑토르 씨가 "당신이 떠나면 우린 누구한테 전화해요?"라고 물었고. 두 질문 다 좋은 대답이 없더라. 브램블 말고는.
+    제니: 아빠가 "누구한테 배울 수 있을까?"라고 물었어. 그다음엔 엑토르 씨가 "제니 씨가 떠나면 우린 누구한테 전화해요?"라고 물었고. 두 질문 다 좋은 대답이 없더라. 브램블 말고는.
 
 096. BRANDON: Even with Todd?
     브랜던: 토드가 있는데도?
 
-097. JENNY: Todd is acting. Caroline said remember that word. Acting.
+097. JENNY: Todd is acting. Caroline said to remember that word. Acting.
     제니: 토드는 대행이잖아. 캐롤라인이 그 단어 기억하라고 했어. 대행.
 
 098. BRANDON: Okay. So here's my problem. I told Todd about the offer on Friday.

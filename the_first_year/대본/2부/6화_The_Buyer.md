@@ -28,7 +28,7 @@
     제니: 네. 메모할게요.
 
 005. TODD: And if she asks you a question directly, keep it short. Then look at me. I'll take it from there.
-    토드: 그리고 패티가 직접 질문하면 짧게 대답해요. 그다음엔 나를 봐요. 그다음은 내가 할게요.
+    토드: 그리고 패티가 직접 질문하면 짧게 대답해요. 그다음엔 나를 봐요. 거기서부턴 내가 할게요.
 
 006. JENNY: Got it. Can I ask what you think she'll ask about?
     제니: 알겠어요. 패티가 뭘 물어볼 것 같은지 여쭤봐도 될까요?
@@ -64,7 +64,7 @@
     제니: …네.
 
 017. DANA: Jenny! Finally, a face! I've been emailing you for four months.
-    데이나: 제니 씨! 드디어 얼굴 보네! 넉 달 동안 메일만 주고받았잖아요.
+    데이나: 제니 씨! 드디어 얼굴 보네요! 넉 달 동안 메일만 주고받았잖아요.
 
 018. JENNY: Dana! Hi! It's so nice to meet you in person.
     제니: 데이나 씨! 안녕하세요! 직접 만나서 너무 반가워요.
@@ -120,8 +120,8 @@
 035. PATTY: How strong?
     패티: 얼마나 좋은데요?
 
-036. TODD: Very strong. Our bars are one of your top-selling granola brands.
-    토드: 아주 좋아요. 우리 바가 그쪽에서 제일 잘 팔리는 그래놀라 브랜드 중 하나예요.
+036. TODD: Very strong. We're one of your top-selling granola brands.
+    토드: 아주 좋아요. 우리가 그쪽에서 제일 잘 팔리는 그래놀라 브랜드 중 하나예요.
 
 037. PATTY: "One of." That's not a number, Todd. Here's what I want to know. In November, you asked me to send twice as many trucks to twenty-three stores. My people did a lot of work for that. How did it go?
     패티: "중 하나." 그건 숫자가 아니에요, 토드. 내가 알고 싶은 건 이거예요. 11월에 매장 23곳에 트럭을 두 배로 보내 달라고 했잖아요. 우리 직원들이 그것 때문에 일을 많이 했어요. 어떻게 됐어요?
@@ -190,7 +190,7 @@
     패티: 엔드캡 23개. 아무도 들어 본 적 없는 신제품 음료에.
 
 059. TODD: For a brand that just grew thirty-one percent in those exact stores.
-    토드: 바로 그 매장들에서 방금 31퍼센트 성장한 브랜드에요.
+    토드: 바로 그 매장들에서 방금 31퍼센트 성장한 브랜드예요.
 
 060. PATTY: Using her number.
     패티: 저 사람 숫자를 쓰는군요.
@@ -220,7 +220,7 @@
     패티: 읽어 봐요.
 
 069. JENNY: It says, "What if we start smaller?" Instead of two hundred stores, what if Fizz starts in the stores where Bramble already sells best? The slotting fee is smaller, and the risk is smaller for both of us.
-    제니: "더 작게 시작하면?"이라고 써 있어요. 매장 200곳 대신, 브램블이 이미 제일 잘 팔리는 매장에서 피즈를 시작하면 어떨까요? 입점비도 적어지고, 양쪽 다 위험이 줄어요.
+    제니: "더 작게 시작하면?"이라고 쓰여 있어요. 매장 200곳 대신, 브램블이 이미 제일 잘 팔리는 매장에서 피즈를 시작하면 어떨까요? 입점비도 적어지고, 양쪽 다 위험이 줄어요.
 
 070. PATTY: How many stores?
     패티: 매장 몇 곳이요?
@@ -294,7 +294,7 @@
 093. JENNY: You asked me if I had the numbers. And you said, "Go ahead."
     제니: 저한테 숫자 있냐고 물어보셨잖아요. 그리고 "해요"라고 하셨고요.
 
-094. TODD: I know what I said. I'm saying for the future. Patty is my account. When she starts asking you instead of me, that's a problem.
+094. TODD: I know what I said. I'm talking about the future. Patty is my account. When she starts asking you instead of me, that's a problem.
     토드: 내가 뭐라고 했는지 알아요. 앞으로를 위해 하는 말이에요. 패티는 내 거래처예요. 나 대신 제니한테 묻기 시작하면 그건 문제예요.
 
 095. JENNY: Why is it a problem? We're on the same team. The numbers were in my notes. You told me to take notes.

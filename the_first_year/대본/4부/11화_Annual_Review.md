@@ -103,7 +103,7 @@
     캐롤라인: 에반이 썼어요. "첫날 저한테 파란 수첩을 줬어요. 제가 고객한테 최저가를 보냈을 때 직접 고객한테 전화해서 '제 잘못이에요'라고 했어요. 저도 그런 매니저가 되고 싶어요."
 
 030. CAROLINE: Frank wrote one sentence. "She doesn't forget the warehouse." From Frank, that's a novel.
-    캐롤라인: 프랭크는 한 문장 썼어요. "창고를 잊지 않는다." 프랭크한테서 그건 장편 소설이에요.
+    캐롤라인: 프랭크는 한 문장 썼어요. "창고를 잊지 않는다." 프랭크치고는 장편 소설이에요.
 
 031. CAROLINE: Raj wrote, "She gave me a Greenway idea from Patty on the best day of her career. On speaker. She could have kept it."
     캐롤라인: 라즈가 썼어요. "커리어 최고의 날에 패티한테서 나온 그린웨이 아이디어를 나한테 줬다. 스피커폰으로. 가져갈 수도 있었는데."
@@ -163,7 +163,7 @@
     제니: 코디네이터셨어요? 하워드가 한 번 말해 줬어요. 11월에. "내가 한 말 잊어요"라고 했어요.
 
 050. CAROLINE: Howard has known for twenty years. He was in finance. He taught me pivot tables. At nine p.m. With noodles.
-    캐롤라인: 하워드는 20년 동안 알았어요. 그때 재무팀이었죠. 나한테 피벗 테이블을 가르쳐 줬어요. 밤 아홉 시에. 컵라면 먹으면서.
+    캐롤라인: 하워드는 20년째 알고 있어요. 그때 재무팀이었죠. 나한테 피벗 테이블을 가르쳐 줬어요. 밤 아홉 시에. 컵라면 먹으면서.
 
 051. JENNY: He did the same thing for me.
     제니: 저한테도 똑같이 해 주셨어요.
@@ -220,7 +220,7 @@
     캐롤라인: 팀원은 네 명이에요. 브랜던은 어소시에이트 매니저로 승진해서 배송 경로와 신규 거래처를 맡아요. 조이는 신사업 개발팀 전일제, 고객 인사이트 리드로. 그리고 새 코디네이터 두 명. 첫 번째 사람이 8일에 출근해요.
 
 069. JENNY: The eighth. That's why you moved my review.
-    제니: 8일. 그래서 제 평가를 옮기셨구나.
+    제니: 8일. 그래서 제 평가를 옮기셨군요.
 
 070. CAROLINE: Her first day is your anniversary. I thought you'd like that.
     캐롤라인: 그 사람 첫날이 제니 1주년이에요. 좋아할 것 같았어요.
@@ -289,7 +289,7 @@
     제니: 진짜요?
 
 092. CAROLINE: A manager who doesn't negotiate for herself won't negotiate for her team. And your team deserves someone who asks.
-    캐롤라인: 자기를 위해 협상하지 않는 매니저는 팀을 위해서도 협상하지 않아요. 그리고 제니 팀은 물어봐 주는 사람을 가질 자격이 있어요.
+    캐롤라인: 자기를 위해 협상하지 않는 매니저는 팀을 위해서도 협상하지 않아요. 그리고 제니 팀에는 물어봐 주는 사람이 있어야 해요.
 
 093. JENNY: Then I want to ask about one more thing. Zoe. Full-time in Business Development. Customer Insights Lead. Is that a promotion?
     제니: 그럼 하나 더 여쭤보고 싶어요. 조이요. 신사업 개발팀 전일제. 고객 인사이트 리드. 그게 승진이에요?
@@ -349,7 +349,7 @@
     에반: 초록불. 3주 차부터 계속 초록불이었어요. 여기요, 레지 씨. 돌려드려야 해요.
 
 112. REGGIE: I'll keep it safe. For when you come back.
-    레지: 잘 보관해 둘게요. 돌아올 때를 위해서.
+    레지: 잘 보관해 둘게요. 돌아오면 쓰게.
 
 113. EVAN: Jenny, I want to give you something. My blue notebook. It's full. Every page. Can you keep it? For the next intern?
     에반: 제니, 드릴 게 있어요. 제 파란 수첩이요. 꽉 찼어요. 모든 페이지가요. 보관해 주실래요? 다음 인턴을 위해서요?
@@ -358,7 +358,7 @@
     제니: 에반. 진짜요? 이건 에반 거잖아요.
 
 115. EVAN: Page one says, "Questions are cheap." The last page says, "Check the 'To' line three times." Everything I learned is in there. The next person should have it.
-    에반: 1페이지엔 "질문은 싸다"라고 써 있어요. 마지막 페이지엔 "'받는 사람' 칸을 세 번 확인하라"고 써 있고요. 제가 배운 게 전부 거기 있어요. 다음 사람이 가져야 해요.
+    에반: 1페이지엔 "질문은 싸다"라고 쓰여 있어요. 마지막 페이지엔 "'받는 사람' 칸을 세 번 확인하라"고 쓰여 있고요. 제가 배운 게 전부 거기 있어요. 다음 사람이 가져야 해요.
 
 116. JENNY: Then I'll keep it. Next to mine. Evan, I talked to Caroline. If you want to come back after you graduate in May, there's a coordinator job. On Bramble Works. You don't have to decide now.
     제니: 그럼 보관할게요. 제 거 옆에. 에반, 캐롤라인이랑 얘기했어요. 5월에 졸업하고 돌아오고 싶으면 코디네이터 자리가 있어요. 브램블 웍스에요. 지금 정할 필요는 없어요.

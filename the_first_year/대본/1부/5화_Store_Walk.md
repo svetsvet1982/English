@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Gus Romero(파크 슬로프점 매니저, 단역), Tony(진열 담당 직원, 단역), Zoe(전화), Kayla(고등학생, 단역), Dad(전화), Nina
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 현장 방문, 낯선 사람에게 묻기, 관찰 내용 정리
-> - 이번 화의 핵심 표현: "store visit", "shelf placement", "eye level", "endcap", "facing", "out of stock", "foot traffic", "Mind if I ask—", "I'm not here to cause trouble."
+> - 이번 화의 핵심 표현: "store visit", "planogram", "eye level", "endcap", "facing", "sell out", "a fresh pair of eyes", "Mind if I ask—", "I'm not here to cause trouble."
 > - 복선/연결: 맨 아래 칸의 브램블 바(→2부 12화 눈높이 칸) · 경쟁사 Crestfield의 엔드캡 · 자동 재주문 시스템의 악순환(→1부 6화 토드가 이 메모로 성과를 냄) · 하교 시간 10대(→1부 8화 매기와의 엘리베이터 대화) · 아빠의 "가게 사람들 얘기를 들어"(→1부 9화 Cold Call)
 
 ---
@@ -25,7 +25,7 @@
     제니: 아뇨, 아뇨, 주차 얘기 아니에요. 브램블 앤 코의 제니 월시예요. 그래놀라 바 만드는 회사요. 이번 주에 브루클린 매장들을 방문하고 있어요.
 
 004. GUS: A store visit. In the rain. On a Wednesday. Let me guess. Someone at corporate is mad about something.
-    거스: 매장 방문이라. 비 오는 수요일에. 맞혀 볼까요. 본사에서 누가 뭔가에 화났구나.
+    거스: 매장 방문이라. 비 오는 수요일에. 맞혀 볼까요. 본사에서 누가 뭔가에 화났군요.
 
 005. JENNY: Nobody's mad, I promise. I'm not here to cause trouble. I just want to see the shelves and, if you have a minute, ask you a few questions.
     제니: 아무도 화 안 났어요, 진짜예요. 문제 일으키러 온 거 아니에요. 그냥 선반을 보고, 시간 괜찮으시면 몇 가지 여쭤보고 싶어요.
@@ -90,11 +90,11 @@
 025. TONY: Sure. The system looks at how many we sold last week, and it orders about the same amount for next week. It arrives on Monday.
     토니: 네. 시스템이 지난주에 얼마나 팔렸는지 보고, 다음 주에 거의 같은 양을 주문해요. 월요일에 도착하고요.
 
-026. JENNY: Okay, but what if you run out on Wednesday? Then you didn't sell anything Thursday, Friday, Saturday, or Sunday.
-    제니: 네, 근데 수요일에 다 떨어지면요? 그럼 목, 금, 토, 일요일엔 하나도 못 판 거잖아요.
+026. JENNY: Okay, but what if you run out on Wednesday? Then you don't sell anything Thursday, Friday, Saturday, or Sunday.
+    제니: 네, 근데 수요일에 다 떨어지면요? 그럼 목, 금, 토, 일요일엔 하나도 못 파는 거잖아요.
 
 027. TONY: Right. So the system thinks nobody wanted them on those days.
-    토니: 맞아요. 그래서 시스템은 그날엔 아무도 안 샀다고 생각하죠.
+    토니: 맞아요. 그래서 시스템은 그날엔 아무도 안 원했다고 생각하죠.
 
 028. JENNY: So it orders the same small amount again. And they run out again on Wednesday. And it happens again the next week.
     제니: 그러니까 또 똑같이 조금만 주문하고요. 또 수요일에 다 떨어지고. 그다음 주에도 또 그렇고.

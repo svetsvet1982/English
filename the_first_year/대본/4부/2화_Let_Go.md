@@ -5,7 +5,7 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 2화 · 입사 42주차 · 서사 기능: 위임을 배우다
 > - 배경: 아스토리아 아파트(월요일 자정) → 비상계단(화요일 오전, 브랜던) → 12층 캐롤라인 사무실(화요일 오후) → 회의실 Fig(수요일, 팀) → 머시 힐 하역장(목요일 오전 10시, 첫 정기 배송). 2027년 6월 21일~24일.
-> - 등장인물: Jenny, Nina, Brandon, Frank(전화), Caroline, Zoe, Evan, Dwayne(배송 트럭 기사, 단역), Bev
+> - 등장인물: Jenny, Nina, Brandon, Frank(전화), Caroline, Zoe, Evan, Dwayne(배송 트럭 기사, 단역), Bev, Rosa
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 위임하기, 마이크로매니징 알아차리기, 팀원에게 사과하기, 일을 통째로 넘기기
 > - 이번 화의 핵심 표현: "delegate", "micromanage", "hand off", "ownership", "bandwidth", "I trust you with this.", "let go", "That's on me."
@@ -114,7 +114,7 @@
 033. JENNY: Afraid to ask. After I told him questions are cheap.
     제니: 물어보지도 못하고. 질문은 싸다고 말해 줬는데.
 
-034. BRANDON: And Zoe found out you rewrote her survey from the nurses. Not from you. One of the nurses asked her why the questions changed.
+034. BRANDON: And Zoe found out from the nurses that you rewrote her survey. Not from you. One of the nurses asked her why the questions changed.
     브랜던: 그리고 조이는 네가 설문을 다시 쓴 걸 간호사들한테서 알았어. 너한테서가 아니라. 간호사 한 명이 질문이 왜 바뀌었냐고 물어봤대.
 
 035. JENNY: I'm a terrible manager.
@@ -169,10 +169,10 @@
     제니: 어떻게 멈춰요? 더 나아질 수 있는 게 보이면 그냥 고쳐 버려요. 어쩔 수가 없어요.
 
 052. CAROLINE: Let me tell you something I learned the hard way. When you were a coordinator, your job was to do excellent work. Your own work. And you did. Better than anyone.
-    캐롤라인: 내가 힘들게 배운 걸 하나 말해 줄게요. 코디네이터였을 땐 제니 일은 훌륭하게 일하는 거였어요. 자기 일을. 그리고 그렇게 했죠. 누구보다 잘.
+    캐롤라인: 내가 힘들게 배운 걸 하나 말해 줄게요. 코디네이터였을 땐 제니가 할 일은 일을 훌륭하게 해내는 거였어요. 자기 일을. 그리고 그렇게 했죠. 누구보다 잘.
 
 053. CAROLINE: You're a manager now. Your job isn't to be the best person on the team. It's to make them good. Those are completely different jobs.
-    캐롤라인: 이제 매니저예요. 제니 일은 팀에서 제일 잘하는 사람이 되는 게 아니에요. 그 사람들을 잘하게 만드는 거예요. 완전히 다른 일이에요.
+    캐롤라인: 이제 매니저예요. 제니가 할 일은 팀에서 제일 잘하는 사람이 되는 게 아니에요. 그 사람들을 잘하게 만드는 거예요. 완전히 다른 일이에요.
 
 054. JENNY: Make them good. Not be the best.
     제니: 그 사람들을 잘하게 만들기. 제일 잘하는 게 아니라.
@@ -190,7 +190,7 @@
     제니: 전 그 사람들을 믿어요. 정말로요.
 
 059. CAROLINE: Then show them. Delegate. Give them the whole job, not half of it. If Brandon owns the routes, he owns them. Even when he does it differently than you would.
-    캐롤라인: 그럼 보여 줘요. 위임해요. 일의 절반 말고 전부를 줘요. 브랜던이 배송 경로 담당이면, 그건 브랜던 거예요. 제니라면 다르게 할 방식이라도요.
+    캐롤라인: 그럼 보여 줘요. 위임해요. 일의 절반 말고 전부를 줘요. 브랜던이 배송 경로 담당이면, 그건 브랜던 거예요. 제니가 할 방식과 다르더라도요.
 
 060. JENNY: Even when it's wrong?
     제니: 틀렸을 때도요?
@@ -225,7 +225,7 @@
 070. JENNY: "You never let me finish anything."
     제니: "한 번도 제가 뭘 끝내게 놔두지 않으셨어요."
 
-071. CAROLINE: Here's what I want you to do. Go back to your team. Tell them what you did. Give back their work. And then hand off one big thing. Completely. Something that scares you to let go of.
+071. CAROLINE: Here's what I want you to do. Go back to your team. Tell them what you did. Give back their work. And then hand off one big thing. Completely. Something you're scared to let go of.
     캐롤라인: 이렇게 해 줬으면 해요. 팀한테 돌아가요. 뭘 했는지 말해요. 그 사람들 일을 돌려줘요. 그리고 큰일 하나를 넘겨요. 완전히. 내려놓기 무서운 걸로.
 
 072. JENNY: Something that scares me.
@@ -274,7 +274,7 @@
     제니: 오웬한테 했던 것처럼요. 그리고 브랜던. 네 경로는 오전 열 시야. 네가 맞았어. 하역장에 가서 길 씨 말을 들었잖아. 난 안 들었고.
 
 087. BRANDON: Thank you. That means a lot.
-    브랜던: 고마워. 그거 큰 의미야.
+    브랜던: 고마워. 그 말 들으니까 정말 좋다.
 
 088. JENNY: One more thing. Caroline told me to hand off something big. Something that scares me. Brandon, in the Gloria meeting, you'll present the delivery plan. All of it. Not me. You.
     제니: 하나 더요. 캐롤라인이 큰일 하나를 넘기라고 했어요. 무서운 걸로. 브랜던, 글로리아 씨 미팅에서 배송 계획은 네가 발표해. 전부. 내가 아니라. 너.
@@ -358,7 +358,7 @@
     브랜던: 규칙 하나. 그날. 알겠어.
 
 115. ROSA: Jenny! I saw the truck from the window. A real truck! With "Bramble" on the side. Does this mean you're staying?
-    로사: 제니! 창문으로 트럭 봤어요. 진짜 트럭! 옆에 "브램블"이라고 써 있는! 이거 계속 있는다는 뜻이에요?
+    로사: 제니! 창문으로 트럭 봤어요. 진짜 트럭! 옆에 "브램블"이라고 쓰여 있는! 이거 계속 있는다는 뜻이에요?
 
 116. JENNY: Rosa! You're still here? Your shift ended at seven.
     제니: 로사 씨! 아직 계세요? 근무 일곱 시에 끝났잖아요.

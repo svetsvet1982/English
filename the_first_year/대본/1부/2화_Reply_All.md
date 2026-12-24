@@ -8,7 +8,7 @@
 > - 등장인물: Jenny, Reggie, Luis(IT 담당, 단역), Todd, Brandon, Zoe, Caroline, Frank(전화), Nina
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 직장 상황: 이메일 실수와 수습, 업무 메일 쓰기
-> - 이번 화의 핵심 표현: "reply all", "recall a message", "heads-up", "FYI", "per my last email", "own it", "laugh it off", "double-check"
+> - 이번 화의 핵심 표현: "reply all", "recall a message", "recap email", "FYI", "per my last email", "own it", "laugh it off", "double-check"
 > - 복선/연결: 매기의 한 줄 답장(→1부 8화 매기가 제니 이름을 기억) · 프랭크 첫 목소리 등장(→1부 7화 Secaucus) · 제니가 잡아낸 토드 메일의 날짜 오류(→토드의 '검토 안 하는' 습관, 2부 8화 라벨 사고) · 커피머신 메일(→4부 8화 에반에게 보여 줌)
 
 ---
@@ -25,7 +25,7 @@
     레지: 뉴욕을 빨리 배우네요. 올라가요, 내가 문 열어 줄게요.
 
 004. LUIS: Jenny Walsh? I'm Luis from IT. Sorry about last week. Your laptop got sent to our Secaucus warehouse by mistake, so it spent the weekend with a bunch of granola.
-    루이스: 제니 월시 씨? IT팀 루이스예요. 지난주엔 죄송했어요. 노트북이 실수로 세컨커스 창고로 가는 바람에 주말 동안 그래놀라들이랑 같이 있었어요.
+    루이스: 제니 월시 씨? IT팀 루이스예요. 지난주엔 죄송했어요. 노트북이 실수로 시코커스 창고로 가는 바람에 주말 동안 그래놀라들이랑 같이 있었어요.
 
 005. JENNY: That's honestly the most Bramble thing I've ever heard. Thank you for bringing it.
     제니: 진짜 브램블다운 얘기네요. 가져다주셔서 감사해요.
@@ -57,7 +57,7 @@
 014. JENNY: Finally. So, last week you mentioned we could talk about the Greenway account. Is now a good time?
     제니: 드디어요. 지난주에 그린웨이 거래처 얘기를 하자고 하셨잖아요. 지금 괜찮으세요?
 
-015. TODD: Even better, I've got a real task for you. I had a call with Greenway's buyer assistant on Friday, and I need you to send her a recap email.
+015. TODD: Even better, I've got a real task for you. I had a call with the Greenway buyer's assistant on Friday, and I need you to send her a recap email.
     토드: 그보다 더 좋은 게 있어요. 진짜 일을 줄게요. 금요일에 그린웨이 바이어 어시스턴트랑 통화했는데, 그분한테 요약 메일 좀 보내 줘요.
 
 016. JENNY: A recap email. Like a summary of what you talked about?
@@ -91,7 +91,7 @@
     제니: 저는 그 통화에 없었는데요.
 
 026. TODD: Right, right. Just double-check it in the CRM and use whatever's in there. That's why I love having a coordinator. Fresh eyes.
-    토드: 아, 그렇지. CRM에서 다시 확인해서 거기 있는 날짜로 써요. 이래서 코디네이터가 있는 게 좋다니까. 새로운 눈.
+    토드: 아, 그렇지. CRM에서 다시 확인해서 거기 있는 날짜로 써요. 이래서 코디네이터가 있는 게 좋다니까. 새로운 시각.
 
 027. JENNY: Sure. I'll double-check it.
     제니: 네. 다시 확인할게요.
@@ -258,8 +258,8 @@
 081. CAROLINE: Caroline. I'm going to twelve. You?
     캐롤라인: 캐롤라인이라고 불러요. 난 12층 가요. 제니 씨는?
 
-082. JENNY: Fourteen. Legal sent me some contract forms. And, um, I guess you saw my email this morning.
-    제니: 저는 14층이요. 법무팀에서 계약 서류를 보내 줘서요. 그리고, 음, 오늘 아침 제 메일 보셨겠죠.
+082. JENNY: Fourteen. Legal has some contract forms for me. And, um, I guess you saw my email this morning.
+    제니: 저는 14층이요. 법무팀에서 받을 계약 서류가 있어서요. 그리고, 음, 오늘 아침 제 메일 보셨겠죠.
 
 083. CAROLINE: I did. Bottom line?
     캐롤라인: 봤어요. 결론은?
@@ -292,7 +292,7 @@
     제니: 토드 씨가… 그렇게 말했어요?
 
 093. CAROLINE: No. He forwarded his draft yesterday and your email today. I can read. This is my floor. Own it, Jenny. The good parts and the bad parts.
-    캐롤라인: 아니요. 어제 자기 초안을 보냈고, 오늘 제니 씨 메일을 보냈어요. 나도 읽을 줄 알아요. 여기서 내려요. 책임져요, 제니. 잘한 것도, 못한 것도.
+    캐롤라인: 아니요. 어제 자기 초안을 보냈고, 오늘 제니 씨 메일을 보냈어요. 나도 읽을 줄 알아요. 난 여기서 내려요. 책임져요, 제니. 잘한 것도, 못한 것도.
 
 094. JENNY: Own it. Okay.
     제니: 책임지기. 네.
@@ -322,7 +322,7 @@
     제니: 음. 네. 그거 저예요. 실례지만 누구세요?
 
 103. FRANK: Frank DeLuca. Operations. I'm down at the warehouse in Secaucus. I'm the guy who bought that coffee machine, so I wanted to hear about the dying spaceship myself.
-    프랭크: 프랭크 드루카. 운영팀이야. 세컨커스 창고에 있어. 그 커피머신 산 사람이 나라서, 죽어 가는 우주선 얘기를 직접 듣고 싶었지.
+    프랭크: 프랭크 드루카. 운영팀이야. 시코커스 창고에 있어. 그 커피머신 산 사람이 나라서, 죽어 가는 우주선 얘기를 직접 듣고 싶었지.
 
 104. JENNY: I'm so sorry, Mr. DeLuca. The machine is fine. Someone told me it was just warming up. I panicked.
     제니: 정말 죄송해요, 드루카 씨. 기계는 괜찮아요. 그냥 예열 중이었대요. 제가 당황했어요.
@@ -334,7 +334,7 @@
     제니: 그게 칭찬인지 잘 모르겠어요.
 
 107. FRANK: It's not. But it's close. If you ever come out to Secaucus, I'll show you the machine room. We've got a coffee machine from 1998 that still works.
-    프랭크: 칭찬은 아니야. 근데 비슷해. 혹시 세컨커스에 오면 기계실 구경시켜 줄게. 1998년에 산 커피머신이 아직도 돌아가.
+    프랭크: 칭찬은 아니야. 근데 비슷해. 혹시 시코커스에 오면 기계실 구경시켜 줄게. 1998년에 산 커피머신이 아직도 돌아가.
 
 108. JENNY: I'd like that. Thank you, Frank.
     제니: 좋아요. 감사해요, 프랭크.
@@ -345,7 +345,7 @@
 110. JENNY: When you say it like that, it sounds almost good.
     제니: 그렇게 말하니까 거의 좋은 일처럼 들리네.
 
-111. NINA: It is good. On my second week, I paged the wrong doctor at three in the morning. A cardiologist. For a splinter.
+111. NINA: It is good. In my second week, I paged the wrong doctor at three in the morning. A cardiologist. For a splinter.
     니나: 좋은 일이야. 나는 둘째 주에 새벽 세 시에 엉뚱한 의사를 호출했어. 심장 전문의를. 가시 박힌 환자 때문에.
 
 112. JENNY: A splinter? Nina!
@@ -354,7 +354,7 @@
 113. NINA: He was so angry. But the next week, he remembered my name and asked me to help him with a real patient. Mistakes make people notice you. Then you show them what you can do.
     니나: 엄청 화냈지. 근데 그다음 주에 내 이름을 기억하고 진짜 환자 도와 달라고 하더라. 실수하면 사람들이 너를 알아봐. 그다음에 네가 뭘 할 수 있는지 보여 주면 돼.
 
-114. JENNY: I've seen worse. You work in the ER.
+114. JENNY: You've seen worse. You work in the ER.
     제니: 더 심한 것도 봤겠지. 너 응급실에서 일하잖아.
 
 115. NINA: Hey, that's my line.

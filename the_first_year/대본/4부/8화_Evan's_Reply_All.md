@@ -97,7 +97,7 @@
     에반: 제가 다 망쳤어요. RFP. 병원 열두 곳. 이제 글로리아 씨가 4달러 75센트를 요구할 거예요. 모두가 한 일이. 저 때문에. 정말 죄송해요.
 
 028. JENNY: You didn't ruin everything. You made a mistake. Those are different. Okay. Here's what happens now. Rule one. Bad news the same day. Actually, the same hour.
-    제니: 다 망친 거 아니에요. 실수한 거예요. 둘은 달라요. 좋아요. 이제 이렇게 해요. 규칙 하나. 나쁜 소식은 그날. 사실은 그 시간 안에.
+    제니: 다 망친 거 아니에요. 실수한 거예요. 둘은 달라요. 좋아요. 이제 이렇게 해요. 규칙 하나. 나쁜 소식은 그날. 아니, 한 시간 안에.
 
 029. JENNY: I'm going to call Gloria. Right now. Before she calls us. Brandon, can you get Caroline and Howard on the phone? Tell them I'll come up in fifteen minutes.
     제니: 내가 글로리아 씨한테 전화할게요. 지금 당장. 그쪽이 우리한테 전화하기 전에. 브랜던, 캐롤라인이랑 하워드한테 연락해 줄래? 15분 뒤에 올라간다고 해 줘.
@@ -109,7 +109,7 @@
     에반: 저도 같이 가도 돼요? 통화하는 데?
 
 032. JENNY: Not this time. This call is mine. I'm your manager. That's my job.
-    제니: 이번엔 안 돼요. 이 통화는 내 거예요. 내가 에반 매니저잖아요. 그게 내 일이에요.
+    제니: 이번엔 안 돼요. 이 전화는 내가 해요. 내가 에반 매니저잖아요. 그게 내 일이에요.
 
 033. GLORIA: Jenny. I was just about to call you.
     글로리아: 제니. 막 전화하려던 참이었어요.
@@ -192,8 +192,8 @@
 059. JENNY: The customer was affected. You taught me. When the customer is affected, tell them first.
     제니: 고객이 영향을 받았으니까요. 캐롤라인이 가르쳐 주셨잖아요. 고객이 영향을 받으면 먼저 말하라고요.
 
-060. CAROLINE: I did teach you that. During the label.
-    캐롤라인: 그렇게 가르쳤죠. 라벨 때.
+060. CAROLINE: I did teach you that. During the label crisis.
+    캐롤라인: 그렇게 가르쳤죠. 라벨 사고 때.
 
 061. JENNY: And Caroline, this was my responsibility. Not Evan's. He's an intern. Eight weeks. I gave him the pricing thread without explaining that the two threads look almost the same. That's on me.
     제니: 그리고 캐롤라인, 이건 제 책임이에요. 에반 책임이 아니라. 에반은 인턴이에요. 8주 차. 두 스레드가 거의 똑같아 보인다는 설명도 없이 가격 스레드를 줬어요. 그건 제 잘못이에요.
@@ -264,7 +264,7 @@
 083. EVAN: The cat?
     에반: 고양이요?
 
-084. HOWARD: Last year, a man in my finance team replied all to the whole company with a photo of his cat in a Halloween costume. Three hundred and forty people. Do you know who that man was?
+084. HOWARD: Last year, a man on my finance team replied all to the whole company with a photo of his cat in a Halloween costume. Three hundred and forty people. Do you know who that man was?
     하워드: 작년에 우리 재무팀 남자가 전 직원한테 핼러윈 의상 입은 자기 고양이 사진으로 전체 회신을 했어요. 340명한테. 그 남자가 누군지 알아요?
 
 085. EVAN: No.
@@ -276,13 +276,13 @@
 087. EVAN: Jenny did that?
     에반: 제니가 그랬어요?
 
-088. HOWARD: Ask her. Here's the thing, Evan. People don't remember the mistake. They remember what you did next. The cat man hid for a month. Jenny wore "Reply All" on a T-shirt at Halloween. And won the costume contest.
+088. HOWARD: Ask her. Here's the thing, Evan. People don't remember the mistake. They remember what you did next. The cat man hid for a month. Jenny wore a "Reply All" T-shirt for Halloween. And won the costume contest.
     하워드: 물어봐요. 중요한 건 이거예요, 에반. 사람들은 실수를 기억하지 않아요. 그다음에 뭘 했는지를 기억하죠. 고양이 아저씨는 한 달 동안 숨었어요. 제니는 핼러윈에 "전체 회신" 티셔츠를 입고 와서 의상 콘테스트에서 1등 했고요.
 
 089. EVAN: She won?
     에반: 1등 했어요?
 
-090. HOWARD: First place. I was a calculator. I came third. My daughter made it. Drink your coffee. And next time, check the "To" line three times. Then send.
+090. HOWARD: First place. I was a calculator. I came in third. My daughter made it. Drink your coffee. And next time, check the "To" line three times. Then send.
     하워드: 1등. 난 계산기였어요. 3등 했고. 딸이 만들어 줬죠. 커피 마셔요. 그리고 다음엔 "받는 사람" 칸을 세 번 확인해요. 그다음에 보내요.
 
 091. EVAN: Three times. Like Jenny.
@@ -354,8 +354,8 @@
 113. JENNY: She remembers the numbers. And she'll remember that we called. That's what people remember, Evan. Not the mistake. What you did next.
     제니: 숫자를 기억하고 있어요. 그리고 우리가 전화한 것도 기억할 거예요. 사람들이 기억하는 건 그거예요, 에반. 실수가 아니라 그다음에 뭘 했는지.
 
-114. ZOE: Okay. Evan. I heard. Welcome to the club.
-    조이: 좋아. 에반. 들었어. 클럽에 온 걸 환영해.
+114. ZOE: Okay. Evan. I heard. We've all been there. Welcome to the club.
+    조이: 좋아. 에반. 들었어. 다들 겪어 봤어. 클럽에 온 걸 환영해.
 
 115. EVAN: What club?
     에반: 무슨 클럽이요?
@@ -391,7 +391,7 @@
 - **have someone's back** — ~의 편이 되어 주다, 지켜 주다 (063)
 - **be hard on someone** — ~에게 엄하게 대하다 (078~079)
 - **teachable moment** — 배움의 순간, 가르칠 기회 (103)
-- **We've all been there.** — 다들 겪어 봤어요 (전반)
+- **We've all been there.** — 다들 겪어 봤어요 (114)
 - **Welcome to the club.** — 너도 이제 같은 처지야, 클럽에 온 걸 환영해 (114)
 
 ## 직장 생존 팁 (낭독하지 않음)

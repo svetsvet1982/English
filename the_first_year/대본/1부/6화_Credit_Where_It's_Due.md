@@ -67,7 +67,7 @@
     제니: 토드의 메모. 열어 보자.
 
 018. JENNY: It's my memo. It's my exact memo. My title, my photos, my three findings, Kayla's quote. Everything. And at the bottom, it says, "Prepared by Todd Wexler."
-    제니: 내 메모야. 내 메모 그대로야. 내 제목, 내 사진, 내 발견 세 가지, 케일라 인용구. 전부 다. 그리고 맨 아래에 "작성자 토드 웩슬러"라고 써 있어.
+    제니: 내 메모야. 내 메모 그대로야. 내 제목, 내 사진, 내 발견 세 가지, 케일라 인용구. 전부 다. 그리고 맨 아래에 "작성자 토드 웩슬러"라고 쓰여 있어.
 
 019. JENNY: He deleted my name. He actually deleted my name and typed his.
     제니: 내 이름을 지웠어. 진짜로 내 이름을 지우고 자기 이름을 쳤어.
@@ -202,7 +202,7 @@
     제니: 그게 위로가 돼야 하는 거야?
 
 063. BRANDON: No. I'm just saying, if anybody ever asks me, I'll tell them the truth. For the record.
-    브랜던: 아니. 그냥, 혹시 누가 나한테 물어보면 사실대로 말하겠다는 거야. 분명히.
+    브랜던: 아니. 그냥, 혹시 누가 나한테 물어보면 사실대로 말하겠다는 거야. 이건 분명히 해 둘게.
 
 064. JENNY: Thank you, Brandon. Really.
     제니: 고마워, 브랜던. 진짜로.
@@ -229,10 +229,10 @@
     제니: 어떻게 하는 건데요?
 
 072. TODD: Patty knows me. She's known me for five years. If a memo comes from a coordinator she's never heard of, she doesn't read it. If it comes from me, she reads it. That's not personal. That's relationships.
-    토드: 패티는 나를 알아요. 5년 동안 알았죠. 들어 본 적 없는 코디네이터한테서 메모가 오면 안 읽어요. 나한테서 오면 읽고요. 사적인 감정이 아니에요. 그게 관계라는 거예요.
+    토드: 패티는 나를 알아요. 알고 지낸 지 5년이에요. 들어 본 적 없는 코디네이터한테서 메모가 오면 안 읽어요. 나한테서 오면 읽고요. 사적인 감정이 아니에요. 그게 관계라는 거예요.
 
 073. JENNY: I understand that for Patty. But Caroline isn't Patty. Caroline's email said you identified the problem.
-    제니: 패티한테는 이해해요. 근데 캐롤라인은 패티가 아니잖아요. 캐롤라인 메일엔 토드 씨가 문제를 발견했다고 써 있었어요.
+    제니: 패티한테는 이해해요. 근데 캐롤라인은 패티가 아니잖아요. 캐롤라인 메일엔 토드 씨가 문제를 발견했다고 쓰여 있었어요.
 
 074. TODD: Caroline was looking for a name to put on a win. It's a team win, Jenny. When the team wins, I win, you win, everybody wins. You'll get your turn.
     토드: 캐롤라인은 성과에 붙일 이름이 필요했던 거예요. 이건 팀의 성과예요, 제니. 팀이 이기면 나도 이기고, 제니 씨도 이기고, 다 이기는 거죠. 제니 씨 차례도 올 거예요.
@@ -318,7 +318,7 @@
 101. NINA: So what happened? Tell me everything.
     니나: 그래서 무슨 일이었는데? 다 얘기해 봐.
 
-102. JENNY: Todd took my Brooklyn memo, deleted my name, and put his. Caroline sent an email to the whole sales team praising him. "This is what good looks like."
+102. JENNY: Todd took my Brooklyn memo, deleted my name, and added his. Caroline sent an email to the whole sales team praising him. "This is what good looks like."
     제니: 토드가 내 브루클린 메모를 가져가서 내 이름 지우고 자기 이름을 넣었어. 캐롤라인은 영업팀 전체한테 토드 칭찬하는 메일을 보냈고. "이게 잘한 일의 기준이에요."
 
 103. NINA: That's awful. In the hospital, if someone did that, the other nurses would destroy them. Did you say something?
@@ -358,7 +358,7 @@
     제니: 아. 휴대폰. 메일이야. 캐롤라인한테서.
 
 115. NINA: At eight at night? What does it say?
-    니나: 밤 여덟 시에? 뭐라고 써 있어?
+    니나: 밤 여덟 시에? 뭐라고 쓰여 있어?
 
 116. JENNY: It's just to me. "Jenny, quick question. The quote at the bottom of the Greenway memo, from the high school student. Where did that come from? Caroline."
     제니: 나한테만 보낸 거야. "제니, 짧게 하나만 물어볼게요. 그린웨이 메모 맨 아래 있는 고등학생 인용구. 그거 어디서 나온 거예요? 캐롤라인."
@@ -400,4 +400,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 그린웨이 매장 스무 곳에 엉뚱한 맛이 깔렸다. 원인을 찾으러 간 세컨커스 창고에서, 영업팀을 싫어하는 운영 부사장 프랭크를 만난다 — 1부 7화 **Secaucus**.
+- 그린웨이 매장 스무 곳에 엉뚱한 맛이 깔렸다. 원인을 찾으러 간 시코커스 창고에서, 영업팀을 싫어하는 운영 부사장 프랭크를 만난다 — 1부 7화 **Secaucus**.
