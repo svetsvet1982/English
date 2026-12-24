@@ -34,7 +34,7 @@
     오언: 거긴 프랭크네 동네야. 누가 프랭크 좀 연결해 줘.
 
 007. FRANK: I'm already calling you. Owen, my guys are on the North Shore right now, with two hundred people knocking on every door that hasn't voted yet.
-    프랭크: 벌써 걸고 있어. 오언, 지금 우리 애들 북쪽 해안에 나가 있어. 2백 명이 아직 투표 안 한 집 문을 다 두드리고 있고.
+    프랭크: 벌써 걸고 있어. 오언, 지금 우리 애들 북쪽 해안에 나가 있어. 200명이 아직 투표 안 한 집 문을 다 두드리고 있고.
 
 008. OWEN: Frank, the model says we need four more points there by nine.
     오언: 프랭크, 모델상으로 거기서 아홉 시까지 4포인트 더 필요하대요.
@@ -46,7 +46,7 @@
     자말: 틀린 말 아니에요. 여섯 시에서 여덟 시 사이 급증은 진짜 있어요.
 
 011. FRANK: Of course I'm not wrong. And I've still got the notebook in my pocket, so nobody's forgetting anything.
-    프랭크: 당연히 안 틀렸지. 그리고 그 공책 아직 내 주머니에 있다. 그러니까 아무도 아무것도 잊어버리지 마.
+    프랭크: 당연히 안 틀렸지. 그리고 그 공책 아직 내 주머니에 있다. 그러니까 잊어버리는 사람은 없을 거야.
 
 012. MEI: Excuse me, excuse me. Hot food coming through. Who here hasn't eaten since breakfast?
     메이: 실례, 실례해요. 뜨거운 음식 지나갑니다. 여기 아침 이후로 아무것도 안 먹은 사람 누구예요?
@@ -55,7 +55,7 @@
     그레이스: 엄마? 브롱크스엔 웬일이야?
 
 014. MEI: Three hundred dumplings for the volunteers. Pork and chive, and the vegetable ones for the girl who doesn't eat meat.
-    메이: 자원봉사자들 줄 만두 3백 개. 돼지고기 부추, 그리고 고기 안 먹는 아가씨 줄 채소 만두.
+    메이: 자원봉사자들 줄 만두 300개. 돼지고기 부추, 그리고 고기 안 먹는 아가씨 줄 채소 만두.
 
 015. SOFIA: That's me. Mrs. Liu, you're an angel.
     소피아: 저예요. 리우 여사님, 천사세요.
@@ -184,7 +184,7 @@
     할로런: 의원님. 축하 전화 드립니다. 힘든 선거였는데, 잘 치르셨습니다.
 
 057. KATE: Thank you, Richard. That means something, coming from you.
-    케이트: 고마워요, 리처드. 당신한테 들으니 의미가 있네요.
+    케이트: 고마워요, 리처드. 리처드한테 그런 말을 들으니 의미가 있네요.
 
 058. HALLORAN: I'll concede publicly in twenty minutes. And for what it's worth, I read the binder. All of it. Last week.
     할로런: 20분 뒤에 공개적으로 패배를 인정하겠습니다. 그리고 덧붙이자면, 그 바인더 읽었습니다. 전부요. 지난주에.
@@ -228,8 +228,8 @@
 071. KATE: Yes?
     케이트: 하겠다고요?
 
-072. GRACE: Yes. I've spent three years auditing other people's budgets. I'd like to find out whether I can keep one honest myself.
-    그레이스: 네. 3년 동안 남의 예산을 감사했어요. 제가 직접 예산 하나를 정직하게 지킬 수 있는지 알고 싶어요.
+072. GRACE: Yes. I've spent years auditing other people's budgets. I'd like to find out whether I can keep one honest myself.
+    그레이스: 네. 몇 년 동안 남의 예산을 감사했어요. 제가 직접 예산 하나를 정직하게 지킬 수 있는지 알고 싶어요.
 
 073. KATE: Owen. I want you to be my chief of staff.
     케이트: 오언. 제 비서실장이 돼 주세요.
@@ -295,7 +295,7 @@
     소피아: 저는 양고기요, 하산. 그리고 그레이스는 팔라펠 먹고 싶은데, 그거 서명하기 전까진 말 안 할 거예요.
 
 094. HASSAN: What thing?
-    하산: 무슨 거?
+    하산: 무슨 서명?
 
 095. GRACE: My acceptance letter. Budget director of the City of New York. Kate's transition office sent it at four in the morning.
     그레이스: 제 수락서요. 뉴욕시 예산국장. 케이트 인수 사무실에서 새벽 네 시에 보내왔어요.
@@ -343,7 +343,7 @@
     하산: 20분이라. 그래도 한 시대가 끝난 거야.
 
 110. OWEN: It's the end of one. Jamal and Sofia are staying at the firm, and Grace's name stays on the door.
-    오언: 한 시대가 끝난 거죠. 자말이랑 소피아는 회사에 남고, 그레이스 이름은 문패에 그대로 남아요.
+    오언: 끝난 건 한 시대뿐이에요. 자말이랑 소피아는 회사에 남고, 그레이스 이름은 문패에 그대로 남아요.
 
 111. GRACE: You're keeping "Brandt & Liu"?
     그레이스: "브랜트 앤 리우"를 그대로 둔다고?
@@ -364,7 +364,7 @@
     하산: 너한테는 언제든지. 좋은 거 그려.
 
 117. GRACE: You're starting an issue tree at five-thirty in the morning, the day after an election, on a napkin.
-    그레이스: 선거 다음 날 새벽 다섯 시 반에, 냅킨에다 이슈 트리를 그리기 시작하는 거야.
+    그레이스: 선거 다음 날 새벽 다섯 시 반에, 냅킨에다 이슈 트리를 그리기 시작하는 거야?
 
 118. OWEN: Old habits. I can't help it.
     오언: 오래된 버릇이야. 어쩔 수 없어.

@@ -9,14 +9,14 @@
 > - 난이도: B1–B2+ · 턴 수: 120
 > - 이번 화의 비즈니스 포인트: 네거티브 광고 해부(사실·암시·생략), 연좌 프레임 대응, 사퇴라는 선택지의 비용, 투명성 전략(전면 문서 공개), 제3자 검증
 > - 이번 화의 핵심 표현: "attack ad", "cronyism", "guilt by association", "fall on one's sword", "open the books", "nothing to hide", "move the needle", "fact-check"
-> - 복선/연결: 3부 11화 페리 감사 입찰(입찰사 4곳, 평가는 시의회 재무국 직원 5명, 케이트는 채점 안 함) · 3부 13화 직업윤리 진정(기각) · 할 베켓의 법정 최고액 기부(4화) · 공개 문서 212쪽과 레저의 사실 확인(→13화)
+> - 복선/연결: 3부 11화 페리 감사 입찰(입찰사 4곳, 평가는 시의회 재무국 직원 5명, 케이트는 채점 안 함) · 3부 13화 직업윤리 진정(철회 후 기각) · 할 베켓의 법정 최고액 기부(4화) · 공개 문서 212쪽과 레저의 사실 확인(→13화)
 
 ---
 
 ## 대본
 
 001. JAMAL: It's on. Channel two, right after the first inning. Everybody, it's on.
-    자말: 나온다. 2번 채널, 1회 끝나자마자. 다들, 나와요.
+    자말: 나와요. 2번 채널, 1회 끝나자마자요. 다들, 나온다고요.
 
 002. AD NARRATOR: Kate Osei says she checks the math. Here's some math she'd rather you didn't check.
     광고 내레이터: 케이트 오세이는 계산을 확인한다고 말합니다. 그런데 그녀가 확인받고 싶지 않은 계산이 있습니다.
@@ -54,8 +54,8 @@
 013. JAMAL: "Almost no track record." We'd done thirteen audits before the ferry.
     자말: "실적이 거의 없다." 우리 페리 전에 감사 열세 건 했는데요.
 
-014. OWEN: Thirteen audits in eight months, with four people. From their side, that's not much.
-    오언: 직원 네 명이 여덟 달 동안 열세 건. 저쪽에서 보면 그리 많은 건 아니지.
+014. OWEN: Thirteen audits in six months, with four people. From their side, that's not much.
+    오언: 직원 네 명이 여섯 달 동안 열세 건. 저쪽에서 보면 그리 많은 건 아니지.
 
 015. SOFIA: And then the founder is "now Osei's chief strategist." Which is true, a year later, and the ad makes it sound like a reward.
     소피아: 그리고 창업자가 "지금 오세이의 수석 전략가"라는 거. 1년 뒤 일이니 사실이긴 한데, 광고는 그걸 보상처럼 들리게 만들어.
@@ -79,16 +79,16 @@
     자말: 첼로 맞았어. 첼로인 줄 알았어.
 
 022. KATE: And the accountant. That's you, Grace.
-    케이트: 그리고 회계사. 그게 당신이죠, 그레이스.
+    케이트: 그리고 회계사. 그건 그레이스죠.
 
 023. GRACE: That's me.
     그레이스: 저죠.
 
-024. KATE: The complaint was dismissed.
-    케이트: 그 진정은 기각됐잖아요.
+024. KATE: The complaint was withdrawn.
+    케이트: 그 진정은 철회됐잖아요.
 
-025. GRACE: It was dismissed in four months. But "investigated" is the word on the screen, and it'll be on the screen eleven hundred times between now and Election Day.
-    그레이스: 넉 달 만에 기각됐죠. 하지만 화면에 나오는 단어는 "조사받은"이고, 지금부터 선거일까지 그 단어가 1,100번은 화면에 나올 거예요.
+025. GRACE: Withdrawn, and formally dismissed four months later. But "investigated" is the word on the screen, and it'll be on the screen eleven hundred times between now and Election Day.
+    그레이스: 철회됐고, 넉 달 뒤에 정식으로 기각됐죠. 하지만 화면에 나오는 단어는 "조사받은"이고, 지금부터 선거일까지 그 단어가 1,100번은 화면에 나올 거예요.
 
 026. SOFIA: How much are they spending behind it, Jamal?
     소피아: 그 광고에 얼마나 쓰는 거야, 자말?
@@ -99,17 +99,17 @@
 028. KATE: And what will it actually do to our numbers?
     케이트: 그게 실제로 우리 숫자에 어떤 영향을 줄까요?
 
-029. JAMAL: If it works like ads like this usually do, it moves the needle two or three points in a week, mostly with the swing voters.
+029. JAMAL: If it works the way these ads usually do, it moves the needle two or three points in a week, mostly with the swing voters.
     자말: 이런 광고가 보통 먹히는 것처럼 먹힌다면, 일주일에 2~3포인트는 움직여요. 대부분 부동층에서요.
 
 030. KATE: Move the needle. You mean we lose ground.
-    케이트: 바늘을 움직인다. 우리가 밀린다는 뜻이죠.
+    케이트: 수치를 움직인다라. 우리가 밀린다는 뜻이죠.
 
 031. JAMAL: Right. Our lead is five. After this, it could be two. Or one.
     자말: 네. 지금 5포인트 앞서는데, 이거 나가면 2포인트, 아니면 1포인트가 될 수도 있어요.
 
 032. SOFIA: I'll have a statement out by midnight. Short and boring, because boring is believable.
-    소피아: 자정까지 성명 낼게요. 짧고 지루하게요. 지루한 게 믿음이 가니까.
+    소피아: 자정까지 성명 낼게요. 짧고 지루하게요. 지루한 게 믿음이 가니까요.
 
 033. KATE: Grace, you haven't said anything in a while.
     케이트: 그레이스, 한참 동안 아무 말이 없네요.
@@ -132,7 +132,7 @@
 039. OWEN: Is that a resignation letter?
     오언: 그거 사직서야?
 
-040. GRACE: It's a statement. I step down as policy and budget director, effective tomorrow, so the campaign can focus on the issues. Three sentences.
+040. GRACE: It's a statement. I'm stepping down as policy and budget director, effective tomorrow, so the campaign can focus on the issues. Three sentences.
     그레이스: 성명서야. 내일부로 정책·예산 총괄에서 물러난다. 캠프가 정책에 집중할 수 있도록. 세 문장.
 
 041. OWEN: No.
@@ -289,7 +289,7 @@
     소피아: 안 돼요?
 
 092. KATE: "Nothing to hide" is what every guilty person in this city has said on the courthouse steps. We're not going to say it. We're going to show it.
-    케이트: "숨길 것이 없다"는 이 도시의 모든 유죄인 사람이 법원 계단에서 했던 말이에요. 우리는 그 말을 하지 않을 거예요. 보여 줄 거예요.
+    케이트: "숨길 것이 없다"는 이 도시에서 죄지은 사람이라면 다들 법원 계단에서 했던 말이에요. 우리는 그 말을 하지 않을 거예요. 보여 줄 거예요.
 
 093. SOFIA: Okay, then. "Check our math." Just that.
     소피아: 좋아요, 그럼. "우리 계산을 확인하세요." 딱 그것만.
@@ -303,8 +303,8 @@
 096. KATE: What is it?
     케이트: 뭔데요?
 
-097. GRACE: An email Owen sent to your committee's general inbox in March 2028, three weeks before the RFP came out, asking when it would be published.
-    그레이스: 2028년 3월, 입찰 공고가 나오기 3주 전에 오언이 의원님 위원회 공용 메일함으로 보낸 이메일이에요. 공고가 언제 나오는지 묻는 내용이고요.
+097. GRACE: An email Owen sent to your committee's general inbox in August 2028, three weeks before the RFP came out, asking when it would be published.
+    그레이스: 2028년 8월, 입찰 공고가 나오기 3주 전에 오언이 의원님 위원회 공용 메일함으로 보낸 이메일이에요. 공고가 언제 나오는지 묻는 내용이고요.
 
 098. OWEN: Which is a completely normal question that every firm asks.
     오언: 모든 회사가 다 묻는, 지극히 평범한 질문이지.
@@ -355,13 +355,13 @@
     벤: 하나만, 비공식으로. 이거 누구 아이디어야?
 
 114. SOFIA: The accountant's.
-    소피아: 그 회계사.
+    소피아: 그 회계사 아이디어야.
 
 115. BEN: Of course it was.
     벤: 당연히 그렇겠지.
 
-116. KATE: Grace. Thank you. And I heard about the letter in the drawer.
-    케이트: 그레이스. 고마워요. 그리고 서랍 속 편지 얘기도 들었어요.
+116. KATE: Grace. Thank you. And I know about the letter in the drawer.
+    케이트: 그레이스. 고마워요. 그리고 서랍 속 편지 얘기도 알아요.
 
 117. GRACE: Owen told you?
     그레이스: 오언이 말했어요?
@@ -373,7 +373,7 @@
     그레이스: 전 뭐든 고쳐요. 그것까지도요.
 
 120. KATE: Put it in the drawer, Grace. I'm going to need you at City Hall, and I'd rather not have to read it twice.
-    케이트: 서랍에 넣어요, 그레이스. 시청에서 당신이 필요할 거예요. 그 편지를 두 번 읽게 되는 일은 없었으면 좋겠어요.
+    케이트: 서랍에 넣어요, 그레이스. 시청에서 그레이스가 필요할 거예요. 그 편지를 두 번 읽게 되는 일은 없었으면 좋겠어요.
 
 ---
 

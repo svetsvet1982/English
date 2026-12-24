@@ -94,7 +94,7 @@
     그레이스: 그리고 레저의 사실 확인 기사는 바인더 1번 탭에 있어요. 그 광고를 "오해의 소지가 있다"고 했어요. 1면 제목으로요.
 
 027. KATE: What's the latest poll, Jamal? Give me the honest number.
-    케이트: 최신 여론조사는요, 자말? 정직한 숫자로 말해 주세요.
+    케이트: 최신 여론조사는요, 자말? 있는 그대로 말해 주세요.
 
 028. JAMAL: Forty-four to forty-one. We got two points back after the fact-check, but it's still close enough to lose.
     자말: 44 대 41이요. 사실 확인 기사 이후에 2포인트 되찾았는데, 그래도 질 수 있을 만큼 박빙이에요.
@@ -192,8 +192,8 @@
 059. OWEN: That one's from Victoria. I can hear her in the commas.
     오언: 저건 빅토리아가 쓴 거야. 쉼표에서 그 사람 목소리가 들려.
 
-060. KATE: That's true. For eleven years, I ran a room of thirty-one thirteen-year-olds at eight in the morning who did not want to be there. Mr. Halloran, that's the hardest room in New York.
-    케이트: 맞습니다. 11년 동안 아침 여덟 시에 오기 싫어하는 열세 살 서른한 명이 있는 방을 운영했죠. 할로런 후보님, 그게 뉴욕에서 제일 어려운 방입니다.
+060. KATE: That's true. For eleven years, I ran a room of thirty-one fourteen-year-olds at eight in the morning who did not want to be there. Mr. Halloran, that's the hardest room in New York.
+    케이트: 맞습니다. 11년 동안 아침 여덟 시에 오기 싫어하는 열네 살 서른한 명이 있는 방을 운영했죠. 할로런 후보님, 그게 뉴욕에서 제일 어려운 방입니다.
 
 061. JAMAL: She's funny! When did she get funny?
     자말: 웃기시잖아요! 언제부터 웃기셨어요?
@@ -255,8 +255,8 @@
 080. HALLORAN: Thank you. New York isn't a classroom, and it isn't an audit. It's the greatest city in the world, and it needs someone who knows how it works. I do, because I've done it. On November sixth, choose experience.
     할로런: 감사합니다. 뉴욕은 교실이 아닙니다. 감사 대상도 아닙니다. 세계 최고의 도시이고, 이 도시가 어떻게 돌아가는지 아는 사람이 필요합니다. 저는 압니다. 해 봤으니까요. 11월 6일, 경험을 선택해 주십시오.
 
-081. GRACE: Forty-seven seconds. He didn't use half his time.
-    그레이스: 47초. 시간을 절반도 안 썼네.
+081. GRACE: Forty-one seconds. He didn't even use half his time.
+    그레이스: 41초. 시간을 절반도 안 썼네.
 
 082. OWEN: That's Victoria too. Short, confident, and nothing anyone can argue with, because there's nothing in it.
     오언: 저것도 빅토리아야. 짧고, 자신 있고, 아무도 반박할 수 없지. 안에 든 게 없으니까.
@@ -268,7 +268,7 @@
     케이트: 감사합니다. 열 달 동안 사람들은 제가 이길 수 있느냐고 물었습니다. 그런데 매일 아침, 제 선거를 이끄는 사람은 사무실에 들어와서 다른 질문을 합니다. "진짜 질문이 뭐지?" 그래서 오늘 밤, 여러분께 묻고 싶습니다. 이번 선거의 진짜 질문은 무엇입니까? 누가 이 도시를 운영해 봤느냐가 아닙니다. 누가 돈이 더 많으냐, 누구 광고가 더 시끄러우냐도 아닙니다. 자신을 믿어 달라고 하는 시장을 원하시는지, 아니면 풀이 과정을 보여 주고 직접 확인하게 하는 시장을 원하시는지입니다. 저는 모든 페이지를 온라인에 올렸습니다. 시청에서도 4년 동안 매일 그렇게 하겠습니다. 그러니 제 계산을 확인해 주십시오. 그리고 결정해 주십시오.
 
 085. MODERATOR: Thank you both. That concludes tonight's debate. Election Day is Tuesday, November sixth. Good night.
-    진행자: 두 분 감사합니다. 오늘 토론은 여기까지입니다. 선거일은 11월 6일 화요일입니다. 안녕히 주무십시오.
+    진행자: 두 분 감사합니다. 오늘 토론은 여기까지입니다. 선거일은 11월 6일 화요일입니다. 안녕히 계십시오.
 
 086. JAMAL: Can I post now? Please say I can post now.
     자말: 이제 올려도 돼요? 제발 된다고 해 주세요.
@@ -300,8 +300,8 @@
 095. VICTORIA: That's what makes her dangerous. People who don't need your approval are very hard to beat.
     빅토리아: 그래서 위험한 거야. 남의 인정이 필요 없는 사람은 이기기가 아주 어렵거든.
 
-096. OWEN: Richard did well in the second half. Your break was good.
-    오언: 리처드는 후반에 잘했어요. 쉬는 시간 조언이 좋았네요.
+096. OWEN: Richard did well in the second half. Whatever you told him at the break worked.
+    오언: 리처드는 후반에 잘했어요. 쉬는 시간에 뭐라고 하셨는지 몰라도 통했네요.
 
 097. VICTORIA: You noticed.
     빅토리아: 알아챘구나.

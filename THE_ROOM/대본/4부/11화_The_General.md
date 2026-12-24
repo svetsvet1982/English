@@ -58,13 +58,13 @@
     그레이스: 당연히 저 말을 하지.
 
 015. VICTORIA: New Yorkers don't need someone who checks the math. They need someone who has already done it, someone who has run this city before and knows where the levers are.
-    빅토리아: 뉴욕 시민에게 필요한 건 계산을 확인하는 사람이 아닙니다. 이미 계산을 끝낸 사람, 이 도시를 운영해 본 적이 있고 어디에 손잡이가 있는지 아는 사람이죠.
+    빅토리아: 뉴욕 시민에게 필요한 건 계산을 확인하는 사람이 아닙니다. 이미 계산을 끝낸 사람, 이 도시를 운영해 본 적이 있고 어떤 레버를 당겨야 하는지 아는 사람이죠.
 
 016. SOFIA: She took our slogan and turned it inside out. That's actually very good, and I hate it.
     소피아: 우리 슬로건을 가져다가 뒤집어 버렸네. 사실 아주 잘한 거라서 너무 싫어.
 
 017. REPORTER: Ms. Sterling, you left Whitmore & Crane after the ferry hearing last year. Why should voters trust your judgment now?
-    기자: 스털링 씨, 작년 페리 청문회 이후 휘트모어 앤 크레인을 떠나셨죠. 유권자들이 왜 지금 당신의 판단을 믿어야 합니까?
+    기자: 스털링 씨, 작년 페리 청문회 이후 휘트모어 앤 크레인을 떠나셨죠. 유권자들이 왜 지금 스털링 씨의 판단을 믿어야 합니까?
 
 018. VICTORIA: Because I've been investigated, and I'm still standing. In politics, that isn't a weakness. It's a qualification.
     빅토리아: 조사를 받았는데도 여전히 서 있으니까요. 정치에서 그건 약점이 아니에요. 자격이죠.
@@ -105,8 +105,8 @@
 030. KATE: Then we skip the commercial breaks.
     케이트: 그럼 우리는 광고 시간을 건너뛰죠.
 
-031. OWEN: We'll have one by tonight. First, I have a debate negotiation on Thursday, and I already know who's sitting across the table.
-    오언: 오늘 밤까지 만들겠습니다. 그 전에 목요일에 토론 협상이 있는데, 맞은편에 누가 앉을지 벌써 알겠네요.
+031. OWEN: We'll have a plan for that by tonight. First, I have a debate negotiation on Thursday, and I already know who's sitting across the table.
+    오언: 오늘 밤까지 계획을 짜 오겠습니다. 그 전에 목요일에 토론 협상이 있는데, 맞은편에 누가 앉을지 벌써 알겠네요.
 
 032. SOFIA: You're going to be in a room with her.
     소피아: 그 사람이랑 한방에 있게 되는구나.
@@ -136,7 +136,7 @@
     오언: 세 번이요. 10월 첫 3주 동안 매주 한 번씩이요. 사전투표가 시작되기 전에 유권자들이 두 후보를 나란히 여러 번 볼 수 있게요.
 
 041. VICTORIA: One. On October thirtieth. New Yorkers are busy people, and one serious conversation is worth more than three shouting matches.
-    빅토리아: 한 번. 10월 30일에. 뉴욕 시민들은 바빠. 진지한 대화 한 번이 고함 대회 세 번보다 나아.
+    빅토리아: 한 번이요. 10월 30일에. 뉴욕 시민들은 바쁜 사람들이에요. 진지한 대화 한 번이 고함 대회 세 번보다 낫죠.
 
 042. SOFIA: One debate, a week before Election Day, after most of your ads have already run. That's not a conversation. That's a closing argument with no cross-examination.
     소피아: 선거 일주일 전에, 그쪽 광고가 거의 다 나간 다음에 토론 한 번이라. 그건 대화가 아니죠. 반대 신문 없는 최종 변론이에요.
@@ -150,17 +150,17 @@
 045. LORRAINE: And then there's the Republican nominee. Mr. Brunner is at thirteen percent in our latest poll, which is above our ten-percent threshold.
     로레인: 그리고 공화당 후보 문제가 있어요. 브루너 후보가 저희 최신 조사에서 13퍼센트인데, 저희 기준선 10퍼센트를 넘거든요.
 
-046. VICTORIA: Dale Brunner is a protest candidate. Putting him on the stage turns a serious debate into a circus with three rings.
-    빅토리아: 데일 브루너는 항의성 후보야. 그 사람을 무대에 올리면 진지한 토론이 무대 세 개짜리 서커스가 돼.
+046. VICTORIA: Dale Brunner is a protest candidate. Putting him on the stage turns a serious debate into a three-ring circus.
+    빅토리아: 데일 브루너는 항의성 후보예요. 그 사람을 무대에 올리면 진지한 토론이 정신없는 서커스판이 돼요.
 
 047. OWEN: He's also the nominee of a major party, and about four hundred thousand New Yorkers are planning to vote for him. If you leave him out, you're telling all of them their votes don't matter.
-    오언: 그 사람은 주요 정당 후보이기도 하고, 뉴욕 시민 40만 명쯤이 그 사람을 찍을 생각이에요. 그를 빼면, 그 사람들 전부에게 당신들 표는 중요하지 않다고 말하는 셈이죠.
+    오언: 그 사람은 주요 정당 후보이기도 하고, 뉴욕 시민 40만 명쯤이 그 사람을 찍을 생각이에요. 그를 빼면, 그 사람들 전부에게 표가 중요하지 않다고 말하는 셈이죠.
 
 048. VICTORIA: How noble. And it has nothing to do with the fact that Brunner's voters would otherwise come to Richard.
     빅토리아: 고결하기도 해라. 그리고 브루너가 빠지면 그 표가 리처드한테 온다는 사실과는 아무 상관이 없고 말이지.
 
 049. OWEN: About as much as your offer of one debate has to do with your twenty million dollars in ads.
-    오언: 토론 한 번만 하자는 제안이 광고비 2천만 달러와 상관있는 딱 그만큼이요.
+    오언: 토론을 딱 한 번만 하자는 제안이 2천만 달러짜리 광고와 상관없는 딱 그만큼이요.
 
 050. LORRAINE: Okay. I've done this for nineteen years, and this is the part where everybody pretends to be principled. Can we skip to the part where you trade?
     로레인: 좋아요. 제가 이 일을 19년 했는데, 지금이 다들 원칙 있는 척하는 단계예요. 주고받는 단계로 바로 넘어가면 안 될까요?
@@ -181,7 +181,7 @@
     소피아: 오언, 그러면 선거 일주일 전 마지막 양자 대결을 저쪽에 주는 거잖아.
 
 056. OWEN: It gives both candidates the last word. That's the second half of the trade. Every debate ends with a ninety-second closing statement from each candidate. No interruptions, no rebuttal.
-    오언: 두 후보 모두에게 마지막 말을 주는 거지. 그게 거래의 나머지 절반이야. 모든 토론은 후보마다 90초짜리 마무리 발언으로 끝난다. 끼어들기 없고, 반박 없이.
+    오언: 두 후보 모두에게 마지막 말을 주는 거지. 그게 거래의 나머지 절반이야. 모든 토론은 후보마다 90초짜리 마무리 발언으로 끝내는 겁니다. 끼어들기도, 반박도 없이요.
 
 057. LORRAINE: A closing statement. Meaning each candidate gets the floor alone, at the end, to say whatever they want?
     로레인: 마무리 발언이라. 그러니까 마지막에 후보 혼자 발언권을 갖고 하고 싶은 말을 한다는 거죠?
@@ -202,7 +202,7 @@
     로레인: 그럼 토론 두 번, 10월 9일과 30일, 처음엔 세 명 다음엔 두 명, 두 번 다 마무리 발언. 빅토리아?
 
 063. VICTORIA: Podiums, not chairs. Richard stands better than he sits.
-    빅토리아: 의자 말고 연단으로. 리처드는 앉아 있을 때보다 서 있을 때가 더 나아.
+    빅토리아: 의자 말고 연단으로 하죠. 리처드는 앉아 있을 때보다 서 있을 때가 더 나아요.
 
 064. OWEN: Fine. And no audience. Nobody gets to fill the room with paid applause.
     오언: 좋아요. 그리고 방청객 없이. 누구도 돈 주고 산 박수로 방을 채우지 못하게요.
@@ -216,7 +216,7 @@
 067. VICTORIA: Every boardroom is a campaign, Owen. You just didn't know you were running.
     빅토리아: 모든 이사회실이 선거야, 오언. 네가 출마 중인 줄 몰랐을 뿐이지.
 
-068. LORRAINE: I'll take that as a yes from both sides. I'll send the memo of understanding tonight, and I'll need signatures by Monday.
+068. LORRAINE: I'll take that as a yes from both sides. I'll send the memorandum of understanding tonight, and I'll need signatures by Monday.
     로레인: 양쪽 다 동의한 걸로 할게요. 오늘 밤 합의 각서를 보낼 테니 월요일까지 서명해 주세요.
 
 069. SOFIA: We'll sign it tomorrow.
@@ -330,17 +330,17 @@
 105. KATE: And when the ads start? When they come after Kwame again, or after me?
     케이트: 그럼 광고가 시작되면요? 또 콰메를 공격하거나 저를 공격하면요?
 
-106. SOFIA: We answer fast, with facts, every single time. But we don't hit back on anybody's family. Not Halloran's, not anybody's.
+106. SOFIA: We answer fast, with facts, every single time. But we don't go after anybody's family. Not Halloran's, not anybody's.
     소피아: 매번 빠르게, 사실로 대응해요. 하지만 누구의 가족도 공격하지 않아요. 할로런 가족도, 누구 가족도요.
 
 107. KATE: Good. We fight on the record. Not on rumors.
     케이트: 좋아요. 기록으로 싸워요. 소문으로 말고요.
 
-108. JAMAL: One million doors by November sixth. I did the math. It's about forty-two thousand a day, which is insane, but I think we can actually do it.
-    자말: 11월 6일까지 문 백만 개. 계산해 봤어요. 하루에 4만 2천 개쯤인데, 미친 숫자지만 진짜 할 수 있을 것 같아요.
+108. JAMAL: One million doors by November sixth. I did the math. It's about sixteen thousand a day, which is insane, but I think we can actually do it.
+    자말: 11월 6일까지 문 백만 개. 계산해 봤어요. 하루에 1만 6천 개쯤인데, 미친 숫자지만 진짜 할 수 있을 것 같아요.
 
-109. GRACE: Forty-one thousand six hundred and sixty-seven. Round up, not down.
-    그레이스: 4만 1,667개. 내림 말고 올림으로 해.
+109. GRACE: Sixteen thousand three hundred and ninety-four. Round up, not down.
+    그레이스: 1만 6,394개. 내림 말고 올림으로 해.
 
 110. JAMAL: You're terrifying, and I love you.
     자말: 무서워요. 그리고 사랑해요.
@@ -366,7 +366,7 @@
 117. GRACE: The ethics complaint. The one Atlas filed with the state board before the hearing, which Atlas withdrew after Eleanor Voss reviewed every file we had.
     그레이스: 그 직업윤리 진정이네. 청문회 전에 아틀라스가 주 위원회에 냈던 거. 엘리너 보스가 우리 서류를 전부 검토하고 나니까 아틀라스가 철회했잖아.
 
-118. SOFIA: Withdrawn doesn't matter in a thirty-second ad. "Investigated" is the only word they'll put on screen.
+118. SOFIA: "Withdrawn" doesn't matter in a thirty-second ad. "Investigated" is the only word they'll put on screen.
     소피아: 30초짜리 광고에서 철회됐다는 건 중요하지 않아. 화면에 띄울 단어는 "조사받은"뿐일 거야.
 
 119. KATE: Grace, are you all right?

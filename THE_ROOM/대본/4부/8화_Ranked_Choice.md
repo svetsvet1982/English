@@ -40,7 +40,7 @@
     자말: 투표용지에서 후보를 한 명만 고르는 게 아니에요. 최대 다섯 명까지 순서대로 순위를 매겨요.
 
 009. KATE: I know how it works on paper. I've voted that way twice.
-    케이트: 서류상으로는 저도 알아요. 두 번이나 그렇게 투표했으니까요.
+    케이트: 이론상으로는 저도 알아요. 두 번이나 그렇게 투표했으니까요.
 
 010. JAMAL: Sure, but most people don't know what happens next. And what happens next is the whole game.
     자말: 그렇죠, 근데 그다음에 무슨 일이 벌어지는지는 대부분 몰라요. 그리고 그다음이 이 게임의 전부예요.
@@ -48,7 +48,7 @@
 011. SOFIA: Then tell it like a story. Pretend I'm a voter on the 4 train and I've got two stops.
     소피아: 그럼 이야기처럼 말해 봐. 내가 4호선 타고 가는 유권자고, 내릴 때까지 두 정거장 남았다고 쳐.
 
-012. JAMAL: Story version. If nobody gets more than half of the first choices, the person in last place is eliminated, and everyone who ranked that person first gets their vote moved to their second choice. Then you repeat it until somebody's over fifty percent.
+012. JAMAL: Story version. If nobody gets more than half of the first-choice votes, the person in last place is eliminated, and everyone who ranked that person first gets their vote moved to their second choice. Then you repeat it until somebody's over fifty percent.
     자말: 이야기 버전. 1순위 표에서 과반을 넘긴 사람이 없으면 꼴찌가 탈락하고, 그 사람을 1순위로 찍은 표는 전부 2순위 후보한테로 넘어가요. 그걸 누군가 50퍼센트를 넘길 때까지 반복해요.
 
 013. SOFIA: So it's musical chairs, except the chairs remember who you liked.
@@ -78,7 +78,7 @@
 021. JAMAL: Right, sorry. I ran the count a thousand times with different guesses about turnout and second choices, and one result keeps coming back.
     자말: 네, 죄송해요. 투표율이랑 2순위를 다르게 가정해서 개표를 천 번 돌려 봤는데, 계속 같은 결과가 나와요.
 
-022. JAMAL: In almost every version, the last round is Halloran against whoever survives between Kate and Tomás. And neither of them beats Halloran alone. They only beat him if the other one's voters come over as second choices.
+022. JAMAL: In almost every version, the last round is Halloran against whichever of Kate and Tomás survives. And neither of them beats Halloran alone. They only beat him if the other one's voters come over as second choices.
     자말: 거의 모든 경우에 마지막 라운드는 할로런 대 케이트랑 토마스 중 살아남은 사람이에요. 그리고 둘 다 혼자서는 할로런을 못 이겨요. 상대 쪽 지지자들이 2순위로 넘어와야만 이겨요.
 
 023. SOFIA: Wait, so whoever's eliminated first decides?
@@ -93,8 +93,8 @@
 026. GRACE: By three points, with a margin of error of three and a half. So statistically speaking, it's a coin toss.
     그레이스: 3포인트 차이인데 오차범위가 3.5예요. 그러니까 통계적으로 말하면 동전 던지기죠.
 
-027. KATE: I taught statistics for eleven years, Grace. A coin toss is not a strategy.
-    케이트: 저 11년 동안 통계 가르쳤어요, 그레이스. 동전 던지기는 전략이 아니에요.
+027. KATE: I taught algebra for eleven years, Grace. A coin toss is not a strategy.
+    케이트: 저 11년 동안 수학 가르쳤어요, 그레이스. 동전 던지기는 전략이 아니에요.
 
 028. OWEN: No. But it tells us the strategy.
     오언: 맞습니다. 하지만 전략은 알려 주죠.
@@ -120,8 +120,8 @@
 035. KATE: You're asking me to tell my own supporters to vote for someone else.
     케이트: 지금 저더러 제 지지자들한테 다른 사람을 찍으라고 말하라는 거잖아요.
 
-036. OWEN: Who their second choice should be. They'll decide that anyway, with or without our help.
-    오언: 2순위를 누구로 할지 말해 달라는 겁니다. 어차피 저희가 돕든 안 돕든 정할 일이고요.
+036. OWEN: Only who their second choice should be. They'll decide that anyway, with or without our help.
+    오언: 2순위를 누구로 할지만 말해 달라는 겁니다. 어차피 저희가 돕든 안 돕든 정할 일이고요.
 
 037. KATE: And if Tomás passes me?
     케이트: 그러다 토마스가 저를 앞서면요?
@@ -138,11 +138,11 @@
 041. TOMAS: Owen Brandt! Sofia Marino! Welcome to the best ramen in Queens. Hold on, I have to film this.
     토마스: 오언 브랜트! 소피아 마리노! 퀸즈 최고의 라멘집에 오신 걸 환영해요. 잠깐만, 이거 찍어야 돼요.
 
-042. SOFIA: Wait, are we on your stories?
+042. SOFIA: Wait, are we on your story?
     소피아: 잠깐, 우리 지금 스토리에 나와요?
 
-043. TOMAS: You're on my stories. About two hundred thousand people just watched you take off your jacket.
-    토마스: 제 스토리에 나오고 있죠. 방금 한 20만 명이 당신이 재킷 벗는 걸 봤어요.
+043. TOMAS: You're on my story. About two hundred thousand people just watched you take off your jacket.
+    토마스: 제 스토리에 나오고 있죠. 방금 한 20만 명이 재킷 벗으시는 걸 봤어요.
 
 044. LEILA: Tomás, put the phone away. They didn't come all the way to Queens Boulevard to be content.
     레일라: 토마스, 휴대폰 치워. 콘텐츠 되려고 퀸즈 대로까지 오신 거 아니잖아.
@@ -154,10 +154,10 @@
     레일라: 두 분 반가워요. 솔직히 말하면 이 만남, 안 나올 뻔했어요.
 
 047. OWEN: What changed your mind?
-    오언: 뭐가 마음을 바꿨나요?
+    오언: 왜 마음을 바꾸셨어요?
 
 048. LEILA: Your candidate's numbers kept showing up in my simulations, and I wanted to know why.
-    레일라: 그쪽 후보 숫자가 제 시뮬레이션에 자꾸 나타나서요. 이유가 궁금했어요.
+    레일라: 그쪽 후보 숫자가 제 시뮬레이션에서 자꾸 눈에 띄어서요. 이유가 궁금했어요.
 
 049. OWEN: Then let's start there. I'll be straight with you, because neither of us has time for anything else.
     오언: 그럼 거기서 시작하죠. 솔직하게 말씀드릴게요. 우리 둘 다 돌려 말할 시간이 없으니까요.
@@ -219,8 +219,8 @@
 068. TOMAS: Everybody says that. It's just a slogan.
     토마스: 다들 그렇게 말하죠. 그냥 하는 소리잖아요.
 
-069. OWEN: Not with her, it isn't. She used to make eighth graders show their work, and she still does the same thing to me every morning.
-    오언: 그분은 아닙니다. 예전에 중학교 2학년들한테 풀이 과정을 보여 달라고 하던 분인데, 지금도 매일 아침 저한테 똑같이 하세요.
+069. OWEN: Not with her, it isn't. She used to make ninth graders show their work, and she still does the same thing to me every morning.
+    오언: 그분한테는 그냥 하는 소리가 아니에요. 예전에 9학년 학생들한테 풀이 과정을 보여 달라고 하던 분인데, 지금도 매일 아침 저한테 똑같이 하세요.
 
 070. LEILA: So that's a no.
     레일라: 그러니까 거절이네요.
@@ -255,8 +255,8 @@
 080. TOMAS: That sticky note was a joke.
     토마스: 그 포스트잇은 농담이었어.
 
-081. OWEN: Then let's keep it private. The moment this looks like a deal for jobs, Halloran will call it a backroom bargain, and he'd be right.
-    오언: 그럼 사적인 걸로 남겨 두죠. 이게 자리를 주고받는 거래처럼 보이는 순간, 할로런은 밀실 거래라고 부를 거고, 그 말이 맞는 게 되니까요.
+081. OWEN: Then let's keep it in your wallet. The moment this looks like a deal for jobs, Halloran will call it a backroom bargain, and he'd be right.
+    오언: 그럼 그건 지갑 속에 계속 넣어 두시죠. 이게 자리를 주고받는 거래처럼 보이는 순간, 할로런은 밀실 거래라고 부를 거고, 그 말이 맞는 게 되니까요.
 
 082. LEILA: Okay. Fair enough. You're more careful than most people who sit in that chair.
     레일라: 좋아요. 인정할게요. 그 자리에 앉는 사람들 대부분보다 조심성이 있으시네요.
@@ -268,7 +268,7 @@
     토마스: 감사합니다, 하야시 씨. 이분 저 찍어요, 참고로. 인정을 안 하실 뿐이지.
 
 085. MR. HAYASHI: I rank. That's all I say.
-    하야시 씨: 난 순위를 매겨. 내가 하는 말은 그게 다야.
+    하야시 씨: 난 순위를 매겨요. 내가 할 말은 그게 다예요.
 
 086. SOFIA: See? He gets it.
     소피아: 거봐요. 저분은 아시네.
@@ -310,10 +310,10 @@
     토마스: 그러니까 그걸 무대에서 말하겠다는 거죠. 제 지지자들 앞에서.
 
 099. KATE: I'm going to say I agree with you on the first half, and that I'll argue with you about the second half after we beat Richard Halloran. I think your people will respect that more than a hug.
-    케이트: 앞의 절반은 당신과 생각이 같고, 나머지 절반은 리처드 할로런을 이긴 다음에 따지겠다고 말할 거예요. 당신 지지자들은 포옹보다 그걸 더 존중할 거라고 생각해요.
+    케이트: 앞의 절반은 토마스 의원과 생각이 같고, 나머지 절반은 리처드 할로런을 이긴 다음에 따지겠다고 말할 거예요. 의원 지지자들은 포옹보다 그걸 더 존중할 거라고 생각해요.
 
 100. TOMAS: Honestly? Probably. They roast me in the comments every day.
-    토마스: 솔직히요? 아마 그럴 거예요. 매일 댓글로 저를 구워 먹거든요.
+    토마스: 솔직히요? 아마 그럴 거예요. 매일 댓글로 저를 신나게 까거든요.
 
 101. SOFIA: Okay. Tomás, your line first.
     소피아: 좋아요. 토마스, 먼저 대사요.
@@ -325,7 +325,7 @@
     소피아: 좋아요. 마지막 부분은 더 짧게. 케이트?
 
 104. KATE: "And I'm asking my supporters to rank Tomás Ibarra second. We don't agree on everything. We agree on the one thing that matters this June."
-    케이트: "저도 제 지지자들께 토마스 이바라를 2순위로 찍어 달라고 부탁드립니다. 저희는 모든 걸 동의하진 않습니다. 하지만 이번 6월에 중요한 단 한 가지에는 동의합니다."
+    케이트: "저도 제 지지자들께 토마스 이바라를 2순위로 찍어 달라고 부탁드립니다. 저희가 모든 것에 동의하진 않습니다. 하지만 이번 6월에 중요한 단 한 가지에는 동의합니다."
 
 105. SOFIA: Which is?
     소피아: 그게 뭔데요?
@@ -334,7 +334,7 @@
     케이트: "이 도시에는 자기 차례라고 생각하는 시장이 아니라, 그 자리를 스스로 얻어 내야 하는 시장이 필요하다는 것입니다."
 
 107. JAMAL: Oh, that's a clip. That'll do numbers.
-    자말: 오, 그거 클립 나와요. 조회수 터진다.
+    자말: 오, 그거 클립 각이에요. 조회수 터질 거예요.
 
 108. TOMAS: That's my line now. I'm stealing it.
     토마스: 이제 그거 제 대사예요. 제가 가져갈게요.
@@ -381,7 +381,7 @@
 
 - **ranked-choice voting** — 순위선택투표. 후보를 최대 5명까지 순위대로 적고, 과반이 나올 때까지 꼴찌를 탈락시키며 표를 넘기는 방식 / "Which is ranked-choice voting." (007)
 - **exhausted ballot** — 소진 투표지. 적어 낸 후보가 모두 탈락해 더 이상 집계되지 않는 표 (016)
-- **second choice** — 2순위 / "Which is why the second choice matters so much." (017)
+- **second choice** — 2순위 / "Which is why second choices matter." (017)
 - **margin of error** — 오차범위 / "with a margin of error of three and a half" (026)
 - **form an alliance** — 연대하다, 동맹을 맺다 / "form an alliance with him" (032)
 - **cross-endorse** — 서로 상대를 지지하다(교차 지지) / "So we cross-endorse each other." (033)

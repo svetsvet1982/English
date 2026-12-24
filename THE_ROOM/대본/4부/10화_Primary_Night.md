@@ -58,13 +58,13 @@
     케이트: 라이트 여사님. 제가 방해가 안 됐으면 좋겠네요.
 
 015. BERNICE: Councilmember. You came back.
-    버니스: 의원님. 또 오셨네.
+    버니스: 의원님. 또 오셨네요.
 
 016. KATE: I told you in March that I wouldn't only come when I needed something. That was four visits ago, and today I don't need anything from you except a bottle of water.
     케이트: 3월에 제가 필요할 때만 오지는 않겠다고 말씀드렸잖아요. 그게 네 번 방문하기 전이었고, 오늘은 물 한 병 말고는 여사님께 바랄 게 없어요.
 
 017. BERNICE: Liar. You need my van.
-    버니스: 거짓말. 내 승합차가 필요하잖아.
+    버니스: 거짓말. 내 승합차가 필요하잖아요.
 
 018. KATE: Okay. I need your van. But I also brought lemonade for the drivers.
     케이트: 알았어요. 승합차가 필요해요. 그래도 운전하시는 분들 드리려고 레모네이드도 가져왔어요.
@@ -127,13 +127,13 @@
     자말: 가세요. 전 마지막 승합차 기다릴게요.
 
 038. BERNICE: And Councilmember? Whatever happens tonight, you come back Sunday. Not to thank us. Just to come.
-    버니스: 그리고 의원님? 오늘 밤 무슨 일이 있든 일요일에 와요. 고맙다는 말 하러 오지 말고. 그냥 와.
+    버니스: 그리고 의원님? 오늘 밤 무슨 일이 있든 일요일에 와요. 고맙다는 말 하러 오지 말고요. 그냥 와요.
 
 039. KATE: I'll be there, Mrs. Wright. I'll sit in the back.
     케이트: 갈게요, 라이트 여사님. 뒷자리에 앉을게요.
 
 040. BERNICE: You'll sit in the front. I'm saving you a seat.
-    버니스: 앞자리에 앉아. 내가 자리 맡아 둘 테니까.
+    버니스: 앞자리에 앉아요. 내가 자리 맡아 둘 테니까.
 
 041. OWEN: Okay, everyone, it's nine o'clock. The polls are closed. Whatever happens in the next hour, nobody posts anything until Sofia says so.
     오언: 자, 다들, 아홉 시야. 투표 마감됐어. 앞으로 한 시간 동안 무슨 일이 있어도 소피아가 말하기 전에는 아무도 아무것도 올리지 마.
@@ -153,7 +153,7 @@
 046. JAMAL: Precincts reporting. That's how many neighborhoods have sent in their counts, right?
     자말: 투표구 보고율. 그게 동네 몇 곳이 개표 결과를 보냈냐는 거죠?
 
-047. GRACE: The share of polling districts that have reported so far. And the ones that report first are rarely the ones that decide it.
+047. GRACE: The share of election districts that have reported so far. And the ones that report first are rarely the ones that decide it.
     그레이스: 지금까지 결과를 보고한 투표구의 비율이야. 그리고 먼저 보고하는 데가 승부를 가르는 경우는 별로 없어.
 
 048. SOFIA: Jamal, you're back? I thought you were in Bed-Stuy.
@@ -183,7 +183,7 @@
 056. ANCHOR: Mr. Halloran is speaking to supporters in Midtown, and he has just told the crowd, quote, "New York has made its choice tonight."
     앵커: 할로런 후보가 미드타운에서 지지자들에게 연설하고 있는데, 방금 "뉴욕은 오늘 밤 선택을 했습니다"라고 말했습니다.
 
-057. GRACE: He's declaring victory. With thirty-six percent of the first choices and a week of counting still to go.
+057. GRACE: He's declaring victory. With thirty-six percent of the first-choice votes and a week of counting still to go.
     그레이스: 승리를 선언하고 있네. 1순위 36퍼센트로, 아직 일주일이나 개표가 남았는데.
 
 058. JAMAL: That's not how ranked-choice works. That's not how math works. That's not how anything works.
@@ -216,8 +216,8 @@
 067. OWEN: Tomás, I'm sorry. You ran a great race.
     오언: 토마스, 유감이에요. 정말 멋진 선거였어요.
 
-068. TOMAS: I ran a fun race. You guys ran a great one. Tell Kate I'm going to say it again tonight, in the same words. Rank her second.
-    토마스: 저는 재밌는 선거를 했죠. 그쪽이 멋진 선거를 했고요. 케이트한테 전해 줘요. 오늘 밤 똑같은 말로 다시 말할 거라고. 그분을 2순위로 찍었길 바란다고요.
+068. TOMAS: I ran a fun race. You guys ran a great one. Tell Kate I'm going to say it again tonight. I hope my people ranked her second.
+    토마스: 저는 재밌는 선거를 했죠. 그쪽이 멋진 선거를 했고요. 케이트한테 전해 줘요. 오늘 밤 다시 말할 거라고. 우리 지지자들이 그분을 2순위로 찍었길 바란다고요.
 
 069. KATE: Tomás, it's Kate. Thank you. I meant what I said on that stage.
     케이트: 토마스, 케이트예요. 고마워요. 그 무대에서 한 말, 진심이었어요.
@@ -235,7 +235,7 @@
     케이트: 이길 거냐고 물으면 뭐라고 해요?
 
 074. GRACE: Say it's too close to call. Because it is. Jamal, what's the honest range?
-    그레이스: 너무 박빙이라 아직 판단할 수 없다고 하세요. 실제로 그러니까요. 자말, 정직하게 범위가 어때?
+    그레이스: 너무 박빙이라 아직 판단할 수 없다고 하세요. 실제로 그러니까요. 자말, 솔직히 범위가 어느 정도야?
 
 075. JAMAL: Depending on how many of Tomás's ballots exhaust, the final round is anywhere from Halloran by two to Kate by four. It's a nail-biter, and it's going to stay one for a week.
     자말: 토마스 표가 얼마나 소진되느냐에 따라서, 마지막 라운드는 할로런 2포인트 승부터 케이트 4포인트 승까지 다 가능해요. 손에 땀 쥐는 승부고, 일주일 내내 그럴 거예요.
@@ -301,7 +301,7 @@
     케이트: 누가 콰메한테 전화 좀. 아니, 잠깐만요. 라이트 여사님한테 먼저요. 콰메는 이해할 거예요.
 
 096. JAMAL: I'm already calling her. She says, quote, "Tell her Sunday is still Sunday."
-    자말: 벌써 걸고 있어요. 할머니가 이렇게 전하래요. "일요일은 여전히 일요일이라고 전해."
+    자말: 벌써 걸고 있어요. 할머니 말 그대로 옮기면요, "일요일은 여전히 일요일이라고 전해라."
 
 097. SOFIA: Kate, the cameras want you outside in an hour. Before we go out there, let's run the speech once.
     소피아: 케이트, 한 시간 뒤에 밖에서 카메라가 기다려요. 나가기 전에 연설 한 번만 맞춰 봐요.
@@ -312,8 +312,8 @@
 099. SOFIA: Not yet. I'm texting Ben Hartley at the Ledger right now.
     소피아: 아직요. 지금 레저의 벤 하틀리한테 문자 보내고 있어요.
 
-100. GRACE: Until he concedes, the speech can't sound like we're dancing on anybody. Gracious, short, and about the city.
-    그레이스: 그 사람이 인정하기 전까지는 누군가를 짓밟고 춤추는 것처럼 들리면 안 돼요. 품위 있게, 짧게, 그리고 도시 이야기로.
+100. GRACE: Until he concedes, the speech can't sound like we're dancing on anybody's grave. Gracious, short, and about the city.
+    그레이스: 그 사람이 인정하기 전까지는 남의 패배를 대놓고 즐기는 것처럼 들리면 안 돼요. 품위 있게, 짧게, 그리고 도시 이야기로.
 
 101. KATE: Okay. Let me try it. "Seven days ago, I asked you to wait for every vote. Thank you for waiting. Thank you to the volunteers who knocked on four hundred thousand doors, to Tomás Ibarra, who ran with more joy than anyone I've ever seen, and to Mrs. Bernice Wright of Mount Olive, who reminded me that you don't do this because you're sure you'll win. You do it because somebody has to drive Mrs. Pollard."
     케이트: 좋아요. 해 볼게요. "7일 전, 저는 여러분께 모든 표를 기다려 달라고 부탁드렸습니다. 기다려 주셔서 감사합니다. 40만 개의 문을 두드린 자원봉사자 여러분, 제가 본 누구보다 즐겁게 선거를 치른 토마스 이바라 의원, 그리고 마운트 올리브 교회의 버니스 라이트 여사님께 감사드립니다. 여사님은 이길 게 확실해서가 아니라, 누군가는 폴라드 부인을 태워 드려야 하기 때문에 이 일을 하는 거라고 일깨워 주셨습니다."
@@ -334,7 +334,7 @@
     오언: 그리고 마지막 줄. 아침에 얘기한 거요.
 
 107. KATE: "The primary is over. The real work starts tomorrow, and I'm going to need every one of you to show your work."
-    케이트: "경선은 끝났습니다. 진짜 일은 내일부터 시작되고, 저는 여러분 모두가 풀이 과정을 보여 주시길 부탁드릴 겁니다."
+    케이트: "경선은 끝났습니다. 진짜 일은 내일부터 시작되고, 여러분 한 분 한 분이 풀이 과정을 보여 주셔야 합니다."
 
 108. GRACE: Good. Under two minutes, too.
     그레이스: 좋아요. 2분도 안 되고요.
@@ -388,7 +388,7 @@
 - **too close to call** — 너무 박빙이라 승자를 판단할 수 없는 (074)
 - **a nail-biter** — 손에 땀을 쥐게 하는 접전 / "It's a nail-biter, and it's going to stay one for a week." (075)
 - **absentee ballot** — 부재자 투표지 (077)
-- **dance on someone** — (상대의 패배를) 고소해하며 짓밟다 / "dancing on anybody" (100)
+- **dance on someone's grave** — (상대의 패배·불행을) 대놓고 고소해하다 / "dancing on anybody's grave" (100)
 - **show your work** — 풀이 과정을 보여 주다(케이트의 말버릇) / 승리 연설 마지막 줄 (107)
 
 ## 다음 화 예고 (낭독하지 않음)

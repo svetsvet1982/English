@@ -58,7 +58,7 @@
     오언: 두꺼운 자료네요.
 
 015. FRANK: Forty pages. Glossy. A one-page summary on top, like a menu. "Manufacturing Renewal Task Force." Lots of pictures of guys in hard hats who don't work here.
-    프랭크: 40쪽. 반짝이 종이. 맨 위에 메뉴판처럼 한 장짜리 요약. "제조업 재생 태스크포스." 여기서 일하지도 않는 안전모 쓴 남자들 사진이 잔뜩이고.
+    프랭크: 40쪽. 번쩍번쩍한 광택지. 맨 위에 메뉴판처럼 한 장짜리 요약. "제조업 재생 태스크포스." 여기서 일하지도 않는 안전모 쓴 남자들 사진이 잔뜩이고.
 
 016. OWEN: A one-page summary on top. Somebody I used to know built decks exactly like that.
     오언: 맨 위에 한 장 요약이라. 제가 예전에 알던 사람이 딱 그렇게 자료를 만들었어요.
@@ -159,14 +159,14 @@
 048. OMAR: Twenty-four.
     오마르: 스물넷이요.
 
-049. KATE: When I was twenty-four, I was teaching algebra at a middle school on Fordham Road and sharing a one-bedroom with two other teachers. The rent was eight hundred dollars. That same apartment is twenty-nine hundred now.
-    케이트: 제가 스물넷일 때는 포덤 로드의 중학교에서 대수학을 가르치면서 다른 교사 둘이랑 원룸 하나를 같이 썼어요. 월세가 800달러였죠. 지금 그 집은 2,900달러예요.
+049. KATE: When I was twenty-four, I was teaching ninth-grade algebra on Walton Avenue and sharing a one-bedroom with two other teachers. The rent was eight hundred dollars. That same apartment is twenty-nine hundred now.
+    케이트: 제가 스물넷일 때는 월턴 애비뉴에서 9학년 대수를 가르치면서 다른 교사 둘이랑 침실 하나짜리 집을 같이 썼어요. 월세가 800달러였죠. 지금 그 집은 2,900달러예요.
 
 050. OMAR: So what do I do?
     오마르: 그럼 저는 어떡해요?
 
 051. KATE: Honestly, nothing I say tonight will lower your rent next month. What I can do is build more housing on city land, and make sure the people building it are people like you, earning union wages.
-    케이트: 솔직히 오늘 밤 제가 무슨 말을 해도 다음 달 월세가 내려가진 않아요. 제가 할 수 있는 건 시유지에 주택을 더 짓는 거고, 그 집을 짓는 사람들이 당신 같은 사람들, 노조 임금을 받는 사람들이 되게 하는 거예요.
+    케이트: 솔직히 오늘 밤 제가 무슨 말을 해도 다음 달 월세가 내려가진 않아요. 제가 할 수 있는 건 시유지에 주택을 더 짓는 거고, 그 집을 짓는 사람들이 오마르 씨 같은 사람들, 노조 임금을 받는 사람들이 되게 하는 거예요.
 
 052. OMAR: People always say "union wages." Then the contract goes to some company from Jersey.
     오마르: 다들 "노조 임금"이라고 하죠. 그러고 나면 계약은 저지 어디 회사로 가요.
@@ -189,8 +189,8 @@
 058. KATE: That's real. My budget director and I worked out the cost last week, and I'll show you the numbers if you want to stay after.
     케이트: 진짜예요. 지난주에 예산 총괄이랑 비용을 계산해 봤고, 끝나고 남아 계시면 숫자를 보여 드릴게요.
 
-059. ANGIE: My turn again. My pension. Two years ago, Frank found out the advisers were taking two point four percent a year off the top. You know what that does over thirty years?
-    앤지: 다시 제 차례. 제 연금이요. 2년 전에 프랭크가 자문사들이 해마다 2.4퍼센트씩 떼 가고 있었다는 걸 알아냈어요. 그게 30년이면 어떻게 되는지 아세요?
+059. ANGIE: My turn again. My pension. Last year, Frank found out the advisers were taking two point four percent a year off the top. You know what that does over thirty years?
+    앤지: 다시 제 차례. 제 연금이요. 작년에 프랭크가 자문사들이 해마다 2.4퍼센트씩 떼 가고 있었다는 걸 알아냈어요. 그게 30년이면 어떻게 되는지 아세요?
 
 060. KATE: It eats almost half of what you'd have retired with. I know, because I read that audit report twice.
     케이트: 은퇴할 때 받을 돈의 거의 절반을 먹어 치우죠. 알아요. 그 감사 보고서를 두 번 읽었거든요.
@@ -286,10 +286,10 @@
     케이트: 안 넣으시면 서운할 거예요. 그리고 제가 혹시 잊으면, 그거 들고 시청으로 오세요.
 
 091. ANGIE: I've been to a lot of these. Most just talk. You might actually walk the talk.
-    앤지: 이런 자리 많이 와 봤어요. 대부분 말만 하죠. 당신은 진짜 말한 대로 할 것 같네요.
+    앤지: 이런 자리 많이 와 봤어요. 대부분 말만 하죠. 의원님은 진짜 말한 대로 할 것 같네요.
 
 092. KATE: Then hold me to it, Angie. That's the only way it works.
-    케이트: 그럼 꼭 지키게 만들어 주세요, 앤지. 그래야만 돌아가는 거예요.
+    케이트: 그럼 꼭 지키게 만들어 주세요, 앤지. 그래야 제대로 굴러가요.
 
 093. MAUREEN: The committee votes tomorrow at ten. I'm not promising anything.
     모린: 위원회 투표는 내일 열 시예요. 아무것도 약속 못 해요.
@@ -316,7 +316,7 @@
     소피아: 아, 그럼 앞부분은 바꿀게요.
 
 101. FRANK: Sofia, you're a good writer. I used to read your stuff in the Staten Island paper. But if I stand up there and say "the soul of the city," my guys will never let me forget it.
-    프랭크: 소피아, 당신 글 잘 써. 스태튼아일랜드 신문에서 당신 기사 읽곤 했어. 근데 내가 저기 서서 "이 도시의 영혼" 어쩌고 하면, 우리 애들이 평생 놀려 먹을 거야.
+    프랭크: 소피아, 글 잘 쓰는 거 알아. 스태튼아일랜드 신문에서 기사 읽곤 했어. 근데 내가 저기 서서 "이 도시의 영혼" 어쩌고 하면, 우리 애들이 평생 놀려 먹을 거야.
 
 102. SOFIA: Fair. Then just say it the way you said it to the committee this morning. What did you tell them?
     소피아: 인정. 그럼 오늘 아침 위원회에서 하신 대로 말하세요. 뭐라고 하셨어요?
