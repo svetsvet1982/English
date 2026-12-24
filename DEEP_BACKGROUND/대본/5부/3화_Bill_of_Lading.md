@@ -39,7 +39,7 @@
     로사: 좋아. 찾은 걸 말해 봐.
 
 009. PRIYA: Federal agencies publish public warnings about the kinds of chemicals that are used to make fentanyl. Lists. In plain language. They also warn that these shipments are often mislabeled. Called something harmless.
-    프리야: 연방 기관들이 펜타닐 제조에 쓰이는 화학물질 종류에 대해 공개 경고를 내요. 목록이요. 쉬운 말로요. 그리고 이런 화물이 종종 허위 표기된다고도 경고하고요. 무해한 걸로 불린다고요.
+    프리야: 연방 기관들이 펜타닐 제조에 쓰이는 화학물질 종류에 대해 공개 경고를 내요. 목록이요. 쉬운 말로요. 그리고 이런 화물이 종종 허위 표기된다고도 경고하고요. 무해한 물건인 것처럼요.
 
 010. GRACE: Wait, can I ask something? What does "mislabeled" mean here? A wrong sticker?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 여기서 "허위 표기"가 무슨 뜻이에요? 스티커가 틀린 거요?
@@ -47,7 +47,7 @@
 011. PRIYA: The paper says one thing, but the box contains another. Like a cereal box full of rocks. The label says cereal.
     프리야: 서류엔 이렇게 적혀 있는데 상자엔 다른 게 들어 있는 거예요. 돌이 가득 든 시리얼 상자처럼요. 라벨엔 시리얼이라고 적혀 있고요.
 
-012. PRIYA: I looked for shipments into the Port of Houston, the last twelve months, described as "industrial cleaning compound." Thousands. Most are real. Hotels need soap.
+012. PRIYA: I looked for shipments into the Port of Houston over the last twelve months described as "industrial cleaning compound." Thousands. Most are real. Hotels need soap.
     프리야: 지난 12개월 동안 휴스턴항으로 들어온 화물 중에 "산업용 세척제"로 신고된 걸 찾아봤어요. 수천 건이요. 대부분은 진짜예요. 호텔엔 비누가 필요하니까요.
 
 013. JORDAN: Then she looked at who receives them. The "importer of record."
@@ -69,13 +69,13 @@
     프리야: 바이유 인더스트리얼 서플라이 유한책임회사. 텍사스 휴스턴.
 
 019. JORDAN: And here's the strange part. Bayou Industrial Supply has no website. No phone number. No employees on any job site. And the address on the bill of lading is in the middle of an industrial area in east Houston.
-    조던: 그리고 이상한 부분은 이거예요. 바이유 인더스트리얼 서플라이는 웹사이트도 없어요. 전화번호도 없고. 구인 사이트 어디에도 직원이 없어요. 그리고 선하증권에 적힌 주소는 휴스턴 동쪽 공업 지대 한가운데예요.
+    조던: 그리고 이상한 부분은 이거예요. 바이유 인더스트리얼 서플라이는 웹사이트도 없어요. 전화번호도 없고. 구인·구직 사이트 어디에도 직원 정보가 없어요. 그리고 선하증권에 적힌 주소는 휴스턴 동쪽 공업 지대 한가운데예요.
 
 020. PRIYA: I looked at it on a satellite map. It's a parking lot. An empty parking lot. With one sign.
     프리야: 위성 지도로 봤어요. 주차장이에요. 빈 주차장. 간판 하나 있는.
 
 021. ROSA: What does the sign say?
-    로사: 간판엔 뭐라고 써 있어?
+    로사: 간판엔 뭐라고 쓰여 있어?
 
 022. PRIYA: The picture is too small. Somebody has to go there.
     프리야: 사진이 너무 작아요. 누가 가 봐야 해요.
@@ -132,7 +132,7 @@
     말린: 그웬이 당신이 그렇게 말할 거라고 했어요. 안 믿었는데.
 
 040. MARLENE: So. On background. What I can tell you is what any honest customs officer would tell a classroom of children. A real company has a real address. A real company has a phone number. A real company has people.
-    말린: 그럼. 배경 정보로요. 내가 말해 줄 수 있는 건 정직한 세관 직원이라면 어느 교실의 아이들한테든 해 줄 얘기예요. 진짜 회사엔 진짜 주소가 있어요. 진짜 회사엔 전화번호가 있고요. 진짜 회사엔 사람이 있어요.
+    말린: 그럼. 배경 정보로요. 내가 말해 줄 수 있는 건 정직한 세관 직원이라면 교실에 앉은 아이들한테도 해 줄 얘기예요. 진짜 회사엔 진짜 주소가 있어요. 진짜 회사엔 전화번호가 있고요. 진짜 회사엔 사람이 있어요.
 
 041. GRACE: And when a company has none of those?
     그레이스: 그럼 그런 게 하나도 없는 회사는요?
@@ -150,7 +150,7 @@
     로사: 위험 신호. 증거가 아니라.
 
 046. MARLENE: A red flag means "look closer." It doesn't mean "guilty." I've seen a hundred red flags that turned out to be a confused small business with a bad accountant.
-    말린: 위험 신호는 "더 자세히 봐라"라는 뜻이에요. "유죄"라는 뜻이 아니고요. 회계사 잘못 만난 헷갈린 작은 사업체로 밝혀진 위험 신호를 백 개는 봤어요.
+    말린: 위험 신호는 "더 자세히 봐라"라는 뜻이에요. "유죄"라는 뜻이 아니고요. 알고 보니 회계사를 잘못 만나 헤매던 작은 사업체였던 위험 신호를 백 번은 봤어요.
 
 047. ROSA: And the other times?
     로사: 그럼 나머지 경우는요?
@@ -168,7 +168,7 @@
     로사: "어떤 사람."
 
 052. MARLENE: Every system has people in it. Most of them are honest. That's what makes the dishonest ones so valuable to the wrong people.
-    말린: 모든 시스템엔 사람이 있어요. 대부분은 정직해요. 그래서 정직하지 않은 사람이 엉뚱한 사람들한테 그렇게 값진 거죠.
+    말린: 모든 시스템엔 사람이 있어요. 대부분은 정직해요. 그래서 정직하지 않은 소수가 나쁜 사람들한테 그토록 쓸모 있는 거죠.
 
 053. MARLENE: Your tea is good. Better than wine. Don't tell Gwen I said that.
     말린: 차 맛있네요. 와인보다 나아요. 내가 그렇게 말했다고 그웬한테 말하지 마요.
@@ -177,7 +177,7 @@
     그웬: 나 바로 여기 앉아 있는데요, 말린.
 
 055. MARLENE: I know. I'm old. I say what I want.
-    말린: 알아요. 난 늙었어요. 하고 싶은 말 해요.
+    말린: 알아요. 난 늙었어요. 그러니 하고 싶은 말 다 해요.
 
 056. CAL: This is the address.
     칼: 여기가 그 주소야.
@@ -254,7 +254,7 @@
 080. GRACE: Was there a name on the truck?
     그레이스: 트럭에 이름이 있었어요?
 
-081. DELMAR: On the door. Small letters. Most of it was covered with tape. I could see "T-R-I" and a part of a "C." That's all.
+081. DELMAR: On the door. Small letters. Most of it was covered with tape. I could see "T-R-I" and part of a "C." That's all.
     델마: 문에요. 작은 글씨로. 대부분 테이프로 가려져 있었어요. "T-R-I"랑 "C" 일부만 보였어요. 그게 다예요.
 
 082. CAL: T-R-I. And part of a C.
@@ -267,7 +267,7 @@
     칼: 있을 수도 있어요. 아니면 다른 회사 백 개 중 하나일 수도 있고요. 델마, 그걸 실명으로 말씀해 주실 수 있어요?
 
 085. DELMAR: My name? Son, I've got a shop on this street. My wife does the books. My grandson works Saturdays.
-    델마: 내 이름으로? 이봐요, 난 이 길에 가게가 있어요. 장부는 아내가 보고. 토요일엔 손자가 일해요.
+    델마: 내 이름으로? 젊은 양반, 난 이 길에 가게가 있어요. 장부는 아내가 보고. 토요일엔 손자가 일해요.
 
 086. CAL: I understand. Then without your name. "The owner of a nearby business."
     칼: 이해해요. 그럼 이름 없이요. "인근 업체 주인."
@@ -279,7 +279,7 @@
     그레이스: 아주 정확하시네요, 델마.
 
 089. DELMAR: I measure tire pressure for a living, young lady. Two pounds is the difference between safe and a funeral.
-    델마: 난 타이어 공기압 재는 게 직업이에요, 아가씨. 2파운드 차이가 안전이랑 장례식의 차이예요.
+    델마: 난 타이어 공기압 재는 게 직업이에요, 아가씨. 2파운드 차이로 안전이냐 장례식이냐가 갈려요.
 
 090. GRACE: Can I ask you something else? Why are you helping us?
     그레이스: 하나 더 여쭤봐도 돼요? 왜 저희를 도와주세요?
@@ -297,7 +297,7 @@
     그레이스: 다들 그 말을 해요. "제대로 써요."
 
 095. DELMAR: Because everybody's read it wrong at least once.
-    델마: 다들 적어도 한 번은 틀린 걸 읽어 봤으니까요.
+    델마: 잘못 쓴 기사를 다들 한 번쯤은 읽어 봤으니까요.
 
 096. ROSA: Cal. What do you have?
     로사: 칼. 뭐 있어?
@@ -327,7 +327,7 @@
     로사: 그웬 말 듣고 있었구나.
 
 105. PRIYA: Rosa. I'm on the line too. There's something else. And I don't know what to do with it.
-    프리야: 로사. 저도 통화에 있어요. 하나 더 있어요. 그리고 이걸 어떻게 해야 할지 모르겠어요.
+    프리야: 로사. 저도 같이 듣고 있어요. 하나 더 있어요. 그리고 이걸 어떻게 해야 할지 모르겠어요.
 
 106. ROSA: Tell me.
     로사: 말해 봐.
@@ -342,7 +342,7 @@
     그레이스: 누구한테 알려야 해요? 경찰이요? 세관이요?
 
 110. ROSA: That's the right question, Grace. And it's a hard one. Gwen?
-    로사: 그게 맞는 질문이야, 그레이스. 그리고 어려운 질문이고. 그웬?
+    로사: 제대로 된 질문이야, 그레이스. 그리고 어려운 질문이고. 그웬?
 
 111. GWEN: Everything Priya found is public. Anyone can buy that database. Customs owns the database. They have the same information we do, and more.
     그웬: 프리야가 찾은 건 다 공개된 거예요. 누구나 그 데이터베이스를 살 수 있어요. 세관은 데이터베이스 주인이고요. 우리랑 같은 정보를, 아니 더 많은 정보를 갖고 있어요.
@@ -351,7 +351,7 @@
     그레이스: 그럼 왜 안 막았어요?
 
 113. GWEN: Maybe they're watching it. Maybe they're building a case. Maybe nobody has looked. We don't know. And it's not our job to guess which.
-    그웬: 지켜보고 있을 수도 있죠. 사건을 쌓고 있을 수도 있고. 아무도 안 봤을 수도 있고요. 우린 몰라요. 그리고 그중 어느 건지 짐작하는 건 우리 일이 아니에요.
+    그웬: 지켜보고 있을 수도 있죠. 수사를 진행 중일 수도 있고. 아무도 안 봤을 수도 있고요. 우린 몰라요. 그리고 그중 어느 건지 짐작하는 건 우리 일이 아니에요.
 
 114. ROSA: We're not police, Grace. We don't tip off the government about a shipment. And we don't tip off Bayou that we know about it. We do neither.
     로사: 우린 경찰이 아니야, 그레이스. 정부한테 화물을 제보하지도 않고. 바이유한테 우리가 안다는 걸 알리지도 않아. 둘 다 안 해.
@@ -360,7 +360,7 @@
     그레이스: 사람이 죽을 수도 있는데도요?
 
 116. ROSA: That's the hardest sentence in this job. Listen carefully. If we ever learn that someone will be hurt, specifically and soon, we call the police. Immediately. That's not journalism. That's being a person.
-    로사: 그게 이 일에서 제일 어려운 문장이야. 잘 들어. 누군가가 다칠 거라는 구체적이고 임박한 정보가 있으면 경찰에 전화해. 즉시. 그건 저널리즘이 아니야. 사람으로서 하는 거지.
+    로사: 그게 이 일에서 제일 어려운 문장이야. 잘 들어. 누군가가 다칠 거라는 구체적이고 임박한 정보가 있으면 경찰에 전화해. 즉시. 그건 저널리즘이 아니야. 사람으로서 당연한 도리지.
 
 117. GRACE: And this?
     그레이스: 그럼 이건요?
@@ -375,7 +375,7 @@
     그레이스: 그래도 잘못된 것 같아요.
 
 121. ROSA: Good. It should. The day it stops feeling wrong, call me. I'll send you home.
-    로사: 좋아. 그래야 해. 그게 잘못된 것 같지 않게 되는 날, 나한테 전화해. 집으로 보내 줄게.
+    로사: 좋아. 그래야 해. 잘못됐다는 느낌이 안 드는 날이 오면, 나한테 전화해. 집으로 보내 줄게.
 
 122. CAL: Rosa. I want to write down what we just decided. With the date. In the file.
     칼: 로사. 방금 우리가 정한 걸 적어 두고 싶어. 날짜랑 같이. 파일에.
@@ -390,7 +390,7 @@
     로사: 좋아.
 
 126. DEZ: Cal. I'm on the line. I passed my written test this morning. Ninety-four percent.
-    데즈: 칼. 나 통화에 있어. 오늘 아침에 필기시험 붙었어. 94퍼센트.
+    데즈: 칼. 나도 듣고 있어. 오늘 아침에 필기시험 붙었어. 94퍼센트.
 
 127. CAL: Ninety-four percent. Like the app.
     칼: 94퍼센트. 그 앱처럼.
@@ -408,7 +408,7 @@
     그레이스: 애들을 쳐요?
 
 132. DEZ: Cones. The cones are children. It's a whole thing.
-    데즈: 원뿔. 원뿔이 애들이야. 그런 게 있어.
+    데즈: 콘. 콘이 애들이야. 그런 게 있어.
 
 133. ROSA: Dez. When you pass, we need to talk. Before you apply anywhere.
     로사: 데즈. 합격하면 얘기 좀 하자. 어디 지원하기 전에.
@@ -441,7 +441,7 @@
     그레이스: 그럼 나머지는요?
 
 143. CAL: Other reporters. In other towns. If we do it right, they'll see how. And they'll follow theirs.
-    칼: 다른 기자들. 다른 동네의. 우리가 제대로 하면, 그 사람들도 어떻게 하는지 보게 될 거야. 그리고 자기 강을 따라가겠지.
+    칼: 다른 동네의 다른 기자들. 우리가 제대로 하면, 그 사람들도 어떻게 하는지 보게 될 거야. 그리고 자기 강을 따라가겠지.
 
 144. GRACE: Like Delmar. Measuring tire pressure. Two pounds at a time.
     그레이스: 델마처럼요. 타이어 공기압 재듯이. 한 번에 2파운드씩.
@@ -455,8 +455,8 @@
 147. CAL: The plane is boarding, Grace.
     칼: 비행기 탑승 중이야, 그레이스.
 
-148. GRACE: Who's Garza and Boudreaux's client? The one who pays them to make companies in parking lots?
-    그레이스: 가르사 앤 부드로의 고객은 누구예요? 주차장에 회사 만들라고 돈 내는 사람이요?
+148. GRACE: Who's Garza and Boudreaux's client? The one who pays them to set up companies in parking lots?
+    그레이스: 가르사 앤 부드로의 고객은 누구예요? 주차장에 회사 차리라고 돈 내는 사람이요?
 
 149. CAL: That's not a public record. Yet.
     칼: 그건 공개 기록이 아니야. 아직은.

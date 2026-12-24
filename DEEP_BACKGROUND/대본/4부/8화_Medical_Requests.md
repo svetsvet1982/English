@@ -72,7 +72,7 @@
     칼: 지금 전화할게. 9시엔 답을 줄 수 있을 거야.
 
 020. GRACE: Cal. Ask her about Efraín. Only Efraín. And the numbers. I want to count the others. Not read them. Count.
-    그레이스: 칼. 에프라인에 대해 물어봐 줘요. 에프라인만요. 그리고 숫자요. 다른 건 세고 싶어요. 읽는 게 아니라. 세는 거요.
+    그레이스: 칼. 에프라인에 대해 물어봐 줘요. 에프라인만요. 그리고 숫자요. 다른 사람들 건 세고 싶어요. 읽는 게 아니라. 세는 거요.
 
 021. CAL: Understood.
     칼: 알았어.
@@ -114,7 +114,7 @@
     로사: 그럼 후아나한테 전화하자.
 
 034. MRS. OH: I'll dial. She knows my voice now. Last week we talked for twenty minutes. She speaks Spanish. I speak Korean. We both speak "mother."
-    미세스 오: 내가 걸게. 이제 내 목소리 알아. 지난주에 20분이나 얘기했어. 그 사람은 스페인어, 난 한국어. 둘 다 "엄마" 말은 해.
+    미세스 오: 내가 걸게. 이제 내 목소리 알아. 지난주에 20분이나 얘기했어. 그 사람은 스페인어, 난 한국어. 그래도 "엄마 말"은 둘 다 통해.
 
 035. JUANA: Hello?
     후아나: 여보세요?
@@ -156,7 +156,7 @@
     미세스 오: 내 이름을 알아?
 
 048. GWEN: It's on the lease, Mrs. Oh. I'm a lawyer. I read everything.
-    그웬: 임대 계약서에 있잖아요, 미세스 오. 난 변호사예요. 뭐든 다 읽어요.
+    그웬: 임대 계약서에 있잖아요, 미세스 오. 저 변호사예요. 뭐든 다 읽어요.
 
 049. MRS. OH: Nobody has called me Eun-hee since my husband died.
     미세스 오: 남편 죽고 나서 아무도 날 은희라고 안 불렀어.
@@ -315,7 +315,7 @@
     그레이스: 남자 400명에 간호사 한 명.
 
 101. YOLANDA: She cried in this room in October. Right where you're sitting. She said, "I stamped his last one on Saturday night, and on Sunday morning he was gone." Then she said, "I'm not allowed to say that."
-    욜란다: 10월에 이 방에서 울었어. 네가 앉은 바로 거기서. "토요일 밤에 그 사람 마지막 서류에 도장을 찍었는데 일요일 아침에 없었어"라고 하더라. 그러고는 "이 말 하면 안 되는데"라고 했어.
+    욜란다: 10월에 이 방에서 울었어. 네가 앉은 바로 거기서. "토요일 밤에 그 사람 마지막 서류에 도장을 찍었는데 일요일 아침엔 그 사람이 가고 없었어"라고 하더라. 그러고는 "이 말 하면 안 되는데"라고 했어.
 
 102. GRACE: Did she quit?
     그레이스: 그만뒀어요?
@@ -327,7 +327,7 @@
     그레이스: 스털링이 7월에 간호사를 잘랐다. 돈 아끼려고.
 
 105. YOLANDA: You didn't hear that from me.
-    욜란다: 나한테서 들은 거 아니다.
+    욜란다: 나한테 들은 거 아니야.
 
 106. GRACE: I didn't hear anything. You were in the bathroom.
     그레이스: 아무것도 못 들었어요. 화장실에 계셨잖아요.
@@ -390,7 +390,7 @@
     그레이스: 알아요. 취재원 둘, 아니면 없던 일.
 
 126. CAL: Then here's something for you. The ER nurse called the office line this afternoon. Priya took it. She looked at the emergency room log. On her own. For one man.
-    칼: 그럼 너한테 줄 게 있어. 응급실 간호사가 오늘 오후에 사무실로 전화했어. 프리야가 받았고. 응급실 기록을 봤대. 스스로. 한 사람에 대해서만.
+    칼: 그럼 너한테 줄 게 있어. 응급실 간호사가 오늘 오후에 사무실로 전화했어. 프리야가 받았고. 응급실 기록을 봤대. 자기 판단으로. 한 사람 것만.
 
 127. GRACE: Efraín?
     그레이스: 에프라인?
@@ -444,7 +444,7 @@
     윌머: 이름을 하나하나 불렀어요. 마흔두 명. 서른여덟 명이 받아 갔어요. 네 명은 "일단 갖고 계세요, 사모님"이라고 했어요. 잃어버릴까 봐 무서워서요.
 
 144. CAL: Forty-two. Mateo's is the forty-third.
-    칼: 마흔두 개. 마테오 게 마흔세 번째지.
+    칼: 마흔두 개. 마테오 것이 마흔세 번째지.
 
 145. WILMER: She said Mateo's passport is going to his mother. With "the Korean reporter girl." She gave me an envelope for you. It says "For Grace. Do not open. —Kang."
     윌머: 마테오 여권은 엄마한테 간대요. "한국인 기자 아가씨" 편으로요. 당신한테 줄 봉투를 저한테 줬어요. "그레이스에게. 열지 말 것. —강"이라고 쓰여 있어요.

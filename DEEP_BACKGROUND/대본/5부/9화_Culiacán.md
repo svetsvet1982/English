@@ -57,10 +57,10 @@
     칼: 동의해요. 세 개 다.
 
 015. MARISA: Then welcome to Culiacán. The most beautiful city in Mexico that nobody wants to visit.
-    마리사: 그럼 쿨리아칸에 온 걸 환영해요. 아무도 오고 싶어 하지 않는 멕시코에서 제일 아름다운 도시예요.
+    마리사: 그럼 쿨리아칸에 온 걸 환영해요. 멕시코에서 제일 아름다운데 아무도 오고 싶어 하지 않는 도시예요.
 
 016. ROSARIO: Come in. Sit. Marisa says you're the ones who wrote the names of the dead in Texas.
-    로사리오: 들어와요. 앉아요. 마리사 말로는 당신들이 텍사스에서 죽은 사람들 이름을 쓴 사람들이라고요.
+    로사리오: 들어와요. 앉아요. 마리사 말로는 텍사스에서 죽은 사람들 이름을 기사에 쓴 게 당신들이라면서요.
 
 017. GRACE: Yes. Eleven names.
     그레이스: 네. 열한 명이요.
@@ -78,7 +78,7 @@
     칼: 부인, 모임에 어머니가 몇 분이나 계세요?
 
 022. ROSARIO: Forty-one. Tomorrow, maybe twelve will come. The others are too old, or too sick, or too tired. Or they found what they were looking for, and they can't go back to the hills.
-    로사리오: 마흔한 명이요. 내일은 아마 열두 명쯤 올 거예요. 나머지는 너무 늙었거나, 너무 아프거나, 너무 지쳤거나. 아니면 찾던 걸 찾아서 다시 언덕에 못 가요.
+    로사리오: 마흔한 명이요. 내일은 아마 열두 명쯤 올 거예요. 나머지는 너무 늙었거나, 너무 아프거나, 너무 지쳤거나. 아니면 찾던 사람을 찾고 나서 다시는 언덕에 못 가는 거예요.
 
 023. GRACE: Wait, can I ask something? What do you call your group? In English?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 모임을 뭐라고 불러요? 영어로요?
@@ -107,7 +107,7 @@
 031. NAYELI: Six and a half. I remember he had a blue shirt. He said, "I'll bring you a concha." The pink kind. I'm still waiting for my concha.
     나옐리: 여섯 살 반이요. 파란 셔츠를 입고 있었던 거 기억나요. "콘차 사 올게"라고 했어요. 분홍색 거요. 아직도 콘차를 기다리고 있어요.
 
-032. GRACE: A little girl in Guatemala is waiting for her father too. Her name is Rosa. She drew a picture of him with a big hat.
+032. GRACE: A little girl in Guatemala was waiting for her father too. Her name is Rosa. She drew a picture of him with a big hat.
     그레이스: 과테말라의 한 꼬마도 아빠를 기다리고 있었어. 이름은 로사야. 큰 모자 쓴 아빠 그림을 그렸어.
 
 033. NAYELI: Did he come home?
@@ -122,8 +122,8 @@
 036. GRACE: Yes.
     그레이스: 응.
 
-037. NAYELI: That's better than me.
-    나옐리: 저보다 낫네요.
+037. NAYELI: That's more than I have.
+    나옐리: 저보다는 낫네요.
 
 038. ROSARIO: Nayeli. Homework.
     로사리오: 나옐리. 숙제.
@@ -135,7 +135,7 @@
     칼: 부인. 마리사가 그러는데 실종자 중엔 젊은 남자가 많다고요. 그리고 알약이 돈이라고요.
 
 041. ROSARIO: I don't know about pills. I know about mothers. When the money is big, young men disappear. Some because they said yes. Some because they said no. Iván said no.
-    로사리오: 알약은 몰라요. 엄마들은 알아요. 돈이 커지면 젊은 남자들이 사라져요. 어떤 애들은 예라고 해서. 어떤 애들은 아니라고 해서. 이반은 아니라고 했어요.
+    로사리오: 알약은 몰라요. 내가 아는 건 엄마들이에요. 돈이 커지면 젊은 남자들이 사라져요. 어떤 애들은 그러겠다고 해서. 어떤 애들은 싫다고 해서. 이반은 싫다고 했어요.
 
 042. GRACE: How do you know?
     그레이스: 어떻게 아세요?
@@ -162,7 +162,7 @@
     칼: 그래서 우리도 그 사람을 믿어요.
 
 050. ROSARIO: Sleep early. Five a.m. Wear long sleeves. The plants in the hills cut your arms.
-    로사리오: 일찍 자요. 새벽 5시. 긴소매 입고. 언덕 풀이 팔을 베어요.
+    로사리오: 일찍 자요. 새벽 5시. 긴소매 입고. 언덕 덤불에 팔이 베여요.
 
 051. MARISA: Here. This is where we stop. The rest, we walk.
     마리사: 여기요. 여기서 세워요. 나머지는 걸어요.
@@ -207,7 +207,7 @@
     로사리오: 그다음엔 쇠막대를 땅에 꽂아요. 천천히. 그리고 냄새를 맡아요. 엄마들은 어떤 엄마도 배워선 안 되는 걸 배우게 돼요.
 
 065. GRACE: I'm sorry.
-    그레이스: 죄송해요.
+    그레이스: 마음이 아파요.
 
 066. ROSARIO: Don't be sorry. Walk. Arm's length. Look down.
     로사리오: 미안해하지 마요. 걸어요. 팔 길이. 아래를 봐요.
@@ -222,7 +222,7 @@
     칼: 그런데도 계속 오시는군요.
 
 070. MARISA: Every Sunday. Nine years. She says every family she helps is a family that can stop. And she can't stop until she's helped everyone. Including herself.
-    마리사: 일요일마다. 9년째. 자기가 돕는 가족마다 멈출 수 있게 되는 가족이래요. 그리고 모두를 도울 때까지는 자기가 멈출 수 없대요. 자기 자신까지.
+    마리사: 일요일마다. 9년째. 자기가 도운 가족은 모두 이제 멈출 수 있게 된대요. 그리고 모두를 도울 때까지는 자기가 멈출 수 없대요. 자기 자신까지.
 
 071. GRACE: Doña Rosario. A shoe. Here. Half under the ground.
     그레이스: 도냐 로사리오. 신발이요. 여기요. 반쯤 땅에 묻혀 있어요.
@@ -270,7 +270,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 어떻게 계속하세요? 일요일마다? 9년 동안이요?
 
 086. ROSARIO: Because on Tuesday I buy two pieces of bread. And on Sunday I come to the hills. Between Tuesday and Sunday, I live. That's the whole secret, mija.
-    로사리오: 화요일엔 빵을 두 개 사니까요. 그리고 일요일엔 언덕에 오니까요. 화요일이랑 일요일 사이엔 살아요. 그게 비밀의 전부야, 얘야.
+    로사리오: 화요일엔 빵을 두 개 사니까. 그리고 일요일엔 언덕에 오니까. 화요일이랑 일요일 사이엔 사는 거야. 그게 비밀의 전부야, 얘야.
 
 087. GRACE: Between Tuesday and Sunday.
     그레이스: 화요일과 일요일 사이.
@@ -390,7 +390,7 @@
     로사: 칼. 전부 말해 줘. 그다음에 마리사가 안전하다고 말해 줘.
 
 126. CAL: Twelve mothers. Six hours in the hills. One old boot. Nothing else. A gray car at the bottom of the road. It followed us to a market. A note on Marisa's windshield. "Stop writing."
-    칼: 어머니 열두 명. 언덕에서 여섯 시간. 낡은 작업화 하나. 그 외엔 아무것도. 길 아래 회색 차. 시장까지 따라왔어. 마리사 앞유리에 쪽지. "글 쓰는 거 그만둬."
+    칼: 어머니 열두 명. 언덕에서 여섯 시간. 낡은 작업화 하나. 그 외엔 아무것도 없었어. 길 아래 회색 차. 시장까지 따라왔어. 마리사 앞유리에 쪽지. "글 쓰는 거 그만둬."
 
 127. ROSA: And Marisa?
     로사: 그리고 마리사는?
@@ -456,7 +456,7 @@
     그레이스: 그리고 나옐리의 콘차. 분홍색 거.
 
 148. MARISA: And the concha. Go. Your plane. Don't miss it. Missing planes is how foreigners get into trouble here.
-    마리사: 그리고 콘차. 가요. 비행기. 놓치지 마요. 비행기 놓치는 게 외국인들이 여기서 곤란해지는 방법이에요.
+    마리사: 그리고 콘차. 가요. 비행기. 놓치지 마요. 외국인들이 여기서 곤란해지는 건 대개 비행기를 놓치면서부터예요.
 
 149. CAL: Marisa. Be careful.
     칼: 마리사. 조심해요.

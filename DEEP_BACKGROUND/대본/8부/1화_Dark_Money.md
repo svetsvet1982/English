@@ -33,10 +33,10 @@
     칼: 작년에 설립됐어. 첫해에 4,000만 달러. 직원 60명. 그리고 웹사이트엔 기부자가 0명이야.
 
 007. GRACE: Forty million dollars from nobody.
-    그레이스: 아무도 아닌 데서 4,000만 달러.
+    그레이스: 아무도 안 낸 4,000만 달러.
 
 008. CAL: From somebody. Who doesn't want to be seen.
-    칼: 누군가한테서. 보이고 싶지 않은.
+    칼: 누군가는 냈지. 드러나고 싶지 않은 누군가가.
 
 009. GWEN: Sit. This will take ten minutes. And it's the most boring ten minutes in American law. And the most important.
     그웬: 앉아요. 10분 걸려요. 그리고 미국 법에서 가장 지루한 10분이에요. 그리고 가장 중요하고요.
@@ -81,7 +81,7 @@
     미세스 오: 식당 뒷문처럼. 범죄는 아니야. 근데 정문도 아니지.
 
 023. ROSA: Okay. What do we know? Priya.
-    로사: 좋아. 뭘 알아? 프리야.
+    로사: 좋아. 우리가 아는 게 뭐지? 프리야.
 
 024. PRIYA: Even a (c)(4) has to file a yearly tax form. Form 990. It's public. You can't see donor names. But you can see a lot.
     프리야: (c)(4)도 매년 세금 신고서를 내야 해요. 990 양식. 공개돼요. 기부자 이름은 못 봐요. 근데 많은 걸 볼 수 있어요.
@@ -99,7 +99,7 @@
     프리야: 그리고 5,000달러 넘게 낸 기부자 수는요?
 
 029. JORDAN: Two.
-    조던: 둘.
+    조던: 둘이요.
 
 030. GRACE: Two people?
     그레이스: 두 사람이요?
@@ -117,7 +117,7 @@
     로사: 돈은 어디로 갔어?
 
 035. JORDAN: Three big lines. One. Fifteen million dollars to another (c)(4). It's called the Commonwealth Families Fund. It runs TV ads in Pennsylvania.
-    조던: 큰 줄 세 개요. 하나. 1,500만 달러가 다른 (c)(4)로. 커먼웰스 패밀리스 펀드라는 데예요. 펜실베이니아에서 TV 광고를 해요.
+    조던: 큰 항목이 세 개예요. 하나. 1,500만 달러가 다른 (c)(4)로. 커먼웰스 패밀리스 펀드라는 데예요. 펜실베이니아에서 TV 광고를 해요.
 
 036. PRIYA: I've seen the ads. "Grant Corwin understands Pennsylvania." Every night. During the football games.
     프리야: 그 광고 봤어요. "그랜트 코윈은 펜실베이니아를 이해합니다." 매일 밤. 풋볼 경기 중에.
@@ -126,7 +126,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그랜트 코윈이 누구예요?
 
 038. DEZ: Candidate for the U.S. Senate in Pennsylvania. Fifty-five. Built a chain of hardware stores. First time running for anything. Tight race. Very tight.
-    데즈: 펜실베이니아 연방 상원 후보. 쉰다섯. 철물점 체인을 세웠어. 뭐에든 처음 출마하는 거고. 박빙이야. 아주 박빙.
+    데즈: 펜실베이니아 연방 상원 후보. 쉰다섯. 철물점 체인을 세웠어. 선거 출마는 이번이 처음이고. 박빙이야. 아주 박빙.
 
 039. CAL: And his opponent?
     칼: 그리고 상대는?
@@ -153,13 +153,13 @@
     조던: 그리고 셋. "연구 보조금" 명목으로 400만 달러. 대학들에. 진짜 대학. 진짜 교수들. 세금이랑 에너지랑 AI에 관한 보고서들.
 
 047. GWEN: That's the part that makes it look respectable. Real professors. Real reports. A building on K Street. Nobody asks where the money came from when the reports have footnotes.
-    그웬: 그게 존경스러워 보이게 만드는 부분이에요. 진짜 교수. 진짜 보고서. K 스트리트의 건물. 보고서에 각주가 달려 있으면 아무도 돈이 어디서 왔는지 안 물어요.
+    그웬: 그게 번듯해 보이게 만드는 부분이에요. 진짜 교수. 진짜 보고서. K 스트리트의 건물. 보고서에 각주가 달려 있으면 아무도 돈이 어디서 왔는지 안 물어요.
 
 048. GRACE: Footnotes are like stock photos for professors.
-    그레이스: 각주는 교수들한텐 상업용 사진 같은 거네요.
+    그레이스: 각주는 교수들의 스톡 사진 같은 거네요.
 
 049. GWEN: That's unkind. And sometimes true.
-    그웬: 그거 매정하네요. 그리고 가끔은 맞고요.
+    그웬: 말이 좀 심하네요. 근데 가끔은 맞기도 하고요.
 
 050. ROSA: Who runs it? The Forum?
     로사: 누가 운영해? 포럼은?
@@ -200,8 +200,8 @@
 062. ROSA: Heartburn. Mrs. Oh's kimchi.
     로사: 속쓰림이야. 미세스 오 김치 때문에.
 
-063. MRS. OH: My kimchi doesn't give heartburn. My kimchi cures heartburn.
-    미세스 오: 내 김치는 속 안 쓰리게 해. 내 김치는 속쓰림을 고쳐.
+063. MRS. OH: My kimchi doesn't give you heartburn. My kimchi cures heartburn.
+    미세스 오: 내 김치 먹고 속 쓰릴 일 없어. 내 김치는 속쓰림을 낫게 해.
 
 064. ROSA: Then it's coffee. I've had five.
     로사: 그럼 커피 때문이야. 다섯 잔 마셨어.
@@ -290,7 +290,7 @@
 092. GRACE: Mr. Shay. Grace Yoon, also The Basement. A short question. Your form shows six million dollars to Ridgeline Advisory. Registered two months before the Forum existed. What consulting did Ridgeline do?
     그레이스: 셰이 씨. 저도 베이스먼트의 그레이스 윤입니다. 짧은 질문이요. 귀 단체 신고서에 리지라인 어드바이저리에 600만 달러가 나와요. 포럼이 생기기 두 달 전에 등록된 회사요. 리지라인은 무슨 컨설팅을 했나요?
 
-093. SHAY: Strategic advice. Like every organization receives. I'm happy to have my team follow up with you. Thank you. That's all the time we have.
+093. SHAY: Strategic advice. The kind every organization receives. I'm happy to have my team follow up with you. Thank you. That's all the time we have.
     셰이: 전략 자문이요. 모든 단체가 받는 것처럼요. 저희 팀이 따로 연락드리도록 하겠습니다. 감사합니다. 시간이 다 됐네요.
 
 094. GRACE: "That's all the time we have." After two questions.
@@ -318,7 +318,7 @@
     칼: 코윈 씨.
 
 102. CORWIN: I don't control the Forum. I want to say that clearly. I was invited to speak. I don't know who their donors are. By law, I'm not allowed to coordinate with groups like this.
-    코윈: 저는 포럼을 통제하지 않아요. 분명히 말씀드리고 싶어요. 연설 초청을 받았을 뿐이에요. 그쪽 기부자가 누군지 몰라요. 법적으로 이런 단체들과 공모하는 게 금지돼 있고요.
+    코윈: 저는 포럼을 통제하지 않아요. 분명히 말씀드리고 싶어요. 연설 초청을 받았을 뿐이에요. 그쪽 기부자가 누군지 몰라요. 법적으로 이런 단체들과 조율하는 게 금지돼 있고요.
 
 103. CAL: Then would you call on them to disclose?
     칼: 그럼 그쪽에 공개하라고 요구하실 건가요?
@@ -339,7 +339,7 @@
     칼: 모든 가게엔 창고가 있다는 걸 인정한 거지.
 
 109. CORWIN: Good night, Mr. Brennan. Ms. Yoon. Come to Altoona sometime. I'll show you the first store. It's still there.
-    코윈: 안녕히 가세요, 브레넌 씨. 윤 씨. 언제 앨투나에 와요. 첫 가게 보여 드릴게요. 아직 거기 있어요.
+    코윈: 안녕히 가세요, 브레넌 씨. 윤 씨. 언제 앨투나에 한번 오세요. 첫 가게 보여 드릴게요. 아직 거기 있어요.
 
 110. CAL: I might take you up on that.
     칼: 그 제안 받아들일지도 몰라요.
@@ -357,7 +357,7 @@
     칼: 미세스 오, 그거 아주 좋네요.
 
 115. MRS. OH: My nephew was a magician's assistant in Las Vegas. In 1994. He told me everything. I'll never tell you.
-    미세스 오: 우리 조카가 1994년에 라스베이거스에서 마술사 조수였어. 다 말해 줬지. 너희한텐 절대 안 말해.
+    미세스 오: 우리 조카가 1994년에 라스베이거스에서 마술사 조수였어. 다 말해 줬지. 너희한텐 절대 말 안 해 줄 거야.
 
 116. GRACE: Wait, can I ask something? Who is the Forum's assistant? Who knows how the trick works?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 포럼의 조수는 누구예요? 누가 그 마술 비밀을 알아요?
@@ -410,13 +410,13 @@
 132. ROSA: That's tomorrow's question. Tonight's question is this. What can we prove right now?
     로사: 그건 내일 질문이야. 오늘 밤 질문은 이거야. 지금 당장 뭘 증명할 수 있지?
 
-133. GWEN: A year-old think tank got thirty-nine point eight million from two hidden donors. Fifteen million to a group running ads for one candidate. Six million to a consulting firm older than itself. And that its president wouldn't say whether any donor is foreign.
-    그웬: 작년에 설립된 싱크탱크가 공개되지 않은 기부자 둘한테서 3,980만 달러를 받았다는 것. 한 후보를 위한 광고 단체에 1,500만 달러. 자기보다 오래된 컨설팅 회사에 600만 달러. 그리고 대표가 기부자 중 외국 자금원이 있는지 말하지 않았다는 것.
+133. GWEN: A year-old think tank got thirty-nine point eight million from two hidden donors. Fifteen million to a group running ads for one candidate. Six million to a consulting firm older than itself. And its president wouldn't say whether any donor is foreign.
+    그웬: 작년에 설립된 싱크탱크가 공개되지 않은 기부자 둘한테서 3,980만 달러를 받았다는 것. 한 후보를 위한 광고 단체에 1,500만 달러. 자기보다 오래된 컨설팅 회사에 600만 달러. 그리고 대표는 기부자 중 외국 자금원이 있는지 말하지 않았다는 것.
 
 134. ROSA: That's not a story yet.
     로사: 아직 기사는 아니네.
 
-135. GWEN: It's a very good beginning of one. Every sentence is public.
+135. GWEN: It's a very good start to one. Every sentence is public.
     그웬: 아주 좋은 기사의 시작이죠. 문장 하나하나가 공개된 거예요.
 
 136. ROSA: Then here's the plan. Priya and Jordan, Ridgeline. Follow the money. Every public filing. Dez, Corwin. His record. What he said a year ago versus today. Cal and Grace, the interview. Ask Corwin's campaign for one hour.
@@ -432,7 +432,7 @@
     미세스 오: 로사. 보리차. 마셔.
 
 140. ROSA: Mrs. Oh, I'm fine.
-    로사: 미세스 오, 나 괜찮아요.
+    로사: 미세스 오, 저 괜찮아요.
 
 141. MRS. OH: You said that in 2027 when you had the flu for two weeks and came to work anyway.
     미세스 오: 2027년에 2주 동안 독감 걸렸는데 출근하면서도 그 말 했잖아.
@@ -450,7 +450,7 @@
     미세스 오: 선거는 6주 뒤야. 네 심장은 선거 같은 거 몰라.
 
 146. GRACE: Rosa. Please. For me.
-    그레이스: 로사. 제발요. 나를 위해서.
+    그레이스: 로사. 제발요. 저를 위해서요.
 
 147. ROSA: Grace, you're starting to sound like Mrs. Oh.
     로사: 그레이스, 너 점점 미세스 오처럼 말한다.
@@ -462,7 +462,7 @@
     로사: 아니. 그래서 네가 뭔가를 할 준비가 됐다는 걸 알아. 그게 뭔지는 아직 모르지만.
 
 150. MRS. OH: She's ready to make you drink barley tea. Drink.
-    미세스 오: 너한테 보리차 먹일 준비가 됐지. 마셔.
+    미세스 오: 너한테 보리차 마시게 할 준비가 됐지. 마셔.
 
 ---
 

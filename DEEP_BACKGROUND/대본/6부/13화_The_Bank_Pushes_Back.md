@@ -33,7 +33,7 @@
     그웬: 아침 7시인데 커피를 못 마셨어요. 그게 다예요. 이것부터. 킬 디지털 변호사들한테서 온 거.
 
 007. CAL: What does it say?
-    칼: 뭐라고 써 있어요?
+    칼: 뭐라고 쓰여 있어요?
 
 008. GWEN: It's a lawsuit. Filed yesterday in Florida. Keel Digital versus The Basement and Calvin Brennan, personally. Defamation. Fifty million dollars.
     그웬: 소송이에요. 어제 플로리다에서 제기됐어요. 킬 디지털 대 베이스먼트, 그리고 캘빈 브레넌 개인. 명예훼손. 5,000만 달러.
@@ -44,11 +44,11 @@
 010. CAL: We haven't even published the Keel story yet.
     칼: 우린 아직 킬 기사를 내지도 않았잖아요.
 
-011. GWEN: They're suing over one line in the pill story in April. The line that said a wallet using ANCR received money from the Accountant's network. And over what they call, quote, "a pattern of harassment of Keel's executives and partners."
+011. GWEN: They're suing over one line in the April pill story. The line that said a wallet using ANCR received money from the Accountant's network. And over what they call, quote, "a pattern of harassment of Keel's executives and partners."
     그웬: 4월 알약 기사의 한 줄로 소송하는 거예요. ANCR을 쓰는 지갑이 회계사 네트워크에서 돈을 받았다고 쓴 그 줄이요. 그리고 그쪽 표현으로, 인용하면, "킬 임원 및 파트너에 대한 반복적 괴롭힘"에 대해서요.
 
-012. PRIYA: That line was public ledger. Teo checked it twice.
-    프리야: 그 줄은 공개 장부였어요. 테오가 두 번 확인했어요.
+012. PRIYA: That line came from the public ledger. Teo checked it twice.
+    프리야: 그 줄은 공개 장부에 나온 거였어요. 테오가 두 번 확인했어요.
 
 013. GWEN: I know. The line is true. They know it's true.
     그웬: 알아요. 그 줄은 사실이에요. 그쪽도 사실인 거 알고요.
@@ -171,19 +171,19 @@
     그레이스: 메이랑 얘기해도 돼요?
 
 053. MEI: Grace. I'm here. They walked me out. Two security guards. Past everyone. Preston watched from his door. He didn't say good morning.
-    메이: 그레이스. 나 여기 있어요. 끌고 나갔어요. 경비원 둘이. 모두 앞을 지나서. 프레스턴은 자기 방 문에서 보고 있었어요. 좋은 아침이라고 안 하더라고요.
+    메이: 그레이스. 나 여기 있어요. 쫓겨났어요. 경비원 둘이 데리고 나갔어요. 모두 앞을 지나서. 프레스턴은 자기 방 문에서 보고 있었어요. 좋은 아침이라고 안 하더라고요.
 
 054. GRACE: Mei, I'm so sorry.
-    그레이스: 메이, 정말 미안해요.
+    그레이스: 메이, 정말 속상해요.
 
 055. MEI: Don't be. Grace, do you know what I did in the elevator? I took out the roll of quarters. And I held it. All the way down. Twenty-two floors.
-    메이: 미안해하지 마요. 그레이스, 엘리베이터에서 내가 뭐 했는지 알아요? 25센트 한 줄을 꺼냈어요. 그리고 쥐고 있었어요. 내려가는 내내. 22층.
+    메이: 그러지 마요. 그레이스, 엘리베이터에서 내가 뭐 했는지 알아요? 25센트 한 줄을 꺼냈어요. 그리고 쥐고 있었어요. 내려가는 내내. 22층.
 
 056. GRACE: Count honest.
     그레이스: 정직하게 세라.
 
 057. MEI: Even when they walk you out. Grace, I want to ask you something. Not as a source. As a person.
-    메이: 끌려 나갈 때도요. 그레이스, 하나 물어보고 싶어요. 취재원 말고. 사람으로서요.
+    메이: 쫓겨날 때도요. 그레이스, 하나 물어보고 싶어요. 취재원 말고. 사람으로서요.
 
 058. GRACE: Anything.
     그레이스: 뭐든지요.
@@ -192,7 +192,7 @@
     메이: 기사에 내 이름 써도 돼요? 라파엘이 내가 선택하는 거래요.
 
 060. CAL: Mei, it's Cal. Not today. Don't decide today. Today you were walked out by two guards. Nobody should decide anything big on that day.
-    칼: 메이, 칼이에요. 오늘은 말고요. 오늘 결정하지 마요. 오늘 경비원 둘한테 끌려 나왔잖아요. 그런 날엔 아무도 큰 걸 결정하면 안 돼요.
+    칼: 메이, 칼이에요. 오늘은 말고요. 오늘 결정하지 마요. 오늘 경비원 둘한테 쫓겨나듯 나왔잖아요. 그런 날엔 아무도 큰 걸 결정하면 안 돼요.
 
 061. MEI: Then when?
     메이: 그럼 언제요?
@@ -276,7 +276,7 @@
     버나드: 아홉 살이에요. 나보다 똑똑해요. 그리고 월요일에 클라라 변호사가 날 당국에 데려갔어요. 다 말했어요. 서류. 500파운드. 미스터 D. 다 받아 적더라고요. 차 한 잔 줬어요. 맛없는 걸로.
 
 088. CLARA: The authorities have his statement. And his copies. And now the man who comes to The Anchor on Saturday, if he comes, won't find Bernard. He'll find nobody.
-    클라라: 당국이 그분 진술이랑 복사본을 갖고 있어요. 그리고 이제 토요일에 디 앵커에 오는 남자는, 온다면, 버나드를 못 찾을 거예요. 아무도 못 찾겠죠.
+    클라라: 당국이 그분 진술이랑 복사본을 갖고 있어요. 그리고 이제 토요일에 앵커에 오는 남자는, 온다면, 버나드를 못 찾을 거예요. 아무도 못 찾겠죠.
 
 089. CAL: Clara. Are you ready?
     칼: 클라라. 준비됐어요?
@@ -288,7 +288,7 @@
     칼: 펠이랑 똑같네요. "고객 얘기는 안 합니다."
 
 092. CLARA: Rich men all use the same sentences. Cal, here's my proposal. Friday. Six p.m. in Washington. Eleven p.m. in London. Same minute. Your story, my story. Bernard on the record in mine. Kestrel Maritime in both.
-    클라라: 부자들은 다 같은 문장을 써요. 칼, 내 제안은 이래요. 금요일. 워싱턴 오후 6시. 런던 밤 11시. 같은 분에. 당신 기사, 내 기사. 내 기사엔 버나드 실명. 두 기사 모두 케스트럴 해운.
+    클라라: 부자들은 다 같은 문장을 써요. 칼, 내 제안은 이래요. 금요일. 워싱턴 오후 6시. 런던 밤 11시. 같은 분에. 당신 기사, 내 기사. 내 기사엔 버나드 실명. 두 기사 모두 케스트럴 마리타임.
 
 093. GRACE: Wait, can I ask something? Clara, you always said Americans rush. Friday is soon.
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 클라라, 미국인들은 서두른다고 늘 그러셨잖아요. 금요일은 금방인데요.
@@ -438,25 +438,25 @@
     프리야: 그리고 핼버슨은요?
 
 142. ROSA: Company-B stays Company-B. Unless you find the second source by Friday.
-    로사: 회사 B는 회사 B로 남아. 금요일까지 두 번째 출처를 찾지 않는 한.
+    로사: 회사 B는 회사 B로 남아. 금요일까지 두 번째 취재원을 찾지 않는 한.
 
 143. PRIYA: I won't. Not by Friday.
     프리야: 못 찾아요. 금요일까진.
 
 144. ROSA: Then not by Friday. The story will still be true next month.
-    로사: 그럼 금요일까진 아니야. 기사는 다음 달에도 여전히 사실일 거야.
+    로사: 그럼 금요일엔 안 써. 기사는 다음 달에도 여전히 사실일 거야.
 
 145. GRACE: Wait, can I ask something? Rosa, are you scared? Of the fifty million?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 로사, 무서워요? 5,000만 달러가?
 
-146. ROSA: Grace, I've been sued four times in my life. Every time, I was scared. Every time, the story was true. And every time, the scared went away, and the story stayed.
+146. ROSA: Grace, I've been sued four times in my life. Every time, I was scared. Every time, the story was true. And every time, the fear went away, and the story stayed.
     로사: 그레이스, 난 평생 네 번 고소당했어. 매번 무서웠어. 매번 기사는 사실이었고. 그리고 매번 무서움은 사라지고 기사는 남았어.
 
 147. GRACE: Cal, are you scared?
     그레이스: 칼, 무서워요?
 
 148. CAL: I have four thousand dollars and a used bicycle. And Abigail says if they come for the bicycle, she's a friend.
-    칼: 난 4,000달러랑 중고 자전거가 있어. 그리고 애비게일이 그쪽이 자전거 가져가려고 하면 자기가 친구래.
+    칼: 난 4,000달러랑 중고 자전거가 있어. 그리고 애비게일 말로는, 그쪽이 자전거를 가져가려 하면 친구로서 나서 준대.
 
 149. MRS. OH: And you have me. I have three hundred dollars in quarters. Every morning. Always.
     미세스 오: 그리고 나도 있잖아. 난 25센트로 300달러가 있어. 매일 아침. 언제나.

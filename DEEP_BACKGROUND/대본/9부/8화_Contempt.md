@@ -81,13 +81,13 @@
     그웬: 감사합니다, 재판장님.
 
 023. WHITLOW: Don't thank me yet. First, the subpoena to the Basement's custodian of records. "All documents relating to any current or former employee." Mr. Dent, how many people is that?
-    휘틀로: 아직 감사하지 마세요. 먼저 베이스먼트 기록 관리인 소환장. "현직 또는 전직 직원 누구든과 관련된 모든 문서." 덴트 씨, 그게 몇 명이죠?
+    휘틀로: 아직 감사하지 마세요. 먼저 베이스먼트 기록 관리인 소환장. "현직 또는 전직 직원 누구와든 관련된 모든 문서." 덴트 씨, 그게 몇 명이죠?
 
 024. DENT: We don't know, Your Honor. That's why we need the documents.
     덴트: 모릅니다, 재판장님. 그래서 문서가 필요합니다.
 
-025. WHITLOW: That's a fishing trip, Mr. Dent. I was a public defender for twelve years. I know what a fishing trip looks like. It looks like a prosecutor saying, "We don't know." The subpoena to the custodian of records is quashed.
-    휘틀로: 그건 낚시 여행이에요, 덴트 씨. 난 12년 동안 국선 변호인이었어요. 낚시 여행이 어떻게 생겼는지 알아요. 검사가 "모릅니다"라고 말하는 모습이에요. 기록 관리인 소환장은 무효입니다.
+025. WHITLOW: That's a fishing expedition, Mr. Dent. I was a public defender for twelve years. I know what a fishing expedition looks like. It looks like a prosecutor saying, "We don't know." The subpoena to the custodian of records is quashed.
+    휘틀로: 그건 무작정 그물부터 던지는 거예요, 덴트 씨. 난 12년 동안 국선 변호인이었어요. 그게 어떤 모습인지 알아요. 검사가 "모릅니다"라고 말하는 모습이에요. 기록 관리인 소환장은 무효입니다.
 
 026. GRACE: Wait, can I— sorry.
     그레이스: 잠깐, 뭐— 죄송해요.
@@ -108,7 +108,7 @@
     휘틀로: 애시퍼드 씨, 당신 주장은 좋아요. 수정헌법 1조는 중요해요. 하지만 난 브랜즈버그에 묶여 있어요. 대법원은 기자에게 대배심을 거부할 특별한 권리가 없다고 했어요. 어떤 판사들은 우회로를 찾았죠. 난 할 수 있는 척하지 않겠습니다.
 
 032. WHITLOW: The motion is denied as to Mr. Brennan. In part. He'll appear before the grand jury at ten a.m. Today.
-    휘틀로: 브레넌 씨에 대한 신청은 기각합니다. 일부. 오늘 오전 10시에 대배심에 출석합니다.
+    휘틀로: 브레넌 씨에 대한 신청은 일부 기각합니다. 오늘 오전 10시에 대배심에 출석합니다.
 
 033. GWEN: Your Honor, one more thing. Yesterday, the FBI searched Halvorsen's offices. With a warrant. The complainant in this case is now under federal investigation himself.
     그웬: 재판장님, 하나 더. 어제 FBI가 핼버슨 사무실을 수색했습니다. 영장을 갖고. 이 사건의 고발인 자신이 이제 연방 수사를 받고 있습니다.
@@ -138,7 +138,7 @@
     그레이스: 근데 그게 딱 중요한 취재원 하나잖아요.
 
 042. GWEN: Yes. Dent asked for the whole ocean. The judge gave him one fish. Unfortunately, it's the only fish he wanted.
-    그웬: 맞아요. 덴트는 바다 전체를 달라고 했어요. 판사는 물고기 한 마리를 줬죠. 불행히도 그게 그가 원한 유일한 물고기예요.
+    그웬: 맞아요. 덴트는 바다 전체를 달라고 했어요. 판사는 물고기 한 마리를 줬죠. 안타깝게도 덴트가 원한 건 딱 그 한 마리였고요.
 
 043. DEZ: Four out of eleven. Now four and a half out of twelve.
     데즈: 열한 번 중에 네 번. 이제 열두 번 중에 네 번 반.
@@ -204,7 +204,7 @@
     그레이스: 또 나왔어요. 총 90분.
 
 064. CAL: Fourteen questions. Fourteen times. "Respectfully, I decline." Dent says he'll ask the judge to hold me in contempt. This afternoon. Two o'clock.
-    칼: 질문 열네 개. 열네 번. "외람되지만 거부합니다." 덴트가 판사한테 나를 법정 모독으로 해 달라고 할 거래요. 오늘 오후. 2시.
+    칼: 질문 열네 개. 열네 번. "외람되지만 거부합니다." 덴트가 판사한테 나한테 법정 모독죄를 적용해 달라고 할 거래요. 오늘 오후. 2시.
 
 065. LILY: Dad. Did the old man nod?
     릴리: 아빠. 그 노인 고개 끄덕였어?
@@ -213,13 +213,13 @@
     칼: 마지막에. 내가 "약속했습니다. 난 약속을 지킵니다. 내가 가진 것 중에 가치 있는 건 그것뿐입니다"라고 했을 때. 끄덕였어. 그리고 그 여자가 뜨개질을 멈췄어.
 
 067. LILY: That's a good sign. In debate, when the judges stop writing, it means you've got them.
-    릴리: 좋은 신호다. 토론에서 심사위원이 받아 적기를 멈추면 넘어왔다는 뜻이야.
+    릴리: 좋은 신호네. 토론에서 심사위원이 받아 적기를 멈추면 넘어왔다는 뜻이야.
 
 068. GWEN: It's a human sign. It won't change the law. But it's nice to know there are humans in the room.
-    그웬: 인간적인 신호예요. 법을 바꾸진 않아요. 그래도 방에 인간이 있다는 걸 아는 건 좋죠.
+    그웬: 인간적인 신호예요. 법을 바꾸진 않아요. 그래도 그 방에도 사람이 있다는 걸 아는 건 좋죠.
 
 069. WHITLOW: Mr. Dent. You've asked me to hold Mr. Brennan in contempt. Explain why.
-    휘틀로: 덴트 씨. 브레넌 씨를 법정 모독으로 판단해 달라고 요청했어요. 이유를 설명하세요.
+    휘틀로: 덴트 씨. 브레넌 씨에게 법정 모독죄를 적용해 달라고 요청했어요. 이유를 설명하세요.
 
 070. DENT: Your Honor, this morning you ordered Mr. Brennan to answer one narrow question before the grand jury. He was asked that question fourteen ways. He refused every time. He has no legal privilege. He is defying this court's order.
     덴트: 재판장님, 오늘 아침 재판장님은 브레넌 씨에게 대배심 앞에서 좁은 질문 하나에 답하라고 명령하셨습니다. 그 질문을 열네 가지 방식으로 받았습니다. 매번 거부했습니다. 법적 특권이 없습니다. 이 법원의 명령에 불복하고 있습니다.
@@ -270,7 +270,7 @@
     휘틀로: 몇 마디만.
 
 086. CAL: I respect this court. I'm not here to fight you. In 2015, a young man in Chicago trusted me. I told him he'd be safe. He wasn't. He walks with a cane. I've spent thirteen years learning what a promise costs.
-    칼: 이 법원을 존중합니다. 재판장님과 싸우러 온 게 아닙니다. 2015년에 시카고의 한 젊은 남자가 날 믿었습니다. 안전할 거라고 했죠. 안전하지 않았습니다. 지팡이를 짚습니다. 13년 동안 약속이 얼마인지 배웠습니다.
+    칼: 이 법원을 존중합니다. 재판장님과 싸우러 온 게 아닙니다. 2015년에 시카고의 한 젊은 남자가 날 믿었습니다. 안전할 거라고 했죠. 안전하지 않았습니다. 지팡이를 짚습니다. 13년 동안 약속의 대가가 얼마나 큰지 배웠습니다.
 
 087. CAL: The person this question is about trusted me too. If I give their name, I'm not only breaking one promise. I'm telling every frightened person in America, "Don't call a reporter. They'll fold when a judge asks."
     칼: 이 질문의 대상인 사람도 날 믿었습니다. 그 이름을 대면 약속 하나만 깨는 게 아닙니다. 미국의 모든 겁먹은 사람에게 "기자한테 전화하지 마라. 판사가 물으면 무너진다"라고 말하는 겁니다.
@@ -297,7 +297,7 @@
     그웬: 구금으로 돌려보낸다는 거예요. 데려가요. 지금.
 
 095. WHITLOW: Mr. Brennan. You'll be held until you agree to testify, or until this grand jury ends. Whichever comes first. Every morning, you can send a message to this court. If you change your mind, you'll be home by dinner.
-    휘틀로: 브레넌 씨. 증언에 동의하거나 이 대배심이 끝날 때까지 구금됩니다. 먼저 오는 쪽까지. 매일 아침 이 법원에 메시지를 보낼 수 있어요. 마음을 바꾸면 저녁 전에 집에 갈 거예요.
+    휘틀로: 브레넌 씨. 증언에 동의하거나 이 대배심이 끝날 때까지 구금됩니다. 둘 중 먼저 오는 때까지요. 매일 아침 이 법원에 메시지를 보낼 수 있어요. 마음을 바꾸면 저녁 전에 집에 갈 거예요.
 
 096. WHITLOW: That's what civil contempt means, Mr. Brennan. You hold the keys to your own cell.
     휘틀로: 그게 민사상 법정 모독의 뜻이에요, 브레넌 씨. 당신 감방 열쇠는 당신이 쥐고 있어요.
@@ -321,7 +321,7 @@
     휘틀로: 판사 질문엔 답해도 돼요. 맨 위에 뭐라고 쓰여 있죠?
 
 103. LILY: A line from the dissent. I wrote it in pen. Justice Stewart. "The right to publish is central to the First Amendment and basic to the existence of constitutional democracy."
-    릴리: 반대 의견의 한 줄이요. 펜으로 썼어요. 스튜어트 대법관. "보도할 권리는 수정헌법 1조의 핵심이며 입헌 민주주의의 존재에 기본이 된다."
+    릴리: 반대 의견의 한 줄이요. 펜으로 썼어요. 스튜어트 대법관. "보도할 권리는 수정헌법 1조의 핵심이며 입헌 민주주의의 존립에 기본이 된다."
 
 104. WHITLOW: That's a good line. It lost. But it's a good line. One minute, Ms. Ashford. Marshal Hayes, please use the side room.
     휘틀로: 좋은 문장이네요. 졌지만. 좋은 문장이에요. 1분이에요, 애시퍼드 씨. 헤이스 보안관보, 옆방을 써 주세요.
@@ -365,14 +365,14 @@
 117. CAL: That's the one kind of promise I'm good at. Apparently.
     칼: 그게 내가 잘하는 유일한 종류의 약속이야. 보아하니.
 
-118. LILY: Dad. I gave the clause fourteen an F. I'm giving you an A.
+118. LILY: Dad. I gave clause fourteen an F. I'm giving you an A.
     릴리: 아빠. 14조엔 F 줬잖아. 아빠한텐 A 줄게.
 
 119. CAL: Not an A-minus? You've never given me a full A. Not once. Not even for the debate tournament.
     칼: A 마이너스 아니고? 나한테 A를 준 적 한 번도 없잖아. 토론 대회 때도.
 
 120. LILY: Don't push it.
-    릴리: 너무 밀어붙이지 마.
+    릴리: 욕심부리지 마.
 
 121. HAYES: Mr. Brennan. It's time. I'm sorry.
     헤이스: 브레넌 씨. 시간 됐습니다. 죄송해요.
@@ -387,7 +387,7 @@
     그레이스: 칼. 잠깐. 나 뭐 해요? 내일? 월요일?
 
 125. CAL: You're the desk. Keep the Dunning story going. Follow the search. Write about me only if it's news. And Grace. Eat something.
-    칼: 네가 데스크야. 더닝 기사 계속 가. 수색 따라가고. 내 얘기는 뉴스일 때만 써. 그리고 그레이스. 뭐 좀 먹어.
+    칼: 네가 데스크야. 더닝 기사 계속 밀고 가. 수색 따라가고. 내 얘기는 뉴스일 때만 써. 그리고 그레이스. 뭐 좀 먹어.
 
 126. GRACE: That's what Rosa said you'd say.
     그레이스: 로사가 칼이 그렇게 말할 거라고 했어요.
@@ -420,10 +420,10 @@
     그레이스: 얼굴 나왔어요?
 
 136. PRIYA: No. Only her hands. And the paper. Somebody was kind.
-    프리야: 아니요. 손만요. 그리고 종이. 누가 친절했네요.
+    프리야: 아니요. 손만요. 그리고 종이. 누가 배려해 줬네요.
 
 137. PRIYA: And the jar. Mrs. Oh says the jar is full again. She's starting a second jar. And the donation page crashed. Twice.
-    프리야: 그리고 병. 미세스 오가 병이 또 찼대요. 두 번째 병을 시작했대요. 그리고 후원 페이지가 다운됐어요. 두 번.
+    프리야: 그리고 병. 미세스 오가 병이 또 찼대요. 두 번째 병을 내놨대요. 그리고 후원 페이지가 다운됐어요. 두 번.
 
 138. ROSA: Grace. Are you eating?
     로사: 그레이스. 밥 먹고 있어?
@@ -435,7 +435,7 @@
     로사: 이제 내가 베스나야. 원래 그렇게 돌아가. 누가 너한테 해 주고. 그럼 네가 다른 누구한테 해 주고. 질문에 답해.
 
 141. GRACE: Mrs. Oh made kimbap. I ate three. I'm eating a fourth now.
-    그레이스: 미세스 오가 김밥 쌌어요. 세 줄 먹었어요. 지금 넷째 먹고 있어요.
+    그레이스: 미세스 오가 김밥 쌌어요. 세 줄 먹었어요. 지금 네 줄째 먹고 있어요.
 
 142. ROSA: Good. Now go to sleep. Tomorrow you're the editor of a newsroom whose star reporter is in jail. That's a very good headline. Don't waste it.
     로사: 좋아. 이제 자. 내일 넌 스타 기자가 감옥에 있는 뉴스룸의 에디터야. 아주 좋은 헤드라인이지. 낭비하지 마.
@@ -462,13 +462,13 @@
     칼: 그건 물어볼 필요 없어.
 
 150. CAL: But go ahead. And Grace. Before you ask. Are you eating?
-    칼: 근데 해 봐. 그리고 그레이스. 묻기 전에. 밥 먹고 있어?
+    칼: 그래도 물어봐. 그리고 그레이스. 묻기 전에. 밥 먹고 있어?
 
 ---
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **a fishing trip** — 낚시 여행(무작정 뒤지기) (025)
+- **a fishing expedition** — 무작정 뒤지기(증거도 없이 그물부터 던지는 수사) (025)
 - **quashed** — (소환장이) 무효가 된 (025)
 - **denied in part** — 일부 기각 (032)
 - **I'd like to consult my attorney.** — 변호사와 상의하고 싶습니다 (046–047)

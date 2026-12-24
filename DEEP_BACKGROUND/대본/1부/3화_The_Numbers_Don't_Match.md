@@ -135,10 +135,10 @@
     데즈: 그럼 우린 어떻게 확인해?
 
 041. PRIYA: That's the third data set. And this is the one I'm proud of.
-    프리야: 그게 세 번째 데이터야. 이게 내가 자랑스러운 거고.
+    프리야: 그게 세 번째 데이터야. 이건 내가 좀 자랑하고 싶은 거고.
 
 042. ELI: She's been proud of it since six a.m. She made me watch her be proud of it.
-    일라이: 아침 6시부터 자랑스러워했어. 자랑스러워하는 거 나한테 억지로 보게 했다니까.
+    일라이: 아침 6시부터 자랑스러워했어. 나더러 자랑하는 걸 억지로 구경하게 했다니까.
 
 043. PRIYA: Shut up and eat your donut. Okay. Data centers make heat. A lot of heat. And the amount of heat depends on how much electricity they use. So if you know the electricity, you can estimate how much water they need to cool it down.
     프리야: 조용히 도넛이나 먹어. 좋아. 데이터센터는 열을 내. 엄청나게. 그리고 열의 양은 전기를 얼마나 쓰느냐에 달려 있어. 그러니까 전기 사용량을 알면, 그걸 식히는 데 물이 얼마나 필요한지 추정할 수 있지.
@@ -170,8 +170,8 @@
 052. DEZ: And they report four hundred thousand.
     데즈: 그런데 신고는 40만.
 
-053. PRIYA: They report four hundred thousand. That's four or five times less than the math says.
-    프리야: 신고는 40만. 계산보다 네다섯 배 적은 거지.
+053. PRIYA: They report four hundred thousand. That's a quarter or a fifth of what the math says.
+    프리야: 신고는 40만. 계산치의 4분의 1이나 5분의 1밖에 안 되는 거지.
 
 054. ROSA: Okay. Slow down. How confident are you in that math?
     로사: 좋아. 천천히. 그 계산, 얼마나 확신해?
@@ -183,7 +183,7 @@
     로사: 그럼 뭐라고 할 수 있는데?
 
 057. PRIYA: I can say the numbers don't match. What they told the state, what the electricity tells us, and what's happening in the ground don't fit together. At least one of those things isn't true.
-    프리야: 숫자가 안 맞는다고 할 수 있지. 그들이 주 정부에 말한 거, 전기 사용량이 말해 주는 거, 땅속에서 실제로 일어나는 일이 서로 안 맞아. 적어도 그중 하나는 사실이 아니야.
+    프리야: 숫자가 안 맞는다고 할 수 있지. 회사가 주 정부에 말한 거, 전기 사용량이 말해 주는 거, 땅속에서 실제로 일어나는 일이 서로 안 맞아. 적어도 그중 하나는 사실이 아니야.
 
 058. ROSA: That's a sentence I can work with.
     로사: 그건 내가 쓸 수 있는 문장이네.
@@ -318,7 +318,7 @@
     칼: 누가 다시 연락 왔어요?
 
 102. GUS: Someone did. Not from the state, though. A woman from a company in Columbus. Very polite. She said she represented "the project," and that they'd heard I had concerns.
-    거스: 누가 왔지. 주 정부는 아니고. 콜럼버스에 있는 회사 여자였어. 아주 공손하더군. 자기가 "프로젝트"를 대리한다며, 내가 우려가 있다고 들었다더라고.
+    거스: 연락은 왔지. 주 정부는 아니고. 콜럼버스에 있는 회사 여자였어. 아주 공손하더군. 자기가 "프로젝트"를 대리한다며, 내가 우려가 있다고 들었다더라고.
 
 103. GRACE: What did she want?
     그레이스: 뭘 원했어요?
@@ -368,8 +368,8 @@
 118. GUS: Everybody says that.
     거스: 다들 그렇게 말하지.
 
-119. GRACE: Cal, that's the third time today someone's said "everybody says that" to us.
-    그레이스: 칼, 오늘만 세 번째예요. 누가 우리한테 "다들 그렇게 말하지"라고 한 게.
+119. GRACE: Cal, that's not the first time someone's said "everybody says that" to us.
+    그레이스: 칼, 우리한테 "다들 그렇게 말하지"라고 한 사람, 처음이 아니에요.
 
 120. CAL: Because everybody does. The trick is being the one who actually does it.
     칼: 다들 그렇게 말하니까. 중요한 건 실제로 해내는 사람이 되는 거지.
@@ -399,7 +399,7 @@
     칼: 그럼 이건 이제 그냥 마을이랑 데이터센터 문제가 아니네.
 
 129. ROSA: We don't know that. A PR firm leaving a business card isn't a crime. It's Tuesday.
-    로사: 그건 몰라. 홍보회사가 명함 두고 간 게 범죄는 아니잖아. 그냥 평범한 일상이지.
+    로사: 그건 몰라. 홍보회사가 명함 두고 간 게 범죄는 아니잖아. 흔한 화요일 일상이지.
 
 130. CAL: It's Friday.
     칼: 오늘 금요일인데.

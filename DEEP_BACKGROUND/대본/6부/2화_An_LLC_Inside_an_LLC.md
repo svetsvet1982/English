@@ -63,7 +63,7 @@
     그레이스: 폴라리스. 별이네요. 셀레스트가 늘 새 아니면 별이라고 했잖아요.
 
 017. PRIYA: Door two. Polaris Coastal Holdings is a Wyoming company. Wyoming is like Delaware. Very private. The state record has a name, a date, and an agent. Nothing else.
-    프리야: 문 둘. 폴라리스 코스털 홀딩스는 와이오밍 회사예요. 와이오밍은 델라웨어랑 비슷해요. 아주 비공개적이죠. 주 기록엔 이름, 날짜, 대리인뿐이에요. 그 외엔 없어요.
+    프리야: 문 둘. 폴라리스 코스털 홀딩스는 와이오밍 회사예요. 와이오밍은 델라웨어랑 비슷해요. 비밀 보장이 철저하죠. 주 기록엔 이름, 날짜, 대리인뿐이에요. 그 외엔 없어요.
 
 018. CAL: Then how did you open door three?
     칼: 그럼 세 번째 문은 어떻게 열었어?
@@ -96,7 +96,7 @@
     칼: 배관공 소송은 어떻게 끝났어?
 
 028. JORDAN: Three days after the plumber filed, Polaris paid him. Eleven thousand dollars. Plus his lawyer's fees. The case was dismissed.
-    조던: 배관공이 소송을 낸 지 사흘 만에 폴라리스가 돈을 냈어요. 1만 1,000달러. 변호사비까지요. 사건은 기각됐고요.
+    조던: 배관공이 소송을 낸 지 사흘 만에 폴라리스가 돈을 냈어요. 1만 1,000달러. 변호사비까지요. 소송은 종결됐고요.
 
 029. CAL: Three days.
     칼: 사흘.
@@ -150,7 +150,7 @@
     프리야: 바로 그게 목적이야. 고마워, 일라이.
 
 046. ELI: I built ladders like that for Mr. Dunning. Not with companies. With lies. Each lie held up the next one. You couldn't see the first one from the last one.
-    일라이: 나도 더닝을 위해 그런 사다리를 만들었어. 회사로가 아니라. 거짓말로. 거짓말 하나가 다음 걸 받쳤지. 마지막 거짓말에선 첫 번째 거짓말이 안 보였어.
+    일라이: 나도 더닝 밑에서 그런 사다리를 만들었어. 회사가 아니라. 거짓말로. 거짓말 하나가 다음 걸 받쳤지. 마지막 거짓말에선 첫 번째 거짓말이 안 보였어.
 
 047. ROSA: And how did they fall?
     로사: 그럼 그게 어떻게 무너졌어?
@@ -315,7 +315,7 @@
     아나: 두 가지요. 하나, 내 이름이랑 내가 한 일. "현재 키프로스에 거주하는 전 닉스 직원 아나 페트루가 더 베이스먼트를 위해 키프로스 회사 기록을 검토했다." 이제 난 뭘 유출만 하는 게 아니라 읽는 사람이라는 걸 사람들이 알았으면 해요.
 
 101. GWEN: That's fair. And accurate.
-    그웬: 공정하네요. 정확하고요.
+    그웬: 합당하네요. 정확하고요.
 
 102. ANA: Two. A job. I want to work with you. Not for free. I'm tired of being a whistleblower. I want to be a researcher. The Basement needs someone who reads Greek and understands systems.
     아나: 둘. 일자리요. 당신들이랑 일하고 싶어요. 공짜 말고요. 내부고발자로 사는 거 지쳤어요. 연구원이 되고 싶어요. 베이스먼트엔 그리스어 읽고 시스템을 이해하는 사람이 필요하잖아요.
@@ -372,7 +372,7 @@
     칼: 그럼 못 쓰는 건?
 
 120. GWEN: That Lensky owns the penthouse. That the forty million from the wallet paid for it. That Callaway Trust did anything wrong by sending a wire. Not yet.
-    그웬: 렌스키가 펜트하우스 주인이라는 거. 지갑의 4,000만이 그 값으로 쓰였다는 거. 캘러웨이 트러스트가 송금해서 뭔가 잘못했다는 거. 아직은요.
+    그웬: 렌스키가 펜트하우스 주인이라는 거. 지갑의 4,000만이 그 값으로 쓰였다는 거. 캘러웨이 트러스트가 송금한 게 잘못이라는 거. 아직은요.
 
 121. ROSA: Then we need someone inside a door. Not a record. A person.
     로사: 그럼 문 안쪽에 있는 사람이 필요해. 기록 말고. 사람.
@@ -384,7 +384,7 @@
     로사: 이름을 몰라.
 
 124. CAL: We don't call a bank's compliance department and ask for "the woman who sounded sad." We'd get her fired on the first day.
-    칼: 은행 컴플라이언스 부서에 전화해서 "슬프게 들리던 여자"를 찾을 순 없어. 첫날에 해고당하게 만들 거야.
+    칼: 은행 컴플라이언스 부서에 전화해서 "슬프게 들리던 여자"를 찾을 순 없어. 그랬다간 그날로 그 사람 잘려.
 
 125. ROSA: Then we wait for her to call. People who say "I wish someone would" usually do something about it.
     로사: 그럼 그 사람이 전화하길 기다려. "누가 해 줬으면" 하는 사람은 대개 스스로 뭔가를 해.
@@ -473,8 +473,8 @@
 - **care of (c/o)** — ~전교(우편 수취처) (015)
 - **a complaint (in law)** — 소장(소송의 첫 서류) (021–023)
 - **a trust / a trustee** — 신탁 / 수탁자 (024–026)
-- **dismissed** — (소송이) 기각된 (028)
-- **Have a blessed day.** — 축복받은 하루 되세요(정중한 거절) (037–039)
+- **dismissed** — (소송이) 종결된·기각된 (028)
+- **Have a blessed day.** — 축복받은 하루 보내세요(정중한 거절) (037–039)
 - **a nominee director** — 대리 이사(명의만 빌려주는 이사) (077–079)
 - **a building full of mirrors** — 거울로 가득한 건물 (081)
 - **The trail goes cold.** — 흔적이 끊긴다 (082–084)

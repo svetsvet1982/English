@@ -72,7 +72,7 @@
     로사: 로사 델가도예요. 워싱턴의 더 베이스먼트. 마리사 오초아와 일하고 있어요. 10시에 단어를 안 보냈어요. 그쪽 시간으로 9시요.
 
 020. PAULA: Okay. Thank you for calling me and not her. That was correct. You followed her rule.
-    파울라: 알겠어요. 그 사람 말고 나한테 전화해 줘서 고마워요. 맞게 하셨어요. 그 사람 규칙을 따르셨네요.
+    파울라: 알겠어요. 그 사람 말고 나한테 전화해 줘서 고마워요. 잘하신 거예요. 그 사람 규칙을 따르셨네요.
 
 021. ROSA: What do we do?
     로사: 어떻게 해요?
@@ -84,7 +84,7 @@
     칼: 경찰은 왜 안 돼요?
 
 024. PAULA: Because in some cities, calling the local police tells the wrong people that someone is looking. I have contacts I trust. I'll call them. In the right order.
-    파울라: 어떤 도시에선 현지 경찰한테 전화하는 게 누가 찾고 있다는 걸 엉뚱한 사람들한테 알리는 거니까요. 내가 믿는 연락처들이 있어요. 그 사람들한테 전화할게요. 올바른 순서로요.
+    파울라: 어떤 도시에선 현지 경찰에 전화하면 누군가 찾고 있다는 사실이 나쁜 사람들 귀에 들어가니까요. 내가 믿는 연락처들이 있어요. 그 사람들한테 전화할게요. 올바른 순서로요.
 
 025. GRACE: Wait, can I ask something? How many times have you done this?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 이런 일 몇 번이나 해 보셨어요?
@@ -96,7 +96,7 @@
     그레이스: 그레이스요. 지난주에 마리사랑 언덕에 갔었어요.
 
 028. PAULA: The girl who reads slowly. She told me about you. This is the fourth time I've done this for Marisa's colleagues. It's the first time for Marisa.
-    파울라: 천천히 읽는 아가씨. 마리사가 당신 얘기 했어요. 마리사 동료들 때문에 이런 일을 한 게 네 번째예요. 마리사 본인은 처음이고요.
+    파울라: 천천히 읽는 아가씨. 마리사가 당신 얘기 했어요. 마리사 동료들 일로 이걸 하는 게 이번이 네 번째예요. 마리사 본인은 처음이고요.
 
 029. GRACE: How did the other three end?
     그레이스: 다른 세 번은 어떻게 끝났어요?
@@ -129,7 +129,7 @@
     로사: 그 사람이 초대했어.
 
 039. CAL: She invited me because I asked to be invited. Every American reporter thinks he's the one who's different.
-    칼: 내가 초대받고 싶어 해서 초대한 거야. 미국 기자들은 다 자기가 다르다고 생각하지.
+    칼: 내가 초대해 달라고 해서 초대한 거야. 미국 기자들은 다 자기가 다르다고 생각하지.
 
 040. ROSA: Cal, listen to me. If something happened to Marisa, the fault belongs to whoever did it. Not to the people who stood next to her.
     로사: 칼, 내 말 들어. 마리사한테 무슨 일이 생겼다면, 잘못은 그 짓을 한 사람한테 있어. 그 사람 옆에 서 있던 사람들이 아니라.
@@ -141,7 +141,7 @@
     로사: 1994년에 나 자신한테 한 말이야. 사라예보에서. 운전기사 둘 때문에. 그때도 도움은 안 됐어. 그래도 사실이었지.
 
 043. DEZ: Cal. In the Army, we had a word for what you're doing right now. "Pre-grieving." Feeling the loss before you know there is one. It feels responsible. It isn't. It just makes you slower when the news comes.
-    데즈: 칼. 군대에선 네가 지금 하는 걸 가리키는 말이 있었어. "미리 슬퍼하기." 잃은 게 있는지 알기도 전에 상실을 느끼는 거. 책임감처럼 느껴지지. 아니야. 소식이 왔을 때 더 느려지게 만들 뿐이야.
+    데즈: 칼. 군대에선 네가 지금 하는 걸 가리키는 말이 있었어. "미리 슬퍼하기." 잃은 게 있는지 알기도 전에 상실을 느끼는 거. 책임감처럼 느껴지지. 아니야. 막상 소식이 오면 대처만 느려질 뿐이야.
 
 044. CAL: Then what do I do?
     칼: 그럼 난 뭘 해?
@@ -174,7 +174,7 @@
     미세스 오: 다친 군인들로 가득한 천막 속 의사였어. 그 애는 괜찮았어. 다 괜찮진 않았고. 그 애는 그 얘길 안 해.
 
 054. GRACE: I'm sorry.
-    그레이스: 죄송해요.
+    그레이스: 마음이 아프네요.
 
 055. MRS. OH: Go lie down, Grace. I'll wake you if it rings.
     미세스 오: 가서 누워, 그레이스. 울리면 깨울게.
@@ -210,7 +210,7 @@
     로사: 파울라. 토뇨가 우리 기사 작업을 하고 있었어요?
 
 066. PAULA: He took pictures for Marisa. Of the mothers. Of shovels. Of shoes. Never faces. I don't know if his death is about your story, about Marisa, or about something else entirely. Nobody knows. Maybe nobody ever will.
-    파울라: 마리사를 위해 사진을 찍었어요. 어머니들. 삽. 신발. 얼굴은 절대 안 찍고요. 그의 죽음이 당신들 기사 때문인지, 마리사 때문인지, 전혀 다른 일 때문인지 몰라요. 아무도 몰라요. 어쩌면 영영 아무도 모를 거예요.
+    파울라: 마리사를 위해 사진을 찍었어요. 어머니들. 삽. 신발. 얼굴은 절대 안 찍고요. 토뇨의 죽음이 당신들 기사 때문인지, 마리사 때문인지, 전혀 다른 일 때문인지 몰라요. 아무도 몰라요. 어쩌면 영영 아무도 모를 거예요.
 
 067. GRACE: Shoes. He took the pictures of shoes.
     그레이스: 신발. 그 사람이 신발 사진을 찍었네요.
@@ -222,7 +222,7 @@
     로사: 알아, 칼. 무슨 말 할지 알아. 그래도 해. 새벽 3시에 듣느니 지금 듣는 게 나아.
 
 070. CAL: We stop. Now. Everything. We call Marisa's lawyer, we say the story is dead, and we never publish a word about Sinaloa.
-    칼: 멈추자. 지금. 전부. 마리사 변호사한테 전화해서 기사는 죽었다고 하고, 시날로아에 대해선 한 단어도 보도하지 말자.
+    칼: 멈추자. 지금. 전부. 마리사 변호사한테 전화해서 기사는 죽었다고 하고, 시날로아에 대해선 한 줄도 내지 말자.
 
 071. GWEN: Cal, that's not your decision. Or Rosa's. Rule one. Together or not at all. If we stop without Marisa, we're breaking the first rule she gave us.
     그웬: 칼, 그건 당신 결정이 아니에요. 로사 결정도 아니고요. 첫 번째 규칙. 같이 하거나 아예 안 하거나. 마리사 없이 멈추면 그 사람이 준 첫 번째 규칙을 깨는 거예요.
@@ -258,7 +258,7 @@
     로사: 몇 시인지 알아.
 
 082. PRIYA: I'm sorry. I keep counting. It's the only thing I'm good at.
-    프리야: 죄송해요. 자꾸 세게 돼요. 제가 잘하는 게 그것뿐이라서요.
+    프리야: 죄송해요. 자꾸 숫자를 세게 돼요. 제가 잘하는 게 그것뿐이라서요.
 
 083. ROSA: Count, Priya. Somebody should.
     로사: 세, 프리야. 누군가는 세야지.
@@ -300,7 +300,7 @@
     그웬: 난 40분 잤어요. 의자에서. 미세스 오가 담요를 덮어 줬어요.
 
 096. MRS. OH: It has flowers. Eli's apron flowers. Peonies. For luck.
-    미세스 오: 꽃무늬야. 일라이 앞치마랑 같은 꽃. 모란. 행운 비는 거야.
+    미세스 오: 꽃무늬야. 일라이 앞치마랑 같은 꽃. 모란. 행운을 비는 꽃이야.
 
 097. PRIYA: Ten a.m. Thirty-six hours.
     프리야: 오전 10시. 서른여섯 시간.
@@ -342,7 +342,7 @@
     마리사: 그럴게요.
 
 110. ROSA: That's all, then. Be careful. Call when you can.
-    로사: 그럼 그게 다예요. 조심해요. 할 수 있을 때 전화해요.
+    로사: 그럼 됐어요. 조심해요. 할 수 있을 때 전화해요.
 
 111. CAL: What did she say?
     칼: 뭐래?
@@ -368,7 +368,7 @@
 118. GWEN: Protection. A person who's afraid of being hurt in her own country, because of her work or who she is, can ask another country to let her stay. She has to prove the fear is real. Journalists in danger often qualify.
     그웬: 보호요. 자기 일이나 정체성 때문에 자기 나라에서 해를 입을까 두려운 사람이 다른 나라에 머물게 해 달라고 요청하는 거예요. 그 두려움이 진짜라는 걸 증명해야 해요. 위험에 처한 기자들은 자격이 되는 경우가 많아요.
 
-119. GRACE: "A note on her windshield" and "a dead colleague" is proof.
+119. GRACE: "A note on her windshield" and "a dead colleague" are proof.
     그레이스: "앞유리의 쪽지"랑 "죽은 동료"면 증거네요.
 
 120. GWEN: Sadly, yes.
@@ -417,7 +417,7 @@
     칼: 마리사. 하나 말해야겠어요. 우리가 당신을 위험에 빠뜨린 것 같아요. 와서. 당신이랑 같이 있는 게 보여서.
 
 135. MARISA: Cal. Look at me. I've been in danger for fourteen years. Before you. Without you. Toño was in danger for nine. If you think this is about you, you're still thinking like an American.
-    마리사: 칼. 날 봐요. 난 14년 동안 위험 속에 있었어요. 당신 전에도. 당신 없이도. 토뇨는 9년. 이게 당신 때문이라고 생각한다면, 아직 미국인처럼 생각하고 있는 거예요.
+    마리사: 칼. 날 봐요. 난 14년 동안 위험 속에 있었어요. 당신 전에도. 당신 없이도. 토뇨는 9년이었고요. 이게 당신 때문이라고 생각한다면, 아직 미국인처럼 생각하고 있는 거예요.
 
 136. CAL: Then what is it about?
     칼: 그럼 뭐 때문인데요?
@@ -435,7 +435,7 @@
     그레이스: 돌아갈 거예요?
 
 141. MARISA: Not for a long time. Maybe never. My lawyer says the asylum case will take two years. Maybe three. I'll write from here. Mexican stories, from Texas.
-    마리사: 오랫동안은 아니에요. 어쩌면 영영. 변호사 말로는 망명 사건이 2년 걸린대요. 3년일 수도 있고요. 여기서 쓸 거예요. 멕시코 기사를, 텍사스에서.
+    마리사: 한동안은 못 가요. 어쩌면 영영. 변호사 말로는 망명 사건이 2년 걸린대요. 3년일 수도 있고요. 여기서 쓸 거예요. 멕시코 기사를, 텍사스에서.
 
 142. GRACE: Like Mrs. Oh. Korean soup, in Washington.
     그레이스: 미세스 오처럼요. 한국 국을, 워싱턴에서.
@@ -453,7 +453,7 @@
     칼: 마리사. 바이라인. 이 모든 일이 있고도. 아직도 원해요?
 
 147. MARISA: More than ever. And add one more name. In small letters at the end. "Photographs used with permission were taken by Antonio Félix Barrón before his death."
-    마리사: 그 어느 때보다요. 그리고 이름 하나 더 넣어 줘요. 끝에 작은 글씨로. "허락을 받아 사용한 사진은 고 안토니오 펠릭스 바론가 생전에 촬영했다."
+    마리사: 그 어느 때보다요. 그리고 이름 하나 더 넣어 줘요. 끝에 작은 글씨로. "허락을 받아 사용한 사진은 고 안토니오 펠릭스 바론이 생전에 촬영했다."
 
 148. CAL: Only if his family says yes.
     칼: 가족이 허락할 때만요.

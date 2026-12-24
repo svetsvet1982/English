@@ -8,7 +8,7 @@
 > - 등장인물: Priya, Dez, Gwen, Rosa, Cal, Grace, Mrs. Oh, Nadia(화상), Kristel(브라이트태스크 면접관, 화상), Priya's mother(전화)
 > - 난이도: B1–B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "out of my comfort zone", "a cover", "check in", "the first time", "never lie on a form", "a remote contractor", "a trial period", "Kimbap."
-> - 복선/연결: 데즈의 세 가지 규칙 · 그웬: 유해 콘텐츠 대기열은 절대 금지, 3주 기한, 진짜 상담사 · 지원서 "현재 고용 상태: 예" · 면접관 크리스텔 "Why do you want this job?" "I want to understand how AI is made." · 배정: 일반 글쓰기(미국 영어), "5일 품질 기준 통과 시 9번 대기열 자격" · 첫 문자 "Kimbap."
+> - 복선/연결: 데즈의 세 가지 규칙 · 그웬: 유해 콘텐츠 대기열은 절대 금지, 3주 기한, 진짜 상담사 · 지원서 "현재 취업 중: 예" · 면접관 크리스텔 "Why do you want this job?" "I want to understand how AI is made." · 배정: 일반 글쓰기(미국 영어), "5일 품질 기준 통과 시 9번 대기열 자격" · 첫 문자 "Kimbap."
 
 ---
 
@@ -48,7 +48,7 @@
     데즈: 그웬 말이 맞아. 넌 진짜 일을 할 거야. 진짜 문장을 쓰고. 진짜 돈을 받고. 운 좋으면 시급 3달러.
 
 012. PRIYA: I'm out of my comfort zone, Dez.
-    프리야: 데즈, 나 완전히 익숙한 데를 벗어났어요.
+    프리야: 데즈, 나 지금 완전히 익숙한 영역 밖에 있어요.
 
 013. DEZ: That's the only place anyone learns anything. My drill sergeant said that. Then he made me run up a hill forty times.
     데즈: 사람은 거기서만 뭘 배워. 우리 훈련 교관이 그랬어. 그러고는 언덕을 마흔 번 뛰어오르게 했지.
@@ -63,7 +63,7 @@
     프리야: 어떻게 다시 기억했어요?
 
 017. DEZ: Rule three. Every night I texted Rosa one word. Even when I was tired. Even when nothing happened. The one word reminded me who I was.
-    데즈: 세 번째 규칙. 매일 밤 로사한테 한 단어를 문자했어. 피곤해도. 아무 일 없어도. 그 한 단어가 내가 누군지 일깨워 줬어.
+    데즈: 세 번째 규칙. 매일 밤 로사한테 한 단어씩 문자를 보냈어. 피곤해도. 아무 일 없어도. 그 한 단어가 내가 누군지 일깨워 줬어.
 
 018. PRIYA: What are rules one and two?
     프리야: 첫 번째랑 두 번째 규칙은요?
@@ -93,7 +93,7 @@
     미세스 오: 커피 마시러 내려왔어. 너희가 내 탁자를 차지했잖아.
 
 027. DEZ: Priya. One more thing. Not a rule. A promise. If you ever feel like you're forgetting who you are, call me. Not Rosa. Me. I've been there.
-    데즈: 프리야. 하나 더. 규칙 말고. 약속. 내가 누군지 잊어 가는 것 같으면 나한테 전화해. 로사 말고. 나. 나도 거기 있어 봤으니까.
+    데즈: 프리야. 하나 더. 규칙 말고. 약속. 네가 누군지 잊어 가는 것 같으면 나한테 전화해. 로사 말고. 나. 나도 거기 있어 봤으니까.
 
 028. PRIYA: Thank you, Dez.
     프리야: 고마워요, 데즈.
@@ -114,16 +114,16 @@
     프리야: 왜요? 거기도 기사가 있잖아요. 조이의 기사.
 
 034. GWEN: Joy already told us that story. Better than you could. You don't need to see those things to prove they exist. And I won't send you somewhere that gave Marco nightmares.
-    그웬: 조이가 그 이야기는 이미 해 줬어요. 당신보다 더 잘. 그런 게 있다는 걸 증명하려고 그걸 직접 볼 필요는 없어요. 그리고 마르코한테 악몽을 준 곳에 당신을 보내진 않을 거예요.
+    그웬: 조이가 그 이야기는 이미 해 줬어요. 당신보다 더 잘. 그런 게 있다는 걸 증명하려고 그걸 직접 볼 필요는 없어요. 그리고 마르코가 악몽에 시달리게 된 곳에 당신을 보내진 않을 거예요.
 
 035. PRIYA: Okay.
     프리야: 알겠어요.
 
 036. GWEN: Two. Three weeks. Maximum. Then you stop, whatever you've found.
-    그웬: 둘. 3주. 최대. 그다음엔 뭘 찾았든 멈춰요.
+    그웬: 둘. 최대 3주. 그다음엔 뭘 찾았든 멈춰요.
 
 037. ROSA: And three. Mine. During those three weeks, you see a real counselor. Once a week. A person. Not a recorded voice. The Basement pays.
-    로사: 그리고 셋. 내 거야. 그 3주 동안 진짜 상담사를 만나. 일주일에 한 번. 사람으로. 녹음된 목소리 말고. 베이스먼트가 내.
+    로사: 그리고 셋. 내 거야. 그 3주 동안 진짜 상담사를 만나. 일주일에 한 번. 진짜 사람. 녹음된 목소리 말고. 베이스먼트가 내.
 
 038. PRIYA: Rosa, I'm fine.
     프리야: 로사, 나 괜찮아요.
@@ -135,7 +135,7 @@
     프리야: 알겠어요.
 
 041. GWEN: Four. You never lie on a form. If a form asks a question, you answer it truthfully. If the truth would end the job, then the job ends.
-    그웬: 넷. 서류에 절대 거짓말하지 않아요. 서류가 질문하면 사실대로 답해요. 사실 때문에 일자리가 끝나면, 그럼 끝나는 거예요.
+    그웬: 넷. 서류에 절대 거짓말하지 않아요. 서류가 질문하면 사실대로 답해요. 사실대로 답해서 일을 못 하게 되면, 그걸로 끝이에요.
 
 042. PRIYA: Even if the form asks where I work?
     프리야: 서류가 어디서 일하냐고 물어도요?
@@ -159,22 +159,22 @@
     그웬: 다 사실이네요. 다음.
 
 049. PRIYA: "Are you currently employed?" Yes or no.
-    프리야: "현재 고용 상태입니까?" 예 또는 아니요.
+    프리야: "현재 취업 중입니까?" 예 또는 아니요.
 
 050. GWEN: Yes.
     그웬: 예.
 
 051. PRIYA: "Will this work conflict with your other employment?"
-    프리야: "이 일이 다른 고용과 충돌합니까?"
+    프리야: "이 일이 현재 직장 업무와 상충합니까?"
 
 052. GWEN: That's an interesting question. Does it?
-    그웬: 흥미로운 질문이네요. 충돌해요?
+    그웬: 흥미로운 질문이네요. 상충해요?
 
 053. PRIYA: The work itself? No. I'll do it at night. I'll do it well. My employer allows it.
     프리야: 일 자체는요? 아니요. 밤에 할 거예요. 잘할 거고요. 고용주도 허락해요.
 
 054. ROSA: Your employer allows it.
-    로사: 고용주가 허락해.
+    로사: 고용주가 허락하지.
 
 055. GWEN: Then "No" is true. Next.
     그웬: 그럼 "아니요"가 사실이에요. 다음.
@@ -189,7 +189,7 @@
     프리야: "직업으로 글을 씁니다. 명확하고 사실에 기반한 영어. 9년. 데이터와 리서치 경험 있음."
 
 059. GWEN: True. Every word. You didn't say "reporter." They didn't ask. If they ask, rule two.
-    그웬: 사실이에요. 한 마디도 빼지 않고. "기자"라고는 안 했죠. 안 물었으니까요. 물으면 둘째 규칙.
+    그웬: 사실이에요. 한 마디 한 마디 전부. "기자"라고는 안 했죠. 안 물었으니까요. 물으면 둘째 규칙.
 
 060. DEZ: Yes, and gone.
     데즈: 예, 그리고 끝.
@@ -210,7 +210,7 @@
     프리야: 메이 어머니처럼요.
 
 066. CAL: Like every mother. Press it.
-    칼: 모든 엄마들처럼. 눌러.
+    칼: 세상 모든 엄마처럼. 눌러.
 
 067. PRIYA: Submitted. Ten fourteen a.m.
     프리야: 제출했어요. 오전 10시 14분.
@@ -222,7 +222,7 @@
     프리야: 이제 글쓰기 시험이 있어요. 온라인으로. 그다음 통과하면 화상 면접. 조이 말로는 사흘쯤 걸린대요.
 
 070. PRIYA: Dez, I passed the test. They sent the interview link at midnight. It's in ten minutes. My hands are shaking.
-    프리야: 데즈, 시험 통과했어요. 자정에 면접 링크 보냈어요. 10분 뒤예요. 손이 떨려요.
+    프리야: 데즈, 시험 통과했어요. 자정에 면접 링크가 왔어요. 10분 뒤예요. 손이 떨려요.
 
 071. DEZ: Good. Shaking hands are honest hands. Remember. Real name. Real answers. Say less than you want to.
     데즈: 좋아. 떨리는 손은 정직한 손이야. 기억해. 실명. 진짜 답. 말하고 싶은 것보다 적게 말해.
@@ -309,7 +309,7 @@
     크리스텔: 브라이트태스크에 오신 걸 환영해요, 프리야. 내일 밤부터 시작이에요. 수습 기간은 일주일이고요. 행운을 빌어요!
 
 099. PRIYA: Thank you, Kristel. Get some sleep.
-    프리야: 고마워요, 크리스텔. 좀 자요.
+    프리야: 고마워요, 크리스텔. 좀 주무세요.
 
 100. KRISTEL: Sleep? What's that?
     크리스텔: 잠이요? 그게 뭐예요?
@@ -339,7 +339,7 @@
     프리야: 엄마? 나야. 아니, 다 괜찮아. 그냥 전화하고 싶었어. 그리고 할 말이 있어서.
 
 109. MOTHER: You never call on a Monday. Something is wrong. Is it a boy? Is it your job? Did that newspaper fire you?
-    어머니: 너 월요일엔 절대 전화 안 하잖아. 뭔가 잘못됐구나. 남자야? 일이야? 그 신문사가 너 잘랐어?
+    어머니: 너 월요일엔 절대 전화 안 하잖아. 무슨 일 있구나. 남자야? 일이야? 그 신문사가 너 잘랐어?
 
 110. PRIYA: Mom, it's not a newspaper. It's a newsroom. And no. Two things. First, a computer program in California knows our address. Our house. In Edison.
     프리야: 엄마, 신문사 아니고 언론사야. 그리고 아니야. 두 가지야. 첫째, 캘리포니아의 한 컴퓨터 프로그램이 우리 주소를 알아. 우리 집. 에디슨에 있는.
@@ -348,7 +348,7 @@
     어머니: 뭐? 어떻게?
 
 112. PRIYA: A company sold information about us. About almost everyone. I'm going to write about it. You might see our street in the story. Not the number. Just that it knew.
-    프리야: 어떤 회사가 우리 정보를 팔았어. 거의 모든 사람 정보를. 그거에 대해 쓸 거야. 기사에 우리 동네가 나올 수도 있어. 번지수는 아니고. 그게 알았다는 것만.
+    프리야: 어떤 회사가 우리 정보를 팔았어. 거의 모든 사람 정보를. 그거에 대해 쓸 거야. 기사에 우리 집 거리 이름이 나올 수도 있어. 번지수는 아니고. 그게 알았다는 것만.
 
 113. MOTHER: Your father will want to call someone. A lawyer. A congressman.
     어머니: 아빠는 누구한테 전화하고 싶어 할 거야. 변호사. 국회의원.
@@ -369,7 +369,7 @@
     프리야: 상사가 엄마한테 전화하라고 해서.
 
 119. MOTHER: Your boss is a smart woman. Priya. I told you not to become a journalist.
-    어머니: 상사 똑똑한 여자구나. 프리야. 기자 되지 말라고 했잖아.
+    어머니: 네 상사 똑똑한 사람이구나. 프리야. 기자 되지 말라고 했잖아.
 
 120. PRIYA: I know, Mom.
     프리야: 알아, 엄마.
@@ -411,7 +411,7 @@
     그레이스: 그건 약한 게 아니에요. 사람인 거죠.
 
 133. PRIYA: Badly is how you know someone is real.
-    프리야: 못하는 게 진짜 사람이라는 증거지.
+    프리야: 서툰 게 진짜 사람이라는 증거죠.
 
 134. GRACE: Mrs. Oh would be proud.
     그레이스: 미세스 오가 자랑스러워하시겠네요.
@@ -435,7 +435,7 @@
     나디아: 214개. 테오의 지갑 수랑 같네요.
 
 141. PRIYA: Coincidences are how good reporters become bad reporters. Clara said that.
-    프리야: 우연은 좋은 기자를 나쁜 기자로 만드는 방법이에요. 클라라가 그랬어요.
+    프리야: 좋은 기자는 우연 때문에 나쁜 기자가 돼요. 클라라가 그랬어요.
 
 142. NADIA: Good. Then forget the number. Just work.
     나디아: 좋아요. 그럼 숫자는 잊어요. 그냥 일해요.
@@ -475,7 +475,7 @@
 - **Yes, and gone.** — 예, 그리고 끝 (019, 060)
 - **You never lie on a form.** — 서류에 절대 거짓말하지 않는다 (041)
 - **A clean laptop says nothing.** — 깨끗한 노트북은 아무 말도 하지 않는다 (044–046)
-- **Are you currently employed?** — 현재 고용 상태입니까? (049)
+- **Are you currently employed?** — 현재 취업 중입니까? (049)
 - **Shaking hands are honest hands.** — 떨리는 손은 정직한 손이다 (071)
 - **Say less than you want to.** — 말하고 싶은 것보다 적게 말하라 (071, 072)
 - **People who smile too much are selling something.** — 너무 많이 웃는 사람은 뭘 팔고 있다 (073)

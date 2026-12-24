@@ -48,7 +48,7 @@
     상담원: 화난 건 좋은 거예요. 구급차 가고 있어요. 움직이지 않게 하세요. 걷게 하지 마세요. 아스피린이 있고 알레르기가 없으면 하나 씹어도 돼요. 저랑 계속 통화하세요.
 
 012. MRS. OH: Aspirin. In my apron. I always carry it. Since my husband.
-    미세스 오: 아스피린. 앞치마에. 늘 갖고 다녀. 남편 이후로.
+    미세스 오: 아스피린. 앞치마에. 늘 갖고 다녀. 남편 그렇게 된 뒤로.
 
 013. ROSA: Mrs. Oh. Don't cry.
     로사: 미세스 오. 울지 마요.
@@ -81,7 +81,7 @@
     그레이스: 로사, 난 준비 안 됐어요.
 
 023. ROSA: Nobody is.
-    로사: 아무도 안 돼 있어.
+    로사: 준비된 사람은 아무도 없어.
 
 024. CAL: I got here as fast as I could. Takoma Park. Lily's with Karen. Where is she?
     칼: 최대한 빨리 왔어. 타코마파크에서. 릴리는 캐런이랑 있어. 로사 어디 있어?
@@ -117,7 +117,7 @@
     데즈: 커피 가져왔어. 병원 커피. 끔찍해. 아무도 불평하지 마.
 
 035. MRS. OH: I brought bean sprout soup. In a thermos. For when she wakes up.
-    미세스 오: 콩나물국 가져왔어. 보온병에. 깨어날 때를 위해서.
+    미세스 오: 콩나물국 가져왔어. 보온병에. 깨어나면 먹으라고.
 
 036. GRACE: Mrs. Oh, she can't eat for a while.
     그레이스: 미세스 오, 한동안 못 드실 거예요.
@@ -144,12 +144,12 @@
     그레이스: 괜찮아요?
 
 044. DR. PATEL: She's stable. She's awake. She asked for her phone. I said no. She called me a word I won't repeat.
-    파텔 박사: 안정적이에요. 깨어 있어요. 휴대폰을 달라고 했어요. 안 된다고 했죠. 저한테 반복하지 않을 단어를 하더군요.
+    파텔 박사: 안정적이에요. 깨어 있어요. 휴대폰을 달라고 했어요. 안 된다고 했죠. 여기서 옮기기 어려운 말로 저를 부르더군요.
 
 045. DEZ: That's Rosa. If she's swearing at doctors, she's going to be fine. The day she's polite, we worry.
     데즈: 로사 맞네. 의사한테 욕하고 있으면 괜찮을 거야. 공손해지는 날 걱정하면 돼.
 
-046. DR. PATEL: She's lucky. If this had happened alone, at home, at night, it could have been very different. Who was with her?
+046. DR. PATEL: She's lucky. If this had happened when she was alone, at home, at night, it could have been very different. Who was with her?
     파텔 박사: 운이 좋았어요. 혼자, 집에서, 밤에 이랬다면 아주 달랐을 수도 있어요. 누가 같이 있었어요?
 
 047. GRACE: Me. And Mrs. Oh.
@@ -192,7 +192,7 @@
     로사: 알아. 네 번 말했어. 그러고 내 폰을 가져갔어. 아주 무례해. 맘에 들어.
 
 060. GRACE: Rosa. What you said in the ambulance. About the desk.
-    그레이스: 로사. 구급차에서 한 말요. 데스크.
+    그레이스: 로사. 구급차에서 한 말이요. 데스크.
 
 061. ROSA: I meant it.
     로사: 진심이었어.
@@ -222,16 +222,16 @@
     로사: 프리야는 9번 대기열 안에 있었어. 데즈는 캠프 안으로 들어갈 거야. 얼굴에 보여. 이번 주엔 기자들이야. 편집자가 아니라.
 
 070. GRACE: So it's me because there's nobody else.
-    그레이스: 그러니까 다른 사람이 없어서 나네요.
+    그레이스: 그러니까 다른 사람이 없어서 저인 거네요.
 
 071. ROSA: No. It's you because you've asked the right question in every room for two years. Every story. "Wait, can I ask something?" That's what an editor is. Someone who asks the question before the readers do.
-    로사: 아니. 네가 2년 동안 모든 방에서 맞는 질문을 해 와서 너야. 모든 기사에서. "잠깐, 뭐 하나 여쭤봐도 돼요?" 편집자가 그거야. 독자보다 먼저 질문하는 사람.
+    로사: 아니. 네가 2년 동안 어느 방에서든 제대로 된 질문을 해 왔으니까 너인 거야. 모든 기사에서. "잠깐, 뭐 하나 여쭤봐도 돼요?" 편집자가 그거야. 독자보다 먼저 질문하는 사람.
 
 072. GRACE: I'm twenty-seven.
     그레이스: 난 스물일곱이에요.
 
 073. ROSA: I was twenty-four. In Sarajevo. In 1995. The editor of a small newspaper there was killed. A car. Nobody knew if it was an accident. His staff came to me, a young American, and asked, "Who decides tomorrow's front page?"
-    로사: 난 스물넷이었어. 사라예보에서. 1995년에. 그곳 작은 신문사 편집장이 죽었어. 차였어. 사고인지 아무도 몰랐지. 그 사람 직원들이 젊은 미국인인 나한테 와서 물었어. "내일 1면은 누가 정해요?"
+    로사: 난 스물넷이었어. 사라예보에서. 1995년에. 그곳 작은 신문사 편집장이 죽었어. 차에 치여서. 사고였는지는 아무도 몰랐지. 그 사람 직원들이 젊은 미국인인 나한테 와서 물었어. "내일 1면은 누가 정해요?"
 
 074. GRACE: What did you say?
     그레이스: 뭐라고 했어요?
@@ -255,7 +255,7 @@
     그레이스: 사무실 때문인 줄 알았어요.
 
 081. ROSA: We've never had an office in a basement. Not once. I named it for her.
-    로사: 우린 지하실에 사무실을 둔 적이 한 번도 없어. 단 한 번도. 그 여자를 위해 지은 이름이야.
+    로사: 우린 지하실에 사무실을 둔 적이 한 번도 없어. 단 한 번도. 그분을 기려서 지은 이름이야.
 
 082. GRACE: What was her name?
     그레이스: 그분 이름이 뭐였어요?
@@ -291,10 +291,10 @@
     그레이스: 5시예요. 다들 앉아요. 폰은 상자에. 그웬, 답변 읽어 주세요. 먼저 들을게요.
 
 093. CAL: She sounds like Rosa. Same words. "Phones in the box. I'll listen first." Rosa said that on my first day.
-    칼: 로사처럼 말하네. 같은 말. "폰은 상자에. 먼저 들을게요." 내 첫날 로사가 그렇게 말했어.
+    칼: 로사처럼 말하네. 같은 말. "폰은 상자에. 먼저 들을게요." 내가 처음 출근한 날 로사가 그렇게 말했어.
 
 094. GRACE: Don't. Please. I need to sound like me.
-    그레이스: 그러지 마요. 제발. 나처럼 말해야 해요.
+    그레이스: 그러지 마요. 제발. 저답게 말해야 해요.
 
 095. GWEN: The Forum. One page. "The American Prosperity Forum does not disclose donors, consistent with the law and with the First Amendment. All contributions received by the Forum were lawful."
     그웬: 포럼. 한 장. "아메리칸 프로스페리티 포럼은 법과 수정 헌법 제1조에 따라 기부자를 공개하지 않습니다. 포럼이 받은 모든 기부금은 합법적이었습니다."
@@ -306,7 +306,7 @@
     그웬: 확인하지도 않고요. 다음. 리지라인. 로펌에서 온 네 장. "리지라인은 여러 나라의 고객에게 디지털 전략 서비스를 제공합니다. 어떤 외국인도 리지라인의 선거 관련 지출을 지시하거나 통제하지 않았습니다."
 
 098. PRIYA: "Directed or controlled."
-    프리야: "지시하거나 통제하지."
+    프리야: "지시하거나 통제한."
 
 099. GWEN: That's legal language. The law says foreign nationals can't direct or control spending. They're answering the law. Not our question.
     그웬: 그건 법률 용어예요. 법은 외국인이 지출을 지시하거나 통제할 수 없다고 해요. 법에 답하고 있는 거예요. 우리 질문이 아니라.
@@ -318,7 +318,7 @@
     그웬: 바로 그거예요. 그리고 3쪽. "리지라인은 어떤 제재 대상자와도 관계가 없습니다." 지갑 얘긴 없어요. ANCR도. 캘러웨이도.
 
 102. GWEN: Harbor Gate. Two pages. Here's the surprise. "HGP US Holdings LLC is a U.S. subsidiary of Harbor Gate Partners. It was established to make investments in American civic and economic institutions. It is staffed by U.S. citizens and makes decisions independently of its parent."
-    그웬: 하버 게이트. 두 장. 이게 놀라운 거예요. "HGP US 홀딩스 LLC는 하버 게이트 파트너스의 미국 자회사입니다. 미국의 시민·경제 기관에 투자하기 위해 설립되었습니다. 미국 시민들로 구성되며 모회사와 독립적으로 결정을 내립니다."
+    그웬: 하버 게이트. 두 장. 여기서 놀라운 게 나와요. "HGP US 홀딩스 LLC는 하버 게이트 파트너스의 미국 자회사입니다. 미국의 시민·경제 기관에 투자하기 위해 설립되었습니다. 미국 시민들로 구성되며 모회사와 독립적으로 결정을 내립니다."
 
 103. PRIYA: They admitted it. HGP is Harbor Gate.
     프리야: 인정했네요. HGP가 하버 게이트예요.
@@ -357,7 +357,7 @@
     그웬: 그 사람 문장을 실어요. 정확히. 다른 것들 옆에. 독자가 볼 수 있게.
 
 115. GWEN: And Vardar Digital. In Macedonian, translated by Katerina. "We serve our clients under strict confidentiality."
-    그웬: 그리고 바르다르 디지털. 마케도니아어로, 카테리나가 번역. "저희는 엄격한 비밀 유지 하에 고객에게 서비스합니다."
+    그웬: 그리고 바르다르 디지털. 마케도니아어로, 카테리나가 번역. "저희는 엄격한 비밀 유지 원칙에 따라 고객에게 서비스를 제공합니다."
 
 116. GRACE: That's all of them?
     그레이스: 그게 전부예요?
@@ -371,7 +371,7 @@
 119. CAL: Go.
     칼: 해.
 
-120. GRACE: The Forum got almost forty million dollars from two companies. One is now admitted to belong to a London fund whose biggest investor is a Gulf government. The other paid workers in Skopje to post messages telling Pennsylvanians not to vote.
+120. GRACE: The Forum got almost forty million dollars from two companies. One, it's now admitted, belongs to a London fund whose biggest investor is a Gulf government. The other paid workers in Skopje to post messages telling Pennsylvanians not to vote.
     그레이스: 포럼은 회사 두 곳한테서 거의 4,000만 달러를 받았어요. 그중 하나는 최대 투자자가 걸프 정부인 런던 펀드 소유라고 이제 인정됐고요. 다른 하나는 스코페 노동자들한테 돈을 주고 펜실베이니아 사람들한테 투표하지 말라는 메시지를 올리게 했어요.
 
 121. GWEN: Correct.
@@ -423,7 +423,7 @@
     데즈: 내부. 코윈 캠프는 해리스버그에 사무실이 있어. 자원봉사자가 필요하고. 선거 11일 전엔 모든 캠프가 자원봉사자가 필요해. 별로 확인 안 해. 전화기랑 명단을 건네주지.
 
 137. GRACE: Dez, your face was on Laredo TV.
-    그레이스: 데즈, 데즈 얼굴은 라레도 TV에 나왔잖아요.
+    그레이스: 데즈, 얼굴이 라레도 TV에 나왔잖아요.
 
 138. DEZ: In Texas. In March. With a beard. I shaved. And nobody in Harrisburg watches Laredo TV.
     데즈: 텍사스에서. 3월에. 수염 있을 때. 면도했어. 그리고 해리스버그에서 라레도 TV 보는 사람 없어.
@@ -447,7 +447,7 @@
     그레이스: 답해 줘요.
 
 145. GWEN: It's fair if Dez does real work, tells the truth when asked, and we tell readers exactly how he got in. And if we'd do the same thing to Abernathy's campaign if the money were going there.
-    그웬: 데즈가 진짜 일을 하고, 물으면 사실대로 말하고, 우리가 그가 어떻게 들어갔는지 독자한테 정확히 말한다면 공정해요. 그리고 돈이 애버내시 캠프로 가고 있었다면 거기에도 똑같이 했을 거라면요.
+    그웬: 데즈가 진짜 일을 하고, 물으면 사실대로 말하고, 데즈가 어떻게 들어갔는지 우리가 독자한테 정확히 밝힌다면 공정해요. 그리고 돈이 애버내시 캠프 쪽으로 갔다면 거기서도 똑같이 했을 거라면요.
 
 146. GRACE: Would we?
     그레이스: 그랬을까요?

@@ -23,7 +23,7 @@
 003. TINA: Brody. My sister's boy. Nineteen. He used to ride his bike to my house every Sunday to steal my cookies. Before the water. Before everything.
     티나: 브로디. 우리 언니 아들. 열아홉. 일요일마다 자전거 타고 우리 집에 와서 쿠키를 훔쳐 먹었어요. 물 문제 전에요. 모든 일 전에요.
 
-004. CAL: I remember him. He fixed the screen door when I came in January last year.
+004. CAL: I remember him. He fixed the screen door when I was here last January.
     칼: 기억나요. 작년 1월에 제가 왔을 때 방충문 고쳐 줬잖아요.
 
 005. TINA: He did. He was good with his hands. That's why he got the warehouse job. That's why he hurt his back.
@@ -96,7 +96,7 @@
     칼: 모르겠어요. 노력은 할 수 있어요. 근데 먼저 솔직하게 말씀드려야 할 게 있어요.
 
 028. SHELBY: Go ahead.
-    셸비: 해요.
+    셸비: 말해 봐요.
 
 029. CAL: Stories like this are dangerous. Not only for reporters. For families. If you talk to me, people might come to your door. Or people might look at you differently.
     칼: 이런 기사는 위험해요. 기자한테만이 아니라요. 가족한테도요. 저랑 얘기하시면 누가 문 앞에 찾아올 수도 있어요. 아니면 사람들이 다르게 볼 수도 있고요.
@@ -113,8 +113,8 @@
 033. CAL: Fourteen. Since October.
     칼: 열넷. 10월 이후로.
 
-034. SHELBY: Fourteen. In a county with thirty thousand people. Dr. Sandoval said she's never seen anything like it. Not in twenty years.
-    셸비: 열넷. 인구 3만 명인 카운티에서요. 샌도벌 박사가 이런 건 처음 본대요. 20년 동안요.
+034. SHELBY: Fourteen. In a county of thirty thousand people. Dr. Sandoval said she's never seen anything like it. Not in twenty years.
+    셸비: 열넷. 인구 3만 명인 카운티에서요. 샌도벌 박사가 이런 건 처음 본대요. 20년 동안 한 번도요.
 
 035. CALEB: Mr. Cal? Can I ask something? What does "laced" mean? The TV keeps saying it. "Laced with fentanyl."
     케일럽: 칼 아저씨? 뭐 하나 물어봐도 돼요? "laced"가 무슨 뜻이에요? 텔레비전에서 자꾸 그래요. "펜타닐이 섞인."
@@ -123,7 +123,7 @@
     칼: 안전해 보이는 것 안에 위험한 게 몰래 섞여 있다는 뜻이야, 케일럽. 케이크 속 독처럼. 먹는 사람은 몰라.
 
 037. TINA: Brody didn't know. That's the whole point. He thought it was safe.
-    티나: 브로디는 몰랐어요. 그게 요점이에요. 안전한 줄 알았어요.
+    티나: 브로디는 몰랐어요. 바로 그거예요. 안전한 줄 알았던 거예요.
 
 038. SHELBY: Write that. "He thought it was safe." Write it in big letters.
     셸비: 그걸 써요. "그 애는 안전한 줄 알았다." 큰 글씨로 써요.
@@ -180,7 +180,7 @@
     칼: 물엔 파이프가 있었잖아요. 따라갈 수 있었죠.
 
 056. ROSA: Phones in the box. Grace. Welcome back from Guatemala. Tell us. Briefly. Then Cal.
-    로사: 휴대폰은 상자에. 그레이스. 과테말라에서 잘 왔어. 얘기해 봐. 짧게. 그다음 칼.
+    로사: 휴대폰은 상자에. 그레이스. 과테말라 잘 다녀왔어. 얘기해 봐. 짧게. 그다음 칼.
 
 057. GRACE: Efraín is home. In Xecul. Next to his father. The whole village came. They carried him from the road to the cemetery on their shoulders. Two kilometers. Up the hill.
     그레이스: 에프라인은 집에 갔어요. 셰쿨로요. 아버지 옆에요. 온 마을이 왔어요. 길에서 묘지까지 어깨에 메고 갔어요. 2킬로미터. 언덕 위로요.
@@ -197,8 +197,8 @@
 061. ROSA: And Mateo?
     로사: 그리고 마테오는?
 
-062. GRACE: Released on bond. December twentieth. He's living with his mother in Woodbridge. He fixes the van at a church in Woodbridge. He sent you a message, Rosa. "Thank you for the five minutes. All of them."
-    그레이스: 보석으로 풀려났어요. 12월 20일에요. 우드브리지에서 어머니랑 살아요. 우드브리지의 한 교회에서 승합차를 고쳐요. 로사한테 메시지를 보냈어요. "5분, 고마웠어요. 전부 다요."
+062. GRACE: Released on bond. December twentieth. He's living with his mother in Woodbridge. He fixes the van for a church there. He sent you a message, Rosa. "Thank you for the five minutes. All of them."
+    그레이스: 보석으로 풀려났어요. 12월 20일에요. 우드브리지에서 어머니랑 살아요. 거기 한 교회의 승합차를 고쳐 줘요. 로사한테 메시지를 보냈어요. "5분, 고마웠어요. 전부 다요."
 
 063. ROSA: Tell him he's welcome. All of them.
     로사: 천만에라고 전해 줘. 전부 다.
@@ -248,7 +248,7 @@
 078. GWEN: I'll write it down. Rule one for this story.
     그웬: 적을게요. 이 기사의 첫 번째 규칙.
 
-079. ELI: Bagels. Bottom of the stairs. Sorry, I'm late. The everything bagels were still warm.
+079. ELI: Bagels. Bottom of the stairs. Sorry I'm late. The everything bagels were still warm.
     일라이: 베이글. 계단 아래. 늦어서 미안. 에브리싱 베이글이 아직 따뜻했어.
 
 080. PRIYA: Eli. Come up for a second. Bring my sesame.
@@ -278,8 +278,8 @@
 088. CAL: And it came the same month Brody started working at a warehouse full of trucks.
     칼: 그리고 브로디가 트럭 가득한 창고에서 일하기 시작한 바로 그 달에 왔지.
 
-089. JORDAN: That's a coincidence. We don't know it's connected.
-    조던: 그건 우연이에요. 연결됐다는 건 몰라요.
+089. JORDAN: That could be a coincidence. We don't know it's connected.
+    조던: 우연일 수도 있어요. 연결됐는지는 몰라요.
 
 090. CAL: You're right. We don't. That's why it goes on the wall with two question marks.
     칼: 맞아. 몰라. 그래서 물음표 두 개 달고 벽에 붙는 거야.
@@ -291,7 +291,7 @@
     로사: 트럭 면허?
 
 093. DEZ: Class A. The big trucks. If the story is about trucks, someday somebody has to drive one. I'd rather it be me than someone we don't know.
-    데즈: A등급. 큰 트럭. 기사가 트럭에 관한 거라면 언젠가 누군가는 하나를 몰아야 해. 모르는 사람보단 내가 하는 게 나아.
+    데즈: A등급. 큰 트럭. 기사가 트럭에 관한 거라면 언젠가 누군가는 트럭을 몰아야 해. 모르는 사람보단 내가 하는 게 나아.
 
 094. GRACE: Wait, can I ask something? Can you just get a truck license? Like a car license?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 트럭 면허를 그냥 딸 수 있어요? 자동차 면허처럼요?
@@ -312,7 +312,7 @@
     그레이스: 제가 좋은 영향을 주잖아요.
 
 100. CAL: You're a terrible influence.
-    칼: 넌 나쁜 영향을 줘.
+    칼: 넌 나쁜 물만 들여.
 
 101. ROSA: Okay. Here's the plan for this week. Cal goes back to Fenwick on Thursday. The coroner and the family. Priya builds a map. Every overdose death in Ohio, Indiana, and Kentucky since October. Public data only.
     로사: 좋아. 이번 주 계획이야. 칼은 목요일에 펜윅에 다시 가. 검시관이랑 가족. 프리야는 지도를 만들어. 10월 이후 오하이오, 인디애나, 켄터키의 과다복용 사망 전부. 공개 자료로만.
@@ -357,7 +357,7 @@
     칼: 특이한 감사 인사네요.
 
 115. DR. SANDOVAL: I'm an unusual coroner. Here's what I can tell you on the record. Fourteen deaths since October. All confirmed fentanyl. Twelve of them had the same pill nearby. Blue. Round. Pressed to look like a common prescription.
-    샌도벌 박사: 난 특이한 검시관이에요. 실명으로 말할 수 있는 건 이거예요. 10월 이후 사망 열네 건. 전부 펜타닐로 확인. 그중 열두 건은 옆에 같은 알약이 있었어요. 파란색. 둥근. 흔한 처방약처럼 보이게 찍어 낸 거.
+    샌도벌 박사: 난 특이한 검시관이에요. 실명으로 말할 수 있는 건 이거예요. 10월 이후 사망 열네 건. 전부 펜타닐로 확인. 그중 열두 건은 옆에 같은 알약이 있었어요. 파란색. 둥글고. 흔한 처방약처럼 보이게 찍어 낸 거.
 
 116. CAL: The same pill.
     칼: 같은 알약.
@@ -368,13 +368,13 @@
 118. CAL: What did the alert say?
     칼: 경보엔 뭐라고 했어요?
 
-119. DR. SANDOVAL: "There is no safe pill from a friend." That's all. Seven words. I put it on billboards. On the high school's sign. In church bulletins.
-    샌도벌 박사: "친구한테 받은 안전한 알약은 없다." 그게 다예요. 일곱 단어. 광고판에 붙였어요. 고등학교 간판에도. 교회 주보에도.
+119. DR. SANDOVAL: "There is no safe pill from a friend." That's all. Eight words. I put it on billboards. On the high school's sign. In church bulletins.
+    샌도벌 박사: "친구한테 받은 안전한 알약은 없다." 그게 다예요. 여덟 단어. 광고판에 붙였어요. 고등학교 간판에도. 교회 주보에도.
 
 120. CAL: Did it help?
     칼: 도움이 됐어요?
 
-121. DR. SANDOVAL: Brody Hensley died eleven days after the billboard went up. On the road he drove to work. He drove past it every day.
+121. DR. SANDOVAL: Brody Hensley died eleven days after the billboard went up. On the road he took to work. He drove past it every day.
     샌도벌 박사: 브로디 헨슬리는 광고판이 올라간 지 11일 뒤에 죽었어요. 출근길 도로에서요. 매일 그 앞을 지나갔어요.
 
 122. CAL: I'm sorry.
@@ -420,7 +420,7 @@
     칼: 상자들의 기차역.
 
 136. SHELBY: Does that mean something? Your face changed.
-    셸비: 그게 무슨 의미가 있어요? 얼굴이 바뀌었어요.
+    셸비: 그게 무슨 의미가 있어요? 표정이 달라졌어요.
 
 137. CAL: I don't know yet, Shelby. I promise you, when I know something, you'll be the first to hear it. Before I write it.
     칼: 아직 몰라요, 셸비. 약속해요, 뭔가 알게 되면 셸비가 제일 먼저 듣게 될 거예요. 쓰기 전에요.
@@ -429,7 +429,7 @@
     셸비: 그럼 직장 친구는요? 아는 사람 있다던 그 애는요?
 
 139. CAL: That's for the police. Not for me. I'm not going to chase a nineteen-year-old's friend. I'm going to follow the river up.
-    칼: 그건 경찰 몫이에요. 제 몫이 아니에요. 열아홉 살 친구를 쫓진 않을 거예요. 강을 거슬러 올라갈 거예요.
+    칼: 그건 경찰 몫이에요. 제 몫이 아니에요. 열아홉 살짜리 친구를 쫓진 않을 거예요. 강을 거슬러 올라갈 거예요.
 
 140. SHELBY: "Follow the river up." Dr. Sandoval said "river" too.
     셸비: "강을 거슬러 올라간다." 샌도벌 박사도 "강"이라고 했는데.
@@ -438,7 +438,7 @@
     데즈: 칼. 펜윅에서 거는 거야?
 
 142. CAL: From Tina's kitchen. Her coffee is still terrible. Dez, Brody worked at a cross-dock in Dayton. Second shift. Loading trucks.
-    칼: 티나 부엌에서. 커피 아직도 맛없어. 데즈, 브로디는 데이턴의 크로스독에서 일했어. 2교대. 트럭 싣는 일.
+    칼: 티나 부엌에서. 커피 아직도 맛없어. 데즈, 브로디는 데이턴의 크로스독에서 일했어. 2교대. 트럭에 짐 싣는 일.
 
 143. DEZ: Whose cross-dock?
     데즈: 누구 크로스독?

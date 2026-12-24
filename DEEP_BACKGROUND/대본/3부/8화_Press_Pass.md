@@ -164,8 +164,8 @@
 050. GRACE: I'm a reporter. I'm with the press. Here's my press pass. I'm on the sidewalk, not the road.
     그레이스: 저 기자예요. 언론이요. 여기 기자증 있어요. 전 도로가 아니라 인도에 있어요.
 
-051. OFFICER BRIGGS: Everyone clears the area. Press or not.
-    브리그스 경관: 전원 해산합니다. 언론이든 아니든.
+051. OFFICER BRIGGS: Everyone has to clear the area. Press or not.
+    브리그스 경관: 전원 해산해야 합니다. 언론이든 아니든.
 
 052. GRACE: Officer, the permit runs until eight. The people are peaceful. Can you tell me why the order was given?
     그레이스: 경관님, 허가는 8시까지예요. 사람들은 평화로워요. 왜 그 명령이 내려졌는지 말씀해 주실 수 있어요?
@@ -192,7 +192,7 @@
     그레이스: 세뇨라, 괜찮아요. 괜찮아요. 이 번호로 전화해 주세요. 칼을 찾아 주세요. 그레이스가 체포됐다고 전해 주세요. 제발요.
 
 060. OFFICER BRIGGS: Phone. I'll take that.
-    브리그스 경관: 휴대폰. 그건 내가 가져가지.
+    브리그스 경관: 휴대폰. 그건 제가 가져가겠습니다.
 
 061. GRACE: That's my work phone. I'm a journalist. You can't search it without a warrant.
     그레이스: 그거 업무용 폰이에요. 전 기자예요. 영장 없이는 수색 못 해요.
@@ -294,7 +294,7 @@
     브리그스 경관: 부인, 뭘 봤다고 생각하시는지 모르겠네요.
 
 094. GRACE: I know exactly what I saw. I'm writing it down. Ten fifty-two p.m. On my arm, because you took my notebook.
-    그레이스: 내가 뭘 봤는지 정확히 알아요. 적고 있어요. 밤 10시 52분. 팔에요. 노트를 가져가셨으니까.
+    그레이스: 제가 뭘 봤는지 정확히 알아요. 적고 있어요. 밤 10시 52분. 팔에요. 노트를 가져가셨으니까.
 
 095. OFFICER BRIGGS: With what?
     브리그스 경관: 뭘로요?
@@ -341,7 +341,7 @@
 109. GRACE: Eli gave me this phone. He said it was clean.
     그레이스: 이 폰은 일라이가 줬어요. 깨끗하다고 했어요.
 
-110. CAL: It was clean when he gave it to you, Grace. Probably. Now it spent six hours in a room we couldn't see. Nadia will tell us the rest.
+110. CAL: It was clean when he gave it to you, Grace. Probably. Now it's spent six hours in a room we couldn't see. Nadia will tell us the rest.
     칼: 줬을 땐 깨끗했겠지, 그레이스. 아마도. 근데 그 폰은 우리가 볼 수 없는 방에서 여섯 시간을 있었어. 나머진 나디아가 말해 줄 거야.
 
 111. NADIA: I've been doing this for ten years. I've never had a phone come in with "property of the Prince William County Police" written on the bag.
@@ -357,7 +357,7 @@
     칼: 같은 거예요?
 
 115. NADIA: The same spyware as Keisha. As Denise. Installed yesterday at ten fifty-one p.m.
-    나디아: 키샤랑 같은 스파이웨어예요. 드니스랑도. 어제 밤 10시 51분에 설치됐어요.
+    나디아: 키샤랑 같은 스파이웨어예요. 드니스랑도. 어젯밤 10시 51분에 설치됐어요.
 
 116. GRACE: Ten fifty-one. One minute before I saw him.
     그레이스: 10시 51분. 제가 그 남자를 보기 1분 전이에요.
@@ -383,7 +383,7 @@
 123. GRACE: Wherever I take it. Like to the office.
     그레이스: 어디로 가져가든. 사무실처럼요.
 
-124. NADIA: There's one more thing I've never seen in the other phones. The spyware has a list of things to look for. Messages, photos, normal. But the last line is a Wi-Fi network name. It activates when the phone connects to that network.
+124. NADIA: There's one more thing I've never seen on the other phones. The spyware has a list of things to look for. Messages, photos, normal. But the last line is a Wi-Fi network name. It activates when the phone connects to that network.
     나디아: 다른 폰들에선 본 적 없는 게 하나 더 있어요. 스파이웨어에 찾아볼 것들 목록이 있어요. 메시지, 사진, 평범하죠. 근데 마지막 줄이 와이파이 네트워크 이름이에요. 폰이 그 네트워크에 연결되면 작동해요.
 
 125. CAL: What network?
@@ -459,7 +459,7 @@
     칼: 나디아, 하나만 더 해 줄 수 있어요? 조용히요? 오늘 우리 와이파이 이름을 바꿔 줘요. 그리고 바꿨다는 걸 아무한테도 말하지 말고요. 일라이한테도요.
 
 149. NADIA: Not even your own tech person?
-    나디아: 당신네 기술 담당한테도요?
+    나디아: 그쪽 기술 담당자한테도요?
 
 150. CAL: Especially not him.
     칼: 특히 그 사람한테는요.

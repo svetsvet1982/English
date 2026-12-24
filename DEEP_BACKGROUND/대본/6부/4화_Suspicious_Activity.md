@@ -129,7 +129,7 @@
     그레이스: "둘째 줄. 우리는 FBI에 취재원이 누구인지, 무엇을 말했는지 절대 말하지 않는다."
 
 039. GRACE: "Line three. If one of us is meeting someone dangerous, we may tell the FBI only the time and the place. Not the reason. For our safety. Nothing else."
-    그레이스: "셋째 줄. 우리 중 누가 위험한 사람을 만날 경우, FBI에는 시간과 장소만 알릴 수 있다. 이유는 말하지 않는다. 우리의 안전을 위해. 그 외엔 없음."
+    그레이스: "셋째 줄. 우리 중 누가 위험한 사람을 만날 경우, FBI에는 시간과 장소만 알릴 수 있다. 이유는 말하지 않는다. 우리의 안전을 위해서다. 그 외에는 아무것도 알리지 않는다."
 
 040. CAL: Line three.
     칼: 셋째 줄.
@@ -183,7 +183,7 @@
     로렌: 셋째 줄. 시간과 장소. 안전을 위해. 동의해요. 그리고 내 것도 하나 덧붙일게요. 당신들 중 누구에 대한 구체적인 위협을 알게 되면 말해 줄게요. 어떻게 알았는지는 말하지 않고요.
 
 057. GWEN: That's fair. I'll write it as line four.
-    그웬: 공정하네요. 넷째 줄로 쓸게요.
+    그웬: 합당하네요. 넷째 줄로 쓸게요.
 
 058. DANNER: Can I ask how line three would work? Practically. If Mr. Brennan is meeting someone, who calls whom?
     대너: 셋째 줄이 실제로 어떻게 작동하는지 물어봐도 될까요? 브레넌 씨가 누굴 만나면 누가 누구한테 전화하죠?
@@ -372,7 +372,7 @@
     로사: 그럼 기억해. 벽에?
 
 120. CAL: No. Not on the wall. Not anywhere written down. In my head. Like Grace in Texas.
-    칼: 아니. 벽엔 말고. 적어 두는 데는 아무 데도. 내 머릿속에. 텍사스의 그레이스처럼.
+    칼: 아니. 벽엔 말고. 어디에도 안 적어. 내 머릿속에만. 텍사스의 그레이스처럼.
 
 121. ROSA: Why not on the wall?
     로사: 왜 벽에는 안 돼?
@@ -416,8 +416,8 @@
 134. CAL: "Just curious."
     칼: "그냥 궁금해서요."
 
-135. ELI: In March 2027, Mr. Dunning said "just curious" a lot. That's why I'm telling you. I'm not working on the story. I'm carrying plates. And saying a word I've heard before.
-    일라이: 2027년 3월에 더닝이 "그냥 궁금해서"라는 말을 많이 했어. 그래서 말하는 거야. 기사 일 하는 거 아니야. 접시 나르는 거지. 그리고 전에 들어 본 말을 말해 주는 거고.
+135. ELI: In March 2027, Mr. Dunning said "just curious" a lot. That's why I'm telling you. I'm not working on the story. I'm carrying plates. And repeating a phrase I've heard before.
+    일라이: 2027년 3월에 더닝이 "그냥 궁금해서"라는 말을 많이 했어. 그래서 말하는 거야. 기사 일 하는 거 아니야. 접시 나르는 거지. 그리고 전에 들어 본 말을 옮기는 거고.
 
 136. CAL: Thank you, Eli.
     칼: 고마워, 일라이.
@@ -444,7 +444,7 @@
     그레이스: 작년에 일라이한테 "널 믿는다는 게 아니야. 네 말을 들었다는 거지"라고 했잖아요. 방금 한 게 그거예요?
 
 144. CAL: Yes. I heard him. And what he said matches what I saw on Gwen's swing.
-    칼: 그래. 그 애 말을 들었어. 그리고 그 말이 그웬네 그네에서 내가 본 거랑 맞아.
+    칼: 그래. 그 사람 말을 들었어. 그리고 그 말이 그웬네 그네에서 내가 본 거랑 맞아.
 
 145. GRACE: Two sources.
     그레이스: 취재원 둘.
@@ -453,10 +453,10 @@
     칼: 느낌에 대한 취재원 둘. 그건 기사가 아니야. 조심할 이유지.
 
 147. MRS. OH: Eat. Today, galbi. Short ribs. For people who have to be careful. It takes a long time to cook. Like trust.
-    미세스 오: 먹어. 오늘은 갈비. 조심해야 하는 사람들 거야. 오래 익혀야 해. 믿음처럼.
+    미세스 오: 먹어. 오늘은 갈비. 조심해야 하는 사람들을 위한 거야. 오래 익혀야 해. 믿음처럼.
 
 148. DEZ: Mrs. Oh, you have a food for everything.
-    데즈: 미세스 오, 뭐든 다 그에 맞는 음식이 있네요.
+    데즈: 미세스 오는 무슨 일에든 맞는 음식이 다 있네요.
 
 149. MRS. OH: Of course. Life has many problems. I have many recipes.
     미세스 오: 당연하지. 인생엔 문제가 많아. 나한텐 요리법이 많고.

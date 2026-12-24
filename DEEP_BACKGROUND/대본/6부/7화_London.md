@@ -153,7 +153,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그런 걸 가리키는 말이 있어요? 이름은 쓰이는데 진짜 주인은 아닌 남자요?
 
 047. CLARA: A front man. Like the front of a shop. What you see from the street. The real business is in the back.
-    클라라: 앞잡이. 가게 앞면처럼요. 길에서 보이는 거. 진짜 장사는 뒤에서 하죠.
+    클라라: 바지 사장. 가게 앞면처럼요. 길에서 보이는 거. 진짜 장사는 뒤에서 하죠.
 
 048. CAL: Does Bernard know?
     칼: 버나드는 알아요?
@@ -213,13 +213,13 @@
     그레이스: 고맙습니다, 턱 씨.
 
 067. BERNARD: Bernard. Everyone at the school called me Mr. Tuck. Thirty-eight years. I'm retired. I want to be Bernard now.
-    버나드: 버나드라고 해요. 학교에선 다들 턱 씨라고 불렀어요. 38년. 이제 은퇴했잖아요. 이제는 버나드이고 싶어요.
+    버나드: 버나드라고 해요. 학교에선 다들 턱 씨라고 불렀어요. 38년. 이제 은퇴했잖아요. 이제는 그냥 버나드로 불리고 싶어요.
 
 068. CAL: Bernard, Clara says you own a house in Mayfair.
     칼: 버나드, 클라라 말로는 메이페어에 집이 있으시다고요.
 
 069. BERNARD: I own a lot of things, apparently. I own a company that owns a house in Mayfair. I own two other companies. I've never seen any of them. I've never been to Mayfair. I went to London once, for my wedding, in 1979.
-    버나드: 나한테 이것저것 많은 게 있대요. 메이페어 집을 소유한 회사를 내가 갖고 있대요. 다른 회사도 둘 갖고 있고요. 하나도 본 적이 없어요. 메이페어엔 가 본 적도 없어요. 런던엔 1979년 결혼식 때 한 번 가 봤어요.
+    버나드: 듣자 하니 내가 가진 게 많대요. 메이페어 집을 소유한 회사를 내가 갖고 있대요. 다른 회사도 둘 갖고 있고요. 하나도 본 적이 없어요. 메이페어엔 가 본 적도 없어요. 런던엔 1979년 결혼식 때 한 번 가 봤어요.
 
 070. GRACE: How did it happen?
     그레이스: 어떻게 그렇게 됐어요?
@@ -231,7 +231,7 @@
     칼: 회색 정장.
 
 073. BERNARD: Every year since, he's come back with papers. I sign. He leaves. The money comes on the first of the month. Five hundred pounds. Into my bank account. From a company in Cyprus.
-    버나드: 그 뒤로 해마다 서류 들고 다시 와요. 내가 서명하면. 가요. 돈은 매달 1일에 들어와요. 500파운드. 내 은행 계좌로. 키프로스의 한 회사에서요.
+    버나드: 그 뒤로 해마다 서류 들고 다시 와요. 내가 서명하면 그 사람은 가고요. 돈은 매달 1일에 들어와요. 500파운드. 내 은행 계좌로. 키프로스의 한 회사에서요.
 
 074. GRACE: Did you ask what the papers were?
     그레이스: 그게 무슨 서류인지 물어봤어요?
@@ -270,7 +270,7 @@
     버나드: 1년 내내 기다렸어요. 매달 전화했죠. "잘 지내요, 버나드? 계단은 어때요?" 한 번도 재촉 안 했어요.
 
 086. CLARA: Rule one. Don't rush.
-    클라라: 첫 번째 규칙. 서두르지 마.
+    클라라: 첫 번째 규칙. 서두르지 말 것.
 
 087. CAL: Bernard. Clara says you've decided something.
     칼: 버나드. 클라라 말로는 뭔가 결정하셨다고요.
@@ -366,7 +366,7 @@
     칼: 버나드. 질문 하나만 더요. 미스터 D. 회색 정장. 어떻게 생겼어요?
 
 118. BERNARD: Fifties. Tall. Gray hair, cut short. Very good shoes. He never took off his coat, even inside. And he never looked around. Every time, he walked into the pub like he'd been in a thousand pubs.
-    버나드: 50대. 키 크고. 회색 머리, 짧게 깎고. 아주 좋은 구두. 안에서도 코트를 절대 안 벗었어요. 그리고 주변을 절대 안 둘러봤어요. 매번 펍에 들어올 때 천 군데 펍에 가 본 사람처럼 들어왔어요.
+    버나드: 50대. 키 크고. 회색 머리, 짧게 깎고. 아주 좋은 구두. 안에서도 코트를 절대 안 벗었어요. 그리고 주변을 절대 안 둘러봤어요. 매번 펍을 천 군데는 다녀 본 사람처럼 들어왔어요.
 
 119. GRACE: Cal.
     그레이스: 칼.
@@ -414,10 +414,10 @@
     클라라: 그건 당신 변호사랑 정할게요. 오늘 밤은 말고요. 첫 번째 규칙.
 
 134. BERNARD: Don't rush.
-    버나드: 서두르지 마.
+    버나드: 서두르지 말 것.
 
 135. CLARA: Don't rush.
-    클라라: 서두르지 마.
+    클라라: 서두르지 말 것.
 
 136. CAL: Rosa. We're on the train back to London.
     칼: 로사. 런던 돌아가는 기차야.
@@ -441,7 +441,7 @@
     칼: 그냥 글자 하나.
 
 143. PRIYA: Grace said Eli talked about a man named Dunning. Mr. Dunning.
-    프리야: 그레이스가 일라이가 더닝이라는 남자 얘기를 했다고 했잖아요. 더닝 씨.
+    프리야: 일라이가 더닝이라는 남자 얘기를 했다고 그레이스가 그랬잖아요. 더닝 씨.
 
 144. CAL: Dunning was a voice on a phone. Eli never saw his face.
     칼: 더닝은 전화 속 목소리였어. 일라이는 얼굴을 본 적이 없지.
@@ -474,7 +474,7 @@
 - **frozen, on paper** — 서류상 동결된 (025–027)
 - **That's a manual.** — 그건 설명서다(방법은 쓰지 않는다) (029)
 - **Companies House** — 영국 공개 회사 등기부 (033–037)
-- **a front man** — 앞잡이, 명의 대여자 (046, 047)
+- **a front man** — 바지 사장, 명의 대여자 (046, 047)
 - **Rich men buy houses like other men buy socks.** — 부자들은 양말 사듯 집을 산다 (058)
 - **resolutions** — (회사) 결의서 (103)
 - **Money moves like water.** — 돈은 물처럼 움직인다 (110)

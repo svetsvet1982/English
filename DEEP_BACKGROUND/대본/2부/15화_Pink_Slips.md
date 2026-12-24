@@ -75,7 +75,7 @@
     칼: 릴.
 
 021. LILY: Don't get emotional, Dad. It's embarrassing. I have to go. Mom's taking me to the mall. Bye. I'm proud of you. Bye.
-    릴리: 감동받지 마, 아빠. 창피하니까. 가야 해. 엄마가 쇼핑몰 데려가 준대. 안녕. 자랑스러워. 안녕.
+    릴리: 울컥하지 마, 아빠. 창피하니까. 가야 해. 엄마가 쇼핑몰 데려가 준대. 안녕. 자랑스러워. 안녕.
 
 022. GWEN: Monday morning. Here's the weekend, in order. Saturday afternoon, the chairwoman of the Senate Armed Services Committee announced a full investigation into Ardent's contracts and "any role played by committee members or staff."
     그웬: 월요일 아침. 주말에 있었던 일을 순서대로 정리할게요. 토요일 오후, 상원 군사위원회 위원장이 아던트 계약과 "위원회 위원 또는 보좌진이 한 모든 역할"에 대한 전면 조사를 발표했어요.
@@ -116,8 +116,8 @@
 034. ROSA: And Ardent?
     로사: 그리고 아던트는?
 
-035. GWEN: Ardent placed Richard Vance on "administrative leave." Ardent says it is "conducting an internal review." The company's stock fell forty-one percent on Friday's after-hours trading and another twelve this morning.
-    그웬: 아던트는 리처드 밴스를 "행정 휴직" 처리했어요. "내부 조사를 진행 중"이래요. 회사 주가는 금요일 시간외 거래에서 41퍼센트, 오늘 아침에 12퍼센트 더 떨어졌고요.
+035. GWEN: Ardent placed Richard Vance on "administrative leave." Ardent says it is "conducting an internal review." Analysts expect the company's stock to fall hard when the market opens on Monday morning.
+    그웬: 아던트는 리처드 밴스를 "행정 휴직" 처리했어요. "내부 조사를 진행 중"이래요. 분석가들은 월요일 아침 장이 열리면 주가가 크게 떨어질 거래요.
 
 036. PRIYA: Wait. Ardent is private. It doesn't have a stock price.
     프리야: 잠깐. 아던트는 비상장이잖아. 주가가 없는데.
@@ -180,7 +180,7 @@
     로: 이게 뭐죠?
 
 056. ROSA: My resignation. I wrote it twelve days ago. I'd like it on file, so nobody can say I didn't quit first.
-    로사: 내 사직서요. 12일 전에 썼어요. 기록에 남겨 두고 싶어요. 내가 먼저 그만두지 않았다고 아무도 말 못 하게.
+    로사: 제 사직서요. 12일 전에 썼어요. 기록에 남겨 두고 싶어요. 제가 먼저 그만뒀다는 걸 아무도 부정 못 하게요.
 
 057. LOWE: You're already terminated, Ms. Delgado.
     로: 이미 해고되셨습니다, 델가도 씨.
@@ -189,7 +189,7 @@
     로사: 그럼 액자에 넣으세요.
 
 059. LOWE: Ms. Ashford. You're not in an envelope. You didn't sign the newsletter. Mr. Voss would like you to stay on as general counsel. He says you're very good.
-    로: 애시퍼드 씨. 당신은 봉투에 없습니다. 뉴스레터에 서명하지 않으셨죠. 보스 씨가 당신이 법무 책임자로 계속 남아 주길 원하십니다. 아주 유능하시다고요.
+    로: 애시퍼드 씨. 애시퍼드 씨 봉투는 없습니다. 뉴스레터에 서명하지 않으셨죠. 보스 씨는 애시퍼드 씨가 법무 책임자로 계속 남아 주길 원하십니다. 아주 유능하시다고요.
 
 060. GWEN: That's very kind. Here's my answer. I wrote it on Saturday. Two sentences.
     그웬: 친절하시네요. 여기 제 대답이요. 토요일에 썼어요. 두 문장.
@@ -233,14 +233,14 @@
 073. ROSA: Cal. What are you taking?
     로사: 칼. 넌 뭐 가져가?
 
-074. CAL: Nothing that belongs to them. My Olympus recorder is mine. It was Ed's. My notebooks are mine. The tapes from Ohio are in Gwen's safe at her house. They were always her personal safe.
+074. CAL: Nothing that belongs to them. My Olympus recorder is mine. It was Ed's. My notebooks are mine. The tapes from Ohio are in Gwen's safe at her house. It was always her personal safe.
     칼: 저 사람들 건 하나도. 올림푸스 녹음기는 내 거야. 에드 거였으니까. 노트도 내 거고. 오하이오 테이프는 그웬 집 금고에 있어. 원래부터 그웬 개인 금고였거든.
 
 075. GWEN: My personal safe, in my personal house. Ray Dobbs gave those tapes to Cal, not to the Courier. I made sure the paperwork said so in March.
     그웬: 내 개인 금고, 내 개인 집에요. 레이 돕스는 그 테이프를 쿠리어가 아니라 칼한테 줬어요. 3월에 서류에 그렇게 남겨 뒀죠.
 
 076. ROSA: Gwen, sometimes I think you've been planning for this since the day you were born.
-    로사: 그웬, 가끔은 당신이 태어난 날부터 이걸 준비한 것 같아.
+    로사: 그웬, 가끔은 네가 태어난 날부터 이걸 준비한 것 같아.
 
 077. GWEN: Since law school. Not the day I was born. I was a baby. Babies don't plan.
     그웬: 로스쿨 때부터요. 태어난 날은 아니고. 아기였잖아요. 아기는 계획을 안 해요.
@@ -264,7 +264,7 @@
     로사: 찰스. 여기서 뭐 하세요? 로가 내쫓을 거예요.
 
 084. WHITMORE: Lowe can't throw me out. I'm not the publisher anymore. I'm a shareholder of Voss Capital's new company now. Twenty-two percent of a hundred and ninety million dollars. I'm a very rich man who's very ashamed.
-    휘트모어: 로는 날 못 내쫓아. 난 이제 발행인이 아니니까. 이제 보스 캐피털 새 회사의 주주야. 1억 9,000만 달러의 22퍼센트. 아주 부끄러운 아주 부자지.
+    휘트모어: 로는 날 못 내쫓아. 난 이제 발행인이 아니니까. 이제 보스 캐피털 새 회사의 주주야. 1억 9,000만 달러의 22퍼센트. 아주 부자인데, 아주 부끄러운 사람이지.
 
 085. ROSA: You voted no.
     로사: 반대표 던지셨잖아요.
@@ -278,8 +278,8 @@
 088. WHITMORE: This morning, I created a legal defense fund. Five million dollars. My money. It's managed by an independent foundation. It exists for one reason. To pay for lawyers for all six of you. If Voss sues you, the fund pays.
     휘트모어: 오늘 아침에 법률 방어 기금을 만들었네. 500만 달러. 내 돈이야. 독립 재단이 관리해. 존재 이유는 하나야. 자네들 여섯 명 모두의 변호사 비용을 대는 것. 보스가 자네들을 고소하면 기금이 내.
 
-089. GWEN: And Gwen?
-    그웬: 그리고 그웬은요?
+089. GWEN: And me?
+    그웬: 그리고 저는요?
 
 090. WHITMORE: Seven of you. And Benny Castillo. And Denise Carter. And anyone else they come after because of this story.
     휘트모어: 일곱 명. 그리고 베니 카스티요. 그리고 드니스 카터. 그리고 이 기사 때문에 그 사람들이 쫓아가는 사람 누구든.
@@ -408,7 +408,7 @@
     그레이스: 넣었어요. 강아지 사진 900장이랑 같이.
 
 132. GWEN: In. My privileged phone.
-    그웬: 넣었어요. 특권 있는 내 폰.
+    그웬: 넣었어요. 비밀유지특권 걸린 내 폰.
 
 133. CAL: In.
     칼: 넣었어.
@@ -459,7 +459,7 @@
     로사: 읽어 봐.
 
 149. PILGRIM: They knew you were in Dubai before you landed
-    필그림: 그들은 네가 착륙하기 전부터 네가 두바이에 있다는 걸 알았다
+    필그림: 그들은 네가 착륙하기도 전에 네가 두바이에 온다는 걸 알고 있었다
 
 150. CAL: Before I landed. Then somebody told them.
     칼: 착륙하기 전부터. 그럼 누가 말해 준 거야.

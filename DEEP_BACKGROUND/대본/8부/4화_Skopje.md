@@ -18,7 +18,7 @@
     카테리나: 칼이죠. 그리고 그레이스. 스코페에 오신 걸 환영해요. 카테리나예요. 클라라 휴잇이 이름을 알려 줬어요. 절대 서두르지 않고 커피값은 늘 낸다고요.
 
 002. CAL: Clara is generous. She once said Americans always rush.
-    칼: 클라라가 관대하네요. 전엔 미국인은 늘 서두른다고 했는데.
+    칼: 클라라가 후하게 봐줬네요. 전엔 미국인은 늘 서두른다고 했는데.
 
 003. KATERINA: She said you were the exception. I'll decide for myself. I've been a reporter here for fourteen years. I've written about these content companies since 2016.
     카테리나: 당신들은 예외래요. 그건 내가 직접 판단할게요. 난 여기서 14년째 기자예요. 이런 콘텐츠 회사들에 대해선 2016년부터 썼어요.
@@ -30,10 +30,10 @@
     카테리나: 그해에 이 나라 작은 마을의 젊은이들이 미국인 상대로 가짜 정치 뉴스를 써서 돈을 번다는 걸 세상이 알게 됐거든요. 영어로. 클릭 수를 위해. 십 대들이. 유명한 이야기가 됐죠. 우리를 거짓말쟁이 나라처럼 보이게 만들었어요.
 
 006. CAL: That's not fair.
-    칼: 그건 공정하지 않네요.
+    칼: 그건 불공평하네요.
 
 007. KATERINA: It's not. Most people here are teachers and nurses and farmers. But some people learned that foreigners pay well for words. And that skill didn't disappear. It became a business.
-    카테리나: 공정하지 않죠. 여기 사람 대부분은 교사고 간호사고 농부예요. 근데 어떤 사람들은 외국인이 말에 돈을 잘 낸다는 걸 배웠어요. 그리고 그 기술은 사라지지 않았어요. 사업이 됐죠.
+    카테리나: 불공평하죠. 여기 사람 대부분은 교사고 간호사고 농부예요. 근데 어떤 사람들은 외국인들이 글에 돈을 후하게 쳐준다는 걸 알게 됐어요. 그리고 그 기술은 사라지지 않았어요. 사업이 됐죠.
 
 008. GRACE: Like the call centers in Manila.
     그레이스: 마닐라 콜센터처럼요.
@@ -42,7 +42,7 @@
     카테리나: 딱 그거예요. 싼 영어. 미국 시간에 맞춘 야간 근무. 베스나가 말해 줄 거예요. 오고 있어요. 늘 5분 늦어요. 자기한테 남은 유일한 반항이래요.
 
 010. VESNA: Sorry. Sorry. Five minutes. I know. Hello. I'm Vesna. You're the reporters who never answered my letter last year.
-    베스나: 미안해요. 미안해요. 5분. 알아요. 안녕하세요. 베스나예요. 작년에 내 편지에 답 안 한 기자들이죠.
+    베스나: 미안해요. 미안해요. 5분. 알아요. 안녕하세요. 베스나예요. 작년에 내 편지에 답장 안 한 기자들이죠.
 
 011. GRACE: Priya is very sorry. She says it didn't fit any story then.
     그레이스: 프리야가 정말 미안해해요. 그땐 어느 기사에도 안 맞았대요.
@@ -50,7 +50,7 @@
 012. VESNA: Now it fits. I knew it would. Everything fits eventually. Sit. Order the coffee with the little cookie. It's the only good thing on the menu.
     베스나: 이제 맞죠. 그럴 줄 알았어요. 결국엔 다 맞아요. 앉아요. 작은 쿠키 나오는 커피 시켜요. 메뉴에서 유일하게 괜찮은 거예요.
 
-013. CAL: Before we start, Vesna, the rules. You can say no to anything. You can stop anytime. We won't use your full name unless you want. And we won't tell you what we think. We want to hear what you know.
+013. CAL: Before we start, Vesna, the rules. You can say no to anything. You can stop anytime. We won't use your full name unless you want us to. And we won't tell you what we think. We want to hear what you know.
     칼: 시작하기 전에, 베스나, 규칙이요. 뭐든 거절해도 돼요. 언제든 멈춰도 되고요. 원하지 않으면 성까지 다 쓰진 않아요. 그리고 우리가 생각하는 건 말 안 할 거예요. 당신이 아는 걸 듣고 싶어요.
 
 014. VESNA: Good. Because I'm tired of Americans who come here already knowing the answer.
@@ -66,7 +66,7 @@
     그레이스: 그다음엔요?
 
 018. VESNA: And then my mother got sick. Medicine is expensive. A friend said, "There's a company that pays nine hundred euros a month. Plus extra for every post. You just need good English." I said, "What kind of posts?" She said, "Opinions. American opinions."
-    베스나: 그러다 엄마가 아팠어요. 약이 비싸요. 친구가 "한 달에 900유로 주는 회사가 있어. 게시물마다 추가로 더 주고. 영어만 잘하면 돼"라고 했어요. "무슨 게시물?"이라고 물었죠. "의견. 미국인 의견"이래요.
+    베스나: 그러다 엄마가 아프셨어요. 약값이 비싸잖아요. 친구가 "한 달에 900유로 주는 회사가 있어. 게시물마다 추가로 더 주고. 영어만 잘하면 돼"라고 했어요. "무슨 게시물?"이라고 물었죠. "의견. 미국인 의견"이래요.
 
 019. CAL: What was the company called?
     칼: 회사 이름이 뭐였어요?
@@ -105,7 +105,7 @@
     그레이스: 그리고 점심은요?
 
 031. VESNA: Lunch? One o'clock. Always. The boss is very strict about lunch. He says tired writers make mistakes. Why do you ask about lunch?
-    베스나: 점심이요? 1시. 늘. 사장이 점심엔 아주 엄격해요. 피곤한 작가는 실수를 한대요. 점심은 왜 물어요?
+    베스나: 점심이요? 1시. 늘. 사장이 점심엔 아주 엄격해요. 글 쓰는 사람이 지치면 실수를 한대요. 점심은 왜 물어요?
 
 032. GRACE: No reason. Someone we know will be very happy.
     그레이스: 아무 이유 없어요. 우리가 아는 누가 엄청 기뻐할 거예요.
@@ -132,7 +132,7 @@
     그레이스: 뭘 했어요?
 
 040. VESNA: She trained us on a new tool. Two days. In the conference room. With pastries. She was very nice. She said, "You won't have to write anymore. The machine writes. You just post."
-    베스나: 새 도구로 우릴 교육했어요. 이틀. 회의실에서. 페이스트리 놓고. 아주 친절했어요. "이제 안 써도 돼요. 기계가 써요. 여러분은 그냥 올리기만 하면 돼요."
+    베스나: 새 도구 쓰는 법을 우리한테 교육했어요. 이틀. 회의실에서. 페이스트리 놓고. 아주 친절했어요. "이제 안 써도 돼요. 기계가 써요. 여러분은 그냥 올리기만 하면 돼요."
 
 041. CAL: "The machine writes. You just post."
     칼: "기계가 쓰고. 여러분은 그냥 올리면 된다."
@@ -221,14 +221,14 @@
 069. CAL: You don't know that.
     칼: 그건 모르는 거잖아요.
 
-070. VESNA: I don't. But I pressed the button on women like her. Every day. For a month. And I taught my students for ten years that voting is the one thing that belongs to everyone. Even the poor. Even the tired.
-    베스나: 모르죠. 근데 그분 같은 여자들한테 버튼을 눌렀어요. 매일. 한 달 동안. 그리고 10년 동안 학생들한테 투표는 모두의 것인 단 하나라고 가르쳤고요. 가난한 사람도. 지친 사람도.
+070. VESNA: I don't. But I pressed the button for women like her. Every day. For a month. And I taught my students for ten years that voting is the one thing that belongs to everyone. Even the poor. Even the tired.
+    베스나: 모르죠. 근데 그분 같은 여자들 계정으로 버튼을 눌렀어요. 매일. 한 달 동안. 그리고 10년 동안 학생들한테 투표는 모두에게 속한 단 하나라고 가르쳤고요. 가난한 사람도. 지친 사람도.
 
 071. GRACE: So you quit.
     그레이스: 그래서 그만뒀군요.
 
 072. VESNA: On September twenty-ninth. I didn't say why. I said my mother needed me. That was true too. Then I went home and cried. And then I wrote to Priya again. She didn't answer that one either. She was busy.
-    베스나: 9월 29일에요. 이유는 말 안 했어요. 엄마가 날 필요로 한다고 했어요. 그것도 사실이었고요. 그러고 집에 가서 울었어요. 그리고 프리야한테 다시 편지했어요. 그것도 답 안 하더라고요. 바빴겠죠.
+    베스나: 9월 29일에요. 이유는 말 안 했어요. 엄마가 날 필요로 한다고 했어요. 그것도 사실이었고요. 그러고 집에 가서 울었어요. 그리고 프리야한테 다시 편지했어요. 그 편지에도 답장이 없더라고요. 바빴겠죠.
 
 073. CAL: She was undercover. At a company that was training the machine you used.
     칼: 잠입 중이었어요. 당신이 쓴 기계를 학습시키던 회사에.
@@ -267,7 +267,7 @@
     그레이스: 봐도 될까요?
 
 085. VESNA: Katerina will translate. Most of it is boring. Hours. Pay. Lunch. But page two has one line in English.
-    베스나: 카테리나가 번역해 줄 거예요. 대부분 지루해요. 시간. 급여. 점심. 근데 2쪽에 영어로 된 줄이 하나 있어요.
+    베스나: 카테리나가 번역해 줄 거예요. 대부분 지루해요. 시간. 급여. 점심. 근데 2쪽에 영어로 된 문장이 한 줄 있어요.
 
 086. KATERINA: "The employee will work on projects for the following client of Vardar Digital DOOEL. Client: R.A. LLC, United States of America. Project code: PA-28."
     카테리나: "직원은 바르다르 디지털 DOOEL의 다음 고객을 위한 프로젝트에 종사한다. 고객: R.A. LLC, 미합중국. 프로젝트 코드: PA-28."
@@ -300,7 +300,7 @@
     베스나: 코윈이 누구예요?
 
 096. GRACE: The man the teacher accounts praised. And attacked.
-    그레이스: 교사 계정들이 칭찬한 사람이요. 그리고 공격한.
+    그레이스: 교사 계정들이 칭찬한 사람이요. 그리고 공격하기도 한.
 
 097. VESNA: Both?
     베스나: 둘 다요?
@@ -318,7 +318,7 @@
     칼: 베스나, 계약서 사진 찍어도 돼요? 당신 사본이요? 허락하시면?
 
 102. VESNA: Yes. And you can use my first name. Vesna. And that I was an English teacher. Not my last name. My students' parents would know.
-    베스나: 네. 그리고 이름 써도 돼요. 베스나. 영어 교사였다는 것도. 성은 말고요. 학생들 부모가 알 거예요.
+    베스나: 네. 그리고 이름 써도 돼요. 베스나. 영어 교사였다는 것도. 성은 말고요. 학부모들이 알아볼 거예요.
 
 103. CAL: Thank you.
     칼: 고마워요.
@@ -327,7 +327,7 @@
     베스나: 칼. 하나 물어볼게요. 범죄예요? 내가 한 거? 미국에서?
 
 105. CAL: I'm not a lawyer. But I don't think a teacher in Skopje who pressed a button for nine hundred euros a month is the person anyone should be looking for. I think the person who wrote "Tell C" is.
-    칼: 난 변호사가 아니에요. 근데 한 달 900유로 받고 버튼 누른 스코페의 교사는 누구든 찾아야 할 사람이 아닌 것 같아요. "C한테 전해 줘요"라고 한 사람이 그 사람이죠.
+    칼: 난 변호사가 아니에요. 근데 한 달 900유로 받고 버튼 누른 스코페의 교사는 누가 찾아 나서야 할 사람이 아닌 것 같아요. 찾아야 할 건 "C한테 전해 줘요"라고 한 사람이죠.
 
 106. VESNA: And the person who is C.
     베스나: 그리고 C인 사람도요.
@@ -336,7 +336,7 @@
     칼: 그리고 C인 사람도요.
 
 108. GWEN: Read me the contract line again. Exactly.
-    그웬: 계약서 줄 다시 읽어 줘요. 정확하게.
+    그웬: 계약서 그 줄 다시 읽어 줘요. 정확하게.
 
 109. GRACE: "Client: R.A. LLC, United States of America. Project code: PA-28." Signed September 2027.
     그레이스: "고객: R.A. LLC, 미합중국. 프로젝트 코드: PA-28." 2027년 9월 서명.
@@ -438,13 +438,13 @@
     그레이스: 우리한테 차 끓여 줬어요. 어머니가 아프세요. 나아지고 계시고요.
 
 142. MRS. OH: Tell her this. When I came to America, I couldn't vote for fourteen years. Not a citizen. The first time I voted, in 1999, I cried in the booth. A man outside asked if I was okay. I said, "I'm better than okay. I'm counted."
-    미세스 오: 이렇게 전해. 내가 미국 왔을 때 14년 동안 투표를 못 했어. 시민권자가 아니라서. 1999년에 처음 투표했을 때 기표소 안에서 울었어. 밖에 있던 남자가 괜찮냐고 묻더라. 난 "괜찮은 것 이상이에요. 내가 세어졌어요"라고 했지.
+    미세스 오: 이렇게 전해. 내가 미국 왔을 때 14년 동안 투표를 못 했어. 시민권자가 아니라서. 1999년에 처음 투표했을 때 기표소 안에서 울었어. 밖에 있던 남자가 괜찮냐고 묻더라. 난 "괜찮은 것 이상이에요. 제 한 표가 세어졌어요"라고 했지.
 
 143. GRACE: "I'm counted."
-    그레이스: "내가 세어졌어요."
+    그레이스: "제 한 표가 세어졌어요."
 
 144. MRS. OH: Tell her that's why she was right to quit. Because somewhere a woman like me is waiting to be counted. And someone pressing a button tried to tell her it doesn't matter.
-    미세스 오: 그래서 그만둔 게 옳았다고 전해. 어딘가에 나 같은 여자가 세어지길 기다리고 있으니까. 그리고 누가 버튼을 누르면서 그게 상관없다고 말하려 했으니까.
+    미세스 오: 그래서 그만둔 게 옳았다고 전해. 어딘가에서 나 같은 여자가 자기 한 표가 세어지길 기다리고 있으니까. 그리고 누가 버튼을 누르면서 그게 상관없다고 말하려 했으니까.
 
 145. GRACE: I'll tell her tomorrow. Before we fly.
     그레이스: 내일 비행기 타기 전에 전할게요.
@@ -462,7 +462,7 @@
     그레이스: 칼. 기계가 입이고, 베스나가 손이었다면. 머리는 누구예요?
 
 150. CAL: That's what we find out next. Follow the money. All the way to the head.
-    칼: 그게 다음에 알아낼 거야. 돈을 따라가. 머리까지 끝까지.
+    칼: 그걸 이제 알아내야지. 돈을 따라가는 거야. 머리까지 끝까지.
 
 ---
 
@@ -481,7 +481,7 @@
 - **four pencils pointing the same way** — 같은 방향을 가리키는 연필 네 자루 (114)
 - **A pen is money.** — 펜은 돈이다 (116)
 - **Not the farm. The teacher.** — 농장이 아니라 교사 (133)
-- **I'm better than okay. I'm counted.** — 괜찮은 것 이상이다, 내가 세어졌다 (142, 143)
+- **I'm better than okay. I'm counted.** — 괜찮은 것 이상이다, 내 한 표가 세어졌다 (142, 143)
 
 ## 다음 화 예고 (낭독하지 않음)
 

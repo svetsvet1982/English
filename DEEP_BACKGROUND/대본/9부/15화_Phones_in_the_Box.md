@@ -15,10 +15,10 @@
 ## 대본
 
 001. SPOKESPERSON: Good morning. A federal grand jury in the Eastern District of Virginia has returned an indictment against Victor Halvorsen, the founder of Halvorsen Strategic Group.
-    대변인: 안녕하십니까. 버지니아 동부 연방 대배심이 핼버슨 스트래티직 그룹 설립자 빅터 핼버슨에 대한 기소장을 의결했습니다.
+    대변인: 안녕하십니까. 버지니아 동부 연방 대배심이 핼버슨 스트래티직 그룹 설립자 빅터 핼버슨에 대한 기소를 의결했습니다.
 
 002. GRACE: Wait, can I ask something? Quietly? An indictment is the charge? Officially?
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 조용히? 기소장이 혐의예요? 공식적인?
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 조용히? 기소가 공식적으로 혐의를 거는 거예요?
 
 003. CAL: It's the grand jury saying, "There's enough evidence for a trial." It's not guilty. It's the start.
     칼: 대배심이 "재판할 만한 증거가 충분하다"고 말하는 거야. 유죄가 아니야. 시작이지.
@@ -45,7 +45,7 @@
     그레이스: 아직 에디터 아니에요. 금요일까지는 로사가 에디터예요.
 
 011. CAL: Then ask it as a reporter. That's what you are first.
-    칼: 그럼 기자로서 물어. 넌 먼저 그거잖아.
+    칼: 그럼 기자로서 물어. 넌 무엇보다 기자잖아.
 
 012. GRACE: Grace Yoon. The Basement. Today is March thirteenth. Two years since Raymond Dobbs died in Ohio. Are there any charges related to his death?
     그레이스: 그레이스 윤. 베이스먼트. 오늘이 3월 13일이에요. 레이먼드 돕스가 오하이오에서 사망한 지 2년이요. 그의 죽음과 관련된 혐의가 있습니까?
@@ -90,7 +90,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 이제 빅터는 어떻게 돼요?
 
 026. GWEN: He'll go to court. Probably this week. He'll plead not guilty. Everyone does at the start. Then there will be months of lawyers. Maybe a year. Maybe two. Then a trial. Or a deal.
-    그웬: 법원에 가겠죠. 아마 이번 주에. 무죄를 주장할 거예요. 처음엔 다들 그래요. 그다음엔 변호사들의 몇 달. 어쩌면 1년. 어쩌면 2년. 그다음 재판. 아니면 합의.
+    그웬: 법원에 가겠죠. 아마 이번 주에. 무죄를 주장할 거예요. 처음엔 다들 그래요. 그다음엔 변호사들끼리 몇 달씩 다투겠죠. 어쩌면 1년. 어쩌면 2년. 그다음 재판. 아니면 합의.
 
 027. GRACE: And until then?
     그레이스: 그때까지는요?
@@ -159,10 +159,10 @@
     그레이스: 재개.
 
 049. PRIYA: The polite word for "come back."
-    프리야: "돌아온다"의 공손한 말이죠.
+    프리야: "돌아온다"를 공손하게 하는 말이죠.
 
 050. GRACE: Tell them thank you. And tell them they'll be one of eleven thousand. Not the only one. Never the only one.
-    그레이스: 고맙다고 전해요. 그리고 1만 1,000명 중 하나가 될 거라고 전해요. 유일한 하나가 아니라. 절대 유일한 하나가 아니라.
+    그레이스: 고맙다고 전해요. 그리고 1만 1,000명 중 하나가 될 거라고 전해요. 유일한 후원자가 아니라. 절대 유일한 후원자는 안 된다고.
 
 051. ROSA: Abigail's grandfather.
     로사: 애비게일 할아버지.
@@ -179,10 +179,10 @@
 055. VERA: Why?
     베라: 왜요?
 
-056. GWEN: Because I'm a lawyer. I protect everything. I risk nothing. And I've decided that's not a weakness. It's who I am. I'm going to beat you being boring.
+056. GWEN: Because I'm a lawyer. I protect everything. I risk nothing. And I've decided that's not a weakness. It's who I am. I'm going to beat you by being boring.
     그웬: 난 변호사니까요. 전부 지키고. 아무것도 걸지 않아요. 그리고 그게 약점이 아니라고 결정했어요. 그게 나예요. 지루하게 당신을 이길 거예요.
 
-057. VERA: Nobody beats me being boring.
+057. VERA: Nobody beats me by being boring.
     베라: 아무도 지루하게 날 못 이겨요.
 
 058. GWEN: Forty-one moves later.
@@ -201,7 +201,7 @@
     그웬: 체크메이트.
 
 063. VERA: In fifty-one years, three people have beaten me. My father. A Russian diplomat in 1994. And a lawyer from Boston with the most boring opening in the world.
-    베라: 51년 동안 날 이긴 사람이 셋이에요. 우리 아버지. 1994년의 러시아 외교관. 그리고 세상에서 제일 지루한 오프닝을 둔 보스턴 출신 변호사.
+    베라: 51년 동안 날 이긴 사람이 셋이에요. 우리 아버지. 1994년에 만난 러시아 외교관. 그리고 세상에서 제일 지루한 오프닝을 둔 보스턴 출신 변호사.
 
 064. GWEN: Write it in your diary.
     그웬: 일기에 적어요.
@@ -219,7 +219,7 @@
     그웬: 그래요?
 
 069. VERA: I'm old. I'm not bitter. And it's not a grudge. It's a diary. Fifty-one years of what happened. In order. That's not a grudge. That's a record.
-    베라: 늙긴 했죠. 원한은 없어요. 그리고 원한이 아니에요. 일기예요. 51년 동안 일어난 일. 순서대로. 그건 원한이 아니에요. 기록이죠.
+    베라: 늙긴 했죠. 꼬이진 않았어요. 그리고 이건 원한이 아니에요. 일기예요. 51년 동안 일어난 일. 순서대로. 그건 원한이 아니에요. 기록이죠.
 
 070. GWEN: Thursday. Next week. Three o'clock.
     그웬: 목요일. 다음 주. 3시.
@@ -231,7 +231,7 @@
     로사: 좋아. 금요일. 폰은 상자에. 일라이.
 
 073. ELI: In the box. All of them. Rosa, this is your last one. Do you want to say it? The real way?
-    일라이: 상자에. 전부. 로사, 이게 마지막이잖아요. 그 말 하고 싶어요? 제대로?
+    일라이: 상자에 넣었어요. 전부. 로사, 이게 마지막이잖아요. 그 말 하고 싶어요? 제대로?
 
 074. ROSA: That's your line, Eli. It's always been your line. Even when we didn't trust you. Even by the dryer. You never stopped saying it.
     로사: 그건 네 대사야, 일라이. 늘 네 대사였어. 우리가 널 안 믿을 때도. 건조기 옆에서도. 넌 그 말을 한 번도 멈춘 적 없어.
@@ -249,7 +249,7 @@
     칼: 그럼 이건 발전이네요.
 
 079. ROSA: This is progress. Thirty-three years. Four newspapers. Two wars. One heart. Seventeen steps. I'm done. Not because I'm tired. Because the desk is in good hands. That's the only good reason to leave.
-    로사: 발전이지. 33년. 신문 네 곳. 전쟁 둘. 심장 하나. 계단 열일곱 개. 끝났어. 피곤해서가 아니라. 데스크가 좋은 손에 있으니까. 떠날 이유는 그것뿐이야.
+    로사: 발전이지. 33년. 신문 네 곳. 전쟁 둘. 심장 하나. 계단 열일곱 개. 끝났어. 피곤해서가 아니라. 데스크를 믿을 만한 사람한테 맡겼으니까. 떠날 이유는 그것뿐이야.
 
 080. GRACE: Rosa.
     그레이스: 로사.
@@ -261,13 +261,13 @@
     애비게일: 고마워요, 로사. 이사회가 수요일에 모였어요. 그웬. 나. 다른 두 명. 아주 짧은 회의였어요. 월터가 잠들었어요. 그래서 쉬웠다는 걸 알죠.
 
 083. ABIGAIL: The board of the Basement, Incorporated, has voted, four to zero, to name Grace Yoon as editor. Starting Monday.
-    애비게일: 베이스먼트 주식회사 이사회는 4 대 0으로 그레이스 윤을 에디터로 임명하기로 의결했습니다. 월요일부터.
+    애비게일: 베이스먼트 법인 이사회는 4 대 0으로 그레이스 윤을 에디터로 임명하기로 의결했습니다. 월요일부터.
 
 084. PRIYA: Four to zero.
     프리야: 4 대 0.
 
 085. GWEN: Walter would have made it five. But he can't hold a pen.
-    그웬: 월터가 있었으면 5였을 거예요. 근데 펜을 못 잡잖아요.
+    그웬: 월터까지 표를 냈으면 5 대 0이었을 거예요. 근데 펜을 못 잡잖아요.
 
 086. GRACE: I'm twenty-seven.
     그레이스: 나 스물일곱이에요.
@@ -330,7 +330,7 @@
     그레이스: 아직 1년 안 됐어요. 9개월이에요.
 
 106. CAL: I know. I'm early. For once. Ask me again.
-    칼: 알아. 일찍 왔어. 처음으로. 다시 물어봐.
+    칼: 알아. 이번엔 내가 일찍이네. 웬일로. 다시 물어봐.
 
 107. GRACE: Wait, can I ask something? Was it worth it?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그럴 가치가 있었어요?
@@ -351,7 +351,7 @@
     칼: 펜으로 쓸 답이지.
 
 113. LILY: Dad. Grace. Sorry. I took the train. Mom said I could. I wanted to see the basement. The real one. Not on a screen.
-    릴리: 아빠. 그레이스. 미안. 기차 탔어. 엄마가 된대. 베이스먼트 보고 싶었어. 진짜. 화면 말고.
+    릴리: 아빠. 그레이스. 미안. 기차 탔어. 엄마가 가도 된대. 베이스먼트 보고 싶었어. 진짜. 화면 말고.
 
 114. CAL: Lily. It's not a basement. It's a second floor.
     칼: 릴리. 지하실 아니야. 2층이야.
@@ -363,7 +363,7 @@
     미세스 오: 난 나머지 반쪽을 기억해.
 
 117. CAL: The other half?
-    칼: 나머지 반쪽요?
+    칼: 나머지 반쪽이요?
 
 118. MRS. OH: In 2027, Rosa came here. With three boxes. She said, "I need a place to work. Underground. Where nobody can find us." I said, "I only have upstairs." She said, "Then upstairs is the basement." That's why.
     미세스 오: 2027년에 로사가 여기 왔어. 상자 세 개 들고. "일할 곳이 필요해요. 지하에. 아무도 우릴 못 찾는 데." 내가 "위층밖에 없어"라고 했지. "그럼 위층이 지하실이에요"라고 했어. 그래서야.
@@ -478,7 +478,7 @@
 - **no change** — (국세청 조사) 변경 사항 없음 — 우리가 이겼다는 가장 지루한 말 (040–042)
 - **resume support** — 지원을 재개하다 (047–049)
 - **That's not a grudge. That's a record.** — 원한이 아니라 기록이다 (069)
-- **the desk is in good hands** — 데스크가 좋은 손에 있다 (079)
+- **the desk is in good hands** — 데스크를 믿을 만한 사람에게 맡겼다 (079)
 - **Pencil for what you think. Pen for what you know.** — 연필은 생각에, 펜은 아는 것에 (097)
 - **a pen answer** — 펜으로 쓸 답(확실한 답) (111)
 - **Then upstairs is the basement.** — 그럼 위층이 지하실이다 (118)

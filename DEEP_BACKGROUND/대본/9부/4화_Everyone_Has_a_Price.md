@@ -15,9 +15,9 @@
 ## 대본
 
 001. VICTOR: Sit, Cal. Please. It's your laundromat. Well. It's Mrs. Oh's laundromat. But you've made it famous.
-    빅터: 앉아요, 칼. 제발. 당신 빨래방이잖아요. 뭐. 미세스 오의 빨래방이죠. 근데 당신이 유명하게 만들었잖아요.
+    빅터: 앉아요, 칼. 어서요. 당신 빨래방이잖아요. 뭐. 미세스 오의 빨래방이죠. 근데 당신이 유명하게 만들었잖아요.
 
-002. CAL: I'll stand. Dez stands too.
+002. CAL: I'll stand. So will Dez.
     칼: 서 있을게요. 데즈도 서 있고요.
 
 003. VICTOR: Mr. Turner. The Marine. No. Army. I'm sorry. I always mix those up. My father hated that.
@@ -33,7 +33,7 @@
     미세스 오: 그랬지. 돈을 너무 적게 냈어.
 
 007. VICTOR: I'll pay more this time. Cal, I'll be quick. Two envelopes. I've never been good at small talk. My wife says I talk like a contract.
-    빅터: 이번엔 더 낼게요. 칼, 빨리 할게요. 봉투 둘. 난 잡담을 잘 못해요. 아내가 내가 계약서처럼 말한대요.
+    빅터: 이번엔 더 낼게요. 칼, 빨리 할게요. 봉투 둘. 난 잡담을 잘 못해요. 아내 말로는 내가 계약서처럼 말한대요.
 
 008. CAL: Before you open them. I'm recording. That's my old Olympus on the table. This is Washington. One person's consent is enough. You know that. You're a lawyer.
     칼: 열기 전에. 녹음하고 있어요. 탁자 위의 저 오래된 올림푸스요. 여긴 워싱턴이에요. 한 사람 동의면 충분해요. 알잖아요. 변호사니까.
@@ -45,7 +45,7 @@
     칼: 그 사람 이름을 어떻게 알아요?
 
 011. VICTOR: I know a lot of names, Cal. That's my job. Envelope one.
-    빅터: 이름 많이 알아요, 칼. 그게 내 일이에요. 봉투 하나.
+    빅터: 이름 많이 알아요, 칼. 그게 내 일이에요. 첫 번째 봉투.
 
 012. VICTOR: A contract. Wexler and Halloran. One of the oldest publishers in New York. They'd like a book. "The Basement: A Memoir." Three million dollars. In advance.
     빅터: 계약서예요. 웩슬러 앤드 핼러런. 뉴욕에서 제일 오래된 출판사 중 하나. 책을 원해요. "베이스먼트: 회고록." 300만 달러. 선금으로.
@@ -57,7 +57,7 @@
     빅터: 한 글자도 쓰기 전에 주는 돈이에요. 대부분 작가는 3만 달러 받아요. 당신은 그 백 배. 이야기가 좋으니까요. 펜윅. 두바이. 교도소. 선거. 사람들은 지하실의 영웅을 좋아해요.
 
 015. CAL: And you just happen to have this contract.
-    칼: 근데 우연히 당신이 그 계약서를 갖고 있네요.
+    칼: 그리고 마침 당신이 그 계약서를 갖고 있고요.
 
 016. VICTOR: The chairman of Wexler and Halloran is an old friend. We sail together. I mentioned you. He was excited. That's all. Friends talk.
     빅터: 웩슬러 앤드 핼러런 회장이 오랜 친구예요. 같이 요트 타요. 당신 얘기를 했죠. 신나 하더라고요. 그게 다예요. 친구끼리 얘기하죠.
@@ -81,13 +81,13 @@
     칼: 그 이름 말하지 마요.
 
 023. VICTOR: Which one?
-    빅터: 어느 이름요?
+    빅터: 어느 이름이요?
 
 024. CAL: Either.
     칼: 둘 다.
 
 025. VICTOR: Fair. Envelope two.
-    빅터: 공정하네요. 봉투 둘.
+    빅터: 그러죠. 두 번째 봉투.
 
 026. DEZ: Cal.
     데즈: 칼.
@@ -114,7 +114,7 @@
     칼: 원하는 게 뭐예요?
 
 034. VICTOR: I want nothing. I'm giving you a gift. Envelope one. And a reminder. Envelope two. You choose which one I mean.
-    빅터: 아무것도 안 원해요. 선물을 주는 거예요. 봉투 하나. 그리고 상기시키는 거. 봉투 둘. 내가 어느 쪽을 뜻하는지는 당신이 골라요.
+    빅터: 아무것도 안 원해요. 선물을 주는 거예요. 첫 번째 봉투. 그리고 상기시키는 거. 두 번째 봉투. 내가 어느 쪽을 뜻하는지는 당신이 골라요.
 
 035. DEZ: That's a threat.
     데즈: 그건 협박이야.
@@ -135,10 +135,10 @@
     빅터: 그럼 당신 질문을 내가 하죠. 늘 묻잖아요. 누가 이득을 보죠, 칼?
 
 041. CAL: From what?
-    칼: 뭘로부터요?
+    칼: 뭘로요?
 
 042. VICTOR: From all of this. Your stories. Every time you write my name, the Basement gets more donations. I've seen the numbers. You tripled after Ohio. You doubled after the election. You're on television. Lily's friends think you're famous.
-    빅터: 이 모든 것으로부터. 당신 기사들. 당신이 내 이름을 쓸 때마다 베이스먼트 후원금이 늘어요. 숫자 봤어요. 오하이오 이후 세 배. 선거 이후 두 배. 텔레비전에도 나오고. 릴리 친구들은 당신이 유명한 줄 알아요.
+    빅터: 이 모든 거요. 당신 기사들. 당신이 내 이름을 쓸 때마다 베이스먼트 후원금이 늘어요. 숫자 봤어요. 오하이오 이후 세 배. 선거 이후 두 배. 텔레비전에도 나오고. 릴리 친구들은 당신이 유명한 줄 알아요.
 
 043. VICTOR: So who benefits? You do, Cal. You need me. Without me, you're a man in a basement with a broken printer.
     빅터: 그러니까 누가 이득을 봐요? 당신이죠, 칼. 당신은 내가 필요해요. 내가 없으면 당신은 고장 난 프린터가 있는 지하실의 남자예요.
@@ -180,7 +180,7 @@
     칼: 키 196센티. 케이프타운에서 자랐고. 코트를 절대 안 벗어요.
 
 056. VICTOR: You've done your homework. Who told you about his coat?
-    빅터: 숙제 많이 했네요. 코트 얘긴 누가 해 줬어요?
+    빅터: 조사 많이 했네요. 코트 얘긴 누가 해 줬어요?
 
 057. CAL: A retired school caretaker in England. And a man who sat across the street from him in New York.
     칼: 영국의 은퇴한 학교 관리인. 그리고 뉴욕에서 길 건너편에 앉아 있던 남자.
@@ -204,7 +204,7 @@
     미세스 오: 물어. 그리고 가.
 
 064. VICTOR: This building. I'd like to buy it. Three times what it's worth. Cash. You could retire. Go back to Korea. See your grandchildren.
-    빅터: 이 건물. 사고 싶어요. 가치의 세 배로. 현금. 은퇴할 수 있어요. 한국에 돌아가고. 손주들도 보고.
+    빅터: 이 건물. 사고 싶어요. 시세의 세 배로. 현금. 은퇴할 수 있어요. 한국에 돌아가고. 손주들도 보고.
 
 065. MRS. OH: My grandchildren live in Fairfax.
     미세스 오: 내 손주들은 페어팩스에 살아.
@@ -225,7 +225,7 @@
     빅터: 아니요.
 
 071. MRS. OH: Then you can't afford my building. Your shirt will be ready Monday. Nine dollars. Starch is free.
-    미세스 오: 그럼 내 건물은 못 사. 셔츠는 월요일에 돼. 9달러. 풀은 공짜.
+    미세스 오: 그럼 내 건물은 못 사. 셔츠는 월요일에 찾아가. 9달러. 풀은 공짜.
 
 072. VICTOR: Goodnight, Cal. Keep the envelopes. Both. I have copies.
     빅터: 잘 자요, 칼. 봉투는 가져요. 둘 다. 사본 있어요.
@@ -234,7 +234,7 @@
     칼: 나도 있어요. 테이프에.
 
 074. GWEN: Play it again. From "Envelope two."
-    그웬: 다시 틀어요. "봉투 둘"부터.
+    그웬: 다시 틀어요. "두 번째 봉투"부터.
 
 075. GRACE: Wait, can I ask something? Is any of this a crime? The book money? The photo?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 이 중에 범죄가 있어요? 책 돈? 사진?
@@ -246,7 +246,7 @@
     그레이스: 사진은요?
 
 078. GWEN: The photo is closer. Threatening to expose someone to get something is called extortion. But he never asked for anything. He never said, "Stop, or I'll publish this." He let Cal fill in the blank.
-    그웬: 사진은 더 가까워요. 뭔가를 얻으려고 누구를 폭로하겠다고 위협하는 걸 갈취라고 해요. 근데 그 사람은 아무것도 요구하지 않았어요. "멈춰, 아니면 이걸 공개한다"고 말한 적이 없어요. 빈칸은 칼이 채우게 했죠.
+    그웬: 사진은 범죄에 더 가까워요. 뭔가를 얻으려고 누구를 폭로하겠다고 위협하는 걸 갈취라고 해요. 근데 그 사람은 아무것도 요구하지 않았어요. "멈춰, 아니면 이걸 공개한다"고 말한 적이 없어요. 빈칸은 칼이 채우게 했죠.
 
 079. CAL: He let me fill in the blank.
     칼: 빈칸은 내가 채우게 했지.
@@ -258,7 +258,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 레버리지가 뭐예요? 데즈가 아래층에서 그 단어를 썼어요. 한국어로는 '약점'이라고 할 텐데. 정확히 그건 아니고요.
 
 082. DEZ: Something you hold over someone. A lever. You push a little, they move a lot. Victor thinks Tobias is his lever on Cal.
-    데즈: 누구한테 쥐고 있는 거. 지렛대. 조금만 밀어도 상대는 크게 움직이지. 빅터는 토비아스가 칼한테 쓸 지렛대라고 생각해.
+    데즈: 상대에 대해 쥐고 있는 거. 지렛대. 조금만 밀어도 상대는 크게 움직이지. 빅터는 토비아스가 칼한테 쓸 지렛대라고 생각해.
 
 083. GRACE: Tobias?
     그레이스: 토비아스요?
@@ -288,7 +288,7 @@
     토비아스: 뉴스에 나오는 그 사람. 흰머리.
 
 092. CAL: Yes. He didn't threaten you. Not in words. But he wanted me to think about you. And I am.
-    칼: 응. 너를 협박하진 않았어. 말로는. 근데 내가 너를 생각하길 원했어. 그리고 생각하고 있어.
+    칼: 응. 너를 협박하진 않았어. 말로는. 근데 내가 너를 떠올리길 바랐어. 실제로 그러고 있고.
 
 093. TOBIAS: Cal. How old am I?
     토비아스: 칼. 나 몇 살이야?
@@ -309,19 +309,19 @@
     칼: 맞아. 몰라.
 
 099. TOBIAS: Here's what I know. Last year, my daughter asked why Daddy walks funny. I said, "I fell." She's six. She believed me. I hated myself.
-    토비아스: 내가 아는 건 이거야. 작년에 딸이 아빠는 왜 이상하게 걷냐고 물었어. "넘어졌어"라고 했지. 여섯 살이야. 믿더라. 내가 싫었어.
+    토비아스: 내가 아는 건 이거야. 작년에 딸이 아빠는 왜 이상하게 걷냐고 물었어. "넘어졌어"라고 했지. 여섯 살이야. 믿더라. 그런 내가 너무 싫었어.
 
 100. CAL: Tobias.
     칼: 토비아스.
 
 101. TOBIAS: I'm not hiding anymore. Let him publish the photo. Let him say my name. I'll say it louder. I'll call the Tribune myself. I'll say Kerrigan did it, and I'll say Cal Brennan kept me alive.
-    토비아스: 더 이상 안 숨어. 그 사진 공개하라고 해. 내 이름도 말하라고 하고. 내가 더 크게 말할 거야. 트리뷴에 내가 직접 전화할 거야. 케리건이 그랬다고 말하고, 칼 브레넌이 날 살려 뒀다고 말할 거야.
+    토비아스: 더 이상 안 숨어. 그 사진 공개하라고 해. 내 이름도 말하라고 하고. 내가 더 크게 말할 거야. 트리뷴에 내가 직접 전화할 거야. 케리건이 그랬다고 말하고, 칼 브레넌 덕분에 살아남았다고 말할 거야.
 
 102. CAL: You don't have to.
     칼: 안 해도 돼.
 
 103. TOBIAS: I know I don't have to. That's why it counts. Talk to your lawyer. I'll talk to mine. I have one now. My wife made me.
-    토비아스: 안 해도 되는 거 알아. 그래서 의미가 있는 거야. 네 변호사랑 얘기해. 난 내 변호사랑 할게. 이제 있어. 아내가 만들라고 해서.
+    토비아스: 안 해도 되는 거 알아. 그래서 의미가 있는 거야. 네 변호사랑 얘기해. 난 내 변호사랑 할게. 이제 생겼어. 아내가 구하라고 해서.
 
 104. CAL: Smart wife.
     칼: 똑똑한 아내네.
@@ -357,7 +357,7 @@
     로사: 뭘 실어?
 
 115. GRACE: That the head of Halvorsen came to us, on tape, with a three-million-dollar contract that bans writing about him. From his sailing friend's company. That's news. People should know what he does when he's scared.
-    그레이스: 핼버슨 대표가 녹음된 채로 우리한테 와서, 자기에 대해 쓰는 걸 금지하는 300만 달러 계약서를 내밀었다는 거. 요트 친구 회사에서 나온 걸로. 그건 뉴스예요. 그 사람이 겁먹으면 뭘 하는지 사람들이 알아야 해요.
+    그레이스: 핼버슨 대표가 직접 찾아와서, 녹음이 되는 자리에서, 자기에 대해 쓰는 걸 금지하는 300만 달러 계약서를 내밀었다는 거. 요트 친구 회사에서 나온 걸로. 그건 뉴스예요. 그 사람이 겁먹으면 뭘 하는지 사람들이 알아야 해요.
 
 116. ROSA: And the photo?
     로사: 그리고 사진은?
@@ -387,7 +387,7 @@
     로사: 네 첫 번째네.
 
 125. GRACE: Not my first story. My first alone at the top. Priya said she'd rather be second. She says first is where the lawsuits go.
-    그레이스: 첫 기사는 아니에요. 처음으로 맨 위에 혼자. 프리야는 두 번째가 낫대요. 첫 번째로 소송이 간다고요.
+    그레이스: 첫 기사는 아니에요. 맨 위에 내 이름만 단 게 처음이에요. 프리야는 두 번째가 낫대요. 소송은 첫 번째 이름으로 간다고요.
 
 126. ROSA: Priya is wise. Grace. One more thing. Everyone has a price. Victor is right about that.
     로사: 프리야가 현명하네. 그레이스. 하나 더. 누구에게나 값이 있어. 빅터 말은 맞아.
@@ -402,7 +402,7 @@
     그레이스: 그럼 로사는요?
 
 130. ROSA: Mine? To hear you say "Hit it" one day. Without me in the room.
-    로사: 나? 언젠가 네가 "올려"라고 하는 걸 듣는 거. 내가 그 방에 없이.
+    로사: 나? 언젠가 네가 "올려"라고 하는 걸 듣는 거. 내가 그 방에 없어도.
 
 131. PRIYA: Six a.m. It's up. "Man Identified as Halvorsen Fixer Is Listed in Federal Filing as Firm's 'Director of Special Projects.'" Grace Yoon. Priya Raman.
     프리야: 오전 6시. 올라갔어요. "핼버슨 해결사로 지목된 남자, 연방 신고서에 회사 '특수 프로젝트 책임자'로 등재." 그레이스 윤. 프리야 라만.
@@ -422,8 +422,8 @@
 136. MRS. OH: It was his first one in my building. That's the only one that counts.
     미세스 오: 내 건물에서 첫 번째였지. 그것만 쳐.
 
-137. PRIYA: Halvorsen answered. Four forty-nine. One minute before Grace's deadline. Do you want to hear it?
-    프리야: 핼버슨이 답했어요. 4시 49분. 그레이스 마감 1분 전. 들을래요?
+137. PRIYA: Halvorsen answered. Four fifty-nine. One minute before Grace's deadline. Do you want to hear it?
+    프리야: 핼버슨이 답했어요. 4시 59분. 그레이스 마감 1분 전. 들을래요?
 
 138. GRACE: Read it.
     그레이스: 읽어 줘요.
@@ -459,7 +459,7 @@
     미세스 오: 그럼 우산을 사면 돼. 그레이스. 집에 가. 칼. 너도. 데즈. 문 잠가. 불은 켜 둘게. 7번 기계.
 
 149. CAL: Mrs. Oh. Thank you. For the building.
-    칼: 미세스 오. 고마워요. 건물 안 판 거.
+    칼: 미세스 오. 고마워요. 건물 안 팔아 주셔서요.
 
 150. MRS. OH: I didn't do it for you. I did it for my husband. He hated men with silk shirts.
     미세스 오: 너 때문에 한 거 아니야. 남편 때문에 했지. 실크 셔츠 입은 남자를 싫어했거든.

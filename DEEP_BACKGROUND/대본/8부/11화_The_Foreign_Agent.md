@@ -15,19 +15,19 @@
 ## 대본
 
 001. TAMMY: Dez! You're early. Pizza isn't until noon.
-    태미: 데즈! 일찍 왔네. 피자는 정오나 돼야 와.
+    태미: 데즈! 일찍 왔네요. 피자는 정오나 돼야 와요.
 
 002. DEZ: Tammy. I came to say I can't come back. After today. I'm sorry. You've been good to me.
     데즈: 태미. 다시 못 온다고 말하러 왔어요. 오늘 이후로. 미안해요. 잘해 주셨는데.
 
 003. TAMMY: Oh no. Is everything okay?
-    태미: 아, 저런. 별일 없는 거지?
+    태미: 아, 저런. 별일 없는 거죠?
 
 004. DEZ: Everything's okay. I just can't come back.
     데즈: 별일 없어요. 그냥 다시 못 와요.
 
 005. TAMMY: Well, you made four hundred and sixty calls. That's the most of any volunteer this month. Hammer's going to miss you.
-    태미: 그래도 460통 걸었잖아. 이번 달 자원봉사자 중에 제일 많이. 해머가 보고 싶어 할 거야.
+    태미: 그래도 460통 걸었잖아요. 이번 달 자원봉사자 중에 제일 많이요. 해머가 보고 싶어 할 거예요.
 
 006. GARRETT: Dez. Got a minute? Back room.
     개럿: 데즈. 잠깐 시간 돼요? 뒷방으로.
@@ -51,7 +51,7 @@
     개럿: 우릴 염탐했군요.
 
 013. DEZ: I made four hundred and sixty honest phone calls for your candidate. I didn't take a single paper. I didn't take a single photo. You asked who I am. I told you. Goodbye.
-    데즈: 당신 후보를 위해 정직한 전화 460통을 걸었어요. 종이 한 장 안 가져갔어요. 사진 한 장 안 찍었고요. 내가 누구냐고 물었죠. 말했어요. 안녕히.
+    데즈: 당신 후보를 위해 정직한 전화 460통을 걸었어요. 종이 한 장 안 가져갔어요. 사진 한 장 안 찍었고요. 내가 누구냐고 물었죠. 말했어요. 그럼 이만.
 
 014. GARRETT: Did Paige talk to you?
     개럿: 페이지가 당신이랑 얘기했어요?
@@ -60,19 +60,19 @@
     데즈: 이 사무실의 누구에 대해서도 얘기 안 할 거예요. 당신한테도. 누구한테도. 이름 하나도.
 
 016. TAMMY: Dez? You're a reporter?
-    태미: 데즈? 기자였어?
+    태미: 데즈? 기자였어요?
 
 017. DEZ: I am, Tammy. And the calls were real. Every one. The lady with the grandson's wedding. She's voting.
     데즈: 맞아요, 태미. 그리고 전화는 진짜였어요. 하나하나 다. 손자 결혼식 얘기한 아주머니. 투표하신대요.
 
 018. TAMMY: I don't know whether to be angry or to give you a slice of pizza for the road.
-    태미: 화를 내야 할지 가는 길에 먹으라고 피자 한 조각을 줘야 할지 모르겠네.
+    태미: 화를 내야 할지 가는 길에 먹으라고 피자 한 조각을 줘야 할지 모르겠네요.
 
 019. DEZ: It's eight a.m. There's no pizza yet.
     데즈: 아침 8시예요. 아직 피자 없어요.
 
 020. TAMMY: Then go. Before Garrett calls someone.
-    태미: 그럼 가. 개럿이 누구한테 전화하기 전에.
+    태미: 그럼 가요. 개럿이 누구한테 전화하기 전에.
 
 021. GRACE: Dez. You're out?
     그레이스: 데즈. 나왔어요?
@@ -93,7 +93,7 @@
     데즈: 봄. 그리고 그레이스. 네가 자랑스러워. 날 보내 준 것도. 제때 빼 준 것도.
 
 027. HUGH: Hugh Brannigan. I've done employment law in Harrisburg for thirty years. Paige called me because she read that your lawyer gives out three names. I was name number two.
-    휴: 휴 브래니건입니다. 해리스버그에서 30년 동안 고용법을 했어요. 페이지가 전화했어요. 당신들 변호사가 이름 세 개를 준다는 걸 읽었대요. 내가 두 번째 이름이었어요.
+    휴: 휴 브래니건입니다. 해리스버그에서 30년 동안 고용법 변호를 해 왔어요. 페이지가 전화했어요. 당신들 변호사가 이름 세 개를 준다는 걸 읽었대요. 내가 두 번째 이름이었어요.
 
 028. GWEN: Thank you, Mr. Brannigan. I'm on the phone. Gwen.
     그웬: 감사합니다, 브래니건 씨. 전화로 연결된 그웬이에요.
@@ -195,7 +195,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "외국 본인"이 뭐예요? 법 문단마다 나와요.
 
 061. GWEN: The foreign person, company, government, or party you're working for. The boss behind you. The "principal." The agent works for the principal.
-    그웬: 당신이 위해 일하는 외국 개인, 회사, 정부, 정당. 당신 뒤에 있는 상사. "본인." 대리인은 본인을 위해 일하죠.
+    그웬: 대리인이 그를 위해 일하는 외국 개인, 회사, 정부, 정당이요. 뒤에 있는 윗선. "본인." 대리인은 본인을 위해 일하죠.
 
 062. GRACE: So if Ridgeline works for a foreign principal on American politics—
     그레이스: 그러니까 리지라인이 미국 정치에 관해 외국 본인을 위해 일한다면—
@@ -258,7 +258,7 @@
     로사: 그레이스. 다 말해. 3분 안에. 간호사가 시계 보고 있어.
 
 082. GRACE: Dez is out. Safe. Paige quit and went to the FEC. The screenshot is real. From C.M. at Ridgeline. Copied to a Moscow agency on the Treasury sanctions list for election interference. Ridgeline isn't registered as a foreign agent. Halvorsen is. For a Gulf ministry.
-    그레이스: 데즈는 나왔어요. 안전해요. 페이지는 그만두고 연방선거관리위원회에 갔어요. 스크린숏은 진짜예요. 리지라인의 C.M.이 보낸 거. 선거 개입으로 재무부 제재 명단에 오른 모스크바 회사를 참조에 넣었고요. 리지라인은 외국 대리인으로 등록 안 했어요. 핼버슨은 했고요. 걸프 부처 때문에.
+    그레이스: 데즈는 나왔어요. 안전해요. 페이지는 그만두고 연방선거관리위원회에 갔어요. 스크린숏은 진짜예요. 리지라인의 C.M.이 보낸 거. 선거 개입으로 재무부 제재 명단에 오른 모스크바 회사를 참조에 넣었고요. 리지라인은 외국 대리인으로 등록 안 했어요. 핼버슨은 했고요. 걸프 국가 부처 일로요.
 
 083. ROSA: Breathe, Grace.
     로사: 숨 쉬어, 그레이스.
@@ -303,7 +303,7 @@
     그레이스: 데즈한테 갈비 해 줬어요. 여섯 시간 걸렸어요.
 
 097. ROSA: Save me some. For when I can eat again.
-    로사: 나도 좀 남겨 줘. 다시 먹을 수 있을 때를 위해.
+    로사: 나도 좀 남겨 줘. 다시 먹을 수 있게 되면 먹게.
 
 098. MRS. OH: I already froze some. Labeled. "Rosa. After the second artery."
     미세스 오: 벌써 얼려 놨어. 이름표 붙여서. "로사. 두 번째 동맥 이후."
@@ -363,7 +363,7 @@
     프리야: 특정 카운티에서 한 후보를 안 찍을 것 같은 사람들 명단. 데이터 브로커 프로필이랑 합치면. 이름, 주소, 가계도.
 
 117. JORDAN: That's a lot of power in one list.
-    조던: 명단 하나에 힘이 엄청 많네요.
+    조던: 명단 하나에 엄청난 힘이 실리네요.
 
 118. GWEN: Don't guess. Wait.
     그웬: 짐작하지 마요. 기다려요.
@@ -372,10 +372,10 @@
     미세스 오: 그레이스. 사무실 전화. 아래층. 여자야. "TV에 나온 젊은 기자"를 찾아.
 
 120. GRACE: Me?
-    그레이스: 나요?
+    그레이스: 저요?
 
 121. MRS. OH: She said she's from Pennsylvania. She sounds tired. And angry. Good angry.
-    미세스 오: 펜실베이니아에서 왔대. 지쳐 보여. 그리고 화났어. 좋은 쪽으로 화난.
+    미세스 오: 펜실베이니아에서 왔대. 목소리가 지쳐 있어. 그리고 화났어. 좋은 쪽으로 화난.
 
 122. GRACE: Hello? This is Grace Yoon.
     그레이스: 여보세요? 그레이스 윤입니다.
@@ -408,7 +408,7 @@
     페그: TV에서 봤어요. "저희를 믿어 달라고 하지 않는 거예요"라고 했잖아요. 올해 TV에서 들은 첫 정직한 말이었어요. 그리고 명단 맨 아래에 작은 글씨로 데이터가 어디서 왔는지 적힌 줄이 있어요.
 
 132. GRACE: What does it say?
-    그레이스: 뭐라고 써 있어요?
+    그레이스: 뭐라고 적혀 있어요?
 
 133. PEG: "Data sources: commercial consumer profiles; voter contact records; analysis by Ridgeline Advisory."
     페그: "데이터 출처: 상업용 소비자 프로필, 유권자 접촉 기록, 리지라인 어드바이저리 분석."

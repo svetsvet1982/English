@@ -69,7 +69,7 @@
     팔로마: 멈춰요. "다른 남자로 식별한 뒤." 아니에요. 앱이 식별한 게 아니에요. 앱이 실수를 했고, 요원이 그걸 믿은 거예요. 서로 다른 두 가지예요.
 
 019. CAL: You're right. "After an agent's phone app wrongly matched him to another man, and the agent did not verify the documents he presented."
-    칼: 맞아요. "요원의 휴대폰 앱이 그를 다른 남자와 잘못 일치시켰고, 요원은 그가 제시한 서류를 확인하지 않은 뒤."
+    칼: 맞아요. "요원의 휴대폰 앱이 그를 다른 남자와 잘못 일치시키고, 요원이 그가 제시한 서류를 확인하지 않은 뒤."
 
 020. PALOMA: Better. Keep going.
     팔로마: 낫네요. 계속해요.
@@ -114,7 +114,7 @@
     그레이스: 프루잇 씨. 하나 더요. 야간 간호사 건에 두 번째 취재원이 필요해요. 스털링이 7월에 두 번째 야간 간호사를 감원했다는 거요. 그거에 대해 아시는 거 있어요?
 
 034. MS. PRUITT: Grace, I'm HR. I processed the layoff. July ninth. "Position eliminated. Budget." I typed the letter myself. And I cried in my car for twenty minutes.
-    프루잇 씨: 그레이스, 난 인사 담당이에요. 그 해고를 내가 처리했어요. 7월 9일. "직위 폐지. 예산." 편지를 내가 직접 쳤어요. 그리고 차 안에서 20분 동안 울었어요.
+    프루잇 씨: 그레이스, 난 인사 담당이에요. 그 해고를 내가 처리했어요. 7월 9일. "직위 폐지. 예산." 통지서를 내가 직접 타이핑했어요. 그리고 차 안에서 20분 동안 울었어요.
 
 035. GRACE: On the record?
     그레이스: 실명으로요?
@@ -186,10 +186,10 @@
     로사: 아무도요, 미세스 오. 맹세해요.
 
 058. RUBEN: I invited myself. I'm sorry. I drove from McAllen. Twenty-six hours. Paloma made me stop twice.
-    루벤: 제가 저 스스로를 초대했어요. 죄송해요. 맥앨런에서 운전해 왔어요. 스물여섯 시간. 팔로마가 두 번 쉬게 했어요.
+    루벤: 초대도 안 받고 왔어요. 죄송해요. 맥앨런에서 운전해 왔어요. 스물여섯 시간. 팔로마가 두 번 쉬게 했어요.
 
 059. PALOMA: Three times. He's lying. He doesn't count the bathroom.
-    팔로마: 세 번이요. 거짓말하는 거예요. 화장실은 안 세요.
+    팔로마: 세 번이요. 거짓말하는 거예요. 화장실 들른 건 안 세거든요.
 
 060. GRACE: Rubén! You're wearing a suit!
     그레이스: 루벤! 정장 입었네요!
@@ -201,13 +201,13 @@
     세뇨라 알바라도: 그리고 난 우드브리지에서 왔어요. 버스로요. 타말레 들고. 미세스 오, 미안해요. 여기가 당신 부엌인 거 알아요.
 
 063. MRS. OH: Today it's everybody's kitchen. Put them next to my kimbap. Tamales and kimbap. Same idea. Rice inside something.
-    미세스 오: 오늘은 다들 부엌이야. 내 김밥 옆에 놔. 타말레랑 김밥. 같은 생각이야. 뭔가 안에 밥이 들어 있는 거.
+    미세스 오: 오늘은 모두의 부엌이야. 내 김밥 옆에 놔. 타말레랑 김밥. 원리는 같아. 뭔가 안에 밥이 들어 있는 거.
 
 064. SENORA ALVARADO: Tamales are corn.
     세뇨라 알바라도: 타말레는 옥수수예요.
 
 065. MRS. OH: Corn, rice. Same idea.
-    미세스 오: 옥수수든 쌀이든. 같은 생각이야.
+    미세스 오: 옥수수든 쌀이든. 원리는 같아.
 
 066. ELI: Rosa. I'm at the bottom of the stairs. I'm not coming up. I know the rule. I just wanted to say Mrs. Oh's TV is on, and I'll watch from the laundromat.
     일라이: 로사. 나 계단 아래야. 안 올라갈게. 규칙 알아. 그냥 미세스 오 텔레비전 켜 놨으니까 빨래방에서 볼 거라고 말하고 싶었어.
@@ -222,7 +222,7 @@
     후아나: 여보세요? 로사 부인? 저희 보여요?
 
 070. ROSA: We can see you, Juana. And who's that?
-    로사: 보여요, 후아나. 그리고 그건 누구예요?
+    로사: 보여요, 후아나. 그리고 옆엔 누구예요?
 
 071. LITTLE ROSA: It's me! Rosa! Hi, Old Rosa! Hi, big man with no hair!
     어린 로사: 저예요! 로사! 안녕, 늙은 로사 아줌마! 안녕, 머리 없는 큰 아저씨!
@@ -285,7 +285,7 @@
     세뇨라 알바라도: 제가 마테오 엄마예요. 츠울 부인. 여기 있어요. 들었어요. 고마워요.
 
 091. JUANA: You're his mother? Your son stayed with my husband all night. Talking about football. Through a wall.
-    후아나: 그 엄마세요? 아드님이 밤새 우리 남편 곁에 있어 줬어요. 축구 얘기를 하면서요. 벽 너머로요.
+    후아나: 마테오 어머니세요? 아드님이 밤새 우리 남편 곁에 있어 줬어요. 축구 얘기를 하면서요. 벽 너머로요.
 
 092. SENORA ALVARADO: He told me. He said Efraín was a terrible goalkeeper.
     세뇨라 알바라도: 들었어요. 에프라인이 형편없는 골키퍼였대요.
@@ -303,7 +303,7 @@
     로사: 다들. 발행하기 전에 하고 싶은 게 있어. 한 번도 해 본 적 없는 거야. 이름들을 소리 내서 읽고 싶어. 한 사람씩 하나. 여기, 이 방에서. 세상이 읽기 전에.
 
 097. GWEN: I'll go first if nobody else wants to.
-    그웬: 다들 망설이면 내가 먼저 할게요.
+    그웬: 아무도 안 나서면 제가 먼저 할게요.
 
 098. ROSA: Go ahead, Gwen.
     로사: 해요, 그웬.
@@ -420,7 +420,7 @@
     데즈: 점호.
 
 136. RUBEN: That's all. Semper fi. Wrong branch. I know.
-    루벤: 그게 다예요. 셈퍼 파이. 군이 틀렸죠. 알아요.
+    루벤: 그게 다예요. 셈퍼 파이. 군대는 틀렸죠. 알아요.
 
 137. MRS. OH: Eat. Everyone. One kimbap and one tamale. Before the button. You eat first. Then truth.
     미세스 오: 먹어. 다들. 김밥 하나랑 타말레 하나. 버튼 누르기 전에. 먼저 먹어. 진실은 그다음.

@@ -36,16 +36,16 @@
     프루잇 씨: 당신 서류는 다른 사람들 서류랑 같이 서랍에 들어가요. 당신을 위해 거짓말은 안 할 거예요. 상사가 직접 물으면 당신이 쓴 대로 말할 거예요. 당신이랑 같은 규칙이죠.
 
 008. GRACE: That's fair.
-    그레이스: 공정하네요.
+    그레이스: 그게 맞죠.
 
 009. MS. PRUITT: And Grace. One more thing. I'm not doing this for your newsroom. I'm doing it because I've filed papers in that building for nine years, and I'm tired of being the only one who reads them.
-    프루잇 씨: 그리고 그레이스. 하나 더. 당신 언론사를 위해 이러는 거 아니에요. 9년 동안 그 건물에서 서류를 정리했는데, 그걸 읽는 사람이 나 혼자인 게 지쳐서 그래요.
+    프루잇 씨: 그리고 그레이스. 하나 더. 당신 언론사를 위해 이러는 거 아니에요. 9년 동안 그 건물에서 서류를 정리했는데, 그걸 읽는 사람이 나 혼자라는 게 지긋지긋해서 그래요.
 
 010. GRACE: I'll read them.
     그레이스: 제가 읽을게요.
 
 011. MS. PRUITT: I know you will. That's what scares me a little.
-    프루잇 씨: 알아요. 그게 조금 무서운 거예요.
+    프루잇 씨: 알아요. 그래서 조금 무섭기도 해요.
 
 012. MRS. GONZALEZ: Grace! Dinner! Enchiladas. The pastor says you're too thin.
     곤살레스 부인: 그레이스! 저녁이야! 엔칠라다. 목사님이 너 너무 말랐대.
@@ -102,7 +102,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "입소"가 정확히 뭐예요? "구금 등록"이랑 같은 거예요?
 
 030. YOLANDA: Almost. Booking is the police word. Intake is ours. It's when a person stops being a person outside and becomes a number inside. Name, date, country, reason.
-    욜란다: 거의. 구금 등록은 경찰 말이고, 입소는 우리 말이야. 사람이 바깥의 사람이길 그만두고 안의 번호가 되는 순간이지. 이름, 날짜, 국적, 사유.
+    욜란다: 거의. 구금 등록은 경찰 말이고, 입소는 우리 말이야. 바깥에선 사람이던 게 안에선 번호가 되는 순간이지. 이름, 날짜, 국적, 사유.
 
 031. GRACE: Reason?
     그레이스: 사유요?
@@ -198,7 +198,7 @@
     칼: 9시.
 
 062. YOLANDA: After lunch, releases. Same thing. Scan, check, green folder. Releases are happier. Mostly.
-    욜란다: 점심 먹고 나면 석방 서류. 똑같아. 스캔, 확인, 초록 폴더. 석방 서류는 더 기분 좋아. 대체로.
+    욜란다: 점심 먹고 나면 석방 서류. 똑같아. 스캔, 확인, 초록 폴더. 석방 서류는 좀 나아. 대체로.
 
 063. GRACE: "Release reason: Removed to Guatemala." "Release reason: Bond posted." "Release reason: Biometric match — resolved."
     그레이스: "석방 사유: 과테말라로 추방." "석방 사유: 보석금 납부." "석방 사유: 생체 인식 일치 — 해결됨."
@@ -348,7 +348,7 @@
     그레이스: 나야. 수요일. 엔칠라다. 곤살레스 부인 거. 치즈가 너무 많아.
 
 112. CAL: There's no such thing as too much cheese.
-    칼: 치즈가 너무 많다는 건 없어.
+    칼: 치즈는 많을수록 좋은 거야.
 
 113. GRACE: That's not boring. You're not supposed to say things that aren't boring.
     그레이스: 그건 지루하지 않잖아요. 지루하지 않은 말 하면 안 되잖아요.
@@ -366,7 +366,7 @@
     그레이스: 숫자만요. 이름은 하나 빼고 없어요. 10월 입소 상자: 이백열한 장. 서른일곱 장이 "현장 일치 — VF." 그중 열아홉 장이 "이전 기록: 없음."
 
 118. CAL: Nineteen people matched to nobody.
-    칼: 아무하고도 안 맞는 사람 열아홉 명.
+    칼: 아무도 아닌 사람하고 일치된 열아홉 명.
 
 119. GRACE: October releases: nine say "Biometric match — resolved." Shortest stay, six days. Longest, twenty-two.
     그레이스: 10월 석방 서류: 아홉 장이 "생체 인식 일치 — 해결됨." 가장 짧은 게 엿새. 가장 긴 게 스무이틀.
@@ -459,10 +459,10 @@
     빅 얼: 알아. 난 7시까지 근무야. 프루잇이 그러던데 그 질문에 정직하게 답했다며. 서류에서. 여기선 드문 일이야.
 
 149. GRACE: She told you?
-    그레이스: 그분이 말했어요?
+    그레이스: 그분이 말씀하셨어요?
 
 150. BIG EARL: Pruitt and I go back thirty years. She tells me everything. So I'll tell you one thing. Do your job. Read your labels. And don't stay late. Not ever. Not after dark.
-    빅 얼: 프루잇이랑 난 30년 알고 지냈어. 나한텐 다 말해. 그러니 나도 하나 말해 주지. 네 일 해. 라벨 읽고. 그리고 늦게까지 남지 마. 절대로. 해 진 뒤엔.
+    빅 얼: 프루잇이랑 난 30년 알고 지냈어. 나한텐 뭐든 얘기하지. 그러니 나도 하나 말해 주지. 맡은 일만 해. 라벨 읽고. 그리고 늦게까지 남지 마. 절대로. 해 진 뒤엔.
 
 ---
 

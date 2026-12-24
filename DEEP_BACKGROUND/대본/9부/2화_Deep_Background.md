@@ -54,10 +54,10 @@
     그레이스: 말하기 전에 합의할 것. 나중이 아니라. 말해 놓고 "그거 오프 더 레코드였어요"라고 할 순 없어요.
 
 014. ROSA: Good. You're ready to be annoying about it.
-    로사: 좋아. 그거에 대해 짜증 나게 굴 준비가 됐네.
+    로사: 좋아. 이제 그걸로 깐깐하게 굴 준비가 됐네.
 
 015. GWEN: Here's what I wrote for her. One page. Six rules. Cal, read it so you know it by heart.
-    그웬: 그 사람한테 줄 거 썼어요. 한 장. 규칙 여섯. 칼, 외우게 읽어 봐요.
+    그웬: 그 사람한테 줄 거 썼어요. 한 장. 규칙 여섯. 칼, 외울 수 있게 읽어 봐요.
 
 016. CAL: "One. Everything you tell us is deep background unless you agree otherwise in writing. Two. We will never reveal your name, your role, or anything that could identify you."
     칼: "하나. 서면으로 다르게 합의하지 않는 한 말씀하시는 모든 건 딥 백그라운드다. 둘. 당신의 이름, 역할, 또는 당신을 식별할 수 있는 어떤 것도 절대 밝히지 않는다."
@@ -78,7 +78,7 @@
     칼: "우리 자유"요?
 
 022. GWEN: Pilgrim said someone will ask you her name under oath. If you refuse, you could go to jail. Promising to protect her is promising that. Read the page again with that in mind.
-    그웬: 필그림이 누가 선서한 상태로 당신한테 그 사람 이름을 물을 거라고 했잖아요. 거절하면 감옥에 갈 수도 있어요. 그 사람을 보호하겠다고 약속하는 건 그걸 약속하는 거예요. 그 생각을 하면서 다시 읽어 봐요.
+    그웬: 필그림이 그랬잖아요. 누군가 당신한테 선서를 시켜 놓고 그 사람 이름을 물을 거라고. 거절하면 감옥에 갈 수도 있어요. 그 사람을 보호하겠다고 약속하는 건 그걸 약속하는 거예요. 그 생각을 하면서 다시 읽어 봐요.
 
 023. CAL: I've read it.
     칼: 읽었어요.
@@ -87,7 +87,7 @@
     그웬: 그래서요?
 
 025. CAL: And I'll sign it.
-    칼: 그리고 서명할 거예요.
+    칼: 서명할 거예요.
 
 026. PRIYA: Before you go. Check number two. Halvorsen's website from 2008. The old version. Saved by an internet archive. Public. "Our Team." Two people.
     프리야: 가기 전에. 두 번째 확인. 2008년 핼버슨 웹사이트. 옛날 버전. 인터넷 보관소에 저장된 거. 공개. "우리 팀." 두 사람.
@@ -114,13 +114,13 @@
     베라: 좋아요. 못 두는 사람은 척을 안 하죠. 앉아요. 흰색, 검은색?
 
 034. CAL: White.
-    칼: 흰색요.
+    칼: 흰색이요.
 
 035. VERA: Of course. Reporters always want to move first. Gwen. Your rules.
     베라: 당연하죠. 기자들은 늘 먼저 두고 싶어 하죠. 그웬. 규칙.
 
 036. GWEN: One page. Read it slowly. Ask anything.
-    그웬: 한 장이에요. 천천히 읽어요. 뭐든 물어보세요.
+    그웬: 한 장이에요. 천천히 읽어 보세요. 뭐든 물어보시고요.
 
 037. VERA: Number three. "We will not print anything only because you said it." Good. That protects me too. If everything you print comes from documents, Victor can't prove it came from me.
     베라: 3번. "당신이 말했다는 이유만으로 아무것도 싣지 않는다." 좋아요. 그게 나도 보호해요. 실리는 게 다 문서에서 나온 거면, 빅터는 그게 나한테서 나왔다는 걸 증명 못 하니까요.
@@ -186,7 +186,7 @@
     칼: 미스터 D.
 
 058. VERA: In London, some people call him that. His name is Dunning. Arthur Dunning.
-    베라: 런던에선 어떤 사람들이 그렇게 부르죠. 이름은 더닝이에요. 아서 더닝.
+    베라: 런던에선 그렇게 부르는 사람들도 있죠. 이름은 더닝이에요. 아서 더닝.
 
 059. CAL: Dunning.
     칼: 더닝.
@@ -197,8 +197,8 @@
 061. GWEN: Deep background. Remember. We can't print that Arthur Dunning is Mr. D because you said so.
     그웬: 딥 백그라운드. 기억해요. 당신이 그렇게 말했다고 아서 더닝이 미스터 D라고 실을 순 없어요.
 
-062. VERA: I know. Bernard Tuck has seen his face. Eli has heard his voice. Your Dez sat across a street from him. Find a way to put those together. Without me.
-    베라: 알아요. 버나드 턱은 그 사람 얼굴을 봤어요. 일라이는 목소리를 들었고요. 당신들 데즈는 길 건너에서 그 사람을 봤고요. 나 없이 그걸 맞춰 볼 방법을 찾아요.
+062. VERA: I know. Bernard Tuck has seen his face. Eli has heard his voice. Your Dez sat across the street from him. Find a way to put those together. Without me.
+    베라: 알아요. 버나드 턱은 그 사람 얼굴을 봤어요. 일라이는 목소리를 들었고요. 당신들 데즈는 길 건너편에 그 사람이랑 마주 앉아 있었고요. 나 없이 그걸 맞춰 볼 방법을 찾아요.
 
 063. CAL: And Ray?
     칼: 그리고 레이는요?
@@ -222,7 +222,7 @@
     베라: 파란색. 파란색이라고 했어요. 빅터가 웃어서 기억해요. 그리고 난 왜 웃긴지 이해 못 했어요. 그러다 3월 13일에 오하이오 다리 위의 파란 포드에 대한 뉴스를 읽었어요.
 
 070. GWEN: Ms. Ainsley. I need to be very careful now. Are you saying Arthur Dunning caused Ray Dobbs's death?
-    그웬: 에인슬리 씨. 이제 아주 조심해야 해요. 아서 더닝이 레이 돕스의 죽음을 일으켰다는 말씀이세요?
+    그웬: 에인슬리 씨. 이제 아주 조심해야 해요. 아서 더닝 때문에 레이 돕스가 죽었다는 말씀이세요?
 
 071. VERA: No. I'm saying what I heard. And what I wrote down that night. I don't know what happened on the bridge. I wasn't there. I never asked. That's my crime. I never asked.
     베라: 아니요. 들은 걸 말하는 거예요. 그리고 그날 밤 적은 걸요. 다리에서 무슨 일이 있었는지 몰라요. 거기 없었으니까요. 한 번도 안 물었어요. 그게 내 죄예요. 한 번도 안 물었다는 거.
@@ -240,22 +240,22 @@
     베라: 전부요. 51년 치 일기. 은행 금고에. 집 말고. 빅터가 우리 집에 와 본 적이 있거든요.
 
 076. GWEN: A diary is a contemporaneous note. Written the same night. It's evidence. Strong evidence. But it's your evidence. Only a prosecutor can turn it into a case.
-    그웬: 일기는 동시대 메모예요. 그날 밤 쓴 거니까요. 증거예요. 강한 증거. 근데 당신 증거예요. 그걸 사건으로 만드는 건 검사만 할 수 있어요.
+    그웬: 일기는 당시에 바로 쓴 기록이에요. 그날 밤 쓴 거니까요. 증거예요. 강한 증거. 근데 당신 증거예요. 그걸 사건으로 만드는 건 검사만 할 수 있어요.
 
 077. VERA: I know. That's the next part. Not today.
     베라: 알아요. 그게 다음 부분이에요. 오늘은 아니고요.
 
-078. CAL: Ms. Ainsley. Ray's sheriff says "inconclusive." The brake line. Mike Marsh saw something in a box of work orders from March 2027. He told his wife, "It wasn't the weather."
+078. CAL: Ms. Ainsley. The sheriff on Ray's case says "inconclusive." The brake line. Mike Marsh saw something in a box of work orders from March 2027. He told his wife, "It wasn't the weather."
     칼: 에인슬리 씨. 레이 사건 보안관실은 "결론 불가"래요. 브레이크 라인. 마이크 마시가 2027년 3월 작업 지시서 상자에서 뭔가를 봤어요. 아내한테 "날씨 때문이 아니었어"라고 했대요.
 
 079. VERA: Then you already have a door. I'm only showing you that it's a door.
     베라: 그럼 이미 문이 하나 있네요. 난 그게 문이라는 걸 보여 줄 뿐이에요.
 
 080. GWEN: Cal. Stop. Not one more word about Ohio today. We'll go too fast. And going too fast is how people get hurt.
-    그웬: 칼. 멈춰요. 오늘은 오하이오 얘기 더는 한 마디도 안 돼요. 너무 빨리 가게 돼요. 너무 빨리 가는 게 사람들이 다치는 방식이에요.
+    그웬: 칼. 멈춰요. 오늘은 오하이오 얘기 더는 한 마디도 안 돼요. 너무 빨리 가게 돼요. 너무 서두르면 사람이 다쳐요.
 
 081. VERA: She's right. You have the look. I've seen it on Victor. The look of someone who's finally close.
-    베라: 그 사람 말이 맞아요. 당신 그 표정 하고 있어요. 빅터한테서 본 적 있어요. 마침내 가까워진 사람의 표정.
+    베라: 그 사람 말이 맞아요. 지금 딱 그 표정이에요. 빅터한테서 본 적 있어요. 마침내 가까워진 사람의 표정.
 
 082. CAL: I'm not Victor.
     칼: 난 빅터가 아니에요.
@@ -291,7 +291,7 @@
     그레이스: 일곱이요? 여섯 개 썼잖아요.
 
 093. GWEN: She wrote the seventh. In her own handwriting. I'm not going to read it to you. It's between her and us.
-    그웬: 일곱 번째는 그 사람이 썼어요. 자기 손글씨로. 그건 안 읽어 줄 거예요. 그 사람이랑 우리 사이의 거니까.
+    그웬: 일곱 번째는 그 사람이 썼어요. 자기 손글씨로. 그건 안 읽어 줄 거예요. 그 사람이랑 우리 사이 일이니까.
 
 094. GRACE: Is it bad?
     그레이스: 나쁜 거예요?
@@ -309,10 +309,10 @@
     그레이스: 누구 사진이요?
 
 099. CAL: Many. Not one. If you show one face, he'll say yes to please you. Show twelve. Let him choose. Or not choose.
-    칼: 여럿. 하나 말고. 얼굴 하나만 보여 주면 너 기쁘게 하려고 맞다고 할 거야. 열두 개 보여 줘. 고르게 해. 아니면 안 고르게 하든지.
+    칼: 여럿. 하나 말고. 얼굴 하나만 보여 주면 너 기쁘게 하려고 맞다고 할 거야. 열두 장 보여 줘. 고르게 해. 아니면 안 고르게 하든지.
 
 100. GWEN: That's how the police do it. A photo lineup. It's the only fair way.
-    그웬: 경찰이 그렇게 해요. 사진 대질. 유일하게 공정한 방법이에요.
+    그웬: 경찰이 그렇게 해요. 사진 식별 절차. 유일하게 공정한 방법이에요.
 
 101. CAL: Priya. Every public trace of a man named Arthur Dunning. British. Born in the 1970s. Companies. Directorships. Anything.
     칼: 프리야. 아서 더닝이라는 남자의 공개된 흔적 전부. 영국인. 1970년대생. 회사들. 이사직. 뭐든.
@@ -342,7 +342,7 @@
     그웬: 알겠어요. 당신 없이는 아무것도 안 들려줄게요.
 
 110. ELI: Cal. Do you have a voice? A recording? Of him?
-    일라이: 칼. 목소리 있어요? 녹음이요? 그 사람?
+    일라이: 칼. 목소리 있어요? 녹음이요? 그 사람 거?
 
 111. CAL: Not yet.
     칼: 아직은.
@@ -399,7 +399,7 @@
     미세스 오: 가만히가 아니야. 화난 거지. 화난 건 가만히 있는 게 아니야. 먹어.
 
 129. GRACE: Cal. Clara texted back. Bernard says yes. He'll look at twelve photos. On Monday. With Clara's lawyer present. He says, "Tell Cal I'm good with faces. I worked at a school for thirty-eight years. I never forgot a troublemaker."
-    그레이스: 칼. 클라라가 답장했어요. 버나드가 좋대요. 사진 열두 장 볼 거래요. 월요일에. 클라라 변호사 입회하에. "칼한테 내가 얼굴 잘 기억한다고 전해 줘요. 학교에서 38년 일했어요. 말썽꾸러기는 절대 안 잊어요"래요.
+    그레이스: 칼. 클라라가 답장했어요. 버나드가 좋대요. 사진 열두 장 볼 거래요. 월요일에. 클라라 변호사 입회하에. "칼한테 내가 얼굴 잘 기억한다고 전해 줘요. 학교에서 38년 일했어요. 말썽꾸러기는 한 번도 안 잊었어요"래요.
 
 130. CAL: A school caretaker. Thirty-eight years.
     칼: 학교 관리인. 38년.
@@ -447,7 +447,7 @@
     그레이스: 감옥에 가야 한다고 해도요?
 
 145. CAL: Grace. Every source we've ever had trusted us because of one thing. That we keep our promises. If I break one, I break all of them. Mei. Imani. Paige. Vesna. Joy.
-    칼: 그레이스. 우리가 가졌던 모든 취재원은 한 가지 때문에 우릴 믿었어. 우리가 약속을 지킨다는 거. 하나를 깨면 전부 깨는 거야. 메이. 이마니. 페이지. 베스나. 조이.
+    칼: 그레이스. 지금까지 우리 취재원들은 다 한 가지 때문에 우릴 믿었어. 우리가 약속을 지킨다는 거. 하나를 깨면 전부 깨는 거야. 메이. 이마니. 페이지. 베스나. 조이.
 
 146. GRACE: Lily?
     그레이스: 릴리는요?
@@ -478,8 +478,8 @@
 - **Ask Ray Dobbs.** — 레이 돕스에게 물어봐라 (047)
 - **Problems on bad roads solve themselves.** — 나쁜 길 위의 문제는 저절로 해결된다 (067)
 - **That's my crime. I never asked.** — 그게 내 죄다, 한 번도 묻지 않았다 (071)
-- **Going too fast is how people get hurt.** — 너무 빨리 가는 게 사람이 다치는 방식이다 (080)
-- **a photo lineup** — 사진 대질(여러 장 중 고르게 하기) (099, 100)
+- **Going too fast is how people get hurt.** — 너무 서두르면 사람이 다친다 (080)
+- **a photo lineup** — 사진 식별 절차(여러 장 중 고르게 하기) (099, 100)
 - **You don't leave anyone on the road.** — 길 위에 아무도 두고 오지 않는다 (121)
 - **If I break one, I break all of them.** — 하나를 깨면 전부 깨는 것이다 (145)
 

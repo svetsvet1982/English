@@ -36,7 +36,7 @@
     칼: 재킷 챙겼어?
 
 008. DEZ: I'm wearing the ugliest jacket in Ohio. Eli would be proud.
-    데즈: 오하이오에서 제일 못생긴 재킷 입고 있어. 일라이가 자랑스러워하겠다.
+    데즈: 오하이오에서 제일 못생긴 재킷 입고 있어. 일라이가 보면 뿌듯해하겠다.
 
 009. CAL: Don't be a hero tonight. Just learn the place. Who works there, where the doors are, when people come and go.
     칼: 오늘 밤엔 영웅 되지 마. 그냥 장소만 익혀. 누가 일하는지, 문이 어디 있는지, 사람들이 언제 드나드는지.
@@ -348,7 +348,7 @@
     데즈: 어디로 가는데요?
 
 112. MARISOL: Ha. That's above your pay grade and mine. Excuse me, I have to write something down before I forget. My boss hates it when the times are wrong.
-    마리솔: 하. 그건 당신이나 내 월급 수준으론 알 수 없는 거예요. 실례할게요, 잊어버리기 전에 뭐 좀 적어야 해서요. 시간이 틀리면 상사가 엄청 싫어하거든요.
+    마리솔: 하. 그건 당신이나 나 같은 월급쟁이가 알 일이 아니에요. 실례할게요, 잊어버리기 전에 뭐 좀 적어야 해서요. 시간이 틀리면 상사가 엄청 싫어하거든요.
 
 113. DEZ: You write it by hand? In a building full of computers?
     데즈: 손으로 쓰세요? 컴퓨터로 가득 찬 건물에서요?
@@ -360,7 +360,7 @@
     데즈: 그렇군요.
 
 116. MARISOL: It doesn't make sense at all, but it's what they pay me for. Good night, Desmond. Walk carefully. The ice by the drain doesn't melt. Well, it never freezes. It's the warm water. It makes the ground weird.
-    마리솔: 전혀 그렇지 않은데, 그게 내가 돈 받는 일이에요. 잘 자요, 데즈먼드. 조심해서 걸어요. 배수구 옆 얼음은 안 녹아요. 아니, 아예 안 얼어요. 따뜻한 물 때문에요. 땅이 이상해져요.
+    마리솔: 말이 될 리가 없죠. 그래도 그걸로 돈 받으니까요. 잘 자요, 데즈먼드. 조심해서 걸어요. 배수구 옆 얼음은 안 녹아요. 아니, 아예 안 얼어요. 따뜻한 물 때문에요. 땅이 이상해져요.
 
 117. DEZ: Thanks for the heads-up.
     데즈: 알려 주셔서 감사합니다.
@@ -399,7 +399,7 @@
     데즈: 물어보세요.
 
 129. VINCE: You're over-qualified for this. Way over. Guys like you get jobs at the airport or the courthouse. Why are you out here in the cornfields making seventeen an hour?
-    빈스: 넌 이 일엔 너무 과분해. 한참이나. 너 같은 사람들은 공항이나 법원에 취직하거든. 왜 옥수수밭 한가운데서 시급 17달러 받고 있어?
+    빈스: 넌 이 일 하기엔 너무 아까운 사람이야. 한참이나. 너 같은 사람들은 공항이나 법원에 취직하거든. 왜 옥수수밭 한가운데서 시급 17달러 받고 있어?
 
 130. DEZ: Divorce. Three years ago. I needed to be somewhere nobody knew me for a while.
     데즈: 이혼이요. 3년 전에. 한동안 아무도 날 모르는 데 있고 싶었어요.
@@ -411,7 +411,7 @@
     데즈: 개는 늘 행복하죠.
 
 133. VINCE: Mine isn't that smart. Okay. Go do your six o'clock loop, then go home and sleep. And Turner, a word of advice? Boyle's nervous about that reporter. Really nervous. When he's nervous, he looks for someone to blame. Don't be that someone.
-    빈스: 우리 개는 그렇게 똑똑하진 않아서. 좋아. 6시 순찰 돌고, 집에 가서 자. 그리고 터너, 충고 하나 할까? 보일이 그 기자 때문에 신경이 곤두서 있어. 진짜로. 그 사람은 불안하면 탓할 사람을 찾아. 네가 그 사람이 되지 마.
+    빈스: 우리 개는 그렇게 똑똑하진 않아서. 좋아. 6시 순찰 돌고, 집에 가서 자. 그리고 터너, 충고 하나 할까? 보일이 그 기자 때문에 신경이 곤두서 있어. 진짜로. 그 사람은 불안하면 탓할 사람을 찾아. 그 대상이 네가 되면 안 돼.
 
 134. DEZ: I'll keep a low profile.
     데즈: 조용히 지내겠습니다.
@@ -447,7 +447,7 @@
     로니: 넌 모든 걸 보느라 바빴지. 문들. 발전기들. 마리솔의 클립보드. P동에서 멈추는 거 봤어. P동에선 아무도 안 멈춰.
 
 145. DEZ: She surprised me. I didn't want to scare her.
-    데즈: 그분이 절 놀래켜서요. 겁주고 싶지 않았어요.
+    데즈: 그분이 절 놀라게 해서요. 저도 겁주고 싶지 않았고요.
 
 146. LONNIE: Uh-huh. Look, I don't care what you are. I'm sixty-three, and I need seventeen dollars an hour. I said that already.
     로니: 그래, 그래. 이봐, 네가 뭔지는 상관 안 해. 난 예순셋이고 시급 17달러가 필요해. 아까 말했지.

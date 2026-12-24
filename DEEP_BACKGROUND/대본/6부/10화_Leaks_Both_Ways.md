@@ -29,14 +29,14 @@
 005. MEI: He said, "Enjoy your pho, Mei." That's all. Then he hung up.
     메이: "포 맛있게 먹어요, 메이." 그게 다예요. 그리고 끊었어요.
 
-006. GRACE: Your pho. He knew where you are. He knew what you're eating. On a Saturday.
-    그레이스: 포요. 당신이 어디 있는지 알았네요. 뭘 먹는지도요. 토요일에.
+006. GRACE: Your pho. He knows where you are. He knows what you're eating. On a Saturday.
+    그레이스: 포요. 당신이 어디 있는지 알고 있네요. 뭘 먹는지도요. 토요일에.
 
 007. MEI: I didn't tell anyone where I was going today. Not my mother. Not my brother. Only Rafael. And you.
     메이: 오늘 어디 가는지 아무한테도 말 안 했어요. 엄마한테도. 오빠한테도. 라파엘한테만요. 그리고 당신들한테.
 
 008. RAFAEL: Rafael Quintero. Mei's lawyer. Mr. Brennan, Ms. Yoon. I picked her up at home. I drove. I watched the mirror the whole way. Nobody was behind us that I could see. And I've done this for twenty years.
-    라파엘: 라파엘 킨테로. 메이의 변호사입니다. 브레넌 씨, 윤 씨. 내가 집에서 태웠어요. 운전했고요. 오는 내내 거울을 봤어요. 내가 보기엔 아무도 뒤에 없었어요. 그리고 난 이 일을 20년 했어요.
+    라파엘: 라파엘 킨테로. 메이의 변호사입니다. 브레넌 씨, 윤 씨. 내가 집에서 태웠어요. 운전했고요. 오는 내내 백미러를 봤어요. 내가 보기엔 아무도 뒤에 없었어요. 그리고 난 이 일을 20년 했어요.
 
 009. CAL: Mei, are you okay to stay? Or do you want to leave?
     칼: 메이, 계속 있어도 괜찮아요? 아니면 나가고 싶어요?
@@ -45,7 +45,7 @@
     메이: 있고 싶어요. 그게 이상한 부분이에요. 나가면 그 사람이 이기는 거잖아요. 속삭이지 않고 점심 먹으려고 왔어요. 속삭이지 않고 점심 먹을 거예요.
 
 011. GRACE: Then here. Mrs. Oh made this for you. She said, "Tell Mei a full stomach thinks badly, so eat only one roll."
-    그레이스: 그럼 이거요. 미세스 오가 당신 주려고 만들었어요. "메이한테 배가 부르면 생각이 나빠진다고, 그러니까 한 줄만 먹으라고 해"라고 하셨어요.
+    그레이스: 그럼 이거요. 미세스 오가 당신 주려고 만들었어요. "메이한테 배부르면 생각을 잘못한다고, 그러니까 한 줄만 먹으라고 해"라고 하셨어요.
 
 012. MEI: That's what my father used to say.
     메이: 그거 우리 아빠가 하던 말인데.
@@ -165,7 +165,7 @@
     그레이스: 두 줄 먹었어요.
 
 051. CAL: Good. She'll think badly tonight. That's okay. She needs to think.
-    칼: 잘했네. 오늘 밤 생각이 나빠지겠지. 괜찮아. 생각을 해야 하니까.
+    칼: 잘했네. 오늘 밤엔 생각을 좀 잘못하겠지. 괜찮아. 생각은 해야 하니까.
 
 052. GRACE: Cal. It's Lauren, isn't it?
     그레이스: 칼. 로렌이죠, 그렇죠?
@@ -234,7 +234,7 @@
     로렌: 그건 변호사 사무실도 알았잖아요.
 
 074. CAL: Yes. I gave you that one. I didn't write it on the wall. I kept it in my head. But yesterday, the lawyer's office didn't know. Two times. Both times, you were the door.
-    칼: 네. 그건 당신 편을 들어 줬어요. 벽에도 안 적었어요. 머릿속에만 뒀죠. 근데 어제는 변호사 사무실이 몰랐어요. 두 번. 두 번 다 당신이 문이었어요.
+    칼: 네. 그건 넘어가 줬어요. 벽에도 안 적었어요. 머릿속에만 뒀죠. 근데 어제는 변호사 사무실이 몰랐어요. 두 번. 두 번 다 당신이 문이었어요.
 
 075. GWEN: Lauren. Before you answer. I want to say one thing as your friend, not as Cal's lawyer. We've known each other for eleven years. If you tell me you didn't, I'll believe you. But I'll also need to know who else held the key.
     그웬: 로렌. 대답하기 전에. 칼의 변호사가 아니라 친구로서 한마디 할게요. 우리 안 지 11년이에요. 안 했다고 하면 믿을게요. 근데 열쇠를 누가 또 쥐고 있었는지도 알아야겠어요.
@@ -273,7 +273,7 @@
     로렌: 셋째 줄은 안전을 위해 시간과 장소래요. 안전이란 누군가 거기 있어야 한다는 뜻이에요. 난 거기 있을 수 없고요. 그래서 파트너한테 말했어요. 파트너가 그러라고 있는 거잖아요.
 
 087. CAL: You told me, "Need to know." You promised only when he had to be there.
-    칼: "알아야 할 필요"라고 했잖아요. 꼭 그 사람이 있어야 할 때만이라고 약속했잖아요.
+    칼: "알아야 할 때만"이라고 했잖아요. 꼭 그 사람이 있어야 할 때만이라고 약속했잖아요.
 
 088. LAUREN: He had to be there! Both times! That was the point!
     로렌: 그 사람이 있어야 했어요! 두 번 다! 그게 요점이었어요!
@@ -357,10 +357,10 @@
     그웬: 그리고 칼이 틀렸다면, 다른 누군가가 그걸 로스처럼 보이게 만드는 데 아주 능하다는 거고요.
 
 115. LAUREN: Either way, I have a problem.
-    로렌: 어느 쪽이든 내가 문제네요.
+    로렌: 어느 쪽이든 나한테 문제가 생긴 거네요.
 
 116. GWEN: Either way, we have a problem. Mei is in Miami tonight. Her boss knows where she eats.
-    그웬: 어느 쪽이든 우리 문제예요. 메이는 오늘 밤 마이애미에 있어요. 상사가 그 사람 어디서 밥 먹는지 알고요.
+    그웬: 어느 쪽이든 우리 모두의 문제예요. 메이는 오늘 밤 마이애미에 있어요. 상사가 그 사람 어디서 밥 먹는지 알고요.
 
 117. LAUREN: Then the rules change. Starting now. Gwen, don't send me anything. Not the time. Not the place. Not the city.
     로렌: 그럼 규칙을 바꿔요. 지금부터. 그웬, 나한테 아무것도 보내지 마요. 시간도. 장소도. 도시도.
@@ -393,7 +393,7 @@
     칼: 농담 아니에요.
 
 127. LAUREN: I believe you. That's the worst part. Then I'll prove it. One way or the other.
-    로렌: 믿어요. 그게 제일 최악이에요. 그럼 내가 증명할게요. 어느 쪽이든.
+    로렌: 믿어요. 그게 최악이에요. 그럼 내가 증명할게요. 어느 쪽이든.
 
 128. GRACE: She left without her coat.
     그레이스: 코트도 안 입고 갔어요.
@@ -444,7 +444,7 @@
     그레이스: 무서웠대요. 두 줄이 필요했어요.
 
 144. MRS. OH: Then two was right. What's wrong? Your voice is thin.
-    미세스 오: 그럼 두 줄이 맞았네. 무슨 일이야? 목소리가 얇아.
+    미세스 오: 그럼 두 줄이 맞았네. 무슨 일이야? 목소리에 힘이 없네.
 
 145. GRACE: Someone we trusted told someone else. Maybe. We don't know yet.
     그레이스: 우리가 믿은 사람이 다른 사람한테 말했어요. 아마도요. 아직 몰라요.
@@ -459,7 +459,7 @@
     미세스 오: 아는 순간. 짐작 말고. 아는 거. 들릴 거야. 이제 자.
 
 149. GRACE: Thank you, Mrs. Oh. Good night.
-    그레이스: 고마워요, 미세스 오. 잘 자요.
+    그레이스: 고마워요, 미세스 오. 안녕히 주무세요.
 
 150. MRS. OH: And tell Cal to sleep too. I can hear him walking on my ceiling from here.
     미세스 오: 그리고 칼한테도 자라고 해. 여기서도 내 천장 위를 걸어 다니는 소리가 들려.

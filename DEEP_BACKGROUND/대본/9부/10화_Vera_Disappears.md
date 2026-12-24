@@ -57,7 +57,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 안에 뭐가 있을 것 같아요?
 
 015. GWEN: I don't know. That's the point of a sealed envelope. I've held it for seven weeks. I've never held it up to the light. I wanted to. Every night.
-    그웬: 몰라요. 그게 봉인된 봉투의 요점이죠. 7주 동안 갖고 있었어요. 불빛에 비춰 본 적도 없어요. 그러고 싶었죠. 매일 밤.
+    그웬: 몰라요. 봉인된 봉투니까요. 7주 동안 갖고 있었어요. 불빛에 비춰 본 적도 없어요. 그러고 싶었죠. 매일 밤.
 
 016. DEZ: Gwen. Why did you call Grace? Not Rosa?
     데즈: 그웬. 왜 그레이스를 불렀어? 로사가 아니라?
@@ -69,7 +69,7 @@
     그레이스: 그러니까 내가 정해요.
 
 019. GWEN: You decide. I advise. Dez does whatever Dez does.
-    그웬: 당신이 정해요. 난 조언하고요. 데즈는 데즈가 하는 거 하고.
+    그웬: 당신이 정해요. 난 조언하고요. 데즈는 늘 하던 대로 하고.
 
 020. GRACE: Okay.
     그레이스: 알겠어요.
@@ -78,7 +78,7 @@
     그레이스: 좋아요. 이렇게 해요.
 
 022. GRACE: First. Nobody panics. We don't know anything yet. A woman missed a chess game. That's all we know. Everything else is a story we're telling ourselves.
-    그레이스: 첫째. 아무도 당황하지 않아요. 아직 아무것도 몰라요. 한 여자가 체스 약속을 빠졌어요. 아는 건 그게 다예요. 나머지는 전부 우리가 스스로한테 하는 이야기예요.
+    그레이스: 첫째. 아무도 당황하지 않아요. 아직 아무것도 몰라요. 한 여자가 체스 약속을 빠졌어요. 아는 건 그게 다예요. 나머지는 전부 우리가 지어내는 이야기예요.
 
 023. DEZ: Good.
     데즈: 좋아.
@@ -204,7 +204,7 @@
     데즈: 다른 말은 안 했어요?
 
 064. FARRELL: She said, "If a tall man with a Southern accent comes, and he's kind, give him tea. If anyone else comes asking, you haven't seen me." Are you a tall man with a Southern accent?
-    패럴: "남부 억양 쓰는 키 큰 남자가 오면, 친절하면 차를 줘요. 다른 누가 와서 물으면 날 못 본 거예요"라고 했어요. 당신이 남부 억양 쓰는 키 큰 남자예요?
+    패럴: "남부 억양 쓰는 키 큰 남자가 와서 친절하게 굴면 차를 대접해 줘요. 다른 누가 와서 물으면 날 못 본 거예요"라고 했어요. 당신이 남부 억양 쓰는 키 큰 남자예요?
 
 065. DEZ: I'm from Baltimore, ma'am.
     데즈: 전 볼티모어 출신이에요, 부인.
@@ -222,7 +222,7 @@
     데즈: 뭐라고 했어요?
 
 070. FARRELL: I said I hadn't seen her. He looked past me. Into my apartment. Like I was in the way. Then he left the flowers on her mat. They're still there. I didn't want to touch them.
-    패럴: 못 봤다고 했죠. 그 사람이 날 지나쳐 봤어요. 우리 집 안을. 내가 방해되는 것처럼. 그러고 꽃을 그 사람 매트에 두고 갔어요. 아직 거기 있어요. 만지기 싫었어요.
+    패럴: 못 봤다고 했죠. 그 사람이 날 지나쳐 봤어요. 우리 집 안을. 내가 거치적거린다는 듯이. 그러고 꽃을 베라네 현관 매트에 두고 갔어요. 아직 거기 있어요. 만지기 싫었어요.
 
 071. GRACE: Dez.
     그레이스: 데즈.
@@ -234,7 +234,7 @@
     패럴: 그 사람 알아요?
 
 074. GRACE: We know of him. Mrs. Farrell. If he comes back, don't open the door. Call the police. And call this number. It's our lawyer. Her name is Gwen.
-    그레이스: 아는 사람이긴 해요. 패럴 부인. 그 사람이 다시 오면 문 열지 마세요. 경찰에 전화하시고요. 그리고 이 번호로 전화하세요. 우리 변호사예요. 이름은 그웬이에요.
+    그레이스: 직접 아는 건 아니고, 들어서 알아요. 패럴 부인. 그 사람이 다시 오면 문 열지 마세요. 경찰에 전화하시고요. 그리고 이 번호로 전화하세요. 우리 변호사예요. 이름은 그웬이에요.
 
 075. FARRELL: Is Vera in trouble?
     패럴: 베라가 곤경에 처했어요?
@@ -275,8 +275,8 @@
 087. GRACE: Now. What does it mean?
     그레이스: 이제. 그게 무슨 뜻이에요?
 
-088. PRIYA: She knew something was coming. She planned two weeks. She packed light. She went with a woman who carries a briefcase. That sounds like a lawyer.
-    프리야: 뭔가 올 걸 알았어요. 2주를 계획했고요. 짐을 가볍게 쌌어요. 서류 가방 든 여자랑 갔고요. 변호사 같아요.
+088. PRIYA: She knew something was coming. She planned for two weeks. She packed light. She went with a woman who carries a briefcase. That sounds like a lawyer.
+    프리야: 뭔가 닥칠 걸 알았어요. 2주를 내다보고 계획했고요. 짐을 가볍게 쌌어요. 서류 가방 든 여자랑 갔고요. 변호사 같아요.
 
 089. DEZ: She went one day before Dunning came. One day.
     데즈: 더닝이 오기 하루 전에 갔어. 하루.
@@ -333,7 +333,7 @@
     그레이스: 복도에서 경찰에 전화했죠. 차 마시기 전에.
 
 107. ROSA: Good. Then you made the right call. And if you made the wrong one, you made it for the right reason. That's all any of us can do.
-    로사: 좋아. 그럼 옳은 판단을 한 거야. 그리고 틀렸다 해도 옳은 이유로 한 거고. 우리 누구든 할 수 있는 건 그게 다야.
+    로사: 좋아. 그럼 옳은 판단을 한 거야. 그리고 틀렸다 해도 옳은 이유로 한 거고. 누구든 할 수 있는 건 그게 다야.
 
 108. GRACE: Rosa. Did you ever lose a source? For real?
     그레이스: 로사. 취재원을 잃어 본 적 있어요? 진짜로?
@@ -366,7 +366,7 @@
     칼: 릴리예요?
 
 118. GWEN: No. Lily is fine. Lily gave her English teacher a lecture on Justice Stewart. It's our friend. From the chess table. She didn't come on Thursday.
-    그웬: 아니요. 릴리는 괜찮아요. 영어 선생님한테 스튜어트 대법관 강의를 했대요. 우리 친구예요. 체스 탁자의. 목요일에 안 왔어요.
+    그웬: 아니요. 릴리는 괜찮아요. 영어 선생님한테 스튜어트 대법관 강의를 했대요. 우리 친구 얘기예요. 체스 탁자에서 만나는. 목요일에 안 왔어요.
 
 119. CAL: What?
     칼: 뭐라고요?
@@ -405,7 +405,7 @@
     그웬: 그런 것 같아요. 로사도 그렇게 생각하고요. 당신은 어떻게 생각해요?
 
 131. CAL: I think she did exactly what I'd have done. Except slower. And better.
-    칼: 내가 했을 거랑 똑같이 한 것 같아요. 더 느리게. 그리고 더 잘.
+    칼: 내가 했을 거랑 똑같이 한 것 같아요. 다만 더 느리게. 그리고 더 잘.
 
 132. GWEN: Then stay in the chair. And keep the keys in your pocket.
     그웬: 그럼 의자에 앉아 있어요. 그리고 열쇠는 주머니에 넣어 둬요.
@@ -414,7 +414,7 @@
     칼: 그웬. 하나만. 데즈한테 전해요. 꽃. 버리지 말라고. 만지지 말라고. 경찰한테 거기 있다고만 말하라고. 이유는 말고. 그냥 어떤 남자가 두고 갔다고.
 
 134. GWEN: Dez already did. At noon. The neighbor called it in herself. "A strange man left flowers for my neighbor who's away." The police took them. It's on paper now.
-    그웬: 데즈가 벌써 했어요. 정오에. 이웃이 직접 신고했어요. "멀리 간 이웃한테 낯선 남자가 꽃을 두고 갔어요." 경찰이 가져갔어요. 이제 종이에 남았어요.
+    그웬: 데즈가 벌써 했어요. 정오에. 이웃이 직접 신고했어요. "멀리 간 이웃한테 낯선 남자가 꽃을 두고 갔어요." 경찰이 가져갔어요. 이제 기록으로 남았어요.
 
 135. CAL: On paper.
     칼: 종이에.
@@ -441,7 +441,7 @@
     데즈: 읽어 봐.
 
 143. GWEN: "Gwen. I'm safe. I wasn't taken. I chose. I'm with people who keep promises on paper. Don't look for me. Don't open the envelope. It isn't the second Thursday."
-    그웬: "그웬. 난 안전해요. 끌려간 게 아니에요. 내가 선택했어요. 종이에 약속을 지키는 사람들과 있어요. 날 찾지 마요. 봉투 열지 마요. 아직 두 번째 목요일 아니에요."
+    그웬: "그웬. 난 안전해요. 끌려간 게 아니에요. 내가 선택했어요. 약속을 종이로 지키는 사람들과 있어요. 날 찾지 마요. 봉투 열지 마요. 아직 두 번째 목요일 아니에요."
 
 144. GRACE: She chose.
     그레이스: 선택했대요.
@@ -456,7 +456,7 @@
     그웬: 그리고 두 번째 장이 있어요. 글이 아니라. 체스 기보. 한 판. 모든 수가 적혀 있어요. 그 사람 속기로.
 
 148. GRACE: Wait, can I ask something? Is it a real game? Or is it a message?
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 진짜 체스 판이에요? 아니면 메시지예요?
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 진짜 둔 판이에요? 아니면 메시지예요?
 
 149. DEZ: With her? Both.
     데즈: 그 사람이라면? 둘 다.
@@ -469,7 +469,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **Here's what we do.** — 이렇게 하자(지휘의 첫마디) (021)
-- **Everything else is a story we're telling ourselves.** — 나머지는 우리가 스스로에게 하는 이야기 (022)
+- **Everything else is a story we're telling ourselves.** — 나머지는 우리가 스스로 지어내는 이야기 (022)
 - **a sealed envelope** — 봉인된 봉투 (010–015)
 - **She wrote the rule. We keep it.** — 그 사람이 규칙을 썼으니 우리가 지킨다 (024)
 - **a wellness check** — (경찰의) 안부 확인 요청 (031–034)

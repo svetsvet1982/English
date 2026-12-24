@@ -117,7 +117,7 @@
     로사: 네.
 
 035. MRS. OH: Stupid. Very stupid people. Okay. Come. I show you upstairs. Watch the third step. It's loose. Mr. Feldman fell down two times. He sued me once. He lost.
-    미세스 오: 바보야. 아주 바보 같은 사람들이네. 좋아. 와. 위층 보여 줄게. 세 번째 계단 조심해. 헐거워. 펠드먼 씨가 두 번 넘어졌어. 한 번은 날 고소했지. 졌어.
+    미세스 오: 바보들. 아주 바보 같은 사람들이네. 좋아. 와. 위층 보여 줄게. 세 번째 계단 조심해. 헐거워. 펠드먼 씨가 두 번 넘어졌어. 한 번은 날 고소했지. 졌어.
 
 036. CAL: It's bigger than I expected. And it has windows. Rosa, we've never had windows. We've worked in a basement for eleven years.
     칼: 생각보다 크네요. 그리고 창문도 있어요. 로사, 우린 창문이 있어 본 적이 없잖아. 11년 동안 지하에서 일했는데.
@@ -135,7 +135,7 @@
     칼: 남편분이요?
 
 041. MRS. OH: Passed away. Eight years. He built this building with me. Every brick. I live on the third floor. Upstairs from you. So no parties.
-    미세스 오: 돌아가셨어. 8년. 나랑 같이 이 건물을 지었지. 벽돌 하나하나. 난 3층에 살아. 당신들 위층. 그러니까 파티는 안 돼.
+    미세스 오: 돌아가셨어. 8년 됐어. 나랑 같이 이 건물을 지었지. 벽돌 하나하나. 난 3층에 살아. 당신들 위층. 그러니까 파티는 안 돼.
 
 042. ROSA: No parties. I promise. How much is the rent?
     로사: 파티 안 해요. 약속해요. 월세는 얼마예요?
@@ -213,7 +213,7 @@
     데즈: 그거.
 
 067. MRS. OH: I told you. I told everybody. Third step.
-    미세스 오: 말했잖아. 다들한테 말했잖아. 세 번째 계단.
+    미세스 오: 말했잖아. 모두한테 말했잖아. 세 번째 계단.
 
 068. ELI: I'm okay. The desk is okay. My pride is not okay.
     일라이: 괜찮아. 책상도 괜찮아. 내 자존심이 안 괜찮아.
@@ -258,7 +258,7 @@
     프리야: 어디 가셨어?
 
 082. GRACE: Upstairs. To her apartment. She was very fast for seventy.
-    그레이스: 위층에요. 자기 집에. 일흔 치고 엄청 빠르시네요.
+    그레이스: 위층에요. 댁으로요. 일흔 치고 엄청 빠르시네요.
 
 083. MRS. OH: Here. My old rice box. From Korea. 1985. Metal. Very heavy. It kept bugs out for thirty years. It can keep spies out too.
     미세스 오: 여기. 내 옛날 쌀통. 한국에서 가져온 거. 1985년. 쇠로 된 거. 아주 무거워. 30년 동안 벌레를 막았어. 스파이도 막을 수 있을 거야.
@@ -270,10 +270,10 @@
     일라이: 미세스 오, 완벽해요. 옛날 상자보다 나아요. 다들 폰은 쌀통에.
 
 086. ROSA: It doesn't sound the same, Eli. "Phones in the rice box" sounds like something my grandmother would say before dinner.
-    로사: 느낌이 안 사, 일라이. "폰은 쌀통에"는 우리 할머니가 저녁 먹기 전에 할 법한 말 같아.
+    로사: 어감이 달라, 일라이. "폰은 쌀통에"는 우리 할머니가 저녁 먹기 전에 할 법한 말 같아.
 
 087. ELI: Phones in the box. The box is just a rice box now.
-    일라이: 폰은 상자에. 상자가 이제 쌀통일 뿐이야.
+    일라이: 폰은 상자에. 이제 그 상자가 쌀통인 것뿐이야.
 
 088. MRS. OH: And when you finish, I want it back at Christmas. I make rice cakes.
     미세스 오: 그리고 다 쓰면 크리스마스엔 돌려줘. 떡 만들어야 하니까.
@@ -311,7 +311,7 @@
 099. GRACE: Wait, can I ask something? What does tax-exempt mean for us?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 면세가 우리한테 무슨 뜻이에요?
 
-100. GWEN: It means we don't pay income tax on donations. And people who donate to us can subtract it from their own taxes. That makes them more likely to give.
+100. GWEN: It means we don't pay income tax on donations. And people who donate to us can deduct it from their own taxes. That makes them more likely to give.
     그웬: 기부금에 소득세를 안 낸다는 뜻이에요. 그리고 우리한테 기부하는 사람들은 그걸 자기 세금에서 공제받을 수 있어요. 그러면 더 기부하고 싶어지죠.
 
 101. CAL: How much do we have?
@@ -381,13 +381,13 @@
     그레이스: 뭐요?
 
 123. CAL: "Who told them about Dubai?" Two question marks.
-    칼: "누가 그들에게 두바이를 말했나?" 물음표 두 개.
+    칼: "누가 그들에게 두바이 얘기를 했나?" 물음표 두 개.
 
 124. ROSA: Cal.
     로사: 칼.
 
 125. CAL: It has to go on the wall, Rosa. Pilgrim said, "They knew you were in Dubai before you landed." The gray suit followed me on the first day. Before Nasser, before Vance, before Claire.
-    칼: 벽에 붙여야 해, 로사. 필그림이 "그들은 네가 착륙하기 전부터 네가 두바이에 있다는 걸 알았다"고 했어. 회색 정장은 첫날부터 날 따라왔고. 나세르보다, 밴스보다, 클레어보다 먼저.
+    칼: 벽에 붙여야 해, 로사. 필그림이 "그들은 네가 착륙하기도 전에 두바이에 온다는 걸 알았다"고 했어. 회색 정장은 첫날부터 날 따라왔고. 나세르보다, 밴스보다, 클레어보다 먼저.
 
 126. ROSA: Pilgrim is an anonymous phone number. We don't even know who Pilgrim is.
     로사: 필그림은 익명 전화번호야. 필그림이 누군지도 모르잖아.
@@ -398,7 +398,7 @@
 128. PRIYA: There's another explanation. The keylogger. Maybe they hacked something else. Our emails. Our phones.
     프리야: 다른 설명도 있어. 키로거. 다른 걸 해킹했을 수도 있잖아. 우리 이메일이나. 우리 폰을.
 
-129. ELI: Our phones are checked. I checked them in March, after Ohio. All of them. They were clean.
+129. ELI: Our phones were checked. I checked them in March, after Ohio. All of them. They were clean.
     일라이: 우리 폰은 점검했어. 3월에, 오하이오 이후에. 전부. 깨끗했어.
 
 130. DEZ: Then how did they know?
@@ -414,7 +414,7 @@
     일라이: 우리 생각보다 똑똑한 건지도 모르지.
 
 134. ROSA: Okay. Here's the rule. We don't accuse anyone of anything without paper. Not outsiders. Not each other. That question goes on the wall, Cal, and it stays a question until we have an answer.
-    로사: 좋아. 원칙을 말할게. 서류 없이 누구도 뭘로도 고발하지 않아. 외부 사람도. 우리끼리도. 그 질문은 벽에 붙여, 칼. 그리고 답이 나올 때까지 질문으로 남겨 둬.
+    로사: 좋아. 원칙을 말할게. 서류 없이는 누구도, 무엇으로도 고발하지 않아. 외부 사람도. 우리끼리도. 그 질문은 벽에 붙여, 칼. 그리고 답이 나올 때까지 질문으로 남겨 둬.
 
 135. CAL: Agreed.
     칼: 동의해.
@@ -438,7 +438,7 @@
     칼: 닉스 시그널. 누가 두바이 호텔에서 내 노트북에 키로거를 심었어. 그게 누구고 누가 돈을 대는지 알고 싶어.
 
 142. ROSA: That's not a story, Cal. That's revenge. And revenge makes bad journalism, because you stop asking whether you're wrong.
-    로사: 그건 기사가 아니야, 칼. 복수지. 그리고 복수는 나쁜 저널리즘을 만들어. 내가 틀렸는지 묻는 걸 멈추게 되니까.
+    로사: 그건 기사가 아니야, 칼. 복수지. 그리고 복수는 나쁜 저널리즘을 만들어. 자기가 틀렸을 수도 있다는 의심을 멈추게 되니까.
 
 143. CAL: It's a story if they did it to anyone else. And people who sell spyware never sell it only once.
     칼: 다른 사람한테도 그랬다면 기사지. 그리고 스파이웨어 파는 사람들은 절대 한 번만 팔지 않아.
@@ -453,7 +453,7 @@
     그레이스: 키샤예요. 키샤 홀러웨이. 펜윅에서 티나 씨가 가족들 모으는 걸 도와준 볼티모어 활동가요. 여보세요? 키샤?
 
 147. KEISHA: Grace? I'm sorry to call so late. I didn't know who else to call. Something's wrong with my phone.
-    키샤: 그레이스? 늦게 전화해서 미안해요. 누구한테 전화해야 할지 몰라서요. 내 폰이 이상해요.
+    키샤: 그레이스? 늦게 전화해서 미안해요. 누구한테 전화해야 할지 몰라서요. 제 폰이 이상해요.
 
 148. GRACE: What do you mean?
     그레이스: 무슨 말이에요?

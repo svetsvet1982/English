@@ -114,7 +114,7 @@
     프리야: 10주. 제대로 된 탐사 취재를. 그건 마감이 아니라 농담이야.
 
 034. ROSA: It's the joke we've got.
-    로사: 그게 우리가 가진 농담이야.
+    로사: 농담이라도 그게 우리한테 주어진 전부야.
 
 035. CAL: Okay. What's on the board right now? What do we actually have that's more than a rumor?
     칼: 좋아. 지금 벽에 뭐가 있지? 소문 이상인 게 실제로 뭐가 있어?
@@ -144,7 +144,7 @@
     로사: 지금도 대부분 아무것도 없지.
 
 044. ELI: Ouch.
-    일라이: 아야.
+    일라이: 아프겠다.
 
 045. CAL: Okay, here's what I want. Everybody goes through the tip line, the old voicemails, the mail, anything we've ignored since the holidays. Somewhere in that pile, there's a story someone's been trying to hand us.
     칼: 좋아, 이렇게 하자. 다들 제보 창구, 묵은 음성 메시지, 우편물, 연말 이후로 방치한 거 전부 다시 봐. 그 더미 어딘가에 누가 우리한테 건네려던 기사가 있어.
@@ -252,7 +252,7 @@
     칼: 그럼 단도직입적으로 여쭤보겠습니다. 저희가 큰 걸 찾았는데, 그게 중요한 누군가에게, 이사회 사람들과 친한 누군가에게 타격을 준다면, 그래도 실어 주시겠습니까?
 
 080. WHITMORE: That's a fair question.
-    휘트모어: 정당한 질문이군.
+    휘트모어: 타당한 질문이군.
 
 081. CAL: That's why I asked it.
     칼: 그래서 여쭌 겁니다.
@@ -270,7 +270,7 @@
     칼: 하나 더요. 출장이 필요하면, 누구를 몇 주씩 현장에 보내야 하면—
 
 086. WHITMORE: Spend what you need, within reason. Just bring receipts. And please, Cal, no more hotel minibars. I still haven't recovered from Houston.
-    휘트모어: 합리적인 선에서 필요한 만큼 쓰게. 영수증만 가져오고. 그리고 제발, 칼, 호텔 미니바는 그만. 휴스턴 일에서 아직도 회복 못 했어.
+    휘트모어: 합리적인 선에서 필요한 만큼 쓰게. 영수증만 가져오고. 그리고 제발, 칼, 호텔 미니바는 그만. 휴스턴 건은 아직도 충격이 안 가셨어.
 
 087. CAL: That was one night, and the source drank everything.
     칼: 하룻밤이었고, 다 마신 건 취재원이었어요.
@@ -348,10 +348,10 @@
     그레이스: 계약서 같아요. "비밀 유지 및 비공개 계약, 오하이오주 펜윅 타운과 주니퍼 디벨롭먼트 유한회사 간." 시장인 도널드 라일리랑 시의원 두 명이 서명했어요.
 
 112. PRIYA: A town signing an NDA with a company? That's weird. Towns are supposed to be public. That's kind of the whole idea of a town.
-    프리야: 타운이 회사랑 비밀유지계약을 맺었다고? 이상한데. 타운은 공개가 원칙이잖아. 그게 타운이라는 것의 존재 이유인데.
+    프리야: 타운이 회사랑 비밀유지계약을 맺었다고? 이상한데. 타운은 공개가 원칙이잖아. 타운이라는 게 원래 그런 거고.
 
 113. GRACE: Wait, can I ask something? Is that even legal? I thought a government couldn't keep secrets from the people it works for.
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그게 합법이긴 해요? 정부는 자기가 일해 주는 사람들한테 비밀을 가질 수 없는 줄 알았는데요.
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그게 합법이긴 해요? 정부는 자기가 위해 일하는 사람들한테 뭘 숨기면 안 되는 줄 알았는데요.
 
 114. CAL: Depends on the state, and on what's being kept secret. Companies say it protects trade secrets, like their technology or their prices. Sometimes that's true.
     칼: 주마다 다르고, 뭘 비밀로 하느냐에 따라 달라. 회사들은 기술이나 가격 같은 영업비밀을 보호하려는 거라고 하지. 가끔은 그게 사실이고.
@@ -396,7 +396,7 @@
     그레이스: 손으로 쓴 거예요. 누가 매주 뭔가를 잰 것 같아요. "우물 수심, 마시네 땅, 41피트." 그다음부터 내려가요. 38. 33. 12월엔 22고, 누가 밑줄을 두 번 그었어요.
 
 128. PRIYA: So somebody's well is dropping. Fast. That's almost half the water gone in nine months.
-    프리야: 누군가의 우물이 줄고 있네. 빠르게. 아홉 달 만에 물이 거의 반이 사라진 거야.
+    프리야: 누군가의 우물이 줄고 있네. 빠르게. 아홉 달 만에 물이 거의 절반이나 줄어든 거야.
 
 129. DEZ: Name on it?
     데즈: 이름은?
@@ -459,7 +459,7 @@
     칼: 웃을지도 모르는데, 아빠 지금 딱 그런 걸 취재하고 있어. 비밀 거래를 한 작은 마을. 내일 거기 가는데, 이번엔 매일 밤 전화할게, 릴.
 
 149. LILY: Okay. Just be careful. Mom says you always go too far. And bring me something from Ohio that isn't a parking ticket.
-    릴리: 알았어. 그냥 조심해. 엄마가 아빠는 항상 너무 멀리 간대. 그리고 오하이오에서 주차위반 딱지 말고 다른 거 사 와.
+    릴리: 알았어. 그냥 조심해. 엄마가 그러는데 아빠는 늘 너무 깊이 파고든대. 그리고 오하이오에서 주차위반 딱지 말고 다른 거 사 와.
 
 150. CAL: Deal. Goodnight, Lil. I love you.
     칼: 약속. 잘 자, 릴. 사랑해.

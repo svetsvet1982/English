@@ -33,7 +33,7 @@
     그웬: 부엌으로요. 차 끓일게요. 이번엔 마셔요.
 
 007. LAUREN: For three days I've done what I said I'd do. I investigated. I went to the people inside the Bureau whose job is to investigate agents. I can't tell you their names. I can tell you they listened.
-    로렌: 사흘 동안 하겠다고 한 걸 했어요. 수사했어요. 국 안에서 요원들을 조사하는 게 일인 사람들한테 갔어요. 이름은 말 못 해요. 들어 줬다는 건 말할 수 있어요.
+    로렌: 사흘 동안 하겠다고 한 걸 했어요. 수사했어요. FBI 안에서 요원들을 조사하는 게 일인 사람들한테 갔어요. 이름은 말 못 해요. 들어 줬다는 건 말할 수 있어요.
 
 008. CAL: And?
     칼: 그래서요?
@@ -48,10 +48,10 @@
     로렌: 시험해 보고 싶대요. 질문 하나에 답하는 시험이요. 내가 로스한테, 로스한테만 뭔가를 말하면 그게 다른 데로 가는가? 그걸 시험하려면 당신들 도움이 필요해요. 문자 한 통. 당신이 나한테. 존재하지 않는 주소로.
 
 012. GRACE: Wait, can I ask something? I'm sorry. I'm on the stairs too. Why does it have to come from Gwen?
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 죄송해요. 나도 계단에 있었어요. 왜 그웬한테서 와야 해요?
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 죄송해요. 나도 계단에 있어요. 왜 그웬한테서 와야 해요?
 
 013. GWEN: Grace. Of course you're on the stairs.
-    그웬: 그레이스. 당연히 계단에 있겠지.
+    그웬: 그레이스. 당연히 계단에 있겠죠.
 
 014. LAUREN: Because Ross knows Gwen texts me for line three. If a text comes from Gwen, he'll believe it's real. If I just make something up and tell him, he might smell it.
     로렌: 로스는 그웬이 셋째 줄 때문에 나한테 문자한다는 걸 알거든요. 그웬한테서 문자가 오면 진짜라고 믿을 거예요. 내가 그냥 지어내서 말하면 냄새를 맡을 수도 있고요.
@@ -84,7 +84,7 @@
     그웬: 그럼 차 마셔요. 그리고 코트 가져가요.
 
 024. LAUREN: I'll leave it. Then I'll have to come back.
-    로렌: 두고 갈게요. 그래야 다시 와야 하니까.
+    로렌: 두고 갈게요. 그래야 다시 올 핑계가 생기죠.
 
 025. ROSA: Let me say what I'm afraid of first. Then everyone can disagree. We don't work for the FBI.
     로사: 내가 뭘 두려워하는지부터 말할게. 그다음 다들 반대해도 돼. 우리는 FBI를 위해 일하지 않아.
@@ -126,7 +126,7 @@
     그레이스: 탄광 광부들의 작은 새처럼요. 새가 노래를 멈추면 공기에 독이 있는 거죠.
 
 038. PRIYA: Different canary. Same idea. Something small tells you something big.
-    프리야: 다른 카나리아인데. 같은 생각이에요. 작은 게 큰 걸 알려 주는 거.
+    프리야: 카나리아는 다르지만 원리는 같아요. 작은 게 큰 걸 알려 주는 거.
 
 039. ROSA: And after? If it works? Do we write about it?
     로사: 그리고 그다음은? 효과가 있으면? 그걸 기사로 써?
@@ -156,7 +156,7 @@
     로사: 길 건너편에서 커피 들고 지켜보고 싶잖아. 너 알아. 안 돼.
 
 048. CAL: That's fair.
-    칼: 공평하네요.
+    칼: 그럴 만하네요.
 
 049. MRS. OH: Cal. Your phone. It's ringing in the rice box. Over and over. A number I don't know.
     미세스 오: 칼. 전화. 쌀 상자에서 울려. 계속. 모르는 번호야.
@@ -222,7 +222,7 @@
     그레이스: 그리고 "은행 여자분." 로렌은 절대 "여자분"이라고 안 해요. "취재원"이라고 하지.
 
 070. CAL: Grace, write down every word of that call. The time. Exactly what he said. Not what you think he meant. Just what he said.
-    칼: 그레이스, 그 통화 한 마디 한 마디 다 적어. 시각. 그 사람이 정확히 뭐라고 했는지. 무슨 뜻이라고 생각하는지 말고. 그냥 한 말만.
+    칼: 그레이스, 그 통화 한마디 한마디 다 적어. 시각. 그 사람이 정확히 뭐라고 했는지. 무슨 뜻이라고 생각하는지 말고. 그냥 한 말만.
 
 071. GRACE: Three forty-two p.m. Thursday. Already writing.
     그레이스: 목요일 오후 3시 42분. 이미 쓰고 있어요.
@@ -246,7 +246,7 @@
     로렌: 보내기 전에 읽어 줘요. 소리 내서. 당신 목소리로 듣고 싶어요.
 
 078. GWEN: "Line three. Saturday, June twenty-fourth. Eleven a.m. Coral Tower, Brickell, Miami. Penthouse 4B. Our source meets C. Ninety minutes. Need to know."
-    그웬: "셋째 줄. 6월 24일 토요일. 오전 11시. 마이애미 브리켈, 코럴 타워. 펜트하우스 4B. 우리 취재원이 C를 만남. 90분. 알아야 할 필요."
+    그웬: "셋째 줄. 6월 24일 토요일. 오전 11시. 마이애미 브리켈, 코럴 타워. 펜트하우스 4B. 우리 취재원이 C를 만남. 90분. 알 사람만 알 것."
 
 079. LAUREN: "Our source meets C." You never wrote it that way before.
     로렌: "우리 취재원이 C를 만남." 전엔 그렇게 쓴 적 없잖아요.
@@ -311,7 +311,7 @@
 099. LAUREN: He's twelve. He'll know something's wrong.
     로렌: 열두 살이에요. 뭔가 잘못된 거 알 거예요.
 
-100. GWEN: Then tell him the truth. "Mom has a hard week." That's true.
+100. GWEN: Then tell him the truth. "Mom is having a hard week." That's true.
     그웬: 그럼 진실을 말해요. "엄마가 힘든 한 주를 보내고 있어." 그건 사실이잖아요.
 
 101. MEI: Grace. Not the bathroom this time. I'm in my car. In the parking lot. Rafael says it's fine to talk for five minutes.
@@ -398,8 +398,8 @@
 128. JORDAN: Ten thirty.
     조던: 10시 30분.
 
-129. CAL: Thirty minutes before eleven. If someone were coming early to look around, this is when they'd come.
-    칼: 11시 30분 전. 누가 일찍 와서 둘러보려 한다면 지금쯤 올 거야.
+129. CAL: Ten thirty. Half an hour to go. If someone were coming early to look around, this is when they'd come.
+    칼: 10시 반. 30분 남았어. 누가 일찍 와서 둘러보려 한다면 지금쯤 올 거야.
 
 130. GRACE: How do you know?
     그레이스: 어떻게 알아요?

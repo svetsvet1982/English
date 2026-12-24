@@ -63,7 +63,7 @@
     데즈: 네 멘토는 좋은 군인이 됐을 거야.
 
 017. CAL: He would have hated the haircut. The laptop. On the desk. It's moved.
-    칼: 머리 깎는 건 싫어했을 거야. 노트북. 책상 위에. 움직였어.
+    칼: 군대식 머리는 질색했겠지만. 노트북. 책상 위에. 움직였어.
 
 018. DEZ: How much?
     데즈: 얼마나?
@@ -102,7 +102,7 @@
     칼: 아무것도. 그웬 규칙이야. 전부 내 노트에 있어. 그리고 노트는 재킷 안에 있고.
 
 030. ELI: Then they found a golden retriever and a lot of nothing. Don't turn it on. Don't use it again. Put it in your bag and bring it home. I want to look at it.
-    일라이: 그럼 그 사람들은 골든 리트리버랑 엄청난 아무것도 못 찾은 거야. 켜지 마. 다시 쓰지도 말고. 가방에 넣어서 갖고 와. 내가 들여다보고 싶어.
+    일라이: 그럼 그 사람들은 골든 리트리버 말곤 아무것도 못 찾은 거야. 켜지 마. 다시 쓰지도 말고. 가방에 넣어서 갖고 와. 내가 들여다보고 싶어.
 
 031. CAL: You think they put something on it?
     칼: 거기 뭘 심었다고 생각해?
@@ -254,8 +254,8 @@
 080. CAL: Why?
     칼: 왜?
 
-081. DEZ: Because I've been in the Army for eleven years. Somebody always gets the time wrong. Usually it's a tired person at one in the morning who thinks he's being helpful.
-    데즈: 군대에 11년 있어 봤으니까. 누군가는 꼭 시간을 틀려. 보통은 새벽 1시에 자기가 도움이 된다고 생각하는 피곤한 사람이지.
+081. DEZ: Because I was in the Army for eleven years. Somebody always gets the time wrong. Usually it's a tired person at one in the morning who thinks he's being helpful.
+    데즈: 군대에 11년 있었으니까. 누군가는 꼭 시간을 틀려. 보통은 새벽 1시에 자기가 도움이 된다고 생각하는 피곤한 사람이지.
 
 082. CAL: Okay. Emirates app. Confirmation number. Here. Oh no.
     칼: 알았어. 에미레이트 앱. 예약 번호. 여기. 아 안 돼.
@@ -356,8 +356,8 @@
 114. BENNY: A typo?
     베니: 오타?
 
-115. CAL: Probably. He changed the flight at one in the morning, Washington time was the middle of his afternoon, and he was looking at two time zones at once. It's an easy mistake.
-    칼: 아마도요. 새벽 1시에 비행기를 바꿨고, 워싱턴은 오후 한가운데였고, 시간대 두 개를 동시에 보고 있었으니까요. 쉬운 실수예요.
+115. CAL: Probably. He changed the flight at one in the morning our time, the middle of his afternoon in Washington, and he was looking at two time zones at once. It's an easy mistake to make.
+    칼: 아마도요. 여기 시간으로 새벽 1시, 워싱턴으론 한낮에 비행기를 바꿨고, 시간대 두 개를 동시에 보고 있었으니까요. 하기 쉬운 실수죠.
 
 116. BENNY: If Dez hadn't told you to check the app, we'd still be in Dubai. With a man in a gray suit.
     베니: 데즈가 앱 확인하라고 안 했으면 우린 아직 두바이에 있겠네요. 회색 정장 남자랑 같이.
@@ -399,7 +399,7 @@
     베니: 3번.
 
 129. CAL: "Why do you always say 'Who benefits?'" Because the answer is usually the story. Number four. "Are you ever afraid?" Grace already asked me that one twice. She's checking if my answer changes.
-    칼: "왜 늘 '누가 이득을 보지?'라고 해요?" 답이 보통 기사니까요. 4번. "무서웠던 적 있어요?" 그레이스가 그건 벌써 두 번 물어봤어요. 내 대답이 바뀌는지 확인하는 거죠.
+    칼: "왜 늘 '누가 이득을 보지?'라고 해요?" 답이 보통 기사니까요. 4번. "무서웠던 적 있어요?" 그레이스가 그건 벌써 두 번 물어봤어요. 제 대답이 바뀌는지 확인하는 거죠.
 
 130. BENNY: Does it?
     베니: 바뀌어요?

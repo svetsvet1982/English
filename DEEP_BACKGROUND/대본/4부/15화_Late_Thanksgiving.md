@@ -32,8 +32,8 @@
 006. ROSA: Mrs. Oh, Thanksgiving was two weeks ago.
     로사: 미세스 오, 추수감사절은 2주 전이었는데요.
 
-007. MRS. OH: Not for us. Two weeks ago, Grace was in Texas, Cal was in a motel, you were on a plane, and Dez was talking to Guatemala. So today is our Thanksgiving. Late is still Thanksgiving.
-    미세스 오: 우리한텐 아니야. 2주 전엔 그레이스는 텍사스에, 칼은 모텔에, 넌 비행기에, 데즈는 과테말라랑 통화 중이었잖아. 그러니까 오늘이 우리 추수감사절이야. 늦어도 추수감사절은 추수감사절이야.
+007. MRS. OH: Not for us. Two weeks ago, Grace was in Virginia, Cal was in a motel, you were on a plane, and Dez was talking to Guatemala. So today is our Thanksgiving. Late is still Thanksgiving.
+    미세스 오: 우리한텐 아니야. 2주 전엔 그레이스는 버지니아에, 칼은 모텔에, 넌 비행기에, 데즈는 과테말라랑 통화 중이었잖아. 그러니까 오늘이 우리 추수감사절이야. 늦어도 추수감사절은 추수감사절이야.
 
 008. PRIYA: What are we eating?
     프리야: 뭐 먹어요?
@@ -114,13 +114,13 @@
     그웬: 사건이 진행되는 동안 구금에서 나갈 수 있는지 판사가 정하는 거예요. 판사가 허락하면 가족이 일정 금액을 내고, 그 사람은 집에 가서 기다려요. 감방에서 기다리는 대신에요.
 
 034. SENORA ALVARADO: Pastor Ibarra's church has a fund. For the phone calls. Grace gave them her paychecks. All three. The pastor says it's enough to start the bond.
-    세뇨라 알바라도: 이바라 목사님 교회에 기금이 있어요. 전화비용이요. 그레이스가 급여를 거기 냈어요. 세 번 다. 목사님 말이 보석금 시작하기엔 충분하대요.
+    세뇨라 알바라도: 이바라 목사님 교회에 기금이 있어요. 통화비 기금이요. 그레이스가 급여를 거기 냈어요. 세 번 다. 목사님 말로는 보석금 첫 마련으로는 충분하대요.
 
 035. GRACE: My paychecks?
     그레이스: 제 급여요?
 
 036. SENORA ALVARADO: Your paychecks from Sterling. Sterling is paying for my son's bond. The pastor laughed for ten minutes.
-    세뇨라 알바라도: 스털링에서 받은 네 급여. 스털링이 우리 아들 보석금을 내는 거야. 목사님이 10분 동안 웃었어.
+    세뇨라 알바라도: 스털링에서 받은 그레이스 급여요. 스털링이 우리 아들 보석금을 내는 셈이에요. 목사님이 10분 동안 웃으셨대요.
 
 037. ROSA: And Efraín?
     로사: 그리고 에프라인은?
@@ -270,7 +270,7 @@
     칼: 우리요.
 
 086. MAJOR OH: You. So a man knows my name. Let him. I'm a major in the United States Army. I've been shot at by people more serious than a man in a nice suit with a silk shirt.
-    오 소령: 당신들이요. 그러니까 어떤 남자가 내 이름을 안다고요. 알라고 하세요. 난 미 육군 소령이에요. 실크 셔츠 든 좋은 정장 차림의 남자보다 훨씬 진지한 사람들한테 총을 맞아 봤어요.
+    오 소령: 당신들이요. 그러니까 어떤 남자가 내 이름을 안다고요. 알라고 하세요. 전 미 육군 소령이에요. 실크 셔츠에 좋은 정장 차려입은 남자보다 훨씬 진지한 사람들한테 총을 맞아 봤어요.
 
 087. CAL: Daniel—
     칼: 대니얼—
@@ -321,7 +321,7 @@
     프리야: 아직 화 다 안 풀렸어. 그건 알아 둬. 1년 더 걸릴 수도 있고. 2년일 수도 있고.
 
 103. ELI: That's fair.
-    일라이: 공정하네.
+    일라이: 그럴 만하지.
 
 104. PRIYA: But I'm done making you sit by the dryer vent. That part's over. Pass the japchae.
     프리야: 그래도 건조기 환기구 옆에 앉히는 건 그만할래. 그건 끝. 잡채 좀 줘.
@@ -348,7 +348,7 @@
     미세스 오: 지난주엔 끔찍했지. 이번 주엔 별로야. 그게 발전이야.
 
 112. ELI: Harriet asked me to tell you something, Rosa. Agent Price. In writing, through Harriet. "Mr. Granger's company is now part of an open investigation." That's all she can say.
-    일라이: 로사, 해리엇이 전해 달래. 프라이스 요원이. 해리엇 통해서 서면으로. "그레인저 씨의 회사는 현재 진행 중인 수사의 일부입니다." 그게 그분이 말할 수 있는 전부래.
+    일라이: 로사, 해리엇이 전해 달래. 프라이스 요원 말이야. 해리엇을 통해 서면으로 왔어. "그레인저 씨의 회사는 현재 진행 중인 수사의 일부입니다." 그게 그분이 말할 수 있는 전부래.
 
 113. ROSA: And Josh?
     로사: 그리고 조시는?
@@ -402,7 +402,7 @@
     윌머: 그리고 마테오 침대요. 비워 둘 거예요. 걔가 돌아올 때를 위해서요. 통화하면 전해 줘요. 침대가 기다리고 있다고요.
 
 130. RUBEN: Rosa! It's Rubén. Paloma made me call. Happy Thanksgiving. Late.
-    루벤: 로사! 루벤이에요. 팔로마가 전화하래서요. 해피 땡스기빙. 늦었지만.
+    루벤: 로사! 루벤이에요. 팔로마가 전화하래서요. 추수감사절 잘 보내요. 좀 늦었지만.
 
 131. ROSA: Late is still Thanksgiving, Rubén. Mrs. Oh says so.
     로사: 늦어도 추수감사절은 추수감사절이에요, 루벤. 미세스 오가 그랬어요.
@@ -423,10 +423,10 @@
     루벤: 팔로마도 그렇게 말했어요.
 
 137. MRS. OH: Ten o'clock. Everybody out. I'm an old woman. Dez, you lock up. You're the only one I trust with the key.
-    미세스 오: 10시야. 다들 나가. 난 늙은 여자야. 데즈, 문 잠가. 열쇠는 너만 믿어.
+    미세스 오: 10시야. 다들 나가. 난 늙은 여자야. 데즈, 문 잠가. 열쇠 맡길 사람은 너밖에 없어.
 
 138. DEZ: Yes, ma'am.
-    데즈: 네.
+    데즈: 네, 알겠습니다.
 
 139. CAL: Dez. Your phone just buzzed.
     칼: 데즈. 방금 네 폰 울렸어.
@@ -453,7 +453,7 @@
     데즈: 필그림이 내 번호를 찾았어. 칼, 군대도 내 번호를 반은 못 찾았는데.
 
 147. CAL: What does it say?
-    칼: 뭐라고 써 있어?
+    칼: 뭐라고 쓰여 있어?
 
 148. DEZ: It's about Rio Verde. About the buses at two in the morning. And the boxes behind Unit D.
     데즈: 리오 베르데 얘기야. 새벽 2시 버스. 그리고 D동 뒤 상자들.

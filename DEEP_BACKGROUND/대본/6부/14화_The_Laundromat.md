@@ -39,13 +39,13 @@
     칼: "매수자는 어느 문에도 이름이 없는 회사였다. 그 뒤에는 4개국에 걸친 회사 여섯 곳이 더 있었다. 베이스먼트 기자들이 열 수 있었던 마지막 문은 키프로스 리마솔의 한 사무실이었다."
 
 009. GWEN: "The last door we could open." Good. Honest. We don't say who's behind the last door.
-    그웬: "우리가 열 수 있었던 마지막 문." 좋아요. 정직하고. 마지막 문 뒤에 누가 있는지는 안 말하고요.
+    그웬: "우리가 열 수 있었던 마지막 문." 좋아요. 정직하고. 마지막 문 뒤에 누가 있는지는 말하지 않고요.
 
 010. GRACE: Wait, can I ask something? Then how do we connect it to Lensky?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그럼 렌스키랑은 어떻게 연결해요?
 
 011. GWEN: We don't say the penthouse belongs to Lensky. We say the same office in Limassol sold shares to Kestrel Maritime. Kestrel also appears in Bernard's papers, for a house London reporting links to Lensky. Readers can see two doors in the same hallway.
-    그웬: 펜트하우스가 렌스키 거라곤 안 써요. 리마솔의 같은 사무실이 케스트럴 해운에 지분을 팔았다고 써요. 케스트럴은 버나드 서류에도 나오는데, 런던 보도가 렌스키와 연결 짓는 집이에요. 독자는 같은 복도에 있는 문 두 개를 볼 수 있어요.
+    그웬: 펜트하우스가 렌스키 거라곤 안 써요. 리마솔의 같은 사무실이 케스트럴 마리타임에 주식을 팔았다고 써요. 케스트럴은 버나드 서류에도 나오는데, 런던 보도가 렌스키와 연결 짓는 집이에요. 독자는 같은 복도에 있는 문 두 개를 볼 수 있어요.
 
 012. GRACE: Two doors in the same hallway. Not one room.
     그레이스: 같은 복도의 문 두 개. 방 하나가 아니라.
@@ -147,10 +147,10 @@
     미세스 오: 1985년에 이 빨래방을 열었어. 남편이랑 나랑. 기계 여섯 대. 첫 손님이 좋은 정장 입은 남자였어. 큰 가방을 들고 왔지. 가방 통째로 현금으로 내도 되냐고 묻더라. 200달러.
 
 045. GRACE: For laundry?
-    그레이스: 빨래에요?
+    그레이스: 빨래 값으로요?
 
 046. MRS. OH: For laundry. In 1985, a bag of laundry was three dollars. My husband said, "This is good luck." I said, "This is not laundry."
-    미세스 오: 빨래에. 1985년엔 빨래 한 가방에 3달러였어. 남편은 "이거 행운이다"라고 했어. 난 "이건 빨래가 아니야"라고 했고.
+    미세스 오: 빨래 값으로. 1985년엔 빨래 한 가방에 3달러였어. 남편은 "이거 행운이다"라고 했어. 난 "이건 빨래가 아니야"라고 했고.
 
 047. CAL: What was in the bag?
     칼: 가방에 뭐가 있었는데요?
@@ -171,7 +171,7 @@
     프리야: 한 번이면 충분하죠.
 
 053. MRS. OH: Once was enough. Here is what I wanted to say. For forty-three years, I wash clothes. Dirty clothes come in. Clean clothes go out. That's honest work. Everybody can see the dirt. Everybody can see the clean.
-    미세스 오: 한 번이면 충분했지. 내가 하고 싶었던 말은 이거야. 43년 동안 난 옷을 빨아. 더러운 옷이 들어와. 깨끗한 옷이 나가. 그게 정직한 일이야. 누구나 때를 볼 수 있고. 누구나 깨끗한 걸 볼 수 있어.
+    미세스 오: 한 번이면 충분했지. 내가 하고 싶었던 말은 이거야. 43년 동안 난 옷을 빨았어. 더러운 옷이 들어와. 깨끗한 옷이 나가. 그게 정직한 일이야. 누구나 때를 볼 수 있고. 누구나 깨끗한 걸 볼 수 있어.
 
 054. GRACE: And them?
     그레이스: 그럼 그 사람들은요?
@@ -183,7 +183,7 @@
     로사: 미세스 오. 그거 기사에 넣어도 돼요?
 
 057. MRS. OH: No. It's for you. Not for the newspaper. The newspaper gets Mei.
-    미세스 오: 안 돼. 너희를 위한 거야. 신문 거 아니야. 신문은 메이를 가져.
+    미세스 오: 안 돼. 너희를 위한 거야. 신문 거 아니야. 신문엔 메이 얘기가 들어가잖아.
 
 058. CAL: Mei is better.
     칼: 메이가 더 낫죠.
@@ -294,13 +294,13 @@
     프리야: 화면 켰어요. 조지타운의 테오랑 나디아. 런던 먼저.
 
 094. CLARA: Hello, Washington. It's twenty to eleven here. My editor is next to me. She's eaten four biscuits in ten minutes.
-    클라라: 안녕하세요, 워싱턴. 여긴 11시 20분 전이에요. 편집장이 옆에 있어요. 10분 동안 비스킷 네 개 먹었어요.
+    클라라: 안녕하세요, 워싱턴. 여긴 밤 10시 40분이에요. 편집장이 옆에 있어요. 10분 동안 비스킷 네 개 먹었어요.
 
 095. BERNARD: And I'm in my kitchen. Clara set it up. My granddaughter is next to me. She's not allowed to stay up this late. Tonight she is.
     버나드: 그리고 난 부엌이에요. 클라라가 설치해 줬어요. 손녀가 옆에 있어요. 원래 이렇게 늦게까지 못 깨어 있는데. 오늘 밤은 돼요.
 
 096. GRACE: Hello! What's your name?
-    그레이스: 안녕! 이름이 뭐예요?
+    그레이스: 안녕! 이름이 뭐야?
 
 097. BERNARD: She's shy. She says hello. She wants to know if you have a crooked step too.
     버나드: 수줍음이 많아요. 안녕하래요. 거기도 비뚤어진 계단 있냐고 물어요.
@@ -309,7 +309,7 @@
     그레이스: 여긴 미세스 오가 모든 걸 다 들을 수 있는 계단이 있어요.
 
 099. MRS. OH: Every word.
-    미세스 오: 한 마디도 안 빼고.
+    미세스 오: 한마디도 안 빼고.
 
 100. PRIYA: And Miami.
     프리야: 그리고 마이애미.

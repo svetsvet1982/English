@@ -78,7 +78,7 @@
     데즈: 그리고 열한 장이 금 갔고.
 
 022. BENNY: Eleven cracked at the corner. Hairline cracks. You could barely see them. But when we shot those eleven plates again, near the crack, three of them let the round through.
-    베니: 열한 장이 모서리에 금이 갔지. 머리카락 같은 금. 거의 안 보였어. 근데 그 열한 장을 금 근처에 다시 쐈더니, 세 장이 총알을 통과시켰어.
+    베니: 열한 장이 모서리에 금이 갔지. 머리카락 같은 금. 거의 안 보였어. 근데 그 열한 장을 금 근처에 다시 쐈더니, 세 장은 총알이 뚫고 나갔어.
 
 023. CAL: Through the plate.
     칼: 판을 뚫고요.
@@ -207,7 +207,7 @@
     프리야: 뭐래?
 
 065. GRACE: "Not online. Never online. In person. Fayetteville. I'll tell you when." That's it.
-    그레이스: "온라인은 안 돼요. 절대로. 직접 만나요. 페이엣빌에서. 언제인지는 내가 알려 줄게요." 그게 다예요.
+    그레이스: "온라인은 안 돼요. 절대로. 직접 만나요. 페이엣빌에서. 언제인지는 제가 알려 줄게요." 그게 다예요.
 
 066. PRIYA: That's a man who's afraid someone is reading his messages.
     프리야: 누가 자기 메시지를 읽고 있을까 봐 겁먹은 사람이네.
@@ -375,7 +375,7 @@
     베니: 가져왔어요. 트럭에 있어요. 한 부요. 트럭 안에서 읽어도 되고 사진 찍어도 돼요. 근데 결과가 나온 페이지만요. 내 이름 있는 표지는 말고요.
 
 121. CAL: That's fair. Thank you.
-    칼: 공정하네요. 고맙습니다.
+    칼: 합당한 조건이네요. 고맙습니다.
 
 122. BENNY: Finish your crab cake first. It's the only good thing in this bar.
     베니: 크랩 케이크부터 먹어요. 이 바에서 유일하게 좋은 거니까.
@@ -393,7 +393,7 @@
     칼: 그럼 최초 시험에 대한 두 번째 취재원이 되겠네요.
 
 127. BENNY: I figured you'd say that. Dez told me about your editor. "Two sources, or it didn't happen."
-    베니: 그렇게 말할 줄 알았어요. 데즈가 당신네 편집장 얘기를 해 줬어요. "취재원 둘, 아니면 없던 일이다."
+    베니: 그렇게 말할 줄 알았어요. 데즈가 그쪽 편집장 얘기를 해 줬어요. "취재원 둘, 아니면 없던 일이다."
 
 128. DEZ: Rosa's famous.
     데즈: 로사 유명하네.
@@ -420,7 +420,7 @@
     칼: 뭐? 왜?
 
 136. ROSA: Because you're driving, and I'm about to tell you something, and I don't want you to drive into a truck.
-    로사: 넌 운전 중이고, 내가 지금 뭘 말하려는데, 네가 트럭에 들이받는 거 싫으니까.
+    로사: 넌 운전 중이고, 내가 지금 뭘 말하려는데, 네가 트럭을 들이받는 건 싫으니까.
 
 137. DEZ: I'll take the wheel. Go ahead, Rosa. He's listening.
     데즈: 내가 운전할게. 말해, 로사. 듣고 있어.

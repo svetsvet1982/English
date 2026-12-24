@@ -51,10 +51,10 @@
     그레이스: 젊은 여자가 키프로스 간 건 알죠. 그 여자 이름이 그레이스 윤인 것도 알까요? 어떻게 생겼는지도요?
 
 013. CAL: They know what everyone looks like.
-    칼: 그쪽은 모두가 어떻게 생겼는지 알아.
+    칼: 그쪽은 누구 얼굴이든 다 알아.
 
 014. DEZ: That's not true, Cal. They didn't know my face in Ohio until week three.
-    데즈: 그건 사실이 아니야, 칼. 오하이오에서 3주 차까지 내 얼굴 몰랐어.
+    데즈: 그건 사실이 아니야, 칼. 오하이오에선 3주 차가 될 때까지 내 얼굴 몰랐잖아.
 
 015. CAL: And in week three, you ran out through the west door with Kyle behind you.
     칼: 그리고 3주 차에 넌 카일을 뒤에 달고 서쪽 문으로 뛰쳐나왔지.
@@ -123,10 +123,10 @@
     그레이스: 알아요. 그래도 대답해 줘요.
 
 037. CAL: I'd say no. Then she'd do it anyway. And then I'd sit in a motel near the building for as long as it took.
-    칼: 안 된다고 하겠지. 그럼 걔는 어쨌든 하겠지. 그다음엔 내가 그 건물 근처 모텔에 필요한 만큼 앉아 있겠지.
+    칼: 안 된다고 하겠지. 그럼 걔는 어쨌든 하겠지. 그다음엔 내가 그 건물 근처 모텔에서 끝날 때까지 지키고 있겠지.
 
 038. GRACE: Will you sit in a motel near the building?
-    그레이스: 그 건물 근처 모텔에 앉아 있어 줄 거예요?
+    그레이스: 그 건물 근처 모텔에서 지키고 있어 줄 거예요?
 
 039. CAL: Every day. And if you're one minute late calling me, I'm coming to get you.
     칼: 매일. 그리고 전화가 1분이라도 늦으면 데리러 갈 거야.
@@ -159,7 +159,7 @@
     칼: 그럼 전 왜 이렇게 무섭죠?
 
 049. MRS. OH: Because you love her like a daughter, and you can't go inside with her. That's the worst kind of afraid. I had it every day my son was in the Gulf.
-    미세스 오: 딸처럼 아끼는데 같이 들어갈 수 없으니까. 그게 제일 지독한 무서움이야. 우리 아들이 걸프에 있을 때 나도 매일 그랬어.
+    미세스 오: 딸처럼 아끼는데 같이 들어갈 수 없으니까. 그게 제일 지독한 두려움이야. 우리 아들이 걸프에 있을 때 나도 매일 그랬어.
 
 050. CAL: What did you do?
     칼: 어떻게 하셨어요?
@@ -174,7 +174,7 @@
     미세스 오: 국이나 먹어.
 
 054. GWEN: Here it is. Five lines. Grace, read them out loud. Then sign. Then Rosa signs. Then Cal signs his objection underneath.
-    그웬: 여기 있어요. 다섯 줄. 그레이스, 소리 내서 읽어요. 그다음에 서명해요. 그다음에 로사가 서명하고. 그다음에 칼이 그 밑에 반대 의견을 서명해요.
+    그웬: 여기 있어요. 다섯 줄. 그레이스, 소리 내서 읽어요. 그다음에 서명해요. 그다음에 로사가 서명하고. 그다음에 칼이 그 밑에 반대 의견을 적고 서명해요.
 
 055. GRACE: "One. I will use my real name and true information on every form. I will not lie about who I am."
     그레이스: "하나. 나는 모든 서류에 실명과 사실만 적는다. 내가 누구인지에 대해 거짓말하지 않는다."
@@ -201,7 +201,7 @@
     그웬: 그럼 에프라인 이름은 적어도 돼요. 신중하게.
 
 063. GRACE: "Four. I will do the job I'm hired to do, and do it well. I will not take money for work I'm not doing."
-    그레이스: "넷. 나는 고용된 일을 하고, 잘한다. 하지 않은 일에 대해 돈을 받지 않는다."
+    그레이스: "넷. 나는 맡은 일을 하되, 제대로 한다. 하지 않은 일에 대해 돈을 받지 않는다."
 
 064. ROSA: You'll give your paychecks to a charity. Your choice which one.
     로사: 급여는 자선 단체에 기부해. 어디로 할지는 네가 정하고.
@@ -243,7 +243,7 @@
     데즈: 체크인. 하루 두 번. 정오랑 밤 9시. 네 폰 말고 공중전화로. 메인 스트리트 달러 스토어 밖에 하나, 버스 터미널에 하나 있어.
 
 077. GRACE: You checked the pay phones.
-    그레이스: 공중전화 확인했구나.
+    그레이스: 공중전화까지 확인했네요.
 
 078. DEZ: First thing. Every new town.
     데즈: 제일 먼저. 새 동네 갈 때마다.
@@ -252,13 +252,13 @@
     데즈: 칼 모텔 방으로 전화해. 세 가지만 말해. "나야." 요일. 그리고 먹은 것 중 지루한 거 하나. 그게 다야.
 
 080. GRACE: Why a boring thing I ate?
-    그레이스: 왜 지루한 먹은 거예요?
+    그레이스: 왜 먹은 것 중에 지루한 거예요?
 
 081. DEZ: Because if someone's listening, it sounds like nothing. And because Cal will know your voice. If your voice is wrong, the food doesn't matter.
     데즈: 누가 듣고 있어도 아무것도 아닌 것처럼 들리니까. 그리고 칼은 네 목소리를 알 거니까. 목소리가 이상하면 음식은 상관없어.
 
 082. CAL: If you're thirty minutes late, I call the pastor, and I call Gwen. If you're sixty minutes late, I go to the front gate and ask for you by name.
-    칼: 30분 늦으면 목사님한테 전화하고 그웬한테 전화해. 60분 늦으면 정문에 가서 네 이름으로 찾을 거야.
+    칼: 30분 늦으면 목사님이랑 그웬한테 전화할 거야. 60분 늦으면 정문에 가서 네 이름으로 찾을 거야.
 
 083. GRACE: That would end everything.
     그레이스: 그럼 다 끝나요.
@@ -351,7 +351,7 @@
     그레이스: 큰일 맞아요. 더 말은 못 해요. 근데 혼자 아니에요. 지켜봐 주는 사람들이 있어요. 아주 많이요.
 
 113. GRACE'S MOTHER: The man you work for. Cal. Is he there?
-    그레이스 엄마: 네가 같이 일하는 남자. 칼. 그 사람도 거기 있어?
+    그레이스 엄마: 네 상사라는 남자. 칼. 그 사람도 거기 있어?
 
 114. GRACE: He'll be in a motel down the street. Every day.
     그레이스: 길 아래 모텔에 있을 거예요. 매일요.
@@ -366,7 +366,7 @@
     그레이스 엄마: 미세스 오가 누구야?
 
 118. GRACE: Our landlady. She's from Mapo. She gave me her mother's ring.
-    그레이스: 우리 건물주요. 마포 분이에요. 자기 어머니 반지를 저한테 줬어요.
+    그레이스: 우리 집주인이요. 마포 분이에요. 어머니 반지를 저한테 주셨어요.
 
 119. GRACE'S MOTHER: Then you have two Korean mothers watching you. Nobody can beat that. 잘 다녀와. (Go safely and come back.)
     그레이스 엄마: 그럼 한국 엄마가 둘이나 지켜보는 거네. 아무도 못 이겨. 잘 다녀와.
@@ -423,7 +423,7 @@
     그레이스: 왜요?
 
 137. MS. PRUITT: Never mind. Nine years here. I talk too much. My husband says so too.
-    프루잇 씨: 신경 쓰지 마요. 여기서 9년. 말이 너무 많아요. 우리 남편도 그래요.
+    프루잇 씨: 신경 쓰지 마요. 여기서 9년. 제가 말이 너무 많아요. 남편도 그렇게 말해요.
 
 138. GRACE: I like people who talk too much. I'm one of them.
     그레이스: 전 말 많은 사람 좋아해요. 저도 그런 사람이에요.
@@ -444,7 +444,7 @@
     프루잇 씨: 아.
 
 144. GRACE: I'm telling you because the form asked, and I won't lie on a form. If that means I don't get the job, I understand. I'll leave now.
-    그레이스: 서류에서 물어봤으니까 말씀드리는 거예요. 서류에 거짓말은 안 할 거예요. 그래서 일을 못 하게 되면 이해해요. 지금 갈게요.
+    그레이스: 서류에서 물어봤으니까 말씀드리는 거예요. 서류에 거짓말은 안 할 거예요. 그래서 채용이 안 되면 이해해요. 지금 갈게요.
 
 145. MS. PRUITT: Sit down.
     프루잇 씨: 앉아요.
@@ -459,7 +459,7 @@
     그레이스: 그분이 기자였어요?
 
 149. MS. PRUITT: She was a paralegal for a law firm that's suing us. I found out in week three. That's why she "quit." So. A newsroom. Why do you really want this job, Grace Yoon?
-    프루잇 씨: 우릴 고소한 로펌의 법률 보조원이었어요. 3주 차에 알았죠. 그래서 "그만둔" 거예요. 그래서. 언론사라. 진짜로 왜 이 일을 하고 싶어요, 그레이스 윤?
+    프루잇 씨: 우리를 상대로 소송 중인 로펌의 법률 보조원이었어요. 3주 차에 알았죠. 그래서 "그만둔" 거예요. 그래서. 언론사라. 진짜로 왜 이 일을 하고 싶어요, 그레이스 윤?
 
 150. GRACE: I want to make sure the records are right.
     그레이스: 기록이 맞는지 확인하고 싶어요.

@@ -30,7 +30,7 @@
     그레이스: 그럼 텍사스에서 제일 정직한 돈 목록이네요.
 
 006. GWEN: It's the most dangerous list to lie on. That's close to honest.
-    그웬: 거짓말하기 제일 위험한 목록이죠. 정직에 가깝긴 해요.
+    그웬: 거짓말하기 제일 위험한 목록이죠. 그 정도면 정직에 가깝죠.
 
 007. PRIYA: Page three. The assets. Grace, go on.
     프리야: 3쪽. 재산. 그레이스, 계속해요.
@@ -78,7 +78,7 @@
     로사: "저는 그 출처를 알지 못합니다."
 
 022. GWEN: That sentence is very careful. A lawyer wrote it with her. She's not accusing him of anything. She's saying: there's money, and I want half.
-    그웬: 아주 조심스러운 문장이에요. 변호사가 같이 썼겠죠. 남편을 뭔가로 고발하는 게 아니에요. 돈이 있고, 반을 달라는 거죠.
+    그웬: 아주 조심스러운 문장이에요. 변호사가 같이 썼겠죠. 남편이 뭘 했다고 고발하는 게 아니에요. 돈이 있고, 반을 달라는 거죠.
 
 023. GRACE: And what did he say? Is there an answer from him?
     그레이스: 그럼 남편은 뭐라고 했어요? 남편 쪽 답변도 있어요?
@@ -90,7 +90,7 @@
     그레이스: "가족 친구가 준 선물."
 
 026. DEZ: "We don't do receipts for bonuses. It's a gift. From the family."
-    데즈: "보너스엔 영수증 안 해. 선물이야. 가족이 주는 거."
+    데즈: "보너스엔 영수증 같은 거 없어. 선물이야. 가족이 주는 거."
 
 027. CAL: Junior's words.
     칼: 주니어의 말.
@@ -117,7 +117,7 @@
     로사: 목요일에. 샌안토니오 다녀와서. 칼, 너랑 그레이스는 로사노 부인한테 먼저 가. 8년을 기다리셨어. 그분이 먼저야.
 
 035. MARIBEL: Come in. Please. Shoes on. My floors aren't that clean.
-    마리벨: 들어와요. 어서요. 신발 신고. 우리 집 바닥 그렇게 깨끗하지 않아요.
+    마리벨: 들어와요. 어서요. 신발은 벗지 마요. 우리 집 바닥 그렇게 깨끗하지 않아요.
 
 036. CAL: Señora Lozano. I'm Cal Brennan. This is Grace Yoon. Armando Reyna sent us.
     칼: 로사노 부인. 칼 브레넌입니다. 이쪽은 그레이스 윤이고요. 아르만도 레이나가 보냈어요.
@@ -128,8 +128,8 @@
 038. GRACE: His birthday is March ninth.
     그레이스: 생일이 3월 9일이죠.
 
-039. MARIBEL: Next week. He would be thirty. Sit. I made coffee. And there's pan dulce. Eat. You look tired.
-    마리벨: 다음 주예요. 살아 있으면 서른이에요. 앉아요. 커피 끓였어요. 그리고 판 둘세도 있어요. 먹어요. 피곤해 보여요.
+039. MARIBEL: Next week. He would be thirty-one. Sit. I made coffee. And there's pan dulce. Eat. You look tired.
+    마리벨: 다음 주예요. 살아 있었으면 서른하나예요. 앉아요. 커피 끓였어요. 그리고 판 둘세도 있어요. 먹어요. 피곤해 보여요.
 
 040. GRACE: Everyone says that to me.
     그레이스: 다들 저한테 그 말 해요.
@@ -138,7 +138,7 @@
     마리벨: 다들 맞으니까요. 엄마들은 알아요.
 
 042. CAL: Señora, can you tell us about Adrián? Not the accident. Him.
-    칼: 부인, 아드리안 얘기를 해 주시겠어요? 사고 말고요. 그 사람이요.
+    칼: 부인, 아드리안 얘기를 해 주시겠어요? 사고 말고요. 아드리안 본인 얘기요.
 
 043. MARIBEL: Nobody asks that. Everyone asks about the accident. Thank you.
     마리벨: 아무도 그걸 안 물어요. 다들 사고만 물어요. 고마워요.
@@ -159,7 +159,7 @@
     마리벨: 그 냉장고가 아직 우리 부엌에 있어요. 쳐다볼 수가 없어요. 버릴 수도 없고요.
 
 049. GRACE: I'm sorry.
-    그레이스: 죄송해요.
+    그레이스: 마음이 아프네요.
 
 050. MARIBEL: He was happy at first. He called me from every state. "Mamá, I'm in Ohio. It's snowing." "Mamá, I'm in Kentucky. The hills are green." Then, after a few months, he stopped sounding happy.
     마리벨: 처음엔 행복했어요. 주마다 전화했죠. "엄마, 나 오하이오야. 눈 와." "엄마, 나 켄터키야. 언덕이 초록색이야." 그러다 몇 달 지나니까 행복한 목소리가 아니었어요.
@@ -179,8 +179,8 @@
 055. CAL: Señora. Armando said you kept his phone.
     칼: 부인. 아르만도가 그러는데 아드리안 폰을 갖고 계신다고요.
 
-056. MARIBEL: In his room. In his drawer. Next to his toy truck. I charged it once a year. On his birthday. To read the messages. Then I turn it off again.
-    마리벨: 그 애 방에요. 서랍에요. 장난감 트럭 옆에요. 1년에 한 번 충전했어요. 생일에요. 메시지 읽으려고요. 그러고는 다시 꺼요.
+056. MARIBEL: In his room. In his drawer. Next to his toy truck. I charge it once a year. On his birthday. To read the messages. Then I turn it off again.
+    마리벨: 그 애 방에요. 서랍에요. 장난감 트럭 옆에요. 1년에 한 번 충전해요. 생일에요. 메시지 읽으려고요. 그러고는 다시 꺼요.
 
 057. GRACE: Can we see his room? Only if you want.
     그레이스: 방을 봐도 될까요? 원하실 때만요.
@@ -195,7 +195,7 @@
     마리벨: 빨간색. 빨간 걸 원했어요. 그 애가 원한 트럭은 다 빨간색이었어요. 트라이코스트 트럭은 초록이랑 흰색이었죠. "엄마, 언젠가 내 트럭. 빨간 거"라고 했어요.
 
 061. MARIBEL: Here. His phone. I charged it last night. For you.
-    마리벨: 여기요. 그 애 폰. 어젯밤에 충전했어요. 당신들을 위해서요.
+    마리벨: 여기요. 그 애 폰. 어젯밤에 충전했어요. 오신다고 해서요.
 
 062. CAL: Señora, we won't take it. We'll read it here, with you, if you'll let us. And we'll write down the times.
     칼: 부인, 가져가지 않을게요. 허락해 주시면 여기서 부인이랑 같이 읽을게요. 그리고 시간을 적을게요.
@@ -231,7 +231,7 @@
     그레이스: 그게 마지막이에요.
 
 073. MARIBEL: The highway patrol said the accident was at two fifty-one. Near San Antonio. He drifted off the road. Nobody else was hurt. He made sure of that, I think. Even asleep.
-    마리벨: 고속도로 순찰대 말로는 사고가 2시 51분이었대요. 샌안토니오 근처에서요. 길 밖으로 미끄러졌대요. 다른 사람은 아무도 안 다쳤어요. 그 애가 그렇게 했을 거예요. 잠든 채로도요.
+    마리벨: 고속도로 순찰대 말로는 사고가 2시 51분이었대요. 샌안토니오 근처에서요. 도로를 벗어났대요. 다른 사람은 아무도 안 다쳤어요. 그 애가 그렇게 애썼을 거예요. 잠든 채로도요.
 
 074. CAL: Five forty in the morning to two fifty-one the next morning.
     칼: 아침 5시 40분부터 다음 날 새벽 2시 51분까지.
@@ -246,7 +246,7 @@
     그레이스: 오전 11시 15분에 오클라호마에서 문자했잖아요. "배차에서 계속 가래."
 
 078. MARIBEL: I showed the police. In 2019. A young officer. He was kind. He said, "Ma'am, text messages aren't the same as a federal logbook." I showed a lawyer. He said Tri-Coast's insurance would settle. They did. Forty thousand dollars. I had to sign a paper.
-    마리벨: 2019년에 경찰한테 보여 줬어요. 젊은 경관이었어요. 친절했어요. "부인, 문자는 연방 운행 기록이랑 같지 않습니다"라고 하더라고요. 변호사한테도 보여 줬어요. 트라이코스트 보험사가 합의할 거라고 했죠. 그랬어요. 4만 달러. 서류에 서명해야 했어요.
+    마리벨: 2019년에 경찰한테 보여 줬어요. 젊은 경관이었어요. 친절했어요. "부인, 문자는 연방 운행 기록이랑 같지 않습니다"라고 하더라고요. 변호사한테도 보여 줬어요. 트라이코스트 보험사가 합의할 거라고 했죠. 실제로 그렇게 됐어요. 4만 달러. 서류에 서명해야 했어요.
 
 079. CAL: What did the paper say?
     칼: 서류엔 뭐라고 돼 있었어요?
@@ -261,7 +261,7 @@
     그레이스: 그웬?
 
 083. GWEN: I'm on speaker, Grace. Cal called me from the hallway. Señora Lozano, I'm the lawyer for The Basement. I'd like to see that settlement paper, if you're willing. Just to read it.
-    그웬: 스피커예요, 그레이스. 칼이 복도에서 전화했어요. 로사노 부인, 저는 더 베이스먼트의 변호사예요. 괜찮으시면 그 합의서를 보고 싶어요. 읽기만 할게요.
+    그웬: 스피커폰으로 듣고 있어요, 그레이스. 칼이 복도에서 전화했어요. 로사노 부인, 저는 더 베이스먼트의 변호사예요. 괜찮으시면 그 합의서를 보고 싶어요. 읽기만 할게요.
 
 084. MARIBEL: It's in the kitchen. In the refrigerator drawer. The one he bought.
     마리벨: 부엌에 있어요. 냉장고 서랍에요. 그 애가 사 준 그 냉장고요.
@@ -327,7 +327,7 @@
     그레이스: 라레도의 늙은 기자 한 분은 읽어요.
 
 105. RHONDA: Armando Reyna. Of course. He came to my father's funeral in 2016. He didn't even know my father. He said he liked the obituary.
-    론다: 아르만도 레이나. 당연하지. 2016년에 우리 아버지 장례식에 왔었어요. 우리 아버지를 알지도 못했는데. 부고 기사가 마음에 들었대요.
+    론다: 아르만도 레이나. 그럴 줄 알았어요. 2016년에 우리 아버지 장례식에 왔었어요. 우리 아버지를 알지도 못했는데. 부고 기사가 마음에 들었대요.
 
 106. GRACE: He goes to a lot of funerals.
     그레이스: 장례식에 많이 다니세요.
@@ -336,10 +336,10 @@
     론다: 라레도에서 그러는 기자는 그분뿐이에요. 좋아요. 물어봐요. 질문마다 대답할지 정할게요.
 
 108. GRACE: That's fair. In the file, you wrote that your husband received regular payments he never explained. Can you tell me more?
-    그레이스: 공정하네요. 서류에 남편이 설명한 적 없는 돈을 정기적으로 받았다고 쓰셨잖아요. 더 말씀해 주실 수 있어요?
+    그레이스: 좋아요, 그렇게 하세요. 서류에 남편이 설명한 적 없는 돈을 정기적으로 받았다고 쓰셨잖아요. 더 말씀해 주실 수 있어요?
 
 109. RHONDA: Not on the record. Off the record first. Then I'll decide.
-    론다: 공개로는 안 돼요. 먼저 비보도로. 그다음에 정할게요.
+    론다: 실명으로는 안 돼요. 먼저 비보도로. 그다음에 정할게요.
 
 110. GRACE: Off the record.
     그레이스: 비보도로요.
@@ -369,10 +369,10 @@
     그레이스: 왜 헤어지셨어요?
 
 119. RHONDA: In 2024, my son's best friend died. Sixteen. A pill. In Laredo. At the funeral, I looked at my husband, and I suddenly wanted to know. Everything. And I knew he would never tell me. So I left.
-    론다: 2024년에 우리 아들 제일 친한 친구가 죽었어요. 열여섯. 알약 하나. 라레도에서. 장례식에서 남편을 보는데 갑자기 알고 싶어졌어요. 전부 다. 그리고 그 사람이 절대 말해 주지 않을 거라는 걸 알았어요. 그래서 떠났어요.
+    론다: 2024년에 우리 아들 제일 친한 친구가 죽었어요. 열여섯. 알약 한 알. 라레도에서. 장례식에서 남편을 보는데 갑자기 알고 싶어졌어요. 전부 다. 그리고 그 사람이 절대 말해 주지 않을 거라는 걸 알았어요. 그래서 떠났어요.
 
 120. GRACE: I'm sorry.
-    그레이스: 죄송해요.
+    그레이스: 안타깝네요.
 
 121. RHONDA: I don't know if the money and the pill have anything to do with each other. I really don't. But I couldn't sleep next to a man who wouldn't tell me where our boat came from.
     론다: 그 돈이랑 그 알약이 서로 관계가 있는지는 몰라요. 정말 몰라요. 하지만 우리 보트가 어디서 왔는지 말해 주지 않는 남자 옆에서 잠을 잘 수가 없었어요.
@@ -381,7 +381,7 @@
     그레이스: 콜린스 씨. 이 중에 뭐라도 써도 될까요? 이름 없이요?
 
 123. RHONDA: One sentence. On the record. With my name. Because it's already in a court file with my name. You can say I stand by my sworn statement. That's all. Nothing about the ranch. Nothing about Fridays.
-    론다: 한 문장. 공개로. 내 이름으로. 이미 내 이름으로 법원 서류에 있으니까요. 내가 선서 진술을 고수한다고 써도 돼요. 그게 다예요. 목장 얘기는 안 돼요. 금요일 얘기도 안 되고요.
+    론다: 한 문장. 공식적으로. 내 이름으로. 이미 내 이름으로 법원 서류에 있으니까요. 내가 선서 진술을 고수한다고 써도 돼요. 그게 다예요. 목장 얘기는 안 돼요. 금요일 얘기도 안 되고요.
 
 124. GRACE: "Rhonda Collins said she stands by her sworn statement."
     그레이스: "론다 콜린스는 자신의 선서 진술을 고수한다고 말했다."
@@ -399,7 +399,7 @@
     그레이스: 네. 서면으로요. 보도 전에요. 대답할 기회가 있을 거예요.
 
 129. RHONDA: He won't answer. He never answers. That's what eighteen years taught him. Good night, Grace.
-    론다: 대답 안 할 거예요. 그 사람은 절대 대답 안 해요. 18년이 그걸 가르쳤죠. 잘 자요, 그레이스.
+    론다: 대답 안 할 거예요. 그 사람은 절대 대답 안 해요. 18년 동안 몸에 밴 거죠. 잘 자요, 그레이스.
 
 130. ROSA: How did she sound?
     로사: 목소리가 어땠어?
@@ -414,7 +414,7 @@
     그레이스: 그러다 어느 날 더는 못 하게 되는 거죠.
 
 134. GWEN: Here's what we can write. Collins's assets, from the sworn file. His public salary range. His sworn answer: "gifts from a family friend." Her one sentence. The photo, and only as a fact: he attended an event at Tolley's ranch.
-    그웬: 우리가 쓸 수 있는 건 이래요. 선서 서류에 나온 콜린스의 재산. 공개된 그의 급여 범위. 그의 선서 답변 "가족 친구가 준 선물." 그녀의 한 문장. 사진은 사실로만요. 그가 톨리 목장 행사에 참석했다는 거.
+    그웬: 우리가 쓸 수 있는 건 이래요. 선서 서류에 나온 콜린스의 재산. 공개된 급여 범위. 그의 선서 답변 "가족 친구가 준 선물." 론다의 한 문장. 사진은 사실로만요. 그가 톨리 목장 행사에 참석했다는 거.
 
 135. CAL: And what can't we write?
     칼: 그럼 못 쓰는 건?
@@ -438,7 +438,7 @@
     데즈: 미세스 오, 무슨 국이에요?
 
 142. MRS. OH: Beef and radish. My mother's. For people who come home from far away.
-    미세스 오: 소고기 무국. 우리 엄마 거. 멀리서 돌아온 사람들을 위한 거.
+    미세스 오: 소고기 무국. 우리 엄마 방식으로. 멀리서 돌아온 사람들을 위한 거.
 
 143. DEZ: I came home from Laredo.
     데즈: 전 라레도에서 돌아왔어요.

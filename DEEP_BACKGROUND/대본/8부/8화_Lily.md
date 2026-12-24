@@ -5,7 +5,7 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 8부 8화 · 서사 기능: 위기
 > - 배경: 메릴랜드 타코마파크, 캐런의 집 부엌(화요일 오전 7시) → 같은 집 계단(오전 7시 30분) → 빨래방 2층, 그웬과 로렌(오후) → 캐런의 집 현관(밤) → 빨래방 1층(수요일 밤, 로사의 검사 결과). 2028년 10월 24일~25일.
-> - 등장인물: Cal, Karen, Lily, Gwen, Lauren(전화), Rosa, Grace, Mrs. Oh, Dez, Officer Reyes(지역 경찰)
+> - 등장인물: Cal, Karen, Lily, Gwen, Lauren(전화), Rosa, Grace, Mrs. Oh, Dez, Priya, Officer Reyes(지역 경찰)
 > - 난이도: B1–B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "dox", "a threat", "quit", "You always choose the story.", "a patrol car", "take it down", "Don't make me the reason.", "call first"
 > - 복선/연결: 미소 게시물 밑에 올라온 학교 이름과 거리 · 네트워크 계정들의 협박 댓글 · 지역 경찰의 순찰 · 로렌: 넷째 줄 "구체적 위협" · 칼 "Maybe I should quit." · 릴리 "If you quit, they win. And I'll be the reason." · 캐런 "I'm not asking you to quit. I'm asking you to call first." · 로사 부하 검사 '비정상', 시술 권고 → "After the election."(→9화)
@@ -15,7 +15,7 @@
 ## 대본
 
 001. KAREN: You came. At seven a.m. That's new.
-    캐런: 왔네. 아침 7시에. 처음이네.
+    캐런: 왔네. 아침 7시에. 웬일이래.
 
 002. CAL: Is she okay?
     칼: 괜찮아?
@@ -48,16 +48,16 @@
     캐런: 릴리가 직접 올렸어. 토요일에. "내가 각주 7번이야." 자랑스러워했지. 200명이 좋아요 눌렀어. 모르는 사람들까지.
 
 012. CAL: Oh, Lil. She was proud of a footnote. And somebody used her pride to find her. That's the worst part.
-    칼: 아, 릴. 각주 하나를 자랑스러워했을 뿐인데. 누가 그 자랑을 이용해서 그 애를 찾아냈어. 그게 제일 나빠.
+    칼: 아, 릴. 각주 하나를 자랑스러워했을 뿐인데. 누가 그 자랑을 이용해서 그 애를 찾아냈어. 그게 제일 끔찍해.
 
 013. KAREN: Don't "Oh, Lil." She's sixteen. Sixteen-year-olds post things. You know who doesn't post things? Fathers who aren't famous for the wrong reasons.
-    캐런: "아, 릴" 하지 마. 열여섯 살이야. 열여섯 살은 뭘 올려. 누가 안 올리는지 알아? 엉뚱한 이유로 유명하지 않은 아빠들.
+    캐런: "아, 릴" 하지 마. 열여섯 살이야. 열여섯 살은 원래 이것저것 올려. 누가 안 올리는지 알아? 엉뚱한 이유로 유명하지 않은 아빠들.
 
 014. CAL: And after that?
     칼: 그다음엔?
 
 015. KAREN: After that, fifty more comments. In an hour. Most were just ugly. "Like father, like daughter." Some were worse. One said, "Maybe someone should visit Holly Avenue and ask her about her dad's money."
-    캐런: 그다음엔 댓글 50개 더. 한 시간 만에. 대부분 그냥 추했어. "그 아버지에 그 딸." 어떤 건 더 심했고. 하나는 "누가 홀리 애비뉴에 가서 아빠 돈에 대해 물어봐야겠네"라고 했어.
+    캐런: 그다음엔 댓글 50개 더. 한 시간 만에. 대부분은 그냥 악플이었어. "그 아버지에 그 딸." 어떤 건 더 심했고. 하나는 "누가 홀리 애비뉴에 가서 걔한테 아빠 돈에 대해 물어봐야겠네"라고 했어.
 
 016. CAL: That's a threat.
     칼: 그건 협박이야.
@@ -138,10 +138,10 @@
     릴리: 내 거리야. 내 학교야. 미소 게시물에 있는 내 얼굴이야. 조금은 내 결정이기도 해.
 
 042. CAL: You sound like a debater.
-    칼: 토론하는 사람처럼 말하네.
+    칼: 토론 선수처럼 말하네.
 
 043. LILY: I am a debater. I lost the final by one point. Because a boy from Annapolis talked faster. Not because he was right.
-    릴리: 나 토론하는 사람이야. 결승에서 1점 차로 졌어. 아나폴리스 남자애가 말을 더 빨리 해서. 걔가 맞아서가 아니라.
+    릴리: 나 토론 선수야. 결승에서 1점 차로 졌어. 아나폴리스 남자애가 말을 더 빨리 해서. 걔가 맞아서가 아니라.
 
 044. CAL: I wasn't there.
     칼: 난 거기 없었지.
@@ -153,7 +153,7 @@
     칼: 미안해, 릴.
 
 047. LILY: I know. Mom's right. You always choose the story. But you know what? I read the stories. All of them. Corey. Mei. Joy. Delia. You chose them. Somebody had to.
-    릴리: 알아. 엄마 말이 맞아. 아빠는 늘 기사를 골라. 근데 있잖아? 나 그 기사들 읽어. 전부. 코리. 메이. 조이. 델리아. 아빠가 그 사람들을 골랐잖아. 누군가는 해야 했고.
+    릴리: 알아. 엄마 말이 맞아. 아빠는 늘 기사를 골라. 근데 그거 알아? 나 그 기사들 읽어. 전부. 코리. 메이. 조이. 델리아. 아빠가 그 사람들을 골랐잖아. 누군가는 해야 했고.
 
 048. KAREN: Lily.
     캐런: 릴리.
@@ -204,7 +204,7 @@
     로렌: 넷째는 내가 6월에 우리 아들한테 한 거야. 살아남았어. 커브볼도 더 잘 던지게 됐고.
 
 064. GWEN: And from our side. We never write Lily's name. Or her school. Or her street. Not even to say they were posted. We describe it as "personal information about a reporter's family." That's all.
-    그웬: 그리고 우리 쪽에서. 릴리 이름은 절대 안 써요. 학교도. 거리도. 그게 올라왔다는 말을 하기 위해서조차요. "기자 가족에 대한 개인 정보"라고만 설명해요. 그게 다예요.
+    그웬: 그리고 우리 쪽에서. 릴리 이름은 절대 안 써요. 학교도. 거리도. 그게 유출됐다고 알릴 때조차요. "기자 가족에 대한 개인 정보"라고만 설명해요. 그게 다예요.
 
 065. GRACE: Wait, can I ask something? What does "dox" mean? I keep seeing it.
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "독싱"이 뭐예요? 계속 보여요.
@@ -225,7 +225,7 @@
     칼: 로사, 선거 11일 전이에요.
 
 071. ROSA: It's sixteen years of Lily. The election happens every two years.
-    로사: 릴리는 16년이야. 선거는 2년마다 있고.
+    로사: 릴리의 16년이 걸린 일이야. 선거는 2년마다 있고.
 
 072. CAL: You've never said that either.
     칼: 로사도 그런 말 한 번도 안 했잖아요.
@@ -243,7 +243,7 @@
     캐런: 손님방에서 지내도 돼. 이번 주만. 익숙해지지 마.
 
 077. CAL: Thank you. I'll sleep on the floor if I have to. I just want to be on the same side of the door as Lily.
-    칼: 고마워. 필요하면 바닥에서 잘게. 그냥 릴리랑 같은 쪽 문 안에 있고 싶어.
+    칼: 고마워. 필요하면 바닥에서 잘게. 그냥 릴리랑 같은 문 안쪽에 있고 싶어.
 
 078. KAREN: Don't thank me. Thank Lily. She said, "Let him stay. He'll make bad pancakes and we'll pretend they're good."
     캐런: 나한테 고마워하지 마. 릴리한테 해. "있게 해 줘. 맛없는 팬케이크 만들 거고 우린 맛있는 척할 거야"라고 했어.
@@ -251,7 +251,7 @@
 079. CAL: My pancakes are fine.
     칼: 내 팬케이크 괜찮은데.
 
-080. KAREN: They're terrible. You put too much baking powder. They taste like a science experiment.
+080. KAREN: They're terrible. You put in too much baking powder. They taste like a science experiment.
     캐런: 끔찍해. 베이킹파우더를 너무 많이 넣잖아. 과학 실험 맛이 나.
 
 081. CAL: You never said that in sixteen years.
@@ -297,7 +297,7 @@
     캐런: 하루면 만족할게.
 
 095. CAL: Then here's one. Tomorrow, or the day after, our story about the money comes out. Or maybe after the election. We decide on Friday. When it comes out, people will be angry again. At me. Maybe at you. Officer Reyes should stay another week.
-    칼: 그럼 하나 할게. 내일이나 모레, 아니면 선거 뒤에 돈에 관한 우리 기사가 나와. 금요일에 정해. 나오면 사람들이 또 화낼 거야. 나한테. 어쩌면 당신한테도. 레예스 경관이 일주일 더 있어야 할 거야.
+    칼: 그럼 지금 하나 할게. 내일이나 모레, 아니면 선거 뒤에 돈에 관한 우리 기사가 나와. 금요일에 정해. 나오면 사람들이 또 화낼 거야. 나한테. 어쩌면 당신한테도. 레예스 경관이 일주일 더 있어야 할 거야.
 
 096. KAREN: That's a phone call.
     캐런: 그게 전화 한 통이야.
@@ -348,7 +348,7 @@
     그레이스: 미세스 오는 왜 돌아오셨어요?
 
 112. MRS. OH: Someone had to close the laundromat. And make soup. For when she comes home.
-    미세스 오: 누군가는 빨래방 문을 닫아야지. 그리고 국도 끓이고. 집에 올 때를 위해서.
+    미세스 오: 누군가는 빨래방 문을 닫아야지. 그리고 국도 끓이고. 로사가 집에 오면 먹으라고.
 
 113. GRACE: What kind of soup?
     그레이스: 무슨 국이요?
@@ -378,13 +378,13 @@
     그레이스: 언제요? 로사, 곧이라고 했다고 말해 줘요. 이번 주라고 했다고 말해 줘요.
 
 122. ROSA: They wanted Friday.
-    로사: 금요일을 원했어.
+    로사: 금요일에 하재.
 
 123. GRACE: And?
     그레이스: 그래서요?
 
 124. ROSA: I said, "After the election. November eighth." The doctor looked at me for a long time. He said, "Ms. Delgado, your heart doesn't know about elections."
-    로사: "선거 끝나고요. 11월 8일." 의사가 날 한참 봤어. "델가도 씨, 당신 심장은 선거 같은 거 몰라요"라고 하더라.
+    로사: "선거 끝나고요. 11월 8일에요"라고 했지. 의사가 날 한참 봤어. "델가도 씨, 당신 심장은 선거 같은 거 몰라요"라고 하더라.
 
 125. GRACE: That's what Mrs. Oh said.
     그레이스: 그거 미세스 오가 한 말이잖아요.

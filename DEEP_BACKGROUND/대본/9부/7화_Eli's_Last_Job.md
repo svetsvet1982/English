@@ -27,7 +27,7 @@
     일라이: 그 사람은 날 그렇게 생각하는군요.
 
 005. LAUREN: That's what he hopes you are. So let him hope. They want you back, Eli. So go back. With us. One meeting. Recorded. Legal. Everything we say goes on paper first.
-    로렌: 그렇길 바라는 거죠. 그러니까 바라게 둬요. 당신을 다시 원해요, 일라이. 그러니까 돌아가요. 우리랑 같이. 만남 한 번. 녹음. 합법. 우리가 하는 말은 전부 먼저 종이에 적어요.
+    로렌: 그렇길 바라는 거죠. 그러니까 바라게 둬요. 그쪽이 당신을 다시 원하고 있어요, 일라이. 그러니까 돌아가요. 우리랑 같이. 만남 한 번. 녹음. 합법. 우리가 하는 말은 전부 먼저 종이에 적어요.
 
 006. HARRIET: Before Eli answers. Gwen is here. As a friend. Not as his lawyer. I'm his lawyer. Gwen, you have two minutes. Then you leave the room.
     해리엇: 일라이가 답하기 전에. 그웬이 여기 있어요. 친구로. 변호사로서가 아니라. 변호사는 나예요. 그웬, 2분 줄게요. 그다음엔 방에서 나가요.
@@ -39,13 +39,13 @@
     일라이: 왜요?
 
 009. GWEN: Because if the Basement sends you, you're our spy. And everything you get belongs to a newspaper that used a spy. Victor would love that. If the FBI sends you, you're a witness. That's clean.
-    그웬: 베이스먼트가 보내면 당신은 우리 스파이예요. 그럼 당신이 얻는 건 전부 스파이를 쓴 신문 거예요. 빅터가 좋아하겠죠. FBI가 보내면 당신은 증인이에요. 그건 깨끗해요.
+    그웬: 베이스먼트가 보내면 당신은 우리 스파이예요. 그럼 당신이 얻는 건 전부 스파이를 쓴 신문이 얻은 게 돼요. 빅터가 좋아하겠죠. FBI가 보내면 당신은 증인이에요. 그건 깨끗해요.
 
 010. ELI: Clean.
     일라이: 깨끗하다.
 
 011. GWEN: Clean. For once in this story. I'm leaving now. Eli. Whatever you decide. Mrs. Oh is making soup on Thursday.
-    그웬: 깨끗해요. 이 이야기에서 처음으로. 이제 나갈게요. 일라이. 뭘 결정하든. 미세스 오가 목요일에 국을 끓여요.
+    그웬: 깨끗해요. 이번 일에서 모처럼. 이제 나갈게요. 일라이. 뭘 결정하든. 미세스 오가 목요일에 국을 끓여요.
 
 012. ELI: What kind?
     일라이: 무슨 국이요?
@@ -66,7 +66,7 @@
     일라이: 잠깐, 뭐 하나 물어봐도 돼요? 그레이스가 없으니까 내가 물을게요. 동의 녹음이 뭐예요?
 
 018. LAUREN: A recording where one person in the conversation agrees to be recorded. You. In D.C., that's enough. We don't need a judge. We just need you to say yes. On paper.
-    로렌: 대화 참여자 한 명이 녹음에 동의하는 녹음이요. 당신이요. D.C.에선 그걸로 충분해요. 판사 필요 없어요. 당신이 좋다고만 하면 돼요. 종이에.
+    로렌: 대화 참여자 중 한 명이 동의하고 하는 녹음이요. 당신이요. D.C.에선 그걸로 충분해요. 판사 필요 없어요. 당신이 좋다고만 하면 돼요. 종이에.
 
 019. ELI: And if it goes wrong?
     일라이: 잘못되면요?
@@ -78,13 +78,13 @@
     일라이: 형한테 말해도 돼요? 조시가 매일 밤 피츠버그에서 전화해요. 내 목소리만 들어도 알 거예요.
 
 022. HARRIET: No. Josh is part of why they think you'll come. Let them think it. After, you can tell him everything.
-    해리엇: 안 돼요. 조시는 그들이 당신이 올 거라고 생각하는 이유 중 하나예요. 그렇게 생각하게 둬요. 끝나면 다 말해도 돼요.
+    해리엇: 안 돼요. 그쪽이 당신이 올 거라고 믿는 이유 중 하나가 조시예요. 그렇게 생각하게 둬요. 끝나면 다 말해도 돼요.
 
 023. ELI: What's the line? The one I send?
     일라이: 한 줄이 뭐예요? 내가 보낼 거?
 
 024. LAUREN: "Yes. More than I should."
-    로렌: "응. 그러면 안 되는 것보다 더."
+    로렌: "응. 그러면 안 되는데도 많이."
 
 025. ELI: That's terrible. That's exactly what I'd say.
     일라이: 끔찍하네요. 딱 내가 할 말이에요.
@@ -111,10 +111,10 @@
     데즈: 생각하지 마. 적지 마. 벽에 붙이지 마. 네가 생각하는 그거라면, 우리가 할 수 있는 제일 좋은 건 모르는 거야.
 
 033. GRACE: Wait, can I ask something? How do you not think about something?
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 뭔가를 어떻게 생각 안 해요?
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 어떻게 하면 뭔가를 생각 안 할 수 있어요?
 
 034. DEZ: Army trick. You think about something else. Very hard. Pick a job.
-    데즈: 육군 요령. 다른 걸 생각해. 아주 세게. 일을 하나 골라.
+    데즈: 육군 요령. 다른 걸 생각해. 아주 열심히. 일을 하나 골라.
 
 035. GRACE: Okay. Cal. Friday. The court moved your date. December eighth. Gwen asked for three more days. The judge said yes. So. We practice.
     그레이스: 좋아요. 칼. 금요일. 법원이 날짜를 옮겼어요. 12월 8일. 그웬이 사흘 더 달라고 했어요. 판사가 좋다고 했고요. 그러니까. 연습해요.
@@ -138,7 +138,7 @@
     일라이: 직접 들으니 목소리가 다르네요.
 
 042. DUNNING: Everyone sounds different on the phone. Taller. Kinder. More frightening. Which was I?
-    더닝: 전화로는 다 다르게 들려요. 더 크게. 더 친절하게. 더 무섭게. 나는 어땠어요?
+    더닝: 전화로는 다 다르게 들려요. 더 커 보이거나. 더 친절하거나. 더 무섭거나. 나는 어땠어요?
 
 043. ELI: Frightening.
     일라이: 무서웠어요.
@@ -150,7 +150,7 @@
     일라이: 아니요. 고마워요. 아직은.
 
 046. DUNNING: Not yet. I like that. Mr. Brandt, I'll be honest. I'm in an unusual position. My photo is on the internet. A newspaper says I have a title. Your newspaper.
-    더닝: 아직은. 마음에 드네요. 브랜트 씨, 솔직하게 말할게요. 내가 특이한 입장이에요. 내 사진이 인터넷에 있어요. 어떤 신문이 나한테 직함이 있대요. 당신 신문이.
+    더닝: 아직은. 마음에 드네요. 브랜트 씨, 솔직하게 말할게요. 내가 좀 특이한 처지가 됐어요. 내 사진이 인터넷에 있어요. 어떤 신문이 나한테 직함이 있대요. 당신 신문이.
 
 047. ELI: It's not my newspaper anymore. They don't let me upstairs. I sit by the dryer.
     일라이: 이제 내 신문 아니에요. 위층에 못 올라가게 해요. 건조기 옆에 앉아 있어요.
@@ -162,7 +162,7 @@
     일라이: 습관. 국. 프리야가 가끔 옆에 앉게 해 줘요. 모르겠어요. 그냥 기계 소리가 좋은가 봐요.
 
 050. DUNNING: The soup. The Korean woman. She did my shirt. Too much starch. On purpose, I think. I respect that.
-    더닝: 국. 그 한국 여자. 내 셔츠를 했죠. 풀을 너무 많이. 일부러인 것 같아요. 존중해요.
+    더닝: 국. 그 한국 여자. 내 셔츠를 빨았죠. 풀을 너무 많이. 일부러인 것 같아요. 그런 건 높이 사요.
 
 051. ELI: Your shirt? I thought it was Victor's.
     일라이: 당신 셔츠요? 빅터 건 줄 알았는데.
@@ -219,7 +219,7 @@
     일라이: 그 여자.
 
 069. DUNNING: Did I say "she"? How careless. It's the light in here. It makes me honest.
-    더닝: 내가 "그 여자"라고 했어요? 부주의했네. 여기 빛 때문이에요. 날 정직하게 만들어요.
+    더닝: 내가 "그 여자"라고 했어요? 내가 경솔했네요. 여기 빛 때문이에요. 날 정직하게 만들어요.
 
 070. ELI: I need coffee.
     일라이: 커피가 필요해요.
@@ -234,7 +234,7 @@
     더닝: 너무 오래 걸리지 마요. 목요일. 그냥 궁금해서.
 
 074. LAUREN: Sit. Breathe. Drink this. It's actual coffee. You earned it.
-    로렌: 앉아요. 숨 쉬어요. 이거 마셔요. 진짜 커피예요. 자격 있어요.
+    로렌: 앉아요. 숨 쉬어요. 이거 마셔요. 진짜 커피예요. 마실 자격 있어요.
 
 075. ELI: I said it too early. The safe word. He was still talking.
     일라이: 너무 일찍 말했어요. 안전 단어. 아직 말하고 있었는데.
@@ -261,7 +261,7 @@
     일라이: 그게 나쁜 거예요?
 
 083. LAUREN: For them. Destroying records to stop an investigation is a crime. It's called obstruction of justice. And now we have a man who works for Victor Halvorsen saying, on tape, that it's happening. With a date.
-    로렌: 그 사람들한테는요. 수사를 막으려고 기록을 없애는 건 범죄예요. 사법 방해라고 해요. 그리고 이제 빅터 핼버슨 밑에서 일하는 남자가 녹음된 채로 그게 일어나고 있다고 말했어요. 날짜까지.
+    로렌: 그 사람들한테는요. 수사를 막으려고 기록을 없애는 건 범죄예요. 사법 방해라고 해요. 그리고 이제 빅터 핼버슨 밑에서 일하는 남자가 녹음 테이프에서 그게 일어나고 있다고 말했어요. 날짜까지.
 
 084. ELI: So you can stop it?
     일라이: 그럼 막을 수 있어요?
@@ -315,7 +315,7 @@
     그웬: 그건 왜요? 이름의 반밖에 안 되잖아요.
 
 101. CAL: Because half a name is how you find a whole one. Man or woman. Old or young. Lawyer or accountant. Ten small answers make one big answer.
-    칼: 이름의 반이 온전한 이름을 찾는 방법이니까요. 남자냐 여자냐. 늙었냐 젊었냐. 변호사냐 회계사냐. 작은 답 열 개가 큰 답 하나가 돼요.
+    칼: 이름 반쪽이 있으면 온전한 이름을 찾을 수 있으니까요. 남자냐 여자냐. 늙었냐 젊었냐. 변호사냐 회계사냐. 작은 답 열 개가 큰 답 하나가 돼요.
 
 102. GWEN: Perfect. Grace. What's the hardest question he'll ask?
     그웬: 완벽해요. 그레이스. 그 사람이 할 제일 어려운 질문이 뭘까요?
@@ -336,7 +336,7 @@
     그웬: 더 짧게.
 
 108. CAL: "That's their choice. Not mine."
-    칼: "그건 그 사람의 선택입니다. 내 것이 아니고요."
+    칼: "그건 그 사람이 선택할 일입니다. 내가 아니라."
 
 109. GWEN: Good. You said "their." Not "her." Keep doing that. Even in your sleep.
     그웬: 좋아요. "그 여자"가 아니라 "그 사람"이라고 했어요. 계속 그렇게 해요. 자면서도.
@@ -366,7 +366,7 @@
     그웬: FBI는 오전 9시 전엔 절대 뭘 분명하게 말 안 하거든요. 그건 수색이에요. 판사가 어젯밤 영장에 서명했어요. 문을 봐요.
 
 118. CAL: Who's that? At the door. Letting them in. With a key.
-    칼: 저 사람 누구야? 문 앞에. 그들을 들여보내네. 열쇠로.
+    칼: 저 사람 누구야? 문 앞에. 요원들을 들여보내네. 열쇠로.
 
 119. PRIYA: I can't see her face. She's with a man in a suit. He's holding a briefcase. He looks like a lawyer.
     프리야: 얼굴은 안 보여요. 정장 입은 남자랑 같이 있어요. 서류 가방 들고. 변호사 같아요.
@@ -390,7 +390,7 @@
     칼: 그레이스.
 
 126. GRACE: I'm thinking about something else. Very hard. Soup. Mrs. Oh's soup. Thursday. Today's Thursday.
-    그레이스: 다른 거 생각하고 있어요. 아주 세게. 국. 미세스 오 국. 목요일. 오늘 목요일이에요.
+    그레이스: 다른 거 생각하고 있어요. 아주 열심히. 국. 미세스 오 국. 목요일. 오늘 목요일이에요.
 
 127. PRIYA: Victor. On screen. Getting out of a car. Outside the building. He's saying something.
     프리야: 빅터. 화면에. 차에서 내려요. 건물 밖에서. 뭐라고 해요.
@@ -423,19 +423,19 @@
     그레이스: 무슨 국이에요?
 
 137. MRS. OH: Miyeok-guk. Seaweed soup.
-    미세스 오: 미역국. 해초 국.
+    미세스 오: 미역국. 미역으로 끓인 국.
 
 138. GRACE: Mrs. Oh. That's birthday soup. It's not Eli's birthday.
-    그레이스: 미세스 오. 그건 생일 국이잖아요. 일라이 생일 아닌데요.
+    그레이스: 미세스 오. 그건 생일에 먹는 국이잖아요. 일라이 생일 아닌데요.
 
 139. MRS. OH: In Korea, we eat it on birthdays. And after something hard. When a person comes back new. Mothers eat it after a baby. To get strong again.
-    미세스 오: 한국에선 생일에 먹어. 그리고 힘든 일 뒤에. 사람이 새로 돌아왔을 때. 엄마들은 아기 낳고 먹지. 다시 기운 차리려고.
+    미세스 오: 한국에선 생일에 먹어. 그리고 힘든 일 뒤에. 사람이 새사람이 돼서 돌아왔을 때. 엄마들은 아기 낳고 먹지. 다시 기운 차리려고.
 
 140. ELI: I'm not new, Mrs. Oh. I'm the same person who sat at that table and lied to all of you for a year.
-    일라이: 나 새로운 사람 아니에요, 미세스 오. 저 탁자에 앉아서 1년 동안 모두한테 거짓말한 그 사람이에요.
+    일라이: 난 새사람 아니에요, 미세스 오. 저 탁자에 앉아서 1년 동안 모두한테 거짓말한 그 사람이에요.
 
 141. MRS. OH: You're a little new. I can see it. Your shoulders. They used to be up here. By your ears. For two years. Now they're down.
-    미세스 오: 조금 새로워. 보여. 네 어깨. 전엔 여기 있었지. 귀 옆에. 2년 동안. 이제 내려왔어.
+    미세스 오: 조금은 새사람이야. 보여. 네 어깨. 전엔 여기 있었지. 귀 옆에. 2년 동안. 이제 내려왔어.
 
 142. PRIYA: Eli. Sit next to me.
     프리야: 일라이. 내 옆에 앉아요.
@@ -450,7 +450,7 @@
     일라이: 한 달 감면.
 
 146. PRIYA: Don't push it.
-    프리야: 너무 밀어붙이지 마요.
+    프리야: 욕심내지 마요.
 
 147. CAL: Eli.
     칼: 일라이.
@@ -479,7 +479,7 @@
 - **obstruction of justice** — 사법 방해 (083)
 - **probable cause** — 상당한 이유 (085)
 - **Respectfully, I decline to answer.** — 외람되지만 답변을 거부합니다 (095)
-- **Half a name is how you find a whole one.** — 이름의 반이 온전한 이름을 찾는 방법 (101)
+- **Half a name is how you find a whole one.** — 이름 반쪽으로 온전한 이름을 찾는다 (101)
 - **court-authorized activity** — 법원이 승인한 활동(수색의 공식 표현) (115)
 - **Miyeok-guk** — 미역국(생일·힘든 일 뒤에 먹는 국) (137–139)
 

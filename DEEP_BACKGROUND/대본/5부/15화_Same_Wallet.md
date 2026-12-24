@@ -18,7 +18,7 @@
     프리야: 시작해요. 다들. 기자회견. 휴스턴.
 
 002. US ATTORNEY: Good morning. Today, we are announcing charges against three individuals in connection with a network that moved counterfeit pills and the money from those pills across the southern border.
-    연방 검사장: 좋은 아침입니다. 오늘 우리는 위조 알약과 그 알약에서 나온 돈을 남부 국경 너머로 옮긴 네트워크와 관련해 세 명에 대한 기소를 발표합니다.
+    연방 검사장: 안녕하십니까. 오늘 우리는 위조 알약과 그 알약에서 나온 돈을 남부 국경 너머로 옮긴 네트워크와 관련해 세 명에 대한 기소를 발표합니다.
 
 003. GRACE: Three. Angie's text said three. I've been wondering for four hours who the three are.
     그레이스: 셋. 앤지 문자에도 셋이라고 했죠. 그 셋이 누군지 네 시간째 궁금했어요.
@@ -33,7 +33,7 @@
     연방 검사장: 라레도 거주 트래비스 킨케이드(34)는 공모 및 공무원 뇌물 공여 혐의로 기소되었습니다.
 
 007. DEZ: Junior. The man who told me everybody carries envelopes. Now somebody is carrying him.
-    데즈: 주니어. 다들 봉투 나른다고 나한테 말한 그 남자. 이제 누가 그 사람을 나르고 있네.
+    데즈: 주니어. 다들 봉투 나른다고 나한테 말한 그 남자. 이제는 그 사람이 실려 가는 신세네.
 
 008. US ATTORNEY: And Lyle Mabry, forty-four, of Houston, is charged with money laundering conspiracy. Mr. Mabry is alleged to have collected cash on behalf of a broker network that was the subject of an earlier indictment in Chicago.
     연방 검사장: 그리고 휴스턴 거주 라일 메이브리(44)는 자금 세탁 공모 혐의로 기소되었습니다. 메이브리 씨는 앞서 시카고에서 기소된 브로커 네트워크를 대신해 현금을 수거한 혐의를 받고 있습니다.
@@ -51,7 +51,7 @@
     그웬: 판사가 내주는 허가예요. 어떤 장소에 들어가서 증거를 가져갈 수 있게요. 경찰은 그냥 건물에 걸어 들어갈 수 없어요. 판사가 먼저 타당한 이유가 있다고 동의해야 해요.
 
 013. CAL: A Laredo freight company. He didn't say the name.
-    칼: 라레도의 한 화물 회사. 이름은 안 말했네.
+    칼: 라레도의 한 화물 회사. 이름은 안 밝혔네.
 
 014. JORDAN: But reporters in Laredo are already outside Tri-Coast. The Laredo TV station has a camera at the gate. The same station that aired the hit piece.
     조던: 근데 라레도 기자들이 벌써 트라이코스트 밖에 와 있어요. 그 라레도 TV 방송국이 정문에 카메라를 대 놨어요. 그 공격 기사 방송한 그 방송국이요.
@@ -72,7 +72,7 @@
     칼: "오늘은."
 
 020. GWEN: I'm a lawyer, Cal. I always mean "today."
-    그웬: 난 변호사예요, 칼. 늘 "오늘은"이라는 뜻이에요.
+    그웬: 난 변호사예요, 칼. 내 말엔 늘 "오늘은"이 붙어 있어요.
 
 021. US ATTORNEY: I'd like to invite the lead investigator from the Drug Enforcement Administration to say a few words.
     연방 검사장: 마약단속국의 수사 책임자에게 몇 마디 부탁드리겠습니다.
@@ -159,13 +159,13 @@
     론다: 오늘 아침에 요원들이 우리 집에 왔어요. 나 때문이 아니라. 보트 때문에요. 보트를 가져갔어요. 우리 아들이 창문으로 봤어요.
 
 049. GRACE: I'm sorry.
-    그레이스: 죄송해요.
+    그레이스: 안타깝네요.
 
 050. RHONDA: Don't be. He said, "Good. Now I know where it came from." He's seventeen. His best friend died from a pill in 2024. He knew before I did.
     론다: 그러지 마요. 아들이 "잘됐어. 이제 그게 어디서 왔는지 알겠네"라고 했어요. 열일곱이에요. 2024년에 제일 친한 친구가 알약으로 죽었어요. 나보다 먼저 알았던 거예요.
 
 051. GRACE: Ms. Collins, is there anything you want to add? On the record?
-    그레이스: 콜린스 씨, 공개로 덧붙이고 싶은 게 있으세요?
+    그레이스: 콜린스 씨, 실명으로 덧붙이고 싶은 게 있으세요?
 
 052. RHONDA: Same as before. "I stand by my sworn statement." And one more. "I'm glad my son doesn't have to wonder anymore."
     론다: 전이랑 같아요. "나는 선서 진술을 고수한다." 그리고 하나 더. "아들이 더는 궁금해하지 않아도 돼서 다행이다."
@@ -216,7 +216,7 @@
     오지: 불고기가 뭐예요?
 
 068. MRS. OH: Beef. Sweet. Korean barbecue. Better than Texas barbecue.
-    미세스 오: 소고기. 달달한. 한국식 바비큐. 텍사스 바비큐보다 맛있어.
+    미세스 오: 소고기. 달짝지근해. 한국식 바비큐. 텍사스 바비큐보다 맛있어.
 
 069. OZZIE: Ma'am, in Texas, those are fighting words.
     오지: 부인, 텍사스에선 그런 말 하면 싸움 나요.
@@ -240,7 +240,7 @@
     마리사: 토뇨가 한국 음식을 먹어 보고 싶어 했어요. 한 번도 못 먹어 본 유일한 음식이래요. 그 사람 대신 먹을 거예요.
 
 076. MRS. OH: Then eat twice. Once for you. Once for him.
-    미세스 오: 그럼 두 번 먹어. 한 번은 너. 한 번은 그 사람.
+    미세스 오: 그럼 두 번 먹어. 한 번은 네 몫. 한 번은 그 사람 몫.
 
 077. ELI: Mrs. Oh, I set the table. Fourteen places.
     일라이: 미세스 오, 상 차렸어요. 열네 자리.
@@ -300,10 +300,10 @@
     프리야: 테오가 화면에 있어요. 일주일 내내 그 큰 지갑을 지켜봤대요.
 
 096. TEO: Hello. I'm in my cold room. I want to show you three facts. Only facts. Things anyone could see on the public ledger.
-    테오: 안녕하세요. 내 추운 방이에요. 사실 세 개를 보여 드릴게요. 사실만요. 누구나 공개 장부에서 볼 수 있는 것들이요.
+    테오: 안녕하세요. 지금 내 추운 방에 있어요. 사실 세 개를 보여 드릴게요. 사실만요. 누구나 공개 장부에서 볼 수 있는 것들이요.
 
 097. ROSA: Go.
-    로사: 해요.
+    로사: 말해 줘요.
 
 098. TEO: Fact one. On Monday, April seventeenth, at six oh three a.m. Eastern, three minutes after your story went live, the big wallet sent forty million dollars in Anchor Dollar to a new wallet. One that had never been used before.
     테오: 사실 하나. 4월 17일 월요일, 동부 시간 오전 6시 3분, 당신들 기사가 올라가고 3분 뒤에, 그 큰 지갑이 앵커 달러로 4,000만 달러를 새 지갑으로 보냈어요. 한 번도 쓰인 적 없는 지갑으로요.
@@ -408,7 +408,7 @@
     미세스 오: 빤다고? 내 기계들처럼?
 
 132. GWEN: Like your machines. But with money.
-    그웬: 미세스 오의 기계들처럼요. 돈으로 하는 거죠.
+    그웬: 미세스 오의 기계들처럼요. 빠는 게 돈일 뿐이죠.
 
 133. MRS. OH: Then they stole the name of my business. I wash clothes. They wash money. I should sue them.
     미세스 오: 그럼 그 사람들이 내 사업 이름을 훔친 거네. 난 옷을 빨아. 그 사람들은 돈을 빨고. 고소해야겠어.
@@ -426,7 +426,7 @@
     오지: 부인, 그럴 순—
 
 138. MRS. OH: You can. You will. Drivers sleep ten hours. That's the law. Dez told me.
-    미세스 오: 할 수 있어. 할 거야. 운전사는 10시간 자. 그게 법이야. 데즈가 그랬어.
+    미세스 오: 할 수 있어. 할 거야. 운전사는 10시간 자야 해. 그게 법이야. 데즈가 그랬어.
 
 139. DEZ: She's right, Ozzie. It's the law.
     데즈: 맞는 말이에요, 오지. 그게 법이에요.

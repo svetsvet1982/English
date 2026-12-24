@@ -18,7 +18,7 @@
     헤이스: 모두 기립. 엘리너 휘틀로 판사님 주재.
 
 002. WHITLOW: Be seated. Happy New Year, everyone. I hope you slept. I didn't. I received a letter on Friday. It's unusual. I'm going to let the writer's lawyer read it into the record. Ms. Pickering?
-    휘틀로: 앉으세요. 새해 복 많이 받으세요, 여러분. 다들 잤길 바라요. 난 못 잤어요. 금요일에 편지를 받았어요. 이례적이에요. 작성자의 변호사가 기록을 위해 읽게 하겠습니다. 피커링 씨?
+    휘틀로: 앉으세요. 새해 복 많이 받으세요, 여러분. 다들 잘 주무셨길 바라요. 난 못 잤어요. 금요일에 편지를 받았어요. 이례적이에요. 작성자의 변호사가 기록을 위해 읽게 하겠습니다. 피커링 씨?
 
 003. PICKERING: Thank you, Your Honor. Joan Pickering. I represent Ms. Vera Ainsley. The letter is short. She wrote it by hand.
     피커링: 감사합니다, 재판장님. 조앤 피커링입니다. 베라 에인슬리 씨를 대리합니다. 편지는 짧습니다. 손으로 썼습니다.
@@ -72,7 +72,7 @@
     그웬: 끝까지 들어요.
 
 020. CAL: I've never doubted her handwriting. I doubt everything else. A letter can be written in a room full of people telling you what to write. I need to hear it from her. In person. Not from her lawyer. Not the FBI. Not me.
-    칼: 그 사람 손글씨는 의심한 적 없습니다. 나머진 다 의심합니다. 편지는 뭘 쓰라고 말하는 사람들로 가득한 방에서도 쓸 수 있으니까요. 그 사람한테서 직접 들어야 합니다. 대면으로. 변호사한테서가 아니라. FBI도. 나도.
+    칼: 그 사람 손글씨는 의심한 적 없습니다. 나머진 다 의심합니다. 편지는 뭘 쓰라고 말하는 사람들로 가득한 방에서도 쓸 수 있으니까요. 그 사람한테서 직접 들어야 합니다. 대면으로. 변호사한테서가 아니라. FBI한테서도 아니고. 나한테서도 아니고.
 
 021. WHITLOW: That's an unusual request from a man who's been in jail for twenty-five days.
     휘틀로: 25일째 감옥에 있는 사람치고 이례적인 요청이네요.
@@ -108,7 +108,7 @@
     칼: 왜 지금이에요? 진실을 말해 줘요. 편지 말고.
 
 032. VERA: The truth. On December nineteenth, I learned that Arthur knew the source was a woman. Don't ask how. The next morning, I called Joan. I'd had her number for seven weeks. In my coat pocket. Like your keys.
-    베라: 진실. 12월 19일에 아서가 출처가 여자라는 걸 안다는 걸 알게 됐어요. 어떻게인지는 묻지 마요. 다음 날 아침 조앤한테 전화했어요. 그 번호를 7주 동안 갖고 있었어요. 코트 주머니에. 당신 열쇠처럼.
+    베라: 진실. 12월 19일에 아서가 출처가 여자라는 걸 안다는 걸 알게 됐어요. 어떻게 알았는지는 묻지 마요. 다음 날 아침 조앤한테 전화했어요. 그 번호를 7주 동안 갖고 있었어요. 코트 주머니에. 당신 열쇠처럼.
 
 033. CAL: So you went because you were scared.
     칼: 그러니까 무서워서 갔군요.
@@ -141,7 +141,7 @@
     베라: 보고 있어요.
 
 043. CAL: Are you free? Is this your choice? Nobody else's?
-    칼: 자유로워요? 이게 당신 선택이에요? 다른 누구 것도 아니고?
+    칼: 자유로워요? 이게 당신 선택이에요? 다른 누구의 선택도 아니고?
 
 044. VERA: Mr. Brennan. I've made very few free choices in my life. My parents chose my school. The agency chose my cases. Victor chose everything for twenty years. This one is mine. You can't have it. Nobody can.
     베라: 브레넌 씨. 살면서 자유로운 선택을 거의 못 했어요. 부모님이 학교를 골랐죠. 기관이 사건을 골랐고. 빅터가 20년 동안 전부 골랐어요. 이건 내 거예요. 당신이 가질 수 없어요. 아무도요.
@@ -156,13 +156,13 @@
     칼: 알겠어요. 믿어요. 얼굴이 편지랑 같은 말을 해요. 11월엔 안 그랬어요. 11월엔 얼굴은 무섭다고 했고 입은 안 무섭다고 했죠.
 
 048. VERA: You never told me that.
-    베라: 그 말 안 했잖아요.
+    베라: 그런 말 한 적 없잖아요.
 
 049. CAL: You never asked.
     칼: 안 물었잖아요.
 
 050. VERA: Mr. Brennan. My P.S. I meant it. Your knight is still in danger. Arthur hasn't been found. Mrs. Farrell's flowers were the last time anyone saw him.
-    베라: 브레넌 씨. 내 추신. 진심이었어요. 당신 나이트는 아직 위험해요. 아서는 아직 못 찾았어요. 패럴 부인 집 꽃이 그 사람을 본 마지막이에요.
+    베라: 브레넌 씨. 내 추신. 진심이었어요. 당신 나이트는 아직 위험해요. 아서는 아직 못 찾았어요. 패럴 부인이 본 그 꽃 이후로 아무도 그 사람을 못 봤어요.
 
 051. CAL: How do you know about the flowers?
     칼: 꽃 얘기는 어떻게 알아요?
@@ -186,7 +186,7 @@
     휘틀로: 브레넌 씨. 그분과 얘기했죠. 해제는 충분한가요?
 
 058. CAL: Yes, Your Honor. It's real. It's free. It's hers.
-    칼: 네, 재판장님. 진짜입니다. 자유롭습니다. 그분 것입니다.
+    칼: 네, 재판장님. 진짜입니다. 자유롭습니다. 그분의 선택입니다.
 
 059. WHITLOW: Then you'll go back before the grand jury. Now. And answer the one question. Ms. Ashford, go with him. Sit outside the door. As before.
     휘틀로: 그럼 대배심 앞으로 돌아가세요. 지금. 그리고 그 한 질문에 답하세요. 애시퍼드 씨, 같이 가요. 문밖에 앉아 있어요. 전처럼.
@@ -216,7 +216,7 @@
     그웬: 대배심에선 짧은 게 아주 좋아요. 길면 문제가 있다는 뜻이고요.
 
 068. LILY: Like phone calls with my dad.
-    릴리: 아빠랑 통화하는 거처럼요.
+    릴리: 아빠랑 통화하는 것처럼요.
 
 069. CAL: Done.
     칼: 끝났어요.
@@ -258,7 +258,7 @@
     그레이스: 죄송합니다, 재판장님. 네. 아니, 아니요. 무슨 뜻이에요?
 
 082. WHITLOW: To purge contempt is to do the thing the court ordered. Once you do it, the contempt is gone. Like washing out a stain. He's done it. He goes home.
-    휘틀로: 법정 모독을 해소한다는 건 법원이 명령한 걸 하는 거예요. 하면 법정 모독은 사라져요. 얼룩을 빨아 내듯이. 그가 했어요. 집에 갑니다.
+    휘틀로: 법정 모독을 해소한다는 건 법원이 명령한 걸 하는 거예요. 하면 법정 모독은 사라져요. 얼룩을 빨아 내듯이. 브레넌 씨는 그걸 했어요. 집에 갑니다.
 
 083. MRS. OH: Like washing out a stain. She knows laundry.
     미세스 오: 얼룩을 빨아 내듯이. 빨래를 아는 판사네.
@@ -267,7 +267,7 @@
     휘틀로: 우리 어머니가 리치먼드에서 세탁소를 했어요. 30년 동안. 브레넌 씨, 법정 모독 명령을 해제합니다. 구금에서 석방합니다. 오늘.
 
 085. WHITLOW: One more thing. For the record. Mr. Dent, the Justice Department informed me this morning that you've been removed from this matter. Pending a review of a conflict of interest. Your former firm. I read the newspapers too.
-    휘틀로: 하나 더. 기록을 위해. 덴트 씨, 법무부가 오늘 아침 당신이 이 사안에서 빠졌다고 알려 왔어요. 이해 충돌 검토가 끝날 때까지. 당신 예전 로펌. 나도 신문 읽어요.
+    휘틀로: 하나 더. 기록해 두죠. 덴트 씨, 법무부가 오늘 아침 당신이 이 사안에서 빠졌다고 알려 왔어요. 이해 충돌 검토가 끝날 때까지. 당신 예전 로펌. 나도 신문 읽어요.
 
 086. DENT: Your Honor, I wasn't informed—
     덴트: 재판장님, 저는 통보받지—
@@ -378,7 +378,7 @@
     그레이스: 언제까지요?
 
 122. CAL: Until you don't want it. Or until Rosa climbs the stairs. Whichever comes first.
-    칼: 네가 원하지 않을 때까지. 아니면 로사가 계단 오를 때까지. 먼저 오는 쪽까지.
+    칼: 네가 원하지 않을 때까지. 아니면 로사가 계단 오를 때까지. 둘 중 먼저 오는 때까지.
 
 123. ROSA: Those are the words of a court order, Cal.
     로사: 그거 법원 명령 말투야, 칼.

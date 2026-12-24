@@ -42,7 +42,7 @@
     앵커: 브레넌 기자는 왜 직접 나오지 않았습니까?
 
 010. GRACE: Because every time his face appears on a screen, it gives the people who made the video more material. And because I know this story. I was in Skopje. I was in the room when he asked the questions. I can answer for it.
-    그레이스: 그 사람 얼굴이 화면에 나올 때마다 영상을 만든 사람들한테 재료를 더 주니까요. 그리고 저도 이 기사를 아니까요. 스코페에 있었어요. 그 사람이 질문할 때 그 방에 있었고요. 제가 답할 수 있어요.
+    그레이스: 칼 기자 얼굴이 화면에 나올 때마다 영상을 만든 사람들한테 재료를 더 주니까요. 그리고 저도 이 기사를 아니까요. 스코페에 있었어요. 칼 기자가 질문할 때 그 방에 있었고요. 제가 답할 수 있어요.
 
 011. ANCHOR: One last question. If the labs say the video is real?
     앵커: 마지막 질문입니다. 연구소들이 영상이 진짜라고 하면요?
@@ -81,7 +81,7 @@
     그웬: 이메일. 오전 9시 20분. 토론토 연구소에서. 아다에제 오코예 박사. 화상으로 연결됐어요.
 
 023. OKOYE: Good morning. I want to say first: I have never met any of you. I've never read your work before yesterday. My lab took this because a colleague asked. We do it for free when the public needs it.
-    오코예: 좋은 아침입니다. 먼저 말씀드리고 싶은 건, 저는 여러분 중 누구도 만난 적이 없어요. 어제 전엔 여러분 기사를 읽은 적도 없고요. 동료가 부탁해서 이 일을 맡았어요. 대중에게 필요할 때 무료로 해요.
+    오코예: 좋은 아침입니다. 먼저 말씀드리고 싶은 건, 저는 여러분 중 누구도 만난 적이 없어요. 어제 전엔 여러분 기사를 읽은 적도 없고요. 동료가 부탁해서 이 일을 맡았어요. 공익에 필요할 땐 무료로 해요.
 
 024. GWEN: Thank you. That's exactly why we asked you.
     그웬: 고맙습니다. 그래서 박사님께 부탁드린 거예요.
@@ -125,8 +125,8 @@
 037. GRACE: Wrong how?
     그레이스: 어떻게 틀렸어요?
 
-038. DEZ: Look. I'm holding up my phone. This is the sign today. Green and white. A new logo. The city changed every sign in its garages in 2026. My friend remembers because the old blue signs were his favorite color.
-    데즈: 봐. 폰 들고 있어. 이게 오늘 표지판이야. 초록색이랑 흰색. 새 로고. 시가 2026년에 주차 건물 표지판을 전부 바꿨대. 옛날 파란 표지판이 자기가 제일 좋아하는 색이라서 친구가 기억하더라.
+038. DEZ: Look. I'm holding up my phone. This is the sign today. Green and white. A new logo. The city changed every sign in its garages in 2026. My friend remembers because the old signs were blue, his favorite color.
+    데즈: 봐. 폰 들고 있어. 이게 오늘 표지판이야. 초록색이랑 흰색. 새 로고. 시가 2026년에 주차 건물 표지판을 전부 바꿨대. 옛날 표지판이 자기가 제일 좋아하는 파란색이었어서 친구가 기억하더라.
 
 039. CAL: The video says October 2028. And the sign in it is from before 2026.
     칼: 영상엔 2028년 10월이라고 돼 있어. 그리고 그 안 표지판은 2026년 이전 거고.
@@ -159,7 +159,7 @@
     나디아: 정직한 과학자는 "확실하다"고 거의 안 하니까요. "높은 확신"은 증거가 강하고, 반복 가능하고, 다른 설명을 찾아봤는데 못 찾았다는 뜻이에요. "확실하다"는 거짓말쟁이들이 하는 말이고요.
 
 049. MRS. OH: Like the kimchi machine. It was certain about the sugar.
-    미세스 오: 김치 기계처럼. 설탕에 대해 확실했잖아.
+    미세스 오: 김치 기계처럼. 설탕 넣으라고 확신했잖아.
 
 050. GWEN: The reasons. One. The light on Cal's face comes from the left. The shadows on the man's face come from the right. In the same moment. Two different lights.
     그웬: 이유들. 하나. 칼 얼굴의 빛은 왼쪽에서 와요. 남자 얼굴의 그림자는 오른쪽에서 오고요. 같은 순간에. 서로 다른 빛 두 개.
@@ -170,7 +170,7 @@
 052. GWEN: Three. The voice. The breathing between words is too regular. Real people breathe unevenly. Especially when they're doing something wrong.
     그웬: 셋. 목소리. 단어 사이 숨소리가 너무 규칙적이에요. 진짜 사람은 고르지 않게 숨 쉬어요. 특히 뭔가 잘못된 걸 할 때는.
 
-053. MRS. OH: Badly is how you know someone is real.
+053. MRS. OH: Doing it badly is how you know someone is real.
     미세스 오: 못하는 게 진짜 사람이라는 증거야.
 
 054. GWEN: Four. The background contains a garage sign that was replaced in March 2026. Confirmed by the city's written answer this morning. The video's own label says October 2028.
@@ -207,7 +207,7 @@
     그웬: 마지막 줄이 너그럽네요.
 
 065. CAL: It's true. If I'd seen a video of a reporter I didn't know taking money, I'd have believed it too. For a day.
-    칼: 사실이에요. 모르는 기자가 돈 받는 영상을 봤으면 나도 믿었을 거예요. 하루 정도는.
+    칼: 사실이에요. 모르는 기자가 돈 받는 영상을 봤으면 저도 믿었을 거예요. 하루 정도는.
 
 066. JORDAN: Three p.m. Update. Two of the three platforms put a label on the video. "Altered media." And they stopped recommending it. One removed the original account.
     조던: 오후 3시. 업데이트. 플랫폼 세 곳 중 두 곳이 영상에 표시를 달았어요. "변조된 미디어." 그리고 추천을 멈췄고요. 한 곳은 원래 계정을 삭제했어요.
@@ -228,7 +228,7 @@
     나디아: 금요일보단 나아요. 금요일엔 15 대 1이었는데 우린 아무것도 없었잖아요. 지금은 34 대 1인데 보고서가 둘 있어요. 보고서는 내년에도 사실일 거예요. 영상은 아니고요.
 
 072. JORDAN: And something funny. Lily's footnote is trending. People are posting pictures of their parents' smiles. "Left or right?" Thousands of them.
-    조던: 그리고 재밌는 거. 릴리 각주가 인기예요. 사람들이 부모님 미소 사진을 올리고 있어요. "왼쪽이야, 오른쪽이야?" 수천 장.
+    조던: 그리고 재밌는 거. 릴리 각주가 화제예요. 사람들이 부모님 미소 사진을 올리고 있어요. "왼쪽이야, 오른쪽이야?" 수천 장.
 
 073. CAL: Oh no.
     칼: 아, 안 돼.
@@ -246,7 +246,7 @@
     로사: 좋아. 이제 더 어려운 부분. 조던, 다른 신문들.
 
 078. JORDAN: Most of them wrote follow-ups. "Labs say video of journalist is fake." Fair. Quick. But one columnist wrote something else. In a big national paper. The headline is "Even If the Video Is Fake, the Basement Has a Problem."
-    조던: 대부분 후속 기사를 썼어요. "연구소들, 기자 영상은 가짜라고 밝혀." 공정하고. 빠르게. 근데 한 칼럼니스트는 다른 걸 썼어요. 큰 전국지에. 제목이 "영상이 가짜라 해도, 베이스먼트엔 문제가 있다."
+    조던: 대부분 후속 기사를 썼어요. "연구소들, 기자 영상은 가짜라고 밝혀." 공정하고. 빨랐어요. 근데 한 칼럼니스트는 다른 걸 썼어요. 큰 전국지에. 제목이 "영상이 가짜라 해도, 베이스먼트엔 문제가 있다."
 
 079. CAL: Read it.
     칼: 읽어.
@@ -255,10 +255,10 @@
     조던: "최근 몇 달간 베이스먼트는 하청 업체에 기자를 잠입시키고, 실수로 발송된 회사 기밀 문서를 보관하고, FBI 요원의 함정 수사를 도왔다. 각 결정은 변호할 수 있을지 모른다. 그러나 함께 보면 윤리적으로 의문스러운 방법의 패턴을 보여 준다."
 
 081. GRACE: That's not fair.
-    그레이스: 그건 공정하지 않아요.
+    그레이스: 그건 불공평해요.
 
 082. GWEN: Actually, it's fair.
-    그웬: 사실, 공정해요.
+    그웬: 아니요, 공정한 지적이에요.
 
 083. GRACE: Gwen!
     그레이스: 그웬!
@@ -270,7 +270,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그래요?
 
 086. GWEN: I don't know. That's the honest answer. I've asked myself every night since June.
-    그웬: 몰라요. 그게 정직한 답이에요. 6월 이후로 매일 밤 나한테 물었어요.
+    그웬: 몰라요. 그게 정직한 답이에요. 6월 이후로 매일 밤 스스로 물었어요.
 
 087. ROSA: Then we answer her. Publicly. Fairly.
     로사: 그럼 답하자. 공개적으로. 공정하게.
@@ -327,7 +327,7 @@
     그레이스: 그러니까 영상은 실패했는데. 그래도 먹혔네요.
 
 105. GWEN: That's the cruelty of a good smear. It doesn't have to be believed. It only has to make people ask other questions. About other things. Forever.
-    그웬: 그게 잘 만든 중상의 잔인한 점이에요. 믿어지지 않아도 돼요. 사람들이 다른 것에 대해 다른 질문을 하게만 하면 돼요. 영원히.
+    그웬: 그게 잘 만든 중상의 잔인한 점이에요. 사람들이 믿지 않아도 돼요. 사람들이 다른 것에 대해 다른 질문을 하게만 하면 돼요. 영원히.
 
 106. MRS. OH: Like a stain. You wash it out. But you always know where it was.
     미세스 오: 얼룩처럼. 빨아서 빼도. 어디 있었는지는 늘 알지.
@@ -335,7 +335,7 @@
 107. GRACE: Wait, can I ask something? What does "debunk" mean? The follow-up stories all said "labs debunk video."
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "디벙크"가 무슨 뜻이에요? 후속 기사들이 다 "연구소들이 영상을 디벙크했다"고 했어요.
 
-108. NADIA: To show that something false is false. With evidence. In public. A bunk is nonsense. To debunk is to take the nonsense apart.
+108. NADIA: To show that something false is false. With evidence. In public. Bunk is nonsense. To debunk is to take the nonsense apart.
     나디아: 거짓인 걸 거짓이라고 보여 주는 거예요. 증거로. 공개적으로. 벙크는 헛소리예요. 디벙크는 그 헛소리를 분해하는 거고요.
 
 109. GRACE: And it takes longer than the bunk.
@@ -363,7 +363,7 @@
     미세스 오: 부하 검사. 언제야?
 
 117. ROSA: Wednesday.
-    로사: 수요일요.
+    로사: 수요일이요.
 
 118. MRS. OH: Dez drives. I come.
     미세스 오: 데즈가 운전해. 나도 가.
@@ -435,7 +435,7 @@
     그레이스: 미세스 오의 그레이스요?
 
 141. MRS. OH: You live above my laundromat. You eat my food. You're mine.
-    미세스 오: 내 빨래방 위에 살지. 내 밥 먹지. 내 거야.
+    미세스 오: 내 빨래방 위에 살지. 내 밥 먹지. 넌 내 사람이야.
 
 142. GRACE: Mrs. Oh.
     그레이스: 미세스 오.

@@ -48,13 +48,13 @@
     칼: 일주일. 그다음엔 무슨 일이 있어도 나와.
 
 012. DEZ: One week. I can film the generators from the west fence. The angle's bad, but the sound carries.
-    데즈: 일주일. 서쪽 울타리에서도 발전기는 찍을 수 있어. 각도는 별로지만 소리는 들려.
+    데즈: 일주일. 서쪽 울타리에서도 발전기는 찍을 수 있어. 각도는 별로지만 소리는 잡혀.
 
 013. CAL: Don't film anything. Just do your job.
     칼: 아무것도 찍지 마. 그냥 일만 해.
 
 014. DEZ: My job is guarding things. I'll guard them very carefully. With my eyes.
-    데즈: 내 일은 뭘 지키는 거야. 아주 조심스럽게 지킬게. 눈으로.
+    데즈: 내 일은 뭔가를 지키는 거잖아. 아주 조심스럽게 지킬게. 눈으로.
 
 015. CAL: Dez.
     칼: 데즈.
@@ -72,7 +72,7 @@
     그레이스: 아침 6시 14분에 누가 이메일을 보내요?
 
 020. CAL: Someone who wants you to know they're awake before you are. Priya, read it.
-    칼: 당신보다 먼저 깨어 있다는 걸 알려 주고 싶은 사람. 프리야, 읽어 줘.
+    칼: 자기가 너보다 먼저 깨어 있다는 걸 알리고 싶은 사람. 프리야, 읽어 줘.
 
 021. PRIYA: "Dear Mr. Brennan. I represent Helix Compute in matters related to the Fenwick community. I understand you've been doing some thorough reporting. I'll be in Washington tomorrow. Lunch? I think we should talk like grown-ups. Warmly, Claire Montague."
     프리야: "브레넌 씨께. 저는 펜윅 지역사회 관련 사안에서 헬릭스 컴퓨트를 대리하고 있습니다. 아주 철저하게 취재하고 계신다고 들었어요. 내일 워싱턴에 갑니다. 점심 어떠세요? 어른답게 대화해야 할 것 같아서요. 따뜻한 마음을 담아, 클레어 몬태규."
@@ -93,7 +93,7 @@
     칼: 가고 싶어. 친해지려는 게 아니라 들으려고. 의도하지 않아도 헬릭스가 뭘 두려워하는지 말해 줄 거야.
 
 027. GWEN: Or she's going to tell you what she wants you to think Helix is afraid of. That's her job, Cal. She's very good at it.
-    그웬: 아니면 헬릭스가 뭘 두려워한다고 당신이 믿었으면 하는지를 말해 주겠죠. 그게 그 사람 일이에요, 칼. 그리고 아주 잘하고요.
+    그웬: 아니면 헬릭스가 뭘 두려워한다고 칼이 믿었으면 하는지를 말해 주겠죠. 그게 그 사람 일이에요, 칼. 그리고 아주 잘하고요.
 
 028. CAL: So am I.
     칼: 나도 잘해.
@@ -102,7 +102,7 @@
     로사: 좋아. 가도 돼. 근데 규칙이 있어. 첫째, 그 여자가 한마디라도 하기 전에 전부 온 더 레코드라고 말해. 동의 안 하면 나와.
 
 030. CAL: Agreed.
-    칼: 동의.
+    칼: 알았어.
 
 031. ROSA: Two, you put the recorder on the table where she can see it. No hiding. Three, you pay for your own lunch. Every cent.
     로사: 둘째, 녹음기는 그 여자가 볼 수 있게 테이블 위에 둬. 숨기지 말고. 셋째, 네 점심값은 네가 내. 한 푼도 빠짐없이.
@@ -132,13 +132,13 @@
     로사: 그리고 다섯째. 그 여자가 너에 대해 뭘 아는지 잘 봐. 기사 말고, 너에 대해서. 그 사람들은 늘 거기서 시작해.
 
 040. CAL: "They find your problem."
-    칼: "그들은 너의 문제를 찾아낸다."
+    칼: "네 문제를 찾아낸다."
 
 041. ROSA: You remembered.
     로사: 기억하는구나.
 
 042. CAL: You only told me last month. Grace, I want you at the bar. Close enough to see us, not close enough to hear. Order a soda. Watch her, not me.
-    칼: 지난달에 말했잖아. 그레이스, 너는 바에 있어. 우리가 보일 만큼 가깝게, 들릴 만큼은 아니게. 탄산음료 시키고. 나 말고 그 여자를 봐.
+    칼: 지난달에 들은 얘긴데 뭘. 그레이스, 너는 바에 있어. 우리가 보일 만큼 가깝게, 들릴 만큼은 아니게. 탄산음료 시키고. 나 말고 그 여자를 봐.
 
 043. GRACE: Why?
     그레이스: 왜요?
@@ -183,7 +183,7 @@
     칼: 둘째, 이 녹음기를 테이블 위에 두겠습니다. 있다는 걸 아시도록요.
 
 057. CLAIRE: Is that a microcassette? I haven't seen one of those since my father's office. How charming. Of course. On the record is fine. I have nothing to hide.
-    클레어: 마이크로카세트예요? 아버지 사무실 이후로 처음 보네요. 멋지네요. 물론이죠. 온 더 레코드 괜찮아요. 숨길 게 없으니까요.
+    클레어: 마이크로카세트예요? 아버지 사무실 이후로 처음 보네요. 정겹네요. 물론이죠. 온 더 레코드 괜찮아요. 숨길 게 없으니까요.
 
 058. CAL: Good. Then why did you want to meet?
     칼: 좋습니다. 그럼 왜 만나자고 하셨죠?
@@ -258,7 +258,7 @@
     칼: 누가 냈습니까?
 
 082. CLAIRE: You keep asking everyone that. It's adorable. I believe Dale paid for his own. Like you. You'd get along.
-    클레어: 다들한테 계속 그걸 물으시네요. 귀여워요. 데일은 자기 건 자기가 냈을 거예요. 기자님처럼요. 둘이 잘 맞으시겠네요.
+    클레어: 만나는 사람마다 그걸 물으시네요. 귀여워요. 데일은 자기 건 자기가 냈을 거예요. 기자님처럼요. 둘이 잘 맞으시겠네요.
 
 083. CAL: Ms. Montague, the Juniper campus pumps far more water than it reports. It dumps cooling water into a creek without a proper permit. It runs diesel generators at night, far beyond its limits. Would you like to respond?
     칼: 몬태규 씨, 주니퍼 캠퍼스는 보고한 것보다 훨씬 많은 물을 퍼 올립니다. 제대로 된 허가 없이 냉각수를 개울에 버리고요. 한도를 훨씬 넘겨 밤에 디젤 발전기를 돌립니다. 답변하시겠습니까?
@@ -273,7 +273,7 @@
     클레어: 그럼 공식 답변은 이래요. 헬릭스는 지난 7월 주 정부 자체 점검으로 확인된 바와 같이 모든 주 및 연방 규정을 완전히 준수하며 운영하고 있습니다. 헬릭스는 펜윅의 좋은 이웃인 것을 자랑스럽게 생각합니다. 이게 제 입장이에요.
 
 087. CAL: The inspection that Dale Hutchins did himself. On a day the company knew he was coming.
-    칼: 데일 허친스가 직접 한 그 점검이요. 회사가 그가 온다는 걸 알고 있던 날.
+    칼: 데일 허친스가 직접 한 그 점검이요. 회사가 그 사람이 온다는 걸 알고 있던 날.
 
 088. CLAIRE: You're very good at this, Mr. Brennan. I read your hospital series. It was beautiful. Truly. It must be hard, though, doing work like that and getting so little back.
     클레어: 이 일을 정말 잘하시네요, 브레넌 씨. 병원 시리즈 읽었어요. 아름다웠어요. 진심으로요. 근데 그런 일을 하고도 돌아오는 게 거의 없으면 힘드시겠어요.
@@ -351,7 +351,7 @@
     클레어: 고마워요. 어머, 근사하네요. 브레넌 씨, 정말 하나도 안 드셔 보실래요?
 
 113. CAL: I'm sure.
-    칼: 네, 확실합니다.
+    칼: 네, 괜찮습니다.
 
 114. CLAIRE: More for me. Can I give you a word of advice? Not as Helix. As one professional to another.
     클레어: 그럼 제가 더 먹죠. 조언 하나 드려도 될까요? 헬릭스로서가 아니라, 전문가 대 전문가로서.
@@ -432,7 +432,7 @@
     로사: 좋아. 난 찰스한테 전화할게. 우리 이사회 누가 저녁 모임에서 핼버슨이랑 얘기하고 있다면, 찰스가 4월 전에 알아야 해.
 
 140. PRIYA: Guys. Guys, look. Helix just put out a press release. Right now. "Helix Compute Announces Five Million Dollar Fenwick Water Partnership."
-    프리야: 얘들아. 얘들아, 이거 봐. 헬릭스가 방금 보도자료 냈어. 지금. "헬릭스 컴퓨트, 500만 달러 규모 펜윅 물 파트너십 발표."
+    프리야: 다들. 다들, 이거 봐. 헬릭스가 방금 보도자료 냈어. 지금. "헬릭스 컴퓨트, 500만 달러 규모 펜윅 물 파트너십 발표."
 
 141. CAL: She said Monday.
     칼: 월요일이라고 했는데.
@@ -453,7 +453,7 @@
     칼: 기사보다 먼저 움직이려는 거야.
 
 147. GRACE: Cal, what about Ray? Has he said anything? About any of this?
-    그레이스: 칼, 레이는요? 이것에 대해 무슨 말 없었어요?
+    그레이스: 칼, 레이는요? 이번 일에 대해 무슨 말 없었어요?
 
 148. CAL: I texted him this morning. And again an hour ago. Nothing.
     칼: 오늘 아침에 문자 보냈어. 한 시간 전에도. 아무 답 없어.

@@ -33,7 +33,7 @@
     로니: 그 창고는 사유지야, 빈스.
 
 007. VINCE: Everything here is private property, Lonnie. That's the whole problem. Oh, and Turner, heads-up. Mr. Boyle's on site tonight.
-    빈스: 여긴 다 사유지야, 로니. 그게 문제의 전부지. 아, 그리고 터너, 미리 말해 두는데. 오늘 밤 보일 씨가 현장에 있어.
+    빈스: 여긴 다 사유지야, 로니. 그게 바로 문제고. 아, 그리고 터너, 미리 말해 두는데. 오늘 밤 보일 씨가 현장에 있어.
 
 008. DEZ: On a Saturday night?
     데즈: 토요일 밤에요?
@@ -78,13 +78,13 @@
     그레이스: 로사는 어떻게 버텨요?
 
 022. ROSA: Badly. For thirty years. In Sarajevo, in Baghdad, in Juárez. You never get good at it. You just get better at pretending you're fine.
-    로사: 형편없이. 30년 동안. 사라예보에서, 바그다드에서, 후아레스에서. 절대 익숙해지지 않아. 괜찮은 척하는 게 늘 뿐이지.
+    로사: 형편없이. 30년 동안. 사라예보에서, 바그다드에서, 후아레스에서. 절대 익숙해지지 않아. 괜찮은 척하는 솜씨만 늘 뿐이지.
 
 023. PRIYA: Okay, I need a distraction, or I'm going to eat this whole box. Can I show you what I found about the generators?
     프리야: 좋아, 딴생각할 거리가 필요해. 안 그러면 이 한 상자 다 먹을 거야. 발전기에 대해 찾은 거 보여 줘도 돼?
 
 024. CAL: Please.
-    칼: 제발.
+    칼: 그래, 보여 줘.
 
 025. PRIYA: Every diesel generator in Ohio over a certain size needs an air permit. I found Helix's. It's public. The permit allows each generator to run for one hundred hours a year for testing and maintenance. That's it.
     프리야: 오하이오에서 일정 규모 이상의 디젤 발전기는 전부 대기 배출 허가가 필요해. 헬릭스 거 찾았어. 공개돼 있어. 허가상 발전기 한 대당 시험·정비용으로 1년에 100시간 가동할 수 있어. 그게 다야.
@@ -102,13 +102,13 @@
     프리야: 맞다면. 그래서 기록을 봐야 하고, 아니면 최소한 여러 날 밤에 마당을 찍어야 해. 그래도 벽에 붙일 줄이 하나 더 생긴 거지.
 
 030. GRACE: And the diesel smoke goes over the fields where people live.
-    그레이스: 그리고 디젤 연기는 사람들이 사는 들판 위로 가고요.
+    그레이스: 그리고 디젤 연기는 사람들이 사는 들판 쪽으로 퍼지고요.
 
 031. PRIYA: Diesel exhaust is bad for lungs, especially for kids and old people. Which, in Fenwick, is most people.
-    프리야: 디젤 배기가스는 폐에 나빠. 특히 애들이랑 노인들한테. 펜윅에선 그게 대부분의 사람이고.
+    프리야: 디젤 배기가스는 폐에 나빠. 특히 애들이랑 노인들한테. 펜윅은 주민 대부분이 그렇고.
 
 032. CAL: Put it on the wall. Under the water.
-    칼: 벽에 붙여. 물 밑에.
+    칼: 벽에 붙여. 물 관련 자료 밑에.
 
 033. ROSA: Everyone, listen. Tonight, Dez is going into a building he's never been inside. With a camera on his jacket. And a manager who's nervous standing behind him. Whatever happens tonight, he's following Gwen's rules.
     로사: 다들, 들어. 오늘 밤 데즈는 한 번도 들어가 본 적 없는 건물에 들어가. 재킷에 카메라 달고. 신경 곤두선 관리자가 뒤에 서 있는 채로. 오늘 밤 무슨 일이 있든, 데즈는 그웬의 규칙을 지킬 거야.
@@ -201,7 +201,7 @@
     데즈: 거의 쿠키 얘기요. 따님이 만들었대요.
 
 063. BOYLE: Cookies. Good. You know, Turner, I read your file. Army, MP, two tours. Clean record. Very impressive. A man like you understands what "need to know" means.
-    보일: 쿠키. 좋네요. 저기, 터너. 당신 서류 읽었어요. 육군, 헌병, 파병 두 번. 깨끗한 기록. 아주 인상적이에요. 당신 같은 사람은 "알 필요가 있는 사람만 안다"는 게 뭔지 이해하겠죠.
+    보일: 쿠키. 좋네요. 저기, 터너. 당신 인사 기록 읽었어요. 육군, 헌병, 파병 두 번. 깨끗한 기록. 아주 인상적이에요. 당신 같은 사람은 "알 필요가 있는 사람만 안다"는 게 뭔지 이해하겠죠.
 
 064. DEZ: Yes, sir.
     데즈: 네.
@@ -363,7 +363,7 @@
     데즈: 죄송해요. 곤란하게 만들 생각은 없었어요.
 
 117. MARISOL: You didn't. He's been like this for weeks. Something's got him scared. Desmond, can I tell you something? And you didn't hear it from me.
-    마리솔: 안 만들었어요. 몇 주째 저래요. 뭔가에 겁먹었어요. 데즈먼드, 하나 말해 줘도 돼요? 내가 한 말은 아닌 걸로 하고요.
+    마리솔: 그런 거 아니에요. 몇 주째 저래요. 뭔가에 겁먹었어요. 데즈먼드, 하나 말해 줘도 돼요? 내가 한 말은 아닌 걸로 하고요.
 
 118. DEZ: Okay.
     데즈: 네.
@@ -405,7 +405,7 @@
     칼: 맑아. 데즈. 다행이다. 괜찮아?
 
 131. DEZ: I'm fine. I'm at the gas station. The lottery guy is here again. He didn't win.
-    데즈: 괜찮아. 주유소야. 복권 남자 또 있어. 안 됐나 봐.
+    데즈: 괜찮아. 주유소야. 복권 남자 또 있어. 당첨 안 됐나 봐.
 
 132. CAL: Tell me.
     칼: 말해 봐.

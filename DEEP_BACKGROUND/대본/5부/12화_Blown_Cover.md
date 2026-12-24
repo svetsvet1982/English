@@ -27,13 +27,13 @@
     데즈: 아무도 못 봤는데요.
 
 005. OZZIE: Nobody sees anyone at a truck stop. That's what a truck stop is for.
-    오지: 트럭 휴게소에선 아무도 아무도 못 봐. 트럭 휴게소가 원래 그런 데야.
+    오지: 트럭 휴게소에선 아무도 남을 눈여겨보지 않아. 트럭 휴게소가 원래 그런 데야.
 
 006. DEZ: What did Junior say?
     데즈: 주니어가 뭐래요?
 
 007. OZZIE: He said, "Ozzie, this man is a reporter from Washington. He came here to spy on the family. And you had coffee with him." I said, "I have coffee with everybody. It's terrible coffee." He didn't laugh.
-    오지: "오지, 이 남자는 워싱턴에서 온 기자야. 가족을 염탐하러 왔어. 그리고 넌 그 사람이랑 커피를 마셨고." 내가 "난 다들이랑 커피 마셔. 형편없는 커피지만"이라고 했지. 안 웃더라.
+    오지: "오지, 이 남자는 워싱턴에서 온 기자야. 가족을 염탐하러 왔어. 그리고 넌 그 사람이랑 커피를 마셨고." 내가 "난 아무하고나 커피 마셔. 형편없는 커피지만"이라고 했지. 안 웃더라.
 
 008. DEZ: Ozzie, I'm so sorry.
     데즈: 오지, 정말 죄송해요.
@@ -51,7 +51,7 @@
     데즈: 뭐가요?
 
 013. OZZIE: Nothing to lose. You know what that does to a man who's been afraid for nine years? It makes him want to talk. With his name.
-    오지: 잃을 게 없다는 거. 9년 동안 무서워한 남자한테 그게 무슨 짓을 하는지 알아? 말하고 싶어지게 만들어. 자기 이름으로.
+    오지: 잃을 게 없다는 거. 9년 동안 무서워한 남자가 그러면 어떻게 되는지 알아? 말하고 싶어지게 만들어. 자기 이름으로.
 
 014. DEZ: Don't decide today, Ozzie. Please. Sleep first.
     데즈: 오늘 정하지 마요, 오지. 제발요. 먼저 자요.
@@ -74,8 +74,8 @@
 020. GWEN: And here's how they proved it to us. A letter. From Garza and Boudreaux. The Laredo law firm.
     그웬: 그리고 그쪽이 우리한테 증명한 방식이 이거예요. 편지. 가르사 앤 부드로에서. 라레도 법률 사무소요.
 
-021. GRACE: The firm that made the companies in parking lots.
-    그레이스: 주차장에 회사 만든 그 사무소요.
+021. GRACE: The firm that set up the companies in parking lots.
+    그레이스: 주차장에 회사 차려 준 그 사무소요.
 
 022. GWEN: The same firm. Listen. "Our client, Tri-Coast Freight, has learned that an individual employed by The Basement, Desmond Turner, posed as a commercial driver in order to gain access to the company's confidential operations."
     그웬: 같은 사무소요. 들어 봐요. "저희 의뢰인 트라이코스트 화물은 더 베이스먼트에 고용된 데즈먼드 터너라는 개인이 회사의 기밀 운영에 접근하기 위해 상업 운전사를 사칭했다는 사실을 알게 되었습니다."
@@ -87,7 +87,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "posed as"가 정확히 무슨 뜻이에요?
 
 025. GWEN: Pretended to be something you're not. A fake doctor "poses as" a doctor. That's the word they chose. Because it makes Dez sound like a liar.
-    그웬: 실제로 아닌 무언가인 척하는 거예요. 가짜 의사가 의사를 "사칭"하는 거죠. 그쪽이 고른 단어가 그거예요. 데즈를 거짓말쟁이처럼 들리게 하니까요.
+    그웬: 자기가 아닌 무언가인 척하는 거예요. 가짜 의사가 의사를 "사칭"하는 거죠. 그쪽이 고른 단어가 그거예요. 데즈를 거짓말쟁이처럼 들리게 하니까요.
 
 026. CAL: Dez is a licensed driver who drove for them for three days. That's not posing. That's working.
     칼: 데즈는 면허 있는 운전사고 그 회사에서 사흘 동안 운전했어. 그건 사칭이 아니야. 일한 거지.
@@ -105,7 +105,7 @@
     로사: 그게 다예요?
 
 031. GWEN: That's all. Never argue with a demand letter. Answer it with facts. Short ones. Lawyers who write long letters are lawyers who are afraid.
-    그웬: 그게 다예요. 요구서랑은 절대 다투지 마요. 사실로 답해요. 짧게요. 긴 편지 쓰는 변호사는 겁먹은 변호사예요.
+    그웬: 그게 다예요. 요구서에 말싸움으로 맞서지 마요. 사실로 답해요. 짧게요. 긴 편지 쓰는 변호사는 겁먹은 변호사예요.
 
 032. PRIYA: Was their letter long?
     프리야: 그쪽 편지 길었어요?
@@ -141,7 +141,7 @@
     프리야: 로사. 와서 봐요. 라레도 TV 방송국. 저녁 뉴스요. 10분 전에 온라인에 올렸어요.
 
 043. TV ANCHOR: Tonight, a Laredo business that employs more than four hundred people says it was targeted by a Washington activist group that sent a man to secretly spy on its drivers.
-    TV 진행자: 오늘 밤 소식입니다. 400명 넘게 고용한 라레도의 한 기업이 운전사들을 몰래 염탐하려고 사람을 보낸 워싱턴의 활동가 단체에 표적이 됐다고 밝혔습니다.
+    TV 진행자: 오늘 밤 소식입니다. 400명 넘게 고용한 라레도의 한 기업이 운전사들을 몰래 염탐하려고 사람을 보낸 워싱턴의 한 활동가 단체의 표적이 됐다고 밝혔습니다.
 
 044. GRACE: "Activist group."
     그레이스: "활동가 단체."
@@ -189,7 +189,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그런 기사를 가리키는 말이 있어요? 진실을 말하려는 게 아니라 누굴 해치려고 쓴 기사요?
 
 059. ROSA: A hit piece. Or a smear. A smear is like dirt on a window. It doesn't break anything. It just makes it harder for people to see through.
-    로사: 공격 기사. 아니면 흠집 내기. 흠집 내기는 창문에 묻은 흙 같은 거야. 아무것도 부수지 않아. 그냥 사람들이 너머를 보기 어렵게 만들지.
+    로사: 공격 기사. 아니면 흠집 내기. 흠집 내기는 창문에 묻은 흙 같은 거야. 아무것도 부수지 않아. 그냥 창 너머가 잘 안 보이게 만들지.
 
 060. CAL: "Washington activist group." "A foundation tied to a major technology fortune." "Make up stories." Rosa, I've heard those exact phrases before.
     칼: "워싱턴의 활동가 단체." "거대 기술 재벌과 연관된 재단." "이야기를 지어낸다." 로사, 이 표현들 그대로 전에 들어 봤어.
@@ -312,7 +312,7 @@
     볼티모어 경찰관: 네, 부인. 아드님이 기자세요?
 
 100. DEZ'S MOTHER: My son is a reporter who doesn't take bylines. Write that down too.
-    데즈 어머니: 우리 아들은 바이라인 안 받는 기자예요. 그것도 적어요.
+    데즈 어머니: 우리 아들은 바이라인 안 받는 기자예요. 그것도 적어 주세요.
 
 101. TERRENCE: Ma, he doesn't need to write that.
     테런스: 엄마, 그건 안 적어도 돼.
@@ -356,8 +356,8 @@
 114. DEZ: Don't ever let them meet. The world isn't ready.
     데즈: 절대 둘이 만나게 하지 마. 세상이 아직 준비가 안 됐어.
 
-115. GWEN: Dez, the police report matters. A man who calls your mother's house the night your face is on television is a pattern. With Cal's apartment. With Dubai.
-    그웬: 데즈, 경찰 보고서는 중요해요. 당신 얼굴이 TV에 나온 날 밤 어머니 집에 전화한 남자는 패턴이에요. 칼 아파트랑. 두바이랑.
+115. GWEN: Dez, the police report matters. A man who calls your mother's house the night your face is on television is part of a pattern. With Cal's apartment. With Dubai.
+    그웬: 데즈, 경찰 보고서는 중요해요. 당신 얼굴이 TV에 나온 날 밤 어머니 집에 전화한 남자는 패턴의 일부예요. 칼 아파트랑. 두바이랑.
 
 116. DEZ: "A friend from Ohio." Gwen, the only people in Ohio who knew me were at the plant. Boyle. Vince. Ronnie. And Kyle.
     데즈: "오하이오에서 온 친구." 그웬, 오하이오에서 날 알았던 사람은 공장 사람들뿐이야. 보일. 빈스. 로니. 그리고 카일.
@@ -405,10 +405,10 @@
     오지: 내가 본 것만. 봉투. 9년. 주니어가 운전사들한테 건네는 거. 운전사들이 그걸 식당이랑 주유소로 나르는 거. 그리고 압박. "멈추지 마." "늦지 마." "묻지 마."
 
 131. CAL: And the man at the Rio Grande Diner? The patch?
-    칼: 그럼 리오그란데 다이너의 그 남자는요? 견장은요?
+    칼: 그럼 리오그란데 다이너의 그 남자는요? 휘장은요?
 
 132. OZZIE: No. Still no. I'm sure about the envelopes. I'm not sure enough about the patch. I'll say "a man in a cowboy hat." That's all I'm sure of.
-    오지: 아니. 여전히 안 돼. 봉투는 확실해. 견장은 충분히 확실하지 않아. "카우보이모자 쓴 남자"라고만 할게. 내가 확신하는 건 그것뿐이야.
+    오지: 아니. 여전히 안 돼. 봉투는 확실해. 휘장은 그만큼 확실하진 않아. "카우보이모자 쓴 남자"라고만 할게. 내가 확신하는 건 그것뿐이야.
 
 133. CAL: That's honest.
     칼: 정직하시네요.
@@ -431,8 +431,8 @@
 139. CAL: Ozzie.
     칼: 오지.
 
-140. OZZIE: And the day he died. March fourteenth, 2019. I was in the yard at five in the morning. I heard Junior on the phone. I heard him say, "Tell the Lozano kid he doesn't stop until Dayton."
-    오지: 그리고 그 애 죽은 날. 2019년 3월 14일. 새벽 5시에 야적장에 있었어. 주니어가 통화하는 걸 들었어. "로사노 그 녀석한테 데이턴까지 멈추지 말라고 해"라고 하는 걸 들었어.
+140. OZZIE: And the day he died. March fourteenth, 2019. I was in the yard at five in the morning. I heard Junior on the phone. I heard him say, "Tell the Lozano kid he doesn't stop until Laredo."
+    오지: 그리고 그 애 죽은 날. 2019년 3월 14일. 새벽 5시에 야적장에 있었어. 주니어가 통화하는 걸 들었어. "로사노 그 녀석한테 러레이도까지 멈추지 말라고 해"라고 하는 걸 들었어.
 
 141. CAL: You heard that? Yourself?
     칼: 그걸 들으셨어요? 직접요?
@@ -456,7 +456,7 @@
     칼: 다들 그 말을 하네요.
 
 148. OZZIE: Because everyone's been written wrong at least once. Me too. In 1998, the Laredo paper wrote that I ran a red light. I didn't. The other guy did. I still have the clipping.
-    오지: 다들 적어도 한 번은 틀리게 쓰여 봤으니까. 나도. 1998년에 라레도 신문이 내가 빨간불에 달렸다고 썼어. 난 안 그랬어. 상대편이 그랬지. 아직도 그 기사 오려 둔 거 갖고 있어.
+    오지: 다들 한 번쯤은 기사에 잘못 쓰여 봤으니까. 나도. 1998년에 라레도 신문이 내가 빨간불에 달렸다고 썼어. 난 안 그랬어. 상대편이 그랬지. 아직도 그 기사 오려 둔 거 갖고 있어.
 
 149. CAL: Who wrote it?
     칼: 누가 썼는데요?

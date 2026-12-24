@@ -57,7 +57,7 @@
     휘트모어: 크루아상이라. 그럼 다 달라지겠군.
 
 015. KEMP: Don't be bitter, Charles. Be practical. Your father would have been practical.
-    켐프: 비뚤어지게 굴지 말게, 찰스. 현실적으로 생각해. 자네 아버지라면 현실적이었을 거야.
+    켐프: 너무 씁쓸해하지 말게, 찰스. 현실적으로 생각해. 자네 아버지라면 현실적이었을 거야.
 
 016. WHITMORE: My father would have thrown the croissants out the window.
     휘트모어: 우리 아버지라면 크루아상을 창밖으로 던졌을 거야.
@@ -83,8 +83,8 @@
 023. VOSS: And the most valuable, Ms. Park. The Ohio story brought you twelve thousand subscribers in two days. I read it. It was brilliant. I don't buy great companies to make them smaller. I buy them to make them bigger.
     보스: 그리고 제일 가치 있는 곳이죠, 박 이사님. 오하이오 기사로 이틀 만에 구독자 1만 2,000명이 생겼잖아요. 저도 읽었어요. 훌륭했습니다. 저는 훌륭한 회사를 작게 만들려고 사지 않아요. 크게 만들려고 사죠.
 
-024. KEMP: Thank you, Mr. Voss. That's very generous. Charles, as chairman, you have the right to respond.
-    켐프: 고맙습니다, 보스 씨. 아주 후한 제안이네요. 찰스, 의장으로서 답변할 권리가 있어.
+024. KEMP: Thank you, Mr. Voss. That's very generous. Charles, as publisher, you have the right to respond.
+    켐프: 고맙습니다, 보스 씨. 아주 후한 제안이네요. 찰스, 발행인으로서 답변할 권리가 있어.
 
 025. WHITMORE: Thank you, Harold. Mr. Voss, welcome. And thank you for the croissants. I have one question, and then I have something the board needs to hear.
     휘트모어: 고맙네, 해럴드. 보스 씨, 환영합니다. 크루아상도 고맙고요. 질문 하나 하고, 그다음에 이사회가 들어야 할 얘기가 있습니다.
@@ -165,10 +165,10 @@
     켐프: 넷. 7대 4. 안건 통과. 이사회는 보스 캐피털 파트너스의 제안을 수락합니다.
 
 051. VOSS: Thank you. All of you. You've made the right decision for the Courier. Charles, I hope you'll stay on as publisher during the transition. Your experience is very valuable.
-    보스: 감사합니다. 모두에게요. 쿠리어를 위해 옳은 결정을 하셨습니다. 찰스, 전환 기간 동안 발행인으로 남아 주시길 바랍니다. 당신의 경험은 아주 귀하니까요.
+    보스: 감사합니다. 모두에게요. 쿠리어를 위해 옳은 결정을 하셨습니다. 찰스, 전환 기간 동안 발행인으로 남아 주시길 바랍니다. 찰스의 경험은 아주 귀하니까요.
 
 052. WHITMORE: Until June fifteenth, I'm still the publisher. After that, it's your newspaper, Mr. Voss.
-    휘트모어: 6월 15일까지는 아직 내가 발행인입니다. 그 뒤로는 당신 신문이죠, 보스 씨.
+    휘트모어: 6월 15일까지는 아직 내가 발행인입니다. 그 뒤로는 보스 씨 신문이죠.
 
 053. VOSS: Our newspaper, Charles. And one small thing. During the transition, my team will want to do a review. Standard practice. Of all "high-risk" editorial projects. Just to understand the legal exposure. You understand.
     보스: 우리 신문이죠, 찰스. 그리고 작은 거 하나만요. 전환 기간 동안 우리 팀이 검토를 하고 싶어 할 겁니다. 표준 관행이에요. 모든 "고위험" 편집 프로젝트에 대해서요. 법적 위험을 파악하려는 것뿐이에요. 이해하시죠.
@@ -183,13 +183,13 @@
     로사: 7대 4.
 
 057. WHITMORE: Seven to four. June fifteenth. He'll put his Ardent stake in a blind trust and promise in writing never to interfere. And then, in the same breath, he wants to "review high-risk projects."
-    휘트모어: 7대 4. 6월 15일. 아던트 지분을 블라인드 트러스트에 넣고 절대 간섭하지 않겠다고 서면으로 약속한대. 그러고는 같은 숨에 "고위험 프로젝트를 검토"하고 싶다고 하지.
+    휘트모어: 7대 4. 6월 15일. 아던트 지분을 블라인드 트러스트에 넣고 절대 간섭하지 않겠다고 서면으로 약속한대. 그러면서 바로 이어서 "고위험 프로젝트를 검토"하고 싶다고 하지.
 
 058. CAL: He's not going to interfere. He's going to review. And then the review will find that the Ardent story is "too risky."
     칼: 간섭은 안 하겠죠. 검토를 하겠죠. 그리고 그 검토에서 아던트 기사가 "너무 위험하다"는 결론이 나오겠죠.
 
 059. GWEN: That's exactly how it works. Nobody ever kills a story. A lawyer "reviews" it until it dies of old age.
-    그웬: 딱 그렇게 돌아가요. 아무도 기사를 죽이진 않아요. 변호사가 늙어 죽을 때까지 "검토"하는 거죠.
+    그웬: 딱 그렇게 돌아가요. 아무도 기사를 죽이진 않아요. 기사가 늙어 죽을 때까지 변호사가 "검토"하는 거죠.
 
 060. ELI: So we have two weeks.
     일라이: 그럼 우린 2주가 있는 거네.
@@ -330,7 +330,7 @@
     그웬: "신고했습니까?" 좋아요. 그게 제일 중요한 질문이에요. 공무원은 이해 충돌을 신고해야 해요. 안 했다면 그 자체로 위반이죠.
 
 106. CAL: And Nasser. One question. "Did you describe Colonel Richard Vance as your 'silent partner' in a recorded telephone call on May twenty-fifth, 2027?"
-    칼: 그리고 나세르. 질문 하나. "2027년 5월 25일 녹음된 전화 통화에서 리처드 밴스 대령을 당신의 '조용한 동업자'라고 표현했습니까?"
+    칼: 그리고 나세르. 질문 하나. "2027년 5월 25일 녹음된 전화 통화에서 리처드 밴스 대령을 귀하의 '조용한 동업자'라고 표현했습니까?"
 
 107. GRACE: He's going to know about the recording.
     그레이스: 녹음 사실을 알게 되겠네요.
@@ -348,7 +348,7 @@
     베니: 로사가 초대했어요. 통화에 들어와 있어요. 날 미워하게 될 사람들한테 보낼 질문 쓰는 거 듣고 있어요.
 
 112. ROSA: Benny, you're on background. Nobody will see your name.
-    로사: 베니, 당신은 온 백그라운드예요. 아무도 당신 이름은 못 봐요.
+    로사: 베니 씨는 온 백그라운드예요. 아무도 베니 씨 이름은 못 봐요.
 
 113. BENNY: Farid will know. I'm the only person who called him from Washington about tiles. He'll know.
     베니: 파리드는 알 거예요. 워싱턴에서 타일 얘기로 그 사람한테 전화한 건 나뿐이니까. 알 거예요.
@@ -363,7 +363,7 @@
     로사: 고마워요, 베니.
 
 117. BENNY: Don't thank me. Publish it.
-    베니: 고마워하지 마요. 내기나 해요.
+    베니: 고마워하지 마요. 기사나 내요.
 
 118. GWEN: Four fifty-six p.m. Seventy-one questions. Eleven recipients. Deadline, Monday, June seventh, five p.m.
     그웬: 오후 4시 56분. 질문 71개. 수신자 11명. 기한, 6월 7일 월요일 오후 5시.
@@ -417,13 +417,13 @@
     로: 법적 위험을 평가하는 용도로만요. 물론 기밀로 유지됩니다.
 
 135. ROSA: Mr. Lowe, in thirty years of journalism, I've never given a list of my sources to anyone. Not to a judge. Not to a general. Not to my own publisher. Certainly not to a transition advisor at nine p.m.
-    로사: 로 씨, 30년 동안 언론 일을 하면서 내 취재원 목록을 누구한테도 준 적이 없어요. 판사한테도, 장군한테도, 우리 발행인한테도요. 밤 9시에 전환 자문역한테는 더더욱 아니죠.
+    로사: 로 씨, 30년 동안 언론 일을 하면서 제 취재원 목록을 누구한테도 준 적이 없어요. 판사한테도, 장군한테도, 우리 발행인한테도요. 밤 9시에 전환 자문역한테는 더더욱 아니죠.
 
 136. LOWE: Ms. Delgado, I'm not asking for names. Just the general picture.
     로: 델가도 씨, 이름을 달라는 게 아닙니다. 그냥 전체적인 그림만요.
 
 137. ROSA: The general picture is that Charles Whitmore is the publisher until June fifteenth. If he invites you downstairs, I'll be polite. If he doesn't, you can admire our lobby.
-    로사: 전체적인 그림은 6월 15일까지 찰스 휘트모어가 발행인이라는 거예요. 그분이 당신을 아래층으로 초대하면 정중하게 대할게요. 안 하면 우리 로비나 구경하세요.
+    로사: 전체적인 그림은 6월 15일까지 찰스 휘트모어가 발행인이라는 거예요. 그분이 로 씨를 아래층으로 초대하면 정중하게 대할게요. 안 하면 우리 로비나 구경하세요.
 
 138. LOWE: I see. I'll speak with Mr. Whitmore.
     로: 알겠습니다. 휘트모어 씨와 얘기하죠.
@@ -480,7 +480,7 @@
 - **close (a deal)** — (거래를) 마무리하다 (045)
 - **The motion passes.** — 안건이 통과되다 (050)
 - **legal exposure** — 법적 위험 노출 (053, 132)
-- **in the same breath** — 같은 숨에, 바로 이어서 (057)
+- **in the same breath** — 바로 이어서, 같은 입으로 (057)
 - **severance** — 퇴직금 (077)
 - **transition advisor** — 전환 자문역 (128, 130)
 

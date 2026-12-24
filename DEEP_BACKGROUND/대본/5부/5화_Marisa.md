@@ -33,7 +33,7 @@
     로사: 패널 중 아무도 대답 안 했죠. 미국 편집장 셋이 아주 오랫동안 물컵만 쳐다봤어요.
 
 007. MARISA: You did. After. In the hallway. You said, "Because funerals don't have name tags." I've thought about that for thirteen years.
-    마리사: 당신은 했어요. 끝나고. 복도에서요. "장례식엔 이름표가 없으니까요"라고 했죠. 13년 동안 그 말을 생각했어요.
+    마리사: 당신은 대답했어요. 끝나고. 복도에서요. "장례식엔 이름표가 없으니까요"라고 했죠. 13년 동안 그 말을 곱씹었어요.
 
 008. GRACE: Wait, can I ask something? Ms. Ochoa, how long have you been a reporter in Culiacán?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 오초아 씨, 쿨리아칸에서 기자 일 하신 지 얼마나 됐어요?
@@ -48,7 +48,7 @@
     마리사: 사무실은 주소니까요. 6년 동안 내 동료 셋이 사라졌어요. 둘은 끝내 못 찾았고. 하나는 찾았어요. 어떻게 찾았는지는 말 안 할게요.
 
 012. GRACE: I'm sorry.
-    그레이스: 죄송해요.
+    그레이스: 유감이에요.
 
 013. MARISA: Don't be sorry. Be careful. That's more useful.
     마리사: 미안해하지 말고. 조심해요. 그게 더 쓸모 있어요.
@@ -60,16 +60,16 @@
     마리사: 아르만도는 장례식에 온 유일한 미국 기자예요. 2019년에. 내 친구 장례식에요. 열두 시간을 운전해서 왔어요. 메모 한 줄 안 했어요. 그냥 뒤에 서 있었어요.
 
 016. ROSA: Then we have a lot to live up to.
-    로사: 그럼 우리가 따라가야 할 게 많네요.
+    로사: 그럼 우리도 그만큼은 해내야겠네요.
 
 017. MARISA: Here's what I want to say first. You are in Washington. You have lawyers. You have a building. If something goes wrong, you get a lawsuit. If something goes wrong for me, I get a funeral.
-    마리사: 먼저 하고 싶은 말은 이거예요. 당신들은 워싱턴에 있어요. 변호사도 있고. 건물도 있고요. 일이 잘못되면 당신들은 소송을 당하죠. 나한테 일이 잘못되면 장례식이 열려요.
+    마리사: 먼저 하고 싶은 말은 이거예요. 당신들은 워싱턴에 있어요. 변호사도 있고. 건물도 있고요. 일이 잘못되면 당신들은 소송을 당하죠. 내 쪽에서 일이 잘못되면 내 장례식이 열리고요.
 
 018. CAL: I understand.
     칼: 이해해요.
 
 019. MARISA: You don't. Not yet. But you're listening. That's a start.
-    마리사: 아니에요. 아직은요. 그래도 듣고 있잖아요. 그게 시작이에요.
+    마리사: 이해 못 해요. 아직은요. 그래도 듣고 있잖아요. 그게 시작이에요.
 
 020. GWEN: Marisa, this is Gwen Ashford. I'm the lawyer. I'd like us to write rules together. Tonight. Before anyone shares a single fact.
     그웬: 마리사, 그웬 애시퍼드예요. 변호사예요. 오늘 밤 같이 규칙을 만들었으면 해요. 누가 사실 하나라도 공유하기 전에요.
@@ -87,7 +87,7 @@
     그레이스: 같은 시각.
 
 025. MARISA: Two. I can veto anything about Mexico. Any sentence. Any name. Any place. If I say, "That sentence gets someone killed," you take it out. No argument.
-    마리사: 둘. 멕시코에 관한 건 뭐든 내가 거부할 수 있어요. 어떤 문장이든. 어떤 이름이든. 어떤 장소든. 내가 "그 문장이 누굴 죽게 한다"고 하면 빼요. 논쟁 없이.
+    마리사: 둘. 멕시코에 관한 건 뭐든 내가 거부할 수 있어요. 어떤 문장이든. 어떤 이름이든. 어떤 장소든. 내가 "그 문장 때문에 누가 죽는다"고 하면 빼요. 논쟁 없이.
 
 026. GRACE: Wait, can I ask something? "Veto." Is that the same as "no"?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "거부권." 그게 "안 돼"랑 같은 거예요?
@@ -153,10 +153,10 @@
     로사: 스물여섯.
 
 047. MARISA: I was twenty-six when I started. I was stupid and brave. She looks like she's brave and not stupid. That's rare. Protect her.
-    마리사: 나도 스물여섯에 시작했어요. 멍청하고 용감했죠. 이 사람은 용감하고 멍청하지 않아 보여요. 드문 일이에요. 지켜 줘요.
+    마리사: 나도 스물여섯에 시작했어요. 멍청하고 용감했죠. 이 사람은 용감한데 멍청하진 않아 보여요. 드문 일이에요. 지켜 줘요.
 
 048. CAL: We try. She doesn't always make it easy. She applied for the detention center job before anyone said yes.
-    칼: 그러려고 해요. 쉽게 해 주진 않지만요. 아무도 허락하기 전에 구금시설 일자리에 지원했거든요.
+    칼: 그러려고 해요. 근데 본인이 늘 순순히 따라 주진 않아요. 아무도 허락하기 전에 구금시설 일자리에 지원했거든요.
 
 049. GRACE: I'm right here.
     그레이스: 저 여기 있는데요.
@@ -174,7 +174,7 @@
     그웬: 다들 결국엔 그렇게 말해요.
 
 054. MARISA: Now. The pills. What do you have?
-    마리사: 이제. 알약이요. 뭘 갖고 있어요?
+    마리사: 그럼 이제 알약 얘기요. 뭘 알아냈어요?
 
 055. CAL: Here's what we can say on our side. Seventy-one people dead in three states since October. The same pill, the same flaw. A trucking company in Laredo with cross-docks near eight of nine counties. Chemicals shipped to a parking lot in Houston.
     칼: 우리 쪽에서 말할 수 있는 건 이래요. 10월 이후 세 주에서 일흔한 명 사망. 같은 알약, 같은 결함. 아홉 카운티 중 여덟 곳 근처에 크로스독을 둔 라레도의 트럭 회사. 휴스턴의 주차장으로 배송된 화학물질.
@@ -210,10 +210,10 @@
     그레이스: 냉동실에요?
 
 066. MARISA: Nobody looks in a freezer. Under the frozen corn. That's another rule. But it's mine. Not ours.
-    마리사: 냉동실은 아무도 안 봐요. 냉동 옥수수 밑에요. 그것도 규칙이에요. 근데 내 거예요. 우리 거 말고.
+    마리사: 냉동실은 아무도 안 봐요. 냉동 옥수수 밑에요. 그것도 규칙이에요. 근데 그건 내 규칙이에요. 우리 규칙 말고.
 
 067. CAL: Marisa, what are you writing about? On your side? What's your story?
-    칼: 마리사, 당신은 무엇에 대해 쓰고 있어요? 당신 쪽에서요? 당신의 기사는 뭐예요?
+    칼: 마리사, 당신은 뭘 취재하고 있어요? 그쪽에서요? 어떤 기사예요?
 
 068. MARISA: The mothers. In Sinaloa, there are groups of mothers who search for their missing children. Every week, they go into the hills with shovels. They look for graves. Nobody helps them. The government doesn't help them.
     마리사: 어머니들이요. 시날로아엔 실종된 자식을 찾는 어머니들 모임이 있어요. 매주 삽을 들고 산에 가요. 무덤을 찾아요. 아무도 안 도와줘요. 정부도 안 도와줘요.
@@ -222,7 +222,7 @@
     그레이스: 직접 찾는다고요. 경찰도 정부도 없이요. 그냥 어머니들이 매주 산에서요.
 
 070. MARISA: With shovels and sticks and their own hands. Some of them have been searching for ten years. Many of the missing are young men. Some were recruited. Some refused. Some were just in the wrong place.
-    마리사: 삽이랑 막대기랑 맨손으로요. 10년째 찾고 있는 사람도 있어요. 실종자 중엔 젊은 남자가 많아요. 일부는 포섭됐고. 일부는 거절했고. 일부는 그냥 엉뚱한 곳에 있었죠.
+    마리사: 삽이랑 막대기랑 맨손으로요. 10년째 찾고 있는 사람도 있어요. 실종자 중엔 젊은 남자가 많아요. 일부는 포섭됐고. 일부는 거절했고. 그냥 운 나쁘게 그 자리에 있었던 사람도 있고요.
 
 071. ROSA: And the pills?
     로사: 그럼 알약은요?
@@ -276,7 +276,7 @@
     마리사: 빨래방이요?
 
 088. CAL: It's a long story. A Korean woman owns it. She feeds us.
-    칼: 얘기가 길어요. 한국 여자분이 주인인데. 우리 밥을 먹여 줘요.
+    칼: 얘기가 길어요. 한국 여자분이 주인인데. 우리 밥을 챙겨 줘요.
 
 089. MARISA: Then she's a good woman. Tell her a stranger from Culiacán will send her one word every night.
     마리사: 그럼 좋은 분이네요. 쿨리아칸의 낯선 사람이 매일 밤 단어 하나를 보낼 거라고 전해 줘요.
@@ -327,16 +327,16 @@
     미세스 오: 똑똑한 애네. 난 1985년에 돈을 쌀통에 숨겼어. 쌀은 아무도 안 봐.
 
 105. ROSA: Is that what the rice box was for?
-    로사: 쌀통이 그거였어요?
+    로사: 쌀통이 그런 용도였어요?
 
 106. MRS. OH: The rice box was for everything. Rice. Money. My mother's letters. Your phones.
-    미세스 오: 쌀통은 뭐든 다였어. 쌀. 돈. 우리 엄마 편지. 너희 휴대폰.
+    미세스 오: 쌀통엔 뭐든 다 넣었어. 쌀. 돈. 우리 엄마 편지. 너희 휴대폰.
 
 107. CAL: Rosa. Can I say something?
     칼: 로사. 하나 말해도 돼?
 
 108. ROSA: Go.
-    로사: 해.
+    로사: 말해.
 
 109. CAL: In twenty years, I've worked with reporters in other countries maybe ten times. Every time, I treated them like a source. A helper. Someone who translates and drives. I never gave anyone a veto.
     칼: 20년 동안 다른 나라 기자들이랑 일한 게 한 열 번쯤 돼. 매번 그 사람들을 취재원처럼 대했어. 조수처럼. 통역하고 운전해 주는 사람처럼. 누구한테도 거부권을 준 적이 없어.
@@ -381,7 +381,7 @@
     시험관: 터너 씨. 운행 전 점검부터 합시다. 에어 브레이크 보여 주세요. 그다음에 운전하고요.
 
 123. DEZ: Yes, sir.
-    데즈: 네.
+    데즈: 네, 알겠습니다.
 
 124. EXAMINER: You were in the military?
     시험관: 군 복무 했어요?
@@ -393,16 +393,16 @@
     시험관: 티가 나네요. 사람들이 확인 안 하면 무슨 일이 생기는지 본 사람처럼 점검하는군요. 좋아요. 운전석으로. 거울. 안전벨트. 갑시다.
 
 127. EXAMINER: Left turn at the light. Watch the curb with your back wheels. Good. Now the hard part. Back it into the dock between the cones.
-    시험관: 신호등에서 좌회전. 뒷바퀴로 연석 조심하고. 좋아요. 이제 어려운 부분. 원뿔 사이 하역장으로 후진해서 넣어요.
+    시험관: 신호등에서 좌회전. 뒷바퀴가 연석에 닿지 않게 조심하고. 좋아요. 이제 어려운 부분. 콘 사이 하역장으로 후진해서 넣어요.
 
 128. DEZ: The cones are children.
-    데즈: 원뿔은 아이들이에요.
+    데즈: 콘은 아이들이에요.
 
 129. EXAMINER: What?
     시험관: 뭐라고요?
 
 130. DEZ: Something my teacher says. The cones are children. You don't hit children.
-    데즈: 우리 선생님이 하는 말이에요. 원뿔은 아이들이다. 아이들은 치면 안 된다.
+    데즈: 우리 선생님이 하는 말이에요. 콘은 아이들이다. 아이들은 치면 안 된다.
 
 131. EXAMINER: Vern Matthews? From Baltimore?
     시험관: 번 매슈스? 볼티모어의?
@@ -411,7 +411,7 @@
     데즈: 번 아세요?
 
 133. EXAMINER: Everybody in Maryland knows Vern. His students never hit the cones. Show me.
-    시험관: 메릴랜드에선 다들 번을 알아요. 그 사람 학생들은 원뿔을 절대 안 쳐요. 보여 줘요.
+    시험관: 메릴랜드에선 다들 번을 알아요. 그 사람 학생들은 콘을 절대 안 쳐요. 보여 줘요.
 
 134. DEZ: Slow is fast.
     데즈: 천천히가 빠르다.
@@ -420,7 +420,7 @@
     시험관: 합격. 축하해요, 터너 씨. A등급. 이제 직업 운전사예요.
 
 136. DEZ: I'm back. With paper.
-    데즈: 돌아왔어. 종이 들고.
+    데즈: 돌아왔어. 면허증 들고.
 
 137. GRACE: You passed!
     그레이스: 합격했어요!

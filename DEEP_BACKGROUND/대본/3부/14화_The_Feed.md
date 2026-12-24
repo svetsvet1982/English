@@ -75,7 +75,7 @@
     데즈: 그리고 더닝은 목요일까지 날짜를 원하고.
 
 021. ROSA: So we give him one.
-    로사: 그러니까 하나 줘.
+    로사: 그러니까 하나 주자.
 
 022. GWEN: Rosa. We talked about this. We don't lie.
     그웬: 로사. 이 얘기 했잖아요. 우린 거짓말 안 해요.
@@ -101,8 +101,8 @@
 029. GRACE: Wait, can I ask something? If it's true, why does it help us? Won't they just get ready for Monday?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 사실이면 그게 왜 우리한테 도움이 돼요? 그쪽이 그냥 월요일에 맞춰 준비하지 않을까요?
 
-030. ROSA: Two reasons. First, nobody outside this room knows that title. Not Nyx. Not our readers. If those four words ever appear in someone else's mouth, we'll know exactly how they got there.
-    로사: 이유는 두 가지야. 첫째, 이 방 밖에선 아무도 그 제목을 몰라. 닉스도, 독자들도. 그 네 단어가 누군가의 입에서 나온다면, 어떻게 거기까지 갔는지 정확히 알게 되는 거지.
+030. ROSA: Two reasons. First, nobody outside this room knows that title. Not Nyx. Not our readers. If those five words ever appear in someone else's mouth, we'll know exactly how they got there.
+    로사: 이유는 두 가지야. 첫째, 이 방 밖에선 아무도 그 제목을 몰라. 닉스도, 독자들도. 그 다섯 단어가 누군가의 입에서 나온다면, 어떻게 거기까지 갔는지 정확히 알게 되는 거지.
 
 031. GRACE: And second?
     그레이스: 그리고 둘째는요?
@@ -180,13 +180,13 @@
     일라이: "좋은 소식." 형 빚을 또 깎아 주겠지. 내가 도왔으니까. 그리고 그것도 FBI에 말해야 할 거야.
 
 056. PRIYA: Rosa. Mail. One of them is from a law firm. It's thick. The kind of paper that costs money.
-    프리야: 로사. 우편물이요. 하나는 로펌에서 왔어요. 두꺼워요. 돈 들인 티 나는 종이예요.
+    프리야: 로사. 우편물. 하나는 로펌에서 왔어. 두꺼워. 돈 들인 티 나는 종이야.
 
 057. ROSA: When did it arrive?
     로사: 언제 왔어?
 
 058. PRIYA: Mrs. Oh signed for it on Saturday. Special delivery. She says the delivery man was rude.
-    프리야: 토요일에 미세스 오가 서명하고 받았대요. 특급 우편. 배달원이 무례했대요.
+    프리야: 토요일에 미세스 오가 서명하고 받았대. 특급 우편. 배달원이 무례했대.
 
 059. MRS. OH: He didn't say good morning. He said, "Sign here." Like a robot.
     미세스 오: 좋은 아침이라는 말도 안 했어. "여기 서명하세요." 로봇처럼.
@@ -237,7 +237,7 @@
     그웬: 맞아요. 변호사들은 같은 말 두 번 하는 걸 좋아해요. "멈춰"라는 뜻이에요. 영어에서 "멈춰"를 말하는 가장 비싼 방법이죠.
 
 075. PRIYA: Should we be scared?
-    프리야: 우리 겁먹어야 돼요?
+    프리야: 우리 겁먹어야 돼?
 
 076. GWEN: Of this letter? No. A company that writes "we demand you stop" before anyone asked a question is a company that's very nervous. And this letter can only have one source.
     그웬: 이 편지를요? 아니요. 아무도 질문하기 전에 "중단을 요구한다"고 쓰는 회사는 아주 초조한 회사예요. 그리고 이 편지의 출처는 하나뿐이에요.
@@ -285,13 +285,13 @@
     칼: 그 사람들한테 특히. 그게 우리가 그 사람들이랑 다른 점이야.
 
 091. PRIYA: And my story? The location data one?
-    프리야: 그럼 제 기사는요? 위치 정보 기사요?
+    프리야: 그럼 내 기사는? 위치 정보 기사.
 
 092. ROSA: Same day. Side by side. One story says, "Here's a company that breaks into your phone." Yours says, "Here's a company that doesn't need to. You already gave it everything."
     로사: 같은 날. 나란히. 한 기사는 "당신 폰에 침입하는 회사가 여기 있다." 네 기사는 "그럴 필요도 없는 회사가 여기 있다. 당신이 이미 다 줬으니까."
 
-093. PRIYA: I wrote it with a kid in Ohio in mind. One who's playing a free game, and doesn't know where her location is going.
-    프리야: 오하이오의 한 아이를 생각하면서 썼어요. 무료 게임을 하면서 자기 위치가 어디로 가는지 모르는 아이요.
+093. PRIYA: I wrote it with a kid in Ohio in mind. One who's playing a free game and doesn't know where her location is going.
+    프리야: 오하이오의 한 아이를 생각하면서 썼어. 무료 게임을 하면서 자기 위치가 어디로 가는지 모르는 아이.
 
 094. ROSA: Then it'll be good.
     로사: 그럼 좋은 기사일 거야.
@@ -354,7 +354,7 @@
     그웬: 그리고 하나 더요. 첫 문단에 손 재단이 베이스먼트를 후원한다고 밝혀요. 애비게일의 오빠가 연방 기관에 소프트웨어를 파는 회사를 운영하잖아요. 독자들이 알아야 해요.
 
 114. ROSA: As we promised her. Good.
-    로사: 그 사람한테 약속한 대로. 좋아.
+    로사: 애비게일한테 약속한 대로. 좋아.
 
 115. JORDAN: Final title?
     조던: 최종 제목은요?
@@ -414,7 +414,7 @@
     일라이: 고마워요.
 
 134. PRIYA: Five fifty-two. The location story is loaded. Second link, right under Cal's.
-    프리야: 5시 52분. 위치 정보 기사 올려 놨어요. 칼 기사 바로 밑 두 번째 링크요.
+    프리야: 5시 52분. 위치 정보 기사 올려 놨어. 칼 기사 바로 밑 두 번째 링크야.
 
 135. JORDAN: Every fact checked. Two hundred and eleven. I have a list.
     조던: 모든 사실 확인 완료. 이백열한 개. 목록 있어요.

@@ -17,8 +17,8 @@
 001. COLEMAN: Sit down, Ms. Yoon. The lockdown is over. Unit D counted wrong. A man was in the shower. Three hours for a shower.
     콜먼: 앉으세요, 윤 씨. 봉쇄는 끝났어요. D동이 잘못 셌대요. 한 명이 샤워 중이었다네요. 샤워 하나에 세 시간.
 
-002. GRACE: Can I call someone? I missed a call at nine.
-    그레이스: 누구한테 전화해도 될까요? 9시에 할 전화를 놓쳤어요.
+002. GRACE: Can I call someone? I missed a call at four.
+    그레이스: 누구한테 전화해도 될까요? 4시에 할 전화를 놓쳤어요.
 
 003. COLEMAN: In a minute. First, this.
     콜먼: 잠시 후에요. 먼저 이거요.
@@ -27,7 +27,7 @@
     그레이스: "비밀 유지 서약서."
 
 005. COLEMAN: Standard for all staff. Everyone signs it. Somehow, yours was never signed. An oversight. Sign it, and we'll talk about your future here.
-    콜먼: 모든 직원 표준 서류예요. 다들 서명해요. 어쩐 일인지 당신 건 서명이 안 돼 있더군요. 실수죠. 서명하시면 여기서의 앞날에 대해 얘기해 보죠.
+    콜먼: 모든 직원 표준 서류예요. 다들 서명해요. 어쩐 일인지 당신 건 서명이 안 돼 있더군요. 누락된 거죠. 서명하시면 여기서의 앞날에 대해 얘기해 보죠.
 
 006. GRACE: I'd like to read it first.
     그레이스: 먼저 읽어 보고 싶어요.
@@ -183,7 +183,7 @@
     그레이스: 그분 곤란해져요?
 
 057. BIG EARL: Probably. She's a big girl. Thirty years I've known her. She's been waiting for a fight like this since 2018.
-    빅 얼: 아마도. 다 큰 어른이야. 30년 알았어. 2018년부터 이런 싸움을 기다려 왔지.
+    빅 얼: 아마도. 다 큰 어른이야. 30년 알고 지냈어. 2018년부터 이런 싸움을 기다려 왔지.
 
 058. GRACE: Earl. The drawing. It's safe. It's not with me. It's with my boss. In a clean bag.
     그레이스: 얼. 그림이요. 안전해요. 저한테 없어요. 제 상사가 갖고 있어요. 깨끗한 봉투에요.
@@ -225,7 +225,7 @@
     그레이스: 곤살레스 부인. 기다리셨어요?
 
 071. MRS. GONZALEZ: Five hours. With seventy people and bad coffee. The pastor's coffee is terrible. Don't tell him.
-    곤살레스 부인: 다섯 시간. 사람 일흔 명이랑 맛없는 커피랑. 목사님 커피 진짜 맛없어. 말하지 마.
+    곤살레스 부인: 다섯 시간. 사람 일흔 명이랑 맛없는 커피랑. 목사님 커피 진짜 맛없어. 목사님한텐 말하지 마.
 
 072. GRACE: I won't.
     그레이스: 안 할게요.
@@ -291,7 +291,7 @@
     칼: 너 때문에 무서웠어, 그레이스.
 
 093. GRACE: I know. I'm sorry I scared you. I'm not sorry I stayed.
-    그레이스: 알아요. 무섭게 해서 미안해요. 남은 건 안 미안해요.
+    그레이스: 알아요. 무섭게 해서 미안해요. 그래도 남은 건 미안하지 않아요.
 
 094. CAL: That's the most annoying thing anyone's said to me all year.
     칼: 올해 누가 나한테 한 말 중에 제일 짜증 나는 말이네.
@@ -450,10 +450,10 @@
     욜란다: 방문 비자를 받았어. 15년 만에 처음이야. 2주. 움직이지도 못할 때까지 타말레를 먹일 거야.
 
 146. GRACE: Happy Thanksgiving, Yolanda.
-    그레이스: 해피 땡스기빙, 욜란다.
+    그레이스: 추수감사절 잘 보내세요, 욜란다.
 
 147. YOLANDA: Happy Thanksgiving, mija. Go home. Eat. Call your mother.
-    욜란다: 해피 땡스기빙, 미하. 집에 가. 먹고. 엄마한테 전화해.
+    욜란다: 추수감사절 잘 보내, 미하. 집에 가. 먹고. 엄마한테 전화해.
 
 148. ROSA: What did she say?
     로사: 뭐래?
@@ -462,7 +462,7 @@
     그레이스: 상자들이 없어졌대요. "내슈빌. 본사 검토." 프루잇 씨는 휴직이고요. 그리고 우리 머릿속에 있는 건 못 가져간대요.
 
 150. ROSA: Then we write it from what's in your head, and from every person who'll say it out loud. Pack the car, Cal. We're going home for Thanksgiving.
-    로사: 그럼 네 머릿속에 있는 것으로, 그리고 소리 내서 말해 줄 모든 사람으로 쓰자. 차에 짐 실어, 칼. 추수감사절 쇠러 집에 가자.
+    로사: 그럼 네 머릿속에 있는 것과, 공개적으로 말해 줄 사람들의 증언으로 쓰자. 차에 짐 실어, 칼. 추수감사절 쇠러 집에 가자.
 
 ---
 

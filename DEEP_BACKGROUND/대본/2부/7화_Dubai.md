@@ -129,7 +129,7 @@
     칼: 감사합니다.
 
 039. BENNY: See? Real name, real passport. She didn't even blink. There are forty thousand people here this week. Nobody cares who you are unless you're buying something.
-    베니: 봤죠? 진짜 이름, 진짜 여권. 눈 하나 깜짝 안 했어요. 이번 주에 여기 4만 명이 와요. 뭘 사지 않는 한 아무도 당신이 누군지 관심 없어요.
+    베니: 봤죠? 진짜 이름, 진짜 여권. 눈 하나 깜짝 안 했어요. 이번 주에 여기 4만 명이 와요. 뭘 사러 온 게 아니면 누가 누군지 아무도 신경 안 써요.
 
 040. CAL: Benny, look at this place.
     칼: 베니, 여기 좀 봐요.
@@ -177,7 +177,7 @@
     직원: 저희 엔지니어들이 모서리를 훨씬 더 튼튼하게 만들고 싶어 했어요. 여기 안내 책자예요. 하나 가져가세요. 두 개 가져가셔도 돼요.
 
 055. BENNY: Thank you. James, take one too.
-    베니: 고마워요. 제임스, 당신도 하나 가져가요.
+    베니: 고마워요. 제임스도 하나 가져가요.
 
 056. CAL: Thank you.
     칼: 감사합니다.
@@ -234,7 +234,7 @@
     베니: 그것도 에드 카민스키가 하던 말이에요?
 
 074. CAL: That's what I say. Ed said worse things.
-    칼: 그건 내가 하는 말이에요. 에드는 더 심한 말을 했죠.
+    칼: 그건 제가 하는 말이에요. 에드는 더 심한 말을 했죠.
 
 075. BENNY: There he is. Gold watch. White shirt. Talking to two men in uniforms.
     베니: 저기 있다. 금시계. 흰 셔츠. 제복 입은 남자 둘이랑 얘기하고 있어요.
@@ -357,7 +357,7 @@
     베니: 다 적었어요?
 
 115. CAL: Five minutes after he said it. In his words, not mine. That's the closest thing to a recording we're allowed here.
-    칼: 그 사람이 말하고 5분 뒤에요. 내 말 말고 그 사람 말로요. 여기서 허용되는 것 중에 녹음에 제일 가까운 거예요.
+    칼: 그 사람이 말하고 5분 뒤에요. 제 말 말고 그 사람 말로요. 여기서 허용되는 것 중에 녹음에 제일 가까운 거예요.
 
 116. BENNY: You wrote all that in a bathroom stall?
     베니: 그걸 다 화장실 칸에서 썼다고요?
@@ -372,13 +372,13 @@
     칼: 왜요?
 
 120. BENNY: Because a man in a gray suit followed you in, waited by the sinks, and walked out right after you. He's over there. By the drone. Don't look.
-    베니: 회색 정장 입은 남자가 당신 따라 들어가서 세면대 옆에서 기다리다가 당신 나오자마자 따라 나왔거든요. 저기 있어요. 드론 옆에. 보지 마요.
+    베니: 회색 정장 입은 남자가 따라 들어가서 세면대 옆에서 기다리다가, 나오자마자 바로 따라 나왔거든요. 저기 있어요. 드론 옆에. 보지 마요.
 
 121. CAL: Is he looking at us?
     칼: 우릴 보고 있어요?
 
 122. BENNY: He's looking at his phone. Which is what people do when they're looking at you.
-    베니: 휴대폰을 보고 있어요. 사람들은 당신을 보고 있을 때 그러죠.
+    베니: 휴대폰을 보고 있어요. 누굴 지켜볼 때 사람들이 원래 그래요.
 
 123. CAL: Could be nothing.
     칼: 아무것도 아닐 수도 있어요.
@@ -405,7 +405,7 @@
     칼: "이전 세대 방탄판에서 확인된 가장자리 충격 취약성을 해결한다." 인쇄돼 있어. 우리한테 건네줬고. 두 부 있어.
 
 131. DEZ: That's a confession in a marketing department's voice.
-    데즈: 마케팅 부서 목소리로 한 자백이네.
+    데즈: 마케팅 부서 말투로 한 자백이네.
 
 132. CAL: Second, Nasser said, quote, "Whatever your rules are, we make the paperwork fit." And he gave us a product sheet that says "certificates of origin, tailored to our clients' regulatory requirements."
     칼: 둘째, 나세르가 이렇게 말했어. 인용하면 "당신 규칙이 뭐든, 우리가 서류를 맞춰 줘요." 그리고 "고객의 규제 요건에 맞춘 원산지 증명서"라고 적힌 제품 안내서를 줬어.

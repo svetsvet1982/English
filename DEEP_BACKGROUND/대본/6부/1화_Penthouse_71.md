@@ -30,7 +30,7 @@
     셀레스트: 펜트하우스 71이요. 메리디언 타워 꼭대기 층. 만 쪽이요. 침실 다섯 개. 옥상 전용 수영장. 마이애미 최고의 전망이에요.
 
 006. CAL: For how much?
-    칼: 얼마에요?
+    칼: 얼마에 팔렸어요?
 
 007. CELESTE: Twenty-eight million dollars. All cash. It closed in six days.
     셀레스트: 2,800만 달러. 전액 현금. 6일 만에 매매가 완료됐어요.
@@ -177,7 +177,7 @@
     셀레스트: 아직은 안 돼요. 변호사랑 얘기해야 해요. 그리고 딸이랑요. 그 순서로요. 오늘은 "거래에 관여한 마이애미 부동산 중개인"이라고 불러 줘요.
 
 055. CAL: That's fair. Thank you.
-    칼: 공정하네요. 고마워요.
+    칼: 그럴 만하네요. 고마워요.
 
 056. CELESTE: One more thing. Nobody has moved in. It's been a week. The furniture I staged is still there. The towels are still folded. Nobody has turned on a light.
     셀레스트: 하나 더요. 아무도 이사 안 왔어요. 일주일 됐는데. 내가 연출해 놓은 가구가 아직 그대로예요. 수건도 아직 개켜져 있고. 아무도 불을 안 켰어요.
@@ -255,7 +255,7 @@
     칼: "제 의뢰인은 자주 오지 않을 수도 있습니다."
 
 081. TOMASZ: In eleven years, I've heard that sentence four times. Every time, the apartment stays dark for years.
-    토마시: 11년 동안 그 문장을 네 번 들었어요. 매번 그 아파트는 몇 년째 불이 꺼져 있죠.
+    토마시: 11년 동안 그 문장을 네 번 들었어요. 매번 그 집은 몇 년이고 불이 꺼진 채였어요.
 
 082. GRACE: Why would someone buy an apartment and never live in it?
     그레이스: 왜 아파트를 사 놓고 안 살아요?
@@ -354,7 +354,7 @@
     칼: 바이유의 주차장처럼.
 
 114. PRIYA: Bayou's parking lot was honest about being empty. This building pretends to be busy.
-    프리야: 바이유의 주차장은 비어 있다는 걸 솔직하게 드러냈죠. 이 건물은 바쁜 척을 하고요.
+    프리야: 바이유 주차장은 비어 있다는 걸 숨기지라도 않았죠. 이 건물은 바쁜 척을 해요.
 
 115. ROSA: And the Manhattan law firm?
     로사: 그럼 맨해튼 법률 사무소는?
@@ -396,7 +396,7 @@
     프리야: 모르겠어요. 델라웨어는 벽이에요. 근데 벽에도 문은 있어요. 어딘가의 은행이 그 송금을 받아야 했어요. 어딘가의 권리 보험 회사가 뭔가를 확인해야 했고요.
 
 128. GWEN: And there's a federal rule now. For all-cash luxury sales to companies in some cities, the title company has to report who's really behind the company. To the Treasury. Not to the public.
-    그웬: 그리고 지금은 연방 규정이 있어요. 일부 도시에서 회사가 전액 현금으로 고급 부동산을 사면, 권리 보험 회사가 그 회사 뒤에 진짜 누가 있는지 재무부에 보고해야 해요. 대중한테가 아니라.
+    그웬: 그리고 지금은 연방 규정이 있어요. 일부 도시에서 회사가 전액 현금으로 고급 부동산을 사면, 권리 보험 회사가 그 회사 뒤에 진짜 누가 있는지 재무부에 보고해야 해요. 공개되는 건 아니고요.
 
 129. GRACE: So the government knows.
     그레이스: 그럼 정부는 알겠네요.
@@ -429,7 +429,7 @@
     그레이스: 뭐라고 하셨어요?
 
 139. CELESTE: My lawyer said, "Don't." My daughter said, "Mom, you always tell me to tell the truth even when it's hard."
-    셀레스트: 변호사는 "하지 마"라고 했어요. 딸은 "엄마는 어려워도 진실을 말하라고 늘 나한테 말하잖아"라고 했고요.
+    셀레스트: 변호사는 "하지 마세요"라고 했어요. 딸은 "엄마는 어려워도 진실을 말하라고 늘 나한테 말하잖아"라고 했고요.
 
 140. GRACE: Who won?
     그레이스: 누가 이겼어요?

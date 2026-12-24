@@ -198,7 +198,7 @@
     그웬: 해 봐요. 쉬운 말로. 스트랜드한테 그러라고 했잖아요.
 
 062. CAL: Okay. A big model is like a cook who can make anything. Fine-tuning is when you take that cook and train him to make only one restaurant's food. The way that restaurant likes it. Over and over. Until it's the only thing he does perfectly.
-    칼: 좋아요. 큰 모델은 뭐든 만들 수 있는 요리사 같은 거예요. 맞춤 학습은 그 요리사를 데려다가 한 식당 음식만 만들게 훈련시키는 거고요. 그 식당이 좋아하는 방식으로. 계속, 계속. 그게 그가 완벽하게 하는 유일한 일이 될 때까지.
+    칼: 좋아요. 큰 모델은 뭐든 만들 수 있는 요리사 같은 거예요. 맞춤 학습은 그 요리사를 데려다가 한 식당 음식만 만들게 훈련시키는 거고요. 그 식당이 좋아하는 방식으로. 계속, 계속. 그 요리사가 완벽하게 해내는 게 그것 하나뿐일 때까지.
 
 063. GRACE: And Lantern is the cook. Trained by Joy and Benjie and Rina. To write like a million people.
     그레이스: 그리고 랜턴이 그 요리사네요. 조이랑 벤지랑 리나가 훈련시킨. 백만 명처럼 쓰도록.
@@ -225,7 +225,7 @@
     그레이스: 우리가 생각하는 거랑 같은 말을 하는데도요?
 
 071. GWEN: Especially then. The most dangerous document is the one that says exactly what you hoped. That's how good newsrooms get fooled. Someone hands you your own wish, on paper.
-    그웬: 특히 그렇기 때문에요. 가장 위험한 문서는 딱 내가 바라던 말을 하는 문서예요. 좋은 언론사가 속는 게 그렇게예요. 누가 내 소원을 종이에 적어서 건네주는 거죠.
+    그웬: 그러니까 더더욱요. 가장 위험한 문서는 딱 내가 바라던 말을 하는 문서예요. 좋은 언론사도 그렇게 속아요. 누가 내 소원을 종이에 적어서 건네주는 거죠.
 
 072. CAL: Like Danner. "Just curious."
     칼: 대너처럼. "그냥 궁금해서."
@@ -261,7 +261,7 @@
     칼: 취재원 둘.
 
 083. GWEN: One anonymous page, and one public statement from the company that signed it. Yes. Now we can write that HS is Halvorsen Strategic. Not because we guessed. Because Verity said so.
-    그웬: 익명의 한 장, 그리고 그걸 서명한 회사의 공개 성명 하나. 네. 이제 HS가 핼버슨 스트래티직이라고 쓸 수 있어요. 우리가 짐작해서가 아니라. 베리티가 그렇다고 했으니까요.
+    그웬: 익명의 한 장, 그리고 그 계약에 서명한 회사의 공개 성명 하나. 네. 이제 HS가 핼버슨 스트래티직이라고 쓸 수 있어요. 우리가 짐작해서가 아니라. 베리티가 그렇다고 했으니까요.
 
 084. GRACE: And Phase Two? Pennsylvania?
     그레이스: 그럼 2단계는요? 펜실베이니아?
@@ -288,7 +288,7 @@
     그레이스: 뭐라고 해요?
 
 092. ROSA: "Halvorsen Strategic rejects Verity's characterization. Our programs were lawful. Verity's decision is a cowardly response to a media campaign. We will continue to serve our clients with the tools they require."
-    로사: "핼버슨 스트래티직은 베리티의 규정을 거부합니다. 우리 프로그램은 합법적이었습니다. 베리티의 결정은 언론 캠페인에 대한 비겁한 대응입니다. 우리는 고객이 필요로 하는 도구로 계속 고객에게 봉사할 것입니다."
+    로사: "핼버슨 스트래티직은 베리티의 주장을 받아들이지 않습니다. 우리 프로그램은 합법적이었습니다. 베리티의 결정은 언론 캠페인에 대한 비겁한 대응입니다. 우리는 고객이 필요로 하는 도구로 계속 고객에게 봉사할 것입니다."
 
 093. CAL: "With the tools they require."
     칼: "고객이 필요로 하는 도구로."
@@ -321,13 +321,13 @@
     나디아: 하나 보태도 돼요? 기술 쪽에서요?
 
 103. ROSA: Go.
-    로사: 해.
+    로사: 말해.
 
 104. NADIA: If Halvorsen kept the model, it doesn't need Verity anymore. A fine-tuned model is just a very large file. You can copy it. You can run it on rented computers anywhere in the world. Verity pausing Lantern means Verity stopped. It doesn't mean Lantern stopped.
     나디아: 핼버슨이 모델을 가져갔다면 더는 베리티가 필요 없어요. 맞춤 학습된 모델은 그냥 아주 큰 파일이에요. 복사할 수 있죠. 세계 어디서든 빌린 컴퓨터로 돌릴 수 있고요. 베리티가 랜턴을 중단했다는 건 베리티가 멈췄다는 뜻이에요. 랜턴이 멈췄다는 뜻이 아니고요.
 
 105. GRACE: Like a recipe. Once you have it, you don't need the cook.
-    그레이스: 레시피처럼요. 한 번 가지면 요리사가 필요 없죠.
+    그레이스: 레시피처럼요. 한 번 손에 넣으면 요리사가 필요 없죠.
 
 106. NADIA: Exactly like that.
     나디아: 딱 그거예요.
@@ -354,7 +354,7 @@
     칼: 상자에서 뭘 봤는지 말해 줬어요?
 
 114. TINA: No. He said, "The lawyer says not yet. The lawyer says some things have to go to the right people first." But he said one thing. He said, "It wasn't the weather, Tina."
-    티나: 아니요. "변호사가 아직은 아니래. 어떤 건 먼저 맞는 사람들한테 가야 한대"라고 했어요. 근데 한 가지는 말했어요. "날씨 때문이 아니었어, 티나."
+    티나: 아니요. "변호사가 아직은 아니래. 어떤 건 먼저 적절한 사람들한테 가야 한대"라고 했어요. 근데 한 가지는 말했어요. "날씨 때문이 아니었어, 티나."
 
 115. CAL: It wasn't the weather.
     칼: 날씨 때문이 아니었다.

@@ -77,7 +77,7 @@
 021. ROSA: How long have you known that I knew?
     로사: 내가 안다는 걸 언제부터 알았어?
 
-022. ELI: Last night. When you looked at me. You looked at me the way you looked at the doctor in Baltimore. When he told you the news before he said it.
+022. ELI: Last night. When you looked at me. You looked at me the way you looked at the doctor in Baltimore. When you knew the news before he said it.
     일라이: 어젯밤. 네가 날 쳐다봤을 때. 볼티모어에서 그 의사를 보던 눈으로 날 봤어. 의사가 말하기도 전에 소식을 알아챘을 때처럼.
 
 023. ROSA: New York?
@@ -126,7 +126,7 @@
     로사: 일라이.
 
 038. ELI: The Christmas party at the Courier. You left early. I didn't. I drove home. On Connecticut Avenue, there was a man on a bicycle. I didn't see him.
-    일라이: 쿠리어 크리스마스 파티. 넌 일찍 갔지. 난 안 갔어. 운전해서 집에 갔어. 코네티컷 애비뉴에서 자전거 탄 남자가 있었어. 못 봤어.
+    일라이: 쿠리어 크리스마스 파티. 넌 일찍 갔지. 난 늦게까지 있었어. 그리고 운전해서 집에 갔어. 코네티컷 애비뉴에서 자전거 탄 남자가 있었어. 못 봤어.
 
 039. ROSA: Was he—
     로사: 그 사람—
@@ -138,7 +138,7 @@
     로사: 난 이 얘기 처음 들어.
 
 042. ELI: Nobody did. My father knew a man. A friend from his church. The friend knew someone in the prosecutor's office. The charges went away. The report said "weather conditions." It wasn't raining, Rosa.
-    일라이: 아무도 몰라. 아버지한테 아는 사람이 있었어. 교회 친구. 그 친구가 검찰청에 누굴 알았고. 기소가 없어졌어. 보고서엔 "기상 조건"이라고 적혔어. 비 안 왔어, 로사.
+    일라이: 아무도 몰라. 아버지한테 아는 사람이 있었어. 교회 친구. 그 친구가 검찰청에 누굴 알았고. 기소는 없던 일이 됐어. 보고서엔 "기상 조건"이라고 적혔어. 비 안 왔어, 로사.
 
 043. ROSA: And Paul Hendricks?
     로사: 그럼 폴 헨드릭스는?
@@ -192,7 +192,7 @@
     일라이: 그래도 말하고 싶어요. 지금. 변호사가 하지 말라고 하기 전에.
 
 060. GWEN: That's your choice. I can't stop you.
-    그웬: 그건 당신 선택이에요. 못 말려요.
+    그웬: 그건 당신 선택이에요. 말릴 수는 없어요.
 
 061. ELI: Cal. Dubai was me. The dates, the hotel, the room number. The wrong flight time was me too. Mr. Dunning asked me to "make it hard for him to leave."
     일라이: 칼. 두바이는 나였어. 날짜, 호텔, 객실 번호. 틀린 비행기 시간도 나였고. 더닝이 "떠나기 어렵게 만들라"고 했어.
@@ -219,7 +219,7 @@
     일라이: 프리야. '종이 병사' 발행 시각. 내가 넘겼어. 그 사람들이 두 시간 일찍 성명을 준비해 둔 건 나 때문이야.
 
 069. PRIYA: I defended you. In August. I told Rosa, "Not Eli. Eli fixes our printers and buys us bagels."
-    프리야: 내가 너 편들었어. 8월에. 로사한테 "일라이는 아니에요. 일라이는 프린터 고쳐 주고 베이글 사 주는 사람이에요"라고 했어.
+    프리야: 내가 너 편들었어. 8월에. 로사한테 "일라이는 아니야. 일라이는 프린터 고쳐 주고 베이글 사 주는 사람이야"라고 했어.
 
 070. ELI: I'm sorry, Priya.
     일라이: 미안해, 프리야.
@@ -227,8 +227,8 @@
 071. PRIYA: I know. That's what makes it worse.
     프리야: 알아. 그래서 더 나빠.
 
-072. ELI: Jordan's laptop. "Sat. 10. Z. P." I wrote that. With my own admin account. Then I told Rosa nobody had logged in. That's the one I can't live with. He's twenty-nine. He was new. I let you suspect him.
-    일라이: 조던 노트북. "Sat. 10. Z. P." 내가 썼어. 내 관리자 계정으로. 그러고는 로사한테 아무도 로그인 안 했다고 말했어. 그게 제일 견딜 수 없어. 걘 스물아홉이야. 신입이었고. 너희가 걜 의심하게 내버려 뒀어.
+072. ELI: Jordan's laptop. "Sat. 10. Z. P." I read that. With my own admin account. Then I told Rosa nobody had logged in. That's the one I can't live with. He's twenty-nine. He was new. I let you suspect him.
+    일라이: 조던 노트북. "Sat. 10. Z. P." 내가 읽었어. 내 관리자 계정으로. 그러고는 로사한테 아무도 로그인 안 했다고 말했어. 그게 제일 견딜 수 없어. 걘 스물아홉이야. 신입이었고. 너희가 걜 의심하게 내버려 뒀어.
 
 073. ROSA: Jordan has to hear this from you. Today.
     로사: 조던은 이걸 너한테 직접 들어야 해. 오늘.
@@ -270,7 +270,7 @@
     데즈: 키프로스는?
 
 086. ELI: I didn't know about Cyprus. You never told me. When you came back, I knew you'd been somewhere. You had a tan. But I didn't know where. Thank God.
-    일라이: 키프로스는 몰랐어. 말 안 해 줬잖아. 돌아왔을 때 어디 다녀온 건 알았어. 다들 탔더라. 근데 어딘진 몰랐어. 정말 다행이야.
+    일라이: 키프로스는 몰랐어. 말 안 해 줬잖아. 돌아왔을 때 어디 다녀온 건 알았어. 얼굴이 탔더라. 근데 어딘진 몰랐어. 정말 다행이야.
 
 087. CAL: And Ana?
     칼: 아나는?
@@ -354,10 +354,10 @@
     그웬: 동시에 갈취의 피해자이기도 해요. 둘 다 사실이에요. 법은 사실 두 개를 한꺼번에 쥐는 걸 아주 못해요. 사람이 더 잘하죠.
 
 114. CAL: So what do we do with him?
-    칼: 그래서 이 애를 어떻게 해?
+    칼: 그래서 일라이를 어떻게 해?
 
 115. PRIYA: We fire him. Don't we? Isn't that what newsrooms do?
-    프리야: 해고하죠. 그렇죠? 언론사는 그렇게 하잖아요?
+    프리야: 해고하는 거지? 그렇지? 언론사는 원래 그러잖아?
 
 116. DEZ: Newsrooms also report crimes. Do we call the FBI?
     데즈: 언론사는 범죄 신고도 해. FBI에 전화해?
@@ -378,7 +378,7 @@
     로사: 일라이는 이 사무실의 노트북, 비밀번호, 시스템 어떤 것도 건드리지 않아. 데즈가 열쇠를 받아. 프리야가 전부 바꾸고.
 
 122. PRIYA: Everything. Gladly.
-    프리야: 전부요. 기꺼이요.
+    프리야: 전부. 기꺼이.
 
 123. ROSA: Eli calls three lawyers from Gwen's list. Eli tells Jordan the truth. Today. Face to face.
     로사: 일라이는 그웬 명단의 변호사 셋에게 전화해. 조던한테 진실을 말해. 오늘. 얼굴 보고.

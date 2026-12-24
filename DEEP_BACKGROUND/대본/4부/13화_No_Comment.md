@@ -24,7 +24,7 @@
     세뇨라 알바라도: 그레이스가 말해 줬대요. 전화로. 그 5분 동안에요. 그 애는 자기 시간을 당신들 얘기 묻는 데 써요.
 
 004. GRACE: Señora. Happy Thanksgiving. We brought something. From Georgia. From Mrs. Kang.
-    그레이스: 세뇨라. 해피 땡스기빙. 뭘 좀 가져왔어요. 조지아에서요. 강 사모님한테서요.
+    그레이스: 세뇨라. 추수감사절 축하드려요. 뭘 좀 가져왔어요. 조지아에서요. 강 사모님한테서요.
 
 005. SENORA ALVARADO: From Mrs. Kang? The woman with the safe?
     세뇨라 알바라도: 강 사모님? 금고 가진 그 여자?
@@ -48,7 +48,7 @@
     세뇨라 알바라도: 아니면 윌머한테 물어봤겠죠. 어느 쪽이든. 본인이 썼어요.
 
 012. SENORA ALVARADO: Fourteen months. This little book was in a safe in Atlanta, and my son was in a cell in Texas, and I was here. Three places. Now two of them are together.
-    세뇨라 알바라도: 14개월. 이 작은 수첩은 애틀랜타 금고에 있었고, 내 아들은 텍사스 감방에 있었고, 난 여기 있었어요. 세 군데. 이제 두 개가 같이 있네요.
+    세뇨라 알바라도: 14개월. 이 작은 여권은 애틀랜타 금고에 있었고, 내 아들은 텍사스 감방에 있었고, 난 여기 있었어요. 세 군데. 이제 두 개가 같이 있네요.
 
 013. CAL: And the third?
     칼: 그리고 세 번째는요?
@@ -72,7 +72,7 @@
     그웬: 다들. 냉장고요. 종이 열한 장. 올해 리오 베르데에서 죽은 사람 한 명당 한 장이에요. 에프라인 건 가운데 있어요.
 
 020. JORDAN: Eight of them have names now. From the death index. Three we're still checking. Two of the three have only a first name.
-    조던: 이제 여덟 명은 이름이 있어요. 사망 색인에서요. 셋은 아직 확인 중이에요. 그 셋 중 둘은 이름만 있어요.
+    조던: 이제 여덟 명은 이름이 있어요. 사망 색인에서요. 셋은 아직 확인 중이에요. 그 셋 중 둘은 성 없이 이름만 있어요.
 
 021. GWEN: Here's how we work this week. Every sentence gets a source. Every source gets a question. And every person or company we name gets the chance to answer. In writing.
     그웬: 이번 주엔 이렇게 일해요. 문장마다 출처. 출처마다 질문. 그리고 우리가 이름을 대는 모든 사람과 회사는 답할 기회를 받아요. 서면으로요.
@@ -207,7 +207,7 @@
     그레이스: 마테오. 여동생 루시아요. 조지아에 안 간대요.
 
 065. MATEO: I know. I told my grandmother. Two of my minutes.
-    마테오: 알아요. 할머니한테 말했어요. 제 2분을 써서요.
+    마테오: 알아요. 할머니한테 말했어요. 제 시간 중 2분을 써서요.
 
 066. RECORDING: You have thirty seconds remaining.
     안내 음성: 남은 시간 30초입니다.
@@ -270,7 +270,7 @@
     그레이스: 강 사모님을 가리키네요.
 
 086. CAL: And Mrs. Kang is pointing back. On the record. With the form their lawyer wrote.
-    칼: 그리고 강 사모님이 되가리키고 있지. 실명으로. 그쪽 변호사가 쓴 서류를 들고.
+    칼: 그리고 강 사모님은 그쪽을 도로 가리키고 있지. 실명으로. 그쪽 변호사가 쓴 서류를 들고.
 
 087. JORDAN: The Licenciado answered three of six. "I am a legal employment agent. I have never forced anyone. Hope is not a crime."
     조던: 리센시아도는 여섯 개 중 세 개에 답했어요. "나는 합법적인 취업 대리인이다. 누구도 강요한 적 없다. 희망은 범죄가 아니다."
@@ -327,7 +327,7 @@
     그레이스: 뭐라고 해야 할지 모르겠어요.
 
 105. RUBEN: Say "Semper fi." Wrong branch. It's my lucky mistake now.
-    루벤: "셈퍼 파이"라고 해요. 군이 틀렸지만. 이젠 내 행운의 실수예요.
+    루벤: "셈퍼 파이"라고 해요. 군대는 틀렸지만요. 이젠 내 행운의 실수예요.
 
 106. GWEN: Okay. Red pen. The lede. Cal, read me your first sentence.
     그웬: 좋아요. 빨간 펜. 리드 문장. 칼, 첫 문장 읽어 줘요.
@@ -348,7 +348,7 @@
     그레이스: 얼이랑 마테오.
 
 112. GWEN: And "begging." He didn't beg. He asked. In writing. Six times. "Begging" makes him weak. "Asked" makes them responsible.
-    그웬: 그리고 "애원." 애원하지 않았어요. 요청했어요. 서면으로. 여섯 번. "애원"은 그 사람을 약하게 만들어요. "요청"은 그쪽을 책임 있게 만들고요.
+    그웬: 그리고 "애원." 애원하지 않았어요. 요청했어요. 서면으로. 여섯 번. "애원"은 그 사람을 약하게 만들어요. "요청"이라고 하면 책임이 그쪽에 있게 되고요.
 
 113. CAL: Okay. Give me a minute.
     칼: 알았어. 잠깐만.

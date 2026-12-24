@@ -33,10 +33,10 @@
     그레이스: 저요. 아마. 제가 대행 에디터예요.
 
 007. HAYES: Then this is for you, ma'am. Have a good day. I'm sorry. I always say that. It never fits.
-    헤이스: 그럼 이건 부인 거예요. 좋은 하루 보내세요. 죄송해요. 늘 그 말을 해요. 한 번도 안 어울리는데.
+    헤이스: 그럼 이건 부인 거예요. 좋은 하루 보내세요. 죄송해요. 늘 그 말을 해요. 이럴 땐 영 안 어울리는데.
 
 008. GRACE: Wait, can I ask something? What does "serving" mean? He said he's serving us. Like a waiter?
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "송달"이 무슨 뜻이에요? 우리한테 서빙한대요. 웨이터처럼?
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "serving"이 무슨 뜻이에요? 우리한테 서빙한다는데. 웨이터처럼?
 
 009. GWEN: Almost. To serve someone is to hand them a legal paper officially. Now the court knows you have it. You can't say, "I never got it."
     그웬: 거의요. 누구한테 송달한다는 건 법적 서류를 공식적으로 건네는 거예요. 이제 법원은 당신이 그걸 받았다는 걸 알아요. "못 받았어요"라고 할 수 없어요.
@@ -60,7 +60,7 @@
     그레이스: 변호사가 없다고요? 칼한테도요?
 
 016. GWEN: I can sit outside the door. Cal can come out and ask me questions. But I can't go in. It's the prosecutor's room.
-    그웬: 난 문밖에 앉아 있을 수 있어요. 칼이 나와서 나한테 물어볼 수 있고요. 근데 난 못 들어가요. 검사의 방이에요.
+    그웬: 난 문밖에 앉아 있을 수 있어요. 칼이 나와서 나한테 물어볼 수 있고요. 근데 난 못 들어가요. 거긴 검사 구역이에요.
 
 017. GRACE: And what do they want?
     그레이스: 그럼 뭘 원해요?
@@ -84,7 +84,7 @@
     그레이스: 그웬.
 
 024. GWEN: A subpoena isn't a request. It's an order. The court can compel you. Force you. Refuse without a legal reason, and the judge can hold you in contempt of court. Contempt can mean jail. Until you agree. Or until the grand jury ends.
-    그웬: 소환장은 요청이 아니에요. 명령이에요. 법원은 강제할 수 있어요. 억지로 하게. 법적 이유 없이 거부하면 판사가 법정 모독으로 판단할 수 있어요. 법정 모독은 감옥을 뜻할 수 있어요. 동의할 때까지. 아니면 대배심이 끝날 때까지.
+    그웬: 소환장은 요청이 아니에요. 명령이에요. 법원은 강제할 수 있어요. 억지로 하게. 법적 이유 없이 거부하면 판사가 법정 모독죄를 적용할 수 있어요. 법정 모독이면 감옥에 갈 수도 있어요. 동의할 때까지. 아니면 대배심이 끝날 때까지.
 
 025. GRACE: How long does a grand jury last?
     그레이스: 대배심은 얼마나 가요?
@@ -128,7 +128,7 @@
 038. PRIYA: Halvorsen and Keane. Victor Halvorsen's old firm. Before he started Halvorsen Strategic. 2009 to 2013. Dent was a junior lawyer. Victor was a partner.
     프리야: 핼버슨 앤드 킨. 빅터 핼버슨의 옛 로펌이요. 핼버슨 스트래티직 차리기 전. 2009년부터 2013년까지. 덴트는 신참 변호사. 빅터는 파트너.
 
-039. DEZ: The junior lawyer is now the prosecutor. And the partner is the complaint.
+039. DEZ: The junior lawyer is now the prosecutor. And the partner filed the complaint.
     데즈: 신참 변호사는 이제 검사고. 파트너는 고발인이네.
 
 040. GWEN: Careful. Write it in pencil. Lots of lawyers worked at lots of firms. It doesn't prove he's doing Victor a favor. It's a question. Not an answer.
@@ -141,10 +141,10 @@
     그웬: 아니요. 내가 물어요. 당신은 이제 증인이에요, 칼. 증인은 검사한테 전화 안 해요. 변호사가 하죠.
 
 043. DENT: Ms. Ashford. Mark Dent. Thank you for calling so quickly. I've admired your work for years. The Lansky case. Beautiful.
-    덴트: 애시퍼드 씨. 마크 덴트입니다. 이렇게 빨리 전화 주셔서 감사해요. 수년간 당신 일을 존경해 왔어요. 렌스키 사건. 훌륭했죠.
+    덴트: 애시퍼드 씨. 마크 덴트입니다. 이렇게 빨리 전화 주셔서 감사해요. 수년간 당신 일을 존경해 왔어요. 랜스키 사건. 훌륭했죠.
 
 044. GWEN: Thank you. Mr. Dent, I'll be direct. You've subpoenaed a reporter to name his sources. That's rare. The Justice Department used to have rules against it.
-    그웬: 고마워요. 덴트 씨, 솔직하게 말할게요. 기자한테 취재원 이름을 대라고 소환장을 보냈어요. 드문 일이에요. 법무부엔 그걸 막는 규칙이 있었죠.
+    그웬: 고마워요. 덴트 씨, 솔직하게 말할게요. 기자한테 취재원 이름을 대라고 소환장을 보냈어요. 드문 일이에요. 예전엔 법무부에 그걸 막는 규칙도 있었고요.
 
 045. DENT: Used to. Those rules changed in 2025. You know that. Now we can subpoena reporters when we believe a crime was committed. And we believe one was. The theft of trade secrets.
     덴트: 있었죠. 그 규칙은 2025년에 바뀌었어요. 아시잖아요. 이제 범죄가 저질러졌다고 믿으면 기자를 소환할 수 있어요. 그리고 우리는 그렇게 믿어요. 영업 비밀 도난.
@@ -162,10 +162,10 @@
     덴트: 아주 사적인 질문이네요, 애시퍼드 씨.
 
 050. GWEN: It's a very public firm, Mr. Dent. The answer is either yes or no.
-    그웬: 아주 공개된 로펌이에요, 덴트 씨. 답은 예 아니면 아니요예요.
+    그웬: 그 로펌 경력은 다 공개된 사실이에요, 덴트 씨. 답은 예 아니면 아니요예요.
 
 051. DENT: I followed every rule. Ms. Ashford, let me be helpful. If Mr. Brennan gives us the name, I'll withdraw the subpoena for the Basement's records. The young editor won't have to come. That's a generous offer.
-    덴트: 모든 규칙을 따랐어요. 애시퍼드 씨, 도움이 되게 해 드릴게요. 브레넌 씨가 이름을 주면 베이스먼트 기록 소환장은 철회할게요. 젊은 에디터는 안 와도 돼요. 후한 제안이에요.
+    덴트: 모든 규칙을 따랐어요. 애시퍼드 씨, 도움이 될 만한 말씀을 드리죠. 브레넌 씨가 이름을 주면 베이스먼트 기록 소환장은 철회할게요. 젊은 에디터는 안 와도 돼요. 후한 제안이에요.
 
 052. GWEN: You're offering to let Grace go if Cal gives you Pilgrim.
     그웬: 칼이 필그림을 주면 그레이스를 풀어 주겠다는 거네요.
@@ -180,7 +180,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 무슨 신청서요?
 
 056. GWEN: A motion to quash. A request to the judge. "Please cancel this subpoena. It's unfair. It's too broad. It's an attack on the press." If the judge agrees, the subpoena dies.
-    그웬: 소환장 무효 신청. 판사한테 하는 요청이에요. "이 소환장을 취소해 주세요. 불공정해요. 너무 광범위해요. 언론에 대한 공격이에요." 판사가 동의하면 소환장은 죽어요.
+    그웬: 소환장 무효 신청. 판사한테 하는 요청이에요. "이 소환장을 취소해 주세요. 불공정해요. 너무 광범위해요. 언론에 대한 공격이에요." 판사가 동의하면 소환장은 효력을 잃어요.
 
 057. GRACE: And if the judge doesn't agree?
     그레이스: 판사가 동의 안 하면요?
@@ -192,7 +192,7 @@
     그레이스: 대답 안 한 그 질문.
 
 060. GWEN: I'm still not answering it. Not today.
-    그웬: 아직도 대답 안 해요. 오늘은.
+    그웬: 지금도 대답 안 할 거예요. 오늘은요.
 
 061. CAL: Grace. Look at me. He offered to take your name off. If I give him hers.
     칼: 그레이스. 나 봐. 내가 그 사람 이름을 주면 네 이름을 빼 주겠대.
@@ -216,7 +216,7 @@
     로렌: 난 여기 없어요. 개 산책시키는 중이에요. 개는 여기 있고요. 안녕하세요, 그웬.
 
 068. GWEN: Hello, Lauren. Hello, dog. What's his name?
-    그웬: 안녕, 로렌. 안녕, 개. 이름이 뭐예요?
+    그웬: 안녕하세요, 로렌. 안녕, 강아지야. 이름이 뭐예요?
 
 069. LAUREN: Subpoena. My son named him. Last year. He thought it was funny. Tonight it isn't.
     로렌: 서피나. 아들이 지었어요. 작년에. 웃기다고 생각했대요. 오늘 밤은 안 웃기네요.
@@ -225,10 +225,10 @@
     칼: 로렌. 아무것도 안 물어요.
 
 071. LAUREN: Good. Because I'm not telling you anything. I'm telling Gwen something. About the weather.
-    로렌: 좋아요. 아무것도 안 말할 거니까요. 그웬한테 뭔가 말하는 거예요. 날씨에 대해서.
+    로렌: 좋아요. 아무 말도 안 할 거니까요. 그웬한테 뭔가 말하는 거예요. 날씨에 대해서.
 
 072. GWEN: Go ahead.
-    그웬: 해 봐요.
+    그웬: 말해 봐요.
 
 073. LAUREN: This case didn't come from the FBI. We didn't open it. We didn't ask for it. It came from upstairs. From the main Justice building. Straight to Mark Dent's desk. Agents weren't even asked.
     로렌: 이 사건은 FBI에서 나온 게 아니에요. 우리가 안 열었어요. 요청하지도 않았고요. 위에서 왔어요. 법무부 본관에서. 곧장 마크 덴트 책상으로. 요원들한테 묻지도 않았어요.
@@ -237,7 +237,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그게 정상이에요?
 
 075. LAUREN: I've been an agent for eleven years. I've seen it twice. Both times, someone important wanted something.
-    로렌: 요원 11년 했어요. 두 번 봤어요. 두 번 다 누군가 높은 사람이 뭔가를 원했죠.
+    로렌: 요원 11년 했어요. 두 번 봤어요. 두 번 다 높은 누군가가 뭔가를 원했죠.
 
 076. CAL: Who?
     칼: 누가요?
@@ -252,7 +252,7 @@
     로렌: 누가 벌써 내 상관한테 속도를 늦추라고 했어요. 상관은 싫다고 했고요. 상관은 좋은 사람이에요. 피곤한 사람이기도 하고요.
 
 080. GWEN: Thank you. For the weather.
-    그웬: 고마워요. 날씨 얘기.
+    그웬: 고마워요. 날씨 얘기요.
 
 081. LAUREN: I didn't tell you that. Subpoena. Home.
     로렌: 난 그 말 안 했어요. 서피나. 집에 가자.
@@ -260,11 +260,11 @@
 082. VERA: Your knight is in danger. You always move your knight first. Like a man who wants to look brave.
     베라: 나이트가 위험해요. 늘 나이트부터 움직이네요. 용감해 보이고 싶은 남자처럼.
 
-083. CAL: I read about the subpoena in your face before I said anything.
-    칼: 내가 아무 말 하기 전에 당신 얼굴에서 소환장 얘기를 읽었네요.
+083. CAL: You knew about the subpoena before I said anything. I could see it in your face.
+    칼: 내가 말하기도 전에 소환장 얘기를 알고 있었네요. 얼굴에 다 보여요.
 
-084. VERA: You read it in the Washington Post. So did I. "Federal prosecutors subpoena reporter in Halvorsen leak case." Victor leaked his own subpoena. Before lunch.
-    베라: 워싱턴 포스트에서 읽었죠. 나도요. "연방 검찰, 핼버슨 유출 사건으로 기자 소환." 빅터가 자기 소환장을 흘렸어요. 점심 전에.
+084. VERA: I read it in the Washington Post. So did you. "Federal prosecutors subpoena reporter in Halvorsen leak case." Victor leaked his own subpoena. Before lunch.
+    베라: 워싱턴 포스트에서 읽었어요. 당신도 읽었잖아요. "연방 검찰, 핼버슨 유출 사건으로 기자 소환." 빅터가 자기 소환장을 흘렸어요. 점심 전에.
 
 085. CAL: Grand juries are supposed to be secret.
     칼: 대배심은 비밀이어야 하는데.
@@ -297,7 +297,7 @@
     베라: 그것도 생각해 봤어요. 내가 직접 변호사랑 FBI에 가면 소환장은 의미가 없어요. 더 이상 비밀이 아닌 비밀은 보호할 수 없잖아요.
 
 095. CAL: That's your choice. Not mine. And not because of me. If you go, go because you want to. Not to save me from a cell.
-    칼: 그건 당신 선택이에요. 내 선택이 아니고. 그리고 나 때문이면 안 돼요. 간다면 원해서 가요. 나를 감방에서 구하려고가 아니라.
+    칼: 그건 당신 선택이에요. 내 선택이 아니고. 그리고 나 때문이면 안 돼요. 간다면 원해서 가요. 나를 감방에서 빼내려고 가는 게 아니라.
 
 096. VERA: You sound like Gwen.
     베라: 그웬처럼 말하네요.
@@ -318,13 +318,13 @@
     칼: 그래서 기다리는군요.
 
 102. VERA: So I wait. And you go to court. And we both pretend this chess game is about chess. Checkmate, by the way.
-    베라: 그래서 기다려요. 그리고 당신은 법원에 가고요. 그리고 우리 둘 다 이 체스가 체스에 관한 거인 척하죠. 그나저나 체크메이트예요.
+    베라: 그래서 기다려요. 그리고 당신은 법원에 가고요. 그리고 우리 둘 다 이 체스 게임이 그냥 체스인 척하는 거죠. 그나저나 체크메이트예요.
 
 103. CAL: I didn't see it.
     칼: 못 봤어요.
 
 104. VERA: You never see it. You're watching my face. Watch the board, Cal. The board tells the truth.
-    베라: 늘 못 봐요. 내 얼굴을 보고 있잖아요. 판을 봐요, 칼. 판은 진실을 말해요.
+    베라: 당신은 늘 못 봐요. 내 얼굴을 보고 있잖아요. 판을 봐요, 칼. 판은 진실을 말해요.
 
 105. GWEN: The motion goes in on Friday. Thirty-one pages. Priya checked every date. Grace checked every quote. Dez checked my spelling.
     그웬: 신청서는 금요일에 들어가요. 31쪽. 프리야가 날짜 전부 확인했어요. 그레이스가 인용 전부 확인했고요. 데즈가 내 철자 확인했어요.
@@ -339,10 +339,10 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 우리 주장이 뭐예요? 판사가 왜 취소해야 해요?
 
 109. GWEN: Three reasons. One. The First Amendment protects a free press. Some courts say that means reporters can protect sources unless the government truly has no other way.
-    그웬: 이유 셋. 하나. 수정헌법 1조는 언론 자유를 보호해요. 어떤 법원들은 그게 정부가 정말 다른 방법이 없지 않은 한 기자가 취재원을 보호할 수 있다는 뜻이라고 해요.
+    그웬: 이유 셋. 하나. 수정헌법 1조는 언론 자유를 보호해요. 어떤 법원들은 이걸, 정부에 정말 다른 방법이 없는 경우가 아니면 기자가 취재원을 보호할 수 있다는 뜻으로 봐요.
 
-110. GWEN: Two. The subpoena is too broad. "Any current or former employee." That could be fifty people. It's a fishing trip.
-    그웬: 둘. 소환장이 너무 광범위해요. "현직 또는 전직 직원 누구든." 50명일 수도 있어요. 낚시 여행이에요.
+110. GWEN: Two. The subpoena is too broad. "Any current or former employee." That could be fifty people. It's a fishing expedition.
+    그웬: 둘. 소환장이 너무 광범위해요. "현직 또는 전직 직원 누구든." 50명일 수도 있어요. 무작정 그물부터 던지는 거예요.
 
 111. GWEN: Three. The person who complained is the person we're investigating. The prosecutor used to work for him. The complaint looks like revenge wearing a suit.
     그웬: 셋. 고발한 사람이 우리가 취재하는 사람이에요. 검사는 예전에 그 사람 밑에서 일했고요. 고발이 정장 입은 복수처럼 보여요.
@@ -372,10 +372,10 @@
     그웬: 국선 변호인. 12년 동안 검사들이 너무 많이 요구하는 걸 봐 왔겠네요. 도움이 돼요. 조금.
 
 120. PRIYA: She also sent a reporter to jail. In 2021. For refusing to name a source in a murder case.
-    프리야: 기자를 감옥에 보낸 적도 있어요. 2021년에. 살인 사건에서 취재원 이름을 거부해서.
+    프리야: 기자를 감옥에 보낸 적도 있어요. 2021년에. 살인 사건에서 취재원 이름 대기를 거부해서.
 
 121. GWEN: That helps less.
-    그웬: 그건 덜 도움이 되네요.
+    그웬: 그건 별로 도움이 안 되네요.
 
 122. MRS. OH: Cal. Telephone. Downstairs. Not the box. My phone. Your daughter.
     미세스 오: 칼. 전화. 아래층. 상자 말고. 내 전화. 네 딸.
@@ -408,7 +408,7 @@
     릴리: 그냥 말하면 안 돼? 이름. 누구든. 나쁜 사람이야?
 
 132. CAL: No. It's someone who did something brave. Late. But brave. And I promised to keep their name safe.
-    칼: 아니. 용감한 일을 한 사람이야. 늦게. 근데 용감하게. 그리고 그 사람 이름을 지켜 주기로 약속했어.
+    칼: 아니. 용감한 일을 한 사람이야. 늦긴 했지만. 그래도 용감한 일. 그리고 그 사람 이름을 지켜 주기로 약속했어.
 
 133. LILY: More than me? You'd keep your promise to them more than me?
     릴리: 나보다 더? 나보다 그 사람한테 한 약속을 더 지킬 거야?
@@ -423,13 +423,13 @@
     칼: 알아.
 
 137. LILY: It's annoying because it's right. Mom says you'd say something like that.
-    릴리: 맞는 말이라서 짜증 나. 엄마가 아빠가 그런 말 할 거래.
+    릴리: 맞는 말이라서 짜증 나. 아빠가 그런 말 할 거라고 엄마가 그랬어.
 
 138. CAL: Your mom knows me.
     칼: 엄마가 날 알지.
 
 139. LILY: Too well. She says that too.
-    릴리: 너무 잘. 그것도 엄마가 해.
+    릴리: 너무 잘. 엄마가 그 말도 해.
 
 140. LILY: Dad. If you go. Can I visit?
     릴리: 아빠. 만약 가면. 면회 가도 돼?
@@ -456,7 +456,7 @@
     칼: 역사 선생님이.
 
 148. LILY: He said, "This is what money looks like when it's scared." Then he gave us homework. Grade the clause. A to F.
-    릴리: "돈이 겁먹으면 이렇게 생겼다"래. 그러고 숙제 내 줬어. 그 조항에 성적 매기기. A부터 F까지.
+    릴리: "겁먹은 돈은 이렇게 생겼다"래. 그러고 숙제 내 줬어. 그 조항에 성적 매기기. A부터 F까지.
 
 149. CAL: What did you give it?
     칼: 넌 뭐 줬어?
@@ -473,15 +473,15 @@
 - **the custodian of records** — 기록 관리인 (005, 030)
 - **produce documents / testify** — 문서를 제출하다 / 증언하다 (031)
 - **compel** — 강제하다 (024)
-- **hold someone in contempt of court** — 법정 모독으로 판단하다 (024)
+- **hold someone in contempt of court** — 법정 모독죄를 적용하다 (024)
 - **It's a question. Not an answer.** — 질문이지 답이 아니다 (040)
 - **a motion to quash** — 소환장 무효 신청 (054–056)
 - **It came from upstairs.** — 위에서 내려왔다 (073)
 - **You can't protect a secret that's no longer secret.** — 더 이상 비밀이 아닌 비밀은 보호할 수 없다 (094)
 - **Watch the board. The board tells the truth.** — 판을 봐라, 판은 진실을 말한다 (104)
 - **sub poena — under penalty** — 서브 포에나, '벌을 조건으로' (107)
-- **a fishing trip / revenge wearing a suit** — 무작정 뒤지기 / 정장 입은 복수 (110–111)
-- **This is what money looks like when it's scared.** — 돈이 겁먹으면 이렇게 생겼다 (148)
+- **a fishing expedition / revenge wearing a suit** — 무작정 뒤지기 / 정장 입은 복수 (110–111)
+- **This is what money looks like when it's scared.** — 겁먹은 돈은 이렇게 생겼다 (148)
 
 ## 다음 화 예고 (낭독하지 않음)
 

@@ -15,7 +15,7 @@
 ## 대본
 
 001. PRIYA: Rosa. I found the money. Well. I found where someone else found the money.
-    프리야: 로사. 돈을 찾았어요. 아니. 다른 누가 돈을 찾은 곳을 찾았어요.
+    프리야: 로사. 돈을 찾았어요. 아니. 다른 누가 돈을 찾아낸 기록을 찾았어요.
 
 002. ROSA: That's usually the better kind of finding.
     로사: 그게 대개 더 나은 종류의 발견이지.
@@ -27,7 +27,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 공소장이 뭐예요? TV에서 들었어요.
 
 005. GWEN: It's the government's formal accusation. A grand jury decides there's enough evidence to charge someone with a crime. It's not a conviction. It's the start of a trial.
-    그웬: 정부의 공식 기소장이에요. 대배심이 누군가를 범죄로 기소할 만큼 증거가 충분하다고 결정하는 거죠. 유죄 판결이 아니에요. 재판의 시작이에요.
+    그웬: 정부가 공식적으로 혐의를 제기하는 문서예요. 대배심이 누군가를 범죄로 기소할 만큼 증거가 충분하다고 결정하는 거죠. 유죄 판결이 아니에요. 재판의 시작이에요.
 
 006. ROSA: Alleged. Always alleged.
     로사: 의혹. 언제나 의혹.
@@ -78,7 +78,7 @@
     조던: 확인했어요. "화물, 라레도, 소유주가 캠페인에 5만 달러 이상 기부" 조건에 맞는 회사가 네 곳이에요. 트라이코스트는 넷 중 하나예요.
 
 022. GWEN: Then it's one of four. Not one. That's where we are.
-    그웬: 그럼 넷 중 하나예요. 하나가 아니라. 지금 우린 거기에 있어요.
+    그웬: 그럼 넷 중 하나예요. 하나가 아니라. 지금 우리가 아는 건 거기까지예요.
 
 023. ROSA: What else does the indictment say about Company-3?
     로사: 공소장에 회사-3에 대해 또 뭐라고 돼 있어?
@@ -132,31 +132,31 @@
     칼: 그럼 앵커 달러는요?
 
 040. TEO: A newer one. Smaller than the big ones. It's issued by a company in Miami called Keel Digital. Founded in 2025. It grew very fast. Faster than anyone expected.
-    테오: 비교적 새 거예요. 큰 것들보단 작고요. 마이애미의 킬 디지털이라는 회사가 발행해요. 2025년 설립. 아주 빠르게 컸어요. 누구 예상보다 빨리요.
+    테오: 비교적 새 거예요. 큰 것들보단 작고요. 마이애미의 킬 디지털이라는 회사가 발행해요. 2025년 설립. 아주 빠르게 컸어요. 누구도 예상 못 할 만큼 빨리요.
 
 041. GRACE: Keel Digital.
     그레이스: 킬 디지털.
 
 042. TEO: Here's the thing most people don't understand. Most of these coins live on a public ledger. A record of every transfer, forever. Anyone can see it.
-    테오: 사람들이 대부분 이해 못 하는 게 이거예요. 이런 코인 대부분은 공개 장부 위에 있어요. 모든 송금의 기록이, 영원히요. 누구나 볼 수 있어요.
+    테오: 사람들이 대부분 이해 못 하는 게 이거예요. 이런 코인 대부분은 공개 장부에 기록돼요. 모든 송금의 기록이, 영원히요. 누구나 볼 수 있어요.
 
 043. GRACE: Wait. Anyone? Then why would criminals use it?
     그레이스: 잠깐요. 누구나요? 그럼 범죄자들이 왜 그걸 써요?
 
 044. TEO: Because you can see every transfer, but you can't see the names. You see wallet addresses. Long strings of letters and numbers. Like a glass bank where every safe is visible, but nobody's name is on the safes.
-    테오: 모든 송금은 보여도 이름은 안 보이니까요. 지갑 주소만 보여요. 긴 글자랑 숫자 줄이요. 금고가 다 보이는데 금고에 아무 이름도 안 붙어 있는 유리 은행 같은 거죠.
+    테오: 모든 송금은 보여도 이름은 안 보이니까요. 지갑 주소만 보여요. 글자랑 숫자가 길게 늘어선 거요. 금고가 다 보이는데 금고에 아무 이름도 안 붙어 있는 유리 은행 같은 거죠.
 
 045. CAL: A glass bank.
     칼: 유리 은행.
 
 046. TEO: And sometimes, a court case puts a name on a safe. That's what the Chicago indictment did. Page nineteen. It lists three wallet addresses that prosecutors say belong to the Accountant.
-    테오: 그리고 가끔 법원 사건이 금고에 이름을 붙여요. 시카고 공소장이 그걸 했어요. 19쪽. 검사들이 회계사 거라고 하는 지갑 주소 세 개를 적어 놨어요.
+    테오: 그리고 가끔 법원 사건이 금고에 이름을 붙여요. 시카고 공소장이 바로 그런 경우예요. 19쪽. 검사들이 회계사 거라고 하는 지갑 주소 세 개를 적어 놨어요.
 
 047. GRACE: So you can look at those three safes.
     그레이스: 그럼 그 금고 세 개를 볼 수 있겠네요.
 
 048. TEO: Anyone can. I did, last night, because Nadia asked nicely. I'm only going to tell you what's visible to anyone. Totals. Not methods.
-    테오: 누구나요. 어젯밤에 봤어요. 나디아가 예쁘게 부탁해서요. 누구나 볼 수 있는 것만 말할게요. 합계만요. 방법은 말고요.
+    테오: 누구나요. 어젯밤에 봤어요. 나디아가 상냥하게 부탁해서요. 누구나 볼 수 있는 것만 말할게요. 합계만요. 방법은 말고요.
 
 049. CAL: Thank you.
     칼: 고마워요.
@@ -168,7 +168,7 @@
     그레이스: 1억 4,000만.
 
 052. TEO: And here's the strange part. Most of the money went to many small wallets. That's normal for this kind of case. But a large part went to one single wallet. Very large. Much larger than the Accountant's.
-    테오: 그리고 이상한 부분은 이거예요. 돈 대부분은 작은 지갑 여러 개로 갔어요. 이런 사건에선 흔한 일이에요. 근데 큰 부분이 지갑 하나로 갔어요. 아주 큰 지갑. 회계사 것보다 훨씬 큰.
+    테오: 그리고 이상한 부분은 이거예요. 돈 대부분은 작은 지갑 여러 개로 갔어요. 이런 사건에선 흔한 일이에요. 근데 상당 부분은 지갑 하나로 갔어요. 아주 큰 지갑. 회계사 것보다 훨씬 큰.
 
 053. CAL: Whose wallet?
     칼: 누구 지갑이에요?
@@ -186,7 +186,7 @@
     칼: 제재 명단.
 
 058. TEO: The government publishes lists of people and companies Americans aren't allowed to do business with. Sometimes it includes their wallet addresses. Public. Some of the wallets that send money to the big wallet are on that list.
-    테오: 정부는 미국인이 거래하면 안 되는 사람과 회사 명단을 공개해요. 가끔 지갑 주소까지 포함하고요. 공개로요. 그 큰 지갑으로 돈을 보내는 지갑 중 일부가 그 명단에 있어요.
+    테오: 정부는 미국인이 거래하면 안 되는 사람과 회사 명단을 공개해요. 가끔 지갑 주소까지 포함하고요. 공개 자료예요. 그 큰 지갑으로 돈을 보내는 지갑 중 일부가 그 명단에 있어요.
 
 059. GRACE: So the drug money and the sanctioned money end up in the same safe.
     그레이스: 그러니까 마약 돈이랑 제재 대상 돈이 같은 금고로 들어간다는 거네요.
@@ -207,7 +207,7 @@
     테오: 공개된 것에 대해서만요. 합계. 지갑들이 존재한다는 사실. 내 이름이랑 대학 이름. 그게 무슨 뜻인지는 아무것도 안 돼요.
 
 065. CAL: Fair.
-    칼: 공정하네요.
+    칼: 좋아요.
 
 066. GRACE: Teo. One more question. Why would one wallet get so big?
     그레이스: 테오. 질문 하나만 더요. 왜 지갑 하나가 그렇게 커질까요?
@@ -306,13 +306,13 @@
     그웬: 누가 받는지 본 적 있어요?
 
 098. OZZIE: Once. In 2026. At the Rio Grande Diner. I was eating pie. A driver gave an envelope to a man in a cowboy hat. The man was wearing a uniform shirt under his jacket. I saw the patch.
-    오지: 한 번. 2026년에. 리오그란데 다이너에서. 파이 먹고 있었어. 한 운전사가 카우보이모자 쓴 남자한테 봉투를 줬어. 그 남자는 재킷 밑에 제복 셔츠를 입고 있었어. 견장을 봤어.
+    오지: 한 번. 2026년에. 리오그란데 다이너에서. 파이 먹고 있었어. 한 운전사가 카우보이모자 쓴 남자한테 봉투를 줬어. 그 남자는 재킷 밑에 제복 셔츠를 입고 있었어. 휘장을 봤어.
 
 099. GWEN: What patch?
-    그웬: 무슨 견장이요?
+    그웬: 무슨 휘장이요?
 
 100. OZZIE: I'm not going to say. Not because I don't know. Because I'm not sure enough to say it on a tape. I saw a patch. I've seen that patch on the bridge ten thousand times. That's all I'll say.
-    오지: 말 안 할 거야. 몰라서가 아니라. 녹음기 앞에서 말할 만큼 확신이 없어서. 견장을 봤어. 그 견장을 다리에서 만 번은 봤지. 내가 말할 건 그게 다야.
+    오지: 말 안 할 거야. 몰라서가 아니라. 녹음기 앞에서 말할 만큼 확신이 없어서. 휘장을 봤어. 그 휘장을 다리에서 만 번은 봤지. 내가 말할 건 그게 다야.
 
 101. GWEN: That's an honest answer, Mr. Ozzie.
     그웬: 정직한 대답이네요, 오지 씨.
@@ -339,7 +339,7 @@
     오지: 이제 잘 거야. 일주일 만에 처음으로.
 
 109. GWEN: One witness. On background. A man in a cowboy hat. A patch he won't name. At the same diner Junior named to Dez. Two years apart.
-    그웬: 목격자 하나. 배경 정보. 카우보이모자 쓴 남자. 이름은 안 대겠다는 견장. 주니어가 데즈한테 말한 바로 그 식당. 2년 차이.
+    그웬: 목격자 하나. 배경 정보. 카우보이모자 쓴 남자. 이름은 안 대겠다는 휘장. 주니어가 데즈한테 말한 바로 그 식당. 2년 차이.
 
 110. CAL: And Collins has a cowboy hat in the ranch photo.
     칼: 그리고 콜린스는 목장 사진에서 카우보이모자를 쓰고 있지.
@@ -360,7 +360,7 @@
     로사: 콜린스의 재산과 선서 답변도 쓸 수 있어. 후원 행사도. 봉투가 콜린스한테 갔다고는 못 써. 회사-3이 트라이코스트라고도 못 쓰고.
 
 116. GWEN: Right. Not without more.
-    그웬: 맞아요. 더 있지 않는 한은요.
+    그웬: 맞아요. 더 확보하기 전에는요.
 
 117. CAL: And the seventy-one?
     칼: 그럼 일흔한 명은?
@@ -399,7 +399,7 @@
     그레이스: 테오가 한 말이랑 똑같아요. 유리 은행.
 
 129. MRS. OH: Of course. Smart people and old women always say the same thing. Smart people just take longer.
-    미세스 오: 당연하지. 똑똑한 사람이랑 늙은 여자는 늘 같은 말을 해. 똑똑한 사람이 오래 걸릴 뿐이지.
+    미세스 오: 당연하지. 똑똑한 사람이랑 늙은 여자는 늘 같은 말을 해. 똑똑한 사람들은 그 말을 하는 데 더 오래 걸릴 뿐이지.
 
 130. ELI: Can I say something? I heard Priya upstairs. I'm not working on the story. I'm eating stew.
     일라이: 하나 말해도 돼? 위층에서 프리야 얘기하는 거 들었어. 기사 일 하는 거 아니야. 찌개 먹는 거야.
@@ -408,7 +408,7 @@
     로사: 말해, 일라이.
 
 132. ELI: Mr. Dunning, last year. When Josh's debt was "adjusted" in June. I never asked how. But Harriet told me last month the FBI traced it. The money that paid down Josh's debt came from a stablecoin. She didn't say which one.
-    일라이: 작년에 더닝. 6월에 형 빚이 "조정"됐을 때. 어떻게 된 건지 한 번도 안 물었어. 근데 지난달에 해리엇이 FBI가 그걸 추적했다고 했어. 형 빚을 갚은 돈이 스테이블코인에서 왔대. 어느 건지는 말 안 했어.
+    일라이: 작년 더닝 씨 일 말이야. 6월에 형 빚이 "조정"됐을 때. 어떻게 된 건지 한 번도 안 물었어. 근데 지난달에 해리엇이 FBI가 그걸 추적했다고 했어. 형 빚을 갚은 돈이 스테이블코인에서 왔대. 어느 건지는 말 안 했어.
 
 133. CAL: Halvorsen's money.
     칼: 핼버슨의 돈.

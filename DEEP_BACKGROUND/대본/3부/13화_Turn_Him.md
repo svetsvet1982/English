@@ -102,7 +102,7 @@
     칼: 그리고 핼버슨은 여전히 "HS"야. 두 글자. 일라이를 협박한 남자는 여전히 키프로스 번호 속 목소리고.
 
 030. PRIYA: So what's the other way to get the full name?
-    프리야: 그럼 이름 전체를 얻는 다른 방법은 뭔데요?
+    프리야: 그럼 이름 전체를 얻는 다른 방법은 뭔데?
 
 031. ROSA: Nobody answered. Did you notice? That's the answer.
     로사: 아무도 대답 안 했지. 눈치챘어? 그게 대답이야.
@@ -189,13 +189,13 @@
     나디아: 폰 가져왔어요. 가방에요. 꺼져 있어요.
 
 059. LAUREN: Lauren Price. FBI, Washington Field Office. Public corruption, with some help from people who do counterintelligence. Ms. Delgado, I know your work. I'm not here to take your notebooks.
-    로렌: 로렌 프라이스입니다. FBI 워싱턴 지국. 공직 부패 담당이고, 방첩 쪽 사람들 도움도 받아요. 델가도 씨, 당신 기사 알아요. 당신 수첩 가져가려고 온 거 아니에요.
+    로렌: 로렌 프라이스입니다. FBI 워싱턴 지국. 공직 부패 담당이고, 방첩 쪽 사람들 도움도 받아요. 델가도 씨, 기사 잘 알고 있어요. 수첩 가져가려고 온 거 아니에요.
 
 060. ROSA: Good. Because you won't get them.
     로사: 다행이네요. 안 드릴 거니까.
 
 061. LAUREN: I know. I read your book about Bosnia. Chapter nine. You went to court in London to protect a source. You lost, and you still didn't give the name.
-    로렌: 알아요. 보스니아에 관한 당신 책을 읽었어요. 9장. 취재원을 지키려고 런던 법정까지 갔죠. 졌는데도 이름을 안 넘겼고요.
+    로렌: 알아요. 보스니아에 관해 쓰신 책을 읽었어요. 9장. 취재원을 지키려고 런던 법정까지 갔죠. 졌는데도 이름을 안 넘겼고요.
 
 062. ROSA: Nobody reads chapter nine.
     로사: 9장은 아무도 안 읽는데.
@@ -246,7 +246,7 @@
     일라이: 하지 말라고요.
 
 078. ROSA: Your lawyer and I agree on something.
-    로사: 당신 변호사랑 나랑 의견이 맞는 게 있네.
+    로사: 네 변호사랑 나랑 의견이 맞는 게 있네.
 
 079. NADIA: May I? The phone. I spent two days with it. I won't talk about anything technical. Only what's on it.
     나디아: 말해도 될까요? 폰이요. 이틀 동안 붙잡고 있었어요. 기술적인 얘긴 안 할게요. 안에 뭐가 있는지만요.
@@ -294,7 +294,7 @@
     해리엇: 9시 35분이에요. 더닝은 목요일마다 9시 반에서 10시 사이에 전화해요.
 
 094. ROSA: Agent Price. Are you staying for this?
-    로사: 프라이스 요원. 이것 때문에 남아 있는 거예요?
+    로사: 프라이스 요원. 이것도 보고 가실 건가요?
 
 095. LAUREN: No. I'm leaving the room.
     로렌: 아니요. 방에서 나갈게요.
@@ -363,7 +363,7 @@
     더닝: 다행이군요. 일요일은 실망스러웠습니다, 일라이. 제 고객께서 뉴욕에 사람 둘을 보냈는데요. 취재원이 안 나타났어요.
 
 117. ELI: I know. Cal said she got scared.
-    일라이: 알아요. 칼이 그 사람이 겁먹었대요.
+    일라이: 알아요. 칼 말로는 그 사람이 겁먹었대요.
 
 118. DUNNING: Did he? Or did someone tell her not to come?
     더닝: 그랬나요? 아니면 누가 그 사람한테 오지 말라고 했나요?
@@ -438,7 +438,7 @@
     로렌: 고양이가 10분 동안 내 위에 앉아 있었어요. 안 좋았어요?
 
 142. ROSA: It wasn't good. And it's not yours. Gwen will tell you what she can. In writing.
-    로사: 좋진 않았어요. 그리고 당신 일이 아니에요. 그웬이 말할 수 있는 만큼 알려 줄 거예요. 서면으로.
+    로사: 좋진 않았어요. 그리고 그건 당신 몫이 아니에요. 그웬이 말할 수 있는 만큼 알려 줄 거예요. 서면으로.
 
 143. LAUREN: Fair. Ms. Delgado, can I say one thing? Off the record. Person to person.
     로렌: 공정하네요. 델가도 씨, 하나만 말해도 될까요? 비보도로. 사람 대 사람으로.

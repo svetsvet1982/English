@@ -201,7 +201,7 @@
     프리야: 데즈.
 
 063. DEZ: Last nights are the dangerous ones. In Laredo, my last night was the night Ozzie got fired. I learned.
-    데즈: 마지막 밤들이 위험한 거야. 라레도에서 내 마지막 밤은 오지가 잘린 날이었어. 배웠지.
+    데즈: 원래 마지막 밤이 위험한 거야. 라레도에서 내 마지막 밤은 오지가 잘린 날이었어. 배웠지.
 
 064. MRS. OH: Priya. Here. Soup. I said I'd bring soup.
     미세스 오: 프리야. 여기. 국. 국 갖고 온다고 했잖아.
@@ -267,7 +267,7 @@
     조던: 그리고 받은 마닐라 노동자들은요?
 
 085. GWEN: We never say any of them received it. We never ask them about it. Joy, Benjie, Rina, Lorie. We protect them by not involving them at all.
-    그웬: 그 사람들이 받았다고는 절대 안 해요. 그 사람들한테 그거에 대해 묻지도 않고요. 조이, 벤지, 리나, 로리. 아예 끌어들이지 않는 걸로 보호하는 거예요.
+    그웬: 그 사람들이 받았다고는 절대 안 해요. 그 일로 그 사람들한테 묻지도 않고요. 조이, 벤지, 리나, 로리. 아예 끌어들이지 않는 걸로 보호하는 거예요.
 
 086. CAL: Then read.
     칼: 그럼 읽어.
@@ -405,7 +405,7 @@
     칼: 그건 베리티 책임이야. 네 책임이 아니라.
 
 131. PRIYA: I know. It still feels heavy.
-    프리야: 알아요. 그래도 무겁게 느껴져요.
+    프리야: 알아요. 그래도 마음이 무거워요.
 
 132. GRACE: Wait, can I ask something? Priya, what will you miss most?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 프리야, 뭐가 제일 그리울 것 같아요?
@@ -417,7 +417,7 @@
     그레이스: 프리야 글은 아주 사람 같아요.
 
 135. PRIYA: Badly is how you know.
-    프리야: 못하는 게 증거지.
+    프리야: 서툰 게 증거죠.
 
 136. ROSA: Okay. Questions go out Monday. All of them. Gwen and Jordan write them. Cal checks them. Grace reads them aloud to make sure they're clear.
     로사: 좋아. 질문은 월요일에 나가. 전부. 그웬이랑 조던이 써. 칼이 확인하고. 그레이스가 소리 내서 읽어서 명확한지 봐.
@@ -453,16 +453,16 @@
     프리야: 이제 밤엔 뭐 해요?
 
 147. MRS. OH: Warm milk. Boring Korean drama. I'll send you the name of one. Very boring. A family fights about a rice cake shop for a hundred episodes.
-    미세스 오: 따뜻한 우유. 지루한 한국 드라마. 하나 이름 보내 줄게. 아주 지루해. 한 가족이 떡집 때문에 백 회 동안 싸워.
+    미세스 오: 따뜻한 우유. 지루한 한국 드라마. 제목 하나 보내 줄게. 아주 지루해. 한 가족이 떡집 때문에 백 회 동안 싸워.
 
 148. PRIYA: A hundred episodes?
     프리야: 백 회요?
 
 149. MRS. OH: You'll be asleep in two.
-    미세스 오: 두 회면 잠들 거야.
+    미세스 오: 두 회 보면 잠들 거야.
 
 150. DEZ: Priya. Text me tonight anyway. One word.
-    데즈: 프리야. 오늘 밤에도 그래도 문자해. 한 단어.
+    데즈: 프리야. 그래도 오늘 밤에 문자해. 한 단어.
 
 ---
 
@@ -476,7 +476,7 @@
 - **sent in error / a recall request** — 잘못 발송된 / 회수 요청 (053, 054)
 - **A request is not an order.** — 요청은 명령이 아니다 (056)
 - **Nobody leaked.** — 아무도 유출하지 않았다 (058)
-- **Last nights are the dangerous ones.** — 마지막 밤들이 위험하다 (063)
+- **Last nights are the dangerous ones.** — 원래 마지막 밤이 위험하다 (063)
 - **That's not getting caught. That's finishing.** — 걸린 게 아니라 끝낸 것이다 (070)
 - **You made it.** — 해냈다 (071, 072)
 - **at scale** — 대규모로 (093)

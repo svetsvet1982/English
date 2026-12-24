@@ -15,19 +15,19 @@
 ## 대본
 
 001. TAMMY: Welcome! You're Dez? Dez Turner? Sign here. Name, phone, email. We don't need anything else. Coffee's in the corner. Pizza's at noon. Every day. We have a pizza problem.
-    태미: 환영해요! 데즈죠? 데즈 터너? 여기 서명해요. 이름, 전화번호, 이메일. 다른 건 필요 없어요. 커피는 구석에. 피자는 정오에. 매일. 우리 피자 문제가 있어요.
+    태미: 환영해요! 데즈죠? 데즈 터너? 여기 서명해요. 이름, 전화번호, 이메일. 다른 건 필요 없어요. 커피는 구석에. 피자는 정오에. 매일. 피자가 좀 문제예요.
 
 002. DEZ: Thank you, ma'am. Dez Turner. Real name. I've got a truck if you need driving.
     데즈: 고맙습니다, 부인. 데즈 터너. 실명이에요. 운전 필요하시면 트럭 있어요.
 
 003. TAMMY: Oh, honey, we need everything. Eight days left. Can you use a phone?
-    태미: 아, 자기야, 우린 다 필요해. 8일 남았어. 전화 쓸 줄 알아요?
+    태미: 아, 자기, 우린 뭐든 필요해요. 8일 남았거든요. 전화 쓸 줄 알아요?
 
 004. DEZ: I've been told I talk too much on the phone.
     데즈: 전화로 말이 너무 많다는 소리 들어요.
 
 005. TAMMY: Perfect. Phone bank. Table four. Here's your script. Here's your list. Two hundred names. Be friendly. Ask if they're voting. Mark the ones who say no.
-    태미: 완벽해. 전화 돌리기. 4번 테이블. 대본 여기 있고. 명단 여기 있어요. 이름 200개. 친절하게. 투표할 건지 물어보고. 안 한다는 사람 표시해요.
+    태미: 완벽해요. 전화 돌리기. 4번 테이블. 대본 여기 있고. 명단 여기 있어요. 이름 200개. 친절하게. 투표할 건지 물어보고. 안 한다는 사람 표시해요.
 
 006. DEZ: Mark them how?
     데즈: 어떻게 표시해요?
@@ -96,13 +96,13 @@
     데즈: 그렇다고 들었어요.
 
 028. PAIGE: I joined because of the hardware stores. Because Grant remembers names. Not because of anything on TV. The TV ads aren't even ours. Did you know that? They're from some group in Washington.
-    페이지: 난 철물점 때문에 들어왔어요. 그랜트가 이름을 기억하니까. TV에 나오는 것 때문이 아니라. TV 광고는 우리 거도 아니에요. 그거 알았어요? 워싱턴의 무슨 단체가 하는 거예요.
+    페이지: 난 철물점 때문에 들어왔어요. 그랜트가 이름을 기억하니까. TV에 나오는 것 때문이 아니라. TV 광고는 우리 것도 아니에요. 그거 알았어요? 워싱턴의 무슨 단체가 하는 거예요.
 
 029. DEZ: I didn't know that.
     데즈: 몰랐어요.
 
 030. PAIGE: Most volunteers don't. They think Grant made them. He hates them. He says they make him sound like a salesman.
-    페이지: 자원봉사자 대부분이 몰라요. 그랜트가 만든 줄 알아요. 그랜트는 그 광고 싫어해요. 자기를 영업사원처럼 들리게 한대요.
+    페이지: 자원봉사자 대부분이 몰라요. 그랜트가 만든 줄 알아요. 그랜트는 그 광고 싫어해요. 그 광고 때문에 자기가 무슨 영업사원처럼 들린대요.
 
 031. GRACE: Dez. Day two. Spring?
     그레이스: 데즈. 둘째 날. 봄?
@@ -120,10 +120,10 @@
     그레이스: 그게 정상이에요? "아니요"를 표시하는 게?
 
 036. DEZ: Completely. Every campaign marks the no's. So they don't waste time calling them again. They focus on the yeses and maybes. That's normal.
-    데즈: 완전히. 모든 캠프가 "아니요"를 표시해. 다시 전화하느라 시간 낭비 안 하게. "예"랑 "아마도"에 집중하지. 그건 정상이야.
+    데즈: 완전히 정상이야. 모든 캠프가 "아니요"를 표시해. 다시 전화하느라 시간 낭비 안 하게. "예"랑 "아마도"에 집중하지. 그건 정상이야.
 
 037. GWEN: Then what's the "something"?
-    그웬: 그럼 "뭐"가 뭔데요?
+    그웬: 그럼 "뭐가 있다"는 게 뭔데요?
 
 038. DEZ: Tonight. Six thirty. Garrett had a meeting in the back room. Five people. The door wasn't closed all the way. I was getting pizza. The pizza is next to the door.
     데즈: 오늘 밤. 6시 반. 개럿이 뒷방에서 회의를 했어. 다섯 명. 문이 끝까지 안 닫혔어. 난 피자 가지러 갔고. 피자가 문 옆에 있거든.
@@ -176,14 +176,14 @@
 054. GWEN: And Dez heard thirty seconds through a door. One witness. Our own reporter. That's a strong lead. It's not a story. We need someone inside who'll say it. Or paper.
     그웬: 그리고 데즈는 문틈으로 30초 들었어요. 증인 하나. 우리 기자. 강한 실마리예요. 기사는 아니고요. 그걸 말해 줄 내부자가 필요해요. 아니면 종이.
 
-055. DEZ: There's paper. On the table. In the back room. Wednesday morning, I saw it when Tammy sent me in to get folding chairs.
-    데즈: 종이 있어. 탁자 위에. 뒷방에. 수요일 아침에 태미가 접이식 의자 가져오라고 날 들여보냈을 때 봤어.
+055. DEZ: There's paper. On the table. In the back room. This morning, I saw it when Tammy sent me in to get folding chairs.
+    데즈: 종이 있어. 탁자 위에. 뒷방에. 오늘 아침에 태미가 접이식 의자 가져오라고 날 들여보냈을 때 봤어.
 
 056. GWEN: Dez.
     그웬: 데즈.
 
 057. DEZ: I didn't touch it. I didn't take a picture. I carried four chairs. It was face up. A printed page. At the top, in red, it said, "DO NOT EMAIL." And under that, "County targets, final week."
-    데즈: 안 만졌어. 사진도 안 찍었고. 의자 네 개 날랐어. 앞면이 위로 놓여 있었어. 출력한 종이 한 장. 맨 위에 빨간색으로 "이메일 금지"라고 써 있었어. 그 밑에 "카운티 목표, 마지막 주."
+    데즈: 안 만졌어. 사진도 안 찍었고. 의자 네 개 날랐어. 앞면이 위로 놓여 있었어. 출력한 종이 한 장. 맨 위에 빨간색으로 "이메일 금지"라고 적혀 있었어. 그 밑에 "카운티 목표, 마지막 주."
 
 058. GRACE: "Do not email."
     그레이스: "이메일 금지."
@@ -204,7 +204,7 @@
     프리야: 리지라인 로고가 초록색 산등성이에 R이에요. 웹사이트에 있어요.
 
 064. GWEN: Dez. Listen carefully. You saw a page by accident while doing honest work. You didn't touch it. You can describe what you saw. Exactly. But you can't go back for it. And you can't look again.
-    그웬: 데즈. 잘 들어요. 정직한 일을 하다가 우연히 종이 한 장을 봤어요. 만지지 않았고요. 본 걸 설명할 순 있어요. 정확히. 근데 그걸 보러 다시 가면 안 돼요. 그리고 다시 보면 안 되고요.
+    그웬: 데즈. 잘 들어요. 정직한 일을 하다가 우연히 종이 한 장을 봤어요. 만지지 않았고요. 본 걸 설명할 순 있어요. 정확히. 근데 그걸 가지러 다시 가면 안 돼요. 다시 들여다봐도 안 되고요.
 
 065. DEZ: I know.
     데즈: 알아.
@@ -237,7 +237,7 @@
     데즈: 해 봤죠. 육군. 트럭. 다른 것들.
 
 075. PAIGE: Have you ever worked somewhere and felt like you were doing something you didn't sign up for?
-    페이지: 어딘가에서 일하면서 동의한 적 없는 일을 하고 있는 기분 든 적 있어요?
+    페이지: 어딘가에서 일하면서 하기로 한 적 없는 일을 하고 있다는 기분 든 적 있어요?
 
 076. DEZ: Yes. Twice.
     데즈: 네. 두 번.
@@ -264,13 +264,13 @@
     페이지: 뭔데요?
 
 084. DEZ: My name is Dez Turner. That's true. I'm a volunteer. That's true. I've made four hundred honest calls this week. That's true. And I'm also a reporter. For The Basement. In Washington.
-    데즈: 내 이름은 데즈 터너예요. 사실이에요. 자원봉사자예요. 사실이에요. 이번 주에 정직한 전화 400통을 걸었어요. 사실이에요. 그리고 난 기자이기도 해요. 베이스먼트. 워싱턴.
+    데즈: 내 이름은 데즈 터너예요. 사실이에요. 자원봉사자예요. 사실이에요. 이번 주에 정직한 전화 400통을 걸었어요. 사실이에요. 그리고 난 기자이기도 해요. 워싱턴의 베이스먼트요.
 
 085. PAIGE: The Basement. The one with the fake video? Of the reporter taking money?
     페이지: 베이스먼트. 가짜 영상 그거요? 돈 받는 기자?
 
 086. DEZ: That's my friend. It was fake. Two labs proved it.
-    데즈: 그게 내 친구예요. 가짜였어요. 연구소 두 곳이 증명했고요.
+    데즈: 그 기자가 내 친구예요. 가짜였어요. 연구소 두 곳이 증명했고요.
 
 087. PAIGE: Why are you telling me?
     페이지: 왜 나한테 말해요?
@@ -294,7 +294,7 @@
     페이지: 아무도 기자냐고 안 물었잖아요.
 
 094. DEZ: Nobody asked. If they had, I'd have said yes and left. You're the first person I've told. Because you were about to trust me.
-    데즈: 아무도 안 물었죠. 물었으면 그렇다고 하고 나갔을 거예요. 당신이 처음 말한 사람이에요. 날 믿으려고 했으니까.
+    데즈: 아무도 안 물었죠. 물었으면 그렇다고 하고 나갔을 거예요. 당신한테 처음 말하는 거예요. 날 믿으려고 했으니까.
 
 095. PAIGE: I need a minute.
     페이지: 잠깐만요.
@@ -318,7 +318,7 @@
     페이지: 지난주에 개럿이 실수로 현장 직원 전원한테 이메일 하나를 전달했어요. 그러고 우리한테 하나하나 전화해서 지우라고 했어요. 회수하듯이. 엄청 당황했어요.
 
 102. DEZ: Another mistake email.
-    데즈: 또 실수 이메일이네.
+    데즈: 또 실수로 보낸 이메일이네.
 
 103. PAIGE: What?
     페이지: 네?
@@ -327,13 +327,13 @@
     데즈: 아무것도 아니에요. 패턴이죠. 계속해요.
 
 105. PAIGE: I deleted it. Like he said. But I read it first. I read everything. I'm the person who reads the terms and conditions.
-    페이지: 지웠어요. 시킨 대로. 근데 먼저 읽었어요. 난 다 읽어요. 약관 읽는 사람이 나예요.
+    페이지: 지웠어요. 시킨 대로. 근데 먼저 읽었어요. 난 다 읽어요. 약관까지 읽는 사람이에요.
 
 106. DEZ: You'd like our data reporter.
     데즈: 우리 데이터 기자를 좋아하겠네요.
 
 107. PAIGE: The email was from someone at Ridgeline. To Garrett. And someone else was copied. Someone with a foreign email address. Not American. It ended in a country code. Dot R-U.
-    페이지: 이메일은 리지라인의 누군가가 개럿한테 보낸 거였어요. 그리고 다른 누가 참조돼 있었어요. 외국 이메일 주소. 미국 거 아니고. 국가 코드로 끝났어요. 점 R-U.
+    페이지: 이메일은 리지라인의 누군가가 개럿한테 보낸 거였어요. 그리고 다른 누가 참조로 들어가 있었어요. 외국 이메일 주소. 미국 거 아니고. 국가 코드로 끝났어요. 점 R-U.
 
 108. DEZ: Dot R-U.
     데즈: 점 R-U.
@@ -348,7 +348,7 @@
     페이지: 서른 살 아래는 다 은행 기사 읽었어요. 메이는 사무실에서 일하는 사람들한텐 좀 영웅이에요.
 
 112. DEZ: What did the email say?
-    데즈: 이메일에 뭐라고 써 있었어요?
+    데즈: 이메일에 뭐라고 적혀 있었어요?
 
 113. PAIGE: Not much. Two lines. "Please send the final-week county numbers as discussed. Our partners abroad will finalize the message plan by Friday." And a name at the bottom. Just a first name.
     페이지: 별거 없었어요. 두 줄. "논의한 대로 마지막 주 카운티 숫자를 보내 주세요. 해외 파트너들이 금요일까지 메시지 계획을 확정할 것입니다." 그리고 맨 아래 이름. 이름만.
@@ -447,7 +447,7 @@
     데즈: 봄.
 
 145. MRS. OH: Dez? Grace put me on the phone. Are you eating?
-    미세스 오: 데즈? 그레이스가 날 전화에 연결했어. 밥은 먹어?
+    미세스 오: 데즈? 그레이스가 전화 바꿔 줬어. 밥은 먹어?
 
 146. DEZ: Pizza. Every day. At noon. They have a pizza problem.
     데즈: 피자요. 매일. 정오에. 피자 문제가 있대요.

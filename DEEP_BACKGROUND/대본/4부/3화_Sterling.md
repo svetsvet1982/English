@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 3화 · 서사 기능: 데이터
-> - 배경: 빨래방 2층, 월요일 회의(오전 9시) → 같은 사무실, 카운티 기록 담당자와의 통화(오후 2시) → 텍사스 리오 베르데 카운티 위원회 공청회, 고등학교 강당(목요일 저녁 7시) → 강당 뒤 주차장, 간호사(밤 9시) → 모텔 방(밤 11시). 2027년 10월 25일~28일.
+> - 배경: 빨래방 2층, 월요일 회의(오전 9시) → 같은 사무실, 카운티 기록 담당자와의 통화(오후 2시) → 텍사스 리오 베르데 카운티 위원회 공청회, 고등학교 체육관(목요일 저녁 7시) → 체육관 뒤 주차장, 간호사(밤 9시) → 모텔 방(밤 11시). 2027년 10월 25일~28일.
 > - 등장인물: Rosa, Cal, Grace, Priya, Jordan, Dez, Eli, Gwen, County Clerk(전화), Pastor Ibarra, Commissioner Barrera, Sterling Spokesman(브렛 콜먼), Nurse(이름 비공개), Rubén
 > - 난이도: B1–B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "for-profit", "death in custody", "underreport", "death certificate", "place of death", "dead on arrival", "below the national average", "a public hearing"
@@ -33,10 +33,10 @@
     프리야: 토요일마다 아래층에서 빨래 개잖아. 어떤 의미에선 일하는 거지.
 
 007. ELI: Mrs. Oh says my corners are getting better.
-    일라이: 미세스 오가 내 모서리 접기가 나아지고 있대.
+    일라이: 미세스 오가 내 모서리 접는 솜씨가 늘고 있대.
 
 008. PRIYA: Your corners are terrible, Eli.
-    프리야: 네 모서리 접기는 끔찍해, 일라이.
+    프리야: 네 모서리 접는 솜씨는 형편없어, 일라이.
 
 009. ELI: I know. See you next Monday.
     일라이: 알아. 다음 주 월요일에 봐.
@@ -117,13 +117,13 @@
     프리야: 안녕하세요, 도리스. 저는 프리야 라만이에요. 워싱턴의 더 베이스먼트 기자예요. 올해 리오 베르데 종합병원에서 있었던 사망 건 때문에 전화드렸어요.
 
 035. COUNTY CLERK: Oh, honey. You're the fourth person to call this month. The other three were lawyers.
-    카운티 직원: 아이고. 이번 달에 전화한 사람이 당신이 네 번째예요. 앞의 셋은 변호사였어요.
+    카운티 직원: 아이고. 이번 달에 전화한 사람만 벌써 네 번째예요. 앞의 셋은 변호사였어요.
 
 036. PRIYA: Lawyers for who?
     프리야: 누구 변호사요?
 
 037. COUNTY CLERK: Two for families. One said he worked for "the operator." He wanted to know who else had been calling.
-    카운티 직원: 둘은 가족 쪽이요. 하나는 "운영사"를 위해 일한다고 했어요. 누가 또 전화했는지 알고 싶어 하더라고요.
+    카운티 직원: 둘은 가족 쪽이요. 한 명은 "운영사" 쪽에서 일한다고 했어요. 누가 또 전화했는지 알고 싶어 하더라고요.
 
 038. PRIYA: Did you tell him?
     프리야: 말해 주셨어요?
@@ -135,7 +135,7 @@
     프리야: 부탁한다는 말 잊지 않을게요. 도리스, 전 진단서 전체는 못 구해요. 그래도 하나만 알려 주실 수 있어요? 처리센터에서 온 사망 건들, 뭔가 특이한 게 있어요?
 
 041. COUNTY CLERK: I can't read you a certificate. But I can tell you what I tell everybody. Look at the time of death and the time of arrival. When they're the same minute, the doctor didn't save anybody. He just signed.
-    카운티 직원: 진단서를 읽어 드릴 순 없어요. 하지만 다들한테 하는 말은 해 줄 수 있죠. 사망 시각이랑 도착 시각을 봐요. 둘이 같은 분이면, 의사는 아무도 살리지 않은 거예요. 서명만 한 거죠.
+    카운티 직원: 진단서를 읽어 드릴 순 없어요. 하지만 누구한테나 하는 말은 해 줄 수 있죠. 사망 시각이랑 도착 시각을 봐요. 둘이 같은 분이면, 의사는 아무도 살리지 않은 거예요. 서명만 한 거죠.
 
 042. PRIYA: Thank you, Doris. Please.
     프리야: 고마워요, 도리스. 부탁해요.
@@ -153,7 +153,7 @@
     데즈: 그럼 내가 물어볼게. 직접. 알려 줄 때.
 
 047. ROSA: Dez. That's a lot to carry. News of a death and a request for paperwork, in the same visit.
-    로사: 데즈. 그건 짊어지기 무거운 거야. 같은 방문에서 죽음 소식이랑 서류 부탁을 같이 하는 건.
+    로사: 데즈. 그건 너무 무거운 짐이야. 같은 방문에서 죽음 소식이랑 서류 부탁을 같이 하는 건.
 
 048. DEZ: I've knocked on doors with worse news. In uniform. At least this time I can say, "Someone is trying to find out what happened."
     데즈: 더 나쁜 소식을 들고 문을 두드린 적도 있어. 군복 입고. 적어도 이번엔 "무슨 일이 있었는지 알아내려는 사람이 있다"고 말할 수 있잖아.
@@ -183,7 +183,7 @@
     바레라 위원: 먼저 스털링 커스터디가 10분간 발표합니다. 콜먼 씨?
 
 057. STERLING SPOKESMAN: Thank you, Commissioner. Brett Coleman, Vice President of Community Relations. The new wing means three hundred and ten jobs. Average salary forty-eight thousand dollars.
-    스털링 대변인: 감사합니다, 위원님. 브렛 콜먼, 지역사회 관계 담당 부사장입니다. 신축동은 일자리 310개를 뜻합니다. 평균 연봉 4만 8,000달러입니다.
+    스털링 대변인: 감사합니다, 위원님. 브렛 콜먼, 지역사회 관계 담당 부사장입니다. 신축동이 생기면 일자리 310개가 생깁니다. 평균 연봉 4만 8,000달러입니다.
 
 058. STERLING SPOKESMAN: Sterling is proud of its safety record. Our mortality rate is below the national average. Every person in our care receives medical attention within twenty-four hours of a request.
     스털링 대변인: 스털링은 안전 기록을 자랑스럽게 생각합니다. 저희 사망률은 전국 평균 이하입니다. 저희가 돌보는 모든 사람은 요청 후 24시간 이내에 의료 조치를 받습니다.
@@ -243,7 +243,7 @@
     칼: 빤히 보지 마.
 
 077. GRACE: I'm not staring. I'm observing.
-    그레이스: 안 빤히 봐요. 관찰하는 거예요.
+    그레이스: 빤히 보는 거 아니에요. 관찰하는 거예요.
 
 078. RUBEN: Excuse me. Sorry. Can I sit here? I drove up from McAllen. I'm number thirty-one on the list.
     루벤: 실례합니다. 죄송해요. 여기 앉아도 돼요? 맥앨런에서 운전해 왔어요. 명단에서 서른한 번째예요.
@@ -282,7 +282,7 @@
     루벤: 1분. 알겠습니다. 위원님들, 침대 1,200개를 표결하시겠죠. 저는 그 침대 중 하나에서 잤습니다. 더 짓기 전에, 기존 침대에서 살아서 나간 사람이 몇인지 물어봐 주십시오.
 
 090. RUBEN: That's all. Thank you. Semper fi. Sorry. Wrong branch. Thank you.
-    루벤: 그게 다입니다. 감사합니다. 셈퍼 파이. 죄송합니다. 군이 틀렸네요. 감사합니다.
+    루벤: 그게 다입니다. 감사합니다. 셈퍼 파이. 죄송합니다. 군대를 잘못 말했네요. 감사합니다.
 
 091. GRACE: He said the Marine motto. He was Army.
     그레이스: 해병대 구호를 말했어요. 육군이었는데.
@@ -294,7 +294,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 왜 갑자기 이렇게 조용해요?
 
 094. CAL: Because half of them came for jobs, and they just heard a veteran say "alive." People can be for jobs and still hear that word.
-    칼: 절반은 일자리 때문에 왔는데, 방금 참전 군인이 "살아서"라고 하는 걸 들었으니까. 일자리에 찬성하면서도 그 단어는 들릴 수 있어.
+    칼: 절반은 일자리 때문에 왔는데, 방금 참전 군인이 "살아서"라고 하는 걸 들었으니까. 일자리에 찬성해도 그 단어는 귀에 꽂히는 법이야.
 
 095. GRACE: The big man with the beard just left. Through the side door.
     그레이스: 수염 난 덩치 큰 남자가 방금 나갔어요. 옆문으로요.
@@ -363,7 +363,7 @@
     그레이스: 여기요. 사무실 번호예요. 빨래방 위층에서 울려요.
 
 117. NURSE: A laundromat. Okay. That's the first thing about you people that makes sense.
-    간호사: 빨래방. 그래요. 당신네 얘기 중에 처음으로 말이 되네요.
+    간호사: 빨래방. 그래요. 당신들 얘기 중에 처음으로 납득이 가네요.
 
 118. CAL: The commissioners postponed the vote. Two weeks. "To gather more information."
     칼: 위원회가 표결을 연기했어. 2주. "추가 정보 수집을 위해."
@@ -447,7 +447,7 @@
     칼: 데즈는 11년 동안 군인이었어.
 
 145. GRACE: And I've been a reporter for one. But I've been the youngest person in every room since I was born. Nobody ever looks at the youngest person in the room.
-    그레이스: 그리고 전 기자 된 지 1년이에요. 근데 태어났을 때부터 어느 방에서든 제일 어린 사람이었어요. 방에서 제일 어린 사람은 아무도 안 봐요.
+    그레이스: 그리고 전 기자 된 지 1년이에요. 근데 전 태어나서부터 어딜 가든 제일 어린 사람이었어요. 제일 어린 사람한텐 아무도 눈길을 안 줘요.
 
 146. CAL: I'm calling Rosa.
     칼: 로사한테 전화할게.

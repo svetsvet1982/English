@@ -45,10 +45,10 @@
     그레이스: 나야. 월요일. 밥. 그냥 흰밥.
 
 011. CAL: Your voice is fast.
-    칼: 목소리가 빠르네.
+    칼: 말이 빠르네.
 
 012. GRACE: Earl wants to meet. Tonight. Seven. The Little League field. Both of us. He knows about your motel. His cousin cleans your room.
-    그레이스: 얼이 만나재요. 오늘 밤. 7시. 리틀 야구장. 우리 둘 다요. 칼 모텔 알아요. 사촌이 칼 방을 청소한대요.
+    그레이스: 얼이 만나재요. 오늘 밤. 7시. 리틀 야구장. 우리 둘 다요. 칼 묵는 모텔도 알아요. 사촌이 칼 방을 청소한대요.
 
 013. CAL: That explains the folded towels.
     칼: 그래서 수건이 접혀 있었구나.
@@ -90,7 +90,7 @@
     그레이스: 얼, 왜 실명은 싫으세요?
 
 026. BIG EARL: Because my son works there. Cody. Four years. If my name comes out, Cody is gone the next morning. They won't say it's because of me. They'll find a reason. A late badge. A rude word. That's how it works.
-    빅 얼: 우리 아들이 거기서 일하니까. 코디. 4년. 내 이름이 나오면 다음 날 아침에 코디는 잘려. 나 때문이라고는 안 하겠지. 이유를 찾아낼 거야. 지각한 출입증. 무례한 말 한마디. 그런 식이야.
+    빅 얼: 우리 아들이 거기서 일하니까. 코디. 4년. 내 이름이 나오면 다음 날 아침에 코디는 잘려. 나 때문이라고는 안 하겠지. 이유를 찾아낼 거야. 출입증 늦게 찍은 거. 무례한 말 한마디. 그런 식이야.
 
 027. GRACE: Wait, can I ask something? Is there a word for that? When they punish you for telling the truth, but they say it's for something else?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그런 걸 가리키는 말이 있어요? 진실을 말했다고 벌주면서 다른 이유를 대는 거요?
@@ -138,7 +138,7 @@
     빅 얼: 다 기억나. 그게 문제야. 자정에 C동을 돌아. 복도에서도 들려. 기침 소리. 보통 기침이 아니야. 축축한 기침. 천천히 물에 빠지는 사람처럼.
 
 042. BIG EARL: The young man next door, the one from Georgia, he's standing at his bars. He says, "Officer, please. He needs a doctor. I wrote a paper. Nobody came."
-    빅 얼: 옆방 젊은 친구, 조지아에서 온 애가 창살에 서 있어. "선생님, 제발요. 의사가 필요해요. 종이 썼어요. 아무도 안 왔어요."
+    빅 얼: 옆방 젊은 친구, 조지아에서 온 애가 창살 앞에 서 있어. "선생님, 제발요. 의사가 필요해요. 종이 썼어요. 아무도 안 왔어요."
 
 043. GRACE: Mateo.
     그레이스: 마테오.
@@ -174,7 +174,7 @@
     그레이스: 천천히 하세요, 얼.
 
 054. BIG EARL: My wife used to say I talk to the kids on this field better than I talk to grown men. She was right. Okay. Start it again.
-    빅 얼: 우리 집사람이 내가 이 야구장 애들한텐 어른들보다 말을 잘한다고 했었지. 맞는 말이었어. 됐어. 다시 켜.
+    빅 얼: 우리 집사람이 늘 그랬지. 나는 어른들보다 이 야구장 애들한테 말을 더 잘한다고. 맞는 말이었어. 됐어. 다시 켜.
 
 055. CAL: Recording.
     칼: 녹음 중이에요.
@@ -192,7 +192,7 @@
     칼: 어떻게 하셨어요?
 
 060. BIG EARL: Not enough. That's what I did. I brought him water. I opened the slot in the door and I gave him a cup of water. He said "gracias." I sat on a chair in the hallway outside his cell. I'm not supposed to do that.
-    빅 얼: 충분하지 않은 걸 했지. 물을 갖다줬어. 문 투입구를 열고 물 한 컵을 줬어. "그라시아스"라고 하더라. 감방 밖 복도에 의자를 놓고 앉아 있었어. 그러면 안 되는데.
+    빅 얼: 부족했어. 내가 한 건 그게 다야. 물을 갖다줬어. 문 투입구를 열고 물 한 컵을 줬어. "그라시아스"라고 하더라. 감방 밖 복도에 의자를 놓고 앉아 있었어. 그러면 안 되는데.
 
 061. GRACE: You stayed with him.
     그레이스: 같이 있어 주셨네요.
@@ -333,7 +333,7 @@
     빅 얼: 프루잇이 당신이 그렇게 말할 거라고 하더라.
 
 107. GRACE: Earl. Why are you telling us now? After twenty-two years?
-    그레이스: 얼. 왜 지금 말씀해 주세요? 22년 만에요?
+    그레이스: 얼. 왜 이제 와서 말씀해 주시는 거예요? 22년 만에요?
 
 108. BIG EARL: Because you asked a dead man's wife for permission. And because last week, Cody asked if he should take a supervisor job. The same job as the man who said, "If he's dead, he can wait too."
     빅 얼: 죽은 사람 아내한테 허락을 구했다며. 그리고 지난주에 코디가 감독관 자리를 맡아야 하냐고 물었어. "죽었으면 그것도 기다릴 수 있다"고 한 그 남자랑 같은 자리.
@@ -411,7 +411,7 @@
     그레이스: 제 점심이랑 같은 시간이네요.
 
 133. ROSA: Same time. Noon. Grace, if your voice is wrong at noon, Cal drives to the gate. You know that.
-    로사: 같은 시간. 정오. 그레이스, 정오에 목소리가 이상하면 칼이 정문으로 가. 알지.
+    로사: 같은 시간. 정오. 그레이스, 정오에 목소리가 이상하면 칼이 정문으로 가. 알지?
 
 134. GRACE: I know. Rule five.
     그레이스: 알아요. 다섯 번째 규칙.

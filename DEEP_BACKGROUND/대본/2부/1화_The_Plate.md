@@ -18,7 +18,7 @@
     경비원: 부인, 방문증 없이는 그 가방을 위층으로 가져가실 수 없어요. 안에 뭐가 들었어요?
 
 002. DENISE: A piece of body armor.
-    드니스: 방탄 장비 한 조각이요.
+    드니스: 방탄 장비 일부요.
 
 003. GUARD: I'm sorry?
     경비원: 네?
@@ -105,7 +105,7 @@
     칼: 남편분이 군인이세요?
 
 031. DENISE: Was. Staff Sergeant Andre Carter. U.S. Army. Fourteen years. He was killed in action on October twelfth last year, in the Gulf. During Operation Tidewater.
-    드니스: 였어요. 앤드레 카터 하사. 미 육군. 14년 복무. 작년 10월 12일 걸프 해역에서 전사했어요. 타이드워터 작전 중에요.
+    드니스: 군인이었죠. 앤드레 카터 하사. 미 육군. 14년 복무. 작년 10월 12일 걸프 해역에서 전사했어요. 타이드워터 작전 중에요.
 
 032. CAL: I'm so sorry.
     칼: 정말 유감입니다.
@@ -162,7 +162,7 @@
     드니스: 나도 그렇게 물었어요. 1월에 페이엣빌 타운홀에서요. TV로 중계됐고요. 일어나서 국방부에서 온 남자한테 정확히 그 질문을 했어요.
 
 050. PRIYA: Wait. That was you? The video? The woman holding the photo of her husband? That got, like, two million views.
-    프리야: 잠깐. 그게 당신이었어요? 그 영상? 남편 사진 들고 있던 여자분? 그거 조회수 한 200만 나왔잖아요.
+    프리야: 잠깐. 그게 드니스 씨였어요? 그 영상? 남편 사진 들고 있던 여자분? 그거 조회수 한 200만 나왔잖아요.
 
 051. DENISE: That was me. The man said he'd "look into it personally." That was three months ago. Nobody has called me since.
     드니스: 나 맞아요. 그 남자가 "개인적으로 알아보겠다"고 했어요. 석 달 전이에요. 그 뒤로 아무도 전화 안 했어요.
@@ -231,7 +231,7 @@
     드니스: 짐작 가는 사람이 있어요. 부대에서 제일 친한 친구요. 타이렐 모스 병장. 장례식에 왔어요. 날 못 쳐다봤어요. "가방 받았어요?" 그게 그 사람이 한 말 전부예요.
 
 073. DEZ: That's a soldier telling you something without telling you something.
-    데즈: 군인이 말하지 않으면서 말하는 방식이네요.
+    데즈: 말은 안 하면서 뭔가 알려 주는 군인식 화법이네요.
 
 074. DENISE: That's what I thought.
     드니스: 나도 그렇게 생각했어요.
@@ -362,8 +362,8 @@
 116. CAL: Denise, where are you staying tonight?
     칼: 드니스, 오늘 밤엔 어디서 묵으세요?
 
-117. DENISE: My sister-in-law's in Alexandria. Andre's sister. She's watching the kids' cousins, so the house is a zoo. But it's free.
-    드니스: 알렉산드리아에 있는 시누이네요. 앤드레 여동생이에요. 조카들을 봐주고 있어서 집이 동물원이에요. 그래도 공짜니까요.
+117. DENISE: My sister-in-law's in Alexandria. Andre's sister. She's got her own three kids plus two nephews, so the house is a zoo. But it's free.
+    드니스: 알렉산드리아에 있는 시누이네요. 앤드레 여동생이에요. 자기 애 셋에 조카 둘까지 있어서 집이 동물원이에요. 그래도 공짜니까요.
 
 118. CAL: Can I ask one more thing? Have you told anyone else you were coming here? Anyone at all?
     칼: 하나만 더 여쭤봐도 될까요? 여기 온다는 걸 다른 사람한테 말씀하셨어요? 누구라도요?

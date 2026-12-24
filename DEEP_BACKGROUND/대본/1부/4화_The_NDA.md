@@ -198,7 +198,7 @@
     그레이스: 그럼 비밀유지계약이 그쪽을 보호해 주지 못하는 거예요?
 
 062. GWEN: It protects them from Juniper suing them. It doesn't protect them from you. That's a different relationship.
-    그웬: 주니퍼한테 소송당하는 건 막아 주겠죠. 하지만 여러분으로부터 보호해 주진 않아요. 그건 다른 관계거든요.
+    그웬: 주니퍼한테 소송당하는 건 막아 주겠죠. 하지만 여러분까지 막아 주진 못해요. 그건 다른 관계거든요.
 
 063. CAL: That's what R meant. "Make them say it in writing."
     칼: R이 한 말이 그거였네. "서면으로 거절하게 만들어라."
@@ -216,7 +216,7 @@
     그레이스: 25달러요? 제 휴대폰 요금보다 싸네요.
 
 068. GWEN: The law is cheap. Lawyers are expensive. Luckily, you have me, and I'm already paid for. For now.
-    그웬: 법은 싸요. 변호사가 비싸죠. 다행히 여러분한텐 내가 있고, 내 월급은 이미 나가고 있어요. 아직은요.
+    그웬: 법은 싸요. 변호사가 비싸죠. 다행히 여러분한텐 제가 있고, 제 월급은 이미 나가고 있어요. 아직은요.
 
 069. CAL: Everybody keeps saying "for now."
     칼: 다들 "아직은"이라고 하네.
@@ -348,16 +348,16 @@
     그레이스: 그 말씀, 실명으로 인용해도 될까요?
 
 112. LINDA: You can quote that. I didn't sign anything, so I can say whatever I want. That's the funny thing about not signing.
-    린다: 그건 인용해도 돼요. 난 아무것도 서명 안 했으니까 하고 싶은 말 다 할 수 있어요. 서명 안 하는 것의 웃긴 점이죠.
+    린다: 그건 인용해도 돼요. 난 아무것도 서명 안 했으니까 하고 싶은 말 다 할 수 있어요. 서명을 안 하면 그런 게 재밌다니까요.
 
 113. GRACE: Is there anything else you think we should know?
     그레이스: 저희가 알아야 할 게 또 있을까요?
 
 114. LINDA: One thing. Ask who paid for the town's lawyer. The one who wrote that agreement. A town this size can't afford a big Columbus law firm. Look at the budget. Look at the line called "reimbursed professional services."
-    린다: 하나 있어요. 타운 변호사 비용을 누가 냈는지 물어봐요. 그 계약서를 쓴 변호사요. 이만한 타운이 콜럼버스 대형 로펌을 감당할 수가 없어요. 예산서를 봐요. "변상 전문용역비"라는 항목을 보라고요.
+    린다: 하나 있어요. 타운 변호사 비용을 누가 냈는지 물어봐요. 그 계약서를 쓴 변호사요. 이만한 타운이 콜럼버스 대형 로펌을 감당할 수가 없어요. 예산서를 봐요. "상환 전문용역비"라는 항목을 보라고요.
 
 115. GRACE: Reimbursed. Reimbursed by who?
-    그레이스: 변상이요. 누가 변상했다는 거예요?
+    그레이스: 상환이요. 누가 상환해 줬다는 거예요?
 
 116. LINDA: That's your job, dear. Here. Have another peppermint.
     린다: 그건 아가씨 일이죠. 여기. 박하사탕 하나 더 먹어요.
@@ -369,10 +369,10 @@
     칼: 천천히. 숨 쉬고. 그분이 한 말 정확히, 순서대로 말해 봐.
 
 119. GRACE: Okay. Two council members refused to sign a personal NDA, so they never saw the details. She'll be quoted saying they were asked to approve something they weren't allowed to read. And she says the town's lawyer was paid through something called "reimbursed professional services."
-    그레이스: 네. 시의원 두 명이 개인 비밀유지서약서에 서명을 거부해서 세부 내용을 못 봤대요. 읽지도 못하게 하는 걸 승인하라고 했다는 말을 실명으로 인용해도 된대요. 그리고 타운 변호사 비용이 "변상 전문용역비"라는 걸로 나갔대요.
+    그레이스: 네. 시의원 두 명이 개인 비밀유지서약서에 서명을 거부해서 세부 내용을 못 봤대요. 읽지도 못하게 하는 걸 승인하라고 했다는 말을 실명으로 인용해도 된대요. 그리고 타운 변호사 비용이 "상환 전문용역비"라는 항목으로 처리됐대요.
 
 120. CAL: Priya's going to love that. If the company reimbursed the town for its own lawyer, then the lawyer protecting the town was being paid by the company.
-    칼: 프리야가 엄청 좋아하겠다. 회사가 타운 변호사 비용을 변상했다면, 타운을 지키던 변호사가 회사 돈을 받고 있었던 거지.
+    칼: 프리야가 엄청 좋아하겠다. 회사가 타운 변호사 비용을 대 줬다면, 타운을 지키던 변호사가 회사 돈을 받고 있었던 거지.
 
 121. GRACE: Who benefits.
     그레이스: 누가 이득을 보는가.
@@ -411,10 +411,10 @@
     칼: 그웬이 결정하겠지. 근데 응, 아마도. 그리고 신청하는 순간, 펜윅이 비밀 거래를 숨기고 있다는 게 공개 법원 기록이 돼.
 
 133. GRACE: That's kind of beautiful.
-    그레이스: 왠지 좀 아름답네요.
+    그레이스: 왠지 좀 멋지네요.
 
 134. CAL: It's paperwork. But yeah. Paperwork can be beautiful.
-    칼: 서류 작업이야. 근데 맞아. 서류 작업도 아름다울 수 있지.
+    칼: 서류 작업일 뿐이야. 근데 맞아. 서류 작업도 멋질 때가 있지.
 
 135. GRACE: Your phone's ringing.
     그레이스: 전화 울려요.
@@ -481,7 +481,7 @@
 - **sign away** — 서명해서 (권리를) 넘겨주다 (060)
 - **one-party consent** — 대화 참여자 한 명의 동의로 녹음 가능 (072)
 - **executive session** — (시의회 등의) 비공개 회의 (093, 094)
-- **reimbursed professional services** — 변상된 전문용역비 (114)
+- **reimbursed professional services** — (다른 쪽이) 상환해 준 전문용역비 (114)
 - **release** — 면책 동의서, 책임 포기 각서 (139)
 - **What's the catch?** — 조건이 뭔데? 함정이 뭐야? (138)
 

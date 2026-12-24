@@ -17,8 +17,8 @@
 001. GRACE: It's me. Friday. A bean burrito.
     그레이스: 나야. 금요일. 콩 부리토.
 
-002. MRS. OH: Grace-ya. It's Mrs. Oh. Cal gave me the motel number. He's sitting next to me on the speaker. Don't worry, he's eating.
-    미세스 오: 그레이스야. 미세스 오야. 칼이 모텔 번호를 줬어. 지금 내 옆에서 스피커로 듣고 있어. 걱정 마, 밥 먹고 있어.
+002. MRS. OH: Grace-ya. It's Mrs. Oh. Cal put me on the line. He's listening on the speaker. Don't worry, he's eating.
+    미세스 오: 그레이스야. 미세스 오야. 칼이 나를 연결해 줬어. 칼도 스피커로 듣고 있어. 걱정 마, 밥 먹고 있어.
 
 003. GRACE: Mrs. Oh? You're in Texas?
     그레이스: 미세스 오? 텍사스에 계세요?
@@ -26,7 +26,7 @@
 004. CAL: No. I called her from the motel. Three-way call. She insisted.
     칼: 아니. 내가 모텔에서 전화했어. 3자 통화. 미세스 오가 우겼어.
 
-005. MRS. OH: Listen. I made calls. Korean church ladies talk. In Duluth, there's a woman, Shin kwonsa. She knows Mrs. Kang for twenty years. Same church. Same choir.
+005. MRS. OH: Listen. I made calls. Korean church ladies talk. In Duluth, there's a woman, Shin kwonsa. She's known Mrs. Kang for twenty years. Same church. Same choir.
     미세스 오: 들어 봐. 내가 전화 좀 돌렸어. 한인 교회 아줌마들은 다 통해. 둘루스에 신 권사라는 분이 있어. 강 사모님을 20년 알았대. 같은 교회. 같은 성가대.
 
 006. GRACE: Wait, can I ask something? What's a kwonsa?
@@ -39,7 +39,7 @@
     그레이스: 우리 엄마가 권사예요.
 
 009. MRS. OH: Then you know. Shin kwonsa says Sunday, after service. Fellowship hall. Mrs. Kang always stays to wash the rice cooker. You come. You help wash.
-    미세스 오: 그럼 알겠네. 신 권사님이 일요일 예배 끝나고 하재. 친교실. 강 사모님은 늘 남아서 밥솥을 닦는대. 너도 와. 같이 닦아.
+    미세스 오: 그럼 알겠네. 신 권사님이 일요일 예배 끝나고 보자셔. 친교실. 강 사모님은 늘 남아서 밥솥을 닦는대. 너도 와. 같이 닦아.
 
 010. CAL: Grace has to work Monday. She'd have to fly to Atlanta Saturday and back Sunday night.
     칼: 그레이스는 월요일에 출근해야 해요. 토요일에 애틀랜타로 날아갔다가 일요일 밤에 돌아와야 할 거예요.
@@ -90,7 +90,7 @@
     그레이스: 칼. 내일에 대해 하나 물어봐도 돼요? 강 사모님이 나쁜 사람이면요? 다 알면서 신경 안 쓰는 사람이면요?
 
 026. CAL: Then you'll learn that tomorrow. But in twenty years, I've met maybe three people who knew everything and didn't care. Most people know a little, and look the other way.
-    칼: 그럼 내일 알게 되겠지. 근데 20년 동안 다 알면서 신경 안 쓰는 사람은 세 명쯤 만났어. 대부분은 조금 알고, 못 본 척해.
+    칼: 그럼 내일 알게 되겠지. 근데 20년 동안 다 알면서도 신경 안 쓰는 사람은 많아야 세 명 만났어. 대부분은 조금 알고, 못 본 척해.
 
 027. GRACE: "Look the other way."
     그레이스: "못 본 척하다."
@@ -108,7 +108,7 @@
     그레이스: 차이가 있어요?
 
 032. CAL: All the difference in the world.
-    칼: 세상 모든 차이가 있지.
+    칼: 하늘과 땅 차이지.
 
 033. MRS. SHIN: 그레이스? 오 권사님이 말한 그 아가씨? (Grace? The girl Mrs. Oh told me about?)
     신 권사: 그레이스? 오 권사님이 말한 그 아가씨?
@@ -117,7 +117,7 @@
     그레이스: 네, 권사님. 안녕하세요.
 
 035. MRS. SHIN: Come, come. Eat first. Rice cake. Barley tea. You came from Texas? You're too thin. Everyone says you're too thin?
-    신 권사: 와, 와. 먼저 먹어. 떡. 보리차. 텍사스에서 왔어? 너무 말랐네. 다들 너무 말랐다고 하지?
+    신 권사: 어서 와, 어서. 먼저 먹어. 떡. 보리차. 텍사스에서 왔어? 너무 말랐네. 다들 너무 말랐다고 하지?
 
 036. GRACE: Everyone. Every day.
     그레이스: 다들요. 매일요.
@@ -135,7 +135,7 @@
     그레이스: 도와드려도 될까요? 밥솥이요?
 
 041. MRS. KANG: You. Grace Yoon. From the plant gate.
-    강 사모님: 너. 그레이스 윤. 공장 정문의.
+    강 사모님: 너. 그레이스 윤. 공장 정문에서 본.
 
 042. GRACE: Yes.
     그레이스: 네.
@@ -144,7 +144,7 @@
     강 사모님: 우리 교회까지 따라왔구나.
 
 044. GRACE: Shin kwonsa invited me. Through Mrs. Oh. In Washington. My landlady. She's from Mapo.
-    그레이스: 신 권사님이 초대해 주셨어요. 미세스 오를 통해서요. 워싱턴에 있는. 우리 건물주요. 마포 분이에요.
+    그레이스: 신 권사님이 초대해 주셨어요. 미세스 오를 통해서요. 워싱턴에 있는. 우리 집주인이요. 마포 분이에요.
 
 045. MRS. KANG: Mapo. My mother was from Mapo too. Near the river.
     강 사모님: 마포. 우리 엄마도 마포 출신이었어. 강 근처.
@@ -189,7 +189,7 @@
     강 사모님: 오 권사님은 위험한 여자야.
 
 059. GRACE: She feeds us every Friday.
-    그레이스: 금요일마다 저희 밥을 먹여 주세요.
+    그레이스: 금요일마다 저희 밥을 챙겨 주세요.
 
 060. MRS. KANG: That's how she does it. Come. Outside. Bring your tea. Not here. Too many ears.
     강 사모님: 그게 그 사람 방식이지. 와. 밖으로. 차 갖고. 여기선 말고. 귀가 너무 많아.
@@ -267,7 +267,7 @@
     그레이스: 기록을 남기세요?
 
 085. MRS. KANG: Of course I keep records. I'm Korean. I have a notebook for every year. Every name, every dollar.
-    강 사모님: 당연히 남기지. 난 한국 사람이야. 해마다 장부가 있어. 모든 이름, 모든 달러.
+    강 사모님: 당연히 남기지. 난 한국 사람이야. 해마다 장부가 있어. 이름 하나, 돈 한 푼까지 다.
 
 086. GRACE: And the passports?
     그레이스: 그럼 여권은요?
@@ -354,7 +354,7 @@
     그레이스: 워싱턴의 위기관리 컨설턴트. 이름 말했어요?
 
 114. MRS. KANG: He said, "The same people who work for Sterling." My husband asked, "Who is Sterling?" The lawyer said, "Never mind."
-    강 사모님: "스털링 일을 하는 그 사람들"이라고 했어. 남편이 "스털링이 누구예요?" 했더니 변호사가 "신경 쓰지 마라"고 했대.
+    강 사모님: "스털링 일을 하는 그 사람들"이라고 했어. 남편이 "스털링이 누구예요?" 했더니 변호사가 "신경 쓰지 말라"고 했대.
 
 115. GRACE: The same people who work for Sterling.
     그레이스: 스털링 일을 하는 그 사람들.
@@ -393,7 +393,7 @@
     그레이스: 남편분은요?
 
 127. MRS. KANG: My husband will yell. Then he'll sit on the bench he built for his mother, and he'll cry. Then he'll agree. Thirty-one years. I know how he works.
-    강 사모님: 남편은 소리를 지를 거야. 그다음엔 자기 엄마 기리려고 만든 벤치에 앉아서 울겠지. 그다음엔 동의할 거야. 31년. 그 사람 어떤지 알아.
+    강 사모님: 남편은 소리를 지를 거야. 그다음엔 자기 엄마 기리려고 만든 벤치에 앉아서 울겠지. 그다음엔 동의할 거야. 31년. 그 사람이 어떻게 나올지 알아.
 
 128. GRACE: And Golden Valley?
     그레이스: 그럼 골든 밸리는요?
@@ -402,7 +402,7 @@
     강 사모님: 골든 밸리는 다른 하청업체를 찾겠지. 많아. 밤에 여권 안 세는 데를 찾겠지.
 
 130. GRACE: Mrs. Kang. The notebooks. The ones with every name and every dollar. Would you ever let me see them?
-    그레이스: 강 사모님. 그 장부들요. 모든 이름이랑 모든 달러가 적힌 거요. 언젠가 보여 주실 수 있어요?
+    그레이스: 강 사모님. 그 장부들요. 이름이랑 돈이 하나하나 다 적힌 거요. 언젠가 보여 주실 수 있어요?
 
 131. MRS. KANG: See. Not take. Like the Korean way. You look at something, you remember it, you don't take it home.
     강 사모님: 보는 것만. 가져가는 건 안 돼. 한국식으로. 보고, 기억하고, 집에 가져가진 않는 거야.
@@ -471,7 +471,7 @@
 - **a three-way call** — 3자 통화 (004)
 - **kwonsa (권사)** — 교회의 존경받는 나이 든 여성 직분 (006–008)
 - **look the other way** — 못 본 척하다 (026–030, 094–095)
-- **All the difference in the world.** — 세상 모든 차이가 있다 (032)
+- **All the difference in the world.** — 하늘과 땅 차이다 (032)
 - **scrub** — 박박 문지르다 (049)
 - **Too many ears.** — 듣는 귀가 너무 많다 (060)
 - **a labor broker** — 인력 중개업자 (072, 073)

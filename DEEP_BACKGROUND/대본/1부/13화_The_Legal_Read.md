@@ -90,7 +90,7 @@
     프리야: 그러니까 순소비량을 40만으로 보고하는데 방류가 100만이면, 최소 140만은 퍼 올리고 있어야 해. 그쪽 계산법에, 그쪽 숫자야.
 
 026. GWEN: I like that very much. Using their definitions against them. Three?
-    그웬: 그거 아주 좋네요. 그쪽 정의를 그쪽한테 쓰는 거. 셋은?
+    그웬: 그거 아주 좋네요. 그쪽 정의로 그쪽을 치는 거. 셋은?
 
 027. CAL: Three is a source inside the facility who told us the intake meters read about one point eight million. On deep background. We can't use him in the story at all.
     칼: 셋은 시설 내부 취재원이 취수 계량기가 약 180만을 가리킨다고 말한 거. 딥 백그라운드라서 기사엔 전혀 못 써.
@@ -162,7 +162,7 @@
     데즈: 그 사람들이 쫓아갈 사람이 그 사람이야.
 
 050. CAL: Which is why I'm calling her tonight. As myself. With my real name. And I'm asking her properly.
-    칼: 그래서 오늘 밤 전화할 거야. 나 자신으로. 진짜 이름으로. 그리고 제대로 부탁할 거야.
+    칼: 그래서 오늘 밤 전화할 거야. 내 신분 그대로. 진짜 이름으로. 그리고 제대로 부탁할 거야.
 
 051. GWEN: Good. Next. The generators. Cal?
     그웬: 좋아요. 다음. 발전기. 칼?
@@ -195,7 +195,7 @@
     프리야: 반경 8킬로미터 안의 유일한 주 정부 센서야. 다음 건 20킬로미터 떨어진 강 건너편에 있어.
 
 061. GWEN: Then say "the only state sensor within five miles." Precision protects us. And why did he remove it? Do we know?
-    그웬: 그럼 "반경 5마일 안의 유일한 주 정부 센서"라고 써요. 정확함이 우릴 지켜 줘요. 그리고 왜 제거했죠? 우리가 알아요?
+    그웬: 그럼 "반경 8킬로미터 안의 유일한 주 정부 센서"라고 써요. 정확함이 우릴 지켜 줘요. 그리고 왜 제거했죠? 우리가 알아요?
 
 062. CAL: We know the timing. We know what the log said. "Station 34 — done. D.H. call."
     칼: 시점은 알아. 기록부에 뭐라고 쓰였는지도 알고. "34번 관측소 — 완료. D.H. 통화."
@@ -255,7 +255,7 @@
     데즈: 난 지원서에 거짓말 안 했어.
 
 081. GWEN: I know. That's why your case is stronger than theirs was. We followed the rules. They're in the safe, with three signatures. And in the story, we tell readers exactly what Dez did, and why.
-    그웬: 알아요. 그래서 당신 사건이 그 사람들 사건보다 강한 거예요. 우린 규칙을 따랐어요. 그 규칙은 서명 세 개와 함께 금고에 있고요. 그리고 기사에서 데즈가 정확히 뭘 했고 왜 했는지 독자들한테 밝혀요.
+    그웬: 알아요. 그래서 데즈 사건이 그 사람들 사건보다 강한 거예요. 우린 규칙을 따랐어요. 그 규칙은 서명 세 개와 함께 금고에 있고요. 그리고 기사에서 데즈가 정확히 뭘 했고 왜 했는지 독자들한테 밝혀요.
 
 082. WHITMORE: There's something else I should tell you. All of you. Last night, Harold Kemp called me at home. He's on our board. He's never called me at home in eleven years.
     휘트모어: 하나 더 말해 둬야 할 게 있네. 모두에게. 어젯밤 해럴드 켐프가 집으로 전화했어. 우리 이사야. 11년 동안 집으로 전화한 적이 한 번도 없던 사람이지.
@@ -342,7 +342,7 @@
     데즈: 그건 아프겠네.
 
 110. GRACE: Good.
-    그레이스: 좋아요.
+    그레이스: 아파야죠.
 
 111. GWEN: Keep going. Twenty-two questions should do it. And Cal, the questions go out at five p.m. today. Not one minute later.
     그웬: 계속해요. 질문 스물두 개면 될 거예요. 그리고 칼, 질문은 오늘 오후 5시에 나가요. 1분도 늦지 않게.
@@ -402,7 +402,7 @@
     마리솔: 갖고 있는 거 알아요. 장을 넘긴 게 나니까요.
 
 130. CAL: Then I'm asking you directly, as myself. Is that log real? Is it the actual log you keep every night in P?
-    칼: 그럼 저 자신으로서 직접 여쭤볼게요. 그 기록부 진짜입니까? 매일 밤 P동에서 작성하시는 실제 기록부가 맞습니까?
+    칼: 그럼 제 신분을 밝히고 직접 여쭤볼게요. 그 기록부 진짜입니까? 매일 밤 P동에서 작성하시는 실제 기록부가 맞습니까?
 
 131. MARISOL: It's real. Every number. I wrote most of them myself. And I'll tell you something else. Today, Boyle asked me to sign a statement. It said Desmond took the clipboard without permission.
     마리솔: 진짜예요. 숫자 하나하나 다. 대부분 내가 직접 썼어요. 그리고 하나 더 말해 줄게요. 오늘 보일이 진술서에 서명하라고 했어요. 데즈먼드가 허락 없이 클립보드를 가져갔다는 내용이요.
@@ -429,7 +429,7 @@
     칼: 그걸 '온 백그라운드'라고 해요. 네. 돼요. 그리고 그거면 충분해요.
 
 139. MARISOL: Then that's what I'm giving you. On background. Write it right, Mr. Brennan. Lonnie says that to everyone, and he's right.
-    마리솔: 그럼 그렇게 드릴게요. 온 백그라운드로. 제대로 써요, 브레넌 씨. 로니가 다들한테 그렇게 말하는데, 그 말이 맞아요.
+    마리솔: 그럼 그렇게 드릴게요. 온 백그라운드로. 제대로 써요, 브레넌 씨. 로니가 누구한테나 그렇게 말하는데, 그 말이 맞아요.
 
 140. CAL: I'll write it right. Thank you, Marisol.
     칼: 제대로 쓰겠습니다. 고마워요, 마리솔.
@@ -444,13 +444,13 @@
     로사: 취재원 둘.
 
 144. CAL: Two sources. The questions went out at four fifty-eight. Friday, five p.m.
-    칼: 취재원 둘. 질문은 4시 58분에 나갔어. 금요일 오후 5시까지.
+    칼: 취재원 둘. 질문은 4시 58분에 나갔어. 기한은 금요일 오후 5시.
 
 145. ROSA: Go home, Cal. Sleep. You look like Dez did on Sunday.
     로사: 집에 가, 칼. 자. 일요일의 데즈 같은 얼굴이야.
 
 146. CAL: Twelve forty a.m. Who rings a doorbell at twelve forty a.m.?
-    칼: 새벽 12시 40분. 누가 새벽 12시 40분에 초인종을 눌러?
+    칼: 밤 12시 40분. 누가 밤 12시 40분에 초인종을 눌러?
 
 147. RAY: You said if I decided, I'd find you. So I found you. Can I come in? I've been sitting in my truck across the street for two hours.
     레이: 결심하면 내가 찾아가겠다고 했잖아요. 그래서 찾아왔어요. 들어가도 돼요? 길 건너 트럭에서 두 시간째 앉아 있었어요.

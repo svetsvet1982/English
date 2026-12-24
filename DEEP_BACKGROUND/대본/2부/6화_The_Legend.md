@@ -105,7 +105,7 @@
     로사: 그걸 알아내려고 여기 모인 거잖아.
 
 031. GWEN: Before you figure it out, I need to explain Dubai. Because this is not Ohio, and the law is very different. Please listen carefully, especially you, Cal.
-    그웬: 알아내기 전에 두바이에 대해 설명해야겠어요. 여긴 오하이오가 아니고, 법이 아주 달라요. 잘 들어요. 특히 당신, 칼.
+    그웬: 알아내기 전에 두바이에 대해 설명해야겠어요. 여긴 오하이오가 아니고, 법이 아주 달라요. 잘 들어요. 특히 칼.
 
 032. CAL: I'm listening.
     칼: 듣고 있어.
@@ -207,10 +207,10 @@
     그레이스: 그리고 워싱턴에선 녹음이 합법이고요.
 
 065. GWEN: In D.C., one-party consent. If Nasser calls you in Washington, and you're in the conversation, you can record. That's how you get his words on tape. Not on the yacht.
-    그웬: D.C.는 일방 동의예요. 나세르가 워싱턴에 있는 당신한테 전화하고 당신이 그 대화 당사자면 녹음할 수 있어요. 그렇게 그 사람 말을 테이프에 담는 거예요. 요트에서가 아니라.
+    그웬: D.C.는 일방 동의예요. 나세르가 워싱턴에 있는 칼한테 전화하고 칼이 그 대화 당사자면 녹음할 수 있어요. 그렇게 그 사람 말을 테이프에 담는 거예요. 요트에서가 아니라.
 
 066. ROSA: Benny. I need to ask you something, and I want an honest answer. Why are you doing this? You have a business. You have kids. If this goes wrong, they'll know you brought a reporter.
-    로사: 베니. 하나 물어볼 게 있는데, 솔직하게 대답해 줘요. 왜 이걸 해요? 사업도 있고 애들도 있잖아요. 이게 잘못되면 당신이 기자를 데려왔다는 걸 다 알게 될 거예요.
+    로사: 베니. 하나 물어볼 게 있는데, 솔직하게 대답해 줘요. 왜 이걸 해요? 사업도 있고 애들도 있잖아요. 이게 잘못되면 베니 씨가 기자를 데려왔다는 걸 다 알게 될 거예요.
 
 067. BENNY: Ma'am, I signed a report that said FAIL. Six years later, a soldier died through a crack in the corner of that plate. I've had a lot of sleepless nights since Dez called. This is how I sleep again.
     베니: 부인, 난 불합격이라고 적힌 보고서에 서명했어요. 6년 뒤에 그 방탄판 모서리 금으로 군인이 죽었고요. 데즈가 전화한 뒤로 잠 못 잔 밤이 많아요. 이게 내가 다시 잘 수 있는 방법이에요.
@@ -294,7 +294,7 @@
     칼: 알아들었어.
 
 094. ROSA: Good. And for the record, I said no first.
-    로사: 좋아. 그리고 기록을 위해 말해 두는데, 난 먼저 안 된다고 했어.
+    로사: 좋아. 그리고 분명히 말해 두는데, 난 먼저 안 된다고 했어.
 
 095. GWEN: She always does.
     그웬: 늘 그러죠.
@@ -357,7 +357,7 @@
     로사: 그건 제가 대신 답해 드릴 수 없는 질문이에요, 찰스.
 
 115. WHITMORE: No. It isn't. I'll answer it myself. Yes, if he follows Gwen's list. No, if he doesn't. Tell him that.
-    휘트모어: 그렇지. 아니야. 내가 직접 답하겠네. 그웬의 목록을 지키면 그렇다. 안 지키면 아니다. 그렇게 전하게.
+    휘트모어: 그렇지. 자네가 답할 문제가 아니지. 내가 직접 답하겠네. 그웬의 목록을 지키면 그렇다. 안 지키면 아니다. 그렇게 전하게.
 
 116. ROSA: And the third?
     로사: 그리고 세 번째는요?
@@ -381,7 +381,7 @@
     로사: 그럼 이사회에 말씀하세요. 그리고 그 사람이 아던트 일부를 갖고 있다는 것도요. 뭔가를 표결하기 전에요.
 
 123. WHITMORE: Harold Kemp will say I'm hiding a good offer from the board to protect my reporters.
-    휘트모어: 해럴드 켐프는 내가 기자들을 지키려고 좋은 제안을 이사회에 숨긴다고 할 걸세.
+    휘트모어: 해럴드 켐프는 내가 기자들을 지키려고 좋은 제안을 이사회에 숨긴다고 할걸세.
 
 124. ROSA: Are you?
     로사: 그러세요?
@@ -480,7 +480,7 @@
 - **word for word** — 토씨 하나 안 틀리고 (062)
 - **Things handed to us are ours.** — 건네받은 건 우리 것 (063)
 - **follow-up** — 후속 연락 (063)
-- **for the record** — 기록을 위해 말해 두자면 (094)
+- **for the record** — 분명히 말해 두자면, 공식적으로 (094)
 - **Comes with the job.** — 직업에 따라오는 것, 직업병 (108)
 - **stairwell** — 계단통 (129)
 

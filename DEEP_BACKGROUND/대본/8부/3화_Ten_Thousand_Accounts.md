@@ -45,10 +45,10 @@
     칼: 지문.
 
 011. PRIYA: Or a canary. They taught the machine to make mistakes so it would sound human. But they all made the same mistake. That's not human. Humans make different mistakes.
-    프리야: 아니면 카나리아. 사람처럼 들리라고 기계한테 실수하는 법을 가르쳤어요. 근데 다 같은 실수를 했어요. 그건 사람이 아니에요. 사람은 서로 다른 실수를 해요.
+    프리야: 아니면 카나리아. 사람처럼 들리라고 기계한테 실수하는 법을 가르쳤어요. 근데 다 같은 실수를 했어요. 그건 사람답지 않아요. 사람은 서로 다른 실수를 해요.
 
 012. MRS. OH: That's true. My husband and I both sang badly. But differently.
-    미세스 오: 맞아. 우리 남편이랑 나 둘 다 노래를 못했어. 근데 다르게 못했지.
+    미세스 오: 맞아. 우리 남편이랑 나 둘 다 노래를 못했어. 근데 못하는 방식이 달랐지.
 
 013. GRACE: Wait, can I ask something? What's a bot network? Exactly?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 봇 네트워크가 정확히 뭐예요?
@@ -78,7 +78,7 @@
     테오: 안녕하세요. 난 여기 없어요. 다른 거 하고 있어요. 무시해요.
 
 022. PRIYA: Nadia, I need a second pair of eyes. Independent. Not mine. If I'm wrong about this, I want to know before we print it.
-    프리야: 나디아, 두 번째 눈이 필요해요. 독립적인. 내 거 말고. 내가 틀렸다면 싣기 전에 알고 싶어요.
+    프리야: 나디아, 다른 눈으로 한 번 더 봐 줬으면 해요. 독립적으로. 내 눈 말고. 내가 틀렸다면 싣기 전에 알고 싶어요.
 
 023. NADIA: That's why I'm here. My lab studies this kind of thing. We'll look at the accounts you found. Only public information. What anyone can see.
     나디아: 그래서 내가 있는 거예요. 우리 연구소가 이런 걸 연구해요. 당신이 찾은 계정들을 볼게요. 공개 정보만요. 누구나 볼 수 있는 거.
@@ -86,8 +86,8 @@
 024. GRACE: What do you look for?
     그레이스: 뭘 보는데요?
 
-025. NADIA: Patterns. One account posting a strange sentence means nothing. People are strange. But a thousand accounts that behave the same way, at the same times, created in the same weeks, is a pattern. And patterns are hard to fake.
-    나디아: 패턴이요. 계정 하나가 이상한 문장을 올리는 건 아무 의미 없어요. 사람은 원래 이상하니까요. 근데 계정 천 개가 같은 방식으로, 같은 시간에, 같은 몇 주에 만들어져 행동하면 그건 패턴이에요. 그리고 패턴은 꾸미기 어려워요.
+025. NADIA: Patterns. One account posting a strange sentence means nothing. People are strange. But a thousand accounts that behave the same way, at the same times, created in the same weeks—that's a pattern. And patterns are hard to fake.
+    나디아: 패턴이요. 계정 하나가 이상한 문장을 올리는 건 아무 의미 없어요. 사람은 원래 이상하니까요. 근데 같은 몇 주 사이에 만들어진 계정 천 개가 같은 시간에 같은 방식으로 움직이면, 그건 패턴이에요. 그리고 패턴은 꾸미기 어려워요.
 
 026. GRACE: Wait, can I ask something? What does "inauthentic" mean? I saw it in a platform's rules.
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "비진정성"이 무슨 뜻이에요? 어떤 플랫폼 규칙에서 봤어요.
@@ -135,7 +135,7 @@
     나디아: 그러다 9월에 다 같이 펜실베이니아 선거 얘기를 올리기 시작했어요. 같은 날. 9월 6일.
 
 041. CAL: Two days before Lorna's briefing. Four days before the AI vote was supposed to happen.
-    칼: 로나 브리핑 이틀 전. AI 표결이 원래 예정됐던 날 나흘 전.
+    칼: 로나 브리핑 이틀 전. 원래 예정됐던 AI 표결 나흘 전.
 
 042. NADIA: And after the AI vote was postponed, they switched completely to Pennsylvania. Like a factory changing products.
     나디아: 그리고 AI 표결이 연기된 뒤엔 완전히 펜실베이니아로 바꿨어요. 공장이 제품을 바꾸는 것처럼.
@@ -159,22 +159,22 @@
     그레이스: 선거 자체를요?
 
 049. NADIA: "Why vote? It's all fixed." "Both of them are bought." "My vote won't count anyway." Variations of that. Thousands.
-    나디아: "투표해서 뭐 해? 다 짜고 치는 건데." "둘 다 매수당했어." "어차피 내 표는 안 세질 거야." 그런 식의 변형들. 수천 개.
+    나디아: "투표해서 뭐 해? 다 짜고 치는 건데." "둘 다 매수당했어." "어차피 내 한 표는 의미도 없어." 그런 식의 변형들. 수천 개.
 
 050. CAL: Why would someone who supports Corwin pay for accounts that attack Corwin?
     칼: 코윈을 지지하는 사람이 왜 코윈을 공격하는 계정에 돈을 내요?
 
 051. NADIA: Maybe they don't support Corwin. Maybe they support chaos. If people are angry at both sides, and they believe their vote won't count, many of them stay home. Who stays home matters more than who's angry.
-    나디아: 어쩌면 코윈을 지지하는 게 아닐 수도 있어요. 혼란을 지지하는 거죠. 사람들이 양쪽 다한테 화가 나고 자기 표가 안 세질 거라고 믿으면, 상당수가 집에 있어요. 누가 화났느냐보다 누가 집에 있느냐가 더 중요해요.
+    나디아: 어쩌면 코윈을 지지하는 게 아닐 수도 있어요. 혼란을 지지하는 거죠. 사람들이 양쪽 다한테 화가 나고 자기 표가 의미 없다고 믿으면, 상당수는 그냥 집에 있어요. 누가 화났느냐보다 누가 집에 있느냐가 더 중요해요.
 
 052. GRACE: So the goal isn't to make you vote for someone. It's to make you not vote.
-    그레이스: 그러니까 목표는 누구한테 투표하게 하는 게 아니라. 투표를 안 하게 하는 거네요.
+    그레이스: 그러니까 목표는 누구한테 투표하게 하는 게 아니라, 투표를 안 하게 하는 거네요.
 
 053. NADIA: For some people. In some places. That's my guess. And it's only a guess. The data shows what they post. Not why.
     나디아: 어떤 사람들한텐. 어떤 곳에선. 그게 내 짐작이에요. 그리고 짐작일 뿐이고요. 데이터는 뭘 올리는지 보여 줘요. 왜인지는 아니고.
 
 054. GWEN: Thank you. That's the line. We write what they post. We don't write why. Not until someone who knows tells us.
-    그웬: 고마워요. 그게 선이에요. 뭘 올리는지는 써요. 왜인지는 안 써요. 아는 사람이 말해 줄 때까진.
+    그웬: 고마워요. 그게 우리가 지킬 선이에요. 뭘 올리는지는 써요. 왜인지는 안 써요. 아는 사람이 말해 줄 때까진.
 
 055. TEO: Can I say one thing? From the other screen?
     테오: 하나만 말해도 돼요? 다른 화면에서?
@@ -192,7 +192,7 @@
     테오: 공개 웹사이트. 교회 명부. 회사 페이지. 옛날 졸업 앨범. 아무도 지키지 않는 웃는 얼굴이 있는 곳이면 어디든.
 
 060. JORDAN: I found one. Through a public image search. The profile is "Renee, Proud PA Nurse." Her photo is the same as a photo in the online directory of a church in Scranton. The real woman's name is Renata Pawlak. She's a nurse.
-    조던: 하나 찾았어요. 공개 이미지 검색으로. 프로필은 "르네, 자랑스러운 펜실베이니아 간호사." 사진이 스크랜턴의 한 교회 온라인 명부에 있는 사진이랑 같아요. 진짜 여자 이름은 레나타 파블락이에요. 간호사고요.
+    조던: 하나 찾았어요. 공개 이미지 검색으로. 프로필은 "르네, 자랑스러운 펜실베이니아 간호사." 사진이 스크랜턴의 한 교회 온라인 명부에 있는 사진이랑 같아요. 실제 그 여성 이름은 레나타 파블락이에요. 간호사고요.
 
 061. ROSA: Call her. Gently. Like Delia.
     로사: 전화해. 부드럽게. 델리아처럼.
@@ -210,7 +210,7 @@
     레나타: 난 소셜 미디어 안 해요. 딸이 하라고 하는데. 한 번도 안 했어요. 뭐라고 올려요?
 
 066. JORDAN: Angry things. About both candidates. And about voting. That it doesn't matter.
-    조던: 화난 것들이요. 두 후보 다에 대해. 그리고 투표에 대해. 상관없다고.
+    조던: 화난 글들이요. 두 후보 다에 대해. 그리고 투표에 대해. 투표해 봐야 소용없다고.
 
 067. RENATA: That's the opposite of me. I've voted in every election since 1984. I drive my neighbor to the polls. She's ninety-one.
     레나타: 나랑 정반대네요. 1984년부터 모든 선거에서 투표했어요. 이웃을 투표소까지 태워다 줘요. 아흔한 살이에요.
@@ -252,7 +252,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그웬, 우리가 직접 계정들 신고하면 안 돼요? 만 개 전부?
 
 080. GWEN: Because we're reporters, not the platform's police. If we start reporting accounts, we become part of the fight. We ask the platforms questions. "Do you know about this network? What will you do?" They answer. Or they don't. Readers see.
-    그웬: 우린 기자지 플랫폼 경찰이 아니니까요. 우리가 계정을 신고하기 시작하면 싸움의 일부가 돼요. 플랫폼한테 질문을 하는 거죠. "이 네트워크 알고 있나? 뭘 할 건가?" 답하든지. 안 하든지. 독자는 보죠.
+    그웬: 우린 기자지 플랫폼 경찰이 아니니까요. 우리가 계정을 신고하기 시작하면 싸움의 일부가 돼요. 플랫폼한테 질문을 하는 거죠. "이 네트워크 알고 있나? 뭘 할 건가?" 그쪽은 답하든지 안 하든지 하겠죠. 독자는 그걸 보는 거고요.
 
 081. GRACE: Like Rosa said. We don't work for anyone.
     그레이스: 로사 말처럼요. 우린 누구를 위해서도 일하지 않는다.
@@ -266,8 +266,8 @@
 084. ROSA: Show us.
     로사: 보여 줘.
 
-085. PRIYA: This is a clock. Twenty-four hours. Each dot is one post from the network. All the posts from the last thirty days. Put on one day.
-    프리야: 이건 시계예요. 24시간. 점 하나가 네트워크 게시물 하나예요. 지난 30일 동안의 게시물 전부. 하루 위에 올려놓은 거예요.
+085. PRIYA: This is a clock. Twenty-four hours. Each dot is one post from the network. All the posts from the last thirty days. Laid over a single day.
+    프리야: 이건 시계예요. 24시간. 점 하나가 네트워크 게시물 하나예요. 지난 30일 동안의 게시물 전부. 하루 시계 위에 겹쳐 놓은 거예요.
 
 086. GRACE: Most of the dots are on one side.
     그레이스: 점이 대부분 한쪽에 몰려 있어요.
@@ -330,7 +330,7 @@
     로사: 어디를 봐?
 
 106. DEZ: Priya. Last year, after the spyware story, didn't someone write to you? From the Balkans? A person who used to work at a "content company"? You said it was too vague.
-    데즈: 프리야. 작년에 스파이웨어 기사 뒤에 누가 너한테 편지 안 했어? 발칸에서? "콘텐츠 회사"에서 일했었다는 사람? 너무 막연하다고 했잖아.
+    데즈: 프리야. 작년에 스파이웨어 기사 나간 뒤에 누가 너한테 편지 보내지 않았어? 발칸에서? "콘텐츠 회사"에서 일했었다는 사람? 너무 막연하다고 했잖아.
 
 107. PRIYA: Vesna. From Skopje. She wrote in November. She said she worked at a company that wrote political posts for foreign clients. In English. She said, "If you ever need someone who knows how it works, write to me." I didn't. It didn't fit any story.
     프리야: 베스나요. 스코페에서요. 11월에 편지했어요. 외국 고객을 위해 정치 게시물을 쓰는 회사에서 일했대요. 영어로. "어떻게 돌아가는지 아는 사람이 필요하면 편지해요"라고 했어요. 안 했죠. 어느 기사에도 안 맞았으니까.
@@ -345,7 +345,7 @@
     그웬: 신중하게. 편지 한 통. 우리가 누군지. 뭘 묻는지. 거절해도 된다는 것. 그리고 리지라인 얘기는 하지 마요. 랜턴 얘기도. 우리가 생각하는 걸 말하지 마요. 그 사람이 아는 걸 말하게 해요.
 
 111. CAL: Like Imani. Show her the page, ask her what she sees.
-    칼: 이마니처럼. 장을 보여 주고, 뭐가 보이는지 묻고.
+    칼: 이마니처럼. 페이지를 보여 주고, 뭐가 보이는지 묻고.
 
 112. GWEN: Exactly. If you tell someone the answer, they'll give it back to you. Even if it's wrong.
     그웬: 바로 그거예요. 누구한테 답을 알려 주면 그 답을 돌려줄 거예요. 틀린 답이어도요.
@@ -369,7 +369,7 @@
     조던: 없어졌어요. 파블락 부인 딸이 신고하고 20분 뒤에.
 
 119. GRACE: One down.
-    그레이스: 하나 없앴네요.
+    그레이스: 하나 처리됐네요.
 
 120. PRIYA: Nine thousand five hundred and ninety-nine to go.
     프리야: 9,599개 남았네요.
@@ -378,7 +378,7 @@
     미세스 오: 프리야. 점심시간을 찾았네. 일 잘했다.
 
 122. PRIYA: You found it, Mrs. Oh. You said "Lunch" before I did.
-    프리야: 미세스 오가 찾으셨잖아요. 나보다 먼저 "점심"이라고 하셨잖아요.
+    프리야: 미세스 오가 찾으셨잖아요. 저보다 먼저 "점심"이라고 하셨잖아요.
 
 123. MRS. OH: Because I've run a business for forty-three years. Every business has a lunch break. Even a bad business. Especially a bad business. People who do bad work get very hungry.
     미세스 오: 43년 동안 가게를 했으니까. 모든 가게엔 점심시간이 있어. 나쁜 가게도. 나쁜 가게는 특히 더. 나쁜 일 하는 사람들은 아주 배가 고프거든.
@@ -417,9 +417,9 @@
     로사: 11월 14일.
 
 135. GRACE: That's after the election.
-    그레이스: 선거 끝나고잖아요.
+    그레이스: 선거 끝난 뒤잖아요.
 
-136. ROSA: It's the first appointment they had.
+136. ROSA: It was the first appointment they had.
     로사: 그게 제일 빠른 예약이었어.
 
 137. MRS. OH: Liar.

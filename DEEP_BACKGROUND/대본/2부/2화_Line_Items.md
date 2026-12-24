@@ -198,7 +198,7 @@
     로사: 뇌물은 아니야. 전사자 자녀 장학금은 실제로 있고, 좋은 거야. 중요한 건 그 앞에 나온 말이지. "우리한테 맡겨요. 신문 말고." 그다음에 폴더.
 
 062. DENISE: That's what I thought, too. It felt like a trade. My children's college for my silence. Nobody said it. But I'm an Army wife. I know what it sounds like when nobody says something.
-    드니스: 나도 그렇게 생각했어요. 거래처럼 느껴졌어요. 내 아이들 대학이랑 내 침묵을요. 아무도 말은 안 했어요. 하지만 난 군인 아내예요. 아무도 말하지 않을 때 그게 어떻게 들리는지 알아요.
+    드니스: 나도 그렇게 생각했어요. 거래처럼 느껴졌어요. 내 침묵이랑 아이들 대학을 맞바꾸는 거요. 아무도 말은 안 했어요. 하지만 난 군인 아내예요. 아무도 말하지 않을 때 그게 어떻게 들리는지 알아요.
 
 063. CAL: What did you tell him?
     칼: 뭐라고 하셨어요?
@@ -261,7 +261,7 @@
     드니스: 방금 "의혹"이라고 안 해 줘서 고마워요.
 
 083. ROSA: That part isn't alleged. That part is a public record.
-    로사: 그 부분은 의혹이 아니에요. 그 부분은 공개기록이에요.
+    로사: 그 부분은 의혹이 아니에요. 그 부분은 공개 기록이에요.
 
 084. ELI: Hey, Rosa? Sorry. Can I leave early today? Something came up with my brother. I'll finish the plate photos from home tonight.
     일라이: 로사? 미안. 오늘 일찍 가도 돼? 형한테 일이 좀 생겨서. 방탄판 사진은 오늘 밤 집에서 마무리할게.
@@ -276,7 +276,7 @@
     로사: 일라이. 가기 전에 사진은 업무용 노트북에서 빼. 여기 있는 보안 컴퓨터를 써. 방탄판에 관한 건 아무것도 이 방 밖으로 안 나가.
 
 088. ELI: Right. Of course. Sorry. Long day.
-    일라이: 그렇지. 당연하지. 미안. 긴 하루라서.
+    일라이: 그렇지. 당연하지. 미안. 오늘 정신이 없어서.
 
 089. GRACE: Is he okay? He seemed really distracted this week.
     그레이스: 일라이 괜찮아요? 이번 주에 엄청 정신없어 보이던데요.
@@ -315,7 +315,7 @@
     그레이스: 이름을 쓸 수도 있고, 이름 없이 묘사할 수도 있고, 아니면 말씀해 주신 걸 다른 증거를 찾는 데만 쓰고 케일라 얘기는 전혀 안 할 수도 있어요. 선택하세요. 아무 말 하기 전에요.
 
 101. KAYLA: Without my name. Please. I want to stay in the Army. I like the Army. I just don't like my plate.
-    케일라: 이름 없이요. 제발요. 군에 계속 있고 싶어요. 군이 좋아요. 그냥 내 방탄판이 싫을 뿐이에요.
+    케일라: 이름 없이요. 제발요. 군에 계속 있고 싶어요. 군이 좋아요. 그냥 제 방탄판이 싫을 뿐이에요.
 
 102. GRACE: Okay. On background. We won't use your name, your unit, or your base. We'll say "a soldier stationed in Europe." Is that okay?
     그레이스: 알겠어요. 온 백그라운드로요. 이름, 부대, 기지는 안 쓸게요. "유럽 주둔 병사"라고 할게요. 괜찮아요?
@@ -360,7 +360,7 @@
     데즈: 맞아. 그 메모는 군인들을 적으로부터 보호하는 게 아니야. 누군가를 군인들로부터 보호하는 거지.
 
 116. KAYLA: After the memo, half the photos on the forum were deleted. People got scared. I didn't delete mine. My mom told me not to.
-    케일라: 메모가 나온 뒤에 게시판 사진 절반이 지워졌어요. 다들 겁먹었어요. 난 안 지웠어요. 엄마가 지우지 말래서요.
+    케일라: 메모가 나온 뒤에 게시판 사진 절반이 지워졌어요. 다들 겁먹었어요. 전 안 지웠어요. 엄마가 지우지 말래서요.
 
 117. GRACE: Your mom sounds smart.
     그레이스: 어머님이 현명하시네요.

@@ -33,7 +33,7 @@
     그레인저: 실례합니다. 죄송해요. 여기가 오스 워시 앤 폴드인가요?
 
 007. MRS. OH: It says so on the window. In big letters. You want wash?
-    미세스 오: 창문에 큰 글씨로 써 있잖아. 빨래하게?
+    미세스 오: 창문에 큰 글씨로 쓰여 있잖아. 빨래 맡기게?
 
 008. MR. GRANGER: No, ma'am. I'm looking for Mr. Brandt. Eli Brandt.
     그레인저: 아니요. 브랜트 씨를 찾고 있어요. 일라이 브랜트.
@@ -48,7 +48,7 @@
     일라이: 누구세요?
 
 012. MR. GRANGER: Tom Granger. I work for the company that holds your brother's account now. Your brother's new creditor sends his regards.
-    그레인저: 톰 그레인저입니다. 지금 형님 계좌를 갖고 있는 회사에서 일해요. 형님의 새 채권자께서 안부 전하십니다.
+    그레인저: 톰 그레인저입니다. 지금 형님 채권을 갖고 있는 회사에서 일해요. 형님의 새 채권자께서 안부 전하십니다.
 
 013. MRS. OH: Eli. Upstairs. Now.
     미세스 오: 일라이. 위로. 지금.
@@ -63,7 +63,7 @@
     그레인저: 브랜트 씨. 잠깐 시간 되세요? 일거리가 하나 있어요. 작은 거. 텍사스에.
 
 017. ELI: Before you say anything else, you should know I'm recording this. On my phone. It's on the table. Washington is a one-party consent city. I'm the one party.
-    일라이: 더 말하기 전에 알아 두세요. 저 이거 녹음하고 있어요. 휴대폰으로. 테이블 위에 있어요. 워싱턴은 한쪽 동의 도시예요. 제가 그 한쪽이고요.
+    일라이: 더 말하기 전에 알아 두세요. 저 이거 녹음하고 있어요. 휴대폰으로. 테이블 위에 있어요. 워싱턴은 대화 당사자 한쪽만 동의하면 녹음할 수 있는 곳이에요. 제가 그 한쪽이고요.
 
 018. MR. GRANGER: Ha. Good for you. Record whatever you like. I'm just a man talking about a debt.
     그레인저: 하. 잘하셨네요. 마음대로 녹음하세요. 전 그냥 빚 얘기 하는 사람이에요.
@@ -162,13 +162,13 @@
     일라이: 해리엇. 핼버슨이라고 했어요. 소리 내서요. 그러고는 "이름 말한 거 잊으라"고 했어요.
 
 050. HARRIET: That's called a slip of the tongue, Eli. And in my business, a slip of the tongue on a recording is worth more than a signed confession.
-    해리엇: 그걸 말실수라고 해요, 일라이. 그리고 내 업계에선 녹음된 말실수가 서명한 자백서보다 더 값어치가 있어요.
+    해리엇: 그걸 말실수라고 해요, 일라이. 그리고 제 업계에선 녹음된 말실수가 서명한 자백서보다 더 값어치가 있어요.
 
 051. ELI: And he asked about Grace. He wants to know if she's ours. By Tuesday.
     일라이: 그리고 그레이스에 대해 물었어요. 우리 사람인지 알고 싶대요. 화요일까지요.
 
 052. HARRIET: Then you need to call Rosa. Right after me. That's not FBI business. That's a person's safety.
-    해리엇: 그럼 로사한테 전화해야 해요. 나 다음에 바로요. 그건 FBI 일이 아니에요. 한 사람의 안전 문제예요.
+    해리엇: 그럼 로사한테 전화해야 해요. 저랑 통화 끝나면 바로요. 그건 FBI 일이 아니에요. 한 사람의 안전 문제예요.
 
 053. ELI: I'm not allowed to work on the story.
     일라이: 저 기사 일에 관여하면 안 되잖아요.
@@ -195,7 +195,7 @@
     로렌: 멈춰요. 거기.
 
 061. LAUREN: Mr. Brandt, do you understand what you just gave me? A man connected to your brother's debt, on tape, names Halvorsen as the client behind a debt that's being used to pressure you. Again.
-    로렌: 브랜트 씨, 방금 나한테 뭘 준 건지 알아요? 형님 빚과 연결된 남자가 녹음으로, 당신을 압박하는 데 쓰이는 그 빚 뒤의 고객으로 핼버슨을 지목했어요. 또다시.
+    로렌: 브랜트 씨, 방금 저한테 뭘 준 건지 알아요? 형님 빚과 연결된 남자가 녹음으로, 당신을 압박하는 데 쓰이는 그 빚 뒤의 고객으로 핼버슨을 지목했어요. 또다시.
 
 062. ELI: I didn't do anything. I just sat there.
     일라이: 아무것도 안 했어요. 그냥 앉아 있었어요.
@@ -222,7 +222,7 @@
     해리엇: 그럼 아는 게 아니라 짐작하는 거죠. "모른다"는 사실이에요.
 
 070. LAUREN: And Mr. Brandt. One more thing. I can't tell The Basement what to do with what they know. And they can't tell me. But you can tell your former boss that a man asked about her reporter.
-    로렌: 그리고 브랜트 씨. 하나 더요. 난 베이스먼트가 아는 걸 어떻게 하라고 말할 수 없어요. 그쪽도 나한테 그럴 수 없고요. 하지만 당신은 전 상사한테 어떤 남자가 그쪽 기자에 대해 물었다고 말할 수 있어요.
+    로렌: 그리고 브랜트 씨. 하나 더요. 전 베이스먼트가 아는 걸 어떻게 하라고 말할 수 없어요. 그쪽도 저한테 그럴 수 없고요. 하지만 당신은 전 상사한테 어떤 남자가 그쪽 기자에 대해 물었다고 말할 수 있어요.
 
 071. ELI: Harriet already told me to.
     일라이: 해리엇이 벌써 그러라고 했어요.
@@ -237,7 +237,7 @@
     로렌: 아니요. 그 사람 거예요. 검사랑 얘기하기 전까진 음성 자체는 공개하지 말아 달라고 부탁은 하겠지만. 막을 순 없어요. 막을 수 있는 척도 안 할 거고요.
 
 075. GWEN: That's honest. Thank you.
-    그웬: 정직하네요. 고마워요.
+    그웬: 솔직하시네요. 고마워요.
 
 076. ELI: I want to give it to Rosa.
     일라이: 로사한테 주고 싶어요.
@@ -351,7 +351,7 @@
     일라이: 시작이네. 고마워, 칼.
 
 113. CAL: Don't thank me. Earn it back.
-    칼: 고마워하지 마. 다시 얻어 내.
+    칼: 고마워하지 마. 신뢰는 다시 얻어 내.
 
 114. ELI: That's what I'm trying to do.
     일라이: 그러려고 하는 중이야.
@@ -377,7 +377,7 @@
 121. CAL: Tuesday noon is when Granger wants his answer.
     칼: 화요일 정오가 그레인저가 답을 원하는 시간이야.
 
-122. ROSA: And Eli's answer will be "I don't know." That buys us a little time. Not much. Thursday is Thanksgiving. Nobody in a small town makes trouble on Thanksgiving week.
+122. ROSA: And Eli's answer will be "I don't know." That buys us a little time. Not much. Thursday is Thanksgiving. Nobody in a small town makes trouble during Thanksgiving week.
     로사: 그리고 일라이 답은 "모른다"일 거고. 그럼 시간을 조금 벌어. 많진 않지만. 목요일이 추수감사절이야. 작은 동네에선 추수감사절 주간에 말썽 일으키는 사람이 없어.
 
 123. CAL: You don't know that.
@@ -393,7 +393,7 @@
     칼: 그레이스. 잘 들어. 5분 얘기할 수 있어?
 
 127. GRACE: The bus station is empty. Even the man on the bench went home for the holiday. Go.
-    그레이스: 버스 터미널 텅 비었어요. 벤치의 그 남자도 명절이라 집에 갔나 봐요. 해요.
+    그레이스: 버스 터미널 텅 비었어요. 벤치의 그 남자도 명절이라 집에 갔나 봐요. 말해요.
 
 128. CAL: People in town are talking about a Korean woman from Washington who's a friend of the pastor. Halvorsen's people heard. They asked Eli to confirm it's you. By Tuesday noon.
     칼: 동네 사람들이 목사님 친구라는 워싱턴 출신 한국 여자 얘기를 하고 있어. 핼버슨 쪽에서 들었고. 일라이한테 너인지 확인해 달래. 화요일 정오까지.
@@ -423,7 +423,7 @@
     칼: 난 성가신 아빠고, 성가신 아빠는 "당장 집에 와"라고 한다고 생각해.
 
 137. GRACE: The August box. Rubén's intake form. If it says "Field match — VF" and "Prior record: none found," then we have a U.S. citizen, on paper, matched to nobody. That's the sentence the whole story needs.
-    그레이스: 8월 상자요. 루벤 입소 서류요. 거기 "현장 일치 — VF"랑 "이전 기록: 없음"이 있으면, 서류상으로 아무와도 일치하지 않는 미국 시민이 생기는 거예요. 기사 전체에 필요한 문장이 그거예요.
+    그레이스: 8월 상자요. 루벤 입소 서류요. 거기 "현장 일치 — VF"랑 "이전 기록: 없음"이 있으면, 서류상 아무와도 일치하지 않는데 '일치' 판정을 받은 미국 시민이 나오는 거예요. 기사 전체에 필요한 문장이 그거예요.
 
 138. CAL: We have Rubén's release paper. "Biometric match — resolved."
     칼: 루벤 석방 서류는 있잖아. "생체 인식 일치 — 해결됨."
@@ -434,7 +434,7 @@
 140. CAL: Grace.
     칼: 그레이스.
 
-141. GRACE: Monday and Tuesday. Two more days. I'll walk out Tuesday at four with Yolanda, like always. Wednesday morning, I don't come back. Nobody will notice on Thanksgiving week.
+141. GRACE: Monday and Tuesday. Two more days. I'll walk out Tuesday at four with Yolanda, like always. Wednesday morning, I don't come back. Nobody will notice during Thanksgiving week.
     그레이스: 월요일이랑 화요일. 이틀만 더요. 화요일 4시에 늘 그렇듯 욜란다랑 같이 나올게요. 수요일 아침엔 안 돌아가고요. 추수감사절 주간엔 아무도 눈치 못 챌 거예요.
 
 142. CAL: And if something feels wrong on Monday?

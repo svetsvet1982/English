@@ -75,13 +75,13 @@
     칼: 세탁소 위.
 
 021. VERA: You're above a laundromat. I know. I noticed. That's one of the reasons I chose you. You started where we started. You went the other way.
-    베라: 당신들은 빨래방 위에 있죠. 알아요. 알아챘어요. 그게 당신을 고른 이유 중 하나예요. 우리가 시작한 데서 시작해서. 반대 방향으로 갔으니까요.
+    베라: 당신들은 빨래방 위에 있죠. 알아요. 알아챘어요. 그게 당신들을 고른 이유 중 하나예요. 우리가 시작한 데서 시작해서. 반대 방향으로 갔으니까요.
 
 022. GWEN: Ms. Ainsley. What did you do before? Before the company?
     그웬: 에인슬리 씨. 그 전엔 뭘 하셨어요? 회사 전에요?
 
 023. VERA: CIA. An analyst. Sixteen years. 1990 to 2006. I read things. I wrote short reports for people who didn't have time to read things. My job was to tell powerful people the truth, even when they didn't want it.
-    베라: CIA요. 분석관. 16년. 1990년부터 2006년까지. 뭔가를 읽었어요. 읽을 시간이 없는 사람들을 위해 짧은 보고서를 썼고요. 내 일은 권력자들한테 진실을 말하는 거였어요. 듣고 싶어 하지 않을 때도.
+    베라: CIA요. 분석관. 16년. 1990년부터 2006년까지. 이것저것 읽었어요. 읽을 시간이 없는 사람들을 위해 짧은 보고서를 썼고요. 내 일은 권력자들한테 진실을 말하는 거였어요. 듣고 싶어 하지 않을 때도.
 
 024. CAL: And Victor?
     칼: 그럼 빅터는요?
@@ -99,7 +99,7 @@
     그웬: 그리고 그다음엔요?
 
 029. VERA: And then a client asked us to find the truth about a journalist. Not to report it. To use it. To find her problem. Her money. Her marriage. Her mistakes. And make her stop.
-    베라: 그러다 한 고객이 어떤 기자에 대한 진실을 찾아 달라고 했어요. 보고하려는 게 아니라. 쓰려고. 그 사람 약점을 찾으려고. 돈. 결혼. 실수. 그리고 그 사람을 멈추게 하려고.
+    베라: 그러다 한 고객이 어떤 기자에 대한 진실을 찾아 달라고 했어요. 보도하려는 게 아니라. 이용하려고. 그 사람 약점을 찾으려고. 돈. 결혼. 실수. 그리고 그 사람을 멈추게 하려고.
 
 030. CAL: Rosa's friend. In Florida. The sugar company.
     칼: 로사 친구. 플로리다. 설탕 회사.
@@ -150,7 +150,7 @@
     베라: 2024년에요. 빅터한테 지쳤다고 했어요. 지분은 그대로 뒀어요. 이사회 자리도요. 1년에 회의 네 번 참석했어요. 그게 떠나는 거라고 나 자신한테 말했죠. 아니었어요. 더 좋은 의자에서 지켜본 거였죠.
 
 046. GWEN: You were a minority owner. And a board member.
-    그웬: 소수 지분 보유자였네요. 그리고 이사회 구성원이고요.
+    그웬: 소수 지분 보유자였네요. 그리고 이사였고요.
 
 047. VERA: Twenty percent. Victor owns sixty. Two investors own the rest. People you'd recognize. People who go to good parties.
     베라: 20퍼센트요. 빅터가 60. 투자자 둘이 나머지. 알 만한 사람들이에요. 좋은 파티에 가는 사람들.
@@ -177,7 +177,7 @@
     칼: 펜윅은 리허설이었다.
 
 055. VERA: That same night, I sent you my first text. From a phone I'd bought that afternoon. I didn't know what else to do. I couldn't say more. I was afraid of what "resolved" meant.
-    베라: 바로 그날 밤 당신한테 첫 문자를 보냈어요. 그날 오후에 산 폰으로. 달리 뭘 해야 할지 몰랐어요. 더는 말 못 했어요. "해결됐다"가 무슨 뜻인지 무서웠으니까요.
+    베라: 바로 그날 밤 당신한테 첫 문자를 보냈어요. 그날 오후에 산 폰으로. 달리 뭘 해야 할지 몰랐어요. 더는 말 못 했어요. "해결됐다"가 무슨 뜻일지 두려웠으니까요.
 
 056. GWEN: What did it mean?
     그웬: 무슨 뜻이었어요?
@@ -201,7 +201,7 @@
     칼: "입 열 사람도 없다."
 
 063. VERA: I resigned from the board the next morning. I sold my shares back to Victor. He paid very well. He said, "Vera, you'll be bored without us." I said, "That's the point."
-    베라: 다음 날 아침 이사회에서 사임했어요. 지분은 빅터한테 되팔았고요. 아주 잘 쳐줬어요. "베라, 우리 없으면 지루할 거야"라고 하더군요. 내가 "그게 요점이야"라고 했어요.
+    베라: 다음 날 아침 이사회에서 사임했어요. 지분은 빅터한테 되팔았고요. 아주 잘 쳐줬어요. "베라, 우리 없으면 지루할 거야"라고 하더군요. 내가 "바로 그거야"라고 했죠.
 
 064. GWEN: And you signed something. When you sold.
     그웬: 그리고 뭔가에 서명하셨겠죠. 팔 때.
@@ -234,7 +234,7 @@
     베라: 다음에요. 오늘 아침엔 충분히 말했어요. 그리고 당신들은 아직 규칙을 안 줬잖아요. 서면으로.
 
 074. GWEN: Saturday? Wherever you choose.
-    그웬: 토요일? 원하시는 곳 어디든.
+    그웬: 토요일 어때요? 장소는 원하시는 대로요.
 
 075. VERA: I'll text Cal. No name. No period. Like always.
     베라: 칼한테 문자할게요. 이름 없이. 마침표 없이. 늘 그랬듯이.
@@ -279,7 +279,7 @@
     미세스 오: 밥 먼저. 진실은 그다음. 둘 다 안개 속에 몇 시간은 있었던 얼굴이네.
 
 089. CAL: Two hours.
-    칼: 두 시간요.
+    칼: 두 시간이요.
 
 090. MRS. OH: Then eat two bowls.
     미세스 오: 그럼 두 그릇 먹어.
@@ -312,7 +312,7 @@
     칼: 우리를 고른 이유가 자기들이 시작한 데서 우리도 시작했기 때문이래. 빨래방 위. 그리고 우린 반대 방향으로 갔고.
 
 100. MRS. OH: Of course they went the wrong way. Steam makes people crazy. Too much steam. My laundromat has good air. I open the windows.
-    미세스 오: 당연히 그쪽이 잘못된 방향으로 갔지. 김이 사람을 미치게 해. 김이 너무 많아. 내 빨래방은 공기가 좋아. 창문을 여니까.
+    미세스 오: 당연히 그 사람들은 잘못된 방향으로 갔지. 김이 사람을 미치게 해. 김이 너무 많아. 내 빨래방은 공기가 좋아. 창문을 여니까.
 
 101. DEZ: What did she say about Fenwick?
     데즈: 펜윅에 대해선 뭐래?
@@ -330,13 +330,13 @@
     데즈: 알았어. 그럼 기다릴게.
 
 106. GRACE: Cal. Is she telling the truth?
-    그레이스: 칼. 그 사람 사실을 말하고 있어요?
+    그레이스: 칼. 그 사람 말, 사실이에요?
 
 107. CAL: She told us the worst thing she ever did first. Before anything else. Liars don't usually start there.
     칼: 자기가 한 최악의 일을 제일 먼저 말했어. 다른 무엇보다 먼저. 거짓말쟁이는 보통 거기서 시작하지 않아.
 
 108. GWEN: Or very good liars do. To make you trust them.
-    그웬: 아니면 아주 능숙한 거짓말쟁이는 그래요. 믿게 하려고.
+    그웬: 아니면 아주 노련한 거짓말쟁이라 거기서 시작하거나요. 믿게 하려고.
 
 109. CAL: You think she's lying?
     칼: 그 사람이 거짓말한다고 생각해요?
@@ -381,7 +381,7 @@
     미세스 오: 이 지역 세탁소는 다 알아. 협회가 있어. 1년에 한 번 모여. 세제값 불평하지.
 
 123. GWEN: One fact checked. Many to go.
-    그웬: 사실 하나 확인. 갈 길이 멀어요.
+    그웬: 사실 하나 확인. 아직 갈 길이 멀어요.
 
 124. ROSA: Is that galbi I smell? From the street?
     로사: 이거 갈비 냄새야? 길에서부터?
@@ -402,13 +402,13 @@
     미세스 오: 걔가 그렇게 말했어?
 
 130. LUPE: Every day.
-    루페: 매일요.
+    루페: 매일이요.
 
 131. MRS. OH: Sit. Downstairs. On the folding table. Galbi. Six hours. Started at noon.
     미세스 오: 앉아. 아래층에서. 접이식 탁자에. 갈비. 여섯 시간. 정오에 시작했어.
 
 132. ROSA: Mrs. Oh. Thank you. For the aspirin. In your apron.
-    로사: 미세스 오. 고마워요. 앞치마의 아스피린.
+    로사: 미세스 오. 고마워요. 앞치마에 넣어 두신 아스피린.
 
 133. MRS. OH: Don't thank me. Eat.
     미세스 오: 고마워하지 마. 먹어.

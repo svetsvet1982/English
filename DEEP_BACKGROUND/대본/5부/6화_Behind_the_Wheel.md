@@ -65,7 +65,7 @@
 017. GWEN: If you truly don't know, usually no. But the moment you suspect, and you drive anyway, a prosecutor can say you knew enough. That's the line, Dez. Not what you know. What you suspect.
     그웬: 정말 모른다면 대개는 아니에요. 하지만 의심하는 순간, 그래도 몰고 가면, 검사는 충분히 알았다고 말할 수 있어요. 그게 선이에요, 데즈. 아는 게 아니라. 의심하는 거.
 
-018. GRACE: Wait, can I ask something? I know Grace isn't supposed to be here. Sorry. Priya and I were on the stairs. What's the word for that? Being part of a crime without doing it yourself?
+018. GRACE: Wait, can I ask something? I know I'm not supposed to be here. Sorry. Priya and I were on the stairs. What's the word for that? Being part of a crime without doing it yourself?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 제가 여기 있으면 안 되는 거 알아요. 죄송해요. 프리야랑 계단에 있었어요. 그런 걸 뭐라고 해요? 직접 하진 않았는데 범죄의 일부가 되는 거요?
 
 019. ROSA: Grace.
@@ -78,7 +78,7 @@
     프리야: 죄송해요. 가요.
 
 022. ROSA: Complicit. That's my red line, Dez. You never drive anything you have a reason to believe is illegal. Not once. Not for one mile. Not for the best story of the year.
-    로사: 공모. 그게 내 레드 라인이야, 데즈. 불법이라고 믿을 이유가 있는 건 절대 몰지 마. 한 번도. 1마일도. 올해 최고의 기사를 위해서라도.
+    로사: 공모. 그게 내 레드 라인이야, 데즈. 불법이라고 믿을 이유가 있는 건 절대 몰지 마. 한 번도. 1마일도. 올해 최고의 기사가 걸려 있어도 안 돼.
 
 023. DEZ: Agreed.
     데즈: 동의해.
@@ -87,7 +87,7 @@
     로사: 그럼 이 일을 어떻게 해? 트럭엔 상자가 가득해. 안을 볼 수가 없잖아.
 
 025. DEZ: Like every honest driver in America. You pick up a sealed trailer with paperwork. You don't open it. You're not allowed to open it. You drive it where the paper says. You watch the dispatcher. You watch the schedule. You watch the lanes.
-    데즈: 미국의 모든 정직한 운전사처럼. 서류랑 같이 봉인된 트레일러를 받아. 안 열어. 열면 안 돼. 서류에 적힌 데로 몰고 가. 배차 담당을 지켜봐. 근무표를 지켜보고. 차선을 지켜보고.
+    데즈: 미국의 모든 정직한 운전사처럼. 서류랑 같이 봉인된 트레일러를 받아. 안 열어. 열면 안 돼. 서류에 적힌 대로 몰고 가. 배차 담당을 지켜봐. 근무표를 지켜보고. 차선을 지켜보고.
 
 026. CAL: And if someone gives you a reason to suspect?
     칼: 그런데 누가 의심할 이유를 주면?
@@ -99,7 +99,7 @@
     로사: 그럼 경찰엔 전화 안 하고?
 
 029. DEZ: If I know there's something in that trailer that will hurt people, that day, I call the police. From the parking lot. Rule from Houston. "A specific, imminent threat to a person." That's not journalism. That's being a person.
-    데즈: 그 트레일러 안에 그날 사람을 다치게 할 뭔가가 있다는 걸 알면, 경찰에 전화해. 주차장에서. 휴스턴의 규칙. "특정인에 대한 구체적이고 임박한 위협." 그건 저널리즘이 아니야. 사람으로서 하는 거지.
+    데즈: 그 트레일러 안에 그날 사람을 다치게 할 뭔가가 있다는 걸 알면, 경찰에 전화해. 주차장에서. 휴스턴의 규칙. "특정인에 대한 구체적이고 임박한 위협." 그건 저널리즘이 아니야. 사람으로서 당연한 도리지.
 
 030. ROSA: You were listening.
     로사: 듣고 있었구나.
@@ -111,7 +111,7 @@
     칼: 하나 더 있어. 큰 거. 핼버슨 쪽은 네 얼굴을 알아, 데즈. 카일이 오하이오에서 3주 동안 널 봤어. 9월엔 뉴욕 호텔 로비에서 너랑 6미터 떨어져 서 있었고.
 
 033. DEZ: Kyle saw a bald man behind a newspaper. He didn't look at me twice.
-    데즈: 카일은 신문 뒤의 대머리 남자를 본 거야. 두 번 쳐다보지도 않았어.
+    데즈: 카일은 신문 뒤에 있던 대머리 남자를 본 거야. 두 번 쳐다보지도 않았어.
 
 034. CAL: And if Tri-Coast is Halvorsen's client? If they send your picture to Arlington?
     칼: 그런데 트라이코스트가 핼버슨 고객이라면? 그쪽이 네 사진을 알링턴에 보내면?
@@ -129,7 +129,7 @@
     데즈: 그 수학 교사가 내 동생이야. 테런스. 자기가 유명한 터너라는 걸 아주 자랑스러워해.
 
 039. ROSA: That's the risk, then. Not the search engine. A face. In a room. With someone who remembers.
-    로사: 그럼 위험은 그거네. 검색 엔진이 아니라. 얼굴. 방 안에서. 기억하는 누군가와 함께.
+    로사: 그럼 위험은 그거네. 검색 엔진이 아니라. 얼굴이야. 같은 방에 그 얼굴을 기억하는 누군가가 있는 거.
 
 040. DEZ: Rosa. In the Army, every mission had a risk we couldn't remove. We didn't pretend it wasn't there. We wrote it down, and we planned for the day it happened.
     데즈: 로사. 군대에선 모든 임무에 없앨 수 없는 위험이 있었어. 없는 척하지 않았지. 적어 두고, 그 일이 일어나는 날을 대비해 계획했어.
@@ -138,7 +138,7 @@
     로사: 그럼 누가 널 알아보는 날의 계획은 뭔데?
 
 042. DEZ: Gwen's rule. If someone asks me directly if I'm a reporter, I say yes, and I leave. Same as Grace. Same as Ohio.
-    데즈: 그웬의 규칙. 누가 나한테 기자냐고 직접 물으면, 그렇다고 하고 떠나. 그레이스랑 같이. 오하이오랑 같이.
+    데즈: 그웬의 규칙. 누가 나한테 기자냐고 직접 물으면, 그렇다고 하고 떠나. 그레이스 때랑 같아. 오하이오 때랑 같고.
 
 043. ROSA: And if nobody asks? If they just know?
     로사: 그런데 아무도 안 묻는다면? 그냥 알고 있다면?
@@ -150,13 +150,13 @@
     로사: 그게 내 규칙이지.
 
 046. CAL: And I won't interview Tolley. Not while Dez is inside. If I sit down with him, he'll be watching Washington more closely. I'll call his office and say next month got busy.
-    칼: 그리고 난 톨리 인터뷰 안 할게. 데즈가 안에 있는 동안은. 내가 그 사람이랑 앉으면 워싱턴을 더 유심히 지켜볼 거야. 사무실에 전화해서 다음 달이 바빠졌다고 할게.
+    칼: 그리고 난 톨리 인터뷰 안 할게. 데즈가 안에 있는 동안은. 내가 그 사람이랑 마주 앉으면 워싱턴을 더 유심히 지켜볼 거야. 사무실에 전화해서 다음 달이 바빠졌다고 할게.
 
 047. ROSA: That's a big sacrifice. He offered you the ranch.
     로사: 큰 희생이네. 목장까지 보여 준다고 했잖아.
 
 048. CAL: He offered me steak. I'll survive.
-    칼: 스테이크를 준다고 했지. 살아남을 거야.
+    칼: 스테이크를 준다고 했지. 그거 없어도 안 죽어.
 
 049. GWEN: Then let me write it down. Six lines this time. Dez, read them out loud, like Grace did.
     그웬: 그럼 적을게요. 이번엔 여섯 줄. 데즈, 그레이스가 한 것처럼 소리 내서 읽어요.
@@ -173,8 +173,8 @@
 053. GWEN: Money. That's important. If anyone gives you an envelope, you don't take it. Not even to deliver it.
     그웬: 돈. 그게 중요해요. 누가 봉투를 주면 받지 마요. 전달하는 것조차요.
 
-054. DEZ: "Four. If I have a reason to believe a load is illegal, I will not drive it. I will park, report sick, and leave."
-    데즈: "넷. 짐이 불법이라고 믿을 이유가 있으면 몰지 않는다. 차를 세우고, 병가를 알리고, 떠난다."
+054. DEZ: "Four. If I have a reason to believe a load is illegal, I will not drive it. I will park, call in sick, and leave."
+    데즈: "넷. 짐이 불법이라고 믿을 이유가 있으면 몰지 않는다. 차를 세우고, 아파서 못 나간다고 알리고, 떠난다."
 
 055. DEZ: "Five. If I learn of a specific, imminent threat to a person, I will call the police. Immediately."
     데즈: "다섯. 특정인에 대한 구체적이고 임박한 위협을 알게 되면, 경찰에 전화한다. 즉시."
@@ -195,13 +195,13 @@
     데즈: 느낌이. 오면. 떠난다.
 
 061. ROSA: Okay. I'll sign. And this time, Cal signs with me. Not under an objection.
-    로사: 좋아. 서명할게. 그리고 이번엔 칼도 같이 서명해. 반대 의견 밑이 아니라.
+    로사: 좋아. 서명할게. 그리고 이번엔 칼도 같이 서명해. 반대 의견 달지 않고.
 
 062. CAL: I'll sign.
     칼: 서명할게.
 
 063. GWEN: Check-ins. Same as Ohio?
-    그웬: 체크인. 오하이오랑 같이?
+    그웬: 체크인. 오하이오 때랑 같게?
 
 064. DEZ: Different. Truck drivers don't work regular hours. I'll call when I park. Every time. From a pay phone at the truck stop, or from my phone if there's no pay phone. Three words. "Parked." The city. One boring thing I ate.
     데즈: 달라. 트럭 운전사는 근무 시간이 일정하지 않아. 차 세울 때마다 전화할게. 매번. 트럭 휴게소 공중전화로, 공중전화 없으면 내 폰으로. 세 마디. "주차." 도시 이름. 먹은 것 중 지루한 거 하나.
@@ -210,13 +210,13 @@
     칼: 그럼 열두 시간 동안 전화가 없으면?
 
 066. DEZ: Then I'm asleep in the truck. Drivers sleep ten hours. That's the law. Sixteen hours, you call Armando. He knows every truck stop in Laredo. Twenty-four, you call the police and say my name.
-    데즈: 그럼 트럭에서 자고 있는 거야. 운전사는 10시간 자. 그게 법이야. 열여섯 시간이면 아르만도한테 전화해. 라레도 트럭 휴게소는 다 알아. 스물네 시간이면 경찰에 전화해서 내 이름을 말해.
+    데즈: 그럼 트럭에서 자고 있는 거야. 운전사는 10시간 쉬어야 해. 그게 법이야. 열여섯 시간이면 아르만도한테 전화해. 라레도 트럭 휴게소는 다 알아. 스물네 시간이면 경찰에 전화해서 내 이름을 말해.
 
 067. CAL: And the code word?
     칼: 그리고 암호는?
 
 068. DEZ: Same as Ohio. "My mother's sick."
-    데즈: 오하이오랑 같아. "우리 엄마가 아파."
+    데즈: 오하이오 때랑 같아. "우리 엄마가 아파."
 
 069. GWEN: Your mother is going to have a very long illness.
     그웬: 어머님이 아주 오래 편찮으시겠네요.
@@ -261,7 +261,7 @@
     데즈: 전 말이 별로 없어요. 저 아는 사람들은 다 그렇게 말해요.
 
 083. TRI-COAST RECRUITER: That's what we like to hear. You start in Laredo on February twenty-first. Bring your license and your medical card. The bonus is paid in three parts. The first part, in cash, after your first week.
-    트라이코스트 채용 담당: 그게 저희가 듣고 싶은 말이에요. 2월 21일에 라레도에서 시작해요. 면허랑 건강 카드 가져오세요. 보너스는 세 번에 나눠서 드려요. 첫 번째는 첫 주 끝나고 현금으로요.
+    트라이코스트 채용 담당: 그게 저희가 듣고 싶은 말이에요. 2월 21일에 라레도에서 시작해요. 면허랑 의료 증명서 가져오세요. 보너스는 세 번에 나눠서 드려요. 첫 번째는 첫 주 끝나고 현금으로요.
 
 084. DEZ: In cash?
     데즈: 현금으로요?
@@ -333,7 +333,7 @@
     데즈: 전 늘 잘해요.
 
 107. DEZ'S MOTHER: You're always quiet. That's not the same thing.
-    데즈 어머니: 넌 늘 조용하지. 그건 같은 게 아니야.
+    데즈 어머니: 넌 늘 조용하지. 그거랑은 다르지.
 
 108. DEZ: Ma. I got a new job. For a while. I'm going to drive a truck.
     데즈: 엄마. 새 일 구했어요. 한동안이요. 트럭 몰 거예요.
@@ -345,13 +345,13 @@
     데즈: 큰 거요. 지난주에 면허 땄어요.
 
 111. DEZ'S MOTHER: Desmond, you're a reporter. You don't drive trucks. Unless the truck is the story.
-    데즈 어머니: 데즈먼드, 넌 기자잖아. 트럭 안 몰잖아. 트럭이 기사가 아니라면.
+    데즈 어머니: 데즈먼드, 넌 기자잖아. 트럭 몰 일이 없잖아. 트럭이 기삿거리라면 몰라도.
 
 112. DEZ: Ma.
     데즈: 엄마.
 
 113. DEZ'S MOTHER: I'm not asking. I don't want to know. I've never wanted to know. When you were in Iraq, I didn't want to know. I prayed instead. I'll pray instead.
-    데즈 어머니: 묻는 거 아니야. 알고 싶지 않아. 한 번도 알고 싶었던 적 없어. 네가 이라크에 있을 때도 알고 싶지 않았어. 대신 기도했지. 대신 기도할게.
+    데즈 어머니: 묻는 거 아니야. 알고 싶지 않아. 한 번도 알고 싶었던 적 없어. 네가 이라크에 있을 때도 알고 싶지 않았어. 대신 기도했지. 이번에도 기도할게.
 
 114. DEZ: Thank you.
     데즈: 고마워요.
@@ -363,7 +363,7 @@
     데즈: 몰랐어요.
 
 117. DEZ'S MOTHER: He hated it. He said the road makes you lonely, and lonely makes you stupid. He said the only way to stay smart on the road is to keep your eyes open. Every mile.
-    데즈 어머니: 싫어했어. 길이 사람을 외롭게 만들고, 외로움이 사람을 바보로 만든대. 길에서 똑똑하게 지내는 방법은 눈을 뜨고 있는 것뿐이래. 1마일마다.
+    데즈 어머니: 싫어했어. 길이 사람을 외롭게 만들고, 외로움이 사람을 바보로 만든대. 길에서 똑똑하게 지내는 방법은 눈을 뜨고 있는 것뿐이래. 1마일도 빠짐없이.
 
 118. DEZ: Keep your eyes open.
     데즈: 눈을 뜨고 있어라.
@@ -375,7 +375,7 @@
     데즈: 왜 엄마한테 그 말을 했어요?
 
 121. DEZ'S MOTHER: Because I was the one at home, watching the news and imagining things. He said, "Don't let your eyes close on the bad pictures. Keep them on the door. I'll come through it."
-    데즈 어머니: 집에 있으면서 뉴스 보고 이것저것 상상하는 사람이 나였으니까. "나쁜 장면에 눈 감지 마. 문을 보고 있어. 내가 그 문으로 들어올 거야"라고 했어.
+    데즈 어머니: 집에 있으면서 뉴스 보고 이것저것 상상하는 사람이 나였으니까. "나쁜 장면에 눈을 두지 마. 문을 보고 있어. 내가 그 문으로 들어올 거야"라고 했어.
 
 122. DEZ: Did he? Every time?
     데즈: 그랬어요? 매번요?
@@ -414,7 +414,7 @@
     데즈: 반가워요, 코린.
 
 134. CORINNE: Terrence says you're the reason he became a teacher.
-    코린: 테런스가 형 때문에 선생님이 됐다던데요.
+    코린: 테런스가 그쪽 때문에 선생님이 됐다던데요.
 
 135. DEZ: That's not true. The reason he became a teacher is a reporter who sat in our kitchen for three hours in 1995. Because of the paint in our building.
     데즈: 그건 사실이 아니에요. 이 애가 선생님이 된 건 1995년에 우리 부엌에 세 시간 앉아 있던 한 기자 때문이에요. 우리 건물 페인트 때문에요.
@@ -456,7 +456,7 @@
     데즈: 엄마.
 
 148. DEZ'S MOTHER: Your father's eyes. I always forget until I see them.
-    데즈 어머니: 너희 아버지 눈이야. 볼 때까지 늘 잊어버려.
+    데즈 어머니: 너희 아버지 눈이야. 보기 전까진 늘 잊고 살아.
 
 149. DEZ: Ma, I'll be fine.
     데즈: 엄마, 괜찮을 거예요.
@@ -474,7 +474,7 @@
 - **complicit** — 공모한 (018–022)
 - **a red line** — 넘지 않는 선 (022)
 - **a sealed load / cargo** — 봉인된 짐 / 화물 (025, 052)
-- **report sick** — 병가를 알리다 (054)
+- **call in sick** — 아파서 못 나간다고 연락하다 (054)
 - **a risk we couldn't remove** — 없앨 수 없는 위험 (040)
 - **mind one's own business** — 자기 일만 신경 쓰다 (081)
 - **in the voice people use when the answer is no** — 대답이 '안 된다'일 때 쓰는 목소리로 (097)

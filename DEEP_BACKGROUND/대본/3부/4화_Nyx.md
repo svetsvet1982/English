@@ -39,7 +39,7 @@
     로사: 후원 받고 나서 한도를 올렸지. 그게 실수였네.
 
 009. GRACE: Wait, can I ask something? How does a weather app know where I am? And why would it sell that?
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 날씨 앱이 내 위치를 어떻게 알아요? 그리고 그걸 왜 팔아요?
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 날씨 앱이 제 위치를 어떻게 알아요? 그리고 그걸 왜 팔아요?
 
 010. PRIYA: A free app asks, "Can I use your location?" You say yes, because you want your neighborhood's weather. Then it sells that information to companies called data brokers. The app is free because you are the product.
     프리야: 무료 앱이 "위치를 사용해도 될까요?"라고 물어. 동네 날씨를 보고 싶으니까 그렇다고 하지. 그다음 그 정보를 데이터 브로커라는 회사들한테 팔아. 앱이 공짜인 건 네가 상품이라서야.
@@ -51,7 +51,7 @@
     프리야: 네가 상품이야. 몇 분마다의 네 위치. 하루 24시간.
 
 013. JORDAN: But doesn't the data have names? That would be illegal, right?
-    조던: 근데 데이터에 이름이 있어요? 그럼 불법 아니에요?
+    조던: 근데 데이터에 이름이 들어 있지 않아요? 그럼 불법 아닌가요?
 
 014. PRIYA: No names. That's what they always say. "It's anonymous." Each phone just has a long number. An advertising ID. Like this. A-seven-F-three, and then thirty more letters and numbers.
     프리야: 이름은 없어. 그 사람들이 늘 하는 말이 그거야. "익명입니다." 휴대폰마다 긴 번호 하나만 있어. 광고 ID. 이런 거. A7F3, 그리고 글자랑 숫자 서른 개 더.
@@ -60,7 +60,7 @@
     조던: 그럼 익명이네요.
 
 016. PRIYA: Is it? Watch. I want to find one of us. Without knowing anyone's ID. Just using what I know about where you live and work.
-    프리야: 그럴까? 봐. 우리 중 한 명을 찾아볼게. 누구 ID도 모른 채로. 그냥 네가 어디 살고 어디서 일하는지 아는 것만으로.
+    프리야: 그럴까? 봐. 우리 중 한 명을 찾아볼게. 누구 ID도 모른 채로. 그냥 각자 어디 살고 어디서 일하는지 아는 것만으로.
 
 017. CAL: Do it.
     칼: 해 봐.
@@ -69,10 +69,10 @@
     그웬: 잠깐. 하기 전에. 규칙.
 
 019. PRIYA: Gwen, it's our own data.
-    프리야: 그웬, 우리 자신의 데이터잖아.
+    프리야: 그웬, 우리 데이터잖아.
 
 020. GWEN: It's everyone's data. Millions of people who never agreed to be in your spreadsheet. So, rules. We only look for people in this room who agree. Nobody else without a very strong reason. And we never publish anyone's identity from this data. Clear?
-    그웬: 모든 사람의 데이터예요. 당신 스프레드시트에 들어가는 데 동의한 적 없는 수백만 명. 그러니까 규칙. 이 방에서 동의하는 사람만 찾아요. 아주 강한 이유 없이는 다른 누구도 안 돼요. 그리고 이 데이터로 누구의 신원도 절대 공개하지 않아요. 알겠죠?
+    그웬: 모든 사람의 데이터예요. 프리야 스프레드시트에 들어가는 데 동의한 적 없는 수백만 명. 그러니까 규칙. 이 방에서 동의하는 사람만 찾아요. 아주 강한 이유 없이는 다른 누구도 안 돼요. 그리고 이 데이터로 누구의 신원도 절대 공개하지 않아요. 알겠죠?
 
 021. PRIYA: Clear.
     프리야: 알겠어.
@@ -198,10 +198,10 @@
     프리야: 400달러. 하룻밤 치 과거 데이터. 4월 11일, 95번 고속도로, 노스캐롤라이나에서 워싱턴까지. 그날 밤 그 고속도로에 있던 모든 휴대폰.
 
 062. ROSA: Under the limit. I didn't read it.
-    로사: 한도 미만이네. 안 읽었겠지.
+    로사: 한도 미만이네. 난 안 읽었고.
 
 063. PRIYA: You didn't.
-    프리야: 안 읽었어.
+    프리야: 안 읽었지.
 
 064. GWEN: Priya, this is the "very strong reason" exception. We're looking for one thing. How Denise's phone was infected. Not the identity of every driver on the highway. Agreed?
     그웬: 프리야, 이게 "아주 강한 이유" 예외예요. 우린 딱 하나만 찾는 거예요. 드니스 폰이 어떻게 감염됐는지. 고속도로의 모든 운전자 신원이 아니라. 동의하죠?
@@ -243,7 +243,7 @@
     그레이스: 페이엣빌에서 시작하네요. 밤 8시 54분. 드니스 씨보다 4분 뒤에요.
 
 077. PRIYA: Four minutes after Denise. On the same street. And then it drives north on I-95. About half a mile behind her. For two and a half hours.
-    프리야: 드니스보다 4분 뒤. 같은 거리에서. 그러고 95번 고속도로를 북쪽으로 가. 그 사람 뒤 800미터쯤에서. 두 시간 반 동안.
+    프리야: 드니스보다 4분 뒤. 같은 거리에서. 그러고 95번 고속도로를 북쪽으로 가. 드니스 뒤로 800미터쯤 떨어져서. 두 시간 반 동안.
 
 078. DEZ: A tail.
     데즈: 미행이네.
@@ -255,7 +255,7 @@
     칼: 그리고 네 번째 폰은?
 
 081. PRIYA: Turns around. Drives south. Back toward North Carolina. It never follows her again.
-    프리야: 돌아서. 남쪽으로 가. 노스캐롤라이나 쪽으로 돌아가. 다시는 그 사람을 안 따라가.
+    프리야: 유턴해. 남쪽으로 가. 노스캐롤라이나 쪽으로 돌아가. 다시는 그 사람을 안 따라가.
 
 082. GRACE: Because it didn't need to anymore. The phone was infected.
     그레이스: 더 이상 그럴 필요가 없었으니까요. 폰이 감염됐으니까.
@@ -291,7 +291,7 @@
     그웬: 폰 한 대. 아주 강한 이유가 있고. 허용할게요. 내가 여기 있었다면요.
 
 093. ROSA: You are here, Gwen.
-    로사: 당신 여기 있잖아, 그웬.
+    로사: 여기 있잖아, 그웬.
 
 094. GWEN: Old habits.
     그웬: 옛날 버릇이라.
@@ -330,10 +330,10 @@
     프리야: 맞아. 은행 직원일 수도 있고. 변호사일 수도 있고. 몇 층인지는 증명 못 해.
 
 106. CAL: But it's a very strong suggestion.
-    칼: 하지만 아주 강한 시사점이지.
+    칼: 하지만 아주 강력한 정황이지.
 
 107. ROSA: It's a very strong question. Put it on the wall. Under Halvorsen. With two question marks.
-    로사: 아주 강한 질문이야. 벽에 붙여. 핼버슨 밑에. 물음표 두 개로.
+    로사: 아주 강력한 질문이지. 벽에 붙여. 핼버슨 밑에. 물음표 두 개로.
 
 108. GRACE: Priya, does the phone go anywhere else? Anywhere interesting?
     그레이스: 프리야, 그 폰이 다른 데도 가요? 흥미로운 데요?
@@ -375,10 +375,10 @@
     조던: 하나. 같은 지문의 스파이웨어가 최소 휴대폰 일곱 대에서 발견됐다. 페어뱅크스 박사가 확인. 둘. 그 스파이웨어는 키프로스 리마솔의 서버로 데이터를 보낸다. 확인됨. 셋. 닉스 시그널은 리마솔에 등록된 스파이웨어 회사다. 등기부로 확인됨.
 
 121. JORDAN: Four. We have not proven that Nyx made this spyware. Five. Nyx's brochure offers "field install." Denise's infection was marked "field install." Six. A phone followed Denise for hours and stopped at that gas station while her phone was out of her hands.
-    조던: 넷. 닉스가 이 스파이웨어를 만들었다는 건 증명하지 못했다. 다섯. 닉스 브로셔는 "현장 설치"를 제공한다. 드니스의 감염엔 "현장 설치" 표시가 있었다. 여섯. 어떤 폰이 드니스를 두 시간 반 동안 따라갔고, 드니스 폰이 손을 떠나 있던 동안 그 주유소에 서 있었다.
+    조던: 넷. 닉스가 이 스파이웨어를 만들었다는 건 증명하지 못했다. 다섯. 닉스 브로셔는 "현장 설치"를 제공한다. 드니스의 감염엔 "현장 설치" 표시가 있었다. 여섯. 어떤 폰이 드니스를 몇 시간 동안 따라갔고, 드니스 폰이 손을 떠나 있던 동안 그 주유소에 서 있었다.
 
-122. JORDAN: Seven. That phone works in an office building that contains Halvorsen Strategic, along with at least twenty other companies. Eight. We have not proven who owns that phone.
-    조던: 일곱. 그 폰은 최소 20개 다른 회사와 함께 핼버슨 스트래티직이 입주한 오피스 빌딩에서 일한다. 여덟. 그 폰 주인이 누군지는 증명하지 못했다.
+122. JORDAN: Seven. That phone spends every workday in an office building that contains Halvorsen Strategic, along with at least twenty other companies. Eight. We have not proven who owns that phone.
+    조던: 일곱. 그 폰은 평일마다 최소 20개의 다른 회사와 함께 핼버슨 스트래티직이 입주한 오피스 빌딩에 있다. 여덟. 그 폰 주인이 누군지는 증명하지 못했다.
 
 123. ROSA: Thank you, Jordan. That's the most honest summary I've heard this year.
     로사: 고마워, 조던. 올해 들은 것 중에 제일 정직한 요약이야.
@@ -456,13 +456,13 @@
     로사: 아마도.
 
 148. CAL: Denise's phone explains Fayetteville. It doesn't explain Dubai. None of our phones are infected. Benny's isn't. So how did they know?
-    칼: 드니스 폰은 페이엣빌을 설명해. 두바이는 설명 못 해. 우리 폰은 하나도 감염 안 됐어. 베니 것도 아니고. 그럼 그 사람들은 어떻게 알았지?
+    칼: 드니스 폰으로 페이엣빌은 설명돼. 두바이는 설명이 안 되고. 우리 폰은 하나도 감염 안 됐어. 베니 것도 아니고. 그럼 그 사람들은 어떻게 알았지?
 
 149. ROSA: Say it, Cal. Say the thing you've been afraid to say since June.
     로사: 말해 봐, 칼. 6월부터 말하기 무서워했던 거.
 
 150. CAL: Someone in our room told them.
-    칼: 우리 방의 누군가가 그 사람들한테 말했어.
+    칼: 이 방 안의 누군가가 그 사람들한테 말한 거야.
 
 ---
 

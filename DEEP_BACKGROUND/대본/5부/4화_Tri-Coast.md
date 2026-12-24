@@ -87,13 +87,13 @@
     칼: 한 번에 다 냈다는 거네요.
 
 025. ARMANDO: Paid in full. At closing. Four point two million. A man who had four trucks and a room above a pawn shop thirteen years earlier.
-    아르만도: 매매 완료 때 전액 지불. 420만. 13년 전엔 트럭 네 대랑 전당포 위 방 하나가 전부였던 남자가요.
+    아르만도: 잔금 치를 때 전액을 냈어요. 420만. 13년 전엔 트럭 네 대랑 전당포 위 방 하나가 전부였던 남자가요.
 
 026. CAL: Does that mean it was cash?
     칼: 그럼 현금이었다는 뜻이에요?
 
 027. ARMANDO: It means no bank was involved in a way the county recorded. It could be his savings. It could be a business partner. Write only what the paper says.
-    아르만도: 카운티가 기록하는 방식으로는 은행이 관여하지 않았다는 뜻이에요. 저축일 수도 있고. 사업 파트너일 수도 있고. 서류에 적힌 것만 써요.
+    아르만도: 카운티 기록에 남는 방식으로는 은행이 끼지 않았다는 뜻이에요. 저축일 수도 있고. 사업 파트너일 수도 있고. 서류에 적힌 것만 써요.
 
 028. CAL: You sound like our lawyer.
     칼: 우리 변호사처럼 말하시네요.
@@ -129,7 +129,7 @@
     칼: 왜요?
 
 039. ARMANDO: "One source. A grieving mother." That's what they said. They were right, by the rules. I've never forgiven them.
-    아르만도: "취재원 하나. 슬픔에 빠진 어머니." 그렇게 말했어요. 규칙대로라면 맞는 말이었죠. 그래도 난 그 사람들을 한 번도 용서한 적이 없어요.
+    아르만도: "취재원 하나. 슬픔에 빠진 어머니." 그렇게 말했어요. 규칙대로라면 맞는 말이었죠. 그래도 난 아직도 그 사람들을 용서 못 했어요.
 
 040. CAL: Our lawyer would have said the same thing.
     칼: 우리 변호사도 같은 말을 했을 거예요.
@@ -144,7 +144,7 @@
     아르만도: 아니요. 왜요?
 
 044. CAL: He told a friend of mine that two of his students went to work for Tri-Coast. One came back after three months and said, "They tell you which lane to use."
-    칼: 내 친구한테 학생 둘이 트라이코스트에 일하러 갔다고 했대요. 하나는 석 달 만에 돌아와서 "그쪽은 어느 차선을 쓸지 정해 줘요"라고 했대요.
+    칼: 그 사람이 제 친구한테 학생 둘이 트라이코스트에 일하러 갔다고 했대요. 하나는 석 달 만에 돌아와서 "그쪽은 어느 차선을 쓸지 정해 줘요"라고 했대요.
 
 045. ARMANDO: Which lane.
     아르만도: 어느 차선.
@@ -159,7 +159,7 @@
     칼: 그렇군요.
 
 049. ARMANDO: Cal, I'm seventy-one. I have a heart that doesn't like stairs. I'll tell you about the city. I'll tell you who to call. I won't go near the lanes.
-    아르만도: 칼, 난 일흔하나예요. 계단 싫어하는 심장을 갖고 있고요. 도시 얘기는 해 줄게요. 누구한테 전화할지도 알려 줄게요. 차선 근처엔 안 갈 거예요.
+    아르만도: 칼, 난 일흔하나예요. 심장이 계단을 싫어하고요. 도시 얘기는 해 줄게요. 누구한테 전화할지도 알려 줄게요. 차선 근처엔 안 갈 거예요.
 
 050. CAL: That's more than enough.
     칼: 그거면 충분하고도 남아요.
@@ -171,7 +171,7 @@
     칼: 표 살게요.
 
 053. ARMANDO: Buy two. I want to watch his face when he sees you.
-    아르만도: 두 장 사요. 당신 보고 짓는 그 얼굴을 보고 싶어요.
+    아르만도: 두 장 사요. 당신을 봤을 때 그 사람 표정을 보고 싶어요.
 
 054. CAL: You said you wouldn't go near the lanes.
     칼: 차선 근처엔 안 간다면서요.
@@ -207,7 +207,7 @@
     그레이스: 그러니까 몇 년 동안 회사가 벌었을 것보다 더 많이 썼네요.
 
 065. PRIYA: On paper, yes. That doesn't prove anything. He could have inherited money. He could have sold something. He could have a rich wife.
-    프리야: 서류상으론요. 그게 뭘 증명하진 않아요. 유산을 받았을 수도 있고. 뭘 팔았을 수도 있고. 아내가 부자일 수도 있고요.
+    프리야: 서류상으론요. 그렇다고 뭐가 증명되는 건 아니에요. 유산을 받았을 수도 있고. 뭘 팔았을 수도 있고. 아내가 부자일 수도 있고요.
 
 066. JORDAN: His wife is a retired kindergarten teacher.
     조던: 부인은 은퇴한 유치원 교사예요.
@@ -219,13 +219,13 @@
     그웬: 그리고 그게 바로 그 사람 변호사가 할 말이에요. 그러니까 물어봐요. 서면으로. "톨리 씨, 목장 값은 어떻게 치르셨습니까?" 그리고 그 답을 싣는 거예요.
 
 069. ROSA: And if he doesn't answer?
-    로사: 그리고 대답 안 하면?
+    로사: 대답을 안 하면?
 
 070. GWEN: Then we print that he didn't answer. And we print the deed. Readers can do the math.
-    그웬: 그럼 대답하지 않았다고 싣는 거죠. 그리고 등기를 싣고요. 독자들이 계산할 수 있어요.
+    그웬: 그럼 대답하지 않았다고 싣는 거죠. 그리고 등기를 싣고요. 계산은 독자들이 할 수 있어요.
 
 071. PRIYA: There's one more thing. I'm not sure if it's anything.
-    프리야: 하나 더 있어요. 뭔지는 잘 모르겠어요.
+    프리야: 하나 더 있어요. 의미 있는 건지는 잘 모르겠어요.
 
 072. ROSA: Those are usually the important ones.
     로사: 그런 게 대개 중요한 거야.
@@ -249,7 +249,7 @@
     그레이스: 세관 직원. 파티에. 톨리 목장에서.
 
 079. GWEN: Careful. A customs officer going to a fundraiser for a state senator is legal. Officers are allowed to have friends. They're allowed to go to parties. Laredo is a small city with a big bridge. Everybody knows everybody.
-    그웬: 조심해요. 세관 직원이 주 상원 의원 후원 행사에 가는 건 합법이에요. 직원들도 친구가 있을 수 있어요. 파티에 갈 수도 있고요. 라레도는 다리 큰 작은 도시예요. 다들 서로 알아요.
+    그웬: 조심해요. 세관 직원이 주 상원 의원 후원 행사에 가는 건 합법이에요. 직원들도 친구가 있을 수 있어요. 파티에 갈 수도 있고요. 라레도는 큰 다리가 있는 작은 도시예요. 다들 서로 알아요.
 
 080. GRACE: But it's strange.
     그레이스: 그래도 이상하잖아요.
@@ -276,7 +276,7 @@
     사회자: 신사 숙녀 여러분, 라레도에서 소개가 필요 없는 분을 환영해 주십시오. 트라이코스트 화물의 창업자이자 대표, 라일 톨리 씨입니다.
 
 088. ARMANDO: Here he comes. Watch his hands. He always touches his belt buckle when he starts. Like a cowboy in a movie.
-    아르만도: 나온다. 손을 봐요. 시작할 때 늘 벨트 버클을 만져요. 영화 속 카우보이처럼.
+    아르만도: 나오네요. 손을 봐요. 시작할 때 늘 벨트 버클을 만져요. 영화 속 카우보이처럼.
 
 089. TOLLEY: Thank you. Thank you. Sit down, please, your chicken's getting cold. I know I'm not the reason you came. You came for the banana pudding.
     톨리: 감사합니다. 감사합니다. 앉으세요, 치킨 식어요. 여러분이 저 때문에 오신 게 아니라는 거 알아요. 바나나 푸딩 때문에 오셨죠.
@@ -288,10 +288,10 @@
     아르만도: 아주 잘하죠. 그게 라일 같은 남자들의 문제예요.
 
 092. TOLLEY: When I started Tri-Coast, I had four trucks and a desk above a pawn shop. Today, our trucks carry America. Cars, avocados, computers, medicine. Every day, three hundred loads cross that bridge with our name on the door.
-    톨리: 트라이코스트를 시작할 때 전 트럭 네 대랑 전당포 위 책상 하나가 다였습니다. 오늘날 우리 트럭은 미국을 실어 나릅니다. 자동차, 아보카도, 컴퓨터, 약. 매일 우리 이름을 문에 단 짐 300개가 저 다리를 건넙니다.
+    톨리: 트라이코스트를 시작할 때 전 트럭 네 대랑 전당포 위 책상 하나가 다였습니다. 오늘날 우리 트럭은 미국을 실어 나릅니다. 자동차, 아보카도, 컴퓨터, 약. 매일 문짝에 우리 이름을 단 트럭이 짐 300개를 싣고 저 다리를 건넙니다.
 
 093. TOLLEY: Some people in Washington want to slow down this border. More inspections. More delays. I say this. Every hour a truck sits on that bridge, a family in Ohio pays more for groceries.
-    톨리: 워싱턴의 어떤 사람들은 이 국경을 느리게 만들고 싶어 합니다. 검사 더 많이. 지연 더 많이. 전 이렇게 말합니다. 트럭이 저 다리 위에 한 시간 서 있을 때마다 오하이오의 한 가족이 식료품값을 더 냅니다.
+    톨리: 워싱턴의 어떤 사람들은 이 국경을 느리게 만들고 싶어 합니다. 검사는 더 많이. 지체는 더 길게. 전 이렇게 말합니다. 트럭이 저 다리 위에 한 시간 서 있을 때마다 오하이오의 한 가족이 식료품값을 더 냅니다.
 
 094. CAL: Ohio.
     칼: 오하이오.
@@ -333,7 +333,7 @@
     톨리: 브레넌 씨. 하나 더요. 잠깐. 브레넌. 칼 브레넌. 오하이오. 물 기사. 데이터센터.
 
 107. CAL: That was me.
-    칼: 그게 저예요.
+    칼: 그거 제가 쓴 거예요.
 
 108. TOLLEY: Ha! The water man. I read that. Good work. Those people had it coming. Big tech companies think they own the world.
     톨리: 하! 물 아저씨. 그거 읽었어요. 잘했어요. 그 사람들은 당해도 쌌죠. 대형 기술 회사들은 자기들이 세상 주인인 줄 알아요.
@@ -426,7 +426,7 @@
     로사: 데즈랑 트럭 얘기.
 
 138. ARMANDO: Cal. It's Armando. Are you at the motel?
-    아르만도: 칼. 아르만도예요. 모텔이에요?
+    아르만도: 칼. 아르만도예요. 모텔에 있어요?
 
 139. CAL: I'm here. Is everything okay?
     칼: 여기 있어요. 괜찮아요?
@@ -438,7 +438,7 @@
     칼: 무슨 문장이요?
 
 142. ARMANDO: "Tell Junior to keep the schedule clean this month."
-    아르만도: "주니어한테 이번 달엔 근무표 깨끗하게 하라고 해."
+    아르만도: "주니어한테 이번 달엔 근무표 깨끗하게 유지하라고 해."
 
 143. CAL: Who's Junior?
     칼: 주니어가 누구예요?
@@ -450,7 +450,7 @@
     칼: 배차 사무실.
 
 146. ARMANDO: In trucking, the dispatcher is the most powerful man you've never met. He tells the driver where to go. The driver never asks why.
-    아르만도: 트럭 업계에선 배차 담당이 당신이 한 번도 만나 보지 못한 가장 힘센 사람이에요. 운전사한테 어디로 갈지 말해 주죠. 운전사는 절대 왜냐고 안 물어요.
+    아르만도: 트럭 업계에서 배차 담당은 얼굴 한 번 못 봤지만 제일 힘센 사람이에요. 운전사한테 어디로 갈지 말해 주죠. 운전사는 절대 왜냐고 안 물어요.
 
 147. CAL: Armando, would your friend say that on the record?
     칼: 아르만도, 그 친구분이 그걸 실명으로 말해 줄까요?

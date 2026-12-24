@@ -69,7 +69,7 @@
     그레이스: 그리고 6월 장이요. "34번 관측소 — 완료. D.H. 통화."
 
 019. ROSA: That's the most important line in the whole thing. And we can't use it tomorrow.
-    로사: 이 전체에서 그게 제일 중요한 줄이야. 그리고 우린 내일 그걸 못 써.
+    로사: 통틀어서 그게 제일 중요한 줄이야. 그리고 우린 내일 그걸 못 써.
 
 020. GRACE: Wait, can I ask something? Why not? It's right there. It proves the state helped them hide the data.
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 왜 못 써요? 바로 저기 있잖아요. 주 정부가 데이터 숨기는 걸 도왔다는 증거잖아요.
@@ -138,7 +138,7 @@
     로사: 서류 잘 쌓았네, 프리야. 진짜 잘 쌓았어.
 
 042. PRIYA: I know. I'm amazing.
-    프리야: 알아. 난 대단해.
+    프리야: 알아. 내가 좀 대단하지.
 
 043. GWEN: Cal, about tomorrow. This is a scheduled interview, and his press officer will be there. That's good. Nobody can say we ambushed him. But don't accuse him of a crime. Ask questions. Show documents. Let him answer.
     그웬: 칼, 내일 말인데요. 일정 잡힌 인터뷰고 공보관도 동석해요. 좋은 거예요. 아무도 우리가 기습했다고 못 하니까. 하지만 범죄를 저질렀다고 단정하진 마요. 질문하고, 문서 보여 주고, 대답하게 해요.
@@ -276,7 +276,7 @@
     칼: 그러니까 장비 고장이 아니군요. 센서 제거를 요청하셨어요. 왜죠?
 
 088. HUTCHINS: I'd have to look at my notes. If I made that request, I'm sure there was a technical reason. Stations are relocated all the time when they're giving bad readings.
-    허친스: 메모를 봐야겠어요. 내가 그런 요청을 했다면 분명 기술적인 이유가 있었을 거예요. 이상 수치가 나오는 관측소는 늘 옮겨요.
+    허친스: 메모를 봐야겠어요. 제가 그런 요청을 했다면 분명 기술적인 이유가 있었을 거예요. 이상 수치가 나오는 관측소는 늘 옮겨요.
 
 089. CAL: A nine-foot drop in ten weeks. Was that a bad reading?
     칼: 10주 만에 9피트 하락. 그게 이상 수치였습니까?
@@ -312,7 +312,7 @@
     칼: 5월 3일 점심은 기억하십니까? 핼버슨 스트래티직의 클레어 몬태규와 한 점심이요?
 
 100. HUTCHINS: I have lunch with a lot of people.
-    허친스: 많은 사람이랑 점심 먹어요.
+    허친스: 점심은 많은 사람이랑 먹습니다.
 
 101. CAL: Who paid?
     칼: 누가 냈습니까?
@@ -456,7 +456,7 @@
     칼: 우린 기록부를 안 썼어. P동에 대해선 한마디도 안 했고.
 
 148. GRACE: You asked about the generators. At night. Somebody on the inside had to see that.
-    그레이스: 발전기에 대해 물었잖아요. 밤에 가동하는 거요. 안에 있는 누군가가 그걸 봤어야 하는 거잖아요.
+    그레이스: 발전기에 대해 물었잖아요. 밤에 가동하는 거요. 그건 안에 있는 누군가가 봤어야 알 수 있는 거잖아요.
 
 149. CAL: Call Rosa. Now. Tell her we need to reach Dez before his shift tonight.
     칼: 로사한테 전화해. 지금. 오늘 밤 근무 전에 데즈랑 연락해야 한다고 해.

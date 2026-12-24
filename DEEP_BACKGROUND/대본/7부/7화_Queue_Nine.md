@@ -39,7 +39,7 @@
     나디아: 인물 설정.
 
 009. PRIYA: Page four. "Rule one. Sound human. Rule two. Never sound like a campaign. Rule three. Vary your sentences. No two versions should look alike. Rule four. Small imperfections are good."
-    프리야: 4쪽. "규칙 1. 사람처럼 들리게. 규칙 2. 절대 선거 캠프처럼 들리지 않게. 규칙 3. 문장을 다양하게. 두 버전이 비슷해 보이면 안 됨. 규칙 4. 작은 불완전함은 좋다."
+    프리야: 4쪽. "규칙 1. 사람처럼 들리게. 규칙 2. 절대 선거 캠프처럼 들리지 않게. 규칙 3. 문장을 다양하게. 두 버전이 비슷해 보이면 안 됨. 규칙 4. 작은 불완전함은 좋음."
 
 010. NADIA: "Never sound like a campaign." Write that down tonight.
     나디아: "절대 선거 캠프처럼 들리지 않게." 그거 오늘 밤 적어요.
@@ -51,7 +51,7 @@
     나디아: 그리고 메시지는요?
 
 013. PRIYA: It's about a bill in Congress. The American AI Leadership Act. The message says the country needs one national rule for AI, not fifty different state rules. And it asks people to tell their representative to vote yes.
-    프리야: 의회 법안에 관한 거예요. 미국 AI 리더십법. 메시지는 나라에 AI 규칙이 주마다 50개가 아니라 전국 하나가 필요하다고 해요. 그리고 하원 의원한테 찬성표 던지라고 말하라고 해요.
+    프리야: 의회 법안에 관한 거예요. 미국 AI 리더십법. 메시지 내용은, 나라에 필요한 건 주마다 다른 AI 규칙 50개가 아니라 전국 공통 규칙 하나라는 거예요. 그리고 지역구 하원 의원한테 찬성표를 던져 달라고 요청하자고 해요.
 
 014. NADIA: That's a real bill?
     나디아: 실제 법안이에요?
@@ -90,7 +90,7 @@
     그웬: 작업을 건너뛸 방법이 있어요?
 
 026. PRIYA: There's a button. "Skip task." It asks for a reason. Then my score goes down a little.
-    프리야: 버튼이 있어요. "작업 건너뛰기." 이유를 물어요. 그러고 점수가 조금 떨어져요.
+    프리야: 버튼이 있어요. "작업 건너뛰기." 이유를 물어요. 그러면 점수가 조금 떨어져요.
 
 027. GWEN: Then tonight, read every task. Write nothing. Skip until you've seen enough to understand. Tomorrow at nine, we meet. All of us. I need to think. And Rosa needs to decide.
     그웬: 그럼 오늘 밤엔 작업을 다 읽어요. 아무것도 쓰지 말고. 이해할 만큼 볼 때까지 건너뛰어요. 내일 9시에 만나요. 다 같이. 생각을 좀 해야겠어요. 그리고 로사가 정해야 하고요.
@@ -114,13 +114,13 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 유권자 의견이 뭐예요?
 
 034. JORDAN: A constituent is a person who lives in a politician's district. Who votes for them. When you write to your representative, you're a constituent. They count those letters. If a thousand people write "vote yes," it matters.
-    조던: 유권자는 정치인 지역구에 사는 사람이에요. 그 정치인한테 투표하는 사람. 하원 의원한테 편지 쓰면 유권자로서 쓰는 거죠. 그 편지들을 세요. 천 명이 "찬성하세요"라고 쓰면 의미가 있어요.
+    조던: 유권자는 정치인 지역구에 사는 사람이에요. 그 정치인한테 투표하는 사람. 하원 의원한테 편지 쓰면 유권자로서 쓰는 거죠. 의원실은 그 편지 수를 세요. 천 명이 "찬성하세요"라고 쓰면 의미가 있어요.
 
 035. GRACE: Even if the thousand people don't exist?
     그레이스: 그 천 명이 존재하지 않아도요?
 
 036. JORDAN: That's the point. The office can't easily tell.
-    조던: 그게 요점이에요. 사무실에선 쉽게 구별 못 해요.
+    조던: 바로 그거예요. 사무실에선 쉽게 구별 못 해요.
 
 037. DEZ: There's a word for that. When a company pays for fake grassroots. Astroturf.
     데즈: 그걸 가리키는 말이 있어. 회사가 돈 내고 가짜 풀뿌리를 만드는 거. 애스트로터프.
@@ -171,13 +171,13 @@
     그레이스: 아무 말도 안 했어요.
 
 053. GWEN: Your face did. "L" could be anything. "Large." "Legislative." "Level." Eight-fourteen is probably just yesterday's date. August fourteenth.
-    그웬: 얼굴이 했어요. "L"은 뭐든 될 수 있어요. "대량." "입법." "레벨." 0814는 아마 그냥 어제 날짜일 거예요. 8월 14일.
+    그웬: 얼굴이 말했어요. "L"은 뭐든 될 수 있어요. "대량." "입법." "레벨." 0814는 아마 그냥 어제 날짜일 거예요. 8월 14일.
 
 054. ROSA: Okay. Here's the hard part. Gwen. Do we keep Priya inside?
     로사: 좋아. 여기서부터 어려운 부분이야. 그웬. 프리야를 안에 계속 둬?
 
 055. GWEN: Only with one more rule. A new one. Priya never writes a sentence she'd be ashamed to see published under her own name. Not one. If a task asks for that, she skips it. Every time.
-    그웬: 규칙 하나를 더 붙일 때만요. 새 규칙. 프리야는 자기 이름으로 발행되면 부끄러울 문장은 절대 안 써요. 한 문장도요. 작업이 그걸 요구하면 건너뛰어요. 매번.
+    그웬: 규칙을 하나 더 추가한다는 조건에서만요. 새 규칙. 프리야는 자기 이름으로 발행되면 부끄러울 문장은 절대 안 써요. 한 문장도요. 작업이 그걸 요구하면 건너뛰어요. 매번.
 
 056. PRIYA: Then I'll skip almost everything in Queue Nine. They'll move me out in a week.
     프리야: 그럼 9번 대기열에서 거의 다 건너뛰게 돼요. 일주일이면 날 빼 버릴 거예요.
@@ -201,7 +201,7 @@
     데즈: 라레도에서 난 트럭을 잘 몰았어. 매일. 그래서 아무도 날 두 번 안 쳐다봤지.
 
 063. ROSA: Yes. With Gwen's new rule. And Priya. If you feel yourself starting to write one of those sentences, even a little, stop. Text Dez anything but "Kimbap."
-    로사: 승낙. 그웬의 새 규칙대로. 그리고 프리야. 그런 문장을 조금이라도 쓰기 시작하는 것 같으면 멈춰. 데즈한테 "김밥" 말고 아무거나 보내.
+    로사: 그래, 계속 둬. 그웬의 새 규칙대로. 그리고 프리야. 그런 문장을 조금이라도 쓰기 시작하는 것 같으면 멈춰. 데즈한테 "김밥" 말고 아무거나 보내.
 
 064. PRIYA: Third night. Two hundred late-package emails. Score back to ninety-seven. And forty Queue Nine tasks. Read. Skipped. Notes written.
     프리야: 셋째 밤. 배송 지연 메일 200개. 점수 97로 회복. 그리고 9번 대기열 작업 40개. 읽고. 건너뛰고. 메모 적고.
@@ -210,7 +210,7 @@
     나디아: 새로운 건요?
 
 066. PRIYA: The personas are getting more specific. Last night it was "retired teacher, Ohio." Tonight it's "retired teacher, Greene County, Ohio, widow, Methodist, worried about her grandson's phone." They're not inventing people anymore. They're describing a type of real person. Very exactly.
-    프리야: 인물 설정이 점점 구체적으로 돼요. 어젯밤엔 "은퇴 교사, 오하이오"였어요. 오늘 밤엔 "은퇴 교사, 오하이오 그린 카운티, 사별, 감리교인, 손자 폰을 걱정함." 더는 사람을 지어내는 게 아니에요. 진짜 사람의 한 유형을 묘사하는 거예요. 아주 정확하게.
+    프리야: 인물 설정이 점점 구체적으로 바뀌어요. 어젯밤엔 "은퇴 교사, 오하이오"였어요. 오늘 밤엔 "은퇴 교사, 오하이오 그린 카운티, 사별, 감리교인, 손자 폰을 걱정함." 더는 사람을 지어내는 게 아니에요. 진짜 사람의 한 유형을 묘사하는 거예요. 아주 정확하게.
 
 067. NADIA: Where would that kind of detail come from?
     나디아: 그런 세부 사항은 어디서 올까요?
@@ -222,7 +222,7 @@
     나디아: 트루트레이스처럼.
 
 070. PRIYA: Like two hundred and ten million profiles. I don't know that. But it's what I'd do if I were them. And that scares me. Because I'm starting to think like them.
-    프리야: 2억 1,000만 개 프로필처럼요. 그건 몰라요. 근데 내가 그쪽이라면 그렇게 할 거예요. 그리고 그게 무서워요. 그쪽처럼 생각하기 시작했으니까요.
+    프리야: 2억 1,000만 개 프로필 같은 거요. 그건 몰라요. 근데 내가 그쪽이라면 그렇게 할 거예요. 그리고 그게 무서워요. 그쪽처럼 생각하기 시작했으니까요.
 
 071. NADIA: Dez warned you about that.
     나디아: 데즈가 그거 경고했잖아요.
@@ -237,7 +237,7 @@
     프리야: 보냈어요. "김밥. 근데 그쪽을 이해하기 시작했어요. 그거 나쁜 거예요?"
 
 075. DEZ: Reply. "Understanding them is your job. Becoming them is not. You're still sending me the word. That's how I know."
-    데즈: 답장. "그쪽을 이해하는 게 네 일이야. 그쪽이 되는 건 아니고. 아직 나한테 그 단어를 보내잖아. 그걸로 알아."
+    데즈: 답장. "그쪽을 이해하는 게 네 일이야. 그쪽이 되는 건 아니고. 아직 나한테 그 단어를 보내잖아. 그걸 보면 알아."
 
 076. PRIYA: Fifth night. Something new. A message in my inbox on the platform. From a quality reviewer.
     프리야: 다섯째 밤. 새로운 거. 플랫폼 수신함에 메시지가 왔어요. 품질 검토자한테서.
@@ -257,8 +257,8 @@
 081. NADIA: Don't open—
     나디아: 열지—
 
-082. PRIYA: It's in the message. I can see it. A version of the AI bill message. In the voice of a nurse in Pennsylvania. And at the bottom, the reviewer's comment on the other writer's first draft. Four words.
-    프리야: 메시지 안에 있어요. 보여요. AI 법안 메시지의 한 버전. 펜실베이니아 간호사 목소리로. 그리고 맨 아래 다른 작가의 첫 초안에 대한 검토자 코멘트. 네 단어.
+082. PRIYA: It's in the message. I can see it. A version of the AI bill message. In the voice of a nurse in Pennsylvania. And at the bottom, the reviewer's comment on the other writer's first draft. Six words.
+    프리야: 메시지 안에 있어요. 보여요. AI 법안 메시지의 한 버전. 펜실베이니아 간호사 목소리로. 그리고 맨 아래 다른 작가의 첫 초안에 대한 검토자 코멘트. 여섯 단어.
 
 083. NADIA: What words?
     나디아: 무슨 단어요?
@@ -285,7 +285,7 @@
     프리야: 나한테 보낸 거죠.
 
 091. NADIA: Then that's a question for Gwen tomorrow. Not tonight. Tonight, you do late packages until six. And you text Dez.
-    나디아: 그럼 그건 내일 그웬한테 물을 거예요. 오늘 밤 말고. 오늘 밤엔 6시까지 배송 지연 메일 하고. 데즈한테 문자해요.
+    나디아: 그럼 그건 내일 그웬한테 물어볼 문제예요. 오늘 밤 말고. 오늘 밤엔 6시까지 배송 지연 메일 하고. 데즈한테 문자해요.
 
 092. PRIYA: "Kimbap. Real people are angrier."
     프리야: "김밥. 진짜 사람들은 더 화나 있음."
@@ -423,7 +423,7 @@
     그레이스: 프리야. 하나 물어봐도 돼요? 기자로서 말고요.
 
 137. PRIYA: Go ahead.
-    프리야: 해요.
+    프리야: 물어봐요.
 
 138. GRACE: When you read "Too polite. Real people are angrier." What did you feel?
     그레이스: "너무 공손함. 진짜 사람들은 더 화나 있음"을 읽었을 때. 어떤 기분이었어요?
@@ -435,7 +435,7 @@
     그레이스: 그러니까 프리야는 진짜네요.
 
 141. PRIYA: Badly is how you know.
-    프리야: 못하는 게 증거지.
+    프리야: 서툰 게 증거죠.
 
 142. ROSA: Tonight. Before you log in. Remember why you're there. Not for the queue. For Corey. For Joy. For Mrs. Oh's church friend. For the people whose names someone might be borrowing.
     로사: 오늘 밤. 로그인하기 전에. 왜 거기 있는지 기억해. 대기열 때문이 아니라. 코리를 위해. 조이를 위해. 미세스 오 교회 친구를 위해. 누가 이름을 빌려 쓰고 있을지 모를 사람들을 위해.
@@ -444,7 +444,7 @@
     프리야: 기억할게요.
 
 144. ROSA: And Priya. If anything is sent to your own email. Anything. Don't open it until Gwen is on the phone.
-    로사: 그리고 프리야. 개인 메일로 뭐가 오면. 뭐든. 그웬이 전화에 있을 때까지 열지 마.
+    로사: 그리고 프리야. 개인 메일로 뭐가 오면. 뭐든. 그웬이랑 통화 연결되기 전엔 열지 마.
 
 145. PRIYA: Why do you think something will be sent?
     프리야: 뭔가 올 거라고 왜 생각해요?

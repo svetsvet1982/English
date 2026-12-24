@@ -42,13 +42,13 @@
     칼: 그러기 전에 이 말은 해야겠어요. 일단 공개되면 헬릭스가 쫓아올 거예요. 변호사가 위협한 그 소송이요. 집. 연금. 그건 제가 막아 드릴 수 없어요. 신문사도 못 하고요.
 
 010. RAY: I know. I've read the contract four times. I'm not stupid. I'm just done.
-    레이: 알아요. 계약서를 네 번 읽었어요. 바보 아니에요. 그냥 끝난 거예요.
+    레이: 알아요. 계약서를 네 번 읽었어요. 바보 아니에요. 그냥 더는 못 참겠는 거예요.
 
 011. CAL: Okay. New tape. I keep the old one, from January, separate.
     칼: 알겠습니다. 새 테이프로요. 1월 거는 따로 보관할게요.
 
 012. RAY: Good. Keep them both.
-    레이: 좋아요. 둘 다 갖고 있어요.
+    레이: 좋아요. 둘 다 잘 갖고 계세요.
 
 013. CAL: It's March second, one-fourteen a.m., Washington, D.C. This conversation is on the record. Please say your name and your job.
     칼: 3월 2일 새벽 1시 14분, 워싱턴 D.C. 이 대화는 온 더 레코드입니다. 이름과 직업을 말씀해 주세요.
@@ -84,9 +84,9 @@
     칼: 복사기에 기록이 남는군요.
 
 024. RAY: Every copy, every badge, every time. When you started asking for that NDA at town hall, somebody checked who had copied it. There was one name.
-    레이: 모든 복사, 모든 출입증, 매번. 당신이 타운홀에서 그 비밀유지계약서를 요청하기 시작했을 때, 누가 그걸 복사했는지 확인했겠죠. 이름은 하나였어요.
+    레이: 모든 복사, 모든 출입증, 매번. 브레넌 씨가 타운홀에서 그 비밀유지계약서를 요청하기 시작했을 때, 누가 그걸 복사했는지 확인했겠죠. 이름은 하나였어요.
 
-025. CAL: Mine.
+025. CAL: My fault.
     칼: 제 탓이네요.
 
 026. RAY: No. Mine. I'm a water engineer. I know every pipe in that building, and I forgot about the copier.
@@ -138,7 +138,7 @@
     그레이스: 레이 씨네요. 진짜 레이 씨예요.
 
 042. RAY: And you're the one with the good nose. Swimming pool smell.
-    레이: 그리고 당신은 코 좋은 그 사람이고요. 수영장 냄새.
+    레이: 그리고 그쪽은 코 좋은 그분이고요. 수영장 냄새.
 
 043. GRACE: That was me. I'm so glad you're okay. We were so worried.
     그레이스: 그게 저예요. 무사하셔서 정말 다행이에요. 엄청 걱정했어요.
@@ -162,7 +162,7 @@
     레이: 다들 로니를 알죠. 나도 가르쳤어요. 어떻게 보면요. 필요하든 말든 다 가르쳐요.
 
 050. GWEN: Mr. Dobbs, I'm Gwen Ashford, the Courier's lawyer. I'm not your lawyer, and I want to be clear about that. But I'd like to give you some free advice. Do you want it?
-    그웬: 돕스 씨, 쿠리어 변호사 그웬 애시퍼드예요. 당신 변호사는 아니에요. 그건 분명히 해 두고 싶어요. 그래도 무료로 조언을 좀 드리고 싶은데, 들으실래요?
+    그웬: 돕스 씨, 쿠리어 변호사 그웬 애시퍼드예요. 돕스 씨 변호사는 아니에요. 그건 분명히 해 두고 싶어요. 그래도 무료로 조언을 좀 드리고 싶은데, 들으실래요?
 
 051. RAY: I'll take anything free.
     레이: 공짜면 뭐든 받죠.
@@ -191,8 +191,8 @@
 059. RAY: No. It says I can't share "confidential business information."
     레이: 아니요. "기밀 영업 정보"를 공유하면 안 된다고만 돼 있어요.
 
-060. GWEN: Then here's what I'll tell my readers, if anyone asks. Dumping chemicals in a creek without a permit is not a business secret. It's a violation. You can't hide a violation behind a contract.
-    그웬: 그럼 누가 물으면 독자들한테 이렇게 말할 거예요. 허가 없이 개울에 화학약품을 버리는 건 영업비밀이 아니다. 위반이다. 위반은 계약 뒤에 숨길 수 없다.
+060. GWEN: Then here's what I'll tell anyone who asks. Dumping chemicals in a creek without a permit is not a business secret. It's a violation. You can't hide a violation behind a contract.
+    그웬: 그럼 누가 물으면 이렇게 말할 거예요. 허가 없이 개울에 화학약품을 버리는 건 영업비밀이 아니다. 위반이다. 위반은 계약 뒤에 숨길 수 없다.
 
 061. RAY: I like her.
     레이: 이분 맘에 드네요.
@@ -288,7 +288,7 @@
     그웬: 그 문장은 전문 그대로 실을 거예요. 그쪽도 그렇게 말할 자격이 있어요. 그리고 독자들은 바로 그 옆에서 우리 설명을 읽을 자격이 있고요.
 
 092. ROSA: Five-oh-one. Deadline's passed. Everyone had their chance.
-    로사: 5시 1분. 기한 지났어. 모두 기회는 가졌어.
+    로사: 5시 1분. 기한 지났어. 다들 기회는 충분히 받았어.
 
 093. CAL: Wait. One more email. Priya, it's to you. It's the state health lab. Dr. Shah forwarded it, with the Marshes' permission.
     칼: 잠깐. 이메일 하나 더. 프리야, 너한테 온 거야. 주 보건국 연구소. 샤 박사가 마시네 허락받고 전달했어.
@@ -428,11 +428,11 @@
 138. GRACE: Wait, can I ask something? Sorry. What's a lede, exactly? I've been too embarrassed to ask for two months.
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 죄송해요. 리드가 정확히 뭐예요? 두 달 동안 창피해서 못 물어봤어요.
 
-139. CAL: It's the first sentence of a story. The one that has to make people keep reading. We spell it L-E-D-E, so the printers wouldn't confuse it with lead, the metal.
-    칼: 기사의 첫 문장. 사람들이 계속 읽게 만들어야 하는 문장. L-E-D-E라고 쓰는데, 인쇄소에서 금속 납을 뜻하는 lead랑 헷갈리지 않게 하려고 그런 거야.
+139. CAL: It's the first sentence of a story. The one that has to make people keep reading. It's spelled L-E-D-E so old printers wouldn't confuse it with lead, the metal.
+    칼: 기사의 첫 문장. 사람들이 계속 읽게 만들어야 하는 문장. L-E-D-E라고 쓰는데, 옛날 인쇄소에서 금속 납을 뜻하는 lead랑 헷갈리지 않게 하려고 그런 거야.
 
 140. GRACE: Okay. Thank you. I feel better.
-    그레이스: 네. 감사해요. 이제 좀 낫네요.
+    그레이스: 네. 감사해요. 이제 좀 후련하네요.
 
 141. CAL: Headline. "The Data Center That Drank a Town."
     칼: 제목. "마을을 마셔 버린 데이터센터."

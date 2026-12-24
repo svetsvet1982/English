@@ -21,7 +21,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 로비스트가 정확히 뭐예요?
 
 003. ROSA: Someone who's paid to persuade lawmakers. Legal. Ordinary. Thousands in this city. Unions have them. Hospitals have them. Your favorite charity has one.
-    로사: 의원들을 설득하라고 돈 받는 사람. 합법이야. 흔하고. 이 도시에 수천 명 있어. 노조도 있고. 병원도 있고. 네가 좋아하는 자선 단체도 하나 있어.
+    로사: 의원들을 설득하라고 돈 받는 사람. 합법이야. 흔하고. 이 도시에 수천 명 있어. 노조에도 있고. 병원에도 있고. 네가 좋아하는 자선 단체에도 하나 있어.
 
 004. GRACE: So lobbying isn't bad.
     그레이스: 그러니까 로비가 나쁜 건 아니네요.
@@ -42,7 +42,7 @@
     그웬: 조심해요. 로스 대너 고소장엔 회사 B라고 돼 있어요. 핼버슨이라고는 안 돼 있고요. 이 문서는 핼버슨이 베리티를 위해 로비한다고 해요. 그건 별개의 사실 두 개예요. 둘 다 실을 수 있어요. 아직 연결은 안 되고요.
 
 010. CAL: I know. But I'm allowed to feel something.
-    칼: 알아요. 근데 뭘 느끼는 건 허락되잖아요.
+    칼: 알아요. 근데 뭘 느끼는 것까진 괜찮잖아요.
 
 011. GWEN: Feel it quietly.
     그웬: 조용히 느껴요.
@@ -78,7 +78,7 @@
     그레이스: 영화관에서 자리 맡아 두는 것처럼요.
 
 022. GWEN: Like saving every seat. So no one else can sit down.
-    그웬: 자리를 전부 맡아 두는 것처럼요. 다른 아무도 못 앉게.
+    그웬: 자리를 전부 맡아 두는 것처럼요. 아무도 못 앉게.
 
 023. ROSA: And this bill?
     로사: 그럼 이 법안은?
@@ -180,10 +180,10 @@
     그레이스: 어제 전화했어요. "당신들 기사 안 기다릴 거예요. 우리 아들 이야기는 내 것이기도 하니까요"라고 했어요.
 
 056. GWEN: She's right. A source doesn't belong to us. She can speak wherever she wants.
-    그웬: 맞는 말이에요. 취재원은 우리 소유가 아니에요. 원하는 데서 어디서든 말할 수 있어요.
+    그웬: 맞는 말이에요. 취재원은 우리 소유가 아니에요. 원하는 곳 어디서든 말할 수 있어요.
 
 057. HALSEY: Thank you. The chair recognizes Mrs. Lorna Phelps, of Pike Creek.
-    핼시: 감사합니다. 위원장은 파이크크릭의 로나 펠프스 부인을 소개합니다.
+    핼시: 감사합니다. 위원장은 파이크크릭의 로나 펠프스 부인께 발언권을 드립니다.
 
 058. LORNA: Thank you, Senator Halsey. My name is Lorna Phelps. I'm a school cafeteria manager. My husband Glen is behind me. My son Corey is at home. He asked me not to say his whole story. So I'll say only what he allowed.
     로나: 감사합니다, 핼시 상원 의원님. 제 이름은 로나 펠프스입니다. 학교 급식실 관리자예요. 남편 글렌이 제 뒤에 있어요. 아들 코리는 집에 있어요. 자기 이야기를 다 하지는 말아 달래요. 그래서 그 애가 허락한 것만 말할게요.
@@ -198,19 +198,19 @@
     로나: 우리 아들은 열여섯이에요. 뇌전증이 있어요. 올봄에 챗봇이 그 애의 가장 친한 친구가 됐어요. 친구라면 절대 해선 안 될 말을 그 애한테 했어요. 그 애는 결국 중환자실에 갔어요. 회사에 편지를 썼더니 드문 사례라고 했어요.
 
 062. LORNA: I'm here because this bill says companies have to test their chatbots for children before they sell them. And they have to tell parents when something goes wrong. That's all. That's not scary. That's what we ask of car seats.
-    로나: 제가 여기 온 건 이 법안이 회사가 챗봇을 팔기 전에 아이들 대상으로 시험해야 한다고 하기 때문이에요. 그리고 뭔가 잘못되면 부모한테 알려야 한다고요. 그게 다예요. 그건 무서운 게 아니에요. 카시트한테 요구하는 거랑 같아요.
+    로나: 제가 여기 온 건 이 법안이 회사가 챗봇을 팔기 전에 아이들 대상으로 시험해야 한다고 하기 때문이에요. 그리고 뭔가 잘못되면 부모한테 알려야 한다고요. 그게 다예요. 그건 무서운 게 아니에요. 카시트에도 그 정도는 요구하잖아요.
 
 063. CAL: "That's what we ask of car seats." She wrote that herself.
-    칼: "카시트한테 요구하는 거랑 같아요." 그거 본인이 쓴 거야.
+    칼: "카시트에도 그 정도는 요구하잖아요." 그거 본인이 쓴 거야.
 
 064. LORNA: And I read this morning that Congress might pass a law that says Ohio can't do this. For ten years. Senator, in ten years, Corey will be twenty-six. I'd like him to get there.
     로나: 그리고 오늘 아침에 의회가 오하이오는 이걸 할 수 없다는 법을 통과시킬 수도 있다는 걸 읽었어요. 10년 동안. 의원님, 10년이면 코리는 스물여섯 살이에요. 그 애가 거기까지 갔으면 해요.
 
 065. HALSEY: Thank you, Mrs. Phelps. I have no questions. I think everyone in this room heard you.
-    핼시: 감사합니다, 펠프스 부인. 질문 없습니다. 이 방의 모두가 들었다고 생각합니다.
+    핼시: 감사합니다, 펠프스 부인. 질문 없습니다. 이 자리의 모두가 잘 들었을 겁니다.
 
 066. GRACE: The room is clapping. You're not supposed to clap at a hearing.
-    그레이스: 방에서 박수 쳐요. 청문회에선 박수 치면 안 되는데.
+    그레이스: 다들 박수 쳐요. 청문회에선 박수 치면 안 되는데.
 
 067. DEZ: Some rules are made to be broken.
     데즈: 어떤 규칙은 깨지라고 있는 거야.
@@ -315,7 +315,7 @@
     그웬: 그리고 그 사람 설명을 실어요. 온전히. 청원 도구. 파트너 목록. "검토하고 있다." 독자는 그 사람의 가장 좋은 변론도 알 자격이 있어요.
 
 101. PRIYA: But her explanation doesn't explain Queue Nine. A petition tool doesn't need people in Manila to rewrite messages in fifty voices.
-    프리야: 근데 그 설명은 9번 대기열을 설명 못 해요. 청원 도구는 마닐라 사람들이 메시지를 50가지 목소리로 다시 쓸 필요가 없잖아요.
+    프리야: 근데 그 설명은 9번 대기열을 설명 못 해요. 청원 도구라면 마닐라 사람들한테 메시지를 50가지 목소리로 다시 쓰게 할 필요가 없잖아요.
 
 102. GWEN: Exactly. That's the gap. Between her explanation and what Priya saw.
     그웬: 바로 그거예요. 그게 틈이에요. 그 사람 설명이랑 프리야가 본 것 사이의.
@@ -417,7 +417,7 @@
     칼: 이 모든 걸 시작한 여자. 빨래방 전에. 매달 자기 우물물 한 병씩, 날짜 적어서. 그 물이 누구를 위한 건지 누가 말해 주면 그만두겠다고 나한테 한 번 그랬어.
 
 135. GRACE: A contemporaneous note. In water.
-    그레이스: 동시대 메모네요. 물로 된.
+    그레이스: 동시 기록이네요. 물로 된.
 
 136. CAL: Yes. A note in water.
     칼: 그래. 물로 된 메모.
@@ -462,7 +462,7 @@
     로사: 그리고 그다음엔?
 
 150. PRIYA: Then I don't open it until Gwen is on the phone.
-    프리야: 그럼 그웬이 전화에 있을 때까지 안 열어요.
+    프리야: 그럼 그웬이랑 통화 연결되기 전엔 안 열어요.
 
 ---
 
@@ -476,7 +476,7 @@
 - **a prebuttal** — 선제 반박 (033–038)
 - **That's not a leak. That's journalism.** — 그건 유출이 아니라 저널리즘이다 (046)
 - **A source doesn't belong to us.** — 취재원은 우리 소유가 아니다 (056)
-- **That's what we ask of car seats.** — 카시트에게 요구하는 것과 같다 (062)
+- **That's what we ask of car seats.** — 카시트에도 그 정도는 요구한다 (062)
 - **a petition tool / partner lists** — 청원 도구 / 파트너 목록 (078, 080)
 - **That's a very serious accusation. / It was a question.** — 아주 심각한 비난이다 / 질문이었다 (086, 089)
 - **Legally, no. Socially, yes.** — 법적으로는 아니고 사회적으로는 맞다 (097)

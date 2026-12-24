@@ -56,8 +56,8 @@
 014. MRS. OH: I made rice porridge. Nobody has to eat. But it's here.
     미세스 오: 죽 끓였어. 아무도 안 먹어도 돼. 근데 여기 있어.
 
-015. GWEN: Here's what I know. The video was posted at three-oh-two a.m. By an account that was created yesterday. It was shared first by about four hundred accounts in the first hour. Priya?
-    그웬: 내가 아는 건 이거예요. 영상은 새벽 3시 2분에 올라왔어요. 어제 만들어진 계정에서요. 첫 한 시간 동안 약 400개 계정이 처음 공유했어요. 프리야?
+015. GWEN: Here's what I know. The video was posted at three-oh-two a.m. By an account that was created yesterday. In the first hour, it was shared by about four hundred accounts. Priya?
+    그웬: 내가 아는 건 이거예요. 영상은 새벽 3시 2분에 올라왔어요. 어제 만들어진 계정에서요. 첫 한 시간 동안 약 400개 계정이 공유했어요. 프리야?
 
 016. PRIYA: I checked forty of the first sharers. Thirty-one are from the ten-thousand-account network. Created in August. Same mistakes.
     프리야: 처음 공유한 계정 중 마흔 개를 확인했어요. 서른하나가 만 개 계정 네트워크 거예요. 8월에 만들어진. 같은 실수.
@@ -90,7 +90,7 @@
     그웬: 그리고 이건 중상이에요. 그레이스, 그 단어 적어요. 중상은 누군가를 더러워 보이게 하려고 만든 공격이에요. 흰 셔츠에 진흙을 묻히는 것처럼. 빨고 나서도 사람들은 진흙을 기억해요.
 
 026. MRS. OH: Not if you wash it right.
-    미세스 오: 제대로 빨면 아니야.
+    미세스 오: 제대로 빨면 안 그래.
 
 027. GWEN: Then we'll wash it right.
     그웬: 그럼 제대로 빨아야죠.
@@ -156,7 +156,7 @@
     조던: 전국 뉴스 사이트 세 곳이 기사를 썼어요. 셋 다 같은 표현을 써요. "기자 칼 브레넌이 돈을 받는 것으로 보이는 영상."
 
 048. GRACE: Wait, can I ask something? What does "purports to show" mean?
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "보이는 것으로 주장되는"이 무슨 뜻이에요?
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "퍼포츠 투 쇼"가 무슨 뜻이에요?
 
 049. GWEN: It means "claims to show." It's what careful newsrooms say when they don't know if something is real. It's fair. It's what we would write.
     그웬: "보여 준다고 주장하는"이라는 뜻이에요. 신중한 언론사가 뭔가 진짜인지 모를 때 쓰는 말이에요. 공정하죠. 우리도 그렇게 쓸 거예요.
@@ -216,7 +216,7 @@
     칼: 뭐래요?
 
 068. ABIGAIL: One agreed. One didn't. One of my biggest donors to the defense fund called too. He's pulling out. He said he can't be connected to "a scandal."
-    애비게일: 한 명은 동의했어요. 한 명은 안 했고요. 방어 기금 최대 기부자 중 한 명도 전화했어요. 빠진대요. "추문"에 연결될 수 없대요.
+    애비게일: 한 명은 동의했어요. 한 명은 안 했고요. 방어 기금 최대 기부자 중 한 명도 전화했어요. 빠진대요. "추문"에 엮일 수는 없대요.
 
 069. CAL: I'm sorry.
     칼: 미안해요.
@@ -240,19 +240,19 @@
     칼: 캐런. 전화하려던 참이었어.
 
 076. KAREN: You weren't. You never call first. Lily saw it. At school. During lunch. Someone showed her on their phone. In front of everyone.
-    캐런: 안 하려고 했잖아. 당신은 먼저 전화 안 해. 릴리가 봤어. 학교에서. 점심시간에. 누가 폰으로 보여 줬대. 다들 보는 앞에서.
+    캐런: 안 했을 거면서. 당신은 먼저 전화 안 해. 릴리가 봤어. 학교에서. 점심시간에. 누가 폰으로 보여 줬대. 다들 보는 앞에서.
 
 077. CAL: Is she okay?
     칼: 괜찮아?
 
-078. KAREN: She left school. She called me from the bathroom. She's home now. She wants to talk to you. I said wait until you were calm.
+078. KAREN: She left school. She called me from the bathroom. She's home now. She wants to talk to you. I told her to wait until you were calm.
     캐런: 학교에서 나왔어. 화장실에서 나한테 전화했어. 지금 집에 있어. 당신이랑 얘기하고 싶대. 당신이 진정할 때까지 기다리라고 했어.
 
 079. CAL: I'm calm.
     칼: 나 진정했어.
 
 080. KAREN: You're not. I can hear it. You do the thing where your voice gets very low and very slow.
-    캐런: 안 했어. 들려. 목소리가 엄청 낮아지고 엄청 느려지는 그거 하잖아.
+    캐런: 진정 안 됐어. 목소리에 다 드러나. 목소리가 엄청 낮아지고 엄청 느려지는 그거 하잖아.
 
 081. CAL: Karen. It's not me in the video.
     칼: 캐런. 영상 속 사람 나 아니야.
@@ -288,7 +288,7 @@
     칼: 알아.
 
 092. LILY: And the man in the video smiles with the left side of his mouth. You smile with the right side. I've been looking at your face for sixteen years. That's not your smile.
-    릴리: 그리고 영상 속 남자는 입 왼쪽으로 웃어. 아빠는 오른쪽으로 웃고. 열여섯 해 동안 아빠 얼굴을 봤잖아. 그건 아빠 미소가 아니야.
+    릴리: 그리고 영상 속 남자는 입 왼쪽으로 웃어. 아빠는 오른쪽으로 웃고. 16년 동안 아빠 얼굴을 봤잖아. 그건 아빠 미소가 아니야.
 
 093. CAL: Lily.
     칼: 릴리.
@@ -321,7 +321,7 @@
     릴리: 아빠. 이겨.
 
 103. CAL: It's not about winning, Lil.
-    칼: 이기는 게 문제가 아니야, 릴.
+    칼: 이기고 지는 문제가 아니야, 릴.
 
 104. LILY: Then prove it. Prove it's not you. And then win.
     릴리: 그럼 증명해. 아빠가 아니라는 걸. 그다음에 이겨.
@@ -405,7 +405,7 @@
     칼: 이틀. 그때쯤이면 영상 조회수가 2,000만일 거예요.
 
 131. NADIA: Yes. That's the cruelty of it. A lie takes forty-seven seconds. The truth takes two days and a report with footnotes.
-    나디아: 네. 그게 잔인한 점이에요. 거짓말은 47초 걸려요. 진실은 이틀이랑 각주 달린 보고서가 걸리고요.
+    나디아: 네. 그게 잔인한 점이에요. 거짓말은 47초 걸려요. 진실은 이틀에다 각주 달린 보고서까지 필요하고요.
 
 132. MRS. OH: Cal. Eat the porridge.
     미세스 오: 칼. 죽 먹어.
@@ -420,7 +420,7 @@
     칼: 그거 일라이한테 한 말이잖아요.
 
 136. MRS. OH: I say it to everyone. Bad days are the same for everyone.
-    미세스 오: 다들한테 해. 나쁜 날은 누구한테나 똑같아.
+    미세스 오: 누구한테나 해. 나쁜 날은 다 똑같으니까.
 
 137. GRACE: Cal. Can I say something?
     그레이스: 칼. 하나 말해도 돼요?
@@ -441,19 +441,19 @@
     로사: 누구?
 
 143. GRACE: Me.
-    그레이스: 나요.
+    그레이스: 제가요.
 
 144. ROSA: Grace.
     로사: 그레이스.
 
 145. GRACE: I was in Skopje. I heard Vesna. I saw the contract. I was in the room when Cal asked Shay about the donors. I know the story. And nobody has made a fake video of me yet.
-    그레이스: 난 스코페에 있었어요. 베스나 말을 들었어요. 계약서를 봤고요. 칼이 셰이한테 기부자 물어볼 때 그 방에 있었어요. 기사 내용 알아요. 그리고 아직 아무도 내 가짜 영상은 안 만들었어요.
+    그레이스: 전 스코페에 있었어요. 베스나 말을 들었어요. 계약서를 봤고요. 칼이 셰이한테 기부자 물어볼 때 그 방에 있었어요. 기사 내용 알아요. 그리고 아직 아무도 제 가짜 영상은 안 만들었어요.
 
 146. CAL: Yet.
     칼: 아직은.
 
 147. GRACE: Yet. That's why I should go now.
-    그레이스: 아직은. 그래서 지금 내가 가야 해요.
+    그레이스: 아직은. 그래서 지금 제가 가야 해요.
 
 148. ROSA: Gwen?
     로사: 그웬?

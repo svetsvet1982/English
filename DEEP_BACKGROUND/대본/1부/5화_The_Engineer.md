@@ -30,7 +30,7 @@
     그레이스: 폰은 상자에.
 
 006. CAL: Eli would be proud.
-    칼: 일라이가 자랑스러워하겠다.
+    칼: 일라이가 보면 뿌듯해하겠다.
 
 007. GRACE: What's that? Is that a tape recorder? Like, with an actual tape?
     그레이스: 그게 뭐예요? 녹음기예요? 진짜 테이프 들어가는 거요?
@@ -60,7 +60,7 @@
     그레이스: 두 줄 떨어진 데 세웠어요. 그냥 앉아 있어요.
 
 016. CAL: He's watching to see if anyone followed us. Give him a minute.
-    칼: 우리 따라온 사람 있는지 보고 있는 거야. 잠깐 시간을 줘.
+    칼: 우리 따라온 사람 있는지 보고 있는 거야. 잠깐 기다려.
 
 017. GRACE: He's getting out. He's coming. Oh my God, he's coming to my side.
     그레이스: 내려요. 와요. 세상에, 제 쪽으로 와요.
@@ -99,7 +99,7 @@
     레이: 좋아요. 한마디라도 하기 전에 규칙부터 알아야겠어요. 인터넷에서 찾아봤는데 다들 말이 달라요. 내가 한 말은 어떻게 되는 거예요?
 
 029. CAL: That's a fair question, and you should ask it every time. There are four ways we can talk. You get to choose, and we agree on it before you say anything. Not after.
-    칼: 정당한 질문이고, 매번 물어보셔야 해요. 우리가 대화하는 방식은 네 가지예요. 선택은 선생님이 하시고, 말씀하시기 전에 합의해요. 나중이 아니라요.
+    칼: 타당한 질문이고, 매번 물어보셔야 해요. 우리가 대화하는 방식은 네 가지예요. 선택은 선생님이 하시고, 말씀하시기 전에 합의해요. 나중이 아니라요.
 
 030. RAY: Go.
     레이: 말해 봐요.
@@ -152,7 +152,7 @@
 046. CAL: No. You sign your texts "R." I'd like to know it, so I can protect it. But you don't have to tell me.
     칼: 아니요. 문자에 "R"이라고만 서명하시잖아요. 알고 싶긴 해요. 그래야 지켜 드릴 수 있으니까요. 하지만 말씀 안 하셔도 돼요.
 
-047. RAY: Ray. Ray Dobbs. That's my real name. Deep background. For now. And I want to change my mind later if I need to.
+047. RAY: Ray. Ray Dobbs. That's my real name. Deep background. For now. And I want to be able to change my mind later if I need to.
     레이: 레이. 레이 돕스. 진짜 이름이에요. 딥 백그라운드로. 일단은. 그리고 필요하면 나중에 마음을 바꿀 수 있으면 해요.
 
 048. CAL: You can always move toward the record. Background to on the record. You can't go the other way once it's printed.
@@ -255,7 +255,7 @@
     그레이스: 그러고는 그걸 "돌려놨다"고 공을 챙기는 거고요.
 
 081. RAY: That's the beautiful part, if you're a lawyer. The same water they're dumping illegally is the water that makes their reported number look small.
-    레이: 변호사 입장에선 그게 아름다운 부분이죠. 불법으로 버리는 바로 그 물이, 보고 수치를 작아 보이게 만드는 물이에요.
+    레이: 변호사 입장에선 그게 기가 막힌 부분이죠. 불법으로 버리는 바로 그 물이, 보고 수치를 작아 보이게 만드는 물이에요.
 
 082. CAL: Who knows about this? Inside the company?
     칼: 회사 안에서 이걸 누가 알아요?
@@ -384,13 +384,13 @@
     그레이스: 칼, 어떤 기분이어야 할지 모르겠어요. 그분 너무 겁먹었어요. 그리고 너무 용감해요. 그게 가능해요? 둘이 동시에요?
 
 124. CAL: That's the only kind of brave there is. If you're not scared, it's not brave. It's just not paying attention.
-    칼: 용기는 원래 그런 것밖에 없어. 무섭지 않으면 그건 용기가 아니야. 그냥 주의를 안 기울이는 거지.
+    칼: 용기란 원래 그런 거야. 무섭지 않으면 그건 용기가 아니야. 그냥 상황 파악을 못 하는 거지.
 
 125. GRACE: Can I ask something? You told him you'd go to jail before giving up his name. Did you mean that?
     그레이스: 뭐 하나 여쭤봐도 돼요? 이름을 넘기느니 감옥에 가겠다고 하셨잖아요. 진심이었어요?
 
 126. CAL: Every word.
-    칼: 한 마디 한 마디 다.
+    칼: 한 마디도 빠짐없이.
 
 127. GRACE: Has that ever happened? To you?
     그레이스: 그런 일이 실제로 있었어요? 칼한테?
@@ -399,7 +399,7 @@
     칼: 아직은. 내가 존경하는 사람들한텐 있었어. 이 일을 오래 하면, 누가 묻기 전에 어떻게 할지 정해 둬야 해. 막상 물어 올 땐 생각할 시간이 없거든.
 
 129. GRACE: Okay. I'm deciding now. I'd go too.
-    그레이스: 알겠어요. 지금 정할게요. 저도 갈 거예요.
+    그레이스: 알겠어요. 지금 정할게요. 저도 감옥에 갈 거예요.
 
 130. CAL: Don't decide that over pancakes. Decide it when you've had some sleep.
     칼: 팬케이크 먹으면서 그런 거 정하지 마. 잠 좀 자고 나서 정해.
@@ -437,7 +437,7 @@
 141. CAL: Rosa—
     칼: 로사—
 
-142. ROSA: No, Cal. Not on the phone, not on a Saturday, not while I'm holding a leaf blower. You know what you're asking for. You're asking to put someone inside, under a false identity, on a private property.
+142. ROSA: No, Cal. Not on the phone, not on a Saturday, not while I'm holding a leaf blower. You know what you're asking for. You're asking to put someone inside, under a false identity, onto private property.
     로사: 안 돼, 칼. 전화로는 안 되고, 토요일엔 안 되고, 낙엽 청소기 들고 있을 땐 안 돼. 네가 뭘 요구하는지 알잖아. 가짜 신분으로 사유지 안에 사람을 넣겠다는 거야.
 
 143. CAL: I know exactly what I'm asking for.

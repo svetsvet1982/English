@@ -89,8 +89,8 @@
 025. CAL: "Some voters received unsigned postcards warning that voting illegally is a crime. Election officials say the postcards were not sent by the county. If you are registered, you can vote."
     칼: "일부 유권자는 불법 투표는 범죄라고 경고하는 서명 없는 엽서를 받았다. 선거 당국은 엽서가 카운티에서 보낸 것이 아니라고 밝혔다. 등록돼 있다면 투표할 수 있다."
 
-026. GRACE: "If you are registered, you can vote." Six words. For Agnes's neighbors.
-    그레이스: "등록돼 있다면 투표할 수 있다." 여섯 단어. 아그네스 이웃들을 위해.
+026. GRACE: "If you are registered, you can vote." Seven words. For Agnes's neighbors.
+    그레이스: "등록돼 있다면 투표할 수 있다." 일곱 단어. 아그네스 이웃들을 위해.
 
 027. CAL: And Corwin. "Grant Corwin said Sunday that he did not know about the list or the data sharing. He fired his field director. 'I don't want a single vote I didn't earn,' he said."
     칼: 그리고 코윈. "그랜트 코윈은 일요일에 명단이나 데이터 공유에 대해 몰랐다고 말했다. 그는 현장 국장을 해고했다. '내가 얻지 않은 표는 한 표도 원하지 않는다'고 그는 말했다."
@@ -135,7 +135,7 @@
     그레이스: 그리고 페이지. 이메일.
 
 041. PRIYA: "A former campaign staffer, unnamed at her request, provided a screenshot of an email from an address at Ridgeline signed 'Claire.' The email was copied to an address at a Moscow firm that the U.S. Treasury sanctioned in 2025 for efforts to influence American elections."
-    프리야: "이름을 밝히지 말아 달라고 한 전직 캠프 직원은 리지라인 주소에서 '클레어'라고 서명한 이메일의 스크린숏을 제공했다. 이 이메일은 미국 재무부가 2025년 미국 선거에 영향을 미치려 한 혐의로 제재한 모스크바 회사의 주소에 참조로 발송됐다."
+    프리야: "이름을 밝히지 말아 달라고 한 전직 캠프 직원은 리지라인 주소에서 '클레어'라고 서명한 이메일의 스크린숏을 제공했다. 이 이메일은 미국 재무부가 2025년 미국 선거에 영향을 미치려 한 혐의로 제재한 모스크바 회사의 주소가 참조로 들어가 있었다."
 
 042. GWEN: Ridgeline had one day for that question. Say so.
     그웬: 리지라인은 그 질문에 하루를 받았어요. 그렇다고 써요.
@@ -183,13 +183,13 @@
     칼: 네 이름을 걸었네.
 
 057. GRACE: Rosa said, when something goes wrong, it's your name. So it should be my name when it goes out too.
-    그레이스: 로사가 뭔가 잘못되면 네 이름이라고 했잖아요. 그럼 나갈 때도 내 이름이어야죠.
+    그레이스: 로사가 뭔가 잘못되면 네 이름이라고 했잖아요. 그럼 나갈 때도 제 이름이어야죠.
 
 058. GWEN: That's the box. Short. True. No adjectives.
     그웬: 그게 박스예요. 짧고. 사실이고. 형용사 없이.
 
 059. GRACE: Wait, can I ask something? Cal, what does "publish and be damned" mean? Rosa wrote it on a sticky note on my screen last month. I never asked.
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 칼, "발행하고 욕먹자"가 무슨 뜻이에요? 로사가 지난달 내 화면에 포스트잇으로 붙여 놨는데 한 번도 안 물어봤어요.
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 칼, "발행하고 욕먹자"가 무슨 뜻이에요? 로사가 지난달 제 화면에 포스트잇으로 붙여 놨는데 한 번도 안 물어봤어요.
 
 060. CAL: It's old. Two hundred years old. A British duke was told a woman would publish embarrassing letters about him unless he paid her. He wrote back four words. "Publish and be damned."
     칼: 오래된 말이야. 200년 됐어. 한 영국 공작한테 어떤 여자가 돈을 안 주면 그에 관한 창피한 편지들을 내겠다고 했대. 그가 네 단어로 답장했어. "발행하고 욕먹어라."
@@ -291,7 +291,7 @@
     로사: 정말이야. 전쟁 중에 지하실에서 신문을 운영했어. 예순이었지. "난 준비 안 됐어요. 아무도 준비 안 돼 있어요. 근데 신문은 내일 나와요"라고 했어.
 
 093. VESNA: Then I'm in good company.
-    베스나: 그럼 좋은 사람들이랑 같이 있는 거네요.
+    베스나: 그럼 전 좋은 분들 틈에 있는 거네요.
 
 094. JORDAN: Messages. Joanna. "My grandmother says good luck. She doesn't know what it's for. She says it anyway."
     조던: 메시지. 조애나. "우리 할머니가 행운을 빈대요. 뭘 위한 건지는 몰라요. 그래도 빈대요."
@@ -327,13 +327,13 @@
     로사: 그레이스. 3분. 누가 읽어? 한 줄씩.
 
 105. GRACE: Agnes reads herself.
-    그레이스: 아그네스가 자기를 읽어요.
+    그레이스: 아그네스는 자기 이야기를 읽어요.
 
 106. AGNES: Agnes Pelc. Eighty-one. Born in that room, in 1947. I'm voting tomorrow. Then I'm feeding everyone.
     아그네스: 아그네스 펠크. 여든하나. 1947년 저 방에서 태어났어. 내일 투표할 거야. 그다음 다들 먹일 거고.
 
 107. GRACE: Ruben reads himself.
-    그레이스: 루벤이 자기를 읽어요.
+    그레이스: 루벤은 자기 이야기를 읽어요.
 
 108. RUBEN: Ruben Ortega. Thirty-two. Born in McAllen. Army. My birth certificate is in my pocket. I'm voting with my daughter watching.
     루벤: 루벤 오르테가. 서른둘. 맥앨런 출생. 육군. 출생증명서는 주머니에 있어요. 딸이 보는 앞에서 투표할 거예요.
@@ -357,7 +357,7 @@
     데즈: 정직한 전화 460통. 케이크 얘기를 9분 동안 한 아주머니 한 분. 투표하신대요.
 
 115. GRACE: And Mrs. Oh reads us.
-    그레이스: 그리고 미세스 오가 우리를 읽어요.
+    그레이스: 그리고 미세스 오는 우리 이야기를 읽어요.
 
 116. MRS. OH: Me?
     미세스 오: 나?
@@ -399,7 +399,7 @@
     로사: 그건 전통이야. 편집장이 말해.
 
 129. GRACE: Then you say it. You're still the editor. I'm only borrowing the chair.
-    그레이스: 그럼 로사가 말해요. 로사가 아직 편집장이잖아요. 난 의자를 빌린 것뿐이에요.
+    그레이스: 그럼 로사가 말해요. 로사가 아직 편집장이잖아요. 전 의자를 빌린 것뿐이에요.
 
 130. ROSA: I told you not to say that.
     로사: 그 말 하지 말라고 했잖아.

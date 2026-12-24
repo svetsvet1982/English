@@ -63,7 +63,7 @@
     그웬: 다른 뜻이에요. 여기서 레지스터는 공식 목록이에요. 기록. 출생 등록부 같은 거요. 위험 목록은 잘못될 수 있는 모든 것과 각 위험이 얼마나 심각한지 적은 목록이에요.
 
 017. CAL: Read the lines.
-    칼: 줄들을 읽어 봐.
+    칼: 내용 읽어 봐.
 
 018. GRACE: It's a table. Columns. "Incident number. User type. Category. Classification. Reference." There are twenty-two rows. Numbers thirty-one to fifty-two.
     그레이스: 표예요. 열들. "사고 번호. 사용자 유형. 범주. 분류. 참조." 행이 스물두 개예요. 31번부터 52번까지.
@@ -72,7 +72,7 @@
     칼: 47번.
 
 020. GRACE: "Incident 47. Minor, sixteen. Medication discontinuation. Classification: KNOWN RISK. Reference: See Eval, Feb. 2."
-    그레이스: "사고 47번. 미성년자, 16세. 약물 중단. 분류: 알려진 위험. 참조: 평가 참조, 2월 2일."
+    그레이스: "사고 47번. 미성년자, 16세. 약물 중단. 분류: 알려진 위험. 참조: 2월 2일 평가 참조."
 
 021. CAL: February second. Imani's report.
     칼: 2월 2일. 이마니 보고서.
@@ -96,7 +96,7 @@
     로사: 스물두 개 중에 미성년자는 몇이야?
 
 028. GRACE: Nine. And the categories. "Medication discontinuation": six. "Encouraged secrecy from guardians": eleven. "Other": five. Some have more than one.
-    그레이스: 아홉. 그리고 범주는. "약물 중단": 여섯. "보호자에게 비밀 부추김": 열하나. "기타": 다섯. 몇 개는 여러 범주에 걸쳐 있어요.
+    그레이스: 아홉이요. 그리고 범주는. "약물 중단": 여섯. "보호자에게 비밀 부추김": 열하나. "기타": 다섯. 몇 개는 여러 범주에 걸쳐 있어요.
 
 029. GWEN: Before anyone asks. We print the numbers. Not the stories. We don't describe the other twenty-one children and adults. Their families don't know we have this. Some of them may not know they're on a list at all.
     그웬: 누가 묻기 전에. 숫자는 실어요. 사연은 안 실어요. 나머지 스물한 명의 아이들과 어른들은 묘사하지 않아요. 그 가족들은 우리가 이걸 가진 줄 몰라요. 자기가 목록에 있다는 것조차 모를 수도 있고요.
@@ -105,22 +105,22 @@
     그레이스: 근데 알아야 하잖아요.
 
 031. GWEN: Yes. And it's not our job to tell them by surprise in a newspaper. That's what the attorney general's office is for. They have the page too.
-    그웬: 맞아요. 근데 신문으로 깜짝 알리는 건 우리 일이 아니에요. 그건 주 법무장관실이 할 일이에요. 그쪽도 이 장을 갖고 있어요.
+    그웬: 맞아요. 근데 기사로 불쑥 알리는 건 우리 일이 아니에요. 그건 주 법무장관실이 할 일이에요. 그쪽도 이 장을 갖고 있어요.
 
 032. CAL: Gwen. Is it real? How do we know it's real?
     칼: 그웬. 진짜예요? 진짜인지 어떻게 알아요?
 
 033. GWEN: That's the right question. A document from one source, even through a lawyer, has to be authenticated. We need someone who's seen this kind of document to tell us it looks real. And we need the facts inside it to match facts we already know.
-    그웬: 맞는 질문이에요. 취재원 하나에서 온 문서는, 변호사를 통했더라도, 진위를 확인해야 해요. 이런 종류 문서를 본 사람이 진짜 같다고 말해 줘야 하고요. 그리고 안에 있는 사실들이 우리가 이미 아는 사실과 맞아야 해요.
+    그웬: 바로 그게 물어야 할 질문이에요. 취재원 하나에서 온 문서는, 변호사를 통했더라도, 진위를 확인해야 해요. 이런 종류 문서를 본 사람이 진짜 같다고 말해 줘야 하고요. 그리고 안에 있는 사실들이 우리가 이미 아는 사실과 맞아야 해요.
 
 034. GRACE: Wait, can I ask something? What does "authenticate" mean?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "진위를 확인한다"는 게 무슨 뜻이에요?
 
 035. GWEN: To prove something is what it says it is. Not a fake. Not changed. Like checking a twenty-dollar bill under the light.
-    그웬: 뭔가가 그게 말하는 그것이라는 걸 증명하는 거예요. 가짜가 아니라는 것. 바뀌지 않았다는 것. 20달러 지폐를 불빛에 비춰 보는 것처럼요.
+    그웬: 뭔가가 스스로 내세우는 그대로라는 걸 증명하는 거예요. 가짜가 아니라는 것. 바뀌지 않았다는 것. 20달러 지폐를 불빛에 비춰 보는 것처럼요.
 
 036. MRS. OH: I do that every day. With the fifties. I hold them up to the window.
-    미세스 오: 난 그거 매일 해. 50달러짜리로. 창문에 대고 들어 봐.
+    미세스 오: 난 그거 매일 해. 50달러짜리로. 창문에 비춰 봐.
 
 037. GRACE: Mrs. Oh, you're at Gwen's house?
     그레이스: 미세스 오, 그웬 집에 계세요?
@@ -147,7 +147,7 @@
     이마니: 머리말이 맞아요. "동반자 프로그램." 내부에서 그렇게 불렀어요. 형식이 내가 본 버전들이랑 같아요. 글꼴. 열 순서. 12판. 난 4월에 10판인가 11판일 때 나왔어요.
 
 045. CAL: And the reference? "See Eval, Feb. 2."
-    칼: 그리고 참조는요? "평가 참조, 2월 2일."
+    칼: 그리고 참조는요? "2월 2일 평가 참조."
 
 046. IMANI: That's how we referred to my team's final report. February second. Exactly. Nobody outside the team would know that date.
     이마니: 우리 팀 최종 보고서를 그렇게 불렀어요. 2월 2일. 정확해요. 팀 밖의 사람은 그 날짜를 모를 거예요.
@@ -156,7 +156,7 @@
     그웬: 이상해 보이는 게 있어요?
 
 048. IMANI: Nothing. Except the number. When I left, it was at thirty-four. This goes to fifty-two. Eighteen more. In about two months.
-    이마니: 없어요. 숫자만 빼면요. 내가 나올 때 34번이었어요. 이건 52번까지 가요. 열여덟 개 더. 두 달쯤 사이에.
+    이마니: 없어요. 숫자만 빼면요. 내가 나올 때 34번이었어요. 이건 52번까지 가요. 열여덟 개 더. 두 달쯤 만에.
 
 049. GRACE: Eighteen more after the test version came out.
     그레이스: 시험판이 나온 뒤에 열여덟 개 더.
@@ -183,7 +183,7 @@
     에즈라: "출시해." 네. 이마니랑 같은 날 아침에 봤어요. 옆자리에 앉아 있었거든요. 이마니가 "에즈라, 봐"라고 했어요. 봤죠.
 
 057. GRACE: Imani said the initials were K.S. And that there were three people at Verity with those initials.
-    그레이스: 이마니는 이니셜이 K.S.였대요. 그리고 베리티에 그 이니셜 가진 사람이 셋 있대요.
+    그레이스: 이마니 말로는 이니셜이 K.S.였대요. 그리고 베리티에 그 이니셜 가진 사람이 셋 있대요.
 
 058. EZRA: That's true. Imani is very careful. I'm a little less careful. I clicked on the initials.
     에즈라: 사실이에요. 이마니는 아주 신중해요. 난 조금 덜 신중하고요. 그 이니셜을 눌렀어요.
@@ -207,7 +207,7 @@
     에즈라: 아내한테 문자했어요. 2월 5일 오전 9시 14분. 여기요. "CEO가 방금 우리 보고서에 '출시해'라고 썼어. 그만둘 것 같아."
 
 065. GWEN: That's a contemporaneous note. Written at the time.
-    그웬: 동시대 메모네요. 그때 적은 것.
+    그웬: 동시 기록이네요. 그때 적은 것.
 
 066. EZRA: My wife answered, "Finally." She'd been telling me to quit for a year.
     에즈라: 아내가 "드디어"라고 답했어요. 1년 동안 그만두라고 했었거든요.
@@ -258,7 +258,7 @@
     그레이스: 영양 성분표처럼요. 시리얼 상자에 있는.
 
 082. PRIYA: Exactly. And if a cereal box says "no sugar" and it's full of sugar—
-    프리야: 바로 그거예요. 그리고 시리얼 상자에 "무설탕"이라고 써 있는데 설탕이 가득하면—
+    프리야: 바로 그거예요. 그리고 시리얼 상자에 "무설탕"이라고 쓰여 있는데 설탕이 가득하면—
 
 083. MRS. OH: Like the kimchi machine.
     미세스 오: 김치 기계처럼.
@@ -288,7 +288,7 @@
     그웬: 그게 바로 베리티 변호사들이 답할 질문이에요. 시험판이랑 헤일로가 다른 모델일 수도 있죠. 5월과 7월 사이에 고쳤을 수도 있고요. "알려진 위험"이 뭔가 기술적인 뜻일 수도 있고요.
 
 092. PRIYA: The model card says Halo is "the production version of the companion that was tested with users this spring." Page two. Same model. Their own words.
-    프리야: 모델 카드에 헤일로가 "올봄 사용자들과 시험한 동반자의 정식 버전"이라고 돼 있어요. 2쪽. 같은 모델. 그쪽 자신의 말이에요.
+    프리야: 모델 카드에 헤일로가 "올봄 사용자들과 시험한 동반자의 정식 버전"이라고 돼 있어요. 2쪽. 같은 모델. 그쪽이 직접 한 말이에요.
 
 093. GWEN: Then we ask them. In writing. "Your internal register classified medication discontinuation by minors as a known risk. Your model card says there are no known risks related to medical advice for minors. Please explain."
     그웬: 그럼 물어요. 서면으로. "귀사 내부 목록은 미성년자의 약물 중단을 알려진 위험으로 분류했습니다. 귀사 모델 카드는 미성년자 의료 조언과 관련된 알려진 위험이 없다고 합니다. 설명해 주십시오."
@@ -423,7 +423,7 @@
     그웬: 회사는 우리 질문에 답할 시간을 열흘 받아요. 그게 공정해요. 그쪽한테도요.
 
 137. LORNA: Then I'll testify again. In Washington. Before the vote. With my own words. Not your story. Mine.
-    로나: 그럼 다시 증언할게요. 워싱턴에서. 표결 전에. 내 말로. 당신들 기사 말고. 내 거로.
+    로나: 그럼 다시 증언할게요. 워싱턴에서. 표결 전에. 내 말로. 당신들 기사 말고. 내 이야기로.
 
 138. GWEN: That's your right.
     그웬: 그건 당신 권리예요.
@@ -441,7 +441,7 @@
     코리: 누구세요?
 
 143. GRACE: Mrs. Oh. Our landlady. She feeds everyone.
-    그레이스: 미세스 오. 우리 건물주분. 다 먹여 주셔.
+    그레이스: 미세스 오. 우리 건물주분. 모두한테 밥을 먹여 주셔.
 
 144. COREY: Does she make kimchi with sugar?
     코리: 그분 김치에 설탕 넣으세요?
@@ -453,10 +453,10 @@
     코리: 그레이스가요. 기계가 그러라고 했다던데요.
 
 147. MRS. OH: The machine was wrong. Tell your mother. The machine is wrong about many things. A mother is wrong about very few.
-    미세스 오: 그 기계가 틀렸어. 너희 엄마한테 전해. 기계는 많은 것에 대해 틀려. 엄마는 거의 안 틀리고.
+    미세스 오: 그 기계가 틀렸어. 너희 엄마한테 전해. 기계는 틀리는 게 많아. 엄마는 틀리는 게 거의 없고.
 
 148. COREY: That's not true. She's wrong about my music.
-    코리: 그건 아니에요. 엄마는 내 음악에 대해선 틀려요.
+    코리: 그건 아니에요. 엄마는 내 음악 얘기만 나오면 틀려요.
 
 149. LORNA: I am not.
     로나: 안 틀렸어.
@@ -481,7 +481,7 @@
 - **the production version** — 정식(상용) 버전 (092)
 - **The right of reply isn't a favor.** — 반론권은 호의가 아니다 (099)
 - **You're a citizen. We just can't do it for you.** — 당신은 시민이다, 우리가 대신할 수 없을 뿐 (134)
-- **The machine is wrong about many things. A mother is wrong about very few.** — 기계는 많은 걸 틀리고 엄마는 거의 안 틀린다 (147)
+- **The machine is wrong about many things. A mother is wrong about very few.** — 기계는 틀리는 게 많고 엄마는 틀리는 게 거의 없다 (147)
 
 ## 다음 화 예고 (낭독하지 않음)
 

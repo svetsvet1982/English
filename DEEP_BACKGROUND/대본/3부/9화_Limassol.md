@@ -123,7 +123,7 @@
     칼: 5분이요. 대략.
 
 037. ANA: He tells everyone that. Mr. Brennan. And you must be Grace. The one who wrote the first message?
-    아나: 삼촌은 다들한테 그 말 해요. 브레넌 씨. 그리고 그레이스 씨죠. 첫 메시지 쓴 사람?
+    아나: 삼촌은 누구한테나 그 말 해요. 브레넌 씨. 그리고 그레이스 씨죠. 첫 메시지 쓴 사람?
 
 038. GRACE: That was Jordan, actually. Our fact-checker. I'm the one who asks too many questions.
     그레이스: 사실 그건 조던이에요. 우리 팩트체커요. 저는 질문을 너무 많이 하는 사람이고요.
@@ -153,7 +153,7 @@
     칼: 대화를 녹음해도 될까요? 허락하실 때만이요.
 
 047. ANA: Yes. You may record. I'm saying it clearly, for your machine. I give permission.
-    아나: 네. 녹음해도 돼요. 당신 기계를 위해 분명히 말할게요. 허락합니다.
+    아나: 네. 녹음해도 돼요. 녹음기에 남도록 분명히 말할게요. 허락합니다.
 
 048. CAL: Thank you. August thirty-first. Limassol. On background. Ana, what did you do at Nyx?
     칼: 고맙습니다. 8월 31일. 리마솔. 온 백그라운드. 아나, 닉스에서 무슨 일을 하셨어요?
@@ -239,8 +239,8 @@
 075. GRACE: Nothing?
     그레이스: 아무것도요?
 
-076. ANA: A letter that said "received." That's all. Five months of "received."
-    아나: "접수되었습니다"라는 편지 한 통. 그게 다예요. 다섯 달째 "접수되었습니다."
+076. ANA: A letter that said "received." That's all. Months of "received."
+    아나: "접수되었습니다"라는 편지 한 통. 그게 다예요. 몇 달째 "접수되었습니다."
 
 077. CAL: Ana, I need to tell you something honestly. Our lawyer will want to know how this document was obtained. If we use it, we'll describe it carefully. We won't say how you got it.
     칼: 아나, 솔직하게 말씀드릴 게 있어요. 우리 변호사는 이 문서를 어떻게 얻었는지 알고 싶어 할 거예요. 쓰게 되면 아주 신중하게 묘사할 거예요. 당신이 어떻게 얻었는지는 말하지 않을 거고요.
@@ -249,7 +249,7 @@
     아나: 알아요. 그 변호사 얘기 읽었어요. 그웬. 조던 말로는 무서운 분이래요.
 
 079. CAL: She frightens everyone who deserves it.
-    칼: 그럴 만한 사람만 무서워해요.
+    칼: 그럴 만한 사람들만 겁주죠.
 
 080. ANA: Then I'm safe. Here. My laptop. I won't send it to you. Ever. You can look at it here, in this room, and take notes. Like your Commerce woman.
     아나: 그럼 난 안전하겠네요. 여기요. 내 노트북. 절대 보내 주진 않을 거예요. 여기, 이 방에서 보고 메모해도 돼요. 당신네 상무부 여자처럼요.
@@ -399,7 +399,7 @@
     칼: 조던답네요.
 
 129. ANA: And because of Tina. I owe it to her.
-    아나: 그리고 티나 때문에요. 그분한테 빚졌어요.
+    아나: 그리고 티나 때문에요. 그분한테 갚아야 할 빚이 있어요.
 
 130. CAL: It's ten past twelve. I'm turning off the recorder.
     칼: 12시 10분이에요. 녹음기 끕니다.

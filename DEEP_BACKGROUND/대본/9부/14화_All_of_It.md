@@ -84,13 +84,13 @@
     로사: 당연히 해냈지. 커피 있어? 나 말고. 나는 금지야. 냄새만 맡고 싶어.
 
 024. MRS. OH: Barley tea for you. Coffee for everyone else. You can smell theirs.
-    미세스 오: 넌 보리차. 다른 사람들은 커피. 남의 거 냄새 맡아.
+    미세스 오: 넌 보리차. 다른 사람들은 커피. 넌 남들 커피 냄새나 맡아.
 
 025. ROSA: Grace. My chair.
     로사: 그레이스. 내 의자.
 
 026. GRACE: It's here. I didn't move it. I sat in the other one for three months. Your chair felt wrong.
-    그레이스: 여기 있어요. 안 옮겼어요. 석 달 동안 다른 의자에 앉았어요. 로사 의자는 이상한 느낌이었어요.
+    그레이스: 여기 있어요. 안 옮겼어요. 석 달 동안 다른 의자에 앉았어요. 로사 의자엔 앉기가 좀 그랬어요.
 
 027. ROSA: Sit in it now.
     로사: 지금 거기 앉아.
@@ -108,7 +108,7 @@
     그레이스: 폰은 상자에. 일라이?
 
 032. ELI: In the box. All of them. Even Rosa's. She has a flip phone now. Doctor's orders. Fewer emails.
-    일라이: 상자에. 전부. 로사 것도요. 이제 폴더폰 써요. 의사 지시래요. 이메일 줄이라고.
+    일라이: 상자에 넣었어요. 전부. 로사 것도요. 이제 폴더폰 써요. 의사 지시래요. 이메일 줄이라고.
 
 033. GRACE: Okay. The last read. Out loud. Every word. I read. You stop me if anything is wrong. Gwen, you stop me first.
     그레이스: 좋아요. 마지막 낭독. 소리 내서. 한 단어도 빼지 않고. 내가 읽어요. 뭐든 틀리면 멈춰 줘요. 그웬, 그웬이 제일 먼저 멈춰 줘요.
@@ -156,7 +156,7 @@
     로사: 난 규칙을 말해 줬지. 레몬은 네가 찾았어. 그게 일이야.
 
 048. GRACE: Paragraphs four to thirty. The tapes. Dunning's reports. Claire's testimony. "Weather, Claire." Victor's eleven refusals. Mike's photos. Vera's statement. On the record. With her name.
-    그레이스: 넷째부터 서른째 문단. 테이프. 더닝 보고서. 클레어 증언. "날씨지, 클레어." 빅터의 열한 번 거부. 마이크 사진. 베라 진술. 온 더 레코드. 실명으로.
+    그레이스: 넷째부터 서른 번째 문단까지. 테이프. 더닝 보고서. 클레어 증언. "날씨지, 클레어." 빅터의 열한 번 거부. 마이크 사진. 베라 진술. 온 더 레코드. 실명으로.
 
 049. GWEN: Read me the paragraph about Vera.
     그웬: 베라 문단 읽어 줘요.
@@ -174,7 +174,7 @@
     그웬: 좋아요.
 
 054. GRACE: Paragraph thirty-one. The one I'm proudest of. "What we don't know."
-    그레이스: 서른한째 문단. 내가 제일 자랑스러운 거. "우리가 모르는 것."
+    그레이스: 서른한 번째 문단. 내가 제일 자랑스러운 거. "우리가 모르는 것."
 
 055. CAL: Read it slowly.
     칼: 천천히 읽어.
@@ -228,7 +228,7 @@
     일라이: 내 이름이요? 바이라인에? 그 모든 일 다음에?
 
 072. GRACE: You fixed the printer. And you know what else you did. We don't. That's why your name is there.
-    그레이스: 프린터 고쳤잖아요. 그리고 다른 것도 했고요. 그건 우리가 몰라요. 그래서 이름이 들어가는 거예요.
+    그레이스: 프린터 고쳤잖아요. 그리고 다른 일도 했다는 거, 본인은 알잖아요. 우린 모르고요. 그래서 이름이 들어가는 거예요.
 
 073. ELI: Priya?
     일라이: 프리야?
@@ -270,7 +270,7 @@
     칼: 클레어는?
 
 086. GWEN: Claire's lawyer. "Ms. Montague stands by every word of her sworn testimony. She has no further comment. She asked us to add one line. 'Tell Mr. Brennan the thirty-four dollars was the easiest thing I've done in two years.'"
-    그웬: 클레어 변호사. "몬태규 씨는 선서 증언의 모든 단어를 유지한다. 더 이상 논평은 없다. 한 줄 덧붙여 달라고 했다. '브레넌 씨한테 34달러가 2년 동안 한 일 중에 제일 쉬운 일이었다고 전해 줘요.'"
+    그웬: 클레어 변호사. "몬태규 씨는 선서 증언 내용을 한 마디도 빠짐없이 고수한다. 더 이상 논평은 없다. 한 줄 덧붙여 달라고 했다. '브레넌 씨한테 34달러가 2년 동안 한 일 중에 제일 쉬운 일이었다고 전해 줘요.'"
 
 087. GRACE: We're not printing that.
     그레이스: 그건 안 실어요.
@@ -327,7 +327,7 @@
     티나: 우리 다 있어요. 마이크. 케일럽. 그리고 케일럽 여동생. 우겼어요. 벌써 소파에서 자요.
 
 105. CALEB: I'm awake. I'm drinking Ray's lemonade. At five in the morning. Mom said it's a special day.
-    케일럽: 나 깼어요. 레이 레모네이드 마시고 있어요. 새벽 5시에. 엄마가 특별한 날이래요.
+    케일럽: 저 안 자요. 레이 레모네이드 마시고 있어요. 새벽 5시에. 엄마가 특별한 날이래요.
 
 106. MIKE: Grace. I printed the photo. The bridge. The new railing. I put it on the fridge. Next to Caleb's drawing.
     마이크: 그레이스. 사진 인쇄했어요. 다리. 새 난간. 냉장고에 붙였어요. 케일럽 그림 옆에.
@@ -344,7 +344,7 @@
 110. GWEN: I'm bringing a new opening.
     그웬: 새 오프닝 가져갈게요.
 
-111. VERA: You've said that for nine weeks.
+111. VERA: You've been saying that for nine weeks.
     베라: 9주째 그 말 하네요.
 
 112. CLARA: We're here. In Essex. It's ten fifty here. Bernard made tea. He insists on watching. He says he wants to see "the boy" again.
@@ -393,10 +393,10 @@
     일라이: 문자. 로렌. 한 단어.
 
 127. GRACE: "Watching"?
-    그레이스: "Watching"?
+    그레이스: "보고 있음"이요?
 
 128. ELI: "Watching." And then a second one. "I didn't say that."
-    일라이: "Watching." 그리고 두 번째. "I didn't say that."
+    일라이: "보고 있음." 그리고 두 번째 문자. "난 그 말 안 했어요."
 
 129. PRIYA: Five fifty-five.
     프리야: 5시 55분.

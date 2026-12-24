@@ -7,7 +7,7 @@
 > - 배경: 라레도 모텔 방, 첫 체크인(월요일 새벽 5시) → 트라이코스트 본사, 신입 교육과 주니어(월요일 오전) → 운전사 휴게실, 오지와 커피(화요일 저녁) → 배차 사무실, 봉투(수요일 오후 3시) → 트럭 휴게소 공중전화(수요일 오후 4시) → 샌안토니오행 고속도로, 렌터카(수요일 밤) → 샌안토니오 모텔, 전화들(목요일). 2028년 2월 21일~24일.
 > - 등장인물: Dez, Cal(전화), Junior(트래비스 킨케이드), HR Clerk, Ozzie(고참 운전사), Rosa(전화), Gwen(전화), Armando(전화), Dez's Mother(전화)
 > - 난이도: B1–B2 · 턴 수: 150
-> - 이번 화의 핵심 표현: "orientation", "a family company", "no receipts", "an envelope", "That's not my job.", "report sick", "walk away", "Come home with your eyes."
+> - 이번 화의 핵심 표현: "orientation", "a family company", "no receipts", "an envelope", "That's not my job.", "call in sick", "walk away", "Come home with your eyes."
 > - 복선/연결: 영수증 없는 현금 보너스를 거절한 데즈 · 2022년에 아들을 잃은 고참 운전사 오지 · 주니어가 내민 두꺼운 봉투와 여섯 줄 중 세 번째 규칙 · 사흘 만의 이탈 · 아르만도가 연결한 두 사람 — 2019년 숨진 운전사의 어머니, 그리고 웨이드 콜린스의 공개 이혼 기록(→5부 8화)
 
 ---
@@ -72,7 +72,7 @@
     데즈: 군대에 있었거든요. 서명하기 전엔 다 읽으라고 배웠어요.
 
 020. HR CLERK: Take your time. I'll get more coffee. It's terrible.
-    인사 직원: 천천히 하세요. 커피 더 가져올게요. 형편없어요.
+    인사 직원: 천천히 하세요. 커피 더 가져올게요. 형편없는 커피지만요.
 
 021. DEZ: "Employee agrees not to discuss company operations with any outside party." "Employee agrees that all bonuses are at the discretion of management."
     데즈: "직원은 회사 운영에 대해 외부인과 논의하지 않을 것에 동의한다." "직원은 모든 보너스가 경영진의 재량에 따름에 동의한다."
@@ -87,7 +87,7 @@
     인사 직원: 마음대로 하세요. 주니어가 금요일까진 받고 싶어 할 거예요.
 
 025. JUNIOR: There he is. The veteran who reads. I heard about you from HR. You took a form home.
-    주니어: 저기 있네. 서류 읽는 참전 군인. 인사과한테 들었어. 서류를 집에 가져갔다며.
+    주니어: 저기 있네. 서류 읽는 참전 군인. 인사과에서 들었어. 서류를 집에 가져갔다며.
 
 026. DEZ: Old habit. In the Army, a man who signs without reading ends up guarding a fence in the desert for a year.
     데즈: 오래된 습관이에요. 군대에선 안 읽고 서명하는 사람이 사막에서 1년 동안 울타리 지키게 되거든요.
@@ -105,7 +105,7 @@
     데즈: 세금 때문에요.
 
 031. JUNIOR: We don't do receipts for bonuses, Turner. It's a gift. From the family. You don't ask your grandmother for a receipt on your birthday.
-    주니어: 보너스엔 영수증 안 해, 터너. 선물이야. 가족이 주는 거. 생일날 할머니한테 영수증 달라고 안 하잖아.
+    주니어: 보너스엔 영수증 같은 거 없어, 터너. 선물이야. 가족이 주는 거. 생일날 할머니한테 영수증 달라고 안 하잖아.
 
 032. DEZ: Then I'll pass on the bonus. I'll just take my paycheck.
     데즈: 그럼 보너스는 사양할게요. 월급만 받을게요.
@@ -129,7 +129,7 @@
     데즈: 알겠어요. 오지랑 다니고, 야적장 익히고, 서류 익힐게요. 천천히요. 천천히가 빠른 거니까요.
 
 039. JUNIOR: Turner. One thing. In this family, people do favors for each other. Small favors. When I ask you for a favor, I expect a yes.
-    주니어: 터너. 하나만. 이 가족에선 서로 부탁을 들어줘. 작은 부탁. 내가 부탁하면 '예'를 기대해.
+    주니어: 터너. 하나만. 이 가족에선 서로 부탁을 들어줘. 작은 부탁. 내가 부탁하면 '네'라는 대답을 기대해.
 
 040. DEZ: What kind of favor?
     데즈: 어떤 부탁이요?
@@ -144,7 +144,7 @@
     칼: 오지가 누구야?
 
 044. DEZ: An old driver. Thirty-one years on the road. He talks about his granddaughter in nursing school. He shows everyone her picture.
-    데즈: 나이 든 운전사. 31년 운전했대. 간호대 다니는 손녀 얘기를 해. 다들한테 그 애 사진을 보여 줘.
+    데즈: 나이 든 운전사. 31년 운전했대. 간호대 다니는 손녀 얘기를 해. 모두한테 그 애 사진을 보여 줘.
 
 045. CAL: And the bonus?
     칼: 보너스는?
@@ -156,7 +156,7 @@
     칼: 주니어는 어떻게 받아들였어?
 
 048. DEZ: He said "strange." And then he said that in this family, when he asks for a favor, he expects a yes.
-    데즈: "이상하다"고 하더라. 그러고는 이 가족에선 자기가 부탁하면 '예'를 기대한다고 했어.
+    데즈: "이상하다"고 하더라. 그러고는 이 가족에선 자기가 부탁하면 '네'라는 대답을 기대한다고 했어.
 
 049. CAL: What favor?
     칼: 무슨 부탁?
@@ -174,7 +174,7 @@
     칼: 느낌은 어때?
 
 054. DEZ: Not yet. But close.
-    데즈: 아직은. 근데 가까워.
+    데즈: 아직은 아니야. 근데 거의 왔어.
 
 055. CAL: Then you're one day closer to home.
     칼: 그럼 집에 하루 더 가까워진 거네.
@@ -201,7 +201,7 @@
     오지: 물어봐.
 
 063. DEZ: You show everyone your granddaughter's picture. But you never talk about her father.
-    데즈: 손녀 사진은 다들한테 보여 주시잖아요. 근데 그 애 아버지 얘기는 한 번도 안 하세요.
+    데즈: 손녀 사진은 모두한테 보여 주시잖아요. 근데 그 애 아버지 얘기는 한 번도 안 하세요.
 
 064. OZZIE: You notice too much. I told you that yesterday.
     오지: 넌 너무 많이 알아채. 어제도 말했잖아.
@@ -213,7 +213,7 @@
     오지: 우리 아들. 레이 주니어. 용접공이었어. 2021년에 어깨를 다쳤지. 의사한테 받은 약, 그다음엔 친구한테 받은 약. 2022년에 죽었어. 손녀 열여섯 번째 생일에. 그 애가 발견했어.
 
 067. DEZ: I'm so sorry.
-    데즈: 정말 죄송해요.
+    데즈: 정말 유감이에요.
 
 068. OZZIE: She's going to be a nurse because of it. She says she wants to be the person who gets there in time.
     오지: 그 애는 그 일 때문에 간호사가 되려는 거야. 제때 도착하는 사람이 되고 싶대.
@@ -255,7 +255,7 @@
     데즈: 네. 오지, 커피 고마워요. 의자도요.
 
 081. JUNIOR: Sit. Here's that small favor. On your way out tonight, there's a diner on the frontage road. The Rio Grande Diner. A friend of the family will be in the back booth at six. Give him this.
-    주니어: 앉아. 그 작은 부탁이야. 오늘 밤 나가는 길에 측도로에 식당이 하나 있어. 리오그란데 다이너. 6시에 가족의 친구가 뒤쪽 칸막이 자리에 있을 거야. 이걸 줘.
+    주니어: 앉아. 그 작은 부탁이야. 오늘 밤 나가는 길에 고속도로 옆길에 식당이 하나 있어. 리오그란데 다이너. 6시에 가족의 친구가 뒤쪽 칸막이 자리에 있을 거야. 이걸 줘.
 
 082. DEZ: An envelope.
     데즈: 봉투네요.
@@ -273,7 +273,7 @@
     데즈: 두껍네요.
 
 087. JUNIOR: Turner. I asked for a favor. I told you on Monday. When I ask, I expect a yes.
-    주니어: 터너. 부탁했잖아. 월요일에 말했지. 내가 부탁하면 '예'를 기대한다고.
+    주니어: 터너. 부탁했잖아. 월요일에 말했지. 내가 부탁하면 '네'라는 대답을 기대한다고.
 
 088. DEZ: I'm sorry, Junior. I don't carry envelopes. I drive trucks.
     데즈: 미안해요, 주니어. 전 봉투 안 날라요. 트럭을 몰죠.
@@ -354,7 +354,7 @@
     로사: 사흘.
 
 114. DEZ: Three days. I'm sorry, Rosa. I know you wanted more. I know the story wanted more.
-    데즈: 사흘. 미안해, 로사. 더 원했던 거 알아. 기사도 더 원했다는 것도 알고.
+    데즈: 사흘. 미안해, 로사. 더 원했던 거 알아. 기사에도 더 필요했다는 거 알고.
 
 115. ROSA: I wanted you to come home. That's what I wanted. You did exactly what you promised. Walking away is not failure. Grace taught us that.
     로사: 난 네가 집에 오길 원했어. 그게 내가 원한 거야. 넌 약속한 대로 정확히 했어. 떠나는 건 실패가 아니야. 그레이스가 가르쳐 줬잖아.
@@ -366,7 +366,7 @@
     데즈: 오후 3시 10분, 그 사람 사무실. "그 작은 부탁이야." "6시에 가족의 친구가 뒤쪽 칸막이 자리에 있을 거야. 이걸 줘." "열지 마. 세지도 마." "다들 봉투 날라."
 
 118. GWEN: Good. That's firsthand. You heard it yourself. One source, but the best kind of one source. We don't say what was in the envelope. We say what he asked you to do, and what he said.
-    그웬: 좋아요. 그건 직접 들은 거예요. 직접 들었잖아요. 취재원 하나지만 가장 좋은 종류의 하나죠. 봉투 안에 뭐가 있었는지는 말 안 해요. 그 사람이 뭘 하라고 했고 뭐라고 말했는지를 말하죠.
+    그웬: 좋아요. 그게 직접 증언이에요. 직접 들었잖아요. 취재원 하나지만 가장 확실한 종류예요. 봉투 안에 뭐가 있었는지는 말 안 해요. 그 사람이 뭘 하라고 했고 뭐라고 말했는지를 말하죠.
 
 119. DEZ: I don't know what was in it. I never touched it.
     데즈: 안에 뭐가 있었는지 몰라. 손도 안 댔어.
@@ -393,10 +393,10 @@
     데즈: 고마워요, 아르만도. 우리 엄마도 같은 말을 해요. 성경 구절을 더 섞어서요.
 
 127. ARMANDO: And I have two things for you. Both on paper. Both public. Both the kind of thing you can stand behind.
-    아르만도: 그리고 줄 게 두 가지 있어요. 둘 다 서류로. 둘 다 공개된 거. 둘 다 책임질 수 있는 종류예요.
+    아르만도: 그리고 줄 게 두 가지 있어요. 둘 다 서류로. 둘 다 공개된 거. 둘 다 믿고 기사에 쓸 수 있는 거예요.
 
 128. DEZ: Go ahead.
-    데즈: 말해요.
+    데즈: 말씀하세요.
 
 129. ARMANDO: One. The mother of the boy who died in 2019. Señora Maribel Lozano. I called her last night. I told her someone is finally writing about Tri-Coast. She wants to talk. On the record. She kept everything. His phone. His texts from that night.
     아르만도: 하나. 2019년에 죽은 그 애 엄마요. 마리벨 로사노 부인. 어젯밤에 전화했어요. 드디어 트라이코스트에 대해 쓰는 사람이 있다고 했죠. 얘기하고 싶대요. 실명으로요. 다 갖고 있대요. 아들 폰. 그날 밤 문자들.
@@ -438,10 +438,10 @@
     오지: 떠났더라. 주니어가 하루 종일 기분이 엉망이야. 스테이플러를 집어던졌어.
 
 142. DEZ: I'm sorry if it makes trouble for you, Ozzie. You were kind to me. I didn't want that to cost you anything.
-    데즈: 오지한테 문제가 생기면 죄송해요. 저한테 잘해 주셨잖아요. 그게 오지한테 손해가 되는 건 싫었어요.
+    데즈: 저 때문에 오지가 곤란해지면 죄송해요. 저한테 잘해 주셨잖아요. 그게 오지한테 손해가 되는 건 싫었어요.
 
 143. OZZIE: It doesn't. I'm an old man who shows everybody his granddaughter's picture. Nobody worries about me.
-    오지: 안 생겨. 난 다들한테 손녀 사진 보여 주는 늙은이야. 아무도 날 신경 안 써.
+    오지: 안 생겨. 난 모두한테 손녀 사진 보여 주는 늙은이야. 아무도 날 신경 안 써.
 
 144. DEZ: Why did you call?
     데즈: 왜 전화하셨어요?

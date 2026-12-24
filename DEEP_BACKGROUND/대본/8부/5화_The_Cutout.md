@@ -27,7 +27,7 @@
     그웬: 유지.
 
 005. PRIYA: Arrow. Harbor Gate to Corwin Holdings. One hundred twenty million dollars. December 2027. Public. Corwin's own disclosure and the business news.
-    프리야: 화살표. 하버 게이트에서 코윈 홀딩스로. 1억 2,000만 달러. 2027년 12월. 공개. 코윈 자체 공개서랑 경제 뉴스.
+    프리야: 화살표. 하버 게이트에서 코윈 홀딩스로. 1억 2,000만 달러. 2027년 12월. 공개. 코윈 본인의 재산 공개서랑 경제 뉴스.
 
 006. GWEN: Keep.
     그웬: 유지.
@@ -39,7 +39,7 @@
     그웬: 유지.
 
 009. PRIYA: The Forum to Ridgeline. Six million. Public. The Forum's tax form. Ridgeline to Vardar Digital. Public. Katerina's filing in Skopje.
-    프리야: 포럼에서 리지라인으로. 600만. 공개. 포럼 세금 신고서. 리지라인에서 바르다르 디지털로. 공개. 스코페의 카테리나 신고서.
+    프리야: 포럼에서 리지라인으로. 600만. 공개. 포럼 세금 신고서. 리지라인에서 바르다르 디지털로. 공개. 카테리나가 찾은 스코페 신고서.
 
 010. GWEN: Keep. Both.
     그웬: 유지. 둘 다.
@@ -66,10 +66,10 @@
     칼: 버나드처럼. 컷아웃은 자기가 컷아웃이라는 걸 몰라도 돼.
 
 018. DEZ: And a pass-through is the same idea with money. Money comes in one side, goes out the other. The middle company keeps a little. Just enough to look like a business.
-    데즈: 그리고 패스스루는 돈에 대한 같은 생각이야. 돈이 한쪽으로 들어와서 다른 쪽으로 나가. 중간 회사는 조금 챙기고. 사업처럼 보일 만큼만.
+    데즈: 그리고 패스스루는 같은 개념을 돈에 적용한 거야. 돈이 한쪽으로 들어와서 다른 쪽으로 나가. 중간 회사는 조금 챙기고. 사업처럼 보일 만큼만.
 
 019. MRS. OH: Like a pipe. The pipe doesn't drink the water. It just carries it.
-    미세스 오: 파이프처럼. 파이프는 물을 안 마셔. 그냥 날라.
+    미세스 오: 파이프처럼. 파이프는 물을 안 마셔. 그냥 실어 나를 뿐이지.
 
 020. TEO: Here. Harbor Gate Partners' annual report. London. Public. They hold some of their cash in stablecoins now. Many funds do. And on page eleven—
     테오: 여기요. 하버 게이트 파트너스 연례 보고서. 런던. 공개예요. 요즘 현금 일부를 스테이블코인으로 들고 있어요. 많은 펀드가 그래요. 그리고 11쪽에—
@@ -81,7 +81,7 @@
     테오: 당연히 11쪽이죠. "디지털 자산 재무 주소." 지갑 하나. 공개적으로 적혀 있어요. 킬의 재무 지갑처럼요. 좋은 관행이죠. 투자자들이 확인하길 원하니까요.
 
 023. CAL: And you checked.
-    칼: 그리고 당신이 확인했고.
+    칼: 그리고 확인해 봤군요.
 
 024. TEO: I'm an investor in curiosity. December eleventh, 2027. Harbor Gate's wallet sent eighteen million dollars in ANCR to another wallet. A wallet that isn't Harbor Gate's. I'll call it Wallet Y.
     테오: 난 호기심에 투자하는 사람이에요. 2027년 12월 11일. 하버 게이트 지갑이 다른 지갑으로 ANCR 1,800만 달러를 보냈어요. 하버 게이트 것이 아닌 지갑. 지갑 Y라고 부를게요.
@@ -168,13 +168,13 @@
     로사: 그건 그레이스 문제네.
 
 052. GRACE: Hey!
-    그레이스: 저기요!
+    그레이스: 너무해요!
 
 053. ROSA: Cal and Priya go.
     로사: 칼이랑 프리야가 가.
 
 054. GRACE: Rosa. Before anything. It's Tuesday. Did you go?
-    그레이스: 로사. 무엇보다 먼저. 화요일이에요. 갔어요?
+    그레이스: 로사. 다른 거 하기 전에요. 화요일이에요. 갔어요?
 
 055. ROSA: I went. This morning. Seven a.m.
     로사: 갔어. 오늘 아침. 7시에.
@@ -183,7 +183,7 @@
     그레이스: 그래서요?
 
 057. ROSA: They took blood. And an EKG. They want me to do a stress test. Next week. On a treadmill.
-    로사: 피 뽑았어. 그리고 심전도. 다음 주에 부하 검사 하재. 러닝머신에서.
+    로사: 피 뽑았어. 그리고 심전도. 다음 주에 운동 부하 검사 하재. 러닝머신에서.
 
 058. MRS. OH: Next week. You'll go.
     미세스 오: 다음 주. 갈 거지.
@@ -222,7 +222,7 @@
     칼: 더 말씀하시기 전에. 언제든 멈추셔도 돼요. 뭘 쓰지 말라고 하셔도 되고요. 그리고 포럼 소유 문서는 하나도 원하지 않아요.
 
 070. JOANNA: I didn't bring any. I'm not stupid. I signed a confidentiality agreement. I have a lawyer. She says I can tell you what I personally saw and did. And that the law protects people who report possible election crimes.
-    조애나: 하나도 안 가져왔어요. 바보 아니에요. 비밀 유지 계약서에 서명했어요. 변호사도 있어요. 내가 직접 보고 한 걸 당신들한테 말할 수 있대요. 그리고 법이 선거 범죄 가능성을 신고하는 사람을 보호한대요.
+    조애나: 하나도 안 가져왔어요. 그렇게 멍청하진 않아요. 비밀 유지 계약서에 서명했어요. 변호사도 있어요. 내가 직접 보고 한 걸 당신들한테 말할 수 있대요. 그리고 선거 범죄일 수 있는 일을 신고하는 사람은 법이 보호한대요.
 
 071. PRIYA: Have you reported it?
     프리야: 신고했어요?
@@ -303,7 +303,7 @@
     프리야: 묻지 않은 은행.
 
 097. JOANNA: I read that story too. That's when I quit. In August. I read about the compliance officer who was told to close the alert. Mei. And I thought, "I'm the one who counts it. And nobody asked me either."
-    조애나: 그 기사도 읽었어요. 그때 그만뒀어요. 8월에. 경보를 닫으라는 지시를 받은 컴플라이언스 직원에 대한 기사요. 메이. 그리고 생각했죠. "그걸 세는 건 나야. 그리고 아무도 나한테도 안 물었어."
+    조애나: 그 기사도 읽었어요. 그때 그만뒀어요. 8월에. 경보를 닫으라는 지시를 받은 컴플라이언스 직원에 대한 기사요. 메이. 그리고 생각했죠. "그걸 세는 건 나야. 근데 나한테도 아무도 안 물어봤어."
 
 098. GRACE: She left because of Mei.
     그레이스: 메이 때문에 그만뒀네요.
@@ -315,7 +315,7 @@
     조애나: 하나도 빠짐없이요. 내 손글씨로. 초록색 공책에. 회사에서 입력한 그날 밤에 적었어요. 변호사가 사본을 FBI에 줬어요. 페이지를 보여 주는 건 된대요. 주는 건 말고. 보여 주는 거.
 
 101. PRIYA: A contemporaneous note.
-    프리야: 동시대 메모.
+    프리야: 당시 적어 둔 메모.
 
 102. JOANNA: That's what my lawyer called it.
     조애나: 변호사도 그렇게 불렀어요.
@@ -336,7 +336,7 @@
     칼: 상사가 누구였어요?
 
 108. JOANNA: The chief financial officer. But he didn't decide anything. He said once, on the phone, "Evan, the Ridgeline money is in." And Evan said, "Good. Tell Claire."
-    조애나: 최고재무책임자요. 근데 그 사람은 아무것도 결정 안 했어요. 한 번 전화로 "에번, 리지라인 돈 들어왔어요"라고 했어요. 그러니까 에번이 "좋아. 클레어한테 말해"라고 했어요.
+    조애나: 최고재무책임자요. 근데 그 사람은 아무것도 결정 안 했어요. 한 번 전화로 "에번, 리지라인 돈 들어왔어요"라고 했어요. 그러자 에번이 "좋아. 클레어한테 말해"라고 했어요.
 
 109. GRACE: "Tell Claire."
     그레이스: "클레어한테 말해."
@@ -351,7 +351,7 @@
     칼: 두 번째는 언제였어요?
 
 113. JOANNA: In my last week. August. Someone from Ridgeline called. The CFO put it on speaker by mistake. A woman. She said, "Claire wants the Pennsylvania numbers by Friday." Then he took it off speaker.
-    조애나: 마지막 주에요. 8월. 리지라인에서 누가 전화했어요. 최고재무책임자가 실수로 스피커로 받았어요. 여자였어요. "클레어가 금요일까지 펜실베이니아 숫자를 원해요"라고 했어요. 그러고 그가 스피커를 껐어요.
+    조애나: 마지막 주에요. 8월. 리지라인에서 누가 전화했어요. 최고재무책임자가 실수로 스피커로 받았어요. 여자였어요. "클레어가 금요일까지 펜실베이니아 수치를 달래요"라고 했어요. 그러고 그가 스피커를 껐어요.
 
 114. CAL: Did you write that down?
     칼: 그거 적으셨어요?
@@ -372,7 +372,7 @@
     프리야: 포럼은 리지라인한테서 2,400만, HGP US 홀딩스한테서 1,580만을 받아요. 2027년 10월부터 12월까지. 송금 전부 마이애미 캘러웨이 트러스트에서.
 
 120. GWEN: One witness. Named. With contemporaneous notes. Already reported to the FEC and the FBI. Strong. One source.
-    그웬: 증인 하나. 실명. 동시대 메모 있음. 이미 연방선거관리위원회와 FBI에 신고. 강해요. 취재원 하나.
+    그웬: 증인 하나. 실명. 당시 적어 둔 메모 있음. 이미 연방선거관리위원회와 FBI에 신고. 강해요. 취재원 하나.
 
 121. PRIYA: The total matches the tax form. Twenty-four plus fifteen point eight. Thirty-nine point eight million. Exactly the public number.
     프리야: 합계가 세금 신고서랑 일치해요. 2,400만 더하기 1,580만. 3,980만. 공개 숫자랑 정확히 같아요.
@@ -384,7 +384,7 @@
     칼: 그럼 마이애미에서 포럼으로 가는 화살표는요?
 
 124. GWEN: Still dotted. Teo's light goes out at the exchange. Joanna's light turns on at Callaway Trust. Both in Miami. Same months. But nobody has seen the dollars walk from one building to the other. We draw it dotted. And we say why.
-    그웬: 아직 점선이에요. 테오 불빛은 환전소에서 꺼지고. 조애나 불빛은 캘러웨이 트러스트에서 켜져요. 둘 다 마이애미. 같은 몇 달. 근데 달러가 한 건물에서 다른 건물로 걸어가는 걸 본 사람은 없어요. 점선으로 그려요. 그리고 이유를 말해요.
+    그웬: 아직 점선이에요. 테오 불빛은 환전소에서 꺼지고. 조애나 불빛은 캘러웨이 트러스트에서 켜져요. 둘 다 마이애미. 같은 시기. 근데 달러가 한 건물에서 다른 건물로 걸어가는 걸 본 사람은 없어요. 점선으로 그려요. 그리고 이유를 말해요.
 
 125. GRACE: Wait, can I ask something? Is it legal? Foreign money going to a think tank that gives money to ads for a candidate?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그게 합법이에요? 외국 돈이 한 후보 광고에 돈을 대는 싱크탱크로 가는 게?
@@ -411,7 +411,7 @@
     로사: 그리고 클레어는?
 
 133. GWEN: Joanna heard "Tell Claire" and "Claire wants the Pennsylvania numbers." Vesna heard "Tell C." The Lantern brief says "client lead: C.M." Four people. Different places. One name. Or one letter.
-    그웬: 조애나는 "클레어한테 말해"랑 "클레어가 펜실베이니아 숫자를 원한다"를 들었어요. 베스나는 "C한테 전해 줘요"를 들었고요. 랜턴 개요엔 "고객 측 책임자: C.M."이라고 돼 있어요. 네 사람. 다른 장소. 이름 하나. 아니면 글자 하나.
+    그웬: 조애나는 "클레어한테 말해"랑 "클레어가 펜실베이니아 수치를 원한다"를 들었어요. 베스나는 "C한테 전해 줘요"를 들었고요. 랜턴 개요엔 "고객 측 책임자: C.M."이라고 돼 있어요. 네 사람. 다른 장소. 이름 하나. 아니면 글자 하나.
 
 134. CAL: Is it enough to name Claire Montague?
     칼: 클레어 몬태규 이름을 대기에 충분해요?
@@ -438,7 +438,7 @@
     그웬: 긴 파이프니까요.
 
 142. ROSA: Questions go out Friday. To the Forum. Ridgeline. Harbor Gate. Callaway. Corwin's campaign. Halvorsen. Claire Montague. Vardar Digital. Ten days. The election is in twenty days.
-    로사: 질문은 금요일에 나가. 포럼. 리지라인. 하버 게이트. 캘러웨이. 코윈 캠프. 핼버슨. 클레어 몬태규. 바르다르 디지털. 열흘. 선거는 20일 남았어.
+    로사: 질문은 금요일에 나가. 포럼. 리지라인. 하버 게이트. 캘러웨이. 코윈 캠프. 핼버슨. 클레어 몬태규. 바르다르 디지털. 답변 기한은 열흘. 선거는 20일 남았어.
 
 143. CAL: That leaves ten days before the election.
     칼: 그럼 선거 전에 열흘이 남네요.
@@ -447,7 +447,7 @@
     로사: 그건 나중에 정할 일이야. 그레이스, 그거 정하는 회의에 너도 들어와.
 
 145. GRACE: Me? Why?
-    그레이스: 나요? 왜요?
+    그레이스: 저요? 왜요?
 
 146. ROSA: Because you ask the questions everyone else is too tired to ask.
     로사: 다른 사람들이 너무 지쳐서 못 하는 질문을 네가 하니까.

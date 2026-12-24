@@ -42,7 +42,7 @@
     프리야: 완벽해요. 미세스 오, 그 25센트들이 약속이에요. 손님이 1달러 지폐를 주면 25센트 네 개를 주죠. 언제나. 다 떨어지면 아무도 그 잔돈 기계를 안 믿을 거고요.
 
 010. MRS. OH: In 1998, the machine broke. I gave change from my apron for a month. Nobody stopped coming. Because I never once said "no change."
-    미세스 오: 1998년에 기계가 고장 났어. 한 달 동안 앞치마에서 잔돈을 줬지. 아무도 안 끊겼어. 한 번도 "잔돈 없어요"라고 안 했으니까.
+    미세스 오: 1998년에 기계가 고장 났어. 한 달 동안 앞치마에서 잔돈을 꺼내 줬지. 발길 끊은 사람이 아무도 없었어. 한 번도 "잔돈 없어요"라고 안 했으니까.
 
 011. GRACE: So the coin is only worth a dollar if people believe the dollars are really there.
     그레이스: 그러니까 코인은 진짜 달러가 거기 있다고 사람들이 믿을 때만 1달러 가치가 있는 거네요.
@@ -143,7 +143,7 @@
 043. CAL: How many treasury wallets does Keel have?
     칼: 킬은 재무 지갑이 몇 개예요?
 
-044. TEO: Six. Listed as Treasury Wallet One through Six. I checked all six last night. Against the big wallet. The nine hundred million dollar wallet the Accountant sent money to.
+044. TEO: Six. Listed as Treasury Wallet One through Six. I checked all six last night. Against the big wallet. The nine-hundred-million-dollar wallet the Accountant sent money to.
     테오: 여섯 개요. 재무 지갑 1번부터 6번까지로 적혀 있어요. 어젯밤에 여섯 개 다 확인했어요. 그 큰 지갑이랑 대조해서요. 회계사가 돈을 보낸 9억 달러짜리 지갑이요.
 
 045. CAL: And?
@@ -161,7 +161,7 @@
 049. NADIA: Say it slowly, Teo. For the tape.
     나디아: 천천히 말해요, 테오. 녹음되게.
 
-050. TEO: The nine hundred million dollar wallet belongs to Keel Digital. According to Keel Digital.
+050. TEO: The nine-hundred-million-dollar wallet belongs to Keel Digital. According to Keel Digital.
     테오: 9억 달러짜리 지갑은 킬 디지털 거예요. 킬 디지털에 따르면요.
 
 051. CAL: They put it in their own report.
@@ -180,7 +180,7 @@
     그레이스: 내가 읽을 수 있게 화장실에 가 준 텍사스의 한 여자분이요.
 
 056. TEO: I don't understand that sentence. But I believe it.
-    테오: 그 문장은 이해가 안 되는데. 믿을게요.
+    테오: 그 문장은 이해가 안 되지만 믿어요.
 
 057. CAL: Teo. Is there any innocent explanation?
     칼: 테오. 무고한 설명이 가능해요?
@@ -221,8 +221,8 @@
 069. CAL: Of what?
     칼: 뭐가요?
 
-070. TEO: Of what happens to a coin that three billion dollars of people trust, when the people learn what's in Treasury Wallet Three. If people panic, they all try to trade their coins for dollars at once.
-    테오: 30억 달러어치 사람들이 믿는 코인이, 사람들이 재무 지갑 3번에 뭐가 있는지 알게 될 때 어떻게 될지요. 사람들이 겁을 먹으면 다들 한꺼번에 코인을 달러로 바꾸려고 할 거예요.
+070. TEO: Of what happens to a coin that people trust with three billion dollars, when they learn what's in Treasury Wallet Three. If people panic, they all try to trade their coins for dollars at once.
+    테오: 사람들이 30억 달러를 맡겨 둔 코인이, 재무 지갑 3번에 뭐가 있는지 알려지면 어떻게 될지요. 사람들이 겁을 먹으면 다들 한꺼번에 코인을 달러로 바꾸려고 할 거예요.
 
 071. GRACE: Like everyone asking Mrs. Oh for change at the same time.
     그레이스: 다들 한꺼번에 미세스 오한테 잔돈을 달라는 것처럼요.
@@ -234,7 +234,7 @@
     칼: 그러니까 우리 기사가 아무 잘못 없는 사람들을 다치게 할 수도 있다는 거네요.
 
 074. TEO: It could. Or the truth could. You didn't build the tent.
-    테오: 그럴 수도 있죠. 아니면 진실이요. 텐트를 세운 건 당신들이 아니잖아요.
+    테오: 그럴 수도 있죠. 아니면 진실이 그러는 거죠. 텐트를 세운 건 당신들이 아니잖아요.
 
 075. NADIA: That's what I told myself in Mexico. Ten years ago. When I published the spyware report about my friend's phone. The truth hurts people. Hiding it hurts more.
     나디아: 10년 전 멕시코에서 나도 그렇게 말했어요. 친구 폰에 대한 스파이웨어 보고서를 발표할 때요. 진실은 사람들을 다치게 해요. 숨기면 더 다치게 하고요.
@@ -261,10 +261,10 @@
     미세스 오: 우리 언니는 결혼반지를 냈어. 그리고 딸 돌반지도. 은행 밖에 줄 서서. 다른 여자 천 명이랑.
 
 083. ROSA: I'm sorry.
-    로사: 유감이에요.
+    로사: 마음 아프네요.
 
 084. MRS. OH: Don't be sorry. Here's what I learned. When the tent falls, the rich people are already outside. They knew. They left early. The people still inside are the ones who believed.
-    미세스 오: 유감스러워하지 마. 내가 배운 건 이거야. 텐트가 무너질 때 부자들은 이미 밖에 있어. 알았거든. 일찍 나갔지. 아직 안에 있는 사람들은 믿었던 사람들이야.
+    미세스 오: 미안해할 거 없어. 내가 배운 건 이거야. 텐트가 무너질 때 부자들은 이미 밖에 있어. 알았거든. 일찍 나갔지. 아직 안에 있는 사람들은 믿었던 사람들이야.
 
 085. CAL: So if we publish, the rich people might already be gone.
     칼: 그러니까 우리가 보도하면 부자들은 이미 떠났을 수도 있다는 거네요.
@@ -284,7 +284,7 @@
 090. MRS. OH: Good. You read it.
     미세스 오: 좋아. 읽었구나.
 
-091. ROSA: Here's where we are. Gwen, correct me. Keel Digital's own report lists the nine hundred million dollar wallet as its own. On the public ledger, that wallet received money from the Accountant's network and from a sanctioned company.
+091. ROSA: Here's where we are. Gwen, correct me. Keel Digital's own report lists the nine-hundred-million-dollar wallet as its own. On the public ledger, that wallet received money from the Accountant's network and from a sanctioned company.
     로사: 지금 상황은 이래. 그웬, 틀리면 고쳐 줘. 킬 디지털 자체 보고서가 9억 달러 지갑을 자기 것으로 적었어. 공개 장부상 그 지갑은 회계사 네트워크와 제재 대상 회사로부터 돈을 받았고.
 
 092. GWEN: Correct. And all of that is public. Two public documents, side by side. The Chicago indictment and the Treasury sanctions list on one side. Keel's own report on the other.
@@ -297,7 +297,7 @@
     그웬: 공개. 킬 보고서.
 
 095. ROSA: Callaway sent the wire for Penthouse Seventy-One, on the same afternoon the wallet sent forty million to a Miami exchange.
-    로사: 캘러웨이는 지갑이 마이애미 환전소로 4,000만을 보낸 바로 그날 오후에 펜트하우스 71 송금을 보냈어.
+    로사: 캘러웨이는 지갑이 마이애미 거래소로 4,000만을 보낸 바로 그날 오후에 펜트하우스 71 송금을 보냈어.
 
 096. GWEN: The wire is on Celeste's closing paper. The timing is a fact. The connection is not proven.
     그웬: 송금은 셀레스트의 매매 서류에 있어요. 시점은 사실이에요. 연결은 입증되지 않았고요.
@@ -432,7 +432,7 @@
     칼: 그럼 나 대신 말해 봐.
 
 140. GWEN: "Only Lauren. Need to know." I know, Cal.
-    그웬: "로렌한테만. 알아야 할 필요." 알아요, 칼.
+    그웬: "로렌한테만. 알아야 할 사람만." 알아요, 칼.
 
 141. GRACE: Wait, can I ask something? Rosa, if we publish about the coin, and people panic, and the tent falls, is that our fault?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 로사, 우리가 코인에 대해 보도해서 사람들이 겁먹고 텐트가 무너지면, 그게 우리 잘못이에요?

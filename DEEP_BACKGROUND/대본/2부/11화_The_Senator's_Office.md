@@ -75,16 +75,16 @@
     칼: 그걸 어떻게 아세요?
 
 021. COTTER: I read the business pages. I'd hate for your story to make that transition harder. For you. For your colleagues. For the paper that's been in the Whitmore family for four generations.
-    코터: 경제면을 읽거든요. 브레넌 씨 기사가 그 전환을 더 어렵게 만들지 않았으면 합니다. 당신한테도. 동료들한테도. 4대째 휘트모어 가문이 지켜 온 신문사한테도요.
+    코터: 경제면을 읽거든요. 브레넌 씨 기사가 그 전환을 더 어렵게 만들지 않았으면 합니다. 브레넌 씨 본인한테도. 동료들한테도. 4대째 휘트모어 가문이 지켜 온 신문사한테도요.
 
 022. CAL: Is that a threat?
     칼: 그거 협박입니까?
 
 023. COTTER: It's an observation. On the record, as you requested.
-    코터: 관찰입니다. 원하신 대로 온 더 레코드로요.
+    코터: 관찰한 바를 말씀드린 것뿐입니다. 원하신 대로 온 더 레코드로요.
 
 024. CAL: Then I'll observe something too, on the record. A widow drove to Washington with her husband's cracked plate. She sat in this office. The senator held her hand. Then you handed her a folder about scholarships for her children.
-    칼: 그럼 저도 온 더 레코드로 관찰 하나 하죠. 한 미망인이 남편의 금 간 방탄판을 들고 워싱턴까지 왔어요. 이 사무실에 앉았고요. 의원님이 그분 손을 잡았죠. 그다음 코터 씨가 아이들 장학금에 관한 폴더를 건넸고요.
+    칼: 그럼 저도 온 더 레코드로 관찰한 걸 하나 말씀드리죠. 한 미망인이 남편의 금 간 방탄판을 들고 워싱턴까지 왔어요. 이 사무실에 앉았고요. 의원님이 그분 손을 잡았죠. 그다음 코터 씨가 아이들 장학금에 관한 폴더를 건넸고요.
 
 025. COTTER: The senator has supported scholarships for Gold Star families his entire career. Mrs. Carter is a friend of this office.
     코터: 의원님은 평생 전사자 가족 장학금을 지원해 오셨습니다. 카터 부인은 이 사무실의 친구예요.
@@ -210,7 +210,7 @@
     모스: 그럼 내가 신문사에 부대를 안 말할 거라는 거 알겠네요. 근데 찾을 순 있어요. 앤드레 부고에 나와 있으니까.
 
 066. DEZ: Fair enough.
-    데즈: 그렇지.
+    데즈: 그럴 만하지.
 
 067. GRACE: Can you tell us about the plates in your platoon?
     그레이스: 소대 방탄판에 대해 말씀해 주실 수 있어요?
@@ -231,7 +231,7 @@
     모스: 그 일로 화가 나 있었어요. 자기 의원한테 편지를 쓰겠다고 했죠. 내가 "네 의원은 군사위원회에 있잖아. 고쳐 줄 거야"라고 했어요. 앤드레가 웃더라고요. "타이렐, 그 의원이 그걸 사는 사람이야"라고 했어요.
 
 073. DENISE: Our senator. Ashby. We live in his state.
-    드니스: 우리 의원. 애시비. 우리가 그 사람 지역구에 살거든.
+    드니스: 우리 의원이요. 애시비. 우리가 그 사람 지역구에 살거든요.
 
 074. GRACE: Sergeant, can you tell us about October? After Andre died?
     그레이스: 병장님, 10월 얘기 해 주실 수 있어요? 앤드레 씨가 돌아가신 다음에요?
@@ -249,7 +249,7 @@
     그레이스: 앤드레 씨가 돌아가신 바로 그 주에요.
 
 079. MOSS: The same week. After three requests that said "no replacements available," suddenly there were a hundred and twelve replacements in two days.
-    모스: 같은 주에요. "교체품 없음"이라는 답을 세 번 받았는데, 갑자기 이틀 만에 교체품 112장이 생긴 거예요.
+    모스: 같은 주요. "교체품 없음"이라는 답을 세 번 받았는데, 갑자기 이틀 만에 교체품 112장이 생긴 거예요.
 
 080. DEZ: What did he say it was for?
     데즈: 그게 뭐 때문이라고 했어?
@@ -293,8 +293,8 @@
 093. DENISE: You could have gotten in trouble.
     드니스: 너 곤란해질 수도 있었어.
 
-094. MOSS: I still could. Taking evidence is a court-martial. But I couldn't let them put Andre's plate in a rental truck. Not him.
-    모스: 지금도 그럴 수 있어요. 증거물 반출은 군사재판감이에요. 근데 앤드레 방탄판을 렌터카 트럭에 실려 보낼 순 없었어요. 앤드레 건 안 돼요.
+094. MOSS: I still could. Taking evidence is a court-martial offense. But I couldn't let them put Andre's plate in a rental truck. Not him.
+    모스: 지금도 그럴 수 있어요. 증거물 반출은 군사재판감이에요. 근데 앤드레 방탄판을 렌터카 트럭에 실어 보낼 순 없었어요. 앤드레 건 안 돼요.
 
 095. GRACE: Sergeant, we'll never write that you took it from the evidence room. Never. We'll protect you.
     그레이스: 병장님, 증거물 보관실에서 꺼냈다는 건 절대 쓰지 않을게요. 절대로요. 병장님을 지킬게요.
@@ -426,7 +426,7 @@
     그레이스: 그리고 저희요. 저희한테 말씀하셨잖아요.
 
 138. DENISE: And you. But you didn't call me tonight.
-    드니스: 그리고 당신들. 근데 오늘 밤 전화한 건 당신들이 아니잖아요.
+    드니스: 그리고 여러분도요. 근데 오늘 밤 전화한 건 여러분이 아니잖아요.
 
 139. GRACE: No. We didn't.
     그레이스: 네. 저희 아니에요.

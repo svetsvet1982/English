@@ -141,7 +141,7 @@
     프리야: 타운은 임차인 신원은 진짜 영업비밀이고, 별도의 연방 협약으로 보호된대. 그웬?
 
 043. GWEN: It's possible. Some tenants have government contracts. I'll look into it. But that fight is for another day.
-    그웬: 가능한 얘기예요. 어떤 임차인들은 정부 계약이 있거든요. 알아볼게요. 하지만 그 싸움은 다른 날 해요.
+    그웬: 가능한 얘기예요. 어떤 임차인들은 정부 계약이 있거든요. 알아볼게요. 하지만 그 싸움은 나중 일이에요.
 
 044. ROSA: And Helix? Their lawsuit?
     로사: 헬릭스는? 그쪽 소송은?
@@ -153,7 +153,7 @@
     일라이: 우리가 이긴 거야?
 
 047. GWEN: Maybe. Or they decided the fight isn't worth it. Or they decided to fight differently.
-    그웬: 그럴지도. 아니면 싸울 가치가 없다고 판단했거나. 아니면 다른 방식으로 싸우기로 했거나.
+    그웬: 그럴지도요. 아니면 싸울 가치가 없다고 판단했거나. 아니면 다른 방식으로 싸우기로 했거나.
 
 048. CAL: What does that mean?
     칼: 그게 무슨 뜻이야?
@@ -204,7 +204,7 @@
     티나: 들어와요, 들어와! 신발 신고 들어와요, 아무도 신경 안 써요. 제시, 칼이랑 그레이스한테 인사해. 그리고 이분이 데즈? 그 유명한 데즈?
 
 064. DEZ: Not famous. No byline.
-    데즈: 안 유명해요. 바이라인도 없어요.
+    데즈: 유명하지 않아요. 바이라인도 없어요.
 
 065. TINA: Famous in this house. Mike told me about the jacket. The ugliest jacket in Ohio.
     티나: 이 집에선 유명해요. 마이크가 재킷 얘기 해 줬어요. 오하이오에서 제일 못생긴 재킷.
@@ -231,7 +231,7 @@
     칼: 누가 냈어요?
 
 073. TINA: We did. With a loan. I didn't sign Helix's release. I never will. Ray's chair is right there. Next to the window, so he can see the lilacs. They're not blooming yet. But they will in May.
-    티나: 우리가요. 대출받아서요. 헬릭스 면책 동의서엔 서명 안 했어요. 앞으로도 안 할 거예요. 레이 자리는 저기예요. 창가 옆에. 라일락 보이게요. 아직 안 피었지만, 5월이면 필 거예요.
+    티나: 우리가요. 대출받아서요. 헬릭스 면책 동의서엔 서명 안 했어요. 앞으로도 안 할 거예요. 레이 자리는 저기예요. 창가 쪽에. 라일락 보이게요. 아직 안 피었지만, 5월이면 필 거예요.
 
 074. GRACE: When is Ray coming?
     그레이스: 레이 씨는 언제 와요?
@@ -299,7 +299,7 @@
 095. CAL: Is he—
     칼: 혹시—
 
-096. MIKE: They won't let me close. I'm going to try. Stay with Tina. Don't let her come out here. Please.
+096. MIKE: They won't let me get close. I'm going to try. Stay with Tina. Don't let her come out here. Please.
     마이크: 가까이 못 가게 해요. 가 볼게요. 티나 옆에 있어 줘요. 여기 못 오게 해 줘요. 제발.
 
 097. DEPUTY: Sir, you can't be here. Step back behind the car.
@@ -345,7 +345,7 @@
     마이크: 목요일에 무슨 일이 있었던 거예요, 칼?
 
 111. CAL: I don't know. Ray never told me he'd met her. Mike, send me that picture. And send it to Gwen, our lawyer. Then go home to Tina. She needs you more than I do.
-    칼: 몰라요. 레이는 그 여자를 만났다는 얘기를 한 번도 안 했어요. 마이크, 그 사진 보내 줘요. 우리 변호사 그웬한테도요. 그러고 티나한테 가요. 나보다 티나가 마이크가 더 필요해요.
+    칼: 몰라요. 레이는 그 여자를 만났다는 얘기를 한 번도 안 했어요. 마이크, 그 사진 보내 줘요. 우리 변호사 그웬한테도요. 그러고 티나한테 가요. 티나한텐 저보다 마이크가 더 필요해요.
 
 112. TINA: Cal. I can see your face. Tell me.
     티나: 칼. 얼굴 보면 알아요. 말해 줘요.
@@ -357,7 +357,7 @@
     티나: 싫어요. 서서 들을래요.
 
 115. CAL: Ray's truck went off the Cutler Creek bridge. He's gone, Tina. I'm so sorry.
-    칼: 레이 트럭이 커틀러 개울 다리에서 떨어졌어요. 돌아가셨어요, 티나. 정말 미안해요.
+    칼: 레이 트럭이 커틀러 개울 다리에서 떨어졌어요. 돌아가셨어요, 티나. 정말 안타까워요.
 
 116. TINA: No. No, no, no. He was bringing a pie. He was bringing a pie.
     티나: 아니야. 아니, 아니, 아니야. 파이를 가져오고 있었는데. 파이를 가져오고 있었다고요.
@@ -387,7 +387,7 @@
     로사: 할 수 있는 거 알아. 내가 할게.
 
 125. GWEN: The sheriff's office has ruled it a single-vehicle accident, pending toxicology and a mechanical inspection of the truck. That's standard. It could take weeks.
-    그웬: 보안관실은 독성 검사와 트럭 기계 점검 결과가 나올 때까지 단독 사고로 결론 내렸어요. 그게 표준 절차예요. 몇 주 걸릴 수 있어요.
+    그웬: 보안관실은 독성 검사와 트럭 기계 점검 결과가 나올 때까지 일단 단독 사고로 판단했어요. 그게 표준 절차예요. 몇 주 걸릴 수 있어요.
 
 126. DEZ: Mike says the road was dry. The creek under that bridge is warm. It hasn't frozen all winter.
     데즈: 마이크는 길이 말라 있었대. 그 다리 아래 개울은 따뜻하고. 겨울 내내 안 얼었어.
@@ -396,10 +396,10 @@
     그웬: 알아요. 보안관한테 트럭과 명함을 포함한 모든 증거를 보존해 달라고 편지를 보냈어요. 서면으로. 지금 할 수 있는 건 그게 다예요.
 
 128. CAL: Claire met him on Thursday. She wrote "Let's settle this like grown-ups." Two days later, he's dead. That doesn't add up, Gwen.
-    칼: 클레어가 목요일에 레이를 만났어. "어른답게 해결합시다"라고 썼고. 이틀 뒤에 레이가 죽었어. 이건 말이 안 돼, 그웬.
+    칼: 클레어가 목요일에 레이를 만났어. "어른답게 해결합시다"라고 썼고. 이틀 뒤에 레이가 죽었어. 앞뒤가 안 맞잖아, 그웬.
 
 129. GWEN: It might not. But we don't know that she met him. We know he had her card. Maybe she left it in his mailbox. Maybe he picked it up at Gus's shop. We don't know.
-    그웬: 그럴 수도 있죠. 하지만 그 여자가 레이를 만났다는 건 몰라요. 레이가 명함을 갖고 있었다는 것만 알죠. 우편함에 넣고 갔을 수도 있고, 거스 가게에서 집어 왔을 수도 있어요. 우린 몰라요.
+    그웬: 안 맞을 수도 있죠. 하지만 그 여자가 레이를 만났다는 건 몰라요. 레이가 명함을 갖고 있었다는 것만 알죠. 우편함에 넣고 갔을 수도 있고, 거스 가게에서 집어 왔을 수도 있어요. 우린 몰라요.
 
 130. CAL: Two question marks.
     칼: 물음표 두 개.
@@ -462,7 +462,7 @@
     필그림: 펜윅은 예행연습이었다
 
 150. CAL: A rehearsal. For what?
-    칼: 예행연습. 뭘 위한?
+    칼: 예행연습. 뭘 위한 예행연습?
 
 ---
 

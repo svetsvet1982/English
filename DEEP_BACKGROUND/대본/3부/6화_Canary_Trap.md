@@ -62,7 +62,7 @@
 016. ROSA: Do they know why?
     로사: 이유는 알아?
 
-017. DEZ: They know I need eyes. They don't need to know whose eyes they're watching for. Soldiers don't ask questions they don't need answers to.
+017. DEZ: They know I need eyes. They don't need to know who they're watching for. Soldiers don't ask questions they don't need answers to.
     데즈: 내가 눈이 필요하다는 것만 알아. 누구 때문에 보는지는 알 필요 없어. 군인은 답이 필요 없는 질문은 안 해.
 
 018. CAL: Rosa. Can I say something? I hate this.
@@ -93,7 +93,7 @@
     칼: 미세스 오는 그 방에 없었어.
 
 027. ROSA: Mrs. Oh gave us the rice box and fifty years of kimchi. Mrs. Oh is not on the list.
-    로사: 미세스 오는 우리한테 쌀통이랑 50년 된 김치를 줬어. 미세스 오는 명단에 없어.
+    로사: 미세스 오는 우리한테 쌀통이랑 50년 손맛 김치를 줬어. 미세스 오는 명단에 없어.
 
 028. CAL: Claire knew about the rice box.
     칼: 클레어는 쌀통을 알았어.
@@ -111,13 +111,13 @@
     로사: 좋은 아침. 폰은 쌀통에. 한 주 시작하기 전에, 몇 명한테 줄 게 있어. 개별적으로. 그웬, 작은 방으로 잠깐 와 줄래?
 
 033. GWEN: Am I in trouble?
-    그웬: 나 혼나는 거예요?
+    그웬: 저 혼나는 거예요?
 
 034. ROSA: You're in my confidence. Read this. Then give it back. I'll keep it.
-    로사: 내 신뢰를 받는 거야. 이거 읽어. 그다음에 돌려줘. 내가 보관할게.
+    로사: 혼나는 게 아니라 비밀을 나누려는 거야. 이거 읽어. 그다음에 돌려줘. 내가 보관할게.
 
 035. GWEN: "For your eyes only." Oh, Rosa. You've never written me a note with "for your eyes only."
-    그웬: "당신만 보세요." 어머, 로사. 나한테 "당신만 보세요"라고 쓴 쪽지는 처음이네요.
+    그웬: "당신만 보세요." 어머, 로사. 저한테 "당신만 보세요"라고 쓴 쪽지는 처음이네요.
 
 036. ROSA: I've never needed a lawyer at the Lincoln Memorial before.
     로사: 링컨 기념관에 변호사가 필요했던 적이 처음이라서.
@@ -141,7 +141,7 @@
     로사: 아니. 잘한 게 있어. 이거 읽어. 그다음에 돌려줘.
 
 043. GRACE: "A former Nyx engineer will meet Cal on Thursday. He asked for one more person from our team. Someone young, who doesn't look like a reporter." Oh my God. Me?
-    그레이스: "닉스 전직 엔지니어가 목요일에 칼을 만납니다. 우리 팀에서 한 명 더 원했어요. 기자처럼 안 보이는 젊은 사람으로." 세상에. 저요?
+    그레이스: "닉스 전직 엔지니어가 목요일에 칼을 만납니다. 우리 팀에서 한 명 더 원합니다. 기자처럼 안 보이는 젊은 사람으로." 세상에. 저요?
 
 044. ROSA: You. Union Station. Thursday at seven. And Grace, tell no one. Not Priya, not Eli, not your mother.
     로사: 너. 유니언역. 목요일 7시. 그리고 그레이스, 아무한테도 말하지 마. 프리야한테도, 일라이한테도, 너희 엄마한테도.
@@ -156,7 +156,7 @@
     그레이스: 괜찮아요, 로사? 슬퍼 보여요.
 
 048. ROSA: I'm tired. Go. And smile less. You're too happy for a secret.
-    로사: 피곤해서 그래. 가. 그리고 좀 덜 웃어. 비밀치고는 너무 행복해 보여.
+    로사: 피곤해서 그래. 가. 그리고 좀 덜 웃어. 비밀을 품은 사람치고 너무 행복해 보여.
 
 049. PRIYA: You want me at a coffee cart at eight a.m. on a Friday? Do you know me at all, Rosa?
     프리야: 금요일 아침 8시에 커피 수레에 나가 있으라고? 나에 대해 알긴 해, 로사?
@@ -273,7 +273,7 @@
     그레이스: 미세스 오, 할머니 거 이후로 제일 맛있는 비빔밥이에요.
 
 087. MRS. OH: Your grandmother put too much gochujang, I bet. Busan people.
-    미세스 오: 너희 할머니는 고추장을 너무 많이 넣었겠지. 부산 사람들은.
+    미세스 오: 너희 할머니는 고추장을 너무 많이 넣었겠지. 부산 사람들이 그래.
 
 088. GRACE: She did. Way too much.
     그레이스: 맞아요. 엄청 많이요.
@@ -288,7 +288,7 @@
     미세스 오: 긴 한 주라. 흠. 우리 남편도 걱정되는데 이유는 말하기 싫을 때 "긴 한 주"라고 했지. 먹어. 걱정은 나중에.
 
 092. CAL: Mrs. Oh, can I ask you something? The rice box. Did you tell anyone you gave it to us?
-    칼: 미세스 오, 하나 여쭤봐도 될까요? 쌀통이요. 저희한테 줬다는 걸 누구한테 말씀하셨어요?
+    칼: 미세스 오, 하나 여쭤봐도 될까요? 쌀통이요. 저희한테 주셨다는 걸 누구한테 말씀하셨어요?
 
 093. MRS. OH: Tell anyone? Who would I tell? My son? "Danny, I gave the reporters my rice box." He would think I'm crazy.
     미세스 오: 누구한테 말해? 내가 누구한테 말하겠어? 우리 아들한테? "대니, 기자들한테 내 쌀통 줬다." 내가 미쳤다고 생각할걸.
@@ -339,7 +339,7 @@
     칼: 클레어랑 식당에 있을 때처럼.
 
 109. DEZ: She's looking at every man who walks by. Like a puppy at a shelter. Nobody's looking back.
-    데즈: 지나가는 남자마다 다 쳐다보고 있어. 보호소의 강아지처럼. 아무도 안 쳐다봐.
+    데즈: 지나가는 남자마다 다 쳐다보고 있어. 보호소의 강아지처럼. 마주 쳐다보는 사람은 없어.
 
 110. CAL: Seven forty-five?
     칼: 7시 45분은?
@@ -435,7 +435,7 @@
     칼: 같은 남자야? 두바이? 박람회 화장실?
 
 141. DEZ: I only saw him from far away in Dubai, on the dock. It could be. Same height. Same way of standing. Hector's taking a picture. Of his granddaughter, with the man in the background.
-    데즈: 두바이에선 부두에서 멀리서만 봤어. 그럴 수도. 키도 같고. 서 있는 방식도 같아. 헥터가 사진 찍고 있어. 손녀를, 그 남자가 뒤에 나오게.
+    데즈: 두바이에선 부두에서 멀리서만 봤어. 그럴 수도. 키도 같고. 서 있는 자세도 같아. 헥터가 사진 찍고 있어. 손녀를, 그 남자가 뒤에 나오게.
 
 142. CAL: Ten o'clock?
     칼: 10시는?
@@ -462,7 +462,7 @@
     데즈: 아니면 누가 그렇게 보이게 만들기에도 충분한 시간이거나.
 
 150. ROSA: Then we find out which. Before Monday. Before anyone in that room sees our faces.
-    로사: 그럼 어느 쪽인지 알아내. 월요일 전에. 그 방의 누가 우리 얼굴을 보기 전에.
+    로사: 그럼 어느 쪽인지 알아내야지. 월요일 전에. 그 방의 누가 우리 얼굴을 보기 전에.
 
 ---
 

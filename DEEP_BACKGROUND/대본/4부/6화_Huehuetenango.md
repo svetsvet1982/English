@@ -45,7 +45,7 @@
     로사: 그렇지. 엄마 집에 계시니?
 
 011. LITTLE ROSA: Mamá! Two people from far away! One is a big man with no hair!
-    어린 로사: 엄마! 멀리서 사람 둘이 왔어요! 한 명은 머리 없는 큰 아저씨예요!
+    어린 로사: 엄마! 멀리서 사람 둘이 왔어요! 한 명은 대머리 큰 아저씨예요!
 
 012. JUANA: Rosa, come inside. Good morning. Can I help you?
     후아나: 로사, 안으로 들어와. 안녕하세요. 무슨 일이세요?
@@ -84,7 +84,7 @@
     데즈: 부인, 같이 앉아 있어도 될까요?
 
 024. JUANA: Sit. Please. I'll make coffee. My hands need something to do.
-    후아나: 앉으세요. 제발요. 커피 끓일게요. 손이 뭔가를 해야 해서요.
+    후아나: 앉으세요. 제발요. 커피 끓일게요. 손이라도 뭘 하고 있어야 해서요.
 
 025. ROSA: Let me help you.
     로사: 도와드릴게요.
@@ -110,7 +110,7 @@
 032. ROSA: Can I ask what it said? Only if you want to tell me.
     로사: 뭐라고 쓰여 있었는지 여쭤봐도 될까요? 말씀하고 싶으시면요.
 
-033. JUANA: "Juana. I am learning letters. Tell Rosa I have her drawing in my pocket every day. When I come home, I will read her a story myself." That's all. Four lines.
+033. JUANA: "Juana. I am learning letters. Tell Rosa I keep her drawing in my pocket every day. When I come home, I will read her a story myself." That's all. Four lines.
     후아나: "후아나. 나 글 배우고 있어. 로사한테 그림을 매일 주머니에 넣고 다닌다고 전해 줘. 집에 가면 내가 직접 동화를 읽어 줄게." 그게 다예요. 네 줄.
 
 034. DEZ: The drawing was in his pocket. At the end. A nurse saw it.
@@ -168,7 +168,7 @@
     후아나: 이제 됐어요. 뭐가 필요한지 말해 주세요.
 
 052. ROSA: In Texas, only the family can request the full death certificate. It shows the time he arrived at the hospital and the time of death. If you sign this, our lawyer can request it for you.
-    로사: 텍사스에선 가족만 사망 진단서 전체를 신청할 수 있어요. 병원 도착 시각이랑 사망 시각이 나와 있어요. 이걸 서명해 주시면 저희 변호사가 대신 신청할 수 있어요.
+    로사: 텍사스에선 가족만 사망 진단서 전체를 신청할 수 있어요. 병원 도착 시각이랑 사망 시각이 나와 있어요. 여기에 서명해 주시면 저희 변호사가 대신 신청할 수 있어요.
 
 053. JUANA: Why does the time matter?
     후아나: 시간이 왜 중요해요?
@@ -182,7 +182,7 @@
 056. ROSA: Señora, please read it first. It's in Spanish and English. Take your time.
     로사: 부인, 먼저 읽어 보세요. 스페인어랑 영어로 돼 있어요. 천천히 보세요.
 
-057. JUANA: I can't read well. Efraín was learning. I didn't start yet.
+057. JUANA: I can't read well. Efraín was learning. I haven't started yet.
     후아나: 전 글을 잘 못 읽어요. 에프라인은 배우고 있었는데. 전 아직 시작 못 했어요.
 
 058. ROSA: Then I'll read it to you. Every word. And you decide.
@@ -207,7 +207,7 @@
     후아나: 빨래방이요?
 
 065. ROSA: It's a long story. A Korean woman owns it. She feeds us.
-    로사: 얘기가 길어요. 한국 여자분이 주인인데요. 저희 밥을 먹여 줘요.
+    로사: 얘기가 길어요. 한국 여자분이 주인인데요. 저희 밥을 챙겨 줘요.
 
 066. JUANA: Then she's a good woman.
     후아나: 그럼 좋은 분이네요.
@@ -291,7 +291,7 @@
     로사: 직접 보진 못했어요, 할머니. 하지만 저희랑 일하는 젊은 여자가 전화로 얘기해요. 한 달에 한 번. 5분이요.
 
 093. DONA CATA: Five minutes. I get five minutes every two months. His mother in Virginia gets five minutes every month. We share.
-    도냐 카타: 5분. 난 두 달에 5분이에요. 버지니아에 있는 걔 엄마가 한 달에 5분이고. 나눠 써요.
+    도냐 카타: 5분. 난 두 달에 한 번 5분이에요. 버지니아에 있는 걔 엄마는 한 달에 한 번 5분이고. 나눠 써요.
 
 094. LUCIA: Is he eating? He never says if he's eating.
     루시아: 오빠 밥은 먹어요? 먹는지 안 먹는지 절대 말을 안 해요.
@@ -351,7 +351,7 @@
     도냐 카타: 마테오가 텍사스 그곳에 간 뒤로 아무도 못 갚고 있어요. 리센시아도가 10월에 왔어요. "6개월. 그다음엔 이 집은 내 거요"라고 했어요.
 
 113. LUCIA: Unless I go to Georgia. He said if I go, my work pays Mateo's debt, and the house is safe.
-    루시아: 제가 조지아에 가지 않으면요. 제가 가면 제 일로 오빠 빚을 갚고, 집은 안전하대요.
+    루시아: 제가 조지아에 가면 몰라도요. 제가 가면 제 일로 오빠 빚을 갚고, 집은 안전하대요.
 
 114. ROSA: So the sister pays for the brother. And then who pays for the sister?
     로사: 그러니까 동생이 오빠 빚을 갚는 거네. 그럼 동생 빚은 누가 갚지?
@@ -387,7 +387,7 @@
     로사: 오빠가 너를 아주 많이 사랑하는구나, 루시아.
 
 125. LUCIA: I know. He's annoying about it.
-    루시아: 알아요. 그걸로 엄청 귀찮게 해요.
+    루시아: 알아요. 티를 너무 내서 귀찮을 정도예요.
 
 126. LICENCIADO PAZ: Excuse me. May I sit? You're the Americans everybody is talking about. The ones who visited Doña Cata.
     파스 변호사: 실례합니다. 앉아도 될까요? 다들 얘기하는 그 미국인들이시군요. 도냐 카타 댁에 다녀가신.
@@ -396,7 +396,7 @@
     로사: 소문이 빠르네요.
 
 128. LICENCIADO PAZ: Huehuetenango is a small city with a big mouth. Ramiro Paz. People call me Licenciado. It's a sign of respect.
-    파스 변호사: 우에우에테낭고는 입이 큰 작은 도시예요. 라미로 파스입니다. 다들 리센시아도라고 부르죠. 존경의 표시예요.
+    파스 변호사: 우에우에테낭고는 작은 도시인데 입은 많죠. 라미로 파스입니다. 다들 리센시아도라고 부르죠. 존경의 표시예요.
 
 129. DEZ: Are you a lawyer?
     데즈: 변호사세요?
@@ -432,7 +432,7 @@
     로사: 지금 하나만요. 왜 열일곱 살 여자애한테 오빠가 "아주 잘하고 있다"고 했어요?
 
 140. LICENCIADO PAZ: Because hope is the product, señora. I don't sell jobs. I sell hope. Good night.
-    파스 변호사: 희망이 상품이니까요, 부인. 전 일자리를 팔지 않아요. 희망을 팔죠. 좋은 밤 되세요.
+    파스 변호사: 희망이 상품이니까요, 부인. 전 일자리를 팔지 않아요. 희망을 팔죠. 그럼 안녕히 가세요.
 
 141. DEZ: "I sell hope." Did you get that?
     데즈: "희망을 판다." 녹음했어?
@@ -441,7 +441,7 @@
     로사: 실명으로 물어봤고. 대답했어. 한 단어도 빠짐없이. 올림푸스가 내 가방에 있어. 칼이 빌려줬어.
 
 143. DEZ: Guatemala is one-party consent?
-    데즈: 과테말라도 한쪽 동의야?
+    데즈: 과테말라도 한쪽만 동의하면 녹음해도 돼?
 
 144. ROSA: Gwen checked before we left. And I said "on the record" first. He heard it. He chose to answer.
     로사: 출발 전에 그웬이 확인했어. 그리고 내가 먼저 "실명으로"라고 말했어. 그 사람도 들었고. 대답하기로 한 건 그 사람이야.
@@ -459,7 +459,7 @@
     로사: 프리야? 아니. 후아나야. 빨래방 번호로 전화했대. 미세스 오가 연결해 줬대. 스페인어랑 한국어로, 어떻게든.
 
 149. JUANA: Señora Rosa. I'm sorry to call. My daughter wants to ask you something. She made me promise. Here.
-    후아나: 로사 부인. 전화해서 죄송해요. 딸이 뭘 여쭤보고 싶대요. 약속하라고 해서요. 바꿔 줄게요.
+    후아나: 로사 부인. 전화해서 죄송해요. 딸이 뭘 여쭤보고 싶대요. 꼭 전화하겠다고 약속을 받아 내서요. 바꿔 줄게요.
 
 150. LITTLE ROSA: Old Rosa? Can you bring back my drawing? Papá had it in his pocket. It's mine.
     어린 로사: 늙은 로사 아줌마? 제 그림 돌려받아 줄 수 있어요? 아빠 주머니에 있었어요. 제 거예요.

@@ -27,13 +27,13 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 안전 라벨이 뭐예요?
 
 005. PRIYA: Remember, a model learns from examples. If you want it to recognize something harmful, someone has to show it thousands of examples and say, "This is harmful. This isn't." That's labeling. A person looks at something and puts a label on it.
-    프리야: 기억해요, 모델은 예시로 배워요. 해로운 걸 알아보게 하려면 누군가 예시 수천 개를 보여 주면서 "이건 해로워. 이건 아니야"라고 해야 해요. 그게 라벨링이에요. 사람이 뭔가를 보고 거기 라벨을 붙이는 거죠.
+    프리야: 기억하죠? 모델은 예시로 배워요. 해로운 걸 알아보게 하려면 누군가 예시 수천 개를 보여 주면서 "이건 해로워. 이건 아니야"라고 해야 해요. 그게 라벨링이에요. 사람이 뭔가를 보고 거기 라벨을 붙이는 거죠.
 
 006. GRACE: So behind the machine, there are people.
     그레이스: 그러니까 기계 뒤에 사람들이 있네요.
 
 007. PRIYA: Thousands. Maybe millions. Around the world. Kenya. India. The Philippines. Venezuela. Working at home or in big rooms. For companies you've never heard of. Who work for companies you have heard of.
-    프리야: 수천 명이요. 어쩌면 수백만. 전 세계에. 케냐. 인도. 필리핀. 베네수엘라. 집에서 일하거나 큰 방에서 일하거나. 들어 본 적 없는 회사를 위해. 그 회사는 들어 본 회사를 위해 일하고요.
+    프리야: 수천 명이요. 어쩌면 수백만. 전 세계에. 케냐. 인도. 필리핀. 베네수엘라. 집에서 일하거나 큰 방에서 일하거나. 들어 본 적 없는 회사를 위해. 그 회사들은 또 다들 아는 회사를 위해 일하고요.
 
 008. DEZ: Like Tri-Coast. The trucking company nobody knew, driving for the companies everybody knew.
     데즈: 트라이코스트처럼. 아무도 몰랐던 운송 회사가 다들 아는 회사들 짐을 실어 나른 것처럼.
@@ -42,7 +42,7 @@
     프리야: 딱 그거예요. 연구자들이 부르는 이름이 있어요. 유령 노동. 진짜 노동인데 보이지 않는 거. 고객은 그 사람을 절대 못 봐요.
 
 010. MRS. OH: Like me. Nobody sees who washes the towels at the hotel. Only the clean towel.
-    미세스 오: 나처럼. 호텔에서 수건 빤 사람은 아무도 안 봐. 깨끗한 수건만 보지.
+    미세스 오: 나처럼. 호텔 수건을 누가 빠는지는 아무도 안 봐. 깨끗한 수건만 보지.
 
 011. GRACE: Mrs. Oh, did you work at a hotel?
     그레이스: 미세스 오, 호텔에서 일하셨어요?
@@ -105,7 +105,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 마닐라에서 2달러면 많은 거예요?
 
 031. JOY: Good question. It's more than some jobs. Less than others. It's about the same as a fast-food job. But a fast-food job doesn't give you nightmares.
-    조이: 좋은 질문이에요. 어떤 일보단 많고. 어떤 일보단 적어요. 패스트푸드점 일이랑 비슷해요. 근데 패스트푸드점 일은 악몽을 주진 않잖아요.
+    조이: 좋은 질문이에요. 어떤 일보단 많고. 어떤 일보단 적어요. 패스트푸드점 일이랑 비슷해요. 근데 패스트푸드점 일 때문에 악몽을 꾸진 않잖아요.
 
 032. CAL: What do you label?
     칼: 뭘 라벨링해요?
@@ -135,7 +135,7 @@
     칼: 상담은 있어요? 얘기할 사람이요?
 
 041. JOY: The contract says "wellness support." There's a phone number. It goes to a recorded voice. "Press one for breathing exercises." I pressed one once. A voice told me to breathe in for four seconds.
-    조이: 계약서엔 "웰니스 지원"이라고 써 있어요. 전화번호가 있어요. 녹음된 목소리로 연결돼요. "호흡 운동은 1번을 누르세요." 한 번 눌러 봤어요. 목소리가 4초 동안 숨을 들이쉬래요.
+    조이: 계약서엔 "웰니스 지원"이라고 쓰여 있어요. 전화번호가 있어요. 녹음된 목소리로 연결돼요. "호흡 운동은 1번을 누르세요." 한 번 눌러 봤어요. 목소리가 4초 동안 숨을 들이쉬래요.
 
 042. GRACE: A recorded voice. For someone who reads that all night.
     그레이스: 녹음된 목소리라니. 밤새 그런 걸 읽는 사람한테.
@@ -147,13 +147,13 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 번아웃이 뭐예요? 영어로 들어 봤는데 확실히는 모르겠어요.
 
 045. JOY: I studied this. Burnout is when you've used up something inside you. Like a candle that has burned all the way down. You can still work. But nothing is left for anything else.
-    조이: 이거 공부했어요. 번아웃은 안에 있는 뭔가를 다 써 버린 거예요. 끝까지 다 타 버린 초처럼요. 일은 여전히 할 수 있어요. 근데 다른 거엔 아무것도 안 남아요.
+    조이: 이거 공부했어요. 번아웃은 안에 있는 뭔가를 다 써 버린 거예요. 끝까지 다 타 버린 초처럼요. 일은 여전히 할 수 있어요. 근데 다른 데 쓸 건 아무것도 안 남아요.
 
 046. CAL: Have you seen it? In others?
     칼: 다른 사람한테서 본 적 있어요?
 
 047. JOY: My friend Marco. He sat next to me for two years. In March, he stopped eating lunch. In April, he stopped talking. In May, he didn't come in. His mother called me. He's at home now. In the province. He doesn't use a computer anymore.
-    조이: 내 친구 마르코요. 2년 동안 내 옆자리였어요. 3월에 점심을 끊었어요. 4월엔 말을 끊었고요. 5월엔 안 나왔어요. 그 애 엄마가 나한테 전화했어요. 지금 집에 있어요. 지방에요. 이제 컴퓨터를 안 써요.
+    조이: 내 친구 마르코요. 2년 동안 내 옆자리였어요. 3월에 점심을 끊었어요. 4월엔 말을 안 하게 됐고요. 5월엔 안 나왔어요. 그 애 엄마가 나한테 전화했어요. 지금 집에 있어요. 지방에요. 이제 컴퓨터를 안 써요.
 
 048. GRACE: Was that when you posted? "Asking for a friend. The friend is me."
     그레이스: 그때 글 올린 거예요? "친구가 궁금해해서요. 그 친구가 저예요."
@@ -165,7 +165,7 @@
     칼: 조이, 고객사가 누구예요? 당신 일이 누구를 위한 거예요?
 
 051. JOY: I don't know. Honestly. On my screen, it says "Client V." Every task. "Client V." We're not told more. We guess. Everybody guesses. But nobody knows.
-    조이: 몰라요. 정말로요. 내 화면엔 "고객 V"라고 써 있어요. 작업마다. "고객 V." 더는 안 알려 줘요. 짐작하죠. 다들 짐작해요. 근데 아무도 몰라요.
+    조이: 몰라요. 정말로요. 내 화면엔 "고객 V"라고 쓰여 있어요. 작업마다. "고객 V." 더는 안 알려 줘요. 짐작하죠. 다들 짐작해요. 근데 아무도 몰라요.
 
 052. GRACE: Client V.
     그레이스: 고객 V.
@@ -207,16 +207,16 @@
     그레이스: 그 사람 실수요?
 
 065. JOY: The instructions said, "Add small spelling mistakes. Real people make mistakes. Sound human."
-    조이: 지시 사항에 이렇게 써 있었어요. "작은 철자 실수를 넣으세요. 진짜 사람은 실수를 합니다. 사람처럼 들리게 하세요."
+    조이: 지시 사항에 이렇게 쓰여 있었어요. "작은 철자 실수를 넣으세요. 진짜 사람은 실수를 합니다. 사람처럼 들리게 하세요."
 
 066. MRS. OH: "Badly is how you know someone is real."
-    미세스 오: "못하는 게 진짜 사람이라는 증거야."
+    미세스 오: "서툰 게 진짜 사람이라는 증거야."
 
 067. GRACE: Mrs. Oh said that. Last week. About her husband's singing.
     그레이스: 미세스 오가 그 말을 했어요. 지난주에. 남편분 노래에 대해서요.
 
 068. JOY: Then whoever wrote Queue Nine knows your Mrs. Oh's secret.
-    조이: 그럼 9번 대기열 만든 사람은 그 미세스 오의 비밀을 아는 거네요.
+    조이: 그럼 9번 대기열 만든 사람은 그 미세스 오라는 분의 비밀을 아는 거네요.
 
 069. CAL: Joy, what were the messages about? Without the exact words.
     칼: 조이, 메시지가 뭐에 관한 거였어요? 정확한 문구는 빼고요.
@@ -270,7 +270,7 @@
     그레이스: 신중한 거래요.
 
 086. JOY: In my experience, careful is a kind of kind. I have to go. The supervisor counts the minutes.
-    조이: 내 경험상 신중함도 친절의 한 종류예요. 가야 해요. 감독관이 분을 세요.
+    조이: 내 경험상 신중함도 친절의 한 종류예요. 가야 해요. 감독관이 시간을 분 단위로 재요.
 
 087. CAL: Joy. One more question. Can anyone get that job? At BrightTask?
     칼: 조이. 질문 하나만 더요. 브라이트태스크 그 일은 아무나 할 수 있어요?
@@ -318,13 +318,13 @@
     로사: 그리고 9번 대기열은?
 
 102. GWEN: One worker describing two weeks of a writing task. With no client name. And no documents. It's very important. And it's very thin.
-    그웬: 노동자 한 명이 2주짜리 글쓰기 작업을 설명한 거. 고객사 이름 없이. 문서도 없이. 아주 중요해요. 그리고 아주 얇아요.
+    그웬: 노동자 한 명이 2주짜리 글쓰기 작업을 설명한 거. 고객사 이름 없이. 문서도 없이. 아주 중요해요. 그리고 근거가 아주 빈약해요.
 
 103. GRACE: Wait, can I ask something? Gwen, can we connect Queue Nine to Lantern? "A machine that writes like a million people"?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그웬, 9번 대기열이랑 랜턴을 연결할 수 있어요? "백만 명처럼 쓰는 기계"랑요?
 
 104. GWEN: No. Not one inch. Katya heard a phone call. Ana read a newsletter. Joy did a task. Three different people, three different countries, three different things. They sound alike. That doesn't make them the same.
-    그웬: 아니요. 1인치도요. 카탸는 통화를 들었어요. 아나는 뉴스레터를 읽었고요. 조이는 작업을 했어요. 세 사람, 세 나라, 세 가지 다른 것. 비슷하게 들리죠. 그렇다고 같은 건 아니에요.
+    그웬: 아니요. 조금도요. 카탸는 통화를 들었어요. 아나는 뉴스레터를 읽었고요. 조이는 작업을 했어요. 세 사람, 세 나라, 세 가지 다른 것. 비슷하게 들리죠. 그렇다고 같은 건 아니에요.
 
 105. CAL: Two doors in the same hallway?
     칼: 같은 복도의 문 두 개?
@@ -366,7 +366,7 @@
     칼: 프리야, 기계가 너희 부모님 주소를 안다는 걸 방금 알았잖아.
 
 118. PRIYA: Which is why I want to see inside the machine. I'm tired of being on the outside, reading page eleven.
-    프리야: 그래서 기계 안을 보고 싶은 거예요. 밖에서 11쪽만 읽는 거 지쳤어요.
+    프리야: 그래서 기계 안을 보고 싶은 거예요. 밖에서 11쪽만 읽는 거 이제 지쳤어요.
 
 119. ROSA: Not tonight. Nobody decides anything tonight. Gwen, rules first. Dez, you've done this three times. Talk to her. Tomorrow.
     로사: 오늘 밤은 아니야. 오늘 밤엔 아무도 아무것도 안 정해. 그웬, 규칙 먼저. 데즈, 넌 이거 세 번 해 봤잖아. 프리야랑 얘기해. 내일.
@@ -384,7 +384,7 @@
     그레이스: 미세스 오처럼요. 호텔에서.
 
 124. MRS. OH: Like me. But I washed towels. Towels don't give you nightmares. She reads the worst things in the world for two dollars. And a recorded voice tells her to breathe.
-    미세스 오: 나처럼. 근데 난 수건을 빨았어. 수건은 악몽을 안 줘. 그 애는 세상에서 최악의 것들을 2달러에 읽어. 그리고 녹음된 목소리가 숨 쉬라고 하고.
+    미세스 오: 나처럼. 근데 난 수건을 빨았어. 수건 때문에 악몽 꾸진 않아. 그 애는 세상에서 최악의 것들을 2달러에 읽어. 그리고 녹음된 목소리가 숨 쉬라고 하고.
 
 125. GRACE: She laughed when she told us that.
     그레이스: 그 얘기 할 때 웃었어요.
@@ -402,7 +402,7 @@
     그레이스: 모르겠어요. 여기서 뭔가. 위층에 누가 자기 이름을 안다는 걸 알게요.
 
 130. GWEN: Grace. Careful. We can't give sources gifts. It could look like we're paying for the story.
-    그웬: 그레이스. 조심해요. 취재원한테 선물은 못 줘요. 기사 대가를 치르는 것처럼 보일 수 있어요.
+    그웬: 그레이스. 조심해요. 취재원한테 선물은 못 줘요. 기사 대가로 뭘 주는 것처럼 보일 수 있어요.
 
 131. GRACE: Not even a letter?
     그레이스: 편지도요?
@@ -441,7 +441,7 @@
     그레이스: 약속은 기사가 시작되는 곳이죠.
 
 143. CAL: You're quoting me back to me.
-    칼: 내 말을 나한테 인용하네.
+    칼: 내 말을 나한테 되돌려 주네.
 
 144. GRACE: You do it to Gwen all the time.
     그레이스: 칼도 그웬한테 맨날 그러잖아요.

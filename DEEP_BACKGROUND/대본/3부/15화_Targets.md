@@ -60,7 +60,7 @@
     일라이: 그런 기분이 안 들어요.
 
 016. PRIYA: Okay. Numbers. Ready? The Nyx story was read four hundred and twelve thousand times in the first twenty-four hours. My location story, two hundred and ninety thousand.
-    프리야: 자. 숫자요. 준비됐어요? 닉스 기사는 첫 24시간 동안 41만 2,000번 읽혔어요. 제 위치정보 기사는 29만 번이요.
+    프리야: 자. 숫자. 준비됐어? 닉스 기사는 첫 24시간 동안 41만 2,000번 읽혔어. 내 위치정보 기사는 29만 번.
 
 017. JORDAN: And four hundred people ran Nadia's free checking app overnight. Her server crashed twice.
     조던: 그리고 밤사이 400명이 나디아의 무료 검사 앱을 돌렸어요. 나디아 서버가 두 번 다운됐어요.
@@ -81,7 +81,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "Fallout." 폭탄 얘기 아니에요?
 
 023. DEZ: It started with bombs. The dust that falls after the explosion. Now it means everything that comes after a big event. The consequences.
-    데즈: 폭탄에서 시작된 말이야. 폭발 뒤에 떨어지는 먼지. 지금은 큰 사건 뒤에 따라오는 모든 걸 뜻해. 결과들.
+    데즈: 폭탄에서 시작된 말이야. 폭발 뒤에 떨어지는 먼지. 지금은 큰 사건 뒤에 따라오는 모든 걸 뜻해. 여파.
 
 024. GRACE: So we're the bomb.
     그레이스: 그러니까 우리가 폭탄이네요.
@@ -111,7 +111,7 @@
     그웬: 닉스와 핼버슨이 한 일 때문이죠. 우린 그걸 적었을 뿐이에요. 그 차이를 잊지 마요, 그레이스. 중요해요.
 
 033. PRIYA: And Halvorsen's statement. One paragraph. "Halvorsen Strategic is a crisis communications firm. We comply with all laws. We will respond to Congress at the appropriate time."
-    프리야: 그리고 핼버슨 성명. 한 문단이요. "핼버슨 스트래티직은 위기 커뮤니케이션 회사입니다. 우리는 모든 법을 준수합니다. 적절한 시기에 의회에 답변할 것입니다."
+    프리야: 그리고 핼버슨 성명. 한 문단. "핼버슨 스트래티직은 위기 커뮤니케이션 회사입니다. 우리는 모든 법을 준수합니다. 적절한 시기에 의회에 답변할 것입니다."
 
 034. CAL: "Crisis communications." They create the crisis, then they communicate it.
     칼: "위기 커뮤니케이션." 위기를 만들고, 그다음에 그걸 커뮤니케이션하지.
@@ -123,7 +123,7 @@
     칼: 안 넣어. 머그잔에 새길 거야.
 
 037. PRIYA: Rosa, there's a call on the office line. A woman. She says, "Tell the soldier it's Denise."
-    프리야: 로사, 사무실 전화에 전화 왔어요. 여자분이요. "그 군인한테 드니스라고 전해 줘요"래요.
+    프리야: 로사, 사무실 전화로 전화 왔어. 여자분이야. "그 군인한테 드니스라고 전해 줘요"래.
 
 038. DEZ: I'll take it. Denise. How are you?
     데즈: 내가 받을게. 드니스. 잘 지내요?
@@ -135,13 +135,13 @@
     데즈: 미안해요, 드니스. 더 일찍 경고했어야 했는데.
 
 041. DENISE: You didn't know sooner. Here's why I called. Tomorrow, I'm going to buy a new phone. And I'm going to put my real name in it. Because I'm not hiding anymore.
-    드니스: 더 일찍 몰랐잖아요. 전화한 이유는 이거예요. 내일 새 폰을 살 거예요. 거기에 내 진짜 이름을 넣을 거예요. 이제 숨지 않을 거니까요.
+    드니스: 더 일찍 알 수가 없었잖아요. 전화한 이유는 이거예요. 내일 새 폰을 살 거예요. 거기에 내 진짜 이름을 넣을 거예요. 이제 숨지 않을 거니까요.
 
 042. DEZ: That's brave.
     데즈: 용감하네요.
 
 043. DENISE: No. Brave was Ray. This is just stubborn. Tell Cal the families in Fayetteville say thank you. And tell Mrs. Oh I want her kimbap recipe.
-    드니스: 아니요. 용감한 건 레이였죠. 이건 그냥 고집이에요. 칼한테 페이엣빌 가족들이 고맙대요. 그리고 미세스 오한테 김밥 레시피 달라고 전해 줘요.
+    드니스: 아니요. 용감한 건 레이였죠. 이건 그냥 고집이에요. 칼한테 페이엣빌 가족들이 고마워한다고 전해 줘요. 그리고 미세스 오한테 김밥 레시피 달라고 전해 줘요.
 
 044. DEZ: She'll never give it to you.
     데즈: 절대 안 주실 거예요.
@@ -153,13 +153,13 @@
     로사: 월요일이야. 결정 하나 더. 일라이 일에 대해 프리야한테 발언권을 주기로 약속했지. 프리야?
 
 047. PRIYA: I've thought about it all weekend. I don't think Eli should work in the newsroom right now. Not while the FBI case is open. Not for him, and not for us.
-    프리야: 주말 내내 생각했어요. 지금은 일라이가 편집국에서 일하면 안 될 것 같아요. FBI 사건이 진행되는 동안은요. 일라이를 위해서도, 우리를 위해서도.
+    프리야: 주말 내내 생각했어. 지금은 일라이가 편집국에서 일하면 안 될 것 같아. FBI 사건이 진행되는 동안은. 일라이를 위해서도, 우리를 위해서도.
 
 048. ELI: I agree.
     일라이: 동의해.
 
 049. PRIYA: But I don't want him to disappear, either. I don't know how to say both things at once.
-    프리야: 그렇다고 사라지는 것도 싫어요. 두 가지를 한꺼번에 어떻게 말해야 할지 모르겠어요.
+    프리야: 그렇다고 사라지는 것도 싫어. 두 가지를 한꺼번에 어떻게 말해야 할지 모르겠어.
 
 050. ELI: Can I suggest something? Mrs. Oh. Your husband's brother. Six years of Saturdays.
     일라이: 하나 제안해도 될까? 미세스 오. 남편분 동생이요. 6년 동안의 토요일.
@@ -276,7 +276,7 @@
     캐런: 세상에.
 
 088. CAL: I'm sorry. I'm so sorry, Karen. This is what you always said would happen.
-    칼: 미안해. 정말 미안해, 캐런. 당신이 늘 이렇게 될 거라고 했던 거.
+    칼: 미안해. 정말 미안해, 캐런. 당신이 늘 이렇게 될 거라고 했잖아.
 
 089. KAREN: Stop. Don't apologize. Tell me what to do.
     캐런: 그만. 사과하지 마. 뭘 해야 하는지 말해.
@@ -345,13 +345,13 @@
     데즈: 오늘 밤은 네 소파에서 잘 거야. 따지지 마.
 
 111. CAL: Lily won. Second place. She lost the final by one point. To a boy from Annapolis who talks very fast.
-    칼: 릴리 이겼어. 2등. 결승에서 1점 차로 졌어. 엄청 말 빠른 아나폴리스 남자애한테.
+    칼: 릴리 입상했어. 2등. 결승에서 1점 차로 졌어. 엄청 말 빠른 아나폴리스 남자애한테.
 
 112. MRS. OH: Second place is very good. Sit. You came straight from Baltimore?
     미세스 오: 2등이면 아주 잘했네. 앉아. 볼티모어에서 바로 왔어?
 
 113. CAL: There's a team dinner tonight. Parents not invited. So I came back to do laundry. My apartment doesn't feel like mine right now.
-    칼: 오늘 밤엔 팀 저녁 모임이 있어요. 부모는 초대 안 받았고요. 그래서 빨래하러 돌아왔어요. 지금은 우리 집이 내 집 같지가 않아서요.
+    칼: 오늘 밤엔 팀 저녁 모임이 있어요. 부모는 초대 안 받았고요. 그래서 빨래하러 돌아왔어요. 지금은 우리 집이 제 집 같지가 않아서요.
 
 114. MRS. OH: Then do it here. Eli, show him the good machine. Number seven.
     미세스 오: 그럼 여기서 해. 일라이, 좋은 기계 보여 줘. 7번.
@@ -366,7 +366,7 @@
     일라이: 미세스 오 말로는 이 꽃이 모란이래.
 
 118. MRS. OH: Peonies are for good luck. You need it.
-    미세스 오: 모란은 행운이야. 너한테 필요해.
+    미세스 오: 모란은 복을 불러. 너한테 필요해.
 
 119. VICTOR: Good afternoon. I'm told this is the best laundromat in Petworth.
     빅터: 안녕하세요. 여기가 페트워스에서 제일 좋은 빨래방이라고 들었어요.

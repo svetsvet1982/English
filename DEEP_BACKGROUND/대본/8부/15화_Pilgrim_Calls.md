@@ -93,7 +93,7 @@
     조던: 독자 1,100명이 구독을 끊었어요. 대부분 처음 세 시간 안에. 그리고 그 칼럼니스트는 "10월의 기습"이라고 썼어요. 첫 문단에.
 
 027. GRACE: It's November.
-    그레이스: 11월인데.
+    그레이스: 11월인데요.
 
 028. JORDAN: And four thousand new subscribers. Most in the last twelve hours. Many from Pennsylvania. One wrote, "My grandmother was on the list. She voted at six a.m. Thank you."
     조던: 그리고 신규 구독자 4,000명. 대부분 지난 열두 시간 동안. 상당수가 펜실베이니아에서. 한 명은 "우리 할머니가 명단에 있었어요. 새벽 6시에 투표하셨어요. 감사합니다"라고 썼어요.
@@ -141,7 +141,7 @@
     그레이스: 들었어요.
 
 043. JORDAN: Text from Ruben. Six forty a.m. A photo. Him, Paloma, and little Rosa outside a school gym in Laurel Springs. He's holding his birth certificate up like a trophy. "Voted. Nobody asked for it. I showed it anyway."
-    조던: 루벤 문자. 오전 6시 40분. 사진. 루벤, 팔로마, 꼬마 로사가 로럴 스프링스 학교 체육관 밖에. 출생증명서를 트로피처럼 들고 있어요. "투표했어요. 아무도 안 달라고 했어요. 그래도 보여 줬어요."
+    조던: 루벤 문자. 오전 6시 40분. 사진. 루벤, 팔로마, 꼬마 로사가 로럴 스프링스 학교 체육관 밖에. 출생증명서를 트로피처럼 들고 있어요. "투표했어요. 아무도 보여 달라고 안 했어요. 그래도 보여 줬어요."
 
 044. PEG: Grace. It's Peg. Three p.m. I can't talk long. We've had more voters by three p.m. than all day in 2024. The line at Agnes's precinct goes around the fire station.
     페그: 그레이스. 페그예요. 오후 3시. 길게 통화 못 해요. 오후 3시까지 2024년 하루 전체보다 투표자가 많았어요. 아그네스 선거구 줄이 소방서를 한 바퀴 돌아요.
@@ -153,7 +153,7 @@
     페그: 오전 7시에 투표했어요. 그다음 투표 사무원들을 먹였어요. 그다음 줄 선 사람들을 먹였고요. 그다음 피에로기가 떨어져서 소방서가 칠리를 만들었어요.
 
 047. MRS. OH: Good woman. Good fire station.
-    미세스 오: 좋은 여자네. 좋은 소방서고.
+    미세스 오: 좋은 사람이네. 좋은 소방서고.
 
 048. PRIYA: Nine p.m. Every channel is showing maps. Colors. Arrows. We're watching one county. And one network.
     프리야: 밤 9시. 채널마다 지도를 보여 줘요. 색깔. 화살표. 우린 카운티 하나를 보고 있어요. 그리고 네트워크 하나.
@@ -162,7 +162,7 @@
     그레이스: 네트워크요?
 
 050. PRIYA: The three thousand accounts that weren't removed. All day, they posted. "Long lines, go home." "It's already decided." "Your vote won't count." And then, at six p.m. exactly, they all stopped. Every single one.
-    프리야: 삭제되지 않은 계정 3,000개. 하루 종일 올렸어요. "줄이 길어, 집에 가." "이미 정해졌어." "네 표는 안 세질 거야." 그러다 오후 6시 정각에 다 멈췄어요. 하나도 빠짐없이.
+    프리야: 삭제되지 않은 계정 3,000개. 하루 종일 올렸어요. "줄이 길어, 집에 가." "이미 정해졌어." "네 표는 집계도 안 될 거야." 그러다 오후 6시 정각에 다 멈췄어요. 하나도 빠짐없이.
 
 051. CAL: Six p.m.
     칼: 오후 6시.
@@ -177,7 +177,7 @@
     프리야: 자정에요?
 
 055. MRS. OH: Bad work makes you hungry.
-    미세스 오: 나쁜 일은 배고프게 하잖아.
+    미세스 오: 나쁜 일을 하면 배가 고프다니까.
 
 056. JORDAN: Eleven fifteen p.m. Pennsylvania Senate. Ninety-seven percent counted. The difference is zero point three percent. About nineteen thousand votes.
     조던: 밤 11시 15분. 펜실베이니아 상원. 97퍼센트 개표. 차이는 0.3퍼센트. 약 1만 9,000표.
@@ -234,7 +234,7 @@
     그웬: 이번엔 아니에요. 이번엔 우리가 동전을 갖고 있어요.
 
 074. MRS. OH: Like my quarters. Three hundred dollars. Every morning.
-    미세스 오: 내 25센트처럼. 300달러. 매일 아침.
+    미세스 오: 내 25센트 동전들처럼. 300달러. 매일 아침.
 
 075. ROSA: Is everyone still awake?
     로사: 다들 아직 깨어 있어?
@@ -252,10 +252,10 @@
     로사: 유권자를 먼저 둔 데 놀랐어. 돈보다 먼저. 난 돈을 먼저 뒀을 거야. 돈은 한 달 작업이었고. 명단은 사흘이었잖아.
 
 080. GRACE: Was I wrong?
-    그레이스: 내가 틀렸어요?
+    그레이스: 제가 틀렸어요?
 
 081. ROSA: No. You were right. I was going to be wrong. That's why I didn't tell you. Agnes needed the first paragraph. Not the Forum.
-    로사: 아니. 네가 맞았어. 내가 틀릴 뻔했지. 그래서 안 말해 준 거야. 첫 문단이 필요했던 건 아그네스였어. 포럼이 아니라.
+    로사: 아니. 네가 맞았어. 내가 틀릴 뻔했지. 그래서 말 안 해 준 거야. 첫 문단이 필요했던 건 아그네스였어. 포럼이 아니라.
 
 082. GRACE: Rosa.
     그레이스: 로사.
@@ -291,7 +291,7 @@
     프리야: 편집장처럼 말하네요.
 
 093. GRACE: I'm a reporter. Rosa comes back Friday. Then I give back the chair.
-    그레이스: 난 기자예요. 로사는 금요일에 돌아와요. 그럼 의자 돌려줄 거예요.
+    그레이스: 전 기자예요. 로사는 금요일에 돌아와요. 그럼 의자 돌려줄 거예요.
 
 094. CAL: Do you want to?
     칼: 돌려주고 싶어?
@@ -342,7 +342,7 @@
     그레이스: 여자예요.
 
 110. PILGRIM: Hello, Grace. Yes. A woman. Sixty-three. You've read my sentences for two years. "Fenwick was a rehearsal." "The same trucks carry more than people." "Follow the wallet to Miami."
-    필그림: 안녕, 그레이스. 맞아요. 여자예요. 예순셋. 2년 동안 내 문장들을 읽었잖아요. "펜윅은 리허설이었다." "같은 트럭이 사람보다 많은 걸 나른다." "지갑을 따라 마이애미로 가라."
+    필그림: 안녕하세요, 그레이스. 맞아요. 여자예요. 예순셋. 2년 동안 내 문장들을 읽었잖아요. "펜윅은 리허설이었다." "같은 트럭이 사람보다 많은 걸 나른다." "지갑을 따라 마이애미로 가라."
 
 111. CAL: Pilgrim.
     칼: 필그림.
@@ -354,7 +354,7 @@
     칼: 왜 지금이에요? 2년 동안 이름도 마침표도 없다가?
 
 114. PILGRIM: Because tonight thirty thousand people in a county I've never visited went to the polls anyway. Because a woman named Agnes ran out of pierogi. Because a man held up his birth certificate. And because I helped build what tried to stop them.
-    필그림: 오늘 밤 내가 가 본 적도 없는 카운티에서 3만 명이 그래도 투표소에 갔으니까요. 아그네스라는 여자가 피에로기를 다 써 버렸으니까요. 한 남자가 출생증명서를 들어 보였으니까요. 그리고 그들을 막으려 한 걸 내가 만드는 데 도왔으니까요.
+    필그림: 오늘 밤 내가 가 본 적도 없는 카운티에서 3만 명이 그래도 투표소에 갔으니까요. 아그네스라는 여자의 피에로기가 다 떨어졌으니까요. 한 남자가 출생증명서를 들어 보였으니까요. 그리고 그들을 막으려 한 걸 내가 만드는 데 도왔으니까요.
 
 115. CAL: What did you build?
     칼: 뭘 만들었어요?
@@ -366,7 +366,7 @@
     그레이스: 핼버슨.
 
 118. PILGRIM: I'm not going to say any names on a phone. Even a phone I bought this morning for cash. You'll understand why.
-    필그림: 전화로는 이름을 아무것도 말 안 할 거예요. 오늘 아침 현금으로 산 전화라도요. 왜인지 이해할 거예요.
+    필그림: 전화로는 어떤 이름도 말하지 않을 거예요. 오늘 아침 현금으로 산 전화라도요. 왜인지 이해할 거예요.
 
 119. CAL: What do you want?
     칼: 원하는 게 뭐예요?
@@ -405,10 +405,10 @@
     칼: 누가 가요?
 
 131. PILGRIM: You. And your lawyer. Gwen. I've read about Gwen. I want her rules. Before I say anything.
-    필그림: 당신. 그리고 당신 변호사. 그웬. 그웬에 대해 읽었어요. 뭘 말하기 전에 그 사람 규칙을 원해요.
+    필그림: 당신. 그리고 당신 변호사. 그웬. 그웬에 대해 읽었어요. 뭐든 말하기 전에 그 사람 규칙부터 듣고 싶어요.
 
 132. GWEN: I'm here. You'll have them.
-    그웬: 나 여기 있어요. 드릴게요.
+    그웬: 저 여기 있어요. 드릴게요.
 
 133. PILGRIM: Good. And Cal. One more thing. Tonight, on the phone, I'm on deep background. You know what that means.
     필그림: 좋아요. 그리고 칼. 하나 더. 오늘 밤 전화에서 난 딥 백그라운드예요. 무슨 뜻인지 알죠.
@@ -444,7 +444,7 @@
     그레이스: 끊었어요.
 
 144. MRS. OH: Nobody checks my building without asking me.
-    미세스 오: 아무도 나한테 안 묻고 내 건물을 확인 못 해.
+    미세스 오: 누구도 나한테 묻지 않고 내 건물을 확인할 순 없어.
 
 145. CAL: Gwen. "Under oath."
     칼: 그웬. "선서한 상태로."

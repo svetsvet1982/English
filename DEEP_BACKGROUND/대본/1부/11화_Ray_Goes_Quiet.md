@@ -54,7 +54,7 @@
     칼: 알고 있네.
 
 014. DEZ: He knows something. He doesn't know what. Monday. I'll give notice Monday. Nice and boring. "My mother's sick." The real kind.
-    데즈: 뭔가는 알아. 뭔지는 모르고. 월요일. 월요일에 그만둔다고 할게. 조용하고 지루하게. "어머니가 아프셔서." 진짜 그런 식으로.
+    데즈: 뭔가는 알아. 뭔지는 모르고. 월요일. 월요일에 그만둔다고 할게. 조용하고 지루하게. "어머니가 아프셔서요." 암호 말고 진짜 사직 사유로.
 
 015. CAL: Same time tomorrow.
     칼: 내일 같은 시간에.
@@ -153,7 +153,7 @@
     그레이스: 마이크요? 남편분 마이크요?
 
 047. TINA: He's done. He says he's done.
-    티나: 그 사람 이제 끝이래요. 끝났대요.
+    티나: 이제 못 참겠대요. 더는 안 참는대요.
 
 048. GRACE: We're coming. Hold on, Tina. We're coming.
     그레이스: 갈게요. 조금만 버텨요, 티나 씨. 갈게요.
@@ -243,7 +243,7 @@
     마이크: 사과할 게 있어요. 두 분한테. 그리고 티나한테. 티나한텐 사과를 한 50번은 해야 해요.
 
 077. GRACE: You don't owe us anything.
-    그레이스: 저희한텐 아무것도 빚진 거 없어요.
+    그레이스: 저희한텐 사과 안 하셔도 돼요.
 
 078. MIKE: I told her she was crazy. For eight months. I told her the well was old. I told her to stop embarrassing us at council meetings. Because my paycheck comes from a company that works for Helix.
     마이크: 여덟 달 동안 미쳤다고 했어요. 우물이 오래돼서 그렇다고 했고요. 시의회에서 우리 망신 그만 시키라고 했어요. 내 월급이 헬릭스 일을 하는 회사에서 나오니까요.
@@ -314,8 +314,8 @@
 100. CAL: I care about everyone who's been hurt by this, Mike. Go back to your son. We'll call you tomorrow.
     칼: 이 일로 다친 사람은 모두 신경 써요, 마이크. 아드님한테 가 보세요. 내일 전화드릴게요.
 
-101. GRACE: Cal, it's not the same county diner gossip. It's a hospital. Rosa said—
-    그레이스: 칼, 여긴 카운티 다이너 수다가 아니라 병원이에요. 로사가—
+101. GRACE: Cal, the hospital was one thing. Ray's house is different. Rosa said—
+    그레이스: 칼, 병원은 그렇다 쳐도 레이 집은 달라요. 로사가—
 
 102. CAL: Rosa said if we could find out about Ray without making it worse. We're going to drive past his house. Once. We don't stop unless it looks safe.
     칼: 로사는 악화시키지 않고 레이에 대해 알아낼 수 있으면 하라고 했어. 그 집 앞을 지나가 보자. 한 번만. 안전해 보이지 않으면 안 세워.
@@ -414,7 +414,7 @@
     그레이스: 봉투에 대해 안다고요? 어떻게요? 우리만 알았는데.
 
 134. CAL: Keep reading. "The lawyer said if I signed a statement saying I gave you nothing, they'd keep paying me, and the leave would stay quiet. If I don't, they'll sue me for everything I have. The house. My pension."
-    칼: 계속 읽을게. "변호사가 그러는데, 당신한테 아무것도 안 줬다는 진술서에 서명하면 월급은 계속 주고 휴직도 조용히 처리하겠대요. 안 하면 내 모든 걸 걸고 소송하겠대요. 집. 연금."
+    칼: 계속 읽을게. "변호사가 그러는데, 당신한테 아무것도 안 줬다는 진술서에 서명하면 월급은 계속 주고 휴직도 조용히 처리하겠대요. 안 하면 내가 가진 걸 전부 빼앗을 때까지 소송하겠대요. 집. 연금."
 
 135. GRACE: Did he sign it?
     그레이스: 서명했대요?
@@ -426,13 +426,13 @@
     그레이스: 살아 있어요. 괜찮대요.
 
 138. CAL: He's alive. He's not okay. Grace, call Priya. Give her this license plate. And ask Eli one question. Is there any way someone could have seen Ray's envelope arrive at the Basement?
-    칼: 살아 있지. 괜찮진 않아. 그레이스, 프리야한테 전화해. 이 번호판 줘. 그리고 일라이한테 하나만 물어봐. 레이 봉투가 베이스먼트에 도착하는 걸 누가 볼 수 있었던 방법이 있는지.
+    칼: 살아 있지. 괜찮진 않아. 그레이스, 프리야한테 전화해. 이 번호판 줘. 그리고 일라이한테 하나만 물어봐. 레이 봉투가 베이스먼트에 도착한 걸 누가 알아챌 수 있었는지.
 
 139. GRACE: You think someone inside the Courier—
     그레이스: 쿠리어 안에 누가—
 
 140. CAL: I don't think anything yet. I'm asking a question. Two question marks.
-    칼: 아직 아무것도 생각 안 해. 질문을 하는 거야. 물음표 두 개.
+    칼: 아직 아무 판단도 안 했어. 질문을 하는 거야. 물음표 두 개.
 
 141. GRACE: It's ten fifty-five. Dez calls at eleven.
     그레이스: 10시 55분이에요. 데즈가 11시에 전화해요.

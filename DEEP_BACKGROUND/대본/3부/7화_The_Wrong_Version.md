@@ -21,7 +21,7 @@
     데즈: 번호판 땄어?
 
 003. WILL: Virginia plate. And I did something better. My nephew drives for a ride app. I called him. He was two minutes away. We followed the sedan together.
-    윌: 버지니아 번호판. 그리고 그것보다 좋은 걸 했지. 내 조카가 차량 호출 앱 운전을 하거든. 전화했더니 2분 거리에 있더라고. 같이 그 세단을 따라갔어.
+    윌: 버지니아 번호판. 그리고 그것보다 좋은 걸 했지. 내 조카가 차량 호출 앱 기사를 하거든. 전화했더니 2분 거리에 있더라고. 같이 그 세단을 따라갔어.
 
 004. DEZ: Where did it go?
     데즈: 어디로 갔어?
@@ -108,13 +108,13 @@
     조던: 그리고 동물원. 동물원에서 무슨 일이 있었군요.
 
 032. CAL: A man came to the zoo. He sat thirty meters from you. He watched the panda house for half an hour. Then he walked past you, looked at your face, and drove to an office building in Rosslyn. The building where Halvorsen has its office.
-    칼: 어떤 남자가 동물원에 왔어요. 당신한테서 30미터 떨어진 데 앉았고요. 30분 동안 판다 사육장을 지켜봤어요. 그러고 당신 옆을 지나가면서 얼굴을 보고, 로슬린의 오피스 빌딩으로 차를 몰고 갔어요. 핼버슨 사무실이 있는 건물이요.
+    칼: 어떤 남자가 동물원에 왔어요. 조던한테서 30미터 떨어진 데 앉았고요. 30분 동안 판다 사육장을 지켜봤어요. 그러고 조던 옆을 지나가면서 얼굴을 보고, 로슬린의 오피스 빌딩으로 차를 몰고 갔어요. 핼버슨 사무실이 있는 건물이요.
 
 033. JORDAN: No. No, no, no.
     조던: 아니요. 아니, 아니, 아니에요.
 
 034. CAL: The other four places, nobody came. Only yours.
-    칼: 다른 네 곳엔 아무도 안 왔어요. 당신 장소만요.
+    칼: 다른 네 곳엔 아무도 안 왔어요. 조던 장소만요.
 
 035. JORDAN: I didn't tell anyone. I swear to God. I didn't tell anyone. Who would I tell? I don't know anyone in Washington. I've been here three weeks. I know my landlord and a man at the dry cleaner.
     조던: 아무한테도 말 안 했어요. 맹세해요. 아무한테도 말 안 했어요. 제가 누구한테 말하겠어요? 워싱턴에 아는 사람도 없어요. 여기 온 지 3주예요. 집주인이랑 세탁소 아저씨밖에 몰라요.
@@ -240,7 +240,7 @@
     조던: 로사. 저 해고예요?
 
 076. ROSA: No. You broke one rule. I'm giving you the benefit of the doubt. But you're going to have to earn it back.
-    로사: 아니. 규칙 하나 어긴 거야. 의심스러운 점은 네게 유리하게 해석해 줄게. 하지만 그 신뢰는 다시 쌓아야 해.
+    로사: 아니. 규칙 하나 어긴 거야. 일단은 널 믿어 볼게. 하지만 그 신뢰는 다시 쌓아야 해.
 
 077. JORDAN: How?
     조던: 어떻게요?
@@ -282,7 +282,7 @@
     데즈: 거짓말쟁이는 보통 수면 기록을 들고 오진 않지.
 
 090. ROSA: And liars don't usually point out a "last modified" line that makes them look less guilty. If he were lying, he'd want us to stop looking.
-    로사: 그리고 거짓말쟁이는 보통 자기를 덜 유죄로 보이게 만드는 "최종 수정" 줄을 굳이 짚어 주지 않아. 거짓말을 하고 있다면, 우리가 그만 찾아보길 원했겠지.
+    로사: 그리고 거짓말쟁이는 보통 자기 혐의를 덜어 주는 "최종 수정" 줄을 굳이 짚어 주지 않아. 거짓말을 하고 있다면, 우리가 그만 찾아보길 원했겠지.
 
 091. CAL: So someone made it look like Jordan.
     칼: 그러니까 누가 조던처럼 보이게 만들었다는 거네.
@@ -312,7 +312,7 @@
     데즈: 나디아.
 
 100. ROSA: Nadia reads phones, not office laptops. And if we bring an outsider in to check Eli's work, Eli will know we don't trust him. We trust him until we have a reason not to.
-    로사: 나디아는 휴대폰을 읽지, 사무실 노트북은 아니야. 그리고 일라이 작업을 확인하려고 외부 사람을 데려오면, 일라이는 우리가 자길 안 믿는다는 걸 알 거야. 안 믿을 이유가 생기기 전까진 믿는 거야.
+    로사: 나디아는 휴대폰 전문이지, 사무실 노트북은 아니야. 그리고 일라이 작업을 확인하려고 외부 사람을 데려오면, 일라이는 우리가 자길 안 믿는다는 걸 알 거야. 안 믿을 이유가 생기기 전까진 믿는 거야.
 
 101. ELI: Okay. Here's what I found. I checked Jordan's laptop and his account. There's no remote login at two fourteen. Nobody logged in from outside the office. Not with his password, not with mine.
     일라이: 좋아. 찾은 거 말해 줄게. 조던 노트북이랑 계정 확인했어. 2시 14분에 원격 로그인 없어. 사무실 밖에서 로그인한 사람은 아무도 없어. 조던 비밀번호로도, 내 걸로도.
@@ -462,7 +462,7 @@
     로사: 회의 끝나고.
 
 150. MRS. OH: You want to know about the third step? Hmm. Sit down. I have something to tell you. And I don't like it.
-    미세스 오: 세 번째 계단에 대해 알고 싶다고? 흠. 앉아. 할 말이 있어. 그리고 나도 마음에 안 들어.
+    미세스 오: 세 번째 계단에 대해 알고 싶다고? 흠. 앉아. 할 말이 있어. 좋은 얘기는 아니야.
 
 ---
 

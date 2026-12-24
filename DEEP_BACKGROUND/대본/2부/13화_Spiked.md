@@ -1,6 +1,6 @@
 # DEEP BACKGROUND — 2부 13화
 
-## Spiked (기사 사살)
+## Spiked (묻힌 기사)
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 13화 · 서사 기능: 압력
@@ -144,7 +144,7 @@
     로사: 안전해?
 
 044. GWEN: It's true. It's fair. And they'll sue. All of them. But yes, Rosa. It's as safe as a story like this can be.
-    그웬: 사실이에요. 공정하고요. 그리고 소송할 거예요. 전부 다요. 하지만 네, 로사. 이런 기사가 안전할 수 있는 만큼 안전해요.
+    그웬: 사실이에요. 공정하고요. 그리고 소송할 거예요. 전부 다요. 하지만 네, 로사. 이런 기사로서는 최대한 안전해요.
 
 045. ROSA: Then I'll take it to Charles tonight.
     로사: 그럼 오늘 밤 찰스한테 가져갈게.
@@ -162,7 +162,7 @@
     그웬: 찰스. 무슨 일이에요?
 
 050. WHITMORE: At six o'clock tonight, Harold Kemp sent me a letter. From Voss Capital's lawyers. Gwen, you'll want to read paragraph four of the sale agreement. The one the board signed on June first.
-    휘트모어: 오늘 저녁 6시에 해럴드 켐프가 편지를 보냈네. 보스 캐피털 변호사들한테서 온 거야. 그웬, 매각 계약서 4항을 읽어 봐야 할 걸세. 이사회가 6월 1일에 서명한 그거.
+    휘트모어: 오늘 저녁 6시에 해럴드 켐프가 서한을 보냈네. 보스 캐피털 변호사들한테서 온 거야. 그웬, 매각 계약서 4항을 읽어 봐야 할 걸세. 이사회가 6월 1일에 서명한 그거.
 
 051. GWEN: Let me see. Paragraph four. "Conduct of business before closing. Between signing and closing, the Company shall operate only in the ordinary course of business, and shall not, without Buyer's written consent, take any action that may materially affect the value of the Company."
     그웬: 봐요. 4항. "인수 마감 전 영업 행위. 계약 체결과 마감 사이, 회사는 통상적인 영업 범위 내에서만 운영하며, 매수인의 서면 동의 없이 회사 가치에 중대한 영향을 줄 수 있는 어떤 행위도 하지 않는다."
@@ -234,7 +234,7 @@
     휘트모어: 그럼 그걸 하는 사람은 전부 고용 계약을 어기는 거야. 기사는 쿠리어 소유지. 메모 하나, 녹음 하나, 문서 하나까지. 보스 변호사들이 자네들 하나하나를 쫓아갈 거야. 개인적으로.
 
 074. GWEN: I know. I wrote those contracts.
-    그웬: 알아요. 그 계약서 내가 썼으니까요.
+    그웬: 알아요. 그 계약서 제가 썼으니까요.
 
 075. WHITMORE: I'm sorry, Rosa. I'm so sorry.
     휘트모어: 미안하네, 로사. 정말 미안해.
@@ -381,13 +381,13 @@
     로사: 고마워, 그웬.
 
 123. GWEN: I'm not finished. That's the realist part. Here's the lawyer part. Facts can't be owned. Nobody owns the truth that a soldier died. Nobody owns a public record. Nobody owns what Denise Carter knows, or what Benny Castillo saw.
-    그웬: 아직 안 끝났어요. 그건 현실적인 부분이고. 이제 변호사로서 말할게요. 사실은 소유될 수 없어요. 군인이 죽었다는 진실은 아무도 소유하지 않아요. 공개기록도 아무도 소유하지 않고요. 드니스 카터가 아는 것도, 베니 카스티요가 본 것도 아무도 소유하지 않아요.
+    그웬: 아직 안 끝났어요. 그건 현실적인 부분이고. 이제 변호사로서 말할게요. 사실은 소유될 수 없어요. 군인이 죽었다는 진실은 아무도 소유하지 않아요. 공개 기록도 아무도 소유하지 않고요. 드니스 카터가 아는 것도, 베니 카스티요가 본 것도 아무도 소유하지 않아요.
 
 124. CAL: What are you saying, Gwen?
     칼: 무슨 말이야, 그웬?
 
 125. GWEN: I'm saying I'm a lawyer, and I'm not allowed to give you advice that would hurt my client. My client is the Federal Courier. So I'm going to stop talking now. And go get a coffee. For about two hours.
-    그웬: 난 변호사고, 내 의뢰인한테 해가 될 조언은 할 수 없다는 거예요. 내 의뢰인은 페더럴 쿠리어고요. 그러니까 이제 그만 말할게요. 그리고 커피 마시러 갈 거예요. 한 두 시간쯤.
+    그웬: 난 변호사고, 내 의뢰인한테 해가 될 조언은 할 수 없다는 거예요. 내 의뢰인은 페더럴 쿠리어고요. 그러니까 이제 그만 말할게요. 그리고 커피 마시러 갈 거예요. 두 시간쯤.
 
 126. ELI: Did she just—
     일라이: 방금 그웬이—
@@ -441,7 +441,7 @@
     칼: 다른 언론사들이 있어. 좋은 데들. 비영리 매체들. 우리가 기사를 전부 들고 가면, 그쪽에서 모든 사실을 직접 확인하고 우리랑 같이 낼 수 있어.
 
 143. ROSA: And our names on it?
-    로사: 그리고 우리 이름도 거기 실고?
+    로사: 그리고 우리 이름도 거기 싣고?
 
 144. CAL: Our names on it. And we put it in a newsletter, from us, that same morning. So nobody can say we hid.
     칼: 우리 이름도. 그리고 같은 날 아침, 우리 이름으로 뉴스레터로도 내는 거야. 아무도 우리가 숨었다고 못 하게.

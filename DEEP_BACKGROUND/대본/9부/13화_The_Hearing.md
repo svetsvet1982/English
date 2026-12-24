@@ -65,7 +65,7 @@
 017. GRACE: They're blaming her.
     그레이스: 그 사람 탓으로 돌리네요.
 
-018. GWEN: They're making her the scapegoat. The one who carries everyone's guilt. Victor's been her boss for eleven years. And on January fifteenth, he threw her off the boat.
+018. GWEN: They're making her the scapegoat. The one who carries everyone's guilt. Victor was her boss for eleven years. And on January fifteenth, he threw her off the boat.
     그웬: 희생양으로 만드는 거예요. 모두의 죄를 대신 지는 사람. 빅터가 11년 동안 그 사람 상사였어요. 그리고 1월 15일에 배에서 밀어 버렸죠.
 
 019. CAL: She told me, in 2027, "Grown-ups settle things." I think she's about to settle something.
@@ -111,13 +111,13 @@
     프레스콧: 아주 짧았네요. 몬태규 씨?
 
 033. CLAIRE: Madam Chair. I've prepared a statement. Eleven pages. My lawyer helped me write it. I'm not going to read it.
-    클레어: 위원장님. 진술서를 준비했습니다. 11쪽. 변호사가 쓰는 걸 도왔습니다. 읽지 않겠습니다.
+    클레어: 위원장님. 진술서를 준비했습니다. 11쪽. 변호사가 작성을 도와줬습니다. 읽지 않겠습니다.
 
 034. PRESCOTT: You're not?
     프레스콧: 안 읽어요?
 
 035. CLAIRE: It's too careful. I've spent eleven years being careful. I'd like to just answer your questions. If that's allowed.
-    클레어: 너무 조심스러워요. 11년 동안 조심스럽게 살았어요. 그냥 질문에 답하고 싶어요. 허락된다면.
+    클레어: 너무 몸을 사린 글이에요. 11년 동안 조심스럽게 살았어요. 그냥 질문에 답하고 싶어요. 허락된다면.
 
 036. PRESCOTT: It's allowed. It's unusual. But it's allowed. The written statement will go into the record. Ms. Montague, how long did you work for Halvorsen?
     프레스콧: 허락됩니다. 이례적이지만. 허락됩니다. 서면 진술서는 기록에 들어갑니다. 몬태규 씨, 핼버슨에서 얼마나 일했습니까?
@@ -156,7 +156,7 @@
     클레어: 네, 의원님. 그리고 그 사람한테 뭐라고 했는지 말씀드리고 싶어요.
 
 048. PRESCOTT: Go ahead.
-    프레스콧: 하세요.
+    프레스콧: 말씀하세요.
 
 049. CLAIRE: We met at a diner in Greenville. Thursday. Four p.m. He ordered coffee. I offered him a consulting contract. Four hundred thousand dollars over two years. For advice he'd never give. In exchange, he'd sign an agreement never to speak about the data center again.
     클레어: 그린빌의 한 식당에서 만났어요. 목요일. 오후 4시. 그 사람은 커피를 시켰어요. 자문 계약을 제안했어요. 2년간 40만 달러. 절대 하지 않을 자문에 대해. 대가로 데이터 센터에 대해 다시는 말하지 않겠다는 합의서에 서명하는 거였어요.
@@ -230,7 +230,7 @@
 072. CLAIRE: Because in 2027, I still believed I was one of the grown-ups. On January fifteenth, I learned I was the one they'd blame. That's not a brave reason. I know that. But it's the true one.
     클레어: 2027년엔 내가 아직 어른들 중 하나라고 믿었으니까요. 1월 15일에 내가 그들이 탓할 사람이라는 걸 알았어요. 용감한 이유는 아니에요. 알아요. 근데 진짜 이유예요.
 
-073. CLAIRE: And because a reporter just spent twenty-five days in jail protecting a woman I worked with for eleven years. And I thought, "He wouldn't go to jail for me." Then, "Why would he? What did I ever do worth protecting?"
+073. CLAIRE: And because a reporter just spent twenty-five days in jail protecting a woman I worked with for eleven years. And I thought, "He wouldn't go to jail for me." Then, "Why would he? What did I ever do that was worth protecting?"
     클레어: 그리고 한 기자가 내가 11년 같이 일한 여자를 보호하려고 방금 25일을 감옥에서 보냈으니까요. 그리고 생각했어요. "날 위해선 감옥에 안 가겠지." 그다음엔. "왜 그러겠어? 내가 보호받을 만한 일을 한 적이 있나?"
 
 074. GRACE: She's crying.
@@ -273,10 +273,10 @@
     칼: 둘보다 많아. 레이 테이프. 더닝 보고서. 베라 일기. 마이크 사진. 클레어 메모. 이제 선서한 클레어. 없는 건 마지막 조각이야. "진행"이 무슨 뜻이었는지.
 
 087. GWEN: And we may never get it from a newsroom. That piece belongs to a prosecutor. Or a jury. We write what we know. We say clearly what we don't.
-    그웬: 그리고 그건 뉴스룸에선 끝내 못 얻을 수도 있어요. 그 조각은 검사 거예요. 아니면 배심원. 우린 아는 걸 써요. 모르는 건 모른다고 분명히 말하고요.
+    그웬: 그리고 그건 뉴스룸에선 끝내 못 얻을 수도 있어요. 그 조각은 검사 몫이에요. 아니면 배심원 몫이고요. 우린 아는 걸 써요. 모르는 건 모른다고 분명히 말하고요.
 
 088. PRESCOTT: The committee will come back to order. Mr. Halvorsen. Did Halvorsen Strategic Group monitor Raymond Dobbs in January 2027?
-    프레스콧: 위원회 속개합니다. 핼버슨 씨. 핼버슨 스트래티직 그룹이 2027년 1월에 레이먼드 돕스를 감시했습니까?
+    프레스콧: 청문회를 속개합니다. 핼버슨 씨. 핼버슨 스트래티직 그룹이 2027년 1월에 레이먼드 돕스를 감시했습니까?
 
 089. VICTOR: On the advice of counsel, I respectfully decline to answer. I invoke my rights under the Fifth Amendment.
     빅터: 변호인의 조언에 따라 답변을 정중히 거부합니다. 수정헌법 5조에 따른 권리를 행사합니다.
@@ -291,7 +291,7 @@
     그레이스: 재판에서 그걸 그 사람한테 불리하게 쓸 수 있어요?
 
 093. GWEN: In a criminal trial, no. A jury can't treat silence as guilt. Out here? In public? People will think what they think.
-    그웬: 형사 재판에서는 안 돼요. 배심원은 침묵을 유죄로 볼 수 없어요. 여기서는? 공개적으로는? 사람들은 자기 생각대로 생각하겠죠.
+    그웬: 형사 재판에서는 안 돼요. 배심원은 침묵을 유죄로 볼 수 없어요. 여기서는? 공개적으로는? 사람들이야 생각하고 싶은 대로 생각하겠죠.
 
 094. PRESCOTT: Mr. Halvorsen. Did you receive a report from Arthur Dunning dated January twenty-fifth, 2027, titled "Ohio. The engineer"?
     프레스콧: 핼버슨 씨. 아서 더닝으로부터 2027년 1월 25일 자 "오하이오. 그 엔지니어"라는 제목의 보고서를 받았습니까?
@@ -327,7 +327,7 @@
     그웬: 쉿.
 
 105. PRESCOTT: Mr. Halvorsen. I'll respect your right. That's the law. But I'll say this for the record. Two months ago, a reporter sat in a federal courtroom and refused to answer questions. He went to jail for it. He refused to protect someone else.
-    프레스콧: 핼버슨 씨. 당신 권리를 존중하겠습니다. 그게 법이니까요. 하지만 기록을 위해 이건 말하겠습니다. 두 달 전에 한 기자가 연방 법정에 앉아 질문에 답하길 거부했어요. 그래서 감옥에 갔죠. 그는 다른 누군가를 보호하려고 거부했어요.
+    프레스콧: 핼버슨 씨. 당신 권리를 존중하겠습니다. 그게 법이니까요. 하지만 기록에 남도록 이건 말해 두겠습니다. 두 달 전에 한 기자가 연방 법정에 앉아 질문에 답하길 거부했어요. 그래서 감옥에 갔죠. 그는 다른 누군가를 보호하려고 거부했어요.
 
 106. PRESCOTT: You are refusing to protect yourself. Both are legal. They are not the same.
     프레스콧: 당신은 자신을 보호하려고 거부하고 있어요. 둘 다 합법이에요. 같은 건 아니에요.
@@ -357,7 +357,7 @@
     빅터: 그래요? 아버지를 잃었잖아요. 오늘 어떤 것도 그를 돌려주지 못해요.
 
 115. CAL: No. But today, for the first time in two years, she knows people heard him laugh at you.
-    칼: 못 하죠. 근데 오늘, 2년 만에 처음으로, 그 사람이 당신을 비웃는 걸 사람들이 들었다는 걸 그 딸이 알아요.
+    칼: 못 하죠. 그래도 오늘, 2년 만에 처음으로, 그 딸은 알게 됐어요. 아버지가 당신을 비웃었다는 걸 모두가 들었다는 걸.
 
 116. VICTOR: He didn't laugh at me. He laughed at Claire.
     빅터: 날 비웃은 게 아니에요. 클레어를 비웃었죠.
@@ -447,7 +447,7 @@
     그레이스: 그리고 로사한테 전화할게요. 지금.
 
 145. ROSA: I watched it. All of it. On my couch. With oatmeal. Claire Montague cried. I never thought I'd see it.
-    로사: 봤어. 전부. 소파에서. 오트밀 먹으면서. 클레어 몬태규가 울었어. 볼 일 없을 줄 알았는데.
+    로사: 봤어. 전부. 소파에서. 오트밀 먹으면서. 클레어 몬태규가 울었어. 그런 모습을 볼 줄은 몰랐어.
 
 146. GRACE: Rosa. We're publishing all of it. Next Monday. Six a.m.
     그레이스: 로사. 전부 낼 거예요. 다음 주 월요일. 오전 6시.

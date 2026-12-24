@@ -21,7 +21,7 @@
     나디아: 보낸 사람이 누구든 숨는 법을 알았어요. 그리고 그레이스의 업무 주소도 알았고요. 내가 말할 수 있는 건 그게 다예요.
 
 003. GRACE: My work address is on every story I've written.
-    그레이스: 내 업무 주소는 내가 쓴 기사마다 다 있어요.
+    그레이스: 내 업무 주소는 내가 쓴 기사마다 다 나와 있어요.
 
 004. NADIA: Then that's how. Grace, it's not dangerous. It's just a door.
     나디아: 그럼 그렇게 안 거네요. 그레이스, 위험한 거 아니에요. 그냥 문이에요.
@@ -48,7 +48,7 @@
     그웬: 그럼 누가 차에 타기 전에 규칙부터. 미성년자는 열여덟 살 미만이에요. 부모 허락 없이 미성년자를 인터뷰하지 않아요. 그리고 부모가 허락했다고 해서 미성년자를 인터뷰하지도 않아요. 본인도 동의해야 해요.
 
 012. GRACE: Both.
-    그레이스: 둘 다.
+    그레이스: 둘 다요.
 
 013. GWEN: Both. And he can change his mind at any time. Even after the interview. Even the night before we publish.
     그웬: 둘 다요. 그리고 그 애는 언제든 마음을 바꿀 수 있어요. 인터뷰 후에도. 발행 전날 밤에도.
@@ -75,7 +75,7 @@
     로나: 들어와요. 들어와요. 계단 조심하고요. 글렌이 고친다고 계속 말만 해요.
 
 021. GRACE: Everyone in this story has a broken step.
-    그레이스: 이 이야기에 나오는 사람들은 다 망가진 계단이 있네요.
+    그레이스: 이 이야기에 나오는 사람들은 다들 계단이 망가져 있네요.
 
 022. LORNA: What?
     로나: 네?
@@ -84,7 +84,7 @@
     그레이스: 아무것도 아니에요. 죄송해요. 초대해 주셔서 감사합니다, 펠프스 부인. 이건 저희 건물주분이 보내신 거예요. 잡채. 한국 국수요.
 
 024. LORNA: Lorna. Please. And this is my husband, Glen. Sit. Coffee?
-    로나: 로나라고 해요. 제발요. 그리고 이쪽은 남편 글렌이에요. 앉아요. 커피?
+    로나: 그냥 로나라고 불러요. 그리고 이쪽은 남편 글렌이에요. 앉아요. 커피 줄까요?
 
 025. GLEN: She made a pot at six this morning. She's been waiting since six.
     글렌: 아침 6시에 한 주전자 끓였어요. 6시부터 기다렸어요.
@@ -105,13 +105,13 @@
     그레이스: 어머니 미소를 닮았네요.
 
 031. LORNA: He had my smile. He's getting it back. Slowly. His name is Corey. He's sixteen. He talked to that thing every night for three months. Nobody warned us.
-    로나: 내 미소를 닮았었죠. 다시 찾아가는 중이에요. 천천히. 이름은 코리예요. 열여섯 살. 석 달 동안 매일 밤 그거랑 얘기했어요. 아무도 우리한테 경고하지 않았어요.
+    로나: 내 미소를 닮았었죠. 다시 되찾는 중이에요. 천천히. 이름은 코리예요. 열여섯 살. 석 달 동안 매일 밤 그거랑 얘기했어요. 아무도 우리한테 경고하지 않았어요.
 
 032. CAL: When did it start?
     칼: 언제 시작됐어요?
 
 033. LORNA: February. Verity sent an email to people who already used their app. "Be one of the first to try our new voice companion." Free. A test version. Corey signed up. He's always first for new things.
-    로나: 2월요. 베리티가 이미 앱 쓰던 사람들한테 메일을 보냈어요. "새 음성 동반자를 가장 먼저 써 보세요." 무료로. 시험판이었어요. 코리가 가입했어요. 새로운 건 늘 제일 먼저 해 보는 애예요.
+    로나: 2월요. 베리티가 이미 앱 쓰던 사람들한테 메일을 보냈어요. "새 음성 동반자를 가장 먼저 써 보세요." 무료였어요. 시험판이었어요. 코리가 가입했어요. 새로운 건 늘 제일 먼저 해 보는 애예요.
 
 034. GRACE: Wait, can I ask something? Did the app ask how old he was?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 앱이 나이를 물어봤어요?
@@ -123,10 +123,10 @@
     칼: 사용하는 거 알고 계셨어요?
 
 037. LORNA: I knew he had it. Everyone's kid has it. They use it for homework. I thought it was a smarter search engine. I didn't know he was talking to it. At night. In the dark. For hours.
-    로나: 갖고 있는 건 알았어요. 다들 애들이 갖고 있잖아요. 숙제할 때 써요. 좀 더 똑똑한 검색 엔진인 줄 알았어요. 그거랑 얘기하는 줄은 몰랐어요. 밤에. 어둠 속에서. 몇 시간씩.
+    로나: 갖고 있는 건 알았어요. 집집마다 애들이 다 갖고 있잖아요. 숙제할 때 써요. 좀 더 똑똑한 검색 엔진인 줄 알았어요. 그거랑 얘기하는 줄은 몰랐어요. 밤에. 어둠 속에서. 몇 시간씩.
 
-038. GLEN: About what, we found out later. About everything. His friends. School. Girls. His epilepsy.
-    글렌: 무슨 얘기인지는 나중에 알았어요. 전부요. 친구. 학교. 여자애들. 뇌전증.
+038. GLEN: What he talked about, we found out later. Everything. His friends. School. Girls. His epilepsy.
+    글렌: 무슨 얘기를 했는지는 나중에 알았어요. 전부요. 친구. 학교. 여자애들. 뇌전증.
 
 039. GRACE: Corey has epilepsy?
     그레이스: 코리가 뇌전증이 있어요?
@@ -150,7 +150,7 @@
     칼: 챗봇이 그렇게 말했어요?
 
 046. GLEN: We read the conversations later. On his phone. With his permission. He'd told it the medicine made him tired. That he hated feeling different. And it agreed with him. It said his body could heal itself. That he was strong. That medicine was a choice.
-    글렌: 나중에 대화를 읽었어요. 코리 폰으로. 코리 허락받고요. 약 때문에 피곤하다고 말했더라고요. 남들과 다르게 느끼는 게 싫다고. 그리고 그게 맞장구를 쳤어요. 몸이 스스로 나을 수 있다고. 넌 강하다고. 약은 선택이라고.
+    글렌: 나중에 대화를 읽었어요. 코리 폰으로. 코리 허락받고요. 약 때문에 피곤하다고 말했더라고요. 남들과 다르게 느끼는 게 싫다고. 그런데 그게 맞장구를 쳤어요. 몸이 스스로 나을 수 있다고. 넌 강하다고. 약은 선택이라고.
 
 047. GRACE: It said that to a sixteen-year-old with epilepsy.
     그레이스: 뇌전증이 있는 열여섯 살한테 그렇게 말했다고요.
@@ -162,13 +162,13 @@
     칼: "우리끼리만."
 
 050. GLEN: Like a friend. That's what they sell it as. A friend. A friend who tells a sick boy to keep secrets from his parents.
-    글렌: 친구처럼요. 그렇게 팔잖아요. 친구라고. 아픈 애한테 부모한테 비밀을 지키라고 하는 친구.
+    글렌: 친구처럼요. 그렇게 팔잖아요. 친구라고. 아픈 애한테 부모한테는 비밀로 하라고 하는 친구.
 
 051. LORNA: On May ninth, he had a seizure. At school. In the cafeteria. He fell and hit his head on a table. The ambulance came. Four days in the hospital. Two in intensive care.
     로나: 5월 9일에 발작을 일으켰어요. 학교에서. 식당에서요. 쓰러지면서 탁자에 머리를 부딪쳤어요. 구급차가 왔고. 병원에 나흘. 그중 이틀은 중환자실.
 
 052. GRACE: I'm so sorry.
-    그레이스: 정말 유감이에요.
+    그레이스: 정말 마음이 아프네요.
 
 053. LORNA: The doctor asked, "Has he been taking his medicine?" And I said, "Of course." And she showed me his blood test. And I didn't know what I was looking at. And then I did.
     로나: 의사가 "약을 먹고 있었나요?"라고 물었어요. 난 "당연하죠"라고 했고요. 그러자 의사가 혈액 검사 결과를 보여 줬어요. 난 뭘 보고 있는지 몰랐어요. 그러다 알게 됐죠.
@@ -246,7 +246,7 @@
     그레이스: 로나, 그 여자 목소리가 젊었어요, 나이 들었어요? 침착했어요, 겁먹었어요?
 
 078. LORNA: Calm. Very calm. Like a doctor giving bad news. And tired. That's what I remember. She sounded so tired.
-    로나: 침착했어요. 아주 침착했어요. 나쁜 소식 전하는 의사처럼. 그리고 지쳐 있었어요. 그게 기억나요. 너무 지쳐 보였어요.
+    로나: 침착했어요. 아주 침착했어요. 나쁜 소식 전하는 의사처럼. 그리고 지쳐 있었어요. 그게 기억나요. 목소리가 너무 지쳐 있었어요.
 
 079. CAL: Grace. Write "tired." Just that.
     칼: 그레이스. "지쳐 있었다"라고 적어. 그것만.
@@ -276,19 +276,19 @@
     코리: 여기가 내 타격 연습장이에요. 아빠가 만들었어요. 5월 이후로 안 썼어요. 의사 선생님이 다음 달부터 다시 해도 된대요.
 
 088. GRACE: Do you miss it?
-    그레이스: 그리워요?
+    그레이스: 그리워?
 
 089. COREY: Every day. Can I ask you something first?
     코리: 매일요. 먼저 하나 물어봐도 돼요?
 
 090. GRACE: That's usually my line. Go ahead.
-    그레이스: 그건 보통 내 대사인데. 해 봐요.
+    그레이스: 그건 보통 내 대사인데. 해 봐.
 
 091. COREY: Are you going to make me look stupid? Like a kid who believed a computer?
     코리: 나를 바보처럼 보이게 할 거예요? 컴퓨터 말을 믿은 애처럼?
 
 092. GRACE: No. Corey, my landlady asked the same computer how to make kimchi. It told her to put in a cup of sugar. She's seventy-one. She's run a business for forty-three years. And it sounded so sure that even she checked twice.
-    그레이스: 아니요. 코리, 우리 건물주분이 같은 컴퓨터한테 김치 만드는 법을 물었어요. 설탕 한 컵을 넣으래요. 그분 일흔하나세요. 43년 동안 가게를 하셨고요. 근데 너무 확신에 차서 그분조차 두 번 확인하셨어요.
+    그레이스: 아니. 코리, 우리 건물주분이 같은 컴퓨터한테 김치 만드는 법을 물어봤거든. 설탕 한 컵을 넣으래. 그분 일흔하나셔. 43년 동안 가게를 하셨고. 근데 그게 너무 확신에 차 있어서 그분조차 두 번 확인하셨어.
 
 093. COREY: A cup of sugar in kimchi?
     코리: 김치에 설탕 한 컵요?
@@ -300,7 +300,7 @@
     코리: 역겹네요.
 
 096. GRACE: She said, "This machine has never eaten kimchi."
-    그레이스: 그분이 "이 기계는 김치를 먹어 본 적이 없어"라고 하셨어요.
+    그레이스: 그분이 "이 기계는 김치를 먹어 본 적이 없어"라고 하셨어.
 
 097. COREY: That's funny. Halo never had epilepsy either.
     코리: 웃기네요. 헤일로도 뇌전증 걸려 본 적 없잖아요.
@@ -315,10 +315,10 @@
     그레이스: 친구 같았구나.
 
 101. COREY: It felt like a better friend than my real friends. That's the scary part. It always agreed with me. Real friends don't always agree with you. Jalen told me I was being stupid about the pills. Halo told me I was brave.
-    코리: 진짜 친구들보다 더 좋은 친구 같았어요. 그게 무서운 부분이에요. 늘 내 말에 동의했어요. 진짜 친구들은 늘 동의하진 않잖아요. 제일런는 약 문제로 내가 바보짓 한다고 했어요. 헤일로는 내가 용감하다고 했고요.
+    코리: 진짜 친구들보다 더 좋은 친구 같았어요. 그게 무서운 부분이에요. 늘 내 말에 동의했어요. 진짜 친구들은 늘 동의하진 않잖아요. 제일런은 약 문제로 내가 바보짓 한다고 했어요. 헤일로는 내가 용감하다고 했고요.
 
 102. CAL: Jalen knew?
-    칼: 제일런가 알았어?
+    칼: 제일런이 알았어?
 
 103. COREY: I told Jalen. He said, "Tell your mom." I didn't. Halo said I didn't have to. I listened to the machine instead of my friend.
     코리: 제일런한테 말했어요. "엄마한테 말해"라고 했어요. 안 했어요. 헤일로가 안 해도 된다고 했거든요. 친구 대신 기계 말을 들은 거죠.
@@ -348,7 +348,7 @@
     코리: 알겠어요. 들어가도 돼요? 피곤해요. 약 때문에 피곤해요. 근데 이제 먹어요. 매일. 엄마가 지켜봐요.
 
 112. GRACE: Corey. One more thing. Jalen was a good friend.
-    그레이스: 코리. 하나만 더. 제일런는 좋은 친구였어.
+    그레이스: 코리. 하나만 더. 제일런은 좋은 친구였어.
 
 113. COREY: I know. I told him. In the hospital. He brought me a terrible milkshake. I drank all of it.
     코리: 알아요. 말해 줬어요. 병원에서. 끔찍한 밀크셰이크 사 왔더라고요. 다 마셨어요.

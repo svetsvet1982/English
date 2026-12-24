@@ -45,7 +45,7 @@
     칼: 두 번 파병됐다고 쓰셨죠.
 
 011. RUBEN: Two tours. One Purple Heart. My left knee still knows when it's going to rain.
-    루벤: 두 번이요. 퍼플 하트 하나. 왼쪽 무릎은 아직도 비 올 때를 알아요.
+    루벤: 두 번이요. 퍼플 하트 하나. 왼쪽 무릎은 아직도 비 올 날을 알아채요.
 
 012. GRACE: Wait, can I ask something? What's a Purple Heart?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 퍼플 하트가 뭐예요?
@@ -57,7 +57,7 @@
     칼: 8월 얘기를 해 주세요.
 
 015. RUBEN: August ninth. A Monday. Six forty in the morning. I stopped for gas on my way to work. And a phone changed my life.
-    루벤: 8월 9일. 월요일. 아침 6시 40분. 출근길에 기름 넣으려고 섰어요. 그리고 휴대폰 하나가 제 인생을 바꿨어요.
+    루벤: 8월 9일. 월요일. 아침 6시 40분. 출근길에 기름 넣으려고 주유소에 들렀어요. 그리고 휴대폰 하나가 제 인생을 바꿨어요.
 
 016. RUBEN: There were three agents at the gas station. Not because of me. They were there for someone else. A truck, I think. I was just filling my car.
     루벤: 주유소에 요원이 셋 있었어요. 저 때문이 아니라요. 다른 사람 때문에 와 있었어요. 트럭 같았어요. 저는 그냥 차에 기름 넣고 있었고요.
@@ -78,7 +78,7 @@
     칼: 그리고 휴대폰은요?
 
 022. RUBEN: It made a little sound. Like a bell. He looked at the screen, and his face changed. He said, "Sir, you're Rubén Ortiz-Morales. You have a final order of removal from 2019."
-    루벤: 작은 소리가 났어요. 종소리 같은. 화면을 보더니 얼굴이 바뀌었어요. "선생님, 루벤 오르티스모랄레스 맞으시죠. 2019년 최종 추방 명령이 있으시네요."
+    루벤: 작은 소리가 났어요. 종소리 같은. 화면을 보더니 표정이 바뀌었어요. "선생님, 루벤 오르티스모랄레스 맞으시죠. 2019년 최종 추방 명령이 있으시네요."
 
 023. GRACE: The bell. Wilmer said the same thing in Georgia. Like a bell.
     그레이스: 종소리. 조지아에서 윌머도 똑같이 말했어요. 종소리 같았다고요.
@@ -123,7 +123,7 @@
     그레이스: 그분이 뭐라고 하셨어요?
 
 037. PALOMA: She came out and yelled, "That's Rubén! I sold him candy when he was six!" The agent told her to go back inside.
-    팔로마: 나와서 소리쳤대요. "루벤이에요! 여섯 살 때부터 사탕 팔았다고요!" 요원이 안으로 들어가라고 했대요.
+    팔로마: 나와서 소리쳤대요. "루벤이에요! 여섯 살 때부터 내가 사탕 팔던 애라고요!" 요원이 안으로 들어가라고 했대요.
 
 038. CAL: Paloma, when did you find out?
     칼: 팔로마, 언제 아셨어요?
@@ -135,7 +135,7 @@
     루벤: 휴대폰을 가져갔어요. 첫날엔 전화도 못 하게 해요. "처리 중"이래요.
 
 041. PALOMA: The next morning, a friend from church said her cousin saw his truck at the gas station with the window open. That's how I knew. Not from the government. From a cousin.
-    팔로마: 다음 날 아침 교회 친구가 사촌이 주유소에서 창문 열린 채 서 있는 그 사람 트럭을 봤대요. 그래서 알았어요. 정부한테서가 아니라. 사촌한테서요.
+    팔로마: 다음 날 아침 교회 친구가, 자기 사촌이 주유소에서 창문이 열린 채 서 있는 그 사람 트럭을 봤다고 했어요. 그래서 알았어요. 정부한테서가 아니라. 사촌한테서요.
 
 042. GRACE: And you drove to Rio Verde.
     그레이스: 그래서 리오 베르데까지 운전해 가셨고요.
@@ -156,7 +156,7 @@
     칼: 다음에 어떻게 되는지 누가 설명해 줬어요?
 
 048. PALOMA: "Your husband will see an immigration judge." I said, "My husband is an American. Why does he need an immigration judge?" She said, "Ma'am, I just do intake."
-    팔로마: "남편분은 이민 판사를 만나게 될 겁니다." 내가 "우리 남편은 미국인이에요. 왜 이민 판사가 필요해요?"라고 했더니 "부인, 전 입소 업무만 해요"래요.
+    팔로마: "남편분은 이민 판사를 만나게 될 겁니다." 제가 "우리 남편은 미국인이에요. 왜 이민 판사가 필요해요?"라고 했더니 "부인, 전 입소 업무만 해요"래요.
 
 049. GRACE: "I just do intake."
     그레이스: "전 입소 업무만 해요."
@@ -165,10 +165,10 @@
     루벤: 리오 베르데 안에선 다들 한 가지만 해요. 전체를 하는 사람은 없어요. 그러니까 전체를 책임지는 사람도 없어요.
 
 051. CAL: That's the most important sentence anyone's said to me this month.
-    칼: 이번 달에 누가 나한테 한 말 중에 제일 중요한 문장이에요.
+    칼: 이번 달에 누가 저한테 한 말 중에 제일 중요한 문장이에요.
 
 052. PALOMA: I wrote to everyone. Our congresswoman's office. The VA. The newspaper in Brownsville. The congresswoman's office called back on day eight.
-    팔로마: 다들한테 편지를 썼어요. 지역구 하원 의원 사무실. 보훈처. 브라운스빌 신문. 하원 의원 사무실에서 여드레째 되는 날 다시 전화가 왔어요.
+    팔로마: 닥치는 대로 편지를 썼어요. 지역구 하원 의원 사무실. 보훈처. 브라운스빌 신문. 하원 의원 사무실에서 여드레째 되는 날 다시 전화가 왔어요.
 
 053. RUBEN: And on day nine, an officer I'd never seen came to my bunk. He said, "Mr. Ortega, you're free to go." Like I'd been staying at a hotel.
     루벤: 그리고 아흐레째, 처음 보는 직원이 제 침상으로 왔어요. "오르테가 씨, 가셔도 됩니다." 호텔에 묵었던 사람한테 하듯이요.
@@ -186,7 +186,7 @@
     그레이스: "해결됨." 컴퓨터 문제처럼요.
 
 058. RUBEN: Like a computer problem. Nine days of my life. My job at the auto parts store. They hired someone else on day five. "Resolved."
-    루벤: 컴퓨터 문제처럼요. 내 인생 아흐레. 자동차 부품 가게 일자리. 닷새째에 다른 사람을 뽑았대요. "해결됨."
+    루벤: 컴퓨터 문제처럼요. 제 인생의 아흐레. 자동차 부품 가게 일자리. 닷새째에 다른 사람을 뽑았대요. "해결됨."
 
 059. CAL: Rubén. I need to call our data reporter. Can we come back in an hour?
     칼: 루벤. 우리 데이터 기자한테 전화해야 해요. 한 시간 뒤에 다시 와도 될까요?
@@ -194,7 +194,7 @@
 060. RUBEN: I'll be in the garage. I'm fixing my neighbor's truck. I don't have a job, so I fix everybody's truck.
     루벤: 차고에 있을게요. 이웃 트럭 고치는 중이에요. 일이 없으니까 동네 트럭은 다 제가 고쳐요.
 
-061. PRIYA: Okay. I've got it. The app is called VeriFace Field. A company in Virginia. It has a contract with the immigration agency since last year. Forty-one million dollars.
+061. PRIYA: Okay. I've got it. The app is called VeriFace Field. A company in Virginia. It's had a contract with the immigration agency since last year. Forty-one million dollars.
     프리야: 좋아요. 찾았어요. 앱 이름은 베리페이스 필드예요. 버지니아의 한 회사요. 작년부터 이민 단속 기관이랑 계약했어요. 4,100만 달러.
 
 062. CAL: Forty-one million. For an app.
@@ -224,7 +224,7 @@
 070. GRACE: Or a bus stop at three in the morning.
     그레이스: 아니면 새벽 3시 버스 정류장이요.
 
-071. PRIYA: Exactly. Last year, a government accountability report looked at tools like this. In real field conditions, error rates were much higher. And higher for people with darker skin. That part isn't new. Researchers have said it for ten years.
+071. PRIYA: Exactly. Last year, a government accountability report looked at tools like this. In real field conditions, error rates were much higher. And higher for people with darker skin. That part isn't new. Researchers have been saying it for ten years.
     프리야: 바로 그거예요. 작년에 정부 감사 보고서가 이런 도구들을 조사했어요. 실제 현장 조건에선 오류율이 훨씬 높았어요. 피부색이 짙은 사람들한텐 더 높았고요. 그건 새로운 얘기도 아니에요. 연구자들이 10년째 말해 왔어요.
 
 072. CAL: What's "much higher"? I need a number.
@@ -276,7 +276,7 @@
     칼: 원하실 때만요. 이름, 얼굴, 이야기까지. 아니면 이름만 쓸 수도 있고요. 아니면 아예 안 쓸 수도 있어요.
 
 088. RUBEN: Palo is afraid. She thinks if I talk, they'll find a reason to take me again.
-    루벤: 팔로는 무서워해요. 내가 말하면 또 잡아갈 이유를 찾을 거라고 생각해요.
+    루벤: 팔로는 무서워해요. 제가 말하면 또 잡아갈 이유를 찾을 거라고 생각해요.
 
 089. GRACE: Is she right?
     그레이스: 그분 말이 맞아요?
@@ -288,7 +288,7 @@
     칼: 루벤, 나쁜 일이 아무것도 안 일어날 거라고 약속은 못 해요. 진실을 신중하게 말하겠다는 건 약속할 수 있어요. 그리고 보도 전에 그 기관에 답변을 요청하겠다는 것도요.
 
 092. RUBEN: You know what I thought about for nine days? Not myself. The other men. The ones who don't have a DD-214. The ones whose wives can't drive two hours with a birth certificate.
-    루벤: 아흐레 동안 무슨 생각 했는지 알아요? 내 생각 아니에요. 다른 남자들이요. 전역 증명서가 없는 사람들. 아내가 출생증명서 들고 두 시간 운전해 올 수 없는 사람들.
+    루벤: 아흐레 동안 무슨 생각 했는지 알아요? 제 생각 아니에요. 다른 남자들이요. 전역 증명서가 없는 사람들. 아내가 출생증명서 들고 두 시간 운전해 올 수 없는 사람들.
 
 093. GRACE: Like who?
     그레이스: 예를 들면 누구요?
@@ -342,10 +342,10 @@
     칼: 가족은 알아요?
 
 110. GRACE: Mateo said nobody says his name anymore. I don't think anyone told them anything.
-    그레이스: 마테오 말로는 이제 아무도 그 이름을 안 부른대요. 아무도 가족한테 아무것도 안 알린 것 같아요.
+    그레이스: 마테오 말로는 이제 아무도 그 이름을 안 부른대요. 가족한테는 아무도 아무 말 안 한 것 같아요.
 
 111. RUBEN: Then you put my name in your story. My full name. My face. My DD-214.
-    루벤: 그럼 제 이름 기사에 넣어요. 제 이름 전부. 얼굴. 전역 증명서까지.
+    루벤: 그럼 제 이름 기사에 넣어요. 성까지 전부. 얼굴. 전역 증명서까지.
 
 112. PALOMA: Rubén.
     팔로마: 루벤.
@@ -366,7 +366,7 @@
     칼: 그분에 관한 건 전부요. 틀린 게 있으면 말해 주시고, 저희가 고쳐요.
 
 118. PALOMA: Then I'll listen very carefully. I'm a schoolteacher. I find mistakes for a living.
-    팔로마: 그럼 아주 잘 들을게요. 저 학교 선생이에요. 실수 찾는 게 직업이에요.
+    팔로마: 그럼 아주 잘 들을게요. 저 학교 교사예요. 실수 찾는 게 직업이에요.
 
 119. GRACE: Rubén, can I ask one more thing? Inside Rio Verde. Was anyone kind to you?
     그레이스: 루벤, 하나만 더 여쭤봐도 돼요? 리오 베르데 안에서요. 누가 친절하게 대해 준 적 있어요?

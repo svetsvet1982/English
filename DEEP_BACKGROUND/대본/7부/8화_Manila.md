@@ -51,7 +51,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 야간 근무 끝나고 아침으로 뭘 먹어요?
 
 013. JOY: Silog. Garlic rice, a fried egg, and meat. It's the only thing that makes you feel like a person again. Hi, Grace. Hi, Cal. You're taller than on the screen.
-    조이: 실로그요. 마늘밥, 계란 프라이, 고기. 다시 사람이 된 기분을 들게 하는 유일한 거예요. 안녕, 그레이스. 안녕, 칼. 화면보다 키가 크네요.
+    조이: 실로그요. 마늘밥, 계란 프라이, 고기. 다시 사람이 된 기분이 들게 해 주는 건 이것뿐이에요. 안녕, 그레이스. 안녕, 칼. 화면보다 키가 크네요.
 
 014. GRACE: Joy! You're real.
     그레이스: 조이! 진짜네요.
@@ -99,13 +99,13 @@
     그레이스: 아테?
 
 029. LORIE: It means "big sister." For an older woman. I'm forty-four. I'm everybody's ate on our floor.
-    로리: "큰언니"라는 뜻이에요. 나이 많은 여자한테 쓰는 말. 난 마흔넷이에요. 우리 층에서 다들의 언니예요.
+    로리: "큰언니"라는 뜻이에요. 나이 많은 여자한테 쓰는 말. 난 마흔넷이에요. 우리 층에선 모두의 언니예요.
 
 030. GRACE: In Korean, we say "eonni." Same idea.
     그레이스: 한국어로는 "언니"라고 해요. 같은 뜻이에요.
 
 031. LORIE: Then you understand. The ate brings food. The ate notices who stopped eating.
-    로리: 그럼 알겠네요. 언니는 음식을 갖고 와요. 언니는 누가 밥을 끊었는지 알아차리고요.
+    로리: 그럼 알겠네요. 언니는 음식을 갖고 와요. 언니는 누가 밥을 안 먹기 시작했는지 알아차리고요.
 
 032. CAL: Thank you all for coming. Before anything, the rules. We won't print your names unless you want us to. You can stop anytime. You can tell us not to use something, even after today.
     칼: 다들 와 주셔서 고마워요. 무엇보다 먼저 규칙. 원하지 않으면 이름 안 실어요. 언제든 멈춰도 돼요. 오늘 이후에도 뭘 쓰지 말라고 하셔도 되고요.
@@ -123,7 +123,7 @@
     리나: 2년이요. 스물넷이에요. 간호학을 공부했어요. 근데 여기선 간호사가 미국인 상대로 라벨링하는 것보다 덜 벌어요. 그래서.
 
 037. BENJIE: Three years. I'm thirty. I used to work in a call center. Answering American phone calls at night. Now I answer American machines at night. It's the same sleep.
-    벤지: 3년이요. 서른이에요. 전엔 콜센터에서 일했어요. 밤에 미국 전화 받는 일. 지금은 밤에 미국 기계를 상대하고요. 잠은 똑같아요.
+    벤지: 3년이요. 서른이에요. 전엔 콜센터에서 일했어요. 밤에 미국 전화 받는 일. 지금은 밤에 미국 기계를 상대하고요. 잠 못 자는 건 똑같아요.
 
 038. LORIE: Five years. Longest on our floor. I have three children. My husband drives a jeepney. We need both.
     로리: 5년이요. 우리 층에서 제일 오래됐어요. 애가 셋이에요. 남편은 지프니를 몰고요. 둘 다 벌어야 해요.
@@ -186,10 +186,10 @@
     그레이스: 그리고요?
 
 058. RINA: Usually, the top of every task says "Client V." That's all. But the practice task was different. Someone forgot to hide the full header. For maybe one hour. Then it changed.
-    리나: 보통은 작업마다 맨 위에 "고객 V"라고만 써 있어요. 그게 다예요. 근데 연습 작업은 달랐어요. 누가 머리말 전체를 가리는 걸 잊었어요. 한 시간쯤요. 그러다 바뀌었고요.
+    리나: 보통은 작업마다 맨 위에 "고객 V"라고만 쓰여 있어요. 그게 다예요. 근데 연습 작업은 달랐어요. 누가 머리말 전체를 가리는 걸 잊었어요. 한 시간쯤요. 그러다 바뀌었고요.
 
 059. CAL: What did the full header say?
-    칼: 머리말 전체에 뭐라고 써 있었어요?
+    칼: 머리말 전체에 뭐라고 쓰여 있었어요?
 
 060. RINA: "Client: Verity Labs, Custom Models. End client: hidden."
     리나: "고객: 베리티 랩스, 맞춤 모델. 최종 고객: 비공개."
@@ -225,7 +225,7 @@
     벤지: 나도 뭐가 있어요. 더 작은 거. 아무것도 아닐 수도 있어요.
 
 071. CAL: Small things are how we find big ones.
-    칼: 작은 것으로 큰 걸 찾아요.
+    칼: 작은 걸 따라가다 보면 큰 걸 찾게 돼요.
 
 072. BENJIE: On the first day of Queue Nine, there was a training video. Ten minutes. A man talking. American. We never saw his face. Just slides and his voice.
     벤지: 9번 대기열 첫날에 교육 영상이 있었어요. 10분짜리. 남자가 말하는 거. 미국인. 얼굴은 안 나왔어요. 그냥 슬라이드랑 목소리만.
@@ -288,7 +288,7 @@
     칼: 해 주세요.
 
 092. LORIE: Whatever this lantern is, it was built on our nights. On Marco's nights. On Joy's nights. If it lights a million rooms, someone should know that the light came from a building in Ortigas where nobody sees the sun on weekdays.
-    로리: 그 등불이 뭐든, 우리 밤 위에 만들어졌어요. 마르코의 밤. 조이의 밤. 그게 백만 개의 방을 밝힌다면, 그 빛이 평일엔 아무도 해를 못 보는 오르티가스의 한 건물에서 왔다는 걸 누군가는 알아야 해요.
+    로리: 그 등불이 뭐든, 우리의 밤들을 딛고 만들어졌어요. 마르코의 밤. 조이의 밤. 그게 백만 개의 방을 밝힌다면, 그 빛이 평일엔 아무도 해를 못 보는 오르티가스의 한 건물에서 왔다는 걸 누군가는 알아야 해요.
 
 093. GRACE: We'll write that.
     그레이스: 그거 쓸게요.
@@ -336,10 +336,10 @@
     그웬: 아주 신중하게 가요. 당신들이 말한 걸 되풀이할게요. 틀리면 말해요.
 
 108. CAL: Go.
-    칼: 해요.
+    칼: 말해요.
 
 109. GWEN: Four workers. Pay, quotas, the counselor who stopped coming. All about their own lives. Lorie by name. Strong.
-    그웬: 노동자 넷. 급여, 할당량, 안 오게 된 상담사. 전부 자기 삶에 관한 거. 로리는 실명. 강해요.
+    그웬: 노동자 넷. 급여, 할당량, 안 오게 된 상담사. 전부 자기 삶에 관한 거. 로리는 실명. 탄탄해요.
 
 110. CAL: Yes.
     칼: 네.
@@ -363,7 +363,7 @@
     그레이스: 랜턴.
 
 117. GWEN: A word in a sentence. In a video nobody can show us. Written down by one worker, on the day. It's a good note. A contemporaneous note. That's lawyer language for "written at the time."
-    그웬: 문장 속 단어 하나. 아무도 보여 줄 수 없는 영상 속. 노동자 한 명이 그날 적은 거. 좋은 메모예요. 동시대 메모. "그때 적은 것"을 가리키는 변호사 말이에요.
+    그웬: 문장 속 단어 하나. 아무도 보여 줄 수 없는 영상 속. 노동자 한 명이 그날 적은 거. 좋은 메모예요. 동시 기록. "그때 적은 것"을 가리키는 변호사 말이에요.
 
 118. ROSA: And the L on the batch numbers. Priya saw it. Benjie saw it. Two people.
     로사: 그리고 묶음 번호의 L. 프리야가 봤어. 벤지도 봤고. 두 사람.
@@ -381,7 +381,7 @@
     로사: 오늘 실을 수 있는 건?
 
 123. GWEN: That Verity's safety labels came from BrightTask, from Imani. Two dollars an hour, a quota of nine hundred, no real counselor since 2026. Four workers. And that a special queue rewrote political messages in fake voices. From Joy, Benjie, and Priya.
-    그웬: 베리티 안전 라벨이 브라이트태스크에서 왔다는 것, 이마니에게서. 시급 약 2달러, 할당량 900개, 2026년 이후 진짜 상담사 없음. 노동자 넷. 그리고 특별 대기열이 가짜 목소리로 정치 메시지를 다시 썼다는 것. 조이, 벤지, 프리야에게서.
+    그웬: 베리티 안전 라벨이 브라이트태스크에서 왔다는 것, 이마니에게서. 시급 2달러, 할당량 900개, 2026년 이후 진짜 상담사 없음. 노동자 넷. 그리고 특별 대기열이 가짜 목소리로 정치 메시지를 다시 썼다는 것. 조이, 벤지, 프리야에게서.
 
 124. ROSA: And who the queue is for?
     로사: 그리고 그 대기열이 누굴 위한 건지는?
@@ -441,7 +441,7 @@
     칼: 그 인물 설정이 진짜 여자였네.
 
 143. JORDAN: Her name is Delia. She asked me, "Who would pretend to be me? I'm nobody." I didn't know what to say.
-    조던: 이름은 델리아예요. "누가 나인 척을 하겠어요? 난 아무것도 아닌데"라고 물으셨어요. 뭐라고 해야 할지 몰랐어요.
+    조던: 이름은 델리아예요. "누가 나인 척을 하겠어요? 난 별 볼 일 없는 사람인데"라고 물으셨어요. 뭐라고 해야 할지 몰랐어요.
 
 144. MRS. OH: Tell her this. When someone pretends to be you, it means your voice is worth something. That's why they stole it.
     미세스 오: 이렇게 전해. 누가 너인 척을 한다는 건 네 목소리가 가치 있다는 뜻이라고. 그래서 훔친 거라고.
@@ -471,14 +471,14 @@
 - **Confirm you are the person who applied.** — 지원한 본인임을 확인하라 (005, 006)
 - **a night shift / a carinderia / silog** — 야간 근무 / 작은 가족 식당 / 마늘밥·계란·고기 아침 (011–015)
 - **Ate** — 언니(필리핀어, 연상 여성 호칭) (027–031)
-- **The ate notices who stopped eating.** — 언니는 누가 밥을 끊었는지 알아챈다 (031)
-- **It's the same sleep.** — 잠은 똑같다 (037)
+- **The ate notices who stopped eating.** — 언니는 누가 밥을 안 먹는지 알아챈다 (031)
+- **It's the same sleep.** — 잠 못 자는 건 똑같다 (037)
 - **They said "budget."** — "예산" 때문이래요 (043)
 - **My son was a person. Not a machine part.** — 내 아들은 사람이었다, 기계 부품이 아니라 (050)
 - **the full header / an end client** — 머리말 전체 / 최종 고객 (058–067)
 - **a client inside a client** — 고객 속의 고객 (069)
 - **Small things are how we find big ones.** — 작은 것으로 큰 것을 찾는다 (071)
-- **a contemporaneous note** — 동시대 메모(그때 적은 것) (117)
+- **a contemporaneous note** — 동시 기록(그때 적은 것) (117)
 - **a target district** — 목표 지역구 (130–132)
 - **"I never wrote that."** — 난 그거 쓴 적 없다 (138)
 - **When someone pretends to be you, it means your voice is worth something.** — 누가 너인 척한다는 건 네 목소리가 가치 있다는 뜻이다 (144)

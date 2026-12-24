@@ -27,7 +27,7 @@
     그레이스: "외국 정부가 우리 회사를 사는 건 우리를 돕기 위해서가 아니다. 우리를 소유하기 위해서다. 외국 정부에서 온 모든 달러엔 끈이 달려 있다."
 
 005. CAL: Strong.
-    칼: 강하네.
+    칼: 세게 썼네.
 
 006. DEZ: Now the second piece of paper. September 2028. Last month. The first TV debate. Transcript. Corwin answering a question about foreign investment.
     데즈: 이제 두 번째 종이. 2028년 9월. 지난달. 첫 TV 토론. 녹취록. 외국인 투자에 대한 질문에 코윈이 답한 거.
@@ -72,7 +72,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 국부펀드가 뭐예요?
 
 020. PRIYA: A giant savings account owned by a country's government. Usually from oil money. It invests all over the world. Buildings. Companies. Sports teams.
-    프리야: 한 나라 정부가 소유한 거대한 저축 계좌예요. 보통 석유 돈에서 와요. 전 세계에 투자해요. 건물. 회사. 스포츠 팀.
+    프리야: 한 나라 정부가 소유한 거대한 저축 계좌예요. 보통 석유로 번 돈이에요. 전 세계에 투자해요. 건물. 회사. 스포츠 팀.
 
 021. GRACE: So Corwin wrote, "Every dollar from a foreign government comes with a string attached." And three months later, part of his company was owned by a fund whose biggest investor is a foreign government.
     그레이스: 그러니까 코윈은 "외국 정부에서 온 모든 달러엔 끈이 달려 있다"고 썼어요. 그리고 석 달 뒤 그 회사 일부를 최대 투자자가 외국 정부인 펀드가 소유하게 됐고요.
@@ -107,7 +107,7 @@
 031. CAL: I'm sorry.
     칼: 유감입니다.
 
-032. CORWIN: Long time ago. Okay. Record. Everything on the record. Ask me anything. I'm a hardware man. I don't need talking points.
+032. CORWIN: Long time ago. Okay. Record it. Everything on the record. Ask me anything. I'm a hardware man. I don't need talking points.
     코윈: 오래전 일이에요. 좋아요. 녹음하세요. 전부 온 더 레코드. 뭐든 물어봐요. 난 철물점 사람이에요. 준비된 답변 같은 건 필요 없어요.
 
 033. GRACE: Wait, can I ask something? What are talking points?
@@ -120,7 +120,7 @@
     래닝: 그랜트.
 
 036. CORWIN: She's going to kill me later.
-    코윈: 이따 날 죽이려고 할 거예요.
+    코윈: 브룩이 이따 날 가만 안 둘 거예요.
 
 037. CAL: Let's start with prices. You say you know the price of things. What does a gallon of milk cost here? Today?
     칼: 물가부터 시작하죠. 물건값을 안다고 하셨는데. 여기서 오늘 우유 1갤런이 얼마예요?
@@ -207,7 +207,7 @@
     코윈: 모든 단체가 법을 지키라고 요구합니다.
 
 065. GRACE: That's what you said last week. Word for word.
-    그레이스: 지난주에 하신 말이랑 똑같네요. 한 글자도 안 다르게.
+    그레이스: 지난주에 하신 말이랑 똑같네요. 토씨 하나 안 틀리고.
 
 066. CORWIN: Then it's still true.
     코윈: 그럼 아직도 사실이라는 거죠.
@@ -222,10 +222,10 @@
     코윈: 브룩, 걸렸어요. 네. 그건 폴더에 있는 거예요. 2쪽.
 
 070. GRACE: Thank you for being honest about not being honest.
-    그레이스: 정직하지 않은 거에 대해 정직해 주셔서 고마워요.
+    그레이스: 정직하지 않다는 걸 정직하게 말해 주셔서 고마워요.
 
 071. CORWIN: Ha! I like her. Can she come work for me?
-    코윈: 하! 이 아가씨 맘에 드네. 나랑 일할 수 있어요?
+    코윈: 하! 이 아가씨 맘에 드네. 우리 캠프로 데려가도 돼요?
 
 072. CAL: No.
     칼: 안 돼요.
@@ -240,7 +240,7 @@
     그레이스: 저희 기사 읽으셨어요? 코리 펠프스에 대한? 오하이오의 그 남자애요?
 
 076. CORWIN: I did. My wife read it to me in the kitchen. She cried. I have a grandson who's fifteen.
-    코윈: 읽었어요. 아내가 부엌에서 읽어 줬어요. 아내가 울었어요. 나한테도 열다섯 살 손자가 있어요.
+    코윈: 읽었어요. 아내가 부엌에서 읽어 줬는데, 울더라고요. 나한테도 열다섯 살 손자가 있어요.
 
 077. GRACE: Ohio's law would protect boys like Corey. And H.R. 4410 would cancel it.
     그레이스: 오하이오 법은 코리 같은 아이들을 보호할 거예요. 그리고 H.R. 4410은 그걸 없앨 거고요.
@@ -294,7 +294,7 @@
     그레이스: 안 하세요?
 
 094. EARL: Never. I voted against his father for city council too. In 1986. He lost.
-    얼: 절대 안 해. 1986년에 시의회 선거 때 걔 아버지 반대편에도 투표했어. 떨어졌지.
+    얼: 절대 안 해. 1986년 시의회 선거 때도 걔 아버지한테 반대표를 던졌어. 떨어졌지.
 
 095. CORWIN: Earl's the most honest man in Altoona. I keep him at the register so I hear the truth every day.
     코윈: 얼은 앨투나에서 제일 정직한 사람이에요. 매일 진실을 들으려고 계산대에 두고 있어요.
@@ -324,7 +324,7 @@
     칼: 좋은 가게엔 다 한 명씩 있지.
 
 104. EARL: And one more thing. Free. Since the new money came, the ads started. On TV. Every night. Grant didn't pay for them. Grant's never paid for anything he didn't look at twice. Somebody else is paying.
-    얼: 그리고 하나 더. 공짜로. 새 돈이 들어온 뒤로 광고가 시작됐어. TV에서. 매일 밤. 그랜트가 낸 거 아니야. 그랜트는 두 번 안 본 건 절대 돈 안 내. 다른 누가 내고 있는 거야.
+    얼: 그리고 하나 더. 공짜로. 새 돈이 들어온 뒤로 광고가 시작됐어. TV에서. 매일 밤. 그랜트가 낸 거 아니야. 그랜트는 두 번 따져 보지 않은 데엔 돈 한 푼 안 써. 다른 누가 내고 있는 거야.
 
 105. CORWIN: Earl, that's enough.
     코윈: 얼, 그만해요.
@@ -339,7 +339,7 @@
     칼: 오늘 한 인터뷰 중에 최고야.
 
 109. GRACE: Cal. I didn't hate him. Corwin.
-    그레이스: 칼. 난 그 사람 안 싫었어요. 코윈.
+    그레이스: 칼. 저 그 사람 싫지 않았어요. 코윈이요.
 
 110. CAL: Neither did I.
     칼: 나도.
@@ -354,7 +354,7 @@
     그레이스: 그리고 돈에 대해선 "그걸 배운다고 하죠"라고 했고요.
 
 114. CAL: Both are true. People are both.
-    칼: 둘 다 사실이야. 사람은 둘 다야.
+    칼: 둘 다 사실이야. 사람한텐 둘 다 있어.
 
 115. GRACE: Wait, can I ask something? What did you think about "I call on every group to follow the law"?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "모든 단체가 법을 지키라고 요구한다"는 어떻게 생각했어요?
@@ -432,13 +432,13 @@
     로사: 그럼 더 큰 기사는 어디 있어?
 
 140. PRIYA: Here. Maybe. I've been watching the internet for a week. Comments about the Pennsylvania race. On news sites. On social media. Under every Corwin ad. Under every Abernathy ad.
-    프리야: 여기요. 어쩌면. 일주일 동안 인터넷을 지켜봤어요. 펜실베이니아 선거에 대한 댓글들. 뉴스 사이트에. 소셜 미디어에. 코윈 광고마다 밑에. 애버내시 광고마다 밑에.
+    프리야: 여기요. 어쩌면. 일주일 동안 인터넷을 지켜봤어요. 펜실베이니아 선거에 대한 댓글들. 뉴스 사이트에. 소셜 미디어에. 코윈 광고 밑마다. 애버내시 광고 밑마다.
 
 141. CAL: And?
     칼: 그래서?
 
-142. PRIYA: There are about ten thousand accounts that post about this race every day. Many were created in August. Many post at the same minutes. Many have the same small spelling mistakes.
-    프리야: 매일 이 선거에 대해 글을 올리는 계정이 약 만 개 있어요. 상당수가 8월에 만들어졌어요. 상당수가 같은 분에 글을 올려요. 상당수가 같은 작은 철자 실수를 해요.
+142. PRIYA: There are about ten thousand accounts that post about this race every day. Many were created in August. Many post at exactly the same minute. Many have the same small spelling mistakes.
+    프리야: 매일 이 선거에 대해 글을 올리는 계정이 약 만 개 있어요. 상당수가 8월에 만들어졌어요. 상당수가 정확히 같은 시각에 글을 올려요. 상당수가 같은 작은 철자 실수를 해요.
 
 143. GRACE: Spelling mistakes.
     그레이스: 철자 실수.
@@ -450,10 +450,10 @@
     로사: 코윈을 위한 거야? 아니면 애버내시 반대야?
 
 146. PRIYA: That's the strange part. Both. Some accounts praise Corwin. Some attack Abernathy. And some attack Corwin. Angrily. With the same mistakes.
-    프리야: 그게 이상한 부분이에요. 둘 다요. 어떤 계정은 코윈을 칭찬하고. 어떤 계정은 애버내시를 공격하고. 그리고 어떤 계정은 코윈을 공격해요. 화를 내면서. 같은 실수로.
+    프리야: 그게 이상한 부분이에요. 둘 다요. 어떤 계정은 코윈을 칭찬하고. 어떤 계정은 애버내시를 공격하고. 그리고 어떤 계정은 코윈을 공격해요. 화를 내면서. 똑같은 실수를 하면서.
 
 147. GRACE: Wait, can I ask something? Why would someone pay to attack both sides?
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 왜 돈을 내고 양쪽을 다 공격해요?
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 누가 왜 돈까지 들여서 양쪽을 다 공격해요?
 
 148. CAL: Because maybe the goal isn't to make one side win.
     칼: 어쩌면 목표가 한쪽을 이기게 하는 게 아닐 수도 있으니까.
@@ -478,7 +478,7 @@
 - **talking points** — (캠프가 써 준) 준비된 답변 (032–034, 067–069)
 - **People change their minds. That's called learning.** — 사람은 마음을 바꾼다, 그걸 배운다고 한다 (048)
 - **coordinate / coordination** — (캠프와 외부 단체의) 조율 (057–059)
-- **Thank you for being honest about not being honest.** — 정직하지 않은 거에 대해 정직해 줘서 고맙다 (070)
+- **Thank you for being honest about not being honest.** — 정직하지 않다는 걸 정직하게 말해 줘서 고맙다 (070)
 - **If you only investigate people you hate, you'll only find what you want to find.** — 싫어하는 사람만 취재하면 찾고 싶은 것만 찾는다 (112)
 - **evade / an evasion** — 회피하다 / 회피(다른 질문에 자신 있게 답하기) (116–118)
 - **A bad businessman only hires people who agree with him.** — 나쁜 사업가는 동의하는 사람만 고용한다 (132)

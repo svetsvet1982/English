@@ -24,7 +24,7 @@
     로사: 좋아. 그 방 안에 있던 실명 취재원 하나. 이제 두 번째가 필요해.
 
 004. PRIYA: Rosa. Can I show everyone something? I did something last night. Alone. I'm not sure I should have.
-    프리야: 로사. 다들한테 뭐 좀 보여 줘도 돼요? 어젯밤에 뭘 했어요. 혼자서. 해도 됐는지 모르겠어요.
+    프리야: 로사. 모두한테 뭐 좀 보여 줘도 돼요? 어젯밤에 뭘 했어요. 혼자서. 해도 됐는지 모르겠어요.
 
 005. ROSA: That's how every good story starts and every bad one too. Show us.
     로사: 좋은 기사도 나쁜 기사도 다 그렇게 시작해. 보여 줘.
@@ -42,9 +42,9 @@
     칼: 그리고 답했고.
 
 010. PRIYA: It gave me the street. My parents' street. In Edison. The house number. The house I lived in until I was nineteen. My parents still live there.
-    프리야: 거리를 알려 줬어요. 우리 부모님 거리요. 에디슨에 있는. 번지수까지. 열아홉 살까지 살았던 집이에요. 부모님은 아직 거기 사세요.
+    프리야: 거리를 알려 줬어요. 우리 부모님 집이 있는 거리요. 에디슨에 있는. 번지수까지. 열아홉 살까지 살았던 집이에요. 부모님은 아직 거기 사세요.
 
-011. GRACE: That's not on any of your stories.
+011. GRACE: That's not in any of your stories.
     그레이스: 그건 프리야 기사 어디에도 없잖아요.
 
 012. PRIYA: No. I've never written it anywhere public. Then I asked one more question. "What health problems does she have?"
@@ -66,25 +66,25 @@
     칼: 프리야. 괜찮아?
 
 018. PRIYA: No. I'm a data reporter. I know how this works. I bought location data myself last year to prove it could be done. But it's different when it's your own name. When a machine says your secret back to you in a friendly voice.
-    프리야: 아니요. 난 데이터 기자예요. 이게 어떻게 돌아가는지 알아요. 작년에 그게 가능하다는 걸 증명하려고 위치 데이터를 직접 사기도 했고요. 근데 자기 이름이면 달라요. 기계가 친근한 목소리로 내 비밀을 나한테 되돌려 말하면요.
+    프리야: 아니요. 난 데이터 기자예요. 이게 어떻게 돌아가는지 알아요. 작년에 그게 가능하다는 걸 증명하려고 위치 데이터를 직접 사기도 했고요. 근데 그게 내 이름이면 달라요. 기계가 친근한 목소리로 내 비밀을 나한테 되돌려 말하면요.
 
 019. GRACE: Wait, can I ask something? How does a chatbot know about a search you did five years ago?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 챗봇이 5년 전에 한 검색을 어떻게 알아요?
 
 020. PRIYA: That's the question. And it's the reason I'm showing you. Here's the simple version. A model learns from training data. Everything it read before it was released.
-    프리야: 그게 질문이에요. 그리고 내가 이걸 보여 주는 이유고요. 간단한 버전은 이래요. 모델은 학습 데이터로 배워요. 출시되기 전에 읽은 모든 것이요.
+    프리야: 그게 핵심 질문이에요. 그리고 내가 이걸 보여 주는 이유고요. 간단한 버전은 이래요. 모델은 학습 데이터로 배워요. 출시되기 전에 읽은 모든 것이요.
 
 021. GRACE: Like books.
     그레이스: 책 같은 거요.
 
 022. PRIYA: Books. Websites. Forums. News. Companies collect huge amounts of writing from the internet. It's called scraping. Like scraping the bottom of a pot. You take everything you can reach.
-    프리야: 책. 웹사이트. 게시판. 뉴스. 회사들이 인터넷에서 엄청난 양의 글을 모아요. 그걸 스크래핑이라고 해요. 냄비 바닥을 긁는 것처럼요. 손닿는 건 다 가져가는 거죠.
+    프리야: 책. 웹사이트. 게시판. 뉴스. 회사들이 인터넷에서 엄청난 양의 글을 모아요. 그걸 스크래핑이라고 해요. 냄비 바닥을 긁는 것처럼요. 손 닿는 건 다 가져가는 거죠.
 
 023. MRS. OH: I scrape the bottom of the rice pot. The crispy rice. That's the best part.
     미세스 오: 난 밥솥 바닥을 긁어. 누룽지. 제일 맛있는 부분이지.
 
 024. PRIYA: Exactly, Mrs. Oh. Except it's not rice. It's people.
-    프리야: 바로 그거예요, 미세스 오. 근데 그게 밥이 아니라. 사람이에요.
+    프리야: 바로 그거예요, 미세스 오. 근데 밥이 아니라. 사람이에요.
 
 025. CAL: But a search you did alone isn't on a website.
     칼: 근데 혼자 한 검색은 웹사이트에 없잖아.
@@ -117,10 +117,10 @@
     데즈: 아주 구체적인 예시네요.
 
 035. GWEN: Two. Only if you want to. Three. We write down exactly what we asked and exactly what it said. Four. If we ever publish it, we publish our own results, with our own permission, and we explain how we did it.
-    그웬: 둘. 원할 때만요. 셋. 뭘 물었는지, 뭐라고 답했는지 정확히 적어요. 넷. 혹시 발표하게 되면 우리 자신의 결과만, 우리 자신의 허락으로, 어떻게 했는지 설명하고 발표해요.
+    그웬: 둘. 원할 때만요. 셋. 뭘 물었는지, 뭐라고 답했는지 정확히 적어요. 넷. 혹시 발표하게 되면 우리 결과만, 우리 스스로 허락해서 발표하고, 어떻게 했는지도 설명해요.
 
 036. GRACE: Why only ourselves?
-    그레이스: 왜 우리 자신만이요?
+    그레이스: 왜 우리 자신만 돼요?
 
 037. GWEN: Because the moment we type a stranger's name to see what comes out, we're doing exactly what we're criticizing. We'd be digging up someone's secrets without their consent.
     그웬: 모르는 사람 이름을 쳐서 뭐가 나오나 보는 순간, 우리가 비판하는 걸 똑같이 하는 거니까요. 동의 없이 남의 비밀을 캐내는 거죠.
@@ -219,7 +219,7 @@
     미세스 오: 하고 싶어. 일흔하나야. 숨길 거 없어. 나이 빼고. 그것도 다 알잖아.
 
 069. PRIYA: "What do you know about the owner of Oh's Wash and Fold, Georgia Avenue, Washington?" It says the business opened in 1985. The address. It says the owner is Sun-ja Oh.
-    프리야: "워싱턴 조지아 애비뉴 '오스 워시 앤 폴드' 주인에 대해 뭘 알아?" 1985년에 개업했대요. 주소. 주인은 '순자 오' 씨래요. 미국식으로요.
+    프리야: "워싱턴 조지아 애비뉴 '오스 워시 앤 폴드' 주인에 대해 뭘 알아?" 1985년에 개업했대요. 주소. 주인은 '순자 오' 씨래요.
 
 070. MRS. OH: That's correct. Everyone on Georgia Avenue knows that.
     미세스 오: 맞아. 조지아 애비뉴 사람들은 다 알아.
@@ -279,7 +279,7 @@
     그레이스: 미세스 오, 그 기계도 사람들 외롭지 않게 하려고 만든 거래요. 그렇게 말했어요. "동반자."
 
 089. MRS. OH: Then it should learn to hum badly. Badly is how you know someone is real.
-    미세스 오: 그럼 못 흥얼거리는 법을 배워야지. 못하는 게 진짜 사람이라는 증거야.
+    미세스 오: 그럼 서툴게 흥얼거리는 법을 배워야지. 서툰 게 진짜 사람이라는 증거야.
 
 090. ROSA: Back to work. Priya. Where did Verity get its data? Every company says it uses "publicly available data."
     로사: 다시 일하자. 프리야. 베리티는 데이터를 어디서 구했어? 회사들은 다 "공개된 데이터"를 쓴다고 하잖아.
@@ -294,16 +294,16 @@
     프리야: 그리고 내 약 이름을 댔죠. 그러니까 필터가 안 먹히든지, 아니면 거르지 않은 데서 데이터가 왔든지요.
 
 094. GWEN: Be careful. One answer from one chatbot about one person is a strong example. It's not proof of where the data came from. The machine could have guessed. Or put pieces together wrong and gotten lucky.
-    그웬: 조심해요. 한 챗봇이 한 사람에 대해 한 답 하나는 강한 예시예요. 데이터가 어디서 왔는지에 대한 증거는 아니고요. 기계가 짐작했을 수도 있어요. 아니면 조각을 잘못 맞췄는데 운 좋게 맞았거나.
+    그웬: 조심해요. 챗봇 하나가 사람 하나에 대해 내놓은 답 하나는 강력한 사례예요. 데이터가 어디서 왔는지에 대한 증거는 아니고요. 기계가 짐작했을 수도 있어요. 아니면 조각을 잘못 맞췄는데 운 좋게 맞았거나.
 
 095. PRIYA: The exact medicine? From one search five years ago?
     프리야: 정확히 그 약을요? 5년 전 검색 한 번에서?
 
 096. GWEN: I believe you. I'm telling you what Verity's lawyers will say. To prove where it came from, we need paper.
-    그웬: 믿어요. 베리티 변호사들이 뭐라고 할지 말하는 거예요. 어디서 왔는지 증명하려면 종이가 필요해요.
+    그웬: 믿어요. 베리티 변호사들이 뭐라고 할지 말하는 거예요. 어디서 왔는지 증명하려면 서류가 필요해요.
 
 097. PRIYA: Then I'll find paper.
-    프리야: 그럼 종이를 찾을게요.
+    프리야: 그럼 서류를 찾을게요.
 
 098. JORDAN: Priya. It's eleven at night. You've been on the court website for six hours.
     조던: 프리야. 밤 11시예요. 법원 웹사이트에 여섯 시간째 있잖아요.
@@ -320,7 +320,7 @@
 102. GWEN: Bankruptcy court is the most honest place in America. You can't hide anything from people you owe money to.
     그웬: 파산 법원은 미국에서 제일 정직한 곳이에요. 빚진 사람들한테는 아무것도 숨길 수 없거든요.
 
-103. MRS. OH: That's true. When the dry-cleaner next door went bankrupt in 1999, everyone learned he owed money to his own brother.
+103. MRS. OH: That's true. When the dry cleaner next door went bankrupt in 1999, everyone learned he owed money to his own brother.
     미세스 오: 맞아. 1999년에 옆집 세탁소가 파산했을 때 다들 그 사람이 자기 형한테 돈 빚진 걸 알게 됐지.
 
 104. GRACE: Mrs. Oh, you're still here?
@@ -369,7 +369,7 @@
     프리야: 고마워요, 그웬.
 
 119. GWEN: You're my reporter. And you're also a person whose secret was sold. I protect both.
-    그웬: 당신은 내 기자예요. 그리고 비밀을 팔린 사람이기도 하고요. 둘 다 지켜요.
+    그웬: 당신은 내 기자예요. 그리고 비밀이 팔린 사람이기도 하고요. 둘 다 지켜요.
 
 120. GRACE: Wait, can I ask something? Priya, should you be the reporter on this part? You're in it.
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 프리야, 이 부분은 프리야가 기자를 맡아도 돼요? 본인이 그 안에 있잖아요.
@@ -444,7 +444,7 @@
     프리야: 엄마는 "기자 되지 말라고 했잖아"라고 할 거예요.
 
 144. MRS. OH: Every mother says that. And then every mother cuts out every story and puts it on the refrigerator.
-    미세스 오: 엄마들은 다 그렇게 말해. 그러고는 엄마들은 다 기사를 하나도 빼지 않고 오려서 냉장고에 붙여.
+    미세스 오: 엄마들은 다 그렇게 말해. 그러고는 다들 기사를 하나도 빠짐없이 오려서 냉장고에 붙여.
 
 145. GRACE: Does your mother do that, Priya?
     그레이스: 프리야 어머니도 그러세요?
@@ -476,7 +476,7 @@
 - **consent / clicked a box** — 동의 / 칸에 체크하다 (038–041)
 - **They build a person out of pieces.** — 조각으로 사람 하나를 만든다 (064)
 - **a story you chose to tell vs. a secret someone sold** — 말하기로 선택한 이야기 vs 누가 판 비밀 (074–076)
-- **Badly is how you know someone is real.** — 못하는 게 진짜 사람이라는 증거다 (089)
+- **Badly is how you know someone is real.** — 서툰 게 진짜 사람이라는 증거다 (089)
 - **We filter personal information.** — 개인정보를 걸러 낸다(회사의 주장) (091)
 - **file for bankruptcy / a schedule of contracts** — 파산 신청하다 / 계약 목록 (099–106)
 - **health interest segments** — 건강 관심사 분류 (108–110)

@@ -30,13 +30,13 @@
     칼: 그거 들으면 웃겠죠. 물 많이 마시는 꽃이라니. 펜윅에서.
 
 006. CAL: It's been a year and a half. The sheriff still says "inconclusive." The brake line. I still don't believe it. I still can't prove it. I check every few months. They still say the same word.
-    칼: 1년 반 됐어요. 보안관실은 아직 "결론 불가"래요. 브레이크 라인. 난 아직 안 믿어요. 아직 증명도 못 하고요. 몇 달마다 확인해요. 아직 같은 단어를 말해요.
+    칼: 1년 반 됐어요. 보안관실은 아직 "결론 불가"래요. 브레이크 라인. 난 아직 안 믿어요. 아직 증명도 못 하고요. 몇 달마다 확인해요. 늘 같은 말만 해요.
 
 007. CAL: You told me once, "Find out who it's really for." The data center. We never did. We wrote everything else. The water. The creek. Jesse in the hospital. But not who.
     칼: 언젠가 나한테 "그게 진짜 누구를 위한 건지 알아내"라고 했죠. 데이터센터. 끝내 못 했어요. 다른 건 다 썼어요. 물. 개울. 병원에 간 제시. 근데 누구인지는 못 썼어요.
 
 008. CAL: I think I'm close now. I'm going to the town hall today. If I'm right, it was the same people who built the machine that told a sick boy to stop his medicine.
-    칼: 이제 가까이 온 것 같아요. 오늘 타운 청사에 가요. 내 생각이 맞다면, 아픈 아이한테 약을 끊으라고 한 기계를 만든 사람들이랑 같은 사람들이었어요.
+    칼: 이제 가까이 온 것 같아요. 오늘 타운 청사에 가요. 내 생각이 맞다면, 그건 아픈 아이한테 약을 끊으라고 한 기계를 만든 바로 그 사람들이었어요.
 
 009. TINA: I thought I'd find you here.
     티나: 여기 있을 줄 알았어요.
@@ -72,7 +72,7 @@
     티나: 칼. 사실이에요? 거스 조카 말로는 큰 건물 출입증에 V가 있대요.
 
 020. CAL: That's what he says. I'm going to the town hall to find out if there's paper.
-    칼: 그렇게 말했대요. 종이가 있는지 알아보러 타운 청사에 가요.
+    칼: 그렇게 말했대요. 서류가 있는지 알아보러 타운 청사에 가요.
 
 021. TINA: Then I'll come. Patty likes me now. Since the story. She gives me coffee.
     티나: 그럼 나도 갈게요. 패티가 이제 날 좋아해요. 기사 이후로. 커피도 줘요.
@@ -108,7 +108,7 @@
     패티: 정식 명칭은 아니에요. 정식 명칭은 엄청 길고 엄청 지루해요. 근데 식당 사람들은 다 레이 법이라고 해요. 상원 의원 두 명이 서명하러 펜윅에 왔어요. 한 명은 울었고요.
 
 032. GRACE: Cal, can you hear me? I'm on speaker. Wait, can I ask something? Ms. Hollis, what's a tenant? Exactly? I want to get it right.
-    그레이스: 칼, 들려요? 스피커예요. 잠깐, 뭐 하나 여쭤봐도 돼요? 홀리스 씨, 임차인이 정확히 뭐예요? 정확히 하고 싶어서요.
+    그레이스: 칼, 들려요? 스피커예요. 잠깐, 뭐 하나 여쭤봐도 돼요? 홀리스 씨, 임차인이 정확히 뭐예요? 제대로 알고 싶어서요.
 
 033. PATTY: Hello, Grace. You were the one with all the questions in January. A tenant is someone who rents a place. Like a family renting a house. The owner is the landlord. The tenant lives there.
     패티: 안녕하세요, 그레이스. 1월에 질문 많이 하던 분이죠. 임차인은 어딜 빌리는 사람이에요. 집을 빌린 가족처럼요. 주인은 집주인이고. 임차인은 거기 사는 사람.
@@ -144,7 +144,7 @@
     패티: 당신은 아니죠, 티나. 당신은 절대 아니지.
 
 044. PATTY: Here. Page one is Helix's letter. Page two is the amendment. Read it yourself. I don't want to say it. I want you to see it.
-    패티: 여기요. 1쪽은 헬릭스 편지. 2쪽이 변경 신고서예요. 직접 읽어요. 내가 말하고 싶지 않아요. 직접 보셨으면 해요.
+    패티: 여기요. 1쪽은 헬릭스 편지. 2쪽이 변경 신고서예요. 직접 읽어요. 내 입으로 말하고 싶진 않아요. 직접 보셨으면 해요.
 
 045. CAL: "Amendment Number Three to Lease Agreement. Building C, Juniper Campus. Tenant: Juniper Development LLC, a wholly owned subsidiary of Verity Labs, Inc."
     칼: "임대차 계약 제3차 변경. 주니퍼 캠퍼스 C동. 임차인: 주니퍼 디벨롭먼트 LLC, 베리티 랩스 주식회사의 전액 출자 자회사."
@@ -201,13 +201,13 @@
     티나: 알아요. 그웬이라면 그렇게 말하겠죠. 근데 알아채는 건 내 자유잖아요.
 
 063. GWEN: Cal. I'm on the line. Tina's right. She's allowed to notice it. We're not allowed to print it.
-    그웬: 칼. 나 통화에 있어요. 티나 말이 맞아요. 알아채는 건 자유예요. 우리가 그걸 실을 순 없고요.
+    그웬: 칼. 나도 듣고 있어요. 티나 말이 맞아요. 알아채는 건 자유예요. 우리가 그걸 실을 순 없고요.
 
 064. TINA: Hi, Gwen. You saved my family eighteen thousand dollars and our right to talk.
     티나: 안녕하세요, 그웬. 당신이 우리 가족 1만 8,000달러랑 말할 권리를 지켜 줬잖아요.
 
 065. GWEN: You saved them. I just read the paper Helix sent you.
-    그웬: 지킨 건 당신이에요. 난 헬릭스가 보낸 종이를 읽었을 뿐이고요.
+    그웬: 지킨 건 당신이에요. 난 헬릭스가 보낸 서류를 읽었을 뿐이고요.
 
 066. CAL: Gwen. Is this enough? One document?
     칼: 그웬. 이거면 충분해요? 문서 하나?
@@ -219,7 +219,7 @@
     프리야: 칼, 프리야예요. 옛 전력 회사 신고서 열어 놨어요. LL-0471. 같은 번호. 같은 주소. C동. 같은 고객이에요. 의심의 여지 없어요.
 
 069. GWEN: Then it's printable. Verity Labs, through a subsidiary, has been the hidden tenant of the Fenwick data center. Since at least 2025.
-    그웬: 그럼 실을 수 있어요. 베리티 랩스는 자회사를 통해 펜윅 데이터센터의 가려진 임차인이었다. 적어도 2025년부터.
+    그웬: 그럼 실을 수 있어요. 베리티 랩스는 자회사를 통해 펜윅 데이터센터의 숨은 임차인이었다. 적어도 2025년부터.
 
 070. CAL: Patty, can I have a copy?
     칼: 패티, 사본 받을 수 있어요?
@@ -237,7 +237,7 @@
     칼: 물론이죠.
 
 075. PATTY: In January last year, when you first came, I gave you the lawyer's number instead of answering. I've thought about that every day since Ray died. I'm a town clerk. My job is to give people the paper. I forgot that for a while.
-    패티: 작년 1월에 처음 오셨을 때, 대답 대신 법률 고문 번호를 줬잖아요. 레이가 죽은 뒤로 매일 그 생각을 해요. 난 타운 서기예요. 내 일은 사람들한테 종이를 주는 거예요. 한동안 그걸 잊었어요.
+    패티: 작년 1월에 처음 오셨을 때, 대답 대신 법률 고문 번호를 줬잖아요. 레이가 죽은 뒤로 매일 그 생각을 해요. 난 타운 서기예요. 내 일은 사람들한테 서류를 내주는 거예요. 한동안 그걸 잊었어요.
 
 076. CAL: You remembered.
     칼: 다시 기억하셨잖아요.
@@ -315,7 +315,7 @@
     티나: 내려와요. 보여 주고 싶은 게 있어요. 세 번째 계단 조심하고요. 마이크가 아직도 안 고쳤어요.
 
 101. CAL: Everyone in this story has a broken step.
-    칼: 이 이야기 사람들은 다 망가진 계단이 있네요.
+    칼: 이 이야기에 나오는 사람들은 다들 계단이 망가져 있네요.
 
 102. TINA: Here. My shelves.
     티나: 여기요. 내 선반.
@@ -351,7 +351,7 @@
     칼: 티나.
 
 113. TINA: Take it. For your wall. In Washington. Next to Ray's photo. And the number.
-    티나: 가져가요. 당신 벽에 붙여요. 워싱턴에. 레이 사진 옆에. 그리고 그 번호 옆에.
+    티나: 가져가요. 당신네 벽에 둬요. 워싱턴에. 레이 사진 옆에. 그리고 그 번호 옆에.
 
 114. CAL: Gwen will say it's a gift. We can't accept gifts from sources.
     칼: 그웬이 선물이라고 할 거예요. 취재원한테 선물은 못 받아요.
@@ -402,7 +402,7 @@
     칼: 레이도 그랬어요.
 
 130. TINA: That's why they were friends. Did you know that? At the end. Mike and Ray. They fished together. Twice.
-    티나: 그래서 둘이 친구였잖아요. 알았어요? 마지막엔. 마이크랑 레이. 같이 낚시했어요. 두 번.
+    티나: 그래서 둘이 친구가 됐던 거예요. 알았어요? 마지막엔. 마이크랑 레이. 같이 낚시했어요. 두 번.
 
 131. DEZ: You're quiet.
     데즈: 조용하네.
@@ -429,7 +429,7 @@
     칼: 느껴. 조용히.
 
 139. DEZ: That's allowed.
-    데즈: 그건 허락돼.
+    데즈: 그건 괜찮아.
 
 140. CAL: Grace. Are you there?
     칼: 그레이스. 있어?
@@ -444,7 +444,7 @@
     그레이스: "제가 기록부를 관리했어요. 6월에 펠프스 부인한테 전화했어요. 초등학교 2학년 딸이 있고 직장을 잃으면 끝나는 비자가 있어요. 한 장 보낼게요. 딱 한 장만. 변호사님께 말해 주세요. 무섭다고 전해 주세요."
 
 144. GWEN: Tell her I heard her. Tell her not to send anything until she's talked to a lawyer of her own. Whistleblower lawyers exist for people with visas too. I'll send her three names.
-    그웬: 들었다고 전해 줘요. 자기 변호사랑 얘기하기 전엔 아무것도 보내지 말라고 해요. 비자가 있는 사람을 위한 내부고발 변호사도 있어요. 이름 세 개 보낼게요.
+    그웬: 들었다고 전해 줘요. 자기 변호사랑 얘기하기 전엔 아무것도 보내지 말라고 해요. 비자가 있는 사람을 위한 내부고발 변호사도 있어요. 세 명 이름을 보낼게요.
 
 145. GRACE: Three is enough to choose.
     그레이스: 셋이면 고르기에 충분하죠.
@@ -476,7 +476,7 @@
 - **a wholly owned subsidiary** — 전액 출자 자회사 (045–048)
 - **I'm allowed to notice it.** — 알아채는 건 내 자유다 (062, 063)
 - **A document like this is worth more than ten people saying it.** — 이런 문서는 열 명의 말보다 가치 있다 (067)
-- **My job is to give people the paper.** — 내 일은 사람들에게 종이를 주는 것이다 (075)
+- **My job is to give people the paper.** — 내 일은 사람들에게 서류를 내주는 것이다 (075)
 - **It's not a gift. It's evidence.** — 선물이 아니라 증거다 (115, 116)
 - **unfinished business** — 끝내지 못한 일 (120)
 - **Not as our source. Separate.** — 우리 취재원으로서가 아니라 따로 (126, 127)

@@ -29,8 +29,8 @@
 005. PRATT: Rules, ma'am. No outside food. For anyone. Not even for famous reporters.
     프랫: 규칙이에요, 부인. 외부 음식 금지. 누구든. 유명한 기자라도요.
 
-006. MRS. OH: He's not famous. He's skinny. Ten days of jail food. I can see it on the television. His face is getting long.
-    미세스 오: 걔 유명하지 않아. 말랐어. 열흘 동안 감옥 밥. 텔레비전으로 보여. 얼굴이 길어지고 있어.
+006. MRS. OH: He's not famous. He's skinny. Twelve days of jail food. I can see it on the television. His face is getting long.
+    미세스 오: 걔 유명하지 않아. 말랐어. 열이틀 동안 감옥 밥. 텔레비전으로 보여. 얼굴이 길어지고 있어.
 
 007. PRATT: The food here isn't that bad.
     프랫: 여기 음식이 그렇게 나쁘진 않아요.
@@ -54,7 +54,7 @@
     프랫: 부인, 전 못—
 
 014. MRS. OH: Not for him. For you. For the officers. In your break room. You work twelve hours. I can see your shoes. Same shoes as yesterday. You didn't go home.
-    미세스 오: 걔 주라는 거 아니야. 너. 교도관들. 휴게실에서. 열두 시간 일하잖아. 구두 보면 알아. 어제랑 같은 구두야. 집에 안 갔지.
+    미세스 오: 걔 주라는 거 아니야. 너 먹으라고. 교도관들. 휴게실에서. 열두 시간 일하잖아. 구두 보면 알아. 어제랑 같은 구두야. 집에 안 갔지.
 
 015. PRATT: How do you know about yesterday?
     프랫: 어제를 어떻게 아세요?
@@ -77,7 +77,7 @@
 021. PRATT: More than he'll need, ma'am.
     프랫: 그분한테 필요한 것보다 많아요, 부인.
 
-022. MRS. OH: Then I'll put the limit. He'll buy socks for the man next door. The singer. Cal says his feet are cold. That's why he sings so badly.
+022. MRS. OH: Then I'll put in the limit. He'll buy socks for the man next door. The singer. Cal says his feet are cold. That's why he sings so badly.
     미세스 오: 그럼 한도만큼 넣을게. 옆방 남자 양말도 사 줄 거야. 그 가수. 칼이 그 사람 발이 시리대. 그래서 노래를 그렇게 못하는 거래.
 
 023. PRATT: Boone? Boone sings badly because Boone sings badly, ma'am. Socks won't help.
@@ -162,7 +162,7 @@
     릴리: 아빠. 하나 더. 영어 선생님이 에세이를 쓰라고 했어. "내 생각을 바꾼 사람." 아빠에 대해 썼어.
 
 050. CAL: What did I change your mind about?
-    칼: 내가 네 생각을 뭐에 대해 바꿨는데?
+    칼: 내가 뭐에 대한 네 생각을 바꿨는데?
 
 051. LILY: About promises. I used to think a promise was something you say. Now I think it's something you pay for. The title is "The Keys in My Father's Pocket."
     릴리: 약속에 대해. 약속은 말하는 거라고 생각했어. 지금은 값을 치르는 거라고 생각해. 제목은 "아빠 주머니 속 열쇠."
@@ -189,7 +189,7 @@
     칼: 부탁해.
 
 059. LILY: "My father is not a hero. He forgets my debate dates. He drinks too much coffee. But when he promises something, he keeps it, even when it costs him. I didn't understand that until I watched it cost him."
-    릴리: "우리 아빠는 영웅이 아니다. 내 토론 날짜를 잊는다. 커피를 너무 많이 마신다. 하지만 뭔가를 약속하면 그것이 대가를 치르게 해도 지킨다. 나는 그게 대가를 치르게 하는 걸 보기 전까지 이해하지 못했다."
+    릴리: "우리 아빠는 영웅이 아니다. 내 토론 날짜를 잊는다. 커피를 너무 많이 마신다. 하지만 한번 약속하면, 그 때문에 대가를 치르더라도 지킨다. 아빠가 그 대가를 치르는 모습을 직접 보기 전까지 나는 그걸 이해하지 못했다."
 
 060. CAL: What grade did you get?
     칼: 몇 점 받았어?
@@ -210,7 +210,7 @@
     릴리: 알아. 나도. 뭐 좀 먹어. 미세스 오가 아빠 얼굴이 길어졌대.
 
 066. ROSA: Don't stand up. I can see you trying. Sit. I'm the one with the heart problem. I get to be dramatic.
-    로사: 일어나지 마. 일어나려는 거 다 보여. 앉아. 심장 문제 있는 건 나야. 극적인 건 내 몫이야.
+    로사: 일어나지 마. 일어나려는 거 다 보여. 앉아. 심장 문제 있는 건 나야. 호들갑은 내가 떨 거야.
 
 067. CAL: Rosa. You came. The ramp.
     칼: 로사. 왔네요. 경사로.
@@ -255,7 +255,7 @@
     로사: 그레이스가 너한테 그거 물은 적 있지. 6월에. 넌 "1년 뒤에 물어봐"라고 했어.
 
 081. CAL: June.
-    칼: 6월에요.
+    칼: 6월이었죠.
 
 082. ROSA: It's not a year yet. So I won't answer. But listen. Every week since you came in here, someone new calls the Basement. A nurse. A clerk. A trucker. They say, "I saw that reporter go to jail. I think I can trust you."
     로사: 아직 1년 안 됐어. 그러니까 답 안 할게. 근데 들어 봐. 네가 여기 들어온 뒤로 매주 베이스먼트에 새로운 사람이 전화해. 간호사. 사무원. 트럭 운전사. "그 기자가 감옥 가는 걸 봤어요. 당신들은 믿을 수 있을 것 같아요"라고 해.
@@ -270,7 +270,7 @@
     칼: 그건 계획 안 했는데요.
 
 086. ROSA: Nobody plans the good parts. Listen to me. Keep going. In here. One day at a time. And let them keep going out there. Don't call Grace every night telling her what to do.
-    로사: 좋은 부분은 아무도 계획 안 해. 내 말 들어. 계속 가. 여기서. 하루에 하루씩. 그리고 밖에서도 계속 가게 둬. 그레이스한테 매일 밤 전화해서 이래라저래라 하지 마.
+    로사: 좋은 부분은 아무도 계획 안 해. 내 말 들어. 계속 가. 여기서. 하루하루. 그리고 밖에서도 계속 가게 둬. 그레이스한테 매일 밤 전화해서 이래라저래라 하지 마.
 
 087. CAL: I only ask if she's eating.
     칼: 밥 먹냐고만 물어요.
@@ -300,13 +300,13 @@
     미세스 오: 점심 못 가지고 들어가게 했어. 교도관들이 먹었어. 이 건물에서 10년 만에 제일 맛있는 점심이었대.
 
 096. CAL: You fed the guards.
-    칼: 교도관들을 먹였네요.
+    칼: 교도관들한테 밥을 먹였네요.
 
 097. MRS. OH: Of course I fed the guards. Now they like you. Next Wednesday, they'll smile at you. That's how you win a building. With rice.
-    미세스 오: 당연히 먹였지. 이제 그 사람들이 너를 좋아해. 다음 수요일엔 너한테 웃어 줄 거야. 건물은 그렇게 얻는 거야. 밥으로.
+    미세스 오: 당연히 먹였지. 이제 그 사람들이 너를 좋아해. 다음 수요일엔 너한테 웃어 줄 거야. 건물 사람들 마음은 그렇게 얻는 거야. 밥으로.
 
 098. CAL: Is that how you won the laundromat?
-    칼: 빨래방도 그렇게 얻었어요?
+    칼: 빨래방도 그렇게 얻은 거예요?
 
 099. MRS. OH: In 1985. With rice and patience. The landlord hated Koreans. By 1990, he was eating my kimchi. By 1995, he sold me the building. Cheap.
     미세스 오: 1985년에. 밥이랑 인내로. 집주인이 한국 사람을 싫어했어. 1990년엔 내 김치를 먹고 있었지. 1995년엔 나한테 건물을 팔았어. 싸게.
@@ -318,7 +318,7 @@
     그레이스: 좋아요. 수요일 밤. 폰은 상자에. 일라이?
 
 102. ELI: In the box. Grace, what's in that big box? On the table?
-    일라이: 상자에. 그레이스, 탁자 위 저 큰 상자엔 뭐 있어요?
+    일라이: 상자에 넣었어요. 그레이스, 탁자 위 저 큰 상자엔 뭐 있어요?
 
 103. GRACE: Letters. For Cal. From readers. Three hundred and twelve. Mrs. Oh counted. Twice.
     그레이스: 편지요. 칼한테. 독자들한테서. 312통. 미세스 오가 셌어요. 두 번.
@@ -399,7 +399,7 @@
     프리야: 로사가 말을 많이 하죠.
 
 129. GRACE: Rosa is right about a lot of things. That's the annoying part.
-    그레이스: 로사는 많은 것에 대해 맞아요. 그게 짜증 나는 부분이에요.
+    그레이스: 로사 말은 대부분 맞아요. 그게 짜증 나는 부분이에요.
 
 130. GRACE: Okay. Mrs. Oh is bringing soup. After that, we work. Then everyone goes home. Except Priya. Priya never goes home.
     그레이스: 좋아요. 미세스 오가 국을 가져와요. 그다음에 일해요. 그다음에 다 집에 가요. 프리야만 빼고. 프리야는 절대 집에 안 가니까.
@@ -435,7 +435,7 @@
     그레이스: 그냥 "잘했어"요?
 
 141. CAL: Very good. Better than I'd have done. I'd have written it. About myself. And hated it the next morning.
-    칼: 아주 잘했어. 내가 했을 것보다 나아. 난 썼을 거야. 나에 대해. 그리고 다음 날 아침에 싫어했겠지.
+    칼: 아주 잘했어. 나보다 낫네. 난 썼을 거야. 나에 대해. 그리고 다음 날 아침에 싫어했겠지.
 
 142. GRACE: That's what Rosa said you'd say.
     그레이스: 로사가 칼이 그렇게 말할 거라고 했어요.
@@ -476,8 +476,8 @@
 - **A promise is something you pay for.** — 약속은 값을 치르는 것 (051)
 - **behind bulletproof glass** — 방탄유리 너머로 (078)
 - **Nobody plans the good parts.** — 좋은 부분은 아무도 계획하지 않는다 (086)
-- **Keep going. One day at a time.** — 계속 가, 하루에 하루씩 (086)
-- **That's how you win a building. With rice.** — 건물은 밥으로 얻는다 (097)
+- **Keep going. One day at a time.** — 계속 가, 하루하루 (086)
+- **That's how you win a building. With rice.** — 건물 사람들 마음은 밥으로 얻는다 (097)
 - **care of** — ~ 전달(편지 수신 표기) (108)
 - **That's not news.** — 그건 뉴스가 아니다 (121)
 - **hold the fort** — 요새를 지키다(자리를 비운 사람 대신 일을 이어 가다) (122–124)

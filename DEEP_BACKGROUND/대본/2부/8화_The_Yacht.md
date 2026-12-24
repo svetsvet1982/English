@@ -183,7 +183,7 @@
     베니: 늘요. 미치겠어요.
 
 057. NASSER: It's okay. I'll tell you, because Benny is my friend, and you are Benny's friend, and we are on my boat, and the champagne is very good. Every price I give has a little extra. A service fee. Twenty-eight percent.
-    나세르: 괜찮아요. 말해 줄게요. 베니는 내 친구고, 당신은 베니 친구고, 우린 내 배에 있고, 샴페인이 아주 좋으니까요. 내가 부르는 가격엔 다 조금씩 더 붙어 있어요. 서비스 수수료. 28퍼센트.
+    나세르: 괜찮아요. 말해 줄게요. 베니는 내 친구고, 제임스는 베니 친구고, 우린 내 배에 있고, 샴페인이 아주 좋으니까요. 내가 부르는 가격엔 다 조금씩 더 붙어 있어요. 서비스 수수료. 28퍼센트.
 
 058. BENNY: Twenty-eight percent for what?
     베니: 뭐에 대한 28퍼센트요?
@@ -219,13 +219,13 @@
     칼: 그 조카 이름이 뭐예요?
 
 069. NASSER: Ha! Little bird again. Tucker. A nice boy. He went to a very expensive university and learned nothing. But his uncle is on a very important committee. So Tucker is a very important consultant.
-    나세르: 하! 또 작은 새네. 터커. 착한 아이예요. 아주 비싼 대학에 가서 아무것도 안 배웠죠. 근데 삼촌이 아주 중요한 위원회에 있어요. 그래서 터커는 아주 중요한 컨설턴트예요.
+    나세르: 하! 또 작은 새네. 터커. 착한 녀석이에요. 아주 비싼 대학에 가서 아무것도 안 배웠죠. 근데 삼촌이 아주 중요한 위원회에 있어요. 그래서 터커는 아주 중요한 컨설턴트예요.
 
 070. BENNY: Farid, you're telling me a lot.
-    베니: 파리드, 나한테 너무 많이 말하네요.
+    베니: 파리드, 너무 많은 걸 말해 주는데요.
 
 071. NASSER: Because I want your business, Benny! And because nobody will ever believe it. Who would believe a story like this? A Chinese tile, a Dubai paper, a Virginia colonel, a senator's nephew? It sounds like a movie.
-    나세르: 당신 거래가 필요하니까요, 베니! 그리고 아무도 안 믿을 거니까요. 누가 이런 얘길 믿겠어요? 중국 타일, 두바이 서류, 버지니아 대령, 상원의원 조카? 영화 같잖아요.
+    나세르: 베니랑 거래하고 싶으니까요, 베니! 그리고 아무도 안 믿을 거니까요. 누가 이런 얘길 믿겠어요? 중국 타일, 두바이 서류, 버지니아 대령, 상원의원 조카? 영화 같잖아요.
 
 072. CAL: It does sound like a movie.
     칼: 영화 같긴 하네요.
@@ -288,13 +288,13 @@
     칼: 신중한 분이죠.
 
 092. VANCE: Careful is good. Too careful is expensive. James, I'm sure I've seen your face somewhere. Were you at the Arlington conference in March?
-    밴스: 신중한 건 좋죠. 너무 신중하면 비싸고요. 제임스, 분명 어디선가 당신 얼굴을 본 것 같은데요. 3월 알링턴 콘퍼런스에 왔었어요?
+    밴스: 신중한 건 좋죠. 너무 신중하면 비싸고요. 제임스, 분명 어디선가 얼굴을 본 것 같은데요. 3월 알링턴 콘퍼런스에 왔었어요?
 
 093. CAL: No. I get that a lot. I have one of those faces.
     칼: 아니요. 그런 소리 자주 들어요. 흔한 얼굴이라서요.
 
 094. VANCE: Maybe that's it. Well. Enjoy the party. Tell Castillo there are no hard feelings. We're always hiring.
-    밴스: 그런가 보네요. 그럼. 파티 즐겨요. 카스티요한테 감정은 없다고 전해 줘요. 우린 늘 채용 중이니까요.
+    밴스: 그런가 보네요. 그럼. 파티 즐겨요. 카스티요한테 악감정은 없다고 전해 줘요. 우린 늘 채용 중이니까요.
 
 095. CAL: I'll tell him.
     칼: 전할게요.
@@ -306,7 +306,7 @@
     베니: 무슨 일이에요?
 
 098. CAL: Vance. By the bathroom. He thinks he's seen my face. He asked if we'd met.
-    칼: 밴스요. 화장실 옆에서. 내 얼굴을 본 것 같대요. 만난 적 있냐고 물었어요.
+    칼: 밴스요. 화장실 옆에서. 제 얼굴을 본 것 같대요. 만난 적 있냐고 물었어요.
 
 099. BENNY: Did he ask if you were a reporter?
     베니: 기자냐고 물었어요?
@@ -336,7 +336,7 @@
     칼: 고마워요, 파리드. 너무 잘해 주셨어요.
 
 108. NASSER: Wait. Benny. Before you go. Take this. For your clients.
-    나세르: 잠깐. 베니. 가기 전에. 이거 가져가요. 당신 고객들 거.
+    나세르: 잠깐. 베니. 가기 전에. 이거 가져가요. 고객들한테 줘요.
 
 109. BENNY: What is it?
     베니: 이게 뭔데요?
@@ -411,7 +411,7 @@
     베니: "국방부 요건에 맞춘." 그걸 글로 남겼네요.
 
 133. CAL: He handed it to you. Willingly. In front of me. It's ours.
-    칼: 선생님한테 건넸어요. 자발적으로. 내 앞에서요. 우리 거예요.
+    칼: 선생님한테 건넸어요. 자발적으로. 제 앞에서요. 우리 거예요.
 
 134. BENNY: James. Cal. I need to say something.
     베니: 제임스. 칼. 할 말이 있어요.
@@ -456,7 +456,7 @@
     로사: 골프 연필?
 
 148. CAL: My pen died. I'll explain. Rosa, there's a bad part. Vance saw me. Close up. He said he was "sure" he'd seen my face. And a man took my photo on the dock.
-    칼: 펜이 죽었어. 설명할게. 로사, 안 좋은 부분이 있어. 밴스가 날 봤어. 가까이서. 내 얼굴을 본 게 "분명하다"고 했어. 그리고 부두에서 어떤 남자가 내 사진을 찍었어.
+    칼: 펜이 안 나와서. 나중에 설명할게. 로사, 안 좋은 부분이 있어. 밴스가 날 봤어. 가까이서. 내 얼굴을 본 게 "분명하다"고 했어. 그리고 부두에서 어떤 남자가 내 사진을 찍었어.
 
 149. ROSA: Then you're not sleeping in that hotel tonight. Get your bag and get out. Eli's moving you to the first flight tomorrow morning. And Cal? You did good. Now come home.
     로사: 그럼 오늘 밤 그 호텔에서 자지 마. 가방 챙겨서 나와. 일라이가 내일 아침 첫 비행기로 옮겨 줄 거야. 그리고 칼? 잘했어. 이제 집에 와.

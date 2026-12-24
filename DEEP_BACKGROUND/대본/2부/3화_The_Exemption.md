@@ -132,13 +132,13 @@
     로사: 그럼 그건 사실이 아니라 질문이야. 다음. 프리야, 관세 얘기했지. 아던트가 관세를 냈어?
 
 040. PRIYA: This is the part I'm proud of. Even tiles from Dubai have a tariff. Boron carbide is on a list of "strategic materials." The tariff is twenty-five percent, no matter where it comes from.
-    프리야: 이게 내가 자랑스러운 부분이야. 두바이산 타일에도 관세가 있어. 탄화붕소는 "전략 물자" 목록에 있거든. 관세가 어디서 오든 25퍼센트야.
+    프리야: 이게 내가 자랑스러운 부분이야. 두바이산 타일에도 관세가 있어. 탄화붕소는 "전략 물자" 목록에 있거든. 어디서 들여오든 관세가 25퍼센트야.
 
 041. CAL: So Ardent should have paid twenty-five percent on forty-two containers.
     칼: 그럼 아던트는 컨테이너 42개에 대해 25퍼센트를 냈어야 하네.
 
 042. PRIYA: Should have. But they paid zero. Because in August 2025, Ardent got an exclusion.
-    프리야: 냈어야 했지. 근데 0원 냈어. 2025년 8월에 아던트가 '제외 승인'을 받았거든.
+    프리야: 냈어야 했지. 근데 한 푼도 안 냈어. 2025년 8월에 아던트가 '제외 승인'을 받았거든.
 
 043. GRACE: An exclusion?
     그레이스: 제외 승인이요?
@@ -165,7 +165,7 @@
     칼: 뉴스에 나왔어. 일부 상원의원들이 1년 넘게 관세 면제가 정치적 연줄이 있는 회사들한테 간다고 문제를 제기해 왔어. 비공개로. 절차도 없이.
 
 051. PRIYA: And in January, the Commerce Department's inspector general published a report about it. I read all of it. Page thirty-one. Listen.
-    프리야: 그리고 1월에 상무부 감찰관이 그것에 관한 보고서를 냈어. 다 읽었어. 31쪽. 들어 봐.
+    프리야: 그리고 1월에 상무부 감찰관이 이 문제에 관한 보고서를 냈어. 다 읽었어. 31쪽. 들어 봐.
 
 052. PRIYA: "In one case, involving Company C, trade officials changed the exclusion criteria after off-record communications with a congressional office. Company C received an exclusion without submitting a formal request."
     프리야: "'C사'와 관련된 한 사례에서, 통상 담당 공무원들은 한 의원실과의 비공식 소통 이후 제외 기준을 변경했다. C사는 정식 요청서를 제출하지 않고 제외 승인을 받았다."
@@ -189,7 +189,7 @@
     로사: 누구?
 
 059. CAL: A woman who worked on tariff exclusions at Commerce in 2025. Her name was in the inspector general's report. She was one of the people they interviewed. She answered my email in four minutes.
-    칼: 2025년에 상무부에서 관세 제외 업무를 했던 여자. 감찰관 보고서에 이름이 있었어. 면담 대상자 중 한 명이었지. 내 이메일에 4분 만에 답했어.
+    칼: 2025년에 상무부에서 관세 제외 업무를 했던 여성. 감찰관 보고서에 이름이 있었어. 면담 대상자 중 한 명이었지. 내 이메일에 4분 만에 답했어.
 
 060. ROSA: Four minutes. That's someone who's been waiting for an email.
     로사: 4분이라. 이메일을 기다리던 사람이네.
@@ -282,7 +282,7 @@
     재닛: 읽게는 해 드릴게요. 여기, 이 테이블에서, 오늘 밤에. 메모는 하셔도 돼요. 사진은 안 돼요. 내 글씨가 신문에 나오면 한 시간 안에 나인 걸 알 거예요.
 
 090. CAL: That's fair. Thank you.
-    칼: 공정하네요. 감사합니다.
+    칼: 그게 맞죠. 감사합니다.
 
 091. GRACE: "July 22, 2025. M. says Ardent exclusion via congressional channel. No application. I objected. M. said criteria being updated." That's in your handwriting.
     그레이스: "2025년 7월 22일. M.이 아던트 제외 승인이 의회 경로로 들어왔다고 함. 신청서 없음. 내가 이의 제기. M.은 기준이 업데이트되고 있다고 함." 재닛 씨 글씨네요.
@@ -330,7 +330,7 @@
     재닛: 용기 있는 거 아니에요. 회계사 딸일 뿐이에요. 그냥 적어 둘 뿐이죠.
 
 106. GRACE: Sometimes that's the same thing.
-    그레이스: 가끔은 그게 같은 거예요.
+    그레이스: 때로는 그게 용기예요.
 
 107. JANET: Please be careful with Ashby's office. When I talked to the inspector general, they found out within a week. I don't know how. Then I was "reorganized."
     재닛: 애시비 의원실 조심하세요. 내가 감찰관이랑 얘기했을 때, 일주일 만에 알아냈어요. 어떻게 알았는지는 몰라요. 그러고 나서 난 "조직 개편"됐죠.
@@ -351,10 +351,10 @@
     로사: 그리고 같은 메모를 감찰관한테도 줬고.
 
 113. CAL: Which means the inspector general's report is a second source. The report says "a congressional office." Janet's notes say which one.
-    칼: 그러니까 감찰관 보고서가 두 번째 취재원이 되는 거지. 보고서엔 "한 의원실"이라고 돼 있고, 재닛의 메모엔 어느 의원실인지 나와 있어.
+    칼: 그러니까 감찰관 보고서가 두 번째 출처가 되는 거지. 보고서엔 "한 의원실"이라고 돼 있고, 재닛의 메모엔 어느 의원실인지 나와 있어.
 
 114. ROSA: Two sources for the exemption. Good. Now we need to ask Neil Cotter about the phone call. And Ardent about the application that doesn't exist.
-    로사: 면제에 대해선 취재원 둘. 좋아. 이제 닐 코터한테 그 전화에 대해 물어봐야 해. 그리고 아던트한텐 존재하지 않는 신청서에 대해.
+    로사: 면제 건은 출처가 둘. 좋아. 이제 닐 코터한테 그 전화에 대해 물어봐야 해. 그리고 아던트한텐 존재하지 않는 신청서에 대해.
 
 115. GWEN: Not yet. If you ask now, Ashby's office will know exactly who at Commerce talked to you. Janet already lost her job once. Let's finish the rest of the story first.
     그웬: 아직은 안 돼요. 지금 물으면 애시비 의원실이 상무부의 누가 얘기했는지 정확히 알 거예요. 재닛은 이미 한 번 자리를 잃었어요. 나머지 이야기부터 마무리해요.
@@ -390,7 +390,7 @@
     칼: 카스티요 씨, 칼 브레넌입니다. 더 말씀하시기 전에, 지금 하시는 말씀은 전혀 공개되지 않습니다. 조건은 목요일에 직접 만나서 정하죠.
 
 126. BENNY: Okay. Okay. That's fair. Dez said you were a straight shooter.
-    베니: 알았어요. 알았어. 공정하네요. 데즈가 당신은 정직한 사람이라더군요.
+    베니: 알았어요. 알았어. 그럼 됐네요. 데즈 말로는 정직한 분이라던데요.
 
 127. CAL: Dez is very generous.
     칼: 데즈가 후하게 봐준 거죠.
@@ -413,8 +413,8 @@
 133. DEZ: And?
     데즈: 그래서?
 
-134. BENNY: Eleven of the thirty cracked at the corner. Eleven. Almost forty percent. The passing rate is supposed to be one hundred. I wrote "FAIL" on the test report and signed it.
-    베니: 서른 장 중에 열한 장이 모서리에 금이 갔어. 열한 장. 거의 40퍼센트. 합격 기준은 100퍼센트여야 하는데. 시험 보고서에 "불합격"이라고 쓰고 서명했지.
+134. BENNY: Eleven of the thirty cracked at the corner. Eleven. Almost forty percent. The passing rate is supposed to be a hundred percent. I wrote "FAIL" on the test report and signed it.
+    베니: 서른 장 중에 열한 장이 모서리에 금이 갔어. 열한 장. 거의 40퍼센트. 합격률은 100퍼센트여야 하는데. 시험 보고서에 "불합격"이라고 쓰고 서명했지.
 
 135. CAL: The plates failed in 2021?
     칼: 그 방탄판이 2021년에 불합격했다고요?
@@ -422,7 +422,7 @@
 136. BENNY: They failed. I signed the test that said they failed.
     베니: 불합격했어요. 불합격이라고 적힌 시험 보고서에 내가 서명했어요.
 
-137. GRACE: Then how did the Army buy four hundred million dollars of them?
+137. GRACE: Then how did the Army buy four hundred million dollars' worth of them?
     그레이스: 그럼 군은 어떻게 그걸 4억 달러어치나 샀어요?
 
 138. BENNY: That's what I want to know, young lady. Two weeks after I signed, my report came back to me. Someone had "re-tested" the plates at a different lab. A private lab. All thirty passed.

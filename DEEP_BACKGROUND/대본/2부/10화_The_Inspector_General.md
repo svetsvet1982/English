@@ -99,13 +99,13 @@
     칼: 그 보고서 갖고 계세요?
 
 029. TED: I have a copy of the final draft. It's marked "Controlled Unclassified Information." That means it's not secret. It's not classified. But it's not supposed to leave the building.
-    테드: 최종 초안 사본이 있어요. "통제 비밀 아님 정보"라고 표시돼 있어요. 비밀은 아니라는 뜻이에요. 기밀로 분류된 것도 아니고요. 하지만 건물 밖으로 나가면 안 되는 거죠.
+    테드: 최종 초안 사본이 있어요. "통제 대상 비기밀 정보"라고 표시돼 있어요. 비밀은 아니라는 뜻이에요. 기밀로 분류된 것도 아니고요. 하지만 건물 밖으로 나가면 안 되는 거죠.
 
 030. CAL: And you're giving it to me.
     칼: 그런데 그걸 저한테 주시는 거고요.
 
 031. TED: I'm putting an envelope on this bench and walking to the Japanese maples. If you pick it up, that's your decision. Also in the envelope is page two of a lab report from a place called Ironbridge.
-    테드: 이 벤치에 봉투를 놓고 일본 단풍나무 쪽으로 걸어갈 거예요. 집어 드는 건 당신 결정이에요. 그리고 봉투 안엔 아이언브리지라는 곳의 연구소 보고서 2쪽도 들어 있어요.
+    테드: 이 벤치에 봉투를 놓고 일본 단풍나무 쪽으로 걸어갈 거예요. 집어 들지는 브레넌 씨가 결정하세요. 그리고 봉투 안엔 아이언브리지라는 곳의 연구소 보고서 2쪽도 들어 있어요.
 
 032. CAL: "Samples provided by manufacturer."
     칼: "제조사 제공 샘플."
@@ -120,7 +120,7 @@
     테드: 친구분 말이 맞아요. 난 읽었어요. 그래서 여기 있는 거고요. 잘 가요, 브레넌 씨. 나가는 길에 향나무 봐요. 300년 됐어요. 우리보다 험한 일도 견뎠죠.
 
 036. GWEN: Controlled Unclassified Information. Let me look at the stamp. Okay. This isn't classified. It's not a secret under the law. Publishing it isn't a crime for us.
-    그웬: 통제 비밀 아님 정보. 도장 좀 볼게요. 됐어요. 이건 기밀이 아니에요. 법상 비밀이 아니죠. 우리가 이걸 보도하는 건 범죄가 아니에요.
+    그웬: 통제 대상 비기밀 정보. 도장 좀 볼게요. 됐어요. 이건 기밀이 아니에요. 법상 비밀이 아니죠. 우리가 이걸 보도하는 건 범죄가 아니에요.
 
 037. ROSA: For Ted?
     로사: 테드한테는?
@@ -219,7 +219,7 @@
     나세르: 베니, 아던트 사람들은 아던트 사람들이죠. 내 친구 리처드가 자기 쪽은 챙겨요. 당신 고객들을 위해선 새 친구들을 찾아볼게요. 어쩌면 같은 친구들일 수도 있고요. 워싱턴은 작은 동네잖아요.
 
 069. BENNY: Your friend Richard. Richard Vance.
-    베니: 당신 친구 리처드. 리처드 밴스.
+    베니: 친구 리처드라. 리처드 밴스요.
 
 070. NASSER: Who else? He's a good partner. Very silent. Benny, why are you asking about Richard? Are you jealous?
     나세르: 그럼 누구겠어요? 좋은 동업자예요. 아주 조용하고. 베니, 왜 리처드에 대해 물어요? 질투해요?
@@ -461,7 +461,7 @@
 149. ROSA: "Consideration of an offer from Voss Capital Partners to acquire the Federal Courier."
     로사: "보스 캐피털 파트너스의 페더럴 쿠리어 인수 제안 검토."
 
-150. CAL: June first. That's one week.
+150. CAL: June first. That's a week away.
     칼: 6월 1일. 일주일 남았네.
 
 ---
@@ -474,7 +474,7 @@
 - **front office** — (기관의) 지휘부, 기획조정실 (017)
 - **methodology** — 방법론 (019–021)
 - **shelved** — 보류된, 선반에 올려진 (023–025)
-- **Controlled Unclassified Information** — 통제 비밀 아님 정보(기밀 아님, 외부 반출 제한) (029, 036)
+- **Controlled Unclassified Information** — 통제 대상 비기밀 정보(기밀 아님, 외부 반출 제한) (029, 036)
 - **firing offense** — 해고 사유 (038)
 - **markup of more than four hundred percent** — 400% 넘는 이윤 폭 (041)
 - **one-party consent jurisdiction** — 일방 동의 (녹음) 지역 (050)

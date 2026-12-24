@@ -48,13 +48,13 @@
     메이: 그래서 와 달라고 한 거예요.
 
 012. GWEN: There's a kind of report banks send to the government. About suspicious money. The law says nobody at the bank can tell anyone outside whether that report was filed. Not a reporter. Not the customer. Nobody.
-    그웬: 은행이 정부에 보내는 보고서가 있어요. 의심스러운 돈에 관한 거요. 법은 은행 사람 누구도 외부인에게 그 보고서를 제출했는지 말하면 안 된다고 해요. 기자한테도. 고객한테도. 누구한테도요.
+    그웬: 은행이 정부에 보내는 보고서가 있어요. 의심스러운 돈에 관한 거요. 법에 따르면 은행 사람은 누구도 그 보고서를 제출했는지 외부에 말하면 안 돼요. 기자한테도. 고객한테도. 누구한테도요.
 
 013. MEI: I know. I could go to prison.
     메이: 알아요. 감옥에 갈 수도 있죠.
 
 014. GWEN: So tonight, you won't tell us if one was filed. And we will never print whether one was filed. Even if we find out some other way. That's my rule.
-    그웬: 그러니까 오늘 밤, 그런 보고서가 제출됐는지 말하지 않을 거예요. 그리고 우리도 제출 여부는 절대 싣지 않을 거예요. 다른 방법으로 알게 되더라도요. 그게 내 규칙이에요.
+    그웬: 그러니까 오늘 밤 당신은 그런 보고서가 제출됐는지 말하지 않을 거예요. 그리고 우리도 제출 여부는 절대 싣지 않을 거예요. 다른 방법으로 알게 되더라도요. 그게 내 규칙이에요.
 
 015. GRACE: Why? If it's true?
     그레이스: 왜요? 사실인데요?
@@ -132,7 +132,7 @@
     그레이스: 미세스 오라는 분이에요. 서울 출신이요. 우리 휴대폰 넣는 쌀통이 있어요.
 
 040. MEI: My mother had a cookie tin where she put the quarters. Same idea.
-    메이: 우리 엄마는 25센트를 넣는 쿠키 통이 있었어요. 같은 생각이네요.
+    메이: 우리 엄마는 25센트를 넣어 두는 쿠키 통이 있었어요. 똑같네요.
 
 041. GRACE: Your parents. Are they still in Flushing?
     그레이스: 부모님은요? 아직 플러싱에 계세요?
@@ -180,7 +180,7 @@
     그레이스: "관계 고객." 그게 뭐예요?
 
 056. MEI: A client who brings a lot of money. And who comes with a person at the bank whose job is to keep them happy. The relationship manager. Relationship clients get lunch. Everybody else gets a phone number.
-    메이: 돈을 많이 가져오는 고객이요. 그리고 그 고객을 행복하게 해 주는 게 일인 사람이 은행에 딸려 있는 고객이요. 관계 담당자. 관계 고객은 점심을 대접받고. 나머지 사람들은 전화번호를 받죠.
+    메이: 돈을 많이 가져오는 고객이요. 그리고 그 고객 비위를 맞추는 게 일인 직원이 은행에 따로 붙어 있는 고객이요. 관계 담당자. 관계 고객은 점심을 대접받고. 나머지 사람들은 전화번호를 받죠.
 
 057. CAL: Did he say anything else?
     칼: 다른 말은 했어요?
@@ -225,7 +225,7 @@
     칼: 당신 이름으로.
 
 071. MEI: If anyone ever asks why the bank didn't stop that money, the record will say Mei Lin looked at it and found nothing. They turned me into the person who looked the other way.
-    메이: 누가 왜 은행이 그 돈을 막지 않았냐고 묻는다면, 기록엔 메이 린이 봤는데 아무것도 못 찾았다고 나올 거예요. 그 사람들이 나를 못 본 척한 사람으로 만든 거예요.
+    메이: 은행이 왜 그 돈을 막지 않았냐고 누가 묻기라도 하면, 기록엔 메이 린이 봤는데 아무것도 못 찾았다고 나올 거예요. 그 사람들이 나를 못 본 척한 사람으로 만든 거예요.
 
 072. GRACE: That's why you called Celeste.
     그레이스: 그래서 셀레스트한테 전화했군요.
@@ -270,7 +270,7 @@
     그레이스: 내가 일하던 방에서 누가 기록 상자를 가져갔어요. 내가 나온 날 밤에요. 근데 내가 읽은 건 못 가져갔죠.
 
 086. MEI: Then I'm in good company.
-    메이: 그럼 좋은 사람들 틈에 있는 거네요.
+    메이: 그럼 나도 좋은 동지들이 있는 셈이네요.
 
 087. CAL: Mei. What do you want us to do?
     칼: 메이. 우리가 뭘 해 주길 원해요?
@@ -282,7 +282,7 @@
     그웬: 린 씨, 이름 세 개 드릴게요. 이런 일 하는 변호사들이요. 좋은 사람들이에요.
 
 090. MEI: You give everyone three names.
-    메이: 다들한테 이름 세 개씩 주는군요.
+    메이: 누구한테나 이름 세 개씩 주는군요.
 
 091. GWEN: Three is enough to choose, and not too many to call. I gave the same advice to a man named Eli once.
     그웬: 셋이면 고를 만하고 전화하기에도 많지 않거든요. 일라이라는 사람한테도 한 번 같은 조언을 했어요.
@@ -348,7 +348,7 @@
     로사: 골든 리트리버 키우는 그 변호사.
 
 112. GWEN: One source. On background. Inside the bank. Describing what her boss said to her. It's good. It's not enough.
-    그웬: 취재원 하나. 배경 정보. 은행 내부. 상사가 자기한테 한 말을 묘사한 것. 좋아요. 충분하진 않고요.
+    그웬: 취재원 하나. 익명 조건. 은행 내부. 상사가 자기한테 한 말을 묘사한 것. 좋아요. 충분하진 않고요.
 
 113. CAL: Then we need the other side of the phone call.
     칼: 그럼 그 통화의 반대편이 필요하네.
@@ -456,7 +456,7 @@
     그레이스: 죄송해요. 원래 저러세요.
 
 148. MEI: Don't be sorry. It's the first time in nine years someone told me I was brave instead of difficult.
-    메이: 미안해하지 마요. 9년 만에 처음으로 누가 나를 까다롭다 대신 용감하다고 했어요.
+    메이: 미안해하지 마요. 9년 만에 처음으로 누가 나더러 까다롭다는 말 대신 용감하다고 해 줬어요.
 
 149. GRACE: Mei. When you're ready, call this number. Any time. Even at night. Someone will always answer.
     그레이스: 메이. 준비되면 이 번호로 전화해요. 언제든요. 밤에도요. 누군가는 늘 받을 거예요.
@@ -478,9 +478,9 @@
 - **a relationship client** — 관계 고객(특별 대우 고객) (054–056)
 - **Close the alert.** — 경보를 닫아라 (054)
 - **closed per instruction of** — ~의 지시에 따라 종결 (063)
-- **in good company** — 좋은 사람들 틈에 있는 (086)
+- **in good company** — (나만 그런 게 아니라) 좋은 동지들과 함께인 (086)
 - **A full stomach thinks badly.** — 배부르면 생각을 잘못한다 (096)
-- **brave instead of difficult** — 까다롭다 대신 용감하다 (148)
+- **brave instead of difficult** — 까다롭다는 말 대신 용감하다 (148)
 
 ## 다음 화 예고 (낭독하지 않음)
 

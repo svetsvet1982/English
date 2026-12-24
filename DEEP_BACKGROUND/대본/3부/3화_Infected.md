@@ -24,7 +24,7 @@
     나디아: 컴퓨터들이 추운 걸 좋아해요. 책상에 담요를 넣어 둬요. 여기. 덮어요.
 
 004. CAL: Dr. Fairbanks, thank you for doing this.
-    칼: 페어뱅크스 박사님, 해 주셔서 감사합니다.
+    칼: 페어뱅크스 박사님, 이렇게 도와주셔서 감사합니다.
 
 005. NADIA: Nadia. And don't thank me. This is my job. Spyware is my life. My husband says I love infected phones more than I love him. He's not completely wrong.
     나디아: 나디아라고 해요. 그리고 고마워하지 마요. 이게 내 일이에요. 스파이웨어가 내 인생이죠. 남편은 내가 자기보다 감염된 휴대폰을 더 사랑한대요. 완전히 틀린 말은 아니에요.
@@ -63,7 +63,7 @@
     그레이스: 끔찍해요.
 
 017. NADIA: That's why it's expensive. A program like this can cost a government millions of dollars a year. For a few hundred phones.
-    나디아: 그래서 비싼 거예요. 이런 프로그램은 정부한테 1년에 수백만 달러가 들 수 있어요. 휴대폰 몇백 대에요.
+    나디아: 그래서 비싼 거예요. 이런 프로그램은 정부한테 1년에 수백만 달러가 들 수 있어요. 휴대폰 몇백 대에 말이에요.
 
 018. CAL: How did it get on her phone? You said zero-click.
     칼: 어떻게 그분 폰에 들어갔어요? 제로클릭이라고 하셨잖아요.
@@ -93,7 +93,7 @@
     그레이스: 오하이오 기사 이후로 키샤가 기업 때문에 피해 입은 가족들 모임을 만들었어요. 티나 씨가 들어갔고요. 그리고 5월에, TV 영상 이후에 드니스 씨도 들어갔어요. 매주 얘기해요. 화상 통화로요.
 
 027. NADIA: That explains something. Come look at this. This is the part I didn't tell you on the phone.
-    나디아: 그게 뭔가를 설명해 주네요. 이거 봐요. 전화로 말 안 한 부분이에요.
+    나디아: 그러면 설명되는 게 있네요. 이거 봐요. 전화로 말 안 한 부분이에요.
 
 028. CAL: What is it?
     칼: 그게 뭐예요?
@@ -147,7 +147,7 @@
     그레이스: 나디아. 한 명 더라고 하셨잖아요. 다섯 번째는 누구예요?
 
 045. NADIA: She told me she found my post through a newsletter. Your newsletter, actually. You shared my request on Sunday morning. She ran the scan that afternoon.
-    나디아: 뉴스레터를 통해 내 글을 봤대요. 사실 당신네 뉴스레터요. 일요일 아침에 내 요청을 공유해 줬잖아요. 그날 오후에 검사를 돌렸대요.
+    나디아: 뉴스레터를 통해 내 글을 봤대요. 사실 여러분 뉴스레터요. 일요일 아침에 내 요청을 공유해 줬잖아요. 그날 오후에 검사를 돌렸대요.
 
 046. GRACE: Who?
     그레이스: 누구요?
@@ -156,7 +156,7 @@
     나디아: 여기요. 전화번호 끝자리가 4417이에요. 노스캐롤라이나의 한 여성.
 
 048. GRACE: Four-four-one-seven. Cal. I know that number. I've called it fifty times.
-    그레이스: 4417. 칼. 나 그 번호 알아요. 쉰 번은 걸었어요.
+    그레이스: 4417. 칼. 저 그 번호 알아요. 쉰 번은 걸었어요.
 
 049. CAL: Denise.
     칼: 드니스.
@@ -177,9 +177,9 @@
     그레이스: 4월 11일. 쿠리어에 오기 전날 밤이에요. 노스캐롤라이나에서 밤새 운전해 왔어요. 아침 8시 40분에 워싱턴에 도착했고요.
 
 055. CAL: And she posted on the forum that night. "I'm taking Andre's plate to someone who'll listen."
-    칼: 그리고 그날 밤 게시판에 글을 올렸지. "앤드레 방탄판을 들어 줄 사람한테 가져간다."
+    칼: 그리고 그날 밤 게시판에 글을 올렸지. "앤드레의 방탄판을 내 말을 들어 줄 사람한테 가져가요."
 
-056. GRACE: And at two in the afternoon, Neil Cotter called her. He knew she was in Washington. She asked how. He said "someone mentioned it."
+056. GRACE: And at two in the afternoon, Neil Cotter called her. He knew she was in Washington. She asked how. He said, "Someone mentioned it."
     그레이스: 그리고 오후 2시에 닐 코터가 전화했어요. 워싱턴에 있는 걸 알았어요. 어떻게 알았냐고 물었더니 "누가 언급했다"고 했고요.
 
 057. CAL: Nobody mentioned it. Her phone told them.
@@ -201,7 +201,7 @@
     칼: 그럼 폴더는 비밀이 아니었던 거야. 4월 11일 이후로는.
 
 063. GRACE: Oh my God. Everything she told me. Moss. The church parking lot. Darnell. The glove.
-    그레이스: 세상에. 그분이 나한테 말한 거 전부요. 모스. 교회 주차장. 대널. 장갑.
+    그레이스: 세상에. 그분이 저한테 말한 거 전부요. 모스. 교회 주차장. 대널. 장갑.
 
 064. CAL: Did she tell you on the phone where Moss would meet us?
     칼: 드니스가 모스를 어디서 만날지 전화로 말했어?
@@ -309,7 +309,7 @@
     그레이스: 저희 생각엔 그래요.
 
 099. DENISE: They've been inside my phone. With my kids' pictures. With Andre's last voicemails. I listen to them at night.
-    드니스: 그 사람들이 내 폰 안에 있었네요. 우리 애들 사진이랑 같이. 앤드레의 마지막 음성 메시지들이랑 같이. 밤마다 그걸 듣는데.
+    드니스: 그 사람들이 내 폰 속을 들여다보고 있었다니. 우리 애들 사진이랑 같이. 앤드레의 마지막 음성 메시지들이랑 같이. 밤마다 그걸 듣는데.
 
 100. GRACE: I know. I'm so sorry.
     그레이스: 알아요. 정말 미안해요.
@@ -366,7 +366,7 @@
     데즈: 내 거. 폴더폰이야. 2015년산.
 
 118. NADIA: A flip phone? I can't even scan that. Nobody can hack a flip phone. It's too stupid.
-    나디아: 폴더폰이요? 그건 검사도 못 해요. 아무도 폴더폰은 못 해킹해요. 너무 멍청해서요.
+    나디아: 폴더폰이요? 그건 검사도 못 해요. 폴더폰은 아무도 해킹 못 해요. 너무 멍청해서요.
 
 119. DEZ: That's why I have it.
     데즈: 그래서 갖고 있는 거야.
@@ -381,13 +381,13 @@
     나디아: 깨끗해요. 일라이?
 
 123. ELI: I already checked mine. I check everyone's phones every month. Since March. With a tool that's basically the same as yours.
-    일라이: 내 건 이미 확인했어요. 3월부터 매달 모두의 휴대폰을 확인하거든요. 박사님 거랑 거의 같은 도구로요.
+    일라이: 제 건 이미 확인했어요. 3월부터 매달 모두의 휴대폰을 확인하거든요. 박사님 거랑 거의 같은 도구로요.
 
 124. NADIA: My tool has a new fingerprint as of Saturday. Yours doesn't. Let me check it. It takes two minutes.
-    나디아: 내 도구엔 토요일부터 새 지문이 들어갔어요. 당신 건 아니죠. 확인해 볼게요. 2분이면 돼요.
+    나디아: 내 도구엔 토요일부터 새 지문이 들어갔어요. 일라이 씨 건 아니잖아요. 확인해 볼게요. 2분이면 돼요.
 
 125. ELI: My phone's at home. Charging. The battery died this morning.
-    일라이: 내 폰 집에 있어요. 충전 중이에요. 오늘 아침에 배터리가 나갔어요.
+    일라이: 제 폰 집에 있어요. 충전 중이에요. 오늘 아침에 배터리가 나갔어요.
 
 126. ROSA: You came to work without your phone?
     로사: 폰 없이 출근했어?
@@ -435,7 +435,7 @@
     그레이스: 드니스 씨가 전화로 말해 줬잖아요.
 
 141. PRIYA: Right. That explains Fayetteville. Denise's phone. But it doesn't explain Dubai. Denise didn't know Cal was going to Dubai. Nobody outside this room knew.
-    프리야: 맞아. 그건 페이엣빌을 설명해 줘. 드니스 폰. 근데 두바이는 설명이 안 돼. 드니스는 칼이 두바이 간다는 걸 몰랐잖아. 이 방 밖의 아무도 몰랐어.
+    프리야: 맞아. 그건 페이엣빌을 설명해 줘. 드니스 폰. 근데 두바이는 설명이 안 돼. 드니스는 칼이 두바이 간다는 걸 몰랐잖아. 이 방 밖에선 아무도 몰랐어.
 
 142. CAL: Benny knew.
     칼: 베니는 알았지.

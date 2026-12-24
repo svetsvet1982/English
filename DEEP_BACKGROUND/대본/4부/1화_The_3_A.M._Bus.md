@@ -51,7 +51,7 @@
     그레이스: 밤 11시요? 새벽 3시에 시작하는데요?
 
 013. WILMER: No, no. Eleven in the morning. Eight hours. Sometimes ten. Sometimes the line breaks and we stay.
-    윌머: 아니, 아니. 오전 11시요. 8시간. 가끔 10시간. 가끔 라인이 고장 나면 남아요.
+    윌머: 아니요, 아니요. 오전 11시요. 8시간. 가끔 10시간. 가끔 라인이 고장 나면 남아요.
 
 014. DEZ: Bus.
     데즈: 버스.
@@ -168,7 +168,7 @@
     윌머: 2년 동안 갚았어요. 2주마다요. 그런데 아직 6,000달러를 빚지고 있다고 했어요. 이자. 숙소. 교통비. 그 버스도 돈 내요.
 
 052. CAL: The bus that brings him to work costs him money.
-    칼: 일하러 가는 버스가 돈을 받는다고요.
+    칼: 출근하는 버스까지 돈을 내야 한다고요.
 
 053. WILMER: Fifteen dollars a week. For the bus. Sixty a week for the trailer. Six people in one trailer.
     윌머: 일주일에 15달러. 버스비요. 트레일러는 일주일에 60달러. 트레일러 하나에 여섯 명.
@@ -192,7 +192,7 @@
     그레이스: 네. 네, 받을게요.
 
 060. MATEO: Hello? Is this Grace? My mother gave me your number. She said you got arrested for her.
-    마테오: 여보세요? 그레이스예요? 엄마가 번호를 줬어요. 엄마 때문에 체포당했다고 하던데요.
+    마테오: 여보세요? 그레이스예요? 엄마가 번호를 줬어요. 엄마 때문에 체포됐다고 하던데요.
 
 061. GRACE: Not for her. Near her. Mateo, it's so good to hear your voice.
     그레이스: 어머니 때문이 아니라 어머니 옆에서요. 마테오, 목소리 들으니까 정말 좋아요.
@@ -210,7 +210,7 @@
     그레이스: 로사. 우리 편집장님이랑 같아요.
 
 066. MATEO: In September, he started coughing. Nine days. Every night, worse. He asked for the doctor. You write on a paper. A "sick call." You put it in a box.
-    마테오: 9월에 기침을 시작했어요. 아흐레 동안. 밤마다 더 심해졌어요. 의사를 요청했어요. 종이에 적어요. "진료 요청서." 그걸 상자에 넣어요.
+    마테오: 9월에 기침을 하기 시작했어요. 아흐레 동안. 밤마다 더 심해졌어요. 의사를 요청했어요. 종이에 적어요. "진료 요청서." 그걸 상자에 넣어요.
 
 067. GRACE: A sick call. Did anyone come?
     그레이스: 진료 요청서. 누가 왔어요?
@@ -291,7 +291,7 @@
     데즈: 할 수 있어? 확인? 시설은 우리랑 말 안 할 텐데.
 
 093. CAL: The facility won't. But a death leaves paper. A death certificate. A county medical examiner. A hospital record, if he ever got to a hospital. A body has to go somewhere.
-    칼: 시설은 안 하겠지. 하지만 죽음은 서류를 남겨. 사망 진단서. 카운티 검시관. 병원 기록, 병원에 가긴 했다면. 시신은 어딘가로 가야 하니까.
+    칼: 시설은 안 하겠지. 하지만 죽음은 서류를 남겨. 사망 진단서. 카운티 검시관. 병원에 가긴 했다면 병원 기록도. 시신은 어딘가로 가야 하니까.
 
 094. GRACE: And a seven-year-old in Quiché who's waiting for a phone call.
     그레이스: 그리고 키체에서 전화를 기다리는 일곱 살 아이도요.
@@ -356,7 +356,7 @@
 114. ROSA: And a dead man named Efraín.
     로사: 그리고 에프라인이라는 이름의 죽은 남자.
 
-115. CAL: Efraín Tzul. Grace has it spelled.
+115. CAL: Efraín Tzul. Grace has the spelling.
     칼: 에프라인 츠울. 그레이스가 철자까지 받아 놨어.
 
 116. ROSA: Then I have something for you. A tip came in this morning. To the newsletter. A man named Rubén Ortega. From McAllen, Texas.
@@ -375,7 +375,7 @@
     로사: 같은 곳. 그리고 장담하는데, 같은 종류의 휴대폰이겠지.
 
 121. GRACE: Rosa, can I say something? I want to stay on this story. Whatever it is. I want to see it to the end.
-    그레이스: 로사, 하나 말해도 돼요? 이 기사에 계속 있고 싶어요. 뭐가 되든요. 끝까지 보고 싶어요.
+    그레이스: 로사, 하나 말해도 돼요? 이 기사 계속 맡고 싶어요. 뭐가 되든요. 끝까지 보고 싶어요.
 
 122. ROSA: Why, Grace? Tell me honestly.
     로사: 왜, 그레이스? 솔직하게 말해 봐.
@@ -387,7 +387,7 @@
     로사: 좋아. 남아.
 
 125. CAL: Rosa. Who benefits? The recruiter takes nine thousand. Kang Staffing takes deductions. Golden Valley gets cheap labor and no responsibility. And Rio Verde gets paid per bed.
-    칼: 로사. 누가 이득을 보지? 모집책은 9,000을 챙기고. 강 스태핑은 공제를 챙기고. 골든 밸리는 싼 노동력에 책임은 없고. 리오 베르데는 침대당 돈을 받아.
+    칼: 로사. 누가 이득을 보지? 모집책은 9,000달러를 챙기고. 강 스태핑은 공제를 챙기고. 골든 밸리는 싼 노동력에 책임은 없고. 리오 베르데는 침대당 돈을 받아.
 
 126. ROSA: Per bed?
     로사: 침대당?
@@ -438,7 +438,7 @@
     강 사모님: 좋은 아침이에요. 흰 선 너머는 사유지예요. 거기 계신 건 괜찮아요. 도와드릴까요?
 
 142. CAL: No, thank you. We're reporters. From Washington. We're writing about the workers here.
-    칼: 아니요, 괜찮습니다. 우린 기자예요. 워싱턴에서 왔어요. 여기 노동자들에 대해 쓰고 있어요.
+    칼: 아니요, 괜찮습니다. 저희는 기자예요. 워싱턴에서 왔어요. 여기 노동자들에 대해 쓰고 있어요.
 
 143. MRS. KANG: The workers here are happy. They have jobs. Write that.
     강 사모님: 여기 노동자들은 행복해요. 일자리가 있잖아요. 그렇게 써요.
@@ -459,10 +459,10 @@
     그레이스: 카메라 없는데요.
 
 149. MRS. KANG: Then you're smarter than the last ones. Go home, Grace Yoon. Your mother would want you to go home.
-    강 사모님: 그럼 지난번 사람들보단 똑똑하네요. 집에 가요, 그레이스 윤. 엄마도 집에 가길 바랄 거예요.
+    강 사모님: 그럼 지난번 사람들보단 똑똑하네요. 집에 가요, 그레이스 윤. 어머니도 그쪽이 집에 가길 바라실 거예요.
 
 150. GRACE: My mother would want me to finish what I started.
-    그레이스: 우리 엄마는 시작한 걸 끝내길 바라실 거예요.
+    그레이스: 우리 어머니는 제가 시작한 일을 끝내길 바라실 거예요.
 
 ---
 

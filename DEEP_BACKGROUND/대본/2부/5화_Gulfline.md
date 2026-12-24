@@ -132,7 +132,7 @@
     그레이스: 밴스 대령처럼요? 근데 그 사람 이름은 리처드잖아요.
 
 040. PRIYA: Give me one second. Richard Vance's public records. Home address in McLean, Virginia. Married. Spouse. Carol Ann Vance.
-    프리야: 1초만. 리처드 밴스 공개기록. 자택 주소 버지니아주 매클레인. 기혼. 배우자. 캐럴 앤 밴스.
+    프리야: 1초만. 리처드 밴스 공개 기록. 자택 주소 버지니아주 매클레인. 기혼. 배우자. 캐럴 앤 밴스.
 
 041. GRACE: His wife.
     그레이스: 그 사람 아내요.
@@ -207,7 +207,7 @@
     로사: 돈을 따라가. 그리고 그웬, 유출 데이터베이스를 써도 법적으로 괜찮아?
 
 065. GWEN: It was published by a respected group of journalists, it's public, and it's been used by newspapers all over the world. Yes. But we confirm everything we use from it with a second source. Leaks can contain mistakes.
-    그웬: 존중받는 기자 단체가 공개했고, 누구나 볼 수 있고, 전 세계 신문들이 써 왔어요. 네, 괜찮아요. 하지만 거기서 쓰는 건 전부 두 번째 취재원으로 확인해요. 유출 자료엔 실수가 있을 수 있거든요.
+    그웬: 신뢰받는 기자 단체가 공개했고, 누구나 볼 수 있고, 전 세계 신문들이 써 왔어요. 네, 괜찮아요. 하지만 거기서 쓰는 건 전부 다른 출처로 한 번 더 확인해요. 유출 자료엔 실수가 있을 수 있거든요.
 
 066. GRACE: How do we confirm a secret company in the Virgin Islands?
     그레이스: 버진아일랜드의 비밀 회사를 어떻게 확인해요?
@@ -396,7 +396,7 @@
     그레이스: 그리고 증거 관리 양식도요.
 
 128. GWEN: I've raised you well.
-    그웬: 잘 키웠네요.
+    그웬: 내가 잘 가르쳤네요.
 
 129. CAL: Okay. Let's talk about Dubai.
     칼: 좋아. 두바이 얘기 하자.

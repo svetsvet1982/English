@@ -27,19 +27,19 @@
     프리야: 열면 진짜가 되니까요.
 
 005. GRACE: It's already real. It's in my hand. "Notice of Examination. Tax-Exempt Status. Organization: The Basement, Inc."
-    그레이스: 이미 진짜예요. 내 손에 있잖아요. "조사 통지. 면세 지위. 단체: 베이스먼트 주식회사."
+    그레이스: 이미 진짜예요. 내 손에 있잖아요. "조사 통지. 면세 지위. 단체: 베이스먼트 법인."
 
 006. GRACE: Wait, can I ask something? What does tax-exempt mean? Exactly? I know we're a nonprofit. But what does the government give us?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 면세가 정확히 무슨 뜻이에요? 우리가 비영리인 건 알아요. 근데 정부가 우리한테 뭘 줘요?
 
 007. GWEN: Two things. We don't pay tax on the money we receive. And people who give us money can subtract it from their own taxes. That's why big donors give. Without it, many of them stop.
-    그웬: 두 가지요. 우리가 받는 돈에 세금을 안 내요. 그리고 우리한테 돈을 주는 사람들은 그걸 자기 세금에서 뺄 수 있어요. 그래서 큰 후원자들이 줘요. 그게 없으면 많이 끊어요.
+    그웬: 두 가지요. 우리가 받는 돈에 세금을 안 내요. 그리고 우리한테 돈을 주는 사람들은 그걸 자기 세금에서 뺄 수 있어요. 그래서 큰 후원자들이 기부하는 거예요. 그게 없으면 상당수가 끊을 거예요.
 
 008. GRACE: And what do we promise in return?
     그레이스: 그럼 우린 대신 뭘 약속해요?
 
 009. GWEN: We serve the public. We don't make profits for owners. And we never support or oppose a political candidate. Never. Not one word.
-    그웬: 공공을 위해 일해요. 소유주를 위해 이익을 안 내요. 그리고 정치 후보를 지지하거나 반대하지 않아요. 절대. 한 마디도.
+    그웬: 공공을 위해 일해요. 소유주한테 이익을 나눠 주지 않아요. 그리고 정치 후보를 지지하거나 반대하지 않아요. 절대. 한 마디도.
 
 010. GRACE: We didn't. We wrote about dark money. On every side. We never said, "Vote for him."
     그레이스: 안 했어요. 우린 검은돈에 대해 썼어요. 모든 쪽에 대해. "그 사람 찍어라"라고 한 적 없어요.
@@ -69,7 +69,7 @@
     그웬: 그만큼 확신한다는 거예요.
 
 019. PRIYA: And here's the other half. Three monthly donors cancelled this weekend. The Harmon Family Fund. The Ellery Foundation. And a man in Denver who gave us a thousand dollars a month for two years.
-    프리야: 그리고 나머지 반쪽. 정기 후원자 셋이 주말에 취소했어요. 하먼 가족 기금. 엘러리 재단. 그리고 2년 동안 매달 1,000달러씩 준 덴버의 한 남자.
+    프리야: 그리고 나머지 소식이요. 정기 후원자 셋이 주말에 취소했어요. 하먼 가족 기금. 엘러리 재단. 그리고 2년 동안 매달 1,000달러씩 준 덴버의 한 남자.
 
 020. GRACE: How much is that?
     그레이스: 다 합치면 얼마예요?
@@ -87,7 +87,7 @@
     데즈: 중단.
 
 025. PRIYA: That's the polite word for "leave."
-    프리야: "떠난다"의 공손한 말이죠.
+    프리야: "떠난다"를 공손하게 하는 말이죠.
 
 026. GWEN: Everyone, sit. I'm going to write one sentence on the board. Then we'll talk about it until it stops scaring us.
     그웬: 다들, 앉아요. 칠판에 한 문장 쓸게요. 그러고 그게 안 무서워질 때까지 얘기할 거예요.
@@ -99,7 +99,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 취재원 보호법이 뭐예요?
 
 029. GWEN: A law that says reporters can't be forced to name their sources. Like a shield in front of you. Forty-nine states and D.C. have some kind of protection. Some strong. Some weak.
-    그웬: 기자가 취재원 이름을 대도록 강요받지 않는다는 법이에요. 앞에 든 방패처럼. 49개 주와 D.C.에 어떤 형태든 보호가 있어요. 강한 곳도 있고. 약한 곳도 있고.
+    그웬: 기자에게 취재원 이름을 대라고 강요할 수 없다는 법이에요. 앞에 든 방패처럼. 49개 주와 D.C.에 어떤 형태든 보호가 있어요. 강한 곳도 있고. 약한 곳도 있고.
 
 030. GRACE: Then we're protected. We're in D.C.
     그레이스: 그럼 우린 보호받아요. D.C.에 있잖아요.
@@ -111,13 +111,13 @@
     그레이스: 왜 없어요?
 
 033. GWEN: Congress tried. Many times. In 2024, a bill passed the House. Every single member voted yes. Then it died in the Senate. Nobody even voted on it.
-    그웬: 의회가 시도했어요. 여러 번. 2024년에 한 법안이 하원을 통과했어요. 의원 전원이 찬성했죠. 그러고 상원에서 죽었어요. 표결조차 안 했어요.
+    그웬: 의회가 시도했어요. 여러 번. 2024년에 한 법안이 하원을 통과했어요. 의원 전원이 찬성했죠. 그러다 상원에서 폐기됐어요. 표결조차 안 했어요.
 
 034. PRIYA: The House agreed on something? All of them?
     프리야: 하원이 뭔가에 합의했다고요? 전원이?
 
 035. GWEN: Once. And it still died.
-    그웬: 한 번. 그런데도 죽었죠.
+    그웬: 딱 한 번이요. 그런데도 폐기됐죠.
 
 036. GRACE: What about the First Amendment? You said some courts protect reporters.
     그레이스: 수정헌법 1조는요? 어떤 법원들은 기자를 보호한다고 했잖아요.
@@ -129,7 +129,7 @@
     그레이스: 헤이스요? 그 보안관처럼?
 
 039. GWEN: Different Hayes. Same country. The Court said, five to four, reporters have no special right to refuse a grand jury. Like any citizen, they must answer.
-    그웬: 다른 헤이스. 같은 나라. 대법원은 5 대 4로, 기자는 대배심을 거부할 특별한 권리가 없다고 했어요. 다른 시민처럼 답해야 한다고요.
+    그웬: 다른 헤이스. 같은 나라. 대법원은 5 대 4로, 기자는 대배심을 거부할 특별한 권리가 없다고 했어요. 다른 시민들과 똑같이 답해야 한다고요.
 
 040. GRACE: Five to four. So almost half disagreed.
     그레이스: 5 대 4. 그럼 거의 반은 반대했네요.
@@ -138,16 +138,16 @@
     그웬: 그리고 다섯 중 한 명이 별도 의견을 썼어요. 판사들이 그래도 저울질해야 한다고. 언론의 자유와 사건의 필요를. 변호사들이 그 의견을 두고 50년째 싸우고 있어요.
 
 042. GRACE: Wait, can I ask something? What's a precedent? I keep hearing it.
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 선례가 뭐예요? 계속 들려요.
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 선례가 뭐예요? 그 말이 자꾸 나와서요.
 
 043. GWEN: An earlier decision that later judges follow. Branzburg is the precedent. It's the wall we're standing in front of. My motion is a small door I'm trying to cut in that wall.
-    그웬: 나중 판사들이 따르는 이전 판결이에요. 브랜즈버그가 선례예요. 우리가 앞에 서 있는 벽이죠. 내 신청서는 그 벽에 내려고 하는 작은 문이에요.
+    그웬: 나중 판사들이 따르는 이전 판결이에요. 브랜즈버그가 선례예요. 우리가 앞에 서 있는 벽이죠. 내 신청서는 그 벽에 작은 문을 하나 뚫어 보려는 거고요.
 
 044. CAL: Have other reporters gone to jail? Since then?
     칼: 그 뒤로 감옥 간 기자들 있어요?
 
 045. GWEN: Yes. In 2005, a reporter from New York spent eighty-five days in jail. In Virginia. For refusing to name a source to a grand jury. Others before her. Others after.
-    그웬: 네. 2005년에 뉴욕의 한 기자가 85일 동안 수감됐어요. 버지니아에서. 대배심에 취재원 이름을 거부해서. 그 전에도 있었고. 그 후에도 있었어요.
+    그웬: 네. 2005년에 뉴욕의 한 기자가 85일 동안 수감됐어요. 버지니아에서. 대배심 앞에서 취재원 이름 대기를 거부해서. 그 전에도 있었고. 그 후에도 있었어요.
 
 046. CAL: Eighty-five days.
     칼: 85일.
@@ -183,7 +183,7 @@
     애비게일: 늘 확인해요. 작년에 그웬을 물었어요. 그웬은 아직도 크리스마스에 카드를 보내요. 안 무섭다는 걸 증명하려고.
 
 057. CAL: Ms. Thorne. I came to tell you something in person. Three donors left. The IRS is examining us. A prosecutor wants our files. If you want to leave, I'd rather hear it from you than from Priya's screen.
-    칼: 손 씨. 직접 말씀드리러 왔어요. 후원자 셋이 떠났어요. 국세청이 우릴 조사하고요. 검사는 우리 파일을 원해요. 떠나고 싶으시면 프리야 화면보다 직접 듣는 게 나아요.
+    칼: 손 씨. 직접 말씀드리러 왔어요. 후원자 셋이 떠났어요. 국세청이 우릴 조사하고요. 검사는 우리 파일을 원해요. 떠나실 거라면 프리야 화면으로 보느니 직접 듣고 싶어요.
 
 058. ABIGAIL: Sit down. You're making Walter nervous.
     애비게일: 앉아요. 월터를 불안하게 하잖아요.
@@ -240,7 +240,7 @@
     칼: 걔 준비됐어요?
 
 076. ROSA: Nobody is ready. I wasn't ready in Sarajevo. I was twenty-four. My editor got sick. They gave me the desk for six weeks. I cried in the bathroom every night. And I never missed a deadline.
-    로사: 아무도 준비 안 돼. 나도 사라예보에서 준비 안 됐어. 스물넷이었지. 에디터가 아팠어. 6주 동안 나한테 데스크를 줬어. 매일 밤 화장실에서 울었어. 그리고 마감은 한 번도 안 놓쳤지.
+    로사: 준비된 사람은 없어. 나도 사라예보에서 준비 안 됐어. 스물넷이었지. 에디터가 아팠어. 6주 동안 나한테 데스크를 줬어. 매일 밤 화장실에서 울었어. 그리고 마감은 한 번도 안 놓쳤지.
 
 077. CAL: Vesna.
     칼: 베스나.
@@ -315,7 +315,7 @@
     칼: 지금까지 56년.
 
 101. LILY: That's a really bad deadline.
-    릴리: 진짜 나쁜 마감이다.
+    릴리: 마감치고 진짜 너무하다.
 
 102. CAL: The worst.
     칼: 최악이지.
@@ -354,10 +354,10 @@
     미세스 오: 그레이스. 봐. 카운터 위에.
 
 114. GRACE: A jar?
-    그레이스: 유리병요?
+    그레이스: 유리병이요?
 
 115. MRS. OH: A kimchi jar. Clean. Empty this morning. I put a sign on it. In English and Korean. "For the Basement. For the lawyers. For the man upstairs who won't say the name."
-    미세스 오: 김치 병. 깨끗한 거. 오늘 아침엔 비어 있었어. 표지판 붙였지. 영어랑 한국어로. "베이스먼트를 위해. 변호사들을 위해. 이름을 말하지 않는 위층 남자를 위해."
+    미세스 오: 김치 병. 깨끗한 거. 오늘 아침엔 비어 있었어. 안내문 붙였지. 영어랑 한국어로. "베이스먼트를 위해. 변호사들을 위해. 이름을 말하지 않는 위층 남자를 위해."
 
 116. GRACE: Mrs. Oh.
     그레이스: 미세스 오.
@@ -371,8 +371,8 @@
 119. MRS. OH: Read the note.
     미세스 오: 쪽지 읽어 봐.
 
-120. GRACE: "I'm a nurse. Night shift. I wash my scrubs here. My hospital had a story about it last year. You wrote it. Nobody else would. Here's my laundry money. I'll wash at home this week."
-    그레이스: "간호사예요. 야간 근무. 여기서 수술복을 빨아요. 작년에 우리 병원에 대한 기사가 있었죠. 당신들이 썼어요. 아무도 안 쓰려던 걸. 여기 내 빨래 돈이에요. 이번 주엔 집에서 빨게요."
+120. GRACE: "I'm a nurse. Night shift. I wash my scrubs here. Last year you wrote a story about my hospital. Nobody else would. Here's my laundry money. I'll wash at home this week."
+    그레이스: "간호사예요. 야간 근무. 여기서 수술복을 빨아요. 작년에 당신들이 우리 병원 기사를 썼죠. 아무도 안 쓰려던 걸. 여기 내 빨래 돈이에요. 이번 주엔 집에서 빨게요."
 
 121. PRIYA: How much is in there?
     프리야: 얼마나 들었어요?
@@ -423,13 +423,13 @@
     미세스 오: 월터가 말해 줬어. 창문으로. 개들도 말해. 너희가 안 들을 뿐이지.
 
 137. GWEN: One more thing. The IRS. We answer every question. Honestly. With our file. With dates. We don't hide. We don't fight with insults. We fight with paper.
-    그웬: 하나 더. 국세청. 모든 질문에 답해요. 정직하게. 우리 파일로. 날짜와 함께. 숨지 않아요. 욕으로 싸우지 않아요. 종이로 싸워요.
+    그웬: 하나 더. 국세청. 모든 질문에 답해요. 정직하게. 우리 파일로. 날짜까지 붙여서. 숨지 않아요. 욕으로 싸우지 않아요. 종이로 싸워요.
 
 138. CAL: "We don't do red string. We do paper."
     칼: "우린 빨간 실 안 해. 종이로 해."
 
 139. GWEN: You stole that from yourself.
-    그웬: 그거 당신 자신한테서 훔쳤네요.
+    그웬: 자기 말을 자기가 훔쳤네요.
 
 140. CAL: It's the only thing I'm allowed to steal.
     칼: 내가 훔쳐도 되는 유일한 거예요.
@@ -459,7 +459,7 @@
     그웬: 그럼 몇 단어인지만 말해요.
 
 149. ELI: Six. "Just curious. Do you miss us?"
-    일라이: 여섯. "그냥 궁금해서. 우리 그리워?"
+    일라이: 여섯 단어요. "그냥 궁금해서. 우리 그리워?"
 
 150. GWEN: Call Harriet.
     그웬: 해리엇한테 전화해요.

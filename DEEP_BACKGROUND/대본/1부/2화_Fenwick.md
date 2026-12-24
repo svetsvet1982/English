@@ -51,7 +51,7 @@
     칼: 회사 이름은 없네. 그냥 주니퍼. 계약서랑 똑같아.
 
 013. GRACE: How do people live next to this? It's a sound you feel in your teeth.
-    그레이스: 사람들이 이 옆에서 어떻게 살아요? 이빨로 느껴지는 소리인데요.
+    그레이스: 사람들이 이 옆에서 어떻게 살아요? 이가 다 울리는 소리인데요.
 
 014. CAL: Let's go ask them. And Grace, from now on, write down everything. What you hear, what you smell, what people don't say.
     칼: 가서 물어보자. 그리고 그레이스, 지금부터 다 적어. 들리는 거, 냄새, 사람들이 말 안 하는 것까지.
@@ -201,7 +201,7 @@
     칼: 봤어. 적어 둬.
 
 063. GRACE: That's what you meant. About what people don't say.
-    그레이스: 이게 그 말이었네요. 사람들이 말 안 하는 거.
+    그레이스: 그 말이 이런 뜻이었네요. 사람들이 말 안 하는 거.
 
 064. CAL: That's what I meant. Okay, blue mailbox. This must be it.
     칼: 그거야. 좋아, 파란 우편함. 여기다.
@@ -228,7 +228,7 @@
     그레이스: 괜찮아요. 완전 괜찮아요. 얼굴 감각만 없을 뿐이에요.
 
 072. TINA: Come in. Watch the jugs by the door. Caleb, honey, move your backpack so these people don't break their necks.
-    티나: 들어오세요. 문 옆에 물통 조심하시고요. 케일럽, 아들, 이분들 넘어지지 않게 가방 좀 치워.
+    티나: 들어오세요. 문 옆에 물통 조심하시고요. 케일럽, 얘야, 이분들 넘어지지 않게 가방 좀 치워.
 
 073. CALEB: Are you the police?
     케일럽: 경찰이에요?
@@ -240,7 +240,7 @@
     케일럽: 인터넷에 쓰는 거요?
 
 076. GRACE: Exactly like on the internet. And sometimes on paper.
-    그레이스: 딱 인터넷이랑 똑같아. 가끔은 종이에도 쓰고.
+    그레이스: 맞아, 인터넷에도 써. 가끔은 종이에도 쓰고.
 
 077. CALEB: My mom writes stuff on the internet. She says the building is stealing our water.
     케일럽: 우리 엄마도 인터넷에 글 써요. 그 건물이 우리 물을 훔쳐 간대요.
@@ -273,7 +273,7 @@
     티나: 저녁 먹을 땐 그 얘기 안 해요. 됐어요. 서류 보여 주세요.
 
 087. CAL: This is a copy. Someone mailed it to us without a name. It's a log of the water depth in a well, every week, starting last March. It says "Marsh property" at the top.
-    칼: 이건 사본이에요. 누가 이름 없이 우리한테 보냈어요. 작년 3월부터 매주 우물 수심을 잰 기록이고, 맨 위에 "마시네 땅"이라고 쓰여 있어요.
+    칼: 이건 사본이에요. 누가 이름도 없이 저희한테 보냈어요. 작년 3월부터 매주 우물 수심을 잰 기록이고, 맨 위에 "마시네 땅"이라고 쓰여 있어요.
 
 088. TINA: Oh my God. That's my well.
     티나: 세상에. 우리 우물이에요.
@@ -287,10 +287,10 @@
 091. CAL: Did he say who he was?
     칼: 자기가 누군지 말했어요?
 
-092. TINA: I screamed at him. I thought he was poisoning it or something. He held up his hands and said, "I'm on your side. I work water out at Juniper. It's better if you don't know my name."
+092. TINA: I screamed at him. I thought he was poisoning it or something. He held up his hands and said, "I'm on your side. I work on the water systems out at Juniper. It's better if you don't know my name."
     티나: 제가 소리를 질렀죠. 무슨 독이라도 타는 줄 알았거든요. 그 사람이 손을 들고 말했어요. "전 당신 편이에요. 주니퍼에서 물 관리 일을 해요. 제 이름은 모르시는 게 나아요."
 
-093. CAL: "Works water." Did he say anything else?
+093. CAL: "The water systems." Did he say anything else?
     칼: "물 관리 일." 다른 말은 안 했어요?
 
 094. TINA: He said, "Keep a jug of water from every month. Label it. Somebody will want to see it someday."
@@ -318,7 +318,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 지하수면이 뭐예요?
 
 102. CAL: It's how deep you have to go before you hit water underground. Out here, most people's wells pull from the same layer of wet rock and sand, called an aquifer. If someone big starts pulling a lot more, everybody's level drops.
-    칼: 땅 밑에서 물이 나올 때까지 얼마나 파야 하는지를 말해. 여기 사람들 우물은 대부분 대수층이라는, 물 머금은 암석이랑 모래층 하나에서 물을 끌어와. 누가 크게 훨씬 많이 끌어 쓰기 시작하면 모두의 수위가 내려가지.
+    칼: 땅 밑에서 물이 나올 때까지 얼마나 파야 하는지를 말해. 여기 사람들 우물은 대부분 대수층이라는, 물 머금은 암석이랑 모래층 하나에서 물을 끌어와. 덩치 큰 누가 훨씬 많이 끌어 쓰기 시작하면 모두의 수위가 내려가지.
 
 103. GRACE: Like a lot of people drinking from one milkshake.
     그레이스: 밀크셰이크 하나를 여러 명이 빨대로 마시는 것처럼요.
@@ -345,7 +345,7 @@
     칼: 그래도 얘기는 할 수 있어요. 다만 실명으로 인용은 못 하죠. 솔직히 말씀드리면, 이름이 걸린 기사는 누구든 무시하기가 훨씬 어려워요.
 
 111. TINA: My husband's going to kill me.
-    티나: 남편이 절 죽이려 들 거예요.
+    티나: 남편이 알면 난리 날 거예요.
 
 112. GRACE: You don't have to decide today. We'll be in town for a few days.
     그레이스: 오늘 결정 안 하셔도 돼요. 저희 며칠 마을에 있을 거예요.
@@ -375,7 +375,7 @@
     칼: 일라이. 들려?
 
 121. ELI: I'm here. I'm in the Basement eating a sad sandwich. How's Ohio?
-    일라이: 들려. 지하실에서 서글픈 샌드위치 먹는 중. 오하이오는 어때?
+    일라이: 들려. 베이스먼트에서 서글픈 샌드위치 먹는 중. 오하이오는 어때?
 
 122. CAL: Cold and quiet, except for the part that isn't. What did you find?
     칼: 춥고 조용해. 안 조용한 부분 빼고. 뭐 찾았어?
@@ -387,7 +387,7 @@
     칼: 그러니까 짓는 건 헬릭스. 근데 비밀유지계약은 "최종 사용자"를 숨기고. 임차인을.
 
 125. ELI: Right. Helix is the landlord. Somebody else is renting all those computers, and nobody wants us to know who.
-    일라이: 맞아. 헬릭스는 건물주고. 그 컴퓨터들은 다른 누가 빌려 쓰는데, 그게 누군지 아무도 우리가 몰랐으면 하는 거지.
+    일라이: 맞아. 헬릭스는 건물주고. 그 컴퓨터들은 다른 누가 빌려 쓰는데, 그게 누군지는 다들 우리한테 숨기고 싶어 하고.
 
 126. CAL: Good. Keep pulling on that. And Eli, see what you can find on water permits. How much they're allowed to pump.
     칼: 좋아. 계속 파 봐. 그리고 일라이, 취수 허가도 찾아봐. 얼마까지 퍼 올릴 수 있게 허가받았는지.
@@ -462,7 +462,7 @@
     경비원: 작은 마을에선 소문이 빨리 돌아요, 브레넌 씨. 워싱턴까지 조심히 가세요.
 
 150. GRACE: Cal. He knew your name. We never told him your name.
-    그레이스: 칼. 저 사람 칼 이름 알았어요. 우리 이름 말한 적 없는데요.
+    그레이스: 칼. 저 사람 칼 이름 알았어요. 우리가 말해 준 적 없잖아요.
 
 ---
 

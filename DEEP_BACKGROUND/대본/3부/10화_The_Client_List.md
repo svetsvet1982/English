@@ -66,7 +66,7 @@
     로사: 서로 독립적인 두 번째 취재원이 같은 말을 한다는 뜻이야. 서로 얘기한 적 없는 두 사람이 같은 이야기를 하는 거. 취재원 둘, 아니면 없던 일이야.
 
 018. GRACE: Oh. So that's what that means. I've been saying it wrong in my head for six months.
-    그레이스: 아. 그런 뜻이었구나. 여섯 달 동안 머릿속에서 잘못 쓰고 있었어요.
+    그레이스: 아. 그런 뜻이었구나. 여섯 달 동안 머릿속에서 잘못 알고 있었어요.
 
 019. CAL: And there's the other thing Ana said. The thing that isn't about software at all.
     칼: 그리고 아나가 한 다른 말이 있어. 소프트웨어랑은 전혀 상관없는 말.
@@ -150,7 +150,7 @@
     데즈: 위층에. 10분 뒤에 내려온대. 프린터 고치는 중이래.
 
 046. MRS. OH: Eli doesn't eat enough. He's been skinny for two months. Skinnier every week. A man who doesn't eat is a man who's worried.
-    미세스 오: 일라이는 너무 안 먹어. 두 달째 말랐어. 매주 더 마르고. 안 먹는 남자는 걱정이 있는 남자야.
+    미세스 오: 일라이는 너무 안 먹어. 두 달째 살이 빠지고 있어. 매주 더 마르고. 안 먹는 남자는 걱정이 있는 남자야.
 
 047. CAL: You noticed.
     칼: 알아채셨네요.
@@ -174,7 +174,7 @@
     조시: 걔가 제 얘기 했어요?
 
 054. DEZ: He told us you exist.
-    데즈: 형이 있다는 것만.
+    데즈: 형이 있다는 것만 말했지.
 
 055. JOSH: That sounds like Eli.
     조시: 일라이답네요.
@@ -204,7 +204,7 @@
     그레이스: 얼마나요?
 
 064. JOSH: Too much. More than my house was worth. Then, last spring, someone else bought my debt. A new company. I don't even know who they are. They were very polite. And they said Eli could help me pay it off.
-    조시: 너무 많이요. 우리 집 값보다 많아요. 그러다 작년 봄에 다른 누가 내 빚을 사들였어요. 새 회사가요. 누군지도 몰라요. 아주 예의 바르더라고요. 그리고 일라이가 갚는 걸 도와줄 수 있다고 했어요.
+    조시: 너무 많이요. 내 집값보다 많아요. 그러다 지난봄에 다른 누가 내 빚을 사들였어요. 새 회사가요. 누군지도 몰라요. 아주 예의 바르더라고요. 그리고 일라이가 갚는 걸 도와줄 수 있다고 했어요.
 
 065. DEZ: Eli could help you? How?
     데즈: 일라이가 도와줄 수 있다고? 어떻게?
@@ -318,13 +318,13 @@
     데즈: 나도.
 
 102. CAL: Somebody bought Josh's debt last spring. Somebody polite. And they told Josh his brother could "help." That's not a loan company. That's a hook.
-    칼: 작년 봄에 누가 조시 빚을 사들였어. 예의 바른 누가. 그리고 동생이 "도울 수 있다"고 했지. 그건 대출 회사가 아니야. 낚싯바늘이지.
+    칼: 지난봄에 누가 조시 빚을 사들였어. 예의 바른 누가. 그리고 동생이 "도울 수 있다"고 했지. 그건 대출 회사가 아니야. 낚싯바늘이지.
 
 103. GRACE: Last spring. When?
-    그레이스: 작년 봄이요. 언제요?
+    그레이스: 지난봄이요. 언제요?
 
 104. CAL: Josh said "last spring." Our spring. March, maybe. After Ohio. After a man in Ohio photographed Eli at a truck stop and learned his name.
-    칼: 조시는 "작년 봄"이라고 했어. 우리 기준으로 봄. 3월쯤일 거야. 오하이오 이후. 오하이오의 한 남자가 트럭 휴게소에서 일라이 사진을 찍고 이름을 알아낸 뒤.
+    칼: 조시는 "지난봄"이라고 했어. 올봄 말이야. 3월쯤일 거야. 오하이오 이후. 오하이오의 한 남자가 트럭 휴게소에서 일라이 사진을 찍고 이름을 알아낸 뒤.
 
 105. DEZ: Kyle.
     데즈: 카일.

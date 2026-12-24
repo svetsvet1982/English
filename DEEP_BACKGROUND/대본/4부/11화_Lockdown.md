@@ -93,7 +93,7 @@
     칼: 그웬. 칼이야. 그레이스가 4시 체크인을 놓쳤어. 시설이 봉쇄됐어. 3시 40분부터.
 
 027. GWEN: Okay. Breathe. A lockdown is not a kidnapping. Everyone inside is stuck, not just Grace. Staff, guards, detainees. She's in the admin building, in a locked room, with Yolanda.
-    그웬: 좋아요. 숨 쉬어요. 봉쇄는 납치가 아니에요. 안에 있는 사람은 다 갇힌 거예요, 그레이스만이 아니라. 직원, 교도관, 수용자. 그레이스는 행정동 잠긴 방에 욜란다랑 있어요.
+    그웬: 좋아요. 숨 쉬어요. 봉쇄는 납치가 아니에요. 그레이스만이 아니라 안에 있는 사람 전부가 갇힌 거예요. 직원, 교도관, 수용자. 그레이스는 행정동 잠긴 방에 욜란다랑 있어요.
 
 028. CAL: You don't know that.
     칼: 그건 모르잖아.
@@ -108,10 +108,10 @@
     칼: 로사. 규칙상 60분이 되면 정문에 가서 이름으로 찾아야 해. 그게 5시야. 25분 남았어.
 
 032. ROSA: I know what the rule says. I helped write it.
-    로사: 규칙이 뭐라고 하는지 알아. 내가 쓰는 걸 도왔잖아.
+    로사: 규칙이 뭐라고 하는지 알아. 나도 같이 썼잖아.
 
-033. CAL: If I say her name at the gate, Halvorsen has his answer. Granger asked Eli "yes or no" this morning. I'd be giving them the "yes."
-    칼: 내가 정문에서 그레이스 이름을 말하면 핼버슨은 답을 얻는 거야. 그레인저가 오늘 아침 일라이한테 예냐 아니요냐 물었잖아. 내가 "예"를 주는 거지.
+033. CAL: If I say her name at the gate, Halvorsen has his answer. Granger wanted a "yes or no" from Eli today. I'd be giving them the "yes."
+    칼: 내가 정문에서 그레이스 이름을 말하면 핼버슨은 답을 얻는 거야. 그레인저가 오늘 일라이한테 예냐 아니요냐 답을 달라고 했잖아. 내가 "예"를 주는 거지.
 
 034. ROSA: And if you don't, and something is really wrong?
     로사: 그리고 안 갔는데 진짜 뭔가 잘못된 거라면?
@@ -153,7 +153,7 @@
     욜란다: 봉쇄 중에 일하고 싶어?
 
 047. GRACE: My hands need something to do. Someone said that to me in Guatemala. Well, to my boss.
-    그레이스: 손이 뭔가를 해야 해서요. 과테말라에서 누가 그렇게 말했어요. 아, 제 상사한테요.
+    그레이스: 손이라도 뭘 하고 있어야 해서요. 과테말라에서 누가 그렇게 말했대요. 정확히는 제 상사한테요.
 
 048. YOLANDA: Go ahead. August box. You were looking for something.
     욜란다: 그래. 8월 상자. 뭔가 찾고 있었잖아.
@@ -240,7 +240,7 @@
     욜란다: 오래된 문장이야. 스털링보다 오래됐지. 41일째에 추방됐어. 모르는 나라로. 지금은 몬테레이에 있어. 서른넷이야. 에어컨을 고쳐. 딸이 둘이고.
 
 076. GRACE: Is he okay?
-    그레이스: 괜찮으세요?
+    그레이스: 아드님은 괜찮아요?
 
 077. YOLANDA: He's alive. In this building, that's the word for okay.
     욜란다: 살아 있어. 이 건물에선 그게 괜찮다는 말이야.
@@ -264,7 +264,7 @@
     욜란다: 울지 마. 휴지 다 떨어졌어. 지난주에 다 썼어. 에어컨 때문에.
 
 084. MRS. GONZALEZ: Mister Cal. Over here. Coffee. The pastor brought three boxes.
-    곤살레스 부인: 칼 씨. 여기요. 커피. 목사님이 세 상자 가져왔어.
+    곤살레스 부인: 칼 씨. 여기. 커피. 목사님이 세 상자 가져왔어.
 
 085. CAL: Mrs. Gonzalez. You came.
     칼: 곤살레스 부인. 오셨네요.

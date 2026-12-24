@@ -33,7 +33,7 @@
     그레이스: 정말 유감이에요, 로렌.
 
 007. LAUREN: Don't be sorry for me. Be sorry for his kids. I'm allowed to tell you three things. Everything I tell you will be in a public court document this afternoon. Nothing else. Nothing early.
-    로렌: 나 때문에 유감스러워하지 마요. 그 집 애들 때문에 유감스러워해요. 세 가지는 말해도 된대요. 내가 말하는 건 전부 오늘 오후 공개 법원 문서에 나올 거예요. 그 외엔 없어요. 미리 말하는 것도 없고요.
+    로렌: 날 안쓰러워하지 마요. 안쓰러운 건 그 집 애들이에요. 세 가지는 말해도 된대요. 내가 말하는 건 전부 오늘 오후 공개 법원 문서에 나올 거예요. 그 외엔 없어요. 미리 말하는 것도 없고요.
 
 008. CAL: We understand.
     칼: 알겠어요.
@@ -108,7 +108,7 @@
     조던: 회사 A. 이름은 안 밝히네요.
 
 032. GWEN: They usually don't. Companies that haven't been charged get letters. Company-A. Company-B. Individual-1. It protects people who haven't had a chance to defend themselves.
-    그웬: 보통 안 밝혀요. 기소되지 않은 회사는 글자를 받아요. 회사 A. 회사 B. 개인 1. 아직 자기를 변호할 기회가 없었던 사람들을 보호하는 거예요.
+    그웬: 보통 안 밝혀요. 기소되지 않은 회사는 글자로 표기해요. 회사 A. 회사 B. 개인 1. 아직 자기를 변호할 기회가 없었던 사람들을 보호하는 거예요.
 
 033. PRIYA: Page four. "The payments were made to the business account of a landscaping company near Columbus, Ohio, owned by Danner's brother-in-law. The brother-in-law then paid Danner in cash."
     프리야: 4쪽. "지급은 오하이오주 콜럼버스 근처의, 대너의 처남이 소유한 조경 회사 사업 계좌로 이뤄졌다. 처남은 이후 대너에게 현금으로 지급했다."
@@ -159,7 +159,7 @@
     로사: 누구 문자인지는 안 쓰네.
 
 049. GWEN: They don't need to. But we will. In our story. Every word. Gwen's conditions.
-    그웬: 쓸 필요가 없으니까요. 근데 우린 쓸 거예요. 우리 기사에. 한 마디도 빼지 않고. 그웬의 조건.
+    그웬: 쓸 필요가 없으니까요. 근데 우린 쓸 거예요. 우리 기사에. 한마디도 빼지 않고. 그웬의 조건.
 
 050. GRACE: Wait, can I ask something? What does "caught red-handed" mean? Jordan said it this morning.
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "caught red-handed"가 무슨 뜻이에요? 조던이 오늘 아침에 그 말 했어요.
@@ -189,7 +189,7 @@
     그웬: 아무도 이름을 말 안 했어요. 아무도 묻지도 않았고요. 고소장엔 "회사 B"라고 적혀 있어요. 그리고 두 시간 뒤, 워싱턴의 회사 한 곳이 일어서서 "우리 아니에요"라고 하네요.
 
 059. GRACE: Like a kid in class who says, "I didn't eat the cookies," before the teacher asks.
-    그레이스: 선생님이 묻기도 전에 "나 쿠키 안 먹었어요"라고 하는 교실 애처럼요.
+    그레이스: 선생님이 묻기도 전에 "저 쿠키 안 먹었어요"라고 하는 반 아이처럼요.
 
 060. ROSA: Can we print it?
     로사: 실을 수 있어?
@@ -213,43 +213,43 @@
     로사: 어쩌면. 조심해서.
 
 067. ELI: I heard. It's on every news site. "FBI agent paid by Cyprus company." Harriet called me at three.
-    일라이: 들었어요. 뉴스 사이트마다 다 나왔어요. "키프로스 회사에서 돈 받은 FBI 요원." 해리엇이 3시에 전화했어요.
+    일라이: 들었어. 뉴스 사이트마다 다 나왔어. "키프로스 회사에서 돈 받은 FBI 요원." 해리엇이 3시에 전화했어.
 
 068. CAL: Eli. Sit.
     칼: 일라이. 앉아.
 
 069. ELI: I'm fine standing. Cal, page nine. That's me. The cooperating witness in an unrelated case.
-    일라이: 서 있는 게 좋아요. 칼, 9쪽. 그거 나예요. 무관한 사건의 협조 증인.
+    일라이: 서 있을게. 칼, 9쪽. 그거 나야. 무관한 사건의 협조 증인.
 
 070. CAL: I know.
     칼: 알아.
 
 071. ELI: The man who was asking about me was an FBI agent. Paid by Cyprus. Talking to a consultant for a firm in Washington. And I spent a year taking calls from a Cyprus number. From a man who said "just curious" all the time.
-    일라이: 날 묻고 다닌 남자가 FBI 요원이었어요. 키프로스한테 돈 받고. 워싱턴 회사 컨설턴트랑 얘기하고. 그리고 난 1년 동안 키프로스 번호로 전화를 받았어요. "그냥 궁금해서"를 입에 달고 사는 남자한테서요.
+    일라이: 날 묻고 다닌 남자가 FBI 요원이었어. 키프로스한테 돈 받고. 워싱턴 회사 컨설턴트랑 얘기하고. 그리고 난 1년 동안 키프로스 번호로 전화를 받았지. "그냥 궁금해서"를 입에 달고 사는 남자한테서.
 
 072. GRACE: Dunning.
     그레이스: 더닝.
 
 073. ELI: I never saw his face. I only know his voice. But I know how he talks. And "just curious" is how he talks.
-    일라이: 얼굴은 한 번도 못 봤어요. 목소리만 알아요. 근데 말투는 알아요. 그리고 "그냥 궁금해서"가 그 사람 말투예요.
+    일라이: 얼굴은 한 번도 못 봤어. 목소리만 알아. 근데 말투는 알아. 그리고 "그냥 궁금해서"가 그 사람 말투야.
 
 074. CAL: Eli. Is Dunning Individual-1?
     칼: 일라이. 더닝이 개인 1이야?
 
 075. ELI: I don't know. I'd be guessing. And you taught me not to guess out loud.
-    일라이: 몰라요. 짐작일 뿐이에요. 그리고 짐작을 소리 내서 하지 말라고 당신이 가르쳤잖아요.
+    일라이: 몰라. 짐작일 뿐이야. 그리고 짐작을 소리 내서 하지 말라고 네가 가르쳤잖아.
 
 076. CAL: Then don't.
     칼: 그럼 하지 마.
 
 077. ELI: But I'll tell you this. Ross Danner asked Harriet whether I was still talking to the basement people. If he'd found out yes, who would he have told?
-    일라이: 근데 이건 말할게요. 로스 대너가 해리엇한테 내가 아직 베이스먼트 사람들이랑 얘기하냐고 물었어요. 그렇다는 걸 알아냈다면 누구한테 말했을까요?
+    일라이: 근데 이건 말할게. 로스 대너가 해리엇한테 내가 아직 베이스먼트 사람들이랑 얘기하냐고 물었어. 그렇다는 걸 알아냈다면 누구한테 말했을까?
 
 078. CAL: The chain.
     칼: 그 사슬.
 
 079. ELI: The chain. And the chain ends at the man who once told me, "Your brother will hear good news soon." I've been thinking about that for nine months.
-    일라이: 그 사슬. 그리고 그 사슬 끝엔 언젠가 나한테 "형한테 곧 좋은 소식이 있을 거야"라고 했던 남자가 있어요. 그 말을 아홉 달째 생각하고 있어요.
+    일라이: 그 사슬. 그리고 그 사슬 끝엔 언젠가 나한테 "형한테 곧 좋은 소식이 있을 거야"라고 했던 남자가 있어. 그 말을 아홉 달째 생각하고 있어.
 
 080. MRS. OH: Eli. Eat. You haven't eaten. I can see.
     미세스 오: 일라이. 먹어. 안 먹었잖아. 보여.
@@ -279,10 +279,10 @@
     미세스 오: 고마워하지 말고. 다 먹어.
 
 089. GRACE: That's what Eli always says to Cal. "Don't thank me."
-    그레이스: 그거 일라이가 칼한테 늘 하는 말인데. "고마워하지 마요."
+    그레이스: 그거 일라이가 칼한테 늘 하는 말인데. "고마워하지 마."
 
 090. ELI: I learned it from her.
-    일라이: 이분한테 배운 거예요.
+    일라이: 이분한테 배운 거야.
 
 091. LAUREN: You're on the swing again.
     로렌: 또 그네에 있네요.
@@ -297,7 +297,7 @@
     칼: 앉아요. 자리 있어요.
 
 095. LAUREN: I came to say something. And then I'm going home to my son. He made me a card. It says, "Sorry about your hard week." With a baseball on it.
-    로렌: 할 말이 있어서 왔어요. 그리고 집에 가서 아들 볼 거예요. 카드를 만들어 줬어요. "엄마 힘든 한 주 미안해요"라고 썼어요. 야구공 그림이랑.
+    로렌: 할 말이 있어서 왔어요. 그리고 집에 가서 아들 볼 거예요. 카드를 만들어 줬어요. "엄마, 힘든 한 주 보내서 마음 아파요"라고 썼어요. 야구공 그림이랑.
 
 096. CAL: A baseball.
     칼: 야구공.
@@ -345,7 +345,7 @@
     칼: 그 사람한테 폰 건넸을 때요. 토요일 아침. 차 안에서. 얼굴이 어땠어요?
 
 111. LAUREN: Nothing. That's the worst part. He read it. He said, "Penthouse 4B. Nice. I'll call a friend in Miami." He took a sip of coffee. He asked about my son's game.
-    로렌: 아무 변화도 없었어요. 그게 제일 최악이에요. 읽었어요. "펜트하우스 4B. 좋네. 마이애미 친구한테 전화할게." 커피 한 모금 마셨어요. 우리 아들 경기 얘기를 물었고요.
+    로렌: 아무 변화도 없었어요. 그게 최악이에요. 읽었어요. "펜트하우스 4B. 좋네. 마이애미 친구한테 전화할게." 커피 한 모금 마셨어요. 우리 아들 경기 얘기를 물었고요.
 
 112. CAL: Very good.
     칼: 아주 능숙했네요.
@@ -357,7 +357,7 @@
     칼: 그웬이 당신이 규칙을 고치고 싶어 할 거래요.
 
 115. LAUREN: There are no rules right now. The Bureau is going to look at everything I've touched for two years. Every case. Every text. Including the ones from Gwen. I'll be asked about your rules. I'll tell the truth.
-    로렌: 지금은 규칙이 없어요. 국이 내가 2년 동안 손댄 걸 전부 볼 거예요. 사건마다. 문자마다. 그웬 문자까지 포함해서요. 당신들 규칙에 대해 질문받을 거예요. 사실대로 말할 거고요.
+    로렌: 지금은 규칙이 없어요. FBI가 내가 2년 동안 손댄 걸 전부 볼 거예요. 사건마다. 문자마다. 그웬 문자까지 포함해서요. 당신들 규칙에 대해 질문받을 거예요. 사실대로 말할 거고요.
 
 116. CAL: Good. We'll print the rules anyway. All four. With the one text. Readers should know.
     칼: 좋아요. 어차피 규칙은 실을 거예요. 네 줄 다. 문자 한 통이랑 같이. 독자가 알아야 하니까.
@@ -375,7 +375,7 @@
     칼: 특히 그럴 땐.
 
 121. LAUREN: Cal, one more thing. Not one of the three things. I'm not telling you this. Do you understand?
-    로렌: 칼, 하나 더. 세 가지 중 하나 아니에요. 난 이걸 말하는 게 아니에요. 알겠어요?
+    로렌: 칼, 하나 더요. 세 가지에 들어가는 건 아니에요. 난 이걸 말하는 게 아니에요. 알겠어요?
 
 122. CAL: You didn't tell me that.
     칼: 당신은 그 말 안 했어요.
@@ -399,7 +399,7 @@
     그레이스: 칼? 로렌? 죄송해요. 그웬이 담요 갖고 나가래요.
 
 129. LAUREN: Grace. Of course.
-    로렌: 그레이스. 당연하지.
+    로렌: 그레이스. 그럴 줄 알았어요.
 
 130. GRACE: Wait, can I ask something? Lauren, do you still believe in partners?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 로렌, 아직도 파트너를 믿어요?

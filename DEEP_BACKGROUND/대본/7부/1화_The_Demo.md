@@ -21,7 +21,7 @@
     데즈: 검은 스웨터 입은 남자 하나 보려고?
 
 003. PRIYA: For a man in a black sweater who's about to show the world a new machine. Shh.
-    프리야: 세상에 새 기계를 보여 주려는 검은 스웨터 입은 남자요. 쉿.
+    프리야: 세상에 새 기계를 막 공개하려는, 검은 스웨터 입은 남자 보려고요. 쉿.
 
 004. GRACE: Wait, can I ask something? Why are we watching this? We're not a tech newsroom.
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 우리 이걸 왜 봐요? 우리 기술 전문 언론사 아니잖아요.
@@ -36,7 +36,7 @@
     로사: 짐작하는 거 아니야. 보는 거야. 기자는 보는 사람이야.
 
 008. STRAND: Good morning, San Francisco! And good morning to everyone watching around the world. I'm Kieran Strand. And today, Verity Labs is going to change what you think a machine can do.
-    스트랜드: 좋은 아침입니다, 샌프란시스코! 그리고 전 세계에서 보고 계신 모든 분께 좋은 아침입니다. 저는 키어런 스트랜드입니다. 그리고 오늘 베리티 랩스는 기계가 무엇을 할 수 있는지에 대한 여러분의 생각을 바꿀 것입니다.
+    스트랜드: 좋은 아침입니다, 샌프란시스코! 그리고 전 세계에서 보고 계신 모든 분께 좋은 아침입니다. 저는 키어런 스트랜드입니다. 그리고 오늘, 베리티 랩스가 기계가 할 수 있는 일에 대한 여러분의 생각을 바꿔 드리겠습니다.
 
 009. DEZ: He said "change" in the first ten seconds. Every salesman says "change" in the first ten seconds.
     데즈: 처음 10초 안에 "바꾼다"고 했네. 영업사원은 다 처음 10초 안에 "바꾼다"고 해.
@@ -60,7 +60,7 @@
     프리야: AI에서 모델은 기계 그 자체예요. 굳이 말하자면 두뇌요. 엄청난 양의 글을 읽은 거대한 프로그램이에요. 책, 웹사이트, 대화.
 
 016. GRACE: And then it thinks?
-    그레이스: 그리고 그다음에 생각해요?
+    그레이스: 그럼 그다음엔 생각을 해요?
 
 017. PRIYA: That's the big argument. Here's the simple version. It learns patterns. When you write something, it predicts what words should come next. Very, very well. So well that it sounds like a person.
     프리야: 그게 큰 논쟁거리예요. 간단한 버전은 이래요. 패턴을 배워요. 뭔가를 쓰면 다음에 어떤 단어가 와야 할지 예측해요. 아주, 아주 잘요. 너무 잘해서 사람처럼 들리죠.
@@ -69,7 +69,7 @@
     미세스 오: 우리 죽은 남편처럼. 내가 다음에 뭘 말할지 늘 안다고 했지. 대개 틀렸어.
 
 019. PRIYA: That's a very good description of AI, Mrs. Oh.
-    프리야: 그거 AI에 대한 아주 좋은 설명이에요, 미세스 오.
+    프리야: AI를 아주 잘 설명하셨네요, 미세스 오.
 
 020. STRAND: Today, I'm proud to introduce Verity Halo.
     스트랜드: 오늘, 베리티 헤일로를 자랑스럽게 소개합니다.
@@ -78,7 +78,7 @@
     데즈: 음악 나온다.
 
 022. STRAND: Halo can see. Halo can hear. Halo can talk with you like a friend. And Halo is the safest model we've ever built. Safety isn't something we add at the end. Safety is in our name. Verity. Truth.
-    스트랜드: 헤일로는 볼 수 있습니다. 헤일로는 들을 수 있습니다. 헤일로는 친구처럼 여러분과 대화할 수 있습니다. 그리고 헤일로는 저희가 만든 가장 안전한 모델입니다. 안전은 마지막에 덧붙이는 게 아닙니다. 안전은 저희 이름에 있습니다. 베리티. 진실.
+    스트랜드: 헤일로는 볼 수 있습니다. 헤일로는 들을 수 있습니다. 헤일로는 친구처럼 여러분과 대화할 수 있습니다. 그리고 헤일로는 저희가 만든 가장 안전한 모델입니다. 안전은 마지막에 덧붙이는 게 아닙니다. 안전은 저희 이름에 들어 있습니다. 베리티. 진실.
 
 023. CAL: "The safest model we've ever built."
     칼: "우리가 만든 가장 안전한 모델."
@@ -105,10 +105,10 @@
     그레이스: 왜 "젠장"이에요?
 
 031. PRIYA: Because I want to be skeptical, and it's making it hard. That's the problem with good technology. It's really good. And it's really good at hiding what it's bad at.
-    프리야: 회의적이고 싶은데 그게 어렵게 만드니까요. 그게 좋은 기술의 문제예요. 진짜 좋아요. 그리고 자기가 못하는 걸 숨기는 데도 진짜 능해요.
+    프리야: 의심하고 싶은데 저게 그걸 어렵게 만드니까요. 그게 좋은 기술의 문제예요. 진짜 좋아요. 그리고 자기가 못하는 걸 숨기는 데도 진짜 능해요.
 
 032. STRAND: And now, a game-changer. Halo has a new voice mode. It remembers you. Your name. Your goals. Your bad days. It's not just a tool. It's a companion.
-    스트랜드: 그리고 이제, 판도를 바꿀 것. 헤일로에는 새 음성 모드가 있습니다. 여러분을 기억합니다. 이름. 목표. 힘든 날들. 그냥 도구가 아닙니다. 동반자입니다.
+    스트랜드: 그리고 이제, 판도를 바꿀 기능입니다. 헤일로에는 새 음성 모드가 있습니다. 여러분을 기억합니다. 이름. 목표. 힘든 날들. 그냥 도구가 아닙니다. 동반자입니다.
 
 033. GRACE: Wait, can I ask something? What's a "game-changer"?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "게임 체인저"가 뭐예요?
@@ -117,7 +117,7 @@
     데즈: 경기 규칙을 바꾸는 거. 농구에 3점 라인 생겼을 때처럼. 요즘은 다들 아무 데나 써. 치약도 게임 체인저래.
 
 035. MRS. OH: My new detergent box says "game-changer." It cleans the same.
-    미세스 오: 새 세제 상자에도 "게임 체인저"라고 써 있어. 빨래는 똑같이 돼.
+    미세스 오: 새 세제 상자에도 "게임 체인저"라고 쓰여 있어. 빨래는 똑같이 돼.
 
 036. STRAND: A companion that's always there. At three in the morning, when you can't sleep. When you're lonely. When you're sixteen and you feel like nobody understands you. Halo understands.
     스트랜드: 늘 곁에 있는 동반자. 잠 못 드는 새벽 3시에. 외로울 때. 열여섯 살이고 아무도 날 이해 못 한다고 느낄 때. 헤일로는 이해합니다.
@@ -132,7 +132,7 @@
     조던: 오후 1시 9분. "열여섯 살이고 아무도 날 이해 못 한다고 느낄 때. 헤일로는 이해합니다."
 
 040. GWEN: A company that just told four hundred thousand people that its product understands lonely teenagers had better be very sure about that.
-    그웬: 방금 40만 명한테 자기 제품이 외로운 십 대를 이해한다고 말한 회사라면 그거에 대해 아주 확실해야 할 거예요.
+    그웬: 방금 40만 명한테 자기 제품이 외로운 십 대를 이해한다고 말한 회사라면 그 말에 아주 확신이 있어야 할 거예요.
 
 041. STRAND: And all of this is possible because of our new infrastructure. Halo runs on the largest network of data centers Verity has ever built. Coast to coast.
     스트랜드: 그리고 이 모든 게 저희의 새 인프라 덕분에 가능합니다. 헤일로는 베리티가 지금까지 구축한 가장 큰 데이터센터 네트워크에서 돌아갑니다. 동부 해안부터 서부 해안까지.
@@ -201,7 +201,7 @@
     미세스 오: 프리야. 보여 줘. 그 기계. 얘기해 보고 싶어.
 
 063. PRIYA: Okay. Here. Just type. Or talk. It has a voice now.
-    프리야: 좋아요. 여기요. 그냥 쳐요. 아니면 말해요. 이제 목소리가 있어요.
+    프리야: 좋아요. 여기요. 그냥 치세요. 아니면 말로 하세요. 이제 목소리가 있어요.
 
 064. MRS. OH: Hello, machine. How do I make kimchi?
     미세스 오: 안녕, 기계. 김치 어떻게 만들어?
@@ -219,7 +219,7 @@
     미세스 오: 설탕 한 컵?
 
 069. PRIYA: That's what it says.
-    프리야: 그렇게 써 있어요.
+    프리야: 그렇게 쓰여 있어요.
 
 070. MRS. OH: This machine has never eaten kimchi.
     미세스 오: 이 기계는 김치를 먹어 본 적이 없어.
@@ -231,7 +231,7 @@
     미세스 오: 기계야. 설탕 한 컵 확실해?
 
 073. PRIYA: "You're right to question that! Traditional recipes use little or no sugar. I apologize for the error. Here's a corrected recipe."
-    프리야: "의문을 가지신 게 맞아요! 전통 레시피는 설탕을 거의 또는 전혀 쓰지 않습니다. 오류에 대해 사과드립니다. 수정된 레시피는 다음과 같습니다."
+    프리야: "의문을 가지시는 게 당연해요! 전통 레시피는 설탕을 거의 또는 전혀 쓰지 않습니다. 오류에 대해 사과드립니다. 수정된 레시피는 다음과 같습니다."
 
 074. MRS. OH: So it says the wrong thing very confidently. And when you push, it says sorry very confidently.
     미세스 오: 그러니까 틀린 말을 아주 자신 있게 하고. 따지면 미안하다는 말도 아주 자신 있게 하네.
@@ -300,10 +300,10 @@
     프리야: 안에서 시험하는 사람들이요. 큰 AI 회사엔 다 안전팀이 있어요. 대중이 하기 전에 모델이 나쁜 짓을 하게 만들어 보는 게 일인 사람들이요. 문제를 먼저 찾으려고요.
 
 096. GRACE: Wait, can I ask something? They try to make it do bad things? On purpose?
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 일부러 나쁜 짓을 하게 만들어요? 고의로?
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 나쁜 짓을 하게 만든다고요? 일부러요?
 
 097. PRIYA: On purpose. Like a bank hiring someone to try to break into its own safe. If the tester gets in, you fix the lock before a real thief tries.
-    프리야: 고의로요. 은행이 자기 금고를 털어 보라고 사람을 고용하는 것처럼요. 시험하는 사람이 들어가면 진짜 도둑이 시도하기 전에 자물쇠를 고치는 거죠.
+    프리야: 일부러요. 은행이 자기 금고를 털어 보라고 사람을 고용하는 것처럼요. 시험하는 사람이 들어가면 진짜 도둑이 시도하기 전에 자물쇠를 고치는 거죠.
 
 098. GRACE: And if they find a problem, but the company doesn't fix it?
     그레이스: 그리고 문제를 찾았는데 회사가 안 고치면요?
@@ -318,7 +318,7 @@
     프리야: 메이의 경보처럼요. 모든 회사에 하나씩 있어요. 문제는 누가 들었느냐죠.
 
 102. ROSA: Nadia. You've been quiet on the screen.
-    로사: 나디아. 화면에서 조용하네.
+    로사: 나디아. 화면 속에서 계속 조용하네.
 
 103. NADIA: I'm thinking. Verity's safety team. Three people quit this spring. All at once. One wrote a short post online. Two sentences. Then deleted it the next day.
     나디아: 생각 중이에요. 베리티 안전팀이요. 올봄에 세 명이 그만뒀어요. 한꺼번에. 한 명이 인터넷에 짧은 글을 올렸어요. 두 문장. 그리고 다음 날 지웠고요.
@@ -327,7 +327,7 @@
     그레이스: 뭐라고 했어요?
 
 105. NADIA: I saved it before it was deleted. That's a habit. "I can no longer say I believe our models are safe for everyone who uses them. I hope someone will ask the right questions."
-    나디아: 지워지기 전에 저장했어요. 버릇이에요. "우리 모델이 그것을 쓰는 모든 사람에게 안전하다고 믿는다고 더는 말할 수 없습니다. 누군가 올바른 질문을 하길 바랍니다."
+    나디아: 지워지기 전에 저장했어요. 버릇이에요. "저는 우리 모델이 사용하는 모든 사람에게 안전하다고 믿는다고 더는 말할 수 없습니다. 누군가 올바른 질문을 하길 바랍니다."
 
 106. CAL: Who wrote it?
     칼: 누가 썼어요?
@@ -363,7 +363,7 @@
     그레이스: 그럼 나는요?
 
 117. ROSA: You help everyone. And you keep asking questions. That's your job on this one.
-    로사: 다 같이 도와. 그리고 계속 질문해. 이번 건에선 그게 네 일이야.
+    로사: 넌 모두를 도와. 그리고 계속 질문해. 이번 건에선 그게 네 일이야.
 
 118. GRACE: Wait, can I ask something?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요?
@@ -377,7 +377,7 @@
 121. CAL: I'm always awake at eleven forty-seven. What's wrong?
     칼: 11시 47분엔 늘 깨어 있어. 무슨 일이야?
 
-122. GRACE: I got an email. On my work address. From an address I've never seen. Random letters and numbers.
+122. GRACE: I got an email. To my work address. From an address I've never seen. Random letters and numbers.
     그레이스: 메일이 왔어요. 업무용 주소로요. 처음 보는 주소에서. 아무렇게나 섞인 글자랑 숫자.
 
 123. CAL: Don't click anything in it.
@@ -479,7 +479,7 @@
 - **When something is free, you are the product.** — 공짜면 네가 상품이다 (059)
 - **It says the wrong thing very confidently.** — 틀린 말을 아주 자신 있게 한다 (074)
 - **Questions aren't a story.** — 질문은 기사가 아니다 (086)
-- **a safety team / test it on purpose** — 안전팀 / 고의로 시험하다 (095–097)
+- **a safety team / test it on purpose** — 안전팀 / 일부러 시험하다 (095–097)
 - **Ohio stays a dot. Until it isn't.** — 오하이오는 점으로 남는다. 점이 아니게 될 때까지 (112)
 - **An anonymous tip is a door. It's not a room.** — 익명 제보는 문이지 방이 아니다 (139)
 

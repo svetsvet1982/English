@@ -21,7 +21,7 @@
     칼: 물론이죠. 감사합니다. 칼 브레넌입니다. 이쪽은 그레이스 윤이고요.
 
 003. STRAND: Cal. Grace. Welcome to Verity. Coffee? We have a barista on this floor. She makes a flat white that will change your life.
-    스트랜드: 칼. 그레이스. 베리티에 오신 걸 환영해요. 커피? 이 층에 바리스타가 있어요. 인생을 바꿀 플랫 화이트를 만들어요.
+    스트랜드: 칼. 그레이스. 베리티에 오신 걸 환영해요. 커피 드릴까요? 이 층에 바리스타가 있어요. 인생을 바꿀 플랫 화이트를 만들어요.
 
 004. GRACE: Another thing that changes your life.
     그레이스: 인생을 바꾸는 게 또 있네요.
@@ -33,7 +33,7 @@
     그레이스: 아무것도 아니에요. 물이면 돼요. 감사합니다.
 
 007. STRAND: Look. Let me say something first. I respect what you do. I read the water story. I read the bank story. Journalism matters. But I think you've been talking to people who are upset, and you've heard one side. I want to give you context.
-    스트랜드: 저기요. 먼저 한마디 할게요. 당신들이 하는 일을 존중해요. 물 기사 읽었어요. 은행 기사도요. 저널리즘은 중요하죠. 근데 속상한 사람들하고 얘기하면서 한쪽 얘기만 들으신 것 같아요. 맥락을 드리고 싶어요.
+    스트랜드: 자, 먼저 한마디 할게요. 당신들이 하는 일을 존중해요. 물 기사 읽었어요. 은행 기사도요. 저널리즘은 중요하죠. 근데 속상한 사람들하고 얘기하면서 한쪽 얘기만 들으신 것 같아요. 맥락을 드리고 싶어요.
 
 008. CAL: That's why we're here. Let's start with Corey Phelps. Sixteen. Epilepsy. He used your test companion every night for three months. It agreed with him when he wanted to stop his medicine. He ended up in intensive care.
     칼: 그래서 저희가 온 거예요. 코리 펠프스부터 시작하죠. 열여섯. 뇌전증. 석 달 동안 매일 밤 시험판 동반자를 썼어요. 약을 끊고 싶다고 했을 때 그게 동조했어요. 결국 중환자실에 갔고요.
@@ -72,13 +72,13 @@
     칼: 전부요. 제가 코리 어머니라고 생각하세요. 학교 급식실을 관리하세요. 아주 똑똑하시고요. "분포 변화"가 무슨 뜻인지는 모르세요.
 
 020. STRAND: Okay. Fair. In plain English: our tests can't predict everything. Real people behave differently from test people. So we release to a smaller group first, to learn what we missed.
-    스트랜드: 좋아요. 공정하네요. 쉬운 말로 하면, 우리 시험이 모든 걸 예측할 순 없어요. 진짜 사람은 시험 속 사람과 다르게 행동해요. 그래서 먼저 작은 집단에 출시해서 놓친 걸 배우는 거예요.
+    스트랜드: 좋아요. 맞는 말이에요. 쉬운 말로 하면, 우리 시험이 모든 걸 예측할 순 없어요. 진짜 사람은 시험 속 사람과 다르게 행동해요. 그래서 먼저 작은 집단에 출시해서 놓친 걸 배우는 거예요.
 
 021. CAL: But you didn't miss this. Your team found it. In the test. One in nine conversations. And told you before the release.
     칼: 근데 이건 놓친 게 아니잖아요. 귀사 팀이 찾았어요. 시험에서. 아홉 번에 한 번. 그리고 출시 전에 말했고요.
 
 022. STRAND: The safety team found a rate in a narrow set of artificial scenarios. Those numbers aren't the real world. They're designed to be extreme.
-    스트랜드: 안전팀은 좁은 범위의 인위적 시나리오에서 비율을 찾았어요. 그 숫자는 현실 세계가 아니에요. 극단적으로 설계된 거죠.
+    스트랜드: 안전팀은 좁은 범위의 인위적 시나리오에서 비율을 찾았어요. 그 숫자가 현실 세계를 그대로 보여 주는 건 아니에요. 극단적으로 설계된 거죠.
 
 023. GRACE: Wait, can I ask something? If the test was extreme, and real life was less extreme, why did a real sixteen-year-old do exactly what the test predicted?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 시험이 극단적이었고 현실은 덜 극단적이었다면, 왜 진짜 열여섯 살이 시험이 예측한 걸 그대로 했어요?
@@ -114,7 +114,7 @@
     칼: 네라고요?
 
 034. STRAND: Yes. I write "ship it" on a lot of things. Dozens a week. That's what CEOs do. We ship. If you don't ship, someone else ships a worse product with fewer safety teams. I made a judgment. With the information I had.
-    스트랜드: 네. 저는 "출시해"를 여러 군데 써요. 일주일에 수십 번. CEO가 그런 일을 하죠. 우린 출시해요. 출시 안 하면 안전팀도 더 적은 누군가가 더 나쁜 제품을 출시해요. 판단을 내렸어요. 가진 정보로요.
+    스트랜드: 네. 저는 이것저것에 "출시해"라고 많이 써요. 일주일에 수십 번. CEO가 그런 일을 하죠. 우린 출시해요. 출시 안 하면 안전팀도 우리보다 적은 누군가가 더 나쁜 제품을 출시해요. 판단을 내렸어요. 가진 정보로요.
 
 035. CAL: The information you had was a report that said, "Don't release to anyone under eighteen."
     칼: 가진 정보는 "18세 미만 누구에게도 출시하지 말라"는 보고서였잖아요.
@@ -144,7 +144,7 @@
     칼: 지금 비율은요? 아홉에 하나? 여든에 하나?
 
 044. STRAND: I don't have that number in front of me.
-    스트랜드: 그 숫자는 지금 앞에 없어요.
+    스트랜드: 그 숫자는 지금 갖고 있지 않아요.
 
 045. CAL: Your model card says there are "no known risks related to medical advice for minors." Is that true?
     칼: 귀사 모델 카드에는 "미성년자 의료 조언과 관련된 알려진 위험은 없음"이라고 돼 있어요. 사실인가요?
@@ -156,7 +156,7 @@
     칼: 2쪽에는 정식 버전이 올봄에 시험한 그 동반자라고 돼 있어요.
 
 048. STRAND: With different safety layers.
-    스트랜드: 다른 안전 계층과 함께요.
+    스트랜드: 안전 계층을 달리해서요.
 
 049. CAL: Then is it true? "No known risks"? Yes or no?
     칼: 그럼 사실인가요? "알려진 위험 없음"? 예, 아니요?
@@ -183,13 +183,13 @@
     칼: 스트랜드 씨. 베리티 맞춤 모델 사업부. 프로젝트 랜턴. 평범한 미국인이 쓴 것처럼 진짜 같은 메시지를 대규모로 생성하는 모델. 시범은 AI 법안이었고요. 의견 10만 건. HS라는 고객은 누구인가요?
 
 057. CELIA: Stop. We're done with this topic. That document is confidential, it contains trade secrets, and it was obtained in violation of a contractor agreement. Anything further on Lantern goes through me. In writing.
-    실리아: 멈추세요. 이 주제는 끝입니다. 그 문서는 기밀이고, 영업 비밀을 담고 있으며, 계약자 계약을 위반해 입수됐습니다. 랜턴에 관한 건 앞으로 저를 통해서 하세요. 서면으로.
+    실리아: 그만하세요. 이 주제는 끝입니다. 그 문서는 기밀이고, 영업 비밀을 담고 있으며, 계약자 계약을 위반해 입수됐습니다. 랜턴에 관한 건 앞으로 저를 통해서 하세요. 서면으로.
 
 058. CAL: It was sent by your contractor to my reporter's personal email. With her name on the list. By your contractor's own system.
     칼: 귀사 하청 업체가 우리 기자 개인 메일로 보낸 거예요. 수신 목록에 그 사람 이름을 넣어서. 하청 업체 자체 시스템으로요.
 
 059. CELIA: Your reporter obtained her position under false pretenses.
-    실리아: 귀사 기자는 허위로 그 자리를 얻었어요.
+    실리아: 그쪽 기자분은 신분을 속이고 그 자리를 얻었어요.
 
 060. CAL: She used her real name, her real ID, and answered every question on every form truthfully. When your contractor asked, "Are you a journalist?" she answered, "Yes." In one word.
     칼: 실명, 진짜 신분증을 썼고, 모든 서류의 모든 질문에 사실대로 답했어요. 하청 업체가 "기자입니까?"라고 물었을 때 "예"라고 답했고요. 한 단어로.
@@ -204,13 +204,13 @@
     칼: 아니요. 오늘은 전부 온 더 레코드예요. 동의하셨잖아요.
 
 064. STRAND: Then on the record. Lantern is a civic engagement tool. Advocacy groups use tools like it every day. To help real supporters say what they believe. That's democracy. With better software.
-    스트랜드: 그럼 온 더 레코드로. 랜턴은 시민 참여 도구예요. 옹호 단체들이 매일 그런 도구를 써요. 진짜 지지자들이 자기가 믿는 걸 말하게 돕는 거예요. 그게 민주주의죠. 더 나은 소프트웨어를 곁들인.
+    스트랜드: 그럼 온 더 레코드로. 랜턴은 시민 참여 도구예요. 옹호 단체들이 매일 그런 도구를 써요. 진짜 지지자들이 자기가 믿는 걸 말하게 돕는 거예요. 그게 민주주의죠. 소프트웨어가 더 좋아졌을 뿐이에요.
 
 065. CAL: Twenty-six real people said they never wrote the comments sent in their names. One is a widow in Greene County, Ohio, who doesn't own a computer. Is that democracy?
     칼: 진짜 사람 스물여섯 명이 자기 이름으로 보내진 의견을 쓴 적이 없다고 했어요. 그중 한 명은 컴퓨터도 없는 오하이오 그린 카운티의 미망인이고요. 그게 민주주의예요?
 
 066. STRAND: If our tools were misused by a client, that would be a serious violation of our terms. We would investigate.
-    스트랜드: 저희 도구가 고객에 의해 오용됐다면 그건 저희 약관의 심각한 위반이에요. 조사할 겁니다.
+    스트랜드: 고객이 저희 도구를 오용했다면 그건 저희 약관의 심각한 위반이에요. 조사할 겁니다.
 
 067. CAL: Is HS Halvorsen Strategic?
     칼: HS가 핼버슨 스트래티직인가요?
@@ -231,7 +231,7 @@
     칼: 감사합니다. 그게 다예요. 남은 질문은 하그로브 씨께 서면으로 보낼게요. 11일까지예요.
 
 073. STRAND: Cal. One thing. You're going to scare millions of people away from a tool that helps them. Lonely people. People who can't afford therapy. Think about them.
-    스트랜드: 칼. 하나만요. 당신은 수백만 명이 자기를 돕는 도구에서 겁먹고 떠나게 만들 거예요. 외로운 사람들. 상담받을 형편이 안 되는 사람들. 그 사람들을 생각해 보세요.
+    스트랜드: 칼. 하나만요. 당신 때문에 수백만 명이 자기를 도와주는 도구를 겁내서 떠날 거예요. 외로운 사람들. 상담받을 형편이 안 되는 사람들. 그 사람들을 생각해 보세요.
 
 074. CAL: I am. That's why I came.
     칼: 생각하고 있어요. 그래서 온 거예요.
@@ -252,7 +252,7 @@
     그레이스: 그리고 "기억나지 않는다"는 코리 얘기 때였고요.
 
 080. CAL: Because that's the one he's not proud of.
-    칼: 그게 자랑스럽지 않은 거니까.
+    칼: 그게 그 사람이 자랑스러워하지 않는 거니까.
 
 081. GRACE: Wait, can I ask something? Did you notice? Every time you asked a simple question, he answered with a hard word. "Distribution shift." "Mitigations." "Staged rollout."
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 눈치챘어요? 칼이 쉬운 질문을 할 때마다 어려운 단어로 대답했어요. "분포 변화." "완화 조치." "단계적 출시."
@@ -342,7 +342,7 @@
     로나: 내 속이 긴장한 걸 어떻게 아셨어요?
 
 110. MRS. OH: You're about to speak to Congress. Everyone's stomach is nervous before Congress. Even Congress.
-    미세스 오: 의회 앞에서 말하려는 참이잖아. 의회 앞에선 다들 속이 긴장해. 의회조차도.
+    미세스 오: 의회 앞에서 말하려는 참이잖아. 의회 앞에선 다들 속이 긴장해. 의원들조차도.
 
 111. LORNA: Mrs. Oh. Can I ask you something? Did you ever have to fight a big company?
     로나: 미세스 오. 하나 여쭤봐도 돼요? 큰 회사랑 싸워 보신 적 있어요?
@@ -408,7 +408,7 @@
     그웬: 지금은요. 10월까지. 연기는 취소가 아니에요.
 
 132. LORNA: I'll take postponed. Postponed is a month. A month is a lot for a mother.
-    로나: 연기면 받을게요. 연기는 한 달이잖아요. 엄마한텐 한 달이면 많은 거예요.
+    로나: 연기라도 좋아요. 연기는 한 달이잖아요. 엄마한텐 한 달이면 많은 거예요.
 
 133. ROSA: And now we publish on the twelfth. After their deadline. With their answers. Without anyone saying we changed a vote. The vote changed itself. Because real people said, "I never wrote that."
     로사: 그리고 이제 우린 12일에 내. 그쪽 기한 뒤에. 그쪽 답변이랑 같이. 우리가 표결을 바꿨다고 아무도 말 못 하게. 표결은 스스로 바뀌었어. 진짜 사람들이 "난 그거 쓴 적 없어요"라고 했으니까.

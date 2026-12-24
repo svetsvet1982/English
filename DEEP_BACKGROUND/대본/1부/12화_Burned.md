@@ -69,7 +69,7 @@
     보일: 마음대로 해요. 로니, 당신을 부른 건 이 사람을 가르쳤으니까. 빈스는 감독하니까. 나중에 아무도 불공정했다고 말 못 하게, 다들 이걸 봤으면 해요.
 
 019. VINCE: Curtis, what's this about? He's my best guy.
-    빈스: 커티스, 이게 무슨 일이야? 내 최고의 직원인데.
+    빈스: 커티스, 이게 무슨 일이야? 우리 애들 중에 제일 잘하는 친구인데.
 
 020. BOYLE: Let's find out. Mr. Turner, on the night of February twentieth, during fire watch, you entered P at one a.m. for eight minutes. Normal. At two a.m., for fourteen minutes. Not normal. Fire watch takes three.
     보일: 알아봅시다. 터너 씨, 2월 20일 밤 화재 감시 중에 새벽 1시에 P동에 들어가 8분 있었어요. 정상이죠. 새벽 2시엔 14분. 정상이 아니에요. 화재 감시는 3분이면 돼요.
@@ -177,7 +177,7 @@
     데즈: 감사합니다.
 
 055. LONNIE: My granddaughter plays in the snow on Hollow Road. Don't you dare thank me. Just write it right.
-    로니: 우리 손녀가 할로 로드 눈 속에서 놀아. 감히 고맙다고 하지 마. 그냥 제대로 써.
+    로니: 우리 손녀가 할로 로드 눈 속에서 놀아. 고맙단 소리 할 생각도 마. 그냥 제대로 써.
 
 056. BOYLE: Mr. Turner. Mr. Garrity has advised me that we'll handle this through other channels. You're free to go. Your employment is terminated. Your badge, please.
     보일: 터너 씨. 개리티 씨가 다른 경로로 처리하자고 조언했어요. 가도 좋아요. 당신은 해고예요. 출입증 줘요.
@@ -210,7 +210,7 @@
     빈스: 가자, 터너.
 
 066. VINCE: You know, I liked you. I still kind of like you. That's the annoying part.
-    빈스: 있잖아, 난 네가 좋았어. 지금도 좀 좋아. 그게 짜증 나는 부분이지.
+    빈스: 있잖아, 난 네가 좋았어. 지금도 좀 좋아. 그래서 더 짜증 나.
 
 067. DEZ: I liked you too, Vince. Thank you for back there.
     데즈: 저도 좋았어요, 빈스. 아까 고마웠어요.
@@ -222,7 +222,7 @@
     데즈: 그래서 좋았던 거예요.
 
 070. VINCE: Get out of here. And Turner? MP to MP. Whatever you've got, make sure it's true. Because they're going to come at you with everything.
-    빈스: 꺼져. 그리고 터너? 헌병 대 헌병으로. 뭘 갖고 있든, 사실인지 꼭 확인해. 저 사람들이 모든 걸 걸고 덤벼들 거니까.
+    빈스: 어서 가. 그리고 터너? 헌병 대 헌병으로. 뭘 갖고 있든, 사실인지 꼭 확인해. 저 사람들이 모든 걸 걸고 덤벼들 거니까.
 
 071. DEZ: It's true.
     데즈: 사실이에요.
@@ -258,7 +258,7 @@
     칼: 어디야?
 
 082. DEZ: Richmond, Indiana. A gas station by the interstate. I'm out. I'm clean. Nobody behind me. Where are you?
-    데즈: 인디애나주 리치먼드. 고속도로 옆 주유소. 나왔어. 깨끗해. 뒤에 아무도 없어. 넌 어디야?
+    데즈: 인디애나주 리치먼드. 고속도로 옆 주유소. 나왔어. 미행 없어. 뒤에 아무도 없어. 넌 어디야?
 
 083. CAL: On Route 49, about ten miles from Fenwick. Grace is with me. We were driving to the campus.
     칼: 49번 국도. 펜윅에서 16킬로미터쯤. 그레이스도 같이 있어. 캠퍼스로 가던 중이었어.
@@ -402,7 +402,7 @@
     일라이: 누가 나한테 연락하겠어? 난 드론 든 사람인데.
 
 130. CAL: They found Rosa's friend's taxes. They found Lily's debate tournament. They'll find whatever they think you're afraid of. Promise me.
-    칼: 로사 친구의 세금 문제를 찾아냈어. 릴리 토론 대회도 찾아냈고. 네가 두려워하는 게 뭐라고 생각하든 찾아낼 거야. 약속해.
+    칼: 로사 친구의 세금 문제를 찾아냈어. 릴리 토론 대회도 찾아냈고. 네가 뭘 두려워할 것 같은지 짐작되는 건 뭐든 찾아낼 거야. 약속해.
 
 131. ELI: Okay. I promise. Cal, is Dez really okay?
     일라이: 알았어. 약속할게. 칼, 데즈 진짜 괜찮아?
@@ -462,7 +462,7 @@
     데즈: 칼. 마리솔.
 
 150. CAL: I know. If they're coming at us by Wednesday, they're going after her by Monday. We have to be faster.
-    칼: 알아. 우리한테 수요일까지 덤빈다면, 그 사람한텐 월요일까지 갈 거야. 우리가 더 빨라야 해.
+    칼: 알아. 우리한테 수요일을 시한으로 걸었으면, 마리솔한텐 월요일 전에 손을 쓸 거야. 우리가 더 빨라야 해.
 
 ---
 
@@ -486,4 +486,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 베이스먼트의 일요일. 휘트모어, 그웬, 그리고 팀 전원이 기사 초안을 한 문장씩 검토한다. '혐의', '의혹', '그렇게 보인다'. 그리고 칼은 처음으로 헬릭스에 반론 요청 질문지를 보낸다.
+- 월요일 아침, 베이스먼트. 휘트모어, 그웬, 그리고 팀 전원이 기사 초안을 한 문장씩 검토한다. '혐의', '의혹', '그렇게 보인다'. 그리고 칼은 처음으로 헬릭스에 반론 요청 질문지를 보낸다.

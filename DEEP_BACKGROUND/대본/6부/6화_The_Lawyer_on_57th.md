@@ -57,7 +57,7 @@
     칼: 부끄러우세요?
 
 015. FELL: Sit anyway. Let's talk about your client. Hypothetically.
-    펠: 그래도 앉아요. 당신 의뢰인 얘기를 해 봅시다. 가정적으로.
+    펠: 그래도 앉아요. 당신 의뢰인 얘기를 해 봅시다. 어디까지나 가정으로.
 
 016. CAL: Before we talk, Mr. Fell, you should know I'm recording this conversation. New York allows it. I wanted you to hear it from me.
     칼: 얘기하기 전에요, 펠 변호사님, 이 대화를 녹음하고 있다는 걸 아셔야 해요. 뉴욕은 허용해요. 제 입으로 들으셨으면 해서요.
@@ -75,7 +75,7 @@
     칼: 그럼 왜 저랑 얘기하세요?
 
 021. FELL: Because you asked. Politely. Through my front door. In thirty years, no reporter has done that. They stand outside with cameras. You called Bridget and said "real estate records in Miami." I thought, here is a man I'd like to see.
-    펠: 당신이 물었으니까요. 정중하게. 정문으로요. 30년 동안 그렇게 한 기자는 없었어요. 다들 나에 대해 쓰죠. 카메라 들고 밖에 서 있고요. 당신은 브리짓한테 전화해서 "마이애미 부동산 기록"이라고 했어요. 그래서 생각했죠. 이 사람은 한번 보고 싶다.
+    펠: 당신이 물었으니까요. 정중하게. 정문으로요. 30년 동안 그렇게 한 기자는 없었어요. 다들 카메라 들고 밖에 서 있죠. 당신은 브리짓한테 전화해서 "마이애미 부동산 기록"이라고 했어요. 그래서 생각했죠. 이 사람은 한번 보고 싶다.
 
 022. CAL: Eli said you'd want to look at the person looking at you.
     칼: 일라이가 그러던데요. 당신을 보고 있는 사람을 보고 싶어 할 거라고요.
@@ -114,7 +114,7 @@
     펠: 부자 여자는 누구나 일주일에 편지 300통을 받아요. 천 통 받는 고객도 있어요. 그걸 읽으려고 수녀를 고용해야 했죠.
 
 034. CAL: So, hypothetically. My client wants an apartment near the museums. Without her name on the door.
-    칼: 그럼 가정적으로요. 제 의뢰인은 미술관 근처 아파트를 원해요. 문에 자기 이름 없이요.
+    칼: 그럼 가정해서요. 제 의뢰인은 미술관 근처 아파트를 원해요. 문에 자기 이름 없이요.
 
 035. FELL: Easy. A company buys it. She owns the company. Her name appears nowhere public. Every real estate lawyer in New York does that. It's legal. It's boring.
     펠: 쉬워요. 회사가 사요. 그분이 그 회사를 소유하고. 공개된 어디에도 그분 이름은 안 나와요. 뉴욕의 부동산 변호사라면 다 그렇게 해요. 합법이에요. 지루하고요.
@@ -147,10 +147,10 @@
     칼: 개츠비 읽는.
 
 045. FELL: An expression. They always read Gatsby. They think it's a warning. It's actually a love story.
-    펠: 표현이에요. 그 사람들은 늘 개츠비를 읽죠. 경고라고 생각해요. 사실은 사랑 이야기인데.
+    펠: 말이 그렇다는 거예요. 그 사람들은 늘 개츠비를 읽죠. 경고라고 생각해요. 사실은 사랑 이야기인데.
 
 046. CAL: Mr. Fell. Hypothetically. Is there a way for my client to buy property without even the bank knowing much?
-    칼: 펠 변호사님. 가정적으로요. 제 의뢰인이 은행조차 많이 알지 못하게 부동산을 살 방법이 있나요?
+    칼: 펠 변호사님. 가정해서요. 제 의뢰인이 은행조차 많이 알지 못하게 부동산을 살 방법이 있나요?
 
 047. FELL: Your client doesn't need that. Her money is boring. But some of my clients have money that isn't boring. Money that has traveled. Money that's tired of banks asking questions.
     펠: 당신 의뢰인한텐 필요 없어요. 그분 돈은 지루하니까. 하지만 내 고객 중엔 지루하지 않은 돈을 가진 사람들도 있어요. 여행을 한 돈. 은행이 질문하는 데 지친 돈.
@@ -171,7 +171,7 @@
     칼: 왜 ANCR이에요?
 
 053. FELL: I won't tell you how anything works, Mr. Brennan. I don't give free lessons. I'll tell you what my clients say. They say ANCR is a digital dollar that asks fewer questions than a bank. And that Keel Digital, which issues it, is very understanding.
-    펠: 어떻게 돌아가는지는 말 안 할 거예요, 브레넌 씨. 난 변호사예요. 공짜 수업은 안 해요. 내 고객들이 하는 말만 해 주죠. ANCR은 은행만큼 질문을 많이 하지 않는 디지털 달러래요. 그리고 그걸 발행하는 킬 디지털은 아주 이해심이 많대요.
+    펠: 어떻게 돌아가는지는 말 안 할 거예요, 브레넌 씨. 공짜 수업은 안 해요. 내 고객들이 하는 말만 해 주죠. ANCR은 은행만큼 질문을 많이 하지 않는 디지털 달러래요. 그리고 그걸 발행하는 킬 디지털은 아주 이해심이 많대요.
 
 054. CAL: "Very understanding."
     칼: "아주 이해심이 많다."
@@ -267,7 +267,7 @@
     칼: 우리 변호사는 그게 기사의 절반이라고 할 거예요. 나머지 절반은 합법적인 것 때문에 다친 사람들이고요.
 
 085. FELL: Mr. Brennan. One more thing. Off the record. As one old man to another.
-    펠: 브레넌 씨. 하나 더요. 비보도로. 늙은이 대 늙은이로.
+    펠: 브레넌 씨. 하나 더요. 비보도로. 늙은이끼리 하는 말로요.
 
 086. CAL: I'm forty-three.
     칼: 전 마흔셋이에요.
@@ -321,7 +321,7 @@
     데즈: 90퍼센트. 94 말고. 90. 난 앱이 아니야.
 
 103. CAL: Then it goes in my head. Not on the wall.
-    칼: 그럼 내 머릿속에 둬. 벽 말고.
+    칼: 그럼 내 머릿속에만 담아 둘게. 벽 말고.
 
 104. DEZ: Why not the wall?
     데즈: 왜 벽은 안 돼?
@@ -469,7 +469,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **Old things don't get searched.** — 오래된 건 아무도 안 뒤진다 (005)
-- **hypothetically** — 가정적으로 (015, 034)
+- **hypothetically** — 가정해서, 어디까지나 가정으로 (015, 034)
 - **So am I.** — 나도 그래요(나도 녹음 중) (017)
 - **Rich people are mostly pockets.** — 부자들은 대부분 주머니다 (019)
 - **privacy vs. secrecy** — 사생활 vs 비밀 (029–031)

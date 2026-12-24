@@ -78,7 +78,7 @@
     칼: 나 그렇게 희끗하지 않은데.
 
 022. ROSA: You're that gray, Cal.
-    로사: 그만큼 희끗해, 칼.
+    로사: 희끗한 거 맞아, 칼.
 
 023. ROSA: Dez. It's twelve thirty. Still there?
     로사: 데즈. 12시 반이야. 아직 있어?
@@ -111,7 +111,7 @@
     데즈: "그 여자 안 와. 그 사람한테 취재원이 안 나타났다고 전해."
 
 033. GRACE: "Tell him."
-    그레이스: "그 사람한테."
+    그레이스: "그 사람한테 전해."
 
 034. CAL: Tell who?
     칼: 누구한테?
@@ -180,61 +180,61 @@
     칼: 그래도 아직 증거는 아니야, 로사. 네가 원하는 종류는 아니지. 일라이가 전화하는 걸 본 사람은 없어.
 
 056. PRIYA: Rosa. Do you have a minute? Can we talk in the small room? With the door closed?
-    프리야: 로사. 잠깐 시간 돼요? 작은 방에서 얘기할 수 있어요? 문 닫고요?
+    프리야: 로사. 잠깐 시간 돼? 작은 방에서 얘기할 수 있을까? 문 닫고?
 
 057. ROSA: Of course.
     로사: 물론이지.
 
 058. PRIYA: I do the bills. You know that. Rent, insurance, the phone plan. Every month, I check every line, because Abigail's foundation wants receipts for everything.
-    프리야: 제가 청구서 처리하잖아요. 아시죠. 월세, 보험, 전화 요금제. 손 재단이 모든 영수증을 원해서 매달 한 줄 한 줄 다 확인해요.
+    프리야: 내가 청구서 처리하잖아. 알지? 월세, 보험, 전화 요금제. 손 재단이 모든 영수증을 원해서 매달 한 줄 한 줄 다 확인해.
 
 059. ROSA: I know. You're very good at it.
     로사: 알지. 아주 잘하고 있고.
 
 060. PRIYA: Our work phones are on one plan. It started at the Courier, and we moved it with us. Eli's phone is on it.
-    프리야: 업무용 폰은 다 한 요금제예요. 쿠리어 때 시작한 걸 그대로 가져왔어요. 일라이 폰도 거기 있어요.
+    프리야: 업무용 폰은 다 한 요금제야. 쿠리어 때 시작한 걸 그대로 가져왔어. 일라이 폰도 거기 있어.
 
 061. ROSA: Okay.
     로사: 그래.
 
 062. PRIYA: The foundation asked for the full history, back to January. So I printed it. All of it. And I found something I didn't understand. A country code. Three-five-seven.
-    프리야: 재단이 1월부터 전체 내역을 달래서 출력했어요. 전부요. 그런데 이해가 안 되는 게 하나 있었어요. 국가 번호요. 3-5-7.
+    프리야: 재단이 1월부터 전체 내역을 달래서 출력했어. 전부. 그런데 이해가 안 되는 게 하나 있었어. 국가 번호. 3-5-7.
 
 063. ROSA: Cyprus.
     로사: 키프로스.
 
 064. PRIYA: You knew that without looking.
-    프리야: 안 보고도 아시네요.
+    프리야: 안 보고도 아네.
 
 065. ROSA: I've been thinking about Cyprus a lot.
     로사: 요즘 키프로스 생각을 많이 해서.
 
 066. PRIYA: Eli's line. Calls to the same Cyprus number. Not many. Eleven since April. Short ones, mostly. Two minutes, three minutes. But one of them is long. Twenty-five minutes.
-    프리야: 일라이 회선이에요. 같은 키프로스 번호로 건 통화요. 많진 않아요. 4월부터 열한 통. 대부분 짧아요. 2분, 3분. 그런데 하나가 길어요. 25분이요.
+    프리야: 일라이 회선이야. 같은 키프로스 번호로 건 통화. 많진 않아. 4월부터 열한 통. 대부분 짧아. 2분, 3분. 그런데 하나가 길어. 25분.
 
 067. ROSA: When?
     로사: 언제?
 
 068. PRIYA: May twentieth. Late at night. Washington time, it was afternoon. In Dubai, it was the middle of the night. The night Cal ran from the hotel.
-    프리야: 5월 20일이요. 늦은 밤이요. 워싱턴 시간으론 오후였고, 두바이에선 한밤중이었어요. 칼이 호텔에서 도망친 밤이요.
+    프리야: 5월 20일. 늦은 밤. 워싱턴 시간으론 오후였고, 두바이에선 한밤중이었어. 칼이 호텔에서 도망친 밤.
 
 069. ROSA: Priya, sit down.
     로사: 프리야, 앉아.
 
 070. PRIYA: Rosa, what's going on with Eli?
-    프리야: 로사, 일라이한테 무슨 일이 있는 거예요?
+    프리야: 로사, 일라이한테 무슨 일이 있는 거야?
 
 071. ROSA: Do you trust me?
     로사: 날 믿어?
 
 072. PRIYA: You know I do.
-    프리야: 아시잖아요.
+    프리야: 알잖아.
 
 073. ROSA: Then I need you to come to my apartment tonight. Seven. Bring that printout. Don't tell anyone. Not Jordan. Not Eli. And please, act normal today.
     로사: 그럼 오늘 밤 우리 집에 와 줘. 7시. 그 출력물 갖고. 아무한테도 말하지 마. 조던한테도. 일라이한테도. 그리고 제발 오늘은 평소처럼 행동해.
 
 074. PRIYA: I'm a terrible actor.
-    프리야: 저 연기 진짜 못해요.
+    프리야: 나 연기 진짜 못해.
 
 075. ROSA: Then eat a lot. Nobody notices a person who's eating.
     로사: 그럼 많이 먹어. 먹고 있는 사람은 아무도 신경 안 써.
@@ -246,7 +246,7 @@
     칼: 안 나왔어.
 
 078. ELI: Oh. That's—I'm sorry. That's bad luck.
-    일라이: 아. 그거—안됐네. 운이 나빴다.
+    일라이: 아. 그거—안됐네. 운이 나빴네.
 
 079. CAL: Maybe she got scared. It happens.
     칼: 겁먹었나 보지. 그런 일 있어.
@@ -321,25 +321,25 @@
     로사: 와 줘서 고마워, 프리야. 앉아. 차?
 
 103. PRIYA: Is this everyone?
-    프리야: 이게 다예요?
+    프리야: 이게 다야?
 
 104. ROSA: Now it is. You're the fifth.
     로사: 이제 다야. 네가 다섯 번째야.
 
 105. PRIYA: Since when?
-    프리야: 언제부터요?
+    프리야: 언제부터?
 
 106. ROSA: Since August. The canary memos. I'm sorry I didn't tell you. You came to me on your own. That's why you're here.
     로사: 8월부터. 카나리아 메모. 말 안 해서 미안해. 네가 스스로 나한테 왔잖아. 그래서 여기 있는 거야.
 
 107. PRIYA: You thought I could be the leak.
-    프리야: 제가 유출자일 수도 있다고 생각하셨군요.
+    프리야: 내가 유출자일 수도 있다고 생각했구나.
 
 108. ROSA: I thought anyone could be. Except Cal and Dez. And Grace, after her arrest. I'm not proud of it.
     로사: 누구든 될 수 있다고 생각했어. 칼이랑 데즈 빼고. 그레이스는 체포 이후로 빼고. 자랑스럽진 않아.
 
 109. PRIYA: Okay. I'm hurt for about ten seconds. Then I'm useful. Where's the whiteboard?
-    프리야: 알았어요. 10초 동안만 서운할게요. 그다음엔 쓸모 있게요. 화이트보드 어디 있어요?
+    프리야: 알았어. 10초 동안만 서운해할게. 그다음엔 쓸모 있게 굴게. 화이트보드 어디 있어?
 
 110. ROSA: Paper. On the fridge. No whiteboards in this apartment.
     로사: 종이. 냉장고에. 이 집엔 화이트보드 없어.
@@ -363,19 +363,19 @@
     칼: 무고한 설명?
 
 117. PRIYA: Maybe Eli has a friend in Cyprus. Maybe a girlfriend. But then why that night? Why twenty-five minutes, at the exact moment Cal needed a plane ticket?
-    프리야: 키프로스에 친구가 있을 수도 있죠. 여자 친구일 수도 있고. 그런데 왜 하필 그날 밤이에요? 왜 칼이 비행기표가 필요했던 바로 그때 25분이에요?
+    프리야: 키프로스에 친구가 있을 수도 있지. 여자 친구일 수도 있고. 그런데 왜 하필 그날 밤이야? 왜 칼이 비행기표가 필요했던 바로 그때 25분이야?
 
 118. GRACE: Wait, can I ask something? Do we know what time Eli booked the flight that night?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그날 밤에 일라이가 몇 시에 비행기를 예약했는지 알아요?
 
 119. PRIYA: I do. The airline confirmation email came to our travel account. Twelve forty-one, Dubai time.
-    프리야: 알아요. 항공사 확인 메일이 우리 출장 계정으로 왔거든요. 두바이 시간으로 12시 41분이요.
+    프리야: 알아. 항공사 확인 메일이 우리 출장 계정으로 왔거든. 두바이 시간으로 12시 41분.
 
 120. CAL: And his text to me came at one twelve. With the wrong time. Eight ten instead of seven ten.
     칼: 그리고 나한테 온 문자는 1시 12분. 틀린 시간으로. 7시 10분이 아니라 8시 10분.
 
 121. PRIYA: The call started at twelve forty-six. It ended at one eleven.
-    프리야: 통화는 12시 46분에 시작했어요. 1시 11분에 끝났고요.
+    프리야: 통화는 12시 46분에 시작했어. 1시 11분에 끝났고.
 
 122. GRACE: He booked the flight. He called Cyprus. They talked for twenty-five minutes. Then he sent you a text with the wrong time.
     그레이스: 비행기를 예약했어요. 키프로스에 전화했어요. 25분 동안 통화했어요. 그러고 나서 칼한테 틀린 시간을 문자로 보냈어요.
@@ -393,10 +393,10 @@
     로사: 알아. 어쩌면 한마디 한마디가 다 진심이었을지도 몰라.
 
 127. GRACE: Then the phone he never brought to Nadia's lab. The admin accounts on every laptop. The two fourteen in the morning that Mrs. Oh never heard. The stairwell call. "I don't know the hotel yet. Josh."
-    그레이스: 그리고 나디아 연구소에 끝내 안 가져온 폰. 모든 노트북의 관리자 계정. 미세스 오가 듣지 못한 새벽 2시 14분. 계단 통화. "호텔은 아직 몰라. 조시."
+    그레이스: 그리고 나디아 연구소에 끝내 안 가져간 폰. 모든 노트북의 관리자 계정. 미세스 오가 듣지 못한 새벽 2시 14분. 계단 통화. "호텔은 아직 몰라. 조시."
 
 128. PRIYA: And New York. Only Eli knew.
-    프리야: 그리고 뉴욕. 일라이만 알았어요.
+    프리야: 그리고 뉴욕. 일라이만 알았어.
 
 129. ROSA: Is there an innocent explanation? For all of it, together?
     로사: 무고한 설명이 있어? 이 전부를, 한꺼번에?
@@ -405,7 +405,7 @@
     칼: 없어.
 
 131. PRIYA: No.
-    프리야: 없어요.
+    프리야: 없어.
 
 132. GRACE: No.
     그레이스: 없어요.
@@ -417,7 +417,7 @@
     로사: 그럼 일라이야. 이 부엌에서 한 번만 말할게. 그리고 다시는 이렇게 말하지 않을 거야. 일라이야.
 
 135. PRIYA: What happens now? Do we call the police?
-    프리야: 이제 어떻게 돼요? 경찰에 신고해요?
+    프리야: 이제 어떻게 돼? 경찰에 신고해?
 
 136. ROSA: First, I keep a promise. I told Gwen she would hear it first. Before anyone outside this room.
     로사: 먼저 약속을 지킬 거야. 그웬한테 제일 먼저 듣게 해 주겠다고 했어. 이 방 밖의 누구보다 먼저.

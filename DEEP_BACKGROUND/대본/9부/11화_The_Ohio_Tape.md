@@ -86,11 +86,11 @@
 024. GRACE: You look thinner.
     그레이스: 더 말랐어요.
 
-025. CAL: Everyone says that. Mrs. Oh says my face is long. Lily says my eyes are weird. Rosa says I'm round when I'm scared.
-    칼: 다들 그 말 해. 미세스 오는 내 얼굴이 길대. 릴리는 내 눈이 이상하대. 로사는 내가 무서우면 반올림한대.
+025. CAL: Everyone says that. Mrs. Oh says my face is long. Lily says my eyes are weird. Rosa says I get round when I'm scared.
+    칼: 다들 그 말 해. 미세스 오는 내 얼굴이 길대. 릴리는 내 눈이 이상하대. 로사는 내가 무서우면 동그래진대.
 
-026. GRACE: Rosa says round numbers. Not round face.
-    그레이스: 로사는 숫자를 반올림한다고 했죠. 얼굴이 아니라.
+026. GRACE: Rosa said you round numbers up. Not that you get round.
+    그레이스: 로사는 숫자를 올려 잡는다고 했죠. 동그래진다는 게 아니라.
 
 027. CAL: I'm in jail. Let me have my jokes.
     칼: 나 감옥에 있어. 농담 좀 하게 해 줘.
@@ -126,10 +126,10 @@
     로렌: 그웬. 밖이에요? 추운 목소리네요.
 
 038. GWEN: I'm on my porch swing. My cat is judging me. Go ahead, Lauren.
-    그웬: 현관 그네에 앉아 있어요. 고양이가 날 평가하고 있어요. 해 봐요, 로렌.
+    그웬: 현관 그네에 앉아 있어요. 고양이가 날 한심하게 쳐다보고 있어요. 말해 봐요, 로렌.
 
 039. LAUREN: I didn't tell you this. Something in the Vault matches a tape in your safe.
-    로렌: 내가 말 안 한 거예요. 볼트 안의 뭔가가 당신 금고 속 테이프랑 일치해요.
+    로렌: 이건 내가 말한 거 아니에요. 볼트 안의 뭔가가 당신 금고 속 테이프랑 일치해요.
 
 040. GWEN: Which tape?
     그웬: 어느 테이프요?
@@ -177,13 +177,13 @@
     그웬: 이거 소환장이에요, 로렌?
 
 055. LAUREN: No. It's a request. From me. You can say no. I won't make it a subpoena. If you say no, I'll find another way. Slower.
-    로렌: 아니요. 부탁이에요. 나한테서. 거절해도 돼요. 소환장으로 만들지 않을게요. 거절하면 다른 방법을 찾을게요. 더 느린.
+    로렌: 아니요. 부탁이에요. 나한테서. 거절해도 돼요. 소환장으로 만들지 않을게요. 거절하면 다른 방법을 찾을게요. 더 느리겠지만요.
 
 056. GWEN: Why not a subpoena? It'd be easier.
     그웬: 왜 소환장은 안 해요? 그게 쉬울 텐데.
 
 057. LAUREN: Because I watched a reporter go to jail for keeping a promise. I'm not going to put a second one in the cell next door. I'll ask. You decide.
-    로렌: 기자 하나가 약속을 지키느라 감옥 가는 걸 봤으니까요. 그 옆방에 두 번째를 넣진 않을 거예요. 부탁할게요. 당신들이 정해요.
+    로렌: 기자 하나가 약속을 지키느라 감옥 가는 걸 봤으니까요. 그 옆방에 기자를 또 넣진 않을 거예요. 부탁할게요. 당신들이 정해요.
 
 058. GWEN: Not me. The desk.
     그웬: 내가 아니라. 데스크가.
@@ -273,10 +273,10 @@
     그레이스: 보안관실은 빙판 가능성이라고 했어요. 사건은 종결된 적이 없어요.
 
 087. ALLISON: I know. I call them every March. They always say, "We're still looking." I stopped believing them in 2028.
-    앨리슨: 알아요. 매년 3월에 전화해요. 늘 "아직 보고 있어요"래요. 2028년부터 안 믿었어요.
+    앨리슨: 알아요. 매년 3월에 전화해요. 늘 "아직 조사 중이에요"래요. 2028년부터 안 믿었어요.
 
 088. GRACE: Ms. Dobbs. Before you decide anything, would you like to hear him? The March tape. He's on the record. He says his name. He talks about you.
-    그레이스: 돕스 씨. 뭘 정하시기 전에, 아버님 목소리 들어 보시겠어요? 3월 테이프요. 온 더 레코드예요. 자기 이름을 말해요. 당신 얘기도 하세요.
+    그레이스: 돕스 씨. 뭘 정하시기 전에, 아버님 목소리 들어 보시겠어요? 3월 테이프요. 온 더 레코드예요. 자기 이름을 말해요. 따님 얘기도 하세요.
 
 089. ALLISON: He talks about me?
     앨리슨: 내 얘기를 해요?
@@ -312,7 +312,7 @@
     그레이스: 죄송해요.
 
 100. ALLISON: Don't be. That's the best thing anyone's given me since the funeral. Grace. What did he say? On the first tape? When he asked to be recorded?
-    앨리슨: 그러지 마요. 장례식 이후로 누가 나한테 준 것 중에 제일 좋은 거예요. 그레이스. 아버지가 뭐라고 했어요? 첫 테이프에서? 녹음해 달라고 했을 때?
+    앨리슨: 미안해하지 마요. 장례식 이후로 누가 나한테 준 것 중에 제일 좋은 거예요. 그레이스. 아버지가 뭐라고 했어요? 첫 테이프에서? 녹음해 달라고 했을 때?
 
 101. GRACE: He said, "If something happens to me, I want there to be a record."
     그레이스: "나한테 무슨 일이 생기면 기록이 남았으면 좋겠어요"라고 하셨어요.
@@ -368,17 +368,17 @@
 118. MIKE: It's not crooked. The table is crooked.
     마이크: 안 비뚤어졌어. 탁자가 비뚤어진 거야.
 
-119. GRACE: We can see you. Tina. Mike. Hi. Merry late Christmas.
-    그레이스: 보여요. 티나. 마이크. 안녕하세요. 늦은 메리 크리스마스.
+119. GRACE: We can see you. Tina. Mike. Hi. Merry belated Christmas.
+    그레이스: 보여요. 티나. 마이크. 안녕하세요. 늦었지만 메리 크리스마스.
 
-120. TINA: Merry late Christmas, Grace. You look like Cal. When he was tired. In 2027. In my kitchen.
-    티나: 늦은 메리 크리스마스, 그레이스. 칼 같아 보여요. 피곤했을 때. 2027년에. 우리 부엌에서.
+120. TINA: Merry belated Christmas, Grace. You look like Cal. When he was tired. In 2027. In my kitchen.
+    티나: 늦었지만 메리 크리스마스, 그레이스. 칼 같아 보여요. 피곤했을 때. 2027년에. 우리 부엌에서.
 
 121. GRACE: Everyone keeps telling me that.
     그레이스: 다들 그 말 해요.
 
 122. MIKE: Grace. I got a call this morning. From the sheriff. Himself. Not a deputy. He said the FBI called him. He said, "Mike, we're reopening Ray's case. Formally. With federal help." He asked if I still had my photos. From the bridge.
-    마이크: 그레이스. 오늘 아침에 전화 받았어요. 보안관한테서. 직접. 부보안관 말고. FBI가 연락했대요. "마이크, 레이 사건 다시 열어. 공식적으로. 연방 지원 받아서"래요. 내가 아직 다리 사진 갖고 있냐고 물었어요.
+    마이크: 그레이스. 오늘 아침에 전화 받았어요. 보안관한테서. 직접. 부보안관 말고. FBI가 연락했대요. "마이크, 레이 사건 다시 연다. 공식적으로. 연방 지원 받아서"래요. 내가 아직 다리 사진 갖고 있냐고 물었어요.
 
 123. GRACE: Do you?
     그레이스: 갖고 계세요?
@@ -387,7 +387,7 @@
     마이크: 전부. 신발 상자에. 티나는 버리고 싶어 했어요. 내가 "누가 이유를 말하기 전까진 안 돼"라고 했죠.
 
 125. TINA: I wanted to throw them away because I looked at them every night. I'm not angry he kept them. I'm angry I needed him to.
-    티나: 버리고 싶었던 건 매일 밤 봤기 때문이에요. 이 사람이 간직한 게 화나는 게 아니에요. 그래야 했다는 게 화나요.
+    티나: 버리고 싶었던 건 매일 밤 봤기 때문이에요. 이 사람이 간직한 게 화나는 게 아니에요. 내가 그걸 필요로 했다는 게 화나요.
 
 126. GRACE: Tina. Allison heard her father's voice today. For the first time since he died.
     그레이스: 티나. 앨리슨이 오늘 아버지 목소리를 들었어요. 돌아가신 뒤로 처음.

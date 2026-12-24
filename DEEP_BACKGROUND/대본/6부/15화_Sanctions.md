@@ -8,7 +8,7 @@
 > - 등장인물: Cal, Grace, Rosa, Priya, Gwen, Jordan, Teo(전화), Clara(화상), Bernard(화상), Lauren, Noah(로렌의 아들, 12), Mrs. Oh, Mei(화상), Ana Petrou(화상), Katya(클라라의 취재원, 화상·음성 변조 없음)
 > - 난이도: B1–B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "sanctions", "freeze assets", "designate", "an ethics probe", "step down", "a distraction", "Project Lantern", "a machine that writes like a million people"
-> - 복선/연결: 재무 지갑 3번이 214개로 쪼개짐 → 킬이 동결 · 재무부가 케스트럴 해운 등 7개사 제재, 펜트하우스 71 동결 · 웨이크필드 킬 자문 사임, 상원 위원회와 재무부 감찰관 조사 · 프레스턴 휴직 · 회사 B는 아직 회사 B · 렌스키 전 비서 카탸: "He's paying for something called Lantern." · 아나의 닉스 뉴스레터 · ★7부 Black Box로
+> - 복선/연결: 재무 지갑 3번이 214개로 쪼개짐 → 킬이 동결 · 재무부가 케스트럴 마리타임 등 7개사 제재, 펜트하우스 71 동결 · 웨이크필드 킬 자문 사임, 상원 위원회와 재무부 감찰관 조사 · 프레스턴 휴직 · 회사 B는 아직 회사 B · 렌스키 전 비서 카탸: "He's paying for something called Lantern." · 아나의 닉스 뉴스레터 · ★7부 Black Box로
 
 ---
 
@@ -42,7 +42,7 @@
     칼: 노력해 본다고 전해 줘요.
 
 010. TEO: She says, "Don't try. Do it."
-    테오: "노력하지 말고. 해."래요.
+    테오: "노력하지 말고 그냥 해."래요.
 
 011. ROSA: Okay. One week. Let's put everything on the wall. Not guesses. What happened. Priya, start with Saturday morning.
     로사: 좋아. 일주일. 전부 벽에 붙여. 짐작 말고. 일어난 일만. 프리야, 토요일 아침부터.
@@ -66,13 +66,13 @@
     로사: 토요일, 런던.
 
 018. CLARA: The Anchor. Saturday. I sat in the corner from noon until six with a very bad pie. Nobody came. Nobody asked for Bernard.
-    클라라: 디 앵커. 토요일. 정오부터 6시까지 아주 맛없는 파이 하나 놓고 구석에 앉아 있었어요. 아무도 안 왔어요. 아무도 버나드를 찾지 않았고요.
+    클라라: 앵커. 토요일. 정오부터 6시까지 아주 맛없는 파이 하나 놓고 구석에 앉아 있었어요. 아무도 안 왔어요. 아무도 버나드를 찾지 않았고요.
 
 019. CAL: Nobody at all?
     칼: 정말 아무도요?
 
 020. CLARA: The landlord told me something afterward. At about two, a car parked outside. Dark. Expensive. A man sat inside for twenty minutes. He didn't come in. Then he drove away.
-    클라라: 나중에 펍 주인이 뭘 말해 줬어요. 2시쯤 차 한 대가 밖에 섰대요. 어둡고. 비싼 차. 남자가 20분 동안 안에 앉아 있었대요. 안 들어왔어요. 그러고는 떠났고요.
+    클라라: 나중에 펍 주인이 뭘 말해 줬어요. 2시쯤 차 한 대가 밖에 섰대요. 어두운 색에. 비싼 차. 남자가 20분 동안 안에 앉아 있었대요. 안 들어왔어요. 그러고는 떠났고요.
 
 021. GRACE: Did he see the man's face?
     그레이스: 남자 얼굴 봤대요?
@@ -93,13 +93,13 @@
     그레이스: 버나드! 똑바로 됐어요?
 
 027. BERNARD: Almost. My granddaughter says it's still a little crooked. I told her that's how she'll know it's mine.
-    버나드: 거의요. 손녀가 아직 조금 비뚤어졌대요. 그래야 그게 내 거라는 걸 알 수 있다고 말해 줬어요.
+    버나드: 거의요. 손녀가 아직 조금 비뚤어졌대요. 그래야 내가 고친 줄 알아볼 거라고 말해 줬어요.
 
 028. ROSA: Wednesday. Treasury.
     로사: 수요일. 재무부.
 
 029. GWEN: Public. The Treasury Department's sanctions office designated seven companies. Kestrel Maritime is first on the list. Four of the Cyprus companies behind Penthouse Seventy-One are on it too.
-    그웬: 공개. 재무부 제재 담당 부서가 회사 일곱 곳을 지정했어요. 케스트럴 해운이 명단 첫 번째예요. 펜트하우스 71 뒤에 있는 키프로스 회사 중 네 곳도 있고요.
+    그웬: 공개. 재무부 제재 담당 부서가 회사 일곱 곳을 지정했어요. 케스트럴 마리타임이 명단 첫 번째예요. 펜트하우스 71 뒤에 있는 키프로스 회사 중 네 곳도 있고요.
 
 030. GRACE: Wait, can I ask something? What does "designated" mean?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "지정했다"는 게 무슨 뜻이에요?
@@ -252,7 +252,7 @@
     노아: 로스 아저씨가 커브볼 가르쳐 줬어요. 아저씨가 나쁜 사람이어도 그게 여전히 좋은 커브볼이에요?
 
 080. MRS. OH: A curveball is a curveball. You keep the curveball. You don't keep the man.
-    미세스 오: 커브볼은 커브볼이야. 커브볼은 가져. 사람은 안 가져도 돼.
+    미세스 오: 커브볼은 커브볼이야. 커브볼은 간직하고. 그 사람은 잊어.
 
 081. NOAH: Okay.
     노아: 알겠어요.
@@ -267,7 +267,7 @@
     칼: 어때요?
 
 085. LAUREN: Bad. Better than last week. The Bureau has looked at every case I touched. They found that Ross read my phone for two years. When I wasn't looking. Every text. Including Gwen's.
-    로렌: 안 좋아요. 지난주보단 나아요. 국이 내가 손댄 사건을 전부 봤어요. 로스가 2년 동안 내 폰을 봤대요. 내가 안 볼 때요. 문자 하나하나. 그웬 것까지.
+    로렌: 안 좋아요. 지난주보단 나아요. FBI가 내가 손댄 사건을 전부 봤어요. 로스가 2년 동안 내 폰을 봤대요. 내가 안 볼 때요. 문자 하나하나. 그웬 것까지.
 
 086. CAL: So it wasn't only what you told him.
     칼: 그러니까 당신이 말한 것만이 아니었군요.
@@ -276,10 +276,10 @@
     로렌: 내가 말 안 한 것까지 전부였어요. 그게 더 나쁘기도 하고 더 낫기도 해요. 생각했던 것만큼 내가 내준 건 아니었어요. 그 사람이 내가 아는 것보다 더 가져갔고요.
 
 088. CAL: I'm sorry.
-    칼: 유감이에요.
+    칼: 마음이 안 좋네요.
 
 089. LAUREN: Don't be. I have one more thing that I'm not telling you.
-    로렌: 그러지 마요. 말 안 할 게 하나 더 있어요.
+    로렌: 그러지 마요. 당신한테 말하지 않는 게 하나 더 있어요.
 
 090. CAL: You didn't tell me that.
     칼: 당신은 그 말 안 했어요.
@@ -420,7 +420,7 @@
     카탸: "빅터"라고 불렀어요. 더는 몰라요. 빅터가 그러겠다고 한 것만 알아요.
 
 136. GWEN: Katya. We'll write nothing tonight. Nothing from this call goes anywhere without a second source. Do you understand?
-    그웬: 카탸. 오늘 밤엔 아무것도 안 써요. 이 통화에서 나온 건 두 번째 출처 없이 어디에도 안 나가요. 이해했어요?
+    그웬: 카탸. 오늘 밤엔 아무것도 안 써요. 이 통화에서 나온 건 두 번째 취재원 없이 어디에도 안 나가요. 이해했어요?
 
 137. KATYA: Clara told me. "Two sources, or it didn't happen." She says it more than she says hello.
     카탸: 클라라가 말해 줬어요. "취재원 둘, 아니면 없던 일." 인사보다 그 말을 더 많이 해요.
@@ -478,7 +478,7 @@
 - **open a review / an ethics probe** — 검토를 시작하다 / 윤리 조사 (043, 044)
 - **take a leave of absence** — 휴직하다 (047)
 - **Lawyers become polite when they're afraid of a jury.** — 변호사는 배심원이 두려울 때 정중해진다 (051)
-- **You keep the curveball. You don't keep the man.** — 커브볼은 갖고, 사람은 안 가져도 된다 (080)
+- **You keep the curveball. You don't keep the man.** — 커브볼은 간직하고, 사람은 잊어라 (080)
 - **That's worse and better at the same time.** — 더 나쁘기도 하고 더 낫기도 하다 (087)
 - **Welcome to the club.** — 클럽에 온 걸 환영한다 (103)
 - **a machine that writes like a million people** — 백만 명처럼 글을 쓰는 기계 (109, 114, 133)

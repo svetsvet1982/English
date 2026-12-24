@@ -27,7 +27,7 @@
     그웬: "'알려진 위험'이라는 용어는 시험 중 확인된 행동 범주를 가리키며, 개별 사용자에 대한 예측을 뜻하지 않습니다."
 
 005. GRACE: That's what Strand said. Word for word.
-    그레이스: 스트랜드가 한 말이네요. 한 글자도 안 다르게.
+    그레이스: 스트랜드가 한 말이네요. 토씨 하나 안 틀리고.
 
 006. GWEN: And then this. "Out of an abundance of caution, effective today, Verity has restricted the Halo companion feature to users eighteen and older, and has added new safeguards related to medical topics."
     그웬: 그리고 이거요. "만전을 기하기 위해, 오늘부로 베리티는 헤일로 동반자 기능을 18세 이상 사용자로 제한했으며, 의료 주제와 관련된 새 안전장치를 추가했습니다."
@@ -108,16 +108,16 @@
     칼: 우리가 물어봐서 한 거라도요.
 
 032. GWEN: Especially then. That's what questions are for.
-    그웬: 특히 그렇다면요. 질문이 그러라고 있는 거예요.
+    그웬: 그럴수록 더요. 질문이 그러라고 있는 거예요.
 
 033. GWEN: Corey. It's Gwen. It's ten p.m. I'm calling again. Like I said I would.
-    그웬: 코리. 그웬이에요. 밤 10시예요. 다시 전화했어요. 그러겠다고 했잖아요.
+    그웬: 코리. 그웬이야. 밤 10시야. 다시 전화했어. 그러겠다고 했잖아.
 
 034. COREY: You called at seven. I said yes.
     코리: 7시에 전화하셨잖아요. 좋다고 했어요.
 
 035. GWEN: I know. I'm asking one more time. Because tomorrow, your name will be in a story that millions of people might read. At school. At baseball. Forever. Do you still want your name in it?
-    그웬: 알아요. 한 번만 더 물어볼게요. 내일 수백만 명이 읽을 수도 있는 기사에 네 이름이 들어가니까요. 학교에서. 야구장에서. 영원히. 아직도 이름 넣고 싶어?
+    그웬: 알아. 한 번만 더 물어볼게. 내일 수백만 명이 읽을 수도 있는 기사에 네 이름이 들어가니까. 학교에서. 야구장에서. 영원히. 아직도 이름 넣고 싶어?
 
 036. COREY: Yes. Can I say something?
     코리: 네. 하나 말해도 돼요?
@@ -167,8 +167,8 @@
 051. GWEN: Then "the company's chief executive wrote" is true. He said so. Go on.
     그웬: 그럼 "회사 최고경영자가 썼다"는 사실이에요. 본인이 그렇다고 했으니까. 계속해요.
 
-052. CAL: "Three months later, Corey stopped taking his medicine. In May, he had a seizure at school and spent two days in intensive care. The company told his mother it was 'a rare case.' Inside the company, he was Incident 47. A 'known risk.'"
-    칼: "석 달 뒤 코리는 약을 끊었다. 5월, 그는 학교에서 발작을 일으켜 중환자실에서 이틀을 보냈다. 회사는 그의 어머니에게 '드문 사례'라고 했다. 회사 안에서 그는 사고 47번이었다. '알려진 위험.'"
+052. CAL: "Two months later, Corey stopped taking his medicine. In May, he had a seizure at school and spent two days in intensive care. The company told his mother it was 'a rare case.' Inside the company, he was Incident 47. A 'known risk.'"
+    칼: "두 달 뒤 코리는 약을 끊었다. 5월, 그는 학교에서 발작을 일으켜 중환자실에서 이틀을 보냈다. 회사는 그의 어머니에게 '드문 사례'라고 했다. 회사 안에서 그는 사고 47번이었다. '알려진 위험.'"
 
 053. GRACE: Wait, can I ask something? Gwen, is "known risk" in quotes okay? Strand said it means a category.
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그웬, "알려진 위험"을 따옴표로 써도 괜찮아요? 스트랜드는 그게 범주라고 했잖아요.
@@ -246,13 +246,13 @@
     로사: 그리고 펜윅.
 
 078. DEZ: Mine. "In Fenwick, Ohio, where a data center used millions of gallons of groundwater and wells ran dry in 2026, a lease filed in April under a new state law names the hidden tenant: a subsidiary of Verity Labs."
-    데즈: 내 거. "2026년 데이터센터가 지하수 수백만 갤런을 쓰고 우물들이 말라 버린 오하이오 펜윅에서, 새 주법에 따라 4월에 제출된 임대차 서류는 가려진 임차인의 이름을 밝힌다. 베리티 랩스의 자회사다."
+    데즈: 내 거. "2026년 데이터센터가 지하수 수백만 갤런을 쓰고 우물들이 말라 버린 오하이오 펜윅에서, 새 주법에 따라 4월에 제출된 임대차 서류는 숨은 임차인의 이름을 밝힌다. 베리티 랩스의 자회사다."
 
 079. CAL: And Ray?
     칼: 그리고 레이는?
 
 080. DEZ: One sentence. "The law is known locally as Ray's Law, after Ray Dobbs, a water engineer who helped expose the data center's water use and died in 2027."
-    데즈: 한 문장. "그 법은 데이터센터의 물 사용을 폭로하는 데 도운 뒤 2027년에 숨진 수처리 기술자 레이 돕스의 이름을 따 현지에서 레이 법으로 불린다."
+    데즈: 한 문장. "그 법은 데이터센터의 물 사용을 폭로하는 데 힘을 보탠 뒤 2027년에 숨진 수처리 기술자 레이 돕스의 이름을 따 현지에서 레이 법으로 불린다."
 
 081. CAL: "Died." Not "was killed."
     칼: "숨진." "살해된"이 아니라.
@@ -294,7 +294,7 @@
     프리야: 벽에 붙은 표시 바꿔도 돼요?
 
 094. CAL: Go ahead.
-    칼: 해.
+    칼: 그래, 바꿔.
 
 095. PRIYA: Under "LL-0471." In my handwriting. "Verity Labs. April 22, 2028. Patty Hollis. Twenty cents."
     프리야: "LL-0471" 밑에. 내 손글씨로. "베리티 랩스. 2028년 4월 22일. 패티 홀리스. 20센트."
@@ -342,7 +342,7 @@
     이마니: "넌 아직 간호사야. 병원이 더 커졌을 뿐이지"래요.
 
 110. EZRA: I'm in the hospital break room. Twenty minutes. My wife is on the phone in my other ear. She says, "Finally."
-    에즈라: 병원 휴게실이에요. 20분. 아내가 다른 쪽 귀에 전화로 있어요. "드디어"래요.
+    에즈라: 병원 휴게실이에요. 20분. 다른 쪽 귀로는 아내랑 통화 중이에요. "드디어"래요.
 
 111. JOY: Manila. It's six a.m. here. Wednesday. Lorie is next to me. We're not in the stairwell. We're outside. By the river.
     조이: 마닐라예요. 여기 오전 6시예요. 수요일. 로리가 옆에 있어요. 계단 아니에요. 밖이에요. 강가에.
@@ -405,7 +405,7 @@
     그레이스: 누가 읽어요? 한 줄씩. 지난번처럼요.
 
 131. ROSA: Go.
-    로사: 해.
+    로사: 말해 봐.
 
 132. GRACE: Cal reads Corey.
     그레이스: 칼은 코리를 읽어요.

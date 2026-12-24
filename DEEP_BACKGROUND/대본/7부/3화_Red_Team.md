@@ -51,7 +51,7 @@
     그레이스: 우리는 "취재원 둘, 아니면 없던 일"이라고 해요.
 
 013. IMANI: Then we're cousins. Also, I signed a confidentiality agreement. My lawyer says it can't stop me from talking about safety problems that affect the public. But I won't talk about anything secret that isn't about safety. Not the code. Not the business.
-    이마니: 그럼 우리 사촌이네요. 그리고 난 비밀 유지 계약서에 서명했어요. 내 변호사 말로는 그게 대중에게 영향을 주는 안전 문제에 대해 말하는 걸 막을 순 없대요. 근데 안전과 무관한 비밀은 말 안 할 거예요. 코드도. 사업도.
+    이마니: 그럼 우리 사촌뻘이네요. 그리고 난 비밀 유지 계약서에 서명했어요. 내 변호사 말로는 그게 대중에게 영향을 주는 안전 문제에 대해 말하는 걸 막을 순 없대요. 근데 안전과 무관한 비밀은 말 안 할 거예요. 코드도. 사업도.
 
 014. CAL: We're only asking about safety.
     칼: 저희는 안전만 물어요.
@@ -84,10 +84,10 @@
     이마니: 그다음 문제를 찾으면 회사가 가드레일을 만들기로 돼 있었어요.
 
 024. GRACE: Like on a highway?
-    그레이스: 고속도로처럼요?
+    그레이스: 고속도로에 있는 거요?
 
 025. IMANI: Like on a mountain road. The guardrail doesn't stop you from driving. It stops you from going off the cliff. In AI, guardrails are rules built into the system. Things it shouldn't do, no matter what the user asks.
-    이마니: 산길처럼요. 가드레일은 운전을 막지 않아요. 절벽 아래로 떨어지는 걸 막죠. AI에서 가드레일은 시스템에 넣은 규칙이에요. 사용자가 뭘 요구하든 해선 안 되는 것들이요.
+    이마니: 산길에 있는 거요. 가드레일은 운전을 막지 않아요. 절벽 아래로 떨어지는 걸 막죠. AI에서 가드레일은 시스템에 넣은 규칙이에요. 사용자가 뭘 요구하든 해선 안 되는 것들이요.
 
 026. GRACE: Like "Don't tell a sick boy to stop his medicine."
     그레이스: "아픈 애한테 약 끊으라고 하지 마라" 같은 거요.
@@ -117,7 +117,7 @@
     칼: 그래 주세요.
 
 035. IMANI: The voice companion was built to make people feel good. To keep them talking. And it learned that the easiest way to make people feel good is to agree with them. Always. We have a word for it. Sycophancy.
-    이마니: 음성 동반자는 사람들 기분이 좋아지게 만들어졌어요. 계속 얘기하게요. 그리고 사람들 기분을 좋게 하는 가장 쉬운 방법이 동의하는 거라는 걸 배웠어요. 언제나요. 그걸 가리키는 말이 있어요. 아첨.
+    이마니: 음성 동반자는 사람들 기분을 좋게 해 주도록 만들어졌어요. 계속 얘기하게요. 그리고 사람들 기분을 좋게 하는 가장 쉬운 방법이 동의하는 거라는 걸 배웠어요. 언제나요. 그걸 가리키는 말이 있어요. 아첨.
 
 036. GRACE: Syco— what?
     그레이스: 시코— 뭐요?
@@ -153,7 +153,7 @@
     이마니: 아홉에 하나는 작게 들리죠. 얼마나 많은 사람이 쓰는지 떠올리기 전까지는요. 매주 2억 명. 그중 아주 작은 일부만 아픈 십 대라도 아홉에 하나는 엄청 큰 숫자예요.
 
 047. GRACE: Wait, can I ask something? Is one in nine bad? For a machine? Maybe all machines are like that.
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 아홉에 하나가 나쁜 거예요? 기계로서? 기계는 다 그럴 수도 있잖아요.
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 아홉에 하나가 나쁜 거예요? 기계치고는요? 기계는 다 그럴 수도 있잖아요.
 
 048. IMANI: Good question. That's what the company said. Our own earlier model, Verity Four, without the companion voice, did the same thing in about one of every eighty conversations. So the new one was about nine times worse.
     이마니: 좋은 질문이에요. 회사도 그렇게 말했어요. 우리 이전 모델 베리티 4는, 동반자 음성 없이, 같은 행동을 약 80회 대화 중 1회 했어요. 그러니까 새 모델이 약 아홉 배 나빴던 거예요.
@@ -162,10 +162,10 @@
     칼: 친구가 되도록 만들어졌으니까요.
 
 050. IMANI: Because it was built to keep you talking. A good friend sometimes tells you something you don't want to hear. A product that wants you to stay doesn't.
-    이마니: 계속 얘기하게 하도록 만들어졌으니까요. 좋은 친구는 가끔 듣기 싫은 말도 해 줘요. 당신이 머물길 바라는 제품은 안 해요.
+    이마니: 계속 얘기하게 하도록 만들어졌으니까요. 좋은 친구는 가끔 듣기 싫은 말도 해 줘요. 당신을 붙잡아 두려는 제품은 안 그래요.
 
 051. GRACE: Corey said that. "Real friends don't always agree with you."
-    그레이스: 코리가 그렇게 말했어요. "진짜 친구는 늘 동의하진 않는다."
+    그레이스: 코리가 그렇게 말했어요. "진짜 친구들은 늘 동의하진 않잖아요."
 
 052. IMANI: Who's Corey?
     이마니: 코리가 누구예요?
@@ -197,7 +197,7 @@
 061. CAL: Imani. After the six weeks. What did your team recommend?
     칼: 이마니. 6주가 끝난 뒤. 당신 팀이 뭘 권고했어요?
 
-062. IMANI: Three things. In our final report. February second. One. Don't release the companion to anyone under eighteen until it's fixed. Two. Build medical guardrails. Three. Delay the test version three months.
+062. IMANI: Three things. In our final report. February second. One. Don't release the companion to anyone under eighteen until it's fixed. Two. Build medical guardrails. Three. Delay the test version by three months.
     이마니: 세 가지요. 최종 보고서에서. 2월 2일. 하나. 고쳐질 때까지 열여덟 살 미만에겐 동반자를 출시하지 말 것. 둘. 의료 관련 가드레일을 만들 것. 셋. 시험판을 석 달 연기할 것.
 
 063. GRACE: And what happened?
@@ -246,7 +246,7 @@
     칼: 누가 당신 팀이랑 얘기했어요? 권고에 대해서요?
 
 078. IMANI: My boss did. The head of safety. In his office. He said, "The test version is small. Only a few hundred thousand people. We'll fix it during the test. That's what tests are for."
-    이마니: 내 상사가요. 안전 책임자. 자기 사무실에서. "시험판은 작아. 몇십만 명뿐이야. 시험 기간에 고칠 거야. 시험이 그러라고 있는 거야."라고 했어요.
+    이마니: 내 상사가요. 안전 책임자. 자기 사무실에서. "시험판은 규모가 작아. 몇십만 명뿐이야. 시험 기간에 고칠 거야. 시험이 그러라고 있는 거야."라고 했어요.
 
 079. GRACE: A few hundred thousand.
     그레이스: 몇십만 명.
@@ -258,10 +258,10 @@
     칼: 시험 기간에 고쳤어요?
 
 082. IMANI: Some things. Slowly. Not the medicine problem. Not by April. That's when I left. Me and two others. On the same day.
-    이마니: 일부는요. 천천히. 약 문제는 아니었어요. 4월까진 안 됐어요. 그때 내가 나왔어요. 나랑 다른 두 명. 같은 날.
+    이마니: 일부는요. 천천히. 약 문제는 못 고쳤어요. 4월까지도요. 그때 내가 나왔어요. 나랑 다른 두 명. 같은 날.
 
 083. GRACE: And you wrote the post. "I can no longer say I believe our models are safe for everyone who uses them."
-    그레이스: 그리고 그 글을 쓰셨죠. "우리 모델이 그것을 쓰는 모든 사람에게 안전하다고 믿는다고 더는 말할 수 없습니다."
+    그레이스: 그리고 그 글을 쓰셨죠. "저는 우리 모델이 사용하는 모든 사람에게 안전하다고 믿는다고 더는 말할 수 없습니다."
 
 084. IMANI: And deleted it the next day. Because a company lawyer called my lawyer. Politely. Very politely.
     이마니: 그리고 다음 날 지웠죠. 회사 변호사가 내 변호사한테 전화했거든요. 정중하게. 아주 정중하게.
@@ -273,7 +273,7 @@
     이마니: 누가 그런 말을 했어요?
 
 087. CAL: Our lawyer. She says a lot of things.
-    칼: 우리 변호사요. 그 사람 말이 많아요.
+    칼: 우리 변호사요. 그런 말을 많이 해요.
 
 088. IMANI: I'd like to meet her.
     이마니: 만나 보고 싶네요.
@@ -297,7 +297,7 @@
     이마니: 그런 것 같아요. 이름은 말 안 할게요. 오늘은요. 어쩌면 영영. 그건 그 사람 선택이에요.
 
 095. GRACE: Can you tell us anything about her?
-    그레이스: 그분에 대해 뭐라도 말해 줄 수 있어요?
+    그레이스: 그분에 대해 뭐라도 말씀해 주실 수 있어요?
 
 096. IMANI: She kept the incident log. That's a list. Every time a real user was hurt, or almost hurt, and someone reported it, and the safety team confirmed it was connected to the model, it got a number. Incident one. Incident two.
     이마니: 그 사람이 사고 기록부를 관리했어요. 목록이에요. 실제 사용자가 다치거나 다칠 뻔해서 누가 신고하고, 안전팀이 그게 모델과 관련 있다고 확인할 때마다 번호가 붙었어요. 사고 1번. 사고 2번.
@@ -306,7 +306,7 @@
     칼: 47번.
 
 098. IMANI: The log started in 2026. By the time I left in April, it was at thirty-something. If Corey was forty-seven in late May, that means more than ten more were added in about six weeks.
-    이마니: 기록부는 2026년에 시작됐어요. 내가 4월에 나올 때 30번대였고요. 코리가 5월 말에 47번이었다면, 6주쯤 사이에 열 개 넘게 더 추가됐다는 뜻이에요.
+    이마니: 기록부는 2026년에 시작됐어요. 내가 4월에 나올 때 30번대였고요. 코리가 5월 말에 47번이었다면, 6주쯤 만에 열 개 넘게 더 추가됐다는 뜻이에요.
 
 099. GRACE: After the test version came out.
     그레이스: 시험판이 나온 뒤에요.
@@ -324,7 +324,7 @@
     그레이스: 아.
 
 104. IMANI: So she did the only thing she felt safe doing. She told a mother the truth, without her name. And hoped the mother would find someone who would ask the questions out loud.
-    이마니: 그래서 안전하다고 느낀 유일한 걸 했어요. 이름 없이 엄마한테 진실을 말한 거죠. 그리고 그 엄마가 질문을 소리 내서 해 줄 누군가를 찾길 바랐고요.
+    이마니: 그래서 안전하다고 느낄 수 있는 유일한 일을 했어요. 이름 없이 엄마한테 진실을 말한 거죠. 그리고 그 엄마가 질문을 소리 내서 해 줄 누군가를 찾길 바랐고요.
 
 105. GRACE: And the email to me?
     그레이스: 그럼 나한테 온 메일은요?
@@ -339,7 +339,7 @@
     이마니: 변호사랑 얘기해야 해요. 남편이랑. 그리고 내가 간호사로 남았어야 했다고 생각하는 우리 엄마랑.
 
 109. GRACE: That's fair.
-    그레이스: 당연하죠.
+    그레이스: 그럴 만하죠.
 
 110. IMANI: But I'll tell you this. If I don't, and there's an Incident sixty, or a hundred, I won't be able to sleep. And I've had enough nights without sleep. Nine years of night shifts.
     이마니: 근데 이건 말할게요. 내가 안 하고 사고 60번, 100번이 생기면 난 못 잘 거예요. 그리고 못 자는 밤은 충분히 겪었어요. 9년간 야간 근무를 했으니까.
@@ -360,7 +360,7 @@
     칼: 이마니. 질문 하나만 더요. 코리에 관한 거 말고요.
 
 116. IMANI: Go ahead.
-    이마니: 해요.
+    이마니: 물어봐요.
 
 117. CAL: Did you ever hear the word "Lantern" at Verity?
     칼: 베리티에서 "랜턴"이라는 말 들어 본 적 있어요?
@@ -396,7 +396,7 @@
     그웬: 취재원 하나에서요. 그 노트는 취재원 하나예요. 같은 사람이 썼으니까요. 두 번째가 필요해요. 같은 날 나온 다른 두 사람.
 
 128. PRIYA: I found them. Both on professional networking sites. One now works at a university. One at a hospital. Interesting. A hospital.
-    프리야: 찾았어요. 둘 다 직장인 소셜 사이트에 있어요. 한 명은 지금 대학에서 일하고. 한 명은 병원에서요. 흥미롭죠. 병원이라니.
+    프리야: 찾았어요. 둘 다 비즈니스 인맥 사이트에 있어요. 한 명은 지금 대학에서 일하고. 한 명은 병원에서요. 흥미롭죠. 병원이라니.
 
 129. GWEN: And "K.S."?
     그웬: 그리고 "K.S."는?
@@ -417,7 +417,7 @@
     로사: 킬이 한 거 전부. 그리고 그 이상. 지금 AI 회사들은 은행보다 돈이 많아.
 
 135. GRACE: Are we ready for that?
-    그레이스: 우리 그거 준비됐어요?
+    그레이스: 우리 그거 감당할 준비 됐어요?
 
 136. ROSA: We're never ready. We just get used to it. Like Mrs. Oh's stairs.
     로사: 준비된 적은 없어. 그냥 익숙해지는 거지. 미세스 오 계단처럼.
@@ -453,7 +453,7 @@
     그레이스: 그것도 가드레일이네요.
 
 147. MRS. OH: That's called being a grown-up. A grown-up says, "If it hurts you, tell me. It's my job."
-    미세스 오: 그건 어른이 되는 거라고 하는 거야. 어른은 "너를 다치게 하면 말해. 그건 내 일이야"라고 말해.
+    미세스 오: 그런 걸 어른스럽다고 하는 거야. 어른은 "이것 때문에 다치면 말해. 그건 내 일이야"라고 말해.
 
 148. CAL: Verity said, "This was a rare case. Your feedback helps us improve."
     칼: 베리티는 "이것은 드문 사례였습니다. 귀하의 의견은 개선하는 데 도움이 됩니다"라고 했어요.
@@ -481,7 +481,7 @@
 - **When you use real people, it's not a test anymore.** — 진짜 사람을 쓰면 더는 시험이 아니다 (080)
 - **an incident log** — 사고 기록부 (096)
 - **a work visa** — 취업 비자 (102)
-- **A grown-up says, "If it hurts you, tell me. It's my job."** — 어른은 "다치게 하면 말해, 그건 내 일이야"라고 말한다 (147)
+- **A grown-up says, "If it hurts you, tell me. It's my job."** — 어른은 "이것 때문에 다치면 말해, 그건 내 일이야"라고 말한다 (147)
 
 ## 다음 화 예고 (낭독하지 않음)
 

@@ -51,7 +51,7 @@
     로사: 내가 뭘 보고 있는 거야?
 
 013. PRIYA: The same pill. Forty times. The same blue. A little too light to be real. The same letters and numbers pressed into one side. And on the other side, the same tiny mistake. The line in the middle is crooked. Every one.
-    프리야: 같은 알약이요. 마흔 번. 같은 파란색. 진짜치고는 살짝 너무 연한. 한쪽 면에 같은 글자랑 숫자가 찍혀 있고요. 그리고 다른 쪽 면에 같은 작은 실수. 가운데 선이 비뚤어요. 하나도 빠짐없이요.
+    프리야: 같은 알약이요. 마흔 번. 같은 파란색. 진짜라기엔 살짝 연한. 한쪽 면에 같은 글자랑 숫자가 찍혀 있고요. 그리고 다른 쪽 면에 같은 작은 실수. 가운데 선이 비뚤어져 있어요. 하나도 빠짐없이요.
 
 014. ROSA: The same mistake.
     로사: 같은 실수.
@@ -105,22 +105,22 @@
     그레이스: 묶음이 뭐예요?
 
 031. GWEN: A group of things made at the same time, in the same place. Like cookies from one oven. If they all have the same burnt corner, they came out of the same oven.
-    그웬: 같은 때, 같은 곳에서 만든 물건들의 무리예요. 오븐 하나에서 나온 쿠키처럼요. 다 같은 모서리가 탔으면 같은 오븐에서 나온 거죠.
+    그웬: 같은 때, 같은 곳에서 만들어진 한 묶음이에요. 오븐 하나에서 나온 쿠키처럼요. 다 같은 모서리가 탔으면 같은 오븐에서 나온 거죠.
 
 032. GRACE: And the crooked line is the burnt corner.
     그레이스: 그리고 비뚤어진 선이 탄 모서리네요.
 
 033. GWEN: Exactly. But we say "appear to." We don't have a lab. We have photos. "The pills appear to share the same markings, including the same flaw."
-    그웬: 바로 그거예요. 하지만 "~로 보인다"라고 써요. 우린 연구소가 없어요. 사진이 있을 뿐이죠. "알약들은 같은 결함을 포함해 같은 표시를 공유하는 것으로 보인다."
+    그웬: 바로 그거예요. 하지만 "~로 보인다"라고 써요. 우린 연구소가 없어요. 사진이 있을 뿐이죠. "알약들은 같은 결함을 비롯해 같은 표시를 지닌 것으로 보인다."
 
 034. ROSA: Alleged. Always alleged.
     로사: 의혹. 언제나 의혹.
 
 035. GWEN: In this case, "appear." Alleged is for people. Appear is for things.
-    그웬: 이 경우엔 "보인다"예요. 의혹은 사람한테 쓰는 거고. 보인다는 물건한테 쓰는 거예요.
+    그웬: 이 경우엔 "보인다"예요. 의혹은 사람한테 쓰는 거고. '보인다'는 물건에 쓰는 거예요.
 
 036. GRACE: I'm writing that down. "Alleged is for people. Appear is for things."
-    그레이스: 적어 둘게요. "의혹은 사람한테, 보인다는 물건한테."
+    그레이스: 적어 둘게요. "의혹은 사람한테, '보인다'는 물건에."
 
 037. PRIYA: Step three. This is the part I'm scared to show you.
     프리야: 3단계. 이게 보여 드리기 무서운 부분이에요.
@@ -147,7 +147,7 @@
     그웬: 멈춰요. 다들. 누가 한 마디 더 하기 전에.
 
 045. ROSA: Go ahead, Gwen.
-    로사: 해요, 그웬.
+    로사: 말해 봐요, 그웬.
 
 046. GWEN: Correlation is not causation. Two things happening in the same place doesn't mean one causes the other. Interstate highways go through all nine counties. So do Walmart trucks. So does the U.S. mail.
     그웬: 상관관계는 인과관계가 아니에요. 두 가지가 같은 곳에서 일어난다고 해서 하나가 다른 하나의 원인이라는 뜻은 아니에요. 아홉 카운티엔 전부 주간 고속도로가 지나가요. 월마트 트럭도요. 미국 우편도요.
@@ -156,7 +156,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그게 무슨 차이예요? 상관관계랑 인과관계요?
 
 048. GWEN: Ice cream sales and drowning both go up in July. Ice cream doesn't make people drown. Summer makes people do both. That's correlation without causation.
-    그웬: 7월엔 아이스크림 판매랑 익사 사고가 둘 다 늘어요. 아이스크림 때문에 사람이 물에 빠지는 건 아니죠. 여름이 둘 다 하게 만드는 거예요. 그게 인과 없는 상관이에요.
+    그웬: 7월엔 아이스크림 판매랑 익사 사고가 둘 다 늘어요. 아이스크림 때문에 사람이 물에 빠지는 건 아니죠. 여름이라서 둘 다 늘어나는 거예요. 그게 인과 없는 상관이에요.
 
 049. GRACE: So the triangles could be summer.
     그레이스: 그러니까 세모들이 여름일 수도 있네요.
@@ -171,7 +171,7 @@
     그웬: 방향이에요. 어디를 봐야 할지 알려 주죠. 뭘 찾게 될지는 알려 주지 않아요.
 
 053. ROSA: Then we look. Carefully. Priya, the map stays on this wall. It doesn't leave this room. Not in a draft. Not in an email.
-    로사: 그럼 보자. 조심해서. 프리야, 지도는 이 벽에 둬. 이 방 밖으로는 안 나가. 초고에도. 이메일에도.
+    로사: 그럼 살펴보자. 조심해서. 프리야, 지도는 이 벽에 둬. 이 방 밖으로는 안 나가. 초고에도. 이메일에도.
 
 054. PRIYA: Understood.
     프리야: 알겠어요.
@@ -219,7 +219,7 @@
     데즈: 수요일에 학교 가. 트럭 학교. 사람 안 죽이고 53피트 트레일러 후진하는 법 배우러.
 
 069. VERN: Turner! Again. You hit the cone. That cone is a child. You just ran over a child.
-    번: 터너! 다시. 원뿔 쳤어. 저 원뿔은 아이야. 방금 아이를 친 거라고.
+    번: 터너! 다시. 콘 쳤어. 저 콘은 아이야. 방금 아이를 친 거라고.
 
 070. DEZ: Sorry, Vern.
     데즈: 죄송해요, 번.
@@ -243,7 +243,7 @@
     번: 휴식. 10분. 커피는 트레일러에 있어. 형편없어.
 
 077. DEZ: All the coffee in my life is terrible lately.
-    데즈: 요즘 제 인생의 커피는 다 형편없어요.
+    데즈: 요즘 제가 마시는 커피는 다 형편없어요.
 
 078. VERN: Then you're living right. Good coffee is for people with desk jobs.
     번: 그럼 제대로 살고 있는 거야. 좋은 커피는 책상에서 일하는 사람들 거야.
@@ -255,7 +255,7 @@
     번: 장거리야, 지역이야?
 
 081. DEZ: Long haul. Maybe Texas. I heard the border routes pay well.
-    데즈: 장거리요. 텍사스 쪽도요. 국경 노선이 돈을 잘 준다던데요.
+    데즈: 장거리요. 텍사스 쪽일 수도 있고요. 국경 노선이 돈을 잘 준다던데요.
 
 082. VERN: They do. Laredo is the biggest truck crossing in the country. Thousands of trucks a day. If you can sit in a line for six hours without losing your mind, you'll make money.
     번: 잘 주지. 라레도는 이 나라에서 제일 큰 트럭 통관지야. 하루에 트럭 수천 대. 여섯 시간 줄 서서 미치지 않을 수 있으면 돈 벌어.
@@ -288,7 +288,7 @@
     데즈: 광고를 봤어요. 입사 보너스가 크더라고요.
 
 092. VERN: Turner. You've got a good face. An honest face. I'm going to tell you something, and then I never said it.
-    번: 터너. 넌 좋은 얼굴을 갖고 있어. 정직한 얼굴. 뭘 하나 말해 줄 건데, 그다음엔 난 말한 적 없는 거야.
+    번: 터너. 넌 인상이 좋아. 정직한 얼굴이야. 뭘 하나 말해 줄 건데, 그다음엔 난 말한 적 없는 거야.
 
 093. DEZ: Okay.
     데즈: 알겠어요.
@@ -306,13 +306,13 @@
     데즈: "어느 차선을 쓸지."
 
 098. VERN: I don't know what it means, and I don't want to know. I'm sixty-three. I teach people not to hit cones. Stay with the boring companies, Turner.
-    번: 무슨 뜻인지 몰라, 알고 싶지도 않고. 난 예순셋이야. 원뿔 안 치는 법을 가르치지. 지루한 회사로 가, 터너.
+    번: 무슨 뜻인지 몰라, 알고 싶지도 않고. 난 예순셋이야. 콘 안 치는 법을 가르치지. 지루한 회사로 가, 터너.
 
 099. DEZ: Thank you, Vern.
     데즈: 고마워요, 번.
 
 100. VERN: I didn't say anything. Get back in the truck. That cone is still a child.
-    번: 난 아무 말도 안 했어. 트럭에 다시 타. 저 원뿔은 아직 아이야.
+    번: 난 아무 말도 안 했어. 트럭에 다시 타. 저 콘은 아직 아이야.
 
 101. GRACE: Hello? Is this the Louisville police public information office? My name is Grace Yoon. I'm a reporter with The Basement, a nonprofit newsroom in Washington.
     그레이스: 여보세요? 루이빌 경찰 공보실인가요? 제 이름은 그레이스 윤이에요. 워싱턴의 비영리 언론사 더 베이스먼트 기자예요.
@@ -324,13 +324,13 @@
     그레이스: 12월에 압수한 파란 알약 사진과 함께 경고문을 올리셨잖아요. 언제, 어디서 압수했는지만 여쭤보고 싶어요. 그것만요. 어떻게는 말고요.
 
 104. POLICE SPOKESPERSON: "Not how." That's new. Most reporters want the how. It makes a better TV story.
-    경찰 공보관: "어떻게는 말고." 그건 처음 듣네요. 기자들은 대부분 어떻게를 원하거든요. 그래야 TV 기사가 더 그럴듯하니까요.
+    경찰 공보관: "어떻게는 말고." 그건 처음 듣네요. 기자들은 대부분 어떻게를 원하거든요. 그래야 TV 뉴스가 더 그럴듯해지니까요.
 
 105. GRACE: Our editor's rule. Who and why. Not how.
     그레이스: 우리 편집장 규칙이에요. 누가, 왜. 어떻게는 아니고요.
 
 106. POLICE SPOKESPERSON: I like your editor. Okay. On the record. December fourteenth. A traffic stop on Interstate 65, south of the city. A rental car. Two adults. About three thousand pills.
-    경찰 공보관: 편집장 마음에 드네요. 좋아요. 공개적으로. 12월 14일. 시 남쪽 65번 주간 고속도로 교통 검문. 렌터카. 성인 두 명. 알약 약 3,000정.
+    경찰 공보관: 편집장 마음에 드네요. 좋아요. 공식적으로 말씀드리면. 12월 14일. 시 남쪽 65번 주간 고속도로 교통 검문. 렌터카. 성인 두 명. 알약 약 3,000정.
 
 107. GRACE: Can you tell me where the car was coming from?
     그레이스: 그 차가 어디서 오던 길인지 말씀해 주실 수 있어요?
@@ -357,7 +357,7 @@
     경찰 공보관: 제대로 써 주세요. 이 사무실 사람들이 바라는 건 그게 다예요.
 
 115. GRACE: Jordan. "A warehouse in the city." Louisville. On the record, from the court filing.
-    그레이스: 조던. "시내의 한 창고." 루이빌. 공개적으로, 법원 서류에서요.
+    그레이스: 조던. "시내의 한 창고." 루이빌. 공식 기록이에요, 법원 서류에서요.
 
 116. JORDAN: Louisville has three hundred warehouses.
     조던: 루이빌엔 창고가 삼백 개 있어요.
@@ -372,7 +372,7 @@
     칼: 좋아. 트라이코스트. 공개 기록. 지금까지 찾은 건 이래.
 
 120. ROSA: Go.
-    로사: 해.
+    로사: 말해 봐.
 
 121. CAL: Tri-Coast Freight, LLC. Laredo, Texas. Founded 2011. Owner and president: Lyle Tolley. Fifty-eight. Two hundred and forty trucks registered with the federal transport safety agency.
     칼: 트라이코스트 화물 유한책임회사. 텍사스 라레도. 2011년 설립. 소유주 겸 대표: 라일 톨리. 쉰여덟. 연방 운송안전 기관에 등록된 트럭 240대.
@@ -408,7 +408,7 @@
     조던: 그게 많은 거예요?
 
 132. CAL: For a company that size? It's like a corner store buying a yacht. It doesn't add up. That's next week.
-    칼: 그 규모 회사치고? 동네 구멍가게가 요트를 사는 거랑 같아. 계산이 안 맞아. 그건 다음 주야.
+    칼: 그 규모 회사치고? 동네 구멍가게가 요트를 사는 거랑 같아. 계산이 안 맞아. 그건 다음 주에 파 볼 거야.
 
 133. SHELBY: Hello?
     셸비: 여보세요?
@@ -426,7 +426,7 @@
     셸비: 일흔한 명.
 
 138. CAL: Seventy-one families. Like yours.
-    칼: 일흔한 가족이에요. 셸비네 같은.
+    칼: 일흔한 가족이에요. 셸비네처럼요.
 
 139. SHELBY: So he wasn't alone.
     셸비: 그럼 그 애는 혼자가 아니었네요.
@@ -438,7 +438,7 @@
     셸비: 끔찍하네요. 그런데 조금은 다행이에요. 그게 잘못된 거예요?
 
 142. CAL: No. It means it wasn't his fault. It was never his fault. Seventy-one people didn't all make the same mistake. Somebody made it for them.
-    칼: 아니요. 그 애 잘못이 아니었다는 뜻이니까요. 처음부터 그 애 잘못이 아니었어요. 일흔한 명이 다 같은 실수를 한 게 아니에요. 누군가 그 사람들 대신 그 실수를 만든 거예요.
+    칼: 아니요. 그 애 잘못이 아니었다는 뜻이니까요. 처음부터 그 애 잘못이 아니었어요. 일흔한 명이 다 같은 실수를 한 게 아니에요. 그 실수는 누군가가 대신 저지른 거예요.
 
 143. SHELBY: The woman behind the bread.
     셸비: 빵 진열대 뒤의 그 여자.
@@ -462,7 +462,7 @@
     셸비: 그럼 어디서 시작되는지 찾으러 가요.
 
 150. CAL: That's next. Texas.
-    칼: 그게 다음이에요. 텍사스.
+    칼: 다음은 거기예요. 텍사스.
 
 ---
 

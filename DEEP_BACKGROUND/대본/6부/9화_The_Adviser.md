@@ -24,7 +24,7 @@
     그레이스: 이 이야기에 나오는 개들은 다 우리에 대해 의견이 있네요.
 
 004. SABINE: Dogs are good judges. Let me say first what I am and what I'm not. I was a lawyer at the Treasury Department for nine years. I was on the team that drafted the stablecoin rules. I left in 2027. I'm not angry. I'm tired.
-    사빈: 내가 뭔지, 뭐가 아닌지 먼저 말할게요. 난 재무부 변호사로 9년 일했어요. 스테이블코인 규칙 초안을 쓴 팀에 있었고요. 2027년에 나왔어요. 화난 게 아니에요. 지친 거예요.
+    사빈: 개는 사람을 잘 봐요. 내가 뭔지, 뭐가 아닌지 먼저 말할게요. 난 재무부 변호사로 9년 일했어요. 스테이블코인 규칙 초안을 쓴 팀에 있었고요. 2027년에 나왔어요. 화난 게 아니에요. 지친 거예요.
 
 005. CAL: Tired of what?
     칼: 뭐에 지치셨어요?
@@ -57,7 +57,7 @@
     그레이스: 회피가 뭐예요?
 
 015. SABINE: To recuse yourself means to step away from a decision because you have a personal interest in it. A judge whose brother is on trial should recuse himself. Trent wrote that he would step away from anything involving Keel Digital.
-    사빈: 자신을 회피시킨다는 건 개인적인 이해관계가 있어서 어떤 결정에서 물러난다는 뜻이에요. 형제가 재판받는 판사는 회피해야 하죠. 트렌트는 킬 디지털과 관련된 모든 일에서 물러나겠다고 썼어요.
+    사빈: 스스로 회피한다는 건 개인적인 이해관계가 있어서 어떤 결정에서 물러난다는 뜻이에요. 형제가 재판받는 판사는 회피해야 하죠. 트렌트는 킬 디지털과 관련된 모든 일에서 물러나겠다고 썼어요.
 
 016. CAL: Why Keel?
     칼: 왜 킬이에요?
@@ -126,7 +126,7 @@
     사빈: 그럼 프리야한테 전해 줘요. 덕분에 한 달 동안 잠 못 잤다고.
 
 038. GWEN: Let me hold it. Printed September eleventh, 2025. Seven names in the "To" line. Sabine's is fifth. Trent Wakefield in the "From" line. The subject: "Section four, audit threshold."
-    그웬: 들어 볼게요. 2025년 9월 11일 출력. "받는 사람"에 이름 일곱 개. 사빈이 다섯 번째. "보낸 사람"에 트렌트 웨이크필드. 제목: "4절, 감사 기준선."
+    그웬: 이리 줘 봐요. 2025년 9월 11일 출력. "받는 사람"에 이름 일곱 개. 사빈이 다섯 번째. "보낸 사람"에 트렌트 웨이크필드. 제목: "4절, 감사 기준선."
 
 039. ROSA: Is it real?
     로사: 진짜야?
@@ -204,7 +204,7 @@
     그레이스: 할머니가 그 근처 사세요.
 
 064. WAKEFIELD: Then she has strong legs. Okay, Cal. Ask me anything. I'm an open book.
-    웨이크필드: 그럼 다리가 튼튼하시겠네요. 자, 칼. 뭐든 물어봐요. 난 펼친 책이에요.
+    웨이크필드: 그럼 다리가 튼튼하시겠네요. 자, 칼. 뭐든 물어봐요. 난 숨길 게 하나도 없는 사람이에요.
 
 065. CAL: You were the senior adviser on digital assets at Treasury. You helped draft the stablecoin rules. Now your company advises Keel Digital. Some people call that a revolving door.
     칼: 재무부에서 디지털 자산 선임 자문관이셨죠. 스테이블코인 규칙 초안 작성을 도우셨고요. 지금 당신 회사는 킬 디지털에 자문하고요. 그걸 회전문이라고 부르는 사람들이 있어요.
@@ -222,7 +222,7 @@
     칼: 그럼 안에 계실 때 정직하셨어요?
 
 070. WAKEFIELD: Completely. In June 2025, I recused myself from anything involving Keel. Completely. I have the paperwork. A friend from college was working there. I didn't want even the appearance of a problem.
-    웨이크필드: 완전히요. 2025년 6월에 킬과 관련된 모든 일에서 나 자신을 회피시켰어요. 완전히요. 서류도 있어요. 대학 친구가 거기서 일하고 있었거든요. 문제처럼 보이는 것조차 원하지 않았어요.
+    웨이크필드: 완전히요. 2025년 6월에 킬과 관련된 모든 일에서 스스로 회피했어요. 완전히요. 서류도 있어요. 대학 친구가 거기서 일하고 있었거든요. 문제처럼 보이는 것조차 원하지 않았어요.
 
 071. CAL: Who was the friend?
     칼: 그 친구가 누구였어요?
@@ -285,7 +285,7 @@
     칼: 당신 이메일인가요?
 
 091. WAKEFIELD: It looks like my email. Anyone can make a document look like anything.
-    웨이크필드: 내 이메일처럼 보이네요. 누구든 문서를 뭐처럼이든 보이게 만들 수 있어요.
+    웨이크필드: 내 이메일처럼 보이네요. 문서야 누구든 어떻게든 꾸밀 수 있죠.
 
 092. CAL: Two people on that list have confirmed it to us. Separately. One on the record.
     칼: 그 명단에 있는 두 사람이 저희에게 확인해 줬어요. 따로따로요. 한 명은 실명으로.
@@ -363,10 +363,10 @@
     칼: 누가 이득을 보나? 감사 없이 다른 사람들의 신뢰 30억 달러를 들고 있는 회사 하나. 그리고 그중 41퍼센트가 캘러웨이 트러스트에.
 
 117. GRACE: "I don't ask, so I don't know." Fell's circle.
-    그레이스: "묻지 않으니 모른다." 펠의 동그라미요.
+    그레이스: "묻지 않으니 모른다." 펠이 말한 그 원이요.
 
 118. CAL: The most comfortable circle in America. Wakefield drew it with a pen. On page two hundred and twelve.
-    칼: 미국에서 제일 편한 동그라미. 웨이크필드는 그걸 펜으로 그렸고. 212쪽에.
+    칼: 미국에서 제일 편안한 원. 웨이크필드는 그걸 펜으로 그렸고. 212쪽에.
 
 119. ROSA: "I don't recall writing that." On tape?
     로사: "그걸 쓴 기억이 없다." 녹음에?
@@ -411,7 +411,7 @@
     그웬: 공개. 뉴욕. 그리고 로사, 한 문장 더. "웨이크필드 씨는 이메일을 쓴 기억이 없으며 변호사와 상의 중이라고 말했다." 그 문단의 마지막 말은 그 사람 거예요.
 
 133. ROSA: Fair.
-    로사: 공정하네.
+    로사: 합당하네.
 
 134. GRACE: Mei is calling. Speaker?
     그레이스: 메이 전화예요. 스피커로 할까요?
@@ -429,7 +429,7 @@
     그레이스: 메이, 우리 여기 있어요.
 
 139. MEI: I want to meet. In person. Not on the phone. I want to see your faces. I want to sit at a table and eat something and not whisper. Can you come to Miami?
-    메이: 만나고 싶어요. 직접요. 전화 말고요. 얼굴을 보고 싶어요. 테이블에 앉아서 뭘 먹으면서 속삭이지 않고 싶어요. 마이애미로 와 줄 수 있어요?
+    메이: 만나고 싶어요. 직접요. 전화 말고요. 얼굴을 보고 싶어요. 테이블에 앉아서 뭘 먹으면서 속삭이지 않고 얘기하고 싶어요. 마이애미로 와 줄 수 있어요?
 
 140. CAL: We can come. When?
     칼: 갈 수 있어요. 언제요?
@@ -453,7 +453,7 @@
     칼: 그리고 로렌한테만.
 
 147. GWEN: Only Lauren. I'll say it again, Cal. Need to know. And if anything strange happens on Saturday, we'll know the door has more than one key.
-    그웬: 로렌한테만. 다시 말할게요, 칼. 알아야 할 필요. 그리고 토요일에 이상한 일이 생기면, 그 문 열쇠가 하나 이상이라는 걸 알게 되겠죠.
+    그웬: 로렌한테만. 다시 말할게요, 칼. 알아야 할 사람만. 그리고 토요일에 이상한 일이 생기면, 그 문 열쇠가 하나 이상이라는 걸 알게 되겠죠.
 
 148. CAL: I don't want to find out that way.
     칼: 그런 식으로 알게 되고 싶진 않아.

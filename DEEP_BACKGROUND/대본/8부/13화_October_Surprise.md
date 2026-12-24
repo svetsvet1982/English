@@ -30,7 +30,7 @@
     그레이스: 그럼 뭘 해야 할지 말해 줘요.
 
 006. ROSA: No.
-    로사: 안 돼.
+    로사: 싫어.
 
 007. GRACE: Rosa.
     그레이스: 로사.
@@ -54,7 +54,7 @@
     그레이스: 다르게 정하셨을 거예요?
 
 014. ROSA: I'm not telling you. That's the point.
-    로사: 안 말해 줄 거야. 그게 요점이야.
+    로사: 말 안 해 줄 거야. 그게 핵심이야.
 
 015. NURSE: Ms. Delgado. They're taking you for the second procedure tomorrow morning. Seven a.m. No phone after midnight.
     간호사: 델가도 씨. 내일 아침 두 번째 시술 하러 모시고 갈 거예요. 오전 7시. 자정 이후엔 폰 금지예요.
@@ -77,8 +77,8 @@
 021. GRACE: Abigail. Please. Sit. Mrs. Oh, this is Abigail Thorne.
     그레이스: 애비게일. 앉으세요. 미세스 오, 이쪽은 애비게일 손이에요.
 
-022. MRS. OH: The funder. I know. Sit. On the folding table. Coffee? Barley tea?
-    미세스 오: 후원자. 알아. 앉아. 접이식 탁자에. 커피? 보리차?
+022. MRS. OH: The funder. I know. Sit. At the folding table. Coffee? Barley tea?
+    미세스 오: 후원자. 알아. 앉아. 접이식 탁자 앞에. 커피? 보리차?
 
 023. ABIGAIL: Barley tea. I've read about your barley tea.
     애비게일: 보리차요. 보리차 얘기 읽었어요.
@@ -105,7 +105,7 @@
     그웬: 애비게일. 그레이스가 답하기 전에. 베이스먼트 변호사로서, 그리고 친구로서 여기 있는 거예요. 방금 뭘 하신 건지 아시잖아요.
 
 031. ABIGAIL: I know. I asked a newsroom I fund to change the timing of a story. That's on the wrong side of the firewall.
-    애비게일: 알아요. 내가 후원하는 언론사한테 기사 시점을 바꿔 달라고 했어요. 그건 방화벽의 반대편이죠.
+    애비게일: 알아요. 내가 후원하는 언론사한테 기사 시점을 바꿔 달라고 했어요. 그건 방화벽을 넘어선 일이죠.
 
 032. GWEN: Then why?
     그웬: 그럼 왜요?
@@ -120,7 +120,7 @@
     애비게일: 거절해야 한다고요. 그리고 그레이스가 거절했다고 내가 이사회에 말할 거라고요. 그리고 그 거절을 변호할 거라고요. 서면으로.
 
 036. GRACE: You came here to ask me to wait. And to tell me to say no.
-    그레이스: 기다려 달라고 부탁하러 와서. 거절하라고 말하는 거네요.
+    그레이스: 기다려 달라고 부탁하러 와서는, 거절하라고 말하는 거네요.
 
 037. ABIGAIL: Both. Like Mei's mother. Proud and worried.
     애비게일: 둘 다요. 메이 어머니처럼. 자랑스럽고 걱정되고.
@@ -156,10 +156,10 @@
     애비게일: 월터! 뱉어!
 
 048. MRS. OH: It's from machine seven. Machine seven never eats socks. Your dog is worse than machine seven.
-    미세스 오: 7번 기계에서 나온 거야. 7번 기계는 절대 양말 안 먹는데. 네 개가 7번 기계보다 나빠.
+    미세스 오: 7번 기계에서 나온 거야. 7번 기계는 절대 양말 안 먹는데. 그 개가 7번 기계보다 더하네.
 
 049. GRACE: Okay. Everyone. Phones in the box. I'm going to do what Rosa said. Write down the questions a reader would ask. And answer them. Out loud. You tell me if I'm lying to myself.
-    그레이스: 좋아요. 다들. 폰은 상자에. 로사가 한 대로 할게요. 독자가 할 질문들을 적고. 답할 거예요. 소리 내서. 내가 나한테 거짓말하고 있으면 말해 줘요.
+    그레이스: 좋아요. 다들. 폰은 상자에. 로사가 한 대로 할게요. 독자가 할 질문들을 적고. 답할 거예요. 소리 내서. 제가 저 자신을 속이고 있으면 말해 줘요.
 
 050. CAL: Go.
     칼: 해.
@@ -174,7 +174,7 @@
     그레이스: 질문 둘. 중요한가? 우리가 말 안 해 주면 독자가 화를 낼까?
 
 054. PRIYA: Thirty thousand voters were put on a list that says they're not citizens. Zero of two hundred were. Some got postcards saying voting is a crime. If they don't know they can vote, they won't.
-    프리야: 유권자 3만 명이 시민권자가 아니라는 명단에 올랐어요. 200명 중 0명이 그랬어요. 일부는 투표가 범죄라는 엽서를 받았고요. 투표할 수 있다는 걸 모르면 안 할 거예요.
+    프리야: 유권자 3만 명이 시민권자가 아니라는 명단에 올랐어요. 표본 200명 중엔 비시민권자가 한 명도 없었고요. 일부는 투표가 범죄라는 엽서를 받았고요. 투표할 수 있다는 걸 모르면 안 할 거예요.
 
 055. GRACE: Question three. Does waiting hurt anyone?
     그레이스: 질문 셋. 기다리면 누가 다치나?
@@ -204,7 +204,7 @@
     그레이스: 네. 그거요.
 
 064. JORDAN: We'd publish. Today. And we'd be right to.
-    조던: 낼 거예요. 오늘. 그리고 그게 맞고요.
+    조던: 낼 거예요. 오늘. 그리고 그게 옳고요.
 
 065. DEZ: And I'd volunteer for Abernathy for four days. And eat bad pizza.
     데즈: 그리고 난 애버내시 캠프에서 나흘 자원봉사하겠지. 그리고 맛없는 피자 먹고.
@@ -261,12 +261,12 @@
     그웬: 로사라도 그렇게 말했을 거예요.
 
 083. GRACE: Don't. I need to sound like me.
-    그레이스: 그러지 마요. 나처럼 말해야 해요.
+    그레이스: 그러지 마요. 저답게 말해야 해요.
 
 084. GWEN: You do. That's the strange part.
     그웬: 그러고 있어요. 그게 이상한 부분이고요.
 
-085. JORDAN: Six p.m. Phone call. Someone from the Corwin campaign. They said hold. Not Brooke.
+085. JORDAN: Six p.m. Phone call. Someone from the Corwin campaign. They said to hold. Not Brooke.
     조던: 오후 6시. 전화. 코윈 캠프 쪽이에요. 기다리래요. 브룩 말고.
 
 086. GRACE: Who?
@@ -288,7 +288,7 @@
     코윈: 직접 답하고 싶어요. 토킹 포인트 말고. 그래도 돼요?
 
 092. GRACE: It's your right.
-    그레이스: 그건 당신 권리예요.
+    그레이스: 그건 코윈 씨 권리예요.
 
 093. CORWIN: I didn't know. About any of it. The list. The postcards. Garrett sending numbers to anyone. I'm not saying that to protect myself. I'm saying it because it's true. And I know you'll check.
     코윈: 몰랐어요. 그중 아무것도요. 명단. 엽서. 개럿이 누구한테 숫자를 보낸 거. 나 자신을 보호하려고 하는 말이 아니에요. 사실이라서 하는 말이에요. 그리고 당신들이 확인할 거라는 거 알아요.
@@ -351,7 +351,7 @@
     그레이스: 감사합니다, 코윈 씨.
 
 113. CORWIN: Don't thank me. You'll still publish a story that hurts me two days before the election.
-    코윈: 고마워하지 마요. 그래도 선거 이틀 전에 날 아프게 할 기사를 낼 거잖아요.
+    코윈: 고마워하지 마요. 그래도 선거 이틀 전에 나한테 타격이 될 기사를 낼 거잖아요.
 
 114. GRACE: We'll publish what's true. Including what you just said. Every word.
     그레이스: 사실을 낼 거예요. 방금 하신 말씀까지. 한 마디도 빼지 않고.
@@ -384,7 +384,7 @@
     데즈: 밤 10시. 답변. 커먼웰스 선거 무결성 프로젝트: "우리 명단은 선거 무결성을 지키려는 선의의 노력입니다. 우리 방법을 고수합니다." 변호사: "논평하지 않겠습니다." 리지라인: 무응답. 포럼: 무응답.
 
 124. JORDAN: Corwin's speech in Altoona. I watched live. He said, "I fired a man today who I trusted. Because he did something in my name I'd never allow." And then, "To whoever is paying for those TV ads: I don't want them. Stop."
-    조던: 앨투나의 코윈 연설. 생중계로 봤어요. "오늘 내가 믿던 사람을 해고했습니다. 내가 절대 허락하지 않을 일을 내 이름으로 했기 때문입니다." 그리고 "그 TV 광고에 돈 대는 누구든: 원하지 않습니다. 멈추십시오."
+    조던: 앨투나의 코윈 연설. 생중계로 봤어요. "오늘 내가 믿던 사람을 해고했습니다. 내가 절대 허락하지 않을 일을 내 이름으로 했기 때문입니다." 그리고 "그 TV 광고에 돈을 대는 분이 누구든, 저는 그 광고를 원하지 않습니다. 멈추십시오."
 
 125. GRACE: Did anyone clap?
     그레이스: 누가 박수 쳤어요?
@@ -411,7 +411,7 @@
     그레이스: 폴란드 만두요, 미세스 오.
 
 133. MRS. OH: Dumplings for poll workers. That's a good woman. Like kimbap for reporters.
-    미세스 오: 투표 사무원들한테 만두라. 좋은 여자네. 기자들한테 김밥처럼.
+    미세스 오: 투표 사무원들한테 만두라. 좋은 사람이네. 기자들한테 김밥 주는 거랑 같네.
 
 134. GRACE: Okay. Everyone. Eleven fifteen p.m. Rosa's phone dies at midnight. Here's the bottom of the page.
     그레이스: 좋아요. 다들. 밤 11시 15분. 로사 폰은 자정에 꺼져요. 이게 그 장의 맨 아래예요.
@@ -432,7 +432,7 @@
     칼: 그리고 코윈은?
 
 140. GRACE: In the first part. High up. What he said. What he did. In his words. He gets the last word in the paragraph about Garrett.
-    그레이스: 첫 부분에요. 높이. 그 사람이 한 말. 한 일. 그 사람 말로. 개럿 관련 문단의 마지막 말은 그 사람 거예요.
+    그레이스: 첫 부분에요. 앞쪽에. 그 사람이 한 말. 한 일. 그 사람 말로. 개럿 관련 문단의 마지막 말은 그 사람 거예요.
 
 141. GWEN: And Abigail?
     그웬: 그리고 애비게일은?
@@ -471,7 +471,7 @@
 - **It's your chair.** — 네 의자다(네가 결정할 자리다) (008)
 - **The decision will be at the bottom of the page.** — 결정은 그 장 맨 아래에 있을 것이다 (010, 134)
 - **Whatever you decide, I'll defend it.** — 뭘 정하든 변호하겠다 (012, 150)
-- **on the wrong side of the firewall** — 방화벽의 반대편 (031)
+- **on the wrong side of the firewall** — 방화벽을 넘어선 쪽 (031)
 - **No. Respectfully, no.** — 아니요, 정중하게 아니요 (038)
 - **The timing of our stories belongs to the newsroom.** — 기사 시점은 언론사의 것이다 (038)
 - **The board's job is to ask, and the editor's job is to say no.** — 이사회는 묻고 편집장은 거절한다 (045)

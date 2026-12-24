@@ -72,13 +72,13 @@
     그레이스: 아. 애비게일 손.
 
 020. GWEN: Absolutely not. She funds us. If she becomes part of our reporting, the firewall has a hole in it. That's the one thing I promised her lawyers would never happen.
-    그웬: 절대 안 돼요. 그분은 우리 후원자예요. 그분이 우리 취재의 일부가 되면 방화벽에 구멍이 나요. 그분 변호사들한테 절대 안 일어날 거라고 약속한 게 그거예요.
+    그웬: 절대 안 돼요. 그분은 우리 후원자예요. 그분이 우리 취재의 일부가 되면 방화벽에 구멍이 나요. 그분 변호사들한테 절대 그런 일은 없을 거라고 약속한 게 바로 그거예요.
 
 021. ROSA: Gwen. The firewall is about her influencing us. Not about us asking her a favor in public. If we tell readers exactly what she did, the wall stays standing.
     로사: 그웬. 방화벽은 그분이 우리한테 영향을 주는 걸 막는 거야. 우리가 공개적으로 그분한테 부탁하는 걸 막는 게 아니라. 그분이 한 일을 독자들한테 정확히 말하면 벽은 그대로 서 있어.
 
 022. GWEN: You're splitting hairs.
-    그웬: 털 한 올을 쪼개고 있네요.
+    그웬: 머리카락을 쪼개듯 따지네요.
 
 023. ROSA: You taught me how.
     로사: 네가 가르쳐 줬잖아.
@@ -126,7 +126,7 @@
     로사: 1994년에 무슨 일이 있었어요?
 
 038. ABIGAIL: My grandfather asked me to fire my brother. I did. My brother has never forgiven either of us.
-    애비게일: 할아버지가 오빠를 해고하라고 했어요. 했어요. 오빠는 우리 둘 다 아직 용서 안 했어요.
+    애비게일: 할아버지가 오빠를 해고하라고 했어요. 그래서 해고했죠. 오빠는 우리 둘 다 아직 용서 안 했어요.
 
 039. GWEN: Abigail. Before you say yes. My list.
     그웬: 애비게일. 승낙하기 전에요. 내 목록이요.
@@ -152,8 +152,8 @@
 046. ABIGAIL: Fine.
     애비게일: 좋아요.
 
-047. GWEN: Four. Cal will not lie about you. He won't say where your money comes from, because he won't be asked to invent it. Your money comes from your grandfather's software company. That's public. If anyone asks, that's the truth.
-    그웬: 넷. 칼은 당신에 대해 거짓말하지 않을 거예요. 당신 돈이 어디서 왔는지 지어내지 않을 거니까 그 말도 안 할 거고요. 당신 돈은 할아버지의 소프트웨어 회사에서 왔어요. 공개된 사실이죠. 누가 물으면 그게 진실이에요.
+047. GWEN: Four. Cal will not lie about you. He won't invent a story about where your money comes from. He won't need to. Your money comes from your grandfather's software company. That's public. If anyone asks, that's the truth.
+    그웬: 넷. 칼은 당신에 대해 거짓말하지 않을 거예요. 당신 돈이 어디서 왔는지 이야기를 지어내지도 않을 거고요. 그럴 필요도 없으니까요. 당신 돈은 할아버지의 소프트웨어 회사에서 왔어요. 공개된 사실이죠. 누가 물으면 그게 진실이에요.
 
 048. ABIGAIL: My money is the most boring money in America. Software. Taxes paid. Lawyers checked. That's why this is so funny.
     애비게일: 내 돈은 미국에서 제일 지루한 돈이에요. 소프트웨어. 세금 냄. 변호사 확인함. 그래서 이게 이렇게 웃긴 거예요.
@@ -186,7 +186,7 @@
     애비게일: 더 좋네요.
 
 058. MARTIN: Abigail. As your lawyer. I have to say this out loud. This is a terrible idea.
-    마틴: 애비게일. 변호사로서요. 이건 소리 내서 말해야겠어요. 이건 최악의 생각이에요.
+    마틴: 애비게일. 변호사로서 분명히 말해 둬야겠어요. 이건 최악의 생각이에요.
 
 059. ABIGAIL: Martin. This is my lawyer, Martin Sheffield. He's been telling me things are terrible ideas for twenty years.
     애비게일: 마틴. 이쪽은 내 변호사 마틴 셰필드예요. 20년 동안 나한테 최악의 생각이라고 말해 왔죠.
@@ -198,10 +198,10 @@
     애비게일: 대부분은요. 다는 아니고. 뭐가 걱정인지 말해 봐요.
 
 062. MARTIN: Gerald Fell's clients may include people under sanctions. If Abigail is in a room, even through Mr. Brennan, with someone connected to a sanctioned person, the Treasury Department might ask questions. About her.
-    마틴: 제럴드 펠의 고객 중엔 제재 대상자가 있을 수 있어요. 애비게일이 칼 씨를 통해서라도 제재 대상과 연결된 사람과 한방에 있게 되면, 재무부가 질문할 수 있어요. 애비게일에 대해서요.
+    마틴: 제럴드 펠의 고객 중엔 제재 대상자가 있을 수 있어요. 애비게일이 브레넌 씨를 통해서라도 제재 대상과 연결된 사람과 한방에 있게 되면, 재무부가 질문할 수 있어요. 애비게일에 대해서요.
 
 063. GWEN: That's a fair concern. Here's my answer. Abigail never meets anyone. Never sends money. Never signs anything except one letter to Cal. Cal asks questions. He buys nothing. He hires no one. He leaves.
-    그웬: 정당한 걱정이에요. 내 대답은 이래요. 애비게일은 아무도 안 만나요. 돈도 안 보내요. 칼한테 보내는 편지 한 장 말고는 아무것도 서명 안 하고요. 칼은 질문만 해요. 아무것도 안 사요. 아무도 고용 안 하고요. 그리고 나와요.
+    그웬: 타당한 걱정이에요. 내 대답은 이래요. 애비게일은 아무도 안 만나요. 돈도 안 보내요. 칼한테 보내는 편지 한 장 말고는 아무것도 서명 안 하고요. 칼은 질문만 해요. 아무것도 안 사요. 아무도 고용 안 하고요. 그리고 나와요.
 
 064. MARTIN: And if Fell asks for a deposit? People like Fell often ask for a deposit.
     마틴: 펠이 착수금을 달라고 하면요? 펠 같은 사람들은 종종 착수금을 달라고 해요.
@@ -240,7 +240,7 @@
     애비게일: 좋아요. 그럼 서명할게요. 월터, 마틴 물지 마. 우리 편이야. 대체로는.
 
 076. ELI: Cal. You're downstairs at night. That's new.
-    일라이: 칼. 밤에 아래층에 있네. 처음이다.
+    일라이: 칼. 밤에 아래층에 다 오고. 별일이네.
 
 077. CAL: I wanted to ask you something. Not about work. About Mr. Dunning.
     칼: 하나 물어보고 싶어서. 일 얘기 말고. 더닝에 대해서.
@@ -276,7 +276,7 @@
     칼: 그럼 보게 해 주지 뭐.
 
 088. ELI: And Cal. Dunning always said one more thing. "Trust, but verify." He said it was an old Russian saying. I looked it up later. An American president made it famous. Dunning liked it anyway.
-    일라이: 그리고 칼. 더닝은 늘 한 마디를 더 했어. "믿되, 확인하라." 옛 러시아 속담이라더라. 나중에 찾아봤는데. 미국 대통령이 유명하게 만든 말이더라고. 그래도 더닝은 좋아했어.
+    일라이: 그리고 칼. 더닝은 늘 한마디를 더 했어. "믿되, 확인하라." 옛 러시아 속담이라더라. 나중에 찾아봤는데. 미국 대통령이 유명하게 만든 말이더라고. 그래도 더닝은 좋아했어.
 
 089. CAL: Trust, but verify.
     칼: 믿되, 확인하라.
@@ -351,7 +351,7 @@
     칼: 개요?
 
 113. FELL'S ASSISTANT: Duke. He comes to the office on Tuesdays. Have a lovely day.
-    펠의 비서: 듀크요. 화요일마다 사무실에 와요. 좋은 하루 되세요.
+    펠의 비서: 듀크요. 화요일마다 사무실에 와요. 좋은 하루 보내세요.
 
 114. GRACE: He knows.
     그레이스: 알고 있네요.
@@ -432,7 +432,7 @@
     그웬: 누구요?
 
 140. LAUREN: Need to know, Gwen.
-    로렌: 알아야 할 필요가 있을 때만이요, 그웬.
+    로렌: 그건 알아야 할 사람만 알아요, 그웬.
 
 141. GWEN: Fair.
     그웬: 그렇네요.
@@ -471,7 +471,7 @@
 - **a proxy / on someone's behalf** — 대리인 / ~를 대신하여 (014, 045)
 - **a real client** — 진짜 의뢰인(거짓 신분이 아닌) (011–014)
 - **You're not a reporter anymore. You're an actor.** — 더는 기자가 아니라 배우다 (011)
-- **splitting hairs** — 털 한 올을 쪼개다(아주 작은 차이로 다투다) (022–025)
+- **splitting hairs** — 머리카락을 쪼개듯 따지다(아주 작은 차이로 다투다) (022–025)
 - **discreet / discretion** — 신중한 / 신중함 (098)
 - **values privacy** — 사생활을 중시하다 (049, 050)
 - **advise against** — ~하지 말라고 조언하다 (066)

@@ -21,7 +21,7 @@
     로사: 이 이야기 속 사람들은 다 커피가 형편없네요.
 
 003. ANGIE: That's how you know it's a real story. Thank you for flying to Houston. I asked you here because I wanted you to see my face when I say this.
-    앤지: 그래서 진짜 이야기인 줄 아는 거죠. 휴스턴까지 와 줘서 고마워요. 여기 오시라고 한 건, 이 말을 할 때 내 얼굴을 보셨으면 해서예요.
+    앤지: 그걸 보면 진짜 이야기라는 걸 알 수 있죠. 휴스턴까지 와 줘서 고마워요. 여기 오시라고 한 건, 이 말을 할 때 내 얼굴을 보셨으면 해서예요.
 
 004. ROSA: Say it.
     로사: 말씀하세요.
@@ -63,7 +63,7 @@
     로사: 모로 수사관님. 10월부터 12월 사이에 일흔한 명이 죽었어요. 그 뒤로 더 죽었고요. 우리가 2주 기다리면 몇 명이 더 죽어요?
 
 017. ANGIE: I don't know. That's the honest answer. Maybe none. Maybe ten. Your story won't stop the pills by itself. My arrests might.
-    앤지: 몰라요. 그게 정직한 대답이에요. 아무도 안 죽을 수도 있고. 열 명일 수도 있죠. 당신들 기사만으로는 알약을 못 멈춰요. 내 체포는 멈출 수 있을지도 몰라요.
+    앤지: 몰라요. 그게 정직한 대답이에요. 아무도 안 죽을 수도 있고. 열 명일 수도 있죠. 당신들 기사만으로는 알약을 못 멈춰요. 내가 체포를 하면 멈출 수 있을지도 몰라요.
 
 018. ROSA: And if your arrests never happen? Investigations go on for years.
     로사: 체포가 영영 안 일어나면요? 수사는 몇 년씩 가잖아요.
@@ -81,7 +81,7 @@
     로사: 그럼 우리한테 당신을 믿어 달라는 거네요.
 
 023. ANGIE: Yes. The same way your sources trust you. Without seeing everything.
-    앤지: 네. 당신 취재원들이 당신을 믿는 것처럼요. 모든 걸 보지 않고요.
+    앤지: 네. 당신 취재원들이 당신을 믿는 것처럼요. 모든 걸 다 보지 않고도요.
 
 024. ROSA: My sources aren't the government.
     로사: 내 취재원들은 정부가 아니에요.
@@ -147,10 +147,10 @@
     로사: 에드 카민스키가 한 번 기사를 보류한 적이 있어. 2003년에. 경찰을 위해. 유괴 사건. 아이였지. 사흘 기다렸어. 아이가 집에 돌아왔고.
 
 045. GWEN: And did he ever regret it?
-    그웬: 그래서 후회한 적 있대요?
+    그웬: 후회한 적은 있대요?
 
 046. ROSA: No. But he said the only reason he could trust the police that time was that he'd refused them ten times before. "You can say yes once, Rosa, only if you've said no a lot."
-    로사: 아니. 하지만 그때 경찰을 믿을 수 있었던 유일한 이유는 그 전에 열 번이나 거절했기 때문이래. "한 번 예라고 말할 수 있는 건, 아니라고 많이 말해 봤을 때뿐이야, 로사."
+    로사: 아니. 하지만 그때 경찰을 믿을 수 있었던 유일한 이유는 그 전에 열 번이나 거절했기 때문이래. "한 번 '예'라고 말할 수 있는 건, '아니요'라고 많이 말해 봤을 때뿐이야, 로사."
 
 047. GWEN: Have we said no a lot?
     그웬: 우리가 아니라고 많이 말했어요?
@@ -159,10 +159,10 @@
     로사: 로렌한테 우리 메모 문제로 아니라고 했지. 애비게일한테 초고 보는 문제로 아니라고 했고. 열두 번째 화물 때문에 세관에 전화하는 것도 아니라고 했어. 응. 아니라고 많이 말했어.
 
 049. GWEN: Then you can say yes once. If you choose.
-    그웬: 그럼 한 번은 예라고 할 수 있죠. 선택한다면요.
+    그웬: 그럼 한 번은 '예'라고 할 수 있죠. 원한다면요.
 
 050. ROSA: Not yes. Not two weeks. Something in between. And not without Marisa.
-    로사: 예는 아니야. 2주도 아니고. 그 중간쯤. 그리고 마리사 없이는 안 돼.
+    로사: '예'는 아니야. 2주도 아니고. 그 중간쯤. 그리고 마리사 없이는 안 돼.
 
 051. ROSA: Marisa. We have a decision. And it's yours too. Rule one.
     로사: 마리사. 결정할 게 있어요. 당신 결정이기도 해요. 첫 번째 규칙.
@@ -179,8 +179,8 @@
 055. ROSA: What do you think?
     로사: 어떻게 생각해요?
 
-056. MARISA: I think Toño died two weeks ago. I think if three people disappear across the river, they'll be in my city. Not in yours. I think if the agent arrests them in Texas, they can never go back to Culiacán.
-    마리사: 토뇨가 2주 전에 죽었다고 생각해요. 세 사람이 강을 건너 사라지면, 그 사람들은 당신 도시가 아니라 내 도시에 있게 될 거라고 생각하고요. 수사관이 텍사스에서 그 사람들을 체포하면, 다시는 쿨리아칸에 못 돌아간다고 생각해요.
+056. MARISA: I think about Toño. He died two weeks ago. I think if three people disappear across the river, they'll be in my city. Not in yours. I think if the agent arrests them in Texas, they can never go back to Culiacán.
+    마리사: 토뇨 생각을 해요. 2주 전에 죽었죠. 세 사람이 강을 건너 사라지면, 그 사람들은 당신 도시가 아니라 내 도시에 있게 될 거라고 생각하고요. 수사관이 텍사스에서 그 사람들을 체포하면, 다시는 쿨리아칸에 못 돌아간다고 생각해요.
 
 057. ROSA: So you want to wait.
     로사: 그러니까 기다리고 싶다는 거네요.
@@ -198,7 +198,7 @@
     로사: 그런 약속은 허락이 안 될 수도 있어요.
 
 062. MARISA: Then ask. The worst she can say is no. I've heard no from governments for fourteen years.
-    마리사: 그럼 물어봐요. 최악이라 해 봐야 안 된다는 거죠. 14년 동안 정부한테서 안 된다는 말 들었어요.
+    마리사: 그럼 물어봐요. 최악이라 해 봐야 안 된다는 거죠. 14년 동안 정부한테서 안 된다는 말만 들었어요.
 
 063. ROSA: Agent Moreau. Here's our answer. Ten days. Not fourteen. We publish on Monday, April seventeenth. At six in the morning. With our partner in Mexico. Same hour.
     로사: 모로 수사관님. 우리 대답이에요. 열흘. 14일 말고. 4월 17일 월요일에 보도해요. 오전 6시에. 멕시코 파트너랑 같이. 같은 시각에.
@@ -216,7 +216,7 @@
     로사: 둘. 당신 사무실의 누군가가 말해서 우리가 취재하는 사람 누구라도 4월 17일 전에 우리 기사를 알게 되면, 그날 바로 보도해요. 예고 없이.
 
 068. ANGIE: That's fair. And it won't happen.
-    앤지: 공정하네요. 그리고 그런 일은 없을 거예요.
+    앤지: 합당하네요. 그리고 그런 일은 없을 거예요.
 
 069. ROSA: It happened to us once. In Dubai. And three. From our partner, Marisa Ochoa. If your arrests happen, she wants the government to say, out loud, that the mothers of Sinaloa have been searching the hills for their children for years.
     로사: 우리한텐 한 번 있었어요. 두바이에서. 그리고 셋. 우리 파트너 마리사 오초아의 조건이에요. 체포가 이뤄지면, 시날로아의 어머니들이 몇 년째 자식들을 찾아 언덕을 수색해 왔다는 걸 정부가 소리 내서 말해 달래요.
@@ -240,7 +240,7 @@
     앤지: 뭐든 다 적으시네요.
 
 076. GWEN: If we're ever wrong, I want everyone to see exactly when and why.
-    그웬: 우리가 틀리게 되면, 언제 왜 그랬는지 다들 정확히 볼 수 있게요.
+    그웬: 혹시 우리가 틀렸다면, 언제 왜 그랬는지 다들 정확히 볼 수 있게요.
 
 077. ANGIE: I wish my agency worked that way.
     앤지: 우리 기관도 그렇게 일했으면 좋겠네요.
@@ -297,7 +297,7 @@
     칼: "개인적 불만." 오지.
 
 095. DEZ: Ozzie said they'd call him a bitter old man. He said, "I am a bitter old man. That doesn't make me wrong."
-    데즈: 오지가 그쪽이 자기를 원한 많은 노인이라고 부를 거랬잖아. "난 원한 많은 노인 맞아. 그렇다고 내가 틀린 건 아니지."
+    데즈: 오지가 그쪽이 자기를 원한 많은 노인이라고 부를 거랬잖아. "난 원한 많은 노인 맞아. 그렇다고 내가 틀린 건 아니지"라고 했고.
 
 096. GWEN: Then we print his answer next to theirs. In his words.
     그웬: 그럼 그쪽 답변 옆에 오지의 대답을 실어요. 오지의 말 그대로.
@@ -312,7 +312,7 @@
     조던: 목장 질문. "목장 값은 어떻게 치르셨습니까?" 대답 없음.
 
 100. GWEN: Then we print the question and "did not answer." And the deed. Readers can do the math.
-    그웬: 그럼 질문이랑 "답하지 않았다"를 실어요. 그리고 등기를요. 독자들이 계산할 수 있어요.
+    그웬: 그럼 질문이랑 "답하지 않았다"를 실어요. 그리고 등기를요. 계산은 독자들이 할 수 있어요.
 
 101. JORDAN: Junior. Through the same law firm. "Mr. Kincaid denies all allegations. He has never pressured any driver to violate hours-of-service rules. He has never asked any employee to deliver any envelope."
     조던: 주니어. 같은 법률 사무소를 통해서요. "킨케이드 씨는 모든 의혹을 부인합니다. 그는 어떤 운전사에게도 운행 시간 규정을 어기라고 압박한 적이 없습니다. 어떤 직원에게도 봉투를 전달하라고 요청한 적이 없습니다."
@@ -378,7 +378,7 @@
     칼: 전 만두 못 빚어요.
 
 122. MRS. OH: Eli couldn't fold towels. Now he can. A little. Fold.
-    미세스 오: 일라이도 수건 못 갰어. 지금은 개. 조금은. 빚어.
+    미세스 오: 일라이도 수건 못 갰어. 지금은 갤 줄 알아. 조금은. 빚어.
 
 123. GRACE: Rosa. The headline. I have an idea.
     그레이스: 로사. 제목이요. 생각이 있어요.
@@ -444,7 +444,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 로사, 월요일 전에 DEA가 사람들을 체포하면요?
 
 144. ROSA: Then we publish anyway. With one more paragraph at the top.
-    로사: 그럼 그래도 보도해. 맨 위에 문단 하나 더 넣어서.
+    로사: 그래도 보도해. 맨 위에 문단 하나 더 넣어서.
 
 145. GRACE: And if they don't?
     그레이스: 안 하면요?

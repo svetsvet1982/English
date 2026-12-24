@@ -27,7 +27,7 @@
     칼: 참담했으니까.
 
 005. GWEN: Then the facts will be devastating. You don't have to tell people how to feel.
-    그웬: 그럼 사실이 참담하게 만들 거예요. 사람들한테 어떻게 느낄지 말해 줄 필요는 없어요.
+    그웬: 그럼 사실만으로도 참담할 거예요. 사람들한테 어떻게 느낄지 말해 줄 필요는 없어요.
 
 006. MARISA: Gwen. My lawyer in Mexico City approved the Spanish version. One change. I took out the name of a town. Too small. Everyone would know who talked.
     마리사: 그웬. 멕시코시티 변호사가 스페인어판을 승인했어요. 수정 하나. 마을 이름 하나를 뺐어요. 너무 작아서. 누가 말했는지 다들 알 거예요.
@@ -57,7 +57,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 누가 오늘 밤 마음을 바꾸면 빼요?
 
 015. ROSA: Yes. Even if it hurts the story. A story that breaks a promise to a source isn't worth publishing.
-    로사: 그래. 기사가 다치더라도. 취재원과의 약속을 깨는 기사는 보도할 가치가 없어.
+    로사: 그래. 기사에 타격이 가더라도. 취재원과의 약속을 깨는 기사는 보도할 가치가 없어.
 
 016. GRACE: Shelby. It's Grace. I'm sorry it's so late.
     그레이스: 셸비. 그레이스예요. 너무 늦어서 죄송해요.
@@ -108,7 +108,7 @@
     마리벨: 오지가 그런 말을 했어요?
 
 032. CAL: He called you, didn't he? Last week?
-    칼: 지난주에 전화하셨죠?
+    칼: 오지가 전화했죠? 지난주에요?
 
 033. MARIBEL: He came to my house. With flowers. He cried in my kitchen. In front of the refrigerator. He said sorry for nine years of not asking. I gave him coffee.
     마리벨: 우리 집에 왔어요. 꽃 들고. 우리 부엌에서 울었어요. 그 냉장고 앞에서요. 9년 동안 안 물어본 걸 미안하다고 했어요. 커피를 줬어요.
@@ -120,7 +120,7 @@
     마리벨: 내 커피는 늘 맛있어요. 브레넌 씨. 내일 6시에 묘지에 있을 거예요. 아드리안이랑. 거기서 그 애한테 읽어 주고 싶어요. 이상해요?
 
 036. CAL: No. It's the least strange thing I've heard all year.
-    칼: 아니요. 올해 들은 것 중에 제일 안 이상한 거예요.
+    칼: 아니요. 올해 들은 말 중에 제일 자연스러운 얘기예요.
 
 037. DEZ: Ozzie. It's Dez. Last chance to change anything.
     데즈: 오지. 데즈예요. 뭐든 바꿀 마지막 기회예요.
@@ -159,7 +159,7 @@
     칼: 어느 문장이요?
 
 049. ARMANDO: The one about Maribel's phone calls. Every year.
-    아르만도: 마리벨 전화 얘기요. 해마다.
+    아르만도: 해마다 마리벨이 건 전화 얘기요.
 
 050. CAL: "For eight years, on her son's birthday, Lozano called a retired Laredo reporter, Armando Reyna, to ask if anyone was writing about Tri-Coast. Every year, he said no."
     칼: "8년 동안 아들 생일이면 로사노는 은퇴한 라레도 기자 아르만도 레이나에게 전화해 트라이코스트에 대해 쓰는 사람이 있는지 물었다. 해마다 그는 없다고 답했다."
@@ -177,7 +177,7 @@
     티나: 칼. 티나예요. 새벽 4시인 거 알아요. 공개되기 전에 한 마디만 하고 싶어요. 그다음엔 다시 잘게요.
 
 055. CAL: Go ahead, Tina.
-    칼: 해요, 티나.
+    칼: 말해요, 티나.
 
 056. TINA: In January, I told you, "You came for the water. Come for this." You came. Thank you. That's all.
     티나: 1월에 "물 때문에 왔었잖아요. 이번엔 이것 때문에 와요"라고 했잖아요. 왔어요. 고마워요. 그게 다예요.
@@ -207,7 +207,7 @@
     일라이: 더 사 왔어. 에브리싱 베이글. 못 잔 사람들 거.
 
 065. PRIYA: That's everyone.
-    프리야: 그럼 다예요.
+    프리야: 그럼 전부네요.
 
 066. ELI: Then I brought enough.
     일라이: 그럼 충분히 사 왔네.
@@ -357,10 +357,10 @@
     로사: 전할게요. 그리고 약속도 상기시켜 줄게요.
 
 115. GRACE: Wait, can I ask something? Rosa, can I say something to everyone? Before?
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 로사, 다들한테 하나 말해도 돼요? 그 전에요?
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 로사, 모두한테 하나 말해도 돼요? 그 전에요?
 
 116. ROSA: Go ahead.
-    로사: 해.
+    로사: 말해 봐.
 
 117. GRACE: In October, in Texas, we read eleven names out loud. Before we published. Can we do something like that? Not seventy-one names. That would take too long.
     그레이스: 10월에 텍사스 건 때 이름 열한 개를 소리 내서 읽었잖아요. 보도하기 전에요. 비슷한 걸 할 수 있을까요? 일흔한 명 이름은 말고요. 너무 오래 걸리니까요.
@@ -434,8 +434,8 @@
 140. ROSA: And?
     로사: 그래서?
 
-141. CAL: And we did it the slow way. With divorce files and old phones and a man who forgave a reporter for thirty years. Slow is fast. Vern was right.
-    칼: 그리고 느린 방법으로 해냈어. 이혼 서류랑 오래된 폰이랑 30년 동안 기자를 용서해 준 남자로. 천천히가 빠른 거야. 번 말이 맞았어.
+141. CAL: And we did it the slow way. With divorce files and old phones and a man who forgave a reporter after thirty years. Slow is fast. Vern was right.
+    칼: 그리고 느린 방법으로 해냈어. 이혼 서류랑 오래된 폰이랑 30년 만에 기자를 용서한 남자로. 천천히가 빠른 거야. 번 말이 맞았어.
 
 142. DEZ: Vern is always right. Don't tell him I said that.
     데즈: 번은 늘 맞아. 내가 그랬다고 말하지 마.

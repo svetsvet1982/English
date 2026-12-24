@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 9부 3화 · 서사 기능: 데이터
-> - 배경: 에식스 버나드의 부엌, 사진 대질(월요일, 화상) → 빨래방 2층, 데즈의 대질(월요일 오후) → 조지타운 지하, 베라와 네모 하나(화요일 밤) → 같은 방, 그웬의 선(밤 11시) → 해리엇의 사무실, 일라이와 목소리(수요일). 2028년 11월 13일~15일.
+> - 배경: 에식스 버나드의 부엌, 사진 식별(월요일, 화상) → 빨래방 2층, 데즈의 사진 식별(월요일 오후) → 조지타운 지하, 베라와 네모 하나(화요일 밤) → 같은 방, 그웬의 선(밤 11시) → 해리엇의 사무실, 일라이와 목소리(수요일). 2028년 11월 13일~15일.
 > - 등장인물: Cal, Grace, Priya, Gwen, Dez, Teo, Nadia, Vera Ainsley, Clara(화상), Bernard(화상), Eli, Harriet(연방 검사), Rosa, Mrs. Oh
 > - 난이도: B1–B2 · 턴 수: 150
 > - 이번 화의 핵심 표현: "a server", "an archive", "access", "encrypted", "offline", "a photo lineup", "a short-form registration", "We don't break in."
@@ -30,13 +30,13 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 왜 클라라가 알면 안 돼요?
 
 006. GWEN: Because people give hints without meaning to. A smile. A pause. If Clara knows, her face might tell Bernard. That's why police use someone who doesn't know the answer.
-    그웬: 사람들은 의도 없이 힌트를 주거든요. 미소. 머뭇거림. 클라라가 알면 얼굴이 버나드한테 말해 줄 수도 있어요. 그래서 경찰은 답을 모르는 사람을 써요.
+    그웬: 사람들은 의도 없이 힌트를 주거든요. 미소. 머뭇거림. 클라라가 알면 얼굴이 버나드한테 말해 줄 수도 있어요. 그래서 경찰은 답을 모르는 사람한테 진행을 맡겨요.
 
 007. CLARA: Twelve photos. On the table. Numbered. Bernard, take your time.
     클라라: 사진 열두 장. 탁자 위에. 번호 매겨서. 버나드, 천천히 해요.
 
 008. BERNARD: Number one. No. Too young. Number two. No. Wrong nose. Number three. No. He smiles too much. Mr. D never smiled.
-    버나드: 1번. 아니. 너무 젊어. 2번. 아니. 코가 틀려. 3번. 아니. 너무 많이 웃어. 미스터 D는 한 번도 안 웃었어.
+    버나드: 1번. 아니. 너무 젊어. 2번. 아니. 코가 달라. 3번. 아니. 너무 많이 웃어. 미스터 D는 한 번도 안 웃었어.
 
 009. BERNARD: Four. Five. Six. No. No. No.
     버나드: 4번. 5번. 6번. 아니. 아니. 아니.
@@ -48,16 +48,16 @@
     클라라: 천천히 해요.
 
 012. BERNARD: I'm taking it. Seven. He's younger here. His hair is darker. But he's looking past the camera. Not at it. Mr. D did that. He looked past you. Like you were in the way.
-    버나드: 천천히 하고 있어요. 7번. 여기선 더 젊네요. 머리도 더 짙고. 근데 카메라 너머를 보고 있어요. 카메라를 보는 게 아니라. 미스터 D가 그랬어요. 사람 너머를 봤어요. 사람이 방해되는 것처럼.
+    버나드: 천천히 하고 있어요. 7번. 여기선 더 젊네요. 머리도 더 짙고. 근데 카메라 너머를 보고 있어요. 카메라를 보는 게 아니라. 미스터 D가 그랬어요. 사람 너머를 봤어요. 사람이 거치적거린다는 듯이.
 
 013. CLARA: Are you sure?
     클라라: 확실해요?
 
 014. BERNARD: I'm sure enough to say it's him. I'm not sure enough to swear on my wife's grave. Is that an honest answer?
-    버나드: 그 사람이라고 말할 만큼은 확실해요. 아내 무덤에 대고 맹세할 만큼은 아니고. 그게 정직한 답이에요?
+    버나드: 그 사람이라고 말할 만큼은 확실해요. 아내 무덤에 대고 맹세할 만큼은 아니고. 이 정도면 정직한 답인가요?
 
 015. GWEN: That's the most honest answer anyone gives in a lineup.
-    그웬: 대질에서 누가 하는 답 중에 그게 제일 정직한 답이에요.
+    그웬: 사진 식별에서 나올 수 있는 답 중에 그게 제일 정직한 답이에요.
 
 016. BERNARD: Eight to twelve. Let me look. No. No. No. No. No. Seven. Only seven.
     버나드: 8번부터 12번. 볼게요. 아니. 아니. 아니. 아니. 아니. 7번. 7번뿐이에요.
@@ -75,7 +75,7 @@
     데즈: 9번.
 
 021. GRACE: Nine?
-    그레이스: 9번요?
+    그레이스: 9번이요?
 
 022. DEZ: Nine. I sat across the street from him for ninety minutes. On Fifty-Seventh Street. He walked out. He made a phone call. He looked up at the twenty-second floor. He never looked around. That's him. Younger. But that's how he stood.
     데즈: 9번. 57번가에서 길 건너편에 90분 동안 앉아 있었어. 그 사람이 나왔지. 전화하고. 22층을 올려다봤어. 한 번도 둘러보지 않았고. 그게 그 사람이야. 더 젊지만. 그렇게 서 있었어.
@@ -90,7 +90,7 @@
     그레이스: 같은 남자를 골랐네요.
 
 026. GWEN: Two witnesses. Separate countries. Separate lineups. Different orders. The same photo. That's strong.
-    그웬: 증인 둘. 다른 나라. 다른 대질. 다른 순서. 같은 사진. 강해요.
+    그웬: 증인 둘. 다른 나라. 따로 한 식별. 다른 순서. 같은 사진. 강해요.
 
 027. CAL: And the name?
     칼: 그럼 이름은?
@@ -111,10 +111,10 @@
     프리야: 핼버슨은 2024년에 다섯 장을 냈어요. 넷은 컨설턴트예요. 다섯째엔 "아서 J. 더닝. 특수 프로젝트 책임자. 핼버슨 스트래티직 그룹"이라고 돼 있어요.
 
 033. CAL: A public government document. With his name and his title. Filed by Halvorsen itself.
-    칼: 공개 정부 문서. 그 사람 이름이랑 직함이랑. 핼버슨 자신이 낸 거.
+    칼: 공개 정부 문서. 그 사람 이름이랑 직함이랑. 핼버슨이 직접 낸 거.
 
-034. GWEN: Then here's what we can say. The man Bernard Tuck identified as "Mr. D," and the man Dez saw on Fifty-Seventh Street, both chose a photo of a man named Arthur Dunning. And Arthur Dunning is listed by Halvorsen as its Director of Special Projects.
-    그웬: 그럼 말할 수 있는 건 이거예요. 버나드 턱이 "미스터 D"라고 지목한 남자와 데즈가 57번가에서 본 남자로, 둘 다 아서 더닝이라는 남자의 사진을 골랐다. 그리고 아서 더닝은 핼버슨이 특수 프로젝트 책임자로 등록한 사람이다.
+034. GWEN: Then here's what we can say. Bernard Tuck, who met "Mr. D," and Dez, who watched a man on Fifty-Seventh Street, both chose a photo of a man named Arthur Dunning. And Arthur Dunning is listed by Halvorsen as its Director of Special Projects.
+    그웬: 그럼 말할 수 있는 건 이거예요. "미스터 D"를 만난 버나드 턱과 57번가에서 한 남자를 지켜본 데즈가 둘 다 아서 더닝이라는 남자의 사진을 골랐다. 그리고 아서 더닝은 핼버슨이 특수 프로젝트 책임자로 등록한 사람이다.
 
 035. ROSA: Without her.
     로사: 그 사람 없이.
@@ -147,16 +147,16 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 서버가 뭐예요? 컴퓨터인 건 아는데. 어떤 종류요?
 
 045. NADIA: A computer whose job is to store things and give them to other computers when they ask. Like a library. Most servers are connected to the internet. So people can reach them from far away.
-    나디아: 뭔가를 저장해 뒀다가 다른 컴퓨터가 요청하면 건네주는 게 일인 컴퓨터예요. 도서관처럼요. 대부분 서버는 인터넷에 연결돼 있어요. 사람들이 멀리서도 닿을 수 있게.
+    나디아: 뭔가를 저장해 뒀다가 다른 컴퓨터가 요청하면 건네주는 게 일인 컴퓨터예요. 도서관처럼요. 대부분 서버는 인터넷에 연결돼 있어요. 멀리서도 접속할 수 있게요.
 
 046. VERA: This one isn't. It's offline. Victor insisted. In 2012. He said, "If it's connected, someone can steal it. If it's in a room, they have to walk in."
     베라: 이건 아니에요. 오프라인이에요. 빅터가 고집했어요. 2012년에. "연결돼 있으면 누가 훔칠 수 있어. 방 안에 있으면 걸어 들어와야 하지"라고 했어요.
 
 047. TEO: Smart. I hate that he's smart.
-    테오: 똑똑하네. 그 사람이 똑똑한 게 싫어요.
+    테오: 똑똑하네요. 그 사람이 똑똑하다는 게 싫어요.
 
 048. VERA: And everything inside is encrypted. Locked with a code. Even if you carried the machine out the door, you'd have a heavy box of nonsense.
-    베라: 그리고 안의 모든 건 암호화돼 있어요. 코드로 잠겨 있죠. 그 기계를 들고 문밖으로 나가도 무거운 헛소리 상자를 들고 있는 거예요.
+    베라: 그리고 안의 모든 건 암호화돼 있어요. 코드로 잠겨 있죠. 그 기계를 들고 문밖으로 나가 봤자 알아볼 수 없는 내용만 든 무거운 상자일 뿐이에요.
 
 049. GRACE: Wait, can I ask something? What does "encrypted" mean? In plain English?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? "암호화"가 쉬운 말로 무슨 뜻이에요?
@@ -198,7 +198,7 @@
     그레이스: 레이 죽음이 거기 있어도요?
 
 062. GWEN: Especially then. If we steal the truth about Ray, the court throws it away. And Victor walks out of the courtroom smiling. And we go to prison. And Ray is still dead.
-    그웬: 특히 그렇기 때문에요. 우리가 레이에 대한 진실을 훔치면 법원이 그걸 버려요. 그럼 빅터는 웃으면서 법정을 나가요. 우린 감옥에 가고요. 그리고 레이는 여전히 죽어 있죠.
+    그웬: 그럴수록 더요. 우리가 레이에 대한 진실을 훔치면 법원이 그걸 버려요. 그럼 빅터는 웃으면서 법정을 나가요. 우린 감옥에 가고요. 그리고 레이는 여전히 죽어 있죠.
 
 063. VERA: She's right. I've watched Victor win cases because the other side cheated to get evidence. He loves it. It's his favorite way to win.
     베라: 그 사람 말이 맞아요. 상대편이 증거를 얻으려고 반칙해서 빅터가 이기는 걸 봤어요. 그걸 좋아해요. 제일 좋아하는 승리 방식이에요.
@@ -276,7 +276,7 @@
     베라: 내 일기가 맞다면 그래요. 그리고 내 일기는 늘 맞아요. 내 인생에서 유일하게 그런 거예요.
 
 088. GWEN: Ms. Ainsley. One more question. Then we stop for tonight. Why haven't you gone to the FBI yourself?
-    그웬: 에인슬리 씨. 질문 하나만 더요. 그다음 오늘 밤은 멈춰요. 왜 직접 FBI에 안 가셨어요?
+    그웬: 에인슬리 씨. 질문 하나만 더요. 그러고 오늘은 여기까지 해요. 왜 직접 FBI에 안 가셨어요?
 
 089. VERA: Because Victor has friends there. You know that. Ross Danner wasn't the only one. Or he might have been. I don't know. That's the problem. I don't know which door is safe.
     베라: 빅터가 거기 친구들이 있으니까요. 알잖아요. 로스 대너가 유일한 게 아니었어요. 아니면 유일했을 수도 있고. 몰라요. 그게 문제예요. 어느 문이 안전한지 몰라요.
@@ -288,7 +288,7 @@
     베라: 로렌은 안전해요?
 
 092. CAL: Lauren's partner sold her for two years. She found out because we trusted her. She's the safest door I know. Because she's already been betrayed.
-    칼: 로렌 파트너가 2년 동안 그 사람을 팔았어요. 우리가 그 사람을 믿어서 알게 됐고요. 내가 아는 가장 안전한 문이에요. 이미 배신당해 봤으니까요.
+    칼: 로렌 파트너가 2년 동안 그 사람을 팔아넘겼어요. 우리가 그 사람을 믿어서 알게 됐고요. 내가 아는 가장 안전한 문이에요. 이미 배신당해 봤으니까요.
 
 093. GWEN: Cal. Careful. We don't introduce sources to the FBI. Line two.
     그웬: 칼. 조심해요. 우린 취재원을 FBI에 소개 안 해요. 둘째 줄.
@@ -312,19 +312,19 @@
     일라이: 알겠어요.
 
 100. HARRIET: Voice one.
-    해리엇: 목소리 하나.
+    해리엇: 첫 번째 목소리.
 
 101. ELI: No. Too young.
     일라이: 아니요. 너무 젊어요.
 
 102. HARRIET: Voice two.
-    해리엇: 목소리 둘.
+    해리엇: 두 번째 목소리.
 
 103. ELI: No. American.
     일라이: 아니요. 미국인이에요.
 
 104. HARRIET: Voice three.
-    해리엇: 목소리 셋.
+    해리엇: 세 번째 목소리.
 
 105. ELI: Stop. Play it again.
     일라이: 멈춰요. 다시 틀어요.
@@ -342,7 +342,7 @@
     일라이: 이 영상에선 "그냥 궁금해서"라고 안 하네요. 근데 그 목소리가 "형한테 곧 좋은 소식이 있을 거야"라고 하는 걸 들었어요. 평생 꿈에서 들릴 거예요.
 
 110. HARRIET: For the record. Voice three is the speaker listed in the conference program as "A. J. Dunning, security consultant."
-    해리엇: 기록을 위해. 목소리 셋은 콘퍼런스 프로그램에 "A. J. 더닝, 보안 컨설턴트"로 올라 있는 연사예요.
+    해리엇: 기록해 두자면요. 세 번째 목소리는 콘퍼런스 프로그램에 "A. J. 더닝, 보안 컨설턴트"로 올라 있는 연사예요.
 
 111. GWEN: And that goes where, Harriet?
     그웬: 그리고 그건 어디로 가요, 해리엇?
@@ -375,7 +375,7 @@
     그레이스: 그 사람 목소리가 담긴 2019년 공개 영상. 일라이가 확인했음. 변호사를 통해서. 그건 모르겠어요. 연필?
 
 121. GWEN: Pencil. Eli is a cooperating witness. His identification belongs to the FBI case first. We don't print it until Harriet says we can.
-    그웬: 연필. 일라이는 협조 증인이에요. 그 사람 확인은 FBI 사건에 먼저 속해요. 해리엇이 된다고 할 때까진 안 실어요.
+    그웬: 연필. 일라이는 협조 증인이에요. 일라이의 신원 확인은 FBI 사건에 먼저 속해요. 해리엇이 된다고 할 때까진 안 실어요.
 
 122. GRACE: And the Vault?
     그레이스: 그리고 볼트는요?
@@ -402,7 +402,7 @@
     미세스 오: 1985년부터. 매일 밤. 7번 기계 위에 있는 거. 새벽 3시에 뭔가 빨아야 하는 사람은 늘 있어.
 
 130. CAL: Grace. Write the Dunning story. Short. Facts only. FARA. The lineups. The photo. Bernard's "five hundred pounds a month." Dez on Fifty-Seventh Street. And questions. To Halvorsen. To Dunning, if we can find an address.
-    칼: 그레이스. 더닝 기사 써. 짧게. 사실만. FARA. 대질. 사진. 버나드의 "한 달에 500파운드." 57번가의 데즈. 그리고 질문. 핼버슨한테. 주소를 찾을 수 있으면 더닝한테도.
+    칼: 그레이스. 더닝 기사 써. 짧게. 사실만. FARA. 사진 식별. 사진. 버나드의 "한 달에 500파운드." 57번가의 데즈. 그리고 질문. 핼버슨한테. 주소를 찾을 수 있으면 더닝한테도.
 
 131. GRACE: Me? Write it?
     그레이스: 나요? 쓰라고요?
@@ -423,7 +423,7 @@
     칼: 회색 머리요?
 
 137. MRS. OH: White hair. Sixty-something. He's holding a dress shirt. He says he wants it washed. By hand. He says, "Tell Cal it's my father's. He'll remember."
-    미세스 오: 흰 머리. 예순 몇. 와이셔츠를 들고 있어. 손빨래해 달래. "칼한테 우리 아버지 거라고 전해요. 기억할 거예요"래.
+    미세스 오: 백발. 예순 몇쯤. 와이셔츠를 들고 있어. 손빨래해 달래. "칼한테 우리 아버지 거라고 전해요. 기억할 거예요"래.
 
 138. CAL: Victor.
     칼: 빅터.
@@ -459,7 +459,7 @@
     칼: 핼버슨 씨.
 
 149. VICTOR: Victor. Please. I came to make you an offer. And to ask you one question. Your favorite question. Who benefits, Cal?
-    빅터: 빅터라고 해요. 제발. 제안을 하나 하러 왔어요. 그리고 질문 하나 하러. 당신이 제일 좋아하는 질문. 누가 이득을 보죠, 칼?
+    빅터: 빅터라고 불러 줘요. 제안을 하나 하러 왔어요. 그리고 질문 하나 하러. 당신이 제일 좋아하는 질문. 누가 이득을 보죠, 칼?
 
 150. DEZ: Cal. Don't answer yet.
     데즈: 칼. 아직 답하지 마.
@@ -470,7 +470,7 @@
 
 - **People give hints without meaning to.** — 사람은 의도 없이 힌트를 준다 (006)
 - **sure enough to say it, not sure enough to swear** — 말할 만큼은 확실, 맹세할 만큼은 아님 (014)
-- **a photo lineup / a different order** — 사진 대질 / 다른 순서 (004–026)
+- **a photo lineup / a different order** — 사진 식별(라인업) / 다른 순서 (004–026)
 - **a short-form registration** — (FARA) 약식 등록 (029–032)
 - **a server** — 서버(저장했다가 요청하면 건네주는 컴퓨터) (043–045)
 - **offline** — 인터넷에 연결되지 않은 (046)

@@ -15,13 +15,13 @@
 ## 대본
 
 001. ELI: Phones in the box. Gwen, that includes you.
-    일라이: 폰은 상자에. 그웬, 당신도 포함이에요.
+    일라이: 폰은 상자에. 그웬, 그웬도 포함이에요.
 
 002. GWEN: I'm a lawyer, Eli. My phone is privileged.
-    그웬: 난 변호사예요, 일라이. 내 휴대폰은 특권이 있어요.
+    그웬: 난 변호사예요, 일라이. 내 휴대폰은 비밀유지 특권 대상이라고요.
 
 003. ELI: Your phone is in the box. Thank you.
-    일라이: 당신 휴대폰은 상자에 있습니다. 감사합니다.
+    일라이: 그 휴대폰은 상자로 갑니다. 감사합니다.
 
 004. ROSA: Door's closed. Good. Before we start, I want everyone to understand that nothing said in this room leaves this room. Not to your partners, not to your mothers. Clear?
     로사: 문 닫혔지. 좋아. 시작하기 전에, 이 방에서 나온 말은 이 방 밖으로 안 나간다는 걸 다들 알아 둬. 애인한테도, 엄마한테도. 알겠지?
@@ -102,7 +102,7 @@
     로사: 그건 특히. 지면에서 설명할 마음이 없으면, 어둠 속에서도 하면 안 돼.
 
 030. GRACE: Okay. That makes me feel a little better.
-    그레이스: 네. 그러니까 좀 낫네요.
+    그레이스: 네. 그러면 마음이 좀 놓이네요.
 
 031. ROSA: Good. Now let's go through them honestly. Number one. Priya, is this important?
     로사: 좋아. 이제 하나씩 솔직하게 따져 보자. 첫 번째. 프리야, 이게 중요해?
@@ -153,7 +153,7 @@
     데즈: 진짜 이름. 좋아.
 
 047. GWEN: Second, on the application, he doesn't lie about anything he's asked. If they ask where he worked before, he tells the truth, or he leaves the question out. He doesn't invent a job.
-    그웬: 둘째, 지원서에서 질문받은 건 무엇에 대해서도 거짓말하지 않아요. 전에 어디서 일했냐고 물으면 사실대로 말하거나 그 질문을 비워 둬요. 직장을 지어내지는 않아요.
+    그웬: 둘째, 지원서에서 어떤 질문에도 거짓으로 답하지 않아요. 전에 어디서 일했냐고 물으면 사실대로 말하거나 그 질문을 비워 둬요. 직장을 지어내지는 않아요.
 
 048. PRIYA: But he works for a newspaper. Won't that come up?
     프리야: 근데 데즈는 신문사에서 일하잖아. 그게 안 나올까?
@@ -267,7 +267,7 @@
     데즈: 나 먹는 거 지켜볼 필요 없어, 칼.
 
 085. CAL: I'm not watching you eat. I'm watching you not tell me something.
-    칼: 먹는 거 보는 거 아니야. 나한테 뭘 말 안 하고 있는 걸 보는 거지.
+    칼: 먹는 거 보는 거 아니야. 네가 나한테 뭔가 숨기고 있는 걸 보는 거지.
 
 086. DEZ: You always do that.
     데즈: 너 맨날 그러더라.
@@ -293,7 +293,7 @@
 093. CAL: How's your brother now?
     칼: 동생은 지금 어때?
 
-094. DEZ: He's a high school math teacher. He's fine. But he always wonders, you know? What if they'd fixed it sooner.
+094. DEZ: He's a high school math teacher. He's fine. But he always wonders, you know? What if they'd fixed it sooner?
     데즈: 고등학교 수학 선생님이야. 괜찮아. 근데 늘 궁금해하지. 더 일찍 고쳤으면 어땠을까.
 
 095. CAL: Tina's kids play in that creek.
@@ -309,7 +309,7 @@
     데즈: 정기 연락.
 
 099. CAL: Every night, at eleven, before your shift. You call this number from a pay phone or a burner, never from your own phone. If you miss a check-in, I call you once. If you miss two, I'm in the car.
-    칼: 매일 밤 11시, 근무 들어가기 전에. 공중전화나 대포폰으로 이 번호에 전화해. 네 폰으로는 절대 안 되고. 한 번 연락 없으면 내가 한 번 전화해. 두 번 없으면 난 차에 타.
+    칼: 매일 밤 11시, 근무 들어가기 전에. 공중전화나 대포폰으로 이 번호에 전화해. 네 폰으로는 절대 안 되고. 연락이 한 번 안 오면 내가 한 번 전화할게. 두 번 안 오면 바로 차 타고 간다.
 
 100. DEZ: And code words.
     데즈: 그리고 암호.
@@ -345,19 +345,19 @@
     데즈: 그럼 파이나 먹어. 루가 보고 있어.
 
 111. ELI: Okay, Dez. Sit. Let's see how famous you are. I'm going to search you the way a nosy HR person in Ohio would search you.
-    일라이: 좋아, 데즈. 앉아. 네가 얼마나 유명한지 보자. 오하이오의 오지랖 넓은 인사 담당자가 검색하는 것처럼 너를 검색해 볼게.
+    일라이: 좋아, 데즈. 앉아. 네가 얼마나 유명한지 보자. 오하이오의 오지랖 넓은 인사 담당자가 뒤져 보듯이 너를 검색해 볼게.
 
 112. DEZ: I'm not famous.
-    데즈: 난 안 유명해.
+    데즈: 나 유명하지 않아.
 
 113. ELI: That's what we're hoping. Desmond Turner, Baltimore. Okay. First page. An Army reunion photo from 2019. A 5K charity run. A real estate agent in Florida with the same name. That's it.
-    일라이: 그걸 바라는 거지. 데즈먼드 터너, 볼티모어. 좋아. 첫 페이지. 2019년 부대 동창회 사진. 자선 5킬로미터 달리기. 같은 이름의 플로리다 부동산 중개인. 끝.
+    일라이: 그걸 바라는 거지. 데즈먼드 터너, 볼티모어. 좋아. 첫 페이지. 2019년 부대 전우회 사진. 자선 5킬로미터 달리기. 같은 이름의 플로리다 부동산 중개인. 끝.
 
 114. GRACE: No articles? Dez, you've been a reporter for years.
     그레이스: 기사가 없어요? 데즈, 몇 년째 기자잖아요.
 
 115. DEZ: I don't take bylines. I work on stories, but my name goes in the box at the bottom. "Additional reporting." Most of the time, not even that.
-    데즈: 난 바이라인을 안 받아. 기사 작업은 하지만, 이름은 맨 아래 칸에 들어가. "추가 취재." 대부분은 그것도 안 하고.
+    데즈: 난 바이라인을 안 받아. 기사 작업은 하지만, 이름은 맨 아래 칸에 들어가. "추가 취재." 대부분은 그것도 안 들어가고.
 
 116. GRACE: Wait, can I ask something? Why? Don't you want people to know your work?
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 왜요? 사람들이 데즈 일을 알아주길 원하지 않아요?
@@ -438,7 +438,7 @@
     데즈: 이번 주에 받을 수 있어요. 퇴역 군인이에요. 육군, 파병 두 번. 헌병 교육 받았고요.
 
 142. RECRUITER: Military police. Oh, man, you just made my day. Can you come in for an interview Wednesday? In Greenville?
-    채용 담당: 헌병이라. 와, 오늘 하루를 살려 주시네. 수요일에 면접 오실 수 있어요? 그린빌로요?
+    채용 담당: 헌병이라. 와, 덕분에 오늘 하루가 살았네요. 수요일에 면접 오실 수 있어요? 그린빌로요?
 
 143. DEZ: Wednesday works.
     데즈: 수요일 괜찮습니다.

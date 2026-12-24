@@ -21,10 +21,10 @@
     칼: 미리엄. 칼 브레넌이에요. 페더럴 쿠리어. 아니, 거기서 남은 것.
 
 003. MIRIAM: I heard. Voss closed this morning. Everybody in New York is talking about it. What do you want, Cal? You only call me when something's on fire.
-    미리엄: 들었어요. 보스가 오늘 아침에 인수를 마무리했다면서요. 뉴욕 사람들 다 그 얘기예요. 뭘 원해요, 칼? 당신은 뭔가에 불이 붙었을 때만 전화하잖아요.
+    미리엄: 들었어요. 보스가 오늘 아침에 인수를 마무리했다면서요. 뉴욕 사람들 다 그 얘기예요. 뭘 원해요, 칼? 칼은 뭔가 불이 났을 때만 전화하잖아요.
 
 004. CAL: Something's on fire. I have a story that the new owner just put "on hold, pending review." He owns eighteen percent of the company in the story.
-    칼: 불붙었어요. 새 주인이 방금 "검토가 끝날 때까지 보류"시킨 기사가 있어요. 그 사람이 기사 속 회사 지분 18퍼센트를 갖고 있고요.
+    칼: 불났어요. 새 주인이 방금 "검토가 끝날 때까지 보류"시킨 기사가 있어요. 그 사람이 기사 속 회사 지분 18퍼센트를 갖고 있고요.
 
 005. MIRIAM: Oh, Cal.
     미리엄: 아, 칼.
@@ -39,7 +39,7 @@
     칼: 취재해 주길 원해요. 우리랑 같이. 공동 취재로요. 그쪽 뉴스룸이랑 우리 팀이.
 
 009. MIRIAM: You know I can't just take your documents and print them. If I do, Voss sues both of us for stolen property, and he wins.
-    미리엄: 그냥 당신 문서를 받아서 실을 수 없다는 거 알죠. 그러면 보스가 장물이라고 우리 둘 다 고소할 거고, 이길 거예요.
+    미리엄: 칼 문서를 그냥 받아서 실을 순 없다는 거 알죠. 그러면 보스가 장물이라고 우리 둘 다 고소할 거고, 이길 거예요.
 
 010. CAL: I know. I'm not giving you documents. I'm giving you a list of people. Every source. You call them. You ask them yourself. If they give you the same documents directly, they're yours.
     칼: 알아요. 문서를 주는 게 아니에요. 사람 명단을 주는 거예요. 모든 취재원. 그쪽에서 전화하세요. 직접 물어보세요. 그 사람들이 같은 문서를 직접 주면, 그건 그쪽 거예요.
@@ -69,7 +69,7 @@
     칼: 당연히 그래야죠.
 
 019. MIRIAM: And Cal? Bylines. If we do this, both names go on it. Yours and mine. And everyone on your team who wants it.
-    미리엄: 그리고 칼? 바이라인. 이걸 하면 이름이 둘 다 들어가요. 당신 거랑 우리 거. 그리고 원하는 당신 팀원 모두.
+    미리엄: 그리고 칼? 바이라인. 이걸 하면 이름이 둘 다 들어가요. 칼 쪽이랑 우리 쪽. 그리고 원하는 팀원은 모두요.
 
 020. CAL: Dez doesn't take bylines.
     칼: 데즈는 바이라인 안 받아요.
@@ -96,7 +96,7 @@
     그레이스: 롤리까지 가져갔다고요?
 
 028. MIRIAM: Wait. It was in your cabinet. Gwen's chain of custody.
-    미리엄: 잠깐. 그거 당신네 캐비닛에 있었잖아요. 그웬의 증거 관리 기록이랑.
+    미리엄: 잠깐. 그거 그쪽 캐비닛에 있었잖아요. 그웬의 증거 관리 기록이랑.
 
 029. ROSA: It was. On Tuesday afternoon, Denise exercised her right to take it back. Gwen signed it out to her. It's her husband's plate. It always was.
     로사: 있었죠. 화요일 오후에 드니스가 되찾아 갈 권리를 행사했어요. 그웬이 반출 서명을 해 줬고요. 그건 그분 남편의 방탄판이에요. 늘 그랬고요.
@@ -132,7 +132,7 @@
     베니: 마누라가 우리 둘 다 죽일 거예요.
 
 040. MIRIAM: Day two. Ted. Your Pentagon source. He wouldn't talk to us at first. Then he asked one question. "Is Cal Brennan still involved?" When we said yes, he met our reporter at the bonsai garden.
-    미리엄: 둘째 날. 테드. 당신네 국방부 취재원. 처음엔 우리랑 얘기를 안 하려고 했어요. 그러다 질문 하나를 했어요. "칼 브레넌이 아직 관여하고 있나요?" 그렇다고 했더니 분재 정원에서 우리 기자를 만났어요.
+    미리엄: 둘째 날. 테드. 그쪽 국방부 취재원. 처음엔 우리랑 얘기를 안 하려고 했어요. 그러다 질문 하나를 했어요. "칼 브레넌이 아직 관여하고 있나요?" 그렇다고 했더니 분재 정원에서 우리 기자를 만났어요.
 
 041. CAL: Of course he did.
     칼: 그랬겠죠.
@@ -141,43 +141,43 @@
     미리엄: 같은 벤치에 봉투를 두고 갔어요. 우리 기자가 집어 들었고요. 감사 초안이랑 아이언브리지 2쪽이요.
 
 043. MIRIAM: Janet Sorensen at Commerce read us her notes at the same expensive café. Our reporter took notes. No photos. Exactly like you.
-    미리엄: 상무부의 재닛 소렌슨은 그 비싼 카페에서 자기 노트를 읽어 줬어요. 우리 기자가 메모했고요. 사진은 없이. 당신들이랑 똑같이요.
+    미리엄: 상무부의 재닛 소렌슨은 그 비싼 카페에서 자기 노트를 읽어 줬어요. 우리 기자가 메모했고요. 사진은 없이. 그쪽이랑 똑같이요.
 
 044. MIRIAM: Sergeant Moss talked to our reporter in the same church parking lot. Only after Denise called him and said it was okay. And Kayla Brooks in Germany sent us her photos from her personal email.
     미리엄: 모스 병장은 같은 교회 주차장에서 우리 기자랑 얘기했어요. 드니스가 전화해서 괜찮다고 한 뒤에야요. 그리고 독일의 케일라 브룩스는 개인 이메일로 사진을 보내 줬고요.
 
 045. ROSA: And the public records? The contracts, the shipping records, the lobbying forms?
-    로사: 그리고 공개기록은요? 계약서, 선적 기록, 로비 서류는요?
+    로사: 그리고 공개 기록은요? 계약서, 선적 기록, 로비 서류는요?
 
 046. MIRIAM: Public records belong to everyone. Our data reporter downloaded every one herself. Gulfline's license, the leaked offshore database, Vance's leadership page, Tucker Ashby's lobbying form. Everything matches. Every number.
-    미리엄: 공개기록은 모두의 것이죠. 우리 데이터 기자가 직접 하나하나 내려받았어요. 걸프라인 허가증, 유출된 역외 데이터베이스, 밴스의 경영진 소개 페이지, 터커 애시비의 로비 서류. 전부 일치해요. 숫자 하나하나.
+    미리엄: 공개 기록은 모두의 것이죠. 우리 데이터 기자가 직접 하나하나 내려받았어요. 걸프라인 허가증, 유출된 역외 데이터베이스, 밴스의 경영진 소개 페이지, 터커 애시비의 로비 서류. 전부 일치해요. 숫자 하나하나.
 
 047. PRIYA: She found them all? In two days?
     프리야: 그걸 이틀 만에 다 찾았어요?
 
 048. MIRIAM: You gave her a perfect map, Priya. She just had to walk it.
-    미리엄: 당신이 완벽한 지도를 줬잖아요, 프리야. 그냥 따라 걷기만 하면 됐죠.
+    미리엄: 완벽한 지도를 줬잖아요, 프리야. 그냥 따라 걷기만 하면 됐죠.
 
 049. ABE: One question from me. The Dubai part. The yacht. Cal's notes.
     에이브: 질문 하나 할게요. 두바이 부분. 요트. 칼의 메모.
 
 050. CAL: My notes are the Courier's property. You can't use them.
-    칼: 내 메모는 쿠리어 소유예요. 그쪽은 쓸 수 없어요.
+    칼: 제 메모는 쿠리어 소유예요. 그쪽은 쓸 수 없어요.
 
 051. ABE: But you can. You were there. You can tell our reporters what you saw and heard, from memory, on the record. Facts in your head belong to you.
-    에이브: 하지만 당신은 쓸 수 있어요. 거기 있었으니까. 본 것과 들은 걸 기억으로, 온 더 레코드로 우리 기자들한테 말할 수 있어요. 머릿속에 있는 사실은 당신 거예요.
+    에이브: 하지만 칼은 쓸 수 있어요. 거기 있었으니까. 본 것과 들은 걸 기억으로, 온 더 레코드로 우리 기자들한테 말할 수 있어요. 머릿속에 있는 사실은 본인 거예요.
 
 052. CAL: And Nasser's price list?
     칼: 그리고 나세르 가격표는요?
 
 053. ABE: Nasser handed it to Benny. Not to you. Benny gave it to us this morning. With a crab cake.
-    에이브: 나세르는 그걸 베니한테 건넸죠. 당신한테가 아니라. 베니가 오늘 아침 우리한테 줬어요. 크랩 케이크랑 같이.
+    에이브: 나세르는 그걸 베니한테 건넸죠. 칼한테가 아니라. 베니가 오늘 아침 우리한테 줬어요. 크랩 케이크랑 같이.
 
 054. GWEN: Everything is covered.
     그웬: 다 해결됐네요.
 
 055. ABE: You're not here, Gwen.
-    에이브: 당신은 여기 없잖아요, 그웬.
+    에이브: 그웬은 여기 없잖아요.
 
 056. GWEN: Right. Sorry. I'm just a voice in the room.
     그웬: 맞아요. 미안해요. 그냥 방 안의 목소리일 뿐이에요.
@@ -207,13 +207,13 @@
     로: 그럼 해독표는요? 취재원 A가 누군지 적힌 목록은요?
 
 065. ROSA: In my head.
-    로사: 내 머릿속에요.
+    로사: 제 머릿속에요.
 
 066. LOWE: Ms. Delgado, that's not acceptable.
     로: 델가도 씨, 그건 용납할 수 없습니다.
 
 067. ROSA: It's not acceptable to me either, Mr. Lowe, that the man who signs your paychecks owns part of the company in that box. But here we both are.
-    로사: 당신 월급에 서명하는 사람이 그 상자 속 회사 일부를 소유하고 있다는 것도 나한텐 용납이 안 돼요, 로 씨. 그래도 우린 둘 다 여기 있잖아요.
+    로사: 로 씨 월급에 서명하는 사람이 그 상자 속 회사 일부를 소유하고 있다는 것도 저한텐 용납이 안 돼요. 그래도 우린 둘 다 여기 있잖아요.
 
 068. LOWE: I'll have to report this to Mr. Voss.
     로: 이걸 보스 씨에게 보고해야겠습니다.
@@ -225,7 +225,7 @@
     로: 그리고 너무 위험하다고 판단하면요?
 
 071. ROSA: Then they'll have made a decision, Mr. Lowe. And I'll have made mine.
-    로사: 그럼 그 사람들이 결정을 내린 거죠, 로 씨. 그리고 나도 내 결정을 내린 거고요.
+    로사: 그럼 그 사람들이 결정을 내린 거죠, 로 씨. 그리고 저도 제 결정을 내린 거고요.
 
 072. LOWE: What does that mean?
     로: 그게 무슨 뜻입니까?
@@ -276,13 +276,13 @@
     일라이: 좋아. 그럼 몇 시? 정확히? 예약해야 해.
 
 088. ROSA: Six a.m. Tomorrow. The same minute the Public Record goes live.
-    로사: 오전 6시. 내일. 퍼블릭 레코드가 공개되는 바로 그 분.
+    로사: 오전 6시. 내일. 퍼블릭 레코드가 공개되는 바로 그 순간.
 
 089. ELI: Six a.m. exactly. Got it. And the Public Record's story, does it go up at the same time? Six a.m.?
     일라이: 오전 6시 정각. 알았어. 그리고 퍼블릭 레코드 기사도 같은 시간에 올라가? 6시?
 
 090. MIRIAM: Six a.m. Eastern. We push the button, and you push yours.
-    미리엄: 동부 시간 오전 6시. 우리가 버튼 누르고, 당신네도 누르는 거예요.
+    미리엄: 동부 시간 오전 6시. 우리가 버튼 누르고, 그쪽도 누르는 거예요.
 
 091. ELI: Got it. Six a.m. I'll set an alarm. Three alarms.
     일라이: 알았어. 6시. 알람 맞출게. 세 개.
@@ -390,7 +390,7 @@
     칼: 물론이죠.
 
 126. MOSS: I checked my plate this morning. Out loud. Like Denise said. It's fine. I just wanted you to know.
-    모스: 오늘 아침에 내 방탄판 확인했어요. 큰 소리로. 드니스 말대로요. 괜찮아요. 그냥 알려 드리고 싶었어요.
+    모스: 오늘 아침에 제 방탄판 확인했어요. 큰 소리로. 드니스 말대로요. 괜찮아요. 그냥 알려 드리고 싶었어요.
 
 127. CAL: Thank you, Sergeant.
     칼: 고마워요, 병장님.
@@ -399,10 +399,10 @@
     베니: 칼! 베니예요. 마누라가 전화하래서요. 크랩 케이크를 지금 시작할지 소송 끝나고 시작할지 알고 싶대요.
 
 129. CAL: Tell her now. Tell her I'll buy the first dozen.
-    칼: 지금 하시라고 해요. 첫 열두 개는 내가 산다고 전해 주시고요.
+    칼: 지금 하시라고 해요. 첫 열두 개는 제가 산다고 전해 주시고요.
 
 130. BENNY: She says you can have them for free. She says you're the only person who ever made me sleep through the night.
-    베니: 공짜로 주겠대요. 날 밤새 푹 자게 만든 유일한 사람이 당신이래요.
+    베니: 공짜로 주겠대요. 날 밤새 푹 자게 만든 유일한 사람이 칼이래요.
 
 131. MIRIAM: Cal. Five fifty-eight. We're ready.
     미리엄: 칼. 5시 58분. 준비됐어요.
@@ -411,7 +411,7 @@
     칼: 우리도 준비됐어요.
 
 133. MIRIAM: Abe says, for the record, he's never been this nervous.
-    미리엄: 에이브가 기록을 위해 말하는데, 이렇게 긴장한 적이 처음이래요.
+    미리엄: 에이브가 분명히 해 두고 싶대요. 이렇게 긴장한 건 처음이래요.
 
 134. GWEN: Tell Abe I'm not here, and I'm very nervous too.
     그웬: 에이브한테 전해 줘요. 난 여기 없고, 나도 엄청 긴장된다고.
@@ -456,7 +456,7 @@
     로사: 그럴 거야. 매년. 남은 평생 동안.
 
 148. MIRIAM: Six a.m. Rosa, it's your story too. You say it.
-    미리엄: 오전 6시. 로사, 당신 기사이기도 해요. 당신이 말해요.
+    미리엄: 오전 6시. 로사, 로사 기사이기도 해요. 로사가 말해요.
 
 149. ROSA: Eli. Miriam. Both buttons.
     로사: 일라이. 미리엄. 버튼 둘 다.
@@ -468,7 +468,7 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **something's on fire** — 뭔가에 불이 붙었다 (급한 일) (003)
+- **something's on fire** — 뭔가 불이 났다 (급한 일) (003)
 - **joint investigation** — 공동 취재 (008)
 - **stolen property** — 장물, 훔친 재산 (009)
 - **re-report** — 다시 취재하다 (011)
@@ -477,7 +477,7 @@
 - **I'd expect nothing less.** — 당연히 그래야죠 (018)
 - **exercise one's right** — 권리를 행사하다 (029)
 - **sign (something) out** — 반출 서명하다 (029)
-- **Facts in your head belong to you.** — 머릿속 사실은 당신 것이다 (051)
+- **Facts in your head belong to you.** — 머릿속 사실은 본인 것이다 (051)
 - **cooperation** — 협조 (061)
 - **That's not acceptable.** — 용납할 수 없다 (066)
 - **consequences** — (따르는) 결과, 대가 (115)

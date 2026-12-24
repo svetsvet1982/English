@@ -144,7 +144,7 @@
     클레어: 그 작은 올림푸스. 당연하죠. 그럼 온 더 레코드로. 난 예의상 여기 온 거예요, 칼. 베카는 새 직장이 있고, 좋은 아파트가 있고, 대출도 있어요. 행복해요. 작년에 자기 선택을 했죠.
 
 044. CAL: Her phone was infected with spyware while she was reporting on Fenwick. Your client's town. Do you know anything about that?
-    칼: 펜윅을 취재하는 동안 그 사람 폰이 스파이웨어에 감염됐어요. 당신 고객의 마을이죠. 그것에 대해 아는 거 있어요?
+    칼: 펜윅을 취재하는 동안 그 사람 폰이 스파이웨어에 감염됐어요. 당신 고객의 마을이죠. 그 일에 대해 아는 거 있어요?
 
 045. CLAIRE: I'm not a technical person. I can barely use my own phone. My assistant does everything.
     클레어: 난 기술 쪽 사람이 아니에요. 내 폰도 겨우 써요. 비서가 다 해 줘요.
@@ -177,7 +177,7 @@
     칼: "어른답게 해결합시다." 뒷면에 그렇게 쓰셨잖아요.
 
 055. CLAIRE: I write that on everything. It's my signature. Cal, listen to me. This is the advice. Stop looking outside your house. Look inside it.
-    클레어: 난 모든 데 그렇게 써요. 내 서명 같은 거죠. 칼, 들어요. 이게 조언이에요. 집 밖을 보지 말고, 집 안을 봐요.
+    클레어: 난 모든 데 그렇게 써요. 내 트레이드마크 같은 거죠. 칼, 들어요. 이게 조언이에요. 집 밖을 보지 말고, 집 안을 봐요.
 
 056. CAL: What does that mean?
     칼: 그게 무슨 뜻이에요?
@@ -201,7 +201,7 @@
     칼: 내 건 내가 낼게요.
 
 063. CLAIRE: I know you will. That's what I like about you. Goodbye, Cal.
-    클레어: 그럴 줄 알아요. 그게 당신 맘에 드는 점이에요. 잘 가요, 칼.
+    클레어: 그럴 줄 알아요. 그래서 당신이 맘에 들어요. 잘 가요, 칼.
 
 064. DEZ: I saw her come out. Black SUV, Pennsylvania plates. She waved at me.
     데즈: 그 여자 나오는 거 봤어. 검은 SUV, 펜실베이니아 번호판. 나한테 손을 흔들더라.
@@ -245,7 +245,7 @@
 077. DEZ: Before you left.
     데즈: 네가 떠나기 전부터.
 
-078. CAL: There's a pay phone by the gas pumps. I'm calling Becca. From her clean phone.
+078. CAL: There's a pay phone by the gas pumps. I'm calling Becca. On her clean phone.
     칼: 주유기 옆에 공중전화 있어. 베카한테 전화할게. 그 사람 깨끗한 폰으로.
 
 079. BECCA: Hello?
@@ -267,7 +267,7 @@
     칼: 누구한테 말했어요? 누구라도?
 
 085. BECCA: Nobody. I swear. I only talked about it on this phone. The one Nadia gave me. To you, on Saturday. Nobody else knows this number.
-    베카: 아무도요. 맹세해요. 이 폰으로만 얘기했어요. 나디아가 준 거요. 토요일에 당신한테요. 이 번호는 다른 아무도 몰라요.
+    베카: 아무도요. 맹세해요. 이 폰으로만 얘기했어요. 나디아가 준 거요. 토요일에 당신한테요. 이 번호는 다른 사람은 아무도 몰라요.
 
 086. CAL: And you didn't say the place on Saturday. Neither did I.
     칼: 그리고 토요일에 장소는 말 안 했죠. 나도 안 했고요.
@@ -312,7 +312,7 @@
     로사: 해 봐.
 
 100. DEZ: How could Claire have known? Option one. Cal's car had a tracker. I checked it in Wheeling. Nothing. And she was there before him anyway. Ruled out.
-    데즈: 클레어가 어떻게 알 수 있었을까? 첫째. 칼 차에 추적기가 있었다. 휠링에서 확인했어. 없었어. 그리고 어차피 그 여자가 먼저 와 있었고. 제외.
+    데즈: 클레어가 어떻게 알 수 있었을까? 첫째, 칼 차에 추적기가 있었을 가능성. 휠링에서 확인했어. 없었어. 그리고 어차피 그 여자가 먼저 와 있었고. 제외.
 
 101. ROSA: Option two.
     로사: 둘째.
@@ -338,7 +338,7 @@
 108. ROSA: Can we check the flights?
     로사: 비행기는 확인할 수 있어?
 
-109. DEZ: Not without breaking a law. But the waitress said Claire arrived at one fifteen. The first flight from Washington to Pittsburgh lands at eight. She had time either way.
+109. DEZ: Not without breaking the law. But the waitress said Claire arrived at one fifteen. The first flight from Washington to Pittsburgh lands at eight. She had time either way.
     데즈: 법을 어기지 않고는 못 해. 근데 종업원 말로는 클레어가 1시 15분에 왔대. 워싱턴발 피츠버그행 첫 비행기는 8시에 도착해. 어느 쪽이든 시간은 있었어.
 
 110. ROSA: So the letter is possible.
@@ -369,7 +369,7 @@
     로사: 그럼 진짜 하고 싶은 말을 해.
 
 119. CAL: Eight people were in the room when we planned Wheeling. Eight people have seen the rice box. Pilgrim said someone told them about Dubai. Claire said "look closer to home."
-    칼: 휠링을 계획할 때 방에 여덟 명이 있었어. 쌀통을 본 것도 여덟 명이야. 필그림은 누가 두바이를 말해 줬다고 했어. 클레어는 "집에서 더 가까운 데를 봐"라고 했고.
+    칼: 휠링을 계획할 때 방에 여덟 명이 있었어. 쌀통을 본 것도 여덟 명이야. 필그림은 누가 그쪽에 두바이 얘기를 흘렸다고 했어. 클레어는 "집에서 더 가까운 데를 봐"라고 했고.
 
 120. ROSA: Claire Montague is a professional liar. She wants us to fight each other. That's the oldest trick there is. "Look closer to home" might be the whole plan.
     로사: 클레어 몬태규는 전문 거짓말쟁이야. 우리가 서로 싸우길 원해. 그건 제일 오래된 수법이야. "집에서 더 가까운 데를 봐"가 계획 전부일 수도 있어.
@@ -396,7 +396,7 @@
     칼: 알아.
 
 128. ROSA: Which is exactly why we have to find out. If someone in that room is talking, I can't trust anyone. And if no one is, I owe every one of them the truth.
-    로사: 그래서 더더욱 알아내야 해. 그 방의 누가 말하고 있다면 난 아무도 못 믿어. 그리고 아무도 아니라면, 그 사람들 모두한테 진실을 빚지고 있는 거고.
+    로사: 그래서 더더욱 알아내야 해. 그 방의 누가 말하고 있다면 난 아무도 못 믿어. 그리고 아무도 아니라면, 그 사람들 모두의 결백을 밝혀 줘야 하고.
 
 129. DEZ: So how do we find out?
     데즈: 그럼 어떻게 알아내?
@@ -444,7 +444,7 @@
     데즈: 그러니까 유출자가 늘 나쁜 사람인 건 아니네.
 
 144. ROSA: The leak is almost never a bad person, Dez. It's a scared person, with someone they love in somebody else's hands.
-    로사: 유출자는 거의 절대 나쁜 사람이 아니야, 데즈. 사랑하는 누군가가 남의 손에 쥐여 있는, 겁먹은 사람이지.
+    로사: 유출자가 나쁜 사람인 경우는 거의 없어, 데즈. 사랑하는 누군가가 남의 손에 쥐여 있는, 겁먹은 사람이지.
 
 145. CAL: So we do it. A canary trap.
     칼: 그럼 하자. 카나리아 함정.

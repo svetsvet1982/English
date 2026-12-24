@@ -20,7 +20,7 @@
 002. GRACE: Ms. Dunlap. Peg. This is Dez.
     그레이스: 던랩 씨. 페그. 이쪽은 데즈예요.
 
-003. PEG: The young man with the parking garage sign. You're bigger than on the screen.
+003. PEG: The young man with the parking garage sign. You're bigger than you look on the screen.
     페그: 주차 건물 표지판 청년. 화면보다 크네요.
 
 004. DEZ: Everyone says that.
@@ -95,8 +95,8 @@
 027. GRACE: "Data sources: commercial consumer profiles; voter contact records; analysis by Ridgeline Advisory."
     그레이스: "데이터 출처: 상업용 소비자 프로필, 유권자 접촉 기록, 리지라인 어드바이저리 분석."
 
-028. DEZ: "Voter contact records." That's what we called. At the phone bank.
-    데즈: "유권자 접촉 기록." 그게 우리가 전화로 한 거야. 폰 뱅크에서.
+028. DEZ: "Voter contact records." That's what we did at the phone bank. The calls.
+    데즈: "유권자 접촉 기록." 그게 우리가 폰 뱅크에서 한 거야. 그 전화들.
 
 029. PEG: You called people? For the campaign?
     페그: 사람들한테 전화했어요? 캠프를 위해?
@@ -138,7 +138,7 @@
     루벤: 그레이스? 그레이스 윤? 언론사? 토요일인데. 별일 없어요?
 
 042. GRACE: Ruben. I'm in Laurel County. Can we meet? Today? It's important. It's about you. And Tuesday.
-    그레이스: 루벤. 나 로럴 카운티에 있어요. 만날 수 있어요? 오늘? 중요한 일이에요. 루벤에 관한 거예요. 그리고 화요일.
+    그레이스: 루벤. 저 지금 로럴 카운티에 있어요. 만날 수 있어요? 오늘? 중요한 일이에요. 루벤에 관한 거예요. 그리고 화요일.
 
 043. RUBEN: I'm at work. The VA clinic. I have lunch at one. The parking lot. My truck is the blue one with the Army sticker.
     루벤: 일하는 중이에요. 보훈 병원. 1시에 점심이에요. 주차장. 내 트럭은 육군 스티커 붙은 파란 거예요.
@@ -150,7 +150,7 @@
     데즈: 고맙다고 전해 줘요.
 
 046. RUBEN: What is it? You sounded scared on the phone.
-    루벤: 뭔데요? 전화로 겁먹은 목소리였어요.
+    루벤: 뭔데요? 전화 목소리가 겁먹은 것 같았어요.
 
 047. GRACE: Ruben. A group sent the county a list. Thirty thousand people. They say they're probably not citizens. They want the county to remove them from the voter roll. Before Tuesday.
     그레이스: 루벤. 어떤 단체가 카운티에 명단을 보냈어요. 3만 명. 아마 시민권자가 아니래요. 화요일 전에 카운티가 유권자 명부에서 지우길 원하고요.
@@ -182,8 +182,8 @@
 056. RUBEN: Then why does the list exist?
     루벤: 그럼 그 명단은 왜 있는 거예요?
 
-057. GRACE: We think to make people like you afraid to go. Or to make people angry at the election afterward.
-    그레이스: 루벤 같은 사람들이 가기 무섭게 하려는 것 같아요. 아니면 나중에 사람들이 선거에 화나게 하려는 거거나.
+057. GRACE: We think it's to make people like you afraid to go. Or to make people angry at the election afterward.
+    그레이스: 루벤 같은 사람들이 투표하러 가기 겁나게 하려는 것 같아요. 아니면 나중에 사람들이 선거 결과에 분노하게 하려는 거거나.
 
 058. RUBEN: Who made it?
     루벤: 누가 만들었어요?
@@ -198,7 +198,7 @@
     그레이스: 안 해도 돼요.
 
 062. RUBEN: I know. Last time I said yes, a hundred people wrote to me. Veterans. Mothers. One kid in Arizona whose father was detained. They said, "Thank you for saying it out loud." This time I'll say it louder.
-    루벤: 알아요. 지난번에 좋다고 했을 때 백 명이 편지했어요. 참전 군인들. 엄마들. 아버지가 구금된 애리조나의 한 아이. "소리 내 말해 줘서 고마워요"라고 했어요. 이번엔 더 크게 말할게요.
+    루벤: 알아요. 지난번에 좋다고 했을 때 백 명이 편지를 보냈어요. 참전 군인들. 엄마들. 아버지가 구금된 애리조나의 한 아이. "소리 내 말해 줘서 고마워요"라고 했어요. 이번엔 더 크게 말할게요.
 
 063. GRACE: Paloma?
     그레이스: 팔로마는요?
@@ -243,7 +243,7 @@
     페그: "성씨 기원." 그 집안은 1890년부터 여기 살았어요. 그 아버지가 우리 할아버지랑 같이 탄광에서 일했어요.
 
 077. AGNES: Come in. Come in. Peg called. She said a big man and a young girl were coming. With tamales. I have coffee. Real coffee. Not the stuff at the county office.
-    아그네스: 들어와요. 들어와요. 페그가 전화했어. 덩치 큰 남자랑 젊은 아가씨가 온다고. 타말레 들고. 커피 있어. 진짜 커피. 카운티 사무실 거 말고.
+    아그네스: 들어와, 들어와. 페그가 전화했어. 덩치 큰 남자랑 젊은 아가씨가 온다고. 타말레 들고. 커피 있어. 진짜 커피. 카운티 사무실 거 말고.
 
 078. DEZ: Mrs. Pelc. Do you remember me? I called you two weeks ago. From the Corwin campaign.
     데즈: 펠크 부인. 저 기억하세요? 2주 전에 전화했었어요. 코윈 캠프에서.
@@ -300,7 +300,7 @@
     아그네스: 미안해하지 마. 자기가 명단을 만든 게 아니잖아. 전화해서 할머니가 케이크 얘기를 9분 동안 하는 걸 들어 줬지. 내 손자도 그렇게는 안 해.
 
 096. GWEN: Grace. Dez. Listen. Two people. Ruben and Agnes. Both said no to the campaign on the phone. Both are on the list. One by a call Dez made himself. With a line on the list saying "voter contact records."
-    그웬: 그레이스. 데즈. 들어요. 두 사람. 루벤과 아그네스. 둘 다 전화로 캠프에 아니라고 했어요. 둘 다 명단에 있고요. 하나는 데즈가 직접 건 전화로. 명단엔 "유권자 접촉 기록"이라는 줄이 있고요.
+    그웬: 그레이스. 데즈. 들어요. 두 사람. 루벤과 아그네스. 둘 다 전화로 캠프에 아니라고 했어요. 둘 다 명단에 있고요. 한 명은 데즈가 직접 건 전화에서 그렇게 답했고요. 명단엔 "유권자 접촉 기록"이라는 줄이 있고요.
 
 097. GRACE: Is it enough?
     그레이스: 충분해요?
@@ -327,7 +327,7 @@
     페그: 0명. 200명 중에. 단 한 명도.
 
 105. GWEN: That's the story. A flawed list. Tested honestly. By the people whose job it is. On the record.
-    그웬: 그게 기사예요. 결함 있는 명단. 정직하게 검증된. 그게 직업인 사람들에 의해. 실명으로.
+    그웬: 그게 기사예요. 결함 있는 명단. 그 일을 맡은 사람들이 정직하게 검증했고. 실명으로.
 
 106. GRACE: A flawed list.
     그레이스: 결함 있는 명단.
@@ -360,7 +360,7 @@
     프리야: 알아요. 근데 페그한테 온 편지는 한 변호사가 서명했어요. 그리고 그 변호사의 로펌이 포럼 세금 신고서에 거래처로 올라 있어요. "법률 서비스" 명목으로 40만 달러 받았고요.
 
 116. GWEN: Now that's two public documents side by side.
-    그웬: 그건 공개 문서 두 개가 나란히 있는 거네요.
+    그웬: 이제야 공개 문서 두 개가 나란히 놓이네요.
 
 117. MRS. OH: Grace? Grace. Is it true? Thirty thousand people?
     미세스 오: 그레이스? 그레이스. 사실이야? 3만 명?
@@ -369,13 +369,13 @@
     그레이스: 사실이에요, 미세스 오. 3만 명. 그리고 1947년에 말 타고 온 의사 덕에 자기 집에서 태어난 할머니.
 
 119. MRS. OH: I waited fourteen years to vote. And someone wants to take it from people who were born here.
-    미세스 오: 난 투표하려고 14년을 기다렸어. 그리고 누가 여기서 태어난 사람들한테서 그걸 뺏으려고 하네.
+    미세스 오: 난 투표하려고 14년을 기다렸어. 그런데 누가 여기서 태어난 사람들한테서 그걸 뺏으려고 하네.
 
 120. GRACE: Peg says nobody comes off.
     그레이스: 페그는 아무도 안 지운대요.
 
 121. MRS. OH: Good. Tell her she's a good woman. Tell her I said so. A laundromat lady in Washington.
-    미세스 오: 잘했네. 좋은 여자라고 전해. 내가 그랬다고. 워싱턴의 빨래방 아줌마가.
+    미세스 오: 잘했네. 좋은 사람이라고 전해. 내가 그랬다고. 워싱턴의 빨래방 아줌마가.
 
 122. PEG: Tell her thank you. And tell her I read about her. "We wash clothes. They wash money." My staff put it on the break room wall.
     페그: 고맙다고 전해 줘요. 그리고 그분 얘기 읽었다고 전해 줘요. "우리는 옷을 빨고, 그 사람들은 돈을 빤다." 우리 직원들이 휴게실 벽에 붙여 놨어요.
@@ -390,7 +390,7 @@
     미세스 오: 그럼 인터넷이 한 번은 맞았네.
 
 126. CAL: Grace. You've got it. The list. Ruben. Agnes. Peg's test. Two hundred names, zero non-citizens. The data line. The lawyer paid by the Forum.
-    칼: 그레이스. 다 있어. 명단. 루벤. 아그네스. 페그의 검증. 이름 200개, 비시민권자 0명. 데이터 줄. 포럼한테 돈 받은 변호사.
+    칼: 그레이스. 다 갖췄네. 명단. 루벤. 아그네스. 페그의 검증. 이름 200개, 비시민권자 0명. 데이터 줄. 포럼한테 돈 받은 변호사.
 
 127. GRACE: I know.
     그레이스: 알아요.
@@ -398,7 +398,7 @@
 128. CAL: Then what's wrong? You sound like you did on Friday.
     칼: 그럼 뭐가 문제야? 금요일처럼 말하네.
 
-129. GRACE: It's Saturday night. The election is Tuesday. Publish Sunday or Monday, people say we tried to change the election. Wait until Wednesday, and thirty thousand people in Laurel County might not know they're still allowed to vote. Some of them got letters too.
+129. GRACE: It's Saturday night. The election is Tuesday. Publish Sunday or Monday, and people say we tried to change the election. Wait until Wednesday, and thirty thousand people in Laurel County might not know they're still allowed to vote. Some of them got letters too.
     그레이스: 토요일 밤이에요. 선거는 화요일이고요. 일요일이나 월요일에 내면 선거를 바꾸려 했다고 할 거예요. 수요일까지 기다리면 로럴 카운티 3만 명이 자기가 아직 투표할 수 있다는 걸 모를 수도 있어요. 그중 일부는 편지도 받았어요.
 
 130. CAL: Letters?
@@ -447,13 +447,13 @@
     그웬: 그게 방화벽이에요. 전화 너머. 지금.
 
 145. GRACE: Wait, can I ask something? Gwen, what do I do?
-    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그웬, 나 어떻게 해요?
+    그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 그웬, 저 어떻게 해야 해요?
 
 146. GWEN: That's not my question to answer. That's the editor's.
     그웬: 그건 내가 답할 질문이 아니에요. 편집장 질문이죠.
 
 147. GRACE: I'm not the editor.
-    그레이스: 난 편집장이 아니에요.
+    그레이스: 전 편집장이 아니에요.
 
 148. GWEN: This week you are. Rosa said so.
     그웬: 이번 주엔 맞아요. 로사가 그랬잖아요.

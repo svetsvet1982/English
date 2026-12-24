@@ -27,13 +27,13 @@
     칼: 커피 주세요.
 
 005. ABIGAIL: Mr. Brennan. I've read everything you've written since the hospital series. And Ms. Delgado, I read your reporting from Sarajevo when I was in college. It's the reason I care about journalism at all.
-    애비게일: 브레넌 씨. 병원 시리즈 이후 쓰신 건 다 읽었어요. 그리고 델가도 씨, 대학 때 사라예보에서 쓰신 기사를 읽었어요. 제가 언론에 관심을 갖게 된 이유 그 자체죠.
+    애비게일: 브레넌 씨. 병원 시리즈 이후 쓰신 건 다 읽었어요. 그리고 델가도 씨, 대학 때 사라예보에서 쓰신 기사를 읽었어요. 애초에 제가 언론에 관심을 갖게 된 게 그 기사 덕분이에요.
 
 006. ROSA: That was a long time ago.
     로사: 아주 오래전 일이에요.
 
 007. ABIGAIL: Some things don't get old. Let me tell you why you're here. The Thorne Foundation gives away about forty million dollars a year. Libraries, schools, science. And for the last five years, local journalism. Because local journalism is dying, and nobody seems to care.
-    애비게일: 어떤 건 낡지 않죠. 왜 오시라고 했는지 말씀드릴게요. 손 재단은 1년에 약 4,000만 달러를 기부해요. 도서관, 학교, 과학. 그리고 지난 5년간은 지역 언론에도요. 지역 언론이 죽어 가는데 아무도 신경 쓰지 않는 것 같아서요.
+    애비게일: 세월이 지나도 바래지 않는 것도 있죠. 왜 오시라고 했는지 말씀드릴게요. 손 재단은 1년에 약 4,000만 달러를 기부해요. 도서관, 학교, 과학. 그리고 지난 5년간은 지역 언론에도요. 지역 언론이 죽어 가는데 아무도 신경 쓰지 않는 것 같아서요.
 
 008. CAL: We care.
     칼: 저흰 신경 써요.
@@ -102,7 +102,7 @@
     애비게일: 월터 크롱카이트가 당신을 노려보고 있네요.
 
 030. ROSA: I'm not a lawyer. He's safe.
-    로사: 전 변호사가 아니에요. 걔는 안전해요.
+    로사: 전 변호사가 아니니까 괜찮아요.
 
 031. ABIGAIL: What would you need? To accept the money?
     애비게일: 뭐가 필요하세요? 이 돈을 받으려면?
@@ -117,7 +117,7 @@
     로사: 그웬이 썼고, 내가 서명했어. "재단은 편집 결정에 어떤 역할도 하지 않는다. 재단은 보도 전에 기사를 보지 않는다. 더 베이스먼트가 재단이나 관계 기관을 보도할 경우, 기사에 이 후원 사실을 밝힌다."
 
 035. ABIGAIL: So if you wrote about my brother's company, you'd say in the story that I give you money.
-    애비게일: 그러니까 오빠 회사에 대해 쓰면, 기사에 내가 당신들한테 돈을 준다고 밝히겠다는 거네요.
+    애비게일: 그러니까 오빠 회사에 대해 쓰면, 기사에 제가 돈을 댄다고 밝히겠다는 거네요.
 
 036. ROSA: In the first paragraph. So readers can decide for themselves whether we were fair.
     로사: 첫 문단에요. 우리가 공정했는지 독자들이 스스로 판단할 수 있게요.
@@ -150,7 +150,7 @@
     로사: 우릴 시험하셨네요.
 
 046. ABIGAIL: Of course I tested you. If you'd said yes, I'd have given the money to someone else. I don't want a newsroom that calls me before it publishes. I want one that scares me a little.
-    애비게일: 당연히 시험했죠. 승낙했으면 다른 데 돈을 줬을 거예요. 보도 전에 나한테 전화하는 언론사는 원하지 않아요. 날 조금 겁나게 하는 언론사를 원하죠.
+    애비게일: 당연히 시험했죠. 승낙했으면 다른 데 돈을 줬을 거예요. 보도 전에 저한테 전화하는 언론사는 원하지 않아요. 절 조금 겁나게 하는 언론사를 원하죠.
 
 047. CAL: Do we scare you?
     칼: 저희가 겁나세요?
@@ -207,7 +207,7 @@
     그레이스: 반지하. 반쯤 지하인 집이요. 우리 할머니도 부산에서 그런 데 사셨어요.
 
 065. MRS. OH: Everybody's grandmother lived in one. That's how we came up. From underneath.
-    미세스 오: 다들 할머니가 그런 데 살았지. 그렇게 올라온 거야. 밑에서부터.
+    미세스 오: 누구네 할머니든 다 그런 데 살았지. 그렇게 올라온 거야. 밑에서부터.
 
 066. ROSA: Mrs. Oh, can I ask something? Why did you give us such a low rent? You don't even know us.
     로사: 미세스 오, 하나 여쭤봐도 될까요? 왜 저희한테 그렇게 싼 월세를 주셨어요? 저희를 알지도 못하시잖아요.
@@ -264,7 +264,7 @@
     칼: 한 번도요?
 
 084. JORDAN: Almost never. I found one in the armor story.
-    조던: 거의 한 번도요. 방탄 장비 기사에선 하나 찾았어요.
+    조던: 거의 없죠. 방탄 장비 기사에선 하나 찾았어요.
 
 085. CAL: You found a mistake in the armor story?
     칼: 방탄 장비 기사에서 실수를 찾았다고요?
@@ -309,7 +309,7 @@
     그레이스: 잠깐, 뭐 하나 여쭤봐도 돼요? 팩트체커가 실제로 뭘 하는 거예요? 여기서요? 우리가 이미 다 직접 확인하잖아요.
 
 099. JORDAN: You check what you think is true. I check what you think is true against what's actually written down. Reporters fall in love with their stories. Fact-checkers never do. We're the ones who say, "Are you sure?"
-    조던: 기자들은 자기가 사실이라고 생각하는 걸 확인하죠. 전 그게 실제로 기록된 것과 맞는지 확인해요. 기자들은 자기 기사와 사랑에 빠져요. 팩트체커는 절대 안 그래요. 우린 "확실해요?"라고 묻는 사람들이에요.
+    조던: 여러분은 사실이라고 생각하는 걸 확인하죠. 전 그걸 실제로 기록된 것과 대조해요. 기자들은 자기 기사와 사랑에 빠져요. 팩트체커는 절대 안 그래요. 우린 "확실해요?"라고 묻는 사람들이에요.
 
 100. CAL: Rosa says that all the time.
     칼: 로사가 맨날 하는 말이에요.
@@ -333,7 +333,7 @@
     그레이스: 좋은 사람 같아요.
 
 107. CAL: He found a mistake in my story in front of my editor. In his job interview.
-    칼: 면접 자리에서 편집장 앞에서 내 기사 실수를 찾아냈어.
+    칼: 면접 보면서, 그것도 내 편집장 앞에서 내 기사 실수를 찾아냈어.
 
 108. GRACE: So you don't like him?
     그레이스: 그래서 마음에 안 드세요?
@@ -429,18 +429,18 @@
     로사: 스피커로.
 
 139. NADIA: Grace? Good morning. I didn't sleep. I want to tell you that first, so you understand my voice.
-    나디아: 그레이스? 좋은 아침이에요. 못 잤어요. 그걸 먼저 말해 둘게요. 내 목소리를 이해하도록.
+    나디아: 그레이스? 좋은 아침이에요. 못 잤어요. 그것부터 말해 둘게요. 목소리가 왜 이런지 아시라고요.
 
 140. GRACE: What did you find?
     그레이스: 뭘 찾으셨어요?
 
 141. NADIA: Your activist's phone isn't just getting hot. It's been infected. With something I've only seen twice in my career. Something very expensive.
-    나디아: 그 활동가 폰은 그냥 뜨거워지는 게 아니에요. 감염됐어요. 내 경력에서 두 번밖에 본 적 없는 거에 감염됐어요. 아주 비싼 거요.
+    나디아: 그 활동가 폰은 그냥 뜨거워지는 게 아니에요. 감염됐어요. 제 경력에서 딱 두 번 본 것에요. 아주 비싼 거요.
 
 142. CAL: What kind of something?
     칼: 어떤 거요?
 
-143. NADIA: Spyware. The kind that can read every message, turn on the microphone, turn on the camera, and track the phone's location, every second. And she never clicked anything. She never opened a strange link.
+143. NADIA: Spyware. The kind that can read every message, turn on the microphone, turn on the camera, and track the phone's location every second. And she never clicked anything. She never opened a strange link.
     나디아: 스파이웨어요. 모든 메시지를 읽고, 마이크를 켜고, 카메라를 켜고, 휴대폰 위치를 매초 추적할 수 있는 종류요. 그리고 그분은 아무것도 클릭하지 않았어요. 이상한 링크도 열지 않았고요.
 
 144. GRACE: Then how did it get on her phone?
