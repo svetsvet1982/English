@@ -74,10 +74,10 @@
 020. BRAD: That's kind of the point of a buyout.
     브래드: 그게 바이아웃의 핵심이잖아요.
 
-021. MAYA: Here's our side. Two years usage. North America plus online. Day rate separate from usage.
+021. MAYA: Here's our side. Two years' usage. North America plus online. Day rate separate from usage.
     마야: 저희 조건은 이래요. 사용 기간 2년. 북미 지역과 온라인. 촬영 일당은 사용료와 별도.
 
-022. MAYA: That's a twenty thousand day rate for Jules and Kai, and ten for each of the new faces, for two shoot days.
+022. MAYA: That's a twenty-thousand day rate for Jules and Kai, and ten for each of the new faces, for two shoot days.
     마야: 줄스와 카이는 일당 2만, 신인은 각 1만이에요. 촬영 이틀 기준으로요.
 
 023. BRAD: And usage on top of that?
@@ -92,8 +92,8 @@
 026. ETHAN: It comes to about four-eighty total, with a renewal option at year two. That way, you get to keep the faces you built, instead of starting over.
     이선: 총 48만 정도 돼요. 2년 차에 갱신 옵션 붙여서요. 그러면 처음부터 다시 시작할 필요 없이, 키운 얼굴을 계속 쓰실 수 있죠.
 
-027. BRAD: Four-eighty. My boss is definitely going to make a noise.
-    브래드: 48만. 저희 상사가 분명 무슨 소리를 낼 거예요.
+027. BRAD: Four-eighty. My boss is definitely going to have a few things to say.
+    브래드: 48만. 저희 상사가 분명 한마디 할 거예요.
 
 028. ETHAN: Look, Vanta would ask for double that. And for double, you'd get girls who post your jacket once and forget about it the next day.
     이선: 보세요, 반타면 그 두 배 불러요. 그리고 두 배 내고, 재킷 한 번 올리고 다음 날 잊어버리는 모델을 받으시겠죠.
@@ -105,7 +105,7 @@
     이선: 일부는요. 오늘은 안 파헤칠게요.
 
 031. BRAD: Okay. Let me step out and call upstairs, because this is above my pay grade. Help yourselves to the snacks. The almonds are organic.
-    브래드: 좋아요. 잠깐 나가서 위층에 전화해 볼게요, 이건 제 선을 넘는 거라서요. 간식 드세요. 아몬드는 유기농이에요.
+    브래드: 좋아요. 잠깐 나가서 위층에 전화해 볼게요, 이건 제 권한 밖이라서요. 간식 드세요. 아몬드는 유기농이에요.
 
 032. MAYA: Did you just say "four-eighty" like it was nothing?
     마야: 방금 "48만"을 아무렇지도 않게 말한 거예요?
@@ -123,7 +123,7 @@
     마야: 양말 카탈로그보다 커요. 아몬드 하나 드세요. 창백해 보여요.
 
 037. BRAD: Okay. I've got good news and one small note. The good news is four-eighty, two years, with the renewal option. Done.
-    브래드: 자. 좋은 소식이랑 작은 메모 하나 있어요. 좋은 소식은 48만, 2년, 갱신 옵션 포함. 확정이에요.
+    브래드: 자. 좋은 소식이랑 작은 참고 사항 하나 있어요. 좋은 소식은 48만, 2년, 갱신 옵션 포함. 확정이에요.
 
 038. ETHAN: Done?
     이선: 확정이요?
@@ -132,7 +132,7 @@
     브래드: 확정이에요. 계약서는 수요일까지 보내 드리고, 촬영은 이번 주 목, 금이에요. 레드훅 물가에 있는 오래된 창고에서요.
 
 040. MAYA: And the small note?
-    마야: 작은 메모는요?
+    마야: 참고 사항은요?
 
 041. BRAD: Photographer. It's Rick Varga. He's shot our last four campaigns. He's a genius.
     브래드: 사진작가요. 리크 바르가예요. 저희 캠페인 네 개를 연달아 찍었어요. 천재죠.
@@ -180,7 +180,7 @@
     레오: 제 엄지는 맨날 감옥 가네요. 이거 패턴이에요.
 
 056. KAI: Yo! Is it true? Is it true? Northline? The jacket that literally my whole block wears, including my grandma?
-    카이: 야! 진짜예요? 진짜? 노스라인? 우리 할머니까지, 우리 동네 사람들이 진짜 다 입는 그 재킷?
+    카이: 와! 진짜예요? 진짜? 노스라인? 우리 할머니까지, 우리 동네 사람들이 진짜 다 입는 그 재킷?
 
 057. ETHAN: It's true. You're going to be on a billboard, Kai.
     이선: 진짜야. 너 옥외 광고판에 나와, 카이.
@@ -201,7 +201,7 @@
     마야: 그리고 노스라인이 북에서 신인 세 명 골랐어. 단테, 루비, 프리야.
 
 063. LEO: Priya's actually here right now. She came in for new digitals, and she's standing by the coffee machine, hiding from everyone.
-    레오: 프리야 마침 와 있어요. 디지털 새로 찍으러 왔는데, 커피머신 옆에 서서 다들한테서 숨어 있어요.
+    레오: 프리야 마침 와 있어요. 디지털 새로 찍으러 왔는데, 커피머신 옆에 서서 다들 피해 숨어 있어요.
 
 064. PRIYA: I'm not hiding. I'm just... standing near the coffee in a quiet way.
     프리야: 숨은 거 아니에요. 그냥… 커피 근처에 조용히 서 있는 거예요.
@@ -212,8 +212,8 @@
 066. PRIYA: Me? Wait, me? I've only done, like, one test shoot in my whole life, with Marcus, in a park, in the rain.
     프리야: 저요? 잠깐만요, 저요? 저 평생 테스트 촬영 한 번밖에 안 해 봤어요. 마커스랑, 공원에서, 비 오는 날에요.
 
-067. ETHAN: And that test shoot is exactly why they picked you. Marcus made you look like a movie, even with the rain, and Northline noticed.
-    이선: 그 테스트 촬영 때문에 뽑힌 거야. 비가 왔는데도 마커스가 영화처럼 찍어 줬고, 노스라인이 그걸 알아본 거지.
+067. ETHAN: And that test shoot is exactly why they picked you. Marcus made you look like a movie star, even with the rain, and Northline noticed.
+    이선: 그 테스트 촬영 때문에 뽑힌 거야. 비가 왔는데도 마커스가 영화배우처럼 찍어 줬고, 노스라인이 그걸 알아본 거지.
 
 068. PRIYA: The thing is, my parents think modeling is a hobby. They want me to finish pharmacy school first, and honestly, part of me wants that too, so I don't know.
     프리야: 문제는 부모님이 모델 일을 취미로 생각하세요. 약대부터 마치길 바라시는데, 솔직히 저도 어느 정도는 그걸 원해서, 잘 모르겠어요.
@@ -348,7 +348,7 @@
     마야: 첫날엔 사무실에서 3월 예약 마무리해야 해서 못 가. 대신 레오가 하루 종일 현장에 있을 거야. 콜타임부터 촬영 끝날 때까지 한순간도 빠짐없이.
 
 112. LEO: Every minute. I'll bring snacks. Not the Christmas granola bar. New snacks.
-    레오: 한순간도요. 간식 가져갈게. 크리스마스 그래놀라 바 말고. 새 간식.
+    레오: 한순간도. 간식 가져갈게. 크리스마스 그래놀라 바 말고. 새 간식.
 
 113. MAYA: And I'm only one phone call away, day or night. If anything feels wrong, even a little, you call me. You hear me?
     마야: 그리고 난 전화 한 통이면 가, 낮이든 밤이든. 뭔가 조금이라도 이상하면 전화해. 알았지?
@@ -360,7 +360,7 @@
     이선: 야. 다들 갔어. 넌 왜 아직 보드만 보고 있어?
 
 116. MAYA: Just looking at the word "Northline," in big letters. I wrote it way too big, like I was afraid it would disappear.
-    마야: 그냥 "노스라인"이라는 글자 보고 있어요. 크게 썼네요. 사라질까 봐 겁난 사람처럼 너무 크게 썼어요.
+    마야: 그냥 큼지막하게 써 놓은 "노스라인" 글자 보고 있어요. 사라질까 봐 겁난 사람처럼 너무 크게 썼네요.
 
 117. ETHAN: It's a big word today. You okay?
     이선: 오늘은 큰 단어잖아. 괜찮아?

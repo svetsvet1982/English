@@ -83,7 +83,7 @@
 023. LEO: Saturday morning, no problem. Ten cards, two hundred each, which makes two thousand cards. Easy.
     레오: 토요일 아침에요, 문제없어요. 카드 열 종에 각 200장이니까 2,000장. 쉬워요.
 
-024. RITA: Fourteen hundred dollars of "easy," Leo. I can hear you, by the way. I'm on speaker, and I've been on speaker the whole time, so watch your language.
+024. RITA: Fourteen hundred dollars of "easy," Leo. I can hear you, by the way. I'm on speaker, and I've been on speaker the whole time, so watch what you say.
     리타: 1,400달러짜리 '쉬움'이네, 레오. 그나저나 다 들린다. 나 스피커폰이야. 처음부터 계속 스피커폰이었으니까 말 조심해.
 
 025. LEO: Rita! I forgot you were on. Hi, Rita.
@@ -96,7 +96,7 @@
     레오: 저 세 번 확인해요. 완전 시스템이에요. 색깔별로.
 
 028. MARCUS: Okay, the twins. Who's who? Don't tell me. I'll guess wrong anyway.
-    마커스: 자, 쌍둥이. 누가 누구야? 말하지 마. 어차피 틀리게 맞힐 거야.
+    마커스: 자, 쌍둥이. 누가 누구야? 말하지 마. 어차피 틀릴 거야.
 
 029. NORA: Can I ask Jules something while they're shooting the twins?
     노라: 쌍둥이 찍는 동안 줄스한테 뭐 좀 물어봐도 돼요?
@@ -117,7 +117,7 @@
     줄스: 이상해요. 제 엉덩이가 34인데, 이제 모르는 사람들도 그걸 알게 되잖아요. 할머니라면 나 말고는 아무도 알 바 아니라고 하실 거예요.
 
 035. MAYA: In this business, it's everybody's business. But we only print what's true, even when a client would prefer a smaller number.
-    마야: 이 업계에선 모두가 알 바예요. 대신 우린 사실만 인쇄해요. 클라이언트가 더 작은 숫자를 원해도요.
+    마야: 이 업계에선 다들 알아야 하는 일이에요. 대신 우린 사실만 인쇄해요. 클라이언트가 더 작은 숫자를 원해도요.
 
 036. NORA: Some agencies don't?
     노라: 안 그러는 에이전시도 있어요?
@@ -186,10 +186,10 @@
     비니: 우리 기계는 보낸 대로 정확히 찍어, 꼬마. 기계가 원래 그래. 봐, 이게 네 파일이야. 토요일 아침 여섯 시에 메일로 보낸 거.
 
 058. VINNY: The photos are in one order, but the numbers are in alphabetical order, which means nothing matches. Not one card.
-    비니: 사진은 이 순서인데, 숫자는 알파벳 순서야. 그러니까 하나도 안 맞잖아. 한 장도.
+    비니: 사진은 원래 순서대로인데, 숫자는 알파벳 순서야. 그러니까 하나도 안 맞잖아. 한 장도.
 
 059. LEO: No. No, no, no. I sorted the spreadsheet at two in the morning, after three energy drinks, and I didn't check it again. I sorted it. Oh my God.
-    레오: 아니. 아니, 아니. 새벽 두 시에 에너지 드링크 세 캔 마시고 스프레드시트를 정렬했는데, 다시 확인을 안 했어요. 제가 정렬했어. 맙소사.
+    레오: 아니. 아니, 아니. 새벽 두 시에 에너지 드링크 세 캔 마시고 스프레드시트를 정렬했는데, 다시 확인을 안 했어요. 제가 정렬해 버렸어요. 맙소사.
 
 060. MAYA: And "Hail"?
     마야: 그리고 '우박'은?
@@ -198,7 +198,7 @@
     레오: 자동 수정이요. 토할 것 같아요. 쓰레기통 있어요? 됐어요, 박스에 할게요.
 
 062. KAI: Yo, breathe, man. It's paper. Nobody died.
-    카이: 야, 숨 쉬어요. 종이잖아요. 아무도 안 죽었어요.
+    카이: 자, 숨 쉬어요. 종이잖아요. 아무도 안 죽었어요.
 
 063. MAYA: Fourteen hundred dollars died, Kai.
     마야: 1,400달러가 죽었어, 카이.
@@ -309,7 +309,7 @@
     마야: 그런 말 마. 아니, 조금은 맞아. 패션위크 전까지 연습하자, 약속해.
 
 099. MAYA: Jules. Height, five-eleven. Bust, thirty-two. Waist, twenty-five. Hips, thirty-four. Correct?
-    마야: 줄스. 키 5피트 11인치. 가슴 32. 허리 25. 엉덩이 34. 맞아요?
+    마야: 줄스. 키 5피트 11인치. 가슴 32. 허리 25. 엉덩이 34. 맞지?
 
 100. JULES: Correct. And my grandma still says it's nobody's business.
     줄스: 맞아요. 그리고 할머니는 여전히 남이 알 바 아니래요.
@@ -327,7 +327,7 @@
     리타: '헤일' 철자 제대로 쓰라고도 했지.
 
 105. ETHAN: Okay. Who do we send it to first? We need one person to love it, someone people listen to.
-    이선: 좋아. 누구한테 제일 먼저 보낼까? 이거 좋아해 줄 사람 딱 한 명이 필요해. 사람들이 그 말을 듣는 사람으로.
+    이선: 좋아. 누구한테 제일 먼저 보낼까? 이거 좋아해 줄 사람 딱 한 명이 필요해. 그 사람 말이라면 다들 귀 기울이는 사람으로.
 
 106. MAYA: Fiona Vance. She casts four shows for Fashion Week, and everyone in the industry watches what she does. If she likes it, everyone hears about it by lunch.
     마야: 피오나 밴스. 패션위크 쇼 네 개를 캐스팅하고, 업계 사람들이 다 그 사람 하는 걸 지켜봐요. 그 사람이 좋아하면 점심때쯤엔 다 소문나요.

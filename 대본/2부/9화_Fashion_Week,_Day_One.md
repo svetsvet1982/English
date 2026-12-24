@@ -50,8 +50,8 @@
 012. MAYA: Me. Maya Okafor. Jules Mercer, looks six and nineteen. Kai Moreno, looks three and twenty-two.
     마야: 저요. 마야 오카포. 줄스 머서는 6번이랑 19번, 카이 모레노는 3번이랑 22번이에요.
 
-013. DEE: Great. Call time for the guys was six-thirty, because Harlan wants all of them in hair first. First looks are at nine forty-five, and I mean nine forty-five.
-    디: 좋아요. 할런이 남자 모델 헤어를 먼저 하길 원해서 남자 콜타임은 6시 반이었어요. 첫 룩은 9시 45분이고, 진짜 9시 45분이에요.
+013. DEE: Great. Call time for the guys is six-thirty, because Harlan wants all of them in hair first. First looks are at nine forty-five, and I mean nine forty-five.
+    디: 좋아요. 할런이 남자 모델 헤어를 먼저 하길 원해서 남자 콜타임은 6시 반이에요. 첫 룩은 9시 45분이고, 진짜 9시 45분이에요.
 
 014. ETHAN: It's six-twenty, so he's still got ten minutes. Trust me, he'll be here. That kid has never missed a call time.
     이선: 지금 6시 20분이니까 아직 10분 남았어. 믿어, 올 거야. 걔는 콜타임 한 번도 안 놓쳤어.
@@ -60,7 +60,7 @@
     디: 그 자신감 좋네요. 보드에 올려 둘게요.
 
 016. LEO: I'll text him. "Bro. Where you at. Sal's coffee is getting cold."
-    레오: 제가 문자할게요. "형. 어디야. 샐네 커피 식는다."
+    레오: 제가 문자할게요. "브로. 어디야. 샐네 커피 식는다."
 
 017. ETHAN: Did he say anything last night when you confirmed with him? Anything at all that sounded off, even a little?
     이선: 어젯밤에 확인 전화했을 때 뭐 말한 거 없어? 조금이라도 이상하게 들린 거 아무거나?
@@ -137,7 +137,7 @@
 041. ETHAN: Give us until eight. If he's not here by eight, we'll fix it ourselves, and you won't have to make a single phone call.
     이선: 8시까지만 줘요. 8시까지 안 오면 우리가 알아서 해결할게요. 당신은 전화 한 통 안 해도 되게.
 
-042. FIONA: Fix it how? I have a Vanta boy sitting at the Starbucks around the corner, who is the same size and, unlike yours, actually answers his phone.
+042. FIONA: Fix it how? I have a Vanta boy sitting at the Starbucks around the corner. He's the same size, and unlike yours, he actually answers his phone.
     피오나: 어떻게요? 저 모퉁이 스타벅스에 반타 남자 모델이 앉아 있어요. 사이즈도 같고, 당신네 애랑 달리 전화도 받아요.
 
 043. MAYA: Of course you do.
@@ -150,7 +150,7 @@
     이선: 맞는 말이에요. 8시. 그것만 줘요.
 
 046. FIONA: Seven forty-five. And I'm only being this generous because Walter once lent me cab fare in 1999, when I was a nobody with a broken heel.
-    피오나: 7시 45분. 이것도 99년에 내가 굽 부러진 듣보잡이었을 때 월터가 택시비 빌려준 정이 있어서 봐주는 거예요.
+    피오나: 7시 45분. 이것도 99년에 내가 굽 부러진 무명이었을 때 월터가 택시비 빌려준 정이 있어서 봐주는 거예요.
 
 047. LEO: Okay, I called his mom. She's with a patient in Riverdale, and she's on a double shift, so she's not picking up.
     레오: 어머님한테 전화했어요. 리버데일에서 환자분 돌보고 계신데, 연속 근무 중이라 안 받으세요.
@@ -186,7 +186,7 @@
     이선: 리타는 쇼 끝나고 날 죽이면 돼. 전화해.
 
 058. LEO: Calling. Dante, my man! Quick question. How fast can you shower?
-    레오: 거는 중. 단테, 형! 짧게 물어볼게. 샤워 얼마나 빨리 할 수 있어?
+    레오: 거는 중. 단테, 브로! 짧게 물어볼게. 샤워 얼마나 빨리 할 수 있어?
 
 059. MAYA: Ethan. My phone. It's Kai.
     마야: 이선. 제 전화요. 카이예요.
@@ -200,7 +200,7 @@
 062. MAYA: At seven-thirty in the morning?
     마야: 아침 7시 반에?
 
-063. KAI: Danny got into a fight at the bus stop this morning with some older kid, and the other kid's parents ended up calling the cops.
+063. KAI: Danny got into a fight with some older kid at the bus stop this morning, and the other kid's parents ended up calling the cops.
     카이: 대니가 오늘 아침 버스 정류장에서 형뻘 되는 애랑 싸웠어요. 결국 상대 애 부모가 경찰을 불렀고요.
 
 064. ETHAN: Is Danny hurt?
@@ -221,8 +221,8 @@
 069. KAI: But it's look three. Fiona's gonna—
     카이: 근데 3번 룩인데요. 피오나가—
 
-070. ETHAN: Fiona's my problem, and Danny is yours. Handle it the way you'd want someone to handle it for you, and call me as soon as you're out of there.
-    이선: 피오나는 내 문제고, 대니는 네 문제야. 누가 너 대신 해 줬으면 하는 방식대로 잘 해결해. 거기서 나오자마자 전화하고.
+070. ETHAN: Fiona's my problem, and Danny is yours. Take care of him the way you'd want somebody to take care of you, and call me as soon as you're out of there.
+    이선: 피오나는 내 문제고, 대니는 네 문제야. 누가 너를 챙겨 줬으면 하는 만큼 대니 잘 챙겨. 거기서 나오자마자 전화하고.
 
 071. KAI: Okay. Okay. Thank you, Ethan. For real.
     카이: 네. 네. 고마워요, 이선. 진심으로.
@@ -300,13 +300,13 @@
     레오: 두 번이요. 저 프로예요. 그리고 화요일에 너무 심심했는데 사무실에 걔밖에 없었거든요.
 
 096. DANTE: Jules, right? I'm freaking out. My legs feel like spaghetti.
-    단테: 줄스 맞죠? 나 지금 미칠 것 같아요. 다리가 스파게티 같아요.
+    단테: 줄스 맞죠? 저 지금 미칠 것 같아요. 다리가 스파게티 같아요.
 
 097. JULES: Same. I was exactly where you are, like, two weeks ago, and I was sure that I was going to trip in front of everybody.
     줄스: 저도요. 2주 전쯤 제가 딱 그 자리였어요. 다들 보는 앞에서 넘어질 거라고 확신했죠.
 
 098. JULES: Pick a spot on the back wall. Walk to it like it owes you money.
-    줄스: 뒷벽에 점 하나 찍어요. 거기 돈 받으러 가는 것처럼 걸어요.
+    줄스: 뒷벽에 한 지점을 딱 정해요. 거기 돈 받으러 가는 것처럼 걸어요.
 
 099. DANTE: Like it owes me money. Okay. That's good. Who told you that?
     단테: 돈 받으러 가듯이. 좋아요. 그거 좋네요. 누가 알려 줬어요?
@@ -329,8 +329,8 @@
 105. ETHAN: On a runway, nobody can tell the difference.
     이선: 런웨이에선 아무도 그 차이 몰라.
 
-106. FIONA: Well. Your spaghetti boy didn't fall, and Harlan's already asking about him. He wants him for the fall show, too, if your rate isn't ridiculous.
-    피오나: 흠. 당신네 스파게티 소년 안 넘어졌네요. 할런이 벌써 물어보고 있어요. 출연료가 터무니없지만 않으면 가을 쇼에도 쓰고 싶대요.
+106. FIONA: Well. Your spaghetti boy didn't fall, and Harlan's already asking about him. He wants him for the September show, too, if your rate isn't ridiculous.
+    피오나: 흠. 당신네 스파게티 소년 안 넘어졌네요. 할런이 벌써 물어보고 있어요. 출연료가 터무니없지만 않으면 9월 쇼에도 쓰고 싶대요.
 
 107. MAYA: I'll send you his rate.
     마야: 출연료 보내 드릴게요.
@@ -371,8 +371,8 @@
 119. ETHAN: What? What did she say? Maya, your face is doing something.
     이선: 뭐? 뭐래? 마야, 너 표정이 이상해.
 
-120. MAYA: Imogen saw Jules at the fitting yesterday, and she told Fiona that she doesn't just want her in the show. She wants Jules to close it.
-    마야: 이모젠이 어제 피팅에서 줄스를 봤는데, 피오나한테 그냥 쇼에 세우고 싶은 게 아니라고 했대요. 줄스한테 클로징을 맡기고 싶대요.
+120. MAYA: Imogen saw Jules at her final fitting yesterday, and she told Fiona that she doesn't just want her in the show. She wants Jules to close it.
+    마야: 이모젠이 어제 최종 피팅에서 줄스를 봤는데, 피오나한테 그냥 쇼에 세우고 싶은 게 아니라고 했대요. 줄스한테 클로징을 맡기고 싶대요.
 
 ---
 
@@ -385,7 +385,7 @@
 - **line-up** — 쇼 순서, 출연 라인업 (020)
 - **go straight to voicemail** — 바로 음성사서함으로 넘어가다 (024)
 - **track someone down** — ~를 수소문해 찾아내다 (039)
-- **Flattery means somebody's missing.** — 칭찬이 나오면 뭔가 빠졌다는 뜻 (038)
+- **Flattery means somebody's missing.** — 칭찬이 나오면 누가 사라졌다는 뜻 (038)
 - **be on a double (shift)** — 연속 근무 중이다 (066)
 - **Family first.** — 가족이 먼저다 (113)
 - **Before, not after.** — 일 터진 다음이 아니라 그 전에 (115)

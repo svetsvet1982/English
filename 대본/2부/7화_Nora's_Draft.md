@@ -77,8 +77,8 @@
 021. LEO: Okay, listen to this. "A junior booker built in one night what bigger agencies are now quietly copying."
     레오: 자, 이거 들어 보세요. "한 주니어 부커가 하룻밤 만에 만든 것을 대형 에이전시들이 지금 조용히 베끼고 있다."
 
-022. LEO: That's me. I'm the junior booker who built it in one night. I'm in Lumen. Can I post this? Can I frame this and hang it next to Walter's?
-    레오: 저예요. 하룻밤 만에 만든 주니어 부커가 저라고요. 저 루멘에 나와요. 이거 올려도 돼요? 액자에 넣어서 월터 거 옆에 걸어도 돼요?
+022. LEO: That's me. I'm the junior booker who built it in one night. I'm in Lumen. Can I post this? Can I frame this and hang it next to the board?
+    레오: 저예요. 하룻밤 만에 만든 주니어 부커가 저라고요. 저 루멘에 나와요. 이거 올려도 돼요? 액자에 넣어서 보드 옆에 걸어도 돼요?
 
 023. MAYA: Did she mention the print shop? The "Hail Models" disaster, with the boxes?
     마야: 인쇄소 얘기도 썼어? 박스 그거, '우박 모델스' 참사?
@@ -173,7 +173,7 @@
 053. ETHAN: Okay. I'm calling her right now. I want that paragraph gone before anyone else reads it.
     이선: 좋아. 지금 바로 전화할 거야. 다른 사람이 읽기 전에 그 문단 빼 달라고 할 거야.
 
-054. MAYA: Ask for the fact fix, Ninety-six. Not the feelings fix. The thing is, writers will change a date in a second, but feelings fixes never work with them.
+054. MAYA: Ask for the fact fix. Ninety-six. Not the feelings fix. The thing is, writers will change a date in a second, but they'll never go for a feelings fix.
     마야: 사실 정정만 요청하세요. 96년. 감정 정정 말고요. 중요한 건요, 작가들은 날짜는 바로 고쳐 주는데 감정 정정은 절대 안 먹혀요.
 
 055. ETHAN: I'll ask for both. Let's see what happens.
@@ -222,7 +222,7 @@
     노라: 전 디카페인요. 오늘 밤에 자고 싶은 사람도 있으니까요.
 
 070. ETHAN: Okay. Notes. One. We were founded in 1996, not 1997. Rita wrote it in red, and she says that if you don't fix it, she's coming to your office.
-    이선: 좋아요. 의견. 하나. 우린 1997년이 아니라 1996년에 설립됐어요. 리타가 빨간색으로 썼는데, 안 고치면 당신 사무실로 쳐들어간대요.
+    이선: 좋아요. 의견. 하나. 우린 1997년이 아니라 1996년에 설립됐어요. 리타가 빨간색으로 썼는데, 안 고치면 노라 씨 사무실로 쳐들어간대요.
 
 071. NORA: You're right. I checked it this afternoon, and it's my mistake. It's already fixed. Thank you, and please thank Rita for me.
     노라: 맞아요. 오늘 오후에 확인했는데 제 실수예요. 벌써 고쳤어요. 고마워요. 리타한테도 고맙다고 전해 주세요.
@@ -294,7 +294,7 @@
     노라: 긴 버전은요?
 
 094. ETHAN: I was very good at the job, maybe too good. And one day, I looked at the guy who was good at it, and I realized I didn't like him very much.
-    이선: 난 그 일을 아주 잘했어요. 너무 잘했는지도 몰라요. 그리고 어느 날, 그걸 잘하는 그 남자를 봤는데, 별로 마음에 안 든다는 걸 깨달았어요.
+    이선: 전 그 일을 아주 잘했어요. 너무 잘했는지도 몰라요. 그리고 어느 날, 그걸 잘하는 그 남자를 봤는데, 별로 마음에 안 든다는 걸 깨달았어요.
 
 095. NORA: That's not the short version or the long version. That's a medium, and I'm not satisfied with a medium.
     노라: 그건 짧은 버전도 긴 버전도 아니네요. 중간 사이즈예요. 전 중간 사이즈로는 만족 못 해요.
@@ -306,7 +306,7 @@
     노라: 캘린더에 적어 둘게요. 내년 1월.
 
 098. ETHAN: My turn. Why fashion? You're from Minnesota, you bring casseroles, and you fact-check everything. You should be writing about city council meetings.
-    이선: 내 차례. 왜 패션이에요? 미네소타 출신에, 캐서롤 들고 다니고, 모든 걸 사실 확인하잖아요. 시의회 회의 기사나 써야 할 사람 같은데.
+    이선: 제 차례예요. 왜 패션이에요? 미네소타 출신에, 캐서롤 들고 다니고, 모든 걸 사실 확인하잖아요. 시의회 회의 기사나 써야 할 사람 같은데.
 
 099. NORA: I wanted to write about war, actually. But Lumen was the first job that paid my rent, and when you're twenty-five in New York, rent wins every argument.
     노라: 사실 전쟁에 대해 쓰고 싶었어요. 근데 월세를 내 준 첫 직장이 루멘이었고, 뉴욕에서 스물다섯 살이면 무슨 논쟁이든 월세가 이기거든요.
@@ -321,13 +321,13 @@
     노라: 그건 농담 아니었어요. 저널리즘이었어요.
 
 103. ETHAN: Off the record, I put my apartment up to keep the company going. My sister, who's a lawyer, still won't talk to me about it, and I don't blame her.
-    이선: 비공개로요, 회사 살리려고 내 아파트를 담보로 잡았어요. 변호사인 동생은 아직도 그 얘기를 저랑 안 하려고 해요. 탓할 수도 없고요.
+    이선: 비공개로요, 회사 살리려고 제 아파트를 담보로 잡았어요. 변호사인 동생은 아직도 그 얘기를 저랑 안 하려고 해요. 탓할 수도 없고요.
 
 104. NORA: Why are you telling me that? You know what I do for a living.
     노라: 그걸 왜 저한테 말해요? 제가 뭐 하는 사람인지 아시잖아요.
 
 105. ETHAN: Because you asked if I'm staying, and that's my answer. I'm not going anywhere. It's just not for print.
-    이선: 내가 계속 있을 거냐고 물었잖아요. 그게 내 대답이에요. 난 아무 데도 안 가요. 기사용이 아닐 뿐이지.
+    이선: 제가 계속 있을 거냐고 물었잖아요. 그게 제 대답이에요. 전 아무 데도 안 가요. 기사용이 아닐 뿐이지.
 
 106. NORA: That's... thank you. I mean it. It stays off the record.
     노라: 그건… 고마워요. 진심이에요. 비공개로 둘게요.

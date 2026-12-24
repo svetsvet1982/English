@@ -29,8 +29,8 @@
 005. RAY: Thanks, Rita. Good luck with that envelope, though. It looks expensive, and in my experience, the more expensive the envelope is, the worse the news inside.
     레이: 고마워요, 리타. 근데 그 봉투, 행운을 빌어요. 비싸 보이네요. 제 경험상 봉투가 비쌀수록 안에 든 소식은 더 나쁘더라고요.
 
-006. RITA: Ethan! Mail. It's from a law firm with three names and no commas, which is never, ever good.
-    리타: 이선! 우편. 로펌에서 왔어. 이름 세 개에 쉼표도 없어. 이건 절대, 절대 좋은 거 아니야.
+006. RITA: Ethan! Mail. It's from a law firm with three last names on the envelope, which is never, ever good.
+    리타: 이선! 우편. 로펌에서 왔어. 봉투에 성이 세 개나 박혀 있어. 이건 절대, 절대 좋은 거 아니야.
 
 007. ETHAN: Pryce, Whitmore and Lowe. That's Vanta's firm, the same one that handled their London deal last year.
     이선: 프라이스, 휘트모어 앤 로우. Vanta 쪽 로펌이야. 작년에 걔들 런던 건 맡았던 바로 그 데.
@@ -206,8 +206,8 @@
 064. ETHAN: You? What about your firm? Last time I checked, you had, like, three mergers going on and no time to eat.
     이선: 네가? 네 로펌은? 내가 알기로 너 합병 건만 세 개에, 밥 먹을 시간도 없었잖아.
 
-065. HANNAH: I talked to my partner this morning, in the cab, and I told her that if I couldn't take it, I'd take a leave. I'm taking it pro bono.
-    해나: 오늘 아침에 택시에서 파트너랑 얘기했어. 내가 이거 못 맡게 하면 휴직하겠다고 했지. 무료 변론으로 맡을 거야.
+065. HANNAH: I talked to our managing partner this morning, in the cab, and I told her that if I couldn't take it, I'd take a leave. I'm taking it pro bono.
+    해나: 오늘 아침에 택시에서 우리 대표 파트너랑 얘기했어. 내가 이거 못 맡게 하면 휴직하겠다고 했지. 무료 변론으로 맡을 거야.
 
 066. RITA: Pro bono. That means free, right? Tell me that means free.
     리타: 프로 보노. 그거 공짜란 뜻 맞지? 공짜라고 말해 줘.

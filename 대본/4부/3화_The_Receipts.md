@@ -51,7 +51,7 @@
     사샤: 넌 화나 보여. 그러니까, 똑같네.
 
 013. MAYA: I'm not angry. I'm just remembering October, when we needed you most and you weren't here.
-    마야: 화 안 났어. 그냥 10월이 생각나서. 우리가 네가 제일 필요했을 때 넌 여기 없었잖아.
+    마야: 화 안 났어. 그냥 10월이 생각나서. 우리한테 네가 제일 필요했을 때 넌 여기 없었잖아.
 
 014. SASHA: I know. I left in the worst month, and I did it by text message because I was too scared to say it to your face. It was ugly.
     사샤: 알아. 최악의 달에 떠났지. 그것도 문자로. 얼굴 보고 말하기가 너무 무서워서. 추했어.
@@ -84,7 +84,7 @@
     사샤: 괜찮아. 그 캠페인 어차피 나한테 돈 한 푼 안 줬어. 그러니까 솔직히 고양이가 안목이 있네.
 
 024. ETHAN: Let's go to the conference room. Leo, bring your laptop. Rita, you too.
-    이선: 회의실로 가자. 레오, 노트북 가져와. 리타, 리타도.
+    이선: 회의실로 가자. 레오, 노트북 가져와. 리타도 같이 가.
 
 025. RITA: Conference room. You mean the kitchen with a big table.
     리타: 회의실이라니. 큰 식탁 있는 부엌 말이지.
@@ -269,7 +269,7 @@
 085. ETHAN: Sasha, does anyone at Vanta know you're doing this? Because if they do, things could get ugly fast.
     이선: 사샤, Vanta에서 네가 이러는 거 아는 사람 있어? 만약 안다면 일이 금방 험악해질 수 있어.
 
-086. SASHA: No. I've been very careful. I took two subways and a cab to get here, and I wore the ugliest hat I own, so nobody would recognize me.
+086. SASHA: No. I've been very careful. I took two trains and a cab to get here, and I wore the ugliest hat I own, so nobody would recognize me.
     사샤: 아니. 아주 조심했어. 여기 오려고 지하철 두 번 갈아타고 택시까지 탔고, 아무도 못 알아보게 내가 가진 제일 못생긴 모자도 썼어.
 
 087. MAYA: Okay, let's lay low for a while. No calls from Vanta phones, no texts about this, and nothing in writing unless Hannah says it's okay first.

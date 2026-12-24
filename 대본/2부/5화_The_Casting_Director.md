@@ -197,11 +197,11 @@
 061. FIONA: Who? Who else wants the giraffe?
     피오나: 누구? 누가 또 그 기린을 원하는데?
 
-062. MAYA: I'd rather not say. But she already has a second option for the twelfth, from someone who called before you did.
-    마야: 말 안 하는 게 좋겠어요. 근데 12일에 벌써 2순위 옵션이 하나 있어요. 피오나보다 먼저 전화한 사람한테서요.
+062. MAYA: I'd rather not say. But she already has an option on the twelfth, from someone who called before you did.
+    마야: 말 안 하는 게 좋겠어요. 근데 12일에 벌써 옵션이 하나 걸려 있어요. 피오나보다 먼저 전화한 사람 거예요.
 
-063. FIONA: A second option. On a nobody from Pennsylvania who walks like a giraffe. You actually expect me to believe that?
-    피오나: 2순위 옵션. 기린처럼 걷는 펜실베이니아 출신 무명한테. 그걸 진짜 믿으라고?
+063. FIONA: An option. Already. On a nobody from Pennsylvania who walks like a giraffe. You actually expect me to believe that?
+    피오나: 옵션이라. 벌써. 기린처럼 걷는 펜실베이니아 출신 무명한테. 그걸 진짜 믿으라고?
 
 064. MAYA: You emailed us at eleven-thirty at night, Fiona. If you were that excited, somebody else might be too.
     마야: 밤 11시 반에 메일 보내셨잖아요, 피오나. 피오나가 그만큼 들떴다면 다른 사람도 그럴 수 있죠.
@@ -303,19 +303,19 @@
     노라: 좋아요. 그럼 그 사람이 돌아올 줄 어떻게 알았는지만 말해 줘요. 저 같으면 버튼 눌렀을 거예요.
 
 097. MAYA: I didn't know. I was eighty percent sure.
-    마야: 몰랐어요. 80퍼센트 확신했죠.
+    마야: 몰랐어요. 80퍼센트 정도 확신했을 뿐이에요.
 
 098. ETHAN: Eighty? You risked two shows on eighty percent?
     이선: 80? 80퍼센트에 쇼 두 개를 걸었어?
 
 099. MAYA: She emailed at eleven-thirty at night. The thing is, people who don't want something just go to sleep, and Fiona didn't.
-    마야: 밤 11시 반에 메일 보냈잖아요. 중요한 건요, 뭔가를 안 원하는 사람은 그냥 자요. 근데 피오나는 안 잤죠.
+    마야: 밤 11시 반에 메일 보냈잖아요. 중요한 건요, 뭔가를 별로 원하지 않는 사람은 그냥 자요. 근데 피오나는 안 잤죠.
 
 100. KAI: That's deep. That's like a fortune cookie.
     카이: 깊다. 포춘 쿠키 같아요.
 
-101. JULES: Maya, was the second option real? The one on the twelfth?
-    줄스: 마야, 2순위 옵션 진짜였어요? 12일 거?
+101. JULES: Maya, was the other option real? The one on the twelfth?
+    줄스: 마야, 그 다른 옵션 진짜였어요? 12일 거?
 
 102. MAYA: Very real. It's a catalog in Secaucus, and it pays two hundred dollars. Fiona doesn't need to know that part.
     마야: 진짜야. 시코커스 카탈로그고, 200달러 줘. 피오나가 그 부분까지 알 필요는 없고.
@@ -347,7 +347,7 @@
 111. MAYA: I know. That's why rule one exists.
     마야: 알아요. 그래서 규칙 1이 있는 거예요.
 
-112. JULES: Um, guys? I have nine days to learn to walk, and I don't even know how you learn walking. I've been doing it since I was one.
+112. JULES: Um, guys? I have nine days to learn to walk, and I don't even know how you learn to walk. I've been doing it since I was one.
     줄스: 저, 여러분? 저 걷는 법 배우는 데 9일 남았는데, 걷는 걸 어떻게 배우는지도 모르겠어요. 한 살 때부터 해 온 건데.
 
 113. KAI: I'll teach you. Watch. You just... go, like you're late for something and your rating depends on it.

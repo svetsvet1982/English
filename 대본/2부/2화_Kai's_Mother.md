@@ -36,7 +36,7 @@
     이선: 날 사기꾼으로 생각해. 솔직히 탓할 수도 없어. 조카가 무슨 가짜 에이전시한테 사기를 당했는데, 그놈들이 돈만 받고 사라졌대.
 
 008. WALTER: Good. That means she's a smart mother, and smart mothers are the best partners you can have in this business.
-    월터: 좋네. 똑똑한 엄마라는 뜻이야. 이 바닥에선 똑똑한 엄마가 가질 수 있는 최고의 파트너야.
+    월터: 좋네. 똑똑한 엄마라는 뜻이야. 이 바닥에선 똑똑한 엄마만 한 파트너가 없어.
 
 009. ETHAN: So what do I do? Bring the contract? Bring numbers?
     이선: 그럼 어떻게 해? 계약서 가져가? 숫자 가져가?
@@ -60,7 +60,7 @@
     이선: 나 유당불내증이야, 아빠.
 
 016. WALTER: Not tonight, you're not.
-    월터: 오늘 밤엔 아니야.
+    월터: 오늘 밤엔 아닌 걸로 해.
 
 017. RITA: Is that Walter? Tell him I said to eat his vegetables!
     리타: 월터야? 채소 먹으라고 내가 그랬다고 전해!
@@ -150,7 +150,7 @@
     루르데스: 20퍼센트요? 그거 많네요, 아저씨.
 
 046. ETHAN: It is. But it pays for bookers, test shoots, comp cards, and somebody whose whole job is fighting for him every single day, even when he's not in the room.
-    이선: 많죠. 하지만 그걸로 부커, 테스트 촬영, 콤프 카드, 그리고 카이가 그 자리에 없을 때도 매일 카이를 위해 싸우는 게 일인 사람 비용을 내요.
+    이선: 많죠. 하지만 그 돈으로 부커, 테스트 촬영, 콤프 카드 비용을 대고, 카이가 없는 자리에서도 매일 카이를 위해 싸워 주는 게 일인 사람을 두는 거예요.
 
 047. KAI: See, Ma? Comp cards. It's like a business card, but with my face on it.
     카이: 봐, 엄마? 콤프 카드. 명함 같은 건데 내 얼굴이 박힌 거야.
@@ -197,7 +197,7 @@
 061. LOURDES: You're my kid. You'll be my kid at fifty.
     루르데스: 넌 내 애야. 쉰 살이 돼도 내 애야.
 
-062. ETHAN: She's right to worry, and I won't lie to you. Those things happen in this business, and some agencies look the other way because the client pays the bills.
+062. ETHAN: You're right to worry, and I won't lie to you. Those things happen in this business, and some agencies look the other way because the client pays the bills.
     이선: 걱정하시는 게 맞아요. 거짓말 안 할게요. 이 업계에 그런 일 있어요. 클라이언트가 돈을 내니까 못 본 척하는 에이전시도 있고요.
 
 063. LOURDES: So what do you do about it?
@@ -228,7 +228,7 @@
     루르데스: 내 언니가 주니어 엄마예요. 갈기갈기 찢어 버릴 거예요.
 
 072. ETHAN: Good. Let her. If it survives your sister, then it's a good contract, and I'll be glad she read it.
-    이선: 좋아요. 그러시라 하세요. 언니분한테서 살아남으면 좋은 계약서인 거고, 읽어 주셔서 저도 고마울 거예요.
+    이선: 좋아요. 그러시라고 하세요. 언니분한테서 살아남으면 좋은 계약서인 거고, 읽어 주셔서 저도 고마울 거예요.
 
 073. DANNY: Mom. He's kind of funny. Admit it.
     대니: 엄마. 이 아저씨 좀 웃기잖아. 인정해.
@@ -284,8 +284,8 @@
 090. KAI: Honestly? I ride that bike twelve hours a day, and I'm good at it. But I won't be good at it at forty, and my knees already know that.
     카이: 솔직히요? 하루 열두 시간 자전거 타요. 잘하고요. 근데 마흔에도 잘할 순 없잖아요. 제 무릎은 벌써 알아요.
 
-091. KAI: And yesterday, in the snow, you stopped. Nobody ever stops for the delivery guy, even when he's lying on the ice.
-    카이: 그리고 그날 눈 속에서 멈춰 줬잖아요. 배달하는 사람이 얼음 위에 쓰러져 있어도 아무도 안 멈춰요.
+091. KAI: And on Monday, in the snow, you stopped. Nobody ever stops for the delivery guy, even when he's lying on the ice.
+    카이: 그리고 월요일에 눈 속에서 멈춰 줬잖아요. 배달하는 사람이 얼음 위에 쓰러져 있어도 아무도 안 멈춰요.
 
 092. LOURDES: Mijo...
     루르데스: 우리 아들…
@@ -329,14 +329,14 @@
 105. ETHAN: Walter Hale, from the Grand Concourse. He had a stroke in October, and he's still in rehab, fighting with the nurses about Jell-O and pretending he's fine.
     이선: 월터 헤일이요. 그랜드 콘코스 출신이에요. 10월에 뇌졸중으로 쓰러지셨는데, 아직 재활원에서 젤리 때문에 간호사들이랑 싸우면서 괜찮은 척하고 계세요.
 
-106. LOURDES: Ay, I'm sorry. A lot of my patients have had a stroke, so I know it's a long road for the whole family.
+106. LOURDES: Ay, I'm sorry. A lot of my patients have had strokes, so I know it's a long road for the whole family.
     루르데스: 아이고, 안됐네요. 내 환자들도 뇌졸중 겪은 사람 많아요. 그래서 온 가족한테 긴 싸움인 거 알아요.
 
 107. ETHAN: It is. And he's actually the one who told me to bring cake, so if it's wrong, it's his fault.
     이선: 맞아요. 사실 케이크 가져가라고 한 게 아버지예요. 그러니까 잘못됐으면 아버지 탓이에요.
 
 108. LOURDES: A Bronx man would know. Even if he sent you to the wrong bakery.
-    루르데스: 브롱크스 남자니까 알지. 엉뚱한 빵집으로 보내긴 했지만.
+    루르데스: 브롱크스 남자라면 알죠. 엉뚱한 빵집으로 보내긴 했지만요.
 
 109. DANNY: So can we eat the cake now? Is that a yes? Is cake a yes?
     대니: 그럼 이제 케이크 먹어도 돼? 그거 허락이야? 케이크가 허락이야?

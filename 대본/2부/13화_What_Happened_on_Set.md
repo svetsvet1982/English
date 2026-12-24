@@ -19,7 +19,7 @@
     레오: 자, 도착. 레드훅, 아침 7시. 물가 바로 앞 오래된 창고인데, 건물 안인데도 입김이 진짜 보여요.
 
 002. KAI: Bro, it's colder in here than outside. How?
-    카이: 야, 안이 밖보다 더 추워. 이게 어떻게 돼?
+    카이: 형, 안이 밖보다 더 추워. 이게 어떻게 돼?
 
 003. TASHA: Welcome to warehouse life. The heaters are coming, allegedly, but I've been hearing that since six. Keep your coats on until we shoot.
     타샤: 창고 생활에 온 걸 환영해요. 히터 온대요, 아마도요. 근데 그 말 6시부터 들었어요. 촬영 전까진 코트 입고 있어요.
@@ -31,7 +31,7 @@
     단테: 양말 세 켤레 신은 거 정상이에요? 제가 궁금해서요.
 
 006. JULES: Totally normal. I asked that exact question for, like, four months, and nobody ever got mad at me. You get a free pass.
-    줄스: 완전 정상이에요. 저는 딱 그 질문을 한 넉 달 동안 했는데, 아무도 화 안 냈어요. 넌 프리 패스야.
+    줄스: 완전 정상이에요. 저는 딱 그 질문을 한 넉 달 동안 했는데, 아무도 화 안 냈어요. 단테도 프리 패스예요.
 
 007. PRIYA: I didn't sleep. I kept thinking I'd miss the train and ruin everything.
     프리야: 한숨도 못 잤어요. 기차 놓쳐서 다 망칠까 봐 계속 생각했어요.
@@ -70,7 +70,7 @@
     프리야: 저는… 왜 저를 골랐는지 모르겠어요. 영상 나온 건 줄스고, 다들 벌써 줄스를 아는데.
 
 019. JULES: Hey. Don't do that. Just take it.
-    줄스: 야. 그러지 마. 그냥 받아.
+    줄스: 에이, 그러지 마. 그냥 받아.
 
 020. RICK: Group shots first. Everybody on the loading dock in five. Tasha, the red jackets.
     리크: 단체 컷 먼저. 5분 뒤에 전원 하역장으로. 타샤, 빨간 재킷.
@@ -130,7 +130,7 @@
     레오: 프리야? 너 이거 괜찮아? 싫다고 해도 돼.
 
 039. PRIYA: It's fine, really. Tasha's going to be there, and it's only twenty minutes. Go, before he gets mad at everybody.
-    프리야: 진짜 괜찮아요. 타샤 있을 거고, 20분밖에 안 되잖아요. 그 사람이 다들한테 화내기 전에 가요.
+    프리야: 진짜 괜찮아요. 타샤 있을 거고, 20분밖에 안 되잖아요. 그 사람이 모두한테 화내기 전에 가요.
 
 040. LEO: Okay. Twenty minutes. I'm running there and back, I'm literally running. If anything happens, anything at all, you text me.
     레오: 알았어. 20분. 뛰어갔다 올게, 진짜 뛰어서. 무슨 일 있으면, 진짜 아무 일이라도 문자해.
@@ -153,14 +153,14 @@
 046. LEO: Okay, I'm back, eighteen minutes, which might be a Red Hook record. Twelve lattes and an oat milk thing for Brad.
     레오: 자, 왔어요. 18분. 레드훅 신기록일지도요. 라떼 열두 잔이랑 브래드 거 오트밀크 뭐시기.
 
-047. JULES: Leo, they're still in there. The door has been closed the whole time you were gone, and nobody's come out.
-    줄스: 레오, 아직 안에 있어요. 레오 없는 동안 문이 계속 닫혀 있었고, 아무도 안 나왔어요.
+047. JULES: Leo, they're still in there. The door has been closed the whole time you were gone, and nobody's come out since Tasha.
+    줄스: 레오, 아직 안에 있어요. 레오 없는 동안 문이 계속 닫혀 있었고, 타샤 나온 뒤로는 아무도 안 나왔어요.
 
 048. LEO: The whole time? Where's Tasha?
     레오: 계속? 타샤는?
 
 049. TASHA: Out here, freezing. Welcome to Rick's closed set.
-    타샤: 여기서 얼고 있지. 리크의 클로즈드 세트에 온 걸 환영해.
+    타샤: 여기서 얼고 있어요. 리크의 클로즈드 세트에 온 걸 환영해요.
 
 050. RICK: Solos are done. That's a wrap for today. Good work, everyone. Brad, you'll love these.
     리크: 솔로 끝. 오늘은 여기까지. 다들 수고했어. 브래드, 이거 마음에 들 거야.
@@ -303,7 +303,7 @@
 096. MAYA: You were nineteen and alone, in a freezing warehouse, with a famous man who controls your career. You got yourself out of there. That's enough. That's more than enough.
     마야: 넌 열아홉 살이었고 혼자였어. 얼어붙는 창고에서, 네 커리어를 쥐고 있는 유명한 남자랑. 넌 스스로 빠져나왔어. 그걸로 충분해. 충분하고도 남아.
 
-097. PRIYA: If I say something, Northline drops everyone. Jules, Kai, Dante. It's the biggest contract you ever had.
+097. PRIYA: If I say something, Northline drops everyone. Jules, Kai, Dante. It's the biggest contract you've ever had.
     프리야: 제가 뭐라고 하면 노스라인이 전부 잘라 버릴 거예요. 줄스, 카이, 단테까지. 역대 최대 계약이잖아요.
 
 098. MAYA: That's not your weight to carry. That's ours, and we've been carrying things like this for a long time. Do you hear me?
@@ -343,7 +343,7 @@
     프리야: 고마워요. 제가 관심받으려고 지어낸다고 하실까 봐 너무 무서웠어요.
 
 110. ETHAN: Nobody makes this up to get attention. Believe me, attention is the last thing anyone wants after something like this.
-    이선: 관심받으려고 이런 걸 지어내는 사람은 없어. 내 말 믿어, 이런 일 겪고 나면 관심은 누구든 제일 원하지 않는 거야.
+    이선: 관심받으려고 이런 걸 지어내는 사람은 없어. 내 말 믿어, 이런 일 겪고 나서 관심받고 싶은 사람은 아무도 없어.
 
 111. ETHAN: So what do you want to happen now? Not what's easy for us, and not what's good for the contract. What you want.
     이선: 그래서 넌 이제 어떻게 됐으면 좋겠어? 우리한테 편한 거 말고, 계약에 좋은 거 말고. 네가 원하는 거.

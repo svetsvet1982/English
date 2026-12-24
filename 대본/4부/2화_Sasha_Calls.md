@@ -51,7 +51,7 @@
     사샤: 나 벌써 와 있어. 안쪽 부스. 30분.
 
 013. ETHAN: I'm in Brooklyn, Sasha, so give me forty-five minutes at least. The F train at night is a mood, and not a good one.
-    이선: 나 브루클린이야, 사샤. 그러니까 적어도 45분은 줘. 밤에 F선은 기분 따라 오거든. 그것도 안 좋은 쪽으로.
+    이선: 나 브루클린이야, 사샤. 그러니까 적어도 45분은 줘. 밤에 F선은 분위기가 남다르거든. 그것도 안 좋은 쪽으로.
 
 014. SASHA: Take a cab. I'll pay for it. Ha. That's funny, actually, considering why I'm calling you.
     사샤: 택시 타. 내가 낼게. 하. 사실 그거 웃긴 얘기네. 내가 왜 전화했는지 생각하면.
@@ -101,14 +101,14 @@
 029. ETHAN: And?
     이선: 그래서?
 
-030. SASHA: Velour paid in full. In January. She was very confused that I was asking, and she sent me the wire confirmation the same afternoon.
+030. SASHA: Velour paid in full. In January. She was very confused about why I was asking, and she sent me the wire confirmation the same afternoon.
     사샤: 벨루르는 1월에 전액 지급했대. 내가 왜 묻는지 엄청 어리둥절해하더라. 그러고는 그날 오후에 송금 확인서를 보내 줬어.
 
 031. ETHAN: Wow. Okay. If the client paid in January and you still haven't seen it, that's not "processing." That's something else.
     이선: 와. 그래. 클라이언트가 1월에 줬는데 아직도 네가 못 받았다면, 그건 '처리 중'이 아니야. 그건 다른 거지.
 
-032. SASHA: And it's not only Velour. There are two editorials, one show, and a catalog I did in Milan, and none of them have been paid either.
-    사샤: 그리고 벨루르만이 아니야. 화보 두 개, 쇼 하나, 밀라노에서 찍은 카탈로그 하나. 그것들도 하나도 돈이 안 들어왔어.
+032. SASHA: And it's not only Velour. There are two editorials, one show, and a catalog I did in Milan, and I haven't been paid for any of them either.
+    사샤: 그리고 벨루르만이 아니야. 화보 두 개, 쇼 하나, 밀라노에서 찍은 카탈로그 하나. 그것들도 하나도 돈을 못 받았어.
 
 033. ETHAN: How much in total? Do you know?
     이선: 전부 합치면 얼마야? 알아?
@@ -126,7 +126,7 @@
     이선: 이자 붙여서?
 
 038. SASHA: They call it a "service fee." Eight percent. So now, after working nonstop for seven months, I'm in the red. To them.
-    사샤: '서비스 수수료'래. 8퍼센트. 그래서 지금은 7개월 동안 쉬지 않고 일했는데도 적자야. 그 사람들한테.
+    사샤: '서비스 수수료'래. 8퍼센트. 그래서 7개월 동안 쉬지 않고 일했는데도 지금은 오히려 빚진 상태야. 그 사람들한테.
 
 039. ETHAN: That's... Sasha, that's insane.
     이선: 그건… 사샤, 그건 말도 안 돼.
@@ -159,7 +159,7 @@
     사샤: 웃기지 마. 나 지금 화내려고 노력 중이야.
 
 049. ETHAN: Okay. Serious. Why are you telling me this? Why not a lawyer?
-    이선: 알았어. 진지하게. 왜 나한테 말하는 거야? 왜 변호사 말고?
+    이선: 알았어. 진지하게. 왜 나한테 말하는 거야? 왜 변호사한테 안 가고?
 
 050. SASHA: Lawyers cost money. Remember? I'm in the red.
     사샤: 변호사는 돈이 들잖아. 기억나? 나 적자라니까.
@@ -168,7 +168,7 @@
     이선: 맞다. 미안.
 
 052. SASHA: And because I read your four points. When I got to "paid in thirty days," I laughed out loud. Then I cried, which I never do.
-    사샤: 그리고 네 네 가지 원칙을 읽었으니까. '30일 내 지급'까지 읽고 소리 내서 웃었어. 그러고 울었어. 난 절대 안 우는데.
+    사샤: 그리고 네가 쓴 네 가지 원칙을 읽었으니까. '30일 내 지급'까지 읽고 소리 내서 웃었어. 그러고 울었어. 난 절대 안 우는데.
 
 053. ETHAN: Sasha...
     이선: 사샤…
@@ -264,7 +264,7 @@
     이선: 알았어. 알았어. 고마워, 사샤.
 
 084. SASHA: It's twelve dollars, Ethan. Don't make it emotional.
-    사샤: 12달러야, 이선. 감동적인 척하지 마.
+    사샤: 12달러야, 이선. 괜히 감동받고 그러지 마.
 
 085. MAYA: You met Sasha Petrova. At three in the morning. At the Olympia.
     마야: 사샤 페트로바를 만났다고요. 새벽 세 시에. 올림피아에서.
@@ -281,7 +281,7 @@
 089. MAYA: ...Two hundred thousand?
     마야: ……20만 달러요?
 
-090. ETHAN: Velour paid Vanta back in January, and Sasha has the wire confirmation, so there's no question about where the money went.
+090. ETHAN: Velour paid Vanta way back in January, and Sasha has the wire confirmation, so there's no question about where the money went.
     이선: 벨루르는 1월에 Vanta에 돈 줬어. 사샤한테 송금 확인서가 있으니까, 돈이 어디로 갔는지는 의심할 여지가 없어.
 
 091. RITA: Ay, no. No, no, no. My Sasha?
@@ -323,7 +323,7 @@
 103. ETHAN: Then she finds out. As long as we're not doing anything wrong, I don't care what Claire thinks.
     이선: 그럼 알게 되는 거지. 우리가 잘못하는 게 없는 한, 클레어가 뭐라 생각하든 상관없어.
 
-104. MAYA: Since when does Claire care about wrong?
+104. MAYA: Since when does Claire care about right and wrong?
     마야: 클레어가 언제부터 옳고 그름을 따졌어요?
 
 105. RITA: Maya. Swallow your pride. She's one of ours. She was, anyway.

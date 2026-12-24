@@ -7,7 +7,7 @@
 > - 배경: Hale Models 사무실(아침) → 가먼트 디스트릭트 West 38th Street, 바스티앙 크롤 스튜디오(오전) → 사무실(저녁). 2027년 2월 첫째 주, 뉴욕 패션위크 8일 전, 한겨울.
 > - 등장인물: Ethan, Maya, Leo, Rita, Jules, Kai, Bastien Kroll(디자이너, 단역), Pippa(크롤의 어시스턴트, 단역), Fiona(전화로만 언급)
 > - 난이도: B1–B2 · 턴 수: 120
-> - 이번 화의 핵심 표현: "on option", "release someone from an option", "fit the samples", "on budget", "That's enough.", "have a mouth", "head up", "word got around", "I would have done the same if I'd been there"
+> - 이번 화의 핵심 표현: "on option", "release someone from an option", "fit the samples", "on budget", "That's enough.", "have a mouth on them", "head up", "word got around", "I would have done the same thing if I'd been there"
 > - 복선/연결: 2부 5화 피오나·2부 6화 데니즈 코치 언급 → 2부 9화 패션위크 첫날. 이모젠 마를로의 호출은 2부 10화 클로징 룩으로 이어짐. 이선의 "At Vanta, we'd have told her to smile"은 2부 13~14화 Northline 사건의 태도 예고.
 
 ---
@@ -75,7 +75,7 @@
     줄스: 다들 보는 앞에서요? 그거… 정상이에요?
 
 021. MAYA: Totally normal. Nobody's looking at you the way you think they are, I promise. Wear a nude bra and a nude thong, and bring heels.
-    마야: 완전 정상. 네가 생각하는 그런 눈으로 보는 사람 없어, 진짜로. 살색 브라랑 살색 속옷 입고, 힐 챙겨.
+    마야: 완전 정상. 네가 생각하는 그런 눈으로 보는 사람 없어, 진짜로. 누드톤 브라랑 누드톤 티팬티 입고, 힐 챙겨.
 
 022. JULES: I only have one pair of heels, and they're the ones I wore to my cousin's wedding, where I fell down during the Electric Slide.
     줄스: 힐은 한 켤레뿐이에요. 사촌 결혼식 때 신었던 건데, 거기서 일렉트릭 슬라이드 추다가 넘어졌어요.
@@ -152,7 +152,7 @@
 046. JULES: Sorry.
     줄스: 죄송해요.
 
-047. BASTIEN: Don't apologize, darling, it shows on your face. Pippa, pin the back.
+047. BASTIEN: Don't apologize, darling. It's written all over your face already. Pippa, pin the back.
     바스티앙: 사과하지 마, 얼굴에 다 티 나. 피파, 뒤쪽 핀 꽂아.
 
 048. PIPPA: Hold still for me, Jules. Arms down.
@@ -182,8 +182,8 @@
 056. PIPPA: Bastien...
     피파: 바스티앙…
 
-057. BASTIEN: What? She can't understand me? She's standing right there. Good.
-    바스티앙: 왜? 쟤가 못 알아들어? 바로 저기 서 있잖아. 잘됐네.
+057. BASTIEN: What? She can hear me? She's standing right there. Good.
+    바스티앙: 왜? 쟤가 듣는다고? 바로 저기 서 있잖아. 잘됐네.
 
 058. BASTIEN: The hips are too much for look twelve. If she doesn't lose two inches by Thursday, she's out, and I'll give the look to someone who listens.
     바스티앙: 12번 룩엔 골반이 너무 커. 목요일까지 2인치 못 빼면 탈락이고, 그 룩은 말 잘 듣는 애한테 줄 거야.
@@ -216,9 +216,9 @@
     마야: 알아요. 쇼가 8일 남았다는 것도, 서른 명 중에 샘플 맞는 모델이 세 명뿐이라는 것도 알고요.
 
 068. MAYA: She's one of them. So, respectfully, you need her more than she needs you, even if you'd never say it out loud.
-    마야: 이 친구가 그중 하나예요. 그러니까 죄송하지만, 입 밖으로는 절대 안 하시겠지만, 이 친구보다 선생님이 더 아쉬우실걸요.
+    마야: 이 친구가 그중 하나예요. 그러니까 죄송하지만, 입 밖으로는 절대 안 하시겠지만, 아쉬운 쪽은 이 친구가 아니라 선생님일걸요.
 
-069. BASTIEN: Wow. Walter's people always did have a mouth.
+069. BASTIEN: Wow. Walter's people always did have a mouth on them.
     바스티앙: 와. 월터네 사람들은 예전부터 입이 살았지.
 
 070. MAYA: We learned from the best. Jules, get dressed, please.
@@ -249,12 +249,12 @@
     줄스: 그럼 왜 제가 잘못한 것 같죠?
 
 079. MAYA: Because he's very good at that. He's been making people feel small for thirty years. Come on, we'll talk outside, where it doesn't smell like his cologne.
-    마야: 저 사람이 그런 거 아주 잘하거든. 삼십 년 동안 사람들 작게 만들어 온 사람이야. 가자, 저 사람 향수 냄새 안 나는 밖에서 얘기해.
+    마야: 저 사람이 그런 거 아주 잘하거든. 삼십 년 동안 사람들 기죽이면서 살아온 사람이야. 가자, 저 사람 향수 냄새 안 나는 밖에서 얘기해.
 
 080. JULES: Okay, we're outside. Can I breathe now?
     줄스: 네, 나왔어요. 이제 숨 쉬어도 돼요?
 
-081. MAYA: Breathe. Then we're going to grab a coffee from the cart on Eighth Avenue, and we head to fitting number two like nothing happened.
+081. MAYA: Breathe. Then we're going to grab a coffee from the cart on Eighth Avenue and head to fitting number two like nothing happened.
     마야: 숨 쉬어. 그다음 8번가 커피 카트에서 커피 한 잔 사고, 아무 일 없었던 것처럼 두 번째 피팅 가자.
 
 082. JULES: You just walked out on Bastien Kroll, who's, like, really famous. Is that going to hurt you? Or the agency?
@@ -308,8 +308,8 @@
 098. ETHAN: Honestly? At Vanta, we would have told her to smile, say thank you, and lose the two inches. I wish I could say I'd have stopped it.
     이선: 솔직히? 반타에 있을 땐, 웃으면서 감사하다고 하고 2인치 빼라고 했을 거야. 내가 막았을 거라고 말할 수 있으면 좋겠는데.
 
-099. MAYA: I know you would have. That's exactly why I didn't trust you for the whole first month you were here.
-    마야: 그랬을 거 알아요. 그래서 대표님 오시고 첫 한 달 내내 안 믿었던 거고요.
+099. MAYA: I know. That's exactly why I didn't trust you for the whole first month you were here.
+    마야: 알아요. 그래서 대표님 오시고 첫 한 달 내내 안 믿었던 거고요.
 
 100. ETHAN: Fair. Very fair.
     이선: 인정. 완전 인정.
@@ -326,7 +326,7 @@
 104. JULES: I did five more fittings after the first one, and everyone else was nice. Like, weirdly nice, as if they'd all heard what happened.
     줄스: 첫 번째 끝나고 다섯 군데 더 갔는데, 다른 데는 다 친절했어요. 무슨 일 있었는지 다 들은 것처럼, 이상할 정도로요.
 
-105. ETHAN: That's not weird, Jules. That's how it's supposed to be, and if anyone ever treats you the other way, you call one of us.
+105. ETHAN: That's not weird, Jules. That's how it's supposed to be, and if anyone ever treats you any other way, you call one of us.
     이선: 이상한 거 아니야, 줄스. 원래 그래야 하는 거야. 누구든 너를 다르게 대하면 우리 중 한 명한테 전화해.
 
 106. JULES: Ethan, can I ask something? What he said... about my hips. Is he right?
@@ -385,7 +385,7 @@
 - **running behind** — (일정이) 늦어지다 / "Bastien's running a little behind" (031)
 - **That's enough.** — 거기까지 하세요, 그만하세요 (061)
 - **You need her more than she needs you.** — 아쉬운 건 그쪽이다 (068)
-- **have a mouth** — 입이 거칠다, 말대꾸가 세다 (069)
+- **have a mouth on someone** — 입이 거칠다, 말대꾸가 세다 / "Walter's people always did have a mouth on them." (069)
 - **release someone from an option** — 옵션을 해제하다, 가예약을 풀다 (072)
 - **Head up.** — 고개 들어, 기죽지 마 (077)
 - **walk out on someone** — ~를 두고 나와 버리다 (082)

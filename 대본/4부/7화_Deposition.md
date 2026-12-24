@@ -158,8 +158,8 @@
 048. PRYCE: I'll rephrase. When you wrote that document, did you know what Vanta's payment terms were?
     프라이스: 바꿔 묻겠습니다. 그 문서를 쓸 때 Vanta의 지급 조건이 어떤지 알고 있었습니까?
 
-049. ETHAN: I knew what Vanta's terms were ten years ago, when I started there. I don't know what they are today.
-    이선: 10년 전 제가 거기서 일을 시작했을 때의 Vanta 조건은 알았습니다. 지금 조건은 모릅니다.
+049. ETHAN: I knew what Vanta's terms were back when I worked there. I don't know what they are today.
+    이선: 제가 거기서 일할 때의 Vanta 조건은 알았습니다. 지금 조건은 모릅니다.
 
 050. PRYCE: And what about Hale's own terms, before May? Is it your testimony that Hale always paid its models within thirty days?
     프라이스: 그럼 5월 이전 헤일 자신의 조건은요? 헤일이 항상 30일 안에 모델들에게 지급했다는 것이 귀하의 증언입니까?
@@ -248,8 +248,8 @@
 078. PRYCE: So Hale keeps track of exactly when models' contracts are going to end, so that it knows the perfect moment to strike. Isn't that what this is?
     프라이스: 그러니까 헤일은 모델들의 계약이 정확히 언제 끝나는지 추적하는군요. 공격할 완벽한 순간을 알려고. 이게 그런 것 아닙니까?
 
-079. ETHAN: Hale tracks when its own models' contracts end, so that we can talk to them about renewing. Every agency in New York does that, including Vanta.
-    이선: 헤일은 소속 모델들과 재계약 얘기를 하려고 자기 모델의 계약 만료를 추적합니다. 뉴욕의 모든 에이전시가 그렇게 합니다. Vanta도 포함해서요.
+079. ETHAN: Hale tracks when its own models' contracts end, so that we can talk to them about renewing. To the best of my knowledge, every agency in New York does that, including Vanta.
+    이선: 헤일은 소속 모델들과 재계약 얘기를 하려고 자기 모델의 계약 만료를 추적합니다. 제가 아는 한, 뉴욕의 모든 에이전시가 그렇게 합니다. Vanta도 포함해서요.
 
 080. PRYCE: These are Hale models?
     프라이스: 이게 헤일 모델들이라고요?
@@ -293,14 +293,14 @@
 093. PRYCE: What did you and Mr. Lawson discuss on his boat, and did he give you any documents?
     프라이스: 귀하와 로슨 씨는 그의 배에서 무엇을 논의했고, 그가 귀하에게 서류를 건넸습니까?
 
-094. HANNAH: Objection. That conversation is part of our ongoing investigation. I'm instructing my client not to go into details today.
-    해나: 이의 있습니다. 그 대화는 진행 중인 저희 조사의 일부입니다. 오늘은 세부 내용을 말하지 말라고 의뢰인에게 지시하겠습니다.
+094. HANNAH: Objection. That conversation took place during counsel's investigation, and it's protected work product. I'm instructing my client not to answer.
+    해나: 이의 있습니다. 그 대화는 변호인의 조사 과정에서 이루어졌고, 변호사 업무 산출물로 보호됩니다. 의뢰인에게 답변하지 말라고 지시하겠습니다.
 
 095. PRYCE: Your investigation?
     프라이스: 귀측의 조사라고요?
 
-096. HANNAH: You'll receive our documents through the proper process, Counselor, and I promise you, it's going to be very soon.
-    해나: 저희 서류는 적법한 절차를 통해 받으시게 될 겁니다, 변호사님. 그리고 약속드리는데, 아주 곧입니다.
+096. HANNAH: You'll receive our documents in discovery, Counselor, and I promise you, it's going to be very soon.
+    해나: 저희 서류는 증거 개시 절차를 통해 받으시게 될 겁니다, 변호사님. 그리고 약속드리는데, 아주 곧입니다.
 
 097. PRYCE: Fine. Mr. Hale, let's talk about your father's agency, which, according to our research, has been failing for several years. Correct?
     프라이스: 좋습니다. 헤일 씨, 귀하 아버지의 에이전시 얘기를 하죠. 저희 조사에 따르면 몇 년째 망해 가고 있는 곳이죠. 맞습니까?
@@ -338,11 +338,11 @@
 108. ETHAN: For Dad. Okay. Just give me one minute alone by the elevators, so I can clear my head.
     이선: 아빠를 위해서. 알았어. 엘리베이터 앞에서 혼자 1분만 줘. 머리 좀 식히게.
 
-109. CLAIRE: Their elevator works, you know. Mine, I mean. It always has, which is more than I can say for yours.
-    클레어: 여기 엘리베이터는 잘 돼, 알지? 내 거 말이야. 늘 그랬어. 너희 거랑은 다르게.
+109. CLAIRE: The elevators here work, you know. They always have, which is more than I can say for yours.
+    클레어: 여기 엘리베이터는 잘 돼, 알지? 늘 그랬어. 너희 거랑은 다르게.
 
-110. ETHAN: Claire. You're not supposed to talk to me while the deposition is going on, and you know that better than anyone.
-    이선: 클레어. 증언 녹취 중엔 저랑 얘기하시면 안 될 텐데요. 누구보다 잘 아시잖아요.
+110. ETHAN: Claire. You really shouldn't be talking to me in the middle of a deposition, and you know that better than anyone.
+    이선: 클레어. 증언 녹취 도중에 저랑 얘기하시는 건 좀 아니죠. 누구보다 잘 아시잖아요.
 
 111. CLAIRE: I'm not talking to you. I'm waiting for an elevator. Like a normal person.
     클레어: 너랑 얘기하는 거 아니야. 엘리베이터 기다리는 거지. 평범한 사람처럼.
@@ -390,6 +390,8 @@
 - **Let's take five.** — 5분 쉬죠 (103)
 - **lose your cool** — 평정심을 잃다 (105)
 - **hold your ground** — 물러서지 않고 버티다 (117)
+- **to the best of my knowledge** — 제가 아는 한 / 단정하지 않는 증언 표현 (079)
+- **work product / discovery** — 변호사 업무 산출물(공개 거부 근거) / 증거 개시 절차 (094, 096)
 - **Is it your testimony that …?** — ~라는 것이 귀하의 증언입니까? (녹취·법정 질문 형식) (050)
 - **If he stood up in court tomorrow, who would …?** — 만약 ~한다면 누가 …하겠어? (가정법 과거) / 클레어의 반박 (113)
 

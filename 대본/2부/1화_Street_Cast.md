@@ -45,7 +45,7 @@
     이선: 좋아. 보드 봐. 뭐가 보여?
 
 011. MAYA: Twelve names. Three are on hold for jobs that might never confirm, and two are in school until May, which means they're basically decorations.
-    마야: 이름 열둘. 셋은 확정될지도 모르는 일에 홀드 걸려 있고, 둘은 5월까지 학교 다녀서 사실상 장식이에요.
+    마야: 이름 열둘. 셋은 끝내 확정 안 될지도 모르는 일에 홀드 걸려 있고, 둘은 5월까지 학교 다녀서 사실상 장식이에요.
 
 012. ETHAN: And Jules. She's the only new face up there, and we found her at a bus terminal, not on Instagram.
     이선: 그리고 줄스. 저기 새 얼굴은 줄스 하나뿐인데, 걔도 인스타가 아니라 버스 터미널에서 찾았지.
@@ -57,7 +57,7 @@
     레오: 걔 모두한테 아침 사진 보내요. 맨날 오트밀. 솔직히 그게 브랜드예요.
 
 015. ETHAN: On New Year's Eve, I promised you ten new faces before Fashion Week, and I'm not the kind of guy who forgets a promise like that.
-    이선: 섣달그믐에 패션위크 전까지 새 얼굴 열 명이라고 약속했잖아. 난 그런 약속 잊어버리는 사람 아니야.
+    이선: 12월 31일에 패션위크 전까지 새 얼굴 열 명이라고 약속했잖아. 난 그런 약속 잊어버리는 사람 아니야.
 
 016. MAYA: I remember. I also remember thinking you were crazy, although I was polite enough not to say it out loud.
     마야: 기억해요. 미쳤다고 생각했던 것도 기억나요. 입 밖에 안 낼 만큼 예의는 있었지만요.
@@ -158,8 +158,8 @@
 048. ETHAN: My first year, yeah. Claire sent me to every mall in New Jersey, and I'd stand by the food court for hours, handing cards to teenagers who thought I was a cop.
     이선: 첫해에, 응. 클레어가 뉴저지 쇼핑몰이란 쇼핑몰엔 다 보냈어. 푸드코트 옆에 몇 시간씩 서서, 날 경찰인 줄 아는 10대들한테 명함 돌렸지.
 
-049. LEO: Wait, Fort Lee? The one with the food court? I grew up there!
-    레오: 잠깐, 포트리요? 푸드코트 있는 데? 저 거기서 자랐어요!
+049. LEO: Wait, Jersey malls? Like the one in Fort Lee? I grew up there!
+    레오: 잠깐, 뉴저지 쇼핑몰이요? 포트리에 있는 그런 데요? 저 거기서 자랐어요!
 
 050. ETHAN: Then maybe I scouted you back then, and you just said no and went back to your pretzel.
     이선: 그럼 그때 내가 너 스카우트했는데, 네가 거절하고 다시 프레첼 먹으러 갔나 보다.
@@ -183,13 +183,13 @@
     이선: 마야한테 전화해 볼게. 소호는 나을지도.
 
 057. MAYA: Don't ask. A girl's mom chased me down Prince Street, yelling at me in front of a whole line of people waiting outside a bakery.
-    마야: 묻지 마세요. 어떤 애 엄마가 프린스 스트리트까지 저를 쫓아왔어요. 빵집 앞에 줄 선 사람들 다 보는 데서 소리 지르면서요.
+    마야: 묻지 마세요. 어떤 애 엄마가 프린스 스트리트를 따라 저를 쫓아왔어요. 빵집 앞에 줄 선 사람들 다 보는 데서 소리 지르면서요.
 
 058. ETHAN: Chased you? Why?
     이선: 쫓아왔다고? 왜?
 
 059. MAYA: She thought I was a scammer, which, honestly, I respect. Then she calmed down and wanted my card, and five minutes later she was asking about a contract.
-    마야: 제가 사기꾼인 줄 알았대요. 솔직히 그건 존중해요. 그러더니 진정하고 명함을 달라더니, 5분 뒤엔 계약 얘기를 하더라고요.
+    마야: 제가 사기꾼인 줄 알았대요. 솔직히 그건 존중해요. 그러다 진정하더니 명함을 달라고 했고, 5분 뒤엔 계약 얘기를 하더라고요.
 
 060. ETHAN: So that's good news? Is she any good?
     이선: 그럼 좋은 소식이네? 애는 괜찮아?
@@ -315,7 +315,7 @@
     카이: 제 사촌이 어떤 놈한테 '프로필 사진'값으로 300달러 냈는데, 그놈이 그냥 사라졌어요. 그 뒤로 못 봤고요. 엄마는 아직도 그 얘기 해요.
 
 101. ETHAN: That's exactly the kind of guy we're not. We only take a commission when you actually work, which means we don't make a dime unless you do.
-    이선: 우리가 바로 그런 놈이 아니라는 거야. 우린 네가 실제로 일할 때만 수수료를 받아. 네가 못 벌면 우리도 한 푼도 못 번다는 거지.
+    이선: 우린 딱 그런 놈들이랑 정반대야. 우린 네가 실제로 일할 때만 수수료를 받아. 네가 못 벌면 우리도 한 푼도 못 번다는 거지.
 
 102. KAI: So if I don't eat, you don't eat. I like that. That's fair.
     카이: 그러니까 제가 못 먹으면 그쪽도 못 먹는 거네. 마음에 들어요. 공정하네.
@@ -345,7 +345,7 @@
     이선: 그럼 있는 그대로 와. 방법은 찾으면 돼. 진지하게 생각해 봐, 카이. 이 명함 아무한테나 주는 거 아니야.
 
 111. RITA: You two look like frozen fish sticks. Sit by the radiator, both of you, before your fingers fall off and I have to fill out a workers' comp form.
-    리타: 너네 둘 냉동 생선 튀김 같다. 둘 다 라디에이터 옆에 앉아. 손가락 떨어져서 내가 산재 서류 쓰기 전에.
+    리타: 너네 둘 꽁꽁 언 피시 스틱 같다. 둘 다 라디에이터 옆에 앉아. 손가락 떨어져서 내가 산재 서류 쓰기 전에.
 
 112. LEO: Rita, I found a guy. Well, Ethan found him. He fell off a bike in front of us.
     레오: 리타, 저 한 명 찾았어요. 아니, 이선이 찾았죠. 저희 앞에서 자전거 타다 넘어졌어요.

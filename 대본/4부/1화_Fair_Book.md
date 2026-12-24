@@ -50,8 +50,8 @@
 012. MAYA: Something's about to happen. Sit down, Jules.
     마야: 이제 일어날 거야. 앉아, 줄스.
 
-013. ETHAN: Okay. Three weeks ago, after everything that happened this spring, we moved back into this loft, which honestly I wasn't sure we'd ever see again.
-    이선: 자. 3주 전에, 이번 봄에 그 모든 일을 겪고 나서 우리 이 로프트로 다시 돌아왔지. 솔직히 다시 볼 수 있을지 확신이 없었던 곳으로.
+013. ETHAN: Okay. Last Friday, after everything that happened this spring, we moved back into this loft, which honestly I wasn't sure we'd ever see again.
+    이선: 자. 지난 금요일에, 이번 봄에 그 모든 일을 겪고 나서 우리 이 로프트로 다시 돌아왔지. 솔직히 다시 볼 수 있을지 확신이 없었던 곳으로.
 
 014. RITA: Where we belong. With the bad elevator and the good light.
     리타: 원래 있어야 할 곳으로. 고장 난 엘리베이터랑 좋은 햇빛이 있는 데로.
@@ -107,7 +107,7 @@
 031. RITA: With what money? Numbers don't lie, honey, and right now they're crying.
     리타: 무슨 돈으로? 숫자는 거짓말 안 해, 얘. 그리고 지금 숫자들은 울고 있다고.
 
-032. ETHAN: We set up a reserve. Ten percent of every booking goes into it, so that even when three clients are late in the same month, we can still cover everyone.
+032. ETHAN: We'll set up a reserve. Ten percent of every booking goes into it, so that even when three clients are late in the same month, we can still cover everyone.
     이선: 적립금을 만들자. 모든 부킹의 10퍼센트를 거기 넣는 거야. 그러면 한 달에 클라이언트 셋이 동시에 늦어도 모두한테 줄 수 있어.
 
 033. RITA: Our ten percent, not theirs?
@@ -341,7 +341,7 @@
 109. MAYA: Mostly questions. They want to know if the thirty days is real, and whether they could see their own statements if they were with us.
     마야: 대부분 질문이요. 30일이 진짜인지, 그리고 우리 소속이면 자기 정산 내역을 직접 볼 수 있는지 궁금해해요.
 
-110. ETHAN: We can't recruit them, not while they're under contract. Even if they come to us first, it would look like poaching, and we'd take a hit legally.
+110. ETHAN: We can't recruit them, not while they're under contract. Even if they came to us first, it would look like poaching, and we'd take a hit legally.
     이선: 데려오면 안 돼. 계약 중일 땐. 걔들이 먼저 연락했어도 빼 가기처럼 보일 거고, 법적으로 타격 입어.
 
 111. MAYA: I know. I answered every one of them politely and told them to ask their own agency. Nothing more.

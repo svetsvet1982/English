@@ -86,8 +86,8 @@
 024. MAYA: Can't you just, like, subpoena him? Isn't that what lawyers do on TV?
     마야: 그냥 소환장 같은 거 보내면 안 돼요? TV에서 변호사들 그런 거 하잖아요?
 
-025. HANNAH: A subpoena takes weeks, and he'd see it coming. If he knew we were looking for him, he'd sail to the Bahamas and we'd never see him again.
-    해나: 소환장은 몇 주 걸려. 그리고 그 사람이 눈치챌 거야. 우리가 찾는 걸 알면 바하마로 떠 버릴 거고, 그럼 다시는 못 볼 거야.
+025. HANNAH: There's no lawsuit yet, so I can't subpoena anyone, and even if I could, he'd see it coming. If he knew we were looking for him, he'd sail to the Bahamas and we'd never see him again.
+    해나: 아직 소송이 걸린 게 아니라서 누구한테도 소환장을 보낼 수가 없어. 보낼 수 있다 해도 그 사람이 눈치챌 거고. 우리가 찾는 걸 알면 바하마로 떠 버릴 거고, 그럼 다시는 못 볼 거야.
 
 026. ETHAN: So we go there ourselves, in person, before he knows we're coming.
     이선: 그럼 우리가 직접 가자. 그 사람이 우리가 오는 걸 알기 전에.
@@ -134,8 +134,8 @@
 040. HANNAH: You've ordered the same coffee since you were fifteen and trying to look older. It's not hard to remember.
     해나: 넌 열다섯 살 때부터, 나이 들어 보이려고 애쓰던 그때부터 같은 커피만 시켰어. 기억하기 어려운 거 아니야.
 
-041. ETHAN: When was the last time we traveled together, just the two of us, without Mom or Dad?
-    이선: 우리 마지막으로 엄마 아빠 없이 둘이서만 여행한 게 언제지?
+041. ETHAN: When was the last time the two of us went anywhere together?
+    이선: 우리 둘이 마지막으로 같이 어디 가 본 게 언제지?
 
 042. HANNAH: Disney World. 1999. You threw up on Space Mountain, and I've never let you forget it.
     해나: 디즈니 월드. 1999년. 너 스페이스 마운틴에서 토했잖아. 내가 한 번도 잊게 놔둔 적 없지.
@@ -195,7 +195,7 @@
     이선: 세상에. 헤어드라이어 속으로 걸어 들어가는 것 같아.
 
 061. HANNAH: It's ninety-four degrees at ten a.m., and it's only May. Why would anyone choose to live here?
-    해나: 오전 10시에 화씨 94도야. 그것도 겨우 5월인데. 대체 누가 여기 살기로 선택하는 거야?
+    해나: 오전 10시에 34도야. 그것도 겨우 5월인데. 대체 누가 여기 살기로 선택하는 거야?
 
 062. ETHAN: For the boats, apparently. Okay, Dinner Key. Let's get the lay of the land.
     이선: 배 때문이겠지, 보아하니. 좋아, 디너 키. 일단 상황 파악부터 하자.
@@ -317,7 +317,7 @@
 101. ETHAN: Nice boat, Gary.
     이선: 배 멋지네, 게리.
 
-102. GREG: Thanks, I... 
+102. GREG: Thanks, I...
     그렉: 고마워요, 그게…
 
 103. GREG: Ethan?

@@ -72,13 +72,13 @@
     이선: 묻지도 않고 몸을 만졌어요, 한 번이 아니라. 그러고는 어젯밤에 호텔로 오라고 했어요. "셀렉트 보자"고.
 
 020. BRAD: Whoa. Okay. That's... a lot. Did anybody else see this?
-    브래드: 와. 알겠어요. 그건… 좀 세네요. 다른 사람이 본 사람 있어요?
+    브래드: 와. 알겠어요. 그건… 좀 세네요. 그거 본 사람 또 있어요?
 
 021. ETHAN: Nobody else was there, Brad. That's the whole point of how he works, and I think you know that better than I do.
     이선: 아무도 없었어요, 브래드. 그게 바로 그 사람 방식의 핵심이죠. 그건 저보다 당신이 더 잘 알 것 같은데요.
 
-022. BRAD: Look. Rick is Rick. He's hands-on, he physically moves people into poses, and he's been doing it for twenty years in this business. Everybody knows that.
-    브래드: 봐요. 리크는 리크예요. 직접 손을 대는 스타일이라 사람을 포즈로 직접 옮기고, 이 바닥에서 20년 동안 그렇게 해 왔어요. 다 알아요.
+022. BRAD: Look. Rick is Rick. He's hands-on, he physically moves people into poses, and he's been doing it in this business for twenty years. Everybody knows that.
+    브래드: 봐요. 리크는 리크예요. 손으로 직접 포즈를 잡아 주는 스타일이고, 이 바닥에서 20년 동안 그렇게 해 왔어요. 다 알아요.
 
 023. ETHAN: Everybody knows that, and nobody stopped him?
     이선: 다 아는데, 아무도 안 막았다고요?
@@ -105,7 +105,7 @@
     이선: 둘째, 노스라인이 이 일을 제대로 조사해요. "심각하게 받아들입니다" 하는 인사팀 메일 한 통 말고. 진짜 조사요.
 
 031. ETHAN: And third, Priya is paid in full, day rate and usage, even though she isn't coming back. She did nothing wrong.
-    이선: 그리고 셋째, 프리야는 돌아오지 않더라도 일당이랑 사용료 다, 전액 받아요. 걘 잘못한 게 없어요.
+    이선: 그리고 셋째, 프리야는 돌아오지 않더라도 일당이랑 사용료 다, 전액 받아요. 프리야는 잘못한 게 없어요.
 
 032. BRAD: Ethan, I can't just pull Rick. He's attached to the whole campaign, the CMO loves him, and his name is literally in the press release that went out Monday.
     브래드: 이선, 리크를 그냥 뺄 순 없어요. 캠페인 전체에 묶여 있고, CMO가 엄청 좋아하고, 월요일에 나간 보도자료에 이름까지 들어가 있어요.
@@ -120,7 +120,7 @@
     이선: 방금 "변태"라고 했잖아요. 이미 믿고 있는 거네요.
 
 036. RICK: Brad! Why is nobody in hair? And who is this guy sitting in your car?
-    리크: 브래드! 왜 아무도 헤어에 안 앉아 있어? 그리고 네 차에 앉은 이 남자는 누구야?
+    리크: 브래드! 왜 아무도 헤어 안 받고 있어? 그리고 네 차에 앉은 이 남자는 누구야?
 
 037. ETHAN: Ethan Hale. Priya's agency.
     이선: 이선 헤일입니다. 프리야 소속 에이전시요.
@@ -224,7 +224,7 @@
 070. ETHAN: I've heard that before. Usually from people who end up working less than me.
     이선: 그 말 전에도 들어 봤어요. 보통 결국 나보다 일 적게 하게 되는 사람들한테서요.
 
-071. RITA: So it's gone. All four hundred eighty. Not a penny of it came in yet.
+071. RITA: So it's gone. All four hundred eighty. Not a penny of it has come in yet.
     리타: 그러니까 날아갔네. 48만 전부. 아직 한 푼도 안 들어왔는데.
 
 072. ETHAN: Not a penny. And they say they'll bill us for the day.
@@ -326,7 +326,7 @@
 104. ETHAN: You heard right.
     이선: 제대로 들었네요.
 
-105. NORA: And I heard why. Not the details. Just a name. Rick Varga's.
+105. NORA: And I heard why. Not the details. Just a name. Rick Varga.
     노라: 이유도 들었어요. 자세한 건 말고. 이름 하나만요. 리크 바르가.
 
 106. MAYA: Who told you?

@@ -7,7 +7,7 @@
 > - 배경: 2027년 2월 셋째 주, 패션위크 직후. 수요일 점심 트라이베카의 프렌치 레스토랑 → 수요일 저녁 Hale 사무실 → 목요일 오후 재활원 → 금요일 아침 Sal's Deli 앞과 사무실.
 > - 등장인물: Jules, Claire, Ethan, Maya, Rita, Leo, Walter, Sal
 > - 난이도: B1–B2 · 턴 수: 120
-> - 이번 화의 핵심 표현: "guarantee", "against commission", "have someone on hold", "sleep on it", "hold someone back", "no hard feelings", "pick up the phone", "The offer stands.", "I'd rather A than B"
+> - 이번 화의 핵심 표현: "guarantee", "against commission", "have someone on hold", "sleep on it", "keep someone here", "no hard feelings", "pick up the phone", "The offer stands.", "I'd rather A than B"
 > - 복선/연결: 2부 10화 클레어의 명함 → 이번 화의 점심. 1부 3화 사샤의 이적(반타의 방식)과 겹쳐 보임. 이선의 "붙잡지 않겠다"는 태도는 3부 마야 퇴사 때 반대로 시험받음. 결말의 Northline 전화 → 2부 12화.
 
 ---
@@ -111,7 +111,7 @@
     클레어: 그리고 줄스? 이 점심 얘기 이선한테 할 필요 없어, 정말 원하는 게 아니라면. 어떤 일은 혼자 정하는 게 더 쉬워.
 
 033. JULES: Why wouldn't I want to?
-    줄스: 왜 원하지 않겠어요?
+    줄스: 제가 왜 말하고 싶지 않을 거라고 생각하세요?
 
 034. CLAIRE: Because he'll make it about him. Men usually do, even the nice ones. Especially the nice ones. Now eat your duck.
     클레어: 그 애가 자기 얘기로 만들 테니까. 남자들은 대개 그래, 착한 남자들도. 아니, 착한 남자들이 특히. 이제 오리 먹어.
@@ -123,7 +123,7 @@
     줄스: 안녕하세요, 리타. 이선 있어요? 미리 문자를 안 했어요. 죄송해요.
 
 037. RITA: He's in Walter's office, pretending to read contracts while he eats cold lo mein. What's wrong? You've got the face.
-    리타: 월터 방에서 식은 로메인 먹으면서 계약서 읽는 척하고 있어. 뭔 일이야? 얼굴에 다 쓰여 있네.
+    리타: 월터 방에서 식은 로메인 누들 먹으면서 계약서 읽는 척하고 있어. 뭔 일이야? 얼굴에 다 쓰여 있네.
 
 038. JULES: What face?
     줄스: 무슨 얼굴이요?
@@ -170,7 +170,7 @@
 052. JULES: So what do I do?
     줄스: 그럼 저 어떻게 해요?
 
-053. ETHAN: Jules, listen to me. I'm not going to hold you here, and I'm not going to guilt you either. If Vanta is better for you, go.
+053. ETHAN: Jules, listen to me. I'm not going to try to keep you here, and I'm not going to guilt you either. If Vanta is better for you, go.
     이선: 줄스, 잘 들어. 난 널 여기 붙잡지 않을 거고, 죄책감 들게 하지도 않을 거야. 반타가 너한테 더 좋으면 가.
 
 054. JULES: That's it? Just "go"?
@@ -213,7 +213,7 @@
     이선: 10년 동안 클레어가 이러는 걸 봤어, 마야. 떠나라고 떠밀리는 애들도 봤고, 남으라고 떠밀리는 애들도 봤어.
 
 067. ETHAN: Both kinds broke, Maya, sooner or later. The only ones who lasted were the ones who got to choose for themselves.
-    이선: 둘 다 조만간 망가졌어, 마야. 오래간 건 자기가 직접 선택할 수 있었던 애들뿐이었어.
+    이선: 둘 다 결국엔 망가졌어, 마야. 오래간 건 자기가 직접 선택할 수 있었던 애들뿐이었어.
 
 068. MAYA: That's a nice theory. But she's twenty years old, and she just walked out of here thinking that you don't care whether she stays or goes.
     마야: 근사한 이론이네요. 근데 줄스는 스무 살이고, 대표님이 자기가 남든 떠나든 신경 안 쓴다고 생각하면서 방금 나갔어요.
@@ -243,7 +243,7 @@
     월터: 이게 누구야. 버스 소녀네. 앉아, 앉아. 담요 위엔 말고. 그거 내 좋은 담요야, 우리 누나가 떠 준 거야.
 
 077. JULES: Hi, Mr. Hale. I brought you a black-and-white cookie, because Rita told me they're your favorite and that nobody here will give you one.
-    줄스: 안녕하세요, 헤일 씨. 블랙앤화이트 쿠키 가져왔어요. 리타가 제일 좋아하시는데 여기선 아무도 안 준다고 해서요.
+    줄스: 안녕하세요, 헤일 씨. 블랙앤화이트 쿠키 가져왔어요. 리타 말로는 제일 좋아하시는데 여기선 아무도 안 드린대서요.
 
 078. WALTER: Rita talks too much. Give it here. The nurse doesn't need to know.
     월터: 리타는 말이 너무 많아. 이리 줘. 간호사는 몰라도 돼.
@@ -279,7 +279,7 @@
     줄스: 그럼 저는 스스로한테 뭘 물어봐야 해요?
 
 089. WALTER: Ask yourself who picks up the phone at two in the morning, when it goes bad. And trust me, kid, sooner or later it always goes bad.
-    월터: 새벽 두 시에 일이 틀어졌을 때 누가 전화를 받는지 스스로 물어봐. 그리고 내 말 믿어, 꼬마야. 일은 조만간 꼭 틀어지거든.
+    월터: 새벽 두 시에 일이 틀어졌을 때 누가 전화를 받는지 스스로 물어봐. 그리고 내 말 믿어, 꼬마야. 일은 언젠가 꼭 틀어지거든.
 
 090. JULES: At Vanta, who picks up?
     줄스: 반타에선 누가 받아요?
@@ -294,7 +294,7 @@
     월터: 마야. 그다음 리타. 그다음 내 멍청한 아들. 두 시 반에 맛없는 커피 들고 아무 계획도 없이 택시 타고 오겠지.
 
 094. JULES: He did that. For Kai. Last week.
-    줄스: 그러셨어요. 카이한테. 지난주에.
+    줄스: 진짜 그랬어요. 카이 일 때. 지난주에.
 
 095. WALTER: Course he did. He's sentimental, just like Claire says. But don't you dare tell him I said it like it's a good thing.
     월터: 당연하지. 클레어 말대로 걔 감상적이잖아. 근데 내가 그걸 칭찬처럼 말했다고 걔한테 절대 이르지 마.
@@ -359,7 +359,7 @@
 115. MAYA: You're staying?
     마야: 남는다고?
 
-116. JULES: You told me that you wouldn't hold me here. And that's kind of the reason I'm staying, if that makes sense. Is that weird?
+116. JULES: You told me that you wouldn't try to keep me here. And that's kind of the reason I'm staying, if that makes sense. Is that weird?
     줄스: 저 안 붙잡겠다고 하셨잖아요. 그게 사실 제가 남는 이유예요, 말이 되는지 모르겠지만. 이상해요?
 
 117. ETHAN: It's a little weird. I'll take it. Thank you, Jules.
@@ -383,7 +383,7 @@
 - **have someone on hold** — ~를 가예약(홀드)해 두다 (017)
 - **sleep on it** — 하룻밤 자며 생각해 보다 (030)
 - **make it about oneself** — 모든 걸 자기 얘기로 만들다 (034)
-- **hold someone (here)** — ~를 붙잡다 (053)
+- **keep someone (here)** — ~를 (여기) 붙잡아 두다 / "I'm not going to try to keep you here" (053)
 - **No hard feelings.** — 서운한 것 없어, 앙금 없어 (055)
 - **fight for someone** — ~를 위해 싸우다 (065)
 - **Claire got to you.** — 클레어가 너한테 손을 뻗었구나 (080)

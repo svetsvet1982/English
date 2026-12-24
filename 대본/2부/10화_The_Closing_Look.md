@@ -35,8 +35,8 @@
 007. IMOGEN: Imogen, please. Nobody calls me Ms. Marlowe except my bank, which is a little ironic, given the room we're standing in.
     이모젠: 이모젠이라고 해. 마를로 선생님이라고 부르는 건 우리 은행밖에 없어. 지금 우리가 서 있는 방을 생각하면 좀 웃기지.
 
-008. ETHAN: Imogen, thanks for taking a chance on her. Seriously. Most designers wouldn't give the closing look to a girl who's only been in this business for three weeks.
-    이선: 이모젠, 이 친구한테 기회 줘서 고마워요. 진심으로. 이 바닥에 들어온 지 3주밖에 안 된 모델한테 클로징 룩을 줄 디자이너는 거의 없잖아요.
+008. ETHAN: Imogen, thanks for taking a chance on her. Seriously. Most designers wouldn't give the closing look to a girl who walked her very first show two days ago.
+    이선: 이모젠, 이 친구한테 기회 줘서 고마워요. 진심으로. 이틀 전에 처음 쇼에 선 모델한테 클로징 룩을 줄 디자이너는 거의 없잖아요.
 
 009. IMOGEN: Don't thank me yet, Ethan. Thank me if she doesn't trip.
     이모젠: 아직 고마워하지 마, 이선. 안 넘어지면 그때 해.
@@ -75,7 +75,7 @@
     이모젠: 다른 애들이지, 더 나은 애들이 아니야. 진짜 이유 듣고 싶어?
 
 021. JULES: Yes. Please.
-    줄스: 네. 부탁해요.
+    줄스: 네. 알려 주세요.
 
 022. IMOGEN: I heard what Kroll said to you, because everybody in this city heard. And then you came to my fitting the very next morning, at nine o'clock, right on time.
     이모젠: 크롤이 너한테 한 말 들었어, 이 도시 사람들이 다 들었으니까. 그런데 넌 바로 다음 날 아침 9시 정각에, 딱 맞춰 내 피팅에 왔지.
@@ -258,7 +258,7 @@
     마야: 거봐요.
 
 082. IMOGEN: I'm keeping the pin, by the way. It's going on every coat next season, and I'll tell everyone that it was my idea.
-    이모젠: 그건 그렇고, 그 옷핀 내가 가질게. 다음 시즌 코트에 전부 달 거고, 다들한테는 내 아이디어였다고 할 거야.
+    이모젠: 그건 그렇고, 그 옷핀 내가 가질게. 다음 시즌 코트에 전부 달 거고, 사람들한테는 내 아이디어였다고 할 거야.
 
 083. LEO: Okay, my thumbs are officially out of jail. Ethan. Ethan. You have to look at my phone right now.
     레오: 자, 제 엄지 공식 출소했어요. 이선. 이선. 지금 당장 제 폰 좀 봐요.

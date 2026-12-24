@@ -105,7 +105,7 @@
     데니즈: 이제야 말이 통하네. 자, 얘들아. 신발 신어. 여자애들은 힐. 내가 울기 전에 실력 좀 보자.
 
 031. DENISE: Kai. You first. Walk to the window. Turn. Come back.
-    데니즈: 카이. 너 먼저. 창문까지 걸어. 돌아. 돌아와.
+    데니즈: 카이. 너 먼저. 창문까지 걸어. 턴. 돌아와.
 
 032. KAI: Bet. Here we go. Soup delivery, but make it fashion.
     카이: 콜. 갑니다. 수프 배달인데, 패션 버전으로.
@@ -171,13 +171,13 @@
     줄스: 실제로 양동이 두 개 들었어요. 매일 아침 학교 가기 전에요. 염소를 키웠거든요.
 
 053. KAI: Wait, for real? You had goats? That's the coolest thing I've ever heard.
-    카이: 잠깐, 진짜? 염소 키웠어요? 내가 들은 것 중에 제일 멋있다.
+    카이: 잠깐, 진짜요? 염소 키웠어요? 제가 들은 것 중에 제일 멋있어요.
 
 054. JULES: It's not cool. It smells.
     줄스: 안 멋있어요. 냄새나요.
 
 055. DENISE: Okay. No buckets. Let your arms hang. Like wet noodles. Again.
-    데니즈: 좋아. 양동이 없어. 팔은 늘어뜨려. 젖은 국수처럼. 다시.
+    데니즈: 좋아. 양동이는 잊어. 팔은 늘어뜨려. 젖은 국수처럼. 다시.
 
 056. DENISE: Better. Now the shoulders. Why are you folding yourself up like a lawn chair somebody's trying to put away?
     데니즈: 나아졌어. 이제 어깨. 왜 누가 치우려는 접이식 의자처럼 몸을 접어?
@@ -234,7 +234,7 @@
     줄스: 피오나 말이 맞을지도 몰라요. 전 그냥 높은 선반 물건 잘 꺼내는, 농장에서 온 키 큰 애인지도요.
 
 074. MAYA: Jules, hey. Nobody thinks that.
-    마야: 줄스, 야. 아무도 그렇게 생각 안 해.
+    마야: 줄스, 왜 그래. 아무도 그렇게 생각 안 해.
 
 075. JULES: I need a minute. I'm sorry. I'll do the squats later. I'm sorry.
     줄스: 잠깐만요. 죄송해요. 스쿼트는 나중에 할게요. 죄송해요.
@@ -342,7 +342,7 @@
     레오: 오. 와. 이거 보여요? 은근 대박인데요. 아니, 대놓고 대박.
 
 110. MAYA: Her head's up, and the bounce is gone. Look at that turn, Ethan. That's not the same girl who walked in here this morning apologizing to everyone.
-    마야: 고개 들었어요. 통통 튀는 것도 없어졌고. 저 턴 좀 보세요, 대표님. 오늘 아침에 다들한테 사과하면서 들어온 그 애가 아니에요.
+    마야: 고개 들었어요. 통통 튀는 것도 없어졌고. 저 턴 좀 보세요, 대표님. 오늘 아침에 모두한테 사과하면서 들어온 그 애가 아니에요.
 
 111. KAI: Yo, Jules! That was crazy! You walked like you were gonna fight somebody!
     카이: 와, 줄스! 미쳤어요! 누구랑 싸우러 가는 것처럼 걸었어요!

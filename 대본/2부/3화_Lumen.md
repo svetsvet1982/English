@@ -117,7 +117,7 @@
     레오: 와. 잘하시네.
 
 035. NORA: I get that email three times a week, so I've stopped reading past the first line. That's why I came in person. Can you give me ten minutes?
-    노라: 그 메일 일주일에 세 번 받아요. 그래서 첫 줄 이후로는 안 읽어요. 그래서 직접 왔죠. 10분만 내주실 수 있어요?
+    노라: 그 메일 일주일에 세 번 받아요. 그래서 첫 줄 넘어가면 안 읽어요. 직접 온 것도 그래서고요. 10분만 내주실 수 있어요?
 
 036. ETHAN: Ten minutes. Come into my dad's... my office.
     이선: 10분이요. 아빠… 제 사무실로 오세요.
@@ -192,7 +192,7 @@
     노라: 그분 밑에서 10년 일하셨으니까 누구보다 잘 아시겠네요. 비공개로요? 어떤 사람이에요?
 
 060. ETHAN: Off the record, she taught me everything I know about this business, including how to lose gracefully. On the record, no comment.
-    이선: 비공개로는, 이 일에 대해 내가 아는 모든 걸 가르쳐 준 사람이요. 품위 있게 지는 법까지요. 공개로는, 노코멘트.
+    이선: 비공개로는, 이 일에 대해 제가 아는 모든 걸 가르쳐 준 사람이요. 품위 있게 지는 법까지요. 공개로는, 노코멘트.
 
 061. NORA: That's a much better quote than you think it is.
     노라: 생각하시는 것보다 훨씬 좋은 인용구네요.
@@ -213,7 +213,7 @@
     카이: 질문 마흔두 개에 이모가 아홉 개 추가했어요. 근데 증인으로 서명했어요. 이름 옆에 빨간 펜으로 "지켜보고 있다"고 썼고요.
 
 067. MAYA: I love her already. Okay, Kai, shoes off. Let's get your measurements, and stand up straight, because I'm not writing down slouching numbers.
-    마야: 벌써 그분 좋아요. 자, 카이. 신발 벗어요. 치수 재자. 똑바로 서요. 구부정한 숫자는 안 적어요.
+    마야: 벌써 그분 좋아요. 자, 카이. 신발 벗어요. 치수 잴게요. 똑바로 서요. 구부정한 숫자는 안 적어요.
 
 068. JULES: Hi, um, sorry I'm late. The A train just stopped in the tunnel for twenty minutes, and nobody said anything. Is that... normal?
     줄스: 안녕하세요, 저, 늦어서 죄송해요. A선이 터널에서 20분 동안 멈췄는데 아무도 아무 말도 안 했어요. 그거… 정상이에요?
@@ -222,7 +222,7 @@
     레오: 1월에요? 완전 정상이에요. 줄스, 이쪽은 카이. 카이, 줄스. 우리 새 얼굴들.
 
 070. KAI: Yo. You're tall. Like, really tall. That's a compliment.
-    카이: 안녕. 키 크다. 진짜 크네요. 칭찬이에요.
+    카이: 안녕. 키 크다. 진짜 크네. 칭찬이야.
 
 071. JULES: Thank you. Back home, people just said I'd be good at reaching things on the top shelf at church suppers.
     줄스: 고마워요. 고향에선 교회 저녁 모임 때 맨 위 선반 물건 잘 꺼내겠다는 말만 들었어요.
@@ -300,7 +300,7 @@
     월터: 여덟 살 때도 같은 얼굴 했다. 개가 얼마나 갖고 싶었는지, 엄마랑 나한테 묻기도 전에 이름까지 벌써 지어 놨더라.
 
 096. ETHAN: Pepper. I never got Pepper.
-    이선: 페퍼. 결국 페퍼은 못 키웠지.
+    이선: 페퍼. 결국 페퍼는 못 키웠지.
 
 097. WALTER: Your mother was allergic. Take the story. Not the dog.
     월터: 엄마가 알레르기였어. 기사는 받아. 개 말고.
@@ -360,7 +360,7 @@
     노라: 정말요? 왜 마음이 바뀌셨어요?
 
 116. ETHAN: My father, mostly. And a dog I never had. It's a long story, and it doesn't make me look very good.
-    이선: 주로 아버지요. 그리고 못 키운 개 한 마리. 얘기가 긴데, 저한테 별로 좋게 보이는 얘기는 아니에요.
+    이선: 주로 아버지요. 그리고 못 키운 개 한 마리. 얘기가 긴데, 제 체면이 별로 서는 얘기는 아니에요.
 
 117. NORA: I have five weeks. Tell me the dog story first.
     노라: 저 5주 있어요. 개 얘기부터 해 주세요.
@@ -381,7 +381,7 @@
 - **a big deal** — 대단한 것, 중요한 일 / 팔로워 200만의 루멘 (005)
 - **free press** — 공짜 홍보, 무료 언론 노출 / 레오의 낙관 (009)
 - **either way** — 어느 쪽이든, 어차피 / 노라는 어차피 기사를 쓴다 (014)
-- **dirty laundry** — 남에게 보이기 싫은 치부, 집안일 / 마야의 반대 (015)
+- **dirty laundry** — 남에게 보이기 싫은 치부, 집안 허물 / 마야의 반대 (015)
 - **in person** — 직접, 몸소 / 메일 대신 직접 찾아온 노라 (035)
 - **manage your expectations** — 기대치를 낮추세요 / 보데가 커피를 권하며 (038)
 - **do one's homework** — 사전 조사를 철저히 하다 / 노라의 취재 준비 (044)

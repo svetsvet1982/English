@@ -146,8 +146,8 @@
 044. ETHAN: I'm sitting. I'm not punching anyone. I'm just breathing very loudly, which is different.
     이선: 앉아 있어. 아무도 안 때려. 그냥 아주 크게 숨 쉬고 있을 뿐이야. 그건 다른 거지.
 
-045. GREG: It's raining. Listen to that. It comes every day at two-thirty, like a clock. You get used to it after a while.
-    그렉: 비 온다. 저 소리 들어 봐. 매일 두 시 반에 와. 시계처럼. 좀 지나면 익숙해져.
+045. GREG: It's raining. Listen to that. It comes every day at two-thirty, like clockwork. You get used to it after a while.
+    그렉: 비 온다. 저 소리 들어 봐. 매일 두 시 반에 와. 시계처럼 정확하게. 좀 지나면 익숙해져.
 
 046. HANNAH: Don't change the subject, because it won't work on me. How did Claire pay you? Cash?
     해나: 화제 돌리지 마. 나한텐 안 통하니까. 클레어가 돈은 어떻게 줬어? 현금?
@@ -231,7 +231,7 @@
     해나: 배는 아마 잃겠지. 훔친 돈으로 샀으니까. 그 부분은 내가 정할 문제가 아니야.
 
 073. HANNAH: But I'll be honest with you. A witness who comes clean on his own looks a lot better to a judge than a man who ran away to Florida.
-    해나: 근데 솔직히 말할게. 스스로 자수한 증인이 플로리다로 도망친 사람보다 판사한테는 훨씬 나아 보여.
+    해나: 근데 솔직히 말할게. 스스로 털어놓은 증인이 플로리다로 도망친 사람보다 판사한테는 훨씬 나아 보여.
 
 074. GREG: Can you promise me a deal? With the prosecutors?
     그렉: 검찰이랑 거래하게 해 준다고 약속할 수 있어?
@@ -251,8 +251,8 @@
 079. ETHAN: She blamed herself, Greg, for months. She was the one who checked your numbers every quarter, so she thought she must have missed something. She stopped sleeping.
     이선: 리타가 자기 탓을 했어, 그렉. 몇 달 동안. 분기마다 네 숫자를 확인한 게 자기니까 뭔가 놓친 게 틀림없다고 생각했대. 잠도 못 잤어.
 
-080. GREG: Rita didn't miss anything. I was good at hiding it, better than I'm proud of. That's not her fault, and it never was.
-    그렉: 리타는 아무것도 놓치지 않았어. 내가 숨기는 데 능했던 거야. 자랑스럽지 않을 만큼. 리타 잘못 아니야. 한 번도 아니었어.
+080. GREG: Rita didn't miss anything. I was good at hiding it, better than I'd like to admit. That's not her fault, and it never was.
+    그렉: 리타는 아무것도 놓치지 않았어. 내가 숨기는 데 능했던 거야. 인정하기 싫을 만큼. 리타 잘못 아니야. 한 번도 아니었어.
 
 081. ETHAN: Then say that, in writing, so she can read it. And do it because of Dad, too.
     이선: 그럼 그렇게 말해. 글로. 리타가 읽을 수 있게. 그리고 아빠를 위해서도 해.
@@ -323,8 +323,8 @@
 103. RITA: Everything? About the money?
     리타: 전부? 돈 얘기까지?
 
-104. ETHAN: About the money, and about Claire. Rita, for two years he was selling her our files, and she was paying him five thousand a month through a fake company.
-    이선: 돈 얘기도, 클레어 얘기도. 리타, 2년 동안 그 사람이 클레어한테 우리 파일을 팔았고, 클레어는 가짜 회사를 통해서 매달 5천 달러씩 줬대.
+104. ETHAN: About the money, and about Claire. Rita, for a year and a half he was selling her our files, and she was paying him five thousand a month through a fake company.
+    이선: 돈 얘기도, 클레어 얘기도. 리타, 1년 반 동안 그 사람이 클레어한테 우리 파일을 팔았고, 클레어는 가짜 회사를 통해서 매달 5천 달러씩 줬대.
 
 105. RITA: My spreadsheets? My colors?
     리타: 내 스프레드시트? 내 색깔들?
@@ -372,7 +372,7 @@
     이선: 200만. 그리고?
 
 120. HANNAH: And they want to depose you. Under oath. One week from Monday.
-    해나: 그리고 너를 증언 녹취하겠대. 선서하고. 다음 주 월요일부터 일주일 뒤에.
+    해나: 그리고 너를 증언 녹취하겠대. 선서하고. 다다음 주 월요일에.
 
 ---
 
