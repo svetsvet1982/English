@@ -78,7 +78,7 @@
     마야: 아무도 안 잘렸어요, 리타. 다들 불러 줘요. 9시예요.
 
 022. LEO: Everyone's here! Kai, Tessa, Sasha. And Hannah's on speaker from her office.
-    레오: 다 왔어요! 카이 형, 테사, 사샤. 그리고 해나는 사무실에서 스피커로 연결됐어요.
+    레오: 다 왔어요! 카이, 테사, 사샤. 그리고 해나는 사무실에서 스피커로 연결됐어요.
 
 023. HANNAH: I have a deposition at ten. Talk fast, big brother.
     해나: 10시에 증언 녹취 있어. 빨리 말해, 오빠.

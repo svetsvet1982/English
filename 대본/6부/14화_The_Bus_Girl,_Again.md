@@ -218,8 +218,8 @@
 068. MAYA: You've been hanging out with Jules too much.
     마야: 너 줄스랑 너무 붙어 다녔다.
 
-069. NORA: Hi, everybody. I came to pick up my fiancé. It's Friday. Home by eight. He promised.
-    노라: 다들 안녕. 내 약혼자 데리러 왔어. 금요일이잖아. 8시까지 귀가. 약속했거든.
+069. NORA: Hi, everybody. I came to pick up my fiancé. It's Friday. He promised he'd be home by eight.
+    노라: 다들 안녕. 내 약혼자 데리러 왔어. 금요일이잖아. 8시까지 집에 오겠다고 약속했거든.
 
 070. RITA: Let me see the ring again. In this light. ...Still too small. Walter would say so. I love it.
     리타: 반지 다시 보자. 이 조명에서. …여전히 작네. 월터라면 그렇게 말했을 거야. 너무 좋다.
@@ -248,8 +248,8 @@
 078. TESSA: Gate eighty-two. Lancaster. Ten-fifteen. Maya, you didn't have to walk me all the way to the gate. I'm reliable.
     테사: 82번 게이트. 랭커스터. 10시 15분. 마야, 게이트까지 안 데려다주셔도 됐는데. 저 믿을 만하잖아요.
 
-079. MAYA: I know you are. I'm not here because I don't trust you. I'm here because Rita said that if I didn't watch you get on this bus with my own eyes, she'd retire on Monday instead of Wednesday.
-    마야: 알아. 널 못 믿어서 온 게 아니야. 네가 이 버스 타는 걸 내 눈으로 안 보면 수요일 말고 월요일에 은퇴하겠다고 리타가 그랬거든.
+079. MAYA: I know you are. I'm not here because I don't trust you. I'm here because Rita said that if I didn't watch you get on this bus with my own eyes, she'd retire for real on Monday.
+    마야: 알아. 널 못 믿어서 온 게 아니야. 네가 이 버스 타는 걸 내 눈으로 안 보면 월요일에 진짜로 은퇴해 버리겠다고 리타가 그랬거든.
 
 080. TESSA: That's fair. ...Maya? Thank you. For Paris. For the flats. For saying no to Mr. Graves with me.
     테사: 공평하네요. …마야? 고마워요. 파리도. 플랫도. 그레이브스 씨한테 같이 '노' 해 준 것도요.
@@ -321,7 +321,7 @@
     아이비: "마야 오카포. 파트너. 헤일 모델스. 웨스트 21번가." …아직 따뜻해요. 인쇄기에서 막 나온 것처럼.
 
 103. MAYA: It did. This morning. You're the first person I've ever given one to.
-    마야: 맞아요. 오늘 아침에요. 당신이 내가 명함을 준 첫 번째 사람이에요.
+    마야: 맞아요. 오늘 아침에요. 제가 명함을 드린 건 당신이 처음이에요.
 
 104. IVY: This could be fake.
     아이비: 이거 가짜일 수도 있잖아요.

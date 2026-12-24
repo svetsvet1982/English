@@ -30,7 +30,7 @@
     엘렌: …전부 다? 동시에? 누가 가르쳤어요?
 
 006. LEO: Me. Kai kept saying "bone jour," so we practiced eleven times.
-    레오: 저요. 카이 형이 자꾸 '본 주르'라고 해서 열한 번 연습했어요.
+    레오: 저요. 카이이 자꾸 '본 주르'라고 해서 열한 번 연습했어요.
 
 007. KAI: I got it on the last try, though. Bonjour. See? Very French. Very smooth.
     카이: 그래도 마지막엔 됐잖아. 봉주르. 봤죠? 완전 프랑스식. 완전 부드럽게.

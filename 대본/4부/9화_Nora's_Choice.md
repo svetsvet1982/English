@@ -15,13 +15,13 @@
 ## 대본
 
 001. NORA: You ordered for me before I even sat down. That's either sweet or very presumptuous, and I haven't decided which.
-    노라: 내가 앉기도 전에 내 것까지 주문했네요. 다정한 건지 아주 건방진 건지, 아직 판단 못 했어요.
+    노라: 내가 앉기도 전에 내 것까지 주문했네요. 다정한 건지 아주 주제넘은 건지, 아직 판단 못 했어요.
 
 002. ETHAN: Rye toast, eggs over easy, black coffee. Tell me I'm wrong.
     이선: 호밀 토스트, 반숙 계란 프라이, 블랙커피. 틀렸으면 말해 봐요.
 
 003. NORA: You're not wrong. That's exactly what bothers me about you.
-    노라: 안 틀렸어요. 바로 그게 당신한테 거슬리는 점이에요.
+    노라: 안 틀렸어요. 당신의 바로 그런 점이 거슬린다니까요.
 
 004. ETHAN: It's the Olympia, Nora. They've had the same menu since 1978, and you've ordered the exact same thing every single time we've come here. It's not hard.
     이선: 여긴 올림피아예요, 노라. 1978년부터 메뉴가 똑같고, 당신은 여기 올 때마다 매번 똑같은 걸 시켰어요. 어렵지 않아요.
@@ -119,8 +119,8 @@
 035. NORA: That depends on you, a little. So I'm going to ask you directly, because I'm tired of guessing. What are we, Ethan?
     노라: 그건 조금은 당신한테 달렸어요. 그러니까 직접 물을게요. 추측하는 것도 지쳤거든요. 우리 뭐예요, 이선?
 
-036. ETHAN: Here's your eggs, apparently.
-    이선: 계란 나왔네요, 일단.
+036. ETHAN: Oh, look. Here come your eggs.
+    이선: 어, 봐요. 계란 나오네요.
 
 037. NORA: Don't hide behind the eggs.
     노라: 계란 뒤에 숨지 마요.
@@ -143,8 +143,8 @@
 043. ETHAN: I haven't even told you the whole thing, Hannah. You can't say no to something you haven't heard.
     이선: 아직 다 말하지도 않았잖아, 해나. 듣지도 않은 걸 안 된다고 할 순 없지.
 
-044. HANNAH: You said "Nora" and "Vanta story" in the same sentence, and as far as I'm concerned, that's all I need to hear. I've heard enough.
-    해나: "노라"랑 "Vanta 기사"를 한 문장에 말했잖아. 내 입장에선 그거면 들을 만큼 들었어. 충분해.
+044. HANNAH: You said "Nora" and "Vanta story" in the same sentence, and as far as I'm concerned, that's all I need to hear. The answer is no.
+    해나: "노라"랑 "Vanta 기사"를 한 문장에 말했잖아. 내 입장에선 그거면 들을 만큼 들었어. 대답은 '안 돼'야.
 
 045. RITA: Hannah, sweetheart, let him talk. He's got that face.
     리타: 해나, 얘, 말 좀 하게 둬. 쟤 저 표정이잖아.
@@ -203,8 +203,8 @@
 063. ETHAN: She already stopped me this morning. I tried to tell her about Greg, and she wouldn't even let me finish the sentence.
     이선: 이미 오늘 아침에 노라가 막았어. 내가 그렉 얘기를 하려니까 문장도 못 끝내게 하더라.
 
-064. HANNAH: You tried to— Ethan! We have a deposition transcript with your name on it, and if Claire's lawyers had heard about that, they would have eaten us alive!
-    해나: 네가 뭘 하려고— 이선! 네 이름 박힌 증언 녹취록이 있다고. 클레어 변호사들이 그 얘기 들었으면 우릴 산 채로 잡아먹었을 거야!
+064. HANNAH: You tried to— Ethan! We have a deposition transcript with your name on it, and if she had let you finish that sentence, Claire's lawyers would have eaten us alive!
+    해나: 네가 뭘 하려고— 이선! 네 이름 박힌 증언 녹취록이 있다고. 노라가 그 문장 끝까지 말하게 뒀으면 클레어 변호사들이 우릴 산 채로 잡아먹었을 거야!
 
 065. MAYA: She stopped him, Hannah. Most reporters would have let him keep talking. Give the woman some credit.
     마야: 노라가 막았다잖아요, 해나. 대부분의 기자들은 계속 말하게 뒀을 거예요. 그 사람 좀 인정해 줘요.
@@ -230,8 +230,8 @@
 072. ETHAN: I know.
     이선: 알아.
 
-073. MAYA: So whatever you and Nora decide about yourselves, don't mess up that story. Not for Sasha, and not for those six girls who finally found the nerve to talk.
-    마야: 그러니까 너랑 노라가 둘 사이를 어떻게 결정하든, 그 기사 망치지 마. 사샤를 위해서도, 겨우 용기 내서 입을 연 그 여섯 명을 위해서도.
+073. MAYA: So whatever you and Nora decide about yourselves, don't mess up that story. Do it for Sasha, and for those six girls who finally found the nerve to talk.
+    마야: 그러니까 너랑 노라가 둘 사이를 어떻게 결정하든, 그 기사 망치지 마. 사샤를 위해서, 그리고 겨우 용기 내서 입을 연 그 여섯 명을 위해서.
 
 074. ETHAN: Noted.
     이선: 접수.
@@ -300,7 +300,7 @@
     노라: 말하기 전에 당신 대답이 내 대답이랑 같은지 보고 싶었어요. 같네요. 대체로.
 
 096. ETHAN: Okay, I'll bite. What's Diane's plan?
-    이선: 좋아요, 넘어가 줄게요. 다이앤의 계획은 뭔데요?
+    이선: 좋아요, 물어봐 줄게요. 다이앤의 계획은 뭔데요?
 
 097. NORA: A second reporter shares the byline, a guy from the news desk who checks every fact twice and has never met you. And you're off-limits.
     노라: 두 번째 기자가 공동 바이라인으로 들어와요. 모든 사실을 두 번씩 확인하고 당신을 한 번도 만난 적 없는 보도국 사람이요. 그리고 당신은 접촉 금지.
@@ -389,7 +389,7 @@
 - **give someone credit** — ~를 인정해 주다 / "Give the woman some credit." (065)
 - **mess up** — 망치다 / "don't mess up that story" (073)
 - **What I'm saying is, ~** — 내 말은 ~라는 거야 / "What I'm saying is, if it came down to a choice, that story matters more than me." (088)
-- **if ~ had heard ~, they would have ~** — (3형식 가정법) ~가 들었더라면 ~했을 거야 / "if Claire's lawyers had heard about that, they would have eaten us alive" (064)
+- **if ~ had let ~, ~ would have ~** — (3형식 가정법) ~가 …하게 뒀더라면 ~했을 거야 / "if she had let you finish that sentence, Claire's lawyers would have eaten us alive" (064)
 - **off-limits** — 접근·접촉 금지인 / "And you're off-limits." (097)
 - **for comment** — 논평·입장 요청을 위해 / "I called Vanta's press office for comment." (113)
 

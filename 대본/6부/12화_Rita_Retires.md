@@ -71,8 +71,8 @@
 019. TESSA: Are you coming to the show? You don't have to. It's cold.
     테사: 쇼에 오실 거예요? 안 오셔도 돼요. 춥잖아요.
 
-020. RITA: Am I coming? Honey, I've been to every first show since 1999. Sasha's, Jules's, a boy named Dante who tripped on the stairs. I'm not stopping with you.
-    리타: 내가 가냐고? 얘, 난 1999년부터 첫 쇼는 하나도 안 빠졌어. 사샤 거, 줄스 거, 계단에서 넘어진 단테라는 남자애 거까지. 너 때문에 그만둘 순 없지.
+020. RITA: Am I coming? Honey, I've been to every first show since 1999. Sasha's, Jules's, a boy named Dante who tripped on the stairs. I'm not breaking the streak with you.
+    리타: 내가 가냐고? 얘, 난 1999년부터 첫 쇼는 하나도 안 빠졌어. 사샤 거, 줄스 거, 계단에서 넘어진 단테라는 남자애 거까지. 너 때문에 그 기록을 깰 순 없지.
 
 021. TESSA: Jules said you cried at hers. She said you cried louder than the music.
     테사: 줄스가 그러는데 줄스 쇼 때 우셨다면서요. 음악보다 더 크게 우셨대요.
@@ -146,8 +146,8 @@
 044. IMOGEN: Imogen hates what? Who's talking about me in my own bank? I can hear everything. The ceilings are forty feet high.
     이모젠: 이모젠이 뭘 싫어해? 누가 내 은행에서 내 얘길 하는 거야? 다 들려. 천장이 40피트야.
 
-045. FIONA: Your look nine. The farm girl. She's wearing flats.
-    피오나: 당신 룩 9번. 농장 아가씨. 플랫 신었어.
+045. FIONA: Look nine. The farm girl. She's wearing flats.
+    피오나: 룩 9번. 농장 아가씨. 플랫 신었어.
 
 046. IMOGEN: Let me see. ...Walk to me. Go on. To the coffee table.
     이모젠: 어디 보자. …나한테 걸어와 봐. 어서. 저 커피 테이블까지.
@@ -225,7 +225,7 @@
     이모젠: 이선. 다음 시즌엔 저 애가 내 쇼 오프닝이야. 오늘 밤 파트너한테 말해. 피오나가 딴 데 말하기 전에.
 
 071. FIONA: I heard that. I'm telling everyone.
-    피오나: 다 들었어. 다들한테 말할 거야.
+    피오나: 다 들었어. 모두한테 말할 거야.
 
 072. SAL: Delivery! Twenty SPKs! For the girl in the flats!
     샐: 배달이요! SPK 스무 개! 플랫 신은 아가씨 거!
@@ -326,7 +326,7 @@
 104. RITA: The baby isn't born until May.
     리타: 아기는 5월에나 태어나.
 
-105. MAYA: Then until May, you sleep. Leo and a part-time bookkeeper handle the daily stuff, and you train her, because if anybody's going to learn your system, it should be from you.
+105. MAYA: Then until May, you sleep. Leo and a part-time bookkeeper handle the daily stuff, and you train her, because if anybody's going to learn your system, they should learn it from you.
     마야: 그럼 5월까진 주무세요. 매일 하는 일은 레오랑 파트타임 경리가 맡고, 리타가 그분을 가르치세요. 리타 방식을 누가 배운다면 리타한테 배워야 하니까요.
 
 106. MAYA: And no ledger after eight p.m. That's a Paris rule. We're stealing it.
@@ -385,7 +385,7 @@
 - **refuse unsafe footwear** — 안전하지 않은 신발을 거부하다 / (041)
 - **Places! / first looks** — (쇼 직전) 자리로! / 첫 룩들 / (065)
 - **I have enough nice.** — 착한 애들은 충분해 / (055)
-- **take time off** — 휴가를 내다, 쉬다 / "You can take time off. Weeks. Months. Paid." (092)
+- **take time off** — 휴가를 내다, 쉬다 / "You can take time off. Weeks, months, whatever you need." (092)
 - **sick of being tired** — 피곤한 것에 질리다 / "She's not tired. She's sick of being tired." (097)
 - **counteroffer** — 역제안 / "Rita, can I make a counteroffer? As a partner?" (100)
 - **the right to disconnect** — 업무 시간 외 연락을 거부할 권리 / (106, 107)

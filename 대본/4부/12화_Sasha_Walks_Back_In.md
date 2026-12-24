@@ -17,8 +17,8 @@
 001. LEO: Rita? What are you doing here? It's six forty-five, and you never come in before nine, not even during Fashion Week.
     레오: 리타? 여기서 뭐 하세요? 6시 45분인데. 패션위크 때도 아홉 시 전엔 절대 안 오시잖아요.
 
-002. RITA: I couldn't sleep, honey, so I came in and cleaned. Then, when there was nothing left to clean, I took the train down to the Flower District before the trucks even showed up.
-    리타: 잠이 안 와서, 얘. 그래서 와서 청소했지. 그러고 더 청소할 게 없길래 트럭들 오기도 전에 기차 타고 꽃 도매 시장에 다녀왔어.
+002. RITA: I couldn't sleep, honey, so I came in and cleaned. Then, when there was nothing left to clean, I walked up to the Flower District before the trucks even showed up.
+    리타: 잠이 안 와서, 얘. 그래서 와서 청소했지. 그러고 더 청소할 게 없길래 트럭들 오기도 전에 꽃 도매 시장까지 걸어갔다 왔어.
 
 003. LEO: That's why the whole office smells like a wedding.
     레오: 그래서 사무실 전체에서 결혼식장 냄새가 나는구나.
@@ -47,7 +47,7 @@
 011. ETHAN: Good fight. Where's Maya?
     이선: 잘 싸웠네. 마야는?
 
-012. RITA: She's in the back. She's been answering emails since seven, very fast and with very loud typing.
+012. RITA: She's in the back. She's been answering emails since seven, typing very fast and very loudly.
     리타: 안쪽에 있어. 일곱 시부터 메일 답장 중이야. 아주 빨리, 아주 시끄럽게 타자 치면서.
 
 013. ETHAN: That's not a good sign.
@@ -63,7 +63,7 @@
     마야: 괜찮아. 일하는 중이야. 그건 그렇고 사샤 변호사 데이나 루이스가 오늘 아침에 최종 서한 보냈어. 걔 오기 전에 읽어 봐.
 
 017. ETHAN: "Vanta's failure to pay is a material breach. Ms. Petrova's contract is terminated, effective immediately."
-    이선: "Vanta의 지급 불이행은 중대한 계약 위반이다. 페트로바의 계약은 즉시 해지된다."
+    이선: "Vanta의 지급 불이행은 중대한 계약 위반이다. 페트로바 씨와의 계약은 즉시 해지된다."
 
 018. MAYA: So she's free, legally. As of this morning, she can sign with us today without anyone suing her.
     마야: 그러니까 걔는 자유야, 법적으로. 오늘 아침부로, 아무한테도 소송당하지 않고 오늘 우리랑 계약할 수 있어.
@@ -108,7 +108,7 @@
     이선: 그걸 물어본 게 아니잖아.
 
 032. MAYA: I know exactly what you asked. Now go away, because I have forty emails and a very short temper.
-    마야: 뭘 물어본 건지 정확히 알아. 이제 저리 가. 메일 마흔 통에 성질은 아주 짧거든.
+    마야: 뭘 물어본 건지 정확히 알아. 이제 저리 가. 메일은 마흔 통이고 성질은 폭발 직전이거든.
 
 033. JULES: Good morning! Am I late? Leo texted me that there was a thing, but he didn't say what kind of thing.
     줄스: 좋은 아침이에요! 늦었어요? 레오가 무슨 행사 있다고 문자했는데, 무슨 행사인지는 말 안 했어요.
@@ -198,13 +198,13 @@
     마야: 여긴 뒷방이야. 아무도 여길 먼저 안 와.
 
 062. SASHA: I know. That was the problem. Last time, I didn't come back here at all. I just walked out the front door and called everyone except you.
-    사샤: 알아. 그게 문제였지. 지난번엔 여길 아예 안 왔잖아. 그냥 정문으로 나가서 너 빼고 다들한테 전화했지.
+    사샤: 알아. 그게 문제였지. 지난번엔 여길 아예 안 왔잖아. 그냥 정문으로 나가서 너만 빼고 모두한테 전화했지.
 
 063. MAYA: You noticed.
     마야: 알긴 아네.
 
 064. SASHA: I called everybody, but I didn't call you. Because you were the only one who would have stopped me, and I didn't want to be stopped.
-    사샤: 다들한테 전화했는데 너한텐 안 했어. 날 말렸을 사람이 너 하나뿐이었고, 난 말려지고 싶지 않았거든.
+    사샤: 모두한테 전화했는데 너한텐 안 했어. 날 말렸을 사람이 너 하나뿐이었고, 난 누가 날 말리는 게 싫었거든.
 
 065. MAYA: I would have stopped you, yes. Because I knew Claire was always going to treat you like that, the second you stopped being the new girl she could show off.
     마야: 말렸겠지, 응. 네가 자랑할 수 있는 신인 티를 벗는 순간 클레어가 널 그렇게 대할 건 뻔했으니까.
@@ -308,7 +308,7 @@
 098. JULES: How did you know?
     줄스: 어떻게 아셨어요?
 
-099. SASHA: Because I know her, darling. We shared a dressing room in Milan last fall, and she cried the whole time. And I also know she hasn't been paid since April, either.
+099. SASHA: Because I know her, darling. We shared a dressing room in Milan last fall, and she cried the whole time. And I know she hasn't been paid since April, either.
     사샤: 걔 알거든, 자기야. 작년 가을 밀라노에서 대기실 같이 썼는데 내내 울더라. 그리고 걔도 4월부터 돈 못 받은 거 알아.
 
 100. MAYA: Wait. She's one of the six? In Nora's story?
@@ -320,8 +320,8 @@
 102. ETHAN: Okay. Rule one. We don't talk about that story. Pen?
     이선: 자. 규칙 1번. 그 기사 얘기는 안 해. 펜?
 
-103. RITA: Here, honey. Not the Montblanc, though. That one's Walter's, and he'd kill me. This one's from the bank.
-    리타: 여기, 얘. 근데 몽블랑은 말고. 그건 월터 거라 날 죽이려 들 거야. 이건 은행에서 받은 거.
+103. RITA: Here, honey. Not the Montblanc, though. That one stays in Walter's desk at home, and he'd kill me. This one's from the bank.
+    리타: 여기, 얘. 근데 몽블랑은 아니야. 그건 월터네 집 책상에 모셔 둔 거라, 손댔다간 날 죽이려 들 거야. 이건 은행에서 받은 거.
 
 104. SASHA: A bank pen. How romantic. Okay. Sasha Petrova. Signed.
     사샤: 은행 펜. 낭만적이기도 하지. 자. 사샤 페트로바. 서명 완료.
@@ -339,10 +339,10 @@
     사샤: 월터! 안녕! 나 여기 있어. 돌아왔어.
 
 109. WALTER: I told them. I told everybody, back when nobody believed me. "She'll come back. She's a Hale girl."
-    월터: 내가 말했지. 아무도 안 믿을 때 다들한테 말했어. "걔는 돌아온다. 헤일 사람이니까."
+    월터: 내가 말했지. 아무도 안 믿을 때 모두한테 말했어. "걔는 돌아온다. 헤일 사람이니까."
 
-110. SASHA: You did not. You called me a traitor in December, at Thanksgiving dinner, in front of everyone. Rita told me.
-    사샤: 아니거든. 12월엔 나보고 배신자라고 했다며, 추수감사절 저녁에 다 있는 데서. 리타가 말해 줬어.
+110. SASHA: You did not. You called me a traitor in December, at the holiday party, in front of everyone. Rita told me.
+    사샤: 아니거든. 12월엔 나보고 배신자라고 했다며, 연말 파티에서 다 있는 데서. 리타가 말해 줬어.
 
 111. WALTER: I said both things. I'm an old man. I'm allowed.
     월터: 둘 다 했지. 난 늙은이야. 그래도 돼.

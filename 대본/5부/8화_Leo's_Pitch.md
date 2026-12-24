@@ -144,7 +144,7 @@
     이선: 계속해.
 
 044. LEO: Slide two. Kai. This summer, Kai made thirty-eight thousand dollars from sponsored posts.
-    레오: 두 번째 슬라이드. 카이. 이번 여름 카이 형이 협찬 게시물로 3만 8천 달러 벌었어요.
+    레오: 두 번째 슬라이드. 카이. 이번 여름 카이이 협찬 게시물로 3만 8천 달러 벌었어요.
 
 045. RITA: Thirty-eight thousand? On his phone? Sitting on his couch?
     리타: 3만 8천? 휴대폰으로? 소파에 앉아서?
@@ -162,7 +162,7 @@
     레오: 그중 한 건에 2년짜리 독점 조항이 있었거든요. 6페이지에 숨어 있었는데, 변호사 아니면 아무도 볼 생각조차 안 할 데예요.
 
 050. LEO: If Kai had signed it, he would've lost the sneaker campaign completely. Luckily, I caught it while I was eating a sandwich on my lunch break.
-    레오: 카이 형이 그거 서명했으면 운동화 캠페인은 완전히 날아갔을 거예요. 다행히 제가 점심시간에 샌드위치 먹다가 잡아냈죠.
+    레오: 카이이 그거 서명했으면 운동화 캠페인은 완전히 날아갔을 거예요. 다행히 제가 점심시간에 샌드위치 먹다가 잡아냈죠.
 
 051. ETHAN: Huh. Classic exclusivity trap. Nobody reads the fine print.
     이선: 흠. 전형적인 독점 조항 함정이네. 아무도 깨알 조항은 안 읽거든.
@@ -243,7 +243,7 @@
     레오: 잘못되면 어떤 모습인지 정확히 알아요. 함정이 다 어디 있는지도 알고요. 대부분 제가 직접 빠져 봤거든요.
 
 077. LEO: And the models already come to me, even though it's not my job. Kai, Tessa. Even Sasha asked me about a skincare deal.
-    레오: 그리고 제 일도 아닌데 모델들이 벌써 저한테 와요. 카이 형, 테사. 사샤도 스킨케어 협찬 건으로 물어봤어요.
+    레오: 그리고 제 일도 아닌데 모델들이 벌써 저한테 와요. 카이, 테사. 사샤도 스킨케어 협찬 건으로 물어봤어요.
 
 078. MAYA: Sasha asked you? Sasha doesn't ask anyone anything.
     마야: 사샤가 너한테 물어봤어? 사샤는 아무한테도 아무것도 안 묻는데.

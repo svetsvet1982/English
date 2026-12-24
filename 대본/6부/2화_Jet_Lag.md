@@ -363,7 +363,7 @@
     이선: 레오, 무슨 일인데?
 
 117. LEO: Kai finally opened the envelope. He carried it around for ten days without opening it. Then last night, a black car showed up outside his mom's building in the Bronx.
-    레오: 카이 형이 드디어 봉투를 열었어요. 열흘 동안 안 열고 들고만 다녔거든요. 그러고 어젯밤에 브롱크스에 있는 형네 엄마 건물 앞에 검은 차가 왔대요.
+    레오: 카이이 드디어 봉투를 열었어요. 열흘 동안 안 열고 들고만 다녔거든요. 그러고 어젯밤에 브롱크스에 있는 형네 엄마 건물 앞에 검은 차가 왔대요.
 
 118. LEO: The driver had a card. "Tucker Graves. Brazos Holdings. Let's have breakfast, partner."
     레오: 기사가 명함을 들고 있었대요. "터커 그레이브스. 브라조스 홀딩스. 아침이나 같이 합시다, 파트너."

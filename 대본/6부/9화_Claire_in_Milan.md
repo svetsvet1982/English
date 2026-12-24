@@ -32,8 +32,8 @@
 006. MAYA: Which two?
     마야: 누구 둘이요?
 
-007. HELENE: By Thursday. They'll laugh too early.
-    엘렌: 목요일쯤이요. 너무 빨리 웃을 테니까.
+007. HELENE: You'll know by Thursday. They'll laugh at your jokes too early.
+    엘렌: 목요일쯤이면 알게 될 거예요. 당신 농담에 너무 빨리 웃을 테니까.
 
 008. ETHAN: Hélène, before the tour. Madame Fournier. Did you see her at Christmas?
     이선: 엘렌, 투어 전에요. 푸르니에 부인. 크리스마스에 만나셨어요?
@@ -83,7 +83,7 @@
 023. HELENE: Ninety minutes. With a tablecloth. Ethan fought me on that in November. He wanted one hour.
     엘렌: 90분. 식탁보 깔고요. 이선이 11월에 그걸로 저랑 싸웠죠. 한 시간을 원했어요.
 
-024. ETHAN: We compromised. What that means is, now I sit in front of a tablecloth and feel guilty for ninety minutes, while my inbox fills up like a bathtub somebody forgot to turn off.
+024. ETHAN: We compromised. What that means is, now I sit in front of a tablecloth and feel guilty for ninety minutes, while my inbox fills up like a bathtub somebody left running.
     이선: 타협한 거죠. 그러니까 이제 저는 식탁보 앞에 앉아서 90분 동안 죄책감을 느껴요. 그동안 메일함은 누가 수도 안 잠근 욕조처럼 차오르고요.
 
 025. MARGAUX: Maya, you'll love lunch. Hélène orders for everybody at the table, without asking, and she's never been wrong. Not once.
@@ -125,7 +125,7 @@
 037. MAYA: How do you know I drink tea?
     마야: 제가 차 마시는 걸 어떻게 아세요?
 
-038. CLAIRE: I tried to poach you. Twice. When you try to steal somebody's head booker, you learn everything she drinks.
+038. CLAIRE: I tried to poach you. Twice. When you try to steal somebody's head booker, you learn what she drinks.
     클레어: 너 빼 오려고 했었잖아. 두 번이나. 남의 헤드 부커를 빼 오려면 그 사람이 뭘 마시는지까지 다 알게 되지.
 
 039. MAYA: Twice. And I said no twice.
@@ -153,7 +153,7 @@
     마야: 그러니까 일을 잡을 때마다 그 돈부터 갚는 거네요. 모델은 한 푼도 못 보고. 몇 달 동안.
 
 047. CLAIRE: For years, if the jobs are small. And meanwhile, Brazos still takes its twenty-five percent commission on every single booking.
-    클레어: 일이 작으면 몇 년이지. 그러는 동안에도 브라조스는 예약 하나하나마다 수수료 25퍼센트를 꼬박꼬박 떼 가고.
+    클레어: 일이 작으면 몇 년이지. 그러는 동안에도 브라조스는 부킹 하나하나마다 수수료 25퍼센트를 꼬박꼬박 떼 가고.
 
 048. MAYA: That's not an agency. That's a payday loan with a runway.
     마야: 그건 에이전시가 아니에요. 런웨이 달린 고리대금이지.
@@ -191,8 +191,8 @@
 059. ETHAN: Paris. Lumière is the story. "Look, banks, we're not just a pile of debt. We own a piece of Paris now."
     이선: 파리. 뤼미에르가 그 이야기네요. "보세요, 은행 여러분, 우린 빚더미만이 아니에요. 이제 파리 한 조각을 가졌다고요."
 
-060. CLAIRE: Exactly. Thirty-five percent of Lumière makes his pitch. Without it, he's a man in boots with a big bill.
-    클레어: 바로 그거야. 뤼미에르 35퍼센트가 있어야 그 사람 발표가 돼. 없으면 그냥 큰 청구서 든 카우보이 부츠 아저씨고.
+060. CLAIRE: Exactly. Thirty-five percent of Lumière is his whole pitch. Without it, he's a man in boots with a big bill.
+    클레어: 바로 그거야. 뤼미에르 35퍼센트가 그 사람 발표의 전부야. 없으면 그냥 큰 청구서 든 카우보이 부츠 아저씨고.
 
 061. MAYA: So why tell us? You don't do favors, Claire. You do deals.
     마야: 그럼 왜 저희한테 말해 주세요? 클레어는 호의를 안 베풀잖아요. 거래를 하지.
@@ -203,10 +203,10 @@
 063. ETHAN: Worse than money?
     이선: 돈보다 곤란한 거요?
 
-064. CLAIRE: When Brazos falls, and it will, VNTA New York goes on sale for almost nothing. A hundred models with no home, again. I want to be the one who buys it back.
+064. CLAIRE: When Brazos falls, and it will, VNTA New York goes up for sale for almost nothing. A hundred models with no home, again. I want to be the one who buys it back.
     클레어: 브라조스가 무너지면, 무너질 거야, VNTA 뉴욕이 헐값에 나와. 또다시 갈 데 없는 모델 백 명이 생기고. 그걸 다시 사는 사람이 나였으면 해.
 
-065. CLAIRE: And when I do, I want you not to fight me. I also want you to tell people, if they ask, that I'm... different now. Even though I know how that sounds.
+065. CLAIRE: And when I do, I don't want you fighting me. I also want you to tell people, if they ask, that I'm... different now. Even though I know how that sounds.
     클레어: 그리고 내가 그렇게 할 때 너희가 날 막지 않았으면 해. 또, 누가 물으면 내가… 달라졌다고 말해 줬으면 하고. 그게 어떻게 들리는지는 나도 알지만.
 
 066. MAYA: Are you?
@@ -354,22 +354,22 @@
     마야: 오버하지 마. …폰 울린다. 레오야. 뉴욕은 오후 2시고. 좋은 징조 아니다.
 
 114. LEO: Ethan? Maya? Okay, don't panic. But it's bad. It's Kai.
-    레오: 대표님? 마야? 자, 당황하지 마세요. 근데 안 좋아요. 카이 형 일이에요.
+    레오: 대표님? 마야? 자, 당황하지 마세요. 근데 안 좋아요. 카이 일이에요.
 
 115. ETHAN: Is he okay? Is he hurt?
     이선: 괜찮아? 다쳤어?
 
-116. LEO: He's fine. His contract isn't. Pace was about to sign his second campaign, and now it's on hold, because Tucker called their marketing people on Friday night and made them an offer.
-    레오: 형은 괜찮아요. 계약이 안 괜찮아요. 페이스가 두 번째 캠페인 서명 직전이었는데 지금 보류됐어요. 터커가 금요일 밤에 거기 마케팅 쪽에 전화해서 제안을 했대요.
+116. LEO: He's fine. His contract isn't. Pace was about to sign him for a second campaign, and now it's on hold, because Tucker called their marketing people on Friday night and made them an offer.
+    레오: 형은 괜찮아요. 계약이 안 괜찮아요. 페이스가 형이랑 두 번째 캠페인 계약 직전이었는데 지금 보류됐어요. 터커가 금요일 밤에 거기 마케팅 쪽에 전화해서 제안을 했대요.
 
 117. LEO: VNTA offered Pace five models for half the price. A whole package. If they drop Kai.
-    레오: VNTA가 페이스한테 모델 다섯 명을 반값에 제안했대요. 통째로 패키지로요. 카이 형을 빼면요.
+    레오: VNTA가 페이스한테 모델 다섯 명을 반값에 제안했대요. 통째로 패키지로요. 카이을 빼면요.
 
 118. MAYA: When does Pace decide?
     마야: 페이스는 언제 결정해?
 
 119. LEO: Friday. And Kai's not answering anybody, not even me, and he always answers me. Low-key, I'm scared.
-    레오: 금요일이요. 그리고 카이 형이 아무 전화도 안 받아요. 저한테도요. 저한텐 늘 받았는데. 은근 무서워요.
+    레오: 금요일이요. 그리고 카이이 아무 전화도 안 받아요. 저한테도요. 저한텐 늘 받았는데. 은근 무서워요.
 
 120. ETHAN: I'm on the first flight tomorrow. Maya. You stay here. You've got Paris.
     이선: 내일 첫 비행기 탈게. 마야. 넌 여기 남아. 파리는 네가 맡아.
@@ -381,7 +381,7 @@
 - **need faces before they trust** — 얼굴을 봐야 믿는다 / "Paris people need faces before they trust." (004, 111)
 - **fight someone on something** — ~ 문제로 ~와 맞서다 / "Ethan fought me on that in November." (023)
 - **poach** — (인재를) 빼 오다 / "I tried to poach you. Twice." (038)
-- **an advance against earnings** — 앞으로 벌 돈에서 차감되는 선지급금 / "They're advances. Against future earnings." (045)
+- **an advance against earnings** — 앞으로 벌 돈에서 차감되는 선지급금 / "...they're advances against future earnings." (045)
 - **payday loan** — 고리 단기 대출 / "That's a payday loan with a runway." (048)
 - **roll-up** — (빚으로 회사를 연달아 사들이는) 롤업 전략 / "That's the roll-up. Buy, borrow, buy again." (055)
 - **come due** — (빚·지불 기한이) 돌아오다 / "A big loan payment comes due." (056)

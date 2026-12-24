@@ -65,8 +65,8 @@
 017. MAYA: Jules, really. Closing Arlette again. Still scary?
     마야: 줄스, 진짜로. 또 아를레트 클로징이잖아. 아직 무서워?
 
-018. JULES: It's still scary. But last fall I was scared alone, at three a.m., in an empty apartment. This time Tessa's sleeping on my couch and snoring, and somehow that helps a lot.
-    줄스: 아직 무서워요. 근데 작년 가을엔 빈 아파트에서 새벽 3시에 혼자 무서웠잖아요. 이번엔 테사가 우리 집 소파에서 코 골면서 자는데, 이상하게 그게 엄청 도움이 돼요.
+018. JULES: It's still scary. But last year I was scared alone, at three a.m., in an empty apartment. This time Tessa's sleeping on my couch and snoring, and somehow that helps a lot.
+    줄스: 아직 무서워요. 근데 작년엔 빈 아파트에서 새벽 3시에 혼자 무서웠잖아요. 이번엔 테사가 우리 집 소파에서 코 골면서 자는데, 이상하게 그게 엄청 도움이 돼요.
 
 019. TESSA: I don't snore. I breathe with confidence.
     테사: 저 코 안 골아. 자신감 있게 숨 쉬는 거야.
@@ -84,7 +84,7 @@
     테사: 여기요, 부인. 테사 호프먼이에요. 마야가 그러는데 부인께서 저희를 고르셨다면서요. 다른 남자가 돈을 훨씬 더 많이 제시했는데도요.
 
 024. MADAME FOURNIER: I chose Walter's people. Money is easy, child. Trust is the expensive part. Walk well today, and we're even.
-    푸르니에 부인: 난 월터의 사람들을 고른 거예요. 돈은 쉬워요, 얘야. 비싼 건 신뢰죠. 오늘 잘 걸으면 우린 피장파장이에요.
+    푸르니에 부인: 난 월터의 사람들을 고른 거예요. 돈은 쉬워요, 얘야. 비싼 건 신뢰죠. 오늘 잘 걸으면 우린 서로 빚진 거 없는 거예요.
 
 025. TESSA: I'll walk well. I'm not nice. I'm reliable.
     테사: 잘 걸을게요. 전 착하진 않아요. 믿을 만해요.
@@ -116,7 +116,7 @@
 034. MAYA: And the rule? A whole night with your phone off, from dinner until breakfast. That was my advice at Christmas. Partner advice.
     마야: 그럼 규칙은? 저녁부터 아침까지 밤새 폰 꺼 두기. 크리스마스 때 내가 한 조언이야. 파트너로서.
 
-035. ETHAN: I remember. That's why I'm handing you this. My phone. You handle everything until tomorrow morning. Kai, Tucker, the banks, the elevator, the whole world.
+035. ETHAN: I remember. That's why I'm handing this over to you. My phone. You handle everything until tomorrow morning. Kai, Tucker, the banks, the elevator, the whole world.
     이선: 기억해. 그래서 이걸 너한테 넘기는 거야. 내 폰. 내일 아침까지 네가 다 처리해. 카이, 터커, 은행, 엘리베이터, 온 세상.
 
 036. MAYA: Ethan Hale is giving away his phone?
@@ -155,7 +155,7 @@
 047. TESSA: I'm getting my hair done. Talk to Maya.
     테사: 저 머리 하는 중이에요. 마야랑 얘기하세요.
 
-048. TUCKER: I want the talent, partner. Two minutes.
+048. TUCKER: I want to talk to the talent, partner. Two minutes.
     터커: 난 본인이랑 얘기하고 싶어, 파트너. 2분만.
 
 049. MAYA: Two minutes. I'm standing right here. The Fair Book says she can hear any offer she wants. And so can I.
@@ -240,7 +240,7 @@
     테사: 넌 데니즈한테서 훔쳤잖아. 이 바닥은 원래 그렇게 돌아가.
 
 076. LEO: Okay, okay! It's four a.m. in New York, and two hundred thousand people just watched my stream! Jules closed, Kai was happy with his eyes, and Tessa walked Paris in flats!
-    레오: 자, 자! 뉴욕은 새벽 4시인데, 방금 20만 명이 제 스트리밍을 봤어요! 줄스는 클로징했고, 카이 형은 눈으로 행복해했고, 테사는 플랫 신고 파리를 걸었어요!
+    레오: 자, 자! 뉴욕은 새벽 4시인데, 방금 20만 명이 제 스트리밍을 봤어요! 줄스는 클로징했고, 카이은 눈으로 행복해했고, 테사는 플랫 신고 파리를 걸었어요!
 
 077. RITA: Is she eating? Somebody tell me if that girl ate. It's four in the morning, and I'm asking because nobody tells me anything.
     리타: 쟤 밥은 먹었어? 누가 저 애 밥 먹었는지 좀 말해 줘. 새벽 4시에 내가 이걸 묻는 건 아무도 나한테 뭘 안 알려 주기 때문이야.
@@ -380,7 +380,7 @@
 
 - **be early or be replaced** — 일찍 오든지 교체되든지 / "In Paris, models are early or they are replaced." (001)
 - **be happy with your eyes** — 눈으로 행복해하다(표정 연기) / "Then be happy with your eyes. Like a Parisian." (010)
-- **hand something over** — ~을 넘겨주다 / "That's why I'm handing you this. My phone." (035)
+- **hand something over** — ~을 넘겨주다 / "That's why I'm handing this over to you. My phone." (035)
 - **plain-talking** — 돌려 말하지 않는, 직설적인 / "I'll be plain, because you're a plain-talking girl." (050)
 - **in writing** — 서면으로 / "A real bonus. In writing." (050)
 - **Somebody's been reading the newspapers.** — 누가 공부 좀 했구먼(정곡을 찔렸을 때) / (055)

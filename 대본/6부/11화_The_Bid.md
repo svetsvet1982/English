@@ -20,13 +20,13 @@
 002. LEO: My mug has its own desk now.
     레오: 제 머그는 이제 자기 책상도 있어요.
 
-003. ETHAN: Rita, we need 1994. Dad didn't even have Hale yet.
-    이선: 리타, 1994년 게 필요해요. 아빠는 그때 Hale도 없었는데.
+003. ETHAN: Rita, we need 1994. Dad didn't even have Hale yet. Why would it be here?
+    이선: 리타, 1994년 게 필요해요. 아빠는 그때 Hale도 없었는데. 그게 왜 여기 있겠어요?
 
 004. RITA: Because your father never threw anything away. Receipts, napkins, a parking ticket from 1988 that he was still fighting in 2010.
     리타: 너희 아버지는 아무것도 안 버렸으니까. 영수증, 냅킨, 2010년까지도 싸우고 있던 1988년 주차 딱지까지.
 
-005. MAYA: She said we'd hear the story when we deserve it.
+005. MAYA: She said we'd hear the story when we deserved it.
     마야: 그분이 자격이 생기면 그 얘기를 듣게 될 거라고 하셨어.
 
 006. LEO: Box seven! It says "Before."
@@ -35,7 +35,7 @@
 007. RITA: Before Hale. Walter's handwriting. Give it to me. ...Ay, look. His old business cards from the Park Avenue agency. He hated this logo.
     리타: Hale 이전이란 뜻이지. 월터 글씨야. 이리 줘. …아이고, 이것 좀 봐. 파크 애비뉴 에이전시 시절 명함이야. 이 로고 엄청 싫어했는데.
 
-008. ETHAN: A black notebook. "1994." Phone numbers and bad horses.
+008. ETHAN: A black notebook. "1994." Phone numbers and badly drawn horses.
     이선: 검은 수첩. '1994.' 전화번호랑 못 그린 말들.
 
 009. MAYA: Horses? You drew a horse once.
@@ -63,7 +63,7 @@
     골드버그: 똑똑. 리타가 정오까지 편지 안 가져오면 각오하래서.
 
 017. RITA: I would, too. I have a guy.
-    리타: 진짜 바꿔. 아는 사람 있어.
+    리타: 진짜 그럴 거야. 나 아는 사람 있어.
 
 018. ETHAN: Mr. Goldberg. You wrote to Madame Fournier?
     이선: 골드버그 씨. 푸르니에 부인께 편지 쓰셨어요?
@@ -128,8 +128,8 @@
 038. MAYA: Good. Put that in the binder. Fair Book in action, not just on paper.
     마야: 좋아. 그거 바인더에 넣어. 종이 위가 아니라 실제로 돌아가는 페어 북.
 
-039. MARGAUX: Madame! Story day! I brought someone.
-    마고: 부인! 이야기의 날이에요! 누구 데려왔어요.
+039. MARGAUX: Madame! Story day! I brought someone. Please don't be angry.
+    마고: 부인! 이야기의 날이에요! 누구 데려왔어요. 화내지 마세요.
 
 040. MADAME FOURNIER: I'm always angry, Margaux. It keeps me young. Who is this tall girl holding a pot?
     푸르니에 부인: 난 늘 화가 나 있어요, 마고. 그래야 젊게 살죠. 냄비 들고 있는 이 키 큰 아가씨는 누구죠?
@@ -140,10 +140,10 @@
 042. MADAME FOURNIER: Jules Mercer. The face of Arlette. The girl who cried at three a.m. and called New York. Hélène told me.
     푸르니에 부인: 줄스 머서. 아를레트의 얼굴. 새벽 3시에 울면서 뉴욕에 전화하던 아가씨. 엘렌이 말해 줬어요.
 
-043. JULES: Sorry. That's what everybody says.
-    줄스: 죄송해요. 다들 그렇게 말해서요.
+043. JULES: Sorry. Everybody knows me for that.
+    줄스: 죄송해요. 다들 그걸로 저를 알더라고요.
 
-044. MADAME FOURNIER: Because it's true. Sit. Not that chair. Now tell me why Walter's people send me a girl with a pot, the day before the most important meeting of my year.
+044. MADAME FOURNIER: Because it's true. Sit. Not that chair. Now tell me why Walter's people sent me a girl with a pot, the day before the most important meeting of my year.
     푸르니에 부인: 사실이니까요. 앉아요. 그 의자 말고. 자, 내 1년 중 가장 중요한 회의 전날에 월터의 사람들이 왜 냄비 든 아가씨를 보냈는지 말해 봐요.
 
 045. JULES: Nobody sent me. Maya doesn't even know I'm here. I came because you're deciding something about my home, and I wanted you to know what it is.
@@ -192,7 +192,7 @@
     푸르니에 부인: 발전했군요. 짧은 버전으로 읽어 줘요.
 
 060. MAYA: Two million euros, the real price, from Hélène, your bookers, and Hale together. Your seat for life. Henri's name on the door. Fair Book for every model. And Hale's half of every cross-booking goes to you for four years.
-    마야: 200만 유로, 실제 가치예요. 엘렌, 부커들, Hale이 함께 내요. 부인 자리는 평생. 앙리 씨 이름은 문에. 모든 모델에게 페어 북. 그리고 4년 동안 교차 예약의 Hale 몫은 부인께 가요.
+    마야: 200만 유로, 실제 가치예요. 엘렌, 부커들, Hale이 함께 내요. 부인 자리는 평생. 앙리 씨 이름은 문에. 모든 모델에게 페어 북. 그리고 4년 동안 교차 부킹의 Hale 몫은 부인께 가요.
 
 061. TUCKER: Two million. Ma'am, with respect, that's a payment plan. I'm offering you a suitcase.
     터커: 200만이라. 부인, 실례지만 그건 할부예요. 난 돈 가방을 드리는 거고.
@@ -251,8 +251,8 @@
 079. ETHAN: "Not her, not anybody." That's exactly what he said in 1996, the day they fired him. He told me in the hospital last spring.
     이선: "그 애도, 누구도." 아빠가 1996년에 해고당한 날 했던 말이랑 똑같아요. 병원에서 말해 주셨어요. 작년 봄에요.
 
-080. MADAME FOURNIER: It was the same man, Ethan. "B." Two years later, in New York, he asked again. That time, Walter's agency fired him. And that's how Hale started. With a fax machine, and nerve.
-    푸르니에 부인: 같은 남자였어요, 이선. 'B.' 2년 뒤 뉴욕에서 그 남자가 또 그랬죠. 그때 월터네 에이전시가 그를 해고했고요. 그렇게 Hale이 시작된 거예요. 팩스기 한 대와 배짱으로.
+080. MADAME FOURNIER: It was the same man, Ethan. "B." Two years later, in New York, he asked again. That time, Walter's own agency fired him for saying no. And that's how Hale started. With a fax machine, and nerve.
+    푸르니에 부인: 같은 남자였어요, 이선. 'B.' 2년 뒤 뉴욕에서 그 남자가 또 그랬죠. 그때 월터네 에이전시가 거절했다는 이유로 월터를 해고했고요. 그렇게 Hale이 시작된 거예요. 팩스기 한 대와 배짱으로.
 
 081. HELENE: So Hale... started in a hotel in Paris.
     엘렌: 그러니까 Hale은… 파리의 한 호텔에서 시작된 거네요.
@@ -336,7 +336,7 @@
     이선: 리타, 1994년 아빠 이야기가 있어요. 들으면 우실 거예요.
 
 108. RITA: I'll cry when you get home. And when you do, I have something to tell everybody, too. After Tessa's first show.
-    리타: 너희 오면 울게. 그리고 그때 나도 다들한테 할 말이 있어. 테사 첫 쇼 끝나고.
+    리타: 너희 오면 울게. 그리고 그때 나도 모두한테 할 말이 있어. 테사 첫 쇼 끝나고.
 
 109. MAYA: What do you mean? Rita?
     마야: 무슨 말이에요? 리타?
@@ -386,7 +386,7 @@
 - **deserve** — ~할 자격이 있다 / "You deserve it now." (005, 073)
 - **a payment plan** — 할부, 분할 지급 / "With respect, that's a payment plan." (061)
 - **turn down** — 거절하다 / "turned down two hundred and fifty thousand dollars" (064)
-- **Debt is how you grow.** — 빚으로 크는 거다 / "...until it's how you die." (070, 071)
+- **Debt is how you grow.** — 빚으로 크는 거다 / "...until it's how you die." (071)
 - **Not her, not anybody.** — 그 애도, 누구도 안 돼 (월터의 원칙) / (078, 079)
 - **signs promises, not deals** — 거래가 아니라 약속에 서명하다 / (092, 093)
 - **There's a difference.** — 그건 다른 거야 / "I signed it. There's a difference." (116)

@@ -27,7 +27,7 @@
     마야: 파티 때도 남아서 도왔잖아. 새벽 2시까지 4층에서 의자 날랐지.
 
 005. ETHAN: Okay. One rule. If Madame Fournier calls, call me. Any time. Forget the right to disconnect.
-    이선: 좋아. 규칙 하나. 푸르니에 부인이 전화하면 나한테 전화해. 언제든. 연결 끊을 권리는 잊어.
+    이선: 좋아. 규칙 하나. 푸르니에 부인이 전화하면 나한테 전화해. 언제든. 퇴근 후 연락 거부권 같은 건 잊어.
 
 006. MAYA: No.
     마야: 싫어.
@@ -98,7 +98,7 @@
 028. MAYA: And what can we offer?
     마야: 그럼 저희는 얼마를 낼 수 있어요?
 
-029. HELENE: I called my bank this morning. If I borrow against my apartment, which I've owned for twenty years, I can find almost a million. Maybe. If my banker is in a good mood.
+029. HELENE: I called my bank this morning. If I borrow against my apartment, which I've owned for twenty years, I can raise almost a million. Maybe. If my banker is in a good mood.
     엘렌: 오늘 아침에 은행에 전화했어요. 20년 동안 갖고 있던 제 아파트를 담보로 빌리면 100만 가까이는 구할 수 있어요. 어쩌면요. 은행 담당자 기분이 좋으면요.
 
 030. MAYA: Your apartment? Hélène, Ethan did that in 2026. It almost killed him. And his sister still hasn't forgiven him.
@@ -119,8 +119,8 @@
 035. HELENE: Including New York. Every March, the shareholders vote on our partnership again. One "no" from Tucker, and "one book, two cities" becomes one Texan, no cities.
     엘렌: 뉴욕도요. 매년 3월에 주주들이 우리 파트너십을 다시 표결해요. 터커가 '노' 한 번만 하면, '하나의 북, 두 도시'가 텍사스 남자 하나, 도시는 없음이 되는 거죠.
 
-036. MAYA: Okay. Then I have twenty-nine hours to learn how to have tea with a woman who falls asleep during numbers.
-    마야: 좋아요. 그럼 숫자 얘기에 잠드는 분이랑 차 마시는 법을 배울 시간이 29시간 있네요.
+036. MAYA: Okay. Then I have about thirty hours to learn how to have tea with a woman who falls asleep during numbers.
+    마야: 좋아요. 그럼 숫자 얘기에 잠드는 분이랑 차 마시는 법을 배울 시간이 30시간쯤 있네요.
 
 037. ETHAN: Kai. Your mom said you'd be here. It's twenty-eight degrees. You're playing in a hoodie.
     이선: 카이. 어머님이 여기 있을 거라고 하시더라. 영하 2도야. 후드티 하나 입고 농구를 해?
@@ -161,11 +161,11 @@
 049. KAI: He sent her flowers. Huge ones, the kind you see at a funeral. She put them in the hallway, next to the garbage bags. She says she doesn't trust flowers that are bigger than she is.
     카이: 꽃을 보냈어요. 장례식에서나 보는 엄청 큰 거요. 엄마가 복도에, 쓰레기봉투 옆에 내놨어요. 자기보다 큰 꽃은 안 믿는대요.
 
-050. ETHAN: Smart woman. Kai, I'm not here to say no. Your contract says you can leave. No buyout fee.
+050. ETHAN: Smart woman. Kai, I'm not here to say no. Your contract says you can leave. No exit fee.
     이선: 현명하시네. 카이, 난 안 된다고 하러 온 게 아니야. 네 계약서엔 떠나도 된다고 써 있어. 위약금 없이.
 
 051. KAI: I know. Fair Book. That's what makes it so hard. If you were Vanta, I'd just run, and I wouldn't even feel bad about it. But you guys never lied to me once.
-    카이: 알아요. 페어 북. 그래서 더 어려워요. 형네가 Vanta였으면 그냥 도망갔을 거고, 미안하지도 않았겠죠. 근데 형네는 저한테 거짓말한 적이 한 번도 없잖아요.
+    카이: 알아요. 페어 북. 그래서 더 어려워요. 여기가 Vanta였으면 그냥 도망갔을 거고, 미안하지도 않았겠죠. 근데 여기 사람들은 저한테 거짓말한 적이 한 번도 없잖아요.
 
 052. KAI: Danny's applying to colleges, and Mom still works nights at the hospital laundry. The Pace money was our whole plan. I already told Danny he doesn't have to pick the cheap school.
     카이: 대니가 대학 지원 중이고, 엄마는 아직도 병원 세탁실에서 야간 근무해요. 페이스 돈이 우리 계획 전부였어요. 대니한테 싼 학교 안 골라도 된다고 벌써 말해 버렸단 말이에요.
@@ -200,8 +200,8 @@
 062. MAYA: Margaux translated. But I wrote the English. That mistake was mine. I was nervous.
     마야: 번역은 마고가 했어요. 그런데 영어는 제가 썼어요. 그 실수는 제 거예요. 긴장했거든요.
 
-063. MADAME FOURNIER: Good. People who aren't nervous are usually lying. Tea? Henri bought this tea every Friday for forty years, from the same little shop, and I still can't stop.
-    푸르니에 부인: 좋아요. 긴장 안 하는 사람은 대개 거짓말쟁이죠. 차 들어요? 앙리가 40년 동안 금요일마다 같은 작은 가게에서 사 온 차예요. 난 아직도 못 끊겠어요.
+063. MADAME FOURNIER: Good. People who aren't nervous are usually lying. Tea? Henri bought this tea every Friday for forty years, from the same little shop, and I still buy it every Friday.
+    푸르니에 부인: 좋아요. 긴장 안 하는 사람은 대개 거짓말쟁이죠. 차 들어요? 앙리가 40년 동안 금요일마다 같은 작은 가게에서 사 온 차예요. 난 아직도 금요일마다 그 차를 사요.
 
 064. MAYA: Yes, please. My mother would like you. She also thinks nervous people are honest.
     마야: 네, 주세요. 저희 엄마가 부인을 좋아하실 거예요. 엄마도 긴장하는 사람이 정직하다고 생각하시거든요.
@@ -209,8 +209,8 @@
 065. MADAME FOURNIER: Your mother. Tell me about her. Not the agency. Her.
     푸르니에 부인: 어머니라. 어머니 얘기를 해 봐요. 에이전시 말고. 어머니요.
 
-066. MAYA: She's a nurse in Queens, at Elmhurst Hospital. She came from Lagos in 1996 with two suitcases and me, and she's worked nights for almost thirty years so I could sit in rooms like this.
-    마야: 퀸즈 엘름허스트 병원 간호사예요. 1996년에 여행 가방 두 개랑 저를 데리고 라고스에서 오셨어요. 제가 이런 방에 앉을 수 있도록 30년 가까이 야간 근무를 하셨고요.
+066. MAYA: She's a nurse in Queens, at Elmhurst Hospital. She came from Lagos in 1996 with two suitcases and me, and she's worked nights for thirty years so I could sit in rooms like this.
+    마야: 퀸즈 엘름허스트 병원 간호사예요. 1996년에 여행 가방 두 개랑 저를 데리고 라고스에서 오셨어요. 제가 이런 방에 앉을 수 있도록 30년 동안 야간 근무를 하셨고요.
 
 067. MADAME FOURNIER: 1996. The year Walter opened his little agency. With a fax machine.
     푸르니에 부인: 1996년. 월터가 그 작은 에이전시를 연 해로군요. 팩스기 하나로.
@@ -290,14 +290,14 @@
 092. MADAME FOURNIER: And five? A good play has five acts. Henri said so. He loved Molière.
     푸르니에 부인: 그럼 다섯은? 좋은 연극은 5막이에요. 앙리가 그랬죠. 몰리에르를 좋아했거든요.
 
-093. MAYA: Five. For four years, Hale's half of every cross-booking goes straight to you. Until the price is fair. If we do our job well, you'll end up with almost what Tucker is offering.
-    마야: 다섯. 4년 동안, 교차 예약에서 나오는 Hale 몫은 전부 부인께 바로 가요. 값이 공정해질 때까지요. 저희가 일을 잘하면, 결국 터커가 제시한 금액에 거의 가깝게 받으실 거예요.
+093. MAYA: Five. For four years, Hale's half of every cross-booking goes straight to you. Until the price is fair. If we do our job well, you'll end up with almost as much as Tucker is offering.
+    마야: 다섯. 4년 동안, 교차 부킹에서 나오는 Hale 몫은 전부 부인께 바로 가요. 값이 공정해질 때까지요. 저희가 일을 잘하면, 결국 터커가 제시한 금액에 거의 가깝게 받으실 거예요.
 
 094. MADAME FOURNIER: So I'm paid slowly. By models walking between two cities.
     푸르니에 부인: 그러니까 난 천천히 받는 거군요. 두 도시 사이를 걷는 모델들 덕분에.
 
 095. MAYA: By Jules, by Tessa, and by girls nobody's even met yet. That's how we paid Walter's debts. Slowly, one booking at a time, without selling anybody.
-    마야: 줄스 덕분에, 테사 덕분에, 아직 아무도 못 만나 본 애들 덕분에요. 저희도 월터의 빚을 그렇게 갚았어요. 천천히, 예약 하나씩, 아무도 팔지 않고요.
+    마야: 줄스 덕분에, 테사 덕분에, 아직 아무도 못 만나 본 애들 덕분에요. 저희도 월터의 빚을 그렇게 갚았어요. 천천히, 부킹 하나씩, 아무도 팔지 않고요.
 
 096. MADAME FOURNIER: Slow money. Henri called it "honest money." ...You didn't mention Hélène's apartment.
     푸르니에 부인: 느린 돈. 앙리는 그걸 '정직한 돈'이라고 불렀죠. …엘렌 아파트 얘기는 안 했군요.
@@ -380,11 +380,11 @@
 
 - **trust someone with something** — ~에게 ~을 믿고 맡기다 / "It means we trust each other with half." (010)
 - **You've got this.** — 넌 해낼 거야 / (013)
-- **borrow against** — ~을 담보로 돈을 빌리다 / "If I borrow against my apartment ... I can find almost a million." (029)
+- **borrow against** — ~을 담보로 돈을 빌리다 / "If I borrow against my apartment ... I can raise almost a million." (029)
 - **blocking minority** — 저지 지분(3분의 1 초과로 주요 결정을 막을 수 있는 지분) / (033, 034)
 - **the numbers speech** — '숫자가 안 맞는다'는 뻔한 설명 / "You know the numbers speech." (042, 043)
 - **on the table** — (제안이) 아직 유효한 / "The two-fifty is still on the table, partner." (047)
-- **call collect** — 수신자 부담으로 전화하다 / "He called collect. He shouted." (069)
+- **call collect** — 수신자 부담으로 전화하다 / "He called collect from New York." (069)
 - **pretend** — ~인 척하다 / "I'm not going to pretend we can." (075)
 - **Here's the play.** — 작전은 이거야 (마야의 두 번째) / (079, 115)
 - **honest money** — 정직한 돈, 천천히 정당하게 번 돈 / "Henri called it 'honest money.'" (096)

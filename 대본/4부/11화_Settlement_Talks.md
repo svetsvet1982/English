@@ -8,7 +8,7 @@
 > - 등장인물: Ethan, Hannah, Claire, Walter, Judge Fenwick(퇴임 판사·조정인), Mr. Pryce(Vanta 측 변호사, Pryce, Whitmore and Lowe)
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 핵심 표현: "push someone's buttons", "nuisance value", "admission of liability", "non-disclosure agreement", "caucus", "back pay", "walk away from the table", "blink first"
-> - 복선/연결: 4부 5·6화 그렉의 자백과 공증 진술서(클레어가 DB Advisory를 통해 월 5천 달러를 주고 '날씨 보고서'를 받음)이 협상의 핵심 카드. 4부 9화 노라의 논평 요청으로 클레어가 기사를 알고 있음 → 기사 저지를 합의 조건으로 내밂. 7월 31일 데드라인 → 4부 13화 기사 발행 후 클레어 합의 수용.
+> - 복선/연결: 4부 5·6화 그렉의 자백과 공증 진술서(클레어가 DB Advisory를 통해 월 5천 달러를 주고 '날씨 보고서'를 받음)가 협상의 핵심 카드. 4부 9화 노라의 논평 요청으로 클레어가 기사를 알고 있음 → 기사 저지를 합의 조건으로 내밂. 7월 31일 데드라인 → 4부 13화 기사 발행 후 클레어 합의 수용.
 
 ---
 
@@ -41,8 +41,8 @@
 009. HANNAH: Two.
     해나: 둘.
 
-010. ETHAN: Two. Vanta pays for the damage that was done with the information Greg sold them, which cost us clients for three years. We're asking one point two million.
-    이선: 둘. 그렉이 팔아넘긴 정보로 생긴 손해를 Vanta가 배상. 그것 때문에 3년 동안 클라이언트를 잃었으니까. 우리 요구액은 120만.
+010. ETHAN: Two. Vanta pays damages for using the information Greg sold them, which cost us clients for three years. We're asking one point two million.
+    이선: 둘. 그렉이 팔아넘긴 정보를 써먹은 데 대해 Vanta가 손해배상. 그것 때문에 3년 동안 클라이언트를 잃었으니까. 우리 요구액은 120만.
 
 011. HANNAH: Which we will never get, by the way. But we ask for it anyway, because it gives us room to move. Three.
     해나: 참고로 그건 절대 못 받아. 그래도 요구는 해. 움직일 여지가 생기니까. 셋.
@@ -108,7 +108,7 @@
     펜윅 판사: 그러죠. 프라이스 변호사님, 이 자리는 그쪽 의뢰인이 요청했으니. 먼저 하세요.
 
 032. MR. PRYCE: Let me start by saying that Vanta denies all wrongdoing. However, my client recognizes that litigation is expensive and distracting for everyone involved.
-    프라이스: 먼저 Vanta는 모든 위법 행위를 부인한다는 점을 말씀드립니다. 다만 제 의뢰인은 소송이 관련된 모두에게 비싸고 소모적이라는 걸 인정합니다.
+    프라이스: 먼저 Vanta는 모든 위법 행위를 부인한다는 점을 말씀드립니다. 다만 제 의뢰인은 소송이 관련된 모두에게 비싸고 소모적이라는 점을 잘 알고 있습니다.
 
 033. HANNAH: We agree it's expensive. Especially for the side that's going to lose.
     해나: 비싸다는 건 동의해요. 특히 질 쪽한테는요.
@@ -146,8 +146,8 @@
 044. ETHAN: I'm looking at you.
     이선: 보고 있어.
 
-045. HANNAH: Judge, here's our counteroffer. Vanta drops its suit, and Vanta pays Hale one point two million for the damage it caused.
-    해나: 판사님, 저희 역제안입니다. Vanta는 청구 철회, 그리고 끼친 손해에 대해 헤일에 120만 달러 지급.
+045. HANNAH: Judge, here's our counteroffer. Vanta drops its suit, and Vanta pays Hale one point two million in damages.
+    해나: 판사님, 저희 역제안입니다. Vanta는 소송 취하, 그리고 헤일에 손해배상금 120만 달러 지급.
 
 046. HANNAH: And Vanta pays every model's back pay within thirty days, with interest, the same way we pay ours. Sasha Petrova is released from her contract with no penalty.
     해나: 그리고 Vanta는 우리가 우리 모델들에게 하듯 모든 모델의 밀린 출연료를 이자 포함 30일 안에 지급. 사샤 페트로바는 위약금 없이 계약 해지.
@@ -212,8 +212,8 @@
 066. HANNAH: He doesn't mean that, Judge. What he means is a million.
     해나: 진심 아니에요, 판사님. 100만이라는 뜻이에요.
 
-067. JUDGE FENWICK: Sure he does. Let's take fifteen. There's coffee down the hall.
-    펜윅 판사: 그러시겠죠. 15분 쉽시다. 복도 끝에 커피 있어요.
+067. JUDGE FENWICK: Of course he doesn't. Let's take fifteen. There's coffee down the hall.
+    펜윅 판사: 물론 그러시겠죠. 15분 쉽시다. 복도 끝에 커피 있어요.
 
 068. HANNAH: Do not go near the coffee. She'll be at the coffee. I know it.
     해나: 커피 근처에 가지 마. 그 사람 커피 앞에 있을 거야. 내가 알아.
@@ -356,11 +356,11 @@
 114. ETHAN: So what do I do with my nerve?
     이선: 그럼 그 배짱으로 뭘 하라고요?
 
-115. WALTER: Nothing. You do nothing. You let her sweat, because she knows that story is coming and you don't have to lift a finger. The first one who blinks, loses.
+115. WALTER: Nothing. You do nothing. You let her sweat, because she knows that story is coming and you don't have to lift a finger. Whoever blinks first loses.
     월터: 아무것도. 아무것도 하지 마. 그 여자가 진땀 빼게 놔둬. 그 기사가 나온다는 걸 그 여자도 알고, 넌 손가락 하나 까딱할 필요 없으니까. 먼저 눈 깜빡이는 쪽이 지는 거야.
 
 116. HANNAH: Dad, as a lawyer, I hate how right that is. I've been to law school, and you got there in ten seconds.
-    해나: 아빠, 변호사로서 말하는데, 그게 맞는 말이라 너무 싫어요. 난 로스쿨까지 나왔는데 아빠는 10초 만에 거기 도착했네.
+    해나: 아빠, 변호사로서 말하는데, 그게 맞는 말이라 너무 싫어요. 난 로스쿨까지 나왔는데 아빠는 10초 만에 그 결론에 도달했네.
 
 117. ETHAN: Her deadline is the thirty-first. That gives us about three weeks of doing nothing.
     이선: 그 사람 데드라인이 31일이야. 아무것도 안 하고 버틸 시간이 3주쯤 있네.
@@ -391,7 +391,7 @@
 - **double-book** — (같은 시간에) 이중으로 예약하다 (074)
 - **throw someone a rope** — 곤경에 빠진 사람을 구해 주다 (085)
 - **go to trial** — 재판으로 가다 / "After that, we go to trial." (097)
-- **blink first** — 먼저 물러서다, 먼저 눈을 깜빡이다 / "The first one who blinks, loses." (115)
+- **blink first** — 먼저 물러서다, 먼저 눈을 깜빡이다 / "Whoever blinks first loses." (115)
 
 ## 다음 화 예고 (낭독하지 않음)
 

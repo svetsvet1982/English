@@ -38,8 +38,8 @@
 008. RITA: Uh-oh. That's the voice she uses when a client cancels on a Friday. Good news or bad news, Maya?
     리타: 어머. 저거 금요일에 클라이언트가 취소할 때 나오는 목소리잖아. 좋은 소식이야, 나쁜 소식이야, 마야?
 
-009. MAYA: I honestly don't know yet, Rita, and the thing is, that's exactly the problem.
-    마야: 솔직히 아직 모르겠어요, 리타. 문제는, 바로 그게 문제라는 거예요.
+009. MAYA: I honestly don't know yet, Rita, and the thing is, that's what's making me so nervous.
+    마야: 솔직히 아직 모르겠어요, 리타. 근데 그게 바로 절 이렇게 불안하게 만드는 거예요.
 
 010. ETHAN: I'm here, I'm here. By the way, the elevator's dead again, so I had to eat half my sandwich on the stairs.
     이선: 왔어, 왔어. 근데 엘리베이터 또 죽어서 샌드위치 반은 계단에서 먹었어.
@@ -81,7 +81,7 @@
     마야: 보통 2~3년 가요. 보장 출연료가 큰 게 좋은 점이고요. 함정은 계약 기간 동안 사실상 그쪽이 걔 얼굴을 갖는다는 거죠.
 
 023. RITA: Own her face? I don't love that, and I've been here long enough to know when something sounds wrong.
-    리타: 얼굴을 갖는다고? 그건 마음에 안 들어. 뭔가 이상하게 들리면 알 만큼은 나도 여기 오래 있었어.
+    리타: 얼굴을 갖는다고? 그건 마음에 안 들어. 뭔가 이상하게 들리면 바로 알아챌 만큼은 나도 여기 오래 있었거든.
 
 024. ETHAN: It's a figure of speech, Rita. Mostly, anyway. We'd read every line.
     이선: 그냥 비유야, 리타. 대체로는. 한 줄 한 줄 다 읽어 볼 거야.
@@ -210,7 +210,7 @@
     리타: 이 건물은 뭐든 다 뻑뻑해, 얘.
 
 066. MARCUS: Welcome to Harlem's finest photo studio, which is also my living room, my kitchen, and on bad weeks my bedroom. Watch the cat.
-    마커스: 할렘 최고의 사진 스튜디오에 온 걸 환영해. 겸 우리 집 거실이자 부엌이고, 안 풀리는 주엔 침실이기도 하지. 고양이 조심하고.
+    마커스: 할렘 최고의 사진 스튜디오에 온 걸 환영해. 여기가 우리 집 거실이자 부엌이고, 안 풀리는 주엔 침실이기도 하지. 고양이 조심하고.
 
 067. JULES: You have a cat? That's so cute. What's his name?
     줄스: 고양이 키우세요? 너무 귀엽다. 이름이 뭐예요?
@@ -237,7 +237,7 @@
     레오: 오, 음악 틀어도 돼요? 저 "주인공 에너지"라는 플레이리스트 있는데.
 
 075. MAYA: No music. The thing is, they want to hear her feet on the floor, because a walk sounds different when it's real.
-    마야: 음악 금지. 문제는 그쪽이 바닥 위 발소리를 듣고 싶어 한다는 거야. 진짜 워킹은 소리부터 다르거든.
+    마야: 음악 금지. 핵심은 그쪽이 바닥에 닿는 발소리를 듣고 싶어 한다는 거야. 진짜 워킹은 소리부터 다르거든.
 
 076. LEO: Wow. That's so French.
     레오: 와. 완전 프랑스스럽다.
@@ -264,7 +264,7 @@
     마커스: 천천히 해. 카메라 어디 안 가.
 
 084. JULES: I just don't know what's interesting about me. I mean, I grew up on a farm where the most exciting thing was the new tractor.
-    줄스: 그냥 제가 뭐가 흥미로운지 모르겠어요. 그러니까, 저 새 트랙터가 제일 신나는 일이었던 농장에서 자랐잖아요.
+    줄스: 그냥 저한테 뭐가 흥미로운지 모르겠어요. 그러니까, 저는 새 트랙터 들어온 게 제일 신나는 일이었던 농장에서 자랐다고요.
 
 085. ETHAN: Then tell them about the farm. Not the Instagram version with the sunset, but the real one, the version you'd tell me at the diner at midnight.
     이선: 그럼 농장 얘기를 해. 노을 나오는 인스타 버전 말고, 진짜 버전. 자정에 다이너에서 나한테 해 줄 법한 그런 얘기.
@@ -317,7 +317,7 @@
 101. MARCUS: And... cut. One minute, four seconds. Jules, that was perfect.
     마커스: 그리고… 컷. 1분 4초. 줄스, 완벽했어.
 
-102. ETHAN: Jules, that's the most you've ever said in a row since the day I met you at Port Authority.
+102. ETHAN: Jules, that's the most I've heard you say at once since the day I met you at Port Authority.
     이선: 줄스, 포트 오소리티에서 처음 만난 날 이후로 너 이렇게 길게 말한 거 처음 봐.
 
 103. JULES: Was it too weird? Be honest. Is that... normal?
@@ -329,8 +329,8 @@
 105. LEO: I got chills. Actual chills. Look, my arm hair is standing up.
     레오: 소름 돋았어요. 진짜 소름. 보세요, 팔에 털 선 거.
 
-106. RITA: It's eleven fifty, honey, and if you'd watched that thing one more time, you would have missed the deadline. Are you sending it or just staring at it?
-    리타: 열한 시 오십 분이야, 얘. 그거 한 번만 더 봤으면 마감 놓쳤을 거야. 보낼 거야, 아니면 계속 쳐다만 볼 거야?
+106. RITA: It's eleven fifty, honey. You've watched that thing twenty times, and if you'd sent it the first time, you would have saved us all three hours. Are you sending it or just staring at it?
+    리타: 열한 시 오십 분이야, 얘. 그거 벌써 스무 번은 봤잖아. 처음에 보냈으면 우리 다 세 시간은 아꼈을 거야. 보낼 거야, 아니면 계속 쳐다만 볼 거야?
 
 107. ETHAN: Staring. Okay. Sending. "Jules Mercer, Hale Models, New York."
     이선: 쳐다보는 중. 좋아. 보낸다. "줄스 머서, 헤일 모델스, 뉴욕."
@@ -390,7 +390,7 @@
 - **go through** — (메일·결제 등이) 제대로 들어가다 / "Did it go through?" (108)
 - **figure it out together** — 같이 방법을 찾다 (111)
 - **as long as ~** — ~하기만 하면 / "She'll be fine as long as she's with people she trusts." (039)
-- **If you'd ~, you would have ~** — (3형식 가정법) ~했더라면 ~했을 거야 / "if you'd watched that thing one more time, you would have missed the deadline" (106)
+- **If you'd ~, you would have ~** — (3형식 가정법) ~했더라면 ~했을 거야 / "if you'd sent it the first time, you would have saved us all three hours" (106)
 - **push someone to a client** — 클라이언트에게 특정 모델을 적극 밀다 / "who Vanta's been pushing to Inès" (119)
 
 ## 다음 화 예고 (낭독하지 않음)

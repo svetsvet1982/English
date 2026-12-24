@@ -110,11 +110,11 @@
 032. MAYA: Okay, everyone, eat fast. Today is going to be a lot, and I want us at our desks by eight.
     마야: 좋아, 다들 빨리 먹어. 오늘 정신없을 거야. 여덟 시까진 다 자리에 앉아 있자.
 
-033. ETHAN: How a lot?
+033. ETHAN: How much is "a lot"?
     이선: 얼마나 정신없는데?
 
-034. MAYA: Every Vanta model in New York is reading this right now, over coffee, and most of them are wondering whether they've been paid either. Do the math.
-    마야: 지금 뉴욕에 있는 Vanta 모델 전원이 커피 마시면서 이걸 읽고 있어. 대부분은 자기도 돈을 받았나 궁금해하고 있을 거고. 계산해 봐.
+034. MAYA: Every Vanta model in New York is reading this right now, over coffee, and most of them are wondering whether they got shorted too. Do the math.
+    마야: 지금 뉴욕에 있는 Vanta 모델 전원이 커피 마시면서 이걸 읽고 있어. 대부분은 자기도 돈을 떼였나 궁금해하고 있을 거고. 계산해 봐.
 
 035. RITA: Numbers don't lie, honey. Let's go.
     리타: 숫자는 거짓말 안 해, 얘. 가자.
@@ -179,7 +179,7 @@
 055. MAYA: Okay. Are you safe? Are you okay?
     마야: 그렇구나. 괜찮아? 무사한 거지?
 
-056. MADDIE: I'm okay. My booker just called me, though, at seven in the morning. He said that if I talk to Hale, I'll never work in this city again, and he sounded like he meant it.
+056. MADDIE: I'm okay. My booker called me at seven this morning, though. He said that if I talk to Hale, I'll never work in this city again, and he sounded like he meant it.
     매디: 괜찮아요. 근데 아침 일곱 시에 제 부커가 전화했어요. 헤일이랑 얘기하면 이 도시에서 다시는 일 못 할 거래요. 진심인 것 같았어요.
 
 057. MAYA: He's wrong about that, Maddie, and after today, he knows it. But listen, I can't talk to you about switching agencies. Not yet, not while you're still under contract.
@@ -207,7 +207,7 @@
     이선: 왜?
 
 065. MAYA: Jules's rival just called to wish her luck, even though they're competing for the same contract. This business, Ethan. I swear.
-    마야: 줄스 경쟁자가 같은 계약을 두고 겨루는데도 방금 행운을 빈다고 전화했어. 이 바닥 진짜, 이선. 맹세코.
+    마야: 줄스 경쟁자가 같은 계약을 두고 겨루는데도 방금 행운을 빈다고 전화했어. 이 바닥 진짜, 이선. 알다가도 모르겠어.
 
 066. SASHA: Darling, please. Tell me you saw the photo. Tell me I look absolutely terrifying.
     사샤: 자기야, 제발. 사진 봤다고 해 줘. 나 완전 무서워 보인다고 해 줘.
@@ -242,7 +242,7 @@
 076. LEO: And it's not stopping. It's fifteen now. And two of Vanta's biggest clients, including Velour, just posted that they're "pausing bookings" until they've reviewed the situation.
     레오: 그리고 안 멈춰요. 이제 열다섯이에요. 그리고 벨루어를 포함해서 Vanta 최대 클라이언트 두 곳이 상황을 검토할 때까지 "부킹 일시 중단"한다고 방금 올렸어요.
 
-077. MAYA: Pausing bookings. That's the floodgates, Ethan. Once the clients stop booking, the money stops, and the money is the only thing Claire has ever really cared about.
+077. MAYA: Pausing bookings. That's the floodgates opening, Ethan. Once the clients stop booking, the money stops, and the money is the only thing Claire has ever really cared about.
     마야: 부킹 중단. 이제 둑 터진 거야, 이선. 클라이언트가 부킹을 멈추면 돈이 끊기고, 클레어가 진짜 신경 써 온 건 평생 돈뿐이었어.
 
 078. ETHAN: My phone. It's her.
@@ -389,7 +389,7 @@
 - **come forward** — (증언하려고) 나서다 / "anyone who comes forward" (104)
 - **He said that ~** — (간접화법) 그가 ~라고 했다 / "He said that if I talk to Hale, I'll never work in this city again" (056)
 - **if you'd understood ~, there wouldn't be ~** — (혼합 가정법) 과거에 ~했다면 지금 ~는 없을 텐데 / "if you'd understood that, there wouldn't be a story" (084)
-- **the floodgates** — 둑, 봇물 / "That's the floodgates." (077)
+- **the floodgates** — 둑, 봇물 / "That's the floodgates opening." (077)
 - **speak through counsel** — 변호인을 통해 말하다 (086)
 - **accept the terms** — 조건을 수용하다 / "Vanta accepts our terms." (097)
 

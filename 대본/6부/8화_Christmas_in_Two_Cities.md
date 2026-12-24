@@ -17,8 +17,8 @@
 001. RITA: Gate eighty-two. Lancaster. Ten-fifteen. Why is it always the ten-fifteen with you farm girls? Is there no other bus?
     리타: 82번 게이트. 랭커스터. 10시 15분. 너희 농장 아가씨들은 왜 맨날 10시 15분이니? 다른 버스는 없어?
 
-002. JULES: Because it's the last bus, Rita. Last fall I missed it, and a stranger gave me a business card instead of a ride. If I'd caught that bus, I'd be waiting tables in Lancaster right now.
-    줄스: 막차니까요, 리타. 작년 가을에 이 버스를 놓쳤는데, 낯선 사람이 태워 주는 대신 명함을 줬잖아요. 그 버스를 탔으면 저 지금쯤 랭커스터에서 서빙하고 있을 거예요.
+002. JULES: Because it's the last bus, Rita. Last year I missed it, and a stranger gave me a business card instead of a ride. If I'd caught that bus, I'd be waiting tables in Lancaster right now.
+    줄스: 막차니까요, 리타. 작년에 이 버스를 놓쳤는데, 낯선 사람이 태워 주는 대신 명함을 줬잖아요. 그 버스를 탔으면 저 지금쯤 랭커스터에서 서빙하고 있을 거예요.
 
 003. TESSA: Every Christmas. Like it's the Bible.
     테사: 크리스마스마다 저 얘기예요. 성경처럼요.
@@ -32,8 +32,8 @@
 006. RITA: Here, take this bag. There are twelve pasteles for your mom, which took me three nights, so don't you dare open them on the bus just because you're hungry.
     리타: 자, 이 봉투 가져가. 너희 엄마 드릴 파스텔레스 열두 개야. 사흘 밤 걸려서 만든 거니까, 배고프다고 버스에서 열기만 해 봐.
 
-007. TESSA: Two hundred. My fingers smell like pork.
-    테사: 200개요. 손가락에서 돼지고기 냄새 나요.
+007. TESSA: We made two hundred. My fingers smell like pork.
+    테사: 200개 만들었어요. 손가락에서 돼지고기 냄새 나요.
 
 008. RITA: That's the smell of Christmas, honey. In Jackson Heights, that's perfume.
     리타: 그게 크리스마스 냄새야, 얘. 잭슨하이츠에선 그게 향수야.
@@ -158,11 +158,11 @@
 048. ETHAN: Hélène. Good morning. I still have four calls today. Milan, London, and two in New York.
     이선: 엘렌. 좋은 아침이에요. 저 오늘 통화가 아직 네 개 남았어요. 밀라노, 런던, 그리고 뉴욕 두 개요.
 
-049. HELENE: No. In Paris, we say no first. Christmas week is not a working week, Ethan, and if you call Milan on December twenty-third, they won't answer anyway, because they're smarter than you.
-    엘렌: 안 돼요. 파리에선 먼저 '아니'라고 해요. 크리스마스 주간은 일하는 주가 아니에요, 이선. 그리고 12월 23일에 밀라노에 전화해 봤자 안 받을 거예요. 당신보다 똑똑하니까.
+049. HELENE: No. In Paris, we say no first. Christmas week is not a working week, Ethan, and if you call Milan on December twenty-third, they won't answer anyway, because they're smarter than you. Go home.
+    엘렌: 안 돼요. 파리에선 먼저 '아니'라고 해요. 크리스마스 주간은 일하는 주가 아니에요, 이선. 그리고 12월 23일에 밀라노에 전화해 봤자 안 받을 거예요. 당신보다 똑똑하니까. 집에 가요.
 
 050. ETHAN: I don't have a home here. I have a hotel with a phone-booth elevator and a very small bed.
-    이선: 여긴 제 집이 없잖아요. 공중전화 부스만 한 엘리베이터에 아주 작은 침대 있는 호텔뿐이에요.
+    이선: 집이라뇨, 여긴 제 집이 없잖아요. 공중전화 부스만 한 엘리베이터에 아주 작은 침대 있는 호텔뿐이에요.
 
 051. HELENE: Then go walk. Paris is a city, not an inbox. But one more thing, before I go.
     엘렌: 그럼 걸어요. 파리는 도시예요, 메일함이 아니고요. 그런데 하나만 더요, 가기 전에.
@@ -177,7 +177,7 @@
     엘렌: 바구니요. 텍사스 피칸, 샴페인, 그리고 카드 한 장. "1월에 얘기합시다, 파트너. 메리 크리스마스."
 
 055. ETHAN: He's sending an old widow Christmas presents while he's trying to buy her shares. That's not a gift. That's a down payment.
-    이선: 지분을 사려는 상대인 나이 든 미망인한테 크리스마스 선물을 보내요? 그건 선물이 아니에요. 계약금이지.
+    이선: 지분을 사들이려는 판에 나이 든 미망인한테 크리스마스 선물을 보낸다고요? 그건 선물이 아니에요. 계약금이지.
 
 056. HELENE: She gave the champagne to her concierge. She kept the pecans. She likes pecans.
     엘렌: 샴페인은 건물 관리인한테 줘 버렸대요. 피칸은 가지셨고요. 피칸을 좋아하시거든요.
@@ -186,7 +186,7 @@
     마고: 근데 그럼 좋은 거 아니에요? 샴페인을 줘 버리셨잖아요, 그게 중요한 거죠. 피칸은 그냥 견과류고요.
 
 058. HELENE: That's all. Joyeux Noël — it means Merry Christmas. And Ethan? Whatever you're planning with that thing in your pocket, make sure she can say yes, not just no.
-    엘렌: 그게 다예요. 주아유 노엘, 메리 크리스마스라는 뜻이에요. 그리고 이선? 그 주머니 속 물건으로 뭘 계획하든, 그 사람이 '노'만이 아니라 '예스'도 말할 수 있게 해 줘요.
+    엘렌: 그게 다예요. 주아이외 노엘, 메리 크리스마스라는 뜻이에요. 그리고 이선? 그 주머니 속 물건으로 뭘 계획하든, 그 사람이 '노'만이 아니라 '예스'도 말할 수 있게 해 줘요.
 
 059. ETHAN: How do you know about— Margaux!
     이선: 그걸 어떻게— 마고!
@@ -210,7 +210,7 @@
     웨이터: 봉수아르. 2인용 오리 요리와 보르도입니다. 즐거운 성탄 보내세요, 무슈, 마담.
 
 066. NORA: "Joyeux Noël." Merry Christmas. See? Off the record, my French is better than yours.
-    노라: '주아유 노엘.' 메리 크리스마스. 봤지? 비공개로 말하자면, 내 불어가 너보다 나아.
+    노라: '주아이외 노엘.' 메리 크리스마스. 봤지? 비공개로 말하자면, 내 불어가 너보다 나아.
 
 067. ETHAN: On the record, it is. Your French, your coat, your taste in restaurants. Everything about you is better than mine.
     이선: 공개적으로도 그래. 네 불어, 네 코트, 네 식당 고르는 안목. 너에 관한 건 다 나보다 나아.
@@ -231,7 +231,7 @@
     노라: 크리스마스이브에? 뉴욕은 오후 2시잖아. 헤일 사람들은 다 24시간 깨어 있어?
 
 073. ETHAN: Pretty much. Sleep is for small boards.
-    이선: 거의. 잠은 보드 작은 데나 자는 거래.
+    이선: 거의. 잠은 보드 작은 회사나 자는 거야.
 
 074. NORA: Ethan. Can I say something? Without you making it a work problem?
     노라: 이선. 나 뭐 하나 말해도 돼? 네가 그걸 일 문제로 만들지 않는다면?
@@ -368,8 +368,8 @@
 118. MAYA: Italy? On Christmas? Read it to me.
     마야: 이탈리아? 크리스마스에? 읽어 줘 봐.
 
-119. ETHAN: "It's Claire. New number, because Dallas reads my old one. Tucker hasn't paid the VNTA girls since November, and what he owes the banks is much, much worse."
-    이선: "클레어야. 새 번호. 옛 번호는 댈러스가 보거든. 터커가 11월부터 VNTA 애들한테 돈을 안 줬어. 그리고 은행에 진 빚은 그보다 훨씬, 훨씬 심각해."
+119. ETHAN: "It's Claire. New number, because Dallas reads everything on my old one. Tucker hasn't paid the VNTA girls since November, and what he owes the banks is much, much worse."
+    이선: "클레어야. 새 번호야. 옛 번호로 오는 건 댈러스가 다 보거든. 터커가 11월부터 VNTA 애들한테 돈을 안 줬어. 그리고 은행에 진 빚은 그보다 훨씬, 훨씬 심각해."
 
 120. ETHAN: One more line. "First week of January. Paris. Bring your partner. You'll both need to hear this."
     이선: 한 줄 더 있어. "1월 첫 주. 파리. 파트너 데려와. 둘 다 들어야 할 얘기야."
@@ -378,7 +378,7 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **It runs in the family** — 집안 내력이다 / "He's not happy, but he's reliable." – "It runs in the family." (010, 011)
+- **It runs in the family** — 집안 내력이다 / "He's never been late in his life." – "It runs in the family." (010, 011)
 - **ground rules** — 기본 규칙 / "Okay. Ground rules. Christmas is four days." (012)
 - **read over someone's shoulder** — 남의 어깨 너머로 엿보다 / "Jules is reading over my shoulder." (023)
 - **make it a thing** — 유난 떨다, 일을 크게 만들다 / "Jules, don't make it a thing." (024)

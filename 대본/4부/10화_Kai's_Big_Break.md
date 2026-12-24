@@ -92,7 +92,7 @@
 026. MAYA: And this time, nobody's walking off set halfway through the day. I already checked out the photographer before I said yes to anything.
     마야: 그리고 이번엔 아무도 촬영 중간에 철수 안 해. 뭐든 승낙하기 전에 포토그래퍼부터 이미 확인했어.
 
-027. ETHAN: You checked him?
+027. ETHAN: You checked him out?
     이선: 그 사람을 확인했다고?
 
 028. MAYA: I called four models who'd worked with him in the last two years. All four said he's a sweetheart. Boring, even, which is exactly what we want.
@@ -111,7 +111,7 @@
     리타: '된다'의 정의가 뭐니, 아가.
 
 033. KAI: Say less. I'll carry the bike. Again.
-    카이: 됐어요. 자전거 들고 올라올게요. 또.
+    카이: 말 안 해도 알아요. 자전거 들고 올라올게요. 또.
 
 034. ETHAN: Kai, leave the bike. Get up here. Maya has news.
     이선: 카이, 자전거 두고. 올라와. 마야가 할 얘기 있대.
@@ -135,7 +135,7 @@
     리타: 여기 있어, 얘. 숨 쉬어.
 
 041. KAI: That's... that's my mom's rent for two years. Like, more than two years. She's been working double shifts at the hospital since I was twelve.
-    카이: 그거… 우리 엄마 월세 2년 치예요. 2년도 넘어요. 엄마 제가 열두 살 때부터 병원에서 투잡 뛰었거든요.
+    카이: 그거… 우리 엄마 월세 2년 치예요. 2년도 넘어요. 엄마 제가 열두 살 때부터 병원에서 하루에 두 타임씩 일했거든요.
 
 042. LEO: Low-key, that's huge. Can I post this? I'm posting this.
     레오: 은근 대박인데요. 이거 올려도 돼요? 올린다.
@@ -174,7 +174,7 @@
     카이: 클라이맥스가 뭔데요?
 
 054. DEREK: You go up, you dunk, you hang on the rim, and then you look straight into the camera like you own the whole city. Iconic.
-    데릭: 뛰어올라서 덩크하고, 림에 매달린 다음, 도시 전체가 네 거라는 듯이 카메라를 똑바로 보는 거야. 상징적으로.
+    데릭: 뛰어올라서 덩크하고, 림에 매달린 다음, 도시 전체가 자기 거라는 듯이 카메라를 똑바로 보는 거예요. 완전 아이코닉하죠.
 
 055. KAI: Yeah, about that. I can't dunk.
     카이: 아, 그거요. 저 덩크 못 해요.
@@ -183,7 +183,7 @@
     데릭: 덩크를 못 한다고요? 키가 188인데!
 
 057. KAI: Six-two with delivery legs, man. I can bike up Fordham Hill with four orders on my back, but I can't fly.
-    카이: 배달용 다리를 가진 188이에요. 주문 네 개 메고 포덤 언덕을 자전거로 올라가도, 날지는 못해요.
+    카이: 188이어도 배달용 다리라고요. 주문 네 개 메고 포덤 언덕을 자전거로 올라가도, 날지는 못해요.
 
 058. LEO: I'm getting all of this on video. Low-key, the behind-the-scenes is going to be fire.
     레오: 이거 다 영상으로 찍고 있어요. 은근, 비하인드 영상 대박 나겠다.
@@ -210,7 +210,7 @@
     데릭: 안 멈추고요? 자전거 탄 채로?
 
 066. KAI: I make it like half the time. Maybe a third.
-    카이: 반쯤 들어가요. 3분의 1쯤.
+    카이: 한 반쯤 들어가요. 아니, 3분의 1쯤.
 
 067. DEREK: Okay, forget the dunk. Get the bike, get the bag. Kids, who wants to be in a commercial?
     데릭: 좋아요, 덩크는 잊어요. 자전거 가져오고, 가방도. 얘들아, 광고 나오고 싶은 사람?
@@ -246,10 +246,10 @@
     이선: 어머님, 방금 왔는데요. 인사도 아직 못 했어요.
 
 078. MRS. MORENO: Hello. Now eat. There's pernil, rice and beans, tostones, and Rita made the flan, so you have to try it or she'll be insulted.
-    카이 엄마: 안녕. 자 이제 먹어요. 페르닐, 콩밥, 토스톤 있고, 플란은 리타가 만들었으니까 꼭 먹어 봐요. 안 그러면 서운해할 거야.
+    카이 엄마: 안녕. 자 이제 먹어요. 페르닐, 라이스 앤 빈스, 토스톤 있고, 플란은 리타가 만들었으니까 꼭 먹어 봐요. 안 그러면 서운해할 거야.
 
-079. RITA: Don't believe her. I made the flan and the sofrito, and she just took the credit.
-    리타: 믿지 마. 플란이랑 소프리토는 내가 했어. 저 사람은 공만 가로챘지.
+079. RITA: Don't let her fool you. I made the flan and the sofrito, and she's only giving me credit for half.
+    리타: 속지 마. 플란이랑 소프리토 둘 다 내가 했는데, 반만 내 공으로 쳐 주네.
 
 080. MRS. MORENO: Rita and I met two hours ago, and now she's family. That's how it works up here in the Bronx.
     카이 엄마: 리타랑 두 시간 전에 만났는데, 벌써 가족이야. 여기 브롱크스에선 원래 그래요.
@@ -267,7 +267,7 @@
     마야: 안 돼.
 
 085. MRS. MORENO: Ethan, come here and sit with me for a minute, away from the music, where I can hear myself think.
-    카이 엄마: 이선, 이리 와서 잠깐 나랑 앉아요. 음악 좀 피해서, 내 생각이 들리는 데로.
+    카이 엄마: 이선, 이리 와서 잠깐 나랑 앉아요. 음악 좀 피해서, 조용한 데로.
 
 086. ETHAN: Is everything okay?
     이선: 무슨 일 있으세요?
@@ -326,8 +326,8 @@
 104. MAYA: That got a bigger cheer than the campaign.
     마야: 캠페인보다 그게 박수를 더 받네.
 
-105. KAI: Second. Mr. Chen, from the Golden Wok, I'm sorry, but tonight was my last delivery. I'll still eat there, though.
-    카이: 둘째. 골든 웍의 첸 사장님, 죄송하지만 오늘이 제 마지막 배달이었어요. 그래도 밥은 계속 먹으러 갈게요.
+105. KAI: Second. Mr. Chen, from the Golden Wok, I'm sorry, but I'm hanging up my delivery bag. I'll still eat there, though.
+    카이: 둘째. 골든 웍의 첸 사장님, 죄송하지만 저 이제 배달 가방 내려놓을게요. 그래도 밥은 계속 먹으러 갈게요.
 
 106. RITA: Oh, he quit. He really quit. Good for him.
     리타: 어머, 그만뒀네. 진짜 그만뒀어. 잘했다.
