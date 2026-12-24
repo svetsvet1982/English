@@ -15,7 +15,7 @@
 ## 대본
 
 001. HANNAH: Okay, Dad, here it is — the Montblanc. Rita sent it over this morning. It was in the top left drawer, under the racing forms, which explains a lot.
-    해나: 자, 아빠. 여기, 몽블랑. 리타가 오늘 아침에 보내 줬어. 왼쪽 맨 위 서랍, 경마 신문 밑에 있었대. 그걸로 많은 게 설명되네.
+    해나: 자, 아빠. 여기, 몽블랑. 리타가 오늘 아침에 보내 줬어. 왼쪽 맨 위 서랍, 경마 신문 밑에 있었대. 그러고 보니 이해가 가네.
 
 002. WALTER: Racing forms are... research.
     월터: 경마 신문은… 연구 자료야.
@@ -60,7 +60,7 @@
     월터: 커낼 스트리트. 전당포. 40달러. 1996년.
 
 016. ETHAN: Forty dollars? Dad, you told everyone it was a gift from a duke in Milan. You told that story at my graduation party, in front of my professors.
-    이선: 40달러? 아빠, 다들한테 밀라노 어느 공작이 준 선물이라고 했잖아. 내 졸업 파티에서도, 우리 교수님들 앞에서 그 얘기 했다고.
+    이선: 40달러? 아빠, 모두한테 밀라노 어느 공작이 준 선물이라고 했잖아. 내 졸업 파티에서도, 우리 교수님들 앞에서 그 얘기 했다고.
 
 017. WALTER: That was... marketing.
     월터: 그건… 마케팅이었지.
@@ -72,7 +72,7 @@
     월터: 왜냐면… 세상에 가진 게 통틀어 만 천 달러였거든. 그리고 백수였고. 내 형편에 맞는 데가 전당포였지.
 
 020. ETHAN: Wait, you had no job? I always thought you quit the Park Avenue agency because you wanted to start Hale on your own. That's what you told everybody.
-    이선: 잠깐, 백수였다고? 난 늘 아빠가 혼자 헤일 차리고 싶어서 파크 애비뉴 에이전시 그만둔 줄 알았는데. 다들한테 그렇게 말했잖아.
+    이선: 잠깐, 백수였다고? 난 늘 아빠가 혼자 헤일 차리고 싶어서 파크 애비뉴 에이전시 그만둔 줄 알았는데. 모두한테 그렇게 말했잖아.
 
 021. WALTER: I didn't quit. They... fired me.
     월터: 그만둔 게 아니야. 잘렸어.
@@ -120,7 +120,7 @@
     이선: 당연히 그랬겠지. "엘리베이터 돼요?"
 
 036. WALTER: "Define working." That's what Goldberg said. It was the first thing out of his mouth, before he even said hello.
-    월터: "정상 작동을 정의해 봐." 골드버그가 한 말이야. 인사도 하기 전에 그 사람 입에서 제일 먼저 나온 말이었지.
+    월터: "'된다'의 정의가 뭔데." 골드버그가 한 말이야. 인사도 하기 전에 그 사람 입에서 제일 먼저 나온 말이었지.
 
 037. ETHAN: Wait. That's Goldberg's line? Not yours?
     이선: 잠깐. 그게 골드버그 대사야? 아빠 거 아니고?
@@ -230,7 +230,7 @@
 072. WALTER: Week six. Ten at night, I'm about to leave... and the machine rings.
     월터: 6주째. 밤 열 시, 막 나가려는데… 기계가 울려.
 
-073. WALTER: It was a magazine, a small one, and they wanted Lorraine — a Staten Island girl with a gap in her teeth that nobody else would book.
+073. WALTER: It was a magazine, a small one, and they wanted Lorraine — a Staten Island girl nobody else would book because of the gap in her teeth.
     월터: 잡지사였어. 작은 데. 로레인을 원한대. 앞니 벌어졌다고 아무도 안 써 주던 스태튼아일랜드 애.
 
 074. WALTER: Two hundred dollars, day rate. And I danced, Ethan. All the way around the loft, alone, at ten o'clock at night.
@@ -299,7 +299,7 @@
 095. WALTER: Sit, Leo. You stay. You should hear this... too.
     월터: 앉아, 레오. 있어. 너도… 이거 들어야 돼.
 
-096. ETHAN: Dad, I didn't have a choice. If I hadn't agreed, Nate was going to hold the money, and everyone would have lost their jobs. Everyone, Dad.
+096. ETHAN: Dad, I didn't have a choice. If I hadn't agreed, Nate was going to hold back the money, and everyone would have lost their jobs. Everyone, Dad.
     이선: 아빠, 선택지가 없었어. 내가 동의 안 했으면 네이트가 돈을 묶어 뒀을 거고, 그럼 다들 일자리를 잃었을 거야. 전부 다, 아빠.
 
 097. WALTER: There's always a choice. I had eleven thousand dollars... and you had three million. So tell me.
@@ -386,7 +386,7 @@
 - **day rate** — 일당(1일 출연료) / Two hundred dollars, day rate. (074)
 - **pull every model** — 모델 전원을 철수시키다 / I pulled every model I had off their jobs. (084)
 - **a fair shot** — 공정한 기회 / gets a fair shot (102)
-- **If I hadn't…, … would have…** — 3형식 가정법(과거 사실 반대) / If I hadn't agreed, Nate was going to hold the money, and everyone would have lost their jobs. (096)
+- **If I hadn't…, … would have…** — 3형식 가정법(과거 사실 반대) / If I hadn't agreed, Nate was going to hold back the money, and everyone would have lost their jobs. (096)
 - **the more…, the more…** — ~할수록 더 ~하다 / the more you have, the more you're afraid to lose (100)
 - **Time's up.** — 시간 다 됐어 / 해나의 면회 종료 선언 (110)
 - **Great minds (think alike)!** — 통했네! 같은 생각을 했네 / 네이트의 인사 (119)

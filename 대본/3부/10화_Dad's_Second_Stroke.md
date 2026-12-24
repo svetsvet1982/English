@@ -114,7 +114,7 @@
     이선: 그럼 언제? 생각해 봐. 누가 병원 침대에 누워 있지 않으면 우린 한자리에 있을 일이 없잖아. 우리 집은 원래 그래. 난 그게 지겨워.
 
 034. HANNAH: Fine. You were the one he talked about, Ethan — always, for years. "Ethan closed a deal with Prada." "Did you hear what Ethan did?"
-    해나: 좋아. 아빠가 늘 얘기하는 건 오빠였어. 몇 년 동안 언제나. "이선이 프라다랑 계약 땄대." "이선이 뭐 했는지 들었냐?"
+    해나: 좋아. 아빠가 늘 얘기하던 건 오빠였어. 몇 년 동안 언제나. "이선이 프라다랑 계약 땄대." "이선이 뭐 했는지 들었냐?"
 
 035. HANNAH: "Ethan's the top booker at Vanta." He was proud of you even when you were working for the enemy, which, believe me, wasn't easy to listen to.
     해나: "이선이 반타 톱 부커래." 오빠가 적군 밑에서 일할 때도 아빠는 오빠를 자랑스러워했어. 그거 듣고 있기 쉽지 않았어, 진짜.
@@ -131,7 +131,7 @@
 039. ETHAN: That's... actually a compliment, from him.
     이선: 그거… 아빠 기준에선 사실 칭찬이야.
 
-040. HANNAH: I know it is! That's what makes me crazy. I know exactly what it is.
+040. HANNAH: I know it is! That's what drives me crazy. I know exactly what it is.
     해나: 알아, 칭찬인 거! 그래서 미치겠는 거야. 그게 뭔지 정확히 아니까.
 
 041. ETHAN: Hannah, I had no idea.
@@ -182,8 +182,8 @@
 056. HANNAH: So why did you take Nate's money, Ethan? I want the real reason this time — not the version you put in the slide deck.
     해나: 그럼 왜 네이트 돈 받았어, 오빠? 이번엔 진짜 이유 듣고 싶어. 발표 자료에 넣은 버전 말고.
 
-057. ETHAN: Because we were broke. Because Northline left and took our biggest account with them. Because I honestly had no other play.
-    이선: 우리가 파산 직전이었으니까. 노스라인이 우리 제일 큰 거래를 들고 떠났으니까. 솔직히 다른 작전이 없었으니까.
+057. ETHAN: Because we were broke. Because we lost Northline, our biggest account. Because I honestly had no other play.
+    이선: 우리가 파산 직전이었으니까. 제일 큰 거래처인 노스라인을 잃었으니까. 솔직히 다른 작전이 없었으니까.
 
 058. HANNAH: That's the slide deck.
     해나: 그게 발표 자료잖아.
@@ -209,14 +209,14 @@
 065. HANNAH: I've had three of these coffees. I'm basically a poet now.
     해나: 이 커피 세 잔 마셨어. 이제 거의 시인이야.
 
-066. ETHAN: Can I tell you something weird? I miss the elevator. The broken one at the loft, that never worked when you needed it.
+066. ETHAN: Can I tell you something weird? I miss the elevator. The broken one at the loft that never worked when you needed it.
     이선: 이상한 얘기 하나 해도 돼? 엘리베이터가 그리워. 로프트에 있던, 필요할 땐 꼭 안 되던 그 고장 난 거.
 
 067. HANNAH: "Is the elevator working?" "Define working." He said that for thirty years.
-    해나: "엘리베이터 돼요?" "정상 작동을 정의해 봐." 아빠가 30년 동안 한 말이야.
+    해나: "엘리베이터 돼요?" "'된다'의 정의가 뭔데." 아빠가 30년 동안 한 말이야.
 
 068. ETHAN: Thirty years he kept that place going. And I'm about to... honestly, I don't even know what I'm about to do anymore.
-    이선: 30년을 아빠가 그곳을 지켜 왔는데. 그런데 난 지금… 솔직히 내가 뭘 하려는 건지도 이젠 모르겠다.
+    이선: 아빠는 30년 동안 그곳을 지켜 왔는데. 그런데 난 지금… 솔직히 내가 뭘 하려는 건지도 이젠 모르겠다.
 
 069. HANNAH: Listen. I've been rereading the Kessler documents every night after work, line by line, like a psycho. Something's been bothering me.
     해나: 들어 봐. 나 퇴근하고 밤마다 케슬러 서류를 한 줄 한 줄 다시 읽고 있어. 미친 사람처럼. 뭔가 계속 걸려.

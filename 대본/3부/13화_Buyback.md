@@ -212,7 +212,7 @@
 066. NATE: If you miss the deadline, the vote happens anyway, Hale becomes Statura, and you end up looking foolish in front of the whole industry, which is the last thing you need.
     네이트: 기한 놓치면 표결은 어차피 하고, 헤일은 스태투라가 되고, 당신은 업계 전체 앞에서 바보 꼴이 돼요. 그게 지금 당신한테 제일 필요 없는 거고요.
 
-067. NATE: So walk away from this letter. Take Head of East Coast. It's a great job, Ethan, and plenty of people would kill for it. I mean that.
+067. NATE: So take back the letter. Take Head of East Coast. It's a great job, Ethan, and plenty of people would kill for it. I mean that.
     네이트: 그러니까 이 편지는 없던 걸로 해요. 동부 총괄 맡아요. 좋은 자리예요, 이선. 그 자리 갖고 싶어 안달 난 사람 많아요. 진심이에요.
 
 068. ETHAN: I believe you mean it. That's the sad part.
@@ -360,7 +360,7 @@
     이선: 1996년엔 체스 한 판으로 아빠한테 석 달 치 월세를 주시더니, 이번엔 저한테 이렇게까지 해 주시네요. 솔직히 골드버그 씨, 어떻게 감사드려야 할지 모르겠어요.
 
 116. MR. GOLDBERG: I don't lend money to people who win at chess. They don't need it.
-    골드버그: 난 체스에서 이기는 사람한텐 돈 안 빌려줘. 그런 사람은 필요 없거든.
+    골드버그: 난 체스에서 이기는 사람한텐 돈 안 빌려줘. 그런 사람은 돈이 필요 없거든.
 
 117. ETHAN: Is that why you beat me in six moves?
     이선: 그래서 여섯 수 만에 이기신 거예요?

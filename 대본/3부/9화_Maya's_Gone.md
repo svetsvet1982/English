@@ -54,7 +54,7 @@
     이선: 괜찮아. 반타에서 10년 동안 우리보다 모델이 두 배나 많은 보드를 돌렸어. 여기 일주일쯤은 할 수 있을 거야.
 
 014. LEO: You left the business three years ago, though. Half of these clients didn't even exist back then. No offense.
-    레오: 근데 업계 떠나신 지 3년 됐잖아요. 그땐 여기 클라이언트 절반은 있지도 않았어요. 악의는 없어요.
+    레오: 근데 업계 떠나신 지 3년 됐잖아요. 그땐 여기 클라이언트 절반은 있지도 않았어요. 기분 나쁘게 듣진 마시고요.
 
 015. ETHAN: Some offense taken. Okay. Here's the play. I take bookings. Leo takes socials and new faces.
     이선: 약간 상처받았어. 좋아. 작전은 이거야. 예약은 내가 맡을게. 레오는 SNS랑 신인.
@@ -231,9 +231,9 @@
     마커스: 야. 마야라면 절대 안 그랬을 텐데. 화난 것도 아니야. 그냥… 놀랐어.
 
 073. ETHAN: You're allowed to be mad. I'll cover the crew — all of it, every hour. Just send me the invoice and I'll pay it this week.
-    이선: 화내도 돼. 스태프 비용은 내가 낼게. 전부, 한 시간도 빼지 말고. 청구서만 보내 줘. 이번 주에 줄게.
+    이선: 화내도 돼. 스태프 비용은 내가 낼게. 전부, 한 시간도 빠짐없이. 청구서만 보내 줘. 이번 주에 줄게.
 
-074. MARCUS: Forget the invoice. Fix your house, brother. Trust the light, but fix your house.
+074. MARCUS: Forget the invoice. Get your house in order, brother. Trust the light, but get your house in order.
     마커스: 청구서는 됐어. 집안 단속이나 해, 친구. 빛을 믿되, 집안은 단속해.
 
 075. LEO: Ethan, Jules is here. She came straight from Fernwood without even taking off her makeup, and she doesn't look happy.
@@ -294,7 +294,7 @@
     줄스: 그럼 프리야는 왜 나가요? 걔는 제가 본 것 중에 제일 용감한 일을 했는데, 이제 떠나야 하는 사람이 걔라니요.
 
 094. ETHAN: Because I made a deal so that the rest of you could stay. I'm not proud of it, but that's the truth, and I won't lie to you about it.
-    이선: 너희 나머지가 남을 수 있게 내가 거래를 했으니까. 자랑스럽진 않지만 그게 진실이야. 그걸로 너한테 거짓말하진 않을 거야.
+    이선: 너희 나머지가 남을 수 있게 내가 거래를 했으니까. 자랑스럽진 않지만 그게 진실이야. 그거 갖고 너한테 거짓말하진 않을 거야.
 
 095. JULES: So if I stop booking, I'm next. All I'd have to do is be red on that chart for three months, right?
     줄스: 그럼 저도 일 끊기면 다음 차례네요. 그 차트에서 석 달만 빨간색이면 되는 거죠, 그렇죠?

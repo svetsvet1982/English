@@ -84,7 +84,7 @@
     이선: 그리고 이제 창문 있는 사무실이 생겼잖아. 32층에. 그게 아무것도 아닌 건 아니지.
 
 024. MAYA: Honestly? I'd trade every single window up here for the way we used to work on Twenty-First Street, back when we actually knew our models.
-    마야: 솔직히요? 여기 창문 하나하나 다 내주고, 우리가 모델들을 진짜로 알던 21번가 시절에 일하던 방식이랑 바꾸고 싶어요.
+    마야: 솔직히요? 여기 창문 다 내줘도 좋으니까, 우리가 모델들을 진짜로 알던 21번가 시절처럼 일하고 싶어요.
 
 025. NATE: Good morning, team! Love the energy in here. Ten minutes, everyone?
     네이트: 좋은 아침입니다, 여러분! 여기 에너지 좋네요. 다들 10분만요?
@@ -218,8 +218,8 @@
 068. ETHAN: Listen to me. If we miss May and then November, page seven automatically puts Nate at forty-nine percent, and there's nothing Hannah or anyone else can do about it.
     이선: 내 말 들어 봐. 5월이랑 11월 둘 다 놓치면 7페이지 조항 때문에 네이트 지분이 자동으로 49퍼센트가 돼. 해나든 누구든 그건 어떻게 할 수가 없어.
 
-069. ETHAN: At forty-nine percent, he doesn't need to ask me anything. What I'm saying is, then everybody goes, not just three — Jules, Kai, all of us.
-    이선: 49퍼센트면 나한테 뭘 물어볼 필요도 없어. 내 말은, 그럼 세 명이 아니라 다 나가는 거야. 줄스도, 카이도, 우리 전부.
+069. ETHAN: At forty-nine percent, he doesn't need to ask me anything. And then it's not three people who go, it's everybody — Jules, Kai, all of us.
+    이선: 49퍼센트면 나한테 뭘 물어볼 필요도 없어. 그럼 세 명이 아니라 다 나가는 거야. 줄스도, 카이도, 우리 전부.
 
 070. LEO: Wait, two missed checkpoints and he basically owns us? Low-key, that's terrifying.
     레오: 잠깐, 체크포인트 두 번 놓치면 사실상 우릴 갖는 거예요? 은근 무서운데요.
@@ -233,7 +233,7 @@
 073. ETHAN: Okay. Here's the play. We let them go, but we do it right.
     이선: 좋아. 작전은 이거야. 내보내긴 하는데, 제대로 내보내자.
 
-074. ETHAN: They get their full portfolios and all the digitals, and their last invoices get paid this week — not in ninety days, the way most agencies do it.
+074. ETHAN: They get their full portfolios and all the digitals, and they get paid for their last jobs this week — not in ninety days, the way most agencies do it.
     이선: 포트폴리오 전부랑 디지털 사진도 다 넘겨주고, 마지막 정산은 이번 주에 해 주자. 다른 에이전시들처럼 90일 뒤가 아니라.
 
 075. ETHAN: And I'll personally call every agency I know and make the introductions myself, so that nobody falls through the cracks. Not Wes, not Dani, not Priya.
@@ -246,7 +246,7 @@
     이선: 자르는 게 아니야. 계약을… 해지하는 거지. 지원하면서.
 
 078. MAYA: Do you hear yourself? You sound like Nate. You sound like Claire.
-    마야: 자기 말 들려요? 네이트처럼 말하잖아요. 클레어처럼요.
+    마야: 지금 무슨 말 하시는지 알아요? 네이트처럼 말하잖아요. 클레어처럼요.
 
 079. ETHAN: That's a low blow, Maya.
     이선: 그건 반칙이다, 마야.
@@ -269,7 +269,7 @@
 085. LEO: Um. Priya's coming in at four for a test. Should I... cancel?
     레오: 음. 프리야가 네 시에 테스트 촬영하러 오는데요. 취소… 할까요?
 
-086. ETHAN: No. I'll talk to her at four, in person, face to face. After everything she's been through with Northline, she deserves at least that much from me.
+086. ETHAN: No. I'll talk to her myself at four, face to face. After everything she's been through with Northline, she deserves at least that much from me.
     이선: 아니. 네 시에 내가 직접 얼굴 보고 얘기할게. 노스라인 일을 다 겪었는데, 최소한 나한테서 그 정도는 받아야지.
 
 087. MAYA: I'll be in the room.
@@ -296,8 +296,8 @@
 094. ETHAN: Priya, the company is going through some changes right now, and as part of that, we're releasing three contracts this month.
     이선: 프리야, 지금 회사에 변화가 좀 있어. 그 일환으로 이번 달에 계약 세 건을 해지해.
 
-095. ETHAN: Yours is one of them. I'm so sorry. I didn't want you to find out from an email, so I wanted you to hear it from me.
-    이선: 네 계약도 그중 하나야. 정말 미안해. 이메일로 알게 하고 싶지 않아서, 나한테서 직접 듣게 하고 싶었어.
+095. ETHAN: Yours is one of them. I'm so sorry. I didn't want you to find out from an email. You deserved to hear it from me.
+    이선: 네 계약도 그중 하나야. 정말 미안해. 이메일로 알게 하고 싶지 않았어. 나한테서 직접 듣는 게 맞으니까.
 
 096. PRIYA: Okay. Wow. Okay.
     프리야: 그렇군요. 와. 알겠어요.
@@ -318,7 +318,7 @@
     프리야: 웃긴 게 뭔지 알아요? 다들 그 일에 대해 입 다물고 있으라고 했어요. "말하면 이 도시에서 다시는 일 못 할 거야"라고요.
 
 102. PRIYA: And I told them no, my agency is different. My agency actually walked off the set for me, in front of everyone. I was so proud of that.
-    프리야: 그래서 전 아니라고 했어요. 우리 에이전시는 다르다고. 우리 에이전시는 모두가 보는 앞에서 날 위해 촬영장에서 철수했다고. 그게 너무 자랑스러웠어요.
+    프리야: 그래서 전 아니라고 했어요. 우리 에이전시는 다르다고. 우리 에이전시는 모두가 보는 앞에서 저를 위해 촬영장에서 철수했다고. 그게 너무 자랑스러웠어요.
 
 103. MAYA: We did. That part was real, Priya, and nothing that happens today changes it. Don't let anyone take that from you.
     마야: 그랬지. 그건 진짜였어, 프리야. 오늘 무슨 일이 있어도 그건 안 변해. 그건 누구한테도 빼앗기지 마.
@@ -330,7 +330,7 @@
     이선: …그랬을 거라고 믿고 싶어.
 
 106. PRIYA: That's not a yes. Okay. I'll get my stuff from the closet. Bye, Maya.
-    프리야: 그건 대답이 아니네요. 알겠어요. 옷장에서 짐 챙겨 갈게요. 안녕, 마야 언니.
+    프리야: 그건 '네'가 아니네요. 알겠어요. 옷장에서 짐 챙겨 갈게요. 안녕, 마야 언니.
 
 107. RITA: She's gone? Ay, that poor girl. She brought me homemade flan at Christmas, and she was the only one who remembered I like extra caramel.
     리타: 갔어? 아이고, 불쌍한 것. 크리스마스에 직접 만든 플랑을 갖다줬는데, 내가 캐러멜 듬뿍 좋아하는 거 기억한 건 걔뿐이었어.

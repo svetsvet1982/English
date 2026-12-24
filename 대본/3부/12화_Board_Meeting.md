@@ -8,7 +8,7 @@
 > - 등장인물: Ethan, Rita, Leo, Hannah, Nate, Joanne Cho(케슬러 매니징 파트너, 참관), Gordon Whitfield(케슬러 추천 사외이사 후보)
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 핵심 표현: "board seat", "nominee", "merger", "rebrand", "retire (a name)", "the upside", "clean house", "on paper"
-> - 복선/연결: 3부 11화 레오가 녹음한 월터의 팩스기 이야기가 퍼짐(사샤의 리포스트 → 4부 2화 사샤의 전화). 네이트의 '큰 발표' = 스태투라 탤런트 그룹과의 합병, 'Hale' 이름 폐기. 3부 7~8화의 밸류 스코어·방출이 매각 전 '정리'였음이 드러남. 3부 4화의 빈 사외이사 자리에 케슬러가 고든를 앉히려 함(4조 30일 규정) → 1 대 1이 2 대 1로. 해나의 '걸리는 것'(3부 10화, 제11조) → 3부 13화 키 퍼슨 조항.
+> - 복선/연결: 3부 11화 레오가 녹음한 월터의 팩스기 이야기가 퍼짐(사샤의 리포스트 → 4부 2화 사샤의 전화). 네이트의 '큰 발표' = 스태투라 탤런트 그룹과의 합병, 'Hale' 이름 폐기. 3부 7~8화의 밸류 스코어·방출이 매각 전 '정리'였음이 드러남. 3부 4화의 빈 사외이사 자리에 케슬러가 고든을 앉히려 함(4조 30일 규정) → 1 대 1이 2 대 1로. 해나의 '걸리는 것'(3부 10화, 제11조) → 3부 13화 키 퍼슨 조항.
 
 ---
 
@@ -326,8 +326,8 @@
 104. LEO: Ethan, you need to see this right now. Nate sent an all-staff email about ten minutes ago, while you were on your way back.
     레오: 이선, 이거 지금 보셔야 돼요. 대표님 돌아오시는 동안, 10분쯤 전에 네이트가 전 직원 메일 보냈어요.
 
-105. ETHAN: He what? He said thirty days. He said nothing was final.
-    이선: 뭘 했다고? 30일이라며. 확정된 거 없다며.
+105. ETHAN: He what? The vote isn't until May. Nothing's final yet.
+    이선: 뭘 했다고? 표결은 5월이잖아. 아직 확정된 것도 없는데.
 
 106. LEO: Subject line: "Exciting News: Hale and Statura, Better Together!" With a rocket emoji.
     레오: 제목이요: "기쁜 소식: 헤일과 스태투라, 함께라서 더 좋아요!" 로켓 이모지까지.

@@ -8,7 +8,7 @@
 > - 등장인물: Ethan, Maya, Kai, Mr. Goldberg, Leo, Rita, Sal, Hannah, Jules, Priya
 > - 난이도: B1–B2 · 턴 수: 120
 > - 이번 화의 핵심 표현: "out of practice", "change the subject", "wire money", "on the house", "Pay up.", "run over", "fair book", "Noted."
-> - 복선/연결: 3부 13화 골드버그의 세 번째 조건 → 마야의 집 방문과 사과. 3부 8화 "숫자 때문이야" → "겁나서였어"로 정정. 3부 9화 마야 파일 84페이지·줄스의 콜 타임 회수. 3부 11화 팩스기가 로프트에서 다시 울림 — 월터의 "Good play"(1부 14화 반복). 마야의 조건 '공정한 북'(투명한 수수료, 30일 내 지급) → 4부 1화 'Fair Book' 공식 발표. 보드 뒤 벽의 연필 낙서 "W.H. + R.S., March 1997. We made rent."(3부 5화) 재발견. 월터의 펜은 아직 쓰지 않음(→5부 14화).
+> - 복선/연결: 3부 13화 골드버그의 세 번째 조건 → 마야의 집 방문과 사과. 3부 8화 "숫자 때문이야" → "겁나서였어"로 정정. 3부 9화 마야 파일 84페이지·줄스의 콜 타임 회수. 3부 11화 팩스기가 로프트에서 다시 울림 — 월터의 "Good play"(1부 14화 반복). 마야의 조건 '공정한 북'(투명한 수수료, 30일 내 지급) → 4부 1화 'Fair Book' 공식 발표. 보드 뒤 벽의 연필 낙서 "W.H. + R.S., March 1999. We made rent."(3부 5화) 재발견. 월터의 펜은 아직 쓰지 않음(→5부 14화).
 
 ---
 
@@ -21,10 +21,10 @@
     마야: 제 주소 어떻게 알았어요?
 
 003. ETHAN: Rita. Apparently she's had it ready since Monday.
-    이선: 리타. 월요일부터 준비해 뒀대. 그렇다더라.
+    이선: 리타가. 월요일부터 준비해 뒀다더라.
 
 004. MAYA: Of course she has. That woman should work for the FBI.
-    마야: 그럴 줄 알았어요. 그 아줌마는 FBI에서 일해야 돼요.
+    마야: 그럴 줄 알았어요. 그분은 FBI에서 일하셔야 돼요.
 
 005. ETHAN: Can I come in? Just five minutes, I promise. And if you say no, I'll sit on the stairs and eat all of these by myself, which would be tragic.
     이선: 들어가도 돼? 딱 5분만, 약속해. 안 된다고 하면 계단에 앉아서 이거 혼자 다 먹을 거야. 그럼 비극이지.
@@ -189,7 +189,7 @@
     마야: 야. 그거 내 대사잖아.
 
 059. ETHAN: I'm borrowing it. Like Dad borrowed "Define working" from Goldberg.
-    이선: 빌리는 거야. 아빠가 골드버그 씨한테서 "정상 작동을 정의해 봐"를 빌린 것처럼.
+    이선: 빌리는 거야. 아빠가 골드버그 씨한테서 "'된다'의 정의가 뭔데"를 빌린 것처럼.
 
 060. MAYA: Wait, that's Goldberg's? Unbelievable. Okay. Give me ten minutes. I'm putting on real pants.
     마야: 잠깐, 그게 골드버그 씨 거야? 말도 안 돼. 좋아. 10분만 줘. 제대로 된 바지 입고 나올게.
@@ -204,7 +204,7 @@
     카이: 야! 엘리베이터 돼?
 
 064. MR. GOLDBERG: Define working.
-    골드버그: 정상 작동을 정의해 보게.
+    골드버그: '된다'의 정의가 뭔가.
 
 065. KAI: Ha! It's real! Leo told me you'd say that, and I bet him five bucks you wouldn't. Guess I owe him.
     카이: 하! 진짜네! 레오가 그렇게 말씀하실 거라 해서 아닐 거라고 5달러 걸었거든요. 줘야겠네.
@@ -263,11 +263,11 @@
 083. RITA: Mija. Come here. Don't you ever, ever do that to me again, you hear me? I aged ten years this month.
     리타: 얘야. 이리 와. 다시는, 절대 나한테 그러지 마, 알았어? 이번 달에 나 10년은 늙었어.
 
-084. MAYA: I know, Rita. I know. You had my address ready since Monday.
+084. MAYA: I know, Rita. I know. You've had my address ready since Monday.
     마야: 알아요, 리타. 알아요. 월요일부터 제 주소 챙겨 두셨다면서요.
 
-085. RITA: Since the day you left, honey. Monday was just the day he finally worked up the courage to ask me for it.
-    리타: 네가 나간 날부터야, 얘. 월요일은 쟤가 드디어 용기 내서 물어본 날이고.
+085. RITA: Since the day you left, honey. Monday was just when I gave it to Leo, in case he ever worked up the courage to ask.
+    리타: 네가 나간 날부터야, 얘. 월요일엔 혹시 쟤가 용기 내서 물어볼까 봐 레오한테 넘겨 둔 것뿐이고.
 
 086. JULES: Hi. Sorry I'm late — my shoot in Dumbo ran over, because the photographer kept changing the light every five minutes. Is this... where we live now?
     줄스: 안녕하세요. 늦어서 죄송해요. 사진작가가 5분마다 조명을 바꾸는 바람에 덤보 촬영이 길어졌어요. 여기가… 이제 우리 집이에요?
@@ -320,11 +320,11 @@
 102. PRIYA: The apology first. Then the contract. Then I'll decide.
     프리야: 사과 먼저요. 그다음 계약서. 그다음에 결정할게요.
 
-103. ETHAN: I'm sorry, Priya. You asked me whether I'd walk off that set again if I'd known how it would end. The answer is yes. Every time.
-    이선: 미안해, 프리야. 이렇게 끝날 줄 알았어도 그 촬영장에서 또 철수하겠냐고 물었지. 대답은 '그래'야. 몇 번이든.
+103. ETHAN: I'm sorry, Priya. You asked me whether I'd still have walked off that set if I'd known how it would end. The answer is yes. Every time.
+    이선: 미안해, 프리야. 이렇게 끝날 줄 알았어도 그 촬영장에서 철수했겠냐고 물었지. 대답은 '그래'야. 몇 번이든.
 
 104. PRIYA: ...Okay. That's a yes. Where do I sign?
-    프리야: …좋아요. 그건 대답이네요. 어디에 서명해요?
+    프리야: …좋아요. 이번엔 '네'네요. 어디에 서명해요?
 
 105. RITA: Here, honey, use this one. Walter's pen is still at the hospital with him, and he won't let anybody near it.
     리타: 여기, 얘. 이걸로 해. 월터 펜은 아직 병원에 그 양반이랑 같이 있어. 아무도 근처에 못 오게 하더라.
@@ -338,8 +338,8 @@
 108. KAI: Not low-key, bro. High-key. Maximum key.
     카이: 은근이 아니지, 형. 대놓고지. 최대치로.
 
-109. RITA: Wait. Look at the wall behind it. "W.H. plus R.S., March 1997. We made rent." Walter and I wrote that in pencil, and it's still there.
-    리타: 잠깐. 그 뒤 벽 좀 봐. "W.H. + R.S., 1997년 3월. 월세 냈다." 월터랑 내가 연필로 쓴 건데, 아직 있네.
+109. RITA: Wait. Look at the wall behind it. "W.H. plus R.S., March 1999. We made rent." Walter and I wrote that in pencil, and it's still there.
+    리타: 잠깐. 그 뒤 벽 좀 봐. "W.H. + R.S., 1999년 3월. 월세 냈다." 월터랑 내가 연필로 쓴 건데, 아직 있네.
 
 110. ETHAN: We made rent too, Rita — barely, but we made it. The board's not full yet, I know. Just give it time.
     이선: 우리도 월세 냈어, 리타. 겨우지만, 냈어. 보드는 아직 안 찼지, 알아. 시간을 좀 줘.
@@ -388,7 +388,7 @@
 - **on the house** — (가게에서) 공짜로, 서비스로 / Salt, pepper, ketchup. On the house. (069)
 - **The wire cleared.** — 송금이 처리됐다 / The wire cleared overnight (075)
 - **I'd rather A than B** — B하느니 차라리 A하겠다 / I'd rather be wrong about the market than wrong about people. (078)
-- **asked me whether …** — 간접화법(~인지 물었다) / You asked me whether I'd walk off that set again if I'd known how it would end. (103)
+- **asked me whether …** — 간접화법(~인지 물었다) / You asked me whether I'd still have walked off that set if I'd known how it would end. (103)
 - **run over** — (예정 시간을) 넘기다 / My shoot in Dumbo ran over. (086)
 
 ## 다음 화 예고 (낭독하지 않음)
