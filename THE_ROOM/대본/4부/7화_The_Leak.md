@@ -79,7 +79,7 @@
     오언: 벤 하틀리한테 방금 문자 왔어. 레저 기사에 넣을 논평을 아홉 시까지 원하고, 쿠리어에 간 메모를 갖고 있대.
 
 022. SOFIA: Call him back. Ben plays it straight.
-    소피아: 다시 전화해요. 벤은 정직하게 해요.
+    소피아: 다시 전화해요. 벤은 정직하게 다루는 사람이에요.
 
 023. BEN HARTLEY: Owen. I'm sorry about the hour. I'll be quick. Someone sent the Courier a memo, and someone sent me the same memo an hour later. I'm not going to tell you who.
     벤 하틀리: 오언. 이른 시간에 미안해요. 짧게 할게요. 누가 쿠리어에 메모를 보냈고, 한 시간 뒤에 같은 메모를 나한테도 보냈어요. 누군지는 말 안 할 거예요.
@@ -136,12 +136,12 @@
     케이트: 그레이스가 있어서 다행이에요.
 
 041. GRACE: Thank March. Otherwise we'd still be on hold with the county clerk.
-    그레이스: 3월에 고마워하세요. 아니었으면 아직 카운티 서기실 대기음 듣고 있었을 거예요.
+    그레이스: 3월에 고마워하세요. 아니었으면 아직 카운티 등기소 대기음 듣고 있었을 거예요.
 
 042. SOFIA: Grace, I need a one-page fact sheet. Claim on the left, truth on the right, document number beside each.
     소피아: 그레이스, 한 장짜리 팩트 시트요. 왼쪽엔 주장, 오른쪽엔 사실, 옆에 서류 번호.
 
-043. GRACE: One page. Ironic, but fine. Claim one, the "Osei household" owed the taxes. False. The lien was against Kwame as the officer of his company. It attached to the house because the house is jointly owned. Document seven.
+043. GRACE: One page. Ironic, but fine. Claim one, the "Osei household" owed the taxes. False. The lien was against Kwame as an officer of his company. It attached to the house because the house is jointly owned. Document seven.
     그레이스: 한 장. 아이러니하지만 좋아요. 주장 하나, "오세이 가구"가 세금을 체납했다. 거짓. 유치권은 회사 임원인 콰메 앞으로 걸렸어요. 집이 공동 명의라 집에 걸린 거고요. 서류 7번.
 
 044. GRACE: Claim two, silent partner. False. Her name appears on zero corporate filings. Documents two through four.
@@ -150,7 +150,7 @@
 045. JAMAL: And claim three is "ducked taxes." Is that even a real thing?
     자말: 그리고 주장 셋은 "세금 회피"인데요. 그게 진짜 있는 말이에요?
 
-046. GRACE: It's chosen to sound like "evaded." Evasion is a crime, and Kwame was never charged. He paid all seventy-one thousand eight hundred, with penalties, in 2021. Documents eleven and twelve.
+046. GRACE: It was chosen to sound like "evaded." Evasion is a crime, and Kwame was never charged. He paid all seventy-one thousand eight hundred, with penalties, in 2021. Documents eleven and twelve.
     그레이스: "탈세"처럼 들리게 고른 말이에요. 탈세는 범죄인데, 콰메는 기소된 적이 없어요. 2021년에 가산금까지 7만 1,800달러를 전부 냈어요. 서류 11번, 12번.
 
 047. KATE: And it was in my financial disclosure in 2021. Page fourteen. It has been public for eight years.
@@ -196,10 +196,10 @@
     콰메: 당신을 치려고 내 이름을 공격하는 거지. 그러니까 난 내 이름을 지키고, 당신은 도시를 지켜. 공평한 분업이야.
 
 061. OWEN: He's right, Kate. When the candidate defends her husband, it sounds like a wife protecting her family. When the husband explains his own mistake, it sounds like a man taking responsibility.
-    오언: 그의 말이 맞아요, 케이트. 후보가 남편을 변호하면 가족을 감싸는 아내로 보여요. 남편이 자기 실수를 설명하면 책임지는 남자로 보이고요.
+    오언: 콰메 말이 맞아요, 케이트. 후보가 남편을 변호하면 가족을 감싸는 아내로 보여요. 남편이 자기 실수를 설명하면 책임지는 남자로 보이고요.
 
 062. KATE: And if they're cruel to him?
-    케이트: 그리고 기자들이 그 사람한테 잔인하게 굴면요?
+    케이트: 기자들이 그 사람한테 잔인하게 굴면요?
 
 063. KWAME: I've been yelled at by building inspectors in four boroughs. A reporter is nothing.
     콰메: 난 네 개 자치구에서 건축 검사관들한테 고함을 들어 봤어. 기자쯤은 아무것도 아니야.
@@ -247,7 +247,7 @@
     그레이스: 아니면 드디어 누가 걷어찼든가.
 
 078. JAMAL: Yolanda came in at six and kicked it. Left side, low, with feeling.
-    자말: 욜란다이 여섯 시에 와서 찼어요. 왼쪽, 아래쪽, 진심을 담아서.
+    자말: 욜란다가 여섯 시에 와서 찼어요. 왼쪽, 아래쪽, 진심을 담아서.
 
 079. SOFIA: Okay. Last thing before Hunts Point. Kate, someone will ask why you didn't tell voters yourself, and that's the hardest question of the day. What will you say?
     소피아: 좋아요. 헌츠 포인트 가기 전 마지막. 의원님, 누군가 왜 유권자들한테 직접 말하지 않았냐고 물을 거예요. 오늘 제일 어려운 질문이에요. 뭐라고 하실 거예요?
@@ -259,7 +259,7 @@
     오언: 그건 제 권고였어요, 케이트. 전략가가 기다리라고 했다고 하세요. 사실이니까.
 
 082. KATE: No. I made the decision, Owen. You gave me advice, Sofia gave me different advice, and Grace wrote both down. The candidate owns the call.
-    케이트: 아니요. 결정은 제가 했어요, 오언. 당신은 조언을 했고, 소피아는 다른 조언을 했고, 그레이스는 둘 다 적었죠. 결정의 책임은 후보가 집니다.
+    케이트: 아니요. 결정은 제가 했어요, 오언. 오언은 조언을 했고, 소피아는 다른 조언을 했고, 그레이스는 둘 다 적었죠. 결정의 책임은 후보가 집니다.
 
 083. SOFIA: Then that's the answer. Short, honest, no blaming anyone.
     소피아: 그럼 그게 답이에요. 짧고, 정직하고, 아무도 탓하지 않는.
@@ -276,14 +276,14 @@
 087. KWAME: Good afternoon. I'm Kwame Osei. I've run Osei Building Company in Hunts Point since 2006. The name on that truck belonged to my father, who drove a yellow cab for thirty years.
     콰메: 안녕하십니까. 콰메 오세이입니다. 2006년부터 헌츠 포인트에서 오세이 건설을 운영해 왔습니다. 저 트럭의 이름은 30년 동안 노란 택시를 몰았던 제 아버지의 이름입니다.
 
-088. KWAME: In 2018, a general contractor went bankrupt and never paid us a hundred and forty thousand dollars for a school we had already built. I had twelve men with families. I paid them every Friday, and I fell behind on the taxes I owed the state. That was my mistake, not my wife's. I paid every dollar back, with penalties, by 2021, and these same twelve men still work for me today.
-    콰메: 2018년에 한 종합건설사가 파산했고, 우리가 이미 다 지은 학교 공사 대금 14만 달러를 끝내 주지 않았습니다. 저에겐 가족이 딸린 직원이 열두 명 있었습니다. 저는 매주 금요일 그들에게 월급을 줬고, 주정부에 내야 할 세금은 밀렸습니다. 그건 제 아내가 아니라 제 실수였습니다. 2021년까지 가산금을 포함해 한 푼도 빠짐없이 갚았고, 그 열두 명은 지금도 저와 함께 일합니다.
+088. KWAME: In 2018, a general contractor went bankrupt and never paid us a hundred and forty thousand dollars for a school we had already renovated. I had twelve men with families. I paid them every Friday, and I fell behind on the taxes I owed the state. That was my mistake, not my wife's. I paid every dollar back, with penalties, by 2021, and these same twelve men still work for me today.
+    콰메: 2018년에 한 종합건설사가 파산했고, 우리가 이미 끝낸 학교 공사 대금 14만 달러를 끝내 주지 않았습니다. 저에겐 가족이 딸린 직원이 열두 명 있었습니다. 저는 매주 금요일 그들에게 월급을 줬고, 주정부에 내야 할 세금은 밀렸습니다. 그건 제 아내가 아니라 제 실수였습니다. 2021년까지 가산금을 포함해 한 푼도 빠짐없이 갚았고, 그 열두 명은 지금도 저와 함께 일합니다.
 
 089. LUIS: I'm Luis Ferreira, Kwame's foreman since 2009. In 2018, when the money stopped, he still paid us every Friday.
     루이스: 저는 2009년부터 콰메 회사 반장인 루이스 페헤이라입니다. 2018년에 돈줄이 끊겼을 때도 그는 매주 금요일 월급을 줬어요.
 
 090. KATE: Thank you both. I'll be brief, because the documents matter more than anything I say.
-    케이트: 두 분 고마워요. 짧게 하겠습니다. 제 어떤 말보다 서류가 중요하니까요.
+    케이트: 두 분 감사합니다. 짧게 하겠습니다. 제 어떤 말보다 서류가 중요하니까요.
 
 091. KATE: I was never a partner in my husband's company. No one in my family was ever charged with anything. And all sixty pages are online right now, so you don't have to take my word for it. Check the math.
     케이트: 저는 남편 회사의 동업자였던 적이 없습니다. 제 가족 누구도 어떤 혐의로든 기소된 적이 없습니다. 그리고 60쪽 전부가 지금 온라인에 올라가 있으니, 제 말을 그냥 믿으실 필요는 없습니다. 계산을 확인해 보십시오.
@@ -352,7 +352,7 @@
     소피아: 또 사과라면 받을게요. 그러니까 건너뛰어도 돼요.
 
 113. OWEN: It's not an apology. It's a promise. Next time you tell me a story won't wait for our calendar, I'll listen the first time.
-    오언: 사과 아니야. 약속이야. 다음에 이야기가 우리 달력을 안 기다려 준다고 말하면, 처음에 들을게.
+    오언: 사과 아니야. 약속이야. 다음에 이야기가 우리 달력을 안 기다려 준다고 말하면, 처음 말할 때 들을게.
 
 114. SOFIA: I'll hold you to that. And Owen, you were half right. If we'd released it in March, the first thing people learned about her would have been a tax lien. You just didn't count on someone like Vic.
     소피아: 그 약속 지키게 할 거예요. 그리고 오언, 반은 맞았어요. 3월에 공개했으면 사람들이 그녀에 대해 처음 알게 된 게 세금 유치권이었을 거예요. 다만 빅 같은 사람은 계산에 넣지 못했던 거죠.
@@ -373,7 +373,7 @@
     오언: "회복 잘했네, 오언. 네 후보가 폭풍을 견뎠어. 폭풍은 계절마다 오는 거지. — V."
 
 120. SOFIA: Then we'd better start checking the forecast.
-    소피아: 그럼 이제부터 일기예보부터 확인해야겠네요.
+    소피아: 그럼 이제 일기예보부터 확인해야겠네요.
 
 ---
 

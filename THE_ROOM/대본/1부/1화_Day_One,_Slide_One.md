@@ -109,7 +109,7 @@
     퍼트리샤: Halbrook's에 오신 걸 환영해요. 증조할아버지께서 1921년에 이 문을 여셨고, 105년 동안 단 한 번도 늦게 연 적이 없어요. 커피는 안쪽에 있으니 드시고 싶으면 드세요.
 
 032. OWEN: Thank you for having us. In your own words, what keeps you up at night?
-    오언: 불러 주셔서 감사합니다. 대표님 말씀으로 직접, 밤잠을 설치게 하는 게 뭔가요?
+    오언: 불러 주셔서 감사합니다. 대표님께서 직접 말씀해 주시죠. 밤잠을 설치게 하는 고민이 뭔가요?
 
 033. PATRICIA: Eighteen percent. We lost eighteen percent of our sales in twelve months, and every expert I've asked gives me a different reason.
     퍼트리샤: 18퍼센트요. 열두 달 만에 매출의 18%가 날아갔는데, 물어보는 전문가마다 이유가 다 달라요.
@@ -250,7 +250,7 @@
     오언: 매출이 왜 떨어졌는지 알아보는 중이에요. 베브 씨라면 아실 것 같아서요.
 
 079. BEV: Honey, nobody upstairs ever asks us. Thirty years I've been here, and you're the first people with a badge who came down here to listen instead of to count.
-    베브: 이봐요, 위층에선 아무도 우리한테 안 물어봐요. 내가 여기서 30년인데, 세러 온 게 아니라 들으러 내려온 사원증 단 사람은 당신들이 처음이에요.
+    베브: 아이고, 위층에선 아무도 우리한테 안 물어봐요. 내가 여기서 30년인데, 세러 온 게 아니라 들으러 내려온 사원증 단 사람은 당신들이 처음이에요.
 
 080. SOFIA: What's the worst part of your day?
     소피아: 하루 중에 제일 힘든 게 뭐예요?
@@ -267,8 +267,8 @@
 084. GRACE: So the system shows inventory that isn't physically in the stockroom.
     그레이스: 그러니까 시스템에는 창고에 실제로 없는 재고가 잡혀 있는 거네요.
 
-085. BEV: It's somewhere. Just not where I can sell it. Ask Reggie downstairs.
-    베브: 어딘가엔 있죠. 내가 팔 수 있는 데에 없을 뿐이지. 아래층 레지한테 물어봐요.
+085. BEV: It's somewhere. Just not where I can sell it. Go ask Reggie downstairs about the mountain.
+    베브: 어딘가엔 있죠. 내가 팔 수 있는 데에 없을 뿐이지. 아래층 레지한테 그 산 얘기 좀 물어봐요.
 
 086. OWEN: The mountain?
     오언: 산이요?
@@ -304,7 +304,7 @@
     오언: 빅토리아가 오늘 아침에 그 한 장을 읽고 딱 한 단어를 말했어. "괜찮네." 소피아 말로는 올해 누구한테 한 말 중에 제일 다정한 말이래.
 
 097. JAMAL: One page. Cutting forty-three slides to one physically hurt me.
-    자말: 한 장. 마흔세 장을 한 장으로 줄이는 거, 육체적으로 아팠어요.
+    자말: 한 장. 마흔세 장을 한 장으로 줄이는 거, 진짜 몸이 다 아팠어요.
 
 098. GRACE: It's a good page. I only used the red pen twice, which for me is basically a standing ovation.
     그레이스: 좋은 한 장이에요. 빨간 펜을 두 번밖에 안 썼어요. 저한테 그건 거의 기립 박수예요.
@@ -318,7 +318,7 @@
 101. SOFIA: She's here. And she brought Bev?
     소피아: 오셨어요. 근데 베브 씨도 데려오셨네요?
 
-102. PATRICIA: Bev told me you spent two hours in her stockroom. So, Mr. Brandt. One page?
+102. PATRICIA: Bev told me you spent two hours in the stockroom. So, Mr. Brandt. One page?
     퍼트리샤: 베브가 그러는데 여러분이 창고에서 두 시간을 보냈다더군요. 자, 브랜트 씨. 한 장인가요?
 
 103. OWEN: One page. We'd planned the screen, but—
@@ -349,7 +349,7 @@
     오언: 앞으로 90일 안에 하실 일은 세 가지입니다. 임시 인력을 써서 3주 안에 밀린 반품을 정리하실 것. 태그를 달고 진열하기 전까지는 반품이 재고로 잡히지 않게 시스템을 바꾸실 것. 그리고 월요일 회의에 매장 직원 한 명을 넣으실 것. 이걸 가장 먼저 본 사람들이 바로 아무도 묻지 않은 사람들이었으니까요.
 
 112. BEV: I told you, Patricia. Three managers ago.
-    베브: 내가 말했잖아요, 퍼트리샤. 매니저 세 명 전부터.
+    베브: 내가 말했잖아요, 퍼트리샤. 매니저가 세 번 바뀌기 전에.
 
 113. PATRICIA: You did. And I wasn't listening. Bev, will you join Monday's meeting?
     퍼트리샤: 그랬죠. 그리고 저는 듣지 않았고요. 베브, 월요일 회의에 들어와 줄래요?

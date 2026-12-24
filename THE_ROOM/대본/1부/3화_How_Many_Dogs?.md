@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 3화 · 서사 기능: 케이스 오브 더 위크, 자말의 첫 발표
-> - 배경: 첼시의 Good Boy Club 본점(2026년 10월 5일 월요일 아침) → 이스트빌리지 톰킨스 스퀘어 공원 애견 놀이터(7일 수요일 아침) → W&C 엘리베이터와 Good Boy Club 회의실(14일 수요일 오후). 맑고 쌀쌀한 10월.
+> - 배경: 첼시의 Good Boy Club 본점(2026년 10월 5일 월요일 아침) → 이스트빌리지 톰킨스 스퀘어 공원 애견 놀이터(7일 수요일 아침) → W&C 엘리베이터와 38층 회의실(14일 수요일 오후). 맑고 쌀쌀한 10월.
 > - 등장인물: Owen, Grace, Jamal, Sofia, Chloe Banks(Good Boy Club 창업자), Hector(애견 놀이터의 프렌치불도그 보호자, 단역), Noreen Vega(Good Boy Club 투자 주도 펀드 파트너, 단역)
 > - 난이도: B1–B2+ · 턴 수: 120
 > - 이번 화의 비즈니스 포인트: 시장 규모 추정(TAM), 하향식·상향식 페르미 추정, 교차 검증, 투자자 피치
@@ -16,7 +16,7 @@
 ## 대본
 
 001. CHLOE: Sorry about the noise! That's Waffles. He barks at anyone in a suit. Welcome to Good Boy Club.
-    클로이: 시끄러워서 죄송해요! 와플스이에요. 정장 입은 사람만 보면 짖어요. 굿 보이 클럽에 오신 걸 환영해요.
+    클로이: 시끄러워서 죄송해요! 와플스예요. 정장 입은 사람만 보면 짖어요. 굿 보이 클럽에 오신 걸 환영해요.
 
 002. JAMAL: To be fair, I'm not sure about the suit either.
     자말: 솔직히 저도 이 정장은 좀 자신 없어요.
@@ -130,7 +130,7 @@
     소피아: 그러니까. 완전 솔직하잖아. 실례합니다, 선생님? 강아지에 대해서 몇 가지 여쭤봐도 될까요?
 
 039. HECTOR: About Meatball? Sure. He's a French bulldog, he's four, and he's a better listener than my ex.
-    헥터: 미트볼이요? 그럼요. 프렌치불도그고, 네 살이고, 제 전 여자 친구보다 말을 잘 들어 줘요.
+    헥터: 미트볼이요? 그럼요. 프렌치불도그고, 네 살이고, 제 전 애인보다 말을 잘 들어 줘요.
 
 040. SOFIA: Does Meatball go to daycare?
     소피아: 미트볼은 데이케어에 다니나요?
@@ -201,7 +201,7 @@
 062. JAMAL: More than ten times smaller. Is that bad? That feels bad.
     자말: 열 배 넘게 작아요. 그거 나쁜 거예요? 나쁜 느낌인데요.
 
-063. GRACE: It's one estimate. A top-down estimate starts from the whole population and narrows it down, so every assumption you make can push it off. Now do it the other way.
+063. GRACE: It's one estimate. A top-down estimate starts from the whole population and narrows it down, so every assumption you make can throw it off. Now do it the other way.
     그레이스: 추정 하나일 뿐이에요. 하향식은 전체 인구에서 출발해서 좁혀 가는 거라 가정 하나하나가 숫자를 틀어지게 할 수 있어요. 이제 반대 방향으로 해 봐요.
 
 064. JAMAL: Bottom-up. Start from the businesses instead of the dogs. How many daycares are there in the city?
@@ -253,7 +253,7 @@
     자말: 숫자 세 개. 전체 4억. 프리미엄 9천만. 성장률 20%.
 
 080. GRACE: Good. And when Noreen asks you something you can't answer, and she will, what do you say?
-    그레이스: 좋아요. 그리고 노린이 자말이 답 못 하는 걸 물어보면, 분명히 물어볼 텐데, 뭐라고 할 거예요?
+    그레이스: 좋아요. 그리고 노린이 답할 수 없는 질문을 하면, 분명히 할 텐데, 뭐라고 할 거예요?
 
 081. JAMAL: Um. "Great question"?
     자말: 음. "좋은 질문이네요"?
@@ -352,7 +352,7 @@
     클로이: 감사합니다. 진심으로요. 숫자 꼭 보내 드릴게요.
 
 113. NOREEN: Not you. Him. Jamal, right? Nice recovery.
-    노린: 당신 말고요. 저분이요. 자말 맞죠? 잘 회복했어요.
+    노린: 당신 말고요. 저분이요. 자말 맞죠? 위기 대처 잘했어요.
 
 114. JAMAL: Thank you. I think I sweated through my shirt.
     자말: 감사합니다. 셔츠가 땀에 다 젖은 것 같아요.

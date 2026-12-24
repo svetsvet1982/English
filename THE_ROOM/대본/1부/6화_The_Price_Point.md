@@ -39,8 +39,8 @@
 008. SOFIA: Have you asked the members how they'd feel about it?
     소피아: 회원들한테 어떻게 생각하는지 물어보셨어요?
 
-009. DREW: Members always say no. Then they pay. Who quits a gym over thirty dollars?
-    드루: 회원들은 늘 반대해요. 그러고 나선 내죠. 30달러 때문에 헬스장 끊는 사람이 어디 있어요?
+009. DREW: Members always say no. Then they pay. Who quits a gym over sixty-five bucks?
+    드루: 회원들은 늘 반대해요. 그러고 나선 내죠. 65달러 때문에 헬스장 끊는 사람이 어디 있어요?
 
 010. JAMAL: My uncle. Twice.
     자말: 우리 삼촌이요. 두 번이요.
@@ -243,7 +243,7 @@
 076. OWEN: He is. At peak times, he's leaving money on the table. People would pay more, and there's a waitlist proving it. At off-peak times, he's charging too much, and there are empty bikes proving that.
     오언: 맞아. 피크 시간엔 받을 수 있는 돈을 안 받고 있는 거야. 사람들이 더 낼 의향이 있고, 대기자 명단이 그걸 증명하지. 오프피크엔 너무 비싸게 받고 있고, 빈 자전거들이 그걸 증명하고.
 
-077. JAMAL: Leaving money on the table. Like a tip you forgot to take back?
+077. JAMAL: Leaving money on the table. Like change you forgot to pick up?
     자말: 테이블에 돈을 두고 온다. 깜빡하고 안 챙긴 거스름돈처럼요?
 
 078. SOFIA: More like money someone was ready to hand you, and you said, "No, thanks."
@@ -297,8 +297,8 @@
 094. JAMAL: Price point means the specific price you pick, right? Like, the exact number on the tag?
     자말: 가격대라는 게 고르는 특정 가격이죠? 가격표에 붙은 정확한 숫자요?
 
-095. GRACE: Right. And small differences matter. Three thirty-five feels very different from three fifty, even though it's fifteen dollars.
-    그레이스: 맞아요. 그리고 작은 차이가 중요해요. 335랑 350은 15달러 차이인데도 느낌이 아주 달라요.
+095. GRACE: Right. And small differences matter. Three thirty-five feels very different from three fifty, even though it's only fifteen dollars.
+    그레이스: 맞아요. 그리고 작은 차이가 중요해요. 335랑 350은 겨우 15달러 차이인데도 느낌이 아주 달라요.
 
 096. DREW: And one ninety-five? I'm lowering prices for half my members? My board will kill me.
     드루: 그리고 195달러요? 회원 절반한테 가격을 내린다고요? 이사회가 절 죽일 거예요.
@@ -337,7 +337,7 @@
     자말: 하나만 여쭤봐도 돼요? 저 계속 타도 돼요? 오프피크로요? 195달러에?
 
 108. DREW: You work in Midtown until midnight. Your only off-peak is three a.m.
-    드루: 미드타운에서 자정까지 일하잖아요. 당신의 오프피크는 새벽 3시뿐이에요.
+    드루: 미드타운에서 자정까지 일하잖아요. 자말 씨 오프피크는 새벽 3시뿐이에요.
 
 109. VICTORIA: Drew called me. He said, and I'm quoting, "They made me look like a genius."
     빅토리아: 드루가 전화했어. 그대로 옮기자면, "저 사람들이 날 천재처럼 보이게 해 줬어."래.
@@ -345,8 +345,8 @@
 110. OWEN: He didn't get twenty-five percent across the board.
     오언: 일괄 25%는 못 받으셨어요.
 
-111. VICTORIA: He got something better. He got a reason to say yes to his board, and a story to tell them. He doesn't even remember the twenty-five percent anymore.
-    빅토리아: 더 좋은 걸 받았지. 이사회에 그렇다고 할 이유랑, 들려줄 스토리를. 이제 25%는 기억도 못 해.
+111. VICTORIA: He got something better. He got a reason for his board to say yes, and a story to tell them. He doesn't even remember the twenty-five percent anymore.
+    빅토리아: 더 좋은 걸 받았지. 이사회가 승인할 이유랑, 들려줄 스토리를. 이제 25%는 기억도 못 해.
 
 112. OWEN: I was worried you'd be upset. You told me to write what the client wanted.
     오언: 화내실까 봐 걱정했어요. 고객이 원하는 대로 쓰라고 하셨잖아요.

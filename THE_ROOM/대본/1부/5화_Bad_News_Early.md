@@ -178,7 +178,7 @@
     폴: 이 소식을 아버지께 전해 달라는 거예요. 제 말은 안 들으실 거예요. 아버지한테 전 아직 1987년에 리코타 한 판을 엎은 꼬마거든요. 근데 컨설턴트, 전문가, 스프레드시트 든 사람들 말이라면 혹시 모르죠.
 
 055. SOFIA: Can I be honest? If we walk in there with a spreadsheet and tell him his life's work is losing money, he's going to throw us out, and he'd be right to.
-    소피아: 솔직하게 말해도 돼요? 저희가 스프레드시트 들고 들어가서 평생 하신 일이 손해라고 말씀드리면, 저희를 쫓아내실 거예요. 그래도 할 말 없고요.
+    소피아: 솔직하게 말해도 돼요? 저희가 스프레드시트 들고 들어가서 평생 하신 일이 손해라고 말씀드리면, 저희를 쫓아내실 거예요. 그러셔도 당연하고요.
 
 056. OWEN: Sofia's right. The elephant in the room is that your father thinks the mozzarella is him.
     오언: 소피아 말이 맞아요. 방 안의 코끼리는, 아버님이 모차렐라를 곧 자기 자신이라고 생각하신다는 거예요.
@@ -193,7 +193,7 @@
     폴: 단둘이요? 산 채로 잡아먹으실 텐데요.
 
 060. GRACE: You were quiet on the way out. Quieter than usual, which is saying something.
-    그레이스: 나오는 길에 조용하던데요. 평소보다 더요. 그건 꽤 대단한 거고요.
+    그레이스: 나오는 길에 조용하던데요. 평소보다 더요. 원래 조용한 사람이 그 정도면 말 다 했죠.
 
 061. OWEN: Sorry. This one's close to home.
     오언: 미안. 이번 건 남 일 같지가 않아서.
@@ -217,7 +217,7 @@
     오언: 그거야. 그걸 주시면서 그러셨어. "네가 언제 끝낼지 남이 정하게 두지 마라."
 
 068. GRACE: And you think Carmine is about to have somebody else decide.
-    그레이스: 그리고 카마인 씨는 지금 남이 그걸 정하게 될 판이라고 생각하는 거고요.
+    그레이스: 그리고 이번엔 카마인 씨 일을 남이 정하게 될 판이라고 보는 거고요.
 
 069. OWEN: I think the numbers are right, and I think how we say it matters as much as what we say. Nobody asked my father anything. They just put a notice on the gate.
     오언: 숫자는 맞다고 생각해. 그리고 무슨 말을 하느냐만큼 어떻게 말하느냐도 중요하다고 생각하고. 우리 아버지한텐 아무도 아무것도 안 물어봤어. 그냥 정문에 공고문 한 장 붙였지.
@@ -256,10 +256,10 @@
     오언: 눈치오 페란테 아세요? 187번가 페란테 라티치니요.
 
 081. CARMINE: Nunzio? Of course. He worked for me eleven years. Good hands. Too much salt.
-    카마인: 눈치오? 당연하지. 나한테서 11년 일했어. 손은 좋아. 소금을 너무 쳐서 그렇지.
+    카마인: 눈치오? 당연하지. 내 밑에서 11년 일했어. 손은 좋아. 소금을 너무 쳐서 그렇지.
 
 082. OWEN: Grace called him on Wednesday. He makes mozzarella every morning anyway, for his own shop. He'd make yours too, with your recipe, under the Esposito name, and deliver it to the restaurants. He'd pay you a license fee, six percent of every sale.
-    오언: 그레이스가 수요일에 그분한테 전화했어요. 어차피 자기 가게용으로 매일 아침 모차렐라를 만드신대요. 에스포지토 이름을 달고, 카마인 씨 레시피로 카마인 씨 것도 만들어서 식당들에 배달하시겠답니다. 대신 라이선스 비용으로 매출의 6%를 내시고요.
+    오언: 그레이스가 수요일에 그분한테 전화했어요. 어차피 자기 가게용으로 매일 아침 모차렐라를 만드신대요. 에스포지토 이름을 달고, 카마인 씨 레시피로 카마인 씨 것도 만들어서 식당들에 배달하시겠답니다. 대신 매출의 6%를 라이선스 비용으로 카마인 씨께 드리고요.
 
 083. CARMINE: A license. So somebody else makes my cheese and puts my name on it.
     카마인: 라이선스라. 그러니까 남이 내 치즈를 만들고 내 이름을 붙인다는 거군.
@@ -283,7 +283,7 @@
     카마인: 안됐군. 끔찍한 일이야.
 
 090. OWEN: What I'm trying to say is that you're in a position he never had. Nobody is closing anything. You get to decide how your work goes on, while you're still here to decide it. Most people don't get that.
-    오언: 제가 말씀드리고 싶은 건, 카마인 씨는 아버지가 한 번도 가져 보지 못한 위치에 계시다는 겁니다. 아무도 뭘 닫지 않아요. 아직 결정하실 수 있을 때, 카마인 씨 일이 어떻게 이어질지 직접 정하실 수 있어요. 대부분의 사람은 그런 기회가 없습니다.
+    오언: 제가 말씀드리고 싶은 건, 카마인 씨는 저희 아버지가 한 번도 서 보지 못한 입장에 계시다는 겁니다. 아무도 뭘 닫지 않아요. 아직 결정하실 수 있을 때, 카마인 씨 일이 어떻게 이어질지 직접 정하실 수 있어요. 대부분의 사람은 그런 기회가 없습니다.
 
 091. CARMINE: And the vats? I paid three hundred and fifty thousand dollars for those vats.
     카마인: 그 통들은? 그 통에 35만 달러를 냈어.
@@ -313,7 +313,7 @@
     카마인: 뺏으러 왔다가 이제 돌려주겠다는 거야?
 
 100. OWEN: I came here to meet you halfway. You keep what matters, and the business keeps going.
-    오언: 중간에서 만나 뵈러 왔습니다. 중요한 건 지키시고, 사업은 계속 굴러가고요.
+    오언: 서로 한발씩 양보할 길을 찾으러 왔습니다. 중요한 건 지키시고, 사업은 계속 굴러가고요.
 
 101. CARMINE: Hm. Nunzio uses too much salt.
     카마인: 흠. 눈치오는 소금을 너무 많이 써.
@@ -325,7 +325,7 @@
     카마인: 자네가 멍청한 젊은이는 아니군. 그건 인정하지.
 
 104. OWEN: Thank you. I'll take it.
-    오언: 감사합니다. 그 말 받겠습니다.
+    오언: 감사합니다. 칭찬으로 받겠습니다.
 
 105. CARMINE: I'm not saying yes. At eighty-one, I don't say yes the same day. Let me sleep on it.
     카마인: 그러겠다는 건 아니야. 여든하나쯤 되면 당일엔 그러자고 안 해. 하룻밤 자며 생각해 보지.
@@ -352,7 +352,7 @@
     카마인: 조건이 두 개야. 첫째, 눈치오가 만드는 걸 세 번 보겠어. 하나라도 짜면 없던 일이야.
 
 113. OWEN: That's fair. And the second?
-    오언: 공정하네요. 두 번째는요?
+    오언: 그럴 만하네요. 두 번째는요?
 
 114. CARMINE: Second, you tell Paul he was right. I can't say it. My mouth won't do it. But he should hear it from somebody before I change my mind.
     카마인: 둘째, 폴한테 걔가 옳았다고 자네가 전해 줘. 난 못 해. 입이 안 떨어져. 그래도 내 마음 바뀌기 전에 누구한테서든 그 말을 들어야 해.

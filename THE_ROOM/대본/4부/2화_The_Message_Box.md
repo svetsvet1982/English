@@ -19,7 +19,7 @@
     소피아: 자, 화이트보드 깨끗하고, 마커도 진짜 나오고, 네 칸 다 채우기 전엔 아무도 이 방 못 나가요.
 
 002. JAMAL: Four boxes of what? I came in for coffee.
-    자말: 뭘 네 칸이요? 전 커피 마시러 온 건데.
+    자말: 무슨 네 칸이요? 전 커피 마시러 온 건데.
 
 003. OWEN: It's called a message box. Before a campaign says a single word in public, it fills out these four squares, so everybody knows what the fight is actually about.
     오언: 메시지 박스라는 거야. 캠프가 공개적으로 한마디라도 하기 전에 이 네 칸을 채워. 그래야 이 싸움이 진짜 뭘 두고 하는 건지 모두가 알게 되거든.
@@ -105,7 +105,7 @@
 030. OWEN: Let's try the top right box, then. What do we say about Halloran?
     오언: 그럼 오른쪽 위 칸을 해 보자. 우리는 할로런에 대해 뭐라고 하지?
 
-031. GRACE: That depends on what's true. He was deputy mayor when the city signed the ferry operations contract, the same contract that Atlas Marine turned into two hundred and fourteen change orders.
+031. GRACE: That depends on what's true. He was deputy mayor when the city signed the ferry operations contract, the same contract that Atlas Marine turned into two hundred fourteen change orders.
     그레이스: 그건 뭐가 사실이냐에 달렸죠. 시가 페리 운영 계약에 서명했을 때 그가 부시장이었어요. 애틀러스 마린이 변경 계약 214건으로 불려 놓은 바로 그 계약이요.
 
 032. JAMAL: Oh. Oh, that's good. That's really good.
@@ -151,7 +151,7 @@
     그레이스: 시도는 해 보겠죠.
 
 046. KATE: Is everyone ready? I've timed it at seven minutes, which I think is respectful of people standing in the cold.
-    케이트: 다들 준비됐나요? 재 보니 7분이던데, 추운 데 서 있는 분들에게 예의를 지키는 길이라고 생각해요.
+    케이트: 다들 준비됐나요? 재 보니 7분이던데, 추운 데 서 계실 분들에 대한 예의라고 생각해요.
 
 047. JAMAL: Sorry, the copies didn't happen. The copier printed one page and then made a noise like a goose.
     자말: 죄송해요, 복사 못 했어요. 복사기가 한 장 뽑더니 거위 같은 소리를 냈어요.
@@ -223,7 +223,7 @@
     오언: 그럼 다르게 해 보죠. 예산은 잠깐 잊으세요. 왜 수학 교사가 되셨어요?
 
 070. KATE: Because math was the only subject where nobody could tell me I was wrong when I was right.
-    케이트: 수학은 내가 맞았을 때 아무도 나한테 틀렸다고 할 수 없는 유일한 과목이었으니까요.
+    케이트: 수학은 제가 맞았을 때 아무도 저한테 틀렸다고 할 수 없는 유일한 과목이었으니까요.
 
 071. SOFIA: Okay. Wait. Say that again, slower.
     소피아: 잠깐. 그거 다시, 천천히 말해 봐요.
@@ -361,7 +361,7 @@
     오언: 이제부터 모든 연설, 모든 전단지, 모든 인터뷰는 그 세 단어로 돌아와요. 지겨워도 메시지에서 벗어나지 말자고요.
 
 116. JAMAL: "Check the Math." I can put that on a hat. People love hats.
-    자말: "Check the Math." 모자에 넣을 수 있겠다. 사람들은 모자 좋아해요.
+    자말: "Check the Math." 모자에 새겨도 되겠네요. 사람들은 모자 좋아해요.
 
 117. DARNELL: Here's the check, folks. Pie's on the house for my old teacher.
     대널: 계산서 여기요. 옛 선생님 몫 파이는 서비스예요.

@@ -109,7 +109,7 @@
     토미: 그러니까 지금 계약해야 한다는 거예요. 괜찮은 유통업체들이 다른 크래프트 브랜드로 꽉 차기 전에.
 
 032. OWEN: Or it's exactly why we need to be careful before signing anything. Give us a week. We'll come back with numbers, and then you two can argue about something real.
-    오언: 아니면 그러니까 뭐든 서명하기 전에 조심해야 하는 거죠. 일주일만 주세요. 숫자를 들고 오겠습니다. 그다음에 두 분이 진짜 근거를 놓고 싸우시면 돼요.
+    오언: 아니면 바로 그래서 뭐든 서명하기 전에 신중해야 하는 거고요. 일주일만 주세요. 숫자를 들고 오겠습니다. 그다음에 두 분이 진짜 근거를 놓고 싸우시면 돼요.
 
 033. TOMMY: We don't argue. We discuss loudly.
     토미: 저희 안 싸워요. 크게 토론할 뿐이지.
@@ -139,7 +139,7 @@
     오언: 맨 위에 질문을 쓰는 거야. "고와너스는 맥주를 망치지 않고 3년 안에 매출을 세 배로 늘릴 수 있는가?" 그다음 그걸 더 작은 질문들로 쪼개고, 그걸 또 더 작게 쪼개. 데이터로 실제로 답할 수 있는 질문이 나올 때까지.
 
 042. JAMAL: So it's like a family tree, but for a problem.
-    자말: 그러니까 문제를 위한 족보 같은 거네요.
+    자말: 그러니까 문제의 가계도 같은 거네요.
 
 043. OWEN: Exactly. That's why we call it an issue tree. First branch: is there enough demand? Second: can we physically get the beer there? Third: can we make money doing it?
     오언: 바로 그거야. 그래서 이슈 트리라고 불러. 첫 번째 가지, 수요가 충분한가? 두 번째, 맥주를 물리적으로 거기까지 보낼 수 있나? 세 번째, 그렇게 해서 돈을 벌 수 있나?
@@ -175,7 +175,7 @@
     자말: 그럼 이제 모든 주, 모든 유통업체, 모든 바를 조사해요? 금요일까지 50개 주 전부 모델로 만들 수 있어요.
 
 054. GRACE: Please don't. That's how you boil the ocean.
-    그레이스: 제발 하지 마요. 그게 바다를 끓이는 방법이에요.
+    그레이스: 제발 하지 마요. 그게 바로 바다를 끓이는 거예요.
 
 055. JAMAL: Boil the ocean?
     자말: 바다를 끓인다고요?
@@ -316,7 +316,7 @@
     레이: 난 턴파이크 고속도로가 싫은 거야. 도시는 괜찮아.
 
 101. TOMMY: Look, I hear the numbers. I do. But this feels like the moment where I find out my partner never wanted to grow, and the consultants agreed with him.
-    토미: 이봐요, 숫자는 알아들었어요. 진짜로요. 근데 이게 꼭, 내 파트너는 처음부터 성장할 생각이 없었고 컨설턴트들도 걔 편을 들었다는 걸 알게 되는 순간 같아요.
+    토미: 저기요, 숫자는 알아들었어요. 진짜로요. 근데 이게 꼭, 내 파트너는 처음부터 성장할 생각이 없었고 컨설턴트들도 걔 편을 들었다는 걸 알게 되는 순간 같아요.
 
 102. RAY: That's not fair, Tommy.
     레이: 그건 너무하잖아, 토미.

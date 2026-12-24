@@ -58,7 +58,7 @@
     자말: 자원봉사자 여섯, 직원 넷, 그리고 후보 한 명이요. 엄밀히 말하면 아직 후보는 아니지만요.
 
 015. DELROY: Hold on. What do you mean she's not a candidate? It says "Osei for New York" on the window in letters as big as my head.
-    델로이: 잠깐. 후보가 아니라니 그게 무슨 소리야? 창문에 "Osei for New York"이라고 내 머리통만 한 글씨로 써 있는데.
+    델로이: 잠깐. 후보가 아니라니 그게 무슨 소리야? 창문에 "Osei for New York"이라고 내 머리통만 한 글씨로 쓰여 있는데.
 
 016. OWEN: Good question. Right now she has an exploratory committee, which means she can legally raise money and test the waters, but she hasn't officially announced that she's running.
     오언: 좋은 질문이에요. 지금은 출마 준비위원회 단계예요. 합법적으로 돈을 모으고 분위기를 살펴볼 수는 있지만, 출마한다고 공식 선언은 아직 안 한 거죠.
@@ -175,7 +175,7 @@
     자말: 리처드 할로런은 인지도 61퍼센트예요. 당연하죠. 6년 동안 부시장이었고, 폭설 기자회견마다 그 얼굴이 나왔으니까요.
 
 054. JAMAL: Tomás Ibarra is at thirty-eight, and almost all of that comes from people under forty who watch his videos, which, I'll be honest, are pretty funny.
-    자말: 토마스 이바라는 38이고요, 거의 다 그 사람 영상을 보는 마흔 이하예요. 솔직히 말하면 영상이 꽤 웃기긴 해요.
+    자말: 토마스 이바라는 38이고요, 거의 다 그 사람 영상을 보는 마흔 살 아래 사람들이에요. 솔직히 말하면 영상이 꽤 웃기긴 해요.
 
 055. SOFIA: The one where he rates bodega cats got four million views.
     소피아: 보데가 고양이 점수 매기는 영상은 조회수 400만이었어요.
@@ -187,7 +187,7 @@
     소피아: 저희도 알아요.
 
 058. OWEN: Okay, here's the part I actually care about. Jamal, show her the favorables.
-    오언: 자, 내가 진짜 신경 쓰는 건 이 부분이에요. 자말, 호감도 보여 드려.
+    오언: 자, 제가 진짜 신경 쓰는 건 이 부분이에요. 자말, 호감도 보여 드려.
 
 059. JAMAL: So "favorables" means, out of the people who know you, how many like you. For you, Ms. Osei, it's sixty-four percent favorable and only eleven percent unfavorable.
     자말: "호감도"는 의원님을 아는 사람 중에 몇 명이 좋아하느냐예요. 의원님은 호감 64퍼센트에 비호감은 11퍼센트밖에 안 돼요.
@@ -216,8 +216,8 @@
 067. YOLANDA: The final round. That's the ranked-choice thing where you vote for five people?
     욜란다: 마지막 라운드. 그게 다섯 명 찍는 순위선택투표 얘기지?
 
-068. JAMAL: Up to five, in order. If nobody gets more than half, the last-place candidate is dropped, and their voters' ballots go to their next choice, until somebody crosses fifty percent.
-    자말: 최대 다섯 명, 순서대로요. 아무도 과반이 안 되면 꼴찌 후보를 빼고, 그 후보를 찍은 표는 다음 순위로 넘어가요. 누군가 50퍼센트를 넘을 때까지요.
+068. JAMAL: Up to five, in order. If nobody gets more than half, the last-place candidate is eliminated, and their voters' ballots go to their next choice, until somebody crosses fifty percent.
+    자말: 최대 다섯 명, 순서대로요. 아무도 과반이 안 되면 꼴찌 후보가 탈락하고, 그 후보를 찍은 표는 다음 순위로 넘어가요. 누군가 50퍼센트를 넘을 때까지요.
 
 069. KATE: So a voter's second choice can matter as much as their first.
     케이트: 그러니까 유권자의 2순위가 1순위만큼 중요할 수도 있겠네요.
@@ -241,7 +241,7 @@
     케이트: 쓴 게 아닙니다. 저 자신에게 투자한 거죠. 둘은 다릅니다, 그레이스.
 
 076. GRACE: There's a difference in a classroom. On a balance sheet, it's the same line.
-    그레이스: 교실에서는 다르죠. 재무제표에서는 같은 줄이에요.
+    그레이스: 교실에서는 다르죠. 재무제표에서는 같은 항목이에요.
 
 077. SOFIA: So we're the underdog. Which is honestly a great story, because New York loves an underdog almost as much as it loves complaining.
     소피아: 그러니까 우리가 약자인 거네요. 솔직히 그건 좋은 스토리예요. 뉴욕은 불평하는 것만큼이나 약자를 좋아하거든요.
@@ -255,8 +255,8 @@
 080. KATE: Come to the house at seven. Kwame is cooking, and he gets offended if people leave hungry.
     케이트: 일곱 시에 집으로 오세요. 콰메가 요리하는데, 손님이 배고픈 채로 가면 서운해하거든요.
 
-081. KWAME: Owen, you've had two plates already, so a third one is the polite thing to do in this house.
-    콰메: 오언, 벌써 두 그릇 먹었으니까, 이 집에서는 세 그릇째가 예의예요.
+081. KWAME: Owen, you've had two plates already, so in this house, a third is just good manners.
+    콰메: 오언, 벌써 두 그릇 먹었으니까, 이 집에선 세 그릇째가 예의예요.
 
 082. OWEN: Then I'm going to be very polite. This is incredible, Kwame. What's in it?
     오언: 그럼 아주 예의 바르게 굴어야겠네요. 진짜 맛있어요, 콰메. 뭐가 들어간 거예요?

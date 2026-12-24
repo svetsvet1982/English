@@ -229,7 +229,7 @@
     그레이스: 엄마, 하나 물어봐도 돼? 왜 이렇게까지 해? 정치엔 관심도 없었잖아. 정치인들은 사진 찍으러만 플러싱에 온다고 늘 그랬으면서.
 
 072. MEI: They do. But you remember when I waited nine hours in the emergency room in Corona? And you went back there and fixed the clock?
-    메이: 맞아, 그래. 근데 내가 코로나 응급실에서 아홉 시간 기다렸던 거 기억나? 그리고 네가 거기 다시 가서 그 시간을 고쳤잖아.
+    메이: 맞아, 그래. 근데 내가 코로나 응급실에서 아홉 시간 기다렸던 거 기억나? 그리고 네가 거기 다시 가서 그 대기 시간을 고쳤잖아.
 
 073. GRACE: We didn't fix it alone. The nurses figured most of it out.
     그레이스: 우리 혼자 고친 거 아니야. 간호사들이 거의 다 알아냈어.

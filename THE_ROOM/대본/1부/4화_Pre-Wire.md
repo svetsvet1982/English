@@ -31,7 +31,7 @@
     자말: 알겠어요. 그러니까 이 방 사람들 전부네요.
 
 006. OWEN: Our recommendation is to close twelve of the forty branches over the next eighteen months. Together, they cost about fourteen million dollars a year to operate, and most of their customers already do the bulk of their banking on the app.
-    오언: 저희 권고는 앞으로 18개월에 걸쳐 40곳 중 12곳을 닫는 것입니다. 이 12곳의 운영비는 합쳐서 연간 약 1,400만 달러이고, 고객 대부분은 이미 은행 업무의 대부분을 앱으로 보고 있습니다.
+    오언: 저희 권고는 앞으로 18개월에 걸쳐 40곳 중 12곳을 닫는 것입니다. 이 12곳의 운영비는 합쳐서 연간 약 1,400만 달러이고, 고객 대부분은 이미 은행 업무를 주로 앱으로 처리하고 있습니다.
 
 007. GRACE: The twelve branches hold about one point one billion dollars in deposits. Based on industry benchmarks, we assume the bank keeps ninety percent of those deposits after closing, because customers move to a nearby branch or go fully digital.
     그레이스: 그 12개 지점의 예금은 약 11억 달러입니다. 업계 기준치를 토대로, 지점을 닫은 뒤에도 그 예금의 90%는 유지된다고 가정했습니다. 고객들이 근처 지점으로 옮기거나 완전히 디지털로 넘어가기 때문입니다.
@@ -79,7 +79,7 @@
     자말: "오프라인으로 가져간다"는 게 무슨 뜻이에요? 인터넷을 끊는다는 거예요?
 
 022. SOFIA: "Let's discuss it later, in a smaller group." Politely, it means this meeting's over.
-    소피아: "나중에 소수끼리 얘기하자"는 거야. 공손하게 이 회의는 끝났다는 뜻이고.
+    소피아: "나중에 소수끼리 얘기하자"는 거야. 공손하게 말해서, 이 회의는 끝났다는 뜻이야.
 
 023. DENNIS: Mr. Brandt. A word of advice. Next time, check your numbers against ours before you walk into my boardroom.
     데니스: 브랜트 씨. 조언 하나 하죠. 다음엔 내 이사회실에 들어오기 전에 당신네 숫자를 우리 숫자랑 맞춰 보고 와요.
@@ -94,7 +94,7 @@
     자말: 저기, 방금 완전 망한 거 맞죠? 제가 신입이긴 한데, 망한 느낌이었어요.
 
 027. GRACE: It was a disaster. And he wasn't wrong about the number, which is the worst part.
-    그레이스: 망했어요. 그리고 숫자에 대해서 그 사람 말이 틀리지 않았다는 게 제일 최악이에요.
+    그레이스: 망했어요. 그리고 숫자에 대해선 그 사람 말이 틀리지 않았다는 게 최악이에요.
 
 028. SOFIA: He wasn't wrong. But he wanted that fight. He had Bay Ridge ready.
     소피아: 틀리진 않았죠. 근데 그 사람은 그 싸움을 원했어요. 베이 리지를 준비해 왔잖아요.
@@ -175,7 +175,7 @@
     오언: 데니스는요?
 
 054. VICTORIA: Dennis isn't fighting your number. He's fighting Bay Ridge. I've known men like Dennis for thirty years. Someone blamed him for that closure, and he's been waiting seven years to be right about it.
-    빅토리아: 데니스는 네 숫자랑 싸우는 게 아니야. 베이 리지랑 싸우는 거지. 데니스 같은 사람들을 30년 동안 봐 왔어. 누군가 그 폐점을 그 사람 탓으로 돌렸고, 그는 7년 동안 자기가 옳았다는 걸 증명할 날만 기다려 온 거야.
+    빅토리아: 데니스는 네 숫자랑 싸우는 게 아니야. 베이 리지랑 싸우는 거지. 데니스 같은 사람들을 30년 동안 봐 왔어. 누군가 그 폐점을 그 사람 탓으로 돌렸고, 그 사람은 7년 동안 자기가 옳았다는 걸 증명할 날만 기다려 온 거야.
 
 055. OWEN: So I go to him first?
     오언: 그럼 그 사람을 제일 먼저 만나요?
@@ -187,7 +187,7 @@
     오언: 닷새에 다섯 번의 미팅.
 
 058. VICTORIA: Five meetings so the sixth takes twenty minutes. Get everyone on the same page first.
-    빅토리아: 여섯 번째 회의를 20분 만에 끝내려는 다섯 번의 미팅이야. 먼저 다들 같은 페이지에 있게 만들어.
+    빅토리아: 여섯 번째 회의를 20분 만에 끝내려는 다섯 번의 미팅이야. 먼저 모두의 생각을 맞춰 놔.
 
 059. OWEN: Thank you, Victoria. Really. I should have known this.
     오언: 감사합니다, 빅토리아. 진심으로요. 제가 알았어야 했는데.
@@ -196,10 +196,10 @@
     빅토리아: 이제 알잖아. 첫 프로젝트가 원래 그러라고 있는 거야. 가 봐.
 
 061. CATHERINE: Owen, thank you for coming by. I'll be honest, Tuesday was not my favorite meeting this year.
-    캐서린: 오언 씨, 들러 줘서 고마워요. 솔직히 말하면 화요일 회의는 올해 제가 좋아한 회의는 아니었어요.
+    캐서린: 오언 씨, 들러 줘서 고마워요. 솔직히 말하면 화요일 회의는 올해 그리 마음에 드는 회의는 아니었어요.
 
 062. OWEN: Mine either. I wanted to hear what a good outcome looks like for you.
-    오언: 저도요. 대표님께 좋은 결과가 어떤 모습인지 듣고 싶었습니다.
+    오언: 저도요. 대표님께서 생각하시는 좋은 결과가 뭔지 듣고 싶었습니다.
 
 063. CATHERINE: A good outcome is that we save money without ending up on the front page of the Daily News as the bank that abandoned the Bronx. And I want the committee to be unanimous. If it's a split vote, the board will reopen everything.
     캐서린: 좋은 결과는 돈을 아끼면서도 데일리 뉴스 1면에 브롱크스를 버린 은행으로 실리지 않는 거예요. 그리고 위원회가 만장일치였으면 해요. 표가 갈리면 이사회가 전부 다시 들여다볼 거예요.
@@ -217,7 +217,7 @@
     레이철: 진짜 계획이요. 우수한 사람들은 재교육하고, 모두에게 제대로 미리 알려 주는 거요.
 
 068. SOFIA: So that's what Bay Ridge taught everybody.
-    소피아: 그게 베이 리지가 다들한테 남긴 교훈이네요.
+    소피아: 그게 베이 리지가 모두에게 남긴 교훈이네요.
 
 069. RACHEL: Bay Ridge taught us what not to do. Dennis just won't admit he agrees with me.
     레이철: 베이 리지는 뭘 하지 말아야 하는지 가르쳐 줬죠. 데니스는 그냥 저랑 같은 생각이라는 걸 인정 안 할 뿐이고요.
@@ -271,7 +271,7 @@
     데니스: 그런 말을 할 줄은 몰랐는데.
 
 086. GRACE: We went through the Bay Ridge data your office sent. It's very good data, by the way. Seventy-one percent is correct. But in 2019, only thirty percent of those customers used mobile banking. Today, at the twelve branches, it's sixty-four percent.
-    그레이스: 사무실에서 보내 주신 베이 리지 데이터를 다 봤습니다. 그런데 정말 좋은 데이터더라고요. 71%가 맞아요. 하지만 2019년엔 그 고객들 중 모바일 뱅킹 이용자가 30%뿐이었어요. 지금 12개 지점에선 64%고요.
+    그레이스: 사무실에서 보내 주신 베이 리지 데이터를 다 봤습니다. 참고로, 정말 잘 정리된 데이터더라고요. 71%가 맞아요. 하지만 2019년엔 그 고객들 중 모바일 뱅킹 이용자가 30%뿐이었어요. 지금 12개 지점에선 64%고요.
 
 087. DENNIS: So you think the number goes up.
     데니스: 그러니까 숫자가 올라갈 거라고 보는군요.
@@ -283,7 +283,7 @@
     데니스: 당신네 숫자에 내 이름을 넣겠다고요.
 
 090. OWEN: I want to put your name on our number, because it's a better number thanks to you. Can I ask you something directly? What happened after Bay Ridge?
-    오언: 데니스 씨 덕분에 더 좋은 숫자가 됐으니까 넣고 싶은 겁니다. 직접적으로 하나 여쭤봐도 될까요? 베이 리지 이후에 무슨 일이 있었나요?
+    오언: 데니스 씨 덕분에 더 좋은 숫자가 됐으니까 넣고 싶은 겁니다. 단도직입적으로 하나 여쭤봐도 될까요? 베이 리지 이후에 무슨 일이 있었나요?
 
 091. DENNIS: The consultants who recommended it were gone in a month. I was the one who sat in front of the board and explained why we'd lost thirty percent of the deposits. Twice.
     데니스: 그걸 권고한 컨설턴트들은 한 달 만에 사라졌어요. 이사회 앞에 앉아서 왜 예금의 30%를 잃었는지 설명한 건 나였고요. 두 번이나.
@@ -373,7 +373,7 @@
     빅토리아: 만장일치? 좋아. 그 기분 기억해 둬, 오언. 회의는 박수일 뿐이야. 진짜 일은 복도에서 일어나.
 
 120. OWEN: The hallways. Got it. Thank you, Victoria. For everything.
-    오언: 복도. 알겠습니다. 감사합니다, 빅토리아. 전부 다요.
+    오언: 복도. 알겠습니다. 감사합니다, 빅토리아. 여러모로요.
 
 ---
 

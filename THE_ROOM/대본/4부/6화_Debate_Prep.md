@@ -25,7 +25,7 @@
     자말: 네. 죄송해요. 규칙은 화요일 토론이랑 똑같아요. 답변 60초, 반박 30초. 그리고 저한테 화재경보기 소리 나는 주방 타이머가 있어요.
 
 004. GRACE: Why are we doing this in the office instead of somewhere quieter?
-    그레이스: 왜 더 조용한 데 말고 사무실에서 해요?
+    그레이스: 왜 더 조용한 데 말고 사무실에서 해?
 
 005. OWEN: Because the real debate won't be quiet. That's the point of a mock debate. We recreate the real thing as closely as we can, including the parts that make you uncomfortable.
     오언: 진짜 토론은 조용하지 않을 테니까. 그게 모의 토론의 핵심이야. 불편한 부분까지 포함해서 실제 상황을 최대한 비슷하게 재현하는 거지.
@@ -85,7 +85,7 @@
     오언: 그건 징어가 아니라 슬로건이에요. 반격으로 쓰면 연습한 티가 나요. 의원님이 절대 그렇게 보이면 안 되는 게 카드 읽는 정치인이에요.
 
 024. KATE: Then what do I do when he says I've only read about blizzards?
-    케이트: 그럼 그 사람이 내가 폭설을 책으로만 봤다고 하면 어떻게 하죠?
+    케이트: 그럼 그 사람이 제가 폭설을 책으로만 봤다고 하면 어떻게 하죠?
 
 025. OWEN: You pivot. Three steps. You acknowledge the question, you build a short bridge, and you get back to your message. Don't argue on his ground. Move to yours.
     오언: 피벗하는 거예요. 세 단계. 질문을 인정하고, 짧게 다리를 놓고, 메시지로 돌아가요. 그 사람 땅에서 싸우지 말고, 의원님 땅으로 옮기세요.
@@ -114,8 +114,8 @@
 033. OWEN: Better. Now the dangerous part. You've memorized all of Grace's index cards, haven't you?
     오언: 나아졌어요. 이제 위험한 부분. 그레이스 인덱스카드 다 외우셨죠?
 
-034. KATE: All two hundred and six. Grace added six on Sunday.
-    케이트: 206장 전부요. 그레이스가 일요일에 여섯 장 더 줬어요.
+034. KATE: All two hundred and six. Grace added six this morning.
+    케이트: 206장 전부요. 그레이스가 오늘 아침에 여섯 장 더 줬어요.
 
 035. OWEN: Here's what scares me. You're the candidate of numbers, so if you get a single number wrong on Tuesday, Halloran will jump on it, because it's the only way to make your strength look like a weakness.
     오언: 제가 걱정하는 건 이거예요. 의원님은 숫자의 후보예요. 그러니까 화요일에 숫자 하나라도 틀리면 할로런이 덤벼들 거예요. 의원님의 강점을 약점처럼 보이게 만들 유일한 방법이니까요.
@@ -214,22 +214,22 @@
     그레이스: 매일 4호선 타시는데. 왜 2달러 90이라고 했지?
 
 067. KWAME: She has an unlimited monthly card. She hasn't looked at the price since 2024.
-    콰메: 무제한 월정액 카드를 쓰거든. 2024년 이후로 요금을 본 적이 없어.
+    콰메: 무제한 월정액 카드를 쓰거든요. 2024년 이후로 요금을 본 적이 없어요.
 
 068. WESLEY ODELL: Councilmember Osei, our next question is also for you. Your fare plan would cut the price in half for low-income riders. How would you pay for it?
     웨슬리 오델: 오세이 의원님, 다음 질문도 의원님께 드립니다. 의원님의 요금 계획은 저소득층 승객 요금을 절반으로 줄입니다. 재원은 어떻게 마련하시겠습니까?
 
 069. KATE: Before I answer that, I want to go back. I got that wrong. The fare is three fifteen, and it went up in January. I pay for a monthly card, so I stopped looking at the price per ride, and that's exactly the kind of thing that happens to people who stop checking. Let me show my work.
-    케이트: 답하기 전에 앞으로 돌아가고 싶습니다. 제가 틀렸습니다. 요금은 3달러 15센트이고, 1월에 올랐습니다. 저는 월정액 카드를 쓰다 보니 1회 요금을 확인하지 않게 됐는데, 그게 바로 확인을 멈춘 사람들한테 일어나는 일입니다. 제 풀이 과정을 보여 드리죠.
+    케이트: 답하기 전에 앞의 질문으로 돌아가겠습니다. 제가 틀렸습니다. 요금은 3달러 15센트이고, 1월에 올랐습니다. 저는 월정액 카드를 쓰다 보니 1회 요금을 확인하지 않게 됐는데, 그게 바로 확인을 멈춘 사람들한테 일어나는 일입니다. 제 풀이 과정을 보여 드리죠.
 
-070. KATE: The half-price program costs about two hundred ten million a year. The city spends more than that on contract change orders nobody independent reviews. I found two hundred fourteen on one ferry contract alone.
-    케이트: 반값 요금 제도에는 연간 약 2억 1천만 달러가 듭니다. 시는 아무도 독립적으로 검토하지 않는 계약 변경에 그보다 많은 돈을 씁니다. 저는 페리 계약 하나에서만 214건을 찾았습니다.
+070. KATE: The half-price program costs about two hundred ten million a year. The city spends more than that on contract change orders that no independent body reviews. I found two hundred fourteen on one ferry contract alone.
+    케이트: 반값 요금 제도에는 연간 약 2억 1천만 달러가 듭니다. 시는 어떤 독립 기관도 검토하지 않는 계약 변경에 그보다 많은 돈을 씁니다. 저는 페리 계약 하나에서만 214건을 찾았습니다.
 
 071. HALLORAN: Wesley, if I may. The Councilmember is trying to change the subject from her own mistake.
     할로런: 웨슬리, 잠시만요. 의원님은 자기 실수에서 화제를 돌리려 하고 있습니다.
 
 072. KATE: I'm not changing the subject, Mr. Halloran. I just told everyone I was wrong, which is something I never once heard you say about the ferry contract you approved in 2024.
-    케이트: 화제를 돌리는 게 아닙니다, 할로런 씨. 방금 모두에게 제가 틀렸다고 말했죠. 2024년에 당신이 승인한 페리 계약에 대해서는 당신이 단 한 번도 하지 않은 말입니다.
+    케이트: 화제를 돌리는 게 아닙니다, 할로런 씨. 방금 모두에게 제가 틀렸다고 말했죠. 2024년에 할로런 후보께서 승인한 페리 계약에 대해서는 단 한 번도 하지 않으신 말이죠.
 
 073. SOFIA: Oh. Oh, yes.
     소피아: 오. 오, 좋아.
@@ -244,10 +244,10 @@
     토마스: 전 두 분 다 놀려 먹을 준비를 하고 왔어요. 그런데 이번만큼은 의원님 말에 동의합니다. 전 서른셋인데, 정치인이 생방송에서 "제가 틀렸습니다"라고 하는 건 처음 들어요.
 
 077. OWEN: Ibarra just handed her the moment. Why would he do that?
-    오언: 이바라가 방금 그녀한테 순간을 넘겨줬어. 왜 그랬을까?
+    오언: 이바라가 방금 그녀한테 판을 깔아 줬어. 왜 그랬을까?
 
 078. GRACE: Because he's third in the polls, and he wants Halloran to lose more than he wants Kate to lose.
-    그레이스: 여론조사 3위니까요. 케이트가 지는 것보다 할로런이 지는 걸 더 원하는 거죠.
+    그레이스: 여론조사 3위니까. 케이트가 지는 것보다 할로런이 지는 걸 더 원하는 거지.
 
 079. OWEN: Write that down. We'll need it in June.
     오언: 그거 적어 둬. 6월에 필요할 거야.
@@ -291,7 +291,7 @@
 092. KWAME: She did well? Tell me she did well. You know these things. I only know concrete.
     콰메: 잘한 거죠? 잘했다고 말해 줘요. 당신들은 이런 거 알잖아요. 난 콘크리트밖에 몰라요.
 
-093. OWEN: She made a mistake on live television, and she turned it into the best moment of the night. That's not well. That's very, very well.
+093. OWEN: She made a mistake on live television, and she turned it into the best moment of the night. "Well" doesn't cover it. She did very, very well.
     오언: 생방송에서 실수를 하고, 그걸 오늘 밤 최고의 순간으로 바꿨어요. 잘한 정도가 아니에요. 아주, 아주 잘한 거죠.
 
 094. JAMAL: The "I got that wrong" clip just passed Halloran's. Three hundred thousand views in eleven minutes.

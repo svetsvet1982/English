@@ -42,8 +42,8 @@
 009. JAMAL: So if my grandma gives ten dollars, the city gives eighty?
     자말: 그러니까 우리 할머니가 10달러 내면 시가 80달러를 준다고요?
 
-010. GRACE: Exactly. Her ten dollars becomes ninety. But if a rich guy gives the maximum, which is twenty-one hundred, only his first two-fifty is matched, so he's worth less to us than ten grandmothers.
-    그레이스: 맞아요. 할머니의 10달러가 90달러가 되는 거죠. 근데 부자가 최대 한도인 2,100달러를 내면 첫 250달러만 매칭돼요. 그러니까 우리한테는 할머니 열 분보다 가치가 덜해요.
+010. GRACE: Exactly. Her ten dollars becomes ninety. But if a rich guy gives the maximum, which is twenty-one hundred, only his first two-fifty is matched, so in public money, he's worth the same as ten grandmothers giving twenty-five each.
+    그레이스: 맞아요. 할머니의 10달러가 90달러가 되는 거죠. 근데 부자가 최대 한도인 2,100달러를 내면 첫 250달러만 매칭돼요. 그러니까 공적 자금으로 치면 25달러씩 내는 할머니 열 분이랑 똑같아요.
 
 011. JAMAL: I'm telling her you said that.
     자말: 할머니한테 그 말 전할 거예요.
@@ -78,8 +78,8 @@
 021. NADINE: Ask her.
     네이딘: 부탁하시라고요.
 
-022. KATE: Mrs. Feeney, would you consider... supporting the campaign? Twenty-five dollars? Oh. Oh, that's wonderful. Thank you. Yes, I'll hold for the website.
-    케이트: 피니 여사님, 혹시... 캠프를 후원해 주실 수 있을까요? 25달러요? 아. 아, 정말 감사합니다. 네, 웹사이트 기다릴게요.
+022. KATE: Mrs. Feeney, would you consider... supporting the campaign? Twenty-five dollars? Oh. Oh, that's wonderful. Thank you. Yes, I'll hold while you pull up the website.
+    케이트: 피니 여사님, 혹시... 캠프를 후원해 주실 수 있을까요? 25달러요? 아. 아, 정말 감사합니다. 네, 웹사이트 여시는 동안 기다릴게요.
 
 023. JAMAL: She said yes?
     자말: 됐어요?
@@ -190,19 +190,19 @@
     프레스턴: 규칙은 압니다, 리우 씨. 그래서 수표는 제가 아니라 제 친구들이 쓰는 거죠.
 
 059. GRACE: And their companies, you said. Some of those companies are your subcontractors.
-    그레이스: 그리고 그분들 회사도요, 라고 하셨죠. 그 회사 중 몇 곳은 대표님 하청업체고요.
+    그레이스: 그분들 회사까지라고 하셨죠. 그 회사 중 몇 곳은 대표님 하청업체고요.
 
 060. PRESTON: You really are an auditor.
     프레스턴: 정말 감사인이시네요.
 
 061. KATE: Mr. Vail, may I tell you what I hear? Please correct me if I'm wrong, because I'd hate to be unfair to a man who served me three scallops.
-    케이트: 베일 씨, 제가 뭘 들었는지 말씀드려도 될까요? 틀렸다면 고쳐 주세요. 가리비 세 개를 대접해 주신 분께 불공평하고 싶지 않으니까요.
+    케이트: 베일 씨, 제가 뭘 들었는지 말씀드려도 될까요? 틀렸다면 고쳐 주세요. 가리비 세 개를 대접해 주신 분께 불공평하게 굴고 싶진 않으니까요.
 
 062. PRESTON: Please.
     프레스턴: 말씀하시죠.
 
 063. KATE: I hear a hundred and fifty thousand dollars, and right next to it, I hear a rezoning and a seat at the table. You haven't said that one depends on the other, but you've put them on the same plate.
-    케이트: 저는 15만 달러가 들리고, 바로 그 옆에 용도 변경과 테이블의 자리 하나가 들립니다. 하나가 다른 하나에 달려 있다고 말씀하진 않으셨지만, 같은 접시에 올려놓으셨죠.
+    케이트: 저는 15만 달러가 들리고, 바로 그 옆에 용도 변경과 테이블에 앉을 자리 하나가 들립니다. 하나가 다른 하나에 달려 있다고 말씀하진 않으셨지만, 같은 접시에 올려놓으셨죠.
 
 064. PRESTON: That's a very cynical reading.
     프레스턴: 아주 냉소적인 해석이군요.
@@ -214,7 +214,7 @@
     오언: 베일 씨, 제 업계에선 그런 대화를 부르는 이름이 있어요.
 
 067. PRESTON: Don't say it. I've never offered anyone a quid pro quo in my life, and I'm not starting with a math teacher.
-    프레스턴: 말하지 마세요. 평생 누구에게도 대가성 거래를 제안한 적 없고, 수학 선생님한테서 시작할 생각도 없어요.
+    프레스턴: 말하지 마세요. 평생 누구에게도 대가성 거래를 제안한 적 없고, 수학 선생님한테 처음으로 할 생각도 없어요.
 
 068. GRACE: Nobody said it, Mr. Vail. You did.
     그레이스: 아무도 그 말 안 했어요, 베일 씨. 대표님이 하셨죠.
@@ -268,7 +268,7 @@
     오언: 참고로, 지금까지 박차고 나온 저녁 중 최고였어요. 그래도 아직 배는 고프네요.
 
 085. KATE: So am I. Three scallops. Where do people like you eat at ten o'clock at night?
-    케이트: 저도요. 가리비 세 개라니. 당신 같은 사람들은 밤 열 시에 어디서 먹어요?
+    케이트: 저도요. 가리비 세 개라니. 오언 같은 사람들은 밤 열 시에 어디서 먹어요?
 
 086. HASSAN: My friend! You came back! And you brought the famous lady from the television.
     하산: 친구! 다시 왔구나! 텔레비전에 나오는 유명한 분도 모시고.
@@ -285,8 +285,8 @@
 090. KATE: Exactly what he's having, but not too hot. I have a radio interview at seven.
     케이트: 저도 똑같이요. 근데 너무 맵지 않게요. 일곱 시에 라디오 인터뷰가 있어서요.
 
-091. HASSAN: And your friend over there has waited an hour. He won't eat until you arrive.
-    하산: 그리고 저기 당신 친구가 한 시간째 기다려. 당신 올 때까지 안 먹겠대.
+091. HASSAN: And your friend over there has been waiting an hour. He won't eat until you arrive.
+    하산: 그리고 저기 자네 친구가 한 시간째 기다려. 자네 올 때까지 안 먹겠대.
 
 092. HAL: Took you long enough, son. I've been standing here so long, Hassan's started charging me rent.
     할: 오래도 걸렸다, 이 사람아. 여기 하도 오래 서 있어서 하산이 자릿세 받기 시작했어.

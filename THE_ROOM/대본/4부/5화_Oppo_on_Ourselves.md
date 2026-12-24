@@ -115,7 +115,7 @@
     자말: 네.
 
 034. SOFIA: We all knew this was coming. Someone say it out loud, so we're looking at the same facts.
-    소피아: 다들 이게 나올 줄 알았잖아요. 누가 소리 내서 말해 줘요. 같은 사실을 보도록.
+    소피아: 다들 이게 나올 줄 알았잖아요. 누가 소리 내서 말해 줘요. 다 같이 같은 사실을 놓고 보게요.
 
 035. GRACE: In 2019, Kwame's company owed the state sixty-four thousand three hundred dollars in withholding taxes. The state filed a tax lien against him personally, and because the house is in both their names, it attached to the house.
     그레이스: 2019년에 콰메의 회사가 주정부에 원천징수세 6만 4,300달러를 체납했어요. 주정부가 콰메 개인 앞으로 세금 유치권을 걸었는데, 집이 두 사람 공동 명의라 집에도 걸렸죠.
@@ -130,7 +130,7 @@
     오언: 그리고 2019년에 케이트는 시 예산국 분석관으로 일하고 있었어. 날 무섭게 하는 건 그 문장이야. 세금이 아니라 그 시기.
 
 039. GRACE: Damage five. Likelihood... if it's sitting in a county clerk's database, I'd say four, at least.
-    그레이스: 피해 5. 가능성은... 카운티 서기 데이터베이스에 있으니까 최소 4.
+    그레이스: 피해 5. 가능성은... 카운티 등기소 데이터베이스에 있으니까 최소 4.
 
 040. KATE: Twenty. Then we need a plan, and before we make one, I think Kwame should be in the room. It's his story before it's mine.
     케이트: 20점. 그럼 계획이 필요하네요. 그리고 계획을 세우기 전에 콰메가 그 자리에 있어야 한다고 생각해요. 제 이야기이기 전에 그 사람 이야기니까요.
@@ -180,7 +180,7 @@
 055. KWAME: Kate, not here.
     콰메: 케이트, 여기선 말고.
 
-056. KATE: Where, then? We've been not talking about it for eight years. Owen, Grace, would you give us a few minutes?
+056. KATE: Where, then? We've spent eight years not talking about it. Owen, Grace, would you give us a few minutes?
     케이트: 그럼 어디서요? 우린 8년째 이 얘기를 안 하고 있어요. 오언, 그레이스, 잠깐 자리 좀 비켜 줄래요?
 
 057. OWEN: Of course. We'll be by the truck.
@@ -223,7 +223,7 @@
     케이트: 알아요.
 
 070. KWAME: If the paper says I'm a tax cheat, my clients will call. Two of them already asked me last week if I'm "comfortable with the attention." Twelve men work for me now, Kate. The same twelve.
-    콰메: 신문이 나를 탈세범이라고 쓰면 고객들이 전화할 거야. 두 군데는 벌써 지난주에 내가 "관심받는 게 괜찮냐"고 물었어. 지금 나한테 열두 명이 일해, 케이트. 그때 그 열두 명이.
+    콰메: 신문이 나를 탈세범이라고 쓰면 고객들이 전화할 거야. 두 군데는 벌써 지난주에 나한테 "관심받는 게 괜찮냐"고 물었어. 지금 나한테 열두 명이 일해, 케이트. 그때 그 열두 명이.
 
 071. KATE: The same twelve?
     케이트: 그때 그 열두 명이요?
@@ -256,10 +256,10 @@
     오언: 그럼 진짜 질문은 이거예요. 말할지 말지가 아니라, 언제 말하느냐.
 
 081. KWAME: When? I thought you'd want to do it today and get it over with.
-    콰메: 언제? 당신은 오늘 당장 해치우고 싶어 할 줄 알았는데.
+    콰메: 언제요? 오언은 오늘 당장 해치우고 싶어 할 줄 알았는데요.
 
 082. OWEN: That's what Sofia will say. And she may be right. I'm not sure yet.
-    오언: 소피아가 그렇게 말할 거예요. 그리고 그녀가 맞을 수도 있고요. 저도 아직 확신이 없어요.
+    오언: 소피아가 그렇게 말할 거예요. 그리고 소피아 말이 맞을 수도 있고요. 저도 아직 확신이 없어요.
 
 083. KATE: Then we'll argue about it tonight, at the office, where people argue properly.
     케이트: 그럼 오늘 밤 사무실에서 따져 보죠. 제대로 따지는 곳에서.
@@ -325,7 +325,7 @@
     자말: 알겠어요. 묻기 금지. 접수.
 
 104. GRACE: Can I put numbers on this? The county clerk records are public, but they're not searchable by spouse. Someone would have to know to look for Kwame's name specifically.
-    그레이스: 숫자로 말해도 돼요? 카운티 서기 기록은 공개지만, 배우자 이름으로는 검색이 안 돼요. 누군가 콰메 이름을 콕 집어서 찾아야 해요.
+    그레이스: 숫자로 말해도 돼요? 카운티 등기소 기록은 공개지만, 배우자 이름으로는 검색이 안 돼요. 누군가 콰메 이름을 콕 집어서 찾아야 해요.
 
 105. SOFIA: Halloran's people are not lazy, Grace. Somebody over there has a list of every relative Kate has ever had.
     소피아: 할로런 쪽 사람들 게으르지 않아요, 그레이스. 거기 누군가는 의원님 친척 전부의 명단을 갖고 있을 거예요.
@@ -336,8 +336,8 @@
 107. SOFIA: Forty percent isn't small, Owen.
     소피아: 40퍼센트는 작지 않아요, 오언.
 
-108. OWEN: No. But a hundred percent of voters meeting her through a tax lien is worse.
-    오언: 그렇지. 하지만 유권자 100퍼센트가 세금 유치권으로 그녀를 처음 만나는 건 더 나빠.
+108. OWEN: No. But releasing it now makes it a hundred percent certain that most voters meet her through a tax lien.
+    오언: 그렇지. 하지만 지금 공개하면 유권자 대부분이 세금 유치권으로 그녀를 처음 만나는 게 100퍼센트 확실해져.
 
 109. KATE: All right. I've heard both sides, and I'd like to hear from the one person who hasn't spoken. Kwame?
     케이트: 좋아요. 양쪽 다 들었고, 아직 말 안 한 한 사람의 얘기를 듣고 싶네요. 콰메?
@@ -360,8 +360,8 @@
 115. GRACE: Writing it down.
     그레이스: 적고 있어요.
 
-116. KWAME: Thank you, Sofia. For fighting for the hard way. Most people would have just agreed with my wife.
-    콰메: 고마워요, 소피아. 어려운 길을 위해 싸워 줘서. 대부분은 그냥 우리 아내 말에 동의했을 텐데.
+116. KWAME: Thank you, Sofia. For arguing for the hard way. Most people would have just agreed with my wife.
+    콰메: 고마워요, 소피아. 어려운 길을 끝까지 주장해 줘서. 대부분은 그냥 우리 아내 말에 동의했을 텐데.
 
 117. SOFIA: Most people haven't worked in a newsroom. Stories don't wait for your calendar.
     소피아: 대부분은 편집국에서 일해 본 적이 없으니까요. 이야기는 우리 달력을 기다려 주지 않아요.

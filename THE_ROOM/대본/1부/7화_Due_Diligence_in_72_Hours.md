@@ -154,7 +154,7 @@
     소피아: 기자 시절엔 딱 저때 전화를 돌리기 시작했어. 공식 답변 해 주는 사람들 말고. 거기서 일했던 사람들한테.
 
 047. CALVIN: I can't talk about anything confidential. I signed an agreement when I left in June.
-    캘빈: 기밀은 아무것도 말 못 해요. 6월에 나올 때 동의서에 서명했거든요.
+    캘빈: 기밀은 아무것도 말 못 해요. 6월에 나올 때 비밀유지 계약서에 서명했거든요.
 
 048. SOFIA: Of course. We're not asking for anything confidential. What did you do at FreshCrate?
     소피아: 물론이죠. 기밀을 여쭤보는 게 아니에요. 프레시크레이트에선 무슨 일을 하셨어요?
@@ -172,7 +172,7 @@
     소피아: 캘빈, 왜 그만두셨어요?
 
 053. CALVIN: Let's just say I didn't like what I was asked to put on the dashboards. Good luck.
-    캘빈: 대시보드에 넣으라고 한 걸 별로 안 좋아했다고만 해 두죠. 행운을 빌어요.
+    캘빈: 대시보드에 넣으라고 시킨 게 마음에 안 들었다고만 해 두죠. 행운을 빌어요.
 
 054. JAMAL: Okay, that guy was terrifying.
     자말: 와, 저 사람 무서웠어요.
@@ -297,7 +297,7 @@
 094. ANDREW: You wanted a call on Sunday morning. That's never good. Tell me.
     앤드루: 일요일 아침에 통화하자고 했죠. 그건 좋은 적이 없어요. 말해 봐요.
 
-095. OWEN: I'll lead with the answer, Andrew. We recommend that Ridgeline does not invest in FreshCrate. Their customer numbers are real, but they're defined in a way that makes the business look roughly three times healthier than it is.
+095. OWEN: I'll lead with the answer, Andrew. We recommend that Ridgeline not invest in FreshCrate. Their customer numbers are real, but they're defined in a way that makes the business look roughly three times healthier than it is.
     오언: 결론부터 말씀드리겠습니다, 앤드루. 리지라인은 프레시크레이트에 투자하지 않으실 것을 권고합니다. 고객 숫자는 진짜지만, 사업이 실제보다 대략 세 배 건강해 보이도록 정의돼 있습니다.
 
 096. ANDREW: Three times? Walk me through it.
@@ -354,14 +354,14 @@
 113. OWEN: I hadn't. Those poor people.
     오언: 못 봤습니다. 그분들 참 안됐네요.
 
-114. ANDREW: It is. And the fund that bought it instead of us, the one that closed in January, just lost every dollar. That would have been us. It would have been my name on that deal.
+114. ANDREW: It's awful. And the fund that bought it instead of us, the one that closed in January, just lost every dollar. That would have been us. It would have been my name on that deal.
     앤드루: 그렇죠. 그리고 우리 대신 그 회사를 산 펀드, 1월에 거래를 마친 그 펀드는 한 푼도 안 남기고 다 날렸어요. 그게 우리였을 거예요. 그 거래에 내 이름이 붙어 있었을 거고요.
 
 115. OWEN: I'm glad it wasn't.
     오언: 아니어서 다행입니다.
 
-116. ANDREW: I was furious with you that Sunday. I told Victoria you were reckless. Then I read the report at six a.m., and I couldn't argue with a single number. You saved us forty million dollars, Owen. I owe you one.
-    앤드루: 그 일요일엔 당신한테 엄청 화가 났어요. 빅토리아한텐 당신이 무모하다고 했고요. 그러고 나서 새벽 6시에 보고서를 읽었는데, 숫자 하나도 반박할 수가 없더라고요. 당신이 우리 4천만 달러를 지켜 줬어요, 오언. 신세 졌어요.
+116. ANDREW: I was furious with you that Sunday. I told Victoria you were reckless. Then I read the report Monday morning, and I couldn't argue with a single number. You saved us forty million dollars, Owen. I owe you one.
+    앤드루: 그 일요일엔 당신한테 엄청 화가 났어요. 빅토리아한텐 당신이 무모하다고 했고요. 그러고 나서 월요일 아침에 보고서를 읽었는데, 숫자 하나도 반박할 수가 없더라고요. 당신이 우리 4천만 달러를 지켜 줬어요, 오언. 신세 졌어요.
 
 117. OWEN: Thank Grace and Jamal. They found it at four in the morning. I was asleep on the conference table.
     오언: 그레이스랑 자말한테 고마워하세요. 새벽 4시에 그 둘이 찾아냈어요. 전 회의실 테이블에서 자고 있었고요.
