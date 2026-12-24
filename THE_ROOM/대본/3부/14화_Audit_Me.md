@@ -75,7 +75,7 @@
 020. GRACE: Our full rate isn't cheap.
     그레이스: 저희 정식 요율은 싸지 않아요.
 
-021. KATE: I know. I'll pay from my own savings, because there isn't a campaign. Not yet.
+021. KATE: I know. I'll pay out of my own savings, because there isn't a campaign. Not yet.
     케이트: 알아요. 제 저축에서 낼 거예요. 캠프가 없으니까요. 아직은요.
 
 022. JAMAL: Can I ask something? Why would you want us to find the bad stuff?
@@ -105,7 +105,7 @@
 030. OWEN: Then we're hired. Jamal, clear the big table.
     오언: 그럼 수임 완료. 자말, 큰 테이블 치워.
 
-031. GRACE: Okay. The council office first. Seven years of expense records, and I can find exactly one problem.
+031. GRACE: Okay. The council office first. Seven years of expense records, and I found exactly one problem.
     그레이스: 좋아. 의원 사무실부터. 7년 치 경비 기록에서 문제는 딱 하나 찾았어.
 
 032. JAMAL: Only one? In seven years?
@@ -220,7 +220,7 @@
     소피아: 그리고 브롱크스의 소상공인들은 다 그런 이야기를 겪어 봤죠.
 
 069. KWAME: You sound like my wife.
-    콰메: 우리 아내처럼 말하네요.
+    콰메: 꼭 제 아내처럼 말씀하시네요.
 
 070. OWEN: We'll take that as a compliment.
     오언: 칭찬으로 듣겠습니다.
@@ -327,7 +327,7 @@
 104. SOFIA: So. Do we close the shop?
     소피아: 그래서. 가게 문 닫아요?
 
-105. GRACE: Let me give you the numbers first. If we close for eleven months, we lose about four hundred thousand dollars in fees we could have earned. If we stay open, we'd need to hire, and that's a different company.
+105. GRACE: Let me give you the numbers first. If we close for eleven months, we lose about four hundred thousand dollars in fees we could have earned. If we stay open, we'll have to hire, and that's a different company.
     그레이스: 숫자부터 말할게. 11개월 문을 닫으면 벌 수 있었던 수임료 40만 달러 정도를 잃어. 계속 열면 사람을 뽑아야 하고, 그럼 다른 회사가 되는 거고.
 
 106. JAMAL: That's the opportunity cost, right? What you give up by choosing the other thing?
@@ -361,7 +361,7 @@
     소피아: 수학 선생님이 시장 되는 걸 도울지요.
 
 116. HASSAN: Teachers are good. My daughter's teacher was the only one who ever made her do homework.
-    하산: 선생님은 좋지. 우리 딸 담임이 우리 딸 숙제를 시킨 유일한 사람이었어.
+    하산: 선생님은 좋지. 우리 딸한테 숙제를 하게 만든 사람은 담임 선생님뿐이었어.
 
 117. JAMAL: Okay. Count me in.
     자말: 좋아요. 저도 끼워 주세요.

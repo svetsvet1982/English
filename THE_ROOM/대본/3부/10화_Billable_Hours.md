@@ -132,8 +132,8 @@
 039. OWEN: Was he traveling? Sometimes people cross time zones and the hours get weird.
     오언: 출장 중이었나? 가끔 시간대를 넘나들면 시간이 이상해지거든.
 
-040. JAMAL: That's what I thought. So I matched his expense receipts. He bought a bagel on Lexington at eight a.m. and a cab home at seven p.m.
-    자말: 저도 그렇게 생각했어요. 그래서 경비 영수증이랑 맞춰 봤죠. 아침 8시에 렉싱턴에서 베이글을 샀고, 저녁 7시에 집에 가는 택시를 탔어요.
+040. JAMAL: That's what I thought. So I matched his expense receipts. He paid for a bagel on Lexington at eight a.m. and a cab home at seven p.m.
+    자말: 저도 그렇게 생각했어요. 그래서 경비 영수증이랑 맞춰 봤죠. 아침 8시에 렉싱턴에서 베이글값을 냈고, 저녁 7시에 집에 가는 택시비를 냈어요.
 
 041. GRACE: So he was in Manhattan all day, and he still worked twenty-six and a half hours.
     그레이스: 그러니까 하루 종일 맨해튼에 있었는데도 26시간 반을 일했다는 거네.
@@ -144,7 +144,7 @@
 043. OWEN: What else?
     오언: 또 뭐가 있어?
 
-044. GRACE: The rates. These four people are billed at one thousand one hundred fifty dollars an hour, which is the partner rate.
+044. GRACE: The rates. These four people were billed at one thousand one hundred fifty dollars an hour, which is the partner rate.
     그레이스: 요율. 이 네 명은 시간당 1,150달러로 청구됐어. 파트너 요율이야.
 
 045. JAMAL: And let me guess, they're not partners.
@@ -189,14 +189,14 @@
 058. OWEN: Say it.
     오언: 말해.
 
-059. JAMAL: One of the consultants has the same entry, word for word, every weekday for eleven weeks. "Stakeholder alignment, ten point zero hours." The name is Sofia Marino.
-    자말: 컨설턴트 한 명이 11주 동안 평일마다 토씨 하나 안 틀린 똑같은 기록을 했어요. '이해관계자 조율, 10.0시간.' 이름이 소피아 마리노예요.
+059. JAMAL: One of the consultants has the same entry, word for word, every weekday for six weeks. "Stakeholder alignment, ten point zero hours." The name is Sofia Marino.
+    자말: 컨설턴트 한 명이 6주 동안 평일마다 토씨 하나 안 틀린 똑같은 기록을 입력했어요. '이해관계자 조율, 10.0시간.' 이름이 소피아 마리노예요.
 
 060. GRACE: Sofia.
     그레이스: 소피아.
 
-061. JAMAL: She's also down for ten hours on a Saturday in July. And I know where she was that Saturday, because she posted pictures from her dad's hot dog stand at the ballpark.
-    자말: 7월 어느 토요일에도 10시간이 잡혀 있어요. 근데 그날 어디 있었는지 저 알아요. 야구장 아버지 핫도그 가판대에서 찍은 사진을 올렸거든요.
+061. JAMAL: She's also down for ten hours on a Saturday in May. And I know where she was that Saturday, because she posted pictures from her dad's hot dog stand at the ballpark.
+    자말: 5월 어느 토요일에도 10시간이 잡혀 있어요. 근데 그날 어디 있었는지 저 알아요. 야구장 아버지 핫도그 가판대에서 찍은 사진을 올렸거든요.
 
 062. OWEN: Hold her name. I'll call her.
     오언: 그 이름은 잠깐 보류해. 내가 전화할게.
@@ -232,7 +232,7 @@
     자말: 그게 무슨 뜻이에요?
 
 073. SOFIA: It means you look at how much money the client has left, and you type in whatever number spends it. I did it for six weeks, and I hated myself every single Friday.
-    소피아: 고객한테 돈이 얼마 남았는지 보고, 그걸 다 쓰게 만드는 숫자를 아무거나 쳐 넣는다는 뜻이야. 6주 동안 그렇게 했어. 그리고 금요일마다 내가 싫었어.
+    소피아: 고객한테 돈이 얼마 남았는지 보고, 그걸 다 쓰게 만드는 숫자를 아무거나 쳐 넣는다는 뜻이야. 6주 동안 그렇게 했어. 그리고 금요일마다 나 자신이 싫었어.
 
 074. OWEN: On a normal project, when the hours run over budget, the partner writes them off. You worked them, but the client never sees them.
     오언: 보통 프로젝트에선 시간이 예산을 넘으면 파트너가 그걸 탕감해. 일은 했지만 고객한테는 청구 안 하는 거지.
@@ -267,8 +267,8 @@
 084. SOFIA: It means telling the truth about what I saw, to the people who are entitled to hear it, even if it costs me my career.
     소피아: 제가 본 걸, 들을 자격이 있는 사람들한테 사실대로 말하는 거요. 그게 제 경력을 날리더라도요.
 
-085. RUTH: That's the noble version. My job is to make sure it doesn't cost you your career, or your savings, or a lawsuit from your former employer.
-    루스: 그건 고귀한 버전이고. 내 일은 그게 당신 경력이나 저축이나, 전 직장이 거는 소송으로 이어지지 않게 하는 거예요.
+085. RUTH: That's the noble version. My job is to make sure it doesn't cost you your career or your savings, or get you sued by your former employer.
+    루스: 그건 고귀한 버전이고. 내 일은 그 일로 당신이 경력이나 저축을 잃거나, 전 직장한테 소송당하지 않게 하는 거예요.
 
 086. SOFIA: Can they sue me?
     소피아: 저를 고소할 수 있어요?
@@ -313,7 +313,7 @@
     루스: 솔직하게? 몇 달 동안은 같이 일하던 사람들이 전화를 안 받을 거예요. 그다음엔 누가 진짜 친구인지 알게 되겠죠.
 
 100. OWEN: She already knows who they are.
-    오언: 그건 이미 알아요.
+    오언: 누가 진짜 친구인지는 이미 알아요.
 
 101. HASSAN: My friends! Look at this. All four of you, at my cart, on the same night. The usual, my friend?
     하산: 친구들! 이것 좀 봐. 넷이 다 내 카트에, 같은 날 밤에. 늘 먹던 걸로?
@@ -358,7 +358,7 @@
     오언: 고객의 청구서를 감사하는 거예요, 빅. 거기 우연히 당신 이름이 있을 뿐이고.
 
 115. VICTORIA: Halcyon's new owners bought a bankrupt hotel chain for forty cents on the dollar, and now they want a refund from the people who kept it alive long enough to sell. That's not justice. That's bargain hunting.
-    빅토리아: 핼시언 새 주인들은 파산한 호텔 체인을 1달러에 40센트 값으로 샀어. 그리고 이제 팔릴 때까지 그 회사를 살려 둔 사람들한테 환불을 원하는 거고. 그건 정의가 아니야. 헐값 쇼핑이지.
+    빅토리아: 핼시언 새 주인들은 파산한 호텔 체인을 달러당 40센트에 샀어. 그리고 이제 팔릴 때까지 그 회사를 살려 둔 사람들한테 환불을 원하는 거고. 그건 정의가 아니야. 헐값 쇼핑이지.
 
 116. OWEN: Twenty-six and a half hours, Vic. In one day. Even you can't make that sound reasonable.
     오언: 26시간 반이에요, 빅. 하루에. 당신이라도 그걸 그럴듯하게 들리게 할 순 없어요.

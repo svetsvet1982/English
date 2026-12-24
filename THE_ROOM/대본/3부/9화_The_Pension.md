@@ -43,7 +43,7 @@
     프랭크: 그리고 네 도시락통은 아직 46번 사물함에 있어. 아무도 손 안 대.
 
 010. OWEN: Thank you. That means more than you know.
-    오언: 고마워요. 생각보다 저한테 큰 의미예요.
+    오언: 고마워요. 생각하시는 것보다 저한테 훨씬 큰 의미예요.
 
 011. FRANK: Don't get soft on me. Sit down.
     프랭크: 감상에 젖지 마. 앉아.
@@ -234,8 +234,8 @@
 073. OWEN: So the managers are paying Kempner for bringing them the pension's money.
     오언: 그러니까 운용사들이 연기금 돈을 데려온 대가로 켐프너한테 돈을 주는 거네.
 
-074. GRACE: It's called a placement fee. I found the same footnote in four of the six managers he picked. The two cheap ones don't pay him anything.
-    그레이스: 그걸 소개 수수료라고 해. 그가 고른 운용사 여섯 곳 중 네 곳에서 같은 각주를 찾았어. 싼 두 곳은 한 푼도 안 주고.
+074. GRACE: It's called a placement fee. I found the same footnote in the filings of four of the six managers he picked. The two cheap ones don't pay him anything.
+    그레이스: 그걸 소개 수수료라고 해. 켐프너가 고른 운용사 여섯 곳 중 네 곳의 서류에서 같은 각주를 찾았어. 싼 두 곳은 한 푼도 안 주고.
 
 075. JAMAL: Is that even legal?
     자말: 그게 합법이긴 해요?
@@ -352,13 +352,13 @@
     오언: 그러죠.
 
 113. KEMPNER: You were very good in there. Victoria said you would be. We worked together at Whitmore and Crane for nine years, back when she was still a principal.
-    켐프너: 아까 아주 잘하더군요. 빅토리아가 그럴 거라고 했어요. 우린 화이트모어 앤 크레인에서 9년을 같이 일했죠. 그녀가 아직 프린시펄이던 시절에요.
+    켐프너: 아까 아주 잘하더군요. 빅토리아가 그럴 거라고 했어요. 우린 화이트모어 앤 크레인에서 9년을 같이 일했죠. 그 사람이 아직 프린시펄이던 시절에요.
 
 114. OWEN: She knew we were auditing this fund?
     오언: 저희가 이 기금을 감사하는 걸 그분이 알았어요?
 
 115. KEMPNER: She knows most things. She bet me lunch you'd find the footnote within two weeks. It took you nine days. Victoria says hello.
-    켐프너: 그 사람은 웬만한 건 다 알아요. 당신이 2주 안에 그 각주를 찾을 거라는 데 점심을 걸었죠. 9일 걸렸더군요. 빅토리아가 안부 전하랍니다.
+    켐프너: 그 사람은 웬만한 건 다 알아요. 당신이 2주 안에 그 각주를 찾을 거라면서 저랑 점심 내기를 했죠. 9일 걸렸더군요. 빅토리아가 안부 전하랍니다.
 
 116. GRACE: What did he say to you? You look like you've seen a ghost.
     그레이스: 그 사람이 뭐래? 유령이라도 본 얼굴이야.

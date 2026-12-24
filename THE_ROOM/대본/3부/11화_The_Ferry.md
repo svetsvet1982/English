@@ -48,8 +48,8 @@
 011. KATE: Here's the problem. Ridership on the ferry system is up fifty percent in four years, from six million riders to nine. Operating costs have tripled, from fifty-two million to a hundred fifty-six.
     케이트: 문제는 이거예요. 페리 승객은 4년 사이 50% 늘었어요. 600만 명에서 900만 명으로요. 그런데 운영비는 세 배가 됐어요. 5,200만 달러에서 1억 5,600만 달러로.
 
-012. OWEN: So the real question is why costs grew twice as fast as the work.
-    오언: 그럼 진짜 질문은 왜 비용이 일보다 두 배 빨리 늘었느냐네요.
+012. OWEN: So the real question is why each rider now costs twice as much to carry.
+    오언: 그럼 진짜 질문은 왜 승객 한 명을 태우는 비용이 두 배가 됐느냐네요.
 
 013. KATE: That's the right question. What would you do first?
     케이트: 맞는 질문이에요. 맨 먼저 뭘 하시겠어요?
@@ -69,8 +69,8 @@
 018. SOFIA: An official change to a signed contract. New work, more money, or more time.
     소피아: 서명한 계약을 공식적으로 바꾸는 거예요. 새 업무나 돈이나 기간을 더하는 거죠.
 
-019. GRACE: And it skips competitive bidding, which is why contracts quietly get rewritten there.
-    그레이스: 그리고 경쟁 입찰을 건너뛰죠. 그래서 계약이 거기서 조용히 다시 쓰여요.
+019. GRACE: And it skips competitive bidding, which is why that's where contracts quietly get rewritten.
+    그레이스: 그리고 경쟁 입찰을 건너뛰죠. 그래서 계약이 조용히 다시 쓰이는 곳이 바로 거기예요.
 
 020. KATE: How many change orders do you think Atlas has had in three years?
     케이트: Atlas가 3년간 변경 계약을 몇 건 했을 것 같아요?
@@ -285,8 +285,8 @@
 090. SOFIA: Do you remember anything about the coats?
     소피아: 그 코트에 대해 기억나는 거 있으세요?
 
-091. LOU: One of them had a little pin on his lapel. Two letters, with a fancy line between them.
-    루: 한 명이 옷깃에 작은 핀을 달고 있었어. 글자 두 개, 사이에 멋 부린 선 하나.
+091. LOU: One of them had a little pin on his lapel. Two letters, with a fancy squiggle between them.
+    루: 한 명이 옷깃에 작은 핀을 달고 있었어. 글자 두 개, 그 사이에 멋 부린 꼬부랑 표시 하나.
 
 092. SOFIA: A "W" and a "C," with an ampersand.
     소피아: 'W'랑 'C', 그 사이에 앰퍼샌드.
@@ -337,7 +337,7 @@
     소피아: 두 계약서 다 같은 파트너가 서명했어요. 빅토리아 스털링.
 
 108. OWEN: Okay. One page. Everything we can prove, nothing we can't.
-    오언: 좋아. 한 장. 증명할 수 있는 건 전부, 못 하는 건 하나도 빼고.
+    오언: 좋아. 한 장. 증명할 수 있는 건 전부 넣고, 증명 못 하는 건 하나도 넣지 말고.
 
 109. KATE: I've read your page three times, and the ninety-page appendix, and checked eleven numbers myself.
     케이트: 보고서 한 장은 세 번, 90쪽짜리 부록도 읽었어요. 그리고 숫자 열한 개를 직접 확인했어요.

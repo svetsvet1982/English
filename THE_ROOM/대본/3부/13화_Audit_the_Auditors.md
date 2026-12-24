@@ -61,7 +61,7 @@
     오언: 타이밍이 곧 메시지야. 저쪽은 이걸 이길 필요가 없어. 청문회 동안 사람들이 네 이름 옆에 '조사 중'이라는 말만 들으면 되는 거지.
 
 016. JAMAL: So what do we do? Fight it? Hire a lawyer? Ask Kate to delay?
-    자말: 그럼 우린 어떻게 해요? 맞서요? 변호사 사요? 케이트한테 미뤄 달라고 해요?
+    자말: 그럼 우린 어떻게 해요? 맞서요? 변호사 구해요? 케이트한테 미뤄 달라고 해요?
 
 017. GRACE: We don't delay anything. Delaying looks like hiding.
     그레이스: 아무것도 안 미뤄. 미루면 숨는 것처럼 보여.
@@ -172,7 +172,7 @@
     엘리너: 이제 페리 탑승. Atlas가 갑판원 두 명인데 네 명을 청구했다고 했죠. 증거는 어디 있어요?
 
 053. JAMAL: In my notes. Trip, boat, crew count. Here.
-    자말: 제 메모에요. 운항, 배, 승무원 수. 여기요.
+    자말: 제 메모에 있어요. 운항, 배, 승무원 수. 여기요.
 
 054. ELEANOR: These are typed into a phone. There are no photos and no time stamps for the first three days. How do I know you wrote these on the boat and not a week later?
     엘리너: 휴대폰에 입력한 거군요. 처음 사흘은 사진도 없고 시간 기록도 없어요. 이걸 배 위에서 썼는지, 일주일 뒤에 썼는지 내가 어떻게 알죠?
@@ -247,10 +247,10 @@
     케이트: 먼저, Atlas 마린 측 변호인이 짧은 발언을 요청했습니다. 에임스 변호사님, 2분입니다.
 
 078. AMES: Thank you, Madam Chair. The committee should know that Ms. Liu's license is currently the subject of a complaint before the State Board. Her credibility is very much in question.
-    에임스: 감사합니다, 위원장님. 위원회는 리우 씨의 자격증이 현재 주 위원회에 진정이 제기된 상태라는 걸 알아야 합니다. 그녀의 신뢰성에는 상당한 의문이 있습니다.
+    에임스: 감사합니다, 위원장님. 위원회는 리우 씨의 자격증이 현재 주 위원회에 진정이 제기된 상태라는 걸 알아야 합니다. 리우 씨의 신뢰성에는 상당한 의문이 있습니다.
 
-079. AMES: A firm that is seven months old, hired by a politician, relying on a disgruntled former employee of a competitor, should not be the basis for destroying a company with nine hundred employees.
-    에임스: 생긴 지 7개월 된 회사가, 정치인에게 고용되어, 경쟁사의 불만 품은 전 직원에 의존한 결과로, 직원 900명의 회사를 무너뜨려서는 안 됩니다.
+079. AMES: The word of a firm that is seven months old, hired by a politician, relying on a disgruntled former employee of a competitor, should not be the basis for destroying a company with nine hundred employees.
+    에임스: 생긴 지 7개월 된 회사, 그것도 정치인에게 고용돼 경쟁사의 불만 품은 전 직원에게 의존한 회사의 말을 근거로 직원 900명의 회사를 무너뜨려서는 안 됩니다.
 
 080. KATE: Thank you, Mr. Ames. Ms. Liu, would you like to respond?
     케이트: 감사합니다, 에임스 변호사님. 리우 씨, 답변하시겠어요?
@@ -267,8 +267,8 @@
 084. KATE: Let the record show that the letter from Ms. Voss has been received. Mr. Ames, you'll get a copy. You might want to forward it to your client.
     케이트: 보스 선생님의 서한이 접수됐음을 기록에 남겨 주세요. 에임스 변호사님도 사본을 받으실 거예요. 의뢰인에게 전달하고 싶으실 수도 있겠네요.
 
-085. KATE: Mr. Pratt, you're next. You remain under oath. Let's talk about your change orders. All two hundred fourteen of them.
-    케이트: 프랫 씨, 다음입니다. 계속 선서한 상태입니다. 변경 계약 얘기를 하죠. 214건 전부요.
+085. KATE: Mr. Pratt, you're next. You're under oath as well. Let's talk about your change orders. All two hundred fourteen of them.
+    케이트: 프랫 씨, 다음입니다. 프랫 씨도 선서한 상태입니다. 변경 계약 얘기를 하죠. 214건 전부요.
 
 086. GORDON: Madam Chair, every one of those change orders was reviewed and approved by the Ferry Authority. We followed the process.
     고든: 위원장님, 그 변경 계약은 하나하나 다 페리 공사가 검토하고 승인했습니다. 저희는 절차를 따랐어요.
@@ -295,7 +295,7 @@
     케이트: 화이트모어 앤 크레인이죠. 바로 같은 시기에 페리 공사를 자문하던 회사요. 시민들한테 청구하는 법에 대한 자문료를 시민들한테 청구하신 거예요.
 
 094. GORDON: The arrangement was disclosed to—
-    고든: 그 계약은 다음에 공개됐—
+    고든: 그 계약은 이미 관계 기관에 공개—
 
 095. KATE: It wasn't disclosed to anyone on this committee, or to the Authority's board. I've read the minutes. Change order one sixty-two. Emergency hull repairs on the Hell Gate, nine hundred eighty thousand dollars, last June.
     케이트: 이 위원회 누구에게도, 공사 이사회에도 공개되지 않았어요. 회의록 읽었습니다. 변경 계약 162번. 작년 6월, 헬 게이트 긴급 선체 수리, 98만 달러.

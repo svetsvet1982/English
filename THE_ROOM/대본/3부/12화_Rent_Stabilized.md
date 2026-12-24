@@ -195,7 +195,7 @@
 060. GRACE: Right, but "inflated" is a strong word. On our page, we'll say "exceeded market price by one hundred two percent," and we'll attach all three quotes.
     그레이스: 맞아. 근데 '부풀렸다'는 센 말이야. 우리 보고서엔 '시세를 102% 초과했다'고 쓰고, 견적 세 개를 다 첨부할 거야.
 
-061. SOFIA: You're careful with words lately.
+061. SOFIA: You've been really careful with words lately.
     소피아: 요즘 단어에 엄청 조심하시네요.
 
 062. GRACE: We're about to testify against a company that has very expensive lawyers. Every word we write is going to be read by someone who wants to sue us.
@@ -285,7 +285,7 @@
 090. VICTORIA: Sofia. You always did have a talent for headlines.
     빅토리아: 소피아. 넌 늘 헤드라인 뽑는 재주가 있었지.
 
-091. GRACE: Victoria, we've checked our bank balance this morning. We know exactly how much eight million dollars is, and we're still saying no.
+091. GRACE: Victoria, we checked our bank balance this morning. We know exactly how much eight million dollars is, and we're still saying no.
     그레이스: 빅토리아, 오늘 아침에 우리 통장 잔고 확인했어요. 800만 달러가 얼마나 큰돈인지 정확히 알아요. 그래도 거절이에요.
 
 092. VICTORIA: Then let me give you some free advice, the last I'll offer. Atlas Marine is far less patient than I am, and its lawyers are far more expensive.

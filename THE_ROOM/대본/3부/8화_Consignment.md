@@ -39,11 +39,11 @@
 008. JAMAL: And the show went well?
     자말: 전시는 잘됐어요?
 
-009. ZOE: It sold out. Twenty-three pieces in six weeks. I sold four paintings, more than in my whole life before.
-    조이: 완판이었어요. 6주 만에 스물세 점. 저는 그림 네 점을 팔았어요. 그 전까지 평생 판 것보다 많이요.
+009. ZOE: It sold out. Twenty-three pieces in six weeks. I sold four paintings. That's more than I'd sold in my whole life.
+    조이: 완판이었어요. 6주 만에 스물세 점. 저는 그림 네 점을 팔았어요. 그때까지 평생 판 것보다 많아요.
 
 010. GRACE: When did those sales close?
-    그레이스: 그 판매들은 언제 마무리됐나요?
+    그레이스: 판매는 언제 다 마무리됐나요?
 
 011. ZOE: The last one closed in February. It's the end of August, and I haven't seen a single dollar.
     조이: 마지막 게 2월이었어요. 지금 8월 말인데, 저는 단 1달러도 못 받았어요.
@@ -67,7 +67,7 @@
     자말: 죄송한데 잠깐만요. 위탁 판매가 정확히 뭐예요? 중고 가게에서만 들어 본 단어라서요.
 
 018. GRACE: It's actually exactly the same thing. The artist owns the work until it sells, and the gallery just holds it and sells it on the artist's behalf.
-    그레이스: 사실 완전히 같은 거예요. 작품은 팔릴 때까지 작가 소유고, 화랑은 그걸 맡아 두고 작가 대신 팔아 주는 거죠.
+    그레이스: 사실 완전히 같은 거야. 작품은 팔릴 때까지 작가 소유고, 화랑은 그걸 맡아 두고 작가 대신 팔아 주는 거지.
 
 019. OWEN: So when a collector pays, that money isn't the gallery's money. Most of it belongs to the artist, and the gallery only keeps its commission.
     오언: 그러니까 컬렉터가 돈을 내도 그건 화랑 돈이 아니에요. 대부분은 작가 몫이고, 화랑은 수수료만 갖는 거죠.
@@ -90,7 +90,7 @@
 025. GRACE: I read those things. It's a right to audit, which means Julian can't just hand us a summary and tell us to trust him. He has to open the books.
     그레이스: 저는 읽어요. 이게 감사 권리예요. 줄리언이 요약본 하나 건네면서 믿어 달라고 할 수 없다는 뜻이죠. 장부를 열어야 해요.
 
-026. ZOE: Can we afford you, though? I'm being honest. There are seven of us, and most of us are waiting tables.
+026. ZOE: Can we afford you, though? I'm just being honest. There are seven of us, and most of us are waiting tables.
     조이: 근데 저희가 비용을 감당할 수 있을까요? 솔직하게 말할게요. 일곱 명인데 대부분 식당에서 서빙해요.
 
 027. OWEN: We talked about that on the way over. Grace?
@@ -186,7 +186,7 @@
 057. GRACE: That's commingling.
     그레이스: 그게 자금 혼용이야.
 
-058. JAMAL: Okay, that's the second time this month I've heard that word. Explain it properly?
+058. JAMAL: Okay, that's the second time this month I've heard that word. Can you explain it properly?
     자말: 좋아요, 그 단어 이번 달에만 두 번째 듣네요. 제대로 설명해 주실래요?
 
 059. GRACE: Commingling is when you mix money that belongs to someone else with your own money, so that nobody can tell whose dollar is whose.
@@ -208,7 +208,7 @@
     그레이스: 마이애미에 17만 1천. 여기 석 달 치 월세에 13만 8천. 그리고 내가 모르는 작가 네 명한테 6만 4천.
 
 065. IRIS: Those are artists from the spring show two years ago. They were threatening to call a lawyer.
-    아이리스: 2년 전 봄 전시 작가들이에요. 그분들이 변호사를 부르겠다고 하던 참이었어요.
+    아이리스: 2년 전 봄 전시 작가들이에요. 변호사를 부르겠다고 으름장을 놓던 분들이에요.
 
 066. JAMAL: So he paid the old artists with the new artists' money.
     자말: 그러니까 옛 작가들한테 새 작가들 돈으로 갚은 거네요.
@@ -255,13 +255,13 @@
 080. JAMAL: One page. Give me ten minutes and a spreadsheet.
     자말: 한 장이요. 10분이랑 스프레드시트만 주세요.
 
-081. JULIAN: Owen Brandt. I've heard about you, the auditors who don't blink. Please, sit. Can I get anyone an espresso? The machine is Italian. I'm only from New Jersey.
+081. JULIAN: Owen Brandt. I've heard about you, the auditors who don't blink. Please, sit. Can I get anyone an espresso? The machine is Italian. I'm just from New Jersey.
     줄리언: 오언 브랜트. 얘기 많이 들었어요. 눈 하나 깜짝 안 하는 감사인들. 앉으세요. 에스프레소 드릴까요? 기계는 이탈리아산이에요. 저는 그냥 뉴저지 출신이고요.
 
 082. OWEN: We're fine, thanks. Zoe is joining us on behalf of all seven artists.
     오언: 괜찮습니다, 감사해요. 조이는 작가 일곱 분을 대표해서 함께합니다.
 
-083. JULIAN: Zoe, darling, you know I adore your work. This is just a misunderstanding that got out of hand.
+083. JULIAN: Zoe, darling, you know I adore your work. This is just a misunderstanding that got a little out of hand.
     줄리언: 조이, 우리 조이. 내가 네 작품 좋아하는 거 알잖아. 이건 그냥 오해가 좀 커진 것뿐이야.
 
 084. ZOE: Six months is a long misunderstanding, Julian.
@@ -270,7 +270,7 @@
 085. JULIAN: The art world runs on trust. Collectors pay late, openings cost money, and sometimes the timing doesn't line up.
     줄리언: 미술계는 신뢰로 돌아가요. 컬렉터는 늦게 내고, 오프닝엔 돈이 들고, 가끔은 그냥 시기가 안 맞을 뿐이에요.
 
-086. GRACE: The collectors didn't pay late. Twenty-two paid in full, and the last payment cleared February nineteenth.
+086. GRACE: The collectors didn't pay late. Twenty-two paid in full, and the last payment cleared on February nineteenth.
     그레이스: 컬렉터들은 늦게 내지 않았어요. 스물두 명이 전액을 냈고, 마지막 입금은 2월 19일에 처리됐어요.
 
 087. JULIAN: Well. You've been thorough.
@@ -304,7 +304,7 @@
     그레이스: 당신 은행이요.
 
 097. OWEN: You're robbing Peter to pay Paul. And now you're borrowing from Peter's little sister to open a gallery in Florida.
-    오언: 돌려막기를 하신 거예요. 그리고 이젠 그 돌려막기 돈으로 플로리다에 화랑까지 여시려는 거고요.
+    오언: 피터 돈을 털어 폴한테 갚는 돌려막기를 하신 거예요. 그리고 이젠 피터 여동생 돈까지 끌어다 플로리다에 화랑을 여시려는 거고요.
 
 098. JULIAN: That's not fair. I took a chance on seven unknown artists when nobody else would.
     줄리언: 그건 불공평해요. 아무도 안 받아 줄 때 내가 무명 작가 일곱 명한테 기회를 줬다고요.
