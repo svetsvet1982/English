@@ -9,7 +9,7 @@
 > - 사건: 에스포지토 부인이 13화부터 숨겨 온 계획을 실행한다. 어머니의 접시 열두 개와 한 번도 쓰지 않은 식탁보로 건물 사람들을 옥상 만찬에 초대한다. 토미와 30년 앙금을 풀고, 젊은 이웃들은 "Have you ever…?" 게임을 하다 집을 잃을까 두려운 마음을 꺼낸다.
 > - 학습 포인트: 회상, 화해 표현(No hard feelings / I'm apologizing for the tone), 현재완료 경험(Have you ever…? / I've never… / I've lived here for…)
 > - 미국 현안: 불안정한 주거 속 '오래 머물 곳'에 대한 갈망, 이웃 공동체
-> - 연결: 디에고의 소원 "이사 가지 않게 해 주세요" → 36화 매각 확정. 에디는 1976년 200주년 불꽃놀이를 이 옥상에서 봤다. 에스포지토 부인은 이 건물에 31년째.
+> - 연결: 디에고의 소원 "이사 가지 않게 해 주세요" → 36화 매각 확정. 에디는 페기와 해마다 이 옥상에서 독립기념일 불꽃놀이를 봤다(1976년 200주년만 부두, 26화). 페기가 떠난 뒤 처음 옥상에 오른다. 에스포지토 부인은 이 건물에 31년째.
 
 ---
 
@@ -17,10 +17,10 @@
 
 [Scene: Saturday, 7:30 p.m. The roof. A long table with a white tablecloth. Mrs. Esposito sets out blue plates.]
 
-MRS. ESPOSITO: Careful with those plates, Diego, because they're from Italy. They're from nineteen fifty-five, which makes them older than your grandmother.
+MRS. ESPOSITO: Careful with those plates, Diego. They came from Italy in nineteen fifty-five, so they're older than your grandmother.
 DIEGO: I'm being so careful. Look, I'm walking like a robot so that I don't trip.
 MARISOL: Dolores, this is beautiful. The lights, the flowers, and the tablecloth all look like something from a movie.
-MRS. ESPOSITO: The tablecloth was my mother's too. I've never used it, not once, until tonight.
+MRS. ESPOSITO: The tablecloth was my mother's too. I've never used it, not once. Tonight is the first time.
 MARISOL: Never? Why not? It's too pretty to keep in a drawer.
 MRS. ESPOSITO: I was always waiting for a special occasion. And then I waited thirty years, and the special occasion never came.
 DIEGO: So is tonight a special occasion?
@@ -28,23 +28,23 @@ MRS. ESPOSITO: Tonight, I decided it is. That's how special occasions work. You 
 MARISOL: How many people are coming tonight?
 MRS. ESPOSITO: Twelve. I have twelve plates, so exactly twelve people are coming. I counted three times this afternoon.
 DIEGO: Who's coming? Do I know all of them?
-MRS. ESPOSITO: Everybody in the building is coming. Eddie, Tommy, Gina and Luca, Priya and Sam, you two, and Jesse. And Tasha and Marcus, because they're almost the building.
+MRS. ESPOSITO: Everybody in the building is coming. Eddie, Tommy, Gina and Luca, Priya and Sam, you two, and Jesse. And Tasha and Marcus, because they're practically part of the building.
 MARISOL: That's... eleven, if I counted right. Plus you, it's twelve.
 MRS. ESPOSITO: Plus me, it's twelve. I've done the math, because I'm the secretary and that's my job.
 DIEGO: Does Tommy know about the dinner?
-MRS. ESPOSITO: No. Tommy thinks he's coming up here to fix my air conditioner, on the roof.
+MRS. ESPOSITO: No. Tommy thinks he's coming up to the roof to fix my air conditioner.
 MARISOL: Ha! He's going to be so surprised when he walks through that door.
-MRS. ESPOSITO: Good. Tommy surprised me with eight-dollar beer, so now I surprise him.
+MRS. ESPOSITO: Good. Tommy surprised me with eight-dollar beer, so now I'm surprising him.
 DIEGO: What are we eating? Please say there's dessert.
 MRS. ESPOSITO: We're having my lasagna, two whole trays. Tasha is bringing empanadas, and Priya is bringing samosas.
 DIEGO: Lasagna and empanadas and samosas! That's the best dinner ever!
 MARISOL: That's the most New York dinner I've ever heard of, honestly.
 MRS. ESPOSITO: That's the point. Okay, let's put the candles on the table. Diego, the matches are in my bag.
 DIEGO: Can I light them myself? I'm ten now, so I'm old enough.
-MARISOL: You can do it with me, and you have to be careful.
+MARISOL: You can do it with me, and you have to be very careful.
 MRS. ESPOSITO: Here they come. I can hear Eddie on the stairs, because he always sings when he climbs.
 MARISOL: Really? What does he sing?
-MRS. ESPOSITO: It's the same song every time, "Danny Boy." He sings it very slowly, one step and one word.
+MRS. ESPOSITO: It's the same song every time, "Danny Boy." He sings it very slowly, one word for every step.
 DIEGO: Shh! They're coming! Everybody, hide!
 MARISOL: We can't hide, Diego. We're on a roof, and there's nothing up here but a table.
 
@@ -54,22 +54,22 @@ TOMMY: Dolores? Where's the air conditioner? You said it was broken and that it 
 EDDIE: Surprise, Tommy! You should see your face right now.
 TOMMY: What is this? A table? Candles? Lasagna? Am I dreaming?
 MRS. ESPOSITO: It's a dinner for the building. These are my twelve plates, and they're finally being used.
-TOMMY: Dolores Esposito made a dinner party for us. I've known you for twenty years, and I've never seen anything like this.
+TOMMY: Dolores Esposito threw a dinner party for us. I've known you for twenty years, and I've never seen anything like this.
 MRS. ESPOSITO: You've never been invited before, that's why. Sit down. You're next to me.
 TOMMY: Next to you? Should I be worried about that?
 MRS. ESPOSITO: A little, yes. Now sit.
 PRIYA: Dolores, this is incredible, and thank you so much for inviting us. I brought samosas, and they're my mom's recipe.
-MRS. ESPOSITO: Thank you, dear. Put them next to the empanadas, because I think they'll be good friends.
-EDDIE: I haven't been on this roof since the Bicentennial, back in nineteen seventy-six. Peggy and I watched the fireworks from right here.
+MRS. ESPOSITO: Thank you, dear. Put them next to the empanadas. I think they'll be good friends.
+EDDIE: I haven't been up on this roof since Peggy died. Every Fourth of July, she and I watched the fireworks from right here.
 PRIYA: From here? Not from the pier? I thought everybody went to the water.
-EDDIE: The pier was for the ships, and the roof was for the fireworks. You could see everything from up here: Manhattan, the Statue, and the whole harbor.
+EDDIE: We only went to the pier for the Bicentennial. Every other year, the roof was ours. You could see everything from up here: Manhattan, the Statue, and the whole harbor.
 TOMMY: Look at it now, though. Look at Manhattan, all lit up like a birthday cake.
 MRS. ESPOSITO: Okay. Before we eat, I want to say something. Tommy, don't make a face.
 TOMMY: I didn't make a face. I was just sitting here.
 MRS. ESPOSITO: You were going to. Listen. I've lived in this building for thirty-one years, and I've complained a lot.
 EDDIE: A lot.
 MRS. ESPOSITO: Eddie, thank you. I've complained about the noise, the sign, the trash, and the beer prices.
-TOMMY: And the sign. Two feet is two feet, as you always say.
+TOMMY: Mostly the sign. Two feet is two feet, as you always say.
 MRS. ESPOSITO: Two feet is two feet, and that's still true. But this summer, I learned something important.
 PRIYA: What did you learn, Dolores?
 MRS. ESPOSITO: When the note came, nobody complained. Everybody helped: Marisol, Kyle, Jesse, Tommy, and even the cat.
@@ -93,7 +93,7 @@ MRS. ESPOSITO: I'm the only secretary on Van Brunt Street, so that's easy.
 PRIYA: To Dolores!
 EDDIE: Now, the lasagna, before it gets cold. My stomach has been waiting since the stairs, and it's an old stomach.
 TOMMY: Dolores, this lasagna... This is incredible. Who taught you how to make it?
-MRS. ESPOSITO: My mother taught me, with these plates, in nineteen sixty-two. That was the year my brother broke one of them.
+MRS. ESPOSITO: My mother taught me in nineteen sixty-two, and we ate it off these plates. That was the year my brother chipped one.
 EDDIE: The famous chip! Everybody in Red Hook has heard about that chip.
 
 [Scene: 10:00 p.m. The older neighbors have gone down. The young ones sit at the end of the table.]
@@ -115,7 +115,7 @@ SAM: Okay, it's my turn now. Have you ever eaten a whole pizza by yourself?
 JESSE: Yes, I have. It was last year, during a very bad week that I don't want to talk about.
 DIEGO: Not yet. But I really want to try someday, maybe on my birthday.
 MARISOL: Not in this house, you won't.
-PRIYA: Here's a harder one. Have you ever lived somewhere for more than ten years?
+PRIYA: Here's a harder one. Have you ever lived somewhere for ten years or more?
 MARISOL: Yes, in this building. I've been here ten years, ever since Diego was born.
 SAM: Never. I moved every two years, first for college and then for jobs. This is the longest I've stayed anywhere as an adult.
 JESSE: Never, not since I left home. I went to college, and then I lived in four apartments in five years. And on a couch.
@@ -140,7 +140,7 @@ SAM: Done.
 MARISOL: Done. Diego, what about you?
 DIEGO: I can't say it out loud, or it won't come true.
 JESSE: Eddie says that on the roof, you can say it. Roof rules.
-DIEGO: Okay. I wish we never have to move.
+DIEGO: Okay. My wish is that we never have to move.
 MARISOL: Me too, baby. Me too.
 JESSE: Then that's the wish, for all twelve plates.
 
@@ -148,7 +148,7 @@ JESSE: Then that's the wish, for all twelve plates.
 
 ## 표현 정리 (낭독하지 않음)
 
-- **현재완료로 경험 말하기** — *Have you ever been to…? / I've never been up there. / I've never used it, not once, until tonight. / I've lived in this building for thirty-one years / This is the longest I've stayed anywhere as an adult.* 과거의 특정 시점 없이 '지금까지'의 경험을 말할 때.
+- **현재완료로 경험 말하기** — *Have you ever been to…? / I've never been up there. / I've never used it, not once. / I've lived in this building for thirty-one years / This is the longest I've stayed anywhere as an adult.* 과거의 특정 시점 없이 '지금까지'의 경험을 말할 때.
 - **과거형과의 차이** — 시점이 분명하면 과거형. *I went once. In two thousand nine.*
 - **Me neither.** — "나도 (안 해 봤어)." 부정문에 동의할 때. 긍정이면 Me too.
 - **화해 표현** — *I'm sorry. For all the complaining. / I'm not apologizing for the rules. / I'm apologizing for the tone. / No hard feelings.*(앙금 없어요) / *kiss and make up*(화해하다, 원래는 '키스하고 화해하다'라는 관용구).
@@ -172,10 +172,10 @@ JESSE: Then that's the wish, for all twelve plates.
 
 ## 한글 해석
 
-에스포지토 부인: 접시 조심해, 디에고. 이탈리아에서 온 거거든. 1955년 거라서 너희 할머니보다 나이가 많아.
+에스포지토 부인: 접시 조심해, 디에고. 1955년에 이탈리아에서 건너온 거라서 너희 할머니보다 나이가 많아.
 디에고: 엄청 조심하고 있어요. 보세요, 안 넘어지려고 로봇처럼 걷고 있어요.
 마리솔: 돌로레스, 정말 아름다워요. 조명이랑 꽃이랑 식탁보까지 전부 영화에 나오는 것 같아요.
-에스포지토 부인: 식탁보도 우리 엄마 거예요. 한 번도 안 썼어요. 단 한 번도. 오늘 밤 전까지는.
+에스포지토 부인: 식탁보도 우리 엄마 거예요. 한 번도 안 썼어요. 단 한 번도. 오늘 밤이 처음이에요.
 마리솔: 한 번도요? 왜요? 서랍에 넣어 두기엔 너무 예쁜데요.
 에스포지토 부인: 늘 특별한 날을 기다렸거든요. 그러다 30년을 기다렸는데, 특별한 날은 끝내 안 오더라고요.
 디에고: 그럼 오늘이 특별한 날이에요?
@@ -183,20 +183,20 @@ JESSE: Then that's the wish, for all twelve plates.
 마리솔: 오늘 밤 몇 명이나 와요?
 에스포지토 부인: 열두 명. 접시가 열두 개니까 딱 열두 명이 와요. 오늘 오후에 세 번 셌어요.
 디에고: 누가 와요? 제가 다 아는 사람이에요?
-에스포지토 부인: 건물 사람 전부 와. 에디, 토미, 지나랑 루카, 프리야랑 샘, 너희 둘, 그리고 제시. 그리고 타샤랑 마커스. 그 둘도 거의 건물 사람이니까.
+에스포지토 부인: 건물 사람 전부 와. 에디, 토미, 지나랑 루카, 프리야랑 샘, 너희 둘, 그리고 제시. 그리고 타샤랑 마커스. 그 둘도 사실상 건물 사람이니까.
 마리솔: 제가 맞게 셌으면… 열한 명이네요. 부인까지 열두 명.
 에스포지토 부인: 나까지 열두 명. 계산 다 했어요. 내가 서기고, 그게 내 일이니까요.
 디에고: 토미 아저씨도 저녁 얘기 알아요?
-에스포지토 부인: 아니. 토미는 옥상에 내 에어컨 고치러 올라오는 줄 알아.
+에스포지토 부인: 아니. 토미는 내 에어컨 고치러 옥상에 올라오는 줄 알아.
 마리솔: 하하! 저 문으로 들어오면 엄청 놀라겠다.
 에스포지토 부인: 잘됐지. 토미는 8달러 맥주로 날 놀라게 했으니까, 이번엔 내가 놀라게 하는 거예요.
 디에고: 뭐 먹어요? 디저트 있다고 해 주세요.
 에스포지토 부인: 내 라자냐, 두 판 통째로. 타샤가 엠파나다 가져오고, 프리야가 사모사 가져와.
 디에고: 라자냐에 엠파나다에 사모사! 역대 최고의 저녁이에요!
 마리솔: 솔직히 제가 들어 본 저녁 중에 제일 뉴욕다운 저녁이네요.
-에스포지토 부인: 그게 핵심이에요. 좋아요, 촛불을 식탁에 올리자. 디에고, 성냥은 내 가방에 있어.
+에스포지토 부인: 그게 핵심이에요. 자, 이제 촛불을 식탁에 올리자. 디에고, 성냥은 내 가방에 있어.
 디에고: 제가 직접 켜도 돼요? 저 이제 열 살이라 그 정도는 할 수 있어요.
-마리솔: 엄마랑 같이 하면 돼. 그리고 조심해야 해.
+마리솔: 엄마랑 같이 하면 돼. 그리고 아주 조심해야 해.
 에스포지토 부인: 온다. 에디가 계단 오르는 소리가 들려. 계단 오를 때 늘 노래를 부르거든.
 마리솔: 정말요? 무슨 노래요?
 에스포지토 부인: 매번 같은 노래, "대니 보이." 아주 천천히 불러. 한 계단에 한 단어씩.
@@ -212,16 +212,16 @@ JESSE: Then that's the wish, for all twelve plates.
 에스포지토 부인: 네, 조금은요. 이제 앉아요.
 프리야: 돌로레스, 정말 대단해요. 초대해 주셔서 너무 감사해요. 사모사 가져왔는데, 우리 엄마 레시피예요.
 에스포지토 부인: 고마워요. 엠파나다 옆에 둬요. 둘이 좋은 친구가 될 것 같으니까.
-에디: 1976년 200주년 이후로 이 옥상에 처음 올라와 봐. 페기랑 바로 여기서 불꽃놀이를 봤지.
+에디: 페기 떠나고 나서 이 옥상에 처음 올라와 봐. 독립기념일마다 페기랑 바로 여기서 불꽃놀이를 봤지.
 프리야: 여기서요? 부두가 아니라요? 다들 물가로 가는 줄 알았어요.
-에디: 부두는 배 보는 데였고, 옥상은 불꽃놀이 보는 데였지. 여기선 다 보였어. 맨해튼, 여신상, 그리고 항구 전체.
+에디: 부두엔 200주년 때만 갔어. 다른 해엔 늘 이 옥상이 우리 자리였지. 여기선 다 보였어. 맨해튼, 여신상, 그리고 항구 전체.
 토미: 근데 지금 저것 좀 봐요. 맨해튼이 생일 케이크처럼 불이 다 켜졌어요.
 에스포지토 부인: 자. 먹기 전에 하고 싶은 말이 있어요. 토미, 인상 쓰지 마요.
 토미: 인상 안 썼는데요. 그냥 앉아 있었어요.
 에스포지토 부인: 쓰려고 했잖아요. 들어 봐요. 난 이 건물에서 31년을 살았고, 불평을 많이 했어요.
 에디: 많이.
 에스포지토 부인: 에디, 고마워요. 소음, 간판, 쓰레기, 맥주값에 대해서 불평했죠.
-토미: 그리고 간판. 늘 말씀하시듯이, 2피트는 2피트.
+토미: 주로 간판이죠. 늘 말씀하시듯이, 2피트는 2피트.
 에스포지토 부인: 2피트는 2피트예요. 그건 지금도 맞아요. 그런데 이번 여름에 중요한 걸 배웠어요.
 프리야: 뭘 배우셨어요, 돌로레스?
 에스포지토 부인: 쪽지가 왔을 때 아무도 불평하지 않았어요. 다들 도왔죠. 마리솔, 카일, 제시, 토미, 고양이까지.
@@ -245,7 +245,7 @@ JESSE: Then that's the wish, for all twelve plates.
 프리야: 돌로레스를 위하여!
 에디: 이제 라자냐. 식기 전에. 내 배가 계단에서부터 기다렸는데, 늙은 배라고.
 토미: 돌로레스, 이 라자냐… 이거 대단하네요. 누가 만드는 법을 가르쳐 줬어요?
-에스포지토 부인: 우리 엄마가 이 접시들로 가르쳐 줬어요. 1962년에요. 우리 오빠가 접시 하나를 깨뜨린 해였죠.
+에스포지토 부인: 1962년에 우리 엄마가 가르쳐 줬어요. 이 접시에 담아 먹었죠. 우리 오빠가 접시 하나 이를 빠뜨린 해였어요.
 에디: 그 유명한 이 빠진 접시! 레드훅 사람이면 다 그 얘기 들었지.
 제시: 자, 게임할 사람? 테스가 가르쳐 준 건데, "해 본 적 있어?"라는 게임이에요.
 샘: 어떻게 하는 건데? 점수도 있어?
@@ -264,7 +264,7 @@ JESSE: Then that's the wish, for all twelve plates.
 제시: 네, 있어요. 작년에, 말하고 싶지 않은 아주 힘든 한 주에요.
 디에고: 아직요. 근데 언젠가 꼭 해 보고 싶어요. 제 생일에라도요.
 마리솔: 우리 집에선 어림없어.
-프리야: 더 어려운 거. 한곳에서 10년 넘게 살아 본 적 있어?
+프리야: 더 어려운 거. 한곳에서 10년 이상 살아 본 적 있어?
 마리솔: 응, 이 건물. 디에고 태어난 뒤로 10년 여기 살았어.
 샘: 한 번도 없어. 처음엔 대학 때문에, 그다음엔 직장 때문에 2년마다 이사했어. 어른이 되고 나서 여기가 제일 오래 산 곳이야.
 제시: 한 번도 없어요. 집 떠난 뒤로는요. 대학 갔다가, 5년 동안 집 네 군데에서 살았어요. 그리고 소파 하나.
