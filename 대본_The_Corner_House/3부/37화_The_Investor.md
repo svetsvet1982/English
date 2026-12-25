@@ -18,19 +18,19 @@
 [Scene: Saturday, 8:00 a.m. A diner on Court Street. A woman in her fifties waits in a booth.]
 
 TERESA: Mr. Russo? Thank you for coming. I know it's early, and I know it's a Saturday.
-TOMMY: Call me Tommy, because everybody does. This is Marisol, and she's the president of our tenants' association.
+TOMMY: Call me Tommy. Everybody does. This is Marisol. She's the president of our tenants' association.
 MARISOL: Nice to meet you, Teresa. Thank you for calling Tommy last night.
 TERESA: Thank you for meeting me. I wasn't sure you would come, especially after the note.
 TOMMY: The note scared everybody, but it helped. We started organizing because of it.
-TERESA: Good, because that's why I wrote it. I couldn't stop the sale, but I could still warn you.
-MARISOL: Why couldn't you stop it? You're Sal's daughter too, so you should have a say.
-TERESA: My brother has power of attorney. My father signed it in twenty twenty-two, before his memory got bad, so Richie can make decisions alone.
+TERESA: Good. That's why I wrote it. I couldn't stop the sale, but I could still warn you.
+MARISOL: Why couldn't you stop it? You're Sal's daughter too. Don't you get a say?
+TERESA: My brother has power of attorney. My father signed it in twenty twenty-two, before his memory got bad. So Richie can make decisions on his own.
 TOMMY: And your father? Does he know what happened to the building?
 TERESA: He doesn't understand anymore. Some days, he thinks it's nineteen eighty, and he asks me if the hardware store is still open.
 TOMMY: Mr. Rizzo's store, right where my bar is now.
 TERESA: Yes. He loved that corner. He bought the building in nineteen seventy, and he was so proud of it.
 MARISOL: Teresa, you said on the phone that Richie didn't tell the truth. What did he lie about?
-TERESA: A few things. First, money. Richie has big debts, because a restaurant he opened in New Jersey failed, and then another one failed too.
+TERESA: A few things. First, money. Richie has big debts. He opened a restaurant in New Jersey, and it failed. Then another one failed too.
 TOMMY: So he needed cash, and he needed it fast.
 TERESA: Fast. He told the family it was the best price, but it wasn't. It was the fastest price.
 MARISOL: And the second thing?
@@ -44,7 +44,7 @@ TERESA: Good, I'm glad. And now the third thing, which is the most important one
 MARISOL: Go ahead. We're listening.
 TERESA: In twenty twenty-three, my father wrote a letter by hand. It was to the family, and it was about the building.
 TOMMY: What did it say?
-TERESA: Here, I made a copy for you. Please, read it.
+TERESA: Here, I made a copy for you. Please read it.
 MARISOL: "To my children. If you ever sell this building, offer it first to the people who live in it. They made it a home. I only made it a building. Sal."
 TOMMY: He wrote that? Sal really wrote that?
 TERESA: He showed it to me at Christmas that year. He said, "Make sure Richie reads this."
@@ -52,10 +52,10 @@ MARISOL: And did Richie read it?
 TERESA: He read it, and then he laughed. He said, "Tenants can't buy a building, Pop. They can't even pay rent on time."
 TOMMY: That son of a...
 TERESA: I know. Believe me, I know.
-MARISOL: Teresa, is this letter legal? Is it part of the will, or some kind of contract?
-TERESA: No, it's not legal, and a lawyer never saw it. It's just... his wish.
-MARISOL: Then it can't stop the sale, because the sale is already closed.
-TERESA: I know, and I'm not trying to stop it, because it's too late. But I wanted you to know what he wanted.
+MARISOL: Teresa, is this letter legally binding? Is it part of the will, or some kind of contract?
+TERESA: No, it's not binding. A lawyer never even saw it. It's just... his wish.
+MARISOL: Then it can't stop the sale. The sale has already closed.
+TERESA: I know. I'm not trying to stop it. It's too late for that. But I wanted you to know what he wanted.
 TOMMY: Why are you telling us all this? You're going to have problems with your brother.
 TERESA: I already have problems with my brother. I've had them since we were kids.
 MARISOL: Can I keep this copy for our records? We're keeping a file on everything now.
@@ -69,17 +69,17 @@ WHITLOCK: Good morning. Mr. Russo, I presume? I'm Grant Whitlock, from Harborlin
 TOMMY: Mr. Whitlock. Come in. We're not open yet, but come in anyway.
 WHITLOCK: Thank you, I appreciate it. I hope I'm not interrupting your morning.
 TOMMY: You are, but that's okay. This is Marisol Reyes, our tenants' association president, and this is Mrs. Esposito, our secretary.
-WHITLOCK: A pleasure, Ms. Reyes. Mrs. Esposito. I received your association's letter last week, and I want to thank you for writing.
-MARISOL: Thank you for coming, Mr. Whitlock. We have some questions that we'd like to ask you.
+WHITLOCK: A pleasure, Ms. Reyes. Mrs. Esposito. I received your association's letter last week, and I wanted to thank you personally for writing.
+MARISOL: Thank you for coming, Mr. Whitlock. We have a few questions we'd like to ask you.
 WHITLOCK: Of course. And please, call me Grant.
 MRS. ESPOSITO: We'll call you Mr. Whitlock for now. If you don't mind.
 WHITLOCK: Not at all. Whatever you prefer is fine with me.
 TOMMY: Can I get you anything before we start? Coffee, maybe?
 WHITLOCK: Coffee would be lovely, thank you.
 MRS. ESPOSITO: Are you sure about that? Tommy made it.
-WHITLOCK: I'm sure. I've had a lot of bad coffee in my career, so I'm sure I'll survive one more cup.
+WHITLOCK: I'm sure. I've had a lot of bad coffee in my career. I think I'll survive one more cup.
 MARISOL: Mr. Whitlock, here's our first question. What exactly are your plans for the building?
-WHITLOCK: That's a fair question. Our plan is to invest in the property, because it's a beautiful building, but it hasn't been maintained very well.
+WHITLOCK: That's a fair question. Our plan is to invest in the property. It's a beautiful building, but it hasn't been very well maintained.
 MRS. ESPOSITO: That's true, I'll give you that. The boiler is from nineteen ninety-two.
 WHITLOCK: Exactly. The boiler, the roof, the windows, and the electrical system are all old, and we intend to modernize all of it.
 MARISOL: Would you mind telling us the timeline? And how it's going to affect the tenants who live here?
@@ -90,7 +90,7 @@ MARISOL: And what about the vacant apartments, Three B and Four C?
 WHITLOCK: Those will be fully renovated, with new kitchens and new bathrooms, and then we'll rent them.
 MARISOL: At what rent?
 WHITLOCK: At market rate, as you'd probably expect.
-MARISOL: Mr. Whitlock, I'm sure you know there's an overcharge complaint for Three B with the state. The apartment may still be rent-stabilized.
+MARISOL: Mr. Whitlock, I'm sure you know there's an overcharge complaint on file with the state for Three B. The apartment may still be rent-stabilized.
 WHITLOCK: I'm aware of the complaint, and our lawyers are reviewing it. I'd prefer not to comment on that while it's pending.
 MARISOL: I understand. But did you know about the complaint before you bought the building?
 WHITLOCK: I'm afraid I can't discuss the details of the acquisition.
@@ -109,18 +109,18 @@ WHITLOCK: Yes, I've seen your lease. The rent is... quite low for the location.
 TOMMY: It's low because I've been here twenty years, and because Sal was fair to me.
 WHITLOCK: I'm sure Mr. Cappello was very fair. We'll discuss the renewal terms closer to the date.
 TOMMY: Can you at least give me an idea? Some kind of number?
-WHITLOCK: I'd rather not speculate today, because market conditions change.
+WHITLOCK: I'd rather not speculate today. Market conditions change.
 TOMMY: Mr. Whitlock, I have twenty people who depend on this bar, between the staff, the customers, and the block. I need to plan.
-WHITLOCK: I appreciate that, so let me be honest with you. The current rent is well below market, and any renewal will reflect that.
+WHITLOCK: I appreciate that. So let me be honest with you. The current rent is well below market, and any renewal will reflect that.
 TOMMY: Well below market. Okay. So, a lot.
 WHITLOCK: I'd say "significantly." But we're always open to conversation.
-MARISOL: One more question. Some owners offer tenants money to leave, which people call buyouts. Is that part of your plan?
-WHITLOCK: We may offer voluntary relocation packages to tenants who might prefer to move. It would be entirely voluntary, of course.
+MARISOL: One more question. Some owners offer tenants money to leave. People call them buyouts. Is that part of your plan?
+WHITLOCK: We may offer voluntary relocation packages to tenants who would prefer to move. It would be entirely voluntary, of course.
 MRS. ESPOSITO: Voluntary. So you're telling us that you're not forcing anybody out.
 WHITLOCK: Absolutely not. That would be illegal, and it's not how we do business.
 MARISOL: Then let me say this clearly. Mr. O'Neill has lived here since nineteen seventy-four, and Mrs. Esposito since ninety-five. I've been here ten years, and we are not interested in leaving.
 WHITLOCK: I hear you, Ms. Reyes, and I respect that.
-MARISOL: And we expect the building to stay safe and livable during construction, which means heat, hot water, and quiet hours.
+MARISOL: And we expect the building to stay safe and livable during construction. That means heat, hot water, and quiet hours.
 WHITLOCK: You have my word.
 MRS. ESPOSITO: In writing, please.
 WHITLOCK: In writing. Of course.
@@ -133,11 +133,11 @@ WHITLOCK: ...Some of them, but not all of them.
 TOMMY: We know all of ours, every single one, even the cat. That's what you bought here, not just a pile of bricks.
 WHITLOCK: That's... a nice way to put it, Mr. Russo.
 MRS. ESPOSITO: It's not nice. It's true.
-WHITLOCK: Well, I should go, because I have another building in Bushwick at eleven. Thank you for the coffee.
-TOMMY: So how was it?
+WHITLOCK: Well, I should go. I have another building to see in Bushwick at eleven. Thank you for the coffee.
+TOMMY: So how was the coffee?
 WHITLOCK: Honestly? It was terrible. But thank you.
-MRS. ESPOSITO: Finally, an honest answer from the man.
-MARISOL: We'll expect the inspection schedule in writing, Mr. Whitlock, so please don't forget.
+MRS. ESPOSITO: Finally, an honest answer out of him.
+MARISOL: We'll expect that inspection schedule in writing, Mr. Whitlock. Please don't forget.
 WHITLOCK: You'll have it by Friday. Good day, everyone.
 TOMMY: Westchester. He doesn't even know his own neighbors, and now he owns ours.
 
@@ -146,7 +146,7 @@ TOMMY: Westchester. He doesn't even know his own neighbors, and now he owns ours
 ## 표현 정리 (낭독하지 않음)
 
 - **격식체 요청** — *Would you mind telling us…? / We'd ask that all inspections be scheduled in writing, with at least twenty-four hours' notice.* (ask that + 주어 + 동사원형: 격식 있는 요구) / *If you don't mind.*
-- **정중한 회피** — *I'd prefer not to comment on that. / I'm afraid I can't discuss… / I'd rather not speculate today, because market conditions change. / You may ask. I may not answer.* 직접 "No"라고 하지 않고 거절하는 표현들.
+- **정중한 회피** — *I'd prefer not to comment on that. / I'm afraid I can't discuss… / I'd rather not speculate today. / You may ask. I may not answer.* 직접 "No"라고 하지 않고 거절하는 표현들.
 - **완곡한 숫자 표현** — *quite low for the location / well below market / significantly* — "엄청 올리겠다"를 돌려 말한 것.
 - **호칭 전환** — *Please, call me Grant.*(이름으로 부르라는 친근함의 제안) ↔ *We'll call you Mr. Whitlock for now.*(아직은 거리를 두겠다는 뜻). 영어에서 존대는 호칭으로 표시된다.
 - **I presume?** — "~씨 맞으시죠?" 격식체 확인.
@@ -174,14 +174,14 @@ TOMMY: Westchester. He doesn't even know his own neighbors, and now he owns ours
 테레사: 만나 주셔서 감사해요. 와 주실지 몰랐어요. 특히 그 쪽지 일도 있고요.
 토미: 그 쪽지 때문에 다들 겁먹었죠. 근데 도움이 됐어요. 그것 덕분에 조직을 만들기 시작했거든요.
 테레사: 다행이에요. 그래서 쓴 거니까요. 매각을 막을 순 없었지만, 경고는 할 수 있었죠.
-마리솔: 왜 막을 수 없었어요? 당신도 살의 딸이잖아요. 그러니 발언권이 있어야죠.
-테레사: 오빠가 위임장을 갖고 있어요. 아버지가 기억이 나빠지기 전인 2022년에 서명하셨어요. 그래서 리치는 혼자 결정할 수 있어요.
+마리솔: 왜 막을 수 없었어요? 테레사 씨도 살의 딸이잖아요. 발언권이 없나요?
+테레사: 오빠가 위임장을 갖고 있어요. 아버지가 기억이 나빠지기 전인 2022년에 서명하셨어요. 그래서 리치가 혼자서 결정할 수 있어요.
 토미: 그럼 아버님은요? 건물이 어떻게 됐는지 알고 계세요?
 테레사: 이제 이해를 못 하세요. 어떤 날은 1980년인 줄 아시고, 철물점이 아직 하냐고 물어보세요.
-토미: 리조 씨 가게요. 딱 지금 내 바 자리죠.
+토미: 리조 씨 가게요. 딱 지금 제 바가 있는 자리죠.
 테레사: 네. 아버지는 그 모퉁이를 사랑하셨어요. 1970년에 그 건물을 사셨고, 정말 자랑스러워하셨죠.
 마리솔: 테레사, 전화로 리치가 진실을 말하지 않았다고 하셨죠. 뭘 거짓말했나요?
-테레사: 몇 가지요. 첫째, 돈이요. 리치는 큰 빚이 있어요. 뉴저지에 차린 식당이 망했고, 그다음 것도 망했거든요.
+테레사: 몇 가지요. 첫째, 돈이요. 리치는 빚이 많아요. 뉴저지에 식당을 차렸는데 망했어요. 그다음 식당도 망했고요.
 토미: 그러니까 현금이 필요했군요. 그것도 급하게.
 테레사: 급하게요. 가족들한텐 최고 가격이라고 했지만, 아니었어요. 제일 빨리 받을 수 있는 가격이었죠.
 마리솔: 그럼 두 번째는요?
@@ -203,31 +203,31 @@ TOMMY: Westchester. He doesn't even know his own neighbors, and now he owns ours
 테레사: 읽었어요. 그러고는 웃었어요. "세입자들은 건물 못 사요, 아버지. 월세도 제때 못 내는데요"라고 했어요.
 토미: 그 개자…
 테레사: 알아요. 정말, 알아요.
-마리솔: 테레사, 이 편지가 법적 효력이 있어요? 유언장의 일부예요, 아니면 일종의 계약서예요?
-테레사: 아니요, 법적 효력은 없어요. 변호사는 본 적도 없고요. 그냥… 아버지의 바람이에요.
+마리솔: 테레사, 이 편지가 법적 구속력이 있어요? 유언장의 일부예요, 아니면 일종의 계약서예요?
+테레사: 아니요, 구속력은 없어요. 변호사가 본 적도 없고요. 그냥… 아버지의 바람이에요.
 마리솔: 그럼 매각을 막을 순 없겠네요. 매매가 이미 끝났으니까요.
-테레사: 알아요. 너무 늦었으니 막으려는 게 아니에요. 그래도 아버지가 뭘 원하셨는지 알려 드리고 싶었어요.
+테레사: 알아요. 막으려는 게 아니에요. 이미 너무 늦었죠. 그래도 아버지가 뭘 원하셨는지 알려 드리고 싶었어요.
 토미: 왜 우리한테 이걸 다 말해 주는 거예요? 오빠랑 문제가 생길 텐데.
 테레사: 오빠랑은 이미 문제가 있어요. 어릴 때부터 그랬어요.
 마리솔: 이 사본 기록용으로 제가 가져도 될까요? 요즘은 모든 걸 파일로 모으고 있거든요.
 테레사: 가지세요. 그리고 혹시 증인이든 뭐든 제가 필요하시면, 그냥 전화 주세요.
-토미: 고마워요, 테레사. 아버님은 좋은 분이셨어요. 이번 일로 당신을 자랑스러워하실 거예요.
+토미: 고마워요, 테레사. 아버님은 좋은 분이셨어요. 이번 일로 테레사 씨를 자랑스러워하실 거예요.
 테레사: 여러분 모두를 자랑스러워하실 거예요. 그래서 제가 오늘 아침 여기 온 거예요.
 휘틀록: 안녕하십니까. 루소 씨 맞으시죠? 하버라인 캐피털의 그랜트 휘틀록입니다.
 토미: 휘틀록 씨. 들어오세요. 아직 문 안 열었는데, 그래도 들어오세요.
-휘틀록: 감사합니다, 고맙습니다. 아침 시간에 방해가 되지 않았으면 좋겠군요.
+휘틀록: 감사합니다. 정말 고맙습니다. 아침 시간에 방해가 되지 않았으면 좋겠군요.
 토미: 방해 맞아요. 그래도 괜찮아요. 이쪽은 우리 세입자 협회 회장 마리솔 레예스, 그리고 이쪽은 우리 서기 에스포지토 부인이에요.
-휘틀록: 반갑습니다, 레예스 씨. 에스포지토 부인. 지난주에 협회에서 보내 주신 편지 받았습니다. 써 주셔서 감사드리고 싶었습니다.
-마리솔: 와 주셔서 감사해요, 휘틀록 씨. 여쭤보고 싶은 질문이 몇 가지 있어요.
+휘틀록: 반갑습니다, 레예스 씨. 에스포지토 부인. 지난주에 협회에서 보내 주신 편지 받았습니다. 써 주셔서 직접 감사 인사를 드리고 싶었습니다.
+마리솔: 와 주셔서 감사해요, 휘틀록 씨. 여쭤보고 싶은 게 몇 가지 있어요.
 휘틀록: 물론이죠. 그리고 그냥 그랜트라고 불러 주세요.
 에스포지토 부인: 당분간은 휘틀록 씨라고 부를게요. 괜찮으시다면요.
 휘틀록: 전혀 상관없습니다. 편하신 대로 하시면 저는 괜찮습니다.
 토미: 시작하기 전에 뭐 드릴까요? 커피라도?
 휘틀록: 커피 좋죠, 감사합니다.
 에스포지토 부인: 정말 괜찮으시겠어요? 토미가 끓인 건데요.
-휘틀록: 정말입니다. 일하면서 맛없는 커피를 많이 마셔 봤으니, 한 잔 더 마셔도 살아남을 겁니다.
+휘틀록: 정말입니다. 일하면서 맛없는 커피를 많이 마셔 봤습니다. 한 잔 더 마셔도 살아남을 것 같군요.
 마리솔: 휘틀록 씨, 첫 번째 질문이에요. 건물에 대한 계획이 정확히 뭔가요?
-휘틀록: 타당한 질문입니다. 저희 계획은 이 부동산에 투자하는 겁니다. 아름다운 건물이지만, 관리가 잘 되지 않았거든요.
+휘틀록: 타당한 질문입니다. 저희 계획은 이 부동산에 투자하는 겁니다. 아름다운 건물이지만, 관리가 그다지 잘 되지 않았죠.
 에스포지토 부인: 그건 맞아요, 인정할게요. 보일러가 1992년식이에요.
 휘틀록: 바로 그겁니다. 보일러, 지붕, 창문, 전기 설비가 전부 낡았고, 저희는 그걸 전부 현대화할 생각입니다.
 마리솔: 일정을 말씀해 주실 수 있을까요? 그리고 여기 사는 세입자들에게 어떤 영향이 있는지도요?
@@ -238,7 +238,7 @@ TOMMY: Westchester. He doesn't even know his own neighbors, and now he owns ours
 휘틀록: 그 집들은 새 부엌, 새 욕실로 전면 리모델링하고, 그다음 임대할 겁니다.
 마리솔: 월세는 얼마로요?
 휘틀록: 시세로요. 아마 예상하시겠지만요.
-마리솔: 휘틀록 씨, 3B에 대해 주 정부에 과다 청구 이의 제기가 있다는 건 아실 거예요. 그 집은 아직 임대료 안정화 아파트일 수 있어요.
+마리솔: 휘틀록 씨, 3B 건으로 주 정부에 과다 청구 이의 제기가 접수돼 있다는 건 아실 거예요. 그 집은 아직 임대료 안정화 아파트일 수 있어요.
 휘틀록: 이의 제기는 알고 있고, 저희 변호사들이 검토 중입니다. 진행 중인 사안이라 말씀드리지 않는 편이 좋겠습니다.
 마리솔: 이해해요. 그런데 건물을 사기 전에 그 이의 제기를 알고 계셨어요?
 휘틀록: 유감스럽지만 인수 세부 사항은 말씀드릴 수 없습니다.
@@ -257,18 +257,18 @@ TOMMY: Westchester. He doesn't even know his own neighbors, and now he owns ours
 토미: 낮은 건 내가 여기서 20년을 있었고, 살이 나한테 공정했기 때문이에요.
 휘틀록: 카펠로 씨가 아주 공정하셨겠죠. 갱신 조건은 날짜가 가까워지면 논의하겠습니다.
 토미: 감이라도 좀 줄 수 있어요? 숫자 같은 거요?
-휘틀록: 시장 상황은 변하니까 오늘은 추측하지 않겠습니다.
+휘틀록: 오늘은 추측하지 않는 편이 좋겠습니다. 시장 상황은 변하니까요.
 토미: 휘틀록 씨, 직원, 손님, 이 블록까지, 이 바에 기대는 사람이 스무 명이에요. 계획을 세워야 한다고요.
-휘틀록: 그 점은 이해합니다. 그러니 솔직히 말씀드리죠. 현재 월세는 시세보다 한참 낮고, 갱신하게 되면 그게 반영될 겁니다.
+휘틀록: 그 점은 이해합니다. 그러니 솔직하게 말씀드리죠. 현재 월세는 시세보다 한참 낮고, 갱신하게 되면 그게 반영될 겁니다.
 토미: 시세보다 한참 낮다. 알겠어요. 그러니까, 많이.
 휘틀록: "상당히"라고 하겠습니다. 하지만 대화는 언제든 열려 있습니다.
-마리솔: 질문 하나 더요. 어떤 집주인들은 세입자에게 나가라고 돈을 주는데, 그걸 바이아웃이라고 하죠. 그것도 계획에 있나요?
-휘틀록: 이사하는 걸 선호하실 세입자분들께 자발적 이주 패키지를 제안할 수도 있습니다. 물론 전적으로 자발적인 겁니다.
+마리솔: 질문 하나 더요. 어떤 집주인들은 세입자에게 나가는 대가로 돈을 주죠. 그걸 바이아웃이라고 해요. 그것도 계획에 있나요?
+휘틀록: 이사를 원하시는 세입자분들께 자발적 이주 패키지를 제안할 수도 있습니다. 물론 전적으로 자발적인 겁니다.
 에스포지토 부인: 자발적. 그러니까 아무도 강제로 내보내지 않는다는 말씀이시죠.
 휘틀록: 절대 아닙니다. 그건 불법이고, 저희가 일하는 방식도 아닙니다.
 마리솔: 그럼 분명히 말씀드릴게요. 오닐 씨는 1974년부터, 에스포지토 부인은 95년부터 여기 사셨어요. 전 10년째고요. 저희는 떠날 생각이 없어요.
 휘틀록: 무슨 말씀인지 압니다, 레예스 씨. 그리고 존중합니다.
-마리솔: 그리고 공사 기간에도 건물이 안전하고 살 만하길 기대합니다. 난방, 온수, 정숙 시간 말이에요.
+마리솔: 그리고 공사 기간에도 건물이 안전하고 살 만하길 기대합니다. 난방, 온수, 정숙 시간을 지켜 주셔야 해요.
 휘틀록: 약속드립니다.
 에스포지토 부인: 서면으로 주세요.
 휘틀록: 서면으로요. 물론이죠.
@@ -278,11 +278,11 @@ TOMMY: Westchester. He doesn't even know his own neighbors, and now he owns ours
 휘틀록: 웨스트체스터요. 왜 물으시죠?
 토미: 이웃들 알아요? 이름을 아세요?
 휘틀록: …몇 명은요. 다는 아니고요.
-토미: 우린 다 알아요. 한 명도 빠짐없이, 고양이까지요. 당신이 여기서 산 건 그거예요. 그냥 벽돌 더미가 아니라.
+토미: 우린 다 알아요. 한 명도 빠짐없이, 고양이까지요. 여기서 사신 건 그거예요. 그냥 벽돌 더미가 아니라.
 휘틀록: 그건… 멋진 표현이군요, 루소 씨.
 에스포지토 부인: 멋진 게 아니에요. 사실이에요.
-휘틀록: 자, 11시에 부시윅에 다른 건물이 있어서 가 봐야겠습니다. 커피 감사합니다.
-토미: 그래서 어땠어요?
+휘틀록: 자, 이만 가 봐야겠습니다. 11시에 부시윅에서 다른 건물을 봐야 해서요. 커피 감사합니다.
+토미: 그래서 커피는 어땠어요?
 휘틀록: 솔직히요? 끔찍했습니다. 그래도 감사합니다.
 에스포지토 부인: 드디어 저 사람한테서 솔직한 대답이 나왔네요.
 마리솔: 점검 일정은 서면으로 기다리겠습니다, 휘틀록 씨. 잊지 마세요.
