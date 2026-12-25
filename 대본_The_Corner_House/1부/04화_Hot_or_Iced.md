@@ -17,7 +17,7 @@
 
 [Scene: Saturday, 11:10 a.m. The Hook. Wet flakes outside the window.]
 
-EDDIE: Tommy, look outside the window. It's snowing out there.
+EDDIE: Tommy, look out the window. It's snowing out there.
 TOMMY: It's not snowing, Eddie. It's... just a little white rain.
 EDDIE: It's snow, and you know it. On Wednesday, it was seventy-five degrees.
 TASHA: I wore shorts on Wednesday. I walked to work in shorts!
@@ -80,7 +80,7 @@ GINA: No, I go to the normal place. It's the cheapest place in the neighborhood.
 TOMMY: Eggs are crazy now. I pay more for eggs than for beer these days.
 EDDIE: Then put the eggs on the board. Eight dollars a pint.
 TASHA: Ha! A pint of eggs. I'd like to see that.
-GINA: Seriously, though. Everything is more expensive than last year, like milk, bread, and coffee.
+GINA: Seriously, though. Everything is more expensive than last year — the milk, the bread, the coffee.
 TOMMY: Coffee too? Is that why my coffee is so bad?
 GINA: No, Dad. Your coffee was bad before the prices went up.
 LUCA: Nonno's coffee is yucky.
@@ -115,7 +115,7 @@ TASHA: Mine is June. The days are long, and you can have drinks on the roof.
 MARCUS: September for me. It has the best weather and the best riding.
 EDDIE: May for me. I got married in May, fifty-one years ago.
 GINA: Aw, Eddie. That's so sweet.
-EDDIE: My Peggy liked May. She always said it smelled the nicest.
+EDDIE: My Peggy liked May. She always said May smelled the sweetest.
 TOMMY: She was right. The trees on the block smell great in May.
 TASHA: Okay, Marcus. What do you want, hot or iced?
 MARCUS: Hot. Definitely hot. I'm not crazy like Gina.
@@ -149,7 +149,7 @@ GINA: Never. Iced forever!
 ## 표현 정리 (낭독하지 않음)
 
 - **seventy-five degrees / thirty-eight** — 미국은 화씨(°F)를 쓴다. 75°F ≈ 24°C, 38°F ≈ 3°C. 섭씨로 바꾸려면 (°F − 32) × 5/9.
-- **비교급·최상급** — *crazier, wetter, colder, bigger, warmer, louder, slower* / *the craziest, the worst, the best, the nicest*. 짧은 형용사는 -er/-est, 불규칙은 bad → worse → the worst, good → better → the best.
+- **비교급·최상급** — *crazier, wetter, colder, bigger, warmer, louder, slower* / *the craziest, the worst, the best, the sweetest*. 짧은 형용사는 -er/-est, 불규칙은 bad → worse → the worst, good → better → the best.
 - **There's a difference.** — "그건 다르지." 비슷해 보이는 두 가지를 구분할 때.
 - **that's for sure** — "그건 확실해." 말 끝에 붙여 강조.
 - **Here we go.** — "또 시작이네." 상대가 익숙한 얘기를 꺼낼 때.
@@ -202,7 +202,7 @@ GINA: Never. Iced forever!
 지나: 안녕, 아빠. 다들 안녕하세요. 와, 여기 따뜻하고 좋다.
 토미: 지나! 그리고 같이 온 게 누구야. 내가 제일 좋아하는 녀석이네!
 루카: 안녕, 논노! 우리 눈 맞으면서 걸어왔어요!
-토미: 이리 와, 루카. 할아버지 꼭 안아 줘. 아이고, 몸이 꽁꽁 얼었네!
+토미: 이리 와, 루카. 논노 꼭 안아 줘. 아이고, 몸이 꽁꽁 얼었네!
 루카: 밖에 눈 와요! 눈송이 잡았어요!
 에디: 혀로 잡았니? 그게 제일 좋은 방법이지.
 루카: 아니요, 코로 잡았어요.
@@ -211,9 +211,9 @@ GINA: Never. Iced forever!
 지나: 아이스커피 주실래요? 큰 걸로요.
 토미: 아이스커피? 밖에 눈 오는데!
 타샤: 내가 뭐랬어요. 그런 사람 있다니까.
-지나: 난 늘 아이스커피 마셔요, 아빠. 따뜻한 커피는 너무 느려.
+지나: 난 늘 아이스커피 마셔요, 아빠. 따뜻한 커피는 너무 느려요.
 에디: 너무 느리다고? 그게 무슨 말이니, 얘야?
-지나: 아이스커피가 더 빨리 마셔지잖아요. 기다릴 시간이 없어요.
+지나: 아이스커피는 더 빨리 마실 수 있잖아요. 기다릴 시간이 없어요.
 토미: 오늘 토요일이야, 얘야. 하루 종일 시간 있잖아.
 지나: 그럼 좋겠네요. 오늘 업무 통화가 세 개예요.
 토미: 토요일에 통화가 세 개? 무슨 일이 그래?
@@ -228,7 +228,7 @@ GINA: Never. Iced forever!
 토미: 탄 데 없이. 알겠습니다, 사장님.
 지나: 고마워요, 아빠. 세상에, 오늘 아침에 장 보러 갔거든요.
 타샤: 어이쿠. 이번엔 얼마나 심했어?
-지나: 심했어요. 달걀 한 판이 7달러예요. 7달러!
+지나: 심했어요. 달걀 한 팩(12개)이 7달러예요. 7달러!
 타샤: 7달러? 우리 가게는 6달러 50센트인데.
 에디: 어디서 장 보는데? 컬럼비아 스트리트 비싼 데?
 지나: 아뇨, 평범한 데 가요. 동네에서 제일 싼 데요.
@@ -251,14 +251,14 @@ GINA: Never. Iced forever!
 지나: 당연히 그러셨겠죠. 돌로레스잖아요.
 마커스: 와. 여기가 밖보다 더 춥네요.
 토미: 문이 열려 있으니까 그렇지, 마커스. 들어오면서 닫아.
-마커스: 죄송해요. 안녕, 지나. 안녕, 루카.
+마커스: 죄송해요. 안녕하세요, 지나. 안녕, 루카.
 루카: 마커스! 마커스 가게에도 눈 와요?
 마커스: 어디에나 눈 와, 꼬마 신사. 내 자전거 위에도 눈 온다니까.
 지나: 장사는 어때요, 마커스? 이런 날씨엔 한가해요?
 마커스: 추운 날엔 좀 한가하죠. 근데 비가 최악이에요. 다들 펑크가 나거든요.
 타샤: 그럼 마커스한텐 뭐가 더 싫어? 눈이야, 비야?
 마커스: 당연히 비요. 눈은 예쁜데, 비는 그냥 축축하잖아요.
-에디: 그럼 바람은? 바람이 제일 최악이지.
+에디: 그럼 바람은? 바람이 제일 고약하지.
 마커스: 맞아요. 밴 브런트 바람은 미쳤어요. 물 쪽에서 곧장 불어오거든요.
 지나: 그래서 3월이 싫어요. 바람 불고, 춥고, 그러다 갑자기 덥고.
 토미: 그럼 제일 좋아하는 달은 뭔데?
@@ -266,12 +266,12 @@ GINA: Never. Iced forever!
 타샤: 난 6월. 해도 길고, 옥상에서 한잔할 수 있잖아.
 마커스: 전 9월요. 날씨도 최고고 자전거 타기도 최고예요.
 에디: 난 5월. 내가 5월에 결혼했거든. 51년 전에.
-지나: 아, 에디. 너무 다정하다.
-에디: 우리 페기가 5월을 좋아했어. 5월 냄새가 제일 좋다고 늘 그랬지.
+지나: 아, 에디. 정말 로맨틱해요.
+에디: 우리 페기가 5월을 좋아했어. 5월 냄새가 제일 향긋하다고 늘 그랬지.
 토미: 맞는 말씀이었어요. 5월이면 블록 나무 냄새가 정말 좋잖아요.
 타샤: 자, 마커스. 뭐 마실래? 따뜻한 걸로, 아이스로?
 마커스: 따뜻한 거요. 무조건 따뜻한 거. 전 지나처럼 미치진 않았어요.
-지나: 야! 아이스커피는 미친 게 아니야. 라이프스타일이지.
+지나: 저기요! 아이스커피는 미친 게 아니에요. 라이프스타일이죠.
 마커스: 눈보라 속 아이스커피는 살려 달라는 비명이죠.
 지나: 그건… 사실 맞는 말일 수도.
 토미: 지나, 5분만 휴대폰 내려놓고 뭐 좀 먹어.
