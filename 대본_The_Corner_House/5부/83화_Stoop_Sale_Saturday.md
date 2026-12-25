@@ -61,12 +61,12 @@ JESSE: It means it lights up, and it makes a little noise, like a spaceship. Or 
 DAVID: Would you take two dollars?
 JESSE: Two fifty, final. It's for the pantry fund, because half of everything goes to eggs.
 DAVID: Two fifty, deal, for eggs. Okay, and you're Sam, right? What are all these frames?
-SAM: They're spreadsheets, the one we used to buy the building. Ten dollars each, and they're signed.
+SAM: It's the spreadsheet we used to buy the building. Ten dollars each, and they're signed.
 DAVID: Wait, you bought the building? This building, the one on the corner?
 SAM: Five households and a land trust did. April twenty-ninth, at twelve twenty-three p.m.
 DAVID: Wow, that's incredible. I read about the boiler in the news, but I didn't know it all worked out. Can I ask you something? Honestly?
 SAM: Sure, go ahead and ask me anything.
-DAVID: My building raised the rent again, the glass one by the water. My lease is up in August, and they want twelve percent more. That's four thousand five hundred for a one-bedroom.
+DAVID: My building, the glass one by the water, raised the rent again. My lease is up in August, and they want twelve percent more. That's four thousand five hundred for a one-bedroom.
 SAM: Twelve percent? That's a lot, even for this neighborhood.
 DAVID: Teo and I can't stay at that price. And I've been thinking. Is there any way... could a building like mine become a co-op?
 SAM: A luxury glass building? Honestly, probably not. Those are owned by big investment funds, and they don't sell to tenants.
@@ -77,7 +77,7 @@ SAM: Then you're exactly the kind of person who should buy one of these. It's te
 DAVID: Ha, okay, I'll buy one, for inspiration. Ten dollars, right?
 SAM: For you, it's twelve, because you work in finance.
 DAVID: That's not how pricing works!
-SAM: It is at this table. And don't worry, the two dollars extra go to eggs.
+SAM: It is at this table. And don't worry, the extra two dollars go to eggs.
 TEO: Dad, can we live here? In the building with the cat?
 DAVID: I don't know, buddy. Maybe not, but we can always come and visit.
 SAM: There's a dog now too, Mango. And there's a stoop sale every year, so you'll have a reason to come back.
@@ -119,19 +119,19 @@ ZOE: Okay, ten dollars. For eggs, and for Walter.
 [Scene: 5:15 p.m. The stoop. The street is open again. Empty tables. A donation truck from the church drives away with leftovers. Mrs. Esposito sits on the top step with the book. Tommy, Diego, Mr. Hayes, and Marisol stand around her.]
 
 MRS. ESPOSITO: Okay, it's time for the final count. Diego, you read it, since you kept the book all day.
-DIEGO: Total sales: two thousand, three hundred and forty dollars. That's more than last year, because last year was one thousand six hundred.
+DIEGO: Total sales: two thousand, three hundred and forty dollars. That's more than last year, which was one thousand six hundred.
 TOMMY: That's seven hundred more than last year, in just one day!
-DIEGO: And half goes to the pantry for eggs, so that's one thousand one hundred and seventy dollars. Gloria said eggs are four dollars a dozen now. So that's... two hundred and ninety dozen. Almost.
+DIEGO: And half goes to the pantry for eggs, so that's one thousand one hundred and seventy dollars. Gloria said eggs are four dollars a dozen now. So that's... a little over two hundred and ninety dozen.
 MR. HAYES: Two hundred and ninety dozen eggs. In December, they only had three hundred dozen for the whole week.
 MARISOL: So this almost doubles a week's eggs. Diego, that's amazing, honey.
 MRS. ESPOSITO: And now it's time for my announcement, as the outgoing president of the Van Brunt Street Block Association, after twenty years.
 TOMMY: Drumroll, please! Somebody give us a drumroll!
 DIEGO: Brrrrrrrr...
 MRS. ESPOSITO: Thank you, Diego. A president needs two things, time and energy. I have time, but I don't have the energy anymore. So I'm choosing two people for one presidency.
-MARISOL: Two people? How can you have two people for one president?
+MARISOL: Two people? How can one presidency have two people?
 MRS. ESPOSITO: The new president is Walter Hayes. He has time, because he's retired, and he drove the B61 for twenty-six years. He knows every stop, every face, and every name on this route.
 MR. HAYES: Me? Dolores, I only moved in on Thursday!
-MRS. ESPOSITO: And you've already sold a hundred and fifty dollars of maps, and you negotiated with Ray. Nobody negotiates with Ray.
+MRS. ESPOSITO: And you've already sold a hundred and fifty dollars' worth of maps, and you negotiated with Ray. Nobody negotiates with Ray.
 TOMMY: Walter! Congratulations, my friend!
 MR. HAYES: I don't know what to say. In my old building, I didn't know one single name, and now I'm the president?
 MRS. ESPOSITO: And there's also a youth president, for energy and for the future. Diego Reyes.
@@ -140,7 +140,7 @@ MRS. ESPOSITO: It is now, because I just made it. It's in the bylaws of the bloc
 DIEGO: I'm a president! Mom! I'm a president!
 MARISOL: Mijo... oh my God. Dolores, are you sure about this? He's only eleven.
 MRS. ESPOSITO: He kept the book all day and wrote down every sale, and he calculated the eggs. He knows every name, every price, and every rule. He's ready.
-TOMMY: Eddie called it last night, you know, because he said it would be Diego. But nobody saw Walter coming, not one of us.
+TOMMY: Eddie called it last night, you know. He said it would be Diego. But nobody saw Walter coming, not one of us.
 MRS. ESPOSITO: Walter, Diego, here. This is the clipboard, the old one from nineteen ninety-five. I'm keeping the big one for the co-op minutes.
 MR. HAYES: Thank you for the clipboard, Dolores. I'll take good care of it, I promise.
 DIEGO: Can I hold it too, sometimes?
@@ -186,7 +186,7 @@ DIEGO: Deal. Next stop: Van Brunt and Pioneer!
 레이: 좋은 아침, 꼬마 신사. 그리고 접시의 숙녀분, 에스포지토 부인. 마음 바뀌셨어요? 80달러 제안은 아직 유효해요.
 에스포지토 부인: 접시는 안 팔아요, 레이 씨. 작년 8월에 옥상에서 열두 명을 대접했으니, 이제 은퇴했어요. 명예롭게요.
 레이: 아쉽네요. 좋아요, 또 뭐가 있어요? 1970년 금전 등록기가 있다던데요, 주철로 된 거요.
-디에고: 그건 안 팔아요! 역사예요! 바로 가요!
+디에고: 그건 안 팔아요! 역사예요! 바에 둘 거예요!
 레이: 값만 맞으면 다 팔리는 거야, 꼬마야. 150 줄게.
 에스포지토 부인: 다는 아니에요, 레이 씨. 오늘 아침에 살이 토미를 통해 그렇게 말했으니까, 공식이에요.
 레이: 200. 그게 제 최종 제안이에요.
@@ -211,21 +211,21 @@ DIEGO: Deal. Next stop: Van Brunt and Pioneer!
 에스포지토 부인: 그럼 우리 회의에 와서 우리가 어떻게 했는지 배워요. 매달 첫째 월요일이고, 쿠키를 가져와야 해요.
 레이: 회의에 쿠키를요? 제가 왜 쿠키를 가져가요?
 에스포지토 부인: 뇌물이에요, 레이 씨. 모든 것엔 값이 있어요. 사람만 빼고요.
-데이비드: 안녕하세요, 제시 맞죠? 작년에? 레모네이드 하던 분 맞죠?
+데이비드: 안녕하세요, 제시 맞죠? 작년에 봤던? 레모네이드 팔던 분 맞죠?
 제시: 데이비드, 그리고 테오도! 많이 컸네! 작년엔 엄청난 공룡 팬이었잖아.
 테오: 아직 공룡 팬이에요. 근데 이젠 우주도 좋아요. 우주가 더 크니까요.
 제시: 우주 멋지지! 그럼 이거 꼭 필요하겠다, 로켓 램프. 3달러고, 작동해. 대체로.
 데이비드: '대체로'가 정확히 무슨 뜻이에요?
 제시: 불이 켜지고, 작은 소리도 나요. 우주선처럼요. 날에 따라서는 냉장고처럼요.
 데이비드: 2달러에 주실래요?
-제시: 2달러 50센트, 최종이에요. 팬트리 기금이거든요. 전부 절반은 달걀로 가요.
+제시: 2달러 50센트, 최종이에요. 팬트리 기금이거든요. 뭘 팔든 절반은 달걀로 가요.
 데이비드: 2달러 50, 좋아요, 달걀을 위해. 그리고 샘 씨 맞죠? 이 액자들은 다 뭐예요?
-샘: 스프레드시트예요. 건물을 살 때 쓴 거요. 하나에 10달러고, 사인 포함이에요.
+샘: 건물을 살 때 쓴 스프레드시트예요. 하나에 10달러고, 사인 포함이에요.
 데이비드: 잠깐, 건물을 샀다고요? 이 건물을요, 모퉁이에 있는 거요?
 샘: 다섯 가구랑 랜드 트러스트가요. 4월 29일 오후 12시 23분에요.
 데이비드: 와, 대단하네요. 보일러 기사는 뉴스에서 읽었는데, 다 잘 해결된 줄은 몰랐어요. 하나 물어봐도 돼요? 솔직하게요?
 샘: 그럼요, 뭐든 물어보세요.
-데이비드: 우리 건물이 또 월세를 올렸어요. 물가에 있는 유리 건물이요. 8월에 계약이 끝나는데, 12퍼센트 더 달래요. 원룸 하나에 4,500이에요.
+데이비드: 우리 건물, 물가에 있는 유리 건물이요, 거기가 또 월세를 올렸어요. 8월에 계약이 끝나는데, 12퍼센트 더 달래요. 침실 하나짜리가 4,500이에요.
 샘: 12퍼센트요? 이 동네 기준으로도 많이 올렸네요.
 데이비드: 테오랑 저는 그 가격엔 못 버텨요. 그래서 생각해 봤는데요. 혹시 방법이… 우리 같은 건물도 협동조합이 될 수 있을까요?
 샘: 고급 유리 건물이요? 솔직히 아마 안 될 거예요. 그런 건 대형 투자 펀드 소유라서, 세입자한테 안 팔아요.
@@ -236,7 +236,7 @@ DIEGO: Deal. Next stop: Van Brunt and Pioneer!
 데이비드: 하, 좋아요, 하나 살게요. 영감을 위해서요. 10달러 맞죠?
 샘: 데이비드 씨한테는 12달러요. 금융업에 계시니까요.
 데이비드: 가격은 그렇게 매기는 게 아니잖아요!
-샘: 이 테이블에선 그래요. 걱정 마세요, 2달러 더 받은 건 달걀로 가요.
+샘: 이 테이블에선 그래요. 걱정 마세요, 더 받은 2달러는 달걀로 가요.
 테오: 아빠, 우리 여기 살면 안 돼요? 고양이 있는 건물에서요?
 데이비드: 모르겠다, 꼬마야. 아마 안 될 거야. 그래도 언제든 놀러 올 순 있어.
 샘: 이제 개도 있어, 망고. 그리고 해마다 스툽 세일도 있으니까, 다시 올 이유가 있지.
@@ -272,16 +272,16 @@ DIEGO: Deal. Next stop: Van Brunt and Pioneer!
 에디: 아니, 10달러. 절반은 달걀로 가니까. 그게 오늘 규칙이야.
 조이: 좋아요, 10달러. 달걀을 위해서, 그리고 월터를 위해서요.
 에스포지토 부인: 좋아요, 최종 집계할 시간이에요. 디에고, 네가 읽어. 하루 종일 장부를 썼으니까.
-디에고: 총 판매액: 2,340달러. 작년보다 많아요. 작년엔 1,600달러였거든요.
+디에고: 총 판매액: 2,340달러. 작년보다 많아요. 작년엔 1,600달러였어요.
 토미: 작년보다 700이나 많아, 딱 하루 만에!
-디에고: 그리고 절반은 팬트리 달걀용이니까, 1,170달러예요. 글로리아가 요즘 달걀이 한 판에 4달러래요. 그럼… 290판이에요. 거의요.
-헤이스 씨: 달걀 290판. 12월엔 일주일 내내 300판밖에 없었는데.
+디에고: 그리고 절반은 팬트리 달걀용이니까, 1,170달러예요. 글로리아가 요즘 달걀이 한 판에 4달러래요. 그럼… 290판이 조금 넘어요.
+헤이스 씨: 달걀 290판이라. 12월엔 일주일 내내 300판밖에 없었는데.
 마리솔: 그럼 이걸로 일주일 치 달걀이 거의 두 배가 되는 거네. 디에고, 대단하다, 얘야.
 에스포지토 부인: 그리고 이제 내 발표 시간이에요. 20년 만에 물러나는 밴 브런트 스트리트 블록 협회 회장으로서요.
 토미: 두구두구 부탁해요! 누가 두구두구 좀 해 줘요!
 디에고: 두르르르르…
 에스포지토 부인: 고마워, 디에고. 회장에게는 두 가지가 필요해요. 시간과 에너지. 난 시간은 있지만, 이제 에너지가 없어요. 그래서 회장직 하나에 두 사람을 고를 거예요.
-마리솔: 두 사람이요? 회장 한 자리에 어떻게 두 사람이에요?
+마리솔: 두 사람이요? 회장 한 자리에 어떻게 두 사람이 앉아요?
 에스포지토 부인: 새 회장은 월터 헤이스예요. 은퇴했으니 시간이 있고, 26년 동안 B61을 몰았어요. 이 노선의 모든 정류장, 모든 얼굴, 모든 이름을 알아요.
 헤이스 씨: 저요? 돌로레스, 전 목요일에 이사 왔을 뿐이에요!
 에스포지토 부인: 그리고 벌써 지도를 150달러어치 팔았고, 레이랑 흥정까지 했죠. 아무도 레이랑은 흥정 못 해요.
@@ -293,7 +293,7 @@ DIEGO: Deal. Next stop: Van Brunt and Pioneer!
 디에고: 나 회장이다! 엄마! 나 회장이에요!
 마리솔: 얘야… 세상에. 돌로레스, 정말 괜찮으세요? 겨우 열한 살이에요.
 에스포지토 부인: 하루 종일 장부를 쓰면서 판매 하나하나를 다 적었고, 달걀 계산도 했어요. 모든 이름, 모든 가격, 모든 규칙을 알아요. 준비됐어요.
-토미: 에디가 어젯밤에 맞혔어요. 디에고일 거라고 했거든요. 근데 월터는 아무도 예상 못 했어요, 우리 중 한 명도.
+토미: 에디가 어젯밤에 맞혔어요. 디에고일 거라고 했죠. 근데 월터는 아무도 예상 못 했어요, 우리 중 한 명도.
 에스포지토 부인: 월터, 디에고, 여기요. 클립보드예요. 1995년 거, 옛날 거요. 큰 건 조합 회의록용으로 내가 갖고 있을게요.
 헤이스 씨: 클립보드 고마워요, 돌로레스. 잘 간직할게요, 약속해요.
 디에고: 저도 가끔 들어도 돼요?
