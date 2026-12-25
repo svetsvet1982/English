@@ -18,34 +18,34 @@
 [Scene: Sunday, 9:30 a.m. The ferry crosses the harbor. Wind and spray.]
 
 DIEGO: Mom! The ferry is so fast! Look at the water, it's flying past us!
-MARISOL: Hold the railing, Diego. Use both hands, please, because the boat moves a lot.
+MARISOL: Hold the railing, Diego. Use both hands, please. The boat moves a lot.
 LUCA: Mommy, is that the ocean?
-GINA: Not yet, baby. That's the harbor, and the ocean comes later, after the big bridge.
+GINA: Not yet, baby. That's the harbor. The ocean comes later, after the big bridge.
 TASHA: Gina, where's your phone? I haven't seen it in your hand all morning.
 GINA: It's in my bag, and it's turned off. Completely off, not even on silent.
 TASHA: Off? I don't believe you. Show me, or it didn't happen.
-GINA: Look. Black screen. I took a real day off, and it's my first one in four months.
+GINA: Look. Black screen. I took a real day off. It's my first one in four months.
 MARISOL: Four months! Gina, that's not healthy. You can't keep working like that forever.
 GINA: I know. My dad said that if I check Slack today, he'll throw my phone in the ocean.
 TASHA: He'll do it, too. I once saw him throw a man's phone into a bucket of ice.
 DIEGO: Why? What did the man do?
 TASHA: The man was filming Eddie without asking. Nobody films Eddie without permission, not in Tommy's bar, and definitely not while he's telling a story.
 MARISOL: So how long is the ride out to the beach?
-GINA: It's about an hour from Wall Street, plus our first ferry from Red Hook. So it's almost an hour and a half.
-TASHA: An hour and a half on a boat for the price of a subway ride. That's the best deal in New York.
-MARISOL: It's almost the same price, but there's no traffic and there are no tunnels.
+GINA: It's about an hour from Wall Street, plus our first ferry from Red Hook. So it's about an hour and a half, all in.
+TASHA: An hour and a half on a boat for about the price of a subway ride. That's the best deal in New York.
+MARISOL: It's a little more than the subway, but there's no traffic and there are no tunnels.
 GINA: And no subway has a view like this. Look over there, that's the Verrazzano Bridge.
 LUCA: Big bridge!
 DIEGO: Is it bigger than the Brooklyn Bridge? It looks way bigger.
 MARISOL: Much bigger. When it was built, it was the longest bridge of its kind in the world.
 TASHA: So what's the weather supposed to be like today?
 GINA: Eighty-six and sunny, but windy. The app said fifteen miles an hour, right before I turned my phone off.
-MARISOL: Windy is good, because it'll feel less hot on the sand.
+MARISOL: Windy is good. It won't feel so hot on the sand.
 TASHA: Windy is bad for umbrellas. I've lost three umbrellas at Rockaway, and I'm not losing a fourth.
 DIEGO: Can I swim as soon as we get there?
 MARISOL: Only where there's a lifeguard. That's the rule, and it's not changing.
 DIEGO: But what if there's no lifeguard?
-MARISOL: Then there's no swimming, because the ocean is dangerous without someone watching. You can put your feet in, and that's it.
+MARISOL: Then there's no swimming. The ocean is dangerous when nobody's watching. You can put your feet in, and that's it.
 DIEGO: Just my feet? That's not swimming. That's standing.
 
 [Scene: 11:15 a.m. Rockaway Beach. A sign on the sand.]
@@ -57,11 +57,11 @@ MARISOL: Diego, wait a second. Read that sign first, out loud, so everybody can 
 DIEGO: "Beach closed to swimming. No lifeguard on duty." What? Why is it closed?
 TASHA: There aren't enough lifeguards, again. They close some parts of the beach every summer because of it.
 GINA: But why aren't there enough? It's a great summer job, and you get to sit in the sun all day.
-MARISOL: It's a hard test, because you have to swim very fast in the ocean. And for years, the pay wasn't great.
+MARISOL: The test is hard. You have to swim really fast in the ocean. And for years, the pay wasn't great.
 DIEGO: So where can we swim, then?
 TASHA: Over there. Look, two blocks down. Do you see the tall white chair with the flags?
 DIEGO: I see it! There's a lifeguard sitting on it!
-MARISOL: Then that's where we sit. Come on, and everybody carry something, please.
+MARISOL: Then that's where we sit. Come on, everybody carry something, please.
 GINA: Luca, you carry the bucket. That's your job today, okay?
 LUCA: My bucket! I have a job!
 TASHA: Okay, towels down and umbrella up. Let me push it deep into the sand.
@@ -71,7 +71,7 @@ MARISOL: Famous last words.
 DIEGO: Can I go in now? Please? The lifeguard is right there, and he's watching.
 MARISOL: Okay. Up to your waist, not deeper. And stay where I can see you the whole time.
 DIEGO: Up to my waist. Okay! I promise!
-GINA: Luca, let's go to the water. It's just our feet, so hold my hand.
+GINA: Luca, let's go to the water. Just our feet, okay? Hold my hand.
 LUCA: It's cold! It's so cold!
 GINA: The Atlantic Ocean is always cold, baby, even in July. You'll get used to it.
 TASHA: Whoa! Whoa! The umbrella!
@@ -88,7 +88,7 @@ TASHA: Number four didn't die, though. Number four came back, so it doesn't coun
 DIEGO: Mom! Mom! The lifeguard just blew a whistle! Was it at me?
 MARISOL: Were you too far out? You were past your waist, Diego!
 DIEGO: A wave pushed me! I was standing, and then a wave came, and then suddenly I was deeper.
-MARISOL: Okay. Come back in a little. The waves are big today, because of the wind.
+MARISOL: Okay. Come back in a little. The waves are big today with all this wind.
 DIEGO: The lifeguard is pointing at me. I think he's saying "closer."
 TASHA: Then listen to him. Lifeguards are the boss of the ocean, and nobody argues with them.
 DIEGO: Okay! Closer! Sorry, lifeguard!
@@ -105,7 +105,7 @@ GINA: Okay. So we were sitting on the ferry, and everything was perfect. The sun
 TOMMY: And your phone? Tell me the truth.
 GINA: My phone was off the whole day. I didn't check it once, not even in the bathroom.
 TOMMY: That's a miracle. Somebody write it on the board, with today's date.
-TASHA: Then we got to the beach, and half of it was closed, because there were no lifeguards.
+TASHA: Then we got to the beach, and half of it was closed. There were no lifeguards.
 EDDIE: No lifeguards? In my day, there were lifeguards every fifty yards, and they blew their whistles if you even looked at a big wave.
 TASHA: Not anymore. We had to walk two blocks just to find one.
 GINA: So we were putting the umbrella in the sand, and Tasha said, "It's not going anywhere."
@@ -113,7 +113,7 @@ TOMMY: Uh-oh.
 GINA: Five minutes later, while we were standing in the water, the wind took it.
 TASHA: It was flying through the air like a bird. A big striped bird.
 EDDIE: So where did it land?
-GINA: It didn't land. It was rolling down the beach, and a family was eating lunch, so it almost hit their sandwiches.
+GINA: It didn't land. It was rolling down the beach toward a family that was eating lunch. It almost hit their sandwiches.
 TOMMY: Did it hit them? Please tell me it didn't hit them.
 TASHA: No! A man jumped up and caught it with one hand, like a baseball player.
 EDDIE: The Mets should sign him. They need somebody who can catch.
@@ -127,10 +127,10 @@ GINA: Different. Don't be jealous, Dad.
 TOMMY: I'm not jealous. I'm curious.
 GINA: And while we were eating, Luca fell asleep. He was lying in the sand with a taco still in his hand.
 EDDIE: Ha! That's the best kind of nap there is.
-TASHA: We were packing up when the sky turned dark. There were big clouds, and they moved fast.
+TASHA: We were packing up when the sky turned dark. There were these big clouds, and they were moving fast.
 TOMMY: The storm. Yeah, it came through here at six too. It was twenty minutes of crazy rain.
 GINA: We ran to the ferry, and everybody was running with us. We were the last ones on the boat.
-TASHA: We were soaking wet, all of us. And Luca was still sleeping on my shoulder the whole time, like nothing happened.
+TASHA: We were soaking wet, all of us. And Luca slept on my shoulder the whole time, like nothing happened.
 EDDIE: That boy can sleep through a hurricane, just like his grandfather.
 TOMMY: Hey, I don't sleep through hurricanes.
 EDDIE: You slept through Sandy for two hours. I knocked on your door, and you never answered.
@@ -141,7 +141,7 @@ GINA: My phone was still off, so I just looked at it.
 TOMMY: That's my daughter. A whole day without her phone. I'm so proud of you.
 EDDIE: So what did you learn from all this?
 GINA: That I can turn it off, and the world doesn't end. It just keeps going.
-TASHA: And that Tasha's umbrellas are not safe. I'm saying it before you do.
+TASHA: And that my umbrellas are not safe. I'm saying it before you do.
 GINA: And that I need more days like this. A lot more, and soon.
 
 ---
@@ -175,7 +175,7 @@ GINA: And that I need more days like this. A lot more, and soon.
 ## 한글 해석
 
 디에고: 엄마! 페리 진짜 빨라요! 물 좀 봐요, 휙휙 지나가요!
-마리솔: 난간 잡아, 디에고. 배가 많이 흔들리니까 두 손으로 꼭 잡아.
+마리솔: 난간 잡아, 디에고. 두 손으로 꼭. 배가 많이 흔들리거든.
 루카: 엄마, 저게 바다야?
 지나: 아직 아니야, 아가. 저건 항구고, 바다는 큰 다리 지나서 나와.
 타샤: 지나, 휴대폰 어디 있어? 아침 내내 손에 든 걸 못 봤는데.
@@ -188,21 +188,21 @@ GINA: And that I need more days like this. A lot more, and soon.
 디에고: 왜요? 그 아저씨가 뭘 했는데요?
 타샤: 그 남자가 허락도 없이 에디를 찍고 있었거든. 토미네 바에선 아무도 허락 없이 에디를 못 찍어. 에디가 이야기하는 중이면 더더욱.
 마리솔: 그래서 해변까지 얼마나 걸려?
-지나: 월스트리트에서 한 시간쯤이고, 레드훅에서 타는 첫 페리까지 더하면 거의 한 시간 반이야.
-타샤: 지하철 요금으로 배를 한 시간 반이나 타는 거야. 뉴욕 최고의 거래지.
-마리솔: 가격은 거의 같은데, 차도 안 막히고 터널도 없어.
+지나: 월스트리트에서 한 시간쯤이고, 레드훅에서 타는 첫 페리까지 더하면 다 해서 한 시간 반쯤이야.
+타샤: 지하철 요금 정도로 배를 한 시간 반이나 타는 거야. 뉴욕 최고의 거래지.
+마리솔: 지하철보단 조금 비싸지만, 차도 안 막히고 터널도 없어.
 지나: 그리고 어떤 지하철도 이런 경치는 없지. 저기 봐, 베라자노 다리야.
 루카: 큰 다리!
 디에고: 브루클린 다리보다 커요? 훨씬 커 보여요.
 마리솔: 훨씬 커. 지어졌을 때 그런 종류의 다리 중에서 세계에서 제일 길었어.
 타샤: 그래서 오늘 날씨는 어떻대?
 지나: 화씨 86도에 맑음, 근데 바람이 불어. 휴대폰 끄기 직전에 앱에서 시속 15마일이래.
-마리솔: 바람 부는 건 좋아. 모래 위에서 덜 덥게 느껴질 테니까.
+마리솔: 바람 부는 건 좋아. 모래 위에서 그렇게 덥진 않을 거야.
 타샤: 바람은 파라솔한테 안 좋아. 로커웨이에서 파라솔을 세 개나 잃어버렸는데, 네 번째는 절대 안 잃어버릴 거야.
 디에고: 도착하자마자 수영해도 돼요?
 마리솔: 구조원이 있는 곳에서만. 그게 규칙이고, 안 바뀌어.
 디에고: 근데 구조원이 없으면요?
-마리솔: 그럼 수영은 안 돼. 지켜보는 사람이 없으면 바다는 위험하거든. 발만 담글 수 있고, 그게 다야.
+마리솔: 그럼 수영은 안 돼. 아무도 안 지켜볼 때 바다는 위험하거든. 발만 담글 수 있고, 그게 다야.
 디에고: 발만요? 그건 수영이 아니잖아요. 그냥 서 있는 거죠.
 타샤: 좋아! 도착! 여기가 비치 98번가야. 다들 이 공기 냄새 좀 맡아 봐.
 지나: 소금, 선크림, 그리고 생선 튀김. 여름 냄새네.
@@ -211,7 +211,7 @@ GINA: And that I need more days like this. A lot more, and soon.
 디에고: "수영 금지 해변. 근무 중인 구조원 없음." 뭐라고요? 왜 닫았어요?
 타샤: 구조원이 부족해서 그래, 또. 그것 때문에 매년 여름 해변 일부를 닫아.
 지나: 근데 왜 부족한 거야? 좋은 여름 아르바이트잖아. 하루 종일 햇볕 아래 앉아 있고.
-마리솔: 시험이 어렵거든. 바다에서 아주 빨리 헤엄쳐야 하니까. 그리고 몇 년 동안 보수도 별로였어.
+마리솔: 시험이 어려워. 바다에서 아주 빨리 헤엄쳐야 하거든. 그리고 몇 년 동안 보수도 별로였어.
 디에고: 그럼 어디서 수영할 수 있어요?
 타샤: 저기. 봐, 두 블록 아래. 깃발 달린 높은 흰 의자 보여?
 디에고: 보여요! 구조원이 위에 앉아 있어요!
@@ -225,7 +225,7 @@ GINA: And that I need more days like this. A lot more, and soon.
 디에고: 이제 들어가도 돼요? 네? 구조원이 바로 저기서 보고 있어요.
 마리솔: 좋아. 허리까지만, 더 깊이는 안 돼. 그리고 계속 엄마가 볼 수 있는 데 있어.
 디에고: 허리까지. 알았어요! 약속해요!
-지나: 루카, 물가로 가자. 발만 담그는 거니까 엄마 손 잡아.
+지나: 루카, 물가로 가자. 발만 담그는 거야, 알았지? 엄마 손 잡아.
 루카: 차가워! 너무 차가워!
 지나: 대서양은 늘 차가워, 아가. 7월에도. 곧 익숙해질 거야.
 타샤: 어어! 어어! 파라솔!
@@ -233,7 +233,7 @@ GINA: And that I need more days like this. A lot more, and soon.
 타샤: 해변 따라 날아가! 이젠 바퀴처럼 굴러가!
 지나: 아이스박스 있는 저 가족 쪽으로 똑바로 가! 조심하세요!
 타샤: 죄송해요! 죄송해요! 실례합니다! 제 파라솔이에요!
-마리솔: 봐, 어떤 남자가 잡았어. 다시 가져오네. 그래도 소리치는 대신 웃고 있다.
+마리솔: 봐, 어떤 남자가 잡았어. 다시 가져오네. 그래도 화내지 않고 웃어 주네.
 타샤: 고마워요! 정말 고마워요! 정말 죄송해요!
 마리솔: "깊어. 꼼짝도 안 할 거야."
 타샤: 아무 말도 하지 마. 한마디도, 마리솔, 진심이야.
@@ -242,7 +242,7 @@ GINA: And that I need more days like this. A lot more, and soon.
 디에고: 엄마! 엄마! 구조원이 방금 호루라기 불었어요! 저한테 분 거예요?
 마리솔: 너무 멀리 나갔어? 허리보다 깊이 들어갔잖아, 디에고!
 디에고: 파도가 밀었어요! 서 있었는데 파도가 오더니 갑자기 더 깊은 데 있었어요.
-마리솔: 알았어. 조금만 이쪽으로 와. 오늘 바람 때문에 파도가 커.
+마리솔: 알았어. 조금만 이쪽으로 와. 오늘 바람이 세서 파도가 커.
 디에고: 구조원이 저를 가리키고 있어요. "더 가까이"라고 하는 것 같아요.
 타샤: 그럼 그 말 들어. 구조원이 바다의 대장이야. 아무도 구조원한테 대들지 않아.
 디에고: 알았어요! 가까이요! 죄송해요, 구조원 아저씨!
@@ -256,7 +256,7 @@ GINA: And that I need more days like this. A lot more, and soon.
 토미: 휴대폰은? 사실대로 말해.
 지나: 하루 종일 꺼져 있었어. 한 번도 확인 안 했어, 화장실에서도.
 토미: 기적이네. 누가 칠판에 적어 놔, 오늘 날짜랑 같이.
-타샤: 그러고 해변에 도착했는데 절반이 닫혀 있었어요. 구조원이 없어서요.
+타샤: 그러고 해변에 도착했는데 절반이 닫혀 있었어요. 구조원이 없었거든요.
 에디: 구조원이 없다고? 내가 젊을 땐 50야드마다 구조원이 있었고, 큰 파도 쳐다보기만 해도 호루라기를 불었는데.
 타샤: 이젠 아니에요. 하나 찾으려고 두 블록이나 걸었어요.
 지나: 그래서 우리가 모래에 파라솔을 꽂고 있었는데, 타샤가 "꼼짝도 안 할 거야"라고 했어.
@@ -264,7 +264,7 @@ GINA: And that I need more days like this. A lot more, and soon.
 지나: 5분 뒤에, 우리가 물속에 서 있는 동안 바람이 파라솔을 가져가 버렸어.
 타샤: 새처럼 공중을 날아갔어요. 줄무늬 큰 새요.
 에디: 그래서 어디에 떨어졌는데?
-지나: 안 떨어졌어요. 해변을 따라 굴러갔는데, 어떤 가족이 점심을 먹고 있어서 샌드위치를 칠 뻔했어요.
+지나: 안 떨어졌어요. 점심 먹고 있던 어떤 가족 쪽으로 해변을 따라 굴러가고 있었어요. 샌드위치를 칠 뻔했다니까요.
 토미: 쳤어? 안 쳤다고 말해 줘.
 타샤: 아뇨! 어떤 남자가 벌떡 일어나서 한 손으로 잡았어요. 야구 선수처럼요.
 에디: 메츠가 그 사람이랑 계약해야겠네. 공 잡을 사람이 필요하거든.
@@ -278,10 +278,10 @@ GINA: And that I need more days like this. A lot more, and soon.
 토미: 질투하는 거 아니야. 궁금한 거지.
 지나: 그리고 우리가 먹는 동안 루카가 잠들었어. 손에 타코를 든 채로 모래 위에 누워서.
 에디: 하! 그게 세상에서 제일 좋은 낮잠이지.
-타샤: 짐을 싸고 있는데 하늘이 어두워졌어요. 큰 구름이 몰려왔는데, 엄청 빨랐어요.
+타샤: 짐을 싸고 있는데 하늘이 어두워졌어요. 커다란 구름이 엄청 빠르게 몰려오고 있었어요.
 토미: 그 폭풍. 그래, 여기도 6시에 왔어. 20분 동안 미친 듯이 비가 쏟아졌지.
 지나: 우리는 페리로 뛰었어. 다들 우리랑 같이 뛰었고. 우리가 배에 마지막으로 탔어.
-타샤: 다 같이 흠뻑 젖었어요. 그리고 루카는 아무 일 없었다는 듯이 내내 제 어깨에서 자고 있었어요.
+타샤: 다 같이 흠뻑 젖었어요. 그리고 루카는 아무 일 없었다는 듯이 내내 제 어깨에서 잤어요.
 에디: 저 애는 허리케인 속에서도 잘 수 있겠어. 할아버지랑 똑같이.
 토미: 이봐요, 난 허리케인 속에서 안 자요.
 에디: 샌디 때 두 시간이나 잤잖아. 내가 문을 두드렸는데 한 번도 대답 안 했어.
@@ -292,5 +292,5 @@ GINA: And that I need more days like this. A lot more, and soon.
 토미: 역시 내 딸이야. 휴대폰 없이 하루를 통째로. 정말 자랑스럽다.
 에디: 그래서 이번에 뭘 배웠니?
 지나: 휴대폰을 꺼도 세상이 끝나지 않는다는 거요. 세상은 그냥 계속 굴러가요.
-타샤: 그리고 타샤의 파라솔은 안전하지 않다는 거. 다들 말하기 전에 제가 먼저 말할게요.
+타샤: 그리고 제 파라솔은 안전하지 않다는 거. 다들 말하기 전에 제가 먼저 말할게요.
 지나: 그리고 이런 날이 더 필요하다는 거. 훨씬 더 많이, 그리고 곧.
