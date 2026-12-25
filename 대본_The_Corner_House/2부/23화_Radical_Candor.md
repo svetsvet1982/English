@@ -21,7 +21,7 @@ CRAIG: Thanks for making time, Gina. This is our first one-on-one with the new f
 GINA: The new framework? Is this something from the all-hands?
 CRAIG: It's called radical candor. Brad sent the book to all the managers, and we're supposed to give direct feedback now. No sugarcoating.
 GINA: Okay. I'm ready, I think. Should I be worried?
-CRAIG: Great. So, I'll start with the hard part. Your draft for Brad was too long. It was four pages, and he wanted one.
+CRAIG: Not at all. So, I'll start with the hard part. Your draft for Brad was too long. It was four pages, and he wanted one.
 GINA: You asked me to write it yesterday at six p.m., Craig. I had one night, and I also had to put Luca to bed.
 CRAIG: I understand that. But the feedback is about the result, not about how much time you had.
 GINA: Okay, fair. What else is on your list?
@@ -29,9 +29,9 @@ CRAIG: In meetings, you push back in public, in front of the whole team. It look
 GINA: I'm not against leadership. I asked one question at the all-hands, and it was about childcare.
 CRAIG: Brad noticed. He mentioned it to me after the meeting.
 GINA: But he said it was a great question. He looked right at me and said, "We hear you."
-CRAIG: He said that in the room. After the room, he told me it wasn't the right place for that question.
+CRAIG: He said that in the room. Afterward, he told me it wasn't the right place for that question.
 GINA: Then where's the right place? He said the mic was open. He even told us to "be honest."
-CRAIG: I'm just telling you what he said, because I'm being candid with you.
+CRAIG: I'm just telling you what he said. I'm being candid with you.
 GINA: Okay. Is there anything else I should know?
 CRAIG: One more thing. You leave at two thirty on Tuesdays and Thursdays, and people see that.
 GINA: I leave at two thirty to pick up my son. Then I work from home until midnight, but people don't see that.
@@ -43,7 +43,7 @@ CRAIG: Exactly! You read it? I didn't think anybody on the team actually read it
 GINA: I read the summary on the subway. Between stations, like I do everything else.
 CRAIG: Okay. So, now it's your turn. The framework goes both ways, so do you have any feedback for me?
 GINA: Honestly? Okay. Um, I'd love it if maybe, sometimes, we could have a little more notice for big tasks.
-CRAIG: That's very soft, Gina. That's the old way. Be direct, because it's okay now.
+CRAIG: That's very soft, Gina. That's the old way. Be direct. It's okay now.
 GINA: Are you sure? You really want me to be direct with you?
 CRAIG: I'm sure. That's the whole point of the book.
 GINA: Okay. You don't protect your team.
@@ -93,7 +93,7 @@ OMAR: The math works for them. A tool is cheaper than me. Or at least they think
 GINA: What are you going to do now?
 OMAR: Go home and hug my wife. Then I'll tell my daughter that I can pick her up from school every day now.
 GINA: That part sounds nice, at least.
-OMAR: That part is nice. The rest is scary, because the job market is cold right now. Everybody's "rebalancing."
+OMAR: That part is nice. The rest is scary. The job market is cold right now. Everybody's "rebalancing."
 GINA: I'm writing your reference tonight, as soon as Luca's asleep. The biggest letters.
 OMAR: I'll hold you to that.
 GINA: And the company idea? The one your wife talked about?
@@ -112,7 +112,7 @@ TASHA: Gina! It's Friday night. So why do you look like it's Monday morning?
 GINA: They let Omar go today. He was my best engineer, and he's my friend.
 TOMMY: Aw, sweetheart. I'm sorry. Sit down and tell me what you want.
 GINA: Something strong. And not iced, for once.
-TASHA: Whoa. It's serious. No iced coffee? I've never seen that before.
+TASHA: Whoa. This is serious. No iced coffee? I've never seen that before.
 TOMMY: A beer, then. Here you go. It's on the house.
 GINA: And before that, my boss gave me "radical candor," which means direct feedback. My draft was too long, I push back too much, and people see me leave at two thirty.
 TOMMY: People see you leave at two thirty? To get my grandson? What do they want, a four-year-old who takes the subway home alone?
@@ -141,7 +141,7 @@ TASHA: Then you won. When a boss says "That's fair," that's a win, trust me.
 GINA: It doesn't feel like a win, though. Omar's at home with a small box, and I still have my desk.
 TOMMY: It's not a win. It's the truth. Sometimes the truth just sits there with you, like a beer.
 GINA: When did you get so wise, Dad?
-TOMMY: Twenty years behind a bar. You hear everything, although it's mostly bad coffee reviews.
+TOMMY: Twenty years behind a bar. You hear everything. Mostly bad reviews of my coffee, though.
 GINA: Okay. Here's some direct feedback, Dad. Your coffee really is bad.
 
 ---
@@ -179,29 +179,29 @@ GINA: Okay. Here's some direct feedback, Dad. Your coffee really is bad.
 지나: 새 방식이요? 전체 회의에서 나온 거예요?
 크레이그: '철저한 솔직함'이라는 거예요. 브래드가 매니저 전원한테 그 책을 보냈고, 이제 직설적으로 피드백을 해야 해요. 돌려 말하지 않고.
 지나: 알겠어요. 준비됐어요, 아마도요. 걱정해야 하는 건가요?
-크레이그: 좋아요. 그럼 어려운 얘기부터 할게요. 브래드한테 낸 초안이 너무 길었어요. 4페이지였는데, 브래드는 1페이지를 원했어요.
+크레이그: 전혀요. 그럼 어려운 얘기부터 할게요. 브래드한테 낸 초안이 너무 길었어요. 4페이지였는데, 브래드는 1페이지를 원했어요.
 지나: 어제 오후 6시에 쓰라고 하셨잖아요, 크레이그. 하룻밤밖에 없었고, 루카도 재워야 했어요.
 크레이그: 그건 이해해요. 하지만 피드백은 결과에 대한 거예요. 시간이 얼마나 있었느냐가 아니라.
 지나: 네, 맞는 말이네요. 목록에 또 뭐가 있어요?
 크레이그: 회의에서 공개적으로 반대해요. 팀원들 다 있는 앞에서요. 경영진에 반대하는 것처럼 보여요.
 지나: 경영진에 반대하는 거 아니에요. 전체 회의에서 질문 하나 했고, 그건 보육에 대한 거였어요.
-크레이그: 브래드가 봤어요. 회의 끝나고 나한테 얘기하더라고요.
+크레이그: 브래드가 눈여겨봤어요. 회의 끝나고 나한테 얘기하더라고요.
 지나: 근데 좋은 질문이라고 했잖아요. 저를 똑바로 보면서 "잘 듣고 있다"고 했잖아요.
-크레이그: 회의실에서는 그렇게 말했죠. 회의실 밖에서는 그 질문을 할 적절한 자리가 아니었다고 했어요.
+크레이그: 회의실에서는 그렇게 말했죠. 끝나고 나서는 그 질문을 할 적절한 자리가 아니었다고 했어요.
 지나: 그럼 적절한 자리는 어딘데요? 마이크가 열려 있다면서요. "솔직하게" 하라고까지 했잖아요.
-크레이그: 난 그냥 브래드가 한 말을 전하는 거예요. 지나한테 솔직하게 하는 거니까요.
+크레이그: 난 그냥 브래드가 한 말을 전하는 거예요. 지나한테 솔직하게 말하는 거고요.
 지나: 네. 제가 알아야 할 게 또 있어요?
 크레이그: 하나 더요. 화요일이랑 목요일에 2시 반에 퇴근하는데, 사람들이 그걸 봐요.
 지나: 아들 데리러 가려고 2시 반에 나가는 거예요. 그다음 집에서 자정까지 일하는데, 그건 사람들이 안 보죠.
 크레이그: 열심히 일하는 거 알고, 아무도 의심 안 해요. 하지만 어떻게 보이느냐가 중요해요. 특히 지금은요.
-지나: 어떻게 보이느냐. 그러니까 제 일이 문제가 아니라. 제 일이 남들한테 어떻게 보이느냐가 문제라는 거네요.
+지나: 어떻게 보이느냐. 그러니까 제 일이 문제가 아니네요. 제 일이 남들한테 어떻게 보이느냐가 문제라는 거고요.
 크레이그: 조직 개편 중에는 둘 다예요. 그리고 지나를 아끼니까 말하는 거예요.
 지나: 그게 책의 두 번째 부분이죠? "개인적으로 아끼고, 직접적으로 지적하라."
 크레이그: 맞아요! 읽었어요? 팀에서 진짜 읽은 사람은 없을 줄 알았는데.
 지나: 지하철에서 요약본 읽었어요. 다른 모든 일처럼 역과 역 사이에.
 크레이그: 좋아요. 이제 지나 차례예요. 이 방식은 양방향이니까, 나한테 피드백 있어요?
 지나: 솔직하게요? 네. 음, 혹시 가끔은요, 큰 일은 조금만 더 미리 알려 주시면 좋겠어요.
-크레이그: 너무 부드러워요, 지나. 그건 옛날 방식이에요. 직설적으로 해요. 이제 괜찮으니까.
+크레이그: 너무 부드러워요, 지나. 그건 옛날 방식이에요. 직설적으로 해요. 이제 그래도 돼요.
 지나: 정말요? 정말 제가 직설적으로 말하길 원하세요?
 크레이그: 정말요. 그게 그 책의 핵심이잖아요.
 지나: 알겠어요. 팀장님은 팀을 지켜 주지 않아요.
@@ -218,7 +218,7 @@ GINA: Okay. Here's some direct feedback, Dad. Your coffee really is bad.
 크레이그: 그랬죠. 그렇게 말했어요. 그냥 이렇게… 한꺼번에 전부 다 나올 줄은 몰랐어요.
 지나: 철저한 솔직함이 원래 그래요. 달라고 하면 전부 다 나와요.
 크레이그: 저기. 그 책은 실제 사무실보다 이론에서 더 잘 맞는지도 모르겠네요.
-지나: 그럴지도요. 아니면 아랫사람들만이 아니라 사장도 그 말을 들을 수 있을 때만 맞는 건지도 모르고요.
+지나: 그럴지도요. 아니면 아랫사람들만이 아니라 윗사람도 그 말을 들을 수 있을 때만 맞는 건지도 모르고요.
 크레이그: 지나가 한 말 생각해 볼게요. 진짜로, 진심이에요. 이번 주말에 생각해 볼게요.
 지나: 감사해요. 그리고 크레이그? 첫 번째 부분도 진심이었어요. 저도 팀을 아끼고, 팀장님까지도 아껴요.
 크레이그: 나까지도. 와. 고마워요, 아마도.
@@ -242,13 +242,13 @@ GINA: Okay. Here's some direct feedback, Dad. Your coffee really is bad.
 지나: 벌써? 네가 방을 나갈 때까지도 못 기다렸대?
 오마르: 보안 때문이래. 그렇게 말하더라. 여기서 8년 일했는데, 갑자기 이제 난 보안 위험 인물이야.
 지나: 정말 미안해, 오마르. 이건 잘못된 거고, 사무실 사람들 다 알아.
-오마르: 퇴직금 8주 치에, 건강보험은 8월 말까지. 그다음엔 나 혼자야.
+오마르: 퇴직금 8주 치에, 건강보험은 8월 말까지. 그다음엔 알아서 해야지.
 지나: 8주. 8년에.
 오마르: 저쪽 계산으론 맞는 거지. 도구가 나보다 싸니까. 아니면 적어도 그렇다고 생각하거나. 뭔가 고장 나기 전까지는.
 지나: 이제 어떻게 할 거야?
 오마르: 집에 가서 아내 안아 줘야지. 그다음 딸한테 이제 매일 학교에 데리러 갈 수 있다고 말할 거야.
-지나: 적어도 그건 좋게 들린다.
-오마르: 그건 좋지. 나머지는 무서워. 지금 취업 시장이 꽁꽁 얼었거든. 다들 '재조정' 중이잖아.
+지나: 그건 그래도 좋네.
+오마르: 그건 좋지. 나머지는 무서워. 지금 취업 시장이 꽁꽁 얼어 있거든. 다들 '재조정' 중이잖아.
 지나: 오늘 밤에 루카 재우자마자 추천서 쓸게. 제일 큰 글씨로.
 오마르: 그 말 꼭 지켜.
 지나: 그리고 회사 차리는 거? 아내가 말했던 그거?
@@ -261,7 +261,7 @@ GINA: Okay. Here's some direct feedback, Dad. Your coffee really is bad.
 오마르: 작은 상자야. 8년이 작은 상자 하나에. 그나마 반은 머그컵이야.
 지나: 좋은 건 원래 작은 상자에 들어가.
 타샤: 지나! 금요일 밤인데. 왜 월요일 아침 같은 얼굴이야?
-지나: 오늘 오마르를 내보냈어요. 우리 최고 엔지니어였고, 내 친구예요.
+지나: 회사가 오늘 오마르를 내보냈어요. 우리 최고 엔지니어였고, 내 친구예요.
 토미: 아이고, 얘야. 안됐다. 앉아서 뭐 마실지 말해.
 지나: 센 거요. 그리고 오늘은 아이스 말고요.
 타샤: 와. 심각하네. 아이스커피를 안 마시다니? 이런 건 처음 봐.
@@ -293,5 +293,5 @@ GINA: Okay. Here's some direct feedback, Dad. Your coffee really is bad.
 지나: 근데 이긴 것 같지 않아요. 오마르는 작은 상자 들고 집에 있는데, 저는 아직 자리가 있잖아요.
 토미: 이긴 게 아니지. 그냥 진실인 거야. 진실은 가끔 맥주 한 잔처럼 그냥 너랑 같이 앉아 있어.
 지나: 언제 이렇게 현명해졌어요, 아빠?
-토미: 바 뒤에서 20년. 별 얘기를 다 듣지. 대부분 커피 맛없다는 평이긴 하지만.
+토미: 바 뒤에서 20년. 별 얘기를 다 듣지. 대부분은 내 커피 맛없다는 평이지만.
 지나: 좋아요. 직설 피드백 하나 할게요, 아빠. 아빠 커피 진짜 맛없어요.
