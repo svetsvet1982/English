@@ -26,15 +26,15 @@ MARISOL: Put the bucket right there, right under the drip. And put the big pot o
 DIEGO: There's another one! It's dripping over the table now!
 MARISOL: Move the laptop! Move it! That's my work laptop, and I need it tomorrow!
 DIEGO: Got it! It's dry, Mom. It's okay, I promise.
-MARISOL: Good job, baby. Okay. Okay. Just let me think for a second about what to do.
+MARISOL: Good job, baby. Okay. Okay. Just give me a second to think about what to do.
 DIEGO: But why is it raining inside? We're on the top floor, so there's nobody above us.
-MARISOL: That's the problem, because the roof is right above us. Something's wrong with the roof.
+MARISOL: That's the problem. The roof is right above us. Something's wrong with the roof.
 DIEGO: The workers were up on the roof on Tuesday. I saw them from my window.
 MARISOL: The workers. Of course it was the workers. What were they doing up there?
 DIEGO: They were taking off the metal things on the edges. Then they put down a plastic sheet.
 MARISOL: A plastic sheet. In October, right before a big storm.
 DIEGO: The plastic is probably flying away over Red Hook right now.
-MARISOL: Probably. Okay. I'm calling Bridgewater's emergency number.
+MARISOL: Probably, yeah. Okay, I'm calling Bridgewater's emergency number.
 DIEGO: At two thirty in the morning? Will anyone even be awake?
 MARISOL: That's what emergency numbers are for. Okay, it's ringing...
 DIEGO: Is anyone answering? Is it a real person?
@@ -43,7 +43,7 @@ DIEGO: That's not an emergency number. That's a voicemail.
 MARISOL: "Hi. This is Marisol Reyes in Apartment Four A. The roof is leaking into my kitchen, and it's an emergency. Please call me back. Now."
 DIEGO: So now what do we do?
 MARISOL: Now we take pictures of every drip and every bucket, with the time on them.
-DIEGO: Like Mrs. Esposito always says. We need documents.
+DIEGO: Like Mrs. Esposito always says, we need documents.
 MARISOL: Exactly. Then we call 311, and then I check on the basement. If water is coming in up here, it's coming in down there too.
 DIEGO: Can I come with you to the basement?
 MARISOL: No, you stay here and watch the buckets. Change them when they get full. You're in charge.
@@ -58,7 +58,7 @@ MARISOL: Oh my God. The washing machines are sitting in the water.
 TOMMY: The boiler too, at least the bottom of it. And the water's still coming in from the drain.
 MARCUS: The street drain is full, so the sewer is backing up. It's coming up through the floor drain.
 MARISOL: Wait, is that... sewer water?
-MARCUS: Some of it is, because it's rain and sewer mixed together. Don't touch it. Seriously.
+MARCUS: Some of it is. It's rain and sewage mixed together. Don't touch it. Seriously.
 TOMMY: What about the electricity? The panel is right there on the wall. Is it safe?
 MARCUS: Don't go near the panel! Not while you're standing in water!
 TOMMY: Then who's going to turn it off?
@@ -67,7 +67,7 @@ MARISOL: Out! Everybody out! Go up the stairs!
 MRS. ESPOSITO: What's happening down there? I heard shouting through the floor. Is it a fire?
 TOMMY: It's water, Dolores. The basement is flooding, so please stay upstairs.
 MRS. ESPOSITO: Flooding? Again? Is it like Sandy?
-TOMMY: It's not like Sandy, because it's smaller. But it's still bad.
+TOMMY: It's not as bad as Sandy. It's smaller, but it's still bad.
 MARCUS: Okay, we're out. Everybody's out, and nobody's in the water.
 MARISOL: Is anybody living in the basement? I mean, is anybody sleeping down there?
 TOMMY: No, thank God. Sal never rented out the basement, because he said it was too dangerous. He was right.
@@ -77,13 +77,13 @@ MARCUS: My cousin's neighbor lived in a basement apartment in East Elmhurst. The
 MARISOL: I remember that night. Eleven people died in basement apartments, here in this city, in one night.
 TOMMY: In one night. From rain. Not from the ocean, but from rain.
 MARCUS: That's why I told everybody to get out. Water in a basement is not a joke.
-MRS. ESPOSITO: And what about my storage? I have boxes in the basement with my mother's things, and my notebooks.
+MRS. ESPOSITO: And what about my things in storage? I have boxes in the basement with my mother's things, and my notebooks.
 TOMMY: Which notebooks? You have so many.
 MRS. ESPOSITO: Nineteen ninety-five to two thousand ten. They're in the plastic boxes.
 MARISOL: Plastic boxes? Then maybe they're okay, because the lids keep the water out.
 MRS. ESPOSITO: I'll check in the morning, when the water's gone. If the water's gone.
 TOMMY: My cooler. My beer. Everything in the walk-in. If the power goes out...
-MARCUS: The power is still on upstairs, and the cooler is on a separate line. It should be okay, at least for now.
+MARCUS: The power is still on upstairs, and the cooler is on a separate circuit. It should be okay, at least for now.
 MARISOL: Okay. I'm calling 311. Tommy, can you call Con Ed? Marcus, can you take photos from the stairs? Not in the water, please.
 MARCUS: Photos from the stairs, and not in the water. Got it.
 TOMMY: Con Ed. On it.
@@ -93,14 +93,14 @@ MRS. ESPOSITO: Finally. A job that I'm actually good at.
 MARISOL: 311? Hi. Yes, I want to report a flooded basement and a roof leak in a residential building. No, nobody is hurt. But the electrical panel is near the water.
 TOMMY: Con Ed says they'll send someone, but it'll take about two hours.
 MARCUS: Two hours. Okay, then we wait upstairs where it's dry.
-MRS. ESPOSITO: Two hours. It's two forty-nine a.m. I've written it down.
+MRS. ESPOSITO: Two hours, and it's two forty-nine a.m. I've written it down.
 MARISOL: 311 gave me a complaint number, and it goes to the housing department, HPD. An inspector will come to look at the building.
 
 [Scene: 9:30 a.m. The sidewalk. Wet boxes and a pump hose. Kowalski arrives in a raincoat.]
 
 KOWALSKI: Good morning, everyone. I got... seven voicemails, three emails, and a text from Mrs. Esposito with nine photos.
 MRS. ESPOSITO: It was eleven photos. Two of them didn't send.
-KOWALSKI: Eleven. Okay. I'm here now, and I'm sorry I didn't answer. The emergency line goes to voicemail at night.
+KOWALSKI: Eleven, okay. I'm here now, and I'm sorry I didn't answer. The emergency line goes to voicemail at night.
 MARISOL: Then it's not an emergency line, Mr. Kowalski. It's a voicemail line, and those are very different things.
 KOWALSKI: I know. I've told my company that many times, believe me.
 TOMMY: The basement had a foot of water in it, with sewage. The boiler was sitting in it, and so were the washers.
@@ -115,7 +115,7 @@ KOWALSKI: I know, and you're right about that.
 MRS. ESPOSITO: Mr. Kowalski, who is responsible? Who is responsible for the roof, and for the basement?
 KOWALSKI: The owner is responsible for the building. Legally. That means the roof, the basement, and the boiler.
 MRS. ESPOSITO: Thank you very much. Write that down, Marisol.
-MARISOL: I'm recording it, with your permission. Is that okay, Mr. Kowalski?
+MARISOL: I'd like to record this, if you don't mind. Is that okay, Mr. Kowalski?
 KOWALSKI: ...Yes. Fine. The owner is responsible.
 TOMMY: Then fix it today. Not next week, and not after the next storm. Today.
 KOWALSKI: I'll have a roofer here by noon, and a water removal company for the basement this morning.
@@ -180,15 +180,15 @@ KOWALSKI: I'm calling right now. The roofer will be here by noon, I promise, and
 디에고: 또 있어! 이번엔 식탁 위로 떨어져!
 마리솔: 노트북 치워! 치워! 회사 노트북이야, 내일 써야 돼!
 디에고: 치웠어! 안 젖었어, 엄마. 괜찮아, 진짜로.
-마리솔: 잘했어, 아가. 좋아. 좋아. 뭘 해야 할지 잠깐만 생각 좀 하자.
+마리솔: 잘했어, 아가. 좋아. 좋아. 뭘 해야 할지 잠깐만 생각 좀 해 볼게.
 디에고: 근데 왜 집 안에 비가 와? 우리 꼭대기 층이라 위에 아무도 없잖아.
-마리솔: 그게 문제야. 지붕이 바로 위에 있으니까. 지붕에 뭔가 문제가 있어.
+마리솔: 그게 문제야. 바로 위가 지붕이잖아. 지붕에 뭔가 문제가 있어.
 디에고: 화요일에 인부들이 지붕에 올라가 있었어. 내 창문에서 봤어.
 마리솔: 인부들. 당연히 그 사람들이지. 거기서 뭘 하고 있었어?
 디에고: 가장자리에 있는 금속 같은 걸 떼고 있었어. 그다음에 비닐을 깔았어.
 마리솔: 비닐. 10월에, 큰 폭풍 바로 전에.
 디에고: 지금쯤 비닐이 레드훅 위로 날아가고 있을 거야.
-마리솔: 아마도. 좋아. 브리지워터 비상 번호로 전화할게.
+마리솔: 아마 그렇겠지. 좋아, 브리지워터 비상 번호로 전화할게.
 디에고: 새벽 2시 반에? 누가 깨어 있기는 해?
 마리솔: 비상 번호는 그러라고 있는 거야. 자, 신호 간다…
 디에고: 누가 받아? 진짜 사람이야?
@@ -197,7 +197,7 @@ KOWALSKI: I'm calling right now. The roofer will be here by noon, I promise, and
 마리솔: "안녕하세요. 4A의 마리솔 레예스입니다. 지붕에서 부엌으로 물이 새고 있고, 긴급 상황이에요. 다시 전화 주세요. 지금 당장요."
 디에고: 그럼 이제 뭐 해?
 마리솔: 이제 물 떨어지는 곳이랑 양동이 하나하나 다 사진 찍어. 시간 나오게.
-디에고: 에스포지토 할머니가 늘 말하는 것처럼. 기록이 필요하지.
+디에고: 에스포지토 할머니가 늘 말하는 것처럼, 기록이 필요하지.
 마리솔: 바로 그거야. 그다음에 311에 신고하고, 엄마는 지하실을 확인할게. 여기로 물이 들어오면 거기도 들어오고 있을 거야.
 디에고: 나도 지하실 같이 가도 돼?
 마리솔: 아니, 넌 여기 있으면서 양동이를 지켜. 차면 갈아 줘. 네가 책임자야.
@@ -218,7 +218,7 @@ KOWALSKI: I'm calling right now. The roofer will be here by noon, I promise, and
 에스포지토 부인: 아래서 무슨 일이야? 바닥 너머로 소리 지르는 게 들렸어. 불났어?
 토미: 물이에요, 돌로레스. 지하실이 침수되고 있으니까 위층에 계세요.
 에스포지토 부인: 침수? 또? 샌디 때처럼?
-토미: 샌디 때만큼은 아니에요, 더 작아요. 그래도 심해요.
+토미: 샌디 때만큼 심하진 않아요. 규모는 작은데, 그래도 심해요.
 마커스: 좋아요, 나왔어요. 다 나왔고, 물속엔 아무도 없어요.
 마리솔: 지하실에 사는 사람 있어요? 그러니까, 거기서 자는 사람 있어요?
 토미: 없어, 다행히. 살은 지하실을 한 번도 세놓지 않았어. 너무 위험하다고 했거든. 그 말이 맞았지.
@@ -228,13 +228,13 @@ KOWALSKI: I'm calling right now. The roofer will be here by noon, I promise, and
 마리솔: 그날 밤 기억나요. 지하 아파트에서 열한 명이 죽었어요. 바로 이 도시에서, 하룻밤에.
 토미: 하룻밤에. 비 때문에. 바다가 아니라 비 때문에.
 마커스: 그래서 다들 나가라고 한 거예요. 지하실에 찬 물은 장난 아니에요.
-에스포지토 부인: 그럼 내 짐은? 지하실에 상자들이 있어. 우리 엄마 물건이랑, 내 수첩들.
+에스포지토 부인: 그럼 내 보관 짐은? 지하실에 상자들이 있어. 우리 엄마 물건이랑, 내 수첩들.
 토미: 어느 수첩이요? 워낙 많잖아요.
 에스포지토 부인: 1995년부터 2010년까지. 플라스틱 상자에 있어.
 마리솔: 플라스틱 상자요? 그럼 괜찮을지도 몰라요. 뚜껑이 물을 막아 주니까요.
 에스포지토 부인: 아침에 확인할게. 물 빠지면. 물이 빠지면 말이야.
 토미: 내 냉장실. 내 맥주. 냉장실에 있는 거 전부. 전기 나가면…
-마커스: 위층엔 아직 전기 들어와요. 냉장실은 따로 된 선이고요. 적어도 지금은 괜찮을 거예요.
+마커스: 위층엔 아직 전기 들어와요. 냉장실은 회로가 따로고요. 적어도 지금은 괜찮을 거예요.
 마리솔: 좋아요. 제가 311에 전화할게요. 토미, 콘에드에 전화해 줄래요? 마커스, 계단에서 사진 찍어 줄래요? 물속에 들어가지 말고요.
 마커스: 계단에서 사진, 물속엔 안 들어가고. 알았어요.
 토미: 콘에드. 바로 할게.
@@ -244,11 +244,11 @@ KOWALSKI: I'm calling right now. The roofer will be here by noon, I promise, and
 마리솔: 311이죠? 안녕하세요. 네, 주거 건물 지하실 침수랑 지붕 누수를 신고하려고요. 아니요, 다친 사람은 없어요. 그런데 분전반이 물 근처에 있어요.
 토미: 콘에드가 사람 보낸대. 근데 두 시간쯤 걸린대.
 마커스: 두 시간. 좋아요, 그럼 마른 위층에서 기다려요.
-에스포지토 부인: 두 시간. 새벽 2시 49분. 적었어.
+에스포지토 부인: 두 시간, 지금은 새벽 2시 49분. 적었어.
 마리솔: 311에서 민원 번호를 받았어요. 주택국, HPD로 넘어간대요. 조사관이 건물 보러 올 거예요.
 코왈스키: 좋은 아침입니다, 여러분. 음성 메시지가… 7개, 이메일 3개, 그리고 에스포지토 부인한테서 사진 9장이 담긴 문자를 받았어요.
 에스포지토 부인: 사진 11장이었어요. 2장은 안 보내졌고.
-코왈스키: 11장. 네. 이제 왔어요. 전화 못 받아서 죄송해요. 비상 회선이 밤에는 음성 사서함으로 넘어가요.
+코왈스키: 11장. 네. 이제 왔습니다. 전화 못 받아서 죄송해요. 비상 회선이 밤에는 음성 사서함으로 넘어가요.
 마리솔: 그럼 그건 비상 회선이 아니에요, 코왈스키 씨. 음성 사서함 회선이죠. 그 둘은 완전히 달라요.
 코왈스키: 알아요. 회사에 여러 번 말했어요, 정말로요.
 토미: 지하실에 물이 1피트나 찼어요, 하수까지. 보일러도 잠겼고 세탁기들도 잠겼어요.
@@ -263,7 +263,7 @@ KOWALSKI: I'm calling right now. The roofer will be here by noon, I promise, and
 에스포지토 부인: 코왈스키 씨, 누가 책임져요? 지붕이랑 지하실은 누가 책임져요?
 코왈스키: 건물은 소유주 책임이에요. 법적으로요. 그러니까 지붕, 지하실, 보일러요.
 에스포지토 부인: 정말 고마워요. 그거 적어, 마리솔.
-마리솔: 허락하시면 녹음하고 있어요. 괜찮죠, 코왈스키 씨?
+마리솔: 괜찮으시면 이거 녹음할게요. 괜찮죠, 코왈스키 씨?
 코왈스키: …네. 좋아요. 소유주 책임입니다.
 토미: 그럼 오늘 고쳐요. 다음 주도 아니고, 다음 폭풍 다음도 아니고. 오늘요.
 코왈스키: 정오까지 지붕 수리공을 부르고, 오늘 오전에 지하실 배수 업체를 부를게요.
@@ -273,7 +273,7 @@ KOWALSKI: I'm calling right now. The roofer will be here by noon, I promise, and
 코왈스키: 법은 알아요, 에스포지토 부인. 10월 1일부터 난방은 의무예요.
 에스포지토 부인: 낮에 밖이 55도 미만이면 안은 68도여야 해요. 그리고 밤에는 밤새 62도요.
 코왈스키: 솔직히 저보다 법을 더 잘 아시네요.
-에스포지토 부인: 다들 당신보다 법을 더 잘 알아요.
+에스포지토 부인: 다들 그쪽보다 법을 더 잘 알아요.
 마리솔: 돌로레스, 제발요. 그건 도움이 안 돼요.
 에스포지토 부인: 미안해요. 피곤해서. 잠을 못 잤어요.
 코왈스키: 아무도 못 잤죠. 이해해요. 솔직히 저도 화나요.
@@ -287,7 +287,7 @@ KOWALSKI: I'm calling right now. The roofer will be here by noon, I promise, and
 코왈스키: 알겠어요. 그건… 그건 여러분 권리죠. 이해해요.
 토미: 코왈스키 씨, 관리인 말고 사람으로서 하나 물어봐도 돼요?
 코왈스키: 사람으로서요? 그럼요, 물어보세요.
-토미: 열 살짜리 애가 당신 회사가 관리하는 건물에서 밤새 양동이를 갈았어요. 기분이 어때요?
+토미: 열 살짜리 애가 코왈스키 씨 회사가 관리하는 건물에서 밤새 양동이를 갈았어요. 기분이 어때요?
 코왈스키: …솔직히요? 끔찍해요.
 토미: 좋아요. 지붕 수리공한테 전화할 때 그 기분 기억해요.
 코왈스키: 지금 바로 전화할게요. 정오까지 수리공이 올 거예요. 약속해요. 서면으로 남길게요.
