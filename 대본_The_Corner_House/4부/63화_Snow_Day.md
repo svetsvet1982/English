@@ -6,7 +6,7 @@
 > - 부/화: 4부 9화(통산 63화) · 시기: 2027년 1월 18일(월, 마틴 루서 킹 데이) 밤 ~ 1월 19일(화) · 난이도: B2~C1 · 턴 수: 120
 > - 장소: 4A 마리솔의 거실 → 다음 날 아침 4A 식탁(원격 수업) → 오후 건물 앞 인도
 > - 등장인물: MARISOL, DIEGO, KEISHA, MALIK, MS. PARK, EDDIE, MRS. ESPOSITO, TOMMY, MARCUS
-> - 사건: 폭설 예보가 나온다(10~14인치). 디에고와 말릭은 '진짜 눈 오는 날'을 기대한다. 그런데 밤 9시 시의 발표는 휴교가 아니라 원격 수업이다. 키샤는 야간 근무 뒤 아이를 누가 보느냐로 한숨을 쉰다. 다음 날 아침 수업 로그인 시스템이 다운되고, 화면 속 박 선생님은 '눈 측정 수학 숙제'를 낸다. 오후에는 하버라인이 보내기로 한 제설 인력이 오지 않는다. 결국 에디, 부인, 토미, 마커스, 아이들이 직접 삽을 든다. 눈이 그친 뒤 4시간 안에 치워야 벌금을 피한다.
+> - 사건: 폭설 예보가 나온다(10~14인치). 디에고와 말릭은 '진짜 눈 오는 날'을 기대한다. 그런데 밤 9시 시의 발표는 휴교가 아니라 원격 수업이다. 키샤는 야간 근무 뒤 아이를 누가 보느냐로 한숨을 쉰다. 다음 날 아침 수업 로그인 시스템이 다운되고, 화면 속 박 선생님은 '눈 측정 수학 숙제'를 낸다. 오후에는 관리 회사 브리지워터가 보내기로 한 제설 인력이 오지 않는다. 결국 에디, 부인, 토미, 마커스, 아이들이 직접 삽을 든다. 눈이 그친 뒤 4시간 안에 치워야 벌금을 피한다.
 > - 학습 포인트: 추측·확률 표현(likely / unlikely / chances are / there's a good chance / I bet / no way / it depends), 날씨 서술(flurries, accumulation, whiteout, slush, wind chill), 기대와 실망의 억양
 > - 미국 현안: 뉴욕시 공립학교의 '눈 오는 날 휴교' 폐지와 원격 수업 전환, 원격 수업 첫날 시스템 장애, 맞벌이·교대 근무 부모의 돌봄 공백, 건물주 제설 의무(눈이 그친 뒤 4시간)
 > - 연결: 41화 박 선생님(5학년 담임), 중학교 지원서는 12월 초 제출(결과는 봄). 49화 말릭. 키샤는 로어 맨해튼 병원 간호사(야간). 53화 에디의 무릎·지팡이. 57화 이사회. 하버라인 관리 부실 목록(부인).
@@ -23,18 +23,18 @@ KEISHA: Boys, get your noses off the glass, please. You'll leave marks, and Mari
 DIEGO: Mom, what does the weather app say now? Read it out loud, please, read it!
 MARISOL: Okay, here it is. "Winter storm warning. Accumulation of ten to fourteen inches, heaviest between midnight and noon. Wind gusts up to forty miles per hour, with a wind chill near zero."
 MALIK: Fourteen inches is taller than my cat when she stands up!
-DIEGO: That's a snow day! A real snow day! There's no way we have school tomorrow, and I bet you a hundred dollars!
+DIEGO: That's a snow day! A real snow day! There's no way we have school tomorrow. I bet you a hundred dollars!
 MARISOL: You don't have a hundred dollars, mijo. You don't even have ten.
 DIEGO: Fine, then I bet you my bike fund. That's forty-three dollars, and I'm serious.
 KEISHA: Don't get your hopes up, baby. Chances are, it's a remote day, not a snow day.
-MALIK: No way! Not remote! Mom, remote is the worst, because it's still school, but in pajamas, and you can't throw snowballs.
+MALIK: No way! Not remote! Mom, remote is the worst. It's still school, just in pajamas, and you can't throw snowballs.
 KEISHA: I know, honey. But the city changed the rule a few years ago, so there are no more traditional snow days. When it snows, school just goes online.
-DIEGO: That's so unfair, because when you guys were kids, you had snow days, real ones!
+DIEGO: That's so unfair! When you guys were kids, you had snow days, real ones!
 MARISOL: We did. In nineteen ninety-six, I had three days off in a row, and I built a snowman with your Tío Héctor. He named it "Mr. Tortilla."
 DIEGO: See? Mr. Tortilla! I want a Mr. Tortilla too, and I never get one!
 KEISHA: Honestly, I'm more worried about tomorrow than you are. I work tonight, from seven p.m. to seven a.m. If school is remote, who watches Malik in the morning?
 MARISOL: Isn't your sister around? I thought she helped out on your night shifts.
-KEISHA: She's in Atlanta now, because her job moved her. So it's just me. I come home at eight a.m., and I'm supposed to be his teacher's assistant after twelve hours in the ER?
+KEISHA: She's in Atlanta now. Her job moved her down there. So it's just me. I come home at eight a.m., and I'm supposed to be his teacher's assistant after twelve hours in the ER?
 MARISOL: Then send him here. Diego and Malik can do remote school together at my table, since I'm working from home tomorrow anyway.
 KEISHA: Are you sure about this? Marisol, you have your own work, and you've got a whole co-op to buy.
 MARISOL: I'm totally sure. It's two boys at one table, so how bad could it be?
@@ -56,16 +56,16 @@ MARISOL: Honestly, I'd say it's a near certainty, based on my own experience.
 
 DIEGO: Mom! It's not working! It just says "Error. Please try again later."
 MALIK: Mine isn't working either! It's completely frozen, just like everything outside!
-MARISOL: Okay, okay, calm down, both of you. Try again, and refresh the page.
+MARISOL: Okay, okay, calm down, both of you. Refresh the page and try again.
 DIEGO: I already refreshed it nine times, and it still says "Error"!
 MARISOL: Let me check the news. Oh. Okay. "The city's school login system is experiencing problems due to heavy traffic. Families are asked to be patient."
 MALIK: So does that mean we don't have school today?
 MARISOL: No, you have school. It's just... not working right now.
 DIEGO: But that's the same as a snow day, technically! So can I go outside?
-MARISOL: No, not yet, mijo. Wait five more minutes, because they'll probably fix it soon.
+MARISOL: No, not yet, mijo. Wait five more minutes. They'll probably fix it soon.
 MALIK: What's the chance they actually fix it? Like, as a percentage?
 MARISOL: I'd say fifty-fifty, maybe sixty-forty. It depends. It depends on how many million kids are trying to log in at the same time.
-MALIK: Can I eat my cereal while we wait for it?
+MALIK: Can I eat my cereal while we wait?
 MARISOL: You're already eating it, Malik. You're on your second bowl.
 MALIK: I mean officially, so I don't get in trouble.
 MARISOL: Officially, yes, you may. And Diego, please stop drawing on your hand.
@@ -78,25 +78,25 @@ MS. PARK: Hi, Diego. Hi, Malik. Malik, I can't help noticing that you're in paja
 MALIK: They're pajamas from when I was eight, but they still fit, so they're still good.
 MS. PARK: I'm sure they are. Okay, class, about half of you are here, and the other half are probably still fighting the login page. So let's all be patient.
 DIEGO: Ms. Park, is it likely that we'll have a real snow day this year? Or ever?
-MS. PARK: Honestly, Diego, it's unlikely. But I have something better for you today, which is a snow day assignment.
+MS. PARK: Honestly, Diego, it's unlikely. But I have something better for you today: a snow day assignment.
 MALIK: Something better than a snow day? That's impossible, Ms. Park.
 MS. PARK: Listen first, and then decide. Today's math is outside. You'll measure the snow with a ruler in three places: a sidewalk, a car roof, and a windowsill.
 DIEGO: Wait, we actually get to go outside for math?
 MS. PARK: Yes, it's all for math. Then write down your numbers, calculate the average, and tell me why the numbers are different.
 MALIK: Is it because the wind blows the snow around?
-MS. PARK: There's a good chance that's part of it. That's called a hypothesis, so go test it, as long as you have your mom's permission.
+MS. PARK: There's a good chance that's part of it. That's called a hypothesis. Go test it, as long as a grown-up says it's okay.
 DIEGO: Mom, can we go? It's for school, and it's literally the assignment!
 MARISOL: Ms. Park, you just made my whole morning a lot easier. Thank you so much.
 MS. PARK: Ms. Reyes, I have twenty-eight kids at home today, so I'm making my morning easier too. Boots and gloves, everybody, and report back at ten thirty.
 
 [Scene: 1:30 p.m. The sidewalk in front of the corner building. The snow has stopped. Two feet of drifts against the door of The Hook. Eddie stands with a shovel and his cane. Mrs. Esposito holds a broom.]
 
-EDDIE: Dolores, it stopped at eleven forty, because I checked. The law says the owner has four hours to clear the sidewalk, and after that, there's a fine.
+EDDIE: Dolores, it stopped at eleven forty. I checked. The law says the owner has four hours to clear the sidewalk, and after that, there's a fine.
 MRS. ESPOSITO: Four hours, so that means by three forty. And Bridgewater promised us a snow crew. "Before noon," Brian said, and now it's one thirty.
 EDDIE: No crew, no Brian, no nothing. That's typical for them.
 TOMMY: Eddie, put that shovel down right now. You'll throw out your back, or your knee, or your everything.
-EDDIE: I shoveled this sidewalk for fifty years, Tommy, every single winter. That was before Sal even had money for a crew.
-TOMMY: And Dr. Levine said no shoveling, because I heard her say it, back in September. So give it to me.
+EDDIE: I shoveled this sidewalk for fifty years, Tommy, every single winter. That was back when Sal didn't even have money for a crew.
+TOMMY: And Dr. Levine said no shoveling. I heard him say it myself, back in September. So give it to me.
 EDDIE: Fine, then I'll supervise with my cane. I'll point at the snow, and you'll move it.
 MRS. ESPOSITO: I'm writing it down as number forty-four on my list. "January nineteenth. No snow removal by owner. Tenants shoveled."
 MARCUS: I'm here, everybody! I brought two shovels and a bag of salt from the shop, the pet-safe kind, for Biscuit.
@@ -105,10 +105,10 @@ TOMMY: Is there any news from Marisol about Harborline's lawyer?
 MRS. ESPOSITO: She called him on the fifth, and he said, "My client is reviewing all options." Then he hung up on her.
 MARCUS: "Reviewing all options." That's lawyer for "We're scared."
 EDDIE: Or it's lawyer for "We're hungry." It depends on the lawyer.
-MRS. ESPOSITO: And the city application went in on Friday. Gina and Nadia stayed up until three a.m. to finish it, because it's forty-two pages.
+MRS. ESPOSITO: And the city application went in on Friday. Gina and Nadia stayed up until three a.m. to finish it. It's forty-two pages.
 TOMMY: Wait, forty-two pages? Gina always says some things need four pages, but I guess this one needed forty-two.
 MARCUS: So when do we hear back from the city?
-MRS. ESPOSITO: The end of February, or maybe March, because the city is slow. It's like the B61.
+MRS. ESPOSITO: The end of February, or maybe March. The city is slow, like the B61.
 EDDIE: The B61 came on time once, back in nineteen eighty-eight, and people still talk about it.
 TOMMY: Okay, let's split it up. Marcus, you take the side by your shop, and I'll do the front of the bar. And Eddie, you get to point.
 
@@ -116,7 +116,7 @@ TOMMY: Okay, let's split it up. Marcus, you take the side by your shop, and I'll
 
 DIEGO: We're here, and we're doing math for school!
 TOMMY: You're doing math out here, in the snow?
-DIEGO: It's a school assignment! We have to measure in three places, the sidewalk, a car roof, and a windowsill, and Malik has the ruler.
+DIEGO: It's a school assignment! We have to measure in three places: the sidewalk, a car roof, and a windowsill. Malik has the ruler.
 MALIK: The car roof is eleven inches! No, wait, eleven and a half! I'm writing it down!
 DIEGO: The sidewalk here is... nineteen inches! That's because of the drift by the door!
 EDDIE: That's the wind, kid. It blows off the harbor, and it always piles up by The Hook. It's done that every storm since nineteen seventy-four.
@@ -125,7 +125,7 @@ EDDIE: I'm a source, so write this down. "Edward O'Neill, eighty-three. Has seen
 MALIK: Windowsill! Mrs. Esposito's windowsill! It's seven inches!
 MRS. ESPOSITO: Just don't touch the plant behind it, please. It's in hibernation until April.
 TOMMY: Okay, the front of the bar is clear, and Marcus finished his side and salted it. It's three o'clock, so we beat the four-hour rule, but only barely.
-MRS. ESPOSITO: And now we send Bridgewater the bill for our labor. Four adults, two children, and one supervisor.
+MRS. ESPOSITO: And now we send Bridgewater the bill for our labor. Three adults, two children, and one supervisor.
 TOMMY: Do you really think they'll pay it?
 MRS. ESPOSITO: It's very unlikely. But the list gets longer, and the list goes to the lawyer, and the lawyer takes it into the negotiation.
 EDDIE: Dolores, you're a dangerous woman when you have a list.
@@ -135,7 +135,7 @@ MALIK: First you add them up. Thirty-seven and a half. Divide by three. Twelve a
 DIEGO: Twelve and a half inches! The forecast said ten to fourteen, so that means the forecast was actually right!
 TOMMY: That's the first time in history.
 MRS. ESPOSITO: And chances are, it'll never happen again. By tomorrow, it'll all be gray slush anyway.
-DIEGO: Now can we have a snowball fight? The assignment is done. Ms. Park said report back at ten thirty, and it's three, so we're late anyway.
+DIEGO: Now can we have a snowball fight? The assignment is done. Ms. Park said report back at ten thirty, and it's three now, so school's basically over.
 EDDIE: Diego, wait a second. You were supposed to report back at ten thirty?
 DIEGO: We did report back, with numbers! Then we came out again, for more numbers!
 MRS. ESPOSITO: Your mother texted me. You get one snowball fight, fifteen minutes long. Then hot chocolate at my place, and then homework.
@@ -201,7 +201,7 @@ EDDIE: The city can say whatever it wants, Dolores. Look at that boy's face. Tha
 디에고: 거봐요! 미스터 토르티야! 나도 미스터 토르티야 갖고 싶어요. 난 한 번도 못 만들었어요!
 키샤: 솔직히 내일은 너보다 내가 더 걱정이야. 오늘 밤 근무거든, 저녁 7시부터 아침 7시까지. 원격 수업이면 아침에 말릭은 누가 봐?
 마리솔: 언니가 근처에 있지 않아? 야간 근무 때 도와준다고 했던 것 같은데.
-키샤: 언니는 이제 애틀랜타에 있어. 회사 때문에 옮겼거든. 그래서 나 혼자야. 아침 8시에 집에 오는데, 응급실에서 열두 시간 일하고 나서 보조 교사를 하라고?
+키샤: 언니는 이제 애틀랜타에 있어. 회사 때문에 그쪽으로 옮겼거든. 그래서 나 혼자야. 아침 8시에 집에 오는데, 응급실에서 열두 시간 일하고 나서 보조 교사를 하라고?
 마리솔: 그럼 여기로 보내. 어차피 내일 재택근무니까 디에고랑 말릭이 우리 식탁에서 같이 원격 수업하면 돼.
 키샤: 정말 괜찮아? 마리솔, 너도 일이 있잖아. 그리고 협동조합 건물도 통째로 사야 하고.
 마리솔: 완전 괜찮아. 남자애 둘이 식탁 하나에 앉는 건데, 얼마나 나쁘겠어?
@@ -215,12 +215,12 @@ EDDIE: The city can say whatever it wants, Dolores. Look at that boy's face. Tha
 디에고: 원격! 원격이래! 그럴 줄 알았어, 그럴 줄 알았다고! 내 인생은 끝났어!
 마리솔: 네 인생 안 끝났어, 얘야. 밖에 눈 오는데 노트북 앞에 있는 거지. 미국 어른들이 다 그렇듯이.
 키샤: 좋아, 말릭, 잠옷 입어, 지금. 노트북 충전했어? 그리고 로그인 정보는 어디 적어 뒀어?
-말릭: 노트북에 붙인 포스트잇에요. 어딘가에요, 아마.
+말릭: 포스트잇에 적어 놨어요. 노트북 어딘가에 붙어 있을 거예요, 아마.
 키샤: "어딘가." 훌륭하네. 내일 아침 7시 45분에 그 포스트잇 찾고 있을 가능성이 높겠다.
 마리솔: 솔직히, 내 경험상 거의 확실하다고 봐.
 디에고: 엄마! 안 돼요! 그냥 "오류. 나중에 다시 시도하세요"라고만 나와요.
 말릭: 제 것도 안 돼요! 완전히 멈췄어요. 밖에 있는 것처럼 꽁꽁 얼었어요!
-마리솔: 그래, 그래, 둘 다 진정해. 다시 해 봐. 새로 고침 해 봐.
+마리솔: 그래, 그래, 둘 다 진정해. 새로 고침 하고 다시 해 봐.
 디에고: 벌써 아홉 번 새로 고침 했는데, 아직도 "오류"래요!
 마리솔: 뉴스 좀 볼게. 아. 그렇구나. "접속자 폭주로 시 학교 로그인 시스템에 문제가 발생하고 있습니다. 가족 여러분께서는 기다려 주시기 바랍니다."
 말릭: 그럼 오늘 학교 안 한다는 거예요?
@@ -228,7 +228,7 @@ EDDIE: The city can say whatever it wants, Dolores. Look at that boy's face. Tha
 디에고: 근데 그럼 엄밀히 말하면 휴교랑 같잖아요! 그러니까 밖에 나가도 돼요?
 마리솔: 아니, 아직 안 돼, 얘야. 5분만 더 기다려. 아마 곧 고칠 거야.
 말릭: 진짜 고칠 가능성이 얼마나 돼요? 그러니까, 퍼센트로요?
-마리솔: 반반이라고 할래. 6 대 4쯤. 상황에 따라 달라. 동시에 로그인하려는 애들이 몇백만 명이냐에 따라 다르지.
+마리솔: 반반쯤? 아니면 6 대 4쯤. 상황에 따라 달라. 동시에 로그인하려는 애들이 몇백만 명이냐에 따라 다르지.
 말릭: 기다리는 동안 시리얼 먹어도 돼요?
 마리솔: 벌써 먹고 있잖아, 말릭. 두 그릇째야.
 말릭: 공식적으로요. 혼나지 않게요.
@@ -248,7 +248,7 @@ EDDIE: The city can say whatever it wants, Dolores. Look at that boy's face. Tha
 디에고: 잠깐, 진짜 수학 때문에 밖에 나가도 돼요?
 박 선생님: 그래, 다 수학 때문이야. 그다음 숫자를 적고, 평균을 계산하고, 숫자가 왜 다른지 말해 줘요.
 말릭: 바람이 눈을 날려서 그런 거예요?
-박 선생님: 그게 이유 중 하나일 가능성이 꽤 있지. 그걸 가설이라고 해. 그러니까 가서 확인해 봐. 엄마 허락만 받으면.
+박 선생님: 그게 이유 중 하나일 가능성이 꽤 있지. 그걸 가설이라고 해. 가서 확인해 봐. 어른이 허락하면.
 디에고: 엄마, 가도 돼요? 학교 때문이에요. 진짜로 과제예요!
 마리솔: 박 선생님, 방금 제 아침 전체를 훨씬 편하게 해 주셨어요. 정말 감사해요.
 박 선생님: 레예스 씨, 저도 오늘 아이 스물여덟 명이 집에 있어서 제 아침도 편하게 하는 거예요. 여러분, 장화랑 장갑 챙기고, 10시 반에 보고해요.
@@ -256,7 +256,7 @@ EDDIE: The city can say whatever it wants, Dolores. Look at that boy's face. Tha
 에스포지토 부인: 4시간이면 3시 40분까지네요. 그리고 브리지워터가 제설 인력을 약속했어요. 브라이언이 "정오 전에"라고 했는데, 지금 1시 반이에요.
 에디: 인력도 없고, 브라이언도 없고, 아무것도 없네. 늘 그 모양이지.
 토미: 에디, 그 삽 당장 내려놔요. 허리 나가요. 무릎도요. 전부 다요.
-에디: 이 인도를 50년 동안 치웠어, 토미. 겨울마다 한 번도 안 빼고. 살이 제설 인력 부를 돈이 생기기도 전부터.
+에디: 이 인도를 50년 동안 치웠어, 토미. 겨울마다 한 번도 안 빼고. 살이 제설 인력 부를 돈도 없던 시절부터.
 토미: 그리고 레빈 선생님이 삽질 금지라고 했잖아요. 9월에 그렇게 말하는 거 내가 들었어요. 그러니까 이리 줘요.
 에디: 좋아, 그럼 지팡이로 감독할게. 내가 눈을 가리키면 네가 치워.
 에스포지토 부인: 내 목록에 44번으로 적을게요. "1월 19일. 소유주 제설 안 함. 세입자들이 치움."
@@ -269,7 +269,7 @@ EDDIE: The city can say whatever it wants, Dolores. Look at that boy's face. Tha
 에스포지토 부인: 그리고 시 신청서는 금요일에 들어갔어요. 지나랑 나디아가 새벽 3시까지 안 자고 마무리했어요. 42쪽이거든요.
 토미: 잠깐, 42쪽이요? 지나는 늘 어떤 건 4쪽이면 된다고 하는데, 이건 42쪽이 필요했나 보네.
 마커스: 그럼 시에서 언제 연락 와요?
-에스포지토 부인: 2월 말이나 3월쯤이요. 시는 느리니까요. B61 버스처럼요.
+에스포지토 부인: 2월 말이나 3월쯤이요. 시는 느려요. B61 버스처럼요.
 에디: B61이 딱 한 번 제시간에 온 적이 있어. 1988년에. 사람들이 아직도 그 얘기를 해.
 토미: 좋아, 나눠서 하자. 마커스, 너는 네 가게 옆쪽, 나는 바 앞. 그리고 에디는 가리키기 담당.
 디에고: 왔어요, 학교 때문에 수학하러 왔어요!
@@ -280,20 +280,20 @@ EDDIE: The city can say whatever it wants, Dolores. Look at that boy's face. Tha
 에디: 그건 바람 때문이야, 얘야. 항구 쪽에서 불어와서 늘 더 훅 앞에 쌓이지. 1974년부터 폭풍 올 때마다 그랬어.
 디에고: 에디 할아버지, 우리 전문가 해 주실래요? 박 선생님이 답에 출처가 있어야 한대요.
 에디: 내가 출처지. 이렇게 적어. "에드워드 오닐, 83세. 52년 동안 이 모퉁이의 모든 폭풍을 봄."
-말릭: 창턱! 에스포지토 부인 창턱! 7인치예요!
+말릭: 창턱! 에스포지토 할머니 창턱! 7인치예요!
 에스포지토 부인: 그 뒤에 있는 화분만 건드리지 마, 부탁이야. 4월까지 겨울잠 자는 중이야.
 토미: 좋아, 바 앞은 다 치웠고, 마커스도 자기 쪽 끝내고 염화칼슘 뿌렸어. 3시니까 4시간 규칙은 지켰다. 아슬아슬하게.
-에스포지토 부인: 이제 브리지워터한테 노동비 청구서를 보내요. 어른 넷, 아이 둘, 감독 하나.
+에스포지토 부인: 이제 브리지워터한테 노동비 청구서를 보내요. 어른 셋, 아이 둘, 감독 하나.
 토미: 정말 낼 것 같아요?
 에스포지토 부인: 가능성은 아주 낮죠. 그래도 목록은 길어지고, 목록은 변호사한테 가고, 변호사는 그걸 들고 협상에 들어가요.
-에디: 돌로레스, 당신은 목록만 들면 위험한 여자야.
+에디: 돌로레스, 자네는 목록만 들면 위험한 여자야.
 에스포지토 부인: 난 연필 들면 위험해요, 에디. 목록은 그냥 무기고요.
 디에고: 좋아, 숫자 다 모았다! 11과 2분의 1, 19, 그리고 7. 말릭, 평균이 뭐야?
 말릭: 먼저 다 더해. 37과 2분의 1. 3으로 나눠. 12와 2분의 1!
 디에고: 12인치 반! 예보가 10~14인치랬으니까 예보가 진짜 맞은 거네!
 토미: 역사상 처음이다.
 에스포지토 부인: 그리고 아마 다시는 안 일어날 거야. 어차피 내일이면 다 회색 진창이 될 테고.
-디에고: 이제 눈싸움해도 돼요? 과제 끝났어요. 박 선생님이 10시 반에 보고하랬는데 지금 3시니까 어차피 늦었어요.
+디에고: 이제 눈싸움해도 돼요? 과제 끝났어요. 박 선생님이 10시 반에 보고하랬는데 지금 3시니까 학교는 거의 끝났어요.
 에디: 디에고, 잠깐만. 10시 반에 보고해야 했다고?
 디에고: 보고했어요, 숫자 갖고요! 그러고 나서 숫자 더 재러 다시 나온 거예요!
 에스포지토 부인: 너희 엄마가 나한테 문자했어. 눈싸움 한 번, 15분. 그다음 우리 집에서 핫초코, 그다음 숙제.
