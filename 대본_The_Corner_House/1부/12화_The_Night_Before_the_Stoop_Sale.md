@@ -23,7 +23,7 @@ MARISOL: Everything? What about this, the baby puzzle with the farm animals?
 DIEGO: That's for babies, and I'm not a baby. Okay, sell it.
 MARISOL: And what about these sneakers? They're too small for you now.
 DIEGO: Those are my lucky sneakers! I scored three goals in them.
-MARISOL: Can you still put them on your feet?
+MARISOL: Do they still fit you?
 DIEGO: ...No. They make my toes hurt.
 MARISOL: Then they're going to be somebody else's lucky sneakers.
 DIEGO: Fine. But I'm going to keep the Lego.
@@ -35,16 +35,16 @@ MARISOL: Okay, here's the deal. Keep two boxes and sell one.
 DIEGO: Can I keep the money if I sell my stuff?
 MARISOL: You can keep half of it. The other half goes in your bike fund.
 DIEGO: My bike fund? Wait, I have a bike fund?
-MARISOL: Since today, for the summer. Remember? I said, "We'll see."
+MARISOL: Starting today, for the summer. Remember? I said, "We'll see."
 DIEGO: So "we'll see" really means yes!
-MARISOL: It means "we're going to see." That's if you sell enough.
+MARISOL: It means "we're going to see." And only if you sell enough.
 DIEGO: Okay! Then I'm going to sell everything! The puzzles, the sneakers, the books!
 MARISOL: Not the books. The books are going to Abuela's church.
 DIEGO: So what time does it start tomorrow?
 MARISOL: At nine. But Mrs. Esposito says we have to be ready at eight thirty.
 DIEGO: Eight thirty? On a Saturday morning?
 MARISOL: The early bird gets the customers. Bring the boxes downstairs tonight.
-DIEGO: Tonight? But it's already eight o'clock.
+DIEGO: Tonight? But it's almost eight o'clock.
 MARISOL: Then you'd better start now.
 
 [Scene: The same time. Apartment 2A. Tommy and Gina in front of an open closet.]
@@ -56,7 +56,7 @@ TOMMY: The programs stay. Those are from eighty-six, the best year ever.
 GINA: Fine, they stay. What about the lamp?
 TOMMY: The lamp can go. It never worked anyway.
 GINA: Then why did you keep it all this time?
-TOMMY: Your mother liked it. She said she was going to fix it, for fifteen years.
+TOMMY: Your mother liked it. For fifteen years, she said she was going to fix it.
 GINA: Oh. So it's Mom's lamp.
 TOMMY: Yeah. Mom's lamp.
 GINA: We don't have to sell it, Dad. Not if you don't want to.
@@ -113,7 +113,7 @@ MRS. ESPOSITO: I'm sure. There are twelve plates, and I live alone with one cat.
 TOMMY: I'm going to sell Angela's lamp.
 MRS. ESPOSITO: The lamp in your window? The one that doesn't work?
 TOMMY: That's the one. You really know everything around here.
-MRS. ESPOSITO: I live across the hall, so I see it every night. It's always dark.
+MRS. ESPOSITO: I see your window from the street every night. It's always dark.
 DIEGO: I'm going to sell my lucky sneakers for my bike fund.
 JESSE: Lucky sneakers? How lucky are we talking?
 DIEGO: Three goals lucky.
@@ -134,7 +134,7 @@ DIEGO: He's going to tell his stories about the docks.
 JESSE: For free?
 TOMMY: Nothing's free tomorrow. He's going to charge a dollar a story.
 MRS. ESPOSITO: Okay, the meeting is over. Everybody, go to bed early tonight.
-JESSE: But it's only nine o'clock.
+JESSE: But it's not even nine o'clock.
 MRS. ESPOSITO: Early. I said early, Jesse.
 DIEGO: I can't sleep tonight. I'm way too excited.
 MARISOL: Oh, you're going to sleep. But first you're going to carry boxes.
@@ -160,7 +160,7 @@ TOMMY: Yes, ma'am, eight thirty sharp. The block association has spoken.
 - **Of course you do. / Of course you are.** — "그럼 그렇지." 예상대로라는 놀림.
 - **sharp** — 정각에. (Eight thirty sharp.)
 - **The block association has spoken.** — "블록 협회께서 말씀하셨다." 반쯤 장난스러운 복종.
-- **시간 표현** — *tomorrow, tonight, at nine, from nine to five, this summer, last summer, next year, since today*.
+- **시간 표현** — *tomorrow, tonight, at nine, from nine to five, this summer, last summer, next year, starting today*.
 
 ## 낭독 포인트 (낭독하지 않음)
 
@@ -177,11 +177,11 @@ TOMMY: Yes, ma'am, eight thirty sharp. The block association has spoken.
 
 마리솔: 자, 디에고. 내일이 스툽 세일이야. 뭐 팔 거야?
 디에고: 아무것도. 내 물건 다 좋단 말이야, 엄마.
-마리솔: 다? 이건 어때, 농장 동물 있는 아기 퍼즐?
+마리솔: 다? 이건 어때, 농장 동물 그려진 아기 퍼즐?
 디에고: 그건 아기용이잖아, 난 아기 아니야. 알았어, 팔아.
 마리솔: 그리고 이 운동화는? 이제 너한테 작잖아.
 디에고: 그건 내 행운의 운동화야! 그거 신고 세 골 넣었어.
-마리솔: 아직 발에 들어가긴 해?
+마리솔: 아직 발에 맞긴 해?
 디에고: …아니. 신으면 발가락 아파.
 마리솔: 그럼 다른 사람의 행운의 운동화가 될 거야.
 디에고: 알았어. 근데 레고는 가질 거야.
@@ -193,16 +193,16 @@ TOMMY: Yes, ma'am, eight thirty sharp. The block association has spoken.
 디에고: 내 물건 팔면 돈은 내가 가져도 돼?
 마리솔: 절반은 가져도 돼. 나머지 절반은 자전거 저금통에 넣고.
 디에고: 자전거 저금통? 잠깐, 나 자전거 저금통 있어?
-마리솔: 오늘부터, 여름을 위해서. 기억나? 내가 "두고 보자"고 했잖아.
+마리솔: 오늘부터, 이번 여름 목표로. 기억나? 내가 "두고 보자"고 했잖아.
 디에고: 그럼 "두고 보자"가 진짜 된다는 뜻이었네!
-마리솔: "두고 볼 거야"라는 뜻이야. 네가 충분히 팔면.
+마리솔: 말 그대로 "두고 보자"는 뜻이야. 그것도 네가 충분히 팔아야지.
 디에고: 좋아! 그럼 다 팔 거야! 퍼즐, 운동화, 책까지!
 마리솔: 책은 안 돼. 책은 할머니 교회로 갈 거야.
 디에고: 그럼 내일 몇 시에 시작해?
 마리솔: 9시. 근데 에스포지토 부인이 8시 반까지 준비 끝내래.
 디에고: 8시 반? 토요일 아침에?
 마리솔: 일찍 나와야 손님을 잡지. 오늘 밤에 상자들 아래층에 갖다 놔.
-디에고: 오늘 밤에? 근데 벌써 8시인데.
+디에고: 오늘 밤에? 근데 벌써 8시 다 됐는데.
 마리솔: 그럼 지금 시작하는 게 좋을걸.
 지나: 아빠, 물건이 너무너무 많아요. 이 벽장 좀 봐요.
 토미: 그건 물건이 아니야, 얘야. 역사지.
@@ -211,17 +211,17 @@ TOMMY: Yes, ma'am, eight thirty sharp. The block association has spoken.
 지나: 알았어요, 남겨요. 램프는요?
 토미: 램프는 내놔도 돼. 어차피 한 번도 안 켜졌어.
 지나: 그럼 왜 여태 갖고 있었어요?
-토미: 네 엄마가 좋아했거든. 고칠 거라고 했지, 15년 동안.
+토미: 네 엄마가 좋아했거든. 15년 동안 고칠 거라고 했지.
 지나: 아. 그럼 엄마 램프구나.
 토미: 응. 엄마 램프.
 지나: 안 팔아도 돼요, 아빠. 아빠가 싫으면요.
-토미: 아니, 때가 됐어. 누군가 고치겠지, 그리고 누군가 아껴 주겠지.
+토미: 아니, 때가 됐어. 누가 고치겠지. 그리고 누가 아껴 주겠지.
 지나: 이 상자엔 뭐가 들었어요? 진짜 무겁네.
 토미: 어서 열어 봐.
 지나: 레코드! 엄마 레코드예요. 그리고 엄마 턴테이블!
 토미: 브루스 스프링스틴, 빌리 조엘, 휘트니 휴스턴. 일요일마다 틀었지.
 지나: 기억나요. 부엌에서 나무 주걱 들고 춤췄잖아요.
-토미: 춤 진짜 못 췄어, 알지.
+토미: 네 엄마 춤 진짜 못 췄어, 너도 알지.
 지나: 최악이었죠. 근데 엄만 전혀 신경 안 썼어요.
 토미: 그래서 내가 결혼한 거야.
 지나: 아빠, 이건 절대 못 팔게 할 거예요.
@@ -235,7 +235,7 @@ TOMMY: Yes, ma'am, eight thirty sharp. The block association has spoken.
 지나: "하자 있음" 크게 써요, 안 그러면 사람들 불평할 거예요.
 토미: 사람들은 늘 불평해. 그러고 나서 결국 사 가지.
 에스포지토 부인: 자, 여러분, 모이세요. 내일 규칙 알려 드릴게요.
-토미: 그럼 그렇지. 게다가 클립보드에 있고.
+토미: 그럼 그렇지. 그것도 클립보드에다.
 에스포지토 부인: 네, 클립보드에요. 누군가는 정리를 해야죠. 첫째. 9시에 시작합니다, 그 전엔 안 돼요.
 제시: 왜 그 전엔 안 돼요? 사람들이 일찍 오면요?
 에스포지토 부인: 시 허가증에 9시부터 5시까지라고 돼 있으니까, 허가대로 해요.
@@ -256,16 +256,16 @@ TOMMY: Yes, ma'am, eight thirty sharp. The block association has spoken.
 제시: 토미 커피요? 토미, 저는 손님들이 다시 오길 바라요.
 토미: 여긴 다들 평론가야. 소파 청년까지.
 에스포지토 부인: 넷째. 5시에 남은 물건은 전부 교회 기부 트럭으로 갑니다. 거리에 아무것도 남기지 않아요.
-마리솔: 그거 좋네요. 작년엔 모퉁이에 쓰레기가 꼬박 일주일 동안 있었잖아요.
+마리솔: 그거 좋네요. 작년엔 모퉁이에 일주일 내내 쓰레기가 쌓여 있었잖아요.
 에스포지토 부인: 작년엔 아무도 내 말을 안 들었죠. 올해는 클립보드가 있어요.
 디에고: 에스포지토 부인은 뭐 팔 거예요?
-에스포지토 부인: 좋은 그릇. 우리 엄마 거였는데, 앞으로도 절대 안 쓸 거라서.
+에스포지토 부인: 좋은 그릇이요. 우리 엄마 거였는데, 난 앞으로도 쓸 일이 없어서요.
 마리솔: 어머니 그릇이요? 정말 괜찮으세요?
 에스포지토 부인: 괜찮아요. 접시가 열두 개인데, 난 고양이 한 마리랑 혼자 살아요. 접시 열두 개는 필요 없어요.
 토미: 난 앤젤라 램프 팔 거예요.
 에스포지토 부인: 창가에 있는 그 램프요? 안 켜지는 거?
-토미: 그거요. 여기 일은 정말 모르는 게 없으시네.
-에스포지토 부인: 복도 건너편에 사니까 매일 밤 봐요. 늘 꺼져 있죠.
+토미: 그거요. 여기 일은 정말 모르는 게 없으시네요.
+에스포지토 부인: 매일 밤 길에서 토미 창문이 보여요. 늘 꺼져 있죠.
 디에고: 전 자전거 저금하려고 행운의 운동화 팔 거예요.
 제시: 행운의 운동화? 얼마나 행운인데?
 디에고: 세 골만큼요.
@@ -281,17 +281,17 @@ TOMMY: Yes, ma'am, eight thirty sharp. The block association has spoken.
 에스포지토 부인: 그럼 맑을 거예요. 에디 무릎은 틀린 적이 없어요.
 제시: 에디는 내일 뭐 팔아요?
 토미: 에디? 절대 아무것도 안 팔 거야. 1974년부터 다 간직하고 있잖아.
-마리솔: 계단에 앉아서 모든 사람이랑 얘기하실 거예요. 그게 에디 일이죠.
+마리솔: 계단에 앉아서 동네 사람들 다 붙잡고 얘기하실 거예요. 그게 에디 일이죠.
 디에고: 부두 얘기 해 주실 거예요.
 제시: 공짜로요?
 토미: 내일은 공짜가 없어. 이야기 하나에 1달러 받으실걸.
 에스포지토 부인: 좋아요, 회의 끝났어요. 다들 오늘 밤 일찍 자요.
-제시: 근데 겨우 9시예요.
+제시: 근데 아직 9시도 안 됐어요.
 에스포지토 부인: 일찍이요. 일찍이라고 했어요, 제시.
 디에고: 오늘 밤엔 못 자요. 너무너무 신나요.
 마리솔: 아니, 잘 거야. 근데 그 전에 상자부터 나를 거야.
 디에고: 상자 또? 진짜?
 마리솔: 상자 세 개 더. 그리고 행운의 운동화.
-토미: 다들 잘 자요. 8시 반에 다들 봐요.
+토미: 다들 잘 자요. 내일 8시 반에 봐요.
 에스포지토 부인: 8시 반 정각. 8시 35분 아니고요.
 토미: 네, 부인, 8시 반 정각. 블록 협회의 말씀이 계셨습니다.
