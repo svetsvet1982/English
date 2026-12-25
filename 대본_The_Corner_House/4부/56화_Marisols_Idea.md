@@ -80,7 +80,7 @@ MARISOL: Yes, you can always leave. You sell your share back at the limited pric
 SAM: Okay, that's fair. And question four, with all due respect, Marisol: where does three million dollars come from?
 GINA: That's where I come in, actually. Can I take this one?
 MARISOL: Go ahead, Gina. You did the work, so you should be the one to explain it.
-GINA: On Friday, I called the Brooklyn Neighborhood Fund, the one Linda Chen told us about. I talked to a woman named Renée for forty minutes.
+GINA: On Friday, I called the Brooklyn Neighborhood Fund, the one Karen Chen told us about. I talked to a woman named Renée for forty minutes.
 TOMMY: Forty minutes on the phone? So what did she say?
 GINA: She said they've financed eleven tenant co-ops since twenty eighteen, in Brooklyn and the Bronx. Some were smaller than ours, and some were bigger.
 MARCUS: Eleven of them? So it's real, then. It's not just a fairy tale.
@@ -240,7 +240,7 @@ MARISOL: If we buy it, mijo, you can be the treasurer.
 샘: 좋아요, 공정하네요. 그리고 질문 넷, 외람되지만, 마리솔, 300만 달러는 어디서 나와요?
 지나: 사실 그게 제 차례예요. 이건 제가 말해도 돼요?
 마리솔: 해요, 지나. 지나가 일을 했으니까 지나가 설명해야죠.
-지나: 금요일에 브루클린 네이버후드 펀드에 전화했어요. 린다 첸이 알려 준 곳이요. 르네라는 분이랑 40분 통화했어요.
+지나: 금요일에 브루클린 네이버후드 펀드에 전화했어요. 캐런 첸이 알려 준 곳이요. 르네라는 분이랑 40분 통화했어요.
 토미: 전화로 40분? 그래서 뭐래?
 지나: 2018년부터 브루클린이랑 브롱크스에서 세입자 협동조합 열한 곳에 자금을 댔대요. 우리보다 작은 곳도 있었고, 큰 곳도 있었어요.
 마커스: 열한 곳이요? 그럼 진짜네요. 그냥 동화가 아니고요.
