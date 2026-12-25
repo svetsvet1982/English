@@ -19,7 +19,7 @@
 
 BRAD: Good morning, Brightline! Can everybody hear me, both in the room and on Zoom? Give me a thumbs-up if you can.
 GINA: He always starts like a game show host, as if somebody's about to win a new car.
-OMAR: Shh. Here comes the "exciting news." I can tell from his face, because he only smiles like that before big announcements.
+OMAR: Shh. Here comes the "exciting news." I can tell from his face. He only smiles like that before big announcements.
 BRAD: I have exciting news. We're starting a new chapter. Brightline is becoming an AI-first company, which means every team will use AI tools in every part of their work.
 LAUREN: We already do that, though. I use three different AI tools every day, so what's new?
 BRAD: What's new is that we're reorganizing the whole company. Smaller teams. Faster decisions. More impact per person.
@@ -52,13 +52,13 @@ GINA: Come on, let's go to the team meeting. Craig moved it to eleven, so we onl
 
 CRAIG: Okay, team. Thanks for being flexible about the time. Let's align on what Brad shared this morning.
 OMAR: Before we "align," can you tell us what's happening to our team? That's the only thing anybody in this room wants to know.
-CRAIG: Sure. I'll be transparent with you. Our team goes from eight people to five.
+CRAIG: Sure. I'll be transparent with you. Our team is going from eight people to five.
 LAUREN: Five. So who are the three people who are leaving?
 CRAIG: The two contractors won't be renewed when their contracts end. And one full-time role will be... rebalanced.
 OMAR: Whose role?
 CRAIG: I can't share that yet, and I'm sorry about that. HR will talk to people individually on Friday.
 LAUREN: So we just wait until Friday, not knowing anything. That's three days of not sleeping.
-CRAIG: I know it's not ideal. But let's focus on what we can control, because worrying won't change anything.
+CRAIG: I know it's not ideal. But let's focus on what we can control. Worrying won't change anything.
 GINA: Craig, I want to understand the plan. If we lose three people, who does their work? Because the launch still has to happen.
 CRAIG: That's where the AI tools come in. Brad thinks that each person can do forty percent more with the tools.
 OMAR: Forty percent? Where's that number from? Did somebody actually measure it, or did they just pick a nice number?
@@ -98,7 +98,7 @@ CRAIG: Then let's do a quick sync before the first one. Eight thirty.
 GINA: Eight thirty? Luca's drop-off is at eight fifteen, and I can't be in two places at once.
 CRAIG: Just join from your phone while you walk. It'll only be fifteen minutes, I promise.
 GINA: Fifteen minutes. Okay, fine.
-CRAIG: Great. Thanks, team. I really appreciate everyone's energy today. Let's keep the momentum.
+CRAIG: Great. Thanks, team. I really appreciate everyone's energy today. Let's keep the momentum going.
 OMAR: What momentum? We're losing three people, and we found out about it an hour ago.
 
 [Scene: 12:10 p.m. The office kitchen. Gina pours coffee. Omar follows her.]
@@ -111,18 +111,18 @@ OMAR: Can I be honest with you? I think the "rebalanced" person is me.
 GINA: You? Why? You're the best engineer here, and everybody on the team knows it.
 OMAR: Because I push back, and Craig doesn't like pushback. And my salary is high, which looks great on a spreadsheet when you cut it.
 GINA: That's not fair.
-OMAR: Fair doesn't matter. Numbers matter. You know that better than anyone, because you're the product manager.
+OMAR: Fair doesn't matter. Numbers matter. You know that better than anyone. You're the product manager.
 GINA: I know. I hate that I know.
 OMAR: And you? Are you okay? You looked tired even before Brad said anything.
 GINA: I'm always tired. I answered Slack at eleven last night. And once on a Saturday, during a snowstorm.
-OMAR: A snowstorm in March. I remember that day, because the trains were a mess.
+OMAR: A snowstorm in March. I remember that day. The trains were a mess.
 GINA: My dad told me to put the phone down and eat something. I didn't.
 OMAR: Five days in the office, plus Slack at night. So when do you actually sleep?
 GINA: On the subway. Between stations, if I'm lucky enough to get a seat.
 OMAR: That's not sleep. That's survival.
 GINA: If I don't do it, they'll find someone who does. Someone with no kid, who can stay late every night.
 OMAR: Or a chatbot.
-GINA: Or a chatbot. With no kid and no sleep, and it never asks for a raise.
+GINA: Or a chatbot. No kid, no sleep, and it never asks for a raise.
 OMAR: Do you ever think about leaving?
 GINA: Every day. And every day, I check my rent and stay, because Brooklyn isn't getting any cheaper.
 OMAR: My wife says I should start my own company with all the people they let go. She thinks I'd be a better boss than Craig.
@@ -140,7 +140,7 @@ GINA: Omar. I'll write you the best reference in the history of references, and 
 OMAR: In big letters?
 GINA: The biggest letters. Not tiny at the bottom.
 OMAR: Deal. See you at the "quick sync" tomorrow morning.
-GINA: Fifteen minutes. On the walk to pre-K, while Luca asks me questions about dinosaurs the whole time.
+GINA: Fifteen minutes. On the walk to pre-K, while Luca asks me about dinosaurs the whole way.
 OMAR: Your phone just buzzed. And again. And again. Is that normal?
 GINA: Forty-seven new messages. It's twelve fifteen. Welcome to the AI-first company.
 
@@ -149,7 +149,7 @@ GINA: Forty-seven new messages. It's twelve fifteen. Welcome to the AI-first com
 ## 표현 정리 (낭독하지 않음)
 
 - **all-hands (meeting)** — 전 직원 회의.
-- **기업 은어** — *align (on)*(의견을 맞추다), *circle back*(나중에 다시 다루다), *put a pin in it*(일단 보류하다), *a quick sync*(짧은 점검 회의), *keep the momentum*(추진력을 유지하다), *rebalance / rebalancing*(재조정 — 해고의 완곡어), *case by case*(사안별로 — 사실상 거절인 경우가 많다), *the default*(기본값).
+- **기업 은어** — *align (on)*(의견을 맞추다), *circle back*(나중에 다시 다루다), *put a pin in it*(일단 보류하다), *a quick sync*(짧은 점검 회의), *keep the momentum going*(추진력을 유지하다), *rebalance / rebalancing*(재조정 — 해고의 완곡어), *case by case*(사안별로 — 사실상 거절인 경우가 많다), *the default*(기본값).
 - **의견 반박** — *I'd push back on that.*(그 점엔 반대 의견이 있어요) / *Where's that number from?* / *That's a fair point.*(일리 있네요) 정중하지만 분명하게 반대하는 표현.
 - **합의 이끌기** — *Let's not fight. / I think we all want the same thing. / So here's what I'm hearing. / Can we do both? / Does everybody agree?*
 - **I could live with that.** — "그 정도면 받아들일 수 있어요."
@@ -182,12 +182,12 @@ GINA: Forty-seven new messages. It's twelve fifteen. Welcome to the AI-first com
 브래드: 그리고 둘째, 우리는 함께 있는 것의 힘을 믿습니다. 그래서 9월 8일부터 주 5일 사무실에 출근합니다.
 지나: 5일? 지금은 3일인데, 대부분은 빈 회의실 하나 찾기도 힘들잖아.
 로런: 출퇴근이 이틀 더 느는 거야. 나는 편도 한 시간이니까, 매주 전철에서 네 시간을 더 보내는 거지.
-브래드: 질문이 있으신 분들도 있을 텐데, 전혀 괜찮습니다. 자유롭게 하세요. 마이크 열려 있으니 솔직하게 말씀해 주세요.
+브래드: 질문이 있으신 분들도 있을 텐데, 전혀 괜찮습니다. 질문 받겠습니다. 마이크 열려 있으니 솔직하게 말씀해 주세요.
 오마르: 진심인가? "솔직하게"래. 이런 자리에서 마지막으로 솔직했던 사람은 이제 여기 안 다녀.
 지나: 내가 물어볼게. 누군가는 해야 하니까. 안녕하세요, 브래드. 프로덕트팀 지나 루소예요. 주 5일에 대해 질문이 있어요.
 브래드: 지나! 좋아요, 말씀하세요. 다들 듣고 있습니다.
-지나: 아이 있는 직원이 많아요. 제 아들 프리케이는 2시 40분에 끝나요. 사무실 3일이면 감당할 수 있지만, 5일이면 솔직히 어떻게 할지 모르겠어요.
-브래드: 아주 좋은 질문이에요, 지나. 다른 분들도 같은 걸 궁금해하실 거예요. 제기해 주셔서 감사해요. 잘 듣고 있습니다.
+지나: 아이 있는 직원이 많아요. 제 아들 프리케이가 2시 40분에 끝나요. 사무실 3일이면 감당할 수 있지만, 5일이면 솔직히 어떻게 할지 모르겠어요.
+브래드: 아주 좋은 질문이에요, 지나. 다른 분들도 같은 걸 궁금해하실 거예요. 말씀해 주셔서 감사합니다. 잘 듣고 있습니다.
 지나: 그러니까… 부모들한테 유연성이 좀 있나요? 아니면 로런처럼 출퇴근이 아주 긴 사람들한테는요?
 브래드: 예외는 사안별로 검토할 테니 매니저와 얘기해 보세요. 하지만 기본은 주 5일입니다.
 오마르: "사안별로." 안 된다는 뜻이야. 내 친구도 전 회사에서 그 말 들었는데, 예외는 끝내 못 받았어.
@@ -196,13 +196,13 @@ GINA: Forty-seven new messages. It's twelve fifteen. Welcome to the AI-first com
 로런: 대체된다. 그러니까 맞네요, 해고라는 뜻이네요.
 브래드: 일부는 성장할 수 있는 새로운 역할로 옮기게 됩니다. 이번 주에 매니저들이 자세히 알려 드릴 겁니다.
 오마르: 이번 주, 좋네. 다들 아주 즐거운 한 주가 되겠어.
-브래드: 변화가 어렵다는 거 압니다. 하지만 이걸로 우리는 더 강해질 거라 믿고, 장담하는데 신날 겁니다.
+브래드: 변화가 어렵다는 거 압니다. 하지만 이걸로 우리는 더 강해질 거라 믿습니다. 분명 신나는 일이 될 거라고 약속드리죠.
 지나: 또 그 말이네. 오늘 아침에만 벌써 네 번째인 것 같아.
 브래드: 자! 다들 감사합니다. 오늘 점심은 출장 뷔페니까 남아서 타코 드세요!
 오마르: 공짜 타코. 해고 맛을 좀 낫게 하려고.
 로런: 지금은 아무것도 못 먹겠어. 속이 메스꺼워.
 지나: 자, 팀 회의 가자. 크레이그가 11시로 옮겨서 몇 분밖에 없어.
-크레이그: 자, 팀. 시간 바꿔 줘서 고마워요. 오늘 아침 브래드가 말한 내용에 대해 의견을 맞춰 봅시다.
+크레이그: 자, 팀. 시간 변경에 맞춰 줘서 고마워요. 오늘 아침 브래드가 말한 내용에 대해 의견을 맞춰 봅시다.
 오마르: "의견 맞추기" 전에 우리 팀이 어떻게 되는지 말해 줄 수 있어요? 이 방에 있는 사람들은 그것만 알고 싶어요.
 크레이그: 그럼요. 투명하게 말할게요. 우리 팀은 8명에서 5명이 됩니다.
 로런: 5명. 그럼 빠지는 세 사람은 누구예요?
@@ -214,13 +214,13 @@ GINA: Forty-seven new messages. It's twelve fifteen. Welcome to the AI-first com
 지나: 크레이그, 계획을 이해하고 싶어요. 세 명이 빠지면 그 일은 누가 해요? 출시는 어쨌든 해야 하잖아요.
 크레이그: 그래서 AI 도구가 들어오는 거죠. 브래드는 도구가 있으면 1인당 40%를 더 할 수 있다고 봐요.
 오마르: 40%요? 그 숫자는 어디서 나왔어요? 누가 실제로 측정한 거예요, 아니면 그냥 보기 좋은 숫자를 고른 거예요?
-크레이그: 컨설팅 보고서에서 나온 거예요. 회의 끝나고 다들한테 보내 줄게요.
+크레이그: 컨설팅 보고서에서 나온 거예요. 회의 끝나고 모두한테 보내 줄게요.
 오마르: 저도 그 도구 많이 써 봤고, 유용하긴 해요. 근데 실수를 하니까, 누군가는 도구가 한 걸 전부 확인해야 해요.
 크레이그: 그렇죠, 그리고 그게 오마르예요. 확인하는 게 직접 하는 것보다 빠르잖아요, 그렇죠?
-오마르: 그 말엔 반대예요. 엉망인 코드를 확인하는 게 좋은 코드를 쓰는 것보다 오래 걸릴 수 있어요. 먼저 실수부터 찾아야 하니까요.
+오마르: 그 말엔 동의하기 어려워요. 엉망인 코드를 확인하는 게 좋은 코드를 쓰는 것보다 오래 걸릴 수 있어요. 먼저 실수부터 찾아야 하니까요.
 크레이그: 좋아요. 일리 있는 지적이에요. 그건 일단 보류하고 나중에 다시 얘기합시다.
 오마르: 매번 보류하잖아요. 보류한 게 게시판 하나 가득인데, 다시 얘기한 건 하나도 없어요.
-지나: 자, 잠깐만요. 싸우지 말자. 우리 다 같은 걸 원하는 것 같아요. 제대로 돌아가는 제품을 원하잖아요.
+지나: 자, 잠깐만요. 싸우지 말아요. 우리 다 같은 걸 원하는 것 같아요. 제대로 돌아가는 제품을 원하잖아요.
 로런: 그리고 일자리. 나도 일자리를 원해. 그게 너무 큰 욕심이 아니라면.
 지나: 그리고 일자리. 당연하지. 크레이그, 하나 제안해도 될까요?
 크레이그: 그럼요.
@@ -229,7 +229,7 @@ GINA: Forty-seven new messages. It's twelve fifteen. Welcome to the AI-first com
 지나: 월요일까지요? 아무것도 시험 안 해 보고요?
 크레이그: 다음 이사회 회의 때 보여 주고 싶어 해요.
 오마르: 그러니까 로드맵은 이사회를 위한 거네. 실제로 만들어야 하는 우리를 위한 게 아니라.
-크레이그: 로드맵은 모두를 위한 거예요. 저기, 나도 같은 처지예요. 솔직히 나도 이게 좋지 않아요.
+크레이그: 로드맵은 모두를 위한 거예요. 저기, 나도 같은 처지예요. 솔직히 나도 이게 마음에 들진 않아요.
 로런: 그럼 왜 브래드한테 그렇게 말 안 해요? 방금 마이크 열려 있다고 했잖아요.
 크레이그: 했어요, 내 방식대로. 외교적으로.
 오마르: 외교적으로라는 건 조용히라는 뜻이죠. 브래드를 포함해서 아무도 못 들을 만큼 조용히.
@@ -238,7 +238,7 @@ GINA: Forty-seven new messages. It's twelve fifteen. Welcome to the AI-first com
 지나: 월요일까지 브래드한테 계획을 주되, 첫 페이지에 메모를 붙여요. "1차 버전. 2주 시험 후 수정 예정."이라고요.
 로런: 똑똑하다. 브래드는 이사회용 슬라이드를 받고, 우리는 시험을 하고.
 오마르: 그 정도면 받아들일 수 있어요.
-크레이그: 좋아요. 다들 괜찮을 것 같네요. 다들 동의해요?
+크레이그: 좋아요. 모두한테 괜찮은 방법 같네요. 다들 동의해요?
 오마르: 동의해요. 근데 그 메모는 큰 글씨로요. 아무도 안 읽는 맨 아래 작은 글씨 말고요.
 크레이그: 큰 글씨, 좋아요. 지나, 지나 아이디어니까 초안 써 줄래요?
 지나: 저요? 저 이미 출시 맡고 있는데, 그것만 해도 정규직 두 사람 몫 같아요.
@@ -250,7 +250,7 @@ GINA: Forty-seven new messages. It's twelve fifteen. Welcome to the AI-first com
 지나: 8시 반이요? 루카 등원이 8시 15분이라 두 군데 동시에 있을 수가 없어요.
 크레이그: 걸으면서 휴대폰으로 들어와요. 15분이면 끝나요, 약속해요.
 지나: 15분. 네, 알겠어요.
-크레이그: 좋아요. 고마워요, 팀. 오늘 다들 에너지 넘쳐서 정말 고마워요. 이 추진력 유지합시다.
+크레이그: 좋아요. 고마워요, 팀. 오늘 다들 보여 준 에너지에 정말 감사해요. 이 추진력 유지합시다.
 오마르: 무슨 추진력이요? 세 명이나 빠지는데, 그것도 한 시간 전에 알았잖아요.
 오마르: 지나, 잠깐만. 시간 좀 돼?
 지나: 너한텐 2초. 무슨 일이야? 뭔가 생각이 많아 보이네.
@@ -260,7 +260,7 @@ GINA: Forty-seven new messages. It's twelve fifteen. Welcome to the AI-first com
 지나: 너? 왜? 여기서 제일 잘하는 엔지니어가 넌데. 팀 사람들 다 알아.
 오마르: 내가 반대를 하니까. 크레이그는 반대하는 걸 싫어해. 그리고 내 연봉이 높은데, 그걸 자르면 스프레드시트에서 아주 보기 좋거든.
 지나: 그건 불공평해.
-오마르: 공평한 건 상관없어. 숫자가 중요하지. 넌 누구보다 잘 알잖아. 프로덕트 매니저니까.
+오마르: 공평한지는 상관없어. 숫자가 중요하지. 넌 누구보다 잘 알잖아. 프로덕트 매니저니까.
 지나: 알아. 내가 그걸 안다는 게 싫어.
 오마르: 너는? 괜찮아? 브래드가 말하기 전부터 피곤해 보이던데.
 지나: 난 늘 피곤해. 어젯밤 11시에 슬랙 답장했어. 한번은 토요일에도 했어. 눈보라 치는데.
@@ -273,7 +273,7 @@ GINA: Forty-seven new messages. It's twelve fifteen. Welcome to the AI-first com
 오마르: 아니면 챗봇으로.
 지나: 아니면 챗봇으로. 애도 없고 잠도 안 자고, 연봉 올려 달라는 말도 절대 안 하는.
 오마르: 그만둘 생각 해 본 적 있어?
-지나: 매일. 그리고 매일 월세를 확인하고 남아. 브루클린은 절대 안 싸지니까.
+지나: 매일. 그리고 매일 월세를 확인하고 남아. 브루클린 집값은 내려갈 생각을 안 하니까.
 오마르: 아내가 나보고 회사가 내보낸 사람들 다 데리고 내 회사를 차리래. 내가 크레이그보다 나은 상사가 될 거래.
 지나: 사실 그거 미친 생각 아니야. 넌 좋은 상사가 될 거야.
 오마르: 좀 미쳤지.
@@ -281,7 +281,7 @@ GINA: Forty-seven new messages. It's twelve fifteen. Welcome to the AI-first com
 오마르: 그래서 지금 바는 어때?
 지나: 그게… 복잡해. 누가 건물을 사려고 하는데, 그다음에 어떻게 될지 아무도 몰라.
 오마르: 올해는 다 복잡하네.
-지나: 다.
+지나: 전부 다.
 오마르: 그래. 가서 타코 먹어. 그것까지 '재조정'되기 전에.
 지나: 하하. 고마워, 오마르, 진짜로. 오늘 그 말이 필요했어.
 오마르: 그리고 지나? 금요일에 나한테 안 좋은 일이 생기면… 추천서 써 줄래?
@@ -289,6 +289,6 @@ GINA: Forty-seven new messages. It's twelve fifteen. Welcome to the AI-first com
 오마르: 큰 글씨로?
 지나: 제일 큰 글씨로. 맨 아래 작은 글씨 말고.
 오마르: 좋아. 내일 아침 "짧은 점검"에서 보자.
-지나: 15분. 프리케이 가는 길에. 루카가 내내 공룡에 대해 물어보는 동안.
+지나: 15분. 프리케이 가는 길에. 루카가 가는 내내 공룡 얘기를 물어보는 동안.
 오마르: 방금 네 휴대폰 울렸다. 또. 또. 이게 정상이야?
 지나: 새 메시지 47개. 12시 15분이야. AI 우선 회사에 오신 걸 환영합니다.
