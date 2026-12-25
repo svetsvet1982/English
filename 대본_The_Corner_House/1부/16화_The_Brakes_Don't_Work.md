@@ -22,14 +22,14 @@ DIEGO: The tires? Because the back one looks flat?
 MARCUS: No, the brakes. Always the brakes. A bike that goes is nice, but a bike that stops is important.
 DIEGO: Okay, the brakes first, and then the tires.
 MARCUS: Good. Now squeeze the brake lever, the left one.
-DIEGO: It's really soft. It goes all the way to the handle.
+DIEGO: It's really soft. It goes all the way to the handlebar.
 MARCUS: That's bad. That means the cable is loose, or the brake pads are old.
 DIEGO: How do you know which one it is?
 MARCUS: Look at the pads, these little rubber blocks. Do you see the lines on them?
-DIEGO: There are no lines. It's totally smooth.
+DIEGO: There are no lines. They're totally smooth.
 MARCUS: Exactly. They're worn out. When the lines disappear, you change the pads.
 DIEGO: So we need new pads for my bike.
-MARCUS: New pads, and we tighten the cable too. Hand me the five-millimeter wrench.
+MARCUS: New pads, and we tighten the cable too. Hand me the five-millimeter Allen wrench.
 DIEGO: This one? The small one?
 MARCUS: The other small one, with the number five on it.
 DIEGO: Here you go. Can I do it myself?
@@ -46,7 +46,7 @@ DIEGO: My bike fund has fifty-three dollars now. Is that enough for a chain?
 MARCUS: A chain is twenty-five, and a tire is twenty. You're rich, kid.
 DIEGO: Then I'm buying both of them!
 MARCUS: Good. And you need a lock, a real one. Remember?
-DIEGO: A U-lock. I remember, because everybody keeps saying it.
+DIEGO: A U-lock. I remember, because everybody keeps telling me.
 
 [Scene: Outside. An e-bike comes down Van Brunt Street too fast.]
 
@@ -73,7 +73,7 @@ LUIS: Thank you, sir. Thank you very much.
 TOMMY: Call me Tommy. Do you need a doctor? There's an urgent care on Court Street.
 LUIS: No, no, no doctor. It's too expensive, and I don't have insurance.
 TOMMY: You don't have any insurance?
-LUIS: The app doesn't give insurance. We're not employees. We're "independent."
+LUIS: The app doesn't give us insurance. We're not employees. We're "independent."
 MARCUS: That's why they ride when they're hurt. They can't stop working.
 LUIS: If I don't ride, I don't get paid. It's simple.
 TOMMY: Then sit down, at least for ten minutes. I'll bring you a coffee.
@@ -114,20 +114,20 @@ MARCUS: Luis, you can't do that anymore. Not with this battery.
 LUIS: But I need it. Without the battery, I can't work.
 MARCUS: I know, and that's why there's a program. The city trades old batteries for new, safe ones.
 LUIS: For free?
-MARCUS: For delivery workers, yes, or very cheap. You bring the old one, and they give you a certified one.
+MARCUS: For delivery workers, it's free or very cheap. You bring the old one, and they give you a certified one.
 LUIS: How do I sign up? Is it complicated?
 MARCUS: It's online, and I can help you. We'll do it together, today.
 LUIS: Do they ask for... papers? Documents?
 MARCUS: They only ask for proof that you're a delivery worker, like your app account. That's it.
 LUIS: Okay, okay. That's good news, really good news.
-TOMMY: Here's your water. And listen, today you don't charge that thing in your room.
+TOMMY: Here's your water. And listen, you don't charge that thing in your room tonight.
 MARCUS: Leave it here. I have a fireproof box for bad batteries, and I'll take it to the drop-off.
-LUIS: But today, how do I work?
+LUIS: But how am I supposed to work today?
 MARCUS: I have a loaner bike. It's a regular bike with no motor. Use it today.
 LUIS: No motor? Twelve hours with no motor?
 DIEGO: You'll get big muscles, like my abuelo says.
 LUIS: Ha. Your grandfather is a smart man.
-TOMMY: And take a break, because your knee needs it. That's why you crashed. You're tired.
+TOMMY: And take a break. Your knee needs it, and you're tired. That's why you crashed.
 LUIS: Everybody is tired. That's why we crash.
 MARCUS: That's the truth.
 TOMMY: Come to the bar later for wings, on the house. I'll make them mild, so you don't cry.
@@ -141,7 +141,7 @@ MARCUS: And what else?
 DIEGO: And never charge a fat battery next to your bed.
 MARCUS: It's called a swollen battery. But yes.
 DIEGO: And a person is more important than a delivery.
-LUIS: That one is the hardest one. The app doesn't think so.
+LUIS: That's the hardest one. The app doesn't think so.
 MARCUS: The app isn't a person, Luis. You are.
 DIEGO: Marcus, can I put a bell on my bike? A loud one, for Eddie?
 MARCUS: You can have the loudest bell in the shop. But first, brakes.
@@ -151,7 +151,7 @@ DIEGO: Brakes first, then the bell. Then I ring it under Eddie's window.
 
 ## 표현 정리 (낭독하지 않음)
 
-- **원인과 결과** — *That means the cable is loose.* / *It's heavy because of the motor and the battery.* / *That's why they ride when they're hurt.* / *That's why you crashed. You're tired.* / *If I don't ride, I don't get paid.*
+- **원인과 결과** — *That means the cable is loose.* / *It's heavy because of the motor and the battery.* / *That's why they ride when they're hurt.* / *Your knee needs it, and you're tired. That's why you crashed.* / *If I don't ride, I don't get paid.*
 - **because vs because of** — because 뒤에는 문장, because of 뒤에는 명사. (because the cable is loose / because of the motor)
 - **고장 어휘** — *loose*(헐거운), *worn out*(닳은), *rusty*(녹슨), *a hole*(구멍), *swollen*(부푼), *metal on metal*(쇠끼리 닿는).
 - **부상 어휘** — *a scrape*(찰과상), *bleeding*(피가 나는), *a bruise*(멍), *broken*(부러진), *It burns a lot. / That really stings.*(따갑다), *Can you bend it for me?*
@@ -189,7 +189,7 @@ DIEGO: Brakes first, then the bell. Then I ring it under Eddie's window.
 디에고: 줄이 없어요. 완전 매끈해요.
 마커스: 바로 그거야. 다 닳은 거지. 줄이 없어지면 패드를 갈아.
 디에고: 그럼 제 자전거에 새 패드가 필요하네요.
-마커스: 새 패드, 그리고 케이블도 조여야 해. 5밀리 렌치 좀 줘.
+마커스: 새 패드, 그리고 케이블도 조여야 해. 5밀리 육각 렌치 좀 줘.
 디에고: 이거요? 작은 거?
 마커스: 다른 작은 거. 5라고 적힌 거.
 디에고: 여기요. 제가 직접 해도 돼요?
@@ -201,7 +201,7 @@ DIEGO: Brakes first, then the bell. Then I ring it under Eddie's window.
 디에고: 그럼 언제 탈 수 있어요?
 마커스: 다음 주 토요일. 아직 새 체인이 필요해. 이건 녹슬었거든. 그리고 뒷바퀴에 구멍이 났어.
 디에고: 으, 너무 오래 걸려요.
-마커스: 토요일 세 번 걸리는 거야. 그건 오래가 아니야. 그게 제대로 하는 방법이야.
+마커스: 토요일 세 번 걸리는 거야. 그건 오래 걸리는 게 아니야. 그게 제대로 하는 방법이야.
 디에고: 제 자전거 저금이 이제 53달러예요. 체인 사기에 충분해요?
 마커스: 체인은 25달러, 타이어는 20달러. 부자네, 꼬마야.
 디에고: 그럼 둘 다 살래요!
@@ -222,7 +222,7 @@ DIEGO: Brakes first, then the bell. Then I ring it under Eddie's window.
 루이스: 아! 진짜 쓰라려요!
 마커스: 내가 말했지. 이제 무릎. 굽혀 볼 수 있어?
 루이스: 네. 아프긴 한데 굽힐 수 있어요.
-마커스: 좋아. 그럼 아마 부러지진 않았어. 그냥 멍일 수도 있어.
+마커스: 좋아. 그럼 아마 부러진 건 아닐 거야. 그냥 멍일 수도 있고.
 토미: 여기 무슨 일이야? 쾅 소리가 났는데. 다들 괜찮아?
 마커스: 루이스 브레이크가 안 들어서 거치대에 부딪혔어요.
 토미: 자, 바에서 얼음 좀 가져왔어. 무릎에 대.
@@ -230,15 +230,15 @@ DIEGO: Brakes first, then the bell. Then I ring it under Eddie's window.
 토미: 토미라고 불러. 의사한테 가 봐야 하지 않아? 코트 스트리트에 응급 진료소가 있어.
 루이스: 아뇨, 아뇨, 의사는 안 돼요. 너무 비싸고, 보험이 없어요.
 토미: 보험이 하나도 없다고?
-루이스: 앱은 보험을 안 줘요. 우린 직원이 아니거든요. "독립" 계약자예요.
+루이스: 앱은 우리한테 보험을 안 줘요. 우린 직원이 아니거든요. "독립" 계약자예요.
 마커스: 그래서 다쳐도 타는 거예요. 일을 멈출 수가 없거든요.
 루이스: 안 타면 돈을 못 받아요. 간단해요.
 토미: 그럼 앉아. 적어도 10분은. 커피 갖다줄게.
-마커스: 물 갖다줘요, 토미. 아저씨 커피 말고요. 이미 다쳤잖아요.
+마커스: 물 갖다줘요, 토미. 토미 커피 말고요. 이미 다쳤잖아요.
 토미: 퍽이나 웃기다. 알았어, 물로 할게.
 디에고: 루이스, 브레이크가 왜 안 들었어요?
 루이스: 몰라. 아침엔 괜찮았어. 좀 물렁했던 것 같기도 하고.
-마커스: 좀 물렁했다. 디에고도 자기 자전거에서 그걸 찾아냈어. 물렁한 브레이크는 경고야.
+마커스: 좀 물렁했다고. 디에고도 아까 자기 자전거에서 그걸 발견했어. 물렁한 브레이크는 경고야.
 루이스: 확인할 시간이 없었어요. 10시 전에 배달이 여섯 건이었거든요.
 마커스: 자전거 좀 보자. 디에고, 들어 올리는 것 좀 도와줘.
 디에고: 우와, 엄청 무거워요!
@@ -268,20 +268,20 @@ DIEGO: Brakes first, then the bell. Then I ring it under Eddie's window.
 루이스: 근데 이게 필요해요. 배터리 없으면 일을 못 해요.
 마커스: 알아. 그래서 프로그램이 있는 거야. 시에서 낡은 배터리를 새 안전한 걸로 바꿔 줘.
 루이스: 공짜로요?
-마커스: 배달 기사는 공짜야, 아니면 아주 싸거나. 낡은 걸 가져가면 인증된 걸 줘.
+마커스: 배달 기사는 공짜거나 아주 싸. 낡은 걸 가져가면 인증된 걸 줘.
 루이스: 신청은 어떻게 해요? 복잡해요?
 마커스: 온라인으로 하는 거고, 내가 도와줄 수 있어. 오늘 같이 하자.
 루이스: 혹시… 서류 같은 거 물어봐요? 증명서요?
 마커스: 배달 기사라는 증명만 물어봐. 앱 계정 같은 거. 그게 다야.
 루이스: 알았어요, 알았어요. 좋은 소식이네요, 정말 좋은 소식이에요.
-토미: 여기 물. 그리고 잘 들어. 오늘은 그거 방에서 충전하지 마.
+토미: 여기 물. 그리고 잘 들어. 오늘 밤엔 그거 방에서 충전하지 마.
 마커스: 여기 두고 가. 불량 배터리용 방화 상자가 있어. 내가 수거하는 데 갖다줄게.
-루이스: 근데 오늘은 일을 어떻게 해요?
+루이스: 근데 오늘은 일을 어떻게 하라고요?
 마커스: 빌려주는 자전거가 있어. 모터 없는 일반 자전거야. 오늘은 그거 써.
 루이스: 모터 없이요? 모터 없이 12시간이요?
 디에고: 근육 엄청 생길 거예요. 우리 할아버지 말처럼요.
 루이스: 하하. 너희 할아버지 똑똑한 분이시네.
-토미: 그리고 좀 쉬어. 무릎도 쉬어야 하니까. 그래서 넘어진 거야. 피곤해서.
+토미: 그리고 좀 쉬어. 무릎도 쉬어야 하고, 너도 피곤하잖아. 그래서 넘어진 거야.
 루이스: 다들 피곤해요. 그래서 넘어지는 거예요.
 마커스: 그게 현실이지.
 토미: 이따 바에 와서 윙 먹어. 서비스야. 순한 맛으로 해 줄게, 울지 않게.
@@ -292,8 +292,8 @@ DIEGO: Brakes first, then the bell. Then I ring it under Eddie's window.
 디에고: 그리고 뚱뚱한 배터리는 절대 침대 옆에서 충전하지 않기.
 마커스: 부푼 배터리라고 하는 거야. 그래도 맞아.
 디에고: 그리고 사람이 배달보다 더 중요하다.
-루이스: 그게 제일 어려운 거야. 앱은 그렇게 생각 안 하거든.
+루이스: 그게 제일 어려워. 앱은 그렇게 생각 안 하거든.
 마커스: 앱은 사람이 아니야, 루이스. 넌 사람이고.
-디에고: 마커스, 제 자전거에 벨 달아도 돼요? 소리 큰 걸로요, 에디를 위해서?
+디에고: 마커스, 제 자전거에 벨 달아도 돼요? 소리 큰 걸로요, 에디한테 들리게요?
 마커스: 가게에서 제일 큰 벨 줄게. 근데 먼저 브레이크.
 디에고: 브레이크 먼저, 그다음에 벨. 그다음에 에디 창문 밑에서 울릴 거예요.
