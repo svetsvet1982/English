@@ -19,7 +19,7 @@
 [Scene: Sunday, 8:30 p.m. Apartment 2A. Two plates of pasta. Gina's laptop next to them. Luca sleeps in the next room.]
 
 GINA: Dad, sit down. I made you a big plate of pasta. Eat first. Then we talk.
-TOMMY: That sounds exactly like your mother. "Eat first. Then we talk." That was never good news in this house.
+TOMMY: You sound exactly like your mother. "Eat first. Then we talk." That was never good news in this house.
 GINA: It's not bad news. It's... a plan. I worked on it every night this week, after Luca went to bed.
 TOMMY: A plan. Let me guess, it comes with a spreadsheet?
 GINA: Of course it comes with a spreadsheet. Look, here's the bar, with revenue, costs, and profit. And here's next June.
@@ -32,7 +32,7 @@ GINA: Whitlock wants a coffee shop that sells eight-dollar lattes. He doesn't wa
 TOMMY: So what's your big plan, then? Go ahead and tell me.
 GINA: Okay. Please don't get mad. Just listen to me, all the way to the end, before you say anything.
 TOMMY: Fine. I'm listening.
-GINA: You close the bar in May. On your terms. Not theirs. We throw a big party for twenty-one years, and you go out on top.
+GINA: You close the bar in May. On your terms. Not theirs. We throw a big party for the twenty-first anniversary, and you go out on top.
 TOMMY: Close the bar.
 GINA: You sell the equipment, like the fryer, the coolers, and the stools. Maybe someone even buys the name.
 TOMMY: Sell the name.
@@ -108,10 +108,10 @@ TOMMY: ...Damn it. Damn it.
 [The door closes. Silence. Ten minutes later, a soft knock.]
 
 EDDIE: Tommy? It's Eddie. I heard... I heard it through the floor. Can I come in?
-TOMMY: Come in, Eddie. The whole building heard it, so why not you too.
+TOMMY: Come in, Eddie. The whole building heard it, so why not you?
 EDDIE: Not the whole building. Just me and Dolores, and Dolores pretended that she didn't hear anything.
 TOMMY: She'll write it all down in her notebook tonight.
-EDDIE: Maybe she will. Sit down, Tommy, because you're shaking.
+EDDIE: Maybe she will. Sit down, Tommy. Look at you, you're shaking.
 TOMMY: I told her to get out. My own daughter, with my grandson in her arms.
 EDDIE: You were angry, and she was angry. That's not the end of the world.
 TOMMY: She said Angela... she said the bar killed Angela.
@@ -125,7 +125,7 @@ EDDIE: She came to my door in twenty eighteen. She said, "Eddie, he won't cry in
 TOMMY: She said that? To you?
 EDDIE: She said that. And every night, after closing, you went upstairs and you held her until morning. I heard that through the floor too.
 TOMMY: ...I didn't know she asked you. All those years, and I never knew.
-EDDIE: She didn't want you to know, just like with the chemo money. That family keeps secrets out of love.
+EDDIE: She didn't want you to know, just like with the chemo money. Your family keeps secrets out of love.
 TOMMY: And now Gina hates me for it.
 EDDIE: Gina doesn't hate you. Gina loves you so much that she wants to take away the thing that hurts you. That's not hate.
 TOMMY: But she wants to close the bar.
@@ -133,7 +133,7 @@ EDDIE: She wants you alive, Tommy. The bar is just the thing in the way.
 TOMMY: So what do I do now?
 EDDIE: Tonight? Nothing. Tomorrow, you call her, and you tell her what you told me, about the name and about the joke.
 TOMMY: And the chemo money? Do I tell her about that too?
-EDDIE: That too. She's thirty-four, so she can hold the truth now. She held her mother's hair at twenty-five.
+EDDIE: That too. She's thirty-four, and she can handle the truth now. She held her mother's hair at twenty-five.
 TOMMY: You and Peggy. Did you two ever fight like that?
 EDDIE: Once, in nineteen eighty-one. She threw a plate at me, and she missed. On purpose.
 TOMMY: On purpose? How do you know that?
@@ -176,7 +176,7 @@ TOMMY: "Eat first. Then we talk." ...Okay, Eddie. Tomorrow. I'll call her tomorr
 ## 한글 해석
 
 지나: 아빠, 앉아요. 파스타 한 접시 크게 담아 놨어요. 먼저 먹어요. 그다음에 얘기해요.
-토미: 꼭 네 엄마 같다. "먼저 먹어. 그다음에 얘기하자." 이 집에서 그 말은 좋은 소식이었던 적이 없어.
+토미: 네 엄마랑 똑같은 소리 하네. "먼저 먹어. 그다음에 얘기하자." 이 집에서 그 말은 좋은 소식이었던 적이 없어.
 지나: 나쁜 소식 아니에요. 그냥… 계획이에요. 이번 주에 루카 재우고 매일 밤 준비했어요.
 토미: 계획이라. 맞혀 볼까, 스프레드시트도 있지?
 지나: 당연히 스프레드시트 있죠. 봐요, 이게 바예요. 매출, 비용, 이익. 그리고 이게 내년 6월이에요.
@@ -265,11 +265,11 @@ TOMMY: "Eat first. Then we talk." ...Okay, Eddie. Tomorrow. I'll call her tomorr
 토미: 들어와요, 에디. 건물 전체가 들었는데, 에디라고 못 들었겠어요.
 에디: 건물 전체는 아니야. 나랑 돌로레스만. 돌로레스는 아무것도 못 들은 척했고.
 토미: 오늘 밤 그거 다 공책에 적을걸요.
-에디: 그럴지도. 앉아, 토미. 너 떨고 있어.
+에디: 그럴지도. 앉아, 토미. 너 좀 봐, 떨고 있잖아.
 토미: 나가라고 했어요. 내 딸한테. 손자를 안고 있는데.
 에디: 너도 화났고 걔도 화났어. 세상이 끝난 건 아니야.
 토미: 걔가 앤젤라가… 바가 앤젤라를 죽였대요.
-에디: 무서운 거야. 무서운 사람은 찾을 수 있는 가장 나쁜 말을 해. 너도 누구보다 잘 알잖아.
+에디: 겁나서 그래. 겁먹은 사람은 찾을 수 있는 제일 아픈 말을 골라서 해. 너도 누구보다 잘 알잖아.
 토미: 걔 말이 맞아요, 에디? 에디는 거기 있었잖아요. 앤젤라가 아플 때 내가 아래층에서 웃고 있었어요?
 에디: 난 매일 밤 거기 있었지. 진실을 원해?
 토미: 네. 진실이요.
@@ -279,7 +279,7 @@ TOMMY: "Eat first. Then we talk." ...Okay, Eddie. Tomorrow. I'll call her tomorr
 토미: 그런 말을 했어요? 에디한테?
 에디: 그랬어. 그리고 매일 밤 문 닫고 나면 넌 위층에 올라가서 아침까지 앤젤라를 안고 있었어. 그것도 바닥 너머로 들었지.
 토미: …앤젤라가 부탁한 줄 몰랐어요. 그 오랜 세월 동안 한 번도 몰랐어요.
-에디: 네가 모르길 바랐지. 항암 치료비처럼. 그 집 사람들은 사랑 때문에 비밀을 지켜.
+에디: 네가 모르길 바랐지. 항암 치료비처럼. 너희 식구들은 사랑 때문에 비밀을 지켜.
 토미: 그리고 이제 지나는 그것 때문에 날 미워해요.
 에디: 지나는 널 미워하지 않아. 너를 너무 사랑해서 너를 아프게 하는 걸 빼앗고 싶은 거야. 그건 미움이 아니야.
 토미: 근데 바를 닫고 싶어 하잖아요.
