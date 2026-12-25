@@ -46,7 +46,7 @@ MRS. ESPOSITO: That's very good. You write like a secretary, and that's the high
 RAY: Mrs. Esposito, can I ask you something? Why do you look so happy? Last year, you looked worried the whole day.
 MRS. ESPOSITO: Last year, my building was being sold to strangers. This year, my building belongs to us, and that's the difference.
 RAY: Well, congratulations to you. In Williamsburg, my building was sold three times in five years, and I don't even know the owner's name.
-MRS. ESPOSITO: Then come to our meetings and learn how we did it. It's the first Monday of the month, and you should bring cookies.
+MRS. ESPOSITO: Then come to our meetings and learn how we did it. It's the second Monday of the month, and you should bring cookies.
 RAY: You want cookies for a meeting? Why would I bring cookies?
 MRS. ESPOSITO: Bribes, Mr. Ray. Everything has a price. Except the people.
 
@@ -208,7 +208,7 @@ DIEGO: Deal. Next stop: Van Brunt and Pioneer!
 레이: 에스포지토 부인, 하나 물어봐도 돼요? 왜 그렇게 행복해 보이세요? 작년엔 하루 종일 걱정스러워 보이셨는데요.
 에스포지토 부인: 작년엔 우리 건물이 낯선 사람들한테 팔리고 있었어요. 올해는 우리 건물이 우리 거예요. 그게 차이죠.
 레이: 음, 축하드려요. 윌리엄스버그에선 우리 건물이 5년 동안 세 번 팔렸는데, 주인 이름도 몰라요.
-에스포지토 부인: 그럼 우리 회의에 와서 우리가 어떻게 했는지 배워요. 매달 첫째 월요일이고, 쿠키를 가져와야 해요.
+에스포지토 부인: 그럼 우리 회의에 와서 우리가 어떻게 했는지 배워요. 매달 둘째 월요일이고, 쿠키를 가져와야 해요.
 레이: 회의에 쿠키를요? 제가 왜 쿠키를 가져가요?
 에스포지토 부인: 뇌물이에요, 레이 씨. 모든 것엔 값이 있어요. 사람만 빼고요.
 데이비드: 안녕하세요, 제시 맞죠? 작년에 봤던? 레모네이드 팔던 분 맞죠?
