@@ -22,12 +22,12 @@ WHITLOCK: Good afternoon, this is Grant Whitlock calling. Is this a good time?
 MARISOL: It's a very good time, Mr. Whitlock. Everybody is here with me, and you're on speaker. I hope that's okay.
 WHITLOCK: That's fine, and it's probably better. I'm calling to let you know that my partners met this afternoon, and we talked for three hours.
 MARISOL: Okay, I'm listening, and so is everybody else in the room.
-WHITLOCK: We had two offers, and one of them was higher by almost three hundred thousand dollars. I want you to know that, because it wasn't an easy decision.
+WHITLOCK: We had two offers, and one of them was higher by almost three hundred thousand dollars. I want you to know that. It wasn't an easy decision.
 MARISOL: I understand, and we knew the other number was bigger than ours.
 WHITLOCK: But the other offer needed its own inspection, and it needed outside financing, and it wanted a July closing. And honestly, my partners didn't trust it.
 WHITLOCK: Yours already had the city's approval, which came on Monday, in writing. You had a nonprofit lender and a land trust behind you, and you could close before May.
 MARISOL: Wait, before you say anything else, I just want to...
-WHITLOCK: Please, let me finish, because this part matters. I read your cover letter out loud in the meeting: "It is not the highest number. But it is the most certain." One of my partners laughed. Then I showed them the drawing, and nobody laughed after that.
+WHITLOCK: Please, let me finish. This part matters. I read your cover letter out loud in the meeting: "It is not the highest number. But it is the most certain." One of my partners laughed. Then I showed them the drawing, and nobody laughed after that.
 MARISOL: You showed them the drawing? You mean the one my son made?
 WHITLOCK: Yes, the one with the woman holding the green square under the building. My partner asked, "Who's that?" and I said, "That's the land trust, so the building doesn't float away." He was quiet for a long time.
 WHITLOCK: So, Ms. Reyes, we've decided to accept your offer. That's three point three five million, with the boiler credit. Subject to a signed purchase agreement within ten days. And a closing no later than April thirtieth.
@@ -52,13 +52,13 @@ EDDIE: I'm sitting, I'm sitting. I can't believe it! Fifty-two years. Fifty-two 
 MRS. ESPOSITO: And now it's ours. It belongs to us, Eddie, and nobody can sell it out from under us.
 EDDIE: Dolores, tomorrow morning you'll knock twice, the same as always, except it'll be in our building.
 MRS. ESPOSITO: That's right, in our building. And I'll knock louder than usual, because owners knock louder.
-TOMMY: Are you kidding me? Are you kidding me? Somebody pinch me, because I think I'm dreaming! Dolores, come over here and pinch me!
+TOMMY: Are you kidding me? Are you kidding me? Somebody pinch me, I think I'm dreaming! Dolores, come over here and pinch me!
 MRS. ESPOSITO: I don't pinch people, Tommy! I've never pinched anybody in my life! Come here and hug me instead!
 DIEGO: Mom, you're crying again! You cry every single time something happens!
 MARISOL: I'm allowed to cry, because I'm the president! Come here, mijo, come give me a hug!
 EDDIE: Tommy. Tommy, come over here for a second and give me your hand.
 TOMMY: Eddie... I don't know what to say. Twenty years I've been talking at this bar, and now I've got nothing.
-EDDIE: Then don't say anything, just pour. And not coffee, because it's Friday. It's not a weekday anymore, it's a holiday.
+EDDIE: Then don't say anything, just pour. And not coffee, either. It may be Friday, but it's not a weekday anymore, it's a holiday.
 TOMMY: You heard the man, it's a holiday! The Hook is declaring a holiday! Free drinks for everybody, until I go bankrupt!
 MRS. ESPOSITO: Tommy, you can't go bankrupt now. For the first time in years, you have a landlord who likes you.
 TOMMY: I have a landlord who likes me! Do you know how long I've waited to say that sentence? Twenty years!
@@ -76,42 +76,42 @@ GINA: Dad! I left work early, and I took two trains and a bus. Is it really true
 TOMMY: It's true, sweetheart, it's all true, so come here! You did this, you know. Your four pages, and your forty-two pages!
 GINA: We did this, all of us together. Oh my God, Dad, this is unreal. I can't even breathe.
 MARCUS: Luca, look over there! Nonno's crying again, just like this afternoon!
-GINA: Of course he is, buddy. Nonno is happy, Luca, so these are happy tears.
-SAM: Gina, Tommy, I need to tell you something important, and it's financial.
+GINA: Of course he is, buddy. Nonno's happy, Luca. These are happy tears.
+SAM: Gina, Tommy, I need to tell you something important. It's financial.
 GINA: Sam, please, not now. Can we have one night without any numbers?
-SAM: It's a good number, I promise. The closing date is April thirtieth, so do you know what that means for Tommy's lease? It ends May thirty-first, and we close a month before that. So Tommy never pays fourteen thousand, not even one month.
+SAM: It's a good number, I promise. The closing date is April thirtieth. Do you know what that means for Tommy's lease? It ends May thirty-first, and we close a month before that. So Tommy never pays the fourteen thousand, not even for one month.
 TOMMY: Not even one month? Sam, I love you! And I love your spreadsheet, too!
-SAM: The spreadsheet is all green tonight, except for one cell, which is year two and the roof. But tonight, I don't care.
+SAM: The spreadsheet is all green tonight, except for one cell: the roof, in year two. But tonight, I don't care.
 PRIYA: He doesn't care! Sam Novak doesn't care about a red cell! Everybody, write this down, because it's historic!
-MARCUS: Okay, okay, everybody, listen up for a second. I have some news too, but it's small news.
+MARCUS: Okay, okay, everybody, listen up for a second. I've got some news too. It's small news, though.
 GINA: Go ahead and tell us, Marcus! Tonight we want all the news!
 MARCUS: Brian Kowalski just texted me. He says, "Common Ground is ready to manage the building, starting May first. Tell Eddie I'll fix the boiler before I fix my bike."
-TOMMY: Can you believe it, Brian Kowalski? From the enemy to our side. Like a soldier who switched armies.
-PRIYA: And my mother called me from New Jersey, because she saw it on the neighborhood news page. She said, "Now you can have a big wedding, in your own building."
+TOMMY: Brian Kowalski, can you believe it? From the enemy to our side. Like a soldier who switched armies.
+PRIYA: And my mother called me from New Jersey. She saw it on the neighborhood news page. She said, "Now you can have a big wedding, in your own building."
 SAM: Oh no, I knew this would happen. The guest list is coming back.
 PRIYA: It's a hundred and forty cousins, Sam, and they all want to be on the pier.
 SAM: We agreed on sixty people, Priya, remember?
-PRIYA: Well, she says a hundred, so we'll negotiate. You're very good at negotiation now, after all.
+PRIYA: Well, she says a hundred, so we'll negotiate. You're very good at negotiating now, after all.
 SAM: Fine, let's say eighty. That's my final offer, my best and final.
-PRIYA: Best and final, then. It's sealed, and I'll seal it with a kiss.
+PRIYA: Best and final, then. It's a deal, and I'll seal it with a kiss.
 
 [Scene: 9:00 p.m. The back hallway of The Hook, where it's quieter. Marisol and Diego hold up the phone for a video call with Carmen and Arturo in Sunset Park.]
 
 CARMEN: Mija, look at your face! Is it good news? Please tell me it's good news!
-MARISOL: Mamá, Papi, we did it. We bought the building, because Harborline said yes this afternoon.
-CARMEN: Ay, Dios mío! Arturo, come here right now, because they bought it!
+MARISOL: Mamá, Papi, we did it. We bought the building! Harborline said yes this afternoon.
+CARMEN: Ay, Dios mío! Arturo, come here right now! They bought it!
 ARTURO: They bought the whole building? Mija, mija, I'm so proud of you that I can't even stand up straight.
-MARISOL: Papi, it was everybody who did it, not just me. I want you to know that.
+MARISOL: Papi, it wasn't just me, it was everybody. I want you to know that.
 ARTURO: It was everybody, yes, but you were the one who started it, and I know my daughter. You started it in my kitchen, the night we closed the restaurant, when you were pregnant with this one.
 ARTURO: I remember it like yesterday. You said, "Papi, someday the people will own the walls." I thought you were just tired, but you weren't tired. You were already planning it.
-DIEGO: Abuelo, guess what happened? I'm the future treasurer, and I signed the letter too! Small, at the bottom!
+DIEGO: Abuelo, guess what? I'm the future treasurer, and I signed the letter too! Small, at the bottom!
 ARTURO: Then I have some news for you too, treasurer. My citizenship ceremony is on March eighteenth, at the federal courthouse in Brooklyn.
 DIEGO: Wait, does that mean you passed? You really passed the test?
 ARTURO: They asked me six questions, and I got all six right. The officer said my spelling was "creative," but I passed anyway.
 CARMEN: He sang the Bill of Rights in the car, the whole way home. I had to listen to all ten of them.
 MARISOL: Papi, why didn't you tell me? Your interview was on February tenth, almost a month ago!
 ARTURO: Because I wanted to tell you on a good day, and today is the best day. Now we have two pieces of good news in one night.
-CARMEN: Remember, it's March eighteenth, Diego. You're bringing the flag, because you promised.
+CARMEN: Remember, it's March eighteenth, Diego. You're bringing the flag. You promised.
 DIEGO: I'll bring the biggest flag in Brooklyn, Abuela, I swear.
 
 [Scene: 10:45 p.m. The stoop in front of the building. Cold, clear night. Eddie and Tommy sit on the top step with blankets. Teresa's face appears on Tommy's phone in a video call. Behind her is a small room with a hospital bed.]
@@ -131,7 +131,7 @@ TERESA: Dad, tell them what I told you before, about the building.
 SAL: The building. My building. Teresa says the people bought it, the people who live in it.
 TOMMY: We did, Sal, today. The people bought it, just like your letter said.
 SAL: My letter. Yes, I wrote a letter, and Teresa found it. I wanted... I wanted the people to have it, not the strangers.
-TOMMY: You got the people, Sal, all of us. Eddie, Dolores, Marisol, me, the bar, everybody who lives there.
+TOMMY: You got your wish, Sal. It's the people, all of us. Eddie, Dolores, Marisol, me, the bar, everybody who lives there.
 SAL: Tommy. The bar. Angela's bar. Is Angela there with you?
 TOMMY: ...No, Sal, Angela's gone. It's been eight years now.
 SAL: Oh. I'm sorry, Tommy. I forget things now. I'm so sorry.
@@ -147,8 +147,8 @@ EDDIE: We will, Sal, we'll take care of it, and that's a promise.
 TOMMY: Goodnight, Sal, and thank you for everything. Thank you for the letter, and for the twenty-five thousand and twelve dollars.
 TERESA: He's asleep now, but he smiled. Did you see it? He smiled at you. Thank you both, and goodnight.
 EDDIE: ...Tommy, did that really happen just now? Did we really just talk to Sal?
-TOMMY: We did, on the very day we bought his building. You couldn't write it, because nobody would believe it.
-EDDIE: Somebody will write it anyway. Diego, maybe, for school, because Ms. Park likes true stories.
+TOMMY: We did, on the very day we bought his building. You couldn't write it. Nobody would believe it.
+EDDIE: Somebody will write it anyway. Diego, maybe, for school. Ms. Park likes true stories.
 
 ---
 
@@ -169,7 +169,7 @@ EDDIE: Somebody will write it anyway. Diego, maybe, for school, because Ms. Park
   - *I don't know what to say.* — "뭐라고 해야 할지 모르겠어."
 - **I've never lost a negotiation I was happier to lose.** — "이렇게 기쁘게 진 협상은 처음입니다." 휘틀록의 품위 있는 패배.
 - **From the enemy to our side. Like a soldier who switched armies.** — 토미가 코왈스키를 두고 하는 말.
-- **You're the landlord, not my father.** — 앤젤라가 살에게 했다는 말. "당신은 집주인이지 우리 아버지가 아니에요."
+- **You're the landlord, not my father.** — 앤젤라가 살에게 했다는 말. "집주인이지 내 아버지가 아니잖아요."
 
 ## 낭독 포인트 (낭독하지 않음)
 
@@ -222,7 +222,7 @@ EDDIE: Somebody will write it anyway. Diego, maybe, for school, because Ms. Park
 마리솔: 울어도 돼, 엄마가 회장이니까! 이리 와, 얘야, 와서 안아 줘!
 에디: 토미. 토미, 잠깐 이리 와서 손 좀 줘.
 토미: 에디… 뭐라고 해야 할지 모르겠어요. 이 바에서 20년을 떠들었는데, 지금은 할 말이 하나도 없네요.
-에디: 그럼 아무 말도 하지 말고 그냥 따라. 커피 말고. 금요일이니까. 이제 평일이 아니야, 공휴일이지.
+에디: 그럼 아무 말도 하지 말고 그냥 따라. 커피는 말고. 금요일이긴 해도 이제 평일이 아니야, 공휴일이지.
 토미: 들었죠, 공휴일이래요! 더 훅이 공휴일을 선포합니다! 내가 파산할 때까지 모두에게 술은 공짜!
 에스포지토 부인: 토미, 이제 파산하면 안 돼요. 몇 년 만에 처음으로 토미를 좋아하는 집주인이 생겼잖아요.
 토미: 날 좋아하는 집주인이 생겼다! 내가 그 말 하려고 얼마나 기다렸는지 알아요? 20년이에요!
@@ -237,39 +237,39 @@ EDDIE: Somebody will write it anyway. Diego, maybe, for school, because Ms. Park
 토미: 진짜야, 얘야, 다 진짜야, 그러니까 이리 와! 네가 해낸 거야, 알지? 네 네 장, 그리고 네 42쪽이!
 지나: 우리가 다 함께 해낸 거예요. 세상에, 아빠, 이거 꿈같아요. 숨도 못 쉬겠어요.
 마커스: 루카, 저기 봐! 논노가 아까 오후처럼 또 울어!
-지나: 당연하지, 우리 아들. 루카, 논노는 행복한 거야. 그러니까 이건 행복한 눈물이야.
+지나: 당연하지, 우리 아들. 루카, 논노는 행복한 거야. 이건 행복한 눈물이야.
 샘: 지나, 토미, 중요한 얘기가 있어요. 돈 얘기예요.
 지나: 샘, 제발, 지금은 말고요. 하룻밤만 숫자 없이 지내면 안 돼요?
-샘: 좋은 숫자예요, 약속해요. 마감일이 4월 30일이잖아요. 그게 토미 계약에 뭘 의미하는지 알아요? 계약은 5월 31일에 끝나는데, 우린 그보다 한 달 전에 마감해요. 그러니까 토미는 1만 4천을 단 한 달도 안 내요.
+샘: 좋은 숫자예요, 약속해요. 마감일이 4월 30일이에요. 그게 토미 계약에 무슨 뜻인지 알아요? 계약은 5월 31일에 끝나는데, 우린 그보다 한 달 전에 마감해요. 그러니까 토미는 1만 4천을 단 한 달도 안 내도 돼요.
 토미: 단 한 달도? 샘, 사랑한다! 네 스프레드시트도 사랑해!
-샘: 오늘 밤 스프레드시트는 전부 초록색이에요. 칸 하나만 빼고요. 2년 차 지붕이요. 그래도 오늘 밤엔 신경 안 써요.
+샘: 오늘 밤 스프레드시트는 전부 초록색이에요. 칸 하나만 빼고요. 2년 차의 지붕이요. 그래도 오늘 밤엔 신경 안 써요.
 프리야: 신경 안 쓴대요! 샘 노박이 빨간 칸을 신경 안 쓴대요! 다들 적어 둬요, 역사적인 순간이니까!
-마커스: 좋아, 좋아, 다들 잠깐 들어 봐요. 나도 소식이 있는데, 작은 소식이에요.
+마커스: 좋아, 좋아, 다들 잠깐 들어 봐요. 나도 소식이 있어요. 작은 소식이긴 하지만요.
 지나: 어서 말해 줘요, 마커스! 오늘 밤엔 소식이란 소식은 다 듣고 싶어요!
 마커스: 브라이언 코왈스키가 방금 문자 보냈어요. "커먼 그라운드는 5월 1일부터 건물 관리할 준비 완료. 에디한테 내 자전거보다 보일러를 먼저 고치겠다고 전해 줘."
-토미: 믿어져, 브라이언 코왈스키가? 적에서 우리 편으로. 군대를 바꾼 병사처럼.
+토미: 브라이언 코왈스키라니, 믿어져? 적에서 우리 편으로. 군대를 바꾼 병사처럼.
 프리야: 그리고 우리 엄마가 뉴저지에서 전화했어요. 동네 뉴스 페이지에서 봤대요. "이제 큰 결혼식 해도 되겠다. 너희 건물에서"래요.
 샘: 아, 안 돼, 이럴 줄 알았어. 하객 명단이 돌아온다.
 프리야: 사촌이 140명이야, 샘. 다들 부두에 오고 싶어 해.
 샘: 60명으로 합의했잖아, 프리야, 기억나?
 프리야: 음, 엄마는 100명이래. 그러니까 협상하자. 너 이제 협상 엄청 잘하잖아.
 샘: 좋아, 80명으로 하자. 그게 내 최종 제안이야. 최종 최선.
-프리야: 그럼 최종 최선. 봉인됐어. 뽀뽀로 봉인할게.
+프리야: 그럼 최종 최선. 합의 완료, 뽀뽀로 봉인할게.
 카르멘: 얘야, 얼굴 좀 봐! 좋은 소식이야? 제발 좋은 소식이라고 해 줘!
-마리솔: 엄마, 아빠, 해냈어요. 오늘 오후에 하버라인이 승낙해서 건물을 샀어요.
-카르멘: 아이고, 하느님! 아르투로, 당장 이리 와요, 샀대요!
+마리솔: 엄마, 아빠, 해냈어요. 건물을 샀어요! 오늘 오후에 하버라인이 승낙했어요.
+카르멘: 아이고, 하느님! 아르투로, 당장 이리 와요! 샀대요!
 아르투로: 건물 전체를 샀다고? 얘야, 얘야, 너무 자랑스러워서 똑바로 서 있지도 못하겠다.
-마리솔: 아빠, 다 같이 한 거예요, 저만 한 게 아니에요. 그건 알아 주세요.
+마리솔: 아빠, 저 혼자 한 게 아니에요, 다 같이 한 거예요. 그건 알아 주세요.
 아르투로: 그래, 다 같이 했지. 그래도 시작한 건 너야. 내 딸은 내가 알아. 우리 식당 문 닫던 밤, 이 녀석을 임신하고 있을 때 우리 부엌에서 시작했지.
 아르투로: 어제 일처럼 기억해. 네가 그랬잖아. "아빠, 언젠가는 사람들이 벽을 갖게 될 거예요." 그냥 피곤해서 하는 말인 줄 알았는데, 피곤한 게 아니었어. 그때 벌써 계획하고 있었던 거야.
-디에고: 할아버지, 무슨 일 있었는지 알아요? 저 미래의 회계예요. 편지에 저도 서명했어요! 작게, 맨 밑에요!
+디에고: 할아버지, 그거 알아요? 저 미래의 회계예요. 편지에 저도 서명했어요! 작게, 맨 밑에요!
 아르투로: 그럼 나도 소식이 있다, 회계님. 내 시민권 선서식이 3월 18일이야. 브루클린 연방 법원에서.
 디에고: 잠깐, 그럼 붙으신 거예요? 진짜 시험 붙으셨어요?
 아르투로: 여섯 문제를 물어봤는데, 여섯 개 다 맞혔어. 심사관이 내 철자가 '창의적'이라더라. 그래도 붙었어.
 카르멘: 집에 오는 내내 차에서 권리 장전을 노래로 불렀어. 열 조항을 전부 들어야 했다니까.
 마리솔: 아빠, 왜 말 안 했어요? 인터뷰가 2월 10일이었잖아요, 거의 한 달 전이에요!
 아르투로: 좋은 날 말하고 싶었으니까. 그리고 오늘이 제일 좋은 날이야. 이제 하룻밤에 좋은 소식이 두 개구나.
-카르멘: 잊지 마, 3월 18일이야, 디에고. 국기는 네가 가져오는 거야. 약속했잖아.
+카르멘: 잊지 마, 3월 18일이야, 디에고. 국기는 네가 가져오는 거야, 약속했잖아.
 디에고: 브루클린에서 제일 큰 국기 가져갈게요, 할머니, 맹세해요.
 테레사: 토미, 에디, 잘 보여요? 늦은 거 알지만, 지금 뉴저지 아빠 계신 데예요.
 토미: 테레사, 네, 잘 보여요! 소식 벌써 들었어요?
@@ -284,14 +284,14 @@ EDDIE: Somebody will write it anyway. Diego, maybe, for school, because Ms. Park
 에디: 너도 좋은 집주인이었어, 살. 좋은 집주인이었지.
 테레사: 아빠, 아까 제가 말씀드린 거 얘기해 주세요. 건물 얘기요.
 살: 건물. 내 건물. 테레사가 그러는데 사람들이 샀대. 거기 사는 사람들이.
-토미: 샀어요, 살, 오늘요. 할아버지 편지대로 사람들이 샀어요.
+토미: 샀어요, 살, 오늘요. 편지에 쓰신 대로 사람들이 샀어요.
 살: 내 편지. 그래, 편지를 썼지. 테레사가 찾았어. 난… 난 사람들이 갖길 원했어. 낯선 사람들 말고.
-토미: 사람들 받으셨어요, 살, 우리 모두요. 에디, 돌로레스, 마리솔, 저, 바, 거기 사는 모든 사람요.
+토미: 소원 이루셨어요, 살. 사람들이요, 우리 모두요. 에디, 돌로레스, 마리솔, 저, 바, 거기 사는 사람 전부요.
 살: 토미. 바. 앤젤라의 바. 앤젤라도 거기 같이 있니?
 토미: …아니요, 살. 앤젤라는 떠났어요. 이제 8년 됐어요.
 살: 아. 미안하다, 토미. 요즘 자꾸 잊어버려. 정말 미안해.
 토미: 괜찮아요, 살, 정말로요. 오늘 밤 엄청 행복해했을 거예요. 분명히 바 위에서 춤췄을 거예요.
-살: 한 번 바 위에서 춤춘 적 있지. 1990… 몇 년인가. 내려오라고 했더니 그러더라. "살, 당신은 집주인이지 우리 아버지가 아니에요."
+살: 한 번 바 위에서 춤춘 적 있지. 1990… 몇 년인가. 내려오라고 했더니 그러더라. "살, 집주인이지 내 아버지가 아니잖아요."
 토미: 하! 딱 그 사람답네요! 진짜 그렇게 말했군요!
 살: 기억나. 기억나. 에디, 보일러. 보일러는 미안하다.
 에디: 살, 보일러는 용서했어. 다 용서했어. 넌 잘했으니까. 넌 건물을 만들었고, 우린 그걸 집으로 만들었어.
@@ -300,7 +300,7 @@ EDDIE: Somebody will write it anyway. Diego, maybe, for school, because Ms. Park
 살: 잘 자, 에디. 잘 자, 토미. 내 건물 잘 돌봐 줘.
 에디: 그럴게, 살. 잘 돌볼게. 약속이야.
 토미: 안녕히 주무세요, 살. 모든 것에 감사해요. 편지도, 2만 5천 12달러도요.
-테레사: 이제 잠드셨어요. 근데 웃으셨어요. 보셨어요? 두 분 보고 웃으셨어요. 두 분 다 고마워요, 잘 자요.
+테레사: 이제 잠드셨어요. 근데 웃으셨어요. 보셨어요? 두 분 보고 웃으셨어요. 두 분 다 고마워요. 안녕히 주무세요.
 에디: …토미, 방금 그 일이 진짜 있었던 거야? 우리가 진짜 살이랑 얘기한 거야?
-토미: 했어요. 그 사람 건물을 산 바로 그날에요. 이런 건 글로 못 써요. 아무도 안 믿을 테니까.
-에디: 그래도 누군가는 쓸 거야. 디에고가 쓰려나, 학교 숙제로. 박 선생님은 진짜 이야기를 좋아하니까.
+토미: 했어요. 그 사람 건물을 산 바로 그날에요. 이런 건 지어내지도 못해요. 아무도 안 믿을 테니까.
+에디: 그래도 누군가는 쓸 거야. 디에고가 쓰려나, 학교 숙제로. 박 선생님이 실화를 좋아하잖아.
