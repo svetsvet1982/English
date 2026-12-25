@@ -17,14 +17,14 @@
 
 [Scene: Thursday, 10:00 a.m. A small glass meeting room at Brightline, Midtown. Craig has a laptop open.]
 
-CRAIG: Thanks for coming in, Gina. This will be quick. Quick-ish, anyway, because there's a lot to cover.
+CRAIG: Thanks for coming in, Gina. This will be quick. Quick-ish, anyway. There's a lot to cover.
 GINA: Quick-ish. Okay. In my experience, that's never a good sign, Craig.
 CRAIG: No, it's a good thing, I promise. It's a big project, and Brad picked you for it personally.
 GINA: All right, I'm listening. What is it?
 CRAIG: We're redesigning the whole team. Brad calls it "agent-first." The AI agents do the first draft of everything, and the humans just review.
 GINA: But we already do that, Craig. We've been doing it since September.
 CRAIG: This is the next step. Brad wants a plan by December, and he wants it on one page. He says you write the best one-pagers in the company now.
-GINA: That's funny, because in July he complained that I wrote four pages.
+GINA: That's funny, because in June you complained that I wrote four pages.
 CRAIG: Well, you learned, and that's growth. Anyway, about the plan. The agents will handle the design mockups, the images, and the layouts.
 GINA: Wait. Design? That's Lauren's job.
 CRAIG: Lauren's role will... change a little.
@@ -52,17 +52,17 @@ GINA: It's not the Fridays either. I should have said this in September. Honestl
 CRAIG: Do you have another job lined up already?
 GINA: Yes. I accepted an offer yesterday from a small nonprofit in Downtown Brooklyn. It's called Open Block.
 CRAIG: Open Block? I've never heard of it, and I've heard of everybody.
-GINA: Nobody has. They build simple tech for libraries, tenant groups, and food pantries, and there are only twelve people.
+GINA: Nobody has. They build simple tech for libraries, tenant groups, and food pantries. It's only twelve people.
 CRAIG: Twelve people. Gina, you lead product at a company with four hundred employees.
 GINA: I lead product at a company that's trying very hard to have forty.
-CRAIG: Wow, that was honest. You were always honest, though. Brad says you're too honest.
+CRAIG: Wow, that was honest. You've always been honest, though. Brad says you're too honest.
 BRAD: Knock knock. Craig, Gina. Is this a bad time? I could see your faces through the glass, and they didn't look happy.
 CRAIG: Brad, Gina just gave her notice.
 BRAD: You're kidding me. Gina, no. You're one of our best people, and everybody knows it.
 GINA: Thank you, Brad. I really appreciate that.
 BRAD: Is there anything we can do to change your mind? Seriously, anything at all. Name it.
 GINA: I don't think so, Brad. I've made my decision.
-BRAD: Fifteen percent. A raise. Starting January. And a new title, too, which is Senior Director of Product.
+BRAD: Fifteen percent. A raise. Starting January. And a new title, too: Senior Director of Product.
 CRAIG: That's a really good offer, Gina. You should think about it before you say anything.
 GINA: It is a good offer, and I appreciate it. But my answer is still no.
 BRAD: Can I ask why? Honestly, between us?
@@ -78,8 +78,8 @@ GINA: Four pages, Brad. Some things need four pages, whether you like it or not.
 
 [Scene: 12:30 p.m. The lobby. Lauren waits by the coffee cart. Gina comes out of the elevator.]
 
-LAUREN: Gina! Is it true? Everyone's talking about it on Slack, and they're saying you quit.
-GINA: Wow, news travels fast around here. Yes, it's true. I gave two weeks, and then I'm leaving.
+LAUREN: Gina! Is it true? Everyone's talking about it on Slack. They're saying you quit.
+GINA: Wow, news travels fast around here. Yes, it's true. I gave my two weeks this morning.
 LAUREN: But why? I honestly thought you'd be here forever.
 GINA: Can I tell you something, Lauren? It has to be off the record, okay?
 LAUREN: Of course. You know I won't tell anyone.
@@ -98,7 +98,7 @@ LAUREN: Are you serious? A real job in Brooklyn? My commute would be twenty minu
 GINA: I can't promise anything yet. But I'll put your name on the table, and I'll push for you.
 LAUREN: Gina, you're the best boss I ever had, and you weren't even my boss.
 GINA: Oh, that's my phone. Hold on a second, it's Omar. Hi, Omar!
-OMAR: Gina! I just heard, because Lauren texted me. So you really did it?
+OMAR: Gina! I just heard. Lauren texted me. So you really did it?
 GINA: I did it. I gave my two weeks, and to be honest, I'm terrified.
 OMAR: Terrified is good. When you're terrified, it means it's real. Congratulations, seriously.
 GINA: Thanks. But how are you, Omar? How's the startup going?
@@ -121,7 +121,7 @@ GINA: I gave them two weeks' notice, so my last day is the day before Thanksgivi
 TOMMY: Wait, wait. Is this because of me? Because of the bar? Gina, I told you already, I don't want you to—
 GINA: It's not because of you, Dad. It's because of me. They wanted me to plan another person's layoff, and I said no.
 TOMMY: Good. Good for you, kid. That's my girl.
-GINA: I start at a nonprofit in December. It's four days a week, and it pays twenty percent less money.
+GINA: I start at a nonprofit in December. It's four days a week, and it pays twenty percent less.
 TOMMY: Less money. Are you going to be okay with Luca? What about the rent?
 GINA: I ran the numbers three times last night. It's tight, but it works if I'm careful.
 TASHA: Four days a week? So what happens on the fifth day?
@@ -132,11 +132,11 @@ TOMMY: But I can't pay you, Gina. You know I can't.
 GINA: You already paid, Dad. You paid forty thousand dollars at Sloan, for Mom.
 TOMMY: Gina...
 TASHA: Okay, now I'm crying. Ramon! Bring out the good napkins!
-TOMMY: Your mother would love this. She hated that job of yours. She never said it out loud, but she hated it.
+TOMMY: Your mother would have loved this. She hated that job of yours. She never said it out loud, but she hated it.
 GINA: I know. She told me once, "You smile at work like your father smiles at the Mets."
 TOMMY: What, like it's fake?
 GINA: No, hopeful. And tired. Both at the same time.
-TOMMY: Well, scared is good, believe me. I was terrified in two thousand six, when I opened this place with your mother.
+TOMMY: And scared, I bet. Scared is good, believe me. I was terrified in two thousand six, when I opened this place with your mother.
 GINA: Do you ever regret it, Dad?
 TOMMY: Never. I regret small things. I shouldn't have bought that jukebox, and I should have fixed the roof earlier. But the bar? Never.
 GINA: Then I'll try to have small regrets too, and not big ones.
@@ -189,7 +189,7 @@ TOMMY: To Gina! Free fries for everybody tonight. Just tonight, so don't get use
 크레이그: 팀 전체를 재설계해요. 브래드는 '에이전트 우선'이라고 불러요. AI 에이전트가 모든 일의 초안을 쓰고, 사람은 검토만 하는 거죠.
 지나: 근데 그건 이미 하고 있잖아요, 크레이그. 9월부터 계속 그렇게 하고 있어요.
 크레이그: 이건 다음 단계예요. 브래드가 12월까지 계획서를 원하는데, 한 장짜리로 원해요. 요즘 회사에서 지나가 한 장짜리를 제일 잘 쓴대요.
-지나: 웃기네요. 7월엔 제가 네 장이나 쓴다고 불평하더니.
+지나: 웃기네요. 6월엔 제가 네 장이나 쓴다고 불평하셨잖아요.
 크레이그: 뭐, 배운 거죠. 그게 성장이에요. 아무튼 계획서 얘기요. 디자인 시안, 이미지, 레이아웃은 에이전트가 맡아요.
 지나: 잠깐만요. 디자인이요? 그건 로런 일이잖아요.
 크레이그: 로런의 역할은… 조금 바뀔 거예요.
@@ -217,17 +217,17 @@ TOMMY: To Gina! Free fries for everybody tonight. Just tonight, so don't get use
 크레이그: 벌써 다른 직장 구해 놨어요?
 지나: 네. 어제 다운타운 브루클린에 있는 작은 비영리 단체의 제안을 수락했어요. 오픈 블록이라는 곳이에요.
 크레이그: 오픈 블록? 처음 들어 보는데. 난 웬만한 데는 다 아는데.
-지나: 아무도 몰라요. 도서관, 세입자 단체, 푸드 팬트리를 위한 간단한 기술을 만들고, 직원이 열두 명뿐이에요.
-크레이그: 열두 명. 지나, 당신은 직원 400명 회사의 제품 책임자예요.
+지나: 아무도 몰라요. 도서관, 세입자 단체, 푸드 팬트리를 위한 간단한 기술을 만들어요. 직원은 열두 명뿐이고요.
+크레이그: 열두 명. 지나, 지나는 직원 400명 회사의 제품 책임자예요.
 지나: 40명이 되려고 아주 열심히 애쓰는 회사의 제품 책임자죠.
 크레이그: 와, 솔직하네요. 하긴 지나는 늘 솔직했죠. 브래드는 너무 솔직하대요.
-브래드: 똑똑. 크레이그, 지나. 타이밍이 안 좋은가? 유리 너머로 표정이 보였는데, 기분 좋아 보이진 않더라고.
+브래드: 똑똑. 크레이그, 지나. 타이밍이 안 좋은가요? 유리 너머로 표정이 보였는데, 기분 좋아 보이진 않던데요.
 크레이그: 브래드, 지나가 방금 퇴사 통보를 했어요.
 브래드: 농담이죠. 지나, 안 돼요. 우리 최고의 인재 중 한 명이고, 다들 그걸 알아요.
 지나: 감사해요, 브래드. 그렇게 말씀해 주셔서 정말 감사해요.
 브래드: 마음을 바꿀 방법이 없을까요? 진심이에요, 뭐든지요. 말만 해요.
 지나: 없을 것 같아요, 브래드. 결정했어요.
-브래드: 15퍼센트. 연봉 인상. 1월부터. 그리고 새 직함도요. 제품 담당 시니어 디렉터.
+브래드: 15퍼센트. 연봉 인상. 1월부터. 그리고 새 직함도요. 제품 담당 시니어 디렉터요.
 크레이그: 정말 좋은 제안이에요, 지나. 대답하기 전에 생각 좀 해 봐요.
 지나: 좋은 제안 맞아요, 감사해요. 그래도 제 대답은 여전히 '아니요'예요.
 브래드: 이유를 물어봐도 돼요? 솔직하게, 우리끼리요?
@@ -241,7 +241,7 @@ TOMMY: To Gina! Free fries for everybody tonight. Just tonight, so don't get use
 브래드: 그리고 한 장짜리겠죠?
 지나: 네 장이요, 브래드. 좋든 싫든 어떤 건 네 장이 필요해요.
 로런: 지나! 진짜예요? 슬랙에서 다들 그 얘기예요. 그만뒀다고요.
-지나: 와, 여긴 소문 진짜 빠르네. 응, 사실이야. 2주 통보했고, 그다음엔 떠나.
+지나: 와, 여긴 소문 진짜 빠르네. 응, 사실이야. 오늘 아침에 2주 뒤 퇴사한다고 통보했어.
 로런: 근데 왜요? 솔직히 영원히 여기 있을 줄 알았는데.
 지나: 하나 말해 줘도 돼, 로런? 비공식적으로만, 알았지?
 로런: 물론이죠. 아무한테도 말 안 하는 거 알잖아요.
@@ -258,9 +258,9 @@ TOMMY: To Gina! Free fries for everybody tonight. Just tonight, so don't get use
 지나: 들어 봐. 오픈 블록에 디자이너가 필요할지도 몰라. 파트타임으로, 봄에. 이번 주에 포트폴리오 보내 줘.
 로런: 진짜요? 브루클린에서 진짜 일자리요? 출퇴근이 20분이 되는 거예요!
 지나: 아직 아무것도 약속은 못 해. 근데 네 이름을 추천하고, 밀어줄게.
-로런: 지나, 내가 만난 최고의 상사예요. 내 상사도 아니었는데.
+로런: 지나, 제가 만난 최고의 상사예요. 제 상사도 아니었는데.
 지나: 아, 전화 왔다. 잠깐만, 오마르야. 안녕, 오마르!
-오마르: 지나! 방금 들었어. 로런이 문자 보냈거든. 진짜 했어?
+오마르: 지나! 방금 들었어. 로런이 문자 보냈더라. 진짜 했어?
 지나: 했어. 2주 통보했고, 솔직히 무서워 죽겠어.
 오마르: 무서운 건 좋은 거야. 무섭다는 건 진짜라는 뜻이야. 진심으로 축하해.
 지나: 고마워. 근데 넌 어때, 오마르? 스타트업은 잘돼?
@@ -295,7 +295,7 @@ TOMMY: To Gina! Free fries for everybody tonight. Just tonight, so don't get use
 지나: 알아요. 한 번 말씀하셨어요. "넌 회사에서 웃는 게 아빠가 메츠 보고 웃는 거랑 똑같아."
 토미: 뭐, 가짜로?
 지나: 아니요, 희망차게요. 그리고 지쳐서요. 둘 다 동시에요.
-토미: 뭐, 무서운 건 좋은 거야, 정말로. 나도 2006년에 네 엄마랑 이 가게 열 때 무서워 죽는 줄 알았어.
+토미: 그리고 무섭기도 하겠지. 무서운 건 좋은 거야, 정말로. 나도 2006년에 네 엄마랑 이 가게 열 때 무서워 죽는 줄 알았어.
 지나: 후회한 적 있어요, 아빠?
 토미: 한 번도. 작은 건 후회하지. 그 주크박스는 사지 말았어야 했고, 지붕은 더 일찍 고쳤어야 했어. 근데 바는? 한 번도.
 지나: 그럼 저도 작은 후회만 하도록 해 볼게요. 큰 후회 말고요.
