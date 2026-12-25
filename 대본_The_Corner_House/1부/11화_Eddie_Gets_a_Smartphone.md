@@ -20,7 +20,7 @@
 DIEGO: Eddie! Mom said the box from Florida came! Can I open it?
 EDDIE: Come in, kid. It's on the kitchen table, and I didn't touch it.
 DIEGO: Why not? It's been here since this morning.
-EDDIE: I was scared. The phones today are smarter than me.
+EDDIE: I was scared. Phones today are smarter than me.
 DIEGO: Don't worry, I'll teach you. It's really easy. First, we open the box.
 EDDIE: You open it. Your fingers are faster than mine.
 DIEGO: Okay. Wow, it's brand-new. Look how shiny it is.
@@ -39,7 +39,7 @@ DIEGO: Now you choose a language. Find English and tap it.
 EDDIE: Tap it? I don't push it?
 DIEGO: Just tap it softly. It's not a doorbell, Eddie.
 EDDIE: Okay, tap. Now it wants Wi-Fi. What's Wi-Fi?
-DIEGO: It's internet without a wire. Do you have internet, Eddie?
+DIEGO: It's internet without wires. Do you have internet, Eddie?
 EDDIE: My son pays for something. There's a little box under the TV.
 DIEGO: Let me look... Yes, the password is on the box. I'll type it in for you.
 EDDIE: Good, because my eyes can't read that.
@@ -78,7 +78,7 @@ DIEGO: And look, he's typing already. See the three dots?
 EDDIE: "Welcome to the twenty-first century, Dad." What a wise guy.
 DIEGO: Now send him a heart. Press here on the little face, then the heart.
 EDDIE: A heart for my son. Okay, it's sent.
-DIEGO: Oh, wait. You got another message, but it's from a number.
+DIEGO: Oh, wait. You got another message, from a number with no name.
 EDDIE: Who is it? Let me read it. "E-ZPass Notice: You have an unpaid toll of four dollars and fifteen cents."
 DIEGO: Don't touch it!
 EDDIE: Why not? It says I have to pay. "Pay now to avoid a fifty-dollar fine."
@@ -92,9 +92,9 @@ DIEGO: Real companies don't text from numbers like that. Third, there's a link, 
 EDDIE: What happens if I click it?
 DIEGO: They ask for your credit card, and then they steal your money.
 EDDIE: For four dollars and fifteen cents?
-DIEGO: No, for everything you have. The four dollars is just the trick.
+DIEGO: No, for everything you have. The four dollars is just a trick.
 EDDIE: Those dirty rats. How did you learn all this stuff?
-DIEGO: We learned it at school. And my mom gets these every week, and she works with lawyers.
+DIEGO: We learned it at school. My mom gets these every week, too, and she works with lawyers.
 EDDIE: So what do I do with it now?
 DIEGO: Press and hold the message. Then tap "Report Junk," and then "Delete."
 EDDIE: Report Junk, then Delete. It's gone! Ha! Take that.
@@ -106,12 +106,12 @@ DIEGO: Swipe the green button. But it says "Unknown," so be careful.
 EDDIE: Hello?
 CALLER: Grandpa? Grandpa, it's me. It's Kayla.
 EDDIE: Kayla? Sweetheart, is that you? You sound strange.
-CALLER: I'm crying, Grandpa. I'm in trouble, because I had a car accident.
+CALLER: I'm crying, Grandpa. I'm in big trouble. I had a car accident.
 EDDIE: An accident? Are you hurt, honey?
 CALLER: I'm okay, but I'm at the police station. I need two thousand dollars for bail.
 EDDIE: Two thousand? Of course, sweetheart. I'll call your father right now.
 CALLER: No! Please don't call Dad, he'll be so angry. Please, Grandpa, just you.
-DIEGO: Eddie. Eddie! Put it on speaker. Press the button with the sound on it.
+DIEGO: Eddie. Eddie! Put it on speaker. Press the button that looks like a speaker.
 EDDIE: Kayla, how do I send you the money?
 CALLER: Go to the store and buy gift cards. Then read me the numbers. Please hurry.
 DIEGO: Gift cards? Eddie, the police never want gift cards. It's not her.
@@ -127,7 +127,7 @@ EDDIE: My heart is beating like a drum. Diego, is Kayla okay?
 DIEGO: Let's check. Call her real number from your contacts, the one Michael sent.
 KAYLA: Hi, Grandpa! Wow, a video call! So you got the new phone!
 EDDIE: Kayla! It's really you. Are you okay? Are you in jail?
-KAYLA: In jail? What? I'm in the library, studying for my exams.
+KAYLA: In jail? What? I'm at the library, studying for my exams.
 EDDIE: Somebody called me with your voice, exactly your voice. They wanted two thousand dollars.
 KAYLA: Oh my God, that's so scary. Grandpa, did you pay them?
 EDDIE: No, my teacher here stopped me. Diego, come say hello.
@@ -138,7 +138,7 @@ KAYLA: Love you, Grandpa. I'll tell Dad everything. Bye, Diego!
 
 [Scene: 2:00 p.m. A knock. Mrs. Esposito with a bag of cat treats. Biscuit is already on the windowsill.]
 
-MRS. ESPOSITO: Eddie? Your door was open. It's two o'clock, so it's Biscuit's visiting hours.
+MRS. ESPOSITO: Eddie? Your door was open. It's two o'clock, and that means Biscuit's visiting hours.
 EDDIE: Dolores! Come in and look. I have a smartphone, and I beat a scammer.
 MRS. ESPOSITO: You beat a scammer? On your very first day?
 EDDIE: With Diego's help. They used Kayla's voice, but it was a computer voice.
@@ -169,7 +169,7 @@ EDDIE: And make my letters bigger too. Move them all the way to the right.
 - **명령문은 끝을 내린다**: *Tap it.↘ Hold it down,↗ and don't let go.↘* 디에고는 선생님처럼 또박또박.
 - **tap / type / swipe** 모음 구별: tap [탭, 입을 옆으로 벌린 æ], type [타입], swipe [스와입].
 - **Hold it down** [호울디 다운], **Put it on** [푸리런] — 플랩 T와 연음.
-- 숫자를 하나씩 읽을 때: *zero, six, zero, one, seven, four.* 0은 "zero" 또는 "oh"(6화의 seven-oh-five).
+- 숫자를 하나씩 읽을 때: *zero, six, zero, one, seven, four.* 0은 "zero" 또는 "oh"(2화의 seven-oh-five).
 - **AI** [에이아이], **E-ZPass** [이지패스].
 - 사기 전화 목소리는 급하고 울먹이며, 질문을 피한다. 에디의 "Wrong."은 짧고 단호하게 끊는다.
 
@@ -183,12 +183,12 @@ EDDIE: And make my letters bigger too. Move them all the way to the right.
 에디: 무서워서. 요즘 전화기는 나보다 똑똑하잖아.
 디에고: 걱정 마세요, 제가 가르쳐 드릴게요. 진짜 쉬워요. 먼저 상자부터 열어요.
 에디: 네가 열어. 네 손가락이 나보다 빠르잖아.
-디에고: 알았어요. 와, 완전 새 거다. 엄청 반짝이는 것 좀 봐요.
+디에고: 알았어요. 와, 완전 새 거다. 반짝반짝한 것 좀 봐요.
 에디: 엄청 크다. 내 옛날 전화기는 셔츠 주머니에 들어가는데.
 디에고: 이건 바지 주머니에 들어가요. 이제 옆에 있는 이 버튼을 누르고 계세요.
 에디: 어느 버튼? 여기 세 개나 있는데.
 디에고: 오른쪽에 있는 거요. 꾹 누르고, 손 떼지 마세요.
-에디: 누르고 있는데, 아무 일도 안 일어나.
+에디: 누르고 있는데, 아무 반응이 없어.
 디에고: 기다려요, 계속 누르고… 됐다! 봐요? 켜지고 있어요.
 에디: 10개 국어로 "안녕하세요"래. 아주 예의 바르네.
 디에고: 이제 이렇게 위로 밀어요. 손가락을 아래에 대고 위로 올려요.
@@ -200,8 +200,8 @@ EDDIE: And make my letters bigger too. Move them all the way to the right.
 디에고: 그냥 살살 톡 누르세요. 초인종 아니에요, 에디.
 에디: 알았어, 톡. 이제 와이파이를 달래. 와이파이가 뭐야?
 디에고: 선 없는 인터넷이요. 에디, 인터넷 있어요?
-에디: 아들이 뭔가 돈을 내고 있어. TV 밑에 작은 상자가 있어.
-디에고: 어디 봐요… 있다, 비밀번호가 상자에 써 있어요. 제가 쳐 드릴게요.
+에디: 아들이 뭘 신청해서 돈을 내고 있긴 해. TV 밑에 작은 상자가 있어.
+디에고: 어디 봐요… 있다, 비밀번호가 상자에 쓰여 있어요. 제가 쳐 드릴게요.
 에디: 잘됐다, 내 눈으론 저걸 못 읽거든.
 디에고: 됐어요, 연결됐어요. 이제 숫자 여섯 개짜리 잠금 비밀번호가 필요해요.
 에디: 숫자 여섯 개? 그게 왜 필요해?
@@ -216,9 +216,9 @@ EDDIE: And make my letters bigger too. Move them all the way to the right.
 디에고: 글씨를 크게 할 수 있어요. 설정으로 가요, 회색 톱니바퀴요.
 에디: 톱니바퀴. 좋아, 찾았다.
 디에고: 그다음 "디스플레이"까지 내려요. 내린다는 건 손가락을 위아래로 미는 거예요.
-에디: 디스플레이까지 내린다. 좋아, 왔어.
+에디: 디스플레이까지 내린다. 좋아, 여기야.
 디에고: 그다음 "텍스트 크기"를 누르세요. 막대를 오른쪽으로 끝까지 옮겨요.
-에디: 세상에나. 이제 다 읽힌다, 안경 없이도.
+에디: 세상에나. 이제 안경 없이도 다 읽히네.
 디에고: 봐요? 쉬웠죠. 이제 연락처를 넣어요. 누구한테 제일 많이 전화해요?
 에디: 마이클이랑 토미. 그리고… 돌로레스, 고양이 때문에.
 디에고: 좋아요, 마이클한테 문자 보내 봐요. 초록색 "메시지"를 여세요.
@@ -226,7 +226,7 @@ EDDIE: And make my letters bigger too. Move them all the way to the right.
 디에고: 아래에 있는 칸을 톡 누르세요, 그럼 자판이 올라와요.
 에디: 글자는 너무 작고, 내 손가락은 커.
 디에고: 손가락 하나로 천천히 하세요. 아니면 그냥 말로 해도 돼요. 마이크를 누르세요.
-에디: 이거한테 말을 하라고? 안녕, 전화기야. 마이클한테 나 새 전화기 생겼다고 전해 줘.
+에디: 여기다 말을 하면 된다고? 안녕, 전화기야. 마이클한테 나 새 전화기 생겼다고 전해 줘.
 디에고: 하! "안녕, 전화기야"는 안 해도 돼요. 메시지만 말하세요.
 에디: "마이클, 아빠다. 새 전화기 받았다. 디에고가 도와주고 있어."
 디에고: 좋아요. 이제 파란 화살표를 누르세요, 그게 보내는 거예요.
@@ -235,23 +235,23 @@ EDDIE: And make my letters bigger too. Move them all the way to the right.
 에디: "21세기에 오신 걸 환영해요, 아빠." 잘난 척하기는.
 디에고: 이제 하트 보내 봐요. 여기 작은 얼굴을 누르고, 그다음 하트요.
 에디: 내 아들한테 하트. 좋아, 보냈다.
-디에고: 어, 잠깐만요. 메시지가 또 왔는데, 모르는 번호예요.
+디에고: 어, 잠깐만요. 메시지가 또 왔는데, 이름 없는 번호예요.
 에디: 누군데? 읽어 볼게. "E-ZPass 알림: 미납 통행료 4달러 15센트가 있습니다."
 디에고: 건드리지 마세요!
 에디: 왜? 내야 한대. "50달러 벌금을 피하려면 지금 결제하세요."
-디에고: 사기예요, 에디. 가짜고, 모든 사람한테 보내는 거예요.
+디에고: 사기예요, 에디. 가짜고, 아무한테나 다 보내는 거예요.
 에디: 그걸 어떻게 알아?
 디에고: 우선 첫째, 차 있어요?
 에디: 아니, 2015년에 차 팔았어.
-디에고: 그럼 통행료가 있을 수가 없죠. 둘째, 번호를 보세요. 정상적인 번호가 아니에요.
+디에고: 그럼 통행료가 있을 수가 없죠. 둘째, 번호를 보세요. 보통 번호가 아니에요.
 에디: 엄청 길다. 숫자가 열두 개야.
 디에고: 진짜 회사는 그런 번호로 문자 안 보내요. 셋째, 링크가 있는데, 그런 링크는 절대 누르면 안 돼요.
 에디: 누르면 어떻게 되는데?
-디에고: 신용카드를 물어보고, 그다음 돈을 훔쳐 가요.
+디에고: 신용카드 번호를 달라고 하고, 그다음 돈을 훔쳐 가요.
 에디: 4달러 15센트 때문에?
 디에고: 아뇨, 가진 돈 전부요. 4달러는 그냥 미끼예요.
 에디: 이런 쥐새끼 같은 놈들. 이런 건 다 어디서 배웠어?
-디에고: 학교에서 배웠어요. 그리고 엄마가 이런 걸 매주 받는데, 엄마는 변호사들이랑 일하잖아요.
+디에고: 학교에서 배웠어요. 엄마도 이런 문자를 매주 받고, 변호사들이랑 일하잖아요.
 에디: 그럼 이제 이건 어떻게 해?
 디에고: 메시지를 꾹 누르세요. 그다음 "스팸 신고"를 누르고, 그다음 "삭제."
 에디: 스팸 신고, 그다음 삭제. 사라졌다! 하! 꼴좋다.
@@ -260,12 +260,12 @@ EDDIE: And make my letters bigger too. Move them all the way to the right.
 에디: 여보세요?
 전화 속 목소리: 할아버지? 할아버지, 저예요. 케일라요.
 에디: 케일라? 얘야, 너니? 목소리가 이상하다.
-전화 속 목소리: 울고 있어서 그래요, 할아버지. 차 사고가 나서 큰일 났어요.
+전화 속 목소리: 울고 있어서 그래요, 할아버지. 큰일 났어요. 차 사고가 났어요.
 에디: 사고? 다쳤니, 얘야?
 전화 속 목소리: 전 괜찮은데, 경찰서에 있어요. 보석금으로 2천 달러가 필요해요.
 에디: 2천? 물론이지, 얘야. 지금 바로 네 아빠한테 전화할게.
 전화 속 목소리: 안 돼요! 제발 아빠한테 전화하지 마세요, 엄청 화낼 거예요. 제발요, 할아버지. 할아버지만요.
-디에고: 에디. 에디! 스피커폰으로 하세요. 소리 모양 있는 버튼 누르세요.
+디에고: 에디. 에디! 스피커폰으로 하세요. 스피커 모양 버튼 누르세요.
 에디: 케일라, 돈은 어떻게 보내면 돼?
 전화 속 목소리: 가게에 가서 기프트 카드를 사세요. 그다음 번호를 불러 주세요. 제발 빨리요.
 디에고: 기프트 카드? 에디, 경찰은 절대 기프트 카드로 안 받아요. 케일라 아니에요.
@@ -285,15 +285,15 @@ EDDIE: And make my letters bigger too. Move them all the way to the right.
 에디: 누가 네 목소리로 전화했어, 똑같은 네 목소리로. 2천 달러를 달라더라.
 케일라: 세상에, 너무 무섭다. 할아버지, 돈 보내셨어요?
 에디: 아니, 여기 우리 선생님이 말렸어. 디에고, 와서 인사해.
-디에고: 안녕하세요, 케일라 누나. AI 사기였는데, 기프트 카드를 달래요.
+디에고: 안녕하세요, 케일라 누나. AI 사기였는데, 기프트 카드를 달라고 했어요.
 케일라: 고마워, 디에고. 넌 영웅이야. 할아버지, 누가 또 그렇게 전화하면 끊으세요. 그다음 저나 아빠한테 전화하세요.
 에디: 끊고, 그다음 다시 건다. 기억할게, 냉장고에 써 붙일게.
 케일라: 사랑해요, 할아버지. 아빠한테 다 말할게요. 안녕, 디에고!
-에스포지토 부인: 에디? 문이 열려 있네요. 2시니까 비스킷 면회 시간이에요.
-에디: 돌로레스! 들어와서 봐. 나 스마트폰 생겼어, 그리고 사기꾼을 이겼어.
+에스포지토 부인: 에디? 문이 열려 있네요. 2시면 비스킷 면회 시간이죠.
+에디: 돌로레스! 들어와서 봐. 나 스마트폰 생겼어. 사기꾼도 물리쳤고.
 에스포지토 부인: 사기꾼을 이겼다고요? 바로 첫날에요?
-에디: 디에고 도움으로. 케일라 목소리를 썼는데, 컴퓨터 목소리였어.
-에스포지토 부인: 내 친구 로즈메리한테도 똑같은 일이 있었어요. 5천 달러를 잃었어요.
+에디: 디에고 덕분이지. 케일라 목소리를 썼는데, 컴퓨터 목소리였어.
+에스포지토 부인: 내 친구 로즈메리한테도 똑같은 일이 있었어요. 5천 달러를 날렸어요.
 디에고: 자, 규칙이에요, 여러분. 링크는 절대 누르지 않기. 기프트 카드로 절대 돈 내지 않기. 끊고 다시 걸기.
 에스포지토 부인: 나한테도 써 줘, 디에고. 큰 글씨로 부탁해.
 에디: 그리고 내 글씨도 크게. 오른쪽 끝까지 옮겨서.
