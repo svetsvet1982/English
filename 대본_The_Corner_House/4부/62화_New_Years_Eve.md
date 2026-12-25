@@ -19,15 +19,15 @@
 
 TOMMY: Okay, everybody, thirty minutes to midnight! It's time for resolutions. Everybody says one, out loud, and nobody escapes.
 TASHA: Why do we have to say them out loud? Can't we just write them on a napkin like normal people?
-TOMMY: Because if you say it in a bar, it's legally binding. Ask Marisol, because she's a paralegal, and she'll tell you.
+TOMMY: Because if you say it in a bar, it's legally binding. Ask Marisol. She's a paralegal, and she'll tell you.
 JESSE: That's not how law works, Tommy. I'm pretty sure that's not how anything works.
 TOMMY: In my bar, that's exactly how law works. Marcus, you go first.
 MARCUS: Okay, this year, I'm going to take one day off a week. One full day, with no bikes, no batteries, and no phone.
 TASHA: You said that last year, Marcus. Word for word, at this exact bar.
-MARCUS: Last year, I said "I'll try to." This year, I'm saying "I'm going to," and that's different, because that's grammar.
+MARCUS: Last year, I said "I'll try to." This year, I'm saying "I'm going to," and that's different. That's grammar.
 TESS: He's actually right about this one. "I'll try to" is a wish. "I'm going to" is a plan.
-MARCUS: Thank you, Tess. See, a nurse knows these things. Also, the chargers come on the twelfth, when the city crew installs them. After that, I'm taking Mondays off.
-TOMMY: Mondays, good choice, because Mondays are terrible anyway. Okay, Jesse, you're up.
+MARCUS: Thank you, Tess. See, a nurse knows these things. Also, the chargers go in on the twelfth. The city crew is installing them. After that, I'm taking Mondays off.
+TOMMY: Mondays. Good choice, because Mondays are terrible anyway. Okay, Jesse, you're up.
 JESSE: Okay, so this year, I'm going to... finally become a real adult.
 TASHA: That's way too vague, Jesse. Tommy, make him give us specifics.
 TOMMY: You heard her, Jesse, we need specifics. What exactly does a real adult do all day?
@@ -48,7 +48,7 @@ TOMMY: Wait, you want to be a nurse? Since when have you wanted to do that?
 TASHA: Since the summer, during the heat wave, when those delivery guys almost fainted and Tess came running with ice. I watched her, and I thought, "I want to do that."
 TESS: You never told me that. Not once, in all these months, and I see you almost every day.
 TASHA: Well, I'm telling you now. You inspired me, so don't make it weird.
-TESS: It's already weird, because I'm going to cry, so come here and give me a hug.
+TESS: It's already weird, because I'm going to cry. Come here and give me a hug.
 TOMMY: So you're leaving me for a hospital? After everything we've been through together?
 TASHA: In two years, maybe three. And I'll still work weekends, because somebody has to keep you away from the coffee machine.
 TOMMY: That's the most beautiful resignation I've ever heard, and I've heard a lot of them.
@@ -60,7 +60,7 @@ JESSE: In my defense, it was a very big needle.
 
 [Scene: 11:58 p.m. Same place. Everyone faces the TV. Mrs. Esposito has come down in her best coat. Tasha passes out plastic cups of cheap champagne.]
 
-MRS. ESPOSITO: I'm here, and I'm not late! Biscuit tried to hold me hostage, because she sat on my coat and refused to move.
+MRS. ESPOSITO: I'm here, and I'm not late! Biscuit tried to hold me hostage. She sat on my coat and refused to move.
 TOMMY: Dolores, just in time! Quickly, what's your resolution? You've got two minutes.
 MRS. ESPOSITO: This year, I want to learn to text with emojis. Eddie sends me a thumbs-up every morning now, after the knocks, and I want to send something back.
 EDDIE: Send a heart, Dolores. It's easy, it's on the bottom left.
@@ -68,7 +68,7 @@ MRS. ESPOSITO: A heart? At my age? People in this building will talk.
 TASHA: People already talk, Mrs. E, so you might as well send the heart.
 TOMMY: Okay, Eddie, you're next. So what's your resolution this year?
 EDDIE: At my age, you don't make resolutions. You make reservations, for dinner, and early.
-TOMMY: Come on, Eddie, just give us one, for me.
+TOMMY: Come on, Eddie, just give us one. Do it for me.
 EDDIE: Okay, here's one. I'm going to see Red Hook own its own building before I turn eighty-five.
 TOMMY: Wow, Eddie, that's a big one. That's bigger than all of ours put together.
 EDDIE: Well, I'm a big man, at least on the inside.
@@ -94,7 +94,7 @@ EDDIE: Should old acquaintance be forgot, and never brought to mind...
 MRS. ESPOSITO: Should old acquaintance be forgot, and days of auld lang syne...
 TASHA: I never know the words after that part, and honestly, nobody does.
 JESSE: Technically, nobody in history has ever known the second verse. I looked it up once.
-TOMMY: To old friends, and to Angela, to Peggy, and to Jimmy. And to whoever is still standing on this corner next year.
+TOMMY: To old friends. To Angela, to Peggy, and to Jimmy. And to whoever is still standing on this corner next year.
 EDDIE: We'll be standing, all of us. Don't worry, I already made a reservation.
 
 [Scene: Friday, January 1, 1:00 p.m. Coney Island Beach. Gray sky. Thousands of people in swimsuits and costumes. The water is forty-one degrees. Jesse, Tess, Marcus, Diego, and Marisol stand on the cold sand.]
@@ -105,7 +105,7 @@ DIEGO: Only my knees? But everybody's going all the way! Look, even that grandma
 MARISOL: That grandma has been doing this for thirty years, and you've been doing it for zero years, so it's knees.
 TESS: Okay, nurse rules, everybody listen. Nobody stays in more than five minutes, and two minutes is even better. Get out, get dry, and get warm, fast.
 JESSE: Two minutes, in forty-one degrees. Can somebody remind me why we're doing this again?
-MARCUS: It's for charity, Jesse. Every plunger raises money for the neighborhood. I raised four hundred dollars from my customers, because they paid to see me suffer.
+MARCUS: It's for charity, Jesse. Every plunger raises money for the neighborhood. I raised four hundred dollars from my customers. They paid to see me suffer.
 JESSE: I raised sixty, and all of it came from my mom. She said, "Please don't die."
 TESS: You won't die, because I'm right here. But your soul might leave your body for a second.
 JESSE: That's not very comforting, Tess.
@@ -124,16 +124,16 @@ MARISOL: Next year, maybe your waist, because you'll be eleven. An eleven-year-o
 DIEGO: That's not a real rule! You just made that up right now, Mom!
 MARISOL: It's a mother rule, mijo, and mother rules are real.
 JESSE: Wait, my phone is buzzing in my bag. Who's texting me on January first?
-MARCUS: It's probably your mom, checking to see if you died, since that was her only request.
+MARCUS: It's probably your mom, checking to see if you're still alive. That was her only request.
 JESSE: No, it's Gina, and she says, "Happy New Year! I have big news. Call me when you're dry."
 TESS: Wait, when you're dry? How does she even know you're wet?
 JESSE: She knows everything, because she's Gina. Okay, hold on, I'm calling her. But my fingers don't work, so Tess, can you press the button?
-TESS: Here, I put it on speaker, so go ahead and talk.
+TESS: Here, it's on speaker now. Go ahead and talk.
 JESSE: Hi, Gina, Happy New Year! I'm completely frozen, but I'm listening. So what's the big news?
-TESS: She's talking, and I can hear her. Jesse, listen to her.
+TESS: Shh, she's talking, Jesse. Just listen to her for a second.
 JESSE: Wait, what? Open Block wants to hire me? For six months? To roll out the pantry text system? To twenty pantries? In Brooklyn and Queens?
 MARCUS: Jesse, that's a real job, with a real paycheck!
-JESSE: She says the board approved it on Wednesday, because Gloria wrote them a letter. Gloria wrote a letter about me!
+JESSE: She says the board approved it on Wednesday, after Gloria wrote them a letter. Gloria wrote a letter about me!
 TESS: Jesse, that's incredible, so say yes! Say yes right now, before she changes her mind!
 JESSE: Yes! Gina, yes, of course I will! When do I start, and what do I need to bring?
 JESSE: January eleventh? Okay, that works for me. Thank you so much. I'll call you tomorrow, when I can feel my face again.
@@ -142,7 +142,7 @@ JESSE: That's probably the fastest resolution in history. Technically, I didn't 
 DIEGO: Does that still count? If you didn't even try, I mean, is it still a resolution?
 TESS: It definitely counts. Jesse jumped into the ocean in January, Diego, and that's trying.
 JESSE: Then next year, I'm going in all the way, right up to my neck.
-MARCUS: You said that with blue toes, and I'm writing it down, because it's legally binding.
+MARCUS: You said that with blue toes, and I'm writing it down. It's legally binding.
 
 ---
 
@@ -185,7 +185,7 @@ MARCUS: You said that with blue toes, and I'm writing it down, because it's lega
 타샤: 그거 작년에도 했던 말이잖아, 마커스. 바로 이 바에서 토씨 하나 안 틀리고.
 마커스: 작년엔 "해 볼게"라고 했지. 올해는 "할 거야"라고 하는 거야. 그건 달라. 문법이니까.
 테스: 이번엔 마커스 말이 맞아요. "해 볼게"는 소망이고, "할 거야"는 계획이에요.
-마커스: 고마워요, 테스. 봐, 간호사는 이런 걸 안다니까. 그리고 충전소가 12일에 와요. 시 작업반이 설치해 줘요. 그 뒤로는 월요일마다 쉴 거예요.
+마커스: 고마워요, 테스. 봐, 간호사는 이런 걸 안다니까. 그리고 충전소는 12일에 들어와요. 시 작업반이 설치해 줘요. 그 뒤로는 월요일마다 쉴 거예요.
 토미: 월요일, 잘 골랐다. 어차피 월요일은 최악이니까. 좋아, 제시, 네 차례다.
 제시: 좋아요, 그러니까 올해는… 드디어 진짜 어른이 될 거예요.
 타샤: 너무 막연하잖아, 제시. 토미, 구체적으로 말하라고 해요.
@@ -196,7 +196,7 @@ MARCUS: You said that with blue toes, and I'm writing it down, because it's lega
 테스: 방금 채소라고 했어? 제시, 그거 네가 나한테 한 말 중에 제일 로맨틱한 말일지도 몰라.
 제시: 진심이야. 감자 말고 초록색 채소로. 용기가 나면 샐러드까지.
 테스: 이제 제 차례예요? 좋아요, 올해는 더블 근무를 줄일 계획이에요. 한 달에 여섯 번 말고 두 번 정도로요.
-마커스: 한 달에 더블 근무 여섯 번? 그건 일이 아니에요, 테스. 형벌이지.
+마커스: 한 달에 더블 근무 여섯 번? 그건 일이 아니에요, 테스. 형벌이죠.
 테스: 응급실이 원래 그래요. 일손이 부족해요. 솔직히 어디나 다 부족하고요. 작년에 우리 병동 절반이 그만뒀는데 한 명도 안 채워 줬어요.
 토미: 타샤, 너 거기서 엄청 조용하다. 내가 보기엔 수상할 정도로 조용해.
 타샤: 좋아요, 발표할 게 있어요. 오늘 밤엔 말 안 하려고 했는데, 토미가 바에서 한 결심은 법적 구속력이 있다니까 말할게요.
@@ -207,7 +207,7 @@ MARCUS: You said that with blue toes, and I'm writing it down, because it's lega
 타샤: 여름부터요. 폭염 때 배달원들이 쓰러질 뻔하고 테스가 얼음 들고 뛰어왔을 때요. 테스를 보면서 생각했어요. "나도 저거 하고 싶다."
 테스: 그런 말 한 번도 안 했잖아. 몇 달 동안 한 번도. 거의 매일 보는데.
 타샤: 그러니까 지금 말하는 거야. 네가 날 움직였어. 그러니까 이상하게 만들지 마.
-테스: 벌써 이상해. 울 것 같으니까 이리 와서 안아 줘.
+테스: 벌써 이상해. 울 것 같단 말이야. 이리 와서 안아 줘.
 토미: 그러니까 날 버리고 병원으로 간다고? 우리가 같이 겪은 게 얼만데?
 타샤: 2년 뒤에요. 3년일 수도 있고. 그리고 주말엔 계속 일할 거예요. 누군가는 사장님을 커피 머신에서 떼어 놔야 하니까.
 토미: 내가 들어 본 사직 인사 중에 제일 아름답다. 꽤 많이 들어 봤는데도.
@@ -219,12 +219,12 @@ MARCUS: You said that with blue toes, and I'm writing it down, because it's lega
 에스포지토 부인: 왔어요, 안 늦었어요! 비스킷이 날 인질로 잡았어요. 내 코트 위에 앉아서 꿈쩍도 안 하더라고요.
 토미: 돌로레스, 딱 맞춰 오셨네요! 빨리요, 결심이 뭐예요? 2분 남았어요.
 에스포지토 부인: 올해는 이모티콘으로 문자 보내는 법을 배우고 싶어요. 요즘 에디가 매일 아침 노크하고 나서 엄지척을 보내는데, 나도 뭔가 답장을 보내고 싶어요.
-에디: 하트를 보내요, 돌로레스. 쉬워요. 왼쪽 아래에 있어요.
+에디: 하트를 보내, 돌로레스. 쉬워. 왼쪽 아래에 있어.
 에스포지토 부인: 하트요? 이 나이에? 이 건물 사람들이 수군댈 거예요.
 타샤: 사람들은 이미 수군대요, 부인. 그러니까 그냥 하트 보내세요.
 토미: 좋아요, 에디, 다음이에요. 올해 결심은 뭐예요?
 에디: 내 나이엔 결심을 안 해. 예약을 하지. 저녁 식사, 그것도 이른 시간으로.
-토미: 에이, 에디. 하나만 해 줘요, 날 봐서.
+토미: 에이, 에디. 하나만 해 줘요. 날 봐서요.
 에디: 좋아, 하나 있다. 여든다섯 되기 전에 레드훅이 자기 건물을 갖는 걸 볼 거야.
 토미: 와, 에디, 큰 거네요. 우리 걸 다 합친 것보다 커요.
 에디: 뭐, 난 큰 사람이니까. 적어도 속은.
@@ -241,7 +241,7 @@ MARCUS: You said that with blue toes, and I'm writing it down, because it's lega
 타샤: 새해 복 많이 받아요, 여러분! 이리 와요, 다 한 번씩 안아 줘야겠어요!
 제시: 새해 복 많이 받아요, 여러분! 2027년이에요. 우리 해냈어요! 진짜 해냈어요!
 에스포지토 부인: 새해 복 많이 받아요, 에디, 내 친구. 새해에 좋은 일만 있길 바라요.
-에디: 새해 복 많이 받아요, 돌로레스. 내일 8시에 노크 두 번 하러 갈게요. 공휴일이라도.
+에디: 새해 복 많이 받게, 돌로레스. 내일 8시에 노크 두 번 할게. 공휴일이라도.
 에스포지토 부인: 공휴일이라도요. 그리고 그다음에 하트를 보낼지도 몰라요. 용기가 나면요.
 토미: 자, 조용, 다들 조용히 해 줘요, 중요한 순간이에요! 에디, 불러 줘요. 매년처럼. 안젤라가 좋아하던 대로.
 에디: 토미, 내 목소리 엉망인 거 알잖아. 싸구려 샴페인 마신다고 나아지지도 않고.
@@ -250,7 +250,7 @@ MARCUS: You said that with blue toes, and I'm writing it down, because it's lega
 에스포지토 부인: 오랜 친구를 잊어야 하나, 그 옛날 그 시절을…
 타샤: 난 그다음 가사를 늘 몰라. 솔직히 아무도 몰라.
 제시: 엄밀히 말하면, 역사상 2절을 아는 사람은 아무도 없었어. 한 번 찾아봤거든.
-토미: 오랜 친구들을 위해, 그리고 안젤라, 페기, 지미를 위해. 그리고 내년에도 이 모퉁이에 서 있을 사람들을 위해.
+토미: 오랜 친구들을 위해. 안젤라, 페기, 지미를 위해. 그리고 내년에도 이 모퉁이에 서 있을 사람들을 위해.
 에디: 우린 서 있을 거야, 모두. 걱정 마, 벌써 예약해 뒀어.
 디에고: 엄마, 사람들 좀 봐요! 핫도그 옷 입은 아저씨도 있는데, 들어가요!
 마리솔: 얘야, 넌 무릎까지만 들어가는 거야. 딱 무릎까지만. 차에서 약속했잖아.
@@ -277,16 +277,16 @@ MARCUS: You said that with blue toes, and I'm writing it down, because it's lega
 디에고: 그런 규칙이 어딨어요! 엄마가 방금 지어낸 거잖아요!
 마리솔: 엄마 규칙이야, 얘야. 엄마 규칙은 진짜야.
 제시: 잠깐, 가방에서 휴대폰이 울려. 1월 1일에 누가 나한테 문자를 보내지?
-마커스: 아마 너희 엄마일걸. 네가 죽었나 확인하시는 거지. 그게 유일한 부탁이셨으니까.
+마커스: 아마 너희 엄마일걸. 네가 아직 살아 있나 확인하시는 거지. 그게 유일한 부탁이셨잖아.
 제시: 아니, 지나야. 이렇게 왔어. "새해 복 많이 받아요! 큰 소식 있어요. 몸 마르면 전화해요."
 테스: 잠깐, 몸 마르면? 네가 젖은 걸 어떻게 알아?
 제시: 지나는 다 알아. 지나니까. 좋아, 잠깐, 전화할게. 근데 손가락이 안 움직여. 테스, 버튼 좀 눌러 줄래?
 테스: 자, 스피커로 해 놨어. 얘기해.
 제시: 안녕하세요, 지나, 새해 복 많이 받으세요! 완전히 얼었는데 듣고 있어요. 그래서 큰 소식이 뭐예요?
-테스: 지나가 말하고 있어. 나도 들려. 제시, 잘 들어.
+테스: 쉿, 지나가 말하고 있잖아, 제시. 잠깐만 잘 들어 봐.
 제시: 잠깐, 뭐라고요? 오픈 블록이 저를 채용하고 싶다고요? 6개월 동안? 팬트리 문자 시스템을 확산하려고요? 팬트리 스무 곳에? 브루클린이랑 퀸스에?
 마커스: 제시, 진짜 직장이다, 진짜 월급 나오는!
-제시: 수요일에 이사회가 승인했대. 글로리아가 편지를 써 줘서. 글로리아가 나에 대해서 편지를 썼대!
+제시: 수요일에 이사회가 승인했대. 글로리아가 편지를 써 준 뒤에. 글로리아가 나에 대해서 편지를 썼대!
 테스: 제시, 대단하다, 그러니까 한다고 해! 마음 바뀌기 전에 지금 당장 한다고 해!
 제시: 할게요! 지나, 네, 당연히 할게요! 언제부터 시작해요? 뭘 챙겨 가야 해요?
 제시: 1월 11일이요? 좋아요, 괜찮아요. 정말 고마워요. 내일 다시 전화할게요. 얼굴에 감각이 돌아오면요.
@@ -295,4 +295,4 @@ MARCUS: You said that with blue toes, and I'm writing it down, because it's lega
 디에고: 그래도 쳐줘요? 노력도 안 했으면, 그러니까, 그래도 결심이에요?
 테스: 당연히 쳐주지. 제시는 1월에 바다에 뛰어들었잖아, 디에고. 그게 노력이야.
 제시: 그럼 내년엔 끝까지 들어갈 거야. 목까지 쭉.
-마커스: 파란 발가락으로 한 말이다. 적어 둘게. 법적 구속력이 있으니까.
+마커스: 파란 발가락으로 한 말이다. 적어 둘게. 법적 구속력이 있거든.
