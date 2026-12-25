@@ -96,9 +96,9 @@ JESSE: Let's get a coffee somewhere. I need to sit down and stop thinking for a 
 TOMMY: So, how was the open house? Tasha said it was a zoo.
 JESSE: There were forty-two people for one studio. A couple offered six months upfront, and a hundred extra every month.
 TOMMY: Bidding wars, for apartments. My father paid ninety dollars a month on Columbia Street, and he still complained about it.
-EDDIE: My first rent was a hundred and twelve dollars. That was in nineteen seventy-four, right upstairs.
+EDDIE: My first rent was two hundred and ten dollars. That was in nineteen seventy-four, right upstairs.
 TASHA: And now it's nine forty.
-EDDIE: And I'm still upset that I paid twenty-two more than his father.
+EDDIE: And I'm still upset that I paid more than double what his father paid.
 JESSE: And Gowanus said no because of the forty-times rule. I'm six thousand dollars short per year.
 TOMMY: Six thousand a year. That's five hundred a month, if you break it down.
 JESSE: Five hundred a month. Where am I supposed to find five hundred extra every month?
@@ -250,9 +250,9 @@ JESSE: Coming right up. With a lot of milk, right? The way you like it?
 토미: 그래, 오픈 하우스는 어땠어? 타샤 말로는 난장판이었다며.
 제시: 스튜디오 하나에 42명이 왔어요. 어떤 커플은 6개월 선불에, 매달 100달러씩 더 내겠대요.
 토미: 아파트 하나에 가격 경쟁이라. 우리 아버지는 컬럼비아 스트리트에서 월세 90달러 냈는데, 그것도 불평하셨어.
-에디: 내 첫 월세는 112달러였어. 1974년에, 바로 이 위층에서.
+에디: 내 첫 월세는 210달러였어. 1974년에, 바로 이 위층에서.
 타샤: 그리고 지금은 940달러죠.
-에디: 그리고 난 아직도 토미 아버지보다 22달러 더 낸 게 억울해.
+에디: 그리고 난 아직도 토미 아버지의 두 배 넘게 낸 게 억울해.
 제시: 그리고 고와너스는 40배 규칙 때문에 안 된대요. 1년에 6천 달러가 모자라요.
 토미: 1년에 6천. 나눠 보면 한 달에 500이네.
 제시: 한 달에 500. 매달 500달러를 더 어디서 구해요?
