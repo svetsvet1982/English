@@ -52,7 +52,7 @@ SAM: But your number is based on your loan, not on the value of the building. An
 WHITLOCK: Every buyer says the building is worth less, and every seller says it's worth more. That's not news.
 MS. BROOKS: Then let's talk about facts. The violation is still open, and HPD's emergency repair bill is twenty-two thousand dollars. It will be attached to the property.
 MS. HARGROVE: That bill is being contested.
-MS. BROOKS: Contested isn't the same as paid. Whoever buys the building inherits the lien, and that's true of any buyer.
+MS. BROOKS: Contested isn't the same as paid. Whoever buys the building inherits the lien. That makes it your problem too, Ms. Hargrove.
 WHITLOCK: Noted. Let's move on.
 WHITLOCK: Fine, I'll move. Three point four, with a fifty-thousand-dollar deposit, non-refundable and paid within ten days.
 MS. BROOKS: ...
@@ -80,7 +80,7 @@ WHITLOCK: ...Fine. Path B is suspended during the negotiation. Not withdrawn, bu
 MARISOL: As long as it's suspended in writing, I can live with that.
 MS. BROOKS: Second, the boiler credit of sixty thousand. Your company refused to replace that boiler, and your own property manager confirmed it on the record.
 MS. HARGROVE: The replacement cost was estimated at fifty-five to sixty-five, so we'll credit forty.
-SAM: Forty doesn't buy a boiler, Ms. Hargrove, it buys most of a boiler. And in January, in Red Hook, most of a boiler is not enough.
+SAM: Forty doesn't buy a boiler, Ms. Hargrove. It buys most of a boiler. And in January, in Red Hook, most of a boiler is not enough.
 MS. HARGROVE: Forty-five. That's our final position on the boiler.
 SAM: Can we take five?
 MS. BROOKS: Yes, let's take five.
@@ -96,7 +96,7 @@ SAM: If we take forty-five and meet them at three point three, that's a net of t
 MARISOL: Can we really go to three point three, Sam? Honestly?
 SAM: Honestly? Only if the city gives us the full eight hundred and we raise the eighty-seven thousand gap. Add the extra insurance and the higher price, and we need to find about two hundred and forty thousand.
 PRIYA: Two hundred and forty thousand? From where?
-MARISOL: From the fundraiser on Sunday, for the Super Bowl, and Tommy's already selling tickets. Then there are Gina's grant applications, and maybe the land trust can stretch a little.
+MARISOL: From the Super Bowl fundraiser on Sunday. Tommy's already selling tickets for it. Then there are Gina's grant applications, and maybe the land trust can stretch a little.
 NADIA: I can't promise any more than we have. But I can ask them one more time.
 MS. BROOKS: Here's my advice. Don't go to three point three today. Go to three point two eight, take the forty-five on the boiler, and get Tommy's lease in writing. Save the last twenty thousand for later, because you'll need it.
 MARISOL: So three point two eight, a forty-five credit, and Tommy. Okay, does everybody agree?
@@ -192,7 +192,7 @@ MARISOL: Mr. Whitlock, it'll be the best number five families and one bar have e
 나디아: 그게 제가 제일 좋아하는 거예요. 사람들 대부분은 침묵을 못 견뎌서 말을 시작하고, 바로 그때 뭔가를 내줘요.
 브룩스: 셋째, 따로 얘기할 게 있으면 그냥 "5분 쉴까요?"라고 하세요. 그다음 침착하게 나가는 거예요. 그 사람들 앞에서는 절대 다투지 않아요.
 마리솔: 그리고 결렬선이요? 아무도 잊지 않게 한 번만 더 소리 내서 말해 봐요.
-샘: 전체 330만이요. 그 위로는 스프레드시트가 전부 빨개요, 대출을 못 갚는다는 뜻이죠. 그럼 일어서는 거예요.
+샘: 전체 330만이요. 그 위로는 스프레드시트가 전부 빨개요, 대출을 못 갚는다는 뜻이죠. 그럼 자리를 뜨는 거예요.
 나디아: 그리고 랜드 트러스트 이사회가 땅값으로 최대 135만을 승인했어요. 어젯밤에 전화해서 확인했어요.
 브룩스: 그럼 조합은 건물값으로 195만까지, 합계 330만까지 갈 수 있네요. 그게 우리 상한이고, 그쪽은 절대 그 숫자를 몰라야 해요.
 프리야: 가격 말고 필수 조건은 뭐예요?
@@ -215,7 +215,7 @@ MARISOL: Mr. Whitlock, it'll be the best number five families and one bar have e
 휘틀록: 매수자는 다 건물값이 덜 나간다고 하고, 매도인은 다 더 나간다고 해요. 새로운 얘기가 아니죠.
 브룩스: 그럼 사실 얘기를 하죠. 위반은 아직 열려 있고, HPD 긴급 수리 청구서는 2만 2천 달러입니다. 그건 부동산에 걸리게 됩니다.
 하그로브 변호사: 그 청구서는 이의 제기 중입니다.
-브룩스: 이의 제기 중이라는 게 낸 거랑 같은 건 아니죠. 건물을 사는 사람이 유치권을 물려받고, 그건 어떤 매수자든 마찬가지예요.
+브룩스: 이의 제기 중이라는 게 낸 거랑 같은 건 아니죠. 건물을 사는 사람이 누구든 유치권을 물려받아요. 그러니 그쪽 문제이기도 하죠, 하그로브 씨.
 휘틀록: 알겠습니다. 넘어가죠.
 휘틀록: 좋아요, 움직이죠. 340만, 그리고 계약금 5만 달러. 환불 불가에 열흘 안에 납부.
 브룩스: …
@@ -243,7 +243,7 @@ MARISOL: Mr. Whitlock, it'll be the best number five families and one bar have e
 마리솔: 서면으로 보류한다면, 그 정도면 받아들일 수 있어요.
 브룩스: 둘째, 보일러 공제 6만입니다. 귀사는 그 보일러 교체를 거부했고, 귀사의 관리인이 공식적으로 그걸 확인했습니다.
 하그로브 변호사: 교체 비용은 5만 5천에서 6만 5천으로 추산됐으니, 4만을 공제하겠습니다.
-샘: 4만으론 보일러를 못 사요, 하그로브 씨, 보일러 대부분을 살 뿐이죠. 그리고 1월의 레드훅에서 보일러 대부분으론 부족해요.
+샘: 4만으론 보일러를 못 사요, 하그로브 씨. 보일러 대부분을 살 뿐이죠. 그리고 1월의 레드훅에서 보일러 대부분으론 부족해요.
 하그로브 변호사: 4만 5천. 그게 보일러에 대한 저희 최종 입장입니다.
 샘: 5분 쉴까요?
 브룩스: 네, 5분 쉬죠.
@@ -256,7 +256,7 @@ MARISOL: Mr. Whitlock, it'll be the best number five families and one bar have e
 마리솔: 정말 330까지 갈 수 있어요, 샘? 솔직히요?
 샘: 솔직히요? 시가 80만을 다 주고 8만 7천 부족분을 채워야만 가능해요. 거기에 추가 보험료랑 높아진 가격까지 더하면, 약 24만을 구해야 해요.
 프리야: 24만이요? 어디서요?
-마리솔: 일요일 슈퍼볼 모금 행사에서요, 토미가 벌써 표를 팔고 있어요. 그리고 지나의 보조금 신청이 있고, 어쩌면 랜드 트러스트가 조금 더 늘려 줄 수도 있고요.
+마리솔: 일요일 슈퍼볼 모금 행사에서요. 토미가 벌써 표를 팔고 있어요. 그리고 지나의 보조금 신청이 있고, 어쩌면 랜드 트러스트가 조금 더 늘려 줄 수도 있고요.
 나디아: 지금보다 더는 약속 못 해요. 하지만 한 번 더 부탁해 볼 수는 있어요.
 브룩스: 제 조언은 이거예요. 오늘 330까지 가지 마세요. 328로 가서, 보일러 4만 5천을 받고, 토미 계약을 서면으로 받으세요. 마지막 2만은 나중을 위해 아껴 두세요, 필요할 테니까요.
 마리솔: 그러니까 328, 공제 4만 5천, 그리고 토미. 좋아요, 다들 동의해요?
