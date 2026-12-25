@@ -18,34 +18,34 @@
 [Scene: Tuesday, 7:15 p.m. The Hook. Every seat is taken. Orange and blue jerseys.]
 
 TASHA: Tommy, the place is packed again tonight! It's opening night, Knicks and Boston!
-TOMMY: It's Knicks and Boston. The only thing better than that is Knicks and Boston in the playoffs.
+TOMMY: Knicks and Boston, baby. The only thing better than that is Knicks and Boston in the playoffs.
 JESSE: Wait, I thought you were a Mets guy.
 TOMMY: Baseball is my heart, and basketball is my blood pressure. And don't talk to me about the Mets, not this month.
 MARCUS: Too soon?
 TOMMY: That's way too soon. Ask me again in March, when there's still hope.
-FRANKIE: Tommy! Cousin! Look at this crowd, because it's like the old days in here!
+FRANKIE: Tommy! Cousin! Look at this crowd! It's like the old days in here!
 TOMMY: Frankie, hey, I didn't know you were coming tonight.
-FRANKIE: It's opening night, so where else would I be? Get me a beer and put it on my tab.
+FRANKIE: It's opening night. Where else would I be? Get me a beer and put it on my tab.
 TOMMY: You don't have a tab, Frankie.
 FRANKIE: Then start one. I'm good for it. Tonight I'm gonna be rich, so don't worry about it.
 TASHA: Rich? What happened to you? Did you win the lottery or something?
 FRANKIE: Better. Look at my phone. It's a five-leg parlay for five hundred bucks, and if it hits, I win eight grand.
 JESSE: What's a parlay? I've heard the word a hundred times, but I never asked.
-MARCUS: You bet on five things at the same time, and all five have to happen. If even one fails, you lose everything, even when the other four are perfect.
-FRANKIE: But if all five happen, I get eight thousand dollars! The Knicks win by six or more, and our point guard scores thirty. Their big man fouls out, there are over two-twenty total points, and somebody dunks in the first two minutes.
+MARCUS: You bet on five things at the same time, and all five have to happen. If even one fails, you lose everything, even if the other four hit.
+FRANKIE: But if all five happen, I get eight thousand dollars! The Knicks win by six or more, and our point guard scores thirty. Their big man fouls out, the total goes over two-twenty, and somebody dunks in the first two minutes.
 TASHA: A dunk in the first two minutes? You can actually bet on something like that?
 FRANKIE: You can bet on anything. The app has two hundred options for one game, and they change every minute.
 TOMMY: Five hundred dollars, Frankie. That's your whole car payment for the month.
-FRANKIE: Relax, cousin, because I've got a system. I studied the stats all week.
+FRANKIE: Relax, cousin, I've got a system. I studied the stats all week.
 TOMMY: You had a system last year too. Three thousand dollars ago.
 FRANKIE: Last year was just bad luck. This year is different, and I can feel it.
 TOMMY: That's exactly what I say about the Mets every year.
 FRANKIE: And one year, you'll be right. It's the same with me.
 MARCUS: Frankie, how many bets do you have tonight? Is it just the one?
-FRANKIE: There's the parlay, and a few small ones. They're live bets, so I make them during the game.
+FRANKIE: Just the parlay, and a few small ones. Those are live bets, so I make them during the game.
 TASHA: Live bets? You mean you bet during the game, on every single play?
 FRANKIE: That's the fun part. It feels like you're out there playing too.
-TOMMY: Okay, one beer, and that's it. And Frankie? Eat something, because you look pale. The wings are on me.
+TOMMY: Okay, one beer, and that's it. And Frankie? Eat something, 'cause you look pale. The wings are on me.
 FRANKIE: That's my cousin right there! The best cousin in Brooklyn, everybody!
 
 [Scene: 7:30 p.m. Tip-off. All eyes on the TVs.]
@@ -54,47 +54,47 @@ MARCUS: Tip-off! Here we go, everybody!
 JESSE: The Knicks have the ball. Pass, pass...
 FRANKIE: Dunk! Dunk! Dunk it! ...Ugh. It was a layup, not a dunk.
 TASHA: It's still two points, Frankie. Who cares how he scored them?
-FRANKIE: The app cares about how. There's one minute forty left, so there's still time. Come on, somebody dunk!
+FRANKIE: The app cares how. There's one minute forty left, so there's still time. Come on, somebody dunk!
 MARCUS: There! It's a fast break, and he's going up...
-FRANKIE: YES! Dunk! That was at one fifty-two, so that's leg one! Leg one!
+FRANKIE: YES! Dunk! That was one fifty-two into the game, so that's leg one! Leg one!
 TOMMY: Okay, okay, calm down. That's only one out of five, and the game just started.
 JESSE: Whoa, their big man is huge. He's like seven feet tall.
 MARCUS: He's seven-two, and he can shoot threes too. That's just not fair.
 TASHA: Ooh! Brick! He missed the three, and it hit the front of the rim.
 JESSE: Brick? You mean like a brick in a wall?
-TASHA: It means a really bad shot, because it sounds like a brick hitting metal. Clank.
-MARCUS: Our point guard is cooking tonight. Look at him, because he already has eight points.
+TASHA: It means a really ugly shot. It sounds like a brick hitting metal. Clank.
+MARCUS: Our point guard is cooking tonight. Look at him, he's already got eight points.
 JESSE: Cooking? What does that mean?
-MARCUS: It means he's playing really well. He's hot, and he's on fire. He's cooking.
+MARCUS: It means he's playing really well. He's hot, he's on fire, he's cooking.
 FRANKIE: Keep cooking, baby! I need thirty points from you tonight!
 TOMMY: Foul! That's a foul on their big man, and it's already his second one.
 FRANKIE: Two fouls in the first quarter! If he gets six, he's out! Foul out, big man! Foul out!
-TASHA: Frankie, you're cheering for a guy to get fouls, and that's really weird.
+TASHA: Frankie, you're cheering for a guy to pick up fouls. That's really weird.
 FRANKIE: That's leg three of my parlay. I'm not cheering for a team, I'm cheering for my money.
 MARCUS: It's halftime, and the Knicks are up by four, fifty-eight to fifty-four.
 JESSE: Our point guard has seventeen, so he's more than halfway to thirty.
-FRANKIE: On pace! On pace! Tommy, get me another beer, because I'm putting fifty on the next quarter.
+FRANKIE: On pace! On pace! Tommy, get me another beer. I'm putting fifty on the next quarter.
 TOMMY: Another fifty? Frankie...
 FRANKIE: It's live betting, which means it's smart betting. The odds are really good right now.
 TASHA: The odds are always good. That's how they get you.
 MARCUS: It's the third quarter, everybody. Let's go!
 JESSE: And-one! He scored, and he got fouled at the same time!
-MARCUS: That's clutch, because it's a big play right when they needed it.
+MARCUS: That's clutch. That's a big play right when they needed it.
 TOMMY: That's the big man's fourth foul! Four fouls!
 FRANKIE: Two more! Just two more! I love this game!
 TASHA: Oh no, look at our point guard. He's holding his ankle.
 JESSE: Is he hurt? He's limping pretty badly, and he looks angry.
 MARCUS: He's going to the bench, and the trainer's looking at it now.
 FRANKIE: No. No, no, no. He has twenty-three, so he only needs seven more. Get back in there!
-TOMMY: Frankie, the guy's hurt. Relax, because it's just a game.
+TOMMY: Frankie, the guy's hurt. Relax, it's just a game.
 FRANKIE: I can't relax right now! This is eight thousand dollars we're talking about!
 MARCUS: He's not coming back tonight, I can tell. They're taking him to the locker room.
-FRANKIE: That's it, that's the parlay. He stopped at twenty-three points, so it's dead.
+FRANKIE: That's it. The parlay's dead. He stopped at twenty-three points, and that's that.
 TASHA: I'm really sorry, Frankie. That's really bad luck.
-FRANKIE: Whatever. I'll win it back with a live bet in the fourth quarter. I'm putting a hundred on the Celtics, because they're coming back.
+FRANKIE: Whatever. I'll win it back with a live bet in the fourth quarter. I'm putting a hundred on the Celtics. They're coming back.
 TOMMY: You're betting against the Knicks? In my bar, on opening night?
 FRANKIE: I'm betting on math. Not on love.
-MARCUS: It's the fourth quarter, and it's a tie game, ninety-eight all.
+MARCUS: It's late in the fourth quarter, and it's a tie game, ninety-eight all.
 JESSE: There are thirty seconds left, and it's the Knicks' ball!
 TASHA: Come on, come on... shoot it!
 MARCUS: Three! For the lead! It's good! It's good!
@@ -111,12 +111,12 @@ JESSE: Frankie? Are you okay? You look like somebody just died.
 FRANKIE: Tommy, can I talk to you alone for a minute?
 TOMMY: Sure, let's go in the back. What's going on with you?
 FRANKIE: I lost everything tonight. The parlay, the live bets, all of it.
-TOMMY: How much did you lose, Frankie? I mean the total.
+TOMMY: How much did you lose, Frankie? I mean in total.
 FRANKIE: Eight hundred tonight. And... I lost some last week, too.
 TOMMY: And how much did you lose last week?
 FRANKIE: Twelve hundred, maybe fifteen. Honestly, I'm not even sure.
 TOMMY: You're not even sure? Frankie, that's two thousand dollars in one week.
-FRANKIE: I know, I know. Listen, I need three hundred just until Friday, because my rent is due. I'll pay you back.
+FRANKIE: I know, I know. Listen, I just need three hundred until Friday. My rent is due. I'll pay you back.
 TOMMY: Frankie...
 FRANKIE: I'll pay you back on Friday! I promise you, Tommy.
 TOMMY: Frankie, look at me. I'm not giving you three hundred dollars.
@@ -171,7 +171,7 @@ FRANKIE: ...Okay. I'm deleting it. Done. Tommy, thank you. Just don't tell my mo
 ## 한글 해석
 
 타샤: 토미, 오늘 밤도 가게 꽉 찼어! 개막전이잖아, 닉스 대 보스턴!
-토미: 닉스 대 보스턴이지. 그보다 나은 건 플레이오프에서 하는 닉스 대 보스턴뿐이야.
+토미: 닉스 대 보스턴이지, 암. 그보다 나은 건 플레이오프에서 하는 닉스 대 보스턴뿐이야.
 제시: 잠깐, 메츠 팬인 줄 알았는데요.
 토미: 야구는 내 심장이고, 농구는 내 혈압이야. 그리고 메츠 얘긴 꺼내지도 마. 이번 달엔 안 돼.
 마커스: 아직 이른가요?
@@ -189,13 +189,13 @@ FRANKIE: ...Okay. I'm deleting it. Done. Tommy, thank you. Just don't tell my mo
 타샤: 처음 2분 안에 덩크? 그런 거에도 걸 수 있어?
 프랭키: 뭐든 걸 수 있어. 앱에 한 경기 선택지가 200개고, 매분 바뀌어.
 토미: 500달러야, 프랭키. 네 한 달 자동차 할부금 전부잖아.
-프랭키: 진정해, 사촌. 나한테 방법이 있으니까. 일주일 내내 통계 공부했어.
+프랭키: 진정해, 사촌. 나한테 방법이 있어. 일주일 내내 통계 공부했어.
 토미: 작년에도 방법 있었잖아. 3천 달러 전에.
 프랭키: 작년엔 그냥 운이 나빴어. 올해는 달라. 느낌이 와.
 토미: 내가 매년 메츠 두고 하는 말이랑 똑같네.
 프랭키: 그리고 언젠가 한 해는 형 말이 맞을 거야. 나도 마찬가지고.
 마커스: 프랭키, 오늘 베팅 몇 개 했어요? 그거 하나예요?
-프랭키: 묶음 베팅 하나랑 작은 거 몇 개. 실시간 베팅이라 경기 중에 걸어.
+프랭키: 묶음 베팅 하나랑 작은 거 몇 개. 작은 건 실시간 베팅이라 경기 중에 걸어.
 타샤: 실시간 베팅? 경기 중에, 플레이 하나하나마다 건다고?
 프랭키: 그게 재밌는 부분이야. 나도 저기서 같이 뛰는 기분이거든.
 토미: 좋아, 맥주 한 잔, 그게 끝이야. 그리고 프랭키? 뭐 좀 먹어. 얼굴이 창백해. 윙은 내가 살게.
@@ -206,20 +206,20 @@ FRANKIE: ...Okay. I'm deleting it. Done. Tommy, thank you. Just don't tell my mo
 타샤: 그래도 2점이잖아, 프랭키. 어떻게 넣었는지 누가 신경 써?
 프랭키: 앱이 신경 써. 1분 40초 남았으니까 아직 시간 있어. 제발, 누가 덩크 좀 해!
 마커스: 저기! 속공이에요, 올라간다…
-프랭키: 그래! 덩크! 1분 52초였으니까 첫 번째 맞았어! 첫 번째!
+프랭키: 그래! 덩크! 경기 시작 1분 52초였으니까 첫 번째 맞았어! 첫 번째!
 토미: 알았어, 알았어, 진정해. 다섯 개 중에 겨우 하나야. 경기는 이제 막 시작했고.
 제시: 우와, 저쪽 센터 엄청 커요. 2미터 10쯤 되겠는데요.
 마커스: 2미터 18이에요. 근데 3점 슛도 쏴요. 그건 반칙이죠.
 타샤: 오! 벽돌! 3점 놓쳤어. 림 앞쪽에 맞았네.
 제시: 벽돌이요? 벽에 있는 벽돌 같은 거요?
-타샤: 진짜 형편없는 슛이란 뜻이야. 벽돌이 쇠에 부딪히는 소리가 나거든. 깡.
+타샤: 진짜 못생긴 슛이란 뜻이야. 벽돌이 쇠에 부딪히는 소리가 나거든. 깡.
 마커스: 우리 포인트 가드 오늘 물올랐네요. 저것 좀 봐요, 벌써 8점이에요.
 제시: 물올랐다고요? 무슨 뜻이에요?
 마커스: 정말 잘하고 있다는 뜻이에요. 감이 좋고, 불붙었어요. 물올랐다고요.
-프랭키: 계속 물올라라, 자기야! 오늘 밤 30점 필요해!
+프랭키: 그래, 계속 물올라라! 오늘 밤 30점 필요해!
 토미: 반칙! 저쪽 센터 반칙이야. 벌써 두 번째네.
 프랭키: 1쿼터에 반칙 두 개! 여섯 개면 퇴장이야! 퇴장당해라, 덩치! 퇴장!
-타샤: 프랭키, 선수가 반칙하길 응원하고 있잖아. 진짜 이상해.
+타샤: 프랭키, 선수가 반칙 쌓기를 응원하고 있잖아. 진짜 이상해.
 프랭키: 그게 내 묶음 베팅 세 번째야. 난 팀을 응원하는 게 아니라 내 돈을 응원하는 거야.
 마커스: 하프타임이에요. 닉스가 4점 앞서요, 58 대 54.
 제시: 우리 포인트 가드 17점이에요. 30점까지 절반 넘었네요.
@@ -229,7 +229,7 @@ FRANKIE: ...Okay. I'm deleting it. Done. Tommy, thank you. Just don't tell my mo
 타샤: 배당은 늘 좋지. 그렇게 사람을 낚는 거야.
 마커스: 3쿼터예요, 여러분. 가자!
 제시: 앤드원! 넣으면서 반칙까지 얻었어요!
-마커스: 클러치네요. 딱 필요할 때 나온 큰 플레이니까요.
+마커스: 클러치네요. 딱 필요할 때 나온 큰 플레이예요.
 토미: 센터 반칙 네 번째야! 네 개!
 프랭키: 두 개 더! 딱 두 개 더! 이 경기 최고야!
 타샤: 어떡해, 우리 포인트 가드 좀 봐. 발목을 잡고 있어.
@@ -239,12 +239,12 @@ FRANKIE: ...Okay. I'm deleting it. Done. Tommy, thank you. Just don't tell my mo
 토미: 프랭키, 선수가 다쳤잖아. 진정해. 그냥 경기야.
 프랭키: 지금 진정이 안 돼! 8천 달러가 걸린 거라고!
 마커스: 오늘은 안 돌아오겠네요, 보면 알아요. 라커룸으로 데려가요.
-프랭키: 끝이야, 묶음 베팅 끝났어. 23점에서 멈췄으니까 날아갔어.
+프랭키: 끝이야. 묶음 베팅 날아갔어. 23점에서 멈췄으니, 그걸로 끝이지.
 타샤: 정말 안됐다, 프랭키. 진짜 운이 나빴네.
 프랭키: 상관없어. 4쿼터에 실시간 베팅으로 만회할 거야. 셀틱스에 100 건다. 따라잡고 있거든.
-토미: 닉스 반대편에 건다고? 내 바에서, 개막전 날에?
+토미: 닉스가 지는 데 건다고? 내 바에서, 개막전 날에?
 프랭키: 난 수학에 거는 거야. 사랑이 아니라.
-마커스: 4쿼터예요. 동점이에요, 98 대 98.
+마커스: 4쿼터 막판이에요. 동점이에요, 98 대 98.
 제시: 30초 남았어요. 닉스 공격이에요!
 타샤: 제발, 제발… 쏴!
 마커스: 3점! 역전! 들어갔어요! 들어갔어요!
@@ -254,7 +254,7 @@ FRANKIE: ...Okay. I'm deleting it. Done. Tommy, thank you. Just don't tell my mo
 토미: 됐어! 보스턴을 이겼어! 보스턴을 이겼다고!
 마커스: 대단한 경기, 대단한 마무리네요. 저 슛은 몇 년 동안 기억할 거예요.
 프랭키: 그래. 좋은 경기였어.
-제시: 프랭키? 괜찮아요? 누가 방금 죽은 사람 같은 얼굴인데요.
+제시: 프랭키? 괜찮아요? 누가 방금 죽기라도 한 것 같은 얼굴인데요.
 프랭키: 토미, 잠깐 단둘이 얘기할 수 있어?
 토미: 그래, 뒤로 가자. 무슨 일이야?
 프랭키: 오늘 다 잃었어. 묶음 베팅, 실시간 베팅, 전부 다.
@@ -263,7 +263,7 @@ FRANKIE: ...Okay. I'm deleting it. Done. Tommy, thank you. Just don't tell my mo
 토미: 그럼 지난주엔 얼마나 잃었는데?
 프랭키: 1,200. 1,500일 수도 있고. 솔직히 잘 모르겠어.
 토미: 잘 모르겠다고? 프랭키, 일주일에 2천 달러야.
-프랭키: 알아, 알아. 들어 봐. 금요일까지만 300 필요해. 월세 낼 날이거든. 갚을게.
+프랭키: 알아, 알아. 들어 봐. 금요일까지만 300 있으면 돼. 월세 낼 날이거든. 갚을게.
 토미: 프랭키…
 프랭키: 갚을게! 금요일에! 약속해, 형.
 토미: 프랭키, 나 봐. 300달러 안 줄 거야.
