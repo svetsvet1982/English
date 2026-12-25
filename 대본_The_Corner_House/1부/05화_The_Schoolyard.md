@@ -38,7 +38,7 @@ KEISHA: The glass one? With the garden on the roof?
 DAVID: Yep, that's the one.
 MARISOL: Nice. That building went up really fast. It took about a year.
 DAVID: So, can I ask you something? Is there a lot of homework at this school?
-KEISHA: There's homework every night, math and reading. It's thirty minutes, they say.
+KEISHA: There's homework every night, math and reading. It's supposed to take thirty minutes.
 MARISOL: Thirty minutes for Malik, maybe. It's two hours for Diego.
 KEISHA: Ha! That's because Diego argues for an hour and a half first.
 MARISOL: Exactly. He argues like a lawyer about every single problem.
@@ -58,7 +58,7 @@ DAVID: That's a relief, honestly. I can't bake at all. I burn toast.
 KEISHA: There's also a field trip in May. They're going to the Museum of Natural History.
 DAVID: That sounds fun. Do we need to pay for it?
 MARISOL: It's ten dollars, I think. And you have to sign a permission slip.
-KEISHA: The slip is due next Wednesday. Don't forget it, or they can't go.
+KEISHA: The slip is due next Wednesday. Don't forget it, or Theo can't go.
 DAVID: Okay. Permission slip, Wednesday, ten dollars. Got it.
 MARISOL: And the parent-teacher conference is in two weeks. It's on a Thursday afternoon.
 DAVID: Wow. Is it always this busy around here?
@@ -71,7 +71,7 @@ KEISHA: Sure, give me your number. But be careful, because there are a lot of me
 MARISOL: There are about a hundred a day. They're mostly about lost jackets.
 DAVID: Thanks. Oh, one more question. Theo told me about a phone rule. Is it real?
 KEISHA: The phone ban? Oh, it's very real.
-DAVID: Theo says he can't use his phone at all. Not for the whole day.
+DAVID: Theo says he can't use his phone at all. Not even at lunch.
 MARISOL: That's right. It's a state law now. It started last September.
 DAVID: Wait, the whole state? Not just this school?
 MARISOL: The whole state. No phones from the first bell to the last bell.
@@ -181,7 +181,7 @@ DIEGO: Marcus always says yes. He's the best guy on the block.
 마리솔: 아니, 월요일엔 재택이야. 그래서 하교 픽업을 할 수 있어.
 키샤: 좋겠다. 난 4시에 병원 다시 가야 돼.
 마리솔: 또 야간 근무야? 지난주에도 세 번 했잖아.
-키샤: 이번 주 매일 밤이야. 말릭 할머니가 아이 봐 주시는 걸 도와주셔.
+키샤: 이번 주 매일 밤이야. 말릭 할머니가 애 보는 걸 도와주셔.
 데이비드: 실례합니다. 귀찮게 해서 죄송해요. 여기가 4학년 하교하는 데인가요?
 키샤: 네, 이 문이에요. 애들은 2시 50분에 나와요.
 데이비드: 좋네요, 감사합니다. 전 데이비드예요. 아들 테오가 여기 전학 왔어요. 박 선생님 반이에요.
@@ -190,11 +190,11 @@ DIEGO: Marcus always says yes. He's the best guy on the block.
 데이비드: 감사합니다. 맨해튼에서 막 이사 와서 저희한텐 다 처음이에요.
 키샤: 아, 그래요? 지금 어디 사세요?
 데이비드: 물가에 새로 지은 건물이요. 옛날 창고 바로 옆이에요.
-키샤: 그 유리 건물? 옥상에 정원 있는?
+키샤: 그 유리 건물이요? 옥상에 정원 있는 데요?
 데이비드: 네, 거기 맞아요.
 마리솔: 좋네요. 그 건물 진짜 빨리 올라갔죠. 1년 정도 걸렸나.
 데이비드: 그런데 하나 여쭤봐도 될까요? 이 학교는 숙제가 많아요?
-키샤: 매일 밤 숙제가 있어요. 수학이랑 읽기요. 30분이라고는 하죠.
+키샤: 매일 밤 숙제가 있어요. 수학이랑 읽기요. 30분이면 된다고는 하죠.
 마리솔: 말릭은 30분일 수도 있죠. 디에고는 두 시간이에요.
 키샤: 하! 디에고는 먼저 한 시간 반 동안 따지니까 그렇지.
 마리솔: 바로 그거야. 문제 하나하나마다 변호사처럼 따진다니까.
@@ -214,7 +214,7 @@ DIEGO: Marcus always says yes. He's the best guy on the block.
 키샤: 5월엔 현장 학습도 있어요. 자연사 박물관에 가요.
 데이비드: 재밌겠네요. 돈 내야 해요?
 마리솔: 10달러였던 것 같아요. 그리고 동의서에 사인해야 해요.
-키샤: 동의서는 다음 주 수요일까지예요. 잊으면 애들이 못 가요.
+키샤: 동의서는 다음 주 수요일까지예요. 잊으면 테오는 못 가요.
 데이비드: 네. 동의서, 수요일, 10달러. 알겠습니다.
 마리솔: 그리고 학부모 상담이 2주 뒤에 있어요. 목요일 오후예요.
 데이비드: 와. 여기는 늘 이렇게 바빠요?
@@ -227,7 +227,7 @@ DIEGO: Marcus always says yes. He's the best guy on the block.
 마리솔: 하루에 백 개쯤 와요. 거의 다 잃어버린 재킷 얘기예요.
 데이비드: 감사해요. 아, 하나만 더요. 테오가 휴대폰 규칙 얘기를 하던데. 진짜예요?
 키샤: 휴대폰 금지요? 아, 완전 진짜예요.
-데이비드: 테오가 그러는데 휴대폰을 아예 못 쓴대요. 하루 종일요.
+데이비드: 테오가 그러는데 휴대폰을 아예 못 쓴대요. 점심시간에도요.
 마리솔: 맞아요. 이제 주법이에요. 작년 9월에 시작됐어요.
 데이비드: 잠깐, 주 전체요? 이 학교만이 아니고요?
 마리솔: 주 전체요. 첫 종부터 마지막 종까지 휴대폰 금지예요.
@@ -246,7 +246,7 @@ DIEGO: Marcus always says yes. He's the best guy on the block.
 데이비드: 그럼 디에고는 휴대폰 있어요?
 마리솔: 아뇨, 아직요. 겨우 열 살이에요. 근데 매일같이 사 달라고 해요.
 키샤: 말릭은 제 옛날 폰을 써요. 문자만 되고 인터넷은 안 돼요.
-데이비드: 테오는 벌써 아이폰이 있어요. 실수였나 봐요.
+데이비드: 테오는 벌써 아이폰이 있어요. 실수였나 싶네요.
 마리솔: 집집마다 각자 선택하는 거죠. 정답은 없어요.
 키샤: 아, 봐요. 문 열린다. 애들 나와요.
 디에고: 엄마! 엄마! 있잖아! 말릭이 토요일에 축구 온대!
@@ -290,6 +290,6 @@ DIEGO: Marcus always says yes. He's the best guy on the block.
 키샤: 전 20분은 있을 수 있어요. 그다음엔 출근해야 돼요.
 마리솔: 좋아요. 돌아가면서 애들 보죠.
 디에고: 엄마, 토요일에 말릭도 마커스 가게 같이 가도 돼? 자전거 고치는 거 도우러?
-마리솔: 키샤가 된다고 하면. 그리고 이번 주 숙제 다 해야만 돼.
+마리솔: 키샤가 된다고 하면. 그리고 이번 주 숙제를 다 끝내야만 해.
 키샤: 난 괜찮아. 근데 마커스가 된다고 해야 돼.
-디에고: 마커스는 늘 된다고 해요. 이 동네 최고예요.
+디에고: 마커스는 늘 된다고 해요. 이 블록 최고의 아저씨예요.
