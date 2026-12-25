@@ -30,7 +30,7 @@ EDDIE: Exactly like that. And when the ball went up, every kid in Brooklyn ran. 
 DIEGO: Does the lake still freeze like that, or not anymore?
 EDDIE: Almost never, and not like that, because the winters are warmer now. Kids today skate on a rink, with a machine that makes the ice for them.
 DIEGO: Honestly, that's kind of sad when you think about it.
-EDDIE: It is. Hey, what did your mother say to me this morning, at the door, when she handed you over?
+EDDIE: It is. Hey, what did your mother tell you this morning, at the door, when she handed you over?
 DIEGO: She said, "Eddie is not allowed to do anything stupid." She said it twice, actually.
 EDDIE: Your mother is a very wise woman. I promise, nothing stupid, only a little stupid, and only if it's absolutely necessary.
 DIEGO: Eddie, the middle school letters come in the spring. Do you think I'll actually get into the robot school?
@@ -40,7 +40,7 @@ EDDIE: Everything's an algorithm these days. In my day, it was a nun with a list
 DIEGO: Was the nun nice, at least?
 EDDIE: Sister Agnes? She was terrifying, but she was fair, which is more than you can say for most people. A lot like Dolores, actually.
 DIEGO: Ha! Please don't ever tell her that, or she'll be mad for a week.
-EDDIE: Anyway, the rink is good too, and you'll see. Okay, this is our stop next, so help me up, slowly. My knees are older than this train.
+EDDIE: Anyway, the rink is good too. You'll see. Okay, our stop is next, so help me up, slowly. My knees are older than this train.
 
 [Scene: 11:00 a.m. The rink at Lakeside. Music plays from speakers. Families, couples, a teenager doing spins. Diego, in rented skates, grips the wall. Eddie stands on the other side of the wall, leaning on his cane.]
 
@@ -51,9 +51,9 @@ EDDIE: Bend them more, like you're sitting on a small chair. An invisible chair,
 DIEGO: A mouse chair. Okay, I can do that. Like this?
 EDDIE: Better. Now lean forward, just a little, so that your nose is over your toes and not behind your heels.
 DIEGO: But if I lean forward, I'm going to fall forward!
-EDDIE: If you lean back, you'll fall back, and falling back hurts a lot more. Trust me on this one, because I have the X-rays to prove it.
+EDDIE: If you lean back, you'll fall back, and falling back hurts a lot more. Trust me on this one. I have the X-rays to prove it.
 DIEGO: Okay, nose over toes, nose over toes. Eddie, I'm wobbling!
-EDDIE: Wobbling is fine, because wobbling means you're learning. Now push, not with your toe but with the side of the blade, like a duck. Push and glide.
+EDDIE: Wobbling is fine. Wobbling means you're learning. Now push, not with your toe but with the side of the blade, like a duck. Push and glide.
 DIEGO: Push... and glide! I moved! Eddie, look, I actually moved two feet!
 EDDIE: Two feet! That's how everybody starts. First it's two feet, then it's ten, and before you know it, it's the whole rink.
 DIEGO: Whoa, whoa, whoa! I'm falling, I'm falling!
@@ -94,8 +94,8 @@ EDDIE: Your mom is a wise woman. Tell her an old man agrees with her completely.
 
 [Scene: 12:30 p.m. The rink. The music changes to something slow. Eddie stands at the rink gate with a skate aid, a metal frame on blades. A rink worker has fitted him with skates. Diego and Aisha wait on the ice.]
 
-DIEGO: Eddie, are you sure about this? Dr. Levine said no shoveling, although she didn't say anything about skating.
-EDDIE: Exactly, she didn't say anything, so technically it's legal. One lap, very slow, with this walker on blades, and with you two right next to me.
+DIEGO: Eddie, are you sure about this? Dr. Levine said no shoveling, but he didn't say anything about skating.
+EDDIE: Exactly. He didn't say anything, so technically it's legal. One lap, very slow, with this walker on blades, and with you two right next to me.
 AISHA: I'll stay on your left, and Diego, you take his right side. If he wobbles, we hold on to him.
 EDDIE: I won't wobble, I'll glide, just like nineteen fifty-two. Only slower, like nineteen fifty-two in slow motion.
 DIEGO: Okay, are you ready? We go on three. One, two, three, push.
@@ -110,7 +110,7 @@ DIEGO: Why this part, though?
 EDDIE: Because the sun is on the ice, and a boy is holding my arm. Because I'm eighty-three years old, and I'm skating. That's a good part to remember.
 AISHA: Hey, look, my mom is waving from the snack bar! Mom! This is Eddie, and he met his wife on the lake!
 EDDIE: She doesn't need to know everything about me, Aisha.
-AISHA: Too late, because she's already crying. She cries at everything, even commercials.
+AISHA: Too late. She's already crying. She cries at everything, even commercials.
 DIEGO: Almost there, ten more feet. Five. Three. We made it! We did the whole lap!
 EDDIE: The whole lap, fifty years after my last one. Not bad. Not bad at all.
 AISHA: That was so cool! Can I post a video of it? Only with your permission, of course.
@@ -195,7 +195,7 @@ EDDIE: That's a deal. Now help me up, kid. My knee says we're done, and my legs 
 디에고: 호수가 아직도 그렇게 얼어요, 아니면 이젠 안 얼어요?
 에디: 거의 안 얼어. 그때처럼은 절대. 요즘 겨울은 더 따뜻하거든. 요즘 애들은 링크에서 타. 얼음을 대신 만들어 주는 기계가 있는 데서.
 디에고: 솔직히 생각해 보면 좀 슬프네요.
-에디: 그렇지. 참, 오늘 아침에 엄마가 문 앞에서 너 맡기면서 나한테 뭐라고 하셨지?
+에디: 그렇지. 참, 오늘 아침에 너희 엄마가 문 앞에서 너 맡기면서 너한테 뭐라고 하셨지?
 디에고: "에디는 바보 같은 짓 하면 안 돼"라고 했어요. 사실 두 번 말했어요.
 에디: 너희 엄마 참 현명하시다. 약속할게. 바보 같은 짓은 안 해. 아주 조금만, 그것도 꼭 필요할 때만.
 디에고: 에디, 중학교 결과 편지가 봄에 와요. 제가 정말 로봇 학교 붙을 것 같아요?
@@ -204,8 +204,8 @@ EDDIE: That's a deal. Now help me up, kid. My knee says we're done, and my legs 
 에디: 요즘은 다 알고리즘이지. 내 때는 명단 든 수녀님이었어. 그분이 네 얼굴을 맘에 안 들어 하면, 행운을 빌어야지.
 디에고: 그 수녀님 착하긴 했어요?
 에디: 아그네스 수녀님? 무시무시했지만 공정했어. 대부분의 사람들보다 낫지. 사실 돌로레스랑 많이 닮았어.
-디에고: 하하! 할머니한텐 절대 말하지 마요. 일주일 내내 화내실 거예요.
-에디: 아무튼 링크도 좋아. 보면 알 거야. 자, 다음 역이 우리 역이니까 일으켜 줘, 천천히. 내 무릎은 이 열차보다 늙었어.
+디에고: 하하! 에스포지토 할머니한텐 절대 말하지 마요. 일주일 내내 화내실 거예요.
+에디: 아무튼 링크도 좋아. 보면 알 거야. 자, 다음이 우리 역이니까 일으켜 줘, 천천히. 내 무릎은 이 열차보다 늙었어.
 디에고: 에디! 못 하겠어요! 발목이 접혀요, 삶은 스파게티처럼요!
 에디: 그건 정상이니까 겁먹지 마. 처음엔 다들 발목이 접혀. 자, 잘 들어. 무릎을 굽혀.
 디에고: 벌써 굽혔어요, 진짜로요!
@@ -225,7 +225,7 @@ EDDIE: That's a deal. Now help me up, kid. My knee says we're done, and my legs 
 아이샤: 저기, 도와줄까? 잠깐, 너 알아! 10월에 우리 학교 왔었잖아. 로봇 좋아하는 애!
 디에고: 아이샤! 안내해 준 누나! 여기까지 웬일이야?
 아이샤: 토요일마다 여기서 타. 우리 엄마가 매점에서 일하거든. 자, 내 손 잡아. 일으켜 줄게.
-디에고: 고마워. 이분은 에디야. 내… 우리 이웃이고, 내 코치이기도 해. 근데 스케이트는 못 타셔, 무릎 때문에.
+디에고: 고마워. 이분은 에디 할아버지야. 내… 우리 이웃이고, 내 코치이기도 해. 근데 스케이트는 못 타셔, 무릎 때문에.
 에디: 만나서 반갑다, 아이샤. 정말 잘 타는구나. 여기서 네 스핀 봤어.
 아이샤: 고맙습니다! 그거 배우는 데 2년 걸렸어요, 엄청 넘어지면서요. 젊으셨을 때 스케이트 타셨어요?
 에디: 탔지, 호수에서. 바로 저기, 저 나무들 뒤에서.
@@ -240,20 +240,20 @@ EDDIE: That's a deal. Now help me up, kid. My knee says we're done, and my legs 
 에디: 그러다 첫 번째 사람이 나갔고, 얼음이 노래했어. 넌 못 들어 봤겠지만, 얼음이 아주 두껍고 아주 차가우면 소리를 내. 발밑 저 멀리서 우는 고래처럼.
 디에고: 얼음이 노래했다고요? 진짜 음악처럼요?
 에디: 어딘가 깊은 데서 나오는 음악처럼. 아버지가 내 손을 잡았고, 우린 한가운데까지 탔어. 입김이 작은 구름처럼 공중에 걸려 있었고, 난 생각했지. "이게 내 인생 최고의 순간이야."
-아이샤: 그래서 그랬어요?
+아이샤: 그래서 정말 최고였어요?
 에디: 그랬지. 1970년까지는.
 디에고: 왜요? 1970년에 무슨 일이 있었어요?
 에디: 2월에 호수가 또 얼었어. 난 스물여섯이었고, 전쟁에서 돌아와서 잠도 못 자고 행복하지도 않았어. 지미 도일이 그랬지. "에디, 스케이트 타러 가서 머리 좀 식혀."
 에디: 그래서 갔지, 혼자. 그런데 호수 한가운데 빨간 코트 입은 여자애가 있었어. 뒤로, 빠르게, 내내 웃으면서 타고 있었어.
 디에고: 그게 페기 할머니였어요?
-에디: 그게 페기였어. 뒤로 타다가 나한테 그대로 부딪혔어, 쾅. 그리고 둘 다 얼음 위에 넘어졌지. 날 보더니 그러더라. "당신이 내 길을 막았잖아요."
+에디: 그게 페기였어. 뒤로 타다가 나한테 그대로 부딪혔어, 쾅. 그리고 둘 다 얼음 위에 넘어졌지. 날 보더니 그러더라. "그쪽이 내 길을 막았잖아요."
 아이샤: 하하! 잠깐, 아저씨 탓을 했어요?
-에디: 내 탓을 했지. 그리고 50년 동안 계속 내 탓을 했어. 결혼기념일마다 그랬지. "에디, 당신이 내 길을 막았잖아."
+에디: 내 탓을 했지. 그리고 50년 동안 계속 내 탓을 했어. 결혼기념일마다 그랬지. "에디, 그때 자기가 내 길을 막았잖아."
 디에고: 솔직히 제가 들어 본 이야기 중에 제일 좋아요.
 에디: 사실 내가 가진 유일한 이야기야. 다른 건 다 그다음에 왔으니까. 마이클, 이 동네, 3A에서의 52년. 전부 다 뒤로 타던 여자애 하나로 시작했지.
 아이샤: 우리 엄마가 늘 그러는데요, 제일 좋은 일은 넘어질 때 생긴대요.
 에디: 너희 엄마 현명하시구나. 늙은이도 전적으로 동의한다고 전해 줘.
-디에고: 에디, 정말 괜찮겠어요? 레빈 박사님이 삽질 금지라고 했잖아요. 스케이트는 아무 말도 안 했지만요.
+디에고: 에디, 정말 괜찮겠어요? 레빈 선생님이 삽질은 금지라고 하셨잖아요. 스케이트에 대해선 아무 말씀 안 하셨지만요.
 에디: 바로 그거야. 아무 말도 안 했으니까 엄밀히 말하면 합법이지. 한 바퀴, 아주 천천히. 날 달린 이 보행 보조기를 잡고, 너희 둘이 바로 옆에 있고.
 아이샤: 제가 왼쪽에 있을게요. 디에고, 넌 오른쪽 맡아. 휘청거리시면 우리가 붙잡는 거야.
 에디: 안 휘청거려. 미끄러질 거야, 1952년처럼. 더 천천히, 슬로 모션으로 보는 1952년처럼.
@@ -269,7 +269,7 @@ EDDIE: That's a deal. Now help me up, kid. My knee says we're done, and my legs 
 에디: 얼음 위에 햇빛이 있고, 소년이 내 팔을 잡고 있으니까. 내가 여든셋인데 스케이트를 타고 있으니까. 기억하기 좋은 부분이야.
 아이샤: 저기 봐요, 우리 엄마가 매점에서 손 흔들어요! 엄마! 이분 에디 할아버지야, 호수에서 아내를 만나셨대!
 에디: 엄마가 나에 대해 다 알 필요는 없잖니, 아이샤.
-아이샤: 늦었어요, 벌써 울고 계세요. 엄마는 뭐든 보면 울어요, 광고까지도요.
+아이샤: 이미 늦었어요. 벌써 울고 계세요. 엄마는 뭐든 보면 울어요, 광고까지도요.
 디에고: 거의 다 왔어요, 10피트 더. 5피트. 3피트. 해냈어요! 한 바퀴 다 돌았어요!
 에디: 한 바퀴 다. 마지막으로 탄 지 50년 만에. 나쁘지 않네. 전혀 나쁘지 않아.
 아이샤: 진짜 멋졌어요! 영상 올려도 돼요? 물론 허락해 주시면요.
