@@ -28,10 +28,10 @@ TASHA: Is that AC even working? It sounds like a helicopter that's about to cras
 TOMMY: It's working. It's from twenty eleven, so it's tired, just like me.
 TASHA: The city sent a heat advisory to my phone. It says to stay inside, drink water, and check on your neighbors.
 TOMMY: Check on your neighbors. Eddie. Wait, did anybody check on Eddie today?
-DIEGO: I'll check! It's almost two, and that's Biscuit's visiting hours, so Mrs. Esposito and I always go together.
+DIEGO: I'll check! Biscuit visits him every day at two, and Mrs. Esposito and I always go up with her.
 TOMMY: Good. And take him a big bottle of cold water from the cooler. Actually, take two bottles.
 TASHA: You know what my Con Ed bill was last month? Three hundred and ten dollars, and that's for a one-bedroom.
-TOMMY: Three ten? Mine was twenty-four hundred for the bar, because of the coolers, the AC, and the ice machine.
+TOMMY: Three ten? Mine was twenty-four hundred for the bar, between the coolers, the AC, and the ice machine.
 TASHA: Twenty-four hundred! For one month!
 TOMMY: In July, electricity is my biggest cost after rent, and it goes up every year.
 DIEGO: Why does it go up every year? The sun is the same.
@@ -41,24 +41,24 @@ TOMMY: And me.
 TASHA: And you. And Eddie, although he'd never admit it.
 DIEGO: Is the heat really dangerous? Or do grown-ups just say that?
 TOMMY: It's dangerous for old people, yes, and for little kids. And for people who work outside all day, like the delivery guys.
-TASHA: Marcus says three guys almost fainted yesterday while they were riding their bikes.
+TASHA: Marcus says three of his guys almost fainted yesterday while they were out on their bikes.
 TOMMY: Tell Marcus to send them here. They can have free water, all day, as much as they want.
-DIEGO: I'm going to Eddie's now. Can I take the water with me?
+DIEGO: I'll go up to Eddie's at two with Mrs. Esposito. Can I take the water with me?
 TOMMY: Take it. And call me if anything's wrong over there. I mean anything, okay?
 
 [Scene: 2:00 p.m. The third floor. Mrs. Esposito knocks on 3A. Diego holds two bottles.]
 
 MRS. ESPOSITO: Eddie? Eddie, it's Dolores, and Diego is with me. Open the door, please.
-EDDIE: It's open, so come in. Don't mind the mess.
+EDDIE: It's open, come on in. Don't mind the mess.
 DIEGO: Whoa. It's so hot in here. It's even hotter than it is outside!
 MRS. ESPOSITO: Eddie! Why is it so hot in here? Where's your air conditioner?
 EDDIE: It's in the window, where it always is. It died last night. It made a funny noise, and then... nothing.
 MRS. ESPOSITO: Last night? You mean you slept in this heat all night?
 EDDIE: I opened the windows, and I had a fan next to the bed. I'm fine.
 DIEGO: Eddie, there's a thermometer on your wall, and it says ninety-three.
-EDDIE: That thermometer is older than you are. It always says more than it really is.
-MRS. ESPOSITO: Eddie. Look at me. You're red, and you're sweating. When did you last drink some water?
-EDDIE: This morning, I had coffee. Coffee is water, so I think that counts.
+EDDIE: That thermometer is older than you are. It always reads a few degrees too high.
+MRS. ESPOSITO: Eddie. Look at me. You're red, and you're sweating. When's the last time you drank any water?
+EDDIE: I had coffee this morning. Coffee is mostly water, so I think that counts.
 MRS. ESPOSITO: Coffee is not water! Diego, give him the bottle right now.
 DIEGO: Here, Eddie, drink this. Tommy says you have to finish two bottles.
 EDDIE: Thank you, kid. Okay... Ah. That's good. That's really cold.
@@ -68,8 +68,8 @@ MRS. ESPOSITO: That's not your age. That's the heat. That's how it starts, and t
 DIEGO: Where's Biscuit? Didn't she come up today?
 EDDIE: She came. She looked at me, and then she went right back downstairs. Even the cat thinks it's too hot in here.
 MRS. ESPOSITO: The cat is smarter than you are. Eddie, you can't stay here today, and I'm serious.
-EDDIE: Where am I going to go? My home is here, and it's been here for more than fifty years.
-MRS. ESPOSITO: The library on Wolcott Street. The city opened it as a cooling center today, so anybody can sit there.
+EDDIE: Where am I going to go? This is my home, and it's been my home for more than fifty years.
+MRS. ESPOSITO: The library on Wolcott Street. The city opened it as a cooling center today, so anybody can go and sit there.
 EDDIE: A cooling center? That's for old people.
 DIEGO: Eddie... you're eighty-three.
 EDDIE: I'm old on paper. In my heart, I'm sixty, and my heart decides.
@@ -78,18 +78,18 @@ EDDIE: Dolores, I've lived here fifty-two years, and every summer is hot. I surv
 MRS. ESPOSITO: In nineteen seventy-seven, you were thirty-four.
 EDDIE: That's... a good point.
 DIEGO: The library has books, Eddie, and newspapers. And there's free Wi-Fi for your phone.
-EDDIE: My phone. You know, I could call Michael on video from the library.
+EDDIE: My phone. You know, I could video-call Michael from the library.
 MRS. ESPOSITO: Yes! Call Michael and tell him your air conditioner died. I'm sure he'll buy you a new one.
 EDDIE: I don't want Michael to buy me things. He already bought me the phone, and that was enough.
-MRS. ESPOSITO: Then we'll find another way. Marisol will know what to do, because she always knows.
+MRS. ESPOSITO: Then we'll find another way. Marisol will know what to do. She always does.
 EDDIE: Okay. Okay, I'll go. But only for a few hours, and only because you're bossy.
 MRS. ESPOSITO: I'm not bossy. I'm organized.
 DIEGO: Can I carry your newspaper for you?
-EDDIE: You can carry my newspaper. And bring my hat, too, because it's very sunny out there.
+EDDIE: You can carry my newspaper. And grab my hat, too, because the sun is brutal out there.
 MRS. ESPOSITO: And put on a light shirt, please. Not that wool thing you're wearing.
 EDDIE: This is my lucky shirt.
 MRS. ESPOSITO: It's ninety-three degrees. Luck won't help you. Cotton will.
-DIEGO: I'll call a car, because Mom showed me how on her app. No, wait. I don't have a phone.
+DIEGO: I'll call a car! Mom showed me how to do it on her app. No, wait. I don't have a phone.
 MRS. ESPOSITO: I have the app, sweetheart. The library is six blocks away, and that's too far to walk today.
 EDDIE: Six blocks! When I was young, I walked six miles in the heat, and nobody called me a car.
 MRS. ESPOSITO: When you were young, you were young. Get in the car, Eddie.
@@ -101,30 +101,30 @@ DIEGO: You two sound exactly like my grandparents when they argue about the TV.
 
 MARISOL: Eddie! Dolores! Diego! I got your text and came straight from work. How is he?
 MRS. ESPOSITO: Better. He drank three bottles of water, and his face isn't red anymore.
-EDDIE: I'm fine, and I was always fine. But this is nice, I'll admit it.
+EDDIE: I'm fine, and I was fine all along. But this is nice, I'll admit it.
 DIEGO: It's so cold in here, and I love it. Look at all the people, Mom.
-MARISOL: Half of the Red Hook Houses is here, and the delivery guys too. Look, there's Luis by the window.
+MARISOL: Half of Red Hook Houses is in here, and the delivery guys too. Look, there's Luis by the window.
 EDDIE: It's like a party. A quiet party, with books instead of music.
 MARISOL: Eddie, about your air conditioner. Did you know the state has a program that gives free air conditioners to people at risk in the heat?
 EDDIE: Free? Nothing is free. Somebody always pays.
-MARISOL: This is free, but there are rules. You need a medical condition that gets worse in the heat, a doctor's note, and an income under a certain limit.
+MARISOL: This one really is free, but there are rules. You need a medical condition that gets worse in the heat, a doctor's note, and an income under a certain limit.
 MRS. ESPOSITO: See? I told you Marisol would know.
 EDDIE: My heart doctor says the heat is bad for me. His name is Levine, and he tells me that every single summer.
 MARISOL: Perfect. Then we need a note from Dr. Levine, and proof of your income. That's Social Security and the union pension, right?
 EDDIE: That's all I have, nothing else. Is that too much?
-MARISOL: I think you're under the limit, because most seniors on this block are.
+MARISOL: I'm pretty sure you're under the limit. Most seniors on this block are.
 EDDIE: So how do I apply? Do I have to go to an office somewhere?
 MARISOL: No, you can do it online or by phone, and I'll help you. We can start right now on the library Wi-Fi.
 EDDIE: Right now? In the library?
-MARISOL: Why not? It's a library, so it's a place for learning new things.
-DIEGO: And they install it for you, right in the window! I read about it once at school.
+MARISOL: Why not? It's a library, and that's the place for learning new things.
+DIEGO: And they install it for you, right in the window! I read about it at school once.
 MARISOL: That's right. They bring it, and they install it, so you don't have to carry anything.
 EDDIE: Good, because my back is eighty-three, even if my heart is sixty.
-MRS. ESPOSITO: Marisol, what about the other apartments? The whole building is so hot, so can we make the landlord do something?
-MARISOL: The landlord has to give heat in winter, because that's the law. But in summer, there's no law about air conditioning, not for most buildings.
+MRS. ESPOSITO: Marisol, what about the other apartments? The whole building is an oven. Can we make the landlord do something?
+MARISOL: The landlord has to provide heat in winter, because that's the law. But in summer, there's no law about air conditioning, not for most buildings.
 MRS. ESPOSITO: No law? In this heat?
 MARISOL: Not yet. There's a debate, and some people want a "maximum temperature" law. It would be like the heat law, but for summer.
-EDDIE: That makes sense, because summers are getting worse. When I was a kid, ninety degrees was rare, and people talked about it for weeks.
+EDDIE: That makes sense, because summers keep getting worse. When I was a kid, ninety degrees was rare, and people talked about it for weeks.
 MRS. ESPOSITO: Look up there. The lights are flickering.
 MARISOL: Uh-oh. There are too many air conditioners running in the neighborhood, so the power is struggling.
 DIEGO: Is it a blackout? Like the one in nineteen seventy-seven?
@@ -140,7 +140,7 @@ MRS. ESPOSITO: Organized.
 DIEGO: Eddie, while we wait for the website, can you tell me the blackout story from nineteen seventy-seven?
 EDDIE: Oh, that's a good one. It was July, and it was hot like today. And at nine thirty at night, the whole city went dark.
 DIEGO: The whole city? Even Manhattan?
-EDDIE: Every light and every train stopped at once. Peggy and I sat on the stoop with a candle, and all the neighbors came out to sit with us.
+EDDIE: Even Manhattan. Every light went out, and every train stopped. Peggy and I sat on the stoop with a candle, and all the neighbors came out to sit with us.
 MARISOL: That sounds like today, actually. Everyone is together in one place, just trying to stay cool.
 EDDIE: That's New York. When it's too hot to be alone, we sit together, and somebody always brings the water.
 
@@ -185,10 +185,10 @@ EDDIE: That's New York. When it's too hot to be alone, we sit together, and some
 토미: 작동해. 2011년 거라서 지쳤지, 나처럼.
 타샤: 시에서 내 휴대폰으로 폭염 주의보 보냈어. 실내에 있고, 물 마시고, 이웃 살펴보래.
 토미: 이웃 살펴보기. 에디. 잠깐, 오늘 에디 살펴본 사람 있어?
-디에고: 제가 가 볼게요! 거의 2시인데, 비스킷 면회 시간이라 에스포지토 부인이랑 저는 늘 같이 가요.
+디에고: 제가 가 볼게요! 비스킷이 매일 2시에 에디한테 놀러 가는데, 에스포지토 부인이랑 저도 늘 같이 올라가요.
 토미: 좋아. 그리고 냉장고에서 시원한 큰 물병 하나 갖다드려. 아니, 두 병 가져가.
 타샤: 지난달 내 전기요금이 얼마였는지 알아? 310달러야. 그것도 침실 하나짜리 집에.
-토미: 310? 난 바만 2,400이었어. 냉장고, 에어컨, 제빙기 때문에.
+토미: 310? 난 바만 2,400이었어. 냉장고에 에어컨에 제빙기까지 돌리니까.
 타샤: 2,400! 한 달에!
 토미: 7월엔 월세 다음으로 전기가 제일 많이 나가. 그리고 매년 올라.
 디에고: 왜 매년 올라요? 해는 똑같은데.
@@ -198,21 +198,21 @@ EDDIE: That's New York. When it's too hot to be alone, we sit together, and some
 타샤: 그리고 너. 그리고 에디. 본인은 절대 인정 안 하겠지만.
 디에고: 더위가 진짜 위험해요? 아니면 어른들이 그냥 하는 말이에요?
 토미: 노인들한텐 위험하지, 그래. 어린애들한테도. 그리고 하루 종일 밖에서 일하는 사람들, 배달 기사들 같은 사람들한테도.
-타샤: 마커스 말로는 어제 기사 세 명이 자전거 타다가 쓰러질 뻔했대.
+타샤: 마커스 말로는 어제 자기네 기사 세 명이 자전거로 배달하다가 쓰러질 뻔했대.
 토미: 마커스한테 그 사람들 여기로 보내라고 해. 물은 공짜야, 하루 종일, 원하는 만큼.
-디에고: 이제 에디네 갈게요. 물 가져가도 돼요?
+디에고: 2시에 에스포지토 부인이랑 에디네 올라갈게요. 물 가져가도 돼요?
 토미: 가져가. 그리고 거기 뭐라도 이상하면 전화해. 진짜 뭐라도, 알았지?
 에스포지토 부인: 에디? 에디, 돌로레스예요. 디에고도 같이 왔어요. 문 좀 열어요.
-에디: 열려 있으니까 들어와. 지저분해도 신경 쓰지 마.
+에디: 열려 있어, 들어와. 지저분해도 신경 쓰지 마.
 디에고: 와. 여기 엄청 더워요. 밖보다 더 더워요!
 에스포지토 부인: 에디! 여기 왜 이렇게 더워요? 에어컨은 어디 있어요?
 에디: 늘 있던 창문에 있지. 어젯밤에 죽었어. 이상한 소리가 나더니… 그다음엔 아무것도.
 에스포지토 부인: 어젯밤에요? 이 더위에 밤새 잤다는 거예요?
 에디: 창문 열었고, 침대 옆에 선풍기도 있었어. 난 괜찮아.
 디에고: 에디, 벽에 온도계 있는데 34도래요.
-에디: 그 온도계는 너보다 나이가 많아. 늘 실제보다 높게 나와.
+에디: 그 온도계는 너보다 나이가 많아. 늘 몇 도씩 높게 나와.
 에스포지토 부인: 에디. 나 봐요. 얼굴 빨갛고 땀 흘리고 있어요. 마지막으로 물 마신 게 언제예요?
-에디: 아침에 커피 마셨지. 커피도 물이니까 그것도 치는 거야.
+에디: 아침에 커피 마셨지. 커피도 거의 물이니까 그것도 치는 거야.
 에스포지토 부인: 커피는 물이 아니에요! 디에고, 지금 당장 물병 드려.
 디에고: 여기요, 에디, 이거 마셔요. 토미가 두 병 다 드셔야 한대요.
 에디: 고맙다, 꼬마야. 그래… 아. 좋다. 진짜 시원하다.
@@ -222,7 +222,7 @@ EDDIE: That's New York. When it's too hot to be alone, we sit together, and some
 디에고: 비스킷은요? 오늘 안 올라왔어요?
 에디: 왔었지. 날 쳐다보더니 바로 다시 내려갔어. 고양이도 여기 너무 덥다고 생각하나 봐.
 에스포지토 부인: 고양이가 에디보다 똑똑하네요. 에디, 오늘은 여기 있으면 안 돼요. 진지하게 하는 말이에요.
-에디: 어딜 가라고? 내 집은 여기고, 50년 넘게 여기였어.
+에디: 어딜 가라고? 여기가 내 집이고, 50년 넘게 내 집이었어.
 에스포지토 부인: 월콧 스트리트 도서관이요. 시에서 오늘 무더위 쉼터로 열어서 누구나 가서 앉아 있을 수 있어요.
 에디: 무더위 쉼터? 그건 노인들 가는 데잖아.
 디에고: 에디… 여든셋이시잖아요.
@@ -235,15 +235,15 @@ EDDIE: That's New York. When it's too hot to be alone, we sit together, and some
 에디: 내 휴대폰. 그러고 보니 도서관에서 마이클한테 영상통화 할 수 있겠네.
 에스포지토 부인: 그래요! 마이클한테 전화해서 에어컨 죽었다고 해요. 분명 새로 사 줄 거예요.
 에디: 마이클이 나한테 뭘 사 주는 거 싫어. 이미 전화기도 사 줬고, 그걸로 충분해.
-에스포지토 부인: 그럼 다른 방법을 찾아요. 마리솔이 어떻게 할지 알 거예요. 걘 늘 아니까요.
-에디: 알았어. 알았어, 갈게. 근데 몇 시간만이야. 그리고 당신이 하도 이래라저래라 해서 가는 거야.
+에스포지토 부인: 그럼 다른 방법을 찾아요. 마리솔이 방법을 알 거예요. 걘 늘 알더라고요.
+에디: 알았어. 알았어, 갈게. 근데 몇 시간만이야. 그리고 네가 하도 이래라저래라 해서 가는 거야.
 에스포지토 부인: 이래라저래라 하는 거 아니에요. 체계적인 거예요.
 디에고: 제가 신문 들어 드려도 돼요?
-에디: 신문 들어도 돼. 그리고 모자도 챙겨 줘. 밖에 햇빛이 쨍하거든.
+에디: 신문 들어도 돼. 그리고 모자도 챙겨 줘. 밖에 햇볕이 장난 아니거든.
 에스포지토 부인: 그리고 얇은 셔츠로 갈아입어요. 지금 입은 그 털옷 말고요.
 에디: 이거 내 행운의 셔츠야.
 에스포지토 부인: 34도예요. 운은 에디를 못 도와줘요. 면 옷은 도와주고요.
-디에고: 제가 차 부를게요. 엄마가 엄마 앱으로 하는 법 가르쳐 줬거든요. 아, 잠깐만. 나 휴대폰 없지.
+디에고: 제가 차 부를게요! 엄마가 엄마 앱으로 하는 법 가르쳐 줬거든요. 아, 잠깐만. 나 휴대폰 없지.
 에스포지토 부인: 나한테 앱 있어, 얘야. 도서관은 여섯 블록 떨어져 있는데, 오늘은 걷기엔 너무 멀어.
 에디: 여섯 블록! 젊을 땐 땡볕에 6마일도 걸었어. 아무도 차 불러 주지 않았고.
 에스포지토 부인: 젊을 땐 젊었으니까요. 차에 타요, 에디.
@@ -252,30 +252,30 @@ EDDIE: That's New York. When it's too hot to be alone, we sit together, and some
 디에고: 두 분, 우리 할머니 할아버지가 TV 갖고 싸울 때랑 똑같아요.
 마리솔: 에디! 돌로레스! 디에고! 문자 받고 직장에서 바로 왔어요. 에디는 어때요?
 에스포지토 부인: 나아졌어요. 물 세 병 마셨고, 얼굴도 이제 안 빨개요.
-에디: 난 괜찮아. 원래 괜찮았어. 근데 여기 좋네, 인정할게.
+에디: 난 괜찮아. 처음부터 쭉 괜찮았어. 근데 여기 좋네, 인정할게.
 디에고: 여기 엄청 시원해요. 너무 좋다. 사람들 좀 봐요, 엄마.
 마리솔: 레드훅 하우스 사람들 절반이 여기 있네. 배달 기사들도. 봐, 창가에 루이스 아저씨도 있어.
 에디: 파티 같네. 음악 대신 책이 있는 조용한 파티.
 마리솔: 에디, 에어컨 말인데요. 주에서 더위에 위험한 사람들한테 무료 에어컨을 주는 프로그램이 있는 거 아세요?
 에디: 무료? 공짜는 없어. 누군가는 늘 돈을 내지.
-마리솔: 이건 공짜예요, 대신 조건이 있어요. 더위에 악화되는 질환이 있어야 하고, 의사 소견서가 있어야 하고, 소득이 일정 기준 이하여야 해요.
+마리솔: 이건 진짜 공짜예요, 대신 조건이 있어요. 더위에 악화되는 질환이 있어야 하고, 의사 소견서가 있어야 하고, 소득이 일정 기준 이하여야 해요.
 에스포지토 부인: 봐요? 마리솔이 알 거라고 했잖아요.
-에디: 내 심장 의사가 더위가 나한테 안 좋대. 이름이 레빈인데, 여름마다 꼭 그 말을 해.
+에디: 내 심장 주치의가 더위가 나한테 안 좋대. 이름이 레빈인데, 여름마다 꼭 그 말을 해.
 마리솔: 완벽해요. 그럼 레빈 박사 소견서랑 소득 증빙이 필요해요. 사회보장 연금이랑 노조 연금이죠?
 에디: 그게 전부야, 다른 건 없어. 그게 너무 많나?
-마리솔: 기준 이하일 것 같아요. 이 블록 노인분들 대부분 그렇거든요.
+마리솔: 분명 기준 이하실 거예요. 이 블록 어르신들 대부분 그렇거든요.
 에디: 그럼 신청은 어떻게 해? 어디 사무실에 가야 돼?
 마리솔: 아니요, 온라인이나 전화로 할 수 있고 제가 도와드릴게요. 지금 바로 도서관 와이파이로 시작해요.
 에디: 지금 바로? 도서관에서?
-마리솔: 왜요? 도서관이잖아요. 새로운 걸 배우는 곳이요.
+마리솔: 안 될 거 있어요? 도서관이잖아요. 새로운 걸 배우는 곳이요.
 디에고: 그리고 창문에 설치까지 해 줘요! 학교에서 한 번 읽었어요.
-마리솔: 맞아. 갖다주고 설치까지 해 주니까 아무것도 안 드셔도 돼요.
+마리솔: 맞아. 갖다주고 설치까지 해 주니까 에디는 아무것도 안 나르셔도 돼요.
 에디: 다행이다. 내 허리는 여든셋이거든. 마음은 예순이어도.
-에스포지토 부인: 마리솔, 다른 집들은요? 건물 전체가 너무 더운데, 집주인한테 뭐라도 하게 할 수 있어요?
+에스포지토 부인: 마리솔, 다른 집들은요? 건물 전체가 찜통이에요. 집주인한테 뭐라도 하게 할 수 있어요?
 마리솔: 집주인은 겨울에 난방을 해 줘야 해요. 그게 법이니까요. 근데 여름엔 에어컨에 관한 법이 없어요. 대부분 건물은요.
 에스포지토 부인: 법이 없다고요? 이 더위에?
 마리솔: 아직은요. 논쟁 중인데, "최고 온도" 법을 원하는 사람들도 있어요. 난방법 같은 건데 여름용인 거죠.
-에디: 말이 되네. 여름이 점점 심해지니까. 나 어릴 땐 32도면 드문 일이라서 몇 주 동안 그 얘기를 했어.
+에디: 말이 되네. 여름이 갈수록 심해지니까. 나 어릴 땐 32도면 드문 일이라서 몇 주 동안 그 얘기를 했어.
 에스포지토 부인: 저기 봐요. 불이 깜빡거려요.
 마리솔: 어머. 동네에 에어컨이 너무 많이 돌아가서 전력이 버거운가 봐요.
 디에고: 정전이에요? 1977년 때처럼요?
@@ -286,11 +286,11 @@ EDDIE: That's New York. When it's too hot to be alone, we sit together, and some
 마리솔: 좋아요, 불 돌아왔다, 다행이다. 에디, 신청 시작해요. 사회보장 연금 편지는 어디 두세요?
 에디: 우리 집에 있어. 부엌 서랍에 페기의 옛날 요리법이랑 같이.
 에스포지토 부인: 내가 이따 시원해지면 가져올게요. 지금 거기 돌아가기만 해 봐요.
-에디: 네, 부인. 이래라저래라.
+에디: 네네, 마님. 이래라저래라.
 에스포지토 부인: 체계적.
 디에고: 에디, 웹사이트 기다리는 동안 1977년 정전 얘기 해 줄 수 있어요?
 에디: 오, 그거 재밌지. 7월이었고, 오늘처럼 더웠어. 그리고 밤 9시 반에 도시 전체가 깜깜해졌어.
 디에고: 도시 전체가요? 맨해튼까지요?
-에디: 불이란 불, 지하철이란 지하철이 한꺼번에 다 멈췄어. 페기랑 나는 촛불 하나 켜고 계단에 앉아 있었는데, 이웃들이 다 나와서 같이 앉았지.
+에디: 맨해튼까지. 불이란 불은 다 꺼지고, 지하철이란 지하철은 다 멈췄어. 페기랑 나는 촛불 하나 켜고 계단에 앉아 있었는데, 이웃들이 다 나와서 같이 앉았지.
 마리솔: 사실 오늘이랑 비슷하네요. 다들 한곳에 모여서 그냥 시원하게 지내려고 하고.
 에디: 그게 뉴욕이야. 혼자 있기엔 너무 더울 때, 우린 같이 앉아. 그리고 꼭 누군가 물을 갖고 오지.
