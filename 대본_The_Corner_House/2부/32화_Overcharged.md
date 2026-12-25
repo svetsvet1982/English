@@ -18,13 +18,13 @@
 [Scene: Saturday, August 1. Gowanus. Jesse carries a box up the stairs. Megan opens the door.]
 
 MEGAN: Jesse! You made it! Welcome home!
-JESSE: Home. I really like that word, because I haven't been able to say it in four months.
+JESSE: Home. I really like the sound of that. I haven't been able to say it in four months.
 MEGAN: Do you need any help with the boxes? I'm stronger than I look.
 JESSE: There are only three boxes, plus a bag and a plant. Tasha gave me the plant as a going-away present.
 MEGAN: That's it? That's all your stuff?
 JESSE: When you live on somebody's couch, you learn to live small.
-MEGAN: Fair. Okay, here's your room, and here's the window. The real one, which opens to the outside.
-JESSE: Wow. Light. Actual sunlight. And a door, which means I can close a door.
+MEGAN: Fair. Okay, here's your room, and here's the window. A real one, that actually opens to the outside.
+JESSE: Wow. Light. Actual sunlight. And a door, an actual door that I can close.
 MEGAN: You can close it and lock it, too. Here's your key.
 JESSE: My own key, and my name on a lease. I finally feel like an adult.
 MEGAN: Leo is at work, but he says hi. And Gerald says... nothing, because Gerald never says anything.
@@ -33,14 +33,14 @@ MEGAN: He's in his tank in the living room. He's sleeping on his favorite rock.
 JESSE: Hi, Gerald. I'm the new guy. Please don't escape while I'm sleeping.
 MEGAN: One more thing. The landlord sent a welcome letter, and the lease rider came with it.
 JESSE: What's a rider? Is it like a horse thing?
-MEGAN: It's extra pages with more rules. And there's a page about rent stabilization. It says the apartment is "not subject to rent stabilization."
+MEGAN: It's a few extra pages with more rules. And there's a page about rent stabilization. It says the apartment is "not subject to rent stabilization."
 JESSE: Okay. Is that normal? I've never seen one before.
 MEGAN: I think so? Everybody I know gets that page, and nobody reads it.
 JESSE: Marisol says everybody should check their rent history, even if the landlord says the apartment isn't stabilized.
 MEGAN: Who's Marisol?
 JESSE: She's my old neighbor and a paralegal, and she knows everything about leases.
-MEGAN: Then ask her, because I've never checked, and we've been here three years.
-JESSE: I'll ask her tonight, since I'm working at the bar anyway.
+MEGAN: Then ask her. I've never checked, and we've been here three years.
+JESSE: I'll ask her tonight. I'm working a shift at the bar anyway.
 MEGAN: Wait, you have a job at a bar and a marketing job?
 JESSE: That's how you pay twelve hundred dollars a month in New York.
 
@@ -50,10 +50,10 @@ KYLE: Jesse! How's the new place? Is it better than my couch?
 JESSE: Kyle! It has a door, and a lizard, and I love it. How's Queens?
 KYLE: My mom does my laundry, which is great. But she also asks me about my love life every single day. It's... a lot.
 TOMMY: What brings you back to Red Hook, Kyle? Did you miss my coffee?
-KYLE: No offense, Tommy, but no. Marisol called me, because my rent history finally came from the state.
+KYLE: No offense, Tommy, but no. Marisol called me. My rent history finally came from the state.
 MARISOL: It came yesterday, to your old address, so I picked it up for you. Kyle, sit down. You'll want to sit down for this.
 KYLE: That sounds bad. People only say that when it's bad.
-MARISOL: It's not bad for you. In fact, it might be very good. Look at this, because this is the history for Three B.
+MARISOL: It's not bad for you. In fact, it might be very good. Look at this. This is the history for Three B.
 JESSE: My old couch! I mean, Kyle's apartment.
 MARISOL: Look here, at twenty eighteen. The apartment is registered as rent-stabilized, and the legal rent is sixteen twelve.
 KYLE: Sixteen hundred and twelve dollars? In twenty eighteen? But I was paying twenty-eight hundred!
@@ -63,41 +63,41 @@ MARISOL: It means the owner stopped registering it and started calling it "marke
 KYLE: Why not? Isn't it his building?
 MARISOL: In twenty nineteen, the state changed the law. Before that, landlords could take apartments out of stabilization when the rent got high enough, or after big renovations.
 JESSE: And after twenty nineteen? What changed?
-MARISOL: After twenty nineteen, mostly no, because that loophole ended. So if your apartment was stabilized in twenty eighteen, it's probably still stabilized today.
+MARISOL: After twenty nineteen, mostly they can't, because those loopholes closed. So if your apartment was stabilized in twenty eighteen, it's probably still stabilized today.
 KYLE: So my rent... should have been sixteen hundred, plus a few small increases every year?
 MARISOL: Something like that, so maybe seventeen hundred now. Not twenty-eight hundred, and definitely not thirty-three hundred.
 KYLE: That's... eleven hundred dollars a month that I paid for no reason.
 TOMMY: How long were you there, Kyle?
-KYLE: Three years. Almost four, actually.
+KYLE: Three years. A little more, actually.
 JESSE: Eleven hundred times... forty months? That's forty-four thousand dollars!
 KYLE: Forty-four thousand. I need to sit down again, and I'm already sitting.
-MARISOL: Don't spend it yet. First, we need to file a complaint with the state housing agency, and it's called a rent overcharge complaint.
+MARISOL: Don't spend it yet. First, we need to file a complaint with the state housing agency. It's called a rent overcharge complaint.
 KYLE: How do I do that? Do I need a lawyer, or can I do it myself?
-MARISOL: You can file it yourself, because it's just a form. But a lawyer helps, especially if the owner fights.
+MARISOL: You can file it yourself. It's just a form. But a lawyer helps, especially if the owner fights.
 TOMMY: Richie will fight. Richie fights about everything, even the price of ice.
 KYLE: Okay. So what do I need for the complaint?
 MARISOL: You need evidence. That means your leases, all of them, and proof that you paid, like bank statements. And this rent history, of course.
 KYLE: I have my leases in a box at my mom's, in my old bedroom closet.
 MARISOL: Good. And what about your payments? Did you pay by check, or did you pay online?
 KYLE: Online, through the landlord's app. I think I can download the whole history from there.
-MARISOL: Perfect, because that's strong evidence. It shows every month, with dates and amounts.
+MARISOL: Perfect. That's strong evidence. It shows every month, with dates and amounts.
 JESSE: So what's the argument? Like, what do you actually say in the complaint?
 MARISOL: You say: The apartment was stabilized. It was never legally deregulated. I was charged more than the legal rent. I want the difference back.
 TOMMY: Can he get all of it back? All forty-four thousand?
 MARISOL: The law lets you go back six years, so yes, all of his time there. And if the overcharge was willful...
 KYLE: Willful? What does that mean?
-MARISOL: It means on purpose, if the owner knew what he was doing. Then the penalty can be three times the overcharge, and that's called treble damages.
+MARISOL: It means on purpose, that the owner knew exactly what he was doing. Then the penalty can be three times the overcharge, and that's called treble damages.
 KYLE: Three times? That's a hundred and thirty-two thousand?
 MARISOL: That's the maximum, and it depends on the evidence. The agency decides, and it can take a long time, maybe a year or more.
 KYLE: A year. Okay. For that kind of money, I can wait a year.
 TOMMY: Wait. If Three B is stabilized... what about the other apartments? What about Priya and Sam, or the empty one?
 MARISOL: That's exactly what I was thinking. We should request the rent history for every apartment, including Four B and Four C.
 JESSE: And what about my new place in Gowanus? The rider says it's "not subject to rent stabilization."
-MARISOL: Request it anyway, because it's free. A rider is the landlord's opinion. The history is the record.
+MARISOL: Request it anyway. It's free. A rider is the landlord's opinion. The history is the record.
 JESSE: The landlord's opinion. I like that a lot. I'll request it tonight after my shift.
 KYLE: Marisol, why would Richie do this? Do you think he knew?
 MARISOL: I don't know yet. Maybe Sal's office made a mistake years ago, or maybe somebody did it on purpose.
-TOMMY: Sal wasn't like that, because Sal was old school. But Sal stopped doing the paperwork years ago, and Richie took over.
+TOMMY: Sal wasn't like that. Sal was old school. But Sal stopped doing the paperwork years ago, and Richie took over.
 MARISOL: Then the real question is who stopped the registrations, and why they did it.
 JESSE: Is it because a stabilized apartment is worth less to a buyer?
 MARISOL: Exactly. A building full of market-rate apartments sells for more money. A lot more.
@@ -108,26 +108,26 @@ MARISOL: It could. If the state agrees that Three B is stabilized, it becomes a 
 TOMMY: It changes the math. I like that. For once, the math is on our side instead of theirs.
 KYLE: Then I'm filing, definitely. I'm doing it for me, and for the building.
 JESSE: Even though you moved to Queens?
-KYLE: Even though. I lived here four years, and Mrs. Esposito yelled at me for four years. That makes it my building.
+KYLE: Even though. I lived here over three years, and Mrs. Esposito yelled at me for every one of them. That makes it my building.
 TOMMY: That's the most Brooklyn thing anyone has ever said in this bar.
 MARISOL: Okay, let's do this properly. Kyle, bring your leases on Saturday, and I'll help you fill out the form.
 KYLE: Saturday. I'll be here, I promise.
 JESSE: Can I help too? I'm really good with spreadsheets, because I use them all day at my marketing job.
 MARISOL: Yes. Make a table that shows every month, what he paid, what the legal rent was, and the difference.
 JESSE: A spreadsheet of injustice. That's my specialty.
-TOMMY: Gina will be jealous when she hears about this, because she loves spreadsheets more than people.
+TOMMY: Gina will be jealous when she hears about this. She loves spreadsheets more than people.
 
 [The door opens. Mrs. Esposito with her clipboard.]
 
 MRS. ESPOSITO: What's going on here? Why is everybody so serious on a Wednesday night?
 TOMMY: Dolores, sit down. It's about Kyle's apartment. It was stabilized the whole time.
-MRS. ESPOSITO: I knew it! I knew it! I told Sal in twenty nineteen, "Why is the young man paying so much?"
+MRS. ESPOSITO: I knew it! I knew it! I asked Sal in twenty nineteen, "Why is the young man paying so much?"
 MARISOL: You told Sal? What did he say to you?
 MRS. ESPOSITO: He said, "Ask Richie. Richie does the papers now."
 KYLE: "Ask Richie." Just like the note under the door.
 MRS. ESPOSITO: Like the note. Everybody says "ask Richie," but nobody ever gets an answer from Richie.
 MARISOL: Dolores, do you remember the date when you told Sal?
-MRS. ESPOSITO: Of course, because I write everything down. Let me check my notebooks, since I have notebooks from nineteen ninety-five.
+MRS. ESPOSITO: Of course, because I write everything down. Let me check my notebooks. I have notebooks going back to nineteen ninety-five.
 TOMMY: Of course you do.
 MRS. ESPOSITO: And all of you laughed at my notebooks for years.
 JESSE: Nobody's laughing now, Mrs. Esposito.
@@ -139,8 +139,8 @@ KYLE: Ha. Fair enough.
 TOMMY: Okay, everybody, a round on me. This one's for Kyle, our first fighter.
 KYLE: Can I just have water? I have to drive back to Queens, and my mom's waiting for me.
 JESSE: His mom is waiting for him. At thirty years old.
-KYLE: Hey. My mom makes dinner. And I might get forty-four thousand dollars back, or maybe a hundred thirty-two.
-MARISOL: Don't count it yet, because the agency is slow. Very slow.
+KYLE: Hey. My mom makes dinner. And I might get forty-four thousand dollars back, or maybe a hundred and thirty-two.
+MARISOL: Don't count it yet. The agency is slow. Very slow.
 MRS. ESPOSITO: Slow is fine. I'm a patient woman, and I have notebooks.
 TOMMY: And now we have evidence. For the first time, we have something real on paper, not just a note under the door.
 
@@ -175,13 +175,13 @@ TOMMY: And now we have evidence. For the first time, we have something real on p
 ## 한글 해석
 
 메건: 제시! 왔구나! 집에 온 걸 환영해요!
-제시: 집. 그 말 정말 좋네요. 넉 달 동안 한 번도 그 말을 못 했거든요.
+제시: 집. 그 말 울림이 정말 좋네요. 넉 달 동안 한 번도 그 말을 못 했거든요.
 메건: 상자 옮기는 거 도와줄까요? 저 보기보다 힘세요.
 제시: 상자 세 개뿐이에요. 가방 하나랑 화분 하나. 화분은 타샤가 송별 선물로 줬어요.
 메건: 그게 다예요? 짐이 그게 전부예요?
 제시: 남의 소파에서 살다 보면 작게 사는 법을 배워요.
-메건: 그렇겠네요. 자, 여기가 방이고 여기가 창문이에요. 밖으로 열리는 진짜 창문.
-제시: 와. 빛. 진짜 햇빛. 그리고 문. 그러니까 문을 닫을 수 있다는 거죠.
+메건: 그렇겠네요. 자, 여기가 방이고 여기가 창문이에요. 진짜로 바깥으로 열리는 진짜 창문.
+제시: 와. 빛. 진짜 햇빛. 그리고 문. 내가 닫을 수 있는 진짜 문.
 메건: 닫고 잠글 수도 있어요. 여기 열쇠요.
 제시: 내 열쇠, 그리고 계약서에 내 이름. 드디어 어른이 된 것 같아요.
 메건: 레오는 일하러 갔는데 안부 전하래요. 그리고 제럴드는… 아무 말도 안 해요. 제럴드는 원래 말이 없거든요.
@@ -190,21 +190,21 @@ TOMMY: And now we have evidence. For the first time, we have something real on p
 제시: 안녕, 제럴드. 새로 온 사람이야. 제발 나 자는 동안 탈출하지 마.
 메건: 하나 더요. 집주인이 환영 편지를 보냈는데, 계약 부속 조항이 같이 왔어요.
 제시: 부속 조항이 뭐예요? 말 타는 거랑 관련 있어요?
-메건: 규칙이 더 적힌 추가 페이지예요. 그리고 임대료 안정화에 대한 페이지가 있어요. 이 집은 "임대료 안정화 적용 대상이 아님"이래요.
+메건: 규칙이 더 적힌 추가 페이지 몇 장이에요. 그리고 임대료 안정화에 대한 페이지가 있어요. 이 집은 "임대료 안정화 적용 대상이 아님"이래요.
 제시: 그렇구나. 그게 보통이에요? 전 처음 봐요.
 메건: 그런 것 같은데요? 아는 사람들 다 그 페이지 받는데, 아무도 안 읽어요.
 제시: 마리솔이 그러는데 다들 임대료 이력을 확인해야 한대요. 집주인이 안정화 아파트가 아니라고 해도요.
 메건: 마리솔이 누구예요?
 제시: 전 이웃이고 패럴리걸이에요. 임대 계약에 대해선 모르는 게 없어요.
 메건: 그럼 물어봐요. 전 한 번도 확인 안 했거든요. 여기 산 지 3년 됐는데.
-제시: 어차피 바에서 일하니까 오늘 밤에 물어볼게요.
+제시: 오늘 밤에 물어볼게요. 어차피 바에서 일하거든요.
 메건: 잠깐, 바에서도 일하고 마케팅 일도 해요?
 제시: 뉴욕에서 한 달에 1,200달러 내려면 그렇게 해야죠.
 카일: 제시! 새집은 어때? 내 소파보다 나아?
 제시: 카일! 문도 있고 도마뱀도 있어. 너무 좋아. 퀸스는 어때?
 카일: 엄마가 빨래해 주셔, 그건 좋아. 근데 매일매일 연애 얘기를 물어보셔. 그게… 좀 버거워.
 토미: 무슨 일로 레드훅에 다시 왔어, 카일? 내 커피가 그리웠어?
-카일: 기분 나쁘게 듣지 마세요, 토미. 근데 아니요. 주 정부에서 제 임대료 이력이 드디어 와서 마리솔이 전화했어요.
+카일: 기분 나쁘게 듣지 마세요, 토미. 근데 아니요. 마리솔이 전화했어요. 주 정부에서 제 임대료 이력이 드디어 왔대요.
 마리솔: 어제 네 옛날 주소로 와서 내가 받아 뒀어. 카일, 앉아. 이건 앉아서 들어야 할 거야.
 카일: 안 좋은 소리 같은데요. 사람들은 안 좋을 때만 그 말을 하잖아요.
 마리솔: 너한텐 안 좋은 게 아니야. 오히려 아주 좋은 걸 수도 있어. 이거 봐. 이게 3B 이력이야.
@@ -217,12 +217,12 @@ TOMMY: And now we have evidence. For the first time, we have something real on p
 카일: 왜요? 그 사람 건물 아니에요?
 마리솔: 2019년에 주 정부가 법을 바꿨어. 그 전에는 월세가 일정 금액 이상이 되거나 큰 리모델링을 하면 집주인들이 안정화를 해제할 수 있었어.
 제시: 그럼 2019년 이후에는요? 뭐가 바뀌었어요?
-마리솔: 2019년 이후에는 대부분 안 돼. 그 허점이 막혔거든. 그러니까 2018년에 안정화 아파트였다면, 지금도 아마 안정화 아파트야.
+마리솔: 2019년 이후에는 대부분 못 해. 그 허점들이 막혔거든. 그러니까 2018년에 안정화 아파트였다면, 지금도 아마 안정화 아파트야.
 카일: 그럼 제 월세는… 1,600에 매년 조금씩 오른 정도였어야 한다는 거예요?
 마리솔: 그쯤이지. 그러니까 지금이면 1,700쯤. 2,800이 아니라. 3,300은 절대 아니고.
 카일: 그럼… 한 달에 1,100달러를 괜히 더 낸 거네요.
 토미: 거기 얼마나 살았어, 카일?
-카일: 3년이요. 사실 거의 4년.
+카일: 3년이요. 사실 조금 더요.
 제시: 1,100 곱하기… 40개월? 4만 4천 달러야!
 카일: 4만 4천. 다시 앉아야겠다. 이미 앉아 있는데.
 마리솔: 아직 쓰지 마. 먼저 주 주택 기관에 이의 제기를 해야 해. 임대료 과다 청구 이의 제기라고 해.
@@ -240,7 +240,7 @@ TOMMY: And now we have evidence. For the first time, we have something real on p
 토미: 전부 돌려받을 수 있어? 4만 4천 전부?
 마리솔: 법상 6년까지 소급할 수 있어서, 네, 거기 산 기간 전부요. 그리고 과다 청구가 고의였다면…
 카일: 고의요? 그게 무슨 뜻이에요?
-마리솔: 일부러, 그러니까 집주인이 알고 그랬다는 거야. 그럼 과다 청구액의 세 배까지 물 수 있는데, 그걸 3배 배상이라고 해.
+마리솔: 일부러, 그러니까 집주인이 다 알고 그랬다는 거야. 그럼 과다 청구액의 세 배까지 물 수 있는데, 그걸 3배 배상이라고 해.
 카일: 세 배요? 그럼 13만 2천이요?
 마리솔: 그건 최대치고, 증거에 따라 달라. 기관이 결정하는데, 오래 걸릴 수 있어. 1년 이상일 수도 있고.
 카일: 1년. 알겠어요. 그 정도 돈이면 1년 기다릴 수 있어요.
@@ -262,7 +262,7 @@ TOMMY: And now we have evidence. For the first time, we have something real on p
 토미: 계산이 달라진다. 그 말 좋다. 이번만큼은 계산이 저쪽이 아니라 우리 편이네.
 카일: 그럼 신청할게요, 무조건요. 저를 위해서, 그리고 건물을 위해서.
 제시: 퀸스로 이사 갔는데도?
-카일: 그래도. 여기서 4년 살았고, 에스포지토 부인한테 4년 동안 혼났어. 그럼 내 건물이지.
+카일: 그래도. 여기서 3년 넘게 살았고, 에스포지토 부인한테 그동안 하루도 빠짐없이 혼났어. 그럼 내 건물이지.
 토미: 이 바에서 지금까지 들은 말 중에 제일 브루클린다운 말이다.
 마리솔: 좋아, 제대로 해 보자. 카일, 토요일에 계약서 가져와. 서식 작성 도와줄게.
 카일: 토요일. 올게요, 약속해요.
@@ -272,20 +272,20 @@ TOMMY: And now we have evidence. For the first time, we have something real on p
 토미: 지나가 이 얘기 들으면 질투하겠네. 걔는 사람보다 스프레드시트를 더 좋아하잖아.
 에스포지토 부인: 여기 무슨 일이에요? 수요일 밤에 왜 다들 이렇게 심각해요?
 토미: 돌로레스, 앉아요. 카일네 집 얘기예요. 그동안 내내 안정화 아파트였대요.
-에스포지토 부인: 그럴 줄 알았어! 그럴 줄 알았다니까! 2019년에 살한테 말했어요. "저 젊은이는 왜 그렇게 많이 내요?"
+에스포지토 부인: 그럴 줄 알았어! 그럴 줄 알았다니까! 2019년에 살한테 물어봤어요. "저 젊은이는 왜 그렇게 많이 내요?"
 마리솔: 살한테 말씀하셨어요? 뭐라고 했어요?
 에스포지토 부인: "리치한테 물어봐요. 이제 서류는 리치가 해요"라고 했어요.
 카일: "리치한테 물어봐요." 문 밑으로 들어온 그 쪽지랑 똑같네요.
 에스포지토 부인: 그 쪽지처럼. 다들 "리치한테 물어봐"라는데, 리치한테 답을 들은 사람은 아무도 없어요.
 마리솔: 돌로레스, 살한테 말씀하신 날짜 기억나세요?
-에스포지토 부인: 당연하죠, 난 다 적어 두니까. 수첩 확인해 볼게요. 1995년부터 수첩이 있거든요.
+에스포지토 부인: 당연하죠, 난 다 적어 두니까. 수첩 확인해 볼게요. 1995년부터 쓴 수첩이 있거든요.
 토미: 그럼 그렇지.
 에스포지토 부인: 그리고 다들 몇 년 동안 내 수첩 보고 웃었잖아요.
 제시: 지금은 아무도 안 웃어요, 에스포지토 부인.
 마리솔: 2019년에 적어 두신 게 있으면 그게 증거예요. 집주인이 문제를 들었다는 걸 보여 주니까 "고의"를 입증하는 데 도움이 돼요.
 에스포지토 부인: 그럼 오늘 밤에 찾을게요. 자정까지 안 자는 한이 있어도요.
 카일: 에스포지토 부인, 그 파티 죄송해요. 사실 그 모든 파티 다 죄송해요.
-에스포지토 부인: 시끄러웠죠. 근데 과다 청구도 당했어요. 그건 두 가지 다른 범죄고, 그중 하나만 당신 거예요.
+에스포지토 부인: 시끄러웠죠. 근데 과다 청구도 당했어요. 그건 서로 다른 두 범죄고, 그중 카일 죄는 하나뿐이에요.
 카일: 하하. 맞는 말씀이에요.
 토미: 자, 다들, 한 잔씩 내가 쏜다. 이건 카일을 위해, 우리의 첫 번째 투사.
 카일: 그냥 물 마셔도 돼요? 퀸스까지 운전해야 하고, 엄마가 기다리셔서요.
