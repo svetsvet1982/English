@@ -17,16 +17,16 @@
 
 [Scene: Monday, 8:40 a.m. Gold Street, Lower Manhattan. A tall gray government building. Wind between the towers. Marisol, Gina, Sam, and Nadia stand by the entrance with coffee cups and folders.]
 
-SAM: I didn't sleep, because I rehearsed my slides in the bathroom. Priya says I talked in my sleep, about interest rates.
+SAM: I barely slept, because I was rehearsing my slides in the bathroom until two. Priya says I talked in my sleep, about interest rates.
 GINA: What did you say?
 SAM: "Six point five percent, fixed." I said it twice, very clearly.
 NADIA: That's actually a good sign. It means your brain is ready.
-MARISOL: Okay, let's do it one more time. Fifteen minutes total: me for three, Sam for four, Nadia for three, and Gina for three, with two minutes for buffer.
-GINA: And the Q&A is fifteen minutes, which is where they actually decide, not the slides.
+MARISOL: Okay, let's do it one more time. Fifteen minutes total: me for three, Sam for four, Nadia for three, and Gina for three, plus two minutes of buffer.
+GINA: And then the Q&A is fifteen minutes. That's where they actually decide, not during the slides.
 SAM: What kind of questions?
-GINA: Hard ones, the kind you didn't prepare for. When it happens, don't panic. Say, "That's a fair question," then breathe, and then answer.
+GINA: Hard ones, the kind you didn't prepare for. When you get one, don't panic. Say, "That's a fair question," then breathe, and then answer.
 SAM: "That's a fair question." Then breathe. Okay.
-NADIA: And if you don't know the answer, don't make one up. Say, "I'll follow up by Friday." Officials respect that, because they hate guessing.
+NADIA: And if you don't know the answer, don't make one up. Say, "I'll follow up by Friday." Officials respect that, because they hate it when people guess.
 MARISOL: Gina, you've done this before, haven't you? At Brightline, with investors?
 GINA: With investors, I was selling software. Today we're selling a building full of people, so it's harder, and more important.
 MARISOL: Where's Dolores? She said she'd come with us.
@@ -35,9 +35,9 @@ SAM: She texted me at seven this morning. "Remember to breathe. And don't say 'u
 GINA: Good advice. Every "um" sounds like "I don't know."
 SAM: Um. Sorry. Okay. No more "um."
 MARISOL: Gina, what if they ask about Tommy's bar? About whether it can really survive?
-GINA: Then I answer, because I have his books for five years. It survives at seven thousand a month, and it dies at fourteen. That's the whole story.
+GINA: Then I answer, because I have five years of his books. It survives at seven thousand a month, and it dies at fourteen. That's the whole story.
 NADIA: That's a good story, because it's simple. It's numbers with a heartbeat.
-SAM: That's not helping my nerves, Gina.
+SAM: "It dies at fourteen"? That's not helping my nerves, Gina.
 GINA: Sorry. You'll be great, Sam, honestly. You're the most prepared person I've ever met, and you talk about interest rates in your sleep.
 NADIA: It's eight fifty, and security usually takes about ten minutes. Let's go.
 MARISOL: Wait, one second. Everybody, look at me. Whatever happens in there, we did the work: forty-two pages and four months of it. We did it.
@@ -56,13 +56,13 @@ SAM: Thank you. I'm Sam Novak, the treasurer, and I'll walk you through the numb
 SAM: Our total offer is three point one million. A community land trust buys the land for one point three, and the co-op buys the building for one point eight. On top of that, there's a four hundred thousand dollar repair reserve.
 SAM: The co-op's financing comes from four sources. There's a private nonprofit loan of one point one million and your program's loan of eight hundred thousand. Then there are grants of about two hundred thousand, plus resident down payments.
 SAM: The data shows that our monthly costs are covered, even with conservative assumptions. They're covered even if interest rates stay high, and even if one storefront sits empty for six months.
-SAM: Most important, no household pays more than it pays today, and two households actually pay less. That's on slide seven.
+SAM: Most important, no household pays more than it does today, and two households actually pay less. That's on slide seven.
 NADIA: Thank you, Sam. I'm Nadia Okafor from Harbor Commons Land Trust. We've owned the land under four co-ops since twenty nineteen, and none of them has lost a single affordable unit.
 NADIA: Our ninety-nine-year ground lease keeps this building permanently affordable. If the co-op struggles, we step in, because we provide training, oversight, and an emergency fund.
 NADIA: To sum up my part: the city's money wouldn't be helping one group of tenants once. It would be protecting seven homes and two small businesses for a century. Gina?
 GINA: Thank you. I'm Gina Russo, and I'm the advisor to the board. I work at Open Block, a nonprofit that builds tools for community groups, and I'll explain why this group is ready.
 GINA: In four months, this association held eleven meetings, all with minutes. They adopted bylaws and elected a board. They also documented forty-seven building problems, each one with dates and photos.
-GINA: They run a food pantry shift, they organized a warming room, and they spoke at the Community Board. In other words, they're not just tenants anymore. They're already managing a building without owning it.
+GINA: They staff a shift at the food pantry, they organized a warming room, and they spoke at the Community Board. In other words, they're not just tenants anymore. They're already managing a building without owning it.
 GINA: Finally, we have a training plan, so every board member will complete the land trust's co-op course by April. Sam has already started, and he has a color-coded spreadsheet to prove it.
 MARISOL: That concludes our presentation. Thank you for your time, and we're happy to take your questions.
 
@@ -82,10 +82,10 @@ GINA: We can provide that. The land trust has a nonprofit management partner tha
 MR. PATEL: Line twenty-two. Yes, I see it now. Before my third concern, a quick one about the down payments. At twenty-five hundred per household, can every household really pay that?
 SAM: Four households can pay now, but one household needs more time. We've set up a ten-month payment plan, and it's in the bylaws draft.
 MR. PATEL: Which household is it?
-MARISOL: I'd rather not say in a public document. But they've lived in the building for fifty-two years, and they've never missed a rent payment.
+MARISOL: I'd rather not say, since this goes into the public record. But they've lived in the building for fifty-two years, and they've never missed a rent payment.
 DIRECTOR LIANG: That's enough for me. Go on, Raj.
 MR. PATEL: Actually, I have one more. The bar, The Hook. Your budget depends on seven thousand a month from it, so what happens if it closes?
-GINA: I can answer that, because I have the bar's books for five years. At fourteen thousand, it closes within two years. At seven thousand, it makes a profit of about thirty-eight thousand a year.
+GINA: I can answer that, because I have five years of the bar's books. At fourteen thousand, it closes within two years. At seven thousand, it makes a profit of about thirty-eight thousand a year.
 MR. PATEL: And you're the owner's daughter, if I'm not mistaken?
 GINA: I'm the owner's daughter, so you should check my numbers twice. Honestly, I'd want you to. They're in Appendix F, along with his tax returns.
 MR. PATEL: Okay, I appreciate the honesty. Now my third concern. And this is the big one.
@@ -112,7 +112,7 @@ MARISOL: The director said it's one of the strongest applications they've seen t
 MRS. ESPOSITO: Strongest! Oh, Marisol!
 GINA: But they can't fund us without a signed agreement, and it has to be signed before March first.
 MRS. ESPOSITO: So everything depends on tomorrow.
-SAM: Everything depends on tomorrow, and on my insurance quotes. Mr. Patel caught a mistake: I put fourteen thousand, and it should be twenty.
+SAM: Everything depends on tomorrow, and on my insurance quotes. Mr. Patel caught a mistake: I put down fourteen thousand, and it should've been twenty.
 MRS. ESPOSITO: That's six thousand dollars a year, so five hundred a month. Divided by five households—
 SAM: It's a hundred a month each. I know, I already did the math in the elevator.
 NADIA: Sam, you handled it perfectly. "I'll follow up by Friday" is exactly what they want to hear.
@@ -133,8 +133,8 @@ GINA: It's a game show where you lose your home.
 NADIA: Option three is that he delays. He says, "Let's talk again in April," and waits for us to give up, and for Tommy's lease to run out.
 SAM: But April is after March first. If he delays, we lose the city money.
 MARISOL: Then we don't let him delay. We give him a deadline too, and it's our deadline, not his.
-MRS. ESPOSITO: I like this. Deadlines are like clipboards, because whoever has one is in charge.
-GINA: My phone. It's Renée from the Neighborhood Fund, so one second.
+MRS. ESPOSITO: I like this. Deadlines are like clipboards: whoever has one is in charge.
+GINA: Sorry, that's my phone. It's Renée from the Neighborhood Fund. One second.
 GINA: Renée says if the city says yes, their loan committee can approve us in two weeks. They're ready, and they read the article too.
 SAM: Everybody read the article. At this point the boiler is famous.
 MRS. ESPOSITO: The boiler is famous, Eddie is famous, and I'm famous. Biscuit is the only one in the building who isn't famous.
@@ -165,7 +165,7 @@ MRS. ESPOSITO: I'm seventy-six, Marisol, and I worked thirty years in a payroll 
   - *That's the right answer.* — 심사관이 인정할 때.
 - **격식 어휘** — *underwriter* 심사 담당자 / *purchase agreement* 매매 계약 / *letter of intent* 의향서 / *commit funds* 자금을 확약하다 / *this cycle* 이번 심사 회차 / *oversight* 감독 / *property manager* 건물 관리인
 - **Try not to accept the first offer.** — "첫 제안은 받지 마세요." 국장의 비공식 조언.
-- **The trick is the table.** — "요령은 탁자야." 손 떨리는 건 탁자 밑에 숨기면 된다는 지나의 말.
+- **The trick is the table.** — "요령은 탁자예요." 손 떨리는 건 탁자 밑에 숨기면 된다는 지나의 말.
 
 ## 낭독 포인트 (낭독하지 않음)
 
@@ -180,16 +180,16 @@ MRS. ESPOSITO: I'm seventy-six, Marisol, and I worked thirty years in a payroll 
 
 ## 한글 해석
 
-샘: 잠을 못 잤어요, 화장실에서 슬라이드를 연습하느라고요. 프리야 말로는 제가 잠꼬대를 했대요, 금리에 대해서요.
+샘: 거의 못 잤어요, 새벽 2시까지 화장실에서 슬라이드를 연습하느라고요. 프리야 말로는 제가 잠꼬대를 했대요, 금리에 대해서요.
 지나: 뭐라고 했는데요?
 샘: "6.5퍼센트, 고정." 두 번이나요, 아주 또렷하게요.
 나디아: 그건 사실 좋은 신호예요. 머리가 준비됐다는 뜻이에요.
 마리솔: 좋아요, 한 번만 더 해 봐요. 총 15분이에요. 제가 3분, 샘 4분, 나디아 3분, 지나 3분, 그리고 여유 2분이요.
-지나: 그리고 질의응답이 15분인데, 실제로 결정되는 건 거기예요. 슬라이드가 아니라요.
+지나: 그다음 질의응답이 15분이에요. 실제로 결정되는 건 거기예요. 슬라이드 때가 아니라요.
 샘: 어떤 질문이요?
 지나: 어려운 거요, 준비 못 한 종류요. 그런 게 오면 당황하지 마요. "좋은 질문입니다"라고 하고, 숨을 쉬고, 그다음에 답해요.
 샘: "좋은 질문입니다." 그다음 숨. 알겠어요.
-나디아: 그리고 답을 모르면 지어내지 마세요. "금요일까지 추가로 알려 드리겠습니다"라고 하세요. 공무원들은 그걸 존중해요, 추측을 싫어하거든요.
+나디아: 그리고 답을 모르면 지어내지 마세요. "금요일까지 추가로 알려 드리겠습니다"라고 하세요. 공무원들은 그걸 존중해요, 사람들이 짐작으로 말하는 걸 싫어하거든요.
 마리솔: 지나, 이런 거 해 봤잖아, 그렇지? 브라이트라인에서, 투자자들 앞에서.
 지나: 투자자 앞에선 소프트웨어를 팔았죠. 오늘은 사람들로 가득한 건물을 파는 거라서 더 어렵고, 더 중요해요.
 마리솔: 돌로레스는요? 같이 온다고 했는데.
@@ -200,11 +200,11 @@ MRS. ESPOSITO: I'm seventy-six, Marisol, and I worked thirty years in a payroll 
 마리솔: 지나, 토미 바 얘기를 물으면요? 정말 살아남을 수 있냐고요?
 지나: 그럼 제가 답해요, 아빠 장부를 5년 치 갖고 있으니까요. 월 7천이면 살아남고, 1만 4천이면 죽어요. 그게 이야기의 전부예요.
 나디아: 좋은 이야기네요, 간단하니까요. 심장이 뛰는 숫자죠.
-샘: 그거 긴장 푸는 데 도움 안 돼요, 지나.
-지나: 미안해요. 잘할 거예요, 샘, 진짜로요. 샘은 내가 만난 사람 중에 제일 준비된 사람이에요. 잠꼬대로 금리 얘기를 하잖아요.
+샘: "1만 4천이면 죽는다"요? 그거 긴장 푸는 데 도움 안 돼요, 지나.
+지나: 미안해요. 잘할 거예요, 샘, 진짜로요. 샘은 제가 만난 사람 중에 제일 준비된 사람이에요. 잠꼬대로 금리 얘기를 하잖아요.
 나디아: 8시 50분이에요, 보안 검색에 보통 10분쯤 걸려요. 가요.
 마리솔: 잠깐, 1초만. 다들 나 봐요. 안에서 무슨 일이 있든, 우린 할 일을 했어요. 42쪽, 넉 달이요. 우리가 해냈어요.
-지나: 해냈죠. 이제 들어가서 그 사람들이 그걸 알게 해 줘요.
+지나: 해냈죠. 이제 들어가서 그 사람들 눈에도 보이게 해 줘요.
 리앙 국장: 안녕하세요. 주민 소유 프로그램 국장 헬렌 리앙이고, 이쪽은 수석 심사 담당 라지 파텔입니다. 15분 드리고, 그다음 질문하겠습니다.
 마리솔: 감사합니다, 리앙 국장님, 그리고 안녕하십니까, 파텔 씨. 제 이름은 마리솔 레예스이고, 레드훅 코너 하우스 세입자 협회 회장입니다.
 마리솔: 오늘은 세 가지를 말씀드리겠습니다. 첫째, 문제. 둘째, 저희의 해결책. 마지막으로, 저희가 준비됐다는 이유. 그다음 동료들에게 넘기겠습니다.
@@ -222,7 +222,7 @@ MRS. ESPOSITO: I'm seventy-six, Marisol, and I worked thirty years in a payroll 
 나디아: 제 부분을 요약하겠습니다. 시의 돈은 한 무리의 세입자를 한 번 돕는 게 아닐 겁니다. 집 일곱 채와 작은 가게 두 곳을 한 세기 동안 지키는 겁니다. 지나?
 지나: 감사합니다. 이사회 자문 지나 루소입니다. 지역 단체를 위한 도구를 만드는 비영리 단체 오픈 블록에서 일하고 있고, 이 모임이 왜 준비됐는지 설명드리겠습니다.
 지나: 넉 달 동안 이 협회는 회의를 열한 번 열었고, 모두 회의록이 있습니다. 정관을 채택하고 이사회를 선출했습니다. 또 건물 문제 47개를 하나하나 날짜와 사진으로 기록했습니다.
-지나: 푸드 팬트리 봉사를 맡고, 임시 난방 쉼터를 꾸렸고, 커뮤니티 보드에서 발언했습니다. 다시 말해, 이들은 더 이상 그냥 세입자가 아닙니다. 소유하지 않은 채로 이미 건물을 관리하고 있습니다.
+지나: 푸드 팬트리에서 봉사 교대를 맡고, 임시 난방 쉼터를 꾸렸고, 커뮤니티 보드에서 발언했습니다. 다시 말해, 이들은 더 이상 그냥 세입자가 아닙니다. 소유하지 않은 채로 이미 건물을 관리하고 있습니다.
 지나: 마지막으로, 교육 계획이 있어서 모든 이사는 4월까지 랜드 트러스트의 협동조합 과정을 마칩니다. 샘은 이미 시작했고, 그 증거로 색깔별로 정리한 스프레드시트가 있습니다.
 마리솔: 이것으로 발표를 마칩니다. 시간 내 주셔서 감사하고, 기꺼이 질문 받겠습니다.
 파텔 씨: 감사합니다, 잘 정리된 발표였습니다. 우려가 세 가지 있으니 직접적으로 말씀드리죠. 첫째, 건물이 침수 구역, A구역에 있고, 2012년과 지난 10월에 잠겼습니다. 왜 시가 물에 잠기는 건물에 80만 달러를 넣어야 합니까?
@@ -239,12 +239,12 @@ MRS. ESPOSITO: I'm seventy-six, Marisol, and I worked thirty years in a payroll 
 파텔 씨: 22번 항목. 네, 이제 보이네요. 세 번째 우려 전에 계약금에 대해 짧게 하나요. 가구당 2,500이면, 모든 가구가 정말 낼 수 있습니까?
 샘: 네 가구는 지금 낼 수 있지만, 한 가구는 시간이 더 필요합니다. 10개월 분할 납부 계획을 세웠고, 정관 초안에 있습니다.
 파텔 씨: 어느 가구죠?
-마리솔: 공개 문서에서는 말씀드리지 않고 싶습니다. 다만 그 건물에서 52년을 사셨고, 월세를 한 번도 밀린 적이 없습니다.
+마리솔: 공개 기록에 남는 자리라 말씀드리지 않았으면 합니다. 다만 그 건물에서 52년을 사셨고, 월세를 한 번도 밀린 적이 없습니다.
 리앙 국장: 저는 그거면 충분해요. 계속해요, 라지.
 파텔 씨: 사실 하나 더 있습니다. 바, 더 훅이요. 예산이 그 바에서 받는 월 7천에 기대고 있는데, 문을 닫으면 어떻게 됩니까?
 지나: 그건 제가 답하겠습니다, 바 장부를 5년 치 갖고 있으니까요. 1만 4천이면 2년 안에 문을 닫습니다. 7천이면 연간 약 3만 8천의 이익이 납니다.
-파텔 씨: 그리고 제가 틀리지 않았다면, 당신이 소유주의 딸이죠?
-지나: 소유주의 딸입니다, 그러니까 제 숫자를 두 번 확인하셔야 합니다. 솔직히 저라도 그러길 원할 거예요. 세금 신고서와 함께 부록 F에 있습니다.
+파텔 씨: 그리고 제가 틀리지 않았다면, 루소 씨가 소유주의 따님이시죠?
+지나: 소유주의 딸입니다, 그러니까 제 숫자를 두 번 확인하셔야 합니다. 솔직히 그렇게 해 주셨으면 합니다. 세금 신고서와 함께 부록 F에 있습니다.
 파텔 씨: 좋습니다, 솔직하게 말씀해 주셔서 고맙습니다. 이제 세 번째 우려입니다. 이게 큰 겁니다.
 파텔 씨: 매매 계약이 없고, 매도인의 편지조차 없습니다. 팔려고 내놓지도 않은 건물을 사려고 저희에게 돈을 달라는 겁니다.
 마리솔: 맞습니다, 아직 계약은 없습니다. 하지만 내일 아침 10시에 소유주와 만납니다.
@@ -262,11 +262,11 @@ MRS. ESPOSITO: I'm seventy-six, Marisol, and I worked thirty years in a payroll 
 리앙 국장: 모두 감사하고, 내일 행운을 빌어요. 첫 제안은 받지 마세요.
 마리솔: 저흰 절대 안 받아요, 국장님. 정관에 있어요, 거의요.
 에스포지토 부인: 그래서? 다 말해 줘요. 한 시간째 여기 앉아 있었고, 차를 세 잔 마셨어요. 종업원이 날 스파이인 줄 알아요.
-마리솔: 국장이 올해 본 신청서 중 가장 강한 것 중 하나래요.
+마리솔: 국장님이 올해 본 신청서 중 가장 강한 것 중 하나래요.
 에스포지토 부인: 가장 강한! 아, 마리솔!
 지나: 근데 서명된 합의 없이는 지원할 수 없대요, 그것도 3월 1일 전에 서명해야 하고요.
 에스포지토 부인: 그럼 모든 게 내일에 달렸네요.
-샘: 모든 게 내일에, 그리고 제 보험 견적에 달렸어요. 파텔 씨가 실수를 잡았어요. 제가 1만 4천으로 잡았는데 2만이어야 한대요.
+샘: 모든 게 내일에, 그리고 제 보험 견적에 달렸어요. 파텔 씨가 실수를 잡았어요. 제가 1만 4천으로 적었는데 2만이었어야 했대요.
 에스포지토 부인: 1년에 6천 달러니까 한 달에 500이네요. 다섯 가구로 나누면—
 샘: 한 가구당 한 달 100이요. 알아요, 엘리베이터에서 벌써 계산했어요.
 나디아: 샘, 완벽하게 대처했어요. "금요일까지 추가로 알려 드리겠습니다"는 그 사람들이 듣고 싶어 하는 딱 그 말이에요.
@@ -287,8 +287,8 @@ MRS. ESPOSITO: I'm seventy-six, Marisol, and I worked thirty years in a payroll 
 나디아: 셋은 미루는 거예요. "4월에 다시 얘기합시다"라고 하고는 우리가 포기하길, 토미 계약이 끝나길 기다리는 거죠.
 샘: 근데 4월은 3월 1일 뒤예요. 미루면 시 자금을 잃어요.
 마리솔: 그럼 미루게 두지 않으면 돼요. 우리도 그 사람한테 기한을 줘요. 그 사람 기한이 아니라 우리 기한이요.
-에스포지토 부인: 마음에 드네요. 기한은 클립보드 같아요, 갖고 있는 사람이 주도권을 쥐니까요.
-지나: 전화 왔어요. 네이버후드 펀드의 르네예요, 잠깐만요.
+에스포지토 부인: 마음에 드네요. 기한은 클립보드 같아요. 갖고 있는 사람이 주도권을 쥐죠.
+지나: 죄송해요, 제 전화예요. 네이버후드 펀드의 르네예요. 잠깐만요.
 지나: 르네 말로는 시가 승인하면 자기네 대출 위원회가 2주 안에 승인할 수 있대요. 준비됐고, 그쪽도 기사를 읽었대요.
 샘: 다들 기사를 읽었네요. 이쯤 되면 보일러가 유명인이에요.
 에스포지토 부인: 보일러도 유명하고, 에디도 유명하고, 나도 유명해요. 건물에서 유명하지 않은 건 비스킷뿐이에요.
