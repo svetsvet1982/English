@@ -33,7 +33,7 @@ TASHA: People are gonna be happy about it, you know. They might even say thank y
 GINA: People are never happy, not even when the price stays the same. Then they order another one.
 TASHA: Okay. "Pint of Bud, eight dollars. Same as last year." Do you like it like that?
 GINA: Nice. But can you make the "same as last year" a little bigger, so people see it from the street?
-TASHA: Gina, a big "same" is still the same. It's exactly as same as a small one.
+TASHA: Gina, a big "same" is still a "same." It doesn't get any more same when it's bigger.
 GINA: I know, but it looks friendlier that way. My dad taught me that trick, only backward.
 TASHA: What time is it now?
 GINA: It's ten fifty-eight. We have two minutes, so put the board outside, but not in the middle of the sidewalk. Remember Dolores.
@@ -48,7 +48,7 @@ EDDIE: Not bad, sweetheart. My knee hurts, but my heart still works. And last we
 GINA: Do you want the usual?
 EDDIE: Just coffee, please. It's a weekday.
 TASHA: Are you sure? I made it myself this morning, with the good beans.
-EDDIE: Oh. In that case, I'll take it black, with no milk at all. I'll drink it black, like a man with good luck.
+EDDIE: Oh. In that case, I'll take it black, with no milk at all. Today I'm drinking it like a lucky man.
 EDDIE: Wait, what's this on the board? Eight dollars for a beer? Still, after a whole year?
 GINA: Please don't start, Eddie. It didn't go up, and that's good news for once.
 EDDIE: In nineteen seventy-four, a beer was fifty cents on this corner.
@@ -73,7 +73,7 @@ GINA: That's two dollars, Luis. Welcome to the club, because everybody here pays
 LUIS: Here you go. Keep the change.
 GINA: You gave me exactly two dollars. There's no change.
 LUIS: Then keep the feeling. Marcus taught me that one on my first day.
-EDDIE: Is it a busy morning at the shop?
+EDDIE: Busy morning over at the shop, kid?
 MARCUS: It's a busy morning, but the good kind. Six delivery guys are already waiting outside my door for the free battery checks.
 EDDIE: At eleven o'clock? What happened? Was there an accident?
 LUIS: Nothing happened, and that's the point. Now they come in before something happens, and not after, when it's too late.
@@ -105,12 +105,12 @@ NORA: No way. I just moved in next door, in the building on the left. It's my fi
 TASHA: Oh, you're the new tenant in the Lopez building! You're on the third floor, right?
 NORA: Yeah, I am. How do you know that already? I only moved in on Saturday.
 TASHA: Honey, I know everything that happens on this block.
-JESSE: It's true. She's better than the news. I learned that a year ago, sitting on this exact stool, and I was on a couch back then.
+JESSE: It's true. She's better than the news. I learned that a year ago, sitting on this exact stool, and back then I was living on a couch.
 NORA: Okay, that's good to know. Can I see a menu, please?
 GINA: The menu's on the board, right outside the door.
 NORA: Oh, I just saw it on my way in. A beer is eight dollars here?
 EDDIE: That's exactly what I said! I said it last year, and I said it again this morning!
-GINA: Do you really want a beer at eleven forty in the morning, on your first week?
+GINA: Do you really want a beer at eleven forty in the morning, in your first week?
 NORA: No, no, I was just asking, because back home it's cheaper. Can I get a breakfast sandwich?
 GINA: Sure. Bacon, egg, and cheese?
 NORA: Yes, please. On a roll, if you have one.
@@ -135,7 +135,7 @@ EDDIE: It's a long story, but I'll tell you, and it's free. Tasha always says I 
 
 MRS. ESPOSITO: Gina, excuse me. Your sign is on the sidewalk again.
 GINA: Good morning to you too, Dolores.
-MRS. ESPOSITO: Good morning. It's in the middle of the sidewalk, and people can't walk. Walter is going to write it in the minutes, you know.
+MRS. ESPOSITO: Good morning. It's in the middle of the sidewalk, and people can't get by. Walter is going to write it in the minutes, you know.
 GINA: It's a small sign, Dolores. It's only two feet wide, and it's been out there for twenty-one years.
 MRS. ESPOSITO: Two feet is still two feet. Mrs. Lopez has a stroller, you know, and now she has a new tenant on her third floor, too.
 NORA: That's me. Hi, I'm the new tenant on the third floor, and I promise I don't have a stroller.
@@ -185,25 +185,25 @@ GINA: Every day. Every single day. Welcome to The Hook.
 
 ## 한글 해석
 
-타샤: 좋은 아침, 지나. 오늘 일찍 나왔네요.
+타샤: 좋은 아침, 지나. 오늘 일찍 나왔네.
 지나: 요즘 화요일엔 늘 일찍 나와요. 화요일은 제 날이니까요. 타샤가 제시간에 온 건, 이제 새로운 부분도 아니고요.
-타샤: 하하, 퍽이나 웃기네요. 여기 이거 무슨 냄새예요?
+타샤: 하하, 퍽이나 웃기네. 여기 이거 무슨 냄새야?
 지나: 커피예요, 타샤. 10분 전에 레몬 가지러 가기 전에 새로 끓였잖아요. 기억 안 나요?
-타샤: 아, 맞다. 커피네요. 진짜 커피, 범죄가 아니라. 좋아요, 칠판 좀 도와줄래요?
+타샤: 아, 맞다. 커피네. 진짜 커피, 범죄가 아니라. 좋아, 칠판 좀 도와줄래?
 지나: 그래요. 오늘은 뭐 써요?
-타샤: 늘 똑같죠. 윙, 버거, 피시 타코, 할머니 엠파나다, 그리고 맥주 가격.
+타샤: 늘 똑같지. 윙, 버거, 피시 타코, 할머니 엠파나다, 그리고 맥주 가격.
 지나: 잠깐만요, 타샤. 8 지우지 마요. 그 자리에 그대로 있을 거니까요.
-타샤: 왜요? 유통업자가 또 값 올렸어요? 1년 전에 바로 여기 서서 "언제부터? 지난주엔 7달러였잖아"라고 했었는데.
+타샤: 왜? 유통업자가 또 값 올렸어? 1년 전에 바로 여기 서서 "언제부터? 지난주엔 7달러였잖아"라고 했었는데.
 지나: 올리긴 했어요. 케그당 50센트요. 그래도 이번엔 칠판 안 바꿔요.
-타샤: 안 바꾼다고요? 아빠라면 당장 바꿨을 텐데. 8을 9로 바꾸고, 아주 작은 9로 썼겠죠.
+타샤: 안 바꾼다고? 너희 아빠라면 당장 바꿨을 텐데. 8을 9로 바꾸고, 아주 작은 9로 썼겠지.
 지나: 올해는 월세가 안 올랐어요. 이제 7천으로 고정이거든요. 그러니까 맥주는 8달러 그대로예요. 사장으로서 제 결정이에요.
-타샤: 사람들이 좋아하겠네요, 알죠? 고맙다는 말까지 할지도 몰라요.
+타샤: 사람들이 좋아하겠다, 알지? 고맙다는 말까지 할지도 몰라.
 지나: 사람들은 절대 안 좋아해요. 가격이 그대로여도요. 그러고 나서 한 잔 더 시키죠.
-타샤: 좋아요. "버드 한 잔, 8달러. 작년과 같음." 이렇게 쓰면 돼요?
+타샤: 좋아요. "버드 한 잔, 8달러. 작년과 같음." 이렇게 쓰면 돼?
 지나: 좋네요. 근데 '작년과 같음'을 좀 크게 써 줄래요? 길에서도 보이게요.
-타샤: 지나, 크게 써도 '같음'은 같음이에요. 작게 쓴 거랑 똑같이 같아요.
+타샤: 지나, 크게 써도 '같음'은 '같음'이야. 크게 쓴다고 더 같아지진 않아.
 지나: 알아요. 그래도 그렇게 쓰면 더 친근해 보이잖아요. 아빠한테 배운 요령이에요. 거꾸로 쓴 거지만요.
-타샤: 지금 몇 시예요?
+타샤: 지금 몇 시야?
 지나: 10시 58분. 2분 남았으니까 칠판 밖에 내놔요. 근데 인도 한가운데는 말고요. 돌로레스 기억하죠.
 에디: 좋은 아침, 지나. 좋은 아침, 타샤.
 지나: 에디! 딱 맞춰 오셨네요. 다른 날 아침처럼 11시 정각이에요.
@@ -213,7 +213,7 @@ GINA: Every day. Every single day. Welcome to The Hook.
 지나: 늘 드시던 걸로요?
 에디: 커피만 줘. 평일이잖아.
 타샤: 정말요? 오늘 아침에 좋은 원두로 제가 직접 끓인 건데요.
-에디: 아. 그렇다면 우유는 하나도 넣지 말고 블랙으로. 운 좋은 남자처럼 블랙으로 마실게.
+에디: 아. 그렇다면 우유는 하나도 넣지 말고 블랙으로. 오늘은 운 좋은 남자처럼 마셔야지.
 에디: 잠깐, 칠판에 이게 뭐야? 맥주 한 잔에 8달러? 1년이 지났는데 아직도?
 지나: 제발 시작하지 마요, 에디. 안 올랐어요. 이번만큼은 좋은 소식이에요.
 에디: 1974년엔 이 모퉁이에서 맥주가 50센트였어.
@@ -226,16 +226,16 @@ GINA: Every day. Every single day. Welcome to The Hook.
 타샤: 매일 아침 그 스툴에 앉아 있는 에디처럼요.
 에디: 바로 그거야. 이건 내 스툴이고, 날 알아봐. 21년째 날 알았으니까. 그리고 이제 그 밑 바닥의 5분의 1은 내 거야.
 마커스: 지나, 벌써 열었어?
-지나: 11시부터 열었어요. 들어와요, 마커스. 안녕, 루이스. 둘째 주는 어때요?
+지나: 11시부터 열었어요. 들어와요, 마커스. 안녕하세요, 루이스. 둘째 주는 어때요?
 마커스: 커피 두 잔 포장해 줄래? 블랙으로, 설탕 없이. 하나는 내 거, 하나는 우리 직원 거. 나 이제 사장이거든.
-타샤: 와. 오늘 용기가 넘치나 봐요?
-마커스: 이제 용기 필요 없어, 타샤. 네가 커피를 끓이잖아. 토미 커피엔 용기가 필요했지만, 네 커피엔 컵만 있으면 돼.
+타샤: 와. 오늘 용기가 넘치나 봐?
+마커스: 이제 용기 필요 없어요, 타샤. 타샤가 커피를 끓이잖아요. 토미 커피엔 용기가 필요했지만, 타샤 커피엔 컵만 있으면 돼요.
 루이스: 제 건 제가 내도 돼요? 둘째 주라서, 제 월급으로 제 커피를 사고 싶어요.
 지나: 2달러예요, 루이스. 클럽에 온 걸 환영해요. 여기선 다들 결국 자기 커피는 자기가 내거든요.
 루이스: 여기요. 잔돈은 가지세요.
 지나: 딱 2달러 주셨잖아요. 잔돈이 없는데요.
 루이스: 그럼 마음만 받아 두세요. 첫날 마커스 형이 가르쳐 줬어요.
-에디: 가게 아침부터 바빠?
+에디: 가게는 아침부터 바쁘냐, 젊은이?
 마커스: 바빠요. 근데 좋은 쪽으로요. 배달 기사 여섯 명이 무료 배터리 점검 받으려고 벌써 가게 문 앞에서 기다려요.
 에디: 11시에? 무슨 일인데? 사고라도 났어?
 루이스: 아무 일도 없었어요. 그게 핵심이에요. 이제 사람들이 무슨 일이 생기기 전에 와요. 너무 늦은 다음이 아니라요.
@@ -261,7 +261,7 @@ GINA: Every day. Every single day. Welcome to The Hook.
 타샤: 아, 로페즈 씨네 건물 새 세입자구나! 3층 맞지?
 노라: 네, 맞아요. 벌써 그걸 어떻게 아세요? 토요일에 막 이사 왔는데요.
 타샤: 얘, 난 이 블록에서 일어나는 일은 다 알아.
-제시: 진짜예요. 뉴스보다 빨라요. 1년 전에 바로 이 스툴에 앉아서 배웠어요. 그땐 소파에서 지냈죠.
+제시: 진짜예요. 뉴스보다 빨라요. 1년 전에 바로 이 스툴에 앉아서 배웠어요. 그땐 남의 집 소파에서 지냈죠.
 노라: 아, 알아 둘게요. 메뉴 좀 볼 수 있을까요?
 지나: 메뉴는 칠판에 있어요. 문 바로 밖에요.
 노라: 아, 들어오면서 방금 봤어요. 여기 맥주가 8달러예요?
@@ -286,17 +286,17 @@ GINA: Every day. Every single day. Welcome to The Hook.
 지나: 우리 거예요. 건물도 우리 거고요. 여기 사는 사람들이 4월에 샀거든요. 우리 옆 문 위의 현판 보세요.
 노라: '로더 훅 협동조합.' 오늘 아침에 봤어요. 솔직히 네덜란드 빵집인 줄 알았어요.
 에디: 긴 이야기지만 들려줄게. 공짜야. 타샤가 늘 내가 팁을 이야기로 준다고 하는데, 난 팁을 아주 후하게 주는 사람이거든.
-에스포지토 부인: 지나, 실례지만. 칠판이 또 인도에 나와 있어요.
-지나: 부인도 좋은 아침이에요, 돌로레스.
-에스포지토 부인: 좋은 아침이에요. 인도 한가운데 있어서 사람들이 못 지나가요. 월터가 회의록에 적을 거예요, 알죠?
+에스포지토 부인: 지나, 실례지만. 칠판이 또 인도에 나와 있어.
+지나: 돌로레스도 좋은 아침이에요.
+에스포지토 부인: 좋은 아침. 인도 한가운데 있어서 사람들이 못 지나가잖아. 월터가 회의록에 적을 거야, 알지?
 지나: 작은 칠판이에요, 돌로레스. 폭이 2피트밖에 안 되고, 21년 동안 거기 나와 있었어요.
-에스포지토 부인: 2피트도 2피트예요. 로페즈 부인은 유모차를 끈다고요. 그리고 이제 그 집 3층에 새 세입자도 있고요.
+에스포지토 부인: 2피트도 2피트야. 로페즈 부인은 유모차를 끈다고. 그리고 이제 그 집 3층에 새 세입자도 있고.
 노라: 그게 저예요. 안녕하세요, 3층 새 세입자예요. 전 유모차 없어요, 약속해요.
 에스포지토 부인: 어머! 이 블록에 온 걸 환영해요! 난 돌로레스예요. 바로 옆 협동조합 건물 2B에 살아요. 필요한 거 있으면 뭐든 두 번 두드려요.
 노라: 제가 칠판 옮길게요. 제가 문이랑 제일 가까우니까요. 문제없어요.
 에스포지토 부인: 고마워요, 아가씨. 착한 아가씨야.
 노라: 저 스물여섯이에요. 그래도 고마워요.
-에스포지토 부인: 그리고 지나? 맥주 한 잔에 8달러? 아직도? 부끄러운 줄 알아요. 안 오른 거 알아요. 그래도 누군가는 해야 하니까 불평할 거예요.
+에스포지토 부인: 그리고 지나? 맥주 한 잔에 8달러? 아직도? 부끄러운 줄 알아. 안 오른 거 알아. 그래도 누군가는 해야 하니까 불평할 거야.
 토미: 좋은 아침, 여러분! 걱정 마, 일하러 온 거 아니야. 화요일이잖아. 그냥 부두 가는 길에 지나가는 거야.
 루카: 논노가 부두에 낚시하러 데려간대요! 디에고 형처럼 물고기 잡을 거예요!
 지나: 아빠, 화요일이에요. 약속했잖아요. 들어오기만 해 봐요.
