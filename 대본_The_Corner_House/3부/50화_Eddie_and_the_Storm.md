@@ -17,18 +17,18 @@
 
 [Scene: Sunday, 3:00 p.m. Apartment 3A. Diego sits across from Eddie with his mother's phone.]
 
-DIEGO: Eddie, can I interview you? It's for school, and it's a big project, so it counts a lot.
+DIEGO: Eddie, can I interview you? It's for school. It's a big project, so it counts a lot.
 EDDIE: An interview? Like on TV? Do I need to put on a tie?
 DIEGO: No tie. It's for social studies, and the assignment is "Interview an elder about a big event in our neighborhood."
 EDDIE: An elder. That's a nice way of saying old.
 DIEGO: Ms. Park said "elder" is a respectful word, so it's a compliment.
 EDDIE: Ms. Park is a smart woman. So what's the big event?
-DIEGO: Hurricane Sandy. It was fourteen years ago, actually, this same week.
+DIEGO: Hurricane Sandy. It was fourteen years ago this week, actually.
 EDDIE: October twenty-ninth, twenty twelve. I remember it like yesterday.
-DIEGO: I wasn't born yet. Mom says she was living in Sunset Park then, with Abuela, so she didn't see Red Hook.
-EDDIE: Then you need an elder from Red Hook, and you came to the right door.
+DIEGO: I wasn't born yet. Mom says she was living in Sunset Park then, with Abuela, so she didn't see what happened in Red Hook.
+EDDIE: Then you need an elder from Red Hook, and you've come to the right door.
 DIEGO: Okay. I'm recording on Mom's phone, because I don't have my own phone yet. Is that okay?
-EDDIE: Okay, but wait. Let me sit up straight first, because my voice is going to be in a school forever.
+EDDIE: Okay, but wait. Let me sit up straight first, because my voice is going to be at your school forever.
 DIEGO: Ready? This is an interview with Mr. Edward O'Neill. November first, twenty twenty-six.
 EDDIE: Very official. Go ahead, reporter.
 DIEGO: Question one. Where were you when the storm came?
@@ -79,19 +79,19 @@ TASHA: She refused. She said, "I have lived here fifty years. I'm not leaving my
 EDDIE: Hmm. That sounds like somebody I know.
 TASHA: That sounds like you, Eddie. Exactly like you, actually.
 DIEGO: What did the neighborhood look like after the storm?
-EDDIE: The next morning, the water had gone back to the harbor. But everything it touched was ruined, like the basements, the stores, and the cars.
+EDDIE: The next morning, the water had gone back to the harbor. But everything it touched was ruined. The basements, the stores, the cars.
 TASHA: And the smell. The water had been in the sewers, so it smelled terrible for weeks.
 EDDIE: People put everything out on the sidewalk. Couches, refrigerators, photos, whole lives, in big piles all along Van Brunt.
 DIEGO: Like the stoop sale we had?
 EDDIE: Like a stoop sale where nobody was selling and nobody was buying. People were just throwing things away.
 DIEGO: That's really sad.
-EDDIE: It was sad. But then something happened, and it was something good.
+EDDIE: It was sad. But then something happened, something good.
 DIEGO: What was it?
-EDDIE: Everybody helped everybody. The church opened a kitchen, and strangers came with shovels. The bar owner across the street gave away all his food before it went bad.
+EDDIE: Everybody helped everybody. The church opened a kitchen, and strangers came with shovels. The restaurant owner across the street gave away all his food before it went bad.
 TASHA: And what did Tommy do?
 EDDIE: Tommy opened the bar with no power, just candles and a generator from Sal. He gave away free coffee for a week. Terrible coffee, but hot.
 DIEGO: Wait, even back then, his coffee was terrible?
-EDDIE: Even then. But nobody complained, so that's the only week in history nobody complained about Tommy's coffee.
+EDDIE: Even then. But nobody complained. It's the only week in history that nobody complained about Tommy's coffee.
 TASHA: Ha! That's true, though. My mom drank three cups and said it was delicious.
 DIEGO: Question two. Did your apartment flood, even though it's on the third floor?
 EDDIE: No, the third floor was safe. But the basement had flooded completely, and the boiler was dead. We had no heat for ten days.
@@ -109,12 +109,12 @@ EDDIE: And I learned that after the water, the people are what matter. Who knock
 TASHA: That's beautiful, Eddie. Really, that's beautiful.
 EDDIE: And I learned to leave when the mayor says leave. So next time, I'll leave.
 TASHA: Will you, Eddie? Really? Would you actually go?
-EDDIE: ...Probably not. But write down that I said yes, for the school.
+EDDIE: ...Probably not. But for the school, write down that I said yes.
 DIEGO: I'll write "probably," because that's honest. Ms. Park likes it when we're honest.
 TASHA: And what about the future? The water is still coming, right? I read that sea levels are rising.
-EDDIE: The scientists say the water will be higher, a little more every year. And Red Hook is low, so we're right at the edge.
+EDDIE: The scientists say the water's going to keep rising, a little more every year. And Red Hook is low, so we're right at the edge.
 DIEGO: Will Red Hook be underwater one day?
-EDDIE: I won't see it, but you might see more floods. The city is building walls, though, and parks that can hold water near the piers.
+EDDIE: I won't be around to see it, but you'll probably see more floods. The city is building flood walls, though, and parks near the piers that can hold water.
 TASHA: They're working on the flood walls right now, by the ballfields. You can see the construction from the bus.
 DIEGO: But is it going to be enough?
 EDDIE: That's the question for your generation, kid. Not mine.
@@ -166,7 +166,7 @@ DIEGO: It's not a book, Eddie. It's a true story, and true stories are never bor
 - **과거완료의 had는 약하게** [(어)드]: *it had reached* [잇 어드 리치트], *we had lived* [위드 리브드]. 강세는 동사에.
 - **By nine, | it had reached the first floor.** — 시점 뒤에서 쉰다. 이야기꾼의 리듬.
 - 에디의 회상은 장면이 떠오르듯 천천히: *I saw a garbage can floating by. Then a chair. Then a car alarm, under the water, still beeping.* — 한 문장마다 쉼.
-- 디에고는 리포터처럼 또박또박: *Interview with Mr. Edward O'Neill. November first, twenty twenty-six.*
+- 디에고는 리포터처럼 또박또박: *This is an interview with Mr. Edward O'Neill. November first, twenty twenty-six.*
 - 타샤의 할머니 대사 인용(*I'm not leaving my home for a little water.*)은 할머니 말투를 흉내 내며.
 - **...Probably not.** — 에디가 웃으며 고백한다. 이 화의 가벼운 반전.
 
@@ -180,12 +180,12 @@ DIEGO: It's not a book, Eddie. It's a true story, and true stories are never bor
 에디: 어르신. 늙었다는 말을 예쁘게 하는 방법이네.
 디에고: 박 선생님이 "어르신"은 예의 바른 말이래요. 그러니까 칭찬이에요.
 에디: 박 선생님은 똑똑한 분이네. 그래서 큰 사건이 뭔데?
-디에고: 허리케인 샌디요. 사실 14년 전 바로 이번 주였어요.
+디에고: 허리케인 샌디요. 사실 딱 14년 전 이번 주였어요.
 에디: 2012년 10월 29일. 어제 일처럼 기억나.
-디에고: 전 아직 안 태어났어요. 엄마는 그때 할머니랑 선셋파크에 살아서 레드훅은 못 봤대요.
+디에고: 전 아직 안 태어났어요. 엄마는 그때 할머니랑 선셋파크에 살아서 레드훅에서 무슨 일이 있었는지는 못 봤대요.
 에디: 그럼 레드훅 어르신이 필요하겠네. 제대로 찾아왔다.
 디에고: 좋아요. 전 아직 휴대폰이 없어서 엄마 휴대폰으로 녹음할게요. 괜찮아요?
-에디: 좋아, 근데 잠깐. 먼저 똑바로 앉을게. 내 목소리가 학교에 영원히 남을 테니까.
+에디: 좋아, 근데 잠깐. 먼저 똑바로 앉을게. 내 목소리가 너희 학교에 영원히 남을 테니까.
 디에고: 준비됐어요? 에드워드 오닐 씨와의 인터뷰입니다. 2026년 11월 1일.
 에디: 아주 공식적이네. 시작해, 기자 양반.
 디에고: 첫 번째 질문. 폭풍이 왔을 때 어디에 계셨어요?
@@ -222,7 +222,7 @@ DIEGO: It's not a book, Eddie. It's a true story, and true stories are never bor
 에디: 타샤! 들어와, 들어와. 디에고가 학교 숙제로 나를 인터뷰하고 있어.
 타샤: 샌디 얘기요? 괜찮으면 저도 프로젝트에 뭐 좀 보태도 돼요?
 디에고: 네! 어르신 두 명! 무조건 점수 두 배예요.
-타샤: 난 어르신 아니야, 디에고. 이래 봬도 마흔다섯이야.
+타샤: 난 어르신 아니거든, 디에고. 아직 마흔다섯밖에 안 됐어.
 디에고: 죄송해요. 어르신 한 명이랑… 중간 한 명.
 타샤: 중간. 그거면 됐어. 우리 할머니는 레드훅 하우스 12층에 사셨는데, 폭풍 뒤로 3주 동안 전기가 끊겼어.
 디에고: 3주요! 불도 하나도 없이요?
@@ -236,19 +236,19 @@ DIEGO: It's not a book, Eddie. It's a true story, and true stories are never bor
 에디: 흠. 누구랑 똑같네.
 타샤: 에디랑 똑같죠. 사실 딱 에디랑요.
 디에고: 폭풍이 지나간 뒤에 동네는 어떤 모습이었어요?
-에디: 다음 날 아침엔 물이 이미 항구로 빠져 있었어. 근데 지하실, 가게, 차처럼 물이 닿은 건 다 망가졌지.
+에디: 다음 날 아침엔 물이 이미 항구로 빠져 있었어. 근데 물이 닿은 건 다 망가졌지. 지하실이며 가게며 차며.
 타샤: 그리고 냄새요. 물이 하수도를 거쳐 왔거든요. 그래서 몇 주 동안 지독한 냄새가 났어요.
 에디: 사람들이 전부 인도에 내놨어. 소파, 냉장고, 사진, 인생 전부를 밴 브런트를 따라 큰 무더기로.
 디에고: 우리가 했던 스툽 세일처럼요?
 에디: 아무도 안 팔고 아무도 안 사는 스툽 세일이었지. 사람들은 그냥 물건을 버리고 있었어.
 디에고: 정말 슬프다.
-에디: 슬펐지. 근데 그다음에 무슨 일이 일어났어. 좋은 일이.
+에디: 슬펐지. 근데 그다음에 어떤 일이 일어났어. 좋은 일이.
 디에고: 그게 뭐였어요?
-에디: 모두가 모두를 도왔어. 성당이 급식소를 열었고, 모르는 사람들이 삽을 들고 왔어. 길 건너 바 주인은 상하기 전에 음식을 전부 나눠 줬지.
+에디: 모두가 모두를 도왔어. 성당이 급식소를 열었고, 모르는 사람들이 삽을 들고 왔어. 길 건너 식당 주인은 상하기 전에 음식을 전부 나눠 줬지.
 타샤: 그럼 토미는 뭘 했어요?
 에디: 토미는 전기도 없이 촛불이랑 살이 준 발전기로 바를 열었어. 일주일 동안 공짜 커피를 줬지. 맛없지만 뜨거운 커피.
 디에고: 잠깐, 그때도 커피가 맛없었어요?
-에디: 그때도. 근데 아무도 불평 안 했어. 그러니까 토미 커피에 아무도 불평 안 한 건 역사상 그 일주일뿐이야.
+에디: 그때도. 근데 아무도 불평 안 했어. 토미 커피에 아무도 불평 안 한 건 역사상 그 일주일뿐이야.
 타샤: 하하! 근데 맞아요. 우리 엄마는 세 잔이나 마시고 맛있다고 했어요.
 디에고: 두 번째 질문. 3층인데도 에디 집이 물에 잠겼어요?
 에디: 아니, 3층은 괜찮았어. 근데 지하실이 완전히 잠겨서 보일러가 죽었지. 열흘 동안 난방이 없었어.
@@ -266,15 +266,15 @@ DIEGO: It's not a book, Eddie. It's a true story, and true stories are never bor
 타샤: 아름다워요, 에디. 정말 아름다운 말이에요.
 에디: 그리고 시장이 떠나라고 하면 떠나야 한다는 것도 배웠지. 그러니까 다음엔 떠날 거야.
 타샤: 정말요, 에디? 진짜로요? 진짜 떠나실 거예요?
-에디: …아마 안 떠나겠지. 그래도 학교에 낼 거니까 떠난다고 했다고 써.
+에디: …아마 안 떠나겠지. 그래도 학교에 낼 거니까 떠나겠다고 했다고 써.
 디에고: "아마도"라고 쓸게요. 그게 정직하니까요. 박 선생님은 우리가 정직한 걸 좋아해요.
 타샤: 그럼 미래는요? 물은 아직 오고 있잖아요. 해수면이 오르고 있다고 읽었어요.
-에디: 과학자들이 물이 매년 조금씩 더 높아질 거래. 그리고 레드훅은 낮아서 우린 딱 가장자리에 있지.
+에디: 과학자들 말로는 물이 매년 조금씩 계속 높아질 거래. 그리고 레드훅은 낮아서 우린 딱 가장자리에 있지.
 디에고: 레드훅이 언젠가 물에 잠길까요?
-에디: 난 못 보겠지만, 넌 홍수를 더 볼지도 몰라. 그래도 시에서 벽을 짓고 있어. 부두 근처엔 물을 담을 수 있는 공원도 만들고.
+에디: 난 그때까지 못 살겠지만, 넌 아마 홍수를 더 보게 될 거야. 그래도 시에서 홍수 방벽을 짓고 있어. 부두 근처엔 물을 담을 수 있는 공원도 만들고.
 타샤: 지금 야구장 옆에서 홍수 방벽 공사를 하고 있어요. 버스에서 공사하는 게 보여요.
 디에고: 근데 그걸로 충분할까요?
-에디: 그건 너희 세대의 질문이야, 꼬마야. 내 세대가 아니라.
+에디: 그건 너희 세대가 풀 문제야, 꼬마야. 우리 세대가 아니라.
 디에고: 좋아요. 마지막 질문. 샌디가 다시 온다면 뭘 다르게 하실 거예요?
 에디: 다시 온다면… 무엇보다 먼저 페기 사진부터 위층으로 옮길 거야. 지하실 상자에 있던 사진 몇 장을 잃었거든.
 디에고: 사진을 잃으셨어요? 휴대폰 말고 진짜 사진이요?
@@ -289,7 +289,7 @@ DIEGO: It's not a book, Eddie. It's a true story, and true stories are never bor
 에디: 고마워, 기자 양반. 그래서 나 A 받는 거야?
 디에고: A는 제가 받고, 에디는 쿠키 받아요. 타샤 누나한테서요.
 타샤: 나 쿠키 하나도 안 가져왔어, 디에고.
-디에고: 그럼 에스포지토 부인한테서 받아요. 그분은 늘 쿠키가 있으니까요.
+디에고: 그럼 에스포지토 할머니한테서 받아요. 그분은 늘 쿠키가 있으니까요.
 타샤: 디에고, 프로젝트는 얼마나 길게 써야 해? 몇 장이야?
 디에고: 두 장이요. 근데 이제 할 얘기가 너무 많아서 다섯 장 쓸지도 몰라요.
 에디: 다섯 장! 긴 책 싫어하는 애가!
