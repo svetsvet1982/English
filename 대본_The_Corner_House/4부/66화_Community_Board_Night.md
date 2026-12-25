@@ -19,7 +19,7 @@
 
 MRS. ESPOSITO: You write your name, your address, and "for" or "against." Then you wait for them to call you, and you get two minutes each. They're very strict about it.
 EDDIE: Two minutes? I can't even say good morning in two minutes, not properly.
-MARISOL: Then don't say good morning, Eddie, say good evening, because it's seven p.m.
+MARISOL: Then don't say good morning, Eddie. Say good evening, because it's almost seven p.m.
 JESSE: Okay, I wrote my speech, and it's three minutes long. I timed it in the shower this morning.
 MARISOL: Then cut one minute, and cut the jokes. Board members don't laugh, they take notes.
 JESSE: Cut the jokes? If I cut the jokes, what's left?
@@ -28,7 +28,7 @@ FRANKIE: Hey, everybody. Eddie, Dolores, Marisol. Yes, I'm here, so please don't
 MARISOL: Frankie! Are you speaking tonight?
 FRANKIE: I am, and I'm speaking for. In favor of the towers, I mean. I'm sorry, but I have to be honest with you.
 EDDIE: For? Frankie, you're a Red Hook guy! Those towers will block the sun, and the harbor too.
-FRANKIE: Eddie, I'm a painter. Two towers, eight hundred twenty apartments, so do you know how many walls that is? That's three years of work for my guys, and for a lot of other guys.
+FRANKIE: Eddie, I'm a painter. Two towers, eight hundred twenty apartments. Do you know how many walls that is? That's three years of work for my guys, and for a lot of other guys.
 MARISOL: That's a fair point, and jobs matter. I'm not going to fight you on jobs.
 FRANKIE: Thank you. And my nephew needs an apartment. He's twenty-six, and he lives in my mother's basement, right next to the boiler.
 MRS. ESPOSITO: Then speak, Frankie, because that's what this is for. Everybody gets two minutes, even the people who are wrong.
@@ -40,7 +40,7 @@ MRS. ESPOSITO: Connie has always been a realist.
 JESSE: Wait, who's presenting for the developer? On the screen it says "Coastline Partners," but I've never heard of them.
 MARISOL: Look at the stage, third chair from the left. The man in the gray suit.
 EDDIE: Is that... the suit man? The one who drank Tommy's coffee at the bar?
-MARISOL: That's Grant Whitlock. Harborline is an investor in this project, and I found it last night in the city filings, on page thirty-one.
+MARISOL: That's Grant Whitlock. Harborline is an investor in this project. I found it last night in the city filings, on page thirty-one.
 JESSE: Wait. So the same company that let our boiler die is building eight hundred apartments?
 MARISOL: Yes, the very same company. That's why they need cash, and that's why they want our building sold, fast.
 
@@ -61,9 +61,9 @@ EDDIE: Good evening. My name is Edward O'Neill. I've lived on Van Brunt Street s
 EDDIE: I'm not against housing. I'm against building thirty floors on land that floods. I watched that pier go underwater in twenty twelve, and the water came up Van Brunt like a river.
 EDDIE: Mr. Whitlock says he'll raise the ground floor eight feet, and that's good. But what about the streets around it, and the old buildings next door? The water doesn't stop at the property line.
 CHAIR: Thirty seconds, Mr. O'Neill.
-EDDIE: Thirty seconds, okay. In closing. These towers will stand for a hundred years, and I won't, but the water will. So please, think about the water. Thank you.
+EDDIE: Thirty seconds, okay. In closing: these towers will stand for a hundred years. I won't, but the water will. So please, think about the water. Thank you.
 CHAIR: Thank you, sir. Our next speaker is Marcus Bell.
-MARCUS: Good evening, I'm Marcus Bell, and I own Bell Bikes on Van Brunt. I'll be quick. I'm not for or against, because I'm for conditions.
+MARCUS: Good evening, I'm Marcus Bell, and I own Bell Bikes on Van Brunt. I'll be quick. I'm not for or against. I'm for conditions.
 MARCUS: Eight hundred new homes could mean a thousand new delivery orders a day. Those delivery workers will need safe places to charge their batteries, places to rest, and bathrooms.
 MARCUS: If you approve this, put a charging station in the plan, in writing. And build bike lanes that connect to the rest of Brooklyn, not lanes that end at a fence. Thank you.
 
@@ -77,18 +77,18 @@ MRS. ESPOSITO: What I'm interested in is how his company keeps promises. His com
 MRS. ESPOSITO: Trash left on the sidewalk by their contractor. A roof that leaked into a child's kitchen. No snow removal. And yesterday, no heat, with an eighty-three-year-old man at fifty-one degrees.
 WHITLOCK: Madam Chair, point of order. This hearing is about Pier Seven, not about a separate property.
 CHAIR: Mrs. Esposito, please keep your comments to the application.
-MRS. ESPOSITO: I am, Madam Chair, because I'm talking about the applicant's track record. If you can't keep one boiler running, how will you keep a flood wall standing?
+MRS. ESPOSITO: I am, Madam Chair, because I'm talking about the applicant's track record. If they can't keep one boiler running, how will they keep a flood wall standing?
 CHAIR: Thirty seconds.
 MRS. ESPOSITO: In closing: I urge the board to require written, enforceable commitments. Not promises, but contracts, with penalties. Thank you for your time.
 CHAIR: Thank you, Mrs. Esposito. Please, everyone, no clapping, or we'll be here all night. Next, Jesse Moore.
 JESSE: Hi, good evening. My name is Jesse Moore. I'm thirty-one, and I've lived in Brooklyn for four years, in six different apartments.
 JESSE: I'm going to say something unpopular in this room: we need more housing, a lot more. I slept on a couch for months, and I've seen forty people line up for one studio.
-JESSE: So I'm not against towers. But I'm asking, affordable for whom? Twenty-five percent "affordable" usually means affordable to someone making ninety thousand dollars a year, and most people in Red Hook don't make that.
+JESSE: So I'm not against towers. But I'm asking: affordable for whom? Twenty-five percent "affordable" usually means affordable to someone making ninety thousand dollars a year, and most people in Red Hook don't make that.
 JESSE: I urge the board to ask for deeper affordability, with more apartments for people making forty or fifty thousand. Delivery workers, bartenders, nurses' aides, the people who already live here.
 JESSE: That's my point, and I cut the jokes, by the way. There were four, and they were good. Thank you.
 CHAIR: Thank you, Mr. Moore. Next, Marisol Reyes.
 MARISOL: Good evening. My name is Marisol Reyes. I'm a paralegal, and I'm the president of a tenant association on Van Brunt Street. I'll use my two minutes for one question.
-MARISOL: Mr. Whitlock, your company is asking us to trust you with eight hundred families. Yesterday, the city issued a violation for no heat in our building, because Harborline refused to replace a boiler while we're trying to buy the building.
+MARISOL: Mr. Whitlock, your company is asking us to trust you with eight hundred families. Yesterday, the city issued a violation for no heat in our building, because Harborline refused to replace a dead boiler while we're trying to buy the building.
 WHITLOCK: Madam Chair—
 MARISOL: My question is simple. Will Coastline Partners commit, in writing, to replace any failed heating system within forty-eight hours, in every building it owns, including ours?
 CHAIR: Mr. Whitlock, would you like to respond? Briefly, please.
@@ -106,11 +106,11 @@ MARCUS: "For, with conditions" is the most Brooklyn position there is.
 EDDIE: In my day, you were for or you were against. And then you went to the bar and argued about it until two a.m.
 PRIYA: That still happens, Eddie. It's called The Hook.
 FRANKIE: And what about Marisol? "Future tense"? She destroyed him up there.
-JESSE: With grammar. She destroyed him with grammar, which is the most impressive thing I've ever seen.
+JESSE: With grammar. She destroyed him with grammar. That's the most impressive thing I've ever seen.
 FRANKIE: Did you see the board when Dolores was talking? The guy on the end actually stopped texting.
 MARCUS: And the woman next to the chair wrote something down, twice.
 PRIYA: There's a reporter here too, from a Brooklyn news site. She asked me for Dolores's phone number.
-EDDIE: Don't give it to her, because Dolores will talk for three hours, and the reporter will miss her deadline.
+EDDIE: Don't give it to her. Dolores will talk for three hours, and the reporter will miss her deadline.
 PRIYA: Too late. Dolores already gave it to her herself, along with her email and the list.
 JESSE: So what happens now? Does the board vote tonight?
 MARCUS: No, next month. And it's only advisory, because the City Council makes the final decision.
@@ -121,7 +121,7 @@ PRIYA: Okay, the break's over, so let's go back in. We've got two more hours of 
 [Scene: 9:40 p.m. The sidewalk outside the school. Cold wind off the harbor. People walk away in small groups. Whitlock approaches Marisol and Priya as they leave.]
 
 WHITLOCK: Ms. Reyes, do you have a minute? Without a microphone this time.
-MARISOL: Mr. Whitlock. This is Priya Shah, our vice president, and she'll stay.
+MARISOL: Mr. Whitlock. This is Priya Shah, our vice president, and she's staying.
 PRIYA: Hi. I'm the one who wasn't on the agenda.
 WHITLOCK: That was quite a performance in there. You made me look bad in front of the board, and in front of a reporter.
 MARISOL: I asked a question, Mr. Whitlock. You chose the answer.
@@ -170,13 +170,13 @@ PRIYA: That's cruel. I love it.
   - *track record* 실적, 과거 행적 / *enforceable commitments* 강제할 수 있는 약속
 - **Future tense. Present tense.** — 마리솔의 문법 공격. "will meet(맞출 것이다)"는 미래, "doesn't meet(못 맞추고 있다)"는 현재.
 - **That was quite a performance.** — "대단한 연기였네요." 비꼬는 칭찬.
-- **Everybody gets two minutes. Even the people who are wrong.** — 부인이 말하는 민주주의.
+- **Everybody gets two minutes, even the people who are wrong.** — 부인이 말하는 민주주의.
 
 ## 낭독 포인트 (낭독하지 않음)
 
 - 공적 발언 톤: 첫 문장은 천천히, 또렷하게. *Good evening. | My name is Edward O'Neill.* — 이름 앞뒤로 쉰다.
 - 2분 안에 끊어 읽기: 한 문장에 하나의 생각. 문장과 문장 사이를 짧게, 단락과 단락 사이를 길게.
-- *In closing.*은 말투를 바꾸는 신호다. 속도를 늦추고 목소리를 낮춘다.
+- *In closing*은 말투를 바꾸는 신호다. 속도를 늦추고 목소리를 낮춘다.
 - 휘틀록의 발표는 매끈하고 자신감 있게, 숫자를 또박또박: *eight hundred and twenty homes.*
 - 마리솔의 *Will meet. Future tense. | Our building doesn't meet them now. Present tense.* — 짧게 끊어 대비시킨다.
 - 마지막 인도 장면은 바람 속에서 조금 더 크게, 그러나 긴장된 낮은 목소리로.
@@ -187,7 +187,7 @@ PRIYA: That's cruel. I love it.
 
 에스포지토 부인: 이름, 주소, 그리고 '찬성'이나 '반대'를 써요. 그다음 부를 때까지 기다리는 거고, 한 사람당 2분이에요. 아주 엄격해요.
 에디: 2분? 난 2분 안에 좋은 아침 인사도 제대로 못 해.
-마리솔: 그럼 좋은 아침 하지 마세요, 에디. 좋은 저녁이라고 하세요. 저녁 7시니까요.
+마리솔: 그럼 좋은 아침 하지 마세요, 에디. 좋은 저녁이라고 하세요. 곧 저녁 7시니까요.
 제시: 좋아, 연설문 썼어요. 3분짜리예요. 오늘 아침 샤워하면서 시간 재 봤어요.
 마리솔: 그럼 1분 잘라. 농담도 자르고. 보드 위원들은 안 웃어. 메모를 하지.
 제시: 농담을 자르라고요? 농담 자르면 뭐가 남아요?
@@ -196,10 +196,10 @@ PRIYA: That's cruel. I love it.
 마리솔: 프랭키! 오늘 발언하세요?
 프랭키: 해요. 그리고 찬성 쪽이에요. 타워 찬성이요. 미안하지만 솔직해야 해서요.
 에디: 찬성? 프랭키, 너 레드훅 사람이잖아! 그 타워들이 햇빛을 가릴 거야. 항구도.
-프랭키: 에디, 난 페인트공이에요. 타워 두 동, 820세대, 그게 벽이 몇 개인지 알아요? 우리 직원들한테, 그리고 다른 많은 사람들한테 3년 치 일이에요.
+프랭키: 에디, 난 페인트공이에요. 타워 두 동, 820세대. 그게 벽이 몇 개인지 알아요? 우리 직원들한테, 그리고 다른 많은 사람들한테 3년 치 일이에요.
 마리솔: 일리 있어요. 일자리는 중요하죠. 일자리 문제로는 안 싸울게요.
 프랭키: 고마워. 그리고 우리 조카가 집이 필요해. 스물여섯인데, 우리 엄마 지하실에 살아. 보일러 바로 옆에서.
-에스포지토 부인: 그럼 발언해요, 프랭키. 이게 그러라고 있는 거니까요. 다들 2분씩 받아요. 틀린 사람들도요.
+에스포지토 부인: 그럼 발언해요, 프랭키. 그러라고 있는 자리니까요. 다들 2분씩 받아요. 틀린 사람들도요.
 프랭키: 잠깐, 내가 틀렸다고 생각해요?
 프랭키: 반쯤 맞았다고요? 좋아요, 얼굴에 쓰여 있네요. 그거면 됐어요. 돌로레스한테 들으면 칭찬이죠.
 에디: 네가 타워 찬성인 거 너희 엄마도 아셔?
@@ -226,7 +226,7 @@ PRIYA: That's cruel. I love it.
 에디: 저는 주택에 반대하지 않습니다. 물에 잠기는 땅에 30층을 짓는 것에 반대합니다. 2012년에 그 부두가 물에 잠기는 걸 봤고, 물이 강처럼 밴 브런트를 거슬러 올라왔습니다.
 에디: 휘틀록 씨는 1층을 8피트 높이겠다고 하는데, 좋습니다. 그런데 주변 도로는요? 옆의 오래된 건물들은요? 물은 부지 경계선에서 멈추지 않습니다.
 의장: 30초 남았습니다, 오닐 씨.
-에디: 30초, 알겠습니다. 마지막으로. 이 타워들은 100년을 서 있을 겁니다. 저는 그렇지 못하겠지만 물은 그럴 겁니다. 그러니 부디 물을 생각해 주십시오. 감사합니다.
+에디: 30초, 알겠습니다. 마지막으로, 이 타워들은 100년을 서 있을 겁니다. 저는 그렇지 못하겠지만 물은 그럴 겁니다. 그러니 부디 물을 생각해 주십시오. 감사합니다.
 의장: 감사합니다, 선생님. 다음 발언자는 마커스 벨 씨입니다.
 마커스: 안녕하십니까, 마커스 벨이고, 밴 브런트에서 벨 바이크를 운영합니다. 짧게 하겠습니다. 저는 찬성도 반대도 아닙니다. 조건부 찬성입니다.
 마커스: 새 주택 800세대면 하루 배달 주문이 천 건 늘어날 수도 있습니다. 그 배달 노동자들에겐 배터리를 안전하게 충전할 곳, 쉴 곳, 그리고 화장실이 필요할 겁니다.
@@ -250,7 +250,7 @@ PRIYA: That's cruel. I love it.
 제시: 그게 제 요점이고, 참고로 농담은 잘랐습니다. 네 개였는데, 괜찮았어요. 감사합니다.
 의장: 감사합니다, 무어 씨. 다음, 마리솔 레예스 씨.
 마리솔: 안녕하십니까. 제 이름은 마리솔 레예스입니다. 법률 보조원이고, 밴 브런트 스트리트 세입자 협회 회장입니다. 제 2분은 질문 하나에 쓰겠습니다.
-마리솔: 휘틀록 씨, 당신 회사는 800가족을 맡겨 달라고 하고 있습니다. 어제 시는 우리 건물의 난방 없음에 위반 딱지를 발부했습니다. 우리가 건물을 사려 하는 동안 하버라인이 보일러 교체를 거부했기 때문입니다.
+마리솔: 휘틀록 씨, 귀사는 800가족을 맡겨 달라고 하고 있습니다. 어제 시는 우리 건물의 난방 없음에 위반 딱지를 발부했습니다. 우리가 건물을 사려 하는 동안 하버라인이 고장 난 보일러 교체를 거부했기 때문입니다.
 휘틀록: 의장님—
 마리솔: 제 질문은 간단합니다. 코스트라인 파트너스는 소유한 모든 건물에서, 우리 건물을 포함해, 고장 난 난방 시스템을 48시간 안에 교체하겠다고 서면으로 약속하겠습니까?
 의장: 휘틀록 씨, 답변하시겠습니까? 짧게 부탁드립니다.
@@ -265,7 +265,7 @@ PRIYA: That's cruel. I love it.
 에디: 내 때는 찬성이든 반대든 둘 중 하나였어. 그러고 나서 바에 가서 새벽 2시까지 그걸로 싸웠지.
 프리야: 그건 아직도 그래요, 에디. 그걸 더 훅이라고 하죠.
 프랭키: 그리고 마리솔은 어때? '미래 시제'? 저 위에서 완전히 박살 냈잖아.
-제시: 문법으로요. 문법으로 박살 냈어요. 제가 본 것 중에 제일 인상적이었어요.
+제시: 문법으로요. 문법으로 박살 냈어요. 제가 본 것 중에 제일 인상적인 장면이었어요.
 프랭키: 돌로레스 얘기할 때 보드 봤어? 끝에 앉은 남자가 진짜로 문자를 멈췄어.
 마커스: 그리고 의장 옆 여자는 뭔가를 적었어. 두 번이나.
 프리야: 기자도 와 있어요. 브루클린 뉴스 사이트에서요. 돌로레스 전화번호를 물어봤어요.
@@ -277,22 +277,22 @@ PRIYA: That's cruel. I love it.
 에디: 할 수는 있지. 근데 보통은 안 해. 추운 밤에 이백 명이 나타나면 말이야. 원래 그렇게 돌아가는 거야.
 프리야: 자, 휴식 끝났어요. 다시 들어가요. 연설 두 시간 더 남았어요.
 휘틀록: 레예스 씨, 잠깐 시간 있어요? 이번엔 마이크 없이요.
-마리솔: 휘틀록 씨. 이쪽은 우리 부회장 프리야 샤예요. 같이 있을 거예요.
+마리솔: 휘틀록 씨. 이쪽은 우리 부회장 프리야 샤예요. 같이 있을게요.
 프리야: 안녕하세요. 안건에 없던 사람이에요.
 휘틀록: 안에서 대단한 연기였어요. 보드 앞에서, 기자 앞에서 날 나쁘게 보이게 했어요.
-마리솔: 전 질문을 했을 뿐이에요, 휘틀록 씨. 답은 당신이 고른 거고요.
-휘틀록: 그건 맞네요. 이봐요, 직설적으로 말할게요. 당신들 의향서가 12월에 왔는데, 제 파트너들은 비웃었어요. 세입자들이 건물을 산다고? 랜드 트러스트랑? 진지하게 받아들이지 않았죠.
+마리솔: 전 질문을 했을 뿐이에요, 휘틀록 씨. 답은 휘틀록 씨가 고른 거고요.
+휘틀록: 그건 맞네요. 이봐요, 직설적으로 말할게요. 그쪽 의향서가 12월에 왔는데, 제 파트너들은 비웃었어요. 세입자들이 건물을 산다고? 랜드 트러스트랑? 진지하게 받아들이지 않았죠.
 프리야: 그럼 지금은요?
 휘틀록: 지금은 위반 딱지에, 긴급 수리 청구서에, 시 조사관까지 있어요. 문제 마흔여섯 건 목록을 가진 부인이 있고, 레드훅 '보일러 전쟁'을 쓰고 싶어 하는 기자도 있어요.
 마리솔: 사실 마흔일곱 건이에요. 오늘 밤 하나 더 추가하셨거든요. "신청자가 여든세 살 발언자를 방해함." 에디 얘기예요.
 휘틀록: 하지만 난 오닐 씨를 방해하지 않았어요.
 마리솔: 그분이 말씀하시는 동안 휴대폰을 보셨잖아요. 부인은 그걸 방해로 봐요.
-휘틀록: …틀린 말은 아니네요. 좋아요, 제안할게요. 다음 주에 회의를 하죠. 당신네 이사회와 우리 변호사만요. 당신들 제안에 대해 얘기하려고요. 그리고 우리 제안도요.
+휘틀록: …틀린 말은 아니네요. 좋아요, 제안할게요. 다음 주에 회의를 하죠. 그쪽 이사회와 우리 변호사만요. 그쪽 제안에 대해 얘기하려고요. 그리고 우리 제안도요.
 프리야: '우리 제안도'요? 잠깐, 제안이 있어요?
 휘틀록: 역제안이 있어요. 마음에 안 드시겠지만 진짜예요. 화요일 오전 10시, 미드타운 우리 사무실에서요.
 마리솔: 미드타운 말고요. 여기, 레드훅, 더 훅에서 오전 10시에요. 토미가 커피를 내릴 거예요.
 휘틀록: 토미 커피요? 레예스 씨, 그건 협상 전술이에요. 알면서.
-마리솔: 모든 게 협상 전술이죠, 휘틀록 씨. 그걸 가르쳐 준 게 당신이고요. 화요일 오전 10시.
+마리솔: 모든 게 협상 전술이죠, 휘틀록 씨. 그걸 가르쳐 준 게 휘틀록 씨고요. 화요일 오전 10시.
 휘틀록: 좋아요, 화요일로 하죠. 하지만 커피는 내가 가져올게요.
 프리야: 겁먹었어요. 방금 그 얼굴 봤어요?
 마리솔: 겁먹은 게 아니라 계산하는 거야. 한 달 이자 2만 1천, 거기에 보일러, 거기에 기자. 계산하고 있는 거지.
