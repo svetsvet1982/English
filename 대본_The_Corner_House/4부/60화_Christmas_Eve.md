@@ -112,9 +112,9 @@ TOMMY: At the bar? Why would you be angry at the bar?
 GINA: Because you were always there. You missed my school plays, my recitals, and my soccer games. Mom came, but you were pouring beer.
 TOMMY: Gina...
 GINA: I was Mary in the Christmas pageant in third grade, and I had one line: "Is there any room at the inn?" I looked for you, but you weren't there.
-TOMMY: I remember that night. It was a Friday, and Ramon called in sick, so I couldn't close.
+TOMMY: I remember that night. It was a Friday, back when I was tending bar at Sullivan's on Court Street. The other guy called in sick, so I couldn't leave.
 GINA: I know that now, but I didn't know it then. I just knew that the seat next to Mom was empty.
-TOMMY: I should have been there. I should have closed the bar, just for one Friday. I'm sorry, sweetheart. That apology is twenty-six years late, but I owe it to you.
+TOMMY: I should have been there. I should have walked out, just for one Friday, and let them fire me. I'm sorry, sweetheart. That apology is twenty-six years late, but I owe it to you.
 GINA: You did your best. I know you did, because you were keeping us alive: the rent, the school, and later, Mom's medicine.
 TOMMY: But you were eight, and an eight-year-old doesn't care about rent. She cares about the empty seat.
 GINA: Okay. Thank you for saying that. I didn't know I needed to hear it. But I really did, Dad.
@@ -270,9 +270,9 @@ TOMMY: And she'd be right, because she was always right. Come on, it's midnight.
 지나: 아빠가 늘 거기 있었으니까요. 학교 연극, 발표회, 축구 경기를 다 놓쳤잖아요. 엄마는 왔지만, 아빠는 맥주를 따르고 있었어요.
 토미: 지나…
 지나: 3학년 때 성탄극에서 마리아였는데, 대사가 하나 있었어요. "여관에 방 있나요?" 아빠를 찾았는데, 아빠는 없었어요.
-토미: 그날 밤 기억나. 금요일이었는데, 라몬이 아파서 못 나왔어. 그래서 문을 닫을 수가 없었어.
+토미: 그날 밤 기억나. 금요일이었고, 코트 스트리트 설리번스에서 바텐더로 일하던 때였지. 같이 일하던 친구가 아파서 못 나오는 바람에 자리를 뜰 수가 없었어.
 지나: 지금은 알지만, 그때는 몰랐어요. 그냥 엄마 옆자리가 비어 있다는 것만 알았어요.
-토미: 내가 거기 있었어야 했는데. 금요일 하루쯤은 바 문을 닫았어야 했어. 미안하다, 얘야. 26년 늦은 사과지만, 너한테 꼭 해야 할 사과야.
+토미: 내가 거기 있었어야 했는데. 금요일 하루쯤은 잘릴 각오하고 박차고 나왔어야 했어. 미안하다, 얘야. 26년 늦은 사과지만, 너한테 꼭 해야 할 사과야.
 지나: 아빠는 최선을 다했어요. 알아요. 우릴 먹여 살리고 있었잖아요. 월세, 학교, 나중엔 엄마 약까지.
 토미: 그래도 넌 여덟 살이었고, 여덟 살짜리는 월세 같은 거 신경 안 써. 빈자리를 신경 쓰지.
 지나: 그래요. 그렇게 말해 줘서 고마워요. 그 말이 필요했는지 몰랐어요. 근데 정말 필요했어요, 아빠.
