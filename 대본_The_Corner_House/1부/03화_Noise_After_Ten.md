@@ -78,7 +78,7 @@ MRS. ESPOSITO: If I hear that music again tonight, I'm calling 311.
 KYLE: You'd call the city about a party? Seriously?
 MRS. ESPOSITO: I've called before, and I'll call again. I have the app on my phone.
 JESSE: You won't need to call. I promise.
-MRS. ESPOSITO: Good. And please close the windows, because sound goes down, too.
+MRS. ESPOSITO: Good. And please close the windows. Sound travels down, too.
 JESSE: Yes, ma'am. Good night, and sorry again.
 
 [The door across the hall opens. Eddie, in pajamas.]
@@ -118,7 +118,7 @@ JESSE: No "but." Okay, I've got it.
 TOMMY: Here she comes now. Good luck, kid, and remember what I said.
 MRS. ESPOSITO: Good morning, Tommy. Is my package here?
 TOMMY: It's right here, Dolores. Safe and sound.
-MRS. ESPOSITO: Thank you. The porch pirates took my last one from the front steps.
+MRS. ESPOSITO: Thank you. Porch pirates took my last one right off the front steps.
 JESSE: Good morning, Mrs. Esposito. How are you today?
 MRS. ESPOSITO: Oh. It's you. Good morning to you.
 JESSE: Could I talk to you for a minute, please?
@@ -130,7 +130,7 @@ MRS. ESPOSITO: Hm. And what about your friend? Is he sorry too?
 JESSE: He's... sleeping right now. But he will be sorry. I'll make sure of it.
 MRS. ESPOSITO: And what's in the box?
 JESSE: It's cannoli from Court Street. I wasn't sure what kind you like.
-MRS. ESPOSITO: You chose correctly. Are they pistachio?
+MRS. ESPOSITO: That depends. Are they pistachio?
 JESSE: There are two pistachio and two chocolate chip.
 MRS. ESPOSITO: Well. That's a very good apology, young man.
 TOMMY: I told him what to do, Dolores. No excuses.
@@ -167,7 +167,7 @@ TOMMY: See, kid? No "but." It works every time.
 
 ## 낭독 포인트 (낭독하지 않음)
 
-- **Could you** → [쿠쥬], **Would you** → [우쥬], **Did they** → [디데이]. d와 y가 만나면 [쥬]가 된다.
+- **Could you** → [쿠쥬], **Would you** → [우쥬]. d와 y가 만나면 [쥬]가 된다. **Did they**는 d를 거의 삼켜 [디데이]처럼 읽는다.
 - **문장 강세로 감정 싣기**: "I read the lease. **Twice.**" / "**Lower** isn't enough." / "It's **also** a Thursday." 강조할 단어 하나만 세게, 나머지는 낮게.
 - **311**은 "three-one-one"으로 하나씩 읽는다. *twelve-oh-one*의 oh도 마찬가지.
 - 에스포지토 부인은 화가 나도 목소리를 높이지 않고 천천히, 또박또박. 카일은 빠르고 들떠서, 제시는 작고 미안한 목소리.
@@ -223,7 +223,7 @@ TOMMY: See, kid? No "but." It works every time.
 제시: 이해해요. 맞는 말씀이에요. 조용히 해야죠.
 에스포지토 부인: 난 6시에 일어나야 해요. 노인 복지관에서 봉사하거든요.
 제시: 와, 정말 이르시네요. 죄송해요, 몰랐어요.
-에스포지토 부인: 그리고 옆집 오닐 씨는 여든두 살이에요. 잠을 주무셔야 해요.
+에스포지토 부인: 그리고 옆집 오닐 씨는 여든두 살이에요. 푹 주무셔야 해요.
 카일: 알았어요, 알았어요. 조금 줄일게요.
 에스포지토 부인: 줄이는 걸론 안 돼요. 꺼 주셨으면 해요.
 카일: 끄라고요? 제 생일 파티에서 음악을 끄라고요?
@@ -235,9 +235,9 @@ TOMMY: See, kid? No "but." It works every time.
 카일: 파티 때문에 시에 신고를 한다고요? 진짜로요?
 에스포지토 부인: 전에도 했고, 또 할 거예요. 휴대폰에 앱도 있어요.
 제시: 신고하실 일 없을 거예요. 약속해요.
-에스포지토 부인: 좋아요. 그리고 창문 좀 닫아요. 소리는 아래로도 내려가니까.
+에스포지토 부인: 좋아요. 그리고 창문 좀 닫아요. 소리는 아래로도 내려가요.
 제시: 네, 부인. 안녕히 주무세요. 다시 한번 죄송해요.
-에디: 돌로레스? 복도에 있는 거 당신이야?
+에디: 돌로레스? 복도에 있는 거 자네야?
 에스포지토 부인: 에디! 왜 안 자고 있어요? 쟤들 때문에 깼어요?
 에디: 아니, 자고 있진 않았어. 하키 경기를 보고 있었는데, 하키 소리가 안 들리더라고.
 제시: 아이고. 정말 죄송해요, 에디. 이제 조용히 할게요, 진짜로요.
@@ -269,7 +269,7 @@ TOMMY: See, kid? No "but." It works every time.
 토미: 지금 오신다. 행운을 빈다, 젊은이. 내 말 잊지 말고.
 에스포지토 부인: 좋은 아침이에요, 토미. 내 택배 왔어요?
 토미: 바로 여기 있어요, 돌로레스. 무사히 잘 있어요.
-에스포지토 부인: 고마워요. 지난번 건 택배 도둑이 현관 계단에서 가져갔거든요.
+에스포지토 부인: 고마워요. 지난번 건 택배 도둑이 현관 계단에서 그대로 집어 갔거든요.
 제시: 안녕하세요, 에스포지토 부인. 오늘 잘 지내세요?
 에스포지토 부인: 아. 학생이군요. 안녕하세요.
 제시: 잠깐 얘기 좀 할 수 있을까요?
@@ -281,10 +281,10 @@ TOMMY: See, kid? No "but." It works every time.
 제시: 걔는… 지금 자고 있어요. 그래도 미안해할 거예요. 제가 꼭 그렇게 만들게요.
 에스포지토 부인: 그리고 상자엔 뭐가 들었어요?
 제시: 코트 스트리트에서 산 카놀리요. 어떤 걸 좋아하실지 몰라서요.
-에스포지토 부인: 잘 골랐네요. 피스타치오예요?
+에스포지토 부인: 그건 봐야 알죠. 피스타치오예요?
 제시: 피스타치오 두 개, 초코칩 두 개요.
-에스포지토 부인: 이런. 아주 훌륭한 사과네요, 젊은이.
-토미: 내가 어떻게 하라고 말해 줬죠, 돌로레스. 핑계 금지라고.
+에스포지토 부인: 어머. 아주 훌륭한 사과네요, 젊은이.
+토미: 내가 가르쳐 준 거예요, 돌로레스. 핑계 대지 말라고.
 에스포지토 부인: 남의 일에 신경 끄세요, 토미.
 토미: 내 일 맞아요, 돌로레스. 내 바잖아요.
 에스포지토 부인: 제시, 사과 받을게요. 그런데 부탁이 하나 있어요.
