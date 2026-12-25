@@ -130,7 +130,7 @@ MRS. ESPOSITO: And there's the new one, still in the box. They're putting it in 
 DIEGO: The new one is huge! It looks like a robot!
 EDDIE: Put your hand on the old one, Diego, and feel it. It's warm.
 DIEGO: It's warm, and it's shaking a little bit.
-EDDIE: That's because it's tired. It's worked for thirty-five years. It kept Peggy warm, and me, and your mother when she was pregnant with you.
+EDDIE: That's because it's tired. It's worked for thirty-five years. It kept Peggy warm, and me, and your mother, and you, ever since you were a baby.
 MRS. ESPOSITO: And it froze you in January too, if you remember.
 EDDIE: Nobody's perfect, Dolores, not even boilers. Thank you, old boiler. You can finally rest next week.
 MRS. ESPOSITO: Will you miss it? Tell me honestly.
@@ -283,7 +283,7 @@ EDDIE: It's not trouble, Dolores, it's a story. There's always one more story in
 디에고: 새 거 엄청 커요! 로봇 같아요!
 에디: 옛날 거에 손 대 봐, 디에고. 느껴 봐. 따뜻하지.
 디에고: 따뜻해요. 그리고 조금 떨려요.
-에디: 지쳐서 그래. 35년을 일했거든. 페기도, 나도, 너를 가졌을 때의 너희 엄마도 따뜻하게 해 줬지.
+에디: 지쳐서 그래. 35년을 일했거든. 페기도, 나도, 너희 엄마도, 아기 때부터 너도 따뜻하게 해 줬지.
 에스포지토 부인: 그리고 1월엔 에디를 얼렸잖아요, 기억하죠?
 에디: 완벽한 건 없어, 돌로레스. 보일러도. 고맙다, 옛 보일러. 다음 주엔 드디어 쉬어도 돼.
 에스포지토 부인: 그리울 것 같아요? 솔직히 말해 봐요.
