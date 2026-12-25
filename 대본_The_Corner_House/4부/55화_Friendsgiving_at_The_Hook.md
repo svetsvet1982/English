@@ -28,11 +28,11 @@ SAM: And I brought cranberry sauce from a can, the kind with the ridges on it. I
 TASHA: Put that can right in the middle of the table, and do it proudly. I respect a man who sticks to his traditions.
 PRIYA: Tommy, how much did that bird cost you? It's absolutely enormous, and I'm a little scared of it.
 TOMMY: Eighty-four dollars, fresh, from the butcher on Court Street. Last year a bird the same size was sixty.
-SAM: Sixty to eighty-four? That's a forty percent jump in a single year, which is worse than my insurance.
+SAM: Sixty to eighty-four? That's a forty percent jump in a single year. That's worse than my insurance premiums.
 TOMMY: First the butcher said it was feed costs, then bird flu, and then the trucks. After that he stopped explaining and just took my card.
 GINA: Eggs are still crazy too, and so is butter. I paid seven dollars for butter, and that was just for the pie crust.
 TASHA: My mom paid nine dollars for a bag of coffee last week, and she almost cried right there in the store.
-PRIYA: We've stopped buying fresh berries completely, so now we buy them frozen. Sam calls it "the winter of frozen fruit."
+PRIYA: We've stopped buying fresh berries completely. Now we only buy frozen. Sam calls it "the winter of frozen fruit."
 SAM: It sounds poetic when I say it like that, but if you think about it for a second, it's actually just sad.
 GINA: And honestly, the turkey isn't even the expensive part. It's everything you have to put around it.
 TASHA: My mom's grocery bill was three hundred dollars for twelve people, and that was only for the sides.
@@ -44,8 +44,8 @@ TOMMY: Okay, everybody, listen up and remember tonight's rule, because Dolores m
 GINA: And she's completely serious about it, too. She printed it out and taped it to the front door.
 PRIYA: A rhyme? You mean like an actual poem? Sam, you're the writer in this family, so you have to help me.
 SAM: I write insurance reports, Priya, not poetry. My best rhyme so far is "claim" and "blame."
-TASHA: Actually, that's a pretty good one, so I think you should use it.
-TOMMY: The rule is four couplets, half thanks and half teasing, fifty-fifty. And nobody cries until the pie.
+TASHA: Actually, that's a pretty good one. I think you should use it.
+TOMMY: The rule is two couplets, half thanks and half teasing, fifty-fifty. And nobody cries until the pie.
 GINA: Dad, you're going to cry before the turkey even comes out of the oven. I know you way too well.
 TOMMY: That's a lie, but it's a beautiful lie. Now get out of my kitchen, all of you, because I have a turkey to understand.
 
@@ -64,7 +64,7 @@ TOMMY: Hey! I'm getting roasted by a ten-year-old, in my own bar, on Thanksgivin
 EDDIE: "Who's slow." You know, I'd like to argue, but that's fair. That's actually very fair.
 MARCUS: Okay, okay, let me go next. I'm a mechanic, so my rhymes are tight, like a good chain.
 MARCUS: "I fix your bikes and I fix your chains, / I fix your brakes in the snow and the rains."
-MARCUS: "In January, the chargers come, shiny and new, / So no battery burns like Tommy's turkey will too."
+MARCUS: "In January, the chargers come, shiny and new, / So no batteries burn. But Tommy's turkey? Burnt through."
 TOMMY: My turkey is not burning, Marcus! It's resting, which is exactly what you're supposed to do with a turkey!
 MARCUS: Oh, it's resting in peace, Tommy. I could smell it from the sidewalk at five o'clock.
 DIEGO: Marcus said "rest in peace" about a turkey! Is that even allowed at the table?
@@ -105,7 +105,7 @@ MARISOL: Me too, honestly. Okay, it's my turn, so let me do this before I comple
 MARISOL: "Okay, so here's the thing. I'll say it in rhyme. / We fought a big company. We're still here, on time."
 MARISOL: "Next week, I've got an idea. It's big. It's insane. / So eat lots of turkey. You'll need a strong brain."
 EDDIE: What idea? You told us on Monday that you needed one week, and it's only been three days.
-MARISOL: Then give me three more days, Eddie. Monday night, everybody comes to Tommy's bar, and you all bring your questions.
+MARISOL: Then give me until Monday, Eddie. That's the full week. Monday night, everybody comes to Tommy's bar, and you all bring your questions.
 TOMMY: And please, for everybody's sake, bring your own coffee.
 TASHA: Honestly, Tommy, that's the smartest thing you've said all year.
 GINA: Okay, it's my turn now. I wrote mine on the train yesterday, which was my very last train to Midtown.
@@ -136,7 +136,7 @@ DIEGO: Can we have pie now? I feel like I've been waiting my whole entire life.
 TOMMY: It's pie time! We've got pumpkin, apple, and Priya's mother's mystery thing!
 MRS. ESPOSITO: Tommy, sit down and eat some pie for once in your life. You did good tonight.
 TOMMY: I did good, didn't I? The turkey was a little dry, but overall I think I did good.
-EDDIE: The turkey was perfect, Tommy. It was like a good shoe, a little tough, but it gets you home.
+EDDIE: The turkey was perfect, Tommy. It's like a good shoe. A little tough, but it gets you home.
 DIEGO: Priya's mother's mystery thing is green. Is it supposed to be green, or did something go wrong?
 MARISOL: Just eat it, mijo, and stop asking questions. Green is a flavor.
 DIEGO: Green is not a flavor, Mom! Colors and flavors are two totally different things!
@@ -192,11 +192,11 @@ EDDIE: Two knocks, I promise, unless the turkey kills me first.
 타샤: 그 깡통 테이블 한가운데에 놔요, 당당하게. 자기 전통을 지키는 남자는 존중해요.
 프리야: 토미, 저 새 얼마 줬어요? 엄청 크네요. 좀 무서울 정도예요.
 토미: 84달러. 냉장육이고, 코트 스트리트 정육점 거야. 작년엔 같은 크기가 60이었어.
-샘: 60에서 84요? 1년 만에 40퍼센트나 뛰었네요. 제 보험료보다 심하네요.
+샘: 60에서 84요? 1년 만에 40퍼센트나 뛰었네요. 제 보험료 오른 것보다 심하네요.
 토미: 정육점 주인이 처음엔 사료값이라더니, 그다음엔 조류 독감, 그다음엔 트럭이래. 그러다 설명을 그만두고 그냥 내 카드를 가져갔어.
-지나: 달걀도 아직 미쳤고, 버터도 그래요. 버터를 7달러 주고 샀는데, 그것도 파이 반죽용이었어요.
+지나: 달걀값도 아직 미쳤고, 버터도 그래요. 버터를 7달러 주고 샀는데, 그것도 파이 반죽용이었어요.
 타샤: 우리 엄마는 지난주에 커피 한 봉지에 9달러 냈어요. 가게에서 그 자리에서 울 뻔했대요.
-프리야: 우린 생 베리는 아예 안 사요. 이제 냉동으로 사요. 샘은 '냉동 과일의 겨울'이라고 불러요.
+프리야: 우린 생 베리는 아예 안 사요. 이제 냉동만 사요. 샘은 '냉동 과일의 겨울'이라고 불러요.
 샘: 그렇게 말하면 시적으로 들리는데, 잠깐만 생각해 보면 사실은 그냥 슬픈 거예요.
 지나: 그리고 솔직히 칠면조는 비싼 축에도 안 껴요. 주변에 차려야 하는 음식이 다 비싸요.
 타샤: 우리 엄마 장보기가 열두 명분에 300달러 나왔어요. 그것도 곁들임 음식만요.
@@ -206,16 +206,16 @@ EDDIE: Two knocks, I promise, unless the turkey kills me first.
 샘: 프랭키 오늘 밤 여기 없잖아요, 토미. 그러니까 안전할 거예요.
 토미: 자, 여러분, 잘 들어. 오늘 밤 규칙 기억해. 돌로레스가 직접 만든 거야. "운율 없는 건배사는 없다."
 지나: 그리고 완전 진지해요. 출력해서 현관문에 붙여 놨어요.
-프리야: 운율이요? 진짜 시처럼요? 샘, 당신이 우리 집 작가잖아. 그러니까 도와줘야 해.
+프리야: 운율이요? 진짜 시처럼요? 샘, 자기가 우리 집 작가잖아. 그러니까 도와줘야 해.
 샘: 난 보험 보고서를 쓰지, 시를 쓰는 게 아니야, 프리야. 지금까지 내 최고의 라임은 '청구'랑 '비난'이야.
-타샤: 사실 그거 꽤 괜찮은데요. 써먹어요.
-토미: 규칙은 2행 대구 네 개, 감사 반 놀림 반, 반반이야. 그리고 파이 나오기 전엔 아무도 울지 않기.
+타샤: 사실 그거 꽤 괜찮은데요. 그거 써먹어요.
+토미: 규칙은 2행 대구 두 개, 감사 반 놀림 반, 반반이야. 그리고 파이 나오기 전엔 아무도 울지 않기.
 지나: 아빠, 칠면조가 오븐에서 나오기도 전에 울 거잖아요. 난 아빠를 너무 잘 알아요.
 토미: 거짓말이야. 그래도 아름다운 거짓말이지. 이제 내 주방에서 나가, 전부. 난 칠면조를 이해해야 하거든.
 에스포지토 부인: 안녕하세요, 여러분. 규칙을 내가 만들었으니 내가 먼저 하는 게 공평하겠죠. 끝날 때까지 박수는 참아 주세요. 포크도요.
 에스포지토 부인: "이 건물을 위하여, 삐걱대고 새는 이 건물을, / 고작 6주 만에 고친 지붕을."
 에스포지토 부인: "아침 8시면 내 천장을 두드리는 에디를 위하여. / 어느 날 안 두드리면 올라갈 거예요. 기다리지 말아요."
-에디: 아름다웠어, 돌로레스! 아주 낭만적이고, 약간 협박 같기도 하고. 딱 당신 같아.
+에디: 아름다웠어, 돌로레스! 아주 낭만적이고, 약간 협박 같기도 하고. 딱 자네 같아.
 에스포지토 부인: 고마워요, 에디. 일주일 내내 비스킷 앞에서 연습했는데, 별 네 개 줬어요.
 디에고: 나 다음! 나 다음! 팔에 썼어요. 엄마가 종이를 하나도 안 줬거든요.
 마커스: 해 봐, 꼬마. 팔 보고 바로 읽어. 다들 듣고 있어.
@@ -225,7 +225,7 @@ EDDIE: Two knocks, I promise, unless the turkey kills me first.
 에디: '느린 에디.' 반박하고 싶은데, 공정하네. 사실 아주 공정해.
 마커스: 좋아, 좋아, 다음은 나. 난 정비공이라 내 라임은 꽉 조여져 있지. 좋은 체인처럼.
 마커스: "자전거를 고치고, 체인을 고치고, / 눈 오는 날도 비 오는 날도 브레이크를 고치죠."
-마커스: "1월엔 반짝이는 새 충전기가 들어와요, / 그러니 어떤 배터리도 토미 칠면조처럼 타지 않을 거예요."
+마커스: "1월엔 반짝이는 새 충전기가 들어와요, / 그러니 배터리는 안 타요. 근데 토미 칠면조는? 새까맣게 탔죠."
 토미: 내 칠면조 안 타, 마커스! 쉬고 있는 거야. 칠면조는 원래 그렇게 쉬게 해야 한다고!
 마커스: 아, 고이 잠들어 쉬고 있죠, 토미. 5시에 인도에서도 냄새가 났어요.
 디에고: 마커스 아저씨가 칠면조한테 '고이 잠들라'고 했어요! 식탁에서 그래도 돼요?
@@ -247,7 +247,7 @@ EDDIE: Two knocks, I promise, unless the turkey kills me first.
 에스포지토 부인: 규칙은 규칙이에요, 에디. 난 규칙을 잘 안 굽혀요. 그래도 이번엔 예외로 할게요.
 토미: 파이 전에 건배사가 세 개 더 있어. 에디, 마리솔, 지나. 그리고 마지막은 내가 할게.
 타샤: 그리고 울겠죠. 늘 그렇듯 예정대로.
-토미: 그리고 안 울 거야, 됐거든. 에디, 차례예요.
+토미: 그리고 안 울 거야, 됐거든. 에디, 에디 차례예요.
 에디: 난 늙었으니까 아주 천천히 일어날게. 내가 일어나는 동안 누가 열까지 세 줘.
 에디: "계단은 짧고, 이웃은 가깝기를. / 난방은 일찍 들어오고, 일 년 내내 머물기를."
 에디: "그리고 나의 페기와, 내 친구 지미를 위하여, / 그리고 끝까지 바로 여기 우리와 함께인 앤젤라를 위하여."
@@ -260,15 +260,15 @@ EDDIE: Two knocks, I promise, unless the turkey kills me first.
 마리솔: "좋아요, 그러니까 이거예요. 운율로 말할게요. / 우린 큰 회사랑 싸웠어요. 아직 여기 있어요, 제때에."
 마리솔: "다음 주에 아이디어가 있어요. 커요. 미쳤어요. / 그러니 칠면조 많이 먹어요. 튼튼한 머리가 필요할 거예요."
 에디: 무슨 아이디어? 월요일에 일주일이 필요하다고 했잖아. 아직 사흘밖에 안 지났어.
-마리솔: 그럼 사흘만 더 줘요, 에디. 월요일 밤에 다들 토미네 바로 오세요. 질문 가져오시고요.
+마리솔: 그럼 월요일까지만 줘요, 에디. 그럼 딱 일주일이에요. 월요일 밤에 다들 토미네 바로 오세요. 질문 가져오시고요.
 토미: 그리고 제발, 모두를 위해서 커피는 각자 가져와.
 타샤: 솔직히 토미, 올해 한 말 중에 제일 똑똑한 말이에요.
 지나: 좋아요, 이제 제 차례예요. 어제 기차에서 썼어요. 미드타운으로 가는 진짜 마지막 기차였죠.
 에디: 맞다, 어제가 그 회사 마지막 날이었지! 그래서 작별 인사는 어떻게 해 줬어?
-지나: 케이크를 줬는데, "행운을 빌어요, 지나"라고 써 있었어요. 철자가 틀린 채로요. 9년이나 일했는데요.
+지나: 케이크를 줬는데, "행운을 빌어요, 제나"라고 써 있었어요. i 대신 e로요. 9년이나 일했는데요.
 에디: 9년인데 케이크에 이름 철자 하나 제대로 못 썼다고?
 지나: 크레이그가 앱으로 주문했는데, 앱이 그 철자를 추천했나 봐요. 그래서 그냥 '예'를 눌렀대요.
-타샤: 철자가! 세상에! 로봇이 다 차지한다더니 이름 철자도 못 맞추네!
+타샤: 제나! 세상에! 로봇이 다 차지한다더니 이름 철자도 못 맞추네!
 지나: 그래도 맛있는 케이크였어요. 초콜릿이라 용서했어요. 좋아요, 갑니다.
 지나: "후회 맛 나는 커피를 끓이는 우리 아빠를 위하여, / 고집 세고 시끄럽지만, 내가 만난 최고의 남자를 위하여."
 지나: "큰 회사를 그만뒀고, 무서운 것도 사실이에요. / 그래도 이 모퉁이에서 함께 무서운 게 나아요."
@@ -288,11 +288,11 @@ EDDIE: Two knocks, I promise, unless the turkey kills me first.
 토미: 파이 시간이다! 호박, 사과, 그리고 프리야 어머니의 정체불명 디저트!
 에스포지토 부인: 토미, 이번만큼은 좀 앉아서 파이 먹어요. 오늘 잘했어요.
 토미: 잘했지, 그렇지? 칠면조는 좀 퍽퍽했지만, 전체적으로 잘한 것 같아.
-에디: 칠면조 완벽했어, 토미. 좋은 구두 같았어. 좀 질기지만 집까지는 데려다주잖아.
+에디: 칠면조 완벽했어, 토미. 좋은 구두 같아. 좀 질기지만 집까지는 데려다주잖아.
 디에고: 프리야 어머니의 정체불명 디저트가 초록색이에요. 원래 초록색이에요, 아니면 뭐가 잘못된 거예요?
 마리솔: 그냥 먹어, 얘야. 질문 그만하고. 초록색도 맛이야.
 디에고: 초록색은 맛이 아니에요, 엄마! 색깔이랑 맛은 완전히 다른 거예요!
-마리솔: 좋아요, 먹기 전에 다들한테 물어볼 게 있어요. 오늘 밴 브런트, 성당 앞에 선 줄 본 사람 있어요?
+마리솔: 좋아요, 먹기 전에 모두한테 물어볼 게 있어요. 오늘 밴 브런트, 성당 앞에 선 줄 본 사람 있어요?
 에스포지토 부인: 푸드 팬트리 줄 말이에요? 네, 집에 오는 길에 봤어요. 블록을 두 바퀴나 돌았어요.
 마리솔: 정오에 세어 봤는데, 200명이 넘었어요. 추수감사절에요. 레드훅 하우스에서 온 아는 사람들도 몇 명 있었어요.
 에디: 200명이라니. 바로 여기 레드훅에서, 명절에. 정말 가슴이 아프네.
