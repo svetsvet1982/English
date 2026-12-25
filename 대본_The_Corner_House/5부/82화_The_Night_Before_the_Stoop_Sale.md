@@ -27,11 +27,11 @@ TOMMY: This year, it's mostly Harborline's garbage. Look at this, three office c
 MARISOL: Are they ours now? Can we really just sell them?
 TOMMY: Brian says yes. Anything that was left in the building at the closing belongs to the co-op, and it's right there in the contract.
 DIEGO: Then we sell Harborline's chairs! Five dollars each! That's fifteen dollars for eggs already!
-MRS. ESPOSITO: Ten. They're better chairs than mine, because Harborline had money. Before it didn't.
+MRS. ESPOSITO: Ten. They're better chairs than mine, because Harborline had money. Until it didn't.
 MR. HAYES: And here's my box. Bus maps, all duplicates, ninety-five of them, from nineteen ninety-three to two thousand nineteen. I have two of each, so these are the extras.
 DIEGO: Who would buy an old bus map, though?
 MR. HAYES: You'd be surprised, young man. Collectors, artists, and people who grew up here and moved away. They want to see their old route again, the one that took them to school.
-MRS. ESPOSITO: Two dollars each. Or five for three dollars? No, that's too complicated, and somebody will argue. Two dollars each.
+MRS. ESPOSITO: Two dollars each. Or three for five dollars? No, that's too complicated, and somebody will argue. Two dollars each.
 MARISOL: And what about this big metal thing? I can barely lift it, it's so heavy.
 TOMMY: That's Sal's cash register, from the hardware store days, nineteen seventy. That's before my bar and before Rizzo's. It was sitting in a corner under a tarp.
 MR. HAYES: Does it still work, after all these years?
@@ -41,7 +41,7 @@ MRS. ESPOSITO: We don't sell that, because that's history. That goes in the bar.
 TOMMY: In the bar? Where am I supposed to put it?
 MRS. ESPOSITO: Next to Angela's calamari card, under Walter's bus map. The bar is becoming a museum, Tommy, so you might as well accept it.
 TOMMY: A museum with bad coffee. Okay, fine, the register stays, but I'm not dusting it.
-MARISOL: Tommy, are you selling anything this year? I remember that last year you sold Angela's lamp.
+MARISOL: Tommy, are you selling anything this year? I remember you sold Angela's lamp last year.
 TOMMY: For five dollars, "as is," because it didn't work. Zoe bought it, and then she fixed it and brought it back. Now it's on the shelf behind the bar, and it works better than I do.
 MARISOL: So what about this year? Anything at all?
 TOMMY: This year, nothing. Last year, I was getting ready to lose everything, so I was letting things go. This year, I'm keeping everything, even the jukebox stain on the floor.
@@ -63,12 +63,12 @@ JESSE: Fine, three dollars. It's a three-dollar teapot with a priceless personal
 TASHA: Last year, you had a lemonade stand, remember? You sold thirty-two cups for sixty-four dollars.
 JESSE: And I made a profit of about thirty dollars, which made me so proud. I was unemployed back then. Well, I was employed, but I felt unemployed.
 TASHA: And what about this year?
-JESSE: This year, I'm employed, really employed, at Open Block for six months now. I'm too busy for lemonade, so I'm doing a text-message system for the sale. "Your table is ready. Your bargain is waiting."
+JESSE: This year, I'm employed, really employed, at Open Block for six months now. I'm too busy for lemonade, so I set up a text-message system for the sale. "Your table is ready. Your bargain is waiting."
 GINA: Wait, you built a whole system for a stoop sale?
 JESSE: It took twenty minutes, honestly. I'm not as nervous as I was last year, and I'm a lot more useful.
 EDDIE: Last year, you were a lot more confused too. You sold my old radio for four dollars, and you didn't even ask me first.
 JESSE: I did! I'm so sorry! I really thought it was trash!
-EDDIE: It was trash, but it was my trash. Mrs. Esposito bought it back for me for five dollars, so she made a profit.
+EDDIE: It was trash, but it was my trash. Mrs. Esposito bought it back for five dollars, and then she charged me six.
 TASHA: Dolores, the businesswoman. Of course she made a profit.
 GINA: Okay, comparisons, and let's do it properly. Last year, how many tables did we have?
 EDDIE: Six tables on the sidewalk, plus Diego's sneaker table.
@@ -107,7 +107,7 @@ DIEGO: Eddie! That's not funny!
 EDDIE: It's a little funny. Okay, listen. Can I tell you something about last year?
 DIEGO: About the stoop sale?
 EDDIE: About this exact night, one year ago. You sat on this exact step, in the same hoodie, and you were worried about your bike fund.
-DIEGO: I had forty-one dollars, but I needed seventy for the chain and the tires.
+DIEGO: I had twenty-one dollars in the fund, but I needed forty-five for the chain and the tires.
 EDDIE: You were sure you'd never get there. "Eddie, I'll never fix the bike." You said it three times, and every time it got sadder.
 DIEGO: And then I sold my lucky sneakers. And you paid me eleven dollars for listening to your stories.
 EDDIE: Best eleven dollars I ever spent. And then what happened?
@@ -183,18 +183,18 @@ EDDIE: Then keep the new ones, because you'll need them. Presidents walk a lot.
 마리솔: 그게 이제 우리 거예요? 정말 그냥 팔아도 돼요?
 토미: 브라이언 말로는 그래. 거래 마감 때 건물에 남아 있던 건 다 조합 거고, 계약서에 바로 나와 있대.
 디에고: 그럼 하버라인 의자를 팔아요! 하나에 5달러! 벌써 달걀값 15달러예요!
-에스포지토 부인: 10달러. 내 의자보다 좋은 의자야. 하버라인은 돈이 있었거든. 없어지기 전까지는.
+에스포지토 부인: 10달러. 내 의자보다 좋은 의자야. 하버라인은 돈이 있었거든. 돈이 떨어지기 전까지는.
 헤이스 씨: 그리고 이건 제 상자예요. 버스 지도요, 전부 중복된 거고, 95장이에요. 1993년부터 2019년까지요. 다 두 장씩 있어서 이건 남는 거예요.
 디에고: 근데 누가 옛날 버스 지도를 사요?
 헤이스 씨: 놀랄걸, 꼬마 신사. 수집가들, 예술가들, 그리고 여기서 자라서 이사 간 사람들. 옛날 노선을 다시 보고 싶어 하지. 자기를 학교에 데려다주던 그 노선 말이야.
-에스포지토 부인: 한 장에 2달러. 아니면 다섯 장에 3달러? 아니다, 너무 복잡해. 누군가 따질 거야. 한 장에 2달러.
+에스포지토 부인: 한 장에 2달러. 아니면 세 장에 5달러? 아니다, 너무 복잡해. 누군가 따질 거야. 한 장에 2달러.
 마리솔: 그럼 이 커다란 쇳덩이는요? 너무 무거워서 겨우 들겠어요.
 토미: 그건 살의 금전 등록기야. 철물점 시절 거, 1970년. 내 바보다도, 리조네보다도 전이지. 구석에 방수포 덮인 채로 있었어.
 헤이스 씨: 그게 아직 작동해요? 이렇게 오래됐는데?
 토미: 해 볼게. 이걸 누르고, 저걸 당기면… 딩!
 디에고: 딩 했어요! 아직 작동해요! 과거에서 온 로봇 같아요!
-에스포지토 부인: 그건 안 팔아요. 그건 역사니까요. 그건 바로 가요.
-토미: 바로? 그걸 어디에 두라고요?
+에스포지토 부인: 그건 안 팔아요. 그건 역사니까요. 그건 바에 둬요.
+토미: 바에요? 그걸 어디에 두라고요?
 에스포지토 부인: 앤젤라 칼라마리 카드 옆에요, 월터 버스 지도 밑에요. 바가 박물관이 되고 있어요, 토미. 그러니 그냥 받아들여요.
 토미: 커피 맛없는 박물관. 좋아요, 알았어요. 등록기는 남겨 두죠. 근데 먼지는 안 털 거예요.
 마리솔: 토미, 올해 파는 거 있어요? 작년엔 앤젤라 램프를 판 걸로 기억하는데요.
@@ -216,12 +216,12 @@ EDDIE: Then keep the new ones, because you'll need them. Presidents walk a lot.
 타샤: 작년엔 레모네이드 가판을 했잖아, 기억나? 32잔을 64달러에 팔았지.
 제시: 그리고 이익은 30달러쯤이었는데, 그게 엄청 뿌듯했어요. 그땐 실직자였거든요. 아니, 직장은 있었죠. 근데 실직자 같은 기분이었어요.
 타샤: 그럼 올해는?
-제시: 올해는 직장이 있어요. 진짜로요. 오픈 블록에서 벌써 6개월째예요. 레모네이드 할 시간이 없어서 세일용 문자 시스템을 만들고 있어요. "테이블이 준비됐습니다. 득템이 기다립니다."
+제시: 올해는 직장이 있어요. 진짜로요. 오픈 블록에서 벌써 6개월째예요. 레모네이드 할 시간이 없어서 세일용 문자 시스템을 만들었어요. "테이블이 준비됐습니다. 득템이 기다립니다."
 지나: 잠깐, 스툽 세일용으로 시스템을 통째로 만들었어?
 제시: 솔직히 20분 걸렸어요. 작년만큼 긴장하지도 않고, 훨씬 쓸모 있어졌어요.
 에디: 작년엔 훨씬 정신도 없었지. 내 옛날 라디오를 4달러에 팔았잖아. 나한테 묻지도 않고.
 제시: 그랬죠! 정말 죄송해요! 진짜 쓰레기인 줄 알았어요!
-에디: 쓰레기였지. 그래도 내 쓰레기였어. 에스포지토 부인이 5달러에 도로 사다 줬으니까, 이익을 남긴 거지.
+에디: 쓰레기였지. 그래도 내 쓰레기였어. 에스포지토 부인이 5달러에 도로 사 와서는 나한테 6달러를 받았어.
 타샤: 사업가 돌로레스네요. 당연히 이익을 남기셨겠죠.
 지나: 좋아요, 비교해 봐요. 제대로요. 작년엔 테이블이 몇 개였어요?
 에디: 인도에 테이블 여섯 개, 거기에 디에고 운동화 테이블.
@@ -250,14 +250,14 @@ EDDIE: Then keep the new ones, because you'll need them. Presidents walk a lot.
 디에고: 잠이 안 와요. 자꾸 화요일 생각이 나서요.
 에디: 편지 말이지? 중학교?
 디에고: 운하 근처 로봇 학교요. 말릭은 벌써 어디 가는지 알아요. 일찍 왔대요. 1지망 붙었대요.
-에디: 잘됐네, 말릭. 그리고 네 건 화요일에 오니까, 이제 나흘밖에 안 남았어.
+에디: 말릭은 잘됐네. 그리고 네 건 화요일에 오니까, 이제 나흘밖에 안 남았어.
 디에고: 근데 안 되면 어떡해요? 박 선생님이 경쟁이 엄청 세대요. 100자리에 200명이 지원했대요.
 에디: 그럼 2지망 가는 거지, 축구 학교. 버스 두 번 타야 하니까 몸이 아주 튼튼해질 거야.
 디에고: 에디! 안 웃겨요!
 에디: 조금은 웃기지. 좋아, 들어 봐. 작년 얘기 하나 해 줘도 돼?
 디에고: 스툽 세일 얘기요?
 에디: 바로 이날 밤 얘기. 1년 전. 넌 바로 이 계단에, 같은 후드 티를 입고 앉아 있었어. 그리고 자전거 저금을 걱정하고 있었지.
-디에고: 41달러 있었는데, 체인이랑 타이어 때문에 70달러가 필요했어요.
+디에고: 저금이 21달러였는데, 체인이랑 타이어 때문에 45달러가 필요했어요.
 에디: 절대 못 모을 거라고 확신했지. "에디, 자전거 절대 못 고칠 거예요." 세 번이나 말했는데, 말할 때마다 더 슬퍼졌어.
 디에고: 그러다 행운의 운동화를 팔았어요. 그리고 에디가 이야기 들어 준 값으로 11달러 줬고요.
 에디: 내가 쓴 11달러 중에 최고였지. 그다음엔 어떻게 됐지?
@@ -280,7 +280,7 @@ EDDIE: Then keep the new ones, because you'll need them. Presidents walk a lot.
 디에고: 좋아요. 도움이 돼요. 조금요.
 에디: 조금이면 좋은 거야. 하룻밤엔 조금이면 충분해.
 디에고: 에디, 하나 더 물어봐도 돼요? 에스포지토 할머니가 새 블록 회장을 고른대요. '그'래요. 누군지 알아요?
-에디: 짐작은 가. 그래도 내일 세일 끝나고 다들한테 말할 테니까, 너도 우리처럼 기다려야 해.
+에디: 짐작은 가. 그래도 내일 세일 끝나고 모두한테 말할 테니까, 너도 우리처럼 기다려야 해.
 디에고: 토미예요?
 에디: 토미는 사회자야, 회장이 아니라. 이미 할 일이 충분히 많아.
 디에고: 그럼 에디예요?
