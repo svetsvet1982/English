@@ -24,7 +24,7 @@ MS. BROOKS: Ms. Brooks is fine. I've heard a lot about you, Mrs. Esposito, espec
 MRS. ESPOSITO: You see? My reputation is growing.
 EDDIE: Ms. Brooks, I'm Eddie O'Neill. I've lived on the third floor for fifty-two years. Can they kick me out?
 MS. BROOKS: Straight to the point. I like that. The short answer is not easily, and I'll explain why in plain English.
-EDDIE: Plain English, please. No Latin, because I left school a long time ago.
+EDDIE: Plain English, please. No Latin. I left school a long time ago.
 MS. BROOKS: No Latin, I promise. Mr. O'Neill, your apartment is rent-stabilized, and that means three things.
 EDDIE: Three things. Okay, I'm listening.
 MS. BROOKS: One, your rent can only go up by what the city board allows. Two, you have the right to renew your lease every time. Three, they can only evict you for specific reasons.
@@ -34,11 +34,11 @@ EDDIE: So unless I stop paying, or I burn the building down...
 MS. BROOKS: Unless something like that happens, you can stay. You can stay for the rest of your life, if you want.
 EDDIE: The rest of my life. That's exactly what I want.
 MRS. ESPOSITO: And what about me? I'm stabilized too.
-MS. BROOKS: It's the same for you, with exactly the same rights.
+MS. BROOKS: It's the same for you. You have exactly the same rights.
 SAM: And what about us, Priya and me? We pay market rate.
-MS. BROOKS: Your situation is different, but it's not hopeless, because of Good Cause Eviction. Your landlord owns more than ten units in New York, so the law applies to you.
+MS. BROOKS: Your situation is different, but it's not hopeless. You're covered by Good Cause Eviction. Your landlord owns more than ten units in New York, so the law applies to you.
 SAM: But what does it actually do? In plain English?
-MS. BROOKS: When your lease ends, they can't just say "goodbye." They need a good reason, like not paying, or a very big rent increase that they can justify.
+MS. BROOKS: When your lease ends, they can't just say "goodbye." They need a good reason, like you not paying rent. And they can't hit you with a huge increase unless they can justify it.
 SAM: And what about the rent increase? Marisol said there's a limit.
 MS. BROOKS: There's a standard. Each year, it's about inflation plus five percent, but never more than ten. If they raise it more than that, you can challenge it in court, and they have to prove the increase is reasonable.
 SAM: So if they asked for twenty percent, we could say no?
@@ -50,17 +50,17 @@ MS. BROOKS: Yes, let me see them... Ten thousand, twelve, thirty-five, forty. Ok
 EDDIE: Forty thousand dollars is low?
 MS. BROOKS: For a stabilized apartment in Red Hook, with a long-term tenant? It's very low. I've seen buyouts in Brooklyn for two hundred thousand, and even more.
 EDDIE: Two hundred thousand! Just for leaving?
-MS. BROOKS: Because your apartment is worth a lot to them when it's empty. At market rent, it makes them a lot of money, so your low rent costs them a lot.
+MS. BROOKS: Because your apartment is worth a lot to them empty. At market rent, it would make them a lot of money, so every year you stay costs them.
 MRS. ESPOSITO: So they're offering us a little, so that they can make a lot.
 MS. BROOKS: Exactly. Now, this part is important. The city has rules about buyout offers. Did their letters say that you can refuse?
 MARISOL: Let me check. Yes, it's in small print at the bottom. "You may decline this offer and remain in your apartment."
 MS. BROOKS: Good, because they have to say that. And here's the useful part. If you refuse in writing, they can't contact you about a buyout again for one hundred eighty days.
 MRS. ESPOSITO: Six months! You mean no letters for six whole months?
-MS. BROOKS: No letters about buyouts, yes, although they can still write about repairs or rent. But there's no buyout pressure, and if they contact you anyway, that can be harassment.
+MS. BROOKS: No buyout letters, yes. They can still write about repairs or rent, but if they bring up a buyout anyway, that can be harassment.
 EDDIE: Then I'll refuse in writing, today, in big letters.
 MS. BROOKS: If I were you, Mr. O'Neill, I would do exactly that. Unless you want to move.
 EDDIE: I don't want to move. I want to die on the third floor. Sorry, Dolores.
-MRS. ESPOSITO: You can die on the third floor. Just not on a Sunday, because I need you to take your pills.
+MRS. ESPOSITO: You can die on the third floor. Just not on a Sunday. That's when you skip your pills.
 SAM: What about us? Should we refuse too?
 MS. BROOKS: That's your choice. If you want to stay, refuse. But if you're thinking about leaving, don't refuse yet, and negotiate instead. And never sign anything without a lawyer reading it first.
 SAM: Why not? Isn't it just money for leaving?
@@ -68,19 +68,19 @@ MS. BROOKS: Because buyout agreements have traps. Some say you lose your securit
 SAM: If we negotiated, how much could we ask for?
 MS. BROOKS: For market rate with Good Cause protection? Maybe three or four times what they offered, or maybe more. It depends on how much they want the apartment.
 SAM: Three or four times? So around forty thousand?
-MS. BROOKS: It's possible, although I'm not promising anything. But ten is a starting number, not a final number.
+MS. BROOKS: It's possible. I'm not promising anything, but ten is a starting number, not a final number.
 MARISOL: Now, the harder question is the construction. They say it'll take twelve to eighteen months. Can they make our lives miserable?
 MS. BROOKS: They can make it noisy, but they can't make it unlivable. There's a big difference.
 MRS. ESPOSITO: And what's the difference, exactly?
 MS. BROOKS: Noisy is legal, as long as it's within permitted hours. Unlivable is not. No heat, no water, or dust everywhere. Workers in your apartment without notice, or blocking your door. Those things can be harassment.
 EDDIE: And if that happens to us?
-MS. BROOKS: Then you document everything, with photos, dates, and times. You call 311, and you call me. We can go to housing court, where a judge can order them to stop, and fine them.
+MS. BROOKS: Then you document everything, with photos, dates, and times. You call 311, and you call me. We can go to housing court, where a judge can order them to stop and fine them.
 MRS. ESPOSITO: Documents. I'm very good at documents.
 MS. BROOKS: Marisol told me. She said you have notebooks that go back to nineteen ninety-five.
-MRS. ESPOSITO: I also have a note from twenty nineteen, from when I told Sal that Three B was overcharged.
+MRS. ESPOSITO: I also have a note from twenty nineteen, from when I told Sal that Three B was being overcharged.
 MS. BROOKS: Wait, you have that? With a date on it?
 MRS. ESPOSITO: March fourteenth, twenty nineteen. "Told Sal about Three B rent. He said, ask Richie."
-MS. BROOKS: That could be very useful for Kyle's case, because it shows the owner was told.
+MS. BROOKS: That could be very useful for Kyle's case, because it shows the owner knew.
 MARISOL: Speaking of Three B, they're renovating it right now. If the state says it's stabilized, does the renovation change that?
 MS. BROOKS: Good question. Before twenty nineteen, a big renovation could raise the rent a lot. Sometimes it was enough to take the apartment out of stabilization.
 MARISOL: And now? What happens now?
@@ -89,7 +89,7 @@ EDDIE: So their fancy new kitchen... doesn't help them?
 MS. BROOKS: Not much, unless Three B was never really stabilized. That's what the complaint will decide.
 SAM: So they might spend a lot of money on an apartment that they can't rent at market rate.
 MS. BROOKS: That's their risk. They knew about that risk when they bought the building.
-MARISOL: Danielle, one more thing. Teresa Cappello gave us a letter from her father, and Sal wrote that the tenants should have the first chance to buy.
+MARISOL: Danielle, one more thing. Teresa Cappello gave us a letter from her father. In it, Sal wrote that the tenants should have the first chance to buy.
 MS. BROOKS: May I see it?
 MARISOL: Here you go. It's only a copy, so please be careful with it.
 MS. BROOKS: "They made it a home. I only made it a building." That's beautiful.
@@ -98,9 +98,9 @@ MS. BROOKS: Legally? Unfortunately, no, because it's not a contract. It doesn't 
 EDDIE: Then it's just paper.
 MS. BROOKS: It's not just paper. In court, it's not a weapon. But in public, it's a story. And stories matter.
 MARISOL: What do you mean by that?
-MS. BROOKS: The City Council is talking about a law that would give tenants the first chance to buy their buildings. They have one like it in Washington, D.C., but it's not a law here yet.
+MS. BROOKS: The City Council is talking about a law that would give tenants the first chance to buy their buildings. There's one like it in Washington, D.C., but it's not law here yet.
 SAM: So if that law passed...
-MS. BROOKS: If it passed, you'd have rights next time, but not this time, because this building is already sold.
+MS. BROOKS: If it passed, you'd have rights next time, but not this time, because this building has already been sold.
 EDDIE: Next time. At my age, there won't be a next time for me.
 MS. BROOKS: Maybe not. But Harborline might sell someday, because investors always sell eventually. And when they sell, you want to be ready.
 MARISOL: Ready how?
@@ -128,7 +128,7 @@ MS. BROOKS: A legal aid lawyer helped her, for free, and she stayed. She lived t
 EDDIE: Twenty more years.
 MS. BROOKS: I watched that lawyer in court when I was twelve years old. I decided right there.
 MARISOL: That's why everybody at my office loves you.
-MS. BROOKS: And I'm sure your office is very tired of me, because I call every day.
+MS. BROOKS: And I'm sure your office is sick of me by now, because I call every day.
 SAM: Thank you, Danielle. I mean, Ms. Brooks. Seriously, I feel a lot less scared than I did this morning.
 MS. BROOKS: Good. Scared people sign bad papers. Informed people don't.
 MRS. ESPOSITO: I'm going to write that down. "Scared people sign bad papers."
@@ -172,25 +172,25 @@ EDDIE: Bossy.
 마리솔: 여러분, 이분은 대니엘 브룩스 변호사님이에요. 세입자 전문 변호사신데, 토요일 아침에 무료로 와 주셨으니까 잘해 드려요.
 브룩스: 고마워요, 마리솔. 그리고 불러 주셔서 다들 감사합니다. 대니엘이라고 불러 주세요.
 에스포지토 부인: 당분간은 브룩스 변호사님이요. 대니엘은 나중에 두고 보죠.
-브룩스: 브룩스도 좋아요. 에스포지토 부인 얘기 많이 들었어요. 특히 수첩 얘기요.
+브룩스: 브룩스 변호사도 괜찮아요. 에스포지토 부인 얘기 많이 들었어요. 특히 수첩 얘기요.
 에스포지토 부인: 봤죠? 내 명성이 높아지고 있어요.
 에디: 브룩스 변호사님, 전 에디 오닐이에요. 3층에서 52년 살았어요. 저 쫓겨날 수 있어요?
 브룩스: 바로 본론이네요. 좋아요. 짧게 답하면 쉽지 않아요. 왜 그런지 쉬운 영어로 설명할게요.
-에디: 쉬운 영어로 제발요. 라틴어는 빼고요. 학교 다닌 지가 한참 됐거든요.
+에디: 쉬운 영어로 제발요. 라틴어는 빼고요. 학교 그만둔 지가 한참 됐거든요.
 브룩스: 라틴어 없이, 약속해요. 오닐 씨, 오닐 씨 집은 임대료 안정화 아파트고, 그건 세 가지를 뜻해요.
 에디: 세 가지. 네, 듣고 있어요.
 브룩스: 하나, 월세는 시 위원회가 허용하는 만큼만 오를 수 있어요. 둘, 매번 계약을 갱신할 권리가 있어요. 셋, 정해진 이유가 있을 때만 내보낼 수 있어요.
 샘: 어떤 이유요?
 브룩스: 월세를 안 내는 거. 심각한 파손. 불법 행위. 그런 거요. "리모델링하고 싶다"는 이유가 안 돼요.
-에디: 그러니까 내가 월세를 안 내거나, 건물을 태우지 않는 한…
+에디: 그러니까 내가 월세를 끊거나, 건물을 홀랑 태워 먹지 않는 한…
 브룩스: 그런 일이 없는 한 계속 사실 수 있어요. 원하시면 평생 사실 수 있어요.
 에디: 평생. 그게 바로 내가 원하는 거예요.
 에스포지토 부인: 그럼 나는요? 나도 안정화 세입자예요.
-브룩스: 부인도 마찬가지예요. 권리도 똑같아요.
+브룩스: 부인도 마찬가지예요. 권리가 똑같아요.
 샘: 그럼 저희는요, 프리야랑 저는요? 저흰 시세로 내요.
-브룩스: 상황은 다르지만 희망이 없는 건 아니에요. 정당 사유 퇴거 보호법 덕분에요. 집주인이 뉴욕에 10세대 넘게 소유하고 있으니까 그 법이 적용돼요.
+브룩스: 상황은 다르지만 희망이 없는 건 아니에요. 정당 사유 퇴거 보호법의 보호를 받으니까요. 집주인이 뉴욕에 10세대 넘게 소유하고 있으니까 그 법이 적용돼요.
 샘: 근데 그 법이 실제로 뭘 해 줘요? 쉬운 말로요?
-브룩스: 계약이 끝날 때 그냥 "잘 가세요"라고 할 수 없어요. 정당한 이유가 필요해요. 월세를 안 냈다거나, 정당화할 수 있는 아주 큰 인상 같은 거요.
+브룩스: 계약이 끝날 때 그냥 "잘 가세요"라고 할 수 없어요. 정당한 이유가 필요해요. 월세를 안 냈다거나 하는 거요. 그리고 정당화할 수 없으면 월세를 왕창 올릴 수도 없어요.
 샘: 그럼 월세 인상은요? 마리솔 말로는 한도가 있다던데요.
 브룩스: 기준이 있어요. 매년 대략 물가 상승률 더하기 5%인데, 절대 10%를 넘지 않아요. 그보다 더 올리면 법원에서 다툴 수 있고, 그쪽이 인상이 합리적이라는 걸 증명해야 해요.
 샘: 그러니까 그쪽이 20%를 요구하면 저희가 거절할 수 있다는 거예요?
@@ -202,17 +202,17 @@ EDDIE: Bossy.
 에디: 4만 달러가 낮다고요?
 브룩스: 레드훅의 안정화 아파트에, 장기 세입자인데요? 아주 낮아요. 브루클린에서 20만 달러짜리 바이아웃도 봤어요. 그보다 더한 것도요.
 에디: 20만! 그냥 나가는 데요?
-브룩스: 집이 비어 있으면 그쪽한테 아주 값어치가 크니까요. 시세로 받으면 돈을 많이 버니까, 낮은 월세가 그쪽엔 큰 손해예요.
+브룩스: 집이 비어 있으면 그쪽한테 값어치가 아주 크니까요. 시세로 받으면 돈을 많이 벌 테니, 오닐 씨가 사는 한 해 한 해가 그쪽엔 손해예요.
 에스포지토 부인: 그러니까 자기들이 많이 벌려고 우리한테 조금 주는 거네요.
 브룩스: 바로 그거예요. 자, 이 부분이 중요해요. 시에는 바이아웃 제안에 관한 규칙이 있어요. 편지에 거절할 수 있다고 적혀 있었나요?
 마리솔: 확인해 볼게요. 네, 맨 아래 작은 글씨로요. "귀하는 이 제안을 거절하고 아파트에 계속 거주할 수 있습니다."
 브룩스: 좋아요, 그건 꼭 적어야 하거든요. 그리고 여기가 쓸모 있는 부분이에요. 서면으로 거절하면 180일 동안 바이아웃 얘기로 다시 연락할 수 없어요.
 에스포지토 부인: 6개월! 6개월 내내 편지가 안 온다고요?
-브룩스: 바이아웃 편지는요, 네. 수리나 월세 얘기로는 여전히 편지를 보낼 수 있지만요. 그래도 바이아웃 압박은 없고, 그래도 연락하면 괴롭힘이 될 수 있어요.
+브룩스: 바이아웃 편지는요, 네. 수리나 월세 얘기로는 여전히 편지를 보낼 수 있지만, 그런데도 바이아웃 얘기를 꺼내면 괴롭힘이 될 수 있어요.
 에디: 그럼 서면으로 거절할래요. 오늘, 큰 글씨로요.
 브룩스: 제가 오닐 씨라면 딱 그렇게 하겠어요. 이사하고 싶은 게 아니라면요.
 에디: 이사하고 싶지 않아요. 3층에서 죽고 싶어요. 미안해, 돌로레스.
-에스포지토 부인: 3층에서 죽어도 돼요. 일요일만 빼고요. 약은 먹어야 하니까요.
+에스포지토 부인: 3층에서 죽어도 돼요. 일요일만 빼고요. 그날은 약을 거르잖아요.
 샘: 저희는요? 저희도 거절해야 해요?
 브룩스: 그건 선택이에요. 계속 살고 싶으면 거절하세요. 하지만 나갈 생각이 있으면 아직 거절하지 말고 대신 협상하세요. 그리고 변호사가 먼저 읽어 보기 전엔 절대 아무것도 서명하지 마세요.
 샘: 왜요? 그냥 나가는 대가로 받는 돈 아니에요?
@@ -220,7 +220,7 @@ EDDIE: Bossy.
 샘: 협상하면 얼마나 요구할 수 있어요?
 브룩스: 정당 사유 보호를 받는 시세 세입자면요? 제안의 서너 배, 어쩌면 그 이상이요. 그쪽이 그 집을 얼마나 원하느냐에 달렸어요.
 샘: 서너 배요? 그럼 4만 정도요?
-브룩스: 가능하긴 해요. 약속은 못 하지만요. 그래도 1만은 시작 금액이지, 최종 금액이 아니에요.
+브룩스: 가능하긴 해요. 약속은 못 하지만, 1만은 시작 금액이지 최종 금액이 아니에요.
 마리솔: 자, 더 어려운 질문은 공사예요. 12개월에서 18개월 걸린대요. 저희 삶을 비참하게 만들 수 있나요?
 브룩스: 시끄럽게는 할 수 있지만, 살 수 없게 만들 순 없어요. 큰 차이가 있어요.
 에스포지토 부인: 그럼 정확히 뭐가 달라요?
@@ -229,7 +229,7 @@ EDDIE: Bossy.
 브룩스: 그럼 사진, 날짜, 시간까지 모든 걸 기록하세요. 311에 전화하고, 저한테도 전화하세요. 주택 법원에 갈 수 있고, 거기서 판사가 중단 명령을 내리고 벌금을 물릴 수 있어요.
 에스포지토 부인: 기록. 기록은 내가 아주 잘하죠.
 브룩스: 마리솔한테 들었어요. 1995년까지 거슬러 올라가는 수첩이 있다면서요.
-에스포지토 부인: 2019년 메모도 있어요. 살한테 3B 월세가 과다 청구됐다고 말했을 때 거요.
+에스포지토 부인: 2019년 메모도 있어요. 살한테 3B 월세가 과다 청구되고 있다고 말했을 때 거요.
 브룩스: 잠깐, 그게 있어요? 날짜까지요?
 에스포지토 부인: 2019년 3월 14일. "살에게 3B 월세 얘기함. 리치에게 물어보라고 함."
 브룩스: 카일 사건에 아주 쓸모 있을 수 있어요. 소유주가 알고 있었다는 걸 보여 주니까요.
@@ -241,7 +241,7 @@ EDDIE: Bossy.
 브룩스: 별로요. 3B가 애초에 안정화 대상이 아니었다면 몰라도요. 그건 진정에서 결정될 거예요.
 샘: 그러니까 시세로 세를 못 놓는 집에 돈을 잔뜩 쓸 수도 있는 거네요.
 브룩스: 그건 그쪽 위험이죠. 건물을 살 때 그 위험을 알고 있었으니까요.
-마리솔: 대니엘, 하나 더요. 테레사 카펠로가 아버지 편지를 줬는데, 살이 세입자들한테 먼저 살 기회를 줘야 한다고 썼어요.
+마리솔: 대니엘, 하나 더요. 테레사 카펠로가 아버지 편지를 줬는데, 거기에 살이 세입자들한테 먼저 살 기회를 줘야 한다고 썼어요.
 브룩스: 봐도 될까요?
 마리솔: 여기요. 사본이니까 조심해 주세요.
 브룩스: "그들이 이곳을 집으로 만들었다. 나는 그저 건물로 만들었을 뿐이다." 아름답네요.
@@ -277,7 +277,7 @@ EDDIE: Bossy.
 에디: 20년을 더.
 브룩스: 열두 살 때 법정에서 그 변호사를 지켜봤어요. 바로 그 자리에서 결심했어요.
 마리솔: 그래서 우리 사무실 사람들이 다 변호사님을 좋아하는 거예요.
-브룩스: 그리고 그쪽 사무실은 분명 저한테 질렸을 거예요. 매일 전화하니까요.
+브룩스: 그리고 그쪽 사무실은 분명 이제 저한테 질렸을 거예요. 매일 전화하니까요.
 샘: 고마워요, 대니엘. 아니, 브룩스 변호사님. 진짜로 오늘 아침보다 훨씬 덜 무서워요.
 브룩스: 잘됐네요. 겁먹은 사람은 나쁜 서류에 서명해요. 아는 사람은 안 하고요.
 에스포지토 부인: 그거 적어 둘래요. "겁먹은 사람은 나쁜 서류에 서명한다."
