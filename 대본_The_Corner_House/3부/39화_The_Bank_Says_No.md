@@ -18,35 +18,35 @@
 [Scene: Thursday, 9:50 a.m. A bank branch on Court Street. Tommy and Gina wait on a bench.]
 
 GINA: Dad, stop moving your leg. You're shaking the whole bench, and people are looking.
-TOMMY: I'm nervous. The last time I was in a bank office was two thousand six, when I came to apply for a loan to open the bar.
+TOMMY: I'm nervous. The last time I was in a bank office was two thousand six, when I applied for a loan to open the bar.
 GINA: And they said yes that time.
 TOMMY: They said yes because Sal co-signed. Sal isn't here now.
 GINA: But you have twenty years of history now, and that's worth something.
 TOMMY: Twenty years of history and a shoebox full of receipts.
-GINA: It's not a shoebox anymore, because I put everything in a folder. Look: tax returns, bank statements, and a business plan.
+GINA: It's not a shoebox anymore. I put everything in a folder. Look: tax returns, bank statements, and a business plan.
 TOMMY: A business plan. I never had a business plan in my life. I had a corner.
 GINA: Now you have both. Remember the numbers: a hundred and fifty thousand, for the outdoor seating, the new kitchen equipment, and a cash reserve.
 TOMMY: A cash reserve, for the new rent.
-GINA: For the new rent. If it goes up, you need six months of savings, and that's what the plan says.
+GINA: For the new rent. If it goes up, you'll need six months of savings. That's what the plan says.
 TOMMY: And what if she asks about the lease?
 GINA: Tell the truth. It ends in May, the new owner wants more, and we're negotiating.
-TOMMY: We're not negotiating, because Whitlock won't even give me a number.
+TOMMY: We're not negotiating. Whitlock won't even give me a number.
 GINA: Then say "the terms are under discussion." That sounds much better.
 TOMMY: "The terms are under discussion." You sound exactly like your boss.
 GINA: Don't insult me, Dad. I'm here on a sick day.
 TOMMY: A sick day? You took a sick day for this?
 GINA: I'm sick of my job, so it counts.
-TOMMY: Ha, okay. Here she comes, so sit up straight.
+TOMMY: Ha, okay. Here she comes. Sit up straight.
 
 [Scene: 10:00 a.m. A small glass office. A woman in her forties with a file.]
 
 MS. CHEN: Mr. Russo? Good morning. I'm Linda Chen. Please come in.
-TOMMY: Good morning, Ms. Chen. This is my daughter, Gina, who helped me with the application.
+TOMMY: Good morning, Ms. Chen. This is my daughter, Gina. She helped me with the application.
 MS. CHEN: Nice to meet you both. Please, have a seat. Can I offer you some water before we start?
 GINA: No, thank you. We're fine.
 MS. CHEN: Mr. Russo, I've reviewed your application, and thank you for the documents. They're very complete.
 TOMMY: That's all Gina, not me.
-MS. CHEN: Well, it shows. Let me start by saying that your business has a long history. Twenty years is impressive, because most restaurants close in five.
+MS. CHEN: Well, it shows. Let me start by saying that your business has a long history. Twenty years is impressive. Most restaurants close within five.
 TOMMY: Thank you. We've survived a lot: Sandy, the pandemic, and the Mets.
 MS. CHEN: I'm a Yankees fan, so I can't comment on that last one.
 TOMMY: I'll try not to hold it against you.
@@ -58,12 +58,12 @@ MS. CHEN: Thank you, that's clear. I do have some concerns, though. May I be dir
 TOMMY: Please. Everybody's direct with me lately, so I'm getting used to it.
 MS. CHEN: The first concern is the lease. Your lease expires in May, which is only eight months from now.
 GINA: The terms are under discussion with the new owner.
-MS. CHEN: I understand. But for the bank, it's a serious risk. The loan would be for ten years, and your right to the space is less than one year.
+MS. CHEN: I understand. But for the bank, it's a serious risk. The loan would be for ten years, and your lease on the space has less than one year left.
 TOMMY: So if they don't renew, I'm stuck with a loan and no bar.
 MS. CHEN: Exactly. And the outdoor seating and the equipment both depend on the location.
 TOMMY: Okay, so what's the second concern?
-MS. CHEN: Collateral. We usually need something to secure the loan, like real estate, for example. Do you own any property?
-TOMMY: No. I rent my apartment, which is upstairs in the same building.
+MS. CHEN: Collateral. We usually need something to secure the loan. Real estate, for example. Do you own any property?
+TOMMY: No. I rent my apartment too. It's upstairs, in the same building.
 MS. CHEN: I see. So the equipment would be the only collateral, and used kitchen equipment doesn't have much value.
 GINA: But the SBA guarantees part of the loan, right? Doesn't that help?
 MS. CHEN: It helps. For a loan this size, the SBA guarantees up to eighty-five percent. But we still have to show that the business can repay, which brings me to the third concern.
@@ -72,19 +72,19 @@ MS. CHEN: The numbers. Your revenue is steady, at about four hundred and fifty t
 TOMMY: Forty-five thousand. That's my salary, so that's basically me.
 MS. CHEN: I understand. Now, at current interest rates, a loan of this size would mean payments of about two thousand a month.
 GINA: Two thousand a month, out of a profit of about four thousand a month.
-MS. CHEN: That's half of your income. And if your rent increases significantly, the business may not be able to cover both.
+MS. CHEN: That's half of your profit. And if your rent increases significantly, the business may not be able to cover both.
 TOMMY: So the loan is for the higher rent, but the higher rent makes the loan impossible.
 MS. CHEN: I know it sounds circular, and I'm sorry.
 TOMMY: What about my credit? Is that a problem too?
 MS. CHEN: Your personal credit score is fair, at six eighty. It went down this summer.
 TOMMY: That's the floor. I put the new floor on my credit card, and it was eleven thousand dollars.
 MS. CHEN: That explains it. The card balance is high compared to the limit.
-GINA: He had no choice, because the landlord refused to pay and the floor was rotten.
+GINA: He had no choice. The floor was rotten, and the landlord refused to pay.
 MS. CHEN: I believe you. Unfortunately, the credit report doesn't know the reasons. It only knows the balance.
 TOMMY: So what's the answer, Ms. Chen?
 MS. CHEN: I'm sorry, Mr. Russo. At this time, we're unable to approve the loan.
 TOMMY: At this time.
-MS. CHEN: At this time. If the lease is renewed for five or ten years, please come back, because that would change the picture completely.
+MS. CHEN: At this time. If the lease is renewed for five or ten years, please come back. That would change the picture completely.
 TOMMY: But I need the money in order to renew the lease.
 MS. CHEN: I understand the problem, Mr. Russo. I really do.
 GINA: Is there anything else we can do? Any other option?
@@ -94,9 +94,9 @@ MS. CHEN: There are nonprofit lenders called community development lenders. They
 GINA: What's the difference between them and a bank?
 MS. CHEN: They're more flexible. They look at the history and the community, not only the collateral. Some even have programs for businesses facing displacement.
 TOMMY: Displacement. That's a fancy word for "getting kicked out."
-MS. CHEN: Yes, it is. There's one in Brooklyn that I know well, so I'll write down the name for you.
+MS. CHEN: Yes, it is. There's one in Brooklyn that I know well. I'll write down the name for you.
 GINA: Thank you, Ms. Chen. That's very kind of you.
-MS. CHEN: And Mr. Russo, there's one more thing, and it's off the record again.
+MS. CHEN: And Mr. Russo, there's one more thing. This is off the record too.
 TOMMY: Sure, go ahead.
 MS. CHEN: My father had a restaurant in Sunset Park for twenty-five years. He lost the lease in twenty nineteen.
 TOMMY: I'm sorry to hear that.
@@ -154,7 +154,7 @@ TOMMY: The diner. Eggs, and their coffee. Their coffee is even worse than mine, 
 - **off the record** — 비공식적으로(기록에 남기지 않고).
 - **circular** — 순환적인, 닭이 먼저냐 달걀이 먼저냐.
 - **displacement** — (주민·상인의) 내몰림. 토미는 "쫓겨난다는 말의 고급 버전"이라고 한다.
-- **I'll try not to hold it against you.** — "그걸로 당신을 미워하진 않도록 할게요." 양키스 팬이라는 말에 대한 농담.
+- **I'll try not to hold it against you.** — "그걸로 미워하진 않을게요." 양키스 팬이라는 말에 대한 농담.
 - **That's a no with a tie. A no in a suit.** — "넥타이 맨 거절이네. 양복 입은 '노'." 완곡어를 비꼬는 토미식 표현.
 - **That's not nothing.** — "그것도 아무것도 아닌 건 아니야(작지만 의미 있어)."
 - **stubborn** — 고집 센.
@@ -179,14 +179,14 @@ TOMMY: The diner. Eggs, and their coffee. Their coffee is even worse than mine, 
 토미: 살이 보증을 서 줘서 해 준 거야. 이젠 살이 없잖아.
 지나: 그래도 이제 20년의 이력이 있잖아요. 그건 가치가 있어요.
 토미: 20년의 이력이랑 영수증 가득한 신발 상자 하나지.
-지나: 전부 폴더에 넣었으니까 이제 신발 상자 아니에요. 봐요. 세금 신고서, 은행 거래 내역, 그리고 사업 계획서.
+지나: 이제 신발 상자 아니에요. 전부 폴더에 넣었어요. 봐요. 세금 신고서, 은행 거래 내역, 그리고 사업 계획서.
 토미: 사업 계획서. 평생 사업 계획서 같은 건 가져 본 적이 없어. 모퉁이 하나가 있었지.
 지나: 이젠 둘 다 있어요. 숫자 기억해요. 15만 달러. 야외 좌석, 새 주방 설비, 그리고 예비 자금.
 토미: 예비 자금. 새 월세에 대비해서.
-지나: 새 월세에 대비해서요. 월세가 오르면 6개월 치 여유 자금이 있어야 하고, 계획서에 그렇게 써 있어요.
+지나: 새 월세에 대비해서요. 월세가 오르면 6개월 치 여유 자금이 있어야 해요. 계획서에도 그렇게 돼 있고요.
 토미: 그럼 계약 얘기 물어보면?
 지나: 사실대로 말해요. 5월에 끝나고, 새 주인이 더 원하고, 협상 중이라고.
-토미: 협상 중 아니야. 휘틀록이 숫자도 안 알려 주잖아.
+토미: 협상은 무슨. 휘틀록은 숫자도 안 알려 주잖아.
 지나: 그럼 "조건은 논의 중입니다"라고 해요. 그게 훨씬 낫게 들려요.
 토미: "조건은 논의 중입니다." 딱 네 상사처럼 말하네.
 지나: 모욕하지 마요, 아빠. 이거 하려고 병가 냈어요.
@@ -194,15 +194,15 @@ TOMMY: The diner. Eggs, and their coffee. Their coffee is even worse than mine, 
 지나: 회사에 질려서 병났으니까, 그것도 병이에요.
 토미: 하하, 그래. 온다. 똑바로 앉아.
 첸: 루소 씨? 안녕하세요. 린다 첸입니다. 들어오세요.
-토미: 안녕하세요, 첸 씨. 신청서 작성을 도와준 제 딸 지나예요.
+토미: 안녕하세요, 첸 씨. 이쪽은 제 딸 지나예요. 신청서 작성을 도와줬어요.
 첸: 두 분 다 반갑습니다. 앉으세요. 시작하기 전에 물 드릴까요?
 지나: 아니요, 괜찮아요. 감사합니다.
 첸: 루소 씨, 신청서 검토했습니다. 서류 감사합니다. 아주 완벽하더군요.
 토미: 그건 전부 지나가 한 거예요. 제가 아니라.
-첸: 그래요, 티가 나네요. 먼저 사업 이력이 길다는 말씀부터 드릴게요. 식당 대부분은 5년 안에 문을 닫으니까, 20년은 대단한 거예요.
+첸: 그래요, 티가 나네요. 먼저 사업 이력이 길다는 말씀부터 드릴게요. 20년은 대단한 거예요. 식당 대부분은 5년 안에 문을 닫거든요.
 토미: 감사합니다. 많은 걸 견뎠어요. 샌디, 팬데믹, 그리고 메츠.
 첸: 전 양키스 팬이라 마지막 건 언급하지 않을게요.
-토미: 그걸로 미워하진 않도록 해 볼게요.
+토미: 그걸로 미워하진 않도록 노력해 볼게요.
 첸: 감사합니다. 자, 신청 내용이요. SBA 7(a) 프로그램으로 15만 달러를 요청하셨어요.
 토미: 맞아요.
 첸: 대출을 어디에 쓰실지 직접 말씀해 주시겠어요?
@@ -211,11 +211,11 @@ TOMMY: The diner. Eggs, and their coffee. Their coffee is even worse than mine, 
 토미: 그러세요. 요즘 다들 저한테 직설적이라 익숙해지고 있어요.
 첸: 첫 번째 걱정은 임대 계약입니다. 계약이 5월에 만료되는데, 지금부터 겨우 8개월 뒤입니다.
 지나: 조건은 새 소유주와 논의 중입니다.
-첸: 이해합니다. 하지만 은행 입장에선 심각한 위험입니다. 대출은 10년짜리일 텐데, 그 공간에 대한 권리는 1년도 안 남았어요.
+첸: 이해합니다. 하지만 은행 입장에선 심각한 위험입니다. 대출은 10년짜리일 텐데, 그 공간의 임대 기간은 1년도 안 남았어요.
 토미: 그러니까 갱신이 안 되면 저한텐 대출만 남고 바는 없는 거네요.
 첸: 바로 그겁니다. 그리고 야외 좌석이나 설비 둘 다 그 장소에 달려 있고요.
 토미: 알겠어요, 그럼 두 번째 걱정은요?
-첸: 담보입니다. 보통은 예를 들면 부동산처럼, 대출을 보장할 무언가가 필요합니다. 소유하신 부동산이 있으세요?
+첸: 담보입니다. 보통은 대출을 보장할 무언가가 필요합니다. 예를 들면 부동산이요. 소유하신 부동산이 있으세요?
 토미: 아니요. 집도 세 들어 살아요. 같은 건물 위층이에요.
 첸: 그렇군요. 그럼 담보는 설비뿐이겠네요. 그리고 중고 주방 설비는 가치가 크지 않습니다.
 지나: 그래도 SBA가 대출 일부를 보증해 주잖아요? 그게 도움이 되지 않나요?
@@ -225,14 +225,14 @@ TOMMY: The diner. Eggs, and their coffee. Their coffee is even worse than mine, 
 토미: 4만 5천. 그게 제 월급이니까, 사실상 그게 저예요.
 첸: 이해합니다. 지금 금리라면 이 규모의 대출은 매달 2천 달러쯤 상환해야 합니다.
 지나: 한 달에 2천. 한 달 이익이 4천쯤인데요.
-첸: 소득의 절반이죠. 그리고 월세가 상당히 오르면 사업이 둘 다 감당하지 못할 수도 있습니다.
+첸: 이익의 절반이죠. 그리고 월세가 상당히 오르면 사업이 둘 다 감당하지 못할 수도 있습니다.
 토미: 그러니까 대출은 오를 월세 때문에 받는 건데, 오를 월세 때문에 대출이 불가능하다는 거네요.
 첸: 돌고 도는 얘기처럼 들리는 거 압니다. 죄송해요.
 토미: 제 신용은요? 그것도 문제예요?
 첸: 개인 신용점수는 680으로 보통입니다. 이번 여름에 떨어졌어요.
 토미: 그건 바닥 때문이에요. 새 바닥을 신용카드로 했는데, 1만 1천 달러였어요.
 첸: 그래서 그렇군요. 카드 잔액이 한도에 비해 높아요.
-지나: 집주인이 안 내 준다고 했고 바닥이 썩어 있었으니까, 아빠는 어쩔 수 없었어요.
+지나: 아빠는 어쩔 수 없었어요. 바닥은 썩었는데, 집주인이 돈을 못 내겠다고 했거든요.
 첸: 믿습니다. 안타깝게도 신용 보고서는 이유를 모릅니다. 잔액만 알죠.
 토미: 그래서 대답이 뭔가요, 첸 씨?
 첸: 죄송합니다, 루소 씨. 현재로서는 대출을 승인해 드릴 수 없습니다.
@@ -247,17 +247,17 @@ TOMMY: The diner. Eggs, and their coffee. Their coffee is even worse than mine, 
 지나: 그런 곳은 은행이랑 뭐가 달라요?
 첸: 더 유연해요. 담보만 보지 않고 이력과 지역 사회를 봐요. 내몰릴 위기에 처한 가게를 위한 프로그램이 있는 곳도 있어요.
 토미: 내몰림. "쫓겨난다"를 고급스럽게 말한 거네요.
-첸: 네, 맞아요. 브루클린에 제가 잘 아는 곳이 하나 있으니, 이름을 적어 드릴게요.
+첸: 네, 맞아요. 브루클린에 제가 잘 아는 곳이 하나 있어요. 이름을 적어 드릴게요.
 지나: 감사해요, 첸 씨. 정말 친절하시네요.
-첸: 그리고 루소 씨, 하나 더 있어요. 이것도 비공식적으로요.
+첸: 그리고 루소 씨, 하나 더 있어요. 이것도 비공식적인 얘기예요.
 토미: 그럼요, 말씀하세요.
 첸: 저희 아버지도 선셋파크에서 25년 동안 식당을 하셨어요. 2019년에 임대 계약을 잃으셨고요.
 토미: 그런 일이 있었다니 안타깝네요.
 첸: 아버지는 제일 힘든 건 돈이 아니었다고 하셨어요. 혼자 싸워야 했다는 거였대요. 혼자 싸우지 마세요.
 토미: 혼자가 아니에요. 제 뒤엔 건물 사람들이 다 있어요. 폴더 든 딸도 있고요.
 첸: 그럼 이미 저희 아버지보다 앞서 계시네요. 행운을 빌어요, 진심이에요.
-토미: 고마워요. 메츠 화이팅.
-첸: 양키스 화이팅. 두 분 다 좋은 하루 보내세요.
+토미: 고마워요. 메츠 파이팅.
+첸: 양키스 파이팅. 두 분 다 좋은 하루 보내세요.
 토미: 자. 끝났네. 은행이 안 된대.
 지나: 정확히는 은행이 "현재로서는 안 된다"고 했죠.
 토미: 그건 넥타이 맨 거절이야. 양복 입은 "노".
@@ -281,7 +281,7 @@ TOMMY: The diner. Eggs, and their coffee. Their coffee is even worse than mine, 
 토미: 그래도 좋은 사람이야. 양키스 팬치고는.
 지나: 하하! 돌아왔다. 그게 우리 아빠지.
 토미: 그래서 그 비영리 기관 이름이 뭐야?
-지나: 여기 적어 주셨어요. "브루클린 네이버후드 펀드." 전화번호랑 그분 이름도요. "린다가 보냈다고 하세요"라고 써 있어요.
+지나: 여기 적어 주셨어요. "브루클린 네이버후드 펀드." 전화번호랑 그분 이름도요. "린다가 보냈다고 하세요"라고 쓰여 있어요.
 토미: "린다가 보냈다." 무슨 회원제 클럽 같네.
 지나: 이 도시는 다 클럽이에요. 이미 안에 있는 사람을 알기만 하면 돼요.
 토미: 뭐, 바 뒤에서 20년이니 난 아는 사람 많아.
