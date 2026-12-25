@@ -17,10 +17,10 @@
 
 [Scene: Thursday, April 29, 9:30 a.m. A conference room in Lower Manhattan. A long table with stacks of paper, each with colored "sign here" tabs. Danielle Brooks, Marisol, Sam, and Nadia sit together, early.]
 
-MS. BROOKS: Okay, today you'll sign about a hundred and twenty pages, maybe more. Don't panic, because most of them say the same thing in different words.
+MS. BROOKS: Okay, today you'll sign about a hundred and twenty pages, maybe more. Don't panic. Most of them say the same thing in different words.
 SAM: A hundred and twenty pages? Then it's a good thing I brought three pens, in case two of them die.
 MARISOL: I only brought one pen, but it's Papi's pen from his citizenship ceremony. He lent it to me for today.
-NADIA: How was the ceremony, by the way? I'm sorry I missed it, because I really wanted to be there.
+NADIA: How was the ceremony, by the way? I'm sorry I missed it. I really wanted to be there.
 MARISOL: It was beautiful. On March eighteenth, there were two hundred people from sixty countries, and Diego held the flag. Papi cried when they said, "Welcome, fellow Americans."
 SAM: And what about Héctor? Was he on time for once?
 MARISOL: He was forty minutes early, for the first time in his life. He took the R train at five a.m., just like he promised.
@@ -33,25 +33,25 @@ MS. BROOKS: Lawyers have small nods. It's part of our training.
 [Scene: 10:05 a.m. The same room. Ms. Lin, the closer from the title company, sits at the head of the table. Ms. Hargrove sits quietly across from Marisol and Sam, initialing pages. Whitlock has not arrived yet.]
 
 MS. LIN: Good morning, everyone. I'm Grace Lin from the title company, and I'll be running the closing today. We'll go document by document, so please stop me anytime you have a question.
-MS. LIN: Ms. Hargrove tells me that Mr. Whitlock will join us at noon for the keys. He already signed his documents in advance.
+MS. LIN: Ms. Hargrove tells me that Mr. Whitlock will join us at noon for the keys. He signed his documents in advance.
 MS. LIN: So let's begin. Document one is the deed, which transfers ownership of the building from Harborline Red Hook LLC to the Corner House Housing Development Fund Corporation.
 MARISOL: Just to confirm. That's us? The co-op?
-MS. LIN: That's you, yes, because it's the co-op's legal name. And a separate deed transfers the land to the Harbor Commons Land Trust, which Ms. Okafor signs.
+MS. LIN: Yes, that's you. It's the co-op's legal name. And a separate deed transfers the land to the Harbor Commons Land Trust, which Ms. Okafor signs.
 NADIA: That's me, signing for the land, which is one point four million. I have my board's blessing, and also a lot of their nervous texts.
 MS. LIN: Document two is the title insurance. We've searched the property's history all the way back to nineteen hundred and twelve, and there were no surprises, except for one lien: the HPD emergency repair bill.
 SAM: That's the twenty-two thousand dollars, for the boiler repair back in January.
 MS. LIN: Correct. It will be paid off from the seller's proceeds today, before the deed is recorded. That way, the co-op receives the building with no liens on it.
 SAM: Just to confirm, Harborline pays the twenty-two thousand? Not us?
-MS. LIN: Harborline pays it, because it's in the contract, in section nine. Ms. Hargrove confirmed it again this morning.
+MS. LIN: Harborline pays it. It's in the contract, in section nine. Ms. Hargrove confirmed it again this morning.
 MS. BROOKS: That's correct. It's section nine, and I checked it myself.
-MS. LIN: Document three is the closing statement, which means the money. Can I walk you through it?
+MS. LIN: Document three is the closing statement. In other words, the money. Can I walk you through it?
 MARISOL: Yes, please, and slowly, because Sam will want to check every single number.
 SAM: Actually, I've already checked every number twice, last night. But please, go ahead anyway.
-MS. LIN: The purchase price for the building is one point nine five million. Minus the boiler credit, that's forty-five thousand, and minus the deposit already held in escrow, that's thirty thousand.
+MS. LIN: The purchase price for the building is one point nine five million. From that, we subtract the boiler credit of forty-five thousand and the thirty-thousand-dollar deposit already held in escrow.
 SAM: So that means the co-op pays one million eight hundred seventy-five thousand today, at closing.
-MS. LIN: Correct, plus the closing costs, which are title insurance, recording fees, and transfer taxes. That's about thirty-eight thousand, and those were in your budget.
+MS. LIN: Correct, plus the closing costs, which are title insurance, recording fees, and transfer taxes. That's about thirty-eight thousand, and that was in your budget.
 SAM: That's line forty, where we estimated thirty-nine thousand. So we're a thousand under, which makes it green.
-MS. LIN: Then there's the proration, which is the rent for April. The tenants paid Harborline for the whole month, but the co-op owns the building from today. So Harborline credits the co-op for one day, April thirtieth.
+MS. LIN: Then there's the proration, which is the rent for April. The tenants paid Harborline for the whole month. The co-op owns the building from today, but the seller keeps the closing day. So Harborline credits the co-op for one day, April thirtieth.
 MARISOL: One day of rent, for five households and two stores? How much does that come to?
 MS. LIN: It comes to six hundred and twelve dollars and forty cents.
 SAM: Can I keep the forty cents, as a souvenir?
@@ -86,16 +86,16 @@ WHITLOCK: Honestly, I don't know. It was in Sal Cappello's desk, in the basement
 MARISOL: 4C? But that's the empty apartment.
 WHITLOCK: Nobody at Harborline ever found the lock it opens. Maybe you will.
 SAM: But why would Sal have a special key to 4C, of all apartments?
-WHITLOCK: I have no idea, and that's your mystery now, not mine.
+WHITLOCK: I have no idea. That's your mystery now, not mine.
 MARISOL: Mr. Whitlock, can I ask you something? What's in the paper bag?
 WHITLOCK: Oh, this. It's coffee beans from a roaster in Red Hook, for Mr. Russo. Tell him to throw away whatever he's using now.
 SAM: That's the nicest insult Tommy will ever receive.
 WHITLOCK: And Ms. Reyes? The Community Board voted on Pier Seven last week: "No, unless conditions are met." There are twelve conditions, and two of them are Mrs. Esposito's.
 MARISOL: She'll be very happy when she hears that. She'll probably laminate them.
 WHITLOCK: I believe it. Goodbye, Ms. Reyes, and good luck with your building.
-MARISOL: Goodbye, Mr. Whitlock, and thank you, for reading the letter and for sending back the drawing.
+MARISOL: Goodbye, Mr. Whitlock. And thank you for reading the letter, and for sending back the drawing.
 WHITLOCK: The drawing belongs where it is now. Goodbye, everyone.
-MS. LIN: In thirty years of closings, I've never seen that before, a seller bringing coffee.
+MS. LIN: In thirty years of closings, I've never once seen a seller bring coffee.
 NADIA: That's because in thirty years, you've never seen a buyer like this one.
 
 [Scene: 3:30 p.m. Van Brunt Street. The corner building in spring sun. Tommy, Eddie, Mrs. Esposito, and Diego wait on the stoop. Marisol walks up from the bus stop holding up the ring of keys.]
@@ -126,15 +126,15 @@ EDDIE: It's the same old basement, but today it's our basement, and that's diffe
 [Scene: 3:45 p.m. The basement. A bare bulb. The old 1992 boiler, patched with the city's used part. A new boiler waits in a crate against the wall, with a delivery tag dated May 3. Eddie unlocks the door himself.]
 
 EDDIE: Look at that, the old one. It's still running, but barely. Just like me.
-MRS. ESPOSITO: And there's the new one, still in the box. They're putting it in next Monday, and Brian says it will be installed in one day.
+MRS. ESPOSITO: And there's the new one, still in the box. They're putting it in next Monday, and Brian says it'll only take one day.
 DIEGO: The new one is huge! It looks like a robot!
 EDDIE: Put your hand on the old one, Diego, and feel it. It's warm.
 DIEGO: It's warm, and it's shaking a little bit.
-EDDIE: That's because it's tired. It worked for thirty-five years, and it kept Peggy warm, and me, and your mother, when she was pregnant with you.
-MRS. ESPOSITO: And it also froze you in January, if you remember.
+EDDIE: That's because it's tired. It's worked for thirty-five years. It kept Peggy warm, and me, and your mother when she was pregnant with you.
+MRS. ESPOSITO: And it froze you in January too, if you remember.
 EDDIE: Nobody's perfect, Dolores, not even boilers. Thank you, old boiler. You can finally rest next week.
 MRS. ESPOSITO: Will you miss it? Tell me honestly.
-EDDIE: A little, yes. It made a noise every morning at six, clank, clank, like an old man getting out of bed.
+EDDIE: A little, yes. It makes a noise every morning at six, clank, clank, like an old man getting out of bed.
 DIEGO: Like you!
 EDDIE: Like me, exactly. The new one will be quiet, so I'll need a new alarm clock.
 MRS. ESPOSITO: But you already have one. Eight o'clock, two knocks.
@@ -164,9 +164,9 @@ EDDIE: It's not trouble, Dolores, it's a story. There's always one more story in
   - *escrow* 제3자 예치 / *closing statement* 정산서 / *closing costs* 마감 비용 / *transfer taxes* 양도세
   - *proration* 일할 계산 / *payoff* 대출 상환 / *lien* 유치권 / *wire* 송금
   - *regulatory agreement* (시와 맺는) 규제 약정 / *ground lease* 토지 임대 계약
-- **As of twelve twenty-three p.m., the co-op owns the building.** — "오후 12시 23분부로 조합이 건물을 소유합니다."
+- **As of twelve twenty-three p.m., it's ours.** — "오후 12시 23분부로 우리 거야."
 - **Close enough to forever.** — "영원이나 다름없죠."
-- **That's the nicest insult you'll ever receive.** — "평생 받을 욕 중에 제일 친절한 욕이네요."
+- **It was the nicest insult you'll ever receive.** — "평생 받을 욕 중에 제일 친절한 욕이네요."
 - **possibly a priest** — "어쩌면 신부님까지." 부인의 과장된 걱정.
 
 ## 낭독 포인트 (낭독하지 않음)
@@ -183,19 +183,19 @@ EDDIE: It's not trouble, Dolores, it's a story. There's always one more story in
 ## 한글 해석
 
 브룩스: 좋아요, 오늘 120쪽쯤, 어쩌면 그보다 더 서명하게 될 거예요. 당황하지 마세요. 대부분은 같은 말을 다른 단어로 쓴 거니까요.
-샘: 120쪽이요? 그럼 펜 세 개 가져오길 잘했네요. 두 개가 죽을 경우를 대비해서요.
+샘: 120쪽이요? 그럼 펜 세 개 가져오길 잘했네요. 두 개가 안 나올 경우를 대비해서요.
 마리솔: 전 펜 하나만 가져왔는데, 아빠가 시민권 선서식 때 쓰신 펜이에요. 오늘 쓰라고 빌려주셨어요.
 나디아: 그런데 선서식은 어땠어요? 꼭 가고 싶었는데 못 가서 미안해요.
 마리솔: 아름다웠어요. 3월 18일에 60개국에서 온 200명이 모였고, 디에고가 국기를 들었어요. "환영합니다, 동료 미국인 여러분"이라고 할 때 아빠가 우셨어요.
 샘: 그럼 엑토르는요? 이번엔 제시간에 왔어요?
 마리솔: 평생 처음으로 40분 일찍 왔어요. 약속한 대로 새벽 5시에 R선을 탔대요.
-브룩스: 오늘을 위한 좋은 징조네요. 좋아요, 규칙이 하나 있어요. 이해 안 되는 게 있으면 소리 내서 물어보세요. "확인차 여쭤보면"이라고요. 마감 담당자들은 그 말을 좋아하거든요.
+브룩스: 오늘 일도 잘 풀리겠네요. 좋아요, 규칙이 하나 있어요. 이해 안 되는 게 있으면 소리 내서 물어보세요. "확인차 여쭤보면"이라고요. 마감 담당자들은 그 말을 좋아하거든요.
 샘: "확인차 여쭤보면." 알겠어요. 아마 쉰 번은 말할 거예요.
 브룩스: 그리고 제가 고개를 끄덕이기 전엔 아무것도 서명하지 마세요. 이렇게 끄덕일게요.
 나디아: 아주 작은 끄덕임이네요. 제가 알아채기나 할지 모르겠어요.
 브룩스: 변호사는 작게 끄덕여요. 훈련의 일부예요.
 린 씨: 안녕하세요, 여러분. 권원 보험 회사의 그레이스 린이고, 오늘 거래 마감을 진행하겠습니다. 서류 하나씩 볼 테니, 질문 있으시면 언제든 멈춰 주세요.
-린 씨: 하그로브 씨 말씀으로는 휘틀록 씨가 열쇠 때문에 정오에 오신대요. 본인 서류는 이미 미리 서명하셨고요.
+린 씨: 하그로브 씨 말씀으로는 휘틀록 씨가 정오에 열쇠를 전달하러 오신대요. 본인 서류는 미리 서명하셨고요.
 린 씨: 그럼 시작하죠. 서류 1은 양도 증서입니다. 건물 소유권을 하버라인 레드훅 LLC에서 코너 하우스 주택 개발 기금 법인으로 이전합니다.
 마리솔: 확인차 여쭤보면요. 그게 저희예요? 조합이요?
 린 씨: 네, 여러분이에요. 조합의 법적 명칭이거든요. 그리고 별도의 양도 증서로 땅은 하버 커먼스 랜드 트러스트로 넘어가는데, 그건 오카포 씨가 서명하세요.
@@ -206,14 +206,14 @@ EDDIE: It's not trouble, Dolores, it's a story. There's always one more story in
 샘: 확인차 여쭤보면, 2만 2천은 하버라인이 내는 거죠? 저희가 아니라요?
 린 씨: 하버라인이 냅니다. 계약서 9조에 있어요. 하그로브 씨가 오늘 아침에 다시 확인해 주셨어요.
 브룩스: 맞습니다. 9조고, 제가 직접 확인했어요.
-린 씨: 서류 3은 정산서, 그러니까 돈 얘기입니다. 차근차근 설명해 드릴까요?
+린 씨: 서류 3은 정산서입니다. 다시 말해 돈 얘기죠. 차근차근 설명해 드릴까요?
 마리솔: 네, 부탁해요. 천천히요. 샘이 숫자를 하나하나 다 확인하고 싶어 할 거예요.
 샘: 사실 어젯밤에 숫자를 이미 두 번씩 다 확인했어요. 그래도 부탁해요, 해 주세요.
-린 씨: 건물 매매가는 195만입니다. 보일러 공제 4만 5천을 빼고, 에스크로에 이미 예치된 계약금 3만을 뺍니다.
+린 씨: 건물 매매가는 195만입니다. 여기서 보일러 공제 4만 5천과 에스크로에 이미 예치된 계약금 3만을 뺍니다.
 샘: 그러니까 조합은 오늘 마감 때 187만 5천을 내는 거네요.
 린 씨: 맞습니다. 거기에 권원 보험, 등기 수수료, 양도세 같은 마감 비용이 더해집니다. 약 3만 8천인데, 예산에 들어 있었죠.
 샘: 40번 항목이요. 3만 9천으로 추정했으니, 천 달러 적네요. 그럼 초록색이에요.
-린 씨: 그다음은 4월 임대료의 일할 계산입니다. 세입자들은 한 달 치를 하버라인에 냈지만, 조합은 오늘부터 건물을 소유합니다. 그래서 하버라인이 4월 30일 하루 치를 조합에 돌려줍니다.
+린 씨: 그다음은 4월 임대료의 일할 계산입니다. 세입자들은 한 달 치를 하버라인에 냈습니다. 조합은 오늘부터 건물을 소유하지만, 마감 당일은 매도인 몫으로 칩니다. 그래서 하버라인이 4월 30일 하루 치를 조합에 돌려줍니다.
 마리솔: 다섯 가구와 가게 두 곳의 하루 치 임대료요? 얼마나 돼요?
 린 씨: 612달러 40센트입니다.
 샘: 40센트는 기념으로 제가 가져도 돼요?
@@ -245,26 +245,26 @@ EDDIE: It's not trouble, Dolores, it's a story. There's always one more story in
 마리솔: 4C요? 그건 빈집인데요.
 휘틀록: 하버라인에선 아무도 이게 여는 자물쇠를 못 찾았어요. 여러분은 찾을지도 모르죠.
 샘: 근데 살 할아버지는 왜 하필 4C 특별 열쇠를 갖고 있었을까요?
-휘틀록: 전혀 모르겠어요. 이제 그건 제 게 아니라 여러분의 미스터리예요.
+휘틀록: 전혀 모르겠어요. 이제 그건 제 게 아니라 여러분의 수수께끼예요.
 마리솔: 휘틀록 씨, 하나 물어봐도 돼요? 그 종이봉투엔 뭐가 들었어요?
 휘틀록: 아, 이거요. 레드훅 로스터리의 원두예요, 루소 씨 드리려고요. 지금 쓰는 건 뭐든 버리라고 전해 주세요.
 샘: 토미가 평생 받을 욕 중에 제일 친절한 욕이네요.
-휘틀록: 그리고 레예스 씨? 커뮤니티 보드가 지난주에 파이어 7을 "조건이 충족되지 않으면 반대"로 표결했어요. 조건이 열두 개인데, 그중 두 개가 에스포지토 부인 거예요.
+휘틀록: 그리고 레예스 씨? 커뮤니티 보드가 지난주에 피어 7을 "조건이 충족되지 않으면 반대"로 표결했어요. 조건이 열두 개인데, 그중 두 개가 에스포지토 부인 거예요.
 마리솔: 들으시면 아주 좋아하시겠네요. 아마 코팅하실 거예요.
 휘틀록: 그럴 것 같네요. 안녕히 계세요, 레예스 씨. 건물 잘 운영하시길 바랍니다.
-마리솔: 안녕히 가세요, 휘틀록 씨. 편지를 읽어 주시고 그림을 돌려보내 주셔서 감사해요.
+마리솔: 안녕히 가세요, 휘틀록 씨. 그리고 편지를 읽어 주시고, 그림을 돌려보내 주셔서 감사해요.
 휘틀록: 그림은 지금 있어야 할 곳에 있는 거예요. 모두 안녕히 계세요.
-린 씨: 30년 동안 거래 마감을 했지만 이런 건 처음 봐요. 매도인이 커피를 가져오다니요.
+린 씨: 30년 동안 거래 마감을 했지만, 매도인이 커피를 가져오는 건 처음 봐요.
 나디아: 30년 동안 이런 매수자도 처음 보셨을 테니까요.
 디에고: 엄마! 엄마! 끝났어요? 이제 진짜 우리 거예요?
 마리솔: 끝났고, 등기됐어. 오후 12시 23분부로 우리 거야.
 토미: 12시 23분. 팔에 문신으로 새길 거야.
-에스포지토 부인: 안 할 거예요, 토미. 보통 사람처럼 대신 칠판에 써요.
+에스포지토 부인: 그러지 마요, 토미. 보통 사람처럼 칠판에나 써요.
 에디: 마리솔, 들고 있는 게 열쇠야?
 마리솔: 이게 열쇠예요, 전부요. 휘틀록이 직접 가져왔어요. 토미한테 줄 원두도 같이요.
 토미: 원두? 나한테? 잠깐, 그거 욕이었어?
 마리솔: 평생 받을 욕 중에 제일 친절한 욕이래요. 샘이 그랬어요.
-토미: 그럼 받아들이지. 내일 갈아야겠다. 그래도 어떻게든 맛없게 끓일 거야.
+토미: 그럼 받아들이지. 내일 갈아야겠다. 그래도 어떻게든 맛없게 내릴 방법을 찾아낼 거야.
 에스포지토 부인: 그리고 커뮤니티 보드는요? 휘틀록이 표결에 대해 뭐라고 했어요?
 마리솔: "조건이 충족되지 않으면 반대"로 표결했고, 조건이 열두 개래요. 그중 두 개가 돌로레스 거예요.
 에스포지토 부인: 내 게 두 개요? 어떤 두 개를 넣었대요?
@@ -279,15 +279,15 @@ EDDIE: It's not trouble, Dolores, it's a story. There's always one more story in
 디에고: 거기 무서워요?
 에디: 똑같은 옛날 지하실이야. 근데 오늘은 우리 지하실이고, 그건 달라.
 에디: 저거 봐, 옛날 거. 아직 돌아가네, 겨우. 나처럼.
-에스포지토 부인: 그리고 저기 새 거, 아직 상자 안에 있어요. 다음 주 월요일에 설치하는데, 브라이언이 하루 만에 끝난대요.
+에스포지토 부인: 그리고 저기 새 거, 아직 상자 안에 있어요. 다음 주 월요일에 설치하는데, 브라이언 말로는 하루면 된대요.
 디에고: 새 거 엄청 커요! 로봇 같아요!
 에디: 옛날 거에 손 대 봐, 디에고. 느껴 봐. 따뜻하지.
 디에고: 따뜻해요. 그리고 조금 떨려요.
-에디: 지쳐서 그래. 35년을 일했거든. 페기를 따뜻하게 해 줬고, 나도, 너희 엄마가 너를 가졌을 때도.
-에스포지토 부인: 그리고 기억나죠, 1월엔 에디를 얼렸잖아요.
+에디: 지쳐서 그래. 35년을 일했거든. 페기도, 나도, 너를 가졌을 때의 너희 엄마도 따뜻하게 해 줬지.
+에스포지토 부인: 그리고 1월엔 에디를 얼렸잖아요, 기억하죠?
 에디: 완벽한 건 없어, 돌로레스. 보일러도. 고맙다, 옛 보일러. 다음 주엔 드디어 쉬어도 돼.
 에스포지토 부인: 그리울 것 같아요? 솔직히 말해 봐요.
-에디: 그래, 조금. 매일 아침 6시에 철컹, 철컹 소리를 냈거든. 늙은이가 침대에서 일어나는 것처럼.
+에디: 그래, 조금. 매일 아침 6시에 철컹, 철컹 소리를 내거든. 늙은이가 침대에서 일어나는 것처럼.
 디에고: 에디처럼요!
 에디: 나처럼, 바로 그거야. 새 건 조용할 테니, 새 자명종이 필요하겠어.
 에스포지토 부인: 벌써 있잖아요. 8시, 두 번.
