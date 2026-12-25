@@ -6,7 +6,7 @@
 > - 부/화: 5부 5화(통산 77화) · 시기: 2027년 5월 15일(토) ~ 5월 28일(금) · 난이도: B2~C1 · 턴 수: 120
 > - 장소: 보수를 막 마친 옥상 → 화요일 밤 회원 총회(더 훅) → 다시 옥상, 해 질 녘
 > - 등장인물: KOWALSKI, SAM, MARCUS, DIEGO, MRS. ESPOSITO, PRIYA, EDDIE, MARISOL, TOMMY
-> - 사건: 북쪽 지붕 보수가 끝난 날, 코왈스키가 태양광 업체 견적을 들고 옥상에 오른다. 패널 24장, 약 4만 8천 달러다. 연방 주택 태양광 세액 공제는 작년 말에 끝났지만, 주의 지원금과 지역 태양광 프로그램이 남아 있다. 마커스와 디에고는 찬성한다. 부인은 이 옥상에 토마토 정원을 만들고 싶어 하고, 에디는 이곳에서 페기와 독립기념일 불꽃놀이를 봤다. 총회에서는 비용과 효과, '그때 했더라면'과 '지금 안 하면'이 부딪친다. 히트펌프는 5년 뒤로 미룬다. 결론은 남쪽 절반에 패널, 북쪽 절반에 정원과 에디의 의자다.
+> - 사건: 북쪽 지붕 보수가 끝난 날, 코왈스키가 태양광 업체 견적을 들고 옥상에 오른다. 패널 24장, 약 4만 8천 달러다. 연방 주택 태양광 세액 공제는 2025년 말에 끝났지만, 주의 지원금과 지역 태양광 프로그램이 남아 있다. 마커스와 디에고는 찬성한다. 부인은 이 옥상에 토마토 정원을 만들고 싶어 하고, 에디는 이곳에서 페기와 독립기념일 불꽃놀이를 봤다. 총회에서는 비용과 효과, '그때 했더라면'과 '지금 안 하면'이 부딪친다. 히트펌프는 5년 뒤로 미룬다. 결론은 남쪽 절반에 패널, 북쪽 절반에 정원과 에디의 의자다.
 > - 학습 포인트: 환경·에너지 어휘(solar panels, inverter, payback period, kilowatt-hour, heat pump, emissions, incentive, tax credit), 조건문 종합(2형: If we installed panels, we would save… / 3형: If we had done this last summer, we would have saved… / 혼합: If the boiler hadn't died, we wouldn't be talking about this now.), 기술 용어 강세
 > - 미국 현안: 건물 탄소 배출 규제(로컬 법 97은 대형 건물 대상), 연방 세액 공제 축소, 주·시의 지원금, 전기 요금 상승, 작은 건물의 기후 대응 비용
 > - 연결: 31화 폭염과 콘에드 요금(바 2,400). 65화 보일러. 75화 새 보일러 5/3. 76화 지붕 보수 2만 회원 표결. 68화 부인 언니의 스태튼 아일랜드 정원과 토마토. 26화 독립기념일 불꽃놀이. 40·54화 마커스 충전소. 41화 디에고 로봇 학교 지원.
@@ -18,14 +18,14 @@
 [Scene: Saturday, May 15, 10:00 a.m. The roof. Fresh black patches on the north side. Sun on the tar. The harbor shines in the distance. Kowalski holds a folder. Sam, Marcus, Diego, and Mrs. Esposito stand around him.]
 
 KOWALSKI: Okay, the roof is fixed, and the north side is patched. It should hold for five years, maybe more, and it came in at twenty thousand, as approved.
-SAM: Actually, it was nineteen thousand four hundred. I saw the invoice, so I know we came in six hundred under.
+SAM: Actually, it was nineteen thousand four hundred. I saw the invoice. We came in six hundred under.
 KOWALSKI: Of course you saw it. Now, while we're all up here, I have something else to show you. It's a quote from a solar company.
 MARCUS: Solar! Finally! I've been waiting for somebody around here to say that word.
 KOWALSKI: They're proposing twenty-four panels on the south side, where the sun hits all day. It's about forty-eight thousand dollars, installed.
 SAM: Forty-eight thousand? That's a lot of red on my spreadsheet.
-KOWALSKI: Wait, there's more. The state has incentives for small buildings, which come to about twelve thousand. And there's a city program for affordable co-ops, so that's maybe another eight.
+KOWALSKI: Wait, there's more. The state has incentives for small buildings, which come to about twelve thousand. And there's a city program for affordable co-ops, which is maybe another eight.
 SAM: So we'd pay twenty-eight thousand ourselves. What about the federal tax credit, the thirty percent one?
-KOWALSKI: For homes, that credit ended last year, in December twenty twenty-five, because Congress cut it. For buildings like ours, it's complicated, so I wouldn't count on it.
+KOWALSKI: For homes, that credit ended at the end of twenty twenty-five, because Congress cut it. For buildings like ours, it's complicated, so I wouldn't count on it.
 MARCUS: Typical. The year we finally own a roof, they take away the money.
 DIEGO: How much electricity does a panel actually make? Ms. Park said the sun is like a giant battery.
 KOWALSKI: Good question. All twenty-four together make about twelve thousand kilowatt-hours a year. That's enough for the hallways, the basement, the laundry, and maybe a third of the bar.
@@ -36,7 +36,7 @@ SAM: And how much money does it save us per year?
 KOWALSKI: About three thousand dollars a year, at today's prices. But Con Ed keeps raising prices, so it'll probably be more.
 SAM: Twenty-eight thousand divided by three thousand gives us a payback period of about nine years. After that, it's basically free electricity.
 MARCUS: And what if the power goes out, like during Sandy? Do the panels keep working?
-KOWALSKI: Not without a battery. For safety, they shut off when the grid goes down, and a battery would cost another fifteen thousand.
+KOWALSKI: Not without a battery. For safety, they shut off when the grid goes down. A battery would cost another fifteen thousand.
 MARCUS: Then we'll get a battery next time, for the hallways. And for my chargers.
 DIEGO: And for the elevator!
 SAM: We don't have an elevator, Diego.
@@ -44,7 +44,7 @@ MRS. ESPOSITO: Nine years? I'll be eighty-five by then, but fine, I can wait. I 
 KOWALSKI: Your garden?
 MRS. ESPOSITO: Tomatoes, basil, and peppers, in pots. I've wanted a roof garden for thirty-one years, but Sal always said no. He used to say, "Dolores, the roof is not a farm."
 MARCUS: Dolores, tomatoes need sun, and solar panels need sun too. You're competing with science.
-MRS. ESPOSITO: Then science can learn to share. My tomatoes are older than science, because my mother grew them in Bensonhurst.
+MRS. ESPOSITO: Then science can learn to share. My tomatoes are older than science. My mother grew them in Bensonhurst.
 
 [Scene: Tuesday, May 18, 8:00 p.m. The Hook. A members' meeting. Marisol leads. Priya, Eddie, Tommy, and Sam sit at the table. Sam has slides, as usual.]
 
@@ -64,13 +64,13 @@ TOMMY: I didn't know that, Eddie. In all these years, you never told me.
 EDDIE: Nobody knows, because it was ours. It was the south corner, where you can see the harbor and the Statue. If you fill it with panels, where do I sit? I'm not against the sun. I'm against losing my corner.
 PRIYA: Eddie... I'm sorry. I didn't even think about that.
 EDDIE: Why would you? It's just an old man's corner. But it's the only corner I have left with Peggy in it.
-SAM: Okay, let me check something, so give me one second. The south side has thirty-two spots for panels, but we only need twenty-four. That means eight spots are empty anyway.
+SAM: Okay, give me one second. Let me check something. The south side has thirty-two spots for panels, but we only need twenty-four. That means eight spots are empty anyway.
 MARISOL: And where are the eight empty spots?
 SAM: They're in the southwest corner, on the harbor side, because of the chimney. It casts a shadow in the afternoon, so panels there would be useless anyway.
 EDDIE: The southwest corner. That's... that's the corner. That's exactly where the blanket was.
 SAM: Then the chimney saved your corner, Eddie. Physics is on your side.
 TOMMY: And what about Dolores? What about her tomatoes?
-MARISOL: She's not here, because she's at bingo tonight. But she sent a note, so Priya, can you read it?
+MARISOL: She's not here; she's at bingo tonight. But she sent a note. Priya, can you read it?
 PRIYA: "If the panels take the south, the tomatoes take the north. The north gets four hours of sun, which is enough for basil but not enough for tomatoes. I want a fair trade."
 SAM: What does she mean by "fair trade"?
 PRIYA: There's a second line. "Sam builds me two raised boxes on wheels, so I can move them into the sun. Signed, Dolores. P.S. I have a list."
@@ -137,10 +137,10 @@ DIEGO: Eddie, did you meet Mango yet? Priya's new dog?
 EDDIE: I met Mango, and she licked my cane. Biscuit watched from the window, looking very suspicious.
 MRS. ESPOSITO: Biscuit is not suspicious. Biscuit is supervising.
 MARCUS: In this building, everybody supervises everybody.
-EDDIE: That's why it works, because nobody gets away with anything.
+EDDIE: That's why it works. Nobody gets away with anything.
 DIEGO: Not even the sun. It has to make forty-two kilowatt-hours a day, or we'll send it a letter.
 DIEGO: Mrs. Esposito, are the tomatoes part of the science fair too?
-MRS. ESPOSITO: The tomatoes are not science, Diego. The tomatoes are family, because they come from my mother's seeds, from Bensonhurst, in nineteen sixty.
+MRS. ESPOSITO: The tomatoes are not science, Diego. The tomatoes are family. They come from my mother's seeds, from Bensonhurst, in nineteen sixty.
 MARCUS: Wait, these are sixty-seven-year-old seeds?
 MRS. ESPOSITO: We saved them every summer, from the best tomato. That's how you keep something alive. You save the best part. And plant it again.
 EDDIE: It's like this building. We saved the best part, and we planted it again.
@@ -161,13 +161,13 @@ MRS. ESPOSITO: Then spell "Bensonhurst" correctly, because Ms. Park will check.
   - *incentive* 지원금, 장려금 / *tax credit* 세액 공제 / *emissions* 배출량 / *heat pump* 히트펌프
   - *casts a shadow* 그림자를 드리우다 / *raised boxes on wheels* 바퀴 달린 높은 화분 상자
 - **You're competing with science.** — "과학이랑 경쟁하는 거예요."
-- **Physics is on your side.** — "물리학이 당신 편이에요." 굴뚝 그림자 덕분에 에디의 자리가 남았다.
+- **Physics is on your side.** — "물리학이 에디 편이에요." 굴뚝 그림자 덕분에 에디의 자리가 남았다.
 - **I'm not against the sun. I'm against losing my corner.** — 반대의 대상을 좁히는 화법(66화의 *I'm not against housing*과 같은 구조).
 - **You save the best part. And plant it again.** — 부인의 씨앗 이야기이자 이 화의 주제.
 
 ## 낭독 포인트 (낭독하지 않음)
 
-- 기술 용어 강세: *KIL-o-watt-HOUR*, *PAY-back PER-iod*, *IN-cen-tive*, *E-MIS-sions*.
+- 기술 용어 강세: *KIL-o-watt-HOUR*, *PAY-back PER-iod*, *in-CEN-tive*, *e-MIS-sions*.
 - 3형 조건문은 끊어 읽는다: *If we had done this last summer, | I would have saved | six hundred dollars.* — *had done*과 *would have saved*를 또렷하게.
 - 에디의 페기 이야기는 회의의 속도를 갑자기 늦춘다. *A blanket, | two beers, | Michael asleep on her lap.*
 - 표결의 *Aye*마다 각자의 이유를 붙이는 리듬을 살린다.
@@ -178,14 +178,14 @@ MRS. ESPOSITO: Then spell "Bensonhurst" correctly, because Ms. Park will check.
 ## 한글 해석
 
 코왈스키: 좋아요, 지붕 다 고쳤고 북쪽 보수도 끝났어요. 5년은 버틸 거예요, 그 이상일 수도 있고요. 승인된 대로 2만에 됐어요.
-샘: 사실은 1만 9천 4백이었어요. 청구서를 봤으니까 600 적게 든 거 알아요.
+샘: 사실은 1만 9천 4백이었어요. 청구서를 봤어요. 600 적게 들었죠.
 코왈스키: 당연히 보셨겠죠. 자, 다들 여기 올라온 김에 보여 드릴 게 하나 더 있어요. 태양광 업체 견적이에요.
 마커스: 태양광! 드디어! 이 동네에서 누가 그 말 하기를 기다렸어요.
 코왈스키: 하루 종일 해가 드는 남쪽에 패널 24장을 제안했어요. 설치까지 약 4만 8천 달러예요.
 샘: 4만 8천이요? 제 스프레드시트에 빨간색이 많아지겠네요.
-코왈스키: 잠깐만요, 더 있어요. 주에 작은 건물용 지원금이 있는데, 약 1만 2천이에요. 그리고 적정 임대료 협동조합을 위한 시 프로그램이 있어서, 아마 8천 더요.
+코왈스키: 잠깐만요, 더 있어요. 주에 작은 건물용 지원금이 있는데, 약 1만 2천이에요. 그리고 적정 임대료 협동조합을 위한 시 프로그램이 있는데, 그게 아마 8천쯤 더요.
 샘: 그럼 우리가 직접 내는 건 2만 8천이네요. 연방 세액 공제는요? 30퍼센트짜리요?
-코왈스키: 주택용 공제는 작년 2025년 12월에 끝났어요. 의회가 없앴거든요. 우리 같은 건물은 복잡해서 기대하지 않는 게 좋아요.
+코왈스키: 주택용 공제는 2025년 말에 끝났어요. 의회가 없앴거든요. 우리 같은 건물은 복잡해서 기대하지 않는 게 좋아요.
 마커스: 늘 그렇지. 드디어 지붕을 가진 해에 돈을 가져가네.
 디에고: 패널 하나가 실제로 전기를 얼마나 만들어요? 박 선생님이 해는 거대한 배터리 같은 거래요.
 코왈스키: 좋은 질문이야. 24장을 합치면 1년에 약 1만 2천 킬로와트시를 만들어. 복도, 지하실, 세탁실, 그리고 바의 3분의 1쯤 쓸 만큼이야.
@@ -204,7 +204,7 @@ MRS. ESPOSITO: Then spell "Bensonhurst" correctly, because Ms. Park will check.
 코왈스키: 정원이요?
 에스포지토 부인: 토마토, 바질, 고추를 화분에요. 31년 동안 옥상 정원을 원했는데 살은 늘 안 된다고 했어요. "돌로레스, 옥상은 농장이 아니야"라고 하곤 했죠.
 마커스: 돌로레스, 토마토도 해가 필요하고 태양광 패널도 해가 필요해요. 과학이랑 경쟁하시는 거예요.
-에스포지토 부인: 그럼 과학이 나눠 쓰는 법을 배우면 되죠. 내 토마토는 과학보다 오래됐어요. 우리 엄마가 벤슨허스트에서 키우셨으니까요.
+에스포지토 부인: 그럼 과학이 나눠 쓰는 법을 배우면 되죠. 내 토마토는 과학보다 오래됐어요. 우리 엄마가 벤슨허스트에서 키우셨거든요.
 마리솔: 좋아요, 회원 총회고 안건은 하나예요. 옥상이요. 태양광 패널을 할지 말지, 한다면 옥상을 얼마나 쓸지가 문제예요.
 샘: 슬라이드 1은 숫자예요. 지원금 받고 2만 8천, 1년에 3천 절약이니까 9년이면 회수돼요. 그다음엔 패널 수명이 다할 때까지, 약 25년 동안 1년에 3천쯤 아껴요.
 프리야: 제가 말할게요. 전 완전히 찬성이에요. 패널을 설치하면 가스 발전소 전기를 덜 쓸 거예요. 배출도 줄이고 돈도 아낄 거고요.
@@ -221,13 +221,13 @@ MRS. ESPOSITO: Then spell "Bensonhurst" correctly, because Ms. Park will check.
 에디: 아무도 몰라. 우리만의 거였으니까. 항구랑 자유의 여신상이 보이는 남쪽 모퉁이였지. 거길 패널로 채우면 난 어디 앉아? 해에 반대하는 게 아니야. 내 모퉁이를 잃는 게 싫은 거지.
 프리야: 에디… 죄송해요. 그건 생각도 못 했어요.
 에디: 왜 했겠어? 그냥 늙은이의 모퉁이인데. 그래도 페기가 남아 있는 유일한 모퉁이야.
-샘: 좋아요, 뭐 하나 확인해 볼게요. 잠깐만요. 남쪽엔 패널 자리가 32개 있는데 우린 24개만 필요해요. 그러니까 8개는 어차피 비어요.
+샘: 좋아요, 잠깐만요. 뭐 하나 확인해 볼게요. 남쪽엔 패널 자리가 32개 있는데 우린 24개만 필요해요. 그러니까 8개는 어차피 비어요.
 마리솔: 그럼 비는 8개는 어디예요?
 샘: 항구 쪽 남서쪽 모퉁이요. 굴뚝 때문에요. 오후에 그림자가 져서 거기 패널을 놔 봤자 어차피 쓸모가 없어요.
 에디: 남서쪽 모퉁이. 거기가… 거기가 그 모퉁이야. 바로 담요 깔던 데야.
 샘: 그럼 굴뚝이 에디 모퉁이를 지켜 준 거네요. 물리학이 에디 편이에요.
 토미: 그럼 돌로레스는? 토마토는 어떻게 해?
-마리솔: 오늘 밤엔 빙고 하러 가셔서 안 계세요. 그래도 쪽지를 보내셨어요. 프리야, 읽어 줄래요?
+마리솔: 안 계세요. 오늘 밤엔 빙고 하러 가셨거든요. 그래도 쪽지를 보내셨어요. 프리야, 읽어 줄래요?
 프리야: "패널이 남쪽을 가져가면 토마토는 북쪽을 가져간다. 북쪽은 해가 네 시간 들어서 바질엔 충분하지만 토마토엔 부족하다. 공정한 거래를 원한다."
 샘: '공정한 거래'가 무슨 뜻이래요?
 프리야: 두 번째 줄이 있어요. "샘이 바퀴 달린 높은 상자 두 개를 만들어 준다. 그래야 해 드는 데로 옮길 수 있다. 서명, 돌로레스. 추신. 나에겐 목록이 있다."
@@ -255,7 +255,7 @@ MRS. ESPOSITO: Then spell "Bensonhurst" correctly, because Ms. Park will check.
 에스포지토 부인: 그게… 그 개예요?
 프리야: 망고예요. 구조견이고, 세 살이고, 아주 얌전해요. 샘이랑 일요일에 데려왔어요.
 샘: 결혼식 끝나고 데려오기로 했었어요. 보시다시피 안 기다렸어요.
-프리야: 다른 사람이 입양하려고 해서 빨리 움직여야 했다고! 최종 최선이었어!
+프리야: 다른 사람이 입양하려고 해서 빨리 움직여야 했다고요! 최종 최선이었어요!
 토미: 하버라인이랑 협상하면서 배웠네. 저것 좀 봐.
 에스포지토 부인: 좋아요, 천천히 해요. 비스킷을 맨 아래 계단까지 데려올게요. 망고는 인도에 있고요.
 프리야: 망고, 앉아. 착하지. 봐, 비스킷, 친구야.
@@ -286,12 +286,12 @@ MRS. ESPOSITO: Then spell "Bensonhurst" correctly, because Ms. Park will check.
 에스포지토 부인: 그리고 내 토마토도 일하고 있어요. 봐요, 작은 초록색 세 개가 있어요. 내일 10시에 해 드는 데로 굴려 놓을 거예요.
 디에고: 에디, 망고 벌써 만났어요? 프리야 누나네 새 개요?
 에디: 만났지. 내 지팡이를 핥더라. 비스킷은 창문에서 아주 수상하다는 눈으로 지켜봤고.
-에스포지토 부인: 비스킷은 수상해하는 게 아니야. 감독하는 거지.
+에스포지토 부인: 비스킷은 수상해하는 게 아니에요. 감독하는 거예요.
 마커스: 이 건물에선 다들 서로를 감독해요.
-에디: 그래서 돌아가는 거야. 아무도 그냥 넘어가지 못하니까.
+에디: 그래서 돌아가는 거야. 아무도 그냥 못 넘어가거든.
 디에고: 해도요. 하루에 42킬로와트시를 만들어야 해요. 안 그러면 편지 보낼 거예요.
 디에고: 에스포지토 할머니, 토마토도 과학 경진 대회에 넣어요?
-에스포지토 부인: 토마토는 과학이 아니야, 디에고. 토마토는 가족이야. 1960년 벤슨허스트, 우리 엄마 씨앗에서 나온 거니까.
+에스포지토 부인: 토마토는 과학이 아니야, 디에고. 토마토는 가족이야. 1960년 벤슨허스트, 우리 엄마 씨앗에서 나온 거야.
 마커스: 잠깐만요, 67년 된 씨앗이라고요?
 에스포지토 부인: 여름마다 제일 좋은 토마토에서 받아 뒀지. 그렇게 뭔가를 살려 두는 거야. 제일 좋은 부분을 남겨 두는 거지. 그리고 다시 심는 거야.
 에디: 이 건물처럼. 우린 제일 좋은 부분을 남겼고, 다시 심었지.
