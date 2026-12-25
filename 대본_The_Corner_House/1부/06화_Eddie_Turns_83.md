@@ -21,7 +21,7 @@ TOMMY: Morning, Eddie. You're right on time, as usual.
 EDDIE: Morning, Tommy. Morning, Tasha. Nice and quiet in here today.
 TASHA: Nice sweater, Eddie. It's very, very green.
 EDDIE: Well, it's the seventeenth of March. Everybody's Irish today.
-TOMMY: Right, it's Saint Patrick's Day. The parade's on TV later this afternoon.
+TOMMY: Right, it's Saint Patrick's Day. The parade's on TV all afternoon.
 EDDIE: Yes, the parade. And... is there anything else special about today?
 TOMMY: Anything else? Hm, let me think. Is it Tuesday?
 TASHA: Yep, it's Tuesday.
@@ -34,7 +34,7 @@ TOMMY: Okay, okay, I'm only kidding! Happy birthday, Eddie!
 TASHA: Happy birthday! You're eighty-three years old!
 EDDIE: Ah, you remembered after all. You had me for a second.
 TOMMY: Remembered? Eddie, you've told me about it every day for a month.
-EDDIE: That's true, I did. I just wanted to be safe.
+EDDIE: That's true, I did. I just wanted to make sure.
 TASHA: So what's the date again? When were you born?
 EDDIE: March seventeenth, nineteen forty-three. In a hospital on Atlantic Avenue.
 TASHA: Wow, that was during the war!
@@ -74,8 +74,8 @@ MARISOL: Oh, Eddie, that's so beautiful.
 EDDIE: It was the first of June, nineteen seventy-four. We moved in on a Saturday.
 DIEGO: That's fifty-two years ago! I did the math!
 EDDIE: Good math, kid. That's fifty-two years in one apartment.
-MRS. ESPOSITO: He's the longest tenant in the building.
-TOMMY: He's the longest tenant on the whole block.
+MRS. ESPOSITO: Nobody in this building has been here longer.
+TOMMY: Nobody on the whole block has been here longer.
 EDDIE: Thank you, Dolores, I really mean it. This is the best present.
 DIEGO: Wait, is it better than my card?
 EDDIE: They're equal, so it's a tie. First place for both of you.
@@ -131,12 +131,12 @@ TASHA: Happy birthday to you! Happy birthday, dear Eddie!
 EDDIE: Thank you, thank you. You all sing terribly, and I love it.
 MARCUS: Now make a wish, Eddie!
 EDDIE: A wish, okay. Let me think about it for a second.
-TASHA: But don't say it out loud! Then it doesn't come true.
+TASHA: But don't say it out loud! Or it won't come true.
 EDDIE: I'm eighty-three years old. I'll say whatever I want.
 TOMMY: Go ahead, Eddie. Tell us your wish.
 EDDIE: I wish for one more year. In this building, on this corner, with all of you.
 MARCUS: That's a really good wish.
-EDDIE: And I wish for Tommy to finally learn how to make coffee.
+EDDIE: And I wish Tommy would finally learn how to make coffee.
 TOMMY: Hey, that's two wishes. You only get one.
 EDDIE: On your birthday, you get two. Everybody knows that's the rule.
 TASHA: Okay, now blow out the candles!
@@ -180,7 +180,7 @@ EDDIE: Slower, please. It's a sad song. But tonight, I'm happy.
 에디: 좋은 아침, 토미. 좋은 아침, 타샤. 오늘 여긴 조용하고 좋네.
 타샤: 스웨터 멋진데요, 에디. 진짜, 진짜 초록색이네.
 에디: 음, 3월 17일이잖아. 오늘은 다들 아일랜드 사람이야.
-토미: 아, 맞다, 성 패트릭 데이죠. 이따 오후에 TV에서 퍼레이드 하겠네요.
+토미: 아, 맞다, 성 패트릭 데이죠. 오후 내내 TV에서 퍼레이드 하겠네요.
 에디: 그래, 퍼레이드. 그리고… 오늘 뭐 다른 특별한 건 없나?
 토미: 다른 거요? 흠, 생각 좀 해 보고. 오늘 화요일인가?
 타샤: 응, 화요일이야.
@@ -198,14 +198,14 @@ EDDIE: Slower, please. It's a sad song. But tonight, I'm happy.
 에디: 1943년 3월 17일. 애틀랜틱 애비뉴에 있는 병원에서.
 타샤: 와, 전쟁 중이었네요!
 에디: 그래, 전쟁 중이었지. 아버지는 배에 계셨어. 내가 두 살 때 처음 날 보셨지.
-토미: 저기요, 5시에 다시 와요. 작은 파티 할 거예요. 에디만을 위해서요.
+토미: 있잖아요, 5시에 다시 와요. 작은 파티 할 거예요. 에디만을 위해서요.
 에디: 파티? 나를 위해? 정말 안 그래도 되는데.
 토미: 안 그래도 되는 거 알아요. 하고 싶어서 하는 거예요. 5시, 늦지 마요.
 에디: 늦어? 토미, 난 평생 한 번도 늦어 본 적이 없어.
 토미: 여러분, 왔어요! 생일 주인공!
 에스포지토 부인: 생일 축하해요, 에디. 여든셋이면 큰 생일이죠.
 에디: 돌로레스! 와 줘서 고마워. 오늘 밤 아주 예쁘네.
-에스포지토 부인: 초록색 입었어요, 에디 때문에요. 아일랜드 사람도 아닌데.
+에스포지토 부인: 에디 때문에 초록색 입은 거예요. 아일랜드 사람도 아닌데.
 에디: 오늘은 아일랜드 사람이야, 돌로레스. 오늘은 다들 그래.
 마리솔: 생일 축하해요, 에디! 디에고, 어서 생일 축하드린다고 해.
 디에고: 생일 축하해요, 에디! 그래서 이제 몇 살이에요?
@@ -230,12 +230,12 @@ EDDIE: Slower, please. It's a sad song. But tonight, I'm happy.
 에디: 1974년 6월 1일이었어. 토요일에 이사 왔지.
 디에고: 52년 전이에요! 제가 계산했어요!
 에디: 계산 잘하네, 꼬마. 한 집에서 52년이야.
-에스포지토 부인: 이 건물에서 제일 오래 산 세입자예요.
-토미: 이 블록 전체에서 제일 오래 산 세입자죠.
+에스포지토 부인: 이 건물에서 에디보다 오래 산 사람은 없어요.
+토미: 이 블록 전체에서도 에디보다 오래 산 사람은 없죠.
 에디: 고마워, 돌로레스, 진심이야. 최고의 선물이야.
 디에고: 잠깐, 제 카드보다 좋아요?
 에디: 똑같아, 그러니까 동점이야. 둘 다 1등.
-마리솔: 좋은 대답이에요, 에디. 아주 현명했어요.
+마리솔: 좋은 대답이에요, 에디. 정말 현명하시네요.
 토미: 에디, 내 전화예요. 아드님인데, 영상통화예요.
 에디: 마이클? 네 전화로? 왜 내 전화로 안 하고?
 토미: 에디 전화는 2009년 거니까요. 여기요, 이렇게 들어요.
@@ -248,7 +248,7 @@ EDDIE: Slower, please. It's a sad song. But tonight, I'm happy.
 마이클: 잘 있고, 생신 축하드린대요. 그리고 케일라도 와 있어요. 케일라, 할아버지께 인사드려.
 케일라: 안녕, 할아버지! 생신 축하해요!
 에디: 케일라! 우리 제일 예쁜 손녀 왔구나!
-케일라: 할아버지, 저 할아버지 손녀 저 하나잖아요.
+케일라: 할아버지, 손녀는 저 하나뿐이잖아요.
 에디: 그러니까 제일 예쁘지. 학교는 어때?
 케일라: 좋아요! 다음 주에 시험인데, 지금은 봄방학이라 집에 왔어요.
 에디: 열심히 공부해, 알았지? 우리 아버지는 학교를 다 못 마치셨어. 넌 꼭 마쳐.
@@ -281,7 +281,7 @@ EDDIE: Slower, please. It's a sad song. But tonight, I'm happy.
 에디: 고마워, 고마워. 다들 노래 엉망인데, 너무 좋아.
 마커스: 이제 소원 빌어요, 에디!
 에디: 소원이라, 좋아. 잠깐 생각 좀 해 보고.
-타샤: 근데 소리 내서 말하면 안 돼요! 그럼 안 이뤄져요.
+타샤: 근데 소리 내서 말하면 안 돼요! 안 그러면 안 이뤄져요.
 에디: 난 여든세 살이야. 하고 싶은 말은 다 할 거야.
 토미: 말해요, 에디. 소원 말해 줘요.
 에디: 1년만 더. 이 건물에서, 이 모퉁이에서, 너희 모두와 함께.
