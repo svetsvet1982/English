@@ -19,7 +19,7 @@
 
 MARISOL: Okay, this is a quick board meeting with only one item: the sign over the front door, which means the building's name. Lauren, thank you for coming.
 LAUREN: Thank you for having me. And thank you, Gina, for the job at Open Block, two days a week. My commute is eighteen minutes now, and I cried on the subway. They were happy tears.
-GINA: You were the best designer at Brightline. The agents never really replaced you, because they just made worse mockups.
+GINA: You were the best designer at Brightline. The AI agents never really replaced you. They just made worse mockups.
 LAUREN: I heard. They hired two humans back in April, and then Craig called me. I told him no.
 SAM: Good for you. Okay, there are two names on the table. Option one is "The Corner House Co-op." Option two is Eddie's idea.
 EDDIE: "Roode Hoek Co-op." That's R-O-O-D-E, and then H-O-E-K.
@@ -98,17 +98,17 @@ EDDIE: Thank you, Dolores. Can everybody hear me in the back? My voice is old, b
 EDDIE: Before I explain, let me ask you something. Who here knows what Red Hook was called four hundred years ago?
 MRS. ESPOSITO: The Dutch named it, in the sixteen hundreds. Diego told me about it all week, because Ms. Park taught them.
 EDDIE: Ms. Park is right. But before the Dutch, the Lenape people lived here for thousands of years. This was their land first, so let's remember that.
-EDDIE: Then, in sixteen thirty-six, the Dutch came, and they had a name for this place. The name comes from two Dutch words: "Roode Hoek."
+EDDIE: Then, in sixteen thirty-six, the Dutch came, and they gave this place a name. The name comes from two Dutch words: "Roode Hoek."
 NADIA: Roode Hoek. How do you say it correctly?
-EDDIE: "ROH-duh HOOK." The first word, "roode," means red. That's because of the soil, since the clay here was red. It was red earth.
+EDDIE: "ROH-duh HOOK." The first word, "roode," means red. That's because of the soil. The clay here was red. It was red earth.
 EDDIE: The second word, "hoek," means a point, a piece of land that sticks out into the water, like a hook. But in Dutch, "hoek" also means something else.
 NADIA: Something else? What else does it mean?
 EDDIE: A corner. "Hoek" means corner.
 MRS. ESPOSITO: A corner. So originally, it meant Red Corner.
-EDDIE: Red Corner. Over the years, the English speakers heard "Roode Hoek" and said "Red Hook." The name stayed. The meaning was lost, and nobody remembered that it meant corner.
+EDDIE: Red Corner. Over the years, English speakers heard "Roode Hoek" and said "Red Hook." The name stayed. The meaning was lost, and nobody remembered that it meant corner.
 EDDIE: And now, Tommy and Gina, come up here. In two thousand six, Angela Russo named a bar on this corner "The Hook," because, she said, "People get hooked on this corner."
 GINA: That's true. She said it to everybody who walked in.
-EDDIE: Angela didn't know Dutch, and she never read an old map. But four hundred years later, she named this place by its oldest name, "hoek," the corner. And she did it by accident.
+EDDIE: Angela didn't know Dutch, and she never read an old map. But four hundred years later, she called this place by its oldest name, "hoek," the corner. And she did it by accident.
 TOMMY: ...By accident. She did it by accident.
 EDDIE: Maybe it was an accident, and maybe it wasn't. Peggy always said, "Angela knows things she doesn't know she knows."
 GINA: That's... that's exactly Mom. That's exactly who she was.
@@ -131,7 +131,7 @@ TOMMY: No, never. I thought it was just a joke, that people get hooked, like fis
 GINA: Maybe he was waiting for the right day, and for a sign to explain.
 TOMMY: Eddie waits for everything. He waited fifty-nine years to fish on that pier.
 GINA: And what about Sal's old sign, the one Teresa brought? Where do we hang it?
-TOMMY: Inside, over the register, next to Sal's cash register and Mom's calamari card, right under Walter's bus map.
+TOMMY: Inside, over the counter, next to Sal's cash register and Mom's calamari card, right under Walter's bus map.
 GINA: So the bar is a museum now. Dolores was right about that.
 TOMMY: It's a museum where you can drink, which is the best kind.
 GINA: And the coffee's finally good, thanks to Tasha.
@@ -143,7 +143,7 @@ TOMMY: Should we fix the K on the old sign, now that there's a perfect new sign 
 GINA: Never. The crooked K stays, because it's the only thing on this corner that's never changed.
 TOMMY: Except your mother's lemon rule. And Eddie's coffee order. And Dolores's clipboard.
 GINA: Okay, fine, four things. Four things never change, and the rest can.
-TOMMY: Four things is a good number. It's like rule number four, which is never sign alone.
+TOMMY: Four things is a good number. It's like rule number four: never sign alone.
 GINA: Never sign alone. Never fix the K.
 TOMMY: Goodnight, partner. Tomorrow's Wednesday, so I'm working, and you're at Open Block.
 GINA: And next Tuesday? You're off, with Luca, on the pier.
@@ -184,7 +184,7 @@ GINA: Then it's time you found out. Goodnight, Dad.
 
 마리솔: 좋아요, 안건 하나짜리 짧은 이사회예요. 현관 위 현판, 그러니까 건물 이름이요. 로런, 와 줘서 고마워요.
 로런: 불러 주셔서 감사해요. 그리고 지나, 오픈 블록 일자리 고마워요. 주 이틀이요. 이제 출퇴근이 18분인데, 지하철에서 울었어요. 행복한 눈물이었어요.
-지나: 넌 브라이트라인 최고의 디자이너였어. 에이전트들은 널 제대로 대체 못 했어. 더 못한 시안만 만들었거든.
+지나: 넌 브라이트라인 최고의 디자이너였어. AI 에이전트들은 널 제대로 대체 못 했어. 더 못한 시안만 만들었지.
 로런: 들었어요. 4월에 사람을 둘 다시 뽑았대요. 그러고 나서 크레이그가 전화했어요. 거절했어요.
 샘: 잘했어요. 좋아요, 이름이 두 개 올라와 있어요. 1안은 '코너 하우스 협동조합.' 2안은 에디의 아이디어.
 에디: '로더 훅 협동조합.' R-O-O-D-E, 그리고 H-O-E-K.
@@ -199,7 +199,7 @@ GINA: Then it's time you found out. Goodnight, Dad.
 샘: 그래서 그게 실제로 무슨 뜻이에요? 표결 전에 데이터가 좀 필요해요.
 에디: 이기면 오늘 밤 제막식 때 말해 줄게. 지면 그래도 말해 주겠지만, 더 슬픈 이야기가 되겠지.
 로런: 디자인을 먼저 보여 드릴게요. 그다음 정하시면 돼요. 디자인 A는 '코너 하우스 협동조합.' 황동에 검은 글씨로 단순하고 깔끔해요.
-지나: 좋다. 명확해. 다들 무슨 뜻인지 알겠어.
+지나: 좋네요. 명확하고요. 다들 무슨 뜻인지 알 거예요.
 로런: 디자인 B는 같은 황동에 '로더 훅 협동조합'인데, 항구로 튀어나온 갈고리 모양 땅의 작은 그림이 있어요. 1600년대 지도를 바탕으로 했어요.
 마리솔: 아, 아름다워요. 그게 레드훅의 진짜 모양이에요?
 로런: 에디가 역사 협회의 옛날 지도를 주셨어요. 부두가 생기고 습지를 메우기 전에는 땅이 저렇게 갈고리처럼 휘어 있었대요.
@@ -210,7 +210,7 @@ GINA: Then it's time you found out. Goodnight, Dad.
 샘: 좋아요, 설득됐어요. 데이터가 있든 없든요. C에 한 표.
 지나: C. 무조건 C, 따질 것도 없어요.
 마리솔: 저도 C요. 에디는요?
-에디: C. 이름 둘 다. 옛 이름과 진짜 이름. 로런, 넌 좋은 디자이너야. 그리고 그보다 더 좋은 경청자고.
+에디: C. 이름 둘 다. 옛 이름과 진짜 이름. 로런, 넌 좋은 디자이너야. 남의 말을 듣는 건 그보다 더 잘하고.
 마리솔: 돌로레스랑 프리야는 오늘 아침 문자로 C에 투표했으니까 만장일치예요. 디자인 C로 갑니다.
 로런: 그럼 지금 바로 파일을 각인 업체에 보낼게요. 2시까지 해 주기로 했어요. 황동으로, 작은 갈고리 땅까지요.
 루이스: 마커스 형, 조금 왼쪽으로요. 아니요, 형 왼쪽이요, 제 오른쪽이요. 좋아요, 멈춰요. 완벽해요.
@@ -219,7 +219,7 @@ GINA: Then it's time you found out. Goodnight, Dad.
 토미: 내 간판의 'K'랑은 다르네. 2006년에 지나가 칠했는데, 21년째 삐뚤어져 있어.
 마커스: 올라온 김에 고쳐 줄까요?
 토미: 그 K 건드리면 건물에서 해고야.
-마커스: 절 해고 못 해요. 형은 바의 49퍼센트에 건물의 5분의 1일 뿐이잖아요.
+마커스: 절 해고 못 해요. 토미는 바의 49퍼센트에 건물의 5분의 1일 뿐이잖아요.
 토미: 그럼 지나한테 해고하라고 해야지. 51퍼센트니까.
 루이스: 마커스 형, 오늘 첫날이에요. 저 지금까지 잘하고 있어요?
 마커스: 루이스, 배터리 점검 여섯 건에 브레이크 수리 두 건 하고, 지금은 역사적인 현판 설치에 사다리를 잡고 있어. 아직 2시 반이야. 아주 잘하고 있어.
@@ -232,7 +232,7 @@ GINA: Then it's time you found out. Goodnight, Dad.
 토미: 그래서 천 밑에 뭐가 있어? 살짝만 봐도 돼?
 디에고: 안 돼요! 아무도 엿보면 안 돼요! 에스포지토 할머니 명령이에요. 제막식이 6시니까요!
 토미: 와, 청소년 회장님 오늘 아주 엄격하시네.
-디에고: 최고한테 배웠어요. 그리고 규약한테도요.
+디에고: 최고한테 배웠어요. 그리고 규약에서도요.
 테레사: 마리솔! 왔어요. 근데 베러재노 다리가 늘 그렇듯 끔찍하게 막혔어요.
 마리솔: 테레사, 오셨네요! 들고 계신 건 뭐예요?
 테레사: 아빠가 주시는 선물이에요. 오늘 아침 상태가 좋으셨는데, "네 차고에 있는 옛날 간판 가져가서 그 모퉁이에 줘라" 하셨어요.
@@ -254,9 +254,9 @@ GINA: Then it's time you found out. Goodnight, Dad.
 에디: 설명하기 전에 하나 물을게요. 400년 전 레드훅을 뭐라고 불렀는지 아는 사람?
 에스포지토 부인: 1600년대에 네덜란드 사람들이 지었죠. 박 선생님이 가르쳐 주셔서 디에고가 일주일 내내 얘기했어요.
 에디: 박 선생님 말이 맞아요. 그래도 네덜란드 사람들보다 먼저 레나페 사람들이 수천 년 동안 여기 살았어요. 여긴 먼저 그들의 땅이었으니, 그걸 기억합시다.
-에디: 그러다 1636년에 네덜란드 사람들이 왔고, 이곳을 부르는 이름이 있었어요. 그 이름은 네덜란드어 두 단어에서 왔어요. '로더 훅.'
+에디: 그러다 1636년에 네덜란드 사람들이 왔고, 이곳에 이름을 붙였어요. 그 이름은 네덜란드어 두 단어에서 왔어요. '로더 훅.'
 나디아: 로더 훅. 정확히 어떻게 발음해요?
-에디: '로-더 훅.' 첫 단어 '로더'는 붉다는 뜻이에요. 흙 때문인데, 여기 점토가 붉었거든요. 붉은 땅이었어요.
+에디: '로-더 훅.' 첫 단어 '로더'는 붉다는 뜻이에요. 흙 때문이에요. 여기 점토가 붉었거든요. 붉은 땅이었어요.
 에디: 두 번째 단어 '훅'은 곶, 그러니까 갈고리처럼 물 쪽으로 튀어나온 땅이라는 뜻이에요. 그런데 네덜란드어로 '훅'은 다른 뜻도 있어요.
 나디아: 다른 뜻이요? 또 무슨 뜻인데요?
 에디: 모퉁이. '훅'은 모퉁이라는 뜻이에요.
@@ -296,7 +296,7 @@ GINA: Then it's time you found out. Goodnight, Dad.
 지나: 절대 안 돼요. 삐뚤어진 K는 남아요. 이 모퉁이에서 한 번도 안 변한 유일한 거니까요.
 토미: 네 엄마의 레몬 규칙 빼고. 에디 커피 주문 빼고. 돌로레스 클립보드 빼고.
 지나: 좋아요, 그럼 네 가지요. 네 가지는 절대 안 변하고, 나머진 변해도 돼요.
-토미: 네 가지면 좋은 숫자네. 규칙 4번 같아. 절대 혼자 서명하지 않기.
+토미: 네 가지면 좋은 숫자네. 규칙 4번처럼. 절대 혼자 서명하지 않기.
 지나: 절대 혼자 서명하지 않기. 절대 K 고치지 않기.
 토미: 잘 자, 동업자. 내일은 수요일이니까 난 일하고, 넌 오픈 블록이고.
 지나: 그리고 다음 주 화요일은요? 쉬시잖아요. 루카랑 부두에서.
