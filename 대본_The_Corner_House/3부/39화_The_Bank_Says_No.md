@@ -40,7 +40,7 @@ TOMMY: Ha, okay. Here she comes. Sit up straight.
 
 [Scene: 10:00 a.m. A small glass office. A woman in her forties with a file.]
 
-MS. CHEN: Mr. Russo? Good morning. I'm Linda Chen. Please come in.
+MS. CHEN: Mr. Russo? Good morning. I'm Karen Chen. Please come in.
 TOMMY: Good morning, Ms. Chen. This is my daughter, Gina. She helped me with the application.
 MS. CHEN: Nice to meet you both. Please, have a seat. Can I offer you some water before we start?
 GINA: No, thank you. We're fine.
@@ -193,7 +193,7 @@ TOMMY: The diner. Eggs, and their coffee. Their coffee is even worse than mine, 
 토미: 병가? 이거 하려고 병가를 냈어?
 지나: 회사에 질려서 병났으니까, 그것도 병이에요.
 토미: 하하, 그래. 온다. 똑바로 앉아.
-첸: 루소 씨? 안녕하세요. 린다 첸입니다. 들어오세요.
+첸: 루소 씨? 안녕하세요. 캐런 첸입니다. 들어오세요.
 토미: 안녕하세요, 첸 씨. 이쪽은 제 딸 지나예요. 신청서 작성을 도와줬어요.
 첸: 두 분 다 반갑습니다. 앉으세요. 시작하기 전에 물 드릴까요?
 지나: 아니요, 괜찮아요. 감사합니다.
