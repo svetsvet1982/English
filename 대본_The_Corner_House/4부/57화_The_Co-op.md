@@ -43,7 +43,7 @@ NADIA: Housing Development Fund Corporation, but nobody remembers that. Everybod
 MARISOL: Are there conditions? In my experience, there are always conditions.
 NADIA: There are, and the big one is income limits. They don't apply to you, because current tenants can stay whatever they earn. But for families who buy in later, there's a maximum income.
 TOMMY: So what you're saying is, rich people can't move in.
-NADIA: Rich people can move in, just next door, into the glass towers. This building stays for working people.
+NADIA: Rich people can move in. Just next door, into the glass towers. This building stays for working people.
 EDDIE: I like this woman a lot. Dolores, go get her the good tea, not the stuff you give me.
 NADIA: Let me tell you one more honest thing. This takes time, usually about a year, and sometimes three.
 TOMMY: My lease ends in May, Nadia. I don't have three years to wait around.
@@ -93,23 +93,23 @@ MARISOL: What about the stores, Marcus and The Hook? Marcus asked me last week i
 MS. BROOKS: That's your choice. Some co-ops give commercial tenants a seat at meetings, but no vote. "Commercial tenants may attend meetings and may speak, but shall not vote."
 MARISOL: And what about Tommy? He's a household and a commercial tenant, so does he get two votes?
 MS. BROOKS: No, he gets one vote, as a household. The bar doesn't vote.
-MRS. ESPOSITO: The bar doesn't vote? Angela would be furious, because she always said the bar had opinions.
-MARISOL: Here's the last one for tonight, which is resale. Nadia says this is the heart of a limited-equity co-op.
+MRS. ESPOSITO: The bar doesn't vote? Angela would be furious. She always said the bar had opinions.
+MARISOL: Here's the last one for tonight: resale. Nadia says this is the heart of a limited-equity co-op.
 MS. BROOKS: Here's the rule: "No member shall sell a share for more than the price set by the resale formula." The formula is usually the purchase price plus a small percentage each year.
 PRIYA: So if we paid five thousand for our share and left in ten years, we'd get back maybe seven, or eight?
 MS. BROOKS: Roughly, plus whatever you put into improvements. You don't lose, but you don't win the lottery either.
 PRIYA: That's fine with me. I don't need the lottery. I just need a kitchen that doesn't leak.
 SAM: Can I say something? It's kind of personal.
 MARISOL: Of course you can, Sam.
-SAM: When Marisol first said all this, I thought it was a fantasy. But tonight, with articles and quorums, it sounds like a plan. I'm... a little moved. And I work in insurance, so we don't get moved.
+SAM: When Marisol first said all this, I thought it was a fantasy. But tonight, with articles and quorums, it sounds like a plan. I'm... a little moved. And I work in insurance. We don't get moved.
 MS. BROOKS: Sam, that's the nicest thing anyone has ever said in a bylaws meeting, and I've been to about two hundred of them.
 
 [Scene: 9:15 p.m. The video call is over. Nadia has left. Marisol stands by the radiator with Mrs. Esposito's clipboard.]
 
 MARISOL: Okay, here's the last item. We need an interim board with four positions: president, vice president, secretary, and treasurer.
-MRS. ESPOSITO: Secretary is me, and there's no discussion, because I have the clipboard.
+MRS. ESPOSITO: Secretary is me, and there's no discussion. I have the clipboard.
 EDDIE: She's right, you know. Nobody in this building argues with the clipboard.
-TOMMY: I move that Marisol is president. She started this, and she's the only one who really understands it.
+TOMMY: I move that Marisol be president. She started this, and she's the only one who really understands it.
 MRS. ESPOSITO: I second the motion.
 MARISOL: Wait, shouldn't someone else do it? I don't want it to look like I'm taking over.
 EDDIE: Marisol, you are taking over, and that's the whole point. So take over.
@@ -137,7 +137,7 @@ MRS. ESPOSITO: Aye. And let the minutes show: the motion carried at nine twenty-
 MARISOL: Then that's it, we're officially a board. Here's the homework: I'll send the letter of intent this Friday, Sam builds the spreadsheet, and Dolores types the minutes.
 MRS. ESPOSITO: They'll be typed by tomorrow, on my typewriter.
 SAM: Wait, you have a typewriter? An actual typewriter?
-MRS. ESPOSITO: I typed the note under Tommy's door in May, didn't I tell you? No, wait, that was Teresa. Never mind.
+MRS. ESPOSITO: Of course I do. Didn't I type the note under Tommy's door in May? No, wait, that was Teresa. Never mind.
 TOMMY: I'll tell you a secret. For a whole week, I thought it was you, Dolores, because of the typewriter.
 MRS. ESPOSITO: Me? If I'd written it, I would have signed it, with my full name and a postscript.
 EDDIE: So is the meeting adjourned, or do I have to keep sitting here?
@@ -182,7 +182,7 @@ TOMMY: Seven a.m. on a Saturday? I'm on the board of nothing, and I'm already ti
 ## 한글 해석
 
 에스포지토 부인: 아무 데나 편하게 앉아요. 그 의자만 빼고요. 그건 비스킷 의자인데, 걔가 물어요.
-나디아: 알겠습니다. 미리 말해 주셔서 감사해요. 초대해 주셔서 감사해요, 에스포지토 부인. 집이 정말 예뻐요.
+나디아: 알겠습니다. 미리 말해 주셔서 고마워요. 초대해 주셔서 감사해요, 에스포지토 부인. 집이 정말 예뻐요.
 에스포지토 부인: 지금 보는 게 31년 치 레이스 받침이에요. 여러분, 이분은 하버 커먼스 랜드 트러스트에서 오신 나디아 오카포예요.
 나디아: 안녕하세요, 여러분. 지난 화요일에 마리솔이 연락했는데, 솔직히 이런 건물이야말로 저희가 존재하는 이유라서 왔어요.
 토미: 이런 건물이요? 낡고, 새고, 우릴 싫어하는 사람이 주인인 건물이요?
@@ -193,13 +193,13 @@ TOMMY: Seven a.m. on a Saturday? I'm on the board of nothing, and I'm already ti
 나디아: 그럼요. 1단계: 세입자 협회를 법인으로 등록해요. 지금 여러분은 냉장고 규칙이 있는 이웃이지만, 법적으로는 단체가 돼야 해요.
 에스포지토 부인: 이름은 벌써 있어요. '코너 하우스 세입자 협회.' 9월에 클립보드에 써 뒀어요.
 나디아: 완벽해요. 2단계: 준비 위원회를 꾸려요. 그게 임시 이사회가 돼요. 조합이 실제로 생길 때까지 일을 맡는 임시 이사회요.
-토미: 임시는 일시적이라는 거지. 알겠어요. 내 지난 다이어트 세 번처럼.
+토미: 임시는 일시적이라는 거죠. 알겠어요. 내 지난 다이어트 세 번처럼.
 나디아: 3단계는 하버라인에 보내는 의향서예요. "팔게 되면 우리가 사고 싶다. 우리는 이런 사람들이고, 우리 파트너는 이곳이다"라고 쓰는 거예요.
 에디: 그러니까 "관심 있습니다"라는 편지네. 연애편지 같은데, 받는 사람이 집주인인 거지.
 나디아: 아주 정중한 연애편지죠. 맨 밑에 변호사 서명이 들어가는. 4단계는 정관이에요. 조합의 규칙이요. 누가, 어떻게, 무엇에 투표하는지요.
 마리솔: 그럼 랜드 트러스트는요? 이 과정에서 정확히 뭘 하세요?
 나디아: 매매가 이뤄지면 저희가 땅을 사고 여러분은 건물을 사요. 그다음에 99년짜리 토지 임대 계약을 맺는데, 그게 건물을 영원히 감당할 수 있는 가격으로 지켜요.
-토미: 99년이요? 에디, 그게 끝날 때쯤이면 형은 182살이겠네.
+토미: 99년이요? 에디, 그게 끝날 때쯤이면 182살이겠네요.
 에디: 그래도 내 스툴에 앉아서 커피 주문하고 있을 거야. "그냥 커피. 평일이잖아."
 나디아: 하나 더 알아 두셔야 할 게 있어요. 뉴욕에서 이런 조합은 대부분 HDFC 코업이라고 불러요. 감당 가능한 가격의 주민 소유 주택을 위한 법적 구조예요.
 에스포지토 부인: H-D-F-C. 잊어버리기 전에 적어 둘게요. 무슨 약자예요?
@@ -254,8 +254,8 @@ TOMMY: Seven a.m. on a Saturday? I'm on the board of nothing, and I'm already ti
 브룩스: 그건 여러분이 정할 일이에요. 상가 임차인에게 회의 자리는 주되 투표권은 안 주는 조합도 있어요. "상가 임차인은 회의에 참석하고 발언할 수 있으나, 투표하지 않는다."
 마리솔: 그럼 토미는요? 가구이면서 상가 임차인이기도 한데, 두 표를 가져요?
 브룩스: 아니요, 가구로서 한 표예요. 바는 투표 안 해요.
-에스포지토 부인: 바는 투표 안 한다고요? 앤젤라가 엄청 화냈겠네요. 바도 의견이 있다고 늘 그랬거든요.
-마리솔: 오늘 밤 마지막 건 재판매예요. 나디아 말로는 이게 지분 제한 협동조합의 핵심이래요.
+에스포지토 부인: 바는 투표 안 한다고요? 앤젤라가 알면 엄청 화내겠네요. 바도 의견이 있다고 늘 그랬거든요.
+마리솔: 오늘 밤 마지막 안건은 재판매예요. 나디아 말로는 이게 지분 제한 협동조합의 핵심이래요.
 브룩스: 규칙은 이래요. "어떤 회원도 재판매 공식으로 정한 가격보다 비싸게 지분을 팔 수 없다." 공식은 보통 매입가에 매년 작은 비율을 더하는 거예요.
 프리야: 그러니까 우리가 지분을 5천에 사서 10년 뒤에 떠나면, 한 7천이나 8천쯤 돌려받는 거예요?
 브룩스: 대략요. 거기에 개선 공사에 들인 돈을 더하고요. 잃지는 않지만, 복권에 당첨되지도 않아요.
@@ -265,7 +265,7 @@ TOMMY: Seven a.m. on a Saturday? I'm on the board of nothing, and I'm already ti
 샘: 마리솔이 처음 이 얘기를 다 했을 땐 환상이라고 생각했어요. 근데 오늘 밤엔 조항도 있고 정족수도 있으니 계획처럼 들려요. 저… 좀 감동했어요. 전 보험 일 하는 사람이라 감동 같은 거 안 하는데요.
 브룩스: 샘, 정관 회의에서 누가 한 말 중에 제일 좋은 말이에요. 그런 회의를 200번쯤 갔는데요.
 마리솔: 좋아요, 마지막 안건이에요. 네 자리로 된 임시 이사회가 필요해요. 회장, 부회장, 서기, 회계.
-에스포지토 부인: 서기는 나예요. 논의 없음. 클립보드가 나한테 있으니까.
+에스포지토 부인: 서기는 나예요. 토론은 없어요. 클립보드가 나한테 있으니까.
 에디: 맞는 말이야. 이 건물에서 클립보드한테 덤비는 사람은 없어.
 토미: 마리솔을 회장으로 하자고 동의합니다. 이걸 시작한 사람이고, 제대로 이해하는 사람은 마리솔뿐이니까.
 에스포지토 부인: 재청합니다.
@@ -295,9 +295,9 @@ TOMMY: Seven a.m. on a Saturday? I'm on the board of nothing, and I'm already ti
 마리솔: 그럼 끝이에요. 우린 이제 공식적으로 이사회예요. 숙제는 이래요. 제가 이번 금요일에 의향서를 보내고, 샘은 스프레드시트를 만들고, 돌로레스는 회의록을 타자로 쳐요.
 에스포지토 부인: 내일까지 내 타자기로 쳐 놓을게요.
 샘: 잠깐, 타자기가 있어요? 진짜 타자기요?
-에스포지토 부인: 5월에 토미 문 밑에 넣은 쪽지도 내가 쳤잖아요, 말 안 했던가요? 아니, 잠깐, 그건 테레사였지. 신경 쓰지 마요.
+에스포지토 부인: 당연하죠. 5월에 토미 문 밑에 넣은 쪽지도 내가 친 거 아니었나? 아니, 잠깐, 그건 테레사였지. 신경 쓰지 마요.
 토미: 비밀 하나 말해 줄게요. 꼬박 일주일 동안 돌로레스인 줄 알았어요. 타자기 때문에요.
 에스포지토 부인: 나요? 내가 썼다면 서명했을 거예요. 성까지 다 쓰고 추신도 달아서요.
 에디: 그래서 회의 끝난 거야, 아니면 계속 앉아 있어야 해?
 마리솔: 회의 끝. 다들 집에 가서 좀 자요. 토요일 아침 7시에 푸드 팬트리가 있으니까요.
-토미: 토요일 아침 7시라고? 난 아무것도 아닌 것의 이사인데 벌써 피곤하네.
+토미: 토요일 아침 7시라고? 난 이사회에 들지도 않았는데 벌써 피곤하네.
