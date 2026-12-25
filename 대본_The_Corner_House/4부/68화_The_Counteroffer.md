@@ -32,7 +32,7 @@ TOMMY: Coffee? It's fresh, and I made it myself.
 WHITLOCK: I brought my own, thank you. I've had your coffee before, back in September.
 TOMMY: Your loss, then. How about you, Ms. Hargrove?
 [Ms. Hargrove smiles politely and holds out a cup.]
-MRS. ESPOSITO: She's brave, I'll give her that. Write that down as number one.
+MRS. ESPOSITO: She's brave, I'll give her that. I'm writing that down as number one.
 
 [Scene: 10:10 a.m. The long table. Marisol, Priya, and Sam on one side. Whitlock and Ms. Hargrove on the other. Ms. Hargrove sips the coffee and keeps a perfectly straight face.]
 
@@ -42,7 +42,7 @@ MS. HARGROVE: Under Path A, Harborline will sell the property to your cooperativ
 SAM: Three point five? Our offer was three point one.
 MS. HARGROVE: I'm aware of that. But three point five is our number, because it covers the loan and the construction costs.
 PRIYA: And what happens if we can't reach three point five by April thirtieth?
-MS. HARGROVE: Then Path B begins on May first. Harborline will offer relocation payments to each household, in exchange for voluntarily vacating the apartment.
+MS. HARGROVE: Then Path B begins on May first. Harborline will offer relocation payments to each household, in exchange for voluntarily vacating their apartments.
 MARISOL: In other words, cash for keys.
 MS. HARGROVE: We call it a relocation package, and the amounts are generous. Mr. O'Neill would receive seventy-five thousand, and Mrs. Esposito sixty-five thousand. Ms. Reyes would receive fifty thousand, and Ms. Shah and Mr. Novak thirty-five thousand.
 SAM: And what about the bar?
@@ -53,7 +53,7 @@ SAM: Vacant buildings sell for more, though. How much more are we talking about,
 WHITLOCK: I won't discuss other buyers.
 SAM: You don't have to, because I can do the math. A vacant building is worth more than an occupied, rent-stabilized one. That's why you'd pay three hundred thousand dollars to empty it.
 PRIYA: Marcus has a two-year lease, so you can't just move him out.
-MS. HARGROVE: We wouldn't force anything, we'd simply make an offer. Leases can be bought out, and in my experience, everything has a price.
+MS. HARGROVE: We wouldn't force anything. We'd simply make an offer. Leases can be bought out, and in my experience, everything has a price.
 MARISOL: Not everything has a price. Mr. O'Neill turned down forty thousand in September, and he did it in writing.
 MS. HARGROVE: Forty is not seventy-five, Ms. Reyes. People's answers tend to change when the number changes.
 SAM: And when the boiler dies in January.
@@ -74,7 +74,7 @@ MARISOL: Thank you. We'll respond in writing by next Tuesday. Is there anything 
 MS. HARGROVE: Only this. Path B is contingent on Path A failing. If you show us financing for three point five, Path B disappears.
 MARISOL: Understood, and thank you for coming. Tommy, can you get the door?
 MS. HARGROVE: And Mr. Russo? The coffee was... memorable.
-SAM: He'll take that as a compliment. Everybody does, eventually.
+SAM: He'll take that as a compliment. Everybody says that, eventually.
 
 [Scene: 7:30 p.m. The Hook, back table. Marisol, Priya, Sam, Eddie, and Tommy sit with copies of a one-page summary Mrs. Esposito typed during the meeting.]
 
@@ -94,10 +94,10 @@ MARISOL: Honestly, I thought about Diego and college. Fifty thousand is almost f
 TOMMY: So everybody's tempted, even you.
 MARISOL: Even me, and that's exactly why I asked. I don't want anybody to feel ashamed. They want us to feel tempted alone, in secret, with a fourteen-day clock running.
 EDDIE: And with a confidentiality agreement, so that you can't even tell your neighbor.
-MARISOL: Exactly. The strategy isn't the money, it's the silence. If we each sit alone with our number, we'll each start doing math, like Sam.
+MARISOL: Exactly. Their strategy isn't the money. It's the silence. If we each sit alone with our number, we'll each start doing math, like Sam.
 SAM: Hey! Okay, that's fair, but still, hey.
 PRIYA: So what do we do?
-MARISOL: We do what we did tonight, which is say the numbers out loud, together. Then we decide together. Rule number four.
+MARISOL: We do what we did tonight: we say the numbers out loud, together. Then we decide together. Rule number four.
 TOMMY: Never sign alone.
 EDDIE: Never sign alone. I wrote it on my fridge in September, in big letters, right next to Peggy's picture.
 PRIYA: Okay, then here's my real answer. Thirty-five thousand would pay for a wedding, but I want to get married on the pier, here, with all of you there. Not in Jersey City with my mother's hundred and forty cousins.
@@ -137,10 +137,10 @@ EDDIE: Forty-two steps. I've counted them for fifty-two years, and some days the
 MRS. ESPOSITO: Ours.
 EDDIE: Ours. Okay, help me up, my knees are frozen. Eight o'clock, two knocks.
 MRS. ESPOSITO: Two knocks, like always. And Eddie, thank you for staying.
-EDDIE: Don't thank me yet, because we haven't won anything.
+EDDIE: Don't thank me yet. We haven't won anything so far.
 MRS. ESPOSITO: Can I tell you something? They offered me sixty-five thousand today, and I thought about it too, for one minute.
 EDDIE: You? Dolores Esposito? Tempted?
-MRS. ESPOSITO: My sister lives in Staten Island, and she has a garden. I thought, "Tomatoes, a garden, and no Harborline."
+MRS. ESPOSITO: My sister lives on Staten Island, and she has a garden. I thought, "Tomatoes, a garden, and no Harborline."
 EDDIE: And then?
 MRS. ESPOSITO: Then I thought, "Who will write the minutes?" And the minute was over.
 EDDIE: Sixty seconds of temptation. That's very disciplined of you.
@@ -189,7 +189,7 @@ MRS. ESPOSITO: We did win tonight, Eddie. Nobody signed alone. That's a win.
 에디: 토미, 여기 타이어 타는 냄새가 나. 이번엔 진짜 네 최고 기록을 깼구나.
 토미: 고마워요, 에디. 이날을 위해 20년 동안 훈련했거든요.
 에스포지토 부인: 기억해요, 우린 이사회도 아니고 테이블에 앉지도 않아요. 참관인이니까 말 안 하는 거예요.
-에디: 돌로레스, 당신은 평생 말 안 한 적이 한 번도 없잖아.
+에디: 돌로레스, 자넨 평생 말 안 한 적이 한 번도 없잖아.
 에스포지토 부인: 그럼 오늘이 처음이에요. 공책을 가져왔으니까 연필로 말할 거예요.
 마리솔: 왔어요, 밖에 검은 차가 있어요. 다들 침착한 얼굴로요. 토미, 커피.
 휘틀록: 좋은 아침입니다, 레예스 씨, 루소 씨. 참관인들도 와 계시네요. 에스포지토 부인, 오닐 씨.
@@ -198,7 +198,7 @@ MRS. ESPOSITO: We did win tonight, Eddie. Nobody signed alone. That's a win.
 토미: 커피 드릴까요? 갓 끓였고, 제가 직접 만들었어요.
 휘틀록: 제 건 가져왔습니다, 감사합니다. 지난 9월에 이미 마셔 봤거든요.
 토미: 그럼 손해 보시는 거죠. 하그로브 씨는요?
-에스포지토 부인: 용감하네, 그건 인정해야겠어요. 1번으로 적어 둬요.
+에스포지토 부인: 용감하네, 그건 인정해야겠어요. 1번으로 적어 둬야지.
 하그로브 변호사: 만나 주셔서 감사합니다, 짧게 말씀드리죠. 하버라인은 두 가지 길을 제안할 준비가 되어 있습니다. A안과 B안이라고 부르겠습니다.
 마리솔: 말씀하세요. 먼저 듣고, 그다음에 질문하겠습니다.
 하그로브 변호사: A안에 따르면 하버라인은 이 부동산을 귀 조합에 350만 달러에 매도하고, 거래는 늦어도 4월 30일까지 마칩니다.
@@ -237,7 +237,7 @@ MRS. ESPOSITO: We did win tonight, Eddie. Nobody signed alone. That's a win.
 하그로브 변호사: 이것만요. B안은 A안이 무산되는 것을 조건으로 합니다. 350만에 대한 자금 조달을 보여 주시면 B안은 사라집니다.
 마리솔: 알겠습니다, 와 주셔서 감사합니다. 토미, 문 좀 열어 줄래요?
 하그로브 변호사: 그리고 루소 씨? 커피가… 기억에 남네요.
-샘: 칭찬으로 받아들일 거예요. 결국엔 다들 그러거든요.
+샘: 칭찬으로 받아들일 거예요. 결국엔 다들 그 말을 하거든요.
 마리솔: 좋아요, 전략 얘기 전에 하고 싶은 게 있어요. 다들 돈에 대해, B안에 대해, 그리고 어떤 기분인지 솔직하게 말해 줬으면 해요.
 토미: 솔직하게? 좋아, 바에 6만을 준대. 두 달 전엔 3만에 싫다고 했는데, 지금은 두 배야.
 에디: 그래서 끌리나?
@@ -254,15 +254,15 @@ MRS. ESPOSITO: We did win tonight, Eddie. Nobody signed alone. That's a win.
 토미: 그러니까 다들 끌리는구나. 너까지.
 마리솔: 저까지요. 그래서 물어본 거예요. 아무도 부끄러워하지 않았으면 해요. 저쪽은 우리가 혼자, 몰래, 14일 시계를 보면서 끌리길 바라는 거예요.
 에디: 그리고 비밀 유지 계약까지. 이웃한테도 말 못 하게.
-마리솔: 바로 그거예요. 전략은 돈이 아니라 침묵이에요. 각자 자기 숫자를 들고 혼자 앉아 있으면, 다들 샘처럼 계산을 시작하게 돼요.
+마리솔: 바로 그거예요. 저쪽 전략은 돈이 아니라 침묵이에요. 각자 자기 숫자를 들고 혼자 앉아 있으면, 다들 샘처럼 계산을 시작하게 돼요.
 샘: 이봐요! 좋아요, 맞는 말이긴 한데, 그래도 이봐요.
 프리야: 그럼 우린 뭘 해요?
-마리솔: 오늘 밤 한 걸 해요. 숫자를 다 같이 소리 내서 말하는 거요. 그다음에 같이 결정해요. 규칙 4번.
+마리솔: 오늘 밤 한 걸 해요. 숫자를 다 같이 소리 내서 말해요. 그다음에 같이 결정해요. 규칙 4번.
 토미: 절대 혼자 서명하지 않기.
 에디: 절대 혼자 서명하지 않기. 9월에 냉장고에 큰 글씨로 적었어. 페기 사진 바로 옆에.
 프리야: 좋아요, 그럼 제 진짜 대답은 이거예요. 3만 5천이면 결혼식 비용은 되지만, 전 여기 부두에서, 여러분 모두 있는 데서 결혼하고 싶어요. 엄마 쪽 사촌 140명이랑 저지시티에서가 아니라요.
 샘: 그리고 전 회계 담당이에요. 돈을 받으면 전 그만둔 회계 담당이 되는 거고, 그런 사람은 되고 싶지 않아요.
-토미: 그리고 나? 6만을 받으면 안젤라가 날 찾아올 거야. 진짜로, 매일 밤, 프라이팬 들고.
+토미: 그리고 나? 6만을 받으면 앤젤라가 날 찾아올 거야. 진짜로, 매일 밤, 프라이팬 들고.
 마리솔: 그럼 다음 주 화요일에 뭘 제안하죠?
 샘: 350은 못 하지만 조금은 움직일 수 있을지도 몰라요. 시가 더 주고 보조금이 나오면, 320, 어쩌면 325까지요.
 마리솔: 그리고 보일러 몫으로 6만 달러 공제를 요구해요. 하버라인이 죽게 내버려 뒀으니까 매수자가 그 값을 치를 이유가 없어요.
@@ -271,7 +271,7 @@ MRS. ESPOSITO: We did win tonight, Eddie. Nobody signed alone. That's a win.
 마리솔: 모르겠어요. 하지만 진짜 숫자고, 휘틀록이 진짜 숫자를 달라고 했으니까 하나 주는 거예요.
 프리야: 그리고 안 받아들이면요?
 마리솔: 그럼 또 앉고, 또 앉아요, 3월 1일까지요. 저쪽은 우리랑 계속 얘기할 이유가 한 달에 2만 1천 개나 있어요.
-에스포지토 부인: 오늘 회의에서 별말 없었죠. 바닥 너머로 다른 사람들 목소리는 다 들렸는데, 당신만 안 들렸어요.
+에스포지토 부인: 오늘 회의에서 별말 없었죠. 바닥 너머로 다른 사람들 목소리는 다 들렸는데, 에디 목소리만 안 들렸어요.
 에디: 조금 했지, 질문도 좀 했고. 늙은이들은 대답 안 하려고 질문을 하는 거야.
 에스포지토 부인: 그럼 내가 하나 물을게요. 7만 5천 달러. 끌려요?
 에디: 마이클이 6시에 전화했어. 누가 보일러 기사랑 제안 얘기를 보내 줬대.
@@ -283,7 +283,7 @@ MRS. ESPOSITO: We did win tonight, Eddie. Nobody signed alone. That's a win.
 에디: 작은 일 아니지. 1월에 11도에서 의자에 앉아 플로리다 생각을 했어. 솔직히 말할게. "어쩌면 그 녀석 말이 맞을지도 몰라" 하고 생각했어.
 에스포지토 부인: 지금은요?
 에디: 지금은 페기 생각을 해. 지미랑, 문 위의 갈고리도. 뒤로 타고 싶어 하는 아이도, 8시의 노크 두 번도.
-에스포지토 부인: 그 노크는 내 것이기도 해요, 알죠? 당신이 플로리다 가면 난 누구한테 노크해요?
+에스포지토 부인: 그 노크는 내 것이기도 해요, 알죠? 에디가 플로리다 가면 난 누구한테 노크해요?
 에디: 누군가 찾겠지. 샘 같은. 스프레드시트로 노크해 줄 거야.
 에스포지토 부인: 에디, 나 진지하게 말하는 거예요.
 에디: 알아, 나도 진지해. 안 받을 거야, 돌로레스. 오늘 밤 마이클한테 말했어. 화를 내더니, 조용해지더라고. 그러고는 "알았어요, 아빠. 근데 또 추워지면 저한테 제일 먼저 전화하세요" 하더군.
@@ -294,9 +294,9 @@ MRS. ESPOSITO: We did win tonight, Eddie. Nobody signed alone. That's a win.
 에스포지토 부인: 우리 거죠.
 에디: 우리 거. 좋아, 일으켜 줘, 무릎이 얼었어. 8시, 노크 두 번.
 에스포지토 부인: 노크 두 번, 늘 그렇듯이요. 그리고 에디, 남아 줘서 고마워요.
-에디: 아직 고마워하지 마. 아직 아무것도 못 이겼으니까.
+에디: 아직 고마워하지 마. 지금까진 아무것도 못 이겼어.
 에스포지토 부인: 하나 말해도 돼요? 오늘 나한테 6만 5천을 제안했는데, 나도 생각해 봤어요. 1분 동안.
-에디: 당신이? 돌로레스 에스포지토가? 끌렸다고?
+에디: 자네가? 돌로레스 에스포지토가? 끌렸다고?
 에스포지토 부인: 동생이 스태튼아일랜드에 사는데, 정원이 있어요. "토마토, 정원, 그리고 하버라인 없음" 하고 생각했죠.
 에디: 그다음엔?
 에스포지토 부인: 그다음엔 "회의록은 누가 쓰지?" 하고 생각했어요. 그걸로 1분이 끝났죠.
