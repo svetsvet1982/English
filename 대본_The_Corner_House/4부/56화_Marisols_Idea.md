@@ -25,7 +25,7 @@ MARISOL: So hear me out. I know it might sound crazy at first. What if, when the
 PRIYA: We? As in, us? You mean the people sitting at this table right now?
 MARISOL: I mean the people in this building, all of us, buying it together.
 TOMMY: Marisol, I have four hundred dollars in my checking account, and a jukebox nobody wants to buy.
-MARISOL: I know, and nobody here has that kind of money alone. That's why it's not alone.
+MARISOL: I know, and nobody here has that kind of money alone. That's why we don't do it alone.
 MRS. ESPOSITO: Before you explain the whole plan, I did a little homework of my own. May I share it?
 MARISOL: Please do. Dolores found something really important, and I want everyone to hear it from her.
 MRS. ESPOSITO: The city has a public website called ACRIS, where every property sale in New York is recorded. Every mortgage is in there too.
@@ -55,12 +55,12 @@ EDDIE: Maybe it is, but it's the best kind of interest there is.
 PRIYA: Can I be honest for a second? This scares me a little, because Sam and I are getting married, and we were thinking about buying a place in Jersey City.
 TOMMY: Jersey City? Priya, please don't say that word in my bar.
 PRIYA: It's cheaper, Tommy! And there's the PATH train, so it's not like it's the moon.
-MARISOL: I understand, and nobody has to stay forever. But what if your place to buy is right here, on the fourth floor?
+MARISOL: I understand, and nobody has to stay forever. But what if the place you buy is right here, on the fourth floor?
 PRIYA: A share of our own building... Sam would need numbers for that, and lots of them.
 MARISOL: Then he'll get numbers. Gina is coming at eleven with Sam and Marcus, and she's bringing everything she has.
 EDDIE: I'll be honest too, then. I'm eighty-three years old, so why would I buy anything? I won't be around to see the end of the loan.
 MRS. ESPOSITO: Eddie! Don't you dare talk like that!
-EDDIE: It's true, Dolores, so just do the math. With a thirty-year loan, I'd be a hundred and thirteen.
+EDDIE: It's true, Dolores. Just do the math. With a thirty-year loan, I'd be a hundred and thirteen.
 MARISOL: Eddie, you wouldn't be doing it for you. You'd do it so the next person in 3A never gets a letter like yours, offering forty thousand dollars to disappear.
 EDDIE: So it's like planting a tree for shade you'll never get to sit in.
 MARISOL: Exactly like that, Eddie. That's exactly what it is.
@@ -73,7 +73,7 @@ SAM: Then let me play devil's advocate. I'm not against this, but someone has to
 TOMMY: Well, you're good at it, Sam. You work in insurance, so you get paid to say no.
 SAM: Thanks, Tommy. Question one: who owns the problems? If the boiler dies, who pays for it, and if the roof leaks, who fixes it at three a.m.?
 MARISOL: We do, and that's the downside. When you own the building, you own all the problems too.
-SAM: Question two is meetings. How many meetings are we talking about, and do they go on forever? I already sit through work meetings, so I don't want building meetings every Tuesday.
+SAM: Question two is meetings. How many meetings are we talking about, and do they go on forever? I already sit through enough meetings at work. I don't want building meetings every Tuesday too.
 GINA: Probably once a month, plus a board of three or five people. They'd handle most things, so the rest of us wouldn't have to.
 SAM: Question three, and this is the big one. Priya and I are getting married in the spring, and we might have a kid and need two bedrooms. If we're locked into a co-op share, can we leave?
 MARISOL: Yes, you can always leave. You sell your share back at the limited price, so you won't lose your money, but you won't make a fortune either.
@@ -90,19 +90,19 @@ GINA: It's usually a mix: a loan from them, money from a city program, some gran
 SAM: And how small is "small," exactly? Because "small" means very different things to different people.
 GINA: She said, "Usually a few thousand per family. Sometimes less. Sometimes we find it for them."
 SAM: A few thousand dollars per family. Okay, I have to admit that's not crazy.
-MARCUS: Can I ask a question? I'm not a resident, I'm commercial, so do I get a vote? Or am I just... the guy with the bikes?
+MARCUS: Can I ask a question? I'm not a resident, I'm a commercial tenant, so do I get a vote? Or am I just... the guy with the bikes?
 MARISOL: That's a great question, and I don't know the answer yet. Some co-ops include the stores and some don't, so we'll decide that together.
 MARCUS: Because I'm in, if I can be in. My lease is two years, and after that, Harborline can do whatever it wants. With you guys as my landlord, I'd sleep a lot better.
 TOMMY: Same here. Honestly, I don't need to own anything. I just need a landlord who isn't a spreadsheet.
-SAM: Okay, one more, and it's the really hard one. What if Harborline never sells, or holds on, or sells to another company? Then we've done all this work for nothing.
-MARISOL: Then we lose, and we're exactly where we are now, except that we're organized, angry, and smarter.
-GINA: And there's one more thing you should all know about, which is the election. Ruiz won.
+SAM: Okay, one more, and it's the really hard one. What if Harborline holds on and never sells, or sells to another company instead? Then we've done all this work for nothing.
+MARISOL: Then we lose, and we're exactly where we are now, except now we're organized, angry, and smarter.
+GINA: And there's one more thing you should all know about: the election. Ruiz won.
 SAM: Wait, Ruiz won? The last I heard, it was still too close to call.
 GINA: They finished counting the mail-in ballots on Wednesday, and she won by four hundred and twelve votes.
 MARCUS: Four hundred and twelve votes? That's basically two buildings and a bar.
 GINA: And her first bill is the tenant opportunity bill, the right of first offer. If it passes in Albany, tenants get the first chance to buy, before a company does.
 SAM: If it passes, and that's a big "if." Albany is famously slow.
-MARISOL: Albany is very slow, so we can't wait for it. But it still helps, because it means people are talking about this, including politicians and lenders.
+MARISOL: Albany is very slow, so we can't wait for it. But it still helps, because it means people are talking about this now, even politicians and lenders.
 SAM: Okay, I'm done being the bad guy, at least for now.
 TOMMY: You were a very good bad guy, Sam. I'd give you four stars.
 SAM: Thank you. Honestly? I came here thinking, "This is crazy." Now I think it's... complicated crazy, not stupid crazy.
@@ -110,13 +110,13 @@ MARISOL: I'll happily take complicated crazy, Sam. That's more than I expected t
 
 [Scene: 11:40 p.m. Everyone is back at the table, standing. Priya, Eddie, and Mrs. Esposito have returned.]
 
-MARISOL: Okay, I'm not asking anyone to sign anything, because that's rule number four. I'm just asking one small question.
+MARISOL: Okay, I'm not asking anyone to sign anything tonight. Remember rule number four. I'm just asking one small question.
 EDDIE: Then ask it quickly, please, because my legs are getting tired.
 MARISOL: Should we explore this? I mean just explore: talk to the land trust, get real numbers, and meet again in two weeks. Hands up if yes.
 EDDIE: Yes, with one hand. I need the other one to hold my cane.
 PRIYA: Yes, with both hands. I'm still scared, but I'm in.
 SAM: Half a hand for me. Is half a hand okay?
-MARISOL: Half a hand is a yes with questions, and I love questions. Tommy already said yes at the bar, so that's unanimous, kind of.
+MARISOL: Half a hand is a yes with questions, and I love questions. Tommy, Gina, and Marcus already said yes, so that's unanimous, kind of.
 MRS. ESPOSITO: Yes from me, and yes from Biscuit, too. She's a resident, after all.
 MARISOL: Dolores, I'm sorry, but Biscuit can't vote.
 MRS. ESPOSITO: Why not? She's lived here longer than Sam has.
@@ -171,7 +171,7 @@ MARISOL: If we buy it, mijo, you can be the treasurer.
 ## 낭독 포인트 (낭독하지 않음)
 
 - **What if** — *if*에 강세를 두고 끝을 올린다. *What IF, | when they sell, | we're the buyers?↗*
-- **설득의 억양**: 문제 제시는 올리고(*They're losing money every month.↗*), 해결은 내린다(*That's why it's not alone.↘*).
+- **설득의 억양**: 문제 제시는 올리고(*They're losing money every month.↗*), 해결은 내린다(*That's why we don't do it alone.↘*).
 - 큰 숫자: *three point four million* [쓰리 포인트 포어 밀리언], *two point seven million*, *nine point five percent*.
 - 샘의 질문은 번호를 붙여 또박또박: *Question one: … Question two is meetings.*
 - 마지막 장면은 속삭이듯. 마리솔의 *never again*에 조용한 힘을 싣는다.
@@ -184,11 +184,11 @@ MARISOL: If we buy it, mijo, you can be the treasurer.
 토미: 빨리쯤 말이지. 이제 집안 말이 됐으니까 다 같이 써야 해.
 마리솔: 그럼 빨리쯤. 좋아요, 그러니까 이거예요. 일주일 전에 브라이언이 하버라인이 팔 수도 있다고 했잖아요. 숫자가 안 맞아서요.
 에디: "늘 판다." 기억해. 꼭 날씨 얘기하듯이 말했거든.
-마리솔: 그러니까 끝까지 들어 봐요. 처음엔 미친 소리 같을 수도 있어요. 그들이 팔 때 우리가 사는 사람이 되면 어떨까요?
+마리솔: 그러니까 끝까지 들어 봐요. 처음엔 미친 소리 같을 수도 있어요. 그쪽이 팔 때, 우리가 사는 사람이 되면 어떨까요?
 프리야: 우리요? 그러니까, 우리요? 지금 이 테이블에 앉아 있는 사람들이요?
 마리솔: 이 건물에 사는 사람들이요. 우리 모두가 함께 사는 거예요.
 토미: 마리솔, 내 통장엔 400달러 있어. 그리고 아무도 안 사려는 주크박스 하나.
-마리솔: 알아요. 여기 아무도 혼자서는 그만한 돈이 없어요. 그래서 혼자가 아닌 거예요.
+마리솔: 알아요. 여기 아무도 혼자서는 그만한 돈이 없어요. 그래서 혼자 하지 않는 거예요.
 에스포지토 부인: 계획 전체를 설명하기 전에, 내가 따로 숙제를 좀 했어요. 말해도 될까요?
 마리솔: 그러세요. 돌로레스가 정말 중요한 걸 찾아냈어요. 다들 직접 들었으면 해요.
 에스포지토 부인: 시에 에이크리스라는 공개 웹사이트가 있어요. 뉴욕의 모든 부동산 거래가 거기 기록돼요. 모든 담보 대출도 거기 있고요.
@@ -212,18 +212,18 @@ MARISOL: If we buy it, mijo, you can be the treasurer.
 프리야: 그럼 매달 비용은요? 샘이랑 제가 실제로 얼마를 내야 해요?
 마리솔: 아직 몰라요. 그게 솔직한 대답이에요. 대출, 세금, 수리비를 충당하는 관리비를 매달 내는 거고, 지나가 숫자를 맞춰 보고 있어요.
 에디: 그럼 바는 어떻게 돼? 토미랑 마커스 가게는?
-마리솔: 조합이 그 사람들의 집주인이 되는 거죠. 그리고 이번만큼은 그들이 남기를 진심으로 바라는 집주인이요.
+마리솔: 조합이 집주인이 되는 거죠. 그리고 이번만큼은 세입자가 남기를 진심으로 바라는 집주인이요.
 토미: 매일 밤 내 바에서 술 마시는 집주인? 그거 이해 충돌 같은데.
 에디: 그럴지도. 그래도 세상에서 제일 좋은 종류의 이해관계지.
 프리야: 잠깐 솔직하게 말해도 돼요? 좀 무서워요. 샘이랑 저 결혼하잖아요. 그래서 저지시티에 집을 살까 생각 중이었거든요.
 토미: 저지시티? 프리야, 제발 내 바에서 그 단어 쓰지 마.
 프리야: 더 싸단 말이에요, 토미! 그리고 PATH 열차도 있으니까 달나라도 아니에요.
-마리솔: 이해해요. 아무도 영원히 있을 필요는 없어요. 근데 살 집이 바로 여기, 4층이라면요?
+마리솔: 이해해요. 아무도 영원히 있을 필요는 없어요. 근데 사는 집이 바로 여기, 4층이라면요?
 프리야: 우리 건물의 지분이라… 샘은 그러려면 숫자가 필요할 거예요. 엄청 많이요.
 마리솔: 그럼 숫자를 드리죠. 지나가 11시에 샘이랑 마커스랑 와요. 가진 자료를 전부 가져온대요.
 에디: 그럼 나도 솔직하게 말할게. 난 여든셋이야. 내가 뭘 사겠어? 대출 끝나는 건 보지도 못할 텐데.
 에스포지토 부인: 에디! 그런 말 하기만 해 봐요!
-에디: 사실이잖아, 돌로레스. 계산해 봐. 30년 대출이면 난 백열세 살이야.
+에디: 사실이잖아, 돌로레스. 계산해 보라고. 30년 대출이면 난 백열세 살이야.
 마리솔: 에디, 에디를 위해서 하는 게 아니에요. 다음에 3A에 사는 사람이 에디가 받은 편지, 사라지는 대가로 4만 달러 준다는 그런 편지를 절대 안 받게 하려고 하는 거예요.
 에디: 그러니까 내가 앉아 보지도 못할 그늘을 위해 나무를 심는 거구나.
 마리솔: 바로 그거예요, 에디. 정확히 그런 거예요.
@@ -233,12 +233,12 @@ MARISOL: If we buy it, mijo, you can be the treasurer.
 토미: 그래, 너 그거 잘하잖아, 샘. 보험 회사 다니니까 '안 돼'라고 말하면서 월급 받잖아.
 샘: 고마워요, 토미. 질문 하나: 문제는 누가 책임져요? 보일러가 죽으면 누가 돈을 내고, 새벽 3시에 지붕이 새면 누가 고쳐요?
 마리솔: 우리가요. 그게 단점이에요. 건물을 소유하면 문제도 전부 소유하는 거예요.
-샘: 질문 둘은 회의예요. 회의를 몇 번이나 하는 거고, 영원히 계속돼요? 회사 회의도 이미 버티는 중이라, 매주 화요일 건물 회의는 싫어요.
+샘: 질문 둘은 회의예요. 회의를 몇 번이나 하는 거고, 영원히 계속돼요? 회사에서도 회의는 이미 지겹게 해요. 매주 화요일마다 건물 회의까지 하긴 싫어요.
 지나: 아마 한 달에 한 번이고, 거기에 세 명이나 다섯 명으로 된 이사회가 있어요. 대부분은 그 사람들이 처리하니까 나머지는 안 해도 돼요.
 샘: 질문 셋, 이게 큰 거예요. 프리야랑 저는 봄에 결혼해요. 아이를 가질 수도 있고, 방이 두 개 필요할 수도 있어요. 조합 지분에 묶이면 떠날 수 있어요?
 마리솔: 네, 언제든 떠날 수 있어요. 제한된 가격에 지분을 되팔면 되니까 돈을 잃진 않아요. 하지만 큰돈을 벌지도 않죠.
 샘: 좋아요, 공정하네요. 그리고 질문 넷, 외람되지만, 마리솔, 300만 달러는 어디서 나와요?
-지나: 사실 그게 제 차례예요. 이건 제가 말해도 돼요?
+지나: 사실 거기서부터가 제 몫이에요. 이건 제가 말해도 돼요?
 마리솔: 해요, 지나. 지나가 일을 했으니까 지나가 설명해야죠.
 지나: 금요일에 브루클린 네이버후드 펀드에 전화했어요. 캐런 첸이 알려 준 곳이요. 르네라는 분이랑 40분 통화했어요.
 토미: 전화로 40분? 그래서 뭐래?
@@ -250,30 +250,30 @@ MARISOL: If we buy it, mijo, you can be the treasurer.
 샘: 그럼 '적은'이 정확히 얼마나 적은데요? '적은'은 사람마다 뜻이 완전히 다르잖아요.
 지나: "보통 가구당 몇천 달러요. 더 적을 때도 있고요. 우리가 찾아 줄 때도 있어요"라고 했어요.
 샘: 가구당 몇천 달러라. 좋아요, 미친 금액은 아니라는 건 인정할게요.
-마커스: 질문 하나 해도 돼요? 난 주민이 아니라 상가잖아요. 그럼 나도 투표권이 있어요? 아니면 그냥… 자전거 아저씨예요?
+마커스: 질문 하나 해도 돼요? 난 주민이 아니라 상가 세입자잖아요. 그럼 나도 투표권이 있어요? 아니면 그냥… 자전거 아저씨예요?
 마리솔: 좋은 질문인데, 아직 답은 몰라요. 상가를 포함하는 조합도 있고 아닌 곳도 있으니까, 그건 같이 정해요.
 마커스: 왜냐면 난 할 거예요. 낄 수 있다면요. 내 계약은 2년이고, 그다음엔 하버라인 마음대로예요. 여러분이 집주인이면 훨씬 발 뻗고 잘 거예요.
 토미: 나도 마찬가지야. 솔직히 난 뭘 소유할 필요는 없어. 스프레드시트가 아닌 집주인만 있으면 돼.
-샘: 좋아요, 하나 더요. 진짜 어려운 거예요. 하버라인이 끝까지 안 팔거나, 버티거나, 다른 회사에 팔면요? 그럼 이 모든 걸 헛수고로 한 거잖아요.
-마리솔: 그럼 지는 거죠. 그리고 정확히 지금 자리에 있는 거예요. 다만 조직되고, 화나 있고, 더 똑똑해진 채로요.
-지나: 그리고 다들 알아야 할 게 하나 더 있어요. 선거요. 루이스가 이겼어요.
+샘: 좋아요, 하나 더요. 진짜 어려운 거예요. 하버라인이 끝까지 버티면서 안 팔거나, 다른 회사에 팔아 버리면요? 그럼 이 모든 걸 헛수고로 한 거잖아요.
+마리솔: 그럼 지는 거죠. 그리고 지금이랑 똑같은 자리에 있는 거예요. 다만 이번엔 조직되고, 화나 있고, 더 똑똑해진 채로요.
+지나: 그리고 다들 알아야 할 게 하나 더 있어요. 바로 선거요. 루이스가 이겼어요.
 샘: 잠깐, 루이스가 이겼어요? 마지막으로 들었을 땐 아직 박빙이었는데.
 지나: 수요일에 우편 투표 개표가 끝났는데, 412표 차로 이겼어요.
 마커스: 412표요? 그럼 사실상 건물 두 채에 바 하나네요.
 지나: 그리고 첫 법안이 세입자 기회 법안, 그러니까 우선 제안권이에요. 올버니에서 통과되면 세입자가 회사보다 먼저 살 기회를 얻어요.
 샘: 통과되면요. 그리고 그건 큰 '만약'이에요. 올버니는 느리기로 유명하잖아요.
-마리솔: 올버니는 엄청 느리죠. 그러니까 그걸 기다릴 순 없어요. 그래도 도움은 돼요. 정치인이랑 대출 기관까지 이 얘기를 하고 있다는 뜻이니까요.
+마리솔: 올버니는 엄청 느리죠. 그러니까 그걸 기다릴 순 없어요. 그래도 도움은 돼요. 이제 사람들이 이 얘기를 한다는 뜻이니까요. 정치인이랑 대출 기관까지요.
 샘: 좋아요, 악역은 끝. 적어도 일단은요.
 토미: 아주 훌륭한 악역이었어, 샘. 별 네 개 줄게.
 샘: 고마워요. 솔직히요? 여기 올 땐 "이건 미쳤어"라고 생각했어요. 지금은… 복잡하게 미친 거 같아요. 멍청하게 미친 게 아니라.
 마리솔: 복잡하게 미친 거면 기꺼이 받을게요, 샘. 오늘 밤 기대한 것보다 많아요.
-마리솔: 좋아요, 아무한테도 서명하라는 거 아니에요. 그게 규칙 4번이니까요. 작은 질문 하나만 할게요.
+마리솔: 좋아요, 오늘 밤 아무한테도 서명하라는 거 아니에요. 규칙 4번 기억하죠? 작은 질문 하나만 할게요.
 에디: 그럼 빨리 물어봐 줘. 다리가 아파 오거든.
 마리솔: 이걸 알아볼까요? 알아보기만요. 랜드 트러스트랑 얘기하고, 진짜 숫자를 받고, 2주 뒤에 다시 모이는 거예요. 찬성하면 손 드세요.
 에디: 찬성, 한 손으로. 다른 손은 지팡이 잡아야 해.
 프리야: 찬성, 두 손 다. 아직 무섭지만 할게요.
 샘: 저는 반 손이요. 반 손도 돼요?
-마리솔: 반 손은 질문 있는 찬성이죠. 전 질문 좋아해요. 토미는 아까 바에서 찬성했으니까, 그럼 만장일치예요. 대충요.
+마리솔: 반 손은 질문 있는 찬성이죠. 전 질문 좋아해요. 토미랑 지나, 마커스는 벌써 찬성했으니까, 그럼 만장일치예요. 대충요.
 에스포지토 부인: 나도 찬성. 비스킷도 찬성이에요. 걔도 엄연히 주민이니까요.
 마리솔: 돌로레스, 미안하지만 비스킷은 투표 못 해요.
 에스포지토 부인: 왜요? 샘보다 여기 오래 살았는데요.
