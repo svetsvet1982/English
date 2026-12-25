@@ -21,7 +21,7 @@ TASHA: Tommy. Tommy, wake up. You're sleeping on the bar again.
 TOMMY: I'm not sleeping. I'm just resting my eyes, on the bar.
 TASHA: It's ten o'clock in the morning. What a party, huh?
 TOMMY: What a party. How many people came last night? Two hundred?
-TASHA: The fire marshal would say eighty. I say two hundred.
+TASHA: If the fire marshal asks, eighty. But it was two hundred.
 TOMMY: The Ramirez brothers played until one. My ears are still ringing.
 TASHA: And we sold a hundred and twelve raffle tickets. A hundred and twelve, Tommy!
 TOMMY: That's two thousand two hundred and forty dollars. Gina would be proud of me.
@@ -55,8 +55,8 @@ MARISOL: Dolores! Tommy! I have one too. It was under our door this morning.
 JESSE: Me too. Well, it was under Kyle's door. Kyle is totally freaking out.
 EDDIE: Mine was on the floor when I woke up. I thought it was another scam.
 MRS. ESPOSITO: Is it a scam? It could be a scam. Or maybe it's a joke.
-MARISOL: It could be. But I don't think so. Look at it. It's typed, and it's very careful.
-TOMMY: And it says "Ask Richie." A scammer doesn't know about Richie.
+MARISOL: It could be. But I don't think so. Look at it. It's typed, and it's very carefully written.
+TOMMY: And it says "Ask Richie." A scammer wouldn't know about Richie.
 EDDIE: Richie is Sal's son. He's the one who signed the leases.
 JESSE: So it must be true? The building is really being sold?
 MARISOL: It might be true, but we don't know yet. We need more information first.
@@ -64,14 +64,14 @@ MRS. ESPOSITO: Who would write this? Who would know something like this?
 JESSE: Somebody who knows the Cappello family. Somebody on the inside.
 EDDIE: Or somebody who works for the buyer and feels bad about it.
 TOMMY: I wonder why they didn't sign it.
-MARISOL: Because they're scared. Maybe they could lose their job.
+MARISOL: Because they're scared. They might lose their job.
 JESSE: Do you know who Harborline Capital is? Have you ever heard the name?
 MARISOL: No, but I can find out. Give me a minute, and I'll look them up.
 EDDIE: Look them up? On your phone?
 MARISOL: Yes, on my phone. Okay... Harborline Capital. "Real estate investment." It's private equity.
 TOMMY: Private equity. That's never good news for people like us.
 JESSE: What does private equity mean, exactly?
-MARISOL: It's investors with big money. They buy buildings, change them, and make a profit.
+MARISOL: It's a group of investors with big money. They buy buildings, change them, and make a profit.
 MRS. ESPOSITO: Change them how?
 MARISOL: Well... sometimes they renovate. Sometimes they raise the rents. And sometimes they push old tenants out.
 EDDIE: Old tenants. Like me.
@@ -80,7 +80,7 @@ EDDIE: I've had rights for fifty-two years. I just never needed them before.
 JESSE: What else does it say about Harborline?
 MARISOL: They bought six buildings in Brooklyn this year. Bushwick, Crown Heights, Sunset Park. Old brick buildings, like ours.
 MRS. ESPOSITO: Six! In one year!
-MARISOL: And there's an article. Tenants in Bushwick say the heat stopped working for weeks.
+MARISOL: And there's an article. Tenants in Bushwick say they had no heat for weeks.
 TOMMY: That must be a coincidence. It has to be.
 MARISOL: Maybe it is. Or maybe it's not.
 JESSE: I wonder what they want with a little building in Red Hook.
@@ -141,7 +141,7 @@ MARISOL: Now he's writing something in a little notebook.
 EDDIE: And now he's getting back in the car.
 MRS. ESPOSITO: He didn't even say hello. On my block!
 JESSE: Do you think that was... Harborline?
-MARISOL: I think it might be. I think it's starting.
+MARISOL: It might have been. And I think it's starting.
 TOMMY: Then we'd better get ready. Fast.
 
 ---
@@ -178,7 +178,7 @@ TOMMY: Then we'd better get ready. Fast.
 토미: 안 자. 그냥 눈만 쉬는 거야. 바 위에서.
 타샤: 아침 10시야. 파티 대단했지?
 토미: 대단했지. 어젯밤에 몇 명이나 왔어? 200명?
-타샤: 소방관은 80명이라고 하겠지. 난 200명이라고 할래.
+타샤: 소방관이 물으면 80명. 근데 실제론 200명.
 토미: 라미레스 형제가 1시까지 연주했어. 아직도 귀가 울려.
 타샤: 그리고 추첨권 112장 팔았어. 112장이야, 토미!
 토미: 그럼 2,240달러네. 지나가 날 자랑스러워하겠다.
@@ -210,22 +210,22 @@ TOMMY: Then we'd better get ready. Fast.
 에디: 내 건 일어나 보니 바닥에 있었어. 또 사기인 줄 알았지.
 에스포지토 부인: 사기예요? 사기일 수도 있잖아요. 아니면 장난일 수도 있고.
 마리솔: 그럴 수도 있죠. 근데 아닌 것 같아요. 보세요. 타자로 쳤고, 아주 신중하게 썼어요.
-토미: 그리고 "리치에게 물어보라"고 했잖아. 사기꾼은 리치를 몰라.
-에디: 리치는 살의 아들이야. 임대 계약서에 서명한 놈이지.
+토미: 그리고 "리치에게 물어보라"고 했잖아. 사기꾼이라면 리치를 모를 거야.
+에디: 리치는 살의 아들이야. 임대 계약서에 서명한 게 그 녀석이지.
 제시: 그럼 사실이 틀림없는 거예요? 건물이 정말 팔리는 중이라고요?
 마리솔: 사실일 수도 있지만, 아직은 몰라요. 먼저 정보가 더 필요해요.
-에스포지토 부인: 누가 이걸 썼을까? 누가 이런 걸 알겠어요?
+에스포지토 부인: 누가 이걸 썼을까요? 누가 이런 걸 알겠어요?
 제시: 카펠로 가족을 아는 사람이요. 내부 사람이요.
 에디: 아니면 매수자 쪽에서 일하면서 미안한 마음이 든 사람이거나.
 토미: 왜 이름을 안 썼는지 궁금하네.
-마리솔: 무서우니까요. 일자리를 잃을 수도 있으니까요.
+마리솔: 무서우니까요. 일자리를 잃을지도 모르잖아요.
 제시: 하버라인 캐피털이 누군지 알아요? 이름 들어 본 적 있어요?
 마리솔: 아니, 근데 알아볼 수 있어. 잠깐만 기다려, 찾아볼게.
 에디: 찾아본다고? 휴대폰으로?
 마리솔: 네, 휴대폰으로요. 자… 하버라인 캐피털. "부동산 투자." 사모펀드네요.
 토미: 사모펀드. 우리 같은 사람들한텐 좋은 소식이었던 적이 없어.
 제시: 사모펀드가 정확히 뭐예요?
-마리솔: 큰돈 가진 투자자들이야. 건물을 사서, 바꾸고, 이익을 내.
+마리솔: 큰돈 가진 투자자 집단이야. 건물을 사서, 바꾸고, 이익을 내.
 에스포지토 부인: 어떻게 바꾸는데요?
 마리솔: 음… 리모델링을 하기도 하고. 월세를 올리기도 하고. 그리고 오래된 세입자들을 밀어내기도 해요.
 에디: 오래된 세입자. 나 같은.
@@ -234,7 +234,7 @@ TOMMY: Then we'd better get ready. Fast.
 제시: 하버라인에 대해 또 뭐라고 나와요?
 마리솔: 올해 브루클린에서 건물 여섯 채를 샀대. 부시윅, 크라운하이츠, 선셋파크. 우리 건물 같은 오래된 벽돌 건물들.
 에스포지토 부인: 여섯 채! 1년 만에!
-마리솔: 그리고 기사가 하나 있어요. 부시윅 세입자들이 몇 주 동안 난방이 끊겼대요.
+마리솔: 그리고 기사가 하나 있어요. 부시윅 세입자들이 몇 주 동안 난방 없이 지냈대요.
 토미: 우연이겠지. 우연이어야 해.
 마리솔: 그럴 수도요. 아닐 수도 있고요.
 제시: 레드훅의 작은 건물로 뭘 하려는 건지 궁금하네요.
@@ -265,7 +265,7 @@ TOMMY: Then we'd better get ready. Fast.
 제시: 누가 쪽지를 썼다는 거요. 그리고 살 전화가 안 된다는 거.
 마리솔: 그게 다예요. 나머지는 다 그냥 추측이에요.
 에스포지토 부인: 글쎄, 내 추측은 안 좋은 일이라는 거예요.
-에디: 내 추측도 안 좋은 일이야. 내 무릎이 안 좋대.
+에디: 내 추측도 안 좋은 일이야. 내 무릎이 그렇대.
 토미: 그리고 에디 무릎은 틀린 적이 없지.
 마리솔: 그럼 준비해야 해요. 건물이 팔리면 우리 권리를 알아야 해요.
 제시: 그건 어떻게 해요?
@@ -292,5 +292,5 @@ TOMMY: Then we'd better get ready. Fast.
 에디: 그리고 이제 다시 차에 타네.
 에스포지토 부인: 인사도 안 하고. 내 블록에서!
 제시: 저 사람이… 하버라인일까요?
-마리솔: 그럴지도 몰라요. 시작된 것 같아요.
+마리솔: 그랬을지도 몰라요. 그리고 시작된 것 같아요.
 토미: 그럼 준비하는 게 좋겠다. 빨리.
