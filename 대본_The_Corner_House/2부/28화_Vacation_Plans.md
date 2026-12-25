@@ -17,9 +17,9 @@
 
 [Scene: Tuesday, 10:30 a.m. The Hook, before opening. Tommy stands behind the bar. The floor creaks.]
 
-TOMMY: Everybody, listen up for a second, because I have news. There's good news, and there's bad news.
+TOMMY: Everybody, listen up for a second. I've got some news. There's good news, and there's bad news.
 TASHA: Bad news first. Always bad news first, so the good news can fix it.
-TOMMY: The floor behind the bar is falling apart. The wood underneath is rotten, because water has been getting in for years.
+TOMMY: The floor behind the bar is falling apart. The wood underneath is rotten. Water's been getting in for years.
 MARCUS: I noticed that last week. It bounces when you walk on it, like a trampoline.
 TOMMY: So I have to close for four days in August, from Thursday the thirteenth to Sunday the sixteenth.
 JESSE: Four whole days? And who pays for the new floor? Isn't that the landlord's job?
@@ -27,7 +27,7 @@ TOMMY: I asked Richie, and he said, "Not now." So I'm paying for it myself, like
 GINA: Dad, how much is it going to cost?
 TOMMY: Don't ask. But here's the good news. You all get four days off, and for Tasha and Jesse, they're paid.
 TASHA: Paid days off? Tommy, are you feeling okay? Do you have a fever or something?
-TOMMY: I'm not sick, I'm tired. I've gone twenty years without a real vacation, so at least you should have one.
+TOMMY: I'm not sick, I'm tired. I've gone twenty years without a real vacation, so at least you guys should get one.
 JESSE: And what about you? Where are you going to go?
 TOMMY: I'll be right here, watching the floor guys. Somebody has to make sure they do it right.
 GINA: Dad, you should come with us this time, wherever we end up going.
@@ -49,16 +49,16 @@ GINA: Honestly, that sounds amazing. I can already feel the sun on my face.
 MARCUS: Okay, my turn. We rent a car and drive two and a half hours to the Catskills, to a campsite right by a lake.
 TASHA: And how much is the car?
 MARCUS: About ninety a day, plus gas. But if we split it four ways, it's almost nothing.
-JESSE: And what about the campsite? I'm guessing those aren't free either.
+JESSE: And what about the campsite? I'm guessing that's not free either.
 MARCUS: It's forty a night for the whole group, and I already have two tents in my basement.
 GINA: So camping would be... maybe a hundred and fifty each? For all four days?
-MARCUS: About that, and that includes food, because we cook everything on a fire.
+MARCUS: About that, and that includes food. We cook everything over the fire.
 TASHA: But that means I would be sleeping on the ground. With spiders.
 MARCUS: You'd be sleeping on a mat, a very nice mat. And the spiders up there are small.
 TASHA: There are no small spiders, Marcus. All spiders are big, especially at night.
 JESSE: I like the camping idea, mostly because I can't afford Puerto Rico, even with my bar money.
 GINA: Also, can we talk about the flights? The airports have been a total mess this summer.
-MARCUS: That's true. My cousin flew out of Newark last month, and he was six hours late because there weren't enough air traffic controllers.
+MARCUS: That's true. My cousin flew out of Newark last month, and his flight was six hours late. There weren't enough air traffic controllers.
 TASHA: We'd fly from JFK, though, not Newark. That's a completely different airport.
 GINA: JFK had delays too. And if the flight were canceled, we would lose a whole day of vacation.
 TASHA: If it were canceled, we would sleep at the airport. It would be like an adventure.
@@ -67,7 +67,7 @@ TASHA: Okay, okay. But just imagine it. If we were in Rincón right now, we woul
 MARCUS: And if we were in the Catskills right now, we would be watching the stars and eating s'mores.
 GINA: Wow, you're both selling it very well. I honestly can't decide.
 JESSE: Wait, Puerto Rico. Do I need a passport for that?
-TASHA: No, because Puerto Rico is part of the U.S. It's a domestic flight, just like flying to Florida.
+TASHA: Nope. Puerto Rico is part of the U.S. It's a domestic flight, just like flying to Florida.
 JESSE: Good, because my passport expired a while ago.
 GINA: But now you need a REAL ID for any domestic flight. They started checking last year. Is your license a REAL ID?
 JESSE: What's a REAL ID? Is that different from a regular license?
@@ -77,7 +77,7 @@ TASHA: No star? Then you can't fly, not unless you have a passport.
 JESSE: And my passport expired, which means I can't fly at all.
 MARCUS: Well, that settles it. We're going camping.
 TASHA: It doesn't settle anything! He can just go and get a REAL ID at the DMV!
-JESSE: Yeah, at the Pennsylvania DMV. I'd have to drive to Scranton with all my documents, like my birth certificate and proof of address.
+JESSE: Yeah, at the Pennsylvania DMV. I'd have to go all the way back to Scranton with all my documents, like my birth certificate and proof of address.
 GINA: And proof of address is hard for you, because you don't have an address. You live on a couch.
 JESSE: Lived. I'm moving to Gowanus on August first. But still, that's a lot of paperwork in two weeks.
 TASHA: Ugh. Why does everything have to be so complicated?
@@ -91,7 +91,7 @@ GINA: Four is the perfect age for it. He'll love the fire, and he'll go crazy fo
 TASHA: But then we're not together, and that's the whole point of a vacation with friends.
 MARCUS: What if we go camping this time? All of us together. Then we do Puerto Rico next year, when everyone has a REAL ID.
 TASHA: Next year? Do you promise?
-MARCUS: I promise. I'll even fly there with you, even though I hate planes more than anything.
+MARCUS: I promise. I'll even fly there with you, and I hate planes more than anything.
 TASHA: You hate planes? Well, I hate spiders, so we're even.
 JESSE: So is that a yes? Are we going camping?
 TASHA: It's a "maybe yes." But only if Marcus kills every spider, personally.
@@ -124,11 +124,11 @@ EDDIE: My knee is always right. And today my knee says you should go.
 TOMMY: Your knee is on their side now?
 EDDIE: My knee is on the side of vacation. It always has been.
 TASHA: Eddie, if you were young again, would you come with us?
-EDDIE: If I were young, I would carry all the bags. Now, I would carry the stories.
+EDDIE: If I were young, I would carry all the bags. Now, I'd just bring the stories.
 GINA: Then come with us! You can sit by the fire and tell stories all night.
 EDDIE: No, no. My camping days are over, sweetheart. But I'll stay and watch the bar with Tommy.
 TOMMY: The bar is going to be closed, Eddie. That's the whole point.
-EDDIE: Then I'll watch the floor guys with you, because somebody needs to supervise the supervisor.
+EDDIE: Then I'll watch the floor guys with you. Somebody needs to supervise the supervisor.
 TASHA: So Tommy has a partner now, which means he has no excuse.
 TOMMY: Wait, what? How is that—
 GINA: Dad. If you came for just two days, would the world end?
@@ -176,9 +176,9 @@ TOMMY: Fine. Two days this year, and we'll see about next year. Somebody write i
 
 ## 한글 해석
 
-토미: 다들 잠깐 들어 봐, 소식이 있어. 좋은 소식도 있고 나쁜 소식도 있어.
+토미: 다들 잠깐 들어 봐. 전할 소식이 있어. 좋은 소식도 있고 나쁜 소식도 있어.
 타샤: 나쁜 소식부터. 언제나 나쁜 소식부터 해야 좋은 소식이 그걸 덮어 주지.
-토미: 바 안쪽 바닥이 망가지고 있어. 밑에 나무가 썩었어, 몇 년 동안 물이 스며들어서.
+토미: 바 안쪽 바닥이 망가지고 있어. 밑에 나무가 썩었어. 몇 년째 물이 스며들었거든.
 마커스: 저도 지난주에 알았어요. 걸으면 출렁거려요, 트램펄린처럼.
 토미: 그래서 8월에 나흘 문을 닫아야 해. 13일 목요일부터 16일 일요일까지.
 제시: 나흘이나요? 그리고 새 바닥은 누가 내요? 그건 집주인 몫 아니에요?
@@ -186,7 +186,7 @@ TOMMY: Fine. Two days this year, and we'll see about next year. Somebody write i
 지나: 아빠, 얼마나 드는데요?
 토미: 묻지 마. 근데 좋은 소식이 있어. 너희 모두 나흘 쉬는데, 타샤랑 제시는 유급이야.
 타샤: 유급 휴가? 토미, 괜찮아? 열이라도 나?
-토미: 아픈 게 아니라 지친 거야. 20년 동안 제대로 된 휴가가 없었으니까, 너희라도 가야지.
+토미: 아픈 게 아니라 지친 거야. 20년 동안 제대로 된 휴가 한 번 없었으니까, 너희라도 쉬어야지.
 제시: 그럼 토미는요? 어디 가세요?
 토미: 난 바로 여기 있을 거야, 바닥 공사하는 사람들 지켜보면서. 제대로 하는지 누군가는 봐야지.
 지나: 아빠, 이번엔 우리랑 같이 가요. 어디로 가게 되든요.
@@ -201,20 +201,20 @@ TOMMY: Fine. Two days this year, and we'll see about next year. Somebody write i
 타샤: 오늘 아침에 확인했어. JFK에서 왕복 450달러쯤이야.
 제시: 450달러! 한 사람당이요?
 타샤: 한 사람당. 근데 집이 공짜잖아, 기억해? 공짜! 음식도 싸고 물도 따뜻해. 로커웨이랑 달라.
-지나: 솔직히 진짜 좋겠다. 벌써 얼굴에 햇볕이 느껴져요.
+지나: 솔직히 진짜 좋겠다. 벌써 얼굴에 햇볕이 느껴져.
 마커스: 좋아요, 제 차례. 차를 빌려서 캐츠킬까지 두 시간 반 달려요. 호숫가 바로 옆 캠핑장으로요.
 타샤: 그럼 차는 얼마야?
 마커스: 하루에 90달러쯤에 기름값. 근데 넷이 나누면 거의 아무것도 아니에요.
 제시: 캠핑장은요? 거기도 공짜는 아니겠죠.
 마커스: 전체 다 해서 하룻밤에 40달러고, 텐트는 우리 지하실에 벌써 두 개 있어요.
 지나: 그럼 캠핑은… 한 사람당 150달러쯤? 나흘 전부 해서?
-마커스: 그쯤이요. 음식까지 포함해서요. 전부 모닥불에 요리하니까요.
+마커스: 그쯤이요. 음식까지 포함해서요. 전부 모닥불에서 요리하거든요.
 타샤: 근데 그럼 난 땅바닥에서 자야 하잖아. 거미랑.
 마커스: 매트 위에서 자는 거예요, 아주 좋은 매트. 그리고 거기 거미는 작아요.
 타샤: 작은 거미는 없어, 마커스. 모든 거미는 커. 특히 밤에는.
 제시: 전 캠핑이 좋아요. 무엇보다 푸에르토리코는 감당이 안 되거든요, 바 수입까지 합쳐도요.
 지나: 그리고 비행기 얘기 좀 해요. 이번 여름 공항이 완전 엉망이에요.
-마커스: 맞아요. 우리 사촌이 지난달에 뉴어크에서 탔는데, 관제사가 모자라서 여섯 시간이나 늦었어요.
+마커스: 맞아요. 우리 사촌이 지난달에 뉴어크에서 탔는데, 비행기가 여섯 시간이나 늦었어요. 관제사가 모자라서요.
 타샤: 근데 우린 JFK에서 탈 거야, 뉴어크 말고. 완전히 다른 공항이라고.
 지나: JFK도 지연됐어요. 그리고 비행기가 취소되면 휴가 하루를 통째로 날리잖아요.
 타샤: 취소되면 공항에서 자면 되지. 모험 같을 거야.
@@ -223,7 +223,7 @@ TOMMY: Fine. Two days this year, and we'll see about next year. Somebody write i
 마커스: 그리고 지금 캐츠킬에 있다면 별을 보면서 스모어를 먹고 있겠죠.
 지나: 와, 둘 다 홍보 진짜 잘한다. 정말 못 고르겠어.
 제시: 잠깐만요, 푸에르토리코. 거기 가려면 여권 필요해요?
-타샤: 아니, 푸에르토리코는 미국 땅이니까. 국내선이야, 플로리다 가는 거랑 똑같아.
+타샤: 아니. 푸에르토리코는 미국 땅이야. 국내선이야, 플로리다 가는 거랑 똑같아.
 제시: 다행이다. 제 여권 만료된 지 좀 됐거든요.
 지나: 근데 이제 국내선 타려면 REAL ID가 필요해. 작년부터 검사하기 시작했어. 네 면허증 REAL ID야?
 제시: REAL ID가 뭐예요? 그냥 면허증이랑 달라요?
@@ -233,7 +233,7 @@ TOMMY: Fine. Two days this year, and we'll see about next year. Somebody write i
 제시: 그리고 여권은 만료됐으니까, 아예 비행기를 못 타는 거네요.
 마커스: 그럼 결정 났네요. 캠핑 가는 거예요.
 타샤: 결정 난 거 하나도 없어! 차량국 가서 REAL ID 받으면 되잖아!
-제시: 네, 펜실베이니아 차량국에서요. 출생증명서랑 주소 증명 같은 서류 다 들고 스크랜턴까지 운전해 가야 해요.
+제시: 네, 펜실베이니아 차량국에서요. 출생증명서랑 주소 증명 같은 서류 다 들고 스크랜턴까지 다시 가야 해요.
 지나: 그리고 넌 주소 증명이 어렵지, 주소가 없으니까. 소파에 살잖아.
 제시: 살았죠. 8월 1일에 고와너스로 이사 가요. 그래도 2주 안에 하기엔 서류가 너무 많아요.
 타샤: 으. 왜 다 이렇게 복잡해야 돼?
@@ -247,7 +247,7 @@ TOMMY: Fine. Two days this year, and we'll see about next year. Somebody write i
 타샤: 근데 그럼 우리가 같이 있는 게 아니잖아. 친구들이랑 가는 휴가는 그게 핵심인데.
 마커스: 이번엔 캠핑 가면 어때요? 다 같이요. 그리고 푸에르토리코는 내년에 가요, 다들 REAL ID 생기면요.
 타샤: 내년? 약속해?
-마커스: 약속해요. 비행기를 세상에서 제일 싫어하지만, 같이 비행기도 탈게요.
+마커스: 약속해요. 같이 비행기도 탈게요. 제가 세상에서 제일 싫어하는 게 비행기인데도요.
 타샤: 너 비행기 싫어해? 그럼 난 거미가 싫으니까, 피장파장이네.
 제시: 그럼 된다는 거예요? 캠핑 가요?
 타샤: "아마도 돼." 근데 마커스가 거미를 전부, 직접 잡을 때만.
@@ -277,11 +277,11 @@ TOMMY: Fine. Two days this year, and we'll see about next year. Somebody write i
 토미: 이제 무릎까지 저쪽 편이에요?
 에디: 내 무릎은 휴가 편이야. 늘 그랬어.
 타샤: 에디, 다시 젊어지시면 저희랑 같이 가실래요?
-에디: 내가 젊다면 짐을 다 들어 주겠지. 지금은 이야기를 들어 줄 거고.
+에디: 내가 젊다면 짐을 다 들어 주겠지. 지금은 이야기만 챙겨 가겠지만.
 지나: 그럼 같이 가요! 모닥불 옆에 앉아서 밤새 이야기해 주시면 되잖아요.
 에디: 아니, 아니. 내 캠핑 시절은 끝났어, 얘야. 대신 남아서 토미랑 바를 지킬게.
 토미: 바는 문 닫는다니까요, 에디. 그게 핵심이에요.
-에디: 그럼 너랑 같이 공사하는 사람들을 지켜볼게. 감독을 감독할 사람도 필요하잖아.
+에디: 그럼 너랑 같이 공사하는 사람들을 지켜볼게. 감독을 감독할 사람도 있어야지.
 타샤: 그럼 이제 토미한테 파트너가 생겼네. 그러니까 핑계가 없어.
 토미: 잠깐, 뭐? 그게 어떻게—
 지나: 아빠. 딱 이틀만 오면 세상이 끝나요?
