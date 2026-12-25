@@ -28,11 +28,11 @@ DIEGO: And what about the mural? Where did it go?
 MARCUS: All the panels are inside the bar now, because Gina hung them on the back wall. "Bad coffee, good people." It's officially art now.
 LUIS: Marcus! The kids are already lining up for the bike check, and there are twenty-two bikes so far.
 MARCUS: Luis, you don't start until Tuesday. Today is a party, so relax a little.
-LUIS: I can't relax, because I'm too excited. And the kids' brakes are terrible. Look at this one, there are no pads at all.
+LUIS: I can't relax, because I'm too excited. And the kids' brakes are terrible. Look at this one. There are no pads at all.
 MARCUS: Okay, fine. We'll do free safety checks, today only. It's unofficial, before the official start.
 TASHA: Hey, presidents! Where do you want the drinks table and the cooler?
 MR. HAYES: Put them by the sprinkler, so the kids stay wet and the soda stays cold.
-TASHA: Look at you. You've been president for two days, and you're already making good decisions.
+TASHA: Look at you. You've been president for a week, and you're already making good decisions.
 MR. HAYES: I drove the B61 for twenty-six years. When you do that, you learn where people want to stand.
 TASHA: Are you nervous? It's your first party as president, and the whole block is watching.
 MR. HAYES: Very. On the bus, I always had a route to follow. Today, there's no route, just people.
@@ -94,7 +94,7 @@ SAM: Congratulations! That's huge! Did you see the chalkboard? It says, "Ask for
 GINA: I saw it. I almost erased it, but then I took a picture instead. Actually, I took forty pictures.
 JESSE: Gina, can I ask you a business question? I'm asking you as my old boss's daughter, and as my friend's... boss?
 GINA: You're not my employee, Jesse. You work for Open Block, with me, and I'm only there three days a week now.
-JESSE: Right, okay. Then I'm asking as a friend. Tess and I applied for 3B in the lottery. If we win, and that's a big if, can we have our first dinner at The Hook, as neighbors?
+JESSE: Right, okay. Then I'm asking as a friend. Tess and I entered the lottery for 3B. If we win, and that's a big if, can we have our first dinner at The Hook, as neighbors?
 GINA: Jesse, if you win, your first dinner is free. If you lose, your first dinner is also free, because you'll be sad.
 TESS: That's a good business model. Win or lose, you get a free dinner.
 GINA: It's a terrible business model. But it's a good neighbor model.
@@ -125,7 +125,7 @@ MRS. ESPOSITO: I said that at the election, and you remembered.
 EDDIE: I remember everything you say, Dolores. It's a matter of survival.
 MARISOL: Can I say something before everybody goes home?
 EDDIE: Go ahead and make a toast. We'll do it with root beer.
-MARISOL: One year ago, on this same weekend, Tommy threw a party for twenty years of the bar, and two hundred people came. And the next morning, there was a note under his door.
+MARISOL: One year ago, on this same weekend, Tommy threw a party for the bar's twentieth anniversary, and two hundred people came. And the next morning, there was a note under his door.
 MRS. ESPOSITO: It was May thirty-first. The note said, "The building is being sold."
 MARISOL: Tomorrow is May thirty-first again. That means it's been one year. And tonight, the block is full and the building is ours. The bar has a ten-year lease, Walter has a home, and Diego has a school.
 DIEGO: And Mango has a wet permit.
@@ -135,7 +135,7 @@ MRS. ESPOSITO: To the corner, and to the minutes.
 DIEGO: To the corner! And to Mango, who saved the permit!
 EDDIE: To the corner, and to tomorrow at three o'clock.
 MARISOL: Three o'clock? What happens at three?
-EDDIE: It's Memorial Day, so we have the moment of silence in the bar. We've done it every year since two thousand six, for Danny and for everybody we lost. Tomorrow, it's one year since the first time some of you sat with me.
+EDDIE: It's Memorial Day, so we have the moment of silence in the bar. We've done it every year since two thousand six, for Danny and for everybody we lost. Tomorrow, it'll be one year since some of you first sat with me.
 MR. HAYES: Can I come too? I'm new here, so I don't know if it's okay.
 EDDIE: Walter, you drove a bus past that bar for twenty-six years. You're not new. You're late. Three o'clock.
 DIEGO: Can I come too? Last year, I was at a soccer game, so I missed it.
@@ -144,10 +144,10 @@ MRS. ESPOSITO: And tomorrow is also Peggy and Eddie's anniversary, fifty-two yea
 MARISOL: Eddie! Your anniversary is tomorrow? Why didn't you tell us?
 EDDIE: Fifty-two years, on May thirty-first. I'll sit with her too, in the silence. She's always in the silence.
 MRS. ESPOSITO: Then I'll bring a lemon for Peggy. Angela started that tradition, and now it belongs to everybody.
-EDDIE: Goodnight, everybody. The president should go to bed, and I mean both of them.
+EDDIE: Goodnight, everybody. The presidents should go to bed now, and I mean both of them.
 DIEGO: Goodnight, Eddie! I'll do two knocks tomorrow, at eight!
 EDDIE: Diego, the knocks are Dolores's job, because she lives below me.
-DIEGO: But I live above you! Your ceiling is my floor, so Dolores knocks up and I knock down!
+DIEGO: But I live above you! Your ceiling is my floor, so Dolores knocks on her ceiling and I knock on my floor!
 MR. HAYES: A knock sandwich. Okay, that's going in the bylaws too.
 
 ---
@@ -197,7 +197,7 @@ MR. HAYES: A knock sandwich. Okay, that's going in the bylaws too.
 마커스: 좋아, 알았어. 오늘만 무료 안전 점검을 하자. 공식 시작 전에 하는 비공식이야.
 타샤: 저기요, 회장님들! 음료 테이블이랑 아이스박스는 어디에 둘까요?
 헤이스 씨: 스프링클러 옆에 둬요. 그래야 애들은 계속 젖어 있고 탄산음료는 계속 차가우니까.
-타샤: 이것 봐요. 회장 된 지 이틀인데 벌써 좋은 결정을 하시네요.
+타샤: 이것 봐요. 회장 된 지 일주일인데 벌써 좋은 결정을 하시네요.
 헤이스 씨: B61을 26년 동안 몰았어요. 그러다 보면 사람들이 어디 서 있고 싶어 하는지 알게 돼요.
 타샤: 긴장되세요? 회장으로서 첫 파티인데, 블록 전체가 지켜보고 있잖아요.
 헤이스 씨: 아주요. 버스에선 늘 따라갈 노선이 있었어요. 오늘은 노선이 없어요, 사람들뿐이죠.
@@ -218,10 +218,10 @@ MR. HAYES: A knock sandwich. Okay, that's going in the bylaws too.
 코니 고모: 어제 부두에서 젊은 사람 둘을 결혼시켰다며요. 그걸 인터넷으로 했다고요?
 에디: 부두에서 결혼시켰지. 인터넷은 허락만 해 줬고.
 코니 고모: 토미, 바 얘기도 들었다. 이제 지나가 사장이라는 게 사실이야?
-토미: 오늘 아침부터 51퍼센트가 걔 거예요. 난 49퍼센트고, 커피 머신 출입 금지예요.
+토미: 오늘 아침부터 51퍼센트가 걔 거예요. 전 49퍼센트고, 커피 머신 출입 금지예요.
 코니 고모: 금지! 드디어! 2006년부터 산타 로살리아 성당에서 그걸 위해 기도했어.
 프랭키: 진짜예요, 엄마가 그걸 위해 초를 켰어요. 두 번이나요.
-토미: 고모, 내 커피 반대한다고 초를 켰어요? 성당에서요?
+토미: 고모, 제 커피 반대한다고 초를 켰어요? 성당에서요?
 코니 고모: 큰 걸로. 하느님은 이탈리아 엄마 말을 들어 주셔, 결국엔.
 글로리아: 에디 오닐! 내 달걀 받으러 왔어요, 누가 좋은 소식이 있다던데요!
 에디: 글로리아! 왔구나! 여러분, 이분이 푸드 팬트리의 글로리아예요, 18년 동안 이 동네를 먹여 살렸어요!
@@ -232,13 +232,13 @@ MR. HAYES: A knock sandwich. Okay, that's going in the bylaws too.
 디에고: 사실 달걀이 한 판에 4달러면 290판쯤이에요.
 글로리아: 계산까지 했구나. 당연히 계산했겠지. 이리 와서 안아 줘.
 프랭키: 달걀에 좀 보태도 될까요? 일주일 내내 생각해 봤어요.
-글로리아: 무슨 말이야, 자기?
+글로리아: 무슨 말이에요, 젊은이?
 프랭키: 7개월 동안 도박을 한 번도 안 했어요. 그동안 잃었을 돈을 계산해 봤는데, 아마 4천 달러쯤 될 거예요. 그래서 그중 500달러를 팬트리에 낼게요. 내가 잃지 않은 돈이에요.
 코니 고모: 프란체스코, 1998년 이후로 네가 돈으로 한 일 중에 처음으로 똑똑한 일이다.
 프랭키: 고마워요, 엄마. 칭찬 맞죠?
 에디: 우리가 잃지 않은 돈을 위하여. 좋은 건배사네, 누가 루트비어 좀 줘.
 지나: 저 둘 좀 봐, 신혼부부가 길 한복판에서 춤추고 있어. 그것도 겨우 이틀째에.
-테스: 믿어져? 결혼한 지 이틀인데 벌써 파티 두 번에서 춤췄어.
+테스: 믿어져? 결혼한 지 이틀인데 벌써 파티를 두 번이나 하면서 춤을 췄어.
 제시: 근데 샘은 춤 진짜 못 춰요. 봐요, 입으로 세고 있어요. 하나, 둘, 셋. 하나, 둘, 셋.
 테스: 뭐든 세잖아, 그게 샘의 사랑의 언어야.
 프리야: 지나! 제시! 테스! 와서 같이 춰! 밴드가 이게 마지막 느린 곡이래!
@@ -250,13 +250,13 @@ MR. HAYES: A knock sandwich. Okay, that's going in the bylaws too.
 지나: 봤어. 지울 뻔했는데, 대신 사진을 찍었어. 사실 마흔 장 찍었어.
 제시: 지나, 사업 질문 하나 해도 돼요? 내 옛 사장님 딸로서, 그리고 내 친구의… 사장으로서 묻는 거예요.
 지나: 넌 내 직원 아니야, 제시. 넌 나랑 같이 오픈 블록에서 일하고, 난 이제 거기 주 3일만 있어.
-제시: 맞다, 그렇죠. 그럼 친구로서 물을게요. 테스랑 제가 추첨으로 3B를 신청했어요. 만약 당첨되면, 그건 큰 '만약'이지만, 첫 저녁을 이웃으로서 더 훅에서 먹어도 돼요?
+제시: 맞다, 그렇죠. 그럼 친구로서 물을게요. 테스랑 제가 3B 추첨에 신청했어요. 만약 당첨되면, 그건 큰 '만약'이지만, 첫 저녁을 이웃으로서 더 훅에서 먹어도 돼요?
 지나: 제시, 당첨되면 첫 저녁은 공짜야. 떨어져도 첫 저녁은 공짜고, 슬플 테니까.
 테스: 좋은 사업 모델이네요. 붙든 떨어지든 공짜 저녁.
 지나: 끔찍한 사업 모델이지. 그래도 좋은 이웃 모델이야.
 프리야: 자, 마지막 곡이니까 다들 춤춰! 안 그러면 에스포지토 부인한테 규칙 안 지켰다고 이를 거야.
 제시: 근데 춤에 관한 규칙은 없잖아요!
-프리야: 내일까지는 생길 거야, 타이핑된 걸로.
+프리야: 내일이면 생길걸, 타이핑까지 해서.
 샘: 잠깐, 저기 봐. 저거 코왈스키야? 진짜 춤추고 있는 거야?
 테스: 아메드랑 춰요! 둘이 같이 추는데, 아메드가 스텝을 가르쳐 주고 있어요!
 제시: 관리인과 비계 피해자가 같이 춤추고 있어요. 저게 평화의 모습이죠.
@@ -267,7 +267,7 @@ MR. HAYES: A knock sandwich. Okay, that's going in the bylaws too.
 지나: 이제 다 규칙이야, 샘. 그냥 춤춰.
 에스포지토 부인: 월터, 디에고, 아주 좋은 블록 파티였어요. 2019년 이후로 최고였을지도 몰라요.
 헤이스 씨: 고마워요, 돌로레스. 하루 종일 긴장했어요, 버스 운전 첫날처럼요.
-디에고: 전 긴장 안 했어요. 좋아요, 조금 긴장했는데, 허가증이 날아갈 뻔했을 때만요.
+디에고: 전 긴장 안 했어요. 알았어요, 조금 긴장하긴 했는데, 허가증이 날아갈 뻔했을 때만요.
 마리솔: 허가증이 날아갈 뻔했다고? 언제 그랬어?
 디에고: 바람이 가로등에서 확 떼어 갔는데, 망고가 입으로 잡았어요. 지금 좀 젖었지만 그래도 합법이에요.
 에스포지토 부인: 젖은 합법 허가증. 회의록에 적어요, 월터.
@@ -275,9 +275,9 @@ MR. HAYES: A knock sandwich. Okay, that's going in the bylaws too.
 에스포지토 부인: 월터, 글씨 좀 보여 줘요. 흠. 좋네요, 에디보다 나아요.
 에디: 다들 나보다 글씨를 잘 써. 내 건 심전도 같거든.
 에스포지토 부인: 선거 때 내가 한 말인데, 기억하네요.
-에디: 당신이 하는 말은 다 기억해, 돌로레스. 생존의 문제거든.
+에디: 자네가 하는 말은 다 기억해, 돌로레스. 생존의 문제거든.
 마리솔: 다들 집에 가기 전에 하나 말해도 돼요?
-에디: 해, 건배해. 루트비어로 하자.
+에디: 해 봐, 건배하자고. 루트비어로 하자.
 마리솔: 1년 전 바로 이번 주말에 토미가 바 20주년 파티를 열었고, 200명이 왔어요. 그리고 다음 날 아침 토미 문 밑에 쪽지가 있었죠.
 에스포지토 부인: 5월 31일이었어요. 쪽지엔 "건물이 팔리고 있음"이라고 쓰여 있었죠.
 마리솔: 내일이 또 5월 31일이에요. 1년이 된 거죠. 그리고 오늘 밤 블록은 가득 찼고, 건물은 우리 거예요. 바는 10년 계약을 했고, 월터는 집이 생겼고, 디에고는 학교가 생겼어요.
@@ -288,7 +288,7 @@ MR. HAYES: A knock sandwich. Okay, that's going in the bylaws too.
 디에고: 모퉁이를 위하여! 그리고 허가증을 구한 망고를 위하여!
 에디: 모퉁이를 위하여, 그리고 내일 3시를 위하여.
 마리솔: 3시요? 3시에 뭐가 있어요?
-에디: 메모리얼 데이라서 바에서 묵념을 해. 2006년부터 매년 대니와 우리가 잃은 모두를 위해 해 왔지. 내일이면 너희 중 몇 명이 처음 나랑 같이 앉은 지 1년이야.
+에디: 메모리얼 데이라서 바에서 묵념을 해. 2006년부터 매년 대니와 우리가 잃은 모두를 위해 해 왔지. 내일이면 너희 중 몇 명이 처음으로 나랑 같이 앉은 지 1년이 돼.
 헤이스 씨: 나도 가도 될까요? 새로 와서 괜찮은지 모르겠네요.
 에디: 월터, 넌 26년 동안 그 바 앞을 버스로 지나갔어. 새로 온 게 아니야. 늦게 온 거지. 3시야.
 디에고: 저도 가도 돼요? 작년엔 축구 경기에 가서 못 갔어요.
@@ -297,8 +297,8 @@ MR. HAYES: A knock sandwich. Okay, that's going in the bylaws too.
 마리솔: 에디! 결혼기념일이 내일이에요? 왜 말 안 했어요?
 에디: 5월 31일로 52년이야. 침묵 속에서 그 사람이랑도 같이 앉을 거야. 그 사람은 늘 침묵 속에 있어.
 에스포지토 부인: 그럼 페기를 위해 레몬을 가져갈게요. 앤젤라가 시작한 전통인데, 이제 모두의 것이에요.
-에디: 다들 잘 자. 회장님은 자러 가야지, 둘 다 말이야.
+에디: 다들 잘 자. 회장님들은 이제 자러 가야지, 둘 다 말이야.
 디에고: 잘 자요, 에디! 내일 8시에 두 번 노크할게요!
-에디: 디에고, 노크는 돌로레스 일이야, 그 사람이 내 아래층에 사니까.
-디에고: 근데 전 위층에 살잖아요! 에디 천장이 제 바닥이니까, 돌로레스 할머니는 위로 두드리고 저는 아래로 두드릴게요!
+에디: 디에고, 노크는 돌로레스 일이야, 돌로레스가 내 아래층에 사니까.
+디에고: 근데 전 위층에 살잖아요! 에디 천장이 제 바닥이니까, 에스포지토 할머니는 할머니 천장을 두드리고 저는 제 바닥을 두드리면 돼요!
 헤이스 씨: 노크 샌드위치라. 좋아, 그것도 규약에 넣자.
