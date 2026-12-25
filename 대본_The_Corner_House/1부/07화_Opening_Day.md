@@ -39,7 +39,7 @@ TOMMY: It was different. Don't tell Angela I said that. God rest her soul.
 MARCUS: So who's pitching for us today?
 TOMMY: Our best guy, the new one. He just got a big contract.
 JESSE: How much did they pay him?
-TOMMY: A lot. That's more money than this whole block is worth.
+TOMMY: A lot. More money than this whole block is worth.
 MARCUS: For that money, he better throw a hundred miles an hour.
 EDDIE: In my day, pitchers had real jobs in the winter. Some worked at the post office.
 TASHA: Okay, Grandpa, that's enough history. Here we go, they're starting.
@@ -50,7 +50,7 @@ TOMMY: There's the first pitch! Strike one!
 MARCUS: Let's go! Let's go, baby!
 JESSE: Wait, is that good? A strike is good, right?
 TASHA: A strike is good when we're pitching. It's bad when we're batting.
-JESSE: Okay, I've got it. At least, I think so.
+JESSE: Okay, I get it. At least, I think I do.
 TOMMY: Strike two! Look at that fastball go!
 EDDIE: That's ninety-eight miles an hour on a cold day. Not bad at all.
 MARCUS: Strike three! He's out! Yes!
@@ -70,13 +70,13 @@ MARCUS: I have that app too. I put twenty bucks on the Mets this morning.
 TOMMY: Twenty bucks? On the Mets? That's not betting. That's a donation.
 EDDIE: Ha! He's got you there, Marcus.
 JESSE: Everybody has these apps now. The ads are everywhere you look.
-TASHA: There are ads in every single game. "Bet now! Get free money!"
+TASHA: There are ads during every single game. "Bet now! Get free money!"
 EDDIE: Free money? There's no such thing. I've never seen it in my whole life.
 TOMMY: My cousin Frankie lost three thousand dollars last year. All of it on his phone.
 MARCUS: Three thousand? Seriously, Tommy?
 TOMMY: Seriously. He bet on something every night. Basketball, football, and even tennis.
 JESSE: Okay, that's bad. But I only bet small amounts, like five or ten bucks.
-TOMMY: That's exactly what Frankie said, in the beginning.
+TOMMY: That's exactly what Frankie said at first.
 TASHA: Okay, okay, no sad stories on Opening Day, please.
 EDDIE: She's right. Look, it's the bottom of the first. Now it's our turn.
 MARCUS: Come on! Hit the ball!
@@ -131,8 +131,8 @@ TOMMY: I can't watch this. Tasha, just tell me what happens.
 TASHA: Okay, here's the pitch... It's a swing... Oh no.
 TOMMY: What? What happened? Tell me, Tasha!
 TASHA: It's a double, deep into the corner. Everybody's running home.
-MARCUS: Three runs score. Now it's three to four. We lost.
-JESSE: We lost? Just like that, in one minute?
+MARCUS: Three runs score. Now it's four to three. And look, our guys go down one, two, three.
+JESSE: We lost? Just like that, in one inning?
 TOMMY: Just like that. And it's the first game of the year.
 EDDIE: Welcome to being a Mets fan, kid. Now you're one of us.
 JESSE: And I lost my twenty dollars on the app, too.
@@ -155,6 +155,7 @@ EDDIE: Oh, I'll ask you, if I'm still here. And if you're still open.
 - **steal second** — 2루 도루를 하다. **Safe!** 세이프.
 - **Good eye!** — "선구안 좋다!" 나쁜 공에 방망이를 안 휘둘렀을 때 외치는 말.
 - **ground ball / error / double / bases loaded** — 땅볼 / 실책 / 2루타 / 만루.
+- **go down one, two, three** — 세 타자가 연달아 아웃되다(삼자 범퇴). 점수는 이기는 쪽을 먼저 말해 *four to three*라고 한다.
 - **seventh-inning stretch** — 7회 초가 끝나고 관중이 일어나 기지개를 켜고 "Take Me Out to the Ball Game"을 부르는 전통. 노래는 1908년 곡.
 - **We're up three to one.** — "3대 1로 이기고 있어." 지고 있으면 *We're down*.
 - **감탄 표현** — *Let's go! / Here we go! / Did you see that? / Holy mackerel!*(에디 세대의 "세상에!") / *Why does this always happen to us?*
@@ -179,7 +180,7 @@ EDDIE: Oh, I'll ask you, if I'm still here. And if you're still open.
 
 토미: 자, 여러분! 첫 투구까지 15분 남았어!
 타샤: 바가 완전 꽉 찼어, 토미. 그것도 목요일 오후에!
-토미: 개막전이잖아, 타샤. 명절이라고. 공식적으론 아니지만 그래야 돼.
+토미: 개막전이잖아, 타샤. 명절이라고. 공식 명절은 아니지만 그래야 마땅해.
 에디: 우리 땐 애들이 개막전 보려고 학교를 빼먹었지. 부모들이 가짜 결석계를 써 줬어.
 타샤: 그리고 요즘은 대신 어른들이 회사를 빼먹죠.
 마커스: 저 오늘 가게 일찍 닫았어요. 손님들한텐 비밀로 해 줘요.
@@ -206,11 +207,11 @@ EDDIE: Oh, I'll ask you, if I'm still here. And if you're still open.
 마커스: 가자! 가자, 가자고!
 제시: 잠깐, 그거 좋은 거예요? 스트라이크는 좋은 거죠?
 타샤: 우리가 던질 땐 스트라이크가 좋은 거야. 우리가 칠 땐 나쁜 거고.
-제시: 네, 알겠어요. 적어도 그런 것 같아요.
+제시: 네, 알겠어요. 적어도 알 것 같아요.
 토미: 스트라이크 투! 저 직구 날아가는 것 좀 봐!
 에디: 추운 날에 시속 98마일이야. 나쁘지 않네.
 마커스: 스트라이크 쓰리! 아웃! 좋았어!
-토미: 봤어? 공 세 개만에! 세 개!
+토미: 봤어? 공 세 개 만에! 세 개!
 제시: 와, 진짜 빠르다.
 타샤: 익숙해지지 마, 얘야. 이 팀은 절대 오래 안 가.
 토미: 자, 다음 타자. 제발, 제발…
@@ -226,7 +227,7 @@ EDDIE: Oh, I'll ask you, if I'm still here. And if you're still open.
 토미: 20달러? 메츠한테? 그건 베팅이 아니라 기부야.
 에디: 하! 한 방 먹었네, 마커스.
 제시: 요즘 다들 이런 앱 있어요. 광고가 어딜 봐도 있어요.
-타샤: 모든 경기마다 광고가 나와. "지금 베팅하세요! 공짜 돈 받으세요!"
+타샤: 경기마다 빠짐없이 광고가 나와. "지금 베팅하세요! 공짜 돈 받으세요!"
 에디: 공짜 돈? 그런 건 없어. 평생 한 번도 본 적 없어.
 토미: 내 사촌 프랭키가 작년에 3천 달러를 날렸어. 전부 폰으로.
 마커스: 3천 달러요? 진짜요, 토미?
@@ -241,7 +242,7 @@ EDDIE: Oh, I'll ask you, if I'm still here. And if you're still open.
 타샤: 나쁜 공에 방망이를 안 휘둘렀다는 거야. 똑똑한 야구지.
 토미: 볼 투… 볼 쓰리… 볼 포! 볼넷이다!
 마커스: 1루에 주자 나갔다! 자, 간다!
-에디: 이제 2루 훔쳐. 어서, 훔쳐!
+에디: 이제 2루로 도루해. 어서, 뛰어!
 토미: 뛴다! 뛰어간다!
 마커스: 세이프! 세이프야! 슬라이딩 정말 멋지다!
 타샤: 우후! 내가 제일 좋아하는 선수야. 진짜 미친 듯이 빨라.
@@ -260,7 +261,7 @@ EDDIE: Oh, I'll ask you, if I'm still here. And if you're still open.
 타샤: 다들 더 크게! 어서!
 제시: 죄송한데 저 가사 몰라요.
 토미: 가사는 다 알지! "땅콩이랑 크래커 잭 사 줘…"
-제시: 알았어요, 알았어요, 그 부분은 적어도 알아요.
+제시: 알았어요, 알았어요, 적어도 그 부분은 알아요.
 마커스: 8회인데, 아직 3대 1이야. 아웃 여섯 개만 더.
 토미: 아웃 여섯 개? 아무것도 아니지. 저 투수한텐 쉬워.
 에디: 이 팀은 쉬운 게 하나도 없어. 내 말 믿어, 토미. 하나도.
@@ -270,7 +271,7 @@ EDDIE: Oh, I'll ask you, if I'm still here. And if you're still open.
 제시: 투 아웃! 딱 하나 더! 하나만 더!
 토미: 제발, 제발, 제발…
 마커스: 아 안 돼, 볼넷이야. 1루에 주자.
-에디: 온다 와. 내가 그랬지. 야구의 신들이 들었다니까.
+에디: 올 게 왔네. 내가 그랬지. 야구의 신들이 들었다니까.
 타샤: 또 안타! 이제 1, 2루에 주자가 있어!
 토미: 왜? 왜 맨날 우리한테만 이런 일이 생겨?
 제시: 그래도 아직 3대 1이죠? 아직 이기고 있는 거죠?
@@ -284,16 +285,16 @@ EDDIE: Oh, I'll ask you, if I'm still here. And if you're still open.
 타샤: 알았어. 공 던진다… 휘둘렀다… 아 안 돼.
 토미: 뭐? 어떻게 됐어? 말해 줘, 타샤!
 타샤: 2루타야, 구석 깊숙이. 주자들이 다 홈으로 달려.
-마커스: 세 점 들어왔어. 이제 3대 4야. 졌다.
-제시: 졌어요? 그렇게 1분 만에요?
+마커스: 세 점 들어왔어. 이제 4대 3이야. 봐, 우리 타자들은 삼자 범퇴야.
+제시: 졌어요? 그렇게 한 이닝 만에요?
 토미: 그렇게. 그것도 시즌 첫 경기에서.
 에디: 메츠 팬이 된 걸 환영한다, 꼬마. 이제 너도 우리 편이야.
 제시: 그리고 앱에서 20달러도 날렸어요.
 마커스: 나도. 내 20달러가 한 이닝 만에 사라졌어.
 토미: 봐? 내가 전에 말했지. 기부였다니까.
 타샤: 힘내, 토미. 한 경기일 뿐이야.
-토미: 한 경기, 네 말이 맞아. 아직 161경기나 남았어.
-에디: 그게 야구의 아름다운 점이야. 내일은 늘 또 경기가 있거든.
+토미: 그래, 한 경기일 뿐이지. 아직 161경기나 남았어.
+에디: 그게 야구의 아름다운 점이야. 늘 내일 또 경기가 있거든.
 마커스: 그래서, 토미, 아직도 올해가 우리 해라고요?
 토미: 당연히 우리 해지. 10월에 다시 물어봐.
 에디: 아, 물어볼게, 내가 아직 살아 있으면. 그리고 네가 아직 영업 중이면.
