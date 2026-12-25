@@ -17,7 +17,7 @@
 
 [Scene: Friday, 11:30 a.m. The front hall. Mrs. Esposito and Eddie each hold a thick envelope.]
 
-MRS. ESPOSITO: Eddie. Eddie, don't open it yet. Wait for Marisol, because she understands these letters better than we do.
+MRS. ESPOSITO: Eddie. Eddie, don't open it yet. Wait for Marisol. She understands these letters better than we do.
 EDDIE: Another white envelope. I'm starting to hate the mailman, and he's a very nice young man.
 MRS. ESPOSITO: It's not the mailman's fault. It's a certified letter, so I had to sign for it at the door.
 EDDIE: Me too. I signed my name with a shaking hand, and it didn't even look like my name.
@@ -30,13 +30,13 @@ EDDIE: Read it, Marisol. My eyes don't want to, and my hands won't stop shaking.
 MARISOL: "Dear Resident. Please be advised that the property at the corner of Van Brunt and Pioneer has been sold."
 MRS. ESPOSITO: Sold. It's real. It's really real. We knew it was coming, but it still feels like a punch.
 MARISOL: "The new owner is Harborline Red Hook LLC, an affiliate of Harborline Capital. The sale closed on August twenty-fourth."
-EDDIE: August twenty-fourth was Monday. They sold our home on Monday, and nobody told us until today.
+EDDIE: August twenty-fourth was a Monday. They sold our home on Monday, and nobody told us until today.
 MARISOL: "Effective September first, all rent payments must be made to the new managing agent. Please see the enclosed instructions."
 MRS. ESPOSITO: The managing agent? Who's that? Is it a person or a company?
 MARISOL: It's a company called "Bridgewater Property Management." They have an address in Manhattan, a website, and an app.
 EDDIE: An app! You mean I have to pay my rent with an app now?
-MARISOL: No, you can still pay by check, because it says so right here. "Checks may be mailed to the following address."
-EDDIE: Thank God. I like checks, because checks are real and you can hold them.
+MARISOL: No, you can still pay by check. It says so right here. "Checks may be mailed to the following address."
+EDDIE: Thank God. I like checks. A check is something real that you can hold in your hand.
 MRS. ESPOSITO: What else does it say? Keep going, Marisol.
 MARISOL: "All existing leases will remain in full force and effect."
 EDDIE: What does that mean? Tell me in English, please.
@@ -58,25 +58,25 @@ MARISOL: I think so. Before, he was just a suit with a camera, but now he has a 
 TOMMY: Two letters. I got two letters, one for the apartment and one for the bar.
 TASHA: Read the bar one first. Come on, Tommy. I can't stand it.
 TOMMY: "Dear Commercial Tenant. As the new owner, we have reviewed your lease. Your lease expires May thirty-first, twenty twenty-seven."
-JESSE: Well, that's what you already thought. It's May of next year.
+JESSE: Well, you already knew that part. It's May of next year.
 TOMMY: "We will contact you in due course regarding renewal terms, which will reflect current market conditions."
 TASHA: "Current market conditions." What does that mean for the bar?
 MARISOL: It means the rent will go up to whatever the market says, and that's probably a lot.
 TOMMY: And "in due course"? What's "in due course" supposed to mean?
 JESSE: It just means "later," whenever they want. It's corporate language, so it sounds polite but says nothing.
 TOMMY: So they'll call me later, when they feel like it. And then they'll double my rent.
-MARISOL: We don't know that yet. But it's possible, because commercial rents on the water have gone up a lot.
+MARISOL: We don't know that yet. But it's possible, because commercial rents near the water have gone way up.
 TASHA: So how much is a space like this, right on the water, in twenty twenty-six?
 JESSE: I can check on my phone. Give me a second... There's a restaurant space two blocks away, about the same size. It's fourteen thousand a month.
 TOMMY: Fourteen thousand! I pay sixty-five hundred!
 TASHA: That's more than double what you pay now!
 TOMMY: I can't pay fourteen thousand. Nobody can pay fourteen thousand a month selling wings and eight-dollar beer.
-MARISOL: Tommy, breathe. It's just a listing, so it's not an offer. Not yet.
+MARISOL: Tommy, breathe. It's just a listing, not an offer. Not yet.
 TOMMY: "Not yet." Everybody says "not yet." Everything is "not yet." Until it's "too late."
 TASHA: Tommy...
 TOMMY: I'm sorry. I'm sorry. I'm just... It's been twenty years. I told everybody I'd stay twenty more years, right here on this corner.
 JESSE: Wait, there's more in the letter. Look, there's a second page.
-TOMMY: What does it say? You read it, because I can't.
+TOMMY: What does it say? You read it. I can't.
 JESSE: "Please note that we will be conducting inspections of all units, including the commercial space, in September. Access will be required."
 MARISOL: Inspections. That means they want to come inside, into every single apartment.
 TASHA: Can they really do that? Can they just come inside our homes?
@@ -92,12 +92,12 @@ MARISOL: It's good because now they know we're not sleeping. We have an associat
 TOMMY: And they have money. They have a lot of money.
 MARISOL: They have money, but we have each other. And we have the law, or at least some of it.
 JESSE: "Some of it." That's not very encouraging, Marisol.
-MARISOL: It's honest, though. I don't want to lie to you, because this is going to be hard.
+MARISOL: It's honest, though. I don't want to lie to you. This is going to be hard.
 TASHA: How hard are we talking?
 MARISOL: A year, maybe two. There'll be meetings, letters, and lawyers, and maybe court. Maybe noise and dust, too.
 TOMMY: I'm fifty-eight years old. I don't have two years of fighting in me.
-TASHA: You have twenty years of fighting in you. You've been a Mets fan for forty years, so you know how to suffer.
-TOMMY: And I lost. Every single year, I lost.
+TASHA: You have twenty years of fighting in you. You've been a Mets fan your whole life, so you know how to suffer.
+TOMMY: And I lost. Every year but one, I lost.
 JESSE: You didn't lose, though. You're still a fan, and that's not losing.
 TOMMY: When did you get so wise, couch fella?
 JESSE: I live in Gowanus now, with a lizard and two roommates. It changes a person.
@@ -109,7 +109,7 @@ TASHA: The same day! That's... I honestly don't know if that's funny or sad.
 TOMMY: It's both. That's this building for you. It's funny and sad, every single day.
 JESSE: Can I say something? Even if it sounds a little corny?
 TASHA: Go ahead, honey. We could use something corny right now.
-JESSE: This spring, I didn't have a home, just a couch. This building gave me a home, and it still feels like home, even after I left.
+JESSE: This spring, I didn't have a home, just a couch. This building gave me a home, and it still feels like home, even though I moved out.
 TOMMY: Jesse...
 JESSE: So if you need help, I'm here, on weekends and on weeknights. I can do spreadsheets, lemonade, anything you need.
 TASHA: That's not corny, honey. That's beautiful.
@@ -120,7 +120,7 @@ GINA: Dad? Tasha called me and told me everything. Are you okay?
 TOMMY: Gina. You didn't have to come all the way over here. It's late. Where's Luca?
 GINA: He's sleeping, and my neighbor is watching him. I'm here now, so talk to me.
 TOMMY: They sold it. They sold the building to the suit, that Grant Whitlock guy.
-GINA: I know, because Tasha told me. And what about your lease? What about the bar?
+GINA: I know. Tasha told me. And what about your lease? What about the bar?
 TOMMY: It's good until May. After that, it's "current market conditions," which might mean fourteen thousand.
 GINA: Fourteen... Dad. That's impossible.
 TOMMY: That's exactly what I said.
@@ -128,7 +128,7 @@ GINA: Okay. Okay. We'll figure it out. You always say that, don't you? "We'll fi
 TOMMY: No, Marcus says that. I say, "What're ya gonna do?"
 GINA: Then what are we gonna do, Dad?
 TOMMY: I don't know, sweetheart. For the first time in twenty years, I really don't know.
-GINA: Then we find out, together. I'm good at plans, and you know that. I'm the spreadsheet person.
+GINA: Then we find out, together. I'm good at plans, you know that. I'm the spreadsheet person.
 TOMMY: You're good at everything, except resting.
 GINA: I'm learning, though. Look, my phone is in my bag, and it's off. I turned it off for you.
 TOMMY: Off. For me. Wow, this really is a strange day.
@@ -198,7 +198,7 @@ TERESA: And there's something else, something about the sale. My brother didn't 
 마리솔: "브리지워터 부동산 관리"라는 회사예요. 맨해튼 주소에, 웹사이트에, 앱도 있어요.
 에디: 앱! 이제 월세를 앱으로 내야 한다는 거야?
 마리솔: 아니요, 수표로도 낼 수 있어요. 여기 바로 써 있거든요. "수표는 다음 주소로 우송하실 수 있습니다."
-에디: 다행이다. 난 수표가 좋아. 수표는 진짜고, 손에 쥘 수 있잖아.
+에디: 다행이다. 난 수표가 좋아. 수표는 손에 쥘 수 있는 진짜 물건이잖아.
 에스포지토 부인: 또 뭐라고 돼 있어요? 계속 읽어요, 마리솔.
 마리솔: "기존 임대 계약은 모두 그대로 유효합니다."
 에디: 그게 무슨 뜻이야? 쉬운 말로 해 줘.
@@ -217,23 +217,23 @@ TERESA: And there's something else, something about the sale. My brother didn't 
 토미: 편지 두 통. 두 통 받았어. 하나는 집, 하나는 바.
 타샤: 바 거 먼저 읽어 봐. 빨리, 토미. 애가 타서 못 참겠어.
 토미: "상가 임차인께. 새 소유주로서 귀하의 임대 계약을 검토했습니다. 귀하의 계약은 2027년 5월 31일에 만료됩니다."
-제시: 뭐, 이미 생각했던 대로네요. 내년 5월이요.
+제시: 뭐, 그건 이미 알던 거잖아요. 내년 5월이요.
 토미: "갱신 조건에 대해서는 적절한 때에 연락드리겠으며, 이는 현재 시장 상황을 반영할 것입니다."
 타샤: "현재 시장 상황." 그게 바한테는 무슨 뜻이야?
 마리솔: 월세가 시장이 말하는 만큼 오른다는 거예요. 아마 많이요.
 토미: 그리고 "적절한 때에"? "적절한 때"는 대체 무슨 뜻이야?
 제시: 그냥 "나중에", 저쪽이 원할 때라는 뜻이에요. 회사 말투라서 공손하게 들리지만 아무 말도 안 하는 거예요.
 토미: 그러니까 내킬 때 나중에 전화하겠다는 거네. 그리고 월세를 두 배로 올리겠지.
-마리솔: 아직은 몰라요. 그래도 가능성은 있어요. 물가 쪽 상가 월세가 많이 올랐거든요.
+마리솔: 아직은 몰라요. 그래도 가능성은 있어요. 물가 근처 상가 월세가 엄청 올랐거든요.
 타샤: 그럼 2026년에 물가 바로 앞에 있는 이런 가게는 얼마야?
 제시: 휴대폰으로 찾아볼게요. 잠깐만요… 두 블록 떨어진 식당 자리가 있는데, 크기도 비슷해요. 한 달에 1만 4천 달러래요.
 토미: 1만 4천! 난 6,500 내는데!
-타샤: 지금 내는 거의 두 배도 넘잖아!
+타샤: 지금 내는 것의 두 배도 넘잖아!
 토미: 1만 4천은 못 내. 윙이랑 8달러 맥주 팔아서 한 달에 1만 4천 낼 수 있는 사람은 없어.
-마리솔: 토미, 숨 쉬어요. 그건 그냥 매물 가격이라서 제안이 아니에요. 아직은요.
+마리솔: 토미, 숨 쉬어요. 그건 그냥 매물 가격이지 제안이 아니에요. 아직은요.
 토미: "아직은." 다들 "아직은"이래. 전부 "아직은"이야. "너무 늦었다"가 될 때까지.
 타샤: 토미…
-토미: 미안해. 미안해. 그냥… 20년이야. 바로 이 모퉁이에서 20년 더 있겠다고 다들한테 말했는데.
+토미: 미안해. 미안해. 그냥… 20년이야. 바로 이 모퉁이에서 20년 더 있겠다고 모두한테 말했는데.
 제시: 잠깐, 편지가 더 있어요. 봐요, 두 번째 장이 있어요.
 토미: 뭐라고 돼 있어? 네가 읽어 줘. 난 못 읽겠어.
 제시: "9월에 상가를 포함한 모든 세대를 점검할 예정임을 알려 드립니다. 출입이 필요합니다."
@@ -251,12 +251,12 @@ TERESA: And there's something else, something about the sale. My brother didn't 
 토미: 그리고 저쪽은 돈이 있지. 엄청 많은 돈이.
 마리솔: 저쪽은 돈이 있지만, 우린 서로가 있어요. 그리고 법도요. 적어도 일부는요.
 제시: "일부는." 별로 힘이 나는 말은 아니네요, 마리솔.
-마리솔: 그래도 솔직한 거야. 거짓말하고 싶지 않아. 이건 힘들 테니까.
+마리솔: 그래도 솔직한 거야. 거짓말하고 싶지 않아. 이건 힘들 거야.
 타샤: 얼마나 힘들다는 거야?
 마리솔: 1년, 어쩌면 2년. 회의, 편지, 변호사가 있을 거고, 어쩌면 법정까지. 어쩌면 소음이랑 먼지도요.
 토미: 난 쉰여덟 살이야. 나한텐 2년이나 싸울 힘이 없어.
-타샤: 너한텐 20년 싸울 힘이 있어. 40년 동안 메츠 팬이었으니까 고생하는 법은 알잖아.
-토미: 그리고 졌지. 매년, 한 해도 빠짐없이 졌어.
+타샤: 너한텐 20년 싸울 힘이 있어. 평생 메츠 팬이었으니까 고생하는 법은 알잖아.
+토미: 그리고 졌지. 딱 한 해 빼고 매년 졌어.
 제시: 근데 진 게 아니에요. 아직 팬이잖아요. 그건 지는 게 아니에요.
 토미: 언제 이렇게 현명해졌어, 소파 청년?
 제시: 이제 고와너스에서 도마뱀이랑 룸메이트 둘이랑 살잖아요. 사람이 달라지죠.
@@ -268,7 +268,7 @@ TERESA: And there's something else, something about the sale. My brother didn't 
 토미: 둘 다야. 그게 이 건물이야. 매일매일 웃기고 슬프지.
 제시: 한마디 해도 돼요? 좀 오글거리게 들려도요?
 타샤: 해 봐, 얘. 지금 우리한테 오글거리는 게 좀 필요해.
-제시: 올봄에 전 집이 없었어요. 소파 하나뿐이었죠. 이 건물이 저한테 집을 줬고, 제가 떠난 뒤에도 여전히 집 같아요.
+제시: 올봄에 전 집이 없었어요. 소파 하나뿐이었죠. 이 건물이 저한테 집을 줬고, 이사 나간 뒤에도 여전히 집 같아요.
 토미: 제시…
 제시: 그러니까 도움이 필요하면 저 여기 있어요. 주말에도, 평일 밤에도요. 스프레드시트든, 레모네이드든, 필요한 건 뭐든 할 수 있어요.
 타샤: 그건 오글거리는 게 아니야, 얘. 아름다운 거지.
@@ -284,7 +284,7 @@ TERESA: And there's something else, something about the sale. My brother didn't 
 토미: 아니, 그건 마커스 말이야. 난 "어쩌겠어?"라고 하지.
 지나: 그럼 우리 어쩔 건데요, 아빠?
 토미: 모르겠다, 얘야. 20년 만에 처음으로 정말 모르겠어.
-지나: 그럼 같이 알아내요. 전 계획 잘 세우잖아요, 아빠도 알죠. 스프레드시트 담당이에요.
+지나: 그럼 같이 방법을 찾아요. 전 계획 잘 세우잖아요, 아빠도 알죠. 스프레드시트 담당이에요.
 토미: 넌 뭐든지 잘하지. 쉬는 거 빼고.
 지나: 그래도 배우는 중이에요. 봐요, 휴대폰은 가방에 있고, 꺼져 있어요. 아빠를 위해서 껐어요.
 토미: 꺼져 있다. 나를 위해. 와, 오늘 정말 이상한 날이네.
