@@ -32,12 +32,12 @@ TOMMY: Because a pint of Bud costs eight bucks now.
 TASHA: Eight dollars? Since when? Last week it was seven.
 TOMMY: Since today. My distributor raised his prices again last week.
 TASHA: Again? That's the second time this year.
-TOMMY: It's the third time. Everything costs more now, like the glasses, the limes, and the cheese.
+TOMMY: It's the third time. Everything costs more now — the glasses, the limes, even the cheese.
 TASHA: The limes? Why are the limes more expensive?
 TOMMY: They come from Mexico, so there are tariffs. Don't ask me how it works. I just pay.
 TASHA: People are gonna complain about it, you know.
 TOMMY: People always complain. Then they order another one.
-TASHA: Okay. "Pint of Bud, eight dollars." Do you like it like that?
+TASHA: Okay. "Pint of Bud, eight dollars." Is that how you want it?
 TOMMY: Nice. But can you make the eight a little smaller?
 TASHA: Tommy, a small eight is still an eight.
 TOMMY: I know, but it looks friendlier that way.
@@ -54,7 +54,7 @@ EDDIE: Not bad, sweetheart. My knee hurts, but my heart still works.
 TOMMY: Do you want the usual?
 EDDIE: Just coffee, please. It's a weekday.
 TASHA: Are you sure? Tommy made it himself.
-EDDIE: Oh. In that case, I'll take a lot of milk.
+EDDIE: Oh. In that case, I'll need a lot of milk.
 TOMMY: Wow. Everybody's a critic today.
 EDDIE: Wait, what's this on the board? Eight dollars for a beer?
 TOMMY: Please don't start, Eddie.
@@ -79,7 +79,7 @@ TOMMY: One black coffee. That's two dollars.
 MARCUS: Here you go. Keep the change.
 TOMMY: You gave me exactly two dollars. There's no change.
 MARCUS: Then keep the feeling.
-EDDIE: Is it a busy morning at the shop?
+EDDIE: Busy morning over at the shop, kid?
 MARCUS: It's a crazy morning. Three delivery guys are already waiting outside my door.
 EDDIE: At eleven o'clock? What happened?
 MARCUS: It rained last night, so the roads were wet. Bad brakes, flat tires, everything.
@@ -88,7 +88,7 @@ MARCUS: Ten or twelve hours a day. Their bikes are their jobs.
 TOMMY: Tell 'em to come in for wings later. I'll give 'em a good deal.
 MARCUS: For real? I'll tell them. They love your wings.
 TOMMY: Everybody loves my wings, but nobody loves my coffee.
-MARCUS: Nobody, man. Okay, I gotta go. See you all later.
+MARCUS: Nobody, man. Okay, I gotta go. See you guys later.
 EDDIE: Don't work too hard, kid.
 MARCUS: It's too late for that, Eddie. Much too late.
 
@@ -97,7 +97,7 @@ MARCUS: It's too late for that, Eddie. Much too late.
 JESSE: Hi. Um, are you open right now?
 TASHA: We're open. Come on in and sit anywhere you like.
 JESSE: Thanks. Is it okay if I sit at the bar?
-TOMMY: Sure. Just not on that stool, because that's Eddie's.
+TOMMY: Sure, just not on that stool. That one's Eddie's.
 EDDIE: Hello there, young man. Don't worry, I don't bite.
 JESSE: Oh, hi. Sorry about that. I'm Jesse.
 EDDIE: I'm Eddie. I live upstairs, in Three A.
@@ -108,7 +108,7 @@ TASHA: Honey, I know everything that happens on this block.
 TOMMY: It's true. She's better than the news.
 JESSE: Okay, that's good to know. Can I see a menu, please?
 TOMMY: The menu's on the board, right outside the door.
-JESSE: Oh, I just saw it. A beer is eight dollars here?
+JESSE: Oh, I saw it on my way in. A beer is eight dollars here?
 EDDIE: That's exactly what I said!
 TOMMY: Do you really want a beer at eleven forty in the morning?
 JESSE: No, no, I was just asking. Can I get a breakfast sandwich?
@@ -138,7 +138,7 @@ EDDIE: Try eighty-two. It goes even faster.
 
 MRS. ESPOSITO: Tommy, excuse me. Your sign is on the sidewalk again.
 TOMMY: Good morning to you too, Mrs. Esposito.
-MRS. ESPOSITO: Good morning. It's in the middle of the sidewalk, and people can't walk.
+MRS. ESPOSITO: Good morning. It's in the middle of the sidewalk, and people can't get by.
 TOMMY: It's a small sign. It's only two feet wide.
 MRS. ESPOSITO: Two feet is still two feet. Mrs. Lopez has a stroller, you know.
 TASHA: I'll move it, Mrs. E. It's no problem.
@@ -174,14 +174,14 @@ TOMMY: Every day, kid. Every single day. Welcome to The Hook.
 - **gonna** (are gonna complain), **gotta** (gotta go), **'em** (Tell 'em) 축약을 살려 읽는다.
 - 숫자 읽기: *ten fifty-eight, nine fifty, nineteen seventy-four, two thousand six*. 가격은 dollars를 생략해 "nine fifty"라고도 한다.
 - 뉴욕 모음: **coffee, talk**의 o를 입을 둥글게 오므린 [ɔ:]로 길게.
-- 투덜거리는 말(Eight dollars for a beer?)은 끝을 올려 놀람을, "Don't start, Eddie."는 끝을 내려 단호하게.
+- 투덜거리는 말(Eight dollars for a beer?)은 끝을 올려 놀람을, "Please don't start, Eddie."는 끝을 내려 단호하게.
 
 ---
 
 ## 한글 해석
 
 타샤: 좋은 아침, 토미. 오늘 일찍 나왔네.
-토미: 난 늘 일찍 나와. 네가 제시간에 온 거지. 그게 새로운 부분이고.
+토미: 난 늘 일찍 나와. 네가 제시간에 온 게 새로운 일이지.
 타샤: 하하, 퍽이나 웃기네. 여기 이거 무슨 냄새야?
 토미: 커피야. 방금 우리 마시려고 새로 내렸어.
 타샤: 그건 커피가 아니야, 토미. 범죄지.
@@ -195,7 +195,7 @@ TOMMY: Every day, kid. Every single day. Welcome to The Hook.
 타샤: 8달러? 언제부터? 지난주엔 7달러였잖아.
 토미: 오늘부터. 주류 업체가 지난주에 또 값을 올렸어.
 타샤: 또? 올해만 두 번째잖아.
-토미: 세 번째야. 요즘은 다 올랐어. 잔, 라임, 치즈까지.
+토미: 세 번째야. 요즘은 다 올랐어. 잔, 라임, 치즈까지도.
 타샤: 라임? 라임은 왜 비싸졌어?
 토미: 멕시코에서 오니까 관세가 붙어. 어떻게 돌아가는지는 묻지 마. 난 돈만 내.
 타샤: 사람들이 그거 가지고 투덜댈 거야, 알지?
@@ -214,7 +214,7 @@ TOMMY: Every day, kid. Every single day. Welcome to The Hook.
 토미: 늘 드시던 걸로요?
 에디: 커피만 줘. 평일이잖아.
 타샤: 정말요? 토미가 직접 끓인 건데요.
-에디: 아. 그렇다면 우유를 많이 넣어 줘.
+에디: 아. 그렇다면 우유가 많이 필요하겠네.
 토미: 와. 오늘은 다들 평론가네.
 에디: 잠깐, 칠판에 이게 뭐야? 맥주 한 잔에 8달러?
 토미: 제발 시작하지 마요, 에디.
@@ -227,7 +227,7 @@ TOMMY: Every day, kid. Every single day. Welcome to The Hook.
 에디: 다행이네. 이 동네에서 어떤 건 절대 변하면 안 돼.
 타샤: 매일 아침 그 스툴에 앉아 있는 에디처럼요.
 에디: 바로 그거야. 이건 내 스툴이고, 날 알아봐.
-마커스: 토미, 벌써 열었어요?
+마커스: 어이, 토미. 벌써 열었어요?
 토미: 11시부터 열었지. 들어와, 마커스.
 마커스: 커피 하나 포장해 줄래요? 블랙으로, 설탕 없이요.
 타샤: 와. 오늘 용기가 넘치나 봐?
@@ -236,8 +236,8 @@ TOMMY: Every day, kid. Every single day. Welcome to The Hook.
 마커스: 여기요. 잔돈은 가지세요.
 토미: 딱 2달러 줬잖아. 잔돈이 없는데.
 마커스: 그럼 마음만 받아 둬요.
-에디: 가게 아침부터 바빠?
-마커스: 미친 아침이에요. 배달 기사 셋이 벌써 가게 문 앞에서 기다려요.
+에디: 가게는 아침부터 바쁘냐, 젊은이?
+마커스: 정신없어요. 배달 기사 셋이 벌써 가게 문 앞에서 기다려요.
 에디: 11시에? 무슨 일인데?
 마커스: 어젯밤에 비가 와서 길이 젖었잖아요. 브레이크 고장에 펑크에, 아주 난리예요.
 타샤: 그 사람들 하루 종일 타지?
@@ -245,14 +245,14 @@ TOMMY: Every day, kid. Every single day. Welcome to The Hook.
 토미: 이따 윙 먹으러 오라고 해. 싸게 해 줄게.
 마커스: 진짜요? 말해 줄게요. 다들 토미 윙 좋아해요.
 토미: 다들 내 윙은 좋아하는데, 내 커피는 아무도 안 좋아해.
-마커스: 아무도 안 좋아하죠. 자, 가야겠다. 이따 봐요.
+마커스: 아무도 안 좋아하죠. 자, 가야겠다. 다들 이따 봐요.
 에디: 너무 무리하지 마라, 젊은이.
 마커스: 그러기엔 이미 늦었어요, 에디. 한참 늦었어요.
 제시: 안녕하세요. 저기, 지금 영업하세요?
 타샤: 하죠. 들어와서 아무 데나 편하게 앉아요.
 제시: 감사합니다. 바에 앉아도 괜찮아요?
-토미: 그럼. 저 스툴만 빼고. 저건 에디 자리거든.
-에디: 안녕한가, 젊은이. 걱정 마, 안 물어.
+토미: 그럼, 저 스툴만 빼고. 저건 에디 자리야.
+에디: 안녕, 젊은 친구. 걱정 마, 안 물어.
 제시: 아, 안녕하세요. 죄송해요. 전 제시예요.
 에디: 난 에디야. 위층 3A에 살아.
 제시: 말도 안 돼. 전 3B에 있어요. 음, 엄밀히 말하면 3B 소파에 있어요.
@@ -262,7 +262,7 @@ TOMMY: Every day, kid. Every single day. Welcome to The Hook.
 토미: 진짜야. 뉴스보다 빨라.
 제시: 아, 알아 둘게요. 메뉴 좀 볼 수 있을까요?
 토미: 메뉴는 칠판에 있어. 문 바로 밖에.
-제시: 아, 방금 봤어요. 여기 맥주가 8달러예요?
+제시: 아, 들어오면서 봤어요. 여기 맥주가 8달러예요?
 에디: 내 말이 바로 그거야!
 토미: 아침 11시 40분에 정말 맥주 마시게?
 제시: 아뇨, 아뇨, 그냥 물어본 거예요. 아침 샌드위치 하나 주실 수 있어요?
@@ -286,14 +286,14 @@ TOMMY: Every day, kid. Every single day. Welcome to The Hook.
 토미: 5월이면 20년이야. 2006년에 열었어.
 제시: 20년이요? 정말 오래됐네요.
 토미: 금방이야. 어느 날 바를 열었는데, 다음 날 보니 쉰여덟이야.
-에디: 여든둘을 겪어 봐. 훨씬 더 빨라.
+에디: 여든둘이 돼 봐. 훨씬 더 빨라.
 에스포지토 부인: 토미, 실례지만. 간판이 또 인도에 나와 있어요.
 토미: 부인도 좋은 아침이에요, 에스포지토 부인.
 에스포지토 부인: 좋은 아침이에요. 간판이 인도 한가운데 있어서 사람들이 못 지나가요.
 토미: 작은 간판이에요. 폭이 2피트밖에 안 돼요.
 에스포지토 부인: 2피트도 2피트예요. 로페스 부인은 유모차를 끈다고요.
 타샤: 제가 옮길게요, 부인. 문제없어요.
-에스포지토 부인: 고마워요, 타샤. 착한 아가씨야.
+에스포지토 부인: 고마워요, 타샤. 착한 아가씨네.
 타샤: 저 마흔다섯이에요. 그래도 고마워요.
 에스포지토 부인: 그리고 토미? 맥주 한 잔에 8달러라니요? 부끄러운 줄 알아요.
 토미: 불평 없는 날 하루만 주면 안 돼요? 딱 하루만요?
