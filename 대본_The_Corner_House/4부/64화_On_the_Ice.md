@@ -141,7 +141,7 @@ EDDIE: Tell them I skated it fast. Lie a little, because it's a story, and stori
 DIEGO: But Ms. Park says that stories have to be true.
 EDDIE: Ms. Park is right about school. Stories at a bar are a different thing entirely.
 DIEGO: Eddie, did you ever skate with Peggy again, after that first time?
-EDDIE: Every winter the lake froze, which wasn't often. The last time was nineteen seventy-seven, when Michael was five. He rode on my shoulders while Peggy skated backward around us.
+EDDIE: Every winter the lake froze, which wasn't often. The last time was nineteen seventy-seven, when Michael was just a baby. I held him in my arms while Peggy skated backward around us.
 DIEGO: Backward! Even then!
 EDDIE: Still backward, always. She said skating forward was boring.
 DIEGO: Then when I come back, I'll learn to skate backward, for Peggy.
@@ -297,7 +297,7 @@ EDDIE: That's a deal. Now help me up, kid. My knee says we're done, and my legs 
 디에고: 근데 박 선생님은 이야기는 사실이어야 한대요.
 에디: 학교에선 박 선생님 말이 맞지. 바에서 하는 이야기는 완전히 다른 거야.
 디에고: 에디, 그 처음 이후에 페기 할머니랑 또 스케이트 탄 적 있어요?
-에디: 호수가 얼 때마다. 자주는 아니었지만. 마지막은 1977년, 마이클이 다섯 살 때였어. 마이클은 내 어깨에 올라탔고, 페기는 우리 주위를 뒤로 돌았지.
+에디: 호수가 얼 때마다. 자주는 아니었지만. 마지막은 1977년, 마이클이 아직 아기였을 때였어. 내가 마이클을 안고 있었고, 페기는 우리 주위를 뒤로 돌았지.
 디에고: 뒤로요! 그때까지도요!
 에디: 여전히 뒤로, 언제나. 앞으로 타는 건 지루하대.
 디에고: 그럼 나중에 다시 오면 뒤로 타는 법 배울게요. 페기 할머니를 위해서요.

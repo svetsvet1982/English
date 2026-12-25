@@ -38,9 +38,9 @@ EDDIE: You know, I stood on this same pier fifty years ago, on this very same da
 DIEGO: Fifty years ago? You mean in nineteen... seventy-six?
 EDDIE: Nineteen seventy-six, the Bicentennial, which means two hundred years. They had tall ships then too, and they called it Operation Sail.
 MARISOL: You saw all this before? The same thing, right here?
-EDDIE: Almost the same. I was thirty-three, Peggy was standing next to me, and Michael was on my shoulders. He was four.
-DIEGO: Your son was only four? But now he's old!
-EDDIE: Now he's fifty-four, and he has a daughter in college. That's how fast it goes.
+EDDIE: Almost the same. I was thirty-three, Peggy was standing next to me, and Michael was in my arms. He was just a baby, a few months old.
+DIEGO: Your son was a baby? But now he's old!
+EDDIE: Now he's fifty, and he has a daughter in college. That's how fast it goes.
 MARISOL: What was it like back then? In seventy-six, I mean.
 EDDIE: It was crowded and hot, just like today. But the pier was different. It was a working pier, with ships, cargo, and longshoremen everywhere.
 DIEGO: You worked here? On this pier?
@@ -195,9 +195,9 @@ TOMMY: Okay, everybody. Happy two hundred fiftieth. Happy birthday, America.
 디에고: 50년 전이요? 그러니까 19… 76년에요?
 에디: 1976년, 바이센테니얼, 그러니까 200주년이었지. 그때도 대형 범선들이 왔는데, 오퍼레이션 세일이라고 불렀어.
 마리솔: 이걸 전에 보셨다고요? 똑같은 걸, 바로 여기서?
-에디: 거의 똑같았지. 난 서른셋이었고, 페기가 옆에 서 있었고, 마이클은 내 어깨 위에 있었어. 네 살이었지.
-디에고: 아들이 겨우 네 살이었어요? 근데 지금은 늙었잖아요!
-에디: 지금은 쉰넷이고, 대학 다니는 딸도 있지. 세월이 그렇게 빨라.
+에디: 거의 똑같았지. 난 서른셋이었고, 페기가 옆에 서 있었고, 마이클은 내 품에 안겨 있었어. 태어난 지 몇 달 안 된 아기였지.
+디에고: 아드님이 아기였어요? 근데 지금은 늙었잖아요!
+에디: 지금은 쉰이고, 대학 다니는 딸도 있지. 세월이 그렇게 빨라.
 마리솔: 그때는 어땠어요? 76년에 말이에요.
 에디: 오늘처럼 붐비고 더웠어. 근데 부두가 달랐지. 일하는 부두였거든. 배며 화물이며 항만 노동자들이 사방에 있었어.
 디에고: 여기서 일하셨어요? 이 부두에서요?
