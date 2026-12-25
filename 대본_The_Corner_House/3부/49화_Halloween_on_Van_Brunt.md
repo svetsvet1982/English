@@ -18,7 +18,7 @@
 [Scene: Saturday, 4:30 p.m. Apartment 4A. Diego in a cardboard robot costume. One arm is hanging off.]
 
 DIEGO: Mom, can you help me? The arm fell off again, and Malik is coming in half an hour!
-MARISOL: Again? Okay, hold still. Don't panic, because I have more tape in the kitchen drawer.
+MARISOL: Again? Okay, hold still. Don't panic. I have more tape in the kitchen drawer.
 DIEGO: It's not just tape, Mom. It's silver duct tape, and robots always use duct tape.
 MARISOL: Real robots use screws, sweetheart. Only Halloween robots use duct tape, and that's fine.
 DIEGO: Do I look like a real robot? Be honest with me, please.
@@ -44,7 +44,7 @@ MALIK: Diego! Your costume is awesome! You're a robot, and your lights are blink
 DIEGO: Thanks! And you're a zombie! But where's all your blood?
 MALIK: It's ketchup. Mom said no real fake blood, because it stains everything.
 KEISHA: Ketchup stains too, of course. I honestly don't know why I said yes to it.
-MARISOL: Okay, team, this is the first door, and there's a jack-o'-lantern, so she's ready for us. Who knocks?
+MARISOL: Okay, team, this is our first door. There's a jack-o'-lantern, so she's ready for us. Who knocks?
 DIEGO: Me! Ready, Malik? We have to say it together, or it doesn't count!
 MALIK: Trick or treat! Smell my feet! Give me something good to eat!
 MRS. ESPOSITO: Well, well. A robot and a zombie, right here at my door. How frightening.
@@ -54,7 +54,7 @@ DIEGO: Everybody says that! Even my own mom said it!
 MRS. ESPOSITO: Here you go. One for each of you, and they're full-size.
 MALIK: Full-size? A whole chocolate bar, not one of the tiny ones? Wow, nobody else does that!
 KEISHA: Dolores, that's so generous of you. Candy is so expensive this year, and chocolate is the worst.
-MRS. ESPOSITO: I know. It's the cocoa prices. I read about it in the paper, and chocolate went up a lot.
+MRS. ESPOSITO: I know. It's the cocoa prices. I read about it in the paper. Chocolate went way up.
 MARISOL: And you still bought full-size bars for everybody?
 MRS. ESPOSITO: I only get twelve kids from this building and the next one, so I can afford twelve. And the kids always remember the full-size house.
 DIEGO: You're the best house on Van Brunt! Everybody at school says so!
@@ -64,21 +64,21 @@ DIEGO: Thank you very much! Is Biscuit dressed up for Halloween too?
 MRS. ESPOSITO: Biscuit is dressed as a cat. Very convincing. He's been practicing his whole life.
 MARISOL: Okay, on to the next door. Eddie's light is on upstairs, so let's go up and see.
 KEISHA: Eddie does Halloween? I didn't think he even opened his door for it.
-MARISOL: Every year, without fail, so you'll see.
+MARISOL: Every year, without fail. You'll see.
 
 [Scene: 5:25 p.m. The third floor. The door of 3A opens slowly. A figure under a white bedsheet.]
 
 DIEGO: Trick or treat! Smell my feet!
 EDDIE: Ooooooooh! Who's there? Who dares to knock on the door of the ghost of the third floor?
 MALIK: Whoa, it's you, Eddie! You have a sheet on your head, and it has holes for your eyes!
-EDDIE: I'm not Eddie! I'm the ghost of a longshoreman, and I lost my ship in nineteen sixty-five!
+EDDIE: I'm not Eddie! I'm the ghost of a longshoreman who lost his ship in nineteen sixty-five!
 DIEGO: Ha, it's definitely Eddie! I can see his slippers under the sheet!
 EDDIE: Even ghosts need slippers. The floors in this building are cold, especially at night.
 KEISHA: Eddie, that's adorable. Really, I love it.
 EDDIE: Adorable? I'm not adorable, I'm terrifying. Boo!
 MALIK: Ahh! Okay, okay, that was a little scary. I wasn't ready for that.
-EDDIE: Ha, here's some candy for brave children. They're little ones, I'm afraid, because a ghost lives on a pension.
-DIEGO: Thanks, ghost, and little ones are still good!
+EDDIE: Ha, here's some candy for brave children. They're little ones, I'm afraid. A ghost lives on a pension.
+DIEGO: Thanks, ghost! Little ones are still good!
 EDDIE: And there's a story, too. Do you want a scary story? A true one, from this very corner?
 MALIK: Yes! Please, a really scary one!
 KEISHA: Not too scary, Eddie, please. If it's too scary, Malik won't sleep tonight, and then I won't get any sleep either.
@@ -92,10 +92,10 @@ DIEGO: Ha, that's not scary at all! That's just really funny!
 [Scene: 6:30 p.m. The Hook. Orange lights. A big candy bowl on the bar. Jesse wears a silver box on his head.]
 
 TOMMY: Come in, come in! The candy's at the bar, but it's for kids only, so hands off, grown-ups.
-TASHA: And there's tequila for the parents, but I'm joking. Mostly.
+TASHA: And there's tequila for the parents. I'm kidding. Mostly.
 JESSE: Beep boop. I am a robot. I have replaced your bartender, and I do not need tips.
 TASHA: Jesse, why are you dressed as a robot? You hate robots right now.
-JESSE: Yesterday was my last day at my job, because they replaced me with AI. So tonight I'm dressing as my replacement.
+JESSE: Yesterday was my last day at work. They replaced me with AI. So tonight I'm dressing as my replacement.
 TOMMY: Dark. Very dark. I like it, though.
 JESSE: Beep boop. I can write ten thousand posts per second. Sadly, none of them are funny.
 DIEGO: Jesse, we're both robots, so we're robot twins!
@@ -104,19 +104,19 @@ DIEGO: Marcus helped me with them! He did the switch and everything!
 JESSE: Marcus helps everybody in this neighborhood. Beep boop.
 TOMMY: Okay, kids, here's the candy bowl. It's two each, and I'm counting every single piece.
 MALIK: Only two? Mrs. Esposito gave us a whole chocolate bar, and it was a full-size one!
-TOMMY: Mrs. Esposito is rich in chocolate. I'm a poor bar with a wet basement. Two.
+TOMMY: Mrs. Esposito is rich in chocolate. I'm a poor bar owner with a wet basement. Two.
 TASHA: Do you know what candy costs this year? Tommy almost cried in the middle of the store.
-TOMMY: I didn't almost cry, I really cried. It was twenty-two dollars for one bag, just one bag!
+TOMMY: I didn't almost cry. I actually cried. It was twenty-two dollars for one bag, just one bag!
 
 [The door opens. Gina, holding Luca in a green dinosaur costume.]
 
 GINA: Hi, Dad.
 TOMMY: ...Gina. Hi. You came.
-GINA: Luca wanted to see his Nonno in his costume, and he wouldn't stop asking all afternoon.
+GINA: Luca wanted to show his Nonno his costume, and he wouldn't stop asking all afternoon.
 LUCA: Nonno, I'm a dinosaur! Roar!
 TOMMY: Oh no, a dinosaur in my bar! Somebody help me, please!
 LUCA: Roar! I'm going to eat you all up!
-TOMMY: Please don't eat me, because I'm old and chewy. Eat candy instead. Here, take three, because dinosaurs get three.
+TOMMY: Please don't eat me. I'm old and chewy. Eat candy instead. Here, take three, because dinosaurs get three.
 TASHA: Hey, he got three, but Diego and Malik only got two! That's not fair!
 TOMMY: Dinosaurs are bigger than robots and zombies, so they need more. That's just basic science.
 TASHA: Kids, come over here. I have extra in my bag, but don't tell Tommy.
@@ -125,8 +125,8 @@ TOMMY: Sure, let's go over there, to the end of the bar, by Eddie's stool.
 GINA: Thank you for calling me last week. After... the kitchen, I honestly didn't think you would.
 TOMMY: I should have called that same night, but I didn't. I was too proud.
 GINA: I said terrible things, Dad, about Mom, and about you, and I didn't mean most of them.
-TOMMY: You were scared, and Eddie told me that, and he was right. Scared people say the worst things.
-GINA: I didn't know about the chemo money. Or about the name, The Hook, and that it was her joke.
+TOMMY: You were scared. Eddie told me that, and he was right. Scared people say the worst things.
+GINA: I didn't know about the chemo money. Or that the name, The Hook, was her joke.
 TOMMY: I should have told you years ago, and I'm sorry. I kept it all inside. Like a fool.
 GINA: Like a Russo.
 TOMMY: Like a Russo. Same thing.
@@ -136,7 +136,7 @@ GINA: Then I won't push. But you have to promise me something first.
 TOMMY: What is it?
 GINA: If we fight for the bar, we fight together. No more secrets, and no more "I'll handle it alone."
 TOMMY: No more secrets, I promise. We do it together from now on.
-GINA: And you eat real meals. And you sleep at night. And you let Tasha close on Tuesdays, so that you get at least one early night.
+GINA: And you eat real meals. And you sleep at night. And you let Tasha close on Tuesdays, so you get at least one early night a week.
 TOMMY: Tuesdays, too? That's a lot of conditions for one little promise.
 GINA: I learned that from Marisol. She always says, "Get it in writing."
 TOMMY: Ha. Okay, in writing, then. I'll write it on a napkin, with the logo on it.
@@ -144,11 +144,11 @@ GINA: Good, because a napkin with the logo is official.
 LUCA: Mommy, Nonno, look! Diego's lights are blinking on and off!
 JESSE: Beep boop! Robot Jesse and robot Diego! We protect the bar! And we have friends!
 TASHA: That's the best costume in Red Hook, if you ask me. A robot with friends.
-GINA: Dad, Mom would have loved this. All of them, together, in her bar on Halloween.
-TOMMY: She would have. She'd be dressed as something crazy, because she did it every single year, like a pirate or a banana. Once, she was even the Statue of Liberty.
+GINA: Dad, Mom would have loved this. Everybody together, in her bar, on Halloween.
+TOMMY: She would have. She'd be dressed as something crazy. She dressed up every single year, as a pirate or a banana. Once, she was even the Statue of Liberty.
 GINA: I remember the banana. I was a teenager, and I was so embarrassed.
 TOMMY: Everybody remembers the banana. Happy Halloween, sweetheart. Welcome back.
-GINA: Happy Halloween, Dad, and it's good to be back.
+GINA: Happy Halloween, Dad. It's good to be back.
 
 ---
 
@@ -180,7 +180,7 @@ GINA: Happy Halloween, Dad, and it's good to be back.
 ## 한글 해석
 
 디에고: 엄마, 좀 도와줄래? 팔이 또 떨어졌어. 말릭이 30분 뒤에 온단 말이야!
-마리솔: 또? 좋아, 가만히 있어. 당황하지 마. 부엌 서랍에 테이프 더 있으니까.
+마리솔: 또? 좋아, 가만히 있어. 당황하지 마. 부엌 서랍에 테이프 더 있어.
 디에고: 그냥 테이프가 아니야, 엄마. 은색 덕트 테이프야. 로봇은 늘 덕트 테이프를 써.
 마리솔: 진짜 로봇은 나사를 쓰지, 얘야. 덕트 테이프는 핼러윈 로봇만 쓰는 거고. 그래도 괜찮아.
 디에고: 나 진짜 로봇 같아? 솔직하게 말해 줘.
@@ -203,22 +203,22 @@ GINA: Happy Halloween, Dad, and it's good to be back.
 디에고: 고마워! 그리고 넌 좀비네! 근데 피는 다 어디 갔어?
 말릭: 케첩이야. 엄마가 진짜 가짜 피는 안 된대. 다 얼룩진다고.
 키샤: 물론 케첩도 얼룩지지. 솔직히 내가 왜 된다고 했는지 모르겠다.
-마리솔: 좋아, 팀. 여기가 첫 번째 문이야. 호박 등불이 있으니까 우리 맞을 준비가 됐네. 누가 두드릴래?
+마리솔: 좋아, 팀. 여기가 우리 첫 번째 문이야. 호박 등불이 있으니까 우리 맞을 준비가 됐네. 누가 두드릴래?
 디에고: 나! 준비됐어, 말릭? 같이 말해야 돼. 안 그러면 무효야!
 말릭: 사탕 안 주면 장난칠 거예요! 내 발 냄새 맡아 봐요! 맛있는 거 주세요!
 에스포지토 부인: 어머, 어머. 로봇이랑 좀비가 바로 우리 집 문 앞에. 무서워라.
-디에고: 에스포지토 부인, 저예요. 위층 사는 디에고요!
+디에고: 에스포지토 할머니, 저예요. 위층 사는 디에고요!
 에스포지토 부인: 디에고? 전혀 몰랐네. 솔직히 누가 복도에 냉장고를 두고 간 줄 알았어.
 디에고: 다들 그래요! 우리 엄마도 그랬어요!
 에스포지토 부인: 자, 여기. 하나씩. 큰 사이즈야.
 말릭: 큰 사이즈요? 작은 거 말고 초콜릿 바 통째로요? 와, 이런 집은 없어요!
 키샤: 돌로레스, 정말 후하시네요. 올해 사탕 엄청 비싸잖아요. 초콜릿이 제일 심하고요.
-에스포지토 부인: 알아요. 코코아값 때문이에요. 신문에서 읽었는데, 초콜릿이 많이 올랐더라고요.
+에스포지토 부인: 알아요. 코코아값 때문이에요. 신문에서 읽었어요. 초콜릿이 엄청 올랐더라고요.
 마리솔: 그런데도 다들 줄 큰 사이즈를 사셨어요?
 에스포지토 부인: 이 건물이랑 옆 건물 애들은 열두 명뿐이라서 열두 개는 살 수 있어요. 그리고 애들은 큰 사이즈 주는 집을 늘 기억하거든요.
 디에고: 밴 브런트 최고의 집이에요! 학교 애들도 다 그렇게 말해요!
 에스포지토 부인: 나도 알아. 이제 고맙다고 해, 둘 다.
-말릭: 고맙습니다, 에스포지토 부인! 지금까지 중에 최고의 집이에요!
+말릭: 고맙습니다, 에스포지토 할머니! 지금까지 중에 최고의 집이에요!
 디에고: 정말 고맙습니다! 비스킷도 핼러윈 분장했어요?
 에스포지토 부인: 비스킷은 고양이로 분장했어. 아주 그럴듯해. 평생 연습했거든.
 마리솔: 좋아, 다음 집으로 가자. 위층 에디네 불이 켜져 있으니까 올라가 보자.
@@ -227,14 +227,14 @@ GINA: Happy Halloween, Dad, and it's good to be back.
 디에고: 사탕 안 주면 장난칠 거예요! 내 발 냄새 맡아 봐요!
 에디: 우우우우우! 누구냐? 감히 누가 3층 유령의 문을 두드리느냐?
 말릭: 와, 에디 할아버지구나! 머리에 시트 썼어요. 눈구멍도 뚫려 있어요!
-에디: 난 에디가 아니다! 난 부두 노동자의 유령이다. 1965년에 배를 잃었지!
+에디: 난 에디가 아니다! 난 1965년에 배를 잃은 부두 노동자의 유령이다!
 디에고: 하, 에디 할아버지 맞네요! 시트 밑으로 슬리퍼가 보여요!
 에디: 유령도 슬리퍼는 필요해. 이 건물 바닥은 차갑거든. 특히 밤에는.
 키샤: 에디, 너무 귀여우세요. 진짜 마음에 들어요.
 에디: 귀엽다고? 난 귀엽지 않아. 무시무시하지. 왁!
 말릭: 으악! 알았어요, 알았어요. 그건 좀 무서웠어요. 준비가 안 돼 있었어요.
 에디: 하, 용감한 아이들한테 주는 사탕이다. 미안하지만 작은 거야. 유령은 연금으로 살거든.
-디에고: 고마워요, 유령님. 작은 것도 좋아요!
+디에고: 고마워요, 유령님! 작은 것도 좋아요!
 에디: 그리고 이야기도 있지. 무서운 얘기 들을래? 진짜 있었던 거, 바로 이 모퉁이에서?
 말릭: 네! 진짜 무서운 걸로요!
 키샤: 너무 무서운 건 말고요, 에디. 너무 무서우면 말릭이 오늘 밤 못 자고, 그러면 저도 한숨도 못 자요.
@@ -245,10 +245,10 @@ GINA: Happy Halloween, Dad, and it's good to be back.
 에디: 살 카펠로였어. 사탕 한 봉지랑 안 켜지는 손전등을 들고 있었지. 계단에서 넘어졌는데, 엄청나게 시끄러웠어.
 디에고: 하하, 하나도 안 무섭잖아요! 그냥 진짜 웃긴 거잖아요!
 토미: 들어와, 들어와! 사탕은 바에 있는데, 어린이 전용이야. 어른들은 손대지 마.
-타샤: 그리고 부모님들은 데킬라. 농담이에요. 대체로요.
+타샤: 그리고 부모님들한텐 데킬라가 있어요. 농담이에요. 아마도요.
 제시: 삐빅. 나는 로봇이다. 나는 당신의 바텐더를 대체했다. 나는 팁이 필요 없다.
 타샤: 제시, 왜 로봇으로 분장했어? 요즘 로봇 싫어하잖아.
-제시: 어제가 회사 마지막 날이었어요. AI로 대체됐거든요. 그래서 오늘 밤엔 제 후임자로 분장했어요.
+제시: 어제가 회사 마지막 날이었어요. 저를 AI로 대체했거든요. 그래서 오늘 밤엔 제 후임자로 분장했어요.
 토미: 씁쓸하네. 아주 씁쓸해. 그래도 마음에 든다.
 제시: 삐빅. 나는 1초에 게시물 만 개를 쓸 수 있다. 안타깝게도 그중에 웃긴 건 하나도 없다.
 디에고: 제시 형, 우리 둘 다 로봇이니까 로봇 쌍둥이예요!
@@ -256,13 +256,13 @@ GINA: Happy Halloween, Dad, and it's good to be back.
 디에고: 마커스가 불빛 만드는 거 도와줬어요! 스위치도 다 해 줬어요!
 제시: 마커스는 이 동네 모두를 돕지. 삐빅.
 토미: 자, 얘들아, 사탕 그릇이다. 두 개씩이야. 한 개 한 개 다 세고 있다.
-말릭: 두 개만요? 에스포지토 부인은 초콜릿 바 통째로 줬어요. 그것도 큰 사이즈로요!
-토미: 에스포지토 부인은 초콜릿 부자야. 난 지하실이 젖은 가난한 바고. 두 개.
+말릭: 두 개만요? 에스포지토 할머니는 초콜릿 바 통째로 주셨어요. 그것도 큰 사이즈로요!
+토미: 에스포지토 부인은 초콜릿 부자야. 난 지하실 젖은 가난한 바 주인이고. 두 개.
 타샤: 올해 사탕이 얼마인지 알아? 토미가 가게 한복판에서 울 뻔했어.
-토미: 울 뻔한 게 아니라 진짜 울었어. 한 봉지에 22달러였어. 딱 한 봉지에!
+토미: 울 뻔한 게 아니라 진짜로 울었어. 한 봉지에 22달러였어. 딱 한 봉지에!
 지나: 안녕, 아빠.
 토미: …지나. 안녕. 왔구나.
-지나: 루카가 분장한 모습으로 논노를 보고 싶다고 오후 내내 졸랐어요.
+지나: 루카가 논노한테 분장한 모습 보여 주고 싶다고 오후 내내 졸랐어요.
 루카: 논노, 나 공룡이에요! 크앙!
 토미: 이런, 내 바에 공룡이 나타났다! 누가 좀 살려 줘!
 루카: 크앙! 다 잡아먹을 거예요!
@@ -275,8 +275,8 @@ GINA: Happy Halloween, Dad, and it's good to be back.
 지나: 지난주에 전화해 줘서 고마워요. 그… 부엌 일 이후로, 솔직히 전화 안 하실 줄 알았어요.
 토미: 그날 밤에 바로 전화했어야 했는데 안 했지. 자존심이 너무 셌어.
 지나: 제가 끔찍한 말을 했어요, 아빠. 엄마에 대해서, 아빠에 대해서요. 대부분 진심이 아니었어요.
-토미: 무서워서 그랬지. 에디가 그렇게 말해 줬는데, 맞는 말이었어. 무서운 사람은 제일 아픈 말을 하거든.
-지나: 항암 치료비 얘기는 몰랐어요. 이름 얘기도요. 더 훅이 엄마 농담이었다는 거요.
+토미: 넌 무서웠던 거야. 에디가 그렇게 말해 줬는데, 맞는 말이었어. 무서운 사람은 제일 아픈 말을 하거든.
+지나: 항암 치료비 얘기는 몰랐어요. '더 훅'이라는 이름이 엄마 농담이었다는 것도요.
 토미: 몇 년 전에 말했어야 했어. 미안하다. 전부 속에 담아 두고 있었어. 바보처럼.
 지나: 루소 집안 사람처럼요.
 토미: 루소 집안 사람처럼. 같은 말이지.
@@ -286,7 +286,7 @@ GINA: Happy Halloween, Dad, and it's good to be back.
 토미: 뭔데?
 지나: 바를 위해 싸운다면 같이 싸워요. 비밀은 더 이상 없기. "혼자 처리할게"도 더 이상 없기.
 토미: 비밀은 이제 없다. 약속해. 이제부터는 같이 하자.
-지나: 그리고 밥 제대로 먹고요. 밤에 잠도 자고요. 그리고 화요일엔 타샤가 마감하게 해요. 그래야 일주일에 한 번은 일찍 주무시죠.
+지나: 그리고 밥 제대로 먹고요. 밤에 잠도 자고요. 그리고 화요일엔 타샤가 마감하게 해요. 그래야 일주일에 하루는 일찍 주무시죠.
 토미: 화요일까지? 약속 하나에 조건이 꽤 많네.
 지나: 마리솔한테 배웠어요. 마리솔은 늘 "서면으로 받아 둬"라고 하거든요.
 토미: 하. 좋아, 그럼 서면으로. 냅킨에 쓸게. 로고 박힌 걸로.
@@ -294,8 +294,8 @@ GINA: Happy Halloween, Dad, and it's good to be back.
 루카: 엄마, 논노, 봐요! 디에고 형 불빛이 켜졌다 꺼졌다 해요!
 제시: 삐빅! 로봇 제시와 로봇 디에고! 우리가 바를 지킨다! 그리고 우리에겐 친구가 있다!
 타샤: 내가 보기엔 그게 레드훅 최고의 분장이야. 친구가 있는 로봇.
-지나: 아빠, 엄마가 이거 봤으면 엄청 좋아했을 거예요. 이 사람들이 핼러윈에 엄마 바에 다 모인 거요.
-토미: 좋아했겠지. 엄마도 뭔가 엉뚱한 걸로 분장했을 거야. 매년 빠짐없이 그랬으니까. 해적이나 바나나 같은 거. 한 번은 자유의 여신상까지 했지.
+지나: 아빠, 엄마가 이거 봤으면 엄청 좋아했을 거예요. 다들 핼러윈에 엄마 바에 모인 거요.
+토미: 좋아했겠지. 엄마도 뭔가 엉뚱한 걸로 분장했을 거야. 매년 빠짐없이 분장했거든. 해적이나 바나나로. 한 번은 자유의 여신상까지 했지.
 지나: 바나나는 기억나요. 그때 십 대였는데 너무 창피했어요.
-토미: 바나나는 다들 기억하지. 핼러윈 축하해, 얘야. 돌아온 걸 환영해.
-지나: 핼러윈 축하해요, 아빠. 돌아와서 좋아요.
+토미: 바나나는 다들 기억하지. 핼러윈 잘 보내, 얘야. 돌아온 걸 환영해.
+지나: 핼러윈 잘 보내요, 아빠. 돌아오니까 좋아요.
