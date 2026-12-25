@@ -17,8 +17,8 @@
 
 [Scene: Sunday, 4:30 p.m. The Hook. Two TVs. A banner over the bar: "BUY THE CORNER — FUNDRAISER." Tasha tapes balloons to the wall. Jesse stares at his laptop. Marcus carries in folding chairs.]
 
-JESSE: Tommy, Tommy! Come over here right now, because you need to see this. Look at the number on the screen.
-TOMMY: What number? Is it a bad one? Please don't show me bad numbers on Super Bowl Sunday, because I have two hundred burgers to make.
+JESSE: Tommy, Tommy! Come over here right now. You need to see this. Look at the number on the screen.
+TOMMY: What number? Is it a bad one? Please don't show me bad numbers on Super Bowl Sunday. I have two hundred burgers to make.
 JESSE: It's not bad at all. It's the fundraising page. Yesterday it was at eleven thousand, and this morning it was fourteen. Right now it's at... forty-one thousand.
 TOMMY: Forty-one thousand in one day? How is that even possible?
 JESSE: It's Eddie's video, the skating one that Aisha posted. Somebody famous shared it last night, a comedian, and he put a link to our page right under it.
@@ -28,7 +28,7 @@ JESSE: The internet doesn't care about "exactly." It cares about feelings, and E
 TOMMY: Does Eddie know about this? Does he know that he's famous now?
 TASHA: Oh, he knows. Michael called him from Florida at seven in the morning, screaming, "Dad, you're on my boss's phone!"
 GINA: Okay, everybody, final check! I'm the MC tonight, and I'm also the auctioneer. Tasha, you're on drinks. Marcus, you've got the donation jar, and Jesse, you're running the screen with the total.
-JESSE: The total updates live, so every donation shows up the second it comes in. People can give with their phones, because there's a QR code on every table.
+JESSE: The total updates live, so every donation shows up the second it comes in. People can give on their phones, using the QR code on every table.
 GINA: Perfect. Dad, you're on the grill. And you're not allowed anywhere near the microphone until the very end.
 TOMMY: Why not?
 GINA: Because you'll cry, and then you'll start talking about Mom. Then everybody cries, and if everybody's crying, nobody bids.
@@ -42,31 +42,31 @@ GINA: Doors open at five, and the game starts at six thirty. Okay, people, let's
 
 GINA: Ladies and gentlemen! Welcome to The Hook! Welcome to the first, and hopefully the only, "Buy the Corner" Super Bowl Party!
 FRANKIE: Woo! Red Hook!
-GINA: Thank you, cousin Frankie. Here's a quick explanation. In twelve days, the people in this building are making an offer to buy it together, with a land trust, so that it stays affordable forever.
+GINA: Thank you, cousin Frankie. Here's the short version. In twelve days, the people in this building are making an offer to buy it together, with a land trust, so that it stays affordable forever.
 GINA: We're short. A lot. So here's what your money does. Every dollar goes to the down payment and the repairs, like a new boiler, flood protection, and a roof that doesn't leak into a ten-year-old's kitchen.
 GINA: Every dollar counts, whether it's ten dollars or twenty. It could even be a thousand, if you're the comedian who shared Eddie's video, and thank you for that, by the way.
 EDDIE: Who's this comedian? I don't know any comedians, except Tommy, and he's not even funny on purpose.
-GINA: And now give it up for our star! He's the man of the internet! Let's hear it for Eddie O'Neill!
+GINA: And now give it up for our star! He's the man the whole internet is talking about! Let's hear it for Eddie O'Neill!
 EDDIE: Stop it, stop it. I only skated one time, and I went slowly, holding on to a walker with blades on it.
 MRS. ESPOSITO: He's being modest. He's been signing napkins all afternoon, because people actually want his autograph.
 EDDIE: A girl from Ohio sent me a letter, by email. She said that after she watched me, she called her grandfather. That's the best thing that's happened to me since the lake.
 FRANKIE: Eddie, there are people betting on the game in the back room. Should I go tell them to stop?
 EDDIE: You're asking me? You're the one who quit, Frankie, so you should be the one to tell them.
-FRANKIE: Okay, fair enough. Hey, guys, no betting in here! If you want to lose money tonight, put it in the jar, because at least the jar buys a boiler!
+FRANKIE: Okay, fair enough. Hey, guys, no betting in here! If you want to lose money tonight, put it in the jar! At least the jar buys a boiler!
 MRS. ESPOSITO: That's the best fundraising speech I've ever heard, and believe me, I've heard a lot of them at church.
 TOMMY: Burgers are up! Five dollars each, and all the money goes to the jar! The cheese is extra, and the cheese money goes to the jar too!
 GINA: Dad, remember the microphone rule? You're yelling without a microphone, which is basically the same thing.
 TOMMY: You said nothing about yelling! You only said the microphone!
-MRS. ESPOSITO: Gina, look at the screen. Look at the total, because it's moving.
+MRS. ESPOSITO: Gina, look at the screen. Look at the total. It's moving!
 GINA: It's forty-eight thousand, forty-nine, fifty! We just passed fifty thousand dollars! Let's hear it for Red Hook!
 EDDIE: By the way, who's winning the game? I haven't looked at the TV once.
 FRANKIE: Honestly, does it even matter tonight?
 EDDIE: Not to me, it doesn't. I'm rooting for the jar.
-TOMMY: Somebody just scored, because half the bar groaned and the other half cheered. That's democracy for you.
+TOMMY: Somebody must've just scored, because half the bar groaned and the other half cheered. That's democracy for you.
 
 [Scene: 8:00 p.m. Halftime. The TV shows the halftime show with the sound off. Gina stands on a chair with a wooden spoon as a gavel. Tess sits at the bar next to Marcus. Frankie holds a paper number.]
 
-GINA: Okay, everybody, it's halftime! Forget the singer, because the real show is right here. It's the auction! We have five items, so dig deep!
+GINA: Okay, everybody, it's halftime! Forget the singer. The real show is right here. It's the auction! We have five items, so dig deep!
 GINA: Item one is dinner for eight in apartment 2B, featuring Dolores Esposito's famous lasagna. It's her mother's recipe from nineteen sixty-two, and it's served on plates from nineteen fifty-five.
 MRS. ESPOSITO: And you get the good tablecloth, too, the one my mother was saving and never used.
 GINA: We'll start at two hundred. Do I hear two hundred?
@@ -76,14 +76,14 @@ GINA: Three hundred from the nurse at the bar! Do I hear four?
 FRANKIE: Four!
 MARCUS: Five hundred!
 GINA: Five hundred from Marcus! Who'll give me six? Who'll give me six hundred for the lasagna of a lifetime?
-TESS: Six fifty! And I'll bring Jesse with me, because he's going to wash all the dishes.
+TESS: Six fifty! And I'll bring Jesse with me, and he's going to wash all the dishes.
 GINA: Six fifty! Going once... going twice... sold! To the nurse at the bar!
 MRS. ESPOSITO: Tess, you won't regret it, I promise. Just make sure you bring an empty stomach, and some Tupperware for the leftovers.
 GINA: Item two is one year of free bike tune-ups at Bell Bikes, every single month. That's brakes, chains, and tires, all done by the best mechanic in Brooklyn.
 MARCUS: And I'll put a bell on your bike, too, a really loud one, like the one Diego has.
 GINA: The bid starts at one hundred. Do I hear one hundred?
 FRANKIE: One hundred! I don't even have a bike, but if I win, I'll buy one for my nephew.
-GINA: One fifty from the back! Two hundred! Two fifty! It's sold at three hundred to the delivery guys in the corner, because they pooled their money!
+GINA: One fifty from the back! Two hundred! Two fifty! Sold at three hundred to the delivery guys in the corner, who pooled their money!
 MARCUS: Hey, Luis, come on, you guys! I already fix your bikes for free anyway!
 GINA: They said it's not for them, Marcus, it's for the jar. Item three! You get to name a cocktail at The Hook, with your name on the chalkboard forever.
 TESS: Four hundred! I'll call it "The Night Shift," and it's black coffee with whiskey.
@@ -98,7 +98,7 @@ MARCUS: One thousand. Sorry, Tess. Not this one.
 TESS: You win, Marcus. It's yours, for Angela.
 GINA: One thousand! Going once. Going twice. Sold. Thank you, Marcus, and I know she'd love that it's you.
 GINA: And now the last item, number five, is the man himself! Eddie O'Neill will sit with you at his stool for one hour and tell you any story you want, like the ice, the docks, or nineteen seventy-four.
-MARCUS: It's one hour, and there are no phones allowed. You also buy the coffee, and it can't be Tommy's coffee, because those are Eddie's rules.
+MARCUS: It's one hour, and there are no phones allowed. You also buy the coffee, and it can't be Tommy's coffee. Those are Eddie's rules.
 FRANKIE: Five hundred!
 MRS. ESPOSITO: One thousand.
 MARCUS: Dolores! You can hear his stories for free, because they come right through your ceiling!
@@ -109,7 +109,7 @@ GINA: Twelve hundred from Dolores Esposito! Going once, going twice, sold to the
 
 TOMMY: Sorry, ma'am, we're actually about to... Teresa? Teresa Cappello?
 TERESA: Hi, Tommy. I saw the video, and so did everybody on Staten Island, I think. My son showed it to me on his phone.
-TOMMY: Come in, come in, because it's freezing out there. Gina, this is Teresa, Sal's daughter.
+TOMMY: Come in, come in. It's freezing out there. Gina, this is Teresa, Sal's daughter.
 GINA: Teresa, hi. I've heard so much about you, especially about the letter. Your father's letter.
 TERESA: That letter is the reason I'm here. Do you mind if I sit down? Eddie! Look at you, you're a movie star now.
 EDDIE: Teresa. It's good to see you. How's your father doing?
@@ -120,7 +120,7 @@ EDDIE: So what did he say?
 TERESA: He said, "Good. That's what I wanted. The people who live in it." And then he asked me for his checkbook.
 GINA: His checkbook?
 TERESA: Dad had a separate savings account that Richie never knew about. My mother started it in nineteen seventy-one, for "the building," for emergencies, and he never touched a penny of it.
-TERESA: Here, this is for you. It's from him, not from me, so please understand that. I just drove it here.
+TERESA: Here, this is for you. It's from him, not from me. Please understand that. I just drove it here.
 TOMMY: Teresa... this is twenty-five thousand dollars.
 TERESA: It's twenty-five thousand and twelve dollars, with fifty-five years of interest. And I think my mother would want the twelve dollars to go in the jar.
 EDDIE: Sal, that old goat. Sal Cappello, after all these years.
@@ -134,13 +134,13 @@ TOMMY: A hundred and thirteen thousand dollars, in one night. On a Sunday, in my
 GINA: Okay, Dad. You can have the microphone now.
 TOMMY: I can't talk. I really can't. Just... thank you, all of you. Angela, are you seeing this? They just bought a hundred and thirteen thousand dollars' worth of roof.
 TERESA: So is it enough?
-GINA: Not yet, because we need about two hundred and twenty. But we're more than halfway there, and we still have twelve days.
+GINA: Not yet. We need about two hundred and twenty. But we're more than halfway there, and we still have twelve days.
 EDDIE: Twelve days. Believe me, I've done more with less.
 EDDIE: On the docks, we once unloaded a whole ship in two days, with half the crew out sick. Twelve days is plenty.
 TERESA: Tommy, Richie doesn't know I'm here, and if he found out, he'd be furious.
 TOMMY: Does that bother you?
 TERESA: Not anymore. It's Dad's money and Dad's choice. And for once, someone in my family is doing the right thing with this building.
-GINA: Actually, it's two people, because you drove it here.
+GINA: Actually, it's two people. You drove it here.
 TERESA: Okay, two people, then. It's me, and a man who thinks it's nineteen eighty.
 JESSE: Wait, there's another donation that just came in online, from Florida. It's two thousand dollars, and the note says, "For my dad, who's too stubborn to leave. — Michael."
 EDDIE: ...That boy. That stubborn boy.
@@ -165,7 +165,7 @@ EDDIE: Like father, like son. Tommy, give me a drink, and I don't mean coffee. I
   - *Who'll give me six?* — "600 부르실 분?"
   - *Six fifty!* — 650.
   - *Going once... going twice... sold!* — "하나… 둘… 낙찰!"
-  - *They pooled their money!* — 돈을 모아서 함께 냈다.
+  - *…who pooled their money!* — 돈을 모아서 함께 냈다.
 - **viral / views / shared it** — 영상이 퍼지다 / 조회 수 / 공유했다.
 - **Like father, like son.** — "그 아버지에 그 아들."
 - **That old goat.** — "그 늙은 염소." 53화 소니의 표현을 에디가 살에게 쓴다. 애정 어린 욕.
@@ -194,7 +194,7 @@ EDDIE: Like father, like son. Tommy, give me a drink, and I don't mean coffee. I
 토미: 에디도 알아? 자기가 이제 유명해진 거?
 타샤: 아, 알아요. 아침 7시에 마이클이 플로리다에서 전화해서 소리 질렀대요. "아빠, 우리 사장님 휴대폰에 아빠가 나와요!"
 지나: 좋아요, 여러분, 마지막 점검! 오늘 사회는 저고, 경매사도 저예요. 타샤는 음료. 마커스는 모금함, 제시는 총액 화면 담당이에요.
-제시: 총액은 실시간으로 바뀌어서, 기부가 들어오는 순간 바로 떠요. 테이블마다 QR 코드가 있어서 휴대폰으로 낼 수 있어요.
+제시: 총액은 실시간으로 바뀌어서, 기부가 들어오는 순간 바로 떠요. 테이블마다 있는 QR 코드로 휴대폰으로 낼 수 있어요.
 지나: 완벽해. 아빠는 그릴 담당이에요. 그리고 맨 마지막까지 마이크 근처엔 절대 오시면 안 돼요.
 토미: 왜?
 지나: 우실 거니까요. 그러고 나면 엄마 얘기를 시작하실 거고. 그럼 다들 울고, 다들 울면 아무도 입찰을 안 해요.
@@ -205,17 +205,17 @@ EDDIE: Like father, like son. Tommy, give me a drink, and I don't mean coffee. I
 지나: 5시에 문 열고, 경기는 6시 반에 시작해요. 좋아요, 여러분, 돈 모으러 갑시다.
 지나: 신사 숙녀 여러분! 더 훅에 오신 걸 환영합니다! 처음이자, 바라건대 마지막인 '모퉁이를 사자' 슈퍼볼 파티에 오신 걸 환영합니다!
 프랭키: 우후! 레드훅!
-지나: 고마워, 프랭키 사촌. 짧게 설명할게요. 12일 뒤에 이 건물 사람들이 랜드 트러스트와 함께 이 건물을 다 같이 사겠다는 제안서를 냅니다. 영원히 감당할 수 있는 가격으로 남도록요.
+지나: 고마워, 프랭키 사촌. 짧게 말씀드릴게요. 12일 뒤에 이 건물 사람들이 랜드 트러스트와 함께 이 건물을 다 같이 사겠다는 제안서를 냅니다. 영원히 감당할 수 있는 가격으로 남도록요.
 지나: 돈이 모자랍니다. 많이요. 그래서 여러분의 돈이 하는 일은 이렇습니다. 1달러도 빠짐없이 계약금과 수리비로 갑니다. 새 보일러, 침수 대비, 그리고 열 살짜리 아이 부엌으로 새지 않는 지붕 같은 거요.
 지나: 10달러든 20달러든 1달러도 소중합니다. 에디 영상을 공유해 준 코미디언이라면 천 달러도 좋고요. 그나저나 그건 정말 고마워요.
 에디: 그 코미디언이 누군데? 난 코미디언 아는 사람 없어. 토미 빼고. 근데 걘 일부러 웃기는 것도 아니야.
-지나: 그리고 이제 오늘의 스타에게 박수를! 인터넷의 사나이! 에디 오닐에게 박수를!
+지나: 그리고 이제 오늘의 스타에게 박수를! 인터넷이 온통 이 사람 얘기예요! 에디 오닐에게 박수를!
 에디: 그만해, 그만해. 딱 한 번 탔을 뿐이야. 그것도 천천히, 날 달린 보행기를 붙잡고.
 에스포지토 부인: 겸손한 척하는 거예요. 오후 내내 냅킨에 사인했어요. 사람들이 진짜로 사인을 원하거든요.
 에디: 오하이오에 사는 여자애가 나한테 편지를 보냈어, 이메일로. 나를 보고 나서 할아버지한테 전화했대. 호수 이후로 나한테 일어난 일 중에 제일 좋은 일이야.
 프랭키: 에디, 뒷방에서 사람들이 경기에 돈 걸고 있어요. 가서 그만하라고 할까요?
 에디: 나한테 묻는 거야? 끊은 사람은 너잖아, 프랭키. 그러니까 네가 말해야지.
-프랭키: 알았어요, 맞는 말이네. 저기요, 여러분, 여기서 베팅 금지! 오늘 밤 돈 잃고 싶으면 모금함에 넣어요. 모금함은 적어도 보일러라도 사잖아요!
+프랭키: 알았어요, 맞는 말이네. 저기요, 여러분, 여기서 베팅 금지! 오늘 밤 돈 잃고 싶으면 모금함에 넣어요! 모금함은 적어도 보일러라도 사잖아요!
 에스포지토 부인: 내가 들어 본 모금 연설 중에 최고네요. 정말이지, 성당에서 그런 연설 많이 들어 봤거든요.
 토미: 버거 나왔어요! 하나에 5달러, 돈은 전부 모금함으로 가요! 치즈는 추가요, 치즈 값도 모금함으로 가요!
 지나: 아빠, 마이크 규칙 기억하죠? 마이크 없이 소리 지르고 계시잖아요. 그거나 그거나 똑같아요.
@@ -225,7 +225,7 @@ EDDIE: Like father, like son. Tommy, give me a drink, and I don't mean coffee. I
 에디: 그나저나 경기는 누가 이기고 있어? 나 TV 한 번도 안 봤어.
 프랭키: 솔직히, 오늘 밤에 그게 중요해요?
 에디: 나한텐 안 중요하지. 난 모금함 응원해.
-토미: 방금 누가 득점했네요, 바 절반은 신음하고 나머지 절반은 환호했으니까. 그게 바로 민주주의죠.
+토미: 방금 누가 득점했나 봐요, 바 절반은 신음하고 나머지 절반은 환호하는 걸 보니. 그게 바로 민주주의죠.
 지나: 좋아요, 여러분, 하프타임이에요! 가수는 잊으세요, 진짜 쇼는 바로 여기 있으니까. 경매예요! 물건이 다섯 개니까 아낌없이 내 주세요!
 지나: 1번은 2B에서 하는 8인 저녁 식사, 돌로레스 에스포지토의 그 유명한 라자냐예요. 1962년부터 내려온 어머님 레시피고, 1955년 접시에 담아 드려요.
 에스포지토 부인: 그리고 좋은 식탁보도 깔아 드려요. 우리 어머니가 아껴 두기만 하고 한 번도 안 쓰신 거요.
@@ -236,14 +236,14 @@ EDDIE: Like father, like son. Tommy, give me a drink, and I don't mean coffee. I
 프랭키: 400!
 마커스: 500!
 지나: 마커스 500! 600 부르실 분? 평생 한 번의 라자냐에 600 부르실 분?
-테스: 650! 그리고 제시도 데려갈게요, 설거지를 전부 할 거예요.
+테스: 650! 그리고 제시도 데려갈게요. 설거지는 제시가 전부 할 거예요.
 지나: 650! 하나… 둘… 낙찰! 바에 계신 간호사님께!
 에스포지토 부인: 테스, 후회 안 할 거예요, 약속해요. 꼭 배를 비우고 와요. 남은 음식 담아 갈 반찬통도요.
 지나: 2번은 벨 바이크스 1년 무료 정비, 매달이에요. 브레이크, 체인, 타이어까지, 전부 브루클린 최고의 정비공이 해 드려요.
 마커스: 그리고 자전거에 벨도 달아 드릴게요, 진짜 시끄러운 걸로요, 디에고 것처럼요.
 지나: 100부터 시작해요. 100 부르실 분?
 프랭키: 100! 나 자전거도 없는데, 이기면 조카한테 하나 사 줄 거야.
-지나: 뒤에서 150! 200! 250! 구석에 있는 배달 기사님들께 300에 낙찰! 돈을 모아서 내셨어요!
+지나: 뒤에서 150! 200! 250! 돈을 모아서 내신 구석의 배달 기사님들께 300에 낙찰!
 마커스: 야, 루이스, 진짜, 너희! 너희 자전거는 어차피 내가 공짜로 고쳐 주잖아!
 지나: 자기들 쓰려는 게 아니래요, 마커스, 모금함 몫이래요. 3번! 더 훅 칵테일 이름 붙이기, 여러분 이름이 칠판에 영원히 남아요.
 테스: 400! '야간 근무'라고 부를래요. 블랙커피에 위스키예요.
@@ -266,7 +266,7 @@ EDDIE: Like father, like son. Tommy, give me a drink, and I don't mean coffee. I
 지나: 돌로레스 에스포지토 1,200! 하나, 둘, 아래층 부인께 낙찰!
 토미: 죄송해요, 손님, 저희 이제 막… 테레사? 테레사 카펠로?
 테레사: 안녕, 토미. 영상 봤어요. 아마 스태튼 아일랜드 사람들은 다 봤을걸요. 우리 아들이 휴대폰으로 보여 줬어요.
-토미: 들어와요, 들어와요, 밖에 얼어 죽겠네. 지나, 이분은 테레사야, 살 할아버지 딸.
+토미: 들어와요, 들어와요. 밖에 얼어 죽겠네. 지나, 이분은 테레사야, 살 할아버지 딸.
 지나: 테레사, 안녕하세요. 얘기 정말 많이 들었어요, 특히 그 편지요. 아버님 편지요.
 테레사: 그 편지 때문에 온 거예요. 좀 앉아도 될까요? 에디! 이게 누구야, 이제 영화배우네.
 에디: 테레사. 반갑다. 아버지는 좀 어떠셔?
