@@ -38,7 +38,7 @@ GINA: And every year, you lost the fight, if I remember correctly.
 TOMMY: Every year, and I lost it happily. After she died, I couldn't come into this kitchen on Christmas Eve, because it was too quiet.
 GINA: That's why I'm here, to make it loud again. And I brought a four-year-old, who is very loud.
 LUCA: I'm VERY loud!
-TOMMY: You are. You're the loudest Russo since your great-grandfather, who sold fish on Columbia Street in nineteen twenty. He yelled his prices so loud that people heard him in New Jersey.
+TOMMY: You are. You're the loudest Russo since your great-great-grandfather, who sold fish on Columbia Street in nineteen twenty. He yelled his prices so loud that people heard him in New Jersey.
 GINA: Okay, here's the menu. Fish one is baccalà, and fish two is fried calamari. Three is shrimp scampi, four is linguine with clams, five is fried smelts, six is octopus salad, and seven is stuffed clams.
 TOMMY: No eel? Not even a little piece, for old times' sake?
 GINA: No eel. Mom won that fight permanently, and I'm not reopening the case.
@@ -83,17 +83,17 @@ FRANKIE: I'm sorry, Ma. I didn't want you to know, because I was ashamed.
 AUNT CONNIE: Then why are you telling me now? On Christmas Eve, in front of the Irishman?
 FRANKIE: Because Gina has a rule with Tommy: "No secrets." It's written on a napkin on his fridge, and I saw it when I came in.
 TOMMY: It's true. It's right there, next to the Mets schedule, where I see it every morning.
-AUNT CONNIE: Hmph. And are you still betting? Tell me the truth, on your father's memory.
+AUNT CONNIE: Hmph. And are you still betting? Tell me the truth. Swear on your father's memory.
 FRANKIE: No. It's been two months without a single bet. I go to a meeting on Tuesdays, in a church basement in Bay Ridge.
 AUNT CONNIE: A meeting. Good. Your father never went to a meeting. He went to the track instead.
 FRANKIE: So you're not angry with me?
-AUNT CONNIE: I'm furious. And I'm proud. Both. An Italian mother can be both at the same time, because it's our special talent.
+AUNT CONNIE: I'm furious. And I'm proud. Both. An Italian mother can be both at the same time. It's our special talent.
 EDDIE: Irish mothers too. My mother was furious and proud for forty years, but mostly furious.
 AUNT CONNIE: Francesco, come here and give me a kiss. And next time, you tell me first, not after. I'm eighty-four, and I don't have time for "after."
 FRANKIE: Ma, I owe you an apology. It's a big one, and I know it.
 AUNT CONNIE: You owe me six thousand dollars of cannoli. But we'll put it behind us. Now pass the calamari before it gets cold.
 TOMMY: Okay, here's the calamari. Gina made it, and I didn't touch it. I swear on Angela's card.
-GINA: He really didn't, because I watched him the whole time. Luca did the flour.
+GINA: He really didn't. I watched him the whole time. Luca did the flour.
 AUNT CONNIE: The little one helped? Then it's perfect. Mangia! Everybody, mangia!
 EDDIE: Tommy, tell your aunt about the building, and the co-op.
 AUNT CONNIE: What co-op? What are you buying? You can't even buy a good shirt.
@@ -111,20 +111,20 @@ GINA: It's not a secret. It's more like a feeling, and an old one. When I was a 
 TOMMY: At the bar? Why would you be angry at the bar?
 GINA: Because you were always there. You missed my school plays, my recitals, and my soccer games. Mom came, but you were pouring beer.
 TOMMY: Gina...
-GINA: I was Mary in the Christmas pageant in third grade, and I had one line: "There's no room at the inn." I looked for you, but you weren't there.
+GINA: I was Mary in the Christmas pageant in third grade, and I had one line: "Is there any room at the inn?" I looked for you, but you weren't there.
 TOMMY: I remember that night. It was a Friday, and Ramon called in sick, so I couldn't close.
 GINA: I know that now, but I didn't know it then. I just knew that the seat next to Mom was empty.
-TOMMY: I should have been there. I should have closed the bar, just for one Friday. I'm sorry, sweetheart. That apology is twenty-five years late, but I owe it to you.
+TOMMY: I should have been there. I should have closed the bar, just for one Friday. I'm sorry, sweetheart. That apology is twenty-six years late, but I owe it to you.
 GINA: You did your best. I know you did, because you were keeping us alive: the rent, the school, and later, Mom's medicine.
 TOMMY: But you were eight, and an eight-year-old doesn't care about rent. She cares about the empty seat.
 GINA: Okay. Thank you for saying that. I didn't know I needed to hear it. But I really did, Dad.
 TOMMY: Let's put it behind us. We don't have to forget it, okay? We'll just put it behind us, like the eel.
-GINA: Like the eel. Okay. Now I have a present for you, so open it.
+GINA: Like the eel. Okay. Now, I have a present for you. Open it.
 TOMMY: What is this, a frame? It's... it's her card, the calamari card. "Tommy, DON'T touch."
 GINA: I framed it for the bar. You can hang it behind the register, so she's always telling you what to do.
 TOMMY: So she'll be bossing me around forever. That's perfect, Gina. Thank you.
 GINA: Dad, you're crying again.
-TOMMY: It's the anisette, because it's strong. Okay, my turn. Here, it's something small.
+TOMMY: It's the anisette. It's strong. Okay, my turn. Here, it's something small.
 GINA: An envelope? Dad, what's this?
 TOMMY: Open it. It's your mother's apron, the one with the lemons. No, wait. The apron is in the bag. The envelope is something else.
 GINA: Twenty-five hundred dollars? In cash? Dad, what—
@@ -132,7 +132,7 @@ TOMMY: It's for your share. Not for my share, but for yours, in the co-op, if we
 GINA: Dad, I don't live in the building, so I can't buy a share.
 TOMMY: Not now, but maybe someday, in 4C or 3B, for you and Luca. Your mother always said, "Gina should live close." I'm saving it for that.
 GINA: Dad, you have four hundred dollars in your checking account. I've seen your statements.
-TOMMY: I had four hundred. Then I sold the jukebox to a guy in Bushwick for twenty-six hundred dollars, because he wanted it for his record store.
+TOMMY: I had four hundred. Then I sold the jukebox to a guy in Bushwick for twenty-six hundred dollars. He wanted it for his record store.
 GINA: You sold the jukebox? The jukebox you said you regretted buying?
 TOMMY: Small regrets. Big decisions. You taught me that, remember?
 GINA: But what will you play at the bar now, without a jukebox?
@@ -173,7 +173,7 @@ TOMMY: And she'd be right, because she was always right. Come on, it's midnight.
 - 음식 이름은 강세 음절을 분명하게. 특히 *baccalà*는 마지막 음절에 강세.
 - 코니 고모는 느리고 단정적으로, 문장 끝을 확 내린다: *You got fat.↘ / It's a compliment.↘*
 - 프랭키의 고백은 머뭇거리며: *Can I... can I say something?* — 말이 끊긴다.
-- 마지막 장면은 추운 밤의 속삭임. *There's no room at the inn.* — 지나가 여덟 살의 자신을 떠올리며 조금 아이처럼.
+- 마지막 장면은 추운 밤의 속삭임. *Is there any room at the inn?* — 지나가 여덟 살의 자신을 떠올리며 조금 아이처럼.
 - 토미의 *I should have been there.*는 *should have*를 줄이지 말고 천천히, 또박또박.
 - *Small regrets. | Big decisions.* — 52화의 문장을 다시 꺼낸다. 미소 짓듯이.
 
@@ -195,14 +195,14 @@ TOMMY: And she'd be right, because she was always right. Come on, it's midnight.
 지나: 물론이죠, 아빠. 뭔데요?
 토미: 사실 하기 싫었어. 지난주에 네가 전화했을 때, 또 싫다고 할 뻔했어.
 지나: 알아요. 2020년에도 싫다고 했고, 2021년에도, 그 뒤로 매년 그랬잖아요.
-토미: 그건 엄마의 밤이었으니까. 네 엄마는 21일부터 요리를 시작하곤 했어. 꼬박 사흘을. 노래도 불렀어. 끔찍한 노래였지. 전부 딘 마틴인데, 가사는 매번 틀리고.
+토미: 그날은 네 엄마의 밤이었으니까. 네 엄마는 21일부터 요리를 시작하곤 했어. 꼬박 사흘을. 노래도 불렀어. 끔찍한 노래였지. 전부 딘 마틴인데, 가사는 매번 틀리고.
 지나: "That's Amore." 매년 조개한테 불러 줬어요. 조개들은 한 번도 불평 안 했고요.
 토미: 그리고 매년 우린 장어 때문에 싸웠지. 네 할머니는 장어를 원했고, 네 엄마는 장어를 싫어했고, 난 그냥 경기를 보고 싶었고.
 지나: 그리고 매년 아빠가 졌죠. 내 기억이 맞다면요.
-토미: 매년. 그것도 기꺼이. 엄마가 죽고 나서는 크리스마스이브에 이 부엌에 못 들어오겠더라. 너무 조용해서.
+토미: 매년. 그것도 기꺼이. 네 엄마가 가고 나서는 크리스마스이브에 이 부엌에 못 들어오겠더라. 너무 조용해서.
 지나: 그래서 내가 온 거예요. 다시 시끄럽게 하려고요. 그리고 네 살짜리도 데려왔어요. 얘 엄청 시끄러워요.
 루카: 나 엄청 시끄러워요!
-토미: 그렇지. 넌 네 증조할아버지 이후로 제일 시끄러운 루소야. 그분은 1920년에 컬럼비아 스트리트에서 생선을 팔았어. 값을 어찌나 크게 외쳤는지 뉴저지에서도 들렸대.
+토미: 그렇지. 넌 네 고조할아버지 이후로 제일 시끄러운 루소야. 그분은 1920년에 컬럼비아 스트리트에서 생선을 팔았어. 값을 어찌나 크게 외쳤는지 뉴저지에서도 들렸대.
 지나: 좋아요, 메뉴예요. 생선 하나는 바칼라, 둘은 칼라마리 튀김. 셋은 새우 스캄피, 넷은 조개 링귀니, 다섯은 작은 생선 튀김, 여섯은 문어 샐러드, 일곱은 속 채운 조개.
 토미: 장어는 없어? 옛날 생각해서 한 조각도?
 지나: 장어 없어요. 그건 엄마가 영원히 이겼고, 다시 따질 생각 없어요.
@@ -219,14 +219,14 @@ TOMMY: And she'd be right, because she was always right. Come on, it's midnight.
 루카: 보물 상자! 하나 열어 봐도 돼요?
 토미: 나중에, 어른이랑 같이. 조개는 반격하거든.
 코니 고모: 토미, 이리 와서 얼굴 좀 보자. 살쪘네.
-토미: 고모도 메리 크리스마스예요, 코니 고모. 나도 반가워요.
+토미: 고모도 메리 크리스마스예요, 코니 고모. 저도 반가워요.
 코니 고모: 칭찬이야. 마른 남자는 못 믿어. 네 고모부도 말랐었는데, 사기꾼이었지.
 프랭키: 엄마! 지금 아빠 얘기하는 거잖아요!
 코니 고모: 누군지 알아. 51년을 같이 살았으니까 나는 그래도 돼.
 에디: 루소 부인, 3층에 사는 에디 오닐입니다. 아일랜드 사람을 이탈리아 식탁에 앉게 해 주셔서 감사합니다.
 코니 고모: 일곱 가지 생선 만찬에 아일랜드 사람이라. 가톨릭이긴 해요?
 에디: 1943년부터요. 비지테이션 성당에 매주 일요일마다 가요. 거의 매주요.
-코니 고모: 그럼 벌써 반은 이탈리아 사람이네. 앉아서 먹어요. 당신도 너무 말랐으니까.
+코니 고모: 그럼 벌써 반은 이탈리아 사람이네. 앉아서 먹어요. 그쪽도 너무 말랐으니까.
 지나: 자, 여러분, 생선 1번은 바칼라예요. 아빠가 만들었고, 사흘이 걸렸어요.
 코니 고모: 맛 좀 보자. 흠. 흐음. 맛있네. 앤젤라 거만큼은 아니지만, 맛있어.
 토미: 고마워요, 고모. 58년 동안 알고 지내면서 고모가 나한테 한 말 중에 제일 다정한 말이에요.
@@ -244,11 +244,11 @@ TOMMY: And she'd be right, because she was always right. Come on, it's midnight.
 코니 고모: 그럼 왜 지금 말하는 거야? 크리스마스이브에, 아일랜드 사람 앞에서?
 프랭키: 지나가 토미 형이랑 정한 규칙이 있거든요. "비밀 금지." 형네 냉장고에 붙은 냅킨에 써 있는데, 들어올 때 봤어요.
 토미: 진짜예요. 바로 저기, 메츠 경기 일정표 옆에 있어요. 매일 아침 보는 자리예요.
-코니 고모: 흥. 그래서 아직도 베팅하니? 네 아버지를 걸고 사실대로 말해.
+코니 고모: 흥. 그래서 아직도 베팅하니? 사실대로 말해. 네 아버지를 걸고 맹세해.
 프랭키: 아니요. 두 달째 한 번도 안 했어요. 화요일마다 베이 리지에 있는 성당 지하 모임에 나가요.
 코니 고모: 모임. 잘했다. 네 아버지는 모임에 한 번도 안 갔어. 대신 경마장에 갔지.
 프랭키: 그럼 저한테 화 안 났어요?
-코니 고모: 엄청 화났어. 그리고 자랑스러워. 둘 다야. 이탈리아 엄마는 둘 다 동시에 할 수 있어. 그게 우리 특기야.
+코니 고모: 엄청 화났어. 그리고 자랑스러워. 둘 다야. 이탈리아 엄마는 둘 다 동시에 될 수 있어. 그게 우리 특기야.
 에디: 아일랜드 엄마들도 그래요. 우리 엄마는 40년 동안 화나면서 자랑스러워했어요. 근데 주로 화가 났죠.
 코니 고모: 프란체스코, 이리 와서 뽀뽀해 줘. 그리고 다음엔 나중 말고 먼저 말해. 난 여든넷이라 '나중'을 기다릴 시간이 없어.
 프랭키: 엄마, 사과할 게 있어요. 큰 사과요. 저도 알아요.
@@ -269,15 +269,15 @@ TOMMY: And she'd be right, because she was always right. Come on, it's midnight.
 토미: 바한테? 왜 바한테 화가 나?
 지나: 아빠가 늘 거기 있었으니까요. 학교 연극, 발표회, 축구 경기를 다 놓쳤잖아요. 엄마는 왔지만, 아빠는 맥주를 따르고 있었어요.
 토미: 지나…
-지나: 3학년 때 성탄극에서 마리아였는데, 대사가 하나 있었어요. "여관에 방이 없습니다." 아빠를 찾았는데, 아빠는 없었어요.
+지나: 3학년 때 성탄극에서 마리아였는데, 대사가 하나 있었어요. "여관에 방 있나요?" 아빠를 찾았는데, 아빠는 없었어요.
 토미: 그날 밤 기억나. 금요일이었는데, 라몬이 아파서 못 나왔어. 그래서 문을 닫을 수가 없었어.
 지나: 지금은 알지만, 그때는 몰랐어요. 그냥 엄마 옆자리가 비어 있다는 것만 알았어요.
-토미: 내가 거기 있었어야 했는데. 금요일 하루쯤은 바 문을 닫았어야 했어. 미안하다, 얘야. 25년 늦은 사과지만, 너한테 빚진 거야.
+토미: 내가 거기 있었어야 했는데. 금요일 하루쯤은 바 문을 닫았어야 했어. 미안하다, 얘야. 26년 늦은 사과지만, 너한테 꼭 해야 할 사과야.
 지나: 아빠는 최선을 다했어요. 알아요. 우릴 먹여 살리고 있었잖아요. 월세, 학교, 나중엔 엄마 약까지.
 토미: 그래도 넌 여덟 살이었고, 여덟 살짜리는 월세 같은 거 신경 안 써. 빈자리를 신경 쓰지.
 지나: 그래요. 그렇게 말해 줘서 고마워요. 그 말이 필요했는지 몰랐어요. 근데 정말 필요했어요, 아빠.
 토미: 지난 일로 하자. 잊을 필요는 없어, 알았지? 그냥 지난 일로 하자. 장어처럼.
-지나: 장어처럼. 좋아요. 이제 아빠 선물이 있으니까 열어 봐요.
+지나: 장어처럼. 좋아요. 이제 아빠 선물이 있어요. 열어 봐요.
 토미: 이게 뭐야, 액자? 이건… 엄마 카드잖아. 칼라마리 카드. "토미, 손대지 마."
 지나: 바에 걸라고 액자에 넣었어요. 계산대 뒤에 걸어요. 엄마가 늘 아빠한테 잔소리하게요.
 토미: 그럼 영원히 날 부려 먹겠네. 완벽하다, 지나. 고마워.
