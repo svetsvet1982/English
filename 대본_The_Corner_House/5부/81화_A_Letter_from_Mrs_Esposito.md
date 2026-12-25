@@ -54,8 +54,8 @@ GINA: "We had an apartment in Bensonhurst, but the lease was in his name only. A
 GINA: "A woman from church told me about a building in Red Hook and a landlord named Sal. I came here in the rain in March nineteen ninety-five, with one suitcase and Carmine's watch."
 GINA: "Sal looked at me for a long time, and then he said, 'You need a place, and I have a place. Two B. Pay me when you can.' I paid him on the first of every month for thirty-one years, and I was never late, not once."
 EDDIE: Never late, that's right. Sal told me so himself. He said, "The widow in 2B pays before the bank opens."
-GINA: "After that, I made a promise that nobody would ever tell me again that something was not mine. So I wrote everything down: every rule, every date, and every receipt. The clipboard was my armor, and it still is."
-GINA: "Then, in March twenty twenty, the city closed, and everyone stayed inside. I was seventy, and I was alone with a cat. I was afraid to go to the store, because the news said people my age were dying."
+GINA: "After that, I promised myself that nobody would ever again tell me that something was not mine. So I wrote everything down: every rule, every date, and every receipt. The clipboard was my armor, and it still is."
+GINA: "Then, in March twenty twenty, the city shut down, and everyone stayed inside. I was seventy, and I was alone with a cat. I was afraid to go to the store, because the news said people my age were dying."
 GINA: "Every morning for three months, there was a bag at my door with eggs, milk, bread, cat food, and one lemon. Always one lemon. There was never a note, and I never saw who left it."
 TOMMY: ...You knew?
 GINA: "I found out in June, when I opened the door early and saw you running down the stairs. You had a mask on, and you were carrying four more bags: one for Eddie, one for Sal, one for the family in 4A, and one for yourself."
@@ -105,7 +105,7 @@ TASHA: Walter, then? But he just moved in today, so that would be fast.
 GINA: What about Marcus? He knows every delivery worker in Red Hook.
 TOMMY: Marcus has a new employee and a city contract now, so he has no time.
 TASHA: Jesse? He doesn't even live here yet.
-EDDIE: "Someone who knows every name, every price, and every rule." Think about it. Who counts everything? Who ran forty-one times at the pantry?
+EDDIE: "Someone who knows every name, every price, and every rule." Think about it. Who counts everything? Who made forty-one runs at the pantry?
 GINA: Oh no. Diego? He's eleven!
 EDDIE: He turned eleven in February, and he's the runner. He's also our future treasurer, if you ask him.
 TOMMY: An eleven-year-old block association president? Is that even legal?
@@ -137,7 +137,7 @@ TOMMY: You're really enjoying this, aren't you?
 MRS. ESPOSITO: Tommy, I'm seventy-six, and secrets are my last hobby. Let me have one, a good one.
 TOMMY: But you never said anything about the bags, not in seven years.
 MRS. ESPOSITO: Some things you say in letters, not on stairs. Stairs are for knocking.
-TOMMY: Then knock on my door sometimes, not only on Eddie's ceiling. I'm on the second floor too, right across the hall.
+TOMMY: Then knock on my door sometimes, not only on Eddie's floor. I'm on the second floor too, right across the hall.
 MRS. ESPOSITO: Two knocks?
 TOMMY: Two knocks, and I'll knock back, just like Eddie does.
 MRS. ESPOSITO: Then I'll need a bigger system, with a second card. Laminated, of course.
@@ -156,8 +156,8 @@ MRS. ESPOSITO: Not quietly, Tommy. With a clipboard. Very loudly. Goodnight.
 
 - **편지체 표현**
   - *Dear Tommy. I am writing to say…* — "~을 말하려고 이 편지를 씁니다." 편지의 정석 시작.
-  - *I owe you an apology.* — "당신에게 사과할 것이 있습니다."
-  - *I was wrong to compare you to Richie.* — "당신을 리치에게 비교한 것은 잘못이었습니다." *I was wrong to + 동사*.
+  - *I owe you an apology.* — "사과드릴 일이 있습니다."
+  - *I was wrong to compare you to Richie.* — "(토미를) 리치와 비교한 것은 잘못이었습니다." *I was wrong to + 동사*.
   - *I should have said that first.* — "그 말을 먼저 했어야 했습니다."
   - *I will never forget those bags.* — "그 장바구니들을 절대 잊지 못할 겁니다."
   - *Please accept my apology.* — "제 사과를 받아 주세요."
@@ -166,7 +166,7 @@ MRS. ESPOSITO: Not quietly, Tommy. With a clipboard. Very loudly. Goodnight.
 - **The clipboard was my armor.** — "클립보드는 내 갑옷이었다."
 - **That is not corruption. That is love.** — "그건 부패가 아니라 사랑이다."
 - **Pay me when you can.** — 살이 1995년에 한 말. "낼 수 있을 때 내요."
-- **I'm stopping while I love it.** — "좋아할 때 그만두는 거야."
+- **I'm stopping while I still love it.** — "아직 좋아할 때 그만두는 거야."
 - **Stairs are for knocking.** — "계단은 두드리라고 있는 거야."
 - **master of ceremonies (MC)** — 행사 사회자.
 
@@ -194,44 +194,44 @@ MRS. ESPOSITO: Not quietly, Tommy. With a clipboard. Very loudly. Goodnight.
 에디: 그래서 뭐가 들었어? 우리끼리 살짝 미리 알려 줄 수 있어?
 에스포지토 부인: 미리 보기 없어요. 다른 사람들이랑 같이 들어요.
 에디: 내 얘기야?
-에스포지토 부인: 세상 모든 게 당신 얘기는 아니에요, 에디. 어떤 것만 그렇고, 이건 아니에요.
+에스포지토 부인: 세상 모든 게 에디 얘기는 아니에요. 몇 가지만 그렇고, 이건 아니에요.
 지나: 아빠, 이리 좀 와 볼래요? 돌로레스가 아빠한테 편지를 썼는데, 저보고 읽어 달래요.
 토미: 편지? 나한테? 나 뭐 잘못했어? 또 가설 구조물 얘기야?
 에스포지토 부인: 가설 구조물 얘기 아니에요, 토미.
 타샤: 저 나가 있을까요? 사적인 얘기 같은데, 잔은 뒤에서 마저 닦을게요.
 에스포지토 부인: 아니, 타샤, 있어 줘. 회의에서 내가 한 말을 다들 들었으니까, 이것도 다들 들어야지.
 토미: 알았어요, 알았어요, 앉을게요. 읽어, 지나.
-지나: "토미에게. 이사회 회의에서 하지 못한 말을 하려고 이 편지를 씁니다. 당신에게 사과할 것이 있습니다."
-지나: "열흘 전, 당신은 이사회에 3B를 지나와 루카에게 주자고 했지요. 나는 그것이 리치가 한 짓처럼, 가족 먼저, 규칙은 나중처럼 보일 거라고 말했습니다."
-지나: "그렇게 말한 것은 잘못이었습니다. 규칙에 대해서는 틀리지 않았어요. 규칙은 옳았으니까요. 하지만 당신을 리치에게 비교한 것은 잘못이었습니다. 당신은 리치와 전혀 다릅니다."
+지나: "토미에게. 이사회 회의에서 하지 못한 말을 하려고 이 편지를 씁니다. 토미에게 사과할 일이 있습니다."
+지나: "열흘 전, 토미는 이사회에 3B를 지나와 루카에게 주자고 했지요. 나는 그것이 리치가 한 짓처럼, 가족 먼저, 규칙은 나중처럼 보일 거라고 말했습니다."
+지나: "그렇게 말한 것은 잘못이었습니다. 규칙에 대해서는 틀리지 않았어요. 규칙은 옳았으니까요. 하지만 토미를 리치와 비교한 것은 잘못이었습니다. 토미는 리치와 전혀 다릅니다."
 토미: …
-지나: "리치는 빚을 갚으려고 이 건물을 낯선 사람들에게 팔았지만, 당신은 가진 것을 다 걸고, 아무것도 없을 때조차 이 건물을 위해 싸웠습니다. 당신은 딸에게 집을 주고 싶었던 거예요. 그건 부패가 아닙니다. 그건 사랑입니다. 그 말을 먼저 했어야 했습니다."
+지나: "리치는 빚을 갚으려고 이 건물을 낯선 사람들에게 팔았지만, 토미는 가진 것을 다 걸고, 아무것도 없을 때조차 이 건물을 위해 싸웠습니다. 토미는 딸에게 집을 주고 싶었던 거예요. 그건 부패가 아닙니다. 그건 사랑입니다. 그 말을 먼저 했어야 했습니다."
 토미: 돌로레스…
 에스포지토 부인: 쉿. 끝까지 읽게 둬요. 더 있으니까. 두 장이나 돼요.
 지나: "내가 왜 그렇게 규칙에 신경 쓰는지, 왜 클립보드를 들고 다니며 모든 걸 세는지 궁금할지도 모르겠네요. 이 건물 누구에게도 그 이유를 말한 적이 없습니다. 에디에게조차요."
 에디: 맞아, 안 했어. 2005년에 한 번 물어봤는데, 쓰레기 배출 일정으로 화제를 돌리더라고.
 지나: "1994년에 남편 카르미네가 아주 갑자기 세상을 떠났습니다. 퇴근길 지하철에서 심장마비가 왔어요. 쉰한 살이었습니다."
 타샤: 아, 돌로레스. 전혀 몰랐어요.
-지나: "우리는 벤슨허스트에 아파트가 있었지만, 계약서에는 그 사람 이름만 있었습니다. 그가 죽은 뒤 집주인은 30일을 주며 '계약은 당신 것이 아니에요'라고 했지요. MTA에 직장은 있었지만 집이 없었습니다. 나는 마흔넷이었어요."
+지나: "우리는 벤슨허스트에 아파트가 있었지만, 계약서에는 그 사람 이름만 있었습니다. 그가 죽은 뒤 집주인은 30일을 주며 '계약은 부인 것이 아니에요'라고 했지요. MTA에 직장은 있었지만 집이 없었습니다. 나는 마흔넷이었어요."
 지나: "성당의 한 여자분이 레드훅의 건물과 살이라는 집주인 이야기를 해 주었습니다. 1995년 3월, 나는 비를 맞으며 여행 가방 하나와 카르미네의 시계를 들고 이곳에 왔습니다."
 지나: "살은 한참 동안 나를 바라보더니 말했습니다. '집이 필요하시군요. 나한테 집이 있어요. 2B. 낼 수 있을 때 내요.' 나는 31년 동안 매달 1일에 월세를 냈고, 한 번도 늦은 적이 없습니다. 단 한 번도요."
 에디: 한 번도 안 늦었지, 맞아. 살이 직접 말해 줬어. "2B 과부는 은행 문 열기 전에 낸다"고.
-지나: "그 뒤로 나는 다시는 누구도 나에게 무언가가 내 것이 아니라고 말하지 못하게 하겠다고 약속했습니다. 그래서 모든 것을 적었어요. 모든 규칙, 모든 날짜, 모든 영수증. 클립보드는 내 갑옷이었고, 지금도 그렇습니다."
-지나: "그리고 2020년 3월, 도시가 문을 닫았고 모두 집 안에 머물렀습니다. 나는 일흔이었고, 고양이와 단둘이었어요. 뉴스에서 내 나이 사람들이 죽어 간다고 해서 가게에 가는 것도 무서웠습니다."
+지나: "그 뒤로 나는 다시는 누구도 나에게 무언가가 내 것이 아니라고 말하지 못하게 하겠다고 스스로 약속했습니다. 그래서 모든 것을 적었어요. 모든 규칙, 모든 날짜, 모든 영수증. 클립보드는 내 갑옷이었고, 지금도 그렇습니다."
+지나: "그리고 2020년 3월, 도시가 봉쇄되었고 모두 집 안에 머물렀습니다. 나는 일흔이었고, 고양이와 단둘이었어요. 뉴스에서 내 나이 사람들이 죽어 간다고 해서 가게에 가는 것도 무서웠습니다."
 지나: "석 달 동안 매일 아침, 내 문 앞에 장바구니가 있었습니다. 달걀, 우유, 빵, 고양이 사료, 그리고 레몬 하나. 늘 레몬 하나. 쪽지는 한 번도 없었고, 누가 두고 갔는지 끝내 보지 못했습니다."
 토미: …알고 계셨어요?
-지나: "6월에 알게 됐습니다. 아침 일찍 문을 열었다가 계단을 뛰어 내려가는 당신을 봤거든요. 당신은 마스크를 쓰고 장바구니를 네 개 더 들고 있었습니다. 에디 것, 살 것, 4A 가족 것, 그리고 당신 것."
+지나: "6월에 알게 됐습니다. 아침 일찍 문을 열었다가 계단을 뛰어 내려가는 토미를 봤거든요. 토미는 마스크를 쓰고 장바구니를 네 개 더 들고 있었습니다. 에디 것, 살 것, 4A 가족 것, 그리고 토미 자신의 것."
 에디: 토미, 그게 너였어? 그 레몬이? 지금까지 마이클이 플로리다에서 인터넷으로 주문한 줄 알았어.
 토미: 마이클은 인터넷으로 피자도 못 시켜요. 저였어요. 앤젤라가 행운을 빌며 장바구니마다 레몬을 하나씩 넣곤 했거든요. 그래서 저도 계속 그렇게 했어요.
-지나: "토미, 나는 당신에게 한 번도 고맙다고 하지 않았어요. 자존심이 너무 셌거든요. 이제 고맙다고 말합니다. 그 장바구니들을 절대 잊지 못할 거예요. 그 레몬도 절대 잊지 못할 거예요."
-지나: "제 사과를 받아 주세요. 그리고 부탁도 하나 들어주세요. 내일 저녁에 스툽 세일을 준비하고, 토요일이 세일 날입니다. 블록 협회 회장으로서 마지막 세일이 될 거예요. 20년이면 충분하니까요."
+지나: "토미, 나는 한 번도 고맙다고 말하지 않았어요. 자존심이 너무 셌거든요. 이제 고맙다고 말합니다. 그 장바구니들을 절대 잊지 못할 거예요. 그 레몬도 절대 잊지 못할 거예요."
+지나: "내 사과를 받아 주세요. 그리고 부탁도 하나 들어주세요. 내일 저녁에 스툽 세일을 준비하고, 토요일이 세일 날입니다. 블록 협회 회장으로서 마지막 세일이 될 거예요. 20년이면 충분하니까요."
 타샤: 마지막이라고요? 돌로레스, 안 돼요!
-지나: "당신이 사회자를 맡아 주었으면 합니다. 당신은 목소리가 크고 마음도 크지요. 이 일에 필요한 건 그 두 가지뿐입니다."
+지나: "토미가 사회자를 맡아 주었으면 합니다. 토미는 목소리가 크고 마음도 크지요. 이 일에 필요한 건 그 두 가지뿐입니다."
 지나: "감사와 존경을 담아. 돌로레스 에스포지토, 2B. 추신. 레몬 가져와요."
 토미: 돌로레스.
 에스포지토 부인: 제발 날카로운 말은 하지 마요. 그러면 울 거예요.
 토미: 날카로운 말 안 할 거예요. 고맙다고 말할 거고, 저도 미안하다고 말할 거예요.
-에스포지토 부인: 당신이? 대체 뭐가 미안한데요?
+에스포지토 부인: 토미가요? 대체 뭐가 미안한데요?
 토미: 회의에서 화낸 거요. 규칙에 대해서도, 그게 어떻게 보이는지에 대해서도 부인 말이 맞았으니까요. 그날 밤 저는 이사가 아니라 아버지였어요.
 에스포지토 부인: 둘 다였죠. 그건 괜찮아요. 그냥 어려울 뿐이에요.
 토미: 그리고 카르미네 일, 안타까워요. 33년이 지났는데, 전 몰랐어요. 한마디도 안 하셨으니까.
@@ -252,7 +252,7 @@ MRS. ESPOSITO: Not quietly, Tommy. With a clipboard. Very loudly. Goodnight.
 지나: 누구예요?
 에스포지토 부인: 토요일에 말해 줄게. 세일 끝나고, 그 사람이 좋다고 하면.
 토미: "그 사람"? "그"가 누구예요? 아이고, 돌로레스, 말해 줘요.
-에스포지토 부인: 토요일이에요, 토미. 그러니까 참아요. 당신이 사회자니까 제일 먼저 알게 될 거예요.
+에스포지토 부인: 토요일이에요, 토미. 그러니까 참아요. 토미가 사회자니까 제일 먼저 알게 될 거예요.
 토미: 좋아요, 그럼 대답은 예스예요. 사회자 할게요. 큰 목소리랑 레몬 하나 들고요.
 에스포지토 부인: 고마워요. 이제 또 다정한 말 하기 전에 집에 갈래요. 그거 진이 빠지거든요.
 타샤: 좋아요, 그래서 "그"가 누구예요? 새 블록 회장이요? 알아야겠어요. 가십 없이는 못 자거든요.
@@ -261,7 +261,7 @@ MRS. ESPOSITO: Not quietly, Tommy. With a clipboard. Very loudly. Goodnight.
 지나: 마커스는요? 레드훅 배달 기사를 다 알잖아요.
 토미: 마커스는 이제 새 직원에 시 계약까지 있어서 시간이 없어.
 타샤: 제시요? 아직 여기 살지도 않잖아요.
-에디: "모든 이름, 모든 가격, 모든 규칙을 아는 사람." 생각해 봐. 누가 모든 걸 세지? 누가 팬트리에서 마흔한 번 날랐어?
+에디: "모든 이름, 모든 가격, 모든 규칙을 아는 사람." 생각해 봐. 누가 모든 걸 세지? 누가 팬트리에서 마흔한 번이나 뛰어다녔어?
 지나: 어머나. 디에고요? 열한 살이에요!
 에디: 2월에 열한 살이 됐고, 운반 담당이잖아. 본인한테 물어보면 미래의 회계이기도 하고.
 토미: 열한 살짜리 블록 협회 회장? 그게 합법이긴 해요?
@@ -290,12 +290,12 @@ MRS. ESPOSITO: Not quietly, Tommy. With a clipboard. Very loudly. Goodnight.
 에스포지토 부인: 토미, 난 일흔여섯이고, 비밀은 내 마지막 취미예요. 하나쯤은 갖게 해 줘요. 좋은 걸로요.
 토미: 그래도 장바구니 얘기는 한 번도 안 하셨잖아요. 7년 동안이나요.
 에스포지토 부인: 어떤 말은 편지로 하는 거예요. 계단에서가 아니라. 계단은 두드리라고 있는 거예요.
-토미: 그럼 가끔 제 문도 두드려 주세요. 에디네 천장만 말고요. 저도 2층이잖아요. 바로 복도 건너편.
+토미: 그럼 가끔 제 문도 두드려 주세요. 에디네 바닥만 말고요. 저도 2층이잖아요. 바로 복도 건너편.
 에스포지토 부인: 두 번 두드리기?
 토미: 두 번 두드리기. 그러면 저도 두드릴게요. 에디처럼요.
 에스포지토 부인: 그럼 더 큰 시스템이 필요하겠네요. 두 번째 카드도요. 물론 코팅해서.
 토미: 당연히 그러시겠죠. 안녕히 주무세요, 돌로레스.
-에스포지토 부인: 잘 자요, 토미. 레몬 고마워요. 카르미네가 당신을 좋아했을 거예요. 그 사람도 시끄러웠거든요.
+에스포지토 부인: 잘 자요, 토미. 레몬 고마워요. 카르미네가 토미를 좋아했을 거예요. 그 사람도 시끄러웠거든요.
 토미: 카르미네 씨는 무슨 일을 하셨어요? 한 번도 말 안 하셨잖아요.
 에스포지토 부인: 버스를 몰았어요. B61을, 18년 동안.
 토미: B61이요? 월터처럼요?
