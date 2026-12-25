@@ -40,7 +40,7 @@ TOMMY: Without them, there is no bar. Ramón makes the wings. I just take the cr
 GINA: What about insurance?
 TOMMY: Fourteen hundred a month. It went up thirty percent this year.
 GINA: Thirty percent? Why so much?
-TOMMY: The insurance company says the building is old. It's a flood zone, because of Sandy.
+TOMMY: The insurance company says the building is old. And it's in a flood zone, because of Sandy.
 GINA: But that was fourteen years ago!
 TOMMY: Insurance companies never forget, honey.
 GINA: What about electricity and gas?
@@ -57,7 +57,7 @@ GINA: Dad, that's four thousand for the whole month. That's your salary.
 TOMMY: That's my salary. Plus free wings, don't forget.
 GINA: You work seventy hours a week. That's... about fourteen dollars an hour.
 TOMMY: Don't do the math like that. It hurts my feelings.
-GINA: Dad, I make more than that in a week.
+GINA: Dad, I make more than that in two weeks.
 TOMMY: I know you do. That's why I'm proud of you.
 GINA: That's not the point! If something breaks, you have nothing saved.
 TOMMY: If something breaks, I'll fix it, like always.
@@ -71,7 +71,7 @@ TOMMY: Great. Even you're against my coffee now.
 TASHA: Especially me. So? How do the numbers look?
 GINA: Thin. They look very thin.
 TASHA: Thin is normal for a bar, honey. Fat is for banks.
-TOMMY: Okay, enough numbers. Let's talk about the party. It's twenty years on May thirtieth.
+TOMMY: Okay, enough numbers. Let's talk about the party. We celebrate twenty years on May thirtieth.
 TASHA: That's a Saturday! Perfect. So what's the plan?
 TOMMY: Live music from the Ramirez brothers. Free empanadas until nine. And a cake, of course.
 GINA: How much is all that going to cost?
@@ -96,10 +96,10 @@ TOMMY: A few thousand? If I do it, I'll need a loan from the bank.
 TASHA: But if you have twelve more seats in summer, you'll sell more beer. A lot more.
 TOMMY: And if it rains, I'll sell nothing.
 GINA: Then start small, with just the sidewalk. Two tables in front are a lot cheaper.
-TOMMY: Dolores will kill me. "Two feet is two feet."
+TOMMY: Dolores will kill me. "Two feet is still two feet."
 TASHA: Ha! The sign story again.
 GINA: Dad, I'm serious. If you don't grow a little, the numbers will get thinner.
-TOMMY: I hear you, sweetheart. Let me think about it, after the party.
+TOMMY: I hear you, sweetheart. Let me think about it after the party.
 GINA: After the party. Do you promise?
 TOMMY: I promise. Now let's write the invitations.
 TASHA: I'll make a flyer. "The Hook: Twenty Years on the Corner."
@@ -121,7 +121,7 @@ GINA: Is that... Is that Mom's lamp?
 ZOE: I rewired it. It has a new cord, a new switch, and a new socket. Let me plug it in.
 TASHA: Oh my God.
 TOMMY: It works. It's on. It's really on.
-ZOE: It was a loose wire inside the base. That's fifteen years of a loose wire.
+ZOE: It was a loose wire inside the base. Fifteen years, and it was just a loose wire.
 GINA: Dad, are you okay?
 TOMMY: I'm okay. I'm just... Angela was right. It just needed somebody to fix it.
 ZOE: I didn't know it was so important to you. I'm sorry. Do you want it back?
@@ -139,8 +139,8 @@ ZOE: I'll buy two. And I'll bring some people from the glass building.
 TOMMY: The glass building, at my party. Times are really changing.
 ZOE: Is that bad?
 TOMMY: No, it's good. If the new people come in, the old bar stays open.
-GINA: Dad, that's the smartest business plan you've said all day.
-TOMMY: Then write it down on your spreadsheet.
+GINA: Dad, that's the smartest business plan I've heard from you all day.
+TOMMY: Then put it in your spreadsheet.
 ZOE: So where do you want the lamp?
 TOMMY: In the window, right in the middle. So everybody on the corner can see it's on.
 
@@ -183,7 +183,7 @@ TOMMY: In the window, right in the middle. So everybody on the corner can see it
 토미: 난 신발 상자랑 계산기 써. 그리고 잘 돌아가.
 지나: 그래요? 좋아요, 확인해 봐요. 지난달에 돈이 얼마나 들어왔어요?
 토미: 4월에? 3만 8천쯤.
-지나: 3만 8천 달러. 그게 매출이고, 좋아요. 이제, 얼마나 썼어요?
+지나: 3만 8천 달러. 그게 매출이고, 좋아요. 그럼 얼마나 썼어요?
 토미: 월세가 먼저야. 6,500.
 지나: 그거 바 월세예요? 집 말고요?
 토미: 바 월세야. 집은 따로고.
@@ -198,14 +198,14 @@ TOMMY: In the window, right in the middle. So everybody on the corner can see it
 지나: 보험은요?
 토미: 한 달에 1,400. 올해 30% 올랐어.
 지나: 30%요? 왜 그렇게 많이요?
-토미: 보험사가 건물이 낡았대. 침수 지역이라고. 샌디 때문에.
+토미: 보험사가 건물이 낡았대. 그리고 샌디 때문에 침수 지역이래.
 지나: 그건 14년 전 일이잖아요!
 토미: 보험사는 절대 안 잊어, 얘야.
 지나: 전기랑 가스는요?
 토미: 콘 에드가 1,800. 여름엔 더 나와. 냉장고가 하루 종일 돌아가거든.
 지나: 그리고 카드 수수료요? 사람들이 카드로 낼 때?
-토미: 3% 정도. 그러니까… 한 달에 1,100달러. 아무것도 아닌 거에.
-지나: 아무것도 아닌 거라뇨? 아빠, 단말기 값이잖아요.
+토미: 3% 정도. 그러니까… 한 달에 1,100달러. 괜히 나가는 돈이지.
+지나: 괜히라뇨? 아빠, 단말기 쓰는 값이잖아요.
 토미: 손님들한테 팁을 30%나 달라는 단말기 값이지.
 지나: 좋아요. 거기에 주류 면허, 음악 저작권 면허, 수리비… 전부 합계 내 볼게요.
 토미: 해 봐. 벌써 무섭다.
@@ -215,7 +215,7 @@ TOMMY: In the window, right in the middle. So everybody on the corner can see it
 토미: 그게 내 월급이지. 거기에 공짜 윙, 잊지 마.
 지나: 아빠는 일주일에 70시간 일하잖아요. 그럼… 시급 14달러쯤이에요.
 토미: 그렇게 계산하지 마. 마음 아프다.
-지나: 아빠, 난 일주일에 그거보다 더 많이 벌어요.
+지나: 아빠, 전 2주면 그거보다 더 많이 벌어요.
 토미: 알지. 그래서 네가 자랑스러운 거야.
 지나: 그게 요점이 아니잖아요! 뭐가 고장 나면 아빠는 모아 둔 게 없어요.
 토미: 뭐가 고장 나면 고치지. 늘 그랬듯이.
@@ -226,7 +226,7 @@ TOMMY: In the window, right in the middle. So everybody on the corner can see it
 타샤: 특히 내가. 그래서? 숫자는 어때?
 지나: 빠듯해요. 아주 빠듯해 보여요.
 타샤: 바는 원래 빠듯해, 얘. 넉넉한 건 은행이나 그렇지.
-토미: 자, 숫자는 그만. 파티 얘기 하자. 5월 30일이면 20년이야.
+토미: 자, 숫자는 그만. 파티 얘기 하자. 5월 30일에 20주년 축하하는 거야.
 타샤: 토요일이네! 완벽해. 그래서 계획이 뭐야?
 토미: 라미레스 형제의 라이브 음악. 9시까지 엠파나다 공짜. 그리고 당연히 케이크.
 지나: 그거 다 하면 얼마 들어요?
@@ -251,7 +251,7 @@ TOMMY: In the window, right in the middle. So everybody on the corner can see it
 타샤: 그래도 여름에 자리가 열두 개 더 생기면 맥주를 더 팔잖아. 훨씬 더.
 토미: 그리고 비 오면 하나도 못 팔고.
 지나: 그럼 인도만 써서 작게 시작해요. 앞에 테이블 두 개면 훨씬 싸요.
-토미: 돌로레스가 날 죽일 거야. "2피트는 2피트예요."
+토미: 돌로레스가 날 죽일 거야. "2피트도 2피트예요."
 타샤: 하! 또 간판 얘기.
 지나: 아빠, 진지하게요. 조금이라도 키우지 않으면 숫자는 점점 더 빠듯해질 거예요.
 토미: 무슨 말인지 알아, 얘야. 생각해 볼게. 파티 끝나고.
@@ -273,11 +273,11 @@ TOMMY: In the window, right in the middle. So everybody on the corner can see it
 조이: 배선을 새로 했어요. 새 전선, 새 스위치, 새 소켓이에요. 꽂아 볼게요.
 타샤: 세상에.
 토미: 켜진다. 불이 들어왔어. 진짜 들어왔어.
-조이: 받침대 안에서 전선이 헐거웠어요. 15년 동안 헐거운 전선 하나였던 거예요.
+조이: 받침대 안에서 전선이 헐거웠어요. 15년 동안 그냥 헐거운 전선 하나였던 거예요.
 지나: 아빠, 괜찮아요?
 토미: 괜찮아. 그냥… 앤젤라 말이 맞았어. 고쳐 줄 사람만 있으면 됐던 거야.
 조이: 이렇게 소중한 건 줄 몰랐어요. 죄송해요. 다시 가져가실래요?
-토미: 아니요. 당신이 샀으니까 당신 거예요.
+토미: 아니에요. 그쪽이 샀으니까 그쪽 거예요.
 조이: 알겠어요. 그럼 파티 때 빌려드릴게요. 창가에 두세요.
 타샤: 파티 때! 창가에! 완벽하다, 토미.
 지나: 그게 그 특별한 거네요, 아빠. 엄마를 위한 거.
@@ -291,7 +291,7 @@ TOMMY: In the window, right in the middle. So everybody on the corner can see it
 토미: 유리 건물 사람들이 내 파티에. 세상 정말 변하네.
 조이: 그게 안 좋은 거예요?
 토미: 아니, 좋은 거예요. 새 사람들이 들어오면 오래된 바가 문을 닫지 않으니까.
-지나: 아빠, 오늘 하신 말 중에 제일 똑똑한 사업 계획이네요.
+지나: 아빠, 오늘 들은 것 중에 제일 똑똑한 사업 계획이네요.
 토미: 그럼 네 스프레드시트에 적어 둬.
 조이: 그래서 램프는 어디 둘까요?
 토미: 창가에, 한가운데. 모퉁이 사람들이 다 불 켜진 걸 볼 수 있게.
