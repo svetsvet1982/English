@@ -32,7 +32,7 @@ MRS. SHAH: Priya, look at me for a moment. Can I say something before we go down
 PRIYA: Okay.
 MRS. SHAH: When you said you wanted to marry a boy from Ohio, I was worried. When you said you wanted a small wedding, I was angry. When you said "on a pier," I said, "What pier? We have a hall in Edison."
 PRIYA: I remember that very well. You didn't talk to me for three whole days.
-MRS. SHAH: It was four days. But then in March I came to your building for the party, when you bought it, and I saw the neighbors. There was the old man with the cane, the lady with the clipboard, and the boy president.
+MRS. SHAH: It was four days. But then in March I came to the party when you bought the building, and I met the neighbors. There was the old man with the cane, the lady with the clipboard, and the boy president.
 MRS. SHAH: And I thought, "This is a village. My daughter found a village in Brooklyn, like the one I left in Gujarat." That's why I'm not angry anymore.
 PRIYA: Mummy, please don't make me cry right now. My makeup took an hour!
 MRS. SHAH: So cry, and then fix it. That's what makeup is for.
@@ -58,15 +58,15 @@ JESSE: Sam, can I give you some advice? I'm speaking as a man who has never been
 SAM: Is it good advice?
 JESSE: No, but it's short. When she walks down the pier, look at her, and not at the chairs.
 SAM: ...That's actually really good advice.
-TOMMY: It happens about once a year, when Jesse says something smart. I guess today's the day.
+TOMMY: Jesse says something smart about once a year, and I guess today's the day.
 
 [Scene: 4:00 p.m. Valentino Pier. The harbor sparkles. The Statue of Liberty stands in the distance. More than a hundred guests sit on folding chairs of every kind. Eddie stands at the end of the pier with a small book. Sam waits beside him. Diego holds Mango's leash. Priya walks down the pier with her mother.]
 
 EDDIE: Okay, everybody, please sit. Or stand, if you're one of the extra cousins. Welcome to Valentino Pier.
-EDDIE: My name is Eddie O'Neill, and I'm eighty-four years old. Last month, my granddaughter Kayla helped me become an officiant on the internet. It took eleven minutes, and I'm told it's legal.
+EDDIE: My name is Eddie O'Neill, and I'm eighty-four years old. Last month, my granddaughter Kayla helped me become an officiant online. It took eleven minutes, and I'm told it's legal.
 SAM: It's legal, I promise. I checked twice.
 EDDIE: Of course you did. Priya, Sam, I've known you both for six years, since you moved into 4B. I've heard you through the ceiling, arguing about dishes, laughing at two in the morning, and practicing your arguments for the bank.
-EDDIE: This pier is where I worked. Pier Nine is a little north of here, and I was there for forty years. This harbor is also where my Peggy and I used to watch the fireworks. So if anybody is going to get married here, I'm glad it's you.
+EDDIE: This waterfront is where I worked. Pier Nine is a little north of here, and I was there for forty years. This harbor is also where my Peggy and I used to watch the fireworks. So if anybody is going to get married here, I'm glad it's you.
 EDDIE: Sam, you wrote your own vows, so go ahead.
 SAM: Okay, I'm nervous. Priya, I'm an insurance analyst, which means I calculate risk for a living. Before I met you, I avoided risk. Honestly, I avoided almost everything.
 SAM: Then you moved me into a building with a leaking roof and a dying boiler. We had a landlord who wanted us out, and a cat who controls the stairs.
@@ -113,7 +113,7 @@ TESS: Oh, Mrs. Shah, that's beautiful. Priya, Sam, I'm so happy for you.
 MRS. SHAH: Sam, you're a good boy from Ohio, even with your strange cranberries, so take care of my daughter. And Priya, take care of this building, because it took care of you.
 GINA: To family! To every kind of family!
 JESSE: To family! And to cranberries, straight from the can!
-TOMMY: Okay, everybody, the cake comes out in ten minutes! Ramon made it, and it has three layers, and it's Mango-shaped.
+TOMMY: Okay, everybody, save room, because the cake comes out at ten-thirty! Ramon made it, it has three layers, and it's Mango-shaped.
 GINA: Wait, do you mean Mango the dog or mango the fruit?
 TOMMY: Both. It's a mango cake shaped like Mango. Don't ask, because it took him two days.
 TESS: That might be the most Red Hook cake in history.
@@ -130,23 +130,23 @@ PRIYA: I noticed, but I didn't care. You said "I choose you," and that's better.
 JESSE: Can we tell you something? It's a happy night, so maybe it's the right time.
 TESS: Jesse, not tonight. It's their night, not ours.
 PRIYA: Tell us, please. Good news makes good news better.
-JESSE: Okay. Yesterday, we applied for 3B, in the lottery. We did it together, Tess and me.
+JESSE: Okay. Yesterday, we entered the lottery for 3B. We did it together, Tess and me.
 SAM: Together? You two? In one apartment?
 TESS: My lease above the bakery ends in August, and so does his. So we thought, why pay two rents?
 EDDIE: That's the most romantic thing a New Yorker can say. "Why pay two rents?"
 JESSE: We're under the income limit, but barely. Tess makes more than me, much more, and honestly, nurses should.
 PRIYA: Jesse! That's amazing! You'd be on the third floor, right across from Eddie!
 EDDIE: Then I'll hear you through the wall, arguing about dishes and laughing at two in the morning.
-SAM: You know it's a lottery, right? There are already two hundred applications, and maybe more.
+SAM: You know it's a lottery, right? There are already two hundred applications, maybe more.
 JESSE: I know. It's two hundred people and one apartment, so it's not a sure thing.
 TESS: But it's a chance, and we decided together. That's the important part.
 PRIYA: Never sign alone.
 TESS: Never sign alone, even on a lottery form.
-EDDIE: Look at the Statue, all lit up. Look at her. I've been looking at her from this pier for fifty-three years.
+EDDIE: Look at the Statue, all lit up. Look at her. I've been looking at her from this neighborhood for fifty-three years.
 SAM: Eddie, are you okay? You've gotten very quiet.
 EDDIE: I'm happy, son. That's my quiet. Peggy and I got married in a church with a small cake, on a Saturday in May, fifty-two years ago this week.
 PRIYA: This week? Your anniversary is this week?
-EDDIE: May thirty-first, which is Monday, Memorial Day. We picked it because Kelly's, the old bar on Coffey Street, had a free buffet that day, and we were broke.
+EDDIE: May thirty-first, which falls on Monday this year, Memorial Day. Back then we picked it because Kelly's, the old bar on Coffey Street, had a free buffet that Saturday, and we were broke.
 TESS: Eddie, that's the best wedding story I've ever heard.
 EDDIE: It's a good story, and today is a good story too. Come on, let's get the cake before Tommy cuts it with a bread knife.
 
@@ -198,11 +198,11 @@ EDDIE: It's a good story, and today is a good story too. Come on, let's get the 
 프리야: 네.
 샤 여사: 네가 오하이오 남자애랑 결혼하고 싶다고 했을 때 걱정했어. 작은 결혼식을 원한다고 했을 땐 화가 났고. '부두에서'라고 했을 땐 "무슨 부두? 에디슨에 예식장이 있잖아"라고 했지.
 프리야: 아주 잘 기억나요. 꼬박 사흘 동안 저랑 말 안 하셨잖아요.
-샤 여사: 나흘이었어. 그러다 3월에 너희가 건물을 샀을 때 파티하러 네 건물에 갔고, 이웃들을 봤지. 지팡이 짚은 할아버지, 클립보드 든 부인, 그리고 꼬마 회장이 있었어.
+샤 여사: 나흘이었어. 그러다 3월에 너희가 건물을 샀을 때 파티에 갔고, 이웃들을 만났지. 지팡이 짚은 할아버지, 클립보드 든 부인, 그리고 꼬마 회장이 있었어.
 샤 여사: 그리고 생각했어. "이건 마을이구나. 내 딸이 브루클린에서 마을을 찾았구나, 내가 구자라트에 두고 온 마을 같은." 그래서 이제 화 안 나.
 프리야: 엄마, 제발 지금 울리지 마요. 화장하는 데 한 시간 걸렸단 말이에요!
 샤 여사: 그럼 울고, 그다음에 고쳐. 화장은 그러라고 있는 거야.
-마리솔: 3시예요, 에디가 주례 준비 다 됐대요. 듣자 하니 정오부터 준비하고 계셨대요.
+마리솔: 3시예요. 에디 말로는 주례가 준비됐대요. 정오부터 준비돼 있었다나 봐요.
 타샤: 정장 재킷 밑에 초록 스웨터를 입으셨어요. 행운을 위해서래요.
 샘: 여기 112명이 있어요, 제가 세어 봤거든요. 의자는 94개밖에 없으니까 18명은 서 있어야 해요.
 토미: 샘, 숨 쉬어. 18명쯤은 30분 동안 서 있을 수 있어. 사촌들이잖아, 사촌은 유연해.
@@ -221,12 +221,12 @@ EDDIE: It's a good story, and today is a good story too. Come on, let's get the 
 샘: 좋은 조언이야?
 제시: 아니요, 근데 짧아요. 프리야가 부두를 걸어올 때 의자 말고 프리야를 봐요.
 샘: …그거 진짜 좋은 조언이네.
-토미: 1년에 한 번쯤 있는 일이야, 제시가 똑똑한 말을 하는 거. 오늘이 그날인가 보네.
+토미: 제시가 똑똑한 말을 하는 건 1년에 한 번쯤인데, 오늘이 그날인가 보네.
 에디: 자, 여러분, 앉아 주세요. 아니면 서 계세요, 추가로 온 사촌분들이시라면요. 발렌티노 부두에 오신 걸 환영합니다.
-에디: 제 이름은 에디 오닐이고, 여든네 살입니다. 지난달에 손녀 케일라가 인터넷으로 주례 자격을 받게 도와줬어요. 11분 걸렸고, 합법이라고 들었습니다.
+에디: 제 이름은 에디 오닐이고, 여든네 살입니다. 지난달에 손녀 케일라가 도와줘서 온라인으로 주례 자격을 받았어요. 11분 걸렸고, 합법이라고 들었습니다.
 샘: 합법이에요, 장담해요. 두 번 확인했어요.
 에디: 그랬겠지. 프리야, 샘, 너희가 4B로 이사 온 뒤로 둘을 안 지 6년이 됐어. 천장 너머로 다 들었지. 설거지로 다투는 소리, 새벽 2시에 웃는 소리, 은행 가기 전에 말다툼을 연습하는 소리까지.
-에디: 이 부두는 내가 일하던 곳이야. 9번 부두가 여기서 조금 북쪽인데, 거기서 40년을 일했지. 이 항구는 나랑 페기가 불꽃놀이를 보곤 하던 곳이기도 해. 그러니 누군가 여기서 결혼한다면 그게 너희라서 기뻐.
+에디: 이 부둣가가 내가 일하던 곳이야. 9번 부두가 여기서 조금 북쪽인데, 거기서 40년을 일했지. 이 항구는 나랑 페기가 불꽃놀이를 보곤 하던 곳이기도 해. 그러니 누군가 여기서 결혼한다면 그게 너희라서 기뻐.
 에디: 샘, 서약을 직접 썼지. 해 봐.
 샘: 좋아요, 긴장돼요. 프리야, 난 보험 분석가야, 위험을 계산하는 게 직업이지. 널 만나기 전엔 위험을 피했어. 솔직히 거의 모든 걸 피했지.
 샘: 그러다 네가 날 지붕이 새고 보일러가 죽어 가는 건물로 데려왔어. 우릴 내보내고 싶어 하는 집주인도 있었고, 계단을 지배하는 고양이도 있었지.
@@ -240,7 +240,7 @@ EDDIE: It's a good story, and today is a good story too. Come on, let's get the 
 프리야: 그래도 매일 아침 우린 같은 문으로 나가고, 매일 밤 그 문으로 돌아와. 중요한 방향은 그것 하나야. 집.
 프리야: 레드훅에서도, 에디슨에서도, 꼭 가야 한다면 오하이오에서도 사랑하겠다고 약속해. 그리고 깡통 크랜베리 소스를 사게 해 주겠다고 약속해. 단, 1년에 한 번만.
 샘: 1년에 한 번. 경고하는데, 그건 구속력 있는 합의야.
-에디: 이제 반지요. 디에고? 반지 운반자 준비됐니?
+에디: 이제 반지 순서입니다. 디에고? 반지 운반자 준비됐니?
 디에고: 망고! 이리 와! 앉아! 착하지! 반지는 목줄에 달린 작은 주머니 안에 있고, 리본으로 묶었어요.
 에디: 아주 전문적이네. 고마워, 망고, 그리고 고마워, 디에고. 청소년 회장이 반지 담당까지 하는구나.
 디에고: 네, 이번 주에 엄청 바빠요.
@@ -252,7 +252,7 @@ EDDIE: It's a good story, and today is a good story too. Come on, let's get the 
 샤 여사: 키스! 키스! 드디어! 몇 년 동안 이날만 기다렸어!
 지나: 여러분, 잠깐 주목해 주실래요? 신랑 들러리가 축사를 하겠습니다!
 토미: 난 들러리가 아니야. 샘이 '음식 담당 들러리'를 해 달라고 했는데, 그건 완전히 다른 일이야.
-지나: 그 정도면 비슷해요, 아빠. 해요!
+지나: 그 정도면 됐어요, 아빠. 어서요!
 토미: 좋아. 샘을 안 지 6년이 됐어요. 처음 왔을 때 맥주를 시키더니 알코올 도수가 얼마냐고 소수점 둘째 자리까지 물었어요.
 토미: 생각했죠. "이 친구는 절대 레드훅에 안 맞겠다." 틀렸어요. 올해 이 친구가 스프레드시트로 레드훅을 구했어요. 색깔까지 넣은 걸로요.
 토미: 그리고 프리야는 첫 주에 와서 내 커피로 배수관을 청소해도 되겠다고 했어요. 맞는 말이었죠, 프리야는 늘 옳으니까. 샘, 익숙해지는 게 좋을 거야.
@@ -261,21 +261,21 @@ EDDIE: It's a good story, and today is a good story too. Come on, let's get the 
 지나: 프리야와 샘을 위하여!
 제시: 프리야와 샘을 위하여! 그리고 브루클린 최고의 반지 운반자, 망고를 위하여!
 토미: 샤 여사님, 행복한 두 사람에게 한 말씀 하시겠어요?
-샤 여사: 네, 고마워요, 토미. 그나저나 당신 커피 끔찍해요. 오늘 아침에 한 잔 마셨는데 아직도 잠이 안 와요.
-토미: 다들 그래서 익숙해요. 말씀하세요.
+샤 여사: 네, 고마워요, 토미. 그런데 커피는 끔찍하더군요. 오늘 아침에 한 잔 마셨는데 아직도 잠이 안 와요.
+토미: 다들 그러시니 익숙해요. 어서 말씀하세요.
 샤 여사: 1990년에 남편과 나는 가방 두 개를 들고 구자라트에서 와서 에디슨에 작은 약국을 열었어요. 하루 열두 시간, 일주일 내내, 30년 동안 일했죠.
 샤 여사: 학예회며 생일이며 모든 걸 놓쳤어요. 늘 계산대 뒤에서 알약을 세고 돈을 셌으니까요. 프리야가 공부할 수 있게, 작은 계산대 뒤가 아니라 큰 병원의 약사가 될 수 있게 그렇게 한 거예요.
 샤 여사: 남편은 3년 전에 세상을 떠났는데, 오늘 정말 자랑스러워했을 거예요. 늘 그랬거든요. "우리 딸은 좋은 사람들을 찾을 거야." 오늘 그 좋은 사람들이 보여요. 112명 모두요.
-테스: 아, 샤 여사님, 아름다워요. 프리야, 샘, 정말 잘됐다.
+테스: 아, 샤 여사님, 정말 아름다운 말씀이에요. 프리야, 샘, 정말 잘됐다.
 샤 여사: 샘, 넌 오하이오에서 온 좋은 애야, 이상한 크랜베리를 좋아하긴 해도. 그러니 내 딸 잘 부탁해. 그리고 프리야, 이 건물 잘 돌봐. 이 건물이 널 돌봐 줬으니까.
 지나: 가족을 위하여! 모든 종류의 가족을 위하여!
 제시: 가족을 위하여! 그리고 깡통에서 바로 나온 크랜베리를 위하여!
-토미: 자, 여러분, 10분 뒤에 케이크 나와요! 라몬이 만들었는데, 3단이고 망고 모양이에요.
+토미: 자, 여러분, 배 좀 남겨 둬요, 케이크는 10시 반에 나와요! 라몬이 만들었는데, 3단이고 망고 모양이에요.
 지나: 잠깐, 개 망고요, 과일 망고요?
 토미: 둘 다. 망고 모양으로 만든 망고 케이크야. 묻지 마, 이틀 걸렸대.
 테스: 역사상 가장 레드훅다운 케이크일지도 몰라요.
 제시: 꼬리부터 먹어도 돼요? 아니면 결혼식에서 그건 무례한가요?
-프리야: 여기 있었네! 사방으로 찾았잖아, 케이크 곧 나와.
+프리야: 여기 있었네! 한참 찾았잖아, 케이크 곧 나와.
 테스: 바람 좀 쐬고 싶었어. 제시가 토미 축사에 울고, 그다음엔 어머니 말씀에 울고, 그다음엔 크랜베리 소스에 울었거든.
 제시: 크랜베리 소스는 감동적이었어! 깡통 줄무늬가 그대로 있었잖아!
 샘: 에디, 정말 고마워요. 완벽한 주례였어요, 그냥 하는 말 아니에요.
@@ -283,23 +283,23 @@ EDDIE: It's a good story, and today is a good story too. Come on, let's get the 
 프리야: 저는 알았어요, 근데 상관없었어요. "당신을 택합니다"라고 하셨잖아요. 그게 더 좋아요.
 제시: 우리 하나 말해도 돼요? 행복한 밤이니까 지금이 딱 좋은 때일지도 몰라요.
 테스: 제시, 오늘은 말고. 우리 밤이 아니라 두 사람의 밤이잖아.
-프리야: 말해 줘, 제발. 좋은 소식은 좋은 소식을 더 좋게 만들어.
-제시: 좋아요. 어제 추첨으로 3B를 신청했어요. 같이 했어요, 테스랑 저랑요.
+프리야: 말해 줘, 제발. 좋은 소식은 겹칠수록 더 좋잖아.
+제시: 좋아요. 어제 3B 추첨에 신청했어요. 같이 했어요, 테스랑 저랑요.
 샘: 같이? 둘이? 한 집에?
-테스: 빵집 위 내 계약이 8월에 끝나는데, 제시 것도 그래요. 그래서 생각했죠, 왜 월세를 두 번 내?
+테스: 빵집 위층 내 집 계약이 8월에 끝나는데, 제시도 그래. 그래서 생각했지, 왜 월세를 두 번 내?
 에디: 그게 뉴요커가 할 수 있는 가장 로맨틱한 말이야. "왜 월세를 두 번 내?"
 제시: 소득 상한 아래예요, 아슬아슬하게요. 테스가 저보다 훨씬 많이 버는데, 솔직히 간호사는 그래야죠.
-프리야: 제시! 대단하다! 3층이 되는 거잖아, 에디 바로 맞은편!
+프리야: 제시! 대단하다! 3층에 살게 되는 거잖아, 에디 바로 맞은편!
 에디: 그럼 벽 너머로 너희가 설거지로 다투고 새벽 2시에 웃는 소리가 들리겠네.
-샘: 추첨인 거 알지? 신청서가 벌써 200장이 넘고, 더 많을 수도 있어.
+샘: 추첨인 거 알지? 신청서가 벌써 200장이야, 더 될 수도 있고.
 제시: 알아요. 200명에 집 하나니까 확실한 건 아니에요.
 테스: 그래도 기회잖아, 그리고 같이 결정했어. 그게 중요한 거야.
 프리야: 절대 혼자 서명하지 않기.
 테스: 절대 혼자 서명하지 않기, 추첨 신청서라도.
-에디: 저 자유의 여신상 좀 봐, 불이 다 켜졌어. 저것 좀 봐. 이 부두에서 53년째 저 여신상을 보고 있어.
+에디: 저 자유의 여신상 좀 봐, 불이 다 켜졌어. 저것 좀 봐. 이 동네에서 53년째 저 여신상을 보고 있어.
 샘: 에디, 괜찮으세요? 아주 조용해지셨어요.
-에디: 행복한 거야, 젊은이. 그게 내 조용함이야. 페기랑 난 52년 전 이번 주, 5월의 어느 토요일에 작은 케이크 하나랑 성당에서 결혼했어.
+에디: 행복한 거야, 젊은이. 난 행복하면 이렇게 조용해. 페기랑 난 52년 전 이번 주, 5월의 어느 토요일에 작은 케이크 하나랑 성당에서 결혼했어.
 프리야: 이번 주요? 결혼기념일이 이번 주예요?
-에디: 5월 31일, 월요일, 메모리얼 데이야. 그날로 고른 건 커피 스트리트의 옛날 바 켈리네가 그날 공짜 뷔페를 했기 때문이야. 우린 돈이 없었거든.
+에디: 5월 31일, 올해는 월요일, 메모리얼 데이야. 그때 그날로 고른 건 커피 스트리트의 옛날 바 켈리네가 그 토요일에 공짜 뷔페를 했기 때문이야. 우린 돈이 없었거든.
 테스: 에디, 제가 들어 본 결혼 이야기 중에 최고예요.
 에디: 좋은 이야기지, 그리고 오늘도 좋은 이야기야. 자, 토미가 빵 칼로 자르기 전에 케이크 먹으러 가자.
