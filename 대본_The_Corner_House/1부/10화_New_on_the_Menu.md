@@ -46,7 +46,7 @@ TOMMY: Salty food means more beer. Now you're talking business.
 TASHA: And maybe a new wing sauce, too. Honey and hot sauce, so it's sweet and spicy.
 TOMMY: Honey-hot wings. I like the sound of that.
 TASHA: So let's do a tasting tonight, before we put anything on the board.
-TOMMY: A tasting? And who's going to taste it?
+TOMMY: A tasting? And who's going to taste everything?
 TASHA: The experts, of course. Gina, Marcus, and Eddie. It's free food, so they'll come.
 TOMMY: Free food? Of course they'll come.
 
@@ -62,7 +62,7 @@ TOMMY: I said "not too honest." There's a big difference.
 TASHA: First, we have the empanadas. Be careful, because they're hot.
 MARCUS: Oh, wow. That's really good. The outside is so crispy.
 GINA: And the inside is juicy. What's that flavor? It's a little bit sweet.
-TASHA: That's raisins, just a few. And olives, so it's sweet and salty together.
+TASHA: Those are raisins, just a few. And olives, so it's sweet and salty together.
 EDDIE: Raisins? In meat? Well, that's... interesting.
 TASHA: Is that interesting good, or interesting bad?
 EDDIE: Let me take another bite... Interesting good. Actually, it's very good.
@@ -102,7 +102,7 @@ GINA: Six. They're too spicy for me. Maybe use less hot sauce and more honey?
 EDDIE: Three. I can't feel my tongue anymore.
 TOMMY: So they're too hot for some people. Okay, we'll make two versions, mild and hot.
 TASHA: Good idea. We'll call them the "Eddie" and the "Marcus."
-EDDIE: I want my name on the mild one. That's fine with me.
+EDDIE: Fine, put my name on the mild one. I'm too old for fire.
 TASHA: And here's the last one, mozzarella sticks. But with Wisconsin cheese, not Italian.
 GINA: Do people really notice the difference?
 TOMMY: That's the big question. So taste them and tell me.
@@ -110,7 +110,7 @@ MARCUS: They taste... like mozzarella sticks. They're good, just normal.
 GINA: They're a little less creamy than before. But it's fine.
 EDDIE: I like these better than the pickles. I'll give them a seven.
 TOMMY: Seven is good. So nobody misses the Italian cheese?
-GINA: Honestly, Dad, nobody can tell. Inside fried bread, cheese is just cheese.
+GINA: Honestly, Dad, nobody can tell. Once it's fried, cheese is just cheese.
 TOMMY: Well, don't tell your nonna in heaven you said that.
 
 [Scene: After the tasting. Tommy and Tasha at the chalkboard.]
@@ -118,7 +118,7 @@ TOMMY: Well, don't tell your nonna in heaven you said that.
 MARCUS: So what are the prices going to be, Tommy?
 TOMMY: Empanadas are three for ten. Fried pickles are eight, and wings are fourteen.
 GINA: Fourteen dollars for wings? They were only twelve last year.
-TOMMY: Chicken went up. Everything went up, so I have to.
+TOMMY: Chicken went up. Everything went up, so my prices go up too.
 MARCUS: You should sell these on the delivery apps. People would order them every night.
 TOMMY: The apps take thirty percent. Thirty! And for what? For a guy on a bike.
 MARCUS: Hey, those guys on bikes are my customers.
@@ -165,7 +165,7 @@ TASHA: It's perfect. She'd be so proud. She'd also ask for her cut.
 
 ## 낭독 포인트 (낭독하지 않음)
 
-- **형용사 강세로 감정 싣기**: *That's **really** good. / **So** crispy. / That's **very** hot.* 강조어(really, so, very)를 크게, 길게.
+- **형용사 강세로 감정 싣기**: *That's **really** good. / **So** crispy. / That's **very** smart.* 강조어(really, so, very)를 크게, 길게.
 - **let me**는 [레미]로 붙는다: *Let me try* [레미 츄라이], *Let me see* [레미 씨], *let me do the math* [레미 두 더 매쓰].
 - **empanadas** [엠파**나**다스], **sofrito** [소**프리**토], **abuela** [아**부**엘라] — 스페인어 단어는 원어 강세대로.
 - **mozzarella** [마처**렐**라] — 미국식은 [마쩌렐라]에 가깝게.
@@ -176,12 +176,12 @@ TASHA: It's perfect. She'd be so proud. She'd also ask for her cut.
 
 ## 한글 해석
 
-타샤: 토미, 왜 그래? 메츠가 또 진 사람 얼굴이야.
+타샤: 토미, 왜 그래? 메츠가 또 진 것 같은 얼굴이네.
 토미: 그보다 심해. 식자재 업체에서 온 이 명세서 좀 봐.
 타샤: 어디 보자. 파르메산 치즈… 잠깐. 지난달보다 20%나 비싸네.
 토미: 22%야. 치즈가 이탈리아산이라 또 관세 때문이지.
 타샤: 그럼 올리브유는?
-토미: 그것도 이탈리아산이라 그것도 올랐어. 멕시코 아보카도도 마찬가지고.
+토미: 그것도 이탈리아산이라 올랐지. 멕시코 아보카도도 마찬가지고.
 타샤: 그럼 과카몰리는 이제 끝이라는 거야?
 토미: 과카몰리는 이제 사치품이야. 캐비어처럼.
 타샤: 모차렐라 스틱은? 사람들 그거 진짜 좋아하잖아.
@@ -198,14 +198,14 @@ TASHA: It's perfect. She'd be so proud. She'd also ask for her cut.
 토미: 만드는 데 비싸?
 타샤: 전혀. 밀가루, 다진 소고기, 양파, 피망만 있으면 돼. 하나에 1달러쯤?
 토미: 그럼 우리는… 하나에 4달러에 팔고?
-타샤: 세 개에 10달러. 사람들은 좋은 할인을 좋아해.
+타샤: 세 개에 10달러. 사람들은 싸게 사는 거 좋아해.
 토미: 좋아, 마음에 들어. 또 뭐 있어?
 타샤: 피클 튀김. 싸고, 짜고, 그거 먹으면 사람들이 맥주를 더 마셔.
 토미: 짠 음식은 맥주가 더 팔린다는 거지. 이제야 장사 얘기가 되네.
 타샤: 그리고 새 윙 소스도 하면 어때. 꿀이랑 핫소스, 그러니까 달고 매운 거.
 토미: 허니핫 윙. 이름 좋다.
 타샤: 그럼 오늘 밤에 시식회 하자. 칠판에 뭐 올리기 전에.
-토미: 시식회? 근데 누가 맛을 봐?
+토미: 시식회? 근데 누가 다 맛을 봐?
 타샤: 당연히 전문가들이지. 지나, 마커스, 에디. 공짜 음식이니까 올 거야.
 토미: 공짜 음식? 당연히 오지.
 지나: 좋아요, 아빠. 이거 때문에 일찍 퇴근했어요. 맛있어야 할 거예요.
@@ -214,7 +214,7 @@ TASHA: It's perfect. She'd be so proud. She'd also ask for her cut.
 타샤: 자, 여러분, 규칙은 이거예요. 다 맛보고 1부터 10까지 점수를 주세요.
 토미: 그리고 솔직하게. 근데 너무 솔직하진 말고.
 지나: 아빠, 방금 "솔직하게"라면서요.
-토미: "너무 솔직하진 말고"라고 했잖아. 그건 완전 달라.
+토미: "너무 솔직하진 말고"라고 했잖아. 그 둘은 완전 달라.
 타샤: 첫 번째는 엠파나다예요. 뜨거우니까 조심해요.
 마커스: 오, 와. 진짜 맛있다. 겉이 엄청 바삭해요.
 지나: 그리고 속은 촉촉하고. 이 맛은 뭐지? 약간 달아요.
@@ -237,13 +237,13 @@ TASHA: It's perfect. She'd be so proud. She'd also ask for her cut.
 타샤: 그래서 몇 점 줄 거예요, 에디?
 에디: 5점. 차라리 그냥 피클이 낫겠어. 병에서 바로 꺼낸 거.
 마커스: 뭐, 전 좋아요. 맥주랑 딱이에요. 저는 8점.
-토미: 장사엔 좋지. 짠 음식은 목마른 손님을 만들거든.
+토미: 장사엔 좋지. 짠 거 먹으면 손님들이 목마르거든.
 지나: 아주 영리하네요, 아빠. 그리고 좀 사악하기도 하고요.
 토미: 그게 바 장사야, 얘야.
 타샤: 자, 세 번째는 허니핫 윙이에요.
 마커스: 이제 좀 얘기가 되네. 하나 먹어 볼게요… 오. 오, 맵다.
 지나: 매워요? 진짜? 난 아무 느낌도 없는데… 잠깐. 세상에. 물!
-타샤: 매운 건 나중에 와. 그게 비법이야. 처음엔 달고, 그다음에 불이야.
+타샤: 매운 건 나중에 와. 그게 비법이야. 처음엔 달고, 그다음엔 불이 나.
 에디: 나도 하나 먹어 볼게. 작은 걸로 하나만.
 토미: 조심해요, 에디. 심장 생각하셔야죠.
 에디: 내 심장은 60년 동안 메츠도 견뎠어. 윙 하나쯤은 견디지.
@@ -255,23 +255,23 @@ TASHA: It's perfect. She'd be so proud. She'd also ask for her cut.
 타샤: 자, 점수 주세요. 윙은 어때요?
 마커스: 9점. 매운데 멈출 수가 없어요.
 지나: 6점. 저한텐 너무 매워요. 핫소스는 줄이고 꿀은 더 넣으면 어때요?
-에디: 3점. 혀에 감각이 더는 없어.
+에디: 3점. 이제 혀에 감각이 없어.
 토미: 그러니까 어떤 사람들한텐 너무 맵다는 거지. 좋아, 두 가지로 만들자. 순한 맛이랑 매운맛.
 타샤: 좋은 생각. 이름은 "에디"랑 "마커스"로 하자.
-에디: 순한 맛에 내 이름 붙여. 난 그거면 괜찮아.
+에디: 좋아, 순한 맛에 내 이름 붙여. 불 같은 맛은 이 나이엔 무리야.
 타샤: 그리고 이게 마지막, 모차렐라 스틱이에요. 근데 이탈리아산 말고 위스콘신 치즈로 했어요.
 지나: 사람들이 정말 차이를 알아요?
-토미: 그게 큰 문제지. 그러니까 먹어 보고 말해 줘.
-마커스: 맛은… 모차렐라 스틱 맛이에요. 맛있어요, 그냥 평범해요.
+토미: 그게 관건이지. 그러니까 먹어 보고 말해 줘.
+마커스: 맛은… 모차렐라 스틱 맛이에요. 맛있긴 한데 그냥 평범해요.
 지나: 전보다 좀 덜 크리미해요. 그래도 괜찮아요.
 에디: 난 이게 피클보다 좋아. 7점 줄게.
 토미: 7점이면 괜찮지. 그럼 이탈리아 치즈 아쉬워하는 사람 없어?
-지나: 솔직히, 아빠, 아무도 몰라요. 튀긴 빵 속에 들어가면 치즈는 그냥 치즈예요.
+지나: 솔직히, 아빠, 아무도 몰라요. 일단 튀기면 치즈는 그냥 치즈예요.
 토미: 그래도 하늘에 계신 할머니한텐 그 말 하지 마라.
 마커스: 그래서 가격은 어떻게 돼요, 토미?
 토미: 엠파나다는 세 개에 10달러. 피클 튀김은 8달러, 윙은 14달러.
 지나: 윙이 14달러요? 작년엔 12달러밖에 안 했잖아요.
-토미: 닭값이 올랐어. 다 올랐으니까 어쩔 수 없어.
+토미: 닭값이 올랐어. 다 올랐으니까 우리 가격도 올려야지.
 마커스: 이거 배달 앱에서 팔아요. 사람들이 매일 밤 시킬 거예요.
 토미: 앱은 30%를 떼 가. 30%! 그것도 뭐 때문에? 자전거 타는 사람 한 명 때문에.
 마커스: 저기요, 그 자전거 타는 사람들이 제 손님이에요.
