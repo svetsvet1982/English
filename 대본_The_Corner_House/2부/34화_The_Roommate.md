@@ -22,9 +22,9 @@ JESSE: Sure, Leo. What's up? You look really serious for a Tuesday morning.
 LEO: It's the sink. It's full again, and I can't even fill the kettle for my tea.
 JESSE: Okay... but those aren't my dishes, so I'm not sure why you're telling me.
 LEO: They're not mine either, and I'm getting tired of washing everybody's stuff.
-JESSE: Leo, that's your pan. It's the one with the eggs from yesterday, which you left there after breakfast.
+JESSE: Leo, that's your pan. It's the one you made eggs in yesterday and left there after breakfast.
 LEO: The pan, okay, I'll give you the pan. But the mugs? There are four mugs in there, and those are yours.
-JESSE: I did wash my mugs. I washed them last night, right before bed, because I always wash my mugs.
+JESSE: I did wash my mugs. I washed them last night, right before bed. I always wash my mugs.
 LEO: Then whose are they? They didn't walk into the sink by themselves.
 JESSE: I don't know. Maybe they're Megan's, or maybe they're yours, because you drink tea all day long.
 LEO: I drink tea from one mug, the green one. I wash it after every cup and use it again, so it's never in the sink.
@@ -36,7 +36,7 @@ JESSE: You told me I could use it when I moved in. Megan said we all share it, t
 LEO: We share it, yes. But you had papers everywhere, and you were typing so loud that I could hear it through my door.
 JESSE: Typing loud? How do you type loud? It's a keyboard, not a drum.
 LEO: You hit the keys like they owe you money.
-JESSE: I was writing a complaint for my friend about his rent, and I had to get every number exactly right. It was important.
+JESSE: I was working on a rent complaint for my friend, and I had to get every number exactly right. It was important.
 LEO: My calls were important too. My boss heard your typing, and she asked me if I was working in a factory.
 JESSE: Okay, I'm sorry about that, I really am. I didn't know you had calls yesterday.
 LEO: It's on the calendar on the fridge. I write all my calls there so that everybody knows when I need quiet.
@@ -46,7 +46,7 @@ JESSE: Nobody told me about the calendar, and I can't read through a pizza menu.
 LEO: It's... I guess it's hidden. Okay. That's partly my fault.
 JESSE: Partly.
 LEO: Partly. Look, I'm not trying to fight with you. I just need quiet from ten to two on weekdays, because that's when most of my meetings are.
-JESSE: Ten to two. I can go to the library then, or I can sit at the bar, since Tommy never minds.
+JESSE: Ten to two. I can go to the library then, or I can sit at the bar. Tommy never minds.
 LEO: Thanks. That would help a lot, and my boss will be very happy too.
 JESSE: And can you do something for me in return?
 LEO: What is it? Just tell me.
@@ -62,7 +62,7 @@ LEO: Okay, okay. I'll wash it now, before my first call starts.
 MEGAN: Okay, guys, the Con Ed bill came today. Are you ready, or do you want to sit down first?
 LEO: How bad is it? Just tell me the number.
 MEGAN: It's three hundred and twenty dollars, and that's just for July.
-JESSE: Three twenty? For one month? When I asked about bills, you said it's usually eighty each!
+JESSE: Three twenty? For one month? When I asked about bills, you said it was usually eighty each!
 MEGAN: In winter, yes, it's about that. But in July, with the heat wave and the AC running every day, it's a lot higher.
 LEO: So that's a hundred and seven each, if we split it three ways.
 JESSE: Wait. Split three ways equally? I've only been here since August first, and this is the July bill.
@@ -76,8 +76,8 @@ JESSE: She's not my girlfriend. We've only been on four dates, so it's way too e
 LEO: Four dates and three nights here this week. In my book, that's a girlfriend.
 MEGAN: Leo...
 LEO: What? The rule is two nights a week, max. We all agreed on that during the video call.
-JESSE: She's only stayed over three times total. It's not three times this week, so you're counting wrong.
-LEO: Monday, Wednesday, and Friday. That's three, and they were all this week.
+JESSE: She's only stayed over three times, total. Not three times this week, so you're counting wrong.
+LEO: Monday, Tuesday, and Thursday. That's three, and they were all this week.
 JESSE: On Monday she came at midnight, after a twelve-hour shift. That doesn't count.
 LEO: Why doesn't it count? She slept here, didn't she?
 JESSE: Because she was asleep in two minutes. She didn't use anything, and she was gone before you even woke up.
@@ -85,7 +85,7 @@ LEO: She used the shower for twenty minutes. That's hot water, and hot water mea
 JESSE: She works in an ER! She was covered in... hospital stuff, so of course she needed a shower!
 MEGAN: Okay. Stop. Both of you. We're going to have a house meeting, a real one, right now.
 LEO: Now? Can't we do it tomorrow, when everybody is less tired?
-MEGAN: Yes, now. Sit down, and everybody puts their phones on the table, face down.
+MEGAN: Yes, now. Sit down, everybody, and put your phones on the table, face down.
 JESSE: Okay, I'm sitting, and my phone is on the table.
 LEO: Fine, I'm sitting. My phone is down.
 MEGAN: Rule one: we say what bothers us, calmly, and nobody blames anybody. Leo, you go first.
@@ -103,15 +103,15 @@ LEO: And there's my computer. I'm a developer, so it runs all day too, and somet
 MEGAN: So the biggest part of the bill might actually be... Leo's room.
 LEO: Hm. Okay, maybe you're right. I never really thought about it like that.
 JESSE: I'm not trying to blame you. I just think equal isn't always fair, especially when people use very different amounts.
-MEGAN: That's a good point. What if we split the electric bill differently? Leo pays a little more because of the AC and the computer.
+MEGAN: That's a good point. What if we split the electric bill differently? Leo could pay a little more because of the AC and the computer.
 LEO: How much more are we talking about here?
 MEGAN: Forty percent for you, thirty for me, and thirty for Jesse.
-LEO: Forty. Okay, I can live with that. But only if Tess stays two nights a week, max, like we agreed.
+LEO: Forty. Okay, I can live with that. But only if Tess sticks to two nights a week, max, like we agreed.
 JESSE: Two nights is fair, and I'll tell her tonight.
 MEGAN: And if she comes after a shift, she can shower. Leo, come on. She's a nurse, and she spends all day saving lives.
 LEO: Fine. Nurses can shower. I'm not a monster.
 JESSE: Thank you. I really mean it.
-MEGAN: Next is the dishes. I'm making a chart, and every person gets their own days for dishes and trash.
+MEGAN: Next, the dishes. I'm making a chart, and everybody gets their own days for dishes and trash.
 LEO: A chart? Like in kindergarten, with gold stars?
 MEGAN: Kindergartens work. Adults don't. That's why I'm making a chart, and yes, maybe there will be stars.
 JESSE: I'll take Monday and Thursday, if that's okay with everybody.
@@ -128,7 +128,7 @@ MEGAN: Leo!
 LEO: I'm joking! Hi, Tess. Come in. We were just talking about... schedules.
 TESS: Uh-oh. Were you talking about me? You all look a little guilty.
 JESSE: A little. The house rule is two nights a week. Is that okay with you?
-TESS: Of course it is. I'm so sorry, because I didn't know about the rule. Next week, you can come to my place instead, since I live alone.
+TESS: Of course it is. I'm so sorry, I didn't know about the rule. I live alone, so next week you can come to my place instead.
 LEO: Wait, you live alone? In Brooklyn? How is that even possible?
 TESS: It's a tiny studio above a bakery. It smells like fresh bread every morning, which makes up for the size.
 MEGAN: That sounds amazing. I'd get up early every single day for that smell.
@@ -179,7 +179,7 @@ JESSE: Gerald! In my shoe! Okay, new rule: Gerald gets two nights a week in my s
 레오: 싱크대요. 또 꽉 차서 차 끓일 주전자에 물도 못 받겠어요.
 제시: 네… 근데 그거 제 그릇이 아니라서, 왜 저한테 말하시는지 잘 모르겠어요.
 레오: 제 것도 아니에요. 그리고 다른 사람 거 설거지하는 것도 이제 지쳤어요.
-제시: 레오, 저건 레오 프라이팬이잖아요. 어제 달걀 해 먹고 아침 먹은 다음에 거기 둔 거요.
+제시: 레오, 저건 레오 프라이팬이잖아요. 어제 아침에 달걀 해 먹고 거기 그냥 둔 거요.
 레오: 프라이팬은, 그래요, 인정할게요. 근데 머그컵은요? 머그컵이 네 개 있는데, 그건 제시 거잖아요.
 제시: 제 머그컵은 씻었다니까요. 어젯밤 자기 직전에 씻었어요. 전 늘 머그컵 씻거든요.
 레오: 그럼 누구 거예요? 머그컵이 혼자 걸어서 싱크대에 들어간 건 아니잖아요.
@@ -193,7 +193,7 @@ JESSE: Gerald! In my shoe! Okay, new rule: Gerald gets two nights a week in my s
 레오: 같이 쓰는 건 맞죠. 근데 사방에 종이를 펼쳐 놓고, 타자를 너무 시끄럽게 쳐서 제 방문 너머까지 들렸어요.
 제시: 타자를 시끄럽게요? 타자를 어떻게 시끄럽게 쳐요? 키보드지 드럼이 아니잖아요.
 레오: 자판이 돈이라도 떼먹은 것처럼 두드리던데요.
-제시: 친구 월세 문제로 이의 제기서를 쓰고 있었는데, 숫자를 하나하나 정확하게 맞춰야 했어요. 중요한 거였어요.
+제시: 친구 월세 이의 제기 준비를 하고 있었는데, 숫자를 하나하나 정확하게 맞춰야 했어요. 중요한 거였어요.
 레오: 제 통화도 중요했어요. 상사가 제시 타자 소리를 듣고는 저보고 공장에서 일하냐고 묻더라고요.
 제시: 아, 그건 미안해요, 진심으로요. 어제 통화가 있는 줄 몰랐어요.
 레오: 냉장고에 있는 일정표에 있잖아요. 제가 조용해야 할 때를 다들 알 수 있게 통화 일정을 전부 거기 적어 놔요.
@@ -216,7 +216,7 @@ JESSE: Gerald! In my shoe! Okay, new rule: Gerald gets two nights a week in my s
 메건: 자, 여러분, 오늘 콘에드 요금 나왔어요. 준비됐어요, 아니면 먼저 앉을래요?
 레오: 얼마나 나왔어? 그냥 숫자만 말해 줘.
 메건: 320달러야. 그것도 7월 한 달분만.
-제시: 320? 한 달에? 공과금 물어봤을 때 보통 한 사람당 80이라고 하셨잖아요!
+제시: 320? 한 달에? 공과금 물어봤을 때 보통 한 사람당 80쯤이라고 하셨잖아요!
 메건: 겨울엔 그렇죠, 그 정도예요. 근데 7월엔 폭염에다 에어컨을 매일 틀어서 훨씬 더 나와요.
 레오: 그럼 셋이 나누면 한 사람당 107이네.
 제시: 잠깐만요. 셋이 똑같이 나눈다고요? 저 8월 1일부터 여기 살았고, 이건 7월 요금이잖아요.
@@ -230,8 +230,8 @@ JESSE: Gerald! In my shoe! Okay, new rule: Gerald gets two nights a week in my s
 레오: 데이트 네 번에 이번 주에만 여기서 세 밤. 제 기준으론 그럼 여자 친구예요.
 메건: 레오…
 레오: 왜? 규칙은 일주일에 두 밤까지잖아. 영상통화 때 다 같이 합의했잖아.
-제시: 테스가 자고 간 건 다 합쳐서 세 번이에요. 이번 주에 세 번이 아니니까 잘못 세신 거예요.
-레오: 월요일, 수요일, 금요일. 세 번이고, 전부 이번 주예요.
+제시: 테스가 자고 간 건 다 합쳐서 세 번이에요. 이번 주에만 세 번이 아니라고요. 잘못 세신 거예요.
+레오: 월요일, 화요일, 목요일. 세 번이고, 전부 이번 주예요.
 제시: 월요일엔 열두 시간 근무 끝나고 자정에 왔어요. 그건 안 쳐요.
 레오: 왜 안 쳐요? 여기서 잤잖아요, 아니에요?
 제시: 2분 만에 잠들었으니까요. 아무것도 안 썼고, 레오가 일어나기도 전에 나갔어요.
@@ -239,14 +239,14 @@ JESSE: Gerald! In my shoe! Okay, new rule: Gerald gets two nights a week in my s
 제시: 응급실에서 일한다고요! 온몸에… 병원 거 묻어 있었으니까 당연히 샤워해야 했죠!
 메건: 좋아요. 그만. 둘 다. 지금 당장 하우스 회의 해요. 진짜 회의로요.
 레오: 지금? 다들 덜 피곤한 내일 하면 안 돼?
-메건: 응, 지금. 앉아. 그리고 다들 휴대폰은 식탁 위에 뒤집어 놓고.
+메건: 응, 지금. 다들 앉아. 그리고 휴대폰은 식탁 위에 뒤집어 놓고.
 제시: 네, 앉았고, 휴대폰도 식탁 위에 있어요.
 레오: 알았어, 앉았어. 휴대폰도 내려놨어.
 메건: 규칙 하나. 신경 쓰이는 걸 차분하게 말하고, 아무도 남 탓 안 하기. 레오, 먼저 해.
 레오: 좋아요. 손님이 너무 자주 자고 가면 신경 쓰여요. 집이 작고 전 재택근무를 하니까요.
 메건: 좋아, 아주 차분했어. 제시, 제시 차례예요.
 제시: 제가 안 한 일로 탓을 들으면 신경 쓰여요. 화요일의 머그컵처럼요.
-레오: 그건 그렇고, 그건 메건 머그컵이었어요. 두 개에 메건 립스틱이 묻어 있더라고요.
+레오: 참고로, 그거 메건 머그컵이었어요. 두 개에 메건 립스틱이 묻어 있더라고요.
 메건: …제 머그컵이었어요. 미안해요. 씻으려고 했는데, 이번 주가 너무 길었어요.
 제시: 봐요!
 메건: "봐요" 금지. 차분하게, 기억하죠? 좋아요, 또 신경 쓰이는 거 있어요?
@@ -257,29 +257,29 @@ JESSE: Gerald! In my shoe! Okay, new rule: Gerald gets two nights a week in my s
 메건: 그러니까 요금의 제일 큰 부분은 사실… 레오 방일 수도 있겠네요.
 레오: 흠. 그래, 네 말이 맞을 수도 있겠다. 그렇게는 생각해 본 적이 없어.
 제시: 레오 탓을 하려는 게 아니에요. 그냥 똑같이 나누는 게 늘 공평한 건 아닌 것 같아요. 특히 쓰는 양이 많이 다를 때는요.
-메건: 좋은 지적이에요. 전기요금을 다르게 나누면 어때요? 에어컨이랑 컴퓨터 때문에 레오가 조금 더 내고요.
+메건: 좋은 지적이에요. 전기요금을 다르게 나누면 어때요? 에어컨이랑 컴퓨터가 있으니까 레오가 조금 더 내는 거죠.
 레오: 얼마나 더 내라는 얘긴데?
 메건: 레오 40%, 저 30%, 제시 30%.
-레오: 40. 좋아, 그 정도는 받아들일게. 근데 테스가 합의한 대로 일주일에 두 밤까지만 자고 갈 때만이야.
+레오: 40. 좋아, 그 정도는 받아들일게. 대신 테스가 합의한 대로 일주일에 두 밤까지만 지킨다면.
 제시: 두 밤이면 공평하네요. 오늘 밤에 테스한테 말할게요.
 메건: 그리고 근무 끝나고 오면 샤워해도 돼요. 레오, 왜 그래. 간호사잖아. 하루 종일 사람 목숨 구하는 사람이야.
 레오: 알았어. 간호사는 샤워해도 돼. 나 그렇게 나쁜 사람 아니야.
 제시: 고마워요. 진심이에요.
-메건: 다음은 설거지. 당번표를 만들 거고, 각자 설거지랑 쓰레기 담당 요일이 정해져요.
+메건: 다음은 설거지. 당번표를 만들 거예요. 각자 설거지랑 쓰레기 담당 요일을 정해요.
 레오: 당번표? 유치원처럼 금색 별 스티커도 붙이고?
 메건: 유치원은 돌아가. 어른들은 안 돌아가고. 그래서 당번표를 만드는 거야. 그리고 응, 별도 붙일 수도 있어.
 제시: 다들 괜찮으면 전 월요일이랑 목요일 할게요.
 레오: 난 화요일이랑 금요일. 그리고 프라이팬을 이틀씩 불리는 일은 없을 거라고 약속할게.
 메건: 그럼 전 주말 할게요. 이 모든 게 제 머그컵 때문에 시작됐으니까요.
 제시: 그리고 일정표요? 다들 실제로 볼 수 있게 냉장고 앞쪽으로 옮길 수 있어요?
-레오: 그래요. 내 실수예요. 냉장고 앞쪽에, 큰 글씨로, 위에 아무것도 안 덮고요.
+레오: 그래요. 제 실수예요. 냉장고 앞쪽에, 큰 글씨로, 위에 아무것도 안 덮고요.
 테스: 안녕하세요! 죄송해요, 제시가 열쇠를 줘서 그냥 들어왔어요. 지금 안 좋은 때예요?
 레오: 호랑이도 제 말 하면 온다더니.
 메건: 레오!
 레오: 농담이에요! 안녕하세요, 테스. 들어와요. 그냥… 일정 얘기 하고 있었어요.
 테스: 어머. 제 얘기 하고 있었어요? 다들 좀 찔리는 표정인데요.
 제시: 조금. 집 규칙이 일주일에 두 밤이래. 괜찮아?
-테스: 당연하지. 정말 미안해요, 규칙을 몰랐어요. 다음 주엔 대신 네가 우리 집에 와. 난 혼자 사니까.
+테스: 당연하지. 정말 미안해요, 규칙을 몰랐어요. 난 혼자 사니까 다음 주엔 대신 네가 우리 집에 와.
 레오: 잠깐, 혼자 살아요? 브루클린에서? 그게 어떻게 가능해요?
 테스: 빵집 위층에 있는 아주 작은 원룸이에요. 아침마다 갓 구운 빵 냄새가 나서 좁은 게 다 용서돼요.
 메건: 진짜 좋겠다. 그 냄새라면 저는 매일 아침 일찍 일어날 거예요.
@@ -293,4 +293,4 @@ JESSE: Gerald! In my shoe! Okay, new rule: Gerald gets two nights a week in my s
 제시: 잠깐. 제럴드 어디 있어요? 수조가 열려 있고 뚜껑이 바닥에 있어요.
 메건: 아, 안 돼, 또야. 다들 소파 밑 봐요.
 테스: 저거 아니에요? 문 옆에 있는 네 신발 속에?
-제시: 제럴드! 내 신발 속에! 좋아, 새 규칙. 제럴드는 내 신발에서 일주일에 두 밤까지만. 최대로.
+제시: 제럴드! 내 신발 속에! 좋아, 새 규칙. 제럴드는 내 신발에서 일주일에 두 밤까지만. 그 이상은 안 돼.
