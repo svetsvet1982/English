@@ -22,7 +22,7 @@ TOMMY: There's a party later, a barbecue in the backyard at five. But first, we 
 JESSE: What happens at three o'clock? Is it a game or something?
 TASHA: It's the moment of silence. We do it every Memorial Day at three p.m.
 JESSE: Oh, I didn't know that. Is that just a Hook thing?
-TOMMY: It's an American thing. But most people forget, because they're at the beach.
+TOMMY: It's an American thing. But most people forget. They're all at the beach.
 TASHA: We don't forget. Tommy turns off the music, and everybody stops for one minute.
 JESSE: Since when?
 TOMMY: Since our first year, in two thousand six. Eddie asked me to do it.
@@ -30,7 +30,7 @@ JESSE: Can I ask a dumb question? I'm a little embarrassed.
 TASHA: That's the best kind of question, honey. Go ahead.
 JESSE: What's the difference between Memorial Day and Veterans Day?
 TOMMY: That's not dumb at all. A lot of people mix them up.
-TASHA: Veterans Day is in November. It's for everybody who served, alive or not.
+TASHA: Veterans Day is in November. It's for everybody who served, living or dead.
 TOMMY: Memorial Day is for the ones who died. It's for the ones who didn't come home.
 JESSE: Oh. So today is... a sadder day.
 TOMMY: Today is sadder. But we still eat hot dogs, because that's America.
@@ -53,7 +53,7 @@ TOMMY: No, leave him. He'll come in when he's ready. He always comes.
 EDDIE: Is it time yet?
 TOMMY: Two more minutes, Eddie. Your stool's ready for you.
 EDDIE: Thank you, Tommy. Turn off the TV, please.
-TOMMY: It's done. Okay, everybody. It's three o'clock.
+TOMMY: It's already off. Okay, everybody. It's three o'clock.
 TASHA: One minute, for the ones who didn't come home.
 
 [One minute of silence. Only the street outside.]
@@ -101,7 +101,7 @@ EDDIE: She didn't say anything. She made me coffee, and we sat at her kitchen ta
 TOMMY: And then what happened?
 EDDIE: And then I went back every Sunday, for twenty years, until she died.
 JESSE: Every Sunday? For twenty years?
-EDDIE: She was alone, and Danny was her only son. So I became a little bit her son.
+EDDIE: She was alone, and Danny was her only son. So I became a little bit like her son.
 TASHA: Eddie, you never told me that part of the story.
 EDDIE: Well, you never asked me on Memorial Day.
 JESSE: I didn't know any of this. In school, it was just dates, like nineteen sixty-five and nineteen seventy-three.
@@ -116,7 +116,7 @@ JESSE: Can I see the fish again? The one on the letter?
 
 [Scene: A little later. The music is still off.]
 
-EDDIE: Here you go. Be careful with it, because it's older than your parents.
+EDDIE: Here you go. Be careful with it. It's older than your parents.
 JESSE: It's a good fish. Danny could really draw.
 EDDIE: He drew a lot better than he fished.
 MARCUS: Excuse me, that's my phone. It's my uncle, like I said. Three o'clock, every year.
@@ -126,7 +126,7 @@ EDDIE: Today, a little something stronger. A small whiskey, please. Irish.
 TOMMY: It's on the house. It's always on the house on this day.
 EDDIE: Thank you, Tommy. And one more glass, an empty one. Put it next to mine.
 JESSE: An empty glass? Is it for Danny?
-EDDIE: It's for Danny. He never got to drink a beer in this bar, or any bar on this block. He was too young.
+EDDIE: It's for Danny. He never got to drink a beer in this bar, or any bar on this block. He died too young.
 TASHA: Here you go. One whiskey, and one empty glass.
 MARCUS: I'm back. My uncle says hello to everybody. He says thank you for the minute.
 TOMMY: How is he doing these days?
@@ -138,7 +138,7 @@ MARCUS: I will, Eddie. He'll like that a lot.
 TOMMY: Okay, let's raise our glasses. Not loud, though. This is just for us.
 TASHA: To Danny Walsh, from Coffey Street.
 MARCUS: To my uncle's friends, Ramirez and Cole.
-EDDIE: To all the boys who used to fish off this pier and didn't come home.
+EDDIE: To all the boys who used to fish off our pier and didn't come home.
 JESSE: To Danny.
 TOMMY: Okay. Now, the barbecue starts at five o'clock. Eddie, you're the guest of honor.
 EDDIE: Does the guest of honor eat first?
@@ -184,7 +184,7 @@ EDDIE: Next year, kid. Same stool, same minute. And bring the good worms.
 제시: 3시에 뭐가 있는데요? 경기 같은 거예요?
 타샤: 묵념이야. 메모리얼 데이마다 오후 3시에 해.
 제시: 아, 몰랐어요. 그거 더 훅만의 전통이에요?
-토미: 미국 전통이야. 근데 다들 잊어버려. 해변에 가 있거든.
+토미: 미국 전통이야. 근데 다들 잊어버려. 다들 해변에 가 있거든.
 타샤: 우린 안 잊어. 토미가 음악을 끄고, 다들 1분 동안 멈춰.
 제시: 언제부터요?
 토미: 우리 첫해부터. 2006년. 에디가 해 달라고 부탁했어.
@@ -192,7 +192,7 @@ EDDIE: Next year, kid. Same stool, same minute. And bring the good worms.
 타샤: 그런 질문이 제일 좋은 질문이야, 얘. 해 봐.
 제시: 메모리얼 데이랑 베테랑스 데이는 뭐가 달라요?
 토미: 전혀 바보 같은 질문 아니야. 많은 사람이 헷갈려.
-타샤: 베테랑스 데이는 11월이야. 복무한 모든 사람을 위한 날이고. 살아 있든 아니든.
+타샤: 베테랑스 데이는 11월이야. 복무한 모든 사람을 위한 날이지. 살아 있든 세상을 떠났든.
 토미: 메모리얼 데이는 죽은 사람들을 위한 날이야. 집에 돌아오지 못한 사람들을 위한 날.
 제시: 아. 그럼 오늘은… 더 슬픈 날이네요.
 토미: 더 슬픈 날이지. 그래도 핫도그는 먹어. 그게 미국이니까.
@@ -201,8 +201,8 @@ EDDIE: Next year, kid. Same stool, same minute. And bring the good worms.
 마커스: 다행이다. 가게 일찍 닫고 왔어요. 삼촌이 메모리얼 데이 3시엔 늘 전화하시거든요.
 제시: 삼촌이 군인이셨어요?
 마커스: 육군이셨고 이라크에 두 번 파병됐어요. 거기서 친구 둘을 잃으셨어요.
-제시: 아, 이런. 안됐네요, 마커스.
-마커스: 고마워. 그 얘기를 잘 안 하셔. 오늘만 그 얘기를 하셔.
+제시: 아, 이런. 안타깝네요, 마커스.
+마커스: 고마워. 그 얘기를 잘 안 하셔. 이날에만 그 얘기를 하셔.
 토미: 에디는 어디 있어? 절대 안 늦는데. 20년 동안 한 번도.
 타샤: 밖에 벤치에 계셔. 2시부터 거기 앉아 계셔.
 토미: 혼자서?
@@ -212,7 +212,7 @@ EDDIE: Next year, kid. Same stool, same minute. And bring the good worms.
 에디: 시간 됐나?
 토미: 2분 남았어요, 에디. 자리 준비해 뒀어요.
 에디: 고마워, 토미. TV 좀 꺼 줘.
-토미: 껐어요. 자, 여러분. 3시예요.
+토미: 벌써 껐어요. 자, 여러분. 3시예요.
 타샤: 1분. 집에 돌아오지 못한 분들을 위해.
 에디: 고마워. 다들 나랑 같이 해 줘서 고마워.
 제시: 에디, 여쭤봐도 될까요… 지금 누구를 생각하고 계세요?
@@ -248,7 +248,7 @@ EDDIE: Next year, kid. Same stool, same minute. And bring the good worms.
 에디: 지갑에 있어. 매일. 봐, 보이지? 저기 작은 물고기.
 마커스: 와. 종이가 이제 엄청 얇네요.
 에디: 천 번은 열어 봤을 거야. "부두에서 보자, 에디. 좋은 지렁이 가져와."
-타샤: 아름다워요, 에디. 그리고 너무 슬프다.
+타샤: 아름다운 얘기예요, 에디. 그리고 너무 슬프네요.
 에디: 그게 메모리얼 데이야. 아름다우면서 동시에 슬픈 거.
 제시: 돌아오셔서는 어떻게 하셨어요?
 에디: 커피 스트리트로 걔네 엄마를 뵈러 갔어. 대니가 나한테 쓴 편지들을 전부 가져다 드렸지.
@@ -257,7 +257,7 @@ EDDIE: Next year, kid. Same stool, same minute. And bring the good worms.
 토미: 그리고 어떻게 됐어요?
 에디: 그리고 일요일마다 다시 갔어. 20년 동안. 돌아가실 때까지.
 제시: 일요일마다요? 20년 동안이요?
-에디: 혼자셨고, 대니가 외아들이었거든. 그래서 내가 조금은 그분 아들이 됐지.
+에디: 혼자셨고, 대니가 외아들이었거든. 그래서 내가 조금은 그분 아들 같은 존재가 됐지.
 타샤: 에디, 그 부분은 한 번도 얘기 안 해 주셨잖아요.
 에디: 글쎄, 메모리얼 데이에 물어본 적이 없잖아.
 제시: 전 이런 거 하나도 몰랐어요. 학교에선 그냥 연도였거든요. 1965년, 1973년 같은.
@@ -269,8 +269,8 @@ EDDIE: Next year, kid. Same stool, same minute. And bring the good worms.
 토미: 엉망이었죠, 맞아요. 그래도 에디는 늘 참을성 있게 대해 주셨어요.
 에디: 내가 참을성이 있었던 건 대니가 나한테 참을성이 있었기 때문이야.
 제시: 그 물고기 다시 봐도 돼요? 편지에 있는 거요?
-에디: 여기. 조심해. 너희 부모님보다 나이가 많으니까.
-제시: 잘 그린 물고기네요. 대니는 그림을 정말 잘 그렸구나.
+에디: 여기. 조심해. 너희 부모님보다 나이가 많아.
+제시: 잘 그린 물고기네요. 대니는 그림을 정말 잘 그렸네요.
 에디: 낚시보다 그림을 훨씬 잘했지.
 마커스: 실례할게요, 전화 왔어요. 삼촌이에요, 말했잖아요. 매년 3시.
 토미: 어서 밖에서 받아.
@@ -279,7 +279,7 @@ EDDIE: Next year, kid. Same stool, same minute. And bring the good worms.
 토미: 서비스예요. 이날은 늘 서비스죠.
 에디: 고마워, 토미. 그리고 잔 하나 더. 빈 잔으로. 내 옆에 놔 줘.
 제시: 빈 잔이요? 대니를 위한 거예요?
-에디: 대니를 위한 거야. 이 바에서 맥주 한 잔 못 마셔 봤거든. 이 블록 어느 바에서도. 너무 어렸어.
+에디: 대니를 위한 거야. 이 바에서 맥주 한 잔 못 마셔 봤거든. 이 블록 어느 바에서도. 너무 일찍 갔어.
 타샤: 여기요. 위스키 한 잔, 그리고 빈 잔 하나.
 마커스: 왔어요. 삼촌이 다들 안부 전하래요. 1분 묵념해 줘서 고맙대요.
 토미: 삼촌은 요즘 어떻게 지내셔?
@@ -291,7 +291,7 @@ EDDIE: Next year, kid. Same stool, same minute. And bring the good worms.
 토미: 자, 잔을 들어요. 크게는 말고요. 우리끼리만.
 타샤: 커피 스트리트의 대니 월시를 위해.
 마커스: 삼촌 친구분들, 라미레스와 콜을 위해.
-에디: 이 부두에서 낚시하다가 돌아오지 못한 모든 소년들을 위해.
+에디: 우리 부두에서 낚시하던, 돌아오지 못한 모든 소년들을 위해.
 제시: 대니를 위해.
 토미: 자. 이제 바비큐는 5시에 시작해요. 에디가 주빈이에요.
 에디: 주빈이 먼저 먹는 거야?
