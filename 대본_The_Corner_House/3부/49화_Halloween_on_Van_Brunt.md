@@ -61,7 +61,7 @@ DIEGO: You're the best house on Van Brunt! Everybody at school says so!
 MRS. ESPOSITO: I know I am. Now say thank you, both of you.
 MALIK: Thank you, Mrs. Esposito! This is the best house so far!
 DIEGO: Thank you very much! Is Biscuit dressed up for Halloween too?
-MRS. ESPOSITO: Biscuit is dressed as a cat. Very convincing. He's been practicing his whole life.
+MRS. ESPOSITO: Biscuit is dressed as a cat. Very convincing. She's been practicing her whole life.
 MARISOL: Okay, on to the next door. Eddie's light is on upstairs, so let's go up and see.
 KEISHA: Eddie does Halloween? I didn't think he even opened his door for it.
 MARISOL: Every year, without fail. You'll see.
