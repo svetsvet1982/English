@@ -36,7 +36,7 @@ MARISOL: Here? Is this where you locked it?
 DIEGO: Right here, Mom. Look, that's my lock on the ground.
 MARISOL: Oh no. Somebody cut it.
 DIEGO: They cut it? What did they cut it with?
-MARISOL: Probably with big cutters. It only takes a few seconds, sadly.
+MARISOL: Probably with bolt cutters. It only takes a few seconds, sadly.
 DIEGO: But I chose a good lock at the store. It was blue!
 MARISOL: Blue is a nice color, honey, but it was a cheap lock.
 DIEGO: This is the worst day of my whole life.
@@ -57,12 +57,12 @@ MARCUS: Let me see that. Yeah, that's a cable lock, and those are easy to cut.
 MARISOL: Have you seen anything strange, Marcus? Maybe last night or this morning?
 MARCUS: No, I closed the shop at six. But wait, I have a camera.
 MARISOL: You have a camera? Outside the shop?
-MARCUS: Yeah, I got one after somebody broke my window last year. It looks at the door.
+MARCUS: Yeah, I got one after somebody broke my window last year. It points at the sidewalk.
 DIEGO: Can we watch the video? Please?
 MARCUS: Sure, give me a second. Okay... here we go. This is last night.
 MARISOL: There. That's Diego, at seven-oh-five.
 DIEGO: That's me! And that's my bike right there.
-MARCUS: Now let me go a little faster... Okay, wait. It's two forty-one a.m.
+MARCUS: Now let me fast-forward a little... Okay, wait. It's two forty-one a.m.
 MARISOL: Oh. Somebody's there by the fence.
 DIEGO: He's wearing a hood, so I can't see his face.
 MARCUS: Look, he cuts the lock. One, two, three seconds, and he's gone.
@@ -74,7 +74,7 @@ MARISOL: I think I still have the receipt. Maybe the number is on there.
 MARCUS: Good. Take the receipt and the video with you. They're both very helpful.
 MARISOL: Thank you so much, Marcus. Really.
 MARCUS: No problem. Next time, get a U-lock, and I'll give you a good price.
-DIEGO: There's no next time, because I don't have a bike anymore.
+DIEGO: There won't be a next time. I don't have a bike anymore.
 MARCUS: Hey, never say never, little man.
 
 [Scene: The 76th Precinct. A front desk. Officer Rivera looks up.]
@@ -106,7 +106,7 @@ MARISOL: Sure, I'll do it right now.
 DIEGO: Excuse me, officer. Will you find my bike?
 OFFICER RIVERA: I'll be honest with you, Diego. It's not easy.
 DIEGO: Why not? You have the video.
-OFFICER RIVERA: Many bikes get stolen in this city. Thousands of them every year.
+OFFICER RIVERA: A lot of bikes get stolen in this city. Thousands of them every year.
 DIEGO: Thousands of bikes?
 OFFICER RIVERA: Yeah. But sometimes we find them, and that's why the serial number is important.
 MARISOL: So what happens now?
@@ -138,7 +138,7 @@ DIEGO: Can we buy a new one soon?
 MARISOL: Not right now, honey. Maybe for the summer. We'll see.
 DIEGO: "We'll see" always means no.
 MARISOL: "We'll see" means "we'll see," and nothing else.
-DIEGO: Look, Marcus is outside his shop, and he's waving at us.
+DIEGO: Look, there's Marcus outside his shop. He's waving at us.
 MARCUS: Hey! How did it go at the precinct?
 MARISOL: It went well. They were nice, and we have a report number.
 MARCUS: Good. Hey, Diego, come over here. I want to show you something.
@@ -168,7 +168,7 @@ MARCUS: You can put ten dragons on it. Just get a better lock this time.
 
 ## 낭독 포인트 (낭독하지 않음)
 
-- **-ed 어미의 세 가지 발음**: locked [락트] /t/, closed [클로우즈드] /d/, waited·wanted [-티드] /ɪd/. 대본의 *happened, locked, chose, cut, stolen*을 구분해 읽는다.
+- **-ed 어미의 세 가지 발음**: locked [락트] /t/, closed [클로우즈드] /d/, waited·wanted [-티드] /ɪd/. 대본의 *happened* [해픈드], *locked* [락트]를 구분하고, 불규칙 과거형·과거분사 *chose, cut, stolen*도 정확히 읽는다.
 - **stolen**의 두 번째 음절은 약모음 [스토울런]. "STO-len"으로 앞에 강세.
 - **When did you** → [웬 디쥬], **What did you** → [와리쥬]. did you가 붙어 [디쥬]가 된다.
 - 시간 읽기: *seven-oh-five, two forty-one a.m.* "oh"는 0을 읽는 방식.
@@ -199,8 +199,8 @@ MARCUS: You can put ten dragons on it. Just get a better lock this time.
 마리솔: 파란색 예쁘지, 얘야. 근데 싸구려 자물쇠였어.
 디에고: 내 평생 최악의 날이야.
 마리솔: 안 좋은 날이긴 한데, 최악의 날은 아니야. 가자, 마커스한테 가서 물어보자.
-마커스: 안녕, 마리솔. 안녕, 꼬마 신사. 둘 다 오늘 일찍 일어났네.
-마리솔: 좋은 아침, 마커스. 귀찮게 해서 미안한데, 문제가 생겼어요.
+마커스: 안녕하세요, 마리솔. 안녕, 꼬마 신사. 두 사람 오늘 일찍 나왔네요.
+마리솔: 좋은 아침, 마커스. 귀찮게 해서 미안해요. 문제가 생겼어요.
 디에고: 어젯밤에 누가 내 자전거를 훔쳐 갔어요.
 마커스: 아, 이런. 빨간 거? 생일 선물로 받은 새 자전거?
 디에고: 네, 빨간 거요. 산 지 2주밖에 안 됐어요.
@@ -212,7 +212,7 @@ MARCUS: You can put ten dragons on it. Just get a better lock this time.
 마리솔: 뭐 이상한 거 본 거 있어요, 마커스? 어젯밤이나 오늘 아침에?
 마커스: 아뇨, 6시에 가게를 닫았거든요. 아, 잠깐만요. 카메라가 있어요.
 마리솔: 카메라가 있어요? 가게 밖에?
-마커스: 네, 작년에 누가 가게 유리창을 깬 뒤로 하나 달았어요. 문 쪽을 비춰요.
+마커스: 네, 작년에 누가 가게 유리창을 깬 뒤로 하나 달았어요. 인도 쪽을 비춰요.
 디에고: 영상 볼 수 있어요? 제발요?
 마커스: 그럼, 잠깐만. 자… 됐다. 이게 어젯밤이야.
 마리솔: 저기. 디에고다, 7시 5분.
@@ -229,7 +229,7 @@ MARCUS: You can put ten dragons on it. Just get a better lock this time.
 마커스: 좋아요. 영수증이랑 영상 챙겨 가세요. 둘 다 큰 도움이 돼요.
 마리솔: 정말 고마워요, 마커스. 진심으로요.
 마커스: 별말씀을요. 다음엔 U자 자물쇠 사요. 싸게 드릴게요.
-디에고: 다음은 없어요. 이제 자전거가 없으니까요.
+디에고: 다음은 없을 거예요. 이제 자전거가 없으니까요.
 마커스: 야, 절대라는 말은 하는 거 아니야, 꼬마 신사.
 리베라 경관: 안녕하세요. 오늘 무엇을 도와드릴까요?
 마리솔: 안녕하세요. 자전거 도난 신고를 하려고요.
@@ -245,7 +245,7 @@ MARCUS: You can put ten dragons on it. Just get a better lock this time.
 마리솔: 어젯밤, 새벽 2시 41분에요.
 리베라 경관: 아주 정확하네요. 시간을 어떻게 아세요?
 마리솔: 이웃한테 카메라가 있어서 영상이 있어요.
-리베라 경관: 아, 잘됐네요. 정말 도움이 돼요. 자전거를 설명해 줄 수 있니?
+리베라 경관: 아, 잘됐네요. 정말 도움이 돼요. 자전거가 어떻게 생겼는지 말해 줄래?
 디에고: 빨간색이고요, 바퀴는 24인치에 안장은 검은색이에요.
 리베라 경관: 스티커 같은 거 있니? 뭐 특별한 거?
 디에고: 네! 앞쪽에 용 스티커가 있어요.
@@ -258,7 +258,7 @@ MARCUS: You can put ten dragons on it. Just get a better lock this time.
 디에고: 저기요, 경관님. 제 자전거 찾아 주실 거예요?
 리베라 경관: 솔직하게 말할게, 디에고. 쉽진 않아.
 디에고: 왜요? 영상도 있잖아요.
-리베라 경관: 이 도시에서는 자전거 도난이 많거든. 매년 수천 대야.
+리베라 경관: 이 도시에선 자전거를 많이 도둑맞거든. 매년 수천 대야.
 디에고: 자전거가 수천 대요?
 리베라 경관: 응. 그래도 가끔은 찾아. 그래서 일련번호가 중요한 거야.
 마리솔: 그럼 이제 어떻게 되나요?
@@ -276,7 +276,7 @@ MARCUS: You can put ten dragons on it. Just get a better lock this time.
 디에고: 고맙습니다, 경관님.
 리베라 경관: 천만에, 디에고. 다음엔 자물쇠 두 개 써, 알았지?
 디에고: 다들 자꾸 그 말 해요.
-리베라 경관: 그건 다들 맞는 말을 하기 때문이지.
+리베라 경관: 다들 맞는 말을 하니까 그렇지.
 디에고: 난 다 잃었어, 엄마.
 마리솔: 자전거를 잃은 거지, 디에고. 다 잃은 건 아니야.
 디에고: 그래도 세상에서 제일 좋아하던 거였는데.
@@ -287,14 +287,14 @@ MARCUS: You can put ten dragons on it. Just get a better lock this time.
 마리솔: 지금은 안 돼, 얘야. 여름쯤이면 모를까. 두고 보자.
 디에고: "두고 보자"는 맨날 안 된다는 뜻이잖아.
 마리솔: "두고 보자"는 "두고 보자"는 뜻이야. 다른 뜻 없어.
-디에고: 봐, 마커스가 가게 밖에 있어. 우리한테 손 흔든다.
-마커스: 야! 경찰서는 어떻게 됐어요?
+디에고: 봐, 저기 마커스가 가게 밖에 있어. 우리한테 손 흔든다.
+마커스: 저기요! 경찰서는 어떻게 됐어요?
 마리솔: 잘됐어요. 친절하더라고요. 신고 번호도 받았어요.
 마커스: 다행이네요. 야, 디에고, 이리 와 봐. 보여 줄 게 있어.
 디에고: 뭔데요?
 마커스: 이 헌 자전거야. 작년에 누가 여기 두고 갔어. 파란색인데 꽤 못생겼지. 손볼 데가 엄청 많지만 프레임은 멀쩡해. 토요일마다 나랑 같이 고칠래?
 디에고: 진짜요? 그래도 돼, 엄마? 제발?
 마리솔: 마커스, 정말 괜찮아요? 시간 많이 뺏길 텐데.
-마커스: 괜찮아요. 자전거 하는 사람은 다 조수가 필요하고, 이 조수는 자전거가 필요하잖아요.
+마커스: 괜찮아요. 자전거 고치는 사람은 다 조수가 필요하고, 이 조수는 자전거가 필요하잖아요.
 디에고: 용 스티커 붙여도 돼요?
 마커스: 용 열 마리 붙여도 돼. 이번엔 자물쇠만 좋은 걸로 사.
