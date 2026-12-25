@@ -27,14 +27,14 @@ KOWALSKI: Marisol? Gina, is that really you two? Wait a second, are you here to 
 MARISOL: Brian! What are you doing here, of all places, at nine in the morning?
 KOWALSKI: Bridgewater is on the twelfth floor of this building. It's my last day, so I'm here to pick up my things.
 GINA: Your last day? You mean you actually quit your job?
-KOWALSKI: I quit two weeks ago, after the boiler and after what happened to Eddie, because I couldn't do it anymore. I'm going to a nonprofit that manages affordable buildings in the Bronx and Brooklyn.
+KOWALSKI: I gave my notice two weeks ago. After the boiler, and after what happened to Eddie, I just couldn't do it anymore. I'm going to a nonprofit that manages affordable buildings in the Bronx and Brooklyn.
 NADIA: Hold on, which nonprofit did you say? What's it called?
 KOWALSKI: It's called Common Ground Management. Why do you ask? Have you heard of them?
 NADIA: Brian, that's our management partner! It's the one in our application, on line twenty-two.
 KOWALSKI: You're kidding me. So if you win, I might end up managing your building? For real this time?
 MARISOL: Only if we win. And only if you finally fix your brakes.
 KOWALSKI: I fixed them last week! I got new pads, and Marcus did it for me. He even gave me a discount, and he said, "This is for the guy who told the truth."
-GINA: Brian, wish us luck, because we're handing in the offer right now, and my hands are already shaking.
+GINA: Brian, wish us luck. We're handing in the offer right now, and my hands are already shaking.
 KOWALSKI: Good luck, seriously. And Marisol? When Whitlock reads it, watch his face. He taps his phone when he's nervous, but he taps the table when he's decided.
 MARISOL: So the phone means nervous, and the table means decided. Okay, I'll remember that.
 
@@ -46,9 +46,9 @@ GINA: Yeah, it was a courier envelope from a law firm. And it was thinner than o
 MARISOL: It was thinner than ours? Is that a good sign or a bad sign, do you think?
 GINA: I think it means they wrote numbers, and that's all. We wrote numbers and people.
 MARISOL: And a drawing by a ten-year-old, don't forget. I bet theirs didn't have one of those.
-NADIA: And we were two hours and twenty-two minutes before the deadline. That's early, just like Whitlock.
+NADIA: And we got here two hours and twenty-two minutes before the deadline. That's early, just like Whitlock.
 MARISOL: So now what do we do? Do we just stand here?
-NADIA: Now comes the hardest part of all, which is nothing, because we just have to wait.
+NADIA: Now comes the hardest part of all, which is doing nothing. We just have to wait.
 MARISOL: I'm terrible at nothing. I've been doing something about this building every single day since November.
 GINA: Then let's do nothing together. We'll go get pancakes, and nobody checks their phone for one whole hour.
 MARISOL: One whole hour without my phone. Okay, I think I can survive one hour.
@@ -60,7 +60,7 @@ NADIA: Toes crossed too, and honestly, everything else I can cross.
 SAM: I've been refreshing my email since six. The city said "by end of day," which could mean five p.m. But it could also mean eleven fifty-nine p.m.
 MRS. ESPOSITO: It's eight in the morning. So why is everybody in Marisol's kitchen at eight in the morning?
 EDDIE: Because you knocked twice and then came upstairs with muffins. And then Sam heard the muffins.
-SAM: I didn't hear the muffins, Eddie. I smelled them, right through the floor.
+SAM: I didn't hear the muffins, Eddie. I smelled them, all the way across the hall.
 MRS. ESPOSITO: They're blueberry, for luck. Blueberry is a lucky fruit.
 EDDIE: Since when is blueberry a lucky fruit? I've never heard that in eighty-three years.
 MRS. ESPOSITO: Since this morning, because I decided it was.
@@ -79,7 +79,7 @@ MARISOL: I'm here, I'm sorry. I'm just... could you say it one more time, please
 DIRECTOR LIANG: Your application has been approved, for eight hundred thousand dollars at one percent, with five years deferred. As of today, the funds are committed. That's conditional on a signed purchase agreement, no later than April thirtieth.
 SAM: Yes! Yes! Yes!
 MRS. ESPOSITO: Shh, Sam! The director is still talking, so keep your voice down!
-DIRECTOR LIANG: That's all right. If I were you, I'd be loud too. One more thing, though, because Mr. Patel asked me to pass something along to your treasurer.
+DIRECTOR LIANG: That's all right. If I were you, I'd be loud too. One more thing, though. Mr. Patel asked me to pass something along to your treasurer.
 SAM: That's me, I'm the treasurer. My name is Sam Novak.
 DIRECTOR LIANG: He said, "The insurance quotes were very thorough. Two quotes, in writing, on Friday, just like he promised." He was impressed, and Mr. Patel is never impressed.
 SAM: Please tell him... thank you, really. And tell him I'm going to frame his sticky note and hang it over my desk.
@@ -91,7 +91,7 @@ EDDIE: Look at you, Marisol, you're crying on a Monday morning, before work, no 
 MARISOL: I know, Eddie, but these are good tears. Happy tears, I promise, so come here and give me a hug.
 SAM: Okay, okay, everybody calm down for a second. This is only half. The city is one half, and Harborline is the other half.
 EDDIE: Half is a lot, Sam. At my age, half a sandwich is a whole meal.
-MARISOL: Sam's right, though. There are four more days until March fifth, because Whitlock decides by Friday.
+MARISOL: Sam's right, though. We still have four more days until March fifth, when Whitlock decides.
 MRS. ESPOSITO: Four days. In the meantime, we eat muffins, and we go to work and go to school. And we pretend we're normal.
 SAM: I can't pretend I'm normal, Dolores. I'm going to tell everybody at work.
 MARISOL: No, not yet, Sam! Please, not until Friday, when we actually know something!
@@ -107,7 +107,7 @@ MRS. ESPOSITO: You've said "any minute now" eleven times today, Eddie. I counted
 EDDIE: That's because it's been true eleven times. Every minute is "any minute," if you think about it.
 TOMMY: I've cleaned this glass three times already. It's officially the cleanest glass in Brooklyn.
 DIEGO: Tommy, can I have a soda while we wait? Just a small one?
-TOMMY: Take whatever you want, kid. Take the whole fridge, because I honestly can't think right now.
+TOMMY: Take whatever you want, kid. Take the whole fridge. I honestly can't think right now.
 MARISOL: Everybody, listen to me. Whatever he says, yes or no, we stay calm. We say thank you, and we hang up. Then we can scream, or we can cry, but only after.
 MRS. ESPOSITO: Calm first, then scream. I'm going to write that on my hand, so I don't forget it when the phone rings.
 EDDIE: Dolores, you're writing on your hand? You, of all people?
@@ -123,7 +123,7 @@ TOMMY: I'll buy you one, kid. One with a printer, like the old one Sal kept on h
 EDDIE: Sal had a calculator that printed receipts, and it sounded like a typewriter with a cold.
 MRS. ESPOSITO: I remember that machine very well. He did the rent on it every month, click, click, click. And then he'd look up and say, "Dolores, you're a good tenant."
 EDDIE: You know, he said that to me too, every month, for decades.
-MRS. ESPOSITO: He said it to everybody, Eddie, because that was his trick. And it worked for thirty-one years.
+MRS. ESPOSITO: He said it to everybody, Eddie, because that was his trick. And it worked on me for thirty-one years.
 TOMMY: Marisol, have you heard anything today, from anyone at all? From Brian, or Nadia?
 MARISOL: No, nothing at all. Nadia called Whitlock's office at noon, and they told her, "Mr. Whitlock is in a meeting with his partners." I can't stop checking my phone.
 EDDIE: A meeting with his partners, on a Friday afternoon. That's either very good news or very bad news.
@@ -191,7 +191,7 @@ MARISOL: Okay. Okay. Calm first, then scream. Hello? This is Marisol Reyes.
 마리솔: 브라이언! 하필 여기서, 아침 9시에 뭐 해요?
 코왈스키: 브리지워터가 이 건물 12층에 있어요. 오늘이 마지막 날이라 짐 가지러 왔어요.
 지나: 마지막 날이요? 진짜 회사를 그만뒀다는 거예요?
-코왈스키: 2주 전에 그만뒀어요. 보일러 일이랑 에디한테 생긴 일 이후로, 더는 못 하겠더라고요. 브롱크스랑 브루클린에서 적정 임대료 건물들을 관리하는 비영리 단체로 가요.
+코왈스키: 2주 전에 사표를 냈어요. 보일러 일이랑 에디한테 생긴 일 이후로, 도저히 더는 못 하겠더라고요. 브롱크스랑 브루클린에서 적정 임대료 건물들을 관리하는 비영리 단체로 가요.
 나디아: 잠깐만요, 어느 비영리 단체라고요? 이름이 뭐예요?
 코왈스키: 커먼 그라운드 매니지먼트라는 곳이에요. 왜요? 아는 데예요?
 나디아: 브라이언, 거기가 우리 관리 파트너예요! 우리 신청서 22번 항목에 있는 곳이요.
@@ -207,9 +207,9 @@ MARISOL: Okay. Okay. Calm first, then scream. Hello? This is Marisol Reyes.
 마리솔: 우리 것보다 얇았다고요? 그게 좋은 신호예요, 나쁜 신호예요?
 지나: 그쪽은 숫자만 썼다는 뜻 같아요. 우리는 숫자랑 사람을 썼고요.
 마리솔: 그리고 열 살짜리 그림도요, 잊지 마요. 그쪽엔 분명 그런 거 없었을걸요.
-나디아: 그리고 우린 마감 2시간 22분 전에 냈어요. 일찍이요, 휘틀록처럼요.
+나디아: 그리고 우린 마감 2시간 22분 전에 도착했어요. 일찍이요, 휘틀록처럼요.
 마리솔: 그럼 이제 뭐 해요? 그냥 여기 서 있어요?
-나디아: 이제 제일 어려운 부분이에요. 아무것도 안 하는 거요. 그냥 기다려야 하니까요.
+나디아: 이제 제일 어려운 부분이에요. 아무것도 안 하는 거요. 그냥 기다려야 해요.
 마리솔: 난 아무것도 안 하는 거 정말 못 해요. 11월부터 하루도 빠짐없이 이 건물을 위해 뭔가를 했거든요.
 지나: 그럼 같이 아무것도 안 해요. 팬케이크 먹으러 가고, 꼬박 한 시간 동안 아무도 휴대폰 안 보기.
 마리솔: 휴대폰 없이 꼬박 한 시간. 좋아요, 한 시간은 버틸 수 있을 것 같아요.
@@ -217,13 +217,13 @@ MARISOL: Okay. Okay. Calm first, then scream. Hello? This is Marisol Reyes.
 나디아: 발가락도 꼬고, 솔직히 꼴 수 있는 건 전부 다 꼬고요.
 샘: 6시부터 계속 이메일 새로 고침 하고 있어요. 시에서 "오늘 업무 마감까지"라고 했는데, 오후 5시일 수도 있어요. 근데 밤 11시 59분일 수도 있고요.
 에스포지토 부인: 아침 8시예요. 그런데 왜 다들 아침 8시에 마리솔 부엌에 있는 거예요?
-에디: 당신이 두 번 두드리고 머핀 들고 올라왔으니까. 그러고 나서 샘이 머핀 소리를 들었고.
-샘: 머핀 소리를 들은 게 아니에요, 에디. 바닥 너머로 냄새를 맡은 거죠.
+에디: 자네가 두 번 두드리고 머핀 들고 올라왔으니까. 그러고 나서 샘이 머핀 소리를 들었고.
+샘: 머핀 소리를 들은 게 아니에요, 에디. 복도 건너편까지 냄새가 났다고요.
 에스포지토 부인: 블루베리예요, 행운을 위해서요. 블루베리는 행운의 과일이에요.
 에디: 블루베리가 언제부터 행운의 과일이야? 여든셋 평생 처음 듣네.
 에스포지토 부인: 오늘 아침부터요, 내가 그렇게 정했으니까.
 샘: 마리솔, 빨리 안 나가면 회사 늦겠어요.
-마리솔: 알아, 알아. 1분 뒤에 나갈게. 혹시 울릴지 모르니까 딱 1분만 더. 솔직히 바늘방석이야.
+마리솔: 알아요, 알아요. 1분 뒤에 나갈게요. 혹시 울릴지 모르니까 딱 1분만 더요. 솔직히 바늘방석이에요.
 에디: 10분 전에도 '1분만 더'라고 했잖아, 그 10분 전에도 그랬고.
 마리솔: 울린다! 울려요! 세상에, 212 번호예요.
 에디: 받아! 받아, 마리솔!
@@ -249,7 +249,7 @@ MARISOL: Okay. Okay. Calm first, then scream. Hello? This is Marisol Reyes.
 마리솔: 알아요, 에디, 근데 이건 좋은 눈물이에요. 행복한 눈물이에요, 정말로. 그러니까 이리 와서 안아 줘요.
 샘: 좋아요, 좋아요, 다들 잠깐 진정해요. 이건 절반일 뿐이에요. 시가 절반이고, 하버라인이 나머지 절반이에요.
 에디: 절반이면 많은 거야, 샘. 내 나이엔 샌드위치 반 개가 한 끼 식사야.
-마리솔: 그래도 샘 말이 맞아요. 3월 5일까지 나흘 더 남았어요, 휘틀록이 금요일까지 결정하니까요.
+마리솔: 그래도 샘 말이 맞아요. 휘틀록이 결정하는 3월 5일까지 아직 나흘이 남았어요.
 에스포지토 부인: 나흘. 그동안 우린 머핀을 먹고, 출근하고, 학교에 가요. 그리고 평범한 척하는 거예요.
 샘: 평범한 척 못 해요, 돌로레스. 회사 사람들한테 다 말할 거예요.
 마리솔: 안 돼요, 아직 안 돼, 샘! 제발, 진짜 뭔가 알게 되는 금요일까지는요!
@@ -262,10 +262,10 @@ MARISOL: Okay. Okay. Calm first, then scream. Hello? This is Marisol Reyes.
 에디: 열한 번 다 사실이었으니까. 생각해 보면, 매 순간이 '이제 곧'이잖아.
 토미: 이 잔을 벌써 세 번 닦았어. 공식적으로 브루클린에서 제일 깨끗한 잔이야.
 디에고: 토미, 기다리는 동안 탄산음료 마셔도 돼요? 작은 거 하나만요?
-토미: 뭐든 마음대로 가져가, 꼬마야. 냉장고 통째로 가져가, 지금 정말 아무 생각이 안 나.
-마리솔: 다들 내 말 들어요. 뭐라고 하든, 된다고 하든 안 된다고 하든, 침착하기. 감사하다고 말하고, 끊기. 그다음에 소리를 지르든 울든 해요, 대신 그다음에요.
+토미: 뭐든 마음대로 가져가, 꼬마야. 냉장고 통째로 가져가. 지금 정말 아무 생각이 안 나.
+마리솔: 다들 내 말 들어요. 뭐라고 하든, 된다고 하든 안 된다고 하든, 침착하기. 감사하다고 말하고, 끊기. 소리를 지르든 울든, 그건 그다음에 해요.
 에스포지토 부인: 먼저 침착, 그다음 소리. 전화 울릴 때 잊지 않게 손에 적어 둘게요.
-에디: 돌로레스, 손에 적는다고? 다른 사람도 아니고 당신이?
+에디: 돌로레스, 손에 적는다고? 다른 사람도 아니고 자네가?
 에스포지토 부인: 클립보드가 꽉 찼어요, 에디. 48개나 적혀 있어서, 남은 종이는 손뿐이에요.
 토미: 그래서 48번은 뭔데요, 돌로레스?
 에스포지토 부인: "기다림. 아주 힘듦. 3월 5일."
@@ -276,9 +276,9 @@ MARISOL: Okay. Okay. Calm first, then scream. Hello? This is Marisol Reyes.
 디에고: 그럼 계산기가 필요하겠네요. 엄마 휴대폰에 있는 거 말고, 진짜 계산기요.
 토미: 하나 사 줄게, 꼬마야. 살 할아버지가 지하 책상에 두던 옛날 거처럼 영수증 나오는 걸로.
 에디: 살한텐 영수증이 나오는 계산기가 있었지. 감기 걸린 타자기 같은 소리가 났어.
-에스포지토 부인: 그 기계 아주 잘 기억나요. 매달 그걸로 월세를 계산했죠, 딸깍, 딸깍, 딸깍. 그러고는 고개를 들고 "돌로레스, 당신은 좋은 세입자야"라고 했어요.
+에스포지토 부인: 그 기계 아주 잘 기억나요. 매달 그걸로 월세를 계산했죠, 딸깍, 딸깍, 딸깍. 그러고는 고개를 들고 "돌로레스, 자넨 좋은 세입자야"라고 했어요.
 에디: 있잖아, 나한테도 그 말 했어. 매달, 수십 년 동안.
-에스포지토 부인: 모두한테 했어요, 에디, 그게 그 사람 비법이었으니까. 그리고 31년 동안 통했죠.
+에스포지토 부인: 모두한테 했어요, 에디, 그게 그 사람 비법이었으니까. 그리고 나한텐 31년 동안 통했죠.
 토미: 마리솔, 오늘 누구한테서든 뭐 들은 거 있어? 브라이언이나 나디아한테서?
 마리솔: 아니요, 아무것도요. 나디아가 정오에 휘틀록 사무실에 전화했더니 "휘틀록 씨는 파트너들과 회의 중입니다"래요. 휴대폰을 계속 확인하게 돼요.
 에디: 금요일 오후에 파트너들과 회의라. 아주 좋은 소식이거나 아주 나쁜 소식이거나 둘 중 하나야.
