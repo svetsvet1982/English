@@ -17,22 +17,22 @@
 
 [Scene: Saturday, July 4, 10:00 a.m. The pier in Red Hook. Crowds by the railing. Tall ships on the harbor.]
 
-DIEGO: Eddie! Look over there! There's another one, and this one has three masts!
+DIEGO: Eddie! Look over there! There's another one! And this one has three masts!
 EDDIE: That's a tall ship, kid. It's a real sailing ship, like the ones they had in the old days.
 MARISOL: How many are there in total? I've already counted twenty, and they keep coming.
 EDDIE: The radio said more than forty, from all over the world. They're here for the two hundred and fiftieth birthday.
 DIEGO: Wait, America is two hundred and fifty years old? Like, exactly?
-EDDIE: Exactly, as of today. Seventeen seventy-six plus two hundred fifty makes July fourth, twenty twenty-six.
+EDDIE: Exactly, as of today. July fourth, seventeen seventy-six, plus two hundred fifty years. That's twenty twenty-six.
 DIEGO: That's so old! It's even older than you!
 EDDIE: It's a little older than me, but not by much. Some mornings I feel two hundred and fifty.
 MARISOL: Diego, what happened in seventeen seventy-six? You learned about it in school this year.
 DIEGO: The Declaration of Independence! A bunch of guys signed a paper in Philadelphia, and our teacher made us read part of it out loud.
 EDDIE: Good. And do you remember what the paper said?
 DIEGO: It said that America was free from England. And... "all men are created equal."
-MARISOL: Very good. And we hope it means women too, because it should.
-EDDIE: It took a while for that part, though. It took a long while.
+MARISOL: Very good. And let's hope that means women too. It should.
+EDDIE: That part took a while, though. A long while.
 DIEGO: Look at that one! The sails are white and red, like a candy cane!
-EDDIE: I think that one's from Spain, because I can see the flag in the back.
+EDDIE: I think that one's from Spain. I can see the flag on the back.
 MARISOL: It's so beautiful, with all the sails on the water and the Statue of Liberty right there behind them.
 EDDIE: You know, I stood on this same pier fifty years ago, on this very same day. I watched the same kind of ships go by.
 DIEGO: Fifty years ago? You mean in nineteen... seventy-six?
@@ -42,20 +42,20 @@ EDDIE: Almost the same. I was thirty-three, Peggy was standing next to me, and M
 DIEGO: Your son was only four? But now he's old!
 EDDIE: Now he's fifty-four, and he has a daughter in college. That's how fast it goes.
 MARISOL: What was it like back then? In seventy-six, I mean.
-EDDIE: It was crowded and hot, just like today. But the pier was different, because it was a working pier, with ships, cargo, and longshoremen everywhere.
+EDDIE: It was crowded and hot, just like today. But the pier was different. It was a working pier, with ships, cargo, and longshoremen everywhere.
 DIEGO: You worked here? On this pier?
 EDDIE: Right over there, where the IKEA is now. That was all docks, and I unloaded coffee from Brazil and bananas from Ecuador.
 MARISOL: And now people go there to buy furniture. That's kind of funny, if you think about it.
 EDDIE: Now people buy furniture and eat meatballs where I used to carry bananas. Times change.
 DIEGO: Were there fireworks too? In seventy-six?
-EDDIE: Huge fireworks, right over the harbor. They were the biggest I ever saw, until tonight, maybe.
+EDDIE: Huge fireworks, right over the harbor. They were the biggest I'd ever seen. Until tonight, maybe.
 MARISOL: So are you coming back tonight to watch them from here?
 EDDIE: I wouldn't miss it. It's been fifty years, and it's the same pier. Different knees, but the same pier.
 DIEGO: Eddie, how many people live in America right now?
-EDDIE: Ask your mother, because she's smarter than me with numbers.
+EDDIE: Ask your mother. She's a lot better with numbers than I am.
 MARISOL: About three hundred and forty million. Back in seventeen seventy-six, there were only about two and a half million.
-DIEGO: Two and a half million? That's less than Brooklyn!
-MARISOL: Exactly. Brooklyn has about two and a half million people, so the whole country was the size of Brooklyn.
+DIEGO: Two and a half million? That's fewer people than Brooklyn!
+MARISOL: Exactly. Brooklyn has about two and a half million people, so the whole country was about the size of Brooklyn.
 EDDIE: And they probably all spoke with Brooklyn accents, too.
 DIEGO: Really?
 EDDIE: No. I'm kidding.
@@ -66,20 +66,20 @@ EDDIE: Make it fifty, kid. Then you can come back here and tell your grandkids a
 [Scene: 3:00 p.m. The backyard behind the building. Tommy at an old grill. Flags on the fence.]
 
 TOMMY: Burgers are almost ready, and the hot dogs will be up in five minutes! Who wants cheese?
-PRIYA: Me! Cheese on everything, please. It's a holiday, so the usual rules don't count.
+PRIYA: Me! Cheese on everything, please. It's a holiday, so the usual rules don't apply.
 SAM: Tommy, these smell amazing. What do you put in them?
 TOMMY: It's a secret. Okay, fine, it's salt, pepper, and a little love. And a grill from nineteen ninety-eight.
 MARISOL: Priya, Sam, have you met my dad yet? Papi, this is Priya and Sam, from Four B upstairs.
 ARTURO: Nice to meet you both. Mucho gusto.
 PRIYA: Nice to meet you too! Happy Fourth!
 ARTURO: Happy Fourth. This is my forty-second Fourth of July in America, if you can believe it.
-SAM: Forty-second! Then you've seen a lot more of them than I have, because I'm only thirty-four.
+SAM: Forty-second! Then you've seen a lot more of them than I have. I'm only thirty-four.
 ARTURO: And where are your families from, if I can ask?
 PRIYA: My parents came from India, from Gujarat, in nineteen ninety. They opened a pharmacy in Edison, New Jersey.
 ARTURO: A pharmacy! That's hard work, running a family business like that.
 PRIYA: It's very hard, seven days a week. My dad still works there every day, and he's sixty-eight.
 SAM: My family has been here longer. My great-great-grandparents came from Ireland and Germany in the eighteen eighties, and they settled in Ohio.
-TOMMY: And mine came from Naples in nineteen ten. They moved to Columbia Street, which is right over there.
+TOMMY: And mine came from Naples in nineteen ten. They settled on Columbia Street, which is right over there.
 MARISOL: So everyone at this table came from somewhere else, if you go back far enough.
 TOMMY: Everyone in this city came from somewhere. Except the people who were here first, of course, and we should remember them today.
 ARTURO: That's true. Very true.
@@ -92,15 +92,15 @@ ARTURO: Really. I chose this place, even when it's hard and even when the news i
 TOMMY: That's a good toast. Everybody, raise your drinks. To choosing.
 PRIYA: To choosing!
 SAM: To choosing. And to Tommy's burgers, which are the second best thing about today.
-TOMMY: Thank you. Okay, Sam, take this plate, but be careful, because it's hot.
+TOMMY: Thank you. Okay, Sam, take this plate. But be careful, it's really hot.
 SAM: Thanks. Hey, Tommy, is there any news about the building? Priya told me about the note.
-TOMMY: No news. Richie still doesn't call me back, and the guy in the suit came again on Tuesday.
+TOMMY: No news. Richie still won't call me back, and the guy in the suit came again on Tuesday.
 PRIYA: Our lease ends in December, and we were thinking about... well, about staying longer. Maybe for a long time.
 MARISOL: For a long time? Why? Is something happening that I don't know about?
 PRIYA: We're getting married next spring!
 MARISOL: Oh my God! Congratulations, you two!
 TOMMY: Married! And we find out on the Fourth of July! Mazel tov! Congratulations!
-SAM: Thanks. We wanted to tell everybody today, because it felt like a good day for news, and everybody we love is here.
+SAM: Thanks. We wanted to tell everybody today. It felt like a good day for news, and everybody we love is here.
 ARTURO: ¡Felicidades! So where is the wedding going to be?
 PRIYA: We don't know yet, but somewhere with water. Maybe even right here, on the pier.
 TOMMY: On the pier! With the Statue of Liberty right behind you!
@@ -109,7 +109,7 @@ MARISOL: That would be perfect. I'm already crying a little, and it hasn't even 
 [Scene: 9:28 p.m. The pier again. Darkness. Everyone looks at the sky.]
 
 DIEGO: Is it starting? Is it starting?
-EDDIE: Patience. It starts at nine thirty, so there are two more minutes.
+EDDIE: Patience. It starts at nine thirty, so we've got two more minutes.
 TOMMY: The whole neighborhood is out here tonight. Just look at this crowd.
 MARISOL: It's everybody from the block. Ahmed is here, and Keisha and Malik, and even people from the glass building.
 EDDIE: Fifty years ago, there were even more people than this. But there were less phones.
@@ -179,21 +179,21 @@ TOMMY: Okay, everybody. Happy two hundred fiftieth. Happy birthday, America.
 마리솔: 전부 몇 척이나 돼요? 벌써 스무 척 셌는데 계속 와요.
 에디: 라디오에서 마흔 척이 넘는다더라, 전 세계에서. 250번째 생일 때문에 온 거야.
 디에고: 잠깐만요, 미국이 250살이에요? 딱 250살이요?
-에디: 오늘로 딱 그렇지. 1776년에 250년을 더하면 2026년 7월 4일이 되잖아.
-디에고: 진짜 늙었네요! 할아버지보다도 늙었어요!
+에디: 오늘로 딱 그렇지. 1776년 7월 4일에 250년을 더하면 2026년이잖아.
+디에고: 진짜 늙었네요! 에디보다도 늙었어요!
 에디: 나보다 조금 더 늙었지, 많이는 아니고. 어떤 날 아침엔 나도 250살 같거든.
 마리솔: 디에고, 1776년에 무슨 일이 있었지? 올해 학교에서 배웠잖아.
 디에고: 독립선언서요! 아저씨들이 필라델피아에서 종이에 서명했어요. 그리고 선생님이 우리한테 그 일부를 소리 내서 읽게 했어요.
 에디: 잘했다. 그럼 그 종이에 뭐라고 쓰여 있었는지 기억나니?
 디에고: 미국은 영국으로부터 자유롭다고요. 그리고… "모든 사람은 평등하게 태어났다."
-마리솔: 아주 잘했어. 여자도 포함이길 바라자. 그래야 맞으니까.
-에디: 그 부분은 좀 시간이 걸렸지. 아주 오래 걸렸어.
+마리솔: 아주 잘했어. 여자도 포함이길 바라자. 당연히 그래야지.
+에디: 그 부분은 시간이 좀 걸렸지. 아주 오래.
 디에고: 저것 좀 봐요! 돛이 하얗고 빨개요, 막대 사탕처럼!
 에디: 저건 스페인 배 같구나. 뒤에 깃발이 보이거든.
 마리솔: 정말 아름답다. 물 위에 돛들이 가득하고 바로 뒤에 자유의 여신상이 있으니.
 에디: 있잖아, 나 50년 전에 바로 이 부두에 서 있었어, 바로 같은 날에. 똑같은 배들이 지나가는 걸 봤지.
 디에고: 50년 전이요? 그러니까 19… 76년에요?
-에디: 1976년, 200주년, 그러니까 200년이었지. 그때도 대형 범선들이 왔는데, 오퍼레이션 세일이라고 불렀어.
+에디: 1976년, 바이센테니얼, 그러니까 200주년이었지. 그때도 대형 범선들이 왔는데, 오퍼레이션 세일이라고 불렀어.
 마리솔: 이걸 전에 보셨다고요? 똑같은 걸, 바로 여기서?
 에디: 거의 똑같았지. 난 서른셋이었고, 페기가 옆에 서 있었고, 마이클은 내 어깨 위에 있었어. 네 살이었지.
 디에고: 아들이 겨우 네 살이었어요? 근데 지금은 늙었잖아요!
@@ -202,17 +202,17 @@ TOMMY: Okay, everybody. Happy two hundred fiftieth. Happy birthday, America.
 에디: 오늘처럼 붐비고 더웠어. 근데 부두가 달랐지. 일하는 부두였거든. 배며 화물이며 항만 노동자들이 사방에 있었어.
 디에고: 여기서 일하셨어요? 이 부두에서요?
 에디: 바로 저기, 지금 이케아 있는 자리. 거기가 전부 부두였는데, 브라질 커피랑 에콰도르 바나나를 내렸지.
-마리솔: 그런데 지금은 사람들이 거기 가구 사러 가네요. 생각해 보면 좀 웃기다.
+마리솔: 그런데 지금은 사람들이 거기 가구 사러 가네요. 생각해 보면 좀 웃겨요.
 에디: 내가 바나나를 나르던 데서 지금은 사람들이 가구를 사고 미트볼을 먹지. 세월이 변하는 거야.
 디에고: 그때도 불꽃놀이 있었어요? 76년에도요?
-에디: 엄청난 불꽃놀이가 있었지, 바로 항구 위에서. 내가 본 것 중에 제일 컸어. 오늘 밤 전까지는, 아마도.
+에디: 엄청난 불꽃놀이가 있었지, 바로 항구 위에서. 그때까지 본 것 중에 제일 컸어. 아마 오늘 밤 전까지는.
 마리솔: 그럼 오늘 밤에 여기서 보러 다시 오실 거예요?
 에디: 절대 안 놓치지. 50년이 지났고, 같은 부두야. 무릎은 다르지만, 같은 부두지.
 디에고: 에디, 지금 미국엔 사람이 몇 명 살아요?
-에디: 엄마한테 물어봐. 숫자는 엄마가 나보다 똑똑하거든.
+에디: 엄마한테 물어봐. 숫자는 엄마가 나보다 훨씬 잘하거든.
 마리솔: 약 3억 4천만 명. 1776년에는 겨우 250만 명 정도였어.
-디에고: 250만 명이요? 브루클린보다 적잖아요!
-마리솔: 맞아. 브루클린 인구가 약 250만 명이니까, 나라 전체가 브루클린만 했던 거야.
+디에고: 250만 명이요? 브루클린 사람보다 적잖아요!
+마리솔: 맞아. 브루클린 인구가 약 250만 명이니까, 나라 전체가 브루클린 정도였던 거야.
 에디: 그리고 다들 아마 브루클린 억양으로 말했을 거야.
 디에고: 진짜요?
 에디: 아니. 농담이야.
@@ -220,10 +220,10 @@ TOMMY: Okay, everybody. Happy two hundred fiftieth. Happy birthday, America.
 디에고: 안녕, 배들아! 250년 뒤에 보자!
 에디: 50년으로 하자, 얘야. 그럼 여기 다시 와서 손주들한테 전부 얘기해 줄 수 있잖아.
 토미: 버거 거의 다 됐고, 핫도그는 5분 뒤에 나와요! 치즈 올릴 사람?
-프리야: 저요! 전부 치즈 올려 주세요. 휴일이니까 평소 규칙은 무효예요.
+프리야: 저요! 전부 치즈 올려 주세요. 휴일이니까 평소 규칙은 적용 안 돼요.
 샘: 토미, 냄새 진짜 좋네요. 뭘 넣은 거예요?
 토미: 비밀이야. 좋아, 알았어. 소금, 후추, 그리고 사랑 조금. 그리고 1998년산 그릴.
-마리솔: 프리야, 샘, 우리 아빠 만나 봤어요? 파피, 이쪽은 프리야랑 샘이에요. 위층 4B.
+마리솔: 프리야, 샘, 우리 아빠 만나 봤어? 파피, 이쪽은 프리야랑 샘이에요. 위층 4B.
 아르투로: 두 분 다 반가워요. 무초 구스토.
 프리야: 저희도 반가워요! 독립기념일 축하해요!
 아르투로: 축하해요. 믿기지 않겠지만 미국에서 맞는 마흔두 번째 독립기념일이에요.
@@ -233,7 +233,7 @@ TOMMY: Okay, everybody. Happy two hundred fiftieth. Happy birthday, America.
 아르투로: 약국이라! 그런 가족 사업 운영하는 건 힘든 일이죠.
 프리야: 정말 힘들어요, 일주일 내내. 아빠는 지금도 매일 거기서 일하세요. 예순여덟이신데.
 샘: 저희 집안은 더 오래됐어요. 고조부모님이 1880년대에 아일랜드와 독일에서 오셔서 오하이오에 정착하셨어요.
-토미: 우리 집안은 1910년에 나폴리에서 왔어. 컬럼비아 스트리트로 왔는데, 바로 저기야.
+토미: 우리 집안은 1910년에 나폴리에서 왔어. 컬럼비아 스트리트에 자리 잡았는데, 바로 저기야.
 마리솔: 그러니까 충분히 거슬러 올라가면 이 테이블에 있는 사람은 다 어딘가에서 온 거네요.
 토미: 이 도시 사람은 전부 어딘가에서 왔지. 물론 처음부터 여기 있던 사람들은 빼고. 오늘은 그분들도 기억해야 해.
 아르투로: 맞아요. 정말 맞아요.
@@ -246,7 +246,7 @@ TOMMY: Okay, everybody. Happy two hundred fiftieth. Happy birthday, America.
 토미: 좋은 건배사네. 다들 잔 들어요. 선택을 위하여.
 프리야: 선택을 위하여!
 샘: 선택을 위하여. 그리고 토미의 버거를 위하여. 오늘 두 번째로 좋은 거예요.
-토미: 고마워. 자, 샘, 이 접시 받아. 근데 조심해, 뜨거우니까.
+토미: 고마워. 자, 샘, 이 접시 받아. 근데 조심해, 엄청 뜨거워.
 샘: 고마워요. 저기, 토미, 건물 관련해서 무슨 소식 있어요? 프리야가 쪽지 얘기 해 줬어요.
 토미: 소식 없어. 리치는 아직도 전화를 안 받고, 양복 입은 남자가 화요일에 또 왔어.
 프리야: 저희 계약이 12월에 끝나는데, 생각 중이었어요… 음, 더 오래 사는 거요. 어쩌면 아주 오래.
@@ -260,7 +260,7 @@ TOMMY: Okay, everybody. Happy two hundred fiftieth. Happy birthday, America.
 토미: 부두에서! 자유의 여신상을 바로 뒤에 두고!
 마리솔: 그럼 완벽하겠다. 아직 하지도 않았는데 벌써 눈물이 좀 나네.
 디에고: 시작해요? 시작해요?
-에디: 기다려. 9시 반에 시작하니까 2분 남았어.
+에디: 참을성 있게 기다려. 9시 반에 시작하니까 2분 남았어.
 토미: 오늘 밤엔 온 동네가 다 나왔네. 이 사람들 좀 봐.
 마리솔: 블록 사람들 다 왔어요. 아메드도 있고, 키샤랑 말릭도 있고, 유리 건물 사람들까지 있어요.
 에디: 50년 전엔 사람이 이보다 더 많았어. 근데 휴대폰은 더 적었지.
