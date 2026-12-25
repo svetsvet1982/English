@@ -44,9 +44,9 @@ SAM: And number four is down payments from the households. There are five househ
 TOMMY: That's it? Twelve and a half thousand, from all of us together?
 SAM: It's a small number, but it matters, because the lenders want to see that we're committed. Skin in the game, as they say.
 GINA: And that adds up to... let me check. One point one, plus point eight, plus point two, plus a little. Just over two point one.
-SAM: Right, and the target is just under two point two. We're eighty-seven thousand short. That's the red cell, up here in the corner.
+SAM: Right, and the target is two point two. We're about eighty-seven thousand short. That's the red cell, up here in the corner.
 TOMMY: Eighty-seven thousand dollars. That's a lot of beer, Sam.
-MARISOL: That's a fundraiser, Tommy. Gloria said you already promised her one, so maybe we do two.
+MARISOL: That's a fundraiser, Tommy. You already promised Gloria one, so maybe we do two.
 SAM: Slide four. This is the scary one, because it's Harborline's side of the story.
 NADIA: Show them, Sam. They need to see it before we go into any negotiation.
 SAM: Harborline owes about two point seven million on their loan. On top of that, they've spent maybe six hundred thousand on construction. So to break even, they need three point three. In the neighborhood of three point three.
@@ -74,14 +74,14 @@ SAM: HDFC co-ops can get a big tax break. It's not zero, but it's much lower, an
 SAM: Now, where does seventeen thousand come from? First, from the stores, which means The Hook and Bell Bikes.
 TOMMY: Uh-oh, here it comes. How much does the bar pay the co-op?
 SAM: Seven thousand. That's a small increase from your six thousand five hundred, but it's half of Harborline's fourteen.
-TOMMY: Seven thousand I can live with, but I can't live with fourteen. That's the difference between a bar and a funeral.
+TOMMY: Seven thousand I can live with, but fourteen I can't. That's the difference between a bar and a funeral.
 SAM: And Marcus pays three thousand three hundred, because his lease continues. So the stores bring in ten thousand three hundred.
 EDDIE: So the people pay the rest. That's about sixty-seven hundred, right?
 SAM: Roughly, split by the size of each apartment. Later, when new families buy 4C and 3B, everybody's share goes down a little.
 MRS. ESPOSITO: How much, Sam? Say it plainly, please. I'm seventy-six, and I like plain.
 SAM: Okay. Dolores, your current rent is eleven hundred and forty, and your maintenance fee would be roughly eleven hundred.
 MRS. ESPOSITO: Roughly the same, then. Hm. And I'd actually own my apartment?
-SAM: You'd own a share, a limited one. But nobody could raise it fifty percent, and nobody could ever send you a buyout letter again.
+SAM: You'd own a share, a limited one. But nobody could raise your costs fifty percent, and nobody could ever send you a buyout letter again.
 MRS. ESPOSITO: Then I'll pay eleven hundred, happily. Write that down, Sam. Happily.
 EDDIE: And what about me? I'm paying nine hundred and eighty-two right now.
 SAM: Eddie, you'd pay about nine hundred and fifty, which is just under what you pay now.
@@ -126,7 +126,7 @@ PRIYA: And we'd be in the co-op, in our own building, with six hundred dollars e
 SAM: Six hundred a month is seven thousand two hundred a year. In two years, we could save for a bigger apartment, right here, if 4C opens up.
 PRIYA: You've already thought about 4C, haven't you?
 SAM: I think about everything. That's my curse, and my job, and now apparently my volunteer position.
-PRIYA: You know what I love? A month ago, you were the bad guy, and now you're making the spreadsheet with colors.
+PRIYA: You know what I love? Two weeks ago, you were the bad guy, and now you're making the spreadsheet with colors.
 SAM: Please don't tell anyone. I have a reputation to protect.
 PRIYA: Your reputation is "the guy who brought canned cranberry sauce to Thanksgiving." It's not exactly a scary reputation.
 PRIYA: By the way, Tommy already told me, on the stairs. Six hundred less a month.
@@ -153,11 +153,11 @@ PRIYA: Tell him it's community work. He loves community work, as long as it's on
   - *give or take* — 앞뒤로 조금씩. *About seventeen thousand dollars a month. Give or take.*
   - *in the neighborhood of* — ~ 언저리. *In the neighborhood of three point three.*
   - *ballpark* — 어림 수치. *These numbers are a ballpark.* / *The ballpark drops to nine thousand.*
-  - *just over / just under* — 조금 넘는 / 조금 못 미치는. *Just over two point one. / Just under two point two.*
+  - *just over / just under* — 조금 넘는 / 조금 못 미치는. *Just over two point one.* / *Just under what you pay now.*
 - **돈 어휘**
   - *down payment* 계약금 / *interest rate* 금리 / *refinance* 재융자
   - *reserve* 예비비 / *maintenance fee* (협동조합) 월 관리비 / *carrying cost* 유지 비용
-  - *break even* 손익분기, 본전 / *the gap* 간극 / *short* 모자란(*We're eighty-seven thousand short.*)
+  - *break even* 손익분기, 본전 / *the gap* 간극 / *short* 모자란(*We're about eighty-seven thousand short.*)
   - *leverage* 협상력 / *ceiling* 상한선
 - **Skin in the game.** — "자기 돈을 걸어야 진지해진다." 직접 위험을 나눠 진다는 뜻.
 - **Pessimism is his religion.** — "비관주의가 그의 종교야."
@@ -182,11 +182,11 @@ PRIYA: Tell him it's community work. He loves community work, as long as it's on
 
 ## 한글 해석
 
-샘: 좋아요, 시작하기 전에 경고 하나. 오늘 밤엔 숫자가 아주 많으니까 제발 졸지 마세요. 토미, 당신 말하는 거예요.
+샘: 좋아요, 시작하기 전에 경고 하나. 오늘 밤엔 숫자가 아주 많으니까 제발 졸지 마세요. 토미, 토미 말하는 거예요.
 토미: 왜 날 봐? 나 완전 말짱해, 샘. 커피 세 잔째야.
 지나: 아빠 커피 때문에 다른 사람들도 다 깨어 있는 거예요. 순전히 공포 때문에요.
 샘: 슬라이드 1. 총 제안 금액. 땅과 건물을 합쳐 전체 부동산에 310만 달러를 제안합니다.
-마리솔: 310만. 하버라인이 340만에 샀으니까 그들이 낸 것보다 30만 달러 적게 제안하는 거네요.
+마리솔: 310만. 하버라인이 340만에 샀으니까 그쪽이 낸 것보다 30만 달러 적게 제안하는 거네요.
 샘: 맞아요. 그리고 이걸 둘로 나눠요. 랜드 트러스트가 땅을 130만에 사고, 조합이 건물을 180만에 사요.
 나디아: 그게 바로 우리 이사회가 승인한 거예요. 130만, 앞뒤로 조금씩. 목요일에 투표했어요.
 토미: 잠깐만요. 벌써 투표했어요? 우리를 위해서요?
@@ -209,9 +209,9 @@ PRIYA: Tell him it's community work. He loves community work, as long as it's on
 토미: 그게 다야? 우리 다 합쳐서 12,500?
 샘: 작은 숫자지만 중요해요. 대출 기관은 우리가 진지하다는 걸 보고 싶어 하거든요. 흔히 말하는 '자기 돈을 건다'는 거죠.
 지나: 그럼 합치면… 확인해 볼게요. 110만, 더하기 80만, 더하기 20만, 더하기 조금. 210만이 조금 넘네요.
-샘: 맞아요. 그리고 목표는 220만이 조금 안 되는 금액이에요. 8만 7천 달러가 모자라요. 그게 여기 구석에 있는 빨간 칸이에요.
+샘: 맞아요. 그리고 목표는 220만이에요. 8만 7천 달러 정도가 모자라요. 그게 여기 구석에 있는 빨간 칸이에요.
 토미: 8만 7천 달러. 맥주로 치면 엄청난 양이네, 샘.
-마리솔: 그건 모금 행사죠, 토미. 글로리아가 그러던데 이미 하나 약속했다면서요. 그럼 두 번 하죠.
+마리솔: 그건 모금 행사죠, 토미. 글로리아한테 이미 하나 약속했잖아요. 그럼 두 번 하죠.
 샘: 슬라이드 4. 이게 무서운 거예요. 하버라인 쪽 사정이거든요.
 나디아: 보여 줘요, 샘. 협상에 들어가기 전에 다들 이걸 봐야 해요.
 샘: 하버라인은 대출 잔액이 약 270만이에요. 거기다 공사비로 60만 정도를 썼어요. 그러니까 본전을 찾으려면 330만이 필요해요. 330만 언저리요.
@@ -225,7 +225,7 @@ PRIYA: Tell him it's community work. He loves community work, as long as it's on
 지나: 바로 그거예요. 그리고 우리가 빠른 쪽이에요. 시가 승인하면 90일 안에 거래를 마칠 수 있어요.
 나디아: 90일은 낙관적이에요. 넉 달로 하죠. 그래도 토미 임대 계약이 끝나기 전이에요.
 토미: 넉 달. 5월이네. 아슬아슬하지만, 더 아슬아슬한 것도 해 봤어.
-에디: 좋아, 샘, 백만 단위는 건너뛰어. 이제 그렇게 높이까지는 못 세거든. 숫자 하나만 말해 줘. 난 매달 얼마 내?
+에디: 좋아, 샘, 백만 단위는 건너뛰어. 이제 그렇게 큰 숫자까지는 못 세거든. 숫자 하나만 말해 줘. 난 매달 얼마 내?
 샘: 그게 슬라이드 5고, 제일 중요한 슬라이드예요. 가구별 월 관리비요.
 에스포지토 부인: 관리비요? 월세가 아니고요?
 샘: 월세가 아니에요. 조합에선 월세를 안 내요. 대출, 세금, 보험, 수리 같은 건물 비용 중 자기 몫을 내는 거예요.
@@ -236,14 +236,14 @@ PRIYA: Tell him it's community work. He loves community work, as long as it's on
 샘: 자, 1만 7천은 어디서 나올까요? 먼저 상가예요. 더 훅이랑 벨 바이크스요.
 토미: 어이쿠, 드디어 나오는구나. 바는 조합에 얼마 내?
 샘: 7천이요. 지금 내는 6,500에서 조금 오른 거지만, 하버라인이 말한 1만 4천의 절반이에요.
-토미: 7천이면 버틸 수 있지만 1만 4천은 못 버텨. 그게 바와 장례식의 차이야.
+토미: 7천이면 버틸 수 있어. 근데 1만 4천은 못 버텨. 그게 바와 장례식의 차이야.
 샘: 그리고 마커스는 임대 계약이 계속되니까 3,300을 내요. 그래서 상가에서 1만 300이 들어와요.
 에디: 그럼 나머지는 사람들이 내는 거네. 6,700 정도, 맞지?
 샘: 대략요. 집 크기에 따라 나눠요. 나중에 새 가족들이 4C랑 3B를 사면 모두의 몫이 조금씩 줄어요.
 에스포지토 부인: 얼마예요, 샘? 쉽게 말해 줘요. 난 일흔여섯이라 쉬운 게 좋아요.
 샘: 알겠어요. 돌로레스, 지금 월세가 1,140달러인데, 관리비는 대략 1,100달러일 거예요.
 에스포지토 부인: 그럼 대략 같네요. 흠. 그리고 내 집을 진짜 소유하게 되는 거예요?
-샘: 지분을 소유하는 거예요. 제한된 지분이요. 하지만 아무도 50퍼센트 올릴 수 없고, 아무도 다시는 퇴거 보상 편지를 보낼 수 없어요.
+샘: 지분을 소유하는 거예요. 제한된 지분이요. 하지만 아무도 부담을 50퍼센트씩 올릴 수 없고, 아무도 다시는 바이아웃 편지를 보낼 수 없어요.
 에스포지토 부인: 그럼 1,100달러 낼게요. 기꺼이요. 적어 둬요, 샘. 기꺼이.
 에디: 나는? 난 지금 982달러 내는데.
 샘: 에디는 약 950달러예요. 지금 내는 것보다 조금 적어요.
@@ -285,7 +285,7 @@ PRIYA: Tell him it's community work. He loves community work, as long as it's on
 샘: 한 달 600이면 1년에 7,200이야. 2년이면 더 큰 집을 위해 모을 수 있어. 바로 여기서, 4C가 비면.
 프리야: 너 벌써 4C 생각했구나, 그렇지?
 샘: 난 모든 걸 생각해. 그게 내 저주고, 내 직업이고, 이제 보니 내 봉사 활동이기도 해.
-프리야: 내가 뭐가 좋은지 알아? 한 달 전엔 네가 악역이었는데, 지금은 색깔 들어간 스프레드시트를 만들고 있잖아.
+프리야: 내가 뭐가 좋은지 알아? 2주 전엔 네가 악역이었는데, 지금은 색깔 들어간 스프레드시트를 만들고 있잖아.
 샘: 제발 아무한테도 말하지 마. 지켜야 할 평판이 있거든.
 프리야: 네 평판은 '추수감사절에 통조림 크랜베리 소스 가져온 남자'야. 딱히 무서운 평판은 아니지.
 프리야: 그건 그렇고, 토미가 벌써 말해 줬어. 계단에서. 한 달에 600 적게.
