@@ -18,7 +18,7 @@
 [Scene: Sunday, 2:00 p.m. A small, warm kitchen in Sunset Park. A big pot of dark mole simmers. A radio plays cumbia quietly. Carmen stirs. Marisol chops onions. Diego sits on the counter eating a leftover tamal.]
 
 CARMEN: Mija, smaller, the onions have to be smaller. Like your abuela taught me, and like I taught you. Did you forget everything over there in Red Hook?
-MARISOL: Ay, Mamá. I didn't forget anything, I'm just tired, because it's been a really long month at work.
+MARISOL: Ay, Mamá. I didn't forget anything. I'm just tired. It's been a really long month at work.
 CARMEN: A long month? Every month is long now. Diego, get down from that counter right now. You're not a cat.
 DIEGO: Abuela, why does mole take so long to make? It's been cooking since ten o'clock this morning, and I'm starving.
 CARMEN: Because good things take time, mijo. Twenty-six ingredients, three kinds of chiles, chocolate, bread, and a lot of patience.
@@ -26,7 +26,7 @@ DIEGO: Wait, chocolate? You put chocolate in dinner?
 CARMEN: In Puebla, chocolate goes everywhere, even in the chicken. Your great-great-grandmother made this exact mole in a clay pot, with a wooden spoon. This spoon, right here.
 DIEGO: Seriously? That spoon is a hundred years old?
 CARMEN: Ninety-two, so it's older than your Abuelo. But it's in much better shape than he is.
-MARISOL: Mamá, you're really quiet today, and you're never quiet when you cook. Something's wrong, so what is it?
+MARISOL: Mamá, you're really quiet today, and you're never quiet when you cook. Something's wrong. What is it?
 CARMEN: Nothing. Stir the beans.
 MARISOL: Mamá, I'm a paralegal, remember? I hear people say "nothing" all day long, so I know what it sounds like. "Nothing" is always something.
 CARMEN: Okay, okay. You remember Lupe, from the third floor? The one with all the canaries?
@@ -35,15 +35,15 @@ CARMEN: Her son, Rubén, works at a car wash in Queens. Two weeks ago, immigrati
 MARISOL: Ay, no. That's terrible. Do they know where he is now?
 CARMEN: He's in a detention center in New Jersey. Lupe can't sleep at all. She calls me at two in the morning and cries on the phone, and I cry too.
 DIEGO: Why did they take him away? Did he do something bad?
-CARMEN: He washed cars, mijo, twelve hours a day for eleven years. He has two little girls who were born here, so they're American girls.
+CARMEN: He washed cars, mijo, twelve hours a day for eleven years. He has two little girls who were born here. They're American citizens.
 DIEGO: Then why?
 MARISOL: Because he didn't have papers, mijo. He came here without permission a long time ago, and that's against the law, even if he never did anything else wrong.
 DIEGO: So does that mean he'll go to jail?
 MARISOL: Not jail exactly, but it's complicated. He has the right to a hearing in front of a judge, and my office might be able to help. I'll call Lupe tomorrow.
 CARMEN: Thank you, mija. And there's something else I haven't told you. I don't go to the market on Fifth Avenue anymore.
 MARISOL: What? You've gone to that market every single Saturday for forty years. You never miss it.
-CARMEN: People say there were agents there, sitting in a black car and watching. I'm a citizen, Marisol, since two thousand eight. But I'm afraid anyway, and I don't even know why. I just am.
-MARISOL: It's not crazy, Mamá. A lot of people feel that way right now, because the fear gets into everybody, even people with papers. But that's not all, is it? You keep looking at the living room.
+CARMEN: People say there were agents there, sitting in a black car and watching. I've been a citizen since two thousand eight, Marisol. But I'm afraid anyway, and I don't even know why. I just am.
+MARISOL: That's not crazy, Mamá. A lot of people feel that way right now. The fear gets into everybody, even people with papers. But that's not all, is it? You keep looking at the living room.
 MARISOL: You don't have to answer, because your face already did. You're scared for Papi. But he's legal, Mamá. He's had his green card for thirty years.
 CARMEN: I know he is. But he applied for citizenship, so now his name is in their computer again, together with our address. It keeps me up at night.
 MARISOL: Mamá, his name has always been in their computer. That's how green cards work. They've known where he lives for thirty years.
@@ -56,7 +56,7 @@ CARMEN: Ay, this boy. Come here and give me a kiss, and then take another tamal 
 HÉCTOR: Sorry, sorry! The R train, of course, as always. Hola, Mamá. Hola, Papi. Hi, Marisol. And Diego, look at you, you're huge!
 ARTURO: You're forty minutes late, Héctor, and it's Christmas weekend. Your mother has been watching the door since five thirty.
 HÉCTOR: I'm always forty minutes late, Papi. It's my tradition. Sofía and the girls send kisses, but they stayed home because her mother has a cold.
-CARMEN: Sit down and eat, because the mole is getting cold. Just like your excuses.
+CARMEN: Sit down and eat. The mole is getting cold, just like your excuses.
 ARTURO: Wait, before we eat, I have some news. It's family news, and I want everybody to hear it together.
 MARISOL: Papi? Is everything okay? You're making me nervous.
 ARTURO: Everything is good, mija. On Tuesday I got a letter about my citizenship interview. It's on February tenth, at nine a.m., at Federal Plaza in Manhattan.
@@ -75,7 +75,7 @@ HÉCTOR: You "think" he's safe. That's not the same as "know," Marisol.
 MARISOL: Nobody "knows" anything right now, and that's the problem. But if he waits, the fear wins. Every year he waits, and every year the fear wins again.
 ARTURO: Mijo, listen to me. I came here in nineteen eighty-four. With one bag. I washed dishes. I fried tortillas. I opened a restaurant. I closed a restaurant. I raised you two.
 HÉCTOR: I know, Papi, I know the story. You tell it every Thanksgiving.
-ARTURO: Then you know how it ends. I want to vote, just once, before I die. I want to hold that paper in my hands, with my name on it and the eagle.
+ARTURO: Then you know how it ends. I want to vote, just once, before I die. I want to hold that paper in my hands, with my name and the eagle on it.
 HÉCTOR: Okay, I understand, and I'm not trying to stop you. I'm just scared for you. That's all.
 CARMEN: We're all scared, mijo. But fear is not a plan. Your father has a plan. Now eat your chicken.
 HÉCTOR: Can I say one more thing? It's a little... different from what you usually hear at this table.
@@ -84,7 +84,7 @@ HÉCTOR: No, listen. I was born here, and I work construction. I see guys on my 
 ARTURO: And?
 HÉCTOR: And I think the border needs to be controlled. I'm serious. I voted that way last month, and I'm not ashamed of it.
 CARMEN: Héctor!
-HÉCTOR: Mamá, let me finish. I also think Rubén should not be in a cage. Eleven years, two American daughters, and that's wrong too. Both things can be true.
+HÉCTOR: Mamá, let me finish. I also think Rubén should not be in a cage. Eleven years here, two American daughters? That's wrong too. Both things can be true.
 MARISOL: With all respect, Héctor, those "guys with fake papers" are Rubén. They're the same people you're talking about.
 HÉCTOR: Maybe they are. I'm not saying I have the answer, I'm saying it's complicated. And nobody in my family ever lets me say "complicated."
 ARTURO: I let you say it, so say it. You're my son, and you can think whatever you think.
@@ -105,15 +105,15 @@ MARISOL: That's the best question anyone has asked at this table all night. Now 
 MARISOL: Okay, before we leave, I brought something from my office. Everybody gets one, even you, Héctor.
 HÉCTOR: Me? Why me? I was born at Lutheran Hospital, on Fourth Avenue.
 MARISOL: Then give yours to a guy on your site, okay? They're "Know Your Rights" cards, with English on one side and Spanish on the other.
-CARMEN: Read it to us, mija. My eyes are too tired for small letters tonight.
+CARMEN: Read it to us, mija. My eyes are too tired for small print tonight.
 MARISOL: Okay. "One: You have the right to remain silent. You do not have to answer questions about where you were born."
-ARTURO: Silent? I can do that easily. Ask your mother, because I've been silent for forty years.
+ARTURO: Silent? I can do that easily. Ask your mother. I've been silent for forty years.
 CARMEN: Ha! Silent? You talk to the television every single night, and it never talks back.
 MARISOL: "Two: Do not open the door unless they show a warrant signed by a judge. Ask them to slide it under the door."
 DIEGO: Signed by a judge? So it doesn't count if somebody else signs it?
-MARISOL: No, it doesn't. Some papers say "warrant" at the top, but a judge didn't sign them, so look for the judge's name and the court.
+MARISOL: No, it doesn't. Some papers say "warrant" at the top, but they're not signed by a judge. So look for the judge's name and the court.
 MARISOL: "Three: If you are stopped outside, ask, 'Am I free to go?' If they say yes, walk away calmly."
-HÉCTOR: "Am I free to go?" That's good, because it's simple and easy to remember.
+HÉCTOR: "Am I free to go?" That's good. It's simple, and it's easy to remember.
 HÉCTOR: You know what, I'll make copies for the guys on my site. Twenty copies, maybe more, because they'll pass them around.
 MARISOL: Thank you, Héctor, really. That means a lot to me, especially after tonight.
 MARISOL: "Four: Do not sign anything without talking to a lawyer. Five: Do not lie. And do not carry false documents."
@@ -130,7 +130,7 @@ ARTURO: The Constitution.
 DIEGO: Correct! Question two. "What do we call the first ten amendments to the Constitution?"
 ARTURO: The... the Bill of Rights.
 DIEGO: Correct! Question three. "How many U.S. senators are there?"
-ARTURO: One hundred, because there are two for each state.
+ARTURO: One hundred. There are two for each state.
 DIEGO: Abuelo! You're really good at this! You didn't even have to think.
 ARTURO: That's because I've been studying every night after the news. Your grandmother quizzes me in the bathroom, through the door.
 CARMEN: And he sings the answers in the shower, so now the whole building knows the Bill of Rights.
@@ -180,7 +180,7 @@ DIEGO: Abuela! That's mean! Funny, but mean.
 ## 한글 해석
 
 카르멘: 얘야, 더 잘게, 양파는 더 잘게 썰어야지. 네 할머니가 나한테 가르친 대로, 내가 너한테 가르친 대로. 레드훅에서 다 잊어버렸니?
-마리솔: 아이고, 엄마, 하나도 안 잊었어요. 그냥 피곤해서 그래요. 일이 정말 긴 한 달이었거든요.
+마리솔: 아이고, 엄마, 하나도 안 잊었어요. 그냥 피곤해서 그래요. 이번 달은 일이 정말 길었거든요.
 카르멘: 긴 한 달? 요즘은 매달이 길어. 디에고, 당장 그 조리대에서 내려와. 넌 고양이가 아니야.
 디에고: 할머니, 몰레는 왜 이렇게 오래 걸려요? 아침 10시부터 끓이고 있잖아요. 배고파 죽겠어요.
 카르멘: 좋은 건 시간이 걸리니까, 얘야. 재료 스물여섯 가지, 칠레 세 종류, 초콜릿, 빵, 그리고 인내심 잔뜩.
@@ -197,14 +197,14 @@ DIEGO: Abuela! That's mean! Funny, but mean.
 마리솔: 아이고, 안 돼. 너무 끔찍해요. 지금 어디 있는지는 알아요?
 카르멘: 뉴저지에 있는 구금 시설에 있어. 루페는 잠을 한숨도 못 자. 새벽 2시에 나한테 전화해서 울어. 나도 같이 울고.
 디에고: 왜 그 아저씨를 데려갔어요? 나쁜 짓 했어요?
-카르멘: 세차를 했지, 얘야. 하루 열두 시간씩 11년 동안. 여기서 태어난 어린 딸이 둘 있어. 그러니까 미국 아이들이지.
+카르멘: 세차를 했지, 얘야. 하루 열두 시간씩 11년 동안. 여기서 태어난 어린 딸이 둘 있어. 미국 시민이야.
 디에고: 그럼 왜요?
 마리솔: 서류가 없었으니까, 얘야. 오래전에 허가 없이 여기 왔거든. 그건 법을 어긴 거야. 다른 잘못은 하나도 안 했어도.
 디에고: 그럼 감옥에 간다는 거예요?
 마리솔: 딱 감옥은 아니야. 그런데 복잡해. 그분은 판사 앞에서 심리를 받을 권리가 있고, 엄마 사무실에서 도울 수 있을지도 몰라. 내일 루페 아줌마한테 전화할게요.
 카르멘: 고맙다, 얘야. 그리고 아직 말 안 한 게 또 있어. 나 이제 5번가 시장에 안 가.
 마리솔: 네? 40년 동안 토요일마다 빠짐없이 그 시장에 갔잖아요. 한 번도 안 빠지셨잖아요.
-카르멘: 사람들이 거기 요원들이 있었대. 검은 차에 앉아서 지켜보고 있었대. 나는 시민이야, 마리솔. 2008년부터. 그런데도 무서워. 왜인지도 모르겠어. 그냥 무서워.
+카르멘: 거기 요원들이 있었대. 검은 차에 앉아서 지켜보고 있었대. 나 2008년부터 시민이야, 마리솔. 그런데도 무서워. 왜인지도 모르겠어. 그냥 무서워.
 마리솔: 이상한 거 아니에요, 엄마. 요즘 그렇게 느끼는 사람이 많아요. 두려움은 모두한테 스며드니까요. 서류가 있는 사람한테도요. 그런데 그게 다가 아니죠? 자꾸 거실 쪽을 보시잖아요.
 마리솔: 대답 안 하셔도 돼요. 얼굴에 벌써 다 쓰여 있으니까. 아빠 때문에 무서운 거죠. 그래도 아빠는 합법이에요, 엄마. 30년 동안 영주권이 있었잖아요.
 카르멘: 알아. 그런데 시민권을 신청했으니까, 이제 그 사람들 컴퓨터에 이름이 또 올라갔어. 우리 주소랑 같이. 그것 때문에 밤에 잠이 안 와.
@@ -215,7 +215,7 @@ DIEGO: Abuela! That's mean! Funny, but mean.
 엑토르: 미안, 미안해요! R선 때문에요. 당연히, 늘 그렇죠. 안녕, 엄마. 안녕, 아빠. 누나도 안녕. 그리고 디에고, 이것 좀 봐, 엄청 컸네!
 아르투로: 40분 늦었다, 엑토르. 크리스마스 주말에. 네 엄마가 5시 반부터 문만 쳐다보고 있었어.
 엑토르: 전 늘 40분 늦잖아요, 아빠. 제 전통이에요. 소피아랑 딸들이 뽀뽀 보낸대요. 장모님이 감기 걸리셔서 집에 있기로 했어요.
-카르멘: 앉아서 먹어. 몰레 식는다. 네 핑계처럼.
+카르멘: 앉아서 먹어. 몰레 다 식는다. 네 핑계처럼 말이야.
 아르투로: 잠깐, 먹기 전에 소식이 있어. 가족 소식이야. 다 같이 들었으면 해.
 마리솔: 아빠? 별일 없죠? 긴장되잖아요.
 아르투로: 다 좋아, 얘야. 화요일에 시민권 인터뷰 편지를 받았어. 2월 10일, 오전 9시, 맨해튼 연방 청사에서야.
@@ -227,7 +227,7 @@ DIEGO: Abuela! That's mean! Funny, but mean.
 아르투로: "화내지 마"라고 하면 벌써 화가 난다. 그래도 말해 봐.
 엑토르: 왜 하필 지금이에요? 뉴스에 그렇게 나오는데요? 사람들이 구금되고 있어요. 인터뷰 자리에서 바로 잡혀가는 사람도 있고요. 왜 위험을 무릅써요?
 아르투로: 무슨 위험? 난 합법이야. 30년 동안 합법이었어. 세금 내고, 주차 딱지 한 번도 안 받았어. 한 번도.
-엑토르: 알아요, 아빠. 근데 영주권자들도 붙잡혀 있었어요. 오래된 일, 사소한 일로요. 20년 전 서류에 있던 실수 하나 때문일 때도 있어요.
+엑토르: 알아요, 아빠. 근데 영주권자들도 붙잡혀 갔어요. 오래된 일, 사소한 일로요. 20년 전 서류에 있던 실수 하나 때문일 때도 있어요.
 아르투로: 내 서류는 완벽해. 네 누나가 세 번 확인했어.
 마리솔: 사실 네 번이요. 우리 상사도 확인했어요. 아빠 기록은 깨끗해요. 엑토르, 무슨 말인지 알아. 그래도 난 아빠가 안전하다고 생각해.
 엑토르: 안전하다고 "생각한다." 그건 "안다"랑 같지 않잖아, 누나.
@@ -243,8 +243,8 @@ DIEGO: Abuela! That's mean! Funny, but mean.
 아르투로: 그래서?
 엑토르: 그래서 국경은 통제돼야 한다고 생각해요. 진지하게요. 지난달에 그쪽으로 투표했고, 부끄럽지 않아요.
 카르멘: 엑토르!
-엑토르: 엄마, 끝까지 들어 봐요. 그리고 루벤이 우리에 갇혀 있으면 안 된다고도 생각해요. 11년이에요. 미국인 딸이 둘이고요. 그것도 잘못된 거예요. 두 가지 다 사실일 수 있어요.
-마리솔: 외람되지만, 엑토르, 그 '가짜 서류로 일하는 사람들'이 루벤이야. 네가 말하는 그 사람들이 바로 같은 사람들이라고.
+엑토르: 엄마, 끝까지 들어 봐요. 그리고 루벤이 우리에 갇혀 있으면 안 된다고도 생각해요. 여기서 11년을 살았고 미국인 딸이 둘이에요. 그것도 잘못된 거예요. 두 가지 다 사실일 수 있어요.
+마리솔: 엑토르, 미안하지만 그 '가짜 서류로 일하는 사람들'이 루벤이야. 네가 말하는 그 사람들이 바로 같은 사람들이라고.
 엑토르: 그럴지도 몰라. 내가 답을 안다는 게 아니야. 복잡하다는 거야. 근데 우리 가족은 아무도 내가 '복잡하다'고 말하게 두질 않아.
 아르투로: 내가 두지. 그러니까 말해. 넌 내 아들이야. 네가 생각하는 대로 생각해도 돼.
 엑토르: 진짜요? 저한테 화 안 나세요?
@@ -261,7 +261,7 @@ DIEGO: Abuela! That's mean! Funny, but mean.
 마리솔: 좋아요, 가기 전에 사무실에서 가져온 게 있어요. 다 하나씩 받아요. 엑토르 너도.
 엑토르: 나? 왜 나야? 난 4번가 루터런 병원에서 태어났는데.
 마리솔: 그럼 네 현장에 있는 사람한테 줘, 알았지? '권리 안내 카드'야. 한쪽은 영어, 다른 쪽은 스페인어야.
-카르멘: 읽어 줘, 얘야. 오늘 밤은 눈이 피곤해서 작은 글씨가 안 보여.
+카르멘: 읽어 줘, 얘야. 오늘은 눈이 피곤해서 작은 글씨가 안 보여.
 마리솔: 좋아요. "하나: 당신에게는 묵비권이 있습니다. 어디서 태어났는지에 대한 질문에 답하지 않아도 됩니다."
 아르투로: 침묵? 그건 쉽게 할 수 있지. 네 엄마한테 물어봐. 40년째 침묵하고 있으니까.
 카르멘: 하! 침묵? 매일 밤 텔레비전한테 말하면서. 텔레비전은 대답도 안 하는데.
@@ -269,9 +269,9 @@ DIEGO: Abuela! That's mean! Funny, but mean.
 디에고: 판사가 서명한 거요? 그럼 다른 사람이 서명하면 안 쳐줘요?
 마리솔: 응, 안 쳐줘. 맨 위에 '영장'이라고 써 있어도 판사가 서명하지 않은 서류가 있어. 그러니까 판사 이름이랑 법원을 찾아봐.
 마리솔: "셋: 밖에서 멈춰 세워지면 '가도 됩니까?'라고 물으세요. 그렇다고 하면 침착하게 걸어가세요."
-엑토르: "가도 됩니까?" 좋네. 간단하고 기억하기 쉬워서.
+엑토르: "가도 됩니까?" 좋네. 간단하고 기억하기도 쉽고.
 엑토르: 있잖아, 현장 사람들 주게 복사할게. 스무 장, 아니 더. 서로 돌려 볼 테니까.
-마리솔: 고마워, 엑토르, 진짜로. 정말 고마워. 특히 오늘 밤 일이 있고 나서라서.
+마리솔: 고마워, 엑토르, 진짜로. 정말 큰 힘이 돼. 오늘 밤 그런 얘기를 한 뒤라 더 그래.
 마리솔: "넷: 변호사와 상의하기 전에는 아무것도 서명하지 마세요. 다섯: 거짓말하지 마세요. 그리고 위조 서류를 갖고 다니지 마세요."
 아르투로: 그럼 내 영주권은? 매일 지갑에 넣고 다니는데.
 마리솔: 계속 갖고 다니세요, 아빠. 영주권자시니까 갖고 다녀야 해요. 그건 아주 잘하고 계신 거예요.
@@ -286,7 +286,7 @@ DIEGO: Abuela! That's mean! Funny, but mean.
 디에고: 정답! 2번. "헌법의 첫 열 개 수정 조항을 무엇이라고 부릅니까?"
 아르투로: 그건… 권리 장전.
 디에고: 정답! 3번. "미국 상원 의원은 몇 명입니까?"
-아르투로: 100명. 주마다 두 명씩이니까.
+아르투로: 100명. 주마다 두 명씩이지.
 디에고: 할아버지! 진짜 잘하시네요! 생각도 안 하고 맞히셨어요.
 아르투로: 매일 밤 뉴스 끝나고 공부하고 있었거든. 네 할머니가 화장실에서 문 너머로 문제를 내.
 카르멘: 그리고 샤워하면서 답을 노래로 불러. 그래서 이제 건물 사람들이 다 권리 장전을 알아.
