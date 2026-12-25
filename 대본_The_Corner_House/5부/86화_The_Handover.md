@@ -33,7 +33,7 @@ TOMMY: I don't want to sign the new lease alone. I want to sign it with you, as 
 GINA: ...What?
 TOMMY: I want to give you the bar, Gina. Not all at once, but the bigger part, which is the part that makes the decisions.
 GINA: Dad. I... I don't know what to say.
-TOMMY: Don't say anything yet, and let me finish. I'll be fifty-nine in July, and I've worked seventy hours a week for twenty-one years. That's since your mother and I opened the door on May twenty-eighth, two thousand six.
+TOMMY: Don't say anything yet, and let me finish. I'll be fifty-nine in July, and I've worked seventy hours a week for twenty-one years. Ever since your mother and I opened the door on May twenty-eighth, two thousand six.
 GINA: I know, because I was there. I was fourteen, and I painted the sign.
 TOMMY: You painted the sign, and you painted it badly. The "K" was crooked.
 GINA: It's still crooked, you know. I see it every time I walk in.
@@ -56,7 +56,7 @@ TOMMY: I know, and I'm not asking you to quit. I'm asking you to cut it to three
 GINA: I do the books on Fridays, and I do them for free.
 TOMMY: Not for free anymore, because partners get paid from the profit. With a lease at seven thousand, there's profit. Sam showed me, in green.
 GINA: Dad, why me? Why not Tasha? She's been here sixteen years, and she knows the bar better than anyone.
-TOMMY: Tasha is going to be a nurse in two years, maybe three, because she told me on New Year's. She'll still work weekends, but her future is in a hospital, not behind a bar.
+TOMMY: Tasha is going to be a nurse in two years, maybe three. She told me so on New Year's. She'll still work weekends, but her future is in a hospital, not behind a bar.
 GINA: And you think mine is behind a bar?
 TOMMY: I don't know, and that's the question. That's why I'm asking you, not telling you.
 GINA: Remember October, in your kitchen? I said, "Close the bar in May and move in with me." I wanted you to quit.
@@ -82,12 +82,12 @@ TOMMY: Deal. Fifty-one percent, and you're already giving orders. Your mother wo
 
 [Scene: 9:05 a.m. The same table. Marisol and Kowalski sit across from Tommy and Gina. Eddie sits at the end as a witness, in his green sweater. The lease lies open.]
 
-MARISOL: Good morning, everybody. Okay, this is the commercial lease between the Corner House Co-op, as landlord, and the tenant. It's ten years, starting June first, at seven thousand a month, with three percent a year.
+MARISOL: Good morning, everybody. Okay, this is the commercial lease between the Corner House Co-op, as landlord, and the tenant. It's ten years, starting June first, at seven thousand a month, going up three percent a year.
 KOWALSKI: And what about the tenant name on the first page, Tommy? You said on the phone that you had a change.
 TOMMY: Yes. It's not "Thomas Russo" anymore. It's "The Hook LLC," which means Gina and me, as partners.
 MARISOL: Partners? Gina, really? Nobody told me anything about this!
-GINA: Really, fifty-one, forty-nine. He told me an hour ago, and I'm still in shock. But I said yes.
-EDDIE: Fifty-one percent. Gina, that means you're the boss now, of the last real bar in Brooklyn.
+GINA: Really. Fifty-one, forty-nine. He told me an hour ago, and I'm still in shock. But I said yes.
+EDDIE: Fifty-one percent. Gina, that means you're now the boss of the last real bar in Brooklyn.
 GINA: I'm the co-boss, Eddie. And it comes with conditions, which my dad already agreed to.
 KOWALSKI: We'll need the LLC papers. Do you have them with you?
 GINA: I filed them online at eight forty, on my phone, while Dad was crying into the pancakes.
@@ -108,7 +108,7 @@ TOMMY: "Thomas Russo, partner." And Angela Russo, in spirit. I'm writing her nam
 MARISOL: Tommy, you can't put a deceased person on a lease. Legally, it doesn't count.
 TOMMY: I know. That's why it's in pencil, so Brian can erase it later if he wants.
 KOWALSKI: I'm not erasing that, Tommy. Never, not in a hundred years.
-EDDIE: Witness: Edward O'Neill, eighty-four, third floor. I've been coming to this corner since nineteen seventy-four. I saw the hardware store, Rizzo's, and then the empty years, and then this bar. And now I see this. I witness it.
+EDDIE: Witness: Edward O'Neill, eighty-four, third floor. I've been coming to this corner since nineteen seventy-four. I saw Sal's hardware store, then Rizzo's, then the empty years, and then this bar. And now I see this. I witness it.
 MARISOL: It's signed, for ten years. The Hook stays on the corner until twenty thirty-seven.
 EDDIE: Twenty thirty-seven. I'll be ninety-four by then, but I'll come back to witness the renewal.
 TOMMY: You'd better, Eddie, because your stool isn't going anywhere.
@@ -202,12 +202,12 @@ EDDIE: Harder than resting. Easier than leaving. You picked the middle. Good man
 지나: 아직도 삐뚤어져 있잖아요. 들어올 때마다 보여요.
 토미: 아직도 삐뚤어져 있지, 한 번도 안 고쳤으니까. 삐뚤어진 게 좋아.
 루카: 엄마가 간판을 칠했어요? 밖에 있는 큰 거, 문 위에 있는 거요?
-지나: 그랬지, 얘야, 오래전에. 너 태어나기 전, 아빠 만나기 전, 모든 것보다 전에.
+지나: 그랬지, 얘야, 오래전에. 너 태어나기 전, 네 아빠 만나기 전, 아무것도 없던 때.
 토미: 지나, 난 한 발 물러서고 싶어, 나가는 게 아니라. 맥주는 일주일에 나흘 계속 따를 거야. 그래도 화요일이랑 금요일엔 논노가, 논노만 되고 싶어. 루카 데리러 가고, 부두에 데려가고, 메츠를 엉망으로 가르치고.
 루카: 메츠! 논노, 메츠 어제 졌어요, 그리고 논노가 TV한테 소리 질렀잖아요.
 토미: 메츠는 늘 져, 꼬마야. 그게 첫 번째 교훈이야.
 루카: 두 번째 교훈은요? 핫도그에 관한 거예요?
-토미: 두 번째 교훈은 그래도 사랑한다는 거야, 가슴이 찢어지게 해도.
+토미: 두 번째 교훈은 그래도 사랑한다는 거야, 가슴을 아프게 해도.
 지나: 그거 사실 메츠 얘기 아니죠, 아빠?
 토미: 모든 것에 대한 얘기야, 얘야. 바, 건물, 그리고 간판을 삐뚤게 칠한 딸.
 루카: 그리고 손자도요! 손자 빼먹지 마요!
@@ -216,7 +216,7 @@ EDDIE: Harder than resting. Easier than leaving. You picked the middle. Good man
 지나: 장부는 금요일마다 하는데, 공짜로 하는 거예요.
 토미: 이제 공짜 아니야, 동업자는 이익에서 돈을 받으니까. 월 7천짜리 계약이면 이익이 나. 샘이 보여 줬어, 초록색으로.
 지나: 아빠, 왜 저예요? 타샤는요? 여기서 16년이나 일했고, 누구보다 바를 잘 알잖아요.
-토미: 타샤는 2년, 어쩌면 3년 뒤에 간호사가 될 거야, 새해에 나한테 말했어. 주말엔 계속 일하겠지만, 걔 미래는 바 뒤가 아니라 병원에 있어.
+토미: 타샤는 2년, 어쩌면 3년 뒤에 간호사가 될 거야. 새해에 나한테 그렇게 말했어. 주말엔 계속 일하겠지만, 걔 미래는 바 뒤가 아니라 병원에 있어.
 지나: 그럼 제 미래는 바 뒤에 있다고 생각하세요?
 토미: 모르겠어, 그게 질문이야. 그래서 시키는 게 아니라 묻는 거야.
 지나: 10월에 아빠 부엌에서 기억나요? 제가 "5월에 바 닫고 우리 집으로 들어와요"라고 했잖아요. 아빠가 그만두길 원했어요.
@@ -224,7 +224,7 @@ EDDIE: Harder than resting. Easier than leaving. You picked the middle. Good man
 지나: 제가 틀렸어요, 감옥이 아니니까요. 엄마고, 아빠예요. 에디의 스툴이고, 월터의 지도고, 살의 금전 등록기예요. 모두예요.
 토미: 그럼 지키는 걸 도와줘. 나를 위해서 말고, 그 사람들을 위해서, 그리고 루카를 위해서.
 지나: 잠깐만요, 제발요. 1분만요.
-토미: 2분 가져. 10분 가져. 마리솔은 아직 안 왔으니까 시간 있어.
+토미: 2분 줄게. 10분도 좋고. 마리솔은 아직 안 왔으니까 시간 있어.
 루카: 엄마, 슬퍼요? 얼굴이 이상해요.
 지나: 아니야, 얘야, 생각하는 중이야. 어른들은 중요한 걸 생각할 때 그런 얼굴을 해.
 루카: 논노는 메츠가 지면 그런 얼굴 하고, 그다음에 과자 한 봉지를 다 먹어요.
@@ -239,11 +239,11 @@ EDDIE: Harder than resting. Easier than leaving. You picked the middle. Good man
 토미: 돌로레스한테 전화한다고? 그건 전쟁 범죄야, 너도 알잖아.
 지나: 그럼 오지 마요. 약속한 거죠?
 토미: 약속해. 51퍼센트인데 벌써 지시를 하네. 네 엄마가 정말 자랑스러워할 거야.
-마리솔: 다들 좋은 아침이에요. 좋아요, 이건 임대인인 코너 하우스 협동조합과 임차인 사이의 상가 임대 계약서예요. 6월 1일부터 10년, 월 7천, 매년 3퍼센트 인상이에요.
+마리솔: 다들 좋은 아침이에요. 좋아요, 이건 임대인인 코너 하우스 협동조합과 임차인 사이의 상가 임대 계약서예요. 6월 1일부터 10년, 월 7천, 매년 3퍼센트씩 올라요.
 코왈스키: 그리고 첫 장의 임차인 이름은요, 토미? 전화로 바뀐 게 있다고 하셨잖아요.
 토미: 응. 이제 '토머스 루소'가 아니야. '더 훅 LLC'야. 지나랑 나, 동업자로.
 마리솔: 동업자요? 지나, 진짜요? 아무도 저한테 말 안 해 줬잖아요!
-지나: 진짜요, 51 대 49요. 한 시간 전에 말해 주셔서 아직 충격이에요. 그래도 한다고 했어요.
+지나: 진짜요, 51 대 49요. 한 시간 전에 들어서 아직도 얼떨떨해요. 그래도 한다고 했어요.
 에디: 51퍼센트. 지나, 그럼 이제 네가 브루클린의 마지막 진짜 바의 사장이구나.
 지나: 공동 사장이에요, 에디. 그리고 조건이 붙어 있는데, 아빠가 벌써 동의하셨어요.
 코왈스키: LLC 서류가 필요해요. 가지고 계세요?
@@ -265,14 +265,14 @@ EDDIE: Harder than resting. Easier than leaving. You picked the middle. Good man
 마리솔: 토미, 돌아가신 분 이름을 계약서에 쓸 순 없어요. 법적으로 효력이 없어요.
 토미: 알아. 그래서 연필로 쓰는 거야, 원하면 나중에 브라이언이 지울 수 있게.
 코왈스키: 그거 안 지울 거예요, 토미. 절대로, 백 년이 지나도요.
-에디: 증인: 에드워드 오닐, 여든넷, 3층. 1974년부터 이 모퉁이에 다녔어. 리조네 철물점을 봤고, 그다음엔 빈 세월, 그다음엔 이 바를 봤지. 그리고 이제 이걸 봐. 내가 증인이야.
+에디: 증인: 에드워드 오닐, 여든넷, 3층. 1974년부터 이 모퉁이에 다녔어. 살의 철물점을 봤고, 그다음엔 리조네 가게, 그다음엔 빈 세월, 그다음엔 이 바를 봤지. 그리고 이제 이걸 봐. 내가 증인이야.
 마리솔: 10년, 서명 끝났어요. 더 훅은 2037년까지 이 모퉁이에 남아요.
 에디: 2037년. 그때면 난 아흔넷이겠지만, 갱신할 때 증인 서러 다시 올게.
-토미: 꼭 오셔야 해요, 에디, 형 스툴은 아무 데도 안 가니까요.
+토미: 꼭 오셔야 해요, 에디, 에디 스툴은 아무 데도 안 가니까요.
 타샤: 좋아요, 진짜예요? 마리솔이 계단에서 지나가 이제 사장이라고 말해 줬어요.
 지나: 51퍼센트를 가진 대표 동업자야. 타샤, 미안해, 너한테 먼저 말했어야 했는데. 다 두 시간 만에 일어난 일이야.
 타샤: 미안하다고? 지나, 나 기뻐! 이제 스프레드시트 읽을 줄 알고, 커피도 안 끓이는 사장이 생겼잖아.
-토미: 그게 조건 2번이야. 난 내 커피 머신에서 금지당했어.
+토미: 그게 조건 2번이야. 난 내 커피 머신에 손도 못 대게 됐어.
 타샤: 올해 들은 최고의 소식이에요, 제 화학 성적 다음으로요. B 플러스 받았어요.
 지나: B 플러스! 타샤, 대단하다!
 토미: 좋아, 문 열기 전에 하나 더 있어. 지나, 이리 와.
@@ -290,7 +290,7 @@ EDDIE: Harder than resting. Easier than leaving. You picked the middle. Good man
 토미: 좋아. 좋아. "일요일: 라자냐, 엠파나다, 엘레나 여사님의 타말레. 18세 미만 회장님들은 감자튀김 공짜."
 루카: 맨 아래는 뭐예요, 논노? 아래 써요!
 토미: 맨 아래. 좋아, 자. "오늘의 커피: 타샤가 끓임. 드디어."
-타샤: 하! 칠판에 써 있으니까 이제 공식이다!
+타샤: 하! 칠판에 쓰였으니까 이제 공식이야!
 토미: 그리고 그 밑에 한 줄 더 있어, 작게.
 지나: 뭐라고 써요? 여기선 안 보여요.
 토미: "21년 동안 고마웠어요. — T. 내일부터: 지나를 찾아 주세요."
