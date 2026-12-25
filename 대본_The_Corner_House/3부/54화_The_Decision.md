@@ -33,14 +33,14 @@ TOMMY: A wine bar. In Red Hook. On this corner, after twenty years.
 KOWALSKI: Look, I'm just the messenger, Tommy. I'm sorry, I really am.
 GINA: Brian, can I ask you something? Off the record?
 KOWALSKI: You can ask. But I might not answer.
-GINA: Why does Harborline want this done so fast? By March? That's very fast for a company like that.
+GINA: Why does Harborline want this done so fast? By March? That's very fast, even for a company like that.
 KOWALSKI: Off the record? It's the interest rates. Harborline bought this building with a big loan, a very big loan, and the construction is over budget.
 TOMMY: Over budget. That's Prime Build, right? The garbage guys.
 KOWALSKI: The roof alone cost twice the estimate. And the DHCR complaint on 3B made the lawyers very nervous.
 GINA: So Harborline is in trouble? Is that what you're saying?
 KOWALSKI: I didn't say that. I said they're "stretched." Companies like Harborline don't keep buildings when the numbers stop working.
 TOMMY: So what do they do then?
-KOWALSKI: They sell. They always sell. Okay, I've already said too much, so I have to go.
+KOWALSKI: They sell. They always sell. Okay, I've already said too much. I have to go.
 MARCUS: Wait! Brian! Before you go, did you get my email about my lease?
 KOWALSKI: Marcus. Yes, I did, and it's good news, actually. Your counteroffer was accepted. Mostly.
 MARCUS: Mostly? What does "mostly" mean?
@@ -50,7 +50,7 @@ KOWALSKI: The city program helped you a lot. You were selected last week, right?
 MARCUS: Yeah! I got the letter on Friday. They're installing the charging cabinet behind my shop in January.
 TOMMY: Congratulations, Marcus. Really, I mean it. Come here, give me a hug.
 MARCUS: Tommy, I'm sorry, man. I'm standing here celebrating, and you just got that letter.
-TOMMY: Don't be sorry. One of us should get good news today, and it's you. That's good.
+TOMMY: Don't be sorry. One of us should get good news today, and I'm glad it's you.
 KOWALSKI: Okay, now I'm really going. Tommy, take your time with it, but remember, December fifteenth.
 TOMMY: I heard you, Brian. December fifteenth. Ride safe out there, and fix your brakes.
 
@@ -62,7 +62,7 @@ EDDIE: "If" math. Okay, then do it out loud. I'm a good listener, and I've got n
 TOMMY: If I take the thirty thousand, I'll pay my debts, like the credit card and the new floor. Then I'll have maybe ten thousand left.
 EDDIE: And then what?
 TOMMY: Then I'm fifty-eight, with no bar and ten thousand dollars. I'll move in with Gina, I'll pick up Luca every day, and I'll get fat.
-TASHA: You're already a little fat, Tommy. Just saying.
+TASHA: You're already a little fat, Tommy. I'm just saying.
 TOMMY: If I took the ten-year lease, I'd lose money every month. In two years, I'd be bankrupt, and that's worse than now.
 EDDIE: So the lease is impossible. And the money is... what?
 TOMMY: The money is safe. Sad and safe, like a hospital bed.
@@ -71,14 +71,14 @@ TOMMY: There's no third option, Eddie. It says so right here. Two options.
 EDDIE: There's always a third option, and it's called "no." You say no, and then you fight.
 TOMMY: Fight with what? I have no money and no lease, and the bank already said no.
 EDDIE: You have a building full of people who said no. I said no to forty thousand dollars. Dolores said no, and Marisol said no.
-TASHA: I said no to a raise at a wine bar, actually. Did I ever tell you that?
+TASHA: I said no to a job at a wine bar, actually. Did I ever tell you that?
 TOMMY: What wine bar? When was this?
 TASHA: It's in Cobble Hill. Last month they offered me two dollars more an hour, and I said no.
 TOMMY: Why would you say no? Two dollars an hour is a lot of money, Tasha.
 TASHA: Because nobody there knows my name. Here, everybody knows my name, and my mother's name, and my abuela's empanadas.
-EDDIE: You see, Tommy? She stayed, and she stayed for this.
+EDDIE: You see, Tommy? She stayed. She stayed for this.
 TOMMY: Tasha, if I had known, I would have given you the raise myself.
-TASHA: You couldn't have, Tommy. You don't have two dollars, because I've seen the books.
+TASHA: You couldn't have, Tommy. You don't have two dollars. I've seen the books.
 EDDIE: Tommy, let me ask you one question. Just one, and then I'll be quiet.
 TOMMY: Okay. Go ahead.
 EDDIE: If Angela were sitting here, on this stool, what would she say?
@@ -114,12 +114,12 @@ GINA: I did say that, didn't I? Okay. Then I'm with you, all the way. Count me i
 MRS. ESPOSITO: Count me in too. I'm seventy-six, and I've never been in a real fight, except with the sanitation department.
 EDDIE: Count me in. I have Jimmy's hook now, so I'm dangerous.
 TOMMY: But I need help, because I don't know how to fight a company. I know how to pour beer and make bad coffee, and that's about it.
-MARISOL: Okay, so here's the thing. You don't fight them alone, because we fight together. That's rule number four.
+MARISOL: Okay, so here's the thing. You don't fight them alone. We fight together. And remember rule number four.
 MRS. ESPOSITO: Never sign alone. It's on everybody's fridge, Tommy.
 TOMMY: So what do we actually do tomorrow? Specifically, I mean.
 GINA: Step one: I write a letter that rejects both options. We do it politely and in writing, and we send it before December fifteenth.
-MARISOL: Step two: I call Danielle Brooks. Commercial tenants have fewer rights than residential ones, but maybe there's something she can find.
-GINA: Step three: I call the Brooklyn Neighborhood Fund, using Linda Chen's contact. I'll do it on Friday, which is my first free Friday.
+MARISOL: Step two: I call Danielle Brooks. Commercial tenants have fewer rights than residential ones, but maybe she can find something.
+GINA: Step three: I call the Brooklyn Neighborhood Fund, using Karen Chen's contact. I'll do it on Friday, which is my first free Friday.
 MRS. ESPOSITO: Step four: I make a list of every problem with this building since August, with dates. I already have forty-one.
 EDDIE: And what's step five? There's always a step five.
 TOMMY: I don't know step five yet. But Brian said something strange this morning, off the record.
@@ -135,7 +135,7 @@ MARISOL: The people who live in it. That means us.
 TOMMY: Marisol, what are you thinking? I can see the wheels turning.
 MARISOL: I'm thinking... what if Harborline sells? And what if the next buyer isn't another company?
 MRS. ESPOSITO: But who else would buy a building? Who has that kind of money around here?
-MARISOL: Nobody has that kind of money alone. But together, with some help? I don't know yet, so give me a week.
+MARISOL: Nobody has that kind of money alone. But together, with some help? I don't know yet. Give me a week.
 EDDIE: A week. I'm eighty-three years old, Marisol, so please make it fast.
 MARISOL: One week, Eddie, I promise. Can we all meet again after Thanksgiving?
 TOMMY: Thanksgiving is here, with everybody, and I'll cook. Not the coffee, though. Just the turkey.
@@ -194,7 +194,7 @@ TOMMY: Well, I'm hooked. And hooks don't let go. Go home, everybody. We start to
 코왈스키: 저기, 전 전달만 하는 사람이에요, 토미. 죄송해요, 진심으로요.
 지나: 브라이언, 하나 물어봐도 돼요? 비공식적으로요?
 코왈스키: 물어보셔도 돼요. 근데 대답 안 할 수도 있어요.
-지나: 하버라인은 왜 이렇게 서두르는 거예요? 3월까지라니요? 그런 회사치고 너무 빨라요.
+지나: 하버라인은 왜 이렇게 서두르는 거예요? 3월까지라니요? 그런 회사치고도 너무 빨라요.
 코왈스키: 비공식적으로요? 금리 때문이에요. 하버라인은 이 건물을 큰 대출로 샀어요, 아주 큰 대출로요. 그리고 공사가 예산을 넘었어요.
 토미: 예산 초과라. 프라임 빌드 말이지? 그 쓰레기 같은 놈들.
 코왈스키: 지붕만 해도 견적의 두 배가 들었어요. 그리고 3B의 DHCR 민원 때문에 변호사들이 아주 긴장했어요.
@@ -211,7 +211,7 @@ TOMMY: Well, I'm hooked. And hooks don't let go. Go home, everybody. We start to
 마커스: 네! 금요일에 편지 받았어요. 1월에 가게 뒤에 충전 캐비닛을 설치해 준대요.
 토미: 축하해, 마커스. 진짜로, 진심이야. 이리 와, 한번 안아 보자.
 마커스: 토미, 미안해요. 전 여기서 축하하고 있는데, 토미는 방금 그 편지를 받았잖아요.
-토미: 미안해하지 마. 오늘 우리 중 누군가는 좋은 소식을 들어야지. 그게 너야. 잘됐어.
+토미: 미안해하지 마. 오늘 우리 중 누군가는 좋은 소식을 들어야지. 그게 너라서 다행이야.
 코왈스키: 자, 이제 진짜 가요. 토미, 천천히 생각하세요. 근데 기억하세요, 12월 15일이에요.
 토미: 들었어, 브라이언. 12월 15일. 조심해서 타고, 브레이크 좀 고쳐.
 에디: 그 편지 벌써 아홉 번째 읽는 거야, 토미. 내가 셌어. 아직도 똑같은 말이 적혀 있다고.
@@ -220,7 +220,7 @@ TOMMY: Well, I'm hooked. And hooks don't let go. Go home, everybody. We start to
 토미: 3만을 받으면, 빚을 갚을 거예요. 신용카드랑 새 바닥 같은 거요. 그럼 한 1만 정도 남겠죠.
 에디: 그다음엔?
 토미: 그다음엔 바도 없이 1만 달러 들고 있는 쉰여덟 살이죠. 지나네 집에 들어가 살고, 루카를 매일 데리러 가고, 살이 찌겠죠.
-타샤: 이미 좀 쪘어요, 토미. 그냥 하는 말이에요.
+타샤: 이미 좀 쪘어요, 토미. 그냥 그렇다고요.
 토미: 10년 계약을 받으면, 매달 돈을 잃을 거예요. 2년 안에 파산할 거고, 지금보다 더 나빠지죠.
 에디: 그러니까 계약은 불가능하고. 돈은… 뭐야?
 토미: 돈은 안전하죠. 슬프고 안전해요. 병원 침대처럼.
@@ -229,7 +229,7 @@ TOMMY: Well, I'm hooked. And hooks don't let go. Go home, everybody. We start to
 에디: 세 번째 선택지는 늘 있어. 바로 '싫다'야. 싫다고 하고, 그다음에 싸우는 거지.
 토미: 뭘로 싸워요? 돈도 없고 계약도 없고, 은행은 이미 거절했어요.
 에디: 싫다고 한 사람들로 가득한 건물이 있잖아. 난 4만 달러를 거절했어. 돌로레스도 거절했고, 마리솔도 거절했어.
-타샤: 사실 저도 와인 바에서 시급 인상을 거절했어요. 제가 그 얘기 했었나요?
+타샤: 사실 저도 와인 바 일자리를 거절했어요. 제가 그 얘기 했었나요?
 토미: 무슨 와인 바? 그게 언제야?
 타샤: 코블힐에 있는 데요. 지난달에 시급 2달러 더 준다고 했는데, 거절했어요.
 토미: 왜 거절해? 시급 2달러면 큰돈이야, 타샤.
@@ -246,8 +246,8 @@ TOMMY: Well, I'm hooked. And hooks don't let go. Go home, everybody. We start to
 타샤: 하! 딱 그분이 할 말이네요!
 토미: 그리고 이러겠죠. "내 바를 원하면, 우릴 들고 나가야 할 거야. 우리 둘 다."
 에디: 부둣가 쥐들처럼 말이야, 토미. 우린 안 떠나. 실려 나가지.
-토미: 좋아요. 오늘 밤, 문 닫고 나서 다들이랑 얘기해야겠어요.
-타샤: 다들이요? 건물 사람 전부요?
+토미: 좋아요. 오늘 밤 문 닫고 나서 다 같이 얘기 좀 해야겠어요.
+타샤: 다 같이요? 건물 사람 전부요?
 토미: 싫다고 한 사람 전부. 11시에 여기 바로 오라고 해. 내가 커피 끓일게.
 타샤: 음, 토미가 커피 끓이면 아무도 안 올걸요.
 토미: 알았어. 그 스웨덴 가게에서 사 올게. 한 잔에 8달러지만.
@@ -269,12 +269,12 @@ TOMMY: Well, I'm hooked. And hooks don't let go. Go home, everybody. We start to
 에스포지토 부인: 나도 끼워 줘요. 일흔여섯인데, 진짜 싸움은 한 번도 안 해 봤어요. 청소국이랑 싸운 거 빼고요.
 에디: 나도 끼워 줘. 이제 지미 갈고리가 있으니까, 난 위험한 사람이야.
 토미: 근데 도움이 필요해요. 회사랑 싸우는 법을 모르거든요. 맥주 따르고 맛없는 커피 끓이는 거, 그게 다예요.
-마리솔: 좋아요, 그러니까 이거예요. 혼자 싸우는 게 아니에요. 우린 같이 싸우니까요. 그게 4번 규칙이에요.
+마리솔: 좋아요, 그러니까 이거예요. 혼자 싸우는 게 아니에요. 우린 같이 싸워요. 그리고 4번 규칙 기억하죠?
 에스포지토 부인: 절대 혼자 서명하지 말 것. 다들 냉장고에 붙어 있잖아요, 토미.
 토미: 그럼 내일 실제로 뭘 해요? 구체적으로요.
 지나: 1단계: 제가 두 선택지를 다 거절하는 편지를 써요. 정중하게, 서면으로, 12월 15일 전에 보내요.
-마리솔: 2단계: 제가 대니엘 브룩스에게 전화해요. 상가 임차인은 주거 세입자보다 권리가 적지만, 브룩스 변호사가 뭔가 찾을 수 있을지도 몰라요.
-지나: 3단계: 제가 린다 첸이 알려 준 연락처로 브루클린 네이버후드 펀드에 전화해요. 금요일에 할게요. 제 첫 자유로운 금요일이에요.
+마리솔: 2단계: 제가 대니엘 브룩스에게 전화해요. 상가 임차인은 주거 세입자보다 권리가 적지만, 브룩스 변호사가 뭔가 찾아낼지도 몰라요.
+지나: 3단계: 제가 캐런 첸이 알려 준 연락처로 브루클린 네이버후드 펀드에 전화해요. 금요일에 할게요. 처음으로 쉬는 금요일이거든요.
 에스포지토 부인: 4단계: 8월 이후 이 건물의 모든 문제를 날짜별로 목록을 만들어요. 벌써 41개예요.
 에디: 그럼 5단계는 뭐야? 5단계는 늘 있잖아.
 토미: 5단계는 아직 몰라요. 근데 오늘 아침에 브라이언이 이상한 말을 했어요. 비공식적으로요.
@@ -290,7 +290,7 @@ TOMMY: Well, I'm hooked. And hooks don't let go. Go home, everybody. We start to
 토미: 마리솔, 무슨 생각 해요? 머리 굴러가는 게 보여요.
 마리솔: 생각 중이에요… 하버라인이 팔면요? 그리고 다음 매입자가 또 다른 회사가 아니라면요?
 에스포지토 부인: 근데 누가 건물을 사요? 이 동네에서 누가 그런 돈이 있어요?
-마리솔: 혼자서 그런 돈 있는 사람은 아무도 없죠. 근데 같이, 도움을 좀 받으면요? 아직 모르겠어요. 그러니까 일주일만 주세요.
+마리솔: 혼자서 그런 돈 있는 사람은 아무도 없죠. 근데 같이, 도움을 좀 받으면요? 아직 모르겠어요. 일주일만 주세요.
 에디: 일주일이라. 난 여든셋이야, 마리솔. 그러니 제발 빨리 해.
 마리솔: 딱 일주일이요, 에디. 약속해요. 추수감사절 지나고 다 같이 다시 모일 수 있어요?
 토미: 추수감사절은 여기서, 다 같이 해요. 내가 요리할게요. 커피 말고요. 칠면조만요.
