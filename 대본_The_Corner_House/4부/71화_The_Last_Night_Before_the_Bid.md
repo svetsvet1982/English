@@ -37,13 +37,13 @@ MARISOL: We know the other buyer offered three point six. That's the number we'r
 SAM: We can't reach three point six. If we tried, our monthly fees would go up two hundred dollars a household, and Eddie can't pay that. Dolores can't pay that, and honestly, nobody should have to.
 NADIA: So we don't try to beat their price. We beat their offer.
 TOMMY: What's the difference? Isn't the offer just the price?
-NADIA: Not at all, because their offer has conditions. They want their own inspection and their own financing, and they want to close in July. Ours closes in May, with financing that's already approved, except for the city.
+NADIA: Not at all. Their offer has conditions. They want their own inspection and their own financing, and they want to close in July. Ours closes in May, with financing that's already approved, except for the city.
 GINA: And the city decides on Monday, March first, which is before Harborline decides on March fifth.
 SAM: So here's my recommendation: three point three five. That's one point four for the land and one point nine five for the building. Minus forty-five for the boiler, it comes to three point three oh five, net.
 TOMMY: Three point three oh five, versus three point six. That's three hundred thousand less, isn't it?
 SAM: It's two hundred ninety-five thousand less. But our money is already in the bank, while theirs is still sitting in a meeting room somewhere.
 MARISOL: And what about the fees, if we go to three point three five?
-SAM: Compared to what I showed you in December, fees go up forty dollars a month per household. Except for Eddie, because I found a way, so his stays at nine fifty.
+SAM: Compared to what I showed you in December, fees go up forty dollars a month per household. Except for Eddie. I found a way, so his stays at nine fifty.
 TOMMY: How did you manage that?
 SAM: The foundation grant has a line for "senior tenant protection." I asked if we could use it for Eddie, and they said yes.
 MARISOL: Sam, you're a hero. You're a quiet, spreadsheet kind of hero.
@@ -56,11 +56,11 @@ MRS. ESPOSITO: I'm ready, and the minutes are open. The date is February twenty-
 MARISOL: First question. Do we have a quorum?
 MRS. ESPOSITO: We have five households, and all five are present. There's 2A, Mr. Russo, and 2B, myself. Then 3A, Mr. O'Neill, and 4A, Ms. Reyes. And 4B, Mr. Novak, who's voting for his household. So we have a quorum, and in fact, we have everybody.
 EDDIE: Everybody. That's never happened before, not even at the block party.
-MARISOL: Okay. The motion is to submit a best and final offer of three point three five million dollars, with a forty-five-thousand-dollar credit for the boiler, due tomorrow at noon. Do I hear a motion?
+MARISOL: Okay. The motion is to submit a best and final offer of three point three five million dollars, with a forty-five-thousand-dollar credit for the boiler, due tomorrow at noon. Will someone move it?
 EDDIE: I so move. That's my first motion ever, at eighty-three years old.
 TOMMY: I second it. And I'll be honest, my hands are sweating.
 MARISOL: Is there any discussion? Anybody at all? Now is the time, so if you have a doubt, please say it.
-SAM: I'll say one thing, as the treasurer. This is the edge, because three point three five is all the money we have. If something breaks in the first year, things will be tight. Really tight.
+SAM: I'll say one thing, as the treasurer. We're right at the edge. Three point three five is all the money we have. If something breaks in the first year, things will be tight. Really tight.
 MRS. ESPOSITO: Something always breaks in the first year, Sam. It happens in every building, and in every marriage.
 SAM: Exactly, so I want everybody to know where I stand. I'm voting yes. But I'm voting yes with my eyes open, and with one red cell on my spreadsheet.
 EDDIE: Then we'll all keep our eyes open, together. That's the deal.
@@ -77,9 +77,9 @@ TOMMY: Aye.
 MRS. ESPOSITO: Aye.
 EDDIE: Aye. That's for Peggy, and for Jimmy.
 SAM: Aye, for 4B. Priya says aye too, by text, with three hearts.
-MARISOL: And 4A votes aye. Are there any opposed? Any abstentions?
+MARISOL: And 4A votes aye. Anyone opposed? Any abstentions?
 MRS. ESPOSITO: None. Let the record show: the motion carries, with five votes in favor, none opposed, and none abstaining. It's unanimous, at nine oh nine p.m.
-EDDIE: Unanimous, in Red Hook. Somebody call the newspaper again, because that's a real story.
+EDDIE: Unanimous, in Red Hook. Somebody call the newspaper again. That's a real story.
 TOMMY: Five for five! It's like the Mets in nineteen eighty-six, in game six.
 SAM: Tommy, I'm pretty sure the Mets lost game six that year.
 TOMMY: They won game six! Game six was the Buckner game, and we won! Sam, you're from Ohio, so don't talk to me about game six.
@@ -87,7 +87,7 @@ TOMMY: They won game six! Game six was the Buckner game, and we won! Sam, you're
 [Scene: 11:15 p.m. Apartment 4A. The kitchen table is covered with paper. Gina types on a laptop. Priya sorts envelopes. Diego, in pajamas, finishes a drawing with colored pencils. Eddie sits by the window with tea.]
 
 GINA: Okay, the price is in, the financing letters are in, and the city application number is in. Now comes the part that isn't numbers.
-PRIYA: That's the letters, one from each household, and I have all five. Dolores typed hers on the typewriter, and of course it has a postscript.
+PRIYA: The letters, one from each household, and I have all five. Dolores typed hers on the typewriter, and of course it has a postscript.
 EDDIE: Of course it does. So what does the postscript say?
 PRIYA: It says, "P.S. I have a list. Please ask me for it." And she put her phone number under it.
 GINA: Perfect. And then there's Sal's letter. Teresa sent a clean copy with his signature, from twenty twenty-three.
@@ -202,7 +202,7 @@ GINA: Well, it is now, because I just made it up. Goodnight, Dad.
 샘: 360은 못 가요. 시도하면 가구당 월 관리비가 200달러 오르는데, 에디는 그걸 못 내요. 돌로레스도 못 내고, 솔직히 아무도 그걸 내서는 안 돼요.
 나디아: 그러니까 그쪽 가격을 이기려는 게 아니에요. 그쪽 제안을 이기는 거예요.
 토미: 그게 뭐가 달라? 제안이 곧 가격 아니야?
-나디아: 전혀요, 그쪽 제안엔 조건이 있거든요. 자체 점검, 자체 자금 조달을 원하고, 7월에 마감하고 싶어 해요. 우리는 5월에 마감하고, 시만 빼면 자금도 이미 승인됐어요.
+나디아: 전혀요, 그쪽 제안엔 조건이 있거든요. 자체 실사, 자체 자금 조달을 원하고, 7월에 마감하고 싶어 해요. 우리는 5월에 마감하고, 시만 빼면 자금도 이미 승인됐어요.
 지나: 그리고 시는 월요일, 3월 1일에 결정해요. 하버라인이 3월 5일에 결정하기 전이죠.
 샘: 그래서 제 권고는 335만이에요. 땅 140만, 건물 195만이요. 보일러 4만 5천을 빼면 실질 330만 5천이 돼요.
 토미: 330만 5천 대 360만. 30만 적은 거 아니야?
@@ -211,18 +211,18 @@ GINA: Well, it is now, because I just made it up. Goodnight, Dad.
 샘: 12월에 보여 드린 것보다 가구당 월 40달러 올라요. 에디만 빼고요, 방법을 찾았거든요. 에디는 950 그대로예요.
 토미: 그걸 어떻게 해냈어?
 샘: 재단 보조금에 '노인 세입자 보호' 항목이 있어요. 에디한테 써도 되냐고 물어봤더니 된대요.
-마리솔: 샘, 당신은 영웅이에요. 조용한, 스프레드시트형 영웅.
+마리솔: 샘, 진짜 영웅이에요. 조용한, 스프레드시트형 영웅.
 샘: 제발 이상하게 만들지 마요. 그냥 표결해요.
 마리솔: 좋아요. 이것은 코너 하우스 세입자 협회의 공식 회원 총회입니다. 돌로레스, 준비되셨어요?
 에스포지토 부인: 준비됐어요, 회의록 시작합니다. 날짜는 2월 25일, 시각은 오후 9시 2분이에요.
 마리솔: 첫 질문. 정족수가 찼습니까?
 에스포지토 부인: 다섯 가구 중 다섯 가구 모두 출석했어요. 2A 루소 씨, 2B 본인. 3A 오닐 씨, 4A 레예스 씨. 그리고 가구를 대표해 투표하는 4B 노박 씨. 그러니까 정족수가 찼고, 사실 전원 출석이에요.
 에디: 전원. 그런 적은 한 번도 없었어, 블록 파티 때도.
-마리솔: 좋아요. 안건은 보일러 공제 4만 5천 달러와 함께 335만 달러의 최종 최선 제안을 내일 정오까지 제출하는 것입니다. 동의하실 분?
+마리솔: 좋아요. 안건은 보일러 공제 4만 5천 달러와 함께 335만 달러의 최종 최선 제안을 내일 정오까지 제출하는 것입니다. 동의하실 분 계세요?
 에디: 그렇게 동의합니다. 내 평생 첫 동의야, 여든셋에.
 토미: 재청합니다. 그리고 솔직히 말하면, 손에 땀이 나요.
 마리솔: 토론하실 분 계세요? 누구든 괜찮아요. 지금이 그때니까, 의심이 있으면 말해 주세요.
-샘: 회계로서 하나만 말할게요. 이건 한계선이에요, 335만은 우리가 가진 돈 전부거든요. 첫해에 뭐가 고장 나면 빠듯할 거예요. 정말 빠듯해요.
+샘: 회계로서 하나만 말할게요. 우린 한계선에 서 있어요. 335만은 우리가 가진 돈 전부예요. 첫해에 뭐가 고장 나면 빠듯할 거예요. 정말 빠듯해요.
 에스포지토 부인: 첫해엔 늘 뭔가 고장 나요, 샘. 어느 건물이든, 어느 결혼이든요.
 샘: 바로 그거예요. 그러니까 제 입장을 다들 알았으면 해요. 전 찬성해요. 그래도 눈을 뜨고, 스프레드시트에 빨간 칸 하나를 남긴 채로 찬성하는 거예요.
 에디: 그럼 다 같이 눈 뜨고 있자, 함께. 그게 약속이야.
@@ -241,12 +241,12 @@ GINA: Well, it is now, because I just made it up. Goodnight, Dad.
 샘: 4B를 대표해서 찬성. 프리야도 찬성이래요, 문자로, 하트 세 개랑요.
 마리솔: 그리고 4A도 찬성. 반대하시는 분? 기권하시는 분?
 에스포지토 부인: 없습니다. 회의록에 기록합니다. 안건은 찬성 5, 반대 0, 기권 0으로 가결되었습니다. 오후 9시 9분, 만장일치입니다.
-에디: 레드훅에서 만장일치라니. 누가 신문사에 또 전화 좀 해, 이건 진짜 기삿거리야.
+에디: 레드훅에서 만장일치라니. 누가 신문사에 또 전화 좀 해. 이건 진짜 기삿거리야.
 토미: 5대 0! 1986년 메츠 같네, 6차전.
 샘: 토미, 그해 6차전은 메츠가 진 걸로 아는데요.
 토미: 6차전은 이겼어! 6차전은 버크너 경기고, 우리가 이겼다고! 샘, 넌 오하이오 출신이니까 나한테 6차전 얘기하지 마.
 지나: 좋아요, 가격 들어갔고, 자금 확약서 들어갔고, 시 신청 번호도 들어갔어요. 이제 숫자가 아닌 부분이요.
-프리야: 그게 편지들이죠, 가구마다 한 통씩. 다섯 통 다 있어요. 돌로레스는 타자기로 쳤는데, 당연히 추신이 있어요.
+프리야: 편지들이요, 가구마다 한 통씩. 다섯 통 다 있어요. 돌로레스는 타자기로 쳤는데, 당연히 추신이 있어요.
 에디: 당연하지. 그래서 추신에 뭐라고 써 있어?
 프리야: "추신. 저에게 목록이 있습니다. 요청해 주세요." 그리고 그 밑에 전화번호를 적었어요.
 지나: 완벽해요. 그리고 살 할아버지 편지가 있어요. 테레사가 2023년에 쓴 서명 있는 깨끗한 사본을 보냈어요.
@@ -283,7 +283,7 @@ GINA: Well, it is now, because I just made it up. Goodnight, Dad.
 지나: 엄마가 대답해요?
 토미: "토미, 손대지 마"라고 하네, 늘 그렇듯이.
 지나: 정확히 뭘 손대지 말라는데요?
-토미: 아무것도. 봉투도, 숫자도, 계획도. "당신 몫은 했으니까 이제 놓아"라고 하네.
+토미: 아무것도. 봉투도, 숫자도, 계획도. "토미, 할 만큼 했으니까 이제 놓아"라고 하네.
 지나: 9시에 하버라인 사무실에 가져갈 거고, 마리솔이랑 나디아도 같이 가요. 접수 담당자한테 직접 건넬 거예요.
 토미: 직접. 좋아, 그거 좋다. 좋은 소식은 문자로 오지만, 중요한 소식은 직접 오는 거야.
 지나: 아빠, 하나 물어봐도 돼요? 우리가 지면, 어떻게 하실 거예요?
