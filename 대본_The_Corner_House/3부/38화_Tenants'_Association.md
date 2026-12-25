@@ -23,15 +23,15 @@ SAM: No, it's... an offer. They're calling it a "voluntary relocation package."
 PRIYA: For us? But we're market rate, and our lease ends in December anyway.
 SAM: Read it. "We are pleased to offer you ten thousand dollars if you move out by October thirty-first."
 PRIYA: Ten thousand dollars? Just to leave two months early?
-SAM: Ten thousand. That's half of the wedding, actually more than half.
+SAM: Ten thousand. That's half the wedding. Actually, it's more than half.
 PRIYA: Sam, we said we wanted to stay here. We told everyone on the roof that night.
 SAM: I know, I know. But think about it. In December, they can raise our rent a lot, or maybe they won't even renew us.
 PRIYA: Marisol said that Good Cause Eviction might protect us.
 SAM: Might. And "might" doesn't pay for a wedding.
 PRIYA: And where would we even go? In October, with a whole wedding to plan?
-SAM: My cousin says Jersey City has apartments that are bigger than this one, and they come with a dishwasher.
+SAM: My cousin says you can get an apartment in Jersey City that's bigger than this one, and it comes with a dishwasher.
 PRIYA: A dishwasher. You want to leave all our friends for a dishwasher.
-SAM: That's not fair. I want to leave a fight that we might lose, and take a sure thing instead.
+SAM: That's not fair. I want to walk away from a fight we might lose and take a sure thing instead.
 PRIYA: There's a meeting tonight at Dolores's place. Let's go and just listen first.
 SAM: And then what?
 PRIYA: And then we decide together. Not tonight, and not alone.
@@ -47,9 +47,9 @@ PRIYA: We got ten thousand, but only if we're out by October thirty-first.
 MARISOL: Twelve thousand for me and Diego, and our deadline is November.
 SAM: So everybody got one, and on the same day.
 MARISOL: That's how it works. Everyone gets an offer at the same time, everyone gets a deadline, and everyone feels the pressure.
-EDDIE: Forty thousand. I never had forty thousand dollars in my life, not all at one time.
+EDDIE: Forty thousand. I never had forty thousand dollars in my life, not all at once.
 MRS. ESPOSITO: Eddie! You're not actually thinking about it, are you?
-EDDIE: I'm not thinking about it. I'm just saying the number out loud, because it's a big number.
+EDDIE: I'm not thinking about it. I'm just saying the number out loud. It's a big number.
 MARISOL: It is a big number, but let's do the math. Eddie, your rent is about nine eighty now, after the new lease, right?
 EDDIE: It's nine eighty-two, since July.
 MARISOL: A one-bedroom in Red Hook at market rate costs about thirty-two hundred. That's twenty-two hundred more every month.
@@ -57,14 +57,14 @@ SAM: So forty thousand dollars would last...
 MARISOL: About eighteen months. After that, Eddie pays market rent for the rest of his life, or he leaves the city.
 EDDIE: Eighteen months, and then what? Florida, with Michael? No thanks, there are too many old people down there.
 MRS. ESPOSITO: See? It's not really money. It's a trap with money inside.
-SAM: Okay, but for us, it's different, because we're market rate and our lease ends anyway.
+SAM: Okay, but it's different for us. We're market rate, and our lease ends anyway.
 MARISOL: I hear you, Sam. It is different for you. But not completely.
-SAM: How is it not completely different?
-MARISOL: Because Good Cause Eviction may apply. Harborline owns more than ten apartments in the city, so the small-landlord exemption doesn't apply to them.
+SAM: What do you mean, not completely?
+MARISOL: Because Good Cause Eviction may apply. Harborline owns more than ten apartments in the city, so the small-landlord exemption doesn't cover them.
 PRIYA: What does that mean for us? Can you say it in simple words?
 MARISOL: It means that at renewal, they can't raise your rent by a crazy amount without a good reason. There's a limit, and they need a reason not to renew you.
 SAM: So what's the limit?
-MARISOL: It's tied to inflation, so it's inflation plus five percent, with a cap of ten percent. I'll check the exact number for this year.
+MARISOL: It's tied to inflation. It's inflation plus five percent, with a cap of ten percent. I'll check the exact number for this year.
 PRIYA: So ten percent is the maximum. Not thirty, and not fifty.
 MARISOL: Right. And if they try to raise it more than that, you can fight it in housing court.
 SAM: Fight it in court, while we're planning a wedding.
@@ -79,8 +79,8 @@ MRS. ESPOSITO: It is if you live in a building!
 PRIYA: Dolores, please. He's just being careful, that's all.
 MRS. ESPOSITO: Careful is good. But selling your neighbors is not careful.
 SAM: Whoa. Selling my neighbors? That's not—
-MARISOL: Okay. Stop. Everyone, stop. We're not going to fight each other, because that's exactly what they want.
-EDDIE: She's right. On the docks, the bosses always tried this trick. They paid one guy more, and then the union broke.
+MARISOL: Okay. Stop. Everyone, stop. We're not going to fight each other. That's exactly what they want.
+EDDIE: She's right. On the docks, the bosses pulled this trick all the time. They'd pay one guy more, and then the union would fall apart.
 SAM: I'm not breaking anything. I'm just trying to protect my family, my future family.
 MARISOL: I know, Sam, and that's fair. Nobody here is going to judge you for it. Right, Dolores?
 MRS. ESPOSITO: ...Right. I'm sorry, Sam. I'm scared. When I'm scared, I get loud.
@@ -89,7 +89,7 @@ PRIYA: We're all scared, and that's exactly why we're here tonight.
 MARISOL: Then let me propose something. It's not a decision for each person, but a rule for all of us.
 EDDIE: Like a union rule.
 MARISOL: Like a union rule. Rule one: nobody signs anything for thirty days, not alone and not under pressure.
-PRIYA: Thirty days works for us, because our deadline is October thirty-first. That's more than thirty days away.
+PRIYA: Thirty days works for us. Our deadline is October thirty-first, and that's more than thirty days away.
 MARISOL: Good. Rule two: before anyone signs, they talk to a tenant lawyer, not Harborline's lawyer.
 SAM: But where do we find a tenant lawyer? We can't afford to pay a lawyer right now.
 MARISOL: There's free legal help in this city, and my office knows a great tenant lawyer named Ms. Brooks. I already called her.
@@ -117,7 +117,7 @@ SAM: ...In favor. But I want it written down that we can still leave if we want 
 MARISOL: Of course. Write it down, Dolores: "Every member keeps the right to make their own choice."
 MRS. ESPOSITO: Written. And I'm adding, "With the association's help."
 SAM: Okay. Then yes, it's unanimous.
-EDDIE: And what about Tommy? He's not here, because the bar is busy tonight.
+EDDIE: And what about Tommy? He's not here. The bar's busy tonight.
 MARISOL: Tommy texted me. He said, "Count me in, whatever you decide. And tell Eddie not to take the forty."
 EDDIE: Ha! Tell Tommy I'm not taking the forty. I'm taking the stairs, every day, until I die.
 PRIYA: Eddie!
@@ -136,7 +136,7 @@ EDDIE: I'm going to say it to everybody, to the mailman and even to the cat.
 MRS. ESPOSITO: The cat already has a lawyer, and it's me.
 PRIYA: Sam, are you okay?
 SAM: I'm okay. I think we're doing the right thing, even if I'm still thinking about the dishwasher.
-PRIYA: Our next apartment will have a dishwasher, and it'll be this one, after we win.
+PRIYA: Our next apartment will have a dishwasher. And it'll be this one, after we win.
 SAM: After we win. Okay, I can live with that.
 MARISOL: Meeting adjourned. Thank you, everyone. We did good tonight, and I mean that.
 EDDIE: We did good. And nobody threw a plate, so that's a win.
@@ -177,17 +177,17 @@ EDDIE: We did good. And nobody threw a plate, so that's a win.
 샘: 읽어 봐. "10월 31일까지 이사하시면 1만 달러를 드리게 되어 기쁩니다."
 프리야: 1만 달러? 그냥 두 달 일찍 나가는 데?
 샘: 1만 달러. 결혼식 비용의 절반이야. 사실 절반 넘지.
-프리야: 샘, 우리 여기 계속 살고 싶다고 했잖아. 그날 밤 옥상에서 다들한테 말했잖아.
+프리야: 샘, 우리 여기 계속 살고 싶다고 했잖아. 그날 밤 옥상에서 모두한테 말했잖아.
 샘: 알아, 알아. 근데 생각해 봐. 12월에 월세를 많이 올릴 수도 있고, 아예 갱신을 안 해 줄 수도 있어.
 프리야: 마리솔이 정당 사유 퇴거 보호법이 우릴 보호해 줄 수도 있대.
-샘: 줄 수도 있대. 그리고 "수도 있다"로는 결혼식 비용 못 내.
+샘: "수도 있다"잖아. "수도 있다"로는 결혼식 비용 못 내.
 프리야: 그리고 대체 어디로 가는데? 10월에, 결혼 준비할 게 산더미인데?
-샘: 사촌이 저지시티에 여기보다 큰 집들이 있대. 식기세척기도 딸려 있고.
-프리야: 식기세척기. 식기세척기 때문에 우리 친구들을 다 떠나겠다고.
-샘: 그건 불공평해. 질지도 모르는 싸움을 떠나서 대신 확실한 걸 택하겠다는 거야.
+샘: 사촌 말로는 저지시티에 가면 여기보다 큰 집을 구할 수 있대. 식기세척기도 딸려 있고.
+프리야: 식기세척기. 식기세척기 때문에 우리 친구들을 다 떠나겠다고?
+샘: 그렇게 말하면 불공평하지. 질지도 모르는 싸움에서 빠지고, 대신 확실한 걸 택하겠다는 거야.
 프리야: 오늘 밤에 돌로레스네서 회의가 있어. 가서 일단 들어 보기만 하자.
 샘: 그다음엔?
-프리야: 그다음에 같이 결정하자. 오늘 밤 말고, 혼자서 말고.
+프리야: 그다음에 같이 결정하자. 오늘 밤에 말고, 혼자서도 말고.
 샘: 알았어, 같이. 근데 편지는 가져갈 거야.
 프리야: 가져가. 분명 다들 하나씩 갖고 있을 거야.
 에스포지토 부인: 정숙해 주세요. 밴 브런트 모퉁이 세입자 협회 세 번째 회의를 시작합니다. 자, 편지 받으신 분?
@@ -197,9 +197,9 @@ EDDIE: We did good. And nobody threw a plate, so that's a win.
 마리솔: 저랑 디에고는 1만 2천이고, 마감은 11월이에요.
 샘: 그러니까 다들 받았네요. 그것도 같은 날에.
 마리솔: 원래 그렇게 해요. 다들 동시에 제안을 받고, 다들 마감이 있고, 다들 압박을 느끼죠.
-에디: 4만 달러. 평생 4만 달러를 가져 본 적이 없어. 한 번에 다는.
+에디: 4만 달러. 평생 4만 달러를 한꺼번에 가져 본 적이 없어.
 에스포지토 부인: 에디! 진짜 고민하는 거 아니죠?
-에디: 고민 안 해. 그냥 숫자를 소리 내서 말하는 거야. 큰 숫자니까.
+에디: 고민 안 해. 그냥 숫자를 소리 내서 말해 보는 거야. 큰 숫자잖아.
 마리솔: 큰 숫자 맞아요. 그래도 계산해 봐요. 에디, 새 계약 이후로 월세가 980쯤 되죠?
 에디: 982야. 7월부터.
 마리솔: 레드훅의 침실 하나짜리 시세가 3,200쯤이에요. 매달 2,200을 더 내야 해요.
@@ -207,30 +207,30 @@ EDDIE: We did good. And nobody threw a plate, so that's a win.
 마리솔: 18개월쯤 가요. 그다음엔 에디가 평생 시세 월세를 내든가, 도시를 떠나야 해요.
 에디: 18개월, 그다음엔? 플로리다, 마이클이랑? 됐어, 거긴 노인네가 너무 많아.
 에스포지토 부인: 봐요? 이건 진짜 돈이 아니에요. 안에 돈이 든 덫이에요.
-샘: 좋아요, 근데 우린 시세 세입자고 어차피 계약이 끝나니까 달라요.
+샘: 좋아요, 근데 우린 달라요. 우린 시세 세입자고, 어차피 계약도 끝나요.
 마리솔: 무슨 말인지 알아, 샘. 너희는 달라. 근데 완전히 다르진 않아.
-샘: 왜 완전히 다르지 않아요?
+샘: 완전히 다르진 않다니, 무슨 말이에요?
 마리솔: 정당 사유 퇴거 보호법이 적용될 수 있으니까. 하버라인은 뉴욕시에 아파트를 열 채 넘게 갖고 있어서, 소규모 집주인 예외가 적용 안 돼.
 프리야: 그게 우리한테 무슨 뜻이야? 쉬운 말로 해 줄래?
 마리솔: 갱신할 때 정당한 이유 없이 월세를 터무니없이 올릴 수 없다는 거야. 상한이 있고, 갱신을 안 해 주려면 이유가 있어야 해.
 샘: 그럼 상한이 얼마예요?
-마리솔: 물가 상승률에 연동돼서, 물가 상승률에 5%를 더한 만큼이고 최대 10%야. 올해 정확한 숫자는 확인해 볼게.
+마리솔: 물가 상승률에 연동돼. 물가 상승률에 5%를 더한 만큼인데, 최대 10%까지야. 올해 정확한 숫자는 확인해 볼게.
 프리야: 그러니까 최대 10%네. 30%도 아니고 50%도 아니고.
 마리솔: 맞아. 그리고 그보다 더 올리려고 하면 주택 법원에서 싸울 수 있어.
-샘: 결혼 준비하면서 법원에서 싸운다.
+샘: 결혼 준비하면서 법원에서 싸우라고요.
 에스포지토 부인: 결혼식이 법원보다 쉬워요, 정말로. 둘 다 해 봤어요.
 샘: 그럼 우릴 그냥 쫓아낼 수 없다면서, 왜 1만 달러를 제안하는 거예요?
 마리솔: 변호사랑 소송도 저쪽엔 시간과 돈이 들거든. 1만 달러가 더 싸고, 조용히 나가 주잖아.
 에디: 조용함을 원하는 거야. 저쪽이 여기서 진짜로 사는 건 그거지, 조용함.
 샘: 저기요, 받자는 게 아니에요. 1만 달러는 진짜고, 나머지는 그냥 "아마도"라는 거예요.
-에스포지토 부인: 샘, 당신이 나가면 그 집을 리모델링해서 5천에 세를 놓겠죠. 그다음 집이 나가고, 또 그다음 집이 나가고.
+에스포지토 부인: 샘, 샘네가 나가면 그 집을 리모델링해서 5천에 세를 놓겠죠. 그다음 집이 나가고, 또 그다음 집이 나가고.
 샘: 그건 제 책임이 아니에요, 돌로레스.
 에스포지토 부인: 건물에 살면 책임이죠!
 프리야: 돌로레스, 제발요. 샘은 그냥 신중한 거예요, 그뿐이에요.
 에스포지토 부인: 신중한 건 좋아요. 하지만 이웃을 팔아넘기는 건 신중한 게 아니에요.
 샘: 와. 이웃을 팔아넘긴다고요? 그건 아니—
-마리솔: 좋아요. 그만. 다들, 그만. 우리끼리 싸우지 말아요. 그게 바로 저쪽이 원하는 거니까요.
-에디: 쟤 말이 맞아. 부두에서 사장들이 늘 이 수를 썼어. 한 사람한테 더 주면, 노조가 깨졌지.
+마리솔: 좋아요. 그만. 다들, 그만. 우리끼리 싸우지 말아요. 그게 바로 저쪽이 원하는 거예요.
+에디: 쟤 말이 맞아. 부두에서 사장들이 늘 이 수를 썼어. 한 사람한테 돈을 더 주면, 노조가 무너졌지.
 샘: 전 아무것도 안 깨요. 그냥 제 가족을 지키려는 거예요. 앞으로 생길 제 가족을요.
 마리솔: 알아, 샘. 그건 맞는 말이야. 여기서 아무도 그걸로 널 비난하지 않을 거야. 그렇죠, 돌로레스?
 에스포지토 부인: …그래요. 미안해요, 샘. 무서워서 그래요. 난 무서우면 목소리가 커져요.
@@ -239,7 +239,7 @@ EDDIE: We did good. And nobody threw a plate, so that's a win.
 마리솔: 그럼 하나 제안할게요. 각자 내리는 결정이 아니라, 우리 모두를 위한 규칙이요.
 에디: 노조 규칙처럼.
 마리솔: 노조 규칙처럼요. 규칙 1. 30일 동안 아무도 아무것도 서명하지 않는다. 혼자서도, 압박 속에서도 안 된다.
-프리야: 30일이면 우린 괜찮아. 우리 마감은 10월 31일이라 30일보다 길거든.
+프리야: 30일이면 우린 괜찮아. 우리 마감은 10월 31일이니까, 30일 넘게 남았어.
 마리솔: 좋아. 규칙 2. 서명하기 전에 하버라인 변호사가 아니라 세입자 쪽 변호사와 상담한다.
 샘: 근데 세입자 변호사는 어디서 찾아요? 지금은 변호사 비용을 낼 형편이 안 돼요.
 마리솔: 이 도시엔 무료 법률 지원이 있고, 우리 사무실이 브룩스 변호사님이라는 훌륭한 세입자 변호사를 알아. 벌써 전화해 뒀어.
@@ -249,7 +249,7 @@ EDDIE: We did good. And nobody threw a plate, so that's a win.
 마리솔: 규칙 3. 함께 협상한다. 누가 제안을 받아들이고 싶으면, 협회로서 함께 더 달라고 한다.
 샘: 더요? 정말 더 줄 거라고 생각해요?
 마리솔: 1만 달러는 첫 제안이고, 첫 제안은 늘 낮아. 브룩스 변호사님 말로는 이 동네 바이아웃은 훨씬 높대.
-샘: 얼마나 높은 얘기예요?
+샘: 얼마나 높은데요?
 마리솔: 안정화 아파트는 가끔 여섯 자리 숫자까지. 시세는 그보단 적지만, 그래도 1만보단 많아.
 샘: 흠. 그럼 나가더라도 똑똑하게 나가는 거네요. 그것도 같이.
 마리솔: 바로 그거야. 뭘 결정하든 혼자 결정하지 않는 거야. 그리고 싸게 결정하지 않는 거고.
@@ -267,7 +267,7 @@ EDDIE: We did good. And nobody threw a plate, so that's a win.
 마리솔: 당연하지. 적어 주세요, 돌로레스. "모든 회원은 스스로 선택할 권리를 가진다."
 에스포지토 부인: 적었어요. 그리고 "협회의 도움을 받아서"라고 덧붙일게요.
 샘: 좋아요. 그럼 찬성, 만장일치네요.
-에디: 그럼 토미는? 오늘 밤 바가 바빠서 여기 없잖아.
+에디: 그럼 토미는? 여기 없잖아. 오늘 밤 바가 바빠서.
 마리솔: 토미가 문자 보냈어요. "나도 끼워 줘. 뭘 정하든. 그리고 에디한테 4만 받지 말라고 해."
 에디: 하! 토미한테 4만은 안 받는다고 전해. 난 계단을 탈 거야. 매일, 죽을 때까지.
 프리야: 에디!
@@ -282,11 +282,11 @@ EDDIE: We did good. And nobody threw a plate, so that's a win.
 프리야: 그럼 우리 집 문을 두드리면요?
 마리솔: 정중하게 하고 종이는 받아. "변호사와 검토하겠습니다"라고 하고, 문을 닫아.
 샘: "변호사와 검토하겠습니다." 사실 그 말 마음에 드네요.
-에디: 다들한테 그 말 할 거야. 우편배달부한테도, 고양이한테까지도.
+에디: 모두한테 그 말 할 거야. 우편배달부한테도, 고양이한테까지도.
 에스포지토 부인: 고양이는 이미 변호사가 있어요. 그게 나예요.
 프리야: 샘, 괜찮아?
 샘: 괜찮아. 아직 식기세척기 생각은 나지만, 우리가 옳은 일을 하는 것 같아.
-프리야: 우리 다음 집엔 식기세척기가 있을 거야. 그게 바로 이 집이고. 우리가 이기고 나면.
+프리야: 우리 다음 집엔 식기세척기가 있을 거야. 그리고 그게 바로 이 집이고. 우리가 이기고 나면.
 샘: 우리가 이기고 나면. 좋아, 그 정도면 받아들일게.
 마리솔: 회의를 마칩니다. 다들 고마워요. 오늘 밤 잘했어요, 진심이에요.
 에디: 잘했지. 그리고 아무도 접시를 안 던졌으니, 이긴 거야.
