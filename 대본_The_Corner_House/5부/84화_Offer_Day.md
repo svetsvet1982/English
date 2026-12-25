@@ -15,7 +15,7 @@
 
 ## 대본
 
-[Scene: Tuesday, May 25, 7:30 a.m. Apartment 4A. A bowl of cereal sits untouched in front of Diego. Marisol packs his lunch. Two knocks sound from below. Then the door opens: Mrs. Esposito and Eddie come in with a plate of muffins.]
+[Scene: Tuesday, May 25, 7:30 a.m. Apartment 4A. A bowl of cereal sits untouched in front of Diego. Marisol packs his lunch. Two knocks sound at the door. Then it opens: Mrs. Esposito and Eddie come in with a plate of muffins.]
 
 MARISOL: Mijo, please eat something. Just three bites, and that's all I'm asking.
 DIEGO: I can't eat, Mom. My stomach is full of butterflies, and they're big ones, like bats.
@@ -37,7 +37,7 @@ MRS. ESPOSITO: I'm not a genius. I'm a grandmother without grandchildren, and th
 EDDIE: Diego, can I tell you what I used to do on my big days, when I was nervous?
 DIEGO: Muffins? Did you eat muffins too?
 EDDIE: This was before muffins. I counted the ships in the harbor from the window, one, two, three, and it slowed my heart down every time.
-DIEGO: I can count the solar panels on the roof. There are twenty-four of them.
+DIEGO: I can count the boxes of solar panels in the basement. There are twenty-four of them.
 EDDIE: Then count them twice, so that's forty-eight. And then go to school and try to think about something else.
 
 [Scene: 2:50 p.m. In front of P.S. 412. Kids pour out of the doors. Ms. Park stands on the steps. Diego and Malik walk out together. Keisha waits by the gate in her scrubs.]
@@ -86,7 +86,7 @@ TOMMY: YES, YES, YES! Way to go, Diego! I knew you could do it!
 MARCUS: Hey, everybody, the robot kid is going to the robot school!
 EDDIE: I knew it, I knew it. Muffins and waiting, and it never fails.
 TOMMY: Diego, come over here! Malik, go on, give your friend a hug!
-MARCUS: You got it, man! You and Malik both got your first choices, both of you!
+MARCUS: You got it, man! You and Malik both got your first choices!
 DIEGO: Mom, you're crying again! Please don't cry in front of everybody!
 MARISOL: I'm allowed to cry! It's offer day, so every mother on Earth is crying today!
 TOMMY: Free fries for everybody under fourteen! And for their mothers too!
@@ -103,11 +103,11 @@ EDDIE: Listen, everybody, and be quiet for a second. Do you hear that?
 DIEGO: Hear what? I don't hear anything.
 EDDIE: Two knocks on the ceiling. That's from 2B, so she heard us screaming all the way up there.
 TOMMY: Knock back, Diego, so she knows. Use the broom on the ceiling.
-DIEGO: I'm knocking two times back! Mrs. Esposito, I got it! I got the robot school!
+DIEGO: I'm knocking back twice! Mrs. Esposito, I got it! I got the robot school!
 
 [Scene: 7:45 p.m. The roof. Sunset over the harbor. Diego and Malik sit together on Eddie's folding chair in the southwest corner. Eddie sits on Mr. Hayes's new chair beside them. Diego holds Marisol's phone for a video call.]
 
-AISHA: Diego, congratulations! I just saw your mom's text! You're in, so you're on the team!
+AISHA: Diego, congratulations! I just saw your mom's text! You're in, so you're almost on the team!
 DIEGO: Hi, Aisha! Is it really true? Can sixth graders join the robot team?
 AISHA: Sixth graders can join in October, if you pass the challenge. You have to build a robot that picks up a tennis ball.
 DIEGO: A tennis ball, okay. I'll practice all summer, with Marcus. And with a cash register.
@@ -118,8 +118,8 @@ DIEGO: Wow, everybody knows everything in Brooklyn.
 AISHA: That's Brooklyn for you. Okay, I have to go, because my mom is closing the snack bar. Bye, and welcome to the team! Almost!
 DIEGO: Bye, and thank you so much! I'll see you in September at the lab!
 MALIK: She's cool, but she's kind of bossy.
-DIEGO: She's a seventh grader, and all the seventh graders are bossy.
-EDDIE: She sounds like Dolores did in seventh grade, I bet.
+DIEGO: She's a seventh grader, and all seventh graders are bossy.
+EDDIE: I bet she sounds like Dolores did in seventh grade.
 DIEGO: Wait, was Mrs. Esposito bossy when she was in seventh grade?
 EDDIE: I didn't know her back then, but I'm sure she was. Bossy people are born bossy. It's a gift.
 MALIK: Is Diego going to be bossy now, as a youth president?
@@ -163,7 +163,7 @@ EDDIE: You two are going to be fine, better than fine. Now look, the sun is touc
   - *either way* — "어느 쪽이든."
   - *Way to go* — "잘했어!"
 - **A number doesn't decide who you are.** — "숫자가 너를 정하지 않아." 박 선생님의 말.
-- **I'm a grandmother. Without grandchildren. It's a very specific skill.** — 부인의 자기소개.
+- **I'm a grandmother without grandchildren, and that's a very specific skill.** — 부인의 자기소개.
 - **Different schools. Same pier. / Same roof.** — 에디와 대니의 이야기가 디에고와 말릭의 규칙이 된다.
 
 ## 낭독 포인트 (낭독하지 않음)
@@ -198,7 +198,7 @@ EDDIE: You two are going to be fine, better than fine. Now look, the sun is touc
 에디: 디에고, 내가 큰일 있는 날 긴장될 때 뭘 했는지 말해 줄까?
 디에고: 머핀이요? 에디도 머핀 먹었어요?
 에디: 그건 머핀 이전이야. 창문으로 항구의 배를 셌어. 하나, 둘, 셋. 그럼 매번 심장이 느려졌어.
-디에고: 전 옥상 태양광 패널을 셀 수 있어요. 스물네 개 있어요.
+디에고: 전 지하실에 있는 태양광 패널 상자를 셀 수 있어요. 스물네 개 있어요.
 에디: 그럼 두 번 세. 그럼 마흔여덟이지. 그리고 학교 가서 다른 생각을 해 봐.
 박 선생님: 디에고, 말릭, 가기 전에 잠깐 이리 와 볼래?
 말릭: 저희 혼났어요? 이번엔 진짜 아무것도 안 했어요, 약속해요.
@@ -241,7 +241,7 @@ EDDIE: You two are going to be fine, better than fine. Now look, the sun is touc
 마커스: 다들 들어요, 로봇 꼬마가 로봇 학교에 간대요!
 에디: 알았어, 알았다니까. 머핀이랑 기다림. 절대 안 틀려.
 토미: 디에고, 이리 와! 말릭, 어서 친구 안아 줘!
-마커스: 해냈다, 친구! 너랑 말릭 둘 다 1지망이야, 둘 다!
+마커스: 해냈다, 친구! 너랑 말릭 둘 다 1지망이야!
 디에고: 엄마, 또 울어요! 다들 보는 데서 울지 마요!
 마리솔: 울어도 돼! 배정 발표일이잖아, 오늘은 지구상의 모든 엄마가 울어!
 토미: 열네 살 이하 전원 감자튀김 공짜! 엄마들도요!
@@ -250,7 +250,7 @@ EDDIE: You two are going to be fine, better than fine. Now look, the sun is touc
 에디: 지금 당장 수락해, 마리솔. 마음 바뀌기 전에.
 마리솔: 지금 바로 수락할게. 클릭 한 번이면, 됐다. "배정이 수락되었습니다."
 디에고: 수락됐으니까 공식이에요! 엄마 폰으로 아이샤 누나한테 전화해도 돼요? 로봇 팀이거든요. 제가 붙으면 실험실 보여 준다고 했어요!
-마리솔: 나중에, 밤에 해. 지금은 다들한테 고맙다고 해. 다들 도와줬으니까.
+마리솔: 나중에, 밤에 해. 지금은 모두한테 고맙다고 해. 다들 도와줬으니까.
 디에고: 고마워요, 토미, 감자튀김. 그리고 마커스 형, 기어 가르쳐 줘서요. 그리고 에디, 눈이랑 호수요. 그리고 에스포지토 할머니… 잠깐, 에스포지토 할머니 어디 계세요?
 토미: 3시 55분에 위층에 올라가셨어. 너무 긴장돼서. "못 보겠어요. 문자 줘요." 하시더라.
 마리솔: 지금 바로 문자할게. "고와너스. 1지망. 수락." 그리고 하트도 넣어야지. 드디어 하트를 배우셨거든.
@@ -258,8 +258,8 @@ EDDIE: You two are going to be fine, better than fine. Now look, the sun is touc
 디에고: 뭐가요? 아무것도 안 들려요.
 에디: 천장에서 두 번 노크. 2B에서야. 우리 소리 지르는 게 저 위까지 들렸나 봐.
 토미: 디에고, 답해 드려, 알아들으시게. 빗자루로 천장 두드려.
-디에고: 저도 두 번 두드릴게요! 에스포지토 할머니, 붙었어요! 로봇 학교 붙었어요!
-아이샤: 디에고, 축하해! 방금 너희 엄마 문자 봤어! 붙었으니까 이제 팀이야!
+디에고: 저도 두 번 두드려요! 에스포지토 할머니, 붙었어요! 로봇 학교 붙었어요!
+아이샤: 디에고, 축하해! 방금 너희 엄마 문자 봤어! 붙었으니까 이제 거의 팀이야!
 디에고: 안녕, 아이샤 누나! 진짜예요? 6학년도 로봇 팀에 들어갈 수 있어요?
 아이샤: 6학년은 10월에 들어올 수 있어. 입단 과제를 통과하면. 테니스공을 집는 로봇을 만들어야 해.
 디에고: 테니스공, 알았어요. 여름 내내 연습할게요. 마커스 형이랑요. 그리고 금전 등록기랑요.
@@ -269,7 +269,7 @@ EDDIE: You two are going to be fine, better than fine. Now look, the sun is touc
 디에고: 와, 브루클린에선 모두가 모든 걸 아네요.
 아이샤: 그게 브루클린이지. 좋아, 이제 가야 해. 엄마가 매점 문 닫거든. 안녕, 그리고 팀에 온 걸 환영해! 거의!
 디에고: 안녕, 정말 고마워요! 9월에 실험실에서 봐요!
-말릭: 멋있다. 근데 좀 대장 노릇 한다.
+말릭: 멋있긴 한데, 좀 대장 노릇 한다.
 디에고: 7학년이잖아. 7학년은 다 대장 노릇 해.
 에디: 돌로레스가 7학년 때 딱 저랬을 거야, 장담해.
 디에고: 잠깐, 에스포지토 할머니가 7학년 때 대장 노릇 했어요?
