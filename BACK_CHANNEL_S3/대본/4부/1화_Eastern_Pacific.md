@@ -25,7 +25,7 @@
     일라이어스: 의리가 있는 거지. 너 차에서 잔 사람 같다.
 
 003. PIERRE-LUC: The Canadiens had a preseason game. It's a long story, and we lost it.
-    피에르뤽: 캐나디앵스 시범 경기가 있었어요. 얘기가 길어요. 그리고 졌어요.
+    피에르뤽: 카나디앵스 시범 경기가 있었어요. 얘기가 길어요. 그리고 졌어요.
 
 004. ELIAS: Preseason doesn't count. Good morning, Mr. Quiñónez. You came back.
     일라이어스: 시범 경기는 안 쳐. 안녕하세요, 키뇨네스 씨. 다시 오셨네요.
