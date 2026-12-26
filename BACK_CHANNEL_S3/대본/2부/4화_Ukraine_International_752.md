@@ -421,7 +421,7 @@
     일라이어스: 날 미행했군요.
 
 135. NADIA: We follow him. You happened to be next to him. And you owe me a readout, before your consul general. That was our deal. So what did you promise?
-    나디아: 우린 그 사람을 미행해요. 당신이 마침 옆에 있었을 뿐이고요. 그리고 나한테 보고할 차례예요. 총영사보다 먼저. 그게 우리 거래였죠. 그래서 뭘 약속했어요?
+    나디아: 우린 그 사람을 미행해요. 당신이 마침 옆에 있었을 뿐이고요. 그리고 나한테 결과 보고 할 차례예요. 총영사보다 먼저. 그게 우리 거래였죠. 그래서 뭘 약속했어요?
 
 136. ELIAS: That Ottawa might be interested in reopening the 752 compensation talks at ICAO, with a humanitarian gesture attached. A man in Evin.
     일라이어스: 오타와가 ICAO에서 752편 보상 협상 재개에 관심 있을지도 모른다고요. 인도적 조치를 곁들여서. 에빈에 있는 남자요.

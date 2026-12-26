@@ -372,7 +372,7 @@
     일라이어스: 그럼 이 일에서 멀리 떨어진 데서 소리 질러. 그게 오늘 수업이야, 피에르뤽. 매뉴얼엔 없는 거.
 
 119. FRANK: Did you eat?
-    프랭크: 밥은 먹었냐?
+    프랭크: 밥은 먹었니?
 
 120. ELIAS: Leftover za'atar bread and an apple. The apple has a vegetable's attitude, so I'm counting it.
     일라이어스: 남은 자타르 빵이랑 사과 하나. 사과가 채소 같은 태도라서 쳐주기로 했어.

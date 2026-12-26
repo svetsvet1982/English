@@ -92,7 +92,7 @@
     일라이어스: 그런데도 키이우에선 노동절 행진을 그대로 했죠. 고르바초프는 5월 14일에야 텔레비전에 나왔고요. 사고가 아니라 침묵이 정책이었던 겁니다.
 
 026. CALLAWAY: So what's your play?
-    캘러웨이: 그래서 네 수는 뭐야?
+    캘러웨이: 그래서 자네 수는 뭐야?
 
 027. ELIAS: We don't accuse. We measure. Let us be Sweden, not the prosecutor. Ask the Air Force to send a sniffer flight out of Kadena, quietly, and let the instruments talk before we do.
     일라이어스: 고발하지 말고 재야 합니다. 검사가 아니라 스웨덴이 되자는 겁니다. 공군에 가데나에서 탐지 비행을 조용히 띄워 달라고 요청하고, 우리보다 계기가 먼저 말하게 하는 거죠.
@@ -193,7 +193,7 @@
 059. ELIAS: Same word, two kinds of broken.
     일라이어스: 같은 단어에 두 종류의 고장이네요.
 
-060. GRACE: That's what he said. It's not all he meant.
+060. GRACE: Those were his words. It's not all he meant.
     그레이스: 그게 이분이 한 말이에요. 뜻은 그게 다가 아니고요.
 
 061. ELIAS: Mr. Ri, the world will ask how we know you're telling the truth. Two weeks ago the world believed a recording of me. Do you have anything that isn't just words?

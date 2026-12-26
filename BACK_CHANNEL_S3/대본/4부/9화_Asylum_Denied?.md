@@ -355,7 +355,7 @@
     레나: 말 돌리지 마요. 몬테이루 심리 당일에 몬트리올에서 망명에 관한 반대 전문. 저한테 주면 금요일 1면이에요.
 
 113. ELIAS: It's going where it's supposed to go, Ms. Voss. The dissent channel. The same place the other two went.
-    일라이어스: 그건 가야 할 데로 가요, 보스 기자님. 반대 의견 채널로요. 다른 두 통이 간 그 자리로.
+    일라이어스: 그건 가야 할 데로 가요, 보스 씨. 반대 의견 채널로요. 다른 두 통이 간 그 자리로.
 
 114. LENA: And the other two changed nothing.
     레나: 그 두 통은 아무것도 못 바꿨잖아요.
@@ -379,7 +379,7 @@
     레나: 아무도 안 들어 주는 사람치고 원칙이 꽤 확고하네요.
 
 121. ELIAS: That's the only kind of principle that's free, Ms. Voss. How's the coat?
-    일라이어스: 그게 공짜인 유일한 원칙이에요, 보스 기자님. 코트는 어때요?
+    일라이어스: 그게 공짜인 유일한 원칙이에요, 보스 씨. 코트는 어때요?
 
 122. LENA: Warmer. Good night, Elias.
     레나: 따뜻해지고 있어요. 잘 자요, 일라이어스.

@@ -446,19 +446,19 @@
     일라이어스: 그걸로 목요일까지 정보 공유를 지켰습니다. 도쿄가 같은 문안에 동의하면, 아무도 위조할 수 없는 3국 성명을 갖게 되시는 거고요.
 
 144. CALLAWAY: Nobody can fake. I like that. Put it in my speech, not yours.
-    캘러웨이: 아무도 위조할 수 없는. 그거 마음에 드네. 네 연설 말고 내 연설에 넣어.
+    캘러웨이: 아무도 위조할 수 없는. 그거 마음에 드네. 자네 연설 말고 내 연설에 넣어.
 
 145. ELIAS: It's yours, sir. Every word of it, if it works.
     일라이어스: 장관님 거 하세요. 잘되면 한 단어도 빠짐없이요.
 
 146. CALLAWAY: Everything is mine, Elias, if it works. One more thing. Moriyama called my office this morning. He wants to see you Thursday, alone, before the formal meeting.
-    캘러웨이: 잘되면 전부 내 거야, 일라이어스. 하나 더. 모리야마가 오늘 아침 내 사무실로 전화했어. 목요일 정식 회의 전에 너 혼자 보자더군.
+    캘러웨이: 잘되면 전부 내 거야, 일라이어스. 하나 더. 모리야마가 오늘 아침 내 사무실로 전화했어. 목요일 정식 회의 전에 자네 혼자 보자더군.
 
 147. ELIAS: Did he say why?
     일라이어스: 이유는 말하던가요?
 
 148. CALLAWAY: He asked my chief of staff a strange question. Whether you remember 1971.
-    캘러웨이: 내 비서실장한테 이상한 질문을 했대. 네가 1971년을 기억하느냐고.
+    캘러웨이: 내 비서실장한테 이상한 질문을 했대. 자네가 1971년을 기억하느냐고.
 
 149. ELIAS: I wasn't born yet, sir. But I know what he means. Nixon announced he was going to Beijing, and Tokyo found out minutes before the rest of the world.
     일라이어스: 그땐 태어나기도 전입니다, 장관님. 하지만 무슨 뜻인지는 압니다. 닉슨이 베이징에 가겠다고 발표했는데, 도쿄는 세상보다 겨우 몇 분 먼저 알았죠.

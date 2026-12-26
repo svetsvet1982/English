@@ -364,7 +364,7 @@
     누르: 그게 더 나빠요. 우리 마을에선 조심스럽게 읽는 사람들이 늘 감옥에 먼저 갔어요.
 
 116. FRANK: Did you eat?
-    프랭크: 밥은 먹었냐?
+    프랭크: 밥은 먹었니?
 
 117. ELIAS: I'm at Nour's. She says I look like a man who signed something.
     일라이어스: 누르네 와 있어. 내가 뭔가에 서명한 사람 같대.

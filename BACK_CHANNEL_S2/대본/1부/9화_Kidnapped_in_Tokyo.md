@@ -344,7 +344,7 @@
     구도: 선석까지 15분입니다. 하지만 야적장에 컨테이너가 300개입니다.
 
 110. ELIAS: Then we make the ship refuse to take him. Samira, who manages the Golden Pelican?
-    일라이어스: 그럼 배가 그를 못 싣게 만들어야죠. 사미라, 골든 펠리컨 관리 회사가 어디예요?
+    일라이어스: 그럼 배가 그를 못 싣게 만들어야죠. 사미라, 골든 펠리컨 관리 회사가 어디야?
 
 111. SAMIRA: Haiyun Maritime, Hong Kong. Eleven ships. All insured through one P&I club in London. I have the managing director's mobile.
     사미라: 하이윈 해운, 홍콩이요. 선박 열한 척. 전부 런던의 선주상호보험조합 한 곳에 가입돼 있어요. 대표이사 휴대전화 번호도 있어요.

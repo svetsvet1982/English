@@ -68,7 +68,7 @@
     사미라: 쾌속정이네요. 혁명수비대.
 
 018. ARJUN: Four boats. If one of them so much as fires a flare, my captain has rules of engagement, and those rules were not written in Muscat.
-    아르준: 네 척이요. 그중 하나라도 조명탄 하나만 쏴도 우리 함장한텐 교전 수칙이 있어요. 그 수칙은 무스카트에서 쓴 게 아니고요.
+    아르준: 네 척이요. 그중 하나라도 조명탄 하나만 쏴도 우리 함장한텐 교전 규칙이 있어요. 그 규칙은 무스카트에서 쓴 게 아니고요.
 
 019. KAMRAN: I told you they consider the strait their living room. They have come to see who is sitting on their sofa.
     캄란: 말씀드렸잖아요, 해협을 자기 집 거실로 여긴다고. 누가 자기 소파에 앉았는지 보러 온 거예요.
@@ -472,7 +472,7 @@
 
 - **We are logging everything and touching nothing.** — 관찰국의 역할을 한 문장으로 / 반복 모티프 (013, 040)
 - **be advised** — 무전 용어 '알림, 유의 바람' (016)
-- **rules of engagement** — 교전 수칙 (018)
+- **rules of engagement** — 교전 규칙 (018)
 - **Request permission to…** — 무전·군대식 허가 요청 (020)
 - **willing to be seen** — 지휘가 아니라 '모습을 드러내는' 것으로 상대가 움직일 명분을 주는 표현 (026)
 - **We are watching you.** — 같은 말, 다른 뉘앙스: 혁명수비대가 하면 협박, 이란 해군이 하면 약속 (033–035)

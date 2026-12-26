@@ -352,8 +352,8 @@
 112. ELIAS: You found the bank.
     일라이어스: 은행 찾았구나.
 
-113. SAMIRA: I found the mistake. Lena's engineer sent over the full payment ledger. Fourteen wires from Kestrel. Thirteen came from Delaware. One didn't.
-    사미라: 실수를 찾았어요. 레나 쪽 엔지니어가 결제 장부 전체를 보내 줬어요. 케스트럴 송금이 열네 번. 열세 번은 델라웨어에서 나갔고, 한 번은 아니었어요.
+113. SAMIRA: I found the mistake. Lena's engineer sent over the full payment ledger. Fourteen wires into Kestrel. Thirteen came from Delaware. One didn't.
+    사미라: 실수를 찾았어요. 레나 쪽 엔지니어가 결제 장부 전체를 보내 줬어요. 케스트럴로 들어간 송금이 열네 번. 열세 번은 델라웨어에서 나갔고, 한 번은 아니었어요.
 
 114. ELIAS: Which one?
     일라이어스: 어느 거?

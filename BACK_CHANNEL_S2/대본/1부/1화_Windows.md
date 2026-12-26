@@ -227,7 +227,7 @@
     일라이어스: 그러니까 이 지역 모든 수도가 저마다 다르게 읽을 문장을 문서로 남기고, 어느 해석이 우리 뜻인지는 자기들끼리 싸우게 두라는 말씀이시네요.
 
 071. CALLAWAY: That's called ambiguity. It's been the backbone of American diplomacy since before you were born.
-    캘러웨이: 그걸 모호성이라고 하는 거야. 네가 태어나기 전부터 미국 외교의 중추였어.
+    캘러웨이: 그걸 모호성이라고 하는 거야. 자네가 태어나기 전부터 미국 외교의 중추였어.
 
 072. ELIAS: So has the cost of it. With all due respect, sir, Dean Acheson stood up at the National Press Club in 1950 and drew a perimeter that didn't include Korea.
     일라이어스: 그 대가도 마찬가지였죠. 외람되지만 장관님, 딘 애치슨이 1950년 내셔널 프레스클럽에서 방위선을 그었는데 거기에 한국이 없었습니다.
@@ -245,25 +245,25 @@
     일라이어스: 김일성은 몇 달 동안 스탈린을 졸랐고, 1950년 봄 스탈린의 결정엔 원인이 여럿 있었습니다. 대부분의 역사학자는 그 연설이 전쟁을 일으킨 건 아니지만 억지하지 못한 건 분명하다고 할 겁니다.
 
 077. CALLAWAY: Seven words of yours start a war?
-    캘러웨이: 네 일곱 단어가 전쟁을 일으킨다고?
+    캘러웨이: 자네 일곱 단어가 전쟁을 일으킨다고?
 
 078. ELIAS: I think the other side hears the sentence you didn't mean to say louder than the ten you did.
     일라이어스: 상대는 하려던 열 문장보다 하려고 하지 않았던 한 문장을 더 크게 듣는다고 생각합니다.
 
 079. CALLAWAY: That's very good. Is it yours?
-    캘러웨이: 그거 괜찮네. 네 말이야?
+    캘러웨이: 그거 괜찮네. 자네 말이야?
 
 080. ELIAS: It's my father's. He's using it at the Dayton public library on Thursday.
     일라이어스: 아버지 말씀입니다. 목요일에 데이턴 공공도서관에서 쓰실 거예요.
 
 081. CALLAWAY: Then he'll get better reviews than you will. Let me be very clear, Elias. You sit in that office because I asked the Senate to put you there, and the Senate asked me why.
-    캘러웨이: 그럼 너보다 평이 좋겠군. 분명히 말해 두지, 일라이어스. 네가 그 방에 앉아 있는 건 내가 상원에 부탁했기 때문이고, 상원은 나한테 왜냐고 물었어.
+    캘러웨이: 그럼 자네보다 평이 좋겠군. 분명히 말해 두지, 일라이어스. 자네가 그 방에 앉아 있는 건 내가 상원에 부탁했기 때문이고, 상원은 나한테 왜냐고 물었어.
 
 082. ELIAS: What did you tell them?
     일라이어스: 뭐라고 하셨는데요?
 
 083. CALLAWAY: I said you get results. I didn't say you'd get them your way every time.
-    캘러웨이: 결과를 가져오는 놈이라고 했지. 매번 네 방식대로 가져올 거라곤 안 했어.
+    캘러웨이: 결과를 가져오는 놈이라고 했지. 매번 자네 방식대로 가져올 거라곤 안 했어.
 
 084. ELIAS: Results, not poetry.
     일라이어스: 시 말고 결과.
@@ -287,7 +287,7 @@
     일라이어스: 그럼 이번 출장 전체에서 사람들이 기억하는 건 순서에 관한 그 일곱 단어뿐일 겁니다.
 
 091. CALLAWAY: Fine. Draft it your way. Show me Friday.
-    캘러웨이: 좋아. 네 방식대로 초안 써. 금요일에 보여 줘.
+    캘러웨이: 좋아. 자네 방식대로 초안 써. 금요일에 보여 줘.
 
 092. ELIAS: Understood.
     일라이어스: 알겠습니다.
@@ -311,7 +311,7 @@
     일라이어스: 몬트리올에서 3년 동안 원하지 않는 속도로 배웠습니다. 감당하겠습니다.
 
 099. CALLAWAY: Good. And close the blinds in that office. The press office already has photographers asking which window is yours.
-    캘러웨이: 좋아. 그리고 그 방 블라인드 좀 내려. 공보실에 벌써 사진기자들이 어느 창문이 네 방이냐고 묻는대.
+    캘러웨이: 좋아. 그리고 그 방 블라인드 좀 내려. 공보실에 벌써 사진기자들이 어느 창문이 자네 방이냐고 묻는대.
 
 100. ELIAS: Samira said I'd say no and then close them anyway.
     일라이어스: 사미라가 그러더군요. 제가 싫다고 해 놓고 결국 닫을 거라고.
@@ -428,7 +428,7 @@
     일라이어스: 다른 말을 하면 점심 전에 서로 맞춰 볼 겁니다. 그럼 둘 다 제 말을 하나도 안 믿겠죠.
 
 138. CALLAWAY: Elias. I just heard your voice on cable news, with a red banner underneath it. Did you say that?
-    캘러웨이: 일라이어스. 방금 케이블 뉴스에서 네 목소리를 들었어. 밑에 빨간 띠까지 달고. 그 말 했어?
+    캘러웨이: 일라이어스. 방금 케이블 뉴스에서 자네 목소리를 들었어. 밑에 빨간 띠까지 달고. 그 말 했어?
 
 139. ELIAS: No, sir. Not at that dinner, not anywhere.
     일라이어스: 아니요, 장관님. 그 만찬에서도, 어디서도요.
@@ -440,7 +440,7 @@
     일라이어스: 지금 출처를 추적하고 있습니다. 만든 사람한테 제 목소리 실제 녹음이 있었어요. 몇 시간 분량이요.
 
 142. CALLAWAY: You testified before the Senate in January, and your confirmation hearing ran four hours on C-SPAN. Half the internet has hours of you.
-    캘러웨이: 넌 1월에 상원 청문회에서 증언했고, 인준 청문회는 C-SPAN에서 네 시간 동안 나갔어. 인터넷 절반이 네 목소리를 몇 시간씩 갖고 있다고.
+    캘러웨이: 자넨 1월에 상원 청문회에서 증언했고, 인준 청문회는 C-SPAN에서 네 시간 동안 나갔어. 인터넷 절반이 자네 목소리를 몇 시간씩 갖고 있다고.
 
 143. ELIAS: Then half the internet is a suspect. That narrows it down nicely.
     일라이어스: 그럼 인터넷 절반이 용의자네요. 범위가 아주 잘 좁혀지는군요.

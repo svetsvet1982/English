@@ -23,7 +23,7 @@
     일라이어스: 대사님, 감사합니다. 그쪽은 저녁이고 긴 주말을 보내셨을 텐데요.
 
 003. LINDQVIST: Sweden has been your protecting power here for decades, Deputy Secretary. We're used to long weekends.
-    린드크비스트: 스웨덴이 이곳에서 수십 년째 미국의 이익 대표국이에요, 부장관님. 긴 주말엔 익숙하죠.
+    린드크비스트: 스웨덴이 이곳에서 수십 년째 미국의 이익보호국이에요, 부장관님. 긴 주말엔 익숙하죠.
 
 004. ELIAS: Have you seen them?
     일라이어스: 두 사람을 보셨습니까?
@@ -233,7 +233,7 @@
     헤일: 마음에 안 들어요. 그래도 일본한테 우리가 가짜를 인증했다고 설명하는 건 더 싫네요.
 
 073. CALLAWAY: Here's how this works, Grant. Draft your letter. If it fails, it's your letter. If the Dawsons come home, it's the Department's letter.
-    캘러웨이: 이렇게 하자, 그랜트. 네 서한 초안 써. 실패하면 네 서한이야. 도슨 남매가 돌아오면 국무부의 서한이고.
+    캘러웨이: 이렇게 하자, 그랜트. 자네 서한 초안 써. 실패하면 자네 서한이야. 도슨 남매가 돌아오면 국무부의 서한이고.
 
 074. ELIAS: That seems to be the arrangement for most things lately, sir.
     일라이어스: 요즘 대부분 일이 그런 식으로 정리되는 것 같습니다, 장관님.
@@ -245,7 +245,7 @@
     일라이어스: 압니다. 제가 오시라고 했습니다.
 
 077. CALLAWAY: Then you tell her no. Don't lie to her. It always comes out.
-    캘러웨이: 그럼 '안 된다'는 말은 네가 해. 거짓말은 하지 마. 늘 들통나.
+    캘러웨이: 그럼 '안 된다'는 말은 자네가 해. 거짓말은 하지 마. 늘 들통나.
 
 078. ELIAS: I'll lie to a minister, sir. I won't lie to a mother.
     일라이어스: 장관님, 저는 장관한테는 거짓말해도 어머니한테는 안 합니다.
@@ -470,7 +470,7 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **protecting power** — 이익 대표국(국교 없는 나라에서 다른 나라의 이익을 대신 맡는 나라) / Sweden has been your protecting power here (003)
+- **protecting power** — 이익보호국(국교 없는 나라에서 다른 나라의 이익을 대신 맡는 나라) / Sweden has been your protecting power here (003)
 - **consular access** — 영사 접견권 / I asked for consular access three times. (005)
 - **proof of life** — 생존 증거 / Proof of life, in their style. (007)
 - **verbatim** — 원문 그대로 / Shall I read it verbatim? (013), Verbatim, both directions. (082)

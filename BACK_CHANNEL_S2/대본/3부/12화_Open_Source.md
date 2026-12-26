@@ -395,25 +395,25 @@
     프랭크: 일라이어스? 로지가 너한테 먼저 전화하래. 놀란 척 연습하라고.
 
 127. ELIAS: That's a terrible strategy, Dad. Did you eat?
-    일라이어스: 최악의 전략이네요, 아빠. 밥은 드셨어요?
+    일라이어스: 최악의 전략이네, 아빠. 밥은 먹었어?
 
 128. FRANK: That's my line. You don't get to use it until I'm gone.
     프랭크: 그건 내 대사다. 내가 죽기 전엔 쓰면 안 돼.
 
 129. ELIAS: Then I'll borrow it. I'm in an airport lounge in Niamey. I had peanuts and something that was almost coffee.
-    일라이어스: 그럼 빌릴게요. 니아메 공항 라운지예요. 땅콩이랑 커피 비슷한 걸 먹었어요.
+    일라이어스: 그럼 빌릴게. 니아메 공항 라운지야. 땅콩이랑 커피 비슷한 걸 먹었어.
 
 130. FRANK: I watched your university thing on Rosie's laptop. The colonel with the program. He wrote something on the back of it.
     프랭크: 로지 노트북으로 네 대학 행사 봤다. 프로그램 든 그 대령. 뒷면에 뭘 쓰더구나.
 
 131. ELIAS: He added an inquiry while a twenty-six-year-old took apart his fake.
-    일라이어스: 스물여섯 살짜리가 자기 가짜 영상을 해체하는 동안 조사위원회를 덧붙였어요.
+    일라이어스: 스물여섯 살짜리가 자기 가짜 영상을 해체하는 동안 조사위원회를 덧붙였어.
 
 132. FRANK: You know what that reminds me of? Bunche. My Thursday class next week. I'm going to tell them about the plates.
     프랭크: 그게 뭘 떠올리게 하는지 아니? 번치. 다음 주 내 목요일 강좌야. 접시 얘기를 해 줄 거다.
 
 133. ELIAS: I told the colonel about the plates this morning.
-    일라이어스: 오늘 아침에 대령한테 접시 얘기 했어요.
+    일라이어스: 오늘 아침에 대령한테 접시 얘기 했어.
 
 134. FRANK: Then you stole it from me in 1995. I told you that story when you were eleven and broke your mother's gravy boat.
     프랭크: 그럼 1995년에 나한테서 훔친 거구나. 네가 열한 살 때 엄마 소스 그릇 깼을 때 해 준 얘기다.

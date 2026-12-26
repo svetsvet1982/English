@@ -43,7 +43,7 @@
     일라이어스: 화장실 찾던 신참 공보관이었어요. 제가 직접 데리고 나왔고, 어젯밤 결과 보고서에도 적어 뒀습니다.
 
 009. DESROSIERS: Ottawa read your readout. Ottawa would prefer there not be a sequel.
-    데로지에: 오타와가 그 보고서 읽었어요. 속편은 없었으면 한대요.
+    데로지에: 오타와가 그 결과 보고서 읽었어요. 속편은 없었으면 한대요.
 
 010. ELIAS: There won't be one. The senator's people are back in Coral Gables today, and your delegation is wheels up at four.
     일라이어스: 없을 겁니다. 상원의원 쪽은 오늘 코럴게이블스로 돌아가고, 대표단은 4시에 이륙하니까요.

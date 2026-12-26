@@ -211,11 +211,11 @@
 065. DUNBAR: Fine. Until Monday the source stays a ghost. After Monday, if Peña's still out there, I make every call I want.
     던바: 좋습니다. 월요일까진 그 정보원은 유령으로 남겨 두죠. 월요일 지나서도 페냐가 아직 밖에 있으면, 전 하고 싶은 전화 다 합니다.
 
-066. TOM: "Already working on the format." You haven't talked to Valeria since Tuesday.
-    톰: '이미 형식을 짜고 있다.' 너 화요일 이후로 발레리아랑 통화 안 했잖아.
+066. TOM: "Already working on the format." You haven't talked to Valeria since Monday.
+    톰: '이미 형식을 짜고 있다.' 너 월요일 이후로 발레리아랑 통화 안 했잖아.
 
-067. ELIAS: Not since Tuesday. Today I will, and then it'll have been true all afternoon.
-    일라이어스: 화요일 이후로는 안 했지. 오늘 할 거야. 그럼 오후 내내 사실이었던 게 되는 거고.
+067. ELIAS: Not since Monday. Today I will, and then it'll have been true all afternoon.
+    일라이어스: 월요일 이후로는 안 했지. 오늘 할 거야. 그럼 오후 내내 사실이었던 게 되는 거고.
 
 068. TOM: That's the most State Department sentence I've ever heard.
     톰: 내가 들어 본 것 중에 제일 국무부스러운 문장이다.

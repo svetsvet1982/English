@@ -181,7 +181,7 @@
     일라이어스: 제 번호 알아요. 그냥 그쪽 교환대부터 겁주는 걸 좋아할 뿐이에요.
 
 055. GLORIA: Take it here. For once, I'd like to hear you not comment in person.
-    글로리아: 여기서 받아요. 한 번쯤은 당신이 '노 코멘트' 하는 걸 직접 듣고 싶네요.
+    글로리아: 여기서 받아요. 한 번쯤은 당신이 '노코멘트' 하는 걸 직접 듣고 싶네요.
 
 056. LENA: Mr. Grant. Happy New Year, almost. My story runs Monday. Bluewater, the Brickell lease, "T. Lowell." Your name isn't in it.
     레나: 그랜트 씨. 거의 새해네요. 제 기사는 월요일에 나가요. 블루워터, 브리클 임대 계약, "T. 로웰." 당신 이름은 안 들어가요.

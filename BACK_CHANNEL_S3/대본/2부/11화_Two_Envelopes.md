@@ -214,7 +214,7 @@
     레나: 좋아요. 날 불편하게 만들었네요. 그것도 재주죠. 이제 당신 걸 열어요.
 
 066. ELIAS: It's a readout of my last meeting with the counselor. March eleventh. He rejected an American proposal for a prisoner exchange and told me Iran doesn't negotiate through visa clerks.
-    일라이어스: 그 참사관과의 마지막 만남 보고서예요. 3월 11일. 그가 미국의 수감자 교환 제안을 거절했고, 이란은 비자 직원을 통해 협상하지 않는다고 말했죠.
+    일라이어스: 그 참사관과의 마지막 면담 결과 보고서예요. 3월 11일. 그가 미국의 수감자 교환 제안을 거절했고, 이란은 비자 직원을 통해 협상하지 않는다고 말했죠.
 
 067. LENA: A failed contact.
     레나: 실패한 접촉이네요.

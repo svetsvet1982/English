@@ -373,7 +373,7 @@
     루이자: 7주 만의 첫날 밤이네요. 아마 그리울 거예요.
 
 119. FRANK: Did you eat?
-    프랭크: 밥은 먹었냐?
+    프랭크: 밥은 먹었니?
 
 120. ELIAS: Half a bûche de Noël and a za'atar pie. Hi, Dad.
     일라이어스: 크리스마스 케이크 반쪽이랑 자타르 파이 하나. 안녕, 아빠.

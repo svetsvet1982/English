@@ -351,7 +351,7 @@
     루이자: 모두의 것이었던 걸 되찾아 왔다고 했어요. 엄마가 도둑들은 다 그렇게 말한대요. 틀린 말은 아니죠.
 
 112. FRANK: Did you eat?
-    프랭크: 밥은 먹었냐?
+    프랭크: 밥은 먹었니?
 
 113. ELIAS: A cheese bun from a grandmother and half a za'atar man'ouche. It counts, Dad.
     일라이어스: 어떤 할머니가 준 치즈빵 하나랑 자타르 빵 반쪽. 먹은 거 맞아, 아빠.

@@ -433,7 +433,7 @@
     피에르뤽: 제 배 아픈 건 어떻게 알아요?
 
 139. FRANK: Did you eat?
-    프랭크: 밥은 먹었냐?
+    프랭크: 밥은 먹었니?
 
 140. ELIAS: Nour's. Half a za'atar. I gave the other half to a guy at the bus stop.
     일라이어스: 누르네서. 자타르 반 개. 나머지 반은 버스 정류장에 있던 사람 줬어.

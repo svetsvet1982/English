@@ -433,7 +433,7 @@
     파리사: 레빈슨. 이제 메모에 서명하세요, 그랜트 씨. 어머니는 아침 7시에 전화하세요.
 
 139. FRANK: Did you eat?
-    프랭크: 밥은 먹었냐?
+    프랭크: 밥은 먹었니?
 
 140. ELIAS: Za'atar bread and strong tea. Dad, when did the hostages come home?
     일라이어스: 자타르 빵이랑 진한 차. 아빠, 인질들이 언제 돌아왔지?

@@ -401,7 +401,7 @@
     일라이어스: 동의합니다. 소급은 없습니다. 이번 달엔 가짜 역사가 이미 충분하니까요.
 
 129. CALLAWAY: And Grant, next time you borrow the White House's voice, remember someone's already borrowing yours. Sooner or later, people stop asking which one is which.
-    캘러웨이: 그리고 그랜트, 다음에 백악관 목소리를 빌릴 땐 누가 이미 네 목소리를 빌려 쓰고 있다는 걸 기억해. 언젠가는 사람들이 어느 게 어느 건지 묻지도 않게 돼.
+    캘러웨이: 그리고 그랜트, 다음에 백악관 목소리를 빌릴 땐 누가 이미 자네 목소리를 빌려 쓰고 있다는 걸 기억해. 언젠가는 사람들이 어느 게 어느 건지 묻지도 않게 돼.
 
 130. ELIAS: Understood, sir.
     일라이어스: 알겠습니다, 장관님.

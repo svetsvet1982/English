@@ -319,7 +319,7 @@
     나디아: 둘 다요. 오늘 아침 얘기 들었어요. "상업적으로 구할 수 있는 해양 데이터."
 
 101. NADIA: Your consul general sent a readout to Ottawa at eleven-fifteen. She copied me first, as promised, and she put that phrase in quotation marks.
-    나디아: 당신네 총영사가 열한 시 15분에 오타와로 면담 결과 요약을 보냈어요. 약속대로 저한테 먼저 줬고, 그 문구엔 따옴표를 쳤더라고요.
+    나디아: 당신네 총영사가 열한 시 15분에 오타와로 면담 결과 보고서를 보냈어요. 약속대로 저한테 먼저 줬고, 그 문구엔 따옴표를 쳤더라고요.
 
 102. NADIA: Put it in writing, and then don't. That's her rule, not mine. Here's my side. Since last Thursday, the RCMP has had a phone that used to live in a glove box. Our friend charged it every night, like he was told.
     나디아: 서면으로 남기고, 그리고 남기지 마라. 제 규칙 말고 그분 규칙이죠. 제 쪽 얘기는 이래요. 지난 목요일부터 RCMP가 글러브 박스에 살던 전화기 한 대를 갖고 있어요. 우리 친구가 시킨 대로 매일 밤 충전했던 거요.

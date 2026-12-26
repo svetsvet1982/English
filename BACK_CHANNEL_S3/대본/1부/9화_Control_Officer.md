@@ -31,7 +31,7 @@
     일라이어스: 캐나다는 쉽죠. 일찍 와서 미안하다고 하는 사람들이니까.
 
 005. WHITFIELD: Funny. Put that in your readout and I'll cut it.
-    휘트필드: 재밌네요. readout에 그거 쓰면 제가 지울 거예요.
+    휘트필드: 재밌네요. 결과 보고서에 그거 쓰면 제가 지울 거예요.
 
 006. ELIAS: Noted. Then why do you look worried?
     일라이어스: 알겠습니다. 그럼 왜 걱정스러운 얼굴이세요?
@@ -49,16 +49,16 @@
     일라이어스: 그러니까 차량 행렬 달린 비자 창구네요.
 
 011. WHITFIELD: Exactly. Your TDY runs through the fifteenth. Motorcade at the airport, bilateral room on the second floor, and a written readout to me every night before midnight.
-    휘트필드: 정확해요. TDY는 15일까지예요. 공항 차량 행렬, 2층 양자회담장, 그리고 매일 밤 자정 전에 서면 readout을 저한테 내요.
+    휘트필드: 정확해요. TDY는 15일까지예요. 공항 차량 행렬, 2층 양자회담장, 그리고 매일 밤 자정 전에 서면 결과 보고서를 저한테 내요.
 
 012. ELIAS: Readout of what, exactly? I'm not going to be in the bilateral.
-    일라이어스: 정확히 무슨 readout이요? 전 양자회담장엔 안 들어가는데요.
+    일라이어스: 정확히 무슨 결과 보고요? 전 양자회담장엔 안 들어가는데요.
 
 013. WHITFIELD: Of everything outside it. Who was late, who was angry, who asked too much.
     휘트필드: 그 밖의 전부요. 누가 늦었는지, 누가 화났는지, 누가 너무 많이 물었는지.
 
 014. ELIAS: And who reads my readout?
-    일라이어스: 그럼 제 readout은 누가 읽어요?
+    일라이어스: 그럼 제 결과 보고서는 누가 읽어요?
 
 015. WHITFIELD: Me. Then the people above me. After that, I stop asking. One more thing. You know about the senator?
     휘트필드: 저요. 그다음엔 제 윗사람들. 그 뒤로는 저도 안 물어봐요. 하나 더요. 그 상원의원 얘기 들었어요?
@@ -193,7 +193,7 @@
     일라이어스: 빌려 온 거야. 캐나다 담당 의전관이야. 그 사람들 짐이랑 앙금을 들고 다녀.
 
 059. FRANK: Did you eat?
-    프랭크: 밥은 먹었냐?
+    프랭크: 밥은 먹었니?
 
 060. ELIAS: There's a buffet with eleven kinds of shrimp. I ate four.
     일라이어스: 새우 요리가 열한 가지 나오는 뷔페가 있어. 네 가지 먹었어.
@@ -220,7 +220,7 @@
     프랭크: 네가 직접 해라, 얘야. 전화기는 그러라고 있는 거야.
 
 068. ELIAS: You're right. I'll call her tonight, after the readout.
-    일라이어스: 맞아. 오늘 밤 readout 끝내고 전화할게.
+    일라이어스: 맞아. 오늘 밤 결과 보고서 끝내고 전화할게.
 
 069. FRANK: And Elias? Whatever's in that lobby, don't let it see your face.
     프랭크: 그리고 일라이어스? 그 로비에 뭐가 있든, 네 얼굴은 보여 주지 마라.
@@ -385,7 +385,7 @@
     에밀리: 데로지에 씨한테 말씀하실 거예요?
 
 123. ELIAS: It'll be in my readout tonight. She reads everything.
-    일라이어스: 오늘 밤 readout에 들어갈 거예요. 그분은 다 읽으시죠.
+    일라이어스: 오늘 밤 결과 보고서에 들어갈 거예요. 그분은 다 읽으시죠.
 
 124. CARVER: That's a good sentence, Mr. Grant. "Nobody sees a good control officer." May I buy you a drink, or does that violate something?
     카버: 좋은 문장이네요, 그랜트 씨. "좋은 의전 담당관은 아무도 못 본다." 한잔 사도 될까요, 아니면 그것도 뭔가 위반인가요?
@@ -466,7 +466,7 @@
     일라이어스: 바쁠 거예요. 캐나다는 내일 오후에 떠나요.
 
 150. CARVER: Then I'll be brief. Good night, Mr. Grant. Write a good readout. I'm sure someone will enjoy it.
-    카버: 그럼 짧게 하죠. 안녕히 주무세요, 그랜트 씨. readout 잘 쓰세요. 누군가 분명 재밌게 읽을 테니까.
+    카버: 그럼 짧게 하죠. 안녕히 주무세요, 그랜트 씨. 결과 보고서 잘 쓰세요. 누군가 분명 재밌게 읽을 테니까.
 
 
 ---

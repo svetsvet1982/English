@@ -443,25 +443,25 @@
     프랭크: 일라이어스? 메아리가 심하구나. 너 우물 속에 있니?
 
 143. ELIAS: A hotel roof in Niamey, Dad. The river's right below me, big and brown.
-    일라이어스: 니아메 호텔 옥상이에요, 아빠. 바로 아래 강이 있어요. 크고 누런 강이요.
+    일라이어스: 니아메 호텔 옥상이야, 아빠. 바로 아래 강이 있어. 크고 누런 강.
 
 144. FRANK: Did you eat?
     프랭크: 밥은 먹었니?
 
 145. ELIAS: Rice and some kind of fish. I think I said yes to a power line before I said yes to lunch.
-    일라이어스: 밥이랑 무슨 생선이요. 점심에 '예' 하기도 전에 송전선에 '예'부터 한 것 같아요.
+    일라이어스: 밥이랑 무슨 생선. 점심에 '예' 하기도 전에 송전선에 '예'부터 한 것 같아.
 
 146. FRANK: A power line. You know what my Thursday class is this week? Rural electrification. 1936. My grandmother's farm outside Xenia didn't get a bulb until 1941.
     프랭크: 송전선이라. 이번 주 내 목요일 강좌가 뭔지 아니? 농촌 전력화야. 1936년. 제니아 외곽 우리 할머니 농장엔 1941년에야 전구가 들어왔다.
 
 147. ELIAS: What did she say when it came on?
-    일라이어스: 불이 들어왔을 때 할머니가 뭐라고 하셨어요?
+    일라이어스: 불이 들어왔을 때 할머니가 뭐라고 하셨어?
 
 148. FRANK: She said, "Now I can see how dirty this kitchen is." Then she cried. Both things were true.
     프랭크: "이제 이 부엌이 얼마나 지저분한지 보이네." 그러시곤 우셨지. 둘 다 진심이었다.
 
 149. ELIAS: That's what the ledger is, Dad. A light that shows the dirt.
-    일라이어스: 장부가 그거예요, 아빠. 때를 보여 주는 불빛.
+    일라이어스: 장부가 그거야, 아빠. 때를 보여 주는 불빛.
 
 150. FRANK: Then make sure somebody cleans it, son. A light nobody acts on is just a brighter mess.
     프랭크: 그럼 누군가 치우게 해라, 아들아. 아무도 손대지 않는 불빛은 더 환한 난장판일 뿐이다.

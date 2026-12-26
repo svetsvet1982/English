@@ -198,7 +198,7 @@
     일라이어스: 아무 일 없어. 역사 선생님이 필요해서. 데저트 원. 진짜 어떻게 된 건지 얘기해 줘.
 
 061. FRANK: Did you eat?
-    프랭크: 밥은 먹었냐?
+    프랭크: 밥은 먹었니?
 
 062. ELIAS: Half a man'oushe. Nadia took the other half. Desert One, Dad.
     일라이어스: 마누셰 반쪽. 나머지 반은 나디아가 가져갔어. 데저트 원, 아빠.

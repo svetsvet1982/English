@@ -305,10 +305,10 @@
     사미라: 아버님 전화예요. 스피커로 돌릴게요. 아버님이 말씀하셔야 드실 테니까.
 
 097. FRANK: Is that Samira? Hello, Samira. Did he eat?
-    프랭크: 사미라니? 안녕, 사미라. 쟤 밥 먹었냐?
+    프랭크: 사미라니? 안녕, 사미라. 쟤 밥은 먹었니?
 
 098. SAMIRA: He's holding a spoon, Mr. Grant. That's as far as he's gotten.
-    사미라: 숟가락은 들고 계세요, 그랜트 씨. 거기까지 오셨어요.
+    사미라: 숟가락은 들고 계세요, 그랜트 선생님. 거기까지 오셨어요.
 
 099. FRANK: Senate bean soup. They've had it on the menu for over a hundred years. Eat it before it becomes a historical artifact.
     프랭크: 상원 콩 수프구나. 백 년 넘게 메뉴에 있는 거다. 유물 되기 전에 먹어라.
