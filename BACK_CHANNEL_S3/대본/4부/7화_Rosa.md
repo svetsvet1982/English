@@ -85,7 +85,7 @@
     피에르뤽: 배지 단 그분이 계속 출근하고 평소처럼 굴래요. 근데 솔직히 평소가 어땠는지 기억이 안 나요.
 
 023. ELIAS: Normal was complaining about the Canadiens' power play before nine.
-    일라이어스: 평소엔 아홉 시 전에 캐나디앵스 파워플레이 욕했잖아.
+    일라이어스: 평소엔 아홉 시 전에 카나디앵스 파워플레이 욕했잖아.
 
 024. PIERRE-LUC: Their power play is a crime scene. She brought a photo, boss. In a plastic sleeve. I couldn't look at it.
     피에르뤽: 걔네 파워플레이는 범죄 현장이죠. 그분이 사진을 가져왔어요, 보스. 비닐 커버에 넣어서요. 전 못 쳐다보겠더라고요.

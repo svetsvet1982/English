@@ -294,8 +294,8 @@
 092. PIERRE-LUC: He said once that a company is a coat. You wear it when it's cold, and you leave it on a chair when it's not.
     피에르뤽: 한 번은 회사는 코트 같은 거라고 했어요. 추울 땐 입고, 안 추우면 의자에 걸어 두고 가는 거라고.
 
-093. GLORIA: A cashmere coat, I assume.
-    글로리아: 캐시미어 코트겠죠.
+093. GLORIA: An expensive coat, I assume.
+    글로리아: 비싼 코트겠죠.
 
 094. ELIAS: Dissolving doesn't erase the records. Delaware keeps an agent, an incorporator, a date.
     일라이어스: 해산한다고 기록이 지워지진 않아요. 델라웨어엔 대리인, 설립자, 날짜가 남아요.

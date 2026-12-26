@@ -22,7 +22,7 @@
     누르: 자타르, 아니면 치즈? 새벽 한 시 반이니까 둘 다 줄게요. 자랑할 일은 아니지만.
 
 002. ELIAS: Whatever means I wasn't here, Nour. Thank you for opening.
-    일라이어스: 내가 여기 없었다는 뜻이 되는 걸로요, 누르. 문 열어 줘서 고마워요.
+    일라이어스: 내가 여기 없었던 걸로 해 주는 쪽으로요, 누르. 문 열어 줘서 고마워요.
 
 003. NOUR: The Canadian lady has three phones on my table and none of them are hers. Go.
     누르: 캐나다 아가씨가 내 탁자에 전화기를 세 대 올려놨는데, 하나도 자기 게 아니래요. 들어가요.
@@ -81,7 +81,7 @@
 021. ELIAS: Before anything else. The snow in Montreal?
     일라이어스: 다른 얘기 전에요. 몬트리올의 눈은요?
 
-022. KAMRAN: Wet, grey, and sideways. Tonight, thank God, it is only rain. It is me, Mr. Grant.
+022. KAMRAN: Wet, gray, and sideways. Tonight, thank God, it is only rain. It is me, Mr. Grant.
     캄란: 젖고, 잿빛이고, 옆으로 와요. 오늘 밤은 다행히 비뿐이고요. 저예요, 그랜트 씨.
 
 023. ELIAS: I had to ask.
@@ -475,7 +475,7 @@
 - **wheels up** — 이륙(바퀴가 활주로를 떠남). 이번 화 제목이자 석방의 순간 (060)
 - **go first / give first** — 먼저 움직이다/먼저 내주다. 교환 협상의 체면 문제 (009, 035, 043)
 - **commuted, removed** — 감형되고 추방된(대통령 사면권으로 형을 줄이고 이민 절차로 내보냄, 9화 줄리아의 설명) (008)
-- **The snow in Montreal?** — 진위 확인 질문. 정답은 "Wet, grey, and sideways." (021~022, 105)
+- **The snow in Montreal?** — 진위 확인 질문. 정답은 "Wet, gray, and sideways." (021~022, 105)
 - **Muscat names one minute.** — 중재국이 1분을 정한다. 세 번째 문의 핵심 (037)
 - **broadcast its position / transponder** — 위치 신호를 쏘다 / 응답기. 누구나 휴대폰으로 확인하는 '검증' (039, 055)
 - **Each plane can still go home until they pass each other.** — 서로 지나칠 때까진 돌아갈 수 있다 = 둘 다 이미 내준 셈 (043)

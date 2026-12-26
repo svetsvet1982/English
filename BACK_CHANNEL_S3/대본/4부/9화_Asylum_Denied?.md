@@ -12,7 +12,7 @@
 > - 전술 태그: [설득] [블러핑] [유출] [비밀]
 > - 이번 화의 핵심 표현: section 214(b) · refugee claimant / protected person / refugee travel document · prosecution vs. persecution · well-founded fear of persecution · serious nonpolitical crime · referred vs. denied · reserve decision · reviewing their exposure · dissent channel
 > - 영사 업무 장면: 캐나다 난민 신청자의 미국 방문 비자를 214(b)로 거절하고, 3월 난민 인정 뒤 '난민 여행 증명서'를 들고 오면 답이 달라진다는 길 안내, 그리고 어머니가 캐나다로 오는 다른 문(002~024) · 이민법원의 회부·비공개 포기·자격 배제 사유(030~074) · 뉘앙스 장면: prosecution(기소)과 persecution(박해) — "한 글자, 그리고 사건의 전부"(009~010, 022), 그 한 글자 오타를 글로리아가 전문에서 잡아낸다(139~141) · 헤나타: 언론의 "Asylum Denied"는 틀렸다, 회부되고 심리되고 '유보'됐을 뿐(091~094)
-> - 복선/연결: 1부 1~2화 여권 명령·부에노스아이레스·키토·오파로카 · 1부 6화 처남(파리아 수입상)·월 4만 달러 · 4부 8화 대법원 소부 공소 수리·헤나타의 I 비자 · 1부 11화·3부 11화 반대 전문 1·2 → 3통째(12/1 21:47) · 3부 12화 레나의 '코트' → 10화 · 카버 "고용주들이 노출 위험 검토 중", "15일도 검토 중" → 10화 업체 폐업, 11화 12/15 송금 끊김 · 4부 11화 앤설 "친구는 결코 청구서를 내지 않는다"
+> - 복선/연결: 1부 1~2화 여권 명령·부에노스아이레스·키토·오파로카 · 1부 6화 매부(파리아 수입상)·월 4만 달러 · 4부 8화 대법원 소부 공소 수리·헤나타의 I 비자 · 1부 11화·3부 11화 반대 전문 1·2 → 3통째(12/1 21:47) · 3부 12화 레나의 '코트' → 10화 · 카버 "고용주들이 노출 위험 검토 중", "15일도 검토 중" → 10화 업체 폐업, 11화 12/15 송금 끊김 · 4부 11화 앤설 "친구는 결코 청구서를 내지 않는다"
 
 ---
 
@@ -205,10 +205,10 @@
     몬테이루: 전 선거 운동을 승인했습니다. 선거 운동엔 납품업체가 있죠. 송장을 하나하나 읽진 않았습니다.
 
 063. LINDQVIST: One of those suppliers was paid forty thousand dollars a month by your brother-in-law's company. Did you read that invoice?
-    린드크비스트: 그 납품업체 중 하나는 당신 처남 회사에서 매달 4만 달러를 받았습니다. 그 송장은 읽었습니까?
+    린드크비스트: 그 납품업체 중 하나는 당신 매부 회사에서 매달 4만 달러를 받았습니다. 그 송장은 읽었습니까?
 
 064. MONTEIRO: My brother-in-law imports coffee. Ask him.
-    몬테이루: 내 처남은 커피를 수입합니다. 그 사람한테 물어보시오.
+    몬테이루: 내 매부는 커피를 수입합니다. 그 사람한테 물어보시오.
 
 065. LINDQVIST: Your Honor, the Department's position is that the respondent is barred. There are serious reasons to believe he committed a serious nonpolitical crime outside the United States before he arrived. Laundering money is not a political opinion.
     린드크비스트: 재판장님, 국토안보부의 입장은 피신청인이 망명 자격 배제 대상이라는 겁니다. 그가 미국에 오기 전 해외에서 중대한 비정치적 범죄를 저질렀다고 믿을 상당한 이유가 있습니다. 돈세탁은 정치적 견해가 아닙니다.

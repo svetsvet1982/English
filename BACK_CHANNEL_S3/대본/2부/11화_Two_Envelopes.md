@@ -109,7 +109,7 @@
     누르: 알아요. 지하철역 가기도 전에 전화했어요. 일주일 동안은 용서해 줄게요. 자타르, 아니면 치즈?
 
 031. ELIAS: Whatever means I wasn't here.
-    일라이어스: 내가 여기 없었다는 뜻이 되는 걸로요.
+    일라이어스: 내가 여기 없었던 걸로 해 주는 쪽으로요.
 
 032. NOUR: Too late for that. The woman from the newspaper is in the back. She ordered cheese. I'm judging her.
     누르: 그건 이미 늦었어요. 신문사 여자가 뒷방에 있어요. 치즈 시켰어요. 속으로 평가 중이에요.
@@ -264,7 +264,7 @@
 082. ELIAS: I know. But you'll know. That's enough.
     일라이어스: 알아요. 하지만 당신은 알게 되겠죠. 그거면 돼요.
 
-083. KAMRAN: No more meetings outside ICAO, we said. And no snow. Look at it. Wet, grey, and sideways. In late March.
+083. KAMRAN: No more meetings outside ICAO, we said. And no snow. Look at it. Wet, gray, and sideways. In late March.
     캄란: ICAO 밖에선 더 안 만나기로 했잖아요. 눈도 없는 데서. 이것 좀 보세요. 젖고, 잿빛이고, 옆으로 와요. 3월 말에.
 
 084. ELIAS: I promised. The sky didn't. Your dinner's still going?

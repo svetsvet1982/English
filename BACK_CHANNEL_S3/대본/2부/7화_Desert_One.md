@@ -117,7 +117,7 @@
     누르: 자타르, 아니면 치즈?
 
 034. ELIAS: Whatever means I wasn't here.
-    일라이어스: 내가 여기 없었다는 뜻이 되는 걸로요.
+    일라이어스: 내가 여기 없었던 걸로 해 주는 쪽으로요.
 
 035. NOUR: Your friend's in the back. Cheese again.
     누르: 친구분 안쪽에 계세요. 또 치즈 시키셨어요.
@@ -365,7 +365,7 @@
 116. ELIAS: The buses stopped on Sherbrooke. I walked. Montreal's having a bad day.
     일라이어스: 셔브룩 거리에서 버스가 멈췄어요. 걸어왔죠. 몬트리올이 오늘 영 아니네요.
 
-117. KAMRAN: Wet, grey, and sideways. In Tehran, the snow has the decency to stay on the mountains. Here it climbs into your shoes and stays for dinner.
+117. KAMRAN: Wet, gray, and sideways. In Tehran, the snow has the decency to stay on the mountains. Here it climbs into your shoes and stays for dinner.
     캄란: 젖고, 잿빛이고, 옆으로 와요. 테헤란에선 눈이 예의 있게 산 위에만 있어요. 여기 눈은 신발 속으로 기어들어 와서 저녁까지 먹고 가죠.
 
 118. ELIAS: You complain about the snow every single time I see you.
