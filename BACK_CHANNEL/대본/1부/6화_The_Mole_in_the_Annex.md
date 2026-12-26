@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 올드리치 에임스 (1994 체포) — 톰이 "제일 지루한 사람을 의심하라"는 교훈으로 꺼내고 일라이어스가 "지루함이 아니라 산수로 잡혔다"고 받는다. 파이크가 "난 에임스가 아니다, 에임스는 거짓말탐지기에 걸렸다"고 잘못 말하자 일라이어스가 "두 번 통과했고 돈 계산으로 잡혔다"고 바로잡는다
 > - 전술 태그: [거짓말(미끼 정보)] [배신] [공갈]
-> - 이번 화의 핵심 표현: Assume it's one of us. / That's above my pay grade. / Help me help you. / It would be a shame if… / I'm not in a position to… / You don't have to love it. You have to live with it. / Trust is a budget line.
+> - 이번 화의 핵심 표현: Boring is the best cover there is. / It's above your pay grade. / Help me help you. / It would be a shame if… / I'm not in a position to… / You don't have to love it. You have to live with it. / Trust is a budget line.
 > - 복선/연결: 5화 새벽 2:14 재출력 → 세 사람에게 서로 다른 거짓 일정 → 파이크 적발 · 파이크를 협박한 자료는 워싱턴의 신원조사 파일에만 있던 내용(ECHO 복선) · 그가 요구받은 건 '룬드 관련 문서'뿐 · 옐레나가 금요일 고래 파일에 1월 8일 밤 녹음을 숨겨 트롬쇠로 보냄 → 7화 트롬쇠
 
 ---
@@ -89,7 +89,7 @@
     사미라: 솔직하게 말해도 될까요? 지금 동료 세 명한테 거짓말하시려는 거잖아요. 그중 최소 두 명은 아무 잘못도 안 했는데.
 
 025. ELIAS: Yes. And when this is over, I'll tell the two of them myself, and they'll have every right to be furious.
-    일라이어스: 맞아요. 그리고 이게 끝나면 그 두 사람한테 내가 직접 말할 거고, 두 사람은 화낼 자격이 충분하죠.
+    일라이어스: 맞아요. 그리고 이게 끝나면 그 두 사람한테 제가 직접 말할 거고, 두 사람은 화낼 자격이 충분하죠.
 
 026. SAMIRA: That's not an answer.
     사미라: 그건 대답이 아니에요.
@@ -140,10 +140,10 @@
     갈리나: 조용히는 어려워요. 여긴 다 기록되니까요. 어디 가시는데요?
 
 042. ELIAS: Novodevichy Convent. Ten in the morning. I'm meeting someone who prefers churches to ministries.
-    일라이어스: 노보데비치 수도원이요. 오전 10시. 부처보다 교회를 좋아하는 사람을 만나요.
+    일라이어스: 노보데비치 수도원이요. 오전 10시. 관청보다 교회를 좋아하는 사람을 만나요.
 
 043. GALINA: Many people in Moscow prefer churches now. It is safer to talk to God than to the ministry.
-    갈리나: 요즘 모스크바엔 교회를 좋아하는 사람이 많아요. 부처보다 하느님한테 말하는 게 안전하거든요.
+    갈리나: 요즘 모스크바엔 교회를 좋아하는 사람이 많아요. 관청보다 하느님한테 말하는 게 안전하거든요.
 
 044. ELIAS: I'll quote you on that. Not by name.
     일라이어스: 그 말 인용할게요. 이름은 빼고요.
@@ -422,7 +422,7 @@
     파이크: 어젯밤에 수거함에 쪽지를 넣었습니다. 시간과 장소요. 죄송합니다, 특사님. 정말 죄송합니다.
 
 136. ELIAS: Don't be sorry yet. Be useful first.
-    일라이어스: 아직 미안해하지 마요. 먼저 쓸모 있어지고.
+    일라이어스: 아직 미안해하지 마요. 먼저 쓸모 있는 사람이 돼요.
 
 137. TOM: Boss. Hallway. Now.
     톰: 대장. 복도로. 지금.
@@ -476,7 +476,7 @@
 - **mole** — 두더지. 조직 안에 숨어 정보를 빼돌리는 내부 협력자 (023)
 - **off the books** — 공식 기록에 남지 않는, 비공식의 (022)
 - **from a very boring distance** — 눈에 띄지 않는 거리에서 (033)
-- **That's above my pay grade.** — 내 직급(권한)을 넘는 일이다 (051)
+- **above one's pay grade** — 내 직급(권한)을 넘는 일 / It's above your pay grade and, frankly, mine. (051)
 - **I'm not in a position to say.** — 말할 수 있는 입장이 아니다. 정중한 정보 차단 (066)
 - **tradecraft** — 첩보 기술, 공작 요령 / bad tradecraft or a message (096)
 - **Help me help you.** — 협조하면 나도 도울 수 있다는 설득 표현 (114)

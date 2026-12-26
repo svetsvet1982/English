@@ -35,7 +35,7 @@
     일라이어스: 저우야.
 
 007. TOM: Could be anybody who knows you two shared a dorm in Nanjing. Which, after the last week, is half the internet.
-    톰: 너희 둘이 난징에서 기숙사 같이 쓴 거 아는 사람이면 누구든 보낼 수 있어. 지난 일주일 지나고 나니 그건 인터넷 절반이고.
+    톰: 너희 둘이 난징에서 기숙사 같이 쓴 거 아는 사람이면 누구든 보낼 수 있어. 지난 일주일 사이에 그걸 아는 사람이 인터넷 절반이 됐고.
 
 008. ELIAS: Nobody on the internet knows what we read that year. We read Kissinger's memoirs out loud, Tom. Every night. Zhou did the voice.
     일라이어스: 우리가 그해에 뭘 읽었는지는 인터넷에 아무도 몰라. 키신저 회고록을 소리 내서 읽었거든, 톰. 매일 밤. 저우가 목소리 흉내까지 냈어.
@@ -256,7 +256,7 @@
 080. ELIAS: He'll enjoy that more than he should. And the plane?
     일라이어스: 그 친구는 지나치게 좋아할 거예요. 비행기는요?
 
-081. QURESHI: A government aircraft leaves Nur Khan air base at three-thirty. In 1971, it was called Chaklala. Same runway. You Americans love that kind of thing.
+081. QURESHI: A government aircraft leaves Nur Khan Air Base at three-thirty. In 1971, it was called Chaklala. Same runway. You Americans love that kind of thing.
     쿠레시: 정부 비행기가 3시 30분에 누르 칸 공군기지에서 떠요. 1971년엔 찰랄라라고 불렸죠. 같은 활주로예요. 미국 사람들은 그런 거 좋아하잖아요.
 
 082. ELIAS: I'm afraid I do too.
@@ -473,7 +473,7 @@
 - **need to know** — 알 필요가 있는 사람에게만 알리는 원칙 / "I'm saying need to know, and right now the list is very short." (030)
 - **escalation ladder** — 확전 사다리(대응 수위가 한 칸씩 올라가는 구조) (017)
 - **freedom-of-navigation transit** — 항행의 자유 작전에 따른 통과 항해 (014)
-- **lay out the menu** — 선택지를 쭉 펼쳐 보이다 (015)
+- **here's the menu** — 선택지를 쭉 펼쳐 보이겠다는 말 (015)
 - **eyes only** — 지정된 수신자만 열람 가능 (033)
 - **Don't say the name of the city. I don't want to have heard it.** — 상관이 '모르는 척할 여지'를 남기는 화법 (042)
 - **commit this government to nothing** — 정부를 어떤 약속에도 묶지 않다 (044)

@@ -97,7 +97,7 @@
 027. YELENA: Please.
     옐레나: 말해 줘요.
 
-028. SAMIRA: Have you heard of Venona? In 1943, the U.S. Army started trying to read Soviet cables. Because Moscow had reused some of its one-time pads, they eventually managed to decrypt part of almost three thousand messages.
+028. SAMIRA: Have you heard of Venona? In 1943, the U.S. Army started trying to read Soviet cables. Because Moscow had reused some of its one-time pads, they eventually managed to decrypt, at least in part, almost three thousand messages.
     사미라: 베노나라고 들어 보셨어요? 1943년에 미 육군이 소련 전문을 해독하려고 나섰어요. 모스크바가 일회용 난수표 일부를 재사용했기 때문에, 결국 3천 건 가까운 메시지를 부분적으로 해독할 수 있었죠.
 
 029. YELENA: Venona. I know this word. This is the program that gave your McCarthy his lists. You hunted innocent people with it.
@@ -449,7 +449,7 @@
     사미라: 베를린이 정말 가능해지면 세 번째 수를 보내겠다고 했잖아요.
 
 145. ELIAS: He didn't wait. He's opening the center and inviting me onto his home board. He's calling my bluff.
-    일라이어스: 기다리지 않았네요. 중앙을 열고 자기 홈그라운드로 나를 부르는 거예요. 내 블러핑을 확인하겠다는 거죠.
+    일라이어스: 기다리지 않았네요. 중앙을 열고 자기 홈그라운드로 저를 부르는 거예요. 제 블러핑을 확인하겠다는 거죠.
 
 146. SAMIRA: Then we're going to Moscow with a memory card, a promise to a mother, and a German prisoner who doesn't exist.
     사미라: 그럼 우린 메모리 카드 하나, 엄마한테 한 약속 하나, 그리고 존재하지도 않는 독일 죄수를 들고 모스크바에 가는 거네요.

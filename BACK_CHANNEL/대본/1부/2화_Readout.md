@@ -29,7 +29,7 @@
     헤일: 시작하기 전에, 처음 보시는 분들을 위해 소개하죠. 새 전략 담당 특사 일라이어스 그랜트입니다. 장관님 초청으로 왔고, 투표권은 없습니다.
 
 005. DORSEY: Grant. The Moscow cable guy.
-    도시: 그랜트라. 그 모스크바 전문 사건 그 사람이군.
+    도시: 그랜트라. 모스크바 전문 사건의 그 사람이군.
 
 006. ELIAS: Among other things. Good morning, Mr. Under Secretary.
     일라이어스: 그것 말고도 이것저것 했죠. 안녕하십니까, 차관님.
@@ -52,7 +52,7 @@
 012. DORSEY: Saturday we had cloud cover and a gap in satellite coverage.
     도시: 토요일엔 구름이 끼었고, 위성 감시에 공백이 있었습니다.
 
-013. ELIAS: So we know where it was four days before, and we don't know where it was on the night.
+013. ELIAS: So we know where it was four days before, and we don't know where it was that night.
     일라이어스: 그러니까 나흘 전에 어디 있었는지는 아는데, 정작 그날 밤엔 어디 있었는지 모른다는 거군요.
 
 014. DORSEY: We know what it is, and we know what it does. In my business, that's called a pattern.
@@ -170,7 +170,7 @@
     도시: 얼마나 보류합니까?
 
 052. HALE: Seventy-two hours. Bob, your démarche goes out through the chargé today, privately. And Elias, what exactly would you do with three days?
-    헤일: 72시간. 밥, 장관님 쪽 항의는 오늘 대사대리를 통해 비공개로 전달하세요. 그리고 일라이어스, 사흘이 있으면 정확히 뭘 하겠습니까?
+    헤일: 72시간. 밥, 국무부 항의는 오늘 대사대리를 통해 비공개로 전달하세요. 그리고 일라이어스, 사흘이 있으면 정확히 뭘 하겠습니까?
 
 053. ELIAS: Open a back channel. Someone senior in Moscow who can tell me, off the record, whether they're holding Lund as a bargaining chip or as a scapegoat.
     일라이어스: 비공식 채널을 열겠습니다. 룬드를 협상 카드로 잡고 있는 건지, 희생양으로 잡고 있는 건지 비공식적으로 말해 줄 수 있는 모스크바 고위급 인사요.
@@ -257,7 +257,7 @@
     사미라: 더 나빠져요. "몬트리올 유배에서 소환된 일라이어스 그랜트는 '케이블엔 보낸 사람 주소가 안 붙어 있다'고 주장하며 제3국에서 크렘린과의 비밀 채널을 제안했다."
 
 081. ELIAS: Those were my words. Exactly my words.
-    일라이어스: 내가 한 말이에요. 토씨 하나 안 틀리고.
+    일라이어스: 제가 한 말이에요. 토씨 하나 안 틀리고.
 
 082. SAMIRA: The meeting ended at 8:52. The story went live at 9:41. That's forty-nine minutes, and she still had time to call for comment.
     사미라: 회의는 8시 52분에 끝났어요. 기사는 9시 41분에 떴고요. 49분이에요. 그런데도 논평 요청 전화를 할 시간까지 있었네요.
@@ -269,13 +269,13 @@
     사미라: 여긴 아무도 못 받았어요. 마지막 줄에 '국무부는 응답하지 않았다'고 돼 있어요. 애초에 응답을 원하지 않았다는 거죠.
 
 085. ELIAS: There were nine people at that table, plus two note-takers. One of them picked up a phone before I'd even made it back to Foggy Bottom.
-    일라이어스: 그 테이블엔 아홉 명이 있었고, 기록 담당이 두 명 더 있었어요. 그중 누군가가 내가 포기 바텀에 돌아오기도 전에 전화기를 들었어요.
+    일라이어스: 그 테이블엔 아홉 명이 있었고, 기록 담당이 두 명 더 있었어요. 그중 누군가가 제가 포기 바텀에 돌아오기도 전에 전화기를 들었어요.
 
 086. SAMIRA: Your phone's ringing. Unlisted number. Should I tell them you're in a meeting?
     사미라: 전화 와요. 발신자 표시 없음이에요. 회의 중이라고 할까요?
 
 087. ELIAS: No, I'll take it. This is Grant.
-    일라이어스: 아니요, 내가 받을게요. 그랜트입니다.
+    일라이어스: 아니요, 제가 받을게요. 그랜트입니다.
 
 088. LENA: Mr. Grant, Lena Voss, Washington Sentinel. I'm calling to give you a chance to respond.
     레나: 그랜트 씨, <워싱턴 센티널>의 레나 보스예요. 해명할 기회를 드리려고 전화했어요.
@@ -395,10 +395,10 @@
     캘러웨이: 그리고 그랜트. <센티널>에서 헬싱키 얘기를 읽게 되면, 난 조사 결과 안 기다려. 결과를 가져와.
 
 127. MAGGIE: Walk with me a minute. Don't take Bob personally. He's scared, and when he's scared, he looks for the nearest person with a history.
-    매기: 잠깐 같이 걷자. 밥 말은 마음에 담아 두지 마. 겁먹은 거야. 겁먹으면 제일 가까이 있는 전과자부터 찾거든.
+    매기: 잠깐 같이 걷자. 밥 말은 마음에 담아 두지 마. 겁먹은 거야. 겁먹으면 제일 가까이 있는 '전력 있는 사람'부터 찾거든.
 
 128. ELIAS: In most rooms, I'm the nearest person with a history.
-    일라이어스: 대부분의 방에서 제일 가까운 전과자는 저죠.
+    일라이어스: 대부분의 방에서 제일 가까운 '전력 있는 사람'은 저죠.
 
 129. MAGGIE: Then make it useful. Did you notice how fast it came out?
     매기: 그럼 그걸 쓸모 있게 만들어. 얼마나 빨리 나왔는지 봤어?

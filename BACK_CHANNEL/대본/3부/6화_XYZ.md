@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 6화 · 서사 기능: 공갈과 역공갈 · 사미라 무죄의 첫 조각 · 7화(바이크소 해법)로 넘어가는 다리
-> - 배경: 브뤼셀 NATO 본부, 잉그리드의 사무실과 복도(2028년 10월 19일 목요일 아침, 4조 협의 직전, 바이크소 사태 19일째) → 같은 날 저녁 브뤼셀 미드역 플랫폼(로지·사미라와 전화) → 10월 20일 금요일 오후 파리 6구 와인 가게 지하 저장고 → 같은 날 밤 파리 미국 대사관 보안 회의실
+> - 배경: 브뤼셀 NATO 본부, 잉그리드의 사무실과 복도(2028년 10월 19일 목요일 아침, 4조 협의 직전, 바이크소 사태 19일째) → 같은 날 저녁 브뤼셀 미디역 플랫폼(로지·사미라와 전화) → 10월 20일 금요일 오후 파리 6구 와인 가게 지하 저장고 → 같은 날 밤 파리 미국 대사관 보안 회의실
 > - 등장인물: 일라이어스 그랜트, 잉그리드 할보르센, 카드리 탐, 로지 그랜트(전화), 사미라 하다드(전화), 톰 레예스, 장뤽 마르샹(MARCHAND), 캐런 오스트롭스키 FBI 특별수사관(전화), 매기 홀러웨이(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: XYZ 사건 (1797–98) — 로지가 역사 수업 숙제로 꺼내며 "X, Y, Z가 애덤스를 매수하려 했다"고 잘못 말하자 일라이어스가 바로잡고, 일라이어스가 마르샹에게 "애덤스는 뇌물 요구를 공개로 받아쳤다"며 역공의 근거로 쓴다. 마르샹은 "애덤스는 1800년 선거에서 졌다"고 받아치고, 일라이어스는 '1800년 프랑스와의 평화' 묘비명으로 맞선다
 > - 전술 태그: [공갈] [역공갈] [블러핑] [거짓말] [설득] [유출]
-> - 이번 화의 핵심 표현: Article Four consultations / collective defense / attribution / intercept / strategic autonomy / off-ramp / Not a sixpence. / I'd hate for this to end up on the wrong desk.
+> - 이번 화의 핵심 표현: Article Four consultations / collective defense / legal attaché / ransom / off-ramp / Not a sixpence. / I'd hate for it to end up on the wrong desk.
 > - 복선/연결: 4화 일라이어스의 거짓 약속("장관이 에어롤리스 지지")을 마르샹이 브뤼셀에서 써먹음 · 5화 '값이 올랐다' · 2쪽 = 파일 작성 시각(9월 27일 16:02, 사미라는 회의 중) → 11화 무죄 입증의 첫 조각 · 마르샹이 '3쪽'(반출 이후 경로)을 남겨 둠 · 벨기에 컨설팅 회사가 값을 두 배로 올림(10화 메리디언) · 일라이어스가 매기에게 2쪽을 숨김 · 카드리의 증원 요구 → 7화
 
 ---
@@ -239,7 +239,7 @@
     일라이어스: 계단 위에 있어. 한 시간 안에 내가 안 올라오면 비싼 걸로 하나 사.
 
 075. MARCHAND: Monsieur Grant, welcome to my cousin's cellar. Eleven thousand bottles, and not one microphone. The bottles would be insulted.
-    마르샹: 그랜트 씨, 제 사촌의 저장고에 오신 걸 환영해요. 만천 병이 있는데 마이크는 하나도 없어요. 병들이 모욕감을 느낄 테니까요.
+    마르샹: 그랜트 씨, 제 사촌의 저장고에 오신 걸 환영해요. 1만 1천 병이 있는데 마이크는 하나도 없어요. 병들이 모욕감을 느낄 테니까요.
 
 076. ELIAS: You've been busy in Brussels. Your ambassador has been telling thirty-two delegations that I support Aérolys.
     일라이어스: 브뤼셀에서 바쁘셨더군요. 대사께서 32개 대표단에 제가 에어롤리스를 지지한다고 말하고 다니세요.
@@ -385,11 +385,11 @@
 123. ELIAS: Then let me buy something smaller. The consultancy with the Belgian address. Have they been back?
     일라이어스: 그럼 더 작은 걸 하나 사죠. 벨기에 주소의 그 컨설팅 회사요. 다시 찾아왔어요?
 
-124. MARCHAND: Yesterday. They doubled the offer. Eight hundred thousand. Your assistant's name in the newspaper made them very nervous about my cellar.
-    마르샹: 어제요. 제안을 두 배로 올렸어요. 80만. 보좌관 이름이 신문에 나니까 제 저장고가 아주 신경 쓰였나 봐요.
+124. MARCHAND: On Wednesday. They doubled the offer. Eight hundred thousand. Your assistant's name in the newspaper made them very nervous about my cellar.
+    마르샹: 수요일에요. 제안을 두 배로 올렸어요. 80만. 보좌관 이름이 신문에 나니까 제 저장고가 아주 신경 쓰였나 봐요.
 
-125. ELIAS: People who want it buried just got more desperate the day she was blamed. That tells me who benefits.
-    일라이어스: 그걸 묻고 싶은 사람들이 그녀가 지목된 날 더 다급해졌다. 그걸 보면 누가 이득을 보는지 알겠네요.
+125. ELIAS: The people who want it buried got more desperate after she was blamed. That tells me who benefits.
+    일라이어스: 그걸 묻어 버리고 싶은 사람들이 그녀가 지목된 뒤로 더 다급해졌어요. 그걸 보면 누가 이득을 보는지 알겠네요.
 
 126. MARCHAND: It tells you who's frightened. Not always the same thing. Will you take some wine for the road?
     마르샹: 누가 겁먹었는지를 알려 주는 거죠. 그게 늘 같은 건 아니에요. 가시는 길에 와인 한 병 가져가실래요?
@@ -410,7 +410,7 @@
     톰: 빈손으로 올라왔네. 아주 나쁘거나 아주 좋거나 둘 중 하나겠다.
 
 132. ELIAS: It's in my pocket. One page. She didn't write the cable, Tom. She was sitting next to me when it was born.
-    일라이어스: 주머니에 있어. 한 장. 그녀가 그 전문을 쓰지 않았어, 톰. 그게 태어날 때 내 옆에 앉아 있었어.
+    일라이어스: 주머니에 있어. 한 장. 그녀는 그 전문을 안 썼어, 톰. 그게 태어날 때 내 옆에 앉아 있었어.
 
 133. TOM: Did you pay for it?
     톰: 돈 냈어?
@@ -425,7 +425,7 @@
     오스트롭스키: 그랜트 씨, 그 종이 읽었어요. 흥미롭네요. 하다드 씨가 그 문서를 작성하지 않았다는 걸 시사해요.
 
 137. ELIAS: It proves she was in a room with nine witnesses while somebody else wrote it.
-    일라이어스: 다른 누군가가 그걸 쓰는 동안 그녀가 증인 아홉 명이랑 한방에 있었다는 걸 증명하죠.
+    일라이어스: 다른 누군가가 그걸 쓰는 동안 그녀가 증인 아홉 명이랑 한 방에 있었다는 걸 증명하죠.
 
 138. OSTROWSKI: It proves the author wasn't her. It doesn't tell me who walked it out of the building on Friday night. A courier doesn't need to be an author.
     오스트롭스키: 작성자가 그녀가 아니라는 걸 증명하죠. 금요일 밤에 누가 그걸 건물 밖으로 들고 나갔는지는 말해 주지 않아요. 전달자가 작성자일 필요는 없으니까요.

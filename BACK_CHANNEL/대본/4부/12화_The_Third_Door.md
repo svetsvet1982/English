@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 쿠바 미사일 위기 '첫 번째 편지에 답하고 두 번째는 무시하라' (1962) — 매기가 "넌 내 두 번째 편지는 못 본 척하고 첫 번째에만 답한다"고 쏘아붙이자, 일라이어스는 "케네디가 답한 건 흐루쇼프에게 퇴로를 남긴 편지였다"며 그것을 체면을 지키는 출구로 되돌린다 · 데이턴 협정 (1995) — 프랭크가 박물관에서 로지에게 "3주 만에 해결한 게 아니라 3주 만에 전쟁을 멈춘 것"이라고 바로잡는다. 매기의 진주만·스푸트니크 논리("이 나라는 겁먹어야 움직인다")는 일라이어스가 "진주만은 우리 건물 안에서 꾸며진 게 아니었다"고 반박한다
 > - 전술 태그: [블러핑] [설득] [배신의 결말] [비밀]
-> - 이번 화의 핵심 표현: face-saving / plea deal / first through the door / "History doesn't remember the polite." / "Every crisis I made, you solved." / "I'm recording this." / "Never negotiate on an empty stomach with a full glass." / "There's always a third door."
+> - 이번 화의 핵심 표현: face-saving / plea agreement / through the front door / "History doesn't remember the polite." / "Every crisis I made, you solved." / "I'm recording this." / "Never negotiate on an empty stomach with a full glass." / "There's always a third door."
 > - 복선/연결: 1부 1화 글리니케 엽서(뒷면 "The bridge only works if both sides can walk off it.") · 3부 4화 엄마의 규칙 · 3부 8화 파쇄된 카나리아 사본 · 3부 12화 열람 기록·공용 출입증·피칸 파이 · 10화 프랭크의 감사 카드, '헬싱키 때부터 아껴 둔 술', 레나의 '한 줄' · 11화 케인의 3월 5일 면담 · 3부 11화 앰버 실드(5월) · 1부 12화 "Trust, but verify… Especially at home." · 체스(7화 일라이어스 흑 11수 → 드미트리의 12수 차례에 무승부 제안·수락)
 
 ---
@@ -29,7 +29,7 @@
     일라이어스: 그대로네요. 같은 책, 같은 의자. 아무도 안 두는 그 체스판도.
 
 005. MAGGIE: My late husband played. I just dust it. Sit. There's pecan pie from the bakery on P Street, the same one I sent your father.
-    매기: 죽은 남편이 뒀지. 난 먼지만 털고. 앉아. P 스트리트 빵집에서 산 피칸 파이 있어. 네 아버님께 보낸 그 가게 거야.
+    매기: 세상 떠난 남편이 뒀지. 난 먼지만 털고. 앉아. P 스트리트 빵집에서 산 피칸 파이 있어. 네 아버님께 보낸 그 가게 거야.
 
 006. ELIAS: Lou makes it better. Don't tell him I said so.
     일라이어스: 루가 더 잘 만들어요. 제가 그랬다고 루한텐 말하지 마세요.
@@ -125,7 +125,7 @@
     일라이어스: 직접 말씀하시는 걸 들으러 왔어요. 한 번만, 소리 내서.
 
 037. MAGGIE: Then I'll say it. Yes. The Off-Ramps cable was mine. The Brazil file, the forged cable, the timing of every one. I designed it. Victor's people built it.
-    매기: 그럼 말해 줄게. 그래. 「출구」 전문은 내가 했어. 브라질 문건도, 가짜 전문도, 하나하나의 타이밍도. 설계는 내가 했고, 만든 건 빅터네 사람들이야.
+    매기: 그럼 말해 줄게. 그래. 「출구」 전문은 내가 흘렸어. 브라질 문건도, 가짜 전문도, 하나하나의 타이밍도. 설계는 내가 했고, 만든 건 빅터네 사람들이야.
 
 038. ELIAS: Why?
     일라이어스: 왜요?
@@ -197,13 +197,13 @@
     일라이어스: 부장관님은 누군가 풀 수 있는 위기를 원하셨잖아요. 대만 봉쇄는 누가 풀 수 있는 위기가 아니에요. 보도자료 딸린 전쟁이죠.
 
 061. MAGGIE: Victor came to me in October with Orbis Lens. A satellite report, a blockade that didn't exist, seventy-two hours. I told him no. I told him China was the one door we could never close again.
-    매기: 빅터가 10월에 Orbis Lens를 들고 나를 찾아왔어. 위성 보고서, 있지도 않은 봉쇄, 72시간. 난 안 된다고 했어. 중국은 한번 열면 다시는 못 닫는 문이라고.
+    매기: 빅터가 10월에 오르비스 렌즈를 들고 나를 찾아왔어. 위성 보고서, 있지도 않은 봉쇄, 72시간. 난 안 된다고 했어. 중국은 한번 열면 다시는 못 닫는 문이라고.
 
 062. ELIAS: And he did it anyway.
     일라이어스: 그런데도 그는 해 버렸고요.
 
-063. MAGGIE: The night the P-8 went down, I sat in the Ops Center and understood that the leash had been in his hand for a long time. Not mine. So I called the only person I knew could stop it.
-    매기: P-8이 내려앉던 밤, 작전센터에 앉아서 깨달았어. 목줄은 오래전부터 내 손이 아니라 그 사람 손에 있었다는 걸. 그래서 그걸 멈출 수 있다고 내가 아는 단 한 사람한테 전화했지.
+063. MAGGIE: The night the P-8 was forced down, I sat in the Ops Center and understood that the leash had been in his hand for a long time. Not mine. So I called the only person I knew could stop it.
+    매기: P-8이 강제로 내려앉던 밤, 작전센터에 앉아서 깨달았어. 목줄은 오래전부터 내 손이 아니라 그 사람 손에 있었다는 걸. 그래서 그걸 멈출 수 있다고 내가 아는 단 한 사람한테 전화했지.
 
 064. ELIAS: "You're the only one I trust."
     일라이어스: "내가 믿는 사람은 너뿐이야."

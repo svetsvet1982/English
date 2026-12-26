@@ -59,7 +59,7 @@
     일라이어스: 그 라디오 채널 하나밖에 안 잡혔잖아. 매일 밤 경극.
 
 015. ZHOU: You learned more Chinese from that opera than from your teachers. Elias, listen. I took a risk with that card. In my ministry, they call me "the American roommate." It isn't a compliment.
-    저우: 넌 선생님들보다 그 경극한테서 중국어를 더 배웠지. 일라이어스, 잘 들어. 나 그 카드로 모험한 거야. 우리 외교부에선 날 '미국인 룸메이트'라고 불러. 칭찬 아니야.
+    저우: 넌 선생님들보다 그 경극에서 중국어를 더 배웠지. 일라이어스, 잘 들어. 나 그 카드로 모험한 거야. 우리 외교부에선 날 '미국인 룸메이트'라고 불러. 칭찬 아니야.
 
 016. ELIAS: I know what that costs you.
     일라이어스: 그게 너한테 얼마나 비싼 건지 알아.
@@ -167,7 +167,7 @@
     멍: 그럼 왜 왔습니까?
 
 051. ELIAS: Because I can give you one thing that needs no signature and no promise. Lieutenant Commander Brooks saw your pilot's parachute open.
-    일라이어스: 서명도 약속도 필요 없는 걸 하나 드릴 수 있어서요. 브룩스 소령이 귀국 조종사의 낙하산이 펴지는 걸 봤습니다.
+    일라이어스: 서명도 약속도 필요 없는 걸 하나 드릴 수 있어서요. 브룩스 소령이 귀국 측 조종사의 낙하산이 펴지는 걸 봤습니다.
 
 052. MENG: We know there was a parachute.
     멍: 낙하산이 있었다는 건 압니다.
@@ -179,7 +179,7 @@
     멍: 당신네 승무원은 착륙 전에 장비를 파기했습니다. 확인했습니다.
 
 055. ELIAS: Most of it. Not the navigator's notebook, and not the radio call they made to our people before they turned for Lingshui.
-    일라이어스: 대부분은요. 항법사 수첩은 아니었고, 링수이로 기수를 돌리기 전에 우리 쪽에 한 무전도 아니었습니다.
+    일라이어스: 대부분은요. 항법사 수첩은 남았고, 링수이로 기수를 돌리기 전에 우리 쪽에 보낸 무전도 남아 있습니다.
 
 056. MENG: Then give it.
     멍: 그럼 내놓으십시오.

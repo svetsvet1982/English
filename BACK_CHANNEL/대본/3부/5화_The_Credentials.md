@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 로젠버그 사건 (1950–53)과 매카시 시대 — FBI 요원이 "로젠버그도 누명이라더니 베노나가 증명했다"고 몰아붙이자 일라이어스가 "베노나가 말한 건 줄리어스지 에설이 아니다"라고 반박하고, 프랭크가 데이비드 그린글래스의 위증(2001년 시인)과 매카시의 '명단'으로 "공포가 커지면 사람들은 세부를 묻지 않는다"고 경고·위로한다
 > - 전술 태그: [배신(누명)] [유출] [설득] [비밀] [공갈]
-> - 이번 화의 핵심 표현: credentials / attribution / counterintelligence / suspended pending review / chain of custody / Article Four consultations / I'm not in a position to… / What kind of pie?
+> - 이번 화의 핵심 표현: credentials / counterintelligence / suspended pending review / on the record / off the record / Article Four consultations / I'm not in a position to… / What kind of pie?
 > - 복선/연결: 4화 단말기 OPS-ANX-07, 9월 29일 23:14 → 계정 주인은 사미라 · 4화 밴크로프트(옆 책상의 첩자) · 사미라 알리바이는 일부만 증명됨 → 11화 무죄 입증 · 사미라 목록(호텔 편지지)이 일라이어스에게 → 8화 카나리아 트랩 · 레나가 FBI 면담 종료 전에 ECHO 경로로 결과를 받음 · 마르샹의 '2쪽' 가격 인상 → 6화
 
 ---
@@ -199,7 +199,7 @@
 061. ELIAS: If you were ECHO, you'd be the first leaker in history to keep a diary of her own crimes.
     일라이어스: 당신이 ECHO라면, 자기 범행 일기를 쓰는 역사상 첫 유출자일 거예요.
 
-062. SAMIRA: Or the cleverest one. That's what they'll say about the list too. Everything I did right now looks like something I'd do if I were guilty.
+062. SAMIRA: Or the cleverest one. That's what they'll say about the list too. Every right thing I did now looks like something I'd do if I were guilty.
     사미라: 아니면 제일 영리한 유출자거나요. 그 목록도 그렇게 말할 거예요. 제가 잘한 건 전부 이제 유죄인 사람이 할 법한 짓으로 보여요.
 
 063. ELIAS: Is there anything else I should know before the FBI asks me?
@@ -235,8 +235,8 @@
 073. TOM: Probably. Trust is a budget line, kid. I just moved some money around.
     톰: 아마도. 신뢰도 예산 항목이야, 꼬맹이. 돈 좀 옮겼을 뿐이야.
 
-074. ELIAS: Two years ago you were writing reports about me.
-    일라이어스: 2년 전엔 나에 대한 보고서를 쓰고 있었잖아.
+074. ELIAS: A few months ago you were writing reports about me.
+    일라이어스: 몇 달 전만 해도 나에 대한 보고서를 쓰고 있었잖아.
 
 075. TOM: I was told to watch you, man. I never got told to stop. So I watched. And what I saw was two people trying to catch a leak, not be one.
     톰: 대장을 감시하라는 지시를 받았지. 그만하라는 지시는 못 받았고. 그래서 계속 봤어. 그리고 내가 본 건 유출자가 되려는 게 아니라 유출을 잡으려는 두 사람이었어.
@@ -347,7 +347,7 @@
     일라이어스: "국무부 보좌관 인증 정보, NATO 위조 전문과 연결." 오늘 오후 4시 12분. 당신 기사예요?
 
 111. LENA: My byline, my editor's adjectives. I kept her name out. He put in "a thirty-one-year-old special assistant in the envoy's office." Which is her name, just spelled differently.
-    레나: 제 이름이고, 형용사는 편집장 거예요. 이름은 제가 뺐어요. 편집장이 "특사실의 31세 특별보좌관"을 넣었죠. 그게 그녀 이름이에요. 철자만 다를 뿐.
+    레나: 내 이름이고, 형용사는 편집장 거예요. 이름은 내가 뺐어요. 편집장이 "특사실의 31세 특별보좌관"을 넣었죠. 그게 그녀 이름이에요. 철자만 다를 뿐.
 
 112. ELIAS: When did your source send it?
     일라이어스: 취재원이 언제 보냈어요?
@@ -398,7 +398,7 @@
     레나: 저널리즘은 그렇게 돌아가지 않아요.
 
 128. ELIAS: It's not how it worked. I'm asking about how it works from now on.
-    일라이어스: 그렇게 돌아가지 않았던 거죠. 난 지금부터 어떻게 돌아갈지를 묻는 거예요.
+    일라이어스: 지금까진 그랬죠. 난 지금부터 어떻게 돌아갈지를 묻는 거예요.
 
 129. FRANK: Elias. Did you eat?
     프랭크: 일라이어스. 밥은 먹었니?

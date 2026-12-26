@@ -71,7 +71,7 @@
     사미라: 두 블록 남았어요. 아직 인도 위에 있을 때 솔직하게 말해도 돼요?
 
 019. ELIAS: Go ahead. It's too cold for diplomacy anyway.
-    일라이어스: 해요. 어차피 외교하기엔 너무 추워요.
+    일라이어스: 말해 봐요. 어차피 외교하기엔 너무 추워요.
 
 020. SAMIRA: Moscow will want a trade, and there's only one name on their list. Anatoly Zorin, GRU, serving twelve years in Germany for running a sabotage network against rail lines.
     사미라: 모스크바는 맞교환을 원할 거고, 그쪽 명단엔 이름이 하나뿐이에요. 아나톨리 조린. GRU 소속이고, 철도망 파괴 공작 조직을 운영한 혐의로 독일에서 12년 형을 살고 있어요.
@@ -89,7 +89,7 @@
     사미라: 아니면 정말, 정말 진심일 때도요. 우린 독일한테 물어보지도 않았어요. 워싱턴에선 아무도요.
 
 025. ELIAS: Then we don't know they'll say no.
-    일라이어스: 그럼 거절할지 모르는 거네요.
+    일라이어스: 그럼 거절할지 어떨지도 모르는 거네요.
 
 026. SAMIRA: That's not how knowing works.
     사미라: 안다는 건 그렇게 하는 게 아니에요.
@@ -101,7 +101,7 @@
     사미라: 체스 클럽이네요. 당연히 체스 클럽을 골랐겠죠.
 
 029. ELIAS: Wait downstairs. If I'm not out in two hours, call the embassy and tell them I lost.
-    일라이어스: 아래층에서 기다려요. 두 시간 안에 안 나오면 대사관에 전화해서 내가 졌다고 전해요.
+    일라이어스: 아래층에서 기다려요. 두 시간 안에 안 나오면 대사관에 전화해서 제가 졌다고 전해요.
 
 030. SAMIRA: Lost the game, or lost the man in Murmansk?
     사미라: 체스에 졌다고요, 아니면 무르만스크의 그 사람을 잃었다고요?
@@ -395,7 +395,7 @@
     사미라: 그 사람한테 거짓말하셨잖아요, 일라이어스. 대놓고요. 그리고 그 사람도 거짓말인 거 알았고요.
 
 127. ELIAS: He suspected. There's a difference, and that difference is exactly the space I needed to work in.
-    일라이어스: 의심한 거죠. 차이가 있어요. 그 차이가 바로 내가 일할 공간이었고요.
+    일라이어스: 의심한 거죠. 차이가 있어요. 그 차이가 바로 제가 일할 공간이었고요.
 
 128. SAMIRA: John Scali called Feklisov's last move a "stinking double cross." I'd rather nobody said that about us in March.
     사미라: 존 스칼리는 페클리소프의 마지막 수를 "더러운 배신"이라고 불렀어요. 3월에 누가 우리 보고 그런 말 안 했으면 좋겠어요.
@@ -403,8 +403,8 @@
 129. ELIAS: You've been reading about 1962.
     일라이어스: 1962년 공부했군요.
 
-130. SAMIRA: Your father isn't the only one who does homework. Scali said it the day after Khrushchev sent a second letter with tougher terms. Changing the deal in the middle nearly wrecked everything.
-    사미라: 숙제하는 사람이 특사님 아버지만 있는 건 아니에요. 스칼리가 그 말을 한 건, 흐루쇼프가 더 강경한 조건을 담은 두 번째 편지를 보낸 다음 날이었어요. 중간에 거래를 바꾼 게 모든 걸 망칠 뻔했죠.
+130. SAMIRA: Your father isn't the only one who does homework. Scali said it the day Khrushchev sent a second letter with tougher terms. Changing the deal in the middle nearly wrecked everything.
+    사미라: 숙제하는 사람이 특사님 아버지만 있는 건 아니에요. 스칼리가 그 말을 한 건, 흐루쇼프가 더 강경한 조건을 담은 두 번째 편지를 보낸 날이었어요. 중간에 거래를 바꾼 게 모든 걸 망칠 뻔했죠.
 
 131. ELIAS: Then we'd better make sure we don't change ours. We just need to find something real to put in Zorin's place.
     일라이어스: 그럼 우린 우리 거래를 안 바꾸게 확실히 해야겠네요. 조린 자리에 넣을 진짜 무언가를 찾기만 하면 돼요.
@@ -419,15 +419,15 @@
     사미라: 봉투네요. 이름은 없어요. 러시아어 손글씨예요. "레닌그라드 할머니처럼 러시아어를 하는 여자분께."
 
 135. ELIAS: Someone's been listening to you at breakfast. What does it say?
-    일라이어스: 누가 아침 먹을 때 사미라 말을 듣고 있었네요. 뭐라고 써 있어요?
+    일라이어스: 누가 아침 먹을 때 사미라 말을 듣고 있었네요. 뭐라고 쓰여 있어요?
 
 136. SAMIRA: "Your navy is looking at the wrong ship. Sunday, ten o'clock, the basement of the church on Kallio hill. Come alone. I am a scientist. I count things."
     사미라: "당신네 해군은 엉뚱한 배를 보고 있어요. 일요일 10시, 칼리오 언덕 교회 지하. 혼자 오세요. 난 과학자예요. 세는 게 일이죠."
 
-137. ELIAS: It could be a trap. The FSB has been sending notes like that to American diplomats since before the Wall came down.
-    일라이어스: 함정일 수도 있어요. FSB는 베를린 장벽이 무너지기 전부터 미국 외교관들한테 그런 쪽지를 보내 왔어요.
+137. ELIAS: It could be a trap. Moscow has been sending notes like that to American diplomats since before the Wall came down.
+    일라이어스: 함정일 수도 있어요. 모스크바는 베를린 장벽이 무너지기 전부터 미국 외교관들한테 그런 쪽지를 보내 왔어요.
 
-138. SAMIRA: Or it could be the only person in Helsinki who actually knows what happened on Saturday night.
+138. SAMIRA: Or it could be the only person in Helsinki who actually knows what happened last Saturday night.
     사미라: 아니면 지난 토요일 밤에 실제로 무슨 일이 있었는지 아는, 헬싱키에서 유일한 사람일 수도 있죠.
 
 139. ELIAS: "Wrong ship." Whoever wrote this knows about the Severny Veter, and that slide never left the Situation Room.
@@ -455,7 +455,7 @@
     사미라: 글씨체요. 그리고 다른 여자한테 '레닌그라드 할머니' 같다고 하면서 칭찬으로 하는 건 여자밖에 없어요.
 
 147. ELIAS: All right. You go in, and I'll be across the street. But this doesn't go to Washington. Not in a cable, not in an email, not to the Secretary.
-    일라이어스: 좋아요. 사미라 씨가 들어가고, 난 길 건너에 있을게요. 하지만 이건 워싱턴에 안 보내요. 전문으로도, 이메일로도, 장관님한테도.
+    일라이어스: 좋아요. 사미라 씨가 들어가고, 전 길 건너에 있을게요. 하지만 이건 워싱턴에 안 보내요. 전문으로도, 이메일로도, 장관님한테도.
 
 148. SAMIRA: You just promised him no more surprises.
     사미라: 방금 장관님한테 더는 깜짝 놀랄 일 없게 하겠다고 약속하셨잖아요.
@@ -474,7 +474,7 @@
 - **back channel** — 공식 경로 밖의 비공식 소통선 / the most famous back channel of the Cold War (012)
 - **persona non grata** — 기피 인물(외교관 추방 사유) / I'd be obliged to declare you persona non grata (040)
 - **I can't prove a negative.** — 없는 일을 증명할 수는 없다 (048)
-- **I'll deny telling you.** — 비공식 정보를 흘릴 때의 안전장치 (054)
+- **…that I will deny telling you** — 비공식 정보를 흘릴 때의 안전장치 (054)
 - **What would it take for…?** — 조건을 묻는 협상 표현 (065)
 - **sovereign country / sovereignty** — 주권 국가 / 주권 (067, 068)
 - **It's possible.** — 확약도 거절도 아닌 블러핑의 전형. 권한 없이 시간을 버는 말 (071)

@@ -47,7 +47,7 @@
     일라이어스: 이제 괜찮다는 것밖에요. 물어봐 주셔서 감사합니다.
 
 011. MAGGIE: You touched your nose. You've done that since your first year. Your mother would have called it a tell. I call it a compliment, because you only do it when lying to people who matter.
-    매기: 너 코 만졌다. 첫해부터 그랬지. 네 어머니라면 버릇이라고 했겠지만, 난 칭찬으로 받을게. 넌 중요한 사람한테 거짓말할 때만 그러니까.
+    매기: 너 코 만졌다. 첫해부터 그랬지. 네 어머니라면 티 나는 버릇이라고 했겠지만, 난 칭찬으로 받을게. 넌 중요한 사람한테 거짓말할 때만 그러니까.
 
 012. ELIAS: Then take it as a compliment.
     일라이어스: 그럼 칭찬으로 받으세요.
@@ -77,7 +77,7 @@
     일라이어스: 진료 기록이요. 누군가 제가 안 아팠다고 생각하는군요.
 
 021. MAGGIE: Somebody is building a hearing. A letter today, a subpoena in January. That's the usual escalation ladder on the Hill, and Dale Pruitt has never skipped a rung.
-    매기: 누군가 청문회를 짓고 있는 거야. 오늘은 서한, 1월엔 소환장. 의회의 흔한 확전 사다리지. 데일 프루잇은 한 칸도 건너뛴 적이 없어.
+    매기: 누군가 청문회를 준비하고 있는 거야. 오늘은 서한, 1월엔 소환장. 의회의 흔한 확전 사다리지. 데일 프루잇은 한 칸도 건너뛴 적이 없어.
 
 022. ELIAS: Who told him to ask?
     일라이어스: 누가 그 사람한테 물어보라고 했을까요?
@@ -116,7 +116,7 @@
     매기: 그리고 그 이틀을 어떻게 보냈는지 말해 줄 준비가 되면, 내 문은 열려 있어. 늘 그랬어. 내가 그러라고 있는 사람이야.
 
 034. INTERN: Hi! Rosie Grant? Ethan Marsh, Youth Policy Wire. I emailed your club. Five minutes?
-    인턴: 안녕! 로지 그랜트 맞죠? 이선 마시예요, 유스 폴리시 와이어. 동아리에 이메일 보냈는데. 5분만 돼요?
+    인턴: 안녕하세요! 로지 그랜트 맞죠? 이선 마시예요, 유스 폴리시 와이어. 동아리에 이메일 보냈는데. 5분만 돼요?
 
 035. ROSIE: Oh, hi. Sure. I have committee at noon. Is this for a podcast or a website?
     로지: 아, 안녕하세요. 네. 12시에 위원회 있어요. 팟캐스트예요, 웹사이트예요?
@@ -224,7 +224,7 @@
     로지: 엄마, 그거 아빠 때문이야?
 
 070. JULIA: It was about somebody who wants to know where your father sleeps. Go. Be Indonesia. Be annoyed at everybody.
-    줄리아: 네 아빠가 어디서 자는지 알고 싶어 하는 누군가 때문이야. 가. 인도네시아 해. 다들한테 짜증 내고.
+    줄리아: 네 아빠가 어디서 자는지 알고 싶어 하는 누군가 때문이야. 가. 인도네시아 해. 모두한테 짜증 내고.
 
 071. TOM: "Youth Policy Wire." Domain registered November twenty-third, two days after the collision. Paid with a prepaid card. The website has six articles, all copied from real student papers.
     톰: '유스 폴리시 와이어.' 도메인은 11월 23일에 등록됐어. 충돌 이틀 뒤. 선불카드로 결제했고. 웹사이트엔 기사가 여섯 개 있는데 전부 진짜 학생 신문에서 베낀 거야.

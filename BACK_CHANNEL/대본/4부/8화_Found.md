@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 8화 · 서사 기능: 부의 핵심 화 — 조종사 발견, 승무원 석방 서한의 '세 번째 문' · 9화 청문회의 도화선
-> - 배경: 국무부 작전센터(Ops) 상황실(2028년 12월 6일 수요일 17:20 = 하이난 12월 7일 목요일 06:20, 표류 17일째) → 같은 곳(12월 7일 목요일 08:00 = 베이징 21:00, 중국 국영방송 화면) → 국무부 7층 '벽장'(12월 7일 밤 = 베이징 12월 8일 오전, 저우 한과 화상) → 하이난 하이커우 메이란 공항 활주로(12월 9일 토요일 07:30, 현지 시각)
+> - 배경: 국무부 작전센터(Ops) 상황실(2028년 12월 6일 수요일 18:20 = 하이난 12월 7일 목요일 07:20, 표류 17일째) → 같은 곳(12월 7일 목요일 08:00 = 베이징 21:00, 중국 국영방송 화면) → 국무부 7층 '벽장'(12월 7일 밤 = 베이징 12월 8일 오전, 저우 한과 화상) → 하이난 하이커우 메이란 공항 활주로(12월 9일 토요일 07:30, 현지 시각)
 > - 등장인물: 일라이어스 그랜트, 톰 레예스, 사미라 하다드, 오르티스 대위(미 해군 연락장교, 단역), 멍위 대령(무선·전화), 앵커(중국 국영방송 영어 채널, 단역), 매기 홀러웨이, 저우 한, 로버트 캘러웨이 국무장관(전화), 케일라 브룩스 소령, 로지 그랜트(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 상하이 공동성명 (1972) — 매기가 "닉슨은 동사 하나로 대만을 내줬다"고 단순화하자 일라이어스가 "acknowledges는 '들었다'는 뜻이지 '동의한다'가 아니고, 7년 뒤 의회가 대만관계법을 통과시켰다"고 반박한다. 저우 한과 일라이어스는 각자의 입장을 따로 적는 그 형식을 석방 서한에 빌려 쓴다
 > - 전술 태그: [설득] [거짓말] [비밀] [유출]
-> - 이번 화의 핵심 표현: face-saving / joint communiqué / de-confliction / freedom of navigation / acknowledges / "We are very sorry the pilot's family had to wait." / "Under Chinese coordination." / "Ask me something I can say yes to."
+> - 이번 화의 핵심 표현: face-saving / strategic ambiguity / de-confliction / freedom of navigation / acknowledges / "We are very sorry the pilot's family had to wait." / "Under Chinese coordination." / "Ask me something I can say yes to."
 > - 복선/연결: 7화의 상자와 모래톱 세 개 · 16번 채널 · Orbis Lens가 산 위성 영상이 "미군 헬기가 인민해방군 명령을 받았다"는 프레임으로 미국 방송에 → 프루잇 · 중국어판 서한의 '深表歉意'(일라이어스가 알고도 넘김) · 1월 해상군사협의(MMCA) 회의 약속 · 매기의 "11월 29일을 어떻게 보냈는지" · 9화 청문회 예고("사과 순방")
 
 ---
@@ -131,7 +131,7 @@
     일라이어스: 좋아. 우리 둘 다한테 일어날 수 있는 제일 좋은 일이야.
 
 039. ORTIZ: Swimmer's in the water. He's on the sandbar. He's giving a thumbs-up, sir. Patient is conscious. Dehydrated, sunburned, possible broken wrist.
-    오르티스: 수영요원 입수. 모래톱에 올랐습니다. 엄지 들었습니다, 특사님. 환자 의식 있음. 탈수, 화상, 손목 골절 의심.
+    오르티스: 수영요원 입수. 모래톱에 올랐습니다. 엄지 들었습니다, 특사님. 환자 의식 있음. 탈수, 일광 화상, 손목 골절 의심.
 
 040. SAMIRA: He kept the raft canopy. Look, he folded it into a bowl to catch rain.
     사미라: 보트 덮개를 챙겼네요. 보세요, 빗물 받으려고 그릇 모양으로 접어 놨어요.
@@ -224,7 +224,7 @@
     일라이어스: 최고한테 배웠으니까요.
 
 070. MAGGIE: Careful, Elias. That almost sounded like something. Well done today. Truly. And when you're ready to tell me how you really spent November twenty-ninth, my door's open.
-    매기: 조심해, 일라이어스. 방금 그거 뭔가 의미 있게 들렸어. 오늘 정말 잘했어. 진심으로. 그리고 11월 29일을 실제로 어떻게 보냈는지 말할 준비가 되면, 내 문은 열려 있어.
+    매기: 조심해, 일라이어스. 하마터면 뭔가 뼈 있는 말로 들릴 뻔했어. 오늘 정말 잘했어. 진심으로. 그리고 11월 29일을 실제로 어떻게 보냈는지 말할 준비가 되면, 내 문은 열려 있어.
 
 071. TOM: She knows about Beijing.
     톰: 베이징 일, 저 사람 알고 있어.
@@ -287,7 +287,7 @@
     저우: 그럴지도. 그런데 여기 몇몇은 오늘 아침 너희 케이블 뉴스를 봤어. "미 해군, 인민해방군의 명령을 받다." 아주 좋아하더라. 이제 서한도 그렇게 들리길 원해.
 
 091. ELIAS: That headline was written by the same people who tried to buy the satellite pictures of your pilot's sea. They want you angry, Lao Zhou. And they want my Senate angry.
-    일라이어스: 그 헤드라인은 너희 조종사가 있던 바다의 위성 사진을 사려던 바로 그 사람들이 쓴 거야. 그들은 네가 화나길 바라, 라오저우. 우리 상원도 화나길 바라고.
+    일라이어스: 그 헤드라인은 너희 조종사가 있던 바다의 위성 사진을 사려던 바로 그 사람들이 쓴 거야. 그 사람들은 네가 화나길 바라, 라오저우. 우리 상원도 화나길 바라고.
 
 092. ZHOU: You're saying the people who wrote the blockade report are the same people.
     저우: 그 봉쇄 보고서 쓴 사람들이랑 같은 사람들이라는 거네.
@@ -368,7 +368,7 @@
     저우: 그래. 하이커우, 7시 반. 나도 직접 갈게. 서한 가져오고, 카메라는 데려오지 마.
 
 118. CALLAWAY: "Very sorry." Grant, I told you in plain English. No apology.
-    캘러웨이: "매우 유감, 미안." 그랜트, 내가 분명히 영어로 말했지. 사과는 없다고.
+    캘러웨이: "대단히 미안"이라. 그랜트, 내가 분명히 영어로 말했지. 사과는 없다고.
 
 119. ELIAS: It isn't an apology for anything we did, Mr. Secretary. It's sympathy for a family's wait. Nobody in America is against that sentence.
     일라이어스: 우리가 한 일에 대한 사과가 아닙니다, 장관님. 한 가족이 기다린 데 대한 위로예요. 미국에서 그 문장에 반대할 사람은 없어요.
@@ -395,7 +395,7 @@
     브룩스: 그랜트 특사님? 케일라 브룩스입니다. 전화 속 목소리가 특사님이셨죠.
 
 127. ELIAS: Commander. How's your crew?
-    일라이어스: 소령. 승무원들은 어때요?
+    일라이어스: 소령님. 승무원들은 어때요?
 
 128. BROOKS: Thinner. Bored. Very good at cards. Petty Officer Alvarez owes the rest of us about four thousand dollars in imaginary money.
     브룩스: 살이 빠졌고, 지루해했고, 카드는 엄청 늘었습니다. 앨버레즈 하사가 나머지 전원한테 상상 속 돈으로 4천 달러쯤 빚졌습니다.

@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1950년대 국무부 '재즈 앰배서더'(디지 길레스피 1956, 데이브 브루벡 1958, 루이 암스트롱 1960–61) — 프랭크가 "가서 가르치려 하면 요점만 듣고, 들으러 가면 음악을 듣는다"며 아들의 구상을 다듬어 준다 · 발트의 길(1989)·빌뉴스 TV 타워(1991) — 카드리가 "민간인이 늘 안전한 건 아니다"라고 반박 · 탈린 재즈 페스티벌(1967, 찰스 로이드)
 > - 전술 태그: [설득] [블러핑] [유출] [세 번째 문]
-> - 이번 화의 핵심 표현: little green men / Article Four consultations / off-ramp / Not shields. Witnesses. / Hypothetically speaking… / You bluff like you drive. / Let me be very clear… / What worries me is…
+> - 이번 화의 핵심 표현: little green men / Article Four consultations / off-ramp / Not shields. Witnesses. / Hypothetically speaking… / You bluff the way you drive. / Let me be very clear… / What worries me is…
 > - 복선/연결: 카드리가 넘긴 무전 감청("10월 돈이 늦는다") → 8화 보고서의 '계약' 문장 · 메모의 "witnesses, not shields"가 세 시간 만에 프루잇 입에서 나옴 → 8화 카나리아 트랩 · 일라이어스가 첫 민간인 행렬과 함께 바이크소에 들어가기로 약속 → 8화 · 프랭크의 우회술 11월 21일(3화에서 확정) → 12화 · 2화 물 공수 탱크는 식수만 감당, 수압 차단은 그 밖의 생활용수를 끊음 · 사미라 직무 정지 중(5화) → 11화
 
 ---
@@ -214,7 +214,7 @@
 066. ELIAS: Which was its own kind of contradiction.
     일라이어스: 그것 자체가 모순이었네.
 
-067. FRANK: Oh, the musicians knew it. After Little Rock in '57, Louis Armstrong canceled a State Department trip to the Soviet Union. Said he wouldn't go for a government that treated his people that way. He said it with saltier words.
+067. FRANK: Oh, the musicians knew it. After Little Rock in '57, Louis Armstrong canceled a State Department trip to the Soviet Union. Said he wouldn't go for a government that treated his people that way. He put it in saltier words.
     프랭크: 아, 음악가들도 알았지. 57년 리틀록 사태 뒤에 루이 암스트롱이 국무부 소련 순회를 취소했어. 자기 사람들을 그렇게 대하는 정부를 위해선 안 간다고. 실제론 훨씬 거친 말로 했고.
 
 068. ELIAS: And they still sent him later.
@@ -227,7 +227,7 @@
     일라이어스: 아빠, 그건 반은 전설이야.
 
 071. FRANK: It's the better half. But here's what isn't legend, and it's what you need. In Istanbul, Brubeck heard street musicians playing in nine-eight time. He came home and wrote "Blue Rondo à la Turk."
-    프랭크: 더 나은 반쪽이지. 하지만 전설 아닌 것도 있다. 네가 들어야 할 건 이거야. 브루벡이 이스탄불에서 9/8박자로 연주하는 거리 악사들을 봤어. 집에 와서 '블루 론도 아 라 터크'를 썼지.
+    프랭크: 더 나은 반쪽이지. 하지만 전설 아닌 것도 있다. 네가 들어야 할 건 이거야. 브루벡이 이스탄불에서 거리 악사들이 9/8박자로 연주하는 걸 들었어. 집에 와서 '블루 론도 아 라 터크'를 썼지.
 
 072. ELIAS: So he went over to teach, and he came home taught.
     일라이어스: 가르치러 갔다가 배워서 돌아온 거네.
@@ -440,10 +440,10 @@
     일라이어스: 안 괜찮다는 뜻이네.
 
 142. TOM: Which means she's furious and eating cereal for dinner. Their whole case is still the login. September twenty-ninth, eleven-fourteen p.m., a terminal in the Ops Center annex. Her phone says she was home in Arlington.
-    톰: 열받아서 저녁으로 시리얼 먹고 있다는 뜻이지. 그쪽 근거는 여전히 로그인 하나야. 9월 29일 밤 11시 14분, 상황실 별관 단말기. 걔 폰은 알링턴 집에 있었다고 하고.
+    톰: 열받아서 저녁으로 시리얼 먹고 있다는 뜻이지. 그쪽 근거는 여전히 로그인 하나야. 9월 29일 밤 11시 14분, 작전센터 별관 단말기. 걔 폰은 알링턴 집에 있었다고 나오고.
 
 143. ELIAS: And the Bureau says phones don't type.
-    일라이어스: 그리고 FBI는 폰이 타자를 치는 건 아니라고 하겠지.
+    일라이어스: 그리고 FBI는 폰이 타자를 치는 건 아니라고 하고.
 
 144. MAGGIE: Elias. Callaway asked me whether you'd lost your mind. I told him you'd finally found it.
     매기: 일라이어스. 캘러웨이가 너 미쳤냐고 묻더라. 드디어 제정신 찾은 거라고 했어.
@@ -451,8 +451,8 @@
 145. ELIAS: Pruitt seems to have read the program notes before the concert.
     일라이어스: 프루잇은 공연 전에 프로그램 해설을 다 읽은 모양이에요.
 
-146. MAGGIE: Dale reads anything classified to cameras. Don't let it rattle you. Who else did you tell?
-    매기: 데일은 비밀 문서만 보면 카메라 앞에서 읽어. 흔들리지 마. 또 누구한테 말했어?
+146. MAGGIE: Dale would read anything classified to a camera. Don't let it rattle you. Who else did you tell?
+    매기: 데일은 비밀 문서라면 뭐든 카메라 앞에서 읽을 사람이야. 흔들리지 마. 또 누구한테 말했어?
 
 147. ELIAS: Ingrid. Kadri Tamm. Tom. I'm asking everyone the same question tonight, Maggie. Including you.
     일라이어스: 잉그리드, 카드리 탐, 톰이요. 오늘 밤엔 모두한테 같은 걸 묻고 있어요, 매기. 부장관님 포함해서.
@@ -461,10 +461,10 @@
     매기: 좋아. 그래야지. 나, 내 비서실장, 그리고 파쇄기. 역사는 점잖은 사람을 기억하지 않아, 일라이어스. 가서 음악이나 해.
 
 149. TOM: You didn't tell her you suspect the paper.
-    톰: 종이를 의심한다는 말은 안 하네.
+    톰: 종이를 의심한다는 말은 안 했네.
 
-150. ELIAS: I'm not telling anyone. Next week the status report goes to the same four offices, and each copy gets one sentence nobody else has. Four cages, Tom. Let's see which canary sings.
-    일라이어스: 아무한테도 안 해. 다음 주에 상황 보고서가 같은 네 곳으로 가는데, 사본마다 다른 데엔 없는 문장을 하나씩 넣을 거야. 새장 네 개야, 톰. 어느 카나리아가 우는지 보자고.
+150. ELIAS: I'm not telling anyone. On Thursday the status report goes to the same four offices, and each copy gets one sentence nobody else has. Four cages, Tom. Let's see which canary sings.
+    일라이어스: 아무한테도 안 해. 목요일에 상황 보고서가 같은 네 곳으로 가는데, 사본마다 다른 데엔 없는 문장을 하나씩 넣을 거야. 새장 네 개야, 톰. 어느 카나리아가 우는지 보자고.
 
 ---
 

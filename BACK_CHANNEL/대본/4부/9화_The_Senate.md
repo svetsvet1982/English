@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 육군–매카시 청문회와 조지프 웰치의 "Have you no sense of decency?" (1954) — 프루잇이 사미라의 과거 혐의를 꺼내자 일라이어스가 웰치를 인용하되 그 질문을 던지지 않는 방식으로 되받는다. 프루잇의 "누가 중국을 잃었나"(1949)는 일라이어스가 애치슨의 『중국 백서』로 반박한다
 > - 전술 태그: [공갈] [블러핑] [거짓말] [설득] [유출]
-> - 이번 화의 핵심 표현: hearing / subpoena / whistleblower / immunity / on the record / "The American people deserve to know." / "I'd be happy to discuss Halberd Group, Senator." / "The committee will stand in recess." / With all due respect…
+> - 이번 화의 핵심 표현: hearing / Inspector General / under oath / stand in recess / on the record / "The American people deserve to know." / "I'd be happy to discuss Halberd Group, Senator." / "The committee will stand in recess." / With all due respect…
 > - 복선/연결: 8화의 "사과 순방"·파키스탄 기체 번호(사미라의 목록에 추가) · 캘러웨이의 "안 간 출장"을 일라이어스가 혼자 짊어짐 · 쿠레시에게 진 약속(4화)을 청문회에서 갚음 · 프루잇이 2부 톰의 감시 파일을 알고 있음(랭글리의 구멍 → 11화 밴스) · 줄리아의 "감찰관 먼저, 그다음 나"(10화 1/22 신고, 11화 이첩) · 프루잇이 얼어붙은 4초(사미라가 셈, 10화에선 사미라 어머니도 셈) · 매기의 "그 문장이 무슨 뜻이었는지"(10화)
 
 ---
@@ -160,8 +160,8 @@
 048. PRUITT: He's told us whose neck it is, Senator Whitcomb. That's different. Mr. Grant, let's talk about the letter. You wrote, quote, "We are very sorry."
     프루잇: 누구 목이 걸렸는지를 말한 거죠, 위트컴 의원. 그건 다릅니다. 그랜트 특사, 서한 얘기를 합시다. 특사는 이렇게 썼죠. 인용합니다. "We are very sorry."
 
-049. ELIAS: I wrote, "We are very sorry the pilot's family had to wait." The sentence has eight more words, Senator.
-    일라이어스: 제가 쓴 건 "We are very sorry the pilot's family had to wait"입니다. 그 문장엔 단어가 여덟 개 더 있습니다, 의원님.
+049. ELIAS: I wrote, "We are very sorry the pilot's family had to wait." The sentence has six more words, Senator.
+    일라이어스: 제가 쓴 건 "We are very sorry the pilot's family had to wait"입니다. 그 문장엔 단어가 여섯 개 더 있습니다, 의원님.
 
 050. PRUITT: I had the Chinese version translated by the Library of Congress. In Chinese it reads "deep apology." Do you deny that?
     프루잇: 의회도서관에 중국어판 번역을 맡겼습니다. 중국어로는 "깊은 사과"라고 돼 있더군요. 부인합니까?
@@ -226,8 +226,8 @@
 070. PRUITT: Cases close. Questions remain.
     프루잇: 사건은 종결돼도 의문은 남죠.
 
-071. ELIAS: Then let me answer them. At 11:09 that night, a camera caught Ms. Haddad outside her apartment in Arlington, chasing a raccoon in her pajamas. Five minutes later, someone logged in with her card fourteen minutes away.
-    일라이어스: 그럼 제가 답하겠습니다. 그날 밤 11시 9분, 하다드 씨가 알링턴 자기 아파트 앞에서 잠옷 차림으로 너구리를 쫓는 모습이 카메라에 찍혔습니다. 5분 뒤, 14분 거리에서 누군가 그녀의 카드로 로그인했고요.
+071. ELIAS: Then let me answer them. At 11:09 that night, a camera caught Ms. Haddad outside her apartment in Arlington, chasing a raccoon in her pajamas. Five minutes later, someone logged in with her credentials fourteen minutes away.
+    일라이어스: 그럼 제가 답하겠습니다. 그날 밤 11시 9분, 하다드 씨가 알링턴 자기 아파트 앞에서 잠옷 차림으로 너구리를 쫓는 모습이 카메라에 찍혔습니다. 5분 뒤, 14분 거리에서 누군가 그녀의 계정으로 로그인했고요.
 
 072. PRUITT: I don't see what a raccoon has to do with national security.
     프루잇: 너구리가 국가 안보랑 무슨 상관인지 모르겠군요.
@@ -314,7 +314,7 @@
     일라이어스: 문은 열어 둬, 톰.
 
 100. PRUITT: Close it. Sit down, Grant. That was quite a performance.
-    프루잇: 닫아요. 앉아요, 그랜트. 대단한 공연이었어.
+    프루잇: 닫아요. 앉지, 그랜트. 대단한 공연이었어.
 
 101. ELIAS: You booked the theater, Senator.
     일라이어스: 극장은 의원님이 잡으셨잖아요.
@@ -367,7 +367,7 @@
 117. ELIAS: It's a good sentence. Off the record, read their August statement again. Ask yourself who told them to deny something nobody had asked.
     일라이어스: 좋은 문장이니까요. 비공식으로는, 그 회사의 8월 성명을 다시 읽어 봐요. 아무도 묻지 않은 걸 부인하라고 누가 귀띔했는지 생각해 보고요.
 
-118. LENA: You think the same person who's been feeding me.
+118. LENA: You think it's the same person who's been feeding me.
     레나: 나한테 계속 먹이를 준 그 사람이라고 생각하는 거네요.
 
 119. ELIAS: I think you should start keeping a timeline, Lena. Samira already has one.
@@ -410,10 +410,10 @@
     일라이어스: 프루잇이 4초 만에 휴회를 선언했어요. 문이 열리길 바라는 사람 반응은 아니죠.
 
 132. MAGGIE: Dale Pruitt is a frightened man who mistakes volume for courage. Don't build your case on him.
-    매기: 데일 프루잇은 목소리 크기를 용기로 착각하는 겁먹은 사람이야. 그 사람 위에 네 논리를 세우지 마.
+    매기: 데일 프루잇은 목소리 크기를 용기로 착각하는 겁먹은 사람이야. 그 사람을 발판으로 사건을 세우지 마.
 
 133. ELIAS: I'm not building a case. I'm a diplomat. Cases are for people like Julia.
-    일라이어스: 논리를 세우는 게 아니에요. 전 외교관이에요. 사건은 줄리아 같은 사람들 몫이죠.
+    일라이어스: 사건을 세우는 게 아니에요. 전 외교관이에요. 사건은 줄리아 같은 사람들 몫이죠.
 
 134. MAGGIE: Then be a diplomat. You hid Islamabad from me. You hid the map. And today you hid Halberd. Why don't you trust me anymore?
     매기: 그럼 외교관답게 해. 넌 나한테 이슬라마바드를 숨겼어. 지도도 숨겼고. 오늘은 할버드를 숨겼지. 왜 이제 날 안 믿는 거야?
@@ -437,7 +437,7 @@
     매기: 느린 길. 너희 아버지 방식이구나.
 
 141. ELIAS: Goodnight, Maggie. Thank you for the water.
-    일라이어스: 안녕히 계세요, 매기. 물 감사합니다.
+    일라이어스: 안녕히 계세요, 매기. 물 잘 마셨어요.
 
 142. FRANK: You didn't eat, did you? I can hear the steering wheel.
     프랭크: 밥 안 먹었지? 운전대 소리가 다 들린다.
@@ -446,7 +446,7 @@
     일라이어스: 글러브박스에 그래놀라 바가 있었어. 봤어?
 
 144. FRANK: Mrs. Kowalski and I watched it twice. She thinks Senator Whitcomb should run for President. I think you did something smart with Welch.
-    프랭크: 코왈스키 부인이랑 두 번 봤다. 부인은 위트컴 의원이 대통령에 나가야 한대. 난 네가 웰치로 영리한 걸 했다고 본다.
+    프랭크: 코왈스키 부인이랑 두 번 봤다. 부인은 위트컴 의원이 대통령에 나가야 한대. 난 네가 웰치 대목을 영리하게 썼다고 본다.
 
 145. ELIAS: I didn't ask his question.
     일라이어스: 그 사람 질문은 안 했어.
@@ -483,7 +483,7 @@
 - **stand in recess** — 휴회하다 (095)
 - **I'd hate for this to end up on the wrong desk.** — 돌려 말하는 위협 (108)
 - **on the record / off the record** — 공식(인용 가능) / 비공식 (115, 117)
-- **whistleblower / Inspector General** — 내부고발자 / 감찰관, 합법적 신고 경로 (017)
+- **Inspector General** — 감찰관, 내부 고발을 서면·실명으로 접수하는 합법적 신고 경로 (017)
 
 ## 역사 노트 (낭독하지 않음)
 

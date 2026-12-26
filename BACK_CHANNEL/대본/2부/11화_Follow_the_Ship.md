@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 이란–콘트라 사건 (1985–87) — 프랭크가 "돈은 발자국을 남긴다"며 브루나이 술탄의 1천만 달러가 숫자 두 개 때문에 엉뚱한 스위스 계좌로 간 일화를 들려주고, 발렌치가 "아무도 감옥에 안 갔다"고 비틀자 일라이어스가 기소·유죄·사면의 실제 숫자로 반박한다
 > - 전술 태그: [공갈] [거짓말] [블러핑] [배신] [유출] [세 번째 문]
-> - 이번 화의 핵심 표현: beneficial owner / shell company / counterintelligence / plausible deniability / sting / I'd hate for this to end up on the wrong desk. / Let's not make this personal. Yet. / Help me help you.
+> - 이번 화의 핵심 표현: beneficial owner / shell company / correspondent account / plausible deniability / Money leaves footprints. / I'd hate for it to end up on the wrong desk. / Let's not make this personal. Yet. / Help me help you.
 > - 복선/연결: 옐레나 부록(1부 12화)의 지워진 회사 이름 = Halberd Group(레스턴) · 두 번째 송금 240만 유로는 브뤼셀의 은행 계좌에서(예금주 미확인, 3부 복선) · 발렌치: 일라이어스의 2025년 모스크바 파일은 "레스턴이 줬다, 레스턴이 어디서 구했는지는 그쪽에 물어라" · 매기 "누구한테 그 이름을 말할지 조심해. 특히 나한테." / "자료는 전문 말고 나한테 먼저" — 일라이어스는 그러겠다고 하고 보내지 않음 · 발렌치는 월요일 협력 협정 서명 약속 → 12화
 
 ---
@@ -167,7 +167,7 @@
     프랭크: 두 개에 새겨라. 그리고 로지한테 전화해. 월요일에 개학인데, 네가 전화를 하든 말든 신경 안 쓰는 척하고 있어.
 
 051. ELIAS: Is she pretending well?
-    일라이어스: 잘 척하고 있어?
+    일라이어스: 척은 잘하고 있어?
 
 052. FRANK: She's your daughter. Terribly.
     프랭크: 네 딸이잖니. 형편없이.
@@ -202,7 +202,7 @@
 062. ELIAS: You knew what the ship was for.
     일라이어스: 그 배가 뭘 하러 가는지 알고 계셨군요.
 
-063. VALENTE: I rented a ship. I didn't ask what for. That's what renting means.
+063. VALENTE: I rented out a ship. I didn't ask what for. That's what renting means.
     발렌치: 전 배를 빌려줬어요. 뭘 하려는지는 안 물었고요. 빌려준다는 게 원래 그런 거죠.
 
 064. ELIAS: And in exchange?
@@ -248,7 +248,7 @@
     발렌치: 그리고 캄푸스 박사 동생 건도 있죠. 봉인된 파일은 누가 열기 전까지만 봉인돼 있는 거예요. 선거 5주 전에 그게 엉뚱한 책상에 올라가는 건 저도 원치 않아요.
 
 078. ELIAS: You keep saying "I'd hate for." I've never met a man who hates things less.
-    일라이어스: 계속 "원치 않는다"고 하시는데, 저는 당신만큼 원치 않는 게 없는 사람을 본 적이 없어요.
+    일라이어스: 계속 "원치 않는다"고 하시는데, 정작 당신만큼 그 말이 안 어울리는 사람은 본 적이 없어요.
 
 079. VALENTE: So we understand each other. Halberd, for my freedom. A simple trade.
     발렌치: 그럼 서로 이해한 거죠. 할버드를 넘기고 제 자유를 받는다. 간단한 거래예요.
@@ -359,7 +359,7 @@
     일라이어스: 누가 물어봤는데요?
 
 115. LENA: Nobody. That's the strange part. The Federal Police release this morning said "a maritime company in São Paulo." No names. No ship. Nobody's accused Halberd of anything.
-    레나: 아무도요. 그게 이상하다는 거예요. 오늘 아침 연방경찰 발표는 "상파울루의 한 해운 회사"였어요. 이름도, 배도 없었고요. 할버드를 뭔가로 고발한 사람은 아무도 없어요.
+    레나: 아무도요. 그게 이상하다는 거예요. 오늘 아침 연방경찰 발표는 "상파울루의 한 해운 회사"였어요. 이름도, 배도 없었고요. 할버드를 무슨 일로든 고발한 사람은 아무도 없어요.
 
 116. ELIAS: Then a company in Virginia just answered a question nobody asked.
     일라이어스: 그럼 버지니아의 한 회사가 아무도 묻지 않은 질문에 방금 대답한 거네요.
@@ -419,7 +419,7 @@
     사미라: "물론이죠"요? 정말 부장관님께 보내실 거예요?
 
 135. ELIAS: I said "of course," Samira. I didn't say when. The charter page goes to Rocha, and nowhere else.
-    일라이어스: '물론'이라고 했지, 사미라, 언제라고는 안 했어요. 용선 계약서는 호샤 반장한테만 가요. 다른 데는 아무 데도 안 가고.
+    일라이어스: '물론'이라고 했죠, 사미라. 언제라고는 안 했어요. 용선 계약서는 호샤 반장한테만 가요. 다른 데는 아무 데도 안 가고.
 
 136. ANA: Mr. Grant. I've heard about the raids. All of São Paulo has heard.
     아나: 그랜트 씨. 압수수색 소식 들었어요. 상파울루 전체가 들었죠.
@@ -479,7 +479,7 @@
 - **Money leaves footprints.** — 돈은 흔적을 남긴다, 자금 추적의 원리 (048)
 - **plausible deniability** — 그럴듯한 부인 가능성, 발뺌할 여지 (066)
 - **Let's not make this personal. Yet.** — 돌려 말한 위협, '아직은'이 핵심 (071)
-- **I'd hate for this to end up on the wrong desk.** — 정보를 흘리겠다는 완곡한 협박 (077)
+- **I'd hate for it to end up on the wrong desk.** — 정보를 흘리겠다는 완곡한 협박 (077)
 - **sell to the only buyer still paying** — 남은 유일한 선택지로 상대를 몰기 (092)
 - **Help me help you.** — 협조를 끌어내는 설득 표현 (100)
 - **a sign of good faith** — 성의의 표시, 선불 양보 (100)

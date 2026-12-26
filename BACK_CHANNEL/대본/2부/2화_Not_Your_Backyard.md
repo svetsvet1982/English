@@ -23,7 +23,7 @@
     일라이어스: 13일 기다린 끝에 40분이라. 그분 기준으론 후한 거네요.
 
 003. SAMIRA: There are conditions. You go alone. No notes, no phone, no interpreter. She said, and I quote, "If he speaks Portuguese as well as they claim, he won't need one."
-    사미라: 조건이 있어요. 혼자 가실 것. 메모도, 전화도, 통역도 없이. 그리고 그대로 옮기면, "듣던 대로 포르투갈어를 잘한다면 통역은 필요 없겠죠"래요.
+    사미라: 조건이 있어요. 혼자 가실 것. 메모도, 전화도, 통역도 없이. 그리고 그대로 옮기면 이래요. "듣던 대로 포르투갈어를 잘한다면 통역은 필요 없겠죠."
 
 004. TOM: No phone means no recording. Want me to fit you with something? A pen, a button. I've got a lovely tie clip.
     톰: 전화 없으면 녹음도 없다는 거네. 뭐 하나 달아 줄까? 펜이나 단추. 아주 근사한 넥타이핀 있는데.
@@ -122,7 +122,7 @@
     일라이어스: 드셨습니까?
 
 036. ANA: There was no soup in the barracks. He was held for eleven months. No charge, no lawyer, which for a lawyer is its own kind of joke.
-    아나: 막사엔 수프가 없었어요. 11개월 동안 갇혀 있었어요. 기소도, 변호사도 없이요. 변호사한테 그건 그것대로 하나의 농담이죠.
+    아나: 막사엔 수프가 없었어요. 11개월 동안 갇혀 있었어요. 기소도, 변호사도 없이요. 변호사한텐 그 자체로 농담 같은 일이죠.
 
 037. RENATO: Assessora, your ten-forty is waiting.
     헤나투: 수석님, 10시 40분 일정이 기다리고 있습니다.
@@ -166,7 +166,7 @@
 050. ELIAS: Why worse? I'd have thought the puppet master was the bigger crime.
     일라이어스: 왜 더 나쁩니까? 꼭두각시 조종이 더 큰 죄라고 생각했는데요.
 
-051. ANA: Because a puppet master can be blamed and forgotten. An insurer chose. Someone in Washington read the file, weighed my grandfather against a pipeline of oil tankers, and decided he was an acceptable loss.
+051. ANA: Because a puppet master can be blamed and forgotten. An insurer chose. Someone in Washington read the file, weighed my grandfather against a convoy of oil tankers, and decided he was an acceptable loss.
     아나: 꼭두각시 조종자는 비난받고 잊히면 그만이에요. 보험을 든 사람은 선택을 한 거예요. 워싱턴의 누군가가 파일을 읽고, 우리 할아버지를 유조선 행렬과 저울질하고, 감수할 만한 손실이라고 결정한 거죠.
 
 052. ELIAS: That's fair.
@@ -307,7 +307,7 @@
 097. ELIAS: And what did you learn about how much I'm authorized to give?
     일라이어스: 그래서 제 권한이 얼마나 되는지 뭘 알아내셨습니까?
 
-098. ANA: You didn't offer anything. Either you have nothing, or you're cleverer than the last three.
+098. ANA: You didn't offer anything. Either you have nothing, or you're smarter than the last three.
     아나: 아무것도 안 내놓았죠. 줄 게 하나도 없거나, 앞의 세 명보다 영리하거나.
 
 099. ELIAS: A bit of both, honestly.
@@ -325,8 +325,8 @@
 103. ELIAS: Why tell me this?
     일라이어스: 왜 이걸 저한테 말씀하십니까?
 
-104. ANA: Because for thirteen days, my government has assumed this was your NSA confessing by accident. If it came from Washington with a timetable attached, then someone in your house wanted our house on fire.
-    아나: 13일 동안 우리 정부는 이게 당신네 NSA가 실수로 자백한 거라고 생각했어요. 그런데 이게 일정표까지 붙어서 워싱턴에서 왔다면, 당신네 집의 누군가가 우리 집에 불이 나길 원했다는 거죠.
+104. ANA: Because for two weeks, my government has assumed this was your NSA confessing by accident. If it came from Washington with a timetable attached, then someone in your house wanted our house on fire.
+    아나: 2주 동안 우리 정부는 이게 당신네 NSA가 실수로 자백한 거라고 생각했어요. 그런데 이게 일정표까지 붙어서 워싱턴에서 왔다면, 당신네 집의 누군가가 우리 집에 불이 나길 원했다는 거죠.
 
 105. ELIAS: That's what I've been afraid of since the morning it broke.
     일라이어스: 그게 터진 그날 아침부터 제가 두려워하던 겁니다.
@@ -386,7 +386,7 @@
     일라이어스: 모욕적이라고 생각하더라. 그건 아주 분명하게 말했어.
 
 124. TOM: Okay. I'll go write it up for my station chief before he writes it up for me. Back in an hour.
-    톰: 알았어. 지국장이 대신 써 주기 전에 가서 보고서 써야겠다. 한 시간 뒤에 올게.
+    톰: 알았어. 지국장한테 내가 깨지기 전에 가서 보고서 써야겠다. 한 시간 뒤에 올게.
 
 125. SAMIRA: He's texting before he even reaches the elevator.
     사미라: 엘리베이터에 닿기도 전에 문자 보내고 있네요.
@@ -413,7 +413,7 @@
     일라이어스: 톰이 쓴 걸 누가 읽는지 모르니까요. 그쪽 입장이 돼 봐요. 워싱턴에서 채널을 깔아 놓은 사람이라면, 브라질이 알아챈 순간을 바로 알고 싶지 않겠어요?
 
 133. SAMIRA: Plausible deniability, but for our own side.
-    사미라: 부인 가능성이네요. 그런데 우리 편을 상대로.
+    사미라: 그럴듯한 부인 가능성이네요. 그런데 우리 편을 상대로.
 
 134. ELIAS: You don't have to love it. You have to live with it.
     일라이어스: 좋아할 필요는 없어요. 감수하면 돼요.
@@ -425,10 +425,10 @@
     일라이어스: 내 개인 전화네. 브라질에선 이 번호 아는 사람이 없는데.
 
 137. ANA: Your chief of staff — the one who speaks Portuguese like a grandmother from Minas — gave it to Renato. She's very persuasive.
-    아나: 당신 보좌관 말이에요. 미나스 할머니처럼 포르투갈어 하는 그분이 헤나투한테 줬어요. 설득력이 대단하던데요.
+    아나: 당신 비서실장 말이에요. 미나스 할머니처럼 포르투갈어 하는 그분이 헤나투한테 줬어요. 설득력이 대단하던데요.
 
 138. ELIAS: She's not my chief of staff. She's my conscience. Good evening, Senhora Campos.
-    일라이어스: 그 사람은 제 보좌관이 아니라 제 양심입니다. 안녕하세요, 캄푸스 수석님.
+    일라이어스: 그 사람은 제 비서실장이 아니라 제 양심입니다. 안녕하세요, 캄푸스 수석님.
 
 139. ANA: A courier is on his way to your hotel. He's bringing you the file exactly as Revista Farol received it. All forty-one pages, with whatever is hidden inside them.
     아나: 지금 배달원이 당신 호텔로 가고 있어요. 헤비스타 파롤이 받은 그대로의 파일을 가져갈 거예요. 41쪽 전부, 그 안에 뭐가 숨어 있든 그대로요.

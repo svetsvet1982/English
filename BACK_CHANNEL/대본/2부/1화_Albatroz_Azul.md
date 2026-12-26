@@ -35,7 +35,7 @@
     톰: 밤새 네 숙제 했다는 거. 해 봐, 사미라. 그 새 얘기 해 줘.
 
 007. SAMIRA: Albatroz Azul. Built in Vigo, Spain, delivered in 2026, Brazilian flag, home port Santos. On paper, she belongs to a company called Marítima Austral Limitada, registered in São Paulo.
-    사미라: 알바트로스 아줄. 2026년 스페인 비고에서 건조돼 인도됐고, 브라질 국기, 모항은 산투스예요. 서류상 소유주는 상파울루에 등록된 '마리치마 아우스트라우 유한회사'고요.
+    사미라: 알바트로스 아줄. 2026년 스페인 비고에서 건조돼 인도됐고, 브라질 선적, 모항은 산투스예요. 서류상 소유주는 상파울루에 등록된 '마리치마 아우스트라우 유한회사'고요.
 
 008. ELIAS: And off paper?
     일라이어스: 서류 밖에선요?
@@ -44,7 +44,7 @@
     사미라: 서류 밖에선 마리치마 아우스트라우는 페이퍼컴퍼니예요. 직원 두 명, 웹사이트 없음. 사무실은 파울리스타 대로 공유 오피스에 빌린 책상 하나고요.
 
 010. TOM: Which, for an outfit that owns a ninety-meter survey ship worth sixty million dollars, is what we in the trade call a clue.
-    톰: 6천만 달러짜리 90미터 측량선을 가진 회사가 그런 데 있다는 건, 우리 바닥에선 그걸 단서라고 불러.
+    톰: 6천만 달러짜리 90미터 측량선을 가진 회사가 그런 데 있다는 건, 우리 바닥에선 단서라고 하지.
 
 011. ELIAS: Who's behind the desk?
     일라이어스: 그 책상 뒤엔 누가 있어요?
@@ -56,7 +56,7 @@
     일라이어스: 그리고 그 서류엔 다들 늘 거짓말하죠.
 
 014. SAMIRA: They do. But lying well takes effort, and somebody got lazy. The declared owner is a farming company in Mato Grosso, and that farming company is wholly owned by Grupo Valente.
-    사미라: 그렇죠. 근데 거짓말을 잘하려면 품이 드는데, 누가 게을렀어요. 신고된 소유주는 마투그로수의 농업 회사인데, 그 회사가 그루포 발렌치의 100퍼센트 자회사예요.
+    사미라: 그렇죠. 근데 거짓말을 잘하려면 품이 드는데, 누군가 게으름을 피웠어요. 신고된 소유주는 마투그로수의 농업 회사인데, 그 회사가 그루포 발렌치의 100퍼센트 자회사예요.
 
 015. ELIAS: Valente. As in Rodrigo Valente?
     일라이어스: 발렌치. 호드리구 발렌치 그 사람?
@@ -191,7 +191,7 @@
     레나: 받으러 전화한 거 아니에요. 한 시간 뒤면 미국 언론이 전부 국무부에 논평을 요청할 테니까요. 그 전에 공식 발언 하나만 줘요.
 
 059. ELIAS: On the record, I'm not in a position to comment on alleged intelligence documents.
-    일라이어스: 공식적으로는, 정보 문건이라고 주장되는 것에 대해 논평할 위치에 있지 않습니다.
+    일라이어스: 공식적으로는, 이른바 정보 문건에 대해서는 논평할 위치에 있지 않습니다.
 
 060. LENA: That's the sentence your spokesman will say at noon. I could have written it myself.
     레나: 그건 정오에 대변인이 할 문장이잖아요. 그 정도는 나도 쓸 수 있어요.
@@ -227,7 +227,7 @@
     사미라: 뭐래요?
 
 071. ELIAS: The source picked the date. Midnight, April fourth. Not a day earlier, even when the Sentinel was begging.
-    일라이어스: 날짜를 고른 건 취재원이래요. 4월 4일 자정. 센티널이 사정해도 하루도 앞당기지 않고.
+    일라이어스: 날짜를 고른 건 취재원이래요. 4월 4일 자정. <센티널>이 사정해도 하루도 앞당기지 않고.
 
 072. SAMIRA: Two days before Thursday's signing.
     사미라: 목요일 서명 이틀 전이네요.
@@ -248,7 +248,7 @@
     일라이어스: 사미라 번역으로요. 공식본은 더 점잖을 테니까.
 
 078. SAMIRA: "Effective immediately, Brazil suspends all security cooperation with the United States — intelligence sharing, joint exercises, and every agreement pending signature. Brazil's sovereignty is not a listening post."
-    사미라: "즉시 발효로, 브라질은 미국과의 모든 안보 협력을 중단한다. 정보 공유, 합동 훈련, 그리고 서명 대기 중인 모든 협정. 브라질의 주권은 도청 기지가 아니다."
+    사미라: "브라질은 즉시 미국과의 모든 안보 협력을 중단한다. 정보 공유와 합동 훈련, 서명 대기 중인 모든 협정이 그 대상이다. 브라질의 주권은 도청 기지가 아니다."
 
 079. ELIAS: Every agreement pending signature. That's our MOU.
     일라이어스: 서명 대기 중인 모든 협정. 우리 양해각서네요.
@@ -272,7 +272,7 @@
     일라이어스: 그리고 그 옆자리엔 또 다른 누군가가 아주 조용히 앉아서, 누가 자기를 알아채는지 지켜보고 있겠죠.
 
 086. CALLAWAY: Sit down, Grant. You've seen the Sentinel. Everyone in this city has seen the Sentinel.
-    캘러웨이: 앉아, 그랜트. 센티널 봤지. 이 도시에서 그거 안 본 사람이 없어.
+    캘러웨이: 앉아, 그랜트. <센티널> 봤지. 이 도시에서 그거 안 본 사람이 없어.
 
 087. MAGGIE: The NSA director called me at five. Her people are going through the pages now. So far, they say some of it is familiar and some of it isn't.
     매기: NSA 국장이 새벽 5시에 전화했어. 그쪽 사람들이 지금 한 장씩 보고 있어. 지금까진, 일부는 낯익고 일부는 아니래.
@@ -413,7 +413,7 @@
     일라이어스: 두 번. 그리고 두 번 다 체리 파이 사 갔어. 그것도 쳐줘야지.
 
 133. ROSIE: My conference got moved to the twenty-second. Norway. I've practiced my speech on Grandpa four times.
-    로지: 내 대회 22일로 미뤄졌어. 노르웨이. 할아버지 앞에서 연설 네 번이나 연습했어.
+    로지: 내 대회 22일로 미뤄졌어. 노르웨이 대표로 나가. 할아버지 앞에서 연설 네 번이나 연습했어.
 
 134. ELIAS: I know. I'm sorry, Rosie. I'll call you that morning, and you'll tell me which delegate needs to be destroyed.
     일라이어스: 알아. 미안해, 로지. 그날 아침에 전화할게. 어느 대표를 박살 내야 하는지 알려 줘.

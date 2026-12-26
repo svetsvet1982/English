@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 딥 스로트 마크 펠트 (워터게이트, 1972–74 · 2005년 정체 공개) — 로지가 "영웅"이라 하고 프랭크가 "승진에서 밀린 사람이기도 했다"고 균형을 잡으며, "2인자가 유출자면 수사가 유출자에게 보고한다"는 말로 일라이어스의 의심에 불을 붙인다
 > - 전술 태그: [설득] [블러핑] [유출] [배신] [세 번째 문] [배신의 복선]
-> - 이번 화의 핵심 표현: A secret stops being a weapon the moment you tell it first. / forgery / memorandum of understanding (MOU) / sovereignty / counterintelligence / sting / The best answer to a leak is to publish everything. / The investigation reports to the leak.
+> - 이번 화의 핵심 표현: A secret stops being a weapon the moment you tell it first. / forgery / memorandum of understanding (MOU) / sovereignty / lifted word for word / Same recipe, same kitchen. / The best answer to a leak is to publish everything. / The investigation reports to the leak.
 > - 복선/연결: 아나의 선제 공개로 발렌치의 협박 무력화(9화·11화 회수) · 위조 '비밀 부속서'는 9월 14일 '여섯 명'에게만 간 초안 문단을 베낌(사미라 목록) · 할버드의 8월 24일 성명은 발렌치의 첫 레스턴 통화보다 먼저 나감 → 유출은 워싱턴 쪽 · 발렌치가 브뤼셀 번호로도 전화함(3부) · 잉그리드: 나르바강 야간 드론, 복도의 '4조' 이야기(3부 1화) · 일라이어스가 사미라에게 2025년 유출 조사 파일의 열람 기록을 찾으라고 함(1부 1화의 '부장관실 승인' 잠금, 3부 12화·4부) · 레나가 위조 부속서 기사를 거절(4부 10화 아크)
 
 ---
@@ -145,8 +145,8 @@
 043. ROSIE: And then he leaked everything to the Washington Post.
     로지: 그러고 나서 워싱턴 포스트에 다 흘린 거잖아.
 
-044. FRANK: To Bob Woodward, in a parking garage. Thirty years later, in 2005, he finally admitted it. People still argue — was it justice, or was it a grudge?
-    프랭크: 밥 우드워드한테, 주차장에서. 30년 뒤인 2005년에야 본인이 인정했어. 사람들은 아직도 다퉈. 그게 정의였는지, 원한이었는지.
+044. FRANK: To Bob Woodward, in a parking garage. More than thirty years later, in 2005, he finally admitted it. People still argue — was it justice, or was it a grudge?
+    프랭크: 밥 우드워드한테, 주차장에서. 30년도 더 지난 2005년에야 본인이 인정했어. 사람들은 아직도 다퉈. 그게 정의였는지, 원한이었는지.
 
 045. ELIAS: Can it be both?
     일라이어스: 둘 다일 수는 없어?
@@ -415,8 +415,8 @@
 133. ROCHA: According to his phone records, August twenty-fourth. Four in the afternoon. After you left his roof.
     호샤: 통화 기록상으로는 8월 24일. 오후 4시. 당신이 그 옥상을 떠난 뒤예요.
 
-134. SAMIRA: Halberd's statement went out at one-fifteen that day. Three hours before his call.
-    사미라: 할버드 성명은 그날 1시 15분에 나갔어요. 그 사람 전화보다 세 시간 먼저요.
+134. SAMIRA: Halberd's statement went out at one-fifteen that day. Almost three hours before his call.
+    사미라: 할버드 성명은 그날 1시 15분에 나갔어요. 그 사람 전화보다 거의 세 시간 먼저요.
 
 135. TOM: So it wasn't Valente who warned them. Somebody else told Reston first.
     톰: 그럼 그쪽에 귀띔한 건 발렌치가 아니었네. 다른 누가 먼저 레스턴에 알린 거야.
@@ -452,7 +452,7 @@
     일라이어스: 브뤼셀 번호요. 누굽니까?
 
 146. VALENTE: You still think I'm the top of something. I'm a man who rents boats.
-    발렌치: 아직도 내가 뭔가의 꼭대기라고 생각하시네. 난 배 빌려주는 사람이에요.
+    발렌치: 아직도 내가 뭔가의 꼭대기라고 생각하시네요. 난 배 빌려주는 사람이에요.
 
 147. ROCHA: That's enough. Rodrigo Valente, you are under arrest by order of the Federal Court. Walk.
     호샤: 그만하죠. 호드리구 발렌치, 연방법원 명령으로 당신을 체포합니다. 걸어요.

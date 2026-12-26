@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 조지 워싱턴의 고별사 (1796) — 로지가 "워싱턴은 동맹 자체를 반대했다"고 단순화하자 프랭크가 "영구 동맹을 경계하라 했지, 비상시의 일시 동맹은 괜찮다고 했다"고 바로잡는다. 이어 병상에서 '파벌'과 '외세의 교활한 술책', 그리고 "진짜 애국자가 오히려 의심받는다"는 대목으로 아들에게 마지막 경고를 남긴다
 > - 전술 태그: [배신의 확신] [비밀] [설득]
-> - 이번 화의 핵심 표현: need to know / chain of custody / close hold / "Careful people don't leak their own copy." / "I'm not saying it on a hospital phone." / pretended patriotism / "You're the only one I trust."
+> - 이번 화의 핵심 표현: up the chain / walk me through it / You walked into that one. / "Careful people don't leak their own copy." / "I'm not saying it on a hospital phone." / pretended patriotism / "You're the only one I trust."
 > - 복선/연결: 2부 12화에서 맡긴 2025년 유출 조사 파일 열람 기록(부장관실 승인으로만 열림) · 11화의 공용 수행 출입증(9월 29일 23:06) · 8화 카나리아 트랩에서 끝내 돌아오지 않은 매기의 사본 · 2부 '여섯 명' · 매기가 프랭크에게 보낸 피칸 파이 · 줄리아의 "문 달린 사무실"(4부 11화) · P-8 충돌과 싱가포르(4부 1화)
 
 ---
@@ -173,7 +173,7 @@
     로지: 가장된 애국심이 뭔데?
 
 053. FRANK: Somebody who loves the country so much they're willing to break it to prove it. Those are the hardest ones to catch, sweetheart, because they believe every word they say.
-    프랭크: 나라를 너무 사랑해서 그걸 증명하려고 나라를 부숴도 된다고 생각하는 사람. 그런 사람이 제일 잡기 어렵단다, 아가. 자기가 하는 말을 한 마디도 빼놓지 않고 믿거든.
+    프랭크: 나라를 너무 사랑해서 그걸 증명하려고 나라를 부숴도 된다고 생각하는 사람. 그런 사람이 제일 잡기 어렵단다, 아가. 자기가 하는 말을 한마디도 빼놓지 않고 믿거든.
 
 054. ELIAS: Dad.
     일라이어스: 아빠.
@@ -284,7 +284,7 @@
     일라이어스: 그리고 누군가가 그걸 레스턴에 줬고. 사미라, 공용 출입증은요.
 
 090. SAMIRA: The badge office keeps an inventory, even when the sign-out sheets disappear. The badge that opened the annex door at 11:06 on September twenty-ninth is issued to one front office.
-    사미라: 출입증 담당실은 대출 대장이 없어져도 재고 목록은 갖고 있어요. 9월 29일 11시 6분에 별관 문을 연 출입증은 집무실 한 곳에 지급된 거예요.
+    사미라: 출입증 담당실은 대출 대장이 없어져도 재고 목록은 갖고 있어요. 9월 29일 밤 11시 6분에 별관 문을 연 출입증은 집무실 한 곳에 지급된 거예요.
 
 091. ELIAS: Say which one.
     일라이어스: 어디인지 말해 봐요.
@@ -431,7 +431,7 @@
     일라이어스: 그다음엔? 다 적어 두고 나서는?
 
 139. FRANK: Then do it the slow way. The slow way is the only one that holds up in court. And son, whoever it is, they'll believe every word they tell you. Pretended patriots always do.
-    프랭크: 그다음엔 느린 길로 가라. 느린 길만이 법정에서 버틴다. 그리고 얘야, 그게 누구든 너한테 하는 말을 한 마디도 빼놓지 않고 믿을 거다. 가장된 애국자들은 늘 그래.
+    프랭크: 그다음엔 느린 길로 가라. 느린 길만이 법정에서 버틴다. 그리고 얘야, 그게 누구든 너한테 하는 말을 한마디도 빼놓지 않고 믿을 거다. 가장된 애국자들은 늘 그래.
 
 140. ELIAS: Go to sleep, Dad.
     일라이어스: 이제 자, 아빠.

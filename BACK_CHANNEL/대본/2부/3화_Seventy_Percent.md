@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 펜타곤 페이퍼 (1971)와 '뉴욕타임스 대 미국' 판결 — 레나가 "대법원은 언론이 받은 건 뭐든 실을 수 있다고 했다"며 보도를 정당화하자, 일라이어스가 "판결은 사전 억제의 무거운 입증 책임을 정부가 못 했다는 것이고, 무엇보다 엘즈버그의 문서는 전부 진짜였다"고 반박한다
 > - 전술 태그: [거짓말(가짜 문서)] [비밀] [유출] [설득] [블러핑]
-> - 이번 화의 핵심 표현: forgery / neither confirm nor deny / plausible deniability / prior restraint / If we call it fake, we admit the rest is real. / I can't stop you from doing arithmetic. / Let me take that back to Washington. / What would it take for…?
+> - 이번 화의 핵심 표현: forgery / neither confirm nor deny / plausible deniability / prior restraint / If we call anything fake, we've admitted the rest is real. / I can't stop you from doing arithmetic. / Let me take that back to Washington. / What would it take for…?
 > - 복선/연결: 41쪽 중 29쪽 진짜(2019–2021년), 12쪽 가짜 · 가짜의 단서(일련번호 검증 숫자, 시대착오, '관광객 포르투갈어', 미국 동부 시간대 메타데이터) · 매기가 "전부 위조라고 부인하자"는 거짓 전략을 밀다 일라이어스에게 막힘 · 레나의 취재원이 "누가 일부가 가짜라고 하면 그게 정부 논리"라고 미리 못 박아 둠 · 톰이 분석본 사본을 요구(6화) · 일라이어스가 "더 오래된 걸 먼저 인정하면?"이라고 처음 떠올림(8화 '고백')
 
 ---
@@ -34,8 +34,8 @@
 006. ELIAS: What's in the real ones?
     일라이어스: 진짜 쪽엔 뭐가 있어요?
 
-007. SAMIRA: Ministries, trade negotiators, the 5G auction, and a few calls involving a senator named Marcos Albuquerque, years before he ran for president. Embarrassing, but old.
-    사미라: 부처들, 통상 협상단, 5G 주파수 경매, 그리고 대선에 나가기 몇 년 전 마르쿠스 알부케르키라는 상원의원이 낀 통화 몇 건. 망신스럽긴 한데, 오래된 거예요.
+007. SAMIRA: Ministries, trade negotiators, the 5G auction, and a few calls involving a senator named Marcos Albuquerque, back before he ran for president. Embarrassing, but old.
+    사미라: 부처들, 통상 협상단, 5G 주파수 경매, 그리고 마르쿠스 알부케르키라는 상원의원이 낀 통화 몇 건. 대선에 나가기 전 일이죠. 망신스럽긴 한데, 오래된 거예요.
 
 008. ELIAS: And the twelve?
     일라이어스: 그럼 12쪽은요?
@@ -76,7 +76,7 @@
 020. ELIAS: That's Spanish.
     일라이어스: 그건 스페인어잖아요.
 
-021. SAMIRA: It's what a non-native writes when he learned Spanish first and Portuguese second. No Brazilian president says "pero" on a private call.
+021. SAMIRA: It's what a non-native writes if he learned Spanish first and Portuguese second. No Brazilian president says "pero" on a private call.
     사미라: 스페인어를 먼저 배우고 포르투갈어를 나중에 배운 비원어민이 쓰는 말이죠. 사적인 통화에서 "페로"라고 하는 브라질 대통령은 없어요.
 
 022. ELIAS: Portuguese like a tourist. That's what the editor told Ana about the man who arranged it.
@@ -88,8 +88,8 @@
 024. ELIAS: The night before both outlets got it.
     일라이어스: 두 언론사가 파일을 받기 전날 밤이네요.
 
-025. SAMIRA: One day before. In a time zone that includes Washington, New York, and about a hundred million other people. So it narrows things down, but not by much.
-    사미라: 하루 전이요. 워싱턴, 뉴욕, 그리고 다른 1억 명쯤이 사는 시간대에서요. 범위가 좁혀지긴 하는데, 많이는 아니에요.
+025. SAMIRA: One day before. In a time zone that includes Washington, New York, and about a hundred and fifty million other people. So it narrows things down, but not by much.
+    사미라: 하루 전이요. 워싱턴, 뉴욕, 그리고 다른 1억 5천만 명쯤이 사는 시간대에서요. 범위가 좁혀지긴 하는데, 많이는 아니에요.
 
 026. ELIAS: It narrows it down to someone who isn't in Brasília. That's enough for today.
     일라이어스: 브라질리아에 있지 않은 누군가로 좁혀지잖아요. 오늘은 그거면 충분해요.
@@ -167,7 +167,7 @@
     일라이어스: 사미라가 혼자 찾아냈습니다, 장관님. 포트 미드는 확인만 해 줬고요.
 
 051. CALLAWAY: Good for her. It changes nothing. Our position is that we neither confirm nor deny the authenticity of any alleged intelligence document. That includes the fake ones.
-    캘러웨이: 대단하네. 달라지는 건 없어. 우리 입장은 정보 문건이라고 주장되는 어떤 것의 진위도 확인하거나 부인하지 않는다는 거야. 가짜도 포함해서.
+    캘러웨이: 대단하네. 달라지는 건 없어. 우리 입장은 이른바 정보 문건이라는 건 어떤 것이든 진위를 확인도 부인도 하지 않는다는 거야. 가짜도 포함해서.
 
 052. ELIAS: Sir, the fake ones are the only reason Brazil cut us off. The twenty-nine real pages are old and embarrassing. The twelve fake ones accuse their president of taking bribes.
     일라이어스: 장관님, 브라질이 우리랑 끊은 이유는 가짜 페이지뿐이에요. 진짜 29쪽은 오래되고 망신스러운 정도예요. 가짜 12쪽은 그쪽 대통령이 뇌물을 받았다고 몰아가는 거고요.
@@ -221,7 +221,7 @@
     일라이어스: 이미 끝냈습니다, 장관님. 파일이 나온 날 밤에요. 그분은 우리가 그 답을 두고 거짓말을 할지 지켜보는 중이에요.
 
 069. MAGGIE: Bob, if this gets out — if the Sentinel learns that we quietly confirmed NSA intercepts to a foreign government — Pruitt will hold hearings until Christmas.
-    매기: 밥, 이게 새면, 우리가 외국 정부에 NSA 감청을 슬쩍 확인해 줬다는 걸 센티널이 알게 되면, 프루잇은 크리스마스까지 청문회를 열 거야.
+    매기: 밥, 이게 새면, 우리가 외국 정부에 NSA 감청을 슬쩍 확인해 줬다는 걸 <센티널>이 알게 되면, 프루잇은 크리스마스까지 청문회를 열 거야.
 
 070. ELIAS: Then it's a good thing nobody on this call ever leaks anything.
     일라이어스: 그럼 이 통화에 있는 사람 중엔 뭘 흘리는 사람이 아무도 없어서 다행이네요.
@@ -299,7 +299,7 @@
     로지: 약속대로 아침 6시에 전화했잖아. 그거면 쳐줄게. 됐다, 엄마가 저녁 먹으라고 소리 지른다. 안녕!
 
 095. SAMIRA: Your other phone. It's the Sentinel.
-    사미라: 다른 전화요. 센티널이에요.
+    사미라: 다른 전화요. <센티널>이에요.
 
 096. LENA: Mr. Grant. I hear you've been spending a lot of time with magnifying glasses.
     레나: 그랜트 씨. 요즘 돋보기랑 시간을 많이 보내신다고 들었어요.
@@ -328,7 +328,7 @@
 104. LENA: That's one way to look at it.
     레나: 그렇게 볼 수도 있겠죠.
 
-105. ELIAS: It's the only way an honest source would never need to look at it.
+105. ELIAS: And it's a way no honest source would ever need you to look at it.
     일라이어스: 정직한 취재원이라면 그렇게까지 미리 손쓸 필요가 없었겠죠.
 
 106. LENA: Let me remind you of something. In 1971, the Nixon administration tried to stop the Times from printing the Pentagon Papers. The Supreme Court said the press can publish whatever it gets. Six to three.

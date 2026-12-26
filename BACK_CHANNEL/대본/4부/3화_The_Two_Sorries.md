@@ -85,8 +85,8 @@
 023. ELIAS: And sorry two?
     일라이어스: 두 번째 sorry는요?
 
-024. SAMIRA: We are very sorry our aircraft entered Chinese airspace and landed at Lingshui without verbal clearance. Same as 2001. The landing really was in their airspace, so it costs us nothing true.
-    사미라: 우리 항공기가 구두 허가 없이 중국 영공에 들어가 링수이에 착륙한 점을 매우 유감스럽게 생각한다. 2001년이랑 같아요. 착륙은 실제로 그쪽 영공이었으니까, 사실 면에서 잃는 건 없어요.
+024. SAMIRA: We are very sorry our aircraft entered Chinese airspace and landed at Lingshui without verbal clearance. Same as 2001. The landing really was in their airspace, so we concede nothing that isn't true.
+    사미라: 우리 항공기가 구두 허가 없이 중국 영공에 들어가 링수이에 착륙한 점을 매우 유감스럽게 생각한다. 2001년이랑 같아요. 착륙은 실제로 그쪽 영공이었으니까, 사실이 아닌 걸 인정하는 건 하나도 없어요.
 
 025. ELIAS: And the flights? Beijing wants them stopped.
     일라이어스: 비행은요? 베이징은 중단을 원해요.
@@ -97,7 +97,7 @@
 027. ELIAS: Samira, this is good. This is very good.
     일라이어스: 사미라, 이거 좋아요. 아주 좋아요.
 
-028. SAMIRA: I know. I had a lot of time this autumn to think about the difference between being sorry and being guilty.
+028. SAMIRA: I know. I had a lot of time this fall to think about the difference between being sorry and being guilty.
     사미라: 알아요. 올가을에 '미안한 것'과 '유죄인 것'의 차이를 생각할 시간이 아주 많았거든요.
 
 029. TOM: Secretary on line two. He sounds awake.
@@ -214,8 +214,8 @@
 066. ELIAS: No. You know what happened in 2001. Beijing asked for about a million dollars. Washington paid thirty-four thousand, five hundred sixty-seven, for the crew's food and lodging.
     일라이어스: 안 돼. 2001년에 어떻게 됐는지 알잖아. 베이징은 100만 달러쯤 요구했고, 워싱턴은 승무원 숙식비로 3만 4,567달러를 냈지.
 
-067. ZHOU: We remember the number. We thought it was an insult with a decimal point.
-    저우: 우리도 그 숫자 기억해. 소수점 붙은 모욕이라고 생각했지.
+067. ZHOU: We remember the number. We thought it was an insult, itemized to the dollar.
+    저우: 우리도 그 숫자 기억해. 1달러 단위까지 따진 모욕이라고 생각했지.
 
 068. ELIAS: This time there's no invoice at all. Hospitality stays hospitality.
     일라이어스: 이번엔 청구서 자체가 없어. 환대는 환대로 남는 거야.
@@ -374,7 +374,7 @@
     도시: 통킹만은 진짜였어요. 북베트남이 매덕스호를 공격했죠. 나한테 역사를 고쳐 쓰지 마세요, 그랜트.
 
 120. ELIAS: They attacked the Maddox on August 2. That was real. The second attack, on August 4, almost certainly never happened. The captain on the scene cabled his doubts that same night.
-    일라이어스: 매덕스호를 공격한 건 8월 2일이에요. 그건 진짜였죠. 8월 4일의 2차 공격은 거의 확실히 없었어요. 현장 함장이 바로 그날 밤 의심을 전문으로 보냈고요.
+    일라이어스: 매덕스호를 공격한 건 8월 2일이에요. 그건 진짜였죠. 8월 4일의 2차 공격은 거의 확실히 없었어요. 현장 지휘관이 바로 그날 밤 의심을 전문으로 보냈고요.
 
 121. DORSEY: Doubts aren't evidence.
     도시: 의심은 증거가 아닙니다.
@@ -481,7 +481,7 @@
 - **What you translate is your business. What I sign is mine.** — 번역의 모호성을 받아들이는 말 (058)
 - **Each side reads its own headline.** — 합의를 각자 다르게 홍보하게 하는 기술 (064)
 - **joint communiqué** — 공동 코뮈니케(공동 성명). 대등함을 상징한다 (070)
-- **an insult with a decimal point** — 터무니없이 적은 금액을 비꼬는 말 (067)
+- **an insult, itemized to the dollar** — 터무니없이 적은 금액을 1달러 단위까지 따진 것을 비꼬는 말 (067)
 - **Somebody put a new date on an old photograph.** — 가짜 정보의 수법 (099)
 - **We went to war over a ghost once.** — 통킹만을 빗댄 경고 (123)
 - **The front door is closed.** — 공식 채널이 막혔다는 말 (132)

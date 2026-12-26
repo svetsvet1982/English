@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 이란 인질 사태 '캐나다 작전' (1980) — 프랭크가 "최고의 위장은 상대가 확인해 볼 수 있는 이야기"라는 교훈으로 아들에게 해법의 실마리를 주고, 톰이 "CIA가 다 했다"고 과장하자 일라이어스가 캐나다 대사관의 역할을 들어 반박한다
 > - 전술 태그: [공갈] [블러핑] [설득] [비밀] [유출]
-> - 이번 화의 핵심 표현: It would be a shame if… / Let's not make this personal. Yet. / Help me help you. / What if we framed it differently? / I'm not in a position to… / Put yourself in their shoes. / Trust, but verify.
+> - 이번 화의 핵심 표현: It would be a shame if… / Let's not make this personal. / Let's not make it public. Yet. / Help me help you. / What if we framed it differently? / I'm not in a position to… / Put yourself in their shoes. / Trust, but verify.
 > - 복선/연결: 10화의 역정보 작전으로 드미트리가 협상장에 돌아온 뒤의 교환 전야 · 교환 장소(라야-요세피 검문소)와 시각이 FSB 강경파에게 새어 나감 → 사미라의 '유출 시각–참석자 대조표'에 한 줄 추가(12화) · 톰이 '지국장'에게 따로 보고하러 나감(2부 6화 복선) · 드미트리가 처음으로 진짜 속담 "Доверяй, но проверяй"를 말함 → 12화 레이건과 INF 조약
 
 ---
@@ -256,14 +256,14 @@
 080. ELIAS: One hour. After that, I'm calling Washington, and neither of us wants that.
     일라이어스: 한 시간. 그다음엔 워싱턴에 전화할 거야. 그건 우리 둘 다 원치 않잖아.
 
-081. FRANK: Elias? It's six in the evening here and I already know something's wrong. Did you eat?
-    프랭크: 일라이어스? 여긴 저녁 6시인데 벌써 뭔가 잘못됐다는 걸 알겠구나. 밥은 먹었니?
+081. FRANK: Elias? It's two-thirty in the afternoon here and I already know something's wrong. Did you eat?
+    프랭크: 일라이어스? 여긴 오후 2시 반인데 벌써 뭔가 잘못됐다는 걸 알겠구나. 밥은 먹었니?
 
 082. ELIAS: A reindeer sandwich, Dad. Don't ask.
     일라이어스: 순록 샌드위치, 아빠. 묻지 마.
 
-083. FRANK: I won't ask about the sandwich. I'll ask about the voice. You only call me at this hour when you're stuck.
-    프랭크: 샌드위치는 안 물으마. 목소리를 묻는 거야. 넌 꼭 꽉 막혔을 때만 이 시간에 전화하잖니.
+083. FRANK: I won't ask about the sandwich. I'll ask about the voice. You never call me in the middle of the afternoon unless you're stuck.
+    프랭크: 샌드위치는 안 물으마. 목소리를 묻는 거야. 넌 꽉 막혔을 때가 아니면 대낮에 전화하는 법이 없잖니.
 
 084. ELIAS: A little girl's being used as a bargaining chip, and the man holding her has a confession tape. If I push, the tape airs. If I fold, her mother stays in Russia.
     일라이어스: 어린 여자애가 협상 카드로 잡혀 있는데, 붙잡고 있는 사람이 자백 테이프까지 갖고 있어. 밀어붙이면 테이프가 방송되고, 물러서면 애 엄마는 러시아에 남아.
@@ -409,11 +409,11 @@
 131. ELIAS: Keep this line open the whole way.
     일라이어스: 가는 내내 이 회선 열어 둬.
 
-132. DMITRI: Kilometer six. The ice is singing under the tires. My driver says that's a good sign. I've decided not to ask him what a bad sign sounds like.
-    드미트리: 6킬로미터 지점이야. 바퀴 밑에서 얼음이 노래를 해. 기사가 좋은 징조래. 나쁜 징조는 무슨 소리인지 안 묻기로 했어.
+132. DMITRI: Kilometer six. The ice is singing under the tires. My bodyguard says that's a good sign. I've decided not to ask him what a bad sign sounds like.
+    드미트리: 6킬로미터 지점이야. 바퀴 밑에서 얼음이 노래를 해. 경호원이 좋은 징조래. 나쁜 징조는 무슨 소리인지 안 묻기로 했어.
 
-133. SAMIRA: It's three-ten. He's been on the lake for forty minutes.
-    사미라: 3시 10분이에요. 호수 위에서 40분째예요.
+133. SAMIRA: It's three-ten in Murmansk. He's been on the lake for forty minutes.
+    사미라: 무르만스크 시간으로 3시 10분이에요. 호수 위에서 40분째예요.
 
 134. DMITRI: Lights ahead. There's a gray Patriot in front of the dacha. I'm going in. Elias, don't hang up.
     드미트리: 앞에 불빛이 보여. 별장 앞에 회색 파트리오트가 서 있어. 들어간다. 일라이어스, 끊지 마.
@@ -431,7 +431,7 @@
     드미트리: 그럼 넌 장관이 러시아의 협력을 발표하는 날 아침에 공식 러시아 대표단원을 억류한 대령이 되는 거지. 내가 널 도울 수 있게 해 줘, 아르세니.
 
 139. ELIAS: And Colonel — the confession tape stays in your safe. If it airs, the delegation list airs with it, along with the time you picked up a child from a skating rink.
-    일라이어스: 그리고 대령, 자백 테이프는 당신 금고에 그대로 둬요. 그게 방송되면 대표단 명단도 같이 공개될 겁니다. 스케이트장에서 애를 데려간 시각까지 같이요.
+    일라이어스: 그리고 대령, 자백 테이프는 당신 금고에 그대로 두십시오. 그게 방송되면 대표단 명단도 같이 공개될 겁니다. 스케이트장에서 아이를 데려간 시각까지 함께요.
 
 140. GROMOV: The FSB was ensuring the child's safety until her documents were in order.
     그로모프: FSB는 서류가 갖춰질 때까지 아이의 안전을 확보하고 있었던 겁니다.
@@ -488,7 +488,7 @@
 
 ## 역사 노트 (낭독하지 않음)
 
-- 1979년 11월 4일 테헤란 미국 대사관이 점거될 때, 미국 외교관 6명이 빠져나가 캐나다 대사 켄 테일러와 이민 담당관 존 시어다운 등의 집에 약 석 달 가까이 숨어 지냈다.
+- 1979년 11월 4일 테헤란 미국 대사관이 점거될 때, 미국 외교관 6명이 빠져나가 캐나다 대사 켄 테일러와 이민 담당관 존 시어다운 등의 집에 석 달 가까이 숨어 지냈다.
 - 캐나다 정부는 비밀리에 이들에게 진짜 캐나다 여권을 발급했고, CIA 요원 토니 멘데스는 SF 영화 「아르고」의 촬영지 답사를 온 캐나다 영화 제작진이라는 위장을 만들었다. 할리우드에 실제로 전화를 받는 제작사 사무실을 차리고 업계지에 광고까지 냈다.
 - 6명은 1980년 1월 말 테헤란 메흐라바드 공항에서 스위스항공 편으로 출국했다. 당시에는 캐나다의 단독 작전으로 알려졌고, CIA의 역할은 1997년에야 공개되었다.
 - 극 중 활용: 톰이 "CIA 최고의 작전"이라고 과장하자 일라이어스가 석 달 동안 위험을 떠안은 건 캐나다였다고 반박한다. 프랭크는 "상대가 확인할 수 있고, 믿고 싶어지는 이야기"라는 멘데스의 원리를 짚어 주고, 일라이어스는 이것을 '대표단 명단'이라는 세 번째 문으로 바꾼다.

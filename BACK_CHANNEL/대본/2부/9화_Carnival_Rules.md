@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 2차대전 브라질 원정군(FEB)과 나타우 기지 '승리의 도약대' (1942–45) — 발렌치가 "브라질은 제철소 하나에 청년들을 팔았다"고 왜곡하자 아나가 1942년 8월 독일 잠수함의 브라질 선박 격침으로 반박하고, 일라이어스가 "뱀이 담배를 피웠다"는 이야기로 아나에게 '날짜는 스스로 고르라'고 설득한다. 프랭크는 나타우를 거쳐 간 삼촌 이야기를 한다
 > - 전술 태그: [공갈] [설득] [블러핑] [유출]
-> - 이번 화의 핵심 표현: In Rio, everyone wears a mask — carnival rules. / leverage / A secret stops being a weapon the moment you tell it first. / sealed record / Put yourself in their shoes. / It would be a shame if… / Let's not make this personal. Yet. / kingmaker
+> - 이번 화의 핵심 표현: In Rio, everyone wears a mask — carnival rules. / leverage / A secret stops being a weapon the moment you tell it first. / sealed record / Put yourself in a voter's shoes. / It would be a shame if… / Let's not make this personal. / kingmaker
 > - 복선/연결: 8화 마지막 발렌치의 경고 → 카이우의 2015년 봉인 사건 기록 · 봉인 기록은 5월 30일 사우바도르 법원 서기 계정으로 단 한 번 열람됨 · 랭글리가 톰에게 "아나 캄푸스의 개인적 약점"을 물어 옴(7화 랭글리의 구멍) · 아나가 공개 성명을 써서 서명했지만 서랍에 넣음(10화·12화) · 아나가 사임서도 써 둠(찢지 않음)
 
 ---
@@ -100,7 +100,7 @@
 028. ANA: Vargas negotiated for it. Hard, and well. That's what a sovereign country does. It's called leverage, Rodrigo, and the difference is that he used it for Brazil.
     아나: 바르가스가 협상해서 따낸 거예요. 세게, 그리고 잘. 주권 국가는 그렇게 해요. 그걸 지렛대라고 하죠, 호드리구. 차이가 있다면 바르가스는 그걸 브라질을 위해 썼다는 거고요.
 
-029. VALENTE: Beautiful. You should run for office. Oh — but you can't, can you? Not with a brother.
+029. VALENTE: Beautiful. You should run for office. Oh — but you can't, can you? Not with a brother like that.
     발렌치: 멋지네요. 출마하셔야겠어요. 아, 근데 못 하시죠? 그런 동생이 있으니.
 
 030. ANA: Let's not make this personal.
@@ -305,7 +305,7 @@
     프랭크: 레이 삼촌. 43년에 폭격기 통신병이었지. 플로리다에서 해안을 따라 나타우까지 내려갔다가, 거기서 대서양을 건너 아프리카로 갔어. 나타우를 '승리의 도약대'라고 불렀단다.
 
 097. ELIAS: What did he say about it?
-    일라이어스: 삼촌이 거기 얘기 뭐라고 하셨어?
+    일라이어스: 그분은 거기 얘기 뭐라고 하셨어?
 
 098. FRANK: That the coffee was the best of the war and the Brazilians never once made him feel like a guest. He said, "They let us use their house, and they never let us forget it was theirs." Why?
     프랭크: 커피는 전쟁 통틀어 최고였고, 브라질 사람들은 한 번도 자기를 손님처럼 느끼게 하지 않았대. "자기네 집을 쓰게 해 주면서도 그게 자기네 집이라는 건 한 번도 잊게 하지 않았다"고 하더라. 왜 묻니?
@@ -437,7 +437,7 @@
     발렌치: 그래요? 아니면 제가 그렇게 믿길 바라시는 건가요?
 
 141. ELIAS: Opening a sealed file is a crime for the clerk. Paying for it is a crime for whoever paid. It would be a shame if the beach house turned out to have a mortgage with your name on it.
-    일라이어스: 봉인 기록을 연 건 서기한테 범죄예요. 그 대가를 치른 건 돈 낸 사람한테 범죄고요. 그 해변 별장 대출 서류에 당신 이름이 있다면 참 안타깝겠네요.
+    일라이어스: 봉인 기록을 연 건 서기한테 범죄예요. 그 대가로 돈을 준 건 준 사람한테 범죄고요. 그 해변 별장 대출 서류에 당신 이름이 있다면 참 안타깝겠네요.
 
 142. VALENTE: You're bluffing again, Mr. Grant. I recognize the music now.
     발렌치: 또 블러핑하시네요, 그랜트 씨. 이제 그 음악은 알아들어요.

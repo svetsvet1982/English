@@ -98,7 +98,7 @@
     사미라: 프루잇 의원이 꼬박 4초 동안 얼어 있었어요. 저희 엄마가 C-SPAN 보면서 셌대요.
 
 028. TOM: And two days later, Halberd's lawyers wrote to the Legal Adviser. They called your sentence "reckless and defamatory" and asked for a written retraction.
-    톰: 그리고 이틀 뒤에 할버드 변호사들이 국무부 법률고문실에 편지를 보냈어. 대장 그 문장을 "무모하고 명예훼손적"이라고 하면서 서면으로 철회하라고.
+    톰: 그리고 이틀 뒤에 할버드 변호사들이 국무부 법률고문실에 편지를 보냈어. 대장이 한 그 문장을 "무모하고 명예훼손적"이라고 하면서 서면으로 철회하라고.
 
 029. ELIAS: I saw it Friday. It came through the Legal Adviser's office, sealed, with a cover note.
     일라이어스: 금요일에 봤어. 법률고문실을 거쳐서 봉인된 채로, 표지 메모까지 달려서 왔더라.
@@ -346,7 +346,7 @@
 110. LENA: Ellsberg leaked to end a war.
     레나: 엘즈버그는 전쟁을 끝내려고 유출했어요.
 
-111. ELIAS: And ECHO leaked to start them. Same paper, same printing press, opposite direction. That's the difference I'm asking you to hold onto.
+111. ELIAS: And ECHO leaked to start crises. Same paper, same printing press, opposite direction. That's the difference I'm asking you to hold onto.
     일라이어스: 그리고 ECHO는 위기를 시작하려고 유출했죠. 같은 종이, 같은 인쇄기, 정반대 방향. 내가 붙들어 달라는 건 그 차이예요.
 
 112. LENA: You're asking me to hold an envelope. That's different. If I hold it and you're fine, I've sat on the biggest story of my career as a favor to a source.
@@ -356,7 +356,7 @@
     일라이어스: 전에도 기사 묵힌 적 있잖아요. 내가 아는 것만 두 번.
 
 114. LENA: Because they were lies. This one, I assume, is true. Holding the truth is harder than holding a lie, Elias. Trust me. I've done both now.
-    레나: 그건 거짓말이었으니까요. 이건 진짜겠죠. 진실을 쥐고 있는 게 거짓을 쥐고 있는 것보다 어려워요, 일라이어스. 믿어요. 이제 둘 다 해 봤으니까.
+    레나: 그건 거짓말이었으니까요. 이건 진짜겠죠. 진실을 쥐고 있는 게 거짓을 쥐고 있는 것보다 어려워요, 일라이어스. 제 말 믿어요. 이제 둘 다 해 봤으니까.
 
 115. ELIAS: I'm not asking you to sit on Halberd. Report Halberd. Brussels has a company register, Cyprus has court dockets, Luxembourg has filings. Find it yourself, the way you'd find anything.
     일라이어스: 할버드를 묵히라는 게 아니에요. 할버드는 보도해요. 브뤼셀엔 회사 등기부가 있고, 키프로스엔 법원 사건 기록이 있고, 룩셈부르크엔 공시 서류가 있어요. 다른 기사 취재하듯이 직접 찾아요.
@@ -413,7 +413,7 @@
     레나: 내일 할버드 편지 기사를 낼 수도 있어요. "특사, 철회 거부." 그럼 당신네 7층은 아침 먹으면서 그걸 읽고 당신이 궁지에 몰렸다는 걸 알겠죠.
 
 133. ELIAS: You could. And Halberd gets exactly the story it mailed you. That's how they've used you for three years. Don't let them do it on a Thursday too.
-    일라이어스: 그럴 수 있죠. 그럼 할버드는 당신한테 부친 딱 그 기사를 얻는 거고요. 그게 3년 동안 그쪽이 당신을 써먹은 방식이에요. 목요일까지 그렇게 쓰이진 마요.
+    일라이어스: 그럴 수 있죠. 그럼 할버드는 당신한테 부친 딱 그 기사를 얻는 거고요. 그게 3년 동안 그쪽이 당신을 써먹은 방식이에요. 목요일에도 그렇게 쓰이진 마요.
 
 134. LENA: All right. I'll take your envelope, on my terms. I don't promise not to report Halberd. I don't promise to wait forever. And if I ever open it, I call you first.
     레나: 좋아요. 봉투는 받을게요. 대신 제 조건으로요. 할버드를 보도하지 않겠다는 약속은 안 해요. 영원히 기다리겠다는 약속도 안 하고요. 그리고 언젠가 열게 되면, 당신한테 먼저 전화할게요.
@@ -489,7 +489,7 @@
 
 - **펜타곤 페이퍼(1971)**: 국방부가 1945~1967년 베트남 개입을 정리한 기밀 연구 보고서(약 7천 쪽). 랜드 연구소 분석가 대니얼 엘즈버그가 1969년 몰래 복사했고, 그해 11월 상원 외교위원장 J. 윌리엄 풀브라이트에게 일부를 건넸다. 풀브라이트는 국방부에 정식으로 보고서 제출을 요구했으나 거절당했고 공개하지 않았다.
 - 엘즈버그는 1971년 <뉴욕타임스>에 넘겼고 6월 13일 첫 기사가 나갔다. 닉슨 정부가 게재 금지 명령을 얻어 냈지만 연방대법원은 6월 30일 6대 3으로 신문 쪽 손을 들었다(뉴욕타임스 대 미국). 엘즈버그는 6월 28일 보스턴 연방법원에 자수했다.
-- 그는 방첩법 위반 등으로 기소되었으나, 백악관 '배관공' 팀이 1971년 9월 그의 정신과 의사 루이스 필딩의 사무실에 침입한 사실 등 정부의 위법 행위가 드러나 1973년 5월 바이른 판사가 공소를 기각했다.
+- 그는 방첩법 위반 등으로 기소되었으나, 백악관 '배관공' 팀이 1971년 9월 그의 정신과 의사 루이스 필딩의 사무실에 침입한 사실 등 정부의 위법 행위가 드러나 1973년 5월 매슈 번(Matthew Byrne) 판사가 공소를 기각했다.
 - 극 중 활용: 프랭크는 "유출자와 내부고발자의 차이는 서명 여부"라는 교훈으로 아들의 합법적 경로(감찰관 신고)를 지지한다. 레나는 "풀브라이트가 깔고 앉았다"며 정식 경로의 한계를 지적하고, 일라이어스는 "엘즈버그는 전쟁을 끝내려 서명했고 ECHO는 위기를 만들려 서명하지 않았다"며 둘을 구분한다.
 
 ## 다음 화 예고 (낭독하지 않음)

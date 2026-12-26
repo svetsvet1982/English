@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 데이턴 협정 (1995) — 프랭크가 열한 살 아들을 라이트-패터슨 공군기지 정문에 데려갔던 기억으로 '방에 붙잡아 두는 협상'을 이야기하고, 카드리가 "작은 나라는 미국 공군기지에서 쪼개진다"고 찌르자 일라이어스가 이제트베고비치의 말로 반박한다(카드리는 "보스니아는 아직도 둘로 나뉘어 있다"고 응수) · 쿠바 미사일 위기의 주피터 거래 (1962) 재소환
 > - 전술 태그: [비밀 합의] [설득] [거짓말(대외 발표)] [블러핑] [세 번째 문]
-> - 이번 화의 핵심 표현: quiet understanding / off-ramp / rotation / attribution / face-saving / "No concessions were made, and none were asked for." / "Nothing in writing." / "I've lied to ministers all my life."
+> - 이번 화의 핵심 표현: routine rotation / attribution / face-saving / Help me help you. / That's your insurance. / "No concessions were made, and none were asked for." / "Nothing in writing." / "I've lied to ministers all my life."
 > - 복선/연결: 10화의 앰버 실드 도하 단계 → 5월 '정기 순환' · 볼나는 러시아 국경경비대가 '국경 질서 위반'으로 체포하는 형식으로 철수 · 소총·드론은 증거로 남김(귀속 판단) · 매기가 캘러웨이에게 일라이어스의 보고 경로를 물음 · 사미라 무죄의 근거(길 건너 세탁소 카메라 23:09) · 9월 29일 작전센터 별관 문의 23:06 출입 = 7층 '집무실 공용 수행 출입증', 9월 대출 대장 분실 → 12화
 
 ---
@@ -149,7 +149,7 @@
     일라이어스: 아빠, 1995년 11월 기억나? 나 데리고 라이트-패터슨에 갔잖아.
 
 045. FRANK: You were eleven. You wanted to see the presidents, and all we saw was a chain-link fence and a lot of television trucks.
-    프랭크: 넌 열한 살이었지. 대통령들을 보고 싶어 했는데, 본 건 철조망이랑 방송 차량들뿐이었어.
+    프랭크: 넌 열한 살이었지. 대통령들을 보고 싶어 했는데, 본 건 철망 울타리랑 방송 차량들뿐이었어.
 
 046. ELIAS: You told me they'd locked three countries in a building until they agreed.
     일라이어스: 아빠가 그랬잖아. 세 나라를 합의할 때까지 건물에 가둬 놨다고.
@@ -365,7 +365,7 @@
     톰: 1시 50분. 영하 4도. 러시아 쪽 투광등이 방금 켜졌어. 아주 좋은 신호거나 아주 나쁜 신호거나.
 
 117. KADRI: Our border cameras say the bridge barrier is up. Two Russian buses on the far bank. No soldiers. Border guards in green caps.
-    카드리: 우리 국경 카메라에 다리 차단기가 올라갔대요. 건너편 둑에 러시아 버스 두 대. 군인은 없어요. 녹색 모자 쓴 국경경비대원들뿐이에요.
+    카드리: 우리 국경 카메라를 보니 다리 차단기가 올라갔어요. 건너편 둑에 러시아 버스 두 대. 군인은 없어요. 녹색 모자 쓴 국경경비대원들뿐이에요.
 
 118. ELIAS: Buses. Not trucks.
     일라이어스: 버스네요. 트럭이 아니라.
@@ -389,7 +389,7 @@
     일라이어스: 개 데리고 있던 그 사람이네요.
 
 125. TOM: Thirty-nine. Forty. Forty-one. That's all of them, man. Forty-one men and one very confused German shepherd, walking into Russia.
-    톰: 서른아홉. 마흔. 마흔하나. 다야. 마흔한 명이랑 아주 어리둥절한 셰퍼드 한 마리가 러시아로 걸어 들어가고 있어.
+    톰: 서른아홉. 마흔. 마흔하나. 다야, 대장. 마흔한 명이랑 아주 어리둥절한 셰퍼드 한 마리가 러시아로 걸어 들어가고 있어.
 
 126. KADRI: The Russian guards are putting them on the buses. Handcuffs. They're actually using handcuffs.
     카드리: 러시아 경비대원들이 그 사람들을 버스에 태우고 있어요. 수갑. 진짜로 수갑을 채우네요.
@@ -419,7 +419,7 @@
     일라이어스: 45일 만에, 수프로 끝나네.
 
 135. TOM: Text from Helsinki. No name. Just his answer to the move you sent at two. And under it: "In Russia, we have a saying: the bridge remembers who crossed it."
-    톰: 헬싱키에서 문자 왔어. 이름은 없고. 두 시에 보낸 네 수에 대한 답수 하나. 그 밑에 이렇게 써 있어. "러시아엔 이런 말이 있지. 다리는 누가 건넜는지 기억한다."
+    톰: 헬싱키에서 문자 왔어. 이름은 없고. 두 시에 보낸 네 수에 대한 답수 하나. 그 밑에 이렇게 적혀 있어. "러시아엔 이런 말이 있지. 다리는 누가 건넜는지 기억한다."
 
 136. ELIAS: That's not a real saying. Tell him it is now. Tom, my phone's ringing. It's Samira.
     일라이어스: 그거 진짜 속담 아니야. 이제부터 진짜라고 전해 줘. 톰, 내 전화 울린다. 사미라야.
@@ -437,7 +437,7 @@
     톰: 난 아무것도 안 했어. 나한테 빚진 사람한테 빚진 사람한테 물어봤을 뿐이야.
 
 141. SAMIRA: The dry cleaner across the street has one. At 11:09, I'm outside my building in pajamas, chasing a raccoon out of the recycling. Five minutes before my account logged in downtown.
-    사미라: 길 건너 세탁소에 하나 있었어요. 11시 9분에 제가 잠옷 바람으로 건물 앞에서 재활용 통에 들어간 너구리를 쫓고 있어요. 시내에서 제 계정이 로그인되기 5분 전에요.
+    사미라: 길 건너 세탁소에 하나 있었어요. 밤 11시 9분에 제가 잠옷 바람으로 건물 앞에서 재활용 통에 들어간 너구리를 쫓고 있어요. 시내에서 제 계정이 로그인되기 5분 전에요.
 
 142. ELIAS: Saved by a raccoon.
     일라이어스: 너구리가 살렸네요.

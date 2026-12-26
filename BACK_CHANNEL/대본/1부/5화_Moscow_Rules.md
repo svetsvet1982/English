@@ -35,7 +35,7 @@
     사미라: 솔직하게 말해도 될까요? 두 분 다 이 도시 얘기를 꼭 헤어진 애인 얘기하듯 하시네요.
 
 007. ELIAS: Close enough. I left on a Tuesday with two suitcases and a reputation I didn't earn.
-    일라이어스: 비슷해요. 화요일에 여행 가방 두 개랑, 내가 만들지도 않은 평판 하나 들고 떠났거든요.
+    일라이어스: 비슷해요. 화요일에 여행 가방 두 개랑, 제가 만들지도 않은 평판 하나 들고 떠났거든요.
 
 008. TOM: Okay, refresher before we hit the embassy. Moscow Rules. You remember them?
     톰: 좋아, 대사관 들어가기 전에 복습. 모스크바 규칙. 기억나?
@@ -59,7 +59,7 @@
     사미라: 정말요? 특사님 취향을 알아요?
 
 015. ELIAS: Black, no sugar, with a side of whatever he's decided I did wrong that week.
-    일라이어스: 블랙, 설탕 없이. 곁들여서 그 주에 내가 뭘 잘못했다고 그가 정해 둔 것까지.
+    일라이어스: 블랙, 설탕 없이. 곁들여서, 그 주에 제가 뭘 잘못했다고 그 사람이 정해 둔 것까지요.
 
 016. TOM: Here's tomorrow, Thursday, just like Sokolov's card said. The FSB approved consular access to Lund at Lefortovo, eleven a.m., forty-five minutes, with an investigator in the room the entire time, and I'd bet a month's salary the room is wired.
     톰: 내일 일정. 소콜로프 카드에 적힌 대로 목요일이야. FSB가 레포르토보에 있는 룬드 영사 면회를 허가했어. 오전 11시, 45분, 수사관이 처음부터 끝까지 같은 방에 있는 조건으로. 그리고 그 방엔 도청기가 있다는 데 한 달 치 월급 건다.
@@ -137,7 +137,7 @@
     머서: 기밀 프린터는 안쪽에 있어요. 출력할 때마다 전부 기록되니까 장보기 목록은 뽑지 마세요.
 
 041. SAMIRA: Here's the structure. Section one, the charges. Section two, what Moscow wants. Section three, our ceiling.
-    사미라: 구조는 이래요. 1부는 혐의, 2부는 모스크바가 원하는 것, 3부는 우리의 상한선.
+    사미라: 구조는 이래요. 1항은 혐의, 2항은 모스크바가 원하는 것, 3항은 우리의 상한선.
 
 042. MERCER: In writing? In this building?
     머서: 그걸 문서로요? 이 건물에서?
@@ -173,7 +173,7 @@
     프랭크: 일라이어스? 거긴 한밤중일 텐데. 밥은 먹었니?
 
 053. ELIAS: The cafeteria closed at eight, so dinner was a granola bar and a bad decision about coffee. And Dad, this is an open line.
-    일라이어스: 구내식당이 8시에 닫아서 저녁은 그래놀라 바 하나랑 커피에 대한 나쁜 결정이었어. 그리고 아빠, 이거 보안 안 되는 회선이야.
+    일라이어스: 구내식당이 8시에 닫아서 저녁은 그래놀라 바 하나에, 괜히 마신 커피 한 잔이었어. 그리고 아빠, 이거 보안 안 되는 회선이야.
 
 054. FRANK: Then I'll only say things the Russians already know. Your father is proud of you, and the Flyers lost again on Saturday.
     프랭크: 그럼 러시아 사람들도 이미 아는 얘기만 하마. 네 아비는 네가 자랑스럽고, 플라이어스는 토요일에 또 졌다.
@@ -203,7 +203,7 @@
     벨로프: 수사국 벨로프 대령입니다. 45분 드립니다. 사건 사실관계, 증거, 수사에 관해서는 말하지 마십시오.
 
 063. ELIAS: Then what may I discuss, Colonel? The weather?
-    일라이어스: 그럼 정확히 뭘 얘기하길 바라십니까, 대령님? 날씨요?
+    일라이어스: 그럼 뭘 얘기해도 됩니까, 대령님? 날씨요?
 
 064. BELOV: His health. His food. His family. Consular matters. If you go beyond them, the visit ends.
     벨로프: 건강. 식사. 가족. 영사 업무. 그걸 넘어서면 면회는 끝입니다.
@@ -236,7 +236,7 @@
     피터: 혈압약이요. 그리고 돋보기요. 서명하라고 진술서를 줬는데 한 글자도 못 읽었어요.
 
 074. BELOV: Mr. Lund. That is the case. We agreed.
-    벨로프: 룬드 씨. 그건 사건 얘기요. 약속했잖소.
+    벨로프: 룬드 씨. 그건 사건 얘기입니다. 합의했잖습니까.
 
 075. ELIAS: He's talking about his eyesight, Colonel. Last I checked, reading glasses are a consular matter.
     일라이어스: 시력 얘기를 하는 겁니다, 대령님. 제가 알기론 돋보기는 영사 업무에 속하는데요.
@@ -319,8 +319,8 @@
 101. ELIAS: I think Dmitri will have it on a tablet before the tea gets cold.
     일라이어스: 드미트리는 차가 식기도 전에 태블릿으로 그걸 꺼낼 거예요.
 
-102. DMITRI: Elias. Three years. You've gotten older. Or Montreal has made you Canadian, I can't tell which.
-    드미트리: 일라이어스. 3년 만이군. 늙었어. 아니면 몬트리올이 널 캐나다 사람으로 만들었든가. 어느 쪽인지 모르겠네.
+102. DMITRI: Elias. Back in Moscow after three years. You've gotten older. Or Montreal has made you Canadian, I can't tell which.
+    드미트리: 일라이어스. 3년 만의 모스크바로군. 늙었어. 아니면 몬트리올이 널 캐나다 사람으로 만들었든가. 어느 쪽인지 모르겠네.
 
 103. ELIAS: Dmitri. You haven't changed at all, which I'm told counts as a compliment in this ministry.
     일라이어스: 드미트리. 하나도 안 변했네. 이 부처에선 그게 칭찬이라며.
@@ -362,10 +362,10 @@
     피터: 제 이름은 피터 룬드입니다. 저는 미국 정보기관의 요청으로 북방함대 함정의 음향 데이터를 수집했습니다. 제 행동을 깊이 후회합니다.
 
 116. ELIAS: He's reading. Watch his eyes move. This morning he told me he couldn't read the statement they handed him.
-    일라이어스: 읽고 있잖아. 눈이 움직이는 거 봐. 오늘 아침에 받은 진술서를 못 읽었다고 나한테 말했어.
+    일라이어스: 읽고 있잖아. 눈이 움직이는 거 봐. 오늘 아침에 나한테 그랬어. 받은 진술서를 한 글자도 못 읽었다고.
 
 117. DMITRI: Then he reads very well for a blind man. Here is the situation. This video is ready for Channel One. Tonight, tomorrow, next week — that depends on you.
-    드미트리: 그럼 장님치곤 아주 잘 읽는군. 상황은 이래. 이 영상은 제1채널에 나갈 준비가 다 됐어. 오늘 밤이냐, 내일이냐, 다음 주냐는 너한테 달렸고.
+    드미트리: 그럼 앞 못 보는 사람치곤 아주 잘 읽는군. 상황은 이래. 이 영상은 제1채널에 나갈 준비가 다 됐어. 오늘 밤이냐, 내일이냐, 다음 주냐는 너한테 달렸고.
 
 118. ELIAS: On me.
     일라이어스: 나한테.

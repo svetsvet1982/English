@@ -176,7 +176,7 @@
     매기: 끝낼 수 있는 사람들이 질문받기 싫어하면, 이런 일은 시간이 걸려.
 
 054. ELIAS: And if I take this job, does the investigation suddenly find its feet?
-    일라이어스: 제가 이 자리를 맡으면 조사가 갑자기 제 속도를 찾기라도 하나요?
+    일라이어스: 제가 이 자리를 맡으면 조사가 갑자기 굴러가기라도 하나요?
 
 055. MAGGIE: If you bring Peter Lund home, nobody in that building will be able to call you a liability with a straight face. That's worth more than any finding.
     매기: 네가 피터 룬드를 데려오면, 그 건물에서 누구도 정색하고 널 골칫거리라고 못 불러. 그건 어떤 조사 결과보다 값어치가 있어.
@@ -368,7 +368,7 @@
     사미라: 그럴 수도요. 그런데 제 경험상 진행 중인 사건엔 담당 조사관이 붙어 있어요. 이건 그냥 자물쇠만 달려 있고요.
 
 118. ELIAS: She's protecting me. If that file got passed around, my name would be in the Sentinel again by Friday.
-    일라이어스: 날 보호하는 거예요. 그 파일이 돌아다니면 금요일쯤엔 내 이름이 또 <센티널>에 실릴 테니까.
+    일라이어스: 절 보호하는 거예요. 그 파일이 돌아다니면 금요일쯤엔 제 이름이 또 <센티널>에 실릴 테니까.
 
 119. SAMIRA: That's one explanation. I'm just noting that it isn't the only one.
     사미라: 그것도 한 가지 설명이죠. 그게 유일한 설명은 아니라는 걸 짚어 두는 것뿐이에요.
@@ -461,7 +461,7 @@
     사미라: 특사님 건으로요. 일라이어스 그랜트가 돌아왔다는 게 사실인지, 내일 NSC 회의에 참석하는지 물었대요.
 
 149. ELIAS: I found out about that meeting ten minutes ago, in the Secretary's office. Outside of that room, only a handful of people knew I'd be at that table tomorrow.
-    일라이어스: 나도 그 회의는 10분 전에 장관실에서 알았어요. 그 방 밖에서 내가 내일 그 테이블에 앉는다는 걸 아는 사람은 몇 명 안 돼요.
+    일라이어스: 저도 그 회의는 10분 전에 장관실에서 알았어요. 그 방 밖에서 제가 내일 그 테이블에 앉는다는 걸 아는 사람은 몇 명 안 돼요.
 
 150. SAMIRA: Then one of that handful is already talking — and you haven't even unpacked your box.
     사미라: 그럼 그 몇 명 중 누군가가 벌써 입을 열고 있는 거네요. 특사님은 아직 짐 상자도 안 풀었는데.
@@ -487,7 +487,7 @@
 
 ## 역사 노트 (낭독하지 않음)
 
-- 1962년 2월 10일, 서베를린과 포츠담 사이의 글리니케 다리에서 소련 KGB 공작원 루돌프 아벨(본명 빌리엄 피셔)과 1960년 5월 1일 소련 상공에서 격추된 U-2 조종사 프랜시스 게리 파워스가 맞교환되었다. 같은 날 동독에 억류돼 있던 미국인 대학원생 프레더릭 프라이어도 체크포인트 찰리에서 풀려났다.
+- 1962년 2월 10일, 서베를린과 포츠담 사이의 글리니케 다리에서 소련 KGB 공작원 루돌프 아벨(본명 윌리엄 피셔)과 1960년 5월 1일 소련 상공에서 격추된 U-2 조종사 프랜시스 게리 파워스가 맞교환되었다. 같은 날 동독에 억류돼 있던 미국인 대학원생 프레더릭 프라이어도 체크포인트 찰리에서 풀려났다.
 - 협상을 맡은 제임스 B. 도너번은 브루클린의 보험 전문 변호사로, 1957년 아벨의 국선 변호를 맡았다. 유죄 판결 뒤 그는 "언젠가 미국인이 붙잡혔을 때 교환할 수 있도록" 사형을 피해야 한다고 판사를 설득했고, 아벨은 징역 30년형을 받았다. 이후 도너번은 공식 직함 없이 사실상 민간인 자격으로 동베를린에서 협상했다.
 - 극 중 활용: 매기는 엽서를 돌려주며 '직함이 아니라 상대편이 기억하는 평판이 협상을 만든다'는 논리로 일라이어스를 설득한다. 프랭크는 도너번이 5년 전에 '미리 문을 열어 둔' 인내를 강조하며 아들을 격려한다. 일라이어스는 "일이 꼬이면 모른 척할 정부"라는 말로 매기의 설득에 숨은 위험을 짚는다.
 

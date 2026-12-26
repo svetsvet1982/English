@@ -46,8 +46,8 @@
 010. TOM: Which is why I'm in a helicopter instead of a hotel bar.
     톰: 그래서 내가 호텔 바 대신 헬기에 타고 있는 거고.
 
-011. ELIAS: Nobody's running anywhere, Tom. It's lunch.
-    일라이어스: 아무도 안 뛰어, 톰. 점심이야.
+011. ELIAS: Nobody's disappearing, Tom. It's lunch.
+    일라이어스: 아무도 안 사라져, 톰. 점심이야.
 
 012. TOM: In my experience, that's where people disappear. Right after dessert.
     톰: 내 경험상 사람이 사라지는 데가 딱 거기야. 디저트 직후에.
@@ -70,11 +70,11 @@
 018. TOM: So we can't push him, buy him, or ignore him. Then why are we here?
     톰: 그러니까 밀 수도, 살 수도, 무시할 수도 없다. 그럼 우리 왜 왔어?
 
-019. ELIAS: Listen. Eat whatever he serves. And find out what he wants so badly that he'd trade the truth for it.
+019. ELIAS: To listen. Eat whatever he serves. And find out what he wants so badly that he'd trade the truth for it.
     일라이어스: 들으러 왔지. 뭘 내오든 먹고. 그리고 진실을 내주고서라도 갖고 싶은 게 뭔지 알아내는 거야.
 
 020. TOM: And if what he wants is you?
-    톰: 그 사람이 원하는 게 당신이면?
+    톰: 그 사람이 원하는 게 너면?
 
 021. ELIAS: Then he'll have to get in line behind the Inspector General.
     일라이어스: 그럼 감찰관 뒤에 줄 서야겠지.
@@ -223,8 +223,8 @@
 069. ELIAS: No. It's been locked for three years.
     일라이어스: 아니요. 3년 동안 잠겨 있었어요.
 
-070. VALENTE: Nobody in Washington, perhaps. Turn to page nineteen.
-    발렌치: 워싱턴에선 아무도 못 읽었겠죠. 19쪽을 펴 보세요.
+070. VALENTE: Locked in Washington, perhaps. Turn to page nineteen.
+    발렌치: 워싱턴에선 그랬겠죠. 19쪽을 펴 보세요.
 
 071. ELIAS: It's a print log.
     일라이어스: 출력 기록이네요.
@@ -302,7 +302,7 @@
     일라이어스: 내가 보내는 걸 전부 읽는 사람들도 있지, 톰. 내가 달리 정할 때까지 이건 이 방에서 안 나가.
 
 096. TOM: Your call. I'll walk the perimeter.
-    톰: 당신 결정이지. 난 주변 좀 돌게.
+    톰: 네 결정이지. 난 주변 좀 돌게.
 
 097. SAMIRA: He's gone. Look at the control line, bottom right. "Copy two of three."
     사미라: 갔어요. 오른쪽 아래 관리 줄 보세요. "3부 중 2부."
@@ -419,7 +419,7 @@
     아나: 10월 전에 미나스에 일자리를 만드는 거라면 대통령궁은 뭐든 지지할 거예요. 하지만 이게 함정이라면, 그랜트 씨, 브라질 모든 신문이 '그랜트의 함정'이라고 부르게 만들 겁니다.
 
 135. ELIAS: Fair. I'll put my name on it.
-    일라이어스: 공정하네요. 제 이름을 걸죠.
+    일라이어스: 그럴 만하죠. 제 이름을 걸죠.
 
 136. VALENTE: Eleven-twenty, Senhor Grant. You're early. Americans are always early for funerals and late for weddings.
     발렌치: 11시 20분이네요, 그랜트 씨. 일찍 오셨어요. 미국인들은 장례식엔 늘 일찍 오고 결혼식엔 늦죠.

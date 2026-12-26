@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 존 헤이의 '문호 개방' 각서 (1899–1900) — 드미트리가 "러시아는 공손하게 아무 말도 안 했다"고 비꼬고, 일라이어스와 프랭크가 헤이의 '이미 다 동의했다'는 선언을 블러핑의 교본으로 쓰며, 저우 한이 "그 문은 중국에게 묻지도 않고 중국 위에 연 문"이라고 반박한다
 > - 전술 태그: [설득] [비밀] [블러핑] [유출]
-> - 이번 화의 핵심 표현: face-saving / de-confliction / escalation ladder / red line / attribution / asset / open source / "Public isn't the same as read." / "No readout, no cable, no grateful phone call." / "Ask me something I can say yes to."
+> - 이번 화의 핵심 표현: de-confliction / escalation ladder / red line / sea anchor / final and definitive / open source / "Public isn't the same as read." / "No readout, no cable, no grateful phone call." / "Ask me something I can say yes to."
 > - 복선/연결: 드미트리의 러시아 위성 바람·해류 자료(9일째 '작고 따뜻한 점') · 아나의 알칸타라 개방 센터 위성 기록(12일째 거울 반사 4픽셀, 24시간 뒤 공개 규칙) · 잉그리드의 노르웨이 표류 모델(가상 구명보트 5천 개) → 이름 없는 모래톱 세 개가 든 상자 → 8화 17일째 발견 · Orbis Lens가 같은 러시아 영상을 독점 구매하려 함(할버드가 조종사를 '잃어버린 채로' 두려 한다는 정황) · 매기가 잉그리드에게 처음으로 직접 전화(일라이어스의 동선 탐색)
 
 ---
@@ -167,7 +167,7 @@
     드미트리: 또 수비네. 넌 벽만 쌓아, 일라이어스. 언젠간 공격해야 해. 안 그러면 우리 둘 다 이 판 앞에서 늙어 죽을 거야.
 
 051. SAMIRA: Brasília's on screen two. She's four minutes early. She's never early.
-    사미라: 브라질리아 2번 화면에 연결됐어요. 4분 일찍 들어왔어요. 한 번도 일찍 온 적 없는 분인데.
+    사미라: 브라질리아가 2번 화면에 연결됐어요. 4분 일찍 들어왔어요. 한 번도 일찍 온 적 없는 분인데.
 
 052. ELIAS: Then she's either worried or angry. Good morning, Dr. Campos.
     일라이어스: 그럼 걱정하고 있거나 화가 났거나 둘 중 하나네요. 안녕하세요, 캄푸스 박사님.
@@ -203,7 +203,7 @@
     사미라: 솔직하게 말해도 될까요? 저희도 해 봤어요. 11테라바이트예요.
 
 063. ANA: That's why I called early. Our director didn't wait for Washington to ask. Her team has been going through the passes since Saturday.
-    아나: 그래서 일찍 전화한 거예요. 우리 소장은 워싱턴이 부탁할 때까지 기다리지 않았어요. 그 팀이 토요일부터 통과 기록을 하나하나 보고 있었어요.
+    아나: 그래서 일찍 전화한 거예요. 우리 소장은 워싱턴이 부탁할 때까지 기다리지 않았어요. 소장 팀이 토요일부터 통과 기록을 하나하나 살펴보고 있어요.
 
 064. ELIAS: Why? Nobody asked Brazil to look.
     일라이어스: 왜요? 브라질한테 찾아 달라고 한 사람은 없었잖아요.
@@ -295,7 +295,7 @@
 093. ELIAS: Go on.
     일라이어스: 계속해요.
 
-094. INGRID: The American model assumed his raft had a sea anchor out, so it drifts with the current. The Chinese assumed a man in the water, no raft at all.
+094. INGRID: The American model assumed his raft had a sea anchor out, so it would drift with the current. The Chinese assumed a man in the water, no raft at all.
     잉그리드: 미국 모델은 보트에 바다닻이 내려져 있다고 가정해서 해류 따라 흘러가게 했어요. 중국은 보트 없이 사람만 물에 떠 있다고 가정했고요.
 
 095. SAMIRA: So if he lost the anchor, the wind does the work.
@@ -434,7 +434,7 @@
     저우: 아주 영리하네. 오늘 오후에 우리 직원들이 이걸 뭐라고 불렀는지 알아? '문호 개방 정책'. 좋은 뜻으로 한 말은 아니었어.
 
 140. ZHOU: In 1899 your Mr. Hay opened a door on China without asking China. The next summer, eight foreign armies marched through it into Beijing. We teach that in middle school.
-    저우: 1899년에 너희 헤이 씨는 중국한테 묻지도 않고 중국 위에 문을 열었지. 이듬해 여름엔 외국 군대 여덟 나라가 그 문으로 베이징까지 행군해 들어왔고. 우린 그걸 중학교에서 가르쳐.
+    저우: 1899년에 너희 헤이 씨는 중국한테 묻지도 않고 중국 위에 문을 열었지. 이듬해 여름엔 여덟 나라 외국 군대가 그 문으로 베이징까지 행군해 들어왔고. 우린 그걸 중학교에서 가르쳐.
 
 141. ELIAS: Those armies came for the siege of the legations, not because of Hay. And his second note asked the powers to leave China whole. Your textbooks skip that part.
     일라이어스: 그 군대들은 공사관 포위 때문에 온 거지, 헤이 때문이 아니야. 그리고 헤이의 두 번째 각서는 열강한테 중국을 온전히 남겨 두라고 요구했어. 너희 교과서는 그 대목을 건너뛰지.
@@ -478,7 +478,7 @@
 - **Public isn't the same as read.** — 공개된 정보와 실제로 읽힌 정보는 다르다 (060)
 - **Hypothetically speaking, if I asked you to…** — 상대의 원칙을 시험하는 가정형 요청 (079)
 - **open source** — 누구나 쓰고 검증할 수 있게 공개된 (090)
-- **sea anchor / leeway** — 바다닻 / 바람에 밀려 흐르는 정도(표류 모델의 핵심 변수) (094~096)
+- **sea anchor** — 바다닻. 내려져 있으면 보트가 해류를 따르고, 잃으면 바람에 밀린다(표류 모델의 핵심 변수) (094~095)
 - **What worries me is…** — 강조구문으로 우려를 꺼내는 표현 (108)
 - **We just get quieter.** — 잉그리드의 말버릇, 거짓말 대신 말을 줄이는 방식 (116)
 - **red line** — 넘으면 안 되는 한계선 (144)

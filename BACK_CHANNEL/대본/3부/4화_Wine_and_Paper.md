@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 4화 · 서사 기능: 3부의 첫 핵심 화 · 정보 거래 · '세 번째 문' · 사미라 누명의 복선
-> - 배경: 파리 주프랑스 미국 대사관 보안 회의실(2028년 10월 12일 목요일 오전, 바이크소 사태 12일째) → 같은 날 오후 대사관 안뜰(데이턴과 전화) → 같은 날 저녁 8시 7구의 식당 '셰 베르젠(Chez Vergennes, 가상)' 2층 개인실 → 같은 날 새벽 1시 대사관 보안 회의실(매기와 전화)
+> - 배경: 파리 주프랑스 미국 대사관 보안 회의실(2028년 10월 12일 목요일 오전, 바이크소 사태 12일째) → 같은 날 오후 대사관 안뜰(데이턴과 전화) → 같은 날 저녁 8시 7구의 식당 '셰 베르젠(Chez Vergennes, 가상)' 2층 개인실 → 이튿날 새벽 1시 대사관 보안 회의실(매기와 전화)
 > - 등장인물: 일라이어스 그랜트, 사미라 하다드, 톰 레예스, 프랭크 그랜트(전화), 장뤽 마르샹(MARCHAND), 매기 홀러웨이(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 벤저민 프랭클린의 파리 외교와 프랑스 동맹 (1776–1778) — 프랭크가 프랭클린의 비서 에드워드 밴크로프트가 영국 첩자였다는 이야기로 "유출은 바로 옆 책상에 있었다"고 경고하고, 마르샹이 "프랑스 없이는 미국도 없다"고 과장하자 일라이어스가 베르젠의 진짜 동기(1763년의 앙갚음, 새러토가 이후의 계산)로 반박한다
 > - 전술 태그: [거짓말] [설득] [공갈] [블러핑] [유출] [세 번째 문]
-> - 이번 화의 핵심 표현: attribution / strategic autonomy / false flag / little green men / collective defense / Article Five / Everything has a price, but I accept wine. / an accusation without a name is just weather
+> - 이번 화의 핵심 표현: attribution / strategic autonomy / false flag / little green men / Article Five / Everything has a price, but I accept wine. / an accusation without a name is just weather
 > - 복선/연결: 1화 가짜 전문(9월 29일자, 10월 3일 유출) · 3화 독일 총리실 도청 유출과 바이스의 '전략적 자율' 공세 · 2부 11·12화 브뤼셀 계좌·"브뤼셀의 친구들" → 마르샹에게 현금을 제시한 '벨기에 주소, 미국 억양'의 컨설팅 회사 · 단말기 OPS-ANX-07, 9월 29일 23:14 → 5화(계정 주인이 사미라) · 마르샹이 쥔 '2쪽' → 6화 · 밴크로프트(비서가 첩자) 이야기 → 5화의 의심
 
 ---
@@ -62,7 +62,7 @@
     톰: 장뤽 마르샹은 뭐든 일부러 골라, 대장. DGSE에서 30년이야. 우리한테도 팔았고 영국한테도 팔았고, 아마 사우디한테도 팔았을걸. 와인 중개상을 전속으로 둔 스파이는 파리에 그 사람 하나야.
 
 016. ELIAS: What does he have that we want?
-    일라이어스: 우리가 원하는 걸 그 사람이 뭘 갖고 있는데?
+    일라이어스: 그 사람한테 우리가 원할 만한 게 뭐가 있는데?
 
 017. TOM: Word from the station is he's got the transmission record. Where the fake cable first came out of the wall, so to speak.
     톰: 지국 쪽 얘기로는 전송 기록을 갖고 있대. 말하자면 그 가짜 전문이 처음 어느 벽 구멍에서 튀어나왔는지.
@@ -322,8 +322,8 @@
 102. MARCHAND: I've watched four of your press conferences, Monsieur Grant. When you promise something you can't deliver, you touch your nose.
     마르샹: 당신 기자회견을 네 번 봤어요, 그랜트 씨. 지킬 수 없는 약속을 할 때면 코를 만지시더군요.
 
-103. ELIAS: Fair enough. I can't promise you Callaway's signature. Nobody can, including Callaway, on a Monday.
-    일라이어스: 인정합니다. 캘러웨이 장관 서명은 약속 못 해요. 아무도 못 해요. 월요일엔 장관 본인도요.
+103. ELIAS: Fair enough. I can't promise you Callaway's signature. Nobody can, including Callaway, on a Friday.
+    일라이어스: 인정합니다. 캘러웨이 장관 서명은 약속 못 해요. 아무도 못 해요. 금요일엔 장관 본인도요.
 
 104. MARCHAND: Then we have enjoyed a lovely dinner and nothing else.
     마르샹: 그럼 우린 근사한 저녁을 먹었을 뿐 아무것도 없는 거네요.
@@ -482,7 +482,7 @@
 - **buy it and bury it** — 사들여서 묻어 버리다(공개를 막으려고 매수하다) (089)
 - **You touched your nose.** — 블러핑의 '텔(tell)'을 짚는 짧은 반격 (100)
 - **Let me be very clear about what I can honestly promise.** — 약속의 범위를 정직하게 한정하는 협상 표현 (113)
-- **It would be such a shame if…** — 돌려 말한 위협 (122)
+- **It would be such a shame.** — 돌려 말한 위협 (122)
 - **false flag** — 위장 공작(남의 소행처럼 꾸미기) / Are you sure he isn't selling you a false flag? (142)
 
 ## 역사 노트 (낭독하지 않음)

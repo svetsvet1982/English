@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 처치 위원회 (1975) — 톰이 "처치 위원회는 결국 아무것도 못 찾은 쇼였다"고 깎아내리자 일라이어스가 우편 개봉·전보 복사·암살 계획·FISA 탄생으로 반박하고, 프랭크가 "감시자를 없애자는 게 아니라 감시자를 지켜볼 사람을 두자는 것"이라는 교훈을 준다
 > - 전술 태그: [배신] [거짓말] [블러핑] [비밀] [유출]
-> - 이번 화의 핵심 표현: Am I my brother's keeper? / counterintelligence / tasking / plausible deniability / I'm not going to dignify that. / Is that a confession or a question? / A watcher you can see is better than ten you can't. / Pass the salt.
+> - 이번 화의 핵심 표현: Am I my brother's keeper? / counterintelligence / tasking / plausible deniability / above my pay grade / Is that a confession or a question? / A watcher you can see is better than ten you can't. / Pass the salt.
 > - 복선/연결: 톰의 보고서 표제 "KEEPER / BROTHER — Weekly 20"(1월 16일 헬싱키부터 매주) · 랭글리 방첩센터 특별조사과 · 1월 감시 지시서의 '요청 부서' 칸은 검게 지워져 있음(옐레나 부록의 검은 줄과 같은 수법) · 톰이 4화에서 발렌치가 준 19·20쪽을 몰래 찍어 보냄 → 랭글리의 사본은 "3부 중 3부" · 일라이어스는 톰을 돌려보내지 않음("보이는 감시자 하나가 안 보이는 열보다 낫다") → 7화 미끼 작전, 열흘간의 "소금 좀 줘"
 
 ---
@@ -65,7 +65,7 @@
     일라이어스: 내용 미상이라. 다행이네.
 
 017. SAMIRA: That's what you take from this? He's been reporting on you for five months, and on me, and you're pleased about the list?
-    사미라: 거기서 그게 보여요? 다섯 달 동안 특사님을 보고하고, 저까지 보고했는데, 목록 얘기에 다행이라고요?
+    사미라: 거기서 건진 게 그거예요? 다섯 달 동안 특사님을 보고하고, 저까지 보고했는데, 목록 얘기에 다행이라고요?
 
 018. ELIAS: I'm pleased about one thing so I don't throw a chair at the other. There's a difference.
     일라이어스: 하나에 다행이라고 해야 다른 하나 때문에 의자를 안 던지죠. 그 차이예요.
@@ -79,8 +79,8 @@
 021. SAMIRA: He must have shot them out of your bag that night in Minas. You left it in the guesthouse when you went back to the terrace.
     사미라: 미나스에서 그날 밤 특사님 가방에서 꺼내 찍었겠죠. 테라스에 다시 갈 때 가방을 게스트하우스에 두고 갔잖아요.
 
-022. ELIAS: And that same night Tom went off to "walk the perimeter."
-    일라이어스: 그리고 바로 그날 밤 톰은 '주변을 돌아보러' 나갔고요.
+022. ELIAS: And that same day Tom went off to "walk the perimeter."
+    일라이어스: 그리고 바로 그날 톰은 '주변을 돌아보러' 나갔고요.
 
 023. SAMIRA: Permission to be blunt?
     사미라: 솔직하게 말해도 될까요?

@@ -20,10 +20,10 @@
     톰: 보안 회선 연결됐어. 위성 단말기, 호텔 스위트, 커튼 닫음. 월요일 상루이스에서 이 이상은 무리야.
 
 002. CALLAWAY: Grant. I've got Mark Dorsey from Defense on the line, and he's been waiting forty minutes to ruin your morning.
-    캘러웨이: 그랜트. 국방부 마크 도시 차관도 연결돼 있어. 자네 아침을 망치려고 40분째 기다렸다더군.
+    캘러웨이: 그랜트. 국방부 마크 도시 차관도 연결돼 있어. 네 아침을 망치려고 40분째 기다렸다더군.
 
 003. DORSEY: Morning, Grant. Long time since the Situation Room. I hear Brazil agrees with you.
-    도시: 좋은 아침이에요, 그랜트. 상황실 이후 오랜만이네. 브라질 날씨가 잘 맞나 봐요.
+    도시: 좋은 아침이에요, 그랜트. 상황실 이후 오랜만이네요. 브라질 날씨가 잘 맞나 봐요.
 
 004. ELIAS: The humidity agrees with me. The politics are still deciding.
     일라이어스: 습도는 잘 맞아요. 정치는 아직 고민 중이고요.
@@ -53,7 +53,7 @@
     일라이어스: 브라질 건설사요. 선거 다섯 달 앞두고.
 
 013. DORSEY: The Brazilian election isn't my department. American satellites are.
-    도시: 브라질 선거는 내 소관이 아니에요. 미국 위성이 내 소관이지.
+    도시: 브라질 선거는 내 소관이 아니에요. 미국 위성이 내 소관이죠.
 
 014. ELIAS: It's about to be. Sanction Brazilian companies now, and every candidate in that country gets to run against Washington. Brazil doesn't drift toward Beijing. It sprints.
     일라이어스: 곧 소관이 될 거예요. 지금 브라질 기업을 제재하면 그 나라 후보들은 전부 워싱턴을 상대로 선거를 치르게 돼요. 브라질은 베이징 쪽으로 흘러가는 정도가 아니라 전력 질주할 거예요.
@@ -95,7 +95,7 @@
     일라이어스: 열흘이면 그 두 번째 접시가 비바람 덮개인지 무기인지 알아내는 데도 충분해요. 무기라면 제재안엔 제가 직접 서명하죠.
 
 027. CALLAWAY: You don't have signing authority.
-    캘러웨이: 자넨 서명 권한 없어.
+    캘러웨이: 넌 서명 권한 없어.
 
 028. ELIAS: Then I'll carry the pen to whoever does.
     일라이어스: 그럼 권한 있는 분께 펜을 들고 가겠습니다.
@@ -371,7 +371,7 @@
     일라이어스: 그게 싸움의 전부야, 우리 딸. 말 그대로 아빠의 이번 주야.
 
 119. ROSIE: You sound tired. Like, more tired than Norway tired.
-    로지: 목소리 피곤해 보여. 노르웨이 때보다 더.
+    로지: 목소리가 피곤하게 들려. 노르웨이 때보다 더.
 
 120. ELIAS: It's hot here, and everybody's lying in a different language.
     일라이어스: 여긴 덥고, 다들 각자 다른 언어로 거짓말을 해서 그래.
@@ -418,14 +418,14 @@
 134. SAMIRA: Just like that. Nothing personal, Tom. Elias said no one sees it. No one.
     사미라: 그냥 그렇게요. 개인적인 감정은 없어요, 톰. 특사님이 아무도 보여 주지 말랬어요. 아무도요.
 
-135. TOM: Trust is a budget line, man. Fine. I'll go call my station chief before Dorsey calls him first.
+135. TOM: Trust is a budget line, man. Fine. I'll go call my station chief before Dorsey beats me to it.
     톰: 신뢰도 예산 항목이라니까. 알았어. 도시가 먼저 전화하기 전에 지국장한테 전화나 하러 갈게.
 
 136. ELIAS: Tom. Tell him I said hello.
     일라이어스: 톰. 내가 안부 전하더라고 해 줘.
 
 137. TOM: He'll be thrilled. He asks about you more than you'd think.
-    톰: 아주 감격하겠네. 생각보다 당신 안부를 자주 묻거든.
+    톰: 아주 감격하겠네. 생각보다 네 안부를 자주 묻거든.
 
 138. CALLAWAY: You said ten days, Grant. It's been ten hours.
     캘러웨이: 열흘이라고 했지, 그랜트. 지금 열 시간 지났어.

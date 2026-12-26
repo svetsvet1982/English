@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 2010년 위키리크스 '케이블게이트' — 25만여 건의 국무부 전문 — 브랜든이 "난 매닝처럼 25만 건을 쏟아붓지 않았다, 그때도 죽은 사람은 없었다"고 자기 합리화하자, 일라이어스가 매닝의 35년형과 주멕시코 대사의 사임, 신변이 위험해져 옮겨야 했던 취재원들로 반박하며 압박한다
 > - 전술 태그: [거짓말(블러핑)] [공갈] [설득] [배신] [유출]
-> - 이번 화의 핵심 표현: courier / chain of custody / proffer / cooperating witness / immunity / Let's not make this personal. Yet. / What would it take for…? / Is that a confession or a question?
+> - 이번 화의 핵심 표현: courier / hearsay / proffer / cooperating witness / immunity / Let's not make this personal. Yet. / What would it take for…? / Is that a confession or a question?
 > - 복선/연결: 8화 카나리아(프루잇 사본, 열람실 40분) · 브랜든은 '손'이고 문건은 Halberd 사람 '카버'가 넘김 · "이건 7층에서 온 거니 고치지 마" → 12화 · 5화 사미라 기사도 브랜든이 보냄 · 파이 암호를 브랜든이 앎(누가 가르쳤나) · '금요일 파이'를 아는 사람: 톰, 루, 캘러웨이(8화) · 11월 4일 실종 → 10화, 4부 11화
 
 ---
@@ -44,7 +44,7 @@
     톰: 연방 수사를 두고 의회 보좌관한테 거짓말하겠다는 거잖아. 그게 법을 몇 개나 휘게 하는지 알아?
 
 010. ELIAS: I'll lie to a staffer. I won't lie to a jury. If this ever gets that far, everything he says tonight goes in front of a prosecutor first.
-    일라이어스: 보좌관한텐 거짓말해. 배심원한텐 안 하고. 일이 거기까지 가면, 오늘 밤 그가 하는 말은 전부 검사 앞에 먼저 가.
+    일라이어스: 보좌관한텐 거짓말해도 배심원한텐 안 해. 일이 거기까지 가면, 오늘 밤 그가 하는 말은 전부 검사 앞에 먼저 가.
 
 011. TOM: And who's the prosecutor?
     톰: 그 검사가 누군데?
@@ -122,7 +122,7 @@
     브랜든: 기억 안 나요. 누가요. 저기요, 그냥 좀, 제가 왜 여기 있는 거예요, 그랜트 씨?
 
 036. ELIAS: You know why. Last Thursday at four fifty-two, you signed for my status report at the Senate security office.
-    일라이어스: 알잖아요. 지난 목요일 4시 52분에 상원 보안실에서 내 상황 보고서 수령 서명했죠.
+    일라이어스: 알잖아요. 지난 목요일 오후 4시 52분에 상원 보안실에서 내 상황 보고서 수령 서명했죠.
 
 037. BRANDON: I sign for a hundred documents a week. That's literally my job.
     브랜든: 일주일에 문서 백 건씩 서명해요. 말 그대로 그게 제 일이에요.
@@ -170,7 +170,7 @@
     브랜든: 이거, 지금 떠보시는 거잖아요. 낚시하시는 거예요. 문장 하나랑 서명 대장 하나 갖고 제가 겁먹길 바라는 거죠.
 
 052. ELIAS: Let's not make this personal. Yet. Your phone records are already with the FBI, Brandon. Every call and every message after five-thirty on Thursday. Including the phone you don't think anyone knows about.
-    일라이어스: 개인적인 일로 만들지는 맙시다. 아직은요. 당신 통화 기록은 이미 FBI에 가 있어요, 브랜든. 목요일 5시 30분 이후 모든 통화랑 메시지. 아무도 모른다고 생각하는 그 폰까지 포함해서.
+    일라이어스: 개인적인 일로 만들지는 맙시다. 아직은요. 당신 통화 기록은 이미 FBI에 가 있어요, 브랜든. 목요일 오후 5시 반 이후 모든 통화랑 메시지. 아무도 모른다고 생각하는 그 폰까지 포함해서.
 
 053. BRANDON: That's — no. They'd need a warrant for that. They'd need a judge.
     브랜든: 그건, 아니에요. 그러려면 영장이 필요해요. 판사가 있어야 한다고요.
@@ -275,7 +275,7 @@
     일라이어스: 그러니까 이번엔 당신이 출처였군요.
 
 087. BRANDON: This time. Only this time. Usually there's nothing on my side to catch. That's why you caught me. I was stupid once.
-    브랜든: 이번엔요. 이번만요. 평소엔 제 쪽엔 잡힐 게 없어요. 그래서 잡히신 거예요. 딱 한 번 멍청했던 거죠.
+    브랜든: 이번엔요. 이번만요. 평소엔 제 쪽엔 잡힐 게 없어요. 그래서 저를 잡으신 거예요. 딱 한 번 멍청했던 거죠.
 
 088. ELIAS: And my assistant's name, on October sixteenth?
     일라이어스: 그럼 10월 16일, 내 보좌관 이름은요?
@@ -287,7 +287,7 @@
     일라이어스: 1시 35분엔 FBI가 아직 그 친구를 면담하고 있었어요. 그 봉투를 쓴 사람은 면담이 끝나기도 전에 결과를 알았던 거예요.
 
 091. BRANDON: I know. I thought about that later. I try not to think about things later.
-    브랜든: 알아요. 나중에 그 생각 했어요. 전 나중에 뭘 생각 안 하려고 해요.
+    브랜든: 알아요. 나중에 그 생각 했어요. 전 원래 지나간 일은 곱씹지 않으려고 해요.
 
 092. ELIAS: Where does Carver get them, Brandon?
     일라이어스: 카버는 그걸 어디서 구해요, 브랜든?
@@ -304,8 +304,8 @@
 096. ELIAS: The seventh floor of what?
     일라이어스: 어디 7층이요?
 
-097. BRANDON: Your building, Mr. Grant. He meant your building. There's only one seventh floor in this town that people say like that.
-    브랜든: 특사님 건물이요, 그랜트 씨. 특사님 건물 말이에요. 이 동네에서 사람들이 그런 식으로 부르는 7층은 하나뿐이잖아요.
+097. BRANDON: Your building, Mr. Grant. He meant your building. When people in this town say "the seventh floor" like that, there's only one.
+    브랜든: 특사님 건물이요, 그랜트 씨. 특사님 건물 말이에요. 이 동네에서 사람들이 '7층'이라고 그렇게 말하면, 그건 한 군데뿐이잖아요.
 
 098. ELIAS: Which office?
     일라이어스: 어느 사무실이요?
@@ -320,7 +320,7 @@
     브랜든: 그다음엔요? 이 사람들 모르시잖아요. 해고 안 해요. 소송도 안 걸어요. 그냥… 원래 아무것도 아니었던 사람으로 만들어 버려요.
 
 102. ELIAS: Then be somebody tomorrow at ten. In a room with a prosecutor and an FBI agent, you're the safest man in Washington.
-    일라이어스: 그럼 내일 열 시에 뭔가가 돼요. 검사랑 FBI 요원이 있는 방 안이라면 당신이 워싱턴에서 제일 안전한 사람이에요.
+    일라이어스: 그럼 내일 열 시에 '누군가'가 되면 되죠. 검사랑 FBI 요원이 있는 방 안이라면 당신이 워싱턴에서 제일 안전한 사람이에요.
 
 103. BRANDON: Not here. Not D.C. Somewhere nobody from the Hill goes on a Saturday.
     브랜든: 여기는 안 돼요. 워싱턴은 안 돼요. 의회 사람들이 토요일에 안 가는 데로요.
@@ -389,7 +389,7 @@
     일라이어스: 그럼 다 같이 가자. 고마워, 줄스. 진심이야.
 
 125. TOM: Ten forty. He's not coming, man.
-    톰: 열 시 40분. 안 온다, 얘.
+    톰: 열 시 40분. 안 온다, 대장.
 
 126. ELIAS: He's late. Frightened people are late.
     일라이어스: 늦는 거야. 겁먹은 사람은 늦어.
@@ -406,8 +406,8 @@
 130. ELIAS: "They know about the pie. Don't look for me. Tell your assistant I'm sorry."
     일라이어스: "그 사람들이 파이 얘기를 알아요. 날 찾지 마세요. 보좌관한테 미안하다고 전해 주세요."
 
-131. JULIA: He's not coming. My agent waited fifty minutes. I've been doing this for fifteen years. They don't come back after fifty minutes.
-    줄리아: 안 와. 우리 요원이 50분 기다렸어. 나 이 일 15년 했어. 50분 지나면 안 돌아와.
+131. JULIA: He's not coming. My agent waited forty minutes. I've been doing this for fifteen years. They don't come back after forty minutes.
+    줄리아: 안 와. 우리 요원이 40분 기다렸어. 나 이 일 15년 했어. 40분 지나면 안 돌아와.
 
 132. ELIAS: "They know about the pie." Tom, who knew about last night?
     일라이어스: "그 사람들이 파이 얘기를 안다." 톰, 어젯밤 일 누가 알았지?

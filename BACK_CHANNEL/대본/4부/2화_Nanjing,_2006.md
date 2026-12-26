@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 핑퐁 외교 (1971) — 일라이어스가 "작은 공이 큰 공을 움직였다"며 작은 양보부터 시작하자고 설득하고, 저우 한이 "코완이 길을 잃었다"는 단순화를 바로잡으며 마오쩌둥의 한밤중 결정을 덧붙여 "중국에서 작은 공을 치려면 맨 꼭대기의 허락이 필요하다"고 되받는다
 > - 전술 태그: [설득] [블러핑] [유출] [거짓말]
-> - 이번 화의 핵심 표현: red line / freedom of navigation / straight baselines / consular access / "Ask me something I can say yes to." / "You still touch your nose." / "the little ball moved the big ball" / "Then you know my ceiling."
+> - 이번 화의 핵심 표현: red line / freedom of navigation / straight baselines / consular access / "Ask me something I can say yes to." / "You still touch your nose." / "the little ball moved the big ball" / "Good. Now you know my ceiling."
 > - 복선/연결: 1화 저우의 전화("40위안과 고추기름") · 매기 사무실이 보낸 발언 요지가 베이징에 먼저 도착(사미라 목록 22번) · 일라이어스는 이 사실을 매기에게 숨김 · 난징센터 기숙사 '11시에 닫히는 정문과 뒷문'(3화) · 첫 영사 접견과 브룩스 소령의 전언 · 멍 대령의 이름 첫 언급(5화) · 3화 'sorry'를 둘러싼 협상 예고
 
 ---
@@ -22,7 +22,7 @@
 002. ELIAS: A tea set, two microphones, and a man named Zhou.
     일라이어스: 찻잔 세트, 마이크 두 개, 그리고 저우라는 사람.
 
-003. TOM: A ping-pong table. The basement games room. He booked it until ten.
+003. TOM: A ping-pong table. The basement game room. He booked it until ten.
     톰: 탁구대. 지하 레크리에이션 룸. 10시까지 빌렸대.
 
 004. ELIAS: Of course. He beat me every night for a year in Nanjing.
@@ -137,7 +137,7 @@
     일라이어스: 내 차례. 미국은 중국 항공기의 손실을 유감으로 여기며 실종된 조종사를 깊이 염려한다. 우리 비행은 국제 공역에서 이뤄진 합법적인 것이었고, 앞으로도 합법일 것이다.
 
 041. ZHOU: International airspace. It was inside the baselines we drew around Xisha in 1996. You call them the Paracels.
-    저우: 국제 공역이라. 우리가 1996년에 시사 군도 둘레에 그은 기선 안쪽이었어. 너희는 파라셀이라고 부르지.
+    저우: 국제 공역이라. 우리가 1996년에 시사 제도 둘레에 그은 기선 안쪽이었어. 너희는 파라셀이라고 부르지.
 
 042. ELIAS: And we didn't recognize those baselines in 1996. We don't now. You can't draw a straight line around a group of islands and call the sea inside it a lake.
     일라이어스: 그리고 우린 1996년에도 그 기선을 인정 안 했어. 지금도 안 하고. 섬 무리 둘레에 직선을 긋고 그 안의 바다를 호수라고 부를 순 없어.
@@ -173,7 +173,7 @@
     일라이어스: 그 컨설턴트, 이름이 있었어, 아니면 값만 있었어?
 
 053. ZHOU: Everybody has a name. Not everybody has permission to say it. I'm showing you this as a roommate, not as a vice minister.
-    저우: 누구나 이름은 있지. 그걸 말할 허락이 다 있는 건 아니고. 이건 차관이 아니라 룸메이트로서 보여 주는 거야.
+    저우: 누구나 이름은 있지. 다들 그 이름을 말해도 되는 건 아니고. 이건 부부장이 아니라 룸메이트로서 보여 주는 거야.
 
 054. ELIAS: Then as a roommate, thank you. And as an envoy, here's my answer. Good. Now you know my ceiling.
     일라이어스: 그럼 룸메이트로서, 고마워. 그리고 특사로서 대답할게. 잘됐네. 이제 내 천장을 알았구나.
@@ -211,8 +211,8 @@
 065. ZHOU: And Cowan gave him a T-shirt the next day. A peace sign and "Let It Be." You see? Your side always brings the cheaper gift.
     저우: 그리고 코완은 다음 날 티셔츠를 줬어. 평화 마크에 'Let It Be'. 봐, 너희 쪽은 늘 더 싼 선물을 가져와.
 
-066. ELIAS: Within a week, an American team was in Beijing. Zhou Enlai told them they'd opened a new chapter. People here still say the little ball moved the big ball.
-    일라이어스: 일주일도 안 돼서 미국 팀이 베이징에 있었어. 저우언라이가 그들한테 새 장을 열었다고 했지. 여기 사람들은 아직도 작은 공이 큰 공을 움직였다고 해.
+066. ELIAS: Within a week, an American team was in Beijing. Zhou Enlai told them they'd opened a new chapter. People in China still say the little ball moved the big ball.
+    일라이어스: 일주일도 안 돼서 미국 팀이 베이징에 있었어. 저우언라이가 그들한테 새 장을 열었다고 했지. 중국에선 아직도 작은 공이 큰 공을 움직였다고 하지.
 
 067. ZHOU: Do you know how the invitation actually happened? Chairman Mao decided against it. Then, very late, after his sleeping pills, he called his nurse and changed his mind.
     저우: 초청이 실제로 어떻게 이뤄졌는지 알아? 마오 주석은 처음엔 반대했어. 그러다 아주 늦은 밤, 수면제를 먹은 뒤에 간호사를 불러 마음을 바꿨지.
@@ -460,7 +460,7 @@
 148. ELIAS: The back gate. The guard was asleep, and you talked us past the night man in four tones.
     일라이어스: 뒷문. 경비는 자고 있었고, 넌 사성을 다 동원해서 야간 당번을 구슬려 우릴 들여보냈지.
 
-149. ZHOU: Remember it. One day the front gates may close again. Sunday, Elias. Bring me a word.
+149. ZHOU: Remember it. One day the front gate may close again. Sunday, Elias. Bring me a word.
     저우: 기억해 둬. 언젠가 정문이 다시 닫힐지도 몰라. 일요일이야, 일라이어스. 단어 하나 가져와.
 
 150. ELIAS: I'll bring you two.
@@ -489,7 +489,7 @@
 
 - 1971년 4월 일본 나고야 세계탁구선수권대회 때, 미국 선수 글렌 코완(19세)이 자기 팀 셔틀을 놓치고 중국 대표팀 버스에 올라탔다. 세계선수권 남자 단식 3연패(1961·63·65)를 이룬 좡쩌둥이 다가가 황산을 수놓은 비단 그림을 선물했고, 코완은 다음 날 평화 마크와 "Let It Be"가 적힌 티셔츠로 답례했다.
 - 중국 외교부는 미국 팀 초청에 반대하는 보고를 올렸고 마오쩌둥도 처음엔 이를 승인했다. 그러나 4월 6일 밤, 수면제를 먹은 뒤 간호사 우쉬쥔에게 외교부에 전화해 초청하라고 지시했다는 일화가 전한다. 미국 팀은 4월 10일부터 17일까지 중국을 방문했고, 저우언라이는 인민대회당에서 "여러분이 미·중 인민 관계에 새 장을 열었다"고 말했다. 중국에서는 이를 "작은 공이 큰 공을 움직였다(小球转动大球)"고 부른다. 이 흐름은 그해 7월 키신저의 비밀 방중(4부 4화)으로 이어진다.
-- 참고 사실: 중국은 1996년 5월 시사 군도(파라셀 제도) 둘레에 직선 기선을 선포했다. 미국은 이 기선이 국제법상 근거가 없다며 인정하지 않는다.
+- 참고 사실: 중국은 1996년 5월 시사(파라셀) 제도 둘레에 직선 기선을 선포했다. 미국은 이 기선이 국제법상 근거가 없다며 인정하지 않는다.
 - 극 중 활용: 일라이어스는 핑퐁 외교를 들어 사과·비행 같은 큰 문제 대신 '작은 공'(영사 접견, 가족 통화)부터 시작하자고 설득한다. 저우는 "길을 잃었다"는 단순화를 "셔틀을 놓쳤다"로 바로잡고, 마오의 한밤중 결정을 들어 "작은 공 하나도 꼭대기의 허락이 필요하다"고 자신의 한계를 알린다.
 
 ## 다음 화 예고 (낭독하지 않음)

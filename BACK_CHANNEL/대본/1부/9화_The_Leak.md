@@ -5,11 +5,11 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 9화 · 서사 기능: 타결 직전의 붕괴 · ECHO의 재등장 · 기자와의 첫 정면 대결
 > - 배경: 헬싱키 호텔 스위트(2028년 3월 2일 목요일 아침 8시) → 같은 호텔 로비, 드미트리(오전 9시) → 워싱턴 국무장관 집무실(같은 날 오후, TV로 프루잇 기자회견) → 포기 바텀의 다이너 Lou's(같은 날 밤 10시) → Lou's 밖, 로지와의 전화(밤 11시)
-> - 등장인물: 일라이어스 그랜트, 사미라 하다드, 톰 레예스, 드미트리 소콜로프, 로버트 캘러웨이 국무장관, 매기 홀러웨이, 데일 프루잇 상원의원(TV), 레나 보스, 로지 그랜트(전화)
+> - 등장인물: 일라이어스 그랜트, 사미라 하다드, 톰 레예스, 드미트리 소콜로프, 로버트 캘러웨이 국무장관, 매기 홀러웨이, 데일 프루잇 상원의원(TV), 레나 보스, 루(Lou's 주인, 단역), 로지 그랜트(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 치머만 전보 (1917) — 레나가 "유출이 민주주의를 깨웠다"며 자기 기사를 변호하자, 일라이어스가 영국이 출처를 숨기려고 '멕시코에서 훔쳤다'는 연막을 친 사실을 들어 "진짜 문서도 누군가의 목적에 쓰인다"고 반박한다
 > - 전술 태그: [유출] [공갈] [설득] [거짓말]
-> - 이번 화의 핵심 표현: Who gave you this? / on the record / off the record / burn a source / It would be a shame if… / I'd hate for this to end up on the wrong desk. / Mistakes were made. / What kind of pie?
+> - 이번 화의 핵심 표현: Who gave you this? / on the record / off the record / burn a source / It would be a shame if… / I'd hate for that to be the thing people remember… / What worries me is the timing, not the truth. / What kind of pie?
 > - 복선/연결: 유출본에 8화 조건서와 2월 29일 회담 readout 문구가 그대로 들어 있음(워싱턴 배포본) · 레나가 받은 시각 3월 1일 밤 11시 40분 · 프루잇 성명이 기사 게재 11분 뒤에 나옴(미리 써 둔 성명) · ECHO가 레나에게 보낸 첫 메시지는 1월의 '일라이어스 그랜트 복귀' · 일라이어스가 톰에게 "모스크바에 거짓말 하나 하자" → 10화 역정보 작전
 
 ---
@@ -89,7 +89,7 @@
     사미라: 일라이어스, 장관님은 '10시까지'라고 하셨어요. '10시까지, 단 무엇무엇이면 예외'가 아니라.
 
 025. ELIAS: Then I'll talk fast. Tom, get Yelena's extraction plan out of the drawer. Not to use it. Just to dust it off.
-    일라이어스: 그럼 빨리 말하죠. 톰, 옐레나 탈출 계획 서랍에서 꺼내 놔요. 쓰자는 게 아니라 먼지만 털어 두라고.
+    일라이어스: 그럼 빨리 말하죠. 톰, 옐레나 탈출 계획 서랍에서 꺼내 놔. 쓰자는 게 아니라 먼지만 털어 두라고.
 
 026. TOM: Already dusted. It's ugly. It involves a fishing boat and a lot of praying.
     톰: 이미 털었어. 보기 흉해. 어선 한 척이랑 기도가 잔뜩 필요하거든.
@@ -124,13 +124,13 @@
 036. ELIAS: If the story embarrasses the FSB, that's their problem, not yours.
     일라이어스: 그 기사로 FSB가 망신을 당한다면, 그건 그쪽 문제지 네 문제가 아니잖아.
 
-037. DMITRI: In my ministry, the FSB's problems become my problems by lunch. Friday is cancelled.
+037. DMITRI: In my ministry, the FSB's problems become my problems by lunch. Friday is canceled.
     드미트리: 우리 부처에선 FSB 문제가 점심 무렵엔 내 문제가 돼. 금요일은 취소야.
 
-038. ELIAS: Cancelled, or postponed?
+038. ELIAS: Canceled, or postponed?
     일라이어스: 취소야, 연기야?
 
-039. DMITRI: Cancelled. If you want a new word, you'll have to earn it.
+039. DMITRI: Canceled. If you want a new word, you'll have to earn it.
     드미트리: 취소. 다른 단어를 원하면 네가 벌어 와야지.
 
 040. ELIAS: Dmitri, there's a woman in Murmansk who did nothing but read the ocean honestly. That fourth paragraph puts her in danger.
@@ -217,7 +217,7 @@
 067. ELIAS: The deal isn't dead, sir. It's wounded.
     일라이어스: 거래는 죽지 않았습니다, 장관님. 다쳤을 뿐이죠.
 
-068. CALLAWAY: Sokolov cancelled Friday. In my experience, that's what dead looks like.
+068. CALLAWAY: Sokolov canceled Friday. In my experience, that's what dead looks like.
     캘러웨이: 소콜로프가 금요일을 취소했어. 내 경험상 그게 죽은 거야.
 
 069. ELIAS: He said if I wanted a new word, I'd have to earn it. Dmitri doesn't bother setting prices on things he's not willing to sell.
@@ -407,7 +407,7 @@
     레나: 제 취재원을 당신 취재원이랑 바꾸자는 거네요. 이 일은 그렇게 돌아가지 않아요.
 
 131. ELIAS: I'm not asking you to burn anyone. I'm asking you to notice whether someone is burning you.
-    일라이어스: 누굴 팔아넘기라는 게 아니에요. 누가 당신을 태워 먹고 있는지 알아차리라는 거예요.
+    일라이어스: 누굴 노출시키라는 게 아니에요. 누가 당신을 이용해 먹고 있는지 알아차리라는 거예요.
 
 132. LENA: Fine. The acoustician stays out. For now. That's the only thing you're getting tonight.
     레나: 좋아요. 음향학자는 뺄게요. 일단은요. 오늘 밤 받아 가실 건 그게 다예요.
@@ -461,7 +461,7 @@
     일라이어스: 약속했잖아. 이제 자, 우리 딸. 아빠 전화 한 통 해야 돼.
 
 149. TOM: It's midnight, boss. Either somebody's dead or you've had an idea.
-    톰: 자정이야, 대장. 누가 죽었거나 아니면 네가 아이디어가 떠올랐거나.
+    톰: 자정이야, 대장. 누가 죽었거나, 아니면 무슨 아이디어가 떠올랐거나.
 
 150. ELIAS: An idea. Somebody fed Moscow one story. Tomorrow, we feed them a worse one. Tom, I need to tell the Russians a lie.
     일라이어스: 아이디어. 누군가 모스크바에 이야기 하나를 먹였지. 내일 우린 더 나쁜 이야기를 먹일 거야. 톰, 러시아에 거짓말을 하나 해야겠어.

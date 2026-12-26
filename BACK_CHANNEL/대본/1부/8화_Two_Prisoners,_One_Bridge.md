@@ -10,7 +10,7 @@
 > - 역사 사례: 시어도어 루스벨트의 포츠머스 조약 중재 (1905) — 프랭크가 '양쪽 다 이겼다고 말할 수 있게 해 준 중재'로 아들에게 해법의 실마리를 주고, 일라이어스가 드미트리 설득에 다시 꺼낸다. 보조: 2024년 8월 앙카라 수감자 교환 — 포겔이 독일이 다시는 같은 교환을 하지 않는 이유로 든다
 > - 전술 태그: [설득] [블러핑] [거짓말] [유출] [세 번째 문]
 > - 이번 화의 핵심 표현: It's not a spy swap. It's a science exchange. / Help me help you. / I've already cleared it with Brussels. / What would it take for…? / You don't have to love it. You have to live with it. / save face / in principle / close-hold
-> - 복선/연결: 독일의 거절 통보가 워싱턴보다 모스크바에 먼저 도착(누가 흘렸나?) · 일라이어스의 블러핑("브뤼셀 승인 받았다") · 조건서는 '주요 인사 한정(principals only)'으로 워싱턴에 배포 → 9화 유출 · 드미트리 "'소수'는 밤새 늘어나는 숫자야" → 9화
+> - 복선/연결: 독일의 거절 통보가 워싱턴보다 모스크바에 먼저 도착(누가 흘렸나?) · 일라이어스의 블러핑("브뤼셀 승인 받았다") · 조건서는 '주요 인사 한정(principals only)'으로 워싱턴에 배포 → 9화 유출 · 드미트리 "'몇 명'은 밤새 불어나는 숫자야" → 9화
 
 ---
 
@@ -34,8 +34,8 @@
 006. ELIAS: With all due respect, a "no" that arrives this fast usually means the question was never really considered.
     일라이어스: 외람된 말씀이지만, 이렇게 빨리 나오는 '안 된다'는 대개 질문을 제대로 검토해 보지도 않았다는 뜻이에요.
 
-007. VOGEL: Oh, it was considered. It was considered in August 2024, when we put a man convicted of murder in a Berlin park on a plane to Ankara and watched him walk down the steps to a hug from the Kremlin.
-    포겔: 아, 검토했죠. 2024년 8월에 검토했어요. 베를린 공원에서 살인을 저질러 유죄 판결을 받은 남자를 앙카라행 비행기에 태우고, 그가 계단을 내려가 크렘린의 포옹을 받는 걸 지켜봤을 때요.
+007. VOGEL: Oh, it was considered. It was considered in August 2024, when we put a man convicted of murder in a Berlin park on a plane to Ankara and watched him walk down the steps in Moscow to a hug from the Kremlin.
+    포겔: 아, 검토했죠. 2024년 8월에 검토했어요. 베를린 공원에서 살인을 저질러 유죄 판결을 받은 남자를 앙카라행 비행기에 태우고, 그가 모스크바에서 트랩을 내려가 크렘린의 포옹을 받는 걸 지켜봤을 때요.
 
 008. ELIAS: That exchange brought home people who'd been held on fabricated charges. Journalists, a former Marine, political prisoners.
     일라이어스: 그 교환으로 조작된 혐의로 갇혀 있던 사람들이 집에 돌아왔어요. 기자, 전직 해병, 정치범들이요.
@@ -80,7 +80,7 @@
     포겔: 외교관은 진짜 질문이 민망할 때만 가정적인 질문을 하죠.
 
 022. ELIAS: Hypothetically speaking, if no German prisoner were involved at all, would Berlin object to a deal that freed an American and brought a Russian scientist West?
-    일라이어스: 가정해서 말씀드리자면, 독일 수감자가 전혀 얽히지 않는다면, 미국인 한 명을 풀어 주고 러시아 과학자 한 명을 서방으로 데려오는 거래에 베를린이 반대하실까요?
+    일라이어스: 가정해서 말씀드리자면, 독일 수감자가 전혀 얽히지 않는다면, 미국인 한 명을 풀어 주고 러시아 과학자 한 명을 서방으로 데려오는 거래에 베를린이 반대할까요?
 
 023. VOGEL: Why object to something that costs us nothing?
     포겔: 우리한테 아무 비용도 안 드는 일을 왜 반대하겠어요?
@@ -89,7 +89,7 @@
     일라이어스: 모스크바가 뭔가를 요구할 테니까요. 차관님이 도저히 용납 못 할 게 뭔지 지금 알아 두고 싶어서요.
 
 025. VOGEL: No sanctions relief. No German territory. No German courts. Beyond that, you may sell them anything you like, including your own soul.
-    포겔: 제재 완화는 안 돼요. 독일 영토도 안 되고요. 독일 법원도 안 돼요. 그 밖에는 원하는 걸 뭐든 파셔도 돼요. 당신 영혼까지도요.
+    포겔: 제재 완화는 안 돼요. 독일 영토도 안 되고요. 독일 법원도 안 돼요. 그 밖에는 원하는 걸 뭐든 파셔도 돼요. 특사님 영혼까지도요.
 
 026. ELIAS: My soul was appraised in 2025. The market wasn't impressed.
     일라이어스: 제 영혼은 2025년에 감정받았어요. 시장 반응이 별로였죠.
@@ -131,7 +131,7 @@
     일라이어스: 우리가 풀 수 있는 문제부터 다루죠. 드미트리는 수감자 한 명을 요구했어요. 우리가 줄 수 있는 수감자는 0명이고요.
 
 039. SAMIRA: And we're asking for two people, not one. Peter, and Yelena with her daughter. Moscow will never call that fair.
-    사미라: 게다가 우린 한 명이 아니라 두 명을 요구하고 있어요. 피터, 그리고 딸을 데린 옐레나요. 모스크바는 그걸 절대 공평하다고 안 할 거예요.
+    사미라: 게다가 우린 한 명이 아니라 두 명을 요구하고 있어요. 피터, 그리고 딸을 데리고 나올 옐레나요. 모스크바는 그걸 절대 공평하다고 안 할 거예요.
 
 040. TOM: Moscow doesn't even know we're asking for Yelena. Let's keep it that way until she's on our side of a fence.
     톰: 모스크바는 우리가 옐레나를 원한다는 것도 몰라. 그 여자가 철책 이쪽으로 넘어올 때까지는 계속 모르게 하자고.
@@ -154,7 +154,7 @@
 046. TOM: Cute. The FSB still says Peter's a saboteur. They've got the confession tape to prove it.
     톰: 귀엽네. FSB는 여전히 피터가 파괴공작원이래. 그걸 증명할 자백 영상도 있고.
 
-047. ELIAS: A confession to what, though? To cutting cables that, as of last month, we know a Brazilian survey ship was sitting on top of?
+047. ELIAS: A confession to what, though? To cutting cables that, since last month, we've known a Brazilian survey ship was sitting on top of?
     일라이어스: 그런데 뭘 자백했다는 거예요? 지난달에 브라질 측량선이 바로 위에 떠 있었다는 걸 우리가 알게 된 그 케이블을 잘랐다고요?
 
 048. SAMIRA: Albatroz Azul. Which means Russia didn't cut them either.
@@ -236,7 +236,7 @@
     일라이어스: 그거 고등학교 1학년 때 해 준 얘기야, 아빠.
 
 074. FRANK: And you weren't listening then either. Anyway, the sticking point was money. Japan wanted a war indemnity, and Russia's man, Witte, said they'd pay "not a kopek."
-    프랭크: 그때도 안 들었잖아. 아무튼 걸림돌은 돈이었다. 일본은 전쟁 배상금을 원했고, 러시아 대표 비테는 "단 1코페이카도" 못 낸다고 했지.
+    프랭크: 그때도 안 들었잖아. 아무튼 걸림돌은 돈이었어. 일본은 전쟁 배상금을 원했고, 러시아 대표 비테는 "단 1코페이카도" 못 낸다고 했지.
 
 075. ELIAS: And Roosevelt leaned on Tokyo to drop it.
     일라이어스: 그래서 루스벨트가 도쿄를 압박해서 포기하게 했고.
@@ -254,7 +254,7 @@
     일라이어스: 일본이 1910년에 한국을 병합했지. 그 방에 없는 사람이 늘 값을 치르네.
 
 080. FRANK: Unless somebody in the room remembers them. That's the only part of the job that matters, if you ask me. Rosie says you promised to come to her conference in March.
-    프랭크: 그 방에 있는 누군가가 그 사람들을 기억해 주지 않는다면 말이지. 내 생각엔 그게 이 일에서 유일하게 중요한 부분이야. 그리고 로지가 그러던데, 너 3월에 걔 대회 온다고 약속했다며.
+    프랭크: 그 방에 있는 누군가가 그 사람들을 기억해 주지 않는 한 말이지. 내 생각엔 그게 이 일에서 유일하게 중요한 부분이야. 그리고 로지가 그러던데, 너 3월에 걔 대회 온다고 약속했다며.
 
 081. ELIAS: I did. She's representing Norway, of all countries. I'll be there.
     일라이어스: 했지. 하필이면 노르웨이 대표래. 갈 거야.

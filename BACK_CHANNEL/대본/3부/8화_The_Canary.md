@@ -7,9 +7,9 @@
 > - 배경: 워싱턴 국무부 7층 SESA '벽장'(2028년 10월 26일 목요일 13:00 — 위원회 사본은 이날 오후 발송, 16:52 브랜든 서명) → 10월 27일(금) 08:00 부장관 집무실 → 10월 31일(화) 05:10 '벽장'(<센티널> 온라인 기사) · 같은 날 오전 국무장관 집무실 → 같은 날 밤 덜레스 공항 탑승구(로지 전화) → 11월 2일(목) 15:00 에스토니아 바이크소 양수장 앞 거리
 > - 등장인물: 일라이어스 그랜트, 톰 레예스, 매기 홀러웨이, 레나 보스(전화), 로버트 캘러웨이 국무장관, 로지 그랜트(전화), 카드리 탐, 이리나 카스크 바이크소 시장(단역), 양수장 경비병(이름 없음, 단역)
 > - 난이도: B2–C1 · 턴 수: 150
-> - 역사 사례: 수에즈 위기 (1956) — 일라이어스가 "동맹도 속인다"며 자기 보고서에 덫을 심는 것을 정당화하고, 톰이 "아이젠하워는 덫이 아니라 U-2 사진으로 알았다"고 반박한다. 캘러웨이 앞에서 일라이어스가 다시 꺼낸다("장관님은 사진 말고 저한테 들으시라고")
+> - 역사 사례: 수에즈 위기 (1956) — 일라이어스가 "동맹도 속인다"며 자기 보고서에 덫을 심는 것을 정당화하고, 톰이 "아이젠하워는 덫이 아니라 U-2 사진으로 알았다"고 반박한다. 캘러웨이가 수에즈를 꺼내 화를 내자 일라이어스가 같은 사례로 받아친다("장관님은 사진 말고 저한테 들으시라고")
 > - 전술 태그: [거짓말(덫)] [유출] [블러핑] [설득] [세 번째 문]
-> - 이번 화의 핵심 표현: canary trap / attribution / close hold / need to know / chain of custody / little green men / I'm not in a position to… / Is that a confession or a question?(변주)
+> - 이번 화의 핵심 표현: canary trap / close hold / need to know / run a sting / take a number / lawyer up / I'm not in a position to… / Is that a confession or a question?(변주)
 > - 복선/연결: 7화 "witnesses, not shields" 유출 · 7화 카드리의 감청(10월 돈) → 보고서의 '계약' 문장(출처는 빼고 일라이어스 자신의 판단으로) · 프루잇 의원실 사본 서명자 브랜든 콜 → 9화 Lou's · 레나 "어느 문장으로 시작할지 알려 주더라" → 9화 · 매기는 종이를 남기지 않는다(12화) · 경비병 "우린 군인이 아니라 경비" → 10화 볼나
 
 ---
@@ -20,7 +20,7 @@
     톰: 사미라 책상이 무슨 범행 현장을 누가 나중에 치워 놓은 것 같네.
 
 002. ELIAS: Diplomatic Security took her laptop and notebooks. They left the stapler.
-    일라이어스: 외교안보국이 노트북이랑 공책을 가져갔어. 스테이플러는 두고 갔고.
+    일라이어스: 외교보안국이 노트북이랑 공책을 가져갔어. 스테이플러는 두고 갔고.
 
 003. TOM: Four copies. Walk me through it before I help you lie.
     톰: 사본 네 개. 거짓말 돕기 전에 하나씩 설명해 봐.
@@ -50,13 +50,13 @@
     톰: 좋아. 네 개 읽어 봐.
 
 012. ELIAS: Callaway's copy says, "Whoever pays these men, it is not the Kremlin's usual paymaster."
-    일라이어스: 캘러웨이 사본엔 이렇게 써. "이자들에게 돈을 대는 게 누구든, 크렘린의 평소 물주는 아니다."
+    일라이어스: 캘러웨이 사본엔 이렇게 돼 있어. "이자들에게 돈을 대는 게 누구든, 크렘린의 평소 물주는 아니다."
 
 013. TOM: Okay. Stiff. Very Callaway.
     톰: 오케이. 딱딱하네. 딱 캘러웨이야.
 
 014. ELIAS: The Deputy Secretary's copy says, "These men answer to a payroll, not to a flag."
-    일라이어스: 부장관 사본엔, "이자들은 깃발이 아니라 급여 명세서에 답한다."
+    일라이어스: 부장관 사본엔, "이자들이 따르는 건 깃발이 아니라 급여 명부다."
 
 015. TOM: Maggie'll like that one. It sounds like something she'd say at a dinner party.
     톰: 매기가 좋아하겠다. 저녁 파티에서 할 법한 말 같아.
@@ -101,7 +101,7 @@
     일라이어스: 그리고 자기 재선 일주일 전에, 아이젠하워는 가장 가까운 동맹들이 자기를 대놓고 속였다는 걸 알게 돼. 그래서 그들을 쥐어짰지. 석유도 안 주고, 파운드화도 안 도와주고, 유엔에선 휴전 결의안.
 
 029. TOM: Right. But Ike didn't catch them with a trap. The U-2s photographed French jets in Israel that Paris had never mentioned. He caught them by looking, not by lying.
-    톰: 그래. 근데 아이크는 덫으로 잡은 게 아니야. U-2가 파리가 말도 안 한 프랑스 전투기들이 이스라엘에 있는 걸 찍었지. 거짓말이 아니라 그냥 보고 알아낸 거라고.
+    톰: 그래. 근데 아이크는 덫으로 잡은 게 아니야. U-2가 이스라엘에 있는 프랑스 전투기들을 찍었는데, 파리가 한 번도 말 안 한 거였지. 거짓말이 아니라 그냥 보고 알아낸 거라고.
 
 030. ELIAS: He had a plane that saw over walls. I've got four envelopes.
     일라이어스: 그 사람은 담 너머를 보는 비행기가 있었지. 난 봉투 네 개뿐이고.
@@ -134,7 +134,7 @@
     톰: 전부 극비 취급이지?
 
 040. ELIAS: Close hold, need to know, no copies. According to Samira's list, so were the last four leaks.
-    일라이어스: 극비 취급, 알 사람만, 복사 금지. 사미라 목록을 보면 지난 네 번 샌 것들도 다 그랬어.
+    일라이어스: 극비 취급, 알 필요가 있는 사람만, 복사 금지. 사미라 목록을 보면 지난 네 번 샌 것들도 다 그랬어.
 
 041. MAGGIE: You're hand-delivering now. Either you've gone old-fashioned or you've stopped trusting the mailroom.
     매기: 이젠 직접 배달까지 하네. 구식이 됐거나, 우편실을 못 믿게 됐거나.
@@ -149,7 +149,7 @@
     일라이어스: 그래서 그런 게 아니라…
 
 045. MAGGIE: Of course it is. "These men answer to a payroll, not to a flag." That's good, Elias. Is it true?
-    매기: 그래서 그런 거 맞아. "이자들은 깃발이 아니라 급여 명세서에 답한다." 좋다, 일라이어스. 사실이야?
+    매기: 그래서 그런 거 맞아. "이자들이 따르는 건 깃발이 아니라 급여 명부다." 좋다, 일라이어스. 사실이야?
 
 046. ELIAS: It's my assessment. Low to moderate confidence. I'd rather be early and wrong than late and polite.
     일라이어스: 제 판단이에요. 확신도는 낮음에서 중간. 늦고 점잖은 것보다 이르고 틀리는 게 나아요.
@@ -173,7 +173,7 @@
     일라이어스: 향신료 서랍 정리하면서 FBI 앞에선 절대 안 울고 버티고 있어요.
 
 053. MAGGIE: Good for her. When this is over, I'll make sure someone apologizes to her with a subject and a verb.
-    매기: 잘하고 있네. 이게 끝나면 누군가 주어와 동사 갖춘 사과를 하게 해 줄게.
+    매기: 잘하고 있네. 이게 끝나면 누군가 주어와 동사를 제대로 갖춰서 사과하게 할게.
 
 054. ELIAS: I'll hold you to that.
     일라이어스: 그 약속 꼭 지키게 할 거예요.
@@ -200,7 +200,7 @@
     톰: 프루잇 사본. 쉼표까지 똑같아.
 
 062. ELIAS: Is there anything from the other three? Payroll? Paymaster? Hired guns?
-    일라이어스: 다른 세 개에서 나온 건 없어? 급여 명세서? 물주? 고용된 총잡이?
+    일라이어스: 다른 세 개에서 나온 건 없어? 급여 명부? 물주? 고용된 총잡이?
 
 063. TOM: Nothing. The Sentinel got one copy, and it came from the Hill.
     톰: 없어. <센티널>은 사본 하나를 받았고, 그건 의회에서 나왔어.
@@ -209,7 +209,7 @@
     일라이어스: 상원 보안실에서 누가 수령 서명을 했어?
 
 065. TOM: I called a friend over there last night, because I'm a pessimist. Brandon Cole, Pruitt's chief of staff. Signed at four fifty-two on Thursday. He sat in the reading room for forty minutes.
-    톰: 비관주의자라서 어젯밤에 거기 아는 사람한테 미리 전화해 놨지. 브랜든 콜, 프루잇 수석 보좌관. 목요일 4시 52분 서명. 열람실에 40분 앉아 있었대.
+    톰: 비관주의자라서 어젯밤에 거기 아는 사람한테 미리 전화해 놨지. 브랜든 콜, 프루잇 수석 보좌관. 목요일 오후 4시 52분 서명. 열람실에 40분 앉아 있었대.
 
 066. ELIAS: Forty minutes for three pages.
     일라이어스: 세 쪽짜리를 40분이나.
@@ -277,8 +277,8 @@
 087. ELIAS: Or somebody wanted the hawks to have a slogan before Thursday.
     일라이어스: 아니면 목요일 전에 매파한테 구호 하나 쥐여 주고 싶었거나.
 
-088. LENA: You're going in with it. I heard.
-    레나: 당신도 같이 들어간다면서요. 들었어요.
+088. LENA: You're going in with the convoy. I heard.
+    레나: 당신도 행렬이랑 같이 들어간다면서요. 들었어요.
 
 089. ELIAS: From whom?
     일라이어스: 누구한테서요?
@@ -296,7 +296,7 @@
     캘러웨이: 그러니까 사실이군. 국무장관한테 손댄 보고서를 보냈어.
 
 094. ELIAS: Same report, four fingerprints. Yours didn't leak. The committee's did.
-    일라이어스: 같은 보고서에 지문 네 개. 장관님 건 안 샜어요. 위원회 건 샜고요.
+    일라이어스: 같은 보고서에 지문 네 개. 장관님 건 안 샜습니다. 샌 건 위원회 거고요.
 
 095. CALLAWAY: You set a trap in my building without asking me.
     캘러웨이: 내 건물에 나한테 묻지도 않고 덫을 놨군.
@@ -353,7 +353,7 @@
     일라이어스: 완전 국무부스럽다.
 
 113. ROSIE: Hey, that's my line. Jake went as a leak. He just carried a bucket.
-    로지: 야, 그거 내 대사야. 제이크는 유출로 분장했어. 그냥 양동이 하나 들고 다녔어.
+    로지: 잠깐, 그거 내 대사거든. 제이크는 유출로 분장했어. 그냥 양동이 하나 들고 다녔어.
 
 114. ELIAS: Tell Jake I've met a lot of leaks, and none of them were that honest about it.
     일라이어스: 제이크한테 전해. 아빠가 유출을 많이 만나 봤는데, 그렇게 솔직한 유출은 처음 본다고.
@@ -416,7 +416,7 @@
     경비병: 거기 서. 넌 누구야?
 
 134. ELIAS: A witness. Your neighbors' engineers need to check the main valve, or the school runs dry by Monday. Two of them, no tools bigger than a wrench, twenty minutes.
-    일라이어스: 증인이오. 이웃들 수도 기술자가 주 밸브를 봐야 해요. 안 그러면 월요일엔 학교 물이 끊겨요. 두 명, 렌치보다 큰 연장 없이, 20분.
+    일라이어스: 증인이에요. 이웃들 수도 기술자가 주 밸브를 봐야 해요. 안 그러면 월요일엔 학교 물이 끊겨요. 두 명, 렌치보다 큰 연장 없이, 20분.
 
 135. SENTRY: Nobody goes inside. Those are the instructions.
     경비병: 아무도 못 들어가. 그게 지시야.

@@ -17,7 +17,7 @@
 ## 대본
 
 001. SAMIRA: It's out. Six a.m. sharp, on the Sentinel's site and in a Hamburg weekly at the same minute. "U.S. Spied on Chancellor's Security Team."
-    사미라: 나왔어요. 오전 6시 정각, 센티널 사이트하고 함부르크의 한 주간지에 같은 분에 떴어요. "미국, 총리 안보팀 감청."
+    사미라: 나왔어요. 오전 6시 정각, 센티널 사이트하고 함부르크의 한 주간지에 같은 시각에 떴어요. "미국, 총리 안보팀 감청."
 
 002. ELIAS: Read me the first paragraph.
     일라이어스: 첫 문단 읽어 줘요.
@@ -70,8 +70,8 @@
 018. TOM: Can I say the obvious thing? Back in February, I heard someone in that building had a Russian girlfriend. That's probably why we were listening.
     톰: 뻔한 얘기 하나 해도 돼? 2월에 그 건물 누가 러시아인 여자친구를 사귄다고 들었잖아. 아마 그래서 우리가 엿들었을 거야.
 
-019. ELIAS: Probably. Don't say "probably" in this building. The walls here are older than the alliance.
-    일라이어스: 아마도. 이 건물에서 "아마"라는 말은 하지 마. 여기 벽은 동맹보다 오래됐어.
+019. ELIAS: Probably. Don't say "probably" in this building. Even the walls here have ears.
+    일라이어스: 아마도. 이 건물에서 "아마"라는 말은 하지 마. 여기 벽에도 귀가 있어.
 
 020. TOM: Fine. Then I'll say something historical. Kennedy stood right over there and told the whole city he was a jelly doughnut.
     톰: 좋아. 그럼 역사적인 얘기 하나 할게. 케네디가 바로 저기서 도시 전체한테 자기가 젤리 도넛이라고 했잖아.
@@ -133,7 +133,7 @@
 039. WEISS: Then you remember what it left out. Present tense, future tense. Never the past. Your White House chose its tenses very carefully, Mr. Grant. We learned to read American grammar that year.
     바이스: 그럼 뭐가 빠졌는지도 기억하시겠군요. 현재 시제, 미래 시제. 과거는 한 번도 없었죠. 당신네 백악관은 시제를 아주 신중하게 골랐습니다, 그랜트 씨. 우린 그해에 미국식 문법 읽는 법을 배웠죠.
 
-040. ELIAS: The Chancellor then said, "Spying among friends is not acceptable."
+040. ELIAS: The Chancellor said at the time, "Spying among friends is not acceptable."
     일라이어스: 그때 총리께서 "친구끼리 엿보는 건 용납할 수 없다"고 하셨죠.
 
 041. WEISS: And fifteen years later, here we are. Friends. So let me tell you what Germany is doing today. As of noon, the Federal Intelligence Service suspends all liaison with American agencies. All of it.
@@ -166,8 +166,8 @@
 050. ELIAS: Herr Weiss, if Germany lends that cable its credibility, the only people who win are the ones who wrote it.
     일라이어스: 바이스 씨, 독일이 그 전문에 신뢰를 실어 주면, 이기는 건 그걸 쓴 사람들뿐입니다.
 
-051. WEISS: And there is one more thing. Our counterintelligence has identified the two officers at your embassy across from the Brandenburg Gate who ran this collection. I have their names on my desk.
-    바이스: 그리고 하나 더 있습니다. 우리 방첩 당국이 브란덴부르크 문 맞은편 당신네 대사관에서 이 수집을 맡았던 요원 두 명을 확인했습니다. 그 이름이 제 책상 위에 있습니다.
+051. WEISS: And there is one more thing. Our counterintelligence has identified the two officers at your embassy next to the Brandenburg Gate who ran this collection. I have their names on my desk.
+    바이스: 그리고 하나 더 있습니다. 우리 방첩 당국이 브란덴부르크 문 옆 당신네 대사관에서 이 수집을 맡았던 요원 두 명을 확인했습니다. 그 이름이 제 책상 위에 있습니다.
 
 052. ELIAS: And?
     일라이어스: 그래서요?
@@ -344,7 +344,7 @@
     일라이어스: 그리고 당신이 가짜를 거절했어도, 진짜는 편집장을 통해 결국 나갔겠죠.
 
 110. LENA: So I'm not the source of anything. I'm the delivery truck.
-    레나: 그럼 난 뭐의 출처도 아니네요. 배달 트럭이지.
+    레나: 그럼 난 출처 같은 게 아니네요. 그냥 배달 트럭이지.
 
 111. ELIAS: You're the truck everyone trusts. That's why they keep loading you.
     일라이어스: 모두가 믿는 트럭이죠. 그래서 계속 당신한테 짐을 싣는 거고요.
@@ -358,8 +358,8 @@
 114. MAGGIE: The President is not going to say "we're sorry we did this" about the NSA. Not four weeks before an election.
     매기: 대통령은 NSA를 두고 "우리가 한 일을 사과한다"고는 안 할 거야. 선거 4주 전에는 절대.
 
-115. ELIAS: Then not an apology. A fact. "The collection you've read about took place, it ended in January, and it will not resume." Three verbs. One of them in the past.
-    일라이어스: 그럼 사과 말고 사실을요. "보도된 수집은 실제로 있었고, 1월에 끝났으며, 재개되지 않을 것이다." 동사 세 개. 그중 하나는 과거형.
+115. ELIAS: Then not an apology. A fact. "The collection you've read about took place, it ended in January, and it will not resume." Three verbs. Two of them in the past.
+    일라이어스: 그럼 사과 말고 사실을요. "보도된 수집은 실제로 있었고, 1월에 끝났으며, 재개되지 않을 것이다." 동사 세 개. 그중 둘은 과거형.
 
 116. MAGGIE: You've been spending too much time with your father. All right. I'll take it to the President tonight. No promises.
     매기: 너 아버지랑 너무 오래 있었나 보다. 좋아. 오늘 밤 대통령께 가져가 볼게. 약속은 못 해.
@@ -391,8 +391,8 @@
 125. FRANK: Did you eat? Julia says you look thin on the news.
     프랭크: 밥은 먹었니? 줄리아가 뉴스에 나온 네가 말라 보인대.
 
-126. ELIAS: I had a pretzel in Berlin. Dad, what did the surgeon say?
-    일라이어스: 베를린에서 프레첼 먹었어. 아빠, 외과 의사는 뭐래?
+126. ELIAS: I had a pretzel in Berlin. Dad, what did the doctor say?
+    일라이어스: 베를린에서 프레첼 먹었어. 아빠, 의사는 뭐래?
 
 127. FRANK: November twenty-first. I told her that's two days before Thanksgiving. She said, "Then you'll have something to be thankful for." I like her.
     프랭크: 11월 21일이래. 추수감사절 이틀 전이라고 했더니 "그럼 감사할 거리가 생기시겠네요" 하더라. 마음에 드는 양반이야.
@@ -413,7 +413,7 @@
     일라이어스: 실망시켰기 때문이라고?
 
 133. FRANK: A man who's never let you down doesn't need to show up. The one who has, and shows up anyway, that's the one you remember. Go show up, son.
-    프랭크: 한 번도 실망시킨 적 없는 사람은 굳이 찾아올 필요가 없어. 실망시켜 놓고도 그래도 찾아오는 사람, 그게 기억에 남는 사람이야. 가서 찾아가라, 아들아.
+    프랭크: 한 번도 실망시킨 적 없는 사람은 굳이 찾아올 필요가 없어. 실망시켜 놓고도 그래도 찾아오는 사람, 그게 기억에 남는 사람이야. 가서 얼굴을 보여 줘라, 아들아.
 
 134. WEISS: Mr. Grant. Weiss. As promised.
     바이스: 그랜트 씨. 바이스입니다. 약속대로 전화 드립니다.

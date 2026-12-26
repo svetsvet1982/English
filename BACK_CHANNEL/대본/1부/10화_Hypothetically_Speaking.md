@@ -35,7 +35,7 @@
     톰: 무슨 이야기야?
 
 007. ELIAS: Someone handed Moscow a version of our deal that made them look weak. So we hand them a version of the alternative that makes them look much worse.
-    일라이어스: 누군가 모스크바에 그쪽을 약해 보이게 만드는 우리 거래 버전을 건넸어요. 그러니까 우린 대안이 훨씬 더 나쁘다는 버전을 건네는 거예요.
+    일라이어스: 누군가 모스크바에 그쪽을 약해 보이게 만드는 우리 거래 버전을 건넸어요. 그러니까 우린 그쪽을 훨씬 더 나빠 보이게 만드는 대안 버전을 건네는 거예요.
 
 008. SAMIRA: A fake Plan B.
     사미라: 가짜 플랜 B.
@@ -199,8 +199,8 @@
 061. ELIAS: Then let me try a less American one. Hypothetically speaking, if a document like that existed, who do you think would have written it?
     일라이어스: 그럼 덜 미국적인 걸로 해 볼게. 가정해서 말하자면, 그런 문서가 존재한다면 누가 썼을 것 같아?
 
-062. DMITRI: People who don't want my engineer to go home and your engineer to come home. People like your senator with the television voice.
-    드미트리: 내 엔지니어가 집에 가는 것도, 너희 엔지니어가 집에 오는 것도 원치 않는 사람들. 텔레비전 목소리를 가진 너희 상원의원 같은 사람들.
+062. DMITRI: People who don't want your engineer to go home, or my country to come out of this clean. People like your senator with the television voice.
+    드미트리: 너희 엔지니어가 집에 가는 것도, 우리나라가 이 일에서 깨끗하게 빠져나오는 것도 원치 않는 사람들. 텔레비전 목소리를 가진 너희 상원의원 같은 사람들.
 
 063. ELIAS: Hypothetically, then, if Friday's deal stays dead, those are the people who'll be in the room next time. Not me.
     일라이어스: 그럼 가정하자면, 금요일 거래가 계속 죽어 있으면 다음번에 그 방에 있을 사람들이 바로 그 사람들이야. 내가 아니라.
@@ -286,8 +286,8 @@
 090. ELIAS: That's exactly what I was planning.
     일라이어스: 마침 그럴 계획이었어요.
 
-091. DMITRI: You brought the board. Good. You also brought a face I haven't seen since Montreal. A man who hasn't slept.
-    드미트리: 체스판 가져왔군. 좋아. 몬트리올 이후로 못 본 얼굴도 가져왔네. 잠 못 잔 남자 얼굴.
+091. DMITRI: You brought the board. Good. You also brought a face I haven't seen since 2025. A man who hasn't slept.
+    드미트리: 체스판 가져왔군. 좋아. 2025년 이후로 못 본 얼굴도 가져왔네. 잠 못 잔 남자 얼굴.
 
 092. ELIAS: I slept on the plane. For eleven minutes. I counted.
     일라이어스: 비행기에서 잤어. 11분. 세어 봤지.
@@ -472,7 +472,7 @@
 
 - **dead drop / service a drop** — 직접 만나지 않고 물건을 두고 가는 비밀 전달 장소 / 그 장소를 수거하다 (003, 051)
 - **put something on nicer letterhead** — 같은 내용을 더 공식적인 문서처럼 꾸미다 (016)
-- **Draw lines, not conclusions.** — 결론을 서두르지 말고 연결만 해 두라 (028)
+- **Don't draw conclusions yet. Just draw lines.** — 결론을 서두르지 말고 연결만 해 두라 (028)
 - **I'm not in a position to confirm or deny…** — 확인도 부인도 할 수 없다: 공식 회피 표현 (059)
 - **Hypothetically speaking…** — 책임 없이 가능성을 띄우는 표현 (061, 063)
 - **the devil you know** — (아는 악마가 낫다) 익숙한 차악 / the devil I know is better than the devil I don't (064)

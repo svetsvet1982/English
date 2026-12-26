@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 프랭클린 루스벨트의 '선린 정책' (1933) — 일라이어스가 톰에게 '좋은 이웃'의 조건으로 꺼내고, 프랭크가 몬테비데오 회의·아이티 철군·1936년 리우 방문으로 살을 붙인다. 발렌치는 "고무와 비행장을 가지러 온 이웃"이라고 비꼬고, 일라이어스가 "둘 다 사실"이라고 반박한다
 > - 전술 태그: [거짓말] [블러핑] [공갈] [배신의 역이용] [유출]
-> - 이번 화의 핵심 표현: Good fences make good neighbors. / sting / beneficial owner / plausible deniability / You were already playing. I just picked the music. / I'd hate for this to end up on the wrong desk. / Help me help you. / What worries me is…
+> - 이번 화의 핵심 표현: A watcher you can see is worth ten you can't. / sting / beneficial owner / plausible deniability / You were already playing. I just picked the music. / I'd hate for that file to end up on the wrong desk. / Help me help you. / What worries me is…
 > - 복선/연결: 6화에서 드러난 톰의 감시 임무 → 일라이어스가 쫓아내지 않고 역이용 · 미끼 '회계사 오타비우 프라두' · 톰의 보고서(6월 12일 밤 11시 40분) → 약 41시간 만에 발렌치가 들이밂(실제로는 그 전날 이미 앎) · 사미라의 목록에 새 항목 · 랭글리 방첩부 배포선 7명 중 3명이 계약직(4부 11화 복선) · "1964년에 우리가 아직 공개 안 한 게 뭔지 찾아요" → 8화
 
 ---
@@ -164,7 +164,7 @@
     톰: 오, 그렇게 시작하는 문장 정말 좋아. 끝이 늘 그렇게 좋거든.
 
 050. ELIAS: Valente's lithium auction closes in three weeks, and Tianlu is about to sign a land lease next to Alcântara. If both happen, Brazil is gone for a decade. I'm not going to watch that politely.
-    일라이어스: 발렌치의 리튬 경매가 3주 뒤에 마감되고, 톈루는 알칸타라 옆 부지 임대 계약에 막 서명하려고 해. 둘 다 성사되면 브라질은 10년 동안 떠나는 거야. 그걸 점잖게 구경만 하진 않을 거야.
+    일라이어스: 발렌치의 리튬 경매가 3주 뒤에 마감되고, 톈루는 알칸타라 옆 부지 임대 계약에 막 서명하려고 해. 둘 다 성사되면 브라질은 10년은 넘어가 버리는 거야. 그걸 점잖게 구경만 하진 않을 거야.
 
 051. TOM: What does "not politely" look like, in Grant terms?
     톰: 그랜트 기준으로 "점잖지 않게"는 어떤 건데?
@@ -274,7 +274,7 @@
 086. FRANK: There's my son. It's nearly eleven down there, isn't it? Did you eat?
     프랭크: 우리 아들이구나. 거긴 거의 열한 시지? 밥은 먹었니?
 
-087. ELIAS: Half a cow, Dad. I had dinner with a man who's lying to me while I lied to him.
+087. ELIAS: Half a cow, Dad. I had dinner with a man who was lying to me while I lied to him.
     일라이어스: 소 반 마리, 아빠. 나한테 거짓말하는 사람이랑 저녁 먹으면서 나도 거짓말했어.
 
 088. FRANK: Sounds like every faculty meeting I ever sat through. What's the history question tonight?
@@ -379,7 +379,7 @@
 121. ELIAS: He also pulled the Marines out of Haiti and signed at Montevideo that no state has the right to intervene in another. Both things are true. That's usually how history works.
     일라이어스: 아이티에서 해병대를 빼고, 어떤 나라도 남의 나라에 간섭할 권리가 없다고 몬테비데오에서 서명한 것도 루스벨트예요. 둘 다 사실이에요. 역사는 보통 그렇게 굴러가요.
 
-122. VALENTE: Then here is a true thing about the present. Your 2025 inquiry file. Nineteen pages, your login, two-fourteen in the morning. It's still in my drawer. And I know a very patient senator who'd love a copy.
+122. VALENTE: Then here is a true thing about the present. Your 2025 inquiry file. Page nineteen, your login, two-fourteen in the morning. It's still in my drawer. And I know a very patient senator who'd love a copy.
     발렌치: 그럼 현재에 대한 사실 하나 말씀드리죠. 당신의 2025년 조사 파일. 19쪽, 당신 계정, 새벽 2시 14분. 아직 제 서랍에 있어요. 그리고 사본을 아주 갖고 싶어 할 참을성 많은 상원의원을 하나 알죠.
 
 123. ELIAS: Pruitt.
@@ -407,7 +407,7 @@
     발렌치: 늘 그래요. 사람들이 제 집에서 나갈 땐 똑똑해진 기분이죠. 그러다 주머니에서 뭐가 없어졌는지 알아채고요.
 
 131. ELIAS: Then check your pockets tonight. You just confirmed you have a source who reads American intelligence reports within forty-eight hours. That source is now burned.
-    일라이어스: 그럼 오늘 밤 주머니 확인해 보세요. 미국 정보 보고서를 48시간 안에 읽는 취재원이 있다는 걸 방금 확인해 주셨어요. 그 취재원은 이제 끝났어요.
+    일라이어스: 그럼 오늘 밤 주머니 확인해 보세요. 미국 정보 보고서를 48시간 안에 읽는 정보원이 있다는 걸 방금 확인해 주셨어요. 그 정보원은 이제 끝났어요.
 
 132. VALENTE: You assume I care about my sources. I have so many.
     발렌치: 제가 제 정보원들을 아낀다고 생각하시나 봐요. 전 많거든요.
@@ -457,8 +457,8 @@
 147. SAMIRA: Number ten. "June twelfth, Otávio Prado. One report, seven readers, forty-one hours to Valente." I'm switching to ink.
     사미라: 10번. "6월 12일, 오타비우 프라두. 보고서 하나, 열람자 일곱, 발렌치까지 41시간." 이제 볼펜으로 쓸게요.
 
-148. TOM: So what now? You can't send them another report. Everything you say to me goes straight to him.
-    톰: 그럼 이제 어떡해? 그쪽에 보고서를 또 보낼 순 없잖아. 네가 나한테 하는 말이 전부 그 사람한테 곧장 가는데.
+148. TOM: So what now? I can't stop sending them reports. Everything you say to me goes straight to him.
+    톰: 그럼 이제 어떡해? 난 그쪽에 보고를 멈출 수도 없어. 네가 나한테 하는 말이 전부 그 사람한테 곧장 가는데.
 
 149. ELIAS: Then I stop having secrets worth selling. If every secret we keep can be sold, the safest thing is to put ours on the table before anyone else does.
     일라이어스: 그럼 팔 만한 비밀을 안 가지면 돼. 우리가 지키는 비밀이 전부 팔릴 수 있다면, 제일 안전한 건 남들보다 먼저 우리 걸 테이블에 올려놓는 거야.
@@ -494,4 +494,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 8화 "The Confession": 일라이어스는 유출 문건의 진위를 다투는 대신 1964년 '형제 샘 작전' 관련 미공개 문서를 먼저 기밀 해제해 아나에게 건넨다. 아나는 처음으로 그를 믿기 시작하고, 캘러웨이는 격노한다. "You apologized for 1964 without asking me?"
+- 8화 "The Confession": 일라이어스는 유출 문건의 진위를 다투는 대신 1964년 사우바도르 영사관의 미공개 전문(조아킹 캄푸스의 이름이 든)을 먼저 기밀 해제해 아나에게 건넨다. 아나는 처음으로 그를 믿기 시작하고, 캘러웨이는 격노한다. "You apologized for 1964 without asking me?"

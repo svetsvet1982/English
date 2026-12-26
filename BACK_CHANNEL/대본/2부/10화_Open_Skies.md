@@ -4,13 +4,13 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 10화 · 서사 기능: 해법 제시 · 블러핑의 대가 · 유출 경로의 새 단서
-> - 배경: 브라질리아 미국 대사관 보안 회의실(2028년 7월 31일 월요일 오전, 데이턴과 전화) → 플라나우투 궁 아나 캄푸스 집무실(같은 날 오후) → 브라질리아 호텔 라운지(같은 날 저녁, 리 첸) → 대사관 보안 회의실(같은 날 밤, 브뤼셀·워싱턴과 통화)
+> - 배경: 브라질리아 미국 대사관 보안 회의실(2028년 7월 31일 월요일 점심 무렵, 데이턴과 전화) → 플라나우투 궁 아나 캄푸스 집무실(같은 날 오후) → 브라질리아 호텔 라운지(같은 날 저녁, 리 첸) → 대사관 보안 회의실(같은 날 밤, 브뤼셀·워싱턴과 통화)
 > - 등장인물: 일라이어스 그랜트, 사미라 하다드, 톰 레예스, 프랭크 그랜트(전화), 아나 베아트리스 캄푸스, 리 첸, 잉그리드 할보르센(전화), 로버트 캘러웨이 국무장관(화상)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 아이젠하워의 '오픈 스카이' 제안 (1955) — 프랭크가 "숨길 게 없다는 걸 보여 주는 게 가장 센 수"라며 일라이어스에게 해법의 이름을 주고, 리 첸이 "결국 U-2를 띄우려던 속임수"라며 비틀자 일라이어스가 반쯤 인정하며 1992년 '오픈 스카이 조약'으로 반박한다
 > - 전술 태그: [설득] [블러핑] [거짓말] [공갈] [유출]
-> - 이번 화의 핵심 표현: dual-use / sovereignty / memorandum of understanding (MOU) / I've already cleared it with Brussels. / What would it take for…? / You don't have to love it. You have to live with it. / It would be a shame if… / Nothing to hide is the strongest hand.
-> - 복선/연결: 아나는 남동생 카이우 건(9화 협박)을 공개할지 아직 결정하지 못함(12화) · 일라이어스가 오후 4시 10분 워싱턴에 보낸 전문 문장이 두 시간 만에 리 첸의 입에서 나옴 — 배포 명단 6명, 7층 둘 포함(사미라의 목록) · 브뤼셀과 베이징이 서로 상대가 먼저 하길 기다리는 '원' → 금요일(8월 4일) NSC 전까지 풀어야 함(화면 밖에서 풀림 → 12화 5개국 서명) · 잉그리드 첫 2부 등장(3부 브뤼셀 복선)
+> - 이번 화의 핵심 표현: dual-use / sovereignty / memorandum of understanding (MOU) / I've already cleared it with Brussels. / What would it take for…? / You don't have to love it. You have to live with it. / It would be a shame if… / a threat with a decimal point
+> - 복선/연결: 아나는 남동생 카이우 건(9화 협박)을 공개할지 아직 결정하지 못함(12화) · 일라이어스가 오후 4시 10분 워싱턴에 보낸 전문 문장이 2시간 10분 만에 리 첸의 입에서 나옴 — 배포 명단 6명, 7층 둘 포함(사미라의 목록) · 브뤼셀과 베이징이 서로 상대가 먼저 하길 기다리는 '원' → 금요일(8월 4일) NSC 전까지 풀어야 함(화면 밖에서 풀림 → 12화 5개국 서명) · 잉그리드 첫 2부 등장(3부 브뤼셀 복선)
 
 ---
 
@@ -127,8 +127,8 @@
 037. ELIAS: Pão de queijo from the embassy cafeteria. It counts.
     일라이어스: 대사관 식당 치즈빵. 그것도 밥이야.
 
-038. FRANK: Cheese bread is not a vegetable. What's wrong? You only call back this fast when you need a story.
-    프랭크: 치즈빵은 채소가 아니다. 무슨 일이야? 이렇게 빨리 다시 전화하는 건 이야기가 필요할 때뿐이잖니.
+038. FRANK: Cheese bread is not a vegetable. What's wrong? You only pick up this fast when you need a story.
+    프랭크: 치즈빵은 채소가 아니다. 무슨 일이야? 이렇게 빨리 전화를 받는 건 이야기가 필요할 때뿐이잖니.
 
 039. ELIAS: Dad, did anyone ever beat a spying problem by inviting the other side to watch?
     일라이어스: 아빠, 상대한테 와서 보라고 초대해서 스파이 문제를 이긴 사람 있어?
@@ -145,8 +145,8 @@
 043. ELIAS: Or which side wanted to look like it had nothing to hide.
     일라이어스: 아니면 어느 쪽이 숨길 게 없어 보이고 싶어 했는지를 봤거나.
 
-044. FRANK: You always were my most annoying student. Both can be true, son. The idea outlived the men. Thirty-some countries signed an Open Skies treaty in 1992.
-    프랭크: 넌 늘 제일 성가신 학생이었어. 둘 다 사실일 수 있단다, 얘야. 생각은 사람보다 오래 살아. 1992년에 서른 개 넘는 나라가 오픈 스카이 조약에 서명했지.
+044. FRANK: You always were my most annoying student. Both can be true, son. The idea outlived the men. Thirty-some countries ended up in the Open Skies treaty signed in 1992.
+    프랭크: 넌 늘 제일 성가신 학생이었어. 둘 다 사실일 수 있단다, 얘야. 생각은 사람보다 오래 살아. 1992년에 서명된 오픈 스카이 조약엔 결국 서른 개 넘는 나라가 들어왔지.
 
 045. ELIAS: And we walked out of it in 2020.
     일라이어스: 그리고 우린 2020년에 탈퇴했고.
@@ -212,7 +212,7 @@
     아나: 국방부가 그걸 동의했어요? 미국 위성 궤도를 공개하는 걸?
 
 066. ELIAS: Most of them are already on the internet, published by amateurs with binoculars. What we'd lose is the pretense.
-    일라이어스: 대부분은 이미 인터넷에 있습니다. 쌍안경 든 아마추어들이 올려 놓았죠. 우리가 잃는 건 체면치레뿐입니다.
+    일라이어스: 대부분은 이미 인터넷에 있습니다. 쌍안경 든 아마추어들이 올려놓았죠. 우리가 잃는 건 체면치레뿐입니다.
 
 067. ANA: You didn't answer my question.
     아나: 제 질문에 답 안 하셨어요.
@@ -248,7 +248,7 @@
     아나: 공식적으로. 그 단어를 쓰시는 방식이 우리 할아버지 심문관들이 "자발적으로"라는 말을 쓰던 방식이랑 똑같네요.
 
 078. ELIAS: That's fair, and I deserve it. But ask yourself what you'd lose by saying yes to the idea before you know who else says yes.
-    일라이어스: 그 말씀 맞습니다. 들어도 쌉니다. 하지만 누가 또 찬성할지 알기 전에 이 구상에 찬성하면 뭘 잃으시는지 따져 보세요.
+    일라이어스: 그 말씀 맞습니다. 그런 말 들어도 할 말 없습니다. 하지만 누가 또 찬성할지 알기 전에 이 구상에 찬성하면 뭘 잃으시는지 따져 보세요.
 
 079. ANA: My credibility, if your Europeans turn out to be imaginary.
     아나: 제 신뢰도요. 당신네 유럽인들이 상상 속 인물로 드러나면.
@@ -325,8 +325,8 @@
 103. LI: Then you admit it was a trick.
     리 첸: 그럼 속임수였다는 걸 인정하시는군요.
 
-104. ELIAS: I admit we were spying anyway. But the idea outlived the trick. In 1992, more than thirty countries signed an Open Skies treaty, Russia included, and flew over each other for years.
-    일라이어스: 우리가 어차피 정찰을 하고 있었다는 건 인정합니다. 하지만 그 구상은 속임수보다 오래 살아남았어요. 1992년에 러시아를 포함한 서른 개 넘는 나라가 오픈 스카이 조약에 서명했고, 몇 년 동안 서로의 상공을 날았습니다.
+104. ELIAS: I admit we were spying anyway. But the idea outlived the trick. An Open Skies treaty was signed in 1992. More than thirty countries joined, Russia included, and flew over each other for years.
+    일라이어스: 우리가 어차피 정찰을 하고 있었다는 건 인정합니다. 하지만 그 구상은 속임수보다 오래 살아남았어요. 1992년에 오픈 스카이 조약이 서명됐고, 러시아를 포함한 서른 개 넘는 나라가 가입해 몇 년 동안 서로의 상공을 날았습니다.
 
 105. LI: And then the Americans withdrew.
     리 첸: 그러고는 미국이 탈퇴했죠.
@@ -350,7 +350,7 @@
     리 첸: 저희는 통신 회사거든요, 그랜트 씨.
 
 112. ELIAS: Then let me give you something equally specific. Whoever sold you that sentence sells to Rodrigo Valente too. You're shopping at the same store as the man who's auctioning your lithium.
-    일라이어스: 그럼 저도 똑같이 구체적인 걸 드리죠. 그 문장을 판 사람은 호드리구 발렌치한테도 팝니다. 대표님은 당신네 리튬을 경매에 붙인 남자와 같은 가게에서 장을 보고 계신 거예요.
+    일라이어스: 그럼 저도 똑같이 구체적인 걸 드리죠. 그 문장을 판 사람은 호드리구 발렌치한테도 팝니다. 대표님은 사려는 리튬을 경매에 붙인 바로 그 남자와 같은 가게에서 장을 보고 계신 거예요.
 
 113. LI: You can't know that.
     리 첸: 그걸 아실 수가 없잖아요.
@@ -406,8 +406,8 @@
 130. INGRID: Elias, I work for NATO. The Commission is on the other side of town, and they enjoy reminding us of that.
     잉그리드: 일라이어스, 난 NATO 소속이에요. 집행위원회는 도시 반대편에 있고, 그쪽은 그걸 우리한테 상기시키는 걸 즐기죠.
 
-131. ELIAS: I know. But you know the head of the space program's cabinet. You told me in Tromsø you once beat him at cross-country skiing.
-    일라이어스: 알아요. 그래도 우주 프로그램 담당 보좌진 책임자를 알잖아요. 트롬쇠에서 그 사람을 크로스컨트리 스키로 이긴 적 있다고 했잖아요.
+131. ELIAS: I know. But you know the space commissioner's head of cabinet. You told me in Tromsø you once beat him at cross-country skiing.
+    일라이어스: 알아요. 그래도 우주 담당 집행위원의 비서실장을 알잖아요. 트롬쇠에서 그 사람을 크로스컨트리 스키로 이긴 적 있다고 했잖아요.
 
 132. INGRID: Twice. He still hasn't forgiven me. What did you tell the Brazilians?
     잉그리드: 두 번이요. 아직도 날 용서 안 했어요. 브라질 쪽엔 뭐라고 했어요?
@@ -494,4 +494,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 11화 "Follow the Ship": 톰과 사미라가 Albatroz Azul의 용선료를 따라가자 버지니아 레스턴의 한 회사 이름이 나온다. 연방경찰의 '만조 작전'이 시작되고, 궁지에 몰린 발렌치가 일라이어스에게 거래를 제안한다.
+- 11화 "Follow the Ship": 톰과 사미라가 알바트로스 아줄의 용선료를 따라가자 버지니아 레스턴의 한 회사 이름이 나온다. 연방경찰의 '만조 작전'이 시작되고, 궁지에 몰린 발렌치가 일라이어스에게 거래를 제안한다.

@@ -50,7 +50,7 @@
     잉그리드: 그럼 수중청음기 가진 다른 모든 나라로 좁혀지네요. 출처가 러시아인가요?
 
 012. ELIAS: I'd rather not answer that, and I'd rather not lie to you either. So I'll say nothing and let you draw your own conclusions.
-    일라이어스: 대답하지 않는 게 좋겠고, 거짓말도 하고 싶지 않아요. 그러니 아무 말 안 할 테니 판단은 직접 하시죠.
+    일라이어스: 대답하지 않는 게 좋겠고, 거짓말도 하고 싶지 않아요. 그러니 아무 말 않을게요. 판단은 직접 하시죠.
 
 013. INGRID: That's a very Norwegian answer. Fine. But understand something about this part of the world.
     잉그리드: 아주 노르웨이스러운 대답이네요. 좋아요. 하지만 이 지역에 대해 하나는 알아 두세요.
@@ -190,8 +190,8 @@
 058. SAMIRA: It's the same ship. Same hum, same whine. It's sitting right on top of the cable.
     사미라: 같은 배예요. 같은 웅웅 소리, 같은 낑낑 소리. 케이블 바로 위에 떠 있어요.
 
-059. NYGAARD: Same ship, same thrusters, same winch. And one more thing, which is my favorite. Hear that thin, high note? Forty-seven hertz.
-    뉘고르: 같은 배, 같은 추진기, 같은 윈치. 그리고 하나 더, 제가 제일 좋아하는 거예요. 저 가늘고 높은 소리 들려요? 47헤르츠.
+059. NYGAARD: Same ship, same thrusters, same winch. And one more thing, which is my favorite. Hear that thin, steady note? Forty-seven hertz.
+    뉘고르: 같은 배, 같은 추진기, 같은 윈치. 그리고 하나 더, 제가 제일 좋아하는 거예요. 저 가늘고 일정한 소리 들려요? 47헤르츠.
 
 060. ELIAS: It sounds like someone humming through their teeth.
     일라이어스: 누가 이를 악물고 콧노래 부르는 것 같네요.
@@ -335,7 +335,7 @@
     일라이어스: 브라질 측량선이요. 알바트로스 아줄, 산투스 선적. 공식적으로는 풍력 단지 측량 중이었고요.
 
 107. MAGGIE: Brazilian. Well. That's not a word I expected to hear tonight.
-    매기: 브라질이라. 글쎄. 오늘 밤 듣게 될 줄 몰랐던 단어네.
+    매기: 브라질이라. 이거 참. 오늘 밤 듣게 될 줄은 몰랐던 단어네.
 
 108. ELIAS: Nor did I. The Pentagon's Russian ship was tied up at a pier in Murmansk.
     일라이어스: 저도요. 국방부가 지목한 러시아 배는 무르만스크 부두에 묶여 있었고요.
@@ -427,8 +427,8 @@
 137. INGRID: Leading it when?
     잉그리드: 언제 이끄는데요?
 
-138. ELIAS: Until Lund is out and our source is somewhere safe. Weeks, not months. Long enough to plan an exfiltration.
-    일라이어스: 룬드가 나오고 출처가 안전한 곳에 갈 때까지요. 몇 달이 아니라 몇 주. 탈출을 계획할 만큼의 시간이요.
+138. ELIAS: When Lund is out and our source is somewhere safe. Weeks, not months. Long enough to plan an exfiltration.
+    일라이어스: 룬드가 나오고 출처가 안전한 곳에 가면요. 몇 달이 아니라 몇 주. 탈출을 계획할 만큼의 시간이요.
 
 139. INGRID: And Washington will hold that long? No sanctions, no speeches, no "Russian pirates" from your Pentagon?
     잉그리드: 그럼 워싱턴은 그동안 버텨 줄까요? 제재도, 연설도, 국방부의 '러시아 해적' 타령도 없이?
@@ -452,19 +452,19 @@
     잉그리드: 그건 받아들일게요. 특사님 약속은 좋은 얘길 들었거든요. 워싱턴 약속은 신문에서 읽었고요.
 
 146. SAMIRA: Sorry to interrupt the view. Tom just messaged. Pike's first drop went in tonight, the text you wrote. And the Sentinel's website has nothing on Norway. Yet.
-    사미라: 경치 감상 방해해서 죄송해요. 방금 톰한테 연락 왔어요. 파이크의 첫 수거함 전달이 오늘 밤 들어갔대요. 특사님이 쓴 글로요. 그리고 <센티널> 웹사이트엔 노르웨이 얘기가 없어요. 아직은요.
+    사미라: 경치 감상 방해해서 죄송해요. 방금 톰한테 연락 왔어요. 파이크가 오늘 밤 첫 전달물을 수거함에 넣었대요. 특사님이 쓴 문구로요. 그리고 <센티널> 웹사이트엔 노르웨이 얘기가 없어요. 아직은요.
 
 147. ELIAS: "Yet" is the most honest word in my business.
-    일라이어스: '아직은'이 내 업계에서 제일 정직한 단어죠.
+    일라이어스: '아직은'이 우리 업계에서 제일 정직한 단어죠.
 
 148. INGRID: So who hires a Brazilian ship to cut Norwegian cables and leaves a Russian fingerprint on the glass?
     잉그리드: 그럼 대체 누가 브라질 배를 빌려 노르웨이 케이블을 자르고, 유리창엔 러시아 지문을 남기는 걸까요?
 
 149. ELIAS: I don't know yet. But if the Russians didn't cut those cables, then Peter Lund isn't paying for Russia's crime.
-    일라이어스: 아직은 몰라요. 하지만 러시아가 그 케이블을 안 잘랐다면, 피터 룬드는 러시아의 죄값을 치르고 있는 게 아니에요.
+    일라이어스: 아직은 몰라요. 하지만 러시아가 그 케이블을 안 잘랐다면, 피터 룬드는 러시아의 죗값을 치르고 있는 게 아니에요.
 
 150. INGRID: He's paying for somebody else's. Then let's find out who sent him the bill.
-    잉그리드: 다른 누군가의 죄값을 치르고 있는 거죠. 그럼 그 청구서를 누가 보냈는지 알아내 보죠.
+    잉그리드: 다른 누군가의 죗값을 치르고 있는 거죠. 그럼 그 청구서를 누가 보냈는지 알아내 보죠.
 
 ---
 
@@ -474,7 +474,7 @@
 - **The laughter was louder than it was wide.** — 비웃음은 요란했지만 널리 퍼진 건 아니었다. 통념을 바로잡는 표현 (017)
 - **off the record** — 비공식으로, 기록에 남기지 않고 (033)
 - **go dark** — (송수신기·통신이) 꺼지다 / Its AIS transponder went dark (078)
-- **hold (its) position** — 제자리를 유지하다 / holding its position over the cable (049)
+- **hold (its) position** — 제자리를 유지하다 / holding its position almost to the meter (049)
 - **The sea doesn't lie. It just mumbles.** — 증거는 거짓말하지 않지만 귀 기울여야 들린다 (063)
 - **We Norwegians don't panic. We just get quieter.** — 잉그리드의 말버릇 (071)
 - **close-hold** — 극소수만 열람하도록 제한하는 취급 방식 (111)

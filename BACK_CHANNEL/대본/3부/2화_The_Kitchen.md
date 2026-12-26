@@ -10,7 +10,7 @@
 > - 역사 사례: 베를린 공수 작전 (1948–49) — 병상의 프랭크가 "트루먼은 연설 대신 비행기를 보냈다"며 아들에게 길을 일러 주고, 일라이어스가 그 논리로 캘러웨이와 카드리를 설득한다 · (배경) 발트의 길(1989), 1949년 3월 강제 이주 — 카드리가 "왜 우리에게 이건 부엌인가"를 설명하며
 > - 전술 태그: [설득] [블러핑] [비밀] [유출]
 > - 이번 화의 핵심 표현: For you it's a map. For us it's a kitchen. / collective defense / tripwire / attribution / You don't have to love it. You have to live with it. / I'm not in a position to… / What would it take for…?
-> - 복선/연결: 에스토니아 대외정보청이 공개 36시간 전에 가짜 전문을 익명으로 받음(위조범이 탈린을 먼저 겨냥) · '물 공수'(양수장의 의미를 지움) → 7화 민간인 해법의 씨앗 · 프랭크 입원, 우회술 권고(3부 12화) · 레나에게 ECHO의 독일 관련 파일 도착, 월요일 엠바고 → 3화
+> - 복선/연결: 에스토니아 대외정보청이 공개 약 20시간 전에 가짜 전문을 익명으로 받음(위조범이 탈린을 먼저 겨냥) · '물 공수'(양수장의 의미를 지움) → 7화 민간인 해법의 씨앗 · 프랭크 입원, 우회술 권고(3부 12화) · 레나에게 ECHO의 독일 관련 파일 도착, 월요일 엠바고 → 3화
 
 ---
 
@@ -35,7 +35,7 @@
     일라이어스: 아주 효율적인 협상 방식이네요, 장관님. 마음에 듭니다.
 
 007. KADRI: We're a small country. We don't have time to be polite. First, American soldiers in Vaiksoo, not in Poland, not on a ship. Second, your President's signature on a letter saying the cable is false.
-    카드리: 우린 작은 나라예요. 예의 차릴 시간이 없어요. 첫째, 미군을 바이크소에요. 폴란드 말고, 배 위 말고. 둘째, 그 전문이 가짜라는 당신네 대통령 서명이 들어간 서한.
+    카드리: 우린 작은 나라예요. 예의 차릴 시간이 없어요. 첫째, 바이크소에 미군을. 폴란드 말고, 배 위도 말고. 둘째, 그 전문이 가짜라는 당신네 대통령 서명이 들어간 서한.
 
 008. ELIAS: The White House has already said it's a fabrication.
     일라이어스: 백악관이 이미 날조라고 발표했습니다.
@@ -76,8 +76,8 @@
 020. ELIAS: Monday. The Sentinel ran it on Tuesday.
     일라이어스: 월요일이요. 센티널은 화요일에 냈는데요.
 
-021. KADRI: Thirty-six hours before your newspaper. Same text, same "close hold." Someone wanted Estonia to read it first and panic in private.
-    카드리: 당신네 신문보다 36시간 먼저요. 같은 문장, 같은 "극비 유지." 누군가 에스토니아가 먼저 읽고 혼자 겁먹길 바란 거죠.
+021. KADRI: Twenty hours before your newspaper. Same text, same "close hold." Someone wanted Estonia to read it first and panic in private.
+    카드리: 당신네 신문보다 20시간 먼저요. 같은 문장, 같은 "극비 유지." 누군가 에스토니아가 먼저 읽고 혼자 겁먹길 바란 거죠.
 
 022. ELIAS: Did you panic?
     일라이어스: 겁먹으셨어요?
@@ -113,7 +113,7 @@
     일라이어스: 장관님, 저한테 일주일을 주시려면 뭐가 필요하겠습니까?
 
 033. KADRI: Something I can show the people of Vaiksoo by Sunday. Not a statement. They've stopped reading statements. They read the sky now.
-    카드리: 일요일까지 바이크소 사람들한테 보여 줄 수 있는 것. 성명은 말고요. 그 사람들은 성명은 그만 읽어요. 이젠 하늘을 읽죠.
+    카드리: 일요일까지 바이크소 사람들한테 보여 줄 수 있는 것. 성명은 말고요. 그 사람들, 성명은 이제 안 읽어요. 이젠 하늘을 읽죠.
 
 034. ELIAS: The drones.
     일라이어스: 드론 말씀이군요.
@@ -124,7 +124,7 @@
 036. ELIAS: By Sunday.
     일라이어스: 일요일까지라.
 
-037. KADRI: And come to my apartment tonight at seven. Kalamaja, my assistant will text you the address. I want to show you why we don't use maps.
+037. KADRI: And come to my apartment tonight at seven. Kalamaja. My assistant will text you the address. I want to show you why we don't use maps.
     카드리: 그리고 오늘 저녁 7시에 우리 집으로 오세요. 칼라마야예요. 비서가 주소를 문자로 보낼 거예요. 우리가 왜 지도를 안 쓰는지 보여 드리고 싶어요.
 
 038. ELIAS: Is that an invitation or a test?
@@ -145,8 +145,8 @@
 043. TOM: That's either a very good sign or the setup for a very bad dinner.
     톰: 그거 엄청 좋은 신호거나, 엄청 나쁜 저녁 식사의 밑밥이거나.
 
-044. ELIAS: Estonian intelligence got the cable Monday afternoon. Thirty-six hours before Lena did.
-    일라이어스: 에스토니아 정보청이 월요일 오후에 그 전문을 받았대요. 레나보다 36시간 먼저요.
+044. ELIAS: Estonian intelligence got the cable Monday afternoon. Seventeen hours before Lena did.
+    일라이어스: 에스토니아 정보청이 월요일 오후에 그 전문을 받았대요. 레나보다 17시간 먼저요.
 
 045. SAMIRA: So the forger sent it to Tallinn first. Why? To get Estonia to panic before anyone in Washington could deny it?
     사미라: 그럼 위조범이 탈린에 먼저 보낸 거네요. 왜요? 워싱턴이 부인하기도 전에 에스토니아가 겁먹게 하려고요?
@@ -335,7 +335,7 @@
     마르테: 엄마, 군인들이 탈린에도 오는지 물어봐 줘.
 
 107. KADRI: Homework, Marte. She's nine. Her class in school did a drill on Wednesday: where to go if the sirens sound.
-    카드리: 숙제, 마르테. 아이가 아홉 살이에요. 수요일에 학교에서 반 전체가 훈련을 했어요. 사이렌이 울리면 어디로 가는지.
+    카드리: 마르테, 숙제해야지. 아이가 아홉 살이에요. 수요일에 학교에서 반 전체가 훈련을 했어요. 사이렌이 울리면 어디로 가는지.
 
 108. ELIAS: I'm sorry.
     일라이어스: 유감입니다.

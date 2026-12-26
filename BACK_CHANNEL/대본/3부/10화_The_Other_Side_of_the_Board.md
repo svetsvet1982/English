@@ -23,13 +23,13 @@
     일라이어스: 몬트리올에서 3년 살았어. 캐나다 사람 흉내쯤은 낼 수 있지.
 
 003. TOM: You can do apologetic. That's not the same thing.
-    톰: 넌 미안해하는 흉내를 내는 거지. 그건 다른 거야.
+    톰: 넌 미안해하는 흉내를 낼 줄 아는 거지. 그건 다른 거야.
 
 004. ELIAS: Show me the card again.
     일라이어스: 카드 다시 보여 줘.
 
 005. TOM: Same as the old ones. Chess move on the front. And on the back: "Helsinki, Thursday. Come alone. Bring the board."
-    톰: 예전 거랑 똑같아. 앞면엔 체스 수. 뒷면엔 이렇게 써 있지. "헬싱키, 목요일. 혼자 와. 체스판 가져오고."
+    톰: 예전 거랑 똑같아. 앞면엔 체스 수. 뒷면엔 이렇게 적혀 있어. "헬싱키, 목요일. 혼자 와. 체스판 가져오고."
 
 006. ELIAS: And you're here because you don't read English?
     일라이어스: 그런데 넌 영어를 못 읽어서 여기 있는 거고?
@@ -134,7 +134,7 @@
     드미트리: 우리가 안 쓴 건 알아. 너희 위조범은 대통령을 인용되고 싶어 안달 난 사람처럼 만들어 놨더라.
 
 040. ELIAS: Then help me with the part you didn't write. Who are the men in Vaiksoo?
-    일라이어스: 그럼 네가 안 쓴 부분 말고 다른 걸 도와줘. 바이크소에 있는 남자들은 누구야?
+    일라이어스: 그럼 너희가 안 쓴 나머지 부분을 좀 도와줘. 바이크소에 있는 남자들은 누구야?
 
 041. DMITRI: Your newspapers call them "little green men." It's a very cute name for men with very ugly rifles.
     드미트리: 너희 신문은 '리틀 그린 맨'이라고 부르던데. 아주 못생긴 소총을 든 남자들한테 아주 귀여운 이름을 붙였어.
@@ -278,7 +278,7 @@
     드미트리: 쉬운 건 없어. 가능하거나 불가능하거나지. 가정해서 말하자면, 볼나가 강을 건너 돌아가면 앰버 실드는 얼마나 빨리 작아질 수 있지?
 
 088. ELIAS: Hypothetically, not before May. If it shrinks the week after your men leave, everyone sees the trade, and your minister gets his trophy at NATO's expense.
-    일라이어스: 가정하자면 5월 전엔 안 돼. 너희 사람들이 떠난 바로 다음 주에 훈련이 줄어들면 다들 맞교환을 알아채. 그럼 너희 장관은 NATO 돈으로 트로피를 받는 거고.
+    일라이어스: 가정하자면 5월 전엔 안 돼. 너희 사람들이 떠난 바로 다음 주에 훈련이 줄어들면 다들 맞교환을 알아채. 그럼 너희 장관은 NATO를 희생시켜 트로피를 받는 거고.
 
 089. DMITRI: And if it shrinks in May, my minister has to trust you for six months. That's a very long time to trust an American.
     드미트리: 그리고 5월에 줄어들면 우리 장관은 6개월 동안 널 믿어야 하지. 미국인을 믿기엔 아주 긴 시간이야.
@@ -331,8 +331,8 @@
 105. DMITRI: Because in 2025 somebody very senior made you look stupid. Until I know who, I'd rather my words didn't climb any stairs.
     드미트리: 2025년에 아주 높은 누군가가 널 멍청이로 만들었으니까. 그게 누군지 알기 전까진, 내 말이 계단을 올라가지 않았으면 해.
 
-106. FRANK: Elias? It's after six here. Did you eat?
-    프랭크: 일라이어스? 여긴 6시 넘었다. 밥은 먹었니?
+106. FRANK: Elias? It's past noon here. Did you eat?
+    프랭크: 일라이어스? 여긴 정오 넘었다. 밥은 먹었니?
 
 107. ELIAS: Herring and rye bread. Finland's idea of dinner. How are you feeling, Dad?
     일라이어스: 청어랑 호밀빵. 핀란드식 저녁이지. 몸은 좀 어때, 아빠?
@@ -449,7 +449,7 @@
     일라이어스: 누구 소행인지는 아직 확인 중이에요. 월요일까진 더 알아낼게요.
 
 145. MAGGIE: Elias, don't make me hear about it in the Sentinel. Whatever he gave you, bring it to me directly. Not in a cable.
-    매기: 일라이어스, 나 그걸 <센티널>에서 듣게 하지 마. 그가 뭘 줬든 나한테 직접 가져와. 전문으로 말고.
+    매기: 일라이어스, 나 그걸 <센티널>에서 듣게 하지 마. 그 사람이 뭘 줬든 나한테 직접 가져와. 전문으로 말고.
 
 146. ELIAS: There won't be a cable, Maggie. There won't be anything in writing.
     일라이어스: 전문은 없을 거예요, 매기. 문서 자체가 없을 거예요.
@@ -464,7 +464,7 @@
     일라이어스: 문서가 없으면 샐 것도 없지. 7층도 마찬가지야.
 
 150. TOM: Then who are you telling, man?
-    톰: 그럼 누구한테 말할 건데?
+    톰: 그럼 누구한테 말할 건데, 대장?
 
 ---
 

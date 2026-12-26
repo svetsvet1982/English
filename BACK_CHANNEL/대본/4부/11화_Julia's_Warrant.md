@@ -121,8 +121,8 @@
 035. ELIAS: A judge in Baltimore can sign for Brussels?
     일라이어스: 볼티모어 판사가 브뤼셀 걸 서명할 수 있어?
 
-036. JULIA: For American providers, yes. The Stored Communications Act lets a court with jurisdiction over the crime reach the account, wherever the servers sit. For Belgium itself, I've sent treaty requests. Belgium, Cyprus, Luxembourg.
-    줄리아: 미국 업체라면 돼. 저장통신법에 따라 범죄에 관할권이 있는 법원은 서버가 어디 있든 그 계정에 닿을 수 있어. 벨기에 자체는 사법공조 조약으로 요청서를 보냈어. 벨기에, 키프로스, 룩셈부르크.
+036. JULIA: For American providers, yes. The Stored Communications Act lets a court with jurisdiction over the crime reach the account, wherever the servers sit. For anything held overseas, I've sent treaty requests. Belgium, Cyprus, Luxembourg.
+    줄리아: 미국 업체라면 돼. 저장통신법에 따라 범죄에 관할권이 있는 법원은 서버가 어디 있든 그 계정에 닿을 수 있어. 해외에 있는 건 사법공조 조약으로 요청서를 보냈어. 벨기에, 키프로스, 룩셈부르크.
 
 037. ELIAS: That'll take months.
     일라이어스: 몇 달 걸리겠네.
@@ -232,7 +232,7 @@
 072. ELIAS: Robert Hanssen. You brought me to a spy's dead drop on a Sunday morning.
     일라이어스: 로버트 핸슨. 일요일 아침에 날 스파이 수거함으로 데려왔네.
 
-073. TOM: I brought you somewhere nobody's microphone wants to be. FBI agent, twenty-five years in, selling to Moscow on and off since 1979. He taped a package under this bridge and walked straight into the Bureau.
+073. TOM: I brought you somewhere nobody's microphone wants to be. FBI agent, twenty-five years in, selling to Moscow on and off since 1979. He taped a package under this bridge and walked straight into the Bureau's arms.
     톰: 아무 마이크도 오고 싶어 하지 않는 데로 데려온 거야. FBI 요원, 25년 차, 1979년부터 했다 말았다 하면서 모스크바에 팔았지. 이 다리 밑에 꾸러미를 붙이고 나서 FBI 품으로 곧장 걸어 들어갔어.
 
 074. ELIAS: And everyone says it was brilliant detective work.
@@ -326,7 +326,7 @@
     케인: 그랜트 씨 드시는 걸로요. 체리가 정직하다고 들었어요.
 
 104. LOU: Cherry. Twice. I'll be right over there, by the phone.
-    루: 체리. 두 개. 난 바로 저기, 전화기 옆에 있을게요.
+    루: 체리. 두 개. 전 바로 저기, 전화기 옆에 있을게요.
 
 105. KANE: Loyal man. You inspire that. It's a rare quality, and very hard to price.
     케인: 충직한 분이네요. 그랜트 씨가 그런 걸 끌어내죠. 드문 자질이고, 값을 매기기가 아주 어려워요.
@@ -350,7 +350,7 @@
     케인: 고객은 이 나라가 깨어나길 원했어요. 저희 회사는 고객에게 뭘 원하라고 말한 적이 한 번도 없습니다.
 
 112. ELIAS: And China? Orbis Lens? A seventy-two-hour blockade that never existed? Did she ask for that too?
-    일라이어스: 그럼 중국은요? Orbis Lens는요? 있지도 않았던 72시간 봉쇄는요? 그것도 그 사람이 원했나요?
+    일라이어스: 그럼 중국은요? 오르비스 렌즈는요? 있지도 않았던 72시간 봉쇄는요? 그것도 그 사람이 원했나요?
 
 113. KANE: She asked for all of it. Every crisis, every timing. I have the calendar.
     케인: 전부 그분이 원한 겁니다. 위기 하나하나, 타이밍 하나하나. 일정표가 저한테 있어요.

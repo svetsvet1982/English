@@ -64,8 +64,8 @@
 016. ELIAS: Both at once. That's elegant.
     일라이어스: 둘을 한꺼번에. 우아하네요.
 
-017. INGRID: On Monday morning, Minister Tamm formally requested Article Four consultations. It's the second time Estonia has asked. The first was in 2025, after three MiGs sat in their airspace for twelve minutes.
-    잉그리드: 월요일 아침에 탐 장관이 공식적으로 4조 협의를 요청했어요. 에스토니아가 요청한 건 두 번째예요. 처음은 2025년, 미그기 세 대가 12분 동안 영공에 머물렀을 때였죠.
+017. INGRID: On Monday morning, Minister Tamm formally requested Article Four consultations. It's not the first time Estonia has asked. The last time was in 2025, after three MiGs sat in their airspace for twelve minutes.
+    잉그리드: 월요일 아침에 탐 장관이 공식적으로 4조 협의를 요청했어요. 에스토니아가 요청한 게 처음은 아니에요. 지난번은 2025년, 미그기 세 대가 12분 동안 영공에 머물렀을 때였죠.
 
 018. SAMIRA: Article Four just means "let's talk," right? It isn't Article Five.
     사미라: 4조는 그냥 "얘기 좀 하자"는 뜻이잖아요? 5조는 아니고요.
@@ -77,7 +77,7 @@
     일라이어스: 그리고 오늘 아침 장관들이 그 방에 앉는 거고요.
 
 021. INGRID: At eleven. The text on the table is a reassurance statement. More aircraft for Baltic air policing, a battalion moved up from Poland, and the phrase "collective defense" twice.
-    잉그리드: 11시에요. 테이블에 올라간 문안은 안심시키는 성명이에요. 발트 영공 순찰 항공기 증강, 폴란드에서 대대 하나 전진 배치, 그리고 "집단 방위"라는 표현 두 번.
+    잉그리드: 11시예요. 테이블에 올라간 문안은 안심시키는 성명이에요. 발트 영공 순찰 항공기 증강, 폴란드에서 대대 하나 전진 배치, 그리고 "집단 방위"라는 표현 두 번.
 
 022. ELIAS: Who's holding it up?
     일라이어스: 누가 막고 있어요?
@@ -119,7 +119,7 @@
     잉그리드: 난 사무차장이지 검사가 아니에요. 그래도 벨기에 재무부에 스키 시합 빚진 사람이 하나 있어요. 조용히 물어볼게요.
 
 035. ELIAS: Quietly is the only way I'd want it done, believe me.
-    일라이어스: 조용히가 제가 바라는 유일한 방식이에요, 정말로.
+    일라이어스: 조용히 해 주는 게 내가 바라는 유일한 방식이에요, 정말로.
 
 036. INGRID: Good. Now go find your delegation. And Elias, if anyone in that room asks whether America will defend Vaiksoo, don't be clever. Just say yes.
     잉그리드: 좋아요. 이제 당신 대표단 찾아가요. 그리고 일라이어스, 그 방에서 누가 미국이 바이크소를 지킬 거냐고 묻거든 머리 굴리지 말아요. 그냥 그렇다고 해요.
@@ -131,7 +131,7 @@
     잉그리드: 노르웨이에선 그 둘이 별로 다르다고 생각해 본 적이 없어요.
 
 039. MAGGIE: There you are. Elias, this is Ambassador Kessler, our permanent representative. Janet, the man who made Brazil apologize back.
-    매기: 왔구나. 일라이어스, 이쪽은 케슬러 대사님, 우리 상주대표야. 재닛, 이 사람이 브라질한테서 사과를 돌려받은 그 사람이야.
+    매기: 왔구나. 일라이어스, 이쪽은 케슬러 대사님, 우리 상주대표야. 재닛, 이 사람이 브라질한테서 사과를 돌려받은 그 사람이에요.
 
 040. KESSLER: I read about São Paulo. Welcome to the alliance, Mr. Grant. It's thirty-two countries pretending to agree.
     케슬러: 상파울루 일 읽었어요. 동맹에 온 걸 환영해요, 그랜트 씨. 서른두 나라가 합의하는 척하는 곳이죠.
@@ -265,7 +265,7 @@
 083. ELIAS: With all due respect, we don't know that it's Russian.
     일라이어스: 외람된 말씀이지만, 러시아 짓인지는 모르잖아요.
 
-084. MAGGIE: Forty little green men on the Narva and a forged cable on the same week. Who else benefits?
+084. MAGGIE: Forty little green men on the Narva and a forged cable in the same week. Who else benefits?
     매기: 나르바엔 리틀 그린 맨 마흔 명, 같은 주엔 위조 전문. 그럼 누가 득을 보는데?
 
 085. ELIAS: That's the question Valente told me to ask, and I still don't like the answers. Maggie, in January, everyone in Washington knew who cut those cables. Everyone was wrong.
@@ -403,8 +403,8 @@
 129. INGRID: And a denial is exactly what you'd say either way. The Latvian ambassador said that to me before I'd finished my eggs.
     잉그리드: 그래서 부인이야말로 어느 쪽이든 할 말이라는 거죠. 라트비아 대사가 내가 달걀을 다 먹기도 전에 그렇게 말하더군요.
 
-130. ELIAS: Tom said almost the same thing yesterday about Ambassador Kessler.
-    일라이어스: 어제 톰이 케슬러 대사를 두고 거의 같은 말을 했어요.
+130. ELIAS: I said almost the same thing yesterday about Ambassador Kessler.
+    일라이어스: 어제 나도 케슬러 대사를 두고 거의 같은 말을 했어요.
 
 131. INGRID: Then let me say something no one in your delegation will. On September twelfth, 2001, this alliance invoked Article Five for the first and only time in its history. For you.
     잉그리드: 그럼 당신네 대표단 누구도 안 할 말을 내가 할게요. 2001년 9월 12일, 이 동맹은 역사상 처음이자 유일하게 5조를 발동했어요. 당신들을 위해서요.

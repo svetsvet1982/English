@@ -154,7 +154,7 @@
 046. ELIAS: As of seven this morning, yes. The President signed it on Saturday.
     일라이어스: 오늘 아침 7시부로 그렇습니다. 대통령이 토요일에 서명했습니다.
 
-047. ANA: Why? Twelve weeks your government said "neither confirm nor deny" about the April file. And now you bring me 1964. Three months before our election. You'll forgive me if I ask what you want.
+047. ANA: Why? For twelve weeks, your government said "neither confirm nor deny" about the April file. And now you bring me 1964. Three months before our election. You'll forgive me if I ask what you want.
     아나: 왜죠? 12주 동안 당신네 정부는 4월 문건에 대해 "확인도 부인도 안 한다"고 했어요. 그런데 이제 1964년을 가져오시네요. 우리 선거 석 달 전에. 뭘 원하시는지 묻는 걸 이해해 주시겠죠.
 
 048. ELIAS: I'd think less of you if you didn't ask. Open the gray folder.
@@ -284,7 +284,7 @@
     일라이어스: 외람된 말씀이지만, 장관님께 여쭸다면 허락하셨겠습니까?
 
 090. CALLAWAY: Of course not. That's what asking is for. You just admitted, in writing, that the NSA read a Brazilian president's mail. Do you know how many allies are going to ask what else we've read?
-    캘러웨이: 당연히 안 했지. 묻는 게 원래 그러라고 있는 거야. 자넨 방금 NSA가 브라질 대통령 우편물을 읽었다고 서면으로 인정했어. 우리가 또 뭘 읽었냐고 묻는 동맹국이 얼마나 될지 알아?
+    캘러웨이: 당연히 안 했지. 묻는 게 원래 그러라고 있는 거야. 자넨 방금 NSA가 브라질 대통령의 통신을 들여다봤다고 서면으로 인정했어. 우리가 또 뭘 들여다봤냐고 묻는 동맹국이 얼마나 될지 알아?
 
 091. ELIAS: They were already asking, sir. For twelve weeks, the only answer they got was silence, and silence was the forger's best friend.
     일라이어스: 이미 묻고 있었습니다, 장관님. 12주 동안 그들이 받은 답은 침묵뿐이었고, 침묵은 위조범의 가장 좋은 친구였습니다.
@@ -350,7 +350,7 @@
     일라이어스: 그거 제 대사인데요, 장관님.
 
 112. CALLAWAY: I stole it. I steal from everybody. The next time you confess on behalf of the United States, I want to read the confession before the Brazilians do.
-    캘러웨이: 훔쳤어. 난 다들한테서 훔쳐. 다음에 미국을 대신해서 고백할 땐, 브라질 사람들보다 내가 먼저 그 고백문을 읽어야겠어.
+    캘러웨이: 훔쳤어. 난 누구한테서든 훔쳐. 다음에 미국을 대신해서 고백할 땐, 브라질 사람들보다 내가 먼저 그 고백문을 읽어야겠어.
 
 113. ELIAS: Understood.
     일라이어스: 알겠습니다.
@@ -415,8 +415,8 @@
 133. LENA: Don't get sentimental. Give me something on the record next time too.
     레나: 감상에 젖지 마요. 다음에도 공식 발언 하나 줘요.
 
-134. SAMIRA: I heard. Twelve-fifty. Forty minutes before Brazil, and two hours before our confirmation.
-    사미라: 들었어요. 12시 50분. 브라질보다 40분 먼저, 우리 확인보다 두 시간 먼저.
+134. SAMIRA: I heard. Twelve-fifty. Forty minutes before Brazil, and seventy minutes before our confirmation.
+    사미라: 들었어요. 12시 50분. 브라질보다 40분 먼저, 우리 확인보다 70분 먼저.
 
 135. ELIAS: Who knew, Samira? Honestly, from Friday to this morning.
     일라이어스: 누가 알았죠, 사미라? 솔직하게, 금요일부터 오늘 아침까지.

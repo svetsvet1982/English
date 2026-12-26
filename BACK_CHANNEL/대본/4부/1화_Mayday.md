@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 1화 · 서사 기능: 4부 위기 도입 · 3부 피날레 직후 · 멘토를 의심하면서 그녀의 부름에 응하기
-> - 배경: 데이턴 마이애미 밸리 병원 복도(2028년 11월 22일 수요일 00:45, 매기·톰 전화) → 라이트-패터슨 공군기지 보안 화상실(같은 날 04:00, 국가안보회의 원격 회의) → 병원 프랭크의 병실과 복도(같은 날 07:10, 레나 전화) → 싱가포르 파야 레바르 공군기지에서 대사관으로 가는 차 안(11월 23일 목요일 19:00, 현지 시각 · 미국은 추수감사절)
+> - 배경: 데이턴 마이애미 밸리 병원 복도(2028년 11월 22일 수요일 00:40, 매기·톰 전화) → 라이트-패터슨 공군기지 보안 화상실(같은 날 04:00, 국가안보회의 원격 회의) → 병원 프랭크의 병실과 복도(같은 날 07:10, 레나 전화) → 싱가포르 파야 레바르 공군기지에서 대사관으로 가는 차 안(11월 23일 목요일 19:00, 현지 시각 · 미국은 추수감사절)
 > - 등장인물: 일라이어스 그랜트, 매기 홀러웨이(전화·화상), 톰 레예스, 고든 헤일(국가안보보좌관), 마크 도시(국방부 정책차관), 로버트 캘러웨이 국무장관, 케일라 브룩스 소령(교신 녹음), 프랭크 그랜트, 로지 그랜트, 줄리아 박-그랜트, 레나 보스(전화), 사미라 하다드(보안 회선), 저우 한(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: EP-3 하이난 사건 (2001) — 일라이어스가 국가안보회의에서 "11일이 걸린 건 비행기가 아니라 끝내 못 찾은 조종사 때문"이라며 즉각 항모 배치를 막고, 도시가 "결국 버텨서 이겼다"고 단순화하자 반박한다. 프랭크는 병상에서 왕웨이의 미망인이 부시에게 보낸 편지를 들어 "진짜 협상 상대는 장관이 아니라 그 어린 딸"이라고 아들에게 경고한다
@@ -25,7 +25,7 @@
 003. ELIAS: And who's sitting on the other side of that room?
     일라이어스: 그 방 건너편엔 누가 앉는데요?
 
-004. MAGGIE: Zhou Han. He's already in Singapore for the ASEAN code-of-conduct talks. He let it be known he'd take a cup of tea with an old friend. Only one.
+004. MAGGIE: Zhou Han. He's already in Singapore for the ASEAN code-of-conduct talks. He let it be known he'd have a cup of tea with an old friend. Only one.
     매기: 저우 한. 아세안 행동 규범 협의 때문에 이미 싱가포르에 와 있어. 오랜 친구라면 차 한 잔 할 수 있다는 말을 흘렸대. 딱 한 사람.
 
 005. ELIAS: He said "old friend."
@@ -143,7 +143,7 @@
     일라이어스: 고마워요, 고든. 듣고 있습니다.
 
 043. HALE: The Navy's summary first. At twenty-three fifty-eight Eastern, a PLA Air Force J-16 intercepted our P-8 about a hundred miles south of Hainan, near the Paracels. International airspace.
-    헤일: 해군 요약부터. 동부 시각 23시 58분, 중국 공군 J-16이 하이난 남쪽 약 100마일, 파라셀 제도 인근에서 우리 P-8을 요격했습니다. 국제 공역입니다.
+    헤일: 해군 요약부터. 동부 시각 23시 58분, 중국 공군 J-16이 하이난 남쪽 약 100마일, 시사(파라셀) 제도 인근에서 우리 P-8을 요격했습니다. 국제 공역입니다.
 
 044. DORSEY: On the third pass, the J-16 came in under the left wing, inside ten feet. It clipped the number one engine and the wingtip, and the fighter broke apart.
     도시: 세 번째 접근에서 J-16이 왼쪽 날개 밑으로 3미터도 안 되게 파고들었습니다. 1번 엔진과 날개 끝을 들이받았고, 전투기는 공중에서 부서졌습니다.
@@ -197,7 +197,7 @@
     캘러웨이: 우리 첫수는 우리 사람들을 지키는 거야. 결과를 가져와, 그랜트. 시 말고.
 
 061. ELIAS: Then here's history, Mr. Secretary, which isn't poetry. April 2001. A Navy EP-3 collides with a Chinese J-8 seventy miles off Hainan. Twenty-four crew land at the same airfield. Lingshui.
-    일라이어스: 그럼 시 말고 역사를 드리죠, 장관님. 2001년 4월. 해군 EP-3가 하이난 앞바다 70마일에서 중국 J-8과 충돌합니다. 승무원 스물네 명이 같은 비행장에 내렸어요. 링수이.
+    일라이어스: 그럼 시 말고 역사를 드리죠, 장관님. 2001년 4월. 해군 EP-3가 하이난 앞바다 70마일에서 중국 J-8과 충돌합니다. 승무원 스물네 명이 같은 비행장에 내립니다. 링수이.
 
 062. HALE: We all remember the EP-3.
     헤일: EP-3는 다들 기억합니다.
@@ -224,7 +224,7 @@
     일라이어스: 두 번째 문장이 승무원이에요. 첫 문장은 저녁 뉴스에서 그 사람 아내 앞에서 읽힐 문장이고요. 베이징이 체면을 지키며 읽을 수 있는 걸 주세요.
 
 070. MAGGIE: I agree with Elias. Seventy-two hours costs us nothing that two carriers couldn't buy back on Saturday.
-    매기: 일라이어스 말에 동의해요. 72시간을 기다려서 잃는 건, 토요일에 항모 두 척으로 되살 수 없는 게 하나도 없어요.
+    매기: 일라이어스 말에 동의해요. 72시간 기다린다고 잃는 것 중에, 토요일에 항모 두 척으로 되사지 못할 건 하나도 없어요.
 
 071. DORSEY: It costs us credibility, Madam Deputy Secretary. Every hour we wait, Taipei reads it. Tokyo reads it. Manila reads it.
     도시: 신뢰를 잃습니다, 부장관님. 한 시간 기다릴 때마다 타이베이가 읽고, 도쿄가 읽고, 마닐라가 읽어요.
@@ -449,7 +449,7 @@
     일라이어스: 적어 둬요. 메일로 보내지 말고요.
 
 145. SAMIRA: I never email it. And eat something. Your father texted me to ask.
-    사미라: 메일로 보낸 적 없어요. 그리고 뭐 좀 드세요. 아버님이 저한테 문자로 물어보셨어요.
+    사미라: 메일로 보낸 적 없어요. 그리고 뭐 좀 드세요. 아버님이 드셨냐고 저한테 문자로 물어보셨어요.
 
 146. TOM: Boss, your personal phone. A Singapore number. Nobody has that number.
     톰: 대장, 네 개인 전화. 싱가포르 번호야. 그 번호 아는 사람 없는데.
