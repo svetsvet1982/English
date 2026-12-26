@@ -407,7 +407,7 @@
     프랭크: 바비 케네디의 책 『13일』에서. 그가 살해된 뒤 1969년에 나왔지. 대통령을 가장 짓누른 게 아이들이었다고 썼어. 세상 모든 아이들, 그 일에 아무 발언권도 없던 아이들.
 
 131. ELIAS: So it's not that he told the children. It's that he kept thinking about them.
-    일라이어스: 그러니까 아이들한테 말했다는 게 아니라, 계속 아이들을 생각했다는 거네요.
+    일라이어스: 그러니까 아이들한테 말했다는 게 아니라, 계속 아이들을 생각했다는 거네.
 
 132. FRANK: That's the difference. And I'll tell you my dinner table. October 1962. I was nine. My father turned the television off during supper, for the first time in his life, and said grace twice.
     프랭크: 그게 차이지. 그리고 내 저녁 식탁 얘기도 해 주마. 1962년 10월. 난 아홉 살이었다. 아버지가 평생 처음으로 저녁 먹다가 TV를 끄시고는 식사 기도를 두 번 하셨지.

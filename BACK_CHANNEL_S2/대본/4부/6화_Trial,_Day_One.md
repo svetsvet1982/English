@@ -386,13 +386,13 @@
     프랭크: 하루 종일 대기실에 앉아 있던 사람 목소리네.
 
 124. ELIAS: I have. I'm the only man in Baltimore who doesn't know what happened in that courtroom.
-    일라이어스: 맞아요. 그 법정에서 무슨 일 있었는지 모르는 사람이 볼티모어에 저 하나예요.
+    일라이어스: 맞아. 그 법정에서 무슨 일 있었는지 모르는 사람이 볼티모어에 나 하나야.
 
 125. FRANK: Then let me tell you about 1954. The Army–McCarthy hearings. Thirty-six days, on live television. My mother ironed through every one of them.
     프랭크: 그럼 1954년 얘기 하나 해 주마. 육군–매카시 청문회. 36일 동안 생중계됐지. 우리 어머니는 그 36일 내내 다림질을 하면서 봤다.
 
 126. ELIAS: You were a baby.
-    일라이어스: 아빠는 아기였잖아요.
+    일라이어스: 아빠는 아기였잖아.
 
 127. FRANK: Eleven months old, in a laundry basket next to the ironing board. She always said I slept through history. I suppose I've been making up for it ever since, in front of a blackboard.
     프랭크: 생후 11개월이었지. 다리미판 옆 빨래 바구니에 누워서. 어머니는 늘 내가 역사를 자면서 보냈다고 했어. 그 뒤로 평생 칠판 앞에서 그걸 만회하고 있는 거겠지.
@@ -401,19 +401,19 @@
     프랭크: 6월 9일. 매카시가 카메라 앞에서 젊은 변호사 하나를 이름까지 대며 공격했지. 그러자 육군 측 변호인 조지프 웰치가 말했어. "의원님, 결국 품위라는 건 조금도 없으신 겁니까?"
 
 129. ELIAS: And by December the Senate censured him.
-    일라이어스: 그리고 12월에 상원이 그를 견책했죠.
+    일라이어스: 그리고 12월에 상원이 그를 견책했지.
 
 130. FRANK: Years of documents never stopped that man. One afternoon of television did. People finally saw him with their own eyes.
     프랭크: 몇 년 동안의 서류로는 그 사람을 못 멈췄어. 텔레비전 한나절이 멈췄지. 사람들이 마침내 자기 눈으로 그를 본 거야.
 
 131. ELIAS: There are no cameras in federal court, Dad. This time it's the other way around. The paper has to do it.
-    일라이어스: 연방 법정엔 카메라가 없어요, 아빠. 이번엔 반대예요. 서류가 해내야 해요.
+    일라이어스: 연방 법정엔 카메라가 없어, 아빠. 이번엔 반대야. 서류가 해내야 해.
 
 132. FRANK: Then I hope it's good paper. Did you eat?
     프랭크: 그럼 좋은 서류이길 바라마. 밥은 먹었니?
 
 133. ELIAS: A vending machine sandwich. Samira ordered me to.
-    일라이어스: 자판기 샌드위치요. 사미라가 먹으라고 명령했어요.
+    일라이어스: 자판기 샌드위치. 사미라가 먹으라고 명령했어.
 
 134. FRANK: Good girl. Rosie starts in two weeks. She's practicing walking past you in the cafeteria without waving.
     프랭크: 기특하구나. 로지는 2주 뒤에 시작한다. 구내식당에서 너 지나칠 때 손 안 흔드는 연습을 하고 있어.

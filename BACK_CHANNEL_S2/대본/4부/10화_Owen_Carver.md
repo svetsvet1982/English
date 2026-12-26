@@ -458,7 +458,7 @@
     프랭크: 우리 애들은 살사 소스 이름인 줄 알았어요. 일라이어스, 너 누구한테 곧 진실을 말하려는 사람 목소리다.
 
 148. ELIAS: On Wednesday. To the man who taught me to bring results.
-    일라이어스: 수요일에요. 저한테 결과를 가져오라고 가르친 사람한테요.
+    일라이어스: 수요일에. 나한테 결과를 가져오라고 가르친 사람한테.
 
 149. FRANK: Then bring the results, son. Just don't leave the poetry at home. It was always the better half of you.
     프랭크: 그럼 결과를 가져가라, 아들. 다만 시는 집에 두고 가지 마. 그게 늘 너의 더 나은 반쪽이었어.

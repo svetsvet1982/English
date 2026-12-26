@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 지노비예프 편지 (1924) — 레나가 "가짜도 선거를 뒤집었다"며 압박용으로 꺼내고, 일라이어스가 "결과가 아니라 격차를 바꿨다, 그리고 외무부의 항의 각서가 가짜를 진짜처럼 보이게 했다"고 바로잡으며 '검증하는 신문'이 되라고 설득한다
 > - 전술 태그: [설득] [블러핑] [유출]
-> - 이번 화의 핵심 표현: So did you say it? / We take note of the denial. / That's what she said. It's not what she meant. / stress / inconclusive / on background / chain of evidence / F for fake
+> - 이번 화의 핵심 표현: So did you say it? / We take note of the denial. / Those were her words. It's not what she meant. / stress / inconclusive / on background / chain of evidence / F for fake
 > - 복선/연결: 그레이스의 '틀린 강세'(평양·can) 발견 → 3화 서울 동행 · 대변인 브리핑의 "does not recall"(법무팀 수정, 사미라가 바로잡음 → 4화) · 업로드 경로가 선양의 북한 위장회사 IP 대역(평양 강경파처럼 보이는 1부의 표면) · 드미트리 "네 목소리는 2025년부터 어떤 시장에서 팔렸다"(시즌 1 유출 녹음이 학습 재료라는 복선) · 체스 1...Nf6
 
 ---
@@ -477,7 +477,7 @@
 - **synthetic audio / provenance** — 합성 음성 / 출처·유래 (027)
 - **It's a campaign.** — 단발 장난이 아닌 조직적 작전 (029)
 - **stress pattern** — 강세 패턴. "we c'n ease" vs "we CAN ease", "PYONG-yang" vs "pyong-YAHNG" (047–052)
-- **That's what she said. It's not what she meant.** — 그레이스의 말버릇, 말과 뜻의 차이 (067)
+- **Those were her words. It's not what she meant.** — 그레이스의 말버릇, 말과 뜻의 차이 (067)
 - **chain of evidence** — 증거의 사슬, 출처에서 결론까지의 연결 (079)
 - **on background** — 배경 설명으로만(익명 인용 조건) (095)
 - **Be the paper that doesn't need that long.** — 상대의 자존심을 건드리는 설득 (113)

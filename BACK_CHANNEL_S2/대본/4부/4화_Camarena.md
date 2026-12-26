@@ -410,13 +410,13 @@
     프랭크: 일라이어스? 사람 많은 집에 있는 것 같구나.
 
 132. ELIAS: I'm in Tom's mother's kitchen, Dad. She's feeding me before you can ask.
-    일라이어스: 톰 어머니 부엌이에요, 아빠. 아빠가 묻기도 전에 밥을 먹여 주고 계세요.
+    일라이어스: 톰 어머니 부엌이야, 아빠. 아빠가 묻기도 전에 밥을 먹여 주고 계셔.
 
 133. FRANK: Then I like her already. I saw the news about the agent. In 1985 I put Camarena's picture on my classroom wall for a month. The kids kept asking if he'd been found.
     프랭크: 그럼 벌써 그분이 마음에 드는구나. 그 요원 뉴스 봤다. 1985년에 카마레나 사진을 한 달 동안 교실 벽에 붙여 놨었지. 애들이 계속 찾았냐고 묻더라.
 
 134. ELIAS: What did you tell them when he was?
-    일라이어스: 찾았을 때는 뭐라고 하셨어요?
+    일라이어스: 찾았을 때는 뭐라고 했어?
 
 135. FRANK: That the people who loved him would want the truth more than revenge. One boy said that was the saddest thing he'd ever heard. He was probably right.
     프랭크: 그를 사랑한 사람들은 복수보다 진실을 더 원할 거라고. 한 녀석이 그게 자기가 들어 본 것 중에 제일 슬픈 말이래. 아마 그 녀석 말이 맞았을 거다.

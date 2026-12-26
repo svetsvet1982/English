@@ -92,19 +92,19 @@
     프랭크: 밥은 먹었니?
 
 026. ELIAS: Dad, I'm in a kitchen with more food than our whole street.
-    일라이어스: 아빠, 저 지금 우리 동네 전체보다 음식이 많은 부엌에 있어요.
+    일라이어스: 아빠, 나 지금 우리 동네 전체보다 음식이 많은 부엌에 있어.
 
 027. FRANK: Then you're in good hands. Is that the teacher? Put her on.
     프랭크: 그럼 됐다. 그 선생님이시냐? 바꿔 봐라.
 
 028. ELIAS: No history seminars at six a.m., Dad.
-    일라이어스: 아침 여섯 시에 역사 세미나는 안 돼요, 아빠.
+    일라이어스: 아침 여섯 시에 역사 세미나는 안 돼, 아빠.
 
 029. FRANK: Then tell her Morrow was a lousy speaker and a wonderful listener.
     프랭크: 그럼 모로는 말은 형편없었고 듣기는 기막혔다고 전해 드려라.
 
 030. ELIAS: I'll tell her. I'll call you tonight.
-    일라이어스: 전해 드릴게요. 밤에 전화할게요.
+    일라이어스: 전해 드릴게. 밤에 전화할게.
 
 031. ELENA: Your father is right. Now, the minister crossed at six on foot, at Paso del Norte, with one aide, like you asked. She'll be here at seven.
     엘레나: 너희 아버지 말이 맞아. 그리고 장관은 여섯 시에 파소 델 노르테 다리를 걸어서 건넜대. 네가 부탁한 대로 보좌관 한 명만 데리고. 일곱 시에 올 거야.

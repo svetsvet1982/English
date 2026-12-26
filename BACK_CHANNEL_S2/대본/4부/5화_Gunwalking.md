@@ -404,7 +404,7 @@
     프랭크: 로지 태블릿으로 너 봤다. "우리가 실수를 했습니다." 커피 떨어뜨릴 뻔했어.
 
 130. ELIAS: Was it that strange?
-    일라이어스: 그렇게 이상했어요?
+    일라이어스: 그렇게 이상했어?
 
 131. FRANK: In forty years of teaching I collected official apologies the way some men collect stamps. Most of them were in the passive voice. Yours had a subject.
     프랭크: 40년 동안 가르치면서 공식 사과를 우표 모으듯 모았지. 대부분 수동태였어. 네 건 주어가 있더구나.
@@ -413,13 +413,13 @@
     프랭크: '분노의 질주'는 2012년에 가르쳤지. 뒷줄 녀석 하나가 정부가 왜 일부러 총을 보내 주냐고 묻더라.
 
 133. ELIAS: What did you tell him?
-    일라이어스: 뭐라고 하셨어요?
+    일라이어스: 뭐라고 했어?
 
 134. FRANK: That somebody wanted to catch a big fish and forgot that the bait has teeth. Did you eat?
     프랭크: 누가 큰 물고기를 잡고 싶었는데 미끼에도 이빨이 있다는 걸 잊었다고. 밥은 먹었니?
 
 135. ELIAS: Half a sandwich at four. The other half is still on the desk.
-    일라이어스: 4시에 샌드위치 반쪽. 나머지 반쪽은 아직 책상 위에 있어요.
+    일라이어스: 4시에 샌드위치 반쪽. 나머지 반쪽은 아직 책상 위에 있어.
 
 136. ROSIE: Dad, it's me. Grandpa's hogging the screen. Three weeks till I start, and you just made my orientation awkward.
     로지: 아빠, 나야. 할아버지가 화면 독차지하고 계셔. 출근까지 3주 남았는데, 아빠가 방금 내 오리엔테이션을 어색하게 만들었어.

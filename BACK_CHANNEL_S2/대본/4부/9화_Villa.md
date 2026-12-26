@@ -410,13 +410,13 @@
     프랭크: 밥은 먹었니?
 
 132. ELIAS: About to, Dad. Elena says three spoons before I answer you.
-    일라이어스: 이제 먹어요, 아빠. 엘레나가 세 숟갈 먹기 전엔 대답하지 말래요.
+    일라이어스: 이제 먹으려고, 아빠. 엘레나가 세 숟갈 먹기 전엔 대답하지 말래.
 
 133. FRANK: A sensible woman. I saw the bridge on the news. You used Villa on him, didn't you? I could tell by his face.
     프랭크: 현명한 분이구나. 뉴스에서 다리 봤다. 비야로 그 사람 몰아붙였지? 얼굴 보니까 알겠더라.
 
 134. ELIAS: I used Villa, and Carrizal, and Zimmermann. He knew all of it except Carrizal.
-    일라이어스: 비야, 카리살, 치머만까지 썼어요. 카리살 빼곤 다 알더라고요.
+    일라이어스: 비야, 카리살, 치머만까지 썼어. 카리살 빼곤 다 알더라고.
 
 135. FRANK: Nobody remembers Carrizal. That's the problem with the near-misses. We only teach the wars that happened.
     프랭크: 카리살은 아무도 기억 안 해. 아슬아슬하게 피한 일들이 그래. 우린 일어난 전쟁만 가르치거든.
@@ -428,7 +428,7 @@
     프랭크: 들었다. 내가 틀렸다고 전해 드려라. 그리고 수업 계획안 좀 얻고 싶다고.
 
 138. ELIAS: I'm not running a lesson-plan exchange between Dayton and El Paso. Good night, Dad.
-    일라이어스: 데이턴이랑 엘패소 사이에 수업 계획안 교환소는 안 차려요. 잘 자요, 아빠.
+    일라이어스: 데이턴이랑 엘패소 사이에 수업 계획안 교환소는 안 차려. 잘 자, 아빠.
 
 139. SAMIRA: Sir, three things, and then I'll let you eat. The Baltimore return went to the court on Friday, under seal. Legal confirms nobody on our floor saw it.
     사미라: 부장관님, 세 가지만 하고 식사하시게 둘게요. 볼티모어 제출 자료는 금요일에 봉인된 채 법원으로 갔어요. 우리 층에선 아무도 안 봤다고 법률팀이 확인했고요.

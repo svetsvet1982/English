@@ -377,37 +377,37 @@
     프랭크: 일라이어스. 밥은 먹었니?
 
 121. ELIAS: Not yet, Dad. I had a governor for lunch.
-    일라이어스: 아직요, 아빠. 점심으로 주지사 하나 먹었어요.
+    일라이어스: 아직, 아빠. 점심으로 주지사 하나 먹었어.
 
 122. FRANK: I saw him on the news. Standing in front of that dry river like he'd personally discovered it. I'm doing 1944 on Thursday. I moved it up when I saw him.
     프랭크: 뉴스에서 봤다. 마른 강 앞에 서 있더구나. 자기가 그 강을 처음 발견한 사람처럼. 목요일에 1944년 강의를 할 거다. 그 사람 보고 앞당겼어.
 
 123. ELIAS: What are you going to tell them? Thirty people and the cookie man?
-    일라이어스: 뭐라고 하실 건데요? 서른 명이랑 쿠키 아저씨한테?
+    일라이어스: 뭐라고 할 건데? 서른 명이랑 쿠키 아저씨한테?
 
 124. FRANK: That it was signed on February third, 1944, in the middle of a world war. Between allies. People forget Mexico was in that war.
     프랭크: 1944년 2월 3일, 세계대전 한가운데서 서명됐다고. 동맹국끼리. 사람들은 멕시코가 그 전쟁에 참전했다는 걸 잊어.
 
 125. ELIAS: German submarines sank two Mexican tankers in May of '42.
-    일라이어스: 1942년 5월에 독일 잠수함이 멕시코 유조선 두 척을 침몰시켰죠.
+    일라이어스: 1942년 5월에 독일 잠수함이 멕시코 유조선 두 척을 침몰시켰지.
 
 126. FRANK: And Mexico declared war on the Axis that same month and sent a fighter squadron to the Philippines. Our farms needed workers, so the braceros came that summer. Two countries who needed each other wrote that treaty.
     프랭크: 그리고 멕시코가 바로 그달에 추축국에 선전포고하고 필리핀에 전투비행대대를 보냈지. 우리 농장들은 일손이 필요해서 그해 여름에 브라세로들이 왔고. 그 조약은 서로가 필요했던 두 나라가 쓴 거야.
 
 127. ELIAS: Did everyone on our side like it? Somebody always complains about a treaty.
-    일라이어스: 우리 쪽에선 다들 좋아했어요? 조약엔 늘 불평하는 사람이 있잖아요.
+    일라이어스: 우리 쪽에선 다들 좋아했어? 조약엔 늘 불평하는 사람이 있잖아.
 
 128. FRANK: Heavens, no. California fought it in the Senate. They thought we were giving away the Colorado. The Senate approved it anyway, in April of '45. You know why it survived?
     프랭크: 세상에, 아니지. 캘리포니아가 상원에서 반대했다. 콜로라도강을 내준다고 생각했거든. 그래도 상원은 1945년 4월에 동의했어. 그게 왜 살아남았는지 아니?
 
 129. ELIAS: Tell me.
-    일라이어스: 말해 주세요.
+    일라이어스: 말해 줘.
 
 130. FRANK: Because both sides knew they'd still be neighbors when the argument was over. A treaty with a neighbor isn't a contract, Elias. It's a marriage you can't divorce.
     프랭크: 싸움이 끝나도 양쪽 다 계속 이웃일 거라는 걸 알았으니까. 이웃과 맺는 조약은 계약이 아니야, 일라이어스. 이혼할 수 없는 결혼이지.
 
 131. ELIAS: I've had some experience with marriages.
-    일라이어스: 결혼은 저도 좀 겪어 봤죠.
+    일라이어스: 결혼은 나도 좀 겪어 봤지.
 
 132. FRANK: You and Julia still talk every week. In my book, that counts. Now go eat something that isn't a governor.
     프랭크: 너랑 줄리아는 아직도 매주 통화하잖니. 내 기준으론 그것도 쳐준다. 이제 주지사 말고 다른 것 좀 먹어라.
