@@ -29,7 +29,7 @@
     사미라: 파이크 대위를 쓰시려는 거네요. 지금.
 
 005. ELIAS: That was the deal. Until Lund is home, everything he puts in that drop, I write. I'm about to write something.
-    일라이어스: 그게 거래였잖아요. 룬드가 집에 올 때까지 그가 드롭에 넣는 건 전부 내가 쓴다. 이제 뭘 좀 써야겠어요.
+    일라이어스: 그게 거래였잖아요. 룬드가 집에 올 때까지 그가 드롭에 넣는 건 전부 제가 쓰기로요. 이제 뭘 좀 써야겠어요.
 
 006. TOM: What's the story?
     톰: 무슨 이야기야?
@@ -62,19 +62,19 @@
     사미라: 우리가 포섭된 장교를 통해 위조 문서를 먹였다는 걸 드미트리가 알게 되면, 이 비공식 채널은 끝이에요. 이번 거래만이 아니라 영영요.
 
 016. ELIAS: It isn't quite a forgery, Samira. Every item on that list is something someone in the Pentagon has actually proposed. I'm just putting it on nicer letterhead.
-    일라이어스: 완전한 위조는 아니에요, 사미라. 그 목록에 있는 건 전부 국방부 누군가가 실제로 제안했던 거예요. 난 그걸 좀 더 근사한 공문 용지에 옮길 뿐이죠.
+    일라이어스: 완전한 위조는 아니에요, 사미라. 그 목록에 있는 건 전부 국방부 누군가가 실제로 제안했던 거예요. 전 그걸 좀 더 근사한 공문 용지에 옮길 뿐이죠.
 
 017. SAMIRA: That's what every forger says.
     사미라: 위조범은 다 그렇게 말해요.
 
 018. ELIAS: Fair. But if Dmitri doesn't come back by Sunday, it stops being a forgery and becomes policy. I'm not lying about the future. I'm just showing it to him early.
-    일라이어스: 맞아요. 하지만 드미트리가 일요일까지 안 돌아오면, 그건 위조가 아니라 정책이 돼요. 난 미래에 대해 거짓말하는 게 아니에요. 그냥 조금 일찍 보여 주는 거죠.
+    일라이어스: 맞아요. 하지만 드미트리가 일요일까지 안 돌아오면, 그건 위조가 아니라 정책이 돼요. 전 미래에 대해 거짓말하는 게 아니에요. 그냥 조금 일찍 보여 주는 거죠.
 
 019. TOM: And you're okay lying to Sokolov.
     톰: 그리고 소콜로프한테 거짓말하는 건 괜찮고.
 
 020. ELIAS: I'll lie to a minister. Dmitri's a deputy minister, so technically I'm being restrained.
-    일라이어스: 난 장관한테는 거짓말해요. 드미트리는 차관이니까, 엄밀히 말하면 자제하는 중이죠.
+    일라이어스: 전 장관한테는 거짓말해요. 드미트리는 차관이니까, 엄밀히 말하면 자제하는 중이죠.
 
 021. SAMIRA: Fine. Then I want something in return.
     사미라: 좋아요. 그럼 저도 대가를 원해요.
@@ -416,19 +416,19 @@
     사미라: 장관님, 부장관님, 헤일, 핀란드 담당과, 헬싱키 대사, 영사과장, 랭글리 두 명, 의료팀 때문에 국방부. 아홉 명이요.
 
 134. ELIAS: Nine. Down from eleven. Maggie said fewer people this time.
-    일라이어스: 아홉. 열한 명에서 줄었네. 매기가 이번엔 줄이라고 했죠.
+    일라이어스: 아홉 명. 열한 명에서 줄었네요. 매기가 이번엔 줄이라고 했죠.
 
 135. SAMIRA: Before you send it, I want to show you something. It's the timeline I started on Friday.
     사미라: 보내시기 전에 보여 드릴 게 있어요. 금요일에 시작한 시간표요.
 
 136. ELIAS: On paper, like I asked? Nothing on the system?
-    일라이어스: 말한 대로 종이에? 시스템엔 하나도 없이?
+    일라이어스: 제가 말한 대로 종이에요? 시스템엔 하나도 없이요?
 
 137. SAMIRA: Three sheets of hotel stationery. Three leaks since January. January's NSC meeting. Berlin's refusal reaching Moscow before us. The term sheet on Thursday. And the cable from 2025, which I added for reasons I'm still deciding about.
     사미라: 호텔 편지지 세 장이요. 1월 이후 유출 세 건. 1월 NSC 회의. 베를린의 거절이 우리보다 모스크바에 먼저 간 것. 목요일의 조건서. 그리고 2025년 전문도 넣었어요. 이유는 아직 정리 중이고요.
 
 138. ELIAS: That's four, not three.
-    일라이어스: 그럼 넷이지, 셋이 아니라.
+    일라이어스: 그럼 넷이네요, 셋이 아니라.
 
 139. SAMIRA: I know. I keep counting it and then pretending I didn't.
     사미라: 알아요. 계속 세 놓고는 안 센 척하게 돼요.
@@ -446,7 +446,7 @@
     사미라: 장관님이요. 헤일도요. 그리고 특사님도요, 일라이어스. 네 건 중 세 건에 있어요.
 
 144. ELIAS: Good. Keep me on it. If you take my name off because you like me, the list stops being worth anything.
-    일라이어스: 좋아요. 계속 넣어 둬요. 날 좋아해서 내 이름을 빼면, 그 목록은 아무 가치도 없어지니까.
+    일라이어스: 좋아요. 계속 넣어 둬요. 절 좋아해서 제 이름을 빼면, 그 목록은 아무 가치도 없어지니까.
 
 145. SAMIRA: I wasn't planning to. I just wanted you to hear it from me first.
     사미라: 뺄 생각 없었어요. 그냥 저한테서 먼저 들으셨으면 해서요.
@@ -464,7 +464,7 @@
     사미라: 안 나타나면요?
 
 150. ELIAS: Then Peter Lund is home on Tuesday, and I'll buy you twenty dollars' worth of pie.
-    일라이어스: 그럼 피터 룬드는 화요일에 집에 오고, 내가 20달러어치 파이를 사 줄게요.
+    일라이어스: 그럼 피터 룬드는 화요일에 집에 오고, 제가 20달러어치 파이를 사 줄게요.
 
 ---
 

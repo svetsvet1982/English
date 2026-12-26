@@ -458,13 +458,13 @@
     사미라: 그럼 7층도 들어가요.
 
 148. ELIAS: It includes me, too. Put my name at the top. If we're going to verify, we start with the people nobody would ever suspect.
-    일라이어스: 나도 들어가요. 내 이름을 맨 위에 적어요. 검증할 거면, 아무도 의심하지 않을 사람부터 시작해야죠.
+    일라이어스: 저도 들어가요. 제 이름을 맨 위에 적어요. 검증할 거면, 아무도 의심하지 않을 사람부터 시작해야죠.
 
 149. SAMIRA: You're looking at that postcard again.
     사미라: 또 그 엽서 보고 계시네요.
 
 150. ELIAS: "The bridge only works if both sides can walk off it." I always thought she meant the other side, Samira. Tonight, I'm not so sure.
-    일라이어스: "다리는 양쪽 다 걸어 나갈 수 있어야 제 역할을 한다." 난 늘 그게 상대편 얘기인 줄 알았어요, 사미라. 오늘 밤엔 잘 모르겠네요.
+    일라이어스: "다리는 양쪽 다 걸어 나갈 수 있어야 제 역할을 한다." 전 늘 그게 상대편 얘기인 줄 알았어요, 사미라. 오늘 밤엔 잘 모르겠네요.
 
 ---
 

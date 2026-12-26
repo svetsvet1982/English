@@ -197,7 +197,7 @@
     사미라: 크렘린이 옐레나를 직접 고르게 한 다음, 그쪽 깃발 아래서 그녀를 문밖으로 데리고 나가자는 거예요. FSB 누구라도 냄새를 맡으면 서류에 도장 찍히기도 전에 그녀는 죽어요.
 
 061. ELIAS: I know. That's why she hears every risk from me before Dmitri hears a word. I'll lie to a minister. I won't lie to a mother.
-    일라이어스: 알아요. 그래서 드미트리가 한마디 듣기 전에 옐레나가 나한테서 모든 위험을 먼저 들을 거예요. 장관한테는 거짓말할 수 있어요. 어머니한테는 안 해요.
+    일라이어스: 알아요. 그래서 드미트리가 한마디 듣기 전에 옐레나가 저한테서 모든 위험을 먼저 들을 거예요. 장관한테는 거짓말할 수 있어요. 어머니한테는 안 해요.
 
 062. TOM: Nice line. Put it on a mug. Meanwhile, who's telling Washington?
     톰: 멋진 대사네. 머그컵에 새겨. 그나저나 워싱턴엔 누가 말할 건데?
@@ -341,7 +341,7 @@
     매기: 동의해. 더 알게 될 때까지 조건서에도, 대통령 보고 자료에도 빼 둘게.
 
 109. CALLAWAY: Results, Grant. Not poetry. And if Sokolov says no, you come home and I sign the sanctions.
-    캘러웨이: 결과를 가져와, 그랜트. 시 말고. 그리고 소콜로프가 거절하면 넌 귀국하고 난 제재안에 서명한다.
+    캘러웨이: 결과를 가져와, 그랜트. 시 말고. 그리고 소콜로프가 거절하면 자네는 귀국하고 난 제재안에 서명한다.
 
 110. ELIAS: Understood, sir.
     일라이어스: 알겠습니다, 장관님.
