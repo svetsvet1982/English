@@ -338,7 +338,7 @@
     사미라: 왜 부장관님보다 먼저요?
 
 108. ELIAS: Because I'd like to read it before anyone decides what it says. Did you notice the date on that cable?
-    일라이어스: 누가 그 내용을 정해 버리기 전에 내가 먼저 읽고 싶으니까요. 그 전문 날짜 봤어요?
+    일라이어스: 누가 그 내용을 정해 버리기 전에 제가 먼저 읽고 싶으니까요. 그 전문 날짜 봤어요?
 
 109. SAMIRA: September twenty-ninth. A Friday. Oh. The men walked into Vaiksoo on Sunday night.
     사미라: 9월 29일, 금요일이요. 아. 그 남자들이 바이크소에 들어간 건 일요일 밤이잖아요.

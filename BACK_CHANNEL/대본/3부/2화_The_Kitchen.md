@@ -10,7 +10,7 @@
 > - 역사 사례: 베를린 공수 작전 (1948–49) — 병상의 프랭크가 "트루먼은 연설 대신 비행기를 보냈다"며 아들에게 길을 일러 주고, 일라이어스가 그 논리로 캘러웨이와 카드리를 설득한다 · (배경) 발트의 길(1989), 1949년 3월 강제 이주 — 카드리가 "왜 우리에게 이건 부엌인가"를 설명하며
 > - 전술 태그: [설득] [블러핑] [비밀] [유출]
 > - 이번 화의 핵심 표현: For you it's a map. For us it's a kitchen. / collective defense / tripwire / attribution / You don't have to love it. You have to live with it. / I'm not in a position to… / What would it take for…?
-> - 복선/연결: 에스토니아 대외정보청이 공개 약 20시간 전에 가짜 전문을 익명으로 받음(위조범이 탈린을 먼저 겨냥) · '물 공수'(양수장의 의미를 지움) → 7화 민간인 해법의 씨앗 · 프랭크 입원, 우회술 권고(3부 12화) · 레나에게 ECHO의 독일 관련 파일 도착, 월요일 엠바고 → 3화
+> - 복선/연결: 에스토니아 대외정보청이 공개 36시간 전(10/2 00:40)에 가짜 전문을 익명으로 받음(위조범이 탈린을 먼저 겨냥) · '물 공수'(양수장의 의미를 지움) → 7화 민간인 해법의 씨앗 · 프랭크 입원, 우회술 권고(3부 12화) · 레나에게 ECHO의 독일 관련 파일 도착, 월요일 엠바고 → 3화
 
 ---
 
@@ -76,8 +76,8 @@
 020. ELIAS: Monday. The Sentinel ran it on Tuesday.
     일라이어스: 월요일이요. 센티널은 화요일에 냈는데요.
 
-021. KADRI: Twenty hours before your newspaper. Same text, same "close hold." Someone wanted Estonia to read it first and panic in private.
-    카드리: 당신네 신문보다 20시간 먼저요. 같은 문장, 같은 "극비 유지." 누군가 에스토니아가 먼저 읽고 혼자 겁먹길 바란 거죠.
+021. KADRI: Thirty-six hours before your newspaper. Same text, same "close hold." Someone wanted Estonia to read it first and panic in private.
+    카드리: 당신네 신문보다 36시간 먼저요. 같은 문장, 같은 "극비 유지." 누군가 에스토니아가 먼저 읽고 혼자 겁먹길 바란 거죠.
 
 022. ELIAS: Did you panic?
     일라이어스: 겁먹으셨어요?
@@ -145,8 +145,8 @@
 043. TOM: That's either a very good sign or the setup for a very bad dinner.
     톰: 그거 엄청 좋은 신호거나, 엄청 나쁜 저녁 식사의 밑밥이거나.
 
-044. ELIAS: Estonian intelligence got the cable Monday afternoon. Seventeen hours before Lena did.
-    일라이어스: 에스토니아 정보청이 월요일 오후에 그 전문을 받았대요. 레나보다 17시간 먼저요.
+044. ELIAS: Estonian intelligence got the cable just after midnight Monday, an hour into the incursion. Thirty-two hours before Lena did.
+    일라이어스: 에스토니아 정보청이 월요일 자정 직후, 진입 한 시간 만에 그 전문을 받았대요. 레나보다 32시간 먼저요.
 
 045. SAMIRA: So the forger sent it to Tallinn first. Why? To get Estonia to panic before anyone in Washington could deny it?
     사미라: 그럼 위조범이 탈린에 먼저 보낸 거네요. 왜요? 워싱턴이 부인하기도 전에 에스토니아가 겁먹게 하려고요?

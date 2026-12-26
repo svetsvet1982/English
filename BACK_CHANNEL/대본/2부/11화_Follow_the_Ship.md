@@ -461,7 +461,7 @@
     사미라: 그럼 문제는 그 사람이 월요일에 나타나느냐가 아니네요.
 
 149. ELIAS: No. The question is who else Rodrigo Valente called after I came down those forty-one floors.
-    일라이어스: 아니죠. 문제는 내가 그 41층을 내려온 뒤에 호드리구 발렌치가 또 누구한테 전화했느냐예요.
+    일라이어스: 아니죠. 문제는 제가 그 41층을 내려온 뒤에 호드리구 발렌치가 또 누구한테 전화했느냐예요.
 
 150. TOM: And whether Reston picked up.
     톰: 그리고 레스턴이 그 전화를 받았느냐.

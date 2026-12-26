@@ -65,13 +65,13 @@
     사미라: 무슨 봉투요?
 
 017. ELIAS: A sealed copy. The access log, the badge inventory, the money trail through Brussels, my notes from Brandon. Lena keeps it. She doesn't open it unless something happens to me, or to the case.
-    일라이어스: 봉인한 사본이에요. 열람 기록, 출입증 재고 목록, 브뤼셀을 거친 돈의 흐름, 브랜든한테 들은 걸 적은 내 메모. 그걸 레나가 보관해요. 나한테나 사건에 무슨 일이 생기지 않는 한 열지 않고요.
+    일라이어스: 봉인한 사본이에요. 열람 기록, 출입증 재고 목록, 브뤼셀을 거친 돈의 흐름, 브랜든한테 들은 걸 적은 제 메모. 그걸 레나가 보관해요. 저한테나 사건에 무슨 일이 생기지 않는 한 열지 않고요.
 
 018. SAMIRA: That's a leak with a timer on it.
     사미라: 그건 시한장치 달린 유출이잖아요.
 
 019. ELIAS: It's insurance. On Monday I filed a whistleblower complaint with the Inspector General, under my name.
-    일라이어스: 보험이에요. 월요일에 감찰관실에 내부고발 신고를 했어요. 내 이름으로요.
+    일라이어스: 보험이에요. 월요일에 감찰관실에 내부고발 신고를 했어요. 제 이름으로요.
 
 020. SAMIRA: You filed with the IG? On Monday? Without telling me first?
     사미라: 감찰관실에 내셨다고요? 월요일에요? 저한테 먼저 말도 안 하고요?

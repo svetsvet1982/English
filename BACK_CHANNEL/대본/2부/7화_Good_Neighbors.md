@@ -38,7 +38,7 @@
     사미라: 상루이스 이후로 열흘이에요. 그런데 아직도 차량 배정 받고, 아직도 우리 회의에 들어오고, 아직도 우리 커피를 마셔요. 돌려보내세요. 전문 한 장이면 오늘 밤 비행기 타요.
 
 008. ELIAS: And Langley sends a replacement by Friday. Someone I don't know, writing reports I'll never see.
-    일라이어스: 그럼 랭글리는 금요일까지 후임을 보내겠죠. 내가 모르는 사람이, 내가 절대 못 볼 보고서를 쓰면서요.
+    일라이어스: 그럼 랭글리는 금요일까지 후임을 보내겠죠. 제가 모르는 사람이, 제가 절대 못 볼 보고서를 쓰면서요.
 
 009. SAMIRA: At least we'd know he's there.
     사미라: 적어도 감시자가 있다는 건 알잖아요.
@@ -56,7 +56,7 @@
     사미라: 랭글리 책상 하나에서 끝나겠죠. 옆에 맛없는 커피 한 잔 놓고.
 
 014. ELIAS: Does it? Valente had my 2025 file waiting for me in Minas Gerais. Somebody's been feeding him.
-    일라이어스: 그럴까요? 발렌치는 미나스제라이스에서 내 2025년 파일을 꺼내 놓고 기다리고 있었어요. 누군가 먹이를 주고 있어요.
+    일라이어스: 그럴까요? 발렌치는 미나스제라이스에서 제 2025년 파일을 꺼내 놓고 기다리고 있었어요. 누군가 먹이를 주고 있어요.
 
 015. SAMIRA: You think it's Tom.
     사미라: 톰이라고 생각하시는군요.
@@ -68,7 +68,7 @@
     사미라: 아, 안 돼. 뭘 먹이시려는 거군요.
 
 018. ELIAS: A plan. A very specific, very ugly plan that exists only in my head and, as of tonight, in his.
-    일라이어스: 계획 하나요. 아주 구체적이고, 아주 추악한 계획. 내 머릿속에만 있고, 오늘 밤부터는 톰 머릿속에도 있게 될.
+    일라이어스: 계획 하나요. 아주 구체적이고, 아주 추악한 계획. 제 머릿속에만 있고, 오늘 밤부터는 톰 머릿속에도 있게 될.
 
 019. SAMIRA: How ugly?
     사미라: 얼마나 추악한데요?
@@ -116,7 +116,7 @@
     사미라: 목록에 적을게요. 일단 연필로요. "6월 12일. 오타비우 프라두. 수신자 한 명."
 
 034. ELIAS: Good. And Samira — when he asks you how I'm doing tonight, look annoyed with me. It won't take much acting.
-    일라이어스: 좋아요. 그리고 사미라, 오늘 밤 톰이 내 상태를 물어보면 나한테 짜증 난 표정 지어요. 연기는 별로 필요 없을 거예요.
+    일라이어스: 좋아요. 그리고 사미라, 오늘 밤 톰이 제 상태를 물어보면 저한테 짜증 난 표정 지어요. 연기는 별로 필요 없을 거예요.
 
 035. TOM: Okay, this is weird. Ten days of "pass the salt," and now you're buying me dinner by the lake?
     톰: 좋아, 이거 이상하다. 열흘 동안 "소금 좀 줘"만 하더니, 이제 호숫가에서 저녁을 사 준다고?
@@ -260,7 +260,7 @@
     톰: 5분 안에 올게. 내 접시 치우지 말라고 해.
 
 082. ELIAS: Samira, it's me. He went outside to call his mother.
-    일라이어스: 사미라, 나예요. 톰이 어머니한테 전화한다고 밖에 나갔어요.
+    일라이어스: 사미라, 저예요. 톰이 어머니한테 전화한다고 밖에 나갔어요.
 
 083. SAMIRA: On a Monday at eight-fifteen. Her birthday's in November, by the way. I read his file this morning.
     사미라: 월요일 저녁 8시 15분에요. 참고로 어머니 생신은 11월이에요. 오늘 아침에 톰 신상 파일 읽었거든요.

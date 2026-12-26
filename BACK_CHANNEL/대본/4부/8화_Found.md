@@ -461,7 +461,7 @@
     사미라: "사과 순방." 그리고 파키스탄 정부 비행기의 기체 번호를 갖고 있어요. 제 목록에 하나 더 올라가네요. 누군가 그 사람한테 이슬라마바드를 넘겨줬어요.
 
 149. ELIAS: Then the trip I never took is about to become very famous.
-    일라이어스: 그럼 내가 안 갔던 출장이 곧 아주 유명해지겠네요.
+    일라이어스: 그럼 제가 안 갔던 출장이 곧 아주 유명해지겠네요.
 
 150. SAMIRA: And the people who leaked it are going to be sitting right behind you, Special Envoy, in the second row.
     사미라: 그리고 그걸 흘린 사람들은 특사님 바로 뒤, 둘째 줄에 앉아 있겠죠.

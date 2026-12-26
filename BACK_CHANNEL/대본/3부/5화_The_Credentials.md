@@ -185,7 +185,7 @@
     사미라: 특사님까지 잘리는 방식으로 저를 감싸진 마세요. 특사님까지 이 일에서 빠지면 제대로 들여다보는 사람이 아무도 안 남아요.
 
 057. ELIAS: That sounds like something I'd say.
-    일라이어스: 내가 할 법한 말이네요.
+    일라이어스: 제가 할 법한 말이네요.
 
 058. SAMIRA: You said it to me in Brasília, about Ana. I took notes. Here. Take this before they inventory my coat.
     사미라: 브라질리아에서 아나 수석 얘기하시면서 저한테 하신 말이에요. 받아 적어 뒀죠. 여기요. 제 코트 목록 만들기 전에 이거 가져가세요.
@@ -203,7 +203,7 @@
     사미라: 아니면 제일 영리한 유출자거나요. 그 목록도 그렇게 말할 거예요. 제가 잘한 건 전부 이제 유죄인 사람이 할 법한 짓으로 보여요.
 
 063. ELIAS: Is there anything else I should know before the FBI asks me?
-    일라이어스: FBI가 나한테 묻기 전에 내가 알아야 할 게 또 있어요?
+    일라이어스: FBI가 저한테 묻기 전에 제가 알아야 할 게 또 있어요?
 
 064. SAMIRA: One thing. You asked me in Brazil to pull the access log on the 2025 investigation file. I filed the request on September twentieth. It's still sitting in somebody's inbox.
     사미라: 하나요. 브라질에서 2025년 조사 파일 열람 기록을 뽑으라고 하셨잖아요. 9월 20일에 요청서를 냈어요. 아직도 누군가의 받은편지함에 있어요.

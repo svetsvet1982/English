@@ -104,7 +104,7 @@
     사미라: 어디 계시든, 작은 승리 들고 오지 마세요. 아무도 저 따위 생각할 틈이 없을 만큼 큰 걸 들고 오세요.
 
 030. ELIAS: That's the opposite of what I'm trying to do, Samira. But I'll bring something big.
-    일라이어스: 내가 하려는 건 정반대예요, 사미라. 그래도 큰 거 들고 갈게요.
+    일라이어스: 제가 하려는 건 정반대예요, 사미라. 그래도 큰 거 들고 갈게요.
 
 031. DMITRI: You're late. In Russia, we have a saying: "The guest who is late brings the better wine."
     드미트리: 늦었네. 러시아엔 이런 말이 있지. "늦게 오는 손님이 더 좋은 와인을 가져온다."

@@ -392,7 +392,7 @@
     사미라: 그건 7층이에요.
 
 126. ELIAS: I know what floor it's on. Put my name at the top of the list, same as always. Then pull the log.
-    일라이어스: 몇 층인지 알아요. 늘 하던 대로 목록 맨 위엔 내 이름을 적고요. 그다음에 기록을 뽑아요.
+    일라이어스: 몇 층인지 알아요. 늘 하던 대로 목록 맨 위엔 제 이름을 적고요. 그다음에 기록을 뽑아요.
 
 127. ROCHA: Senhor Grant, you're late. He was already on the steps of the jet. Asunción, filed at four a.m.
     호샤: 그랜트 씨, 늦으셨네요. 그 사람은 벌써 전용기 계단에 올라 있었어요. 아순시온행, 새벽 4시에 비행 계획서를 냈더군요.

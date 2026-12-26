@@ -311,7 +311,7 @@
     사미라: 2025년 파일에 따르면 여섯 명이요. 특사님도 그중 한 명이었고요.
 
 099. ELIAS: And one of the others told me in January she'd been in that meeting too. Then the investigation file gets locked so only one office can open it.
-    일라이어스: 그리고 다른 한 사람은 1월에 자기도 그 회의에 있었다고 나한테 말했어요. 그다음엔 조사 파일이 잠겨서 딱 한 사무실만 열 수 있게 됐고요.
+    일라이어스: 그리고 다른 한 사람은 1월에 자기도 그 회의에 있었다고 저한테 말했어요. 그다음엔 조사 파일이 잠겨서 딱 한 사무실만 열 수 있게 됐고요.
 
 100. SAMIRA: Brazil. The forged annex copied the September fourteenth draft. Six recipients.
     사미라: 브라질. 위조 부속서는 9월 14일 초안을 베꼈어요. 수신자 여섯 명.

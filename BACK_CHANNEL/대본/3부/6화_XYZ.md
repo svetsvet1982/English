@@ -200,7 +200,7 @@
     사미라: 향신료 서랍을 정리했어요. 알파벳순으로 했다가 지역별로 다시요. 엄마는 네 시간마다 전화해서 밥 먹었냐고 물으세요.
 
 062. ELIAS: My father would like your mother.
-    일라이어스: 우리 아버지가 어머님 좋아하시겠네요.
+    일라이어스: 저희 아버지가 어머님 좋아하시겠네요.
 
 063. SAMIRA: I'm not allowed to discuss the case with you. My lawyer was very clear. So I'm going to discuss something else entirely. Hypothetically.
     사미라: 특사님이랑 사건 얘기하면 안 돼요. 변호사가 아주 분명하게 말했어요. 그러니까 완전히 다른 얘기를 할게요. 가정해서요.

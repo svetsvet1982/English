@@ -341,7 +341,7 @@
     사미라: 그리고 레나 기사가 일요일에 나갔어요. "메리디언의 흔적." 브뤼셀, 키프로스, 룩셈부르크, 레스턴, 전부 공개 기록으로요. 특사님 봉투는 끝내 안 열었고요.
 
 109. ELIAS: She called me before it ran. She keeps her promises.
-    일라이어스: 기사 나가기 전에 나한테 전화했어요. 약속은 지키는 사람이에요.
+    일라이어스: 기사 나가기 전에 저한테 전화했어요. 약속은 지키는 사람이에요.
 
 110. SAMIRA: She's keeping the envelope until the trial. She texted me: "Tell him he still owes me pie, on the record."
     사미라: 봉투는 재판 때까지 갖고 있겠대요. 저한테 문자가 왔어요. "그 사람한테 전해 줘요. 아직 파이 하나 빚졌다고, 공식적으로."
