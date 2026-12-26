@@ -122,13 +122,13 @@
     사미라: 40분 전에 평양을 떠나 선양으로 가고 있어요. 벨 대사가 활주로에 있고요. 사무실로 가시죠. 이번 건 휴대전화가 필요하실 거예요.
 
 036. BELL: Elias, they're down. Wheels on the ground at Shenyang, nine-fourteen tonight, local. Kyle and Megan Dawson walked down the stairs on their own feet.
-    벨: 일라이어스, 내렸어요. 선양 현지 시각 밤 9시 14분 착륙. 카일하고 메건 도슨이 자기 발로 계단을 내려왔습니다.
+    벨 대사: 일라이어스, 내렸어요. 선양 현지 시각 밤 9시 14분 착륙. 카일하고 메건 도슨이 자기 발로 계단을 내려왔습니다.
 
 037. ELIAS: How do they look, Marcus?
     일라이어스: 상태는 어때요, 마커스?
 
 038. BELL: Thin. Megan's angry, which the doctors tell me is a good sign. Kyle wants to talk to you. He asked for you by name.
-    벨: 말랐어요. 메건은 화가 나 있는데, 의사들 말로는 좋은 신호랍니다. 카일이 부장관님하고 통화하고 싶대요. 이름을 대고 찾았어요.
+    벨 대사: 말랐어요. 메건은 화가 나 있는데, 의사들 말로는 좋은 신호랍니다. 카일이 부장관님하고 통화하고 싶대요. 이름을 대고 찾았어요.
 
 039. ELIAS: Put him on.
     일라이어스: 바꿔 주세요.
@@ -164,13 +164,13 @@
     일라이어스: 저라면 첫날 서명했을 거라고 전해 줘요. 집에 가요, 카일. 부모님이 전화기 옆에서 기다리고 계세요.
 
 050. BELL: He's crying, Elias. Good kid. Forty-five days. I'll get them on the military flight to Osan in the morning.
-    벨: 울고 있어요, 일라이어스. 착한 녀석이에요. 45일. 아침에 오산행 군용기에 태우겠습니다.
+    벨 대사: 울고 있어요, 일라이어스. 착한 녀석이에요. 45일. 아침에 오산행 군용기에 태우겠습니다.
 
 051. ELIAS: Thank you, Marcus. For the tarmac and for not playing the badge at the UN.
     일라이어스: 고마워요, 마커스. 활주로에 나가 준 것도, 유엔에서 배지 안 튼 것도.
 
 052. BELL: Don't thank me for that. I still think it would've been great television.
-    벨: 그건 고마워하지 마세요. 아직도 멋진 방송이 됐을 거라고 생각하거든요.
+    벨 대사: 그건 고마워하지 마세요. 아직도 멋진 방송이 됐을 거라고 생각하거든요.
 
 053. SAMIRA: Tokyo on line two. Moriyama. He says he has a bill.
     사미라: 2번에 도쿄요. 모리야마예요. 청구서가 있대요.

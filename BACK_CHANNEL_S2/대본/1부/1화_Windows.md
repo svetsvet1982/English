@@ -404,25 +404,25 @@
     사미라: 2번 선에 서울의 벨 대사님이요. 거긴 자정이 다 됐는데, 아직 넥타이를 매고 계신 목소리예요.
 
 130. BELL: Mr. Deputy Secretary. I'll skip the welcome to the job, since you won't enjoy it anyway. The Korean National Security Office called me eighteen minutes after that file went up.
-    벨: 부장관님. 취임 축하는 건너뛰겠습니다. 어차피 즐겁지 않으실 테니까요. 그 파일이 올라오고 18분 만에 한국 국가안보실에서 전화가 왔습니다.
+    벨 대사: 부장관님. 취임 축하는 건너뛰겠습니다. 어차피 즐겁지 않으실 테니까요. 그 파일이 올라오고 18분 만에 한국 국가안보실에서 전화가 왔습니다.
 
 131. ELIAS: What did they want?
     일라이어스: 뭘 원하던가요?
 
 132. BELL: An explanation, in writing, before their morning meeting at eight. Their words were polite. Their tone was not. And the Japanese embassy called my deputy forty minutes in.
-    벨: 서면 해명입니다. 아침 8시 회의 전까지요. 말은 정중했는데 말투는 아니었습니다. 그리고 40분쯤 지나서 일본 대사관이 제 차석에게 전화했습니다.
+    벨 대사: 서면 해명입니다. 아침 8시 회의 전까지요. 말은 정중했는데 말투는 아니었습니다. 그리고 40분쯤 지나서 일본 대사관이 제 차석에게 전화했습니다.
 
 133. ELIAS: Asking what?
     일라이어스: 뭘 묻던가요?
 
 134. BELL: Asking whether Seoul knew about the conversation in advance. Tokyo isn't asking whether you said it, sir. They're asking who you said it to.
-    벨: 서울이 그 대화를 미리 알고 있었냐고요. 도쿄는 부장관님이 그 말을 했느냐를 묻는 게 아닙니다. 누구한테 했느냐를 묻고 있어요.
+    벨 대사: 서울이 그 대화를 미리 알고 있었냐고요. 도쿄는 부장관님이 그 말을 했느냐를 묻는 게 아닙니다. 누구한테 했느냐를 묻고 있어요.
 
 135. ELIAS: Tell Seoul they'll have a written statement before eight, and that it will be verbatim, not a summary. Tell Tokyo the same thing, in the same words, at the same time.
     일라이어스: 서울엔 8시 전에 서면 성명을 받을 거라고, 요약이 아니라 원문 그대로일 거라고 전해 주세요. 도쿄에도 똑같은 내용을, 똑같은 말로, 같은 시각에 전해 주시고요.
 
 136. BELL: Same words to both. Very smart or very naive, sir.
-    벨: 둘에게 같은 말이라. 아주 영리하시거나 아주 순진하시거나죠, 부장관님.
+    벨 대사: 둘에게 같은 말이라. 아주 영리하시거나 아주 순진하시거나죠, 부장관님.
 
 137. ELIAS: If I tell them different things, they'll compare notes by lunch. Then neither will believe anything I say.
     일라이어스: 다른 말을 하면 점심 전에 서로 맞춰 볼 겁니다. 그럼 둘 다 제 말을 하나도 안 믿겠죠.

@@ -71,49 +71,49 @@
     사미라: 좋은 아침이라고는 못 하겠네요, 부장관님.
 
 019. ELIAS: How bad is it?
-    일라이어스: 얼마나 안 좋아요?
+    일라이어스: 얼마나 안 좋아?
 
 020. SAMIRA: It dropped at seven a.m. Tokyo, six last night our time. By midnight it was the top story on every Japanese network.
     사미라: 도쿄 시간 아침 7시, 우리 시간으로 어젯밤 6시에 떴어요. 자정쯤엔 일본 방송사 전부에서 톱뉴스였고요.
 
 021. ELIAS: Same voice as the first one?
-    일라이어스: 첫 번째랑 같은 목소리예요?
+    일라이어스: 첫 번째랑 같은 목소리야?
 
 022. SAMIRA: Same voice, different animal. The first fake was eleven seconds of you alone. This one sits inside a real meeting.
     사미라: 목소리는 같은데 완전히 다른 물건이에요. 첫 번째 가짜는 부장관님 혼자 11초였잖아요. 이건 진짜 회의 한가운데 박혀 있어요.
 
 023. ELIAS: Which meeting?
-    일라이어스: 어느 회의요?
+    일라이어스: 어느 회의?
 
 024. SAMIRA: Seoul, September seventeenth, the session at the Lotte. Director Han's real voice, the room's real noise, and Grace interpreting.
     사미라: 서울, 9월 17일, 롯데호텔 회의요. 한 실장 진짜 목소리, 그 방의 진짜 소음, 그리고 그레이스 통역까지요.
 
 025. ELIAS: And me promising to tell Tokyo after it's done.
-    일라이어스: 그리고 제가 도쿄엔 다 끝난 다음에 알리겠다고 약속하는 거고요.
+    일라이어스: 그리고 내가 도쿄엔 다 끝난 다음에 알리겠다고 약속하는 거고.
 
 026. SAMIRA: Followed by, "That's how we did it in seventy-one." In your voice. Then Grace repeats it in Korean, word for word.
     사미라: 그 뒤에 "71년에도 그렇게 했죠."가 붙어요. 부장관님 목소리로요. 그러고 그레이스가 한국어로 한 마디도 안 틀리고 따라 하고요.
 
 027. ELIAS: I said the opposite. I said Tokyo would hear it before anything moved, and three days later I put that promise in writing, on paper, with my signature, in Tokyo.
-    일라이어스: 전 정반대로 말했어요. 뭐가 움직이기 전에 도쿄가 먼저 듣게 하겠다고 했고, 사흘 뒤엔 도쿄에서 그 약속을 종이에, 제 서명까지 넣어서 문서로 줬다고요.
+    일라이어스: 난 정반대로 말했어. 뭐가 움직이기 전에 도쿄가 먼저 듣게 하겠다고 했고, 사흘 뒤엔 도쿄에서 그 약속을 종이에, 내 서명까지 넣어서 문서로 줬다고.
 
 028. SAMIRA: I know. Which is why I've opened a new line. F-2.
     사미라: 알아요. 그래서 줄 하나 새로 열었어요. F-2요.
 
 029. ELIAS: Two fakes in a month. At this rate you'll need a bigger notebook.
-    일라이어스: 한 달에 가짜 두 개라. 이 속도면 노트 더 큰 걸로 사야겠네요.
+    일라이어스: 한 달에 가짜 두 개라. 이 속도면 노트 더 큰 걸로 사야겠네.
 
 030. SAMIRA: Permission to be blunt? The notebook isn't the problem. The problem is that this time, part of the audio is real.
     사미라: 솔직하게 말해도 될까요? 노트가 문제가 아니에요. 문제는 이번엔 음성 일부가 진짜라는 거예요.
 
 031. ELIAS: Meaning someone had a recording of that room.
-    일라이어스: 누군가 그 방 녹음을 갖고 있었다는 뜻이네요.
+    일라이어스: 누군가 그 방 녹음을 갖고 있었다는 뜻이네.
 
 032. SAMIRA: DS thinks they know who. There's an agent outside. Ruiz.
     사미라: 외교안보국은 누군지 안다고 생각해요. 밖에 요원이 와 있어요. 루이즈요.
 
 033. ELIAS: Send her in.
-    일라이어스: 들어오라고 해요.
+    일라이어스: 들어오라고 해.
 
 034. RUIZ: Deputy Secretary. Special Agent Ruiz, DS counterintelligence. I'll keep this short, because the Secretary's office wants an answer by noon.
     루이즈 요원: 부장관님. 외교안보국 방첩과 루이즈 특별요원입니다. 장관실에서 정오까지 답을 원하셔서 짧게 말씀드리겠습니다.
@@ -164,37 +164,37 @@
     사미라: 이게 저한테 어떻게 보이는지 아시잖아요.
 
 050. ELIAS: I know exactly what it looks like to you.
-    일라이어스: 사미라 씨한테 어떻게 보일지 정확히 알아요.
+    일라이어스: 너한테 어떻게 보일지 정확히 알아.
 
 051. SAMIRA: A year ago it was a file with my name in the metadata and a room full of people who'd already decided. I remember the coffee, too. Nobody brought me any.
     사미라: 1년 전엔 메타데이터에 제 이름이 박힌 파일이 있었고, 방 안 사람들은 이미 결론을 내린 상태였죠. 커피도 기억나요. 아무도 안 가져다줬거든요.
 
 052. ELIAS: I didn't move fast enough for you then. I've regretted that more than almost anything I did in that job.
-    일라이어스: 그때 제가 충분히 빨리 움직이지 못했어요. 그 자리에서 한 일 중에 그게 거의 제일 후회돼요.
+    일라이어스: 그때 내가 충분히 빨리 움직이지 못했어. 그 자리에서 한 일 중에 그게 거의 제일 후회돼.
 
 053. SAMIRA: You moved like a diplomat. She needs a lawyer.
     사미라: 외교관처럼 움직이셨죠. 그레이스한텐 변호사 같은 사람이 필요해요.
 
 054. ELIAS: Then get me the original file off her recorder, the one DS imaged, and the leaked audio. Both, side by side.
-    일라이어스: 그럼 외교안보국이 복제해 둔 녹음기 원본 파일하고 유출된 음성, 둘 다 구해 줘요. 나란히 놓고 볼 수 있게.
+    일라이어스: 그럼 외교안보국이 복제해 둔 녹음기 원본 파일하고 유출된 음성, 둘 다 구해 줘. 나란히 놓고 볼 수 있게.
 
 055. SAMIRA: Already on my desk. I also pulled the Tokyo readout. Moriyama called the Ambassador at five this morning.
     사미라: 이미 제 책상에 있어요. 도쿄 쪽 통화 요약도 뽑았어요. 모리야마 차관이 오늘 새벽 5시에 대사한테 전화했대요.
 
 056. ELIAS: What did he say?
-    일라이어스: 뭐라고 했대요?
+    일라이어스: 뭐라고 했대?
 
 057. SAMIRA: That Japan's attendance at the trilateral vice-ministerial meeting on the twenty-fifth "would be a little difficult." The Secretary's office read it as a maybe.
     사미라: 25일 3국 차관급 회의에 일본이 참석하는 건 "조금 어려울 것 같다"고요. 장관실은 그걸 '아마도'로 읽었어요.
 
 058. ELIAS: In Kasumigaseki, "a little difficult" isn't a maybe. It's a door closing very politely, so nobody hears it slam.
-    일라이어스: 가스미가세키에서 "조금 어렵다"는 '아마도'가 아니에요. 아무도 쾅 소리를 못 듣게, 아주 정중하게 문이 닫히는 거죠.
+    일라이어스: 가스미가세키에서 "조금 어렵다"는 '아마도'가 아니야. 아무도 쾅 소리를 못 듣게, 아주 정중하게 문이 닫히는 거지.
 
 059. SAMIRA: Then we have until the twenty-fifth to reopen it.
     사미라: 그럼 25일까지 그 문을 다시 열어야겠네요.
 
 060. ELIAS: We have until noon to save an interpreter. Tokyo can wait.
-    일라이어스: 정오까지 통역관 한 명부터 지켜야 해요. 도쿄는 기다릴 수 있어요.
+    일라이어스: 정오까지 통역관 한 명부터 지켜야 해. 도쿄는 기다릴 수 있어.
 
 061. GRACE: If you've come to tell me I'm suspended, Agent Ruiz already did. Very kindly, actually.
     그레이스: 직무 정지라고 말씀하러 오신 거면, 루이즈 요원이 벌써 했어요. 꽤 친절하게요, 사실.
@@ -449,19 +449,19 @@
     사미라: 이재원한테 전화 왔어요. 이번엔 진짜로요.
 
 145. ELIAS: Tell me there's a device.
-    일라이어스: 장치가 있었다고 말해 줘요.
+    일라이어스: 장치가 있었다고 말해 줘.
 
 146. SAMIRA: There's a device. Inside the air vent above the conference table, wired to the hotel's own power. Exactly where Grace said the sound came from.
     사미라: 있었어요. 회의 테이블 위 환기구 안에요. 호텔 전원에 연결돼 있었고요. 그레이스가 소리가 났다고 한 바로 그 자리예요.
 
 147. ELIAS: Then I didn't lie to the Secretary. I was just early.
-    일라이어스: 그럼 장관님한테 거짓말한 게 아니네요. 좀 일찍 말했을 뿐이지.
+    일라이어스: 그럼 장관님한테 거짓말한 게 아니네. 좀 일찍 말했을 뿐이지.
 
 148. SAMIRA: There's more. The hotel's maintenance log shows the vent panel was opened on August twenty-eighth.
     사미라: 더 있어요. 호텔 정비 기록을 보면 그 환기구 덮개가 8월 28일에 열렸어요.
 
 149. ELIAS: We didn't book that room until September fourth.
-    일라이어스: 우리가 그 방을 예약한 건 9월 4일이었는데요.
+    일라이어스: 우리가 그 방을 예약한 건 9월 4일이었는데.
 
 150. SAMIRA: I know. Somebody knew where you'd be sitting a week before we did, Deputy Secretary. So this isn't just a fake anymore, and it isn't just a microphone. It's a calendar.
     사미라: 알아요. 우리보다 일주일 먼저 부장관님이 어디 앉을지 아는 사람이 있었다는 거예요. 그러니까 이건 이제 그냥 가짜도 아니고, 그냥 마이크도 아니에요. 일정표 문제예요.

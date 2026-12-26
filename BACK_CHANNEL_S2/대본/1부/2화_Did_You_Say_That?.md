@@ -41,37 +41,37 @@
     일라이어스: 연결해.
 
 009. BELL: Sir. I delivered your statement to the National Security Office at twelve-forty a.m. Seoul time, verbatim, the same minute Tokyo got it. Their reply came an hour ago, after a full day of meetings.
-    벨: 부장관님. 성명은 서울 시각 새벽 0시 40분에 원문 그대로 국가안보실에 전달했습니다. 도쿄가 받은 것과 같은 분에요. 답은 하루 종일 회의를 한 뒤 한 시간 전에 왔습니다.
+    벨 대사: 부장관님. 성명은 서울 시각 새벽 0시 40분에 원문 그대로 국가안보실에 전달했습니다. 도쿄가 받은 것과 같은 분에요. 답은 하루 종일 회의를 한 뒤 한 시간 전에 왔습니다.
 
 010. ELIAS: Read it to me.
     일라이어스: 읽어 주세요.
 
 011. BELL: "We take note of the Deputy Secretary's denial. We would also note that a man who had made such a promise would deny it in exactly these words."
-    벨: "부장관의 부인 입장은 잘 알겠습니다. 다만 그런 약속을 한 사람이라도 정확히 이런 말로 부인할 것이라는 점을 덧붙입니다."
+    벨 대사: "부장관의 부인 입장은 잘 알겠습니다. 다만 그런 약속을 한 사람이라도 정확히 이런 말로 부인할 것이라는 점을 덧붙입니다."
 
 012. ELIAS: So the better my denial is, the guiltier it sounds.
     일라이어스: 그러니까 제 부인이 훌륭할수록 더 유죄처럼 들린다는 거네요.
 
 013. BELL: That's how I read it. Every denial sounds like every other denial. People who lie and people who don't use the same ten words.
-    벨: 저도 그렇게 읽었습니다. 부인은 다 똑같이 들려요. 거짓말하는 사람이나 안 하는 사람이나 같은 열 단어를 쓰니까요.
+    벨 대사: 저도 그렇게 읽었습니다. 부인은 다 똑같이 들려요. 거짓말하는 사람이나 안 하는 사람이나 같은 열 단어를 쓰니까요.
 
 014. ELIAS: And Tokyo?
     일라이어스: 도쿄는요?
 
 015. BELL: Tokyo hasn't answered in words. They postponed tomorrow's working-level session on the joint statement. Officially, a scheduling conflict.
-    벨: 도쿄는 말로 답하지 않았습니다. 내일 공동성명 실무 협의를 연기했어요. 공식적으로는 일정 충돌이랍니다.
+    벨 대사: 도쿄는 말로 답하지 않았습니다. 내일 공동성명 실무 협의를 연기했어요. 공식적으로는 일정 충돌이랍니다.
 
 016. ELIAS: There's no such thing as a scheduling conflict in September. What's the Korean press saying?
     일라이어스: 9월에 일정 충돌 같은 건 없어요. 한국 언론은 뭐라고 하나요?
 
 017. BELL: Two of the three morning papers ran your photo next to the transcript. The third ran the transcript next to a photo of Pyongyang.
-    벨: 조간 세 곳 중 두 곳은 전문 옆에 부장관님 사진을 실었습니다. 나머지 한 곳은 전문 옆에 평양 사진을 실었고요.
+    벨 대사: 조간 세 곳 중 두 곳은 전문 옆에 부장관님 사진을 실었습니다. 나머지 한 곳은 전문 옆에 평양 사진을 실었고요.
 
 018. ELIAS: Ambassador, I'm going to need something better than a denial. Can you buy me a few days with the National Security Adviser in Seoul?
     일라이어스: 대사님, 부인보다 나은 게 필요하겠어요. 서울 국가안보실장한테서 며칠만 벌어 주실 수 있겠습니까?
 
 019. BELL: She's already agreed to see you on Monday. She hasn't agreed to believe you. Those are two different appointments, sir.
-    벨: 월요일에 만나시겠다는 건 이미 동의하셨습니다. 믿으시겠다는 건 동의 안 하셨고요. 그건 별개의 약속입니다, 부장관님.
+    벨 대사: 월요일에 만나시겠다는 건 이미 동의하셨습니다. 믿으시겠다는 건 동의 안 하셨고요. 그건 별개의 약속입니다, 부장관님.
 
 020. ELIAS: Understood. Thank you, Ambassador. And please, get a few hours of sleep tonight.
     일라이어스: 알겠습니다. 고맙습니다, 대사님. 그리고 오늘 밤엔 제발 몇 시간이라도 주무세요.

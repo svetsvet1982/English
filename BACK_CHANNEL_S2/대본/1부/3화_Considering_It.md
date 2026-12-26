@@ -17,19 +17,19 @@
 ## 대본
 
 001. BELL: Welcome to Seoul, sir. Forty minutes to the Lotte if the traffic behaves, and in Seoul it rarely does.
-    벨: 서울에 오신 걸 환영합니다, 부장관님. 차가 안 막히면 롯데호텔까지 40분인데, 서울에선 거의 막힙니다.
+    벨 대사: 서울에 오신 걸 환영합니다, 부장관님. 차가 안 막히면 롯데호텔까지 40분인데, 서울에선 거의 막힙니다.
 
 002. ELIAS: Then let's use them. Where are we?
     일라이어스: 그럼 그 시간을 쓰죠. 상황이 어때요?
 
 003. BELL: Worse than Friday, better than Tuesday. The Sentinel story helped. Two of the papers here now say "alleged synthetic audio" instead of "Grant's remarks."
-    벨: 금요일보다는 나쁘고 화요일보다는 낫습니다. 센티널 기사가 도움이 됐어요. 여기 신문 두 곳이 이제 "그랜트의 발언" 대신 "합성 의혹 음성"이라고 씁니다.
+    벨 대사: 금요일보다는 나쁘고 화요일보다는 낫습니다. 센티널 기사가 도움이 됐어요. 여기 신문 두 곳이 이제 "그랜트의 발언" 대신 "합성 의혹 음성"이라고 씁니다.
 
 004. ELIAS: And the third one? And why a hotel instead of her office?
     일라이어스: 나머지 하나는요? 그리고 왜 실장님 사무실이 아니라 호텔이에요?
 
 005. BELL: The third asked why an American needs an interpreter to prove anything. As for the hotel, she chose it. No cameras at her gate.
-    벨: 나머지 하나는 미국인이 뭘 증명하는 데 왜 통역관이 필요하냐고 물었습니다. 호텔은 실장님이 고르셨어요. 사무실 정문 앞 카메라를 피하려고요.
+    벨 대사: 나머지 하나는 미국인이 뭘 증명하는 데 왜 통역관이 필요하냐고 물었습니다. 호텔은 실장님이 고르셨어요. 사무실 정문 앞 카메라를 피하려고요.
 
 006. GRACE: That's actually a fair question. I'd have written that column too.
     그레이스: 사실 맞는 질문이에요. 저라도 그 칼럼 썼을 거예요.
@@ -41,43 +41,43 @@
     그레이스: 말하는 사람 편이요. 지금은 그 칼럼니스트고요.
 
 009. BELL: Here's what you need to know before you walk in. On Saturday, the Blue House — sorry, old habit — the presidential office drafted a decision to suspend Korea's participation in the trilateral missile-warning data sharing.
-    벨: 들어가시기 전에 아셔야 할 게 있습니다. 토요일에 청와대가, 죄송합니다, 옛날 버릇이라, 대통령실이 3국 미사일 경보 정보 공유 참여를 중단하는 결정안을 만들었습니다.
+    벨 대사: 들어가시기 전에 아셔야 할 게 있습니다. 토요일에 청와대가, 죄송합니다, 옛날 버릇이라, 대통령실이 3국 미사일 경보 정보 공유 참여를 중단하는 결정안을 만들었습니다.
 
 010. ELIAS: The real-time system? The one we spent two years building?
     일라이어스: 실시간 시스템이요? 우리가 2년을 들여 만든 그거요?
 
 011. BELL: That one. When the North launches, our radar, their radar and Japan's radar talk to each other in seconds. Pull Korea out, and Tokyo goes half-blind.
-    벨: 그겁니다. 북한이 미사일을 쏘면 우리 레이더, 한국 레이더, 일본 레이더가 몇 초 만에 서로 정보를 주고받죠. 한국이 빠지면 도쿄는 반쯤 눈이 멉니다.
+    벨 대사: 그겁니다. 북한이 미사일을 쏘면 우리 레이더, 한국 레이더, 일본 레이더가 몇 초 만에 서로 정보를 주고받죠. 한국이 빠지면 도쿄는 반쯤 눈이 멉니다.
 
 012. ELIAS: Is it signed?
     일라이어스: 서명됐어요?
 
 013. BELL: Drafted, not signed. Han is holding the pen, and wants you to know it.
-    벨: 초안만 있고 서명은 안 됐습니다. 펜은 한 실장이 쥐고 있고, 그걸 알아 두라는 겁니다.
+    벨 대사: 초안만 있고 서명은 안 됐습니다. 펜은 한 실장이 쥐고 있고, 그걸 알아 두라는 겁니다.
 
 014. ELIAS: And what does Tokyo think of all this, as of this morning?
     일라이어스: 오늘 아침 기준으로 도쿄는 이 모든 걸 어떻게 보고 있어요?
 
 015. BELL: That's the ugly part. Our people in Tokyo say the Cabinet Intelligence office has a theory that the audio was planted by someone in Seoul, to blow up the Japanese side of the deal before November.
-    벨: 그게 고약한 부분입니다. 도쿄 쪽 우리 사람들 말로는 일본 내각정보조사실이, 11월 전에 합의의 일본 쪽을 날려 버리려고 서울의 누군가가 음성을 심었다는 가설을 갖고 있답니다.
+    벨 대사: 그게 고약한 부분입니다. 도쿄 쪽 우리 사람들 말로는 일본 내각정보조사실이, 11월 전에 합의의 일본 쪽을 날려 버리려고 서울의 누군가가 음성을 심었다는 가설을 갖고 있답니다.
 
 016. GRACE: That's insane.
     그레이스: 말도 안 돼요.
 
 017. BELL: It's insane, and it's in a classified cable that half of Tokyo has read. Don't repeat it in that room unless you mean to.
-    벨: 말도 안 되죠. 그런데 도쿄 절반이 읽은 기밀 전문에 들어 있습니다. 작정하신 게 아니라면 그 방에서 꺼내지 마세요.
+    벨 대사: 말도 안 되죠. 그런데 도쿄 절반이 읽은 기밀 전문에 들어 있습니다. 작정하신 게 아니라면 그 방에서 꺼내지 마세요.
 
 018. ELIAS: Tell me about Han Seo-yeon. Not the file. The person.
     일라이어스: 한서연에 대해 말해 주세요. 파일 말고요. 사람이요.
 
 019. BELL: Twenty years at the foreign ministry before this job. She negotiated the last fisheries deal with Tokyo and the cost-sharing agreement with us, and we lost on both.
-    벨: 이 자리 전에 외교부에서 20년 일했습니다. 일본과의 지난 어업 협정, 우리와의 방위비 분담 협정을 협상했는데, 두 번 다 우리가 졌습니다.
+    벨 대사: 이 자리 전에 외교부에서 20년 일했습니다. 일본과의 지난 어업 협정, 우리와의 방위비 분담 협정을 협상했는데, 두 번 다 우리가 졌습니다.
 
 020. ELIAS: Lost how?
     일라이어스: 어떻게 졌는데요?
 
 021. BELL: We walked out thinking we'd won. Grace, tell him about the phrase.
-    벨: 우리가 이겼다고 생각하면서 나왔죠. 그레이스, 그 표현 얘기해 드려요.
+    벨 대사: 우리가 이겼다고 생각하면서 나왔죠. 그레이스, 그 표현 얘기해 드려요.
 
 022. GRACE: At some point she'll say "검토하겠습니다." I'll interpret it as "We'll consider it." In Washington, that sounds like a polite no.
     그레이스: 어느 순간 실장님이 "검토하겠습니다"라고 하실 거예요. 저는 "We'll consider it"으로 통역할 거고요. 워싱턴에선 그게 정중한 거절처럼 들리죠.
@@ -107,13 +107,13 @@
     그레이스: 아무것도 하지 마세요. 언제냐고 묻지 마시고, 결정하려면 뭐가 필요하냐고도 묻지 마세요. 한국에선 반쯤 열린 문을 밀면 닫혀요.
 
 031. BELL: She's right, sir. I pushed one in 2027. I'm still apologizing for it at dinners.
-    벨: 맞는 말입니다, 부장관님. 제가 2027년에 하나 밀었다가 아직도 만찬 자리마다 사과하고 있습니다.
+    벨 대사: 맞는 말입니다, 부장관님. 제가 2027년에 하나 밀었다가 아직도 만찬 자리마다 사과하고 있습니다.
 
 032. ELIAS: What did you push?
     일라이어스: 뭘 미셨는데요?
 
 033. BELL: A date. I asked for a date. In Korea, a date is a commitment, and asking for one is an accusation.
-    벨: 날짜요. 날짜를 물었습니다. 한국에선 날짜가 곧 약속이고, 날짜를 묻는 건 비난이에요.
+    벨 대사: 날짜요. 날짜를 물었습니다. 한국에선 날짜가 곧 약속이고, 날짜를 묻는 건 비난이에요.
 
 034. GRACE: We're here. Deputy Secretary, one last thing. She speaks perfect English. She'll still use me. Watch when she switches.
     그레이스: 도착했어요. 부장관님, 마지막으로 하나만요. 실장님은 영어를 완벽하게 하세요. 그런데도 저를 쓰실 거예요. 언제 언어를 바꾸시는지 잘 보세요.

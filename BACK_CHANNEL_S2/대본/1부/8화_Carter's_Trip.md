@@ -20,7 +20,7 @@
     사미라: 17일째예요, 부장관님. 카일 도슨과 메건 도슨이 평양 외곽 초대소에 잡혀 있은 지 17일이요.
 
 002. ELIAS: And the New York channel?
-    일라이어스: 뉴욕 채널은요?
+    일라이어스: 뉴욕 채널은?
 
 003. SAMIRA: Dead since the first fake. Their mission takes our calls and says nothing. Not even "we'll consider it."
     사미라: 첫 번째 가짜 이후로 죽었어요. 대표부가 전화는 받는데 아무 말도 안 해요. "검토하겠다"는 말조차요.
@@ -38,13 +38,13 @@
     사미라: 장관님 마감 5분 전이요. 서울에 연출 감각 있는 사람이 있네요.
 
 008. ELIAS: Somebody in Seoul was embarrassed. Where are we on the Dawsons?
-    일라이어스: 서울 누군가가 창피했던 거죠. 도슨 남매 건은 어디까지 왔어요?
+    일라이어스: 서울 누군가가 창피했던 거지. 도슨 남매 건은 어디까지 왔어?
 
 009. SAMIRA: Pyongyang still wants the apology letter. You said no, and you were right, but "no" doesn't bring two tourists home.
     사미라: 평양은 여전히 사과 서한을 원해요. 부장관님은 거절하셨고, 그게 옳았지만, '거절'로 관광객 둘을 데려오진 못하죠.
 
 010. ELIAS: No. So we stop sending officials and start sending a person.
-    일라이어스: 그렇죠. 그러니까 관리를 보내는 건 그만두고 사람을 보내야죠.
+    일라이어스: 그렇지. 그러니까 관리를 보내는 건 그만두고 사람을 보내야지.
 
 011. SAMIRA: A private envoy.
     사미라: 민간 특사요.
@@ -56,13 +56,13 @@
     그레이스: 1994년의 지미 카터를 말씀하시는 거네요.
 
 014. ELIAS: I'm describing the part of Carter's trip I want, without the part I don't.
-    일라이어스: 카터 방북 중에 제가 원하는 부분만 말하는 거예요. 원하지 않는 부분은 빼고.
+    일라이어스: 카터 방북 중에 내가 원하는 부분만 말하는 거예요. 원하지 않는 부분은 빼고.
 
 015. SAMIRA: Which part don't you want?
     사미라: 원하지 않는 부분이 뭔데요?
 
 016. ELIAS: June nineteen ninety-four. Washington is drawing up plans to reinforce Korea, and Carter is in Pyongyang with Kim Il-sung. He gets a freeze on the reactor, and then he goes on CNN and announces it before the White House has agreed to anything.
-    일라이어스: 1994년 6월. 워싱턴은 한국 증원 계획을 짜고 있고, 카터는 평양에서 김일성을 만나요. 원자로 동결을 얻어 내죠. 그러고 나서 백악관이 아무것도 동의하기 전에 CNN에 나가서 그걸 발표해 버려요.
+    일라이어스: 1994년 6월. 워싱턴은 한국 증원 계획을 짜고 있고, 카터는 평양에서 김일성을 만나. 원자로 동결을 얻어 내지. 그러고 나서 백악관이 아무것도 동의하기 전에 CNN에 나가서 그걸 발표해 버려.
 
 017. GRACE: And the people in the Cabinet Room watched it live, on television, in the middle of their own meeting.
     그레이스: 그리고 각료회의실에 있던 사람들은 자기들 회의 도중에 그걸 TV로 생중계로 봤죠.
@@ -71,7 +71,7 @@
     사미라: 그래도 효과는 있었잖아요. 그해 10월에 제네바에서 기본합의가 서명됐고요.
 
 019. ELIAS: It worked because the administration chose to swallow its pride and build on it. Carter opened the door; Gallucci had to walk through it for four months.
-    일라이어스: 행정부가 자존심을 삼키고 그 위에 쌓기로 했기 때문에 효과가 있었던 거예요. 카터가 문을 열었고, 갈루치는 넉 달 동안 그 문을 지나가야 했죠.
+    일라이어스: 행정부가 자존심을 삼키고 그 위에 쌓기로 했기 때문에 효과가 있었던 거야. 카터가 문을 열었고, 갈루치는 넉 달 동안 그 문을 지나가야 했지.
 
 020. GRACE: And Kim Il-sung died in July, three weeks after Carter left. The deal survived its own author.
     그레이스: 그리고 김일성은 카터가 떠난 지 3주 만인 7월에 죽었죠. 합의가 그걸 만든 사람보다 오래 살아남은 거예요.
@@ -83,13 +83,13 @@
     사미라: 그럼 전직 대통령 대부분하고 살아 있는 상원의원 전부가 탈락이네요.
 
 023. ELIAS: Not every one. Harold Brandt.
-    일라이어스: 전부는 아니죠. 해럴드 브랜트.
+    일라이어스: 전부는 아니지. 해럴드 브랜트.
 
 024. SAMIRA: Brandt? He's eighty-one. He left the Senate in 2023 and swore he'd never set foot in this building again.
     사미라: 브랜트요? 여든한 살이에요. 2023년에 상원을 떠나면서 다신 이 건물에 발도 안 들이겠다고 했잖아요.
 
 025. ELIAS: So we don't meet him here. He lunches at Lou's on Mondays.
-    일라이어스: 그러니까 여기서 안 만나요. 그 사람 월요일마다 Lou's에서 점심 먹어요.
+    일라이어스: 그러니까 여기서 안 만나. 그 사람 월요일마다 Lou's에서 점심 먹어.
 
 026. GRACE: Why him?
     그레이스: 왜 그분이에요?
@@ -101,13 +101,13 @@
     사미라: 슬픔에 잠긴 조카를 보내서 관광객 둘을 협상하게 하겠다는 거예요?
 
 029. ELIAS: I want to send a nephew who happens to be in the room when the tourists come up.
-    일라이어스: 관광객 얘기가 나올 때 마침 그 방에 앉아 있는 조카를 보내고 싶은 거죠.
+    일라이어스: 관광객 얘기가 나올 때 마침 그 방에 앉아 있는 조카를 보내고 싶은 거지.
 
 030. SAMIRA: Permission to be blunt? That's either the smartest thing you've said this month or the most cynical.
     사미라: 솔직하게 말해도 될까요? 그거 이번 달에 하신 말 중에 제일 똑똑한 말이거나 제일 냉소적인 말이에요.
 
 031. ELIAS: It's honest, which is rarer than both. He really does want his uncle back, Samira. I'm just giving him a reason to go now.
-    일라이어스: 정직한 말이에요. 그게 둘 다보다 드물죠. 그 사람은 정말로 삼촌을 돌려받고 싶어 해요, 사미라. 전 지금 갈 이유를 주는 것뿐이에요.
+    일라이어스: 정직한 말이야. 그게 둘 다보다 드물지. 그 사람은 정말로 삼촌을 돌려받고 싶어 해, 사미라. 난 지금 갈 이유를 주는 것뿐이야.
 
 032. GRACE: Pyongyang will ask what he's bringing.
     그레이스: 평양은 그분이 뭘 가져오는지 물을 거예요.
@@ -350,13 +350,13 @@
     사미라: 모리야마 차관이 도쿄 사무실에 계세요. 거긴 아침 6시예요.
 
 112. ELIAS: Before he comes on, remind me of the clock. When does Brandt fly?
-    일라이어스: 연결되기 전에 시간 다시 짚어 줘요. 브랜트는 언제 출발해요?
+    일라이어스: 연결되기 전에 시간 다시 짚어 줘. 브랜트는 언제 출발해?
 
 113. SAMIRA: Thursday evening, Dulles to Beijing. Exactly seventy-two hours from now.
     사미라: 목요일 저녁, 덜레스에서 베이징이요. 지금부터 딱 72시간 뒤예요.
 
 114. ELIAS: Then I'm telling him now. Vice Minister Moriyama, good morning. Thank you for taking the call so early.
-    일라이어스: 그럼 지금 말해야죠. 모리야마 차관님, 안녕하십니까. 이렇게 이른 시간에 전화 받아 주셔서 감사합니다.
+    일라이어스: 그럼 지금 말해야지. 모리야마 차관님, 안녕하십니까. 이렇게 이른 시간에 전화 받아 주셔서 감사합니다.
 
 115. MORIYAMA: Deputy Secretary. Calls at six in the morning are either very bad news or very good manners. I'm hoping for manners.
     모리야마: 부장관님. 아침 6시 전화는 아주 나쁜 소식이거나 아주 좋은 예의이지요. 예의이기를 바랍니다.
@@ -449,13 +449,13 @@
     사미라: CNN 켜세요. 지금요.
 
 145. ELIAS: What is it?
-    일라이어스: 뭔데요?
+    일라이어스: 뭔데?
 
 146. SAMIRA: "State Department sources say Secretary Callaway has personally authorized a humanitarian mission to North Korea, led by former Senator Harold Brandt." It's on the crawl. With the flight number.
     사미라: "국무부 소식통에 따르면 캘러웨이 장관이 해럴드 브랜트 전 상원의원이 이끄는 대북 인도적 임무를 직접 승인했다." 자막으로 나가고 있어요. 항공편 번호까지요.
 
 147. ELIAS: The only office I gave that flight number to was his.
-    일라이어스: 제가 그 항공편 번호를 준 사무실은 장관실 하나뿐이에요.
+    일라이어스: 내가 그 항공편 번호를 준 사무실은 장관실 하나뿐이야.
 
 148. SAMIRA: Brandt's on line two. He doesn't sound like a man who ordered cherry pie.
     사미라: 브랜트 의원이 2번 라인에 계세요. 체리 파이 주문한 사람 목소리는 아니에요.
