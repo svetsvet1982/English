@@ -160,8 +160,8 @@
 048. ELIAS: And the Kremlin controls them.
     일라이어스: 그리고 크렘린이 그들을 통제하고.
 
-049. DMITRI: The Kremlin would very much like to control them. That is the embarrassing part. Volna does not take orders from Moscow. Volna takes orders from whoever transfers money on the first of the month.
-    드미트리: 크렘린은 아주 통제하고 싶어 하지. 그게 창피한 부분이야. 볼나는 모스크바 명령을 안 받아. 매달 1일에 돈 보내는 사람 명령을 받지.
+049. DMITRI: The Kremlin would very much like to control them. That is the embarrassing part. Volna does not take orders from Moscow. Volna takes orders from whoever paid them this month.
+    드미트리: 크렘린은 아주 통제하고 싶어 하지. 그게 창피한 부분이야. 볼나는 모스크바 명령을 안 받아. 그달에 돈 보낸 사람 명령을 받지.
 
 050. ELIAS: You're telling me forty-one armed men walked across your border and Moscow couldn't stop them.
     일라이어스: 무장한 남자 마흔한 명이 너희 국경을 건너갔는데 모스크바가 못 막았다는 거야?

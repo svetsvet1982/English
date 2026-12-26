@@ -332,13 +332,13 @@
     일라이어스: 그럼 확인 안 할게요. 그냥 그분이 저랑 말 안 할 이유가 바닥날 때까지 들을게요.
 
 106. CALLAWAY: Pruitt was on cable news at seven, demanding sanctions on Brazil if they "run into Beijing's arms." If you make things worse down there, I'll let him have you.
-    캘러웨이: 프루잇이 7시에 케이블 뉴스에 나와서, 브라질이 "베이징 품에 안기면" 제재하라고 떠들었어. 네가 거기서 일을 더 꼬면, 너를 그 사람한테 넘길 거야.
+    캘러웨이: 프루잇이 7시에 케이블 뉴스에 나와서, 브라질이 "베이징 품에 안기면" 제재하라고 떠들었어. 자네가 거기서 일을 더 꼬면, 자네를 그 사람한테 넘길 거야.
 
 107. ELIAS: Sanctions on Brazil, six months before their election, would be the best campaign ad Albuquerque's party ever got.
     일라이어스: 선거 여섯 달 전에 브라질을 제재하면, 알부케르키 여당이 받아 본 최고의 선거 광고가 될 거예요.
 
 108. CALLAWAY: Which is why I'm sending you and not Pruitt. Wheels up tomorrow. Results, Grant. Not poetry.
-    캘러웨이: 그래서 프루잇 말고 널 보내는 거야. 내일 출발해. 결과를 가져와, 그랜트. 시 말고.
+    캘러웨이: 그래서 프루잇 말고 자네를 보내는 거야. 내일 출발해. 결과를 가져와, 그랜트. 시 말고.
 
 109. MAGGIE: Walk with me.
     매기: 같이 좀 걷자.

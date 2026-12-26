@@ -128,7 +128,7 @@
     일라이어스: 몰리 과학 경진대회. 피터가 베이킹소다를 더 넣으라고 전해 달래서 전해 줬어.
 
 038. FRANK: Did you eat?
-    프랭크: 밥은 먹었냐?
+    프랭크: 밥은 먹었니?
 
 039. ELIAS: Vending machine. Peanut butter crackers. Two packs, because it's a crisis.
     일라이어스: 자판기. 땅콩버터 크래커. 위기니까 두 봉지.

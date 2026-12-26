@@ -248,7 +248,7 @@
     피터: 캐런이랑 애들은 어때요? 제가 괜찮다는 거 캐런이 알아요?
 
 078. ELIAS: I spoke to Karen before I flew. She calls the Operations Center every hour, and the night shift knows her by her first name now, which isn't a thing anyone at State says lightly.
-    일라이어스: 비행기 타기 전에 캐런과 통화했어요. 매시간 상황실에 전화하셔서 이젠 야간 근무자들이 이름으로 부를 정도예요. 국무부에서 그건 가벼운 일이 아니에요.
+    일라이어스: 비행기 타기 전에 캐런과 통화했어요. 매시간 작전센터에 전화하셔서 이젠 야간 근무자들이 이름으로 부를 정도예요. 국무부에서 그건 가벼운 일이 아니에요.
 
 079. PETER: That sounds like her. Molly had a science fair this week. A volcano, I think. I was supposed to help her build it.
     피터: 캐런답네요. 몰리가 이번 주에 과학 경진대회였어요. 화산이었던 것 같아요. 제가 같이 만들어 주기로 했는데.
@@ -280,11 +280,11 @@
 088. ELIAS: I won't lie to you, Peter. I don't know when. What I can promise is that I'm not leaving Moscow until there's a way home for you on the table.
     일라이어스: 거짓말은 안 하겠습니다, 피터. 언제인지는 모릅니다. 약속할 수 있는 건, 당신이 집에 갈 방법이 테이블에 오르기 전엔 제가 모스크바를 떠나지 않는다는 겁니다.
 
-089. PETER: That's what the last guy said. The one from the consulate.
-    피터: 지난번 사람도 그렇게 말했어요. 영사관에서 온 사람이요.
+089. PETER: Everybody in here promises me something. The investigator promised me a phone call.
+    피터: 여기선 다들 뭔가 약속해요. 수사관은 전화하게 해 준다고 약속했고요.
 
-090. ELIAS: The last guy didn't know Dmitri Sokolov.
-    일라이어스: 지난번 사람은 드미트리 소콜로프를 몰랐잖아요.
+090. ELIAS: The investigator doesn't know Dmitri Sokolov.
+    일라이어스: 그 수사관은 드미트리 소콜로프를 모르잖아요.
 
 091. BELOV: Time.
     벨로프: 시간 됐습니다.

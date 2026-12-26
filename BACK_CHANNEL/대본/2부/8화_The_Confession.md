@@ -88,8 +88,8 @@
 024. TOM: Does the Secretary know?
     톰: 장관은 알아?
 
-025. MAGGIE: Robert is on a plane to Tokyo, and I'll tell him when he lands. It's not the first time I've asked forgiveness instead of permission.
-    매기: 로버트는 도쿄행 비행기 안이야. 착륙하면 내가 말할게. 허락 대신 용서를 구하는 게 처음은 아니니까.
+025. MAGGIE: Robert flies to Tokyo in the morning, and I'll tell him when he lands. It's not the first time I've asked forgiveness instead of permission.
+    매기: 로버트는 내일 아침 도쿄로 떠나. 착륙하면 내가 말할게. 허락 대신 용서를 구하는 게 처음은 아니니까.
 
 026. ELIAS: He'll be furious.
     일라이어스: 엄청 화내실 거예요.

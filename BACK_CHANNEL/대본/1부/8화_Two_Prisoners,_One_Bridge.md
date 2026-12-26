@@ -212,7 +212,7 @@
     일라이어스: 불 안 났어, 아빠. 역사 수업이 필요해서.
 
 066. FRANK: Did you eat?
-    프랭크: 밥은 먹었냐?
+    프랭크: 밥은 먹었니?
 
 067. ELIAS: Hotel schnitzel. It was the size of a manhole cover.
     일라이어스: 호텔 슈니첼. 맨홀 뚜껑만 하더라.

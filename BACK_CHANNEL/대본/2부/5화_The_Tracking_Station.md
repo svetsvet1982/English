@@ -20,7 +20,7 @@
     톰: 보안 회선 연결됐어. 위성 단말기, 호텔 스위트, 커튼 닫음. 월요일 상루이스에서 이 이상은 무리야.
 
 002. CALLAWAY: Grant. I've got Mark Dorsey from Defense on the line, and he's been waiting forty minutes to ruin your morning.
-    캘러웨이: 그랜트. 국방부 마크 도시 차관도 연결돼 있어. 네 아침을 망치려고 40분째 기다렸다더군.
+    캘러웨이: 그랜트. 국방부 마크 도시 차관도 연결돼 있어. 자네 아침을 망치려고 40분째 기다렸다더군.
 
 003. DORSEY: Morning, Grant. Long time since the Situation Room. I hear Brazil agrees with you.
     도시: 좋은 아침이에요, 그랜트. 상황실 이후 오랜만이네요. 브라질 날씨가 잘 맞나 봐요.
@@ -95,7 +95,7 @@
     일라이어스: 열흘이면 그 두 번째 접시가 비바람 덮개인지 무기인지 알아내는 데도 충분해요. 무기라면 제재안엔 제가 직접 서명하죠.
 
 027. CALLAWAY: You don't have signing authority.
-    캘러웨이: 넌 서명 권한 없어.
+    캘러웨이: 자네는 서명 권한 없어.
 
 028. ELIAS: Then I'll carry the pen to whoever does.
     일라이어스: 그럼 권한 있는 분께 펜을 들고 가겠습니다.

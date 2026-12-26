@@ -161,7 +161,7 @@
     일라이어스: 화이트보드를 화이트보드로 쓰는 거예요. 그게 다른 데서 노래하면, 그때 카나리아 얘기를 하죠.
 
 049. CALLAWAY: Grant. The NSA director sent me a two-line memo this morning. Twenty-nine pages are ours, twelve aren't. I assume you know that already.
-    캘러웨이: 그랜트. NSA 국장이 오늘 아침 두 줄짜리 메모를 보냈어. 29쪽은 우리 거고 12쪽은 아니래. 너는 벌써 알고 있었겠지.
+    캘러웨이: 그랜트. NSA 국장이 오늘 아침 두 줄짜리 메모를 보냈어. 29쪽은 우리 거고 12쪽은 아니래. 자네는 벌써 알고 있었겠지.
 
 050. ELIAS: Samira found it on her own, sir. Fort Meade only confirmed it.
     일라이어스: 사미라가 혼자 찾아냈습니다, 장관님. 포트 미드는 확인만 해 줬고요.
@@ -233,19 +233,19 @@
     일라이어스: 브라질리아의 4월이잖아요, 매기. 다들 좀 정신이 없어요.
 
 073. CALLAWAY: Here's my answer. You're not authorized to confirm anything. Not a page, not a serial number, not a comma. Is that clear?
-    캘러웨이: 내 대답은 이거야. 넌 아무것도 확인할 권한이 없어. 한 쪽도, 일련번호 하나도, 쉼표 하나도. 알아들었어?
+    캘러웨이: 내 대답은 이거야. 자네는 아무것도 확인할 권한이 없어. 한 쪽도, 일련번호 하나도, 쉼표 하나도. 알아들었어?
 
 074. ELIAS: Perfectly clear, sir.
     일라이어스: 완벽하게 알아들었습니다, 장관님.
 
 075. CALLAWAY: And Grant? I've been in this business long enough to know that "perfectly clear" from you means you've already found a way around it.
-    캘러웨이: 그리고 그랜트? 내가 이 바닥에 오래 있어서 아는데, 네 입에서 나오는 "완벽하게 알아들었습니다"는 벌써 빠져나갈 길을 찾았다는 뜻이더라.
+    캘러웨이: 그리고 그랜트? 내가 이 바닥에 오래 있어서 아는데, 자네 입에서 나오는 "완벽하게 알아들었습니다"는 벌써 빠져나갈 길을 찾았다는 뜻이더라.
 
 076. ELIAS: I'll take that back to Washington, sir.
     일라이어스: 그 말씀은 워싱턴에 가져가서 검토하겠습니다, 장관님.
 
 077. CALLAWAY: You're talking to Washington, Grant.
-    캘러웨이: 지금 네가 얘기하는 게 워싱턴이야, 그랜트.
+    캘러웨이: 지금 자네가 얘기하는 게 워싱턴이야, 그랜트.
 
 078. SAMIRA: He hung up. The Deputy Secretary's still on.
     사미라: 장관님은 끊으셨어요. 부장관님은 아직 연결돼 있어요.

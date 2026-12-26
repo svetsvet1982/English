@@ -221,7 +221,7 @@
     일라이어스: 제가 거절하면, 어떻게 해야 그걸 정말 받아들여 주실 건가요?
 
 069. MAGGIE: A better reason than pride. Peter Lund has two kids in middle school and a wife who has called the Operations Center every hour since Saturday morning.
-    매기: 자존심보다 나은 이유. 피터 룬드한텐 중학생 애가 둘 있고, 아내는 토요일 아침부터 매시간 국무부 상황실에 전화하고 있어.
+    매기: 자존심보다 나은 이유. 피터 룬드한텐 중학생 애가 둘 있고, 아내는 토요일 아침부터 매시간 국무부 작전센터에 전화하고 있어.
 
 070. ELIAS: That's not fair.
     일라이어스: 그건 반칙이에요.

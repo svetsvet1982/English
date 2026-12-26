@@ -130,8 +130,8 @@
 038. INGRID: In Norway, we've never seen much difference between the two.
     잉그리드: 노르웨이에선 그 둘이 별로 다르다고 생각해 본 적이 없어요.
 
-039. MAGGIE: There you are. Elias, this is Ambassador Kessler, our permanent representative. Janet, the man who made Brazil apologize back.
-    매기: 왔구나. 일라이어스, 이쪽은 케슬러 대사님, 우리 상주대표야. 재닛, 이 사람이 브라질한테서 사과를 돌려받은 그 사람이에요.
+039. MAGGIE: There you are. Elias, this is Ambassador Kessler, our permanent representative. Janet, the man who apologized to Brazil and still got the deal signed.
+    매기: 왔구나. 일라이어스, 이쪽은 케슬러 대사님, 우리 상주대표야. 재닛, 이 사람이 브라질에 사과하고도 협정 서명까지 받아 낸 그 사람이에요.
 
 040. KESSLER: I read about São Paulo. Welcome to the alliance, Mr. Grant. It's thirty-two countries pretending to agree.
     케슬러: 상파울루 일 읽었어요. 동맹에 온 걸 환영해요, 그랜트 씨. 서른두 나라가 합의하는 척하는 곳이죠.
@@ -332,7 +332,7 @@
     사미라: 우리 송수신 기록 없잖아요.
 
 106. ELIAS: We will by tonight, if you ask Ops for it before Maggie does.
-    일라이어스: 오늘 밤엔 있을 거예요. 매기보다 먼저 상황실에 요청한다면요.
+    일라이어스: 오늘 밤엔 있을 거예요. 매기보다 먼저 작전센터에 요청한다면요.
 
 107. SAMIRA: Why before the Deputy Secretary?
     사미라: 왜 부장관님보다 먼저요?
@@ -428,7 +428,7 @@
     톰: 모든 선택지라. 외교관 말로 "너희한테 안 묻고 멍청한 짓 할 수도 있다"는 뜻이야.
 
 138. SAMIRA: And Ops sent the traffic log for September twenty-ninth. Nothing from the NSC to the mission. No back channel either. Just a lunch invitation and a budget memo.
-    사미라: 그리고 상황실에서 9월 29일 송수신 기록을 보내 줬어요. NSC에서 대표부로 간 건 없어요. 비공식 채널도 없고요. 오찬 초대장 하나랑 예산 메모 하나뿐이에요.
+    사미라: 그리고 작전센터에서 9월 29일 송수신 기록을 보내 줬어요. NSC에서 대표부로 간 건 없어요. 비공식 채널도 없고요. 오찬 초대장 하나랑 예산 메모 하나뿐이에요.
 
 139. ELIAS: So my bluff to Lena yesterday became true overnight. Lucky me.
     일라이어스: 그럼 어제 레나한테 친 블러핑이 밤사이 진실이 됐네요. 운도 좋지.

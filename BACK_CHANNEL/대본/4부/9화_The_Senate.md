@@ -22,8 +22,8 @@
 002. JULIA: Then he's wrong twice. I'm the lawyer, and I'm not his.
     줄리아: 그럼 두 번 틀렸네. 변호사는 나고, 난 이 사람 변호사도 아니야.
 
-003. ELIAS: You drove down from Baltimore at six in the morning to tell me that?
-    일라이어스: 그 말 하려고 새벽 6시에 볼티모어에서 차 몰고 왔어?
+003. ELIAS: You drove in from Bethesda at six in the morning to tell me that?
+    일라이어스: 그 말 하려고 새벽 6시에 베세스다에서 차 몰고 왔어?
 
 004. JULIA: I drove down because Rosie asked me to. And because I know what you're planning to say.
     줄리아: 로지가 가 보라고 해서 왔어. 그리고 당신이 무슨 말 하려는지 알아서.

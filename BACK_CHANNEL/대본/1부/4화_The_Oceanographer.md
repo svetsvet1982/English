@@ -397,8 +397,8 @@
 127. ELIAS: I've been told. Usually in performance reviews.
     일라이어스: 그런 말 들어요. 주로 근무 평가에서요.
 
-128. YELENA: Open the hymn book on the second shelf, page two hundred. There is a memory card inside. Fourteen minutes. The second cut, and the three hours before it.
-    옐레나: 둘째 칸 찬송가책 200쪽을 펴 보세요. 메모리 카드가 있어요. 14분짜리예요. 두 번째 절단, 그리고 그 전 세 시간.
+128. YELENA: Open the hymn book on the second shelf, page two hundred. There is a memory card inside. Fourteen minutes. The second cut, and pieces of the three hours before it.
+    옐레나: 둘째 칸 찬송가책 200쪽을 펴 보세요. 메모리 카드가 있어요. 14분짜리예요. 두 번째 절단, 그리고 그 전 세 시간 중 일부.
 
 129. SAMIRA: You hid it here this morning. Before you even met me.
     사미라: 오늘 아침에 여기 숨겨 두셨군요. 저를 만나기도 전에.

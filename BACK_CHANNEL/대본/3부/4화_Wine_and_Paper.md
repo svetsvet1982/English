@@ -395,7 +395,7 @@
     톰: ANX. 별관?
 
 127. SAMIRA: The Operations Center annex. Our building. A row of terminals down the hall from the watch floor, where people go when their own systems are down.
-    사미라: 운영센터 별관이요. 우리 건물이에요. 상황실 복도 끝에 단말기가 한 줄로 놓인 곳인데, 자기 시스템이 먹통일 때 사람들이 가서 쓰는 데예요.
+    사미라: 작전센터 별관이요. 우리 건물이에요. 상황실 복도 끝에 단말기가 한 줄로 놓인 곳인데, 자기 시스템이 먹통일 때 사람들이 가서 쓰는 데예요.
 
 128. ELIAS: So it was never sent as a cable. Somebody typed it up to look like one and walked it out of our own front door.
     일라이어스: 그러니까 전문으로 발송된 적은 한 번도 없는 거네요. 누군가 전문처럼 보이게 작성해서 우리 집 현관으로 들고 나간 거예요.
@@ -437,7 +437,7 @@
     매기: 안 했지. 파리 지국은 DGSE 간부가 미국인한테 저녁 사는 걸 하나도 빼놓지 않고 보고해. 거의 문학 장르야. 뭘 팔던데?
 
 141. ELIAS: A terminal ID and a time stamp. It points inside our building, Maggie. The Ops Center annex.
-    일라이어스: 단말기 번호랑 시각 기록이요. 우리 건물 안을 가리켜요, 매기. 운영센터 별관이요.
+    일라이어스: 단말기 번호랑 시각 기록이요. 우리 건물 안을 가리켜요, 매기. 작전센터 별관이요.
 
 142. MAGGIE: Inside. Are you sure he isn't selling you a false flag? The French would love nothing more than to watch us investigate ourselves.
     매기: 안이라. 그 사람이 위장 공작을 파는 게 아니라고 확신해? 우리가 우리 자신을 수사하는 걸 구경하는 것만큼 프랑스가 좋아할 일은 없을 텐데.

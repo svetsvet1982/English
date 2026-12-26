@@ -167,7 +167,7 @@
     일라이어스: 아빠, 데이턴은 새벽 네 시 반이잖아. 왜 깨 있어?
 
 051. FRANK: Since the hospital I sleep like a sentry. Two hours on, two hours off. Did you eat or not?
-    프랭크: 병원 다녀온 뒤로는 보초처럼 잔다. 두 시간 자고 두 시간 깨고. 먹었냐 안 먹었냐?
+    프랭크: 병원 다녀온 뒤로는 보초처럼 잔다. 두 시간 자고 두 시간 깨고. 밥은 먹었니, 안 먹었니?
 
 052. ELIAS: A waffle. Belgian. It counts. How's the chest?
     일라이어스: 와플. 벨기에 와플. 이것도 밥이야. 가슴은 어때?

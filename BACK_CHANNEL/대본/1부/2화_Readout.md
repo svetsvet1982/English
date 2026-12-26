@@ -80,7 +80,7 @@
     도시: 룬드는 영사 업무입니다, 밥. 감방에 있는 한 사람 때문에 국가안보 정책을 볼모로 잡힐 순 없어요.
 
 022. CALLAWAY: That one man has a wife who calls my Operations Center every hour. I'd like to give her something better than a press conference.
-    캘러웨이: 그 한 사람한테는 매시간 우리 상황실에 전화하는 아내가 있어. 난 그 여자한테 기자회견보다는 나은 걸 주고 싶어.
+    캘러웨이: 그 한 사람한테는 매시간 우리 작전센터에 전화하는 아내가 있어. 난 그 여자한테 기자회견보다는 나은 걸 주고 싶어.
 
 023. HALE: What's State's position, then?
     헤일: 그럼 국무부 입장은 뭡니까?
