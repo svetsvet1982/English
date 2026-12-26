@@ -9,8 +9,8 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1985년 플라자 합의 — 모리야마가 일본이 의료 지원 비용을 대겠다며 "동맹 간 합의의 값은 늘 한쪽이 더 낸다"는 기억으로 꺼낸다. 그가 "플라자가 일본의 잃어버린 10년을 만들었다"고 하자 사미라가 "일부일 뿐, 그 뒤 일본은행의 저금리와 거품이 나머지를 했다"고 바로잡는다
 > - 전술 태그: [설득] [유출] [거짓말] [배신의 복선]
-> - 이번 화의 핵심 표현: provenance / readout / IAEA access / synthetic audio / joint statement / on background / managing member / Did you say that? — Not in this room. / Results, Elias. And poetry.
-> - 복선/연결: 11화 조선중앙통신 발표 → 중국 의료팀(IAEA 선량 전문가 4명 포함) 입국, 같은 비행기로 도슨 남매 석방(6화의 '서명하고 부인하기' 거부가 지켜짐) · 사미라의 '진짜 방' · 레나가 넘긴 서버 청구서 → 델라웨어 유한회사 → 업무집행사원 '리지라인 스트래티지스'(버지니아 정치 컨설팅) → 2부 12화 PAC 이름 · 캘러웨이가 매기의 유죄 인정 심리 날짜를 묻는다 · 일라이어스가 장관에게 리지라인을 말하지 않는다
+> - 이번 화의 핵심 표현: provenance / readout / You have my word. / synthetic / on background / registered agent / opposition research / Did you say that? — Not in this room. / Results, Elias. And poetry.
+> - 복선/연결: 11화 조선중앙통신 발표 → 중국 의료팀(IAEA 선량 전문가 4명 포함) 입국, 같은 비행기로 도슨 남매 석방(6화의 '서명하고 부인하기' 거부가 지켜짐) · 사미라의 '진짜 방' · 레나가 넘긴 서버 청구서 → 델라웨어 유한회사 → 업무집행사원 '리지라인 스트래티지스'(버지니아 정치 컨설팅) → 2부 12화 PAC 이름 · 캘러웨이가 매기의 유죄 인정 심리를 언급한다 · 일라이어스가 장관에게 리지라인을 말하지 않는다
 
 ---
 
@@ -29,7 +29,7 @@
     일라이어스: 네, 알겠습니다. 여기 아프리카국 보조 회의실 아니었어?
 
 005. SAMIRA: It used to be. As of six this morning, it's the only room on the seventh floor where nothing is recorded, nothing is transmitted, and nothing is synthetic.
-    사미라: 이었죠. 오늘 아침 6시부터는 7층에서 유일하게 아무것도 녹음되지 않고, 아무것도 전송되지 않고, 아무것도 합성되지 않는 방이에요.
+    사미라: 예전엔 그랬죠. 오늘 아침 6시부터는 7층에서 유일하게 아무것도 녹음되지 않고, 아무것도 전송되지 않고, 아무것도 합성되지 않는 방이에요.
 
 006. ELIAS: No windows.
     일라이어스: 창문이 없네.
@@ -128,7 +128,7 @@
     일라이어스: 상태는 어때요, 마커스?
 
 038. BELL: Thin. Megan's angry, which the doctors tell me is a good sign. Kyle wants to talk to you. He asked for you by name.
-    벨: 말랐어요. 메건은 화가 나 있는데, 의사들 말로는 좋은 신호랍니다. 카일이 당신하고 통화하고 싶대요. 이름을 대고 찾았어요.
+    벨: 말랐어요. 메건은 화가 나 있는데, 의사들 말로는 좋은 신호랍니다. 카일이 부장관님하고 통화하고 싶대요. 이름을 대고 찾았어요.
 
 039. ELIAS: Put him on.
     일라이어스: 바꿔 주세요.
@@ -154,14 +154,14 @@
 046. KYLE: They kept asking my sister to sign an apology. She wouldn't.
     카일: 동생한테 사과 편지에 서명하라고 계속 그랬어요. 동생은 안 했어요.
 
-047. ELIAS: They were right about that. A false apology would've gotten you out a week sooner and made the next family's wait much longer.
-    일라이어스: 그건 맞는 말이었어요. 거짓 사과를 했으면 일주일 일찍 나왔겠지만, 다음 가족의 기다림은 훨씬 길어졌을 거예요.
+047. ELIAS: She was right about that. A false apology would've gotten you out a week sooner and made the next family's wait much longer.
+    일라이어스: 동생분이 옳았어요. 거짓 사과를 했으면 일주일 일찍 나왔겠지만, 다음 가족의 기다림은 훨씬 길어졌을 거예요.
 
 048. KYLE: Megan says to tell you she'd have signed it on day two. And she's glad you didn't let her.
     카일: 메건이 전해 달래요. 둘째 날이었으면 자기는 서명했을 거라고. 그리고 부장관님이 못 하게 해서 다행이래요.
 
 049. ELIAS: Tell her I'd have signed it on day one. Go home, Kyle. Your parents are waiting by the phone.
-    일라이어스: 나라면 첫날 서명했을 거라고 전해 줘요. 집에 가요, 카일. 부모님이 전화기 옆에서 기다리고 계세요.
+    일라이어스: 저라면 첫날 서명했을 거라고 전해 줘요. 집에 가요, 카일. 부모님이 전화기 옆에서 기다리고 계세요.
 
 050. BELL: He's crying, Elias. Good kid. Forty-five days. I'll get them on the military flight to Osan in the morning.
     벨: 울고 있어요, 일라이어스. 착한 녀석이에요. 45일. 아침에 오산행 군용기에 태우겠습니다.
@@ -170,7 +170,7 @@
     일라이어스: 고마워요, 마커스. 활주로에 나가 준 것도, 유엔에서 배지 안 튼 것도.
 
 052. BELL: Don't thank me for that. I still think it would've been great television.
-    벨: 그건 고마워하지 마세요. 아직도 멋진 방송이 됐을 거라고 생각하니까.
+    벨: 그건 고마워하지 마세요. 아직도 멋진 방송이 됐을 거라고 생각하거든요.
 
 053. SAMIRA: Tokyo on line two. Moriyama. He says he has a bill.
     사미라: 2번에 도쿄요. 모리야마예요. 청구서가 있대요.
@@ -188,13 +188,13 @@
     일라이어스: 관대하십니다, 차관님. 그리고 드문 일이네요. 베이징이 공을 가져가는 데 도쿄가 돈을 내다니.
 
 058. MORIYAMA: My father would say it is not unusual at all. In September 1985, at the Plaza Hotel in New York, five finance ministers agreed to bring the dollar down. Japan agreed to help.
-    모리야마: 저희 아버지라면 전혀 흔치 않은 일이 아니라고 하실 겁니다. 1985년 9월, 뉴욕 플라자 호텔에서 다섯 나라 재무장관이 달러를 낮추기로 합의했지요. 일본은 돕기로 했고요.
+    모리야마: 저희 아버지라면 전혀 드문 일이 아니라고 하실 겁니다. 1985년 9월, 뉴욕 플라자 호텔에서 다섯 나라 재무장관이 달러를 낮추기로 합의했지요. 일본은 돕기로 했고요.
 
 059. ELIAS: And the yen nearly doubled against the dollar in about two years.
     일라이어스: 그리고 엔화가 2년쯤 만에 달러 대비 거의 두 배가 됐죠.
 
 060. MORIYAMA: Our exporters paid for America's trade deficit. Then the Plaza gave Japan its lost decade. Agreements between allies always cost one side more, Mr. Grant. Usually it is our side.
-    모리야마: 우리 수출 기업들이 미국의 무역 적자 값을 치렀습니다. 그리고 플라자가 일본에 잃어버린 10년을 안겼죠. 동맹 간 합의는 늘 한쪽이 더 냅니다, 부장관님. 대개는 우리 쪽이고요.
+    모리야마: 저희 수출 기업들이 미국의 무역 적자 값을 치렀습니다. 그리고 플라자가 일본에 잃어버린 10년을 안겼죠. 동맹 간 합의는 늘 한쪽이 더 냅니다, 부장관님. 대개는 저희 쪽이고요.
 
 061. SAMIRA: Forgive me, Vice Minister. The Plaza was part of it. But the Bank of Japan's cheap money afterward, and the asset bubble it fed, did most of the rest.
     사미라: 죄송합니다, 차관님. 플라자도 일부였죠. 하지만 그 뒤 일본은행의 저금리와, 그 돈이 부풀린 자산 거품이 나머지 대부분을 했어요.
@@ -310,8 +310,8 @@
 098. FRANK: Good woman. I saw the Dawson kids on the news. The girl looked like she wanted to punch somebody.
     프랭크: 좋은 사람이구나. 뉴스에서 도슨 남매 봤다. 여자애는 누굴 한 대 치고 싶은 얼굴이더라.
 
-099. ELIAS: Her brother says that's a good sign.
-    일라이어스: 오빠 말로는 그게 좋은 신호래.
+099. ELIAS: Her doctors say that's a good sign.
+    일라이어스: 의사들 말로는 그게 좋은 신호래.
 
 100. ROSIE: Dad, Grandpa did a whole lecture on the armistice on Thursday. Thirty-four people. He played your sentence at the end.
     로지: 아빠, 할아버지가 목요일에 정전협정으로 강좌를 통째로 했어. 서른네 명 왔어. 마지막에 아빠 문장을 틀었고.
@@ -388,13 +388,13 @@
 124. ELIAS: Before what?
     일라이어스: 무슨 일 전에?
 
-125. SAMIRA: I don't know yet. But I know what's on your calendar this year. Maggie's plea hearing is next Monday. Kane's trial is in June. You're on the witness list.
-    사미라: 아직 몰라요. 하지만 올해 부장관님 일정은 알아요. 매기의 유죄 인정 심리가 다음 주 월요일이에요. 케인 재판은 6월이고, 부장관님은 증인 명단에 있죠.
+125. SAMIRA: I don't know yet. But I know what's on your calendar. Maggie's plea hearing is next Monday. Kane's trial is in June. You're on the witness list.
+    사미라: 아직 몰라요. 하지만 부장관님 일정은 알아요. 매기의 유죄 인정 심리가 다음 주 월요일이에요. 케인 재판은 6월이고, 부장관님은 증인 명단에 있죠.
 
 126. ELIAS: A witness nobody believes is a very cheap witness to have on the other side.
     일라이어스: 아무도 안 믿는 증인은, 상대편 입장에선 아주 싸게 먹히는 증인이지.
 
-127. SAMIRA: The engineer in Singapore said the customer's rep joked about it on a call. 'We don't sell lies. Lies get checked. We sell a second opinion, and nobody checks those.'
+127. SAMIRA: The engineer in Singapore said the customer's rep joked about it on a call. "We don't sell lies. Lies get checked. We sell a second opinion, and nobody checks those."
     사미라: 싱가포르 엔지니어 말로는, 고객 쪽 담당자가 통화하면서 농담을 했대요. '우린 거짓말을 안 팔아. 거짓말은 검증당하거든. 우린 다른 의견을 팔지. 그건 아무도 검증 안 해.'
 
 128. ELIAS: Carver.

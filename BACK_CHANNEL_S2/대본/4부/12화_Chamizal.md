@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1963년 차미잘 협약 — 서명 직전 발레리아와 일라이어스가 꺼낸다. 1864년 무렵 홍수로 리오그란데가 남쪽으로 옮겨 가며 생긴 땅(차미잘)을 두고 백 년 가까이 다퉜고, 1911년 국제 중재위원회가 대부분을 멕시코 몫으로 판정했지만 미국은 받아들이지 않았다. 1962년 케네디와 로페스 마테오스가 해결에 합의했고 1963년 8월 29일 협약이 서명됐다. 강을 콘크리트 수로로 옮겨 국경선과 강을 일치시켰다. 콜터가 "케네디가 텍사스 땅을 멕시코에 줬다"고 비틀자 발레리아가 "1911년 판정을 52년 만에 받아들인 것"이라고 바로잡는다. 일라이어스의 교훈: 그때는 강을 선에 맞춰 옮겼고, 이번엔 선은 그대로 두고 강을 함께 쓴다
 > - 전술 태그: [설득] [블러핑] [공갈] [배신] [세 번째 문]
-> - 이번 화의 핵심 표현: joint management zone / accelerated deliveries / water treaty compliance / carry over / National Guard withdrawal / resignation / public testimony / verdict / on the record / Sometimes the third door is the exit.
+> - 이번 화의 핵심 표현: joint management zone / One office, two flags, one gauge. / accelerated deliveries / carried over / resign, effective at noon today / in public, under oath / Guilty on all counts. / verdict / on the record / Sometimes the third door is the exit.
 > - 복선/연결: 7화의 '하나의 숫자'와 아미스타드·팰컨 저류수 이전의 완성 · 9화 다리 위 주방위군 철수 · 11화 시한(8/12) → 캘러웨이의 한 문단 사직서와 공개 증언 동의 · 일라이어스의 사직 "Sometimes the third door is the exit." · 케인 평결(8/14) · 시즌 1부터의 레나와의 빚(공식 발언과 파이) · 3부 12화 프랭크 "내가 죽기 전엔 그 대사 쓰면 안 돼" · 8화 로지 "Say something only you would say." → 마지막 두 턴
 
 ---
@@ -98,13 +98,13 @@
     일라이어스: 그건 지금 받을 전화에 달렸어.
 
 028. COLTER: Grant! I'm watching the setup on my television. Nice tent. Where's Texas going to stand?
-    콜터: 그랜트! 텔레비전으로 무대 준비하는 거 보고 있소. 천막 좋네. 텍사스는 어디 서는 거요?
+    콜터: 그랜트! 텔레비전으로 무대 준비하는 거 보고 있소. 천막 좋구려. 텍사스는 어디 서는 거요?
 
 029. ELIAS: Second row, Governor. Next to the El Paso farmers who asked to be there.
     일라이어스: 둘째 줄입니다, 주지사님. 오고 싶다고 한 엘패소 농민들 옆이요.
 
 030. COLTER: Second row. You know what happened on that exact ground in '63, son? Kennedy gave away a piece of Texas to Mexico. I'm not going to watch it happen twice.
-    콜터: 둘째 줄이라. 63년에 바로 그 땅에서 무슨 일이 있었는지 아시오? 케네디가 텍사스 한 조각을 멕시코에 줘 버렸지. 그걸 두 번 보고 있진 않을 거요.
+    콜터: 둘째 줄이라. 63년에 바로 그 땅에서 무슨 일이 있었는지 아시오, 젊은이? 케네디가 텍사스 한 조각을 멕시코에 줘 버렸지. 그걸 두 번 보고 있진 않을 거요.
 
 031. VALERIA: Governor, this is Valeria Ortega. Kennedy didn't give anything away. He finally accepted a 1911 ruling your country had ignored for fifty-two years.
     발레리아: 주지사님, 발레리아 오르테가입니다. 케네디는 아무것도 주지 않았어요. 당신네 나라가 52년 동안 무시한 1911년 판정을 마침내 받아들였을 뿐이죠.
@@ -149,7 +149,7 @@
     일라이어스: 부르셨습니까, 장관님.
 
 045. CALLAWAY: I want you to hear it before the President does. One paragraph. My own words. I took your advice on the letterhead.
-    캘러웨이: 대통령보다 네가 먼저 들었으면 해서. 한 문단. 내 말로. 편지지는 네 조언대로 했어.
+    캘러웨이: 대통령보다 자네가 먼저 들었으면 해서. 한 문단. 내 말로. 편지지는 자네 조언대로 했어.
 
 046. ELIAS: Go ahead, sir.
     일라이어스: 읽으시죠, 장관님.
@@ -167,7 +167,7 @@
     일라이어스: 감사합니다, 장관님.
 
 051. CALLAWAY: Don't thank me. I watched Friday on television. Valeria in the front row, Colter in the front row, you in the third. You made it look like nobody won.
-    캘러웨이: 고마워하지 마. 금요일 거 텔레비전으로 봤어. 발레리아도 첫째 줄, 콜터도 첫째 줄, 넌 셋째 줄. 아무도 안 이긴 것처럼 보이게 만들었더군.
+    캘러웨이: 고마워하지 마. 금요일 거 텔레비전으로 봤어. 발레리아도 첫째 줄, 콜터도 첫째 줄, 자넨 셋째 줄. 아무도 안 이긴 것처럼 보이게 만들었더군.
 
 052. ELIAS: Nobody did. That's why it'll last.
     일라이어스: 아무도 안 이겼으니까요. 그래서 오래갈 겁니다.
@@ -185,7 +185,7 @@
     일라이어스: 어떻게 돌아가는지 압니다. 저도 떠납니다.
 
 057. CALLAWAY: I told you they'd never keep you. I didn't think you'd save them the trouble. Results, Elias. You finally got them without me.
-    캘러웨이: 널 안 남겨 둘 거라고 했잖아. 네가 그 수고를 덜어 줄 줄은 몰랐지. 결과야, 일라이어스. 드디어 나 없이 가져왔군.
+    캘러웨이: 자넬 안 남겨 둘 거라고 했잖아. 자네가 그 수고를 덜어 줄 줄은 몰랐지. 결과야, 일라이어스. 드디어 나 없이 가져왔군.
 
 058. ELIAS: And poetry, sir. Goodbye.
     일라이어스: 그리고 시도요, 장관님. 안녕히 계십시오.
@@ -208,14 +208,14 @@
 064. ELIAS: Always.
     일라이어스: 언제나.
 
-065. SAMIRA: You just won. The water, the Secretary, the truth, all in one week. And you're walking out the door the morning after.
-    사미라: 방금 이기셨잖아요. 물, 장관, 진실, 한 주에 다. 그런데 그다음 날 아침에 문밖으로 걸어 나가시는 거예요.
+065. SAMIRA: You just won. The water, the Secretary, the truth, all in one week. And you're walking out the door the same morning.
+    사미라: 방금 이기셨잖아요. 물, 장관, 진실, 한 주에 다. 그런데 바로 그날 아침에 문밖으로 걸어 나가시는 거예요.
 
 066. ELIAS: Callaway said it in July, and he was right about one thing. The man who opens that door can't stay in the building. Otherwise it looks like the door was for him.
     일라이어스: 캘러웨이가 7월에 그랬어. 그리고 한 가지는 맞았어. 그 문을 연 사람은 건물에 남으면 안 돼. 안 그러면 그 문이 자기 자리 때문이었던 것처럼 보이거든.
 
-067. SAMIRA: You always say there's always a third door.
-    사미라: 부장관님은 늘 세 번째 문은 항상 있다고 하시잖아요.
+067. SAMIRA: You always say there's a third door.
+    사미라: 부장관님은 늘 세 번째 문이 있다고 하시잖아요.
 
 068. ELIAS: There is. Sometimes the third door is the exit.
     일라이어스: 있지. 가끔은 세 번째 문이 출구야.
@@ -280,8 +280,8 @@
 088. ELIAS: The cashier is very well connected.
     일라이어스: 그 계산원이 인맥이 아주 좋아.
 
-089. JULIA: Elias. Are you leaving because it's right, or because you're tired? Is that a confession or a question?
-    줄리아: 일라이어스. 그게 옳아서 떠나는 거야, 아니면 지쳐서야? 그거 자백이야, 질문이야?
+089. JULIA: Elias. Are you leaving because it's right, or because you're tired?
+    줄리아: 일라이어스. 그게 옳아서 떠나는 거야, 아니면 지쳐서야?
 
 090. ELIAS: Both. I'm allowed to be both now. I don't work for anybody who needs me to be only one.
     일라이어스: 둘 다. 이제 둘 다여도 돼. 둘 중 하나만이어야 하는 사람 밑에서 일 안 하니까.
@@ -389,7 +389,7 @@
     프랭크: 일라이어스, 로지 말이 네가 5월에 내 대사를 썼다더라. 공항에서. 아프리카에서.
 
 125. ELIAS: I asked you if you'd eaten. You told me I couldn't use it until you were gone.
-    일라이어스: 밥 먹었냐고 물었죠. 아빠가 돌아가시기 전엔 쓰면 안 된다고 하셨고요.
+    일라이어스: 밥 먹었냐고 물었지. 아빠가 세상 떠나기 전엔 쓰면 안 된다고 했잖아.
 
 126. FRANK: I did. I've been thinking about it ever since. I flew fourteen hundred miles tonight to take it back.
     프랭크: 그랬지. 그 뒤로 계속 생각했다. 그 말 취소하려고 오늘 밤 2천 킬로미터 넘게 날아왔어.
@@ -407,7 +407,7 @@
     프랭크: 그래도 그 대사는 은퇴시킨다. 46년 동안 네가 위기를 맞을 때마다 그 질문을 했다. 네가 정직하게 대답할 거라고 내가 아는 질문이 그거 하나뿐이었으니까.
 
 131. ELIAS: I lied sometimes. I said I'd eaten when I hadn't.
-    일라이어스: 가끔은 거짓말했어요. 안 먹었는데 먹었다고 했죠.
+    일라이어스: 가끔은 거짓말했어. 안 먹었는데 먹었다고 했지.
 
 132. FRANK: I know. I could always hear it. That's the point. A lie about lunch is the easiest lie in the world to hear.
     프랭크: 안다. 늘 들렸어. 그게 핵심이야. 점심에 대한 거짓말은 세상에서 제일 듣기 쉬운 거짓말이거든.
@@ -428,13 +428,13 @@
     톰: 담배는 어떻게 알아?
 
 138. ELENA: Thirty-one years of eighth grade, mijo.
-    엘레나: 31년 동안 중학생 가르쳤어, 얘야.
+    엘레나: 31년 동안 8학년 가르쳤어, 얘야.
 
 139. FRANK: So, Elias. It's yours now. Not when I'm gone. Now. I want to hear you use it while I'm sitting at the table.
     프랭크: 그러니까, 일라이어스. 이제 그건 네 거다. 내가 죽고 나서가 아니라 지금. 내가 식탁에 앉아 있을 때 네가 그걸 쓰는 걸 듣고 싶다.
 
 140. ELIAS: Dad, you're asking me to say it on cue. That's the one thing a real line can't do.
-    일라이어스: 아빠, 신호 맞춰서 말하라는 거잖아요. 그건 진짜 대사가 절대 못 하는 거예요.
+    일라이어스: 아빠, 신호 맞춰서 말하라는 거잖아. 그건 진짜 대사가 절대 못 하는 거야.
 
 141. ROSIE: Then I'll do it the other way. The way you taught me in July.
     로지: 그럼 내가 반대로 할게. 아빠가 7월에 가르쳐 준 방식으로.
