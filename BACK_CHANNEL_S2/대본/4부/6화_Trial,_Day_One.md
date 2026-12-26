@@ -92,7 +92,7 @@
     줄리아: 케인 씨, 지금 정부 측 증인과 말하고 계십니다. 자리를 뜨세요. 아니면 제가 판사님 앞으로 모시고 가겠습니다.
 
 026. KANE: I'm only being friendly, Ms. Park-Grant. Trials are funny places. Everyone in the room finds out what they're worth.
-    케인: 그냥 친절하게 군 것뿐입니다, 박그랜트 검사님. 재판이란 재밌는 데예요. 방 안의 모두가 자기 값이 얼마인지 알게 되거든요.
+    케인: 그냥 친절하게 군 것뿐입니다, 박-그랜트 검사님. 재판이란 재밌는 데예요. 방 안의 모두가 자기 값이 얼마인지 알게 되거든요.
 
 027. ELIAS: Let me be very clear, Mr. Kane. Say my daughter's name again in this building and I'll repeat it under oath, word for word.
     일라이어스: 분명히 말씀드리죠, 케인 씨. 이 건물에서 제 딸 이름을 한 번만 더 말하면, 선서하고 그대로 한 마디도 빠짐없이 되풀이하겠습니다.

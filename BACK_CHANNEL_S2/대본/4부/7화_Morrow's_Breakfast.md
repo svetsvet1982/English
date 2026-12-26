@@ -241,8 +241,8 @@
 075. VALERIA: Whose?
     발레리아: 누구 숫자요?
 
-076. ELIAS: Nobody's. Both commissions, your CILA and our IBWC, read the same gauges together, sign the same sheet, and publish it every morning at seven. Raw data, open to anyone.
-    일라이어스: 누구 것도 아닌 숫자요. 양국 위원회, 그쪽 CILA와 우리 IBWC가 같은 계측소를 같이 읽고, 같은 기록지에 서명하고, 매일 아침 일곱 시에 공개하는 겁니다. 원자료 그대로, 누구나 볼 수 있게요.
+076. ELIAS: Nobody's. Both commissions, your CILA and our IBWC, read the same gauges together, sign the same sheet, and publish it every morning at six. Raw data, open to anyone.
+    일라이어스: 누구 것도 아닌 숫자요. 양국 위원회, 그쪽 CILA와 우리 IBWC가 같은 계측소를 같이 읽고, 같은 기록지에 서명하고, 매일 아침 여섯 시에 공개하는 겁니다. 원자료 그대로, 누구나 볼 수 있게요.
 
 077. VALERIA: You did this in Niger. With the uranium drums.
     발레리아: 니제르에서 이거 하셨죠. 우라늄 드럼으로.
