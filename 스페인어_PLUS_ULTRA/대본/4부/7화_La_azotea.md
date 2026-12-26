@@ -8,9 +8,9 @@
 > - 등장인물: 알바로, 로시오, 레나타, 누리아, 옥사나, 루시아(전화)
 > - 난이도: B1+–B2 · 턴 수: 135
 > - 이번 화의 핵심 표현: "jornada de reflexión", "escrutinio provisional", "bulo", "ir por libre", "hacerse pasar por", "hacerle el trabajo a alguien", "aunque + 접속법 과거완료", "si lo hubiera sabido, habría…"
-> - 방언 포인트: 로시오의 안달루시아 구어(*illo, quillo, miarma, picha*, 서부 안달루시아식 *ustedes*로 '너희'를 부르는 *Explíquenmelo*) / 레나타의 멕시코 표현(*¿neta?, órale, ahorita*의 두 의미, *güey, lo más padre, elevador*) / 누리아의 카탈루냐어(*home, escolta, collons, déu n'hi do, bona nit, ho sento, ja ho sé*) / 옥사나의 축약 없는 정확한 비원어민 스페인어와 처음 만난 사람에게 쓰는 *usted*(로시오가 *de tú*를 요구) / 알바로의 마드리드 구어(*vale, cariño*, *vosotras*)
-> - 문법 포인트(4부: 접속법 과거완료·조건문 3형식): *Si me lo hubieras dicho en Barcelona, no habría venido* (014) · *Si hubiéramos tenido esto en julio, Valencia no se habría apagado* (043) · *aunque nadie hubiera tocado un voto* (058) · *Si aquella noche hubiera ido yo en la lancha…* (088) · *Si yo hubiera subido a buscarlos…, ahora estarían vivos* (091) · *Si no me hubiera ido a Valencia en junio, habría tenido el verano con él* (106) · *ojalá me lo hubieras contado antes* (110)
-> - 복선/연결: 6화 끝 누리아의 메시지 "Llego mañana a Cádiz. Oksana también." → 8/17 도착. 누리아가 7월부터 감시해 온 CAMPANAR '7분 맥박'의 폰 212대(기자·중앙선관위 직원·시청), 레나타의 제보원이 건넨 딥페이크 시험 영상 25초(내무부 대변인), 옥사나가 읽어 낸 Escrutia Sistemas 송출 시간표(20:00 투표 마감 → 21:00 전후 첫 집계)가 합쳐져 계획의 세 단계가 드러난다. 벨라스코는 혼란과 '해결'(아탈라야의 독립 감사 제안서)을 함께 판다. 마지막 턴 루시아의 전화 → 8화 "Valdecarros".
+> - 방언 포인트: 로시오의 안달루시아 구어(*illo, quilla, miarma, picha*, 서부 안달루시아식 *ustedes*로 '너희'를 부르는 *Explíquenmelo*) / 레나타의 멕시코 표현(*¿neta?, órale, ahorita*의 두 의미, *güey, lo más padre, elevador*) / 누리아의 카탈루냐어(*home, escolta, collons, déu n'hi do, bona nit, ho sento, ja ho sé*) / 옥사나의 축약 없는 정확한 비원어민 스페인어와 처음 만난 사람에게 쓰는 *usted*(로시오가 *de tú*를 요구) / 알바로의 마드리드 구어(*vale, cariño*, *vosotras*)
+> - 문법 포인트(4부: 접속법 과거완료·조건문 3형식): *Si me lo hubieras dicho en Barcelona, no habría venido* (014) · *Si hubiéramos tenido esto en julio, Valencia no se habría apagado* (043) · *aunque nadie hubiera tocado nunca un ordenador* (058) · *Si aquella noche hubiera ido yo en la lancha…* (088) · *Si yo hubiera entrado a sacarlos…, quizá ahora estarían vivos* (091) · *Si no me hubiera ido a Valencia en junio, habría tenido el verano con él* (106) · *ojalá me lo hubieras contado antes* (110)
+> - 복선/연결: 6화 끝 누리아의 메시지 "Llego el martes a Cádiz. Oksana también."(8/15 일요일 발신) → 8/17(화) 도착. 누리아가 7월부터 감시해 온 CAMPANAR '7분 맥박'의 폰 212대(기자·중앙선관위 직원·시청), 레나타의 제보원이 건넨 딥페이크 시험 영상 25초(내무부 대변인), 옥사나가 읽어 낸 Escrutia Sistemas 송출 시간표(20:00 투표 마감 → 21:00 전후 첫 집계)가 합쳐져 계획의 세 단계가 드러난다. 벨라스코는 혼란과 '해결'(아탈라야의 독립 감사 제안서)을 함께 판다. 마지막 턴 루시아의 전화 → 8화 "Valdecarros".
 
 ---
 
@@ -37,8 +37,8 @@
 007. ROCÍO: Que no se tiendan bragas en el lado del vecino, que se rieguen los geranios al atardecer y que no se suba a nadie raro. Contigo ya me he saltado la última.
     로시오: 옆집 쪽엔 속옷 널지 말 것, 해 질 녘에 제라늄 물 줄 것, 이상한 사람 올리지 말 것. 너 때문에 마지막 건 벌써 어겼어.
 
-008. RENATA: ¡Órale, cuántas escaleras! ¿Neta no hay elevador en Cádiz? Gato, te traigo a tus dos amigas y unos churros derretidos.
-    레나타: 와, 계단 진짜 많네! 진짜 카디스엔 엘리베이터가 없어? 가토, 네 친구 둘이랑 녹아 버린 추로스 데려왔어.
+008. RENATA: ¡Órale, cuántas escaleras! ¿Neta no hay elevador en Cádiz? Gato, te traigo a tus dos amigas y unos churros medio aguados.
+    레나타: 와, 계단 진짜 많네! 진짜 카디스엔 엘리베이터가 없어? 가토, 네 친구 둘 데려왔어. 눅눅해진 추로스도 사 왔고.
 
 009. NÚRIA: Bona nit. Cinco pisos sin ascensor, como en mi primer piso de Barcelona. Ya veo que te persiguen las escaleras, Gato.
     누리아: 안녕. 엘리베이터 없는 5층이네. 바르셀로나에서 처음 살던 집처럼. 가토, 넌 계단이 쫓아다니나 봐.
@@ -83,7 +83,7 @@
     옥사나: 알겠어요. 쓰임이 두 개인 말이네요. 택시에서 레나타가 설명해 준 멕시코의 '아오리타'처럼요.
 
 023. RENATA: Ahorita puede ser ya o puede ser nunca. Y ella se puso a tomar notas, güey, en una libreta.
-    레나타: 아오리타는 지금 당장일 수도, 영영 안일 수도 있어. 근데 얘가 진짜로 수첩에 받아 적더라니까.
+    레나타: 아오리타는 지금 당장일 수도, 영영 안 올 수도 있어. 근데 얘가 진짜로 수첩에 받아 적더라니까.
 
 024. ÁLVARO: Antes de nada, los móviles. Todos, también el tuyo, Renata, que te conozco.
     알바로: 다른 거 하기 전에 휴대폰. 전부. 레나타, 너도. 내가 너 알거든.
@@ -172,10 +172,10 @@
 052. RENATA: Y aquí entra lo mío. Una fuente de Guadalajara, de un estudio que hace efectos para series, me mandó esto la semana pasada. Veinticinco segundos.
     레나타: 그리고 여기서 내 거. 과달라하라에서 드라마 특수효과 하는 스튜디오에 있는 제보원이 지난주에 이걸 보냈어. 25초짜리.
 
-053. ROCÍO: ¿Qué es esto? Esa señora me suena de la tele, de las noticias de las nueve.
-    로시오: 이게 뭐야? 저 아줌마 TV에서 본 것 같은데. 아홉 시 뉴스에서.
+053. ROCÍO: ¿Qué es esto? Ese señor me suena de la tele, de las noticias de las nueve.
+    로시오: 이게 뭐야? 저 아저씨 TV에서 본 것 같은데. 아홉 시 뉴스에서.
 
-054. ÁLVARO: La portavoz de Interior. O alguien con su cara, su voz y hasta su manera de colocarse las gafas cuando le hacen una pregunta incómoda.
+054. ÁLVARO: El portavoz de Interior. O alguien con su cara, su voz y hasta su manera de colocarse las gafas cuando le hacen una pregunta incómoda.
     알바로: 내무부 대변인. 아니면 그 사람 얼굴, 목소리, 불편한 질문 받을 때 안경 고쳐 쓰는 버릇까지 가진 누군가.
 
 055. RENATA: Es falsa. Un deepfake. Dice que el sistema del escrutinio provisional ha sido atacado y que los datos de esa noche "no son fiables". Mi fuente dice que era una prueba. El encargo final es para septiembre.
@@ -205,7 +205,7 @@
 063. ÁLVARO: No. Eso es lo bonito, y lo que me tiene sin dormir. No necesita cambiar ningún número.
     알바로: 아니. 그게 교묘한 거고, 내가 잠 못 자는 이유야. 숫자는 하나도 안 바꿔도 돼.
 
-064. ÁLVARO: Mira el orden. Sábado, jornada de reflexión: no hay campaña, los partidos callan, los periódicos van con cuidado. Silencio. Y en ese silencio sale el vídeo de la portavoz.
+064. ÁLVARO: Mira el orden. Sábado, jornada de reflexión: no hay campaña, los partidos callan, los periódicos van con cuidado. Silencio. Y en ese silencio sale el vídeo del portavoz.
     알바로: 순서를 봐. 토요일, 숙고의 날. 선거운동 없고 정당은 입 다물고 신문은 조심해. 조용하지. 그 조용함 속에 대변인 영상이 나오는 거야.
 
 065. NÚRIA: Y antes de que nadie pueda desmentirlo, esos doscientos doce móviles empiezan a hablar solos: "Me confirman desde la Junta que es verdad." "En mi ayuntamiento ya lo saben."
@@ -217,8 +217,8 @@
 067. OKSANA: Y el domingo por la noche, cuando empiezan a llegar los números, alguien ataca la red de Escrutia. No para cambiar nada. Solo para que se congele, o para que durante media hora salga algo absurdo.
     옥사나: 그리고 일요일 밤, 숫자가 들어오기 시작할 때 누가 에스크루티아 망을 공격해요. 뭘 바꾸려는 게 아니에요. 그냥 멈추게 하거나, 30분 동안 말도 안 되는 게 나오게 하려는 거죠.
 
-068. ROCÍO: Y la gente dice: "Lo dijo la del vídeo."
-    로시오: 그럼 사람들이 그러겠네. "영상에서 그 여자가 말했잖아."
+068. ROCÍO: Y la gente dice: "Lo dijo el del vídeo."
+    로시오: 그럼 사람들이 그러겠네. "영상에서 그 사람이 말했잖아."
 
 069. ÁLVARO: Eso. El vídeo del sábado parece una profecía el domingo. El lunes, el que pierda dirá que le han robado, y medio país le creerá.
     알바로: 그거야. 토요일 영상이 일요일엔 예언처럼 보이는 거지. 월요일엔 진 쪽이 도둑맞았다고 할 거고, 나라 절반이 믿을 거야.
@@ -278,7 +278,7 @@
     옥사나: 그날 밤 너도 거기 있었어, 아니면 나중에 전화를 받았어?
 
 088. ROCÍO: En el muelle, con la linterna. Si aquella noche hubiera ido yo en la lancha, a lo mejor Migue estaría ahora mismo aquí, poniéndose ciego de tortillitas. Le tocaba librar. Me cambió el turno porque yo tenía una boda.
-    로시오: 부두에서, 손전등 들고. 그날 밤 내가 보트에 탔더라면, 미게는 지금 여기서 새우전을 배 터지게 먹고 있었을지도 몰라. 걔 쉬는 날이었어. 내가 결혼식이 있어서 근무를 바꿔 줬거든.
+    로시오: 부두에서, 손전등 들고. 그날 밤 내가 보트에 탔더라면, 미게는 지금 여기서 새우전을 배 터지게 먹고 있었을지도 몰라. 원래 걔가 쉬는 날이었어. 내가 결혼식이 있다니까 걔가 근무를 바꿔 줬거든.
 
 089. OKSANA: Una boda. Entiendo. Por una boda, ahora haces cuentas todas las noches.
     옥사나: 결혼식. 알겠어. 결혼식 하나 때문에 이제 밤마다 계산을 하는구나.
@@ -286,8 +286,8 @@
 090. ROCÍO: Mi prima. Ni me acuerdo del vestido. Bueno, sí me acuerdo. Era horrible. Y tú, ¿qué? Álvaro me dijo lo de la riada.
     로시오: 사촌 결혼식. 드레스도 기억 안 나. 아니, 기억나. 끔찍했어. 넌? 알바로가 홍수 얘기 해 줬어.
 
-091. OKSANA: Mis vecinos, Pepe y Consuelo. Vivían arriba, yo abajo. Si yo hubiera subido a buscarlos en vez de esperar a los bomberos, quizá ahora estarían vivos. O yo estaría con ellos. Hago esa cuenta todas las noches.
-    옥사나: 이웃 페페랑 콘수엘로. 그분들이 위층, 난 아래층에 살았어. 소방관을 기다리는 대신 내가 올라가서 데려왔다면, 지금 살아 계셨을지도 몰라. 아니면 나도 같이 그분들 곁에 있었겠지. 밤마다 그 계산을 해.
+091. OKSANA: Mis vecinos, Pepe y Consuelo. Vivían enfrente, en mi mismo rellano. Si yo hubiera entrado a sacarlos en vez de subir a buscar ayuda, quizá ahora estarían vivos. O yo estaría con ellos. Hago esa cuenta todas las noches.
+    옥사나: 이웃 페페랑 콘수엘로. 같은 층 맞은편에 사셨어. 도와줄 사람 부르러 위층에 올라가는 대신 내가 들어가서 모시고 나왔다면, 지금 살아 계셨을지도 몰라. 아니면 나도 같이 그분들 곁에 있었겠지. 밤마다 그 계산을 해.
 
 092. ROCÍO: Yo también. Y nunca sale.
     로시오: 나도. 그리고 답은 절대 안 나와.
@@ -314,7 +314,7 @@
     누리아: 배지 단 사람들이 내 전화를 도청했고, 내 보고서를 지웠고, 날 남자친구 없는 신세로 만들었어. 그러니까 시간이 걸려.
 
 100. ROCÍO: Tarda lo que quieras. Pero un novio que se va por un teléfono no vale nada.
-    로시오: 걸리는 만큼 걸려. 근데 전화 하나 때문에 떠나는 남자친구는 별 볼 일 없어, 자기야.
+    로시오: 걸리는 만큼 걸려. 근데 전화 하나 때문에 떠나는 남자친구는 별 볼 일 없어.
 
 101. NÚRIA: Déu n'hi do. Eso no me lo había dicho nadie en siete años.
     누리아: 세상에. 7년 동안 그런 말 해 준 사람 아무도 없었어.
@@ -425,7 +425,7 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **si + 접속법 과거완료, 조건법 과거/현재** — 과거 사실의 반대 가정과 후회 / "Si me lo hubieras dicho en Barcelona, no habría venido." (014) · "Si yo hubiera subido a buscarlos…, quizá ahora estarían vivos." (091)
+- **si + 접속법 과거완료, 조건법 과거/현재** — 과거 사실의 반대 가정과 후회 / "Si me lo hubieras dicho en Barcelona, no habría venido." (014) · "Si yo hubiera entrado a sacarlos…, quizá ahora estarían vivos." (091)
 - **ir por libre** — 혼자 멋대로 움직이다, 팀을 벗어나 단독 행동하다 / "Tú solo no, Gato. Eso ya lo dijimos. Nadie va por libre." (122)
 - **escrutinio provisional** — 잠정 개표(투표 당일 밤 속보용 집계, 법적 효력은 이후의 공식 개표) / "el sistema del escrutinio provisional ha sido atacado" (055)
 - **jornada de reflexión** — 숙고의 날(선거 전날, 선거운동이 금지되는 날) / "Sábado, jornada de reflexión" (064)
@@ -436,7 +436,7 @@
 - **hacerse pasar por** — ~인 척하다, 사칭하다 / "Me he hecho pasar por un primo de Cuenca." (103)
 - **ojalá + 접속법 과거완료** — 그랬으면 좋았을 텐데(이미 지나간 일에 대한 아쉬움) / "Ojalá me lo hubieras contado antes." (110)
 - **hacerle el trabajo a alguien** — 남의 일을 대신 해 주다(결과적으로 상대를 돕다) / "Si salimos antes, le hacemos el trabajo." (117)
-- **illo / quillo / miarma** — 안달루시아의 친근한 호칭(*chiquillo*, *mi alma*에서) / (019, 021, 015, 017)
+- **illo / quilla / miarma** — 안달루시아의 친근한 호칭(*chiquillo/chiquilla*, *mi alma*에서) / (019, 021, 096, 015, 017)
 
 ## 다음 화 예고 (낭독하지 않음)
 

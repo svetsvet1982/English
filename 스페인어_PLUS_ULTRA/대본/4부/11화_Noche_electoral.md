@@ -8,7 +8,7 @@
 > - 등장인물: 알바로, 이케르, 아리에타(전화), 누리아(무전, 에스크루티아)·옥사나(무전, 변전소), 레나타(전화), 루시아(음성 메시지), 벨라스코, 사에스, 로시오(무전), 진행자(TV)
 > - 난이도: B1+–B2 · 턴 수: 147
 > - 이번 화의 핵심 표현: "entrada y registro", "adelantar la jugada", "soltar algo de golpe", "salir barato", "tocarse la oreja / el lóbulo", "construir la salida antes que la entrada", "un interruptor de hombre muerto", "cambiar de vía", "si me lo hubieras dicho… te habría hecho caso"
-> - 방언 포인트: 벨라스코의 투우 어휘(*palco, ganadero, dehesa, picador*)와 카디스 사람다운 *amontillado de Sanlúcar*; 누리아의 *home, escolta, perfecte*; 레나타의 *¿neta?, órale*; 로시오의 *illo*; 이케르의 *Ni de coña*; 마드리드 구어 *pinganillo*(이어피스), *pillar*
+> - 방언 포인트: 벨라스코의 투우 어휘(*palco, ganadero, dehesa*; 로시오도 *picador*로 받음)와 카디스 사람다운 *amontillado de Sanlúcar*; 누리아의 *home, escolta, perfecte*; 레나타의 *¿neta?, órale*; 로시오의 *illo*; 이케르의 *Ni de coña*; 마드리드 구어 *pinganillo*(이어피스), *pillar*
 > - 복선/연결: 10화 아리에타의 "No es para detenerle"에서 출발(아토차의 차 → 하루 종일 감시). 10화에서 드러난 21:15 에스크루티아 공격·21:30 변전소 가짜 작업 지시(글레브 서명)는 벨라스코가 일부러 보이게 둔 '소음'이고, 진짜 버튼은 22:30 버튼 폰의 CAMPANAR 일괄 발송. 레나타는 오초아와의 약속대로 27일(월) 00:01에 증언 영상 공개. 1부 11화 "esa conversación es para otra noche, cuando seas un poco más viejo"를 회수해 라이터의 'Non'을 밝힘(4부 3화 소토마요르의 주문 장부 "Más NON. Pagado por el hijo." — 벨라스코의 아버지는 10년간 지브롤터 담배 밀수, 엘 푸에르토 교도소 3년). 귓불 버릇의 지적, 3부의 데드맨 스위치(모네그로스 7분)와 옥사나의 '끄지 말고 분리', 9화 오초아 증언 영상 공개. 벨라스코는 라이터를 알바로에게 남기고(12화 회수), 22:04 바라하스발 헤레스행 → 볼로니아. 끝: 로시오의 무전 → 12화 타리파 앞바다.
 
 ---
@@ -30,8 +30,8 @@
 005. ÁLVARO: Y yo llevo doce horas mirando una ventana. Planta catorce, con luz desde las siete.
     알바로: 그리고 난 열두 시간째 창문 하나만 보고 있어. 14층, 7시부터 불이 켜져 있지.
 
-006. IKER: Es él. Entró por el garaje a las siete y cuarto, con Sáez detrás.
-    이케르: 그 사람 맞아요. 7시 15분에 주차장으로 들어갔어요. 사에스가 뒤에 붙어서요.
+006. IKER: Es él. Entró por el garaje a las siete menos cuarto, con Sáez detrás.
+    이케르: 그 사람 맞아요. 6시 45분에 주차장으로 들어갔어요. 사에스가 뒤에 붙어서요.
 
 007. ARRIETA: Medina, ¿me oye? Le hablo desde la sala de crisis de Interior, con el ministro a dos metros y muy poca paciencia.
     아리에타: 메디나, 들려요? 내무부 위기 상황실이에요. 장관이 2미터 옆에 있고, 난 인내심이 별로 안 남았어요.
@@ -58,13 +58,13 @@
     누리아: 가토, 누리아야. 에스크루티아 안이야. CCN 출입증을 메달처럼 목에 걸고 있어. 옥사나는 변전소에 있고.
 
 015. OKSANA: Estoy en Tres Cantos Norte. De momento, todas las líneas obedecen.
-    옥사나: 트레스 칸토스 북부 변전소예요. 지금까진 모든 선로가 말을 잘 듣고 있어요.
+    옥사나: 트레스 칸토스 북부 변전소야. 지금까진 모든 선로가 말을 잘 듣고 있어.
 
 016. NÚRIA: Y eso es lo que me pone nerviosa, home. CAMPANAR lleva callado desde anoche. Nadie se calla la víspera de su gran concierto.
     누리아: 바로 그게 날 불안하게 해. 캄파나르가 어젯밤부터 조용해. 큰 공연 전날 밤에 입 다무는 놈은 없거든.
 
 017. OKSANA: En Valencia también estuvo todo tranquilo hasta las nueve menos un minuto. El silencio no es paz. Es alguien que espera.
-    옥사나: 발렌시아에서도 9시 1분 전까지는 다 조용했어요. 고요함은 평화가 아니에요. 누군가 기다리고 있다는 뜻이죠.
+    옥사나: 발렌시아에서도 9시 1분 전까지는 다 조용했어. 고요함은 평화가 아니야. 누군가 기다리고 있다는 뜻이지.
 
 018. ÁLVARO: Repásamelo otra vez, Núria. Despacito, que esta noche no quiero sorpresas.
     알바로: 다시 한 번 짚어 줘, 누리아. 천천히. 오늘 밤엔 깜짝 놀랄 일 없었으면 하니까.
@@ -117,8 +117,8 @@
 034. SÁEZ: Medina. Las manos en la pared. Ya sabes cómo va esto.
     사에스: 메디나. 손 벽에. 어떻게 하는지 알잖아.
 
-035. ÁLVARO: Hola, Sáez. La última vez estabas en un tejado de Barcelona, con un rifle.
-    알바로: 안녕, 사에스. 마지막엔 바르셀로나 지붕 위에 있었지, 소총 들고.
+035. ÁLVARO: Hola, Sáez. En Ceuta te fuiste corriendo con una maleta. En Barcelona estabas en un tejado, con un rifle.
+    알바로: 안녕, 사에스. 세우타에선 가방 들고 줄행랑쳤지. 바르셀로나에선 지붕 위에 있었고, 소총 들고.
 
 036. SÁEZ: Y fallé por diez centímetros. Pistola, móvil y el pinganillo de la oreja. Todo. Al fondo, te espera.
     사에스: 그리고 10센티 차이로 빗나갔지. 권총, 휴대폰, 귀에 낀 이어피스. 전부. 안쪽으로, 기다리고 계셔.
@@ -153,8 +153,8 @@
 046. ÁLVARO: Un móvil viejo, de teclas. ¿Y qué hace ese cacharro que no pueda hacer un ordenador?
     알바로: 버튼 달린 구식 폰. 그 고물이 컴퓨터도 못 하는 걸 뭘 한다는 거야?
 
-047. VELASCO: A las diez y media, cuando el escrutinio pase del cincuenta por ciento, enviará un mensaje. Uno solo. Y doscientos teléfonos de periodistas dirán a la vez que los datos son falsos.
-    벨라스코: 10시 반, 개표가 50퍼센트를 넘으면 문자 하나를 보낼 거다. 딱 하나. 그러면 기자 이백 명의 폰이 동시에 집계가 가짜라고 떠들겠지.
+047. VELASCO: A las diez y media, cuando el escrutinio pase del cincuenta por ciento, enviará un mensaje. Uno solo. Y doscientos teléfonos de periodistas, funcionarios y alcaldes dirán a la vez que los datos son falsos.
+    벨라스코: 10시 반, 개표가 50퍼센트를 넘으면 문자 하나를 보낼 거다. 딱 하나. 그러면 기자, 공무원, 시장들 폰 이백 대가 동시에 집계가 가짜라고 떠들겠지.
 
 048. ÁLVARO: Y los de los dos vocales de la Junta Electoral que ya tenéis infectados, supongo.
     알바로: 이미 감염시켜 둔 선관위 위원 두 사람 폰도 그렇겠지.
@@ -198,8 +198,8 @@
 061. PRESENTADORA: Atención, llegan los primeros datos oficiales. Con el ocho por ciento escrutado, la participación supera el setenta por ciento.
     진행자: 주목해 주십시오, 첫 공식 집계가 들어왔습니다. 개표율 8퍼센트, 투표율은 70퍼센트를 넘었습니다.
 
-062. VELASCO: Las nueve y cuarto. Ahora mismo tu catalana está peleándose con mis chicos en Tres Cantos. Y la gente vota con un ojo en la urna y el otro en el móvil. Ese ojo es mío.
-    벨라스코: 9시 15분이구나. 지금쯤 네 카탈루냐 친구는 트레스 칸토스에서 내 애들이랑 씨름하고 있겠지. 그리고 사람들은 한쪽 눈은 투표함에, 다른 쪽 눈은 휴대폰에 두고 있어. 그 눈은 내 거야.
+062. VELASCO: Las nueve y cuarto. Ahora mismo tu catalana está peleándose con mis chicos en Tres Cantos. Y la gente mira el recuento con un ojo en la tele y el otro en el móvil. Ese ojo es mío.
+    벨라스코: 9시 15분이구나. 지금쯤 네 카탈루냐 친구는 트레스 칸토스에서 내 애들이랑 씨름하고 있겠지. 그리고 사람들은 한쪽 눈은 텔레비전에, 다른 쪽 눈은 휴대폰에 두고 개표를 보고 있어. 그 휴대폰 쪽 눈은 내 거야.
 
 063. ÁLVARO: Todavía no lo es. Quedan más de dos horas, y esta noche no estoy solo.
     알바로: 아직은 아니야. 두 시간도 넘게 남았고, 오늘 밤 난 혼자가 아니거든.
@@ -232,10 +232,10 @@
     벨라스코: 필요해서 지운 거야. 건너편엔 금이 있었고, 세 글자짜리 단어가 거슬렸던 거지. 어떻게 끝났는지 알잖니. 금, 피, 빚, 그리고 조각조각 팔려 나간 제국.
 
 073. ÁLVARO: Tomás Sotomayor me enseñó su libro de encargos. Tu padre pidió "Plus ultra", como el escudo. Y debajo, con otra tinta: "Más NON. Pagado por el hijo."
-    알바로: 토마스 소토마요르가 주문 장부를 보여 주더라. 네 아버지는 국장처럼 "Plus ultra"를 주문했지. 그리고 그 밑에 다른 잉크로 "NON 추가. 아들이 지불."
+    알바로: 토마스 소토마요르가 주문 장부를 보여 주더라. 네 아버지는 스페인 국장(國章)처럼 "Plus ultra"를 주문했지. 그리고 그 밑에 다른 잉크로 "NON 추가. 아들이 지불."
 
 074. VELASCO: Volví solo al día siguiente, con un billete prestado. Tomás apretó las letras como pudo; por eso la N está torcida. Mi padre nunca lo supo, o fingió no saberlo.
-    벨라스코: 다음 날 혼자 다시 갔지, 빌린 돈 한 장 들고. 토마스가 어떻게든 글자를 욱여넣었어. 그래서 N이 비뚤어진 거다. 아버지는 끝내 모르셨지. 아니면 모르는 척하셨거나.
+    벨라스코: 다음 날 혼자 다시 갔지, 빌린 지폐 한 장 들고. 토마스가 어떻게든 글자를 욱여넣었어. 그래서 N이 비뚤어진 거다. 아버지는 끝내 모르셨지. 아니면 모르는 척하셨거나.
 
 075. ÁLVARO: A Tomás le dijiste que tu padre ya había ido más allá una vez. ¿Qué hizo, Ignacio?
     알바로: 토마스한테 네 아버지가 한 번은 이미 너머로 갔었다고 했다며. 뭘 하셨는데, 이그나시오?
@@ -333,14 +333,14 @@
 106. NÚRIA: Estoy aquí. Escolta, Gato, no toques nada todavía, ni un cable. Si es como Monegros, habrá un interruptor de hombre muerto.
     누리아: 나 여기 있어. 잘 들어, 가토, 아직 아무것도 건드리지 마, 케이블 하나도. 모네그로스랑 같다면 데드맨 스위치가 있을 거야.
 
-107. OKSANA: Si lo desenchufa, puede disparar antes de tiempo. En Aragón eran siete minutos. Aquí podría ser uno.
-    옥사나: 플러그를 뽑으면 예정보다 먼저 터질 수 있어요. 아라곤에선 7분이었죠. 여긴 1분일 수도 있어요.
+107. OKSANA: Si lo desenchufas, puede disparar antes de tiempo. En Aragón eran siete minutos. Aquí podría ser uno.
+    옥사나: 플러그를 뽑으면 예정보다 먼저 터질 수 있어. 아라곤에선 7분이었지. 여긴 1분일 수도 있어.
 
 108. IKER: Malas noticias. Un Audi negro ha salido por la rampa de atrás hace dos minutos. Lo hemos perdido en el túnel de María de Molina.
     이케르: 나쁜 소식이요. 검은 아우디가 2분 전에 뒤쪽 경사로로 나갔어요. 마리아 데 몰리나 터널에서 놓쳤어요.
 
 109. OKSANA: Las nueve y media en punto. Acaba de llegar la orden remota, con la firma de Gleb. La he rechazado: la subestación está en manual, en mis manos. Escrutia no se apaga.
-    옥사나: 9시 30분 정각. 원격 작업 지시가 방금 들어왔어요. 글레브 서명이 있네요. 거부했어요. 변전소는 수동이에요, 제 손에 있어요. 에스크루티아는 안 꺼져요.
+    옥사나: 9시 30분 정각. 원격 작업 지시가 방금 들어왔어. 글레브 서명이 있네. 거부했어. 변전소는 수동이야, 내 손에 있어. 에스크루티아는 안 꺼져.
 
 110. NÚRIA: Y aquí dentro, los chicos de Velasco llevan un cuarto de hora llamando a una puerta cerrada. Lo de las nueve y cuarto era ruido. Ahora vamos a por lo que no sabíamos.
     누리아: 그리고 여기 안에선 벨라스코네 애들이 15분째 잠긴 문을 두드리고 있어. 9시 15분 건은 소음이었어. 이제 우리가 몰랐던 걸 잡으러 가자.
@@ -366,8 +366,8 @@
 117. ÁLVARO: Estoy dentro. Hay una pantalla negra con letras que corren muy deprisa.
     알바로: 들어갔어. 까만 화면에 글자가 엄청 빨리 흘러가.
 
-118. OKSANA: Bien, Medina. Ahora no toque nada más y escuche a Núria. Ella conoce a esa bestia mejor que nadie.
-    옥사나: 좋아요, 메디나. 이제 아무것도 건드리지 말고 누리아 말을 들어요. 그 괴물은 누리아가 누구보다 잘 알아요.
+118. OKSANA: Bien, Álvaro. Ahora no toques nada más y escucha a Núria. Ella conoce a esa bestia mejor que nadie.
+    옥사나: 좋아, 알바로. 이제 아무것도 건드리지 말고 누리아 말 들어. 그 괴물은 누리아가 누구보다 잘 알아.
 
 119. NÚRIA: Perfecte, ya lo veo desde aquí. Escrutia envía los datos por dos caminos, el principal y el de reserva. Velasco solo controla el principal. Haré lo mismo que hizo Oksana en Valencia: no apagar, sino separar.
     누리아: 좋아, 여기서도 보여. 에스크루티아는 데이터를 두 경로로 보내. 주 회선이랑 예비 회선. 벨라스코는 주 회선만 쥐고 있어. 옥사나가 발렌시아에서 한 거랑 똑같이 할 거야. 끄는 게 아니라 분리하는 거지.
@@ -400,7 +400,7 @@
     누리아: 선로 전환. 메시지 212개 발송… 아무 데도 안 감. 전부 포블레노우에 있는 내 서버로 돌렸어. 거기서 실컷 소리치라 그래. 아무도 못 들으니까.
 
 129. OKSANA: Y la luz de Escrutia sigue encendida, en manual, desde aquí. Ni un segundo de corte. Esta noche nadie apaga nada.
-    옥사나: 에스크루티아 전기도 여기서 수동으로 계속 들어가고 있어요. 1초도 안 끊겼어요. 오늘 밤엔 아무도 아무것도 못 꺼요.
+    옥사나: 에스크루티아 전기도 여기서 수동으로 계속 들어가고 있어. 1초도 안 끊겼어. 오늘 밤엔 아무도 아무것도 못 꺼.
 
 130. IKER: Gato, tengo el avión. Un privado despegó de Barajas a las diez y cuatro, alquilado por una sociedad de Gibraltar. Destino, Jerez. Dos pasajeros.
     이케르: 가토, 비행기 찾았어요. 개인 제트기가 10시 4분에 바라하스에서 떴어요. 지브롤터 법인이 빌린 거예요. 목적지 헤레스. 승객 두 명.
@@ -412,7 +412,7 @@
     알바로: 해협으로 가는 겁니다, 국장님. 자기 기둥들한테로. 해보다 먼저 가야 합니다.
 
 133. ARRIETA: A las cuatro tendrá un helicóptero en Cuatro Vientos, en cuanto sepamos adónde va. No me haga arrepentirme.
-    아리에타: 4시에 콰트로 비엔토스에 헬기 대기시킬게요. 그 사람이 어디로 가는지 알게 되는 대로요. 후회하게 만들지 말아요.
+    아리에타: 4시에 쿠아트로 비엔토스에 헬기 대기시킬게요. 그 사람이 어디로 가는지 알게 되는 대로요. 후회하게 만들지 말아요.
 
 134. PRESENTADORA: Con el noventa y ocho por ciento escrutado, y en una noche sin incidencias técnicas, ya podemos dar los resultados prácticamente definitivos…
     진행자: 개표율 98퍼센트, 기술적 문제 없는 밤이었습니다. 이제 사실상 최종 결과를 말씀드릴 수 있겠습니다…
@@ -461,16 +461,16 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **entrada y registro** — (법원 명령에 의한) 압수수색 / "entrada y registro en la planta catorce" (009)
-- **adelantar la jugada** — 수를 앞당기다, 선수를 치다 / "sabrá que lo tenemos y adelantará la jugada" (022)
+- **adelantar la jugada** — 수를 앞당기다, 선수를 치다 / "Si lo sacas ahora, adelantará la jugada" (022)
 - **soltar algo de golpe** — 한꺼번에 터뜨리다, 확 풀어 버리다 / "lo sueltas todo de golpe, como una ola" (024)
 - **salirle barato a alguien** — ~에게 싸게 먹히다, 손쉽다 / "aunque me habría salido muy barato" — 조건법 완료로 쓴 '그럴 수도 있었는데' (059)
-- **tocarse la oreja / el lóbulo** — 귀(귓불)를 만지다 → 거짓말할 때의 버릇 / "cada vez que no te crees lo que dices, te tocas el lóbulo" (064)
+- **tocarse la oreja / el lóbulo** — 귀(귓불)를 만지다 → 거짓말할 때의 버릇 / "Cuando no te crees lo que dices, te tocas el lóbulo." (064)
 - **volver a + 동사원형** — 다시 ~하다 / "España borró la palabra, hijo, y yo la volví a grabar." (078)
 - **Si + 접속법 과거완료, 조건법 완료 (조건문 3형식)** — 과거 사실의 반대 가정 / "Si me lo hubieras dicho hace veinte años, quizá te habría hecho caso." (086)
 - **Si + 접속법 과거완료, 조건법 단순 (혼합 조건문)** — 과거의 가정 → 현재의 결과 / "Si te hubieras venido conmigo…, ahora estarías en mi sillón" · "si tú no hubieras dado aquella dirección, Julio estaría vivo" (088, 089, 142)
 - **construir la salida antes que la entrada** — 입구보다 출구를 먼저 만든다 → 늘 도망칠 길부터 마련하다 / (095)
 - **interruptor de hombre muerto** — 데드맨 스위치(손을 떼면 작동하는 장치) / "habrá un interruptor de hombre muerto" (106)
-- **cambiar de vía** — 선로를 바꾸다 → 경로를 전환하다 / "Cambio de vía. Doscientos catorce mensajes enviados… a ninguna parte." (128)
+- **cambiar de vía** — 선로를 바꾸다 → 경로를 전환하다 / "Cambio de vía. Doscientos doce mensajes enviados… a ninguna parte." (128)
 - **detenerse a sí mismo** — 스스로를 체포하다 (*detener* 체포하다 / *detenerse* 멈추다의 말장난) / "Procure no detenerse a sí mismo." (145)
 
 ## 다음 화 예고 (낭독하지 않음)

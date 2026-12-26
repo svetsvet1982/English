@@ -19,37 +19,37 @@
     라몬: 알바로? 벌써 도착했냐? 엥카르나가 그러는데 그 기차가 시속 삼백으로 달려서 졸 틈도 없었을 거라더라.
 
 002. ÁLVARO: Acabo de bajar en Sants, papá. Dos horas y media, un café de cuatro euros y un señor roncando a mi lado desde Zaragoza.
-    알바로: 방금 산츠역에서 내렸어요, 아버지. 두 시간 반에, 사 유로짜리 커피 한 잔, 그리고 사라고사부터 옆에서 코 골던 아저씨 한 명.
+    알바로: 방금 산츠역에서 내렸어, 아빠. 두 시간 반에, 사 유로짜리 커피 한 잔, 그리고 사라고사부터 옆에서 코 골던 아저씨 한 명.
 
 003. RAMÓN: Sants. Esa no es una estación de las nuestras, hijo, por mucho que la pongan en los carteles del AVE.
     라몬: 산츠라. 그건 우리 쪽 역이 아니다, 아들아. 고속열차 안내판에 아무리 크게 써 붙여 놔도.
 
 004. ÁLVARO: No, papá, no es de las nuestras. Aquí la línea uno es roja, y la azul es la cinco, así que imagínate el lío que tengo.
-    알바로: 아니죠, 아버지, 우리 쪽 역 아니에요. 여긴 1호선이 빨간색이고 파란 건 5호선이에요. 제가 얼마나 헷갈리는지 상상해 보세요.
+    알바로: 아니지, 아빠, 우리 쪽 역 아니야. 여긴 1호선이 빨간색이고 파란 건 5호선이야. 내가 얼마나 헷갈리는지 상상해 봐.
 
 005. RAMÓN: ¿Roja? Qué gente más rara. ¿Y por dónde pasa?
     라몬: 빨간색? 별난 동네구먼. 그래서 어디를 지나가는데?
 
 006. ÁLVARO: Hospital de Bellvitge, Bellvitge, Avinguda Carrilet… No me pidas más, que solo he mirado el plano.
-    알바로: 오스피탈 데 베이비체, 베이비체, 아빙구다 카릴렛… 더는 묻지 마세요. 노선도 한 번 본 게 다예요.
+    알바로: 오스피탈 데 베이비체, 베이비체, 아빙구다 카릴렛… 더는 묻지 마. 노선도 한 번 본 게 다야.
 
 007. RAMÓN: Pinar de Chamartín, Bambú, Chamartín, Plaza de Castilla, Tetuán… ¿Ves? Yo la mía me la sé.
     라몬: 피나르 데 차마르틴, 밤부, 차마르틴, 플라사 데 카스티야, 테투안… 봐라. 난 우리 노선 다 외운다.
 
 008. ÁLVARO: Te has saltado Valdeacederas, papá, que va justo entre Plaza de Castilla y Tetuán, y eso no te lo perdonaba ni el jefe de línea.
-    알바로: 발데아세데라스 빼먹으셨어요, 아버지. 플라사 데 카스티야랑 테투안 사이에 딱 있잖아요. 그건 노선 반장님도 안 봐줬을걸요.
+    알바로: 발데아세데라스 빼먹었어, 아빠. 플라사 데 카스티야랑 테투안 사이에 딱 있잖아. 그건 노선 반장님도 안 봐줬을걸.
 
 009. RAMÓN: No me la he saltado, la guardaba. ¿Por qué resoplas? ¿Te persigue alguien?
     라몬: 빼먹은 게 아니라 아껴 둔 거다. 근데 왜 그렇게 헉헉대냐? 누가 쫓아오냐?
 
 010. ÁLVARO: Me persigue un quinto sin ascensor, papá. Ciento doce escalones. Los he contado.
-    알바로: 엘리베이터 없는 5층이 쫓아와요, 아버지. 계단 백열두 개. 세어 봤어요.
+    알바로: 엘리베이터 없는 5층이 쫓아와, 아빠. 계단 백열두 개. 세어 봤어.
 
 011. RAMÓN: Tu madre decía que los pisos sin ascensor son para la gente que no tiene prisa por llegar a casa.
     라몬: 네 엄마가 그랬지. 엘리베이터 없는 집은 집에 빨리 들어갈 일 없는 사람들 거라고.
 
 012. ÁLVARO: Pues mamá tendría razón, pero yo llevo una maleta de veinte kilos y un cactus que me ha regalado Lucía.
-    알바로: 엄마 말이 맞겠죠. 근데 전 이십 킬로짜리 캐리어에 루시아가 준 선인장까지 들고 있어요.
+    알바로: 엄마 말이 맞겠지. 근데 난 이십 킬로짜리 캐리어에 루시아가 준 선인장까지 들고 있어.
 
 013. VECINA: Bon dia… bona tarda, vaja. ¿Es usted el nuevo del quinto?
     이웃: 봉 디아… 아니, 봉 타르다지. 5층에 새로 온 분이에요?
@@ -64,7 +64,7 @@
     라몬: 너한테 그렇게 크게 말하는 그 여자는 누구냐? 도착하자마자 잡혀간 거냐, 뭐냐?
 
 017. ÁLVARO: Es la vecina del tercero, papá. Me está dando instrucciones. Creo que aquí manda ella.
-    알바로: 3층 이웃분이에요, 아버지. 저한테 지시 사항을 알려 주시는 중이에요. 여기선 이분이 대장인 것 같아요.
+    알바로: 3층 이웃분이야, 아빠. 나한테 지시 사항을 알려 주시는 중이야. 여기선 이분이 대장인 것 같아.
 
 018. VECINA: Mando yo, sí, y vivo aquí desde antes de los Juegos Olímpicos. ¿Y usted de qué trabaja, si se puede saber?
     이웃: 내가 대장이지. 올림픽 전부터 여기 살았어요. 근데 무슨 일 해요? 물어봐도 되면.
@@ -79,19 +79,19 @@
     라몬: 알바로, 일요일엔 집에 오냐? 아틀레티가 베티스랑 붙는데 칼데론에 가고 싶다. 너 어릴 때 목말 태워 가던 것처럼.
 
 022. ÁLVARO: Papá… El Calderón ya no está. Ahora jugamos en el Metropolitano, ¿te acuerdas?
-    알바로: 아버지… 칼데론은 이제 없어요. 지금은 메트로폴리타노에서 하잖아요, 기억나세요?
+    알바로: 아빠… 칼데론은 이제 없어. 지금은 메트로폴리타노에서 하잖아, 기억나?
 
 023. RAMÓN: Ya lo sé, hombre. No me trates como a un crío. Era… una broma.
     라몬: 안다, 인마. 애 취급하지 마라. 농담… 이었다고.
 
-024. ÁLVARO: Vale. Una broma buenísima. El viernes cojo el AVE de las siete y el sábado vemos el partido juntos en el bar de la esquina.
-    알바로: 알았어요. 아주 웃긴 농담이네요. 금요일에 일곱 시 고속열차 탈게요. 토요일에 모퉁이 바에서 같이 경기 봐요.
+024. ÁLVARO: Vale. Una broma buenísima. El viernes cojo el AVE de las siete y el domingo vemos el partido juntos en el bar de la esquina.
+    알바로: 알았어. 아주 웃긴 농담이네. 금요일에 일곱 시 고속열차 탈게. 일요일에 모퉁이 바에서 같이 경기 보자.
 
 025. RAMÓN: Despacito y con buena letra, hijo. Que esa ciudad no es la tuya.
     라몬: 천천히, 또박또박 해라, 아들아. 거긴 네 동네가 아니니까.
 
 026. ÁLVARO: Ninguna ciudad es la mía, papá, salvo la que tiene la línea uno azul.
-    알바로: 제 동네는 아무 데도 없어요, 아버지. 1호선이 파란 데 빼고는요.
+    알바로: 내 동네는 아무 데도 없어, 아빠. 1호선이 파란 데 빼고는.
 
 027. ROIG: Senyor Medina. Llega usted con cuarenta minutos de retraso y con un cactus. No sé cuál de las dos cosas me preocupa más.
     로이그: 메디나 씨. 사십 분 늦은 데다 선인장까지 들고 오셨군요. 둘 중 뭐가 더 걱정인지 모르겠네요.
@@ -105,7 +105,7 @@
 030. ÁLVARO: Bonita oficina, aunque me ha costado encontrarla. ¿Siempre ha estado tan escondida o la han escondido por mí?
     알바로: 사무실 좋네요. 찾느라 고생은 했지만요. 원래 이렇게 꼭꼭 숨어 있었습니까, 아니면 저 때문에 숨기신 겁니까?
 
-031. ROIG: Encima de un banco, sin placa y con un portero que nos cree una gestoría.
+031. ROIG: Encima de un banco, sin placa y con un portero que nos toma por una gestoría.
     로이그: 은행 위층, 문패도 없고, 경비 아저씨는 우리가 세무 대행 사무실인 줄 알아요.
 
 032. ÁLVARO: Muy discreto. En Madrid, en cambio, tenemos una sede tan grande que se ve hasta desde la carretera de La Coruña.
@@ -150,7 +150,7 @@
 045. ROIG: Doncs le explico cómo funciona esto. Quiero que me cuente lo que va a hacer antes de hacerlo, no después.
     로이그: 그럼 여기 방식을 설명하죠. 뭘 할 건지 하기 전에 말해 주세요. 하고 나서 말고요.
 
-046. ÁLVARO: Entendido: antes y no después. Aunque le advierto que a veces las cosas pasan más deprisa de lo que tardo en marcar su número.
+046. ÁLVARO: Entendido: antes y no después. Aunque le advierto que a veces las cosas pasan antes de que me dé tiempo a marcar su número.
     알바로: 알겠습니다. 나중이 아니라 하기 전에. 다만 미리 말씀드리면, 가끔은 제가 지부장님 번호를 누르는 것보다 일이 더 빨리 터지기도 합니다.
 
 047. ROIG: Que no hable con los Mossos sin que yo lo sepa. Y que no me traiga problemas de Madrid.
@@ -276,7 +276,7 @@
 087. ÁLVARO: Es mi cara de edificio desconocido. Esto lo diseñó un japonés, ¿no?
     알바로: 처음 보는 건물 앞에선 이런 얼굴이 돼요. 이거 일본 사람이 설계한 거죠?
 
-088. ROIG: Toyo Ito. Y le agradecería que no lo llame "el aeropuerto", como hacen todos los que vienen de Madrid.
+088. ROIG: Toyo Ito. Y le agradecería que no lo llamara "el aeropuerto", como hacen todos los que vienen de Madrid.
     로이그: 이토 도요요. 그리고 마드리드에서 오는 사람들처럼 '공항'이라고 부르지 않으면 고맙겠군요.
 
 089. ÁLVARO: No iba a decir aeropuerto. Iba a decir que tiene catorce entradas y que, si yo quisiera colarme, entraría por la de carga y descarga.
@@ -475,4 +475,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 2부 2화 "Paciente cero" — 3월 1일, MWC 개막 아침. 훌리오를 엿듣던 서버가 있던 도시에서 독일 알버스 장관의 휴대전화가 수상한 신호를 내보내기 시작한다. 누리아는 범인을 찾아내지만, 가장 먼저 전화를 거는 상대는 CNI가 아니다.
+- 2부 2화 "Paciente cero" — 3월 1일, MWC 개막 아침. 훌리오를 엿듣던 서버가 있던 도시에서 독일 알버스 장관의 휴대전화가 수상한 신호를 내보내기 시작한다. 누리아는 감염 경로를 찾아내지만, 가장 먼저 전화를 거는 상대는 CNI가 아니다.

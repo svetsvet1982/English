@@ -165,8 +165,8 @@
 050. VELASCO: Gracias. Prueba, prueba. Aquí hay cosas que no cambian, y en este país eso ya es un milagro.
     벨라스코: 고마워요. 먹어 봐, 어서. 여긴 안 변하는 것들이 있어. 이 나라에선 그것만으로도 기적이지.
 
-051. ÁLVARO: El sábado cené en Casa Lucio. Supongo que eso ya lo sabes.
-    알바로: 토요일에 카사 루시오에서 저녁 먹었어요. 그건 이미 아시겠지만.
+051. ÁLVARO: El domingo cené en Casa Lucio. Supongo que eso ya lo sabes.
+    알바로: 일요일에 카사 루시오에서 저녁 먹었어요. 그건 이미 아시겠지만.
 
 052. VELASCO: Con Gonzalo Lezcano. Huevos rotos y mucha prudencia, me imagino. Gonzalo come como un campesino y habla como un notario.
     벨라스코: 곤살로 레스카노랑. 우에보스 로토스에 신중함 잔뜩이었겠지. 곤살로는 농부처럼 먹고 공증인처럼 말하거든.
@@ -183,8 +183,8 @@
 056. VELASCO: Atalaya tiene muchos clientes, Gato. Bancos, constructoras, embajadas. Y sí, algún partido que quiere saber con quién se mete antes de aceptar dinero.
     벨라스코: 아탈라야엔 고객이 많아, 가토. 은행, 건설사, 대사관. 그래, 돈을 받기 전에 상대가 누군지 알고 싶어 하는 정당도 있고.
 
-057. ÁLVARO: Vuestro nombre está en un informe de diligencia debida sobre Construcciones Albar. Firmado y sellado. Lo encontré en un ordenador de Santa Fe.
-    알바로: 건설사 알바르에 대한 실사 보고서에 그쪽 회사 이름이 있어요. 서명에 도장까지. 산타페의 한 컴퓨터에서 찾았어요.
+057. ÁLVARO: Vuestro nombre está en un informe de diligencia debida sobre Construcciones Albar. Firmado y sellado. Lo encontré en un archivo de Santa Fe.
+    알바로: 건설사 알바르에 대한 실사 보고서에 그쪽 회사 이름이 있어요. 서명에 도장까지. 산타페의 한 문서고에서 찾았어요.
 
 058. VELASCO: Lo sé. Me lo contaron antes de que volvieras a Madrid.
     벨라스코: 안다. 네가 마드리드에 돌아오기도 전에 들었어.

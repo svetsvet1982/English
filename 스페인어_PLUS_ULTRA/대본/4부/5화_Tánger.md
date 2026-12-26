@@ -49,8 +49,8 @@
 011. ROCÍO: Illo, ¿ya estáis llegando? Os veo el barco desde el puerto de Tarifa, pequeñito como una zapatilla.
     로시오: 얘, 거의 다 왔어? 타리파 항에서 배 보여. 슬리퍼만 하게 쪼그매.
 
-012. ÁLVARO: Veinte minutos. Gracias por lo del control de Tarifa; tu compañero ni siquiera miró la foto del pasaporte.
-    알바로: 20분 남았어. 타리파 출국 심사 고마워. 네 동료는 여권 사진도 안 보더라.
+012. ÁLVARO: Veinte minutos. Gracias por lo del control de Tarifa; tu conocido ni siquiera miró la foto del pasaporte.
+    알바로: 20분 남았어. 타리파 출국 심사 고마워. 네 아는 사람은 여권 사진도 안 보더라.
 
 013. ROCÍO: Porque le dije que eras mi primo de Jerez y que te daba vergüenza la barba. Si te hubiera mirado dos segundos más, te habría reconocido, que sales en la tele más que el tiempo.
     로시오: 헤레스 사는 내 사촌인데 수염 때문에 부끄러워한다고 했거든. 2초만 더 봤으면 알아봤을걸. 너 요즘 일기예보보다 TV에 더 자주 나오잖아.
@@ -65,7 +65,7 @@
     레나타: 믿을 만한 사람이야? 나 스파이들 어떻게 생각하는지 알잖아.
 
 017. ROCÍO: Miarma, en el Estrecho nadie es de confianza. Pero cuando Yassin promete algo, lo cumple. Y cuando le debes algo, también te lo cobra.
-    로시오: 언니, 해협에 믿을 만한 사람은 없어. 근데 야신은 약속하면 지켜. 그리고 빚지면 그것도 꼭 받아 가.
+    로시오: 자기야, 해협에 믿을 만한 사람은 없어. 근데 야신은 약속하면 지켜. 그리고 빚지면 그것도 꼭 받아 가.
 
 018. ÁLVARO: ¿Sabe quién soy?
     알바로: 내가 누군지 알아?
@@ -142,8 +142,8 @@
 042. YASSIN: Antes del dinero, una pregunta. ¿Ha traído usted un teléfono?
     야신: 돈 얘기 전에 질문 하나. 휴대전화 가져오셨습니까?
 
-043. ÁLVARO: Un prepago que compré en un estanco de Barbate. Lo apagué en el barco, antes de ver África.
-    알바로: 바르바테 담배 가게에서 산 선불폰 하나요. 아프리카가 보이기 전에 배에서 껐습니다.
+043. ÁLVARO: Un prepago que compré en una gasolinera. Lo apagué en el barco, antes de ver África.
+    알바로: 주유소에서 산 선불폰 하나요. 아프리카가 보이기 전에 배에서 껐습니다.
 
 044. YASSIN: Quítele también la batería, por favor, y póngala sobre la mesa. No es nada personal. Es una vieja costumbre entre nuestros dos países.
     야신: 배터리도 빼서 테이블 위에 올려 주십시오. 개인적인 감정은 아닙니다. 우리 두 나라 사이의 오래된 습관일 뿐이지요.
@@ -178,8 +178,8 @@
 054. YASSIN: Lo sé. Por eso le recibo. Un hombre al que persigue su propio país suele decir más verdades que uno que lo representa.
     야신: 압니다. 그래서 만나 드리는 거지요. 자기 나라에 쫓기는 사람이 나라를 대표하는 사람보다 대개 진실을 더 많이 말하거든요.
 
-055. ÁLVARO: Entonces le digo una. El programa que escuchó a siete ministros en Barcelona lo vendió una empresa española con sede en Gibraltar. Atalaya.
-    알바로: 그럼 하나 말씀드리죠. 바르셀로나에서 장관 일곱 명을 도청한 프로그램은 지브롤터에 본사를 둔 스페인 회사가 팔았습니다. 아탈라야.
+055. ÁLVARO: Entonces le digo una. El programa que escuchó a siete ministros en Barcelona lo vendió una empresa española con una filial en Gibraltar. Atalaya.
+    알바로: 그럼 하나 말씀드리죠. 바르셀로나에서 장관 일곱 명을 도청한 프로그램은 지브롤터에 자회사를 둔 스페인 회사가 팔았습니다. 아탈라야.
 
 056. YASSIN: La torre que vigila. Bonito nombre para una empresa que vende miedo. ¿Y el hombre que la dirige?
     야신: 망루라. 두려움을 파는 회사치고 이름 한번 예쁘군요. 그럼 그 회사를 움직이는 사람은요?
@@ -244,8 +244,8 @@
 076. YASSIN: Un riad para turistas con buen gusto. Lo compró hace un año una sociedad de Tánger, Hercule Immobilier, cuyo único socio es una empresa de Gibraltar que ustedes conocen bien.
     야신: 안목 있는 관광객을 위한 리아드지요. 1년 전 탕헤르 법인 에르퀼 이모빌리에가 샀습니다. 그 회사의 유일한 주주가 두 분이 잘 아시는 지브롤터 회사고요.
 
-077. ÁLVARO: Atalaya Advisory. La misma que pagó seis millones por CATENARIA.
-    알바로: 아탈라야 어드바이저리. 카테나리아에 600만을 낸 바로 그 회사.
+077. ÁLVARO: Atalaya Advisory. La misma que cobró seis millones por CATENARIA.
+    알바로: 아탈라야 어드바이저리. 카테나리아로 600만을 받은 바로 그 회사.
 
 078. YASSIN: Voilà. Un millón doscientos mil euros en reformas, con facturas de Construcciones Albar por azulejos que nunca llegaron. Los azulejos de ese riad tienen cien años. Los he hecho contar.
     야신: 바로 그겁니다. 리모델링비 120만 유로. 콘스트루크시오네스 알바르가 끊은 송장인데, 타일은 한 장도 안 왔지요. 그 리아드 타일은 백 년 된 겁니다. 제가 세어 보게 했거든요.
@@ -392,7 +392,7 @@
     라몬: 여보세요? 누구야? 엥카르나면, 약 벌써 먹었어.
 
 126. ÁLVARO: Papá, soy yo. Álvaro. Ojalá hubiera llamado antes, pero aquí no tengo teléfono.
-    알바로: 아버지, 저예요. 알바로. 진작 전화했으면 좋았을 텐데, 여기선 전화가 없어서요.
+    알바로: 아빠, 나야. 알바로. 진작 전화했어야 했는데, 여기선 전화할 데가 없어서.
 
 127. RAMÓN: Álvaro… El de la Línea Uno. Pinar de Chamartín, Bambú, Chamartín… Ven a verme el domingo, hijo, y traes churros. Como si nunca hubiera pasado nada, ¿vale?
     라몬: 알바로… 1호선 그 녀석. 피나르 데 차마르틴, 밤부, 차마르틴… 일요일에 보러 와라, 아들. 추로스 사 들고. 아무 일도 없었던 것처럼, 응?

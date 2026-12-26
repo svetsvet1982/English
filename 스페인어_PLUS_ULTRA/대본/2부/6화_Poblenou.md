@@ -45,8 +45,8 @@
 010. ÁLVARO: ¿Cómo que no? ¿Le ha dicho que no al CCN?
     알바로: 안 줬다니? CCN한테 싫다고 했다고?
 
-011. NÚRIA: Dijo que un teléfono alemán es territorio alemán, como una embajada pequeñita. Está en esa caja, encendido, hablando con su servidor cada cuarenta minutos.
-    누리아: 독일 전화기는 독일 영토래. 작은 대사관 같은 거라고. 저 상자 안에 켜진 채로 있어. 40분마다 자기 서버랑 통신하면서.
+011. NÚRIA: Dijo que un teléfono alemán es territorio alemán, como una embajada pequeñita. Está en esa caja, encendido, hablando con su servidor cada siete minutos.
+    누리아: 독일 전화기는 독일 영토래. 작은 대사관 같은 거라고. 저 상자 안에 켜진 채로 있어. 7분마다 자기 서버랑 통신하면서.
 
 012. ÁLVARO: ¿Y lo estás siguiendo desde aquí, con esa caja de zapatos? Pensaba que para algo así hacía falta un edificio entero, con antenas en el tejado y cien analistas.
     알바로: 그걸 여기서, 그 신발 상자로 추적하고 있는 거야? 그런 건 지붕에 안테나 달린 건물 하나랑 분석관 백 명은 있어야 하는 줄 알았는데.
@@ -169,7 +169,7 @@
     알바로: 람블라 델 포블레노우는 늘 이래? 도시 안에 마을 하나가 들어앉은 것 같아.
 
 052. NÚRIA: Era un pueblo, nen. El Manchester catalán: chimeneas, sindicatos y niñas de catorce años en los telares. Ahora son oficinas con futbolín y gente que dice "disruptivo".
-    누리아: 원래 마을이었어, 얘. 카탈루냐의 맨체스터. 굴뚝, 노조, 베틀 앞의 열네 살 여자애들. 지금은 탁구대 대신 테이블 축구 있는 사무실에, '파괴적 혁신' 같은 말 하는 사람들뿐이지.
+    누리아: 원래 마을이었어, 얘. 카탈루냐의 맨체스터. 굴뚝, 노조, 베틀 앞의 열네 살 여자애들. 지금은 테이블 축구 게임기 놓인 사무실에, '파괴적 혁신' 같은 말 하는 사람들뿐이지.
 
 053. ÁLVARO: Y fondos de inversión comprando edificios vacíos en el Raval, para que luego nadie pueda pagar el alquiler en el barrio donde nació.
     알바로: 그리고 라발의 빈 건물 사들이는 투자펀드들. 그래 놓고 나면 자기가 태어난 동네에서 아무도 월세를 못 내게 되고.
@@ -294,8 +294,8 @@
 093. LUCÍA: Vale. Pero si me muero en el cuarto piso, que conste que es culpa tuya y de tu trabajo de contar parados.
     루시아: 알았어. 근데 4층에서 나 죽으면, 아빠랑 실업자 세는 아빠 직업 탓인 거 확실히 해 둬.
 
-094. ÁLVARO: Que conste. Lo firmo ante notario si quieres, pero sube ya, que son casi las nueve.
-    알바로: 확실히 해 두지. 원하면 공증까지 받아 줄게. 근데 이제 올라가, 벌써 9시 다 됐어.
+094. ÁLVARO: Que conste. Lo firmo ante notario si quieres, pero sube ya, que ya son más de las ocho.
+    알바로: 확실히 해 두지. 원하면 공증까지 받아 줄게. 근데 이제 올라가, 벌써 8시 넘었어.
 
 095. LUCÍA: Papá, deja las bolsas y siéntate, que tenemos que hablar de una cosa.
     루시아: 아빠, 봉지 내려놓고 앉아. 얘기 좀 해야 돼.

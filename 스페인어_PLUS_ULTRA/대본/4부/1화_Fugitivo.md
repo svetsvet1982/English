@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 1화 · 서사 기능: 4부 도입 — 도망자 알바로, 공동 주인공 로시오의 등장, 남쪽의 돈으로 가는 첫 실마리
-> - 배경: 2027년 7월 27일(화) 밤 마드리드발 카디스행 알비아 열차, 레브리하 근처 산불로 서행(이케르와 선불폰 통화, 검표원) → 7월 28일(수) 바르바테, 항구 뒤 골목의 하숙집(집주인 마리 앙헬레스), 동풍(levante) → 같은 날 밤 23:30 로시오가 문을 두드림, 수갑을 찬 채 밤새 이야기 → 7월 29일(목) 새벽 트라팔가르 등대 쪽으로 해가 뜸(이케르와의 확인 통화, 수갑을 풂)
+> - 배경: 2027년 7월 27일(화) 밤 마드리드발 카디스행 알비아 열차, 레브리하 근처 산불로 서행(이케르와 선불폰 통화, 검표원) → 7월 28일(수) 바르바테, 항구 뒤 골목의 하숙집(집주인 마리 앙헬레스), 동풍(levante) → 같은 날 밤 23:30 로시오가 문을 두드림, 수갑을 찬 채 밤새 이야기 → 7월 29일(목) 새벽 해가 뜨고 멀리 트라팔가르 등대가 보임(이케르와의 확인 통화, 수갑을 풂)
 > - 등장인물: 알바로, 이케르(선불폰), 검표원(REVISOR), 하숙집 주인 마리 앙헬레스(CASERA), 로시오
 > - 난이도: B1+–B2 · 턴 수: 136
 > - 이번 화의 핵심 표현: "orden de busca y captura", "librar", "bastarse solo", "tomar el pelo a alguien", "ganarse algo", "jugársela a alguien", "Si + 접속법 과거완료, 조건법(완료)", "ni que + 접속법 과거완료"
 > - 방언 포인트: 로시오의 안달루시아 구어 *illo, quillo, miarma, chiquillo, qué arte* / 집주인의 *hijo*(손님을 부르는 다정한 호칭) / 알바로의 마드리드 구어 *tío, vale, mola* / 이케르의 *Ni de coña… espera, sí*, *Aúpa* / 카디스 해안 어휘 *levante*(동풍), *almadraba*(참치 정치망), *mojama*(참치 염장 육포), *adobo*(절인 생선 튀김), *goma*(고무 쾌속정)
-> - 문법 포인트(4부: 접속법 과거완료·조건문 3형식): *Si hubieras cogido un avión a Bilbao, mi madre te habría escondido* (019) · *si te hubiera entregado esta mañana, ahora estarías en un calabozo* (058) · *Si ella hubiera tardado un minuto más, tu madre se habría quedado a oscuras* (081) · *Si yo hubiera denunciado a Ignacio en diciembre, el ruso quizá estaría vivo* (093) · *Si no me hubiera cambiado el turno…* (106) · *Ni que lo hubieras ensayado* (116) · *Si me lo hubieras contado tú hace un año, no te habría creído* (117) · *Si Álvaro fuera el topo, yo seguiría en el calabozo* (125)
+> - 문법 포인트(4부: 접속법 과거완료·조건문 3형식): *Si hubieras cogido un avión a Bilbao, mi madre te habría escondido* (019) · *si te hubiera entregado esta mañana, ahora estarías en un calabozo* (058) · *Si ella hubiera tardado un minuto más, tu madre se habría quedado a oscuras* (081) · *Si yo hubiera denunciado a Ignacio en diciembre, el ruso quizá estaría vivo* (093) · *Si no le hubiera cambiado el turno…* (106) · *Ni que lo hubieras ensayado* (116) · *Si me lo hubieras contado tú hace un año, no te habría creído* (117) · *Si Álvaro fuera el topo, yo seguiría en el calabozo* (125)
 > - 복선/연결: 3부 12화 아토차의 편도표에서 이어짐. 이케르(7/26 석방, 정직·마드리드 출국 금지)가 하비에르 로블레스 명의 30만 유로가 5월부터 지브롤터 법인에서 다섯 번에 나눠 들어왔음을 확인 → 3화 지브롤터. 알바로가 남쪽에 온 이유 = 벨라스코 라이터를 각인한, 지금은 없는 카디스 보석상과 라 비냐 출생 → 3·4화 소토마요르. 로시오의 동료 후안·미게(2024년 2월 바르바테 항, 허구의 인물). 작년부터 '정리된' 나르코란차 사업과 알헤시라스로 가는 과일 냉동 트럭 → 1부의 "Proyecto Algeciras" → 2화.
 
 ---
@@ -49,7 +49,7 @@
 011. IKER: ¿Ni Lucía? Gato, si se entera de que yo lo tengo antes que ella, me mata. Y con razón.
     이케르: 루시아도요? 가토, 걔가 자기보다 제가 먼저 받았다는 거 알면 저 죽어요. 그것도 당연히.
 
-012. ÁLVARO: Lucía me pidió que no le dijera adónde iba, para no tener que mentir si le preguntaban. Tiene dieciséis años y más cabeza que yo, que ya es decir poco.
+012. ÁLVARO: Lucía me pidió que no le dijera adónde iba, para no tener que mentir si le preguntaban. Tiene dieciséis años y más cabeza que yo, que tampoco es decir mucho.
     알바로: 루시아가 어디 가는지 말하지 말랬어. 누가 물어봐도 거짓말 안 하게. 열여섯 살인데 나보다 머리가 좋아. 하긴 그게 대단한 건 아니지만.
 
 013. IKER: ¿Y adónde vas? Bueno, mejor no me lo digas. Dime solo si hace calor.
@@ -245,7 +245,7 @@
     로시오: 장관 일곱 명? 그게 텔레비전에 안 나왔어? 나왔으면 기억할 텐데.
 
 077. ÁLVARO: Salió que lo había resuelto otra gente. La que lo resolvió de verdad, una chica de Poblenou que odia al CNI, tiene ahora su nombre borrado de un informe oficial.
-    알바로: 다른 사람들이 해결했다고 나왔지. 진짜로 해결한 건 CNI를 싫어하는 포블레노우의 친구인데, 지금은 공식 보고서에서 이름이 지워졌어.
+    알바로: 다른 사람들이 해결했다고 나왔지. 진짜로 해결한 건 CNI를 싫어하는 포블레노우의 한 여자인데, 지금은 공식 보고서에서 이름이 지워졌어.
 
 078. ROCÍO: Eso me suena. Aquí pasa igual: el alijo lo coge un guardia y la foto se la hace un ministro.
     로시오: 어디서 많이 들어 본 얘기네. 여기도 똑같아. 마약은 대원이 잡고, 사진은 장관이 찍어.
@@ -256,7 +256,7 @@
 080. ROCÍO: Yo estaba de guardia esa noche. Me pasé la madrugada pensando en mi madre y en la máquina que la ayuda a respirar.
     로시오: 그날 밤 나 근무였어. 새벽 내내 우리 엄마랑, 엄마 숨 쉬게 도와주는 기계 생각만 했어.
 
-081. ÁLVARO: No se extendió porque una ingeniera ucraniana cortó las líneas a mano. Si ella hubiera tardado un minuto más, tu madre se habría quedado a oscuras, como media España.
+081. ÁLVARO: No se extendió porque una ingeniera ucraniana cortó las líneas a mano. Si ella hubiera tardado un minuto más, tu madre se habría quedado a oscuras, y media España con ella.
     알바로: 안 번진 건 우크라이나 엔지니어 하나가 손으로 선로를 끊어서야. 그 사람이 1분만 늦었으면 너희 어머니도 스페인 반쪽이랑 같이 어둠 속에 있었을 거야.
 
 082. ROCÍO: Pues en Barbate le debemos una. ¿Y tú qué pintas en todo eso? Porque la tele dice que el topo eras tú.
@@ -331,7 +331,7 @@
 105. ÁLVARO: ¿Tú estabas allí esa noche? ¿En el puerto, con ellos?
     알바로: 그날 밤 너도 거기 있었어? 항구에, 그 사람들이랑?
 
-106. ROCÍO: Tenía que estar. Le cambié el turno a Migue porque era el cumpleaños de mi madre. Si no me hubiera cambiado el turno, a lo mejor la del cementerio sería yo, y él estaría aquí contigo.
+106. ROCÍO: Tenía que estar. Le cambié el turno a Migue porque era el cumpleaños de mi madre. Si no le hubiera cambiado el turno, a lo mejor la del cementerio sería yo, y él estaría aquí contigo.
     로시오: 있어야 했지. 엄마 생일이라서 미게랑 근무를 바꿨거든. 내가 근무를 안 바꿨으면, 어쩌면 묘지에 있는 건 나고, 지금 너랑 여기 있는 건 걔였을 거야.
 
 107. ÁLVARO: O estaríais vivos los dos. No se sabe.
@@ -349,7 +349,7 @@
 111. ÁLVARO: ¿Y qué pintan esas lanchas con Velasco?
     알바로: 그래서 그 쾌속정들이 벨라스코랑 무슨 상관인데?
 
-112. ROCÍO: No lo sé. Pero desde el año pasado algo ha cambiado. Ya no hay peleas entre clanes, los pilotos cobran puntuales y los fardos no se quedan en la marisma: se los llevan camiones frigoríficos de fruta. Como si alguien hubiera puesto orden.
+112. ROCÍO: No lo sé. Pero desde el año pasado algo ha cambiado. Ya no hay peleas entre clanes, los pilotos cobran puntualmente y los fardos no se quedan en la marisma: se los llevan camiones frigoríficos de fruta. Como si alguien hubiera puesto orden.
     로시오: 몰라. 근데 작년부터 뭔가 달라졌어. 조직끼리 싸움도 없고, 조종사들은 꼬박꼬박 돈 받고, 마약 꾸러미는 늪지에 안 남아. 과일 냉동 트럭들이 싣고 가. 누가 질서를 잡아 놓은 것처럼.
 
 113. ÁLVARO: ¿Camiones de fruta? ¿Y hacia dónde van esos camiones?
@@ -367,8 +367,8 @@
 117. ÁLVARO: Ojalá. Si me lo hubieras contado tú hace un año, no te habría creído.
     알바로: 그랬으면 좋겠다. 1년 전에 네가 이 얘길 했으면 난 안 믿었을 거야.
 
-118. ROCÍO: Está clareando. Mira, el sol sale por ahí, detrás del faro de Trafalgar, como si no hubiera pasado nada. Dame tu móvil de prepago: voy a llamar al único número guardado.
-    로시오: 날 밝는다. 봐, 해가 저기 트라팔가르 등대 뒤로 떠. 아무 일도 없었다는 듯이. 선불폰 줘. 저장된 딱 하나 있는 번호에 걸어 볼 거야.
+118. ROCÍO: Está clareando. Mira, el sol sale por detrás del pueblo y allí a lo lejos ya se ve el faro de Trafalgar, como si no hubiera pasado nada. Dame tu móvil de prepago: voy a llamar al único número guardado.
+    로시오: 날 밝는다. 봐, 동네 뒤로 해가 뜨고, 저 멀리 트라팔가르 등대도 보여. 아무 일도 없었다는 듯이. 선불폰 줘. 저장된 딱 하나 있는 번호에 걸어 볼 거야.
 
 119. ÁLVARO: ¿Para qué? Si es quien creo, te va a contestar medio dormido.
     알바로: 왜? 내 생각이 맞으면 반쯤 잠든 목소리로 받을 텐데.
@@ -412,8 +412,8 @@
 132. ROCÍO: Te suelto, que no es lo mismo que creerte. Illo, si me mientes, te tiro al mar. Y aquí el mar no perdona.
     로시오: 풀어 주는 거야. 믿는 거랑은 달라. 얘, 나한테 거짓말하면 바다에 던져 버린다. 그리고 여기 바다는 봐주는 거 없어.
 
-133. ÁLVARO: Te creo, aunque no sepa nadar. ¿Y ahora qué hago? ¿Me voy?
-    알바로: 믿어. 헤엄은 못 치지만. 그럼 이제 뭐 해? 나 가?
+133. ÁLVARO: Te creo, y no pienso comprobar si perdona o no. ¿Y ahora qué hago? ¿Me voy?
+    알바로: 믿어. 봐주는지 안 봐주는지 확인해 볼 생각도 없고. 그럼 이제 뭐 해? 나 가?
 
 134. ROCÍO: Tú no vas a ningún sitio solo, con esa cara y esos zapatos. Hoy duermes, que yo tengo turno de mañana. Y le dices a Mari Ángeles que soy tu prima, que en este pueblo todo el mundo es primo de alguien.
     로시오: 그 얼굴에 그 구두로 혼자는 어디도 못 가. 오늘은 자. 난 오전 근무 있으니까. 그리고 마리 앙헬레스한테 내가 네 사촌이라고 해. 이 동네에선 다들 누군가의 사촌이니까.
@@ -431,7 +431,7 @@
 - **orden de busca y captura** — 수배령 / "¿agente del CNI con orden de busca y captura?" (046)
 - **bastarse solo/a** — 혼자서도 충분하다 / "Yo sola me basto." (050)
 - **librar** — (근무가) 비번이다, 쉬는 날이다 / "Porque hoy libro." (058)
-- **Si + 접속법 과거완료, 조건법** — 과거 가정 → 현재 결과 / "si te hubiera entregado esta mañana, ahora estarías en un calabozo de Cádiz" (058), "Si no me hubiera cambiado el turno, a lo mejor la del cementerio sería yo" (106)
+- **Si + 접속법 과거완료, 조건법** — 과거 가정 → 현재 결과 / "si te hubiera entregado esta mañana, ahora estarías en un calabozo de Cádiz" (058), "Si no le hubiera cambiado el turno, a lo mejor la del cementerio sería yo" (106)
 - **Si + 접속법 과거완료, 조건법 완료** — 과거 사실의 반대(조건문 3형식) / "Si hubieras cogido un avión a Bilbao, mi madre te habría escondido" (019), "Si ella hubiera tardado un minuto más, tu madre se habría quedado a oscuras" (081)
 - **ganarse algo** — ~을 받을 만하다, 얻어 내다 / "una todavía no te la has ganado" (062), "Te la has ganado, más o menos." (096)
 - **qué pintas tú en…** — 넌 거기서 뭐 하는 사람이야(무슨 역할이야) / "¿Y tú qué pintas en todo eso?" (082)

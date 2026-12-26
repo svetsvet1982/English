@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 10화 · 서사 기능: 탈출과 해독 — 공격 시각·목적 확정, 적의 협박으로 긴장 최고조
-> - 배경: 2027년 7월 15일(목) 0시~1시 반 Monegros Data Campus C-4동 → 울타리 → 송전선 철탑 아래 작업로를 따라 불 끈 채 달리는 차 → 7월 16일(금) 오후 레케나 근교 포도밭 사이 클리멘트 삼촌의 시골집 → 7월 20일(화) 아침 옥사나의 휴대전화(율리아의 전화) → 7월 22일(목) 밤 10시 반 베니마클레트 옥사나의 셋방. 밤에도 30도가 넘는 열대야.
+> - 배경: 2027년 7월 15일(목) 0시~1시 반 Monegros Data Campus C-4동 → 울타리 → 송전선 철탑 아래 작업로를 따라 불 끈 채 달리는 차 → 7월 15일(목) 새벽 레케나 근교 포도밭 사이 클리멘트 삼촌의 시골집 → 7월 20일(화) 아침 옥사나의 휴대전화(율리아의 전화) → 7월 22일(목) 밤 10시 반 베니마클레트 옥사나의 셋방. 밤에도 30도가 넘는 열대야.
 > - 등장인물: 알바로, 오리올, 옥사나, 누리아(이어폰·화상), 캠퍼스 경비원(VIGILANTE), 클리멘트, 율리아(전화), 소로킨(전화)
 > - 난이도: B1+–B2 · 턴 수: 140
 > - 이번 화의 핵심 표현: "el interruptor del hombre muerto", "a mano", "por si acaso", "en punto", "cambiar el turno", "apartarse", "estar en el lado equivocado", "dé lo que dé / diga lo que diga"
 > - 방언 포인트: 클리멘트의 발렌시아식 감탄 *xe, redéu, chiquet* / 오리올의 카탈루냐어 *Déu meu, Mare de Déu, Ja ho sé, Moltes gràcies* / 알바로의 *joder, andando, vale* / 옥사나는 이제 알바로와 오리올에게 *tú*, 소로킨은 끝까지 *usted*와 "ingeniera" / 율리아의 애칭 *Oksanka*(9화)
-> - 문법 포인트(3부: 조건법·접속법 과거): *En una recta así nos verían desde Zaragoza* (030), *Si no fueras tan peligrosa…, te pediría matrimonio* (039), *Si me lo pidieras, te diría que primero aprendas…* (040), *Si mañana se fuera la luz… y todos los periódicos dijeran…, ¿quién buscaría…?* (084), *Si no la hubiera firmado, quizá… no lo habría encontrado* (088), *Si le pasara algo a Yulia…* (129)
+> - 문법 포인트(3부: 조건법·접속법 과거): *En una recta así nos verían desde Zaragoza* (030), *Si no fueras tan peligrosa…, te pediría matrimonio* (039), *Si me lo pidieras, te diría que primero aprendieras…* (040), *Si mañana se fuera la luz… y todos los periódicos dijeran…, ¿quién buscaría…?* (084), *Si no la hubiera firmado, quizá… no lo habría encontrado* (088), *Si le pasara algo a Yulia…* (129)
 > - 복선/연결: 9화 마지막 오리올의 "No soy el único ingeniero aquí"를 받아 시작 — 다른 엔지니어 **글레브**는 7/10 사본을 들고 "바다 가까이"로 떠났고, 모네그로스 노드는 중계기일 뿐(047). '죽은 자의 스위치'(049): 노드가 7분 넘게 침묵하면 자동 발동 → 노드를 끌 수 없다. 7분 간격 신호 속의 카운트다운 → **7/23(금) 21:00**(067). 아탈라야의 보고서 「La red frágil」와 7/24자 보도자료 일곱 건(079) → 12화 벨라스코의 TV 인터뷰. 옥사나의 수동 계통 분리 계획(091~095) → 11화. 소로킨이 옥사나의 근무 변경과 클리멘트의 경호까지 안다 → 12화 산티(내부 유출).
 
 ---
@@ -77,7 +77,7 @@
     알바로: 젠장, 무슨 경기장 같네. 뛰어, 오리올. 멧돼지 구멍 저기 있어.
 
 021. ORIOL: El hombro… Con el brazo así no puedo pasar por debajo, me lo dislocaron cuando intenté escaparme.
-    오리올: 어깨가… 팔이 이래서 밑으로 못 지나가겠어요. 도망치려다 탈구됐거든요.
+    오리올: 어깨가… 팔이 이래서 밑으로 못 지나가겠어요. 도망치려다가 저 사람들한테 탈구됐거든요.
 
 022. ÁLVARO: Dame la mano, que te paso yo por debajo. A la de tres: uno, dos…
     알바로: 손 줘. 내가 밑으로 끌어 줄게. 셋에 간다. 하나, 둘…
@@ -110,7 +110,7 @@
     알바로: 그럼 도로로는 안 가. 쇼윈도 앞을 산책하는 거나 마찬가지니까.
 
 032. OKSANA: No. Vamos por la línea. Debajo de las torres de alta tensión hay una pista de servicio, y yo tengo cada torre en la cabeza.
-    옥사나: 응. 송전선 따라가. 고압 철탑 밑으로 작업로가 있고, 철탑 하나하나가 다 내 머릿속에 있어.
+    옥사나: 안 가. 송전선 따라가. 고압 철탑 밑으로 작업로가 있고, 철탑 하나하나가 다 내 머릿속에 있어.
 
 033. ORIOL: ¿Sin luces? ¿Por el campo, de noche y con esa camioneta detrás de nosotros?
     오리올: 불도 안 켜고요? 들판으로요? 밤에, 저 승합차가 뒤에 붙어 있는데요?
@@ -133,7 +133,7 @@
 039. ÁLVARO: Ingeniera, si no fueras tan peligrosa con un reglamento en la mano, te pediría matrimonio.
     알바로: 엔지니어 선생, 네가 규정집 들고 그렇게 위험하지만 않았어도 청혼했을 거야.
 
-040. OKSANA: Si me lo pidieras, te diría que primero aprendas una canción entera.
+040. OKSANA: Si me lo pidieras, te diría que primero aprendieras una canción entera.
     옥사나: 청혼하면, 노래 하나부터 끝까지 외워 오라고 할 거야.
 
 041. ORIOL: ¿Ustedes dos siempre son así? Porque yo estoy temblando y ustedes hablan de bodas.
@@ -149,7 +149,7 @@
     알바로: 다른 사람 누구? 지금까지 두 번째 엔지니어 얘기는 아무도 안 했잖아.
 
 045. ORIOL: Gleb. Un ingeniero ruso de unos sesenta años, muy educado. Trabajó en centrales soviéticas antes de que yo naciera. Él escribió lo que FONAMENTS tenía que hacer; yo solo tenía que hacer que funcionara.
-    오리올: 글레브요. 예순쯤 된 러시아 엔지니어인데, 아주 예의 바른 사람이에요. 제가 태어나기도 전에 소련 발전소에서 일했대요. 폰아멘츠가 뭘 할지는 그 사람이 썼고, 저는 그게 돌아가게만 하면 됐어요.
+    오리올: 글레브요. 예순쯤 된 러시아 엔지니어인데, 아주 예의 바른 사람이에요. 제가 태어나기도 전에 소련 발전소에서 일했대요. 포나멘츠가 뭘 할지는 그 사람이 썼고, 저는 그게 돌아가게만 하면 됐어요.
 
 046. OKSANA: ¿Y dónde está ahora ese Gleb? Porque si él escribió el plan, él es la clave de todo.
     옥사나: 그럼 그 글레브는 지금 어디 있어? 계획을 그 사람이 썼다면, 그 사람이 모든 것의 열쇠잖아.
@@ -161,7 +161,7 @@
     누리아: 그래서 그 사람이 없는데도 신호가 계속 모네그로스에서 나왔던 거야. 거울이었어, 가토. 우린 C-4를 보면서 글레브가 보여 주고 싶은 것만 본 거야.
 
 049. ORIOL: Y hay algo peor. Si el nodo de Monegros se calla más de siete minutos, FONAMENTS lo entiende como un ataque y dispara solo. Lo llamaban el interruptor del hombre muerto.
-    오리올: 더 나쁜 것도 있어요. 모네그로스 노드가 7분 넘게 조용하면, 폰아멘츠는 그걸 공격으로 받아들이고 혼자 발동해요. '죽은 자의 스위치'라고 불렀어요.
+    오리올: 더 나쁜 것도 있어요. 모네그로스 노드가 7분 넘게 조용하면, 포나멘츠는 그걸 공격으로 받아들이고 혼자 발동해요. '죽은 자의 스위치'라고 불렀어요.
 
 050. ÁLVARO: O sea, que si mañana mandamos a la Guardia Civil a apagar esas máquinas…
     알바로: 그러니까 내일 과르디아 시빌을 보내서 저 기계들을 끄면…
@@ -200,7 +200,7 @@
     오리올: 할머니 것도 아닌 제라늄에요. 할머니 집도 아닌 발코니에서.
 
 062. NÚRIA: Ahora sí lo son. Los compró ella en Sant Cugat. Dice que, si vuelves, se los llevará a Barcelona.
-    누리아: 이젠 할머니 거야. 산 쿠가트에서 직접 사셨어. 네가 돌아오면 바르셀로나로 가져가겠대.
+    누리아: 이젠 할머니 거야. 산트 쿠가트에서 직접 사셨어. 네가 돌아오면 바르셀로나로 가져가겠대.
 
 063. ORIOL: Si vuelvo. Después de lo que he hecho, ni siquiera sé si me dejarán volver.
     오리올: 돌아간다면요. 제가 한 짓을 생각하면, 돌아가게 해 줄지도 모르겠어요.
@@ -223,14 +223,14 @@
 069. CLIMENT: ¿Claro? A mí no me parece nada claro. ¿Por qué precisamente a las nueve y no de madrugada?
     클리멘트: 그렇겠지? 난 하나도 안 그런데. 왜 하필 아홉 시야? 새벽도 아니고.
 
-070. OKSANA: Porque en julio, a las nueve, el sol baja. Los paneles solares dejan de producir en pocos minutos, pero el aire acondicionado de cuarenta millones de personas sigue encendido. Es el momento más frágil del día.
-    옥사나: 7월엔 아홉 시에 해가 지니까. 태양광 패널은 몇 분 만에 발전을 멈추는데, 4천만 명의 에어컨은 계속 켜져 있어. 하루 중 제일 약한 순간이야.
+070. OKSANA: Porque en julio, a las nueve, el sol baja. Los paneles solares dejan de producir en pocos minutos, pero el aire acondicionado de casi cincuenta millones de personas sigue encendido. Es el momento más frágil del día.
+    옥사나: 7월엔 아홉 시에 해가 지니까. 태양광 패널은 몇 분 만에 발전을 멈추는데, 5천만 명 가까운 사람들의 에어컨은 계속 켜져 있어. 하루 중 제일 약한 순간이야.
 
 071. ORIOL: Gleb lo llamaba "el crepúsculo". Lo decía en ruso, pero siempre lo traducía, como si le gustara cómo sonaba en castellano.
     오리올: 글레브는 그걸 '황혼'이라고 불렀어요. 러시아어로 말하고는 꼭 번역해 줬어요. 스페인어로 들리는 소리가 마음에 든다는 듯이요.
 
 072. ÁLVARO: ¿Y qué hace exactamente FONAMENTS en el crepúsculo? Explícamelo como si yo fuera de Usera.
-    알바로: 그럼 폰아멘츠는 황혼에 정확히 뭘 하는데? 우세라 출신한테 설명하듯이 말해 봐.
+    알바로: 그럼 포나멘츠는 황혼에 정확히 뭘 하는데? 우세라 출신한테 설명하듯이 말해 봐.
 
 073. ORIOL: Manda órdenes falsas a las subestaciones de la costa. Pequeñas, muy pequeñas. Como un niño que empuja un columpio en el momento justo.
     오리올: 해안 변전소들에 가짜 명령을 보내요. 작은 거요, 아주 작은 거. 그네를 딱 맞는 순간에 미는 아이처럼요.
@@ -251,7 +251,7 @@
     오리올: 한 번 봤어. 글레브가 내가 보는 줄 모르고 열었거든. 이미 다 써 놓은 보도자료들이었어.
 
 079. NÚRIA: Siete notas, fechadas el veinticuatro de julio. "El modelo renovable deja a España a oscuras." Y un informe de sesenta páginas: "La red frágil". En la última página, un logo pequeño con dos columnas.
-    누리아: 보도자료 일곱 건, 날짜는 7월 24일. "재생에너지 모델이 스페인을 어둠에 빠뜨렸다." 그리고 60쪽짜리 보고서 「취약한 송전망」. 마지막 쪽에 기둥 두 개짜리 작은 로고.
+    누리아: 보도자료 일곱 건, 날짜는 7월 24일. "재생에너지 모델이 스페인을 어둠에 빠뜨렸다." 그리고 60쪽짜리 보고서 「취약한 전력망」. 마지막 쪽에 기둥 두 개짜리 작은 로고.
 
 080. ÁLVARO: Atalaya.
     알바로: 아탈라야.
@@ -280,8 +280,8 @@
 088. OKSANA: La conexión de ese campus a la red. En enero. Si no la hubiera firmado, quizá Gleb habría tenido que buscar otro sitio. Y quizá no lo habría encontrado.
     옥사나: 그 캠퍼스를 송전망에 연결하는 거. 1월에. 내가 서명하지 않았다면 글레브는 다른 데를 찾아야 했을지도 몰라. 그리고 못 찾았을지도 모르고.
 
-089. ÁLVARO: Basta de "si hubiera", que con eso no se para ningún apagón. Tenemos siete días, Oksana, así que dime cómo se para esto, y dímelo con números.
-    알바로: '했더라면'은 그만. 그걸로 막을 수 있는 정전은 없어. 7일 남았어, 옥사나. 그러니까 이걸 어떻게 멈추는지 말해 줘. 숫자로.
+089. ÁLVARO: Basta de "si hubiera", que con eso no se para ningún apagón. Tenemos ocho días, Oksana, así que dime cómo se para esto, y dímelo con números.
+    알바로: '했더라면'은 그만. 그걸로 막을 수 있는 정전은 없어. 8일 남았어, 옥사나. 그러니까 이걸 어떻게 멈추는지 말해 줘. 숫자로.
 
 090. NÚRIA: Desde fuera, no se puede. Si toco el nodo, salta el hombre muerto. Si no lo toco, salta el veintitrés.
     누리아: 밖에선 못 해. 노드를 건드리면 죽은 자의 스위치가 터지고, 안 건드리면 23일에 터져.
@@ -311,7 +311,7 @@
     알바로: 본부는? 아리에타한테 전화해서 이걸 다 말하면…
 
 099. NÚRIA: Si llamas a Arrieta, el papel le llega a quien tú sabes antes de que ella cuelgue. Y Gleb cambia la hora.
-    누리아: 아리에타한테 전화하면, 그녀가 끊기도 전에 그 서류가 너도 아는 그 사람한테 가. 그리고 글레브는 시간을 바꾸겠지.
+    누리아: 아리에타한테 전화하면, 아리에타가 끊기도 전에 그 서류가 너도 아는 그 사람한테 가. 그리고 글레브는 시간을 바꾸겠지.
 
 100. ÁLVARO: Pues no llamo a nadie hasta que sepamos quién lee los papeles de la Casa. Nos tenemos a nosotros, que no es poco. Y a un pollo al horno.
     알바로: 그럼 본부 서류를 누가 읽는지 알 때까지 아무한테도 전화 안 해. 우리한텐 우리가 있잖아, 그게 적은 게 아니야. 그리고 오븐 통닭도.
@@ -395,7 +395,7 @@
     소로킨: 그리고 친구분 로블레스 씨한테도 안부 전해 주세요. 진짜 이름이 뭐든 간에요. 숨소리가 들리네요. 마드리드 남자처럼 숨을 쉬시는군요.
 
 127. ÁLVARO: Respiro como un hombre que le va a encontrar, Sorokin.
-    알바로: 당신을 찾아낼 남자처럼 숨 쉬는 거야, 소로킨.
+    알바로: 당신을 찾아낼 남자처럼 숨 쉬는 겁니다, 소로킨.
 
 128. SOROKIN: Seguro que sí. Pero no esta semana. Esta semana, señor Robles, usted está en el lado equivocado del calendario.
     소로킨: 물론 그러시겠죠. 하지만 이번 주는 아닙니다. 이번 주엔, 로블레스 씨, 당신은 달력의 잘못된 쪽에 서 계세요.
@@ -403,8 +403,8 @@
 129. OKSANA: Si le pasara algo a Yulia, le juro que…
     옥사나: 율리아한테 무슨 일이 생기면, 맹세컨대…
 
-130. SOROKIN: No le va a pasar nada. Eso depende solo de usted. Mañana tiene turno de tarde en Paterna, ¿no? Qué casualidad. Lo cambió el lunes.
-    소로킨: 아무 일도 없을 겁니다. 그건 전적으로 엔지니어님한테 달렸어요. 내일 파테르나에서 오후 근무시죠? 우연이네요. 월요일에 바꾸셨던데.
+130. SOROKIN: No le va a pasar nada. Eso depende solo de usted. Mañana tiene turno de tarde en Paterna, ¿no? Qué casualidad. Lo cambió el lunes de la semana pasada.
+    소로킨: 아무 일도 없을 겁니다. 그건 전적으로 엔지니어님한테 달렸어요. 내일 파테르나에서 오후 근무시죠? 우연이네요. 지난주 월요일에 바꾸셨던데.
 
 131. OKSANA: ¿Cómo sabe eso? Ese cambio solo lo vieron mi jefe y la aplicación de turnos.
     옥사나: 그걸 어떻게 알아요? 그 변경은 우리 팀장이랑 근무 앱밖에 못 봤는데.
@@ -418,8 +418,8 @@
 134. SOROKIN: Nada. Esa es la belleza. Solo le pido que no haga nada. Que se siente en su silla, que mire sus pantallas y que, cuando vea lo que va a ver, piense en una flor amarilla.
     소로킨: 아무것도요. 그게 아름다운 점이죠. 아무것도 하지 말아 달라는 것뿐입니다. 의자에 앉아서 화면을 보시다가, 보게 될 것을 보시거든 노란 꽃 한 송이를 떠올리세요.
 
-135. OKSANA: Detrás de esas pantallas hay cuarenta millones de personas.
-    옥사나: 그 화면 뒤엔 4천만 명이 있어요.
+135. OKSANA: Detrás de esas pantallas hay casi cincuenta millones de personas.
+    옥사나: 그 화면 뒤엔 5천만 명 가까운 사람이 있어요.
 
 136. SOROKIN: Y una sola detrás de la puerta de la sexta planta. Las matemáticas del corazón no son las de la red, ingeniera. Usted lo aprendió en Járkov.
     소로킨: 그리고 6층 문 뒤엔 단 한 사람이 있죠. 마음의 수학은 송전망의 수학과 다릅니다, 엔지니어님. 하르키우에서 배우셨잖아요.

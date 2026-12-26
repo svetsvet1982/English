@@ -61,10 +61,10 @@
     이케르: 들어 봐요, 나이절이라는 사람 알아봤어요. 영국 측 연락관 22년, 흠 하나 없어요.
 
 016. ÁLVARO: Nadie está tan limpio. Ni tú, que tienes una gata que se llama Txapela.
-    알바로: 그렇게 깨끗한 사람은 없어. 너도 아니고. 고양이 이름이 착스펠라인 놈이.
+    알바로: 그렇게 깨끗한 사람은 없어. 너도 아니고. 고양이 이름이 차펠라인 놈이.
 
 017. IKER: Txapela es lo más limpio que hay en mi vida, que conste. Y otra cosa: si hubieras entrado por el puerto, ya te habrían reconocido. Allí sí hay cámaras con reconocimiento facial.
-    이케르: 착스펠라가 제 인생에서 제일 깨끗한 존재거든요, 분명히 해 두죠. 그리고 하나 더요. 항구로 들어갔으면 벌써 걸렸을 거예요. 거긴 진짜 안면 인식 카메라가 있거든요.
+    이케르: 차펠라가 제 인생에서 제일 깨끗한 존재거든요, 분명히 해 두죠. 그리고 하나 더요. 항구로 들어갔으면 벌써 걸렸을 거예요. 거긴 진짜 안면 인식 카메라가 있거든요.
 
 018. ÁLVARO: Por eso hemos venido andando, como los turistas sin dinero. Si hubiera sabido lo del puerto, anoche no habría pasado tanto miedo pensando en el ferry.
     알바로: 그래서 걸어온 거야, 돈 없는 관광객처럼. 항구 얘기 알았으면 어젯밤 페리 생각하면서 그렇게 겁먹진 않았을 텐데.
@@ -117,8 +117,8 @@
 034. NIGEL: Yes, from the fishermen. Primero, una cosa clara: officially, usted no está aquí. Es un fantasma con barba.
     나이절: 네, 어부들한테 배웠어요. 먼저 하나 분명히 하죠. 공식적으로 당신은 여기 없어요. 수염 난 유령이에요.
 
-035. ÁLVARO: Lo de fantasma ya lo llevo bien, después de dos semanas durmiendo en pensiones. Lo de la barba, peor: me pica hasta en sueños.
-    알바로: 유령은 이제 익숙해요. 2주째 하숙집 전전하다 보니. 수염이 더 힘들어요. 자면서도 가려워요.
+035. ÁLVARO: Lo de fantasma ya lo llevo bien, después de diez días durmiendo en pensiones. Lo de la barba, peor: me pica hasta en sueños.
+    알바로: 유령은 이제 익숙해요. 열흘째 하숙집 전전하다 보니. 수염이 더 힘들어요. 자면서도 가려워요.
 
 036. NIGEL: My office knows there is a warrant for you in Spain. Una orden de busca… de búsqueda. Y si alguien me pregunta, yo he tomado café con Rocío y su primo triste.
     나이절: 우리 사무실도 스페인에서 당신한테 영장 나온 거 알아요. 수배… 수배령이요. 누가 물으면, 난 로시오랑 그 우울한 사촌이랑 커피 마신 거예요.
@@ -153,7 +153,7 @@
 046. NIGEL: Nordlicht. Yes, I know. Londres también lo sabe. Y Londres está muy… embarrassed. ¿Embarazada? No, no, eso es otra cosa.
     나이절: 노르트리히트. 네, 알아요. 런던도 알아요. 그리고 런던은 지금 아주… 창피해요. 임신했다? 아니, 아니, 그건 다른 거죠.
 
-047. ROCÍO: Avergonzada, Nigel. Embarazada es lo que se pone mi prima cada dos años.
+047. ROCÍO: Avergonzada, Nigel. Embarazada es como se queda mi prima cada dos años.
     로시오: '창피하다'야, 나이절. 임신은 우리 사촌 언니가 2년마다 하는 거고.
 
 048. NIGEL: Avergonzada, right. Con el acuerdo, Gibraltar tiene que demostrar que no es un paraíso de empresas fantasma.
@@ -174,7 +174,7 @@
 053. ROCÍO: Y ese alguien eres tú.
     로시오: 그 누가 너고.
 
-054. NIGEL: That someone is me. Mañana por la noche, two hours, y nadie puede saber que habéis tocado nada.
+054. NIGEL: That someone is me. Mañana por la noche, two hours, y nadie puede saber que han tocado nada.
     나이절: 그 누가 저예요. 내일 밤, 두 시간. 두 분이 뭘 만졌다는 걸 아무도 몰라야 해요.
 
 055. ÁLVARO: ¿Y qué quiere a cambio? Nadie hace inventarios gratis.
@@ -249,8 +249,8 @@
 078. ROCÍO: Toma. Pesa como un ancla. ¿Qué son todas estas facturas?
     로시오: 여기. 닻처럼 무겁네. 이 송장들은 다 뭐야?
 
-079. ÁLVARO: "Servicios de consultoría de riesgos." Cliente: Tequila Tres Lunas, Jalisco. Cliente: Verde Michoacán. Cliente: Construcciones Albar. Esto es México, Rocío. Mi primer caso entero, metido en un sótano.
-    알바로: "리스크 컨설팅 서비스." 고객: 테킬라 트레스 루나스, 할리스코. 고객: 베르데 미초아칸. 고객: 콘스트루시오네스 알바르. 이거 멕시코야, 로시오. 내 첫 사건이 통째로 지하실에 들어 있어.
+079. ÁLVARO: "Servicios de consultoría de riesgos." Cliente: Tequila Tres Lunas, Jalisco. Cliente: Verde Michoacán. Cliente: Construcciones Albar. Esto es México, Rocío. Mi caso de octubre entero, metido en un sótano.
+    알바로: "리스크 컨설팅 서비스." 고객: 테킬라 트레스 루나스, 할리스코. 고객: 베르데 미초아칸. 고객: 콘스트루크시오네스 알바르. 이거 멕시코야, 로시오. 작년 10월 내 사건이 통째로 지하실에 들어 있어.
 
 080. ROCÍO: Sigue. Hay más debajo.
     로시오: 계속해. 밑에 더 있어.
@@ -274,7 +274,7 @@
     로시오: 이거 봐. 알헤시라스 회사로 매달 송금. "냉동 물류." 3만, 4만, 12월엔 6만.
 
 087. ÁLVARO: El Proyecto Algeciras. El almacén de aguacates que nunca vio un aguacate. Catorce millones en facturas falsas en dieciocho meses, y ahora resulta que también pagaba la gasolina del Estrecho.
-    알바로: 프로옉토 알헤시라스. 아보카도 한 알 구경도 못 한 아보카도 창고. 18개월 동안 허위 송장으로 1,400만인데, 알고 보니 해협 기름값까지 대고 있었네.
+    알바로: 프로젝트 알헤시라스. 아보카도 한 알 구경도 못 한 아보카도 창고. 18개월 동안 허위 송장으로 1,400만인데, 알고 보니 해협 기름값까지 대고 있었네.
 
 088. ROCÍO: Aquí lo que se enfría no son aguacates. Es lo que dijo Paco: los pagos vienen de la Roca. Con este dinero se pagan las gomas, los motores, la gasolina y los chavales que las pilotan.
     로시오: 거기서 식히는 건 아보카도가 아니지. 파코 말 그대로야. 돈은 바위에서 나온다. 이 돈으로 쾌속정이랑 엔진이랑 기름이랑, 그거 모는 애들까지 다 사는 거야.
@@ -351,7 +351,7 @@
 112. ÁLVARO: ¿Quién ha entrado dos veces este mes, Nigel? ¿Ladrones o gente de Atalaya?
     알바로: 이번 달에 두 번 들어온 게 누구예요, 나이절? 도둑이에요, 아탈라야 사람들이에요?
 
-113. NIGEL: I don't know. Pero si yo hubiera sabido que alguien más buscaba estas cajas, no os habría traído aquí. Go. Mañana hablamos.
+113. NIGEL: I don't know. Pero si yo hubiera sabido que alguien más buscaba estas cajas, no los habría traído aquí. Go. Mañana hablamos.
     나이절: 몰라요. 근데 다른 누가 이 상자들을 찾고 있다는 걸 알았으면 두 분을 여기 안 데려왔을 거예요. 가요. 내일 얘기해요.
 
 114. ROCÍO: Calle de la Palma, en plena Viña. Si tu Velasco nació aquí, se crio oliendo a pescaíto frito y a carnaval.
@@ -372,8 +372,8 @@
 119. ÁLVARO: Gracias. Usted tenía una joyería en la calle Compañía, ¿verdad? Joyería Sotomayor. Un analista de Madrid la encontró en un registro mercantil de mil novecientos ochenta y nueve.
     알바로: 감사합니다. 콤파니아 거리에서 보석상 하셨죠? 호예리아 소토마요르. 마드리드의 분석관이 1989년 상업 등기부에서 찾아냈어요.
 
-120. SOTOMAYOR: La tenía mi padre, que en paz descanse. Yo grababa. Cuarenta años con el buril en la mano, chiquillo, hasta que la vista me dijo "hasta aquí". Cerramos en el ochenta y nueve.
-    소토마요르: 우리 아버지 가게였지, 하늘에서 편히 쉬시길. 난 각인을 했고. 사십 년을 조각칼 쥐고 살았네, 젊은이. 눈이 "여기까지"라고 할 때까지. 89년에 문 닫았지.
+120. SOTOMAYOR: La tenía mi padre, que en paz descanse. Yo grababa. Cerramos en el ochenta y nueve, pero seguí con el buril en casa, chiquillo, hasta que la vista me dijo "hasta aquí".
+    소토마요르: 우리 아버지 가게였지, 하늘에서 편히 쉬시길. 난 각인을 했고. 89년에 문 닫았지만, 난 집에서 계속 조각칼을 잡았네, 젊은이. 눈이 "여기까지"라고 할 때까지.
 
 121. ÁLVARO: Un mechero de plata con dos columnas y una cinta. Y en la cinta, unas letras.
     알바로: 기둥 두 개랑 리본이 새겨진 은 라이터요. 리본엔 글자가 있고요.
@@ -461,7 +461,7 @@
 - **ir a por el pan** — (스페인) 빵 사러 가다 → 아무렇지 않게 일상적으로 / "se pasa andando, como quien va a por el pan" (005)
 - **un calor de perros** — 지독한 더위 (나이절의 *de perros muertos*는 틀린 표현) (025–026)
 - **quemar a una fuente** — 정보원의 정체를 노출시켜 버리다 / "el chico era más útil quemado que vivo" (040)
-- **ajuste de cuentas** — 조직 간 보복, 청산 / "un ajuste de cuentas entre contrabandistas" (041)
+- **ajuste de cuentas** — 조직 간 보복, 청산 / "Dijeron que fue un ajuste de cuentas." (041)
 - **embarazada ≠ avergonzada** — 임신한 / 창피한 (대표적인 영어 화자의 오류 *embarrassed*) (046–047)
 - **testaferro** — 명의만 빌려준 사람, 바지사장 / "Otra abuela de testaferro." (076)
 - **reponer material / reposición de material** — 장비를 보충하다 / 밀수 조직의 완곡어 (090)

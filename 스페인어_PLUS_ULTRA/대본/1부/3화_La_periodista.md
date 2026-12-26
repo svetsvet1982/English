@@ -66,7 +66,7 @@
 017. ÁLVARO: Se le nota. Lo que no sé todavía es si es usted periodista o la persona que estaba deseando saber si Julio había hablado antes de caer.
     알바로: 티 납니다. 제가 아직 모르는 건, 당신이 기자인지, 아니면 훌리오가 떨어지기 전에 입을 열었는지 몹시 궁금했던 사람인지예요.
 
-018. RENATA: Qué bonito. Me acaba de acusar de asesinato y ni siquiera me invitó un café.
+018. RENATA: Qué bonito. Me acaba de acusar de asesinato y ni siquiera me invitó a un café.
     레나타: 참 멋지네요. 방금 날 살인범으로 몰았는데, 커피 한 잔도 안 샀잖아요.
 
 019. ÁLVARO: Eso tiene arreglo, si sigue usted en Madrid. ¿Sigue en Madrid?
@@ -129,8 +129,8 @@
 038. ÁLVARO: ¿Acabar mal cómo? Dímelo sin rodeos, que no he dormido.
     알바로: 험한 꼴이라니? 돌려 말하지 마. 나 잠 못 잤어.
 
-039. IKER: Como su compañero, Tomás Aguirre, también de Línea Directa. Lo mataron en Culiacán en marzo del año pasado, a la salida de un restaurante. Dos tiros desde una moto. Ningún detenido.
-    이케르: 동료처럼요. 토마스 아기레, 같은 리네아 디렉타. 작년 3월 쿨리아칸에서 식당 나오다가 살해됐어요. 오토바이에서 두 발. 체포된 사람은 없고요.
+039. IKER: Como su compañero, Tomás Aguirre, también de Línea Directa. Lo mataron en Culiacán en marzo del año pasado, a la salida de una taquería. Once tiros. Ningún detenido.
+    이케르: 동료처럼요. 토마스 아기레, 같은 리네아 디렉타. 작년 3월 쿨리아칸에서 타코집 나오다가 살해됐어요. 열한 발. 체포된 사람은 없고요.
 
 040. ÁLVARO: Joder. Así que cuando dice que Julio valía más que tres líneas, sabe muy bien de lo que habla.
     알바로: 젠장. 그러니까 훌리오가 세 줄보다 가치 있다고 했을 때, 자기가 무슨 말을 하는지 정확히 알고 있었던 거네.
@@ -174,7 +174,7 @@
 053. ÁLVARO: Un vermú de grifo, de momento. Estoy esperando a alguien que llega tarde.
     알바로: 일단 탭 베르무트 한 잔요. 늦는 사람을 기다리고 있어서.
 
-054. RENATA: Ya no. Ya llegó. Y a mí póngame dos de esas que están de muerte, que hoy la muerte la paga él.
+054. RENATA: Ya no. Ya llegó. Y a mí tráigame dos de esas que están de muerte, que hoy la muerte la paga él.
     레나타: 이제 안 기다려도 돼요. 왔으니까. 나한텐 그 끝내준다는 걸로 두 개요. 오늘 계산은 이 사람이 하니까.
 
 055. CAMARERA: Marchando esas dos, y el vermú ahora mismo, que se le ve con cara de necesitarlo.
@@ -288,14 +288,14 @@
 091. RENATA: ¿Neta? ¿Un espía que pide permiso? Pensé que ustedes hacían lo que querían y luego lo arreglaban.
     레나타: 진짜요? 허락받는 스파이? 그쪽 사람들은 하고 싶은 대로 하고 나중에 수습하는 줄 알았는데.
 
-092. ÁLVARO: Un espía que quiere seguir siéndolo el lunes, y que no le serviría de nada si lo echan el domingo.
+092. ÁLVARO: Un espía que quiere seguir siéndolo el lunes, y que no le serviría de nada si lo echaran el domingo.
     알바로: 월요일에도 스파이로 남고 싶은 스파이죠. 일요일에 잘리면 당신한테도 아무 쓸모 없을 거고요.
 
 093. RENATA: Mire, Álvaro de momento. En mi país, a los que piden permiso para todo los entierran con los papeles en regla. Tomás pidió permiso. Pidió escolta, pidió que la fiscalía lo escuchara, pidió que lo sacaran de Culiacán. Le dijeron que esperara.
     레나타: 이봐요, 일단은 알바로 씨. 우리나라에선 매사에 허락받는 사람들은 서류 완벽하게 갖춘 채로 묻혀요. 토마스도 허락을 구했어요. 경호를 요청했고, 검찰이 자기 말을 들어 달라고 했고, 쿨리아칸에서 빼내 달라고 했죠. 돌아온 대답은 기다리라는 거였어요.
 
-094. ÁLVARO: Tomás Aguirre. Leí lo de la moto esta mañana, antes de venir, y también su columna.
-    알바로: 토마스 아기레. 오늘 아침 오기 전에 오토바이 사건 읽었어요. 당신 칼럼도요.
+094. ÁLVARO: Tomás Aguirre. Leí lo de la taquería esta mañana, antes de venir, y también su columna.
+    알바로: 토마스 아기레. 오늘 아침 오기 전에 타코집 사건 기사 읽었어요. 당신 칼럼도요.
 
 095. RENATA: Ya veo que hizo su tarea antes de venir, como los buenos alumnos que se sientan en primera fila.
     레나타: 앞줄에 앉는 모범생처럼 오기 전에 숙제는 해 왔네요.
@@ -406,22 +406,22 @@
     라몬: 알바로? 너냐? 이놈의 화면이 잘 안 보여서.
 
 131. ÁLVARO: Soy yo, papá. ¿Qué pasa? ¿Estás bien? Es raro que me llames a estas horas.
-    알바로: 저예요, 아버지. 왜요? 괜찮으세요? 이 시간에 전화하시는 거 드문데.
+    알바로: 나야, 아빠. 왜? 괜찮아? 이 시간에 전화하는 거 드문데.
 
 132. RAMÓN: Estoy bien, estoy bien. Te llamaba porque mañana es domingo y no sé si vienes a comer. He comprado pollo. O eso creo, que ya no me fío de mí.
     라몬: 괜찮아, 괜찮아. 내일 일요일이라 밥 먹으러 오나 해서 전화했지. 닭을 사 놨거든. 아마도. 이젠 나도 날 못 믿겠다.
 
 133. ÁLVARO: Voy mañana, te lo prometo. Mira en la nevera, a ver si está.
-    알바로: 내일 갈게요. 약속해요. 냉장고 한번 봐요, 있나.
+    알바로: 내일 갈게. 약속해. 냉장고 한번 봐 봐, 있나.
 
 134. RAMÓN: Ahora miro. Oye, ¿tú te acuerdas de cuál va después de Tribunal? Esta tarde se me ha ido, y llevo una hora dándole vueltas.
     라몬: 지금 볼게. 근데 너 트리부날 다음 역이 뭔지 기억나냐? 오늘 오후에 깜빡해서 한 시간째 머리를 굴리고 있다.
 
 135. ÁLVARO: Gran Vía, papá. Después de Tribunal viene Gran Vía, y luego Sol.
-    알바로: 그란 비아요, 아버지. 트리부날 다음이 그란 비아, 그다음이 솔.
+    알바로: 그란 비아야, 아빠. 트리부날 다음이 그란 비아, 그다음이 솔.
 
-136. RAMÓN: Gran Vía. Claro. "Próxima estación: Gran Vía." Cuarenta años diciéndolo… Aquí está el pollo, mira. Detrás de la leche.
-    라몬: 그란 비아. 그렇지. "다음 역은 그란 비아입니다." 40년을 그 말을 했는데… 여기 닭 있다, 봐라. 우유 뒤에.
+136. RAMÓN: Gran Vía. Claro. "Próxima estación: Gran Vía." Treinta y cinco años diciéndolo… Aquí está el pollo, mira. Detrás de la leche.
+    라몬: 그란 비아. 그렇지. "다음 역은 그란 비아입니다." 35년을 그 말을 했는데… 여기 닭 있다, 봐라. 우유 뒤에.
 
 137. ÁLVARO: Directora, siento llamarla un sábado por la noche, pero esto no podía esperar al lunes.
     알바로: 국장님, 토요일 밤에 전화드려 죄송합니다. 그런데 이건 월요일까지 기다릴 수가 없었습니다.

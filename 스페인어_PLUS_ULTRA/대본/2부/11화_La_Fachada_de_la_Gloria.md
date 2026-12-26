@@ -7,7 +7,7 @@
 > - 배경: 2027년 3월 19일(금, 성 요셉 축일·스페인 '아버지의 날') 새벽 5시 50분~7시. 마리나 거리 모퉁이에 세운 차 안 → 사그라다 파밀리아 '영광의 파사드' 공사장 정문 → 현관부(pórtico) 18미터 높이의 작업대 → 저격과 지하 성당(cripta)으로 내려가는 작업용 계단 → 가우디 광장의 구급차. 해 뜨기 직전의 차가운 3월 새벽, 맑음.
 > - 등장인물: 알바로, 누리아, 이케르(전화), 경비원 킴(GUARDIA DE SEGURIDAD), 오리올, 사에스(전화), 보스크(무전·전화), 구급대원(SANITARIA)
 > - 난이도: B1+–B2 · 턴 수: 145
-> - 이번 화의 핵심 표현: "no pegar ojo", "limpiar la mesa", "que conste", "a cambio", "pillar a alguien", "sostenerse", "faltaría más", "con tal de que / aunque + 접속법"
+> - 이번 화의 핵심 표현: "no pegar ojo", "limpiar la mesa", "que conste", "a cambio", "pillar a alguien", "sostenerse", "faltaría más", "conseguir que / aunque + 접속법"
 > - 방언 포인트: 누리아의 *home, escolta, déu n'hi do, collons, molt bé* / 오리올과 경비원의 카탈루냐어 대화(*vénen amb mi, la iaia, el terrat*)와 누리아의 *terrado*(카탈루냐식 카스티야어, 표준은 *azotea*) / 알바로의 마드리드 구어 *vale, joder* / 사에스의 군대식 무동사 명령문("El portátil. Al borde de la plataforma.")
 > - 문법 포인트(2부: 접속법 현재): *Quiero que mi abuela salga hoy… y que nadie sepa dónde está* (055), *antes de que termine* (019), *aunque te parezca* (031), *un abogado que no haya elegido nadie* (059), *Si consigues que me dé diez segundos* (116), *en los que él te esté mirando* (118)
 > - 복선/연결: 10화 마지막 오리올의 전화 "Vull parlar. Divendres, a l'alba, a la Glòria."를 받아 시작. 오리올의 확신 "소스 코드는 여기에만 있다"(084) → 12화에서 뒤집힘(사본이 이미 러시아 측에). '샤르샤(Xarxa)' 폴더 = SCADA 모듈 → 3부 Apagón. 사에스가 알바로의 번호를 안다 → 내부 유출. 가우디의 거꾸로 매단 사슬(090) = 시리즈 모티프 '뒤집힌 충성'. 이케르의 "아버지의 날" → 12화 라몬과의 통화 회상.
@@ -44,7 +44,7 @@
     알바로: 잠깐, 이케르야. 말해, 이케르. 스피커폰이야. 누리아도 듣고 있어.
 
 010. IKER: Buenos días a los dos, o lo que sea esto. Yo llevo cuatro cafés y todavía no ha salido el sol.
-    이케르: 두 분 다 좋은 아침이요, 이걸 아침이라고 부를 수 있다면요. 난 커피 네 잔째인데 아직 해도 안 떴어요.
+    이케르: 두 분 다 좋은 아침이요, 이걸 아침이라고 부를 수 있다면요. 전 커피 네 잔째인데 아직 해도 안 떴어요.
 
 011. ÁLVARO: ¿Qué tienes de Sáez? Dime que por lo menos sabes en qué barrio ha dormido.
     알바로: 사에스 쪽은 뭐 있어? 적어도 어느 동네에서 잤는지는 안다고 말해 줘.
@@ -56,7 +56,7 @@
     누리아: 휴대폰 세 대를 한꺼번에 끄는 남자가 일찍 자러 가는 건 아니지. 일하러 가는 거야. 무슨 일인지는 알고 싶지도 않고.
 
 014. IKER: Eso pienso yo. Y hay otra cosa que no me gusta nada: el coche de alquiler que usó en la Barceloneta lo devolvió ayer a mediodía, lavado y con el depósito lleno.
-    이케르: 내 말이요. 그리고 하나 더 영 맘에 안 드는 게 있어요. 바르셀로네타에서 쓰던 렌터카를 어제 정오에 반납했어요. 세차하고 기름까지 가득 채워서요.
+    이케르: 제 말이요. 그리고 하나 더 영 맘에 안 드는 게 있어요. 바르셀로네타에서 쓰던 렌터카를 어제 정오에 반납했어요. 세차하고 기름까지 가득 채워서요.
 
 015. ÁLVARO: Qué ordenado. Ni mi madre devolvía así los coches, y eso que era de las que limpiaban hasta las ruedas.
     알바로: 깔끔하기도 하지. 우리 엄마도 차를 그렇게는 안 돌려줬어. 바퀴까지 닦던 양반인데도.
@@ -220,8 +220,8 @@
 068. ORIOL: ¿El código o la venta? Porque son dos historias muy distintas, Núria.
     오리올: 코드를? 아니면 판 걸? 그 둘은 완전히 다른 얘기야, 누리아.
 
-069. NÚRIA: Las dos cosas. Y no me digas que fue solo por dinero, que te conozco desde la facultad y nunca te ha importado.
-    누리아: 둘 다. 그리고 돈 때문만이었다고는 하지 마. 대학 때부터 널 아는데, 넌 돈엔 관심 없었잖아.
+069. NÚRIA: Las dos cosas. Y no me digas que fue solo por dinero, que he estado en casa de tu abuela y sé que nunca te ha importado.
+    누리아: 둘 다. 그리고 돈 때문만이었다고는 하지 마. 할머니 댁에 가 봐서 알아. 넌 돈엔 관심 없었잖아.
 
 070. ORIOL: El código lo escribí hace cuatro años para vigilar las vibraciones de las torres. Quería entrar en cualquier aparato de la obra sin que nadie tuviera que tocarlo. Funcionó demasiado bien.
     오리올: 코드는 4년 전에 탑의 진동을 감시하려고 짰어. 공사장 어떤 기기든 아무도 손대지 않고 들어갈 수 있게 하고 싶었지. 너무 잘 돼 버렸어.
@@ -253,11 +253,11 @@
 079. ÁLVARO: ¿Quién lo pidió? ¿Sáez, o alguien que estaba por encima de él?
     알바로: 누가 주문했어? 사에스야, 아니면 그 위에 있는 누구야?
 
-080. ORIOL: Sáez. Pero cuando hablaba de eso, siempre estaba al teléfono con alguien que hablaba ruso. En la Barceloneta también estaba ese hombre, el alto.
-    오리올: 사에스요. 근데 그 얘기를 할 때면 늘 러시아어 쓰는 누군가랑 통화 중이었어요. 바르셀로네타에도 그 남자가 있었죠. 키 큰 남자요.
+080. ORIOL: Sáez. Pero cuando hablaba de eso, siempre estaba al teléfono con alguien que hablaba ruso. En la Barceloneta también estaba ese hombre, el bajo de las gafas.
+    오리올: 사에스요. 근데 그 얘기를 할 때면 늘 러시아어 쓰는 누군가랑 통화 중이었어요. 바르셀로네타에도 그 남자가 있었죠. 선글라스 낀 키 작은 남자요.
 
-081. NÚRIA: Dmitri. Así se llama, o así le llamaba Sáez en la playa el sábado.
-    누리아: 드미트리. 그게 이름이야. 아니면 토요일에 해변에서 사에스가 그렇게 불렀거나.
+081. NÚRIA: Dmitri. Así se llama, o así le llamaba Sáez en la Barceloneta el sábado.
+    누리아: 드미트리. 그게 이름이야. 아니면 토요일에 바르셀로네타에서 사에스가 그렇게 불렀거나.
 
 082. ORIOL: No sé cómo se llama ni quiero saberlo. Sé que el día que le enseñé el módulo sonrió por primera vez, y que fue peor que verle serio.
     오리올: 이름은 모르고 알고 싶지도 않아. 그 모듈을 보여 준 날 처음으로 웃었다는 것만 알아. 무표정한 것보다 더 끔찍했어.

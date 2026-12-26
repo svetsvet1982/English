@@ -145,7 +145,7 @@
 043. ÁLVARO: En Alicante, en una fiesta. Son petardos. Los tiran los niños.
     알바로: 알리칸테, 축제 중이에요. 폭죽이에요. 애들이 던지는 거예요.
 
-044. OKSANA: Nada más. Claro. En Járkov, durante meses, este sonido no era una fiesta. Perdone, no es importante.
+044. OKSANA: Solo petardos, claro. En Járkov, durante meses, este sonido no era una fiesta. Perdone, no es importante.
     옥사나: 그냥 폭죽. 그렇죠. 하르키우에선 몇 달 동안 이 소리가 축제가 아니었어요. 죄송합니다, 중요한 얘기 아닙니다.
 
 045. ÁLVARO: Sí que lo es, Oksana, no se disculpe. ¿Quiere que me aleje un poco de la barra? Aquí hay tanto ruido que casi no la oigo.
@@ -334,7 +334,7 @@
 106. FESTERA: ¿Busca usted a Vicent? Ha bajado a la escalera. Ha dicho que esperaba a un amigo de Madrid con zapatos de señorito.
     축제 위원: 비센트 찾으세요? 계단으로 내려갔어요. 도련님 구두 신은 마드리드 친구를 기다린다던데요.
 
-107. ÁLVARO: Ese soy yo, señora, aunque lo de señorito no me lo llamaba nadie desde el colegio. Gracias.
+107. ÁLVARO: Ese soy yo, señora, aunque señorito no me llamaba nadie desde el colegio. Gracias.
     알바로: 그게 저예요, 아주머니. 도련님 소리는 학교 다닐 때 이후로 처음 듣네요. 고맙습니다.
 
 108. CLIMENT: La palmera, Medina. Todo el mundo mirará al cielo. Tú no.
@@ -445,7 +445,7 @@
 143. ÁLVARO: Perdone. Es mi hija, un audio. Llevaba todo el día sin saber de ella.
     알바로: 죄송해요. 딸이에요, 음성 메시지. 하루 종일 연락이 없었거든요.
 
-144. LUCÍA: Papá, es San Juan y estoy en una verbena con las de clase. He escrito tres deseos en un papel y los he quemado en la hoguera. Uno era que vengas en agosto. Es un audio, no una bomba. Contesta.
+144. LUCÍA: Papá, es San Juan y estoy en una verbena con las de clase. He escrito tres deseos en un papel y los he quemado en la hoguera. Uno era que vinieras en agosto. Es un audio, no una bomba. Contesta.
     루시아: 아빠, 산 후안이라 반 애들이랑 축제 왔어. 종이에 소원 세 개 써서 모닥불에 태웠어. 하나는 아빠가 8월에 오는 거. 음성 메시지지 폭탄 아니야. 답장해.
 
 145. VICENTE: ¿Tu hija? Pues contéstale antes que nada. El barco no se va a ir a ninguna parte.

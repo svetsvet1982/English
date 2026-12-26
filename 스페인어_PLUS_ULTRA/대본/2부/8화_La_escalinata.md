@@ -7,7 +7,7 @@
 > - 배경: 2027년 3월 10일(수) 오전 마요르카 거리, 영광의 파사드 맞은편 엘리베이터 없는 1960년대 아파트 4층 몬세의 집(커피, 카르키뇰리스, 빛바랜 사진) → 같은 건물 계단 → 정오 무렵 사르데냐 거리의 바 테라스 → 그날 저녁 산트 안토니 알바로의 아파트(라몬의 전화) → 3월 11일(목) 밤 포블레노우 누리아의 작업실(Fosca Labs). 맑고 바람 부는 3월.
 > - 등장인물: 누리아, 알바로, 몬세, 오리올, 이케르(전화), 라몬(전화), 로이그(전화)
 > - 난이도: B1+–B2 · 턴 수: 140
-> - 이번 화의 핵심 표현: "expropiar / expediente de expropiación", "realojar", "renta antigua", "piso turístico", "echar a alguien", "por mucho que + 접속법", "que no le hagan daño", "no es que… sino que…"
+> - 이번 화의 핵심 표현: "expediente de expropiación", "realojo", "renta antigua", "piso turístico", "echar a alguien", "por mucho que + 접속법", "que no le hagan daño", "hacer como que"
 > - 방언 포인트: 몬세의 옛 바르셀로나 카탈루냐어 섞인 카스티야어(*nena, noi, Mare de Déu, ai, Senyor, la iaia, carai, home, fill meu, prou*), 노인 특유의 *usted/ustedes*와 *nena*의 반말 혼용 · 오리올의 *pregunti-m'ho a mi* · 누리아가 몬세에겐 카탈루냐어로 말을 건다(*Bon dia, senyora*) · 라몬의 마드리드 노인 말투
 > - 복선/연결: 7화 끝 "계단 부지" → 철거 위기의 실체. 7화 오리올의 '할머니 목걸이로 만든 현수선' → 사진으로 회수. 가우디를 친 전차(1926)와 몬세의 남편 페레(전차 기사) ↔ 라몬(메트로 기관사). 그라시아의 새 아파트, 디아고날의 변호사, 룩셈부르크 회사를 거친 200만 유로(아탈라야) = 동기와 돈. 계단에서의 대면으로 오리올은 이들이 누구인지 확실히 안다. 7화의 도청 장치 → 마지막 턴 가로챈 메시지 → 9화 바르셀로네타 시위.
 
@@ -109,7 +109,7 @@
     누리아: 편지는 벌써 받으셨어요? 1월에 온 거.
 
 032. MONTSE: La certificada. Ahí la tengo, debajo del jarrón, para no verla. Léala usted, nena, que yo sin gafas solo veo la palabra "expropiación".
-    몬세: 등기로 온 거. 저기 꽃병 밑에 있어요. 안 보려고. 얘야, 네가 읽어 봐요. 난 안경 없으면 '수용'이라는 단어밖에 안 보이니까.
+    몬세: 등기로 온 거. 저기 꽃병 밑에 있어요. 안 보려고. 얘야, 좀 읽어 봐요. 난 안경 없으면 '수용'이라는 단어밖에 안 보이니까.
 
 033. NÚRIA: "Se le notifica el inicio del expediente… afectación urbanística… se ofrecerá el realojo de los ocupantes legítimos en el ámbito del distrito, en la medida de las disponibilidades." Ya.
     누리아: "귀하에게 수용 절차 개시를 통지하며… 도시계획상 지정… 정당한 거주자에게는 가용 범위 내에서 구 내 이주 주택을 제공할 예정…" 그렇군요.
@@ -153,8 +153,8 @@
 046. MONTSE: Aquí mismo, en esa habitación. Su madre, mi Roser, se nos fue cuando él tenía doce años. Y el padre ya se había ido antes, a Mallorca. La isla, no la calle.
     몬세: 바로 여기, 저 방에서. 걔 엄마, 우리 로세르가 걔 열두 살 때 우리 곁을 떠났어요. 아빠는 그 전에 벌써 가 버렸고. 마요르카로. 섬 말이에요, 거리 말고.
 
-047. ÁLVARO: Lo siento mucho, señora. Perder a una hija y criar a un nieto sola no debió de ser fácil.
-    알바로: 정말 안됐습니다. 딸을 잃고 혼자 손자를 키우시는 게 쉽지 않으셨을 텐데요.
+047. ÁLVARO: Lo siento mucho, señora. Perder a una hija y tener que criar a un nieto no debió de ser fácil.
+    알바로: 정말 안됐습니다. 딸을 잃고 손자까지 키우셔야 했으니 쉽지 않으셨을 텐데요.
 
 048. MONTSE: Fa molts anys. Mire, esta foto le va a gustar. Oriol con siete años, con mis collares colgados de una percha. Me los dejó todos llenos de nudos.
     몬세: 오래전 일이에요. 봐요, 이 사진 맘에 들 거야. 일곱 살 오리올이에요. 내 목걸이를 옷걸이에 다 매달아 놓고. 전부 엉켜 놨지 뭐야.
@@ -268,7 +268,7 @@
     오리올: 비달이라고 불러 주시죠, 괜찮으시다면. 할머니 커피는 맛있으셨나요? 카르키뇰리스는 제가 사 와요, 목요일마다.
 
 085. NÚRIA: Ballester. Me llamo Núria Ballester, ya que estamos, y no me dedico a los seguros.
-    누리아: 발레스테르예요. 누리아 발레스테르. 이왕 이렇게 된 거. 그리고 보험 일은 안 해요.
+    누리아: 바예스테르예요. 누리아 바예스테르. 이왕 이렇게 된 거. 그리고 보험 일은 안 해요.
 
 086. ORIOL: Ja ho sé. Fosca Labs, Poblenou. Su charla de 2023 sobre teléfonos infectados la vi tres veces. Era muy buena. Usted estaba muy enfadada.
     오리올: 알아요. 포블레노우의 포스카 랩스. 2023년에 감염된 휴대전화에 대해 하신 강연, 세 번 봤습니다. 아주 좋았어요. 많이 화가 나 계셨죠.
@@ -309,7 +309,7 @@
 098. ÁLVARO: O una súplica. "A la iaia, no." Eso no lo dice alguien que se siente fuerte.
     알바로: 아니면 애원이든가. "할머니한텐 말고." 그건 자기가 세다고 느끼는 사람이 하는 말이 아니야.
 
-099. NÚRIA: ¿Sabes lo peor? Que le entiendo. Si fuera mi abuela, si me borraran el único sitio donde he sido feliz, no sé qué haría.
+099. NÚRIA: ¿Sabes lo peor? Que lo entiendo. Si fuera mi abuela, si me borraran el único sitio donde he sido feliz, no sé qué haría.
     누리아: 제일 최악이 뭔지 알아? 내가 그 사람을 이해한다는 거. 우리 할머니라면, 내가 행복했던 유일한 곳을 지워 버린다면, 나도 무슨 짓을 할지 모르겠어.
 
 100. ÁLVARO: Que lo entiendas no significa que lo perdones. Si ha vendido lo que creemos que ha vendido, hay siete ministros y quién sabe cuántos más escuchados por alguien que no es su abuela.
@@ -349,7 +349,7 @@
     알바로: 필라르. 내가 아는 어떤 라이터에 새겨진 기둥처럼.
 
 112. IKER: ¿Qué mechero, Gato? A veces hablas como si yo supiera cosas que no me has contado.
-    이케르: 무슨 라이터요, 가토? 가끔 내가 선배가 말 안 해 준 걸 아는 것처럼 말하시네요.
+    이케르: 무슨 라이터요, 가토? 가끔 제가 선배가 말 안 해 준 걸 아는 것처럼 말하시네요.
 
 113. ÁLVARO: Nada, una tontería mía. Sigue, que me interesa más lo de Atalaya que mis manías.
     알바로: 아무것도 아니야, 내 헛소리야. 계속해. 내 버릇보다 아탈라야 얘기가 더 궁금해.
@@ -370,31 +370,31 @@
     라몬: 알바로? 너냐? 왜 집 전화를 안 받아?
 
 119. ÁLVARO: Papá, estoy en Barcelona, ¿te acuerdas? Te llamo desde el móvil. Ya en casa, en el piso de Sant Antoni.
-    알바로: 아빠, 저 바르셀로나에 있잖아요, 기억나요? 휴대폰으로 거는 거예요. 지금은 집이에요, 산트 안토니 집.
+    알바로: 아빠, 나 바르셀로나에 있잖아, 기억나? 휴대폰으로 거는 거야. 지금은 집이야, 산트 안토니 집.
 
 120. RAMÓN: Ah, sí, Barcelona, es verdad, me lo dijiste. ¿Y allí tienen metro, o solo autobuses?
     라몬: 아, 그렇지, 바르셀로나. 맞다, 네가 말했지. 거기도 지하철 있냐, 아니면 버스만 있냐?
 
 121. ÁLVARO: Tienen metro, papá. Y hoy he conocido a una señora cuyo marido conducía tranvías por aquí. El treinta, por la calle Mallorca.
-    알바로: 있어요, 아빠. 그리고 오늘 남편분이 여기서 전차를 몰았다는 할머니를 만났어요. 30번, 마요르카 거리로 다니던 거.
+    알바로: 있어, 아빠. 그리고 오늘 남편분이 여기서 전차를 몰았다는 할머니를 만났어. 30번, 마요르카 거리로 다니던 거.
 
 122. RAMÓN: Tranvías. Esos sí que eran duros. Sin techo para el conductor, con el frío que hacía. ¿Y ella está bien?
     라몬: 전차라. 그건 정말 고됐지. 기사 자리엔 지붕도 없고, 그 추위에. 그분은 괜찮으시냐?
 
 123. ÁLVARO: Quieren echarla de su casa, papá. Después de sesenta años. Para poner una escalera.
-    알바로: 집에서 내쫓으려고 해요, 아빠. 60년이나 살았는데. 계단 하나 놓겠다고.
+    알바로: 집에서 내쫓으려고 해, 아빠. 60년이나 살았는데. 계단 하나 놓겠다고.
 
 124. RAMÓN: Los viejos no nos mudamos, hijo. Nos mudan. Como a los muebles. Pinar de Chamartín, Bambú, Chamartín, Plaza de Castilla… ¿Cómo era la siguiente?
     라몬: 늙은이는 이사 가는 게 아니란다, 얘야. 옮겨지는 거지. 가구처럼. 피나르 데 차마르틴, 밤부, 차마르틴, 플라사 데 카스티야… 다음이 뭐였더라?
 
 125. ÁLVARO: Valdeacederas, papá. Y después Tetuán y Estrecho, como siempre.
-    알바로: 발데아세데라스예요, 아빠. 그다음은 늘 그렇듯 테투안, 에스트레초.
+    알바로: 발데아세데라스야, 아빠. 그다음은 늘 그렇듯 테투안, 에스트레초.
 
 126. RAMÓN: Valdeacederas. Eso. Cuando vengas, quiero que me lleves a ver a esa señora. Dos conductores tenemos mucho de que hablar.
     라몬: 발데아세데라스. 그래. 너 올 때 나 그분 좀 보러 데려가 다오. 기사 둘이면 할 얘기가 많지.
 
 127. ÁLVARO: Te lo prometo, papá. Despacito y con buena letra.
-    알바로: 약속할게요, 아빠. 천천히, 또박또박.
+    알바로: 약속할게, 아빠. 천천히, 또박또박.
 
 128. ROIG: Medina, es jueves, son las once de la noche y estoy en pijama. Dime que lo que me vas a pedir es legal.
     로이그: 메디나, 목요일 밤 열한 시고 난 잠옷 차림이야. 지금 부탁하려는 게 합법이라고 말해 봐.
@@ -403,7 +403,7 @@
     알바로: 판사가 서명했으면 합법이죠. 그래서 전화한 거예요. 비달 건, 서명했어요?
 
 130. ROIG: Ha firmado. Setenta y dos horas, solo el tráfico de la red de la obra, nada de su móvil. Y Ballester no toca nada que no esté en la autorización.
-    로이그: 서명했어. 72시간, 공사장 네트워크 트래픽만이고, 그 사람 휴대폰은 안 돼. 그리고 발레스테르는 허가 범위 밖의 건 하나도 건드리지 마.
+    로이그: 서명했어. 72시간, 공사장 네트워크 트래픽만이고, 그 사람 휴대폰은 안 돼. 그리고 바예스테르는 허가 범위 밖의 건 하나도 건드리지 마.
 
 131. NÚRIA: Lo que está en la autorización ya lo tengo enchufado desde el martes, Mercè.
     누리아: 허가 범위 안에 있는 건 화요일부터 이미 꽂혀 있어요, 메르세.

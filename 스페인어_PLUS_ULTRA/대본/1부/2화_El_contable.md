@@ -78,8 +78,8 @@
 021. SANTI: O lo apunta porque sabe que ya no los va a usar.
     산티: 아니면 더는 쓸 일이 없다는 걸 알아서 적은 걸 수도 있죠.
 
-022. ÁLVARO: ¿Usted ha visto a muchos suicidas, Santiago? Yo, en la Guardia Civil, vi unos cuantos. Y ninguno se fumaba un cigarro discutiendo por teléfono veinte minutos antes de saltar.
-    알바로: 자살한 사람 많이 보셨습니까, 산티아고? 저는 과르디아 시빌 시절에 꽤 봤습니다. 뛰어내리기 20분 전에 담배 피우면서 전화로 말다툼하던 사람은 하나도 없었어요.
+022. ÁLVARO: ¿Usted ha visto a muchos suicidas, Santiago? Yo, en la Guardia Civil, vi unos cuantos. Y ninguno se fumaba un cigarro discutiendo por teléfono un cuarto de hora antes de saltar.
+    알바로: 자살한 사람 많이 보셨습니까, 산티아고? 저는 과르디아 시빌 시절에 꽤 봤습니다. 뛰어내리기 15분 전에 담배 피우면서 전화로 말다툼하던 사람은 하나도 없었어요.
 
 023. ARRIETA: Basta ya, los dos. No les he hecho venir para que se peleen delante de mí como dos críos en el patio.
     아리에타: 그만해요, 둘 다. 내 앞에서 운동장 애들처럼 싸우라고 부른 거 아니에요.
@@ -277,10 +277,10 @@
     경비원: 난 안 물어봐요, 선생. 여기선 많이 묻는 사람은 다른 동네에서 일하게 돼요.
 
 088. ÁLVARO: Iker, estoy dentro, en el quinto izquierda. El portero se ha quedado abajo con sus gafas.
-    알바로: 이케르, 들어왔어. 5층 왼쪽. 경비원은 안경 찾으러 아래 남았어.
+    알바로: 이케르, 들어왔어. 5층 왼쪽. 경비원은 안경이랑 같이 아래 남았어.
 
-089. IKER: Te oigo perfecto. ¿Qué tal es la casa de un contable de dos millones y medio?
-    이케르: 잘 들려요. 250만 유로짜리 회계사 집은 어때요?
+089. IKER: Te oigo perfecto. ¿Qué tal es la casa de un contable de casi dos millones y medio?
+    이케르: 잘 들려요. 250만 유로 가까이 하는 회계사 집은 어때요?
 
 090. ÁLVARO: Vacía. Parece un piso piloto: sofá blanco sin una mancha, mesa de cristal, ni un libro, ni un cuadro, ni una planta. En la nevera, agua con gas y limones.
     알바로: 텅 비었어. 모델하우스 같아. 얼룩 하나 없는 흰 소파, 유리 테이블, 책 한 권, 그림 한 점, 화분 하나 없어. 냉장고엔 탄산수랑 레몬.
@@ -364,7 +364,7 @@
     산티: 무슨 말씀을 하시려는 건지 모르겠군요, 알바로. 전화로 하는 말은 아주 조심하시길 권합니다.
 
 117. ÁLVARO: No insinúo nada. Hay un hombre muerto que tenía un billete para hoy. Eso es lo que investigo. Si el billete me lleva a Raíz, iré a Raíz.
-    알바로: 아무 말도 안 하려는 겁니다. 오늘 날짜 항공권을 가진 남자가 죽었어요. 제가 수사하는 건 그겁니다. 그 항공권이 라이스로 데려가면, 라이스로 가는 거고요.
+    알바로: 아무것도 암시하는 거 없습니다. 오늘 날짜 항공권을 가진 남자가 죽었어요. 제가 수사하는 건 그겁니다. 그 항공권이 라이스로 데려가면, 라이스로 가는 거고요.
 
 118. SANTI: Entonces irá por el procedimiento, Álvaro. Con un informe a la directora, con la firma del magistrado y con mi visto bueno. Por ese orden. Buenas tardes.
     산티: 그렇다면 절차대로 가시죠, 알바로. 국장님께 보고서 올리고, 판사 서명 받고, 제 결재 받고. 그 순서대로요. 좋은 오후 보내십시오.
@@ -393,8 +393,8 @@
 126. ÁLVARO: Hoy no. Perdona que no viniera ayer, papá. Se me complicó el curro.
     알바로: 오늘은 안 놓쳤네. 어제 못 와서 미안해, 아빠. 일이 꼬였어.
 
-127. RAMÓN: El cansancio, dice. Tú sí que estás cansado. Llevas toda la cena mirando ese móvil tan feo, que ni siquiera es el tuyo. ¿De quién es?
-    라몬: 피곤해서라니. 피곤한 건 너다. 저녁 내내 그 못생긴 휴대폰만 쳐다보더라. 네 것도 아니잖아. 누구 거냐?
+127. RAMÓN: El curro, dice. Tú lo que estás es cansado. Llevas toda la cena mirando ese móvil tan feo, que ni siquiera es el tuyo. ¿De quién es?
+    라몬: 일이 꼬였다니. 넌 그냥 지친 거다. 저녁 내내 그 못생긴 휴대폰만 쳐다보더라. 네 것도 아니잖아. 누구 거냐?
 
 128. ÁLVARO: Del trabajo. Una encuesta. Oye, papá, ¿tú conoces bien a doña Pilar, la del tercero?
     알바로: 회사 거. 설문조사. 근데 아빠, 3층 필라르 할머니 잘 알아?

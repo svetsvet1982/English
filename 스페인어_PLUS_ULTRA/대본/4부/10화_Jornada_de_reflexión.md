@@ -8,9 +8,9 @@
 > - 등장인물: 알바로, 엥카르나(ENCARNA), 이케르, 옥사나, 누리아, 레나타, 대변인(PORTAVOZ — 딥페이크 영상 속 목소리), 로시오(전화), 루시아(음성 메시지), 아리에타(전화)
 > - 난이도: B1+–B2 · 턴 수: 142
 > - 이번 화의 핵심 표현: "jornada de reflexión", "pedir el voto", "escrutinio provisional / escrutinio general", "acta", "desmentir", "hacerse viral", "dar algo por bueno", "cumplir la palabra", "a estas alturas"
-> - 방언 포인트: 이케르의 바스크 감탄사 *aupa, Aúpa Athletic*, *Ni de coña… espera, sí* · 누리아의 카탈루냐어 *home, escolta, collons* · 레나타의 멕시코 *¿neta?, ahorita, chamba* · 로시오의 안달루시아 *illo, miarma* · 엥카르나의 마드리드 할머니 말투 *Alvarito, hijo mío*는 쓰지 않고 *criatura, ¡ay, Virgen!* · 아리에타의 법조인 존댓말
+> - 방언 포인트: 이케르의 바스크 감탄사 *aupa, Aúpa Athletic*, *Ni de coña… espera, sí* · 누리아의 카탈루냐어 *home, escolta, collons* · 레나타의 멕시코 *¿neta?, ahorita, chamba* · 로시오의 안달루시아 *illo, miarma* · 엥카르나의 마드리드 할머니 말투 *criatura, ¡ay, Virgen!, Alvarito* · 아리에타의 법조인 존댓말
 > - 제도 설명(허구 아님): 숙고의 날에는 선거운동·집회·투표 호소가 금지된다. 투표는 종이 투표용지를 투표소(mesa electoral)에서 손으로 센다(수개표). 그날 밤 발표되는 숫자는 각 투표소 개표 기록(acta)을 디지털로 송출해 집계한 '잠정 개표(escrutinio provisional)'이고, 법적 효력이 있는 것은 며칠 뒤 선거관리위원회(Junta Electoral)의 '정식 개표(escrutinio general)'다.
-> - 문법 포인트(4부: 접속법 과거완료·조건문 3형식): *Si el abuelo hubiera vivido un mes más, mañana habría sido el primero* (073) · *Si me lo hubieras dicho hace un año, me habría reído* (065) · *Si lo hubiéramos publicado ayer, hoy nadie creería ese vídeo* (061) · *Si no hubiera mirado el calendario de mantenimiento, no lo habríamos visto* (097) · *Si usted me hubiera escuchado en julio, no estaríamos así* (132) · *ojalá hubiera venido antes* (014)
+> - 문법 포인트(4부: 접속법 과거완료·조건문 3형식): *Si el abuelo hubiera vivido un mes más, mañana habría sido el primero* (073) · *Si me lo hubieras dicho hace un año, me habría reído* (065) · *Si lo hubiéramos publicado ayer, hoy nadie creería ese vídeo* (061) · *Si no hubiera mirado el calendario de mantenimiento, no lo habríamos visto* (097) · *Si usted me hubiera escuchado en julio, no estaríamos así* (132) · *ojalá hubieras venido antes* (014)
 > - 복선/연결: 9화 오초아 증언(9/27 공개 약속)을 레나타가 지킨다. 딥페이크 대변인 영상 11:04 유포, CAMPANAR의 7분 간격 가짜 메시지가 기자·선관위 관계자 폰으로. 에스크루티아 공격 예약 시각 9/26 21:15(첫 잠정 결과 발표 직후). 트레스 칸토스 북부 변전소에 9/26 21:30 '원격 점검' 예약 = FONAMENTS 사본의 흔적. 로시오·파코: 일요일 밤 볼로니아에서 불 끈 쾌속정 예약, 마린 스타 AIS 꺼짐 → 11·12화. 아리에타의 마지막 대사 → 11화.
 
 ---
@@ -20,8 +20,8 @@
 001. ENCARNA: Pasad, pasad, que os van a ver los del tercero. ¡Ay, Virgen! ¿Pero cuántos sois?
     엥카르나: 들어와, 들어와. 3층 사람들이 보겠다. 아이고, 맙소사! 대체 몇 명이야?
 
-002. ÁLVARO: Cinco, Encarna. Y uno más que está subiendo por la escalera.
-    알바로: 다섯 명이요, 엥카르나. 그리고 지금 계단으로 올라오는 사람 하나 더.
+002. ÁLVARO: Cuatro, Encarna. Y uno más que está subiendo por la escalera.
+    알바로: 네 명이요, 엥카르나. 그리고 지금 계단으로 올라오는 사람 하나 더.
 
 003. ENCARNA: Seis en un piso de setenta metros. Igual que cuando tu padre y yo jugábamos al mus con los del sindicato. Hay café para todos y magdalenas de ayer.
     엥카르나: 70제곱미터 집에 여섯 명. 네 아버지랑 내가 노조 사람들이랑 무스 치던 때랑 똑같네. 커피는 다 마실 만큼 있고, 어제 만든 마들렌도 있어.
@@ -381,7 +381,7 @@
     아리에타: 수배령은 국립고등법원 판사가 서명했어요. 내가 아니라. 나는 막지 않았을 뿐이고. 차이가 있어요. 오늘 밤 당신한텐 아무 소용 없겠지만.
 
 122. ÁLVARO: Ninguna, directora. Ninguna en absoluto.
-    알바로: 전혀요, 국장님. 하나도 없습니다.
+    알바로: 차이 같은 건 없습니다, 국장님. 전혀요.
 
 123. ARRIETA: Escúcheme, Medina. El abogado de Ruiz-Belda es el mismo que el de Atalaya. La cuenta de Javier Robles se abrió con una firma escaneada. Y el archivo de Arsenov se abrió desde un ordenador de la planta catorce.
     아리에타: 잘 들어요, 메디나. 루이스벨다 변호사가 아탈라야 변호사와 같은 사람이에요. 하비에르 로블레스 계좌는 스캔한 서명으로 개설됐고요. 그리고 아르세노프 파일은 카스테야나 14층 컴퓨터에서 열렸어요.
@@ -408,7 +408,7 @@
     누리아: 가토, 아직 거기 있어? 저 사람이 내일 나를 에스크루티아 안에 넣어 줄 수 있으면 지금 말하라고 해.
 
 131. ARRIETA: Señora Ballester, mañana a las siete tendrá una acreditación del Centro Criptológico Nacional. La señora Melnyk, otra para la subestación. Sé que no me creen. No hace falta que me crean; hace falta que vayan.
-    아리에타: 발레스테르 씨, 내일 7시에 국가암호센터 출입증이 나올 겁니다. 멜니크 씨는 변전소용으로 하나 더. 나를 안 믿는 거 압니다. 믿을 필요 없어요. 가기만 하면 돼요.
+    아리에타: 바예스테르 씨, 내일 7시에 국가암호센터 출입증이 나올 겁니다. 멜니크 씨는 변전소용으로 하나 더. 나를 안 믿는 거 압니다. 믿을 필요 없어요. 가기만 하면 돼요.
 
 132. ÁLVARO: Si usted me hubiera escuchado en julio, no estaríamos así, directora.
     알바로: 7월에 제 말을 들으셨으면 지금 이 꼴은 아니었을 겁니다, 국장님.

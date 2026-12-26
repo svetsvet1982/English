@@ -7,8 +7,8 @@
 > - 배경: 2027년 3월 1일(월) 밤 11시 반, 피라 그란 비아 맞은편 오스피탈레트의 늦게까지 여는 바 → 3월 2일(화) 오전, MWC 둘째 날 피라 그란 비아 3홀·5홀과 무료 충전 사물함 → 같은 날 밤 10시, 바르셀로네타 돛 모양 호텔의 26층 바. 맑고 바람 부는 3월.
 > - 등장인물: 알바로, 누리아, 로이그(전화), 베버, 경비원(GUARDIA DE SEGURIDAD), 이케르(전화), 루시아(음성 메시지), 파쿠, 웨이터(CAMARERO)
 > - 난이도: B1+–B2 · 턴 수: 140
-> - 이번 화의 핵심 표현: "poner condiciones", "a menos que + 접속법", "con tal de que + 접속법", "no fiarse ni de su sombra", "estar en el punto de mira", "dar gato por liebre", "quilombo", "vender humo"
-> - 방언 포인트: 누리아의 *home, escolta, collons, déu n'hi do*, 로이그의 카탈루냐식 존댓말(*vostè*를 섞음), 파쿠의 보세오(*vos sabés, mirá, tenés*)와 룬파르도(*guita, laburo, quilombo, posta, chabón*), 아르헨티나인이 스페인 사람을 부르는 *gallego*
+> - 이번 화의 핵심 표현: "poner condiciones", "a menos que + 접속법", "con tal de que + 접속법", "no fiarse ni de su sombra", "caer fatal", "dar gato por liebre", "ir al grano", "vender humo"
+> - 방언 포인트: 누리아의 *home, escolta, collons, déu n'hi do*, 로이그의 *bon dia*와 깍듯한 *usted*, 파쿠의 보세오(*vos sabés, mirá, decís, sentate*)와 룬파르도(*guita, laburo, posta, chabón, pibe*), 아르헨티나인이 스페인 사람을 부르는 *gallego*
 > - 복선/연결: 2화 끝 누리아의 전화("Necesito a alguien con placa...")에서 시작. FiraPass 업데이트와 NFC 출입증 → 충전 사물함도 출입증 터치로 열린다. 파쿠가 반년 전 익스플로잇 시장에서 "NFC 제로클릭"을 중개한 흔적 → 4화의 흥정과 "l'Arquitecte".
 
 ---
@@ -16,7 +16,7 @@
 ## Guion
 
 001. NÚRIA: ¿Me has oído o tengo que repetirlo? Necesito a alguien con placa. Por desgracia, eres tú.
-    누리아: 들었어, 아니면 다시 말해야 돼? 배지 단 사람이 필요해. 불행히도 그게 너야.
+    누리아: 들었어, 아니면 다시 말해야 돼? 신분증 가진 사람이 필요해. 불행히도 그게 너야.
 
 002. ÁLVARO: Te he oído. Son las once y media de la noche y me llamas para insultarme con educación.
     알바로: 들었어. 밤 열한 시 반에 전화해서 예의 바르게 욕하는 거잖아.
@@ -54,8 +54,8 @@
 013. NÚRIA: Digues, home, pero rápido, que el camarero ya nos mira como si fuéramos a pasar aquí la noche entera.
     누리아: 말해 봐, 근데 빨리. 웨이터가 벌써 우리가 여기서 밤새울 사람들처럼 쳐다보잖아.
 
-014. ÁLVARO: Esta tarde, cuando viste el tráfico del móvil de Albers, llamaste a Weber, al gabinete de la ministra, a su embajada, y supongo que a tu madre. A mí no.
-    알바로: 오늘 오후에 알버스 폰 트래픽 봤을 때, 베버한테, 장관 비서실에, 대사관에, 아마 너희 엄마한테까지 전화했겠지. 나한텐 안 하고.
+014. ÁLVARO: Esta mañana, cuando viste el tráfico del móvil de Albers, llamaste a Weber, al gabinete de la ministra, a su embajada, y supongo que a tu madre. A mí no.
+    알바로: 오늘 아침에 알버스 폰 트래픽 봤을 때, 베버한테, 장관 비서실에, 대사관에, 아마 너희 엄마한테까지 전화했겠지. 나한텐 안 하고.
 
 015. NÚRIA: A mi madre no. Ella no se fía de los móviles desde que existen.
     누리아: 엄마한텐 안 했어. 엄마는 휴대폰이 생긴 이후로 한 번도 안 믿었거든.
@@ -108,11 +108,11 @@
 031. NÚRIA: La tercera es que yo decido qué se les cuenta a los alemanes. Weber confía en mí, no en vosotros, y no voy a permitir que lo uséis para enteraros de lo que hay en el móvil de su ministra.
     누리아: 셋째, 독일 쪽에 뭘 말할지는 내가 정해. 베버는 날 믿지 너희를 믿는 게 아니야. 너희가 그 사람을 이용해서 장관 폰에 뭐가 있는지 캐내게 두진 않을 거야.
 
-032. ÁLVARO: Muy bien, tres condiciones aceptadas, más o menos. Ahora me toca a mí, y yo solo te pongo una sola condición.
+032. ÁLVARO: Muy bien, tres condiciones aceptadas, más o menos. Ahora me toca a mí, y yo te pongo una sola condición.
     알바로: 좋아, 조건 세 개 접수. 대충은. 이제 내 차례야. 난 조건 딱 하나만 걸게.
 
 033. NÚRIA: A ver, sorpréndeme. Aunque te aviso de que los de la placa nunca me habéis sorprendido para bien.
-    누리아: 어디, 놀라게 해 봐. 미리 말해 두는데 배지 단 사람들이 날 좋은 쪽으로 놀라게 한 적은 한 번도 없어.
+    누리아: 어디, 놀라게 해 봐. 미리 말해 두는데 신분증 가진 사람들이 날 좋은 쪽으로 놀라게 한 적은 한 번도 없어.
 
 034. ÁLVARO: Que la próxima vez que encuentres algo, me llames antes que a nadie. Antes que a Weber, antes que a la prensa, antes que a tu madre, aunque te caiga fatal.
     알바로: 다음에 뭘 찾으면 누구보다 먼저 나한테 전화하는 거. 베버보다, 언론보다, 너희 엄마보다 먼저. 내가 아무리 싫어도.
@@ -135,7 +135,7 @@
 040. ÁLVARO: Pues son las nueve y diez y ya no se puede respirar. ¿Esto es siempre así?
     알바로: 아홉 시 십 분인데 벌써 숨을 못 쉬겠네. 원래 늘 이래?
 
-041. NÚRIA: Peor. El primero vienen los ministros; el segundo, los que quieren una foto donde estuvieron los ministros.
+041. NÚRIA: Peor. El primer día vienen los ministros; el segundo, los que quieren una foto donde estuvieron los ministros.
     누리아: 더 심해. 첫날엔 장관들이 오고, 둘째 날엔 장관들이 서 있던 자리에서 사진 찍고 싶은 사람들이 와.
 
 042. ÁLVARO: Oye, ese robot de ahí lleva un rato mirándome como si supiera exactamente quién soy y a qué he venido.
@@ -187,10 +187,10 @@
     로이그: 메디나 씨, 좋은 아침입니다. 간단히 묻죠, 간단히 대답하세요. 왜 독일 대표단이 나한테 전화해서 당신이 누구냐고 묻는 겁니까?
 
 058. ÁLVARO: Porque estoy con la señora Ballester, en la Fira.
-    알바로: 제가 피라에서 발레스테르 씨와 같이 있으니까요.
+    알바로: 제가 피라에서 바예스테르 씨와 같이 있으니까요.
 
 059. ROIG: Con la Ballester. La que nos llamó "fontaneros con pistola" en una entrevista de TV3.
-    로이그: 발레스테르랑. TV3 인터뷰에서 우리를 '총 든 배관공들'이라고 부른 그 사람.
+    로이그: 바예스테르랑. TV3 인터뷰에서 우리를 '총 든 배관공들'이라고 부른 그 사람.
 
 060. ÁLVARO: Esa misma. Y para que lo sepa, me ha invitado a un bikini, así que de momento nos llevamos bastante bien.
     알바로: 바로 그 사람입니다. 참고로 비키니를 사 줬으니까 지금까진 꽤 사이좋게 지내고 있습니다.
@@ -237,11 +237,11 @@
 074. ÁLVARO: Hablando del rey de Roma… Ese de ahí, el alto del traje gris que viene directo hacia nosotros con cara de no haber dormido, ¿no es tu amigo Weber?
     알바로: 호랑이도 제 말 하면 온다더니… 저기 회색 양복 입고 잠 한숨 못 잔 얼굴로 우리한테 곧장 오는 키 큰 사람, 네 친구 베버 아니야?
 
-075. WEBER: Señora Ballester. Señor… perdone, no recuerdo su apellido. Nadie me lo ha dicho, en realidad.
-    베버: 발레스테르 씨. 그리고… 죄송합니다, 성함이 기억 안 나네요. 사실 아무도 알려 주지 않았어요.
+075. WEBER: Señora Ballester. Señor Medina… perdone, no sé muy bien cómo presentarle ante mi ministra. Nadie me lo ha explicado, en realidad.
+    베버: 바예스테르 씨. 메디나 씨… 죄송합니다만, 장관님께 당신을 어떻게 소개해야 할지 잘 모르겠네요. 사실 아무도 설명해 주지 않았어요.
 
-076. ÁLVARO: Medina, Álvaro Medina. Trabajo para el Ministerio del Interior, más o menos, que es lo máximo que le puedo decir hoy.
-    알바로: 메디나, 알바로 메디나입니다. 내무부 일을 합니다, 대충 그 비슷한 데요. 오늘 말씀드릴 수 있는 건 거기까집니다.
+076. ÁLVARO: Como Álvaro Medina, del Ministerio del Interior, más o menos, que es lo máximo que le puedo decir hoy.
+    알바로: 내무부의 알바로 메디나라고 하시면 됩니다. 대충 그 비슷한 데요. 오늘 말씀드릴 수 있는 건 거기까집니다.
 
 077. WEBER: Más o menos. Entiendo. En Berlín también tenemos muchos "más o menos".
     베버: 대충이라. 알겠습니다. 베를린에도 '대충 그 비슷한 데'가 많죠.
@@ -262,7 +262,7 @@
     누리아: 누군가 준비한 공식 순회. 동선이 딱 여기를 지나가게 짜여 있었고.
 
 083. WEBER: Señora Ballester, mi ministra quiere que esto se resuelva sin que salga en los periódicos, ni en Alemania ni aquí. Le ruego que lo tenga en cuenta antes de contárselo a nadie, por favor.
-    베버: 발레스테르 씨, 저희 장관님은 이 일이 독일에서도 여기서도 신문에 나지 않고 해결되길 원하십니다. 누구한테든 말씀하시기 전에 꼭 염두에 두시길 부탁드립니다.
+    베버: 바예스테르 씨, 저희 장관님은 이 일이 독일에서도 여기서도 신문에 나지 않고 해결되길 원하십니다. 누구한테든 말씀하시기 전에 꼭 염두에 두시길 부탁드립니다.
 
 084. NÚRIA: Lo tengo en cuenta, Jonas. Siempre lo tengo en cuenta.
     누리아: 염두에 두고 있어, 요나스. 늘 그래.
@@ -333,7 +333,7 @@
 106. ÁLVARO: Por cómo lo dices, se nota que lo conoces bien. ¿De qué? ¿Del trabajo o de algo peor?
     알바로: 말하는 거 보니 잘 아는 사람이네. 어떻게 알아? 일로, 아니면 더 안 좋은 일로?
 
-107. NÚRIA: Todo el sector. Vende vulnerabilidades como empanadas, y cuando no tiene, te vende el humo de las empanadas.
+107. NÚRIA: Lo conoce todo el sector. Vende vulnerabilidades como empanadas, y cuando no tiene, te vende el humo de las empanadas.
     누리아: 업계에선 다 알아. 취약점을 엠파나다 팔듯이 팔아. 물건 없을 땐 엠파나다 냄새라도 팔고.
 
 108. ÁLVARO: Pues esta noche comprobamos si vende empanadas o solo humo, y de paso dejamos que nos invite a algo.
@@ -367,13 +367,13 @@
     알바로: 난 갈레고 아니야. 마드리드 출신이야, 자세히 말하면 우세라. 내가 알기론 우리 조부모도 갈리시아 출신 아니고.
 
 118. FACU: Para nosotros todos los españoles son gallegos, no te ofendas. Mi abuelo era de Lugo. Sentate. Y vos, Ballester, ¿seguís enojada con el mundo?
-    파쿠: 우리한텐 스페인 사람은 다 갈레고야, 기분 나빠하지 마. 우리 할아버지가 루고 출신이었어. 앉아. 그리고 너, 발레스테르. 아직도 세상한테 화나 있어?
+    파쿠: 우리한텐 스페인 사람은 다 갈레고야, 기분 나빠하지 마. 우리 할아버지가 루고 출신이었어. 앉아. 그리고 너, 바예스테르. 아직도 세상한테 화나 있어?
 
 119. NÚRIA: Con el mundo no, que el mundo no tiene la culpa de nada. Contigo, un poco, y ya sabes muy bien por qué.
     누리아: 세상한텐 아니야. 세상은 아무 잘못 없으니까. 너한텐 좀. 이유는 너도 잘 알잖아.
 
 120. FACU: Mirá vos. La última vez que nos vimos, en Las Vegas, me tiraste una cerveza encima porque le había vendido un fallo de Android a un gobierno que no te gustaba.
-    파쿠: 어머나. 마지막으로 본 게 라스베이거스였지. 네 맘에 안 드는 정부한테 안드로이드 버그 하나 팔았다고 나한테 맥주를 끼얹었잖아.
+    파쿠: 이것 봐라. 마지막으로 본 게 라스베이거스였지. 네 맘에 안 드는 정부한테 안드로이드 버그 하나 팔았다고 나한테 맥주를 끼얹었잖아.
 
 121. NÚRIA: No me gustaba ninguno de los gobiernos a los que se lo vendiste. Era uno solo, pero tenía tres nombres.
     누리아: 네가 판 정부들 하나도 맘에 안 들었어. 하나였지만 이름이 세 개였지.
@@ -397,7 +397,7 @@
     누리아: 너는 알고 우리는 모르는 게 뭔데? 그리고 연기 팔지 마, 파쿠. 오늘 밤엔 그럴 기분 아니야.
 
 128. FACU: Mirá, Ballester, yo no vendí ese cero clic. Yo lo anuncié. Hay una diferencia, aunque a vos no te guste. Yo soy como el que pone el cartel en la inmobiliaria; la casa es de otro.
-    파쿠: 봐, 발레스테르. 난 그 제로클릭 안 팔았어. 광고만 했지. 네 맘에 안 들어도 차이가 있어. 난 부동산에 전단 붙이는 사람 같은 거고, 집은 딴 사람 거야.
+    파쿠: 봐, 바예스테르. 난 그 제로클릭 안 팔았어. 광고만 했지. 네 맘에 안 들어도 차이가 있어. 난 부동산에 전단 붙이는 사람 같은 거고, 집은 딴 사람 거야.
 
 129. ÁLVARO: Muy bonita la metáfora, de verdad. ¿Y quién es el dueño de la casa, si se puede saber?
     알바로: 비유 참 멋지네, 진짜로. 그럼 집주인은 누군데, 알아도 된다면?
@@ -420,17 +420,17 @@
 135. NÚRIA: Pues dilo. Antes de que me levante y te tire otra cerveza.
     누리아: 그럼 말해. 내가 일어나서 맥주 또 끼얹기 전에.
 
-136. FACU: Ves, gallego, por eso me cae bien. No da gato por liebre. Bueno, mirá: el que escribió ese código no es un pibe cualquiera. Tiene un apodo, un estilo, y yo sé cómo lo llaman.
+136. FACU: ¿Viste, gallego? Por eso me cae bien. No da gato por liebre. Bueno, mirá: el que escribió ese código no es un pibe cualquiera. Tiene un apodo, un estilo, y yo sé cómo lo llaman.
     파쿠: 봐, 갈레고. 그래서 내가 쟤를 좋아해. 속여 팔질 않거든. 자, 들어 봐. 그 코드 쓴 놈은 그냥 애송이가 아니야. 별명이 있고, 스타일이 있고, 사람들이 그놈을 뭐라고 부르는지 난 알아.
 
 137. ÁLVARO: Pues dímelo ya, y luego hablamos de lo que vale. Estoy cansado, y la feria no nos va a esperar.
     알바로: 그럼 지금 말해. 값은 그다음에 얘기하고. 나 피곤하고, 박람회는 우릴 안 기다려 줘.
 
-138. FACU: Así no, querido. Primero se habla de guita y después de nombres. Así no funciona el mundo, y vos lo sabés mejor que nadie.
-    파쿠: 그렇게는 안 되지, 친구. 먼저 돈 얘기, 이름은 그다음. 세상은 그렇게 안 굴러가. 너도 누구보다 잘 알잖아.
+138. FACU: Así no, querido. Primero se habla de guita y después de nombres. Así funciona el mundo, y vos lo sabés mejor que nadie.
+    파쿠: 그렇게는 안 되지, 친구. 먼저 돈 얘기, 이름은 그다음. 세상은 그렇게 굴러가. 너도 누구보다 잘 알잖아.
 
-139. ÁLVARO: ¿Y cómo funciona, según tú? Ilumíname, que para eso he subido veintiséis pisos en un ascensor de cristal.
-    알바로: 그럼 네 생각엔 어떻게 굴러가는데? 가르쳐 줘 봐. 그러려고 유리 엘리베이터 타고 26층까지 올라왔으니까.
+139. ÁLVARO: ¿Y cuánto vale ese nombre, según tú? Ilumíname, que para eso he subido veintiséis pisos en un ascensor de cristal.
+    알바로: 그럼 네 생각엔 그 이름이 얼마짜리인데? 가르쳐 줘 봐. 그러려고 유리 엘리베이터 타고 26층까지 올라왔으니까.
 
 140. FACU: Te vendo un nombre, che. Pero no es barato.
     파쿠: 이름 하나 팔게, 이봐. 근데 싸진 않아.

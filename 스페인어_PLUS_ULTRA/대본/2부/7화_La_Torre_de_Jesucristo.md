@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 7화 · 서사 기능: 용의자 첫 대면 — 명령 서버(C2)의 물리적 위치 확인, 오리올 비달 등장
-> - 배경: 2027년 3월 9일(화) 밤 11시 반 사르데냐 거리, 가우디 광장 앞에 세운 차 안 → 자정 무렵 마리나 거리 쪽 공사장 출입문과 기술실 → 공사용 리프트로 예수 그리스도 탑 최상층, 불 켜진 십자가 아래(트라문타나 북풍, 영하에 가까운 체감) → 새벽 2시 반 다시 차 안.
+> - 배경: 2027년 3월 9일(화) 밤 11시 반 마리나 거리, 가우디 광장 앞에 세운 차 안 → 자정 무렵 마리나 거리 쪽 공사장 출입문과 기술실 → 공사용 리프트로 예수 그리스도 탑 최상층, 불 켜진 십자가 아래(트라문타나 북풍, 영하에 가까운 체감) → 새벽 2시 반 다시 차 안.
 > - 등장인물: 알바로, 누리아, 로이그(전화), 루시아(음성 메시지), 경비원(GUARDIA DE SEGURIDAD), 오리올, 이케르(전화)
 > - 난이도: B1+–B2 · 턴 수: 148
 > - 이번 화의 핵심 표현: "tapadera", "que no toquéis nada", "que conste", "intervenir comunicaciones", "dar la vuelta (a algo)", "no decir ni mu", "más vale que…", "antes de que + 접속법"
@@ -16,10 +16,10 @@
 ## Guion
 
 001. ROIG: ¿Me oís bien? Os lo digo una vez, porque no pienso repetirlo. A las doce menos cuarto, puerta de la calle Marina. Os abre un vigilante que se llama Quim.
-    로이그: 잘 들려? 한 번만 말한다, 두 번은 안 해. 열한 시 사십오 분, 마리나 거리 쪽 문. 킴라는 경비가 열어 줄 거야.
+    로이그: 잘 들려? 한 번만 말한다, 두 번은 안 해. 열한 시 사십오 분, 마리나 거리 쪽 문. 킴이라는 경비가 열어 줄 거야.
 
 002. ÁLVARO: Te oímos, Mercè. Puerta de Marina, el tal Quim, a las doce menos cuarto.
-    알바로: 들려요, 메르세. 마리나 문, 킴라는 사람, 열한 시 사십오 분.
+    알바로: 들려요, 메르세. 마리나 문, 킴이라는 사람, 열한 시 사십오 분.
 
 003. ROIG: Para la Junta Constructora sois dos técnicos de una consultora que trabaja para la aseguradora. Revisión de la red de sensores, por lo de las alertas del congreso. Ni una palabra más.
     로이그: 공사위원회 쪽에선 너희가 보험사 일을 하는 컨설팅 회사 기술자 두 명이야. 박람회 경보 때문에 센서 네트워크 점검 나온 거고. 그 이상은 한마디도 하지 마.
@@ -27,8 +27,8 @@
 004. NÚRIA: ¿Y quién se ha inventado lo de la aseguradora? Porque nadie que yo conozca revisa nada a medianoche.
     누리아: 보험사 얘긴 누가 지어낸 거예요? 내가 아는 사람 중에 한밤중에 점검하는 사람은 없거든요.
 
-005. ROIG: Yo. Y quiero que la tapadera aguante, Ballester, así que no me hagas arrepentirme.
-    로이그: 내가. 그리고 그 위장이 버텨 줬으면 해, 발레스테르. 그러니까 후회하게 만들지 마.
+005. ROIG: Yo. Y quiero que la tapadera aguante, Ballester, así que no hagas que me arrepienta.
+    로이그: 내가. 그리고 그 위장이 버텨 줬으면 해, 바예스테르. 그러니까 후회하게 만들지 마.
 
 006. ÁLVARO: ¿Y cuánto tiempo tenemos ahí dentro antes de que alguien pregunte?
     알바로: 거기서 누가 묻기 전까지 시간은 얼마나 있어요?
@@ -63,11 +63,11 @@
 016. NÚRIA: ¿Qué es eso que te vibra en el bolsillo? No me digas que es tu directora otra vez.
     누리아: 주머니에서 뭐가 울리는 거야? 설마 또 너네 국장은 아니지?
 
-017. ÁLVARO: Mi hija. Un audio. Desde el sábado me manda uno cada noche y yo no le contesto.
-    알바로: 내 딸. 음성 메시지. 토요일부터 밤마다 하나씩 보내는데, 내가 답을 안 해.
+017. ÁLVARO: Mi hija. Un audio. Desde el domingo me manda uno cada noche y yo no le contesto.
+    알바로: 내 딸. 음성 메시지. 일요일부터 밤마다 하나씩 보내는데, 내가 답을 안 해.
 
-018. NÚRIA: Pues escúchalo, hombre. Todavía faltan veinte minutos para las doce menos cuarto.
-    누리아: 그럼 들어, 좀. 열한 시 사십오 분까진 아직 이십 분 남았어.
+018. NÚRIA: Pues escúchalo, hombre. Todavía faltan quince minutos para las doce menos cuarto.
+    누리아: 그럼 들어, 좀. 열한 시 사십오 분까진 아직 십오 분 남았어.
 
 019. LUCÍA: Papá, contesta. Es un audio, no una bomba. Ya sé que no puedes hablar de… eso. Vale. Pero por lo menos dime que estás bien, que mamá me ha preguntado y no sabía qué decirle.
     루시아: 아빠, 답장해. 음성 메시지지 폭탄 아니잖아. 아빠가… 그거에 대해 말 못 하는 거 알아. 알았어. 근데 적어도 괜찮다고는 말해 줘. 엄마가 물어봤는데 뭐라고 해야 할지 몰랐단 말이야.
@@ -427,7 +427,7 @@
     알바로: 오늘 밤엔 아무도 누구 하나 안 건드려, 약속해. 근데 날 밝기 전에 저 청년이 누군지는 알아야겠어. 이케르한테 전화할게.
 
 138. IKER: Son las dos y media, Gato. Tengo a la gata dormida encima del pecho y un Athletic-Betis grabado sin ver. Más vale que sea importante.
-    이케르: 두 시 반이에요, 가토. 고양이는 내 가슴 위에서 자고 있고, 녹화해 둔 아틀레틱-베티스 경기는 아직 못 봤어요. 중요한 일이어야 할 거예요.
+    이케르: 두 시 반이에요, 가토. 고양이는 제 가슴 위에서 자고 있고, 녹화해 둔 아틀레틱-베티스 경기는 아직 못 봤어요. 중요한 일이어야 할 거예요.
 
 139. ÁLVARO: Oriol Vidal. Ingeniero, veintitantos, despacho técnico de la Sagrada Familia. Quiero que me lo mires todo antes de que me levante.
     알바로: 오리올 비달. 엔지니어, 이십대 후반, 사그라다 파밀리아 기술사무소. 나 일어나기 전까지 이 사람 전부 좀 뒤져 줘.

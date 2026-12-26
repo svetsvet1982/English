@@ -19,7 +19,7 @@
 001. CLIMENT: Ya estamos. Esa caseta blanca entre los arrozales es la estación de amarre. Quien pase por aquí en bici pensaría que es una depuradora.
     클리멘트: 다 왔어. 논 사이에 있는 저 하얀 건물이 케이블 상륙국이야. 자전거 타고 지나가는 사람은 정수장인 줄 알 거야.
 
-002. ÁLVARO: ¿Eso? ¿Me está diciendo que por esa caseta, que parece un almacén de aperos, pasa internet?
+002. ÁLVARO: ¿Eso? ¿Me estás diciendo que por esa caseta, que parece un almacén de aperos, pasa internet?
     알바로: 저게? 농기구 창고처럼 생긴 저 건물로 인터넷이 지나간다고?
 
 003. OKSANA: Por ahí pasa casi todo, señor Medina. Internet, los bancos, las llamadas a Mallorca y una parte de mi trabajo que usted no ve.
@@ -58,7 +58,7 @@
 014. ÁLVARO: O sea, que si se va la luz y además se rompe el cable...
     알바로: 그러니까 정전이 났는데 케이블까지 끊기면…
 
-015. OKSANA: Entonces no solo estaríamos a oscuras. Estaríamos sordos. Primero te quitan la luz; después, los oídos.
+015. OKSANA: Entonces no solo estaríamos a oscuras. Estaríamos sordos. Primero le quitan a uno la luz; después, los oídos.
     옥사나: 그럼 우린 어둠 속에 있는 것만이 아니게 됩니다. 귀까지 먹게 되죠. 먼저 전기를 빼앗고, 그다음엔 귀를 빼앗는 겁니다.
 
 016. CLIMENT: Xe, qué alegría me das un lunes por la mañana. Si llego a saber que la visita era para esto, me quedo en el cuartel con el ventilador.
@@ -167,10 +167,10 @@
     이케르: 재밌는 건요, 선주 세룰리언 내비게이션은 마셜제도, 관리사는 두바이, 그리고 배를 빌린 용선주는 형도 아는 리마솔 회사예요.
 
 051. ÁLVARO: No me digas que es Nordlicht, Iker, porque como me digas que sí, esta noche no duermo.
-    알바로: 설마 노르틀리히트라고 하지 마, 이케르. 맞다고 하면 나 오늘 밤 잠 못 잔다.
+    알바로: 설마 노르트리히트라고 하지 마, 이케르. 맞다고 하면 나 오늘 밤 잠 못 잔다.
 
 052. IKER: Nordlicht Trading. Ni de coña... espera, sí. Son ellos.
-    이케르: 노르틀리히트 트레이딩. 설마… 잠깐, 맞네. 그놈들이에요.
+    이케르: 노르트리히트 트레이딩. 설마… 잠깐, 맞네. 그놈들이에요.
 
 053. OKSANA: La misma empresa que compró el código que entró en mi red. Ahora alquila un barco que espera encima de mi cable.
     옥사나: 제 송전망에 들어온 코드를 산 바로 그 회사요. 이제는 제 케이블 위에서 기다리는 배를 빌렸군요.
@@ -220,8 +220,8 @@
 068. SANTI: Una cosa más, si me permite, directora. Álvaro, por el procedimiento: lo que esté mirando Etxeberria, que pase por el gabinete. Así nos ahorramos sustos.
     산티: 하나만 더요, 국장님, 괜찮으시다면. 알바로, 절차대로 하죠. 에체베리아가 보고 있는 건 비서실을 거치게 해 주세요. 그래야 놀랄 일이 없죠.
 
-069. ÁLVARO: ¿Estabas escuchando, Santi? No sabía que esta llamada fuera a tres bandas.
-    알바로: 듣고 있었어, 산티? 이게 3자 통화인 줄은 몰랐네.
+069. ÁLVARO: ¿Estaba usted escuchando, Santiago? No sabía que esta llamada fuera a tres bandas.
+    알바로: 듣고 계셨습니까, 산티아고? 이게 3자 통화인 줄은 몰랐네요.
 
 070. SANTI: Estoy en el despacho de la directora a las once de la noche, Álvaro. Escuchar es mi trabajo. Buenas noches.
     산티: 밤 11시에 국장님 방에 있잖아요, 알바로. 듣는 게 제 일입니다. 안녕히 주무세요.
@@ -391,8 +391,8 @@
 125. IKER: Los fallos del sistema no eligen. Mis compañeros de la mesa de al lado siguen trabajando tan tranquilos. Solo me lo han cerrado a mí, y justo mientras buscaba esa cara.
     이케르: 시스템 오류는 사람을 고르지 않아요. 옆자리 동료들은 아무렇지 않게 계속 일하고 있어요. 나만 막혔어요. 그것도 딱 그 얼굴을 찾고 있을 때.
 
-126. ÁLVARO: Una pregunta, y no te enfades: ¿lo subiste al gabinete, como pidió Santi anoche?
-    알바로: 하나만 물을게, 화내지 말고. 어젯밤 산티가 말한 대로 비서실에 올렸어?
+126. ÁLVARO: Una pregunta, y no te enfades: ¿lo subiste al gabinete, como pidió Santi el martes?
+    알바로: 하나만 물을게, 화내지 말고. 화요일에 산티가 말한 대로 비서실에 올렸어?
 
 127. IKER: Ni de coña. Te lo mandé a ti, fuera de los canales. Y aun así lo saben.
     이케르: 절대 아니죠. 채널 밖으로 형한테만 보냈어요. 그런데도 알아요.

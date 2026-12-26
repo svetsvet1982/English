@@ -7,8 +7,8 @@
 > - 배경: 2027년 3월 2일(화) 밤 10시 반, 바르셀로나 돛 모양 호텔 26층 테라스 바(3화에서 이어짐) → 3월 3일(수) 오전 9시, 에이샴플레 발메스 거리 CNI 카탈루냐 지부 로이그의 사무실 → 같은 날 정오, 바르셀로네타 시장 앞 벤치 → 같은 날 밤 11시, 포블레노우 22@ 옛 직물공장 건물 Fosca Labs. 바람 그친 3월 밤.
 > - 등장인물: 파쿠, 알바로, 누리아, 로이그, 라몬(전화), 이케르(스피커폰)
 > - 난이도: B1+–B2 · 턴 수: 136
-> - 이번 화의 핵심 표현: "regatear", "gastos reservados", "jugarse el cuello", "dejar huella", "no hay quien + 접속법", "es imprescindible que + 접속법", "por mucho que + 접속법", "luca(s)"
-> - 방언 포인트: 파쿠의 *lucas*(천 단위 돈), *guita*, *quilombo*, *ni en pedo*, *re-*(강조 접두사), *dale*; 로이그의 *escolti*, *vostè*, *ja veurem*; 누리아의 *home*, *collons*, *ostres*; 라몬의 마드리드 구어
+> - 이번 화의 핵심 표현: "regatear", "gastos reservados", "deber de + 동사원형", "dejar huella", "no hay quien + 접속법", "es imprescindible que + 접속법", "por mucho que + 접속법", "luca(s)"
+> - 방언 포인트: 파쿠의 *lucas*(천 단위 돈), *guita*, *quilombo*, *ni en pedo*, *re-*(강조 접두사), *dale*; 로이그의 *escolti*, *ja veurem*; 누리아의 *home*, *collons*, *ostres*; 라몬의 마드리드 구어
 > - 복선/연결: 3화 끝 "Te vendo un nombre"에서 시작. 파쿠의 "corbata y gestión del riesgo"(아탈라야 암시)와 "si me pasa algo"(10화 피살 복선). 1부 훌리오의 휴대전화 감청 프로그램과 같은 뼈대 — 8월 버전은 포물선, 3월 버전은 현수선. 가우디의 사슬 모형과 쌍곡면 → 7화 사그라다 파밀리아. 누리아가 스파이웨어를 "Catenaria"라 명명.
 
 ---
@@ -31,7 +31,7 @@
     누리아: 창문도 없고, 드럼 연습하는 이웃도 딸린 걸로.
 
 006. FACU: Por eso vivo en hoteles, Ballester. ¿Qué me ofrecés vos, gallego?
-    파쿠: 그래서 내가 호텔에 사는 거야, 발레스테르. 넌 얼마 부를 건데, 갈레고?
+    파쿠: 그래서 내가 호텔에 사는 거야, 바예스테르. 넌 얼마 부를 건데, 갈레고?
 
 007. ÁLVARO: Diez mil. Y que no te pregunte nadie por Las Vegas.
     알바로: 만. 그리고 라스베이거스 일은 아무도 안 묻는 걸로.
@@ -55,7 +55,7 @@
     누리아: 그게 없으면 우리한테 무슨 일이 생기는데? 똑바로 말해. 수수께끼 할 기분 아니니까.
 
 014. FACU: Que el jueves cierra la feria, los ministros se vuelven a casa con el bicho en el bolsillo y vos, Ballester, te quedás mirando un código sin dueño hasta que te salgan canas.
-    파쿠: 목요일에 박람회가 끝나고, 장관들은 벌레를 주머니에 넣은 채 집에 가고, 너, 발레스테르는 주인 없는 코드를 머리 셀 때까지 쳐다보게 되겠지.
+    파쿠: 목요일에 박람회가 끝나고, 장관들은 벌레를 주머니에 넣은 채 집에 가고, 너, 바예스테르는 주인 없는 코드를 머리 셀 때까지 쳐다보게 되겠지.
 
 015. NÚRIA: Ya tengo alguna cana, y casi todas me las ha sacado gente como tú. No me asustas, Facu.
     누리아: 흰머리 벌써 좀 있어. 거의 다 너 같은 인간들 때문에 난 거고. 하나도 안 무서워, 파쿠.
@@ -73,7 +73,7 @@
     알바로: 배 안 고파. 삼만. 일어나기 전에 부르는 마지막 금액이야.
 
 020. FACU: Levantate, dale. Andá. La puerta está ahí, al lado del ascensor de cristal, el que marea a la Ballester. Pero si te vas, mañana el precio sube, y no poco.
-    파쿠: 일어나, 어서. 가 봐. 문은 저기야. 발레스테르 어지럽게 하는 유리 엘리베이터 옆. 근데 지금 가면 내일은 값이 올라, 그것도 꽤.
+    파쿠: 일어나, 어서. 가 봐. 문은 저기야. 바예스테르 어지럽게 하는 유리 엘리베이터 옆. 근데 지금 가면 내일은 값이 올라, 그것도 꽤.
 
 021. NÚRIA: Facu, escolta. Lo que no entiendo es por qué tienes tanto miedo. Tú nunca has tenido miedo de nada, salvo de quedarte sin batería.
     누리아: 파쿠, 들어 봐. 내가 이해 안 되는 건 네가 왜 그렇게 겁을 먹었냐는 거야. 넌 배터리 떨어지는 거 말곤 아무것도 무서워한 적 없잖아.
@@ -103,7 +103,7 @@
     알바로: 회사 여러 개가 떠오르네. 오만, 파쿠. 현금으로, 내일. 잘리지 않고 구할 수 있는 건 그게 전부야.
 
 030. FACU: Cincuenta lucas. Mirá vos. Es re poco, pero me cae bien la Ballester.
-    파쿠: 오만이라. 이것 봐라. 진짜 적은데, 발레스테르가 맘에 들어서.
+    파쿠: 오만이라. 이것 봐라. 진짜 적은데, 바예스테르가 맘에 들어서.
 
 031. NÚRIA: A mí no me metas en tus cuentas, Facu.
     누리아: 네 계산에 나 끼워 넣지 마, 파쿠.
@@ -121,7 +121,7 @@
     누리아: 아무 일 없을 거야, 파쿠. 20년째 비밀 팔면서 여전히 여기서 엄청 비싼 진토닉 마시고 있잖아.
 
 036. FACU: Qué linda sos cuando mentís, Ballester. Mañana a las doce, en la puerta del mercado de la Barceloneta. Vení solo, gallego, y no traigas esa bufanda del Atleti, que llama la atención.
-    파쿠: 거짓말할 때 참 예쁘다, 발레스테르. 내일 열두 시, 바르셀로네타 시장 입구. 혼자 와, 갈레고. 그리고 그 아틀레티 목도리는 하지 마. 눈에 띄니까.
+    파쿠: 거짓말할 때 참 예쁘다, 바예스테르. 내일 열두 시, 바르셀로네타 시장 입구. 혼자 와, 갈레고. 그리고 그 아틀레티 목도리는 하지 마. 눈에 띄니까.
 
 037. ÁLVARO: Espera un momento. ¿Cómo sabes tú lo de la bufanda? Hoy no la llevo, y ayer solo me vio un taxista del Barça.
     알바로: 잠깐만. 목도리는 어떻게 알아? 오늘은 안 했고, 어제는 바르사 팬 택시 기사밖에 못 봤는데.
@@ -135,8 +135,8 @@
 040. ÁLVARO: Lo ha oído perfectamente: cincuenta mil, en billetes usados de cincuenta y de veinte.
     알바로: 정확히 들으셨습니다. 오만, 50유로랑 20유로짜리 헌 지폐로요.
 
-041. ROIG: Escolti, Medina. Lleva usted un mes en Barcelona. En un mes me ha traído una queja de la delegación alemana, una entrevista de la Ballester en TV3 y ahora esto.
-    로이그: 이봐요, 메디나 씨. 바르셀로나 온 지 한 달입니다. 한 달 동안 독일 대표단 항의 하나, TV3에 나온 발레스테르 인터뷰 하나, 그리고 이제 이걸 가져왔군요.
+041. ROIG: Escolti, Medina. Lleva usted un mes en Barcelona. En un mes me ha traído una queja de la delegación alemana, a la Ballester, la de la entrevista de TV3, y ahora esto.
+    로이그: 이봐요, 메디나 씨. 바르셀로나 온 지 한 달입니다. 한 달 동안 독일 대표단 항의 하나, TV3 인터뷰로 유명한 그 바예스테르, 그리고 이제 이걸 가져왔군요.
 
 042. ÁLVARO: También le traje las taquillas de la Fira. Antes de la una, como me pidió.
     알바로: 피라 사물함 건도 가져왔죠. 말씀하신 대로 한 시 전에요.
@@ -159,8 +159,8 @@
 048. ÁLVARO: Sé que el programa se instaló en el móvil de Albers a través de esa taquilla. Sé que no fue al azar: el bicho elige a sus víctimas. Y sé que Lerner tuvo contacto con quien lo escribió.
     알바로: 그 프로그램이 그 사물함을 통해 알버스 폰에 깔렸다는 걸 압니다. 우연이 아니라는 것도요. 벌레가 피해자를 골라요. 그리고 레르네르가 그걸 쓴 사람이랑 접촉했다는 것도 압니다.
 
-049. ROIG: ¿Y de todo esto ha informado a Madrid, o también piensa contárselo a ellos los últimos?
-    로이그: 이 모든 걸 마드리드에 보고했습니까, 아니면 거기에도 제일 마지막에 말할 생각입니까?
+049. ROIG: ¿Y de todo esto ha informado a Madrid, o ellos también van a ser los últimos en enterarse?
+    로이그: 이 모든 걸 마드리드에 보고했습니까, 아니면 거기도 제일 마지막에 알게 됩니까?
 
 050. ÁLVARO: Se lo he contado a Iker Etxeberria, de manera informal, porque necesitaba que me cruzara unos datos.
     알바로: 이케르 에체베리아한테 비공식적으로 얘기했습니다. 데이터 좀 대조해 달라고 해야 했거든요.
@@ -178,7 +178,7 @@
     알바로: 듣고 있습니다. 두 번째가 첫 번째보다 덜 반가울 거라는 건 짐작하지만요.
 
 055. ROIG: Pienso que usted es un problema que Madrid me ha mandado para que deje de ser suyo. Pienso que la Ballester nos odia con razón. Y pienso que, por desgracia, tiene usted razón.
-    로이그: 난 당신이 마드리드가 자기들 골칫거리에서 치우려고 나한테 보낸 문제라고 생각합니다. 발레스테르가 우릴 미워하는 데는 이유가 있다고 생각하고요. 그리고 안타깝게도 당신 말이 맞다고 생각합니다.
+    로이그: 난 당신이 마드리드가 자기들 골칫거리에서 치우려고 나한테 보낸 문제라고 생각합니다. 바예스테르가 우릴 미워하는 데는 이유가 있다고 생각하고요. 그리고 안타깝게도 당신 말이 맞다고 생각합니다.
 
 056. ÁLVARO: Gracias por la sinceridad, de verdad. ¿Y lo que va a hacer? Porque eso es lo que me interesa.
     알바로: 솔직하게 말씀해 주셔서 감사합니다, 진심으로. 그럼 뭘 하실 건데요? 제가 궁금한 건 그거니까요.
@@ -196,10 +196,10 @@
     알바로: 공평하네요. 우리 아버지도 뭐든 수첩에 적으셨죠.
 
 061. ROIG: Y otra cosa. Por mucho que le guste la Ballester, no le deje tocar el dinero. Si un día esto sale en un periódico, no quiero que su foto aparezca al lado de una bolsa.
-    로이그: 그리고 하나 더. 발레스테르가 아무리 맘에 들어도 돈엔 손대지 못하게 하세요. 언젠가 이게 신문에 나면 그 사람 사진이 돈 가방 옆에 실리는 건 원치 않으니까요.
+    로이그: 그리고 하나 더. 바예스테르가 아무리 맘에 들어도 돈엔 손대지 못하게 하세요. 언젠가 이게 신문에 나면 그 사람 사진이 돈 가방 옆에 실리는 건 원치 않으니까요.
 
 062. ÁLVARO: Para que conste en su libreta: a mí no me gusta la Ballester. Me parece insoportable.
-    알바로: 수첩에 적어 두세요. 전 발레스테르 맘에 안 듭니다. 견딜 수가 없는 사람이에요.
+    알바로: 수첩에 적어 두세요. 전 바예스테르 맘에 안 듭니다. 견딜 수가 없는 사람이에요.
 
 063. ROIG: Claro que no. Por eso la defiende tanto. Ahí tiene la bolsa, en el armario. Cuéntelos delante de mí, billete a billete, y luego firme aquí, donde pone "conforme".
     로이그: 그렇겠죠. 그래서 그렇게 감싸는 거고. 가방은 저기 캐비닛에 있습니다. 내 앞에서 한 장 한 장 세고, 여기 '확인'이라고 적힌 데 서명하세요.
@@ -210,8 +210,8 @@
 065. RAMÓN: ¿En el metro? ¿Pero allí, en Barcelona, también tienen metro? Yo creía que ibais todos en bicicleta.
     라몬: 지하철? 거기 바르셀로나에도 지하철이 있어? 난 다들 자전거 타고 다니는 줄 알았지.
 
-066. ÁLVARO: Claro, papá. Barcelona tiene metro desde hace casi cien años. Y hay una línea, la nueve, que va sin conductor.
-    알바로: 당연하지, 아빠. 바르셀로나는 지하철이 생긴 지 거의 백 년 됐어. 그리고 9호선이라고, 기관사 없이 다니는 노선도 있어.
+066. ÁLVARO: Claro, papá. Barcelona tiene metro desde hace más de cien años. Y hay una línea, la nueve, que va sin conductor.
+    알바로: 당연하지, 아빠. 바르셀로나는 지하철이 생긴 지 백 년이 넘었어. 그리고 9호선이라고, 기관사 없이 다니는 노선도 있어.
 
 067. RAMÓN: ¿Sin conductor? ¿Y quién mira las vías? ¿Y quién dice "próxima estación"?
     라몬: 기관사가 없어? 그럼 선로는 누가 봐? "다음 역은" 소리는 누가 하고?
@@ -355,7 +355,7 @@
     알바로: 오케이. 그건 그려진다. 우리 딸이 어릴 때 디아볼로 갖고 놀았거든.
 
 114. NÚRIA: Gaudí lo usó para las ventanas y las bóvedas de la Sagrada Família. Con líneas rectas haces una superficie curva que deja pasar la luz. Es la geometría favorita de su última obra.
-    누리아: 가우디는 그걸 사그라다 파밀리아의 창이랑 궁륭에 썼어. 직선으로 빛이 통과하는 곡면을 만드는 거지. 그의 마지막 작품이 제일 아끼는 기하학이야.
+    누리아: 가우디는 그걸 사그라다 파밀리아의 창이랑 궁륭에 썼어. 직선으로 빛이 통과하는 곡면을 만드는 거지. 그의 마지막 작품에서 제일 즐겨 쓴 기하학이야.
 
 115. ÁLVARO: Así que nuestro hombre conoce a Gaudí, como cualquier guía turístico de la Sagrada Família.
     알바로: 그러니까 우리 범인은 가우디를 안다는 거네. 사그라다 파밀리아 관광 가이드처럼.
@@ -367,7 +367,7 @@
     이케르: 건축 수업 방해해서 죄송해요. 누리아 씨, 스피커로 잘 들려요?
 
 118. NÚRIA: Perfectamente, Iker, aunque se oye la tele de tu vecino. ¿Has podido comparar las dos muestras que te mandé?
-    누리아: 완벽하게요, 이케르. 옆집 TV 소리가 좀 들리긴 하지만. 내가 보낸 샘플 두 개 비교해 봤어요?
+    누리아: 완벽하게 들려, 이케르. 옆집 TV 소리가 좀 들리긴 하지만. 내가 보낸 샘플 두 개 비교해 봤어?
 
 119. IKER: Sí. El programa que tenía el móvil de Julio Prieto en agosto y el de Albers tienen el mismo esqueleto. Mismo orden, mismas manías. Es el mismo autor, dos versiones distintas.
     이케르: 네. 훌리오 프리에토 폰에 8월부터 있던 프로그램이랑 알버스 거랑 뼈대가 똑같아요. 순서도 같고, 버릇도 같고. 같은 사람이에요, 버전만 두 개고.

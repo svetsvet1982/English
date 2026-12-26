@@ -82,7 +82,7 @@
 022. ÁLVARO: ¿Verificación de qué? Si dice que solo habla conmigo.
     알바로: 뭘 검증해? 나하고만 얘기하겠다잖아.
 
-023. SANTI: Buenos días, Álvaro. Verificación de que no es una trampa, que es lo mínimo cuando un exespía ruso pide a uno de los nuestros por su nombre de guerra.
+023. SANTI: Buenos días, Álvaro. Verificación de que no es una trampa, que es lo mínimo cuando un exespía ruso pide hablar con uno de los nuestros por su nombre de guerra.
     산티: 좋은 아침입니다, 알바로. 함정이 아닌지 확인하는 거죠. 전직 러시아 스파이가 우리 요원을 작전명으로 콕 집어 찾는데, 그 정도는 기본 아닙니까.
 
 024. ÁLVARO: Buenos días, Santiago. ¿Y no se le ocurrió avisarme antes de montar la cita?
@@ -143,7 +143,7 @@
     알바로: 그걸 이제 죽은 사람한테 물어보러 가는 거야.
 
 043. CLIMENT: ¿Medina? Xe, por fin. Teniente Amparo Climent, Información de Alicante. Pase por aquí, a la sombra, que el sol de las dos y media no perdona.
-    클리멘트: 메디나? 아이고, 드디어 오셨네. 알리칸테 정보팀 아파로 클리멘트 중위예요. 이쪽 그늘로 와요. 오후 두 시 반 햇볕은 봐주는 게 없으니까.
+    클리멘트: 메디나? 아이고, 드디어 오셨네. 알리칸테 정보팀 암파로 클리멘트 중위예요. 이쪽 그늘로 와요. 오후 두 시 반 햇볕은 봐주는 게 없으니까.
 
 044. ÁLVARO: Treinta y ocho grados en el coche. Y el aire acondicionado decidió jubilarse en Almansa.
     알바로: 차 안이 38도예요. 에어컨은 알만사에서 은퇴하기로 했고.
@@ -152,13 +152,13 @@
     클리멘트: 테랄이에요, 서쪽에서 부는 바람. 내륙에서 내려와서 라만차의 화덕을 통째로 실어 와요. 6월에 온 걸 환영해요.
 
 046. ÁLVARO: ¿Y este es el garaje? Lo imaginaba más grande, para alguien que vivía con tanto miedo.
-    알바로: 여기가 그 차고야? 그렇게 겁먹고 살던 사람 치고는 더 클 줄 알았는데.
+    알바로: 여기가 그 차고예요? 그렇게 겁먹고 살던 사람이면 더 클 줄 알았는데요.
 
 047. CLIMENT: Este es. La puerta automática, abierta hasta la mitad. El coche con el motor apagado y la puerta del conductor abierta. Y él, aquí, entre el coche y la pared.
     클리멘트: 여기예요. 자동문은 반쯤 열려 있었고, 차는 시동이 꺼진 채 운전석 문이 열려 있었어요. 그리고 그 사람은 여기, 차하고 벽 사이에.
 
 048. ÁLVARO: En Madrid me dijeron que fueron dos disparos. ¿Lo confirmáis vosotros, o eso también está por verificar?
-    알바로: 마드리드에선 두 발이라고 하던데. 여기서도 확인된 거예요, 아니면 그것도 검증 대기 중이에요?
+    알바로: 마드리드에선 두 발이라고 하던데요. 여기서도 확인된 거예요, 아니면 그것도 검증 대기 중이에요?
 
 049. CLIMENT: Dos. Uno en el pecho y otro en la cabeza, muy juntos. Y nadie oyó nada, en una urbanización llena de jubilados ingleses que se despiertan si se cae una almendra del árbol.
     클리멘트: 두 발. 가슴에 하나, 머리에 하나, 아주 가깝게. 그런데 아무도 못 들었대요. 나무에서 아몬드 하나만 떨어져도 깨는 영국 은퇴자들이 가득한 단지에서요.
@@ -203,7 +203,7 @@
     알바로: 좋아. 과르디아 시빌 8년 했어. 알바로라고 불러.
 
 063. CLIMENT: Amparo. Y ahora mira esto, Álvaro, que es lo raro de verdad.
-    클리멘트: 아파로. 그럼 이거 좀 봐, 알바로. 진짜 이상한 건 이거야.
+    클리멘트: 암파로. 그럼 이거 좀 봐, 알바로. 진짜 이상한 건 이거야.
 
 064. ÁLVARO: A ver, enséñamelo, que llevo cuatro horas de carretera y ya no me sorprende casi nada.
     알바로: 어디 보여 줘. 네 시간을 달려왔더니 이젠 웬만한 건 놀랍지도 않아.
@@ -233,7 +233,7 @@
     알바로: 마드리드에선 아주 적어. 너무 적어서, 내가 너라면 아직은 어떤 보고서에도 안 쓸 거야.
 
 073. CLIMENT: Xe, acabas de llegar y ya me pides que me calle algo en un atestado.
-    클리멘트: 이봐, 알바로. 오자마자 조서에서 뭘 빼 달라는 거야?
+    클리멘트: 이봐, 오자마자 조서에서 뭘 빼 달라는 거야?
 
 074. ÁLVARO: Te pido que esperes un par de días, no que mientas. No es lo mismo, y tú lo sabes.
     알바로: 이틀만 기다려 달라는 거지, 거짓말하라는 게 아니야. 그건 다른 얘기고, 너도 알잖아.
@@ -242,7 +242,7 @@
     클리멘트: 좋아, 이틀. 대신 나한테 다 얘기해. 우리가 무슨 시골 사촌인 줄 알아?
 
 076. ÁLVARO: Trato hecho, Amparo, palabra de exguardia civil. ¿Y la casa? ¿Ha entrado alguien antes que nosotros?
-    알바로: 약속할게, 아파로. 전직 과르디아 시빌으로서 하는 말이야. 집은? 우리보다 먼저 들어간 사람 있어?
+    알바로: 약속할게, 암파로. 전직 과르디아 시빌로서 하는 말이야. 집은? 우리보다 먼저 들어간 사람 있어?
 
 077. CLIMENT: Arriba, subiendo esas escaleras. La he precintado esta mañana. Si quieres verla con luz, vamos antes de que se ponga el sol.
     클리멘트: 위에. 저 계단 올라가면 돼. 오늘 아침에 봉인해 뒀어. 밝을 때 보고 싶으면 해 지기 전에 가자.
@@ -296,7 +296,7 @@
     클리멘트: 그럼 식료품 창고 좀 봐. 양초, 양초가 몇 상자씩이야. 건전지, 손으로 돌리는 라디오, 물통, 캠핑 버너, 한 달 치 통조림까지.
 
 094. ÁLVARO: Velas. Cajas de velas, Amparo. Eso no me lo esperaba, y ahora mismo es lo que menos me gusta.
-    알바로: 양초. 양초 상자들이라니, 아파로. 그건 예상 못 했어. 지금은 그게 제일 마음에 안 들어.
+    알바로: 양초. 양초 상자들이라니, 암파로. 그건 예상 못 했어. 지금은 그게 제일 마음에 안 들어.
 
 095. CLIMENT: Después del apagón de 2025 media España se compró una radio, pero esto es otra cosa. Esto es de alguien que sabía algo que nosotros no sabemos.
     클리멘트: 2025년 대정전 이후로 스페인 사람 절반은 라디오를 하나씩 샀지. 근데 이건 차원이 달라. 우리가 모르는 걸 알던 사람의 창고야.
@@ -316,11 +316,11 @@
 100. ÁLVARO: Yo estaba en Madrid, en la calle de mi padre. Los vecinos bajaron las sillas al portal y alguien sacó un transistor. Parecía una verbena sin música.
     알바로: 난 마드리드, 아버지 사는 동네에 있었어. 이웃들이 현관 앞에 의자를 내놓고, 누가 트랜지스터라디오를 꺼냈지. 음악 없는 동네 축제 같았어.
 
-101. CLIMENT: Y seis meses antes, la DANA. Estuve diez días en Paiporta con las botas llenas de barro. Aquí ya sabemos lo que es que se te lleve todo una noche.
+101. CLIMENT: Y seis meses antes, la DANA. Estuve diez días en Paiporta con las botas llenas de barro. Aquí ya sabemos lo que es perderlo todo en una noche.
     클리멘트: 그리고 그 반년 전엔 다나. 나 파이포르타에서 열흘 동안 장화에 진흙 가득 채우고 있었어. 여기 사람들은 하룻밤에 전부 쓸려 가는 게 뭔지 이미 알아.
 
 102. ÁLVARO: Lo siento, Amparo, no lo sabía. Desde Madrid la DANA se vio por la tele, y eso no es lo mismo.
-    알바로: 미안해, 아파로. 몰랐어. 마드리드에선 다나를 텔레비전으로 봤거든. 그건 같은 게 아니지.
+    알바로: 미안해, 암파로. 몰랐어. 마드리드에선 다나를 텔레비전으로 봤거든. 그건 같은 게 아니지.
 
 103. CLIMENT: No pasa nada. Venga, al cajón de la cocina. Debajo del cubertero hay algo que no he querido tocar sin ti.
     클리멘트: 괜찮아. 자, 부엌 서랍으로. 수저통 밑에 너 없이는 손대고 싶지 않았던 게 있어.
@@ -356,7 +356,7 @@
     클리멘트: 항구 쪽 민박에 방 하나 잡아 놨어. 작지만 에어컨은 있어. 이 테랄엔 그거 하나면 돼.
 
 114. ÁLVARO: Gracias, Amparo, de verdad. Mañana a las nueve, aquí, y si me retraso es que el mosquito ha ganado.
-    알바로: 고마워, 아파로, 진짜로. 내일 아홉 시, 여기서. 내가 늦으면 모기가 이긴 걸로 알아.
+    알바로: 고마워, 암파로, 진짜로. 내일 아홉 시, 여기서. 내가 늦으면 모기가 이긴 걸로 알아.
 
 115. LUCÍA: Papá, contesta. Es un audio, no una bomba. Mamá dice que estás en la playa. ¿En la playa? ¿Tú? Si es verdad, mándame una foto, porque no me lo creo.
     루시아: 아빠, 답장해. 음성 메시지지 폭탄 아니잖아. 엄마가 아빠 바닷가에 있대. 바닷가? 아빠가? 진짜면 사진 보내. 안 믿기니까.
@@ -391,8 +391,8 @@
 125. IKER: Llegó en 2022, con la guerra. Vivía en Paiporta hasta octubre del 24. Sale en las listas de ayudas de la DANA: vivienda en planta baja, pérdida total.
     이케르: 2022년에 전쟁 때문에 왔어요. 2024년 10월까지 파이포르타에 살았고요. 다나 지원금 명단에 있어요. 1층 주택, 전파.
 
-126. ÁLVARO: Joder. Perdió la casa en la riada y ahora le persigue un ruso con una libreta. Vaya año lleva.
-    알바로: 젠장. 홍수로 집을 잃었는데 이제는 수첩 든 러시아인이 쫓아다녔다고. 무슨 이런 해가 다 있어.
+126. ÁLVARO: Joder. Perdió la casa en la riada y luego la perseguía un ruso con una libreta. Vaya racha lleva.
+    알바로: 젠장. 홍수로 집을 잃었는데 이제는 수첩 든 러시아인이 쫓아다녔다고. 운도 지지리 없네.
 
 127. IKER: Ahora vive en Benimaclet, de alquiler, con una hermana que es enfermera en La Fe. Ni una multa, ni un antecedente. Limpia como una patena.
     이케르: 지금은 베니마클레트에서 월세 살아요. 라 페 병원 간호사인 여동생도 있고요. 벌금 한 장, 전과 하나 없어요. 완전 깨끗해요.
@@ -422,7 +422,7 @@
     클리멘트: 알바로, 누구랑 통화해? 잠깐 끊어 봐.
 
 136. ÁLVARO: ¿Qué pasa, Amparo? Tienes la cara de cuando encontraste la libreta debajo del cubertero.
-    알바로: 무슨 일이야, 아파로? 수저통 밑에서 수첩 찾았을 때 그 얼굴이야.
+    알바로: 무슨 일이야, 암파로? 수저통 밑에서 수첩 찾았을 때 그 얼굴이야.
 
 137. CLIMENT: Hay una mujer en la puerta. Dice que el muerto le debía una conversación.
     클리멘트: 문 앞에 여자가 하나 와 있어. 죽은 사람이 자기한테 대화 한 번을 빚졌대.
@@ -432,7 +432,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **pasar a alguien con…** — (전화를) ~에게 돌리다, 연결하다 / "no me pase con nadie más" (006), "Si me pasan con otro, cuelgo" (010)
-- **nombre de guerra** — (첩보·예명으로서의) 작전명, 가명 / "pide a uno de los nuestros por su nombre de guerra" (023), "¿por qué sabe un ruso tu nombre de guerra?" (041)
+- **nombre de guerra** — (첩보·예명으로서의) 작전명, 가명 / "pide hablar con uno de los nuestros por su nombre de guerra" (023), "¿por qué sabe un ruso tu nombre de guerra?" (041)
 - **prioridad baja** — 낮은 우선순위 / "Teníamos su ficha en un cajón: prioridad baja" (017)
 - **Si + 접속법 과거완료, 조건법** — (과거 사실의 반대 가정 → 현재 결과) / "Si me la hubierais pasado el domingo, ahora mismo estaría tomándome un café con él" (020)
 - **si hubiera sabido…, no habría + 과거분사** — 알았더라면 ~하지 않았을 것이다 / "si hubiera sabido antes lo que pedía, no habría esperado a ningún equipo de verificación" (038)

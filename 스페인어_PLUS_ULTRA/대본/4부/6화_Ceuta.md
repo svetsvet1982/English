@@ -9,7 +9,7 @@
 > - 난이도: B1+–B2 · 턴 수: 148
 > - 이번 화의 핵심 표현: "desmentir / un desmentido", "echar una mano", "ir a por alguien", "tú verás", "en cuanto + 접속법", "ciudadano colaborador", "ponérsele a uno los pelos de punta", "esté donde esté", "no tener precio", "Si + 접속법 과거완료, 조건법 (완료)"
 > - 방언 포인트: 일리야스의 단순한 스페인어와 다리자(모로코 아랍어) 단어 *wallah*(맹세코·진짜로), *bezzaf*(많이·너무), *walou*(아무것도), *safi*(알았어·됐어), *yallah*(가자), *shukran*(고마워요), *smahli*(미안해요), *l-bhar*(바다), *mash*(고양이) — 그의 "Si yo sé que es mentira, no voy al agua"(직설법 현재 가정, 095)와 알바로의 정확한 3형식 "Si lo hubieras sabido, no habrías ido"(096)의 대비 / 야신의 *exactement, mon ami, bon voyage* / 로시오의 *illo, miarma* / 마드리드 구어 *chaval, crío, a por él*
-> - 문법 포인트(4부: 접속법 과거완료·조건문 3형식): *Si me hubieran puesto este audio…, yo también me lo habría creído* (008) · *Lo que ya sabrías si hubieras estado en el lado bueno* (054) · *si lo hubiera dejado, no lo habría encontrado nunca más* (077) · *Si me lo hubieras preguntado otro día, te habría dicho que sí* (110) · *si la corriente hubiera sido un poco más fuerte, hoy estaríamos contando muertos* (124) · *Si hubiera ido detrás de él, ahora Ilyas estaría muerto* (130) · *Si se lo hubiera preguntado, ahora podría buscarlo* (131) · *Si usted hubiera elegido la maleta, esta llamada no existiría* (145)
+> - 문법 포인트(4부: 접속법 과거완료·조건문 3형식): *Si me hubieran puesto este audio…, yo también me lo habría creído* (008) · *Lo que ya sabrías si hubieras estado en el lado bueno* (054) · *si lo hubiera dejado, no lo habría encontrado nunca más* (077) · *Si me lo hubieras preguntado otro día, te habría dicho que sí* (110) · *si la corriente hubiera sido un poco más fuerte, ahora estaríamos contando muertos* (124) · *Si hubiera ido detrás de él, ahora Ilyas estaría muerto* (130) · *Si se lo hubiera preguntado, ahora podría buscarlo* (131) · *Si usted hubiera elegido la maleta, esta llamada no existiría* (145)
 > - 복선/연결: 5화 야신의 "Mañana en Ceuta"에서 이어짐. 가짜 음성은 모로코 해안 사령관 목소리를 합성한 것(실존 인물 아님) — 하룻밤에 1,200명을 움직인 '리허설'이자 7화 딥페이크 계획 해독의 전조. 사에스는 금속 케이스를 들고 불 끈 고무보트로 북쪽(반도 방향)으로 탈출, 케이스 내용은 미상(→ 11·12화 벨라스코 경호원). 리아드 다르 에르퀼 지배인 실종, 휴대폰 상자 철수. 야신의 대가: ① 지브롤터 서류 중 자기 폰을 감염시킨 고객 명단(로시오 편으로) ② 언젠가 설명 없는 전화 한 통 — 어디서든 받을 것. 일리야스는 세우타 미성년자 보호센터로(형 카림은 2021년 월경, 알메리아 비닐하우스). 누리아는 이케르에게서 로시오 번호를 받음 → 7화 카디스 집결.
 
 ---
@@ -142,8 +142,8 @@
 042. ROCÍO: ¿Y para qué quiere nadie esas imágenes? Son críos medio ahogados, por Dios, no un anuncio de turismo.
     로시오: 대체 누가 그런 영상을 원하는데? 반쯤 물에 빠진 애들이잖아, 세상에. 관광 광고도 아니고.
 
-043. ÁLVARO: Para que mañana salgan en todas las teles: "Ceuta, desbordada". Miedo, un mes antes de las elecciones. Y mientras todos miramos el agua, él se va.
-    알바로: 내일 모든 방송에 나오게 하려고. '세우타, 통제 불능.' 총선 한 달 전에 공포를 뿌리는 거지. 그리고 다들 바다를 보는 사이에 자긴 빠져나가고.
+043. ÁLVARO: Para que mañana salgan en todas las teles: "Ceuta, desbordada". Miedo, a mes y medio de las elecciones. Y mientras todos miramos el agua, él se va.
+    알바로: 내일 모든 방송에 나오게 하려고. '세우타, 통제 불능.' 총선 한 달 반 전에 공포를 뿌리는 거지. 그리고 다들 바다를 보는 사이에 자긴 빠져나가고.
 
 044. ROCÍO: Mira la maleta. Y abajo, en las rocas, una semirrígida sin luces. Viene a por él.
     로시오: 저 케이스 봐. 그리고 아래 바위 쪽에, 불 끈 고무보트. 저놈 데리러 오는 거야.
@@ -385,8 +385,8 @@
 123. ROCÍO: Mil doscientos, dicen. Casi todos han vuelto ya por su pie. Los menores, unos doscientos, están en los centros. Y nadie se ha ahogado. Esta vez, nadie.
     로시오: 천이백 명이래. 거의 다 벌써 제 발로 돌아갔고. 미성년자 이백 명쯤은 센터에 있어. 그리고 아무도 안 빠져 죽었어. 이번엔, 아무도.
 
-124. ÁLVARO: Esta vez. Pero si la corriente hubiera sido un poco más fuerte, hoy estaríamos contando muertos en esa playa.
-    알바로: 이번엔. 근데 물살이 조금만 더 셌어도, 오늘 그 해변에서 시신을 세고 있었을 거야.
+124. ÁLVARO: Esta vez. Pero si la corriente hubiera sido un poco más fuerte, ahora estaríamos contando muertos en esa playa.
+    알바로: 이번엔. 근데 물살이 조금만 더 셌어도, 지금쯤 그 해변에서 시신을 세고 있을 거야.
 
 125. ROCÍO: En las teles ya lo llaman "la crisis de agosto". Salen las imágenes del espigón, desde arriba, muy bonitas. Las de tu legionario, seguro.
     로시오: 방송에선 벌써 '8월 위기'라고 불러. 방파제 영상이 위에서 찍은 걸로 나오는데, 아주 근사해. 네 외인부대가 찍은 거겠지.
@@ -424,8 +424,8 @@
 136. YASSIN: Se los llevaron anoche, menos los que ya estaban repartidos en Castillejos. Los chicos los usaron para grabarse nadando. Muchos no sabían quién se los había regalado.
     야신: 어젯밤에 다 실어 갔습니다. 카스티예호스에 이미 나눠 준 것만 빼고요. 아이들은 그걸로 헤엄치는 자기 모습을 찍었지요. 누가 그걸 선물했는지도 모르는 애들이 많았습니다.
 
-137. YASSIN: También me han contado que esta mañana tenía usted a su hombre delante, con la maleta, y que eligió tirarse al agua por un niño de Tetuán.
-    야신: 오늘 아침 당신 눈앞에 그 남자가 케이스를 들고 있었는데, 당신은 테투안 아이를 위해 물에 뛰어드는 쪽을 골랐다고도 들었습니다.
+137. YASSIN: También me han contado que ayer por la mañana tenía usted a su hombre delante, con la maleta, y que eligió tirarse al agua por un niño de Tetuán.
+    야신: 어제 아침 당신 눈앞에 그 남자가 케이스를 들고 있었는데, 당신은 테투안 아이를 위해 물에 뛰어드는 쪽을 골랐다고도 들었습니다.
 
 138. ÁLVARO: Las noticias vuelan rápido en esta orilla del Estrecho, por lo que veo.
     알바로: 보아하니 해협 이쪽 기슭에선 소문이 빠르군요.
@@ -451,14 +451,14 @@
 145. YASSIN: Si usted hubiera elegido la maleta, señor Medina, esta llamada no existiría. Bon voyage.
     야신: 당신이 케이스를 골랐다면, 메디나 씨, 이 통화는 없었을 겁니다. 좋은 여행 되십시오.
 
-146. ROCÍO: Otro audio, y este es de un número español que no conozco. Dice que es una tal… Núria.
-    로시오: 또 음성 메시지. 이번엔 모르는 스페인 번호야. 무슨… 누리아래.
+146. ROCÍO: Ahora un audio, y este es de un número español que no conozco. Dice que es una tal… Núria.
+    로시오: 이번엔 음성 메시지. 모르는 스페인 번호야. 무슨… 누리아래.
 
 147. NÚRIA: Gato, soy Núria. Iker me ha pasado el número de tu sargento. Escolta, he visto lo de Ceuta: una voz falsa así no se hace en una cocina con un portátil. Alguien está probando algo gordo, i no m'agrada gens.
     누리아: 가토, 나 누리아. 이케르가 너네 경사 번호 줬어. 있잖아, 세우타 일 봤어. 그런 가짜 목소리는 부엌에서 노트북 하나로 만드는 게 아니야. 누가 뭔가 큰 걸 시험하고 있어. 진짜 마음에 안 들어.
 
-148. NÚRIA: Llego mañana a Cádiz. Oksana también.
-    누리아: 내일 카디스 도착해. 옥사나도 같이.
+148. NÚRIA: Llego el martes a Cádiz. Oksana también.
+    누리아: 화요일에 카디스 도착해. 옥사나도 같이.
 
 ---
 
@@ -471,11 +471,11 @@
 - **tú verás** — 알아서 해, 네가 판단해(책임을 떠넘기는 말) / "El chaval, menos. Tú verás." (061)
 - **en cuanto + 접속법** — ~하자마자(미래) / "Tírame un cabo en cuanto llegue a él" (065)
 - **Si + 직설법 현재 vs 접속법 과거완료** — 구어적 가정과 표준 3형식 / "Si yo sé que es mentira, no voy al agua." (095) → "Si lo hubieras sabido, no habrías ido." (096)
-- **Si + 접속법 과거완료, 조건법(현재)** — 과거 가정 → 현재 결과 / "si la corriente hubiera sido un poco más fuerte, hoy estaríamos contando muertos" (124), "Si hubiera ido detrás de él, ahora Ilyas estaría muerto" (130)
+- **Si + 접속법 과거완료, 조건법(현재)** — 과거 가정 → 현재 결과 / "si la corriente hubiera sido un poco más fuerte, ahora estaríamos contando muertos" (124), "Si hubiera ido detrás de él, ahora Ilyas estaría muerto" (130)
 - **ponérsele a uno los pelos de punta** — 소름이 돋다 / "se me ponen los pelos de punta" (129)
 - **esté donde esté** — 어디에 있든(양보의 반복 접속법) / "Y usted contestará, esté donde esté." (141)
 - **no tener precio** — 값을 매길 수 없다 / "Hay cosas que no tienen precio" (143)
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 4부 7화 "Las tres" — 카디스 산타 마리아 지구의 옥탑방. 누리아와 옥사나가 도착하고, 레나타와 로시오까지 다섯 사람이 처음으로 한 테이블에 앉는다. 세우타의 가짜 목소리는 리허설이었다 — 총선 전날 밤, 벨라스코가 노리는 것은 숫자가 아니라 믿음이다.
+- 4부 7화 "La azotea" — 카디스 산타 마리아 지구의 옥탑방. 누리아와 옥사나가 도착하고, 레나타와 로시오까지 다섯 사람이 처음으로 한 테이블에 앉는다. 세우타의 가짜 목소리는 리허설이었다 — 총선 전날 밤, 벨라스코가 노리는 것은 숫자가 아니라 믿음이다.

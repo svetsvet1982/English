@@ -9,7 +9,7 @@
 > - 난이도: B1+–B2 · 턴 수: 140
 > - 이번 화의 핵심 표현: "petaquero", "punto(망보는 아이)", "fardo / alijo", "chivato", "a la tercera", "jugársela a alguien", "cobrar por no saber", "Si + 접속법 과거완료, 조건법(완료)"
 > - 방언 포인트: 로시오의 *illo, quillo, miarma, chiquillo* / 파코의 산루카르 길거리 말투 *quillo, primo, me cago en la mar, ¿estamos?, ni harto de vino*, 말끝의 *¿eh?* / 하구 어휘 *goma*(고무 쾌속정), *caño*(늪지 수로), *marisma*(습지), *banco*(모래톱), *bocana*(항구 입구) / 알바로의 *tío, vale*
-> - 문법 포인트(4부: 접속법 과거완료·조건문 3형식): *Si hubiéramos tenido una patrullera de verdad… estarían vivos* (025) · *Si hubiera querido ahogarse, se habría tirado al mar* (068) · *Si me hubiera visto esta noche… me habría dado con la red* (074) · *Si me hubieran desterrado a Bilbao, estaría más gordo* (093) · *Si las cosas hubieran sido distintas, a lo mejor él sería guardia* (111) · *Si nos hubiera visto, ya estaría viniendo* (127) · *como si nunca hubiera pasado nada* (120)
+> - 문법 포인트(4부: 접속법 과거완료·조건문 3형식): *Si hubiéramos tenido una patrullera de verdad… estarían vivos* (025) · *Si hubiera querido ahogarse, se habría tirado al mar* (068) · *Si me hubiera visto esta noche… me habría dado con la red* (074) · *Si me hubieran desterrado a Bilbao, estaría más gordo* (093) · *Si las cosas hubieran sido distintas, a lo mejor él sería guardia* (111) · *Si nos hubiera visto, ya estaría viniendo* (127) · *como si no hubiera dormido en una semana* (120)
 > - 복선/연결: 1화 끝 "Mañana a las cuatro, en Sanlúcar"에서 이어짐. 로시오가 2024년 2월의 밤을 처음 끝까지 말한다(후안·미게, 허구). 파코 = 프란시스코 '엘 산루케뇨', 로시오가 2년 전 휘발유 통 40개로 체포한 적 있음, 여섯 살 딸. 작년 만사니야 축제 무렵부터 '정리된' 사업: 멕시코인들, 차에서 안 내리는 스페인 남자. 3월 치피오나 출신 19세 조종사의 '익사'. 냉동창고 14동 임차인 **Frío Estrecho SL**(2025년 설립, 명목 이사 79세 요양원 노인, 첫 고객 Verde Michoacán·Construcciones Albar) = 1부 "Proyecto Algeciras". 지브롤터 번호판(GBZ)의 검은 차와 지브롤터 은행 띠지 → 3화 지브롤터·나이절.
 
 ---
@@ -128,7 +128,7 @@
     로시오: 거기 서! 과르디아 시빌! 엎드려!
 
 038. PACO: ¡Quillo, que me ahogo! ¡Que no llevo nada, que no llevo nada!
-    파코: 이봐, 나 물 먹었어! 아무것도 없어, 아무것도 없다고!
+    파코: 이봐, 나 빠져 죽겠어! 아무것도 없어, 아무것도 없다고!
 
 039. ROCÍO: Al coche, atrás. Agacha la cabeza.
     로시오: 차에 타, 뒤에. 머리 숙여.
@@ -319,8 +319,8 @@
 101. ÁLVARO: ¿Cuántos camiones has contado desde que hemos aparcado aquí?
     알바로: 여기 세운 뒤로 트럭 몇 대 셌어?
 
-102. ROCÍO: Cuatro frigoríficos con matrícula de Murcia, aparcados en fila. En las cajas pone algo, pero no lo leo. Pásame los prismáticos.
-    로시오: 무르시아 번호판 단 냉동 트럭 네 대, 일렬로 서 있어. 상자에 뭐라고 쓰여 있는데 안 읽혀. 쌍안경 줘 봐.
+102. ROCÍO: Cuatro frigoríficos con el rótulo de una empresa de Murcia, aparcados en fila. En las cajas pone algo, pero no lo leo. Pásame los prismáticos.
+    로시오: 무르시아 업체 상호 붙은 냉동 트럭 네 대, 일렬로 서 있어. 상자에 뭐라고 쓰여 있는데 안 읽혀. 쌍안경 줘 봐.
 
 103. ÁLVARO: Verde Michoacán. Producto de México. Las mismas letras verdes que vi en los papeles de un contable muerto.
     알바로: 베르데 미초아칸. 멕시코산. 죽은 회계사 서류에서 본 그 초록 글씨야.
@@ -367,14 +367,14 @@
 117. ROCÍO: Perdone, ¿eh? Es de mi novio, que está dentro cobrando. Lo espero aquí fuera, que ahí dentro hace un frío que pela y yo voy en tirantes.
     로시오: 죄송해요. 제 남자친구 거예요. 안에서 돈 받고 있어요. 안은 너무 춥고 전 민소매라 밖에서 기다리는 거예요.
 
-118. VIGILANTE: ¿Y ese de atrás, el que está tumbado? ¿Ese también es tu novio?
-    경비원: 뒤에 누워 있는 저 사람은? 저 사람도 남자친구야?
+118. VIGILANTE: ¿Y ese de atrás, el que está tumbado? ¿Ese también es su novio?
+    경비원: 뒤에 누워 있는 저 사람은요? 저 사람도 남자친구예요?
 
 119. ROCÍO: Mi primo. Se ha quedado dormido. Viene de Madrid y no aguanta el calor, el pobre.
     로시오: 제 사촌이요. 잠들었어요. 마드리드에서 왔는데 더위를 못 견뎌서요, 불쌍하게.
 
-120. ÁLVARO: Buenas noches. Perdone. Me he quedado frito como si nunca hubiera pasado nada.
-    알바로: 안녕하세요. 죄송해요. 아무 일 없다는 듯이 곯아떨어졌네요.
+120. ÁLVARO: Buenas noches. Perdone, me he quedado frito, como si no hubiera dormido en una semana.
+    알바로: 안녕하세요. 죄송해요, 일주일은 못 잔 사람처럼 곯아떨어졌네요.
 
 121. VIGILANTE: Pues espabila, primo. Esta noche viene gente de fuera y no quieren mirones ni primos de Madrid. En cuanto salga el novio, os vais por donde habéis venido.
     경비원: 그럼 정신 차려, 사촌 양반. 오늘 밤엔 외부 손님이 와서 구경꾼도, 마드리드 사촌도 싫어해. 남자친구 나오면 온 데로 바로 가.
@@ -424,8 +424,8 @@
 136. ROCÍO: No son de un banco español. Mira las letras: están en inglés.
     로시오: 스페인 은행 거 아니네. 글자 봐. 영어야.
 
-137. ÁLVARO: Son de un banco de Gibraltar. Con fecha de este viernes.
-    알바로: 지브롤터 은행 거야. 이번 주 금요일 날짜 찍혀 있고.
+137. ÁLVARO: Son de un banco de Gibraltar. Con fecha del viernes pasado.
+    알바로: 지브롤터 은행 거야. 지난 금요일 날짜 찍혀 있고.
 
 138. PACO: Un año cobrando y yo pensaba que el dinero venía con el hachís, del otro lado. Que lo mandaban los de allí.
     파코: 1년을 받으면서도 난 돈이 해시시랑 같이 건너편에서 오는 줄 알았어. 거기 놈들이 보내는 줄.
@@ -449,7 +449,7 @@
 - **chivato** — 밀고자, 끄나풀 / "¿Me quieres de chivato?" (072)
 - **jugársela a alguien / ¿estamos?** — 뒤통수치다 / 알았지?(다짐) / "si me la juegas, el que acaba en un caño eres tú" (081), "yo no os conozco, ¿estamos?" (080)
 - **cambiar de bando** — 편을 바꾸다 / "Los que cambian de bando en una noche, a veces cambian dos veces." (096)
-- **hacerse el listo** — 잔머리 굴리다, 아는 척하다 / "Y no te hagas el listo." (108)
+- **hacerse el listo** — 잔머리 굴리다, 아는 척하다 / "Ni te hagas el listo." (108)
 - **cobrar por no saber** — 모르는 값으로 돈을 받다(묵인의 대가) / "Yo cobro por no saber." (123)
 - **la Roca** — '바위', 지브롤터의 별칭 / "Los pagos no vienen de Marruecos. Vienen de la Roca." (140)
 

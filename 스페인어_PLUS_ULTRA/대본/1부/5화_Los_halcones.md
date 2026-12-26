@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 5화 · 서사 기능: 추격·단서 확보 (돈의 통로 = 테킬라 + 아보카도)
-> - 배경: 멕시코시티. 2026년 10월 21일(수) 아침 로마 지구 리우데자네이루 광장의 카페 → 같은 날 테피토 노점 거리와 지하철 B선 테피토역 → 22일 밤 바예호 공업지대의 트레스 루나스 창고 → 23일 아침 호텔. 맑고 건조한 가을.
+> - 배경: 멕시코시티. 2026년 10월 21일(수) 아침 로마 지구 리우데자네이루 광장의 카페 → 같은 날 테피토 노점 거리와 지하철 B선 테피토역 → 같은 날 밤 바예호 공업지대의 트레스 루나스 창고 → 22일 새벽 호텔. 맑고 건조한 가을.
 > - 등장인물: 알바로(위장명 하비에르 로블레스), 레나타, 갈반, 이케르(마드리드에서 원격), 루시아(음성 메시지), 롤라(음성 메시지) / 단역: 노점상(VENDEDOR), 할콘(HALCÓN), 경비원(VIGILANTE)
 > - 난이도: B1+–B2 · 턴 수: 148
 > - 이번 화의 핵심 표현: "halcón", "sobrefacturar", "un seguimiento", "a menos que + 접속법", "que se forme", "ahorita", "no manches", "ponerse de malas"
@@ -30,14 +30,14 @@
 005. RENATA: Pues bienvenido a la Roma, güey. Aquí el café es bueno, el aguacate está carísimo y alguien ya sabe cómo te llamas. Bueno, cómo te llamas de mentira.
     레나타: 그럼 로마 지구에 온 걸 환영해. 여긴 커피 맛있고, 아보카도는 엄청 비싸고, 누군가는 벌써 네 이름을 알아. 아, 가짜 이름 말이야.
 
-006. ÁLVARO: Eso es justo lo que me preocupa. Javier Robles nació hace una semana. En Madrid lo conocen cuatro personas, y aquí, en teoría, solo dos: tú y él.
-    알바로: 내가 걱정하는 게 바로 그거야. 하비에르 로블레스는 일주일 전에 태어났어. 마드리드에서 아는 사람은 넷, 여기선 이론상 딱 둘. 너, 그리고 그 사람.
+006. ÁLVARO: Eso es justo lo que me preocupa. Javier Robles nació anteayer. En Madrid lo conocen cuatro personas, y aquí, en teoría, solo dos: tú y él.
+    알바로: 내가 걱정하는 게 바로 그거야. 하비에르 로블레스는 그저께 태어났어. 마드리드에서 아는 사람은 넷, 여기선 이론상 딱 둘. 너, 그리고 그 사람.
 
 007. RENATA: Y yo no fui, te lo juro, que yo ni sabía en qué hotel te habían metido. Así que… Galván.
     레나타: 난 아니야, 맹세해. 네가 어느 호텔에 묵는지도 몰랐는데 뭐. 그럼… 갈반.
 
-008. ÁLVARO: Galván, exacto. Que, por cierto, quedó a las nueve y ya son casi las nueve y media.
-    알바로: 갈반, 바로 그거야. 그런데 그 사람 아홉 시에 보자더니 벌써 아홉 시 반이 다 돼 가네.
+008. ÁLVARO: Galván, exacto. Que, por cierto, quedó a las diez y ya son casi las diez y media.
+    알바로: 갈반, 바로 그거야. 그런데 그 사람 열 시에 보자더니 벌써 열 시 반이 다 돼 가네.
 
 009. GALVÁN: ¡Llego puntual, señor Robles! Puntual mexicano, que es otra cosa. Y usted se me adelantó: yo iba a pasar por su hotel. Buenos días, señorita Villaseñor. Aquí en la plaza Río de Janeiro los chilaquiles verdes son una religión.
     갈반: 정시에 왔습니다, 로블레스 씨! 멕시코식 정시요, 그건 좀 다르죠. 그리고 먼저 나와 계셨네요. 호텔로 모시러 가려 했는데. 안녕하세요, 비야세뇨르 기자님. 이 리우데자네이루 광장에선 초록 칠라킬레스가 거의 종교예요.
@@ -375,7 +375,7 @@
 120. ÁLVARO: El muelle de carga está abierto. Madre mía, mira esto. Palés hasta el techo.
     알바로: 하역장이 열려 있어. 세상에, 이것 좀 봐. 팰릿이 천장까지 쌓였어.
 
-121. RENATA: Cajas de Tres Lunas por un lado y cajas de aguacate por el otro. Y pesan nada. Están vacías, Álvaro. Todas.
+121. RENATA: Cajas de Tres Lunas por un lado y cajas de aguacate por el otro. Y no pesan nada. Están vacías, Álvaro. Todas.
     레나타: 한쪽엔 트레스 루나스 상자, 다른 쪽엔 아보카도 상자. 근데 무게가 하나도 없어. 비었어, 알바로. 전부 다.
 
 122. ÁLVARO: Vacías no. Mira, dentro de cada caja hay una factura doblada, como si fuera la mercancía. Lo que viaja no es el producto, Renata: el producto es el papel que dice que viajó.
@@ -399,7 +399,7 @@
 128. RENATA: Me dijo que llevaba "unas cuentas en Jalisco y en Michoacán". Nunca me dijo cuáles. Supongo que quería protegerme. O protegerse a sí mismo.
     레나타: "할리스코랑 미초아칸 쪽 장부 몇 개" 맡고 있다고만 했어. 어느 회사인지는 끝까지 말 안 했고. 날 지키려고 그랬겠지. 아니면 자기를 지키려고.
 
-129. IKER: Gato, alerta. Las cámaras se reinician en un minuto. Y está entrando un coche por la puerta principal: un todoterreno negro, sin placas.
+129. IKER: Gato, alerta. Las cámaras se reinician en un minuto. Y está entrando un coche por la puerta principal: un todoterreno negro, sin matrícula.
     이케르: 가토, 비상. 1분 뒤에 카메라 재시작돼요. 그리고 정문으로 차 한 대 들어와요. 검은 SUV, 번호판 없어요.
 
 130. ÁLVARO: Fuera. Ahora. Deja las cajas como estaban.
@@ -438,11 +438,11 @@
 141. ÁLVARO: Lucía, cariño, soy yo. Sigo de viaje, con muchos números y poca cama. Dile al abuelo que vuelvo pronto, y que me guarde el periódico del domingo. Te quiero.
     알바로: 루시아, 우리 딸, 아빠야. 아직 출장 중이야. 숫자는 많고 잠은 적고. 할아버지한테 아빠 곧 간다고, 일요일 신문 챙겨 두라고 전해 줘. 사랑해.
 
-142. RENATA: ¿Era tu hija? Nunca me habías dicho que tenías una.
-    레나타: 딸이야? 딸 있다는 얘기 한 번도 안 했잖아.
+142. RENATA: ¿Era Lucía? Tiene voz de llevar mucho rato esperando que contestes.
+    레나타: 루시아야? 네 답장을 꽤 오래 기다린 목소리던데.
 
-143. ÁLVARO: Dieciséis años. Cree que trabajo en estadística. Y en el fondo no se equivoca: me paso el día contando cosas que no cuadran.
-    알바로: 열여섯 살. 내가 통계청에서 일하는 줄 알아. 사실 아주 틀린 말도 아니지. 하루 종일 안 맞는 숫자를 세고 있으니까.
+143. ÁLVARO: Sí, era ella. Cree que trabajo en estadística. Y en el fondo no se equivoca: me paso el día contando cosas que no cuadran.
+    알바로: 응, 걔야. 내가 통계청에서 일하는 줄 알아. 사실 아주 틀린 말도 아니지. 하루 종일 안 맞는 숫자를 세고 있으니까.
 
 144. RENATA: Espera. Mi celular. Número desconocido, con lada de Sinaloa. Es un audio.
     레나타: 잠깐. 내 휴대폰. 모르는 번호야, 시날로아 지역번호. 음성 메시지야.

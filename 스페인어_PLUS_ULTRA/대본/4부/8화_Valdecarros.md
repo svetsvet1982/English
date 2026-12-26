@@ -10,7 +10,7 @@
 > - 이번 화의 핵심 표현: "hacer el relevo", "llegar a tiempo", "final de trayecto", "dar el pésame", "de lejos", "a las cinco de la tarde", "si lo hubiera sabido, me habría…", "no hace falta decirlo"
 > - 방언 포인트: 라몬의 메트로 기관사 말(*relevo, cabina, cochera, andén, final de trayecto*)과 1호선 역 이름 / 루시아의 10대 마드리드 구어(*porfa, en plan, qué fuerte*) / 로시오의 안달루시아 구어(*illo, miarma, picha*) / 벨라스코의 우아한 반말과 인용(호르헤 만리케 「아버지의 죽음에 부치는 노래」, 로르카 「이그나시오 산체스 메히아스를 위한 애가」)
 > - 문법 포인트(4부: 접속법 과거완료·조건문 3형식): *Si hubiera sabido que venías, me habría afeitado* (031) · *Si me hubiera quedado un minuto más…* (075) · *te habrían detenido delante de tu hija* (076) · *como si lo hubiera ensayado* (056) · *Si me hubieras hecho caso en Valencia, hoy estarías ahí abajo* (111) · *Si tú no te hubieras sentado en su cocina…* (112) · *ojalá hubiera llegado a tiempo* (085)
-> - 복선/연결: 7화 끝 루시아의 전화 → 8/21 로시오가 어머니 차로 알바로를 마드리드에 데려온다(이틀 휴가). 라몬은 8/23 05:50, "첫차 시각"에 별세. 마지막으로 센 역은 Las Suertes까지 — 발데카로스는 말하지 않았다. 장례는 8/25 17:00 알무데나. 사복 경찰 둘과 회색 차. 벨라스코가 흰 국화를 들고 와 알바로 옆에 선다 — "Hoy no. Hoy es de tu padre." 그는 9월에 "마드리드에서" 보자고 말한다(→ 10~11화). 9화 소토그란데로 이어지는 연결: 로시오의 휴가 끝, 남쪽으로.
+> - 복선/연결: 7화 끝 루시아의 전화 → 8/21 로시오가 어머니 차로 알바로를 마드리드에 데려온다(휴가는 8/26 목요일 아침까지, 073). 라몬은 8/23 05:50, "첫차 시각"에 별세. 마지막으로 센 역은 Las Suertes까지 — 발데카로스는 말하지 않았다. 장례는 8/25 17:00 알무데나. 사복 경찰 둘과 회색 차. 벨라스코가 흰 국화를 들고 와 알바로 옆에 선다 — "Hoy no. Hoy es de tu padre." 그는 9월에 "마드리드에서" 보자고 말한다(→ 10~11화). 9화 소토그란데로 이어지는 연결: 로시오의 휴가 끝, 남쪽으로.
 
 ---
 
@@ -214,14 +214,14 @@
 066. ROCÍO: Si fuera la policía, no te llamaría para avisarte, picha. Cógelo, que a lo mejor es de la familia.
     로시오: 경찰이면 미리 전화해서 알려 주진 않아, 이 사람아. 받아. 가족일지도 몰라.
 
-067. ELENA: Álvaro, soy Elena. Te llamo desde el móvil de la Encarna, que el mío seguro que lo tienen pinchado. Lucía me ha dado tu número. Lo siento. Lo siento mucho.
-    엘레나: 알바로, 나 엘레나. 엥카르나 아줌마 폰으로 거는 거야. 내 건 분명히 도청당하고 있을 테니까. 루시아가 번호 줬어. 정말 유감이야. 정말.
+067. ELENA: Álvaro, soy Elena. Te llamo desde el fijo de la Encarna, que mi móvil seguro que lo tienen pinchado. Lucía me ha dado tu número. Lo siento. Lo siento mucho.
+    엘레나: 알바로, 나 엘레나. 엥카르나 아줌마 집 전화로 거는 거야. 내 휴대폰은 분명히 도청당하고 있을 테니까. 루시아가 번호 줬어. 정말 유감이야. 정말.
 
 068. ÁLVARO: Gracias, Elena. Gracias por quedarte con él. No te tocaba.
     알바로: 고마워, 엘레나. 아버지 곁에 있어 줘서. 네가 할 일도 아니었는데.
 
-069. ELENA: Me tocaba. Tu padre me enseñó a hacer tortilla cuando tú ni sabías encender el horno. Escucha: el entierro es el miércoles, a las cinco, en la Almudena.
-    엘레나: 내 일이었어. 네가 오븐도 못 켤 때 너희 아버지가 나한테 토르티야 만드는 법 가르쳐 주셨어. 들어 봐. 장례는 수요일 다섯 시, 알무데나야.
+069. ELENA: Me tocaba. Tu padre me enseñó a hacer tortilla cuando tú ni sabías encender el fuego. Escucha: el entierro es el miércoles, a las cinco, en la Almudena.
+    엘레나: 내 일이었어. 네가 가스불도 못 켤 때 너희 아버지가 나한테 토르티야 만드는 법 가르쳐 주셨어. 들어 봐. 장례는 수요일 다섯 시, 알무데나야.
 
 070. ELENA: Y no vengas. Bueno, sé que vas a venir. Pues ven de lejos. Hay dos señores en recepción que no son de la familia y llevan zapatos demasiado limpios.
     엘레나: 그리고 오지 마. 아니, 올 거 알아. 그럼 멀리서 와. 접수처에 가족 아닌 남자 둘이 있는데 구두가 너무 깨끗해.
@@ -289,8 +289,8 @@
 091. ÁLVARO: No. Quédate donde estás. Y si me pasa algo, no entres. Coge el coche y vete al sur.
     알바로: 아니. 거기 있어. 그리고 나한테 무슨 일 생겨도 들어오지 마. 차 타고 남쪽으로 가.
 
-092. VELASCO: Crisantemos blancos. En Cádiz los llevábamos siempre a la Viña, el día de Todos los Santos. Mi madre decía que eran las únicas flores que no mienten.
-    벨라스코: 흰 국화야. 카디스에선 만성절마다 비냐로 늘 이걸 들고 갔지. 우리 어머니는 이게 거짓말 안 하는 유일한 꽃이라고 하셨어.
+092. VELASCO: Crisantemos blancos. En la Viña los llevábamos siempre al cementerio, el día de Todos los Santos. Mi madre decía que eran las únicas flores que no mienten.
+    벨라스코: 흰 국화야. 라 비냐에선 만성절이면 늘 이걸 들고 묘지에 갔지. 우리 어머니는 이게 거짓말 안 하는 유일한 꽃이라고 하셨어.
 
 093. ÁLVARO: ¿Qué haces aquí, Ignacio? No te ha invitado nadie de esta familia.
     알바로: 여기서 뭐 해, 이그나시오? 이 집안 누구도 널 부르지 않았어.
@@ -394,8 +394,8 @@
 126. LUCÍA: Y yo le he dicho las estaciones. Todas, desde Pinar de Chamartín. Me las sé de memoria, papá. Desde julio practico con el móvil, por si un día él se olvidaba.
     루시아: 그리고 내가 할아버지한테 역 이름 말해 드렸어. 전부, 피나르 데 차마르틴부터. 나 다 외워, 아빠. 7월부터 폰으로 연습했거든. 언젠가 할아버지가 까먹으실까 봐.
 
-127. LUCÍA: Pero me he parado donde él. Congosto, La Gavia, Las Suertes. La última no. La última te la he dejado a ti, porque tú eres el relevo. Eso me lo dijo él anoche. Que había venido el relevo.
-    루시아: 근데 할아버지가 멈춘 데서 나도 멈췄어. 콘고스토, 라 가비아, 라스 수에르테스. 마지막은 안 했어. 마지막은 아빠 몫으로 남겨 뒀어. 아빠가 교대 기사니까. 할아버지가 그 전날 밤에 그러셨어. 교대 기사가 왔다고.
+127. LUCÍA: Pero me he parado donde él. Congosto, La Gavia, Las Suertes. La última no. La última te la he dejado a ti, porque tú eres el relevo. Eso me lo dijo él la última noche. Que había venido el relevo.
+    루시아: 근데 할아버지가 멈춘 데서 나도 멈췄어. 콘고스토, 라 가비아, 라스 수에르테스. 마지막은 안 했어. 마지막은 아빠 몫으로 남겨 뒀어. 아빠가 교대 기사니까. 할아버지가 마지막 날 밤에 그러셨어. 교대 기사가 왔다고.
 
 128. ROCÍO: Díselo, Álvaro. Lo que no le dijiste. Ahora.
     로시오: 말해, 알바로. 못 했던 말. 지금.

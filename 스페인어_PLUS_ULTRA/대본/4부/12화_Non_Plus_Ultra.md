@@ -36,8 +36,8 @@
 007. ÁLVARO: Si yo hubiera llegado a Bolonia diez minutos antes, ahora no estaríamos persiguiendo una sombra por el Estrecho.
     알바로: 내가 볼로니아에 10분만 일찍 도착했더라면, 지금 해협에서 그림자나 쫓고 있진 않을 텐데.
 
-008. ROCÍO: Otra vez con los "si hubiera". Te lo dije anoche: en el agua solo vale lo que pasa ahora. Mira al frente y calla.
-    로시오: 또 '~했더라면'이야. 어젯밤에 말했잖아. 물 위에선 지금 일어나는 일만 중요해. 앞이나 보고 조용히 있어.
+008. ROCÍO: Otra vez con los "si hubiera". Te lo he dicho antes: en el agua solo vale lo que pasa ahora. Mira al frente y calla.
+    로시오: 또 '~했더라면'이야. 아까 말했잖아. 물 위에선 지금 일어나는 일만 중요해. 앞이나 보고 조용히 있어.
 
 009. PACO: Sargento, soy Paco. El que lleva la lancha es el Chino, de Rota. Le han pagado cincuenta mil por dejar al señor en el barco grande.
     파코: 경사님, 파코예요. 그 쾌속정 모는 놈은 로타 출신 '엘 치노'예요. 그 양반을 큰 배에 내려 주는 데 5만 받았대요.
@@ -63,20 +63,20 @@
 016. YASSIN: Bonjour, señor Medina. Le llamo desde una fragata de la Marina Real que está, casualmente, a dos millas de su barco ruso. Qué mañana tan bonita.
     야신: 봉주르, 메디나 씨. 왕립 해군 호위함에서 전화드립니다. 마침 당신네 러시아 배에서 2해리 떨어진 곳에 있네요. 참 아름다운 아침이에요.
 
-017. ÁLVARO: Casualmente. Como todo lo que hacéis vosotros. ¿Qué quieres a cambio esta vez, Yassin?
-    알바로: 마침이라. 당신들이 하는 일이 다 그렇지. 이번엔 대가로 뭘 원해, 야신?
+017. ÁLVARO: Casualmente. Como todo lo que hacen ustedes. ¿Qué quiere a cambio esta vez, Yassin?
+    알바로: 마침이라. 당신들 하는 일은 다 그렇죠. 이번엔 대가로 뭘 원하십니까, 야신?
 
 018. YASSIN: Nada que no esté ya en mi cuaderno. Solo quería decirle que el capitán del Marlin Star ha recibido una llamada nuestra, muy educada. Tánger no espera a ese señor.
     야신: 이미 제 수첩에 적혀 있는 것 말고는 없어요. 그냥 알려 드리고 싶었어요. 마린 스타 선장이 저희 쪽에서 아주 정중한 전화를 한 통 받았거든요. 탕헤르는 그 양반을 기다리지 않습니다.
 
-019. ÁLVARO: ¿Es esta la llamada que te debo, Yassin? ¿La que tenía que contestar estuviera donde estuviera?
-    알바로: 이게 내가 빚진 그 전화야, 야신? 어디에 있든 받아야 한다던 그 전화?
+019. ÁLVARO: ¿Es esta la llamada que le debo, Yassin? ¿La que tenía que contestar estuviera donde estuviera?
+    알바로: 이게 제가 빚진 그 전화입니까, 야신? 어디에 있든 받아야 한다던 그 전화요?
 
 020. YASSIN: No, señor Medina. Esa sigue en mi cuaderno, sin explicación. Esta es gratis, y en mi oficio lo gratis es lo más caro.
     야신: 아니요, 메디나 씨. 그건 아직 제 수첩에 있어요, 설명 없이. 이건 공짜예요. 그리고 제 업계에선 공짜가 제일 비싸죠.
 
-021. ÁLVARO: Si me lo hubieras dicho en agosto, me habría ahorrado unas cuantas canas.
-    알바로: 8월에 그 얘길 해 줬더라면, 흰머리 몇 가닥은 아꼈을 텐데.
+021. ÁLVARO: Si me lo hubiera dicho en agosto, me habría ahorrado unas cuantas canas.
+    알바로: 8월에 그 얘길 해 주셨더라면, 흰머리 몇 가닥은 아꼈을 겁니다.
 
 022. YASSIN: En agosto usted no me decía nombres, señor Medina. Yo tampoco. Así es el Estrecho: catorce kilómetros y mil años de desconfianza. Lo apunto: me debe usted un café.
     야신: 8월엔 당신도 제게 이름을 말해 주지 않았잖아요, 메디나 씨. 저도 그랬고요. 해협이 그래요. 14킬로미터에 천 년 묵은 불신. 적어 둘게요. 커피 한 잔 빚지신 겁니다.
@@ -115,7 +115,7 @@
     벨라스코: 좋은 아침입니다, 경사님. 억양을 들어 보니 바르바테 분이시군요. 이른 시간에 죄송합니다.
 
 034. ROCÍO: Y usted de La Viña, por la cara de sinvergüenza. Pase despacito a mi barco y no me toque nada, que está recién fregado.
-    로시오: 그쪽은 라 비냐 출신이네, 그 뻔뻔한 얼굴 보니까. 천천히 내 배로 넘어와. 아무것도 건드리지 말고. 방금 닦았거든.
+    로시오: 그쪽은 라 비냐 출신이시네요, 그 뻔뻔한 얼굴 보니까. 천천히 제 배로 넘어오세요. 아무것도 건드리지 마시고요. 방금 닦았거든요.
 
 035. VELASCO: Qué mañana más bonita para acabar. Mira, hijo: Gibraltar a la izquierda, el monte Musa a la derecha. Las dos columnas. Me has traído justo hasta el límite.
     벨라스코: 끝내기엔 참 아름다운 아침이구나. 봐라, 얘야. 왼쪽엔 지브롤터, 오른쪽엔 무사산. 기둥 두 개. 네가 날 딱 한계까지 데려왔구나.
@@ -136,7 +136,7 @@
     로시오: 이그나시오 벨라스코, 자금 세탁, 기밀 누설, 범죄 조직 결성, 그리고 판사가 덧붙이고 싶은 모든 혐의로 당신을 체포합니다. 당신은 묵비권이 있습니다.
 
 041. ROCÍO: Y yo de usted lo usaría, que en mi barco los poetas se marean.
-    로시오: 그리고 내가 당신이라면 그 권리 쓸 거야. 내 배에선 시인들이 멀미를 하거든.
+    로시오: 그리고 제가 당신이라면 그 권리 쓰겠어요. 제 배에선 시인들이 멀미를 하거든요.
 
 042. VELASCO: Silencio. Qué palabra tan difícil para un hombre que ha vivido de hablar. Esposas de verdad, además. Yo pensaba que me pondrían una brida.
     벨라스코: 침묵이라. 말로 먹고산 사람한텐 참 어려운 단어로군요. 게다가 진짜 수갑이네. 난 케이블 타이를 채울 줄 알았는데.
@@ -171,8 +171,8 @@
 052. ÁLVARO: Y el "non" era tuyo. Tu padre te regaló un mechero; la palabra la pediste tú. Por eso se la devuelvo al mar.
     알바로: 그리고 그 'non'은 네 거였지. 아버지는 라이터를 주셨고, 그 단어는 네가 달라고 한 거야. 그래서 바다에 돌려주는 거야.
 
-053. VELASCO: Es la primera vez en veinte años que me llamas por mi nombre de esa manera. Como si fuera un desconocido.
-    벨라스코: 20년 만에 처음이구나, 네가 날 그렇게 이름으로 부르는 건. 모르는 사람 부르듯이.
+053. VELASCO: Es la primera vez en veinte años que te llamo por tu nombre, ¿te has dado cuenta? Como si fueras un desconocido.
+    벨라스코: 20년 만에 처음이구나, 내가 널 이름으로 부른 건. 알아챘니? 모르는 사람 부르듯이.
 
 054. ÁLVARO: Me llamaste "hijo" durante veinte años. Si lo hubieras dicho en serio una sola vez, hoy no estaríamos en este barco.
     알바로: 넌 20년 동안 날 '얘야'라고 불렀지. 단 한 번이라도 진심으로 그렇게 불렀다면, 오늘 우리가 이 배에 있진 않았을 거야.
@@ -216,7 +216,7 @@
 067. ROCÍO: Lo sé. Y si tú me hubieras mentido aquella noche, te habría tirado al mar. Así que estamos en paz.
     로시오: 알아. 그리고 네가 그날 밤 거짓말했으면 난 널 바다에 던졌을 거고. 그러니까 우린 비긴 거야.
 
-068. ÁLVARO: Esta mañana te he visto mirar hacia Barbate cuando le pusiste las esposas. Pensabas en Juan y en Migue.
+068. ÁLVARO: Esta mañana te he visto mirar hacia Barbate cuando le has puesto las esposas. Pensabas en Juan y en Migue.
     알바로: 오늘 아침 그 사람한테 수갑 채울 때 네가 바르바테 쪽을 보는 걸 봤어. 후안이랑 미게 생각했지?
 
 069. ROCÍO: Hoy he traído a uno a casa, aunque no sea el que los mató. Por ellos. Esta tarde les llevo flores y les cuento que ha ganado la Guardia Civil, aunque sea por una vez.
@@ -244,7 +244,7 @@
     알바로: 그 사람은 늘 선불로 받았죠, 국장님. 이번엔 고객이 잔금을 안 냈네요.
 
 077. IKER: ¡Gato! Me han devuelto la placa esta mañana. Con disculpas por escrito y todo. Txapela no se lo cree; lleva una hora mirándome.
-    이케르: 가토! 오늘 아침에 신분증 돌려받았어요. 서면 사과까지 받고요. 착스펠라는 믿기지 않는지 한 시간째 절 쳐다보고 있어요.
+    이케르: 가토! 오늘 아침에 신분증 돌려받았어요. 서면 사과까지 받고요. 차펠라는 믿기지 않는지 한 시간째 절 쳐다보고 있어요.
 
 078. ÁLVARO: Dale una lata de atún de mi parte. Hoy se lo ha ganado hasta tu gata.
     알바로: 내 대신 참치 캔 하나 줘. 오늘은 네 고양이까지 자격 있어.
@@ -285,7 +285,7 @@
 090. ÁLVARO: Haces bien. ¿Y qué te ha parecido? Renata me lo pregunta todos los días.
     알바로: 잘했어. 그래서 어땠어? 레나타가 매일 물어보거든.
 
-091. LUCÍA: Que escribe mejor que tú hablas. Y que en la foto sales con una barba horrible. Mándale este audio, que me ha escrito ella también.
+091. LUCÍA: Que escribe mejor que tú hablas. Y que en la foto sales con una barba horrible. Escucha este audio suyo, que a mí también me ha escrito.
     루시아: 아빠가 말하는 것보다 글을 더 잘 쓴다는 거. 그리고 사진 속 아빠 수염 진짜 끔찍해. 이 음성 메시지 들어 봐. 아줌마가 나한테도 보냈어.
 
 092. RENATA: Gato, aquí Renata. Van tres capítulos y el juez ha citado a Lezcano para el jueves. Ya tienes tu nombre de vuelta, así que toca cumplir: ahorita. Y esta vez ahorita es ahora mismo.
@@ -312,14 +312,14 @@
 099. ÁLVARO: Y Oksana me ha escrito esta mañana. Escucha, que esta te va a gustar.
     알바로: 옥사나도 오늘 아침에 문자 보냈어. 들어 봐, 이건 너도 좋아할 거야.
 
-100. OKSANA: Medina, Yulia y yo hemos alquilado un piso en Paiporta, en un segundo, por si acaso. Hoy he puesto bombillas nuevas en todas las habitaciones. En mi país, la luz es política. Aquí, hoy, es solo luz.
-    옥사나: 메디나, 율리아랑 파이포르타에 집을 하나 얻었어요. 혹시 몰라서 2층으로요. 오늘 방마다 새 전구를 달았어요. 우리나라에선 전기가 정치예요. 여기선, 오늘은, 그냥 불빛이에요.
+100. OKSANA: Álvaro, Yulia y yo hemos alquilado un piso en Paiporta, en un segundo, por si acaso. Hoy he puesto bombillas nuevas en todas las habitaciones. En mi país, la luz es política. Aquí, hoy, es solo luz.
+    옥사나: 알바로, 율리아랑 파이포르타에 집을 하나 얻었어. 혹시 몰라서 2층으로. 오늘 방마다 새 전구를 달았어. 우리나라에선 전기가 정치야. 여기선, 오늘은, 그냥 불빛이야.
 
 101. LUCÍA: Me gusta esa señora. Habla como un manual de instrucciones, pero bonito.
     루시아: 그 아줌마 좋다. 사용 설명서처럼 말하는데, 예쁘게 말해.
 
 102. ÁLVARO: Te gustaría también una sargento de Barbate que me ha invitado a comer atún en junio. Si quieres, vienes conmigo.
-    알바로: 바르바테에 있는 경사님도 좋아할 거야. 6월에 참치 먹으러 오라고 초대했거든. 원하면 같이 가자.
+    알바로: 바르바테에 있는 경사님도 네 마음에 들 거야. 6월에 참치 먹으러 오라고 날 초대했거든. 원하면 같이 가자.
 
 103. LUCÍA: ¿A Barbate, contigo? ¿Y sin decirme que trabajas en Estadística?
     루시아: 바르바테에, 아빠랑? 이번엔 통계청 다닌다는 소리 안 하고?
@@ -358,7 +358,7 @@
     알바로: 크게 읽어. 너한텐 비밀 없으니까. 음, 거의 없으니까.
 
 115. LUCÍA: "Medina: su despacho sigue en su sitio. Subdirección de Contrainteligencia. Lunes, nueve en punto. Tráigame hechos. C. A." Papá, ¿eso es un ascenso?
-    루시아: "메디나: 당신 사무실은 그대로 있어요. 방첩 차장직. 월요일 9시 정각. 사실을 가져와요. C. A." 아빠, 이거 승진이야?
+    루시아: "메디나: 당신 사무실은 그대로 있어요. 방첩국 부국장직. 월요일 9시 정각. 사실을 가져와요. C. A." 아빠, 이거 승진이야?
 
 116. ÁLVARO: Puede ser. O una forma elegante de mandarme otra vez a mirar balcones.
     알바로: 그럴지도. 아니면 발코니나 다시 지켜보라는 우아한 표현일지도.
@@ -398,7 +398,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **Si + 접속법 과거완료, 조건법 단순 (혼합 조건문)** — 과거의 가정 → 지금의 결과 / "Si yo hubiera llegado a Bolonia diez minutos antes, ahora no estaríamos persiguiendo una sombra" (007) · "Si lo hubieras dicho en serio una sola vez, hoy no estaríamos en este barco" (054)
-- **Si + 접속법 과거완료, 조건법 완료 (조건문 3형식)** — "Si me lo hubieras dicho en agosto, me habría ahorrado unas cuantas canas." · "Si no me hubieras quitado las esposas en Barbate, nada de esto habría pasado." (021, 066)
+- **Si + 접속법 과거완료, 조건법 완료 (조건문 3형식)** — "Si me lo hubiera dicho en agosto, me habría ahorrado unas cuantas canas." · "Si no me hubieras quitado las esposas en Barbate, nada de esto habría pasado." (021, 066)
 - **lo gratis es lo más caro** — 공짜가 제일 비싸다 (첩보·거래의 격언) / (020)
 - **a toda máquina** — 전속력으로 / "Se va hacia el Atlántico a toda máquina." (023, 027)
 - **dejar tirado a alguien** — ~를 내팽개치다, 버리고 가다 / "Lo han dejado tirado como una colilla." (024)

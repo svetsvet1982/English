@@ -68,7 +68,7 @@
     경호원: 저는 모든 사람을 기억합니다. 그게 제 일이거든요. 팔 들어 주세요. 아가씨도요, 괜찮으시다면.
 
 018. RENATA: Me molesta muchísimo, señor. La última vez que usted me tocó, me quedé sin zapatilla y sin teléfono.
-    레나타: 엄청 안 괜찮거든요. 지난번에 당신이 손댔을 때 구두 한 짝이랑 전화기가 없어졌어요.
+    레나타: 엄청 안 괜찮거든요. 지난번에 당신이 손댔을 때 운동화 한 짝이랑 전화기가 없어졌어요.
 
 019. GUARDAESPALDAS: Y se la devolvimos limpia. Pasen. El licenciado los espera en la popa.
     경호원: 깨끗하게 돌려드렸잖습니까. 들어가시죠. 선생님께서 선미에서 기다리십니다.
@@ -352,7 +352,7 @@
 112. RENATA: Ahora hábleme de mayo, de Panamá y del producto que le ofreció.
     레나타: 이제 5월 얘기 해 주세요. 파나마, 그리고 그가 제안한 상품요.
 
-113. OCHOA: En mayo me ofreció invertir en la noche del veintiséis de septiembre. Me enseñó un vídeo de prueba: un portavoz del Ministerio del Interior diciendo cosas que nunca había dicho. Era perfecto. Daba miedo de lo perfecto que era.
+113. OCHOA: En mayo me ofreció invertir en la noche del veintiséis de septiembre. Me enseñó un vídeo de prueba: el portavoz del Ministerio del Interior diciendo cosas que nunca había dicho. Era perfecto. Daba miedo de lo perfecto que era.
     오초아: 5월에 그는 9월 26일 밤에 투자하라고 했습니다. 시험용 영상을 하나 보여 주더군요. 스페인 내무부 대변인이 한 번도 한 적 없는 말을 하는 영상. 완벽했습니다. 너무 완벽해서 무서울 정도였죠.
 
 114. RENATA: ¿Le dijo quién más ponía dinero en esa noche? ¿Quiénes eran los otros clientes?
@@ -373,23 +373,23 @@
 119. ÁLVARO: En los barcos no duermo. Mi padre decía que el único transporte serio es el que va sobre raíles.
     알바로: 배에선 잠이 안 와. 우리 아버지가 그랬거든. 제대로 된 교통수단은 레일 위로 다니는 것뿐이라고.
 
-120. RENATA: Desde que llegué a Cádiz no me has hablado de él. Ni una palabra, Álvaro, ni una sola.
-    레나타: 나 카디스 온 뒤로 아버지 얘기는 한 번도 안 했어. 한 마디도, 알바로, 단 한 마디도.
+120. RENATA: Desde el entierro no me has hablado de él. Ni una palabra, Álvaro, ni una sola.
+    레나타: 장례식 이후로 아버지 얘기는 한 번도 안 했어. 한 마디도, 알바로, 단 한 마디도.
 
-121. ÁLVARO: No hay mucho que contar. Estuve en el entierro a cuarenta metros, detrás de un ciprés, con gafas de sol y barba de tres semanas. Si me hubiera acercado, me habrían detenido delante de mi hija.
-    알바로: 할 얘기가 별로 없어. 장례식엔 40미터 떨어져서 사이프러스 나무 뒤에 있었어. 선글라스 끼고 3주 기른 수염 달고. 가까이 갔으면 내 딸 앞에서 체포됐겠지.
+121. ÁLVARO: No hay mucho que contar. Estuve en el entierro a cuarenta metros, detrás de un ciprés, con gafas de sol y barba de un mes. Si me hubiera acercado, me habrían detenido delante de mi hija.
+    알바로: 할 얘기가 별로 없어. 장례식엔 40미터 떨어져서 사이프러스 나무 뒤에 있었어. 선글라스 끼고 한 달 기른 수염 달고. 가까이 갔으면 내 딸 앞에서 체포됐겠지.
 
 122. RENATA: ¿Y si te hubieran detenido? ¿Habría sido tan grave?
     레나타: 체포됐으면? 그게 그렇게 큰일이었을까?
 
-123. ÁLVARO: Habría sido exactamente lo que quería Velasco. Él estaba allí, Renata, con una corona de flores y cara de pena.
-    알바로: 딱 벨라스코가 원하던 대로 됐겠지. 그 사람 거기 있었어, 레나타. 화환 들고 슬픈 얼굴 하고.
+123. ÁLVARO: Habría sido exactamente lo que quería Velasco. Él estaba allí, Renata, con un ramo de crisantemos blancos y cara de pena.
+    알바로: 딱 벨라스코가 원하던 대로 됐겠지. 그 사람 거기 있었어, 레나타. 흰 국화 꽃다발 들고 슬픈 얼굴 하고.
 
 124. RENATA: Lo siento, Álvaro. De neta.
     레나타: 미안해, 알바로. 진심으로.
 
-125. ÁLVARO: Lo último que oí de mi padre fue un audio de mi hija. Él, recitando estaciones. Ni siquiera mi nombre.
-    알바로: 아버지 목소리를 마지막으로 들은 건 딸이 보낸 음성 메시지였어. 역 이름을 외우시더라. 내 이름도 아니고.
+125. ÁLVARO: Lo último que me dijo fue "buenas noches, relevo". Y lo último que supe de él me llegó en un audio de mi hija: él, recitando estaciones.
+    알바로: 아버지가 나한테 마지막으로 한 말은 '잘 가요, 교대 양반'이었어. 마지막 소식은 딸이 보낸 음성 메시지로 들었고. 역 이름을 외우셨대.
 
 126. RENATA: A lo mejor era su manera de decir tu nombre. Todas esas estaciones llevaban a ti.
     레나타: 그게 네 이름을 부르는 그분 방식이었을지도 몰라. 그 역들이 다 너한테로 가는 길이었잖아.

@@ -250,7 +250,7 @@
     알바로: 경찰 부른 사람이요. 엘리베이터 보세요. 보이죠? 내려오고 있어요.
 
 079. PORTERO: Pues sí. Tercero... segundo... primero... Qué raro. No para en el bajo.
-    경비원: 그러네. 3층… 2층… 1층… 이상하네. 1층에 안 서요.
+    경비원: 그러네. 3층… 2층… 1층… 이상하네. 로비 층에 안 서요.
 
 080. ÁLVARO: Al garaje. ¿Por dónde se baja? ¡Rápido!
     알바로: 차고예요. 어디로 내려가요? 빨리요!
@@ -330,8 +330,8 @@
 105. IKER: Gato, dime que no le has dado tu DNI de verdad.
     이케르: 가토, 진짜 신분증 준 거 아니라고 해 줘요.
 
-106. ÁLVARO: Le he dado uno que no hace preguntas. Se ha ido a hablar con el juez. Tengo un minuto, quizá dos. El móvil sigue abierto.
-    알바로: 질문 안 하는 걸로 줬어. 판사랑 얘기하러 갔어. 1분, 길면 2분 있어. 휴대폰은 아직 열려 있어.
+106. ÁLVARO: Le he dado uno que no hace preguntas. Se ha ido a llamar al juez. Tengo un minuto, quizá dos. El móvil sigue abierto.
+    알바로: 질문 안 하는 걸로 줬어. 판사한테 연락하러 갔어. 1분, 길면 2분 있어. 휴대폰은 아직 열려 있어.
 
 107. IKER: Mira las notas. La gente apunta ahí lo que no se atreve a mandar.
     이케르: 메모 봐요. 사람들은 보내지 못하는 걸 거기 적거든요.
@@ -402,8 +402,8 @@
 129. ÁLVARO: Porque estás cansado, papá. A mí se me olvidan cosas peores todos los días.
     알바로: 피곤해서 그래, 아빠. 나도 매일 더 심한 것도 잊어버려.
 
-130. RAMÓN: A ti se te olvida llamar a tu padre, que no es lo mismo. Cuarenta años conduciendo esa línea, Álvaro, y hoy me quedo en blanco como un chaval el primer día.
-    라몬: 넌 아비한테 전화하는 걸 잊어버리지, 그건 다른 얘기다. 40년을 그 노선을 몰았다, 알바로. 그런데 오늘은 첫 출근한 애송이처럼 머리가 하얘졌어.
+130. RAMÓN: A ti se te olvida llamar a tu padre, que no es lo mismo. Treinta y cinco años conduciendo esa línea, Álvaro, y hoy me quedo en blanco como un chaval el primer día.
+    라몬: 넌 아비한테 전화하는 걸 잊어버리지, 그건 다른 얘기다. 35년을 그 노선을 몰았다, 알바로. 그런데 오늘은 첫 출근한 애송이처럼 머리가 하얘졌어.
 
 131. ÁLVARO: Esta tarde me paso por Usera y la repasamos juntos, de Pinar de Chamartín a Valdecarros. Despacito y con buena letra, como tú me enseñaste.
     알바로: 오늘 오후에 우세라 들를게. 피나르 데 차마르틴부터 발데카로스까지 같이 복습하자. 천천히, 또박또박. 아빠가 가르쳐 준 대로.

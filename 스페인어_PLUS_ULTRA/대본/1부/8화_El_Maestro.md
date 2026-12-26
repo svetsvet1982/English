@@ -8,7 +8,7 @@
 > - 등장인물: 알바로, 갈반, 이케르(전화), 오초아, 경호원(GUARDAESPALDAS), 레나타
 > - 난이도: B1+–B2 · 턴 수: 138
 > - 이번 화의 핵심 표현: "si me hubiera avisado, … habría…", "con permiso o sin él", "me cae bien", "a crédito", "sacar sus conclusiones", "la oferta existe antes que la demanda", "Me lo pagará después"
-> - 방언 포인트: 멕시코 어휘 *carro, bolsa, computadora, patrulla, órdenes de aprehensión, contador, muchachos, manejar, enojada* · 오초아의 교양 있는 멕시코식 *usted* 화법(*fíjese, mire usted, permítame*) vs 알바로의 *vosotros, joder, tío*
+> - 방언 포인트: 멕시코 어휘 *carro, bolsa, computadora, patrulla, órdenes de aprehensión, contador, muchachos, manejar, enojada* · 오초아의 교양 있는 멕시코식 *usted* 화법(*fíjese, mire usted, permítame*) vs 알바로의 *vosotros(habéis), joder, coche*
 > - 복선/연결: 7화 마지막 레나타의 휴대전화 꺼짐에서 바로 이어짐. 오초아의 힌트 "La ruta no la vendimos nosotros. Nos la vendieron." 그가 요구한 '정보 하나'(루트를 판 스페인 남자의 이름)는 외상 → 4부에서 회수. "최고의 장사꾼은 늘 집안 친구처럼 보인다" → 11화 벨라스코. 마지막 턴에서 오초아가 알바로의 진짜 이름을 부른다.
 
 ---
@@ -37,13 +37,13 @@
     알바로: 그 사람은? 적어도 흔적이라도 있다고 말해 줘.
 
 008. GALVÁN: Ni ella, ni su bolsa, ni su computadora. Solo una zapatilla en el asiento del conductor.
-    갈반: 본인도, 가방도, 노트북도 없었습니다. 운전석에 구두 한 짝만 남아 있었어요.
+    갈반: 본인도, 가방도, 노트북도 없었습니다. 운전석에 운동화 한 짝만 남아 있었어요.
 
 009. ÁLVARO: Joder.
     알바로: 젠장.
 
-010. GALVÁN: Eso mismo dije yo, pero en mexicano. Ahora explíqueme qué hacía usted ayer en las oficinas de Verde Michoacán sin avisarme.
-    갈반: 저도 똑같은 말 했습니다. 멕시코 말로요. 이제 설명해 주시죠. 어제 베르데 미초아칸 사무실엔 왜 저한테 말도 없이 가신 겁니까?
+010. GALVÁN: Eso mismo dije yo, pero en mexicano. Ahora explíqueme qué hacía usted anteayer en las oficinas de Verde Michoacán sin avisarme.
+    갈반: 저도 똑같은 말 했습니다. 멕시코 말로요. 이제 설명해 주시죠. 그저께 베르데 미초아칸 사무실엔 왜 저한테 말도 없이 가신 겁니까?
 
 011. ÁLVARO: Una reunión de negocios. Javier Robles es inversor. Los inversores se reúnen.
     알바로: 비즈니스 미팅. 하비에르 로블레스는 투자자잖아. 투자자는 미팅을 하지.
@@ -348,7 +348,7 @@
 111. ÁLVARO: ¿Qué quiere a cambio de ella? Dígamelo ya, sin más clases.
     알바로: 그 사람을 내주는 대가로 뭘 원하십니까? 수업은 그만하고 바로 말씀하시죠.
 
-112. OCHOA: Por fin una pregunta de economista. Quiero muy poco. No quiero dinero, ni sus archivos, ni la computadora de la señorita, que por cierto ya le hemos devuelto. Quiero una información.
+112. OCHOA: Por fin una pregunta de economista. Quiero muy poco. No quiero dinero, ni sus archivos, ni la computadora de la señorita, que por cierto ya le devolvimos. Quiero una información.
     오초아: 드디어 경제학자다운 질문이군요. 바라는 건 아주 적습니다. 돈도, 당신 파일도, 아가씨 노트북도 필요 없어요. 노트북은 이미 돌려드렸고요. 원하는 건 정보 하나입니다.
 
 113. ÁLVARO: No trabajo para usted, ni pienso hacerlo, ni hoy ni nunca.
@@ -394,7 +394,7 @@
     알바로: 괜찮아? 무슨 짓 안 했어? 나 봐, 레나타. 나 보라고.
 
 127. RENATA: Me quitaron una zapatilla, el teléfono y la paciencia. Lo demás está completo. ¿Qué le diste?
-    레나타: 구두 한 짝이랑 휴대폰이랑 인내심을 뺏겼어. 나머진 다 멀쩡해. 넌 저 사람한테 뭘 줬어?
+    레나타: 운동화 한 짝이랑 휴대폰이랑 인내심을 뺏겼어. 나머진 다 멀쩡해. 넌 저 사람한테 뭘 줬어?
 
 128. ÁLVARO: Nada, tranquila. Todavía nada, y ya hablaremos de eso en el coche.
     알바로: 아무것도, 걱정 마. 아직은 아무것도. 그 얘긴 차에서 하자.

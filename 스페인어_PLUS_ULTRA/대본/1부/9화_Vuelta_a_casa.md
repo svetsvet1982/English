@@ -34,7 +34,7 @@
     알바로: 네 말대로 '운전'했고, 값도 치렀지. 아니, 치르게 되겠지. 오초아는 공짜로 주는 게 없으니까.
 
 007. RENATA: Eso es lo que no me deja dormir. "Me lo pagará después, señor Medina." Sabía tu nombre de verdad, Álvaro. No el de Javier Robles: el tuyo.
-    레나타: 그게 잠을 못 자게 해. "나중에 갚으시오, 메디나 씨." 네 진짜 이름을 알고 있었어, 알바로. 하비에르 로블레스 말고, 네 이름.
+    레나타: 그게 잠을 못 자게 해. "나중에 갚으시면 됩니다, 메디나 씨." 네 진짜 이름을 알고 있었어, 알바로. 하비에르 로블레스 말고, 네 이름.
 
 008. ÁLVARO: Ya lo sé. Me lo he repetido unas cuatrocientas veces encima del Atlántico.
     알바로: 알아. 대서양 위에서 한 사백 번은 곱씹었어.
@@ -168,7 +168,7 @@
 051. ÁLVARO: La firmó una consultora madrileña con mucho prestigio y clientes muy importantes: Atalaya Risk Consulting.
     알바로: 마드리드의 꽤 이름난, 고객도 쟁쟁한 컨설팅 회사가 서명했습니다. 아탈라야 리스크 컨설팅.
 
-052. SANTI: La empresa de Ignacio Velasco. Qué casualidad tan incómoda, ¿no te parece, Álvaro?
+052. SANTI: La empresa de Ignacio Velasco. Qué casualidad tan incómoda, ¿no le parece, Álvaro?
     산티: 이그나시오 벨라스코의 회사군요. 참 불편한 우연이네요, 그렇죠, 알바로?
 
 053. ARRIETA: El antiguo número dos de esta Casa. Y su mentor, Medina, si no me equivoco.
@@ -183,13 +183,13 @@
 056. ÁLVARO: No. Una consultora firma cientos de informes al año. Que su nombre aparezca en uno no significa que sepa de dónde viene el dinero.
     알바로: 아니요. 컨설팅 회사는 1년에 보고서를 수백 건씩 서명합니다. 그중 하나에 이름이 있다고 해서 돈 출처를 안다는 뜻은 아니죠.
 
-057. SANTI: Me alegra que lo veas así. Porque lo que propones, si no he entendido mal, es investigar a un partido con eurodiputados, a su tesorero y a una empresa dirigida por un exalto cargo de esta Casa. A diez meses de unas generales.
+057. SANTI: Me alegra que lo vea así. Porque lo que propone, si no he entendido mal, es investigar a un partido con eurodiputados, a su tesorero y a una empresa dirigida por un exalto cargo de esta Casa. A diez meses de unas generales.
     산티: 그렇게 봐 주시니 다행이네요. 제가 제대로 이해했다면, 지금 제안하시는 건 유럽의회 의원이 있는 정당과 그 재무 책임자, 그리고 우리 기관 전직 고위 간부가 운영하는 회사를 수사하자는 거잖아요. 총선 열 달 전에요.
 
 058. ÁLVARO: Lo que propongo es pinchar dos teléfonos y hacerle un seguimiento a un tesorero. No es un golpe de Estado.
     알바로: 제가 제안하는 건 전화 두 대 도청하고 재무 책임자 한 명 미행하는 겁니다. 쿠데타 하자는 게 아니라요.
 
-059. SANTI: Para pinchar un teléfono necesitamos la autorización del magistrado del Supremo. Y para pedírsela, algo más que la palabra de una periodista mexicana a la que, por cierto, tienes escondida en un piso nuestro.
+059. SANTI: Para pinchar un teléfono necesitamos la autorización del magistrado del Supremo. Y para pedírsela, algo más que la palabra de una periodista mexicana a la que, por cierto, tiene escondida en un piso nuestro.
     산티: 전화를 도청하려면 대법원 판사의 승인이 필요합니다. 그걸 요청하려면 멕시코 기자의 말 이상의 뭔가가 있어야 하고요. 참고로 그 기자, 우리 안가에 숨겨 두셨더군요.
 
 060. IKER: Yo no he dicho nada, ¿eh? Lo juro por San Mamés.
@@ -222,7 +222,7 @@
 069. ÁLVARO: El cadáver de Julio César no fue una corazonada.
     알바로: 훌리오 세사르의 시신은 직감이 아니었습니다.
 
-070. SANTI: El informe forense habla de una caída sin signos de lucha. Lo siento, Álvaro, pero tu segunda silueta no aparece en ninguna cámara.
+070. SANTI: El informe forense habla de una caída sin signos de lucha. Lo siento, Álvaro, pero su segunda silueta no aparece en ninguna cámara.
     산티: 부검 보고서엔 몸싸움 흔적 없는 추락이라고 돼 있어요. 미안하지만 알바로, 당신이 봤다는 두 번째 실루엣은 어느 카메라에도 안 찍혔어요.
 
 071. ÁLVARO: Porque alguien sabía dónde estaban las cámaras. Igual que alguien sabía mi nombre en Cuernavaca.
@@ -244,13 +244,13 @@
     알바로: 돈 흐름이 이제 막 보이기 시작했는데, 하필 지금 저를 사건에서 빼시는 겁니까?
 
 077. ARRIETA: Le estoy dando una semana para que piense con la cabeza y no con el estómago. Iker sigue con las cuentas. Nada de escuchas ni de seguimientos sin mi firma. ¿Queda claro?
-    아리에타: 배짱 말고 머리로 생각하라고 일주일 주는 거예요. 이케르는 계좌 추적 계속하고. 내 서명 없이 도청도, 미행도 없어요. 알겠어요?
+    아리에타: 감정 말고 머리로 생각하라고 일주일 주는 거예요. 이케르는 계좌 추적 계속하고. 내 서명 없이 도청도, 미행도 없어요. 알겠어요?
 
 078. ÁLVARO: Clarísimo, directora. Más claro que el agua del Canal, que ya es decir.
     알바로: 아주 잘 알겠습니다, 국장님. 마드리드 수돗물보다 맑게요. 그게 보통 맑은 게 아니죠.
 
-079. SANTI: Me alegra que estemos de acuerdo. Ah, Álvaro, en tu nota de gastos de México falta el recibo del coche que alquilaste en Cuernavaca.
-    산티: 의견이 일치해서 다행이네요. 아, 알바로. 멕시코 경비 내역에 쿠에르나바카에서 빌린 차 영수증이 빠졌던데요.
+079. SANTI: Me alegra que estemos de acuerdo. Ah, Álvaro, en su nota de gastos de México falta el recibo del coche que alquiló para ir a Cuernavaca.
+    산티: 의견이 일치해서 다행이네요. 아, 알바로. 멕시코 경비 내역에 쿠에르나바카 갈 때 빌리신 차 영수증이 빠졌던데요.
 
 080. ÁLVARO: Se quedó en el asiento, Santi. Al lado de los agujeros de bala.
     알바로: 좌석에 두고 왔어요, 산티. 총알구멍 옆에.
@@ -445,7 +445,7 @@
     알바로: 그럼 주소가 아니네. 약속이야. 내일 이케르한테 직접 넘길게.
 
 144. IKER: Gato, ¿puedes hablar? Estoy en el bar de abajo, el de las tostadas con tomate. Aquí no me oye ni Dios, y menos Santi.
-    이케르: 가토, 통화 돼요? 지금 본부 아래 술집이에요, 토마토 토스트 파는 데. 여긴 아무도 못 들어요. 산티는 더더욘 못 듣고요.
+    이케르: 가토, 통화 돼요? 지금 아래층 술집이에요, 토마토 토스트 파는 데. 여긴 아무도 못 들어요. 산티는 더더욘 못 듣고요.
 
 145. ÁLVARO: Habla. Mi padre está viendo la tele y no se entera de nada.
     알바로: 말해. 아버지 텔레비전 보시느라 아무것도 못 들으셔.

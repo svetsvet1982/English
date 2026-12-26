@@ -9,7 +9,7 @@
 > - 난이도: B1+–B2 · 턴 수: 140
 > - 이번 화의 핵심 표현: "dar la lata", "bordar algo", "tutearse", "ser lo de menos", "darle a alguien por desaparecido", "estar mal conectado", "que conste que…", "a estas alturas"
 > - 방언 포인트: 알바로의 마드리드 구어 *tío, vale, mola, hostia* / 누리아의 *escolta, home, collons, bon dia* / 옥사나의 교과서식 스페인어(1976년 소련 교재 문장)와 *usted*에서 *tú*로 넘어가는 순간(039~041) / 바 주인의 아라곤식 친근함(*hija*, 어미 *-ico*: *un poquico*) / 오리올의 카탈루냐어(*Qui hi ha?*, *la iaia*, *Déu meu*)
-> - 문법 포인트(3부: 조건법·접속법 과거): *Parece que alguien les hubiera pasado un soplete* (047), *Si me pillaran, no perdería solo el trabajo* (078), *si yo fuera usted, no los dejaría solos ni un minuto* (100), *Ojalá pudiera decirte que no* (086), *Si no hubiera vendido aquel código, mi abuela estaría en su casa* (134), *como si no hubiera pasado nada* (120)
+> - 문법 포인트(3부: 조건법·접속법 과거): *Parece que alguien les hubiera pasado un soplete* (047), *Si me pillaran, no perdería solo el trabajo* (078), *si estuvieran en su lugar, no los dejarían solos ni un minuto* (100), *Ojalá pudiera decirte que no* (086), *Si no hubiera vendido aquel código, mi abuela estaría en su casa* (134), *como si no hubiera pasado nada* (120)
 > - 복선/연결: 8화 끝 누리아가 찾은 제어 노드(사라고사 외곽 데이터센터)를 받아 시작. 옥사나가 1월에 이 캠퍼스의 계통 연계 보고서에 서명했다(010) → 그녀의 죄책감. 누리아의 '핀초'(USB 장치)가 변전소 제어반을 통해 캠퍼스 건물관리망에 들어감(095) → 10화 원격 감시와 '7분 간격 신호'(2부 CATENARIA와 동일). 율리아는 라 페 병원 간호사, 야간 근무(069) → 10화 소로킨의 협박. 오리올의 마지막 말 "No soy el único ingeniero aquí" → 10화.
 
 ---
@@ -35,13 +35,13 @@
     알바로: 누리아, 나 녹기 전에 좋은 소식 좀 줘.
 
 007. NÚRIA: Bueno no tengo nada. Útil, sí. El latido de FONAMENTS no sale hacia Chipre ni hacia Moscú. Sale de ochenta kilómetros al este de Zaragoza, en medio de un desierto.
-    누리아: 좋은 건 없어. 쓸모 있는 건 있지. 폰아멘츠의 신호는 키프로스로도 모스크바로도 안 나가. 사라고사 동쪽 80킬로미터, 사막 한가운데서 나와.
+    누리아: 좋은 건 없어. 쓸모 있는 건 있지. 포나멘츠의 신호는 키프로스로도 모스크바로도 안 나가. 사라고사 동쪽 80킬로미터, 사막 한가운데서 나와.
 
 008. ÁLVARO: Monegros Data Campus. Lo vi anunciado en un periódico de Zaragoza: "el futuro digital de Aragón", decían.
     알바로: 모네그로스 데이터 캠퍼스. 사라고사 신문 광고에서 봤어. "아라곤의 디지털 미래"라나.
 
-009. NÚRIA: Doce naves, una balsa de agua del tamaño de un campo de fútbol y un contrato de alquiler a nombre de Iberdata Norte, una empresa que hace un año no existía.
-    누리아: 건물 열두 동, 축구장만 한 저수지, 그리고 이베르다타 노르테 명의의 임대 계약. 1년 전엔 존재하지도 않던 회사야.
+009. NÚRIA: Doce naves, una balsa de agua del tamaño de un campo de fútbol y un contrato de alquiler a nombre de Iberdata Norte, una empresa que hace dos años no existía.
+    누리아: 건물 열두 동, 축구장만 한 저수지, 그리고 이베르다타 노르테 명의의 임대 계약. 2년 전엔 존재하지도 않던 회사야.
 
 010. OKSANA: Y una subestación propia de cuatrocientos kilovoltios conectada a nuestra red. Lo sé porque el informe de conexión lo firmé yo, en enero.
     옥사나: 그리고 우리 송전망에 연결된 400킬로볼트 전용 변전소도요. 그걸 아는 건, 연계 보고서에 서명한 게 저라서예요. 1월에요.
@@ -220,14 +220,14 @@
 068. OKSANA: En mi país, la luz es política. Aquí, por lo visto, también el agua.
     옥사나: 우리나라에선 전기가 정치야. 여기선 보아하니 물도 그렇네.
 
-069. YULIA: Oksanka, soy yo. Salgo ahora del turno en La Fe, catorce horas, me duelen hasta las pestañas. ¿Has comido algo? Mándame una foto de Zaragoza, que no me fío de ti.
-    율리아: 옥산카, 나야. 지금 라 페 병원 근무 끝났어. 열네 시간, 속눈썹까지 아파. 밥은 먹었어? 사라고사 사진 보내 줘. 언니 말은 못 믿겠으니까.
+069. YULIA: Oksanka, soy yo. Me acabo de levantar y esta noche entro en La Fe, catorce horas de turno; ya me duelen hasta las pestañas. ¿Has comido algo? Mándame una foto de Zaragoza, que no me fío de ti.
+    율리아: 옥산카, 나야. 방금 일어났어. 오늘 밤 라 페 병원 근무 들어가, 열네 시간짜리. 벌써 속눈썹까지 아파. 밥은 먹었어? 사라고사 사진 보내 줘. 언니 말은 못 믿겠으니까.
 
 070. ÁLVARO: ¿Es tu hermana? Tiene la misma voz que tú, solo que más cansada.
     알바로: 동생이야? 목소리가 너랑 똑같네. 좀 더 지쳤을 뿐이지.
 
-071. OKSANA: Yulia. Es enfermera. Cada noche me manda un audio, y cada noche le contesto. Es la única regla que tenemos desde Járkov.
-    옥사나: 율리아. 간호사야. 매일 밤 음성 메시지를 보내고, 나는 매일 밤 답장해. 하르키우 이후로 우리한테 있는 유일한 규칙이야.
+071. OKSANA: Yulia. Es enfermera. Cada día me manda un audio, y cada día le contesto. Es la única regla que tenemos desde Járkov.
+    옥사나: 율리아. 간호사야. 매일 음성 메시지를 보내고, 나는 매일 답장해. 하르키우 이후로 우리한테 있는 유일한 규칙이야.
 
 072. ÁLVARO: ¿Y ella sabe a qué has venido de verdad, o le cuentas lo mismo que a tu jefe?
     알바로: 동생은 네가 진짜 뭐 하러 온 건지 알아? 아니면 상사한테 한 얘기랑 똑같이 해 줬어?
@@ -313,7 +313,7 @@
 099. NÚRIA: Estoy dentro, Gato. No toques nada más, que por hoy ya has hecho bastante teatro.
     누리아: 들어왔어, 가토. 이제 아무것도 건드리지 마. 오늘 연기는 그 정도면 충분해.
 
-100. VIGILANTE: Jefe, perdone. Los señores de la C-4 preguntan quién está en la subestación. Dicen que si yo fuera usted, no los dejaría solos ni un minuto.
+100. VIGILANTE: Jefe, perdone. Los señores de la C-4 preguntan quién está en la subestación. Dicen que, si estuvieran en su lugar, no los dejarían solos ni un minuto.
     경비원: 책임자님, 죄송한데요. C-4 쪽 분들이 변전소에 누가 있냐고 물어요. 자기들이 책임자님이라면 저 사람들 1분도 혼자 두지 않을 거래요.
 
 101. JEFE DE PLANTA: Dígales que es la compañía eléctrica. Perdone, ingeniera. Clientes extranjeros, muy suyos.
@@ -413,7 +413,7 @@
     오리올: 할머니는… 할머니 괜찮으세요? 저 사람들이 사진을 보여 줬어요. 제가 모르는 발코니에서, 할머니 것도 아닌 제라늄에 물 주는 사진을요.
 
 133. ÁLVARO: Está en Sant Cugat, protegida por los Mossos. Y en cuanto salgamos de aquí, la llamarás tú mismo.
-    알바로: 산 쿠가트에서 모소스 보호를 받고 계셔. 여기서 나가자마자 네가 직접 전화해.
+    알바로: 산트 쿠가트에서 모소스 보호를 받고 계셔. 여기서 나가자마자 네가 직접 전화해.
 
 134. ORIOL: Si no hubiera vendido aquel código, mi abuela estaría en su casa de la calle Mallorca, y yo estaría subiendo a la torre a medir el viento. Todo esto lo escribí yo.
     오리올: 제가 그 코드를 팔지 않았더라면, 할머니는 마요르카 거리 집에 계셨을 거고, 저는 탑에 올라가 바람을 재고 있었겠죠. 이건 전부 제가 쓴 거예요.

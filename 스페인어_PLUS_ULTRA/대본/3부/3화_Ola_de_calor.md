@@ -7,7 +7,7 @@
 > - 배경: 2027년 6월 14일(월) 새벽 6시 파테르나, RIT 레반테 관제센터 → 6월 15일(화) 오후 5시 40분 같은 관제실(수요 정점, 바깥 43도) → 6월 15일 밤 루사파 단기 임대 아파트(에어컨 고장) → 6월 16일(수) 오후 관제센터 회의실 B, 누리아 화상 연결(바깥 44도)
 > - 등장인물: 알바로, 경비원(VIGILANTE), 옥사나, 관제실장 가리게스(JEFE DE SALA), 누리아(화상), 루시아(음성 메시지), 클리멘트(전화)
 > - 난이도: B1+–B2 · 턴 수: 136
-> - 이번 화의 핵심 표현: "la frecuencia", "deslastre de cargas", "funcionar en isla", "como si + 접속법 과거", "si + 접속법 과거, 조건법", "dar la cara por alguien", "no quitarle ojo a algo", "llamar a la puerta"
+> - 이번 화의 핵심 표현: "la frecuencia", "deslastre de cargas", "funcionar en isla", "como si + 접속법 과거", "si + 접속법 과거, 조건법", "dar la cara por alguien", "limpio como una patena", "llamar a la puerta"
 > - 방언 포인트: 누리아의 *home, escolta, collons, bon dia* / 클리멘트의 발렌시아 표현 *xe, redéu* / 옥사나의 딱딱하고 완벽한 비원어민 스페인어(축약·속어 없이 *usted*를 고수) / 누리아는 옥사나에게 바로 *tú*, 옥사나는 끝까지 *usted*
 > - 문법 포인트(3부: 조건법·접속법 과거): *Si todos los aires acondicionados se encendieran a la vez… la frecuencia bajaría* (018), *como si fuera un columpio* (030), *Si yo hubiera estado de turno aquel día…* (045), *Me pidió que no se lo dijera a nadie* (056), *Ojalá fuera ruido* (075), *Si alguien quisiera apagar España, empezaría así* (118)
 > - 복선/연결: 2화의 "내일 6시, 관제센터, 바르셀로나 친구도 데려와요" → 누리아는 오지 않고 화상으로. 2부 FONAMENTS 주석 "Ne trogat' do leta"(여름까지 건드리지 말 것) → 매일 17:41 '노크'. 섬 운전(funcionar en isla) 설명 → 11화 옥사나의 수동 계통 분리. 클리멘트의 렌터카 단서(Mediterráneo Prime Properties) → 4화 베니도름. 알바로가 산 양초 → 2부 12화 벨라스코의 "양초를 사 둬".
@@ -103,8 +103,8 @@
 029. ÁLVARO: Vale. ¿Y qué me quería enseñar a las seis de la mañana?
     알바로: 알겠어요. 그래서 새벽 여섯 시에 보여 주고 싶었던 게 뭔데요?
 
-030. OKSANA: Esto. El sábado, a las cinco y cuarenta y uno de la tarde. Mire la línea: la frecuencia no baja ni sube. Se balancea, como si fuera un columpio.
-    옥사나: 이거요. 토요일 오후 5시 41분. 이 선을 보세요. 주파수가 떨어지지도 올라가지도 않아요. 그네처럼 흔들려요.
+030. OKSANA: Esto. Ayer, domingo, a las cinco y cuarenta y uno de la tarde. Mire la línea: la frecuencia no baja ni sube. Se balancea, como si fuera un columpio.
+    옥사나: 이거요. 어제, 일요일 오후 5시 41분. 이 선을 보세요. 주파수가 떨어지지도 올라가지도 않아요. 그네처럼 흔들려요.
 
 031. ÁLVARO: Arriba, abajo, arriba, abajo, como si respirara. ¿Y cada cuánto lo hace, más o menos?
     알바로: 위, 아래, 위, 아래. 숨 쉬는 것 같네요. 대략 얼마 간격으로 그래요?
@@ -140,7 +140,7 @@
     관제실장: 그리고 아주 잘했죠. 그러니까 이제 좀 쉬라는 거예요. 손님이랑 계세요. 전 마드리드랑 회의가 있어서.
 
 042. ÁLVARO: Simpático, el jefe. Se nota que le encanta que le visiten los de Madrid a primera hora.
-    알바로: 친절하시네, 실장님. 마드리드 사람이 아침 일찍 찾아오는 걸 아주 좋아하시는 게 티가 나요.
+    알바로: 실장님 참 친절하시네요. 마드리드 사람이 아침 일찍 찾아오는 걸 아주 좋아하시는 게 티가 나요.
 
 043. OKSANA: No es mala persona. Es un hombre que necesita que todo sea ruido.
     옥사나: 나쁜 사람은 아니에요. 모든 게 노이즈여야 하는 사람일 뿐이에요.
@@ -157,14 +157,14 @@
 047. OKSANA: No lo sé. Pero el miércoles anuncian cuarenta y cuatro grados. Récord del año.
     옥사나: 몰라요. 하지만 수요일 예보가 44도예요. 올해 최고 기록이죠.
 
-048. ÁLVARO: Y la oscilación del sábado fue a las cinco y cuarenta y uno.
-    알바로: 그리고 토요일 진동은 5시 41분이었고.
+048. ÁLVARO: Y la oscilación de ayer fue a las cinco y cuarenta y uno.
+    알바로: 그리고 어제 진동은 5시 41분이었고.
 
-049. OKSANA: Y la del viernes también. Y la del jueves.
-    옥사나: 금요일 것도요. 목요일 것도요.
+049. OKSANA: Y la del sábado también. Y la del viernes, y la del jueves.
+    옥사나: 토요일 것도요. 금요일 것도, 목요일 것도요.
 
-050. ÁLVARO: Joder. Tres días seguidos, a la misma hora, y aquí todo el mundo lo llama ruido.
-    알바로: 젠장. 사흘 연속, 같은 시각인데, 여기선 다들 그걸 노이즈라고 부르네.
+050. ÁLVARO: Joder. Cuatro días seguidos, a la misma hora, y aquí todo el mundo lo llama ruido.
+    알바로: 젠장. 나흘 연속, 같은 시각인데, 여기선 다들 그걸 노이즈라고 부르네.
 
 051. OKSANA: Mañana estaré de turno de tarde. Si quiere ver al fantasma en directo, venga a las cinco y media. Y traiga agua.
     옥사나: 내일은 오후 근무예요. 유령을 직접 보고 싶으면 다섯 시 반에 오세요. 물도 챙기시고요.
@@ -181,7 +181,7 @@
 055. OKSANA: Cansada. Treinta y ocho mil megavatios en toda España, récord de junio. Las centrales de gas están al máximo y el sol empieza a bajar.
     옥사나: 지쳤어요. 스페인 전체 3만 8천 메가와트, 6월 최고 기록이에요. 가스 발전소는 최대치고, 해는 지기 시작했어요.
 
-056. ÁLVARO: Ayer no le pregunté algo. ¿Kirill le habló de esto, de las oscilaciones?
+056. ÁLVARO: Ayer se me olvidó preguntarle una cosa. ¿Kirill le habló de esto, de las oscilaciones?
     알바로: 어제 하나 못 물어봤네요. 키릴이 이 얘기, 진동 얘기를 했어요?
 
 057. OKSANA: Me dijo que la red española tenía una enfermedad que todavía no daba síntomas. Me pidió que no se lo dijera a nadie hasta que él tuviera pruebas. Yo pensé que era un ruso intentando asustar a una ucraniana.
@@ -202,8 +202,8 @@
 062. ÁLVARO: ¿Por qué precisamente esas dos? En esa pared hay docenas de círculos.
     알바로: 왜 하필 그 두 개예요? 저 벽엔 동그라미가 수십 개나 있는데.
 
-063. OKSANA: Porque en las tres tardes anteriores la oscilación empezó allí. Y en Sagunt Port, en el norte. Siempre las tres juntas.
-    옥사나: 앞선 세 번의 오후 모두 진동이 거기서 시작됐어요. 그리고 북쪽 사군트 포르트에서도요. 항상 셋이 동시에요.
+063. OKSANA: Porque todas las tardes anteriores la oscilación empezó allí. Y en Sagunt Port, en el norte. Siempre las tres juntas.
+    옥사나: 앞선 오후마다 매번 진동이 거기서 시작됐어요. 그리고 북쪽 사군트 포르트에서도요. 항상 셋이 동시에요.
 
 064. ÁLVARO: Cinco y cuarenta.
     알바로: 5시 40분.
@@ -226,14 +226,14 @@
 070. ÁLVARO: ¿Y si no hacemos nada y lo dejamos crecer, para ver hasta dónde llega?
     알바로: 아무것도 안 하고 그냥 커지게 두면요? 어디까지 가는지 보게요.
 
-071. OKSANA: No crece. Esa es la parte que me da miedo. Mire: noventa y cuatro segundos y se apaga sola. Exactamente como el sábado.
-    옥사나: 안 커져요. 그게 제가 무서운 부분이에요. 보세요. 94초, 그리고 저절로 사라져요. 토요일이랑 똑같이.
+071. OKSANA: No crece. Esa es la parte que me da miedo. Mire: noventa y cuatro segundos y se apaga sola. Exactamente como ayer.
+    옥사나: 안 커져요. 그게 제가 무서운 부분이에요. 보세요. 94초, 그리고 저절로 사라져요. 어제랑 똑같이.
 
 072. ÁLVARO: Noventa y cuatro segundos. ¿Siempre?
     알바로: 94초. 항상요?
 
-073. OKSANA: Siempre. La naturaleza no es puntual, señor Medina. La naturaleza no hace lo mismo cuatro días seguidos a la misma hora y durante el mismo tiempo.
-    옥사나: 항상요. 자연은 시간을 지키지 않아요, 메디나 씨. 자연은 나흘 연속 같은 시각에, 같은 시간 동안 똑같은 짓을 하지 않아요.
+073. OKSANA: Siempre. La naturaleza no es puntual, señor Medina. La naturaleza no hace lo mismo seis días seguidos a la misma hora y durante el mismo tiempo.
+    옥사나: 항상요. 자연은 시간을 지키지 않아요, 메디나 씨. 자연은 엿새 연속 같은 시각에, 같은 시간 동안 똑같은 짓을 하지 않아요.
 
 074. ÁLVARO: Una persona sí.
     알바로: 사람은 하죠.
@@ -343,14 +343,14 @@
 109. NÚRIA: ¿Ni a la red de la empresa? Porque si está conectado, aunque sea por un cable, me desconecto ahora mismo.
     누리아: 회사 망에도? 케이블 하나라도 연결돼 있으면 나 지금 당장 끊는다.
 
-110. OKSANA: A nada. Lo que veas en la pantalla te lo enseño por la cámara del móvil. Es lento, pero nadie puede escuchar un papel.
+110. OKSANA: A nada. Lo que salga en la pantalla se lo enseño por la cámara del móvil. Es lento, pero nadie puede escuchar un papel.
     옥사나: 아무 데도요. 화면에 뜨는 건 휴대폰 카메라로 보여 드릴게요. 느리지만, 종이는 아무도 엿들을 수 없죠.
 
 111. NÚRIA: Me caes bien, Oksana. Empieza por el controlador de Turís Nord. El que manda en los interruptores de la subestación.
     누리아: 마음에 든다, 옥사나. 투리스 노르드 제어기부터 시작해. 변전소 차단기를 지휘하는 거.
 
-112. OKSANA: Aquí está. El registro de comandos del jueves, del viernes, del sábado y de ayer.
-    옥사나: 여기 있어요. 목요일, 금요일, 토요일, 어제 명령 기록이요.
+112. OKSANA: Aquí está. El registro de comandos de cada tarde, desde el jueves pasado hasta ayer.
+    옥사나: 여기 있어요. 지난 목요일부터 어제까지, 매일 오후의 명령 기록이요.
 
 113. NÚRIA: Acércalo. Más. Escolta, ¿ves esas líneas de las cinco y cuarenta? No son comandos de vuestra sala. Vienen de dentro del propio controlador, como si se hablara a sí mismo.
     누리아: 가까이. 더. 잠깐, 5시 40분 그 줄들 보여? 너희 관제실 명령이 아니야. 제어기 자기 안에서 나와. 혼잣말하는 것처럼.
@@ -389,10 +389,10 @@
     옥사나: 오리올이 누구예요? 그 이름 두 번째 듣는데 아무도 설명을 안 해 주네요.
 
 125. ÁLVARO: Un chico que escribía programas bonitos para una catedral. Desapareció en marzo. Lo que está mirando usted es la parte que nadie había usado: FONAMENTS.
-    알바로: 성당을 위해 예쁜 프로그램을 짜던 청년이요. 3월에 사라졌어요. 지금 보고 계신 게 아무도 안 쓰던 부분이에요. 폰아멘츠.
+    알바로: 성당을 위해 예쁜 프로그램을 짜던 청년이요. 3월에 사라졌어요. 지금 보고 계신 게 아무도 안 쓰던 부분이에요. 포나멘츠.
 
 126. OKSANA: Fonaments. En catalán quiere decir cimientos, ¿verdad? Lo que sostiene un edificio entero sin que nadie lo vea.
-    옥사나: 폰아멘츠. 카탈루냐어로 '기초'라는 뜻이죠? 아무 눈에도 안 띄면서 건물 전체를 받치는 거.
+    옥사나: 포나멘츠. 카탈루냐어로 '기초'라는 뜻이죠? 아무 눈에도 안 띄면서 건물 전체를 받치는 거.
 
 127. NÚRIA: En el código había un comentario en ruso, escrito con letras latinas: "Ne trogat' do leta". No tocar hasta el verano. Yo pensé que hablaban de agosto.
     누리아: 코드 안에 라틴 문자로 쓴 러시아어 주석이 있었어. "네 트로가트 도 레타." 여름까지 건드리지 말 것. 난 8월 얘긴 줄 알았지.
@@ -422,7 +422,7 @@
     옥사나: 그래서 뭐라고 답이 왔어요?
 
 136. NÚRIA: Está despierto, Gato. FONAMENTS ya no está dormido.
-    누리아: 깨어났어, 가토. 폰아멘츠는 이제 잠들어 있지 않아.
+    누리아: 깨어났어, 가토. 포나멘츠는 이제 잠들어 있지 않아.
 
 ---
 

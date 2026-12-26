@@ -7,7 +7,7 @@
 > - 배경: 2027년 1월 10일(일) 저녁 말라사냐의 레나타 단기 임대 아파트(12월 중순 알바로의 라바피에스 원룸에서 옮김) → 1월 14일(목) 오전 바라하스 T4 보안검색대 → 같은 날 밤 같은 아파트 → 1월 15일(금) 오전 CNI 본부 '라 카사' 국장실과 지하 주차장. 맑고 시린 1월.
 > - 등장인물: 레나타, 알바로, 이케르(무전·전화), 과르디아 시빌 경사(GUARDIA), 페르민 알바르, 아리에타, 산티, 루시아(음성 메시지)
 > - 난이도: B1+–B2 · 턴 수: 144
-> - 이번 화의 핵심 표현: "burofax", "blanqueo de capitales", "quedar detenido", "jugar a dos bandas", "pedir protección / asilo", "suspender de militancia", "acuse de recibo", "pinchar un teléfono"
+> - 이번 화의 핵심 표현: "burofax", "blanqueo de capitales", "quedar detenido", "jugar a dos bandas", "pedir protección / asilo", "suspender de militancia", "acuse de recibo", "salir por la puerta grande"
 > - 방언 포인트: 레나타의 *todito*, *nomás*, *la chamba*, *güey*, *enojarse* vs 알바로의 *enfadarse*; *celular* vs *móvil*; *estacionamiento* vs *aparcamiento/garaje*
 > - 복선/연결: 11화 벨라스코의 "página catorce", "cobrar por adelantado"를 회수. 11화 끝의 비공식 조사 → "가장 깨끗한 회사". 기사 게재 전 도착한 burofax와 페르민의 전날 밤 항공권 → 마지막 턴, 훌리오의 휴대전화에 숨어 있던 감청 프로그램(2부 CATENARIA의 전조). 2월 1일 바르셀로나 전보 → 2부 1화. 3월 MWC 언급.
 
@@ -51,7 +51,7 @@
 012. ÁLVARO: ¿Quién más tiene el borrador? Piénsalo bien, porque la lista importa mucho.
     알바로: 초안 또 누가 갖고 있어? 잘 생각해 봐. 그 명단이 아주 중요하니까.
 
-013. RENATA: Mi editor en la Ciudad de México, el abogado de aquí y tú. Y este departamento, que tiene las paredes de papel y una vecina que tose toda la noche.
+013. RENATA: Mi editora en la Ciudad de México, el abogado de aquí y tú. Y este departamento, que tiene las paredes de papel y una vecina que tose toda la noche.
     레나타: 멕시코시티에 있는 내 편집자, 여기 변호사, 그리고 너. 그리고 이 집. 벽은 종잇장이고 밤새 기침하는 이웃집 아줌마가 있는.
 
 014. ÁLVARO: Lo mandaste por correo, ¿verdad? Dime que por lo menos no fue desde el wifi del bar de abajo.
@@ -60,8 +60,8 @@
 015. RENATA: Por un correo cifrado, güey. No soy una novata. Tomás me enseñó a cifrar hasta la lista del súper.
     레나타: 암호화 메일로 보냈거든? 나 초짜 아니야. 토마스가 장보기 목록까지 암호화하는 법을 가르쳐 줬어.
 
-016. ÁLVARO: Entonces alguien lo leyó antes de que lo escribieras.
-    알바로: 그럼 누가 네가 쓰기도 전에 읽었다는 거네.
+016. ÁLVARO: Entonces alguien lo leyó mientras lo escribías.
+    알바로: 그럼 네가 쓰는 동안 누가 읽고 있었다는 거네.
 
 017. RENATA: No me asustes más, que bastante tengo con las ojeras.
     레나타: 더 겁주지 마. 다크서클만으로도 충분히 괴로우니까.
@@ -114,7 +114,7 @@
 033. RENATA: Qué romántico eres, español. Anda, ayúdame con el último párrafo, que siempre me sale demasiado triste.
     레나타: 참 로맨틱하다, 스페인 남자. 자, 마지막 문단 좀 도와줘. 늘 너무 슬프게 써지거든.
 
-034. IKER: Gato, buenos días. El artículo está en portada desde las seis y cuatro. Ya lo han compartido doce mil veces y la web del periódico se ha caído dos.
+034. IKER: Gato, buenos días. El artículo está en portada desde las seis y cuatro. Ya lo han compartido doce mil veces y la web del periódico se ha caído dos veces.
     이케르: 가토, 좋은 아침이에요. 기사 여섯 시 사 분부터 1면에 떠 있어요. 벌써 만 이천 번 공유됐고 신문사 사이트는 두 번 다운됐어요.
 
 035. ÁLVARO: ¿Y Fermín? ¿Se ha movido de casa o sigue escondido detrás de las cortinas?
@@ -243,7 +243,7 @@
 076. ÁLVARO: Galván. Dios mío, si hace tres meses estaba comiendo tacos conmigo.
     알바로: 갈반이. 맙소사, 석 달 전만 해도 나랑 타코 먹고 있었는데.
 
-077. RENATA: Me llamó mi editor. Dice que la policía ya habla de un asalto, que en Santa Fe roban mucho. Siempre es un asalto cuando el muerto sabía algo.
+077. RENATA: Me llamó mi editora. Dice que la policía ya habla de un asalto, que en Santa Fe roban mucho. Siempre es un asalto cuando el muerto sabía algo.
     레나타: 편집자가 전화했어. 경찰은 벌써 강도 사건이라고 한대. 산타페엔 강도가 많다고. 죽은 사람이 뭔가 알고 있었으면 늘 강도 사건이지.
 
 078. ÁLVARO: En octubre me llevó a comer tacos al pastor y me juró que su CNI era más honrado que el mío.
@@ -273,8 +273,8 @@
 086. ÁLVARO: En tu país hay una guerra. Lo que pasa es que nadie la llama así.
     알바로: 너네 나라엔 전쟁이 있어. 다만 아무도 그렇게 안 부를 뿐이지.
 
-087. RENATA: Tomás tampoco la llamaba así. Decía que era "la chamba". Y lo mataron a la salida de la redacción, con su mochila de siempre.
-    레나타: 토마스도 그렇게 안 불렀어. 그냥 "일"이라고 했지. 그리고 편집국 나서다가, 늘 메던 그 배낭 멘 채로 죽었어.
+087. RENATA: Tomás tampoco la llamaba así. Decía que era "la chamba". Y lo mataron a la salida de una taquería, con su mochila de siempre.
+    레나타: 토마스도 그렇게 안 불렀어. 그냥 "일"이라고 했지. 그리고 타코집 나서다가, 늘 메던 그 배낭 멘 채로 죽었어.
 
 088. ÁLVARO: Quédate, Renata. Al menos hasta que sepamos quién está limpiando la mesa, porque si vuelves ahora se lo pones en bandeja a quien mató a Héctor.
     알바로: 남아, 레나타. 적어도 누가 판을 치우고 있는지 알아낼 때까지는. 지금 돌아가면 엑토르를 죽인 놈한테 밥상 차려 주는 거야.

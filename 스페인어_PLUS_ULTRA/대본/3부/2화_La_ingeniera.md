@@ -56,7 +56,7 @@
     옥사나: 그럼 이제 저한테 진 빚은 못 갚겠네요.
 
 014. ÁLVARO: La teniente me ha dicho que le debía una conversación.
-    알바로: 중위 말로는, 그 사람이 대화 한 번을 빚졌다고 하셨다던데요.
+    알바로: 중위 말로는, 그 사람이 당신한테 대화를 한 번 빚졌다고 하셨다면서요.
 
 015. OKSANA: Me prometió que ayer me lo explicaría todo. Me dijo exactamente esto: "Si el miércoles no estoy, ya sabrá por qué." Yo pensé que era teatro ruso.
     옥사나: 어제 다 설명해 주겠다고 약속했어요. 정확히 이렇게 말했죠. "수요일에 제가 없으면, 왜인지 알게 될 겁니다." 전 러시아식 연극인 줄 알았어요.
@@ -107,7 +107,7 @@
     클리멘트: 아이고, 그럼 우리 둘이네요. 저도 저 사람들 안 믿어요. 협조하라고 월급까지 받는데.
 
 031. ÁLVARO: Gracias, Amparo, muy útil. Recuérdame que te invite a un café cuando acabe todo esto.
-    알바로: 고마워, 아파로, 큰 도움이 되네. 이거 다 끝나면 커피 한 잔 사라고 나중에 말해 줘.
+    알바로: 고마워, 암파로, 큰 도움이 되네. 이거 다 끝나면 커피 한 잔 사라고 나중에 말해 줘.
 
 032. OKSANA: Él me habló de un agente. Dijo que en España solo podía fiarme de uno, y que los demás le llamaban Gato. ¿Es usted?
     옥사나: 그 사람이 요원 한 명 얘기를 했어요. 스페인에서는 딱 한 사람만 믿을 수 있다고, 다른 사람들은 그를 가토라고 부른다고. 당신이에요?
@@ -257,7 +257,7 @@
     알바로: 만약 그날이 사고가 아니었다면요? 누가 예행연습을 하면서 우리가 얼마 만에 대응하는지 지켜본 거라면요?
 
 081. OKSANA: Si alguien lo hiciera a propósito, elegiría el peor momento. No un lunes de primavera a mediodía. Una noche de verano, con cuarenta grados y todo el mundo con el aire acondicionado encendido.
-    옥사나: 누가 일부러 한다면 최악의 순간을 고르겠죠. 봄날 월요일 정오가 아니라. 40도 넘는 여름밤, 모두가 에어컨을 켜 놓은 때.
+    옥사나: 누가 일부러 한다면 최악의 순간을 고르겠죠. 봄날 월요일 정오가 아니라. 40도의 여름밤, 모두가 에어컨을 켜 놓은 때.
 
 082. ÁLVARO: Y entonces la radio tampoco serviría.
     알바로: 그럼 라디오도 소용없겠네요.
@@ -310,8 +310,8 @@
 098. CLIMENT: La autopsia. Nueve milímetros, munición subsónica, de la que se usa con silenciador. El que disparó sabía lo que hacía. Dos tiros y se fue andando.
     클리멘트: 부검 결과. 9밀리, 아음속탄, 소음기랑 같이 쓰는 거. 쏜 놈은 뭘 하는지 알았어. 두 발 쏘고 걸어서 갔어.
 
-099. ÁLVARO: ¿Andando? ¿Después de matar a un hombre, a plena luz, en una urbanización llena de vecinos?
-    알바로: 걸어서? 사람을 죽이고, 그것도 날이 밝았는데, 이웃 가득한 단지에서?
+099. ÁLVARO: ¿Andando? ¿Después de matar a un hombre, con el día ya clareando, en una urbanización llena de vecinos?
+    알바로: 걸어서? 사람을 죽이고, 그것도 날이 밝아 오는데, 이웃 가득한 단지에서?
 
 100. CLIMENT: Una vecina inglesa, la señora Hughes, salió a regar a las seis menos diez y vio a un hombre con gorra bajando hacia la cala. Pensó que era un turista madrugador.
     클리멘트: 영국인 이웃 휴스 부인이 다섯 시 오십 분에 물 주러 나왔다가, 모자 쓴 남자가 만 쪽으로 내려가는 걸 봤대. 일찍 일어난 관광객인 줄 알았고.
@@ -329,7 +329,7 @@
     클리멘트: 우리 은퇴자들 비웃지 마, 이 친구야. 주에서 제일가는 증인들이야. 고속도로 카메라로 찾아볼게.
 
 105. ÁLVARO: Amparo, otra cosa. Melnyk está en una lista. Ingenieros que saben apagar Valencia. Si alguien ha matado a Kirill para que no hablara, ella podría ser la siguiente.
-    알바로: 아파로, 하나 더. 멜니크가 어떤 명단에 있어. 발렌시아를 끌 줄 아는 엔지니어 명단. 누가 키릴 입 막으려고 죽였다면, 다음은 그 여자일 수도 있어.
+    알바로: 암파로, 하나 더. 멜니크가 어떤 명단에 있어. 발렌시아를 끌 줄 아는 엔지니어 명단. 누가 키릴 입 막으려고 죽였다면, 다음은 그 여자일 수도 있어.
 
 106. CLIMENT: ¿Quieres que le ponga a alguien en la puerta de casa?
     클리멘트: 집 앞에 사람 붙여 줄까?
@@ -359,7 +359,7 @@
     알바로: 아직 아무도 안 쓴 게 제일 무섭대. 그리고 죽은 러시아 남자가 그 여자한테 올여름 전력망 문을 두드릴 거라고 했대.
 
 115. NÚRIA: Xarxa. FONAMENTS. "No tocar hasta el verano." Ya es verano, Gato.
-    누리아: 샤르샤. 폰아멘츠. "여름까지 건드리지 말 것." 이제 여름이야, 가토.
+    누리아: 샤르샤. 포나멘츠. "여름까지 건드리지 말 것." 이제 여름이야, 가토.
 
 116. ÁLVARO: Por eso te llamo. Si la ingeniera te lo pidiera, ¿vendrías a Valencia?
     알바로: 그래서 전화한 거야. 그 엔지니어가 부탁하면 발렌시아 올래?

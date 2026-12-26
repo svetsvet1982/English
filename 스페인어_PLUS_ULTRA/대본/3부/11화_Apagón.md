@@ -95,7 +95,7 @@
     루시아: 아빠, 답장해. 음성 메시지지 폭탄 아니잖아. 뉴스에서 발렌시아 44도까지 간대. 물 마셔. 할아버지 보고 왔는데, 오늘은 솔 역까지 다 기억하셨어. 사랑해, 귀찮은 아빠.
 
 027. ÁLVARO: Hasta Sol. Bien, papá, muy bien; esta noche yo también voy a necesitar acordarme de todo.
-    알바로: 솔까지라. 잘하셨어요, 아버지. 오늘 밤엔 저도 전부 기억해야 할 것 같아요.
+    알바로: 솔까지라. 잘했어, 아빠, 아주 잘했어. 오늘 밤엔 나도 전부 기억해야 할 것 같아.
 
 028. CLIMENT: Gato, furgoneta blanca por el acceso sur, sin luces. Junto a la grúa siete.
     클리멘트: 가토, 남쪽 진입로로 흰색 승합차, 라이트 끄고 들어와. 7번 크레인 옆.
@@ -124,7 +124,7 @@
 036. CLIMENT: El Servicio Marítimo está a dos millas, pegado a la Marlin Star. Si la neumática sale, la pillamos en el agua. En teoría.
     클리멘트: 해상대가 2해리 밖에서 마린 스타에 붙어 있어. 고무보트가 나가면 물 위에서 잡는다. 이론상으론.
 
-037. ÁLVARO: Me encanta cuando dices "en teoría". Es lo que decía mi exmujer antes de cada vacaciones.
+037. ÁLVARO: Me encanta cuando dices "en teoría". Es lo que decía mi exmujer cada vez que nos íbamos de vacaciones.
     알바로: 네가 '이론상으론'이라고 할 때가 제일 좋더라. 우리 전처가 휴가 갈 때마다 하던 말이거든.
 
 038. SOROKIN: Buenas noches, ingeniera Melnyk. Esta frecuencia es muy fácil de encontrar, ¿sabe?
@@ -199,7 +199,7 @@
 061. NÚRIA: Las pantallas mienten. Marcan cincuenta y el analizador dice cuarenta y nueve coma ocho.
     누리아: 화면이 거짓말해. 화면엔 50인데 분석기엔 49.8이야.
 
-062. OKSANA: Créete al analizador, Núria, no a la pantalla. Las pantallas ahora son suyas.
+062. OKSANA: Fíate del analizador, Núria, no de la pantalla. Las pantallas ahora son suyas.
     옥사나: 분석기를 믿어, 누리아. 화면 말고. 이제 화면은 저쪽 거야.
 
 063. SUPERVISOR: ¡Se va la luz de la sala! ¡Entran los generadores!
@@ -217,7 +217,7 @@
 067. CLIMENT: Junto a la furgoneta. Oigo una cremallera. Están abriendo la bolsa.
     클리멘트: 승합차 옆. 지퍼 소리 들려. 가방 여는 중이야.
 
-068. SUPERVISOR: Ingeniera, mi radio de pilas. Mi mujer se rió de mí en dos mil veinticinco y desde entonces la llevo en la mochila.
+068. SUPERVISOR: Ingeniera, mi radio de pilas. Mi mujer se rio de mí en dos mil veinticinco y desde entonces la llevo en la mochila.
     관제 책임자: 엔지니어님, 제 건전지 라디오요. 2025년에 아내가 비웃었는데, 그 뒤로 늘 가방에 넣고 다녀요.
 
 069. LOCUTORA: Interrumpimos la programación. Nos llegan informaciones de un corte de suministro eléctrico en la ciudad de Valencia y en buena parte de la Comunitat. Les pedimos calma y que no usen el teléfono salvo urgencias.

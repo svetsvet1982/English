@@ -169,11 +169,11 @@
 051. ÁLVARO: ¿Por qué no? Si lo de Santi está probado, lo mío se cae solo.
     알바로: 왜요? 산티 건이 증명됐으면 제 건은 저절로 무너지잖아요.
 
-052. ARRIETA: Porque ha entregado accesos al expediente de Arsenov con sus credenciales, desde su terminal, mientras usted estaba en Benidorm.
+052. ARRIETA: Porque ha entregado registros de acceso al expediente de Arsenov hechos con sus credenciales y desde su terminal mientras usted estaba en Benidorm.
     아리에타: 당신이 베니도름에 있는 동안, 당신 단말기에서, 당신 계정으로 아르세노프 파일에 접속한 기록을 넘겼으니까요.
 
-053. ÁLVARO: Cualquiera con acceso al despacho del director puede usar mi terminal. Él tenía las llaves de todo.
-    알바로: 국장실 출입 권한 있는 사람이면 누구든 제 단말기를 쓸 수 있어요. 그 사람은 모든 열쇠를 갖고 있었고요.
+053. ÁLVARO: Cualquiera con acceso al gabinete puede usar mi terminal. Él tenía las llaves de todo.
+    알바로: 비서실 권한 있는 사람이면 누구든 제 단말기를 쓸 수 있어요. 그 사람은 모든 열쇠를 갖고 있었고요.
 
 054. ARRIETA: Hay más. Una cuenta en Banca Pirineu, en Andorra, a nombre de Javier Robles Sanz.
     아리에타: 더 있어요. 안도라 방카 피리네우에 하비에르 로블레스 산스 명의 계좌.
@@ -181,14 +181,14 @@
 055. ÁLVARO: ¿Cuánto dinero hay en esa cuenta? Porque yo no he pisado Andorra en mi vida.
     알바로: 그 계좌에 얼마나 있는데요? 전 평생 안도라에 발도 들여 본 적 없어요.
 
-056. ARRIETA: Trescientos mil euros desde mayo. Y anoche ustedes apagaron Valencia sin avisar a la Casa.
-    아리에타: 5월부터 30만 유로. 그리고 어젯밤 당신들은 본부에 알리지도 않고 발렌시아를 껐죠.
+056. ARRIETA: Trescientos mil euros desde mayo. Y el viernes ustedes apagaron Valencia sin avisar a la Casa.
+    아리에타: 5월부터 30만 유로. 그리고 금요일 밤 당신들은 본부에 알리지도 않고 발렌시아를 껐죠.
 
 057. ÁLVARO: Javier Robles me lo hizo la Casa. Me lo dio usted, directora. ¿Y qué quería, que le avisara para que Santi se lo contara a Sorokin?
     알바로: 하비에르 로블레스는 본부가 만들어 준 이름입니다. 국장님이 주셨잖아요. 그리고 뭘 바라셨어요? 미리 알려서 산티가 소로킨한테 일러바치게요?
 
 058. ARRIETA: Ahora resulta que alguien ha construido un caso muy bonito contra usted, con piezas que eran nuestras. Y el juez de la Audiencia Nacional ya lo tiene encima de la mesa.
-    아리에타: 이제 와서 보니 누군가 우리 것이었던 조각들로 당신을 겨냥한 아주 근사한 사건을 만들어 놨다는 거죠. 그리고 국가법원 판사 책상 위에 벌써 올라가 있어요.
+    아리에타: 이제 와서 보니 누군가 우리 것이었던 조각들로 당신을 겨냥한 아주 근사한 사건을 만들어 놨다는 거죠. 그리고 국립고등법원 판사 책상 위에 벌써 올라가 있어요.
 
 059. ÁLVARO: ¿Y usted qué cree, directora? No se lo pregunto a la jefa, sino a la persona.
     알바로: 국장님은 어떻게 생각하세요? 상관한테 묻는 게 아니라, 사람한테 묻는 겁니다.
@@ -212,7 +212,7 @@
     벨라스코: 안타깝게도 그렇습니다. 3월에 「취약한 전력망」이라는 60쪽짜리 보고서를 정부에 보냈죠. 아무도 안 읽었습니다. 재난보다 먼저 도착한 보고서는 늘 그렇죠.
 
 066. NÚRIA: Me cago en… Las siete notas de prensa de Monegros, Gato. "El modelo renovable deja a España a oscuras." Solo han tenido que cambiar España por Valencia.
-    누리아: 아 진짜… 모네그로스에 있던 그 보도자료 일곱 건이야, 가토. '재생에너지 모델이 스페인을 어둠에 빠뜨리다.' '스페인'을 '발렌시아'로만 바꿨네.
+    누리아: 아 진짜… 모네그로스에 있던 그 보도자료 일곱 건이야, 가토. '재생에너지 모델이 스페인을 어둠에 빠뜨렸다.' '스페인'을 '발렌시아'로만 바꿨네.
 
 067. PRESENTADOR: ¿Y quién cree usted que está detrás de un ataque así, señor Velasco?
     진행자: 벨라스코 씨, 이런 공격의 배후는 누구라고 보십니까?
@@ -226,7 +226,7 @@
 070. VELASCO: No siempre. A veces el enemigo está en casa, con placa.
     벨라스코: 꼭 그렇진 않습니다. 때로는 적이 집 안에, 배지를 달고 있죠.
 
-071. ÁLVARO: Hijo de puta. Lo está diciendo en directo, delante de medio país. Y lo está diciendo para mí, para que sepa que ya ha ganado la primera ronda.
+071. ÁLVARO: Será cabrón. Lo está diciendo en directo, delante de medio país. Y lo está diciendo para mí, para que sepa que ya ha ganado la primera ronda.
     알바로: 개자식. 생방송으로, 온 나라 절반 앞에서 말하고 있어. 나 들으라고 하는 말이야. 1라운드는 자기가 이겼다는 걸 알라고.
 
 072. PRESENTADOR: ¿Se refiere a la detención de un alto cargo del CNI anoche en Barajas?
@@ -241,8 +241,8 @@
 075. ÁLVARO: Ya está, ya no habla. Aunque seguro que dentro de diez minutos sigue hablando en otra cadena, con otra corbata y la misma sonrisa.
     알바로: 껐어, 이제 말 안 해. 10분 뒤면 다른 채널에서 다른 넥타이 매고 똑같은 미소로 또 떠들고 있겠지만.
 
-076. OKSANA: Anoche cinco millones de personas estuvieron a oscuras, y esta mañana el que vende las velas sale en la televisión. En mi país, la luz es política. Pensaba que aquí sería diferente.
-    옥사나: 어젯밤 오백만 명이 어둠 속에 있었는데, 오늘 아침엔 양초 파는 사람이 텔레비전에 나오네. 우리나라에선 전기가 정치야. 여긴 다를 줄 알았어.
+076. OKSANA: El viernes cinco millones de personas estuvieron a oscuras, y esta mañana el que vende las velas sale en la televisión. En mi país, la luz es política. Pensaba que aquí sería diferente.
+    옥사나: 금요일 밤 오백만 명이 어둠 속에 있었는데, 오늘 아침엔 양초 파는 사람이 텔레비전에 나오네. 우리나라에선 전기가 정치야. 여긴 다를 줄 알았어.
 
 077. ÁLVARO: Aquí también. Solo que aquí se vende con corbata.
     알바로: 여기도 마찬가지야. 여기선 넥타이 매고 팔 뿐이지.
@@ -274,8 +274,8 @@
 086. ÁLVARO: Gibraltar. Atalaya Advisory, la filial que Velasco tiene allí para lo que no puede firmar en Madrid.
     알바로: 지브롤터. 아탈라야 어드바이저리. 벨라스코가 마드리드에서 서명 못 하는 일을 하려고 거기 차려 둔 자회사야.
 
-087. NÚRIA: El mismo número que pagó los seis millones por CATENARIA. Dice: "Si quieres salir vivo, pide por el Gato. Solo por él."
-    누리아: 카테나리아에 600만 낸 바로 그 번호야. 내용은 이래. "살아서 나가고 싶으면 가토를 찾아. 그 사람만."
+087. NÚRIA: Es de la misma empresa que pagó los seis millones por CATENARIA. Dice: "Si quieres salir vivo, pide por el Gato. Solo por él."
+    누리아: 카테나리아에 600만 낸 바로 그 회사 거야. 내용은 이래. "살아서 나가고 싶으면 가토를 찾아. 그 사람만."
 
 088. IKER: ¿Lo ves, Gato? Alguien le dio tu nombre para que te llamara a ti. Alguien quería que estuvieras en esa grabación.
     이케르: 봤죠, 형? 누가 일부러 형 이름을 줘서 형한테 전화하게 만든 거예요. 그 녹음에 형이 들어가길 원한 사람이 있다고요.
@@ -296,10 +296,10 @@
     벨라스코: 마드리드에 비가 오니?
 
 094. ÁLVARO: Siempre que no lo esperas.
-    알바로: 기대하지 않을 때면 언제나.
+    알바로: 기대하지 않을 때면 언제나요.
 
-095. VELASCO: Me alegra oírte, hijo. Te he visto muy cansado en las fotos del puerto. Deberías dormir. Lo de anoche fue un trabajo precioso; la ucraniana, sobre todo.
-    벨라스코: 목소리 들으니 반갑구나, 얘야. 항구 사진 속 네가 아주 피곤해 보이더라. 좀 자야겠다. 어젯밤 일은 근사했어. 특히 그 우크라이나 아가씨.
+095. VELASCO: Me alegra oírte, hijo. Te he visto muy cansado en las fotos del puerto. Deberías dormir. Lo del viernes fue un trabajo precioso; la ucraniana, sobre todo.
+    벨라스코: 목소리 들으니 반갑구나, 얘야. 항구 사진 속 네가 아주 피곤해 보이더라. 좀 자야겠다. 금요일 밤 일은 근사했어. 특히 그 우크라이나 아가씨.
 
 096. ÁLVARO: Fuiste tú. Tú le diste mi nombre a Kirill.
     알바로: 너였구나. 네가 키릴한테 내 이름을 줬어.
@@ -355,8 +355,8 @@
 113. ÁLVARO: Adonde está su dinero. Gibraltar, Algeciras, el Estrecho. Lleva un mechero con dos columnas grabadas. Igual ha llegado la hora de saber dónde se lo hicieron.
     알바로: 그놈 돈이 있는 데로. 지브롤터, 알헤시라스, 해협. 그놈 라이터엔 기둥 두 개가 새겨져 있어. 그걸 어디서 새겼는지 알아볼 때가 됐나 봐.
 
-114. OKSANA: Te debo una, Álvaro. Anoche elegiste a mi hermana en vez de a ese hombre. Si algún día necesitas que apague algo, o que lo encienda, llámame.
-    옥사나: 하나 빚졌어, 알바로. 어젯밤 넌 그 남자 대신 내 동생을 택했어. 언젠가 뭘 꺼야 하거나 켜야 하면, 나한테 전화해.
+114. OKSANA: Te debo una, Álvaro. El viernes elegiste a mi hermana en vez de a ese hombre. Si algún día necesitas que apague algo, o que lo encienda, llámame.
+    옥사나: 하나 빚졌어, 알바로. 금요일 밤 넌 그 남자 대신 내 동생을 택했어. 언젠가 뭘 꺼야 하거나 켜야 하면, 나한테 전화해.
 
 115. ÁLVARO: Ojalá nos hubiéramos conocido en otro sitio. En una boda, en un tren, en un país donde la luz no fuera política.
     알바로: 다른 데서 만났으면 좋았을 텐데. 결혼식이나, 기차 안이나, 전기가 정치가 아닌 나라에서.
@@ -377,43 +377,43 @@
     라몬: 누구시오? 새로 온 의사요? 전에 그 양반은 더 컸는데.
 
 121. ÁLVARO: Soy Álvaro, papá, tu hijo. He venido a verte antes de un viaje, porque no sé cuándo podré volver.
-    알바로: 알바로예요, 아버지. 아들이요. 여행 가기 전에 보러 왔어요. 언제 다시 올 수 있을지 몰라서요.
+    알바로: 알바로야, 아빠. 아빠 아들. 여행 가기 전에 보러 왔어. 언제 다시 올 수 있을지 몰라서.
 
 122. RAMÓN: Mi hijo es más joven. Y no tiene esa barba de presidiario.
     라몬: 내 아들은 더 젊은데. 그리고 그런 죄수 같은 수염도 없고.
 
 123. ÁLVARO: Ya. Me la he dejado para el viaje. ¿Qué tal te tratan aquí?
-    알바로: 그렇죠. 여행 가려고 길렀어요. 여기 사람들 잘해 줘요?
+    알바로: 그렇지. 여행 가려고 길렀어. 여기 사람들 잘해 줘?
 
 124. RAMÓN: Bien. Hay una chica que me trae flanes. Y el otro día vino un señor muy elegante con bombones.
     라몬: 잘해 줘. 푸딩 갖다주는 아가씨도 있고. 며칠 전엔 아주 점잖은 양반이 초콜릿 들고 왔어.
 
 125. ÁLVARO: ¿Qué señor, papá? ¿Te acuerdas de cómo era o de cómo se llamaba?
-    알바로: 어떤 양반이요, 아버지? 어떻게 생겼는지, 이름이 뭔지 기억나요?
+    알바로: 어떤 양반, 아빠? 어떻게 생겼는지, 이름이 뭔지 기억나?
 
 126. RAMÓN: El del mechero. Dijo que mi hijo iba a hacer un viaje muy largo.
     라몬: 라이터 가진 사람. 내 아들이 아주 긴 여행을 갈 거라더군.
 
 127. ÁLVARO: ¿Eso te dijo? ¿Que me iba de viaje? ¿Y qué más te contó?
-    알바로: 그렇게 말했어요? 제가 여행 간다고요? 또 무슨 얘기를 했어요?
+    알바로: 그렇게 말했어? 내가 여행 간다고? 또 무슨 얘기 했어?
 
 128. RAMÓN: Y que no me preocupara, que él cuidaría de todo. Tenía las manos frías. Los que tienen las manos frías no llevan bien un tren, ¿sabe? Frenan tarde.
     라몬: 그리고 걱정 말라고, 자기가 다 알아서 하겠다고. 손이 차더구먼. 손 찬 사람은 기차를 잘 못 몰아, 알아요? 브레이크를 늦게 밟거든.
 
 129. ÁLVARO: Papá, ¿te acuerdas de la línea uno? Pinar de Chamartín…
-    알바로: 아버지, 1호선 기억나요? 피나르 데 차마르틴…
+    알바로: 아빠, 1호선 기억나? 피나르 데 차마르틴…
 
 130. RAMÓN: Bambú. Chamartín. Plaza de Castilla. Valdeacederas. Tetuán… Despacito, hijo. Despacito y con buena letra. Si vas rápido, te saltas estaciones.
     라몬: 밤부. 차마르틴. 플라사 데 카스티야. 발데아세데라스. 테투안… 천천히, 얘야. 천천히, 또박또박. 서두르면 역을 지나쳐.
 
 131. ÁLVARO: Despacito y con buena letra. Me acuerdo, papá, me acuerdo de todo.
-    알바로: 천천히, 또박또박. 기억해요, 아버지. 다 기억해요.
+    알바로: 천천히, 또박또박. 기억해, 아빠. 다 기억해.
 
 132. RAMÓN: Álvaro. Eres Álvaro. ¿Por qué lloras, tonto? Si es un viaje, se vuelve. Todos los trenes vuelven.
     라몬: 알바로. 너 알바로구나. 왜 울어, 바보같이. 여행이면 돌아오는 거야. 기차는 다 돌아와.
 
 133. ÁLVARO: Claro, papá. Todos vuelven a la cochera, tarde o temprano, aunque a veces el último tramo sea el más largo.
-    알바로: 그럼요, 아버지. 늦든 빠르든 다 차고로 돌아오죠. 가끔은 마지막 구간이 제일 길긴 하지만요.
+    알바로: 그럼, 아빠. 늦든 빠르든 다 차고로 돌아오지. 가끔은 마지막 구간이 제일 길긴 하지만.
 
 134. LUCÍA: Papá, contesta. Es un audio, no una bomba. Esta mañana han venido dos policías a casa preguntando por ti.
     루시아: 아빠, 답장해. 음성 메시지지 폭탄 아니잖아. 오늘 아침에 경찰 두 명이 집에 와서 아빠를 찾았어.
@@ -425,7 +425,7 @@
     루시아: 그리고 하나 더. 어디 가는지 말하지 마. 그래야 누가 물어봐도 거짓말 안 해도 되니까. 사랑해, 귀찮은 아빠. 돌아와.
 
 137. LOCUTORA: Última hora. La Audiencia Nacional ha dictado una orden de busca y captura contra un agente del CNI en relación con el apagón de Valencia. Fuentes del caso lo identifican como Álvaro M., de cuarenta y cinco años.
-    아나운서: 속보입니다. 국가법원이 발렌시아 정전과 관련해 CNI 요원 한 명에 대해 수배령을 내렸습니다. 사건 관계자들은 그를 45세 알바로 M.으로 지목하고 있습니다.
+    아나운서: 속보입니다. 국립고등법원이 발렌시아 정전과 관련해 CNI 요원 한 명에 대해 수배령을 내렸습니다. 사건 관계자들은 그를 45세 알바로 M.으로 지목하고 있습니다.
 
 138. TAQUILLERA: Siguiente, por favor. Buenos días, caballero, ¿adónde va usted hoy?
     매표원: 다음 분. 안녕하세요, 손님. 오늘 어디 가세요?
@@ -458,4 +458,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 4부 1화 "Fugitivo" — 8월, 수배자가 된 알바로가 카디스에 닿는다. 바르바테의 숙소 문을 두드린 사람은 과르디아 시빌 로시오. 수갑을 찬 채 보내는 하룻밤, 그는 처음으로 모든 이야기를 처음부터 털어놓는다.
+- 4부 1화 "Fugitivo" — 7월 말, 수배자가 된 알바로가 카디스에 닿는다. 바르바테의 숙소 문을 두드린 사람은 과르디아 시빌 로시오. 수갑을 찬 채 보내는 하룻밤, 그는 처음으로 모든 이야기를 처음부터 털어놓는다.

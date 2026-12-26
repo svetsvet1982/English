@@ -40,7 +40,7 @@
     알바로: "응"도 아니지. 이케르, 듣고 있어? 파일 나머지 다 열었다고 말해 줘.
 
 009. IKER: Aquí estoy, con la cámara congelada y un pintxo de tortilla que ya no está ni frío ni caliente. Lo he abierto, sí, y es una maravilla.
-    이케르: 여기 있어요. 카메라는 멈췄고, 또르띠야 핀초는 차갑지도 뜨겁지도 않아요. 열었어요. 근데 이거 진짜 예술이에요.
+    이케르: 여기 있어요. 카메라는 멈췄고, 토르티야 핀초는 차갑지도 뜨겁지도 않아요. 열었어요. 근데 이거 진짜 예술이에요.
 
 010. RENATA: ¿Una maravilla? ¿Neta? A mí me parece una lista de la compra carísima.
     레나타: 예술? 진짜? 나한텐 엄청 비싼 장보기 목록으로 보이는데.
@@ -129,8 +129,8 @@
 038. RENATA: Me encanta tu plan. Está a la altura de un espía que pide permiso.
     레나타: 계획 끝내주네. 허락받고 다니는 스파이다운 수준이야.
 
-039. LUCÍA: Papá, contesta. Es un audio, no una bomba. Mamá dice que en México ya es de noche, así que no tienes excusa.
-    루시아: 아빠, 답장해. 음성 메시지지 폭탄 아니잖아. 엄마가 멕시코는 지금 밤이래. 그러니까 핑계 대지 마.
+039. LUCÍA: Papá, contesta. Es un audio, no una bomba. Mamá dice que en México todavía es de día, así que no tienes excusa.
+    루시아: 아빠, 답장해. 음성 메시지지 폭탄 아니잖아. 엄마가 멕시코는 아직 낮이래. 그러니까 핑계 대지 마.
 
 040. LUCÍA: Bueno, da igual. Solo quería decirte que el abuelo me ha llamado tres veces hoy para preguntarme cuándo vuelves, y las tres veces le he dicho lo mismo. ¿Cuándo vuelves, de verdad?
     루시아: 뭐, 됐어. 그냥 할아버지가 오늘 아빠 언제 오냐고 나한테 세 번이나 전화했다고. 세 번 다 똑같이 대답했어. 근데 진짜 언제 와?
@@ -232,7 +232,7 @@
     알바로: 문 열었어. 상자, 서류철, 먼지… 우리 아버지 창고 같네.
 
 073. IKER: Busca por orden alfabético, que estos corporativos lo archivan todo igual. A de Albar.
-    이케르: 가나다순으로 찾아요. 이런 회사들은 다 똑같이 정리하거든요. 알바르의 A.
+    이케르: 알파벳순으로 찾아요. 이런 회사들은 다 똑같이 정리하거든요. 알바르의 A.
 
 074. ÁLVARO: Albar… Albar. Aquí está. "Proyecto Algeciras. Debida diligencia." Es un tocho de cien páginas.
     알바로: 알바르… 알바르. 여기 있다. "알헤시라스 프로젝트. 실사." 백 페이지짜리 벽돌이야.
@@ -301,7 +301,7 @@
     레나타: 그러니까 품행 증명서를 팔아먹은 거네. 그거 하나면 방카 피리네우가 아무것도 안 묻고 돈을 받아 주고.
 
 096. IKER: Eso es. Sin ese informe, el banco andorrano habría bloqueado las transferencias en una semana. Con él, han movido catorce millones sin que nadie levantara una ceja.
-    이케르: 바로 그거예요. 그 보고서가 없었으면 안도라 은행이 일주일 만에 송금을 막았을 거예요. 근데 그게 있으니까 1,400만 유로를 옮기는데 아무도 눈썹 하나 까딱 안 한 거죠.
+    이케르: 바로 그거예요. 그 보고서가 없었으면 안도라 은행이 일주일 만에 송금을 막았을 거예요. 근데 그게 있으니까 1,400만 유로를 옮기는 데 아무도 눈썹 하나 까딱 안 한 거죠.
 
 097. ÁLVARO: ¿Y la firma? ¿Se sabe por fin quién firmó ese informe?
     알바로: 서명은? 그 보고서에 누가 서명했는지 이제 알겠어?
@@ -400,10 +400,10 @@
     알바로: 아주 분명하네, 걱정 마. 어디야? 차 소리가 많이 들리는데.
 
 129. RENATA: En Constituyentes, saliendo de la redacción. Ya dejé la copia en la caja fuerte. Mi editora casi se infarta cuando vio el sello.
-    레나타: 콘스티투옌테스. 편집국에서 나오는 길이야. 사본은 금고에 넣었어. 편집장이 도장 보더니 심장마비 올 뻔했어.
+    레나타: 콘스티투옌테스. 편집국에서 나오는 길이야. 사본은 금고에 넣었어. 편집자가 도장 보더니 심장마비 올 뻔했어.
 
 130. ÁLVARO: ¿Y le has contado a tu editora lo de Atalaya?
-    알바로: 편집장한테 아탈라야 얘기도 했어?
+    알바로: 편집자한테 아탈라야 얘기도 했어?
 
 131. RENATA: Le conté lo que sé, que es menos de lo que sabes tú. ¿Me lo vas a contar algún día, o me entero por el periódico?
     레나타: 내가 아는 만큼 얘기했어. 네가 아는 것보단 적지. 언젠가 말해 줄 거야, 아니면 신문 보고 알아야 해?

@@ -52,8 +52,8 @@
 012. WEBER: Francia e Italia esta mañana. Polonia, Países Bajos y Portugal, antes del mediodía, si nadie se pone nervioso.
     베버: 프랑스와 이탈리아는 오늘 아침. 폴란드, 네덜란드, 포르투갈은 정오 전에요. 아무도 초조해하지 않는다면요.
 
-013. NÚRIA: ¿Y el ministro Ferrán? Es el que más me preocupa, porque fue el primero en infectarse.
-    누리아: 페란 장관은요? 제일 먼저 감염된 사람이라 제일 걱정돼요.
+013. NÚRIA: ¿Y el ministro Ferrán? Es el que más me preocupa, porque su gabinete todavía no me ha contestado.
+    누리아: 페란 장관은요? 그쪽 비서실이 아직 답이 없어서 제일 걱정돼요.
 
 014. WEBER: Esta tarde, según me dicen. Y la ministra Albers quiere darle las gracias personalmente.
     베버: 들은 바로는 오늘 오후요. 그리고 알버스 장관께서 직접 감사 인사를 드리고 싶어 하십니다.
@@ -94,8 +94,8 @@
 026. PRESENTADORA: El Gobierno ha confirmado esta mañana que los servicios de seguridad del Estado han neutralizado un programa espía detectado durante el Mobile World Congress de Barcelona.
     앵커: 정부는 오늘 오전, 바르셀로나 모바일 월드 콩그레스 기간 중 발견된 스파이웨어를 국가 보안 기관이 무력화했다고 확인했습니다.
 
-027. ROIG: Súbalo, Medina. Que lo oigamos todos, que esto no lo repiten hasta el telediario de la noche.
-    로이그: 소리 좀 키워요, 메디나. 다 같이 듣게. 이건 밤 뉴스 전엔 다시 안 틀어 줄 테니까.
+027. ROIG: Súbelo, Medina. Que lo oigamos todos, que esto no lo repiten hasta el telediario de la noche.
+    로이그: 소리 좀 키워, 메디나. 다 같이 듣게. 이건 밤 뉴스 전엔 다시 안 틀어 줄 테니까.
 
 028. PRESENTADORA: El ministro de Transformación Digital, Ferrán, ha destacado el trabajo del Centro Criptológico Nacional y la colaboración con los socios europeos, y ha asegurado que ningún dato sensible ha salido de los dispositivos afectados.
     앵커: 페란 디지털전환부 장관은 국가암호센터의 노고와 유럽 파트너들과의 협력을 강조했으며, 감염된 기기에서 민감한 정보는 전혀 유출되지 않았다고 밝혔습니다.
@@ -110,13 +110,13 @@
     알바로: Fosca Labs는요? 누리아 보고서는요? 한 번도 언급을 안 하네요.
 
 032. ROIG: Lo quitaron de la web ayer a las once. Una carta del ministerio, con tres artículos de la ley de secretos oficiales y una amenaza muy educada sobre sus contratos públicos.
-    로이그: 어제 열한 시에 내려갔어요. 부처에서 보낸 공문 한 장에, 국가기밀법 조항 세 개랑 공공 계약에 관한 아주 정중한 협박이 들어 있었대.
+    로이그: 어제 열한 시에 내려갔어. 부처에서 보낸 공문 한 장에, 국가기밀법 조항 세 개랑 공공 계약에 관한 아주 정중한 협박이 들어 있었대.
 
 033. ÁLVARO: Tres horas. Ha durado tres horas en la web, menos de lo que tardó ella en escribir el parche.
     알바로: 세 시간. 사이트에 세 시간 버텼네. 그 사람이 패치 짜는 데 걸린 시간보다도 짧아요.
 
-034. ROIG: Le llaman de Madrid, la directora y Ruiz-Belda. Póngase la chaqueta, que es por vídeo.
-    로이그: 마드리드에서 전화예요. 국장님이랑 루이스벨다 실장. 재킷 입어요, 화상 통화니까.
+034. ROIG: Te llaman de Madrid, la directora y Ruiz-Belda. Ponte la chaqueta, que es por vídeo.
+    로이그: 마드리드에서 전화야. 국장님이랑 루이스벨다 실장. 재킷 입어, 화상 통화니까.
 
 035. ARRIETA: Medina. Antes de nada, enhorabuena. El presidente ha llamado esta mañana para felicitar a la Casa, y yo quiero que sepa que he dicho su nombre en esa llamada.
     아리에타: 메디나. 우선 축하해요. 오늘 아침 총리가 본부에 축하 전화를 했어요. 그 통화에서 내가 당신 이름을 말했다는 걸 알아 뒀으면 해요.
@@ -140,7 +140,7 @@
     알바로: 아탈라야는요, 국장님? 사에스는 아탈라야 사람입니다. 옥상에서 오리올 비달을 쐈어요. 그건 발표에 들어갑니까, 아니면 그것도 정보원입니까?
 
 042. ARRIETA: Atalaya ha presentado esta mañana una denuncia: dice que Hugo Sáez dejó la empresa en enero y que actuaba por su cuenta. Tienen la carta de despido, con fecha y sello.
-    아리에타: 아탈라야가 오늘 아침 고소장을 냈어요. 위고 사에스는 1월에 퇴사했고 단독으로 움직였다는 거예요. 날짜랑 직인 찍힌 해고 통지서까지 갖고 있어요.
+    아리에타: 아탈라야가 오늘 아침 고소장을 냈어요. 우고 사에스는 1월에 퇴사했고 단독으로 움직였다는 거예요. 날짜랑 직인 찍힌 해고 통지서까지 갖고 있어요.
 
 043. ÁLVARO: Una carta que se puede escribir en cinco minutos, con la fecha que uno quiera y el sello que tenga en el cajón.
     알바로: 그런 건 5분이면 쓰죠. 날짜도 원하는 대로 넣고, 서랍에 있는 직인 찍으면 그만이고요.
@@ -154,8 +154,8 @@
 046. ARRIETA: Eso espero. Y la próxima vez que me cuelgue, que sea con buenas noticias.
     아리에타: 그러길 바라요. 그리고 다음에 또 내 전화를 끊을 거면, 좋은 소식 전할 때 그래요.
 
-047. ROIG: Mire que es usted de Madrid. Le ofrecen volver a casa y se ofende.
-    로이그: 참 마드리드 사람답네요. 집에 돌아오라는데 모욕이라도 당한 사람처럼 굴고.
+047. ROIG: Mira que eres de Madrid. Te ofrecen volver a casa y te ofendes.
+    로이그: 참 마드리드 사람답다. 집에 돌아오라는데 모욕이라도 당한 사람처럼 굴고.
 
 048. ÁLVARO: Es que me han insultado, jefa. Solo que con mucha educación.
     알바로: 모욕당한 거 맞습니다, 지부장님. 아주 예의 바르게 당했을 뿐이죠.
@@ -235,8 +235,8 @@
 073. ÁLVARO: Cumplen lo que prometen. Eso es lo peor de esta gente, que hasta cuando hacen daño son puntuales y educados.
     알바로: 약속은 지키는군. 그게 이 인간들의 제일 끔찍한 점이야. 해를 끼칠 때조차 시간 맞추고 예의 바르거든.
 
-074. MONTSE: Sesenta años en la calle Mallorca, joven. Allí me casé, allí enterré a mi Pere y allí aprendió Oriol a andar, agarrado a la barandilla del balcón. No quiero un piso con ascensor. Quiero a mi nieto.
-    몬세: 마요르카 거리에서 60년이에요, 젊은이. 거기서 결혼했고, 거기서 우리 페레를 묻었고, 오리올이 발코니 난간 붙잡고 걸음마를 뗀 것도 거기서였어요. 엘리베이터 있는 집 같은 건 필요 없어요. 내 손자가 필요하지.
+074. MONTSE: Sesenta años en la calle Mallorca, joven. Allí llegué recién casada, allí despedí a mi Pere y allí aprendió Oriol a andar, agarrado a la barandilla del balcón. No quiero un piso con ascensor. Quiero a mi nieto.
+    몬세: 마요르카 거리에서 60년이에요, 젊은이. 거기로 갓 시집왔고, 거기서 우리 페레를 떠나보냈고, 오리올이 발코니 난간 붙잡고 걸음마를 뗀 것도 거기서였어요. 엘리베이터 있는 집 같은 건 필요 없어요. 내 손자가 필요하지.
 
 075. NÚRIA: Lo sé, Montse. Y le juro que no vamos a dejar de buscarlo.
     누리아: 알아요, 몬세 할머니. 그리고 맹세하는데, 계속 찾을 거예요.
@@ -346,8 +346,8 @@
 110. LUCÍA: Papá, contesta. Es un audio, no una bomba. Vale, no contestas porque es Viernes Santo y estarás salvando el mundo o comiendo torrijas, que en tu caso viene a ser lo mismo.
     루시아: 아빠, 답장해. 음성 메시지지 폭탄 아니잖아. 그래, 성금요일이라 세상을 구하고 있거나 토리하 먹고 있어서 답 못 하는 거겠지. 아빠한텐 그게 그거지만.
 
-111. LUCÍA: El abuelo dice que el viernes le llamaste y que le cantaste el himno del Atleti por teléfono. Tú no cantas, papá. Nunca. ¿Estás bien? Contéstame algo que no sea "luego te llamo".
-    루시아: 할아버지가 그러는데, 금요일에 아빠가 전화해서 아틀레티 응원가를 불러 줬다며. 아빠 노래 안 하잖아. 절대. 괜찮은 거야? "이따 전화할게" 말고 다른 말로 답해 줘.
+111. LUCÍA: El abuelo dice que el viernes pasado le llamaste y que le cantaste el himno del Atleti por teléfono. Tú no cantas, papá. Nunca. ¿Estás bien? Contéstame algo que no sea "luego te llamo".
+    루시아: 할아버지가 그러는데, 지난주 금요일에 아빠가 전화해서 아틀레티 응원가를 불러 줬다며. 아빠 노래 안 하잖아. 절대. 괜찮은 거야? "이따 전화할게" 말고 다른 말로 답해 줘.
 
 112. NÚRIA: ¿Cantaste por teléfono? ¿Tú? ¿El que no canta ni en el Metropolitano?
     누리아: 전화로 노래를 불렀어? 네가? 경기장에서도 안 부르는 사람이?
@@ -358,8 +358,8 @@
 114. NÚRIA: Collons… Y yo quejándome de las pizzas frías. Ven aquí, Gato.
     누리아: 젠장… 난 식은 피자 갖고 투덜대고 있었네. 이리 와, 가토.
 
-115. ÁLVARO: ¿Me has llamado Gato? Con ese cariño, en dos meses no me lo habías llamado nunca.
-    알바로: 방금 나보고 가토라고 했어? 두 달 동안 그렇게 다정하게 부른 적은 한 번도 없었는데.
+115. ÁLVARO: ¿Me has llamado Gato? Con ese cariño, en un mes no me lo habías llamado nunca.
+    알바로: 방금 나보고 가토라고 했어? 한 달 동안 그렇게 다정하게 부른 적은 한 번도 없었는데.
 
 116. NÚRIA: Se me ha escapado. No te emociones. Toma, una cerveza. Desde esta azotea se oyen los tambores de la procesión de Sant Antoni.
     누리아: 튀어나왔어. 감동하지 마. 자, 맥주. 이 옥상에서 산트 안토니 성금요일 행렬 북소리가 들리네.

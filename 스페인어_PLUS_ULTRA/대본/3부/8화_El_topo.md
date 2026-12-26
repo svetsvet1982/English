@@ -7,9 +7,9 @@
 > - 배경: 2027년 7월 7일(수) 밤 마드리드 테투안, 이케르의 아파트(고양이, 고장 난 에어컨) → 7월 8일(목) 아침 7시 40분 '라 카사' 3층, 페세라 앞 복도 → 같은 날 오전 국장실 → 7월 9일(금) 오전 이케르의 전화(카니야스 경찰서 유치장) → 같은 날 밤 발렌시아 루사파, 누리아와 통화(바르셀로나에서 원격)
 > - 등장인물: 알바로, 이케르, 산티, 보안 담당관(SEGURIDAD), 아리에타, 누리아(전화)
 > - 난이도: B1+–B2 · 턴 수: 136
-> - 이번 화의 핵심 표현: "dejar rastro", "tender una trampa", "ponerse en lo peor", "a disposición judicial", "pillar a alguien con las manos en la masa", "jugársela", "estar entre la espada y la pared", "de qué lado está"
-> - 방언 포인트: 이케르의 빌바오 색채(*aupa*, *bilbaino*, 아틀레틱 농담, *Ni de coña… espera, sí*) vs 알바로의 마드리드 구어 / 산티의 매끈한 *usted*과 "Por el procedimiento" / 아리에타의 법률가식 존댓말 / 누리아의 *home, escolta, collons*
-> - 문법 포인트(3부: 조건법·접속법 과거): *Si yo fuera el topo, ¿te lo enseñaría?* (021), *Si me hubieras hecho caso…* (033), *como si alguien hubiera usado mi llave* (019), *Me gustaría que me lo explicara* (065), *Si usted hubiera estado en mi lugar, ¿qué habría hecho?* (097), *Ojalá pudiera decirle otra cosa* (101)
+> - 이번 화의 핵심 표현: "tender una trampa", "revelación de secretos oficiales", "no figurar en ningún acta", "pasar a disposición judicial", "pillar a alguien con las manos en la masa", "estar entre la espada y la pared", "de qué lado está"
+> - 방언 포인트: 이케르의 빌바오 색채(*aupa*, *bilbaíno*, 아틀레틱 농담, *Ni de coña… espera, sí*) vs 알바로의 마드리드 구어 / 산티의 매끈한 *usted*과 "Por el procedimiento" / 아리에타의 법률가식 존댓말 / 누리아의 *home, escolta, collons*
+> - 문법 포인트(3부: 조건법·접속법 과거): *Si yo fuera el topo, ¿te lo enseñaría?* (021), *Si me hubieras hecho caso…* (033), *como si alguien hubiera usado mi llave* (019), *Me habría gustado que me lo explicara* (065), *Si usted hubiera estado en mi lugar, ¿qué habría hecho?* (097), *Ojalá pudiera decirle otra cosa* (101)
 > - 복선/연결: 7화 끝 벨라스코의 라몬 방문 → 알바로가 요양원 서류에 서명(라몬은 7/12 월요일 입소). 7화 산티의 "Salude a su padre". 1부의 멘톨 실언을 알바로가 처음으로 아리에타에게 보고. 2부 말 이케르가 증거를 아리에타에게 가져가며 '사본이 하나 더 있다'고 말한 것이 덫이 됨. 이케르가 체포 전날 밤 누리아에게 보낸 자료 → 9화 아라곤(Monegros Data Campus).
 
 ---
@@ -41,7 +41,7 @@
     알바로: 루시아는 나보다 괜찮아. 음성 메시지 보내 놓고 현관에서 기다리더니 그러더라. "아빠, 그냥 서명해. 할아버지가 바보가 아니라 아빠가 바보야."
 
 009. IKER: Esa chica va a ser directora del CNI antes que tú. Siéntate.
-    이케르: 그 애가 선배보다 먼저 CNI 국장 되겠네요. 앉아요.
+    이케르: 그 애가 형보다 먼저 CNI 국장 되겠네요. 앉아요.
 
 010. ÁLVARO: Bueno, déjate de calor y de gatas: ¿lo has encontrado o no? Llevo todo el viaje sin pensar en otra cosa.
     알바로: 더위 얘기, 고양이 얘기는 됐고. 찾았어, 못 찾았어? 오는 내내 그 생각뿐이었어.
@@ -55,8 +55,8 @@
 013. IKER: O sea, despacio y con dibujos. Vale. Primera noche: lunes veintidós de marzo, nueve y cuarenta y siete. Alguien abre el informe del traslado de Oriol Vidal y la dirección de su abuela.
     이케르: 그러니까 천천히, 그림 그려 가면서요. 좋아요. 첫째 밤. 3월 22일 월요일 아홉 시 사십칠 분. 누가 오리올 비달 이송 보고서랑 할머니 주소를 열어요.
 
-014. ÁLVARO: Y seis horas después aparece un correo falso de un juzgado de guardia.
-    알바로: 그리고 여섯 시간 뒤에 가짜 당직 법원 이메일이 나타나지.
+014. ÁLVARO: Y unas treinta horas después aparece un correo falso de un juzgado de guardia.
+    알바로: 그리고 서른 시간쯤 뒤에 가짜 당직 법원 이메일이 나타나지.
 
 015. IKER: Exacto. Segunda noche: siete de junio, once y diez. Alguien escucha la grabación de Kirill, la de "solo hablaré con el agente Gato". Dos días antes de que lo maten.
     이케르: 정확해요. 둘째 밤. 6월 7일 열한 시 십 분. 누가 키릴 녹음을 들어요. "가토라는 요원하고만 얘기하겠다"는 그거요. 그 사람이 살해되기 이틀 전에.
@@ -77,7 +77,7 @@
     알바로: 확실해? 평소처럼 늦게까지 일하다 잠든 거 아니고?
 
 021. IKER: Gato, si yo fuera el topo, ¿te lo enseñaría con un ventilador de Lidl y una gata encima del teclado?
-    이케르: 가토, 제가 두더지면 리들에서 산 선풍기 틀어 놓고 키보드 위에 고양이 올려놓고 이걸 선배한테 보여 주겠어요?
+    이케르: 가토, 제가 두더지면 리들에서 산 선풍기 틀어 놓고 키보드 위에 고양이 올려놓고 이걸 형한테 보여 주겠어요?
 
 022. ÁLVARO: No. Perdona. Es que llevo cuatro días desconfiando hasta de la cafetera.
     알바로: 아니지. 미안. 나흘째 커피 머신까지 의심하면서 사느라.
@@ -101,7 +101,7 @@
     알바로: 그 금고 있는 걸 또 누가 알아? 대답하기 전에 잘 생각해 봐.
 
 029. IKER: Tú. Y la directora. En marzo, cuando le llevé el móvil de Julio, le dije que tenía otra copia guardada en casa. Por si acaso.
-    이케르: 선배요. 그리고 국장님. 3월에 훌리오 폰 가져갔을 때, 집에 사본이 하나 더 있다고 말씀드렸어요. 혹시 몰라서.
+    이케르: 형이요. 그리고 국장님. 3월에 훌리오 폰 가져갔을 때, 집에 사본이 하나 더 있다고 말씀드렸어요. 혹시 몰라서.
 
 030. ÁLVARO: ¿Y le dijiste dónde estaba exactamente, o solo que la tenías?
     알바로: 정확히 어디 있는지도 말했어, 아니면 갖고 있다는 것만?
@@ -113,7 +113,7 @@
     알바로: 잘했어. 나머지 두 개는 어디 있어? 냉장고라고는 하지 마.
 
 033. IKER: Una para ti, en este pendrive. La otra se la acabo de mandar a Núria, cifrada, con todo lo de Marlin Star y las vibraciones de la red. Si me hubieras hecho caso en junio, ya la tendría ella desde hace semanas.
-    이케르: 하나는 선배 거, 이 USB에요. 다른 하나는 방금 누리아한테 암호화해서 보냈어요. 마린 스타 자료랑 전력망 진동 데이터까지 전부요. 6월에 제 말 들었으면 누리아가 벌써 몇 주 전에 받았을 텐데.
+    이케르: 하나는 형 거, 이 USB에요. 다른 하나는 방금 누리아한테 암호화해서 보냈어요. 마린 스타 자료랑 전력망 진동 데이터까지 전부요. 6월에 제 말 들었으면 누리아가 벌써 몇 주 전에 받았을 텐데.
 
 034. ÁLVARO: En junio no sabía de quién fiarme, Iker. Ni siquiera de mí mismo, si te soy sincero.
     알바로: 6월엔 누굴 믿어야 할지 몰랐어, 이케르. 솔직히 나 자신도 못 믿었어.
@@ -137,7 +137,7 @@
     알바로: 내 서명만 한 백지 한 장 보냈어. 지가 채우라고.
 
 041. IKER: Aupa, Gato. Eso es lo más bilbaíno que has hecho en tu vida.
-    이케르: 아우파, 가토. 선배 인생에서 제일 빌바오 사람다운 짓이네요.
+    이케르: 아우파, 가토. 형 인생에서 제일 빌바오 사람다운 짓이네요.
 
 042. ÁLVARO: No te acostumbres, que mañana vuelvo a ser de Madrid. Y cierra con dos vueltas cuando me vaya, aunque sé que la gata abre puertas mejor que tú.
     알바로: 익숙해지지 마. 내일이면 다시 마드리드 사람이야. 그리고 나 가면 문 두 번 잠가. 고양이가 너보다 문은 더 잘 여는 거 알지만.
@@ -170,7 +170,7 @@
     이케르: 세 시 십이 분엔 자고 있었다고요! 고양이를 얼굴에 올려놓고!
 
 052. SANTI: Un servidor que, por cierto, conocemos todos. El mismo de Nordlicht Trading, la empresa que compró la copia de CATENARIA en marzo.
-    산티: 덧붙이자면, 우리 모두 아는 서버죠. 3월에 카테나리아 사본을 산 회사, 노르틀리히트 트레이딩의 그 서버요.
+    산티: 덧붙이자면, 우리 모두 아는 서버죠. 3월에 카테나리아 사본을 산 회사, 노르트리히트 트레이딩의 그 서버요.
 
 053. ÁLVARO: Qué casualidad. El mismo servidor que Iker descubrió para nosotros. ¿No le parece demasiado perfecto?
     알바로: 우연도 참. 이케르가 우리한테 찾아 준 바로 그 서버네요. 너무 완벽하다는 생각 안 드십니까?
@@ -208,7 +208,7 @@
 064. IKER: "Sufrir es lo nuestro", ¿no? Hoy soy un poco del Atleti.
     이케르: "고통은 우리 몫"이라면서요? 오늘은 저도 좀 아틀레티코 팬이네요.
 
-065. SANTI: La directora le espera. Me gustaría que me lo explicara a mí antes, pero ella ha insistido en verle a solas.
+065. SANTI: La directora le espera. Me habría gustado que me lo explicara a mí antes, pero ella ha insistido en verle a solas.
     산티: 국장님이 기다리십니다. 그 전에 제게 설명해 주셨으면 했는데, 국장님이 단둘이 보시겠다고 고집하셔서요.
 
 066. ÁLVARO: Por el procedimiento, supongo.
@@ -332,7 +332,7 @@
     아리에타: 판사들이 아직 증명 못 하는 걸 두고 하는 일을 하죠. 잊지 않고 기다리는 거. 가 봐요.
 
 106. IKER: Gato, ¿eres tú? Me dejan una llamada de cinco minutos. Estoy en los calabozos de Canillas.
-    이케르: 가토, 선배예요? 5분 통화 허락받았어요. 카니야스 유치장이에요.
+    이케르: 가토, 형이에요? 5분 통화 허락받았어요. 카니야스 유치장이에요.
 
 107. ÁLVARO: Soy yo, Iker. ¿Cómo estás? ¿Te tratan bien ahí dentro, o tengo que ir a montar un escándalo?
     알바로: 나야, 이케르. 괜찮아? 거기서 대우는 괜찮고? 아니면 내가 가서 한바탕 뒤집어 놔야 돼?
@@ -362,7 +362,7 @@
     알바로: 오늘 밤 발렌시아에서 통화할 거야. 본부 거 아닌 전화로.
 
 116. IKER: Dile que la clave es el año en que el Athletic ganó la última Copa. Ella no lo sabrá, pero tú sí. Por desgracia.
-    이케르: 비밀번호는 아틀레틱이 마지막으로 코파 우승한 해라고 전해 줘요. 누리아는 모를 테지만 선배는 알잖아요. 안타깝게도.
+    이케르: 비밀번호는 아틀레틱이 마지막으로 코파 우승한 해라고 전해 줘요. 누리아는 모를 테지만 형은 알잖아요. 안타깝게도.
 
 117. ÁLVARO: Dos mil veinticuatro. Contra el Mallorca. Por desgracia.
     알바로: 2024년. 마요르카 상대로. 안타깝게도.
@@ -379,8 +379,8 @@
 121. ÁLVARO: Ya me lo ha explicado él, y me ha dolido en el alma. ¿Qué has encontrado, Núria?
     알바로: 그건 걔가 설명해 줬어. 가슴이 아프더라. 뭘 찾았어, 누리아?
 
-122. NÚRIA: Escolta. Las vibraciones que vio Oksana en junio no son ruido. Son órdenes de prueba de FONAMENTS. Pequeñas, cada noche a la misma hora, como alguien que afina un violín antes del concierto.
-    누리아: 들어 봐. 6월에 옥사나가 본 진동은 잡음이 아니야. 폰아먼츠의 시험 명령이야. 작은 거, 매일 밤 같은 시각에. 연주회 전에 바이올린 조율하는 것처럼.
+122. NÚRIA: Escolta. Las vibraciones que vio Oksana en junio no son ruido. Son órdenes de prueba de FONAMENTS. Pequeñas, cada día a la misma hora, como alguien que afina un violín antes del concierto.
+    누리아: 들어 봐. 6월에 옥사나가 본 진동은 잡음이 아니야. 포나멘츠의 시험 명령이야. 작은 거, 매일 같은 시각에. 연주회 전에 바이올린 조율하는 것처럼.
 
 123. ÁLVARO: ¿Y de dónde salen esas órdenes? Porque si sabemos quién es el violinista, sabremos dónde es el concierto.
     알바로: 그 명령은 어디서 나오는데? 바이올린 켜는 놈을 알면 연주회가 어디서 열리는지도 알 수 있잖아.
@@ -422,7 +422,7 @@
     알바로: 무슨 사막, 누리아? 빨리 말해.
 
 136. NÚRIA: El nodo de control de FONAMENTS está dentro de un centro de datos a las afueras de Zaragoza. Se llama Monegros Data Campus.
-    누리아: 폰아먼츠 제어 노드는 사라고사 외곽 데이터센터 안에 있어. 이름은 모네그로스 데이터 캠퍼스.
+    누리아: 포나멘츠 제어 노드는 사라고사 외곽 데이터센터 안에 있어. 이름은 모네그로스 데이터 캠퍼스.
 
 ---
 

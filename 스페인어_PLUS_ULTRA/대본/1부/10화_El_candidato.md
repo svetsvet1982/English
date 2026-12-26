@@ -8,7 +8,7 @@
 > - 등장인물: 알바로, 레나타, 이케르(무전·전화), 레스카노, 페르민, 루시아(음성 메시지), 경호팀장(JEFE DE SEGURIDAD), 레스카노의 보좌관(ASESORA), 웨이터(CAMARERO)
 > - 난이도: B1+–B2 · 턴 수: 132
 > - 이번 화의 핵심 표현: "off the record", "no le quepa duda", "sin ánimo de ofender", "lavarse las manos", "tirar de la manta", "a estas alturas", "dar la cara", "salude a … de mi parte"
-> - 방언 포인트: 레나타의 멕시코 표현(*chamba, lana, aguas, no manches, ¿mande?*), 알바로의 마드리드 구어(*el enchufe* — 콜론 타워의 별명, *guiri, mogollón, flipar*), 레스카노의 정치인 화법(접속법을 겹겹이 쌓아 아무것도 단정하지 않는 말)
+> - 방언 포인트: 레나타의 멕시코 표현(*chamba, lana, aguas, no manches, ¿mande?*), 알바로의 마드리드 구어(*el enchufe* — 콜론 타워의 별명, *chaval, cenáis*의 vosotros)와 레나타가 흉내 내는 *mogollón*, 레스카노의 정치인 화법(접속법을 겹겹이 쌓아 아무것도 단정하지 않는 말)
 > - 복선/연결: 9화 끝 이케르의 "5-D" → 집회 당일. 아리에타가 금지한 '서명 없는 작전'을 알바로가 비공식으로 강행(이케르가 경호 하청 명단에 끼워 넣음). 레스카노가 쿠에르나바카 일을 넌지시 안다 → 마지막 대사 "Salude a Ignacio de mi parte." → 11화 산 히네스, 벨라스코와 재회.
 
 ---
@@ -22,7 +22,7 @@
     알바로: 들려. 그리고 아무것도 안 만져. 경호팀장이 내 뒤통수를 쳐다보고 있거든.
 
 003. IKER: Estás en la lista de Escudo Ibérico como refuerzo de última hora. Te he metido esta madrugada. Si la directora se entera, me manda a Melilla.
-    이케르: 형은 에스쿠도 이베리코 명단에 막판 보충 인력으로 올라가 있어요. 오늘 새벽에 제가 넣었어요. 국장님이 알면 저 멜리야로 발령 나요.
+    이케르: 선배는 에스쿠도 이베리코 명단에 막판 보충 인력으로 올라가 있어요. 오늘 새벽에 제가 넣었어요. 국장님이 알면 저 멜리야로 발령 나요.
 
 004. ÁLVARO: Melilla tiene buen clima, chaval, y allí por lo menos nadie te pide que hagas pruebas de audio.
     알바로: 멜리야 날씨 좋아, 인마. 거기선 적어도 음성 테스트하라고 시키는 사람도 없고.
@@ -55,10 +55,10 @@
     레나타: 저기요, 경호원 아저씨. 들여보내 줄래요, 아니면 여권도 보자고 할래요?
 
 014. ÁLVARO: Acreditación, por favor. Línea Directa, México. Muy bien. Adelante, señora.
-    알바로: 출입증 보여 주시죠. 리네아 디렉타, 멕시코. 됐습니다. 들어가세요, 기자님.
+    알바로: 출입증 보여 주시죠. 리네아 디렉타, 멕시코. 됐습니다. 들어가세요, 부인.
 
 015. RENATA: "Señora". Te lo voy a cobrar, eh. Oye, hay mogollón de gente, como dicen ustedes. ¿Todos vienen gratis?
-    레나타: "기자님"이래. 이거 두고두고 갚게 할 거야. 근데 사람 장난 아니게 많다, 너네 말로 '모고욘'. 다 공짜로 온 거야?
+    레나타: "부인"이래. 이거 두고두고 갚게 할 거야. 근데 사람 장난 아니게 많다, 너네 말로 '모고욘'. 다 공짜로 온 거야?
 
 016. ÁLVARO: Autobuses desde Toledo, Guadalajara y Cuenca. Bocadillo y bandera incluidos. La lana de alguien lo paga, claro.
     알바로: 톨레도, 과달라하라, 쿠엥카에서 버스 대절. 샌드위치랑 깃발 포함. 당연히 누군가의 '돈'이 내는 거지.
@@ -79,7 +79,7 @@
     알바로: 잡아. 재무 책임자가 낮 열두 시에 누구랑 저렇게 웃는지 알고 싶어.
 
 022. IKER: Los dos de corbata no sé quiénes son. Les estoy sacando foto con tu cámara del botón, así que no te muevas.
-    이케르: 넥타이 둘은 누군지 모르겠어요. 형 단추 카메라로 사진 따고 있으니까 움직이지 마요.
+    이케르: 넥타이 둘은 누군지 모르겠어요. 선배 단추 카메라로 사진 따고 있으니까 움직이지 마요.
 
 023. FERMÍN: Que no, que la recaudación de hoy va por la aplicación, como siempre. En efectivo, nada. Lo ha dicho Gonzalo.
     페르민: 아니라니까, 오늘 모금은 늘 하던 대로 앱으로 해요. 현금은 하나도 안 받아요. 곤살로가 그렇게 말했어요.
@@ -90,7 +90,7 @@
 025. IKER: Apuntado, con hora y todo. Ojo, que empieza la música: sale el candidato.
     이케르: 시간까지 적어 뒀어요. 잠깐, 음악 시작해요. 후보 나와요.
 
-026. LEZCANO: ¡Buenas tardes, Madrid! ¡Buenas tardes, España! Gracias por venir, gracias por el frío, y gracias, sobre todo, por no haberos rendido.
+026. LEZCANO: ¡Buenos días, Madrid! ¡Buenos días, España! Gracias por venir, gracias por el frío, y gracias, sobre todo, por no haberos rendido.
     레스카노: 안녕하십니까, 마드리드! 안녕하십니까, 스페인! 와 주셔서 감사합니다. 이 추위를 견뎌 주셔서 감사합니다. 그리고 무엇보다, 포기하지 않아 주셔서 감사합니다!
 
 027. LEZCANO: Nos han dicho que somos pocos. Que somos raros. Que no tenemos dinero. Y aquí estamos, en la Plaza de Colón, pagados de nuestro bolsillo, céntimo a céntimo.
@@ -117,7 +117,7 @@
 034. JEFE DE SEGURIDAD: Atención, todos. Turno de prensa en el lateral. Diez minutos, cuatro preguntas. Que nadie pase de la valla.
     경호팀장: 전원 주목. 측면에서 기자 질의응답. 10분, 질문 네 개. 아무도 펜스 넘어오게 하지 마.
 
-035. RENATA: Ahí voy. Deséame suerte, guarura, que a este señor no lo pillo dos veces tan cerca.
+035. RENATA: Ahí voy. Deséame suerte, guarura, que a este señor no lo agarro dos veces tan cerca.
     레나타: 간다. 행운을 빌어 줘, 경호원 아저씨. 이 양반을 이렇게 가까이서 잡을 기회는 두 번 없거든.
 
 036. ÁLVARO: Suerte no. Pregunta despacio y mírale las manos cuando conteste.
@@ -148,7 +148,7 @@
     레스카노: 아니, 아니, 마르타, 그냥 둬요. 저는 멕시코 언론이 정말 좋습니다. 아직도 목숨 걸고 질문하는 유일한 언론이거든요. 비야세뇨르 기자님, 기꺼이 답해 드리죠. 다만 여기 말고요, 이 바람 속에선.
 
 045. IKER: Gato, ¿ha dicho "como si le fuera la vida en ello"? ¿A una periodista a la que secuestraron hace un mes?
-    이케르: 가토, 방금 "목숨 걸고"라고 했어요? 얼마 전에 납치됐던 기자한테요?
+    이케르: 가토, 방금 "목숨 걸고"라고 했어요? 한 달 전에 납치됐던 기자한테요?
 
 046. ÁLVARO: Lo ha dicho. Y la ha mirado a ella, pero me lo ha dicho a mí.
     알바로: 했지. 눈은 레나타를 봤는데, 그 말은 나한테 한 거야.
@@ -168,8 +168,8 @@
 051. ÁLVARO: Pues ya sabes lo que te toca esta noche, chaval. Cámbiame el turno.
     알바로: 그럼 오늘 밤 네가 할 일 알지, 인마. 내 근무 바꿔 놔.
 
-052. RENATA: ¿Y esto es tu estudio? No manches, Álvaro. Es más chico que mi baño en la colonia Roma.
-    레나타: 이게 네 원룸이야? 말도 안 돼, 알바로. 로마 지구 우리 집 화장실보다 작아.
+052. RENATA: ¿Y esto es tu estudio? No manches, Álvaro. Es más chico que mi baño en la Narvarte.
+    레나타: 이게 네 원룸이야? 말도 안 돼, 알바로. 나르바르테 우리 집 화장실보다 작아.
 
 053. ÁLVARO: Es Lavapiés. Aquí pagas por la ubicación, no por los metros. Y llevas dos semanas durmiendo en él, así que algo de cariño le tendrás.
     알바로: 여긴 라바피에스야. 평수가 아니라 위치값을 내는 거지. 그리고 너 2주째 여기서 자고 있잖아. 정 좀 들었을 텐데.
@@ -232,7 +232,7 @@
     레나타: 17세기요? 멕시코에선 박물관일 텐데, 여긴 계란 요리를 파네.
 
 073. CAMARERO: Los mejores huevos de Madrid, señora. Aquí han cenado reyes, presidentes y algún que otro sinvergüenza. A veces, los mismos.
-    웨이터: 마드리드 최고의 계란 요리죠, 손님. 여기선 왕도, 대통령도, 몇몇 파렴치한도 식사를 했습니다. 가끔은 같은 사람이기도 했고요.
+    웨이터: 마드리드 최고의 계란 요리죠, 손님. 여기선 왕도, 총리도, 몇몇 파렴치한도 식사를 했습니다. 가끔은 같은 사람이기도 했고요.
 
 074. LEZCANO: Señora Villaseñor, bienvenida. Siéntese, por favor. He pedido huevos rotos para los dos; espero que no le moleste que me haya adelantado.
     레스카노: 비야세뇨르 기자님, 어서 오세요. 앉으시죠. 둘이 먹을 우에보스 로토스를 미리 시켜 뒀습니다. 제가 먼저 주문한 게 실례가 아니었으면 좋겠네요.
@@ -240,7 +240,7 @@
 075. RENATA: No me molesta. Me molesta más no saber por qué estoy aquí.
     레나타: 실례는 아니에요. 제가 왜 여기 있는지 모르는 게 더 거슬리죠.
 
-076. LEZCANO: Está aquí porque hizo usted la mejor pregunta de ayer, y las buenas preguntas merecen buenas cenas. Rubén, ¿puedes esperar abajo, por favor? Tú no, tú quédate.
+076. LEZCANO: Está aquí porque hizo usted la mejor pregunta de ayer, y las buenas preguntas merecen buenas cenas. Rubén, ¿puedes esperar abajo, por favor? Usted no, usted quédese.
     레스카노: 어제 제일 좋은 질문을 하셨으니까요. 좋은 질문엔 좋은 저녁이 따라야죠. 루벤, 아래층에서 기다려 줄래요? 아니, 당신은 말고. 당신은 남아요.
 
 077. ÁLVARO: ¿Yo, señor? Yo estoy aquí para vigilar la puerta, no para sentarme a la mesa.
@@ -261,11 +261,11 @@
 082. LEZCANO: Sé de dónde me dicen que viene. Que es lo que sabe cualquier candidato de cualquier partido de este país. Si usted me pregunta si reviso personalmente cada transferencia, la respuesta es no. Para eso tengo un tesorero.
     레스카노: 어디서 왔다고 보고받았는지는 알죠. 이 나라 어느 정당 어느 후보든 아는 딱 그만큼요. 제가 이체 내역을 한 건 한 건 직접 확인하느냐고 물으신다면, 아니요. 그러라고 재무 책임자가 있는 거죠.
 
-083. ÁLVARO: Fermín Albar. Cuyo padre es dueño de una constructora que cobra obras que nadie ha visto en Michoacán.
-    알바로: 페르민 알바르. 그 아버지가 미초아칸에서 아무도 본 적 없는 공사 대금을 받는 건설사 주인이죠.
+083. ÁLVARO: Fermín Albar. Cuyo padre es dueño de una constructora que cobra a empresas mexicanas obras que nadie ha visto en Algeciras.
+    알바로: 페르민 알바르. 그 아버지가 아무도 본 적 없는 알헤시라스 공사 대금을 멕시코 회사들한테서 받는 건설사 주인이죠.
 
-084. LEZCANO: Fermín es un chico muy trabajador. Y su padre, un empresario que ha dado empleo a mil doscientas personas. No sé qué obras habrá hecho en México, pero estoy seguro de que, si hubiera algo irregular, Hacienda ya se lo habría preguntado.
-    레스카노: 페르민은 아주 성실한 친구예요. 그 아버지는 1,200명을 고용한 기업인이고요. 멕시코에서 무슨 공사를 했는지는 모르지만, 뭔가 문제가 있었다면 국세청이 벌써 물어봤을 거라고 확신합니다.
+084. LEZCANO: Fermín es un chico muy trabajador. Y su padre, un empresario que ha dado empleo a mil doscientas personas. No sé qué obras habrá hecho para esos mexicanos, pero estoy seguro de que, si hubiera algo irregular, Hacienda ya se lo habría preguntado.
+    레스카노: 페르민은 아주 성실한 친구예요. 그 아버지는 1,200명을 고용한 기업인이고요. 멕시코 쪽에 무슨 공사를 해 줬는지는 모르지만, 뭔가 문제가 있었다면 국세청이 벌써 물어봤을 거라고 확신합니다.
 
 085. CAMARERO: Los huevos de la casa. Con cuidado, que el plato quema. ¿Les traigo más vino?
     웨이터: 저희 집 계란 요리입니다. 조심하세요, 접시 뜨겁습니다. 와인 더 가져다드릴까요?
@@ -286,7 +286,7 @@
     레스카노: 따로 있으면 별 가치 없는 것들을 섞는 거죠. 감자, 계란, 기름 조금. 우세라 사람, 살라망카 사람, 10년 전엔 투표도 안 하던 사람. 섞이면 배를 채워 주죠.
 
 091. ÁLVARO: Mi padre vive en Usera, señor Lezcano. En Marcelo Usera. Tiene setenta y seis años, condujo la línea 1 durante treinta y cinco y no ha donado un euro a nadie en su vida. Me gustaría saber cuántos de sus vecinos aparecen en su lista.
-    알바로: 제 아버지가 우세라에 삽니다, 레스카노 대표님. 마르셀로 우세라 거리요. 일흔여섯이시고, 35년 동안 1호선을 모셨고, 평생 누구한테도 1유로 한 푼 후원해 본 적 없는 분입니다. 그 이웃 중에 몇 명이 대표님 명단에 올라 있는지 알고 싶군요.
+    알바로: 제 아버지가 우세라에 삽니다, 레스카노 대표님. 마르셀로 우세라 거리요. 일흔여섯이시고, 35년 동안 1호선을 운전하셨고, 평생 누구한테도 1유로 한 푼 후원해 본 적 없는 분입니다. 그 이웃 중에 몇 명이 대표님 명단에 올라 있는지 알고 싶군요.
 
 092. LEZCANO: Y yo me alegraría de que lo averiguara. De verdad. Si alguien ha metido a los vecinos de su padre en esto, quiero saberlo antes que nadie. Aunque comprenderá que no puedo pedirle al CNI que investigue a mi propio partido. Imagínese los titulares.
     레스카노: 알아내 주신다면 저야 기쁘죠. 진심으로요. 누가 아버님 이웃들을 여기 끌어들였다면 제가 누구보다 먼저 알고 싶습니다. 다만 제가 CNI에 우리 당을 수사해 달라고 할 수는 없다는 건 이해하시겠죠. 기사 제목을 상상해 보세요.
@@ -375,7 +375,7 @@
 120. ÁLVARO: Mucho. Señor Lezcano, la señora se marcha. Ha sido una cena muy instructiva.
     알바로: 아주 많이. 레스카노 대표님, 기자님은 이만 가십니다. 아주 유익한 저녁이었습니다.
 
-121. LEZCANO: Para mí también. Rubén os acompaña abajo. Ah, y no se preocupen por la cuenta, aquí ya está pagada. Siempre lo está.
+121. LEZCANO: Para mí también. Rubén los acompaña abajo. Ah, y no se preocupen por la cuenta, aquí ya está pagada. Siempre lo está.
     레스카노: 저한테도요. 루벤이 아래까지 모셔다드릴 겁니다. 아, 계산은 신경 쓰지 마세요. 여긴 이미 계산돼 있어요. 언제나 그렇죠.
 
 122. CAMARERO: Buenas noches, señores. Cuidado con el escalón. Que vuelvan pronto.
@@ -390,8 +390,8 @@
 125. IKER: ¿Entonces quién se lo ha contado? ¿Galván? ¿Ochoa? ¿O alguien que todavía no conocemos?
     이케르: 그럼 누가 말한 거예요? 갈반? 오초아? 아니면 우리가 아직 모르는 누군가?
 
-126. RENATA: O alguien de tu lado. Ya te lo dije en Barajas, Álvaro: tu nombre no salió de México.
-    레나타: 아니면 너희 쪽 누군가. 바라하스에서 말했잖아, 알바로. 네 이름은 멕시코에서 샌 게 아니라고.
+126. RENATA: O alguien de tu lado. Ya lo dijiste tú en Barajas, Álvaro: tu nombre no salió de México.
+    레나타: 아니면 너희 쪽 누군가. 바라하스에서 네가 그랬잖아, 알바로. 네 이름은 멕시코에서 샌 게 아니라고.
 
 127. ÁLVARO: Espera, Iker, calla un momento. Sale. Está saliendo él, y viene directo hacia nosotros.
     알바로: 잠깐, 이케르, 조용히 해 봐. 나온다. 그 사람 나온다. 곧장 우리 쪽으로 와.
@@ -403,7 +403,7 @@
     알바로: 말씀하시죠, 대표님. 다만 짧게요. 기자님이 추워하셔서요.
 
 130. LEZCANO: No voy a tirar de la manta por nadie, ya lo habrá entendido. Pero usted y yo tenemos un amigo en común que le aprecia mucho. Me pidió que, si le conocía, le tratara bien. Creo que lo he hecho.
-    레스카노: 제가 누구를 위해서든 판을 뒤엎을 생각이 없다는 건 이제 아셨겠죠. 그런데 당신과 나한텐 당신을 아주 아끼는 공통의 친구가 있어요. 혹시 당신을 만나면 잘 대해 달라고 하더군요. 그렇게 한 것 같네요.
+    레스카노: 제가 누구 때문이든 덮인 걸 들춰낼 생각이 없다는 건 이제 아셨겠죠. 그런데 당신과 나한텐 당신을 아주 아끼는 공통의 친구가 있어요. 혹시 당신을 만나면 잘 대해 달라고 하더군요. 그렇게 한 것 같네요.
 
 131. ÁLVARO: ¿Qué amigo, señor Lezcano? Yo no tengo tantos amigos como usted cree.
     알바로: 무슨 친구요, 대표님? 저는 생각하시는 것만큼 친구가 많지 않습니다.
@@ -430,4 +430,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 사흘 뒤 새벽 세 시, 솔 광장 뒤 초콜라테리아 산 히네스. 20년 만에 꺼내는 암구호 "¿Llueve en Madrid?" 앞에 멘토가 앉아 있다. 그는 너무 많은 걸 알고, 너무 다정하다.
+- 사흘 뒤 새벽 세 시, 솔 광장 뒤 초콜라테리아 산 히네스. 20년 전에 둘이 만든 암구호 "¿Llueve en Madrid?" 앞에 멘토가 앉아 있다. 그는 너무 많은 걸 알고, 너무 다정하다.

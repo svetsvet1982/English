@@ -9,7 +9,7 @@
 > - 난이도: B1+–B2 · 턴 수: 148
 > - 이번 화의 핵심 표현: "máxima discreción", "hacerse cargo de", "cadena de custodia", "subir como la espuma", "apartar a alguien de un caso", "sin acritud", "de buenas maneras", "no me haga arrepentirme"
 > - 방언 포인트: 누리아의 *escolta, exacte, collons, home, ho sabia*와 *vosotros* 명령형(*dejadlos, metedlos*) · 아리에타·산티의 *usted* 존댓말과 레이스모(*le saqué de Madrid*) · 루시아의 *finde, que me muero* · 베버의 또박또박한 외국인 스페인어(*aún*에 대한 감탄)
-> - 복선/연결: 4화 끝 "l'Arquitecte"·"Es un arquitecto"를 이어받아 감염 규모를 확정한다. 아리에타가 언급한 누리아의 2022년 의회 증언과 '피해자 보고서' → 6화 누리아의 고백. 루시아의 토요일 AVE(110시 산츠 도착) → 6화. 상자 속에 켜 둔 감염 휴대전화로 C2 서버를 관찰하는 누리아의 계획 → 6화 끝 사그라다 파밀리아 IP 대역. 로이그의 "포블레노우 커피" 암시 = 묵인.
+> - 복선/연결: 4화 끝 "l'Arquitecte"·"Es un arquitecto"를 이어받아 감염 규모를 확정한다. 아리에타가 언급한 누리아의 2022년 의회 증언과 '피해자 보고서' → 6화 누리아의 고백. 루시아의 토요일 AVE(19시 40분 산츠 도착) → 6화. 상자 속에 켜 둔 감염 휴대전화로 C2 서버를 관찰하는 누리아의 계획 → 6화 끝 사그라다 파밀리아 IP 대역. 로이그의 "포블레노우 커피" 암시 = 묵인.
 
 ---
 
@@ -39,8 +39,8 @@
 008. NÚRIA: Ochenta y cuatro mil. Pero la actualización estaba limpia, Medina. Lo sucio no venía en la app; venía después, en el segundo exacto en que alguien acercaba la acreditación al torno de la entrada.
     누리아: 8만 4천 개. 근데 업데이트 자체는 깨끗했어, 메디나. 더러운 건 앱에 들어 있던 게 아니라 그다음에 왔어. 누가 출입구 회전문에 출입증을 갖다 대는 바로 그 순간에.
 
-009. ÁLVARO: El NFC. Eso ya me lo explicaste el lunes, aunque no entendí ni la mitad.
-    알바로: NFC. 그건 월요일에 설명해 줬잖아. 반도 못 알아듣긴 했지만.
+009. ÁLVARO: El NFC. Eso ya me lo explicaste el martes, aunque no entendí ni la mitad.
+    알바로: NFC. 그건 화요일에 설명해 줬잖아. 반도 못 알아듣긴 했지만.
 
 010. NÚRIA: Escolta, no hace falta que lo entiendas. Hace falta que entiendas esto: solo algunos tornos llevaban el regalo. No todos.
     누리아: 들어 봐, 그건 이해 안 해도 돼. 이것만 이해하면 돼. '선물'이 들어 있던 회전문은 몇 개뿐이었어. 전부가 아니라.
@@ -51,8 +51,8 @@
 012. NÚRIA: La entrada del programa ministerial, pabellón cuatro. El lunes, entre las nueve y diez y las diez. El domingo, las taquillas del recorrido lo instalaron; el lunes, el torno lo despertó.
     누리아: 장관 프로그램 입구, 4번 홀. 월요일 9시 10분부터 10시 사이. 일요일에 투어 동선의 사물함이 심어 놓고, 월요일에 개찰구가 깨운 거야.
 
-013. ÁLVARO: Media hora. Justo la media hora en que entraban los ministros, rodeados de escoltas y fotógrafos, con la acreditación colgada del cuello como si fuera una medalla.
-    알바로: 30분. 장관들이 경호원이랑 사진기자들에 둘러싸여, 출입증을 메달처럼 목에 걸고 들어가던 딱 그 30분이네.
+013. ÁLVARO: Cincuenta minutos. Justo los cincuenta minutos en que entraban los ministros, rodeados de escoltas y fotógrafos, con la acreditación colgada del cuello como si fuera una medalla.
+    알바로: 50분. 장관들이 경호원이랑 사진기자들에 둘러싸여, 출입증을 메달처럼 목에 걸고 들어가던 딱 그 50분이네.
 
 014. NÚRIA: Exacte. Quien hizo esto no quería ochenta y cuatro mil móviles; eso es ruido. Quería unos pocos, muy concretos, y sabía exactamente a qué hora iban a pasar por esa puerta y con qué tarjeta en la mano.
     누리아: 바로 그거야. 이걸 만든 사람은 휴대전화 8만 4천 대를 원한 게 아니야. 그건 소음이지. 아주 정확한 몇 대를 원했고, 그 사람들이 몇 시에, 손에 어떤 카드를 들고 그 문을 지나갈지 정확히 알고 있었어.
@@ -90,8 +90,8 @@
 025. NÚRIA: Bon dia. No soy señora. Dime que me he equivocado.
     누리아: 봉 디아. '씨'는 빼. 내가 틀렸다고 말해 줘.
 
-026. IKER: Ojalá pudiera. He cruzado tu lista con el tráfico de la red del hotel de las delegaciones, el de la plaza Europa, y los siete teléfonos hablan con el mismo servidor cada cuarenta minutos, como un reloj.
-    이케르: 그럴 수 있으면 좋겠네요. 그쪽 목록을 대표단 호텔, 에우로파 광장에 있는 그 호텔 네트워크 트래픽이랑 맞춰 봤는데요, 일곱 대 전부 40분마다 같은 서버랑 통신해요. 시계처럼요.
+026. IKER: Ojalá pudiera. He cruzado tu lista con el tráfico de la red del hotel de las delegaciones, el de la plaza Europa, y los siete teléfonos hablan con el mismo servidor cada siete minutos, como un reloj.
+    이케르: 그럴 수 있으면 좋겠네요. 그쪽 목록을 대표단 호텔, 에우로파 광장에 있는 그 호텔 네트워크 트래픽이랑 맞춰 봤는데요, 일곱 대 전부 7분마다 같은 서버랑 통신해요. 시계처럼요.
 
 027. ÁLVARO: Siete. ¿Quién es el séptimo, Iker? No me hagas sufrir.
     알바로: 일곱. 일곱 번째는 누구야, 이케르? 애태우지 마.
@@ -117,8 +117,8 @@
 034. ÁLVARO: ¿Y desde cuándo nos están escuchando? Quiero decir, ¿desde qué hora exacta tienen acceso a todo lo que hay en esos teléfonos?
     알바로: 그럼 언제부터 듣고 있었던 거야? 내 말은, 정확히 몇 시부터 그 전화기 안에 있는 걸 전부 볼 수 있었냐고.
 
-035. NÚRIA: Desde el lunes a las nueve y media. Correos, mensajes, fotos, y el micrófono cuando les da la gana. Si alguno de ellos ha dicho algo importante esta semana, aunque fuera en voz baja y en el baño, otro lo ha oído.
-    누리아: 월요일 9시 반부터. 메일, 메시지, 사진, 그리고 내키면 마이크까지. 이번 주에 그중 누가 중요한 말을 했다면, 화장실에서 속삭였다 해도 다른 누군가가 들었어.
+035. NÚRIA: Desde el lunes por la mañana. Correos, mensajes, fotos, y el micrófono cuando les da la gana. Si alguno de ellos ha dicho algo importante esta semana, aunque fuera en voz baja y en el baño, otro lo ha oído.
+    누리아: 월요일 아침부터. 메일, 메시지, 사진, 그리고 내키면 마이크까지. 이번 주에 그중 누가 중요한 말을 했다면, 화장실에서 속삭였다 해도 다른 누군가가 들었어.
 
 036. ÁLVARO: Iker, ¿lo sabe alguien más en Madrid? ¿Arrieta, Santi, alguien?
     알바로: 이케르, 마드리드에 아는 사람 또 있어? 아리에타, 산티, 누구든?
@@ -157,7 +157,7 @@
     베버: 농담할 기분 아닙니다. 알버스 장관은 오늘 아침에야 월요일부터 누군가 자기 메시지를 읽고 있었다는 걸 알았어요. 매일 밤 연락하는 열네 살 딸 메시지까지요.
 
 048. NÚRIA: Lo siento mucho, Jonas, de verdad. Sé lo que es descubrir que alguien ha leído lo que les escribes a los tuyos.
-    누리아: 정말 미안해요, 요나스, 진심으로요. 가족한테 쓴 걸 누가 읽었다는 걸 알게 되는 게 어떤 건지 나도 알아요.
+    누리아: 정말 미안해, 요나스, 진심으로. 가족한테 쓴 걸 누가 읽었다는 걸 알게 되는 게 어떤 건지 나도 알아.
 
 049. WEBER: Usted lo encontró. Yo quiero saber quién lo puso. Y quiero saberlo de él.
     베버: 당신은 찾아낸 사람이에요. 제가 알고 싶은 건 누가 심었느냐고, 그걸 이분한테 듣고 싶어요.
@@ -174,8 +174,8 @@
 053. WEBER: ¿Y eso me lo dice para tranquilizarme, señor Medina, o para que me preocupe todavía más?
     베버: 그걸 저 안심시키려고 하시는 말인가요, 메디나 씨, 아니면 더 걱정하라고요?
 
-054. ÁLVARO: Porque es verdad. Nadie se pincha a sí mismo para disimular. Bueno, casi nadie.
-    알바로: 사실이니까요. 위장하려고 자기 전화를 도청하는 사람은 없어요. 뭐, 거의 없죠.
+054. ÁLVARO: Se lo digo porque es verdad. Nadie se pincha a sí mismo para disimular. Bueno, casi nadie.
+    알바로: 사실이니까 말씀드리는 겁니다. 위장하려고 자기 전화를 도청하는 사람은 없어요. 뭐, 거의 없죠.
 
 055. NÚRIA: No lo ayudes, Medina, que con ese "casi nadie" acabas de darle un argumento para Berlín.
     누리아: 그만 거들어, 메디나. 그 '거의 없죠' 한마디로 방금 베를린에 핑계 하나 줬잖아.
@@ -202,19 +202,19 @@
     베버: 스파이치고는 아주 솔직하시네요. 제 경험상 그건 보통 나쁜 징조인데요.
 
 063. NÚRIA: No te fíes, Jonas. Eso de la sinceridad es una técnica suya.
-    누리아: 믿지 마요, 요나스. 그 솔직함도 이 사람 수법이에요.
+    누리아: 믿지 마, 요나스. 그 솔직함도 이 사람 수법이야.
 
 064. WEBER: Señora Ballester, ¿qué recomienda hacer con los teléfonos? ¿Los apagamos?
     베버: 바예스테르 씨, 전화기는 어떻게 하는 게 좋을까요? 끌까요?
 
 065. NÚRIA: No. Si los apagáis, quien está al otro lado sabrá que lo hemos visto. Dejadlos encendidos, metedlos en una caja que no deje pasar el sonido y que la ministra use otro hasta Berlín.
-    누리아: 아니요. 끄면 반대편에 있는 놈이 우리가 눈치챈 걸 알아요. 켜 둔 채로 소리 안 새는 상자에 넣어 두고, 장관님은 베를린 갈 때까지 다른 전화 쓰시게 해요.
+    누리아: 아니. 끄면 반대편에 있는 놈이 우리가 눈치챈 걸 알아. 켜 둔 채로 소리 안 새는 상자에 넣어 두고, 장관님은 베를린 갈 때까지 다른 전화 쓰시게 해.
 
 066. WEBER: ¿Y dejamos que el espía siga escuchando una caja de cartón?
     베버: 그럼 스파이가 계속 판지 상자 소리나 듣게 두자고요?
 
-067. NÚRIA: Que escuche una caja durante unas horas. Mientras escucha, habla con su servidor. Y mientras habla con su servidor, yo le estoy mirando a él, y él no sabe que lo miro.
-    누리아: 몇 시간 동안 상자나 들으라죠. 듣는 동안 그놈은 자기 서버랑 통신해요. 그리고 서버랑 통신하는 동안 난 그놈을 보고 있는 거고, 그놈은 내가 보고 있다는 걸 몰라요.
+067. NÚRIA: Que escuche una caja durante unas horas. Mientras escucha, habla con su servidor. Y mientras habla con su servidor, yo lo estoy mirando a él, y él no sabe que lo miro.
+    누리아: 몇 시간 동안 상자나 들으라지. 듣는 동안 그놈은 자기 서버랑 통신해. 그리고 서버랑 통신하는 동안 난 그놈을 보고 있는 거고, 그놈은 내가 보고 있다는 걸 몰라.
 
 068. ÁLVARO: ¿De verdad puedes hacer eso sin que el del otro lado se dé cuenta de nada?
     알바로: 진짜 그게 돼? 반대편 놈이 아무것도 눈치 못 채게?
@@ -225,8 +225,8 @@
 070. WEBER: ¿Y quién se los iba a quitar? Esos teléfonos son de nuestra delegación, no de ustedes.
     베버: 누가 그걸 뺏어 간다는 거죠? 그 전화기는 우리 대표단 거지, 당신들 게 아니잖아요.
 
-071. NÚRIA: Pregúntele a él, que su gente tiene mucha práctica quitándome teléfonos a mí.
-    누리아: 이 사람한테 물어보세요. 이 사람네 사람들은 내 전화기 뺏는 데 아주 익숙하거든요.
+071. NÚRIA: Pregúntale a él, que su gente tiene mucha práctica quitándome teléfonos a mí.
+    누리아: 이 사람한테 물어봐. 이 사람네 사람들은 내 전화기 뺏는 데 아주 익숙하거든.
 
 072. ÁLVARO: Probablemente mi jefa. Pero eso aún no ha pasado.
     알바로: 아마 제 상관이겠죠. 근데 그건 아직 일어나지 않았어요.
@@ -250,7 +250,7 @@
     알바로: 내 직업에 온 걸 환영해. 겉은 축제, 속은 이거.
 
 079. NÚRIA: Tu oficio no me da ninguna bienvenida. Voy a por los teléfonos. ¿Y tú?
-    누리아: 네 직업이 나한테 환영해 줄 건 없어. 난 전화기 챙기러 갈게. 넌?
+    누리아: 네 직업한테 환영받고 싶은 생각 없어. 난 전화기 챙기러 갈게. 넌?
 
 080. ÁLVARO: A Balmes. Si Roig me llama a las once, es que a ella la ha llamado Madrid.
     알바로: 발메스. 로이그가 11시에 날 부른다는 건, 마드리드가 로이그를 불렀다는 뜻이지.

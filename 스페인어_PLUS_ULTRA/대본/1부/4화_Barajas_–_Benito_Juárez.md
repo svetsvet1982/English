@@ -7,7 +7,7 @@
 > - 배경: 2026년 10월 20일(화). 아침 참베리의 카페 → 바라하스 T4S 탑승구 → 대서양 횡단 기내 12시간 → 멕시코시티 베니토 후아레스 국제공항 → 로마 노르테의 호텔. 마드리드는 쌀쌀한 맑음, 멕시코시티는 오후 소나기.
 > - 등장인물: 알바로(위장명 하비에르 로블레스), 루시아, 이케르, 레나타, 갈반, 승무원(AZAFATA), 출입국 심사관(AGENTE)
 > - 난이도: B1+–B2 · 턴 수: 146
-> - 이번 화의 핵심 표현: "tutear", "la lana", "ahorita", "¿mande?", "dar el pésame", "a cambio de que + 접속법", "hacer cola / hacer fila", "¿Su CNI o el mío?"
+> - 이번 화의 핵심 표현: "tutear", "la lana", "ahorita", "¿mande?", "dar el pésame", "a cambio de que + 접속법", "hacer cola", "¿Su CNI o el mío?"
 > - 방언 포인트: 스페인 *coger, vosotros, billete, móvil, piso* ↔ 멕시코 *tomar, ustedes, boleto, celular, departamento*. *ahorita*의 두 의미(지금 당장 / 언젠가는). *¿mande?*(뭐라고요?)
 > - 복선/연결: 3화 끝 "Mañana vuelo a México"를 레나타가 미뤘다(알바로의 3일 + 아리에타의 월요일 결정). 산티의 서명 조건 "언론 접촉 금지". 호텔 위치를 아는 건 갈반과 본부뿐 → 5화 갈반 브리핑으로.
 
@@ -78,8 +78,8 @@
 021. ÁLVARO: ¿Velázquez? Demasiado fino para mí, Iker. Yo en esa calle solo he entrado a tomar un café que me costó cinco euros.
     알바로: 벨라스케스? 나한텐 너무 고급이야, 이케르. 그 거리엔 5유로짜리 커피 마시러 딱 한 번 가 봤어.
 
-022. IKER: Un inversor de Usera no compra edificios en la colonia Roma, Gato. La web la colgué el sábado: fotos de fachadas, una frase en inglés que no significa nada y doscientos contactos en LinkedIn.
-    이케르: 우세라 출신 투자자는 콜로니아 로마에 건물 안 사요, 가토. 홈페이지는 토요일에 올렸어요. 건물 외관 사진, 아무 뜻 없는 영어 문구 하나, 링크드인 인맥 이백 명.
+022. IKER: Un inversor de Usera no compra edificios en la colonia Roma, Gato. La web la colgué anoche: fotos de fachadas, una frase en inglés que no significa nada y doscientos contactos en LinkedIn.
+    이케르: 우세라 출신 투자자는 콜로니아 로마에 건물 안 사요, 가토. 홈페이지는 어젯밤에 올렸어요. 건물 외관 사진, 아무 뜻 없는 영어 문구 하나, 링크드인 인맥 이백 명.
 
 023. ÁLVARO: ¿Y qué se supone que va a hacer Javier en México, aparte de sudar con traje?
     알바로: 하비에르는 멕시코 가서 정장 입고 땀 흘리는 거 말고 뭘 하기로 돼 있는데?
@@ -103,13 +103,13 @@
     알바로: 출발 좋네, 이케르. 그 조건은 8월의 아이스크림보다 빨리 녹아 버릴 거거든.
 
 030. IKER: ¿Por qué lo dices con ese tono, Gato? Me estás asustando, y todavía no son ni las nueve.
-    이케르: 왜 그런 말투로 말해요, 가토? 무섭게, 아직 아홉 시도 안 됐는데.
+    이케르: 왜 그런 말투로 말해요, 가토? 무섭잖아요, 아직 아홉 시도 안 됐는데.
 
 031. ÁLVARO: Porque la prensa está sentada en la puerta S26, comiéndose un cruasán y mirándome como si le debiera dinero.
     알바로: 언론이 S26 탑승구에 앉아서 크루아상 먹으면서, 내가 돈이라도 빌린 것처럼 쳐다보고 있거든.
 
-032. IKER: ¿La periodista? ¿No se volvía a México el domingo? Eso fue lo que nos dijiste el sábado.
-    이케르: 그 기자요? 일요일에 멕시코 돌아간다지 않았어요? 토요일에 선배가 그렇게 말했잖아요.
+032. IKER: ¿La periodista? ¿No se volvía a México el domingo? Eso fue lo que nos dijiste el lunes.
+    이케르: 그 기자요? 일요일에 멕시코 돌아간다지 않았어요? 월요일에 선배가 그렇게 말했잖아요.
 
 033. ÁLVARO: Eso dijo. Luego te llamo. Y lo de las mayúsculas, ni una palabra a nadie.
     알바로: 그렇게 말했지. 나중에 전화할게. 그리고 대문자 얘기는 아무한테도 하지 마.
@@ -198,8 +198,8 @@
 061. RENATA: Mucho gusto, señor Robles. Dígame, ¿y por qué un español viene hasta acá a gastarse su dinero, si allá tienen la playa, el jamón y la Liga?
     레나타: 반갑습니다, 로블레스 씨. 그런데 말이죠, 스페인 사람이 왜 여기까지 와서 돈을 씁니까? 거긴 해변도 있고, 하몬도 있고, 리그도 있는데.
 
-062. ÁLVARO: Porque en Madrid ya no queda nada barato, y porque desde que quitaron la golden visa, los fondos se fueron todos a Lisboa. Yo prefiero llegar antes que ellos.
-    알바로: 마드리드엔 이제 싼 게 하나도 안 남았고, 골든비자 없앤 뒤로 펀드들이 전부 리스본으로 갔거든요. 저는 그 사람들보다 먼저 가는 게 좋아서요.
+062. ÁLVARO: Porque en Madrid ya no queda nada barato, y porque desde que quitaron la golden visa, los fondos se fueron todos a Miami. Yo prefiero llegar antes que ellos.
+    알바로: 마드리드엔 이제 싼 게 하나도 안 남았고, 골든비자 없앤 뒤로 펀드들이 전부 마이애미로 갔거든요. 저는 그 사람들보다 먼저 가는 게 좋아서요.
 
 063. RENATA: No está mal. ¿Y quién le recomendó venir conmigo?
     레나타: 나쁘지 않네요. 그런데 누가 저한테 가 보라고 추천했습니까?
@@ -250,7 +250,7 @@
     알바로: 대충 짐작 가. 그림까지 그려 줄 필요는 없어.
 
 079. RENATA: Y otra cosa. Si alguien te dice "ahorita", no te emociones. "Ahorita" puede ser dentro de cinco minutos o nunca. Depende de la cara.
-    레나타: 그리고 하나 더. 누가 "아호리타"라고 하면 기대하지 마. "아호리타"는 5분 뒤일 수도 있고 영원히 안 올 수도 있어. 얼굴 보고 판단해.
+    레나타: 그리고 하나 더. 누가 "아오리타"라고 하면 기대하지 마. "아오리타"는 5분 뒤일 수도 있고 영원히 안 올 수도 있어. 얼굴 보고 판단해.
 
 080. ÁLVARO: ¿Y cómo sé cuál de las dos es, si todos vais a poner la misma cara de inocentes?
     알바로: 다들 똑같이 순진한 얼굴을 할 텐데, 그 둘 중 뭔지 어떻게 알아?
@@ -261,8 +261,8 @@
 082. ÁLVARO: Ya salió. ¿Me vas a pedir que te pida perdón por la Conquista?
     알바로: 결국 나왔네. 정복에 대해 사과하라고 할 거야?
 
-083. RENATA: No, hombre. Tú no conquistaste nada. Tú ni siquiera conquistas una tostada a las ocho de la mañana. Pero tu país sí podría decir algo de vez en cuando, ¿no crees?
-    레나타: 아니, 무슨. 넌 아무것도 정복 안 했어. 아침 여덟 시에 토스트 하나도 정복 못 하는 사람이잖아. 근데 너희 나라는 가끔은 뭐라고 한마디 할 수도 있잖아, 안 그래?
+083. RENATA: No, hombre. Tú no conquistaste nada. Tú ni siquiera te atreviste con el pollo del avión. Pero tu país sí podría decir algo de vez en cuando, ¿no crees?
+    레나타: 아니, 무슨. 넌 아무것도 정복 안 했어. 기내식 치킨도 무서워서 못 먹은 사람이잖아. 근데 너희 나라는 가끔은 뭐라고 한마디 할 수도 있잖아, 안 그래?
 
 084. ÁLVARO: Yo soy de Usera, Renata. A mi bisabuelo lo conquistó un terrateniente de Toledo que le pagaba en garbanzos. A mí no me mires.
     알바로: 난 우세라 출신이야, 레나타. 우리 증조할아버지를 정복한 건 품삯을 병아리콩으로 주던 톨레도 지주였어. 날 보지 마.
@@ -274,7 +274,7 @@
     승무원: 승객 여러분, 현재 난기류 구간을 지나고 있습니다. 좌석으로 돌아가 안전벨트를 매 주십시오.
 
 087. ÁLVARO: Renata, me estás clavando las uñas en el brazo, y te aseguro que el avión no se va a caer por eso.
-    알바로: 레나타, 너 지금 내 팔에 손톱 박고 있어. 그런다고 비행기가 안 떨어지는 것도 아니야.
+    알바로: 레나타, 너 지금 내 팔에 손톱 박고 있어. 장담하는데, 이 정도로 비행기 안 떨어져.
 
 088. RENATA: Perdón. No me gustan los aviones. Bueno, no me gusta nada que no pueda controlar.
     레나타: 미안. 비행기 싫어해서. 아니, 내가 통제 못 하는 건 다 싫어.
@@ -345,7 +345,7 @@
 110. RENATA: Pues tu jefa es una mujer muy inteligente. Y ahora déjame dormir, que me quedan seis horas de miedo y no quiero pasarlas despierta.
     레나타: 그럼 너희 국장님 아주 똑똑한 분이네. 이제 나 좀 자자. 아직 여섯 시간이나 무서워해야 하는데 깨어서 버티고 싶진 않아.
 
-111. AZAFATA: Señores pasajeros, iniciamos el descenso hacia el Aeropuerto Internacional Benito Juárez. La hora local es de las cuatro y diez de la tarde y en Ciudad de México está lloviendo.
+111. AZAFATA: Señores pasajeros, iniciamos el descenso hacia el Aeropuerto Internacional Benito Juárez. Son las cuatro y diez de la tarde, hora local, y en Ciudad de México está lloviendo.
     승무원: 승객 여러분, 베니토 후아레스 국제공항으로 하강을 시작합니다. 현지 시각은 오후 4시 10분이며, 멕시코시티에는 비가 내리고 있습니다.
 
 112. ÁLVARO: Llueve. Como en Madrid la noche que empezó todo esto.
@@ -375,7 +375,7 @@
 120. AGENTE: Bienvenido a México. Que le vaya bien con sus negocios.
     심사관: 멕시코에 오신 걸 환영합니다. 사업 잘되시길 바랍니다.
 
-121. GALVÁN: ¡Señor Robles! Aquí, aquí. Héctor Galván, para servirle. ¿Qué tal el vuelo? Venga, deme esa maleta, que el coche está en doble fila y aquí los de tránsito no perdonan.
+121. GALVÁN: ¡Señor Robles! Aquí, aquí. Héctor Galván, para servirle. ¿Qué tal el vuelo? Ándele, deme esa maleta, que el carro está en doble fila y aquí los de tránsito no perdonan.
     갈반: 로블레스 씨! 여기요, 여기. 엑토르 갈반입니다. 잘 부탁드립니다. 비행은 어떠셨어요? 이리 주세요, 그 가방. 차를 이중 주차해 놔서요. 여기 교통경찰은 봐주는 게 없거든요.
 
 122. ÁLVARO: Encantado, Galván. Largo, pero tranquilo. En el CNI me dijeron que usted me estaría esperando.

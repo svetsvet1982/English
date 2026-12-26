@@ -36,7 +36,7 @@
 007. NÚRIA: Collons, Jonas. Te lo dije en la reunión, te lo dije por escrito y te lo dije en alemán, con mi acento horrible.
     누리아: 젠장, 요나스. 회의에서도 말했고, 서면으로도 말했고, 내 끔찍한 발음으로 독일어로도 말했잖아.
 
-008. WEBER: Lo sé. Pero mi ministra no puede quedarse en la puerta mientras el ministro francés sube al escenario. Es política, señora Ballester, no seguridad.
+008. WEBER: Lo sé. Pero mi ministra no puede quedarse en la puerta mientras la ministra francesa sube al escenario. Es política, señora Ballester, no seguridad.
     베버: 압니다. 하지만 프랑스 장관이 무대에 오르는 동안 우리 장관님이 문밖에 서 있을 순 없어요. 이건 정치예요, 바예스테르 씨. 보안이 아니라.
 
 009. NÚRIA: Todo es seguridad hasta que deja de serlo. ¿A qué hora se actualizó?
@@ -123,11 +123,11 @@
 036. ÁLVARO: Qué casualidad, Andorra otra vez. Cada vez que algo apesta en este caso, aparece un buzón en Andorra.
     알바로: 이런 우연이 있나, 또 안도라네. 이 사건에서 뭔가 구린내 날 때마다 안도라에 우편함이 하나씩 나타나.
 
-037. IKER: A mí las casualidades me dan urticaria. Y otra cosa: el servidor ha estado callado desde enero. Hasta esta madrugada.
-    이케르: 전 우연 소리만 들으면 두드러기 나요. 그리고 하나 더. 그 서버, 1월부터 조용했어요. 오늘 새벽까지는요.
+037. IKER: A mí las casualidades me dan urticaria. Y otra cosa: el servidor ha estado callado desde enero. Hasta anoche.
+    이케르: 전 우연 소리만 들으면 두드러기 나요. 그리고 하나 더. 그 서버, 1월부터 조용했어요. 어젯밤까지는요.
 
-038. ÁLVARO: ¿Y qué ha pasado esta madrugada? No me tengas en vilo, que aquí hay cuatrocientas cámaras mirándome la cara.
-    알바로: 그래서 오늘 새벽에 무슨 일이 있었는데? 애태우지 마. 여기 카메라 사백 대가 내 얼굴 보고 있다고.
+038. ÁLVARO: ¿Y qué pasó anoche? No me tengas en vilo, que aquí hay cuatrocientas cámaras mirándome la cara.
+    알바로: 그래서 어젯밤에 무슨 일이 있었는데? 애태우지 마. 여기 카메라 사백 대가 내 얼굴 보고 있다고.
 
 039. IKER: Anoche, a las once y cuarenta, se despertó. Veinte minutos de tráfico de salida, como si estuviera mandando algo a muchos sitios a la vez.
     이케르: 어젯밤 열한 시 사십 분에 깨어났어요. 이십 분 동안 밖으로 트래픽을 쏟아냈어요. 한꺼번에 여러 군데로 뭘 보내는 것처럼요.
@@ -162,8 +162,8 @@
 049. ÁLVARO: Pues pida el milagro. Yo voy a buscar a quien no quiere hablar conmigo.
     알바로: 그럼 기적을 청하세요. 전 저랑 말하기 싫어하는 사람을 찾으러 가겠습니다.
 
-050. LUCÍA: Papá, es un audio, no una bomba. Mamá ha dicho que sí: el sábado seis voy a Barcelona en el tren de las nueve. Tú pagas el billete.
-    루시아: 아빠, 음성 메시지지 폭탄 아니야. 엄마가 된대. 6일 토요일에 아홉 시 기차로 바르셀로나 갈게. 기차표는 아빠가 내.
+050. LUCÍA: Papá, es un audio, no una bomba. Mamá ha dicho que sí: el sábado seis voy a Barcelona en el tren de la tarde. Tú pagas el billete.
+    루시아: 아빠, 음성 메시지지 폭탄 아니야. 엄마가 된대. 6일 토요일에 오후 기차로 바르셀로나 갈게. 기차표는 아빠가 내.
 
 051. LUCÍA: Y quiero ir al Mobile ese, que Laia dice que hay robots que te sirven café y perros mecánicos que bailan.
     루시아: 그리고 그 모바일인가 거기 가고 싶어. 라이아가 그러는데 커피 타 주는 로봇이랑 춤추는 로봇 개가 있대.
@@ -444,7 +444,7 @@
 
 - **paciente cero** — (역학) 최초 감염자 / "Tu ministra es la paciente cero" (088)
 - **antes de que + 접속법** — ~하기 전에 / "quiero su teléfono antes de que se seque el pelo" (001), "Quiero que me lo cuente antes de que lo haga" (044)
-- **querer que / pedir que + 접속법** — 요구·부탁 / "Quiero ver cada paquete que salga de este teléfono" (015), "Le pido que me dé dos horas" (101)
+- **querer que / pedir que + 접속법** — 요구·부탁 / "Primero quiero que apagues el teléfono de la ministra" (094), "Le pido que me dé dos horas" (101)
 - **no dejar que + 접속법** — ~하지 못하게 하다 / "no dejes que toque nada que brille" (021)
 - **no querer a alguien ni en pintura** — (관용) 그림으로도 보기 싫어하다, 질색하다 (027)
 - **hacerse responsable** — 책임지다 / "Yo me hago responsable." (056)

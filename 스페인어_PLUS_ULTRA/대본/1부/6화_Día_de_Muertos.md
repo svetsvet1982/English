@@ -69,8 +69,8 @@
 018. ÁLVARO: ¿Y qué estaba investigando cuando lo mataron? Porque once tiros no son un atraco.
     알바로: 그럼 죽었을 때 뭘 취재하고 있었는데? 열한 발이면 강도는 아니잖아.
 
-019. RENATA: Lo mismo que yo ahora. Dinero que entraba sucio en Sinaloa y salía limpio en algún lugar de Europa. Cuando lo mataron, agarré sus libretas y seguí. Así llegué a Julio.
-    레나타: 지금 내가 하는 거랑 똑같아. 시날로아에 더럽게 들어와서 유럽 어딘가에서 깨끗하게 나가는 돈. 그가 죽고 나서 내가 그 수첩들을 들고 이어서 했어. 그렇게 훌리오한테 닿은 거야.
+019. RENATA: Lo mismo que yo ahora. Dinero que entraba sucio en Sinaloa y salía limpio en algún lugar de Europa. Cuando lo mataron, agarré sus libretas y seguí. Así me encontró Julio.
+    레나타: 지금 내가 하는 거랑 똑같아. 시날로아에 더럽게 들어와서 유럽 어딘가에서 깨끗하게 나가는 돈. 그가 죽고 나서 내가 그 수첩들을 들고 이어서 했어. 그러다 훌리오가 날 찾아온 거야.
 
 020. ÁLVARO: ¿Y qué ponéis en el altar? Bueno, perdón: ¿qué ponen ustedes?
     알바로: 그럼 제단엔 뭘 올려, 너희들은? 아, 미안. 여기선 '너희'가 아니라 '여러분'이지.
@@ -87,11 +87,11 @@
 024. ÁLVARO: Entonces a Julio hay que recordarlo con pruebas. Si no, dentro de un año será solo un hombre que se cayó de un balcón en Madrid.
     알바로: 그럼 훌리오는 증거로 기억해 줘야겠네. 안 그러면 1년 뒤엔 그냥 마드리드에서 발코니 밖으로 떨어진 남자로 남을 테니까.
 
-025. RENATA: Por eso vamos mañana a ver a Lola. ¿Te ha mandado ya la dirección?
-    레나타: 그래서 내일 롤라 만나러 가는 거잖아. 주소는 보냈어?
+025. RENATA: Por eso vamos mañana a ver a Lola. ¿Te acuerdas de lo que dijo de la dirección en su último mensaje?
+    레나타: 그래서 내일 롤라 만나러 가는 거잖아. 롤라가 마지막 메시지에서 주소 얘기 뭐라고 했는지 기억나?
 
-026. ÁLVARO: Todavía no. Dijo que la mandaría el mismo día. Y me parece bien: si yo fuera ella, tampoco me fiaría de nadie.
-    알바로: 아직. 당일에 보낸다고 했잖아. 난 그게 맞다고 봐. 내가 그 사람이라도 아무도 안 믿을 거야.
+026. ÁLVARO: Que la mandaría el mismo día, a tu móvil. Y me parece bien: si yo fuera ella, tampoco me fiaría de nadie.
+    알바로: 당일에 네 폰으로 보낸다고 했지. 난 그게 맞다고 봐. 내가 그 사람이라도 아무도 안 믿을 거야.
 
 027. RENATA: Te está vibrando el teléfono encima de la mesa, al lado de las veladoras. ¿Es ella?
     레나타: 탁자 위 초 옆에서 네 전화가 울려. 그 사람이야?
@@ -136,13 +136,13 @@
     라몬: 알바로? 아들, 너냐? 지하철 노선도 보고 있었는데… 피나르 데 차마르틴, 밤부, 차마르틴… 그다음을 모르겠다.
 
 041. ÁLVARO: Plaza de Castilla, papá. Después de Chamartín viene Plaza de Castilla.
-    알바로: 플라사 데 카스티야요, 아버지. 차마르틴 다음은 플라사 데 카스티야.
+    알바로: 플라사 데 카스티야야, 아빠. 차마르틴 다음은 플라사 데 카스티야.
 
 042. RAMÓN: Eso. Plaza de Castilla. Próxima estación: Valdeacederas. ¿Ves? Todavía funciono. Oye, ¿y tú dónde estás, que suena raro?
     라몬: 그래, 그거. 플라사 데 카스티야. 다음 역은 발데아세데라스. 봐라, 아직 쓸 만하지. 근데 너 어디냐? 소리가 이상하다.
 
 043. ÁLVARO: Lejos, papá. En un sitio donde hoy les ponen flores naranjas a los muertos y les dejan cerveza.
-    알바로: 멀리요, 아버지. 오늘 죽은 사람들한테 주황색 꽃이랑 맥주를 차려 주는 곳이에요.
+    알바로: 멀리, 아빠. 오늘 죽은 사람들한테 주황색 꽃이랑 맥주를 차려 주는 곳이야.
 
 044. RAMÓN: Pues a tu abuelo ponle un chato de vino, que la cerveza no le gustaba. Y vuelve pronto, hijo, que se me olvidan las cosas.
     라몬: 그럼 네 할아버지한텐 포도주 한 잔 올려라. 맥주는 안 좋아했다. 그리고 빨리 와라, 아들. 내가 자꾸 잊어버려.
@@ -192,14 +192,14 @@
 059. LOLA: Ese es. Su foto de la boda de mi sobrina, la única en la que sale sonriendo. Su chilorio, porque era de Culiacán hasta los huesos. Una Pacífico. Y sus cigarros de menta, que yo odiaba.
     롤라: 네. 조카 결혼식 때 사진이에요. 웃고 있는 게 그것뿐이라. 칠로리오, 뼛속까지 쿨리아칸 사람이었으니까. 퍼시피코 맥주 한 병. 그리고 제가 그렇게 싫어하던 박하 담배.
 
-060. RENATA: ¿Fumaba mentolados? Nunca lo vi fumar cuando nos veíamos en Culiacán.
-    레나타: 박하 담배를 피우셨어요? 쿨리아칸에서 만날 땐 피우는 걸 한 번도 못 봤는데.
+060. RENATA: ¿Fumaba mentolados? Sabía que fumaba, pero nunca me fijé en la marca cuando nos veíamos.
+    레나타: 박하 담배를 피우셨어요? 담배 피우는 건 알았는데, 만날 때 무슨 담배인지는 눈여겨본 적이 없네요.
 
 061. LOLA: Desde que lo conocí. Decía que los de menta no olían a cigarro y que así yo no me daba cuenta. Siempre me daba cuenta. Treinta años dándome cuenta.
     롤라: 처음 만났을 때부터요. 박하 담배는 담배 냄새가 안 나서 내가 모를 거라나요. 늘 알았죠. 30년 내내 알았어요.
 
-062. ÁLVARO: En el balcón fumaba esos. Me acuerdo del paquete verde.
-    알바로: 발코니에서 그걸 피우셨어요. 초록색 담뱃갑이 기억납니다.
+062. ÁLVARO: En el balcón fumaba esos. Me acuerdo del olor: me llegaba hasta la otra acera.
+    알바로: 발코니에서 그걸 피우셨어요. 냄새가 기억납니다. 길 건너편까지 풍겼거든요.
 
 063. LOLA: ¿Ve? Usted también se dio cuenta, y eso que solo lo vio una noche.
     롤라: 보세요. 당신도 알아챘잖아요. 딱 하룻밤 봤을 뿐인데도.

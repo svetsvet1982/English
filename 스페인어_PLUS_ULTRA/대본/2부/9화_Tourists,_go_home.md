@@ -5,7 +5,7 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 9화 · 서사 기능: 액션·추격 — 구매자의 얼굴 확인, 오리올을 놓침
 > - 배경: 2027년 3월 13일(토). 오전 11시 반 바르셀로네타 광장의 바 → 정오 후안 데 보르보 산책로의 반관광 시위 → 바르셀로네타 해변의 철제 큐브 조형물(*L'Estel Ferit*, 주민들은 '큐브'라고 부름) 앞 → 좁은 골목 추격, 바르셀로네타 지하철역 → 오후 2시 반 골목의 '봄바' 바. 맑고 바람 부는 봄날, 물총의 물.
-> - 등장인물: 누리아, 알바로, 이케르(전화), 로이그(전화), 오리올, 사에스, 드미트리, 파쿠(음성 메시지), 시위 참가자(MANIFESTANTE), 영국인 관광객(TURISTA)
+> - 등장인물: 누리아, 알바로, 이케르(전화), 로이그(전화), 오리올, 사에스, 드미트리, 파쿠(음성 메시지), 시위 참가자(MANIFESTANTE), 영국인 관광객(TURISTA), 웨이터(CAMARERO)
 > - 난이도: B1+–B2 · 턴 수: 146
 > - 이번 화의 핵심 표현: "pinganillo", "saturarse (la red)", "a menos que / antes de que / en cuanto + 접속법", "dar de lleno", "cortar el paso", "abrir un expediente", "cobrar deudas", "sentar bien"
 > - 방언 포인트: 누리아의 카탈루냐어 *escolta, home, collons, déu n'hi do, nen* / 알바로의 마드리드 구어 *guiri, joder, cabrón*, *vosotros*(*quedaos, callad*) / 파쿠의 보세오 *che, boludo, posta, borrala, vos, milico* / 시위 구호의 카탈루냐어 *Barcelona no està en venda*
@@ -75,26 +75,26 @@
 020. ÁLVARO: Teléfono. Es Roig. Silencio un momento, que se pone de mal humor si oye voces.
     알바로: 전화 왔다. 로이그야. 잠깐 조용히 해. 다른 목소리 들리면 기분 나빠하거든.
 
-021. ROIG: Medina, le recuerdo las condiciones antes de que haga ninguna tontería. Usted observa, fotografía y se va a casa. Ni detenciones, ni carreras, ni placas.
-    로이그: 메디나, 바보짓 하기 전에 조건을 다시 말해 두죠. 당신은 관찰하고, 사진 찍고, 집에 가는 겁니다. 체포도, 추격도, 신분증도 안 돼요.
+021. ROIG: Medina, te recuerdo las condiciones antes de que hagas ninguna tontería. Tú observas, fotografías y te vas a casa. Ni detenciones, ni carreras, ni placas.
+    로이그: 메디나, 바보짓 하기 전에 조건 다시 말해 둔다. 넌 관찰하고, 사진 찍고, 집에 가는 거야. 체포도, 추격도, 신분증도 안 돼.
 
 022. ÁLVARO: ¿Y si el comprador aparece con una maleta llena de billetes?
     알바로: 구매자가 돈 가방 들고 나타나면요?
 
-023. ROIG: Pues le hace una foto a la maleta. Hay veinte mil personas y la mitad odia a la policía, aunque sea la nuestra. Si se descubre en medio de esa gente, le van a tirar algo más que agua.
-    로이그: 그럼 가방 사진을 찍으세요. 거기 이만 명이 있고, 그 절반은 경찰을 싫어해요. 우리 경찰이라도요. 그 사람들 한복판에서 정체가 드러나면 물보다 더한 걸 맞을 겁니다.
+023. ROIG: Pues le haces una foto a la maleta. Hay veinte mil personas y la mitad odia a la policía, aunque sea la nuestra. Si te descubren en medio de esa gente, te van a tirar algo más que agua.
+    로이그: 그럼 가방 사진을 찍어. 거기 이만 명이 있고, 그 절반은 경찰을 싫어해. 우리 쪽이라도. 그 사람들 한복판에서 정체가 드러나면 물보다 더한 걸 맞을 거야.
 
 024. ÁLVARO: Entendido. Observar, fotografiar y volver a casa sin que nadie se entere de que he estado allí.
     알바로: 알겠습니다. 관찰하고, 사진 찍고, 제가 거기 있었다는 걸 아무도 모르게 집에 가겠습니다.
 
 025. ROIG: Y que la señora Ballester no toque nada. No quiero que mañana sus amigos de las redes publiquen que el CNI espía manifestaciones, porque esa noticia la tendría que desmentir yo.
-    로이그: 그리고 발레스테르 씨는 아무것도 건드리지 않게 하세요. 내일 그분 SNS 친구들이 'CNI가 시위를 사찰한다'고 올리는 건 사양이에요. 그 기사를 해명해야 하는 건 저니까요.
+    로이그: 그리고 바예스테르 씨는 아무것도 건드리지 않게 해. 내일 그 사람 SNS 친구들이 'CNI가 시위를 사찰한다'고 올리는 건 사양이야. 그 기사를 해명해야 하는 건 나니까.
 
 026. ÁLVARO: Ha colgado sin despedirse, como siempre que cree que ha ganado una discusión.
     알바로: 인사도 없이 끊었어. 말싸움에서 이겼다고 생각할 때면 늘 그래.
 
 027. NÚRIA: Lo he oído todo, eh. "La señora Ballester." Collons, que tengo treinta y cuatro años.
-    누리아: 다 들었거든. "발레스테르 씨." 젠장, 나 서른넷이야.
+    누리아: 다 들었거든. "바예스테르 씨." 젠장, 나 서른넷이야.
 
 028. ÁLVARO: Para Roig todos somos señores. Es su manera de no querer a nadie.
     알바로: 로이그한텐 다 '씨'야. 아무도 안 좋아하는 그 사람 나름의 방식이지.
@@ -118,13 +118,13 @@
     누리아: 아직 남아 있는 주민들이야. 걸어 놓은 시트 봐. "관광객은 적게, 삶은 더 많이."
 
 035. ÁLVARO: ¿Y aquella señora del cuarto piso? La de la pancarta con un piso dibujado y un precio.
-    알바로: 저기 5층 아주머니는? 집 그림이랑 가격 적힌 현수막 든 사람.
+    알바로: 저기 4층 아주머니는? 집 그림이랑 가격 적힌 현수막 든 사람.
 
 036. NÚRIA: Mil ochocientos euros por un piso de treinta metros. Ese es el precio. Su nieto se ha tenido que ir a vivir a Mataró porque aquí no encuentra nada que no sea un piso turístico.
     누리아: 30제곱미터 집에 1,800유로. 그게 그 가격이야. 저 집 손자는 여기선 관광객용 숙소 말곤 아무것도 못 구해서 마타로로 이사 가야 했어.
 
-037. ÁLVARO: Como Oriol con su abuela, que lleva sesenta años en la calle Mallorca y ya le han ofrecido dinero por irse. Todo esto le toca de cerca.
-    알바로: 오리올이랑 할머니 같네. 마요르카 거리에서 60년을 사셨는데 벌써 나가라고 돈까지 제안받으셨잖아. 이게 다 그 사람 일이기도 하구나.
+037. ÁLVARO: Como Oriol con su abuela, que lleva sesenta años en la calle Mallorca y ya le han mandado una carta para echarla. Todo esto le toca de cerca.
+    알바로: 오리올이랑 할머니 같네. 마요르카 거리에서 60년을 사셨는데 벌써 나가라는 편지까지 받으셨잖아. 이게 다 그 사람 일이기도 하구나.
 
 038. NÚRIA: Por eso no creo que esté aquí solo por el dinero. Quiere que lo vean entre los suyos, aunque nadie sepa lo que ha hecho ni a quién se lo ha vendido.
     누리아: 그래서 돈 때문에만 여기 온 것 같진 않아. 아무도 자기가 뭘 했는지, 누구한테 팔았는지 모르더라도, 자기 사람들 틈에 있는 걸 보여 주고 싶은 거야.
@@ -273,7 +273,7 @@
 086. NÚRIA: Me voy a acercar. Con el móvil en la mano, como si grabara la manifestación.
     누리아: 가까이 가 볼게. 시위 찍는 척 휴대전화 들고.
 
-087. ÁLVARO: Ni se te ocurra. Roig ha dicho que no toques nada, y por una vez estoy de acuerdo con él.
+087. ÁLVARO: Ni se te ocurra. Roig ha dicho que no toques nada, y por una vez estoy de acuerdo con ella.
     알바로: 꿈도 꾸지 마. 로이그가 아무것도 건드리지 말랬잖아. 이번만은 나도 동감이야.
 
 088. NÚRIA: No voy a tocar nada. Voy a mirar. Es lo que hago todos los días con el código: mirar hasta que algo me devuelve la mirada.
@@ -451,7 +451,7 @@
     이케르: 누리아가 찍은 얼굴 전체 사진, 완벽해요. 동맹국 자료랑 대조해 봤어요. 2025년 빈에서 안가를 나오다 찍힌 남자랑 96퍼센트 일치해요.
 
 146. IKER: Ese piso era de la inteligencia militar rusa. Gato, vuestro Dmitri no es un comprador. Es de los suyos.
-    이케르: 그 안가는 러시아 군 정보기관 거였어요. 가토, 당신들의 드미트리는 구매자가 아니에요. 그쪽 사람이에요.
+    이케르: 그 안가는 러시아 군 정보기관 거였어요. 가토, 그 드미트리는 구매자가 아니에요. 그쪽 사람이에요.
 
 ---
 
@@ -460,7 +460,7 @@
 - **pinganillo** — (구어) 귀에 꽂는 소형 이어피스·무선 수신기 / "Prueba de pinganillo." (007)
 - **saturarse (la red)** — (통신망이) 포화되다, 과부하가 걸리다 / "La red se satura, como un bar con un solo camarero." (012)
 - **a menos que + 접속법** — ~하지 않는 한 / "a menos que veas a Oriol, tú eres un turista" (029), "a menos que se fije en la cara" (057)
-- **antes de que + 접속법** — ~하기 전에 / "antes de que haga ninguna tontería" (021), "antes de que la red se muera del todo" (069)
+- **antes de que + 접속법** — ~하기 전에 / "antes de que hagas ninguna tontería" (021), "antes de que la red se muera del todo" (069)
 - **dar de lleno** — 정통으로 맞히다 / "Te ha dado de lleno." (043)
 - **tocar de cerca (a alguien)** — ~에게 남의 일이 아니다, 직접 관련되다 / "Todo esto le toca de cerca." (037)
 - **ni se te ocurra** — 꿈도 꾸지 마, 절대 하지 마 / "Ni se te ocurra." (087)

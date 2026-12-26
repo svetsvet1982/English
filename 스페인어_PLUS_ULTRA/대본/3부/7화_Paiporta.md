@@ -9,14 +9,14 @@
 > - 난이도: B1+–B2 · 턴 수: 146
 > - 이번 화의 핵심 표현: "fiarse de", "tapiar", "tener cogida la mano", "si hubiera… habría…", "firmar el papel feo", "no tener arreglo", "encubrir a alguien", "no colar"
 > - 방언 포인트: 알바로·엥카르나·루시아의 마드리드 구어(*hijo, vale, qué fuerte, porfa, no cuela*) / 옥사나의 정확하고 딱딱한 비원어민 스페인어(축약 없이 완결된 문장, 숫자와 시각을 정확히 말함) / 라몬의 메트로 1호선 역 이름과 옛 이름 *Atocha*
-> - 문법 포인트(3부: 조건법·접속법 과거): *Lo que haría un ingeniero* (047), *Si hubiera bajado sola… habría abierto la puerta* (059), *usted también estaría en esa cocina* (060), *aunque yo no lo pidiera* (038), *Si fuera por ti, lo meterías en tu bolsillo* (132), *ojalá yo convenciera a Álvaro… antes de que hiciera demasiado calor* (143)
+> - 문법 포인트(3부: 조건법·접속법 과거): *Lo que haría un ingeniero* (047), *Si hubiera bajado sola… habría abierto la puerta* (059), *usted también estaría en esa cocina* (060), *aunque yo no se lo pidiera* (038), *Si fuera por ti, lo meterías en tu bolsillo* (132), *ojalá yo convenciera a Álvaro… antes de que hiciera demasiado calor* (143)
 > - 복선/연결: 6화 끝 이케르의 접근 차단 → 이케르는 선불폰으로 '누가 보는지'를 보기 시작(→ 8화 산티 지목). 산티의 일요일 전화 — 화요일까지 이케르에 대한 서명 보고서 요구, "Salude a su padre." 2부 12화 벨라스코의 "아버지 잘 챙겨라, 양초를 사 둬"가 현실이 된다: 라몬의 식탁 위 양초 상자. 요양원 서류는 아직 서명되지 않았다(→ 8화).
 
 ---
 
 ## Guion
 
-001. IKER: Gato, ¿me oyes? Te llamo desde un prepago que he comprado en un chino de Tetuán. El mío ya no me lo fío.
+001. IKER: Gato, ¿me oyes? Te llamo desde un prepago que he comprado en un chino de Tetuán. Del mío ya no me fío.
     이케르: 가토, 들려요? 테투안 중국 가게에서 산 선불폰으로 거는 거예요. 제 폰은 이제 못 믿겠어요.
 
 002. ÁLVARO: Te oigo. Voy por la V-31, camino de Paiporta. ¿Qué te han cerrado exactamente?
@@ -38,7 +38,7 @@
     이케르: 불법은 없어요. 음, 아주 불법인 건 없어요. 누가 들여다보는지를 들여다보기 시작했어요. 누가 문을 닫았으면, 그 사람 지문이 손잡이에 남았을 거잖아요.
 
 008. ÁLVARO: Iker, escúchame. Si de verdad hay alguien dentro, lo último que quiero es que seas tú el que acabe en la calle.
-    알바로: 이케르, 잘 들어. 진짜 안에 누가 있다면, 결국 쫓겨나는 게 너라면 그게 내가 제일 원치 않는 거야.
+    알바로: 이케르, 잘 들어. 진짜 안에 누가 있다면, 내가 제일 원치 않는 건 결국 네가 잘리는 거야.
 
 009. IKER: Ni de coña… espera, sí, eso también lo he pensado. Por eso uso el prepago.
     이케르: 설마… 잠깐, 맞네요, 그것도 생각했어요. 그래서 선불폰 쓰는 거고요.
@@ -47,7 +47,7 @@
     알바로: 천천히, 또박또박. 공식 채널로는 아무것도 하지 마. 글로 남기지도 말고.
 
 011. IKER: Vale, papá. ¿Y tú qué haces en Paiporta un sábado por la tarde?
-    이케르: 네, 아빠. 근데 선배는 토요일 오후에 파이포르타에서 뭐 해요?
+    이케르: 네, 아빠. 근데 형은 토요일 오후에 파이포르타에서 뭐 해요?
 
 012. ÁLVARO: La ingeniera me ha pedido que venga, y cuando una mujer como ella te pide algo un sábado, no preguntas. No me ha dicho para qué, solo la hora.
     알바로: 엔지니어가 오라고 했어. 그런 사람이 토요일에 부탁하면 이유는 안 묻는 거야. 왜인지는 말 안 하고 시간만 알려 줬어.
@@ -127,7 +127,7 @@
 037. ÁLVARO: ¿Quién era Consuelo? Es la primera vez que me habla de alguien de este barrio.
     알바로: 콘수엘로가 누구였어요? 이 동네 사람 얘기를 하시는 건 처음이네요.
 
-038. OKSANA: Mi vecina de enfrente. Ochenta y un años. Vivía con su marido, Pepe, que tenía ochenta y cinco y andaba con andador. Me hacían arroz al horno los domingos, aunque yo no lo pidiera.
+038. OKSANA: Mi vecina de enfrente. Ochenta y un años. Vivía con su marido, Pepe, que tenía ochenta y cinco y andaba con andador. Me hacían arroz al horno los domingos, aunque yo no se lo pidiera.
     옥사나: 맞은편 이웃이요. 여든한 살. 남편 페페랑 살았는데, 그분은 여든다섯에 보행기를 쓰셨어요. 제가 부탁하지 않아도 일요일마다 아로스 알 오르노를 해 주셨죠.
 
 039. ÁLVARO: ¿Me lo cuenta desde el principio? No tengo prisa, y aquí nadie nos escucha.
@@ -161,7 +161,7 @@
     알바로: 잘하신 거예요, 옥사나 씨. 물이 차오르는데 90킬로를 혼자선 못 드셨을 거예요.
 
 049. OKSANA: No lo sé. Tardé dos minutos en subir y despertar a Javi, que tenía turno de noche. Cuando bajamos, el agua había cerrado la puerta de Consuelo. La presión, ¿entiende? No se podía abrir.
-    옥사나: 모르겠어요. 야간 근무라 자고 있던 하비를 깨워서 내려오는 데 2분 걸렸어요. 내려와 보니 물이 콘수엘로네 문을 막아 버렸더군요. 수압이요, 아시겠어요? 열리지가 않았어요.
+    옥사나: 모르겠어요. 올라가서 야간 근무라 자고 있던 하비를 깨우는 데 2분 걸렸어요. 내려와 보니 물이 콘수엘로네 문을 막아 버렸더군요. 수압이요, 아시겠어요? 열리지가 않았어요.
 
 050. ÁLVARO: Oksana…
     알바로: 옥사나…
@@ -277,8 +277,8 @@
 087. ENCARNA: Álvaro, hijo, pasa, que te vas a asar en el descansillo. Tu padre está en el sillón, con la tele sin volumen.
     엥카르나: 알바로, 얘, 들어와. 계단참에서 익어 버리겠다. 아버지는 소파에 계셔. 소리 끈 TV 보면서.
 
-088. ÁLVARO: Gracias, Encarna, de verdad. ¿Cómo ha pasado la semana? Por teléfono me dijiste que regular.
-    알바로: 고마워요, 엥카르나 아주머니, 정말로요. 이번 주는 어떠셨어요? 전화로는 그저 그렇다고 하셨잖아요.
+088. ÁLVARO: Gracias, Encarna, de verdad. ¿Qué tal ha estado esta semana? Por teléfono me dijiste que regular.
+    알바로: 고마워요, 엥카르나 아주머니, 정말로요. 아버지 이번 주는 어떠셨어요? 전화로는 그저 그렇다고 하셨잖아요.
 
 089. ENCARNA: Mal, hijo, no te voy a engañar. El miércoles se dejó el gas abierto y el viernes a las cuatro de la mañana me lo encontré en la escalera con el uniforme del metro puesto.
     엥카르나: 안 좋았어, 얘. 거짓말 안 할게. 수요일엔 가스를 틀어 놓고, 금요일 새벽 네 시엔 지하철 제복을 입고 계단에 서 계시더라.
@@ -373,7 +373,7 @@
 119. ÁLVARO: Si le cierran el acceso sin explicación, es normal que haga preguntas.
     알바로: 설명도 없이 접근을 막으면 질문하는 게 당연하죠.
 
-120. SANTI: Las preguntas se hacen por escrito, Álvaro. Por el procedimiento. Le agradecería que el martes me entregara usted un informe firmado sobre las actividades de su equipo.
+120. SANTI: Las preguntas se hacen por escrito, Álvaro. Por el procedimiento. Le agradecería que para el martes me entregara usted un informe firmado sobre las actividades de su equipo.
     산티: 질문은 서면으로 하는 겁니다, 알바로. 절차대로요. 화요일까지 당신 팀 활동에 관한 서명된 보고서를 제게 제출해 주시면 고맙겠습니다.
 
 121. ÁLVARO: ¿Me está pidiendo que firme contra mi propio analista?
@@ -458,9 +458,9 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **fiarse de** — ~을 믿다 (구어에선 *no me lo fío* 같은 형태도 흔함) / "El mío ya no me lo fío." (001)
+- **fiarse de** — ~을 믿다 / "Del mío ya no me fío." (001)
 - **tapiar** — (문·창을) 벽돌로 막다 / "han tapiado la puerta" (032)
-- **aunque + 접속법 과거** — ~하지 않았는데도(가정적 양보) / "Me hacían arroz al horno los domingos, aunque yo no lo pidiera." (038)
+- **aunque + 접속법 과거** — ~하지 않았는데도(가정적 양보) / "Me hacían arroz al horno los domingos, aunque yo no se lo pidiera." (038)
 - **lo que haría + 주어** — ~라면 했을 일 (조건법으로 '전형적 행동' 표현) / "Lo que haría un ingeniero." (047)
 - **tener cogida la mano (a alguien)** — ~의 손을 잡고 있다 / "Ella le tenía cogida la mano." (057)
 - **si hubiera + 과거분사, habría + 과거분사** — 과거 사실의 반대 가정과 후회 / "Si hubiera bajado sola… quizás habría abierto la puerta" (059)

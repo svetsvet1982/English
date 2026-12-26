@@ -7,7 +7,7 @@
 > - 배경: 2027년 6월 18일(금) 아침 N-332 국도, 클리멘트의 차 안(이케르 스피커폰) → 같은 날 정오~오후 베니도름 메디테라네오 대로의 Mediterráneo Prime Properties 사무실, '토레 가비오타' 41층 펜트하우스 → 같은 날 밤 린콘 데 로이스 영국인 거리의 노래방 바 *The Jolly Sailor* → 6월 19일(토) 아침 레반테 해변 호텔 테라스. 밤에도 29도, 열대야.
 > - 등장인물: 클리멘트, 알바로(=하비에르 로블레스), 이케르(전화), 비서(SECRETARIA), 소로킨, 옥사나(전화), 사회자(PRESENTADOR), 드미트리
 > - 난이도: B1+–B2 · 턴 수: 142
-> - 이번 화의 핵심 표현: "meterse en el papel", "el pinganillo", "no quitarle ojo a alguien", "ir al grano", "pagar en negro / en B", "si + 접속법 과거, 조건법", "como si + 접속법 과거", "quemarse"
+> - 이번 화의 핵심 표현: "meterse en el papel", "el pinganillo", "no quitarle ojo a alguien", "ir al grano", "pagar en negro / en B", "si + 접속법 과거, 조건법", "como si + 접속법 과거", "quemar a alguien"
 > - 방언 포인트: 클리멘트의 발렌시아 표현 *xe, redéu, bonico* / 소로킨의 지나치게 정중하고 문어적인 스페인어(*permítame, mi estimado*, 러시아 속담 직역) / 드미트리의 짧고 딱딱한 스페인어, 관사 누락 / 사회자의 영어 섞인 스페인어(*Ladies and gentlemen, ¡aplausos!*)
 > - 문법 포인트(3부: 조건법·접속법 과거): *Si te reconociera, nos quemaría a los dos* (011), *Si yo viviera aquí arriba, no bajaría nunca* (046), *como si el mar fuera suyo* (049), *Me gustaría que viera esta terraza de noche* (069), *Si se fuera la luz en toda la costa, aquí seguiría funcionando el aire* (054), *Ojalá todos mis clientes cantaran así* (101), *Le pedí que no mirara tanto* (137)
 > - 복선/연결: 3화 클리멘트의 렌터카 단서 → 소로킨 접근. 1부 위장 신분 하비에르 로블레스(Robles Patrimonio, 개 시메오네)의 재사용. 2부 9화 바르셀로네타 시위에서 알바로가 목격한 드미트리 → 드미트리도 그를 봤을지 모른다. 소로킨의 '72시간 자가 발전기' 영업 멘트 → 그는 정전을 미리 알고 있다. 수평선의 정박 유조선들(→ 5화 마린 스타). 17:41 진동이 이번엔 98초로 길어짐 → 망을 '배우는' 중. 마지막 초대 → 5화 알리칸테 오게라.
@@ -59,7 +59,7 @@
     알바로: 몰라. 그래서 넥타이 맨 거야.
 
 015. IKER: Os dejo. Pinganillo en la oreja derecha, Gato. Y no cantes, que te conozco.
-    이케르: 끊을게요. 이어피스는 오른쪽 귀요, 가토. 그리고 노래는 하지 마요. 내가 형 알거든요.
+    이케르: 끊을게요. 이어피스는 오른쪽 귀요, 가토. 그리고 노래는 하지 마요. 제가 형 알거든요.
 
 016. CLIMENT: Ya estamos. Avenida del Mediterráneo. Desde aquí te oigo todo, bonico. Métete en el papel.
     클리멘트: 다 왔다. 메디테라네오 대로. 여기서 다 들려, 자기야. 배역에 푹 빠져 봐.
@@ -307,7 +307,7 @@
 097. CLIMENT: Redéu. Desafinas como mi suegro en Fallas. Sigue, que funciona.
     클리멘트: 와 진짜. 팔라스 때 우리 시아버지처럼 음 이탈한다. 계속해, 먹히고 있어.
 
-098. CLIMENT: Medina, Dmitri no mira el escenario. Te mira a ti. No le quita ojo.
+098. CLIMENT: Medina, Dmitri no mira el escenario. Te mira a ti. No te quita ojo.
     클리멘트: 메디나, 드미트리가 무대를 안 봐. 너만 봐. 눈을 안 떼.
 
 099. ÁLVARO: "Ay, ay, ay, ay..."
@@ -454,7 +454,7 @@
 - **esperar a que + 접속법** — ~할 때까지 기다리다 / "espere a que se abran las puertas antes de decidir que es caro" (034), "Hemos esperado siglos a que cambiara el tiempo." (043)
 - **como si + 접속법 과거** — 마치 ~인 것처럼 / "miran el mar como si fuera suyo" (049), "Habla como si ya supiera cuánto va a durar." (055)
 - **si + 접속법 과거, 조건법** — 현재의 가정 / "Si un día se fuera la luz en toda la costa, aquí arriba seguiría funcionando el aire." (054), "Si me fuera ahora, Sorokin sabría que tenía razón Dmitri." (129)
-- **no quitarle ojo a alguien** — ~에게서 눈을 떼지 않다 / "Te mira a ti. No le quita ojo." (098)
+- **no quitarle ojo a alguien** — ~에게서 눈을 떼지 않다 / "Te mira a ti. No te quita ojo." (098)
 - **ojalá + 접속법 과거** — ~라면 좋을 텐데 / "Ojalá todos mis clientes cantaran así de mal." (101)
 - **si + 접속법 과거완료, 조건법 완료** — 과거 사실의 반대 / "Si me hubiera dedicado a mirar el agua, me habría arruinado hace años." (112)
 - **ver algo hasta en la sopa** — 어딜 가나 ~가 보이다 / "ve policías hasta en la sopa" (113)

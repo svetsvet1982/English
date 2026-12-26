@@ -4,11 +4,11 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 4화 · 서사 기능: 1부 공동 주인공의 귀환, 1부의 미완의 감정, 엘 마에스트로의 접촉, 돈의 다음 행선지(탕헤르)
-> - 배경: 8월 7일(토) 아침 라 리네아, 국경 앞 카페 → 같은 날 저녁 카디스 산타 마리아 지구, 로시오의 이모 마리파스 집 옥상(빨랫줄과 해먹, 산 세바스티안 등대 불빛) → 8월 8일(일) 밤 11시 같은 옥상, 오초아의 전화 → 같은 날 새벽 옥상의 두 사람 → 8월 9일(월) 아침 옥상, 이케르의 파일
+> - 배경: 8월 7일(토) 아침 라 리네아, 국경 앞 카페 → 같은 날 저녁 카디스 산타 마리아 지구, 로시오의 이모 마리파스 집 옥상(빨랫줄과 해먹, 산 세바스티안 등대 불빛) → 8월 8일(일) 밤 11시 같은 옥상, 오초아의 전화 → 이어서 9일(월) 새벽 옥상의 두 사람 → 8월 9일(월) 아침 옥상, 이케르의 파일
 > - 등장인물: 알바로, 레나타, 로시오, 나이절, 루시아(음성 메시지), 오초아(전화), 이케르(전화)
 > - 난이도: B1+–B2 · 턴 수: 135
 > - 이번 화의 핵심 표현: "cobrar una deuda", "estar empatados", "los intereses se acumulan", "un adelanto / una muestra de buena voluntad", "reordenar el tablero", "dar un aviso", "si me hubieras llamado una sola vez, no me habría ido", "ahorita (지금 당장 / 언젠가)"
-> - 방언 포인트: 레나타의 멕시코 표현 *¿neta?, órale, ahorita, mi mamá, solita, presumido*와 *ahorita*의 두 의미(112–114) · 오초아의 교양 있는 멕시코식 *usted*(*permítame* 대신 *me halaga, no me quite méritos*) · 로시오의 안달루시아 구어 *illo, ni de broma, uy, la gomas*(쾌속정) · 알바로의 마드리드식 *vosotros* 대 레나타의 *ustedes*
+> - 방언 포인트: 레나타의 멕시코 표현 *¿neta?, órale, ahorita, mi mamá, solita, presumido*와 *ahorita*의 두 의미(115–117) · 오초아의 교양 있는 멕시코식 *usted*(*permítame* 대신 *me halaga, no me quite méritos*) · 로시오의 안달루시아 구어 *illo, ni de broma, uy, las gomas*(쾌속정) · 알바로의 마드리드식 *vosotros* 대 레나타의 *ustedes*
 > - 복선/연결: 3화 마지막 나이절의 "멕시코 여자"에서 이어짐. 레나타는 부활절까지 마드리드에서 보호받다 4월에 멕시코시티로 돌아갔고, 이케르가 옛 메일로 그녀를 불렀다. 훌리오 장부의 후반부(롤라 → 오초아 → 레나타): 아탈라야가 서명한 지불마다 여백에 작은 두 기둥 그림, 마지막 쪽(2026년 9월)의 질문 "Albar — reformas — T." 오초아는 "빚은 전화로 갚지 않는다"는 알바로의 말에 9월 초 '옛 직업 이름의 배'에서 만나자고 한다(→9화 카테드라). 파코가 화요일까지 새 여권(안드레스)을 구해 줌(→5화). 마지막 턴 "Tánger"(→5화).
 
 ---
@@ -60,8 +60,8 @@
 015. ÁLVARO: ¿Iker? ¿Iker te ha dicho dónde estaba? Está suspendido, no puede ni salir de Madrid.
     알바로: 이케르? 이케르가 나 어딨는지 말했어? 걔 정직 중이라 마드리드 밖으로 나가지도 못하는데.
 
-016. RENATA: Por eso tiene tanto tiempo libre. Me escribió hace dos semanas a un correo viejo, uno que solo conocía él. Me dijo: "Busca en Gibraltar a un inglés que conjuga mal."
-    레나타: 그러니까 시간이 남아도는 거지. 2주 전에 걔만 아는 옛날 메일로 연락 왔어. "지브롤터에서 동사 변화 엉망인 영국 사람을 찾아요."
+016. RENATA: Por eso tiene tanto tiempo libre. Me escribió hace unos días a un correo viejo, uno que solo conocía él. Me dijo: "Busca en Gibraltar a un inglés que conjuga mal."
+    레나타: 그러니까 시간이 남아도는 거지. 며칠 전에 걔만 아는 옛날 메일로 연락 왔어. "지브롤터에서 동사 변화 엉망인 영국 사람을 찾아요."
 
 017. NIGEL: I conjugate perfectly in English, que conste.
     나이절: 전 영어로는 동사 변화 완벽하거든요, 분명히 해 두죠.
@@ -183,8 +183,8 @@
 056. ROCÍO: ¿T.? Puede ser cualquier cosa. ¿Toledo? ¿Tarifa? ¿Tu tía?
     로시오: T? 아무거나 될 수 있잖아. 톨레도? 타리파? 너네 이모?
 
-057. RENATA: O cualquier cosa. Julio lo abreviaba todo. Para él, "T.L." era Tres Lunas y "V.M." era Verde Michoacán.
-    레나타: 아니면 아무거나. 훌리오는 뭐든 줄여 썼어. "T.L."은 트레스 루나스, "V.M."은 베르데 미초아칸이었고.
+057. RENATA: O nada de eso. Julio lo abreviaba todo. Para él, "T.L." era Tres Lunas y "V.M." era Verde Michoacán.
+    레나타: 아니면 그중 아무것도 아니거나. 훌리오는 뭐든 줄여 썼어. "T.L."은 트레스 루나스, "V.M."은 베르데 미초아칸이었고.
 
 058. ÁLVARO: Hay que cruzarlo con las fotos del sótano. Iker las tiene ordenadas por fecha, y si Julio apuntó un pago, tiene que haber una factura gemela en Gibraltar.
     알바로: 지하실 사진이랑 대조해 봐야 돼. 이케르가 날짜순으로 정리해 놨어. 훌리오가 적은 지불이 있으면 지브롤터에 쌍둥이 송장이 있을 거야.
@@ -249,8 +249,8 @@
 078. OCHOA: Nada es un regalo, ya se lo dije en mi jardín. Es un adelanto. Una muestra de buena voluntad, que entre deudor y acreedor siempre conviene.
     오초아: 선물인 건 없다고, 제 정원에서 이미 말씀드렸지요. 선금입니다. 성의 표시랄까요. 채무자와 채권자 사이엔 늘 그런 게 좋거든요.
 
-079. RENATA: ¿Por qué ahora, licenciado? Durante años ese cuaderno le servía más en la caja fuerte.
-    레나타: 왜 지금이에요, 선생님? 몇 년 동안 그 공책은 금고 안에 있는 게 더 쓸모 있었잖아요.
+079. RENATA: ¿Por qué ahora, licenciado? Durante meses ese cuaderno le ha servido más en la caja fuerte.
+    레나타: 왜 지금이에요, 선생님? 몇 달 동안 그 공책은 금고 안에 있는 게 더 쓸모 있었잖아요.
 
 080. OCHOA: Señorita Villaseñor, qué gusto oírla con las dos zapatillas puestas. Le contesto: porque el hombre que me vendió la ruta me ha vendido también a mí.
     오초아: 비야세뇨르 양, 이번엔 신발 두 짝 다 신고 계신 목소리라 반갑군요. 대답해 드리지요. 제게 루트를 판 사람이 이번엔 저까지 팔아 버렸거든요.
@@ -258,7 +258,7 @@
 081. ÁLVARO: Bienvenido al club. Yo llevo desde julio en el mismo corral, con mi foto en todos los telediarios y una cuenta en Andorra que no abrí yo.
     알바로: 같은 신세가 되신 걸 환영합니다. 전 7월부터 같은 우리에 갇혀 있거든요. 뉴스마다 제 사진이 나오고, 제가 만들지도 않은 안도라 계좌까지 달고요.
 
-082. OCHOA: Por eso le llamo. Usted y yo tenemos ahora un acreedor en común, aunque él crea que es al revés. Si yo hubiera sabido en el diecinueve con qué clase de hombre negociaba, habría pedido más garantías.
+082. OCHOA: Por eso le llamo. Usted y yo tenemos ahora un deudor en común, aunque él crea que es al revés. Si yo hubiera sabido en el diecinueve con qué clase de hombre negociaba, habría pedido más garantías.
     오초아: 그래서 전화드린 겁니다. 이제 당신과 저는 받을 빚이 있는 상대가 같아요. 그쪽은 거꾸로라고 생각하겠지만. 19년에 제가 어떤 부류의 사람과 거래하는지 알았더라면, 담보를 더 요구했을 겁니다.
 
 083. ÁLVARO: ¿Y qué quiere exactamente de mí, licenciado? Hable claro, por favor.
@@ -273,7 +273,7 @@
 086. OCHOA: ¿Yo? No lo recuerdo, pero me parece bien. Incluso me halaga. Entonces nos veremos en persona, como caballeros.
     오초아: 제가요? 기억은 안 나지만 마음에 드는군요. 영광이기까지 합니다. 그럼 신사답게 직접 뵙지요.
 
-087. RENATA: ¿Dónde? Está usted buscado en dos países.
+087. RENATA: ¿Dónde? A usted lo buscan en dos países.
     레나타: 어디서요? 선생님은 두 나라에서 수배 중이잖아요.
 
 088. OCHOA: En tres, señorita, no me quite méritos. A principios de septiembre estaré en su costa, en un barco que se llama como mi antiguo oficio. Ya les avisaré del muelle.
@@ -294,8 +294,8 @@
 093. ROCÍO: ¿Y cómo sabe ese hombre que estoy aquí, si no he abierto la boca?
     로시오: 나 입도 안 뗐는데, 저 사람은 내가 여기 있는 걸 어떻게 알아?
 
-094. RENATA: Porque te has reído cuando habló del corral, y ese hombre oye una risa a seis mil kilómetros. Yo también te he oído.
-    레나타: 우리 얘기 나왔을 때 네가 웃었잖아. 저 사람은 6천 킬로미터 밖에서도 웃음소리를 들어. 나도 들었고.
+094. RENATA: Porque te has reído cuando salió lo del corral, y ese hombre oye una risa a seis mil kilómetros. Yo también te he oído.
+    레나타: '우리에 갇혔다'는 얘기 나왔을 때 네가 웃었잖아. 저 사람은 6천 킬로미터 밖에서도 웃음소리를 들어. 나도 들었고.
 
 095. ROCÍO: Illo, qué miedo de hombre. Habla como un cura y amenaza como un notario.
     로시오: 얘, 무서운 사람이다. 말은 신부님처럼 하고 협박은 공증인처럼 해.
@@ -372,8 +372,8 @@
 119. RENATA: El veintiséis de septiembre, según tu contrato misterioso del sótano. Ya me lo contó Rocío. Esa mujer lo cuenta todo.
     레나타: 9월 26일이겠지. 지하실에서 나온 그 수상한 계약서대로라면. 로시오가 벌써 말해 줬어. 그 여자는 뭐든 다 말해.
 
-120. ÁLVARO: Rocío lo cuenta todo menos lo que le duele. De Juan y Migue, por ejemplo, solo me ha hablado una noche, y con las esposas puestas.
-    알바로: 로시오는 아픈 것 빼고 다 말하지. 후안이랑 미게 얘기만 해도, 딱 하룻밤, 나한테 수갑 채워 놓고 했어.
+120. ÁLVARO: Rocío lo cuenta todo menos lo que le duele. De Juan y Migue, por ejemplo, solo me ha hablado dos noches: una con las esposas puestas y otra a oscuras, oyendo motores.
+    알바로: 로시오는 아픈 것 빼고 다 말하지. 후안이랑 미게 얘기만 해도, 딱 두 밤 했어. 한 번은 나한테 수갑 채워 놓고, 한 번은 깜깜한 데서 엔진 소리 들으면서.
 
 121. RENATA: Como tú. Duérmete, español. Mañana tenemos que encontrar un mar con azulejos.
     레나타: 너처럼. 자, 스페인 남자. 내일은 타일 깔린 바다를 찾아야 하잖아.

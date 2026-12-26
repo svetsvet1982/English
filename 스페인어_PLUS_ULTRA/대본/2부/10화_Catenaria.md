@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 10화 · 서사 기능: 정체 폭로(스파이웨어의 진짜 기능) + 첫 희생자 + 두 주인공의 충돌과 화해
-> - 배경: 2027년 3월 15일(월) 오후 포블레노우, 누리아의 Fosca Labs 작업실 → 같은 날 밤 11시 반 바르셀로네타 '돛 모양 호텔'의 바와 12층 1214호 → 3월 16일(화) 0시 반 호텔 복도 → 같은 날 아침 다시 Fosca Labs(사이에 알바로가 레스 코르츠 경찰서에 다녀옴) → 오후. 비 갠 뒤의 축축한 봄밤.
+> - 배경: 2027년 3월 15일(월) 오후~저녁 포블레노우, 누리아의 Fosca Labs 작업실 → 같은 날 밤 11시 반 바르셀로네타 '돛 모양 호텔'의 바와 12층 1214호 → 3월 16일(화) 0시 반 호텔 복도 → 같은 날 아침 다시 Fosca Labs(사이에 알바로가 레스 코르츠 경찰서에 다녀옴) → 오후. 비 갠 뒤의 축축한 봄밤.
 > - 등장인물: 누리아, 알바로, 이케르(전화), 파쿠(음성 메시지), 보스크 경감, 호텔 야간 지배인(RECEPCIONISTA), 아리에타(전화), 루시아(음성 메시지), 오리올(전화)
 > - 난이도: B1+–B2 · 턴 수: 138
 > - 이번 화의 핵심 표현: "hacer ingeniería inversa", "abrir un interruptor", "quemar a alguien", "tener buen ojo", "vender humo", "basta con que / por mucho que / no es que + 접속법", "dar la cara"
@@ -91,7 +91,7 @@
     누리아: 바로 그거. 그리고 FONAMENTS는 휴대전화랑은 아무 상관이 없어. 다른 언어를 써. 전력망의 언어.
 
 026. IKER: Joder. Perdón, pero es que mi madre vive en un sexto y sin luz no sube nadie.
-    이케르: 젠장. 죄송해요. 근데 우리 엄마가 7층 사시는데, 전기 없으면 아무도 못 올라가요.
+    이케르: 젠장. 죄송해요. 근데 우리 엄마가 6층 사시는데, 전기 없으면 아무도 못 올라가요.
 
 027. ÁLVARO: Explícamelo como si fuera mi padre. Despacito y con buena letra.
     알바로: 우리 아버지한테 하듯이 설명해 줘. 천천히, 또박또박.
@@ -256,7 +256,7 @@
     보스크: 눈썰미가 좋네요. 당신도 CNI에서 일합니까?
 
 081. NÚRIA: Antes me corto un brazo. Soy Núria Ballester, investigadora de seguridad informática. Estoy aquí por error.
-    누리아: 그러느니 팔을 자르겠어요. 누리아 발레스테르, 정보보안 연구자예요. 실수로 여기 있는 거예요.
+    누리아: 그러느니 팔을 자르겠어요. 누리아 바예스테르, 정보보안 연구자예요. 실수로 여기 있는 거예요.
 
 082. BOSCH: Por error, a medianoche, en la habitación de un vendedor de virus. Déu n'hi do. ¿Qué más ven?
     보스크: 실수로, 한밤중에, 바이러스 장사꾼 방에. 대단하네요. 또 뭐가 보입니까?
@@ -288,7 +288,7 @@
 091. ÁLVARO: Se lo pongo. Pero hay nombres que no puedo darle. No es que no quiera: si se los doy, mañana hay otro muerto.
     알바로: 틀어 드리죠. 근데 드릴 수 없는 이름들이 있어요. 싫어서가 아니에요. 드리면 내일 시체가 하나 더 나와요.
 
-092. BOSCH: Eso también lo dicen todos. Pero se lo voy a pasar, por una sola razón: usted ha llamado al 112 y se ha quedado. Los de su casa normalmente se van antes de que llegue yo.
+092. BOSCH: Eso también lo dicen todos. Pero esta vez se la paso, por una sola razón: usted ha llamado al 112 y se ha quedado. Los de su casa normalmente se van antes de que llegue yo.
     보스크: 그것도 다들 하는 말이죠. 그래도 이번엔 넘어가겠습니다. 이유는 하나예요. 당신은 112에 전화했고, 남았어요. 당신네 사람들은 보통 제가 오기 전에 가 버리거든요.
 
 093. ÁLVARO: Gracias, inspector. No esperaba que un mosso me lo pusiera tan fácil esta noche.
@@ -307,7 +307,7 @@
     누리아: 가토, 제발 여기서 나가자. 이 복도에 일 분만 더 있어도 그 사람 얼굴이 떠오를 것 같아.
 
 098. BOSCH: Váyanse. Y, senyora Ballester…
-    보스크: 가 보세요. 그리고, 발레스테르 씨…
+    보스크: 가 보세요. 그리고, 바예스테르 씨…
 
 099. NÚRIA: ¿Qué pasa ahora? Si me va a pedir que declare, que sea mañana, por favor.
     누리아: 또 뭐예요? 진술하라는 거면 내일 해요, 제발.
@@ -408,8 +408,8 @@
 131. NÚRIA: El código no miente; la gente, sí. Y tú hoy no me has mentido, que conste. Ni siquiera cuando te convenía.
     누리아: 코드는 거짓말 안 해. 사람은 하지. 그리고 넌 오늘 나한테 거짓말 안 했어, 기록해 둬. 그게 너한테 유리할 때조차.
 
-132. ÁLVARO: Vengo de ver a Bosch. Le he contado lo de Sáez, sin Atalaya. La autopsia dice que el golpe fue entre las diez y las once y que no se resbaló: alguien le sujetó la cabeza.
-    알바로: 보스크 만나고 왔어. 사에스 얘기는 했어, 아탈라야는 빼고. 부검 결과 머리를 맞은 건 열 시에서 열한 시 사이고, 미끄러진 게 아니래. 누가 머리를 붙잡고 있었대.
+132. ÁLVARO: Vengo de ver a Bosch. Le he contado lo de Sáez, sin Atalaya. El forense dice que el golpe fue entre las diez y las once y que no se resbaló: alguien le sujetó la cabeza.
+    알바로: 보스크 만나고 왔어. 사에스 얘기는 했어, 아탈라야는 빼고. 검시관 말로는 머리를 맞은 건 열 시에서 열한 시 사이고, 미끄러진 게 아니래. 누가 머리를 붙잡고 있었대.
 
 133. NÚRIA: Pobre Facu. Lo único que quería era vender humo y volver a Buenos Aires con la plata.
     누리아: 불쌍한 파쿠. 원한 건 그냥 허풍 좀 팔고 돈 챙겨서 부에노스아이레스로 돌아가는 거였는데.
@@ -447,4 +447,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 2부 11화 "La Fachada de la Gloria" — 금요일 새벽, 아직 짓고 있는 영광의 파사드. 오리올은 가족의 안전을 조건으로 모든 소스 코드를 내놓겠다고 한다. 그러나 그 새벽, 공사장 크레인 위에서 누군가가 조준경을 들여다보고 있다.
+- 2부 11화 "La Fachada de la Gloria" — 금요일 새벽, 아직 짓고 있는 영광의 파사드. 오리올은 가족의 안전을 조건으로 모든 소스 코드를 내놓겠다고 한다. 그러나 그 새벽, 공사장 맞은편 건물 옥상에서 누군가가 조준경을 들여다보고 있다.
