@@ -437,13 +437,13 @@
     프랭크: 일라이어스. 밥은 먹었니?
 
 141. ELIAS: There's a vending machine on the fourth floor. I looked at it with interest.
-    일라이어스: 4층에 자판기가 있어요. 관심 있게 쳐다보긴 했어요.
+    일라이어스: 4층에 자판기가 있어. 관심 있게 쳐다보긴 했어.
 
 142. FRANK: That's a no. How long did they give her?
     프랭크: 안 먹었다는 소리구나. 얼마나 받았니?
 
 143. ELIAS: Thirty months. She told the judge she made choices. No passive voice.
-    일라이어스: 30개월요. 판사한테 자기가 선택했다고 했어요. 수동태 없이.
+    일라이어스: 30개월. 판사한테 자기가 선택했다고 했어. 수동태 없이.
 
 144. FRANK: Good for her. That woman once brought me a pecan pie and lied about why. I wrote her a thank-you card. "I've often wondered which parts." Tell her I still wonder.
     프랭크: 잘했네. 그 사람이 예전에 나한테 피칸 파이를 갖고 와서 이유를 거짓말했지. 감사 카드를 써 줬어. "어느 부분인지 늘 궁금했습니다." 아직도 궁금하다고 전해 다오.

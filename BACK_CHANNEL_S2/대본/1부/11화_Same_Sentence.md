@@ -4,13 +4,13 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 11화 · 서사 기능: 1부의 '세 번째 문' · 가짜의 효력 정지
-> - 배경: 서울 주한 미국대사관 보안 회의실(2029년 11월 5일 월요일 09:00) → 같은 방(오후, 모리야마 합류) → 대사관 보안 통화실(오후, 오산으로 향하는 대통령 전용기의 캘러웨이와 통화) → 대통령실 정상회의장 옆 통역 부스(19:20~20:40, 워싱턴 레나·데이턴 프랭크와 통화, 20:00 생중계)
+> - 배경: 서울 주한 미국대사관 보안 회의실(2029년 11월 5일 월요일 09:00) → 같은 방(오후, 모리야마 합류) → 대사관 보안 통화실(오후, 오산으로 향하는 대통령 전용기의 캘러웨이와 통화) → 대통령실 정상회의장 옆 통역 부스(19:20~21:00, 워싱턴 레나·데이턴 프랭크와 통화, 20:00 생중계)
 > - 등장인물: 일라이어스 그랜트, 그레이스 윤, 사미라 하다드, 한서연 국가안보실장, 모리야마 겐지 일본 외무성 사무차관, 로버트 캘러웨이 국무장관(전화), 레나 보스(전화), 프랭크 그랜트(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1953년 정전협정 — 한서연이 "한국은 서명하지 않았다"며 '우리 위에서 맺어진 문장'을 꺼내고, 그레이스는 협정문이 한국어·중국어·영어 세 언어로 쓰여 "모두 동등하게 정본"이었다는 조항으로 '같은 문장, 각자의 단어'를 만든다. 캘러웨이가 "서명 하나로 전쟁을 끝냈다"고 하자 일라이어스가 "총성을 멈췄을 뿐 전쟁은 법적으로 끝나지 않았다"고 바로잡는다
 > - 전술 태그: [설득] [공갈] [유출] [블러핑] [세 번째 문]
-> - 이번 화의 핵심 표현: joint statement / verbatim / simultaneous interpretation / armistice / synthetic audio / "We'll consider it." / "That would be a little difficult." / equally authentic / on the record
-> - 복선/연결: 10화 그레이스의 '동시 발화' 아이디어와 4화의 3국 축어 기록 공유 → 생중계 공동 문장 · 한서연이 어젯밤 장소를 한국 언론에 흘린 사실(자국 대통령을 묶어 두려고) · 캘러웨이의 "화면 안에 서겠다"와 '장관의 구상'(배신 복선) · 카버의 방송 40분 전 대통령 합성 영상 → 생중계 뒤 효력 상실 · 평양의 "중국 의료팀과 기술 전문가" 수용 → 12화
+> - 이번 화의 핵심 표현: blackmail with good manners / verbatim / source of record / armistice / synthetic / "We'll consider it." / a little difficult / equally authentic / on the record
+> - 복선/연결: 10화 그레이스의 '동시 발화' 아이디어와 4화의 3국 축어 기록 공유 → 생중계 공동 문장 · 한서연이 어젯밤 장소를 한국 언론에 흘린 사실(자국 대통령을 묶어 두려고) · 캘러웨이의 "화면 안에 서겠다"와 '장관의 구상'(배신 복선) · 카버의 방송 46분 전(19:14) 대통령 합성 영상 → 생중계 뒤 효력 상실 · 평양의 "중국 의료팀과 기술 전문가" 수용 → 12화
 
 ---
 
@@ -35,13 +35,13 @@
     일라이어스: 그거예요. 생방송으로 한 약속은 아무도 가짜로 못 만들어요.
 
 007. HAN: Good morning. I heard your twenty-three words from the corridor, Mr. Grant. Your walls are thinner than your security officer believes.
-    한서연: 안녕하세요. 복도에서 그 스물세 단어 들었어요, 그랜트 부장관님. 이 방 벽은 보안관이 믿는 것보다 얇네요.
+    한서연: 안녕하세요. 복도에서 그 스물세 단어 들었어요, 그랜트 부장관님. 이 방 벽은 보안 담당관이 믿는 것보다 얇네요.
 
 008. ELIAS: Director Han. Thank you for coming here instead of making us come to you.
     일라이어스: 한 실장님. 저희를 부르시지 않고 직접 와 주셔서 감사합니다.
 
 009. HAN: I came because my President asked me one question last night. Will this sentence make Korea look like a country that needs permission?
-    한서연: 저희 대통령께서 어젯밤 질문을 하나 하셨거든요. 이 문장 때문에 한국이 허락을 받아야 하는 나라처럼 보이지 않겠느냐고요.
+    한서연: 제가 온 건 저희 대통령께서 어젯밤 질문을 하나 하셨기 때문이에요. 이 문장 때문에 한국이 허락을 받아야 하는 나라처럼 보이지 않겠느냐고요.
 
 010. ELIAS: What did you tell him?
     일라이어스: 뭐라고 답하셨습니까?
@@ -50,7 +50,7 @@
     한서연: 검토하겠다고 말씀드렸죠.
 
 012. GRACE: In Korean, that's a door half-open, Mr. Grant.
-    그레이스: 한국어로 그건 반쯤 열린 문이에요, 그랜트 씨.
+    그레이스: 한국어로 그건 반쯤 열린 문이에요, 부장관님.
 
 013. HAN: And don't push it. Your interpreter has learned my lines.
     한서연: 그리고 밀지 마세요. 통역관이 제 대사를 다 외웠네요.
@@ -74,7 +74,7 @@
     한서연: 보세요. 미국인들은 늘 둘 다 맞는 버전을 찾아요. 한국인들은 그중 하나가 우리한테 일어난 버전 속에서 살고요.
 
 020. GRACE: May I, Director? I think the problem is one word.
-    그레이스: 실장님, 제가 읽어 봐도 될까요? 문제는 단어 하나인 것 같아요.
+    그레이스: 실장님, 제가 말씀드려도 될까요? 문제는 단어 하나인 것 같아요.
 
 021. HAN: Go ahead.
     한서연: 해 보세요.
@@ -107,7 +107,7 @@
     사미라: 실장님, 셋이 같은 초에 말하는 거예요. 아무도 먼저 하지 않아요.
 
 031. HAN: Then my President welcomes the other two leaders, in his own building, before the sentence. Thirty seconds. Korean only.
-    한서연: 그럼 저희 대통령께서 문장 전에 자기 건물에서 두 정상을 맞이하는 인사를 하시죠. 30초. 한국어로만.
+    한서연: 그럼 저희 대통령께서 문장 전에 대통령실 주인으로서 두 정상을 맞이하는 인사를 하시죠. 30초. 한국어로만.
 
 032. ELIAS: Done.
     일라이어스: 그렇게 하죠.
@@ -130,7 +130,7 @@
 038. ELIAS: You leaked it to lock in your own boss.
     일라이어스: 자기 상관을 묶어 두려고 흘리셨군요.
 
-039. HAN: I leaked it to lock in all three. If anyone backs out now, it's in every Korean paper by morning who walked away. Consider it insurance, Mr. Grant.
+039. HAN: I leaked it to lock in all three. If anyone backs out now, every Korean paper will say by morning who walked away. Consider it insurance, Mr. Grant.
     한서연: 셋 다 묶어 두려고 흘렸어요. 지금 누가 빠지면, 내일 아침 한국 모든 신문에 누가 걸어 나갔는지 실려요. 보험이라고 생각하세요, 부장관님.
 
 040. ELIAS: I'd call it blackmail with good manners. But I can't say it isn't working.
@@ -146,7 +146,7 @@
     모리야마: 문장 읽었습니다, 그랜트 부장관님. 우아한 문장입니다. 안타깝게도 도쿄는 그중 한 부분이 조금 어렵다고 봅니다.
 
 044. GRACE: From the Gaimusho, Mr. Grant, that usually means impossible.
-    그레이스: 외무성에서 그 말은 보통 불가능하다는 뜻이에요, 그랜트 씨.
+    그레이스: 외무성에서 그 말은 보통 불가능하다는 뜻이에요, 부장관님.
 
 045. MORIYAMA: I will tell you which part. "In our own voices." My Prime Minister does not speak without a text. He will read it, but he will read it from paper.
     모리야마: 어느 부분인지 말씀드리죠. '우리 자신의 목소리로.' 저희 총리께서는 원고 없이 말씀하지 않으십니다. 읽으시긴 하겠지만, 종이를 보고 읽으실 겁니다.
@@ -218,13 +218,13 @@
     한서연: 검토하겠습니다.
 
 068. GRACE: Mr. Grant, that one was different. She dropped her voice at the end. That's a door that's already open.
-    그레이스: 그랜트 씨, 이번 건 달라요. 끝에서 목소리를 낮추셨어요. 이미 열린 문이에요.
+    그레이스: 부장관님, 이번 건 달라요. 끝에서 목소리를 낮추셨어요. 이미 열린 문이에요.
 
 069. HAN: Ms. Yoon, you are very dangerous to have in a room.
     한서연: 윤 선생님, 방에 두기엔 아주 위험한 분이네요.
 
 070. MORIYAMA: Tokyo will also consider it. In our case, it means yes by three o'clock.
-    모리야마: 도쿄도 검토하겠습니다. 우리 경우엔 3시까지 '예'라는 뜻이고요.
+    모리야마: 도쿄도 검토하겠습니다. 저희 경우엔 3시까지 '예'라는 뜻이고요.
 
 071. SAMIRA: Sir, the Secretary's calling from Air Force One. Osan at four.
     사미라: 부장관님, 장관님이 대통령 전용기에서 전화하세요. 오산 4시 착륙이에요.
@@ -377,7 +377,7 @@
     일라이어스: 순서 알아들었다고 전해 줘. 끝나고 전화할게.
 
 121. GRACE: Mr. Grant, I need you in the booth. Now, please.
-    그레이스: 그랜트 씨, 부스로 와 주세요. 지금요.
+    그레이스: 부장관님, 부스로 와 주세요. 지금요.
 
 122. ELIAS: What's wrong?
     일라이어스: 무슨 일이에요?
@@ -431,7 +431,7 @@
     일라이어스: 맞았어요?
 
 139. GRACE: Same second. Three languages, one sentence. I've been doing this for nine years, Mr. Grant, and I have never once heard three heads of government land on the same syllable.
-    그레이스: 같은 초요. 세 언어, 한 문장. 저 이 일 9년째예요, 그랜트 씨. 세 정상이 같은 음절에 착지하는 건 한 번도 들어 본 적이 없어요.
+    그레이스: 같은 초요. 세 언어, 한 문장. 저 이 일 9년째예요, 부장관님. 세 정상이 같은 음절에 착지하는 건 한 번도 들어 본 적이 없어요.
 
 140. SAMIRA: The President's own sentence. "Any doctor who goes to help the people near Yongbyon…" He said it. Word for word.
     사미라: 대통령 단독 문장이에요. "영변 인근 주민들을 도우러 가는 어떤 의사든…" 했어요. 한 글자도 안 틀리고.
@@ -448,8 +448,8 @@
 144. ELIAS: Nobody had to prove it was fake. Everyone had already heard the real one.
     일라이어스: 아무도 가짜라고 증명할 필요가 없었어. 다들 이미 진짜를 들었으니까.
 
-145. GRACE: That's what he said, Mr. Grant. And for once, it's exactly what he meant.
-    그레이스: 그게 그분이 한 말이에요, 그랜트 씨. 그리고 이번만큼은 딱 그 뜻이었어요.
+145. GRACE: Those were his words, Mr. Grant. And for once, they're exactly what he meant.
+    그레이스: 그게 그분이 한 말이에요, 부장관님. 그리고 이번만큼은 딱 그 뜻이었어요.
 
 146. SAMIRA: Mr. Deputy Secretary. KCNA. Fifty-one minutes after the broadcast. I've never seen them answer anything in under a day.
     사미라: 부장관님. 조선중앙통신이에요. 방송 51분 뒤에요. 그쪽이 하루 안에 뭔가에 답하는 건 처음 봐요.
@@ -470,18 +470,18 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **joint statement** — 공동 성명 / 이번 화에선 종이 대신 생중계로 하는 '공동 문장' (001–006)
+- **the sentence** — 종이 공동 성명(joint statement) 대신 생중계로 하는 '공동 문장' / we still don't have the sentence (001–006)
 - **We'll consider it.** — 한국어 '검토하겠습니다'. 반쯤 열린 문 / 억양이 내려가면 이미 열린 문 (011, 067–068)
-- **That would be a little difficult.** — 일본식 우회 거절. '어느 부분인지' 말해 주면 협상 여지 (043–045)
+- **a little difficult** — 일본식 우회 거절. '어느 부분인지' 말해 주면 협상 여지 (043–045)
 - **equally authentic** — (다언어 조약의) 각 언어본이 동등하게 정본 / all three texts are equally authentic (049–052)
 - **armistice** — 정전(협정). 전쟁 종료가 아닌 사격 중지 / the armistice stopped the shooting (084)
 - **blackmail with good manners** — 예의 바른 협박. 언론에 흘려 상대를 묶는 수 (040)
 - **be in the frame** — 화면(사진) 안에 들어가다, 공을 나누다 / I'm in the frame. (077)
 - **Don't be precious.** — 까다롭게(유난스럽게) 굴지 마 (077)
 - **on the record** — 공식적으로, 인용 가능하게 / Give me something on the record. (106)
-- **synthetic / authentication** — 합성 / 진위 판정 / we need ninety minutes for a full authentication (104)
-- **simultaneous interpretation** — 동시통역 / I'm going live into English and Japanese. (127–129)
-- **a mistake or a message** — 통역사가 0.5초 안에 가르는 차이 (133)
+- **synthetic / authentication** — 합성 / 진위 판정 / a full authentication takes ninety minutes (103–104)
+- **go live into…** — 생방송 동시통역(simultaneous interpretation)으로 들어가다 / I'm going live into English and Japanese. (127–129)
+- **mistake or message** — 통역사가 0.5초 안에 가르는 차이 (133)
 - **verbatim / word for word** — 글자 그대로 (140, 147)
 - **source of record** — 공식 출처, 기준 기록 (143)
 

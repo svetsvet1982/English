@@ -395,13 +395,13 @@
     프랭크: 여기 있구나. 밥은 먹었니?
 
 127. ELIAS: Vending machine popcorn with a federal inmate. She bought. Well, I bought, with a card. She chose.
-    일라이어스: 연방 수감자랑 자판기 팝콘요. 그 사람이 샀어요. 아니, 제가 카드로 샀고 그 사람이 골랐어요.
+    일라이어스: 연방 수감자랑 자판기 팝콘. 그 사람이 샀어. 아니, 내가 카드로 샀고 그 사람이 골랐어.
 
 128. FRANK: That's the most Margaret thing I've ever heard. Did you give her my message?
     프랭크: 내가 들어 본 것 중에 제일 마거릿다운 얘기다. 내 말은 전했니?
 
 129. ELIAS: She said all the good parts were yours. She said you'd know she was being generous.
-    일라이어스: 좋은 부분은 다 아버지 거였대요. 자기가 후하게 말하는 거 아실 거래요.
+    일라이어스: 좋은 부분은 다 아빠 거였대. 자기가 후하게 말하는 거 아빠는 알 거래.
 
 130. FRANK: I do. Tell her I accept. Your daughter's been pacing my kitchen since lunch.
     프랭크: 알지. 받아들인다고 전해 다오. 네 딸이 점심 이후로 내 부엌을 왔다 갔다 하고 있다.

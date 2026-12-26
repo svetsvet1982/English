@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1973년 '토요일 밤의 학살' — 캘러웨이가 "그날 밤 이긴 건 남아서 일을 한 보크"라며 버티는 쪽을 정당화한다. 일라이어스가 바로잡는다: 1987년 상원은 보크의 대법관 인준을 58 대 42로 부결했고, 사임한 리처드슨은 주영 대사와 상무장관으로 돌아왔으며, 러클스하우스도 환경보호청장으로 돌아왔다. "떠난 사람이 이름을 지켰다"
 > - 전술 태그: [공갈] [설득] [블러핑] [배신] [유출] [세 번째 문]
-> - 이번 화의 핵심 표현: Inspector General / preservation hold / subpoena / open session / public testimony / resignation / leadership PAC / consistent with / I'm not in a position to discuss… / That isn't not reading. That's writing.
+> - 이번 화의 핵심 표현: Inspector General / preserved / subpoena / open session / testify under oath / resignation / leadership PAC / consistent with / opposition research / I'm not in a position to discuss… / That isn't not reading. That's writing.
 > - 복선/연결: 10화 카버의 진술 제안(7/26 금) 이후 · 진짜 방 금고의 감찰 의뢰서(3부 8화)와 5월 17일 기록(3부 12화)이 정식 제출됨 · 감찰관실이 2027년 보고서 수령 대장(6월 볼티모어 재판 소환장으로 제출된 행정비서실 기록)을 보존 조치(일라이어스는 내용을 보지 않음) · 사미라가 '버지니아'와 '2027' 페이지를 처음으로 잇는다 · 레나가 공개 기록만으로 내일 06:00 기사 · 캘러웨이의 논리: 신념이 아니라 경력 · 일라이어스가 장관에게 처음으로 '예'("Today the answer is yes." — 두 번의 "Not yet, sir." 다음) · 시한 8월 12일 → 12화
 
 ---
@@ -161,7 +161,7 @@
     일라이어스: 장관님, 3월 5일에 대해 드릴 말씀이 있습니다.
 
 049. CALLAWAY: In a minute. First, you're going to let me tell you what Margaret told you, because I know she told you something in Alderson, and I'd rather hear my own version first.
-    캘러웨이: 잠깐. 먼저 마거릿이 너한테 한 말을 내가 말하게 해 줘. 앨더슨에서 뭔가 말했다는 건 알아. 그러니 내 버전부터 듣고 싶어.
+    캘러웨이: 잠깐. 먼저 마거릿이 자네한테 한 말을 내가 말하게 해 줘. 앨더슨에서 뭔가 말했다는 건 알아. 그러니 내 버전부터 듣고 싶어.
 
 050. ELIAS: I'm listening.
     일라이어스: 듣고 있습니다.
@@ -179,7 +179,7 @@
     일라이어스: 모든 고위 책임자가 아니었습니다. 층 하나, 일정표 하나였죠. 그 사람 거.
 
 055. CALLAWAY: And Margaret, that spring, was delivering Brazil. The next winter, the Baltics. You were there. Do you know what a deputy like that is worth to a Secretary?
-    캘러웨이: 그리고 그해 봄에 마거릿은 브라질을 가져오고 있었어. 그다음 겨울엔 발트를. 너도 거기 있었잖아. 그런 부장관이 장관한테 얼마나 값어치 있는지 알아?
+    캘러웨이: 그리고 그해 봄에 마거릿은 브라질을 가져오고 있었어. 그다음 겨울엔 발트를. 자네도 거기 있었잖아. 그런 부장관이 장관한테 얼마나 값어치 있는지 알아?
 
 056. ELIAS: I know what she was worth to you on a podium.
     일라이어스: 연단 위에서 장관님께 얼마짜리였는지는 압니다.
@@ -212,22 +212,22 @@
     캘러웨이: 명확하게 하자고 한 거야. 피고 측 변호사들은 애매한 문장을 좋아하거든.
 
 066. ELIAS: Sir, a man who didn't read a report doesn't need anyone to swear that nobody read it. That isn't not reading. That's writing.
-    일라이어스: 장관님, 보고서를 안 읽은 사람은 아무도 그걸 안 읽었다고 누가 선서해 줄 필요가 없습니다. 그건 안 읽은 게 아니에요. 쓴 거죠.
+    일라이어스: 장관님, 보고서를 안 읽은 사람이라면 아무도 그걸 안 읽었다고 누군가에게 선서시킬 필요가 없습니다. 그건 안 읽은 게 아니에요. 쓴 거죠.
 
-067. CALLAWAY: You wrote that down, didn't you. The day it happened?
+067. CALLAWAY: You wrote that down, didn't you? The day it happened?
     캘러웨이: 그거 적어 뒀지? 그날 바로?
 
 068. ELIAS: I wrote it down in May. Dated and signed. It's no longer in this building.
     일라이어스: 5월에 적었습니다. 날짜 쓰고 서명해서요. 이제 이 건물에 없습니다.
 
 069. CALLAWAY: The IG. Of course. You always did love a proper channel.
-    캘러웨이: 감찰관이군. 그렇겠지. 넌 늘 정식 경로를 좋아했어.
+    캘러웨이: 감찰관이군. 그렇겠지. 자넨 늘 정식 경로를 좋아했어.
 
 070. ELIAS: It's the only channel that doesn't need me to be believed.
     일라이어스: 제가 믿음을 얻지 않아도 되는 유일한 경로니까요.
 
 071. CALLAWAY: Let's talk about being believed. Who brought you back from a visa window in Montreal? Margaret found you. I kept you. I made you Deputy Secretary of State.
-    캘러웨이: 믿음 얘기를 해 보지. 몬트리올 비자 창구에서 널 누가 데려왔지? 마거릿이 찾았어. 난 널 지켰고. 널 국무부 부장관으로 만든 건 나야.
+    캘러웨이: 믿음 얘기를 해 보지. 몬트리올 비자 창구에서 자넬 누가 데려왔지? 마거릿이 찾았어. 난 자넬 지켰고. 자넬 국무부 부장관으로 만든 건 나야.
 
 072. ELIAS: You did. And then you paid a man to make sure nobody would believe me.
     일라이어스: 그러셨죠. 그리고 아무도 제 말을 믿지 않게 하려고 사람한테 돈을 주셨고요.
@@ -239,7 +239,7 @@
     일라이어스: 평양에 제재 완화를 약속하는 제 목소리. 걸프의 가짜 공격 명령. 제가 텍사스를 희생 구역이라고 부르는 걸 보는 제 딸. 그건 조사가 아닙니다.
 
 075. CALLAWAY: I never asked for any of that. I asked that you be doubted. What some subcontractor chose to do with that is between him and a jury.
-    캘러웨이: 난 그런 거 하나도 부탁 안 했어. 네가 의심받게 해 달라고 했지. 어떤 하청업자가 그걸로 뭘 하기로 했는지는 그 사람이랑 배심원 사이 일이야.
+    캘러웨이: 난 그런 거 하나도 부탁 안 했어. 자네가 의심받게 해 달라고 했지. 어떤 하청업자가 그걸로 뭘 하기로 했는지는 그 사람이랑 배심원 사이 일이야.
 
 076. ELIAS: Doubted.
     일라이어스: 의심받게.
@@ -281,13 +281,13 @@
     일라이어스: 발레리아는 장관님과 협상하는 게 아닙니다. 강이랑 협상하는 거죠.
 
 089. CALLAWAY: Poetry. And here's the history, since you like history. You're thinking Elliot Richardson. Everyone in this building who's about to do something brave thinks he's Elliot Richardson.
-    캘러웨이: 시로군. 그럼 역사 얘기를 하지. 너 역사 좋아하잖아. 지금 엘리엇 리처드슨 생각하고 있지. 이 건물에서 용감한 짓을 하려는 사람은 다 자기가 엘리엇 리처드슨인 줄 알아.
+    캘러웨이: 시로군. 그럼 역사 얘기를 하지. 자네 역사 좋아하잖아. 지금 엘리엇 리처드슨 생각하고 있지. 이 건물에서 용감한 짓을 하려는 사람은 다 자기가 엘리엇 리처드슨인 줄 알아.
 
 090. ELIAS: October twentieth, 1973. Nixon ordered him to fire the special prosecutor, Archibald Cox. He refused and resigned.
     일라이어스: 1973년 10월 20일. 닉슨이 그에게 특별검사 아치볼드 콕스를 해임하라고 명령했죠. 그는 거부하고 사임했습니다.
 
 091. CALLAWAY: And his deputy, Ruckelshaus, refused and walked out too. And then Robert Bork, the solicitor general, did the job. Bork stayed. Bork ran the department. Bork ended up on the court of appeals.
-    캘러웨이: 그 차관 러클스하우스도 거부하고 나갔지. 그다음에 법무차관 로버트 보크가 그 일을 했어. 보크는 남았어. 법무부를 굴렸지. 그리고 결국 연방 항소법원 판사가 됐고.
+    캘러웨이: 그 부장관 러클스하우스도 거부하고 나갔지. 그다음에 송무차관 로버트 보크가 그 일을 했어. 보크는 남았어. 법무부를 굴렸지. 그리고 결국 연방 항소법원 판사가 됐고.
 
 092. CALLAWAY: The men who resigned got a nice paragraph in a textbook. The man who stayed got a career. That's the lesson, Elias.
     캘러웨이: 사임한 사람들은 교과서에 근사한 문단 하나 얻었어. 남은 사람은 경력을 얻었고. 그게 교훈이야, 일라이어스.
@@ -308,7 +308,7 @@
     일라이어스: 저희 아버지는 더 오래 기다리셨죠. 10월마다 가르치시거든요.
 
 098. CALLAWAY: Then here's my offer, and it's a generous one. I retire in January. Health, family, a ranch in Virginia. You get the water deal with your name on it. Nora shuts the PAC down quietly.
-    캘러웨이: 그럼 내 제안을 하지. 아주 너그러운 거야. 난 1월에 은퇴해. 건강, 가족, 버지니아 목장. 넌 네 이름 붙은 물 협정을 가져. 노라는 PAC를 조용히 닫고.
+    캘러웨이: 그럼 내 제안을 하지. 아주 너그러운 거야. 난 1월에 은퇴해. 건강, 가족, 버지니아 목장. 자넨 자네 이름 붙은 물 협정을 가져. 노라는 PAC를 조용히 닫고.
 
 099. ELIAS: And the report? And March fifth?
     일라이어스: 그럼 보고서는요? 그리고 3월 5일은요?
@@ -326,7 +326,7 @@
     일라이어스: 그럼 대통령께서도 <센티널>에서 듣기 전에 장관님한테서, 선서한 상태로 다 듣고 싶어 하시겠죠.
 
 104. CALLAWAY: And if you push, here's what you become. The deputy who knifed his Secretary in the middle of a border crisis. Half the country already thinks you called Texas a sacrifice zone.
-    캘러웨이: 그리고 네가 밀어붙이면 넌 이렇게 돼. 국경 위기 한가운데서 자기 장관 등에 칼 꽂은 부장관. 이 나라 절반은 벌써 네가 텍사스를 희생 구역이라고 부른 줄 알아.
+    캘러웨이: 그리고 자네가 밀어붙이면 자넨 이렇게 돼. 국경 위기 한가운데서 자기 장관 등에 칼 꽂은 부장관. 이 나라 절반은 벌써 자네가 텍사스를 희생 구역이라고 부른 줄 알아.
 
 105. ELIAS: Then the other half will hear me say what I actually said, under oath. So will you.
     일라이어스: 그럼 나머지 절반은 제가 실제로 한 말을 선서한 채로 듣겠죠. 장관님도요.
@@ -356,13 +356,13 @@
     일라이어스: 그럼 오늘 오후에 제 사본을 들고 백악관 법률고문실로 걸어가겠습니다. 그리고 어차피 증언할 거고요. 다른 건 누가 먼저 말하느냐뿐이에요.
 
 114. CALLAWAY: I haven't told the President. You knew that.
-    캘러웨이: 대통령한텐 말 안 했어. 너도 알았지.
+    캘러웨이: 대통령한텐 말 안 했어. 자네도 알았지.
 
 115. ELIAS: You never call him at night, sir. You make him wait for the morning.
     일라이어스: 장관님은 대통령께 밤에 전화 안 하시잖아요. 늘 아침까지 기다리게 하시죠.
 
 116. CALLAWAY: You'll go too, you know. They never keep the man who opened the door.
-    캘러웨이: 너도 나가게 될 거야, 알지? 문을 연 사람은 절대 안 남겨 둬.
+    캘러웨이: 자네도 나가게 될 거야, 알지? 문을 연 사람은 절대 안 남겨 둬.
 
 117. ELIAS: I know, sir. I've never wanted the chair.
     일라이어스: 압니다, 장관님. 그 의자를 원한 적 없습니다.
@@ -383,13 +383,13 @@
     캘러웨이: 그땐 너그러웠던 거지. 나갈 때 문 닫아.
 
 123. ROSIE: You're on the steps. You said the boring way, Dad, and the boring way doesn't include waiting for me on the steps.
-    로지: 계단에 서 있네. 아빠가 지루한 방식으로 하자며. 그 지루한 방식엔 계단에서 나 기다리는 거 없어.
+    로지: 계단에 서 있네. 아빠가 지루한 방법으로 하자며. 그 지루한 방법엔 계단에서 나 기다리는 거 없어.
 
 124. ELIAS: I'm not waiting for you. I'm standing near a building I happen to work in.
     일라이어스: 너 기다리는 거 아니야. 마침 내가 일하는 건물 근처에 서 있는 거지.
 
-125. ROSIE: Everybody in the intern lounge is saying the Sentinel's running something big tomorrow. About seventh floor.
-    로지: 인턴 휴게실에서 다들 <센티널>이 내일 뭔가 큰 걸 낸대. 7층 얘기래.
+125. ROSIE: Everybody in the intern lounge is saying the Sentinel's running something big tomorrow. About the seventh floor.
+    로지: 인턴 휴게실에서 다들 그러는데, <센티널>이 내일 뭔가 큰 걸 낸대. 7층 얘기래.
 
 126. ELIAS: The intern lounge is better informed than the Operations Center.
     일라이어스: 인턴 휴게실이 상황실보다 정보가 빠르네.
@@ -400,8 +400,8 @@
 128. ELIAS: It's not about me. Tomorrow, some people will say it is.
     일라이어스: 내 얘기 아니야. 내일 몇몇 사람들은 그렇다고 하겠지만.
 
-129. ROSIE: In July, I watched you call Texas a sacrifice zone, and for a whole lunch hour I believed it.
-    로지: 7월에 아빠가 텍사스를 희생 구역이라고 부르는 걸 봤는데, 점심시간 내내 그걸 믿었어.
+129. ROSIE: Three weeks ago, I watched you call Texas a sacrifice zone, and for a whole lunch hour I believed it.
+    로지: 3주 전에 아빠가 텍사스를 희생 구역이라고 부르는 걸 봤는데, 점심시간 내내 그걸 믿었어.
 
 130. ELIAS: A lunch hour is a long time.
     일라이어스: 점심시간이면 긴 시간이네.
@@ -430,41 +430,41 @@
 138. ELIAS: It's the only one that's never failed. Go. Your supervisor is watching.
     일라이어스: 한 번도 실패한 적 없는 유일한 전략이지. 가. 담당자가 보고 있다.
 
-139. FRANK: Elias? You're walking. I can hear traffic. Is this a walking-call or a sitting-down call?
+139. FRANK: Elias? You're walking. I can hear traffic. Is this a walking call or a sitting-down call?
     프랭크: 일라이어스? 걷고 있구나. 차 소리가 들려. 걸으면서 하는 전화냐, 앉아서 해야 하는 전화냐?
 
 140. ELIAS: A walking call, Dad. I told my boss about Elliot Richardson today.
-    일라이어스: 걸으면서 하는 거예요, 아빠. 오늘 우리 상사한테 엘리엇 리처드슨 얘기를 했어요.
+    일라이어스: 걸으면서 하는 거야, 아빠. 오늘 우리 상사한테 엘리엇 리처드슨 얘기를 했어.
 
 141. FRANK: Ah. October twentieth, 1973. I was twenty years old, eating cereal in front of the television for dinner, and my father yelled at the screen for an hour.
     프랭크: 아. 1973년 10월 20일. 난 스무 살이었고, 저녁으로 텔레비전 앞에서 시리얼을 먹고 있었지. 우리 아버지는 한 시간 동안 화면에 대고 소리를 질렀고.
 
 142. ELIAS: At Nixon?
-    일라이어스: 닉슨한테요?
+    일라이어스: 닉슨한테?
 
 143. FRANK: At Richardson. He said a man doesn't quit in a war. Two weeks later, he said Richardson was the only grown-up in Washington. He never admitted changing his mind.
     프랭크: 리처드슨한테. 전쟁 중에 사내는 그만두는 게 아니라고. 2주 뒤엔 리처드슨이 워싱턴에서 유일한 어른이라고 하더라. 생각 바꿨다는 건 끝까지 인정 안 했지만.
 
 144. ELIAS: My boss said the man who stayed got the career.
-    일라이어스: 우리 상사는 남은 사람이 경력을 얻었다고 하더라고요.
+    일라이어스: 우리 상사는 남은 사람이 경력을 얻었다고 하더라.
 
 145. FRANK: Your boss is right. And the men who left got the paragraph in my lesson plan. I've taught that paragraph for forty years. I never once taught the career.
-    프랭크: 네 상사 말이 맞아. 그리고 떠난 사람들은 내 수업 계획서의 문단을 얻었지. 그 문단을 40년 동안 가르쳤다. 그 경력은 한 번도 안 가르쳤고.
+    프랭크: 네 상사 말이 맞아. 그리고 떠난 사람들은 내 수업 계획안의 문단을 얻었지. 그 문단을 40년 동안 가르쳤다. 그 경력은 한 번도 안 가르쳤고.
 
 146. ELIAS: Dad, I might be leaving too. Not tomorrow. Soon.
-    일라이어스: 아빠, 나도 그만둘지 몰라요. 내일은 아니고. 곧.
+    일라이어스: 아빠, 나도 그만둘지 몰라. 내일은 아니고. 곧.
 
 147. FRANK: Then leave the way Richardson did. With one paragraph, and your own reasons. Don't let anybody write it for you.
     프랭크: 그럼 리처드슨처럼 떠나라. 한 문단으로, 네 이유를 갖고. 아무한테도 대신 쓰게 하지 말고.
 
 148. ELIAS: That's what I told my boss.
-    일라이어스: 그게 제가 상사한테 한 말이에요.
+    일라이어스: 그게 내가 상사한테 한 말이야.
 
 149. FRANK: Then you've been listening for forty years too. Now, before you hang up, I have a question, and I know you're expecting it.
     프랭크: 그럼 너도 40년 동안 듣고 있었던 거구나. 자, 끊기 전에 질문 하나 하자. 무슨 질문인지 알지.
 
 150. ELIAS: I ate, Dad. Half a sandwich, standing up, in a very nice office.
-    일라이어스: 먹었어요, 아빠. 샌드위치 반쪽, 서서, 아주 좋은 사무실에서.
+    일라이어스: 먹었어, 아빠. 샌드위치 반쪽, 서서, 아주 좋은 사무실에서.
 
 ---
 
@@ -481,13 +481,13 @@
 - **opposition research** — 상대 진영 뒷조사 / 캘러웨이의 축소 화법 (073)
 - **I'm not in a position to discuss…** — 말할 수 없음을 알리는 공식 문형, 건물 안에선 '예'로 읽힘 (080–081)
 - **open session** — 공개 회의 / 청문회의 마이크 (109)
-- **public testimony** — 공개 증언 / '조용한 사임'에 붙은 조건 (109–111)
+- **testify in open session… under oath** — 공개 회의에서 선서하고 증언하다 / '조용한 사임'에 붙은 조건 (109–111)
 - **resignation** — 한 문단짜리 사직서, 자기 말로 (107, 147)
 - **a walking call / a sitting-down call** — 프랭크식 전화 분류 (139)
 
 ## 역사 노트 (낭독하지 않음)
 
-- 1973년 10월 20일 토요일, 닉슨 대통령은 워터게이트 특별검사 아치볼드 콕스가 백악관 녹음테이프 제출을 고집하자 그를 해임하라고 명령했다. 엘리엇 리처드슨 법무장관은 거부하고 사임했고, 윌리엄 러클스하우스 법무차관도 거부하고 물러났다(사임인지 해임인지는 기록에 따라 다르게 서술된다). 법무부 서열 3위인 로버트 보크 송무차관(solicitor general)이 장관 대행으로 콕스를 해임했다. 이른바 '토요일 밤의 학살'이다.
+- 1973년 10월 20일 토요일, 닉슨 대통령은 워터게이트 특별검사 아치볼드 콕스가 백악관 녹음테이프 제출을 고집하자 그를 해임하라고 명령했다. 엘리엇 리처드슨 법무장관은 거부하고 사임했고, 윌리엄 러클스하우스 법무부 부장관도 거부하고 물러났다(사임인지 해임인지는 기록에 따라 다르게 서술된다). 법무부 서열 3위인 로버트 보크 송무차관(solicitor general)이 장관 대행으로 콕스를 해임했다. 이른바 '토요일 밤의 학살'이다.
 - 여론이 들끓었고 하원에서 탄핵 논의가 본격화됐다. 후임 특별검사 레온 자워스키가 수사를 이어 갔고, 닉슨은 1974년 8월 사임했다.
 - 보크는 1982년 D.C. 연방 항소법원 판사가 되었고, 1987년 레이건 대통령이 대법관으로 지명했으나 상원은 58 대 42로 인준을 부결했다. 리처드슨은 이후 주영 대사(1975)와 상무장관(1976)으로 공직에 돌아왔고, 러클스하우스는 1983년 환경보호청장으로 다시 기용되었다.
 - 극 중 활용: 캘러웨이는 "남은 사람이 경력을 얻었다"며 버티기를 정당화한다. 일라이어스는 이야기의 끝(1987년 부결, 리처드슨과 러클스하우스의 귀환)으로 "떠난 사람들이 이름을 지켰다"고 받아친다. 프랭크는 리처드슨처럼 '한 문단, 자기 이유'로 떠나라고 한다.

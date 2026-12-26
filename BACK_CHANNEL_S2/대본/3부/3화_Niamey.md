@@ -404,25 +404,25 @@
     프랭크: 일라이어스. 여긴 오후고 거긴 밤인데, 어느 쪽이든 넌 안 먹었을 것 같구나.
 
 130. ELIAS: Three glasses of tea, Dad. Very strong. A colonel poured them.
-    일라이어스: 차 세 잔요, 아버지. 아주 진한 거. 대령이 따라 줬어요.
+    일라이어스: 차 세 잔, 아빠. 아주 진한 거. 대령이 따라 줬어.
 
 131. FRANK: Tea isn't dinner. Where are you sitting?
     프랭크: 차는 저녁이 아니다. 지금 어디 앉아 있니?
 
 132. ELIAS: On a terrace over the Niger River. There's a bridge with Kennedy's name on it, and the water's lower than it should be.
-    일라이어스: 니제르강 위 테라스요. 케네디 이름 붙은 다리가 있고, 강물이 원래보다 낮아요.
+    일라이어스: 니제르강 위 테라스. 케네디 이름 붙은 다리가 있고, 강물이 원래보다 낮아.
 
 133. FRANK: Kennedy. In 1960 I was seven, and the Congo was the first country in Africa I ever heard of. On the radio, at dinner. My mother said it like it was a storm coming.
     프랭크: 케네디라. 1960년에 난 일곱 살이었는데, 콩고가 내가 처음 들어 본 아프리카 나라였어. 저녁 먹다가 라디오에서. 우리 엄마가 폭풍이라도 오는 것처럼 말하더라.
 
 134. ELIAS: The colonel brought up Lumumba today. He said we poisoned him.
-    일라이어스: 오늘 대령이 루뭄바 얘기를 꺼냈어요. 우리가 독살했다고요.
+    일라이어스: 오늘 대령이 루뭄바 얘기를 꺼냈어. 우리가 독살했다고.
 
 135. FRANK: And you corrected him, and then you admitted the worst part anyway.
     프랭크: 그리고 넌 바로잡았고, 그래도 제일 나쁜 부분은 인정했겠지.
 
 136. ELIAS: How did you know?
-    일라이어스: 어떻게 아셨어요?
+    일라이어스: 어떻게 알았어?
 
 137. FRANK: Because I raised you. Correct the facts, keep the shame. Rosie's here. She has news that isn't news yet.
     프랭크: 내가 키웠으니까. 사실은 바로잡고, 부끄러움은 간직해라. 로지 여기 있다. 아직 소식이 아닌 소식이 있대.
