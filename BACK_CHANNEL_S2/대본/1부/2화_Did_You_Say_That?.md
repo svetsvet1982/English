@@ -214,7 +214,7 @@
 066. SAMIRA: Same words, different temperature.
     사미라: 같은 말인데 온도가 다르네요.
 
-067. GRACE: That's what she said. It's not what she meant. That's most of my job, honestly.
+067. GRACE: Those were her words. It's not what she meant. That's most of my job, honestly.
     그레이스: 그게 그분이 한 말이에요. 뜻은 그게 아니고요. 솔직히 제 일의 대부분이 그거예요.
 
 068. ELIAS: Then help me answer what she meant, not what she said.
