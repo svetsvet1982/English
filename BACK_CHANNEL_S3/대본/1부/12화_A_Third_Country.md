@@ -10,7 +10,8 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 캐나다 작전 (1979~80) — 루이자가 "결국 CIA가 구했고 캐나다는 집만 빌려줬다"고 하자, 나디아가 캐나다 외교관들이 여섯 명을 석 달 가까이 숨기고 캐나다 여권을 내준 사실로 반박한다. "Canada has done your dirty work before."
 > - 전술 태그: [설득] [비밀] [거짓말] [배신]
-> - 이번 화의 핵심 표현: a third country / mutual legal assistance / sending order / chain of custody / non-refoulement / regret vs. apologize / Canada has done your dirty work before. / It's just a picture.
+> - 영사 업무 장면: B-2 비자 인터뷰와 승인(아이티 출신 캐나다 영주권자) · 증인 특별 가석방(significant public benefit parole) 제안 전달 · 뉘앙스 장면: "regret" vs "apologize" (088~091)
+> - 이번 화의 핵심 표현: by video link / mutual legal assistance / sending order / chain of custody / non-refoulement / regret vs. apologize / Canada has done your dirty work before. / It's just a picture.
 > - 복선/연결: 11화 첫 반대 전문 → 12/22 정책기획실 접수 확인 · 워싱턴의 '증인 가석방' 제안을 루이자가 거절 · 휴대전화 원본(4화부터 봉인)이 캐나다 법무부로 → 브라질 연방경찰(화상 증언은 4부 8화) · 인터폴 적색수배 3조 위반으로 삭제(5화 이의 제기의 결과) · 루이자의 새 주소 쪽지(허치슨 거리 5120번지 2호)가 비자과 금고로 → 피에르뤽이 사진을 찍음(2부 배신, 4부 6화 자백 "루이자의 주소")
 
 ---
@@ -57,7 +58,7 @@
     일라이어스: 새해 전에요. 메리 크리스마스, 루아 씨.
 
 014. PIERRE-LUC: Look at you. Approving people. It's almost like you're in a good mood.
-    피에르뤽: 이것 좀 봐. 사람을 승인하시네. 기분 좋으신 것 같잖아요.
+    피에르뤽: 이것 좀 보세요. 사람을 승인하시네. 기분 좋으신 것 같잖아요.
 
 015. ELIAS: It's Christmas. I'm allowed one. Your phone's buzzing again.
     일라이어스: 크리스마스잖아. 하나는 봐줘야지. 네 폰 또 울린다.
@@ -69,7 +70,7 @@
     일라이어스: 사람한테만 걸어. 승률은 별로야.
 
 018. PIERRE-LUC: Same. Except my people are the Canadiens, and they lose in overtime.
-    피에르뤽: 저도요. 근데 제 사람들은 카나디앵스고, 걔들은 연장에서 져요.
+    피에르뤽: 저도요. 근데 제 사람들은 카나디앵이고, 걔들은 연장에서 져요.
 
 019. GLORIA: Elias, a word. Pierre-Luc, take the window. Smile at people. It's Christmas.
     글로리아: 일라이어스, 잠깐 얘기 좀. 피에르뤽, 창구 맡아요. 사람들한테 웃어 주고. 크리스마스잖아요.
@@ -83,8 +84,8 @@
 022. GLORIA: The second one is about Ms. Prado. Washington would like to "facilitate her travel" to the United States as a witness. Significant public benefit parole. Lawyers, protection, a hotel in Virginia.
     글로리아: 두 번째는 프라두 씨 건이에요. 워싱턴이 증인 자격으로 그녀의 미국행을 '원활하게 해 주고' 싶대요. 공익 목적 특별 가석방. 변호사, 신변 보호, 버지니아의 호텔까지.
 
-023. ELIAS: The same Washington that expedited a visa for the man who broke into her apartment last week.
-    일라이어스: 지난주에 그녀의 아파트에 침입한 남자 비자를 신속 처리해 준 그 워싱턴이요.
+023. ELIAS: The same Washington that expedited a visa for the man who broke into what he thought was her apartment last week.
+    일라이어스: 지난주에 그녀 집인 줄 알고 아파트에 침입한 남자의 비자를 신속 처리해 준 그 워싱턴이요.
 
 024. GLORIA: Different offices, same building. I'm required to pass it on. I'm not required to recommend it.
     글로리아: 사무실은 다르고 건물은 같죠. 전달은 해야 해요. 추천할 의무는 없고요.
@@ -99,7 +100,7 @@
     누르: 자타르, 아니면 치즈?
 
 028. ELIAS: Whatever means I wasn't here.
-    일라이어스: 내가 여기 없었다는 뜻이 되는 걸로요.
+    일라이어스: 내가 여기 없었던 걸로 해 주는 쪽으로요.
 
 029. NOUR: Za'atar, and there's a bûche de Noël in the back that nobody ordered. Eat it before I do.
     누르: 자타르. 그리고 뒷방에 아무도 주문 안 한 크리스마스 통나무 케이크가 있어요. 내가 먹기 전에 먹어요.
@@ -129,7 +130,7 @@
     나디아: 브라질리아요. 연방경찰은 당신이 귀국해서 협력자 합의에 따라 직접 증언하길 바라요. 아나 캄푸스 쪽에선 신변 안전을 보장하겠대요.
 
 038. LUISA: The federal government guarantees. The state judge who signed my arrest warrant doesn't work for the federal government. He works for the senator's friends.
-    루이자: 연방 정부가 보장한다고요. 내 체포영장에 서명한 주 판사는 연방 정부 사람이 아니에요. 의원님 친구들 사람이지.
+    루이자: 연방 정부가 보장한다고요. 내 체포영장에 서명한 주 판사는 연방 정부 사람이 아니에요. 그 상원의원 친구들 사람이고요.
 
 039. NADIA: The warrant is still live. If you land in São Paulo, a state police officer could be waiting at the gate before anybody from Brasília reaches the airport.
     나디아: 영장은 아직 살아 있어요. 상파울루에 내리면 브라질리아 사람이 공항에 닿기도 전에 주 경찰관이 게이트에서 기다리고 있을 수 있어요.
@@ -471,7 +472,7 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **a third country** — 제3국. 양자 대립에서 벗어난 제3의 장소·관할 (043~049)
+- **a third country** (화 제목) — 제3국. 양자 대립에서 벗어난 제3의 장소·관할. 대본에서는 "Not ours, not theirs. A country next door…"로 풀어 말함 (124)
 - **mutual legal assistance (MLAT)** — 형사사법공조. 조약에 따라 한 나라가 다른 나라에 증거 수집을 요청하는 절차 (043, 092)
 - **by video link** — 화상 연결로 (증언하다) (043~045, 092)
 - **sending order** — (캐나다 공조법상) 수집한 증거를 외국으로 보내라는 법원 명령 (047, 104)

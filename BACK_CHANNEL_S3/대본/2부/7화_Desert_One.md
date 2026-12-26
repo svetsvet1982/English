@@ -117,7 +117,7 @@
     누르: 자타르, 아니면 치즈?
 
 034. ELIAS: Whatever means I wasn't here.
-    일라이어스: 내가 여기 없었다는 뜻이 되는 거로.
+    일라이어스: 내가 여기 없었다는 뜻이 되는 걸로요.
 
 035. NOUR: Your friend's in the back. Cheese again.
     누르: 친구분 안쪽에 계세요. 또 치즈 시키셨어요.

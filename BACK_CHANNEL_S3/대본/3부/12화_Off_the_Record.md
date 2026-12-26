@@ -36,8 +36,8 @@
 006. ELIAS: Morning, Mr. Quiñónez. What's in Miami that can't wait until next year?
     일라이어스: 안녕하세요, 키뇨네스 씨. 마이애미에 내년까지 못 기다릴 무슨 일이 있죠?
 
-007. WILMER: My mother. She turns seventy on the twelfth. My brother is coming from Manta, and my sister from Guayaquil. We haven't all been in one room since 2019.
-    윌메르: 어머니요. 12일에 일흔이 되세요. 형은 만타에서, 누나는 과야킬에서 와요. 2019년 이후로 다 같이 한 방에 모인 적이 없어요.
+007. WILMER: My mother. She turns seventy on the twelfth. My sister is coming from Guayaquil. My brother will be at sea, so it's the rest of us.
+    윌메르: 어머니요. 12일에 일흔이 되세요. 누나는 과야킬에서 와요. 형은 바다에 나가 있을 거라, 나머지 식구끼리 모여요.
 
 008. ELIAS: And here in Montreal, what do you do for a living?
     일라이어스: 그럼 여기 몬트리올에선 무슨 일을 하세요?
@@ -90,8 +90,8 @@
 024. ELIAS: And the fee again. I'm sorry. It's the one thing at this window that never gets refused.
     일라이어스: 수수료도 또요. 죄송해요. 이 창구에서 절대 거절 안 당하는 건 그것뿐이에요.
 
-025. WILMER: My brother's boat leaves Manta in September. Two months out on the water. I wanted us all together before he goes.
-    윌메르: 형 배가 9월에 만타에서 떠나요. 두 달 동안 바다에 나가요. 형이 가기 전에 다 같이 모이고 싶었어요.
+025. WILMER: My brother's boat leaves Manta in September. Two months out on the water. If I can't be there, my mother has only my sister.
+    윌메르: 형 배가 9월에 만타에서 떠나요. 두 달 동안 바다에 있어요. 제가 못 가면 어머니 곁엔 누나뿐이에요.
 
 026. ELIAS: Then call him tonight, before he sails. A refusal stamp doesn't stop phones.
     일라이어스: 그럼 형님 떠나기 전에 오늘 밤 전화하세요. 거절 도장은 전화까진 못 막아요.
@@ -364,7 +364,7 @@
     일라이어스: 몰라. 그게 날 잠 못 들게 하는 부분이야.
 
 116. FRANK: Then keep the room open, and keep one eye on the door. Eat something green.
-    프랭크: 그럼 교실은 열어 두고, 한 눈은 문에 둬라. 푸른 거 좀 먹고.
+    프랭크: 그럼 교실은 열어 두고, 한쪽 눈은 문에 둬라. 푸른 거 좀 먹고.
 
 117. CARVER: You're late, Pierre-Luc, and you smell like a Lebanese café. Get in. The canal is lovely in the rain, and nobody walks along it at ten.
     카버: 늦었네요, 피에르뤽. 그리고 레바논 카페 냄새가 나요. 타요. 비 오는 운하는 근사하고, 열 시엔 여길 걷는 사람이 없거든요.
@@ -439,7 +439,7 @@
     피에르뤽: 제가 싫다고 하면요?
 
 141. CARVER: Then I'd be very sad. I keep receipts, you see. December, February, March, every Friday morning since. I'm sentimental that way. And local contracts at the consulate are renewed in October.
-    카버: 그럼 아주 슬프겠죠. 난 영수증을 모아 두거든요. 12월, 2월, 3월, 그 뒤로 매주 금요일 아침. 그런 데선 감상적이에요. 그리고 영사관 현지 직원 계약은 10월에 갱신되죠.
+    카버: 그럼 아주 슬프겠죠. 난 영수증을 모아 두거든요. 12월, 2월, 3월, 그 뒤로 매주 금요일 아침. 내가 그런 쪽으론 감상적이라서요. 그리고 영사관 현지 직원 계약은 10월에 갱신되죠.
 
 142. PIERRE-LUC: That's blackmail.
     피에르뤽: 그건 협박이잖아요.

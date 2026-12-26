@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 딥 스로트와 워터게이트 (1972~74) — 일라이어스가 "딥 스로트는 '돈을 따라가라'고 했다"고 하자 레나가 그건 영화 대사이고 마크 펠트는 실제로 그 말을 하지 않았다고 바로잡는다. 레나는 펠트가 후버 사후 국장 자리에서 밀려난 원한을 품었지만 워터게이트에 대해선 옳았다며 "취재원의 동기는 사실을 거짓으로 만들지 않는다"고 맞서고, 일라이어스는 "사실은 당신에게 준 선물, 타이밍은 다른 누군가에게 준 선물"이라고 받아친다. 로슬린 지하 주차장·빨간 깃발 화분·신문 20쪽의 시계, 2005년 본인 공개까지가 대화의 재료가 된다
 > - 전술 태그: [거짓말] [설득] [유출] [블러핑] [비밀]
-> - 이번 화의 핵심 표현: two envelopes / on background / a failed contact / prisoner exchange / intermediary / inspector general / counsel present / postponed until after the holidays / Nobody goes first. / Your word has no letterhead.
+> - 이번 화의 핵심 표현: two envelopes / sit on a story / a failed contact / prisoner exchange / give first / inspector general / counsel present / postponed until after Nowruz / Nobody goes first. / Your word has no letterhead.
 > - 영사 업무 장면: 누르의 조카 지아드 칼릴의 F-1 학생비자 인터뷰(I-20, SEVIS 수수료, 재정, 귀국 연고 → 승인, 006~011) · 워싱턴의 외출 서명부 사본 요청(019~023) · 뉘앙스 장면: "That's interesting"의 두 가지 뜻을 일라이어스가 되물음(127~128) · 이란 외무부의 "두고 보자(we will see)"는 연휴 뒤 '높은 사람이 좋은 소식을 기다리기로 했다'(103) · 감시자의 미소 = '연기'(094~095)
 > - 복선/연결: 10화 기사 → 레나의 취재원 봉투(3/8 현금 퀵서비스, 포스트잇 "They plan to sign before the end of the month.") · 일라이어스의 가짜 '실패한 접촉' 보고서 → 레나는 싣지 않지만 이란 대표부에 확인 전화 → 캄란 귀국 연기(노루즈·시즈다 베다르 4/2 이후) · 일라이어스의 약속 "Nobody goes first."(→12화, 시즌 2 "그해 4월에 약속을 지킨 사람") · 4화·7화의 눈 불평이 셔브룩 거리 호텔 앞에서 다시(시즌 2 "I told you so outside a hotel on Sherbrooke Street") · 일라이어스가 서명부에 '점심'만 적고 날짜를 아무에게도 말하지 않음 → 카버가 피에르뤽에게 '날짜'를 요구 · 워싱턴의 서명부 요청·줄리아의 "counsel present" → 12화 감찰 통보
 
@@ -33,7 +33,7 @@
 005. ELIAS: That sounds like Nour. What are you applying for, Mr. Khalil?
     일라이어스: 누르답네요. 뭘 신청하시죠, 칼릴 씨?
 
-006. ZIAD: An F-1. A summer session at Boston University. Six weeks, water engineering. Here is my I-20 and the SEVIS fee receipt.
+006. ZIAD: An F-1. A summer session at Boston University. Six weeks, water engineering. Here are my I-20 and the SEVIS fee receipt.
     지아드: F-1이요. 보스턴대 여름 학기요. 6주짜리 수자원 공학 과정이에요. 여기 I-20이랑 SEVIS 수수료 영수증요.
 
 007. ELIAS: Who pays for Boston?
@@ -118,7 +118,7 @@
     레나: 그랜트 씨. 레이건 공항에서 7시 비행기 타고 왔어요. 아무나 만나러 비행기 안 타요.
 
 034. ELIAS: You don't fly for me either. You fly for the second story.
-    일라이어스: 나 때문에 탄 것도 아니죠. 두 번째 기사 때문에 탔지.
+    일라이어스: 나 때문에 탄 것도 아니죠. 두 번째 기사 때문에 탔죠.
 
 035. LENA: There may not be a second story. That's why I'm here. Sit down.
     레나: 두 번째 기사는 없을 수도 있어요. 그래서 온 거예요. 앉아요.
@@ -154,7 +154,7 @@
     레나: 열흘 동안 붙들고 확인하던 중이었어요. 그 한 줄은 더 붙들고 있으면 이미 끝난 일에 대한 기사가 된다고 말하고 있었죠.
 
 046. ELIAS: Lena, listen to what you just said. Your source didn't want a story. He wanted a date.
-    일라이어스: 레나, 방금 한 말을 들어 봐요. 당신 취재원은 기사를 원한 게 아니에요. 날짜를 원했지.
+    일라이어스: 레나, 방금 한 말을 들어 봐요. 당신 취재원은 기사를 원한 게 아니에요. 날짜를 원한 거죠.
 
 047. LENA: Every source wants something. Deep Throat wanted to be director of the FBI.
     레나: 취재원은 다 뭔가를 원해요. 딥 스로트는 FBI 국장이 되고 싶었고요.
@@ -213,7 +213,7 @@
 065. LENA: Fine. You've made me uncomfortable. That's a skill. Now open yours.
     레나: 좋아요. 날 불편하게 만들었네요. 그것도 재주죠. 이제 당신 걸 열어요.
 
-066. ELIAS: It's a readout of my last meeting with the counsellor. March eleventh. He rejected an American proposal for a prisoner exchange and told me Iran doesn't negotiate through visa clerks.
+066. ELIAS: It's a readout of my last meeting with the counselor. March eleventh. He rejected an American proposal for a prisoner exchange and told me Iran doesn't negotiate through visa clerks.
     일라이어스: 그 참사관과의 마지막 만남 보고서예요. 3월 11일. 그가 미국의 수감자 교환 제안을 거절했고, 이란은 비자 직원을 통해 협상하지 않는다고 말했죠.
 
 067. LENA: A failed contact.
@@ -235,7 +235,7 @@
     일라이어스: 누르는 모두와 얘기하고 아무것도 기억 못 해요.
 
 073. LENA: Nour remembers everything and forgives nobody. Men don't walk away from a negotiation at five in the morning. They stay because it's working.
-    레나: 누르는 다 기억하고 아무도 용서 안 해요. 새벽 다섯 시에 협상에서 걸어 나가는 사람은 없어요. 잘되고 있으니까 남아 있는 거지.
+    레나: 누르는 다 기억하고 아무도 용서 안 해요. 새벽 다섯 시에 협상에서 걸어 나가는 사람은 없어요. 잘되고 있으니까 남아 있는 거죠.
 
 074. ELIAS: You won't print it.
     일라이어스: 안 실을 거군요.
@@ -321,8 +321,8 @@
 101. KAMRAN: Still there in the mornings. But since this afternoon, the driver reads his newspaper instead of watching the gate. In my country, that is how you learn that a decision has been postponed.
     캄란: 아침마다 아직 있어요. 그런데 오늘 오후부터 운전석 남자가 교문 대신 신문을 봐요. 우리나라에선 그렇게 결정이 미뤄졌다는 걸 알게 되죠.
 
-102. ELIAS: When is that?
-    일라이어스: 그게 언제예요?
+102. ELIAS: When is Sizdah Bedar?
+    일라이어스: 시즈다 베다르가 언제예요?
 
 103. KAMRAN: April second. After that, my ambassador says, "we will see." In my ministry, "we will see" after the holidays means somebody senior has decided to wait for good news.
     캄란: 4월 2일요. 그 뒤엔 대사 말로는 "두고 보자"래요. 우리 외무부에서 연휴 끝나고 하는 "두고 보자"는, 높은 누군가가 좋은 소식을 기다리기로 했다는 뜻이에요.
@@ -481,7 +481,7 @@
 - **The facts were his gift to you. The timing was his gift to somebody else.** — 이번 화의 핵심 문장 (058)
 - **a failed contact** — 실패한 접촉. 일라이어스가 지어낸 '망신' 이야기 (066~068)
 - **Do what you'd do with any tip.** — 다른 제보처럼 처리해라 = 확인 전화를 걸어라 (076~078)
-- **postponed until after the holidays** — 연휴 뒤로 연기. 이란에선 노루즈(3월 20일 무렵)부터 시즈다 베다르(13일째)까지 큰 결정을 미룬다 (099~103)
+- **postponed until after Nowruz / after the holidays** — 노루즈 뒤로, 연휴 뒤로 연기. 이란에선 노루즈(3월 20일 무렵)부터 시즈다 베다르(13일째)까지 큰 결정을 미룬다 (099~103)
 - **give first** — 먼저 내주다. 교환 협상에서 누가 먼저 움직이느냐의 체면 문제 (111~112)
 - **Nobody goes first. You have my word.** — 일라이어스의 약속(→12화) (114)
 - **Your word has no letterhead.** — 당신 말엔 공식 직인이 없다 / "That's why I keep it." (115~116)

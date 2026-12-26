@@ -183,7 +183,7 @@
     누르: 자타르, 아니면 치즈?
 
 056. PARISA: Whatever means I wasn't here.
-    파리사: 내가 여기 없었다는 뜻이 되는 거로요.
+    파리사: 내가 여기 없었다는 뜻이 되는 걸로요.
 
 057. NOUR: She learns fast. I like her better than you.
     누르: 이분 빨리 배우시네. 그쪽보다 이분이 더 좋아요.

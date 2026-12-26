@@ -333,7 +333,7 @@
     누르: 자타르, 아니면 치즈?
 
 106. ELIAS: Whatever means I wasn't here.
-    일라이어스: 내가 여기 없었다는 뜻이 되는 거로.
+    일라이어스: 내가 여기 없었다는 뜻이 되는 걸로요.
 
 107. NOUR: Then you weren't here, and neither was she. Back room. She brought her own tea, which is an insult.
     누르: 그럼 안 계신 거고, 그분도 안 계신 거예요. 안쪽 방. 자기 차를 가져오셨는데, 그건 모욕이에요.

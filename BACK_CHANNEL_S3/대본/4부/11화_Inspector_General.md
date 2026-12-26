@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 하이럼 빙엄 4세(1940~41 마르세유, 2006년 우표) — 글로리아가 2006년에 산 '뛰어난 미국 외교관' 우표 한 장을 일라이어스에게 준다. 피에르뤽이 "샤갈을 구해서 훈장을 받은 사람"이라고 잘못 말하자, 일라이어스와 글로리아가 바로잡는다. 훈장이 아니라 부에노스아이레스 전출, 승진 누락, 1945년 퇴직, 1988년 사망, 2002년 사후 반대 의견상, 2006년 우표. 나중에 프랭크는 "우표가 해피엔딩이 아니라 빠져나간 사람들이 해피엔딩"이라고 말한다
 > - 전술 태그: [설득] [비밀] [유출] [블러핑]
-> - 이번 화의 핵심 표현: Convention refugee / protected person / refugee travel document / substantiated in part / not substantiated / conduct outside the scope of assigned duties / letter of caution / responsive documents / cooperating witness / performance evaluation / Exceeds expectations. Do not promote. Do not lose.
+> - 이번 화의 핵심 표현: Convention refugee / protected person / refugee travel document / substantiated in part / not substantiated / conduct outside the scope of assigned duties / letter of caution / responsive documents / cooperating witness / evaluation / rater's section / Exceeds expectations. Do not promote. Do not lose.
 > - 영사 업무 장면: 루이자의 캐나다 난민 인정 결정문 — 협약 난민, 보호 대상자, 영주권 신청, 난민 여행 증명서(박해국 제외), "마이애미에 가려면 이 창구에서 비자를 받아야 하고 나는 거절할 것"(001~030) · 뉘앙스 장면: 앤설의 "I hear you." — 핀치: "조사관이 '잘 들었다'고 하면 대개 나중에 이메일로 천천히 '아니요'라는 뜻" / 앤설: "오늘은 정말 들었다는 뜻"(065~067)
 > - 복선/연결: 1부 1화 '불참' 기록 · 1부 7화 "유럽 계좌, 매달 15일" → 12/15 송금 끊김(계좌 이름·번호 없음) · 1부 10~11화 DS 메모 "received" → 감찰 보고서 부록 · 3부 11화 앤설 "가을에 다시 온다", "보는 건 누구의 업무 범위도 벗어나지 않는다" · 4부 9화 세 번째 반대 전문 · 1부 1화 빙엄 → 우표가 빈 지갑 칸으로(시즌 1 1화에서 엽서가 그 칸으로 돌아온다) · 시즌 1 1화 오를로프에게 "That's what my performance reviews say too." · 4부 8화 일라이어스의 농담 "창구의 아무도 아닌 사람. 한결같이." → 글로리아는 거절하고 세 문장을 씀 · 12화 12/31 대체 공휴일, 비상 창구 하나
 
@@ -124,7 +124,7 @@
     일라이어스: 좋은 아침이에요, 데이비드. 점심때까지 아껴 둘게요.
 
 036. ANSELL: I'll read the findings, then you may respond. The written report follows.
-    앤설: 결론을 읽어 드리고, 그다음에 답변하셔도 됩니다. 서면 보고서는 뒤따라갈 거예요.
+    앤설: 결론을 읽어 드리고, 그다음에 답변하셔도 됩니다. 서면 보고서는 나중에 드릴 거예요.
 
 037. ELIAS: Go ahead.
     일라이어스: 읽으세요.
@@ -235,7 +235,7 @@
     일라이어스: 반대 의견 채널은 보호받아요. 그걸 고려하시면 안 되죠.
 
 073. ANSELL: I didn't. I read it as a citizen, which is allowed. You were right about who pays the bill when asylum becomes a favor for a friend. It's never the friend.
-    앤설: 고려 안 했어요. 시민으로서 읽었죠. 그건 허용되니까요. 망명이 친구한테 베푸는 호의가 되면 누가 청구서를 받는지, 당신 말이 맞았어요. 절대 그 친구는 아니죠.
+    앤설: 고려 안 했어요. 시민으로서 읽었죠. 그건 허용되니까요. 망명이 친구한테 베푸는 호의가 되면 누가 청구서를 내는지, 당신 말이 맞았어요. 절대 그 친구는 아니죠.
 
 074. ELIAS: Is that in the report?
     일라이어스: 그게 보고서에 들어가나요?
@@ -273,8 +273,8 @@
 085. GLORIA: Well?
     글로리아: 어때요?
 
-086. ELIAS: It's the best thing anyone's written about me since 2025. It's also a career ending in nine words.
-    일라이어스: 2025년 이후로 누가 저에 대해 쓴 것 중에 제일 좋은 글이에요. 아홉 단어로 끝내는 경력이기도 하고요.
+086. ELIAS: It's the best thing anyone's written about me since 2025. It's also a career ending in eight words.
+    일라이어스: 2025년 이후로 누가 저에 대해 쓴 것 중에 제일 좋은 글이에요. 여덟 단어로 끝내는 경력이기도 하고요.
 
 087. GLORIA: Read it the way Washington will. "Exceeds expectations" means I can't pretend otherwise.
     글로리아: 워싱턴이 읽는 식으로 읽어 봐요. "기대 이상"은 내가 아닌 척할 수 없다는 뜻이에요.
@@ -318,11 +318,11 @@
 100. ELIAS: In 1941 the Department moved him out of Marseille, because he kept issuing visas Washington didn't want issued, and hiding people Washington would have preferred not to know about.
     일라이어스: 1941년에 국무부가 그 사람을 마르세유에서 빼냈어. 워싱턴이 원하지 않는 비자를 자꾸 내주고, 워싱턴이 차라리 몰랐으면 하는 사람들을 숨겨 줬거든.
 
-101. GLORIA: Around two and a half thousand people, by most estimates. Chagall, Max Ernst, Feuchtwanger, whom he hid in his own villa.
+101. GLORIA: Around twenty-five hundred people, by most estimates. Chagall, Max Ernst, Feuchtwanger, whom he hid in his own villa.
     글로리아: 대부분의 추정으로 2,500명쯤이에요. 샤갈, 막스 에른스트, 그리고 자기 별장에 숨겨 줬던 포이히트방거.
 
 102. ELIAS: Lisbon first, then Buenos Aires. He was passed over for promotion and left the Foreign Service in 1945. He died in 1988 without a single official word of thanks.
-    일라이어스: 처음엔 리스본, 그다음 부에노스아이레스. 승진에서 밀렸고 1945년에 외교부를 떠났어. 1988년에 죽을 때까지 공식적인 감사 한마디 못 들었고.
+    일라이어스: 처음엔 리스본, 그다음 부에노스아이레스. 승진에서 밀렸고 1945년에 외교관을 그만뒀어. 1988년에 죽을 때까지 공식적인 감사 한마디 못 들었고.
 
 103. PIERRE-LUC: So when did they finally say thank you?
     피에르뤽: 그럼 언제 고맙다고 했는데요?
@@ -481,7 +481,7 @@
 - **responsive documents / appended** — 관련 문서 / 첨부된 (062, 067)
 - **I hear you.** — 조사관 입에서는 대개 '천천히 하는 거절', 오늘은 말 그대로 (065~067)
 - **Nothing I believe is in the report. That's what makes it a report.** — 보고서와 개인 판단의 경계 (075)
-- **performance evaluation / rater's section** — 근무평정 / 평정자 의견란 (081~083)
+- **evaluation / rater's section** — 근무평정(performance evaluation) / 평정자 의견란 (081~083)
 - **Exceeds expectations. Do not promote. Do not lose.** — 기대 이상. 승진시키지 말 것. 잃지 말 것. (084~091)
 - **passed over for promotion** — 승진에서 밀리다 (102)
 - **cooperating witness** — 협조 증인 (055, 107)

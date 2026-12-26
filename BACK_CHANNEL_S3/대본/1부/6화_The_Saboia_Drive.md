@@ -5,12 +5,12 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 6화 · 서사 기능: 적의 압박이 창구까지 들어옴 · 규정으로 맞서기
 > - 배경: 몬트리올 미국 총영사관 4번 창구(2026년 11월 13일 금요일 오전) → 총영사실(같은 날 정오) → 영사관 뒤편 골목, 피에르뤽의 담배 휴식(같은 날 오후) → 일라이어스의 아파트(같은 날 밤, 전화 두 통)
-> - 등장인물: 일라이어스 그랜트, 피에르뤽 가뇽, 호제리우 파리아(몬테이루의 처남, 비자 신청자), 글로리아 펨버턴 총영사, 프랭크 그랜트(전화), 루이자 프라두(전화)
+> - 등장인물: 일라이어스 그랜트, 피에르뤽 가뇽, 호제리우 파리아(몬테이루의 매부, 비자 신청자), 글로리아 펨버턴 총영사, 프랭크 그랜트(전화), 루이자 프라두(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 현실 모티프: 낙선 후보 측근에 대한 '신속 처리' 지시와, 정치적 연줄을 앞세운 비자 압력(2026)
-> - 역사 사례: 에두아르두 사보이아의 운전(2013) — 볼리비아 상원의원 호제르 핀투를 라파스 주재 브라질 대사관에서 국경까지 약 22시간 차로 데려간 브라질 외교관. 일라이어스가 "규정을 어긴 대가"를 피에르뤽에게 경고하려고 꺼낸다. 피에르뤽이 "영웅이 돼서 승진했겠네요"라고 하자 일라이어스가 바로잡는다
+> - 역사 사례: 에두아르두 사보이아의 운전(2013) — 볼리비아 상원의원 로헤르 핀토를 라파스 주재 브라질 대사관에서 국경까지 약 22시간 차로 데려간 브라질 외교관. 일라이어스가 "규정을 어긴 대가"를 피에르뤽에게 경고하려고 꺼낸다. 피에르뤽이 "영웅이 돼서 승진했겠네요"라고 하자 일라이어스가 바로잡는다
 > - 전술 태그: [공갈] [거짓말] [블러핑] [비밀] [유출]
-> - 이번 화의 핵심 표현: refused under 214(b) / the presumption of immigrant intent / Expedite doesn't mean approve. / Are you offering me something? / With all due respect… / by the book / chapter and verse / I'm not in a position to…
+> - 이번 화의 핵심 표현: refused under 214(b) / the presumption of immigrant intent / "Expedite" means faster. It doesn't mean "approve." / Are you offering me something? / With all due respect… / by the book / chapter and verse / I'm not in a position to…
 > - 복선/연결: 파리아의 장부에 2화에서 루이자가 밝힌 폰치 법인 'Tidewater Civic LLC'로 3월부터 매달 4만 달러(장부상 주소는 윌밍턴 우편함이 아닌 워싱턴) → 캐나다 내 자금 유입 경로, 7화 휴대전화 해제로 확인 · "워싱턴 친구들이 당신네 컴퓨터를 읽는다" → 루이자의 비자 신청 기록 유출(11화) · 이민국적법 104(a): 비자 결정권은 영사에게 · 피에르뤽이 루이자의 거처를 묻는다(12화 배신 복선) · 프랭크의 "1972년 버스 얘기"(8화)
 
 ---
@@ -30,7 +30,7 @@
     일라이어스: 그럼 여기랑 딱 어울리네. 어젯밤 경기는 어땠어?
 
 005. PIERRE-LUC: The Canadiens lost in overtime, so I ate two poutines out of grief. Don't look at me like that.
-    피에르뤽: 캐나디앵스가 연장전에서 졌어요. 그래서 슬퍼서 푸틴을 두 그릇 먹었어요. 그렇게 쳐다보지 마세요.
+    피에르뤽: 카나디앵스가 연장전에서 졌어요. 그래서 슬퍼서 푸틴을 두 그릇 먹었어요. 그렇게 쳐다보지 마세요.
 
 006. ELIAS: I'm not looking at you. I'm looking at my nine-thirty.
     일라이어스: 너 안 쳐다봐. 9시 반 면담자 보고 있어.
@@ -45,7 +45,7 @@
     피에르뤽: 그거 브라질식이에요?
 
 010. ELIAS: It's a brother-in-law thing. Bring him up, please. And stay close to the glass.
-    일라이어스: 처남식이지. 올려 보내 줘. 그리고 유리창 가까이 있어.
+    일라이어스: 의원 매부라서 그래. 올려 보내 줘. 그리고 유리창 가까이 있어.
 
 011. PIERRE-LUC: You want a witness?
     피에르뤽: 증인이 필요하세요?
@@ -102,9 +102,9 @@
     일라이어스: 종이 장부라. 그 규모 회사치고는 특이하네요.
 
 029. FARIA: Paper doesn't get hacked. My brother-in-law taught me that.
-    파리아: 종이는 해킹을 안 당하거든요. 매부가 가르쳐 줬죠.
+    파리아: 종이는 해킹을 안 당하거든요. 처남이 가르쳐 줬죠.
 
-030. ELIAS: It does get read, though. You've written "closing balance" across the last page in October.
+030. ELIAS: It does get read, though. You've written "closing balance" across the last page for October.
     일라이어스: 그래도 읽히긴 하죠. 10월 마지막 장에 "기말 잔액"이라고 적어 두셨네요.
 
 031. FARIA: An accounting term.
@@ -131,8 +131,8 @@
 038. ELIAS: Are you offering me something, Mr. Faria?
     일라이어스: 저한테 뭘 제안하시는 겁니까, 파리아 씨?
 
-039. FARIA: I'm offering you a view of the weather. My friends spoke to the State Department last week. There's a cable, I believe, asking posts to expedite visas for the senator's family and associates.
-    파리아: 날씨를 좀 보여 드리는 거죠. 제 친구들이 지난주에 국무부와 얘기했어요. 의원님 가족과 측근 비자를 신속 처리하라는 전문이 있는 걸로 압니다.
+039. FARIA: I'm offering you a view of the weather. My friends spoke to the State Department last month. There's a cable, I believe, asking posts to expedite visas for the senator's family and associates.
+    파리아: 날씨를 좀 보여 드리는 거죠. 제 친구들이 지난달에 국무부와 얘기했어요. 의원님 가족과 측근 비자를 신속 처리하라는 전문이 있는 걸로 압니다.
 
 040. ELIAS: I've read the cable.
     일라이어스: 그 전문 읽었습니다.
@@ -215,11 +215,11 @@
 066. PIERRE-LUC: Câline. Does this window really record audio?
     피에르뤽: 세상에. 이 창구 진짜 음성 녹음돼요?
 
-067. ELIAS: The camera has no microphone. It hasn't since 2019.
+067. ELIAS: The camera has no microphone. It hasn't had one since 2019.
     일라이어스: 카메라에 마이크가 없어. 2019년부터 없었어.
 
 068. PIERRE-LUC: So you lied to the senator's brother-in-law.
-    피에르뤽: 그럼 의원 처남한테 거짓말하신 거네요.
+    피에르뤽: 그럼 의원 매부한테 거짓말하신 거네요.
 
 069. ELIAS: I gave him a reason to stop talking before he said something I'd have to report. That was a kindness.
     일라이어스: 내가 보고해야 할 말을 하기 전에 입을 다물 이유를 준 거야. 그건 친절이었어.
@@ -309,7 +309,7 @@
     피에르뤽: 역사 수업이에요? 우리 할아버지가 1976년 얘기 하기 전이랑 똑같은 표정이시네요.
 
 098. ELIAS: Your grandfather and I would get along. In 2012, a Bolivian opposition senator named Roger Pinto walked into the Brazilian embassy in La Paz and asked for asylum.
-    일라이어스: 너희 할아버지랑 나는 잘 맞겠다. 2012년에 호제르 핀투라는 볼리비아 야당 상원의원이 라파스의 브라질 대사관에 걸어 들어가서 망명을 요청했어.
+    일라이어스: 너희 할아버지랑 나는 잘 맞겠다. 2012년에 로헤르 핀토라는 볼리비아 야당 상원의원이 라파스의 브라질 대사관에 걸어 들어가서 망명을 요청했어.
 
 099. PIERRE-LUC: And Brazil said yes?
     피에르뤽: 브라질이 받아 줬어요?
@@ -327,7 +327,7 @@
     피에르뤽: 제 마지막 연애보다 기네요.
 
 104. ELIAS: Saboia was the chargé d'affaires. In August 2013, without authorization from Brasília, he put Pinto in an embassy car with two Brazilian marines and drove him to the border.
-    일라이어스: 사보이아는 대리대사였어. 2013년 8월에 그는 브라질리아의 승인도 없이 핀투를 대사관 차에 태우고 브라질 해병 두 명과 함께 국경까지 몰고 갔어.
+    일라이어스: 사보이아는 대리대사였어. 2013년 8월에 그는 브라질리아의 승인도 없이 핀토를 대사관 차에 태우고 브라질 해병 두 명과 함께 국경까지 몰고 갔어.
 
 105. PIERRE-LUC: How far?
     피에르뤽: 얼마나 멀리요?
@@ -339,7 +339,7 @@
     피에르뤽: 세상에. 그럼 영웅이 돼서 승진했겠네요.
 
 108. ELIAS: No. That's the part people get wrong. Brazil's foreign minister resigned within days. Saboia was recalled and faced a disciplinary inquiry. He said Pinto's health was collapsing, and he couldn't keep watching.
-    일라이어스: 아니. 다들 거기서 틀려. 브라질 외교장관은 며칠 만에 사임했어. 사보이아는 본국으로 소환돼서 징계 조사를 받았고. 핀투의 건강이 무너지고 있었고, 더는 지켜볼 수 없었다고 했지.
+    일라이어스: 아니. 다들 거기서 틀려. 브라질 외교장관은 며칠 만에 사임했어. 사보이아는 본국으로 소환돼서 징계 조사를 받았고. 핀토의 건강이 무너지고 있었고, 더는 지켜볼 수 없었다고 했지.
 
 109. PIERRE-LUC: So he was right, and he paid for it anyway.
     피에르뤽: 그러니까 그 사람이 옳았는데, 그래도 대가를 치렀네요.
@@ -366,7 +366,7 @@
     일라이어스: 고맙네. 사촌은 끌어들이지 마. 너도.
 
 117. PIERRE-LUC: Out of what? I'm just a guy who eats poutine and yells at the Canadiens.
-    피에르뤽: 뭐에서요? 전 그냥 푸틴 먹고 캐나디앵스한테 소리 지르는 놈인데요.
+    피에르뤽: 뭐에서요? 전 그냥 푸틴 먹고 카나디앵스한테 소리 지르는 놈인데요.
 
 118. ELIAS: Then yell somewhere far away from this. That's the lesson, Pierre-Luc. Not in the manual.
     일라이어스: 그럼 이 일에서 멀리 떨어진 데서 소리 질러. 그게 오늘 수업이야, 피에르뤽. 매뉴얼엔 없는 거.
@@ -489,11 +489,11 @@
 
 ## 역사 노트 (낭독하지 않음)
 
-- 2012년 5월, 볼리비아 야당 상원의원 호제르 핀투(Roger Pinto Molina)가 정부 고위층의 비리를 고발한 뒤 라파스 주재 브라질 대사관으로 피신했다. 브라질은 6월에 망명을 허락했지만 볼리비아 정부가 출국을 위한 안전 통행증을 내주지 않아, 그는 450일 넘게 대사관 안 작은 방에서 지냈다.
-- 2013년 8월 23~24일, 대리대사 에두아르두 사보이아(Eduardo Saboia)는 본국 승인 없이 핀투를 대사관 차량에 태우고 브라질 해병 경호원과 함께 약 1,600km, 22시간가량을 달려 브라질 국경 도시 코룸바까지 데려갔다. 사보이아는 핀투의 건강 악화와 인권을 이유로 들었다.
+- 2012년 5월, 볼리비아 야당 상원의원 로헤르 핀토(Roger Pinto Molina)가 정부 고위층의 비리를 고발한 뒤 라파스 주재 브라질 대사관으로 피신했다. 브라질은 6월에 망명을 허락했지만 볼리비아 정부가 출국을 위한 안전 통행증을 내주지 않아, 그는 450일 넘게 대사관 안 작은 방에서 지냈다.
+- 2013년 8월 23~24일, 대리대사 에두아르두 사보이아(Eduardo Saboia)는 본국 승인 없이 핀토를 대사관 차량에 태우고 브라질 해병 경호원과 함께 약 1,600km, 22시간가량을 달려 브라질 국경 도시 코룸바까지 데려갔다. 사보이아는 핀토의 건강 악화와 인권을 이유로 들었다.
 - 사건 직후 브라질 외교장관이 사임했고(8월 26일), 사보이아는 본국으로 소환되어 징계 조사를 받았다. 옳은 일이라는 평가와 명령 위반이라는 비판이 함께 남았다.
 - 극 중 활용: 피에르뤽이 "영웅이 돼서 승진했겠다"고 하자 일라이어스가 바로잡는다. 그는 '허락 없이 옳으면 대가를 치른다'는 경고와 함께, 자신은 사보이아와 달리 차도 국경도 없이 도장 하나로 싸워야 한다는 처지를 드러낸다. 피에르뤽이 루이자의 거처를 떠보는 장면의 배경이기도 하다.
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 7화 "The Bridge": 루이자가 마침내 두 번째 자물쇠를 연다. 타이드워터 시빅 옆에 델라웨어 법인 두 곳이 더 있다. 그리고 레나 보스라는 이름이 일라이어스의 전화 화면에 뜬다.
+- 7화 "The Bridge": 루이자가 마침내 휴대전화의 금고를 연다. 그러나 일라이어스에게는 "유럽 계좌, 매달 15일"까지만 말한다. 그리고 레나 보스라는 이름이 일라이어스의 전화 화면에 뜬다.

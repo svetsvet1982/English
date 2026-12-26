@@ -115,7 +115,7 @@
     레나: 어제 손에 들어왔고, 어제 사실이었으니까요. 뉴스는 거기 나오는 사람들 사정을 기다려 주지 않아요.
 
 033. ELIAS: There's a man in Evin. His convenience isn't the issue. His life is.
-    일라이어스: 에빈에 사람이 하나 있어요. 그 사람 사정이 문제가 아니에요. 목숨이 문제지.
+    일라이어스: 에빈에 사람이 하나 있어요. 그 사람 사정이 문제가 아니에요. 목숨이 문제죠.
 
 034. LENA: I left his name out. I left the Iranian's name out. I blurred a face. I've done more to protect your people this morning than your own department has done all year.
     레나: 그 사람 이름 뺐어요. 이란 사람 이름도 뺐고요. 얼굴도 흐리게 했어요. 오늘 아침에 내가 당신 쪽 사람들을 지킨 게 당신네 부처가 일 년 동안 한 것보다 많아요.

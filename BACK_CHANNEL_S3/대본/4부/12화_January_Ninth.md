@@ -84,8 +84,8 @@
 022. ELIAS: With the visa in it. I'm sorry. How bad is the hip?
     일라이어스: 비자도 거기 있었겠네요. 저런. 고관절은 많이 다치셨어요?
 
-023. WILMER: Her hip. Jackson Memorial. They operate Monday. My sister flew in from Guayaquil last night. I'm the only one still on the wrong side of a window.
-    윌메르: 고관절이요. 잭슨 메모리얼 병원이요. 월요일에 수술해요. 누나는 어젯밤에 과야킬에서 날아왔고요. 아직 창구 반대편에 있는 건 저 하나예요.
+023. WILMER: Bad. Jackson Memorial. They operate Monday. My sister flew in from Guayaquil last night. I'm the only one still on the wrong side of a window.
+    윌메르: 많이요. 잭슨 메모리얼 병원이요. 월요일에 수술해요. 누나는 어젯밤에 과야킬에서 날아왔고요. 아직 창구 반대편에 있는 건 저 하나예요.
 
 024. ELIAS: Show me what you brought.
     일라이어스: 가져오신 거 보여 주세요.
@@ -159,7 +159,7 @@
 047. ELIAS: She'd hire someone who knows exactly what it costs when a file walks out the door, and who'd never let one walk out again. That's rarer than French, believe me.
     일라이어스: 서류 하나가 문밖으로 걸어 나가면 무슨 대가를 치르는지 정확히 알고, 다시는 그런 일 안 만들 사람을 쓰겠지. 그게 프랑스어보다 드물어, 진짜로.
 
-048. PIERRE-LUC: But a letter from you, Boss... no offense, it's a liability. You just got a letter of caution.
+048. PIERRE-LUC: But a letter from you, boss... no offense, it's a liability. You just got a letter of caution.
     피에르뤽: 그런데 보스 편지는… 기분 나빠하지 마세요, 그건 짐이에요. 보스는 방금 주의 서한 받았잖아요.
 
 049. ELIAS: None taken. That's why I didn't sign it.
@@ -190,7 +190,7 @@
     일라이어스: 그건 고마워요.
 
 058. LENA: Don't. It isn't a favor. You're simply not the story. A company that closes in four hours is the story.
-    레나: 고마워하지 마요. 호의 아니에요. 당신은 그냥 기사 거리가 아니에요. 네 시간 만에 문 닫는 회사가 기사 거리죠.
+    레나: 고마워하지 마요. 호의 아니에요. 당신은 그냥 기삿거리가 아니에요. 네 시간 만에 문 닫는 회사가 기삿거리죠.
 
 059. ELIAS: Did you find out who called the agent at nine forty-one?
     일라이어스: 9시 41분에 대리인한테 전화한 사람은 찾았어요?
@@ -205,7 +205,7 @@
     레나: 사무실 없는 회사가 많죠. 어느 건지 찾아낼 거예요. 1년쯤 걸릴지도 모르지만.
 
 063. ELIAS: Take two. Get it right. The last time somebody rushed a story about me, three years of my life went with it, and nobody ever asked who handed you the envelope.
-    일라이어스: 2년 걸리세요. 제대로 하세요. 지난번에 누가 제 기사를 서둘렀을 때 제 인생 3년이 같이 날아갔는데, 그 봉투를 누가 건넸는지는 아무도 묻지 않았어요.
+    일라이어스: 2년 쓰세요. 제대로 하세요. 지난번에 누가 제 기사를 서둘렀을 때 제 인생 3년이 같이 날아갔는데, 그 봉투를 누가 건넸는지는 아무도 묻지 않았어요.
 
 064. LENA: That's fair, and I'll pretend it wasn't aimed at me. Now, the statement on the record. You've owed me since March.
     레나: 맞는 말이에요. 저를 겨냥한 말이 아닌 척할게요. 자, 공식 발언이요. 3월부터 빚지셨잖아요.
@@ -258,7 +258,7 @@
 080. ELIAS: It's a Dayton metaphor. Different ice. Will you do one last mail run for me?
     일라이어스: 데이턴 비유야. 얼음이 달라. 마지막으로 우편 심부름 하나 해 줄래?
 
-081. PIERRE-LUC: For you, Boss, the last mail run of my career. Who's it to? Moscow? Your chess friend?
+081. PIERRE-LUC: For you, boss, the last mail run of my career. Who's it to? Moscow? Your chess friend?
     피에르뤽: 보스를 위해서라면, 제 경력 마지막 우편 심부름이요. 누구한테요? 모스크바? 체스 친구?
 
 082. ELIAS: A card. Two lines. "Ready when you are. You're white." He'll know what it means.
@@ -276,13 +276,13 @@
 086. ELIAS: It's loyal.
     일라이어스: 의리 있잖아.
 
-087. PIERRE-LUC: Take a ticket, Boss. The last seven of 2027. Put it behind the stamp in your wallet.
-    피에르뤽: 한 장 뽑아요, 보스. 2027년의 마지막 7번. 지갑에 그 우표 뒤에 넣어요.
+087. PIERRE-LUC: Take a ticket, boss. The last seven of 2027. Put it behind the stamp in your wallet.
+    피에르뤽: 한 장 뽑아요, 보스. 2027년의 마지막 7번. 지갑 속 그 우표 뒤에 넣어요.
 
 088. ELIAS: Behind the stamp. Fine. Now go, before Gloria frames you too.
     일라이어스: 우표 뒤에. 알았어. 이제 가. 글로리아가 너까지 액자에 넣기 전에.
 
-089. PIERRE-LUC: Au revoir, Boss. Did you eat? Your father told me to ask. He called the switchboard.
+089. PIERRE-LUC: Au revoir, boss. Did you eat? Your father told me to ask. He called the switchboard.
     피에르뤽: 오 르부아, 보스. 밥은 먹었어요? 보스 아버님이 물어보라고 하셨어요. 교환대로 전화하셨더라고요.
 
 090. ELIAS: He called the consulate on a holiday to ask you that?
@@ -325,7 +325,7 @@
     매기: 네 시 반부터. 보안팀은 좋아하는 사람한텐 시간을 내려서 말해 줘. 밤사이 상황은?
 
 103. CHIEF: Both cables are still dark. Oslo confirms the cuts at oh-one-hundred and oh-one-forty UTC yesterday, roughly ninety miles apart.
-    비서실장: 케이블 두 가닥 다 아직 끊긴 상태예요. 오슬로가 어제 협정 세계시 01시, 01시 40분 절단을 확인했어요. 서로 145킬로미터쯤 떨어져 있고요.
+    비서실장: 케이블 두 가닥 다 아직 끊긴 상태예요. 오슬로가 어제 협정 세계시 01시, 01시 40분 절단을 확인했어요. 서로 90마일쯤 떨어져 있고요.
 
 104. MAGGIE: And no trawlers.
     매기: 어선은 없었고.
@@ -408,7 +408,7 @@
 130. MAGGIE: At his request. Of course they were. What else?
     매기: 본인 요청으로. 당연하지. 또 뭐 있어?
 
-131. CHIEF: His last evaluation. The rater's section is three sentences: "Exceeds expectations. Do not promote. Do not lose."
+131. CHIEF: His latest evaluation. The rater's section is three sentences: "Exceeds expectations. Do not promote. Do not lose."
     비서실장: 최근 근무평정이요. 평정자 의견란이 세 문장이에요. "기대 이상. 승진시키지 말 것. 잃지 말 것."
 
 132. MAGGIE: Whoever wrote that should be running a bureau. Who's his consul general?
@@ -475,7 +475,7 @@
 - **acknowledge within two business days** — 영업일 이틀 안에 접수 확인. 반대 의견 채널의 유일한 의무 (006, 121)
 - **You write the answer, and you wait for the question.** — 답을 써 두고 질문을 기다린다 (015)
 - **burdening the telegraph channel** — 케넌의 사과 "전신 채널에 부담을 줘서" (012)
-- **emergency appointment** — 비상 예약 (018, 032)
+- **emergency appointment** — 비상 예약 (018)
 - **A refusal with a reason is a door with directions on it.** — 이유 있는 거절은 길 안내가 붙은 문 (030)
 - **A lost visa is gone for good.** — 분실한 비자는 새 여권으로 옮겨 가지 않는다 (026)
 - **A promise kept is the one thing nobody can fake.** — 지킨 약속은 아무도 위조 못 한다 (032)

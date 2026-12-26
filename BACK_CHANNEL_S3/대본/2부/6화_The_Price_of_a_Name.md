@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 이란–콘트라 사건 (1985~87) — 캄란이 "레이건은 미사일을 보냈고 인질은 돌아왔다, 통했다"고 하자 일라이어스가 바로잡는다. 레바논에 잡힌 미국인 일곱 명을 위해 이란에 미사일을 팔았지만 풀려난 건 세 명이었고, 같은 해 가을 세 명이 새로 납치됐다. 1986년 11월 베이루트 잡지 보도로 거래가 드러났고, 판매 대금이 의회가 금지한 니카라과 반군 지원으로 빼돌려졌다. 글로리아는 대학 시절 본 청문회를 들어 "당신이 하는 일이 그렇게 들린다"고 경고하고, 파리사는 2023년 '5 대 5 교환'으로 맞선다
 > - 전술 태그: [공갈] [음모] [설득] [비밀] [유출] [거짓말]
-> - 이번 화의 핵심 표현: a gesture will be answered by a gesture / the price of a name / immigration detainer / commutation / end-user certificate / plea agreement / That's interesting. / a post contact reports / Peace is bad for umbrellas. / You don't strike a match while the room is empty.
+> - 이번 화의 핵심 표현: a gesture will be answered by a gesture / the price of a name / immigration detainer / commuted / end-user certificate / plea agreement / That's interesting. / a post contact reports / Peace is bad for umbrellas. / A leak is a match. You don't strike it while the room is empty.
 > - 영사 업무 장면: 미 연방법원 공개 기록(판결·형기·석방일·이민 구금 요청) 검토(039~053) · 총영사 명의 한 줄 보고 "a post contact reports"(058) · 뉘앙스 장면: 특사실의 "That's interesting" — 보통은 '다신 전화하지 마', 그러나 이름 철자를 두 번 물었다면 '어딘가에 적는 중'(064~067)
 > - 복선/연결: 5화 비공식 문서가 월요일(2/15) 무스카트를 거쳐 테헤란 도착 → 강경파의 답 '이름 두 개' · 5화 "Washington is behind this"를 캄란이 확인하려 함 → 10화 · 카리미 석방일 11월, 사베리 형기 4년 반 남음 → 일라이어스의 '같은 날, 다른 이유' 구상(9화 평행 서한, 12화 같은 날 귀국의 씨앗) · 유족회 지하실 메시지가 화요일에 토론토 페르시아어 신문으로 샘(정보원 작동 확인) · 로지의 모의유엔 배정국 = 이란(8화·10화) · 카버가 피에르뤽에게서 '가격의 순간'을 사고, 고객에게 "서명 직전에 성냥을 긋자"고 함(10화 기사 타이밍) · 글로리아가 특사실에 직접 전화 → 7화 딜레이니가 일라이어스를 지명
 
@@ -57,7 +57,7 @@
 013. KAMRAN: Then you know Karimi is sixty-three and has a heart like a broken clock. The other building calls him a grandfather. They are not wrong.
     캄란: 그럼 카리미가 예순셋이고 심장이 고장 난 시계 같다는 것도 아시겠네요. 다른 건물은 그를 할아버지라고 불러요. 틀린 말은 아니고요.
 
-014. ELIAS: His sentence ends in November, and he's deported anyway. Why spend a hostage on him?
+014. ELIAS: His sentence ends in November, and he'll be deported anyway. Why spend a hostage on him?
     일라이어스: 그 사람 형기는 11월에 끝나고, 어차피 추방돼요. 그런 사람한테 왜 인질을 써요?
 
 015. KAMRAN: Because it is not the man they want, Mr. Grant. It is the sentence. They want Washington to say both names out loud.
@@ -93,8 +93,8 @@
 025. KAMRAN: You argue history very well for a man standing in front of a metro map.
     캄란: 지하철 노선도 앞에 선 사람치곤 역사로 아주 잘 따지시네요.
 
-026. ELIAS: My father taught it for thirty years. He'd say the lesson isn't "never trade." It's "never let them set the price in public."
-    일라이어스: 아버지가 30년 동안 역사를 가르치셨어요. 아버지라면 교훈은 '절대 거래하지 마라'가 아니라고 하실 거예요. '값을 공개적으로 정하게 두지 마라'죠.
+026. ELIAS: My father taught it for thirty-eight years. He'd say the lesson isn't "never trade." It's "never let them set the price in public."
+    일라이어스: 아버지가 38년 동안 역사를 가르치셨어요. 아버지라면 교훈은 '절대 거래하지 마라'가 아니라고 하실 거예요. '값을 공개적으로 정하게 두지 마라'죠.
 
 027. KAMRAN: Then you have a problem. They have set it, with a calendar.
     캄란: 그럼 문제가 있네요. 이미 정했거든요. 달력까지 붙여서.
@@ -144,7 +144,7 @@
 042. GLORIA: Tehran told you this. Directly.
     글로리아: 테헤란이 당신한테 이걸 말했다고요. 직접.
 
-043. ELIAS: Through the counsellor, at seven this morning, in front of a metro map.
+043. ELIAS: Through the counselor, at seven this morning, in front of a metro map.
     일라이어스: 그 참사관을 통해서요. 오늘 아침 7시에, 지하철 노선도 앞에서.
 
 044. GLORIA: I said before Ottawa. I didn't say I wanted things like this.
@@ -177,7 +177,7 @@
 053. ELIAS: Except Saberi.
     일라이어스: 사베리만 빼고요.
 
-054. GLORIA: Elias, sentences are commuted by the President. Not by a visa officer, not by a consul general, not by a counsellor at ICAO. If you carry those two names to Washington, you're the man who carried them.
+054. GLORIA: Elias, sentences are commuted by the President. Not by a visa officer, not by a consul general, not by a counselor at ICAO. If you carry those two names to Washington, you're the man who carried them.
     글로리아: 일라이어스, 감형은 대통령이 하는 거예요. 비자 담당관도, 총영사도, ICAO 참사관도 아니고요. 그 두 이름을 워싱턴에 들고 가면, 당신이 그걸 들고 간 사람이 되는 거예요.
 
 055. ELIAS: And if I don't, the Envoy's office reads about them in a Tehran newspaper the morning they set a trial date.
@@ -222,7 +222,7 @@
 068. GLORIA: You're on someone's whiteboard. I'm on a list of people who called. Go back to your window before somebody notices it's empty.
     글로리아: 당신은 화이트보드에 올라갔고, 난 전화한 사람 명단에 올라갔죠. 누가 창구 빈 걸 알아채기 전에 돌아가요.
 
-069. PARISA: Don't sit there, it's the client chair and it squeaks. Tell me what the counsellor wanted at seven in the morning.
+069. PARISA: Don't sit there, it's the client chair and it squeaks. Tell me what the counselor wanted at seven in the morning.
     파리사: 거기 앉지 마세요. 의뢰인 의자인데 삐걱거려요. 참사관이 아침 7시에 뭘 원했는지 말해 주세요.
 
 070. ELIAS: Two names. Hossein Karimi and Mehdi Saberi.
@@ -294,7 +294,7 @@
 092. ELIAS: And your informant?
     일라이어스: 그 정보원은요?
 
-093. PARISA: Still working. By Tuesday, a man from a Persian-language paper in Toronto called to ask me about "the talks." I never said that word outside the basement.
+093. PARISA: Still working. On Tuesday, a man from a Persian-language paper in Toronto called to ask me about "the talks." I never said that word outside the basement.
     파리사: 여전히 일하던데요. 화요일에 토론토의 페르시아어 신문 기자가 전화해서 '협상'에 대해 묻더라고요. 전 지하실 밖에선 그 단어를 한 번도 안 썼어요.
 
 094. ELIAS: Good. It arrived. That's why they answered with names. Now they're testing how much Washington will pay.
@@ -349,7 +349,7 @@
     피에르뤽: 캐시미어 코트 입고 베르됭 주니어 경기라니요? 다들 쳐다보잖아요, 로웰 씨.
 
 111. CARVER: They're looking at the ice, Pierre-Luc. Nobody looks at a man who brings two coffees. Sit. This one's yours.
-    카버: 다들 빙판을 보고 있어요, 피에르뤽. 커피 두 잔 들고 온 남자는 아무도 안 쳐다봐요. 앉아요. 이건 당신 거예요.
+    카버: 다들 빙판을 보고 있어요, 피에르뤽 씨. 커피 두 잔 들고 온 남자는 아무도 안 쳐다봐요. 앉아요. 이건 당신 거예요.
 
 112. PIERRE-LUC: I said Christmas was the last time. Then I said January was the last time.
     피에르뤽: 크리스마스가 마지막이라고 했잖아요. 그다음엔 1월이 마지막이라고 했고요.
@@ -391,7 +391,7 @@
     피에르뤽: 끔찍한 농담이네요.
 
 125. CARVER: It's a terrible business. Same way as before. And Pierre-Luc, the thirty-eight thousand was a hockey pool. I know your bookmaker better than your grandmother does. Let's keep it a hockey pool.
-    카버: 끔찍한 사업이니까요. 지난번이랑 같은 방식으로 할게요. 그리고 피에르뤽, 3만 8천 달러는 하키 내기였어요. 난 당신 할머니보다 당신 마권업자를 더 잘 알아요. 계속 하키 내기로 남겨 둡시다.
+    카버: 끔찍한 사업이니까요. 지난번이랑 같은 방식으로 할게요. 그리고 피에르뤽 씨, 3만 8천 달러는 하키 내기였어요. 난 당신 할머니보다 당신 마권업자를 더 잘 알아요. 계속 하키 내기로 남겨 둡시다.
 
 126. PIERRE-LUC: Is that a threat?
     피에르뤽: 그거 협박이에요?
@@ -409,7 +409,7 @@
     피에르뤽: 우리 팀 아니에요. 애들이에요.
 
 131. CARVER: Everybody is somebody's kid. Good night, Pierre-Luc.
-    카버: 누구나 누군가의 자식이죠. 잘 자요, 피에르뤽.
+    카버: 누구나 누군가의 자식이죠. 잘 자요, 피에르뤽 씨.
 
 132. CARVER: Sir. Yes, I'm in Montreal. It's cold, and the coffee is very Canadian.
     카버: 네, 접니다. 몬트리올이에요. 춥고, 커피는 아주 캐나다스럽네요.
@@ -429,7 +429,7 @@
 137. CARVER: Two options. One: our friends in Washington learn that a disgraced officer is freelancing a hostage deal through Canada. They'll be offended. Offended people move faster.
     카버: 선택지는 두 가지예요. 하나, 워싱턴의 우리 친구들이 좌천된 직원이 캐나다를 통해 제멋대로 인질 거래를 하고 있다는 걸 알게 된다. 기분 나빠하겠죠. 기분 나쁜 사람들은 더 빨리 움직여요.
 
-138. CARVER: Two: the gentlemen in Tehran who'd prefer the other outcome learn that it's their own counsellor at ICAO carrying the page.
+138. CARVER: Two: the gentlemen in Tehran who'd prefer the other outcome learn that it's their own counselor at ICAO carrying the page.
     카버: 둘, 다른 결말을 원하는 테헤란의 신사분들이 그 종이를 나르는 게 ICAO에 있는 자기네 참사관이라는 걸 알게 된다.
 
 139. CARVER: Both, of course. But not yet. A leak is a match, sir. You don't strike it while the room is empty. You wait until it's full of gas.
@@ -485,7 +485,7 @@
 - **It's going to be.** — '사실이 될 것이다'. 거짓말을 미래 시제로 미루는 말 (034~035)
 - **My government is studying the matter.** — 로지에게 가르친 '안 된다고 안 하면서 안 된다고 하기' (106)
 - **Peace is bad for umbrellas.** — 카버의 '위기 장사' 논리 (123)
-- **You don't strike a match while the room is empty.** — 유출은 시점이 전부(서명 직전) (139~140)
+- **A leak is a match. You don't strike it while the room is empty.** — 유출은 시점이 전부(서명 직전) (139~140)
 - **Everybody has a price.** — 카버의 말버릇 (149~150)
 
 ## 역사 노트 (낭독하지 않음)

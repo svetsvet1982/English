@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 레이건 취임 당일의 인질 석방 (1981년 1월 20일) — 캄란이 "1981년에 우리 선배들은 워싱턴의 취임식 하나 때문에 온 세상을 기다리게 했다"며 테헤란 강경파의 '버티기'를 설명하자, 일라이어스는 444일, 52명, 새 대통령 선서 뒤에야 이륙한 비행기를 짚으며 "다들 메시지는 기억하지만 누가 이겼는지는 아무도 기억 못 한다"고 설득한다. 저녁에 프랭크가 그 뒷이야기(알제를 거쳐 서독, 다음 날 카터가 새 대통령의 특사로 그들을 맞으러 감)를 들려주며 "공 때문에 간 게 아니었다"고 위로한다
 > - 전술 태그: [설득] [블러핑] [비밀] [배신] [거짓말]
-> - 이번 화의 핵심 표현: wheels up / prisoner exchange / sequencing / clemency (commuted, removed) / intermediary / boarding foil / inspector general / routine / counsel present / Nobody goes first. / This is Canada. We apologize, and then we win.
+> - 이번 화의 핵심 표현: wheels up / prisoner exchange / go first / commuted, removed / transponder / boarding foil / Office of Inspector General / routine / counsel present / Nobody goes first. / This is Canada. We apologize, and then we win.
 > - 영사 업무 장면: 영주권 카드를 에빈에 압수당한 다리우시의 귀국 — SB-1(1년 초과 체류자용)이 아니라 무스카트 대사관의 탑승용 여행 증명(boarding foil), 1화 파일 메모를 공관 간 협조로 송부(080~086) · 감찰 통보서(074~079) · 뉘앙스 장면: 감찰관실의 "routine"이 두 번이면 짧은 명단이 아니다(076~078) · 테헤란의 "We will see"가 이 시간엔 '예'(053) · 딜레이니 성명의 "made this possible" = 라나가 원한 '동사 있는 문장'(048, 072~073)
 > - 복선/연결: 11화 약속 "Nobody goes first." → 같은 1분 이륙(시즌 2 "그해 4월에 약속을 지킨 사람", "무스카트의 공항") · '몬트리올의 눈' 진위 확인을 실제로 씀(021~022) · 파리사의 4월 카드 — 날짜만, 월요일 소인, 매년 4월(캄란: 책상 서랍, "공식적으로는 아무도 안 받는다", 시즌 2 연결) · PS752 협상 4/20 ICAO 재개(8화 나디아의 조건대로 오타와가 먼저 발표) · 감찰 통보 → 3부 11화 첫 면담 · 나디아의 개찰구·통화·은행·달력 기록 → 피에르뤽 확인. 일라이어스는 '아직'을 택하고 모른 척한다(3부 1화, 3부 12화 "tell someone with a badge", 4부 6화 자백) · 카버의 고객은 끝내 모름 · 루이자는 이번 주말 조용히 이사
 
@@ -75,7 +75,7 @@
 019. ELIAS: Then let's find some courage that fits on a schedule.
     일라이어스: 그럼 시간표에 들어갈 만한 용기를 찾아보죠.
 
-020. NADIA: Your counsellor is on my second phone. He asked for you, not me. I'm trying not to be offended.
+020. NADIA: Your counselor is on my second phone. He asked for you, not me. I'm trying not to be offended.
     나디아: 당신 참사관이 내 두 번째 전화에 있어요. 나 말고 당신을 찾네요. 기분 안 상하려고 노력 중이에요.
 
 021. ELIAS: Before anything else. The snow in Montreal?
@@ -115,7 +115,7 @@
     딜레이니: 쿠리 씨. 그 창구 남자가 같이 있다고 들었어요. 난 그 사람을 모르고, 그 사람이랑 통화하고 싶어요.
 
 033. ELIAS: Good morning, Mr. Delaney. We've never spoken.
-    일라이어스: 좋은 아침입니다, 딜레이니 씨. 우린 통화한 적 없죠.
+    일라이어스: 좋은 아침입니다, 딜레이니 특사님. 우린 통화한 적 없죠.
 
 034. DELANEY: And we're not speaking now. The Omanis asked for you by description. "The consular officer who wrote the second paragraph." Apparently I'm the only person in Washington who didn't know it was you.
     딜레이니: 지금도 안 하는 거고요. 오만 쪽에서 인상착의로 당신을 찾더군요. "둘째 문단을 쓴 영사관 직원." 그게 당신인 걸 워싱턴에서 나만 몰랐나 봐요.
@@ -133,7 +133,7 @@
     딜레이니: 그쪽 비행기가 진짜로 움직이는지 내가 어떻게 알죠?
 
 039. ELIAS: Same way they know yours does. Every airliner broadcasts its position. Your duty officer, their man in Tehran, and my consul general's teenage nephew can all watch both planes on a phone app.
-    일라이어스: 그쪽이 특사님 비행기를 아는 방법이랑 똑같아요. 모든 여객기는 위치 신호를 쏴요. 특사님 당직관도, 테헤란의 그 남자도, 우리 총영사 조카도 휴대폰 앱으로 두 비행기를 다 볼 수 있어요.
+    일라이어스: 그쪽이 특사님 비행기를 아는 방법이랑 똑같아요. 모든 여객기는 위치 신호를 쏴요. 특사님 당직관도, 테헤란의 그 남자도, 우리 총영사의 십대 조카도 휴대폰 앱으로 두 비행기를 다 볼 수 있어요.
 
 040. DELANEY: And if theirs stays on the ground while ours takes off?
     딜레이니: 우리 건 뜨는데 그쪽 건 땅에 그대로 있으면요?
@@ -162,7 +162,7 @@
 048. RANA: One sentence. With a verb in it, please.
     라나: 한 문장이요. 동사가 들어간 걸로 부탁합니다.
 
-049. DELANEY: You'll have your verb, Colonel. Counsellor, I didn't hear your voice on this call, and I'm grateful for it. Muscat names the minute.
+049. DELANEY: You'll have your verb, Colonel. Counselor, I didn't hear your voice on this call, and I'm grateful for it. Muscat names the minute.
     딜레이니: 동사 드리죠, 대령님. 참사관님, 이 통화에서 당신 목소리는 못 들은 걸로 하죠. 고마워요. 무스카트가 시각을 정합니다.
 
 050. KAMRAN: Give me six minutes with Tehran. The man on my other phone has never been offered a minute before. He may like it.
@@ -232,7 +232,7 @@
     글로리아: 일라이어스. 내 방 말고 창구에서요. 문이 사람들을 불안하게 한다면서요.
 
 072. GLORIA: Two things came in this morning. The first is Mr. Delaney's statement. "We are grateful to the Sultanate of Oman, and to Pakistan, whose quiet and patient work made this possible."
-    글로리아: 오늘 아침 두 가지가 왔어요. 첫째는 딜레이니 씨 성명. "이를 가능케 한 오만 술탄국, 그리고 조용하고 끈기 있게 일해 준 파키스탄에 감사드린다."
+    글로리아: 오늘 아침 두 가지가 왔어요. 첫째는 딜레이니 씨 성명. "오만 술탄국, 그리고 조용하고 끈기 있는 노력으로 이를 가능케 한 파키스탄에 감사드린다."
 
 073. ELIAS: "Made this possible." The colonel got his verb.
     일라이어스: "가능케 했다." 대령님이 동사를 받으셨네요.
@@ -244,7 +244,7 @@
     일라이어스: 언제요?
 
 076. GLORIA: It doesn't say. It says "routine." Twice.
-    글로리아: 안 써 있어요. '통상적'이라고만 써 있어요. 두 번이나.
+    글로리아: 안 쓰여 있어요. '통상적'이라고만 쓰여 있어요. 두 번이나.
 
 077. ELIAS: What does "routine" mean in that office?
     일라이어스: 그 사무실에서 '통상적'은 무슨 뜻이에요?
@@ -271,7 +271,7 @@
     글로리아: "2026년 12월 9일부터 에빈 교도소에 비자발적으로 구금." 마리솔이 서명했네요. 서류를 무겁게 만들어 놨군요.
 
 085. ELIAS: I promised his sister. Paper was all I had.
-    일라이어스: 누이한테 약속했어요. 가진 게 서류뿐이었으니까요.
+    일라이어스: 여동생한테 약속했어요. 가진 게 서류뿐이었으니까요.
 
 086. GLORIA: Send it to Muscat as a routine inter-post courtesy. And Elias, I'm going to write something in your file, and you're not going to read it until I retire.
     글로리아: 무스카트에 공관 간 통상 협조로 보내요. 그리고 일라이어스, 당신 파일에 뭘 좀 적을 거예요. 내가 은퇴할 때까진 읽지 마요.
@@ -316,7 +316,7 @@
     일라이어스: 저도 받았어요. 월요일 소인이에요. 오만이 아무것도 서명하기 전이었죠.
 
 100. KAMRAN: She was sure, and I was not. She told me on the phone from Muscat that she will send one every April, for as long as she lives.
-    캄란: 그녀는 확신했고 저는 아니었죠. 무스카트에서 전화로 그러더군요. 살아 있는 한 매년 4월마다 한 장씩 보내겠다고.
+    캄란: 아베디 씨는 확신했고 저는 아니었죠. 무스카트에서 전화로 그러더군요. 살아 있는 한 매년 4월마다 한 장씩 보내겠다고.
 
 101. ELIAS: Where will you keep yours?
     일라이어스: 그 카드는 어디에 두실 거예요?
@@ -342,8 +342,8 @@
 108. ELIAS: Za'atar at two in the morning, and tea until I could see through my hands.
     일라이어스: 새벽 두 시에 자타르, 그리고 손이 비쳐 보일 때까지 차.
 
-109. FRANK: That's breakfast, technically. I saw the news. A man in Pittsburgh is home, and two men in Tehran. Same day.
-    프랭크: 그건 엄밀히 말하면 아침이지. 뉴스 봤다. 피츠버그 사람이 집에 왔고, 테헤란 사람 둘도. 같은 날.
+109. FRANK: That's breakfast, technically. I saw the news. A man from Pittsburgh is free, and two men are home in Tehran. Same day.
+    프랭크: 그건 엄밀히 말하면 아침이지. 뉴스 봤다. 피츠버그 사람이 풀려났고, 테헤란 사람 둘도 집에 갔고. 같은 날.
 
 110. ELIAS: Same minute, actually. Dad, tell me about 1981. The part after the runway.
     일라이어스: 정확히는 같은 분에. 아빠, 1981년 얘기 해 줘. 활주로 다음 부분.
@@ -473,7 +473,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **wheels up** — 이륙(바퀴가 활주로를 떠남). 이번 화 제목이자 석방의 순간 (060)
-- **go first / give first** — 먼저 움직이다/먼저 내주다. 교환 협상의 체면 문제 (009, 035)
+- **go first / give first** — 먼저 움직이다/먼저 내주다. 교환 협상의 체면 문제 (009, 035, 043)
 - **commuted, removed** — 감형되고 추방된(대통령 사면권으로 형을 줄이고 이민 절차로 내보냄, 9화 줄리아의 설명) (008)
 - **The snow in Montreal?** — 진위 확인 질문. 정답은 "Wet, grey, and sideways." (021~022, 105)
 - **Muscat names one minute.** — 중재국이 1분을 정한다. 세 번째 문의 핵심 (037)
