@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 9화 · 서사 기능: 전달책 대면 · 블러핑으로 받아 낸 자백 · '7층'의 첫 언급 · 증인의 실종
-> - 배경: 포기 바텀 Lou's 다이너 앞 톰의 차 안(2028년 11월 3일 금요일 20:30) → 같은 날 21:00 Lou's 안쪽 칸막이 자리 → 같은 날 23:40 일라이어스의 아파트(줄리아와 전화) → 11월 4일(토) 10:40 볼티모어 연방 검찰청 앞 커피숍
+> - 배경: 포기 바텀 Lou's 다이너 앞 톰의 차 안(2028년 11월 3일 금요일 20:30) → 같은 날 21:00 Lou's 안쪽 칸막이 자리 → 같은 날 23:40 일라이어스의 아파트(줄리아와 전화) → 11월 4일(토) 10:50 볼티모어 연방 검찰청 앞 커피숍
 > - 등장인물: 일라이어스 그랜트, 톰 레예스, 루(Lou's 주인), 브랜든 콜, 줄리아 박-그랜트(전화 → 대면), 매기 홀러웨이(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 2010년 위키리크스 '케이블게이트' — 25만여 건의 국무부 전문 — 브랜든이 "난 매닝처럼 25만 건을 쏟아붓지 않았다, 그때도 죽은 사람은 없었다"고 자기 합리화하자, 일라이어스가 매닝의 35년형과 주멕시코 대사의 사임, 신변이 위험해져 옮겨야 했던 취재원들로 반박하며 압박한다
@@ -388,8 +388,8 @@
 124. ELIAS: Then we'll all go. Thank you, Jules. I mean it.
     일라이어스: 그럼 다 같이 가자. 고마워, 줄스. 진심이야.
 
-125. TOM: Ten forty. He's not coming, man.
-    톰: 열 시 40분. 안 온다, 대장.
+125. TOM: Ten fifty. He's not coming, man.
+    톰: 열 시 50분. 안 온다, 대장.
 
 126. ELIAS: He's late. Frightened people are late.
     일라이어스: 늦는 거야. 겁먹은 사람은 늦어.
@@ -406,8 +406,8 @@
 130. ELIAS: "They know about the pie. Don't look for me. Tell your assistant I'm sorry."
     일라이어스: "그 사람들이 파이 얘기를 알아요. 날 찾지 마세요. 보좌관한테 미안하다고 전해 주세요."
 
-131. JULIA: He's not coming. My agent waited forty minutes. I've been doing this for fifteen years. They don't come back after forty minutes.
-    줄리아: 안 와. 우리 요원이 40분 기다렸어. 나 이 일 15년 했어. 40분 지나면 안 돌아와.
+131. JULIA: He's not coming. My agent waited fifty minutes. I've been doing this for fifteen years. They don't come back after fifty minutes.
+    줄리아: 안 와. 우리 요원이 50분 기다렸어. 나 이 일 15년 했어. 50분 지나면 안 돌아와.
 
 132. ELIAS: "They know about the pie." Tom, who knew about last night?
     일라이어스: "그 사람들이 파이 얘기를 안다." 톰, 어젯밤 일 누가 알았지?

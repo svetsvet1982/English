@@ -265,8 +265,8 @@
 083. ELIAS: How long is not forever?
     일라이어스: 영원히가 아니면 얼마나?
 
-084. DMITRI: Until the ice breaks in the Kola Bay. Call it March. And in exchange, your sanctions stay on the shelf, and your President doesn't say the word "Russia" in front of a camera.
-    드미트리: 콜라만의 얼음이 깨질 때까지. 3월이라고 해 두지. 그 대가로 너희 제재는 계속 선반 위에 두고, 너희 대통령은 카메라 앞에서 '러시아'라는 단어를 입에 올리지 않는 거야.
+084. DMITRI: Until the polar winter is over in Murmansk. Call it March. And in exchange, your sanctions stay on the shelf, and your President doesn't say the word "Russia" in front of a camera.
+    드미트리: 무르만스크의 극지 겨울이 끝날 때까지. 3월이라고 해 두지. 그 대가로 너희 제재는 계속 선반 위에 두고, 너희 대통령은 카메라 앞에서 '러시아'라는 단어를 입에 올리지 않는 거야.
 
 085. ELIAS: I can't promise what the President will say.
     일라이어스: 대통령이 무슨 말을 할지는 내가 약속 못 해.

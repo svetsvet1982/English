@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 12화 · 서사 기능: 1부 피날레 · 교환 성공 · 진실의 첫 조각 · 패턴 발견
-> - 배경: 핀란드–러시아 국경 라야-요세피 검문소(2028년 3월 7일 화요일 새벽 06:30~07:30, 영하 30도) → 헬싱키 미국 대사관 회의실(같은 날 오후, 캘러웨이와 화상) → 헬싱키 대사관 게스트하우스(같은 날 밤) → 대사관 SCIF(자정 무렵, 데이턴과 전화)
+> - 배경: 핀란드–러시아 국경 라야-요세피 검문소(2028년 3월 7일 화요일 새벽 06:30~07:30, 영하 31도) → 헬싱키 미국 대사관 회의실(같은 날 오후, 캘러웨이와 화상) → 헬싱키 대사관 게스트하우스(같은 날 밤) → 대사관 SCIF(자정 무렵, 데이턴과 전화)
 > - 등장인물: 일라이어스 그랜트, 사미라 하다드, 톰 레예스, 드미트리 소콜로프, 피터 룬드, 옐레나 마르코바, 카탸 마르코바, 매기 홀러웨이, 로버트 캘러웨이 국무장관(화상), 로지 그랜트(전화), 프랭크 그랜트(전화), 아호 대위(핀란드 국경경비대, 단역)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: "Trust, but verify" — 레이건과 INF 조약 (1987). 드미트리가 "레이건이 우리 속담을 훔쳤다"며 검증 절차를 요구하고, 프랭크가 "검증은 불신이 아니라 누구의 기분에도 기대지 않는 장치"라는 교훈을 준다. 보조: 아벨–파워스 교환과 프라이어 석방 확인 (1962) — 일라이어스가 동시 통과를 고집하는 근거
@@ -70,8 +70,8 @@
 018. TOM: That drive is the whole point. Without it, there's no inquiry.
     톰: 그 드라이브가 핵심이야. 그게 없으면 조사도 없어.
 
-019. DMITRI: Without it leaving, there's no exit stamp. The commander is a simple man. He reads his orders, he likes his pension, and this morning he's decided he likes the colonel more than me.
-    드미트리: 그게 국경을 넘으면 출국 도장이 없어. 지휘관은 단순한 사람이야. 명령을 읽고, 연금을 좋아하지. 그리고 오늘 아침엔 나보다 대령이 더 좋아졌나 봐.
+019. DMITRI: Without it staying behind, there's no exit stamp. The commander is a simple man. He reads his orders, he likes his pension, and this morning he's decided he likes the colonel more than me.
+    드미트리: 그게 여기 남지 않으면 출국 도장도 없어. 지휘관은 단순한 사람이야. 명령을 읽고, 연금을 좋아하지. 그리고 오늘 아침엔 나보다 대령이 더 좋아졌나 봐.
 
 020. SAMIRA: So Gromov lost the girl, and now he's going after the data.
     사미라: 그러니까 그로모프가 아이를 놓치니까 이번엔 자료를 노리는 거네요.
@@ -268,8 +268,8 @@
 084. ELIAS: Fair enough.
     일라이어스: 알겠어요.
 
-085. MAGGIE: I mean it, Elias. If it ended up on the wrong desk, I'd hate for all of this to unravel because one clerk wanted his name in the Sentinel.
-    매기: 진심이야, 일라이어스. 그게 엉뚱한 책상에 올라가서, 서기 하나가 센티널에 이름 좀 내 보겠다고 이 모든 게 풀려 버리는 건 정말 싫거든.
+085. MAGGIE: I mean it, Elias. I'd hate for this to end up on the wrong desk, and for all of this to unravel because one clerk wanted his name in the Sentinel.
+    매기: 진심이야, 일라이어스. 이게 엉뚱한 책상에 올라가서, 서기 하나가 <센티널>에 이름 좀 내 보겠다고 이 모든 게 풀려 버리는 건 정말 싫거든.
 
 086. ELIAS: So would I. Excuse me — it's my daughter.
     일라이어스: 저도요. 잠깐만요, 딸이에요.
@@ -310,8 +310,8 @@
 098. SAMIRA: Dr. Markova, you said you wanted to talk tonight. We can do it tomorrow, with the Norwegians, if you'd rather.
     사미라: 마르코바 박사님, 오늘 밤에 이야기하고 싶다고 하셨죠. 원하시면 내일 노르웨이 측이랑 같이 해도 돼요.
 
-099. YELENA: No. I promised myself that the night Katya was safe, I would tell you the thing I did not tell you in Helsinki. Or in Tromsø.
-    옐레나: 아뇨. 카탸가 안전해지는 날 밤에, 헬싱키에서도 트롬쇠에서도 말하지 않은 걸 말하기로 스스로 약속했어요.
+099. YELENA: No. I promised myself that the night Katya was safe, I would tell you the thing I did not tell you in Helsinki. Or in the files I sent to Tromsø.
+    옐레나: 아뇨. 카탸가 안전해지는 날 밤에, 헬싱키에서도, 트롬쇠로 보낸 파일에서도 말하지 않은 걸 말하기로 스스로 약속했어요.
 
 100. ELIAS: You didn't trust us.
     일라이어스: 우릴 못 믿으셨군요.
@@ -367,14 +367,14 @@
 117. ELIAS: Someone who knew that file would be read one day. By someone like us.
     일라이어스: 언젠가 그 서류를 누가 읽을 거라는 걸 알았던 사람이요. 우리 같은 누군가가요.
 
-118. ELIAS: Do you still have that copy?
-    일라이어스: 그 사본 아직 갖고 계세요?
+118. SAMIRA: Do you still have that copy?
+    사미라: 그 사본 아직 갖고 계세요?
 
 119. YELENA: It is in Katya's skating bag, in the lining. Nobody searches a child's skates. Not even Gromov.
     옐레나: 카탸 스케이트 가방 안감 속에 있어요. 애 스케이트는 아무도 안 뒤져요. 그로모프조차도요.
 
 120. TOM: Remind me never to play poker with you.
-    톰: 박사님이랑은 절대 포커 치지 말라고 나한테 상기시켜 줘요.
+    톰: 나중에 내가 박사님이랑 포커 친다고 하면 좀 말려 줘.
 
 121. ELIAS: Dr. Markova, who else have you told about this?
     일라이어스: 마르코바 박사님, 이 얘기 또 누구한테 하셨어요?
@@ -412,8 +412,8 @@
 132. ELIAS: Read me the dates again. Not what leaked. When.
     일라이어스: 날짜만 다시 읽어 줘요. 뭐가 새었는지 말고, 언제인지.
 
-133. SAMIRA: The day before acceptance. The hour Callaway softened. The week Berlin decided. The day before signing. Two days before the exchange.
-    사미라: 수용 전날. 캘러웨이가 누그러진 그 시각. 베를린이 결정한 그 주. 서명 전날. 교환 이틀 전.
+133. SAMIRA: The day before acceptance. The hour Callaway softened. The night Berlin decided. The day before signing. Two days before the exchange.
+    사미라: 수용 전날. 캘러웨이가 누그러진 그 시각. 베를린이 결정한 그날 밤. 서명 전날. 교환 이틀 전.
 
 134. ELIAS: It's not what they leak, Samira. It's when. Every single one hit right before a deal closed.
     일라이어스: 중요한 건 뭘 흘리느냐가 아니에요, 사미라. 언제냐죠. 하나도 빠짐없이 타결 직전에 터졌어요.
