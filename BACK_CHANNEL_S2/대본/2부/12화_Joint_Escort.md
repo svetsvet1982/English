@@ -272,7 +272,7 @@
     사미라: 파일 하나 만들게요, 장관님. 종이로요.
 
 086. CALLAWAY: And Elias? Good work out there. The President is going to love "historic." Results, Elias. And poetry.
-    캘러웨이: 그리고 일라이어스. 저기서 잘했어. 대통령이 '역사적'을 아주 좋아할 거야. 결과야, 일라이어스. 그리고 시도.
+    캘러웨이: 그리고 일라이어스. 저기서 잘했어. 대통령이 '역사적'을 아주 좋아할 거야. 결과야, 일라이어스. 그리고 시(詩)도.
 
 087. KAMRAN: Your Secretary said "historic" four times. I counted.
     캄란: 당신네 장관이 '역사적'을 네 번 말했어요. 제가 셌어요.

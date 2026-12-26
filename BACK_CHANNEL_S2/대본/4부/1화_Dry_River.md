@@ -391,8 +391,8 @@
 125. ELIAS: German submarines sank two Mexican tankers in May of '42.
     일라이어스: 1942년 5월에 독일 잠수함이 멕시코 유조선 두 척을 침몰시켰지.
 
-126. FRANK: And Mexico declared war on the Axis that same month and sent a fighter squadron to the Philippines. Our farms needed workers, so the braceros came that summer. Two countries who needed each other wrote that treaty.
-    프랭크: 그리고 멕시코가 바로 그달에 추축국에 선전포고하고 필리핀에 전투비행대대를 보냈지. 우리 농장들은 일손이 필요해서 그해 여름에 브라세로들이 왔고. 그 조약은 서로가 필요했던 두 나라가 쓴 거야.
+126. FRANK: And Mexico declared war on the Axis that same month and sent a fighter squadron to the Philippines. Our farms needed workers, so the braceros came that fall. Two countries who needed each other wrote that treaty.
+    프랭크: 그리고 멕시코가 바로 그달에 추축국에 선전포고하고 필리핀에 전투비행대대를 보냈지. 우리 농장들은 일손이 필요해서 그해 가을에 브라세로들이 왔고. 그 조약은 서로가 필요했던 두 나라가 쓴 거야.
 
 127. ELIAS: Did everyone on our side like it? Somebody always complains about a treaty.
     일라이어스: 우리 쪽에선 다들 좋아했어? 조약엔 늘 불평하는 사람이 있잖아.

@@ -455,7 +455,7 @@
     일라이어스: 아직입니다, 장관님.
 
 147. CALLAWAY: Well. You did good, Elias. Results, Elias. And poetry.
-    캘러웨이: 그래. 잘했어, 일라이어스. 결과야, 일라이어스. 그리고 시도.
+    캘러웨이: 그래. 잘했어, 일라이어스. 결과야, 일라이어스. 그리고 시(詩)도.
 
 148. SAMIRA: He's gone. You told him "not yet." In this room.
     사미라: 가셨어요. 장관님께 "아직"이라고 하셨네요. 이 방에서.

@@ -439,7 +439,7 @@
 141. ELIAS: Not forever. When there's paper, you'll be the first call. That's a promise, not a futures contract.
     일라이어스: 영원히는 아니에요. 서류가 나오면 첫 전화는 당신이에요. 그건 약속이지 선물 거래가 아니에요.
 
-142. LENA: It sounds exactly like one. Goodnight, Elias. Tell Samira she owes me a pie.
+142. LENA: It sounds exactly like one. Good night, Elias. Tell Samira she owes me a pie.
     레나: 딱 선물 거래처럼 들리는데요. 잘 자요, 일라이어스. 사미라한테 파이 하나 빚졌다고 전해요.
 
 143. FRANK: You sound like you've been arguing. Did you eat?

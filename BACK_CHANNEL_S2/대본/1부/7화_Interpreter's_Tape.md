@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1976년 판문점 도끼 사건과 '폴 버니언 작전' — 벨 대사가 '압도적이되 좁은 대응'의 본보기로 꺼내고, 캘러웨이가 "B-52를 띄웠더니 굴복했다"며 무력 과시로 왜곡하자 일라이어스가 "폭탄은 한 발도 떨어지지 않았고, 자른 건 나무 한 그루뿐"이라고 반박한다
 > - 전술 태그: [거짓말] [블러핑] [유출] [배신 의혹] [설득]
-> - 이번 화의 핵심 표현: room tone / provenance / chain of custody / through channels / That's what he said. It's not what he meant. / I don't recall saying that. vs. I never said that. / administrative leave / Permission to be blunt?
+> - 이번 화의 핵심 표현: room tone / provenance / chain of custody / through channels / Those were her words. It's not what she meant. / I don't recall saying that. vs. I never said that. / administrative leave / Permission to be blunt?
 > - 복선/연결: F-2(서울 회의 녹취 기반 합성 음성) · 그레이스의 녹음기 위치가 증명한 '천장 마이크' · 도청기 설치일(8월 28일)이 회의실 예약일보다 앞섬 → 누군가 미국 대표단의 동선을 먼저 알았다(2부 8화 일정 유출 복선) · 캘러웨이의 "금요일까지 증명해"
 
 ---
@@ -217,7 +217,7 @@
 067. GRACE: "Sinjung." It means "careful," but in her mouth it meant "we're watching you." I said "careful." I should have said "cautious, and we'll remember."
     그레이스: "신중"이요. 뜻은 '조심스럽다'인데, 그분 입에선 '지켜보고 있다'는 뜻이었어요. 전 "careful"이라고 했죠. "신중하게, 그리고 잊지 않겠다"라고 했어야 했는데.
 
-068. ELIAS: That's what she said. It's not what she meant.
+068. ELIAS: Those were her words. It's not what she meant.
     일라이어스: 그게 그분이 한 말이고, 뜻은 그게 아니었다는 거네요.
 
 069. GRACE: You stole my line, Deputy Secretary.
@@ -475,7 +475,7 @@
 - **chain of custody** — 증거 관리의 연속성, 누가 언제 파일을 다뤘는지의 기록 / Our chain of custody has a hole in it (040)
 - **administrative leave** — (조사 중) 직무 정지 / placed on administrative leave and her clearance suspended (042)
 - **"a little difficult"** — 일본식 완곡 거절. '아마도'가 아니라 '안 된다' (057–058)
-- **That's what he said. It's not what he meant.** — 그레이스의 말버릇. 일라이어스가 she로 바꿔 되돌려준다 (068)
+- **Those were her words. It's not what she meant.** — 그레이스의 말버릇을 일라이어스가 되돌려준다 (068)
 - **provenance** — (파일·증거의) 출처와 이력 / Provenance beats explanation every time. (088)
 - **I don't recall saying that. / I never said that. / That's not my voice.** — 같은 부인, 다른 무게: 자기방어 / 확신 / 검증 가능한 주장 (099)
 - **denial** — 부인 / 일라이어스가 105에서 세 문장을 순서대로 쓴다
