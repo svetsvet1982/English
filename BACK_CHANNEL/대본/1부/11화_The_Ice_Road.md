@@ -280,8 +280,8 @@
 088. ELIAS: Ken Taylor, the Canadian ambassador, and John Sheardown.
     일라이어스: 캐나다 대사 켄 테일러랑 존 시어다운.
 
-089. FRANK: Right. And everyone remembers the fake movie — the CIA man, Tony Mendez, flying in as a Canadian producer scouting locations for a science-fiction picture called "Argo."
-    프랭크: 그렇지. 다들 가짜 영화는 기억해. CIA 요원 토니 멘데스가 캐나다 영화 제작자로 위장해서, 「아르고」라는 SF 영화 촬영지를 보러 온 척 들어갔지.
+089. FRANK: Right. And everyone remembers the fake movie — the CIA man, Tony Mendez, flying in as a movie producer scouting locations for a science-fiction picture called "Argo."
+    프랭크: 그렇지. 다들 가짜 영화는 기억해. CIA 요원 토니 멘데스가 영화 제작자로 위장해서, 「아르고」라는 SF 영화 촬영지를 보러 온 척 들어갔지.
 
 090. TOM: Best op the Agency ever ran. We walked six people out through the front door of Mehrabad airport.
     톰: CIA 역사상 최고의 작전이야. 메흐라바드 공항 정문으로 여섯 명을 데리고 걸어 나왔으니까.
