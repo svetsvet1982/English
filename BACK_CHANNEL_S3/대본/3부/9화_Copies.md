@@ -366,7 +366,7 @@
 116. PIERRE-LUC: What does that mean?
     피에르뤽: 그게 무슨 뜻이에요?
 
-117. CARVER: It means my principals will stop buying paper and start buying people. The autumn is going to be busy, and the ocean is very big.
+117. CARVER: It means my principals will stop buying paper and start buying people. The fall is going to be busy, and the ocean is very big.
     카버: 내 의뢰인들이 종이 사는 걸 그만두고 사람을 사기 시작할 거라는 뜻이에요. 가을은 바쁠 거고, 바다는 아주 넓죠.
 
 118. CARVER: Go back to your passports. I'll call you when I need you. And Pierre-Luc? Eat something. You look like a man who's been honest by accident.

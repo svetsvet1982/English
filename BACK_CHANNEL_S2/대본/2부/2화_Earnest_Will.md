@@ -346,7 +346,7 @@
 110. LENA: A small firm in London. Two editors, and sources they protect better than I do.
     레나: 런던의 작은 회사예요. 편집자 둘, 그리고 저보다 더 철저히 보호하는 취재원들.
 
-111. ELIAS: It keeps happening this autumn. A hotel vent in Seoul, a flight number on CNN, a car schedule in Tokyo, and now this.
+111. ELIAS: It keeps happening this fall. A hotel vent in Seoul, a flight number on CNN, a car schedule in Tokyo, and now this.
     일라이어스: 올가을 들어 계속 이래요. 서울의 호텔 환기구, CNN에 나온 항공편 번호, 도쿄의 차량 일정, 그리고 이번.
 
 112. LENA: I wasn't going to say it. But yes. Somebody in your building has a very generous calendar.

@@ -234,7 +234,7 @@
 072. ELIAS: That's the most honest thing anyone in Washington has said to me in two years.
     일라이어스: 2년 동안 워싱턴 사람한테 들은 말 중에 제일 정직한 말이네요.
 
-073. ANSELL: Then let me add one more. I'll be back in the autumn. Between now and then, Mr. Grant, I'd do nothing at all outside the scope of your duties.
+073. ANSELL: Then let me add one more. I'll be back in the fall. Between now and then, Mr. Grant, I'd do nothing at all outside the scope of your duties.
     앤설: 그럼 하나 더 보태죠. 가을에 다시 올 거예요. 그때까지, 그랜트 씨, 저라면 업무 범위 밖의 일은 아무것도 안 하겠어요.
 
 074. ELIAS: This afternoon I'm going to the airport. On my own time.

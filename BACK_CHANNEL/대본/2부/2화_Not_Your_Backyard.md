@@ -238,7 +238,7 @@
 074. ANA: Cancel the ten-forty, Renato. And close the door on your way out.
     아나: 10시 40분 일정 취소해요, 헤나투. 나가면서 문 닫고요.
 
-075. ELIAS: Thank you. I know what a cancelled meeting costs in an election year.
+075. ELIAS: Thank you. I know what a canceled meeting costs in an election year.
     일라이어스: 감사합니다. 선거가 있는 해에 일정 하나 취소하는 게 어떤 건지 압니다.
 
 076. ANA: Don't thank me yet. Now the part nobody in my government knows. Not the president, not Renato. My grandfather came home with a piece of paper.
