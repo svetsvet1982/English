@@ -10,8 +10,8 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 엘리안 곤살레스 사건 (1999~2000) — 몬테이루가 "마이애미가 워싱턴을 이겼다"고 왜곡하자 카버가 바로잡고, 일라이어스는 루이자에게 "마이애미 정치가 외교를 삼킨" 사례로 들려준다
 > - 전술 태그: [설득] [비밀] [블러핑] [유출]
-> - 이번 화의 핵심 표현: in exile / I'm not in a position to comment. vs. I have no comment. / Section 222(f) / non-refoulement / shell company / registered agent / asylum / Nobody follows a woman who…
-> - 영사 업무 장면: 외부 전화의 비자 기록 조회 요청을 222(f) 비밀 유지 조항으로 거절 · 뉘앙스 장면: 국무부 대변인의 "not in a position to comment"(044~048)
+> - 이번 화의 핵심 표현: the opposition in exile / I'm not in a position to comment. vs. No comment. / Section 222(f) / non-refoulement / shell company / registered agent / file a refugee claim / a distinction without a difference
+> - 영사 업무 장면: 외부 전화의 비자 기록 조회 요청을 222(f) 비밀 유지 조항으로 거절 · 뉘앙스 장면: 국무부 대변인의 "not in a position to comment"(045~048)
 > - 복선/연결: 백악관이 국무부를 건너뛰고 키토 대사관에 새벽 비자 발급을 지시(카버의 로비) · 시청자만 보는 브뤼셀 계좌 끝자리 440917 · 몬테이루가 카버에게 '두 번째 휴대전화'를 처음 털어놓음 → 4화 추적 · 리스본 직항 공관에 걸려 온 조회 전화 · 로지의 추수감사절 몬트리올 방문 요청(8화) · 국무부 '측근 비자 신속 처리' 지시 → 3화
 
 ---
@@ -27,8 +27,8 @@
 003. MONTEIRO: Opa-locka. It sounds like a place where people disappear.
     몬테이루: 오파로카라. 사람이 사라지는 동네 이름 같군요.
 
-004. CARVER: It's a place where private jets land without a terminal full of witnesses. You'll find that's a better quality.
-    카버: 목격자로 가득한 터미널 없이 전용기가 내릴 수 있는 곳이죠. 그쪽이 더 나은 장점이라는 걸 아시게 될 겁니다.
+004. CARVER: It's a place where private jets land without a terminal full of witnesses. You'll come to appreciate that.
+    카버: 목격자로 가득한 터미널 없이 전용기가 내릴 수 있는 곳이죠. 곧 그 진가를 아시게 될 겁니다.
 
 005. MONTEIRO: Buenos Aires, then Quito, then six hours over the Caribbean with my lawyer praying in the back. I was told this would be simple.
     몬테이루: 부에노스아이레스, 키토, 그리고 변호사가 뒷좌석에서 기도하는 동안 카리브해 위로 여섯 시간. 간단할 거라고 들었는데요.
@@ -51,7 +51,7 @@
 011. MONTEIRO: Your fee has been paid, I believe.
     몬테이루: 수수료는 이미 지불된 걸로 아는데요.
 
-012. CARVER: The second tranche cleared this morning into the Brussels account. The one ending four-four-oh-nine-one-seven. Thank you for your punctuality.
+012. CARVER: The second tranche cleared this morning into the Brussels account. The one ending four-four-zero-nine-one-seven. Thank you for your punctuality.
     카버: 두 번째 분할금이 오늘 아침 브뤼셀 계좌로 들어왔습니다. 끝자리 440917번이요. 시간을 지켜 주셔서 감사합니다.
 
 013. MONTEIRO: In Brazil, the Supreme Court ordered me to surrender my passport on Monday. By the time their messenger reached my house, I was already in Argentina, drinking coffee.
@@ -103,7 +103,7 @@
     카버: 3월에 의원님은 제 눈을 보면서 기기는 딱 하나라고 하셨어요. 전 그 한 문장 위에 의원님 보안 체계 전체를 세웠고요.
 
 029. MONTEIRO: A man is allowed one secret from his consultants.
-    몬테이루: 컨설턴트한테 비밀 하나쯤은 있어도 되잖소.
+    몬테이루: 컨설턴트한테 비밀 하나쯤은 있어도 되지 않습니까.
 
 030. CARVER: A man is allowed as many secrets as he likes, until one of them gets on a plane. What's on it?
     카버: 비밀은 얼마든지 가지셔도 됩니다. 그중 하나가 비행기를 타기 전까지는요. 뭐가 들어 있죠?
@@ -213,8 +213,8 @@
 065. JULIA: Rosie is fourteen, so no, but nothing medical. She wants to spend Thanksgiving with you in Montreal. Her words were, "Dad's probably alone with a microwave."
     줄리아: 로지는 열네 살이니까 안 괜찮지. 그래도 아픈 건 아니야. 추수감사절을 몬트리올에서 너랑 보내고 싶대. 걔 표현으로는 "아빠는 아마 전자레인지랑 단둘이 있을 거야"래.
 
-066. ELIAS: That's fair, actually. Canada had Thanksgiving three weeks ago. Nobody here will even notice.
-    일라이어스: 맞는 말이긴 해. 캐나다 추수감사절은 3주 전에 끝났어. 여기선 아무도 신경도 안 써.
+066. ELIAS: That's fair, actually. Canada had Thanksgiving two weeks ago. Nobody here will even notice.
+    일라이어스: 맞는 말이긴 해. 캐나다 추수감사절은 2주 전에 끝났어. 여기선 아무도 신경도 안 써.
 
 067. JULIA: The consulate has a potluck, doesn't it? She'll want to see where you work. Be warned, she's been telling her friends you're "in intelligence."
     줄리아: 영사관에서 포틀럭 하잖아? 너 일하는 데 보고 싶어 할 거야. 미리 경고하는데, 걔 친구들한테 아빠가 '정보 쪽'에 있다고 말하고 다녀.
@@ -232,7 +232,7 @@
     누르: 일라이어스. 늘 앉는 자리, 주방 문 옆이요. 누가 와요?
 
 072. ELIAS: Someone's coming. If it's a woman with a very fast voice, she's mine.
-    일라이어스: 누가 와요. 말이 엄청 빠른 여자면 제 손님이에요.
+    일라이어스: 네, 와요. 말이 엄청 빠른 여자면 제 손님이에요.
 
 073. NOUR: It's always a fast voice or a slow one. Tea?
     누르: 늘 말 빠른 사람 아니면 말 느린 사람이죠. 차 드려요?

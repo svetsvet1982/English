@@ -237,8 +237,8 @@
 073. MONTEIRO: Who is this man? Why do I care about a man at a window?
     몬테이루: 그게 누군데요? 창구에 앉은 남자를 내가 왜 신경 써야 하죠?
 
-074. CARVER: Because on Thanksgiving, Washington asked every post in Canada about fourteen of your people. Most of them answered in a page. Montreal answered in four lines.
-    카버: 추수감사절에 워싱턴이 캐나다의 모든 공관에 의원님 사람 열네 명에 대해 물었거든요. 대부분은 한 쪽 분량으로 답했어요. 몬트리올은 네 줄로 답했고요.
+074. CARVER: Because over Thanksgiving, Washington asked every post in Canada about fourteen of your people. Most of them answered in a page. Montreal answered in four lines.
+    카버: 추수감사절 연휴에 워싱턴이 캐나다의 모든 공관에 의원님 사람 열네 명에 대해 물었거든요. 대부분은 한 쪽 분량으로 답했어요. 몬트리올은 네 줄로 답했고요.
 
 075. MONTEIRO: Four lines saying what?
     몬테이루: 무슨 네 줄이요?
@@ -349,13 +349,13 @@
     에밀리: 그러니까 제가 저 사람을 모욕하는 동시에 지지한 거네요.
 
 111. ELIAS: In one word. It's actually impressive. Let's get you in the car before you say "fascinating."
-    일라이어스: 한 단어로요. 사실 대단한 거예요. '매혹적이네요'라고 말하기 전에 차에 타죠.
+    일라이어스: 한 단어로요. 사실 대단한 거예요. '정말 흥미진진하네요'라고 말하기 전에 차에 타죠.
 
 112. EMILIE: Are you going to report me? Please. It's my first summit.
     에밀리: 저 보고하실 거예요? 제발요. 첫 정상회의란 말이에요.
 
 113. ELIAS: I'm going to write it down, because if I don't, someone else will write it for me, and their version will be worse.
-    일라이어스: 적을 거예요. 안 적으면 다른 누군가가 나 대신 적을 거고, 그쪽 버전은 더 나쁠 테니까요.
+    일라이어스: 적을 거예요. 안 적으면 다른 누군가가 저 대신 적을 거고, 그쪽 버전은 더 나쁠 테니까요.
 
 114. EMILIE: What will you say?
     에밀리: 뭐라고 쓰실 건데요?
@@ -373,7 +373,7 @@
     에밀리: 늘 이런 식으로 수습하세요?
 
 119. ELIAS: Only on days ending in Y.
-    일라이어스: 요일 이름 붙은 날에만요.
+    일라이어스: '요일'로 끝나는 날에만요.
 
 120. EMILIE: Mr. Grant? Thank you. You didn't have to come.
     에밀리: 그랜트 씨? 고맙습니다. 안 오셔도 됐는데.

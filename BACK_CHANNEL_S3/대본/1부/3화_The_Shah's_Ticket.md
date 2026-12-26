@@ -6,12 +6,12 @@
 > - 부/화: 1부 3화 · 서사 기능: 압박 · 새 세력(캐나다) 등장 · 첫 거래
 > - 배경: 몬트리올 총영사관 4번 창구(2026년 10월 30일 금요일 오전) → 총영사 집무실(같은 날 오후) → 일라이어스의 아파트(10월 31일 토요일, 핼러윈, 영상통화) → Chez Nour(11월 2일 월요일 저녁)
 > - 현실 모티프: 낙선 후보 측근에 대한 정부의 비자 특혜 지시(2026)
-> - 등장인물: 일라이어스 그랜트, 피에르뤽 가뇽, 구스타부 테이셰이라(몬테이루 캠프 의전 담당, 비자 신청자), 글로리아 펨버턴, 로지 그랜트(영상통화), 누르, 나디아 쿠리(CSIS 연락관), 루이자 프라두
+> - 등장인물: 일라이어스 그랜트, 피에르뤽 가뇽, 구스타부 테이셰이라(몬테이루 상원의원 일정 담당, 비자 신청자), 글로리아 펨버턴, 로지 그랜트(영상통화), 누르, 나디아 쿠리(CSIS 연락관), 루이자 프라두
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 샤의 미국 입국 허용(1979년 10월 22일)과 13일 뒤 테헤란 대사관 점거(11월 4일) — 일라이어스가 측근 비자 특혜에 반대하며 글로리아를 설득하려 하고, 글로리아가 "인과관계는 단순하지 않다"고 반박한다
 > - 전술 태그: [공갈] [설득] [거짓말] [블러핑] [비밀]
-> - 이번 화의 핵심 표현: Expedited doesn't mean approved. / administrative processing, 221(g) / We'll take that under advisement. / Put it in writing, and then don't. / misrepresentation / provisional arrest / forensic image / This is Canada. We apologize, and then we win.
-> - 영사 업무 장면: '신속 처리' 지시를 등에 업은 측근 신청자를 221(g) 행정 심사로 보류 · 뉘앙스 장면: "We'll take that under advisement"(071~074)
+> - 이번 화의 핵심 표현: Expedited doesn't mean approved. / administrative processing, 221(g) / take something under advisement / oral admonishment / Put it in writing, and then don't. / misrepresentation / provisional arrest / forensic image / This is Canada. We apologize, and then we win.
+> - 영사 업무 장면: '신속 처리' 지시를 등에 업은 측근 신청자를 221(g) 행정 심사로 보류 · 뉘앙스 장면: "I'll take your concerns under advisement"(071~075)
 > - 복선/연결: 일라이어스가 처음으로 공식 경고(구두 경고, 인사 기록 메모)를 받음 · 글로리아가 월요일 '불참자'를 알면서도 본부에는 테이셰이라 한 명(행정 심사 중)만 보고하기로 함 · 나디아가 루이자의 입국(10/23)과 수요일 접선을 이미 앎 · 11/5(목) CSIS 기술자가 휴대전화 '포렌식 이미지' 한 부를 뜸(→ 4화: 루이자가 같은 이미지 두 부를 몰래 더 떠 백업 세 곳) · 로지의 추수감사절 기차표(8화)
 
 ---
@@ -102,7 +102,7 @@
 028. TEIXEIRA: Is that a refusal?
     테이셰이라: 거절입니까?
 
-029. ELIAS: Technically, under 221(g), it's a refusal. Practically, it's a pause. You've given me a beautiful sentence and no documents, and I need it the other way round.
+029. ELIAS: Technically, under 221(g), it's a refusal. Practically, it's a pause. You've given me a beautiful sentence and no documents, and I need it the other way around.
     일라이어스: 221(g)상으로는 기술적으로 거절이에요. 실제로는 일시 정지고요. 멋진 문장은 주셨는데 서류는 안 주셨잖아요. 저는 그 반대가 필요해요.
 
 030. TEIXEIRA: You read the cable. You saw the word "priority." In an hour, someone in Washington is going to call your boss and ask why a visa officer in Montreal is ignoring the White House.
@@ -121,7 +121,7 @@
     일라이어스: 완전히 매뉴얼에 있어. 1쪽, 221(g)조. 1쪽은 아무도 안 읽어서 그렇지.
 
 035. PIERRE-LUC: Want to bet on the hour? I say forty minutes.
-    피에르뤽: 한 시간 내기할래요? 전 40분에 걸게요.
+    피에르뤽: 몇 분 만에 올지 내기할래요? 전 40분에 걸게요.
 
 036. ELIAS: You'd lose. They'll wait until after lunch, so it looks like it wasn't personal.
     일라이어스: 넌 져. 점심 먹고 나서 걸 거야. 사적인 일처럼 안 보이게.
@@ -178,7 +178,7 @@
     글로리아: 그 결정은 우리 둘보다 훨씬 위에서 내려졌어요.
 
 054. ELIAS: That's what the people in Tehran were told in 1979, too. Whoever signs the Shah's ticket never pays for it. The embassy does.
-    일라이어스: 1979년에 테헤란 사람들도 그 말을 들었겠죠. 샤의 비행기표에 서명한 사람은 절대 값을 안 치러요. 대사관이 치르죠.
+    일라이어스: 1979년에 테헤란 대사관 사람들도 그 말을 들었겠죠. 샤의 비행기표에 서명한 사람은 절대 값을 안 치러요. 대사관이 치르죠.
 
 055. GLORIA: Is that a threat?
     글로리아: 그거 협박이에요?
@@ -319,7 +319,7 @@
     누르: 여자분이요. 이름 대고 찾더니 치즈를 시켰어요. 기억되고 싶은 거죠.
 
 101. NADIA: Mr. Grant. Nadia Khoury. I'm the liaison officer for the Canadian Security Intelligence Service in Montreal. Please, sit. It's your table.
-    나디아: 그랜트 씨. 나디아 쿠리예요. 몬트리올 주재 캐나다 안보정보청 연락관이고요. 앉으세요. 당신 자리잖아요.
+    나디아: 그랜트 씨. 나디아 쿠리예요. 몬트리올 주재 캐나다 정보보안청 연락관이고요. 앉으세요. 당신 자리잖아요.
 
 102. ELIAS: I know who you are, Ms. Khoury. You came to our Fourth of July party and didn't eat anything.
     일라이어스: 누군지 알아요, 쿠리 씨. 우리 독립기념일 파티에 와서 아무것도 안 드셨죠.
@@ -406,7 +406,7 @@
     루이자: 휴대전화는 잠겨 있어요. 잠긴 휴대전화 사본은 아주 비싼 벽돌이에요.
 
 130. NADIA: Then we'll have the brick on the day you open it. A forensic image, made by my technician, in front of you. The original stays with you.
-    나디아: 그럼 당신이 그걸 여는 날 우리한테 벽돌이 있겠죠. 우리 기술자가 당신 앞에서 포렌식 이미지를 뜰 거예요. 원본은 당신이 갖고요.
+    나디아: 그럼 당신이 그걸 여는 날, 우리 손엔 이미 그 벽돌이 있겠죠. 우리 기술자가 당신 앞에서 포렌식 이미지를 뜰 거예요. 원본은 당신이 갖고요.
 
 131. LUISA: And then you share it with the Americans. Five Eyes, isn't that what you call it? You'll send it to Washington before lunch.
     루이자: 그리고 미국이랑 공유하겠죠. '파이브 아이즈'라고 하잖아요. 점심 전에 워싱턴에 보낼 거예요.
@@ -478,7 +478,7 @@
 - **made above both of us** — 우리 둘보다 위에서 내려진 결정. 책임을 위로 돌리는 관료 표현 (053)
 - **Whoever signs the Shah's ticket never pays for it. The embassy does.** — 결정한 사람과 대가를 치르는 사람이 다르다는 이번 화의 핵심 문장 (054)
 - **It wasn't the cause. It was the match.** — 원인과 촉발 요인을 구분하는 반박 수용 표현 (050)
-- **We'll take that under advisement.** — "참고하겠습니다." 대개 거절에 가깝지만, 글로리아는 "들었고, 오늘은 바뀌지 않는다"로 정의한다 (071~075)
+- **take something under advisement** — "참고하겠습니다." / I'll take your concerns about Teixeira under advisement. 대개 거절에 가깝지만, 글로리아는 "들었고, 오늘은 바뀌지 않는다"로 정의한다 (071~075)
 - **oral admonishment** — 구두 경고. 인사 기록에 메모가 남는 가장 낮은 단계의 징계성 조치 (075, 077)
 - **dissent channel** — 국무부 반대 의견 채널 (084~085)
 - **provisional arrest pending an extradition request** — 정식 인도 요청에 앞선 긴급 인도 구속 (109)

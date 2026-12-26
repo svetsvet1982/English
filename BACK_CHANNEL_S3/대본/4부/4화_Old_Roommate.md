@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1971년 핑퐁 외교 — 일라이어스가 저우에게 "네 버전이 더 낫다"며 청하자, 저우가 나고야 세계탁구선수권에서 미국 선수 글렌 코완이 중국 대표팀 버스에 잘못 올라탄 일, 좡쩌둥이 황산 비단 그림을 건넨 일을 들려준다. 일라이어스는 그 교훈을 "아무도 정책을 바꾸지 않았고, 일이 틀어지면 모두가 부인할 수 있었다"로 정리하고, 그것을 자기 '버스'로 삼아 질문을 바꾼다(설득). 밤에 프랭크가 1971년 고등학교 3학년 전 해, 거실 TV로 그 장면을 본 기억을 보탠다
 > - 전술 태그: [설득] [비밀] [블러핑] [공갈] [유출]
-> - 이번 화의 핵심 표현: exit ban / extradition hearing / consular access / We will study it. / plausible deniability / Ask me something I can say yes to. / contact report / statement of facts / It's a weather report.
+> - 이번 화의 핵심 표현: exit ban / extradition hearing / consular access / We will study it. / plausible deniability / Ask me something I can say yes to. / Thank you for the question. / statement of facts / It's a weather report.
 > - 영사 업무 장면: 쓰촨 출신 탁구 코치의 B-2 인터뷰(유대 관계 질문, 이전 방문·거절 이력 확인, 승인)(005~026) · 중국 공무원 접촉 시 지역 보안관에게 서면 보고하는 규정(064~066) · 뉘앙스 장면: 베이징의 "We will study it"(정중하고 영원한 거절)과 "We will study it seriously"(전화기 옆에서 기다려라), 오타와의 "we will study it"(위원회를 만든다)의 차이를 나디아와 일라이어스가 풀고(048~051), 저우가 통화 끝에 그 말을 그대로 돌려준다(127~128)
 > - 복선/연결: 3화 쉬 란 인도 요청(9/30) → 출국 금지된 마르탱 르클레르(청두)·디안 포르티에(선전) · 시즌 1 4부 2화 난징 설정(311호, 11 대 3, 고추기름, '고마워' = 거절, 일라이어스의 11분 지각) — 이번 화의 저우는 일라이어스를 "Han"이라 부르지 않는다(시즌 1 4부 3화가 처음) · 저우가 흘린 '세 번째 이름'과 "이달 말" 시한 → 5화 · 나디아의 "누구한테 물어볼 거냐" → 5화 줄리아의 기소 유예 합의 설명 · 피에르뤽이 엿들은 통화와 '명단' 가정 질문 → 6화 자백 · 1화 토마스 아리아스와 '에스트레야 데 만타'
 
@@ -247,13 +247,13 @@
     일라이어스: 내가 여기 없었다는 뜻이면 아무거나요. 그리고 전화 오면 뒤에 가서 받을게요.
 
 077. NOUR: It rang twice while you washed your hands, habibi. Plus eighty-six.
-    누르: 손 씻는 동안 두 번 울렸어, 하비비. 플러스 86.
+    누르: 손 씻는 동안 두 번 울렸어요, 하비비. 플러스 86.
 
 078. ELIAS: That's China. Give it here.
     일라이어스: 중국이에요. 이리 줘요.
 
 079. NOUR: It's ringing again. I'll close the kitchen door. My dishwasher keeps secrets better than I do.
-    누르: 또 울린다. 주방 문 닫을게. 우리 식기세척기가 나보다 비밀을 잘 지키거든.
+    누르: 또 울려요. 주방 문 닫을게요. 우리 식기세척기가 나보다 비밀을 잘 지키거든요.
 
 080. ELIAS: Hello?
     일라이어스: 여보세요?
@@ -474,11 +474,11 @@
 
 - **exit ban** — 출국 금지. 체포가 아니라서 영사 접견 문제도 생기지 않는 '우아한' 압박 수단 (038~040)
 - **consular access** — 영사 접견. 구금된 자국민을 만날 권리 (040)
-- **extradition request / extradition hearing** — 인도 요청 / 인도 심리. 캐나다에서는 법원 심리 뒤 법무장관이 최종 결정 (044, 106)
+- **extradition request / extradition hearing** — 인도 요청 / 인도 심리. 캐나다에서는 법원 심리 뒤 법무장관이 최종 결정 (106, 130)
 - **We will study it.** — 베이징식 "검토하겠다" = 정중하고 영원한 거절 (048~049)
 - **We will study it seriously.** — "진지하게 검토하겠다" = 전화기 옆에서 기다려라 (051, 127~128)
 - **Put it in writing, and then don't.** — 서면으로 남겨라, 그리고 (말로는) 남기지 마라 (066)
-- **contact report** — 고위험국 공무원 접촉 보고. 지역 보안관(RSO)에게 서면으로 (064~065)
+- **regional security officer (RSO)** — 지역 보안관. 고위험국 공무원과의 접촉은 서면으로, 지체 없이 보고 (064~065)
 - **Let me be very clear.** — 분명히 해 두죠. 정중한 협박의 첫 문장 (071)
 - **Ask me something I can say yes to.** — '예'라고 할 수 있는 걸 물어봐 (101)
 - **Thank you for the question.** — (저우식) 사실상 '아니요' (103~104)

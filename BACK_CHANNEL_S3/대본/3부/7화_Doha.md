@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 부다페스트 각서 (1994) — 옥사나가 "1994년에 미국은 우리가 핵무기를 내놓으면 지켜 주겠다고 약속했다"며 종이를 믿지 않겠다고 하자, 일라이어스는 그것이 '보장(guarantee)'이 아니라 '보증(assurance)'이었고, 약속한 동사는 '지킨다'가 아니라 '존중한다'였다고 바로잡는다. 그래서 그는 그녀에게 종이 대신 '사실'을 주겠다고 설득한다
 > - 전술 태그: [공갈] [설득] [거짓말] [비밀] [유출]
-> - 이번 화의 핵심 표현: humanitarian corridor / additional verification / careful consideration / ombudsman / ICRC tracing request / chain of custody / assurances vs. guarantees / I'll see what I can do vs. I'll try / Two buyers. One wants the man, one wants the paper.
+> - 이번 화의 핵심 표현: for the record / additional verification / careful consideration / ombudsman / ICRC tracing request / That's not a price tag. That's a return address. / assurances vs. guarantees / I'll see what I can do vs. I'll try / Two buyers. One wants the man, one wants the paper.
 > - 영사 업무 장면: 니나 코발추크의 B-2 인터뷰(214(b) 질문과 승인, 001~020) · 옥사나의 가족 확인 서류(번역 공증된 출생증명서, 국제적십자위원회 실종 추적 번호, DNA 동의서) 점검(029~038) · 뉘앙스 장면: 사진 설명의 "Maksim"과 "Maksym"(050~052) · 러시아의 "careful consideration"(062~064) · "I'll see what I can do"와 "I'll try"(099~101) · "assurances"와 "guarantees"(090~094)
 > - 복선/연결: 5화 헬싱키(6/5~6)에서 일라이어스가 루킨 인도를 거절 → 이틀 뒤(6/8) 러시아가 첫 귀환 명단을 '수정'해 마크심을 뺌 · 일라이어스는 피에르뤽을 루킨 건에서 계속 빼낸다("여권 줄로") → 피에르뤽이 카버에게 '5월 10일, 4번 창구, 러시아인'을 판다 → 8화 · 카버의 "두 구매자" → 8화(사람)·9화(종이) · 프랭크의 등사기 이야기 → 9화 '사본'의 씨앗
 
@@ -43,7 +43,7 @@
     일라이어스: 그게 질문이에요. 214(b) 조항이요. 몬트리올로 다시 돌아오게 할 만큼 강한 연고를 보여 주셔야 해요.
 
 009. NINA: My house in Kharkiv is a hole now. My son is in Chicago. My other son is in the army. Montreal is the only door I have.
-    니나: 하르키우 집은 이제 구덩이예요. 큰아들은 시카고에 있고, 작은아들은 군대에 있어요. 나한테 문은 몬트리올 하나뿐이에요.
+    니나: 하르키우 집은 이제 구덩이예요. 아들 하나는 시카고에 있고, 다른 아들은 군대에 있어요. 나한테 문은 몬트리올 하나뿐이에요.
 
 010. ELIAS: Your son in the army. Does he call you here?
     일라이어스: 군대에 있는 아드님이요. 여기로 전화하세요?
@@ -79,7 +79,7 @@
     일라이어스: 그럼 정말 좋겠어요. 다음 분.
 
 021. PIERRE-LUC: Boss, quick one. Marisol says you've extended me downstairs through August.
-    피에르뤽: 보스, 잠깐만요. 마리솔 과장님이 저 8월까지 아래층에 계속 있으라고 하셨다던데요.
+    피에르뤽: 보스, 잠깐만요. 마리솔 과장님 말이, 보스가 저를 8월까지 아래층에 더 두기로 했다던데요.
 
 022. ELIAS: Passports are backed up through August. Summer travel. You're the fastest one we've got.
     일라이어스: 여권이 8월까지 밀려 있어. 여름 여행철이잖아. 우리 중에 네가 제일 빠르고.
@@ -364,7 +364,7 @@
     피에르뤽: 끝났다고 말하러 왔어요. 빚은 다 갚았어요.
 
 116. CARVER: I did say that. And yet you texted me at four, and you're here at nine. Men who are finished don't text.
-    카버: 그렇게 말했죠. 그런데 네 시에 문자를 보냈고, 아홉 시에 여기 와 있네요. 끝난 사람은 문자를 안 보내요.
+    카버: 내가 그렇게 말하긴 했죠. 그런데 네 시에 문자를 보냈고, 아홉 시에 여기 와 있네요. 끝난 사람은 문자를 안 보내요.
 
 117. PIERRE-LUC: He's kept me downstairs since May. He goes out every Thursday and writes "personal" on the calendar. He's never done that.
     피에르뤽: 5월부터 저를 아래층에 묶어 놨어요. 목요일마다 나가면서 달력엔 '개인 용무'라고 써요. 전엔 그런 적이 없어요.
@@ -472,11 +472,11 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **refused under 214(b) / ties strong enough to bring you back** — 이민 의도 추정과 그 반증. 이번엔 '수프'가 연고가 된다 (006~016)
+- **Section 214(b) / ties strong enough to bring you back** — 이민 의도 추정과 그 반증. 이번엔 '수프'가 연고가 된다 (006~016)
 - **tracing request** — 국제적십자위원회(ICRC)의 실종·이산가족 추적 요청 (034~035)
 - **certified translation** — 번역사 협회 도장이 찍힌 공증 번역 (033)
 - **for the record** — 기록상. 중재 회의에서 사실을 '박제'하는 말 (055, 067)
-- **additional verification of family ties** — 가족 관계 추가 확인. 여기선 서류 문제가 아니라 볼모라는 뜻 (062, 065)
+- **additional verification of family ties** — 가족 관계 추가 확인. 여기선 서류 문제가 아니라 볼모라는 뜻 (062, 105)
 - **careful consideration** — 신중한 검토. 중재관의 해석: "이미 결정했지만 아직 팔 생각이 없다" (062~064)
 - **ombudsman** — 옴부즈맨(인권 감독관). 우크라이나 의회 인권 옴부즈맨실 (044)
 - **assurances vs. guarantees** — 보증 대 보장. 부다페스트 각서의 핵심 동사는 'respect'였다 (092~094)

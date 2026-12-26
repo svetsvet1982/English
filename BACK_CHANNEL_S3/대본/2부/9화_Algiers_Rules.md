@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 알제 협정 (1981년 1월) — 캄란이 "미국은 알제에서 외교관 몸값으로 80억 달러를 냈다"고 하자 일라이어스가 바로잡는다. 그 돈은 동결된 이란 자산이었고, 절반 넘게 이란이 미국 은행에 진 빚과 분쟁 청구 예치금으로 바로 빠져나갔다. 미국과 이란은 서로 서명하지 않고 알제리 정부의 선언에 각자 따로 동의했다. 일라이어스는 이것을 '알제 규칙' 세 가지로 정리해 오늘 밤 문안의 뼈대로 쓴다.
 > - 전술 태그: [설득] [블러핑] [비밀] [유출]
-> - 이번 화의 핵심 표현: parallel letters / take note of / humanitarian steps / clemency / prisoner exchange / reparation vs. compensation / sequencing / the mediator owns the text
+> - 이번 화의 핵심 표현: parallel letters / non-paper / humanitarian steps / clemency / exchange / reparation vs. compensation / sequence / the mediator owns the text
 > - 복선/연결: 8화 라나의 조건("미국인은 이란인과 한 방에 앉지 않는다")과 "다시는 만나지 않는다"는 약속을 이번 화에서 깬다 → 목요일을 지키던 피에르뤽이 카버에게 보고 → 10화 레나의 기사(3/18) · 무스카트 경유 석방 구조(12화) · 나디아의 조건(오타와가 PS752 재개 먼저 발표) 반영 · 글리니케 엽서가 없는 빈 지갑 칸
 
 ---
@@ -33,7 +33,7 @@
     라미: 아무도 안 읽는 데요. 중동 프로그램이에요. 삼촌 말로는 단골이시라던데요.
 
 006. ELIAS: Your uncle says too much. DS-2019, sponsor letter, proof you're enrolled for the fall.
-    일라이어스: 삼촌이 말이 너무 많네. DS-2019, 후원 기관 편지, 가을 학기 재학 증명.
+    일라이어스: 삼촌이 말씀이 너무 많으시네요. DS-2019, 후원 기관 편지, 가을 학기 재학 증명.
 
 007. RAMI: All here. And a return ticket for August twentieth, because my mother doesn't trust Americans with her son.
     라미: 다 있어요. 8월 20일 귀국 항공권도요. 엄마가 아들을 미국인한테 못 맡기신다고 해서.
@@ -227,7 +227,7 @@
 070. KAMRAN: In Algiers, you paid eight billion dollars for your diplomats. That is the only rule I remember.
     캄란: 알제에서 당신들은 외교관 값으로 80억 달러를 냈죠. 내가 기억하는 규칙은 그거 하나예요.
 
-071. ELIAS: It was your money, frozen in our banks. And more than half never reached Tehran. It went straight to Iran's loans from American banks, and into an escrow for disputed claims.
+071. ELIAS: It was your money, frozen in our banks. And more than half never reached Tehran. It went straight to paying off Iran's loans from American banks, and into an escrow for disputed claims.
     일라이어스: 그건 우리 은행에 동결돼 있던 당신네 돈이었어요. 그리고 절반 넘게는 테헤란에 가지도 못했죠. 이란이 미국 은행에 진 빚을 갚는 데로 바로 갔고, 나머지 일부는 분쟁 청구를 위한 예치 계좌로 들어갔어요.
 
 072. PARISA: And the other claims went to a tribunal in The Hague that's still sitting. Forty-six years of lawyers.
@@ -287,8 +287,8 @@
 090. PARISA: In your files, he's a number in a cell with a light that never goes off.
     파리사: 당신네 서류에선 불이 절대 안 꺼지는 독방 속 번호겠죠.
 
-091. ELIAS: Then neither letter names him. Oman's statement names each man in his own paragraph. Mr. Abedi in paragraph two. The two gentlemen in paragraph three. No nationality, no status.
-    일라이어스: 그럼 어느 서한에도 이름을 안 넣어요. 오만 성명이 각자를 자기 문단에서 부르는 거죠. 아베디 씨는 2항에. 두 신사분은 3항에. 국적도, 신분도 없이.
+091. ELIAS: Then neither letter names him. Oman's statement names them, in separate paragraphs. Mr. Abedi in paragraph two. The two gentlemen in paragraph three. No nationality, no status.
+    일라이어스: 그럼 어느 서한에도 이름을 안 넣어요. 오만 성명이 문단을 나눠서 이름을 부르는 거죠. 아베디 씨는 2항에. 두 신사분은 3항에. 국적도, 신분도 없이.
 
 092. KAMRAN: And who decides which paragraph comes first? That is not a small question.
     캄란: 그럼 어느 문단이 먼저인지는 누가 정하죠? 작은 문제가 아니에요.
@@ -404,7 +404,7 @@
 129. KAMRAN: Letter A and Letter B. Not Iran and America. Even the file names refuse to sign together.
     캄란: 서한 A와 서한 B. 이란과 미국이 아니라. 파일 이름까지 같이 서명하길 거부하네요.
 
-130. ELIAS: Rana's awake, it's almost three in the afternoon in Islamabad. Send Letter A to him. The statement goes to Nadia, then Ottawa, then Muscat. Letter B goes on Gloria's desk.
+130. ELIAS: Rana's awake. It's almost three in the afternoon in Islamabad. Send Letter A to him. The statement goes to Nadia, then Ottawa, then Muscat. Letter B goes on Gloria's desk.
     일라이어스: 라나는 깨어 있어요. 이슬라마바드는 오후 3시가 다 됐으니까. 서한 A는 그 사람한테 보내요. 성명은 나디아한테, 그다음 오타와, 그다음 무스카트. 서한 B는 글로리아 책상에 올려 두고요.
 
 131. PARISA: Mr. Tehrani. Laleh took that flight because it was the cheapest way back to Montreal, to her classes. Row nineteen. I wanted someone from your side to know it.
@@ -431,10 +431,10 @@
 138. CARVER: You sound frozen, Pierre-Luc. Tell me what you saw.
     카버: 얼어 버린 목소리네요, 피에르뤽. 뭘 봤는지 말해 봐요.
 
-139. PIERRE-LUC: He went in at ten. The lawyer, Abedi, at five past. Then a man came through the alley at ten-forty. Tall, grey suit, glasses on a cord. I've seen him at ICAO receptions.
+139. PIERRE-LUC: He went in at ten. The lawyer, Abedi, at five past. Then a man came through the alley at ten-forty. Tall, gray suit, glasses on a cord. I've seen him at ICAO receptions.
     피에르뤽: 그 사람은 10시에 들어갔어요. 변호사 아베디는 10시 5분에. 그다음 10시 40분에 한 남자가 골목으로 들어왔어요. 키 크고, 회색 양복에, 줄 달린 안경. ICAO 리셉션에서 본 적 있어요.
 
-140. CARVER: The Iranian counsellor. In a café, all night, with an American and a lawyer. On a Thursday.
+140. CARVER: The Iranian counselor. In a café, all night, with an American and a lawyer. On a Thursday.
     카버: 이란 참사관이군요. 카페에서 밤새, 미국인 하나와 변호사 하나랑. 그것도 목요일에.
 
 141. PIERRE-LUC: The Iranian left at five-twenty. The same alley. He was complaining about the snow. I heard him from the car.
@@ -475,14 +475,14 @@
 - **the mediator owns the text** — 문안의 주인은 중재국이다(알제 규칙 2) (076, 127)
 - **non-paper** — 비공식 문서. 누구 이름도, 공식 양식도 없는 제안서 (023)
 - **clemency / commute a sentence** — 사면 / 감형. 대통령 고유 권한이라 교환의 '화폐'가 된다(줄리아) (035~037)
-- **prisoner exchange** — 수감자 교환. 양쪽 모두 이 단어를 쓸 수 없다 (034, 081~083)
+- **exchange** — (수감자) 교환. 양쪽 모두 이 단어를 쓸 수 없다 (034, 081~083)
 - **We don't make concessions to hostage-takers.** — 인질범에게 양보하지 않는다(미국의 공식 원칙) (082)
 - **humanitarian steps under its own laws** — 자국 법에 따른 인도적 조치. 양쪽이 같은 말을 다르게 읽는 공식 문구 (086~087)
 - **incident vs. downing vs. crime** — 같은 사건, 다른 뉘앙스: '사고'는 책임을 흐리고, '격추'는 사실만, '범죄'는 책임을 묻는다 (096~106)
 - **compensation vs. reparation** — '보상'은 손해에 대한 돈, '배상'은 잘못한 국가의 책임(진실 포함) (107~108)
 - **the question of reparation** — 배상 '문제'. 약속이 아니라 의제로 넣는 방식. "A question is a door." (110~112)
-- **sequencing** — 순서 정하기. 누가 먼저 움직이느냐 (118~121)
-- **chronology** — 시간표. 중재국만 보관한다 (127)
+- **sequence** — 순서. 누가 먼저 움직이느냐 (118~121)
+- **The sequence lives in Muscat.** — 순서표는 중재국만 보관한다 (126~127)
 - **Grief is not a negotiating position. Watch me make it one.** — 파리사의 말버릇 (100)
 - **It is an appointment.** — 사과는 아니지만 약속(캄란) (132~134)
 

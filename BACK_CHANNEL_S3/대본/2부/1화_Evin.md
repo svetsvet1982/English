@@ -61,7 +61,7 @@
     모라디: 아주 정중하게 안 된다고 하시는 거네요.
 
 015. ELIAS: It's a polite way to say "not yet." In this building those are two different animals, and I'd like you to remember which one you got today.
-    일라이어스: 정중하게 '아직'이라고 하는 거예요. 이 건물에선 그 둘이 전혀 다른 짐승이에요. 오늘 어느 쪽을 받으셨는지 기억해 두셨으면 해요.
+    일라이어스: 정중하게 '아직'이라고 하는 거예요. 이 건물에선 그 둘이 전혀 다른 거예요. 오늘 어느 쪽을 받으셨는지 기억해 두셨으면 해요.
 
 016. MORADI: Not yet. Okay. My mother says the same thing about my marriage.
     모라디: 아직. 알겠어요. 저희 어머니도 제 결혼 얘기를 똑같이 하세요.
@@ -73,28 +73,28 @@
     일라이어스: 하는 것도 아팠어. 1번 창구에서 누가 다투는 거야?
 
 019. PIERRE-LUC: That's Marisol's side. American Citizen Services. A lady in a black coat has been there since eight-thirty. Very calm, very loud.
-    피에르뤽: 마리솔 쪽이에요. 미국 시민 서비스요. 검은 코트 입은 여자분이 8시 반부터 저기 있어요. 엄청 차분하고, 엄청 시끄럽게요.
+    피에르뤽: 마리솔 쪽이에요. 미국 시민 서비스요. 검은 코트 입은 여자분이 8시 반부터 저기 있어요. 엄청 차분한데, 엄청 시끄러워요.
 
-020. VEGA: Elias, have you got a minute? I have someone I can't help, and she refuses to accept that I can't help her.
-    베가: 일라이어스, 잠깐 시간 돼요? 내가 도와줄 수 없는 사람이 있는데, 내가 못 도와준다는 걸 도무지 받아들이질 않아요.
+020. MARISOL: Elias, do you have a minute? I have someone I can't help, and she refuses to accept that I can't help her.
+    마리솔: 일라이어스, 잠깐 시간 돼요? 내가 도와줄 수 없는 사람이 있는데, 내가 못 도와준다는 걸 도무지 받아들이질 않아요.
 
 021. ELIAS: That describes most of my clients. What's the case?
     일라이어스: 내 고객 대부분이 그래요. 무슨 건인데요?
 
-022. VEGA: Her brother's being held in Evin prison, in Tehran. He's a green-card holder, not a citizen. She wants a welfare-and-whereabouts visit.
-    베가: 오빠가 테헤란 에빈 교도소에 잡혀 있대요. 시민권자가 아니라 영주권자고요. 신변 확인 방문을 해 달라는 거예요.
+022. MARISOL: Her brother's being held in Evin prison, in Tehran. He's a green-card holder, not a citizen. She wants a welfare-and-whereabouts visit.
+    마리솔: 오빠가 테헤란 에빈 교도소에 잡혀 있대요. 시민권자가 아니라 영주권자고요. 신변 확인 방문을 해 달라는 거예요.
 
 023. ELIAS: And we only do those for citizens.
-    일라이어스: 그건 시민권자한테만 해 주는 거고.
+    일라이어스: 그건 시민권자한테만 해 주는 거고요.
 
-024. VEGA: For citizens, and only through the Swiss, and even the Swiss can't get through the door when Tehran says no. For a permanent resident, there's no ACS case to open.
-    베가: 시민권자한테만, 그것도 스위스를 통해서만요. 테헤란이 안 된다고 하면 스위스도 문 안으로 못 들어가요. 영주권자는 ACS에서 열 수 있는 사건 자체가 없어요.
+024. MARISOL: For citizens, and only through the Swiss, and even the Swiss can't get through the door when Tehran says no. For a permanent resident, there's no ACS case to open.
+    마리솔: 시민권자한테만, 그것도 스위스를 통해서만요. 테헤란이 안 된다고 하면 스위스도 문 안으로 못 들어가요. 영주권자는 ACS에서 열 수 있는 사건 자체가 없어요.
 
 025. ELIAS: So why bring her to a visa window?
     일라이어스: 그런데 왜 비자 창구로 데려와요?
 
-026. VEGA: Because a green card is technically a visa matter. And because you read the manual sideways.
-    베가: 영주권은 엄밀히 따지면 비자 소관이니까요. 그리고 당신은 매뉴얼을 옆으로 읽는다면서요.
+026. MARISOL: Because a green card is technically a visa matter. And because you read the manual sideways.
+    마리솔: 영주권은 엄밀히 따지면 비자 소관이니까요. 그리고 당신은 매뉴얼을 옆으로 읽는다면서요.
 
 027. PIERRE-LUC: I said it nicely. I said "creatively."
     피에르뤽: 좋게 말했어요. '창의적으로'라고 했다고요.
@@ -102,8 +102,8 @@
 028. ELIAS: Send her over. What's her name?
     일라이어스: 이쪽으로 보내요. 이름이 뭐예요?
 
-029. VEGA: Parisa Abedi. Immigration lawyer. She'll correct your grammar, so be careful.
-    베가: 파리사 아베디. 이민 변호사예요. 문법까지 고쳐 줄 테니 조심해요.
+029. MARISOL: Parisa Abedi. Immigration lawyer. She'll correct your grammar, so be careful.
+    마리솔: 파리사 아베디. 이민 변호사예요. 문법까지 고쳐 줄 테니 조심해요.
 
 030. PARISA: Mr. Grant. I'll be quick. Everyone here has been very quick with me.
     파리사: 그랜트 씨. 짧게 말씀드릴게요. 여기 사람들이 다들 저한테 아주 짧게 굴었거든요.
@@ -160,7 +160,7 @@
     파리사: 알아요. 그럼 귀국 영주권자 비자가 필요하죠. SB-1이요.
 
 048. ELIAS: Which means proving the absence was beyond his control. Ten months from now, somebody at some consulate will ask him to prove he didn't choose Evin.
-    일라이어스: 그러려면 체류가 본인 통제 밖이었다는 걸 증명해야 해요. 열 달 뒤에 어느 영사관의 누군가가 그에게 에빈을 스스로 고른 게 아니라는 걸 증명하라고 할 거예요.
+    일라이어스: 그러려면 미국을 비운 게 본인 통제 밖이었다는 걸 증명해야 해요. 열 달 뒤에 어느 영사관의 누군가가 그에게 에빈을 스스로 고른 게 아니라는 걸 증명하라고 할 거예요.
 
 049. PARISA: You want to start that file now.
     파리사: 그 파일을 지금 시작하자는 거군요.
@@ -172,10 +172,10 @@
     일라이어스: 그걸로 꺼내 드릴 순 없어요. 대신 그가 나왔을 때 누구도 형식 논리를 들어 피츠버그의 삶을 빼앗지 못하게 되죠.
 
 052. PARISA: That's not nothing. It's also not what I came for.
-    파리사: 별것 아닌 일은 아니네요. 그렇다고 제가 원해서 온 일도 아니고요.
+    파리사: 별것 아닌 일은 아니네요. 그렇다고 제가 바라고 온 일도 아니고요.
 
 053. ELIAS: What did you come for?
-    일라이어스: 뭘 원해서 오셨는데요?
+    일라이어스: 뭘 바라고 오셨는데요?
 
 054. PARISA: I want the United States government to call him wrongfully detained. Out loud. I want his name on the list that has an envoy attached to it.
     파리사: 미국 정부가 오빠를 '부당 구금'이라고 불러 주길 원해요. 소리 내서요. 특사가 붙는 그 명단에 오빠 이름이 오르길 원해요.
@@ -253,7 +253,7 @@
     글로리아: 타이밍은 늘 안 좋아요, 피에르뤽. 책상에 두고 가요.
 
 079. PIERRE-LUC: I looked her up, by the way. She's on CBC every January. Flight 752.
-    피에르뤽: 근데 저 그분 찾아봤어요. 매년 1월마다 CBC에 나와요. 752편 때문에요.
+    피에르뤽: 근데 저 그분 찾아봤어요. 매년 1월이면 CBC에 나와요. 752편 때문에요.
 
 080. ELIAS: Her cousin was on it.
     일라이어스: 사촌이 그 비행기에 타고 있었어.
@@ -279,7 +279,7 @@
 087. PIERRE-LUC: Okay. I'm going back to my window to feel bad.
     피에르뤽: 알겠어요. 제 창구로 돌아가서 반성할게요.
 
-088. GLORIA: I was eleven in 1979. My mother tied a yellow ribbon around the oak in our front yard in Wilmington and left it there until it turned grey.
+088. GLORIA: I was eleven in 1979. My mother tied a yellow ribbon around the oak in our front yard in Wilmington and left it there until it turned gray.
     글로리아: 1979년에 난 열한 살이었어요. 어머니가 윌밍턴 우리 집 앞마당 참나무에 노란 리본을 묶고, 그게 잿빛이 될 때까지 그대로 두셨죠.
 
 089. GLORIA: Every night the news counted the days. Do you know what that did to a president? It made him a hostage too.
@@ -313,7 +313,7 @@
     일라이어스: 그게 다예요.
 
 099. GLORIA: Put it in writing, and then don't. And Elias — if she asks you for anything that rhymes with "envoy," you send her to her member of Parliament.
-    글로리아: 서면으로 남겨요. 그리고 남기지 마요. 그리고 일라이어스, 그녀가 '특사' 비슷한 말만 꺼내도 지역구 하원의원한테 보내요.
+    글로리아: 서면으로 남겨요. 그리고 남기지 마요. 그리고 일라이어스, 그 사람이 '특사' 비슷한 말만 꺼내도 지역구 하원의원한테 보내요.
 
 100. ELIAS: Understood.
     일라이어스: 알겠습니다.
@@ -346,7 +346,7 @@
     일라이어스: 메모예요. 서명하기 전에 읽어 보세요. 제 실수를 찾아내실 거예요.
 
 110. PARISA: "On January 11, 2027, the subject's sister reported that the subject has been held involuntarily since December 9, 2026, at Evin Prison." Good.
-    파리사: "2027년 1월 11일, 당사자의 누이는 당사자가 2026년 12월 9일부터 에빈 교도소에 비자발적으로 구금되어 있다고 신고함." 좋아요.
+    파리사: "2027년 1월 11일, 당사자의 누이는 당사자가 2026년 12월 9일부터 에빈 교도소에 비자발적으로 붙잡혀 있다고 신고함." 좋아요.
 
 111. PARISA: Change "held" to "detained." And add that he was charged on Christmas Day. They have a sense of humor in that court.
     파리사: '붙잡혀'를 '구금되어'로 바꾸세요. 그리고 크리스마스 당일에 기소됐다는 것도 넣고요. 그 법원 사람들은 유머 감각이 있어요.
@@ -376,7 +376,7 @@
     일라이어스: 그래서 그들이 다리우시를 잡아갔다고 생각하시는군요.
 
 120. PARISA: I don't think it. In that ninety-second call, he said the interrogators asked about "my sister's meetings in Montreal." Not my interviews. My meetings.
-    파리사: 생각하는 게 아니에요. 그 90초 통화에서 오빠가 그랬어요. 심문관들이 '누나의 몬트리올 모임'을 물었다고요. 인터뷰가 아니라, 모임을요.
+    파리사: 생각하는 게 아니에요. 그 90초 통화에서 오빠가 그랬어요. 심문관들이 '동생의 몬트리올 모임'을 물었다고요. 인터뷰가 아니라, 모임을요.
 
 121. ELIAS: Private meetings?
     일라이어스: 비공개 모임이요?
@@ -442,7 +442,7 @@
     프랭크: 81년 1월. 넌 태어나지도 않았을 때지. 왜?
 
 142. ELIAS: You were teaching in 1980. What did it look like from a classroom?
-    일라이어스: 1980년에 아빠 교단에 있었잖아. 교실에선 어떻게 보였어?
+    일라이어스: 1980년에 아빠는 교단에 있었잖아. 교실에선 어떻게 보였어?
 
 143. FRANK: A number on the blackboard. The kids started it in November. "Day 12." "Day 40." By spring nobody wanted to erase it, and nobody wanted to look at it either.
     프랭크: 칠판 위의 숫자였지. 11월에 애들이 시작했어. '12일째.' '40일째.' 봄이 되니까 아무도 그걸 지우고 싶어 하지 않았고, 쳐다보고 싶어 하지도 않았어.

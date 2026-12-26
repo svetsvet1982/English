@@ -145,7 +145,7 @@
     로사: 제 질문은 이거예요. 엉뚱한 데서 울지 않으려고 적어 왔어요. 첫째. 제 남편 배에 마약이 실렸다고 누가 결정했어요?
 
 043. PRATT: The decision was made in accordance with the rules of engagement and the law of armed conflict, as the Department of Defense has stated publicly.
-    프랫: 국방부가 공개적으로 밝힌 대로, 그 결정은 교전 수칙과 무력 충돌법에 따라 내려졌습니다.
+    프랫: 국방부가 공개적으로 밝힌 대로, 그 결정은 교전 규칙과 무력 충돌법에 따라 내려졌습니다.
 
 044. ROSA: That is not a who. That is a where.
     로사: 그건 '누가'가 아니잖아요. '어디서'죠.
@@ -154,7 +154,7 @@
     프랫: 작전 세부 사항은 말씀드릴 수 있는 입장이 아닙니다, 부인.
 
 046. ROSA: Two. What did they see? A boat goes out of Manta every September with nets, ice, and a radio that works when it wants to. What did they see that made it a target?
-    로사: 둘째. 뭘 봤는데요? 만타에선 9월마다 배가 나가요. 그물이랑 얼음이랑, 지 기분 내킬 때만 되는 무전기 싣고요. 뭘 봤길래 그게 표적이 됐어요?
+    로사: 둘째. 뭘 봤는데요? 만타에선 9월마다 배가 나가요. 그물이랑 얼음이랑, 제 기분 내킬 때만 되는 무전기 싣고요. 뭘 봤길래 그게 표적이 됐어요?
 
 047. PRATT: The identification was never based on a single source. It was corroborated, including by commercially available maritime data, and reviewed at several levels—
     프랫: 식별은 결코 단일 출처에 근거하지 않았습니다. 상업적으로 구할 수 있는 해양 데이터를 포함해 교차 확인했고, 여러 단계에서 검토한 뒤에—
@@ -199,7 +199,7 @@
     프랫: 유감스럽게도 국무부는 미국 시민이 아닌 사람의 사망 기록을 발급할 수 없습니다. 해외 사망 보고서는 미국인만 대상입니다.
 
 061. ELIAS: That's correct, and it's beside the point. A court in Quebec or in Manabí can declare a death on evidence. What a judge needs is an official statement that a strike occurred, on a date, at a position, against that vessel.
-    일라이어스: 맞는 말이고, 요점은 아니에요. 퀘벡이나 마나비 법원은 증거가 있으면 사망을 선고할 수 있어요. 판사한테 필요한 건 그 날짜, 그 위치에서, 그 배를 상대로 공습이 있었다는 공식 진술이에요.
+    일라이어스: 맞는 말인데, 요점은 그게 아니에요. 퀘벡이나 마나비 법원은 증거가 있으면 사망을 선고할 수 있어요. 판사한테 필요한 건 그 날짜, 그 위치에서, 그 배를 상대로 공습이 있었다는 공식 진술이에요.
 
 062. PRATT: The Department of Defense has already published the date of the strike.
     프랫: 국방부가 공습 날짜는 이미 발표했습니다.
@@ -231,8 +231,8 @@
 071. PRATT: I'd rather not discuss figures in this setting.
     프랫: 이 자리에서 액수를 논하고 싶지는 않습니다.
 
-072. ELIAS: There was a table once. In 1996 we settled Iran Air 655 at the International Court of Justice. Sixty-one point eight million for two hundred and ninety people. Three hundred thousand for each one who earned a salary, half that for each one who didn't.
-    일라이어스: 예전에 표가 있었죠. 1996년에 국제사법재판소에서 이란항공 655편 건을 합의했어요. 290명에 6,180만 달러. 소득이 있던 사람은 한 명당 30만 달러, 없던 사람은 그 절반.
+072. ELIAS: There was a table once. In 1996 we settled Iran Air 655 at the International Court of Justice. Sixty-one point eight million for the two hundred forty-eight Iranians aboard. Three hundred thousand per wage earner, half that for everyone else.
+    일라이어스: 예전에 표가 있었죠. 1996년에 국제사법재판소에서 이란항공 655편 건을 합의했어요. 탑승한 이란인 248명에 6,180만 달러. 소득이 있던 사람은 한 명당 30만 달러, 나머지는 그 절반.
 
 073. PRATT: Mr. Grant, that was a civilian airliner. The circumstances were entirely different.
     프랫: 그랜트 씨, 그건 민간 여객기였습니다. 상황이 완전히 달랐어요.
@@ -346,7 +346,7 @@
     일라이어스: 아무도 오타와한테 누굴 비난하라고 안 해요. 전 오타와한테 방 하나를 제안하라는 거예요.
 
 110. ELIAS: A joint commission of inquiry. Canada, Ecuador, the United States. Not into "the strike," because Washington will never let anyone read its rules of engagement. Into how fishing boats get identified at sea, and what information third parties supply.
-    일라이어스: 합동 조사위원회요. 캐나다, 에콰도르, 미국. '공습'을 조사하는 게 아니에요. 워싱턴은 교전 수칙을 절대 아무한테도 안 보여 줄 테니까. 바다에서 어선이 어떻게 식별되는지, 그리고 제3자가 어떤 정보를 제공하는지를 조사하는 거죠.
+    일라이어스: 합동 조사위원회요. 캐나다, 에콰도르, 미국. '공습'을 조사하는 게 아니에요. 워싱턴은 교전 규칙을 절대 아무한테도 안 보여 줄 테니까. 바다에서 어선이 어떻게 식별되는지, 그리고 제3자가 어떤 정보를 제공하는지를 조사하는 거죠.
 
 111. NADIA: "Third parties." You'd smuggle the vendor in through the terms of reference.
     나디아: '제3자'라. 위임 사항 문구로 그 업체를 몰래 들여보내겠다는 거네요.
@@ -397,7 +397,7 @@
     프랫: 그건 제 문구인데요.
 
 127. ELIAS: It's a good phrase. It was on the record by ten-twenty.
-    일라이어스: 좋은 문구죠. 열 시 20분에 이미 기록에 올라갔어요.
+    일라이어스: 좋은 문구죠. 열 시 20분엔 이미 기록에 올라가 있었어요.
 
 128. PRATT: This is a way of putting American targeting on trial through the back door.
     프랫: 이건 뒷문으로 미국의 표적 선정을 재판에 세우겠다는 겁니다.
@@ -406,7 +406,7 @@
     일라이어스: 다음에 만타를 떠나는 배가 누군가의 지도에 오르지 않게 하자는 거예요. 업체가 엉터리 데이터를 팔았다면, 프랫 씨, 미국도 속은 거예요. 누구한테 속았는지 알고 싶지 않으세요?
 
 130. PRATT: That's an interesting way to frame it.
-    프랫: 흥미로운 설정이군요.
+    프랫: 흥미로운 시각이군요.
 
 131. GLORIA: In this building, Mrs. Arias, "interesting" means he's going to send it upstairs.
     글로리아: 이 건물에서는요, 아리아스 부인, '흥미롭다'는 말은 그걸 윗선에 올리겠다는 뜻이에요.
@@ -418,7 +418,7 @@
     일라이어스: 안 하셔도 돼요. 오타와 공한은 다섯 시에 나가요. 키토의 서명을 달고요. 남은 문제는 하나예요. 캐나다와 에콰도르 모든 신문 첫 단락에 워싱턴의 답이 '검토 중'으로 실리느냐, '거절'로 실리느냐.
 
 134. PRATT: I'll need ten minutes with my front office.
-    프랫: 저희 실장실과 10분만 얘기하겠습니다.
+    프랫: 차관보실과 10분만 얘기하겠습니다.
 
 135. NADIA: He's muted. Elias, Ottawa never said five o'clock.
     나디아: 음소거됐어요. 일라이어스, 오타와는 다섯 시라고 한 적 없어요.
@@ -436,7 +436,7 @@
     나디아: 오타와는 단호해 보이는 거라면 뭐든 받아들여요. 다섯 시로 만들게요.
 
 140. PRATT: I've spoken with my front office. The United States will take the proposal under consideration in good faith, and it will not object to a public announcement that the proposal was made.
-    프랫: 실장실과 얘기했습니다. 미국은 그 제안을 성실하게 검토할 것이며, 제안이 이뤄졌다는 공개 발표에 이의를 제기하지 않겠습니다.
+    프랫: 차관보실과 얘기했습니다. 미국은 그 제안을 성실하게 검토할 것이며, 제안이 이뤄졌다는 공개 발표에 이의를 제기하지 않겠습니다.
 
 141. ELIAS: That isn't a no.
     일라이어스: '아니요'는 아니네요.
@@ -476,7 +476,7 @@
 - **ex gratia payment** — 법적 의무 없이 '성의'로 하는 지급, 호의적 지급 (040)
 - **without admission of liability** — 법적 책임을 인정하지 않고 (041)
 - **Honesty is only the bag they come in.** — 솔직함은 답을 담아 오는 봉투일 뿐 = 형식이 아니라 내용을 달라 (039)
-- **rules of engagement / the law of armed conflict** — 교전 수칙 / 무력 충돌법 (043)
+- **rules of engagement / the law of armed conflict** — 교전 규칙 / 무력 충돌법 (043)
 - **That is not a who. That is a where.** — 책임자를 물었는데 절차·근거만 대는 답을 되받아치는 말 (044)
 - **imminent threat** — 임박한 위협. 자위권 주장의 핵심 요건(캐롤라인 기준) (054~055)
 - **I understand how that sounds. / You understand how it reads.** — 서류의 언어와 부엌의 언어 (056~057)
@@ -489,8 +489,8 @@
 
 ## 역사 노트 (낭독하지 않음)
 
-- 1988년 7월 3일, 페르시아만에서 이란 쪽 고속정들과 교전 중이던 미 해군 순양함 빈센스호가 반다르아바스를 떠나 두바이로 가던 이란항공 655편(에어버스 A300)을 이란 공군의 F-14 전투기로 오인해 미사일 두 발로 격추했다. 탑승자 290명(어린이 66명 포함)이 모두 숨졌다.
-- 미국 정부는 '깊은 유감'을 표했지만 잘못을 인정하거나 공식 사과하지 않았다. 이란은 1989년 국제사법재판소에 제소했고, 1996년 2월 양국이 합의해 소송이 취하됐다. 미국은 법적 책임을 인정하지 않는 '호의적 지급(ex gratia)'으로 희생자 유족에게 총 6,180만 달러(소득이 있던 희생자 1인당 30만 달러, 그렇지 않은 희생자 1인당 15만 달러)를 지급했다.
+- 1988년 7월 3일, 페르시아만에서 이란 쪽 고속정들과 교전 중이던 미 해군 순양함 빈센스함이 반다르아바스를 떠나 두바이로 가던 이란항공 655편(에어버스 A300)을 이란 공군의 F-14 전투기로 오인해 미사일 두 발로 격추했다. 탑승자 290명(어린이 66명 포함)이 모두 숨졌다.
+- 미국 정부는 '깊은 유감'을 표했지만 잘못을 인정하거나 공식 사과하지 않았다. 이란은 1989년 국제사법재판소에 제소했고, 1996년 2월 양국이 합의해 소송이 취하됐다. 미국은 법적 책임을 인정하지 않는 '호의적 지급(ex gratia)'으로 이란인 희생자 248명의 유족에게 총 6,180만 달러(소득이 있던 희생자 1인당 30만 달러, 그렇지 않은 희생자 1인당 15만 달러)를 지급했다.
 - 1904년 10월 21~22일 밤, 일본과 싸우러 가던 러시아 발트 함대가 북해 도거뱅크에서 영국 헐 항구의 저인망 어선들을 일본 어뢰정으로 오인해 포격했다. 어선 한 척이 침몰하고 어부들이 숨졌다. 영국에서 전쟁 여론이 들끓었지만 양국은 1899년 헤이그 협약에 따른 국제 조사위원회(영국·러시아·프랑스·미국·오스트리아헝가리 해군 제독)에 사건을 맡겼고, 1905년 위원회 보고 뒤 러시아가 6만 5천 파운드를 배상했다.
 - 극 중 활용: 일라이어스는 이란항공 655편을 '배상하되 사과하지 않는' 미국식 해법의 선례로 들어 프랫을 압박하고, 프랭크의 도거뱅크 이야기에서 '첫날 유죄를 인정하지 않아도 앉을 수 있는 방' — 캐나다·에콰도르·미국 합동 조사위원회라는 세 번째 문을 얻는다.
 

@@ -13,7 +13,7 @@
 > - 이번 화의 핵심 표현: purpose of your visit / persona non grata / humanitarian return / deported vs. evacuated vs. reunification / voluntary repatriation / claim for protection / non-refoulement / defector / A gift is a warning with a ribbon. / The man is not for sale.
 > - 영사 업무 장면: 일라이어스가 유리 반대편에 선다 — 핀란드 입국 심사(방문 목적, 체류지, 귀국표, 옛 러시아 비자, 직업)(001~015) · 캐나다 보호 신청과 강제송환 금지 설명(111~112)
 > - 뉘앙스 장면: "Business or pleasure?" — "Chess."(003~006) · 같은 기차, 다른 단어: '인도적 귀환'(모스크바가 친절), '강제 이송'(범죄), '재결합'(엄마가 아들을 되찾음, 누가 친절했는지 말할 필요 없음) — 아이들은 "엄마"라고 부른다(119~123)
-> - 복선/연결: 모스크바는 5/10 루킨의 영사관 출입을 문 앞 사진으로 앎, '아이 사진 든 간호사'(032~036, 7화 무역대표부 사진사) · 도하 첫 그룹 서류상 11명, 하르키우 소년 포함(039~042) → 7화 6/8 수정본에서 마크심만 빠짐 · 루킨 근무 종료 7/23(1화) · 일라이어스의 블러핑 "명단은 이제 가방 안에 없다"(056~057, 드미트리가 간파) → 9화 사본 · "The man is not for sale."(127) → 7화 · 단어는 도하가 고르고 워싱턴은 생색내지 않는다, 아무도 'pressure'라 말하지 않는다(124~125) → 10화 대변인 지침 · '비 오기 전에 우산 파는 사람', 주문을 받는 중(137~141) → 6화 신호, 7화 카버의 '두 구매자' · 드미트리 개인 번호(142) → 7·10화 · 햇볕에 탐(074~075, 149~150) → 10화 글로리아 · 워싱턴 디브리핑 팀 월요일 도착, 요원 3명(084)
+> - 복선/연결: 모스크바는 5/10 루킨의 영사관 출입을 문 앞 사진으로 앎, '아이 사진 든 간호사'(032~036, 7화 무역대표부 사진사) · 도하 첫 그룹 서류상 11명, 하르키우 소년 포함(039~042) → 7화 6/8 수정본에서 마크심만 빠짐 · 루킨 근무 종료 7/23(1화) · 일라이어스의 블러핑 "명단은 이제 가방 안에 없다"(056~057, 드미트리가 간파) → 9화 사본 · "The man is not for sale."(127) → 7화 · 단어는 도하가 고르고 워싱턴은 생색내지 않는다, 아무도 'pressure'라 말하지 않는다(124~125) → 10화 대변인 지침 · '비 오기 전에 우산 파는 사람', 주문을 받는 중(137~141) → 6화 신호, 7화 카버의 '두 구매자' · 드미트리 개인 번호(142) → 7·10화 · 햇볕에 탐(074~075, 149~150) → 10화 글로리아 · 워싱턴 디브리핑 팀 월요일 도착, 요원 3명(083)
 
 ---
 
@@ -307,8 +307,8 @@
 096. ELIAS: And when it was finally signed?
     일라이어스: 그럼 마침내 서명했을 땐?
 
-097. FRANK: In July of '53, a neutral commission chaired by India interviewed the ones who refused to go home.
-    프랭크: 53년 7월에, 인도가 의장을 맡은 중립국 위원회가 집에 안 가겠다는 사람들을 면담했어.
+097. FRANK: After the signing in July of '53, a neutral commission chaired by India interviewed the ones who refused to go home.
+    프랭크: 53년 7월에 서명한 뒤에, 인도가 의장을 맡은 중립국 위원회가 집에 안 가겠다는 사람들을 면담했어.
 
 098. FRANK: Over twenty thousand Chinese and North Koreans wouldn't go back. And twenty-one Americans chose to stay with China.
     프랭크: 중국군과 북한군 2만 명 넘게 안 돌아가겠다고 했지. 그리고 미국인 스물한 명은 중국에 남기로 했고.
@@ -350,7 +350,7 @@
     드미트리: 그럼 넌 루킨이 전쟁 포로라고 생각하는 거네.
 
 111. ELIAS: I think Lukin is a man who said, "I would like to not go home."
-    일라이어스: 난 루킨이 "집에 가지 않았으면 좋겠다"고 말한 사람이라고 생각해.
+    일라이어스: 난 루킨이 "집에 안 가고 싶습니다"라고 말한 사람이라고 생각해.
 
 112. ELIAS: In Canada that sentence has a legal name. A claim for protection. Once it's made, nobody sends him back to danger. Non-refoulement. It's older than both of us.
     일라이어스: 캐나다에선 그 문장에 법적인 이름이 있어. 보호 신청. 일단 하면 아무도 그를 위험한 데로 돌려보내지 못해. 강제송환 금지. 우리 둘보다 나이 많은 원칙이야.
@@ -474,8 +474,8 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **purpose of your visit / business or pleasure** — 입국 심사의 첫 질문. 일라이어스의 답은 "Chess. Let's call it personal." (003~006)
-- **It's much worse on this side (of the glass).** — 질문하던 사람이 대답하는 자리에 선 불편함 (014)
-- **A gift is a warning with a ribbon on it.** — 드미트리: 선물과 경고는 구분되지 않는다 (044)
+- **It's worse on this side.** — 질문하던 사람이 대답하는 자리에 선 불편함 (014)
+- **A gift is a warning with a ribbon.** — 드미트리: 선물과 경고는 구분되지 않는다 (044)
 - **persona non grata** — 기피 인물(외교관 추방의 공식 표현). 드미트리의 공갈 (050)
 - **I carry messages from desks I don't control.** — 전달자일 뿐이라는 방어적 화법 (052~053)
 - **Don't insult me with your job title.** — 직함 뒤에 숨지 마라 (055)

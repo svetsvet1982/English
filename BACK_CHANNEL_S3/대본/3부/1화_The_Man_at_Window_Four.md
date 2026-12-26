@@ -8,9 +8,9 @@
 > - 현실 모티프: 전쟁 중인 나라의 해외 공관 직원이 제3국에 있는 미국 공관에 망명 의사를 밝히는 '워크인'(2027)
 > - 등장인물: 일라이어스 그랜트, 피에르뤽 가뇽, 빅토르 루킨(러시아 무역대표부 몬트리올 지부 '농기계 담당 보좌관', 실은 암호 담당), 글로리아 펨버턴 총영사, 프랭크 그랜트(전화), 로지 그랜트(전화), 누르(전화), 비자 신청자 고티에 부인(단역)
 > - 난이도: B2–C1 · 턴 수: 150
-> - 역사 사례: 이고르 구젠코 망명 (1945년 9월, 오타와) — 일라이어스가 "암호 담당"이라는 말을 꺼내자 루킨은 훈련소에서 배운 대로 "두건을 쓰고 겁에 질려 죽은 배신자"라고 말한다. 일라이어스는 그가 캐나다에서 37년을 더 살며 소설로 상을 받고 아이 여덟을 키웠다고 반박하고, 처음엔 신문사도 장관실도 그를 돌려보냈다는 사실로 "왜 캐나다가 아니라 나인가"를 묻는다
+> - 역사 사례: 이고르 구젠코 망명 (1945년 9월, 오타와) — 일라이어스가 "암호 담당"이라는 말을 꺼내자 루킨은 훈련소에서 배운 대로 "두건을 쓰고 겁에 질려 죽은 배신자"라고 말한다. 일라이어스는 그가 캐나다에서 37년을 더 살며 소설로 상을 받고 아이 여덟을 키웠다고 반박하고, 루킨은 처음엔 신문사도 장관실도 그를 돌려보냈다는 사실로 "왜 캐나다가 아니라 미국인인가"에 답한다
 > - 전술 태그: [비밀] [거짓말] [블러핑] [설득]
-> - 이번 화의 핵심 표현: walk-in / defector / cipher clerk / I would like to not go home. / inviolable premises / not American soil / refused under 221(g) / point of contact / protective custody / persona non grata / It's a forecast. / You've done everything.
+> - 이번 화의 핵심 표현: walk-in / defector / cipher clerk / I would like to not go home. / The premises are inviolable / not American soil / Section 221(g) / point of contact / protective custody / persona non grata / It's a forecast. / You've done everything.
 > - 영사 업무 장면: 고티에 부인 B-2 승인(016~023) · 러시아 공무 여권 소지자의 B-2 신청과 질문 9번(035~041) · 공관은 미국 영토가 아니다, 영사관에서 망명은 불가(066~068) · 221(g) 서류 미비 보류로 '다시 올 이유' 만들기(088~092) · 워크인 당일 보고 규정과 전문 문구(100~124) · 뉘앙스 장면: "I would like to not go home." — '원하지 않는다'가 아니라 '요청'이다(044~046) · "You've done everything." — 피에르뤽에겐 칭찬, 시청자에겐 다른 뜻(008~011)
 > - 복선/연결: 2부 12화 "Not yet" → 일라이어스가 피에르뤽을 ACS(마리솔)로 '여름 여권 시즌' 지원 보냄, 이유는 말하지 않음 · 루킨의 서류 가방은 열지 않음 → 2화 금요일(5/14) 221(g) 서류 제출 때 '명단' · 루킨의 근무 종료 7월 23일, 후임은 그 전 주 도착(→ 8화 탈출) · 글로리아의 워크인 전문 17:10 → 다음 주 수요일(5/19) 오타와에서 사람이 옴(→ 3화) · 감찰 통보서는 아직 서랍 속 · 로지 8월 2주 몬트리올 방문 · 누르의 가게가 루킨의 비상 연락처("자타르를 그랜트 앞으로")
 
@@ -162,7 +162,7 @@
 048. LUKIN: It is on your badge. Also, in 2025, it was in every cable from Moscow for a month.
     루킨: 명찰에 있잖아요. 그리고 2025년에는 한 달 내내 모스크바에서 온 전문마다 그 이름이 있었어요.
 
-049. ELIAS: Window four is closing for lunch. Mr. Lukin, take your passport and walk to the grey door on your left. There's a small room behind it.
+049. ELIAS: Window four is closing for lunch. Mr. Lukin, take your passport and walk to the gray door on your left. There's a small room behind it.
     일라이어스: 4번 창구는 점심시간이라 닫습니다. 루킨 씨, 여권 챙겨서 왼쪽 회색 문으로 가세요. 그 뒤에 작은 방이 있어요.
 
 050. LUKIN: With a window?
@@ -340,7 +340,7 @@
     일라이어스: 그 사람은 안 열었고, 저도 열어 달라고 안 했어요. 가방에 대해 보고할 수 있는 건 갈색이라는 것뿐이에요.
 
 108. GLORIA: Then the cable will say "personal effects." What else do you want in it? Because you want something. You've got your asking face on.
-    글로리아: 그럼 전문엔 '개인 소지품'이라고 쓰죠. 그 밖에 뭘 넣고 싶어요? 뭔가 원하잖아요. 부탁할 때 얼굴 하고 있어요.
+    글로리아: 그럼 전문엔 '개인 소지품'이라고 쓰죠. 그 밖에 뭘 넣고 싶어요? 뭔가 원하잖아요. 부탁하는 얼굴 하고 있어요.
 
 109. ELIAS: My name as the only point of contact. No local staff on the file, nobody else from the visa section, and nothing in the shared calendar.
     일라이어스: 유일한 담당 창구로 제 이름이요. 현지 직원은 이 파일에서 빼고, 비자과의 다른 사람도 빼고, 공유 일정표엔 아무것도 안 올리고요.
@@ -388,7 +388,7 @@
     일라이어스: '통상'이라는 말을 누가 읽기나 할까요?
 
 124. GLORIA: They'll read "Russian" and "cipher" and stop reading. By next Wednesday, someone from Ottawa will be sitting in that chair, asking for you. Put it in writing, Elias, and then don't.
-    글로리아: '러시아'랑 '암호'에서 읽기를 멈추겠죠. 다음 주 수요일쯤엔 오타와에서 누가 와서 저 의자에 앉아 당신을 찾을 거예요. 서면으로 남겨요, 일라이어스. 그리고 남기지 마요.
+    글로리아: '러시아'랑 '암호'까지만 읽고 말겠죠. 다음 주 수요일쯤엔 오타와에서 누가 와서 저 의자에 앉아 당신을 찾을 거예요. 서면으로 남겨요, 일라이어스. 그리고 남기지 마요.
 
 125. ELIAS: I always do the second part first.
     일라이어스: 전 늘 뒷부분부터 해요.
@@ -400,7 +400,7 @@
     일라이어스: 안녕, 아빠. 네 시에 그래놀라 바 하나 먹었어. 거의 희망으로 만든 거.
 
 128. FRANK: That's not dinner, that's a pamphlet. And your voice has the October sound.
-    프랭크: 그건 저녁이 아니라 전단지지. 그리고 목소리가 10월의 그 소리다.
+    프랭크: 그건 저녁이 아니라 전단지지. 그리고 목소리가 10월 그때 같구나.
 
 129. ELIAS: Somebody came to my window today who wants to stay where he isn't allowed to stay.
     일라이어스: 오늘 누가 내 창구에 왔는데, 있으면 안 되는 곳에 있고 싶대.
@@ -412,7 +412,7 @@
     일라이어스: 더 얘기하면 나 잘려. 그냥 떠들어 줘, 아빠.
 
 132. FRANK: In '76, my first year, there was a boy who stayed after the bell every single day. Every day, he had another question about the Civil War.
-    프랭크: 76년에, 내 첫해에, 날마다 종 치고도 안 가는 남자애가 있었다. 날마다 남북전쟁에 대해 질문을 하나씩 더 들고 왔지.
+    프랭크: 76년, 교사 첫해에, 날마다 종 치고도 안 가는 남자애가 있었다. 날마다 남북전쟁에 대해 질문을 하나씩 더 들고 왔지.
 
 133. ELIAS: And he loved history.
     일라이어스: 역사를 좋아했구나.
@@ -476,7 +476,7 @@
 - **I would like to not go home.** — "가기 싫다"(감정)가 아니라 "안 가게 해 달라"(정식 요청). '망명'이라는 단어 없이 망명을 청하는 말 (044~046)
 - **You've done everything.** — 피에르뤽은 칭찬(혹은 해고)으로 듣지만, 일라이어스와 시청자에겐 '네가 한 일을 다 안다'는 뜻 (008~011)
 - **cipher clerk / communications officer** — 암호 담당 / 그 직업을 부르는 점잖은 이름 (057~059)
-- **refused under 221(g)** — 서류 미비·행정 심사로 인한 보류. '다시 올 이유'를 만드는 가장 지루한 종이 (090)
+- **a visa refused for missing documents / Section 221(g)** — 서류 미비·행정 심사로 인한 보류(흔히 'refused under 221(g)'라고 한다). '다시 올 이유'를 만드는 가장 지루한 종이 (090)
 - **This building is not American soil.** — 공관은 미국 영토가 아니다. 불가침(inviolable)일 뿐이다 (066~068)
 - **I can't grant you asylum here.** — 영사관에선 망명을 허가할 수 없다(미국 망명은 미국 땅이나 입국 지점에서만) (068)
 - **That's either a compliment or a recruitment pitch.** — 칭찬이거나 포섭 멘트거나 (074)
@@ -490,7 +490,7 @@
 
 ## 역사 노트 (낭독하지 않음)
 
-- 이고르 구젠코(1919~1982)는 오타와 소련 대사관의 암호 담당이었다. 1945년 9월 5일, 그는 소련 첩보망을 보여 주는 문서 109건을 셔츠 밑에 숨겨 대사관을 나왔다. 처음 찾아간 신문사(오타와 저널)는 그의 말을 믿지 않았고, 법무부 장관실도 그를 돌려보냈다. 그날 밤 소련 측이 그의 아파트에 들이닥쳤고, 이웃이 그의 가족을 숨겨 준 뒤에야 캐나다 왕립기마경찰이 그를 보호했다.
+- 이고르 구젠코(1919~1982)는 오타와 소련 대사관의 암호 담당이었다. 1945년 9월 5일, 그는 소련 첩보망을 보여 주는 문서 109건을 셔츠 밑에 숨겨 대사관을 나왔다. 처음 찾아간 신문사(오타와 저널)는 그의 말을 믿지 않았고, 법무부 장관실도 그를 돌려보냈다. 이튿날(9월 6일) 밤 소련 측이 그의 아파트에 들이닥쳤고, 이웃이 그의 가족을 숨겨 준 뒤에야 캐나다 왕립기마경찰이 그를 보호했다.
 - 그의 문서로 캐나다·영국·미국에 걸친 소련 첩보망(원자력 연구 포함)이 드러났고, 캐나다는 1946년 왕립 조사위원회를 열었다. 이 사건은 흔히 '냉전의 첫 장면'으로 불린다.
 - 구젠코는 새 이름으로 캐나다에서 여생을 보냈다. 소설 『The Fall of a Titan』(1954)으로 캐나다 총독 문학상을 받았고, 텔레비전에는 얼굴을 가리는 두건을 쓰고 나왔다. 그와 아내는 여덟 자녀를 두었다.
 - 극 중 활용: 루킨은 훈련소에서 들은 '두건 쓴 배신자의 비참한 최후'를 꺼내고, 일라이어스는 37년의 삶과 아이 여덟으로 반박한다. 동시에 "처음엔 아무도 그를 원하지 않았다"는 사실이 루킨이 캐나다가 아니라 미국인을 찾아온 이유가 된다(구젠코의 '아무도 믿지 않은 이틀'은 8화에서 다시 나온다).

@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 이고르 구젠코의 오타와 이틀 (1945년 9월) — 일라이어스가 "캐나다는 그를 두 팔 벌려 맞았다"고 하자 나디아가 "하마터면 돌려보낼 뻔했다"고 바로잡는다. 신문사 야간 편집자도, 법무장관실도, 총리도 그를 원하지 않았고, 그를 살린 건 복도 건너편 이웃(공군 하사)과 오타와 시 경찰이었다는 사실이 이번 화 '세 번째 문'의 설계도가 된다. 루킨은 "캐나다가 그를 쓰고 잊었다"는 러시아 교육 내용을 말하고, 일라이어스가 "두건은 사실이지만 잊혔다는 건 아니다"라고 정정한다
 > - 전술 태그: [비밀] [거짓말] [블러핑] [공갈] [유출]
-> - 이번 화의 핵심 표현: defector / walk-in / exfiltration (exfil) / protective custody / debrief / chain of custody / persona non grata / not notified vs. not consulted / Nobody needs a signature to visit a neighbor.
+> - 이번 화의 핵심 표현: defector / walk-in / protection detail / for your own good / debrief / chain of custody / persona non grata / not notified vs. not consulted / Nobody needs a signature for that.
 > - 영사 업무 장면: 아르준 메타의 B-1 인터뷰 — '주문 받기'는 B-1, 미국에서 직접 파는 것은 취업(001~013) · 공관은 미국 땅이 아니다(036) · 뉘앙스 장면: "We'll see"와 "We'll look into it"(014~015, 020) · "not notified"와 "not consulted"(136~139)
 > - 복선/연결: 1화의 비상 암호("그랜트 앞으로 자타르") 실제 사용 · 루킨의 근무 종료 7/23보다 2주 먼저 귀국 명령 · 7화 카버의 "두 구매자" — 사람을 원하는 쪽에 '5월 10일, 4번 창구, 7번'이 넘어감(피에르뤽 → 카버 → 러시아) · 카버가 어제 루킨에게 직접 전화해 '종이'를 사겠다고 함 → 9화 · 미국은 사전 통보받지 못함 → 9화 워싱턴의 반발 · 월요일 글로리아 면담(유출 경로)
 
@@ -102,13 +102,13 @@
 028. ELIAS: What do we know?
     일라이어스: 뭘 알아요?
 
-029. NADIA: At nine this morning his access to the cipher room was cancelled. At noon, the deputy told him Moscow wants him "for consultations." A flight on Sunday, via Istanbul.
+029. NADIA: At nine this morning his access to the cipher room was canceled. At noon, the deputy told him Moscow wants him "for consultations." A flight on Sunday, via Istanbul.
     나디아: 오늘 아침 9시에 암호실 출입 권한이 취소됐어요. 정오에 부대표가 모스크바가 '협의차' 그를 부른다고 했고요. 일요일 비행기, 이스탄불 경유.
 
 030. ELIAS: His posting ends on the twenty-third. Why move two weeks early?
     일라이어스: 근무는 23일에 끝나요. 왜 2주나 당기죠?
 
-031. NADIA: Because somebody told them he has a reason not to get on that plane. A grey sedan with diplomatic plates has been outside his building since five-thirty. Two men.
+031. NADIA: Because somebody told them he has a reason not to get on that plane. A gray sedan with diplomatic plates has been outside his building since five-thirty. Two men.
     나디아: 누가 그 사람한테 비행기를 안 탈 이유가 있다고 일러바쳤으니까요. 외교 번호판 단 회색 세단이 5시 반부터 그 건물 앞에 서 있어요. 남자 둘.
 
 032. ELIAS: Is he inside?
@@ -231,7 +231,7 @@
 071. ELIAS: I met him once in Miami. He called himself Lowell. He doesn't buy things, Viktor. He buys moments.
     일라이어스: 마이애미에서 한 번 만났어요. 자기를 로웰이라고 했죠. 그 사람은 물건을 사지 않아요, 빅토르. 순간을 사요.
 
-072. LUKIN: He called me yesterday. Today my access is cancelled. You think this is a coincidence?
+072. LUKIN: He called me yesterday. Today my access is canceled. You think this is a coincidence?
     루킨: 어제 그 사람이 전화했고, 오늘 제 출입 권한이 취소됐어요. 이게 우연이라고 생각하세요?
 
 073. ELIAS: I think he sold your fear to one buyer, so that he could buy your paper from you more cheaply. Frightened men sell faster. He told you so himself.
@@ -388,7 +388,7 @@
     일라이어스: 이제 하나를 고를 수 있어요. 대부분은 그것도 못 가져요.
 
 124. LUKIN: Tell my mother — no. Tell no one anything. That is what I would do.
-    루킨: 어머니께 전해 — 아니요. 아무한테도 아무 말 하지 마세요. 저라면 그렇게 할 거예요.
+    루킨: 어머니께 전해 주세요 — 아니요. 아무한테도 아무 말 하지 마세요. 저라면 그렇게 할 거예요.
 
 125. NADIA: The debrief starts tomorrow, in a room with better chairs than his. Let's go, Mr. Lukin. Down the ruelle.
     나디아: 디브리핑은 내일 시작해요. 저 사람 의자보다 좋은 의자가 있는 방에서요. 가요, 루킨 씨. 뒷골목으로.
@@ -475,11 +475,11 @@
 - **business visit vs. work** — 주문을 받는 건 B-1 사업 방문, 미국에서 직접 파는 건 취업 (006)
 - **We'll see / We'll look into it** — "두고 보자"와 "검토해 볼게". 로지의 해석으론 둘 다, 그리고 "아무 일도 없어"도 같은 뜻 (014~015, 020)
 - **walk-in (line)** — 스스로 찾아온 망명 희망자 / 그런 사람을 위한 비상 회선 (027)
-- **recalled "for consultations"** — '협의차' 귀국 명령. 실제로는 소환 (029)
+- **wants him "for consultations"** — '협의차' 귀국 명령. 실제로는 소환 (029)
 - **protection detail** — 경호팀. 서명 전의 나디아는 "차 한 대 가진 공무원" (035)
 - **notified before any movement** — 이동 전 사전 통보. 일라이어스는 일부러 하지 않는다 (037~038)
 - **defector** — 망명자(특히 정보·외교 인력) (048)
-- **Nobody needs a signature to visit a neighbor.** — 이웃집 방문엔 서명이 필요 없다. 이번 화의 세 번째 문 (049)
+- **Nobody needs a signature for that.** — 이웃집 방문엔 서명이 필요 없다. 이번 화의 세 번째 문 (049)
 - **for your own good** — "다 너 좋으라고". 협박을 걱정으로 포장하는 말 (078)
 - **persona non grata** — 기피 인물. 주재국이 외교관을 내보낼 때의 공식 지정 (107)
 - **chain of custody** — 증거물 관리 연속성. 누가 언제 손댔는지 끊김 없이 기록 (117)

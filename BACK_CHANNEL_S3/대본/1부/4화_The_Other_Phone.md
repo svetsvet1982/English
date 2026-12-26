@@ -10,7 +10,7 @@
 > - 현실 모티프: 결과에 불복한 낙선 후보의 해외 체류와, 정적을 겨냥한 국제 수배 요청(2026)
 > - 역사 사례: 인터폴 헌장 3조(정치적 사건 개입 금지)와 적색수배의 정치적 남용 논란 — 카버가 "인터폴은 우체국"이라며 수배를 무기로 쓰자고 하고, 일라이어스와 나디아가 3조와 2018~19년 태국에 억류된 바레인 출신 난민 축구 선수 사례로 반박한다
 > - 전술 태그: [음모] [공갈] [거짓말] [비밀] [유출]
-> - 이번 화의 핵심 표현: They didn't beat me. They counted me. / I'm reminding you who pays the rent. / Her copy isn't just a payment. It's a tripwire. / chain of custody / A Red Notice is not an arrest warrant. / Whatever means I wasn't here. / We'll look into it.
+> - 이번 화의 핵심 표현: They didn't beat me. They counted me. / I'm only reminding you who pays the rent. / Her copy isn't just a payment. It's a tripwire. / chain of custody / A Red Notice is not an arrest warrant. / Whatever means I wasn't here. / We'll look into it.
 > - 복선/연결: 1화에서 일라이어스가 루이자를 '면담 불참'으로 기록한 거짓말이 카버를 헷갈리게 함 · 카버가 미국 비자 기록을 읽을 수 있다(6화 파리아, 11화 유출 경로) · 3화 약속대로 CSIS 기술자가 포렌식 이미지를 뜸 → 루이자가 몰래 두 개를 더 뜸(누르의 자타르 통, 일라이어스의 피아노). 나디아의 사본은 '인계철선' · 원본은 봉인해 루이자가 보관(12화 법무부 인계의 '증거 보관 연속성') · 적색수배 요청 → 5화
 
 ---
@@ -60,7 +60,7 @@
     몬테이루: 몬트리올이라. 그렇겠죠. 춥고, 예의 바르고, 날 지켜보기 딱 좋은 거리.
 
 015. CARVER: There's more. On the twenty-sixth, she applied for an American tourist visa at the consulate there.
-    카버: 더 있습니다. 26일에 거기 미국 영사관에서 관광비자를 신청했어요.
+    카버: 더 있습니다. 26일에 거기 미국 영사관에서 관광 비자를 신청했어요.
 
 016. MONTEIRO: She wanted to come to Miami? To me?
     몬테이루: 마이애미로 오고 싶었다고요? 나한테?
@@ -84,7 +84,7 @@
     몬테이루: 그럼 몬트리올에 사람을 보내서 내 전화를 가져오세요.
 
 023. CARVER: This isn't 1975, Senator. You don't snatch people off the street in Canada. You make the Canadians go looking for her, and you let them think it was their idea.
-    카버: 지금이 1975년이 아닙니다, 의원님. 캐나다에선 길에서 사람을 낚아채지 않아요. 캐나다 사람들이 그 여자를 찾아 나서게 만들고, 그게 자기들 생각이었다고 믿게 놔두는 거죠.
+    카버: 지금은 1975년이 아닙니다, 의원님. 캐나다에선 길에서 사람을 낚아채지 않아요. 캐나다 사람들이 그 여자를 찾아 나서게 만들고, 그게 자기들 생각이었다고 믿게 놔두는 거죠.
 
 024. MONTEIRO: And how do I make Canada do anything?
     몬테이루: 내가 무슨 수로 캐나다를 움직입니까?
@@ -147,7 +147,7 @@
     일라이어스: 좋은 건 원래 매뉴얼에 없어. 올려 보내.
 
 044. TAVARES: Good morning, sir. Celeste Tavares. My English is small, but my documents are big.
-    타바르스: 안녕하세요. 셀레스트 타바르스예요. 영어는 짧은데 서류는 길어요.
+    타바르스: 안녕하세요. 셀레스트 타바르스예요. 영어는 짧은데 서류는 두둑해요.
 
 045. ELIAS: We can do this in Portuguese, Dona Celeste. Where are you going?
     일라이어스: 포르투갈어로 하셔도 돼요, 셀레스트 여사님. 어디 가세요?
@@ -210,10 +210,10 @@
     누르: 자타르, 아니면 치즈?
 
 065. ELIAS: Whatever means I wasn't here.
-    일라이어스: 내가 여기 없었다는 뜻이 되는 걸로요.
+    일라이어스: 내가 여기 없었던 걸로 해 주는 쪽으로요.
 
 066. NOUR: Then za'atar. She's in the back. She's been typing so hard I thought she was arguing with the laptop.
-    누르: 그럼 자타르네. 그분 뒤에 있어요. 자판을 어찌나 세게 치는지 노트북이랑 싸우는 줄 알았어요.
+    누르: 그럼 자타르요. 그분은 뒷방에 있어요. 자판을 어찌나 세게 치는지 노트북이랑 싸우는 줄 알았어요.
 
 067. LUISA: I was arguing with it. It's losing. You're late.
     루이자: 싸우는 중 맞아요. 얘가 지고 있어요. 늦으셨네요.
@@ -261,7 +261,7 @@
     루이자: 아직은요. 그 사람은 매달 비밀번호를 바꾸고, 제가 떠난 날 밤에도 바꿨어요. 어떻게 고르는지는 알아요. 이번엔 뭘 골랐는지를 모를 뿐이죠.
 
 082. ELIAS: So right now there are three copies of a safe nobody can open.
-    일라이어스: 그러니까 지금은 아무도 못 여는 금고가 세 개 있는 거네요.
+    일라이어스: 그러니까 지금은 아무도 못 여는 금고의 사본이 세 개 있는 거네요.
 
 083. LUISA: For now. I built the machine, Mr. Grant. I know where the off switch is. Give me a few weeks.
     루이자: 지금은요. 그 기계는 제가 만들었어요, 그랜트 씨. 끄는 스위치가 어디 있는지도 알아요. 몇 주만 주세요.
@@ -282,7 +282,7 @@
     일라이어스: 마이애미의 누군가가 그 이미지를 봤다는 티를 내는 순간, 어느 사본이 걸어 나갔는지 정확히 알게 되니까요. 나머지 두 개는 한 번도 안 움직였을 테니까. 나디아의 사본은 대가이기만 한 게 아니에요. 인계철선이에요.
 
 089. LUISA: You're setting a trap for Canadian intelligence. For me.
-    루이자: 캐나다 정보기관한테 덫을 놓으시는 거네요. 저 때문에.
+    루이자: 캐나다 정보기관한테 덫을 놓으시는 거네요. 저를 위해서.
 
 090. ELIAS: I'm giving Canadian intelligence a reason to be careful. If they're careful, the trap never closes.
     일라이어스: 캐나다 정보기관한테 조심할 이유를 주는 거죠. 조심하면 덫은 절대 안 닫혀요.
@@ -437,13 +437,13 @@
 140. NADIA: Article 3 of the constitution. The organization is strictly forbidden from any intervention of a political, military, religious or racial character.
     나디아: 헌장 3조죠. 정치적, 군사적, 종교적, 인종적 성격의 개입은 엄격히 금지된다.
 
-141. ELIAS: And the reverse is also true. In 2018, Thailand arrested a Bahraini footballer with refugee status in Australia on a notice from the very country he'd fled.
-    일라이어스: 그런데 반대 사례도 있어요. 2018년에 태국이 호주에서 난민 지위를 받은 바레인 출신 축구 선수를 체포했어요. 그 사람이 도망쳐 나온 바로 그 나라의 수배로요.
+141. ELIAS: And yet abuse still happens. In 2018, Thailand arrested a Bahraini footballer with refugee status in Australia on a notice from the very country he'd fled.
+    일라이어스: 그런데도 남용은 여전히 일어나요. 2018년에 태국이 호주에서 난민 지위를 받은 바레인 출신 축구 선수를 체포했어요. 그 사람이 도망쳐 나온 바로 그 나라의 수배로요.
 
 142. NADIA: I remember. Interpol withdrew the notice within days. He still sat in a Thai cell for more than two months.
     나디아: 기억해요. 인터폴은 며칠 만에 수배를 거둬들였죠. 그래도 그 사람은 두 달 넘게 태국 감방에 있었어요.
 
-143. ELIAS: Because cancelling a notice doesn't unlock a cell. That's why we can't wait for Lyon to read the fine print. Somebody has to put it in front of them.
+143. ELIAS: Because canceling a notice doesn't unlock a cell. That's why we can't wait for Lyon to read the fine print. Somebody has to put it in front of them.
     일라이어스: 수배를 취소한다고 감방 문이 열리진 않으니까요. 그러니까 리옹이 작은 글씨를 읽을 때까지 기다릴 수 없어요. 누군가 그걸 그쪽 눈앞에 들이밀어야 해요.
 
 144. NADIA: Let me be very clear, Mr. Grant. In Canada, a Red Notice is not an arrest warrant. Nobody arrests her tonight.

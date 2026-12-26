@@ -72,7 +72,7 @@
 018. CAIO: Thank you. Thank you so much. I'll tell my supervisor it's fine.
     카이우: 감사합니다. 정말 감사합니다. 지도교수님께 괜찮다고 말씀드릴게요.
 
-019. ELIAS: Hold off on the flight until you get an email from us. Next, please.
+019. ELIAS: Hold off on booking your flight until you get an email from us. Next, please.
     일라이어스: 저희 이메일 받기 전까진 비행기표 사지 마세요. 다음 분이요.
 
 020. PIERRE-LUC: He heard "yes," you know. He left like the Canadiens won the Cup.
@@ -127,7 +127,7 @@
     누르: 자타르, 아니면 치즈?
 
 037. ELIAS: Whatever means I wasn't here.
-    일라이어스: 제가 여기 없었던 걸로 되는 쪽으로요.
+    일라이어스: 내가 여기 없었던 걸로 해 주는 쪽으로요.
 
 038. NOUR: Back room. She's been there since eleven with three coffees and a laptop she won't let me see. She hasn't eaten, either.
     누르: 뒷방이에요. 11시부터 커피 세 잔이랑 나한텐 절대 안 보여 주는 노트북 끼고 있어요. 밥도 안 먹었고요.
@@ -334,7 +334,7 @@
     루이자: 저한테 무슨 일이 생기면, 백업은 자기가 뭘 갖고 있는지 모르는 사람들한테 있어요. 그 미국인한테 자타르에 대해 물어보세요. 알아들을 거예요.
 
 106. LUISA: End of recording. God, I sound like a movie. Delete that last part.
-    루이자: 녹음 끝. 세상에, 무슨 영화 같네. 마지막 부분은 지워요.
+    루이자: 녹음 끝. 세상에, 무슨 영화 같네. 마지막 부분은 지워야지.
 
 107. LENA: Elias Grant? This is Lena Voss, Washington Sentinel. Please don't hang up yet.
     레나: 일라이어스 그랜트 씨? 워싱턴 센티널의 레나 보스예요. 아직 끊지 마세요.
@@ -403,7 +403,7 @@
     일라이어스: 오늘 다들 왜 그래. 손님도 오후에 이탈리아 얘길 던지더라.
 
 129. FRANK: Did she get it right?
-    프랭크: 제대로 알고 있든?
+    프랭크: 제대로 알고 있더냐?
 
 130. ELIAS: Partly. She had the CIA buying the whole thing with suitcases. I gave her the Marshall Plan and the letters.
     일라이어스: 반쯤. CIA가 돈가방으로 전부 샀다고 하더라고. 그래서 마셜 플랜이랑 편지 얘길 해 줬지.
@@ -496,4 +496,4 @@
 
 ## 다음 화 예고 (낭독하지 않음)
 
-- 8화 "Thanksgiving at the Consulate": 11월 26일, 문 닫은 영사관 대기실에서 열린 포틀럭. 로지가 처음으로 4번 창구에 앉아 보고, 워싱턴은 추수감사절 아침에 "루이자 프라두와 접촉한 직원이 있는가"를 묻는다. 그리고 프랭크가 영상통화 너머로 1976년 데이턴의 버스 이야기를 꺼낸다.
+- 8화 "Thanksgiving at the Consulate": 11월 26일, 문 닫은 영사관 대기실에서 열린 포틀럭. 로지가 처음으로 4번 창구에 앉아 보고, 워싱턴은 추수감사절 전날 밤 몬테이루 캠프 관계자 14명의 명단을 보내 비자 신청·예약·'관심 접촉'을 보고하라고 한다. 아홉 번째 이름이 루이자 프라두다. 그리고 프랭크가 영상통화 너머로 1976년 데이턴의 버스 이야기를 꺼낸다.

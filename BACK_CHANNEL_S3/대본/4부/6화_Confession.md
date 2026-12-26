@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1985년 '스파이의 해'(존 워커, 로널드 펠턴, 조너선 폴러드) — 피에르뤽이 "나 같은 사람은 어떻게 되냐"고 묻자, 나디아가 돈 때문에 판 사람들의 이야기를 들려준다. 빚에 몰려 소련 대사관에 걸어 들어간 펠턴은 해저 케이블 도청 작전 '아이비 벨스'를 넘기고 3만 5천 달러 남짓을 받았고 종신형을 받았다. 워커를 신고한 사람은 전처였다. 나디아의 결론은 "똑똑하게 말하면 종신형, 빠짐없이 말하면 미래"다(설득·경고). 피에르뤽이 "그 사람들은 다 미국인이었잖아요"라고 하자 나디아가 "청구서는 국적을 안 본다"고 받는다
 > - 전술 태그: [배신] [설득] [공갈] [비밀] [유출]
-> - 이번 화의 핵심 표현: cooperating witness / chain of custody / debrief / I'm not in a position to comment. vs. No comment. / plausible deniability / Clever gets you life. Complete gets you a future. / imminence / act normal
+> - 이번 화의 핵심 표현: cooperating witness / chain of custody / debrief / I'm not in a position to comment. vs. No comment. / Nobody audits boredom. / Clever gets you life. Complete gets you a future. / imminent / act normal
 > - 영사 업무 장면: 콜롬비아 출신 영주권자의 B-2 인터뷰(영주권 카드 확인·체류 목적·동반 가족)와 승인(004~026) · 영사관 현지 채용 직원의 보안 사고 보고 의무(보고 대상·시점·문구, 132~137) · 뉘앙스 장면: 나디아가 피에르뤽에게 동료들이 물으면 "No comment"(내가 문을 닫는다) 대신 "I'm not in a position to comment"(다른 누군가 문을 잠갔다)라고 하라고 가르친다(116~119)
 > - 복선/연결: 3부 12화 "When you're ready, tell someone with a badge." · 메모(날짜·시간·금액) · 1부 12화 금고 봉투(허치슨 주소) · 2부 피에르뤽의 동선 판매 · 3부 1화 5월 10일 정보 · 4부 1화 9/7·9/9 메시지 두 줄 · 4부 2화 "CAN national aboard. Confirmed."와 51시간 추적 · 레나의 '캐시미어 코트 남자' → 이번 화에서 일라이어스가 나디아에게만 연결 · 글러브 박스 전화기는 RCMP 보관(→ 7화) · 피에르뤽은 계속 출근하며 평소처럼 행동(→ 7화) · 5화 르클레르·포르티에 수요일 귀국 · 4부 10화 회사 폐업, 11화 협조 증인
 
@@ -195,7 +195,7 @@
 059. NADIA: Who is "he"?
     나디아: '그 사람'이 누구죠?
 
-060. PIERRE-LUC: Mr. Lowell. That's the only name I have. Forties, grey at the sides, very polite. A cashmere coat, even in September.
+060. PIERRE-LUC: Mr. Lowell. That's the only name I have. Forties, gray at the sides, very polite. A cashmere coat, even in September.
     피에르뤽: 로웰 씨요. 제가 아는 이름은 그것뿐이에요. 40대, 옆머리가 희끗하고, 아주 공손해요. 9월에도 캐시미어 코트를 입어요.
 
 061. BELHADJ: How did he find you?
@@ -226,7 +226,7 @@
     피에르뤽: 5월 10일. 4번 창구의 러시아 사람, 7번, 2번 면담실. 전 그때 위층에 있지도 않았어요. 점심때 경비원이 말해 줬어요. 경비원 수다를 판 거예요.
 
 070. NADIA: That gossip sent two men to a house in Notre-Dame-de-Grâce. Did you know?
-    나디아: 그 수다 때문에 7월에 남자 둘이 노트르담드그라스의 어느 집에 쳐들어갔어요. 알고 있었어요?
+    나디아: 그 수다 때문에 남자 둘이 노트르담드그라스의 어느 집에 쳐들어갔어요. 알고 있었어요?
 
 071. PIERRE-LUC: Not until now.
     피에르뤽: 지금 처음 알았어요.
@@ -265,7 +265,7 @@
     나디아: 그럼 말하세요, 가뇽 씨. 천천히요. 경사님은 천천히 적으시니까.
 
 083. PIERRE-LUC: The phone in the glove box got messages from "the firm." I was supposed to forward them to Lowell without reading. Tuesday, September 7th, one line. "Arias, T. Canadian. Saint-Michel. At sea since August? Confirm."
-    피에르뤽: 글러브 박스 전화기로 '회사'에서 메시지가 왔어요. 전 읽지 말고 로웰한테 넘기기만 하면 됐고요. 9월 7일 화요일에 한 줄. "아리아스, T. 캐나다인. 생미셸. 8월부터 해상? 확인 요망."
+    피에르뤽: 글러브 박스 전화기로 '회사'에서 메시지가 왔어요. 전 읽지 말고 로웰한테 넘기기만 하면 됐고요. 9월 7일 화요일에 한 줄. "아리아스, T. 캐나다인. 생미셸. 8월부터 해상? 확인 바람."
 
 084. BELHADJ: And you forwarded it.
     벨하지: 그리고 그걸 넘겼군요.
@@ -298,7 +298,7 @@
     피에르뤽: 왜요? 어차피 죽었잖아요.
 
 094. NADIA: Because the Americans call it self-defense. Self-defense needs a threat that's imminent. A threat you confirm from a church website over two days isn't imminent. It's a shopping list.
-    나디아: 미국은 그걸 자위라고 부르니까요. 자위가 되려면 위협이 임박해야 해요. 이틀에 걸쳐 성당 웹사이트로 확인한 위협은 임박한 게 아니에요. 장보기 목록이지.
+    나디아: 미국은 그걸 자위라고 부르니까요. 자위가 되려면 위협이 임박해야 해요. 이틀에 걸쳐 성당 웹사이트로 확인한 위협은 임박한 게 아니에요. 장보기 목록이죠.
 
 095. BELHADJ: The firm. Did the messages have a name? A signature, a logo, anything?
     벨하지: 그 회사요. 메시지에 이름이 있었어요? 서명, 로고, 뭐든지요?
@@ -367,7 +367,7 @@
     피에르뤽: 직장에서 누가 무슨 일이냐고 물으면요? 마리솔은 다 물어봐요.
 
 117. NADIA: Don't say "no comment." "No comment" means you're the one closing the door. People try to open doors.
-    나디아: "노 코멘트"라고 하지 마세요. "노 코멘트"는 당신이 문을 닫는다는 뜻이에요. 사람들은 닫힌 문을 열어 보려고 하죠.
+    나디아: "노코멘트"라고 하지 마세요. "노코멘트"는 당신이 문을 닫는다는 뜻이에요. 사람들은 닫힌 문을 열어 보려고 하죠.
 
 118. PIERRE-LUC: So what do I say?
     피에르뤽: 그럼 뭐라고 해요?
@@ -381,7 +381,7 @@
 121. PIERRE-LUC: Will Mr. Grant get in trouble? For the envelope? For trusting me?
     피에르뤽: 그랜트 씨가 곤란해지나요? 그 봉투 때문에요? 저를 믿은 것 때문에?
 
-122. NADIA: Mr. Grant knew since April. He didn't stop trusting you. He just stopped giving you things to sell.
+122. NADIA: Mr. Grant has known since April. He didn't stop trusting you. He just stopped giving you things to sell.
     나디아: 그랜트 씨는 4월부터 알고 있었어요. 당신을 믿는 걸 멈춘 게 아니에요. 팔 거리를 주는 걸 멈췄을 뿐이죠.
 
 123. PIERRE-LUC: Since April? He knew, and he still bought me cheese?
@@ -439,7 +439,7 @@
     일라이어스: 3월에 워싱턴의 한 퀵서비스 기사가 레나 보스한테 봉투를 배달했어요. 저에 관한 그 기사의 시작이었죠. 배달비를 낸 남자가 캐시미어 코트를 입고 팁을 50달러 줬대요.
 
 141. NADIA: The same man who paid Pierre-Luc fed the journalist. Will you tell her?
-    나디아: 피에르뤽한테 돈을 준 남자가 그 기자한테 먹이도 준 거네요. 그 기자한테 말할 거예요?
+    나디아: 피에르뤽한테 돈을 준 남자가 그 기자한테 정보도 흘린 거네요. 그 기자한테 말할 거예요?
 
 142. ELIAS: Not yet. She'd write it before she could prove it, and he'd disappear. He'll disappear anyway. I'd like it to cost him something.
     일라이어스: 아직은요. 그 사람은 증명하기 전에 쓸 거고, 그럼 로웰은 사라지겠죠. 어차피 사라지긴 할 거예요. 그래도 대가는 좀 치르게 하고 싶어요.
@@ -478,7 +478,7 @@
 - **Start with the first time. Not the first excuse.** — 첫 핑계 말고 첫 번째 일부터 (055)
 - **Nobody audits boredom.** — 지루함은 아무도 감사하지 않는다 (077)
 - **I was the confirmation.** — 내가 그 '확인'이었다 (089)
-- **imminent / imminence** — 임박함. "이틀에 걸쳐 확인한 위협은 임박한 게 아니라 장보기 목록" (094)
+- **imminent** — 임박한. "이틀에 걸쳐 확인한 위협은 임박한 게 아니라 장보기 목록" (094)
 - **Clever gets you life. Complete gets you a future.** — 똑똑하게 굴면 종신형, 빠짐없이 말하면 미래 (108)
 - **cooperating witness** — 협조 증인 ↔ defendant(피고인) (108, 136)
 - **That's a calendar.** — 그건 협박이 아니라 달력이다 (카버의 말을 나디아가 되돌림) (110)

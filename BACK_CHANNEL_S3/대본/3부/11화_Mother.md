@@ -96,28 +96,28 @@
 026. ELIAS: Until Sunday. She wants to come to the airport. I said yes before I thought about it.
     일라이어스: 일요일까지요. 공항에 같이 가고 싶대요. 생각해 보기도 전에 그러라고 했어요.
 
-027. ANSELM: Mr. Grant. Ruth Anselm, Office of Inspector General. This interview is being recorded. You've asked for counsel.
+027. ANSELL: Mr. Grant. Ruth Ansell, Office of Inspector General. This interview is being recorded. You've asked for counsel.
     앤설: 그랜트 씨. 감찰관실의 루스 앤설입니다. 이 면담은 녹화되고 있어요. 변호인 입회를 요청하셨죠.
 
 028. ELIAS: I'd like to have counsel present. He's on the phone, from Washington.
     일라이어스: 변호인이 입회했으면 합니다. 워싱턴에서 전화로 들어와 있어요.
 
-029. FINCH: David Finch, for Mr. Grant. Good morning, Ms. Anselm. I'll mostly listen. I'm very good at it.
+029. FINCH: David Finch, for Mr. Grant. Good morning, Ms. Ansell. I'll mostly listen. I'm very good at it.
     핀치: 그랜트 씨 쪽 데이비드 핀치입니다. 안녕하세요, 앤설 씨. 저는 주로 듣겠습니다. 그건 제가 아주 잘해요.
 
-030. ANSELM: This is a fact-finding interview, regarding activities outside the scope of your assigned duties. It's routine.
+030. ANSELL: This is a fact-finding interview, regarding activities outside the scope of your assigned duties. It's routine.
     앤설: 이건 부여된 업무 범위를 벗어난 활동에 관한 사실 확인 면담입니다. 통상적인 절차예요.
 
 031. ELIAS: The notice said "routine" twice. I've been looking forward to finding out how many times you'd say it.
     일라이어스: 통보서엔 '통상적'이 두 번 나왔어요. 직접 몇 번 말씀하실지 궁금했습니다.
 
-032. ANSELM: Once is enough for me. What are your assigned duties, Mr. Grant?
+032. ANSELL: Once is enough for me. What are your assigned duties, Mr. Grant?
     앤설: 저는 한 번이면 충분해요. 그랜트 씨, 부여된 업무가 뭐죠?
 
 033. ELIAS: Nonimmigrant visa interviews. Window four. About sixty a day in summer.
     일라이어스: 비이민 비자 인터뷰요. 4번 창구. 여름엔 하루 예순 건쯤이요.
 
-034. ANSELM: And between January and April, how many of those sixty a day were Iranian officials at the International Civil Aviation Organization?
+034. ANSELL: And between January and April, how many of those sixty a day were Iranian officials at the International Civil Aviation Organization?
     앤설: 그럼 1월부터 4월 사이, 그 하루 예순 건 중에 국제민간항공기구 주재 이란 관리는 몇 명이었죠?
 
 035. FINCH: Mr. Grant can describe what he did. He won't characterize it for you.
@@ -126,79 +126,79 @@
 036. ELIAS: None of them applied for visas. I met a diplomat several times. A man came home from Evin. Two men went home from American prisons. The State Department thanked Oman and Pakistan.
     일라이어스: 그중 누구도 비자를 신청하지 않았어요. 저는 한 외교관을 몇 번 만났어요. 한 사람이 에빈에서 집에 왔고, 두 사람이 미국 교도소에서 집에 갔죠. 국무부는 오만과 파키스탄에 감사했고요.
 
-037. ANSELM: You're aware the Department's position is that no authorized contact took place.
+037. ANSELL: You're aware the Department's position is that no authorized contact took place.
     앤설: 국무부 입장은 승인된 접촉이 없었다는 거, 알고 계시죠?
 
 038. ELIAS: I'm aware. I agree with it completely. Nobody authorized anything.
     일라이어스: 압니다. 전적으로 동의해요. 아무도 아무것도 승인하지 않았으니까요.
 
-039. ANSELM: June fifth and sixth. Helsinki.
+039. ANSELL: June fifth and sixth. Helsinki.
     앤설: 6월 5일과 6일. 헬싱키.
 
 040. ELIAS: Personal leave, approved in writing. I paid for the flight, the hotel and a very bad sandwich at the airport.
     일라이어스: 개인 휴가였고, 서면으로 승인받았어요. 비행기, 호텔, 공항의 아주 형편없는 샌드위치까지 제 돈으로 냈습니다.
 
-041. ANSELM: And on that personal leave, you met a Russian deputy foreign minister.
+041. ANSELL: And on that personal leave, you met a Russian deputy foreign minister.
     앤설: 그리고 그 개인 휴가 중에 러시아 외무차관을 만났고요.
 
 042. ELIAS: I met a man I've played chess with for ten years. He happens to be a deputy foreign minister. I didn't negotiate on behalf of the United States. I've never been authorized to.
     일라이어스: 10년 동안 체스를 둔 사람을 만났습니다. 마침 그 사람이 외무차관이고요. 저는 미국을 대표해 협상하지 않았어요. 그럴 권한을 받은 적도 없고요.
 
-043. ANSELM: What did you discuss?
+043. ANSELL: What did you discuss?
     앤설: 무슨 얘기를 했죠?
 
 044. ELIAS: Children. And chess. Since you'll ask, on July twenty-ninth, I resigned the game.
     일라이어스: 아이들이요. 그리고 체스. 물어보실 테니 말씀드리면, 7월 29일에 저는 그 판을 기권했습니다.
 
-045. ANSELM: That's not in my file.
+045. ANSELL: That's not in my file.
     앤설: 그건 제 파일에 없는데요.
 
 046. ELIAS: It's the only thing I've done this year that should be.
     일라이어스: 올해 제가 한 일 중에 파일에 들어가야 할 건 그것뿐이에요.
 
-047. ANSELM: May tenth. A Russian national, Viktor Lukin, approaches your window. You report a walk-in the same day, as required. Then you insist on being his only point of contact.
+047. ANSELL: May tenth. A Russian national, Viktor Lukin, approaches your window. You report a walk-in the same day, as required. Then you insist on being his only point of contact.
     앤설: 5월 10일. 러시아 국적자 빅토르 루킨이 당신 창구에 옵니다. 당신은 규정대로 당일 워크인을 보고했죠. 그러고 나서 자기가 유일한 담당 창구여야 한다고 고집했고요.
 
 048. ELIAS: The cable's in your file. The Consul General signed it.
     일라이어스: 그 전문은 파일에 있어요. 총영사가 서명했고요.
 
-049. ANSELM: On July ninth, Canadian authorities moved Mr. Lukin into protective custody. Washington says it was not informed. Were you?
+049. ANSELL: On July ninth, Canadian authorities moved Mr. Lukin into protective custody. Washington says it was not informed. Were you?
     앤설: 7월 9일, 캐나다 당국이 루킨 씨를 보호 구금했습니다. 워싱턴은 통보받지 못했다고 하고요. 당신은 통보받았나요?
 
 050. ELIAS: I was informed that Canada had made a decision. That isn't the same as informing Canada.
     일라이어스: 캐나다가 결정을 내렸다는 통보는 받았어요. 그건 제가 캐나다에 통보한 것과는 다르죠.
 
-051. ANSELM: Mr. Lukin carried a document. You'd agree it had intelligence value.
+051. ANSELL: Mr. Lukin carried a document. You'd agree it had intelligence value.
     앤설: 루킨 씨는 문서를 하나 들고 있었어요. 정보 가치가 있었다는 데 동의하시죠?
 
 052. ELIAS: It had two hundred and fourteen names on it. All of them children.
     일라이어스: 거기엔 이름이 이백열네 개 있었어요. 전부 아이들이요.
 
-053. ANSELM: On July fifteenth, copies of that document reached the ICRC in Geneva, the State of Qatar, and Ukraine's parliamentary ombudsman. Simultaneously.
+053. ANSELL: On July fifteenth, copies of that document reached the ICRC in Geneva, the State of Qatar, and Ukraine's parliamentary ombudsman. Simultaneously.
     앤설: 7월 15일, 그 문서의 사본이 제네바의 국제적십자위원회, 카타르국, 우크라이나 의회 옴부즈맨에게 도착했어요. 동시에요.
 
 054. ELIAS: I'm told they arrived on time.
     일라이어스: 제때 도착했다고 들었습니다.
 
-055. ANSELM: The referral I'm working from calls that an "unauthorized disclosure of material of intelligence value to foreign entities." Did you make those copies?
-    앤설: 제가 받은 회부서엔 그걸 "정보 가치가 있는 자료를 외국 기관에 무단 공개한 것"이라고 적었어요. 그 사본, 당신이 만들었나요?
+055. ANSELL: The referral I'm working from calls that an "unauthorized disclosure of material of intelligence value to foreign entities." Did you make those copies?
+    앤설: 제가 받은 회부서엔 그게 "정보 가치가 있는 자료를 외국 기관에 무단 공개한 것"이라고 적혀 있어요. 그 사본, 당신이 만들었나요?
 
-056. FINCH: Ms. Anselm, before he answers, may I ask who wrote the referral? Not the name. The office.
+056. FINCH: Ms. Ansell, before he answers, may I ask who wrote the referral? Not the name. The office.
     핀치: 앤설 씨, 답하기 전에, 그 회부서를 누가 썼는지 물어봐도 될까요? 이름 말고요. 부서요.
 
-057. ANSELM: More than one office. One of them had hoped to receive Mr. Lukin, and his document, in Virginia.
+057. ANSELL: More than one office. One of them had hoped to receive Mr. Lukin, and his document, in Virginia.
     앤설: 한 부서가 아니에요. 그중 하나는 루킨 씨와 그 문서를 버지니아에서 받기를 바랐던 곳이고요.
 
 058. ELIAS: Then they're unhappy because the children got the list before they did.
     일라이어스: 그럼 아이들이 자기들보다 먼저 명단을 받아서 불만인 거네요.
 
-059. ANSELM: They're unhappy because a document left American hands without a chain of custody. I'm asking you a factual question. Did you make the copies?
+059. ANSELL: They're unhappy because a document left American hands without a chain of custody. I'm asking you a factual question. Did you make the copies?
     앤설: 그쪽이 불만인 건 문서가 관리 이력 없이 미국 손을 떠났기 때문이에요. 사실관계를 묻는 겁니다. 사본을 만들었나요?
 
 060. ELIAS: The document was never in American hands. Mr. Lukin never gave it to the United States. He showed it to a visa officer, and then he gave it to Canada.
     일라이어스: 그 문서는 애초에 미국 손에 있었던 적이 없어요. 루킨 씨는 그걸 미국에 준 적이 없습니다. 비자 담당관한테 보여 줬고, 그다음 캐나다에 줬죠.
 
-061. ANSELM: That isn't an answer, Mr. Grant.
+061. ANSELL: That isn't an answer, Mr. Grant.
     앤설: 그건 답이 아니에요, 그랜트 씨.
 
 062. ELIAS: It's the answer to the question in your referral. Your question is whether I touched a photocopier. I'd like to talk to counsel before I answer that one.
@@ -207,46 +207,46 @@
 063. FINCH: We'll come back to it in a follow-up session, in writing.
     핀치: 그건 후속 면담에서 서면으로 다시 다루죠.
 
-064. ANSELM: Fine. One more thing, for my own curiosity. Your file contains a memo you sent to Diplomatic Security last December, about a man calling himself Lowell.
+064. ANSELL: Fine. One more thing, for my own curiosity. Your file contains a memo you sent to Diplomatic Security last December, about a man calling himself Lowell.
     앤설: 좋아요. 하나만 더요, 제 개인적 호기심으로. 당신 파일에 작년 12월 외교안보국에 보낸 메모가 있더군요. 자기를 로웰이라고 부르는 남자에 관해서요.
 
 065. ELIAS: He offered me my career back, in exchange for a woman's address.
     일라이어스: 여자 한 명의 주소를 주면 제 경력을 돌려주겠다고 했죠.
 
-066. ANSELM: Nobody followed up on it. It's stamped "received." That's all.
+066. ANSELL: Nobody followed up on it. It's stamped "received." That's all.
     앤설: 아무도 후속 조치를 안 했어요. "접수" 도장만 찍혀 있어요. 그게 다예요.
 
 067. ELIAS: Then he and I have that in common. We're both in a file nobody reads.
     일라이어스: 그럼 그 사람이랑 저랑 공통점이 있네요. 둘 다 아무도 안 읽는 파일 속에 있으니까.
 
-068. FINCH: Ms. Anselm, if my client is being investigated for giving children's names to the Red Cross, somebody might look at a man who tried to buy a diplomat.
+068. FINCH: Ms. Ansell, if my client is being investigated for giving children's names to the Red Cross, somebody might look at a man who tried to buy a diplomat.
     핀치: 앤설 씨, 제 의뢰인이 아이들 이름을 적십자에 줬다고 조사받는 거라면, 외교관을 매수하려 한 남자도 누군가는 들여다봐야 하지 않을까요?
 
-069. ANSELM: The request is noted.
+069. ANSELL: The request is noted.
     앤설: 요청은 기록해 두겠습니다.
 
 070. FINCH: For the record, Elias, that means "no." Politely, and in the passive voice.
     핀치: 기록을 위해 말해 두자면, 일라이어스, 그건 "아니요"라는 뜻이에요. 정중하게, 그리고 수동태로.
 
-071. ANSELM: It means I'll write it down, Mr. Finch. What happens after that isn't up to me.
+071. ANSELL: It means I'll write it down, Mr. Finch. What happens after that isn't up to me.
     앤설: 제가 적어 두겠다는 뜻이에요, 핀치 씨. 그다음 일은 제 소관이 아니고요.
 
 072. ELIAS: That's the most honest thing anyone in Washington has said to me in two years.
     일라이어스: 2년 동안 워싱턴 사람한테 들은 말 중에 제일 정직한 말이네요.
 
-073. ANSELM: Then let me add one more. I'll be back in the autumn. Between now and then, Mr. Grant, I'd do nothing at all outside the scope of your duties.
+073. ANSELL: Then let me add one more. I'll be back in the autumn. Between now and then, Mr. Grant, I'd do nothing at all outside the scope of your duties.
     앤설: 그럼 하나 더 보태죠. 가을에 다시 올 거예요. 그때까지, 그랜트 씨, 저라면 업무 범위 밖의 일은 아무것도 안 하겠어요.
 
 074. ELIAS: This afternoon I'm going to the airport. On my own time.
     일라이어스: 오늘 오후에 공항에 가요. 근무 시간 외에요.
 
-075. ANSELM: To do what?
+075. ANSELL: To do what?
     앤설: 뭘 하러요?
 
 076. ELIAS: To stand at the back, behind the glass, and watch. That's all.
     일라이어스: 유리벽 뒤 맨 뒤에 서서 보려고요. 그게 다예요.
 
-077. ANSELM: Watching isn't outside anyone's scope. This interview is concluded at ten fifty-two.
+077. ANSELL: Watching isn't outside anyone's scope. This interview is concluded at ten fifty-two.
     앤설: 보는 건 누구의 업무 범위도 벗어나지 않죠. 이 면담은 10시 52분에 종료합니다.
 
 078. FINCH: Elias, stay on the line. We need to talk about your afternoon, and about whatever you're planning to write tonight.
@@ -280,13 +280,13 @@
     로지: 그게 왜 중요해?
 
 088. ELIAS: In June, she sent him one sentence through a mediator in Doha. "Mama still has the blue bicycle. The left pedal is fixed." Nobody knew if it ever reached him.
-    일라이어스: 6월에 그분이 도하의 중재관을 통해서 아들한테 한 문장을 보냈어. "엄마는 아직 파란 자전거를 갖고 있어. 왼쪽 페달은 고쳤어." 그게 전해졌는지는 아무도 몰랐고.
+    일라이어스: 6월에 그분이 도하의 중재관을 통해서 아들한테 한 문장을 보냈어. "엄마가 파란 자전거 아직 갖고 있어. 왼쪽 페달 고쳤어." 그게 전해졌는지는 아무도 몰랐고.
 
 089. ROSIE: Oh.
     로지: 아.
 
-090. NADIA: Doors. There's the escort from the ombudsman's office. And the boy in the grey hoodie, holding her hand.
-    나디아: 문 열려요. 옴부즈맨실에서 온 인솔자예요. 그리고 그 손 잡고 있는 회색 후드 입은 남자애.
+090. NADIA: Doors. There's the escort from the ombudsman's office. And the boy in the gray hoodie, holding her hand.
+    나디아: 문 열려요. 옴부즈맨실에서 온 인솔자예요. 그리고 그 사람 손을 잡고 있는 회색 후드 입은 남자애.
 
 091. ROSIE: He's so tall. You said he was little.
     로지: 엄청 크다. 아빠가 어리다고 했잖아.

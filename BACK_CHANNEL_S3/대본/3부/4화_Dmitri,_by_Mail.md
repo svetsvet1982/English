@@ -26,7 +26,7 @@
     일라이어스: 또 7번이야?
 
 003. PIERRE-LUC: It's loyal. You always say that, so I said it for you. She's a B-2, Ukrainian passport, Canadian work permit. Very nervous.
-    피에르뤽: 충성스럽죠. 보스가 맨날 하는 말이라 제가 대신 했어요. B-2 신청자고요, 우크라이나 여권에 캐나다 취업 허가요. 엄청 긴장했어요.
+    피에르뤽: 의리가 있죠. 보스가 맨날 하는 말이라 제가 대신 했어요. B-2 신청자고요, 우크라이나 여권에 캐나다 취업 허가요. 엄청 긴장했어요.
 
 004. ELIAS: Send her up. Shouldn't you be downstairs? Marisol says you're the fastest renewal clerk she's ever had.
     일라이어스: 올려 보내. 근데 너 아래층에 있어야 하는 거 아니야? 마리솔이 그러던데, 네가 자기가 데리고 있던 갱신 담당 중에 제일 빠르대.
@@ -149,7 +149,7 @@
     일라이어스: 후회는 안 하실 거예요. 조금 놀라실 수는 있겠지만.
 
 044. GLORIA: At my age, surprise is a cardiac event. Back at your window Tuesday?
-    글로리아: 내 나이엔 놀라는 게 심장 질환이에요. 화요일엔 창구로 돌아와요?
+    글로리아: 내 나이엔 놀라는 게 곧 심장마비예요. 화요일엔 창구로 돌아와요?
 
 045. ELIAS: Tuesday at eight. Thank you, Gloria.
     일라이어스: 화요일 8시요. 고마워요, 글로리아.
@@ -272,7 +272,7 @@
     나디아: 편지를 열어 보기도 전에요.
 
 085. ELIAS: I've known him ten years. He never says no by mail. He says no in person, so he can watch your face.
-    일라이어스: 10년을 알았어요. 그는 우편으로는 절대 거절 안 해요. 거절은 직접 만나서 하죠. 상대 얼굴을 보려고.
+    일라이어스: 알고 지낸 지 10년이에요. 그는 우편으로는 절대 거절 안 해요. 거절은 직접 만나서 하죠. 상대 얼굴을 보려고.
 
 086. DMITRI: As for your old notes from Finlandia Hall. In Russia, we have a saying: the paper you sign for decoration is the paper they hang you with.
     드미트리: 핀란디아 홀의 옛 기록 말인데. 러시아엔 이런 말이 있지. 장식으로 서명한 종이가 결국 너를 매다는 밧줄이 된다.

@@ -205,7 +205,7 @@
     일라이어스: 고마워, 줄리아. 사전 노릇 해 줘서.
 
 063. NOUR: Three people at the kitchen door. One of them is a lawyer. I can tell by the shoes. Za'atar or cheese?
-    누르: 주방 문 옆에 세 명이라. 한 명은 변호사네. 신발 보면 알아. 자타르, 아니면 치즈?
+    누르: 주방 문 옆에 세 명이네요. 한 명은 변호사고요. 신발 보면 알아요. 자타르, 아니면 치즈?
 
 064. ELIAS: Cheese, Nour. Today it's official, even if nobody admits it.
     일라이어스: 치즈요, 누르. 오늘은 공식이에요. 아무도 인정은 안 하겠지만.
@@ -312,7 +312,7 @@
 098. NADIA: Hélène Bastien, International Assistance Group. She's done this before. She doesn't like it any more than you do.
     나디아: 국제공조과 엘렌 바스티앵이요. 전에도 해 본 사람이에요. 당신만큼이나 이걸 싫어하죠.
 
-099. RICARD: And the two Canadians? I'm not naïve. Nobody at this table is here because of my client's sleep.
+099. RICARD: And the two Canadians? I'm not naive. Nobody at this table is here because of my client's sleep.
     리카르: 그럼 캐나다인 두 명은요? 저 순진하지 않아요. 이 테이블에 제 의뢰인 수면 걱정 때문에 온 사람은 없잖아요.
 
 100. ELIAS: Your client's case and their cases are completely unrelated. Everybody will say so. Some of them will even believe it.
@@ -372,7 +372,7 @@
 118. ELIAS: I described a possibility with more certainty than I had. If they'd said no, I'd have been a man at a window who was wrong. Nobody writes cables about those.
     일라이어스: 제가 가진 확신보다 더 확신 있게 가능성을 설명했죠. 그쪽이 안 된다고 했으면 전 그냥 틀린 소리 한 창구 직원이었을 거예요. 그런 사람에 대해선 아무도 전문을 안 써요.
 
-119. GLORIA: Somebody might write one about you. With all due respect to your talents, Elias, the inspector general is coming back this autumn, and you keep giving her chapters.
+119. GLORIA: Somebody might write one about you. With all due respect to your talents, Elias, the inspector general is coming back this fall, and you keep giving her chapters.
     글로리아: 당신에 대해선 누군가 쓸지도 모르죠. 당신 재능은 충분히 존중하지만, 일라이어스, 감찰관이 올가을 다시 오는데 당신은 자꾸 새 장을 써 주고 있어요.
 
 120. NADIA: For what it's worth, Canada will say none of this came from your building.

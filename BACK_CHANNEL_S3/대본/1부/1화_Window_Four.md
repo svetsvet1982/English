@@ -11,7 +11,7 @@
 > - 역사 사례: 하이럼 빙엄 4세 (1940~41, 마르세유) — 일라이어스가 방금 저지른 일을 두고 묻자, 프랭크가 "고맙다는 말을 바라고 하지는 마라"며 들려준다
 > - 전술 태그: [거짓말] [블러핑] [설득] [비밀]
 > - 이번 화의 핵심 표현: We'll look into it. / That's not a no. / Put it in writing, and then don't. / immigrant intent / refused under 214(b) / I built the machine. I know where the off switch is. / no-show / for the thank-you
-> - 영사 업무 장면: B-2 비자 인터뷰 세 건(승인 1, 214(b) 거절 1, 면담 불참 처리 1) · 뉘앙스 장면: "We'll look into it"(001~006)
+> - 영사 업무 장면: 비자 인터뷰 세 건(디알로 승인, 볼리외 214(b) 거절, 루이자 면담 불참 처리) + 디즈니 가족 승인 · 뉘앙스 장면: "We'll look into it"(001~006)
 > - 복선/연결: 번호표 기계 '7' 개그 시작 · 루이자가 일부러 4번 창구를 기다림 · 일라이어스가 그녀를 '면담 불참'으로 기록하고 피에르뤽에게 거짓말 → 2화 Chez Nour 접선 · 글로리아의 "브라질 관련은 나한테 먼저" 지시 → 3화 · 피에르뤽 할머니의 "설명이 길면 여자나 빚을 숨긴다"(8화·2부 배신 복선)
 
 ---
@@ -34,7 +34,7 @@
     피에르뤽: 세상에. 퀘벡에선 알아보겠다고 하면 화요일엔 와요.
 
 006. ELIAS: At the State Department, Tuesday is a theory. Who's first?
-    일라이어스: 국무부에서 화요일은 이론일 뿐이야. 첫 번째 누구야?
+    일라이어스: 국무부에서 화요일은 이론일 뿐이야. 첫 번째는 누구야?
 
 007. PIERRE-LUC: A student from Laval. McGill, engineering, going to a conference in Boston. Very nervous, very polite.
     피에르뤽: 라발에서 온 학생이요. 맥길 공대생이고, 보스턴 학회에 간대요. 엄청 긴장했고 엄청 예의 발라요.
@@ -46,7 +46,7 @@
     디알로: 안녕하세요. 서류 다 가져왔습니다. 혹시 몰라서 추가 서류도요.
 
 010. ELIAS: Extra documents make me nervous, Mr. Diallo. Tell me about the conference.
-    일라이어스: 추가 서류는 저를 긴장하게 만들어요, 디알로 씨. 학회 얘기를 해 주세요.
+    일라이어스: 추가 서류를 보면 전 오히려 불안해져요, 디알로 씨. 학회 얘기를 해 주세요.
 
 011. DIALLO: It's on water treatment, three days at MIT. My professor is presenting, and I made all his slides.
     디알로: 수처리 학회고, MIT에서 사흘 해요. 교수님이 발표하시는데 슬라이드는 제가 다 만들었어요.
@@ -160,7 +160,7 @@
     피에르뤽: 지는 날용 연설문 작가가 따로 있다고요?
 
 048. ELIAS: Men like Monteiro have a speech for every outcome. They write the victory speech and the betrayal speech in the same week, and they rehearse the second one harder.
-    일라이어스: 몬테이루 같은 사람은 결과마다 연설문이 다 있어. 승리 연설이랑 배신당한 연설을 같은 주에 쓰고, 두 번째 걸 더 열심히 연습하지.
+    일라이어스: 몬테이루 같은 사람은 결과마다 연설문이 다 있어. 승리 연설이랑 배신당했다는 연설을 같은 주에 쓰고, 두 번째 걸 더 열심히 연습하지.
 
 049. PIERRE-LUC: You speak Portuguese, no? I heard you with the man from Recife last week.
     피에르뤽: 포르투갈어 하시죠? 지난주에 헤시피에서 온 아저씨랑 하시는 거 들었어요.
@@ -175,7 +175,7 @@
     일라이어스: 휴게실에선 별말이 다 돌지.
 
 053. PIERRE-LUC: Sorry. I'm not supposed to ask. Also, why do you keep checking your wallet? You do it every lunch.
-    피에르뤽: 죄송해요. 묻지 말아야 하는데. 그리고 지갑은 왜 자꾸 확인하세요? 점심 때마다 그러시던데.
+    피에르뤽: 죄송해요. 묻지 말아야 하는데. 그리고 지갑은 왜 자꾸 확인하세요? 점심때마다 그러시던데.
 
 054. ELIAS: Habit. Something used to live in that pocket, and my hand hasn't heard the news.
     일라이어스: 버릇이야. 그 칸에 뭐가 들어 있었는데, 손이 아직 소식을 못 들었어.

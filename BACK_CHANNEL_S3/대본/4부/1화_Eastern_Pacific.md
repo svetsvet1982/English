@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 캐롤라인 사건(1837) — "바다에서 사람을 죽여 놓고 자위라고 부를 수 있냐"는 로사에게, 일라이어스는 1837년 캐나다 쪽 민병대가 나이아가라강을 건너와 미국 증기선 캐롤라인호를 불태우고 미국인 에이머스 더피를 죽였을 때, 해명을 요구하며 '자위의 기준'을 만든 나라가 바로 미국이었다고 들려준다. 위로이자 설득이다("그 규칙을 쓴 나라가 당신에게 답할 빚이 있다"). 밤에 프랭크가 '폭포로 떨어지는 불타는 배' 그림은 전설이라고 바로잡는다
 > - 전술 태그: [설득] [블러핑] [거짓말] [배신] [비밀]
-> - 이번 화의 핵심 표현: lawful target / We are aware of reports… / We're looking into it. / rules of engagement / imminence / next of kin / I can't promise you an answer. I can promise you a record. / plausible deniability / Refer all inquiries to…
+> - 이번 화의 핵심 표현: lawful strike / We are aware of reports… / We're looking into it. / rules of engagement / imminent / walk-in statement / I can't promise you an answer. I can promise you a record. / plausible deniability / Refer all inquiries to…
 > - 영사 업무 장면: 3부 12화에 214(b)로 거절당한 윌메르가 갱신된 취업 허가와 서면 임대 계약서를 들고 와 B-2를 승인받는다(004~024) · 캐나다 시민의 미망인은 ACS 사건이 될 수 없다는 규정과, 그래도 '비시민 진술 메모'를 남기는 방법(046~090) · 뉘앙스 장면: 캐나다 외교부의 "We are aware of reports"와 미국 측의 "We're looking into it"을 마리솔과 일라이어스가 풀어 준다(060~064)
 > - 복선/연결: 3부 12화 윌메르(형은 무사, 아리아스와는 같은 동네 사람일 뿐) · 3부 12화 카버의 '열네 명'과 '몬트리올의 목소리' → 피에르뤽이 9월 7일·9일에 전달한 메시지 두 줄이 토마스 아리아스의 승선 확인이었다(시청자만) → 4부 6화 자백 · 로사의 사진 → 4부 7화 · 글로리아 "Put it in writing, and then don't." → 2화 웹스터의 문장 · 프랭크의 '전설과 사실' → 4부 2화 캐롤라인 기준
 
@@ -472,15 +472,15 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **lawful target / lawful strike** — 합법적 표적·타격. 근거를 밝히지 않고 대화를 끝내는 말이 되기도 한다 (074~075, 107~109)
+- **lawful strike** — 합법적 타격. 근거를 밝히지 않고 대화를 끝내는 말이 되기도 한다 (074~075, 107~109)
 - **We are aware of reports…** — 보도를 인지하고 있다 = 아는 건 같지만 윗선이 허락할 때까지 확인해 주지 않겠다 (028, 061~062)
 - **We're looking into it.** — 확인해 보겠다 = 파일은 열었지만 읽으라는 지시는 아직 없다 (063~064, 120)
 - **I can't promise you an answer. I can promise you a record.** — 답은 약속 못 해도 기록은 약속한다 (066~068)
 - **walk-in statement** — 방문 진술(예약 없이 찾아온 사람의 진술 기록) (070, 086)
 - **rules of engagement** — 교전 규칙. 위협을 전제로 한다 (107)
-- **imminent / imminence** — 임박한 / 임박성. 자위권 판단의 핵심 (107, 116)
+- **imminent** — 임박한. 자위권 판단의 핵심 (107, 116)
 - **Refer all inquiries to…** — 모든 문의는 ~로 넘길 것. 공관의 '노코멘트' 지침 (098~099, 105)
-- **next of kin / to become a widow** — 유족 / 과부가 되다. 사망 증명 없이는 유족도 될 수 없는 처지 (089~090)
+- **to become a widow** — 과부가 되다. 사망이 인정되지 않으면 법적으로 과부도 될 수 없는 처지 (089~090)
 - **That isn't a threat. It's a forecast.** — 협박이 아니라 일기예보다 = 블러핑을 예측처럼 포장 (113)
 - **Put it in writing, and then don't.** — 서면으로 남겨요. 그리고 남기지 마요(내 이름으로 보낼 테니 당신은 빠져라) (114~116)
 - **plausible deniability** — 그럴듯한 부인 가능성. 카버: "선물이니 받아요" (129)

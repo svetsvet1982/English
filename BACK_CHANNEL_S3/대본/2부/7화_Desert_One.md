@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 7화 · 서사 기능: 위기 고조 · 시간을 버는 거짓말
-> - 배경: 몬트리올 미국 총영사관 4번 창구(2027년 2월 25일 목요일 아침, 밤새 눈 20cm) → Chez Nour 뒷방(정오, 데이턴과 통화) → 총영사실(오후 3시, 워싱턴과 스피커폰) → ICAO 본부 옆 빅토리아 광장 벤치(저녁 6시, 눈) → 영사관 지하 주차장(밤, 피에르뤽 혼자 통화)
+> - 배경: 몬트리올 미국 총영사관 4번 창구(2027년 2월 25일 목요일 아침, 눈) → Chez Nour 뒷방(정오, 데이턴과 통화) → 총영사실(오후 3시, 워싱턴과 스피커폰) → ICAO 본부 옆 빅토리아 광장 벤치(저녁 6시, 눈) → 영사관 지하 주차장(밤, 피에르뤽 혼자 통화)
 > - 등장인물: 일라이어스 그랜트, 피에르뤽 가뇽, 파리사 아베디, 누르, 나디아 쿠리, 프랭크 그랜트(전화), 글로리아 펨버턴, 마크 딜레이니(미국 대통령 인질문제 특사, 전화), 캄란 테헤라니, 카버('로웰', 전화)
 > - 현실 모티프: 휴전이 흔들리는 가운데 적국에 억류된 자국민에 대한 '구출 작전' 검토론이 워싱턴에서 고개를 드는 상황(2026~27)
 > - 난이도: B2–C1 · 턴 수: 150
@@ -57,13 +57,13 @@
     파리사: 그 통화를 오빠 파일에 넣고 싶어요. 공식적으로요. 영주권자한테 '공식적'이 무슨 뜻이든 간에요.
 
 014. ELIAS: It means less than it should. He isn't a citizen, so the Swiss can't request consular access, and Tehran treats him as Iranian.
-    일라이어스: 마땅한 것보다 덜한 뜻이죠. 시민권자가 아니라서 스위스가 영사 접견을 요청할 수 없고, 테헤란은 그냥 이란인으로 취급해요.
+    일라이어스: 마땅히 가져야 할 무게보다 가볍죠. 시민권자가 아니라서 스위스가 영사 접견을 요청할 수 없고, 테헤란은 그냥 이란인으로 취급해요.
 
 015. PARISA: So what can you actually do?
     파리사: 그럼 실제로 뭘 해 주실 수 있어요?
 
 016. ELIAS: I file a welfare-and-whereabouts inquiry with American Citizen Services in Ottawa, flagged for the protecting power. Technically it's the wrong form.
-    일라이어스: 오타와의 미국 시민 서비스과에 안위·소재 확인 요청을 넣고, 이익대표국 앞으로 표시해 둘게요. 엄밀히 말하면 틀린 양식이지만요.
+    일라이어스: 오타와의 미국 시민 서비스과에 안위·소재 확인 요청을 넣고, 이익보호국 앞으로 표시해 둘게요. 엄밀히 말하면 틀린 양식이지만요.
 
 017. PARISA: And the Swiss will "raise it." What does that actually mean?
     파리사: 그러면 스위스가 "제기하겠다"고 하겠죠. 그게 실제로는 무슨 뜻이에요?
@@ -246,7 +246,7 @@
     일라이어스: 지루한 거 좋네.
 
 077. FRANK: Boring is underrated. You're about to do something. I can hear it. You went quiet like this at nine, before the Henderson kid.
-    프랭크: 지루한 건 과소평가돼 있어. 너 뭔가 하려는구나. 다 들려. 아홉 살 때 헨더슨네 애 때리기 직전에도 이렇게 조용했지.
+    프랭크: 지루한 건 과소평가돼 있어. 너 뭔가 하려는구나. 다 들려. 아홉 살 때 헨더슨네 애 일 직전에도 이렇게 조용했지.
 
 078. ELIAS: I'm going to buy somebody time. It might cost me.
     일라이어스: 누구한테 시간을 좀 사 주려고. 비쌀 수도 있어.
@@ -278,7 +278,7 @@
 087. ELIAS: With all due respect, sir, there are people in that town who believed it before the track even started.
     일라이어스: 외람된 말씀이지만, 그 동네엔 트랙이 시작하기도 전부터 그렇게 믿은 사람들이 있습니다.
 
-088. DELANEY: Some of them now have a meeting on the calendar. I'm told you've been having coffee with a counsellor from the Iranian delegation to ICAO.
+088. DELANEY: Some of them now have a meeting on the calendar. I'm told you've been having coffee with a counselor from the Iranian delegation to ICAO.
     딜레이니: 그중 몇 명은 이제 달력에 회의를 잡아 놨어요. 듣자 하니 당신이 ICAO 주재 이란 대표부 참사관이랑 커피를 마셔 왔다고요.
 
 089. GLORIA: Consular liaison on aviation matters, Mr. Delaney. Every meeting has been logged.
@@ -299,7 +299,7 @@
 094. DELANEY: So I'll ask you plainly. Is anything live in your channel? Anything I can put on the table that buys us two weeks?
     딜레이니: 그러니 대놓고 묻죠. 당신 채널에 살아 있는 게 있어요? 테이블에 올려서 2주를 벌 만한 거요.
 
-095. ELIAS: There is. The counsellor told me Tehran is prepared to work through an intermediary. Pakistan. They'll name the officer by next Thursday, and he'll bring proof of life with him.
+095. ELIAS: There is. The counselor told me Tehran is prepared to work through an intermediary. Pakistan. They'll name the officer by next Thursday, and he'll bring proof of life with him.
     일라이어스: 있습니다. 참사관 말로는 테헤란이 중재자를 통해 움직일 준비가 돼 있답니다. 파키스탄이요. 다음 주 목요일까지 담당 장교 이름을 알려 주고, 그 사람이 생존 증거를 가져온다고 합니다.
 
 096. GLORIA: Elias, perhaps you'd like to tell Mr. Delaney exactly how firm that is.
@@ -444,7 +444,7 @@
     피에르뤽: 여보세요? 네, 저예요. 빨리요, 여기 신호가 없어요.
 
 143. CARVER: Good evening, Pierre-Luc. You sound cold. My friend with the camera says thank you for the text.
-    카버: 좋은 저녁이에요, 피에르뤽. 추워 보이는 목소리네요. 카메라 든 내 친구가 문자 고맙다고 전해 달래요.
+    카버: 좋은 저녁이에요, 피에르뤽. 목소리 들으니 추운가 보네요. 카메라 든 내 친구가 문자 고맙다고 전해 달래요.
 
 144. PIERRE-LUC: Five-forty, like I said. "ICAO, consular liaison." First time he's written ICAO. Before, it was always "dentist." He came back at seven, covered in snow.
     피에르뤽: 말씀드린 대로 5시 40분이요. "ICAO, 영사 연락 업무." ICAO라고 쓴 건 처음이에요. 전엔 늘 '치과'였거든요. 7시에 눈을 뒤집어쓰고 돌아왔어요.
@@ -473,7 +473,7 @@
 
 - **proof of life** — 생존 증거. 억류자가 살아 있음을 보여 주는 통화·사진·영상 (009~010)
 - **welfare-and-whereabouts inquiry** — 안위·소재 확인 요청. 영사가 억류·실종된 사람의 상태를 공식적으로 묻는 절차 (016)
-- **protecting power** — 이익대표국. 국교가 없는 나라에서 대신 이익을 대표해 주는 제3국(이란 내 미국 이익은 스위스) (016)
+- **protecting power** — 이익보호국. 국교가 없는 나라에서 대신 이익을 대표해 주는 제3국(이란 내 미국 이익은 스위스) (016)
 - **consular access** — 영사 접견권. 자국민을 면회할 권리 (014)
 - **"They'll raise it."** — 같은 말, 다른 뉘앙스: '제기하겠다' = 다른 회의 끝에 이름만 한 번 꺼낸다 (017~018)
 - **recovery options** — '회수 옵션'. 구출 작전을 부드럽게 부르는 관료 용어 (040)

@@ -10,6 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 아처 블러드의 '블러드 텔레그램' (1971, 다카) — 글로리아가 "스무 명이 서명하고도 졌다"며 말리고, 일라이어스는 그 전보가 남긴 것(기록과 반대 의견 채널)을 들어 반박한다. 글로리아가 "블러드도 반대 채널로 보냈다"고 잘못 말하자 일라이어스가 바로잡는다
 > - 전술 태그: [설득] [거짓말] [유출] [공갈]
+> - 영사 업무 장면: B-2 비자 인터뷰와 214(b) 거절(한 고용주에 묶인 취업 허가) · 비자 기록 조회("Expedite per Department guidance") · 반대 의견 채널 전문 · 뉘앙스 장면: "I'm not in a position to…" vs "I won't", "no comment" (095~097, 114~116)
 > - 이번 화의 핵심 표현: dissent channel / I'm not in a position to… / Put it in writing, and then don't. / immigrant intent / expedite / I have no comment. / the fast way / Whatever means I wasn't here.
 > - 복선/연결: 10화의 미끼(라발 1847번지 3호)에 목요일 밤 두 남자가 나타남 · 테오도루 바스콘셀루스의 미국 비자에 'Department guidance로 신속 처리' 주석(3화 지시) · 카버가 미끼를 눈치챔 · 나디아가 현지 채용 직원 점검을 원하지만 일라이어스가 피에르뤽을 감쌈(2부 배신의 아이러니) · 첫 반대 전문(12월 18일 자) → 4부 12화 매기가 읽는 세 통 중 첫 통
 
@@ -51,7 +52,7 @@
     아기아르: 사장님이 아마 될 거래요. 주문량에 달렸대요.
 
 012. ELIAS: No lease in your name, no family here, and you sold your car in November. You can see the problem from my side of the glass, I'm sure.
-    일라이어스: 본인 명의 임대 계약도 없고, 여기 가족도 없고, 11월에 차도 파셨네요. 제 쪽 유리창에서 보면 뭐가 문제인지 분명 보이실 거예요.
+    일라이어스: 본인 명의 임대 계약도 없고, 여기 가족도 없고, 11월에 차도 파셨네요. 유리창 이쪽에서 보면 뭐가 문제인지 분명 아실 거예요.
 
 013. AGUIAR: My cousin got his visa in only eight days. The fast way. He told me everybody close to the senator gets the fast way now, no questions.
     아기아르: 제 사촌은 겨우 8일 만에 비자 받았어요. 빠른 길로요. 이제 의원님 측근은 다 빠른 길로 받는대요. 묻지도 않고.
@@ -93,7 +94,7 @@
     누르: 자타르, 아니면 치즈?
 
 026. ELIAS: Whatever means I wasn't here.
-    일라이어스: 내가 여기 없었다는 뜻이 되는 걸로요.
+    일라이어스: 내가 여기 없었던 걸로 해 주는 쪽으로요.
 
 027. NOUR: Then za'atar. The lady from Ottawa is already in the back with her laptop and the face she makes on Fridays.
     누르: 그럼 자타르. 오타와 아가씨는 벌써 노트북 들고 뒷방에 있어요. 금요일마다 짓는 그 표정으로.
@@ -176,8 +177,8 @@
 053. LUISA: He offered you something real, didn't he? Nadia won't tell me what.
     루이자: 그 사람이 진짜 뭔가를 제안했죠? 나디아는 뭔지 말을 안 해 줘요.
 
-054. ELIAS: He offered me a name I've wanted for a year. He didn't have it.
-    일라이어스: 1년 동안 알고 싶던 이름을 주겠다고 했어요. 그 사람한테도 없더군요.
+054. ELIAS: He offered me a name I've wanted for a year and a half. He didn't have it.
+    일라이어스: 1년 반 동안 알고 싶던 이름을 주겠다고 했어요. 그 사람한테도 없더군요.
 
 055. LUISA: How do you know that?
     루이자: 그걸 어떻게 알아요?
@@ -432,7 +433,7 @@
     로지: 아빠. 그게 더 나은 건 아니거든.
 
 139. ELIAS: Fair. Tonight I'm doing something else, though. I'm sending a letter to the Secretary of State telling him he's wrong.
-    일라이어스: 맞는 말이야. 근데 오늘 밤엔 다른 걸 해. 국무장관한테 당신이 틀렸다고 말하는 편지를 보내는 거야.
+    일라이어스: 맞는 말이야. 근데 오늘 밤엔 다른 걸 해. 국무장관한테 장관님이 틀렸다고 말하는 편지를 보내는 거야.
 
 140. ROSIE: Wait. Can you even do that? Won't you get fired?
     로지: 잠깐. 그래도 돼? 잘리는 거 아니야?

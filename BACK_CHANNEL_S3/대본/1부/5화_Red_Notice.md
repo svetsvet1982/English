@@ -10,7 +10,7 @@
 > - 현실 모티프: 낙선 후보 측이 정적을 겨냥해 낸 수배 요청과, 그를 돌려받으려는 정부의 인도 요구(2026)
 > - 역사 사례: 주앙 굴라르 대통령의 우루과이 망명(1964) — 몬테이루가 TV에서 자신을 굴라르에 빗대고, 일라이어스와 아나가 각자 "굴라르는 탱크를 피해 떠났고, 몬테이루는 여권 명령을 피해 떠났다"고 반박한다
 > - 전술 태그: [설득] [블러핑] [유출] [거짓말] [비밀]
-> - 이번 화의 핵심 표현: We want him, not her. / I'll see what I can do. / predominantly political / We can neither confirm nor deny. / Put it in writing, and then don't. / for the record / a witness, not a fugitive
+> - 이번 화의 핵심 표현: We want him, not her. / I'll see what I can do. / predominantly political / neither confirm nor deny / Put it in writing, and then don't. / for the record / I am not a fugitive from justice.
 > - 복선/연결: 비자 기록은 이민국적법 222(f)로 기밀 → 4화 카버가 그 기록을 읽은 경로(11화) · 나디아가 아나에게 '캐나다가 사본을 갖고 있다'고 흘림 · 아나가 연방경찰을 통해 리옹에 '추가 정보'를 보내기로 함 · "느린 공식 채널 말고 빠른 공식 채널" → 12화 형사사법공조 화상 증언 · 로지의 추수감사절 몬트리올 방문 약속(8화) · 금요일 4번 창구 예약자 호제리우 파리아(6화)
 
 ---
@@ -123,7 +123,7 @@
     글로리아: 열흘 전에 워싱턴 전문에 반박했다고 구두 경고를 줬죠. 인사 파일에 메모 하나는 일화예요. 두 개면 패턴이고요.
 
 036. ELIAS: And three is a career. I'm aware.
-    일라이어스: 세 장이면 경력이죠. 알아요.
+    일라이어스: 세 개면 그게 경력이 되죠. 알아요.
 
 037. GLORIA: Then let me ask the question I should ask. Is there anything happening at this post that I'd be better off not knowing?
     글로리아: 그럼 내가 해야 할 질문을 하죠. 이 공관에서 내가 모르는 게 나은 일이 벌어지고 있어요?
@@ -473,8 +473,8 @@
 
 - **"responsive"** — 공문서의 '성실히 응하라'. 실제로는 "해라, 우리가 시켰다곤 하지 마라" (021–022)
 - **Section 222(f)** — 미국 이민국적법 222조 (f)항. 비자 발급·거절 기록은 기밀 (024)
-- **We can neither confirm nor deny…** — 확인도 부인도 할 수 없다. 기록의 존재 자체를 말하지 않는 공식 문구 (029)
-- **One letter is a story. Two letters is a pattern.** — 경고가 쌓이는 방식에 대한 경고 (035)
+- **can neither confirm nor deny…** — 확인도 부인도 할 수 없다. 기록의 존재 자체를 말하지 않는 공식 문구 (029)
+- **One note in your file is a story. Two notes are a pattern.** — 경고가 쌓이는 방식에 대한 경고 (035)
 - **Put it in writing, and then don't.** — 글로리아의 말버릇. 적어서 생각은 정리하되 남에게 보내진 마라 (039, 041, 068)
 - **predominantly political** — '주로 정치적인'. 인터폴 3조 심사의 핵심 기준 (048)
 - **The thief is the witness.** — 이번 화의 논리 반전 (056)
@@ -484,7 +484,7 @@
 - **I'll see what I can do.** — "노력하겠다"와 "기대 마라" 사이. 이번 화의 뉘앙스 장면 (106–108)
 - **mutual legal assistance (MLAT)** — 형사사법공조. 증거를 국가 간 정식으로 넘기는 경로 (103)
 - **for the record** — 분명히 해 두자면 / 공식 기록상 (118–119)
-- **a witness, not a fugitive** — 도주자가 아니라 증인. 루이자의 신청서 핵심 문장 (130)
+- **I am not a fugitive from justice. I am a witness…** — 도주자가 아니라 증인. 루이자의 신청서 핵심 문장 (130)
 
 ## 역사 노트 (낭독하지 않음)
 

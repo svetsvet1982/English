@@ -8,9 +8,9 @@
 > - 등장인물: 일라이어스 그랜트, 피에르뤽 가뇽, 이네스 카리온 박사(에콰도르 대표단 법률 자문, 단역), 글로리아 펨버턴, 나디아 쿠리, 누르, 레나 보스, 프랭크 그랜트(전화), 카버, '목소리'(카버의 고객, 전화)
 > - 현실 모티프: 해상 마약 운반 의심 선박 공습에 대한 다국 공동 조사와, 표적 정보를 제공한 민간 해양 정보업체를 둘러싼 의혹(2027)
 > - 난이도: B2–C1 · 턴 수: 150
-> - 역사 사례: 통킹만 사건(1964) — 나디아가 "국방부가 해전을 통째로 지어냈다"고 단순화하자, 일라이어스는 8월 2일 공격은 실제였고 8월 4일 '두 번째 공격'이 문제였다고 바로잡는다. 함장 헤릭의 '의심 전문'이 몇 시간 만에 왔지만 결정은 이미 움직였다는 것 — "아무도 통킹만을 지어내지 않았다. 누군가 그걸 원했을 뿐이다." 업체의 '바다 지도'를 오늘 동결하지 않으면 무엇을 확인했는지는 업체가 기억하기로 한 것만 남는다는 설득이다
+> - 역사 사례: 통킹만 사건(1964) — 나디아가 "국방부가 해전을 통째로 지어냈다"고 단순화하자, 일라이어스는 8월 2일 공격은 실제였고 8월 4일 '두 번째 공격'이 문제였다고 바로잡는다. 현장 지휘관 헤릭 대령의 '의심 전문'이 몇 시간 만에 왔지만 결정은 이미 움직였다는 것 — "아무도 통킹만을 지어내지 않았다. 누군가 그걸 원했을 뿐이다." 업체의 '바다 지도'를 오늘 동결하지 않으면 무엇을 확인했는지는 업체가 기억하기로 한 것만 남는다는 설득이다
 > - 전술 태그: [설득] [블러핑] [음모] [비밀] [유출]
-> - 이번 화의 핵심 표현: terms of reference / commission of inquiry / regret vs. apologize / rules of engagement / imminence / preservation letter / "Remains confident." / I wouldn't disagree. / certificate of dissolution / cooperating witness / plausible deniability
+> - 이번 화의 핵심 표현: terms of reference / provenance / regret vs. apologize / rules of engagement / the Caroline test / preservation letter / "Remains confident." / I wouldn't disagree. / certificate of dissolution / cooperating witness / plausible deniability
 > - 영사 업무 장면: 정부 대표로 출장 가는 사람은 B-1이 아니라 A-2(공무) 비자 — 외교 공한, 수수료 없음, 보통 면접 없음(011~036) · 뉘앙스 장면: 미국 성명의 "remains confident" — 일라이어스: "아직 아무도 확인 안 했다는 뜻"(046~047). 일라이어스의 이중부정 "I wouldn't disagree with that." — 레나: "2년 동안 '네'에 제일 가까이 간 말" / 일라이어스: "'아니요'를 사양했을 뿐, 작은 글씨로 실어라"(115~117). (위임 사항의 regret/apologize, 스페인어 lamentar는 7화 문구의 후속으로만 짚는다, 027~029)
 > - 복선/연결: 4부 7화 로사의 '틀린 창구', 합동 조사위원회 제안 → 이번 화 출범 · 4부 6화 피에르뤽의 자수와 글러브 박스 전화기 · 3부 12화 레나의 '캐시미어 코트' → 브리클 사무실 임대 서명자 "T. 로웰" · 1부 9~10화 마이애미 호텔 바의 '로웰' · 3부 11화 DS 메모 "received" 도장 · 4부 2화 블루워터(포트로더데일, 직원 40명) "아주 빨리 아주 작아져야" → 폐업 · 4부 7화 프랫의 실언 "commercially available maritime data" → 4항 C호 · 4부 6화 일라이어스가 나디아에게만 말한 '코트 = 로웰' → 이번 화에 레나에게 · 1부 2화 오파로카 격납고 · 카버 "어느 층에서 왔는지는 안 묻는다"(시즌 1 7층 복선) → 4부 11화 감찰 결론, 피에르뤽 협조 증인
 
@@ -48,7 +48,7 @@
 010. ELIAS: Fair point. Number seven, please.
     일라이어스: 맞는 말이야. 7번 손님, 오세요.
 
-011. INES: Good morning. Dr. Inés Carrión. Nine o'clock, though strictly speaking I don't need one.
+011. INES: Good morning. Dr. Inés Carrión. My appointment is at nine, though strictly speaking I don't need one.
     이네스: 안녕하세요. 이네스 카리온 박사예요. 아홉 시 예약인데, 엄밀히 말하면 저한텐 필요 없죠.
 
 012. ELIAS: Ecuadorian passport, Canadian permanent resident card, and a letter on Foreign Ministry letterhead from Quito. What's the trip?
@@ -60,8 +60,8 @@
 014. ELIAS: Then you're right, you don't need me. You're traveling on behalf of your government, so this isn't a B-1. It's an A-2: a diplomatic note, no fee, and usually no interview at all.
     일라이어스: 그럼 맞아요, 저는 필요 없으세요. 정부를 대표해서 가시니까 B-1이 아니에요. A-2예요. 외교 공한 한 장, 수수료 없음, 그리고 보통은 면접도 아예 없어요.
 
-015. INES: I know. Quito sent the note to Ottawa last week. I asked for the interview anyway.
-    이네스: 알아요. 키토가 지난주에 오타와로 공한을 보냈어요. 그래도 면접을 신청했죠.
+015. INES: I know. Quito sent the note to your embassy in Ottawa last week. I asked for the interview anyway.
+    이네스: 알아요. 키토가 지난주에 오타와의 미국 대사관으로 공한을 보냈어요. 그래도 면접을 신청했죠.
 
 016. ELIAS: People don't usually ask for more time at this window.
     일라이어스: 이 창구에서 시간을 더 달라는 분은 잘 없는데요.
@@ -85,7 +85,7 @@
     일라이어스: 4항이 어느 거였죠?
 
 023. INES: Four-C. The commission may examine "the provenance of targeting information, including information obtained from commercial sources." Your delegation fought that one sentence for three weeks, line by line, comma by comma.
-    이네스: 4항 C호요. 위원회는 "상업적 출처에서 얻은 정보를 포함해 표적 정보의 출처"를 조사할 수 있다. 미국 대표단이 그 한 문장을 두고 3주를 싸웠어요. 한 줄씩, 쉼표 하나까지.
+    이네스: 4항 C호요. 위원회는 "상업적 출처에서 얻은 정보를 포함한 표적 정보의 내력"을 조사할 수 있다. 미국 대표단이 그 한 문장을 두고 3주를 싸웠어요. 한 줄씩, 쉼표 하나까지.
 
 024. ELIAS: Fought it how?
     일라이어스: 어떻게 싸웠는데요?
@@ -144,7 +144,7 @@
 042. NADIA: It's not losing, which in this file is new. Three commissioners, one from each country, seat in Ottawa, first public session in February.
     나디아: 지고 있진 않아요. 이 건에선 그것도 처음이고요. 위원 세 명, 나라마다 한 명, 본부는 오타와, 첫 공개 회의는 2월이에요.
 
-043. ELIAS: The woman in the grey coat behind the podium. That's Rosa.
+043. ELIAS: The woman in the gray coat behind the podium. That's Rosa.
     일라이어스: 연단 뒤에 회색 코트 입은 분. 저분이 로사 씨예요.
 
 044. GLORIA: She's holding the photograph again. The one she showed the deputy assistant secretary in November.
@@ -162,8 +162,8 @@
 048. NADIA: Here's what Canada hands the commission on day one: Pierre-Luc's phone, every message log, the relay numbers, and the fourteen names he looked up for your friend Lowell.
     나디아: 캐나다가 첫날 위원회에 넘길 건 이거예요. 피에르뤽의 전화기, 메시지 기록 전부, 중계 번호들, 그리고 그 애가 당신 친구 로웰을 위해 조회한 이름 열네 개.
 
-049. GLORIA: He's not my friend. And that phone is in an RCMP locker, Nadia, not mine.
-    글로리아: 내 친구 아니에요. 그리고 그 전화기는 RCMP 보관함에 있어요, 나디아. 내 거 아니고.
+049. GLORIA: He's not anybody's friend. And that phone is in an RCMP locker, Nadia, not mine.
+    글로리아: 그 사람은 누구 친구도 아니에요. 그리고 그 전화기는 RCMP 보관함에 있어요, 나디아. 우리 영사관 게 아니고.
 
 050. NADIA: Noted. The RCMP traced the relay numbers to one company. Bluewater Insight Limited. Sea maps.
     나디아: 알겠어요. RCMP가 중계 번호들을 추적했더니 회사 하나가 나왔어요. 블루워터 인사이트 리미티드. 바다 지도 회사요.
@@ -204,14 +204,14 @@
 062. NADIA: So it was a lie.
     나디아: 그러니까 거짓말이었네요.
 
-063. ELIAS: It was a wish. Within hours the captain, John Herrick, cabled his doubts, freak weather and overeager sonarmen, and suggested a complete evaluation before any further action.
-    일라이어스: 바람이었죠. 몇 시간 만에 함장 존 헤릭이 의심을 전문으로 보냈어요. 이상 기상, 지나치게 의욕적인 음탐병. 그러면서 추가 조치 전에 전면 재평가를 하자고 했죠.
+063. ELIAS: It was a wish. Within hours the commander on the scene, Captain John Herrick, cabled his doubts—freak weather, overeager sonarmen—and suggested a complete evaluation before any further action.
+    일라이어스: 바람이었죠. 몇 시간 만에 현장 지휘관 존 헤릭 대령이 의심을 전문으로 보냈어요. 이상 기상, 지나치게 의욕적인 음탐병. 그러면서 추가 조치 전에 전면 재평가를 하자고 했죠.
 
 064. GLORIA: And the action came anyway.
     글로리아: 그런데 조치는 그냥 나왔고요.
 
-065. ELIAS: Air strikes the next day. Three days later Congress passed the resolution, four hundred and sixteen to nothing in the House, eighty-eight to two in the Senate.
-    일라이어스: 다음 날 공습이요. 사흘 뒤 의회가 결의안을 통과시켰어요. 하원 416 대 0, 상원 88 대 2.
+065. ELIAS: Air strikes the next day. On August seventh Congress passed the resolution, four hundred and sixteen to nothing in the House, eighty-eight to two in the Senate.
+    일라이어스: 다음 날 공습이요. 8월 7일에 의회가 결의안을 통과시켰어요. 하원 416 대 0, 상원 88 대 2.
 
 066. NADIA: And the doubt cable sat in a file.
     나디아: 의심 전문은 파일 속에 처박혀 있었고요.
@@ -253,7 +253,7 @@
     일라이어스: 상업 업체에 대해선 언급할 위치가 아니라고 할 거예요.
 
 079. GLORIA: Then I'll tell him Canada is proceeding alone, and that I took his silence as no objection. That isn't a lie. It's an interpretation.
-    글로리아: 그럼 캐나다는 단독으로 진행한다고, 당신 침묵은 이의 없음으로 받아들였다고 말할 거예요. 거짓말 아니에요. 해석이지.
+    글로리아: 그럼 캐나다는 단독으로 진행한다고, 그쪽 침묵은 이의 없음으로 받아들였다고 말할 거예요. 거짓말 아니에요. 해석이지.
 
 080. NADIA: You've been in Montreal too long, Gloria. That's practically Canadian.
     나디아: 몬트리올에 너무 오래 계셨네요, 글로리아. 거의 캐나다 사람 같아요.
@@ -313,7 +313,7 @@
     일라이어스: 내가 여기 없었다는 뜻이 되는 걸로요. 그리고 기자 아닌 척하고 내 자리에 앉아 있는 분한테도 하나요.
 
 099. NOUR: She already ordered cheese. Cheese is official. I'll put both on your bill, habibi.
-    누르: 그 여자는 벌써 치즈 시켰어. 치즈는 공식이지. 둘 다 당신 앞으로 달아 둘게, 하비비.
+    누르: 그 여자분은 벌써 치즈 시켰어요. 치즈는 공식이죠. 둘 다 당신 앞으로 달아 둘게요, 하비비.
 
 100. LENA: Mr. Grant. Thank you for coming. You didn't hang up this time.
     레나: 그랜트 씨. 와 주셔서 고마워요. 이번엔 안 끊으셨네요.
@@ -346,7 +346,7 @@
     일라이어스: 9시 41분. 발표는 열 시였는데.
 
 110. LENA: Nineteen minutes before anyone outside government knew the commission existed.
-    레나: 정부 바깥에선 아무도 위원회가 있는 줄도 모를 때보다 19분 앞이에요.
+    레나: 정부 밖에선 아무도 위원회가 생기는 줄 모르던 때예요. 발표 19분 전.
 
 111. ELIAS: How do you know about four-C?
     일라이어스: 4항 C호는 어떻게 아세요?
@@ -480,7 +480,7 @@
 - **"Remains confident."** — "여전히 확신한다" = 아직 아무도 확인 안 했다 (047)
 - **the Caroline test / instant and overwhelming** — 자위권의 캐롤라인 기준, '즉각적이고 압도적인' 필요 (053)
 - **A document request next week is a shredding schedule.** — 다음 주 자료 요청은 파쇄 일정표다 (055)
-- **It wasn't a lie. It was a wish.** — 거짓말이 아니라 바람이었다. 원하는 쪽으로 읽힌 첩보 (062~063)
+- **So it was a lie. / It was a wish.** — 거짓말이 아니라 바람이었다. 원하는 쪽으로 읽힌 첩보 (062~063)
 - **preservation letter** — 자료 보존 요청서. "우리가 그날 말했다"는 종이 (071)
 - **certificate of dissolution / registered agent** — 해산 증명서 / 등록 대리인 (085, 108)
 - **I wouldn't disagree with that.** — 이중부정의 외교적 '네'. "'아니요'를 사양할 뿐" (115~117)
@@ -490,7 +490,7 @@
 ## 역사 노트 (낭독하지 않음)
 
 - 1964년 8월 2일, 통킹만에서 정보 수집 임무 중이던 미 구축함 매덕스(USS Maddox)가 북베트남 어뢰정 세 척의 공격을 받았다. 이 첫 번째 교전은 실제로 일어났다.
-- 8월 4일 밤, 악천후 속에서 매덕스와 터너 조이는 두 번째 공격을 받고 있다고 보고했다. 그러나 몇 시간 뒤 존 헤릭 함장은 "이상 기상이 레이더에 미친 영향과 지나치게 의욕적인 음탐병"을 들며 보고된 접촉 다수가 의심스럽다고, 추가 조치 전에 전면 재평가를 하자고 전문을 보냈다. 미국은 8월 5일 보복 공습을 했고, 의회는 8월 7일 통킹만 결의안을 하원 416 대 0, 상원 88 대 2로 통과시켰다. 이 결의안은 베트남전 확전의 법적 근거가 됐다.
+- 8월 4일 밤, 악천후 속에서 매덕스와 터너 조이는 두 번째 공격을 받고 있다고 보고했다. 그러나 몇 시간 뒤 현장 지휘관(구축함 전대장) 존 헤릭 대령은 "이상 기상이 레이더에 미친 영향과 지나치게 의욕적인 음탐병"을 들며 보고된 접촉 다수가 의심스럽다고, 추가 조치 전에 전면 재평가를 하자고 전문을 보냈다. 미국은 8월 5일 보복 공습을 했고, 의회는 8월 7일 통킹만 결의안을 하원 416 대 0, 상원 88 대 2로 통과시켰다. 이 결의안은 베트남전 확전의 법적 근거가 됐다.
 - 2005년 NSA는 자체 역사가 로버트 해녁의 연구를 기밀 해제했다. 8월 4일 공격은 일어나지 않았을 가능성이 높으며 신호 정보가 잘못 해석·제시됐다는 내용이다.
 - 극 중 활용: 나디아가 "국방부가 해전을 지어냈다"고 단순화하자 일라이어스는 첫 공격은 진짜였고 문제는 '원하던 대로 읽힌' 두 번째 보고와 늦게 도착한 의심이었다고 바로잡는다. 그리고 블루워터의 '바다 지도'를 오늘 보존시키지 않으면 무엇이 확인됐는지는 업체가 기억하기로 한 것만 남는다고 설득해, 캐나다 명의의 자료 보존 요청서를 끌어낸다. 그러나 업체는 네 시간 만에 사라진다.
 

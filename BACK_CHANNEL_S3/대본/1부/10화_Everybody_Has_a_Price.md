@@ -10,6 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: XYZ 사건 (1797~98) — 카버가 "결국 다들 돈을 낸다"며 뇌물을 정당화하자, 일라이어스가 애덤스는 돈을 내지 않고 공문을 공개했다고 반박한다. "Millions for defense" 구호의 출처도 바로잡는다
 > - 전술 태그: [공갈] [거짓말] [설득] [유출]
+> - 영사 업무 장면: 의전 담당관 업무(수정 일정표·트랩 인계)와 214(b) 거절 기준("Grocery receipts are ties to the community.") · 뉘앙스 장면: "I'll see what I can do" — 일라이어스와 카버의 정반대 해석 (077~079)
 > - 이번 화의 핵심 표현: Everybody has a price. / I'll see what I can do. / What would it take for…? / Let me be very clear… / thing of value / Hypothetically speaking… / Not a sixpence.
 > - 복선/연결: 9화 카버의 첫 접근 → 이번 화의 제안 · 일라이어스가 흘린 가짜 은신처(라발, 레베스크 대로 1847번지 3호) → 11화 미끼에 걸린 사람들 · 카버가 아는 '마감 직전 쪽지' 이야기 = 영사관 안의 누군가 · 브뤼셀 계좌 440917(시청자만 봄) · 피에르뤽의 울리는 전화(8화 빚 복선의 연장)
 
@@ -81,7 +82,7 @@
     일라이어스: 틀릴 일은 없지. 가끔 게으를 뿐이야. 다른 건?
 
 022. PIERRE-LUC: Nothing. The Habs lost in overtime, and my phone won't stop buzzing. A normal Tuesday.
-    피에르뤽: 없어요. 하브스가 연장에서 졌고, 제 폰은 계속 울려 대요. 평범한 화요일이죠.
+    피에르뤽: 없어요. 카나디앵이 연장전에서 졌고, 제 폰은 계속 울려 대요. 평범한 화요일이죠.
 
 023. ELIAS: Who's calling you at seven in the morning?
     일라이어스: 아침 7시에 누가 그렇게 전화를 해?
@@ -156,7 +157,7 @@
     일라이어스: 고객이라. 자기 나라 대법원을 피해 도망친 그 상원의원 말이죠.
 
 047. CARVER: I didn't name anyone. You did. That's a habit you should break, by the way.
-    카버: 전 아무 이름도 안 댔어요. 당신이 댔지. 그 버릇은 고치시는 게 좋겠네요.
+    카버: 전 아무 이름도 안 댔어요. 당신이 댔죠. 그 버릇은 고치시는 게 좋겠네요.
 
 048. ELIAS: How did you know she came to me at all?
     일라이어스: 그 여자가 나를 찾아왔다는 건 어떻게 알았죠?
@@ -471,7 +472,7 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **control officer / TDY** — 방문 대표단 의전·연락 담당관 / 임시 파견 근무 · After that my TDY ends (012)
+- **control officer / TDY** — 방문 대표단 의전·연락 담당관 / 임시 파견 근무 · Then my TDY ends (012)
 - **readout** — 회의·행사 결과 요약 보고 · it's in last night's readout (008)
 - **refused under 214(b)** — 이민 의도 추정 조항에 따른 비이민 비자 거절 (020)
 - **ties to the community** — 본국(거주지) 생활 기반 · Grocery receipts are ties to the community. (019)

@@ -11,7 +11,7 @@
 > - 역사 사례: PS752 격추 (2020)와 캐나다 등 4개국의 ICAO 분쟁 제기 (2023) — 캄란이 "겁먹은 운용병의 비극적 실수, 너희도 1988년에 우리 여객기를 쐈다"며 물타기를 하자, 일라이어스가 1988년 미국은 당일 인정했지만 이란은 사흘간 부인했고 비행기록장치를 반년 동안 붙들고 있었다는 사실로 반박한다. 파리사는 2020년 이란의 일방적 '1인당 15만 달러' 보상안을 유족이 거부한 사실로 협상의 조건을 세운다.
 > - 전술 태그: [설득] [블러핑] [거짓말] [비밀] [유출]
 > - 영사 업무 장면: 전 우크라이나 국제항공 정비사의 B-1 승인(004~016) · 영사 접견 불가(이란은 영주권자를 자국민으로만 봄, 051) · 뉘앙스 장면: "not opposed"의 워싱턴식·테헤란식 의미(077~079)
-> - 이번 화의 핵심 표현: wrongfully detained / hostage diplomacy / consular access / intermediary / prisoner exchange / not opposed / a humanitarian gesture / wrap it in an envelope / Wet, grey, and sideways.
+> - 이번 화의 핵심 표현: wrongfully detained / hostage diplomacy / consular access / intermediary / prisoner exchange / not opposed / a humanitarian gesture / in an ICAO envelope / Wet, gray, and sideways.
 > - 복선/연결: 3화 ICAO 리셉션 첫 접촉("We are studying the matter") → 일주일 만의 두 번째 대면(같은 셔브룩 거리 호텔 앞, 캄란의 기사가 기다리는 곳) · 피에르뤽이 일라이어스의 ICAO 방문증과 '치과' 일정을 봄(동선 판매의 씨앗, 10화·12화) · 3화에서 심은 진위 확인 질문 "몬트리올의 눈"을 캄란이 다시 못 박음(진짜 캄란은 "젖고 잿빛이고 옆으로 내리는" 눈을 싫어함 — 시즌 2 연결) · 3화 "6주 뒤에, 당신 이름이 아닌 이름을 가져오라" → 일라이어스가 내민 이름은 '752편' · 나디아의 오타와 걸프 담당자 → 5화 무스카트 채널 · 파리사의 조건 "협상이 진짜여야 한다" · 1화의 '교회 지하실 정보원'을 역이용해 유족회의 ICAO 협상 요구를 테헤란에 흘리기로 함(정보 이동)
 
 ---
@@ -88,7 +88,7 @@
     피에르뤽: 세상에, 그건 매뉴얼에 없는데요. 리셉션은 그렇다 쳐요, 참석 회신도 제가 했으니까. 근데 두 번째 방문이요?
 
 024. ELIAS: Delegates lose passports, Pierre-Luc. Somebody from consular has to explain Doc 9303 and the replacement process in very small words. On Monday it was me.
-    일라이어스: 대표단 사람들도 여권을 잃어버려, 피에르뤽. 영사과 누군가는 Doc 9303이랑 재발급 절차를 아주 쉬운 말로 설명해 줘야 하거든. 월요일엔 그게 나였고.
+    일라이어스: 대표단 사람들도 여권을 잃어버려, 피에르뤽. 영사과 누군가는 9303 문서랑 재발급 절차를 아주 쉬운 말로 설명해 줘야 하거든. 월요일엔 그게 나였고.
 
 025. PIERRE-LUC: And the shared calendar says "noon, dentist" again today. That's a lot of teeth.
     피에르뤽: 공유 일정표엔 오늘 또 '정오, 치과'라고 돼 있던데요. 이가 참 많으시네요.
@@ -138,7 +138,7 @@
 040. ELIAS: Four minutes. The bus gave up at Peel.
     일라이어스: 4분이요. 버스가 필 거리에서 포기했어요.
 
-041. KAMRAN: I don't blame the bus. The snow is still attacking. Wet, grey, and sideways, as I told you. I am consistent. It is my only virtue.
+041. KAMRAN: I don't blame the bus. The snow is still attacking. Wet, gray, and sideways, as I told you. I am consistent. It is my only virtue.
     캄란: 버스 탓은 안 해요. 눈이 아직도 공격 중이네요. 말했던 대로 젖고, 잿빛이고, 옆으로 내려요. 난 한결같아요. 그게 내 유일한 미덕이죠.
 
 042. ELIAS: I still think it's beautiful.
@@ -166,7 +166,7 @@
     캄란: 전 그렇게 말 안 했어요. 다른 건물이라고 했죠. 거기 사람들은 당신네 나라가 선거 끝나고 전쟁을 원한다고 믿어요. 그리고 전쟁이 나면 영주권 가진 남자 하나쯤 쥐고 있는 게 쓸모 있다고 믿죠.
 
 050. ELIAS: And your building?
-    일라이어스: 그럼 박사님 건물은요?
+    일라이어스: 그럼 참사관님 건물은요?
 
 051. KAMRAN: My building believes war is an expensive way to lose an argument. But it cannot open his cell. It cannot even give you consular access. To us, he is simply Iranian.
     캄란: 우리 건물은 전쟁이 논쟁에서 지는 아주 비싼 방법이라고 믿어요. 하지만 그의 감방을 열 수는 없어요. 영사 접견도 못 내줘요. 우리한테 그는 그냥 이란 사람이니까요.
@@ -184,7 +184,7 @@
     캄란: 이상한 문을 고르시네요, 그랜트 씨. 그건 테헤란의 모든 건물이 입을 다물기로 합의한 유일한 주제예요.
 
 056. ELIAS: Not at ICAO. In 2023, Canada, Ukraine, Sweden and Britain took Iran to the ICAO Council over that flight. Your delegation has been sitting across from their lawyers ever since.
-    일라이어스: ICAO에선 아니죠. 2023년에 캐나다, 우크라이나, 스웨덴, 영국이 그 비행기 문제로 이란을 ICAO 이사회에 제소했어요. 그 뒤로 박사님 대표단은 줄곧 그 나라 변호사들과 마주 앉아 있었고요.
+    일라이어스: ICAO에선 아니죠. 2023년에 캐나다, 우크라이나, 스웨덴, 영국이 그 비행기 문제로 이란을 ICAO 이사회에 제소했어요. 그 뒤로 참사관님 대표단은 줄곧 그 나라 변호사들과 마주 앉아 있었고요.
 
 057. KAMRAN: Across from them, yes. Not with them. The compensation talks died because your friends wanted an admission and my government wanted the word "tragedy."
     캄란: 마주 앉긴 했죠. 같이 앉은 건 아니고요. 보상 협상은 죽었어요. 당신 친구들은 인정을 원했고, 우리 정부는 '비극'이라는 단어를 원했으니까.
@@ -196,7 +196,7 @@
     캄란: 우리가 이라크의 미군 기지를 공격하고 몇 시간 뒤에, 겁에 질린 운용병이 쏜 거예요. 당신네 순양함도 1988년에 우리 에어버스를 격추했고, 그 함장은 나중에 훈장까지 받았죠. 한 나라만 이런 짓을 한 척하지 맙시다.
 
 060. ELIAS: I won't pretend that. But in 1988, Washington admitted the same day that it was our missile. Your government denied it for three days.
-    일라이어스: 그런 척 안 해요. 하지만 1988년에 워싱턴은 그날 바로 우리 미사일이라고 인정했어요. 박사님 정부는 사흘 동안 부인했고요.
+    일라이어스: 그런 척 안 해요. 하지만 1988년에 워싱턴은 그날 바로 우리 미사일이라고 인정했어요. 참사관님 정부는 사흘 동안 부인했고요.
 
 061. KAMRAN: Three days. Yes.
     캄란: 사흘. 그렇죠.
@@ -220,7 +220,7 @@
     캄란: 좋은 생각은 대개 그렇게 시작하죠. 계속해요.
 
 068. ELIAS: Your building wants the 752 talks reopened, because being the country that shot down an airliner and won't settle is bad for your airlines, your insurers, and your spare parts.
-    일라이어스: 박사님 건물은 752편 협상이 다시 열리길 원해요. 여객기를 격추하고 합의도 안 하는 나라로 남는 건 항공사에도, 보험사에도, 부품 조달에도 나쁘니까요.
+    일라이어스: 참사관님 건물은 752편 협상이 다시 열리길 원해요. 여객기를 격추하고 합의도 안 하는 나라로 남는 건 항공사에도, 보험사에도, 부품 조달에도 나쁘니까요.
 
 069. KAMRAN: That is one way of describing our interests. A rude one. Continue.
     캄란: 우리 이익을 그렇게 설명할 수도 있겠죠. 무례하게. 계속해요.
@@ -244,7 +244,7 @@
     캄란: '생각할 근거.' 아직 물어보지도 않은 사람이 하는 말이네요.
 
 076. ELIAS: It's what a man says right before he asks. Would your building be willing?
-    일라이어스: 물어보기 직전인 사람이 하는 말이죠. 박사님 건물은 할 마음이 있나요?
+    일라이어스: 물어보기 직전인 사람이 하는 말이죠. 참사관님 건물은 할 마음이 있나요?
 
 077. KAMRAN: My government would not be opposed to resuming the conversation. You may write that down nowhere.
     캄란: 우리 정부는 대화 재개에 반대하지 않을 겁니다. 그 말은 아무 데도 적지 마세요.
@@ -268,7 +268,7 @@
     캄란: 그럼 어느 건물에서도 당신 담요를 기억 못 하겠죠. 그리고 내가 눈에 대해 한 말, 기억해 둬요.
 
 084. ELIAS: If someone calls and says he's you—
-    일라이어스: 누가 전화해서 자기가 박사님이라고 하면…
+    일라이어스: 누가 전화해서 자기가 참사관님이라고 하면…
 
 085. KAMRAN: Ask him about the snow in Montreal. The real me will complain. Every single time.
     캄란: 몬트리올의 눈에 대해 물어보세요. 진짜 나라면 불평할 거예요. 매번 빠짐없이.
@@ -295,7 +295,7 @@
     누르: 자타르, 아니면 치즈?
 
 093. ELIAS: Whatever means I wasn't here. Two za'atar, Nour. Is Ms. Abedi in the back?
-    일라이어스: 내가 여기 없었던 걸로 되는 거요. 자타르 두 개요, 누르. 아베디 씨는 뒷방에 있어요?
+    일라이어스: 내가 여기 없었다는 뜻이 되는 걸로요. 자타르 두 개요, 누르. 아베디 씨는 뒷방에 있어요?
 
 094. NOUR: For forty minutes. She ordered tea and hasn't touched it. Lawyers.
     누르: 40분째요. 차를 시켜 놓고 손도 안 댔어요. 변호사들이란.
@@ -451,7 +451,7 @@
     일라이어스: 중재자를 통해서요?
 
 145. NADIA: Through somebody who talks to everyone and says nothing. You'll meet them next week. Now get out of my car.
-    나디아: 모두와 말하고 아무 말도 안 하는 누군가를 통해서요. 다음 주에 알게 될 거예요. 이제 내 차에서 내려요.
+    나디아: 모두와 말하고 아무 말도 안 하는 누군가를 통해서요. 다음 주에 만나게 될 거예요. 이제 내 차에서 내려요.
 
 146. FRANK: There he is. Did you eat?
     프랭크: 우리 아들 왔네. 밥은 먹었니?
@@ -460,7 +460,7 @@
     일라이어스: 4시에 자타르. 안녕, 아빠. 여기 눈이 30센티 왔어.
 
 148. FRANK: Centimeters. Listen to you. You sound tired. Did you open a door today, or just knock on one?
-    프랭크: 센티라니. 말하는 것 좀 봐라. 피곤해 보인다. 오늘 문을 열었니, 아니면 두드리기만 했니?
+    프랭크: 센티라니. 말하는 것 좀 봐라. 목소리가 피곤하구나. 오늘 문을 열었니, 아니면 두드리기만 했니?
 
 149. ELIAS: I knocked on one with somebody else's grief. I'm not sure I'm proud of it.
     일라이어스: 남의 슬픔을 들고 문을 두드렸어. 자랑스러운지는 잘 모르겠어.
@@ -479,12 +479,12 @@
 - **intermediary** — 중재자·중개자. 양쪽과 말하되 아무 말도 하지 않는 사람 (144, 145)
 - **a humanitarian gesture** — '인도적 조치'. 석방을 거래가 아닌 선의로 포장하는 외교 어휘 (070, 100~101)
 - **not opposed** — '반대하지 않는다'. 워싱턴에선 "혼자 실패해 봐", 테헤란에선 "높은 사람이 찬성하지만 말 못 한다" (077~079, 뉘앙스 장면)
-- **studying the matter** — '검토 중'. 테헤란에선 거절이 아니다. 거절은 침묵이다 (044~045)
+- **It has been studying.** — '검토를 하고 있었다'. 3화의 "We are studying the matter"를 받아, 6주를 그냥 흘려보내지 않았다는 뜻 (045)
 - **I have reason to think…** — '…라고 생각할 근거가 있다'. 아직 묻지 않은 사람의 허세 (074~076, 128)
 - **wrap it in a blanket / an envelope** — 다른 명분으로 포장하다 (071~072)
 - **Grief is not a negotiating position. Watch me make it one.** — 파리사의 말버릇 (117~119)
 - **Put it in writing, and then don't.** — 글로리아의 말버릇 (038)
-- **Wet, grey, and sideways.** — 캄란이 몬트리올 눈을 싫어하는 말. 진위 확인 질문이 된다 (041, 085)
+- **Wet, gray, and sideways.** — 캄란이 몬트리올 눈을 싫어하는 말. 진위 확인 질문이 된다 (041, 085)
 - **Did you open a door today, or just knock on one?** — 프랭크의 질문 (148)
 
 ## 역사 노트 (낭독하지 않음)

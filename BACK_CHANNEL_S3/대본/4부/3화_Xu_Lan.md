@@ -10,8 +10,8 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 멍완저우 체포와 '두 마이클' 구금(2018~2021) — 나디아가 "캐나다는 이 영화를 이미 봤다"며 글로리아와 일라이어스에게 2018년 12월 1일 밴쿠버 공항 체포, 열흘도 안 돼 구금된 두 캐나다인, 1,019일, 2021년 9월 24일 기소 유예 합의와 같은 날의 석방을 들려준다. 경고이자, 이번엔 '예정된 결말'을 처음부터 찾자는 설득이다. 몬테이루는 같은 사건을 "중국에 맞선 서방"의 서사로 비튼다
 > - 전술 태그: [공갈] [음모] [블러핑] [비밀] [유출]
-> - 이번 화의 핵심 표현: lookout / provisional arrest / extradition request / authority to proceed / extradition hearing / deferred prosecution agreement / exit ban / hostage diplomacy / It's entirely your decision. / stern representations / bear all the consequences
-> - 영사 업무 장면: B-1 인터뷰와 '판정 전 법무부 연락' 조회 메모(lookout), 신청 철회 절차(003~046) · 캐나다 범죄인 인도법의 순서(임시 체포 → 60일 안의 정식 요청 → 법무장관의 절차 개시 승인 → 인도 심리 → 인도 결정)(078~080) · 뉘앙스 장면: 일라이어스의 "Whether you travel is entirely your decision"을 쉬 란이 "베이징에서 관리가 '당신 결정'이라고 하면 자기라면 안 한다는 뜻"으로 읽는다(031~035). 중국 측 "stern representations / bear all the consequences"를 나디아가 풀어 준다(067~070)
+> - 이번 화의 핵심 표현: lookout / provisional arrest / formal request / authority to proceed / extradition hearing / deferred prosecution agreement / exit ban / hostage diplomacy / entirely your decision / stern representations / bear all the consequences
+> - 영사 업무 장면: B-1 인터뷰와 '판정 전 법무부 연락' 조회 메모(lookout), 신청 철회 절차(003~046) · 캐나다 범죄인 인도법의 순서(임시 체포 → 60일 안의 정식 요청 → 법무장관의 절차 개시 승인 → 인도 심리 → 인도 결정)(078~080) · 뉘앙스 장면: 일라이어스의 "whether you travel and when is entirely your decision"을 쉬 란이 "베이징에서 관리가 '당신 결정'이라고 하면 자기라면 안 한다는 뜻"으로 읽는다(031~035). 중국 측 "stern representations / bear all the consequences"를 나디아가 풀어 준다(067~070)
 > - 복선/연결: 2화 레나의 "못 한다 vs 안 한다"에 이어 일라이어스가 이번엔 거짓말 없이 '문 밑의 불빛'만 남긴다 → 워싱턴의 의심(4부 11화 감찰 결론의 한 항목) · 몬테이루가 체포 40분 뒤 회견 = 카버가 시각을 미리 줌(일라이어스 없는 장면) · 카버 의뢰인들의 브라질 통신 계약 이해관계 · 프랭크의 "탁구 치던 그 중국 애" → 4부 4화 저우 한에게 쓰는 편지 · 출국 금지된 두 캐나다인 마르탱 르클레르(청두, 교사)·디안 포르티에(선전, 사업가) → 4부 4·5화 · 기소 유예 합의 → 4부 5화 줄리아의 설명
 
 ---
@@ -141,7 +141,7 @@
 041. XU: A hundred and eighty-five dollars to learn something. It's the cheapest consultation I've had this year.
     쉬 란: 185달러 내고 뭔가를 배웠네요. 올해 받은 자문 중에 제일 싸요.
 
-042. ELIAS: You didn't learn anything from me, Ms. Xu. I approved your application and you changed your mind.
+042. ELIAS: You didn't learn anything from me, Ms. Xu. I was going to approve your application, and you changed your mind.
     일라이어스: 저한테 배우신 건 없어요, 쉬 선생님. 전 승인하려 했고, 선생님이 마음을 바꾸신 거예요.
 
 043. XU: Yes. Write it exactly like that. I'll remember that you didn't lie to me.
@@ -223,7 +223,7 @@
     일라이어스: "엄중한 교섭"은 공식 항의죠. "모든 결과를 책임진다"는 실제로 무슨 뜻이에요?
 
 069. NADIA: It's a threat without an address. They never say which consequences, or to whom. In 2018, the consequences had names.
-    나디아: 주소 없는 협박이에요. 어떤 결과인지, 누구한테인지 절대 안 말해요. 2018년엔 그 결과에 이름이 있었죠.
+    나디아: 주소 없는 협박이에요. 어떤 결과인지, 누구한테인지 절대 말 안 해요. 2018년엔 그 결과에 이름이 있었죠.
 
 070. GLORIA: The two Michaels.
     글로리아: 두 마이클.
@@ -406,7 +406,7 @@
     일라이어스: 또 자기 말 인용하네.
 
 130. FRANK: Thirty-eight years in a classroom. I've earned the right. Eat the za'atar, all of it. And tell Nour her coffee is still better than mine.
-    프랭크: 38년을 교실에 있었어. 그럴 자격 있다. 자타르 다 먹어, 남기지 말고. 그리고 누르한테 커피가 아직도 나보다 낫다고 전해.
+    프랭크: 38년을 교실에 있었어. 그럴 자격 있다. 자타르 다 먹어, 남기지 말고. 그리고 누르한테 커피가 아직도 내 것보다 낫다고 전해.
 
 131. NOUR: Tell your father I know. Tell him also that you're not eating.
     누르: 아버님한테 나도 안다고 전해요. 그리고 당신이 안 먹고 있다는 것도요.
@@ -474,10 +474,10 @@
 
 - **lookout** — (비자 시스템의) 조회 경고 메모. "Prior to adjudication, contact DOJ liaison." (013, 017)
 - **adjudicate on its merits** — 실질에 따라 판정하다 (022, 027)
-- **Whether you travel is entirely your decision.** — 여행 여부는 전적으로 당신 결정이다. 쉬 란에겐 '나라면 안 간다'로 들린다 (031~035)
+- **whether you travel and when is entirely your decision** — 갈지, 언제 갈지는 전적으로 당신 결정이다. 쉬 란에겐 '나라면 안 간다'로 들린다 (031~035)
 - **withdraw an application** — 신청을 철회하다 (039~045)
 - **provisional arrest** — (범죄인 인도 전) 임시 체포 (057, 071)
-- **extradition request / authority to proceed / extradition hearing** — 인도 요청 / 법무장관의 절차 개시 승인 / 인도 심리 (079~080)
+- **formal request / authority to proceed / extradition hearing** — (인도) 정식 요청 / 법무장관의 절차 개시 승인 / 인도 심리 (079~080)
 - **lodge stern representations** — 엄중한 교섭(공식 항의)을 제기하다 (067~068)
 - **Canada will bear all the consequences.** — 모든 결과는 캐나다가 책임진다 = 주소 없는 협박 (067~069)
 - **deferred prosecution agreement (DPA)** — 기소 유예 합의 (075, 082)

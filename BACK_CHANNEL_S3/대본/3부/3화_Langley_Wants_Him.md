@@ -10,8 +10,8 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 아벨–파워스 교환 (1962년 2월 10일, 글리니케 다리) — 머서가 "깔끔한 일대일 교환, 다들 집에 갔다"며 명단도 같은 식으로 쓰자고 하자, 일라이어스는 엽서가 없는 빈 지갑 칸을 만지며 정정한다. 일대일이 아니었고(같은 시각 체크포인트 찰리에서 프라이어 석방), 21개월과 브루클린의 보험 변호사 도노번이 필요했으며, 무엇보다 다리 위의 두 사람은 스스로 그 일을 고른 어른이었다. "아이들은 다리를 혼자 걸어서 건너지 못한다"
 > - 전술 태그: [설득] [공갈] [블러핑] [거짓말] [유출]
-> - 이번 화의 핵심 표현: defector in place / debrief / bargaining chip / We can read envelopes, not letters. / I'll see what I can do. vs I'll try. / host government / Put it in writing — and this time I will. / A list you hide is a list they re-code. / exfiltration / chain of custody
-> - 영사 업무 장면: J-1 여름 캠프 지도교사 비자(DS-2019, 귀국 의사) 승인(006~015) · 워크인 처리 규정 — 주재국 통보, 디브리핑, 공관장 의견 전문(031~100) · 뉘앙스 장면: "I'll see what I can do." vs "I'll try." — 랭글리 사람이 '알아보겠다'고 하면 이미 정해진 것이다(092~096)
+> - 이번 화의 핵심 표현: defector in place / debrief / bargaining instrument / We can read envelopes, not letters. / I'll see what I can do. vs I'll try. / host government / Put it in writing… And this time, I will. / A list you hide is a list they re-code. / That's not cynicism. That's arithmetic. / Files are thin until somebody feeds them.
+> - 영사 업무 장면: J-1 여름 캠프 지도교사 비자(DS-2019, 귀국 의사) 승인(002~011) · 워크인 처리 규정 — 주재국 통보, 디브리핑, 공관장 의견 전문(031~100) · 뉘앙스 장면: "I'll see what I can do." vs "I'll try." — 랭글리 사람이 '알아보겠다'고 하면 이미 정해진 것이다(093~099)
 > - 복선/연결: 1화 글로리아 예언 "다음 주 수요일 오타와" 적중 · 머서가 4월 26일 전문의 '봉투'(발신·수신·분량·제목 키워드)를 앎 → 일라이어스가 "봤다, 만지지 않았다, 아이들 명단"까지만 인정 · 글로리아의 반대 전문(주재국 인지 하에 처리, 문서를 협상 수단으로 쓰지 말 것) 16:00 → 대사관이 그녀를 건너뛸 것 · 2부 12화 글로리아가 나디아에게 준 달력 기록 → 그녀도 피에르뤽을 앎("이름을 두 번 읽지 않았다") · 머서는 금요일(5/21) 루킨 대면을 요구 → 4화 이후 · (일라이어스 없는 장면) 피에르뤽이 카버에게 '갈색 가방을 든 러시아인'과 오타와 사람들을 팜 → 카버가 "러시아인을 사는 사람들을 안다"(6화 구매자) · 머서가 루킨 건물 앞에 서 있었다
 
 ---
@@ -199,7 +199,7 @@
     일라이어스: 여기 엽서가 있었어요. 글리니케 다리. 모스크바 책상에 두고 왔는데, 이삿짐센터가 엉뚱한 사무실로 보냈죠.
 
 061. MERCER: Then you know I'm right. Abel for Powers, February 1962. A clean trade.
-    머서: 그럼 내 말이 맞는다는 것도 알겠네요. 아벨과 파워스, 1962년 2월. 깔끔한 교환이었죠.
+    머서: 그럼 제 말이 맞는다는 것도 알겠네요. 아벨과 파워스, 1962년 2월. 깔끔한 교환이었죠.
 
 062. ELIAS: It wasn't one for one. While Abel and Powers crossed the bridge, an American student named Frederic Pryor was let go at Checkpoint Charlie. Two for one.
     일라이어스: 일대일이 아니었어요. 아벨과 파워스가 다리를 건너는 동안 프레더릭 프라이어라는 미국인 대학원생이 체크포인트 찰리에서 풀려났어요. 둘 대 하나였죠.
@@ -217,7 +217,7 @@
     일라이어스: 중요한 건 이거예요. 아벨은 스파이였고, 파워스는 조종사였어요. 둘 다 자기 일을 스스로 고르고 그 값을 아는 어른이었죠. 이 애들은 열 살이에요.
 
 067. ELIAS: The back of my postcard said: "The bridge only works if both sides can walk off it." Children can't walk off a bridge by themselves, Mr. Mercer. Someone has to carry them.
-    일라이어스: 제 엽서 뒷면엔 이렇게 써 있었어요. "다리는 양쪽 다 걸어서 내려갈 수 있을 때만 작동한다." 아이들은 혼자 다리를 걸어 내려가지 못해요, 머서 씨. 누군가 안고 가야 해요.
+    일라이어스: 제 엽서 뒷면엔 이렇게 쓰여 있었어요. "다리는 양쪽 다 걸어서 내려갈 수 있을 때만 작동한다." 아이들은 혼자 다리를 걸어 내려가지 못해요, 머서 씨. 누군가 안고 가야 해요.
 
 068. MERCER: That's a lovely sentence. I'll put it in my report. It doesn't change the arithmetic.
     머서: 아름다운 문장이네요. 보고서에 넣을게요. 그래도 산수는 안 바뀌어요.
@@ -295,7 +295,7 @@
     일라이어스: 도망갈 거예요. 좋은 구두 신은 낯선 사람이 들어오면 토요일엔 사라지고 없어요. 망명자도, 명단도 없고, 아주 화난 캐나다만 남겠죠.
 
 093. MERCER: Then make me not a stranger. Ask him. Will you try?
-    머서: 그럼 내가 낯선 사람이 아니게 해 줘요. 물어봐 줘요. 노력해 볼래요?
+    머서: 그럼 제가 낯선 사람이 아니게 해 줘요. 물어봐 줘요. 노력해 볼래요?
 
 094. ELIAS: I'll try. And the cable? Will you put Gloria's recommendation in front of the people who decide?
     일라이어스: 노력해 볼게요. 그럼 그 전문은요? 글로리아의 권고를 결정하는 사람들 앞에 올려 줄 거예요?
@@ -366,7 +366,7 @@
 116. CARVER: You're late, Mr. Gagnon. And soaked. Get in. I bought you a coffee, though it's probably cold now.
     카버: 늦었네요, 가뇽 씨. 흠뻑 젖었고. 타요. 커피 사 놨어요. 지금쯤은 식었겠지만.
 
-117. PIERRE-LUC: I said I was done. In April, I told you. I paid everything. I don't have to be here.
+117. PIERRE-LUC: I said I was done. In April, I told you. I paid it all back. I don't have to be here.
     피에르뤽: 끝났다고 했잖아요. 4월에 말했잖아요. 다 갚았어요. 저 여기 안 와도 돼요.
 
 118. CARVER: And yet here you are, at Jean-Talon, in the rain. Tell me why he moved you downstairs.
@@ -476,7 +476,7 @@
 - **debrief** — 망명자·정보원의 장기 진술 청취 (032)
 - **The host government will be informed at the appropriate time.** — 주재국에는 '적절한 시점'에 통보(=일이 끝난 뒤) (038~039)
 - **We can read envelopes, not letters.** — 편지는 못 읽어도 봉투는 읽는다(발신·수신·분량·머리말 = 메타데이터) (044)
-- **bargaining chip / card** — 협상 카드. "손에 든 건 전부 카드"(머서) vs "카드가 아니라 아이들"(일라이어스) (052~054)
+- **card** — 협상 카드(흔히 bargaining chip). "손에 든 건 전부 카드"(머서) vs "카드가 아니라 아이들"(일라이어스) (052~054)
 - **That's not cynicism. That's arithmetic.** — 냉소가 아니라 산수다(냉정한 계산을 정당화하는 말) (054)
 - **A list you hide is a list they re-code.** — 숨긴 명단은 상대가 다시 코드화한다. 비밀이 가치를 죽인다 (073)
 - **expiration date** — 유통 기한. 6월 1일 보고 기한 (071)
@@ -485,7 +485,7 @@
 - **With all due respect, …** — 외람되지만(정면 반박의 신호) (083)
 - **a bargaining instrument / with the knowledge of the host government** — 협상 수단 / 주재국 정부가 아는 상태에서. 공관장 권고 전문 문구 (084)
 - **I'll try.** vs **I'll see what I can do.** — '부숴서라도 해 보겠다' vs '이미 정해졌다, 기대하지 마라' (093~099)
-- **Put it in writing — and this time, I will.** — 글로리아의 말버릇이 처음으로 다르게 끝난다 (103)
+- **Put it in writing… And this time, I will.** — 글로리아의 말버릇이 처음으로 다르게 끝난다 (103)
 - **Thank-yous get written down.** — 고맙다는 말은 기록에 남는다(2부 캄란의 말을 글로리아가) (115)
 
 ## 역사 노트 (낭독하지 않음)

@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1980년 난민법 — 몬테이루 측 변호사가 "의회가 좌파 정부를 피해 온 반체제 인사들을 위해 만든 법"이라고 왜곡하자 국토안보부 변호사가 "정반대로, 공산권 탈출자 우대를 없애고 유엔의 정의를 채택해 어느 정부에든 같은 기준을 적용한 법"이라고 바로잡는다. 밤에 프랭크가 1980년 3월 17일 카터의 서명, 테드 케네디의 입법, '깃발 달린 정의'에서 '친구 정부도 포함하는 정의'로의 변화, 그해 가을 사이공에서 온 학생 탄의 질문을 들려주며 일라이어스의 반대 전문 논지("친구도 포함해서")를 다져 준다 · 아처 블러드(1971)를 글로리아가 짧게 언급
 > - 전술 태그: [설득] [블러핑] [유출] [비밀]
-> - 이번 화의 핵심 표현: refused under 214(b) · refugee claimant / protected person / refugee travel document · prosecution vs. persecution · well-founded fear of persecution · serious nonpolitical crime · referred vs. denied · reserve decision · reviewing their exposure · dissent channel
+> - 이번 화의 핵심 표현: section 214(b) · refugee claimant / protected person / refugee travel document · prosecution vs. persecution · well-founded fear of persecution · serious nonpolitical crime · referred vs. denied · reserve decision · reviewing their exposure · dissent channel
 > - 영사 업무 장면: 캐나다 난민 신청자의 미국 방문 비자를 214(b)로 거절하고, 3월 난민 인정 뒤 '난민 여행 증명서'를 들고 오면 답이 달라진다는 길 안내, 그리고 어머니가 캐나다로 오는 다른 문(002~024) · 이민법원의 회부·비공개 포기·자격 배제 사유(030~074) · 뉘앙스 장면: prosecution(기소)과 persecution(박해) — "한 글자, 그리고 사건의 전부"(009~010, 022), 그 한 글자 오타를 글로리아가 전문에서 잡아낸다(139~141) · 헤나타: 언론의 "Asylum Denied"는 틀렸다, 회부되고 심리되고 '유보'됐을 뿐(091~094)
 > - 복선/연결: 1부 1~2화 여권 명령·부에노스아이레스·키토·오파로카 · 1부 6화 처남(파리아 수입상)·월 4만 달러 · 4부 8화 대법원 소부 공소 수리·헤나타의 I 비자 · 1부 11화·3부 11화 반대 전문 1·2 → 3통째(12/1 21:47) · 3부 12화 레나의 '코트' → 10화 · 카버 "고용주들이 노출 위험 검토 중", "15일도 검토 중" → 10화 업체 폐업, 11화 12/15 송금 끊김 · 4부 11화 앤설 "친구는 결코 청구서를 내지 않는다"
 
@@ -36,14 +36,14 @@
 006. ELIAS: And in Nicaragua, what did you do before you left?
     일라이어스: 니카라과에선 떠나기 전에 무슨 일을 하셨어요?
 
-007. MARTA: I was a city councillor in Masaya for six years. Then I voted the wrong way on a budget, and the next month I was charged with "treason against the homeland."
+007. MARTA: I was a city councilor in Masaya for six years. Then I voted the wrong way on a budget, and the next month I was charged with "treason against the homeland."
     마르타: 마사야에서 6년 동안 시의원이었어요. 그러다 예산안에 '잘못' 투표했고, 다음 달에 '조국에 대한 반역죄'로 기소됐죠.
 
 008. ELIAS: For a budget vote.
     일라이어스: 예산안 투표 때문에요.
 
-009. MARTA: For a budget vote. In Managua they told the newspapers I was being prosecuted, not persecuted. In Spanish it's one letter too.
-    마르타: 예산안 투표 때문에요. 마나과에선 신문에 제가 '기소'된 거지 '박해'받는 게 아니라고 했어요. 스페인어로도 딱 한 글자 차이예요.
+009. MARTA: For a budget vote. In Managua they told the newspapers I was being prosecuted, not persecuted. In Spanish it's almost the same word.
+    마르타: 예산안 투표 때문에요. 마나과에선 신문에 제가 '기소'된 거지 '박해'받는 게 아니라고 했어요. 스페인어로도 거의 같은 말이에요.
 
 010. ELIAS: In English it's one letter and the whole case. Prosecution is when a state punishes a crime. Persecution is when a state invents a crime to punish a person.
     일라이어스: 영어로도 한 글자고, 그게 사건의 전부예요. 기소는 국가가 범죄를 처벌하는 거고, 박해는 국가가 사람을 처벌하려고 범죄를 지어내는 거죠.
@@ -130,7 +130,7 @@
     데블린: 그럼 정부가 무슨 짓을 했는지 상원의원이 직접 말씀드리겠습니다. 상원의원님.
 
 038. MONTEIRO: Your Honor, they didn't beat me. They counted me. Forty-eight percent of my country voted for me, and the morning after the election, the Supreme Court ordered me to surrender my passport.
-    몬테이루: 재판장님, 그들이 날 이긴 게 아닙니다. 날 '집계'했지요. 우리 국민 48퍼센트가 내게 투표했는데, 선거 다음 날 아침 대법원은 내 여권을 내놓으라고 명령했습니다.
+    몬테이루: 재판장님, 그들이 날 이긴 게 아닙니다. 날 '집계'했지요. 우리 국민 48퍼센트가 제게 투표했는데, 선거 다음 날 아침 대법원은 제 여권을 내놓으라고 명령했습니다.
 
 039. JUDGE: And you left Brazil instead.
     판사: 그런데 브라질을 떠나셨죠.
@@ -142,13 +142,13 @@
     데블린: 상원의원님, 어떻게 떠나셨습니까?
 
 042. MONTEIRO: Through Buenos Aires and Quito, at night, like a smuggler in my own country.
-    몬테이루: 부에노스아이레스와 키토를 거쳐, 밤에, 내 나라에서 밀수꾼처럼 떠났습니다.
+    몬테이루: 부에노스아이레스와 키토를 거쳐, 밤에, 제 나라에서 밀수꾼처럼 떠났습니다.
 
 043. DEVLIN: And when you landed in Miami?
     데블린: 그리고 마이애미에 도착했을 때는요?
 
 044. MONTEIRO: An American officer said, "Welcome, Senator." It was the first time in a week anyone had used my title.
-    몬테이루: 미국 관리가 "환영합니다, 상원의원님"이라고 하더군요. 일주일 만에 처음으로 누가 내 직함을 불러 줬습니다.
+    몬테이루: 미국 관리가 "환영합니다, 상원의원님"이라고 하더군요. 일주일 만에 처음으로 누가 제 직함을 불러 줬습니다.
 
 045. DEVLIN: Senator, what are you charged with in Brazil?
     데블린: 상원의원님, 브라질에서 무슨 혐의로 기소되셨습니까?
@@ -207,8 +207,8 @@
 063. LINDQVIST: One of those suppliers was paid forty thousand dollars a month by your brother-in-law's company. Did you read that invoice?
     린드크비스트: 그 납품업체 중 하나는 당신 처남 회사에서 매달 4만 달러를 받았습니다. 그 송장은 읽었습니까?
 
-064. MONTEIRO: My brother-in-law imports furniture. Ask him.
-    몬테이루: 내 처남은 가구를 수입합니다. 그 사람한테 물어보시오.
+064. MONTEIRO: My brother-in-law imports coffee. Ask him.
+    몬테이루: 내 처남은 커피를 수입합니다. 그 사람한테 물어보시오.
 
 065. LINDQVIST: Your Honor, the Department's position is that the respondent is barred. There are serious reasons to believe he committed a serious nonpolitical crime outside the United States before he arrived. Laundering money is not a political opinion.
     린드크비스트: 재판장님, 국토안보부의 입장은 피신청인이 망명 자격 배제 대상이라는 겁니다. 그가 미국에 오기 전 해외에서 중대한 비정치적 범죄를 저질렀다고 믿을 상당한 이유가 있습니다. 돈세탁은 정치적 견해가 아닙니다.
@@ -238,7 +238,7 @@
     몬테이루: 재판장님, 외람되지만 미국 국민은—
 
 074. JUDGE: The American people deserve a written decision, Senator. They'll get one. We're adjourned.
-    판사: 미국 국민은 서면 결정을 받을 자격이 있습니다, 상원의원님. 그걸 받을 거고요. 휴정합니다.
+    판사: 미국 국민은 서면 결정을 받을 자격이 있습니다, 상원의원님. 그걸 받을 거고요. 폐정합니다.
 
 075. MONTEIRO: You told me this would be quick, Mr. Carver. You told me the White House had spoken to the right people.
     몬테이루: 빨리 끝날 거라고 했잖소, 카버 씨. 백악관이 '맞는 사람들'한테 말해 뒀다고 했잖소.
@@ -294,8 +294,8 @@
 092. ELIAS: What did the judge say, exactly?
     일라이어스: 판사가 정확히 뭐라고 했어요?
 
-093. RENATA: "Nobody should read anything into that, including the people with notebooks." She looked straight at me.
-    헤나타: "누구도 거기서 뭘 읽어 내지 마라, 수첩 든 사람들도." 저를 똑바로 보면서요.
+093. RENATA: "Nobody in this room should read anything into that, including the people with notebooks." She looked straight at me.
+    헤나타: "이 법정의 누구도 거기서 뭘 읽어 내지 마라, 수첩 든 사람들도." 저를 똑바로 보면서요.
 
 094. ELIAS: "Denied" sells. "Reserved" is the truth with a question mark on it.
     일라이어스: '기각'은 팔리죠. '유보'는 물음표가 붙은 진실이고요.
@@ -315,8 +315,8 @@
 099. FRANK: The right answer and a good answer aren't always the same answer. Let me tell you about 1980.
     프랭크: 맞는 답이랑 좋은 답이 늘 같은 답은 아니야. 1980년 얘기 하나 해 주마.
 
-100. ELIAS: Mariel? I've heard Mariel this year.
-    일라이어스: 마리엘? 올해 마리엘 얘긴 들었어.
+100. ELIAS: Mariel? I've already heard about Mariel this year.
+    일라이어스: 마리엘? 올해 마리엘 얘긴 벌써 들었어.
 
 101. FRANK: Before Mariel. March, 1980. Ted Kennedy pushed the Refugee Act through the Senate, and Carter signed it on the seventeenth. Before that, our law said "refugee" and mostly meant somebody running from communism, or from the Middle East.
     프랭크: 마리엘 전이야. 1980년 3월. 테드 케네디가 상원에서 난민법을 밀어붙였고, 카터가 17일에 서명했지. 그 전엔 우리 법에서 '난민'이란 대개 공산주의나 중동에서 도망친 사람을 뜻했어.
@@ -363,8 +363,8 @@
 115. ELIAS: You don't know that, and neither do I. That's what a channel is. You put something in, and you don't get to watch where it lands.
     일라이어스: 그건 당신도 모르고 나도 몰라요. 채널이 그런 거예요. 뭘 넣으면, 그게 어디 떨어지는지 지켜볼 수 없죠.
 
-116. LENA: Then here's something for nothing. Yesterday, the asylum officer who referred Monteiro's case was moved to a desk processing employment cards. Effective immediately.
-    레나: 그럼 공짜로 하나 줄게요. 어제 몬테이루 사건을 회부한 망명 심사관이 취업 허가 카드 처리 부서로 옮겨졌어요. 즉시 발령으로요.
+116. LENA: Then here's something for nothing. Yesterday, the asylum officer who referred Monteiro's case was moved to a desk processing work permits. Effective immediately.
+    레나: 그럼 공짜로 하나 줄게요. 어제 몬테이루 사건을 회부한 망명 심사관이 취업 허가 처리 부서로 옮겨졌어요. 즉시 발령으로요.
 
 117. ELIAS: Who told you that?
     일라이어스: 누가 그래요?
@@ -429,7 +429,7 @@
 137. GLORIA: Read me the last paragraph. The one you crossed out three times.
     글로리아: 마지막 단락 읽어 봐요. 세 번 지운 그거요.
 
-138. ELIAS: "When asylum becomes a favor for a friend, the bill is paid by strangers: by the councillor from Masaya who waits until March, and by everyone behind her in line. It is never paid by the friend."
+138. ELIAS: "When asylum becomes a favor for a friend, the bill is paid by strangers: by the councilor from Masaya who waits until March, and by everyone behind her in line. It is never paid by the friend."
     일라이어스: "망명이 친구를 위한 호의가 되면, 그 청구서는 낯선 사람들이 낸다. 3월까지 기다리는 마사야의 시의원이, 그리고 그 뒤에 줄 선 모든 사람이. 친구는 결코 내지 않는다."
 
 139. GLORIA: You wrote "prosecution" in the second line where you meant "persecution."

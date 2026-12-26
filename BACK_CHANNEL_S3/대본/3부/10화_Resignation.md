@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1972년 레이캬비크 세계체스선수권(피셔–스파스키) — 드미트리가 "스파스키는 피셔에게 뒷방을 내주고 6국에서 박수를 쳤다. 모스크바는 그를 용서하지 않았다"며 '양보하는 러시아인'이 될 수 없는 처지를 설명하자, 일라이어스는 "그래도 오늘날 신사로 기억되는 쪽은 스파스키"라고 받아치며 체면을 다른 방식으로 사자고 설득한다. 아침 창구에서는 체스 선수 신청자가 피셔 이야기를 꺼낸다
 > - 전술 태그: [설득] [블러핑] [유출] [비밀]
-> - 이번 화의 핵심 표현: humanitarian return / press guidance / face-saving / Your resignation is accepted. / That's interesting / We refer you to… / ombudsman / placement code
+> - 이번 화의 핵심 표현: humanitarian return / press guidance / sustained pressure / Your resignation is accepted. / That's interesting / We refer you to… / ombudsman / placement code
 > - 영사 업무 장면: 체스 대회 참가용 B-2 관광비자 인터뷰 — 학생 비자(F-1)가 아닌 캐나다 학업 허가 소지자의 214(b) 판단, 재학 증명·임대 계약·코치 편지(005~026) · 뉘앙스 장면: 일라이어스의 "That's interesting"을 피에르뤽이 '아버님이 틀렸지만 당신 앞에선 안 따진다'로 풀어 준다(018, 027~030) · 국무부 대변인 지침의 "sustained pressure"와 "We welcome the efforts of…"(047~052, 131~133)
 > - 복선/연결: 9화의 사본 동시 전달로 명단 독점이 사라진 뒤 · 7화에서 빠진 마크심이 32번째로 들어감 · 2024년에 시작한 우편 체스가 일라이어스의 기권으로 끝남(시즌 1의 새 판 "Pawn to e4"는 2028년 1월) · 글로리아가 워싱턴 지침 초안을 일라이어스에게 넘김(유출) → 누군가 문장을 '갈아' 냄 · 11화 몬트리올 공항 재회, 감찰 첫 면담 · 드미트리 "다음 판은 내가 백"
 
@@ -75,7 +75,7 @@
 019. AIGERIM: Enrollment, scholarship, lease, entry fee receipt, and a return ticket for September seventeenth.
     아이게림: 재학 증명서, 장학금 서류, 임대 계약서, 참가비 영수증, 그리고 9월 17일 돌아오는 표요.
 
-020. ELIAS: A returning ticket is the weakest thing in a file. Anyone can buy one. The lease and the coach do the work.
+020. ELIAS: A return ticket is the weakest thing in a file. Anyone can buy one. The lease and the coach do the work.
     일라이어스: 돌아오는 표는 서류에서 제일 약한 증거예요. 누구나 살 수 있으니까요. 일은 임대 계약서랑 코치님이 다 하죠.
 
 021. AIGERIM: So the ticket was a waste of money?
@@ -180,7 +180,7 @@
 054. GLORIA: I'm told the inspector general would very much like to hear about that man. Your interview is on the thirteenth, by the way. It came in this morning.
     글로리아: 감찰관이 그 사람 얘기를 아주 듣고 싶어 한다더군요. 그건 그렇고 당신 면담은 13일이에요. 오늘 아침에 통보가 왔어요.
 
-055. ELIAS: Then I'll have something to tell him.
+055. ELIAS: Then I'll have something to tell them.
     일라이어스: 그럼 할 얘기가 생기겠네요.
 
 056. GLORIA: Elias, you went to Helsinki on personal leave, with your own money, and came back with a sunburn and a Russian deputy minister's private number. Washington has noticed.
@@ -417,8 +417,8 @@
 133. NADIA: Did you have something to do with the sanding?
     나디아: 그 사포질에 당신도 한몫했어요?
 
-134. ELIAS: I told a Russian it had already happened. Somebody here made me honest by two.
-    일라이어스: 러시아 사람한테 이미 그렇게 됐다고 했을 뿐이에요. 여기 누군가가 두 시까지 날 정직하게 만들어 줬고요.
+134. ELIAS: I told a Russian it had already happened. Somebody here made me honest by two-ten.
+    일라이어스: 러시아 사람한테 이미 그렇게 됐다고 했을 뿐이에요. 여기 누군가가 두 시 10분에 날 정직하게 만들어 줬고요.
 
 135. NADIA: Gloria. She called someone she went to training with in 1996, and she'll deny it at her retirement party.
     나디아: 글로리아네요. 1996년에 연수를 같이 받은 사람한테 전화했대요. 은퇴 파티에서도 부인하겠죠.
@@ -454,7 +454,7 @@
     프랭크: 그럼 진 게 아니라 뭘 산 거지. 72년에 키신저가 피셔한테 전화해서 아이슬란드 가는 비행기 타라고 했잖니.
 
 146. ELIAS: "This is the worst chess player in the world calling the best." You told me that when I was twelve.
-    일라이어스: "세계 최악의 체스 선수가 세계 최고의 선수에게 전화합니다." 내가 열두 살 때 해 준 얘기잖아.
+    일라이어스: "세계 최악의 체스 선수가 세계 최고의 선수에게 전화합니다." 내가 열두 살 때 아빠가 해 준 얘기잖아.
 
 147. FRANK: Everybody in Washington wanted that board to mean something. You're the first man I know who made a board mean something by walking away from it.
     프랭크: 워싱턴 사람들은 다 그 판이 뭔가를 의미하길 바랐지. 판에서 걸어 나와서 판에 의미를 만든 사람은 내가 아는 사람 중에 네가 처음이다.

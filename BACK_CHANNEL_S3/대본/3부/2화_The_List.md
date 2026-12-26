@@ -10,8 +10,8 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 제2차 세계대전 중 나치 독일의 아이 납치와 '레벤스보른', 전후 귀환 문제 — 루킨이 "독일 놈들이 애들한테 한 짓은 안다, 이건 그게 아니다, 다 법에 따른 후견"이라고 하자, 일라이어스는 그때도 '구조'라는 말을 썼고, 이름과 출생 증명서를 바꿨고, 전쟁이 끝나자 수색대가 집집마다 문을 두드렸지만 대부분 돌아오지 못했다(리디체의 아이들 중 돌아온 건 17명)고 반박한다. 그 말이 루킨이 명단을 훔친 진짜 이유를 끌어낸다
 > - 전술 태그: [비밀] [거짓말] [공갈] [설득]
-> - 이번 화의 핵심 표현: placement code / guardianship / foster placement / chain of custody / ICRC / ombudsman / I'm not in a position to comment. vs I have no comment. / They changed one letter. / persona non grata / burn log
-> - 영사 업무 장면: 221(g) 보완 서류 접수와 공식 안내 문구(036~041) · 문서를 만지는 순간 미국 정부 소유가 되고 외교 행낭으로 간다 — '보관 연속성(chain of custody)'(078~084) · 뉘앙스 장면: "I'm not in a position to comment." vs "I have no comment."(104~107) · Maksym → Maksim, 철자 한 글자(065~067)
+> - 이번 화의 핵심 표현: placement code / guardianship / foster placement / chain of custody / Red Cross / ombudsman / I'm not in a position to comment. vs I have no comment. / They changed one letter. / persona non grata / burn log
+> - 영사 업무 장면: 221(g) 보완 서류 접수와 공식 안내 문구(036~041) · 문서를 만지는 순간 미국 정부 소유가 되고 외교 행낭으로 간다 — '보관 연속성(chain of custody)'(083~085) · 뉘앙스 장면: "I'm not in a position to comment." vs "I have no comment."(104~107) · Maksym → Maksim, 철자 한 글자(065~067)
 > - 복선/연결: 1화 221(g) 금요일 재방문 → 서류 가방이 열림 · 명단 = 4월 26일자 모스크바발 9쪽 암호 전문, 아이 214명, 캐나다에 있는 '활동적인' 친척을 6월 1일까지 보고하라는 지시 · 마크심 이름과 '어머니: 몬트리올, 활동적' · 원본은 루킨이 소각 기록을 속여 남긴 출력본 한 부뿐, 일라이어스는 손대지 않음(→ 9화 사본) · 나디아가 '월요일의 러시아인'을 이미 앎(CSIS 감시) → 캐나다 보호의 씨앗(8화) · 일라이어스는 옥사나에게 아무 말도 하지 않는다
 
 ---
@@ -22,7 +22,7 @@
     피에르뤽: 보스! 여기요! 세상에, 육십 명은 넘어요. 일곱 시부터 커피랑 북 들고요.
 
 002. ELIAS: What's on the signs?
-    일라이어스: 팻말엔 뭐라고 써 있어?
+    일라이어스: 팻말엔 뭐라고 쓰여 있어?
 
 003. PIERRE-LUC: "Children are not an annex." Something about the ceasefire draft. The children went into an annex, to be discussed later.
     피에르뤽: "아이들은 부속서가 아니다." 휴전 협상 초안 얘기래요. 아이들 문제가 부속서로 들어갔대요. 나중에 논의하기로.
@@ -61,7 +61,7 @@
     옥사나: 2022년 2월에 우리 엄마한테 가 있었어요. 딱 한 달만요. 그러다 러시아군이 들어왔고, 그다음엔 다리가 없어졌어요.
 
 015. ELIAS: And you were on the other side of the river.
-    일라이어스: 그리고 어머님은 강 건너편에 계셨고요.
+    일라이어스: 그리고 흐리첸코 씨는 강 건너편에 계셨고요.
 
 016. OKSANA: I was in Kharkiv, in a hospital basement, with the generators. Every week I told him on the phone, next week, next week.
     옥사나: 하르키우 병원 지하실에 발전기랑 같이 있었어요. 매주 전화로 그랬어요. 다음 주에, 다음 주에.
@@ -69,13 +69,13 @@
 017. ELIAS: What happened in 2023?
     일라이어스: 2023년엔 무슨 일이 있었어요?
 
-018. OKSANA: In August, my mother went into hospital. Men from the "administration" came and took him for a "rest" in Crimea. Three weeks, they said.
+018. OKSANA: In August, my mother went into the hospital. Men from the "administration" came and took him for a "rest" in Crimea. Three weeks, they said.
     옥사나: 8월에 엄마가 입원했어요. '행정청'에서 남자들이 와서 크림반도로 '휴양'을 보낸다며 데려갔어요. 3주라고 했어요.
 
 019. ELIAS: And the camp?
     일라이어스: 그 캠프는요?
 
-020. OKSANA: Sent one photo in September. Maksym on a bench, in a new shirt. Then nothing. Not a phone call, not a letter.
+020. OKSANA: They sent one photo in September. Maksym on a bench, in a new shirt. Then nothing. Not a phone call, not a letter.
     옥사나: 9월에 사진 한 장을 보냈어요. 새 셔츠를 입고 벤치에 앉은 마크심. 그다음엔 아무것도요. 전화 한 통, 편지 한 장 없었어요.
 
 021. ELIAS: Have you registered him? With Kyiv, with the ombudsman, with the Red Cross?
@@ -151,7 +151,7 @@
     루킨: 아니요. 당신 친구 중에 가짜 속담 쓰는 사람이 있죠, 아마. 전문에 한 번 나왔어요. "그랜트와 그의 체스 상대."
 
 045. ELIAS: I owe my chess player a move. Sit down, Mr. Lukin. Same bad chair.
-    일라이어스: 내가 그 체스 상대한테 수 하나를 빚졌죠. 앉으세요, 루킨 씨. 그 불편한 의자에.
+    일라이어스: 제가 그 체스 상대한테 수 하나를 빚졌죠. 앉으세요, 루킨 씨. 그 불편한 의자에.
 
 046. LUKIN: I'm going to open it now, before I lose my courage.
     루킨: 이제 열게요. 용기를 잃기 전에.
@@ -256,7 +256,7 @@
     일라이어스: 이 출력본은 또 누가 봤어요?
 
 080. LUKIN: Nobody. The rule is one printed copy, read to the consul, and burned. I printed two. The burn log says two were burned. I signed it.
-    루킨: 아무도요. 규정은 한 부만 출력해서 총영사한테 읽어 주고 소각하는 거예요. 전 두 부를 출력했어요. 소각 기록엔 두 부 다 태웠다고 돼 있어요. 제가 서명했죠.
+    루킨: 아무도요. 규정은 한 부만 출력해서 영사한테 읽어 주고 소각하는 거예요. 전 두 부를 출력했어요. 소각 기록엔 두 부 다 태웠다고 돼 있어요. 제가 서명했죠.
 
 081. ELIAS: So this is the only copy in the world outside Moscow.
     일라이어스: 그럼 이게 모스크바 밖에 있는 유일한 사본이네요.
@@ -397,7 +397,7 @@
     프랭크: 밥은 먹었니?
 
 127. ELIAS: Nour's cheese, under supervision. Dad, can I ask you something without telling you anything?
-    일라이어스: 누르네 치즈. 감시 속에서. 아빠, 아무 얘기도 안 하고 뭐 하나 물어봐도 돼?
+    일라이어스: 누르네 치즈. 감시받으면서. 아빠, 아무 얘기도 안 하고 뭐 하나 물어봐도 돼?
 
 128. FRANK: That's how half my students asked about their parents' divorces. Go ahead.
     프랭크: 내 학생들 절반이 부모 이혼 얘길 그렇게 물어봤지. 해 봐라.
@@ -406,7 +406,7 @@
     일라이어스: 어떤 남자애가 어디 있는지 아빠가 아는데, 그 애 엄마는 아빠가 안다는 걸 모르면, 말해 줄 거야?
 
 130. FRANK: Would telling her bring him home? Or would it just make her hurt in a new place?
-    프랭크: 말하면 그 애가 집에 오니? 아니면 그 엄마가 새로운 데가 아프기만 하니?
+    프랭크: 말하면 그 애가 집에 오니? 아니면 그 엄마한테 새 상처만 하나 더 내는 거니?
 
 131. ELIAS: Right now, telling her would get the man who told me killed. And it wouldn't bring the boy one inch closer.
     일라이어스: 지금 말하면 나한테 알려 준 사람이 죽을 수도 있어. 그리고 그 애는 한 뼘도 가까워지지 않고.
@@ -456,8 +456,8 @@
 146. ELIAS: I'm sorry. I didn't mean to make you hope. I don't have news.
     일라이어스: 죄송해요. 희망을 드리려던 건 아니었어요. 소식은 없어요.
 
-147. OKSANA: You called to say you kept it. In four years, nobody has called to say that. That is not nothing.
-    옥사나: 간직하고 있다고 말하려고 전화하셨잖아요. 4년 동안 그런 말 하려고 전화한 사람은 없었어요. 그건 아무것도 아닌 게 아니에요.
+147. OKSANA: You called to say you kept it. In five years, nobody has called to say that. That is not nothing.
+    옥사나: 간직하고 있다고 말하려고 전화하셨잖아요. 5년 동안 그런 말 하려고 전화한 사람은 없었어요. 그건 별것 아닌 일이 아니에요.
 
 148. ELIAS: Ms. Hrytsenko, how does he write his name? When he signs a drawing?
     일라이어스: 흐리첸코 씨, 마크심은 자기 이름을 어떻게 써요? 그림에 서명할 때요.

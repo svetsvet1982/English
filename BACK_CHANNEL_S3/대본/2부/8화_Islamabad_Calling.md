@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 키신저의 비밀 방중 (1971년 7월) — 일라이어스가 "키신저가 배탈이 났다"고 하자 라나가 바로잡는다. 그는 아프지 않았고, 파키스탄이 '아프다'고 발표해 줬다. 라나는 이 사례로 "파키스탄은 편지를 나르고 입을 다무는 나라지만, 누가 서명했는지는 반드시 안다"고 일라이어스의 블러핑을 꺾는다.
 > - 전술 태그: [블러핑] [공갈] [비밀] [설득] [유출]
-> - 이번 화의 핵심 표현: intermediary / interests section / proof of life / "Islamabad is not unwilling." / That's interesting. / under the radar / protective detail / walk back
+> - 이번 화의 핵심 표현: intermediary / proof of life / "Islamabad is not unwilling." / That's interesting. / secure-enough line / disown / I stand corrected / headquarters agreement
 > - 복선/연결: 7화 일라이어스의 거짓말("다음 목요일까지 장교 이름")이 사실이 된다 · 캄란의 감시자들이 2/25 18:05 빅토리아 광장 접촉을 앎(출처는 7화 외출 기록부 → 피에르뤽 → 카버. 일라이어스는 모름) · 캄란의 딸 학교 앞의 차(석 달 계속, 시즌 2 연결) · 채널을 ICAO 안으로 옮기고 파리사가 문서를 나름 → 9화 평행 서한 · 피에르뤽이 카버에게 '이슬라마바드의 전화'를 팖
 
 ---
@@ -42,7 +42,7 @@
     코월스키: 오늘요? 웹사이트엔 영업일로 열흘이라던데. 손자도 그렇게 믿었고요.
 
 009. ELIAS: The website says a lot of things. It also says we're open on Fridays.
-    일라이어스: 웹사이트는 이것저것 많이 말해요. 금요일에 문 연다고도 써 있죠.
+    일라이어스: 웹사이트는 이것저것 많이 말해요. 금요일에 문 연다고도 쓰여 있죠.
 
 010. PIERRE-LUC: We are open on Fridays.
     피에르뤽: 금요일에 문 여는 거 맞잖아요.
@@ -212,8 +212,8 @@
 065. GLORIA: The bench, Elias. Who, apart from the two of you, knew about the bench?
     글로리아: 벤치요, 일라이어스. 두 사람 말고 벤치를 아는 사람이 누구였죠?
 
-066. ELIAS: Me, Kamran, you, and the sign-out sheet. I'll call Delaney's office. You call it too. Two calls make it real.
-    일라이어스: 저, 캄란, 총영사님, 그리고 외출 기록부요. 딜레이니 쪽엔 제가 전화할게요. 총영사님도 하세요. 두 통이면 진짜가 되니까.
+066. ELIAS: Just you, and the sign-out sheet. I'll call Delaney's office. You call it too. Two calls make it real.
+    일라이어스: 총영사님, 그리고 외출 기록부뿐이에요. 딜레이니 쪽엔 제가 전화할게요. 총영사님도 하세요. 두 통이면 진짜가 되니까.
 
 067. KAMRAN: You said somewhere warm. I did not expect a food court under a skyscraper.
     캄란: 따뜻한 데라더니. 고층 빌딩 밑 푸드코트일 줄은 몰랐네요.
@@ -239,7 +239,7 @@
 074. ELIAS: Since when?
     일라이어스: 언제부터요?
 
-075. KAMRAN: Monday. Then Tuesday. Today again. A grey sedan with Ontario plates, two men, engine running. My daughter is sixteen. She noticed before I did. She thinks it is romantic, like a film.
+075. KAMRAN: Monday. Then Tuesday. Today again. A gray sedan with Ontario plates, two men, engine running. My daughter is sixteen. She noticed before I did. She thinks it is romantic, like a film.
     캄란: 월요일. 그리고 화요일. 오늘 또. 온타리오 번호판 회색 세단, 남자 둘, 시동 켜 놓고. 내 딸은 열여섯 살이에요. 나보다 먼저 알아챘죠. 영화처럼 낭만적이라고 생각하더군요.
 
 076. ELIAS: Have you told her what it really is, or who might be sitting in it?
@@ -297,7 +297,7 @@
     캄란: 그럼 당신은요? 이 그림에서 당신은 어디 있어요?
 
 094. ELIAS: Outside the building. Parisa Abedi represents some of the PS752 families. She has every right to sit in those sessions. The drafts leave in her briefcase.
-    일라이어스: 건물 밖에요. 파리사 아베디는 PS752 유족 일부를 대리하잖아요. 그 회의에 앉을 권리가 충분해요. 초안은 그녀 서류 가방에 담겨 나가는 거죠.
+    일라이어스: 건물 밖에요. 파리사 아베디는 PS752 유족 일부를 대리하잖아요. 그 회의에 앉을 권리가 충분해요. 초안은 파리사 서류 가방에 담겨 나가는 거죠.
 
 095. KAMRAN: You are offering to disappear from your own idea.
     캄란: 당신 아이디어에서 당신이 사라지겠다는 거군요.
@@ -335,7 +335,7 @@
 106. ELIAS: Whatever means I wasn't here.
     일라이어스: 내가 여기 없었다는 뜻이 되는 거로.
 
-107. NOUR: Then you weren't here, and neither is she. Back room. She brought her own tea, which is an insult.
+107. NOUR: Then you weren't here, and neither was she. Back room. She brought her own tea, which is an insult.
     누르: 그럼 안 계신 거고, 그분도 안 계신 거예요. 안쪽 방. 자기 차를 가져오셨는데, 그건 모욕이에요.
 
 108. NADIA: It's not an insult, Nour, it's a medical condition. Sit, Elias. A favor for an Iranian diplomat's child. Bold.
@@ -350,7 +350,7 @@
 111. ELIAS: So you'll do it.
     일라이어스: 그럼 해 주는 거네요.
 
-112. NADIA: Partly done. A marked car has been parked across from the school since noon. The grey sedan moved half a block back. It's still there.
+112. NADIA: Partly done. A marked car has been parked across from the school since noon. The gray sedan moved half a block back. It's still there.
     나디아: 반쯤 했어요. 정오부터 경찰 표시 차량이 학교 맞은편에 서 있어요. 회색 세단은 반 블록 뒤로 물러났고요. 아직 거기 있어요.
 
 113. ELIAS: Who were they?
@@ -481,7 +481,7 @@
 - **"That's interesting."** — 같은 말, 다른 뉘앙스: 외교에서는 '심각한 의문이 있다' (127~128)
 - **be recalled vs. be collected** — 소환되다 vs. '수거되다'(강경파에게 끌려가다)(캄란) (087)
 - **a guest of the Americans** — '미국인들의 손님', 내통자라는 낙인 (087)
-- **interests section** — 이익대표부 (038~039 맥락, 7화 연결)
+- **I stand corrected.** — 제가 틀렸네요. 정정을 정중하게 받아들이는 표현 (036)
 - **headquarters agreement** — 본부 협정. 캐나다와 ICAO 사이 특권·보호 규정 (110)
 - **You lie in a way that leaves everyone a door.** — 모두에게 문을 남기는 거짓말(캄란) (097)
 - **Trusted men are never searched.** — 믿는 사람은 뒤지지 않는다(카버) (147)

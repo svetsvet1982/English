@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 2013년 오만 비밀 채널 — 라크루아가 "오만이 핵 합의를 만들었다"고 하자 일라이어스가 바로잡는다. 오만은 몇 달간 비밀 회담의 '방'을 내줬을 뿐 협상은 미국과 이란이 했고, 잠정 합의는 2013년 11월 제네바에서 여섯 강대국과 함께 서명됐다. 2009년 이라크 국경에서 체포된 미국인 등산객 3명의 보석과 귀환(2010·2011)도 오만이 주선했다. 오만 참사관은 "사진에 우리가 없어서 기뻤다"고 덧붙인다
 > - 전술 태그: [거짓말] [비밀] [설득] [공갈] [유출]
-> - 이번 화의 핵심 표현: aware of the case / continues to monitor / not in a position to object / non-paper / a constructive signal / close family ties to Canada / Oman carries messages, not promises / intermediary / Levinson Act
+> - 이번 화의 핵심 표현: aware of the case / continues to monitor / not in a position to object / non-paper / a constructive signal / close family ties to Canada / Oman carries messages. / intermediary / Levinson Act
 > - 영사 업무 장면: 필리핀 국적 입주 돌봄 노동자 B-2 신청 214(b) 거절과 재신청 안내(003~016) · 특사실의 '파일 메모' 회신 해석(019~027) · 뉘앙스 장면: "aware of the case / continues to monitor / engaged / actively engaged"(021~025), "not in a position to object" → "not opposed" → "Washington is behind this"로 부풀어 가는 '번역'(042~043, 081~083, 105~108, 132)
 > - 복선/연결: 4화 캄란의 "모두와 말하고 아무것도 기억 못 하는 사람" = 오만 · 진위 확인 질문 "몬트리올의 눈"의 첫 사용(118~120) · 피에르뤽이 특사실 전화를 받음(동선·통화 정보 판매 → 6화 카버) · 피어스의 "손잡이 없는 문" → 7화 구출 작전 검토 · 비공식 문서는 오타와 → 오만 → 테헤란(12화 무스카트 경유 석방의 길) · 로지의 모의유엔 국가·위원회는 다음 주 발표(6화)
 
@@ -204,7 +204,7 @@
 062. LACROIX: Says who?
     라크루아: 누가 그래요?
 
-063. ELIAS: A counsellor in their ICAO delegation, in the snow, last Thursday, in words he asked me to write down nowhere.
+063. ELIAS: A counselor in their ICAO delegation, in the snow, last Thursday, in words he asked me to write down nowhere.
     일라이어스: 그쪽 ICAO 대표부의 참사관이요. 지난 목요일 눈 속에서, 아무 데도 적지 말라고 한 말로요.
 
 064. LACROIX: And in return for reopening talks we've wanted since 2020, they'd do what?
@@ -235,7 +235,7 @@
     라크루아: 당연히 오만이죠. 다들 오만을 무슨 주문처럼 말해요. 오만이 핵 합의를 만들었다, 오만이 등산객을 풀어 줬다, 오만이 배관도 고쳐 줄 거다.
 
 073. ELIAS: Oman didn't make the nuclear deal. It hosted the room. In 2013, American and Iranian officials met secretly in Muscat for months. They did the negotiating. The Sultan supplied the discretion.
-    일라이어스: 오만이 핵 합의를 만든 건 아니에요. 방을 내준 거죠. 2013년에 미국과 이란 관리들이 몇 달 동안 무스카트에서 비밀리에 만났어요. 협상은 그 사람들이 했고, 술탄은 입이 무거운 걸 내줬죠.
+    일라이어스: 오만이 핵 합의를 만든 건 아니에요. 방을 내준 거죠. 2013년에 미국과 이란 관리들이 몇 달 동안 무스카트에서 비밀리에 만났어요. 협상은 그 사람들이 했고, 술탄은 비밀을 지켜 줬죠.
 
 074. LACROIX: And the deal itself?
     라크루아: 합의 자체는요?
@@ -355,7 +355,7 @@
     누르: 자타르, 아니면 치즈?
 
 113. ELIAS: Whatever means I wasn't here. Is my guest here?
-    일라이어스: 내가 여기 없었던 걸로 되는 거요. 제 손님 와 있어요?
+    일라이어스: 내가 여기 없었다는 뜻이 되는 걸로요. 제 손님 와 있어요?
 
 114. NOUR: In the back. He ordered dates and asked if my coffee had cardamom. It does now. I keep a jar for diplomats.
     누르: 뒷방에요. 대추야자를 시키고 커피에 카다멈 들어갔냐고 묻더라고요. 이제 들어가요. 외교관용으로 한 통 두거든요.
@@ -372,7 +372,7 @@
 118. ELIAS: Then I will. What did he tell you about the snow in Montreal?
     일라이어스: 그럼 묻죠. 그분이 몬트리올의 눈에 대해 뭐라고 하던가요?
 
-119. AL-RAWAS: That it is wet, grey, and sideways, that it does not fall but attacks, and that you are the only man in this city who finds it beautiful.
+119. AL-RAWAS: That it is wet, gray, and sideways, that it does not fall but attacks, and that you are the only man in this city who finds it beautiful.
     알라와스: 젖고, 잿빛이고, 옆으로 내린다고. 내리는 게 아니라 공격한다고. 그리고 이 도시에서 그 눈을 아름답다고 생각하는 남자는 당신뿐이라고요.
 
 120. ELIAS: That's him.
@@ -420,8 +420,8 @@
 134. ELIAS: Then the second time will be soon.
     일라이어스: 그럼 두 번째는 곧 듣게 되실 거예요.
 
-135. AL-RAWAS: Do. One more thing, from my colleague. He says you are still too regular. Change your coat, at least.
-    알라와스: 그러세요. 동료가 전해 달란 말이 하나 더 있어요. 당신이 아직도 너무 규칙적이래요. 코트라도 바꾸라고.
+135. AL-RAWAS: I hope so. One more thing, from my colleague. He says you are still too regular. Change your coat, at least.
+    알라와스: 그러길 바라요. 동료가 전해 달란 말이 하나 더 있어요. 당신이 아직도 너무 규칙적이래요. 코트라도 바꾸라고.
 
 136. ELIAS: Tell him I'll buy a new coat when the snow stops.
     일라이어스: 눈 그치면 새 코트 사겠다고 전해 주세요.
@@ -474,7 +474,7 @@
 
 - **aware of the case** — '사안을 인지하고 있다' = 파일은 있지만 계획은 없다 (021~023)
 - **continues to monitor / engaged / actively engaged** — 관료 문서의 관여 정도 사다리. 주시 < 관여 < 적극 관여 (024~025)
-- **not in a position to object** — '반대할 입장이 아니다'. 모르는 일에는 반대도 찬성도 하지 않겠다는 뜻 (042~043, 053, 132)
+- **not in a position to object** — '반대할 입장이 아니다'. 모르는 일에는 반대도 찬성도 하지 않겠다는 뜻 (042~043, 053, 083)
 - **aware, and not opposed** — 일라이어스가 위 문장을 '번역'해 만든 거짓말 (081, 105~108)
 - **a door with no handle** — 손잡이 없는 문 = 발로 차고 들어가는 구출 작전 (046~048)
 - **non-paper** — 비공식 문서. 레터헤드·서명·날짜가 없어 공식적으로는 존재하지 않는 외교 문서 (086~088)
@@ -484,7 +484,7 @@
 - **hostage diplomacy** — 인질 외교 (068)
 - **prisoner exchange** — 죄수 교환. "아무도 아무것도 교환하지 않는다" (100~101)
 - **Levinson Act** — 레빈슨법. 부당 구금 지정 기준이 미국 국민을 전제로 한다 (036)
-- **Oman carries messages, not promises.** — 오만의 중재 원칙 (129)
+- **Oman carries messages. Oman does not carry promises.** — 오만의 중재 원칙 (129)
 - **quick sentences said twice** — 빨리 나온 말은 사실이 됐을 때 한 번 더 들어야 믿는다(오만 참사관) (133)
 
 ## 역사 노트 (낭독하지 않음)

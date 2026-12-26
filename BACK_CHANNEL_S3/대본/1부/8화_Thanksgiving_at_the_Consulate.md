@@ -90,8 +90,8 @@
 024. ELIAS: Because arguing in public is how you lose twice. Get your coat. And bring the pie. The good one.
     일라이어스: 사람들 앞에서 따지면 두 번 지는 거거든. 외투 챙겨. 그리고 파이 가져와. 맛있는 쪽으로.
 
-025. ROSIE: Why does the empty slot in your wallet get its own pocket? I saw you touch it. Twice.
-    로지: 근데 아빠 지갑에 빈 칸은 왜 따로 있어? 아빠가 그거 만지는 거 봤어. 두 번이나.
+025. ROSIE: Why is there an empty slot in your wallet? I saw you touch it. Twice.
+    로지: 근데 아빠 지갑에 빈 칸은 왜 있어? 아빠가 그거 만지는 거 봤어. 두 번이나.
 
 026. ELIAS: Something used to live there. A postcard. I left it in Washington.
     일라이어스: 원래 거기 뭐가 있었어. 엽서 한 장. 워싱턴에 두고 왔지.
@@ -120,11 +120,11 @@
 034. ROSIE: Okay, so, number seven would like to sit at window four. Is that allowed?
     로지: 좋아, 그럼 7번 손님이 4번 창구에 앉아 보고 싶은데요. 그래도 돼요?
 
-035. ELIAS: Today it's allowed. Take my side. Applicants don't get the good chair.
+035. ELIAS: Today it's allowed. Sit on my side. Applicants don't get the good chair.
     일라이어스: 오늘은 돼. 아빠 자리에 앉아. 신청자는 좋은 의자 못 앉거든.
 
 036. ROSIE: This stamp says "Refused under 214(b)." What's 214(b)?
-    로지: 이 도장에 "214(b)에 따라 거절"이라고 써 있어. 214(b)가 뭐야?
+    로지: 이 도장에 "214(b)에 따라 거절"이라고 쓰여 있어. 214(b)가 뭐야?
 
 037. ELIAS: It's a section of immigration law. It says every visitor is presumed to want to stay in America forever, unless they can prove to me that they're going home.
     일라이어스: 이민법 조항이야. 모든 방문자는 미국에 눌러살려 한다고 일단 가정하는데, 아빠한테 집에 돌아간다는 걸 증명하면 예외라는 거지.
@@ -156,8 +156,8 @@
 046. ELIAS: I see.
     일라이어스: 그렇군요.
 
-047. GLORIA: In October we reported a nameless Brazilian no-show. Now they've sent her name. October twenty-sixth, your window.
-    글로리아: 10월엔 이름 없는 브라질인 불참자 하나로 보고했죠. 이번엔 이름을 보내왔어요. 10월 26일, 당신 창구.
+047. GLORIA: Earlier this month we reported one applicant and left out a Brazilian no-show. Now they've sent her name. October twenty-sixth, your window.
+    글로리아: 이달 초엔 신청자 한 명만 보고하고 브라질인 불참자는 뺐죠. 이번엔 이름을 보내왔어요. 10월 26일, 당신 창구.
 
 048. ELIAS: That's what the record says.
     일라이어스: 기록엔 그렇게 돼 있죠.
@@ -219,7 +219,7 @@
 067. GLORIA: Ms. Khoury. I don't remember sending you an invitation.
     글로리아: 쿠리 씨. 초대장 보낸 기억이 없는데요.
 
-068. NADIA: You sent one to the Canadian partners, and I'm the only Canadian partner who reads her mail. What exactly am I being referred?
+068. NADIA: You sent one to the Canadian partners, and I'm the only Canadian partner who reads her mail. What exactly is being referred to me?
     나디아: 캐나다 협력 기관들한테 보내셨잖아요. 저는 우편물을 읽는 유일한 캐나다 협력자고요. 정확히 뭘 저한테 이관하신다는 거죠?
 
 069. ELIAS: A list of fourteen Brazilians. Washington would like to know where one of them is.
@@ -247,7 +247,7 @@
     일라이어스: 알겠습니다. 네 줄이고, 다섯째 줄은 없습니다.
 
 077. ROSIE: Dad, you just did a thing. Like a real thing. With words.
-    로지: 아빠, 방금 뭐 한 거지. 진짜 뭔가를. 말로.
+    로지: 아빠, 방금 뭔가 했어. 진짜 뭔가를. 말로.
 
 078. ELIAS: I wrote four boring sentences. Nobody will ever read them twice.
     일라이어스: 지루한 문장 네 개 쓴 거야. 아무도 두 번은 안 읽을걸.
@@ -324,8 +324,8 @@
 102. FRANK: The principal gave us two choices. Door one: march the new kids through the front, past the signs, with police on both sides.
     프랭크: 교장 선생님이 선택지 두 개를 줬어. 첫 번째 문, 새로 오는 아이들을 경찰을 양옆에 세우고 피켓 사이로 정문으로 걷게 한다.
 
-103. ELIAS: Which turns twelve-year-olds into a news photo.
-    일라이어스: 열두 살짜리들을 뉴스 사진으로 만드는 거지.
+103. ELIAS: Which turns fourteen-year-olds into a news photo.
+    일라이어스: 열네 살짜리들을 뉴스 사진으로 만드는 거지.
 
 104. FRANK: Door two: bring the buses around back to the loading dock and slip the kids in where nobody would see them.
     프랭크: 두 번째 문, 버스를 뒤쪽 하역장으로 돌려서 아무도 못 보게 애들을 몰래 들여보낸다.
@@ -415,7 +415,7 @@
     일라이어스: 이상한 게 아빠 직업 전부야. 해 봐.
 
 133. ROSIE: When Pierre-Luc put his phone down by the poutine, it lit up. It said something in French, and then a number. Thirty-eight thousand.
-    로지: 피에르뤽 아저씨가 푸틴 옆에 휴대폰 내려놨을 때 화면이 켜졌거든. 프랑스어로 뭐라고 써 있었고, 그다음에 숫자가 있었어. 3만 8천.
+    로지: 피에르뤽 아저씨가 푸틴 옆에 휴대폰 내려놨을 때 화면이 켜졌거든. 프랑스어로 뭐라고 쓰여 있었고, 그다음에 숫자가 있었어. 3만 8천.
 
 134. ELIAS: Thirty-eight thousand what?
     일라이어스: 3만 8천 뭐?
@@ -454,7 +454,7 @@
     로지: 아빠 거 같아서. 그리고 아빠 거는 좀 비극적인 것 같았고. 근데 이제는 그 지루한 문장 네 개를 쓰는 사람이 되고 싶어.
 
 146. ELIAS: They're only boring if you do them right.
-    일라이어스: 제대로 쓰면 지루한 거야. 그게 핵심이고.
+    일라이어스: 지루한 건 제대로 썼을 때뿐이야.
 
 147. ROSIE: Your phone's buzzing. Is it the café again?
     로지: 아빠 휴대폰 울린다. 또 그 카페야?

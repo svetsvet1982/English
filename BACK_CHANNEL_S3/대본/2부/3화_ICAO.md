@@ -12,7 +12,7 @@
 > - 전술 태그: [블러핑] [설득] [비밀] [배신]
 > - 이번 화의 핵심 표현: We are studying the matter. / I'm not saying no. / ex gratia / intermediary / machine-readable zone / crew visa (C1/D) / Money has no grammar. / Officially, we have never met. Unofficially, you are late.
 > - 영사 업무 장면: PS752 승무원의 옛 동료가 신청한 C1/D 승무원 비자 승인(001~008) · ICAO 여권 표준(9303 문서)을 명분으로 리셉션 참석 · 뉘앙스 장면: "We are studying the matter"가 캄란(열린 사무실/외투 보관대 앞)과 모흐세니에게서 각각 다른 뜻(059~073, 110~112), 글로리아의 "I'm not saying no"(021~027)
-> - 복선/연결: 시즌 2 진위 확인 질문 "몬트리올의 눈"의 기원(셔브룩 거리 호텔 앞, "Wet, grey, and sideways") · "Unofficially, you are late"(일라이어스는 40분 일찍 옴) · 캄란의 "6주 뒤에 진짜를 가져오라"(시즌 2 "몬트리올에선 '검토하겠다'가 6주 뒤의 예스") · 다리우시가 1월 20일 209구역에서 혁명수비대 2-A구역으로 이감 · 캄란의 열여섯 살 딸 · 피에르뤽이 동선을 '로웰'에게 팖(크리스마스에도 '도움'을 줌) → 2부 10화 레나 기사, 12화 출입 기록
+> - 복선/연결: 시즌 2 진위 확인 질문 "몬트리올의 눈"의 기원(셔브룩 거리 호텔 앞, "Wet, gray, and sideways") · "Unofficially, you are late"(일라이어스는 40분 일찍 옴) · 캄란의 "6주 뒤에 진짜를 가져오라"(시즌 2 "몬트리올에선 '검토하겠다'가 6주 뒤의 예스") · 다리우시가 1월 20일 209구역에서 혁명수비대 2-A구역으로 이감 · 캄란의 열여섯 살 딸 · 피에르뤽이 동선을 '로웰'에게 팖(크리스마스에도 '도움'을 줌) → 2부 10화 레나 기사, 12화 출입 기록
 
 ---
 
@@ -91,7 +91,7 @@
     일라이어스: 그 사람이 여권 얘기를 하고 싶어 하면요?
 
 025. GLORIA: Then it's a long conversation about passports. And I want the readout first.
-    글로리아: 그럼 여권에 관한 긴 대화가 되는 거고요. readout은 내가 먼저 받아야겠어요.
+    글로리아: 그럼 여권에 관한 긴 대화가 되는 거고요. 결과 보고는 내가 먼저 받아야겠어요.
 
 026. ELIAS: Nadia's asked for hers first.
     일라이어스: 나디아는 자기가 먼저 받겠다고 했는데요.
@@ -150,7 +150,7 @@
 044. ELIAS: Elias Grant. Consular section, U.S. Consulate General. I'm here about passports.
     일라이어스: 일라이어스 그랜트입니다. 미국 총영사관 영사과요. 여권 때문에 왔습니다.
 
-045. KAMRAN: Kamran Tehrani. Counsellor, Permanent Delegation of the Islamic Republic of Iran. I am here about aviation. We will both pretend for at least five minutes.
+045. KAMRAN: Kamran Tehrani. Counselor, Permanent Delegation of the Islamic Republic of Iran. I am here about aviation. We will both pretend for at least five minutes.
     캄란: 캄란 테헤라니입니다. 이란 이슬람 공화국 상주 대표부 참사관이죠. 전 항공 때문에 왔습니다. 우리 둘 다 최소 5분은 그런 척하겠죠.
 
 046. ELIAS: What makes you think I'm pretending?
@@ -178,7 +178,7 @@
     캄란: 그건 여권이 아니군요.
 
 054. ELIAS: Her brother's is. A U.S. green card, actually. It's sitting in a drawer in Ward 209, along with the man who owns it.
-    일라이어스: 그녀 오빠 건 여권 얘기예요. 사실은 미국 영주권이지만요. 그 주인과 함께 209구역 어느 서랍에 들어가 있죠.
+    일라이어스: 그분 오빠 건 여권이죠. 사실은 미국 영주권이지만요. 그 주인과 함께 209구역 어느 서랍에 들어가 있죠.
 
 055. KAMRAN: You understand that I cannot discuss an Iranian citizen's legal matters with an American official. My government does not recognize your interest in him at all, and neither, tonight, do I.
     캄란: 이란 시민의 법적 문제를 미국 관리와 논의할 수 없다는 건 아시겠죠. 우리 정부는 그에 대한 미국의 이해관계를 전혀 인정하지 않습니다. 오늘 밤만큼은 저도 그렇고요.
@@ -256,7 +256,7 @@
     캄란: 그 얘길 했군요.
 
 080. ELIAS: She said it was the closest thing to an apology she's ever had.
-    일라이어스: 그녀가 받아 본 것 중 사과에 제일 가까웠다고 하더군요.
+    일라이어스: 본인이 받아 본 것 중 사과에 제일 가까웠다고 하더군요.
 
 081. KAMRAN: Then she should lower her expectations. A condolence is not an apology. My government has explained this to her many times.
     캄란: 그럼 기대치를 낮추셔야겠군요. 조의는 사과가 아닙니다. 우리 정부가 그분께 여러 번 설명했죠.
@@ -378,10 +378,10 @@
 120. KAMRAN: My driver waits in front of this hotel. Nobody from the delegation walks up here. They take taxis to go two blocks.
     캄란: 제 운전기사는 이 호텔 앞에서 기다립니다. 대표부 사람은 아무도 여기까지 걸어 올라오지 않아요. 두 블록 가는 데도 택시를 타니까요.
 
-121. ELIAS: You said you'd never liked the snow here once.
+121. ELIAS: You said you'd never once liked the snow here.
     일라이어스: 여기 눈이 한 번도 좋았던 적이 없다고 하셨죠.
 
-122. KAMRAN: Look at it. Wet, grey, and sideways. It does not fall, it attacks. In Tehran, snow at least has the decency to come down from the mountains.
+122. KAMRAN: Look at it. Wet, gray, and sideways. It does not fall, it attacks. In Tehran, snow at least has the decency to come down from the mountains.
     캄란: 보세요. 축축하고, 잿빛이고, 옆으로 들이칩니다. 내리는 게 아니라 공격하죠. 테헤란에선 눈이 최소한 예의 바르게 산에서 내려옵니다.
 
 123. ELIAS: I'll remember that.
@@ -397,9 +397,9 @@
     캄란: 모두가 모두를 지켜보는 대표부에서 일하니까요. 별걸 다 대비합니다. 놀라는 것보다 싸게 먹히거든요.
 
 127. ELIAS: Mr. Tehrani, why did you say it to her? In that hallway?
-    일라이어스: 테헤라니 씨, 그녀한테는 왜 그 말을 하셨어요? 그 복도에서요.
+    일라이어스: 테헤라니 씨, 그분한테는 왜 그 말을 하셨어요? 그 복도에서요.
 
-128. KAMRAN: Because I have a daughter who flies home every summer on airplanes exactly like that one, and I am a father before I am a counsellor. That is all I will say about it.
+128. KAMRAN: Because I have a daughter who flies home every summer on airplanes exactly like that one, and I am a father before I am a counselor. That is all I will say about it.
     캄란: 저에게도 매년 여름 바로 그런 비행기를 타고 집에 가는 딸이 있으니까요. 전 참사관이기 전에 아버지입니다. 그 얘긴 여기까지만 하겠습니다.
 
 129. ELIAS: Thank you.
@@ -427,9 +427,9 @@
     피에르뤽: 본 뉘, 보스. 미끄러지지 마세요.
 
 137. CARVER: Pierre-Luc. You said nine. It's nine-twenty. I was starting to worry.
-    카버: 피에르뤽 씨. 9시라고 했잖아요. 지금 9시 20분이에요. 걱정하기 시작했답니다.
+    카버: 피에르뤽 씨. 9시라고 했잖아요. 지금 9시 20분이에요. 걱정되던 참이었어요.
 
-138. PIERRE-LUC: Sorry, Mr. Lowell. He just called. He cancelled the car. He left at about eight-fifty and walked up to Sherbrooke.
+138. PIERRE-LUC: Sorry, Mr. Lowell. He just called. He canceled the car. He left at about eight-fifty and walked up to Sherbrooke.
     피에르뤽: 죄송해요, 로웰 씨. 방금 전화가 왔어요. 차를 취소했어요. 8시 50분쯤 나와서 셔브룩까지 걸어 올라갔대요.
 
 139. CARVER: Alone?
@@ -473,7 +473,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **crew visa (C1/D)** — 항공기·선박 승무원용 통과·승무원 비자 (001, 008)
-- **machine-readable zone** — 여권 사진면 아래 기계가 읽는 두 줄의 문자 영역(ICAO 9303 문서 표준) (018, 038, 069)
+- **machine-readable zone** — 여권 사진면 아래 기계가 읽는 두 줄의 문자 영역(ICAO 9303 문서 표준) (038, 069)
 - **I'm not saying no.** — '안 된다는 게 아니다'≠'된다'. 책임을 남기지 않는 허락 (021, 027)
 - **correct and minimal** — '정확하게, 최소한으로'. 관계가 나쁜 나라 외교관과의 접촉 지침 (037)
 - **Officially, we have never met. Unofficially, you are late.** — 캄란의 말버릇 (041)
@@ -484,7 +484,7 @@
 - **express regret** — 유감 표명. 사과(apologize)와 달리 책임 주체를 밝히지 않는다 (092)
 - **Money has no grammar.** — 돈에는 주어가 없다. 사과에는 책임지는 주어가 있다 (094)
 - **with a better title and a worse tie** — 직함은 그럴듯하고 넥타이는 형편없는 '진짜 공식 특사'에 대한 농담 (098)
-- **Wet, grey, and sideways.** — 몬트리올 눈에 대한 캄란의 불평. 훗날의 진위 확인 질문 (122~124)
+- **Wet, gray, and sideways.** — 몬트리올 눈에 대한 캄란의 불평. 훗날의 진위 확인 질문 (122~124)
 - **my principals** — 카버가 고용주를 부르는 말 (147)
 
 ## 역사 노트 (낭독하지 않음)

@@ -237,8 +237,8 @@
 073. ELIAS: The carrying was the hard part. The second was always going to be easy.
     일라이어스: 들고 다니는 게 어려운 부분이었어요. 1초는 원래 쉬운 거였고요.
 
-074. IRYNA: Mr. Lukin, I want to tell you something. We had a hundred and sixty of these names. Fifty-four of them are new to us. Fifty-four families who did not know where to look.
-    이리나: 루킨 씨, 말씀드리고 싶은 게 있어요. 우리한테는 이 이름 중 160개가 있었어요. 54명은 처음 보는 이름이에요. 어디를 찾아봐야 할지 몰랐던 54가족이에요.
+074. IRYNA: Mr. Lukin, I want to tell you something. We had a hundred and sixty of these names. The other fifty-four are new to us. Fifty-four families who did not know where to look.
+    이리나: 루킨 씨, 말씀드리고 싶은 게 있어요. 우리한테는 이 이름 중 160개가 있었어요. 나머지 54명은 처음 보는 이름이에요. 어디를 찾아봐야 할지 몰랐던 54가족이에요.
 
 075. LUKIN: I am not a good man, madame. I was a clerk who read what he was told to read.
     루킨: 저는 좋은 사람이 아니에요, 부인. 읽으라는 걸 읽던 사무원이었을 뿐이에요.
@@ -331,7 +331,7 @@
     카버: 그럼 9시엔요?
 
 105. PIERRE-LUC: I was downstairs. Marisol had a wedding and two lost passports.
-    피에르뤽: 전 아래층에 있었어요. 마리솔 과장님한테 결혼식 하나에 잃어버린 여권 두 개가 있었어요.
+    피에르뤽: 전 아래층에 있었어요. 마리솔 과장님이 결혼식 건 하나에 여권 분실 두 건까지 붙들고 있었거든요.
 
 106. CARVER: You see? That's what an hour is worth. My buyer called me at ten-fifteen. He's no longer interested. He used a word I won't repeat in a Canadian car.
     카버: 봐요. 한 시간의 값이 그거예요. 10시 15분에 구매자가 전화했어요. 더는 관심 없대요. 캐나다 차 안에서 반복하고 싶지 않은 단어를 쓰더군요.
@@ -400,7 +400,7 @@
     글로리아: 지금 묻는 건, 당신이 이 건물 안 누구에게도 말하지 않은 덕분에 오늘이 더 안전했느냐는 거예요.
 
 128. ELIAS: Today was safe because nobody in this building knew. Including you, until now.
-    일라이어스: 오늘이 안전했던 건 이 건물 안에 아무도 몰랐기 때문이에요. 지금까지는 총영사님도요.
+    일라이어스: 오늘이 안전했던 건 이 건물 안의 누구도 몰랐기 때문이에요. 지금까지는 총영사님도요.
 
 129. GLORIA: I'll take that as a compliment and a warning. Washington will remember that a visa officer embarrassed it in front of the Red Cross.
     글로리아: 칭찬이자 경고로 받아들이죠. 워싱턴은 비자 담당관 하나가 적십자 앞에서 자기를 망신 줬다는 걸 기억할 거예요.
@@ -445,7 +445,7 @@
     프랭크: 아들. 마침내 등사기로 뭘 찍어 낸 사람 목소리네.
 
 143. ELIAS: Three copies, Dad. Three mailboxes. Same second.
-    일라이어스: 세 부요, 아빠. 우편함 세 개. 같은 초에.
+    일라이어스: 세 부야, 아빠. 우편함 세 개. 같은 초에.
 
 144. FRANK: Only three? In 1979 I did three hundred.
     프랭크: 겨우 세 부? 1979년에 난 300부 했다.

@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 로버트 레빈슨 실종 (2007) 과 레빈슨법 (2020) — 파리사가 "이란이 간첩으로 오해한 은퇴 사업가"라고 하자 일라이어스가 전직 FBI 요원이었고 CIA 분석관들의 비공식 의뢰로 키시섬에 갔다는 사실(2013년 보도)로 바로잡는다. 이어 둘은 그의 이름을 딴 법의 '부당 구금' 지표를 한 줄씩 읽으며 다리우시가 빠지는 틈과 들어갈 틈을 찾는다
 > - 전술 태그: [설득] [거짓말] [공갈] [비밀]
-> - 이번 화의 핵심 표현: wrongfully detained / Levinson Act / "may" vs. "shall" / We're tracking the case. / I'm not in a position to characterize it that way. / intermediary / persona non grata / headquarters agreement
+> - 이번 화의 핵심 표현: wrongfully detained / credible information / "may" vs. "shall" / We're tracking the case. / I'm not in a position to characterize it that way. / off the books / persona non grata / headquarters agreement
 > - 영사 업무 장면: 레빈슨법 부당 구금 지표 검토 · 가족 제출용 '지정 건의서' 구상 · 인질 특사실 당직 전화(일라이어스가 공관 대표인 척) · 뉘앙스 장면: "may" vs "shall"과 "inshallah"/"under review"(032~036), "We're tracking the case"(059~065)
 > - 복선/연결: 1화 파일 메모 · 파리사가 2023년 ICAO 복도에서 들은 캄란의 조의("Tasliat arz mikonam") → 3화 첫 접촉 · 나디아의 조건(ICAO 접촉 전후 readout은 나디아 먼저) · 유족 모임 지하실의 정보가 "목요일에서 월요일" 사이 테헤란에 감 · 피에르뤽이 ICAO 리셉션 참석 등록과 차량을 맡으며 시간을 캐물음(2부 동선 판매 복선)
 
@@ -57,8 +57,8 @@
 013. PARISA: So he was a spy.
     파리사: 그럼 간첩이었네요.
 
-014. ELIAS: He was a fifty-nine-year-old man with diabetes, working off the books. A proof-of-life video came in 2010. Photos in an orange jumpsuit in 2011. Then nothing.
-    일라이어스: 당뇨를 앓던 쉰아홉 살 남자가 장부 밖에서 일한 거죠. 2010년에 생존 증명 영상이 왔고, 2011년엔 주황색 죄수복 사진이 왔어요. 그리고 아무것도 없었어요.
+014. ELIAS: He was a fifty-eight-year-old man with diabetes, working off the books. A proof-of-life video came in 2010. Photos in an orange jumpsuit in 2011. Then nothing.
+    일라이어스: 당뇨를 앓던 쉰여덟 살 남자가 장부 밖에서 일한 거죠. 2010년에 생존 증명 영상이 왔고, 2011년엔 주황색 죄수복 사진이 왔어요. 그리고 아무것도 없었어요.
 
 015. PARISA: And in 2020 the government told his family he had probably died in custody.
     파리사: 그리고 2020년에 정부가 가족한테 그가 구금 중에 숨졌을 가능성이 높다고 알렸죠.
@@ -78,7 +78,7 @@
 020. ELIAS: That's a lot of yellow.
     일라이어스: 노란색이 많네요.
 
-021. PARISA: Credible information that he's innocent. His employer, his bridges, his tax returns, his ten days at a hospital bed.
+021. PARISA: Credible information that he's innocent. His employer, his bridges, his tax returns, his ten days at a hospital bedside.
     파리사: 무고하다는 신빙성 있는 정보. 회사, 그가 지은 다리, 납세 기록, 병상 곁에서 보낸 열흘.
 
 022. ELIAS: Fine.
@@ -253,7 +253,7 @@
     브레너: 보통은 한 달 안에 값이 테이블에 올라와요. 이번엔 아무것도 없어요. 테헤란에서 아무도 결정을 못 했거나, 아니면 맞는 구매자를 기다리는 거죠.
 
 079. ELIAS: Thank you. You've been more helpful than you were supposed to be.
-    일라이어스: 고마워요. 원래 도와주셔야 할 것보다 더 도와주셨네요.
+    일라이어스: 고마워요. 원래 도와주셔도 되는 것보다 더 도와주셨네요.
 
 080. BRENNER: Sir, for the record, I can't confirm that Montreal called.
     브레너: 기록상으로는, 몬트리올이 전화했다고 확인해 드릴 수 없습니다.
@@ -306,7 +306,7 @@
 096. PARISA: Every time the Council discusses 752. I sit in the gallery when there is one, and in the hallway when there isn't.
     파리사: 이사회가 752편을 논의할 때마다요. 방청석이 있으면 방청석에, 없으면 복도에 앉아요.
 
-097. PARISA: In 2023, after a Council session, one of them passed me in that hallway. A counsellor. Grey suit, reading glasses on a cord, the face of a man who'd sat through four hours of lies.
+097. PARISA: In 2023, after a Council session, one of them passed me in that hallway. A counselor. Gray suit, reading glasses on a cord, the face of a man who'd sat through four hours of lies.
     파리사: 2023년에, 이사회 회의가 끝난 뒤 그중 한 사람이 그 복도에서 제 옆을 지나갔어요. 참사관이요. 회색 양복에 줄 달린 돋보기안경, 네 시간 동안 거짓말을 듣고 나온 사람의 얼굴이었죠.
 
 098. PARISA: He stopped, and without looking at me he said in Persian, "Tasliat arz mikonam." My condolences. Then he kept walking.
@@ -352,7 +352,7 @@
     일라이어스: 내가 여기 없었다는 뜻이 되는 걸로요. 누르, 내 자리에서 왜 벌써 치즈 냄새가 나요?
 
 112. NOUR: Because the lady from Ottawa is sitting at it. She says it's a holiday for Americans, not for her.
-    누르: 오타와 아가씨가 앉아 있으니까. 미국 사람들 휴일이지 자기 휴일은 아니래요.
+    누르: 오타와 아가씨가 앉아 있으니까요. 미국 사람들 휴일이지 자기 휴일은 아니래요.
 
 113. NADIA: Happy Martin Luther King Day, Elias. Sit down. You've had a busy morning on Côte-des-Neiges.
     나디아: 마틴 루서 킹 데이 축하해요, 일라이어스. 앉아요. 코트데네주에서 바쁜 아침을 보냈더군요.
@@ -361,7 +361,7 @@
     일라이어스: 미행했군요.
 
 115. NADIA: I followed her. I've followed Parisa Abedi on and off for three years. Not because she's a threat. Because she's a target.
-    나디아: 그녀를 미행한 거예요. 파리사 아베디는 3년째 띄엄띄엄 따라다녀요. 위협이라서가 아니라, 표적이라서요.
+    나디아: 그 사람을 미행한 거예요. 파리사 아베디는 3년째 띄엄띄엄 따라다녀요. 위협이라서가 아니라, 표적이라서요.
 
 116. ELIAS: The phone calls at night.
     일라이어스: 밤마다 오는 전화.
@@ -370,7 +370,7 @@
     나디아: 그것 말고도요. 테헤란은 752편 유족들을 아주 꼼꼼히 지켜봐요. 카메라 앞에서 말하는 사람들은 더 꼼꼼히요.
 
 118. ELIAS: She thinks someone in the families' meetings reports to Tehran.
-    일라이어스: 그녀는 유족 모임 안에 테헤란에 보고하는 사람이 있다고 생각해요.
+    일라이어스: 파리사 씨는 유족 모임 안에 테헤란에 보고하는 사람이 있다고 생각해요.
 
 119. NADIA: She's right. I can't tell you who it is, and I won't. But I can tell you that whatever is said in that basement on a Thursday night is sitting on a desk in Tehran by Monday.
     나디아: 맞아요. 누군지는 말 못 하고, 말하지도 않을 거예요. 하지만 목요일 밤에 그 지하실에서 나온 말은 월요일이면 테헤란의 어느 책상 위에 올라가 있다는 건 말해 줄 수 있어요.
@@ -382,10 +382,10 @@
     나디아: 알고 있는 정보원은 선물이에요, 일라이어스. 잡아들이면 한 달 안에 내가 모르는 정보원으로 바뀌고, 그럼 깜깜한 데 앉아 있는 건 내가 되죠.
 
 122. ELIAS: Her brother is in Evin because of what was said in that basement.
-    일라이어스: 그녀의 오빠는 그 지하실에서 나온 말 때문에 에빈에 있는 거예요.
+    일라이어스: 파리사 씨 오빠는 그 지하실에서 나온 말 때문에 에빈에 있는 거예요.
 
 123. NADIA: Her brother is in Evin because of a war. The basement just told them which brother.
-    나디아: 그녀의 오빠는 전쟁 때문에 에빈에 있는 거예요. 지하실은 그저 어느 집 오빠인지 알려 줬을 뿐이고요.
+    나디아: 그 오빠는 전쟁 때문에 에빈에 있는 거예요. 지하실은 그저 어느 집 오빠인지 알려 줬을 뿐이고요.
 
 124. ELIAS: You didn't come here to give me a lecture on sources.
     일라이어스: 정보원 강의를 하러 오신 건 아니겠죠.
@@ -403,7 +403,7 @@
     일라이어스: 둘 다 맞혀 볼게요.
 
 129. NADIA: Version one: a consular officer exchanged pleasantries at a reception. Version two: an unaccredited American opened a back channel to Tehran in our city, and we had to ask him to leave.
-    나디아: 첫 번째 버전, 영사 담당관이 리셉션에서 인사를 나눴다. 두 번째 버전, 아무 직함도 없는 미국인이 우리 도시에서 테헤란과 뒷채널을 열었고, 우리는 그에게 떠나 달라고 해야 했다.
+    나디아: 첫 번째 버전, 영사 담당관이 리셉션에서 인사를 나눴다. 두 번째 버전, 자격도 없는 미국인이 우리 도시에서 테헤란과 뒷채널을 열었고, 우리는 그에게 떠나 달라고 해야 했다.
 
 130. ELIAS: Persona non grata. For me, not for him.
     일라이어스: 기피 인물 지정. 그 사람이 아니라 제가요.
@@ -415,7 +415,7 @@
     일라이어스: 그럼 첫 번째 버전의 값은요?
 
 133. NADIA: A readout. To me, every time. Before your consul general gets one, and long before Washington does.
-    나디아: readout이요. 매번 나한테. 총영사보다 먼저, 그리고 워싱턴보다는 한참 먼저.
+    나디아: 결과 보고요. 매번 나한테. 총영사보다 먼저, 그리고 워싱턴보다는 한참 먼저.
 
 134. ELIAS: Is there even a reception?
     일라이어스: 리셉션이 있기는 해요?

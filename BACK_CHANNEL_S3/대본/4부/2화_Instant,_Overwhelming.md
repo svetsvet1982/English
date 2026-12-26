@@ -10,7 +10,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 웹스터–애시버턴 교섭(1841~42)과 캐롤라인 기준 — 일라이어스가 1841년 웹스터의 문장("instant, overwhelming, leaving no choice of means, and no moment for deliberation")을 외워 글로리아와 나디아 앞에서 읊고, 이틀 넘게 배를 추적했다면 '숙고할 시간이 없었다'는 말은 성립하지 않는다고 설득한다. 1842년 애시버턴이 "즉시 해명과 사과가 없었던 것이 유감"이라고 쓴 '사과하지 않은 사과'로 regret/apologize의 차이를 짚는다
 > - 전술 태그: [설득] [비밀] [유출] [공갈] [블러핑]
-> - 이번 화의 핵심 표현: the Caroline test / instant, overwhelming, leaving no choice of means, and no moment for deliberation / imminence / self-defense / regrets … and maintains / pattern of life / AIS gap / commission of inquiry / plausible deniability
+> - 이번 화의 핵심 표현: the Caroline test / instant, overwhelming, leaving no choice of means, and no moment for deliberation / nothing unreasonable or excessive / self-defense / regrets … and maintains / pattern of life / AIS gap / commission of inquiry / plausible deniability
 > - 영사 업무 장면: 해양학 박사과정생의 J-1(교환 방문자) 인터뷰와 DS-2019 확인(003~030) · 뉘앙스 장면: 미국의 "The United States regrets any loss of innocent life"를 두고 나디아가 "regrets(유감)… and maintains(입장 유지)"의 두 반쪽을 풀고(앞은 유족용, 뒤는 변호사용 — regret/sorry/apologize의 본격 구분은 7화), 일라이어스가 1842년 애시버턴의 문장으로 받는다(054~059). 밤에 줄리아가 법정에서 "I regret"과 "I'm responsible"의 값을 덧붙인다(140~142)
 > - 복선/연결: 1화 로사의 "과부가 되려면 누군가 인정해 줘야 한다"(라디오캐나다 → 하원 질의) · 1화 피에르뤽이 전달한 'CAN' 한 줄이 동맹국 요약 문서에 'CAN national aboard'로 남아 오타와에 샜다 → 일라이어스는 쏟아진 커피를 떠올리지만 말하지 않는다(4부 6화 자백) · 카버의 "회사가 아주 빨리 아주 작아져야 할 수도"(4부 10화 블루워터 4시간 폐업) · 캐나다의 카리브 작전(CARIBBE) 정보 공유 중단 카드 · 세 번째 문의 씨앗: 캐나다가 미국에 '미국이 쓴 기준'으로 묻는다(4부 7화 합동 조사위원회 제안)
 
@@ -234,7 +234,7 @@
 072. ELIAS: My father made me. I was fourteen. He said I'd need it someday, and I said nobody ever needs a sentence from 1841.
     일라이어스: 아버지가 시켰어요. 열네 살 때요. 언젠가 필요할 거라고 하셨고, 저는 1841년 문장이 필요한 사람은 없다고 했죠.
 
-073. NADIA: And he also said the action must be nothing unreasonable or excessive. We teach it in Ottawa too. It's the Caroline test.
+073. NADIA: And he also said the action must involve nothing unreasonable or excessive. We teach it in Ottawa too. It's the Caroline test.
     나디아: 그리고 그 행동이 비합리적이거나 과도해선 안 된다는 말도 했죠. 오타와에서도 가르쳐요. 캐롤라인 기준이요.
 
 074. ELIAS: Then apply it. "Instant"? They watched that boat for fifty-one hours. "No moment for deliberation"? They had fifty-one of them, and one line saying a Canadian was aboard.
@@ -283,7 +283,7 @@
     레나: 그랜트 씨. 레나 보스예요. 질의응답 시간 보고 있어요?
 
 089. ELIAS: The break room TV has no sound. The prime minister looks unhappy in two languages.
-    일라이어스: 휴게실 텔레비전이 소리가 안 나와요. 총리가 두 개 언어로 불행해 보이네요.
+    일라이어스: 휴게실 텔레비전이 소리가 안 나와요. 총리가 두 언어로 불행해 보이네요.
 
 090. LENA: An opposition MP just read a sentence from Rosa Arias's radio interview. "To become a widow, I need someone to admit it." The whole House went quiet.
     레나: 방금 야당 의원이 로사 아리아스의 라디오 인터뷰에서 한 문장을 읽었어요. "과부가 되려면 누군가 인정해 줘야 한다." 하원 전체가 조용해졌어요.
@@ -342,7 +342,7 @@
 108. PIERRE-LUC: Like what? It's my mother. She gets angry at Question Period and calls me.
     피에르뤽: 어떻게요? 엄마예요. 질의응답 시간 보면서 화가 나면 저한테 전화해요.
 
-109. ELIAS: Pierre-Luc. If you ever have something to tell someone with a badge, the woman downstairs in the grey suit has one.
+109. ELIAS: Pierre-Luc. If you ever have something to tell someone with a badge, the woman downstairs in the gray suit has one.
     일라이어스: 피에르뤽. 혹시라도 배지 단 사람한테 할 말이 생기면, 아래층에 회색 정장 입은 그 여자가 배지가 있어.
 
 110. PIERRE-LUC: Ms. Khoury? Why would I need Ms. Khoury? I'm going to call my mother back.

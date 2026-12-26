@@ -10,8 +10,8 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 펜타곤 페이퍼 보도 (1971) — 레나가 "정부는 사람이 죽는다고 했지만 대법원은 6 대 3으로 보도를 허용했다"며 기사를 정당화하자, 일라이어스는 엘스버그조차 협상을 다룬 네 권은 넘기지 않았다는 사실로 반박한다. 프랭크는 <타임스>가 몇 주 동안 무엇을 뺄지 다퉜고, 그들이 실은 것은 '역사'였지 '진행 중인 목요일 오후'가 아니었다고 짚으며 "신문이 아니라 그 손을 찾으라"고 한다
 > - 전술 태그: [유출] [배신] [블러핑] [설득] [거짓말]
-> - 이번 화의 핵심 표현: byline / on the record / welfare-and-whereabouts request / protecting power / not aware of any authorized contact / consultations / hostage diplomacy / That's interesting. / not in a position to
-> - 영사 업무 장면: 파리사가 번호표 7번으로 4번 창구에 와서 스위스(이익대표국) 경유 복지·소재 확인 요청서를 공식 접수(056~066) · 뉘앙스 장면: 국무부 브리핑 문장 "not aware of any authorized contact"는 부인이 아니라 '열어 둔 문'(072~075) · 같은 "not in a position to"가 글로리아에겐 '못 한다', 딜레이니에겐 '안 한다'(084~085) · 이란 외무부의 '협의(consultations)'는 '가방이 든 단어'(092~093) · "That's interesting"(038~040)
+> - 이번 화의 핵심 표현: byline / on the record / welfare-and-whereabouts request / protecting power / not aware of any authorized contact / consultations / leverage / That's interesting. / not in a position to
+> - 영사 업무 장면: 파리사가 번호표 7번으로 4번 창구에 와서 스위스(이익보호국) 경유 복지·소재 확인 요청서를 공식 접수(056~066) · 뉘앙스 장면: 국무부 브리핑 문장 "not aware of any authorized contact"는 부인이 아니라 '열어 둔 문'(072~075) · 같은 "not in a position to"가 글로리아에겐 '못 한다', 딜레이니에겐 '안 한다'(084~085) · 이란 외무부의 '협의(consultations)'는 '가방이 든 단어'(092~093) · "That's interesting"(038~040)
 > - 복선/연결: 4화 피에르뤽이 본 ICAO 방문증과 '치과' 일정, 7화 외출 서명부 → 기사 속 '5시 40분 서명, 6시 5분 빅토리아 광장 벤치, 치과로 기재' · 피에르뤽의 "개찰구는 모든 사람을 본다"(→12화 나디아의 개찰구 기록) · 9화 평행 서한은 무스카트 금고에 서명 없이 보관 · 캄란 귀국 명령 3월 28일(일) 이스탄불 경유 → 11화 · 7화 '지도 든 사람들'의 구출 옵션이 월요일 안건에 복귀 · (시청자만) 카버가 확전 쪽 고객에게 보고, 피에르뤽에게 또 한 번 현금 봉투('지난번 그 자리', CAD 38,000 빚은 이미 1월에 청산)
 
 ---
@@ -39,7 +39,7 @@
 007. ELIAS: Does she name him?
     일라이어스: 그 사람 이름도 썼어요?
 
-008. GLORIA: She calls him a counsellor. There are two, and one is seventy-three. Tehran can count.
+008. GLORIA: She calls him a counselor. There are two, and one is seventy-three. Tehran can count.
     글로리아: '참사관'이라고만 썼어요. 참사관이 둘인데 한 명은 일흔셋이에요. 테헤란도 셀 줄은 알죠.
 
 009. ELIAS: Read me the part you don't want to read me.
@@ -61,9 +61,9 @@
     글로리아: 천천히 다시 말해 봐요. 워싱턴에 그대로 전해야 할 테니까.
 
 015. ELIAS: Whoever gave her this wasn't watching the Iranians. They were watching me, from our lobby.
-    일라이어스: 그녀한테 이걸 준 사람은 이란 사람들을 지켜본 게 아니에요. 나를 지켜봤어요. 우리 로비에서부터.
+    일라이어스: 레나한테 이걸 준 사람은 이란 사람들을 지켜본 게 아니에요. 나를 지켜봤어요. 우리 로비에서부터.
 
-016. GLORIA: There's a photograph too. You and a man in a grey coat on a bench, in the snow. His face is blurred. Yours isn't.
+016. GLORIA: There's a photograph too. You and a man in a gray coat on a bench, in the snow. His face is blurred. Yours isn't.
     글로리아: 사진도 있어요. 당신이랑 회색 코트 입은 남자가 눈 속 벤치에 앉아 있는 사진. 그 사람 얼굴은 흐리게 처리했고, 당신 얼굴은 안 했어요.
 
 017. GLORIA: And a café two blocks away, "where a Lebanese owner serves the American the usual."
@@ -193,7 +193,7 @@
     일라이어스: 스위스가 전달할 거고, 테헤란은 늘 하던 말을 하겠죠.
 
 059. PARISA: That Dariush is Iranian, that Iran doesn't recognize anything else, and that a protecting power has no standing for a man with a green card.
-    파리사: 다리우시는 이란인이고, 이란은 다른 건 인정하지 않으며, 영주권자에 대해선 이익대표국이 나설 자격이 없다.
+    파리사: 다리우시는 이란인이고, 이란은 다른 건 인정하지 않으며, 영주권자에 대해선 이익보호국이 나설 자격이 없다.
 
 060. ELIAS: Word for word. You've read their notes.
     일라이어스: 토씨 하나 안 틀리네요. 그쪽 공한을 읽어 보셨군요.
@@ -208,7 +208,7 @@
     파리사: 지난 일요일이요. 어머니랑 90초. 몬트리올에 눈이 그쳤냐고 물었대요. 그래서 아직 생각은 하게 해 주는구나 알았죠.
 
 064. ELIAS: I didn't give her anything, Ms. Abedi.
-    일라이어스: 저는 그녀에게 아무것도 안 줬어요, 아베디 씨.
+    일라이어스: 저는 레나한테 아무것도 안 줬어요, 아베디 씨.
 
 065. PARISA: Somebody gave her your Thursdays. Either you're careless or you're useful to someone. I can't decide which frightens me more.
     파리사: 누군가 당신의 목요일들을 줬어요. 당신이 부주의하거나, 누군가한테 쓸모가 있거나. 어느 쪽이 더 무서운지 모르겠네요.
@@ -238,7 +238,7 @@
     일라이어스: "승인된 접촉에 대해 알지 못한다." "접촉이 없었다"가 아니고.
 
 074. GLORIA: For the record, Mr. Delaney, "not aware" isn't a denial. It's a door you leave open in case you need to walk back through it later.
-    글로리아: 기록을 위해 말하자면, 딜레이니 씨, '알지 못한다'는 부인이 아니에요. 나중에 다시 걸어 들어와야 할 경우를 대비해 열어 두는 문이죠.
+    글로리아: 기록을 위해 말하자면, 딜레이니 특사님, '알지 못한다'는 부인이 아니에요. 나중에 다시 걸어 들어와야 할 경우를 대비해 열어 두는 문이죠.
 
 075. DELANEY: It's a door I leave open so nobody gets fired before lunch, Ms. Pemberton. Mr. Grant, your channel is radioactive. Muscat has paused.
     딜레이니: 점심 전에 아무도 잘리지 않게 열어 두는 문이에요, 펨버턴 총영사님. 그랜트 씨, 당신 채널은 이제 방사능이에요. 무스카트는 일시 중단했고요.
@@ -328,7 +328,7 @@
     일라이어스: 둘 다예요. 내가 승인을 받았다면 당신은 테헤란 몰래 미국인을 만난 거예요. 안 받았다면 당신한테 잘 보이고 싶던 비자 직원을 만난 거고요. 하나는 반역이고, 하나는 망신이죠.
 
 104. KAMRAN: You are offering me humiliation instead of a firing squad. How generous.
-    캄란: 총살 대신 망신을 권하시는군요. 참 너그러우셔라.
+    캄란: 총살 대신 망신을 권하시는군요. 참 너그러우시네요.
 
 105. ELIAS: I'm offering a story your minders can live with. Give me a few days.
     일라이어스: 당신 감시자들이 받아들일 수 있는 이야기를 드리는 거예요. 며칠만 주세요.
@@ -345,7 +345,7 @@
 109. KAMRAN: Ms. Abedi, if those families stand outside my building tomorrow, I will be on a plane tonight, not on Sunday.
     캄란: 아베디 씨, 그분들이 내일 우리 건물 앞에 서면 저는 일요일이 아니라 오늘 밤 비행기를 탈 거예요.
 
-110. PARISA: Then your hardliners will learn that sending you home costs them the only talks Iran actually wants at ICAO. That's leverage, Counsellor. You taught me the word.
+110. PARISA: Then your hardliners will learn that sending you home costs them the only talks Iran actually wants at ICAO. That's leverage, Counselor. You taught me the word.
     파리사: 그럼 강경파도 알게 되겠죠. 당신을 돌려보내면 이란이 ICAO에서 진짜 원하는 유일한 협상을 잃는다는 걸. 그게 지렛대예요, 참사관님. 그 말은 당신한테 배웠어요.
 
 111. KAMRAN: I taught you the word. I did not teach you to point it at me.
@@ -360,8 +360,8 @@
 114. ELIAS: You'd never put those families on a sidewalk for one man. Not even for your brother. That's why they trust you.
     일라이어스: 당신은 한 사람 때문에 그 유족들을 길바닥에 세우지 않아요. 오빠를 위해서라도요. 그래서 그분들이 당신을 믿는 거고.
 
-115. PARISA: Then find me something better by Sunday week, Mr. Grant. The families aren't the only people in this city who can read a newspaper.
-    파리사: 그럼 다음 주 일요일까지 더 나은 걸 찾아 주세요, 그랜트 씨. 이 도시에서 신문 읽을 줄 아는 사람이 유족들만은 아니니까요.
+115. PARISA: Then find me something better by the twenty-eighth, Mr. Grant. The families aren't the only people in this city who can read a newspaper.
+    파리사: 그럼 28일까지 더 나은 걸 찾아 주세요, 그랜트 씨. 이 도시에서 신문 읽을 줄 아는 사람이 유족들만은 아니니까요.
 
 116. KAMRAN: One more thing, and then I must go to lunch, where four people will watch me eat. Whoever counted your minutes, Mr. Grant, was not counting mine.
     캄란: 하나만 더요. 그다음엔 점심 먹으러 가야 해요. 네 사람이 제가 먹는 걸 지켜보겠죠. 당신의 분을 센 사람은, 그랜트 씨, 제 분은 세지 않았어요.
@@ -388,7 +388,7 @@
     프랭크: 기자가 내 아들이 목요일에 어디 갔는지 적었다는 건 알지. 1971년 얘기 하나 해 주마.
 
 124. ELIAS: The Pentagon Papers. I already used them on her this morning. Ellsberg held back the negotiation volumes.
-    일라이어스: 펜타곤 페이퍼. 오늘 아침에 벌써 그녀한테 써먹었어. 엘스버그가 협상 부분은 빼놨다고.
+    일라이어스: 펜타곤 페이퍼. 오늘 아침에 벌써 레나한테 써먹었어. 엘스버그가 협상 부분은 빼놨다고.
 
 125. FRANK: Good, you remembered that part. Now remember the other part. The Times sat on those papers for weeks. Lawyers, editors, a hotel suite, arguments every night about what to leave out.
     프랭크: 잘했다, 그 부분은 기억했구나. 이제 나머지도 기억해라. <타임스>는 그 문서를 몇 주 동안 붙들고 있었어. 변호사, 편집자, 호텔 스위트룸, 뭘 뺄지 놓고 밤마다 싸움.
@@ -435,8 +435,8 @@
 139. ELIAS: Coffee.
     일라이어스: 커피.
 
-140. CARVER: It ran at five. By lunch the Iranian was invited home. Sunday week, through Istanbul.
-    카버: 다섯 시에 나갔고, 점심 무렵엔 그 이란인한테 귀국 명령이 떨어졌습니다. 다음 주 일요일, 이스탄불 경유로요.
+140. CARVER: It ran at five. By lunch the Iranian was invited home. Sunday the twenty-eighth, through Istanbul.
+    카버: 다섯 시에 나갔고, 점심 무렵엔 그 이란인한테 귀국 명령이 떨어졌습니다. 28일 일요일, 이스탄불 경유로요.
 
 141. CARVER: No. Nobody will connect the story to you. Reporters protect sources. It's the one industry where loyalty is still free.
     카버: 아니요. 아무도 그 기사를 당신과 연결하지 못할 겁니다. 기자는 취재원을 보호하죠. 아직도 충성심이 공짜인 유일한 업계예요.
@@ -476,12 +476,12 @@
 - **sign out / sign-out sheet** — 외출 서명(부). 기사 속 '5시 40분'이 내부자만 아는 정보라는 단서 (010, 049~050)
 - **Give me something on the record.** — 공식 발언 하나만 줘요(레나의 말버릇) (028, 042)
 - **That's interesting.** — 외교 맥락에선 회의·불인정의 신호. 레나는 '받아 적는 중'이라고 뒤집는다 (038~040)
-- **welfare-and-whereabouts request** — 억류자의 안부·소재 확인 요청. 이익대표국을 통해 상대 정부에 전달 (057)
-- **protecting power** — 이익대표국. 국교가 없는 나라에서 대신 이익을 대변하는 제3국(이란 내 미국 = 스위스) (058~059)
+- **welfare-and-whereabouts request** — 억류자의 안부·소재 확인 요청. 이익보호국을 통해 상대 정부에 전달 (057)
+- **protecting power** — 이익보호국. 국교가 없는 나라에서 대신 이익을 대변하는 제3국(이란 내 미국 = 스위스) (058~059)
 - **The Department is not aware of any authorized contact.** — '승인된 접촉은 모른다' = 부인이 아니라 나중을 위해 열어 둔 문 (072~075)
 - **paused vs. finished** — '일시 중단'은 예의 바른 '끝'일 수 있다 (076~077)
 - **I'm not in a position to…** — 같은 말이 '못 한다'도 되고 '안 한다'도 된다 (081, 084~085)
-- **invited home for consultations** — 협의차 소환. 사실상의 경질·억류 가능성을 숨긴 외교 완곡어 (092~093)
+- **invited home for consultations** — 협의차 소환. 사실상의 경질·억류 가능성을 숨긴 외교 완곡어 (091~093)
 - **Which answer keeps you in Montreal?** — 질문에 질문으로 답하며 협상으로 바꾸기 (101~103)
 - **Grief is not a negotiating position. Watch me make it one.** — 파리사의 말버릇 (106)
 - **leverage** — 지렛대, 협상력 (110)
