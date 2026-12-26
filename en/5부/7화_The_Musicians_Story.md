@@ -312,7 +312,7 @@
     카티아: "추위가 그렇게 중요해질 줄은 그도 몰랐겠죠."
 
 097. HANDLER: "Tom, she's reliable. Ask about the case."
-    안내자: "톰, 믿을 만한 사람이에요. 케이스에 대해 물어봐요."
+    닐: "톰, 믿을 만한 사람이에요. 케이스에 대해 물어봐요."
 
 098. TOM: "Katya, would you let me see the case?"
     톰: "카티아, 케이스를 볼 수 있을까요?"
@@ -413,7 +413,7 @@
     카티아: "초록 스카프를 한 여자요. 끝나기 전에 떠났어요."
 
 130. HANDLER: "Green scarf. Tom, ask her to describe the woman."
-    안내자: "초록 스카프. 톰, 그 여자를 묘사해 달라고 해요."
+    닐: "초록 스카프. 톰, 그 여자를 묘사해 달라고 해요."
 
 131. TOM: "Could you describe her?"
     톰: "그녀를 묘사해 주시겠어요?"
@@ -458,13 +458,13 @@
     카티아: "음악가니까요. 남들이 놓치는 소리를 들어요."
 
 145. HANDLER: "Hello, Katya."
-    안내자: "안녕하세요, 카티아."
+    닐: "안녕하세요, 카티아."
 
 146. KATYA: "Hello, Nell. Look after him."
     카티아: "안녕하세요, 닐. 이 사람을 잘 돌봐 줘요."
 
 147. HANDLER: "It's the other way around, usually."
-    안내자: "보통은 반대예요."
+    닐: "보통은 반대예요."
 
 148. KATYA: "Take the case too. I can't bear to look at it."
     카티아: "케이스도 가져가요. 보고 있을 수가 없어요."

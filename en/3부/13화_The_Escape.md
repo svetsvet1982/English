@@ -20,7 +20,7 @@
 #### 층 B · 기초 (001–037) — 낭독하지 않음
 
 001. HANDLER: "Run, Tom. Don't look back."
-    안내자: "뛰어요, 톰. 돌아보지 마요."
+    닐: "뛰어요, 톰. 돌아보지 마요."
 
 002. TOM: "I'm running."
     톰: "뛰고 있어요."
@@ -29,13 +29,13 @@
     회색: "저 사람 잡아!"
 
 004. HANDLER: "Go left. Go left now."
-    안내자: "왼쪽으로요. 지금 왼쪽."
+    닐: "왼쪽으로요. 지금 왼쪽."
 
 005. TOM: "Which left? There are two."
     톰: "어느 왼쪽요? 두 개예요."
 
 006. HANDLER: "The wide one."
-    안내자: "넓은 쪽요."
+    닐: "넓은 쪽요."
 
 007. CONTACT: "Tom! Over here!"
     마르셀: "톰! 여기예요!"
@@ -65,7 +65,7 @@
     마르셀: "그건 장소가 아니에요."
 
 016. HANDLER: "Marcel, turn right at the fish market."
-    안내자: "마르셀, 어시장에서 우회전해요."
+    닐: "마르셀, 어시장에서 우회전해요."
 
 017. CONTACT: "Right. Got it."
     마르셀: "우회전. 알겠어요."
@@ -83,7 +83,7 @@
     마르셀: "둘이면 괜찮아요. 둘 좋아해요."
 
 022. HANDLER: "Don't talk. Drive."
-    안내자: "말하지 말고 운전해요."
+    닐: "말하지 말고 운전해요."
 
 023. CONTACT: "I'm doing both."
     마르셀: "둘 다 하고 있어요."
@@ -104,19 +104,19 @@
     톰: "마르세유잖아요."
 
 029. HANDLER: "Turn left at the red sign."
-    안내자: "빨간 표지판에서 좌회전해요."
+    닐: "빨간 표지판에서 좌회전해요."
 
 030. CONTACT: "Left? That's the water!"
     마르셀: "좌회전요? 거긴 물이에요!"
 
 031. HANDLER: "Then turn right."
-    안내자: "그럼 우회전요."
+    닐: "그럼 우회전요."
 
 032. CONTACT: "Make up your mind!"
     마르셀: "마음 정해요!"
 
 033. HANDLER: "Marcel, the dock. Brake!"
-    안내자: "마르셀, 부두예요. 브레이크!"
+    닐: "마르셀, 부두예요. 브레이크!"
 
 034. CONTACT: "I'm braking!"
     마르셀: "밟고 있어요!"
@@ -133,7 +133,7 @@
 #### 층 M · 중간 (038–075) — 낭독하지 않음
 
 038. HANDLER: "Marcel, are you all right?"
-    안내자: "마르셀, 괜찮아요?"
+    닐: "마르셀, 괜찮아요?"
 
 039. CONTACT: "I'm in the water. I'm in the car. The car is in the water."
     마르셀: "물속이에요. 차 안이에요. 차가 물속에 있어요."
@@ -157,13 +157,13 @@
     마르셀: "미안해요. 미안해요."
 
 046. HANDLER: "Tom, take him to the ladder on your right."
-    안내자: "톰, 오른쪽 사다리로 데려가요."
+    닐: "톰, 오른쪽 사다리로 데려가요."
 
 047. TOM: "I can't see a ladder."
     톰: "사다리가 안 보여요."
 
 048. HANDLER: "It's under the lamp."
-    안내자: "가로등 아래예요."
+    닐: "가로등 아래예요."
 
 049. TOM: "I see it now."
     톰: "이제 보여요."
@@ -181,13 +181,13 @@
     톰: "물이니까요."
 
 054. HANDLER: "Marcel, stand up."
-    안내자: "마르셀, 일어서요."
+    닐: "마르셀, 일어서요."
 
 055. CONTACT: "I'm standing. I'm a statue."
     마르셀: "서 있어요. 조각상이에요."
 
 056. HANDLER: "Then walk to the ladder."
-    안내자: "그럼 사다리까지 걸어요."
+    닐: "그럼 사다리까지 걸어요."
 
 057. CONTACT: "I'll walk. But I won't enjoy it."
     마르셀: "걸을게요. 하지만 즐기진 않을 거예요."
@@ -196,7 +196,7 @@
     톰: "닐, 차 두 대가 부두에 있어요."
 
 059. HANDLER: "I see them. Stay down."
-    안내자: "보여요. 엎드려요."
+    닐: "보여요. 엎드려요."
 
 060. GRAY: "Mr. Harcourt! Come out!"
     회색: "하코트 씨! 나오세요!"
@@ -205,7 +205,7 @@
     톰: "포기를 안 하는군요."
 
 062. HANDLER: "Neither do we. Commander?"
-    안내자: "우리도 마찬가지예요. 사령관님?"
+    닐: "우리도 마찬가지예요. 사령관님?"
 
 063. AUBRY: "I'm here. Look to your left."
     오브리: "여기 있습니다. 왼쪽을 보세요."
@@ -238,7 +238,7 @@
     톰: "그럼 같이 갑니다."
 
 073. HANDLER: "Marcel, say it with me. One, two, three."
-    안내자: "마르셀, 저와 같이 말해요. 하나, 둘, 셋."
+    닐: "마르셀, 저와 같이 말해요. 하나, 둘, 셋."
 
 074. CONTACT: "One, two, three. I'm in the boat."
     마르셀: "하나, 둘, 셋. 배에 탔어요."
@@ -258,7 +258,7 @@
     오브리: "감사는 마십시오. 아침에 전말을 듣겠습니다."
 
 079. HANDLER: "Commander, I'll provide it personally."
-    안내자: "사령관님, 제가 직접 드리겠습니다."
+    닐: "사령관님, 제가 직접 드리겠습니다."
 
 080. AUBRY: "Please be prompt. My superiors will want to know why a patrol boat left its exercise."
     오브리: "서둘러 주십시오. 상부가 순찰정이 왜 훈련을 벗어났는지 알고 싶어 할 겁니다."
@@ -282,7 +282,7 @@
     마르셀: "침묵이요. 할 수 있어요. 침묵 잘해요."
 
 087. HANDLER: "Marcel, that was not silence."
-    안내자: "마르셀, 그건 침묵이 아니었어요."
+    닐: "마르셀, 그건 침묵이 아니었어요."
 
 088. CONTACT: "It was a very quiet sentence."
     마르셀: "아주 조용한 문장이었어요."
@@ -291,7 +291,7 @@
     오브리: "카버 씨, 칼립소호가 움직이지 않았다는 소식에 기쁘실 겁니다."
 
 090. HANDLER: "It will sail at six, Commander. We'll shadow it."
-    안내자: "6시에 출항할 거예요, 사령관님. 추적하겠습니다."
+    닐: "6시에 출항할 거예요, 사령관님. 추적하겠습니다."
 
 091. AUBRY: "My boat will accompany it, at a distance, as part of the 'exercise.'"
     오브리: "제 배가 '훈련'의 일환으로 거리를 두고 동행하겠습니다."
@@ -303,19 +303,19 @@
     오브리: "절차입니다. 허구에도 절차가 필요하죠."
 
 094. HANDLER: "I'm relieved to hear it."
-    안내자: "듣고 안심했어요."
+    닐: "듣고 안심했어요."
 
 095. TOM: "Nell, I'm sorry. I was reckless."
     톰: "닐, 미안해요. 무모했어요."
 
 096. HANDLER: "You were exposed. That's different from reckless."
-    안내자: "노출된 거예요. 무모한 것과는 달라요."
+    닐: "노출된 거예요. 무모한 것과는 달라요."
 
 097. TOM: "Gray saw my face."
     톰: "그레이가 제 얼굴을 봤어요."
 
 098. HANDLER: "He saw Harcourt's face. Harcourt will cease to exist by morning."
-    안내자: "하코트의 얼굴을 본 거예요. 하코트는 아침이면 존재하지 않을 거예요."
+    닐: "하코트의 얼굴을 본 거예요. 하코트는 아침이면 존재하지 않을 거예요."
 
 099. TOM: "A pity. I'd grown fond of him."
     톰: "아쉽군요. 정이 들었는데."
@@ -330,13 +330,13 @@
     마르셀: "차랑 같이요. 제 전화랑 존엄성도요."
 
 103. HANDLER: "Marcel, the car is a rental."
-    안내자: "마르셀, 차는 렌터카예요."
+    닐: "마르셀, 차는 렌터카예요."
 
 104. CONTACT: "Whose name was on the rental?"
     마르셀: "렌터카에 누구 이름이 있었죠?"
 
 105. HANDLER: "Yours."
-    안내자: "당신 거요."
+    닐: "당신 거요."
 
 106. CONTACT: "Ah."
     마르셀: "아."
@@ -354,7 +354,7 @@
     톰: "닐, 같이 오실 건가요?"
 
 111. HANDLER: "I'll meet you at the safe house. Madame Roux has made soup."
-    안내자: "안전가옥에서 만나요. 루 부인이 수프를 끓였어요."
+    닐: "안전가옥에서 만나요. 루 부인이 수프를 끓였어요."
 
 112. CONTACT: "Soup. Thank God."
     마르셀: "수프. 하늘이 도왔네요."
@@ -365,13 +365,13 @@
     톰: "아슬아슬했어요." 〔관용구: a close call = 간신히 위기를 모면한 상황〕
 
 114. HANDLER: "A very close call. Marcel nearly drowned."
-    안내자: "정말 아슬아슬했죠. 마르셀이 거의 빠져 죽을 뻔했고요."
+    닐: "정말 아슬아슬했죠. 마르셀이 거의 빠져 죽을 뻔했고요."
 
 115. CONTACT: "I was in two feet of water!"
     마르셀: "물이 두 자밖에 안 됐다고요!"
 
 116. HANDLER: "And yet you screamed."
-    안내자: "그런데도 비명을 질렀죠."
+    닐: "그런데도 비명을 질렀죠."
 
 117. CONTACT: "I was thinking of my mother."
     마르셀: "어머니 생각을 했어요."
@@ -380,25 +380,25 @@
     톰: "오늘 밤 큰 화를 면했어요." 〔관용구: dodge a bullet = 위험을 간신히 피하다〕
 
 119. HANDLER: "Don't count your chickens before they hatch."
-    안내자: "김칫국부터 마시지 마세요." 〔관용구: don't count your chickens before they hatch = 결과가 나오기 전에 단정하지 마라〕
+    닐: "김칫국부터 마시지 마세요." 〔관용구: don't count your chickens before they hatch = 결과가 나오기 전에 단정하지 마라〕
 
 120. TOM: "I'll take that as a warning."
     톰: "경고로 받아들이죠."
 
 121. HANDLER: "Take it as a promise. Gray will look for you."
-    안내자: "약속으로 받아들여요. 그레이는 당신을 찾을 거예요."
+    닐: "약속으로 받아들여요. 그레이는 당신을 찾을 거예요."
 
 122. TOM: "Then I'll lie low."
     톰: "그럼 숨어 지내죠." 〔관용구: lie low = 몸을 숨기고 눈에 띄지 않게 지내다〕
 
 123. HANDLER: "For how long?"
-    안내자: "얼마나요?"
+    닐: "얼마나요?"
 
 124. TOM: "Until the ship sails."
     톰: "배가 출항할 때까지요."
 
 125. HANDLER: "That's four hours."
-    안내자: "네 시간이에요."
+    닐: "네 시간이에요."
 
 126. TOM: "I'll make them count."
     톰: "알차게 보내죠."
@@ -407,7 +407,7 @@
     마르셀: "수프를 알차게 먹을 거예요. 전부요."
 
 128. HANDLER: "Marcel, you're soaking wet. Take a blanket."
-    안내자: "마르셀, 흠뻑 젖었어요. 담요 덮어요."
+    닐: "마르셀, 흠뻑 젖었어요. 담요 덮어요."
 
 129. CONTACT: "I'm not cold. I'm in shock."
     마르셀: "추운 게 아니에요. 충격받은 거예요."
@@ -422,7 +422,7 @@
     오브리: "방파제를 벗어났습니다, 카버 씨."
 
 133. HANDLER: "Thank you, Commander."
-    안내자: "감사합니다, 사령관님."
+    닐: "감사합니다, 사령관님."
 
 134. AUBRY: "Think nothing of it. Save your thanks for the report."
     오브리: "별말씀을요. 감사는 보고서에 남겨 두세요."
@@ -446,13 +446,13 @@
     오브리: "저보다 위에 있는 누군가죠."
 
 141. HANDLER: "That's what worries me."
-    안내자: "그게 걱정이에요."
+    닐: "그게 걱정이에요."
 
 142. TOM: "I'll think about it tomorrow."
     톰: "내일 생각할게요."
 
 143. HANDLER: "It's already tomorrow."
-    안내자: "이미 내일이에요."
+    닐: "이미 내일이에요."
 
 144. TOM: "Then the day after."
     톰: "그럼 모레요."

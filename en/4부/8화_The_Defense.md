@@ -35,7 +35,7 @@
     홀럼: "어제 만났죠. 아주 즐거운 면담이었습니다."
 
 006. HANDLER: "Thank you. It was useful."
-    안내자: "감사합니다. 유익했어요."
+    닐: "감사합니다. 유익했어요."
 
 007. SUSPECT: "I think there's been a misunderstanding. That's why I'm here."
     홀럼: "오해가 있었던 것 같습니다. 그래서 왔습니다."
@@ -65,13 +65,13 @@
     홀럼: "네. 일이 일어난 직후에 썼습니다. 보세요, 전 정직합니다."
 
 016. HANDLER: "The note mentions one slip. We found seven."
-    안내자: "메모에는 신청서 한 건이 적혀 있습니다. 우리는 일곱 건을 찾았고요."
+    닐: "메모에는 신청서 한 건이 적혀 있습니다. 우리는 일곱 건을 찾았고요."
 
 017. SUSPECT: "That's not true. Not seven. One."
     홀럼: "사실이 아닙니다. 일곱이 아니라 한 건입니다."
 
 018. HANDLER: "Seven, Mr. Hallam. I saw them with my own eyes."
-    안내자: "일곱 건입니다, 홀럼 씨. 제 눈으로 봤어요."
+    닐: "일곱 건입니다, 홀럼 씨. 제 눈으로 봤어요."
 
 019. SUSPECT: "Then someone else signed the others. That's the point I want to make."
     홀럼: "그렇다면 나머지는 다른 누군가가 서명한 겁니다. 제가 말하고 싶은 요점이 그겁니다."
@@ -95,7 +95,7 @@
     홀럼: "아무도 소리 내어 말하지 않죠. 각주에 적을 뿐입니다."
 
 026. HANDLER: "Footnotes are where the truth lives."
-    안내자: "각주는 진실이 사는 곳이에요."
+    닐: "각주는 진실이 사는 곳이에요."
 
 027. SUSPECT: "Footnotes are where careers die. Mine has lasted thirty years. I don't intend to lose it to a clerical error."
     홀럼: "각주는 경력이 죽는 곳이죠. 제 경력은 30년 이어졌습니다. 사무상 실수 때문에 잃을 생각은 없습니다."
@@ -139,7 +139,7 @@
     홀럼: "네. 저는 휴를 좋아합니다. 그건 기록해 두고 싶어요. 하지만 사실 첫 묶음에 서명해 달라고 요청한 사람이 바로 그입니다."
 
 040. HANDLER: "Pryce asked you?"
-    안내자: "프라이스가 부탁했다고요?"
+    닐: "프라이스가 부탁했다고요?"
 
 041. SUSPECT: "For example, last March, he said he was going abroad for a week and wanted his routine requisitions signed in advance. I was busy. I signed them."
     홀럼: "예를 들어 작년 3월에 일주일간 해외에 나간다며 정기 열람 신청서에 미리 서명해 달라고 했습니다. 저는 바빴고, 서명해 줬죠."
@@ -163,7 +163,7 @@
     홀럼: "이제는 겁이 납니다. 그 결과 정직해지는 겁니다."
 
 048. HANDLER: "That's convenient timing."
-    안내자: "시기가 편리하네요."
+    닐: "시기가 편리하네요."
 
 049. SUSPECT: "I know how it sounds. On the other hand, how would you feel if you read your name in a report?"
     홀럼: "어떻게 들리는지는 압니다. 반면에 당신 이름이 보고서에 적힌 걸 읽는다면 기분이 어떻겠습니까?"
@@ -187,7 +187,7 @@
     홀럼: "그는 리스본을 좋아합니다. 2년 동안 세 번이나 갔어요."
 
 056. HANDLER: "And the badge, which was in your cabinet at the time?"
-    안내자: "그리고 당시 당신 보관함에 있던 배지는요?"
+    닐: "그리고 당시 당신 보관함에 있던 배지는요?"
 
 057. SUSPECT: "I returned it on the eighth. Not the nineteenth. I must have misspoken yesterday."
     홀럼: "8일에 돌려줬습니다. 19일이 아니라요. 어제 제가 말을 잘못한 모양입니다."
@@ -211,7 +211,7 @@
     홀럼: "말씀드릴 수 없습니다. 하지만 그렇다면 런던 기록 보관소에서 새벽 2시에 배지를 찍은 사람은 프라이스가 아니겠죠, 그렇죠?"
 
 064. HANDLER: "No. Someone else would have to have had it."
-    안내자: "그렇죠. 다른 누군가가 갖고 있었어야 하니까요."
+    닐: "그렇죠. 다른 누군가가 갖고 있었어야 하니까요."
 
 065. SUSPECT: "Or Pryce had an accomplice. A secretary, a friend. A man at the airport."
     홀럼: "아니면 프라이스에게 공범이 있었겠죠. 비서나 친구, 공항의 남자나."
@@ -235,7 +235,7 @@
     홀럼: "그렇다면 엘러리 씨의 경험이 저보다 풍부하군요. 저는 아는 것만 압니다."
 
 072. HANDLER: "And what do you know about Mr. Pryce's finances?"
-    안내자: "프라이스 씨의 재정 상태에 대해서는 무엇을 아십니까?"
+    닐: "프라이스 씨의 재정 상태에 대해서는 무엇을 아십니까?"
 
 073. SUSPECT: "More than I should. As his friend, I know his daughter's school fees went up. I know his wife's school is closing. I know a man in that position gets tempted."
     홀럼: "알아선 안 될 만큼요. 친구로서 그의 딸 학비가 올랐고 아내의 학원이 문을 닫는다는 걸 압니다. 그런 처지의 사람은 유혹에 빠지기 쉽죠."
@@ -273,7 +273,7 @@
     홀럼: "둘 다 주장이라는 데는 동의할 수 없습니다. 하나는 실수이고 다른 하나는 정정입니다."
 
 084. HANDLER: "That's a neat distinction."
-    안내자: "깔끔한 구분이네요."
+    닐: "깔끔한 구분이네요."
 
 085. SUSPECT: "I'm a neat man."
     홀럼: "제가 깔끔한 사람이라서요."
@@ -297,13 +297,13 @@
     홀럼: "증거가 불완전하다는 걸 이해하도록 돕겠다는 겁니다. 휴를 고발하는 게 아닙니다. 왜 아무도 그에게 묻지 않았는지 묻는 거죠."
 
 092. HANDLER: "Somebody has."
-    안내자: "누군가는 물었어요."
+    닐: "누군가는 물었어요."
 
 093. SUSPECT: "Who?"
     홀럼: "누가요?"
 
 094. HANDLER: "That's not something I can say."
-    안내자: "그건 제가 말씀드릴 수 없습니다."
+    닐: "그건 제가 말씀드릴 수 없습니다."
 
 095. SUSPECT: "Then you've spoken to him already. I see. And what did he say?"
     홀럼: "그렇다면 이미 그와 이야기했군요. 알겠습니다. 그래서 뭐라고 하던가요?"
@@ -351,7 +351,7 @@
     홀럼: "영리한 문장이군요. 유감스럽게도 고발이기도 하고요."
 
 110. HANDLER: "It's a general observation."
-    안내자: "일반적인 관찰입니다."
+    닐: "일반적인 관찰입니다."
 
 111. SUSPECT: "In that case, I'll make a general observation of my own: men who accuse their colleagues without proof tend to regret it."
     홀럼: "그렇다면 저도 일반적인 관찰을 하나 하죠. 증거 없이 동료를 고발하는 사람은 대개 후회합니다."
@@ -377,7 +377,7 @@
     홀럼: "그리고 동기는 없죠. 저에겐 동기가 없습니다, 엘러리 씨. 저는 주택담보대출과 연금과 오소리에 대한 애정이 있을 뿐입니다."
 
 118. HANDLER: "Pryce has a motive?"
-    안내자: "프라이스에게는 동기가 있고요?"
+    닐: "프라이스에게는 동기가 있고요?"
 
 119. SUSPECT: "Pryce has a daughter at private school and a wife whose school is closing. That's motive."
     홀럼: "프라이스에겐 사립학교에 다니는 딸과 문 닫는 학원을 가진 아내가 있습니다. 그게 동기죠."
@@ -395,13 +395,13 @@
     홀럼: "다른 사람들은 보도에 머물 분별이 있었으니까요."
 
 124. HANDLER: "Mr. Hallam, you're very good at this."
-    안내자: "홀럼 씨, 이런 일에 아주 능하시군요."
+    닐: "홀럼 씨, 이런 일에 아주 능하시군요."
 
 125. SUSPECT: "At what?"
     홀럼: "무엇에요?"
 
 126. HANDLER: "At turning the tables. We invited you here to explain, and somehow we're the ones being questioned."
-    안내자: "형세를 뒤집는 일에요. 설명하시라고 모셨는데, 어느새 저희가 심문받고 있네요." 〔관용구: turn the tables = 입장·형세를 역전시키다〕
+    닐: "형세를 뒤집는 일에요. 설명하시라고 모셨는데, 어느새 저희가 심문받고 있네요." 〔관용구: turn the tables = 입장·형세를 역전시키다〕
 
 127. SUSPECT: "Habit. I was a trial lawyer for six years before the Agency."
     홀럼: "습관입니다. 정보부에 오기 전 6년 동안 재판 변호사였거든요."
@@ -431,13 +431,13 @@
     홀럼: "들어 주는 누구에게나요. 그런 사람이 얼마나 적은지 알면 놀라실 겁니다."
 
 136. HANDLER: "I'd call it a smokescreen. All these anecdotes: the badgers, the trial lawyer, the mortgage."
-    안내자: "저는 연막이라고 부르겠어요. 오소리, 변호사 경력, 대출까지 이 모든 일화가요." 〔관용구: smokescreen = 진짜 의도를 가리려는 연막〕
+    닐: "저는 연막이라고 부르겠어요. 오소리, 변호사 경력, 대출까지 이 모든 일화가요." 〔관용구: smokescreen = 진짜 의도를 가리려는 연막〕
 
 137. SUSPECT: "A smokescreen needs fire. Where's yours?"
     홀럼: "연막에는 불이 필요하죠. 당신들의 불은 어디 있습니까?"
 
 138. HANDLER: "Seven slips."
-    안내자: "신청서 일곱 건입니다."
+    닐: "신청서 일곱 건입니다."
 
 139. SUSPECT: "I've explained the slips."
     홀럼: "신청서는 설명드렸습니다."
@@ -467,7 +467,7 @@
     홀럼: "물론입니다. 좋은 하루 보내십시오."
 
 148. HANDLER: "Wait. One more question, Mr. Hallam. You said Pryce asked to go to Lisbon. Is that correct?"
-    안내자: "잠깐만요. 홀럼 씨, 하나만 더 묻겠습니다. 프라이스가 리스본에 가겠다고 요청했다고 하셨죠. 맞습니까?"
+    닐: "잠깐만요. 홀럼 씨, 하나만 더 묻겠습니다. 프라이스가 리스본에 가겠다고 요청했다고 하셨죠. 맞습니까?"
 
 149. SUSPECT: "Perfectly correct. It was his idea."
     홀럼: "완벽하게 맞습니다. 그의 생각이었어요."

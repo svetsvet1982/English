@@ -440,37 +440,37 @@
     톰: "안녕히 계세요."
 
 139. HANDLER: "Excuse me, sir. Are you Mr. Harcourt? I'm your guide from the tourist office."
-    안내자: "실례합니다, 선생님. 하코트 씨 맞으세요? 관광청에서 나온 가이드입니다."
+    닐: "실례합니다, 선생님. 하코트 씨 맞으세요? 관광청에서 나온 가이드입니다."
 
 140. TOM: "I didn't order a guide."
     톰: "가이드를 신청한 적 없는데요."
 
 141. HANDLER: "It's a complimentary service. For first-time visitors."
-    안내자: "무료 서비스예요. 처음 오시는 분께 드려요."
+    닐: "무료 서비스예요. 처음 오시는 분께 드려요."
 
 142. TOM: "It's my third visit."
     톰: "세 번째 방문입니다."
 
 143. HANDLER: "Then for returning visitors. My name is Nell."
-    안내자: "그럼 재방문객께요. 제 이름은 닐이에요."
+    닐: "그럼 재방문객께요. 제 이름은 닐이에요."
 
 144. TOM: "That's a very English name for a Venetian guide."
     톰: "베네치아 가이드치고는 아주 영국식 이름이군요."
 
 145. HANDLER: "I'm a very English Venetian. The boat is this way."
-    안내자: "아주 영국식 베네치아 사람이거든요. 배는 이쪽이에요."
+    닐: "아주 영국식 베네치아 사람이거든요. 배는 이쪽이에요."
 
 146. TOM: "Nell. Did anyone follow me?"
     톰: "닐. 누가 나를 따라왔나요?"
 
 147. HANDLER: "A man in a gray coat. He bought a coffee and forgot to drink it."
-    안내자: "회색 코트를 입은 남자요. 커피를 사 놓고 마시는 걸 잊었어요."
+    닐: "회색 코트를 입은 남자요. 커피를 사 놓고 마시는 걸 잊었어요."
 
 148. TOM: "Did you tell Dunmore?"
     톰: "던모어에게 말했어요?"
 
 149. HANDLER: "It did cross my mind. Then I decided he'd ask for a form."
-    안내자: "생각이 스치긴 했어요. 그러다 서류를 요구하실 것 같아서 관뒀죠." 〔관용구: cross one's mind = 문득 생각나다〕
+    닐: "생각이 스치긴 했어요. 그러다 서류를 요구하실 것 같아서 관뒀죠." 〔관용구: cross one's mind = 문득 생각나다〕
 
 150. TOM: "Keep it off the form. I don't like gray coats."
     톰: "서류에는 올리지 마요. 회색 코트는 싫거든요."

@@ -7,7 +7,7 @@
 > - 기능·태그: 거짓말 수습 · T4(거절·완곡) + T8(추측·의심)
 > - 도메인: 수습·변명
 > - 배경: 에든버러 안전가옥 지하 방 → 모이와의 전화 통화(아침) → 시내 카페
-> - 등장인물: TOM(톰 엘러리, 하코트 역) · HANDLER(안내자 닐 카버) · MOY(앨릭 모이) · ANALYST(분석관 나이르 박사)
+> - 등장인물: TOM(톰 엘러리, 하코트 역) · HANDLER(닐 카버) · MOY(앨릭 모이) · ANALYST(분석관 나이르 박사)
 > - 층 배분: B37 M38 A37 C38 = 150턴 (기초 001–037 · 중간 038–075 · 고급 076–112 · 도전 113–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표, Mr./Ms./Dr.에 마침표 있음
 > - 말투: MOY 부드러운 유도 질문, TOM 하코트 어조로 거절을 완곡하게
@@ -20,115 +20,115 @@
 #### 층 B · 기초 (001–037) — 낭독하지 않음
 
 001. HANDLER: "Tom, we have a problem."
-    안내자: "톰, 문제가 생겼어요."
+    닐: "톰, 문제가 생겼어요."
 
 002. TOM: "What kind of problem?"
     톰: "무슨 문제요?"
 
 003. HANDLER: "Mrs. Holloway called Moy."
-    안내자: "홀러웨이 부인이 모이에게 전화했어요."
+    닐: "홀러웨이 부인이 모이에게 전화했어요."
 
 004. TOM: "Mrs. Holloway? Why?"
     톰: "홀러웨이 부인이요? 왜요?"
 
 005. HANDLER: "He asked about the cups. She said they were from a potter."
-    안내자: "그가 컵에 대해 물었어요. 그녀는 도예가에게서 샀다고 했죠."
+    닐: "그가 컵에 대해 물었어요. 그녀는 도예가에게서 샀다고 했죠."
 
 006. TOM: "I'm the potter. She was right."
     톰: "제가 그 도예가인데요. 맞는 말입니다."
 
 007. HANDLER: "Yes. But she said 'Mr. Ellery.'"
-    안내자: "맞아요. 하지만 '엘러리 씨'라고 했어요."
+    닐: "맞아요. 하지만 '엘러리 씨'라고 했어요."
 
 008. TOM: "Oh no."
     톰: "이런."
 
 009. HANDLER: "Oh yes."
-    안내자: "그래요."
+    닐: "그래요."
 
 010. TOM: "I told Moy I'd bought them from you... from Harcourt."
     톰: "모이에게 하코트에게서 샀다고 했는데요."
 
 011. HANDLER: "Not exactly. You said she owned them."
-    안내자: "정확히는 아니에요. 그녀가 갖고 있다고 했죠."
+    닐: "정확히는 아니에요. 그녀가 갖고 있다고 했죠."
 
 012. TOM: "That's worse."
     톰: "더 나쁘네요."
 
 013. HANDLER: "It might be fixable."
-    안내자: "수습할 수도 있어요."
+    닐: "수습할 수도 있어요."
 
 014. TOM: "How?"
     톰: "어떻게요?"
 
 015. HANDLER: "We'll think. Eat something."
-    안내자: "생각해 봐요. 뭐 좀 먹어요."
+    닐: "생각해 봐요. 뭐 좀 먹어요."
 
 016. TOM: "I can't eat. I feel sick."
     톰: "먹을 수 없어요. 속이 안 좋아요."
 
 017. HANDLER: "Then drink water."
-    안내자: "그럼 물을 마셔요."
+    닐: "그럼 물을 마셔요."
 
 018. TOM: "I'm not allowed more than two glasses."
     톰: "두 잔 넘게 마시면 안 되잖아요."
 
 019. HANDLER: "Water doesn't count tonight."
-    안내자: "오늘 밤 물은 안 쳐요."
+    닐: "오늘 밤 물은 안 쳐요."
 
 020. TOM: "Thank you. That's very kind."
     톰: "고맙습니다. 아주 친절하군요."
 
 021. HANDLER: "Now. What did Moy ask?"
-    안내자: "자. 모이가 뭐라고 물었나요?"
+    닐: "자. 모이가 뭐라고 물었나요?"
 
 022. TOM: "He asked where I'd bought them."
     톰: "어디서 샀는지 물었어요."
 
 023. HANDLER: "What did you say?"
-    안내자: "뭐라고 했죠?"
+    닐: "뭐라고 했죠?"
 
 024. TOM: "I said I'd bought them in Cornwall."
     톰: "콘월에서 샀다고 했어요."
 
 025. HANDLER: "From the potter?"
-    안내자: "도예가에게서요?"
+    닐: "도예가에게서요?"
 
 026. TOM: "I said from a man I knew."
     톰: "아는 사람에게서라고 했죠."
 
 027. HANDLER: "That's a vague answer."
-    안내자: "모호한 대답이네요."
+    닐: "모호한 대답이네요."
 
 028. TOM: "Vague is what I do best."
     톰: "모호한 게 제 특기입니다."
 
 029. HANDLER: "Not today. Today you have to be exact."
-    안내자: "오늘은 아니에요. 오늘은 정확해야 해요."
+    닐: "오늘은 아니에요. 오늘은 정확해야 해요."
 
 030. TOM: "I'm afraid I can't be exact. I forgot what I said."
     톰: "정확하긴 어렵습니다. 뭐라고 했는지 잊었어요."
 
 031. HANDLER: "That's the first rule of lying."
-    안내자: "그게 거짓말의 첫 번째 규칙이죠."
+    닐: "그게 거짓말의 첫 번째 규칙이죠."
 
 032. TOM: "What is?"
     톰: "뭐가요?"
 
 033. HANDLER: "Remember what you said."
-    안내자: "한 말을 기억하라는 거요."
+    닐: "한 말을 기억하라는 거요."
 
 034. TOM: "I'll write it down."
     톰: "적어 두겠습니다."
 
 035. HANDLER: "You can't. Rule five."
-    안내자: "안 돼요. 다섯째 규칙이에요."
+    닐: "안 돼요. 다섯째 규칙이에요."
 
 036. TOM: "Then I'll memorize."
     톰: "그럼 외우겠습니다."
 
 037. HANDLER: "Good. Let's start."
-    안내자: "좋아요. 시작해요."
+    닐: "좋아요. 시작해요."
 
 #### 층 M · 중간 (038–075) — 낭독하지 않음
 
@@ -145,13 +145,13 @@
     톰: "그럼 의심하고 있는 거겠군요."
 
 042. HANDLER: "Or careful. Careful men always check."
-    안내자: "아니면 신중한 거죠. 신중한 사람은 항상 확인해요."
+    닐: "아니면 신중한 거죠. 신중한 사람은 항상 확인해요."
 
 043. TOM: "I'm afraid I'm not very good at being checked."
     톰: "확인당하는 건 별로 잘 못해요."
 
 044. HANDLER: "Nobody is. That's why we rehearse."
-    안내자: "누구도 그래요. 그래서 연습하는 거죠."
+    닐: "누구도 그래요. 그래서 연습하는 거죠."
 
 045. TOM: "Could Mrs. Holloway have said something else?"
     톰: "홀러웨이 부인이 다른 말도 했을 수 있을까요?"
@@ -169,13 +169,13 @@
     톰: "그럼 둘 다 설명하는 말을 모이에게 해야겠군요."
 
 050. HANDLER: "Such as?"
-    안내자: "예를 들면요?"
+    닐: "예를 들면요?"
 
 051. TOM: "That Harcourt sells Ellery's cups."
     톰: "하코트가 엘러리의 컵을 판다고요."
 
 052. HANDLER: "In the gallery?"
-    안내자: "갤러리에서요?"
+    닐: "갤러리에서요?"
 
 053. TOM: "Yes. I mean Harcourt does. I mean I do."
     톰: "네. 그러니까 하코트가 하죠. 제가 하는 거고요."
@@ -187,7 +187,7 @@
     톰: "홀러웨이 부인은 제 갤러리에서 샀어요."
 
 056. HANDLER: "But she said she bought them from Ellery."
-    안내자: "하지만 엘러리에게서 샀다고 했잖아요."
+    닐: "하지만 엘러리에게서 샀다고 했잖아요."
 
 057. TOM: "She'd say that. She's a very loyal customer."
     톰: "그렇게 말할 겁니다. 아주 충성스러운 단골이니까요."
@@ -199,7 +199,7 @@
     톰: "누가 저를 그럴듯하다고 한 건 처음이에요."
 
 060. HANDLER: "Don't let it go to your head."
-    안내자: "우쭐해하지는 마세요."
+    닐: "우쭐해하지는 마세요."
 
 061. TOM: "I won't. I'm still afraid."
     톰: "안 그럴게요. 아직 무서워요."
@@ -333,13 +333,13 @@
     톰: "기대하겠습니다."
 
 104. HANDLER: "Tom, you were brilliant."
-    안내자: "톰, 훌륭했어요."
+    닐: "톰, 훌륭했어요."
 
 105. TOM: "I was sweating through my shirt."
     톰: "셔츠가 땀에 젖었습니다."
 
 106. HANDLER: "He didn't hear that."
-    안내자: "그는 못 들었어요."
+    닐: "그는 못 들었어요."
 
 107. TOM: "He heard everything. He's heard everything since Monday."
     톰: "다 들었습니다. 월요일부터 다 들었어요."
@@ -365,7 +365,7 @@
     톰: "하마터면 들통날 뻔했습니다. '엘러리'라고 했을 때 심장이 철렁했거든요." 〔관용구: skip a beat = 심장이 철렁하다〕
 
 114. HANDLER: "You covered it well. You didn't miss a beat."
-    안내자: "잘 덮었어요. 한 박자도 안 놓쳤죠." 〔관용구: miss a beat = 머뭇거리다〕
+    닐: "잘 덮었어요. 한 박자도 안 놓쳤죠." 〔관용구: miss a beat = 머뭇거리다〕
 
 115. TOM: "I must have lost ten years of my life."
     톰: "수명이 10년은 줄었을 겁니다."
@@ -383,85 +383,85 @@
     톰: "추정치로 받겠습니다. 고맙습니다."
 
 120. HANDLER: "Now, let's talk about the elephant in the room."
-    안내자: "이제 모두가 외면하는 문제를 얘기해요." 〔관용구: the elephant in the room = 모두가 아는데 꺼내기 불편한 문제〕
+    닐: "이제 모두가 외면하는 문제를 얘기해요." 〔관용구: the elephant in the room = 모두가 아는데 꺼내기 불편한 문제〕
 
 121. TOM: "Which elephant?"
     톰: "어느 코끼리요?"
 
 122. HANDLER: "Mrs. Holloway. We have to fix her."
-    안내자: "홀러웨이 부인이에요. 그녀를 바로잡아야 해요."
+    닐: "홀러웨이 부인이에요. 그녀를 바로잡아야 해요."
 
 123. TOM: "Fix her?"
     톰: "바로잡다니요?"
 
 124. HANDLER: "Brief her. She needs to know what to say if Moy calls again."
-    안내자: "알려 줘야 한다는 뜻이에요. 모이가 다시 전화하면 뭐라고 할지요."
+    닐: "알려 줘야 한다는 뜻이에요. 모이가 다시 전화하면 뭐라고 할지요."
 
 125. TOM: "She doesn't know I'm 'Harcourt.' She thinks I'm Tom."
     톰: "그녀는 제가 '하코트'인 줄 몰라요. 톰인 줄 알죠."
 
 126. HANDLER: "She doesn't need to know. She needs to say 'I buy them through Mr. Harcourt.'"
-    안내자: "알 필요 없어요. '하코트 씨를 통해 산다'고 말하면 돼요."
+    닐: "알 필요 없어요. '하코트 씨를 통해 산다'고 말하면 돼요."
 
 127. TOM: "She'll want to know why."
     톰: "이유를 알고 싶어 할 겁니다."
 
 128. HANDLER: "Tell her it's a favor for a friend. A white lie."
-    안내자: "친구를 위한 호의라고 하세요. 악의 없는 거짓말이죠." 〔관용구: a white lie = 선의의 거짓말〕
+    닐: "친구를 위한 호의라고 하세요. 악의 없는 거짓말이죠." 〔관용구: a white lie = 선의의 거짓말〕
 
 129. TOM: "A white lie. I'll call her tonight."
     톰: "악의 없는 거짓말. 오늘 밤 전화하겠습니다."
 
 130. HANDLER: "Not you. I'll call. You'll be asleep."
-    안내자: "당신 말고요. 제가 전화할게요. 당신은 자고 있을 거예요."
+    닐: "당신 말고요. 제가 전화할게요. 당신은 자고 있을 거예요."
 
 131. TOM: "You never trust me with the phone."
     톰: "전화는 절대 저에게 안 맡기시는군요."
 
 132. HANDLER: "I trust you with everything else."
-    안내자: "다른 건 전부 맡기잖아요."
+    닐: "다른 건 전부 맡기잖아요."
 
 133. TOM: "That's a very large 'everything.'"
     톰: "'전부'가 아주 크네요."
 
 134. HANDLER: "It is. Don't waste it."
-    안내자: "맞아요. 낭비하지 마세요."
+    닐: "맞아요. 낭비하지 마세요."
 
 135. TOM: "I won't. Nell?"
     톰: "안 할게요. 닐?"
 
 136. HANDLER: "Yes?"
-    안내자: "네?"
+    닐: "네?"
 
 137. TOM: "How many lies can a man tell before he forgets which is which?"
     톰: "사람이 어느 게 어느 건지 잊기 전까지 거짓말을 몇 개까지 할 수 있을까요?"
 
 138. HANDLER: "Three. After that, you need a good memory."
-    안내자: "세 개요. 그 뒤로는 좋은 기억력이 필요해요."
+    닐: "세 개요. 그 뒤로는 좋은 기억력이 필요해요."
 
 139. TOM: "I've told four this week."
     톰: "이번 주에 네 개 했는데요."
 
 140. HANDLER: "Then you've got a good memory."
-    안내자: "그럼 기억력이 좋은 거네요."
+    닐: "그럼 기억력이 좋은 거네요."
 
 141. TOM: "Or a very bad conscience."
     톰: "아니면 아주 나쁜 양심이든가요."
 
 142. HANDLER: "Same thing, in your line of work."
-    안내자: "이 업계에서는 같은 거예요."
+    닐: "이 업계에서는 같은 거예요."
 
 143. TOM: "I'll bear that in mind."
     톰: "명심하겠습니다."
 
 144. HANDLER: "Now eat your breakfast. You look like a ghost."
-    안내자: "이제 아침 드세요. 유령 같아 보여요."
+    닐: "이제 아침 드세요. 유령 같아 보여요."
 
 145. TOM: "A ghost with a very good shirt."
     톰: "아주 좋은 셔츠를 입은 유령이죠."
 
 146. HANDLER: "A ghost with a Jermyn Street shirt."
-    안내자: "저민 스트리트 셔츠를 입은 유령요."
+    닐: "저민 스트리트 셔츠를 입은 유령요."
 
 147. TOM: "That's the best kind."
     톰: "최고의 종류죠."

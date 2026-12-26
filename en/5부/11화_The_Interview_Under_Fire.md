@@ -23,7 +23,7 @@
     톰: "닐, 텔레비전 소리를 키워요."
 
 002. HANDLER: "It's already loud."
-    안내자: "이미 큰데요."
+    닐: "이미 큰데요."
 
 003. TOM: "Then turn it up more."
     톰: "그럼 더 키워요."
@@ -44,13 +44,13 @@
     휘트콤: "제 기쁨입니다."
 
 009. HANDLER: "He looks nervous."
-    안내자: "긴장해 보여요."
+    닐: "긴장해 보여요."
 
 010. TOM: "He looks tan."
     톰: "그을려 보이는데요."
 
 011. HANDLER: "Both can be true."
-    안내자: "둘 다 사실일 수 있죠."
+    닐: "둘 다 사실일 수 있죠."
 
 012. PRESENTER: "Sir Gerald, is it true that you are a trustee of the Albion Trust?"
     진행자: "제럴드 경, 앨비언 트러스트의 수탁자이신 게 사실입니까?"
@@ -80,7 +80,7 @@
     톰: "그는 뱃멀미를 해요."
 
 021. HANDLER: "How do you know that?"
-    안내자: "그걸 어떻게 알아요?"
+    닐: "그걸 어떻게 알아요?"
 
 022. TOM: "Dr. Nair told me."
     톰: "나이르 박사가 말해 줬어요."
@@ -116,7 +116,7 @@
     휘트콤: "저는 수탁자지 회계사가 아닙니다."
 
 033. HANDLER: "That's the third time he's said it."
-    안내자: "세 번째 하는 말이에요."
+    닐: "세 번째 하는 말이에요."
 
 034. TOM: "He's rehearsed."
     톰: "연습했네요."
@@ -163,7 +163,7 @@
     톰: "좋은 대사군요."
 
 048. HANDLER: "He wrote it in the car."
-    안내자: "차에서 썼을 거예요."
+    닐: "차에서 썼을 거예요."
 
 049. PRESENTER: "According to the reporter, the Trust paid for a penthouse in Mayfair."
     진행자: "기자에 따르면 재단이 메이페어의 펜트하우스 비용을 냈습니다."
@@ -184,7 +184,7 @@
     휘트콤: "그랬습니다. 교통은 예측이 안 됩니다."
 
 055. HANDLER: "That's weak."
-    안내자: "약해요."
+    닐: "약해요."
 
 056. TOM: "It's very weak."
     톰: "아주 약하죠."
@@ -226,13 +226,13 @@
     휘트콤: "말씀드릴 수 없습니다."
 
 069. HANDLER: "He's sweating."
-    안내자: "땀을 흘리네요."
+    닐: "땀을 흘리네요."
 
 070. TOM: "In a studio with those lights, anyone would."
     톰: "그 조명 아래에선 누구라도 그렇죠."
 
 071. HANDLER: "Not like that."
-    안내자: "그렇게는 아니에요."
+    닐: "그렇게는 아니에요."
 
 072. PRESENTER: "Let me put it plainly. Why should the public trust you?"
     진행자: "분명히 말씀드리죠. 왜 대중이 당신을 신뢰해야 합니까?"
@@ -276,7 +276,7 @@
     톰: "닐, 눈을 깜빡이고 있어요."
 
 085. HANDLER: "A man blinks when he's calculating."
-    안내자: "계산할 때 눈을 깜빡이죠."
+    닐: "계산할 때 눈을 깜빡이죠."
 
 086. PRESENTER: "Surely you would concede that a Treasury Committee chairman should hold himself to a higher standard."
     진행자: "재무위원회 위원장은 더 높은 기준을 자신에게 적용해야 한다는 걸 인정하시지 않겠습니까?"
@@ -303,13 +303,13 @@
     휘트콤: "어떤 제네바 계좌에 대해서도 책임이 없습니다."
 
 094. HANDLER: "Wait. Say that again."
-    안내자: "잠깐. 다시 말해 봐요."
+    닐: "잠깐. 다시 말해 봐요."
 
 095. TOM: "He said 'any Geneva account.'"
     톰: "'어떤 제네바 계좌든'이라고 했어요."
 
 096. HANDLER: "The presenter said 'the Geneva account.' He said 'any.'"
-    안내자: "진행자는 '그 제네바 계좌'라고 했는데 그는 '어떤'이라고 했어요."
+    닐: "진행자는 '그 제네바 계좌'라고 했는데 그는 '어떤'이라고 했어요."
 
 097. TOM: "He's plural. He knows there's more than one."
     톰: "복수로 말했어요. 하나 이상이라는 걸 아는 거죠."
@@ -330,7 +330,7 @@
     진행자: "우연히 머로 씨 노트의 계좌 수와 일치하는 표현이요?"
 
 103. HANDLER: "What notebook? Did Hale tell them?"
-    안내자: "무슨 노트요? 헤일이 말했나요?"
+    닐: "무슨 노트요? 헤일이 말했나요?"
 
 104. TOM: "No. That's a guess. The presenter's bluffing."
     톰: "아뇨. 추측이에요. 진행자가 떠보는 겁니다."
@@ -354,13 +354,13 @@
     진행자: "그래서 묻고 있습니다. 은행에 대해서요."
 
 111. HANDLER: "He's losing it."
-    안내자: "무너지고 있어요."
+    닐: "무너지고 있어요."
 
 112. TOM: "Not yet. But the foundations are shifting."
     톰: "아직은요. 하지만 토대가 흔들리고 있어요."
 
 113. HANDLER: "Poor Hale. She'll be insufferable now."
-    안내자: "가엾은 헤일. 이제 참을 수 없는 사람이 되겠네요."
+    닐: "가엾은 헤일. 이제 참을 수 없는 사람이 되겠네요."
 
 #### 층 C · 도전 (114–150) — 낭독하지 않음
 
@@ -389,7 +389,7 @@
     휘트콤: "예의를 차린 겁니다."
 
 122. HANDLER: "He's digging a hole for himself."
-    안내자: "스스로 구덩이를 파고 있어요." 〔관용구: dig a hole for oneself = 스스로 곤경을 자초하다〕
+    닐: "스스로 구덩이를 파고 있어요." 〔관용구: dig a hole for oneself = 스스로 곤경을 자초하다〕
 
 123. TOM: "Soon he'll put his foot in his mouth."
     톰: "곧 말실수를 할 거예요." 〔관용구: put one's foot in one's mouth = 말실수를 하다〕
@@ -428,13 +428,13 @@
     톰: "논평을 거부했대요. 사무차관이요."
 
 135. HANDLER: "The one who called Dunmore twice."
-    안내자: "던모어에게 두 번 전화한 사람이요."
+    닐: "던모어에게 두 번 전화한 사람이요."
 
 136. TOM: "I'd say that's him taking a step back."
     톰: "그가 한 발 물러서는 거라고 봐요."
 
 137. HANDLER: "Or him getting a head start."
-    안내자: "혹은 먼저 달아나는 거죠."
+    닐: "혹은 먼저 달아나는 거죠."
 
 138. PRESENTER: "Final question, Sir Gerald. Is there anything in the Albion accounts you wish you could take back?"
     진행자: "마지막 질문입니다, 제럴드 경. 앨비언 계좌에서 되돌리고 싶은 게 있습니까?"
@@ -461,19 +461,19 @@
     휘트콤: "3주 전입니다. 제네바에서요."
 
 146. HANDLER: "Geneva. He said Geneva."
-    안내자: "제네바요. 제네바라고 했어요."
+    닐: "제네바요. 제네바라고 했어요."
 
 147. TOM: "At the lunch, he told me Julian visited London. He never mentioned going to Geneva."
     톰: "점심 때는 줄리안이 런던에 왔다고 했어요. 자기가 제네바에 갔다는 말은 없었죠."
 
 148. HANDLER: "That's the day Julian invited you to dinner."
-    안내자: "줄리안이 당신을 저녁에 초대한 날이에요."
+    닐: "줄리안이 당신을 저녁에 초대한 날이에요."
 
 149. TOM: "So he met Julian a week before the dinner."
     톰: "그러니 저녁 일주일 전에 줄리안을 만난 거죠."
 
 150. HANDLER: "And lied about it. Call Rochat."
-    안내자: "그리고 그걸 숨겼어요. 로샤에게 전화해요."
+    닐: "그리고 그걸 숨겼어요. 로샤에게 전화해요."
 
 ---
 

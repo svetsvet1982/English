@@ -7,7 +7,7 @@
 > - 기능·태그: 후보자 소개와 첫 제안 · T1(현재·일상: 소개/배경 서술) + T3(요청·제안)
 > - 도메인: 제안·소개
 > - 배경: 에든버러. 웨이벌리 역 → 카페 → 로열 마일 근처 서점 지하 사무실 → 호텔 바. 흐린 11월.
-> - 등장인물: TOM(톰 엘러리) · HANDLER(안내자 닐 카버) · CHIEF(국장 던모어) · ANALYST(분석관 나이르 박사)
+> - 등장인물: TOM(톰 엘러리) · HANDLER(닐 카버) · CHIEF(국장 던모어) · ANALYST(분석관 나이르 박사)
 > - 층 배분: B38 M37 A38 C37 = 150턴 (기초 001–038 · 중간 039–075 · 고급 076–113 · 도전 114–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표, Mr./Ms./Dr.에 마침표 있음
 > - 호칭 장치: HANDLER는 "Mr. Ellery"로 시작해 "Tom"으로 바꿔 부르기 시작함(→관계 변화), CHIEF는 끝까지 "Mr. Ellery"
@@ -20,115 +20,115 @@
 #### 층 B · 기초 (001–038) — 낭독하지 않음
 
 001. HANDLER: "Mr. Ellery? I'm Nell Carver. We spoke on the phone."
-    안내자: "엘러리 씨? 닐 카버예요. 전화로 통화했었죠."
+    닐: "엘러리 씨? 닐 카버예요. 전화로 통화했었죠."
 
 002. TOM: "Yes, I remember. Please, call me Tom. Am I late?"
     톰: "네, 기억합니다. 그냥 톰이라고 불러 주세요. 제가 늦었나요?"
 
 003. HANDLER: "No, you're right on time. The train was early, actually."
-    안내자: "아뇨, 딱 시간 맞춰 오셨어요. 사실 기차가 일찍 도착했거든요."
+    닐: "아뇨, 딱 시간 맞춰 오셨어요. 사실 기차가 일찍 도착했거든요."
 
 004. TOM: "That's a first. I thought trains were always late."
     톰: "그건 처음 듣네요. 기차는 항상 늦는 줄 알았는데."
 
 005. HANDLER: "Only when it rains. Today it's just cloudy."
-    안내자: "비 올 때만 그래요. 오늘은 그냥 흐릴 뿐이고요."
+    닐: "비 올 때만 그래요. 오늘은 그냥 흐릴 뿐이고요."
 
 006. TOM: "Then it's a good day. Where are we going?"
     톰: "그럼 좋은 날이군요. 어디로 가는 거죠?"
 
 007. HANDLER: "To an office near the Royal Mile. It's about fifteen minutes on foot. Can you carry that bag?"
-    안내자: "로열 마일 근처 사무실로요. 걸어서 15분쯤 걸려요. 그 가방 들 수 있겠어요?"
+    닐: "로열 마일 근처 사무실로요. 걸어서 15분쯤 걸려요. 그 가방 들 수 있겠어요?"
 
 008. TOM: "Sure, it's light. I only brought two shirts."
     톰: "그럼요, 가벼워요. 셔츠 두 장만 챙겨 왔거든요."
 
 009. HANDLER: "Good. You won't need more. Do you want a coffee before we go up?"
-    안내자: "좋아요. 더 필요하진 않을 거예요. 올라가기 전에 커피 한잔 할래요?"
+    닐: "좋아요. 더 필요하진 않을 거예요. 올라가기 전에 커피 한잔 할래요?"
 
 010. TOM: "Yes, please. Is there a place near here?"
     톰: "네, 좋아요. 이 근처에 가게가 있나요?"
 
 011. HANDLER: "There's a small cafe on the corner. Come with me."
-    안내자: "모퉁이에 작은 카페가 있어요. 따라와요."
+    닐: "모퉁이에 작은 카페가 있어요. 따라와요."
 
 012. TOM: "Lead the way. I haven't been to Edinburgh in years."
     톰: "앞장서세요. 에든버러에 와 본 지 몇 년 됐거든요."
 
 013. HANDLER: "Do you like it?"
-    안내자: "마음에 들어요?"
+    닐: "마음에 들어요?"
 
 014. TOM: "I do. It's old, and loud, and a little bit crazy. Like a good argument."
     톰: "네. 오래됐고, 시끄럽고, 약간 제정신이 아니죠. 좋은 논쟁처럼요."
 
 015. HANDLER: "Two coffees, please. One with milk."
-    안내자: "커피 두 잔 주세요. 하나는 우유 넣어서요."
+    닐: "커피 두 잔 주세요. 하나는 우유 넣어서요."
 
 016. TOM: "Black for me. And can I get a cookie, too? I skipped breakfast."
     톰: "저는 블랙으로요. 쿠키도 하나 먹어도 될까요? 아침을 걸렀거든요."
 
 017. HANDLER: "Sure. Here, have a seat by the window. Nobody listens to us there."
-    안내자: "그럼요. 자, 창가에 앉아요. 거기선 아무도 우리 얘기를 안 들어요."
+    닐: "그럼요. 자, 창가에 앉아요. 거기선 아무도 우리 얘기를 안 들어요."
 
 018. TOM: "Is that important?"
     톰: "그게 중요한가요?"
 
 019. HANDLER: "It's always important. I'll tell you why in a minute."
-    안내자: "언제나 중요하죠. 이유는 조금 있다가 말해 줄게요."
+    닐: "언제나 중요하죠. 이유는 조금 있다가 말해 줄게요."
 
 020. TOM: "You seem very calm, Ms. Carver."
     톰: "아주 침착해 보이시네요, 카버 씨."
 
 021. HANDLER: "Please, call me Nell. And I'm not calm. I'm just good at my job."
-    안내자: "그냥 닐이라고 불러요. 그리고 전 침착한 게 아니에요. 일을 잘할 뿐이죠."
+    닐: "그냥 닐이라고 불러요. 그리고 전 침착한 게 아니에요. 일을 잘할 뿐이죠."
 
 022. TOM: "Fair enough. What is your job, exactly?"
     톰: "그렇군요. 정확히 무슨 일을 하시는 건데요?"
 
 023. HANDLER: "I find people for my boss. I look at their lives, their work, their skills. Then I ask them to come and talk."
-    안내자: "제 상사를 위해 사람을 찾아요. 그 사람들의 삶, 일, 기술을 살펴보고요. 그러고 나서 만나서 얘기해 보자고 청하죠."
+    닐: "제 상사를 위해 사람을 찾아요. 그 사람들의 삶, 일, 기술을 살펴보고요. 그러고 나서 만나서 얘기해 보자고 청하죠."
 
 024. TOM: "And you found me in a pottery in Cornwall."
     톰: "그리고 콘월의 도자기 공방에서 저를 찾으셨고요."
 
 025. HANDLER: "I did. I read about your cups in a magazine. Then I learned a few more things about you."
-    안내자: "맞아요. 잡지에서 당신 컵 기사를 읽었어요. 그러고 나서 당신에 대해 몇 가지 더 알게 됐죠."
+    닐: "맞아요. 잡지에서 당신 컵 기사를 읽었어요. 그러고 나서 당신에 대해 몇 가지 더 알게 됐죠."
 
 026. TOM: "Such as?"
     톰: "예를 들면요?"
 
 027. HANDLER: "That you speak French and Italian. That you're patient. And that you never lose your temper."
-    안내자: "프랑스어와 이탈리아어를 한다는 것. 참을성이 있다는 것. 그리고 절대 화를 내지 않는다는 것."
+    닐: "프랑스어와 이탈리아어를 한다는 것. 참을성이 있다는 것. 그리고 절대 화를 내지 않는다는 것."
 
 028. TOM: "I lost it last Tuesday. A seagull stole my sandwich."
     톰: "지난 화요일엔 냈어요. 갈매기가 제 샌드위치를 훔쳐 갔거든요."
 
 029. HANDLER: "I'll make a note. Finish your coffee. And here's my number. If you need anything, get in touch any time."
-    안내자: "메모해 둘게요. 커피 마저 마셔요. 그리고 이게 제 번호예요. 필요한 게 있으면 언제든 연락해요."
+    닐: "메모해 둘게요. 커피 마저 마셔요. 그리고 이게 제 번호예요. 필요한 게 있으면 언제든 연락해요."
 
 030. TOM: "Is it far?"
     톰: "멀어요?"
 
 031. HANDLER: "No. Up the hill, then left, then through a small door under a bookshop."
-    안내자: "아뇨. 언덕을 올라가서 왼쪽으로 돌고, 서점 아래 작은 문으로 들어가면 돼요."
+    닐: "아뇨. 언덕을 올라가서 왼쪽으로 돌고, 서점 아래 작은 문으로 들어가면 돼요."
 
 032. TOM: "A secret door under a bookshop. That sounds very dramatic."
     톰: "서점 아래의 비밀 문이라. 아주 극적으로 들리네요."
 
 033. HANDLER: "It's just a door. The bookshop is real, and the owner is very nice."
-    안내자: "그냥 문이에요. 서점은 진짜고, 주인도 아주 친절해요."
+    닐: "그냥 문이에요. 서점은 진짜고, 주인도 아주 친절해요."
 
 034. TOM: "And the owner doesn't ask questions."
     톰: "그리고 주인은 질문을 안 하겠죠."
 
 035. HANDLER: "Not anymore. Here, take a look at this photo before we go."
-    안내자: "이제는 안 하죠. 자, 가기 전에 이 사진을 한번 봐요."
+    닐: "이제는 안 하죠. 자, 가기 전에 이 사진을 한번 봐요."
 
 036. TOM: "Who is he?"
     톰: "누구죠?"
 
 037. HANDLER: "My boss. His name is Mr. Dunmore. He said he'd look forward to meeting you."
-    안내자: "제 상사예요. 이름은 던모어 씨고요. 당신을 만나는 걸 기대하고 있다고 했어요."
+    닐: "제 상사예요. 이름은 던모어 씨고요. 당신을 만나는 걸 기대하고 있다고 했어요."
 
 038. TOM: "I'm not sure I look forward to meeting him, but I'm here, so let's go."
     톰: "저는 그분 만나는 게 기대되는지 모르겠지만, 이미 왔으니 가 보죠."
@@ -226,7 +226,7 @@
     톰: "당신 같은 일을 하는 사람치고는 아주 합리적이군요."
 
 069. HANDLER: "He's reasonable until you say yes. After that, he's very demanding."
-    안내자: "승낙하기 전까지만 합리적이에요. 그 뒤엔 요구가 아주 많아지죠."
+    닐: "승낙하기 전까지만 합리적이에요. 그 뒤엔 요구가 아주 많아지죠."
 
 070. CHIEF: "Nell exaggerates. Slightly."
     국장: "닐은 과장하는 편입니다. 약간요."
@@ -288,7 +288,7 @@
     국장: "그렇습니다. 그래서 처음 2주는 훈련에 쓸 겁니다. 카버 씨가 안내자로, 나이르 박사가 코치로 붙고요."
 
 089. HANDLER: "I'll be on the phone, if needed, twenty-four hours a day. I don't sleep much anyway."
-    안내자: "필요하면 하루 24시간 전화받을게요. 어차피 잠도 별로 안 자거든요."
+    닐: "필요하면 하루 24시간 전화받을게요. 어차피 잠도 별로 안 자거든요."
 
 090. TOM: "I'd be grateful for that. I haven't done this kind of work in a decade, and I imagine a few things have changed."
     톰: "그렇게 해 주시면 고맙겠습니다. 이런 일을 한 지 10년이 됐으니 몇 가지는 바뀌었겠죠."
@@ -333,19 +333,19 @@
     국장: "아침까지 시간을 드리는 게 좋겠다고 봅니다. 카버 씨가 호텔까지 안내하고 아침 식사 때 계약서를 가져다 드릴 겁니다."
 
 104. HANDLER: "There's a room booked under Harcourt. It would be a good idea to start getting used to the name."
-    안내자: "하코트 이름으로 방이 예약돼 있어요. 그 이름에 익숙해지기 시작하는 게 좋을 거예요."
+    닐: "하코트 이름으로 방이 예약돼 있어요. 그 이름에 익숙해지기 시작하는 게 좋을 거예요."
 
 105. TOM: "Thomas Harcourt. It still sounds like a stranger's name."
     톰: "토머스 하코트. 아직은 낯선 사람 이름 같네요."
 
 106. HANDLER: "That's the point. Say it out loud a few times tonight."
-    안내자: "그게 핵심이에요. 오늘 밤 몇 번 소리 내어 말해 봐요."
+    닐: "그게 핵심이에요. 오늘 밤 몇 번 소리 내어 말해 봐요."
 
 107. TOM: "Is that part of the training?"
     톰: "그것도 훈련의 일부인가요?"
 
 108. HANDLER: "It's the first lesson. Everyone starts by talking to the bathroom mirror."
-    안내자: "첫 번째 수업이에요. 다들 욕실 거울에다 대고 말하는 걸로 시작하죠."
+    닐: "첫 번째 수업이에요. 다들 욕실 거울에다 대고 말하는 걸로 시작하죠."
 
 109. TOM: "I've talked to worse audiences."
     톰: "더 형편없는 청중에게도 말해 봤습니다."
@@ -368,109 +368,109 @@
     톰: "영광이라고 말해야 할 것 같지만, 솔직히 대부분은 아주 정중하게 겁을 먹은 상태예요."
 
 115. HANDLER: "That's the correct response. If you weren't scared, I'd put you back on the train."
-    안내자: "그게 올바른 반응이에요. 겁이 안 났다면 도로 기차에 태워 보냈을 거예요."
+    닐: "그게 올바른 반응이에요. 겁이 안 났다면 도로 기차에 태워 보냈을 거예요."
 
 116. TOM: "On the face of it, this is a simple job. Smile, buy a vase, listen. So where's the catch?"
     톰: "겉보기에는 간단한 일이죠. 웃고, 꽃병을 사고, 귀를 기울이고. 그럼 함정이 뭡니까?" 〔관용구: on the face of it = 겉으로 보기에는〕
 
 117. HANDLER: "The catch is that the vase costs two hundred thousand pounds, and the man selling it has hurt people for much less."
-    안내자: "함정은 꽃병이 20만 파운드이고, 그걸 파는 남자가 그보다 훨씬 적은 돈 때문에 사람을 해친 적이 있다는 거예요."
+    닐: "함정은 꽃병이 20만 파운드이고, 그걸 파는 남자가 그보다 훨씬 적은 돈 때문에 사람을 해친 적이 있다는 거예요."
 
 118. TOM: "Ah. That is a catch."
     톰: "아. 그건 확실히 함정이네요."
 
 119. HANDLER: "Most people don't say 'ah.' They say a word I won't repeat in a hotel bar."
-    안내자: "대부분은 '아' 라고 안 해요. 호텔 바에서 입에 담기 어려운 단어를 말하죠."
+    닐: "대부분은 '아' 라고 안 해요. 호텔 바에서 입에 담기 어려운 단어를 말하죠."
 
 120. TOM: "I'm saving that word for the second week."
     톰: "그 단어는 둘째 주를 위해 아껴 두고 있습니다."
 
 121. HANDLER: "Smart. Have you ever tried whisky? Real Scottish whisky, not the airport kind."
-    안내자: "현명하네요. 위스키 마셔 본 적 있어요? 공항에서 파는 것 말고, 진짜 스코틀랜드 위스키요."
+    닐: "현명하네요. 위스키 마셔 본 적 있어요? 공항에서 파는 것 말고, 진짜 스코틀랜드 위스키요."
 
 122. TOM: "Once, in my twenties. I remember the taste, and I remember not remembering the rest of the evening."
     톰: "20대에 한 번요. 맛은 기억나는데, 그날 저녁의 나머지는 기억나지 않는다는 사실만 기억납니다."
 
 123. HANDLER: "Then you'll fit right in. Strathearn collects whisky almost as much as porcelain."
-    안내자: "그럼 딱 어울리겠네요. 스트래선은 도자기만큼이나 위스키도 모으거든요."
+    닐: "그럼 딱 어울리겠네요. 스트래선은 도자기만큼이나 위스키도 모으거든요."
 
 124. TOM: "Two vices in one man. How efficient."
     톰: "한 사람에게 악덕이 두 개라. 효율적이군요."
 
 125. HANDLER: "Efficient is the word. He never wastes a minute, and he never wastes a favor."
-    안내자: "효율적이라는 말이 딱이에요. 1분도 낭비하지 않고, 호의도 낭비하지 않죠."
+    닐: "효율적이라는 말이 딱이에요. 1분도 낭비하지 않고, 호의도 낭비하지 않죠."
 
 126. TOM: "Learning to be a different man in two weeks is a tall order, Nell."
     톰: "2주 만에 다른 사람이 되는 법을 배우는 건 만만찮은 요구예요, 닐." 〔관용구: a tall order = 들어주기 어려운 무리한 요구〕
 
 127. HANDLER: "It is. Nobody's asking you to be perfect, just plausible. Perfect people make everybody nervous."
-    안내자: "그렇죠. 완벽해지라는 게 아니라 그럴듯해지라는 거예요. 완벽한 사람은 모두를 불안하게 하니까요."
+    닐: "그렇죠. 완벽해지라는 게 아니라 그럴듯해지라는 거예요. 완벽한 사람은 모두를 불안하게 하니까요."
 
 128. TOM: "I've never made anybody nervous in my life."
     톰: "저는 평생 누구도 불안하게 만든 적이 없습니다."
 
 129. HANDLER: "Then you're starting with a clear advantage."
-    안내자: "그럼 확실한 강점을 안고 시작하는 거네요."
+    닐: "그럼 확실한 강점을 안고 시작하는 거네요."
 
 130. TOM: "What if I get cold feet halfway through?"
     톰: "중간에 겁이 나서 발을 빼고 싶어지면요?" 〔관용구: get cold feet = 막판에 겁먹고 망설이다〕
 
 131. HANDLER: "Then you tell me, and we walk away. I'd rather lose a mission than lose a man who can't sleep at night."
-    안내자: "그러면 나한테 말하고, 우리가 손을 떼요. 밤에 잠 못 자는 사람을 잃느니 임무를 잃는 게 낫거든요."
+    닐: "그러면 나한테 말하고, 우리가 손을 떼요. 밤에 잠 못 자는 사람을 잃느니 임무를 잃는 게 낫거든요."
 
 132. TOM: "That's very generous for your line of work."
     톰: "당신 업계치고는 아주 너그럽군요."
 
 133. HANDLER: "It's not generosity. A scared agent who hides it is far more dangerous than a scared agent who admits it."
-    안내자: "너그러운 게 아니에요. 겁먹은 걸 숨기는 요원이 인정하는 요원보다 훨씬 위험하거든요."
+    닐: "너그러운 게 아니에요. 겁먹은 걸 숨기는 요원이 인정하는 요원보다 훨씬 위험하거든요."
 
 134. TOM: "I'll try to remember that when my knees start shaking."
     톰: "무릎이 떨리기 시작하면 그 말을 기억하려고 해 보죠."
 
 135. HANDLER: "Your knees are allowed. Your voice is not."
-    안내자: "무릎은 떨어도 돼요. 목소리는 안 되고요."
+    닐: "무릎은 떨어도 돼요. 목소리는 안 되고요."
 
 136. TOM: "And how will I know what to say to a man like that?"
     톰: "그런 남자에게 무슨 말을 해야 하는지는 어떻게 알죠?"
 
 137. HANDLER: "We'll rehearse the opening and the exit. In between, we'll play it by ear, because no script survives a dinner with Strathearn."
-    안내자: "도입부와 퇴장은 리허설할 거예요. 그 사이는 상황 봐 가며 임기응변으로 가죠. 스트래선과의 저녁 식사를 견디는 대본은 없으니까요." 〔관용구: play it by ear = 계획 없이 상황에 따라 대처하다〕
+    닐: "도입부와 퇴장은 리허설할 거예요. 그 사이는 상황 봐 가며 임기응변으로 가죠. 스트래선과의 저녁 식사를 견디는 대본은 없으니까요." 〔관용구: play it by ear = 계획 없이 상황에 따라 대처하다〕
 
 138. TOM: "That's not especially comforting."
     톰: "특별히 위로가 되진 않네요."
 
 139. HANDLER: "It wasn't meant to be. It was meant to be true."
-    안내자: "위로하려던 말이 아니에요. 사실이라서 한 말이죠."
+    닐: "위로하려던 말이 아니에요. 사실이라서 한 말이죠."
 
 140. TOM: "I notice that your honesty is the scariest thing about you."
     톰: "당신의 솔직함이 당신에 대해 가장 무서운 점이라는 걸 알겠군요."
 
 141. HANDLER: "My honesty is the only thing keeping you alive. My coffee is the second."
-    안내자: "제 솔직함이 당신을 살려 두는 유일한 거예요. 두 번째는 제 커피고요."
+    닐: "제 솔직함이 당신을 살려 두는 유일한 거예요. 두 번째는 제 커피고요."
 
 142. TOM: "Then I'll respect both."
     톰: "그럼 둘 다 존중하겠습니다."
 
 143. HANDLER: "One more thing. Once you sign, you burn your bridges. The quiet potter in Cornwall disappears for six weeks, and nobody can call him."
-    안내자: "한 가지 더요. 서명하는 순간 돌아갈 다리를 불태우는 거예요. 콘월의 조용한 도예가는 6주 동안 사라지고, 아무도 그에게 전화할 수 없어요." 〔관용구: burn your bridges = 되돌아갈 길을 스스로 끊다〕
+    닐: "한 가지 더요. 서명하는 순간 돌아갈 다리를 불태우는 거예요. 콘월의 조용한 도예가는 6주 동안 사라지고, 아무도 그에게 전화할 수 없어요." 〔관용구: burn your bridges = 되돌아갈 길을 스스로 끊다〕
 
 144. TOM: "Wen will think I've run off to Spain."
     톰: "웬은 제가 스페인으로 도망쳤다고 생각하겠군요."
 
 145. HANDLER: "Let her. It's a better story than the truth."
-    안내자: "그렇게 생각하게 둬요. 진실보다 더 나은 이야기니까요."
+    닐: "그렇게 생각하게 둬요. 진실보다 더 나은 이야기니까요."
 
 146. TOM: "I suppose it is. I'll read the contract tonight and give you my answer in the morning."
     톰: "그렇겠죠. 오늘 밤 계약서를 읽고 아침에 답을 드리겠습니다."
 
 147. HANDLER: "That's all we ask. Sleep well, Mr. Harcourt."
-    안내자: "우리가 바라는 건 그게 전부예요. 잘 자요, 하코트 씨."
+    닐: "우리가 바라는 건 그게 전부예요. 잘 자요, 하코트 씨."
 
 148. TOM: "Not yet. I'm still Ellery until breakfast."
     톰: "아직은 아닙니다. 아침 식사 전까지는 여전히 엘러리예요."
 
 149. HANDLER: "Fair enough. Good night, Mr. Ellery."
-    안내자: "좋아요. 잘 자요, 엘러리 씨."
+    닐: "좋아요. 잘 자요, 엘러리 씨."
 
 150. TOM: "Good night, Nell. And thank you for the cookie. It was the best part of the day."
     톰: "잘 자요, 닐. 그리고 쿠키 고마웠어요. 오늘 하루 중 가장 좋았던 부분이에요."

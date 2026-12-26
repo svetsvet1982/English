@@ -59,7 +59,7 @@
     홀럼: "아주 재미있는 방식이군요."
 
 014. HANDLER: "On Saturday morning, a dock office in Rotterdam received an inquiry about that ship."
-    안내자: "토요일 아침 로테르담 부두 사무소가 그 배에 대한 문의를 받았어요."
+    닐: "토요일 아침 로테르담 부두 사무소가 그 배에 대한 문의를 받았어요."
 
 015. SUSPECT: "Coincidence."
     홀럼: "우연입니다."
@@ -101,7 +101,7 @@
     홀럼: "대답하지 않겠습니다."
 
 028. HANDLER: "Why not?"
-    안내자: "왜죠?"
+    닐: "왜죠?"
 
 029. SUSPECT: "Because it isn't a question. It's an accusation."
     홀럼: "질문이 아니라 고발이니까요."
@@ -145,7 +145,7 @@
     홀럼: "조작된 일에는 협조하지 않겠습니다."
 
 042. HANDLER: "It's not a fabrication. We have the badge, the slips, and the Rotterdam inquiry."
-    안내자: "조작이 아니에요. 배지, 신청서, 로테르담 문의가 있습니다."
+    닐: "조작이 아니에요. 배지, 신청서, 로테르담 문의가 있습니다."
 
 043. SUSPECT: "You have a badge that wasn't in my possession on the tenth. You have slips with my initials, and you have a dock office. Is that all?"
     홀럼: "10일에는 제가 갖고 있지 않던 배지가 있고, 제 이니셜이 적힌 신청서가 있고, 부두 사무소가 있군요. 그게 전부입니까?"
@@ -190,7 +190,7 @@
     홀럼: "제 탓이 아닙니다."
 
 057. HANDLER: "Isn't it? You insisted that he go to Lisbon."
-    안내자: "아닌가요? 그를 리스본에 보내자고 우긴 건 당신이에요."
+    닐: "아닌가요? 그를 리스본에 보내자고 우긴 건 당신이에요."
 
 058. SUSPECT: "Hugh told you that over a very nice dinner."
     홀럼: "휴가 아주 훌륭한 저녁 식사 자리에서 그렇게 말했겠죠."
@@ -232,7 +232,7 @@
     홀럼: "말실수입니다. 따라오시죠."
 
 071. HANDLER: "I'd say that was another slip."
-    안내자: "또 하나의 실수 같은데요."
+    닐: "또 하나의 실수 같은데요."
 
 072. SUSPECT: "You're welcome to say anything you like."
     홀럼: "하고 싶은 말은 얼마든지 하세요."
@@ -282,7 +282,7 @@
     홀럼: "저를 보호한다. 제가 만난 적 없는 사람에게서요."
 
 087. HANDLER: "Never met. That's a careful way to put it."
-    안내자: "만난 적 없다. 조심스러운 표현이네요."
+    닐: "만난 적 없다. 조심스러운 표현이네요."
 
 088. SUSPECT: "I'm a careful man."
     홀럼: "저는 조심스러운 사람입니다."
@@ -306,7 +306,7 @@
     홀럼: "그 사무소는 전혀 모릅니다."
 
 095. HANDLER: "Then you won't mind if we ask them."
-    안내자: "그럼 우리가 그들에게 물어봐도 괜찮겠죠."
+    닐: "그럼 우리가 그들에게 물어봐도 괜찮겠죠."
 
 096. SUSPECT: "Ask whomever you like. Banks protect their clients, Ms. Carver. It's what they do."
     홀럼: "누구에게든 물어보세요. 은행은 고객을 보호합니다, 카버 씨. 그게 그들의 일이죠."
@@ -342,7 +342,7 @@
     홀럼: "거의 그렇게 말씀하셨죠."
 
 107. HANDLER: "We've said what the evidence says."
-    안내자: "우리는 증거가 말하는 것을 말했을 뿐이에요."
+    닐: "우리는 증거가 말하는 것을 말했을 뿐이에요."
 
 108. SUSPECT: "Evidence is a story told by whoever collects it."
     홀럼: "증거란 그것을 모은 사람이 들려주는 이야기입니다."
@@ -368,13 +368,13 @@
     홀럼: "저는 궁지에 있지 않습니다. 제 사무실에 있습니다."
 
 115. HANDLER: "You're in both."
-    안내자: "둘 다예요."
+    닐: "둘 다예요."
 
 116. SUSPECT: "You're barking up the wrong tree, Ms. Carver."
     홀럼: "엉뚱한 사람을 쫓고 계시군요, 카버 씨." 〔관용구: bark up the wrong tree = 엉뚱한 대상을 추궁하다·잘못 짚다〕
 
 117. HANDLER: "Then show me the right one."
-    안내자: "그럼 옳은 사람이 누군지 보여 주세요."
+    닐: "그럼 옳은 사람이 누군지 보여 주세요."
 
 118. SUSPECT: "I won't do your job for you."
     홀럼: "당신 일을 대신 해 주지는 않겠습니다."
@@ -398,7 +398,7 @@
     홀럼: "제가 아닙니다. 아침 7시에 저를 여기 불러 모은 당신들이 깨뜨렸죠."
 
 125. HANDLER: "He's good. He turns it around every time."
-    안내자: "대단하네요. 매번 뒤집어 놓아요."
+    닐: "대단하네요. 매번 뒤집어 놓아요."
 
 126. SUSPECT: "I've no intention of falling on my sword for a clerical error."
     홀럼: "사무상 실수 때문에 책임을 뒤집어쓸 생각은 없습니다." 〔관용구: fall on one's sword = 책임을 지고 스스로 물러나다·희생하다〕
@@ -434,7 +434,7 @@
     홀럼: "그렇다면 당신의 사면을 거절합니다."
 
 137. HANDLER: "He's not going to budge."
-    안내자: "꿈쩍도 안 하겠네요."
+    닐: "꿈쩍도 안 하겠네요."
 
 138. SUSPECT: "I'm a very heavy man, Ms. Carver. I don't move easily."
     홀럼: "저는 아주 무거운 사람입니다, 카버 씨. 쉽게 움직이지 않죠."
@@ -458,7 +458,7 @@
     홀럼: "저는 늘 침착합니다. 아무에게나 물어보세요."
 
 145. HANDLER: "We're leaving. But we'll be back."
-    안내자: "가겠습니다. 하지만 다시 올 거예요."
+    닐: "가겠습니다. 하지만 다시 올 거예요."
 
 146. SUSPECT: "I'm sure you will. Do close the door on your way out."
     홀럼: "그러시겠죠. 나가실 때 문은 닫아 주십시오."

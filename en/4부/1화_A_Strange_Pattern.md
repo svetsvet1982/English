@@ -7,7 +7,7 @@
 > - 기능·태그: 이상 징후 발견과 보고 · T8(추측·의심) + T9(간접화법·보고)
 > - 도메인: 징후·보고
 > - 배경: 런던 관공서 지구 근처 별관 사무실(수요일 밤~새벽, 비). 마르세유 작전 직후.
-> - 등장인물: TOM(톰 엘러리) · HANDLER(안내자 닐 카버) · ANALYST(분석관 나이르 박사). 언급만: CHIEF(국장 던모어), Vasco(리스본 브로커)
+> - 등장인물: TOM(톰 엘러리) · HANDLER(닐 카버) · ANALYST(분석관 나이르 박사). 언급만: CHIEF(국장 던모어), Vasco(리스본 브로커)
 > - 층 배분: B38 M37 A38 C37 = 150턴 (기초 001–038 · 중간 039–075 · 고급 076–113 · 도전 114–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표
 > - 말투: ANALYST 수치·가설 중심, HANDLER 짧은 구어, CHIEF는 직접 등장하지 않고 간접화법으로만 전달됨
@@ -136,7 +136,7 @@
 #### 층 M · 중간 (039–075) — 낭독하지 않음
 
 039. HANDLER: "Sorry I'm late. Dunmore kept me for forty minutes. What did I miss?"
-    안내자: "늦어서 미안해요. 던모어가 40분이나 붙잡았어요. 제가 뭘 놓쳤죠?"
+    닐: "늦어서 미안해요. 던모어가 40분이나 붙잡았어요. 제가 뭘 놓쳤죠?"
 
 040. TOM: "Nair found something. She'll explain."
     톰: "나이르 박사가 뭔가 찾았어요. 직접 설명할 거예요."
@@ -145,13 +145,13 @@
     분석관: "짧게 말할게요. 2년 동안 실패한 작전이 일곱 건이고, 하나같이 목요일 브리핑과 연결돼 있어요."
 
 042. HANDLER: "Seven? I only counted five."
-    안내자: "일곱이요? 저는 다섯 건만 셌는데요."
+    닐: "일곱이요? 저는 다섯 건만 셌는데요."
 
 043. ANALYST: "The other two were closed quietly. Nobody wrote a report."
     분석관: "나머지 둘은 조용히 종결됐어요. 아무도 보고서를 쓰지 않았죠."
 
 044. HANDLER: "That means someone must have decided to hide them."
-    안내자: "그렇다면 누군가가 숨기기로 결정했던 게 틀림없네요."
+    닐: "그렇다면 누군가가 숨기기로 결정했던 게 틀림없네요."
 
 045. ANALYST: "Or someone was embarrassed."
     분석관: "아니면 누군가 창피했거나요."
@@ -160,7 +160,7 @@
     톰: "창피한 사람은 보통 작전 두 건을 묻어 버리지 않죠."
 
 047. HANDLER: "No. And it can't have been an accident. Two missing reports in two years? That's not careless, that's deliberate."
-    안내자: "그렇죠. 그리고 사고였을 리가 없어요. 2년 동안 보고서 두 건이 빠졌다고요? 부주의가 아니라 의도적이에요."
+    닐: "그렇죠. 그리고 사고였을 리가 없어요. 2년 동안 보고서 두 건이 빠졌다고요? 부주의가 아니라 의도적이에요."
 
 048. TOM: "Who has access to the Thursday files?"
     톰: "목요일 파일에 접근할 수 있는 사람이 누구죠?"
@@ -169,7 +169,7 @@
     분석관: "국장, 부국장, 과장 세 명, 당직 장교, 그리고 저예요."
 
 050. HANDLER: "That's seven people. You're counting yourself?"
-    안내자: "일곱 명이네요. 본인도 센 거예요?"
+    닐: "일곱 명이네요. 본인도 센 거예요?"
 
 051. ANALYST: "I'm counting everyone. That's how you stay honest."
     분석관: "전부 다 세요. 그래야 정직해질 수 있으니까요."
@@ -181,7 +181,7 @@
     분석관: "일곱 명이지만, 지난주에 더 이상한 걸 발견했어요. 새벽 2시에 기록 보관소에서 출입 배지가 찍혔는데, 그날 배지 주인은 해외, 리스본에 있었어요."
 
 054. HANDLER: "That can't have been a mistake either. Whose badge?"
-    안내자: "그것도 실수였을 리 없네요. 누구 배지죠?"
+    닐: "그것도 실수였을 리 없네요. 누구 배지죠?"
 
 055. ANALYST: "I'd rather not say yet. I'd like to rule out a technical fault first."
     분석관: "아직은 말하고 싶지 않아요. 먼저 기술적 오류 가능성부터 배제하고 싶어요."
@@ -193,13 +193,13 @@
     분석관: "그에게 말 안 했어요."
 
 058. HANDLER: "Why not?"
-    안내자: "왜요?"
+    닐: "왜요?"
 
 059. ANALYST: "Because he's on the list, Nell. So are you."
     분석관: "그도 목록에 있으니까요, 닐. 당신도요."
 
 060. HANDLER: "I know. I'd put myself on it too, if I were you."
-    안내자: "알아요. 제가 당신이었어도 저를 올렸을 거예요."
+    닐: "알아요. 제가 당신이었어도 저를 올렸을 거예요."
 
 061. TOM: "Then why did you tell us?"
     톰: "그런데 왜 우리에게 말했죠?"
@@ -214,13 +214,13 @@
     분석관: "친절이 아니에요. 알리바이예요. 확인했거든요."
 
 065. HANDLER: "You checked me?"
-    안내자: "저를 조사했다고요?"
+    닐: "저를 조사했다고요?"
 
 066. ANALYST: "I checked everyone. I'm sorry. It's the job."
     분석관: "모두를 조사했어요. 미안해요. 그게 일이라서요."
 
 067. HANDLER: "I'd have done the same. I'm only annoyed that I didn't think of it first."
-    안내자: "저라도 그랬을 거예요. 제가 먼저 생각하지 못한 게 짜증 날 뿐이죠."
+    닐: "저라도 그랬을 거예요. 제가 먼저 생각하지 못한 게 짜증 날 뿐이죠."
 
 068. TOM: "So the plan is to tell nobody."
     톰: "그러니까 계획은 아무에게도 말하지 않는 거군요."
@@ -229,7 +229,7 @@
     분석관: "당분간은요. 던모어가 지난달 저한테, 장관에게도 비슷한 말을 했다고 했어요. 유출이 있을지도 모른다고요."
 
 070. HANDLER: "He told you that?"
-    안내자: "그가 그렇게 말했다고요?"
+    닐: "그가 그렇게 말했다고요?"
 
 071. ANALYST: "He said that he suspected one, but he wouldn't say who. He said it was 'too early for names.'"
     분석관: "유출이 있다고 의심은 하지만 누군지는 말하지 않겠다고 했어요. '이름을 거론하기엔 이르다'면서요."
@@ -241,7 +241,7 @@
     분석관: "저도 그렇게 생각했어요. 그리고 저는 오직 자기에게만 보고하라고도 했고요."
 
 074. HANDLER: "And you're breaking that order tonight."
-    안내자: "그런데 오늘 밤 그 명령을 어기고 있는 거네요."
+    닐: "그런데 오늘 밤 그 명령을 어기고 있는 거네요."
 
 075. ANALYST: "I'm making a judgment. There's a difference. I hope."
     분석관: "저는 판단을 내리는 거예요. 차이가 있죠. 그러길 바라요."
@@ -255,7 +255,7 @@
     분석관: "제 해석도 그래요. 그 짓을 하는 사람에게는 구매자가 있을 테고, 구매자에게는 타이밍이 필요하다고 보는 게 합리적이죠."
 
 078. HANDLER: "Then Thursday isn't a coincidence at all. It's a schedule."
-    안내자: "그럼 목요일은 우연이 아니라 일정이네요."
+    닐: "그럼 목요일은 우연이 아니라 일정이네요."
 
 079. ANALYST: "In all likelihood, yes. Someone sells the material on Thursday night, and the target moves by Friday morning."
     분석관: "십중팔구 그래요. 누군가 목요일 밤에 자료를 팔고, 표적은 금요일 아침까지 움직이는 거죠."
@@ -267,7 +267,7 @@
     분석관: "마르세유는 패턴을 확인해 주는 예외예요. 마지막 순간까지 거의 아무에게도 알리지 않았고, 이번에는 아무도 도망치지 않았죠."
 
 082. HANDLER: "Because we only announced it on Monday."
-    안내자: "월요일에야 발표했으니까요."
+    닐: "월요일에야 발표했으니까요."
 
 083. ANALYST: "Exactly. Which suggests that the leak depends on advance notice. If you shorten the gap, the leak has no time to work."
     분석관: "맞아요. 그건 유출이 사전 통보에 의존한다는 걸 시사해요. 간격을 줄이면 유출이 작동할 시간이 없죠."
@@ -279,7 +279,7 @@
     분석관: "제가 가진 유일하게 희망적인 사실이에요. 어쩌면 우리가 모르는 연결되지 않은 두 번째 유출이 있을 수도 있고요."
 
 086. HANDLER: "Let's not invent a second problem before we've solved the first."
-    안내자: "첫 번째 문제를 풀기 전에 두 번째 문제를 만들어 내지는 말죠."
+    닐: "첫 번째 문제를 풀기 전에 두 번째 문제를 만들어 내지는 말죠."
 
 087. TOM: "Agreed. What about sources? Were any of the failed operations compromised through a phone?"
     톰: "동의해요. 정보원은요? 실패한 작전 중에 전화로 정보가 샌 경우가 있었나요?"
@@ -288,7 +288,7 @@
     분석관: "리스본의 해결사 바스쿠라는 남자가 런던의 누군가에게서 경고를 받았다고 주장했어요. 경고는 문자로 왔다고 했고요."
 
 089. HANDLER: "Claimed? You didn't believe him?"
-    안내자: "주장했다고요? 믿지 않았나요?"
+    닐: "주장했다고요? 믿지 않았나요?"
 
 090. ANALYST: "I believed that he believed it. That's different from knowing."
     분석관: "그가 그렇게 믿고 있다는 건 믿었어요. 그건 아는 것과 다르죠."
@@ -300,7 +300,7 @@
     분석관: "가능해요. 사실은 누군가 그랬을 가능성이 아주 커요."
 
 093. HANDLER: "A plant? A false witness?"
-    안내자: "심어 놓은 사람이요? 거짓 증인?"
+    닐: "심어 놓은 사람이요? 거짓 증인?"
 
 094. ANALYST: "Perhaps. Or perhaps Vasco is simply a frightened man who needs a story that makes him less guilty."
     분석관: "그럴 수도요. 아니면 바스쿠는 죄를 덜어 줄 이야기가 필요한 겁먹은 남자일 뿐일 수도 있고요."
@@ -312,13 +312,13 @@
     분석관: "그리고 제가 입을 다물기를 바라는 남자 하나요."
 
 097. HANDLER: "Dunmore."
-    안내자: "던모어."
+    닐: "던모어."
 
 098. ANALYST: "I didn't say that."
     분석관: "제가 그렇게 말하진 않았어요."
 
 099. HANDLER: "You didn't have to."
-    안내자: "말할 필요도 없었죠."
+    닐: "말할 필요도 없었죠."
 
 100. TOM: "Let's be careful. If we accuse the wrong person, the right one will be warned."
     톰: "조심하죠. 엉뚱한 사람을 지목하면 진짜 범인이 경고를 받게 됩니다."
@@ -327,7 +327,7 @@
     분석관: "그래서 아무도 지목하지 않는 거예요. 확률을 설명하고 있을 뿐이죠."
 
 102. HANDLER: "A probability with a very long shadow."
-    안내자: "아주 긴 그림자를 가진 확률이네요."
+    닐: "아주 긴 그림자를 가진 확률이네요."
 
 103. ANALYST: "A shadow that, I'm sorry to say, reaches the top floor."
     분석관: "유감스럽게도 맨 위층까지 닿는 그림자예요."
@@ -339,7 +339,7 @@
     분석관: "세 가지요. 첫째, 누구에게도 말하지 말 것. 둘째, 지난 18개월 치 보관소 기록을 같이 확인할 것. 셋째, 누가 이득을 보는지 생각할 것."
 
 106. HANDLER: "Who benefits is the oldest question in this business."
-    안내자: "누가 이득을 보느냐는 이 바닥에서 가장 오래된 질문이죠."
+    닐: "누가 이득을 보느냐는 이 바닥에서 가장 오래된 질문이죠."
 
 107. TOM: "It's the oldest question in any business. It's just that we get shot at more often."
     톰: "어떤 업계에서든 가장 오래된 질문이죠. 우리는 총에 맞을 확률이 좀 더 높을 뿐이고요."
@@ -354,7 +354,7 @@
     분석관: "저도요. 좋은 징조라고 생각해요. 긴장하지 않는 사람들이 오히려 걱정되거든요."
 
 111. HANDLER: "I'll take the archive. Tom, you take the phone records."
-    안내자: "저는 보관소를 맡을게요. 톰, 당신은 통화 기록을 맡아요."
+    닐: "저는 보관소를 맡을게요. 톰, 당신은 통화 기록을 맡아요."
 
 112. TOM: "I'll need coffee."
     톰: "커피가 필요하겠네요."
@@ -368,7 +368,7 @@
     톰: "새벽 1시인데 우리에겐 일곱 개의 이름과 두통이 있군요. 하룻밤 일치고 나쁘지 않아요." 〔영국식 완곡 표현: Not a bad… = 꽤 괜찮다〕
 
 115. HANDLER: "It's a good thing you're a potter. Patience, not panic."
-    안내자: "당신이 도예가라 다행이에요. 조급함이 아니라 인내심이죠."
+    닐: "당신이 도예가라 다행이에요. 조급함이 아니라 인내심이죠."
 
 116. TOM: "Panic is for people with shorter lives."
     톰: "공황은 더 짧게 사는 사람들 몫이죠."
@@ -377,7 +377,7 @@
     분석관: "악마의 변호인 역할을 해 볼게요. 목요일 패턴이 헛다리 짚게 하는 미끼라면요?" 〔관용구: red herring = 주의를 딴 데로 돌리는 가짜 단서〕
 
 118. HANDLER: "Meaning?"
-    안내자: "무슨 뜻이죠?"
+    닐: "무슨 뜻이죠?"
 
 119. ANALYST: "Meaning someone wants us to stare at the calendar, so we don't look at the people."
     분석관: "누군가 우리가 사람을 보지 않도록 달력만 쳐다보게 만들고 있다는 뜻이에요."
@@ -389,7 +389,7 @@
     분석관: "영리함이 제 유일한 자격이에요."
 
 122. HANDLER: "And a little paranoia."
-    안내자: "그리고 약간의 편집증도요."
+    닐: "그리고 약간의 편집증도요."
 
 123. ANALYST: "A professional amount."
     분석관: "직업적인 수준의 양이죠."
@@ -398,7 +398,7 @@
     톰: "점들을 이을 수가 없어요. 점은 너무 많고 선은 부족해요." 〔관용구: connect the dots = 흩어진 정보를 연결해 전체 그림을 파악하다〕
 
 125. HANDLER: "That's what the archive logs are for. Drawing lines."
-    안내자: "그래서 보관소 기록이 있는 거죠. 선을 긋기 위해서요."
+    닐: "그래서 보관소 기록이 있는 거죠. 선을 긋기 위해서요."
 
 126. TOM: "Eighteen months of logs? That's like looking for a needle in a haystack."
     톰: "18개월 치 기록이라니. 건초 더미에서 바늘 찾기네요." 〔관용구: a needle in a haystack = 찾기 거의 불가능한 것〕
@@ -413,7 +413,7 @@
     분석관: "네. 나머지는 전부 건초예요."
 
 130. HANDLER: "If we start asking questions about the badge, we might tip our hand."
-    안내자: "그 배지에 대해 질문하기 시작하면 우리 패를 드러낼 수도 있어요." 〔관용구: tip one's hand = 의도·계획을 상대에게 들키다〕
+    닐: "그 배지에 대해 질문하기 시작하면 우리 패를 드러낼 수도 있어요." 〔관용구: tip one's hand = 의도·계획을 상대에게 들키다〕
 
 131. ANALYST: "Which is why I only want you two to look. No questions, no emails, no phone calls."
     분석관: "그래서 두 분은 보기만 하길 바라요. 질문도, 이메일도, 전화도 안 돼요."
@@ -422,13 +422,13 @@
     톰: "침묵은 제가 잘하는 기술이죠. 폴가로 마을에 물어보세요."
 
 133. HANDLER: "Don't say Polgarrow in the office. Someone could be listening."
-    안내자: "사무실에서 폴가로라는 이름은 말하지 마요. 누가 듣고 있을 수도 있어요."
+    닐: "사무실에서 폴가로라는 이름은 말하지 마요. 누가 듣고 있을 수도 있어요."
 
 134. TOM: "Everyone knows where I live, Nell. It's on my real passport."
     톰: "다들 내가 어디 사는지 알아요, 닐. 진짜 여권에 적혀 있으니까요."
 
 135. HANDLER: "Then use a new one. We'll invent a village for you."
-    안내자: "그럼 새로 쓰세요. 당신을 위해 마을 하나를 지어 낼게요."
+    닐: "그럼 새로 쓰세요. 당신을 위해 마을 하나를 지어 낼게요."
 
 136. TOM: "I'm very attached to the old village."
     톰: "전 옛 마을에 애착이 아주 큽니다."
@@ -443,13 +443,13 @@
     분석관: "사실 목요일 아침이에요. 우리는 이미 늦었죠."
 
 140. HANDLER: "One more thing. If this works out neatly, I'll start worrying. It would be too good to be true."
-    안내자: "한 가지 더요. 이게 깔끔하게 풀린다면 오히려 걱정될 거예요. 너무 좋아서 믿기 어려운 일이니까요." 〔관용구: too good to be true = 너무 좋아서 오히려 믿기 힘든〕
+    닐: "한 가지 더요. 이게 깔끔하게 풀린다면 오히려 걱정될 거예요. 너무 좋아서 믿기 어려운 일이니까요." 〔관용구: too good to be true = 너무 좋아서 오히려 믿기 힘든〕
 
 141. TOM: "Do you have a rule for that?"
     톰: "그에 대한 규칙이라도 있어요?"
 
 142. HANDLER: "Yes. Whenever it's easy, it's wrong."
-    안내자: "네. 쉬우면 틀린 거예요."
+    닐: "네. 쉬우면 틀린 거예요."
 
 143. ANALYST: "I'd add: whenever it's wrong, it's probably someone we like."
     분석관: "저라면 이렇게 덧붙이겠어요. 틀렸다면 아마도 우리가 좋아하는 사람일 거라고요."
@@ -461,7 +461,7 @@
     분석관: "피곤해서요. 쾌활한 척하면 거짓말이 되겠죠."
 
 146. HANDLER: "Go home, Nair. Sleep three hours. We start at eight."
-    안내자: "집에 가요, 나이르. 세 시간만 자요. 8시에 시작해요."
+    닐: "집에 가요, 나이르. 세 시간만 자요. 8시에 시작해요."
 
 147. ANALYST: "And you, Tom?"
     분석관: "톰은요?"
@@ -470,7 +470,7 @@
     톰: "필요하면 바닥에서라도 자죠. 도자기가 어디서든 자는 법을 가르쳐 줬거든요."
 
 149. HANDLER: "Pots don't sleep."
-    안내자: "도자기는 안 자요."
+    닐: "도자기는 안 자요."
 
 150. TOM: "No, but they wait. That's the same skill."
     톰: "안 자죠, 하지만 기다려요. 그것도 같은 기술이에요."

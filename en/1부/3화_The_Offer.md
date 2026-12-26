@@ -41,7 +41,7 @@
     톰: "뜨거우면 충분합니다. 고맙습니다."
 
 008. HANDLER: "Sugar, Mr. Ellery?"
-    안내자: "설탕 넣으세요, 엘러리 씨?"
+    닐: "설탕 넣으세요, 엘러리 씨?"
 
 009. TOM: "No sugar. Milk, if you have it."
     톰: "설탕은 빼고요. 우유는 있으면 주세요."
@@ -80,13 +80,13 @@
     톰: "하지만 콘월에선 양동이를 어디에 둬야 하는지 알아요."
 
 021. HANDLER: "There's a man in Venice. His name is Marco Vitale."
-    안내자: "베네치아에 한 남자가 있어요. 이름은 마르코 비탈레."
+    닐: "베네치아에 한 남자가 있어요. 이름은 마르코 비탈레."
 
 022. TOM: "Who is he?"
     톰: "누굽니까?"
 
 023. HANDLER: "He sells glass on the island of Murano."
-    안내자: "무라노 섬에서 유리를 팔아요."
+    닐: "무라노 섬에서 유리를 팔아요."
 
 024. TOM: "Glass. Again."
     톰: "유리. 또요."
@@ -122,7 +122,7 @@
     톰: "왜 접니까?"
 
 035. HANDLER: "Marco says he trusts a potter."
-    안내자: "마르코는 도예가를 믿는다고 해요."
+    닐: "마르코는 도예가를 믿는다고 해요."
 
 036. TOM: "What do you need from me, exactly?"
     톰: "정확히 제게서 필요한 게 뭡니까?"
@@ -148,13 +148,13 @@
     톰: "보너스는 필요 없습니다. 제 공방이 어떻게 되는지 알아야 합니다."
 
 043. HANDLER: "Wen can run it for a week, can't she?"
-    안내자: "웬이 일주일은 운영할 수 있죠, 그렇지 않나요?"
+    닐: "웬이 일주일은 운영할 수 있죠, 그렇지 않나요?"
 
 044. TOM: "Wen is afraid of the kiln."
     톰: "웬은 가마를 무서워해요."
 
 045. HANDLER: "Then she'll have a week of cold tea and clean floors."
-    안내자: "그럼 일주일 동안 식은 차와 깨끗한 바닥만 있겠네요."
+    닐: "그럼 일주일 동안 식은 차와 깨끗한 바닥만 있겠네요."
 
 046. TOM: "What if I get caught?"
     톰: "제가 붙잡히면요?"
@@ -193,7 +193,7 @@
     분석관: "셋이면 더 낫겠지만 닐이 필요해요."
 
 058. HANDLER: "Thank you, Doctor. I'll take that as a compliment."
-    안내자: "고마워요, 박사님. 칭찬으로 받아들일게요."
+    닐: "고마워요, 박사님. 칭찬으로 받아들일게요."
 
 059. ANALYST: "It was a statistic."
     분석관: "통계였어요."
@@ -226,19 +226,19 @@
     톰: "유념하겠습니다."
 
 069. HANDLER: "Do you want to see the file on Marco?"
-    안내자: "마르코 파일을 보시겠어요?"
+    닐: "마르코 파일을 보시겠어요?"
 
 070. TOM: "Is it thick?"
     톰: "두껍습니까?"
 
 071. HANDLER: "It's two pages. One is a photograph."
-    안내자: "두 장이에요. 한 장은 사진이고요."
+    닐: "두 장이에요. 한 장은 사진이고요."
 
 072. TOM: "Of Marco?"
     톰: "마르코의?"
 
 073. HANDLER: "Of a glass fish. He never lets us photograph his face."
-    안내자: "유리 물고기요. 그는 자기 얼굴 촬영을 절대 허락하지 않아요."
+    닐: "유리 물고기요. 그는 자기 얼굴 촬영을 절대 허락하지 않아요."
 
 074. TOM: "I like him already."
     톰: "벌써 마음에 드는군요."
@@ -282,7 +282,7 @@
     톰: "정확한 해석입니다."
 
 087. HANDLER: "Mr. Ellery, I think what the Chief is saying is that nobody can promise the job will finish on time."
-    안내자: "엘러리 씨, 국장님 말씀은 일이 제때 끝난다고 약속할 사람은 없다는 뜻인 것 같아요."
+    닐: "엘러리 씨, 국장님 말씀은 일이 제때 끝난다고 약속할 사람은 없다는 뜻인 것 같아요."
 
 088. TOM: "Could you clarify what happens if it doesn't?"
     톰: "끝나지 않으면 어떻게 되는지 분명히 말씀해 주시겠습니까?"
@@ -330,7 +330,7 @@
     국장: "알고 있네."
 
 103. HANDLER: "Perhaps we could take a short break?"
-    안내자: "잠깐 쉬는 게 어떨까요?"
+    닐: "잠깐 쉬는 게 어떨까요?"
 
 104. TOM: "A break would be welcome."
     톰: "쉬는 건 환영입니다."
@@ -371,7 +371,7 @@
     톰: "머그컵 만드는 사람에게는 힘든 요구죠."
 
 116. HANDLER: "A man who makes mugs and used to climb through windows."
-    안내자: "머그컵을 만들고 한때 창문으로 기어오르던 사람이죠."
+    닐: "머그컵을 만들고 한때 창문으로 기어오르던 사람이죠."
 
 117. TOM: "I used to climb through windows. Now I go around by the door."
     톰: "창문으로 오르곤 했죠. 지금은 문으로 돌아다닙니다."
@@ -395,19 +395,19 @@
     톰: "그래서 우리는 어디에 와 있는 겁니까?"
 
 124. HANDLER: "The ball is in your court, Mr. Ellery."
-    안내자: "공은 엘러리 씨 쪽에 있어요." 〔관용구: the ball is in your court = 이제 결정은 당신 몫이다〕
+    닐: "공은 엘러리 씨 쪽에 있어요." 〔관용구: the ball is in your court = 이제 결정은 당신 몫이다〕
 
 125. TOM: "I've never liked that expression. Whoever has the ball gets hit."
     톰: "그 표현은 싫었습니다. 공을 가진 사람이 맞거든요."
 
 126. HANDLER: "Then call the shots. Tell us how you'd like to do it."
-    안내자: "그럼 당신이 정하세요. 어떻게 하고 싶은지 말씀해 주세요." 〔관용구: call the shots = 결정권을 쥐다, 주도하다〕
+    닐: "그럼 당신이 정하세요. 어떻게 하고 싶은지 말씀해 주세요." 〔관용구: call the shots = 결정권을 쥐다, 주도하다〕
 
 127. TOM: "Call the shots? In this building?"
     톰: "결정권이요? 이 건물에서요?"
 
 128. HANDLER: "For one week."
-    안내자: "일주일 동안만요."
+    닐: "일주일 동안만요."
 
 129. TOM: "All right. Here are my terms. No weapon. I pick my own route. And nobody follows me."
     톰: "좋습니다. 제 조건입니다. 무기는 없고, 경로는 제가 고르고, 아무도 저를 따라오지 않는 겁니다."
@@ -428,13 +428,13 @@
     톰: "그럼 지도는 믿겠습니다."
 
 135. HANDLER: "And me?"
-    안내자: "저는요?"
+    닐: "저는요?"
 
 136. TOM: "You, I'll trust the way I trust a kiln. Carefully."
     톰: "당신은 가마를 믿는 방식으로 믿겠습니다. 조심스럽게."
 
 137. HANDLER: "I'll take that as the highest praise."
-    안내자: "최고의 칭찬으로 받아들일게요."
+    닐: "최고의 칭찬으로 받아들일게요."
 
 138. CHIEF: "I think this is the first time anyone has agreed to anything in this room without being forced."
     국장: "이 방에서 강요 없이 누군가 무언가에 동의한 건 처음인 것 같네."
@@ -458,13 +458,13 @@
     톰: "그러셨겠죠."
 
 145. HANDLER: "It would get your foot in the door again, you know. If you ever wanted one."
-    안내자: "다시 발을 들여놓게 해 줄 거예요. 혹시 원하신다면요." 〔관용구: get one's foot in the door = 첫 발을 들여놓다, 기회를 잡다〕
+    닐: "다시 발을 들여놓게 해 줄 거예요. 혹시 원하신다면요." 〔관용구: get one's foot in the door = 첫 발을 들여놓다, 기회를 잡다〕
 
 146. TOM: "Nell, I don't want a foot in any door. I want to go home and fire the kiln."
     톰: "닐, 어떤 문에도 발을 들이고 싶지 않아요. 집에 가서 가마에 불을 지피고 싶어요."
 
 147. HANDLER: "Then do one job, and go home. That's all we ask."
-    안내자: "그럼 일 하나 하고 집에 가세요. 우리가 바라는 건 그게 전부예요."
+    닐: "그럼 일 하나 하고 집에 가세요. 우리가 바라는 건 그게 전부예요."
 
 148. TOM: "And if it turns into two jobs?"
     톰: "두 개가 되면요?"

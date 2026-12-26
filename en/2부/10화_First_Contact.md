@@ -7,7 +7,7 @@
 > - 기능·태그: 첫 접촉과 신뢰 쌓기 · T5(질문·확인) + T10(설득·논증)
 > - 도메인: 접촉·관계
 > - 배경: 에든버러 위스키 협회 시음회장(저녁) → 거리(밤)
-> - 등장인물: TOM(톰 엘러리, 하코트 역) · MOY(앨릭 모이, 스트래선의 비서) · HANDLER(안내자 닐 카버)
+> - 등장인물: TOM(톰 엘러리, 하코트 역) · MOY(앨릭 모이, 스트래선의 비서) · HANDLER(닐 카버)
 > - 층 배분: B37 M38 A37 C38 = 150턴 (기초 001–037 · 중간 038–075 · 고급 076–112 · 도전 113–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표, Mr./Ms.에 마침표 있음
 > - 말투: MOY 정중하고 정확한 스코틀랜드식 예의, 의도적으로 느슨한 질문 속에 시험을 숨김
@@ -20,31 +20,31 @@
 #### 층 B · 기초 (001–037) — 낭독하지 않음
 
 001. HANDLER: "Tom, are you ready?"
-    안내자: "톰, 준비됐어요?"
+    닐: "톰, 준비됐어요?"
 
 002. TOM: "No. But let's go."
     톰: "아니요. 하지만 갑시다."
 
 003. HANDLER: "The man you want is Mr. Moy. He's tall, with gray hair."
-    안내자: "당신이 찾는 사람은 모이 씨예요. 키가 크고 흰머리가 있어요."
+    닐: "당신이 찾는 사람은 모이 씨예요. 키가 크고 흰머리가 있어요."
 
 004. TOM: "Does he wear a kilt?"
     톰: "킬트를 입었습니까?"
 
 005. HANDLER: "Not tonight. He has a green tie."
-    안내자: "오늘 밤은 아니에요. 초록 넥타이를 맸어요."
+    닐: "오늘 밤은 아니에요. 초록 넥타이를 맸어요."
 
 006. TOM: "Good. I can find a tie."
     톰: "좋아요. 넥타이는 찾을 수 있죠."
 
 007. HANDLER: "Two drinks. Remember."
-    안내자: "두 잔이에요. 기억하세요."
+    닐: "두 잔이에요. 기억하세요."
 
 008. TOM: "Two drinks. Not a drop more."
     톰: "두 잔요. 한 방울도 더는 안 돼요."
 
 009. HANDLER: "Go in. I'll wait here."
-    안내자: "들어가세요. 저는 여기서 기다릴게요."
+    닐: "들어가세요. 저는 여기서 기다릴게요."
 
 010. TOM: "Excuse me. Mr. Moy?"
     톰: "실례합니다. 모이 씨?"
@@ -428,49 +428,49 @@
     톰: "안녕히 계십시오, 모이 씨."
 
 135. HANDLER: "Well done. You were wonderful."
-    안내자: "잘했어요. 훌륭했어요."
+    닐: "잘했어요. 훌륭했어요."
 
 136. TOM: "I was terrified."
     톰: "무서웠습니다."
 
 137. HANDLER: "That's what made you wonderful."
-    안내자: "그래서 훌륭했던 거예요."
+    닐: "그래서 훌륭했던 거예요."
 
 138. TOM: "Can we walk? I need some air."
     톰: "걸어도 될까요? 바람을 쐬고 싶어요."
 
 139. HANDLER: "Of course. Left, then down the hill."
-    안내자: "물론이죠. 왼쪽으로 가서 언덕을 내려가요."
+    닐: "물론이죠. 왼쪽으로 가서 언덕을 내려가요."
 
 140. TOM: "Nell. Is there a man behind us?"
     톰: "닐. 뒤에 누가 있습니까?"
 
 141. HANDLER: "Don't look."
-    안내자: "돌아보지 마세요."
+    닐: "돌아보지 마세요."
 
 142. TOM: "I'm not looking. My neck is looking."
     톰: "제가 보는 게 아닙니다. 목덜미가 보고 있어요."
 
 143. HANDLER: "A man in a gray coat. Thirty yards back."
-    안내자: "회색 코트 남자예요. 30야드 뒤에요."
+    닐: "회색 코트 남자예요. 30야드 뒤에요."
 
 144. TOM: "The one from Venice?"
     톰: "베네치아의 그 남자요?"
 
 145. HANDLER: "A different one. Same coat."
-    안내자: "다른 사람이에요. 같은 코트요."
+    닐: "다른 사람이에요. 같은 코트요."
 
 146. TOM: "Do they all share a tailor?"
     톰: "재단사를 같이 쓰는 건가요?"
 
 147. HANDLER: "They share an employer."
-    안내자: "고용주를 같이 쓰는 거죠."
+    닐: "고용주를 같이 쓰는 거죠."
 
 148. TOM: "Strathearn's?"
     톰: "스트래선의요?"
 
 149. HANDLER: "Possibly. Keep walking. Slowly."
-    안내자: "그럴 수도 있어요. 계속 걸어요. 천천히."
+    닐: "그럴 수도 있어요. 계속 걸어요. 천천히."
 
 150. TOM: "Like a man who owns the keys."
     톰: "열쇠를 가진 사람처럼요."

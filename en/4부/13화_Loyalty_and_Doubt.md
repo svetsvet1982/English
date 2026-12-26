@@ -47,7 +47,7 @@
     국장: "그레이엄은 25년 동안 나를 보좌했네."
 
 010. HANDLER: "We know, sir. That's why it's hard."
-    안내자: "알고 있습니다, 국장님. 그래서 어려운 겁니다."
+    닐: "알고 있습니다, 국장님. 그래서 어려운 겁니다."
 
 011. CHIEF: "He was at my daughter's wedding."
     국장: "내 딸 결혼식에도 왔어."
@@ -101,19 +101,19 @@
     국장: "어차피 해임할 수도 있네."
 
 028. HANDLER: "You might, sir. But I don't think you will."
-    안내자: "그러실 수도 있습니다. 하지만 그러지 않으실 거라고 생각해요."
+    닐: "그러실 수도 있습니다. 하지만 그러지 않으실 거라고 생각해요."
 
 029. CHIEF: "Why not?"
     국장: "왜 그렇지?"
 
 030. HANDLER: "Because you asked us to find the leak. And you're a man who finishes things."
-    안내자: "국장님이 유출자를 찾으라고 하셨으니까요. 그리고 끝을 보는 분이시니까요."
+    닐: "국장님이 유출자를 찾으라고 하셨으니까요. 그리고 끝을 보는 분이시니까요."
 
 031. CHIEF: "That's flattery, Carver."
     국장: "아첨이군, 카버."
 
 032. HANDLER: "It's also true."
-    안내자: "사실이기도 합니다."
+    닐: "사실이기도 합니다."
 
 033. CHIEF: "Hmm."
     국장: "흠."
@@ -169,7 +169,7 @@
     국장: "그만들 하게, 둘 다. 화나지 않았네. 감탄했지. 약간."
 
 050. HANDLER: "That's the best we'll get, I think."
-    안내자: "그게 우리가 받을 수 있는 최고인 것 같아요."
+    닐: "그게 우리가 받을 수 있는 최고인 것 같아요."
 
 051. CHIEF: "What were the results?"
     국장: "결과는 어땠나?"
@@ -217,7 +217,7 @@
     국장: "감시할 게 많군."
 
 066. HANDLER: "It's a big building."
-    안내자: "큰 건물이니까요."
+    닐: "큰 건물이니까요."
 
 067. CHIEF: "Graham says you've been unfair to him from the start."
     국장: "그레이엄은 자네들이 처음부터 그에게 불공정했다고 하네."
@@ -309,13 +309,13 @@
     국장: "자네들이 모든 걸 말하지 않았다는 의심이 들기 시작하네."
 
 096. HANDLER: "We haven't, sir. We've told you what we can prove."
-    안내자: "그렇습니다, 국장님. 증명할 수 있는 것만 말씀드렸습니다."
+    닐: "그렇습니다, 국장님. 증명할 수 있는 것만 말씀드렸습니다."
 
 097. CHIEF: "And what can't you prove?"
     국장: "그리고 증명할 수 없는 건 뭔가?"
 
 098. HANDLER: "Who he's working for."
-    안내자: "그가 누구를 위해 일하는지요."
+    닐: "그가 누구를 위해 일하는지요."
 
 099. CHIEF: "You know who it is?"
     국장: "누군지 아나?"
@@ -371,7 +371,7 @@
     국장: "금요일까지 주겠네. 증명하지 못하면 이 일은 묻을 걸세, 자네들까지 함께."
 
 116. HANDLER: "That's fair, sir."
-    안내자: "공정합니다, 국장님."
+    닐: "공정합니다, 국장님."
 
 117. CHIEF: "Don't thank me yet. I'm taking a great risk. I'm sticking my neck out for three people I hardly know."
     국장: "아직 고마워하지 말게. 큰 위험을 감수하는 거야. 거의 모르는 세 사람을 위해 목을 내놓는 걸세." 〔관용구: stick one's neck out = 위험을 무릅쓰고 나서다〕
@@ -389,7 +389,7 @@
     국장: "그러면 자네들이 찾은 것에 대해선 계속 모르게 해야 하네. 그 외엔 없어." 〔관용구: keep someone in the dark = 알리지 않다, 모르게 하다〕
 
 122. HANDLER: "That means you'll have to act normally with him."
-    안내자: "그러려면 국장님이 그에게 평소처럼 행동하셔야 해요."
+    닐: "그러려면 국장님이 그에게 평소처럼 행동하셔야 해요."
 
 123. CHIEF: "I've been acting normally with men for forty years. I can do it with one more."
     국장: "40년 동안 사람들에게 평소처럼 행동해 왔네. 한 명 더 하는 건 어렵지 않아."
@@ -428,7 +428,7 @@
     국장: "그렇지. 아니 그랬지. 어느 쪽인지 모르겠네."
 
 135. HANDLER: "That's why the five days matter, sir."
-    안내자: "그래서 닷새가 중요한 겁니다."
+    닐: "그래서 닷새가 중요한 겁니다."
 
 136. CHIEF: "Yes. A friend deserves the truth, one way or the other."
     국장: "그래. 친구는 어느 쪽이든 진실을 받을 자격이 있어."
@@ -449,7 +449,7 @@
     국장: "정오까지 주겠네."
 
 142. HANDLER: "And a meeting of the Board?"
-    안내자: "그리고 이사회 소집은요?"
+    닐: "그리고 이사회 소집은요?"
 
 143. CHIEF: "The Board. Hmm. They meet on Thursday, as it happens."
     국장: "이사회라. 흠. 마침 목요일에 모이네."
@@ -467,7 +467,7 @@
     국장: "올려 주지. '출입 절차 검토'라는 안건으로. 충분히 따분한가?"
 
 148. HANDLER: "Perfectly dull."
-    안내자: "완벽하게 따분합니다."
+    닐: "완벽하게 따분합니다."
 
 149. CHIEF: "Good. Now get out. And Ellery."
     국장: "좋아. 이제 나가게. 그리고 엘러리."

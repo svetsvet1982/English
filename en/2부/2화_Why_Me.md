@@ -7,7 +7,7 @@
 > - 기능·태그: 동기 묻기와 이유 설명 · T5(질문·확인) + T10(설득·논증)
 > - 도메인: 동기·설득
 > - 배경: 에든버러 호텔 식당(아침) → 서점 지하 사무실
-> - 등장인물: TOM(톰 엘러리) · HANDLER(안내자 닐 카버) · CHIEF(국장 던모어) · ANALYST(분석관 나이르 박사)
+> - 등장인물: TOM(톰 엘러리) · HANDLER(닐 카버) · CHIEF(국장 던모어) · ANALYST(분석관 나이르 박사)
 > - 층 배분: B37 M38 A37 C38 = 150턴 (기초 001–037 · 중간 038–075 · 고급 076–112 · 도전 113–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표, Mr./Ms./Dr.에 마침표 있음
 > - 호칭 장치: HANDLER는 "Tom", CHIEF는 끝까지 "Mr. Ellery"
@@ -20,115 +20,115 @@
 #### 층 B · 기초 (001–037) — 낭독하지 않음
 
 001. HANDLER: "Morning, Tom. Did you sleep?"
-    안내자: "좋은 아침이에요, 톰. 잠 좀 잤어요?"
+    닐: "좋은 아침이에요, 톰. 잠 좀 잤어요?"
 
 002. TOM: "Not really. I talked to the mirror."
     톰: "별로요. 거울이랑 얘기했어요."
 
 003. HANDLER: "What did the mirror say?"
-    안내자: "거울이 뭐라던가요?"
+    닐: "거울이 뭐라던가요?"
 
 004. TOM: "It said, 'Why me?'"
     톰: "'왜 하필 나냐'고 하더군요."
 
 005. HANDLER: "Good question. Eat first. Then I'll answer."
-    안내자: "좋은 질문이에요. 먼저 먹어요. 그다음에 답할게요."
+    닐: "좋은 질문이에요. 먼저 먹어요. 그다음에 답할게요."
 
 006. TOM: "Is the contract in that folder?"
     톰: "계약서가 그 폴더에 있나요?"
 
 007. HANDLER: "Yes. It's six pages long."
-    안내자: "네. 여섯 쪽이에요."
+    닐: "네. 여섯 쪽이에요."
 
 008. TOM: "Six pages? Where did you find a pen?"
     톰: "여섯 쪽이요? 펜은 어디서 구했어요?"
 
 009. HANDLER: "In my bag. I always carry two."
-    안내자: "가방에서요. 늘 두 개를 들고 다녀요."
+    닐: "가방에서요. 늘 두 개를 들고 다녀요."
 
 010. TOM: "Why two?"
     톰: "왜 두 개죠?"
 
 011. HANDLER: "Because one always stops working."
-    안내자: "하나는 꼭 안 나오게 되니까요."
+    닐: "하나는 꼭 안 나오게 되니까요."
 
 012. TOM: "That's very Scottish. Rain on a sunny day."
     톰: "아주 스코틀랜드답네요. 맑은 날의 비처럼요."
 
 013. HANDLER: "It's not sunny today."
-    안내자: "오늘은 맑지 않아요."
+    닐: "오늘은 맑지 않아요."
 
 014. TOM: "Then I don't need a second pen."
     톰: "그럼 두 번째 펜은 필요 없겠네요."
 
 015. HANDLER: "You might. Do you want more tea?"
-    안내자: "필요할 수도 있죠. 차 더 줄까요?"
+    닐: "필요할 수도 있죠. 차 더 줄까요?"
 
 016. TOM: "Yes, please. What do you want from me, Nell?"
     톰: "네, 부탁해요. 저한테 뭘 원하는 거예요, 닐?"
 
 017. HANDLER: "A signature. And an honest answer."
-    안내자: "서명 하나요. 그리고 솔직한 대답이요."
+    닐: "서명 하나요. 그리고 솔직한 대답이요."
 
 018. TOM: "To which question?"
     톰: "어떤 질문에요?"
 
 019. HANDLER: "Why you would say yes."
-    안내자: "당신이 왜 승낙하려는지요."
+    닐: "당신이 왜 승낙하려는지요."
 
 020. TOM: "I haven't said yes."
     톰: "승낙한 적 없는데요."
 
 021. HANDLER: "You came to Edinburgh. That's most of a yes."
-    안내자: "에든버러까지 왔잖아요. 거의 승낙이죠."
+    닐: "에든버러까지 왔잖아요. 거의 승낙이죠."
 
 022. TOM: "I came because I was curious."
     톰: "궁금해서 온 겁니다."
 
 023. HANDLER: "That's because you're a good man."
-    안내자: "그건 당신이 좋은 사람이라서 그래요."
+    닐: "그건 당신이 좋은 사람이라서 그래요."
 
 024. TOM: "I think that's because you're a good liar."
     톰: "제 생각엔 당신이 거짓말을 잘해서 그런 겁니다."
 
 025. HANDLER: "Both can be true."
-    안내자: "둘 다 사실일 수 있죠."
+    닐: "둘 다 사실일 수 있죠."
 
 026. TOM: "How do you know so much about me?"
     톰: "저에 대해 어떻게 그렇게 많이 압니까?"
 
 027. HANDLER: "I read your file. And your cups."
-    안내자: "서류를 읽었어요. 그리고 당신의 컵도요."
+    닐: "서류를 읽었어요. 그리고 당신의 컵도요."
 
 028. TOM: "You can't read a cup."
     톰: "컵은 읽을 수 없죠."
 
 029. HANDLER: "You can. Every cup tells a story."
-    안내자: "읽을 수 있어요. 컵마다 이야기가 있죠."
+    닐: "읽을 수 있어요. 컵마다 이야기가 있죠."
 
 030. TOM: "What story does mine tell?"
     톰: "제 컵은 무슨 이야기를 합니까?"
 
 031. HANDLER: "That the man likes things to be simple."
-    안내자: "그 사람은 모든 게 단순하길 좋아한다고요."
+    닐: "그 사람은 모든 게 단순하길 좋아한다고요."
 
 032. TOM: "And is this simple?"
     톰: "그럼 이게 단순합니까?"
 
 033. HANDLER: "No. That's why we need you."
-    안내자: "아뇨. 그래서 당신이 필요한 거예요."
+    닐: "아뇨. 그래서 당신이 필요한 거예요."
 
 034. TOM: "That doesn't make sense."
     톰: "말이 안 되는데요."
 
 035. HANDLER: "It will. The Chief will explain."
-    안내자: "될 거예요. 국장님이 설명하실 거예요."
+    닐: "될 거예요. 국장님이 설명하실 거예요."
 
 036. TOM: "Does he always explain things?"
     톰: "그분은 늘 설명해 주십니까?"
 
 037. HANDLER: "He explains everything. Slowly."
-    안내자: "전부 설명하세요. 천천히요."
+    닐: "전부 설명하세요. 천천히요."
 
 #### 층 M · 중간 (038–075) — 낭독하지 않음
 
@@ -288,31 +288,31 @@
     국장: "아주 선의에서 나온 질문이죠."
 
 089. HANDLER: "Tom, may I add something?"
-    안내자: "톰, 한마디 보태도 될까요?"
+    닐: "톰, 한마디 보태도 될까요?"
 
 090. TOM: "You've never needed my permission."
     톰: "제 허락을 받으신 적은 없잖아요."
 
 091. HANDLER: "Then I'll take it as a yes. I read your file twice, and the second time I looked for a reason to say no."
-    안내자: "그럼 허락으로 알게요. 서류를 두 번 읽었고, 두 번째에는 거절할 이유를 찾았어요."
+    닐: "그럼 허락으로 알게요. 서류를 두 번 읽었고, 두 번째에는 거절할 이유를 찾았어요."
 
 092. TOM: "Did you find one?"
     톰: "찾았습니까?"
 
 093. HANDLER: "Only one. You're too kind to lie well."
-    안내자: "하나뿐이에요. 거짓말을 잘하기엔 너무 친절하다는 것."
+    닐: "하나뿐이에요. 거짓말을 잘하기엔 너무 친절하다는 것."
 
 094. TOM: "That's not a reason to refuse. That's a reason to keep me away from poker."
     톰: "거절할 이유가 아니라 포커를 못 하게 할 이유로군요."
 
 095. HANDLER: "I fixed it. You'll be kind, but in a way that looks suspicious of nobody."
-    안내자: "해결했어요. 친절하되 누구도 의심하지 않는 것처럼 보이는 방식으로요."
+    닐: "해결했어요. 친절하되 누구도 의심하지 않는 것처럼 보이는 방식으로요."
 
 096. TOM: "That sounds like a very skilled kind of kindness."
     톰: "아주 능숙한 종류의 친절이군요."
 
 097. HANDLER: "It is. I'll teach you."
-    안내자: "맞아요. 가르쳐 줄게요."
+    닐: "맞아요. 가르쳐 줄게요."
 
 098. CHIEF: "Mr. Ellery, you've heard the argument. Do you wish to hear it again?"
     국장: "엘러리 씨, 논거는 들으셨습니다. 다시 들으시겠습니까?"
@@ -333,31 +333,31 @@
     톰: "그녀에게 무슨 말을 했습니까?"
 
 104. HANDLER: "Only that you're consulting for a museum. It's true, in a way."
-    안내자: "박물관 자문을 한다고만요. 어떤 면에서는 사실이죠."
+    닐: "박물관 자문을 한다고만요. 어떤 면에서는 사실이죠."
 
 105. TOM: "In a way. I've heard that phrase before."
     톰: "어떤 면에서는. 전에 들어 본 말입니다."
 
 106. HANDLER: "From me, in Venice."
-    안내자: "베네치아에서 저에게서요."
+    닐: "베네치아에서 저에게서요."
 
 107. TOM: "From you. Yes. It didn't end well."
     톰: "당신한테서요. 네. 잘 끝나지 않았죠."
 
 108. HANDLER: "It ended with you alive. That's well enough."
-    안내자: "당신이 살아남는 걸로 끝났어요. 그 정도면 잘 끝난 거죠."
+    닐: "당신이 살아남는 걸로 끝났어요. 그 정도면 잘 끝난 거죠."
 
 109. TOM: "You make a persuasive case, Nell."
     톰: "설득력 있게 말씀하시는군요, 닐."
 
 110. HANDLER: "I learned from a very patient man."
-    안내자: "아주 참을성 있는 사람에게서 배웠어요."
+    닐: "아주 참을성 있는 사람에게서 배웠어요."
 
 111. TOM: "I'm told he drinks too much coffee."
     톰: "커피를 너무 많이 마신다고 들었습니다."
 
 112. HANDLER: "Everyone here does."
-    안내자: "여기선 다들 그래요."
+    닐: "여기선 다들 그래요."
 
 #### 층 C · 도전 (113–150) — 낭독하지 않음
 
@@ -377,7 +377,7 @@
     톰: "떠밀린 느낌은 아닙니다. 믿음의 도약을 앞둔 사람 같은 느낌이죠." 〔관용구: a leap of faith = 확신 없이 믿고 내딛는 도약〕
 
 118. HANDLER: "That's a nice way to put it."
-    안내자: "근사한 표현이네요."
+    닐: "근사한 표현이네요."
 
 119. TOM: "It's a terrible way to put it. But it's accurate."
     톰: "끔찍한 표현이죠. 하지만 정확합니다."
@@ -401,7 +401,7 @@
     톰: "그게 결정타였습니다, 던모어 씨. 서명하겠습니다." 〔관용구: the last straw = 참을성의 한계를 넘기는 마지막 일〕
 
 126. HANDLER: "The last straw for what? For your doubts, or for your patience?"
-    안내자: "무엇의 마지막이죠? 의심인가요, 인내심인가요?"
+    닐: "무엇의 마지막이죠? 의심인가요, 인내심인가요?"
 
 127. TOM: "Both. I'm putting my foot down about one thing, though."
     톰: "둘 다요. 다만 한 가지는 단호하게 못 박겠습니다." 〔관용구: put one's foot down = 단호하게 입장을 밝히다〕
@@ -425,13 +425,13 @@
     톰: "더 작은 배도 타 봤습니다. 한번은 신부님과 노 젓는 배로 바다에 나갔죠."
 
 134. HANDLER: "How did that end?"
-    안내자: "어떻게 끝났어요?"
+    닐: "어떻게 끝났어요?"
 
 135. TOM: "He prayed, I rowed. Honestly, a very efficient partnership."
     톰: "그는 기도하고 저는 노를 저었습니다. 아주 효율적인 파트너십이었죠."
 
 136. HANDLER: "I'll row. You can pray."
-    안내자: "제가 저을게요. 당신은 기도하세요."
+    닐: "제가 저을게요. 당신은 기도하세요."
 
 137. TOM: "That's the worst deal I've heard today."
     톰: "오늘 들은 최악의 거래군요."
@@ -443,7 +443,7 @@
     톰: "닐의 두 번째 펜이길 바랍니다."
 
 140. HANDLER: "The first one stopped working. As predicted."
-    안내자: "첫 번째 건 안 나와요. 예상대로요."
+    닐: "첫 번째 건 안 나와요. 예상대로요."
 
 141. TOM: "Of course it did. Where do I sign?"
     톰: "당연하죠. 어디에 서명합니까?"
@@ -461,19 +461,19 @@
     톰: "똑같이 음침합니다. 했습니다."
 
 146. HANDLER: "Welcome aboard, Tom."
-    안내자: "환영해요, 톰."
+    닐: "환영해요, 톰."
 
 147. TOM: "Thanks. I'll start calling you Captain."
     톰: "고마워요. 선장님이라고 부르죠."
 
 148. HANDLER: "Please don't. Nell is fine."
-    안내자: "제발요. 닐이면 돼요."
+    닐: "제발요. 닐이면 돼요."
 
 149. TOM: "Then Nell it is. What's next?"
     톰: "그럼 닐이죠. 다음은 뭡니까?"
 
 150. HANDLER: "Lunch. Then Dr. Nair wants to interview you. Don't eat too much."
-    안내자: "점심이요. 그다음 나이르 박사가 면접을 봐요. 너무 많이 먹지 마세요."
+    닐: "점심이요. 그다음 나이르 박사가 면접을 봐요. 너무 많이 먹지 마세요."
 
 ---
 

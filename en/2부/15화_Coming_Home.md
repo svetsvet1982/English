@@ -7,7 +7,7 @@
 > - 기능·태그: 귀환 보고와 소회 · T9(간접화법·보고) + T2(과거 서술)
 > - 도메인: 보고·회고
 > - 배경: 에든버러→런던 야간 열차 식당칸(일요일 새벽) → 킹스크로스 역 승강장
-> - 등장인물: TOM(톰 엘러리) · HANDLER(안내자 닐 카버) · CHIEF(국장 던모어, 전화 목소리)
+> - 등장인물: TOM(톰 엘러리) · HANDLER(닐 카버) · CHIEF(국장 던모어, 전화 목소리)
 > - 층 배분: B38 M37 A38 C37 = 150턴 (기초 001–038 · 중간 039–075 · 고급 076–113 · 도전 114–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표, Mr./Ms.에 마침표 있음
 > - 호칭 장치: 마지막에 CHIEF가 처음으로 "Tom"이라고 부름(3부로의 전환)
@@ -20,115 +20,115 @@
 #### 층 B · 기초 (001–038) — 낭독하지 않음
 
 001. HANDLER: "Tom, wake up. We're almost in London."
-    안내자: "톰, 일어나요. 곧 런던이에요."
+    닐: "톰, 일어나요. 곧 런던이에요."
 
 002. TOM: "What time is it?"
     톰: "몇 시죠?"
 
 003. HANDLER: "Six in the morning. You slept all night."
-    안내자: "아침 6시예요. 밤새 잤어요."
+    닐: "아침 6시예요. 밤새 잤어요."
 
 004. TOM: "I dreamed about teapots."
     톰: "찻주전자 꿈을 꿨어요."
 
 005. HANDLER: "Of course you did."
-    안내자: "그랬겠죠."
+    닐: "그랬겠죠."
 
 006. TOM: "Did I snore?"
     톰: "코를 골았나요?"
 
 007. HANDLER: "Yes. Quietly. Like a very dignified cat."
-    안내자: "네. 조용히요. 아주 품위 있는 고양이처럼요."
+    닐: "네. 조용히요. 아주 품위 있는 고양이처럼요."
 
 008. TOM: "I'll take that as a compliment."
     톰: "칭찬으로 받아들이죠."
 
 009. HANDLER: "Drink your tea. It's cold, but it's tea."
-    안내자: "차 마셔요. 식었지만 그래도 차예요."
+    닐: "차 마셔요. 식었지만 그래도 차예요."
 
 010. TOM: "Thank you. Where did you sleep?"
     톰: "고마워요. 당신은 어디서 잤어요?"
 
 011. HANDLER: "I didn't. I watched the corridor."
-    안내자: "안 잤어요. 복도를 지켰죠."
+    닐: "안 잤어요. 복도를 지켰죠."
 
 012. TOM: "All night?"
     톰: "밤새요?"
 
 013. HANDLER: "All night. It's my job."
-    안내자: "밤새요. 제 일이니까요."
+    닐: "밤새요. 제 일이니까요."
 
 014. TOM: "You're a remarkable woman, Nell."
     톰: "당신은 대단한 사람이에요, 닐."
 
 015. HANDLER: "I'm a very tired woman."
-    안내자: "아주 피곤한 사람이에요."
+    닐: "아주 피곤한 사람이에요."
 
 016. TOM: "Both can be true."
     톰: "둘 다 사실일 수 있죠."
 
 017. HANDLER: "You're stealing my line again."
-    안내자: "또 제 대사를 가져가네요."
+    닐: "또 제 대사를 가져가네요."
 
 018. TOM: "I'm returning it. In good condition."
     톰: "돌려주는 겁니다. 상태 좋게요."
 
 019. HANDLER: "Thank you."
-    안내자: "고마워요."
+    닐: "고마워요."
 
 020. TOM: "Nell, what happened at the end of the sale?"
     톰: "닐, 경매 끝에 무슨 일이 있었죠?"
 
 021. HANDLER: "You bought the bowl. Forty-one thousand."
-    안내자: "사발을 샀어요. 4만 1천이요."
+    닐: "사발을 샀어요. 4만 1천이요."
 
 022. TOM: "Forty-one thousand pounds. The Agency's money."
     톰: "4만 1천 파운드요. 기관의 돈이죠."
 
 023. HANDLER: "The Chief wasn't pleased."
-    안내자: "국장님은 기뻐하지 않았어요."
+    닐: "국장님은 기뻐하지 않았어요."
 
 024. TOM: "Why not?"
     톰: "왜죠?"
 
 025. HANDLER: "He said it was a thousand too many."
-    안내자: "1천 파운드 더 비쌌다고 했어요."
+    닐: "1천 파운드 더 비쌌다고 했어요."
 
 026. TOM: "Dalgleish bid forty. I had to."
     톰: "달글리시가 4만을 불렀어요. 어쩔 수 없었죠."
 
 027. HANDLER: "I know. I watched."
-    안내자: "알아요. 지켜봤어요."
+    닐: "알아요. 지켜봤어요."
 
 028. TOM: "He looked at me as if I'd stolen his tie."
     톰: "넥타이라도 훔친 것처럼 저를 봤어요."
 
 029. HANDLER: "He left early. He didn't say goodbye."
-    안내자: "일찍 떠났어요. 작별 인사도 안 했죠."
+    닐: "일찍 떠났어요. 작별 인사도 안 했죠."
 
 030. TOM: "He suspected me."
     톰: "그는 저를 의심했어요."
 
 031. HANDLER: "He did. But Strathearn didn't."
-    안내자: "맞아요. 하지만 스트래선은 안 그랬어요."
+    닐: "맞아요. 하지만 스트래선은 안 그랬어요."
 
 032. TOM: "That's the only thing that mattered."
     톰: "그게 유일하게 중요했죠."
 
 033. HANDLER: "Exactly. Good work."
-    안내자: "맞아요. 잘했어요."
+    닐: "맞아요. 잘했어요."
 
 034. TOM: "I said the sentence. The one about the lid."
     톰: "그 문장을 말했어요. 뚜껑 말이에요."
 
 035. HANDLER: "Once. That means nervous."
-    안내자: "한 번요. 불안하다는 뜻이죠."
+    닐: "한 번요. 불안하다는 뜻이죠."
 
 036. TOM: "I was very nervous."
     톰: "아주 불안했어요."
 
 037. HANDLER: "I know. I almost called Moy."
-    안내자: "알아요. 모이에게 전화할 뻔했어요."
+    닐: "알아요. 모이에게 전화할 뻔했어요."
 
 038. TOM: "But you didn't."
     톰: "하지만 안 했죠."
@@ -136,115 +136,115 @@
 #### 층 M · 중간 (039–075) — 낭독하지 않음
 
 039. HANDLER: "Because Moy called first. He said Strathearn wanted a word."
-    안내자: "모이가 먼저 전화했으니까요. 스트래선이 얘기하고 싶어 한다고 했어요."
+    닐: "모이가 먼저 전화했으니까요. 스트래선이 얘기하고 싶어 한다고 했어요."
 
 040. TOM: "That was lucky."
     톰: "운이 좋았군요."
 
 041. HANDLER: "Dr. Nair says luck is a poor word. She says it was probability."
-    안내자: "나이르 박사는 운이라는 말은 부족하다고 해요. 확률이었다고 하죠."
+    닐: "나이르 박사는 운이라는 말은 부족하다고 해요. 확률이었다고 하죠."
 
 042. TOM: "What did she say about the cufflink?"
     톰: "커프스단추에 대해서는 뭐라고 했죠?"
 
 043. HANDLER: "She said it picked up everything. Including your pulse."
-    안내자: "모든 걸 잡았다고 했어요. 당신 맥박까지요."
+    닐: "모든 걸 잡았다고 했어요. 당신 맥박까지요."
 
 044. TOM: "My pulse?"
     톰: "맥박이요?"
 
 045. HANDLER: "She said it was a hundred and forty at one point."
-    안내자: "한때 140이었다고 했어요."
+    닐: "한때 140이었다고 했어요."
 
 046. TOM: "That's when Dalgleish said 'Cornwall.'"
     톰: "달글리시가 '콘월'이라고 했을 때죠."
 
 047. HANDLER: "She told me she'd never heard a man stay so calm with a heart rate like that."
-    안내자: "그런 맥박으로 그렇게 침착한 사람은 처음 봤다고 했어요."
+    닐: "그런 맥박으로 그렇게 침착한 사람은 처음 봤다고 했어요."
 
 048. TOM: "I wasn't calm. I was frozen."
     톰: "침착했던 게 아니라 얼어붙어 있었어요."
 
 049. HANDLER: "In our work, those look the same."
-    안내자: "우리 일에서는 똑같이 보여요."
+    닐: "우리 일에서는 똑같이 보여요."
 
 050. TOM: "Did Strathearn say anything else?"
     톰: "스트래선이 다른 말도 했습니까?"
 
 051. HANDLER: "He told Moy he'd decided to invite you to the Highlands."
-    안내자: "모이에게 당신을 하이랜드에 초대하기로 했다고 했어요."
+    닐: "모이에게 당신을 하이랜드에 초대하기로 했다고 했어요."
 
 052. TOM: "Next month?"
     톰: "다음 달에요?"
 
 053. HANDLER: "He said so. But the Chief said the date might change."
-    안내자: "그렇게 말했어요. 하지만 국장님은 날짜가 바뀔 수 있다고 했죠."
+    닐: "그렇게 말했어요. 하지만 국장님은 날짜가 바뀔 수 있다고 했죠."
 
 054. TOM: "Why?"
     톰: "왜죠?"
 
 055. HANDLER: "He said Strathearn mentioned a friend in Marseille."
-    안내자: "스트래선이 마르세유의 친구를 언급했다고 했어요."
+    닐: "스트래선이 마르세유의 친구를 언급했다고 했어요."
 
 056. TOM: "A friend with a ship?"
     톰: "배를 가진 친구요?"
 
 057. HANDLER: "A friend with several. That's what Moy told me."
-    안내자: "여러 척이요. 모이가 제게 그렇게 말했어요."
+    닐: "여러 척이요. 모이가 제게 그렇게 말했어요."
 
 058. TOM: "Moy told you?"
     톰: "모이가 당신에게 말했다고요?"
 
 059. HANDLER: "In passing. I called to say you'd left the sale ill."
-    안내자: "지나가는 말로요. 당신이 몸이 안 좋아 떠났다고 전화했을 때요."
+    닐: "지나가는 말로요. 당신이 몸이 안 좋아 떠났다고 전화했을 때요."
 
 060. TOM: "I left because you told me to."
     톰: "당신이 나가라고 해서 나왔잖아요."
 
 061. HANDLER: "I did. I said it was an emergency at the gallery."
-    안내자: "그랬죠. 갤러리에 비상이 생겼다고 했어요."
+    닐: "그랬죠. 갤러리에 비상이 생겼다고 했어요."
 
 062. TOM: "Ruth must have loved that."
     톰: "루스가 좋아했겠네요."
 
 063. HANDLER: "She said she'd been waiting five years for a burst pipe."
-    안내자: "5년 동안 수도관 파열을 기다렸다고 했어요."
+    닐: "5년 동안 수도관 파열을 기다렸다고 했어요."
 
 064. TOM: "She's a very bored woman."
     톰: "아주 지루해하는 사람이죠."
 
 065. HANDLER: "She said you were very convincing on the phone."
-    안내자: "전화로 당신이 아주 설득력 있었다고 했어요."
+    닐: "전화로 당신이 아주 설득력 있었다고 했어요."
 
 066. TOM: "I wasn't on the phone."
     톰: "전화 통화는 안 했는데요."
 
 067. HANDLER: "No. That was a very good recording of you."
-    안내자: "맞아요. 당신의 아주 좋은 녹음이었죠."
+    닐: "맞아요. 당신의 아주 좋은 녹음이었죠."
 
 068. TOM: "You recorded me?"
     톰: "저를 녹음했습니까?"
 
 069. HANDLER: "On Tuesday. During the practice call."
-    안내자: "화요일에요. 연습 통화 때요."
+    닐: "화요일에요. 연습 통화 때요."
 
 070. TOM: "That's rather creepy."
     톰: "꽤 섬뜩하군요."
 
 071. HANDLER: "It's rather useful."
-    안내자: "꽤 쓸모 있죠."
+    닐: "꽤 쓸모 있죠."
 
 072. TOM: "I suppose I'm part of the furniture now."
     톰: "이제 가구의 일부가 된 셈이군요."
 
 073. HANDLER: "You're part of the team."
-    안내자: "팀의 일부예요."
+    닐: "팀의 일부예요."
 
 074. TOM: "That's the second time you've said that."
     톰: "그 말씀 두 번째입니다."
 
 075. HANDLER: "It's the second time it's been true."
-    안내자: "두 번째로 사실이 된 거예요."
+    닐: "두 번째로 사실이 된 거예요."
 
 #### 층 A · 고급 (076–113) — 낭독하지 않음
 
@@ -365,115 +365,115 @@
 #### 층 C · 도전 (114–150) — 낭독하지 않음
 
 114. HANDLER: "Well. That was quite a roller coaster."
-    안내자: "꽤 롤러코스터였네요." 〔관용구: a roller coaster = 기복이 심한 경험〕
+    닐: "꽤 롤러코스터였네요." 〔관용구: a roller coaster = 기복이 심한 경험〕
 
 115. TOM: "I've been on gentler ones. At fairs. With children."
     톰: "더 순한 것도 타 봤어요. 놀이공원에서 아이들과요."
 
 116. HANDLER: "You'd have preferred the fair."
-    안내자: "놀이공원이 좋았겠네요."
+    닐: "놀이공원이 좋았겠네요."
 
 117. TOM: "I'd have preferred the kiln."
     톰: "가마가 좋았겠죠."
 
 118. HANDLER: "In hindsight, it might have been a blessing in disguise."
-    안내자: "돌이켜 보면 숨은 축복이었는지도 몰라요." 〔관용구: a blessing in disguise = 불행처럼 보이지만 결국 복이 된 일〕
+    닐: "돌이켜 보면 숨은 축복이었는지도 몰라요." 〔관용구: a blessing in disguise = 불행처럼 보이지만 결국 복이 된 일〕
 
 119. TOM: "Being found by a woman on a bus?"
     톰: "버스 탄 여자에게 발견된 일이요?"
 
 120. HANDLER: "Being found at all."
-    안내자: "발견된 것 자체요."
+    닐: "발견된 것 자체요."
 
 121. TOM: "I've come full circle, I think."
     톰: "원점으로 돌아온 것 같아요." 〔관용구: come full circle = 한 바퀴 돌아 제자리로 오다〕
 
 122. HANDLER: "Not quite. You're going back a different man."
-    안내자: "꼭 그렇진 않아요. 다른 사람이 돼서 돌아가는 거죠."
+    닐: "꼭 그렇진 않아요. 다른 사람이 돼서 돌아가는 거죠."
 
 123. TOM: "A man with a better shirt."
     톰: "더 좋은 셔츠를 입은 사람요."
 
 124. HANDLER: "A man with a better voice."
-    안내자: "더 좋은 목소리를 가진 사람요."
+    닐: "더 좋은 목소리를 가진 사람요."
 
 125. TOM: "A man with a lopsided cup in his bag."
     톰: "가방에 비뚤어진 컵을 가진 사람요."
 
 126. HANDLER: "Is it still in one piece?"
-    안내자: "아직 멀쩡해요?" 〔관용구: in one piece = 무사히, 멀쩡하게〕
+    닐: "아직 멀쩡해요?" 〔관용구: in one piece = 무사히, 멀쩡하게〕
 
 127. TOM: "It is. I wrapped it in my coat."
     톰: "네. 코트로 쌌어요."
 
 128. HANDLER: "Then you've learned something."
-    안내자: "그럼 뭔가 배웠네요."
+    닐: "그럼 뭔가 배웠네요."
 
 129. TOM: "Never lose a cup. Never lose a friend."
     톰: "컵은 잃지 말고, 친구도 잃지 말 것."
 
 130. HANDLER: "That's a tough act to follow."
-    안내자: "따라가기 힘든 모범이네요." 〔관용구: a tough act to follow = 뒤를 잇기 어려운 훌륭한 선례〕
+    닐: "따라가기 힘든 모범이네요." 〔관용구: a tough act to follow = 뒤를 잇기 어려운 훌륭한 선례〕
 
 131. TOM: "I'm only talking about cups."
     톰: "컵 얘기만 하는 겁니다."
 
 132. HANDLER: "Of course you are."
-    안내자: "그렇겠죠."
+    닐: "그렇겠죠."
 
 133. TOM: "Nell. One more thing."
     톰: "닐. 한 가지 더요."
 
 134. HANDLER: "Yes?"
-    안내자: "네?"
+    닐: "네?"
 
 135. TOM: "I'm going to lick my wounds in Cornwall for two days."
     톰: "이틀 동안 콘월에서 상처를 달래겠습니다." 〔관용구: lick one's wounds = 상처를 추스르다〕
 
 136. HANDLER: "I'll drive you."
-    안내자: "제가 태워 드릴게요."
+    닐: "제가 태워 드릴게요."
 
 137. TOM: "You hate driving."
     톰: "운전 싫어하잖아요."
 
 138. HANDLER: "I hate being late more."
-    안내자: "늦는 건 더 싫어요."
+    닐: "늦는 건 더 싫어요."
 
 139. TOM: "Then take the wheel."
     톰: "그럼 운전하세요."
 
 140. HANDLER: "I'll take two. Wen will want to meet me properly."
-    안내자: "두 번 갈게요. 웬이 저를 제대로 만나고 싶어 할 거예요."
+    닐: "두 번 갈게요. 웬이 저를 제대로 만나고 싶어 할 거예요."
 
 141. TOM: "She'll offer you tea."
     톰: "차를 내올 거예요."
 
 142. HANDLER: "I'll accept."
-    안내자: "받겠어요."
+    닐: "받겠어요."
 
 143. TOM: "It'll be cold."
     톰: "식어 있을 겁니다."
 
 144. HANDLER: "I'll accept anyway."
-    안내자: "그래도 받겠어요."
+    닐: "그래도 받겠어요."
 
 145. TOM: "You're a remarkable woman."
     톰: "당신은 대단한 사람이에요."
 
 146. HANDLER: "You said that already."
-    안내자: "이미 했던 말이에요."
+    닐: "이미 했던 말이에요."
 
 147. TOM: "Then I'll say it again. Home sweet home."
     톰: "그럼 다시 하죠. 즐거운 우리 집."
 
 148. HANDLER: "It's a train station."
-    안내자: "기차역이에요."
+    닐: "기차역이에요."
 
 149. TOM: "It's a train station on the way to home."
     톰: "집으로 가는 길의 기차역이죠."
 
 150. HANDLER: "Welcome back, Tom."
-    안내자: "돌아온 걸 환영해요, 톰."
+    닐: "돌아온 걸 환영해요, 톰."
 
 ---
 

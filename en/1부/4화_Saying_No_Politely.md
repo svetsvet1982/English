@@ -20,13 +20,13 @@
 #### 층 B · 기초 (001–037) — 낭독하지 않음
 
 001. HANDLER: "Good morning, Mr. Ellery. Did you sleep?"
-    안내자: "좋은 아침이에요, 엘러리 씨. 주무셨어요?"
+    닐: "좋은 아침이에요, 엘러리 씨. 주무셨어요?"
 
 002. TOM: "Not really. The hotel bed was too soft."
     톰: "별로요. 호텔 침대가 너무 푹신했어요."
 
 003. HANDLER: "Coffee?"
-    안내자: "커피요?"
+    닐: "커피요?"
 
 004. TOM: "No, thank you. I've had three already."
     톰: "괜찮습니다. 벌써 세 잔 마셨어요."
@@ -56,7 +56,7 @@
     톰: "제겐 이유입니다."
 
 013. HANDLER: "What about Wen? She could manage for a week."
-    안내자: "웬은요? 일주일은 해낼 수 있어요."
+    닐: "웬은요? 일주일은 해낼 수 있어요."
 
 014. TOM: "She could manage. But I don't want to leave her."
     톰: "해낼 수는 있겠죠. 하지만 그 아이를 두고 가고 싶지 않아요."
@@ -92,19 +92,19 @@
     톰: "오늘은 아닙니다. 다른 날도 아닐 것 같고요."
 
 025. HANDLER: "Is it Trieste?"
-    안내자: "트리에스테 때문인가요?"
+    닐: "트리에스테 때문인가요?"
 
 026. TOM: "Trieste is part of it."
     톰: "트리에스테도 일부입니다."
 
 027. HANDLER: "May I say something?"
-    안내자: "한마디 해도 될까요?"
+    닐: "한마디 해도 될까요?"
 
 028. TOM: "You may."
     톰: "하세요."
 
 029. HANDLER: "It wasn't your fault."
-    안내자: "당신 잘못이 아니었어요."
+    닐: "당신 잘못이 아니었어요."
 
 030. TOM: "That's very kind. It isn't true."
     톰: "친절하시군요. 사실은 아닙니다."
@@ -122,13 +122,13 @@
     톰: "압니다. 죄송합니다."
 
 035. HANDLER: "Is there anything we can do?"
-    안내자: "저희가 할 수 있는 일이 있을까요?"
+    닐: "저희가 할 수 있는 일이 있을까요?"
 
 036. TOM: "No. Thank you for the coffee, and for the train."
     톰: "없습니다. 커피와 기차표 고마웠습니다."
 
 037. HANDLER: "You haven't had any coffee."
-    안내자: "커피는 드시지도 않았잖아요."
+    닐: "커피는 드시지도 않았잖아요."
 
 #### 층 M · 중간 (038–075) — 낭독하지 않음
 
@@ -145,13 +145,13 @@
     톰: "던모어 씨, 이틀은 가마가 식는 데 걸리는 시간입니다. 값싸게 만들지 마세요."
 
 042. HANDLER: "Could we offer you a different role? You wouldn't go to Venice. You'd only brief the man who does."
-    안내자: "다른 역할은 어떨까요? 베네치아에는 안 가시고, 가는 사람에게 브리핑만 해 주시는 거예요."
+    닐: "다른 역할은 어떨까요? 베네치아에는 안 가시고, 가는 사람에게 브리핑만 해 주시는 거예요."
 
 043. TOM: "Thank you for asking, but I'm afraid I can't."
     톰: "물어봐 주셔서 감사하지만, 유감스럽게도 못 합니다."
 
 044. HANDLER: "Why not?"
-    안내자: "왜 안 되죠?"
+    닐: "왜 안 되죠?"
 
 045. TOM: "Because I'd be sending a young man into something I'd refuse to walk into myself."
     톰: "제가 직접 들어가기 싫은 곳에 젊은 사람을 보내는 셈이니까요."
@@ -181,19 +181,19 @@
     톰: "설득이란 문법이 좋은 밀어붙이기일 뿐입니다."
 
 054. HANDLER: "Would you at least hear what Marco said?"
-    안내자: "마르코가 한 말만이라도 들어 보시겠어요?"
+    닐: "마르코가 한 말만이라도 들어 보시겠어요?"
 
 055. TOM: "I'd rather not. I prefer to keep my reasons simple."
     톰: "듣고 싶지 않습니다. 이유는 단순하게 두고 싶어요."
 
 056. HANDLER: "Please. It's one sentence."
-    안내자: "부탁이에요. 한 문장이에요."
+    닐: "부탁이에요. 한 문장이에요."
 
 057. TOM: "One sentence. Then I leave."
     톰: "한 문장. 그리고 떠납니다."
 
 058. HANDLER: "He said, 'Tell the potter the blue pitcher is still on the shelf.'"
-    안내자: "그는 이렇게 말했어요. '도예가에게 전해 주세요, 파란 물주전자가 아직 선반에 있다고.'"
+    닐: "그는 이렇게 말했어요. '도예가에게 전해 주세요, 파란 물주전자가 아직 선반에 있다고.'"
 
 059. TOM: "...Marco said that?"
     톰: "…마르코가 그렇게 말했다고요?"
@@ -211,7 +211,7 @@
     톰: "조명 때문입니다."
 
 064. HANDLER: "It's a very good light."
-    안내자: "아주 좋은 조명인데요."
+    닐: "아주 좋은 조명인데요."
 
 065. TOM: "I said no. I meant no."
     톰: "아니라고 했습니다. 진심으로요."
@@ -241,7 +241,7 @@
     톰: "오늘이라고 했습니다."
 
 074. HANDLER: "That's different from no."
-    안내자: "그건 아니오와 다르잖아요."
+    닐: "그건 아니오와 다르잖아요."
 
 075. TOM: "Don't be clever, Nell. It doesn't suit you."
     톰: "영리하게 굴지 마요, 닐. 어울리지 않아요."
@@ -267,25 +267,25 @@
     톰: "받아들일 필요는 없습니다. 접수만 하시면 됩니다."
 
 082. HANDLER: "Mr. Ellery, you're being very formal."
-    안내자: "엘러리 씨, 아주 격식을 차리시네요."
+    닐: "엘러리 씨, 아주 격식을 차리시네요."
 
 083. TOM: "It's the only way I can refuse you without shouting."
     톰: "소리치지 않고 거절할 수 있는 유일한 방법입니다."
 
 084. HANDLER: "Have I upset you?"
-    안내자: "제가 기분 상하게 했나요?"
+    닐: "제가 기분 상하게 했나요?"
 
 085. TOM: "Not at all. You've been the kindest part of this."
     톰: "전혀요. 이 일에서 가장 친절한 분이십니다."
 
 086. HANDLER: "Then perhaps you'd consider meeting Marco in person, just once, as a favor to me?"
-    안내자: "그럼 저를 위한 호의로 마르코를 직접 한 번만 만나 보시면 어떨까요?"
+    닐: "그럼 저를 위한 호의로 마르코를 직접 한 번만 만나 보시면 어떨까요?"
 
 087. TOM: "I couldn't possibly ask you to put that on a form."
     톰: "그걸 서류에 적어 달라고는 도저히 부탁할 수 없습니다."
 
 088. HANDLER: "It wouldn't be on a form."
-    안내자: "서류에 적지 않을 거예요."
+    닐: "서류에 적지 않을 거예요."
 
 089. TOM: "Everything is on a form, Nell. That's what this building is."
     톰: "모든 건 서류에 있습니다, 닐. 이 건물이 그런 곳이죠."
@@ -336,7 +336,7 @@
     국장: "사실은 흔히 그렇지."
 
 105. HANDLER: "Chief, perhaps that's enough."
-    안내자: "국장님, 그만하셔도 될 것 같아요."
+    닐: "국장님, 그만하셔도 될 것 같아요."
 
 106. CHIEF: "Perhaps it is."
     국장: "그럴지도 모르겠군."
@@ -345,19 +345,19 @@
     톰: "현장 복귀는 불가능합니다. 죄송합니다. 저는 제 손으로 삶을 만들었고 그걸 허물고 싶지 않습니다."
 
 108. HANDLER: "No one is asking you to unmake it."
-    안내자: "아무도 허물라고 하지 않아요."
+    닐: "아무도 허물라고 하지 않아요."
 
 109. TOM: "You're asking me to put a crack in it."
     톰: "금을 내라고 하고 계시죠."
 
 110. HANDLER: "A crack can be beautiful. You told me that yourself."
-    안내자: "금은 아름다울 수 있어요. 직접 그렇게 말씀하셨죠."
+    닐: "금은 아름다울 수 있어요. 직접 그렇게 말씀하셨죠."
 
 111. TOM: "I told you the crack was an accident."
     톰: "그 금은 사고였다고 했죠."
 
 112. HANDLER: "Then perhaps this is an accident, too."
-    안내자: "그럼 이것도 사고일지 몰라요."
+    닐: "그럼 이것도 사고일지 몰라요."
 
 #### 층 C · 도전 (113–150) — 낭독하지 않음
 
@@ -365,13 +365,13 @@
     톰: "닐, 솔직히 말하죠. 현장 일은 이제 제 취향이 아닙니다." 〔관용구: not my cup of tea = 내 취향이 아닌〕
 
 114. HANDLER: "It was your whole teapot once."
-    안내자: "한때는 찻주전자 전체였잖아요."
+    닐: "한때는 찻주전자 전체였잖아요."
 
 115. TOM: "And I burned my fingers. Once bitten, twice shy."
     톰: "그리고 손가락을 데었죠. 한 번 데면 두 번째는 조심하는 법입니다." 〔관용구: burn one's fingers = 손해를 보고 혼쭐나다〕
 
 116. HANDLER: "That's a fair rule."
-    안내자: "공정한 규칙이네요."
+    닐: "공정한 규칙이네요."
 
 117. TOM: "It's the only one I kept."
     톰: "제가 지킨 유일한 규칙입니다."
@@ -395,31 +395,31 @@
     톰: "둘 다요."
 
 124. HANDLER: "Then I'll leave well enough alone."
-    안내자: "그럼 그냥 두는 게 낫겠네요." 〔관용구: leave well enough alone = 잘 되고 있는 것은 건드리지 않다〕
+    닐: "그럼 그냥 두는 게 낫겠네요." 〔관용구: leave well enough alone = 잘 되고 있는 것은 건드리지 않다〕
 
 125. TOM: "That would be wise."
     톰: "현명하시겠죠."
 
 126. HANDLER: "But I'd like to tell you what Marco's fish looked like."
-    안내자: "하지만 마르코의 물고기가 어떻게 생겼는지는 말씀드리고 싶어요."
+    닐: "하지만 마르코의 물고기가 어떻게 생겼는지는 말씀드리고 싶어요."
 
 127. TOM: "I said no, Nell."
     톰: "아니라고 했어요, 닐."
 
 128. HANDLER: "It's a small glass fish. Blue. One eye broken."
-    안내자: "작은 유리 물고기예요. 파란색. 한쪽 눈이 깨졌고요."
+    닐: "작은 유리 물고기예요. 파란색. 한쪽 눈이 깨졌고요."
 
 129. TOM: "Blue."
     톰: "파란색."
 
 130. HANDLER: "With a note. 'The cup you left here still holds water.'"
-    안내자: "쪽지가 붙어 있었어요. '당신이 두고 간 컵은 아직 물을 담아요.'"
+    닐: "쪽지가 붙어 있었어요. '당신이 두고 간 컵은 아직 물을 담아요.'"
 
 131. TOM: "Stop."
     톰: "그만."
 
 132. HANDLER: "I'm sorry."
-    안내자: "미안해요."
+    닐: "미안해요."
 
 133. CHIEF: "Mr. Ellery—"
     국장: "엘러리 씨—"
@@ -443,7 +443,7 @@
     톰: "아닙니다. 제가 가죠. 바람을 쐬어야겠고, 저를 설득하려 들지 않을 사람과 이야기해야겠습니다."
 
 140. HANDLER: "Who?"
-    안내자: "누구요?"
+    닐: "누구요?"
 
 141. TOM: "A man who sells old books and never persuades anyone of anything."
     톰: "헌책을 팔면서 누구도 설득한 적 없는 사람입니다."
@@ -464,13 +464,13 @@
     국장: "그걸 읽는 건 아주 작은 사람일세."
 
 147. HANDLER: "I'll walk you to the door."
-    안내자: "문까지 배웅할게요."
+    닐: "문까지 배웅할게요."
 
 148. TOM: "Thank you. I'm still saying no, you know."
     톰: "고마워요. 아직도 거절 중인 건 아시죠."
 
 149. HANDLER: "I know. You're saying it very politely."
-    안내자: "알아요. 아주 정중하게 말하고 계시네요."
+    닐: "알아요. 아주 정중하게 말하고 계시네요."
 
 150. TOM: "I was trained in this building. We refuse beautifully and agree by accident."
     톰: "이 건물에서 훈련받았으니까요. 우리는 아름답게 거절하고 우연히 동의합니다."

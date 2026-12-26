@@ -110,7 +110,7 @@
     홀럼: "원하는 대로 하게."
 
 031. HANDLER: "Should I call the guards?"
-    안내자: "경비를 부를까요?"
+    닐: "경비를 부를까요?"
 
 032. CHIEF: "Not yet."
     국장: "아직은 아니네."
@@ -169,7 +169,7 @@
     홀럼: "기관에 관심 없는 사람들에게서."
 
 050. HANDLER: "Like Sorel."
-    안내자: "소렐 같은 사람들이요."
+    닐: "소렐 같은 사람들이요."
 
 051. SUSPECT: "I don't know anyone called Sorel."
     홀럼: "소렐이라는 사람은 모르네."
@@ -223,7 +223,7 @@
     분석관: "저는 시적이지 않아요."
 
 068. HANDLER: "She is when she's tired."
-    안내자: "피곤할 땐 그래요."
+    닐: "피곤할 땐 그래요."
 
 069. CHIEF: "Enough. Graham, are you going to talk?"
     국장: "그만. 그레이엄, 말할 건가?"
@@ -377,7 +377,7 @@
     홀럼: "수년간 대가를 치러 왔네. 그 곡의 절반은 내가 썼고."
 
 118. HANDLER: "You burned your bridges a long time ago."
-    안내자: "당신은 오래전에 다리를 불태웠어요." 〔관용구: burn one's bridges = 돌아갈 길을 스스로 끊다〕
+    닐: "당신은 오래전에 다리를 불태웠어요." 〔관용구: burn one's bridges = 돌아갈 길을 스스로 끊다〕
 
 119. SUSPECT: "Bridges, Ms. Carver, are what one builds in order to be burned."
     홀럼: "다리란, 카버 씨, 불태우기 위해 짓는 것이라네."
@@ -434,7 +434,7 @@
     홀럼: "그렇네. 내게 돈을 준 사람이지. 그에게 돈을 주는 사람이 누구인지 아는 유일한 사람이기도 하고."
 
 137. HANDLER: "Where is he?"
-    안내자: "그는 어디 있죠?"
+    닐: "그는 어디 있죠?"
 
 138. SUSPECT: "Geneva. Rue du Rhône. He lives above the bank."
     홀럼: "제네바. 론 거리. 은행 위층에 살지."
@@ -455,7 +455,7 @@
     국장: "닐, 제네바 지부에 전화하게. 지금."
 
 144. HANDLER: "Yes, sir."
-    안내자: "네, 국장님."
+    닐: "네, 국장님."
 
 145. SUSPECT: "I'd hurry."
     홀럼: "서두르겠네."
@@ -470,7 +470,7 @@
     홀럼: "잘 있게, 알리스터. 엘러리를 잘 지켜보게. 아주 좋은 질문을 하는 사람이니."
 
 149. HANDLER: "Sir, Geneva station on the line. They say Mr. Merrow didn't come out of his apartment this morning."
-    안내자: "국장님, 제네바 지부와 연결됐습니다. 메로 씨가 오늘 아침 아파트에서 나오지 않았다고 합니다."
+    닐: "국장님, 제네바 지부와 연결됐습니다. 메로 씨가 오늘 아침 아파트에서 나오지 않았다고 합니다."
 
 150. TOM: "Then we're already too late."
     톰: "그럼 우리는 이미 늦었군요."

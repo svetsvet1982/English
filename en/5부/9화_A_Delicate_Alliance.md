@@ -29,13 +29,13 @@
     기자: "춥네요. 커피 있어요?"
 
 004. HANDLER: "I ordered four."
-    안내자: "네 잔 주문했어요."
+    닐: "네 잔 주문했어요."
 
 005. LIAISON: "Mrs. Carver, you think of everything."
     연락관: "카버 씨, 모든 걸 생각하시는군요."
 
 006. HANDLER: "It's Ms. Carver."
-    안내자: "카버 씨예요."
+    닐: "카버 씨예요."
 
 007. LIAISON: "Forgive me."
     연락관: "실례했습니다."
@@ -53,7 +53,7 @@
     연락관: "협의는 부인할 수 있습니다."
 
 012. HANDLER: "That's useful."
-    안내자: "유용하네요."
+    닐: "유용하네요."
 
 013. TOM: "I agree. Let's call it an arrangement."
     톰: "동의합니다. 협의라고 하죠."
@@ -86,7 +86,7 @@
     연락관: "아마도요."
 
 023. HANDLER: "We can share something in return."
-    안내자: "우리도 대신 공유할 수 있어요."
+    닐: "우리도 대신 공유할 수 있어요."
 
 024. LIAISON: "What have you got?"
     연락관: "무엇을 가지고 계십니까?"
@@ -110,7 +110,7 @@
     기자: "멋지네요."
 
 031. HANDLER: "Please don't write that."
-    안내자: "그건 쓰지 마세요."
+    닐: "그건 쓰지 마세요."
 
 032. JOURNALIST: "I won't. Not yet."
     기자: "안 쓸게요. 아직은요."
@@ -131,12 +131,12 @@
     연락관: "그러시죠."
 
 038. HANDLER: "Then let's begin."
-    안내자: "그럼 시작합시다."
+    닐: "그럼 시작합시다."
 
 #### 층 M · 중간 (039–075) — 낭독하지 않음
 
 039. HANDLER: "If we work together, we need rules."
-    안내자: "함께 일하려면 규칙이 필요해요."
+    닐: "함께 일하려면 규칙이 필요해요."
 
 040. LIAISON: "I agree. First: nothing leaves this table without consent."
     연락관: "동의합니다. 첫째, 합의 없이는 이 테이블 밖으로 나가지 않습니다."
@@ -154,7 +154,7 @@
     기자: "한 가지 조건이 있어요. 제가 붙잡히면 어쨌든 공개할 거예요."
 
 045. HANDLER: "Held back by whom?"
-    안내자: "누구에게 붙잡힌다는 거죠?"
+    닐: "누구에게 붙잡힌다는 거죠?"
 
 046. JOURNALIST: "By anyone. By you."
     기자: "누구든요. 당신들한테도요."
@@ -181,7 +181,7 @@
     연락관: "켈러 씨의 5시 전화는 자택 유선 전화에서 걸렸습니다."
 
 054. HANDLER: "He was at home."
-    안내자: "집에 있었군요."
+    닐: "집에 있었군요."
 
 055. LIAISON: "Yes. But his car was seen near the bank at four."
     연락관: "네. 하지만 4시에 은행 근처에서 그의 차가 목격됐습니다."
@@ -208,7 +208,7 @@
     톰: "켈러. 휘트콤. 파저터라는 사무 변호사."
 
 063. HANDLER: "And a fourth."
-    안내자: "그리고 네 번째요."
+    닐: "그리고 네 번째요."
 
 064. LIAISON: "Who is the fourth?"
     연락관: "네 번째가 누구죠?"
@@ -217,7 +217,7 @@
     톰: "르누아르."
 
 066. HANDLER: "Madame Lenoir. A woman who died in 1998."
-    안내자: "마담 르누아르. 1998년에 사망한 여성이죠."
+    닐: "마담 르누아르. 1998년에 사망한 여성이죠."
 
 067. LIAISON: "That name appears in my file as well."
     연락관: "그 이름은 제 기록에도 있습니다."
@@ -229,7 +229,7 @@
     연락관: "켈러 앤드 프레이의 대여 금고입니다. 8년 전에 임대됐죠."
 
 070. HANDLER: "Who signed?"
-    안내자: "누가 서명했죠?"
+    닐: "누가 서명했죠?"
 
 071. LIAISON: "A woman. The signature was illegible."
     연락관: "여자입니다. 서명은 알아볼 수 없었습니다."
@@ -244,7 +244,7 @@
     기자: "그녀를 찾지 않는다면요."
 
 075. HANDLER: "Then it isn't convenient anymore."
-    안내자: "그러면 더는 편리하지 않죠."
+    닐: "그러면 더는 편리하지 않죠."
 
 #### 층 A · 고급 (076–113) — 낭독하지 않음
 
@@ -252,7 +252,7 @@
     연락관: "노트를 공유하신다면 정오까지 사본이 필요합니다."
 
 077. HANDLER: "On the understanding that it is used for the investigation alone."
-    안내자: "수사에만 사용한다는 전제하에서요."
+    닐: "수사에만 사용한다는 전제하에서요."
 
 078. LIAISON: "That is understood."
     연락관: "알겠습니다."
@@ -264,7 +264,7 @@
     연락관: "조건은 없습니다. 제 권한으로 쓰겠습니다."
 
 081. HANDLER: "That is generous. It is also risky for you."
-    안내자: "관대하지만 당신에게도 위험하군요."
+    닐: "관대하지만 당신에게도 위험하군요."
 
 082. LIAISON: "Were we to wait for the judge's approval, Mr. Keller would have a week to destroy documents."
     연락관: "판사 승인을 기다리면 켈러 씨에게 서류를 파기할 일주일을 주는 셈입니다."
@@ -288,7 +288,7 @@
     연락관: "그렇습니다. 그 연관이 필요합니다."
 
 089. HANDLER: "Madame Rochat, would the notebook supply it?"
-    안내자: "로샤 씨, 노트가 그걸 제공할까요?"
+    닐: "로샤 씨, 노트가 그걸 제공할까요?"
 
 090. LIAISON: "It might supply a motive, not a hand."
     연락관: "동기는 제공해도 손은 제공하지 못할 겁니다."
@@ -306,7 +306,7 @@
     연락관: "켈러 씨는 협박이었다고 말할 겁니다."
 
 095. HANDLER: "Blackmail by whom?"
-    안내자: "누구의 협박이죠?"
+    닐: "누구의 협박이죠?"
 
 096. LIAISON: "By Mr. Merrow, against the bank."
     연락관: "머로 씨가 은행에 한 협박이라고요."
@@ -324,19 +324,19 @@
     연락관: "그래서 둘 다 필요합니다."
 
 101. HANDLER: "Then let me propose a sequence."
-    안내자: "그럼 순서를 제안하죠."
+    닐: "그럼 순서를 제안하죠."
 
 102. LIAISON: "Please."
     연락관: "말씀하세요."
 
 103. HANDLER: "Friday at noon, Ms. Hale publishes the first article, on Julian's death only."
-    안내자: "금요일 정오에 헤일 씨가 줄리안의 죽음에 관한 첫 기사를 냅니다."
+    닐: "금요일 정오에 헤일 씨가 줄리안의 죽음에 관한 첫 기사를 냅니다."
 
 104. JOURNALIST: "Only on his death? That's thin."
     기자: "죽음만요? 얇은데요."
 
 105. HANDLER: "It will make Keller nervous. Nervous men move."
-    안내자: "켈러를 불안하게 할 거예요. 불안한 사람은 움직이죠."
+    닐: "켈러를 불안하게 할 거예요. 불안한 사람은 움직이죠."
 
 106. LIAISON: "And Saturday at dawn, I will take him in for questioning."
     연락관: "그리고 토요일 새벽에 제가 그를 심문하러 데려가겠습니다."
@@ -354,7 +354,7 @@
     연락관: "오늘 아침부터요. 제 서랍 안에 있습니다."
 
 111. HANDLER: "Madame Rochat, you astonish me."
-    안내자: "로샤 씨, 놀랍군요."
+    닐: "로샤 씨, 놀랍군요."
 
 112. LIAISON: "I am Swiss. I plan."
     연락관: "스위스인입니다. 계획을 세우죠."
@@ -371,7 +371,7 @@
     연락관: "스위스에서는 그걸 협력이라고 부릅니다."
 
 116. HANDLER: "And in England, corruption."
-    안내자: "영국에서는 부패라고 하죠."
+    닐: "영국에서는 부패라고 하죠."
 
 117. TOM: "Only if there's money involved."
     톰: "돈이 얽힐 때만요."
@@ -383,7 +383,7 @@
     연락관: "업계의 습관입니다."
 
 120. HANDLER: "We shouldn't put all our eggs in one basket."
-    안내자: "달걀을 한 바구니에 담으면 안 돼요." 〔관용구: put all one's eggs in one basket = 한 곳에 모든 것을 걸다〕
+    닐: "달걀을 한 바구니에 담으면 안 돼요." 〔관용구: put all one's eggs in one basket = 한 곳에 모든 것을 걸다〕
 
 121. TOM: "We have three baskets. A journalist, a policewoman, and a potter."
     톰: "바구니가 셋이죠. 기자, 경찰, 도공이요."
@@ -398,7 +398,7 @@
     연락관: "우리가 같은 입장인지 확인하고 싶습니다." 〔관용구: on the same page = 의견이나 이해가 일치하다〕
 
 125. HANDLER: "Friday noon, article. Saturday dawn, questioning."
-    안내자: "금요일 정오 기사. 토요일 새벽 심문."
+    닐: "금요일 정오 기사. 토요일 새벽 심문."
 
 126. LIAISON: "And nobody burns bridges before then."
     연락관: "그리고 그 전에는 아무도 관계를 끊지 않습니다." 〔관용구: burn bridges = 돌아갈 길을 스스로 끊다〕
@@ -416,19 +416,19 @@
     톰: "그럼 시작할 좋은 때군요."
 
 131. HANDLER: "May I ask Madame Rochat one more thing?"
-    안내자: "로샤 씨께 하나 더 여쭤 봐도 될까요?"
+    닐: "로샤 씨께 하나 더 여쭤 봐도 될까요?"
 
 132. LIAISON: "Please."
     연락관: "그러세요."
 
 133. HANDLER: "Does the Evening Courier's editor know about Friday?"
-    안내자: "이브닝 쿠리어 편집장이 금요일 일을 압니까?"
+    닐: "이브닝 쿠리어 편집장이 금요일 일을 압니까?"
 
 134. JOURNALIST: "Not yet. He thinks I'm writing about banking regulations."
     기자: "아직요. 제가 은행 규제에 대해 쓰는 줄 알아요."
 
 135. HANDLER: "Then he'll have a surprise."
-    안내자: "그럼 놀라겠군요."
+    닐: "그럼 놀라겠군요."
 
 136. JOURNALIST: "He'll have a heart attack. A very high-circulation one."
     기자: "심장마비가 올 거예요. 발행 부수가 아주 높은 심장마비요."
@@ -467,7 +467,7 @@
     연락관: "수락합니다. 감사하고 조금 놀라면서요."
 
 148. HANDLER: "It's good to have alarm. It keeps you honest."
-    안내자: "놀라는 건 좋은 거예요. 정직하게 해 주니까요."
+    닐: "놀라는 건 좋은 거예요. 정직하게 해 주니까요."
 
 149. JOURNALIST: "Can we get another round of coffee?"
     기자: "커피 한 잔씩 더 할까요?"

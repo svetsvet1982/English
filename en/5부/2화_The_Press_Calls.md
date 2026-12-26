@@ -35,7 +35,7 @@
     프런트: "중요한 일이라고 합니다."
 
 006. HANDLER: "Take it. Let's see what she knows."
-    안내자: "받아요. 뭘 아는지 봅시다."
+    닐: "받아요. 뭘 아는지 봅시다."
 
 007. TOM: "Fine. Put her through."
     톰: "알았어요. 연결해 주세요."
@@ -95,7 +95,7 @@
     톰: "좋은 표현이잖아요."
 
 026. HANDLER: "Good. Keep it short."
-    안내자: "좋아요. 짧게 하세요."
+    닐: "좋아요. 짧게 하세요."
 
 027. JOURNALIST: "Mr. Harcourt, are you in Geneva?"
     기자: "하코트 씨, 제네바에 계십니까?"
@@ -160,7 +160,7 @@
     톰: "제 사생활은 아닙니다."
 
 047. HANDLER: "Nice. She's irritated."
-    안내자: "좋아요. 짜증 나 있어요."
+    닐: "좋아요. 짜증 나 있어요."
 
 048. JOURNALIST: "Mr. Harcourt, I'm not going to be easy to get rid of."
     기자: "하코트 씨, 저는 쉽게 떨어지지 않을 거예요."
@@ -184,7 +184,7 @@
     기자: "카버라는 여자분과 함께요."
 
 055. HANDLER: "She's good. Careful."
-    안내자: "그녀 실력이 좋아요. 조심해요."
+    닐: "그녀 실력이 좋아요. 조심해요."
 
 056. TOM: "My assistant. She handles my travel."
     톰: "비서입니다. 제 출장을 맡고 있어요."
@@ -238,7 +238,7 @@
     톰: "말씀드릴 수 없다는 뜻입니다."
 
 073. HANDLER: "Wrap it up, Tom."
-    안내자: "마무리해요, 톰."
+    닐: "마무리해요, 톰."
 
 074. TOM: "Ms. Hale, I'm going to end this call now."
     톰: "헤일 씨, 이제 통화를 끝내겠습니다."
@@ -267,7 +267,7 @@
     기자: "'당신의 침묵은 만료되었다'라고 쓰여 있어요."
 
 082. HANDLER: "Tom. Don't react."
-    안내자: "톰. 반응하지 마요."
+    닐: "톰. 반응하지 마요."
 
 083. TOM: "I'm afraid that means nothing to me."
     톰: "죄송하지만 제겐 아무 의미가 없습니다."
@@ -288,7 +288,7 @@
     기자: "켈러 씨가 오늘 새벽 5시에 경찰에 전화한 것도 알아요."
 
 089. HANDLER: "She knows about the five o'clock call. That's not public."
-    안내자: "5시 전화를 알아요. 공개된 정보가 아니에요."
+    닐: "5시 전화를 알아요. 공개된 정보가 아니에요."
 
 090. TOM: "It would be inappropriate for me to speculate."
     톰: "제가 추측하는 건 부적절합니다."
@@ -318,7 +318,7 @@
     톰: "이 호텔은 벽이 얇아서요."
 
 099. HANDLER: "Good answer."
-    안내자: "좋은 답이에요."
+    닐: "좋은 답이에요."
 
 100. JOURNALIST: "Let me put it plainly. I'll publish on Tuesday, with or without you."
     기자: "분명히 말씀드리죠. 화요일에 당신 없이도 기사를 낼 거예요."
@@ -354,7 +354,7 @@
     기자: "그래도 적어 두세요. 414, 5501."
 
 111. HANDLER: "Write it down, Tom. We may need her."
-    안내자: "적어요, 톰. 필요할 수도 있어요."
+    닐: "적어요, 톰. 필요할 수도 있어요."
 
 112. TOM: "Four-one-four, five-five-oh-one. Good night, Ms. Hale."
     톰: "414, 5501. 안녕히 계세요, 헤일 씨."
@@ -365,25 +365,25 @@
     톰: "닐, 입을 잘 다문 것 같아요." 〔관용구: keep mum = 입을 다물고 말하지 않다〕
 
 114. HANDLER: "You gave her a phone number and a room number."
-    안내자: "그녀에게 전화번호와 방 번호를 줬잖아요."
+    닐: "그녀에게 전화번호와 방 번호를 줬잖아요."
 
 115. TOM: "She gave me the room number."
     톰: "방 번호는 그녀가 줬어요."
 
 116. HANDLER: "Then she's well informed."
-    안내자: "정보가 빠삭하군요."
+    닐: "정보가 빠삭하군요."
 
 117. TOM: "She was playing me like a fiddle at the start."
     톰: "처음엔 저를 완전히 갖고 놀았어요." 〔관용구: play someone like a fiddle = 능숙하게 조종하다〕
 
 118. HANDLER: "And at the end?"
-    안내자: "끝에는요?"
+    닐: "끝에는요?"
 
 119. TOM: "At the end I stonewalled."
     톰: "끝에는 버텼죠." 〔관용구: stonewall = 질문에 응하지 않고 시간을 끌다〕
 
 120. HANDLER: "You did. Beautifully."
-    안내자: "그랬어요. 아름답게요."
+    닐: "그랬어요. 아름답게요."
 
 121. FRONT: "Mr. Harcourt, another call. A man this time."
     프런트: "하코트 씨, 전화가 또 왔습니다. 이번엔 남자분입니다."
@@ -401,7 +401,7 @@
     프런트: "머로 씨 일이라고 합니다."
 
 126. HANDLER: "Tell him you'll neither confirm nor deny anything."
-    안내자: "아무것도 확인도 부인도 하지 않겠다고 해요." 〔관용구: neither confirm nor deny = 사실 여부를 인정도 부정도 하지 않다〕
+    닐: "아무것도 확인도 부인도 하지 않겠다고 해요." 〔관용구: neither confirm nor deny = 사실 여부를 인정도 부정도 하지 않다〕
 
 127. TOM: "I'll neither confirm nor deny. Put him through."
     톰: "인정도 부인도 안 하죠. 연결해 주세요."
@@ -422,55 +422,55 @@
     프런트: "그렇습니다. 한마디도 하기 전에요."
 
 133. HANDLER: "Someone wanted to know whether you'd answer."
-    안내자: "누군가 당신이 받는지 알고 싶었던 거예요."
+    닐: "누군가 당신이 받는지 알고 싶었던 거예요."
 
 134. TOM: "And now they know."
     톰: "이제 알겠군요."
 
 135. HANDLER: "Now they know you're here, and you're awake."
-    안내자: "이제 당신이 여기 있고 깨어 있다는 걸 알아요."
+    닐: "이제 당신이 여기 있고 깨어 있다는 걸 알아요."
 
 136. TOM: "I'd hoped to get a word in edgewise with someone useful tonight."
     톰: "오늘 밤은 쓸모 있는 사람과 한마디 하길 바랐는데요." 〔관용구: get a word in edgewise = 말할 틈을 겨우 찾다〕
 
 137. HANDLER: "You will. Tomorrow, at ten, by the lake."
-    안내자: "그럴 거예요. 내일 10시, 호숫가에서요."
+    닐: "그럴 거예요. 내일 10시, 호숫가에서요."
 
 138. TOM: "Rochat."
     톰: "로샤."
 
 139. HANDLER: "And later, a visit to the bank."
-    안내자: "그리고 나중에 은행에 가요."
+    닐: "그리고 나중에 은행에 가요."
 
 140. TOM: "Mr. Keller will receive me, I imagine."
     톰: "켈러 씨가 저를 만나 줄 것 같군요."
 
 141. HANDLER: "He'll receive you because he's afraid not to."
-    안내자: "만나지 않는 게 두려워서 만나 줄 거예요."
+    닐: "만나지 않는 게 두려워서 만나 줄 거예요."
 
 142. TOM: "Afraid of what?"
     톰: "무엇이요?"
 
 143. HANDLER: "Of what you know. Or what he thinks you know."
-    안내자: "당신이 아는 것, 혹은 아는 것 같다고 그가 생각하는 것이요."
+    닐: "당신이 아는 것, 혹은 아는 것 같다고 그가 생각하는 것이요."
 
 144. TOM: "I know very little."
     톰: "저는 아는 게 거의 없어요."
 
 145. HANDLER: "Then don't correct him."
-    안내자: "그럼 바로잡지 마요."
+    닐: "그럼 바로잡지 마요."
 
 146. TOM: "Mum's the word."
     톰: "비밀은 지킵니다." 〔관용구: mum's the word = 비밀로 하겠다는 약속의 표현〕
 
 147. HANDLER: "Go to bed, Tom."
-    안내자: "자요, 톰."
+    닐: "자요, 톰."
 
 148. TOM: "Mine is the third bed in this city I've slept in this year."
     톰: "올해 이 도시에서 자는 세 번째 침대예요."
 
 149. HANDLER: "Then it's about time."
-    안내자: "그럼 이제 슬슬 자야죠."
+    닐: "그럼 이제 슬슬 자야죠."
 
 150. TOM: "Good night, Nell."
     톰: "잘 자요, 닐."

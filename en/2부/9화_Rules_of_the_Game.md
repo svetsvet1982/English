@@ -7,7 +7,7 @@
 > - 기능·태그: 규칙과 금지 사항 확인 · T3(요청·제안) + T7(조건·가정)
 > - 도메인: 규칙·지시
 > - 배경: 서점 지하 국장 사무실(칠판, 지도, 잉크 냄새)
-> - 등장인물: TOM(톰 엘러리) · CHIEF(국장 던모어) · HANDLER(안내자 닐 카버)
+> - 등장인물: TOM(톰 엘러리) · CHIEF(국장 던모어) · HANDLER(닐 카버)
 > - 층 배분: B38 M37 A38 C37 = 150턴 (기초 001–038 · 중간 039–075 · 고급 076–113 · 도전 114–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표, Mr./Ms.에 마침표 있음
 > - 호칭 장치: CHIEF는 끝까지 "Mr. Ellery", HANDLER는 "Tom"
@@ -44,7 +44,7 @@
     톰: "콘월에서는 아직 됩니다."
 
 009. HANDLER: "He means he has no signal."
-    안내자: "신호가 안 잡힌다는 뜻이에요."
+    닐: "신호가 안 잡힌다는 뜻이에요."
 
 010. CHIEF: "Then rule one is easy. Rule two. Please don't call your apprentice."
     국장: "그럼 첫째는 쉽군요. 둘째 규칙. 견습생에게 전화하지 마십시오."
@@ -59,13 +59,13 @@
     톰: "어렵네요. 아주 예의 바른 아이인데."
 
 014. HANDLER: "I'll send her a postcard from you."
-    안내자: "제가 당신 이름으로 엽서를 보낼게요."
+    닐: "제가 당신 이름으로 엽서를 보낼게요."
 
 015. TOM: "In my handwriting?"
     톰: "제 필체로요?"
 
 016. HANDLER: "In a better handwriting."
-    안내자: "더 나은 필체로요."
+    닐: "더 나은 필체로요."
 
 017. CHIEF: "Rule three. Never drink more than two glasses."
     국장: "셋째 규칙. 두 잔 넘게 마시지 마십시오."
@@ -92,13 +92,13 @@
     톰: "있습니다. '토머스 하코트, 도자기'라고 쓰여 있죠."
 
 025. HANDLER: "Show it to me."
-    안내자: "보여 주세요."
+    닐: "보여 주세요."
 
 026. TOM: "Here. Is the paper too thick?"
     톰: "여기요. 종이가 너무 두껍습니까?"
 
 027. HANDLER: "No. It's perfect. It's expensive."
-    안내자: "아뇨. 완벽해요. 비싸 보여요."
+    닐: "아뇨. 완벽해요. 비싸 보여요."
 
 028. CHIEF: "Rule five. Don't write anything down."
     국장: "다섯째 규칙. 아무것도 적지 마십시오."
@@ -119,7 +119,7 @@
     톰: "하코트에게는 요리사가 있습니까?"
 
 034. HANDLER: "He has a very good delivery service."
-    안내자: "아주 좋은 배달 서비스가 있어요."
+    닐: "아주 좋은 배달 서비스가 있어요."
 
 035. TOM: "That's the most expensive sentence I've heard."
     톰: "제가 들은 가장 비싼 문장이군요."
@@ -148,13 +148,13 @@
     국장: "나중에 정하겠습니다. 카버 씨가 가르쳐 드릴 겁니다."
 
 043. HANDLER: "If you give the signal, I'll be there in ten minutes."
-    안내자: "신호를 보내면 10분 안에 갈게요."
+    닐: "신호를 보내면 10분 안에 갈게요."
 
 044. TOM: "And if you can't come?"
     톰: "못 오시면요?"
 
 045. HANDLER: "Then someone else will. If nobody comes, you leave by yourself."
-    안내자: "그럼 다른 사람이 가요. 아무도 안 오면 혼자 나오세요."
+    닐: "그럼 다른 사람이 가요. 아무도 안 오면 혼자 나오세요."
 
 046. TOM: "If I leave by myself, what do I say?"
     톰: "혼자 나가면 뭐라고 말하죠?"
@@ -166,19 +166,19 @@
     톰: "사실일 겁니다. 위스키에 아주 약하거든요."
 
 049. HANDLER: "If you're ever followed, don't look back."
-    안내자: "미행당하면 뒤돌아보지 마세요."
+    닐: "미행당하면 뒤돌아보지 마세요."
 
 050. TOM: "If I don't look, how will I know?"
     톰: "안 보면 어떻게 압니까?"
 
 051. HANDLER: "You'll know. Your neck will tell you."
-    안내자: "알게 돼요. 목덜미가 알려 줄 거예요."
+    닐: "알게 돼요. 목덜미가 알려 줄 거예요."
 
 052. TOM: "My neck is not that smart."
     톰: "제 목덜미는 그렇게 똑똑하지 않아요."
 
 053. HANDLER: "If it isn't, I'll teach it."
-    안내자: "아니라면 가르치죠."
+    닐: "아니라면 가르치죠."
 
 054. CHIEF: "Mr. Ellery, if you could remember only one thing, remember this. Don't be a hero."
     국장: "엘러리 씨, 하나만 기억하신다면 이걸 기억하십시오. 영웅이 되려 하지 마십시오."
@@ -196,7 +196,7 @@
     국장: "카버 씨에게 전화하세요. 설득해서 말려 줄 겁니다."
 
 059. HANDLER: "I'm very good at that."
-    안내자: "그건 아주 잘해요."
+    닐: "그건 아주 잘해요."
 
 060. TOM: "I've noticed."
     톰: "눈치챘습니다."
@@ -235,7 +235,7 @@
     국장: "이 업계에서 해롭지 않은 사람은 없습니다."
 
 072. HANDLER: "Even Wen?"
-    안내자: "웬도요?"
+    닐: "웬도요?"
 
 073. CHIEF: "Even Wen, if she knows too much."
     국장: "웬도 너무 많이 알면 그렇습니다."
@@ -270,19 +270,19 @@
     국장: "그게 바로 종이의 문제입니다."
 
 083. HANDLER: "Provided that you keep to the rules, Tom, you'll have my full support."
-    안내자: "규칙을 지킨다는 조건이면 제가 전폭적으로 지원할게요, 톰."
+    닐: "규칙을 지킨다는 조건이면 제가 전폭적으로 지원할게요, 톰."
 
 084. TOM: "And if I don't keep them?"
     톰: "지키지 않으면요?"
 
 085. HANDLER: "Failing that, you'll have my full disapproval."
-    안내자: "그렇지 않으면 제 전폭적인 못마땅함을 받겠죠."
+    닐: "그렇지 않으면 제 전폭적인 못마땅함을 받겠죠."
 
 086. TOM: "That's worse."
     톰: "그게 더 나쁘네요."
 
 087. HANDLER: "That's the idea."
-    안내자: "그게 핵심이에요."
+    닐: "그게 핵심이에요."
 
 088. CHIEF: "Were you to be approached by a stranger who uses your real name, I would ask you to walk away."
     국장: "낯선 사람이 본명을 부르며 접근하면 자리를 뜨시길 부탁드립니다."
@@ -303,7 +303,7 @@
     톰: "견습생이 있죠. 거의 같은 겁니다."
 
 094. HANDLER: "Wen would be thrilled."
-    안내자: "웬이 좋아하겠네요."
+    닐: "웬이 좋아하겠네요."
 
 095. TOM: "Wen would be terrified. She's afraid of the kiln."
     톰: "웬은 겁먹을 겁니다. 가마를 무서워하니까요."
@@ -327,7 +327,7 @@
     톰: "그럼 비로군요. 비 얘기는 할 수 있습니다."
 
 102. HANDLER: "You'll have plenty of material."
-    안내자: "소재는 충분할 거예요."
+    닐: "소재는 충분할 거예요."
 
 103. CHIEF: "Mr. Ellery, may I be quite candid? I would not choose a more difficult man for this."
     국장: "엘러리 씨, 솔직히 말해도 되겠습니까? 이 일에 더 까다로운 사람을 고르지는 않았을 겁니다."
@@ -354,7 +354,7 @@
     톰: "명심하겠습니다."
 
 111. HANDLER: "Please do."
-    안내자: "꼭 그러세요."
+    닐: "꼭 그러세요."
 
 112. CHIEF: "Mr. Ellery, I'd be much obliged if you'd repeat the seven rules back to me."
     국장: "엘러리 씨, 일곱 개 규칙을 되풀이해 주시면 매우 고맙겠습니다."
@@ -377,13 +377,13 @@
     톰: "규정을 벗어나는 사람은 없습니까?"
 
 118. HANDLER: "Everyone. But carefully."
-    안내자: "다들 그래요. 다만 조심스럽게요."
+    닐: "다들 그래요. 다만 조심스럽게요."
 
 119. CHIEF: "Ms. Carver."
     국장: "카버 씨."
 
 120. HANDLER: "I'm just being honest. He should read the fine print."
-    안내자: "솔직하게 말하는 것뿐이에요. 세부 조항을 읽어 봐야죠." 〔관용구: read the fine print = 세세한 조건까지 꼼꼼히 읽다〕
+    닐: "솔직하게 말하는 것뿐이에요. 세부 조항을 읽어 봐야죠." 〔관용구: read the fine print = 세세한 조건까지 꼼꼼히 읽다〕
 
 121. TOM: "Is there fine print?"
     톰: "세부 조항이 있습니까?"
@@ -401,7 +401,7 @@
     톰: "첫 줄은 읽었습니다. '환영합니다'라고 쓰여 있더군요."
 
 126. HANDLER: "That's the only friendly line."
-    안내자: "그게 유일하게 친절한 줄이에요."
+    닐: "그게 유일하게 친절한 줄이에요."
 
 127. TOM: "I see. What's the second line?"
     톰: "그렇군요. 둘째 줄은요?"
@@ -428,7 +428,7 @@
     국장: "방침입니다. 계획은 바뀌지만 방침은 남죠."
 
 135. HANDLER: "He says that to everyone."
-    안내자: "누구에게나 그렇게 말해요."
+    닐: "누구에게나 그렇게 말해요."
 
 136. CHIEF: "And everyone believes it."
     국장: "그리고 다들 믿습니다."
@@ -446,7 +446,7 @@
     국장: "맞을 필요 없습니다. 규칙이니까요."
 
 141. HANDLER: "Tom, I'll walk you out."
-    안내자: "톰, 배웅할게요."
+    닐: "톰, 배웅할게요."
 
 142. TOM: "Thank you. Mr. Dunmore, may I say something?"
     톰: "고맙습니다. 던모어 씨, 한마디 해도 되겠습니까?"
@@ -473,7 +473,7 @@
     국장: "처음으로 사실이었으니까요."
 
 150. HANDLER: "Come on, Tom. You have a dinner with Dr. Nair. She's cooking."
-    안내자: "가요, 톰. 나이르 박사와 저녁이에요. 직접 요리한대요."
+    닐: "가요, 톰. 나이르 박사와 저녁이에요. 직접 요리한대요."
 
 ---
 

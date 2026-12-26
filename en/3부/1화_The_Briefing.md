@@ -7,7 +7,7 @@
 > - 기능·태그: 브리핑 듣고 요약 · T9(간접화법·보고) + T6(미래·계획)
 > - 도메인: 브리핑
 > - 배경: 런던 본부 건물 로비 → 브리핑룸(목요일 출발 직전 월요일 아침). 이후 작전지는 지중해 연안 항구 도시 마르세유.
-> - 등장인물: TOM(톰 엘러리) · HANDLER(안내자 닐 카버) · CHIEF(국장 던모어) · ANALYST(분석관 나이르 박사) · CONTACT(연락책 마르셀 뒤발, 마르세유 현지 협력자)
+> - 등장인물: TOM(톰 엘러리) · HANDLER(닐 카버) · CHIEF(국장 던모어) · ANALYST(분석관 나이르 박사) · CONTACT(연락책 마르셀 뒤발, 마르세유 현지 협력자)
 > - 층 배분: B38 M37 A38 C37 = 150턴 (기초 001–038 · 중간 039–075 · 고급 076–113 · 도전 114–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표
 > - 말투: HANDLER 짧은 구어·맞장구, CHIEF 완곡·격식, CONTACT 구어·농담, ANALYST 수치 중심 전문 어휘
@@ -23,115 +23,115 @@
     톰: "좋은 아침, 닐. 다들 어디 있어요?"
 
 002. HANDLER: "Morning, Tom. The others are upstairs. The briefing starts at ten."
-    안내자: "좋은 아침, 톰. 다른 사람들은 위층에 있어요. 브리핑은 10시에 시작해요."
+    닐: "좋은 아침, 톰. 다른 사람들은 위층에 있어요. 브리핑은 10시에 시작해요."
 
 003. TOM: "It's five to. Are we late?"
     톰: "10시 5분 전이네요. 우리 늦은 건가요?"
 
 004. HANDLER: "No. Dunmore said that we should wait for Marcel."
-    안내자: "아뇨. 던모어가 마르셀을 기다려야 한다고 했어요."
+    닐: "아뇨. 던모어가 마르셀을 기다려야 한다고 했어요."
 
 005. TOM: "Marcel? Who is Marcel?"
     톰: "마르셀이요? 마르셀이 누구죠?"
 
 006. HANDLER: "Marcel Duval. He's our contact in Marseille. He's coming on the early flight."
-    안내자: "마르셀 뒤발이요. 마르세유에 있는 우리 연락책이에요. 이른 비행기로 오고 있어요."
+    닐: "마르셀 뒤발이요. 마르세유에 있는 우리 연락책이에요. 이른 비행기로 오고 있어요."
 
 007. TOM: "Has he turned up yet?"
     톰: "벌써 도착했나요?"
 
 008. HANDLER: "Not yet. His flight was late. He sent me a text. He said that he's in a taxi."
-    안내자: "아직요. 비행기가 늦었대요. 문자를 보냈는데, 지금 택시 안이라고 하더라고요."
+    닐: "아직요. 비행기가 늦었대요. 문자를 보냈는데, 지금 택시 안이라고 하더라고요."
 
 009. TOM: "That's good. Do you want some coffee while we wait for him?"
     톰: "다행이네요. 그를 기다리는 동안 커피 좀 드실래요?"
 
 010. HANDLER: "Yes, please. Black. I need it."
-    안내자: "네, 부탁해요. 블랙으로요. 꼭 필요해요."
+    닐: "네, 부탁해요. 블랙으로요. 꼭 필요해요."
 
 011. TOM: "You look tired."
     톰: "피곤해 보여요."
 
 012. HANDLER: "I am. Dr. Nair called me at four in the morning. She said that she found something."
-    안내자: "피곤해요. 나이르 박사가 새벽 4시에 전화했거든요. 뭔가를 찾았다고 하더라고요."
+    닐: "피곤해요. 나이르 박사가 새벽 4시에 전화했거든요. 뭔가를 찾았다고 하더라고요."
 
 013. TOM: "What did she find?"
     톰: "뭘 찾았대요?"
 
 014. HANDLER: "I don't know. She told me to come early and bring you."
-    안내자: "몰라요. 일찍 와서 당신을 데려오라고만 했어요."
+    닐: "몰라요. 일찍 와서 당신을 데려오라고만 했어요."
 
 015. TOM: "Me? I'm only the pottery dealer."
     톰: "저요? 전 그냥 도자기 딜러인데요."
 
 016. HANDLER: "Not anymore. Last month, you were Thomas Harcourt. This month, you're part of the team."
-    안내자: "이제 아니에요. 지난달엔 토머스 하코트였지만, 이번 달엔 팀의 일원이에요."
+    닐: "이제 아니에요. 지난달엔 토머스 하코트였지만, 이번 달엔 팀의 일원이에요."
 
 017. TOM: "I'm still learning how to be on a team."
     톰: "전 아직 팀으로 일하는 법을 배우는 중이에요."
 
 018. HANDLER: "Everyone is. Here, drink your coffee."
-    안내자: "다들 그래요. 자, 커피 마셔요."
+    닐: "다들 그래요. 자, 커피 마셔요."
 
 019. TOM: "Where are we going after the meeting?"
     톰: "회의 끝나면 어디로 가나요?"
 
 020. HANDLER: "We're going to Marseille. We set off on Thursday."
-    안내자: "마르세유로 가요. 목요일에 출발해요."
+    닐: "마르세유로 가요. 목요일에 출발해요."
 
 021. TOM: "So soon?"
     톰: "벌써요?"
 
 022. HANDLER: "Dunmore said that time is important."
-    안내자: "던모어는 시간이 중요하다고 했어요."
+    닐: "던모어는 시간이 중요하다고 했어요."
 
 023. TOM: "Time is always important to him."
     톰: "그에겐 시간이 언제나 중요하죠."
 
 024. HANDLER: "It's his favorite thing. Before money."
-    안내자: "그가 제일 좋아하는 거예요. 돈보다도 먼저."
+    닐: "그가 제일 좋아하는 거예요. 돈보다도 먼저."
 
 025. TOM: "Do I need to pack a lot?"
     톰: "짐을 많이 싸야 하나요?"
 
 026. HANDLER: "No. We're staying for five days. Take one bag."
-    안내자: "아뇨. 닷새 머물 거예요. 가방 하나만 가져가요."
+    닐: "아뇨. 닷새 머물 거예요. 가방 하나만 가져가요."
 
 027. TOM: "And a passport?"
     톰: "여권은요?"
 
 028. HANDLER: "Your Harcourt passport. Dunmore told me to give it to you today."
-    안내자: "하코트 이름의 여권이요. 던모어가 오늘 당신에게 주라고 했어요."
+    닐: "하코트 이름의 여권이요. 던모어가 오늘 당신에게 주라고 했어요."
 
 029. TOM: "Good. I want to ask for a new one. This photo is terrible."
     톰: "좋아요. 새로 하나 요청하고 싶네요. 이 사진 끔찍해요."
 
 030. HANDLER: "Everyone says that about their passport photo."
-    안내자: "다들 자기 여권 사진을 두고 그렇게 말해요."
+    닐: "다들 자기 여권 사진을 두고 그렇게 말해요."
 
 031. TOM: "Mine looks like a man who owes money."
     톰: "제 사진은 빚진 사람처럼 보여요."
 
 032. HANDLER: "That's exactly the idea."
-    안내자: "바로 그게 의도예요."
+    닐: "바로 그게 의도예요."
 
 033. TOM: "I hear footsteps. Is it Marcel?"
     톰: "발소리가 들려요. 마르셀인가요?"
 
 034. HANDLER: "No, it's Dr. Nair. She always walks like that."
-    안내자: "아뇨, 나이르 박사예요. 늘 저렇게 걸어요."
+    닐: "아뇨, 나이르 박사예요. 늘 저렇게 걸어요."
 
 035. TOM: "Like what?"
     톰: "어떻게요?"
 
 036. HANDLER: "Like she's late for the future."
-    안내자: "미래에 늦은 사람처럼요."
+    닐: "미래에 늦은 사람처럼요."
 
 037. TOM: "I like her."
     톰: "마음에 드는 사람이네요."
 
 038. HANDLER: "Everyone does, until she shows them a graph."
-    안내자: "다들 그렇죠, 그래프를 보여 주기 전까지는."
+    닐: "다들 그렇죠, 그래프를 보여 주기 전까지는."
 
 #### 층 M · 중간 (039–075) — 낭독하지 않음
 
@@ -193,7 +193,7 @@
     톰: "마지막으로, 닐이 착륙한 뒤엔 아무도 본명을 쓰지 않는다고 했어요."
 
 058. HANDLER: "Correct. First names only, and even those are optional."
-    안내자: "맞아요. 이름만 쓰고, 그것도 선택 사항이에요."
+    닐: "맞아요. 이름만 쓰고, 그것도 선택 사항이에요."
 
 059. CONTACT: "What do I call you, then?"
     연락책: "그럼 당신은 뭐라고 부르죠?"
@@ -220,7 +220,7 @@
     연락책: "비가 오면 비상 상황이죠. 제 우산도 항공사랑 같이 가방 속에 있고요."
 
 067. HANDLER: "Marcel, you can stop talking about the airline."
-    안내자: "마르셀, 항공사 얘기는 그만해도 돼요."
+    닐: "마르셀, 항공사 얘기는 그만해도 돼요."
 
 068. CONTACT: "I'll try. It was a very emotional flight."
     연락책: "노력해 볼게요. 아주 감정적인 비행이었거든요."
@@ -276,7 +276,7 @@
     톰: "이 인생에선 바스에 여동생이 있고, 다른 쪽 인생에선 리옹에 어머니가 있죠."
 
 085. HANDLER: "Let's keep the sister. Mothers are harder to fake."
-    안내자: "여동생으로 가요. 어머니는 꾸며 내기가 더 어려워요."
+    닐: "여동생으로 가요. 어머니는 꾸며 내기가 더 어려워요."
 
 086. CONTACT: "Mine is easy. She calls me every day and complains about the phone company."
     연락책: "제 어머니는 쉬워요. 매일 전화해서 통신사 욕을 하세요."
@@ -291,7 +291,7 @@
     국장: "그 경우엔 카버 씨가 짐이 있든 없든 당신을 빼낼 겁니다."
 
 090. HANDLER: "Preferably with. I've been told the airline is already upset."
-    안내자: "가급적 짐이 있는 쪽이죠. 항공사가 이미 화가 났다고 들었거든요."
+    닐: "가급적 짐이 있는 쪽이죠. 항공사가 이미 화가 났다고 들었거든요."
 
 091. CONTACT: "I resent that."
     연락책: "그 말은 불쾌하네요."
@@ -309,7 +309,7 @@
     연락책: "저요? 저는 완전히 기억에 안 남는 사람인데요."
 
 096. HANDLER: "You were wearing a bright yellow raincoat."
-    안내자: "눈에 확 띄는 노란 우비를 입고 있었잖아요."
+    닐: "눈에 확 띄는 노란 우비를 입고 있었잖아요."
 
 097. CONTACT: "It was raining."
     연락책: "비가 왔다고요."
@@ -339,19 +339,19 @@
     국장: "공정한 요약입니다. 현장에서는 카버 씨에게 최종 결정권이 있다는 점도 덧붙이겠습니다."
 
 106. HANDLER: "Which means I decide when we leave, not you."
-    안내자: "그러니까 우리가 언제 떠날지는 당신이 아니라 제가 정한다는 뜻이에요."
+    닐: "그러니까 우리가 언제 떠날지는 당신이 아니라 제가 정한다는 뜻이에요."
 
 107. TOM: "Understood. I'll try not to take it personally."
     톰: "알겠습니다. 개인적으로 받아들이지 않도록 노력할게요."
 
 108. HANDLER: "You'll take it personally, and then you'll thank me."
-    안내자: "개인적으로 받아들이겠지만, 그러고 나서 고마워하게 될 거예요."
+    닐: "개인적으로 받아들이겠지만, 그러고 나서 고마워하게 될 거예요."
 
 109. CONTACT: "She's right. I've thanked her four times."
     연락책: "맞아요. 저는 벌써 네 번 고마워했어요."
 
 110. HANDLER: "Five."
-    안내자: "다섯 번이에요."
+    닐: "다섯 번이에요."
 
 111. CONTACT: "Five. And I'm still alive."
     연락책: "다섯 번. 그리고 저는 아직 살아 있고요."
@@ -371,7 +371,7 @@
     톰: "행간을 읽어 보면 그게 메시지 전부예요. 나머지는 장식이었죠." 〔관용구: read between the lines = 말 속에 숨은 뜻을 파악하다〕
 
 116. HANDLER: "He doesn't say it out loud. He thinks it makes people nervous."
-    안내자: "그는 소리 내서 말하진 않아요. 사람들이 불안해진다고 생각하거든요."
+    닐: "그는 소리 내서 말하진 않아요. 사람들이 불안해진다고 생각하거든요."
 
 117. CONTACT: "Nervous people make mistakes. Calm people make better mistakes."
     연락책: "불안한 사람은 실수를 해요. 침착한 사람은 더 나은 실수를 하고요."
@@ -383,7 +383,7 @@
     연락책: "아뇨, 제 거예요. 회고록에 쓰려고 아껴 두고 있죠."
 
 120. HANDLER: "Your memoirs will be classified."
-    안내자: "당신 회고록은 기밀 문서가 될 거예요."
+    닐: "당신 회고록은 기밀 문서가 될 거예요."
 
 121. CONTACT: "Then they'll be short and very mysterious."
     연락책: "그럼 짧고 아주 신비롭겠네요."
@@ -392,13 +392,13 @@
     톰: "하나 물어봐도 될까요? 나이르 박사의 패턴을 얼마나 믿는 거죠?"
 
 123. HANDLER: "Completely, and not at all. She's never wrong, but she's also never certain. It's an annoying combination."
-    안내자: "완전히, 그리고 전혀요. 그녀는 틀린 적이 없지만 확신하는 적도 없어요. 짜증 나는 조합이죠."
+    닐: "완전히, 그리고 전혀요. 그녀는 틀린 적이 없지만 확신하는 적도 없어요. 짜증 나는 조합이죠."
 
 124. TOM: "Eleven payments, always the last Friday. It looks too tidy."
     톰: "열한 건이 항상 마지막 금요일이라니. 너무 깔끔해 보여요."
 
 125. HANDLER: "Tidy is how people who steal for a living keep their books. They like a calendar."
-    안내자: "깔끔한 건 훔치는 걸 업으로 삼은 사람들이 장부를 쓰는 방식이에요. 그들은 달력을 좋아하죠."
+    닐: "깔끔한 건 훔치는 걸 업으로 삼은 사람들이 장부를 쓰는 방식이에요. 그들은 달력을 좋아하죠."
 
 126. CONTACT: "Whatever you say, boss. But if you want my opinion, you should put your cards on the table with Sorel."
     연락책: "뭐든 말씀대로 하죠, 보스. 하지만 제 의견을 묻는다면, 소렐 앞에서는 카드를 다 보여 주는 게 좋아요." 〔관용구: put your cards on the table = 숨김없이 솔직하게 털어놓다〕
@@ -419,19 +419,19 @@
     톰: "큰일이네요."
 
 132. HANDLER: "Try not to cut it fine on Thursday. The flight leaves at nine, and the last security line closes at eight-thirty."
-    안내자: "목요일엔 시간을 아슬아슬하게 쓰지 않도록 해요. 비행기는 9시에 뜨고, 마지막 보안 검색대는 8시 30분에 닫혀요." 〔관용구: cut it fine = 시간·여유를 아슬아슬하게 남기다〕
+    닐: "목요일엔 시간을 아슬아슬하게 쓰지 않도록 해요. 비행기는 9시에 뜨고, 마지막 보안 검색대는 8시 30분에 닫혀요." 〔관용구: cut it fine = 시간·여유를 아슬아슬하게 남기다〕
 
 133. TOM: "I've never missed a flight."
     톰: "저는 비행기를 놓친 적이 없어요."
 
 134. HANDLER: "You've never had to run through an airport in a Harcourt suit, either."
-    안내자: "하코트 정장을 입고 공항을 뛰어 본 적도 없잖아요."
+    닐: "하코트 정장을 입고 공항을 뛰어 본 적도 없잖아요."
 
 135. TOM: "Is it that uncomfortable?"
     톰: "그렇게 불편한가요?"
 
 136. HANDLER: "It's tailored for a man who's never run anywhere."
-    안내자: "어디에도 뛰어 본 적 없는 남자에게 맞춰 재단한 옷이에요."
+    닐: "어디에도 뛰어 본 적 없는 남자에게 맞춰 재단한 옷이에요."
 
 137. TOM: "Good. Neither have I."
     톰: "잘됐네요. 저도 그래요."
@@ -440,19 +440,19 @@
     연락책: "'규정대로 하라.' 국장님이 늘 하는 말이죠. '규정대로 하고, 규정이 틀렸으면 카버에게 전화하라.'" 〔관용구: go by the book = 규칙·절차를 그대로 따르다〕
 
 139. HANDLER: "He says that? I've never heard him say that."
-    안내자: "그가 그런 말을 해요? 한 번도 못 들었는데요."
+    닐: "그가 그런 말을 해요? 한 번도 못 들었는데요."
 
 140. CONTACT: "He says it when you're not in the room."
     연락책: "당신이 방에 없을 때 말해요."
 
 141. HANDLER: "Then he's learned something."
-    안내자: "그럼 뭔가 배웠나 보네요."
+    닐: "그럼 뭔가 배웠나 보네요."
 
 142. TOM: "Is the whole team this honest?"
     톰: "팀 전체가 이렇게 솔직한가요?"
 
 143. HANDLER: "No. Only the ones who plan to survive."
-    안내자: "아뇨. 살아남을 계획인 사람들만요."
+    닐: "아뇨. 살아남을 계획인 사람들만요."
 
 144. CONTACT: "That's very comforting. Can I put it on a mug?"
     연락책: "아주 위로가 되네요. 머그잔에 새겨 넣어도 될까요?"
@@ -461,19 +461,19 @@
     톰: "저라면 하나 사겠어요. 머그잔은 제가 직접 만들 수도 있고요."
 
 146. HANDLER: "You'd put a wave on the bottom, wouldn't you?"
-    안내자: "바닥에 물결 무늬를 넣겠죠, 안 그래요?"
+    닐: "바닥에 물결 무늬를 넣겠죠, 안 그래요?"
 
 147. TOM: "How did you know?"
     톰: "어떻게 아셨죠?"
 
 148. HANDLER: "I did my homework. Cornwall, cups, a T and a wave."
-    안내자: "숙제를 했거든요. 콘월, 컵, T 한 글자와 물결."
+    닐: "숙제를 했거든요. 콘월, 컵, T 한 글자와 물결."
 
 149. TOM: "Remind me never to hide anything from you."
     톰: "당신에겐 아무것도 숨기지 말라고 나한테 일깨워 줘요."
 
 150. HANDLER: "Take the advice yourself. Now go home and pack. And Tom, bring a hat. It'll be sunny in Marseille, and sunny is dangerous."
-    안내자: "그 조언은 당신이 직접 새겨 둬요. 이제 집에 가서 짐 싸요. 그리고 톰, 모자 챙겨요. 마르세유는 화창할 거고, 화창한 날이 위험하거든요."
+    닐: "그 조언은 당신이 직접 새겨 둬요. 이제 집에 가서 짐 싸요. 그리고 톰, 모자 챙겨요. 마르세유는 화창할 거고, 화창한 날이 위험하거든요."
 
 ---
 

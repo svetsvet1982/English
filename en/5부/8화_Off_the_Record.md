@@ -29,7 +29,7 @@
     톰: "저는 물이요."
 
 004. HANDLER: "Tea, please."
-    안내자: "차로 주세요."
+    닐: "차로 주세요."
 
 005. JOURNALIST: "You two are a boring pair."
     기자: "두 분은 재미없는 한 쌍이군요."
@@ -44,7 +44,7 @@
     톰: "카버 씨가 고집했습니다."
 
 009. HANDLER: "I insist on many things."
-    안내자: "저는 많은 걸 고집하죠."
+    닐: "저는 많은 걸 고집하죠."
 
 010. JOURNALIST: "Let's start. This is off the record."
     기자: "시작하죠. 비공식입니다."
@@ -56,7 +56,7 @@
     기자: "완전히요. 한마디도 안 쓸게요."
 
 013. HANDLER: "We'll see about that."
-    안내자: "그건 두고 보죠."
+    닐: "그건 두고 보죠."
 
 014. JOURNALIST: "Fair enough."
     기자: "그럴 만하죠."
@@ -80,13 +80,13 @@
     기자: "어쩌면도 시작이죠."
 
 021. HANDLER: "Ms. Hale, what do you want?"
-    안내자: "헤일 씨, 원하는 게 뭐죠?"
+    닐: "헤일 씨, 원하는 게 뭐죠?"
 
 022. JOURNALIST: "The truth."
     기자: "진실이요."
 
 023. HANDLER: "Everyone wants that."
-    안내자: "모두가 원하죠."
+    닐: "모두가 원하죠."
 
 024. JOURNALIST: "Not everyone pays for it."
     기자: "모두가 대가를 치르진 않아요."
@@ -104,7 +104,7 @@
     기자: "편집장이 이미 경고했어요."
 
 029. HANDLER: "About what?"
-    안내자: "무엇에 대해서요?"
+    닐: "무엇에 대해서요?"
 
 030. JOURNALIST: "About Sir Gerald."
     기자: "제럴드 경에 대해서요."
@@ -128,7 +128,7 @@
     기자: "그럼 언제요?"
 
 037. HANDLER: "When we trust you."
-    안내자: "우리가 당신을 믿을 때요."
+    닐: "우리가 당신을 믿을 때요."
 
 #### 층 M · 중간 (038–075) — 낭독하지 않음
 
@@ -142,13 +142,13 @@
     기자: "하나. 줄리안 머로는 협박을 받았어요."
 
 041. HANDLER: "I wouldn't say that."
-    안내자: "그렇게 말하진 않겠어요."
+    닐: "그렇게 말하진 않겠어요."
 
 042. JOURNALIST: "It's in the police file."
     기자: "경찰 기록에 있어요."
 
 043. HANDLER: "Then you know more than I do."
-    안내자: "그럼 저보다 더 많이 아시는군요."
+    닐: "그럼 저보다 더 많이 아시는군요."
 
 044. JOURNALIST: "Two. Mr. Keller called the police an hour before the body was found."
     기자: "둘. 켈러 씨가 시신이 발견되기 한 시간 전에 경찰에 전화했어요."
@@ -166,13 +166,13 @@
     기자: "셋. 초록 스카프를 한 여자가 4시에 은행에서 나오는 게 목격됐어요."
 
 049. HANDLER: "Four in the afternoon?"
-    안내자: "오후 4시요?"
+    닐: "오후 4시요?"
 
 050. JOURNALIST: "Four in the morning. The night guard saw her."
     기자: "새벽 4시요. 야간 경비원이 봤어요."
 
 051. HANDLER: "He told the police he was asleep."
-    안내자: "경비는 경찰에 자고 있었다고 했는데요."
+    닐: "경비는 경찰에 자고 있었다고 했는데요."
 
 052. JOURNALIST: "He told me something else. For a price."
     기자: "저한테는 다르게 말했어요. 돈을 받고요."
@@ -196,19 +196,19 @@
     기자: "확인하라는 게 아니에요. 짚이는 게 있는지 묻는 거죠."
 
 059. HANDLER: "It might. It might not."
-    안내자: "있을 수도 없을 수도 있어요."
+    닐: "있을 수도 없을 수도 있어요."
 
 060. JOURNALIST: "That's the most useless answer I've ever received."
     기자: "제가 들은 가장 쓸모없는 답이네요."
 
 061. HANDLER: "It's the safest."
-    안내자: "가장 안전한 답이죠."
+    닐: "가장 안전한 답이죠."
 
 062. JOURNALIST: "Safe for whom?"
     기자: "누구에게 안전한가요?"
 
 063. HANDLER: "For all of us."
-    안내자: "우리 모두에게요."
+    닐: "우리 모두에게요."
 
 064. JOURNALIST: "Let me guess. Mr. Harcourt is not really a dealer."
     기자: "맞혀 볼게요. 하코트 씨는 사실 거래상이 아니죠."
@@ -220,7 +220,7 @@
     기자: "그리고 카버 씨는 사실 비서가 아니고요."
 
 067. HANDLER: "I'd rather not say, either."
-    안내자: "저도 말하고 싶지 않아요."
+    닐: "저도 말하고 싶지 않아요."
 
 068. JOURNALIST: "You two are very consistent."
     기자: "두 분은 아주 일관되시네요."
@@ -238,7 +238,7 @@
     기자: "그걸 긍정으로 받아들일게요."
 
 073. HANDLER: "Take it as a maybe."
-    안내자: "어쩌면으로 받아들이세요."
+    닐: "어쩌면으로 받아들이세요."
 
 074. JOURNALIST: "Another whisky, please."
     기자: "위스키 한 잔 더 주세요."
@@ -258,7 +258,7 @@
     기자: "앨비언 트러스트가 연루됐대도 놀랍지 않겠어요."
 
 079. HANDLER: "Why do you say that?"
-    안내자: "왜 그렇게 말하죠?"
+    닐: "왜 그렇게 말하죠?"
 
 080. JOURNALIST: "Because Sir Gerald's lawyer called my editor within an hour of my first call to him."
     기자: "제가 처음 전화한 지 한 시간 안에 제럴드 경 변호사가 편집장에게 전화했거든요."
@@ -270,7 +270,7 @@
     기자: "맞아요. 하지만 누군가 기다리고 있었다고 추론할 수는 있죠."
 
 083. HANDLER: "I would not rule out the possibility."
-    안내자: "그 가능성을 배제하지는 않겠어요."
+    닐: "그 가능성을 배제하지는 않겠어요."
 
 084. JOURNALIST: "Conceivably, the green-scarf woman is a link between the bank and the Trust."
     기자: "초록 스카프 여자가 은행과 재단을 잇는 고리일 수도 있죠."
@@ -288,13 +288,13 @@
     기자: "제 정보원은 경찰 연락 사무소 안에 있어요."
 
 089. HANDLER: "Madame Rochat?"
-    안내자: "로샤 씨요?"
+    닐: "로샤 씨요?"
 
 090. JOURNALIST: "I'm not at liberty to say."
     기자: "말씀드릴 수 없어요."
 
 091. HANDLER: "Then it isn't."
-    안내자: "그럼 아니군요."
+    닐: "그럼 아니군요."
 
 092. JOURNALIST: "It isn't, as it happens. Madame Rochat is the most discreet woman in Switzerland."
     기자: "사실 아니에요. 로샤 씨는 스위스에서 가장 신중한 여성이죠."
@@ -306,7 +306,7 @@
     기자: "하급 직원이에요. 월급은 적고 원칙은 지나치게 많죠."
 
 095. HANDLER: "A dangerous combination."
-    안내자: "위험한 조합이네요."
+    닐: "위험한 조합이네요."
 
 096. JOURNALIST: "Dangerous for him. Useful for me."
     기자: "그에게 위험하고 저에게 유용하죠."
@@ -330,19 +330,19 @@
     기자: "침묵하겠다고 약속은 못 해요."
 
 103. HANDLER: "We're not asking for silence. We're asking for patience."
-    안내자: "침묵을 요구하는 게 아니에요. 인내를 요구하는 거예요."
+    닐: "침묵을 요구하는 게 아니에요. 인내를 요구하는 거예요."
 
 104. JOURNALIST: "Patience is a luxury in my trade."
     기자: "인내는 제 업계에서 사치예요."
 
 105. HANDLER: "So is survival."
-    안내자: "생존도 그렇죠."
+    닐: "생존도 그렇죠."
 
 106. JOURNALIST: "That sounds like a threat."
     기자: "협박처럼 들리네요."
 
 107. HANDLER: "It is an observation."
-    안내자: "관찰입니다."
+    닐: "관찰입니다."
 
 108. JOURNALIST: "I'll consider it. For forty-eight hours."
     기자: "생각해 볼게요. 48시간 동안요."
@@ -368,13 +368,13 @@
     기자: "뛰는 게 아니에요. 빠르게 걷는 거죠."
 
 115. HANDLER: "Take everything you hear with a grain of salt."
-    안내자: "들은 건 모두 에누리해서 들으세요." 〔관용구: take with a grain of salt = 곧이곧대로 믿지 않고 의심을 섞어 듣다〕
+    닐: "들은 건 모두 에누리해서 들으세요." 〔관용구: take with a grain of salt = 곧이곧대로 믿지 않고 의심을 섞어 듣다〕
 
 116. JOURNALIST: "Even what you say?"
     기자: "당신이 한 말도요?"
 
 117. HANDLER: "Especially what I say."
-    안내자: "특히 제가 한 말이요."
+    닐: "특히 제가 한 말이요."
 
 118. JOURNALIST: "Now that's honest."
     기자: "그건 솔직하네요."
@@ -410,7 +410,7 @@
     기자: "뭘요?"
 
 129. HANDLER: "Tom."
-    안내자: "톰."
+    닐: "톰."
 
 130. TOM: "Not what. Only that."
     톰: "무엇인지는 말고요. 남겼다는 사실만요."
@@ -431,19 +431,19 @@
     기자: "받아 둘게요."
 
 136. HANDLER: "Ms. Hale, one more thing."
-    안내자: "헤일 씨, 하나 더요."
+    닐: "헤일 씨, 하나 더요."
 
 137. JOURNALIST: "Yes?"
     기자: "네?"
 
 138. HANDLER: "If your clerk is in danger, tell him to take a vacation."
-    안내자: "정보원이 위험하다면 휴가를 가라고 하세요."
+    닐: "정보원이 위험하다면 휴가를 가라고 하세요."
 
 139. JOURNALIST: "He doesn't have vacation days."
     기자: "그는 휴가가 없어요."
 
 140. HANDLER: "Then tell him to take sick days."
-    안내자: "그럼 병가를 쓰라고 하세요."
+    닐: "그럼 병가를 쓰라고 하세요."
 
 141. JOURNALIST: "I'll tell him."
     기자: "말해 둘게요."
@@ -461,19 +461,19 @@
     기자: "안녕히 가세요, 하코트 씨. 카버 씨."
 
 146. HANDLER: "Good night, Ms. Hale."
-    안내자: "안녕히 가세요, 헤일 씨."
+    닐: "안녕히 가세요, 헤일 씨."
 
 147. TOM: "Nell, she'll publish."
     톰: "닐, 그녀는 쓸 거예요."
 
 148. HANDLER: "Probably."
-    안내자: "아마도요."
+    닐: "아마도요."
 
 149. TOM: "Then we have forty-eight hours."
     톰: "그럼 48시간 있군요."
 
 150. HANDLER: "Forty-six. I've already counted."
-    안내자: "46시간이에요. 이미 셌어요."
+    닐: "46시간이에요. 이미 셌어요."
 
 ---
 

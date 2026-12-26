@@ -26,7 +26,7 @@
     미라: "미라라고 불러 주세요."
 
 003. HANDLER: "I'm Nell. Please sit."
-    안내자: "닐입니다. 앉으세요."
+    닐: "닐입니다. 앉으세요."
 
 004. MIRA: "I took the first train from Zurich."
     미라: "취리히에서 첫 기차를 탔어요."
@@ -38,7 +38,7 @@
     미라: "피곤하지 않아요. 화가 났어요."
 
 007. HANDLER: "At whom?"
-    안내자: "누구에게요?"
+    닐: "누구에게요?"
 
 008. MIRA: "At you."
     미라: "당신들에게요."
@@ -62,7 +62,7 @@
     미라: "저는 안 믿어요."
 
 015. HANDLER: "You don't have to."
-    안내자: "믿으실 필요 없어요."
+    닐: "믿으실 필요 없어요."
 
 016. MIRA: "Are you going to show it to the police?"
     미라: "경찰에 보여 줄 건가요?"
@@ -80,7 +80,7 @@
     미라: "어느 부분요?"
 
 021. HANDLER: "The money."
-    안내자: "돈에 관한 부분요."
+    닐: "돈에 관한 부분요."
 
 022. MIRA: "And the rest?"
     미라: "나머지는요?"
@@ -98,7 +98,7 @@
     미라: "사적이에요. 일부는 사적이에요."
 
 027. HANDLER: "What do you mean?"
-    안내자: "무슨 뜻이죠?"
+    닐: "무슨 뜻이죠?"
 
 028. MIRA: "My mother was ill. For six years."
     미라: "어머니가 아프셨어요. 6년 동안요."
@@ -110,7 +110,7 @@
     미라: "아무도 몰랐어요. 아버지가 그렇게 해 두셨죠."
 
 031. HANDLER: "Is she in the notebook?"
-    안내자: "그녀가 노트에 있나요?"
+    닐: "그녀가 노트에 있나요?"
 
 032. MIRA: "Pages and pages."
     미라: "여러 쪽에 걸쳐서요."
@@ -122,7 +122,7 @@
     미라: "그건 공정하지 않아요. 제 어머니예요."
 
 035. HANDLER: "It isn't fair. You're right."
-    안내자: "공정하지 않죠. 맞아요."
+    닐: "공정하지 않죠. 맞아요."
 
 036. MIRA: "Then you understand."
     미라: "그럼 이해하시는군요."
@@ -151,19 +151,19 @@
     미라: "자신을 위해 쓴 거예요."
 
 044. HANDLER: "He also hid it in a cello case, with instructions."
-    안내자: "그리고 지시와 함께 첼로 케이스에 숨겼어요."
+    닐: "그리고 지시와 함께 첼로 케이스에 숨겼어요."
 
 045. MIRA: "That doesn't mean he wanted it published."
     미라: "그게 공개를 원했다는 뜻은 아니에요."
 
 046. HANDLER: "No. It means he wanted it found."
-    안내자: "아니요. 발견되길 원했다는 뜻이에요."
+    닐: "아니요. 발견되길 원했다는 뜻이에요."
 
 047. MIRA: "There's a difference."
     미라: "차이가 있어요."
 
 048. HANDLER: "A big one. Being found is not the same as being published."
-    안내자: "큰 차이죠. 발견되는 것과 공개되는 건 같지 않아요."
+    닐: "큰 차이죠. 발견되는 것과 공개되는 건 같지 않아요."
 
 049. MIRA: "At last, something we agree on."
     미라: "마침내 의견이 같은 게 나왔네요."
@@ -184,7 +184,7 @@
     톰: "그렇죠. 하지만 우리 앞에 놓인 비교입니다."
 
 055. HANDLER: "Tom, that's harsh."
-    안내자: "톰, 가혹해요."
+    닐: "톰, 가혹해요."
 
 056. TOM: "I'm sorry. It depends on what we publish."
     톰: "죄송합니다. 무엇을 공개하느냐에 달려 있어요."
@@ -193,13 +193,13 @@
     미라: "어떻게 달려 있죠?"
 
 058. HANDLER: "If we publish only the financial pages, your mother's pages are untouched."
-    안내자: "금융 쪽만 공개하면 어머니 쪽은 건드리지 않아요."
+    닐: "금융 쪽만 공개하면 어머니 쪽은 건드리지 않아요."
 
 059. MIRA: "But the pages are in the same notebook."
     미라: "하지만 같은 노트에 있잖아요."
 
 060. HANDLER: "Pages can be separated. Photocopied. Redacted."
-    안내자: "쪽은 분리할 수 있어요. 복사하고 가릴 수 있죠."
+    닐: "쪽은 분리할 수 있어요. 복사하고 가릴 수 있죠."
 
 061. MIRA: "A censored father."
     미라: "검열된 아버지군요."
@@ -211,19 +211,19 @@
     미라: "제 입장에선 달라요."
 
 064. HANDLER: "Mira, it's less dangerous than it sounds."
-    안내자: "미라, 들리는 것보다 덜 위험해요."
+    닐: "미라, 들리는 것보다 덜 위험해요."
 
 065. MIRA: "Less dangerous for whom?"
     미라: "누구에게요?"
 
 066. HANDLER: "For you. For your mother's memory."
-    안내자: "당신에게요. 어머니의 기억에게요."
+    닐: "당신에게요. 어머니의 기억에게요."
 
 067. MIRA: "You don't know her memory."
     미라: "어머니의 기억을 모르시잖아요."
 
 068. HANDLER: "No. You're right. I'm sorry."
-    안내자: "맞아요. 죄송해요."
+    닐: "맞아요. 죄송해요."
 
 069. MIRA: "She hated being seen weak. She'd rather be forgotten."
     미라: "약한 모습으로 보이는 걸 싫어했어요. 잊히는 편이 나았을 거예요."
@@ -241,7 +241,7 @@
     미라: "그럼 서면으로 해 주세요."
 
 074. HANDLER: "Done. Tom will sign. I'll witness."
-    안내자: "좋아요. 톰이 서명하고 제가 증인이 될게요."
+    닐: "좋아요. 톰이 서명하고 제가 증인이 될게요."
 
 075. MIRA: "Good. Now I'd like some tea."
     미라: "좋아요. 이제 차를 마시고 싶네요."
@@ -258,13 +258,13 @@
     톰: "타당한 반박이군요."
 
 079. HANDLER: "Let me weigh them. The public's interest in the Albion Trust far outweighs the private interest in a single page."
-    안내자: "제가 저울질해 보죠. 앨비언 트러스트에 대한 대중의 이익은 한 쪽에 대한 사적 이익을 훨씬 넘어섭니다."
+    닐: "제가 저울질해 보죠. 앨비언 트러스트에 대한 대중의 이익은 한 쪽에 대한 사적 이익을 훨씬 넘어섭니다."
 
 080. MIRA: "Perhaps. But it is I who carries the cost."
     미라: "그럴 수도 있어요. 하지만 대가를 치르는 건 저예요."
 
 081. HANDLER: "Whereas the public bears none, and gains everything."
-    안내자: "반면 대중은 아무것도 부담하지 않고 모든 걸 얻죠."
+    닐: "반면 대중은 아무것도 부담하지 않고 모든 걸 얻죠."
 
 082. MIRA: "That is precisely my objection."
     미라: "그게 바로 제 반론이에요."
@@ -282,13 +282,13 @@
     미라: "미안해하지 말고 정확하세요. 금융 쪽이 중요하다고 하셨죠."
 
 087. HANDLER: "Those are the pages that name names."
-    안내자: "이름을 밝히는 쪽이니까요."
+    닐: "이름을 밝히는 쪽이니까요."
 
 088. MIRA: "And the other pages? The ones about my mother?"
     미라: "그리고 다른 쪽들은요? 어머니에 관한 쪽들요?"
 
 089. HANDLER: "They name no one but your father, and he is beyond harm."
-    안내자: "아버지 외에 아무도 거론하지 않는데, 그는 더는 해를 입지 않아요."
+    닐: "아버지 외에 아무도 거론하지 않는데, 그는 더는 해를 입지 않아요."
 
 090. MIRA: "He is beyond harm. I am not."
     미라: "아버지는 그렇죠. 저는 아니에요."
@@ -327,25 +327,25 @@
     톰: "무거운 사실입니다."
 
 102. HANDLER: "Mira, I'd like to add something."
-    안내자: "미라, 덧붙이고 싶은 게 있어요."
+    닐: "미라, 덧붙이고 싶은 게 있어요."
 
 103. MIRA: "Please."
     미라: "말씀하세요."
 
 104. HANDLER: "The private and the public are not as separate as we pretend."
-    안내자: "사적인 것과 공적인 것은 우리가 가장하는 만큼 분리돼 있지 않아요."
+    닐: "사적인 것과 공적인 것은 우리가 가장하는 만큼 분리돼 있지 않아요."
 
 105. MIRA: "Explain."
     미라: "설명해 주세요."
 
 106. HANDLER: "A man hides money from the public because he fears his private shame."
-    안내자: "사람은 사적인 수치가 두려워서 대중에게 돈을 숨기죠."
+    닐: "사람은 사적인 수치가 두려워서 대중에게 돈을 숨기죠."
 
 107. MIRA: "My father had no shame."
     미라: "아버지에게 수치는 없었어요."
 
 108. HANDLER: "No. But his killers do."
-    안내자: "맞아요. 하지만 그를 죽인 자들에겐 있죠."
+    닐: "맞아요. 하지만 그를 죽인 자들에겐 있죠."
 
 109. MIRA: "I see what you mean."
     미라: "무슨 말인지 알겠어요."
@@ -371,13 +371,13 @@
     미라: "공과 사는 비교할 수 없는 것들이에요." 〔관용구: apples and oranges = 전혀 다른 성격의 것을 비교하는 일〕
 
 116. HANDLER: "In this case they're two sides of the same coin."
-    안내자: "이 경우엔 한 동전의 양면이에요." 〔관용구: two sides of the same coin = 서로 불가분의 두 측면〕
+    닐: "이 경우엔 한 동전의 양면이에요." 〔관용구: two sides of the same coin = 서로 불가분의 두 측면〕
 
 117. MIRA: "Poetic. But it doesn't pay my mother's debts."
     미라: "시적이네요. 하지만 어머니의 빚을 갚아 주진 않아요."
 
 118. HANDLER: "What debts?"
-    안내자: "무슨 빚요?"
+    닐: "무슨 빚요?"
 
 119. MIRA: "Of silence. She asked him never to tell."
     미라: "침묵의 빚이요. 어머니가 절대 말하지 말라고 했어요."
@@ -395,7 +395,7 @@
     미라: "누구나 더 큰 선을 들먹여요. 대개 후회할 일을 하기 전에요."
 
 124. HANDLER: "That's true."
-    안내자: "맞는 말이에요."
+    닐: "맞는 말이에요."
 
 125. MIRA: "Then why should I trust you?"
     미라: "그럼 제가 왜 당신들을 믿어야 하죠?"
@@ -407,19 +407,19 @@
     미라: "그건 의미가 있네요."
 
 128. HANDLER: "May I suggest a compromise?"
-    안내자: "타협안을 제안해도 될까요?"
+    닐: "타협안을 제안해도 될까요?"
 
 129. MIRA: "Go on."
     미라: "해 보세요."
 
 130. HANDLER: "Tom signs the paper protecting your mother's pages. Rochat receives only the financial copy. Ms. Hale sees only what Rochat releases."
-    안내자: "톰이 어머니 쪽을 보호하는 문서에 서명합니다. 로샤는 금융 사본만 받고, 헤일은 로샤가 공개하는 것만 봅니다."
+    닐: "톰이 어머니 쪽을 보호하는 문서에 서명합니다. 로샤는 금융 사본만 받고, 헤일은 로샤가 공개하는 것만 봅니다."
 
 131. MIRA: "And my father's last page?"
     미라: "아버지의 마지막 쪽은요?"
 
 132. HANDLER: "What last page?"
-    안내자: "무슨 마지막 쪽요?"
+    닐: "무슨 마지막 쪽요?"
 
 133. MIRA: "The one addressed to me. Katya said there was one."
     미라: "저에게 쓴 것요. 카티아가 있다고 했어요."
@@ -443,7 +443,7 @@
     미라: "아버지가 쓰셨어요. 직접. 그 끔찍한 필체로요."
 
 140. HANDLER: "He wanted you to decide."
-    안내자: "당신이 결정하길 원했군요."
+    닐: "당신이 결정하길 원했군요."
 
 141. MIRA: "He wanted me to be braver than he was."
     미라: "저는 아버지보다 용감하길 바라셨어요."
@@ -461,7 +461,7 @@
     미라: "나중에 지를게요. 지금은 금융 쪽을 읽고 싶어요."
 
 146. HANDLER: "Here. Take your time."
-    안내자: "여기요. 천천히 보세요."
+    닐: "여기요. 천천히 보세요."
 
 147. MIRA: "Do you have a pencil? I like to mark things."
     미라: "연필 있어요? 표시하면서 읽는 걸 좋아해서요."
@@ -470,7 +470,7 @@
     톰: "제 비서에게 열두 자루 있습니다."
 
 149. HANDLER: "Fourteen. I counted."
-    안내자: "열네 자루예요. 세 봤어요."
+    닐: "열네 자루예요. 세 봤어요."
 
 150. MIRA: "Of course you did."
     미라: "당연히 그러셨겠죠."

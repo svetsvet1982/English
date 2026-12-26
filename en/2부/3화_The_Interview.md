@@ -7,7 +7,7 @@
 > - 기능·태그: 면접 질문과 답변 · T5(질문·확인) + T2(과거 서술)
 > - 도메인: 면접
 > - 배경: 에든버러 서점 지하 사무실의 작은 회의실(오후)
-> - 등장인물: TOM(톰 엘러리) · ANALYST(분석관 나이르 박사) · HANDLER(안내자 닐 카버)
+> - 등장인물: TOM(톰 엘러리) · ANALYST(분석관 나이르 박사) · HANDLER(닐 카버)
 > - 층 배분: B38 M37 A38 C37 = 150턴 (기초 001–038 · 중간 039–075 · 고급 076–113 · 도전 114–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표, Mr./Ms./Dr.에 마침표 있음
 > - 말투: ANALYST 건조하고 정확한 질문, 은근한 농담. TOM 답변이 점점 길어짐
@@ -333,25 +333,25 @@
     톰: "그러셔야죠. 칭찬이었으니까요."
 
 104. HANDLER: "May I come in? I've been standing at the door for ten minutes."
-    안내자: "들어가도 될까요? 10분째 문 앞에 서 있었어요."
+    닐: "들어가도 될까요? 10분째 문 앞에 서 있었어요."
 
 105. ANALYST: "Come in, Ms. Carver. We were just finishing."
     분석관: "들어오세요, 카버 씨. 막 끝나던 참이에요."
 
 106. HANDLER: "How was he?"
-    안내자: "어땠어요?"
+    닐: "어땠어요?"
 
 107. ANALYST: "Honest, which is a problem. He hadn't lied once by the time we reached 1998."
     분석관: "솔직했어요, 그게 문제죠. 1998년에 이르도록 한 번도 거짓말을 안 했어요."
 
 108. HANDLER: "He lied about Vienna."
-    안내자: "빈에 대해서는 거짓말했잖아요."
+    닐: "빈에 대해서는 거짓말했잖아요."
 
 109. TOM: "I didn't lie. I declined to answer."
     톰: "거짓말 안 했습니다. 답을 거절했죠."
 
 110. HANDLER: "Same thing, in this building."
-    안내자: "이 건물에서는 같은 거예요."
+    닐: "이 건물에서는 같은 거예요."
 
 111. ANALYST: "He has potential. He just needs a better memory for things that never happened."
     분석관: "가능성이 있어요. 일어나지 않은 일에 대한 기억력이 더 나아지면 돼요."
@@ -360,7 +360,7 @@
     톰: "제가 바로 여기 앉아 있습니다, 두 분."
 
 113. HANDLER: "We know. You can leave in a moment."
-    안내자: "알아요. 곧 나가셔도 돼요."
+    닐: "알아요. 곧 나가셔도 돼요."
 
 #### 층 C · 도전 (114–150) — 낭독하지 않음
 
@@ -413,13 +413,13 @@
     톰: "돌이켜 보면 콘월에 남았어야 했습니다."
 
 130. HANDLER: "In hindsight, you would have been lonely."
-    안내자: "돌이켜 보면 외로웠을 거예요."
+    닐: "돌이켜 보면 외로웠을 거예요."
 
 131. TOM: "I had Wen."
     톰: "웬이 있었죠."
 
 132. HANDLER: "Wen is a very good apprentice. She's no replacement for an interview."
-    안내자: "웬은 아주 훌륭한 견습생이에요. 면접을 대신해 주진 않아요."
+    닐: "웬은 아주 훌륭한 견습생이에요. 면접을 대신해 주진 않아요."
 
 133. TOM: "Are we done?"
     톰: "끝났습니까?"
@@ -446,7 +446,7 @@
     분석관: "그래서 유일하게 완벽했던 거예요."
 
 141. HANDLER: "Time for dinner. Dr. Nair, are you joining us?"
-    안내자: "저녁 시간이에요. 나이르 박사, 함께 갈래요?"
+    닐: "저녁 시간이에요. 나이르 박사, 함께 갈래요?"
 
 142. ANALYST: "No. I have a recording to transcribe."
     분석관: "아니요. 녹취를 풀어야 해요."
@@ -473,7 +473,7 @@
     톰: "이미 하나 지었는데요. 가마가 있었죠."
 
 150. HANDLER: "Then build another. Let's go, Tom."
-    안내자: "그럼 하나 더 지으세요. 가요, 톰."
+    닐: "그럼 하나 더 지으세요. 가요, 톰."
 
 ---
 

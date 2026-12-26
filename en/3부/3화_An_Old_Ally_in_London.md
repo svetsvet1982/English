@@ -7,7 +7,7 @@
 > - 기능·태그: 동맹 인사에게 협조 요청 · T3(요청·제안) + T12(격식·외교어)
 > - 도메인: 협조·격식
 > - 배경: 런던 주재 프랑스 대사관 별실(수요일 오후, 다과)
-> - 등장인물: CHIEF(국장 던모어) · LIAISON(연락관 에티엔 오브리 사령관, 프랑스 해안경비대) · HANDLER(안내자 닐 카버) · TOM(톰 엘러리, 배석)
+> - 등장인물: CHIEF(국장 던모어) · LIAISON(연락관 에티엔 오브리 사령관, 프랑스 해안경비대) · HANDLER(닐 카버) · TOM(톰 엘러리, 배석)
 > - 층 배분: B38 M37 A38 C37 = 150턴 (기초 001–038 · 중간 039–075 · 고급 076–113 · 도전 114–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표, Mr./Ms.에 마침표 있음. 단 프랑스 사령관의 호칭 Commander는 그대로
 > - 말투: LIAISON 외교적 완곡과 정중한 거절의 줄타기, CHIEF 완곡·격식, HANDLER 짧게
@@ -35,7 +35,7 @@
     연락관: "반갑습니다. 앉으시죠."
 
 006. HANDLER: "Thank you, Commander."
-    안내자: "감사합니다, 사령관님."
+    닐: "감사합니다, 사령관님."
 
 007. LIAISON: "Would you like some tea?"
     연락관: "차 드시겠습니까?"
@@ -71,7 +71,7 @@
     연락관: "마르세유는 제 고향입니다. 근처에서 태어났어요."
 
 018. HANDLER: "Then you know the harbor."
-    안내자: "그럼 항구를 잘 아시겠군요."
+    닐: "그럼 항구를 잘 아시겠군요."
 
 019. LIAISON: "Every pier. Every cat."
     연락관: "부두마다, 고양이마다 압니다."
@@ -119,7 +119,7 @@
     연락관: "소렐. 이름은 압니다."
 
 034. HANDLER: "Do you know the man?"
-    안내자: "그 사람도 아십니까?"
+    닐: "그 사람도 아십니까?"
 
 035. LIAISON: "Nobody knows the man. That's the trouble."
     연락관: "아무도 그 사람은 모릅니다. 그게 문제죠."
@@ -145,7 +145,7 @@
     연락관: "첫째는 가능합니다. 둘째는 어렵습니다. 셋째는 무료입니다."
 
 042. HANDLER: "Why is the second difficult?"
-    안내자: "왜 둘째가 어렵습니까?"
+    닐: "왜 둘째가 어렵습니까?"
 
 043. LIAISON: "Because patrol boats are counted every morning. Someone would notice."
     연락관: "순찰정은 매일 아침 수를 세니까요. 누군가 알아챌 겁니다."
@@ -163,7 +163,7 @@
     연락관: "매주 목요일마다요. 끔찍한 습관이죠."
 
 048. HANDLER: "Thursday is our day."
-    안내자: "목요일이 우리 날입니다."
+    닐: "목요일이 우리 날입니다."
 
 049. LIAISON: "Then we'll practice for you, Ms. Carver."
     연락관: "그럼 카버 씨를 위해 훈련하겠습니다."
@@ -205,7 +205,7 @@
     연락관: "오래전 일입니다. 하지만 기억합니다."
 
 062. HANDLER: "Then we share a motive."
-    안내자: "그럼 동기가 같군요."
+    닐: "그럼 동기가 같군요."
 
 063. LIAISON: "In a way. Mine is private. Yours is professional."
     연락관: "어떤 면에서는요. 제 것은 사적이고 당신들 것은 직업적이죠."
@@ -223,7 +223,7 @@
     연락관: "그럼 현명한 분이군요."
 
 068. HANDLER: "I'm only repeating a man in Cornwall."
-    안내자: "콘월의 한 남자를 따라 하는 것뿐입니다."
+    닐: "콘월의 한 남자를 따라 하는 것뿐입니다."
 
 069. TOM: "Please don't tell anyone."
     톰: "아무에게도 말하지 마세요."
@@ -244,7 +244,7 @@
     연락관: "들었습니다. 그래서 믿는 겁니다."
 
 075. HANDLER: "Commander, thank you for your time."
-    안내자: "사령관님, 시간 내 주셔서 감사합니다."
+    닐: "사령관님, 시간 내 주셔서 감사합니다."
 
 #### 층 A · 고급 (076–113) — 낭독하지 않음
 
@@ -273,7 +273,7 @@
     연락관: "카버 씨와 엘러리 씨가 증인이 되겠군요."
 
 084. HANDLER: "We'd be honored."
-    안내자: "영광이겠습니다."
+    닐: "영광이겠습니다."
 
 085. TOM: "I'd be only too glad. I haven't witnessed anything since a christening."
     톰: "기꺼이 하겠습니다. 세례식 이후 입회해 본 적이 없거든요."
@@ -294,19 +294,19 @@
     연락관: "별말씀을요. 동맹 사이에서는 일상적인 일입니다."
 
 091. HANDLER: "Commander, if I may. What is the chain of command in the port?"
-    안내자: "사령관님, 한 가지만요. 항구의 지휘 체계는 어떻게 됩니까?"
+    닐: "사령관님, 한 가지만요. 항구의 지휘 체계는 어떻게 됩니까?"
 
 092. LIAISON: "The harbor master reports to the prefect. I report to Paris."
     연락관: "항만장은 도지사에게 보고합니다. 저는 파리에 보고하고요."
 
 093. HANDLER: "And who in Paris knows about Sorel?"
-    안내자: "파리에서는 누가 소렐에 대해 압니까?"
+    닐: "파리에서는 누가 소렐에 대해 압니까?"
 
 094. LIAISON: "That is a delicate question. I'd prefer not to answer it."
     연락관: "민감한 질문입니다. 대답하지 않겠습니다."
 
 095. HANDLER: "I understand. Though I'd ask you to bear it in mind."
-    안내자: "이해합니다. 다만 염두에 두시기 바랍니다."
+    닐: "이해합니다. 다만 염두에 두시기 바랍니다."
 
 096. LIAISON: "I always do. Paris is a large place, Ms. Carver. It has many ears."
     연락관: "항상 그렇습니다. 파리는 큰 곳입니다, 카버 씨. 귀가 많죠."
@@ -354,7 +354,7 @@
     연락관: "익숙한 이야기군요."
 
 111. HANDLER: "Sir, we should go."
-    안내자: "국장님, 가야 합니다."
+    닐: "국장님, 가야 합니다."
 
 112. CHIEF: "Quite. Commander, thank you for a most agreeable afternoon."
     국장: "그렇군요. 사령관, 매우 즐거운 오후에 감사드립니다."
@@ -392,13 +392,13 @@
     연락관: "그렇습니다. 하지만 훨씬 약처럼 들리죠."
 
 123. HANDLER: "Commander, I assume this is a gentleman's agreement?"
-    안내자: "사령관님, 이건 신사협정이라고 봐도 되겠습니까?" 〔관용구: a gentleman's agreement = 문서 없이 신뢰로 맺는 약속〕
+    닐: "사령관님, 이건 신사협정이라고 봐도 되겠습니까?" 〔관용구: a gentleman's agreement = 문서 없이 신뢰로 맺는 약속〕
 
 124. LIAISON: "A gentleman's agreement. And a lady's, I hope."
     연락관: "신사협정입니다. 숙녀도 포함하고요."
 
 125. HANDLER: "A lady's, certainly."
-    안내자: "숙녀도 당연히요."
+    닐: "숙녀도 당연히요."
 
 126. LIAISON: "Good. You're in good hands in my harbor."
     연락관: "좋습니다. 제 항구에서는 안전하실 겁니다." 〔관용구: in good hands = 믿을 만한 사람에게 맡겨져 안전한〕
@@ -428,25 +428,25 @@
     연락관: "가장 좋은 남용이죠."
 
 135. HANDLER: "Commander, I'll have my team send the exact schedule tomorrow."
-    안내자: "사령관님, 내일 팀에서 정확한 일정을 보내 드리겠습니다."
+    닐: "사령관님, 내일 팀에서 정확한 일정을 보내 드리겠습니다."
 
 136. LIAISON: "Mark it 'Training.' Nobody reads training."
     연락관: "'훈련'이라고 표시하세요. 아무도 훈련은 읽지 않습니다."
 
 137. HANDLER: "Understood."
-    안내자: "알겠습니다."
+    닐: "알겠습니다."
 
 138. LIAISON: "And Ms. Carver, a small piece of advice."
     연락관: "그리고 카버 씨, 작은 조언입니다."
 
 139. HANDLER: "Please."
-    안내자: "말씀하세요."
+    닐: "말씀하세요."
 
 140. LIAISON: "Whoever Sorel is, he is patient. Patient men keep their promises, and their grudges."
     연락관: "소렐이 누구든 인내심이 강합니다. 인내심 강한 사람은 약속도, 원한도 지킵니다."
 
 141. HANDLER: "That's useful to know."
-    안내자: "알아 두면 유용하겠군요."
+    닐: "알아 두면 유용하겠군요."
 
 142. LIAISON: "I hope it's not useful for long."
     연락관: "오래 유용하지 않기를 바랍니다."
@@ -473,7 +473,7 @@
     국장: "당신이 하지 말라고 했지, 제가 그러겠다고 약속한 적은 없습니다."
 
 150. HANDLER: "That's the Chief. Always one step ahead of his own rules."
-    안내자: "국장님다워요. 늘 자기 규칙보다 한 발 앞서죠."
+    닐: "국장님다워요. 늘 자기 규칙보다 한 발 앞서죠."
 
 ---
 

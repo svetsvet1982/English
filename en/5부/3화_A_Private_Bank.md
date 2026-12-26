@@ -29,7 +29,7 @@
     비서: "이쪽으로 오세요."
 
 004. HANDLER: "Smile. Less teeth."
-    안내자: "웃어요. 이는 덜 보이게요."
+    닐: "웃어요. 이는 덜 보이게요."
 
 005. KELLER: "Mr. Harcourt. Welcome. Please sit."
     켈러: "하코트 씨. 어서 오십시오. 앉으세요."
@@ -131,7 +131,7 @@
     켈러: "저요."
 
 038. HANDLER: "By him. Interesting."
-    안내자: "그가요. 흥미롭네요."
+    닐: "그가요. 흥미롭네요."
 
 #### 층 M · 중간 (039–075) — 낭독하지 않음
 
@@ -202,7 +202,7 @@
     켈러: "서두르는 게 아닙니다. 예의죠."
 
 061. HANDLER: "He's rattled. Ask about Sorel."
-    안내자: "흔들리고 있어요. 소렐을 물어봐요."
+    닐: "흔들리고 있어요. 소렐을 물어봐요."
 
 062. TOM: "Do you handle any Maritime firms?"
     톰: "해운 회사도 다룹니까?"
@@ -282,7 +282,7 @@
     톰: "저는 거래상입니다. 세부 사항을 눈여겨봅니다."
 
 087. HANDLER: "He's counting your answers, Tom."
-    안내자: "그가 당신 대답을 세고 있어요, 톰."
+    닐: "그가 당신 대답을 세고 있어요, 톰."
 
 088. KELLER: "What precisely do you hope to learn from me?"
     켈러: "정확히 저에게서 무엇을 알고 싶으십니까?"
@@ -345,7 +345,7 @@
     톰: "그리고 5시에 경찰 국장에게 건 전화는요?"
 
 108. HANDLER: "Tom. That wasn't wise."
-    안내자: "톰. 현명하지 않았어요."
+    닐: "톰. 현명하지 않았어요."
 
 109. KELLER: "I beg your pardon?"
     켈러: "뭐라고 하셨습니까?"
@@ -413,7 +413,7 @@
     켈러: "알았다면 사라지지 않았겠죠."
 
 130. HANDLER: "They're missing. Write that down."
-    안내자: "서류가 사라졌대요. 적어 둬요."
+    닐: "서류가 사라졌대요. 적어 둬요."
 
 131. TOM: "And you think I have them?"
     톰: "그리고 제가 갖고 있다고 생각하십니까?"
@@ -464,7 +464,7 @@
     비서: "가져오셨죠. 가져가세요. 밖에 나가기 전엔 펴지 마시고요."
 
 147. HANDLER: "Tom. Take the umbrella."
-    안내자: "톰. 우산을 받아요."
+    닐: "톰. 우산을 받아요."
 
 148. TOM: "Thank you. It's very heavy."
     톰: "고맙습니다. 아주 무겁군요."

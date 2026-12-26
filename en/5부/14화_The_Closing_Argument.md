@@ -436,8 +436,8 @@
 137. LIAISON: "Thank you, Your Honor."
     연락관: "감사합니다, 판사님."
 
-138. JUDGE: "Mr. Harcourt, one more thing. The notary Mr. Pargeter has contacted this court."
-    판사: "하코트 씨, 하나 더 있습니다. 공증인 파저터 씨가 법원에 연락했습니다."
+138. JUDGE: "Mr. Harcourt, one more thing. The solicitor Mr. Pargeter has contacted this court."
+    판사: "하코트 씨, 하나 더 있습니다. 사무변호사 파저터 씨가 법원에 연락했습니다."
 
 139. TOM: "Pargeter the solicitor? From the Trust?"
     톰: "재단의 사무 변호사 파저터요?"

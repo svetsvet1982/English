@@ -38,7 +38,7 @@
     회색: "그레이라고 부르세요."
 
 007. HANDLER: "Of course he is."
-    안내자: "당연히 그렇겠죠."
+    닐: "당연히 그렇겠죠."
 
 008. TOM: "Where are the crates?"
     톰: "상자는 어디 있습니까?"
@@ -62,7 +62,7 @@
     톰: "어디서도 안 들었어요. 농담이었습니다."
 
 015. HANDLER: "Careful. He's listening."
-    안내자: "조심해요. 듣고 있어요."
+    닐: "조심해요. 듣고 있어요."
 
 016. TOM: "May I open one?"
     톰: "하나 열어 봐도 됩니까?"
@@ -98,7 +98,7 @@
     마르셀: "무전 점검이요. 파티는 어때요?"
 
 027. HANDLER: "Quiet, Marcel."
-    안내자: "조용히 해요, 마르셀."
+    닐: "조용히 해요, 마르셀."
 
 028. TOM: "The lid is stuck."
     톰: "뚜껑이 안 열립니다."
@@ -136,7 +136,7 @@
 #### 층 M · 중간 (039–075) — 낭독하지 않음
 
 039. HANDLER: "Tom, describe what you see. Quietly."
-    안내자: "톰, 보이는 걸 묘사해요. 조용히요."
+    닐: "톰, 보이는 걸 묘사해요. 조용히요."
 
 040. TOM: "Mr. Gray, can you tell me what these are?"
     톰: "그레이 씨, 이게 뭔지 말해 줄 수 있습니까?"
@@ -181,7 +181,7 @@
     회색: "현대적인 꽃병이죠."
 
 054. HANDLER: "Photograph it, Tom. Use the button on your sleeve."
-    안내자: "찍어요, 톰. 소매 단추로요."
+    닐: "찍어요, 톰. 소매 단추로요."
 
 055. TOM: "Do you mind if I check the others?"
     톰: "다른 것도 확인해 봐도 됩니까?"
@@ -211,7 +211,7 @@
     마르셀: "닐, 코트에 대해 물어봐요. 아주 슬퍼 보여요."
 
 064. HANDLER: "Marcel."
-    안내자: "마르셀."
+    닐: "마르셀."
 
 065. TOM: "That's a nice coat, Mr. Gray. Where did you buy it?"
     톰: "멋진 코트군요, 그레이 씨. 어디서 샀습니까?"
@@ -226,7 +226,7 @@
     회색: "빈입니다."
 
 069. HANDLER: "Vienna?"
-    안내자: "빈이요?"
+    닐: "빈이요?"
 
 070. TOM: "Vienna is lovely. Did you stay long?"
     톰: "빈은 아름답죠. 오래 머물렀습니까?"
@@ -249,7 +249,7 @@
 #### 층 A · 고급 (076–113) — 낭독하지 않음
 
 076. HANDLER: "Tom, I'd rather you didn't mention Vienna again."
-    안내자: "톰, 빈은 다시 언급하지 않았으면 좋겠어요."
+    닐: "톰, 빈은 다시 언급하지 않았으면 좋겠어요."
 
 077. TOM: "May I ask what the intended destination is?"
     톰: "예정된 목적지를 여쭤 봐도 되겠습니까?"
@@ -282,7 +282,7 @@
     회색: "그는 사진 같은 기억력과 아주 좋은 전화기를 갖고 있습니다."
 
 087. HANDLER: "Photographic memory. Tom, ask about the manifest."
-    안내자: "사진 기억력이라. 톰, 적하 목록을 물어봐요."
+    닐: "사진 기억력이라. 톰, 적하 목록을 물어봐요."
 
 088. TOM: "Could you tell me whether the manifest has been signed?"
     톰: "적하 목록에 서명이 됐는지 말씀해 주시겠습니까?"
@@ -297,7 +297,7 @@
     회색: "칼립소호 선장입니다."
 
 092. HANDLER: "Captain of the Calypso. Write that down."
-    안내자: "칼립소호 선장. 적어 두세요."
+    닐: "칼립소호 선장. 적어 두세요."
 
 093. TOM: "Is the captain aboard?"
     톰: "선장은 승선해 있습니까?"
@@ -318,7 +318,7 @@
     회색: "도자기 거래상이 왜 소매에 카메라를 넣고 다닙니까?"
 
 099. HANDLER: "Tom. The lid."
-    안내자: "톰. 뚜껑."
+    닐: "톰. 뚜껑."
 
 100. TOM: "I beg your pardon?"
     톰: "뭐라고 하셨죠?"
@@ -354,7 +354,7 @@
     회색: "그럼 억지로 맞추세요."
 
 111. HANDLER: "Good. Once. Nervous, not danger."
-    안내자: "좋아요. 한 번이에요. 불안이지 위험은 아니에요."
+    닐: "좋아요. 한 번이에요. 불안이지 위험은 아니에요."
 
 112. TOM: "I'd rather not damage the goods."
     톰: "물건을 손상시키고 싶지 않습니다."
@@ -377,7 +377,7 @@
     회색: "당신도 도공이 아니고요."
 
 118. HANDLER: "He's calling your bluff, Tom."
-    안내자: "그가 당신 허세를 떠보고 있어요, 톰." 〔관용구: call someone's bluff = 허세를 간파하고 대응하다〕
+    닐: "그가 당신 허세를 떠보고 있어요, 톰." 〔관용구: call someone's bluff = 허세를 간파하고 대응하다〕
 
 119. TOM: "Mr. Gray, are you accusing me of something?"
     톰: "그레이 씨, 저를 의심하시는 겁니까?"
@@ -416,7 +416,7 @@
     회색: "확인해 보겠습니다."
 
 131. HANDLER: "He's calling Zurich. Listen."
-    안내자: "취리히에 전화하고 있어요. 들어요."
+    닐: "취리히에 전화하고 있어요. 들어요."
 
 132. GRAY: "It's there. Four hundred thousand."
     회색: "도착했습니다. 40만입니다."
@@ -434,7 +434,7 @@
     회색: "영수증은 배에서 서명하셔야 합니다."
 
 137. HANDLER: "No. No ship."
-    안내자: "안 돼요. 배는 안 돼요."
+    닐: "안 돼요. 배는 안 돼요."
 
 138. TOM: "On the ship? Why not here?"
     톰: "배에서요? 왜 여기선 안 됩니까?"
@@ -452,7 +452,7 @@
     마르셀: "닐, 2분 거리예요. 갈까요?"
 
 143. HANDLER: "Wait. Tom, your call."
-    안내자: "기다려요. 톰, 당신이 결정해요."
+    닐: "기다려요. 톰, 당신이 결정해요."
 
 144. TOM: "A ship at midnight? Why would I do that?"
     톰: "한밤중에 배라니. 제가 왜 그러겠습니까?"
@@ -473,7 +473,7 @@
     회색: "그럼 잘 짐작하세요."
 
 150. HANDLER: "Tom, whatever you decide, I'm with you."
-    안내자: "톰, 뭘 결정하든 저는 함께예요."
+    닐: "톰, 뭘 결정하든 저는 함께예요."
 
 ---
 

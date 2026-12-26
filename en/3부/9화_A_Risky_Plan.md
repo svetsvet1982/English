@@ -23,7 +23,7 @@
     톰: "안녕하세요. 소렐 씨는 어디 계십니까?"
 
 002. HANDLER: "Tom, smile. Less teeth."
-    안내자: "톰, 웃어요. 이는 덜 보이게요."
+    닐: "톰, 웃어요. 이는 덜 보이게요."
 
 003. TOM: "There's a phone on his chair."
     톰: "그의 의자 위에 전화기가 있군요."
@@ -41,7 +41,7 @@
     마르셀: "웃기네요. 전화기에 사는군요."
 
 008. HANDLER: "Quiet, Marcel."
-    안내자: "조용히 해요, 마르셀."
+    닐: "조용히 해요, 마르셀."
 
 009. TOM: "Please, order whatever you like."
     톰: "마음껏 주문하세요."
@@ -62,7 +62,7 @@
     마르셀: "빵을 달라고 해요. 배고파요."
 
 015. HANDLER: "Marcel."
-    안내자: "마르셀."
+    닐: "마르셀."
 
 016. TOM: "And some bread, please."
     톰: "그리고 빵도 주세요."
@@ -101,7 +101,7 @@
     톰: "우리 둘 다에게 나쁠 수 있습니다."
 
 028. HANDLER: "Good. Keep him nervous."
-    안내자: "좋아요. 그를 불안하게 하세요."
+    닐: "좋아요. 그를 불안하게 하세요."
 
 029. TOM: "I think so too."
     톰: "저도 그렇게 생각합니다."
@@ -157,7 +157,7 @@
     보스: "월요일 대신 토요일 아침에 인도합니다."
 
 046. HANDLER: "Saturday morning. The ship sails at six."
-    안내자: "토요일 아침. 배는 6시에 출항해요."
+    닐: "토요일 아침. 배는 6시에 출항해요."
 
 047. CONTACT: "They'll load before dawn."
     마르셀: "동트기 전에 싣겠군요."
@@ -178,7 +178,7 @@
     톰: "6시에 트럭들이 부두에 있었으니까요. 호텔에서 봤습니다."
 
 053. HANDLER: "Careful, Tom. That's a gamble."
-    안내자: "조심해요, 톰. 도박이에요."
+    닐: "조심해요, 톰. 도박이에요."
 
 054. VOSS: "You watch the quay?"
     보스: "부두를 지켜보십니까?"
@@ -214,7 +214,7 @@
     마르셀: "하. 열둘."
 
 065. HANDLER: "Marcel, microphone."
-    안내자: "마르셀, 마이크요."
+    닐: "마르셀, 마이크요."
 
 066. VOSS: "I heard something. Is someone with you?"
     보스: "소리가 들렸습니다. 누가 같이 있습니까?"
@@ -232,7 +232,7 @@
     마르셀: "제가 안 가져갔어요."
 
 071. HANDLER: "Marcel."
-    안내자: "마르셀."
+    닐: "마르셀."
 
 072. VOSS: "Mr. Harcourt, let's speak plainly."
     보스: "하코트 씨, 솔직히 말합시다."
@@ -249,7 +249,7 @@
 #### 층 A · 고급 (076–113) — 낭독하지 않음
 
 076. HANDLER: "Tom, that's an unusually generous offer. Be wary."
-    안내자: "톰, 유난히 후한 제안이에요. 경계하세요."
+    닐: "톰, 유난히 후한 제안이에요. 경계하세요."
 
 077. TOM: "Were we to proceed tonight, would the crates leave on Saturday morning?"
     톰: "오늘 밤 진행한다면 상자는 토요일 아침에 떠납니까?"
@@ -279,7 +279,7 @@
     톰: "10퍼센트. 후하군요."
 
 086. HANDLER: "He's lying. There's no loss clause in the contract."
-    안내자: "거짓말이에요. 계약서에 손실 조항은 없어요."
+    닐: "거짓말이에요. 계약서에 손실 조항은 없어요."
 
 087. VOSS: "I dare say you'll find that fair."
     보스: "공정하다고 생각하실 겁니다."
@@ -300,7 +300,7 @@
     마르셀: "닐, 그가 땀을 흘리고 있어요. 목소리에서 들려요."
 
 093. HANDLER: "You can't hear sweat."
-    안내자: "땀은 들리지 않아요."
+    닐: "땀은 들리지 않아요."
 
 094. CONTACT: "In France, we can."
     마르셀: "프랑스에서는 들려요."
@@ -336,7 +336,7 @@
     보스: "그건 신경 쓰실 일이 아닙니다."
 
 105. HANDLER: "Tom, he has a partner. Note it."
-    안내자: "톰, 파트너가 있어요. 기억해 두세요."
+    닐: "톰, 파트너가 있어요. 기억해 두세요."
 
 106. TOM: "Take whatever time you need, Mr. Voss. The fish is still warm."
     톰: "필요한 만큼 시간을 쓰세요, 보스 씨. 생선은 아직 따뜻합니다."
@@ -351,13 +351,13 @@
     마르셀: "우리를 대기시켰어요. 어떤 사람이 그래요?"
 
 110. HANDLER: "The kind that has a boss."
-    안내자: "상사가 있는 사람이죠."
+    닐: "상사가 있는 사람이죠."
 
 111. TOM: "Nell, I think I've pushed hard enough."
     톰: "닐, 충분히 밀어붙인 것 같아요."
 
 112. HANDLER: "Maybe too hard. We'll see."
-    안내자: "너무 세게일 수도 있어요. 두고 봐요."
+    닐: "너무 세게일 수도 있어요. 두고 봐요."
 
 113. CONTACT: "Meanwhile, ask for dessert."
     마르셀: "그동안 디저트를 시켜요."
@@ -368,7 +368,7 @@
     톰: "이건 계산된 위험이에요, 닐." 〔관용구: a calculated risk = 이해득실을 따진 뒤 감수하는 위험〕
 
 115. HANDLER: "It's a long shot."
-    안내자: "승산이 낮은 시도예요." 〔관용구: a long shot = 가능성이 희박한 시도〕
+    닐: "승산이 낮은 시도예요." 〔관용구: a long shot = 가능성이 희박한 시도〕
 
 116. TOM: "Most good ideas are."
     톰: "좋은 아이디어는 대개 그렇죠."
@@ -377,19 +377,19 @@
     마르셀: "그는 신중함을 내던지고 있어요." 〔관용구: throw caution to the wind = 조심성을 버리고 과감하게 행동하다〕
 
 118. HANDLER: "He's skating on thin ice."
-    안내자: "살얼음판을 걷고 있어요." 〔관용구: skate on thin ice = 위험한 상황에 처하다〕
+    닐: "살얼음판을 걷고 있어요." 〔관용구: skate on thin ice = 위험한 상황에 처하다〕
 
 119. TOM: "I can hear you, you know."
     톰: "다 들려요."
 
 120. HANDLER: "Good. Then you know I'm worried."
-    안내자: "좋아요. 그럼 제가 걱정하는 걸 아시겠네요."
+    닐: "좋아요. 그럼 제가 걱정하는 걸 아시겠네요."
 
 121. TOM: "I'll play it by ear from here."
     톰: "이제부터는 상황 봐 가며 하겠습니다." 〔관용구: play it by ear = 계획 없이 상황에 맞춰 즉흥적으로 하다〕
 
 122. HANDLER: "That's what worries me."
-    안내자: "그게 걱정이에요."
+    닐: "그게 걱정이에요."
 
 123. CONTACT: "I'm sorry to interrupt, but the waiter is staring."
     마르셀: "끼어들어 미안한데 웨이터가 쳐다봐요."
@@ -404,7 +404,7 @@
     톰: "초콜릿으로 주세요."
 
 127. HANDLER: "Tom, the phone is lighting up."
-    안내자: "톰, 전화기에 불이 켜졌어요."
+    닐: "톰, 전화기에 불이 켜졌어요."
 
 128. VOSS: "Mr. Harcourt. I'm back."
     보스: "하코트 씨. 돌아왔습니다."
@@ -428,7 +428,7 @@
     보스: "첫째, 11시까지 입금. 둘째, 직접 부두로 오십시오."
 
 135. HANDLER: "No. He wants you on the ship."
-    안내자: "안 돼요. 당신을 배에 태우려는 거예요."
+    닐: "안 돼요. 당신을 배에 태우려는 거예요."
 
 136. TOM: "Why the quay, Mr. Voss?"
     톰: "왜 부두입니까, 보스 씨?"
@@ -461,13 +461,13 @@
     마르셀: "끊었어요. 아주 무례했어요."
 
 146. HANDLER: "Tom, you did well. And we have a problem."
-    안내자: "톰, 잘했어요. 그리고 문제가 생겼어요."
+    닐: "톰, 잘했어요. 그리고 문제가 생겼어요."
 
 147. TOM: "Midnight. At the quay."
     톰: "자정, 부두."
 
 148. HANDLER: "Where there'll be guards, trucks, and a ship that leaves in six hours."
-    안내자: "경비와 트럭과 여섯 시간 뒤 떠나는 배가 있는 곳이죠."
+    닐: "경비와 트럭과 여섯 시간 뒤 떠나는 배가 있는 곳이죠."
 
 149. CONTACT: "And chocolate cake. I hope."
     마르셀: "그리고 초콜릿 케이크도요. 바라건대요."

@@ -35,7 +35,7 @@
     회색: "배니까요."
 
 006. HANDLER: "Tom, count the crew."
-    안내자: "톰, 선원 수를 세요."
+    닐: "톰, 선원 수를 세요."
 
 007. TOM: "I see two men at the rail."
     톰: "난간에 두 사람이 보입니다."
@@ -86,7 +86,7 @@
     회색: "조용한 사람들이 입죠."
 
 023. HANDLER: "He's talking too much. Be careful."
-    안내자: "말이 많아졌어요. 조심해요."
+    닐: "말이 많아졌어요. 조심해요."
 
 024. TOM: "The captain's cabin. Is it far?"
     톰: "선장실은 멉니까?"
@@ -110,7 +110,7 @@
     마르셀: "닐, 수영 못하는 사람에게 배는 아주 위험한 곳이에요."
 
 031. HANDLER: "Marcel, he's not the one who can't swim."
-    안내자: "마르셀, 수영 못하는 건 그가 아니에요."
+    닐: "마르셀, 수영 못하는 건 그가 아니에요."
 
 032. CONTACT: "I know. It's me. I'm thinking about me."
     마르셀: "알아요. 저예요. 제 걱정을 하는 거예요."
@@ -154,7 +154,7 @@
     회색: "이 굳은살은 상자 때문이 아니에요."
 
 045. HANDLER: "He's guessing. Don't confirm anything."
-    안내자: "짐작하는 거예요. 아무것도 인정하지 마요."
+    닐: "짐작하는 거예요. 아무것도 인정하지 마요."
 
 046. TOM: "What do you think they're from?"
     톰: "뭣 때문이라고 생각합니까?"
@@ -205,7 +205,7 @@
     회색: "마지막일 수도 있죠."
 
 062. HANDLER: "Tom. That's a threat."
-    안내자: "톰. 협박이에요."
+    닐: "톰. 협박이에요."
 
 063. TOM: "I hope not. I have twelve buyers."
     톰: "아니길 바랍니다. 구매자가 열둘이거든요."
@@ -241,7 +241,7 @@
     마르셀: "그가 때릴 것 같아요."
 
 074. HANDLER: "He's not going to hit him. Yet."
-    안내자: "때리지 않아요. 아직은요."
+    닐: "때리지 않아요. 아직은요."
 
 075. TOM: "Mr. Gray, let's go sign. I'm tired of talking."
     톰: "그레이 씨, 서명하러 갑시다. 말하는 데 지쳤어요."
@@ -270,7 +270,7 @@
     회색: "증명할 수 있습니다. 선장실에 증인이 있습니다."
 
 083. HANDLER: "Tom, a witness. Be ready."
-    안내자: "톰, 증인이래요. 준비해요."
+    닐: "톰, 증인이래요. 준비해요."
 
 084. TOM: "A witness to what?"
     톰: "무슨 증인이죠?"
@@ -279,7 +279,7 @@
     회색: "11년 전 빈에서의 대화에 대한 증인입니다."
 
 086. HANDLER: "Tom. Vienna."
-    안내자: "톰. 빈이에요."
+    닐: "톰. 빈이에요."
 
 087. TOM: "Vienna is a large city. I'm afraid I can't help you."
     톰: "빈은 큰 도시입니다. 도와 드릴 수 없겠군요."
@@ -312,19 +312,19 @@
     회색: "이 배에서는 선원들이 모두에 대해 권한을 가집니다."
 
 097. HANDLER: "Marcel. Start the car."
-    안내자: "마르셀. 시동 걸어요."
+    닐: "마르셀. 시동 걸어요."
 
 098. CONTACT: "It's already started. I started it an hour ago."
     마르셀: "이미 걸었어요. 한 시간 전에 걸었어요."
 
 099. HANDLER: "Then bring it to the gangway."
-    안내자: "그럼 트랩으로 가져와요."
+    닐: "그럼 트랩으로 가져와요."
 
 100. CONTACT: "Which is very, very illegal."
     마르셀: "그건 아주아주 불법이에요."
 
 101. HANDLER: "Tonight we're the least of their problems."
-    안내자: "오늘 밤 우린 그들 문제 중 가장 작은 거예요."
+    닐: "오늘 밤 우린 그들 문제 중 가장 작은 거예요."
 
 102. GRAY: "Mr. Harcourt, I'd advise you to cooperate."
     회색: "하코트 씨, 협조하시길 권합니다."
@@ -342,7 +342,7 @@
     회색: "장난 그만하세요."
 
 107. HANDLER: "That's twice. Marcel, extraction. Now."
-    안내자: "두 번째예요. 마르셀, 탈출. 지금."
+    닐: "두 번째예요. 마르셀, 탈출. 지금."
 
 108. CONTACT: "On my way. Thirty seconds."
     마르셀: "가는 중이에요. 30초요."
@@ -377,7 +377,7 @@
     회색: "여기 낚시꾼은 저뿐입니다."
 
 118. HANDLER: "Tom, the gangway is thirty feet behind you."
-    안내자: "톰, 트랩이 30피트 뒤에 있어요."
+    닐: "톰, 트랩이 30피트 뒤에 있어요."
 
 119. TOM: "Thirty feet is a long way."
     톰: "30피트는 먼 길이죠."
@@ -401,7 +401,7 @@
     톰: "그땐 웃겼습니다."
 
 126. HANDLER: "Tom, keep him talking. Another fifteen seconds."
-    안내자: "톰, 계속 말하게 해요. 15초 더요."
+    닐: "톰, 계속 말하게 해요. 15초 더요."
 
 127. TOM: "Mr. Gray, may I ask you something personal?"
     톰: "그레이 씨, 개인적인 걸 물어도 됩니까?"
@@ -434,7 +434,7 @@
     마르셀: "닐, 트랩이 보여요. 톰도요. 물도 보여요."
 
 137. HANDLER: "Don't look at the water."
-    안내자: "물 보지 마요."
+    닐: "물 보지 마요."
 
 138. CONTACT: "It's looking at me."
     마르셀: "물이 저를 보고 있어요."
@@ -458,7 +458,7 @@
     회색: "거기 가만히 계세요."
 
 145. HANDLER: "Now, Tom."
-    안내자: "지금이에요, 톰."
+    닐: "지금이에요, 톰."
 
 146. TOM: "Marcel, I'm coming."
     톰: "마르셀, 갑니다."
@@ -473,7 +473,7 @@
     톰: "안녕히 계십시오, 그레이 씨."
 
 150. HANDLER: "Run, Tom."
-    안내자: "뛰어요, 톰."
+    닐: "뛰어요, 톰."
 
 ---
 

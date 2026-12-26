@@ -20,13 +20,13 @@
 #### 층 B · 기초 (001–037) — 낭독하지 않음
 
 001. HANDLER: "Are you nervous, Tom?"
-    안내자: "긴장돼요, 톰?"
+    닐: "긴장돼요, 톰?"
 
 002. TOM: "A little. I haven't worn a tie in four years."
     톰: "조금요. 4년 동안 넥타이를 안 맸거든요."
 
 003. HANDLER: "It looks good. Crooked, but good."
-    안내자: "잘 어울려요. 삐뚤지만요."
+    닐: "잘 어울려요. 삐뚤지만요."
 
 004. TOM: "Thank you."
     톰: "고마워요."
@@ -38,7 +38,7 @@
     톰: "그녀는 홀럼이 지난주 보관소에 왔었다고 제게 말했죠."
 
 007. HANDLER: "Mr. Bell says he never saw Hallam leave after midnight on Wednesdays."
-    안내자: "벨 씨는 수요일 자정 이후 홀럼이 퇴근하는 걸 본 적 없다고 해요."
+    닐: "벨 씨는 수요일 자정 이후 홀럼이 퇴근하는 걸 본 적 없다고 해요."
 
 008. ANALYST: "He says the lights stay on."
     분석관: "불이 계속 켜져 있다고 하더군요."
@@ -47,13 +47,13 @@
     톰: "모이라는 누가 자기 책상 서랍을 봤는지 물었어요."
 
 010. HANDLER: "She asked me if the Chief knew."
-    안내자: "그녀는 국장님이 아는지 제게 물었어요."
+    닐: "그녀는 국장님이 아는지 제게 물었어요."
 
 011. TOM: "What did you say?"
     톰: "뭐라고 했어요?"
 
 012. HANDLER: "I said that I didn't know. It was almost true."
-    안내자: "모른다고 말했어요. 거의 사실이죠."
+    닐: "모른다고 말했어요. 거의 사실이죠."
 
 013. ANALYST: "Almost true is how we survive."
     분석관: "거의 사실이라는 게 우리가 살아남는 방식이에요."
@@ -65,7 +65,7 @@
     분석관: "침착한 게 아니라 마비된 거예요."
 
 016. HANDLER: "Do you have the report?"
-    안내자: "보고서는 갖고 있죠?"
+    닐: "보고서는 갖고 있죠?"
 
 017. ANALYST: "Twelve pages. Six of them are footnotes."
     분석관: "12쪽이에요. 그중 6쪽은 각주고요."
@@ -80,7 +80,7 @@
     톰: "그랬어요. 우리를 위해 기도하고 있다고 하더군요."
 
 021. HANDLER: "He's an atheist."
-    안내자: "그는 무신론자잖아요."
+    닐: "그는 무신론자잖아요."
 
 022. TOM: "He's an atheist who prays."
     톰: "기도하는 무신론자죠."
@@ -89,13 +89,13 @@
     분석관: "좋아요. 받을 수 있는 도움은 다 필요해요."
 
 024. HANDLER: "Is Hallam in there already?"
-    안내자: "홀럼은 벌써 안에 있어요?"
+    닐: "홀럼은 벌써 안에 있어요?"
 
 025. TOM: "I think so. I saw his coat."
     톰: "그런 것 같아요. 코트를 봤어요."
 
 026. HANDLER: "Does he look worried?"
-    안내자: "걱정스러워 보여요?"
+    닐: "걱정스러워 보여요?"
 
 027. TOM: "He looks like a man waiting for a train he expects to arrive on time."
     톰: "제시간에 올 거라 기대하는 기차를 기다리는 사람 같아 보여요."
@@ -104,7 +104,7 @@
     분석관: "그게 문제예요. 그는 걱정하지 않아요."
 
 029. HANDLER: "He says he's done nothing wrong."
-    안내자: "그는 잘못한 게 없다고 해요."
+    닐: "그는 잘못한 게 없다고 해요."
 
 030. TOM: "He says it so well that I almost believe him."
     톰: "너무 잘 말해서 저도 거의 믿을 뻔했어요."
@@ -113,7 +113,7 @@
     분석관: "좋은 거짓말쟁이가 그렇게 하죠."
 
 032. HANDLER: "The door is opening."
-    안내자: "문이 열려요."
+    닐: "문이 열려요."
 
 033. TOM: "Here we go."
     톰: "시작이군요."
@@ -122,13 +122,13 @@
     분석관: "기억해요, 증명할 수 있는 것만 말해요."
 
 035. HANDLER: "I always do."
-    안내자: "저는 늘 그래요."
+    닐: "저는 늘 그래요."
 
 036. TOM: "You never do."
     톰: "당신은 안 그러잖아요."
 
 037. HANDLER: "Then I'll start tonight."
-    안내자: "그럼 오늘 밤부터 시작할게요."
+    닐: "그럼 오늘 밤부터 시작할게요."
 
 #### 층 M · 중간 (038–075) — 낭독하지 않음
 
@@ -255,13 +255,13 @@
     국장: "허락합니다. 배포해 주십시오."
 
 078. HANDLER: "If the Board pleases, I'll summarize. According to the archive log, the first pre-signed slip was filed in March of last year."
-    안내자: "이사회가 허락하신다면 요약하겠습니다. 보관소 기록에 따르면 사전 서명된 첫 신청서는 작년 3월에 제출됐습니다."
+    닐: "이사회가 허락하신다면 요약하겠습니다. 보관소 기록에 따르면 사전 서명된 첫 신청서는 작년 3월에 제출됐습니다."
 
 079. LIAISON: "And the most recent?"
     연락관: "가장 최근 것은요?"
 
 080. HANDLER: "The most recent was filed on the ninth of May. It was stamped at two minutes past two the following morning."
-    안내자: "가장 최근 것은 5월 9일에 제출됐습니다. 다음 날 새벽 2시 2분에 도장이 찍혔고요."
+    닐: "가장 최근 것은 5월 9일에 제출됐습니다. 다음 날 새벽 2시 2분에 도장이 찍혔고요."
 
 081. SUSPECT: "I would remind the Board that the badge used at that hour belonged to Mr. Pryce, who was in Lisbon."
     홀럼: "그 시각에 사용된 배지는 리스본에 있던 프라이스 씨의 것이었음을 이사회에 상기시키고 싶습니다."
@@ -380,19 +380,19 @@
     연락관: "건물 안에 소문이 퍼지고 있다고 들었습니다."
 
 119. HANDLER: "I heard it on the grapevine, Commander. Half of the staff already thinks something is happening."
-    안내자: "저도 풍문으로 들었습니다, 사령관님. 직원 절반은 이미 뭔가 일어나고 있다고 생각합니다." 〔관용구: hear it on the grapevine = 풍문으로 듣다〕
+    닐: "저도 풍문으로 들었습니다, 사령관님. 직원 절반은 이미 뭔가 일어나고 있다고 생각합니다." 〔관용구: hear it on the grapevine = 풍문으로 듣다〕
 
 120. SUSPECT: "Which is exactly why this review has been a disaster. You've let the cat out of the bag."
     홀럼: "그래서 이 검토가 재앙이었던 겁니다. 비밀을 새 나가게 했으니까요."
 
 121. HANDLER: "We haven't spilled any beans, Mr. Hallam. Not a single one."
-    안내자: "우리는 아무것도 누설하지 않았습니다, 홀럼 씨. 단 하나도요." 〔관용구: spill the beans = 비밀을 털어놓다〕
+    닐: "우리는 아무것도 누설하지 않았습니다, 홀럼 씨. 단 하나도요." 〔관용구: spill the beans = 비밀을 털어놓다〕
 
 122. SUSPECT: "Then how does the entire cafeteria know?"
     홀럼: "그럼 구내식당 전체가 어떻게 압니까?"
 
 123. HANDLER: "Perhaps because you asked Ms. Whitlock about old slips, in front of two clerks."
-    안내자: "아마 당신이 직원 두 명 앞에서 휘트록 씨에게 오래된 신청서에 대해 물었기 때문이겠죠."
+    닐: "아마 당신이 직원 두 명 앞에서 휘트록 씨에게 오래된 신청서에 대해 물었기 때문이겠죠."
 
 124. SUSPECT: "That's a completely different matter."
     홀럼: "그건 전혀 다른 문제입니다."
@@ -458,7 +458,7 @@
     홀럼: "이의 없습니다. 달리 갈 곳도 없으니까요."
 
 145. HANDLER: "That sounded almost sad."
-    안내자: "거의 슬프게 들렸어요."
+    닐: "거의 슬프게 들렸어요."
 
 146. TOM: "It sounded like a man doing arithmetic."
     톰: "계산하는 사람 같았어요."

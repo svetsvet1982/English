@@ -458,19 +458,19 @@
     톰: "차오."
 
 145. HANDLER: "You paid a child two euros for a boat route?"
-    안내자: "아이한테 뱃길 가르쳐 준 값으로 2유로를 줬어요?"
+    닐: "아이한테 뱃길 가르쳐 준 값으로 2유로를 줬어요?"
 
 146. TOM: "Nell. How long were you following me?"
     톰: "닐. 얼마나 따라다녔어요?"
 
 147. HANDLER: "Since the baker. You ate her cookie."
-    안내자: "빵집부터요. 쿠키를 드셨죠."
+    닐: "빵집부터요. 쿠키를 드셨죠."
 
 148. TOM: "It was a good cookie."
     톰: "좋은 쿠키였어요."
 
 149. HANDLER: "Come on. The man in gray is behind us. Let's take the scenic route."
-    안내자: "가요. 회색 코트 남자가 뒤에 있어요. 돌아서 가죠."
+    닐: "가요. 회색 코트 남자가 뒤에 있어요. 돌아서 가죠."
 
 150. TOM: "The boy said to go straight."
     톰: "그 아이가 곧장 가라고 했는데요."

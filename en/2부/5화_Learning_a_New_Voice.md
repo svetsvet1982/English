@@ -7,7 +7,7 @@
 > - 기능·태그: 말투·습관 교정 피드백 · T11(비교·평가) + T3(요청·제안)
 > - 도메인: 훈련·피드백
 > - 배경: 에든버러 안전가옥 지하 연습실(녹음기, 거울, 위스키 한 병)
-> - 등장인물: TOM(톰 엘러리) · ANALYST(분석관 나이르 박사, 말투 코치) · HANDLER(안내자 닐 카버)
+> - 등장인물: TOM(톰 엘러리) · ANALYST(분석관 나이르 박사, 말투 코치) · HANDLER(닐 카버)
 > - 층 배분: B38 M37 A38 C37 = 150턴 (기초 001–038 · 중간 039–075 · 고급 076–113 · 도전 114–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표, Mr./Ms./Dr.에 마침표 있음
 > - 말투: ANALYST 짧은 지시와 건조한 칭찬, TOM의 자기비하가 줄어드는 과정이 대사에 드러남
@@ -217,19 +217,19 @@
     분석관: "카버 씨를 위해 아껴 두세요."
 
 066. HANDLER: "I heard that. I prefer wet jokes."
-    안내자: "들었어요. 저는 젖은 농담이 좋아요."
+    닐: "들었어요. 저는 젖은 농담이 좋아요."
 
 067. TOM: "There's no such thing."
     톰: "그런 건 없어요."
 
 068. HANDLER: "There is. You've never told one."
-    안내자: "있어요. 당신이 한 번도 해 본 적이 없을 뿐이죠."
+    닐: "있어요. 당신이 한 번도 해 본 적이 없을 뿐이죠."
 
 069. ANALYST: "Ms. Carver, would you please sit quietly?"
     분석관: "카버 씨, 조용히 앉아 주시겠어요?"
 
 070. HANDLER: "I'll sit. I won't be quiet."
-    안내자: "앉을게요. 조용하진 않겠지만."
+    닐: "앉을게요. 조용하진 않겠지만."
 
 071. ANALYST: "Let's try a harder exercise. Tell me about your day."
     분석관: "더 어려운 연습을 해 보죠. 오늘 하루에 대해 말해 보세요."
@@ -294,13 +294,13 @@
     톰: "아주 하코트다운 모순이죠."
 
 091. HANDLER: "May I suggest something? Don't say 'um.'"
-    안내자: "제안해도 될까요? '음'이라고 하지 마세요."
+    닐: "제안해도 될까요? '음'이라고 하지 마세요."
 
 092. TOM: "Um. I don't."
     톰: "음. 안 하는데요."
 
 093. HANDLER: "You just did. Twice."
-    안내자: "방금 했어요. 두 번이요."
+    닐: "방금 했어요. 두 번이요."
 
 094. TOM: "It's a nervous habit."
     톰: "긴장해서 생기는 버릇입니다."
@@ -333,7 +333,7 @@
     분석관: "절제된 표현이에요. 그대로 유지하세요."
 
 104. HANDLER: "I'd say you're significantly better than on Monday."
-    안내자: "월요일보다 상당히 나아졌다고 하겠어요."
+    닐: "월요일보다 상당히 나아졌다고 하겠어요."
 
 105. TOM: "I'm slightly better than slightly better."
     톰: "조금 나은 것보다 조금 더 낫습니다."
@@ -345,7 +345,7 @@
     톰: "묘비에 새기겠습니다."
 
 108. HANDLER: "No gravestones this month, please."
-    안내자: "이번 달에는 묘비는 사양이에요."
+    닐: "이번 달에는 묘비는 사양이에요."
 
 109. TOM: "I'll put it on a cup."
     톰: "컵에 새기죠."
@@ -371,7 +371,7 @@
     톰: "발은 땅에 붙이고 있도록 하죠." 〔관용구: keep one's feet on the ground = 현실감을 잃지 않다〕
 
 116. HANDLER: "That's more like it."
-    안내자: "그게 좀 낫네요."
+    닐: "그게 좀 낫네요."
 
 117. TOM: "I still feel like a fish out of water."
     톰: "여전히 물 밖에 나온 물고기 같은 기분이에요." 〔관용구: a fish out of water = 낯선 환경에서 어색해하는 사람〕
@@ -392,13 +392,13 @@
     분석관: "나름 유쾌한 직업이에요."
 
 123. HANDLER: "Let's put you to the test. Strathearn's sort of person would ask, 'What do you make of the Chinese market?'"
-    안내자: "시험해 보죠. 스트래선 같은 사람이라면 '중국 시장을 어떻게 보십니까?'라고 물을 거예요."
+    닐: "시험해 보죠. 스트래선 같은 사람이라면 '중국 시장을 어떻게 보십니까?'라고 물을 거예요."
 
 124. TOM: "I'd say it's a very quiet market. Pause. Like a very large cat."
     톰: "아주 조용한 시장이라고 하겠습니다. 쉼. 아주 큰 고양이처럼요."
 
 125. HANDLER: "A cat?"
-    안내자: "고양이요?"
+    닐: "고양이요?"
 
 126. TOM: "A cat. It sleeps for months, and then it eats you."
     톰: "고양이요. 몇 달을 자다가 갑자기 잡아먹죠."
@@ -416,13 +416,13 @@
     톰: "대본이 지루한데요."
 
 131. HANDLER: "That's what keeps you alive."
-    안내자: "그게 당신을 살려 주는 거예요."
+    닐: "그게 당신을 살려 주는 거예요."
 
 132. TOM: "I'd rather be interesting and in danger."
     톰: "저는 흥미롭고 위험한 쪽이 낫겠습니다."
 
 133. HANDLER: "You'd rather be a cat and eat everyone."
-    안내자: "고양이가 돼서 다 잡아먹고 싶은 거죠."
+    닐: "고양이가 돼서 다 잡아먹고 싶은 거죠."
 
 134. TOM: "It's a very appealing idea."
     톰: "아주 매력적인 생각이에요."
@@ -440,19 +440,19 @@
     톰: "양고기에 대해선 경고받았죠. 양고기는 안 무섭습니다."
 
 139. HANDLER: "You should be afraid of the host."
-    안내자: "무서워해야 할 건 주인이에요."
+    닐: "무서워해야 할 건 주인이에요."
 
 140. TOM: "Strathearn?"
     톰: "스트래선이요?"
 
 141. HANDLER: "His smile. It's the loudest thing about him."
-    안내자: "그의 미소요. 그가 가진 가장 시끄러운 거예요."
+    닐: "그의 미소요. 그가 가진 가장 시끄러운 거예요."
 
 142. TOM: "Is it loud like thunder or loud like a clock?"
     톰: "천둥처럼 시끄럽습니까, 시계처럼 시끄럽습니까?"
 
 143. HANDLER: "Like a clock. It tells you when he's finished with you."
-    안내자: "시계처럼요. 당신과의 볼일이 언제 끝나는지 알려 줘요."
+    닐: "시계처럼요. 당신과의 볼일이 언제 끝나는지 알려 줘요."
 
 144. TOM: "I'll remember that."
     톰: "기억해 두겠습니다."

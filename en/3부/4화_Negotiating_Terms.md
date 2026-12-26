@@ -7,7 +7,7 @@
 > - 기능·태그: 조건 제시와 흥정 · T7(조건·가정) + T10(설득·논증)
 > - 도메인: 협상
 > - 배경: 런던 핌리코 갤러리 뒷방(수요일 밤 9시), 전화 통화. 곁에서 닐이 지켜봄
-> - 등장인물: TOM(톰 엘러리, 하코트 역) · VOSS(앙셀름 보스, 소렐 마리타임 매니저, 전화 목소리) · HANDLER(안내자 닐 카버, 속삭임)
+> - 등장인물: TOM(톰 엘러리, 하코트 역) · VOSS(앙셀름 보스, 소렐 마리타임 매니저, 전화 목소리) · HANDLER(닐 카버, 속삭임)
 > - 층 배분: B37 M38 A37 C38 = 150턴 (기초 001–037 · 중간 038–075 · 고급 076–112 · 도전 113–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표, Mr./Ms.에 마침표 있음
 > - 말투: VOSS 매끄럽고 차가운 사무적 예의, TOM 하코트 목소리(천천히, 말수 적게), HANDLER 속삭임으로 지시
@@ -38,7 +38,7 @@
     톰: "아주 비싼 작은 주문이죠."
 
 007. HANDLER: "Slowly. Keep your voice low."
-    안내자: "천천히. 목소리를 낮추세요."
+    닐: "천천히. 목소리를 낮추세요."
 
 008. VOSS: "What are the pots worth?"
     보스: "도자기 가치가 얼마나 됩니까?"
@@ -128,7 +128,7 @@
     보스: "기다려 주세요. 돌아오겠습니다."
 
 037. HANDLER: "Good. You're doing well."
-    안내자: "좋아요. 잘하고 있어요."
+    닐: "좋아요. 잘하고 있어요."
 
 #### 층 M · 중간 (038–075) — 낭독하지 않음
 
@@ -157,7 +157,7 @@
     톰: "참을성 많은 고객들이 많다는 뜻이죠."
 
 046. HANDLER: "Don't oversell."
-    안내자: "과장하지 마세요."
+    닐: "과장하지 마세요."
 
 047. VOSS: "What if I offered eight, with Friday loading?"
     보스: "금요일 선적에 8천을 제안하면 어떻습니까?"
@@ -199,7 +199,7 @@
     보스: "마르세유의 날씨는 화제가 아닙니다."
 
 060. HANDLER: "He's testing you. Smile."
-    안내자: "시험하고 있어요. 미소 지으세요."
+    닐: "시험하고 있어요. 미소 지으세요."
 
 061. TOM: "I'm smiling, Mr. Voss. You can't see it, but it's very sincere."
     톰: "웃고 있습니다, 보스 씨. 보이진 않겠지만 아주 진심입니다."
@@ -294,7 +294,7 @@
     보스: "그럼 저희가 협조적임을 아실 겁니다."
 
 091. HANDLER: "Accept. Don't argue. We want the dinner."
-    안내자: "받아들이세요. 따지지 마세요. 저녁이 필요해요."
+    닐: "받아들이세요. 따지지 마세요. 저녁이 필요해요."
 
 092. TOM: "Very well, Mr. Voss. I accept, provided that you'll also grant me one courtesy."
     톰: "좋습니다, 보스 씨. 수락합니다. 다만 한 가지 호의도 베풀어 주신다는 조건입니다."
@@ -362,115 +362,115 @@
 #### 층 C · 도전 (113–150) — 낭독하지 않음
 
 113. HANDLER: "You drove a hard bargain."
-    안내자: "끈질기게 흥정하셨어요." 〔관용구: drive a hard bargain = 유리한 조건을 끈질기게 요구하다〕
+    닐: "끈질기게 흥정하셨어요." 〔관용구: drive a hard bargain = 유리한 조건을 끈질기게 요구하다〕
 
 114. TOM: "He drove the harder one. I'm sweating."
     톰: "그가 더 끈질겼어요. 땀이 나요."
 
 115. HANDLER: "You met him halfway. That was smart."
-    안내자: "중간에서 만났잖아요. 영리했어요." 〔관용구: meet someone halfway = 서로 양보해서 타협하다〕
+    닐: "중간에서 만났잖아요. 영리했어요." 〔관용구: meet someone halfway = 서로 양보해서 타협하다〕
 
 116. TOM: "I split the difference. Eight thousand, give or take."
     톰: "차액을 반씩 나눴죠. 8천 안팎이에요." 〔관용구: split the difference = 차이를 반반으로 나누다〕
 
 117. HANDLER: "And the dinner?"
-    안내자: "그리고 만찬은요?"
+    닐: "그리고 만찬은요?"
 
 118. TOM: "He'll relay it. I think we'll get it."
     톰: "전달한다고 했어요. 받을 수 있을 것 같아요."
 
 119. HANDLER: "Why do you think so?"
-    안내자: "왜 그렇게 생각해요?"
+    닐: "왜 그렇게 생각해요?"
 
 120. TOM: "Because the bottom line is that he wants my money more than he fears my questions."
     톰: "핵심은 그가 내 질문이 두려운 것보다 내 돈을 더 원한다는 거예요." 〔관용구: the bottom line = 핵심, 결론〕
 
 121. HANDLER: "That's the bottom line of every deal."
-    안내자: "모든 거래의 핵심이죠."
+    닐: "모든 거래의 핵심이죠."
 
 122. TOM: "I'd add that it was take it or leave it, at the end."
     톰: "끝에는 받아들이든 말든이었다고 덧붙이겠습니다." 〔관용구: take it or leave it = 싫으면 말라는 식의 최후통첩〕
 
 123. HANDLER: "He didn't say that."
-    안내자: "그렇게 말하지 않았어요."
+    닐: "그렇게 말하지 않았어요."
 
 124. TOM: "He didn't have to. It was in the pause."
     톰: "말할 필요 없었죠. 침묵에 들어 있었어요."
 
 125. HANDLER: "You're getting good at pauses."
-    안내자: "침묵이 늘었네요."
+    닐: "침묵이 늘었네요."
 
 126. TOM: "Dr. Nair would be proud."
     톰: "나이르 박사가 자랑스러워하겠네요."
 
 127. HANDLER: "She's listening. She recorded the whole call."
-    안내자: "듣고 있어요. 통화 전체를 녹음했어요."
+    닐: "듣고 있어요. 통화 전체를 녹음했어요."
 
 128. TOM: "Of course she did."
     톰: "당연히 그랬겠죠."
 
 129. HANDLER: "Her only note is: 'Too many commas.'"
-    안내자: "그녀의 메모는 이거 하나예요. '쉼표가 너무 많다'."
+    닐: "그녀의 메모는 이거 하나예요. '쉼표가 너무 많다'."
 
 130. TOM: "I'm a man of many commas."
     톰: "저는 쉼표가 많은 사람이죠."
 
 131. HANDLER: "Tom. One thing bothers me."
-    안내자: "톰. 하나 걸리는 게 있어요."
+    닐: "톰. 하나 걸리는 게 있어요."
 
 132. TOM: "What?"
     톰: "뭐죠?"
 
 133. HANDLER: "He said 'my employer.' He didn't say 'Mr. Sorel.'"
-    안내자: "'고용주'라고 했지 '소렐 씨'라고는 안 했어요."
+    닐: "'고용주'라고 했지 '소렐 씨'라고는 안 했어요."
 
 134. TOM: "He did, once. I asked, and he said Sorel doesn't speak on the phone."
     톰: "한 번은 했어요. 제가 묻자 소렐은 전화를 안 받는다고 했죠."
 
 135. HANDLER: "Doesn't. Not 'won't.'"
-    안내자: "'못 한다'고요. '안 한다'가 아니라."
+    닐: "'못 한다'고요. '안 한다'가 아니라."
 
 136. TOM: "That's a very small difference."
     톰: "아주 작은 차이군요."
 
 137. HANDLER: "Small differences are our trade."
-    안내자: "작은 차이가 우리 일이에요."
+    닐: "작은 차이가 우리 일이에요."
 
 138. TOM: "Then I'll sleep on it."
     톰: "그럼 하룻밤 생각해 보죠."
 
 139. HANDLER: "Sleep on a plane. We leave in twelve hours."
-    안내자: "비행기에서 자세요. 12시간 뒤에 떠나요."
+    닐: "비행기에서 자세요. 12시간 뒤에 떠나요."
 
 140. TOM: "Twelve hours is plenty of time to worry."
     톰: "12시간이면 걱정하기에 충분하네요."
 
 141. HANDLER: "It's a short time to pack, though."
-    안내자: "짐 싸기엔 짧은 시간이에요."
+    닐: "짐 싸기엔 짧은 시간이에요."
 
 142. TOM: "I have two shirts."
     톰: "셔츠가 두 장 있어요."
 
 143. HANDLER: "Harcourt has twelve. They're in the wardrobe."
-    안내자: "하코트는 열두 장 있어요. 옷장에 있어요."
+    닐: "하코트는 열두 장 있어요. 옷장에 있어요."
 
 144. TOM: "Twelve shirts for four days."
     톰: "나흘에 열두 장이라니."
 
 145. HANDLER: "A man who negotiates well should dress better."
-    안내자: "협상 잘하는 사람은 옷도 잘 입어야죠."
+    닐: "협상 잘하는 사람은 옷도 잘 입어야죠."
 
 146. TOM: "I'll wear them all at once."
     톰: "한꺼번에 다 입겠습니다."
 
 147. HANDLER: "Don't. You'll look like a layered cake."
-    안내자: "그러지 마세요. 층층 케이크처럼 보여요."
+    닐: "그러지 마세요. 층층 케이크처럼 보여요."
 
 148. TOM: "A very expensive layered cake."
     톰: "아주 비싼 층층 케이크죠."
 
 149. HANDLER: "Go home, Tom. Get some rest."
-    안내자: "집에 가요, 톰. 좀 쉬어요."
+    닐: "집에 가요, 톰. 좀 쉬어요."
 
 150. TOM: "I'll try. Good night, Nell."
     톰: "그럴게요. 잘 자요, 닐."

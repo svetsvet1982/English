@@ -23,7 +23,7 @@
     브란트: "토머스! 오셨군요. 이분이 그 가이드겠죠."
 
 002. HANDLER: "Nell Carver. I'm not a guide tonight. I'm his agent."
-    안내자: "닐 카버예요. 오늘 밤은 가이드가 아니라 이분의 에이전트입니다."
+    닐: "닐 카버예요. 오늘 밤은 가이드가 아니라 이분의 에이전트입니다."
 
 003. SUSPECT: "A potter with an agent. How grand."
     브란트: "에이전트를 둔 도예가라니. 대단하군요."
@@ -32,7 +32,7 @@
     톰: "아주 비쌉니다. 감당이 안 돼요."
 
 005. HANDLER: "He's lying. He pays me in cups."
-    안내자: "거짓말이에요. 저한테 컵으로 지불해요."
+    닐: "거짓말이에요. 저한테 컵으로 지불해요."
 
 006. SUSPECT: "What a charming arrangement. Champagne?"
     브란트: "매력적인 거래군요. 샴페인 드시겠습니까?"
@@ -47,7 +47,7 @@
     톰: "그럼 거의 허락된 셈이군요."
 
 010. HANDLER: "He'll have water."
-    안내자: "이분은 물을 드실 거예요."
+    닐: "이분은 물을 드실 거예요."
 
 011. SUSPECT: "Water! In Venice? It's a crime."
     브란트: "물이라니! 베네치아에서요? 범죄입니다."
@@ -92,37 +92,37 @@
     톰: "10월 베네치아는 늘 끔찍하죠."
 
 025. HANDLER: "That's why we love it."
-    안내자: "그래서 좋아해요."
+    닐: "그래서 좋아해요."
 
 026. BANKER: "Ms. Carver, are you from London?"
     은행가: "카버 씨, 런던 출신입니까?"
 
 027. HANDLER: "I don't know. I travel too much to say."
-    안내자: "모르겠어요. 너무 많이 돌아다녀서 말할 수 없네요."
+    닐: "모르겠어요. 너무 많이 돌아다녀서 말할 수 없네요."
 
 028. BANKER: "That's the most honest answer I've had all week."
     은행가: "이번 주에 들은 가장 정직한 대답입니다."
 
 029. HANDLER: "I'm very honest about my dishonesty."
-    안내자: "저는 제 부정직함에 대해 아주 정직해요."
+    닐: "저는 제 부정직함에 대해 아주 정직해요."
 
 030. BANKER: "Do you work only with potters?"
     은행가: "도예가하고만 일하십니까?"
 
 031. HANDLER: "It's private. But no, I also represent a goldsmith."
-    안내자: "사적인 일이에요. 하지만 아니에요, 금세공사도 대리해요."
+    닐: "사적인 일이에요. 하지만 아니에요, 금세공사도 대리해요."
 
 032. BANKER: "A goldsmith! Even better."
     은행가: "금세공사라니! 더 좋군요."
 
 033. HANDLER: "He's very dull. But he pays in gold."
-    안내자: "아주 지루한 사람이지만 금으로 지불해요."
+    닐: "아주 지루한 사람이지만 금으로 지불해요."
 
 034. TOM: "Nell, I thought you were paid in cups."
     톰: "닐, 컵으로 받는다고 생각했는데요."
 
 035. HANDLER: "That's you, darling. The goldsmith is different."
-    안내자: "그건 당신이죠, 자기. 금세공사는 달라요."
+    닐: "그건 당신이죠, 자기. 금세공사는 달라요."
 
 036. TOM: "I see. I'll say nothing."
     톰: "알겠어요. 아무 말도 안 하겠습니다."
@@ -223,13 +223,13 @@
     톰: "가지세요. 싸구려입니다."
 
 068. HANDLER: "Julian, you were telling me about Geneva."
-    안내자: "줄리안, 제네바 이야기를 하던 중이었어요."
+    닐: "줄리안, 제네바 이야기를 하던 중이었어요."
 
 069. BANKER: "Was I? Yes. A very quiet city. Nobody asks questions."
     은행가: "그랬나요? 네. 아주 조용한 도시죠. 아무도 질문하지 않습니다."
 
 070. HANDLER: "That sounds like a lie."
-    안내자: "거짓말처럼 들리는데요."
+    닐: "거짓말처럼 들리는데요."
 
 071. BANKER: "It's a half-truth. Which in Geneva is the same as a fact."
     은행가: "반쪽짜리 진실입니다. 제네바에선 사실과 같은 거죠."
@@ -294,37 +294,37 @@
     은행가: "아주 날카로운 날이 선 대화죠."
 
 091. HANDLER: "Gentlemen, it's not for me to say, but my client is tired."
-    안내자: "신사분들, 제가 나설 일은 아니지만 제 고객이 피곤해해요."
+    닐: "신사분들, 제가 나설 일은 아니지만 제 고객이 피곤해해요."
 
 092. SUSPECT: "Your client has been tired since the airport."
     브란트: "고객님은 공항에서부터 피곤하셨죠."
 
 093. HANDLER: "He's been tired since 1998."
-    안내자: "1998년부터 피곤했어요."
+    닐: "1998년부터 피곤했어요."
 
 094. SUSPECT: "How do you know that?"
     브란트: "그걸 어떻게 압니까?"
 
 095. HANDLER: "I represent him. It's in the file."
-    안내자: "제가 대리하니까요. 파일에 있어요."
+    닐: "제가 대리하니까요. 파일에 있어요."
 
 096. SUSPECT: "Which file?"
     브란트: "어느 파일요?"
 
 097. HANDLER: "The one I'm not at liberty to discuss."
-    안내자: "제가 논의할 수 없는 파일이에요."
+    닐: "제가 논의할 수 없는 파일이에요."
 
 098. BANKER: "Ms. Carver, you're very good at this."
     은행가: "카버 씨, 이런 데 아주 능하시군요."
 
 099. HANDLER: "At what?"
-    안내자: "무엇에요?"
+    닐: "무엇에요?"
 
 100. BANKER: "At not telling me anything while sounding as though you've told me everything."
     은행가: "아무것도 말하지 않으면서 전부 말한 것처럼 들리게 하는 데요."
 
 101. HANDLER: "That's called manners."
-    안내자: "그건 예의라고 해요."
+    닐: "그건 예의라고 해요."
 
 102. BANKER: "In Geneva, we call it banking."
     은행가: "제네바에선 은행업이라고 부릅니다."
@@ -413,7 +413,7 @@
     톰: "그렇죠. 하지만 폴가로에 대해선 옳을 수 있습니다."
 
 130. HANDLER: "Thomas. Perhaps you should hold your tongue."
-    안내자: "토머스. 입을 다무는 게 좋겠어요." 〔관용구: hold one's tongue = 입을 다물다〕
+    닐: "토머스. 입을 다무는 게 좋겠어요." 〔관용구: hold one's tongue = 입을 다물다〕
 
 131. TOM: "Perhaps. It's a very sensible tongue. It mostly holds itself."
     톰: "그럴지도요. 아주 분별 있는 혀입니다. 대개 스스로 다물죠."
@@ -422,13 +422,13 @@
     은행가: "카버 씨, 한마디 해도 되겠습니까?"
 
 133. HANDLER: "Please."
-    안내자: "그러세요."
+    닐: "그러세요."
 
 134. BANKER: "I'd like you both to keep it under your hat, but I think there's a problem at my bank."
     은행가: "두 분 모두 비밀로 해 주셨으면 하는데, 제 은행에 문제가 있는 것 같습니다." 〔관용구: keep it under one's hat = 비밀로 하다〕
 
 135. HANDLER: "A problem?"
-    안내자: "문제요?"
+    닐: "문제요?"
 
 136. BANKER: "A small one. A signature that looks like mine, but isn't."
     은행가: "작은 문제요. 제 것처럼 보이지만 제 것이 아닌 서명입니다."
@@ -440,13 +440,13 @@
     은행가: "클라우스가 뷔페로 가는 중이고, 두 분은 이번 주 처음으로 제게 돈에 대해 묻지 않은 분들이라서요."
 
 139. HANDLER: "That's because we know where it goes."
-    안내자: "돈이 어디로 가는지 알아서죠."
+    닐: "돈이 어디로 가는지 알아서죠."
 
 140. BANKER: "Do you?"
     은행가: "아십니까?"
 
 141. HANDLER: "Mum's the word."
-    안내자: "말하지 않는 게 좋겠죠."
+    닐: "말하지 않는 게 좋겠죠."
 
 142. BANKER: "I shall say nothing."
     은행가: "아무 말도 하지 않겠습니다."
@@ -464,7 +464,7 @@
     은행가: "거기 삽니다. 집세가 절약되죠."
 
 147. HANDLER: "That's a very bad habit."
-    안내자: "아주 나쁜 습관이네요."
+    닐: "아주 나쁜 습관이네요."
 
 148. BANKER: "The worst. I've been meaning to move for years."
     은행가: "최악이죠. 수년째 이사하려고 마음먹고 있습니다."

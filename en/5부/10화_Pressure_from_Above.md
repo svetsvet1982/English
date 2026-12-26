@@ -23,7 +23,7 @@
     국장: "좋은 저녁입니다. 두 사람 다 앉아요."
 
 002. HANDLER: "Chief. We didn't expect you."
-    안내자: "국장님. 오실 줄 몰랐습니다."
+    닐: "국장님. 오실 줄 몰랐습니다."
 
 003. CHIEF: "I didn't expect to come."
     국장: "나도 올 줄 몰랐어요."
@@ -35,13 +35,13 @@
     국장: "직접 말하겠어요. 제네바 사건을 중단해요."
 
 006. HANDLER: "No."
-    안내자: "안 됩니다."
+    닐: "안 됩니다."
 
 007. CHIEF: "Nell, listen."
     국장: "닐, 들어요."
 
 008. HANDLER: "I can't."
-    안내자: "그럴 수 없습니다."
+    닐: "그럴 수 없습니다."
 
 009. CHIEF: "It's an order."
     국장: "명령입니다."
@@ -59,7 +59,7 @@
     국장: "충분히 높아요."
 
 014. HANDLER: "Why do they want it stopped?"
-    안내자: "왜 중단하길 원하죠?"
+    닐: "왜 중단하길 원하죠?"
 
 015. CHIEF: "They say it's too sensitive."
     국장: "너무 민감하다고 해요."
@@ -71,7 +71,7 @@
     국장: "정부에게요."
 
 018. HANDLER: "Or for one man in it."
-    안내자: "혹은 그 안의 한 사람에게요."
+    닐: "혹은 그 안의 한 사람에게요."
 
 019. CHIEF: "I won't answer that."
     국장: "그건 대답하지 않겠습니다."
@@ -89,7 +89,7 @@
     국장: "내가 부탁하니까요."
 
 024. HANDLER: "That's not a reason."
-    안내자: "그건 이유가 아닙니다."
+    닐: "그건 이유가 아닙니다."
 
 025. CHIEF: "It's the only one I have."
     국장: "내가 가진 유일한 이유예요."
@@ -101,7 +101,7 @@
     국장: "알아요."
 
 028. HANDLER: "Chief, sit. You look tired."
-    안내자: "국장님, 앉으세요. 피곤해 보이십니다."
+    닐: "국장님, 앉으세요. 피곤해 보이십니다."
 
 029. CHIEF: "I am tired."
     국장: "피곤해요."
@@ -119,13 +119,13 @@
     국장: "그래도 마시겠어요."
 
 034. HANDLER: "Chief, who called you?"
-    안내자: "국장님, 누가 전화했습니까?"
+    닐: "국장님, 누가 전화했습니까?"
 
 035. CHIEF: "The Permanent Secretary."
     국장: "사무차관이요."
 
 036. HANDLER: "At what time?"
-    안내자: "몇 시에요?"
+    닐: "몇 시에요?"
 
 037. CHIEF: "Nine. And again at ten."
     국장: "9시요. 그리고 10시에 또요."
@@ -136,7 +136,7 @@
     국장: "솔직히 말해야겠어요. 제네바 사건은 오늘 밤부로 종결입니다."
 
 039. HANDLER: "That's out of the question."
-    안내자: "있을 수 없는 일입니다."
+    닐: "있을 수 없는 일입니다."
 
 040. CHIEF: "You have to understand my position."
     국장: "내 입장을 이해해야 해요."
@@ -148,7 +148,7 @@
     국장: "이유를 설명하죠. 그 재단은 재무위원회 위원이 이끌고 있어요."
 
 043. HANDLER: "We know. Sir Gerald."
-    안내자: "압니다. 제럴드 경이죠."
+    닐: "압니다. 제럴드 경이죠."
 
 044. CHIEF: "Then you know that he can destroy the Agency's budget in a single hearing."
     국장: "그럼 그가 청문회 한 번으로 기관 예산을 무너뜨릴 수 있다는 것도 알겠군요."
@@ -160,7 +160,7 @@
     국장: "비용이 너무 높아서 멈추는 겁니다."
 
 047. HANDLER: "Whose cost?"
-    안내자: "누구의 비용입니까?"
+    닐: "누구의 비용입니까?"
 
 048. CHIEF: "Everyone's. Mine, yours, the Agency's."
     국장: "모두의 것이에요. 나의, 당신들의, 기관의."
@@ -178,7 +178,7 @@
     국장: "당신을 믿었죠. 나는 만난 적도 없어요."
 
 053. HANDLER: "That doesn't make it easier."
-    안내자: "그렇다고 쉬워지지 않습니다."
+    닐: "그렇다고 쉬워지지 않습니다."
 
 054. CHIEF: "No. It makes it simpler."
     국장: "아니, 더 단순해지죠."
@@ -190,19 +190,19 @@
     국장: "두 시간 동안 그 생각밖에 안 했어요."
 
 057. HANDLER: "Then let me ask you a simple question."
-    안내자: "그럼 간단한 질문을 하나 드리죠."
+    닐: "그럼 간단한 질문을 하나 드리죠."
 
 058. CHIEF: "Go ahead."
     국장: "해 봐요."
 
 059. HANDLER: "If a junior officer came to you with this file, what would you tell him?"
-    안내자: "신입 요원이 이 파일을 들고 오면 뭐라고 하시겠습니까?"
+    닐: "신입 요원이 이 파일을 들고 오면 뭐라고 하시겠습니까?"
 
 060. CHIEF: "That's not a fair question."
     국장: "공정한 질문이 아니군요."
 
 061. HANDLER: "It's the only fair one."
-    안내자: "유일하게 공정한 질문입니다."
+    닐: "유일하게 공정한 질문입니다."
 
 062. CHIEF: "I would tell him to follow the evidence."
     국장: "증거를 따르라고 하겠죠."
@@ -214,7 +214,7 @@
     국장: "그럴 수 없어요. 공식적으로는요."
 
 065. HANDLER: "Then unofficially."
-    안내자: "그럼 비공식적으로요."
+    닐: "그럼 비공식적으로요."
 
 066. CHIEF: "There's no such thing in my position."
     국장: "내 지위에는 그런 게 없어요."
@@ -232,7 +232,7 @@
     국장: "젊었으니까요."
 
 071. HANDLER: "And braver?"
-    안내자: "더 용감했고요?"
+    닐: "더 용감했고요?"
 
 072. CHIEF: "Perhaps. Perhaps just more foolish."
     국장: "아마도. 아니면 더 어리석었거나요."
@@ -252,25 +252,25 @@
     국장: "이브닝 쿠리어와 제네바 경찰과의 모든 접촉을 중단할 것을 요구해야겠습니다."
 
 077. HANDLER: "With respect, Chief, I am bound to decline."
-    안내자: "국장님, 죄송하지만 거절할 수밖에 없습니다."
+    닐: "국장님, 죄송하지만 거절할 수밖에 없습니다."
 
 078. CHIEF: "On what grounds?"
     국장: "어떤 근거에서죠?"
 
 079. HANDLER: "On the grounds that I have given my word to a witness."
-    안내자: "증인에게 약속을 했다는 근거에서입니다."
+    닐: "증인에게 약속을 했다는 근거에서입니다."
 
 080. CHIEF: "A promise made without authorization is not a promise."
     국장: "허가 없이 한 약속은 약속이 아닙니다."
 
 081. HANDLER: "It is incumbent upon me to keep it nonetheless."
-    안내자: "그래도 지켜야 할 의무가 제게 있습니다."
+    닐: "그래도 지켜야 할 의무가 제게 있습니다."
 
 082. CHIEF: "Nell, you're being stubborn."
     국장: "닐, 고집을 부리는군요."
 
 083. HANDLER: "I'm being consistent."
-    안내자: "일관된 겁니다."
+    닐: "일관된 겁니다."
 
 084. TOM: "Chief, I urge you to reconsider."
     톰: "국장님, 재고하시길 촉구합니다."
@@ -294,19 +294,19 @@
     톰: "알 수 없죠. 하지만 달리 가정하는 건 어리석습니다."
 
 091. HANDLER: "Chief, think about who benefits if we stop."
-    안내자: "국장님, 우리가 멈추면 누가 이득을 보는지 생각해 보세요."
+    닐: "국장님, 우리가 멈추면 누가 이득을 보는지 생각해 보세요."
 
 092. CHIEF: "The Permanent Secretary. The Trust. Sir Gerald."
     국장: "사무차관, 재단, 제럴드 경이요."
 
 093. HANDLER: "And whoever killed Mr. Merrow."
-    안내자: "그리고 머로 씨를 죽인 사람이요."
+    닐: "그리고 머로 씨를 죽인 사람이요."
 
 094. CHIEF: "That is a grave accusation."
     국장: "중대한 비난이군요."
 
 095. HANDLER: "It is a grave situation."
-    안내자: "중대한 상황입니다."
+    닐: "중대한 상황입니다."
 
 096. CHIEF: "Do you have evidence?"
     국장: "증거가 있습니까?"
@@ -336,19 +336,19 @@
     국장: "징계 청문회에서는 아닙니다."
 
 105. HANDLER: "Then we'll have a hearing."
-    안내자: "그럼 청문회를 하죠."
+    닐: "그럼 청문회를 하죠."
 
 106. CHIEF: "You'd risk your career for this?"
     국장: "이 일로 경력을 걸겠습니까?"
 
 107. HANDLER: "We've risked more for less."
-    안내자: "더 적은 것으로 더 많은 걸 걸었습니다."
+    닐: "더 적은 것으로 더 많은 걸 걸었습니다."
 
 108. CHIEF: "Marseille."
     국장: "마르세유."
 
 109. HANDLER: "Marseille."
-    안내자: "마르세유요."
+    닐: "마르세유요."
 
 110. CHIEF: "A thin result."
     국장: "빈약한 성과였죠."
@@ -365,7 +365,7 @@
     국장: "배를 흔드는 걸로 비쳐서는 안 돼요." 〔관용구: rock the boat = 평온한 상태를 흔들어 문제를 일으키다〕
 
 114. HANDLER: "Then don't be seen. Be heard."
-    안내자: "그럼 눈에 띄지 말고 말씀하세요."
+    닐: "그럼 눈에 띄지 말고 말씀하세요."
 
 115. CHIEF: "You ask me to toe the line for you and break it for the Agency."
     국장: "나더러 당신들 편에선 선을 지키고 기관에는 선을 어기라는군요." 〔관용구: toe the line = 규칙이나 방침을 따르다〕
@@ -377,7 +377,7 @@
     국장: "30년간 고수했어요. 녹슬었죠."
 
 118. HANDLER: "Rust can be sanded."
-    안내자: "녹은 갈아 낼 수 있습니다."
+    닐: "녹은 갈아 낼 수 있습니다."
 
 119. CHIEF: "The Permanent Secretary said he could pull the plug on the entire Geneva liaison."
     국장: "사무차관이 제네바 연락 체계 전체의 전원을 뽑을 수 있다고 했어요." 〔관용구: pull the plug = 지원을 끊어 중단시키다〕
@@ -395,7 +395,7 @@
     국장: "그건... 짜증 날 정도로 논리적이군요."
 
 124. HANDLER: "Chief, you call the shots here."
-    안내자: "국장님, 여기선 국장님이 결정권자입니다." 〔관용구: call the shots = 결정권을 쥐다〕
+    닐: "국장님, 여기선 국장님이 결정권자입니다." 〔관용구: call the shots = 결정권을 쥐다〕
 
 125. CHIEF: "Not tonight. Tonight I'm a messenger."
     국장: "오늘 밤은 아니에요. 오늘 밤은 전령이죠."
@@ -407,7 +407,7 @@
     국장: "그렇게 경력이 끝나죠."
 
 128. HANDLER: "Or how they're remembered."
-    안내자: "아니면 그렇게 기억되죠."
+    닐: "아니면 그렇게 기억되죠."
 
 129. CHIEF: "I'd rather be remembered for an Agency that still has a budget."
     국장: "예산이 남아 있는 기관으로 기억되고 싶어요."
@@ -425,13 +425,13 @@
     국장: "둘 다 사실일 수 있죠."
 
 134. HANDLER: "That's my line."
-    안내자: "그건 제 대사입니다."
+    닐: "그건 제 대사입니다."
 
 135. CHIEF: "I've borrowed it. I hope you don't mind."
     국장: "빌렸어요. 괜찮길 바랍니다."
 
 136. HANDLER: "Not at all."
-    안내자: "전혀요."
+    닐: "전혀요."
 
 137. CHIEF: "Very well. Thirty-six hours."
     국장: "좋아요. 36시간입니다."
@@ -443,7 +443,7 @@
     국장: "토요일 정오까지는 제네바에 대해 아무것도 못 들은 겁니다."
 
 140. HANDLER: "Is that an order?"
-    안내자: "명령입니까?"
+    닐: "명령입니까?"
 
 141. CHIEF: "It is a deafness. It will pass."
     국장: "난청입니다. 곧 지나갈 거예요."
@@ -455,13 +455,13 @@
     국장: "감사하지 말고 성공해요. 아니면 다시 다 들릴 겁니다."
 
 144. HANDLER: "We'll succeed."
-    안내자: "성공하겠습니다."
+    닐: "성공하겠습니다."
 
 145. CHIEF: "Nell, one more thing. Be careful of Whitcombe's friends."
     국장: "닐, 하나 더요. 휘트콤의 친구들을 조심해요."
 
 146. HANDLER: "Which ones?"
-    안내자: "어느 쪽요?"
+    닐: "어느 쪽요?"
 
 147. CHIEF: "The ones who don't look like friends."
     국장: "친구처럼 안 보이는 쪽요."
@@ -473,7 +473,7 @@
     국장: "안녕히. 차를 마셔요. 끔찍하지만 차는 차니까요."
 
 150. HANDLER: "Good night, Chief."
-    안내자: "안녕히 가십시오, 국장님."
+    닐: "안녕히 가십시오, 국장님."
 
 ---
 

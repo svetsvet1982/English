@@ -7,7 +7,7 @@
 > - 기능·태그: 자금 흐름 추적 보고 · T9(간접화법·보고) + T2(과거 서술)
 > - 도메인: 조사 보고
 > - 배경: 마르세유 안전가옥 거실(금요일 아침), 런던과의 화상 통화
-> - 등장인물: ANALYST(분석관 나이르 박사, 화면) · HANDLER(안내자 닐 카버) · TOM(톰 엘러리) · CONTACT(마르셀 뒤발)
+> - 등장인물: ANALYST(분석관 나이르 박사, 화면) · HANDLER(닐 카버) · TOM(톰 엘러리) · CONTACT(마르셀 뒤발)
 > - 층 배분: B37 M38 A37 C38 = 150턴 (기초 001–037 · 중간 038–075 · 고급 076–112 · 도전 113–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표, Mr./Ms./Dr.에 마침표 있음
 > - 말투: ANALYST 수치·날짜 중심 보고체, 가끔 건조한 농담. 나머지는 질문으로 확인
@@ -23,7 +23,7 @@
     분석관: "좋은 아침이에요. 제가 보이나요?"
 
 002. HANDLER: "Yes. You're a little blurry."
-    안내자: "네. 조금 흐려요."
+    닐: "네. 조금 흐려요."
 
 003. ANALYST: "That's the connection. Not my face."
     분석관: "연결 때문이에요. 제 얼굴이 아니라."
@@ -41,7 +41,7 @@
     분석관: "아주 긴 흔적이었어요."
 
 008. HANDLER: "What did you find?"
-    안내자: "뭘 찾았어요?"
+    닐: "뭘 찾았어요?"
 
 009. ANALYST: "The money went through three accounts."
     분석관: "돈은 세 계좌를 거쳤어요."
@@ -62,7 +62,7 @@
     마르셀: "제가 그렇게 말했잖아요."
 
 015. HANDLER: "Marcel, listen."
-    안내자: "마르셀, 들어요."
+    닐: "마르셀, 들어요."
 
 016. ANALYST: "In January, a payment left Marseille."
     분석관: "1월에 지급이 마르세유를 떠났어요."
@@ -74,7 +74,7 @@
     분석관: "4만 유로요. 저지로 갔어요."
 
 019. HANDLER: "Then?"
-    안내자: "그다음은요?"
+    닐: "그다음은요?"
 
 020. ANALYST: "Three days later, it moved to Cyprus."
     분석관: "사흘 뒤 키프로스로 옮겨졌어요."
@@ -98,7 +98,7 @@
     분석관: "아직 말할 수 없어요. 은행이 아주 신중해요."
 
 027. HANDLER: "Is it the same account every month?"
-    안내자: "매달 같은 계좌예요?"
+    닐: "매달 같은 계좌예요?"
 
 028. ANALYST: "Yes. I checked eleven months."
     분석관: "네. 11개월을 확인했어요."
@@ -116,7 +116,7 @@
     분석관: "그래서 당신은 분석관이 아니에요."
 
 033. HANDLER: "Did you find anything else?"
-    안내자: "다른 건 없었어요?"
+    닐: "다른 건 없었어요?"
 
 034. ANALYST: "One thing. A name."
     분석관: "하나요. 이름이에요."
@@ -128,7 +128,7 @@
     분석관: "아뇨. 소렐이 아니에요. 잠시 후에 말할게요."
 
 037. HANDLER: "We're listening."
-    안내자: "듣고 있어요."
+    닐: "듣고 있어요."
 
 #### 층 M · 중간 (038–075) — 낭독하지 않음
 
@@ -142,7 +142,7 @@
     분석관: "저지의 변호사요. 익명을 원하는 의뢰인을 대리했다고 말했어요."
 
 041. HANDLER: "Convenient."
-    안내자: "편리하군요."
+    닐: "편리하군요."
 
 042. ANALYST: "Very. He told our colleague that he'd never met the client."
     분석관: "아주요. 동료에게 의뢰인을 만난 적이 없다고 말했어요."
@@ -166,7 +166,7 @@
     분석관: "10분 뒤 전화한다고 했고 했어요. 드문 일이에요."
 
 049. HANDLER: "He's a punctual man."
-    안내자: "시간을 잘 지키는 사람이군요."
+    닐: "시간을 잘 지키는 사람이군요."
 
 050. ANALYST: "Punctual men report to someone."
     분석관: "시간을 잘 지키는 사람은 누군가에게 보고해요."
@@ -178,7 +178,7 @@
     분석관: "세 번째 계좌가 알려 줄 수도 있어요."
 
 053. HANDLER: "What did you learn about the Geneva bank?"
-    안내자: "제네바 은행에 대해서는 뭘 알아냈어요?"
+    닐: "제네바 은행에 대해서는 뭘 알아냈어요?"
 
 054. ANALYST: "It's an old private bank, founded in 1870. They told our agent that they couldn't discuss clients."
     분석관: "1870년에 설립된 오래된 사설 은행이에요. 우리 요원에게 고객 얘기는 할 수 없다고 했어요."
@@ -190,7 +190,7 @@
     분석관: "하지만 신입 직원이 계좌를 연 사람이 여자라고 언급했어요."
 
 057. HANDLER: "A woman?"
-    안내자: "여자요?"
+    닐: "여자요?"
 
 058. ANALYST: "He said she was elegant, with a French accent. That's all he remembered."
     분석관: "우아하고 프랑스 억양이 있었다고 했어요. 기억하는 건 그게 전부였죠."
@@ -208,7 +208,7 @@
     분석관: "남자와 함께 와서 그 남자는 밖에서 기다렸다고요. 그게 다예요."
 
 063. HANDLER: "Did he say what the man looked like?"
-    안내자: "남자가 어떻게 생겼는지 말했어요?"
+    닐: "남자가 어떻게 생겼는지 말했어요?"
 
 064. ANALYST: "He said he was tall and wore a gray coat."
     분석관: "키가 크고 회색 코트를 입었다고 했어요."
@@ -217,7 +217,7 @@
     톰: "회색 코트."
 
 066. HANDLER: "The man from Venice."
-    안내자: "베네치아의 그 남자."
+    닐: "베네치아의 그 남자."
 
 067. ANALYST: "Possibly. It's a very common coat."
     분석관: "그럴 수도 있어요. 아주 흔한 코트예요."
@@ -238,7 +238,7 @@
     톰: "못 봤어요."
 
 073. HANDLER: "You were busy counting in French."
-    안내자: "프랑스어로 세느라 바빴잖아요."
+    닐: "프랑스어로 세느라 바빴잖아요."
 
 074. TOM: "I was very busy."
     톰: "아주 바빴죠."
@@ -258,7 +258,7 @@
     분석관: "급여가 아니라 자문료라고 우리에게 보고됐어요."
 
 079. HANDLER: "Consultancy for what?"
-    안내자: "무엇에 대한 자문이죠?"
+    닐: "무엇에 대한 자문이죠?"
 
 080. ANALYST: "That isn't stated. The memo uses the phrase 'services rendered.'"
     분석관: "명시돼 있지 않아요. 메모에는 '제공된 용역'이라고만 돼 있어요."
@@ -270,7 +270,7 @@
     분석관: "아니면 은행이죠. 주장에 따르면 지급은 우리의 세 번째 작전이 실패한 다음 달인 3월에 시작됐어요."
 
 083. HANDLER: "That's a very convenient date."
-    안내자: "아주 편리한 날짜군요."
+    닐: "아주 편리한 날짜군요."
 
 084. ANALYST: "It would appear to be more than convenient."
     분석관: "편리한 정도가 아닌 것 같아요."
@@ -282,7 +282,7 @@
     분석관: "실패 뒤에 시작됐고 그 후 모든 실패 뒤에도 이어졌어요."
 
 087. HANDLER: "That's not a coincidence."
-    안내자: "우연이 아니에요."
+    닐: "우연이 아니에요."
 
 088. ANALYST: "It's not a coincidence, in all likelihood. It's a payment for results."
     분석관: "우연이 아닐 가능성이 커요. 결과에 대한 대가예요."
@@ -306,7 +306,7 @@
     분석관: "양방향이고 사흘 지연이 있어요. 심장 박동 같죠."
 
 095. HANDLER: "What does it mean?"
-    안내자: "무슨 뜻이죠?"
+    닐: "무슨 뜻이죠?"
 
 096. ANALYST: "That Sorel is not the origin of the money. It's merely a station on the line."
     분석관: "소렐이 돈의 출처가 아니라는 거예요. 노선의 한 역일 뿐이죠."
@@ -318,7 +318,7 @@
     분석관: "제가 밝혀내지 못한 부분이에요."
 
 099. HANDLER: "Could the name in your notes tell us?"
-    안내자: "메모에 있다던 이름이 알려 줄까요?"
+    닐: "메모에 있다던 이름이 알려 줄까요?"
 
 100. ANALYST: "It's an initial pair. 'H.P.' It appears on three of the transfers."
     분석관: "머리글자 한 쌍이에요. 'H.P.' 세 건의 이체에 나와요."
@@ -336,7 +336,7 @@
     분석관: "일관돼요. 일치한다고까지는 말하지 않겠어요."
 
 105. HANDLER: "Dr. Nair, a question of procedure. Who else has seen this?"
-    안내자: "나이르 박사, 절차상 질문이에요. 이걸 본 사람이 또 누구죠?"
+    닐: "나이르 박사, 절차상 질문이에요. 이걸 본 사람이 또 누구죠?"
 
 106. ANALYST: "Nobody. I wrote it by hand and burned the notes."
     분석관: "아무도요. 손으로 쓰고 메모는 태웠어요."
@@ -354,7 +354,7 @@
     분석관: "아주 신중해요."
 
 111. HANDLER: "Dr. Nair, I'd ask you to keep this strictly between us."
-    안내자: "나이르 박사, 이건 우리끼리만 아는 걸로 해 주세요."
+    닐: "나이르 박사, 이건 우리끼리만 아는 걸로 해 주세요."
 
 112. ANALYST: "That was my intention all along."
     분석관: "처음부터 그럴 생각이었어요."
@@ -374,7 +374,7 @@
     톰: "나중에 설명할게요."
 
 117. HANDLER: "So the money trail leads to a bank, and the bank leads to H.P."
-    안내자: "그러니까 자금 흔적은 은행으로 이어지고 은행은 H.P.로 이어지는군요."
+    닐: "그러니까 자금 흔적은 은행으로 이어지고 은행은 H.P.로 이어지는군요."
 
 118. ANALYST: "In theory. But I'm only following the paper trail. Paper doesn't talk."
     분석관: "이론상으로요. 하지만 서류 흔적만 따라가는 거예요. 서류는 말을 안 해요." 〔관용구: paper trail = 서류로 남은 기록의 흔적〕
@@ -383,13 +383,13 @@
     톰: "그럼 말하는 사람이 필요하군요."
 
 120. HANDLER: "That's what tonight's dinner is for."
-    안내자: "오늘 밤 저녁 식사가 그 때문이에요."
+    닐: "오늘 밤 저녁 식사가 그 때문이에요."
 
 121. CONTACT: "To get someone to talk. I'm good at that."
     마르셀: "누군가 말하게 만드는 거죠. 그건 잘해요."
 
 122. HANDLER: "You get people to talk. You don't get them to say anything useful."
-    안내자: "사람들을 말하게 하죠. 쓸모 있는 말은 못 하게 하고요."
+    닐: "사람들을 말하게 하죠. 쓸모 있는 말은 못 하게 하고요."
 
 123. CONTACT: "That's the first step."
     마르셀: "그게 첫걸음이에요."
@@ -404,13 +404,13 @@
     분석관: "말 못 해요. 빙산은 대부분 물속에 있죠."
 
 127. HANDLER: "Then we'll have to dive."
-    안내자: "그럼 잠수해야겠네요."
+    닐: "그럼 잠수해야겠네요."
 
 128. CONTACT: "I'm not a good swimmer."
     마르셀: "저는 수영을 못해요."
 
 129. HANDLER: "We know. You've told us eight times."
-    안내자: "알아요. 여덟 번 말했어요."
+    닐: "알아요. 여덟 번 말했어요."
 
 130. CONTACT: "Nine, with this one."
     마르셀: "이번 포함해서 아홉 번요."
@@ -428,13 +428,13 @@
     톰: "그럼 웃지 않을게요."
 
 135. HANDLER: "Dr. Nair, one last thing. If we hit a dead end tonight, what do we do?"
-    안내자: "나이르 박사, 마지막이에요. 오늘 밤 막다른 길에 부딪히면 어떻게 하죠?" 〔관용구: hit a dead end = 막다른 길에 다다르다〕
+    닐: "나이르 박사, 마지막이에요. 오늘 밤 막다른 길에 부딪히면 어떻게 하죠?" 〔관용구: hit a dead end = 막다른 길에 다다르다〕
 
 136. ANALYST: "We call it a day, and we try again on Monday."
     분석관: "오늘은 접고 월요일에 다시 해 보죠." 〔관용구: call it a day = 그날 일을 마무리하다〕
 
 137. HANDLER: "That's what I wanted to hear."
-    안내자: "그 말을 듣고 싶었어요."
+    닐: "그 말을 듣고 싶었어요."
 
 138. ANALYST: "I do have one more fact. Every payment was made on the last Friday of the month, except one."
     분석관: "사실이 하나 더 있어요. 모든 지급은 매달 마지막 금요일이었어요, 하나만 빼고요."
@@ -455,7 +455,7 @@
     톰: "지난봄. 맞아떨어지네요."
 
 144. HANDLER: "You said it was a payment for results."
-    안내자: "결과에 대한 대가라고 했잖아요."
+    닐: "결과에 대한 대가라고 했잖아요."
 
 145. ANALYST: "I did. And Mr. Fenwick was a result."
     분석관: "그랬죠. 그리고 펜윅 씨도 결과였어요."
@@ -467,7 +467,7 @@
     분석관: "아주 정확해요. 미안해요."
 
 148. HANDLER: "Thank you, Dr. Nair. We'll call you after the dinner."
-    안내자: "고마워요, 나이르 박사. 저녁 식사 뒤에 전화할게요."
+    닐: "고마워요, 나이르 박사. 저녁 식사 뒤에 전화할게요."
 
 149. ANALYST: "I'll be here. With tea."
     분석관: "여기 있을게요. 차와 함께요."

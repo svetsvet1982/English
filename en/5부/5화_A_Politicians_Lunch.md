@@ -26,7 +26,7 @@
     톰: "고맙습니다."
 
 003. HANDLER: "Smile. Relax your shoulders."
-    안내자: "웃어요. 어깨 힘 빼요."
+    닐: "웃어요. 어깨 힘 빼요."
 
 004. WHITCOMBE: "Mr. Harcourt! Welcome. Sit down."
     휘트콤: "하코트 씨! 환영합니다. 앉으세요."
@@ -220,7 +220,7 @@
     휘트콤: "날씨. 크리켓. 컵."
 
 067. HANDLER: "He's protecting something. Push gently."
-    안내자: "뭔가 보호하고 있어요. 부드럽게 밀어붙이세요."
+    닐: "뭔가 보호하고 있어요. 부드럽게 밀어붙이세요."
 
 068. TOM: "Sir Gerald, do you know Imogen Hale at the Evening Courier?"
     톰: "제럴드 경, 이브닝 쿠리어의 헤일 씨를 아십니까?"
@@ -309,7 +309,7 @@
     휘트콤: "매력적인 생각이군요."
 
 096. HANDLER: "He's smiling, but his fingers are tapping."
-    안내자: "웃고 있지만 손가락이 두드리고 있어요."
+    닐: "웃고 있지만 손가락이 두드리고 있어요."
 
 097. WHITCOMBE: "Mr. Harcourt, let me offer you a piece of advice, between gentlemen."
     휘트콤: "하코트 씨, 신사끼리 조언 하나 드리죠."
@@ -425,7 +425,7 @@
     휘트콤: "그럼 저만 두 개요."
 
 134. HANDLER: "He's stalling. He wants the conversation to end on his terms."
-    안내자: "시간을 끌어요. 자기 조건으로 대화를 끝내고 싶어 해요."
+    닐: "시간을 끌어요. 자기 조건으로 대화를 끝내고 싶어 해요."
 
 135. TOM: "Sir Gerald, one last question."
     톰: "제럴드 경, 마지막 질문입니다."
@@ -467,13 +467,13 @@
     톰: "기대하겠습니다."
 
 148. HANDLER: "He didn't touch the sole."
-    안내자: "서대기엔 손도 안 댔어요."
+    닐: "서대기엔 손도 안 댔어요."
 
 149. TOM: "He didn't touch the cup, either."
     톰: "컵에도 손을 안 댔어요."
 
 150. HANDLER: "He's afraid of something. Good work."
-    안내자: "뭔가를 두려워해요. 잘했어요."
+    닐: "뭔가를 두려워해요. 잘했어요."
 
 ---
 

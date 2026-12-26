@@ -7,7 +7,7 @@
 > - 기능·태그: 가상 신분 구성하기 · T1(현재·일상) + T2(과거 서술)
 > - 도메인: 신분·배경
 > - 배경: 에든버러 안전가옥 거실(칠판과 지도, 찻주전자)
-> - 등장인물: TOM(톰 엘러리) · HANDLER(안내자 닐 카버) · RUTH(루스, 핌리코 갤러리 전화 담당 요원)
+> - 등장인물: TOM(톰 엘러리) · HANDLER(닐 카버) · RUTH(루스, 핌리코 갤러리 전화 담당 요원)
 > - 층 배분: B37 M38 A37 C38 = 150턴 (기초 001–037 · 중간 038–075 · 고급 076–112 · 도전 113–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표, Mr./Ms.에 마침표 있음
 > - 말투: RUTH는 일부러 지루한 듯한 건조한 말투, HANDLER 짧은 구어, TOM은 점점 하코트처럼 말함
@@ -20,7 +20,7 @@
 #### 층 B · 기초 (001–037) — 낭독하지 않음
 
 001. HANDLER: "Tom, this is Ruth. She answers the phone at your gallery."
-    안내자: "톰, 이쪽은 루스예요. 당신 갤러리에서 전화를 받아요."
+    닐: "톰, 이쪽은 루스예요. 당신 갤러리에서 전화를 받아요."
 
 002. RUTH: "Hello. I'm very bored. It's part of the job."
     루스: "안녕하세요. 저는 아주 지루해해요. 업무의 일부죠."
@@ -35,7 +35,7 @@
     톰: "제가 늘 10시에 옵니까?"
 
 006. HANDLER: "Yes. He always walks, and he never takes a taxi."
-    안내자: "네. 늘 걸어서 오고 택시는 절대 안 타요."
+    닐: "네. 늘 걸어서 오고 택시는 절대 안 타요."
 
 007. TOM: "That's good. I hate taxis."
     톰: "좋네요. 택시는 싫어하거든요."
@@ -47,7 +47,7 @@
     톰: "잠깐만요. 저는 우유를 넣는데요."
 
 010. HANDLER: "Not anymore."
-    안내자: "이제 아니에요."
+    닐: "이제 아니에요."
 
 011. TOM: "Then I'll be a very sad Harcourt."
     톰: "그럼 아주 슬픈 하코트가 되겠군요."
@@ -65,7 +65,7 @@
     톰: "그건 할 수 있어요. 시에는 그렇게 하거든요."
 
 016. HANDLER: "He eats lunch once a week with a client."
-    안내자: "일주일에 한 번 고객과 점심을 먹어요."
+    닐: "일주일에 한 번 고객과 점심을 먹어요."
 
 017. TOM: "Only once a week?"
     톰: "일주일에 한 번뿐이에요?"
@@ -77,7 +77,7 @@
     톰: "저는 긴장하면 웃는데요."
 
 020. HANDLER: "Then don't be nervous."
-    안내자: "그럼 긴장하지 마세요."
+    닐: "그럼 긴장하지 마세요."
 
 021. TOM: "Easy for you to say."
     톰: "말은 쉽죠."
@@ -95,7 +95,7 @@
     톰: "외로운 사람 같군요."
 
 026. HANDLER: "He's a man who likes his own company."
-    안내자: "혼자 있는 걸 좋아하는 사람이에요."
+    닐: "혼자 있는 걸 좋아하는 사람이에요."
 
 027. TOM: "That's what lonely men say."
     톰: "외로운 사람들이 하는 말이죠."
@@ -107,7 +107,7 @@
     톰: "왕조 이름을 딴 고양이라. 아주 좋네요."
 
 030. HANDLER: "Ming is real. Ruth feeds her."
-    안내자: "밍은 진짜예요. 루스가 먹이를 줘요."
+    닐: "밍은 진짜예요. 루스가 먹이를 줘요."
 
 031. RUTH: "She bites. I hope that's not too convenient."
     루스: "물어요. 너무 편리한 설정이 아니면 좋겠네요."
@@ -116,7 +116,7 @@
     톰: "그녀에게는 편리하겠죠."
 
 033. HANDLER: "Where does he buy his shirts?"
-    안내자: "셔츠는 어디서 사죠?"
+    닐: "셔츠는 어디서 사죠?"
 
 034. TOM: "I don't know. A shop with a nice window?"
     톰: "모르겠어요. 진열창이 예쁜 가게요?"
@@ -128,7 +128,7 @@
     톰: "이런. 큰돈이네요."
 
 037. HANDLER: "It's the Agency's money. Enjoy it."
-    안내자: "기관의 돈이에요. 즐기세요."
+    닐: "기관의 돈이에요. 즐기세요."
 
 #### 층 M · 중간 (038–075) — 낭독하지 않음
 
@@ -136,13 +136,13 @@
     톰: "이제 과거를 얘기해 줘요. 하코트는 어디서 자랐죠?"
 
 039. HANDLER: "In Lyon, until he was twelve."
-    안내자: "열두 살까지 리옹에서요."
+    닐: "열두 살까지 리옹에서요."
 
 040. TOM: "Then he moved to England."
     톰: "그럼 영국으로 옮겼군요."
 
 041. HANDLER: "He moved to Surrey, with his father."
-    안내자: "서리로 옮겼어요, 아버지와 함께요."
+    닐: "서리로 옮겼어요, 아버지와 함께요."
 
 042. RUTH: "His father taught French at a boys' school."
     루스: "아버지는 남학교에서 프랑스어를 가르쳤어요."
@@ -151,7 +151,7 @@
     톰: "어머니는 리옹에 남았고요."
 
 044. HANDLER: "She still lives there. He visits at Christmas."
-    안내자: "지금도 거기 살아요. 크리스마스에 찾아가죠."
+    닐: "지금도 거기 살아요. 크리스마스에 찾아가죠."
 
 045. TOM: "Does he call her?"
     톰: "전화는 하나요?"
@@ -163,13 +163,13 @@
     톰: "어머니 이름을 외워야겠군요."
 
 048. HANDLER: "Madeleine. Say it."
-    안내자: "마들렌이에요. 말해 봐요."
+    닐: "마들렌이에요. 말해 봐요."
 
 049. TOM: "Madeleine. Like the cake."
     톰: "마들렌. 케이크처럼요."
 
 050. HANDLER: "Like the woman. She'd hate the cake."
-    안내자: "그 여자처럼요. 케이크는 질색하세요."
+    닐: "그 여자처럼요. 케이크는 질색하세요."
 
 051. TOM: "How did he meet his wife?"
     톰: "아내는 어떻게 만났죠?"
@@ -181,7 +181,7 @@
     톰: "그리고 3년 전에 이혼했고요."
 
 054. HANDLER: "Yes. Her name was Clara. She's in Oxford now."
-    안내자: "맞아요. 이름은 클라라였어요. 지금은 옥스퍼드에 있어요."
+    닐: "맞아요. 이름은 클라라였어요. 지금은 옥스퍼드에 있어요."
 
 055. TOM: "Have they kept in touch?"
     톰: "연락은 하고 지냈나요?"
@@ -193,7 +193,7 @@
     톰: "제가 들은 가장 슬픈 이야기네요."
 
 058. HANDLER: "It's the most believable."
-    안내자: "가장 그럴듯한 이야기죠."
+    닐: "가장 그럴듯한 이야기죠."
 
 059. TOM: "What did he do before the gallery?"
     톰: "갤러리 전에는 뭘 했죠?"
@@ -205,13 +205,13 @@
     톰: "어느 곳이요?"
 
 062. HANDLER: "A small one in Kensington. It closed in 2014."
-    안내자: "켄싱턴의 작은 곳이에요. 2014년에 문 닫았죠."
+    닐: "켄싱턴의 작은 곳이에요. 2014년에 문 닫았죠."
 
 063. TOM: "So nobody can check."
     톰: "그럼 아무도 확인할 수 없겠군요."
 
 064. HANDLER: "Somebody can. But he'd have to work very hard."
-    안내자: "할 수 있죠. 하지만 아주 열심히 해야 할 거예요."
+    닐: "할 수 있죠. 하지만 아주 열심히 해야 할 거예요."
 
 065. TOM: "Has anybody tried?"
     톰: "해 본 사람이 있나요?"
@@ -223,7 +223,7 @@
     톰: "그들은 전문가였죠. 저는 아니고요."
 
 068. HANDLER: "You've been practicing for two days."
-    안내자: "이틀 동안 연습했잖아요."
+    닐: "이틀 동안 연습했잖아요."
 
 069. TOM: "I've been confused for two days."
     톰: "이틀 동안 혼란스러웠던 겁니다."
@@ -235,7 +235,7 @@
     톰: "격려로 받아들이죠."
 
 072. HANDLER: "Let's go through the gallery's history again."
-    안내자: "갤러리의 역사를 다시 짚어 봐요."
+    닐: "갤러리의 역사를 다시 짚어 봐요."
 
 073. TOM: "I'd rather have tea."
     톰: "차를 마시고 싶은데요."
@@ -249,19 +249,19 @@
 #### 층 A · 고급 (076–112) — 낭독하지 않음
 
 076. HANDLER: "Now the part that matters. Tell me about the winters in Lyon."
-    안내자: "이제 중요한 부분이에요. 리옹의 겨울에 대해 말해 봐요."
+    닐: "이제 중요한 부분이에요. 리옹의 겨울에 대해 말해 봐요."
 
 077. TOM: "As a boy, I would often go to my grandmother's apartment after school."
     톰: "어릴 적에는 방과 후에 종종 할머니 아파트에 가곤 했습니다."
 
 078. HANDLER: "Good. And what did she give you there?"
-    안내자: "좋아요. 거기서 뭘 줬죠?"
+    닐: "좋아요. 거기서 뭘 줬죠?"
 
 079. TOM: "Chocolate. She would give me a square after every visit."
     톰: "초콜릿이요. 매번 갈 때마다 한 조각씩 주곤 했죠."
 
 080. HANDLER: "Good. Which chocolate?"
-    안내자: "좋아요. 어떤 초콜릿이죠?"
+    닐: "좋아요. 어떤 초콜릿이죠?"
 
 081. TOM: "The bitter kind. I used to hate it."
     톰: "쓴 종류요. 싫어하곤 했어요."
@@ -279,25 +279,25 @@
     톰: "그때쯤 저는 경매 회사에서 4년째 일하고 있었습니다."
 
 086. HANDLER: "Five. You'd been promoted twice."
-    안내자: "5년이에요. 두 번 승진했었고요."
+    닐: "5년이에요. 두 번 승진했었고요."
 
 087. TOM: "I'd been promoted twice, and I'd been bored for three of those years."
     톰: "두 번 승진했고, 그중 3년은 지루했었습니다."
 
 088. HANDLER: "That's too honest. Change it."
-    안내자: "너무 솔직해요. 바꾸세요."
+    닐: "너무 솔직해요. 바꾸세요."
 
 089. TOM: "I'd been promoted twice, and I'd been very happy."
     톰: "두 번 승진했고, 아주 행복했었습니다."
 
 090. HANDLER: "Nobody believes that."
-    안내자: "아무도 안 믿어요."
+    닐: "아무도 안 믿어요."
 
 091. TOM: "I'd been very happy, mostly."
     톰: "아주 행복했었죠, 대체로요."
 
 092. HANDLER: "Better. 'Mostly' makes it human."
-    안내자: "낫네요. '대체로'가 인간답게 만들어요."
+    닐: "낫네요. '대체로'가 인간답게 만들어요."
 
 093. RUTH: "Mr. Harcourt, a collector is on line two."
     루스: "하코트 씨, 수집가 분이 2번 전화에 계십니다."
@@ -312,19 +312,19 @@
     톰: "오래전 일이고 우리 둘 다 어렸다고 하겠죠."
 
 097. HANDLER: "Good. And if she asked why?"
-    안내자: "좋아요. 그리고 이유를 물으면요?"
+    닐: "좋아요. 그리고 이유를 물으면요?"
 
 098. TOM: "I would change the subject, politely. I'd offer her a glass of something."
     톰: "점잖게 화제를 돌리겠죠. 뭔가 한 잔을 권하고요."
 
 099. HANDLER: "Excellent. A man who changes the subject is a man with a past."
-    안내자: "훌륭해요. 화제를 돌리는 사람은 과거가 있는 사람이죠."
+    닐: "훌륭해요. 화제를 돌리는 사람은 과거가 있는 사람이죠."
 
 100. TOM: "I have a past. I'd rather not use it."
     톰: "저는 과거가 있습니다. 쓰지 않는 편이 좋겠지만요."
 
 101. HANDLER: "That's what Harcourt would say."
-    안내자: "하코트라면 그렇게 말할 거예요."
+    닐: "하코트라면 그렇게 말할 거예요."
 
 102. RUTH: "He would also say he'd had a difficult year."
     루스: "힘든 한 해를 보냈었다고도 말할 거예요."
@@ -333,7 +333,7 @@
     톰: "힘든 한 해를 보냈었고, 얘기하지 않고 싶다고 하겠죠."
 
 104. HANDLER: "Perfect. That's your whole character."
-    안내자: "완벽해요. 그게 당신 캐릭터 전부예요."
+    닐: "완벽해요. 그게 당신 캐릭터 전부예요."
 
 105. TOM: "A man with a bad year and a good shirt."
     톰: "나쁜 한 해와 좋은 셔츠를 가진 사람."
@@ -345,30 +345,30 @@
     톰: "그리고 무는 고양이."
 
 108. HANDLER: "Tom, you're getting good at this."
-    안내자: "톰, 잘하게 되고 있어요."
+    닐: "톰, 잘하게 되고 있어요."
 
 109. TOM: "I'm getting tired of this."
     톰: "지겨워지고 있는 겁니다."
 
 110. HANDLER: "Both can be true."
-    안내자: "둘 다 사실일 수 있죠."
+    닐: "둘 다 사실일 수 있죠."
 
 111. TOM: "That's twice you've said that this week."
     톰: "이번 주에 그 말을 두 번째 하시네요."
 
 112. HANDLER: "It's a good phrase. I'm keeping it."
-    안내자: "좋은 문장이에요. 계속 쓸 거예요."
+    닐: "좋은 문장이에요. 계속 쓸 거예요."
 
 #### 층 C · 도전 (113–150) — 낭독하지 않음
 
 113. HANDLER: "One last rule. Harcourt is a creature of habit."
-    안내자: "마지막 규칙이에요. 하코트는 습관의 동물이에요." 〔관용구: a creature of habit = 늘 하던 대로만 하는 사람〕
+    닐: "마지막 규칙이에요. 하코트는 습관의 동물이에요." 〔관용구: a creature of habit = 늘 하던 대로만 하는 사람〕
 
 114. TOM: "I've always liked a creature of habit. They're easy to follow."
     톰: "저는 늘 습관의 동물이 좋았습니다. 따라가기 쉬우니까요."
 
 115. HANDLER: "That's the idea. It makes you harder to doubt."
-    안내자: "그게 핵심이에요. 의심하기 어려워지거든요."
+    닐: "그게 핵심이에요. 의심하기 어려워지거든요."
 
 116. RUTH: "He also keeps a low profile. He never talks about money."
     루스: "눈에 띄지 않게 지내기도 해요. 돈 얘기는 절대 안 하죠." 〔관용구: keep a low profile = 눈에 띄지 않게 처신하다〕
@@ -383,19 +383,19 @@
     톰: "물론이죠. 저는 쉴 새 없이 말하니까요."
 
 120. HANDLER: "That's why you'll need to practice. From scratch."
-    안내자: "그래서 연습이 필요해요. 처음부터요." 〔관용구: from scratch = 맨 처음부터〕
+    닐: "그래서 연습이 필요해요. 처음부터요." 〔관용구: from scratch = 맨 처음부터〕
 
 121. TOM: "Where do I start?"
     톰: "어디서부터 시작합니까?"
 
 122. HANDLER: "With the walk. Harcourt walks slowly."
-    안내자: "걸음걸이부터요. 하코트는 천천히 걸어요."
+    닐: "걸음걸이부터요. 하코트는 천천히 걸어요."
 
 123. TOM: "I walk slowly. I was in a pottery for eleven years."
     톰: "저도 천천히 걷습니다. 11년을 공방에서 지냈으니까요."
 
 124. HANDLER: "You walk like a man who's lost his keys."
-    안내자: "열쇠를 잃어버린 사람처럼 걸어요."
+    닐: "열쇠를 잃어버린 사람처럼 걸어요."
 
 125. TOM: "I do. Often."
     톰: "그래요. 자주요."
@@ -407,7 +407,7 @@
     톰: "저에게는 낯선 길이군요." 〔관용구: off the beaten track = 흔히 다니지 않는, 낯선 영역〕
 
 128. HANDLER: "So is the whole job. Try it."
-    안내자: "이 일 전체가 그래요. 해 봐요."
+    닐: "이 일 전체가 그래요. 해 봐요."
 
 129. TOM: "Like this?"
     톰: "이렇게요?"
@@ -419,7 +419,7 @@
     톰: "들고 있어요. 아주 무겁네요."
 
 132. HANDLER: "That's what authority feels like."
-    안내자: "권위란 그런 느낌이에요."
+    닐: "권위란 그런 느낌이에요."
 
 133. TOM: "I'll stick with humility, if you don't mind."
     톰: "괜찮으시다면 겸손으로 가겠습니다."
@@ -431,7 +431,7 @@
     톰: "그렇죠. 하지만 깨뜨리지도 않죠."
 
 136. HANDLER: "Walk again."
-    안내자: "다시 걸어 봐요."
+    닐: "다시 걸어 봐요."
 
 137. TOM: "Like a man who owns the keys."
     톰: "열쇠를 가진 사람처럼요."
@@ -443,7 +443,7 @@
     톰: "발전하고 있습니다."
 
 140. HANDLER: "You're making an effort. It's different."
-    안내자: "노력하는 거죠. 달라요."
+    닐: "노력하는 거죠. 달라요."
 
 141. TOM: "Is there tea at the end of this?"
     톰: "이게 끝나면 차가 있습니까?"
@@ -455,25 +455,25 @@
     톰: "천천히 걸어가겠습니다."
 
 144. HANDLER: "Tom, one last thing. Don't fall in love with the cat."
-    안내자: "톰, 마지막으로 하나요. 고양이와 사랑에 빠지진 마세요."
+    닐: "톰, 마지막으로 하나요. 고양이와 사랑에 빠지진 마세요."
 
 145. TOM: "Why not?"
     톰: "왜죠?"
 
 146. HANDLER: "Because Ming bites. And because you have a habit of loving things that can't love you back."
-    안내자: "밍은 무니까요. 그리고 당신은 당신을 사랑해 주지 못하는 걸 사랑하는 버릇이 있으니까요."
+    닐: "밍은 무니까요. 그리고 당신은 당신을 사랑해 주지 못하는 걸 사랑하는 버릇이 있으니까요."
 
 147. TOM: "That's not in my file."
     톰: "그건 제 서류에 없는데요."
 
 148. HANDLER: "It's in mine."
-    안내자: "제 서류에는 있어요."
+    닐: "제 서류에는 있어요."
 
 149. TOM: "You've been busy."
     톰: "바쁘셨군요."
 
 150. HANDLER: "Very. Drink your tea, Mr. Harcourt."
-    안내자: "아주요. 차 드세요, 하코트 씨."
+    닐: "아주요. 차 드세요, 하코트 씨."
 
 ---
 

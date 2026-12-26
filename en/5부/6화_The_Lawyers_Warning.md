@@ -83,7 +83,7 @@
     도일: "쓰여 있지 않습니다."
 
 022. HANDLER: "Interesting. Ask about the date."
-    안내자: "흥미롭네요. 날짜를 물어봐요."
+    닐: "흥미롭네요. 날짜를 물어봐요."
 
 023. TOM: "When was the will signed?"
     톰: "유언장은 언제 서명됐습니까?"
@@ -184,7 +184,7 @@
     도일: "상속 재산으로 넘어갑니다. 상속 재산은 켈러 씨에게 가고요."
 
 055. HANDLER: "That's what he wants. Don't let him."
-    안내자: "그게 그가 원하는 거예요. 그렇게 하게 두지 마요."
+    닐: "그게 그가 원하는 거예요. 그렇게 하게 두지 마요."
 
 056. TOM: "And the cello case?"
     톰: "첼로 케이스는요?"
@@ -273,7 +273,7 @@
     톰: "타당하군요."
 
 084. HANDLER: "He wants to see whom you pick."
-    안내자: "당신이 누굴 고르는지 보고 싶은 거예요."
+    닐: "당신이 누굴 고르는지 보고 싶은 거예요."
 
 085. DOYLE: "Provided that you deliver the contents within thirty days, the bequest stands."
     도일: "30일 이내에 내용물을 전달하는 한, 유증은 유효합니다."
@@ -333,7 +333,7 @@
     도일: "우리 모두 그렇지 않습니까?"
 
 104. HANDLER: "Pryce. Good call. He's clean."
-    안내자: "프라이스. 좋은 선택이에요. 깨끗해요."
+    닐: "프라이스. 좋은 선택이에요. 깨끗해요."
 
 105. TOM: "May I ask one more question?"
     톰: "질문 하나 더 해도 되겠습니까?"
@@ -452,7 +452,7 @@
     톰: "저는 혼자 아무것도 안 듭니다."
 
 143. HANDLER: "Quietly, Tom. She might hear me."
-    안내자: "조용히요, 톰. 그녀가 제 목소리를 들을 수도 있어요."
+    닐: "조용히요, 톰. 그녀가 제 목소리를 들을 수도 있어요."
 
 144. DOYLE: "I assure you, I hear nothing I'm not meant to."
     도일: "분명히 말씀드리지만 들어선 안 될 건 듣지 않습니다."
