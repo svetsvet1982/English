@@ -226,8 +226,8 @@
 070. ELIAS: Dad, that's half legend.
     일라이어스: 아빠, 그건 반은 전설이야.
 
-071. FRANK: It's the better half. But here's what isn't legend, and it's what you need. In Istanbul, Brubeck heard street musicians playing in nine-eight time. He came home and wrote "Blue Rondo à la Turk."
-    프랭크: 더 나은 반쪽이지. 하지만 전설 아닌 것도 있다. 네가 들어야 할 건 이거야. 브루벡이 이스탄불에서 거리 악사들이 9/8박자로 연주하는 걸 들었어. 집에 와서 '블루 론도 아 라 터크'를 썼지.
+071. FRANK: It's the better half. But here's what isn't legend, and it's what you need. On that tour, in Turkey, Brubeck heard street musicians playing in nine-eight time. He came home and wrote "Blue Rondo à la Turk."
+    프랭크: 더 나은 반쪽이지. 하지만 전설 아닌 것도 있다. 네가 들어야 할 건 이거야. 브루벡이 그 순회공연 중 터키에서 거리 악사들이 9/8박자로 연주하는 걸 들었어. 집에 와서 '블루 론도 아 라 터크'를 썼지.
 
 072. ELIAS: So he went over to teach, and he came home taught.
     일라이어스: 가르치러 갔다가 배워서 돌아온 거네.
