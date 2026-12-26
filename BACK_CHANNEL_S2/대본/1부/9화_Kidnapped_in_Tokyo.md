@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1973년 김대중 납치 사건 — 모리야마가 '도쿄 호텔에서 한국 정보기관이 사람을 데려간 기억'으로 일본 경찰 경호를 고집하는 근거로 꺼낸다. 구도가 "미군 비행기가 배를 쫓아가 구했다"고 단정하자 일라이어스가 "비행기의 정체는 지금도 논란이고, 기록에 남은 건 하비브 대사의 압박"이라고 바로잡는다
 > - 전술 태그: [공갈] [비밀] [설득] [블러핑]
-> - 이번 화의 핵심 표현: defector / provenance / simultaneous interpretation / readout / flag state / P&I cover / "We'll consider it." (위기 속 두 나라의 같은 말) / "We'll do our best." / Let me be very clear…
+> - 이번 화의 핵심 표현: defector / proof of life / Simultaneous, like the booth. / Togo-flagged / sanctions footnote / P&I club / cancel cover / "We'll consider it." (위기 속 두 나라의 같은 말) / "I'll do my best." / Let me be very clear…
 > - 복선/연결: 브랜트 귀국(10/20)과 생존 증거, 평양의 한 문장 · 납치범이 말한 의뢰인 '컨설턴트'(카버 복선, 정체 미공개) · 리종화의 동선을 안 사람은 3국 보안 실무반 8명 → 미해결 · 리종화는 그레이스와 함께 서울로 귀환, "다음 주 월요일에 기록에 남기겠다" → 10화 · 모리야마 25일 3국 회의 참석 확정
 
 ---
@@ -68,7 +68,7 @@
     일라이어스: 말씀하십시오.
 
 018. MORIYAMA: August eighth, 1973. Kim Dae-jung, the leader of the Korean opposition, was staying at the Hotel Grand Palace, across town from here. Men from the Korean CIA took him out of his room in broad daylight.
-    모리야마: 1973년 8월 8일. 한국 야당 지도자 김대중이 여기서 멀지 않은 그랜드 팰리스 호텔에 묵고 있었습니다. 한국 중앙정보부 사람들이 대낮에 그를 객실에서 끌고 나갔지요.
+    모리야마: 1973년 8월 8일. 한국 야당 지도자 김대중이 여기서 시내 반대편에 있는 그랜드 팰리스 호텔에 묵고 있었습니다. 한국 중앙정보부 사람들이 대낮에 그를 객실에서 끌고 나갔지요.
 
 019. GRACE: They subdued him, took him to a ship, and five days later he turned up near his own house in Seoul.
     그레이스: 그분을 제압해서 배에 태웠죠. 그리고 닷새 뒤에 서울 자기 집 근처에 나타났고요.
@@ -275,7 +275,7 @@
     한서연: 맞는 말씀입니다. 비행기는 필요 없어요. 배를 빌린 사람들이 그게 자기들한테 얼마짜리가 될지 알게 만들면 됩니다.
 
 087. SAMIRA: Then let me give you a ship. Coast Guard data shows a Togo-flagged freighter, the Golden Pelican, at Ōi container terminal. Scheduled to sail for Dalian at six tonight.
-    사미라: 그럼 배를 하나 드릴게요. 해안경비 데이터를 보면 토고 선적 화물선 '골든 펠리컨'호가 오이 컨테이너 부두에 있어요. 오늘 저녁 6시에 다롄으로 출항 예정이고요.
+    사미라: 그럼 배를 하나 드릴게요. 해상보안청 데이터를 보면 토고 선적 화물선 '골든 펠리컨'호가 오이 컨테이너 부두에 있어요. 오늘 저녁 6시에 다롄으로 출항 예정이고요.
 
 088. MORIYAMA: Why that one? There are forty ships in the bay.
     모리야마: 왜 그 배입니까? 도쿄만엔 배가 마흔 척이나 있는데.
@@ -289,7 +289,7 @@
 091. MORIYAMA: Hold that ship, Superintendent. Quietly. No helicopters.
     모리야마: 그 배를 붙잡아 두시오, 경시정. 조용히. 헬기는 띄우지 말고.
 
-092. HAN: If he sees uniforms on the pier, they'll move him or they'll hurt him. Vice Minister, I'm sending you a photograph. NIS has been watching a broker in Osaka who sells "logistics." He was at Haneda this morning.
+092. HAN: If they see uniforms on the pier, they'll move him or they'll hurt him. Vice Minister, I'm sending you a photograph. NIS has been watching a broker in Osaka who sells "logistics." He was at Haneda this morning.
     한서연: 부두에 제복이 보이면 그를 옮기거나 해칠 겁니다. 차관님, 사진 한 장 보내 드릴게요. 국정원이 '물류'를 판다는 오사카의 브로커 하나를 지켜보고 있었는데, 오늘 아침 그 사람이 하네다에 있었습니다.
 
 093. MORIYAMA: You were watching a man in Osaka and did not tell us.
@@ -314,7 +314,7 @@
     그레이스: 그분이에요. 방에 계신 분들 위해 통역할게요, 차관님. 속삭이시는데 목소리는 침착해요. 저보다 더요.
 
 100. RI: Dark here. A box made of iron. It smells of fish and oil. A train passes over my head, again and again, very close.
-    리종화: 어둡소. 철로 된 상자 안이오. 생선 냄새, 기름 냄새가 나오. 머리 위로 기차가 계속 지나가오. 아주 가깝게.
+    리종화: 어둡소. 철 상자 안이오. 생선 냄새, 기름 냄새가 나오. 머리 위로 기차가 계속 지나가오. 아주 가깝게.
 
 101. GRACE: He said "철 상자," an iron box. Fish, diesel, trains overhead. I think he's counting the trains.
     그레이스: "철 상자"라고 하셨어요. 쇠로 된 상자요. 생선, 경유, 머리 위 기차. 기차를 세고 계신 것 같아요.
@@ -449,7 +449,7 @@
     일라이어스: 아빠, 도쿄는 자정이야. 경찰차에서 주먹밥 하나 먹었어.
 
 145. FRANK: That counts. Barely. The news says a North Korean was grabbed and then let go, and the Japanese police aren't saying anything.
-    프랭크: 그것도 먹은 걸로 치마. 겨우. 뉴스에서 북한 사람 하나가 납치됐다가 풀려났다는데, 일본 경찰은 아무 말도 안 하더라.
+    프랭크: 그것도 먹은 걸로 쳐 주마. 겨우. 뉴스에서 북한 사람 하나가 납치됐다가 풀려났다는데, 일본 경찰은 아무 말도 안 하더라.
 
 146. ELIAS: The Japanese police are very good at not saying anything. Tonight, so is Seoul. It's the first time they've been quiet together.
     일라이어스: 일본 경찰은 아무 말도 안 하는 데 아주 능해. 오늘 밤은 서울도 그렇고. 두 나라가 같이 조용한 건 처음이야.
@@ -477,7 +477,7 @@
 - **Let me be very clear.** — 책임 공방을 끊고 우선순위를 세우는 표현 (079)
 - **That's the version everyone likes.** — 통념을 정중하게 바로잡는 도입 (083)
 - **What's on the record is…** — 기록으로 확인된 사실과 전설을 구분하는 표현 (085)
-- **flag state / Togo-flagged** — 선적국 / 토고 선적 (087)
+- **Togo-flagged** — 토고 선적(선적국 = flag state) (087)
 - **sanctions footnote** — 제재 관련 주의 표시 (089)
 - **simultaneous interpretation** — 동시통역 / Simultaneous, like the booth. (097)
 - **P&I club / cancel cover** — 선주상호보험조합 / 보험을 해지하다 (111, 118)

@@ -58,7 +58,7 @@
 014. ELIAS: Please.
     일라이어스: 부탁해.
 
-015. SAMIRA: "Geneva's Thursday. Salon B, just Kamran and me. Nobody from Delhi in the room. The Indians can read the readout afterwards, like everybody else."
+015. SAMIRA: "Geneva's Thursday. Salon B, just Kamran and me. Nobody from Delhi in the room. The Indians can read the readout afterward, like everybody else."
     사미라: "제네바는 목요일이야. B 살롱, 캄란하고 나만. 델리 사람은 한 명도 안 들어와. 인도는 나중에 결과 보고나 읽으면 돼. 다른 사람들처럼."
 
 016. ELIAS: Salon B.
@@ -89,7 +89,7 @@
     일라이어스: 캄란은? 금요일은 버텼어?
 
 025. SAMIRA: It held. Dr. Al-Harthy told the Council there were no windows. The Secretary said "does not seek" on television, so Kamran got your future tense from your readout, under your name only.
-    사미라: 버텼어요. 알하르시 박사님이 회의에 창문이 없었다고 전했고요. 장관님은 TV에서 '추구하지 않는다'고 하셨으니, 캄란은 부장관님 결과 보고에서 부장관님 이름으로만 미래 시제를 받았어요.
+    사미라: 버텼어요. 알하르시 박사님이 최고국가안보회의에 그 방엔 창문이 없었다고 전했고요. 장관님은 TV에서 '추구하지 않는다'고 하셨으니, 캄란은 부장관님 결과 보고에서 부장관님 이름으로만 미래 시제를 받았어요.
 
 026. ELIAS: My words, my neck. That was the deal.
     일라이어스: 내 말, 내 목. 그게 거래였지.
@@ -125,10 +125,10 @@
     일라이어스: 실제로 그렇습니다. 지난주 테헤란에 나온 것과 같은 거예요.
 
 037. ARJUN: Delhi has taken note of your denial.
-    아르준: 델리는 부장관님의 부인을 유념하겠습니다.
+    아르준: 델리는 부장관님의 부인을 유념했습니다.
 
 038. ELIAS: In Washington, "taken note" means you read it. What does it mean in Delhi?
-    일라이어스: 워싱턴에서 '유념하겠다'는 읽었다는 뜻이에요. 델리에선 무슨 뜻입니까?
+    일라이어스: 워싱턴에서 '유념했다'는 읽었다는 뜻이에요. 델리에선 무슨 뜻입니까?
 
 039. ARJUN: In Delhi it means we wrote your name in a notebook. The notebook still remembers the Seventh Fleet in 1971.
     아르준: 델리에선 부장관님 이름을 공책에 적었다는 뜻이죠. 그 공책은 1971년 7함대도 아직 기억해요.
@@ -149,7 +149,7 @@
     일라이어스: 넷이요. 보는 눈마다 하나씩. 그중 하나만 돌아왔는데, 제 목소리로, 인도에서 돌아왔어요.
 
 045. ARJUN: So you lied to your own government to find out who's lying to mine.
-    아르준: 그러니까 우리 정부한테 거짓말하는 사람을 찾으려고 부장관님 정부한테 거짓말을 하셨다.
+    아르준: 그러니까 우리 정부한테 거짓말하는 사람을 찾으려고 부장관님 정부한테 거짓말을 하신 거네요.
 
 046. ELIAS: Yes.
     일라이어스: 네.
@@ -161,10 +161,10 @@
     일라이어스: 너그러우시네요.
 
 049. ARJUN: It's tactical. Here's my price for being generous. Our navy wants to know which office leaked, before the escort mission shares one more position report with your liaison cell.
-    아르준: 전술이죠. 너그러운 값은 이거예요. 우리 해군은 미국 어느 부서가 샜는지 알고 싶어 해요. 그걸 알기 전엔 호위 작전이 미국 연락반에 위치 보고를 하나도 더 공유하지 않을 거예요.
+    아르준: 전술이죠. 너그러움의 값은 이거예요. 우리 해군은 미국 어느 부서에서 샜는지 알고 싶어 해요. 그걸 알기 전엔 호위 작전이 미국 연락반에 위치 보고를 하나도 더 공유하지 않을 거예요.
 
 050. ELIAS: The liaison cell didn't leak. Their version said Fujairah, and Fujairah never showed up.
-    일라이어스: 연락반은 안 샜어요. 그쪽 버전엔 푸자이라라고 돼 있었는데, 푸자이라는 한 번도 안 나왔어요.
+    일라이어스: 연락반에서 샌 게 아니에요. 그쪽 버전엔 푸자이라라고 돼 있었는데, 푸자이라는 한 번도 안 나왔어요.
 
 051. ARJUN: Then who?
     아르준: 그럼 누구죠?
@@ -227,7 +227,7 @@
     루이즈 요원: 아니면 기계를 설치한 사람이거나요. 아직 어느 쪽인지 모릅니다, 부장관님. 보고서에 추측은 안 씁니다.
 
 071. ELIAS: Agent Ruiz, do you remember the Brandt flight number in October?
-    일라이어스: 루이즈 요원, 10월에 브랜트 의원 항공편 번호 기억해요?
+    일라이어스: 루이즈 요원, 10월에 브랜트 전 의원 항공편 번호 기억해요?
 
 072. RUIZ: It was on CNN before the Senator cleared security. Only the Secretary's office had it.
     루이즈 요원: 의원님이 보안 검색대를 통과하기도 전에 CNN에 나왔죠. 그 번호는 장관실만 갖고 있었습니다.
@@ -290,10 +290,10 @@
     보이트: 저는… 아니요. 안 그런 것 같습니다. 확인해 봐야겠습니다.
 
 092. RUIZ: Eleven fifty-two p.m., Mr. Voight. From your State account to the address you use for fantasy football.
-    루이즈 요원: 오후 11시 52분입니다, 보이트 씨. 국무부 계정에서 판타지 풋볼 할 때 쓰시는 주소로요.
+    루이즈 요원: 밤 11시 52분입니다, 보이트 씨. 국무부 계정에서 판타지 풋볼 할 때 쓰시는 주소로요.
 
 093. VOIGHT: Okay. Yes. I sent it home so I could print it for the Secretary's book. The printer here jams every night after ten. Everybody does it.
-    보이트: 알겠습니다. 네. 장관님 일정 책자에 넣으려고 집에서 인쇄하려고 보냈어요. 여기 프린터는 밤 10시만 넘으면 매일 걸려요. 다들 그렇게 해요.
+    보이트: 알겠습니다. 네. 장관님 일정 책자에 넣을 걸 집에서 인쇄하려고 보냈어요. 여기 프린터는 밤 10시만 넘으면 매일 걸려요. 다들 그렇게 해요.
 
 094. ELIAS: Everybody prints at home. Not everybody's printer is in Dubai.
     일라이어스: 집에서 인쇄하는 사람은 많죠. 프린터가 두바이에 있는 사람은 많지 않고요.
@@ -332,7 +332,7 @@
     캘러웨이: 그럼 변호사를 부르겠지. 면담 편하자고 7층에 새는 구멍을 남겨 둘 순 없어.
 
 106. RUIZ: Sir, a two-hour interview first would help me close the chain of custody.
-    루이즈 요원: 장관님, 먼저 두 시간만 면담하면 전달 경로를 닫는 데 도움이 됩니다.
+    루이즈 요원: 장관님, 먼저 두 시간만 면담하면 전달 경로를 끝까지 잇는 데 도움이 됩니다.
 
 107. CALLAWAY: Then send him a letter. Peter, go. I'm sorry. I mean that.
     캘러웨이: 그럼 편지를 보내. 피터, 가. 미안하네. 진심이야.
@@ -445,8 +445,8 @@
 143. ROSIE: Dad, Grandpa told the food bank lady about April nineteen sixty-eight for forty minutes. While we stacked cans.
     로지: 아빠, 할아버지가 캔 쌓는 동안 푸드뱅크 아주머니한테 1968년 4월 얘기를 40분이나 했어.
 
-144. FRANK: I was fifteen. Our street went quiet that night. I wanted her to know what quiet sounds like.
-    프랭크: 그때 열다섯이었다. 그날 밤 우리 동네가 조용해졌지. 그 조용함이 어떤 소리인지 그 사람이 알았으면 했어.
+144. FRANK: I was fourteen. Our street went quiet that night. I wanted her to know what quiet sounds like.
+    프랭크: 그때 열넷이었다. 그날 밤 우리 동네가 조용해졌지. 그 조용함이 어떤 소리인지 그 사람이 알았으면 했어.
 
 145. ROSIE: And a kid from my class asked if the India clip was really you. I said you'd never say "like everybody else." You hate that phrase.
     로지: 그리고 우리 반 애 하나가 그 인도 클립 진짜 아빠냐고 물었어. 아빠는 절대 "다른 사람들처럼"이라고 안 한다고 했어. 그 말 싫어하잖아.

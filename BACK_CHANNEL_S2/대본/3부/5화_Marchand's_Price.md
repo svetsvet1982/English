@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1956년 수에즈 위기 — 마르샹이 "아이젠하워가 나세르 편을 들어 동맹을 버렸다"며 프랑스의 사헬 복귀를 정당화하자, 일라이어스가 바로잡는다: 1956년 10월 세브르 비밀 협정(이스라엘이 먼저 공격하고 영·프가 '평화 유지'를 명분으로 상륙)을 워싱턴에 숨겼고, 같은 주에 소련이 헝가리를 진압했다. 미국은 파운드화·석유·유엔 결의로 압박했다. 마르샹은 "프랑스는 다시는 미국에 기대지 않는다"는 교훈과 1960년 2월 알제리 사하라 핵실험, 그리고 반세기 동안 니제르 우라늄에 기댄 프랑스 원자로로 응수한다
 > - 전술 태그: [공갈] [블러핑] [비밀] [유출]
-> - 이번 화의 핵심 표현: forgery / spot price / shell company / corporate services firm / chain of custody / offtake / exclusive contract / "On verra." vs. "We'll see." / umbrella (상호 억지) / Who was in a hurry?
+> - 이번 화의 핵심 표현: forgery / spot (price) / shell / corporate services firm / sell at the top / a seat in the waiting room / exclusive contract / "On verra." vs. "We'll see." / umbrella (상호 억지) / Who was in a hurry?
 > - 복선/연결: 4화 결과(토요일 정오 사헬 베리프 '같은 페이지, 같은 시각' 발표 · 일요일 밤 니제르 국가 조사 발표 · 토요일 오후 워싱턴 "forgery" — 캘러웨이 "Your mouth.") · 금요일 오후 발표 전 우라늄 고점 매도 → 사미라의 "Who was in a hurry?" 페이지에 다섯 곳 기록(장관실 포함) · **정보 이동(마르샹→일라이어스)**: 제네바 코르나뱅역 현금 유심 · 발레타 대행사 → 페잔 오어 트레이딩 + 제네바 '론 메탈스 어드바이저리' · "The client wants the price, not the war." · 론의 리서치 비용은 델라웨어 회사에서(이름은 '두 번째 병') → 사미라: 케스트럴 시그널도 델라웨어 · 3화 단서: 서명자 단다코예는 파리에 살며 프랑스 라디오에서 군정 비판 — "니아메가 프랑스 냄새를 맡게" · 하그로브 청문회(3/27, 이젤 위의 위조 문서) · 마르샹의 공갈(니아메 계단 사진) ↔ 일라이어스의 역공(DGSE는 8일 전에 알고 침묵) · 마르샹은 여전히 시즌 1의 '3쪽'을 보유 · 로지 합격(매사추세츠의 대학, 2034학번) · 레나에게 "근처(warm)" 한마디 — 작은 유출 → 8화
 
 ---
@@ -20,7 +20,7 @@
     사미라: 휴대전화는 상자에. 파리 대사관 상자는 뚜껑이 뻑뻑해요. 이 도시랑 잘 어울리죠.
 
 002. ELIAS: Six days after Niamey, and a Saturday nobody slept through. Where are we?
-    일라이어스: 니아메 이후 엿새, 아무도 잠 못 잔 토요일까지. 지금 어디까지 왔어?
+    일라이어스: 니아메에서 엿새, 그사이 아무도 못 잔 토요일도 있었고. 지금 어디까지 왔어?
 
 003. SAMIRA: Sahel Vérif published on Saturday at noon. Same page, same hour. Forged document, genuine video, every step and every hash.
     사미라: 사헬 베리프가 토요일 정오에 발표했어요. 같은 페이지, 같은 시각. 위조 문서, 진짜 영상, 모든 단계와 모든 해시값까지요.
@@ -131,7 +131,7 @@
     일라이어스: 니제르 문서가 3월 7일 6시 12분 전에 거쳐 온 경로겠죠.
 
 039. MARCHAND: The route, the hands, and the money that paid the hands. Your friends in Niamey can tell you the paper is false. I can tell you who wanted it read.
-    마르샹: 경로, 손, 그리고 그 손에 돈을 댄 돈까지요. 니아메 친구분들은 그 종이가 가짜라는 걸 말해 줄 수 있죠. 전 누가 그걸 읽히고 싶어 했는지를 말해 드릴 수 있어요.
+    마르샹: 경로, 손, 그리고 그 손에 들어간 돈까지요. 니아메 친구분들은 그 종이가 가짜라는 걸 말해 줄 수 있죠. 전 누가 그걸 읽히고 싶어 했는지를 말해 드릴 수 있어요.
 
 040. ELIAS: And the price?
     일라이어스: 값은요?
@@ -217,8 +217,8 @@
 067. MARCHAND: Uranium prices. Its clients bought uranium contracts in the last week of February, quietly, before anyone in Washington had heard of Fezzan Ore Trading.
     마르샹: 우라늄 가격이요. 그 고객들이 2월 마지막 주에 조용히 우라늄 계약을 샀어요. 워싱턴의 누구도 페잔 오어 트레이딩이란 이름을 듣기 전에요.
 
-068. ELIAS: And they sold at the top last Friday afternoon, a few hours before anything about the forgery was public.
-    일라이어스: 그리고 지난 금요일 오후, 위조 얘기가 하나도 공개되기 전에 꼭대기에서 팔았고요.
+068. ELIAS: And they sold at the top last Friday afternoon, the day before Sahel Vérif published.
+    일라이어스: 그리고 지난 금요일 오후, 사헬 베리프가 발표하기 하루 전에 꼭대기에서 팔았고요.
 
 069. MARCHAND: Now it is you who sells me newspapers. How do you know about Friday?
     마르샹: 이번엔 당신이 저한테 신문을 파시네요. 금요일 일은 어떻게 아세요?
@@ -254,10 +254,10 @@
     마르샹: 오늘은 비밀이 아니죠. 하지만 그 미국인이 그 계단에서 곧장 DGSE와 저녁을 먹으러 갔다는 걸 니아메 정보부가 듣게 되면, 그 아가씨 작업은 하룻밤 새 프랑스 공작이 되는 거예요.
 
 080. ELIAS: You'd burn a Nigerien journalist just to get my attention.
-    일라이어스: 내 관심 끌자고 니제르 기자를 태우시겠다는 거군요.
+    일라이어스: 내 관심 끌자고 니제르 기자를 희생시키시겠다는 거군요.
 
 081. MARCHAND: I would never burn anyone. I would only mention the weather to the wrong person.
-    마르샹: 전 아무도 안 태워요. 엉뚱한 사람한테 날씨 얘기를 좀 할 뿐이죠.
+    마르샹: 전 아무도 희생시키지 않아요. 엉뚱한 사람한테 날씨 얘기를 좀 할 뿐이죠.
 
 082. ELIAS: Then let me mention some weather too. Your editor showed you that offer eight days before the leak. The DGSE knew a forgery about Niger was coming and told nobody. Not Washington, not Vienna, not Niamey.
     일라이어스: 그럼 저도 날씨 얘기 좀 하죠. 편집장이 유출 8일 전에 그 제안을 당신한테 보여 줬죠. DGSE는 니제르에 관한 위조 문서가 나온다는 걸 알고도 아무한테도 말 안 했어요. 워싱턴에도, 빈에도, 니아메에도.
@@ -299,7 +299,7 @@
     일라이어스: 프랑스 전력회사한테도요. 다른 모두와 같은 가격으로. 복귀는 아닙니다. 대기실 의자 하나죠.
 
 095. MARCHAND: And your Secretary has agreed to this? In writing, I mean.
-    마르샹: 당신네 장관이 이걸 동의했고요? 서면으로 말이에요.
+    마르샹: 당신네 장관이 여기에 동의했고요? 서면으로 말이에요.
 
 096. ELIAS: My Secretary likes results. And nobody in Washington wants the bill for guarding a uranium mine.
     일라이어스: 우리 장관은 결과를 좋아합니다. 그리고 워싱턴엔 우라늄 광산 경비 청구서를 받고 싶어 하는 사람이 없어요.
@@ -401,7 +401,7 @@
     일라이어스: 오늘 밤은 아니야. 오늘 밤엔 거기 가려고 군정이라도 옮기겠다는 뜻이야.
 
 129. ROSIE: That's so State Department of you. I love you. I have to call everyone.
-    로지: 완전 국무부스럽다. 사랑해. 다들한테 전화해야 돼.
+    로지: 완전 국무부스럽다. 사랑해. 모두한테 전화해야 돼.
 
 130. JULIA: Elias. Before she hangs up. Thank you for being on the phone. You usually aren't.
     줄리아: 일라이어스. 얘가 끊기 전에. 전화로라도 같이 있어 줘서 고마워. 보통은 안 그랬잖아.

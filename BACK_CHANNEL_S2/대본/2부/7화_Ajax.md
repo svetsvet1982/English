@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1953년 모사데크 축출 '아약스 작전' — 캄란이 "워싱턴은 1953년을 한 번도 인정한 적 없다"며 자국 강경파가 가짜 영상을 믿는 이유로 꺼낸다. 일라이어스는 올브라이트(2000)·오바마(2009)의 인정 발언과 2013년 CIA 문서 기밀 해제로 반박하고, 쿠데타가 이란인 군중·장교·성직자를 돈으로 움직였다는 점도 짚는다. 캄란은 "워싱턴의 연설은 테헤란의 사과가 아니다"로 되받는다
 > - 전술 태그: [공갈] [설득] [블러핑] [유출]
-> - 이번 화의 핵심 표현: forensic analysis / attribution / escort mission / futures / readout / A denial from Washington is a confession in Tehran. / does not seek vs. will not / Is that a warning or a threat? / Call it a deposit.
+> - 이번 화의 핵심 표현: forensic finding / attribution / escort mission / futures / readout / A denial from Washington is a confession in Tehran. / does not seek vs. will not / Is that a warning or a threat? / Call it a deposit.
 > - 복선/연결: 가짜 영상의 '창문 셋' ↔ 실제 1월 9일 회의는 창문 없는 진짜 방으로 옮겨졌다 → 위조자는 일정표는 알고 복도는 몰랐다 · 사미라의 '일정표' 페이지(2부 4화 개설) 다섯 번째 줄 → 8화 가짜 일정표 · 보이트가 부장관의 회의실 번호까지 요구 → 8화 · 캘러웨이의 카터 독트린 50주년 연설(1월 28일) → 9화 · 두바이 미디어 대행사의 유료 확산(배후 미확인) → 8화 인도 클립 · 11화 피격 배후 추적
 
 ---
@@ -62,7 +62,7 @@
     사미라: 영상에서 부장관님 어깨 뒤를 보세요. 뭐가 보여요?
 
 016. ELIAS: Windows. Three of them. And if you lean left, the Lincoln Memorial.
-    일라이어스: 창문. 세 개. 왼쪽으로 기울면 링컨 기념관.
+    일라이어스: 창문. 세 개. 몸을 왼쪽으로 기울이면 링컨 기념관도 보이고.
 
 017. SAMIRA: Your office. So where were you at three p.m. on January ninth?
     사미라: 부장관님 사무실이죠. 그럼 1월 9일 오후 3시엔 어디 계셨어요?
@@ -209,7 +209,7 @@
     캄란: 정오 무렵엔 마흔셋이었어요. 이제 저를 '미국인들의 손님'이라고 불러요.
 
 065. KHALID: In Muscat, we say nothing first. Then we say less. Today I will break that rule once. Kamran, tell him what you told me.
-    칼리드: 무스카트에선 먼저 아무 말도 안 해요. 그다음엔 더 적게 말하죠. 오늘은 그 규칙을 한 번 깨겠습니다. 캄란, 나한테 한 얘기를 해 드려요.
+    칼리드: 무스카트에선 먼저 아무 말도 안 해요. 그다음엔 더 적게 말하죠. 오늘은 그 규칙을 한 번 깨겠습니다. 캄란, 저한테 한 얘기를 해 드려요.
 
 066. KAMRAN: Before business, history. You will indulge me. Every Iranian child knows the date. Twenty-eighth of Mordad, 1332. Your calendar says August nineteenth, 1953.
     캄란: 일 얘기 전에 역사부터요. 좀 들어 주셔야겠어요. 이란 아이들은 다 그 날짜를 알아요. 1332년 모르다드월 28일. 그쪽 달력으론 1953년 8월 19일이죠.
@@ -262,8 +262,8 @@
 082. ELIAS: Useful for what?
     일라이어스: 무슨 쓸모요?
 
-083. KAMRAN: For Friday. The Supreme National Security Council meets on the Muscat track. If I walk in empty-handed, my chair ends.
-    캄란: 금요일이요. 최고국가안보회의가 무스카트 트랙을 논의해요. 제가 빈손으로 들어가면 제 자리는 끝나요.
+083. KAMRAN: For Friday. The Supreme National Security Council meets on the Muscat track. If I walk in empty-handed, I lose my chair.
+    캄란: 금요일이요. 최고국가안보회의가 무스카트 트랙을 논의해요. 제가 빈손으로 들어가면 저는 자리를 잃어요.
 
 084. ELIAS: And who sits in it after you?
     일라이어스: 그럼 차관님 다음엔 누가 그 자리에 앉습니까?
@@ -437,7 +437,7 @@
     보이트: 장관님은 사람들이 어디 있는지 알고 싶어 하십니다.
 
 141. CALLAWAY: Send it to Peter. And Elias — "will not" goes nowhere near a readout until I've read it twice.
-    캘러웨이: 피터한테 보내. 그리고 일라이어스, '하지 않을 것이다'는 내가 두 번 읽기 전엔 결과 보고 근처에도 가지 마.
+    캘러웨이: 피터한테 보내. 그리고 일라이어스, '하지 않을 것이다'는 내가 두 번 읽기 전엔 결과 보고 근처에도 못 가.
 
 142. ELIAS: Then read it twice by Thursday, sir. Kamran's chair has a deadline.
     일라이어스: 그럼 목요일까지 두 번 읽어 주십시오, 장관님. 캄란의 자리엔 마감이 있습니다.

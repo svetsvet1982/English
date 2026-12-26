@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 2화 · 서사 기능: 국경의 일상 · 가짜 영상 위기 · 4부의 정서적 중심 도입
-> - 배경: 엘패소 알라메다 애비뉴 근처 엘레나 레예스의 집 부엌(2030년 6월 6일 목요일 05:30) → 아메리카스 다리 진입로, 톰의 차 안과 길가(07:30) → 다시 엘레나의 부엌, 가짜 영상(11:42) → 이슬레타 다리 아래 마른 강바닥, 생중계(13:30) → 엘레나의 부엌, 콜터·캘러웨이·발레리아 전화(저녁~밤)
+> - 배경: 엘패소 알라메다 애비뉴 근처 엘레나 레예스의 집 부엌(2030년 6월 6일 목요일 05:30) → 브리지 오브 디 아메리카스 진입로, 톰의 차 안과 길가(07:30) → 다시 엘레나의 부엌, 가짜 영상(11:42) → 이슬레타 다리 아래 마른 강바닥, 생중계(13:30) → 엘레나의 부엌, 콜터·캘러웨이·발레리아 전화(저녁~밤)
 > - 등장인물: 일라이어스 그랜트, 톰 레예스, 엘레나 레예스(톰의 어머니), 사미라 하다드(전화), 레나 보스(전화), 웨이드 콜터 텍사스 주지사, 로버트 캘러웨이 국무장관(전화), 발레리아 오르테가 멕시코 외교장관(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1942~64년 브라세로 프로그램 — 콜터가 TV에서 "예전엔 멕시코가 일꾼을 보냈는데 지금은 카르텔을 보낸다"고 하자, 브라세로의 딸인 엘레나가 바로잡는다. 1942년 8월 전시 노동력 부족으로 시작해 1964년까지 약 460만 건의 계약, 소코로의 리오비스타 접수 센터, 임금 10% 공제와 돌려받지 못한 돈(2000년대에야 멕시코 정부가 일부 지급)
 > - 전술 태그: [거짓말] [유출] [설득] [블러핑]
-> - 이번 화의 핵심 표현: port of entry / federal–state standoff / all agents accounted for / time-stamped footage / Here is the river. / the other side / Did you eat?
+> - 이번 화의 핵심 표현: It's polite the way a closed door is polite. / the other side / Somebody always wins a blockade. / all agents accounted for / for officer safety / Here is the river. / Don't be sorry. Be accurate. / Did you eat?
 > - 복선/연결: 1화 콜터의 수요일 자정 시한(멕시코 서면 일정표 없음)과 목요일 06:00 트럭 검사 · 같은 말 다른 뉘앙스 "the other side" · F-13(이슬레타 '매복' 영상): 물이 흐르는 강과 'vosotros' → 엘레나가 부엌에서 잡아냄 · 콜터 공보국장이 공개 9분 전에 영상을 받았다(정보 이동) · 엘레나의 "¿Ya comiste?"가 프랭크의 "Did you eat?"과 겹친다(12화 복선) · 발레리아의 전화: 월요일 멕시코시티, 이번 주기와 1848년 → 3화
 
 ---
@@ -49,7 +49,7 @@
 011. ELENA: Six a.m. is when the Governor starts, no? Tomás says nobody sent him his paper last night.
     엘레나: 아침 6시가 주지사가 시작하는 시간이지? 토마스 말로는 어젯밤에 아무도 그 사람한테 종이를 안 보냈다며.
 
-012. ELIAS: Mexico City didn't send a schedule. The Foreign Ministry's answer came at eleven-fifty. Samira read it to me in the airport.
+012. ELIAS: Mexico City didn't send a schedule. The Foreign Ministry's answer came at eleven-fifty. Samira read it to me at the airport.
     일라이어스: 멕시코시티에서 일정표를 안 보냈어요. 외교부 답변이 11시 50분에 왔어요. 공항에서 사미라가 읽어 줬죠.
 
 013. TOM: What did it say?
@@ -64,14 +64,14 @@
 016. ELIAS: It's polite the way a closed door is polite.
     일라이어스: 닫힌 문이 공손한 정도로만 공손한 거죠.
 
-017. ELENA: My cousin Lupe is going to sit in that closed door this morning. She lives in Juárez and works the morning shift at a bakery by the Paso del Norte bridge.
+017. ELENA: My cousin Lupe is going to sit in front of that closed door this morning. She lives in Juárez and works the morning shift at a bakery by the Paso del Norte bridge.
     엘레나: 내 사촌 루페가 오늘 아침 그 닫힌 문 앞에 앉아 있게 생겼어. 후아레스에 살고 파소 델 노르테 다리 옆 빵집에서 아침 근무를 하거든.
 
 018. ELIAS: The inspections are for commercial trucks. She should be all right in a car.
     일라이어스: 검사는 화물 트럭 대상이에요. 승용차면 괜찮으실 거예요.
 
 019. ELENA: Should. You sound like the radio. When the trucks back up, the whole downtown backs up with them. Yesterday Lupe waited forty minutes. Today, who knows.
-    엘레나: '괜찮을 거예요.' 라디오 같은 소리를 하네. 트럭이 밀리면 시내 전체가 같이 밀려. 어제 루페는 40분 기다렸어. 오늘은 누가 알겠니.
+    엘레나: '괜찮을 거예요'라니. 라디오 같은 소리를 하네. 트럭이 밀리면 시내 전체가 같이 밀려. 어제 루페는 40분 기다렸어. 오늘은 누가 알겠니.
 
 020. TOM: Mom, he knows. That's why he's here.
     톰: 엄마, 이 사람도 알아. 그래서 온 거야.
@@ -89,7 +89,7 @@
     일라이어스: 톰이 부엌은 엘패소로 안 친다고 해서요. 엄밀히 말하면.
 
 025. ELENA: Tomás says a lot of things. In this house, a kitchen counts more than anything. Where are you from, mijo?
-    엘레나: 토마스는 말이 많아. 이 집에선 부엌이 무엇보다 더 쳐줘. 어디 출신이니, 얘야?
+    엘레나: 토마스는 말이 많아. 이 집에선 부엌을 무엇보다 크게 쳐. 어디 출신이니, 얘야?
 
 026. ELIAS: Dayton, Ohio. We have a river, but nobody fights over it.
     일라이어스: 오하이오 데이턴이요. 강은 있는데 그걸 두고 싸우는 사람은 없어요.
@@ -113,7 +113,7 @@
     일라이어스: 제가 어느 쪽 뜻으로 쓰는지 기억하도록 할게요.
 
 033. ELENA: Don't try. Just remember. More eggs?
-    엘레나: 하도록 하지 말고, 그냥 기억해. 달걀 더 줄까?
+    엘레나: '하도록'은 빼고, 그냥 기억해. 달걀 더 줄까?
 
 034. TOM: Boss, it's five fifty-two. If you want to see what six a.m. looks like, we go now.
     톰: 대장, 5시 52분이야. 6시가 어떤 모습인지 보고 싶으면 지금 가야 돼.
@@ -131,7 +131,7 @@
     톰: 저건 트럭이야. 삼백 몇 대가 다 주 경찰이 브레이크등 확인해 주길 기다리는 거지. 승용차는 왼쪽 차선들인데 거의 안 움직여.
 
 039. ELIAS: How long has Lupe been in it? She left before we did.
-    일라이어스: 루페 씨는 저기 얼마나 계셨어? 우리보다 먼저 나갔잖아.
+    일라이어스: 루페 씨는 저기 얼마나 계셨어? 우리보다 먼저 나오셨잖아.
 
 040. TOM: Since six-twenty. She just texted me a photo of a man selling burritos between the lanes. Business is very good, she says.
     톰: 6시 20분부터. 방금 차선 사이에서 부리토 파는 아저씨 사진을 보냈어. 장사가 아주 잘된대.
@@ -163,8 +163,8 @@
 049. COLTER: Cute. Did you bring me my schedule, or just your manners?
     콜터: 귀엽구먼. 내 일정표는 가져왔소, 아니면 예의만 챙겨 왔소?
 
-050. ELIAS: Mexico City wants to talk to the federal government. I'll be there on Monday. Every hour your troopers spend on these brake lights is an hour I'll spend defending them instead of negotiating water.
-    일라이어스: 멕시코시티는 연방정부와 얘기하고 싶어 합니다. 전 월요일에 거기 갈 거고요. 주 경찰이 여기서 브레이크등에 쓰는 한 시간 한 시간이, 제가 물 협상 대신 이 검사를 변명하는 데 쓰는 시간이 됩니다.
+050. ELIAS: Mexico City wants to talk to the federal government. I'll be there on Monday. Every hour your troopers spend on these brake lights is an hour I'll spend explaining them to Mexico City instead of negotiating water.
+    일라이어스: 멕시코시티는 연방정부와 얘기하고 싶어 합니다. 전 월요일에 거기 갈 거고요. 주 경찰이 여기서 브레이크등에 쓰는 한 시간 한 시간이, 제가 물 협상 대신 멕시코시티에 이 검사를 해명하는 데 쓰는 시간이 됩니다.
 
 051. COLTER: Then you'd better learn to talk faster. The governors of Chihuahua and Coahuila already called me this morning.
     콜터: 그럼 말을 더 빨리 하는 법을 배우시오. 치와와랑 코아우일라 주지사가 오늘 아침에 벌써 나한테 전화했소.
@@ -382,8 +382,8 @@
 122. ELENA: Don't be sorry. Be accurate. The Governor says "good, hardworking men" like it was a better time. Nobody asked those men either. They were good because they had no choice.
     엘레나: 유감스러워하지 말고 정확해져. 주지사는 '착하고 부지런한 사람들'이라면서 그때가 더 좋은 시절이었던 것처럼 말해. 그 사람들한테도 아무도 안 물어봤어. 착했던 건 선택지가 없어서였지.
 
-123. ELIAS: Your father's work and my government's farms. Same river, same deal.
-    일라이어스: 아버님의 일손과 우리 정부의 농장. 같은 강, 같은 거래네요.
+123. ELIAS: Your father's work and my country's farms. Same river, same deal.
+    일라이어스: 아버님의 일손과 우리나라 농장. 같은 강, 같은 거래네요.
 
 124. ELENA: Same river. Not the same deal. One side always gets to write it down.
     엘레나: 같은 강이지. 같은 거래는 아니고. 늘 한쪽만 그걸 받아 적게 되니까.
@@ -404,7 +404,7 @@
     일라이어스: 주지사님 공보국장은 11시 33분에 그 파일을 갖고 있었습니다. 누구보다 9분 먼저요. 누군가 주지사님 사무실에 제일 먼저 보낸 겁니다.
 
 130. COLTER: My office gets two thousand emails a day, Grant. Most of them are from crazies.
-    콜터: 우리 사무실엔 하루에 메일이 2천 통씩 오오, 그랜트. 대부분은 미친 사람들이고.
+    콜터: 우리 사무실엔 하루에 메일이 2천 통씩 온단 말이오, 그랜트. 대부분은 미친 사람들이고.
 
 131. ELIAS: Then one of them was written by the person who wants you to be the face of a fake. If I were you, I'd want to know who that is.
     일라이어스: 그럼 그중 한 통은 주지사님을 가짜의 얼굴로 만들고 싶은 사람이 쓴 겁니다. 제가 주지사님이라면 그게 누군지 알고 싶겠네요.
@@ -463,8 +463,8 @@
 149. VALERIA: I watched you stand in our river this afternoon. Not yours. Ours. Come to Mexico City on Monday. We'll talk about the cycle, and we'll talk about 1848.
     발레리아: 오늘 오후에 당신이 우리 강에 서 있는 걸 봤어요. 당신네 강이 아니라 우리 강이요. 월요일에 멕시코시티로 오세요. 이번 주기 얘기도 하고, 1848년 얘기도 하죠.
 
-150. ELIAS: I'll be there, Madam Minister. And bring my passport.
-    일라이어스: 가겠습니다, 장관님. 여권도 챙기고요.
+150. ELIAS: I'll be there, Madam Minister. And I'll bring my passport.
+    일라이어스: 가겠습니다, 장관님. 여권도 챙겨 가겠습니다.
 
 ---
 

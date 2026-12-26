@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 2화 · 서사 기능: 첫 면회 · 첫 힌트 · 배신의 복선
-> - 배경: 워싱턴에서 웨스트버지니아로 가는 차 안(2030년 3월 15일 금요일 아침) → 앨더슨 연방 교도소 캠프 면회 접수대와 면회실(같은 날 오전~정오) → 캠프 주차장, 차 안(오후) → 귀경길 차 안, 장관과 통화(저녁)
+> - 배경: 워싱턴에서 웨스트버지니아로 가는 차 안(2030년 3월 15일 금요일 아침) → 앨더슨 연방 교도소 캠프 면회 접수대와 면회실(같은 날 오전~정오) → 캠프 주차장, 차 안(오후) → 귀경길 차 안, 장관과 통화(오후)
 > - 등장인물: 일라이어스 그랜트, 사미라 하다드, 매기 홀러웨이(수감자), 교정관(면회 접수, 단역), 프랭크 그랜트(전화), 로지 그랜트(전화), 로버트 캘러웨이 국무장관(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 2003년 플레임 유출 사건 — 매기가 꺼낸다. 니제르 우라늄 이야기를 확인하러 니아메에 갔던 조지프 윌슨이 2003년 7월 6일 기고문을 쓰고, 8일 뒤 로버트 노박의 칼럼에 아내 밸러리 플레임의 이름이 실렸다. 매기는 "부장관이니까 기소 안 됐다"고 비틀고, 일라이어스가 바로잡는다: 노박의 첫 출처는 리처드 아미티지 국무부 부장관이었지만 특별검사는 유출 자체로 누구도 기소하지 않았고, 스쿠터 리비는 위증·사법 방해로 유죄를 받아 징역 30개월을 선고받았으나 부시 대통령이 감형했다. 매기의 목적은 경고다 — 니제르에 가는 일라이어스에게, 그리고 '첫 유출'의 유혹에 대해
 > - 전술 태그: [설득] [비밀] [거짓말(누락)] [배신의 복선]
-> - 이번 화의 핵심 표현: prison visit / visiting list / monitored / leak vs. disclosure / special counsel / commutation / "I read it" vs. "I never read it" / Bob always knew more than he read. / How does it feel?
+> - 이번 화의 핵심 표현: visiting room / visiting list / monitored / cover blown / special counsel / commute a sentence / "I read it" vs. "I never read it" / Bob always knew more than he read. / How does it feel?
 > - 복선/연결: 서랍 상자의 2025년 크리스마스 카드(부치지 않음) — 건넬 수 없어 일라이어스가 소리 내 읽는다 · 매기의 첫 힌트 "Bob always knew more than he read." (3부 11화 두 번째 면회로) · 매기의 경고 "The first time you leak, it's because you're right." (3부 8화) · 장관실에는 '외출'만 알렸는데 캘러웨이가 면회 장소를 알고 전화한다 · 마이가 대령 면담 3월 20일 확정 → 3화
 
 ---
@@ -233,7 +233,7 @@
     매기: 국무부 부장관. 네 자리. 그리고 기소도 안 됐어. 이 동네에서 부장관은 가구니까. 소파를 기소하는 사람은 없지.
 
 073. ELIAS: That's not why, and you know it. The special counsel didn't charge anyone for the leak itself. He couldn't prove anyone knew she was covert and leaked it anyway.
-    일라이어스: 그게 이유가 아니라는 거 아시잖아요. 특별검사는 유출 자체로는 아무도 기소하지 않았어요. 그녀가 비밀 요원인 걸 알면서도 흘렸다는 걸 아무에게도 입증하지 못했으니까요.
+    일라이어스: 그게 이유가 아니라는 거 아시잖아요. 특별검사는 유출 자체로는 아무도 기소하지 않았어요. 누군가 그녀가 비밀 요원인 걸 알고도 흘렸다는 걸 입증하지 못했으니까요.
 
 074. MAGGIE: Go on. You're better at this than the nineteen-year-old.
     매기: 계속해. 그 열아홉 살보다 낫네.
@@ -292,8 +292,8 @@
 092. MAGGIE: Because you're about to fly to Niger with a forged letter in one pocket and a real crisis in the other. And the man who sends you has a way of being somewhere else when things go wrong.
     매기: 넌 한쪽 주머니엔 위조 서한, 다른 쪽엔 진짜 위기를 넣고 니제르로 날아가려 하니까. 그리고 널 보내는 사람은 일이 틀어질 때 늘 딴 데 있는 재주가 있거든.
 
-093. ELIAS: He didn't come on Friday.
-    일라이어스: 금요일에 안 오셨어요.
+093. ELIAS: He didn't come last Friday.
+    일라이어스: 지난 금요일에 안 오셨어요.
 
 094. MAGGIE: I know. I counted the back row. Let's talk about something else before my lip balm roommate thinks we're plotting.
     매기: 알아. 뒷줄을 세어 봤어. 립밤 룸메이트가 우리가 음모 꾸민다고 생각하기 전에 다른 얘기 하자.
@@ -410,7 +410,7 @@
     로지: 아빠. 그분 괜찮아? '괜찮아'라고 하지 마. 진짜를 말해.
 
 132. ELIAS: She teaches civics to women studying for their diplomas. She said your essay was good. She's read it.
-    일라이어스: 졸업장 공부하는 여자들한테 공민을 가르쳐. 네 에세이 좋았대. 읽었더라.
+    일라이어스: 고졸 학력 시험 공부하는 여자들한테 공민을 가르쳐. 네 에세이 좋았대. 읽었더라.
 
 133. ROSIE: Wait. How did she read my essay?
     로지: 잠깐. 그분이 내 에세이를 어떻게 읽었어?
@@ -434,7 +434,7 @@
     캘러웨이: 고위 관리가 수감자를 면회하면 교정국이 우리한테 예의상 통보를 보내. 자넨 찾기 어려운 사람이 아니야. 그 여자는 어때?
 
 140. ELIAS: Dignified. Thinner. She teaches civics to women working toward diplomas.
-    일라이어스: 품위 있으십니다. 마르셨고요. 졸업장 준비하는 여자들한테 공민을 가르치세요.
+    일라이어스: 품위 있으십니다. 마르셨고요. 고졸 학력 시험 준비하는 여자들한테 공민을 가르치세요.
 
 141. CALLAWAY: Of course she does. Did she say anything about the building? About the old days?
     캘러웨이: 그렇겠지. 건물 얘기는 안 했나? 옛날 얘기라든가?

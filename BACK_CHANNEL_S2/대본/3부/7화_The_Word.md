@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1994년 르완다와 '제노사이드' 단어 회피 — 새터필드가 "단어는 의무를 만든다"는 법률팀의 오래된 걱정을 꺼내자, 일라이어스가 1994년 5월 1일 국방부 토론 문서("Genocide finding could commit USG to actually 'do something'"), 6월 10일 국무부 브리핑의 "acts of genocide"와 "How many acts of genocide does it take to make genocide?", 1998년 클린턴의 키갈리 공항 사과로 반박한다. 새터필드는 2004년 파월의 다르푸르 판정("no new action is dictated")과 스레브레니차(1995, ICTY 크르스티치 항소심 2004)를 들어 '의도' 기준을 지킨다
 > - 전술 태그: [설득] [블러핑] [공갈] [유출]
-> - 이번 화의 핵심 표현: genocide determination / intent to destroy, in whole or in part / acts of genocide / crimes against humanity / chain of custody / fact-check / hearsay / I'm not in a position to… / What would it take for…?
+> - 이번 화의 핵심 표현: genocide finding / determination / intent to destroy, in whole or in part / acts of genocide / crimes against humanity / chain of custody / fact-check / hearsay / I'm not in a position to… / What would it take for…?
 > - 복선/연결: 3화 쿠루베리 학살 영상(진짜) · 4화 아이샤의 '사헬 베리프' 검증 · 6화 볼나의 아젤리크노르 광산 경비 계약 · 법률고문실 초안(B안 "acts of genocide")이 레나에게 샌다(발신자 미상) · 캘러웨이 "My signature on the determination. Your mouth at the podium." → 4/11 08:00 브리핑, 이어 상원 아프리카 소위원회 증언 · 아이샤의 '명단'은 검증 불가라 판정 근거에서 뺀다 → 8화 가짜 음성, 9화 공개 검증 프로토콜
 
 ---
@@ -50,7 +50,7 @@
     사미라: 말로요. 남자들한테 한 명씩 어머니 말로 몇 마디 해 보라고 했대요. 풀라니 남자들은 우물 한쪽으로 보냈고요. 그날 장사하러 와 있던 자르마 상인들은 집으로 돌려보냈대요.
 
 012. ELIAS: Sent home. They let witnesses walk away.
-    일라이어스: 집으로 보냈다고. 목격자를 걸어서 돌려보냈네.
+    일라이어스: 집으로 보냈다고. 목격자들을 그냥 보내 줬네.
 
 013. SAMIRA: Because they weren't the target. That's what the lawyers will fight about.
     사미라: 표적이 아니었으니까요. 변호사들이 싸울 부분이 바로 그거예요.
@@ -95,7 +95,7 @@
     일라이어스: 누가 우리가 그걸 쓰길 바랄지 생각해 봐. 위조 명단 위에 제노사이드 판정을 세웠는데 일주일 뒤에 위조가 드러나면, 그 단어도 같이 죽어. 그다음에 하는 말도 전부.
 
 027. SAMIRA: Same trick as the yellowcake document. One real thing, one fake thing, and then nobody believes either.
-    사미라: 옐로케이크 문서랑 같은 수법이네요. 진짜 하나, 가짜 하나, 그럼 아무도 둘 다 안 믿죠.
+    사미라: 옐로케이크 문서랑 같은 수법이네요. 진짜 하나, 가짜 하나, 그럼 아무도 어느 쪽도 안 믿죠.
 
 028. ELIAS: So we leave the list out entirely. The video, the survivors, the names with two witnesses. Only what has a chain behind it.
     일라이어스: 그러니까 명단은 아예 빼. 영상, 생존자, 증인 둘씩 붙은 이름. 뒤에 관리 기록이 있는 것만.
@@ -239,7 +239,7 @@
     새터필드: 명단 제외. 가해자는 이름 밝히지 않을 것. 우리가 통제하지 않는 조사에 대한 공개 약속. 그리고 부장관님이 아니라 장관님 서명. 그렇지 않으면 저는 권고할 입장이 아닙니다.
 
 075. ELIAS: Done, done, done. The fourth one is the hard one.
-    일라이어스: 그거, 그거, 그것까진 됐어요. 네 번째가 어려운 거죠.
+    일라이어스: 됐고, 됐고, 됐어요. 네 번째가 어려운 거죠.
 
 076. AICHA: Deputy Secretary? I have six minutes. The generator here is in a bad mood.
     아이샤: 부장관님? 6분 있어요. 여기 발전기가 기분이 안 좋아요.
@@ -470,7 +470,7 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **chain of custody** — 증거가 누구 손을 거쳐 왔는지 끊김 없이 남긴 기록 / No chain of custody. (024, 071)
+- **chain of custody** — 증거가 누구 손을 거쳐 왔는지 끊김 없이 남긴 기록 / No chain of custody. (024)
 - **acts of genocide vs. genocide** — 같은 사건을 두고 법적 무게가 전혀 다른 두 표현 (015, 018, 042)
 - **crimes against humanity** — 반인도적 범죄. '의도' 입증 없이도 성립하는 다른 법적 범주 (015)
 - **intent to destroy, in whole or in part… as such** — 제노사이드 협약 제2조의 핵심 기준 (033, 035)
@@ -483,7 +483,7 @@
 - **Same words, different capital.** — 같은 공식 문장이 수도마다 다른 뜻이 되는 순간("The investigation continues.") (084–086)
 - **That's a fair question.** — 상대 질문을 인정하면서 반격으로 넘어가는 완충 표현 (054)
 - **fill in the blank** — 말하지 않은 부분을 듣는 쪽이 채우게 두다 (105, 106)
-- **genocide determination** — 정부의 공식 제노사이드 판정 / sign the determination (127, 147)
+- **genocide finding / determination** — 정부의 공식 제노사이드 판정 / Genocide finding could commit USG… (026, 048) · My signature on the determination. (127)
 
 ## 역사 노트 (낭독하지 않음)
 

@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1998년 인도 포카란 핵실험 제재와 2008년 미·인도 민간 핵협정 — 하그로브가 "제재했더니 7년 뒤 인도가 핵협정을 해 달라고 찾아왔다, 제재는 효과가 있다"고 하자, 일라이어스가 실험(5월 11·13일)·제재(13일)·파키스탄 실험(2주 뒤)·의회의 완화(7월 농업 신용 예외, 10월 면제 권한)·부시의 해제(2001년 9월)·NPT와 CTBT 미서명을 들어 반박하고, 협정을 만든 건 탤벗–자스완트 싱 대화(2년 반, 일곱 나라, 열네 차례)라고 정정한다. 아르준은 "일주일 벌주고 10년 저녁 먹자고 졸랐다"는 아버지의 기억으로, 프랭크는 다음 날 아침 수업("우리가 아주 열심히 노력하지 않는 한 적이 아니다")으로 같은 해를 꺼낸다
 > - 전술 태그: [설득] [공갈(의회↔부장관)] [유출] [블러핑]
-> - 이번 화의 핵심 표현: sanctions resolution / markup / certify / reporting requirement / closed session / freedom of navigation(16번 채널 교신) / escort mission / partners, not allies / Is that a threat? — It's arithmetic. / every principle has a price tag on the back
+> - 이번 화의 핵심 표현: sanctions bill / markup / certify / reporting requirement / closed session / channel sixteen(16번 채널 교신) / They were spending you. / partners, not allies / Is that a threat? — It's arithmetic. / every principle has a price tag on the back
 > - 복선/연결: 5화 하그로브 의원실의 오만 문의 → 의원이 결과 보고의 문장('쿠룸', '오전 10시부터 해 진 뒤까지', '오만 고문 하나')을 바꿔 말함 = 결과 보고를 받은 네 사무실(부장관실·장관실·NSC·근동국) 중 하나 → 7·8화 일정표 문제, 보이트 · 4화 일라이어스가 "뉴델리는 모든 걸 나한테서 듣게 될 것"이라 한 약속(12/15 아르준에게 전달)이 지켜져 인도와의 신뢰가 유지됨 · 캘러웨이: "무스카트는 이제 내 것" → 청문회를 원치 않음 · 인도 해군 무선 교신 절차 공개 · 10화 아르준 "의회는 지난달 우리를 제재하고 싶어 했다"
 
 ---
@@ -314,25 +314,25 @@
     프랭크: 상원 콩 수프구나. 백 년 넘게 메뉴에 있는 거다. 유물 되기 전에 먹어라.
 
 100. ELIAS: Dad, do you remember Pokhran? May of ninety-eight.
-    일라이어스: 아빠, 포카란 기억나세요? 98년 5월.
+    일라이어스: 아빠, 포카란 기억나? 98년 5월.
 
 101. FRANK: I taught it the next morning. A boy in third period asked if India was our enemy now. I said, "Not unless we work very hard at it."
     프랭크: 다음 날 아침에 수업했지. 3교시에 한 녀석이 이제 인도가 우리 적이냐고 묻더라. 그래서 그랬지. "우리가 아주 열심히 노력하지 않는 한 아니다."
 
 102. ELIAS: Did we work hard at it?
-    일라이어스: 우리가 열심히 노력했어요?
+    일라이어스: 우리가 열심히 노력했어?
 
 103. FRANK: For about a summer. Then a few smart people worked harder at the opposite. That's usually how it goes. Somebody has to be more stubborn than the mistake.
-    프랭크: 한 여름쯤은. 그다음엔 똑똑한 사람 몇이 반대쪽으로 더 열심히 노력했지. 보통 그렇게 돼. 누군가는 실수보다 더 고집이 세야 하거든.
+    프랭크: 여름 한 철쯤은. 그다음엔 똑똑한 사람 몇이 반대쪽으로 더 열심히 노력했지. 보통 그렇게 돼. 누군가는 실수보다 더 고집이 세야 하거든.
 
 104. ELIAS: More stubborn than the mistake. I'm stealing that.
-    일라이어스: 실수보다 더 고집이 세다. 그 말 훔쳐 갈게요.
+    일라이어스: 실수보다 더 고집이 세다. 그 말 훔쳐 갈게.
 
 105. FRANK: It's already yours. I said it to you when you were nine and you wouldn't apologize to the Hendersons' dog.
     프랭크: 원래 네 거다. 네가 아홉 살 때 헨더슨네 개한테 사과 안 하겠다고 버틸 때 해 준 말이니까.
 
 106. ELIAS: I'll call you tonight. I promise I'll eat the soup.
-    일라이어스: 오늘 밤에 전화할게요. 수프는 꼭 먹을게요.
+    일라이어스: 오늘 밤에 전화할게. 수프는 꼭 먹을게.
 
 107. FRANK: Don't promise me. Promise the soup.
     프랭크: 나한테 약속하지 말고 수프한테 해라.

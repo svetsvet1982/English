@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1961년 피그스만 침공 — 매기가 "모두가 알았지만 아무도 멈추지 않았다"는 비유로 꺼낸다(과테말라 훈련소 보도, <뉴욕 타임스>가 4월 7일 기사를 누그러뜨린 일, 4월 4일 회의에서 풀브라이트 상원의원의 반대). 매기가 케네디의 말을 "승리엔 아버지가 천 명"이라고 하자 일라이어스가 "백 명"(1961년 4월 21일 기자회견)으로 바로잡고, 케네디가 책임을 공개적으로 졌다는 점을 덧붙인다. 포로 약 1,200명은 1962년 12월 약 5,300만 달러어치 식량·의약품과 교환되어 돌아왔다
 > - 전술 태그: [설득] [비밀] [배신(드러남의 시작)]
-> - 이번 화의 핵심 표현: prison visit / hearsay / cooperation agreement / proffer / routing slip / counterintelligence report / look the other way / on the record / I made choices / He let me run
+> - 이번 화의 핵심 표현: visiting room / hearsay / cooperation agreement / routing slip / counterintelligence report / a pattern consistent with / I made choices / He let me run
 > - 복선/연결: 1화 캘러웨이가 피해 진술서에 넣으려던 문장 "No other official in the Department was aware of her conduct"(일라이어스 거부) · 1화 매기가 본 '빈 뒷줄' · 2화 "Bob always knew more than he read" → "This time he read exactly what he knew." · 2화 "좋았던 해의 카드를 가져와라" → 서랍 상자의 2011년 크리스마스 카드(큰 글씨, "Never lose that. Lose the tie.") — 건넬 수 없어 소리 내 읽는다 · **매기의 진술: 2027년 봄 랭글리 방첩 보고서 한 부가 장관실로 갔고, 그는 읽었고, 아무것도 하지 않았다** · 증거는 없다(라우팅 전표를 본 적 없음) → 12화 줄리아 "Hearsay from a felon. You need paper." · 10화 마이가 서명(5/4 토), 캘러웨이 워싱턴 발표
 
 ---
@@ -128,7 +128,7 @@
     일라이어스: 여기선 어떻게 대해 줘요? 솔직하게요. 면회객용 말고.
 
 038. MAGGIE: Correctly. I still teach civics in the education department. This month I'm also teaching two women to write to a parole board without using the word "unfortunately." It's the hardest thing I've ever taught.
-    매기: 정확하게. 교육과에서 아직 시민 교육을 가르쳐. 이번 달엔 여자 둘한테 '불행히도'라는 말 안 쓰고 가석방 심사위원회에 편지 쓰는 법도 가르치고. 내가 가르쳐 본 것 중에 제일 어려워.
+    매기: 규정대로. 교육과에서 아직 시민 교육을 가르쳐. 이번 달엔 여자 둘한테 '불행히도'라는 말 안 쓰고 가석방 심사위원회에 편지 쓰는 법도 가르치고. 내가 가르쳐 본 것 중에 제일 어려워.
 
 039. ELIAS: Harder than teaching me?
     일라이어스: 저 가르치는 것보다요?
@@ -214,8 +214,8 @@
 066. MAGGIE: It's a perfect choice. Everyone in that story knew. The training camps in Guatemala were in the newspapers months before the landing. The Nation wrote about them in November 1960.
     매기: 완벽한 선택이야. 그 이야기 속 사람들은 다 알았거든. 과테말라 훈련소는 상륙 몇 달 전부터 신문에 났어. <네이션>이 1960년 11월에 썼지.
 
-067. ELIAS: And the Times had the story a week before the landing. They cut it down. They took out the CIA and the word "imminent."
-    일라이어스: <타임스>도 상륙 일주일 전에 기사를 갖고 있었죠. 줄였고요. CIA와 '임박한'이라는 단어를 뺐어요.
+067. ELIAS: And the Times had the story ten days before the landing. They cut it down. They took out the CIA and the word "imminent."
+    일라이어스: <타임스>도 상륙 열흘 전에 기사를 갖고 있었죠. 줄였고요. CIA와 '임박한'이라는 단어를 뺐어요.
 
 068. MAGGIE: April seventh. And on April fourth, Senator Fulbright sat in a room with the President and told him to his face the plan was wrong. He said it. Out loud. And nobody stopped it.
     매기: 4월 7일. 그리고 4월 4일엔 풀브라이트 상원의원이 대통령과 같은 방에 앉아 면전에서 그 계획은 틀렸다고 말했어. 말했다고. 소리 내서. 그런데 아무도 안 멈췄지.
@@ -424,8 +424,8 @@
 136. ROSIE: Dad. Did you see her? Is she okay?
     로지: 아빠. 만났어? 그분 괜찮아?
 
-137. ELIAS: She's okay. She works in the library. She teaches people to write letters without saying "unfortunately."
-    일라이어스: 괜찮아. 도서관에서 일하고, 사람들한테 '불행히도' 없이 편지 쓰는 법을 가르친대.
+137. ELIAS: She's okay. She teaches civics. She also teaches people to write letters without saying "unfortunately."
+    일라이어스: 괜찮아. 시민 교육을 가르치고, 사람들한테 '불행히도' 없이 편지 쓰는 법도 가르친대.
 
 138. ROSIE: That sounds exactly like her. Did she say anything about me?
     로지: 완전 그분답다. 나에 대해선 뭐라고 했어?
@@ -470,7 +470,7 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **prison visit / visiting room** — 교도소 면회 / 면회실 규칙(짧은 포옹, 손은 테이블 위) (029–033)
+- **visiting room** — 교도소 면회실 / 면회실 규칙(짧은 포옹, 손은 테이블 위) (029–033, 126)
 - **in order vs. the good part first** — 소식을 전하는 순서를 묻는 표현 (003–004)
 - **He changed one adjective and sent it back.** — 형용사 하나로 상대 발표를 되받아치는 외교 (011)
 - **He always thanks the people he's about to stand on.** — 공을 가로채는 사람의 화법을 꼬집는 말 (044)

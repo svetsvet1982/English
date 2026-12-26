@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1973년 석유 파동과 키신저의 '셔틀 외교' — 캘러웨이가 걸프 순방으로 공을 챙기려고 "키신저가 비행기 타고 가서 몇 주 만에 금수를 끝냈다"고 하자, 사미라(1973년 10월 시작, 1974년 3월 해제)와 일라이어스(1974년 1월 이집트·이스라엘 병력 분리 협정이 먼저, 금수 해제는 두 달 뒤)가 바로잡고, 가격은 배럴당 약 3달러에서 12달러 가까이 올라 돌아오지 않았으며 가장 큰 인상은 12월 테헤란 OPEC 회의였다고 덧붙인다. 프랭크는 강좌 첫 문장과 "그해 겨울 돈 번 건 전쟁을 시작한 사람이 아니라 언제인지 안 사람"이라는 말로 일라이어스의 질문을 바꾼다
 > - 전술 태그: [비밀] [유출] [블러핑] [거짓말(누락)] [설득]
-> - 이번 화의 핵심 표현: futures market / call option / margin / war-risk premium / attribution / suspicious activity report / correspondent bank / has referred … to the appropriate authorities / We'll consider it. / the people who knew when
+> - 이번 화의 핵심 표현: call option / margin / war-risk premium / a door, not a name / on the record / suspicious activity report / correspondent bank / has referred … to the appropriate authorities / We'll consider it. / the people who knew when
 > - 복선/연결: 4화 캄란의 값 → 캘러웨이의 월요일(12/17) 문장, "금요일에 제 팀에게 말했듯이"로 공을 소급해 가져감 · 오만의 '양쪽 반쪽' — 테헤란 쪽 도착, 미국 쪽은 국방부 던모어가 붙잡음(시한 12/31) · 레나: 솔트마시 펀드의 브렌트유 콜옵션 증거금 = 케스트럴 시그널(1부 12화 GPU 청구서) → 7화 '같은 모양', 11화 바지선 용선 송금 · 일라이어스가 케스트럴 이름을 레나에게 묵히게 함(11화 "You're sitting on a name again.") · 쿠룸 대문 앞 '가짜 악수' 사진 제안 · 하그로브 의원실의 오만 문의(쿠룸은 결과 보고에만 있었다) → 6화 · 일라이어스가 장관에게 델라웨어를 뺀다 · 로지 '보류'
 
 ---
@@ -337,8 +337,8 @@
 107. CALLAWAY: Make sure Treasury tells me first. I don't want to read it in the Sentinel.
     캘러웨이: 재무부가 나한테 제일 먼저 말하게 해. 센티널에서 읽고 싶진 않으니까.
 
-108. ELIAS: One more thing, sir. Dunmore is sitting on the Navy's radar from the night of the third. Oman needs it by the thirty-first.
-    일라이어스: 하나 더 있습니다, 장관님. 던모어가 3일 밤 해군 레이더 자료를 깔고 앉아 있습니다. 오만은 31일까지 그게 필요하고요.
+108. ELIAS: One more thing, sir. Dunmore is sitting on the Navy's radar from the afternoon of the third. Oman needs it by the thirty-first.
+    일라이어스: 하나 더 있습니다, 장관님. 던모어가 3일 오후 해군 레이더 자료를 깔고 앉아 있습니다. 오만은 31일까지 그게 필요하고요.
 
 109. CALLAWAY: The Muscat thing. My Muscat thing, as of Monday.
     캘러웨이: 무스카트 건. 월요일부로 내 무스카트 건이지.
@@ -347,7 +347,7 @@
     일라이어스: 장관님의 무스카트 건이죠. 그러니 국방부 때문에 실패하면 아깝지 않겠습니까.
 
 111. CALLAWAY: I'll call Dunmore. And Elias, Hargrove's people have been asking about Oman, and about you. Whatever they've heard, they didn't hear it from me or from anyone in my office.
-    캘러웨이: 던모어한텐 내가 전화하지. 그리고 일라이어스, 하그로브 쪽 사람들이 오만 얘기랑 네 얘기를 묻고 다니더군. 뭘 들었든 나한테서도, 내 사무실 누구한테서도 들은 건 아니야.
+    캘러웨이: 던모어한텐 내가 전화하지. 그리고 일라이어스, 하그로브 쪽 사람들이 오만 얘기랑 자네 얘기를 묻고 다니더군. 뭘 들었든 나한테서도, 내 사무실 누구한테서도 들은 건 아니야.
 
 112. ELIAS: I didn't think they did, sir.
     일라이어스: 그렇게 생각한 적 없습니다, 장관님.
@@ -371,7 +371,7 @@
     로지: 아빠. 내 문자 봤어?
 
 119. ELIAS: I saw it on Saturday at seven-oh-four. I've been waiting for you to want to talk.
-    일라이어스: 토요일 7시 4분에 봤어. 네가 얘기하고 싶어질 때까지 기다리고 있었지.
+    일라이어스: 토요일 저녁 7시 4분에 봤어. 네가 얘기하고 싶어질 때까지 기다리고 있었지.
 
 120. ROSIE: "Deferred." They're going to "consider my application again in the regular round." That's a polite no, right?
     로지: '보류'래. "정규 전형에서 지원서를 다시 검토하겠습니다." 그거 점잖게 거절하는 거잖아, 그치?
@@ -401,16 +401,16 @@
     로지: 할아버지가 4월까지 쿠키를 구워 주겠대. 할아버지도 같이 있어?
 
 129. FRANK: I'm here. Three-way call. Rosie set it up. Elias, did you eat?
-    프랭크: 여기 있다. 삼자 통화야. 로지가 연결해 줬다. 일라이어스, 밥은 먹었냐?
+    프랭크: 여기 있다. 삼자 통화야. 로지가 연결해 줬다. 일라이어스, 밥은 먹었니?
 
-130. ELIAS: A slice of lemon pie at nine this morning. A reporter ate the other half.
-    일라이어스: 아침 아홉 시에 레몬 파이 한 조각요. 나머지 반은 기자가 먹었고요.
+130. ELIAS: Half a lemon pie at nine this morning. A reporter ate the other half.
+    일라이어스: 아침 아홉 시에 레몬 파이 반 판. 나머지 반은 기자가 먹었고.
 
 131. FRANK: That's breakfast for a raccoon. Tomorrow's my nineteen seventy-three lecture. Want the opening line now?
     프랭크: 그건 너구리 아침이다. 내일이 1973년 강좌야. 첫 문장 지금 들을래?
 
 132. ELIAS: Go ahead.
-    일라이어스: 해 보세요.
+    일라이어스: 해 봐.
 
 133. FRANK: "In the winter of nineteen seventy-three, my Plymouth got eleven miles to the gallon, and the line on Third Street was forty cars long, and I was twenty and thought it would never end."
     프랭크: "1973년 겨울, 내 플리머스는 1갤런에 11마일을 갔고, 서드 스트리트의 줄은 차 마흔 대 길이였고, 스무 살이던 나는 그게 영원히 안 끝날 줄 알았다."
@@ -422,13 +422,13 @@
     프랭크: 그걸 문체라고 하는 거다, 얘야. 그리고 아무도 기억 못 하는 부분이 여기 있지. 그해 겨울 제일 많이 번 사람들은 전쟁을 시작한 사람들이 아니었어. 언제인지 알았던 사람들이었지.
 
 136. ELIAS: Say that again, Dad.
-    일라이어스: 그 말 다시 해 주세요, 아빠.
+    일라이어스: 그 말 다시 해 줘, 아빠.
 
 137. FRANK: The ones who knew when. Why? Did I say something useful?
     프랭크: 언제인지 알았던 사람들. 왜? 내가 쓸 만한 말을 했냐?
 
 138. ELIAS: You always do. Usually about two weeks before I understand it.
-    일라이어스: 늘 그러시죠. 보통 제가 알아듣기 2주쯤 전에.
+    일라이어스: 늘 그래. 보통 내가 알아듣기 2주쯤 전에.
 
 139. SAMIRA: You've been staring at the window for ten minutes. Rosie?
     사미라: 10분째 창문만 보고 계세요. 로지 일이에요?
@@ -454,7 +454,7 @@
 146. ELIAS: Then stop asking who had a reason to start a war, and start asking who had a reason to know the time. Whoever knew the time might have chosen it.
     일라이어스: 그럼 누가 전쟁을 시작할 이유가 있었는지 묻지 말고, 누가 시각을 알 이유가 있었는지 묻자. 시각을 안 사람이 그 시각을 고른 사람일 수도 있으니까.
 
-147. SAMIRA: Then I need the launch, the weapon, and the money in one room. That's three agencies who don't even share a coffee machine.
+147. SAMIRA: Then I need the launch, the weapon, and the money in one room. That's three agencies that don't even share a coffee machine.
     사미라: 그럼 발사 지점, 무기, 돈을 한 방에 모아야 해요. 커피 머신도 같이 안 쓰는 기관 세 곳이요.
 
 148. ELIAS: Then we build them a room. We're getting good at rooms.
@@ -487,7 +487,7 @@
 
 ## 역사 노트 (낭독하지 않음)
 
-- 1973년 10월 6일 욤 키푸르 전쟁이 터지자 10월 16일 걸프의 OPEC 회원국들이 원유 공시가를 약 70% 올렸고, 다음 날 아랍석유수출국기구(OAPEC)가 감산을 발표했다. 미국이 이스라엘에 대규모 군사 원조를 요청하자 아랍 산유국들은 미국과 네덜란드에 석유 금수를 선언했다.
+- 1973년 10월 6일 욤 키푸르 전쟁이 터지자 10월 16일 걸프의 OPEC 회원국들이 원유 공시가를 약 70% 올렸고, 다음 날 아랍석유수출국기구(OAPEC)가 감산을 발표했다. 닉슨 대통령이 의회에 이스라엘 긴급 군사 원조(22억 달러)를 요청하자 아랍 산유국들은 미국과 네덜란드에 석유 금수를 선언했다.
 - 12월 22~23일 테헤란 OPEC 회의는 공시가를 배럴당 11.65달러로 다시 올렸다. 전쟁 전 약 3달러이던 유가가 넉 달도 안 돼 네 배 가까이 된 셈이다. 미국에서는 주유소 줄, 홀짝제 급유, 시속 55마일 제한이 생겼다.
 - 키신저 국무장관은 1974년 1월 이집트와 이스라엘 사이를 오가는 '셔틀 외교'로 시나이 병력 분리 협정(1월 18일)을 끌어냈다. 아랍 산유국들은 1974년 3월 18일에야 대미 금수를 풀었다(리비아 등은 반대). 금수는 끝났지만 높아진 유가는 돌아오지 않았다.
 - 극 중 활용: 캘러웨이는 '비행기 한 번에 끝난 금수'라는 전설로 자기 순방을 포장하려 하고, 사미라와 일라이어스는 금수 기간(다섯 달), 협정과 해제의 순서, 테헤란 회의의 인상을 들어 바로잡는다. "금수는 끝났지만 청구서는 안 끝났다." 프랭크의 "언제인지 안 사람들"은 일라이어스가 원유 옵션과 '정오 파일'을 한 줄로 잇게 한다.

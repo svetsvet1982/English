@@ -9,8 +9,8 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1927년 드와이트 모로 대사의 '햄과 달걀 외교' — 일라이어스가 회의 대신 아침 식사를 고른 이유로 꺼낸다. 톰이 "월가 빚 받으러 온 은행가"로 깎아내리자 엘레나가 바로잡는다(모건 파트너였던 건 맞지만 석유 회사 편만 들지 않았고, 1917년 이전 권리만 지키는 타협이었다). 발레리아가 1938년 카르데나스의 석유 국유화로 마무리한다
 > - 전술 태그: [설득] [블러핑] [거짓말] [유출]
-> - 이번 화의 핵심 표현: water treaty / compliance / shortfall vs. debt / delivery cycle / acre-feet / proof of life / ports of entry / joint management / "Ahorita."
-> - 복선/연결: 6화 케인 재판 장부(Forward Republic PAC 코드) 뒤의 첫 협상 · 발레리아의 반격: 엘패소를 흐르는 물은 1944년 조약이 아니라 1906년 협약의 물이다 · 첫 돌파구 = 양국 국경수자원위원회(IBWC·CILA)의 **공동 계량, 하루 한 번 공개되는 '하나의 숫자'** + 아미스타드·팔콘 국제 저수지 저류수의 미국 계정 이전(첫 분할분) + 연방 차원의 국경 통관항 개방 확약 · 발레리아가 설거지대에서 DEA 요원 마리솔 페냐의 **생존 증거**를 비공식으로 건넨다(→ 9화 구출) · 캘러웨이가 워싱턴 사진을 원하고, 일라이어스는 발레리아가 거절했다고 거짓말한다 · 법원 소환장에 따른 국무부 2027년 문서 배포 기록 제출 기한(→ 9화 이후) · 로지 인턴 첫 출근 7월 8일(→ 8화)
+> - 이번 화의 핵심 표현: ham-and-eggs diplomacy / shortfall vs. debt / delivery cycle / acre-feet / one joint number / a first tranche / proof of life / ports of entry / "Ahorita."
+> - 복선/연결: 6화 케인 재판 장부(Forward Republic PAC 코드) 뒤의 첫 협상 · 발레리아의 반격: 엘패소를 흐르는 물은 1944년 조약이 아니라 1906년 협약의 물이다 · 첫 돌파구 = 양국 국경수자원위원회(IBWC·CILA)의 **공동 계량, 하루 한 번 공개되는 '하나의 숫자'** + 아미스타드·팰컨 국제 저수지 저류수의 미국 계정 이전(첫 분할분) + 연방 차원의 국경 통관항 개방 확약 · 발레리아가 설거지대에서 DEA 요원 마리솔 페냐의 **생존 증거**를 비공식으로 건넨다(→ 9화 구출) · 캘러웨이가 워싱턴 사진을 원하고, 일라이어스는 발레리아가 거절했다고 거짓말한다 · 법원 소환장에 따른 국무부 2027년 문서 배포 기록 제출 기한(→ 9화 이후) · 로지 인턴 첫 출근 7월 8일(→ 8화)
 
 ---
 
@@ -65,7 +65,7 @@
     톰: 그래서?
 
 017. ELENA: Instead he went to Calles's ranch for breakfast and asked questions. Within weeks, Mexico's Supreme Court limited the oil law, and Congress amended it.
-    엘레나: 그런데 그 대신 카예스 목장으로 아침을 먹으러 가서 질문을 했어. 몇 주 만에 멕시코 대법원이 석유법 적용을 제한했고, 의회가 법을 고쳤지.
+    엘레나: 그런데 그는 대신 카예스 목장으로 아침을 먹으러 가서 질문을 했어. 몇 주 만에 멕시코 대법원이 석유법 적용을 제한했고, 의회가 법을 고쳤지.
 
 018. ELIAS: The newspapers called it ham-and-eggs diplomacy.
     일라이어스: 신문들이 그걸 '햄과 달걀 외교'라고 불렀죠.
@@ -80,7 +80,7 @@
     엘레나: 그리고 그해 12월에 젊은 비행사를 초대해서 날아오게 했지. 린드버그. 대사관에서 모로의 딸 앤을 만나서 결혼했어.
 
 022. ELIAS: So it's a breakfast that ends in a wedding. No pressure.
-    일라이어스: 결혼으로 끝나는 아침 식사네요. 부담 하나도 없네.
+    일라이어스: 결혼으로 끝나는 아침 식사네요. 부담 하나도 없네요.
 
 023. ELENA: Don't flirt with the foreign minister. And eat something, for God's sake.
     엘레나: 외교장관한테 수작 부리지 마. 그리고 제발 뭐라도 좀 먹어.
@@ -131,7 +131,7 @@
     엘레나: 루페는 입이 크고 오븐은 좋아요. 들어오세요, 장관님.
 
 039. ELIAS: Minister. Thank you for crossing on foot. I know what that cost you at home.
-    일라이어스: 장관님. 걸어서 건너와 주셔서 감사합니다. 국내에서 그게 어떤 대가를 치를지 압니다.
+    일라이어스: 장관님. 걸어서 건너와 주셔서 감사합니다. 국내에서 그 때문에 어떤 대가를 치르셨을지 압니다.
 
 040. VALERIA: It cost me a headline already. "Ortega walks to the gringos for breakfast." My president found it funny. My senators did not.
     발레리아: 벌써 헤드라인 하나 치렀어요. "오르테가, 아침 먹으러 그링고들한테 걸어가다." 대통령께선 재밌어하셨고, 상원 의원들은 아니었죠.
@@ -191,7 +191,7 @@
     발레리아: "우리 계산으로는." 그쪽 계측소는 69만, 우리 건 61만이에요. 그리고 '빚'이라고 할 때마다 델리시아스의 농부는 자기 자식들이 미국에 빚졌다고 들어요.
 
 059. ELENA: In Spanish, "deuda" is what a family owes. It's not a number. It's shame.
-    엘레나: 스페인어로 '데우다'는 집안이 진 빚이에요. 숫자가 아니에요. 수치죠.
+    엘레나: 스페인어로 '데우다'는 집안이 진 빚이야. 숫자가 아니야. 수치지.
 
 060. ELIAS: Then I'll stop using it. Starting now. It's a shortfall in a delivery cycle. That's what the treaty calls it, more or less, and it's what I'll say on camera.
     일라이어스: 그럼 그 말 안 쓰겠습니다. 지금부터요. 인도 주기 안의 부족분이에요. 조약도 대체로 그렇게 부르고, 저도 카메라 앞에서 그렇게 말하겠습니다.
@@ -253,8 +253,8 @@
 079. VALERIA: And when the one number says six-thirty, or six-fifty? You'll still want water we don't have.
     발레리아: 그 하나의 숫자가 63만이나 65만으로 나오면요? 그래도 우리한테 없는 물을 원하시겠죠.
 
-080. ELIAS: Yes. Here's the expensive part. In 2020, at the wire, Mexico transferred water stored in Amistad and Falcon, the international reservoirs, to the U.S. account.
-    일라이어스: 네. 여기서 비싼 부분이 나와요. 2020년 막판에 멕시코는 국제 저수지인 아미스타드와 팔콘에 저장한 물을 미국 계정으로 넘겼어요.
+080. ELIAS: Yes. Here's the expensive part. In 2020, down to the wire, Mexico transferred water stored in Amistad and Falcon, the international reservoirs, to the U.S. account.
+    일라이어스: 네. 여기서 비싼 부분이 나와요. 2020년 막판에 멕시코는 국제 저수지인 아미스타드와 팰컨에 저장한 물을 미국 계정으로 넘겼어요.
 
 081. VALERIA: Which is water we already stored. Water that's not in Chihuahua's fields.
     발레리아: 그건 이미 저장해 둔 물이죠. 치와와 들판에 있는 물이 아니라.
@@ -290,7 +290,7 @@
     발레리아: 그쪽 국무장관이 화요일에 '빚'이라고 했어요.
 
 092. ELIAS: Then he'll be the first person I quote it to.
-    일라이어스: 그럼 장관님이 제가 인용해 드릴 첫 번째 사람이 되겠네요.
+    일라이어스: 그럼 그분이 제가 그 말을 인용해 드릴 첫 번째 사람이 되겠네요.
 
 093. VALERIA: Señora, your machaca beats my mother's. Never tell Chihuahua I said that.
     발레리아: 부인, 마차카가 우리 엄마 것보다 맛있어요. 치와와엔 제가 그랬다고 절대 말하지 마세요.
@@ -317,7 +317,7 @@
     일라이어스: 특히 '역사적'은 빼고요. 어디 좀 적어 주실래요?
 
 101. ELENA: Use the back of my recipe card. Chiles rellenos. I know it by heart.
-    엘레나: 내 요리 카드 뒷면에 써요. 칠레 레예노. 그건 어차피 외우고 있으니까.
+    엘레나: 제 요리 카드 뒷면에 쓰세요. 칠레 레예노예요. 그건 어차피 외우고 있으니까.
 
 102. VALERIA: Señora, help me with the dishes. Señor Grant, you too. A minister doesn't dry plates alone in someone else's house.
     발레리아: 부인, 설거지 좀 같이해요. 그랜트 씨도요. 장관은 남의 집에서 혼자 접시를 닦지 않아요.
@@ -380,7 +380,7 @@
     발레리아: 조용히 옮기세요. 그리고 그랜트 씨, 이 대화는 설거지대에서 있었어요. 없었던 일이에요.
 
 122. ELIAS: Not in this room.
-    일라이어스: 이 방에서만은 아니죠.
+    일라이어스: 이 방에선 없었던 일이죠.
 
 123. TOM: Boss, your phone's buzzing. It says "the Secretary." Not Agriculture, I'm guessing.
     톰: 대장, 네 전화 울려. '장관'이라고 떠. 농무장관은 아닐 거고.
@@ -400,8 +400,8 @@
 128. CALLAWAY: That's good. That's very good. Bring her up here. Monday, Treaty Room, the two of us shake hands, you stand right behind us.
     캘러웨이: 좋네. 아주 좋아. 그 사람 여기로 데려와. 월요일, 조약실에서 우리 둘이 악수하고 자넨 바로 뒤에 서는 거야.
 
-129. ELIAS: I asked her, sir. She said no. She can't be seen flying to Washington for a photograph a week after walking across a bridge.
-    일라이어스: 여쭤봤습니다, 장관님. 거절했어요. 다리를 걸어서 건넌 지 일주일 만에 사진 찍으러 워싱턴으로 날아가는 모습은 보일 수 없답니다.
+129. ELIAS: I asked her, sir. She said no. She can't be seen flying to Washington for a photograph three days after walking across a bridge.
+    일라이어스: 여쭤봤습니다, 장관님. 거절했어요. 다리를 걸어서 건넌 지 사흘 만에 사진 찍으러 워싱턴으로 날아가는 모습은 보일 수 없답니다.
 
 130. CALLAWAY: She said no to the Secretary of State.
     캘러웨이: 국무장관한테 거절을 했다고.
@@ -437,7 +437,7 @@
     일라이어스: 거절할 거라고 말했지. 그냥 과거형으로 했을 뿐이야.
 
 141. SAMIRA: That's going on a page. Not the fake list. Also, Legal says the Baltimore subpoena return is due July twelfth: routing records, spring 2027.
-    사미라: 그거 어느 페이지엔 적을게요. 가짜 목록 말고요. 그리고 법률팀 말로는 볼티모어 소환장 제출 기한이 7월 12일이래요. 2027년 봄 문서 배포 기록이요.
+    사미라: 그건 어느 페이지엔가 적어 둘게요. 가짜 목록 말고요. 그리고 법률팀 말로는 볼티모어 소환장 제출 기한이 7월 12일이래요. 2027년 봄 문서 배포 기록이요.
 
 142. ELIAS: Then nobody on our floor touches those records. We don't even ask.
     일라이어스: 그럼 우리 층에선 누구도 그 기록에 손대지 마. 묻지도 말고.
@@ -490,7 +490,7 @@
 - 1927년 캘빈 쿨리지 대통령은 애머스트 대학 동창이자 J.P. 모건의 파트너였던 드와이트 모로를 주멕시코 대사로 보냈다. 당시 미·멕 관계는 1917년 헌법 27조(지하자원 국가 소유)와 1925년 석유법을 둘러싸고 악화돼 미국 내에서 개입론까지 나왔다.
 - 모로는 연설 대신 플루타르코 엘리아스 카예스 대통령과 거듭 아침 식사를 하며 신뢰를 쌓았고, 언론은 이를 '햄과 달걀 외교'라고 불렀다. 1927년 11월 멕시코 대법원은 석유법의 소급 적용을 제한하는 판결을 냈고, 12월 의회가 법을 개정해 1917년 이전에 취득한 권리를 인정하는 타협이 이뤄졌다(국가 소유 원칙은 유지). 같은 12월 찰스 린드버그가 모로의 초청으로 멕시코시티까지 무착륙 비행을 했고, 그곳에서 모로의 딸 앤을 만나 1929년 결혼했다.
 - 1938년 라사로 카르데나스 대통령은 외국 석유 회사를 국유화했고, 미국은 군사 개입 대신 협상과 보상 합의로 대응했다.
-- 물 사실: 1944년 미·멕 수자원 조약은 리오그란데의 포트 퀴트먼 아래 구간과 콜로라도강을 다루며, 멕시코는 6개 지류에서 5년 주기마다 175만 에이커피트를 미국에 인도한다. 엘패소–후아레스 구간은 1906년 협약에 따라 미국이 후아레스에 연 6만 에이커피트를 공급한다. 2020년 주기 말에는 멕시코가 아미스타드·팔콘 국제 저수지의 저류수를 미국 계정으로 넘겨 의무를 채웠고, 같은 해 9월 치와와 라 보키야 댐 점거 시위 과정에서 헤시카 실바가 총격으로 숨졌다.
+- 물 사실: 1944년 미·멕 수자원 조약은 리오그란데의 포트 퀴트먼 아래 구간과 콜로라도강을 다루며, 멕시코는 6개 지류에서 5년 주기마다 175만 에이커피트를 미국에 인도한다. 엘패소–후아레스 구간은 1906년 협약에 따라 미국이 후아레스에 연 6만 에이커피트를 공급한다. 2020년 주기 말에는 멕시코가 아미스타드·팰컨 국제 저수지의 저류수를 미국 계정으로 넘겨 의무를 채웠고, 같은 해 9월 치와와 라 보키야 댐 점거 시위 과정에서 헤시카 실바가 총격으로 숨졌다.
 - 극 중 활용: 일라이어스는 '회의 대신 식탁'의 근거로 모로를 꺼낸다. 톰의 '월가 수금원' 왜곡을 엘레나가 바로잡고, 발레리아는 1938년을 들어 "아침 식사가 다 해결한 건 아니다"라고 선을 긋는다. 그 위에서 '하나의 숫자'라는 첫 돌파구가 나온다.
 
 ## 다음 화 예고 (낭독하지 않음)

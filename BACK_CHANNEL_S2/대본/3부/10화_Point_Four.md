@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 10화 · 서사 기능: 세 번째 문의 설계 · 마이가의 값 · 블러핑의 역습
-> - 배경: 니아메 미국 대사관 보안실(2030년 4월 30일 화요일 06:40) → 대사관 차 안, 국방부로 가는 길(08:30) → 니제르 국방부 장관실(09:00) → 사헬 베리프 사무실, 플라토 지구(14:00) → 호텔 테라스, 니제르강이 보이는 곳(저녁)
+> - 배경: 니아메 미국 대사관 보안실(2030년 4월 30일 화요일 06:40) → 대사관 차 안, 국방부로 가는 길(08:30) → 니제르 국방부 장관실(09:00) → 사헬 베리프 사무실, 플라토 지구(14:00) → 호텔 옥상, 니제르강이 보이는 곳(저녁)
 > - 등장인물: 일라이어스 그랜트, 사미라 하다드, 드미트리 소콜로프(전화), 이수푸 마이가 대령(국방장관), 아이샤 수마나(사헬 베리프), 로버트 캘러웨이 국무장관(전화), 프랭크 그랜트(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1949년 트루먼의 '포인트 포' 기술 원조 — 일라이어스가 "조건 없는 원조"의 모델로 꺼내자, 마이가가 취임 연설의 실제 문장("The old imperialism—exploitation for foreign profit—has no place in our plans")과 그 연설이 반공 연설이었다는 점을 들어 반박한다. 사미라가 1950년 국제개발법, 첫해 예산 약 3,450만 달러, 기술협력청장 헨리 베넷의 1951년 이란 추락사로 사실을 정리한다
 > - 전술 태그: [설득] [블러핑] [공갈] [유출]
-> - 이번 화의 핵심 표현: international monitoring / chain of custody / open-source verification / offtake / letter of interest / in principle / grid, not aid / fact-check / genocide determination
+> - 이번 화의 핵심 표현: international monitoring / chain of custody / offtake / letter of interest / in principle / call someone's bluff / a fact, an opinion, or a bluff / The string was the point.
 > - 복선/연결: 마이가의 값 = 원조가 아니라 전력망(태양광 발전소 + 송전선) · '감시되는 드럼'이 더 비싸게 팔리고 그 차액이 전력망을 짓는다 · 드미트리의 유출: 볼나는 돈이 아니라 '드럼'으로 받는다(주장) → 12화 볼나 철수의 씨앗 · 일라이어스의 DFC 블러핑을 아이샤가 팩트체크 · 아이샤의 조건: 쿠루베리 현장 접근 · 캘러웨이가 발표를 가져가려 한다(복선) · 11화 두 번째 면회(5/10)
 
 ---
@@ -41,7 +41,7 @@
     일라이어스: 그 단어는 그대로야.
 
 009. SAMIRA: I know. I'm telling you what he'll ask for, not what he'll get.
-    사미라: 알아요. 그가 뭘 받을지가 아니라 뭘 요구할지를 말씀드리는 거예요.
+    사미라: 알아요. 대령이 뭘 받을지가 아니라 뭘 요구할지를 말씀드리는 거예요.
 
 010. ELIAS: And the money?
     일라이어스: 돈은?
@@ -425,7 +425,7 @@
     일라이어스: '원칙적으로'라고 했습니다, 장관님. 금요일에 자금 의향서가 오면 서명한답니다. 내일까지 개발금융공사 쪽에 장관님 도움이 필요합니다.
 
 137. CALLAWAY: You'll have it. And when he signs, I'll announce it. Here, not there. A grid for Africa. That's a headline people understand.
-    캘러웨이: 도와주지. 그리고 그가 서명하면 내가 발표하겠네. 거기 말고 여기서. 아프리카를 위한 전력망. 사람들이 알아듣는 헤드라인이지.
+    캘러웨이: 도와주지. 그리고 대령이 서명하면 내가 발표하겠네. 거기 말고 여기서. 아프리카를 위한 전력망. 사람들이 알아듣는 헤드라인이지.
 
 138. ELIAS: With all due respect, sir, it's Niger's grid. If Washington announces it, Maïga's people will hear France with better teeth.
     일라이어스: 외람되지만 장관님, 그건 니제르의 전력망입니다. 워싱턴이 발표하면 마이가 쪽 사람들은 이빨만 좋아진 프랑스로 들을 겁니다.
@@ -472,7 +472,7 @@
 
 - **international monitoring** — 국제 감시 / 아젤리크노르 광산의 국제 감시를 원칙적으로 수용 (005)
 - **offtake** — 생산물 인수(약정) / An offtake nobody signed. (032)
-- **a gift with a hook in it** — 갈고리 달린 선물, 대가가 숨은 호의 (037)
+- **a gift with a hook** — 갈고리 달린 선물, 대가가 숨은 호의 (037)
 - **Point Four** — 1949년 트루먼의 기술 원조 구상, 협상의 비유이자 반박 대상 (051–059)
 - **The string was the point.** — 조건 자체가 목적이었다 / 원조의 이면을 짚는 반박 (056)
 - **shop window vs. cage with glass walls** — 같은 투명성을 두고 '진열장'과 '유리 우리'로 다르게 부르는 프레이밍 (064–065)
@@ -482,7 +482,7 @@
 - **A question that knows its answer is a threat.** — 답을 아는 질문은 협박이다 / 베일에 싸인 위협 (108)
 - **fact, opinion, or bluff** — 팩트체크 기자의 3분법 질문 (119)
 - **chain of custody** — 증거 보관의 연속성 / 고발 대신 절차의 언어로 바꾸기 (132–133)
-- **genocide determination** — 제노사이드 판정, 철회 불가 (098–101)
+- **the determination** — (제노사이드) 판정, 철회 불가 / The determination isn't mine to take back. (101)
 - **Results. Get me Friday.** — 결과를 요구하는 캘러웨이의 말버릇 변주 (139)
 
 ## 역사 노트 (낭독하지 않음)

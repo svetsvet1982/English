@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 4화 · 서사 기능: 진짜 위기의 침입 · 국경 폐쇄 압박의 고조 · 톰의 정보원 위기
-> - 배경: 국무부 7층 부장관실(2030년 6월 14일 금요일 06:40 동부) → 엘패소 DEA 엘패소 지부 회의실(13:00 산악 시간) → 파소 델 노르테 다리 입국 심사장(포트 오브 엔트리) 2층 회의실, 콜터 주지사와 비공개 면담(16:00) → 공항 가는 대신 톰의 차 안, 멕시코시티의 발레리아와 통화(18:30) → 엘레나 레예스의 부엌(21:00)
-> - 등장인물: 일라이어스 그랜트, 사미라 하다드, 톰 레예스, 로버트 캘러웨이 국무장관(전화), 레이먼드 던바(DEA 엘패소 지부 특별수사관 책임자, SAC), 웨이드 콜터 텍사스 주지사, 발레리아 오르테가 멕시코 외교장관(전화), 엘레나 레예스, 프랭크 그랜트(전화)
+> - 배경: 국무부 7층 부장관실(2030년 6월 14일 금요일 06:40 동부) → DEA 엘패소 지부 회의실(13:00 산악 시간) → 파소 델 노르테 다리 입국 심사장(포트 오브 엔트리) 2층 회의실, 콜터 주지사와 비공개 면담(16:00) → 공항 가는 대신 톰의 차 안, 멕시코시티의 발레리아와 통화(18:30) → 엘레나 레예스의 부엌(21:00)
+> - 등장인물: 일라이어스 그랜트, 사미라 하다드, 톰 레예스, 로버트 캘러웨이 국무장관(전화), 레이 던바(DEA 엘패소 지부 책임 특별수사관, SAC), 웨이드 콜터 텍사스 주지사, 발레리아 오르테가 멕시코 외교장관(전화), 엘레나 레예스, 프랭크 그랜트(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1985년 DEA 요원 엔리케 '키키' 카마레나 납치·살해 — 던바는 "그때 멕시코를 기다리다 키키가 관에 담겨 돌아왔다"며 톰의 정보원 이름을 요구하고, 콜터는 "레이건이 국경을 막자 멕시코가 한 달 만에 범인을 내놨다"고 왜곡한다. 일라이어스가 바로잡는다: 1985년 2월 미국 세관은 국경을 '닫은' 게 아니라 차량 전수 검사로 줄을 늘였고, 고통은 국경 도시 상인들이 졌으며, 카로 킨테로는 4월 코스타리카에서 추적된 전화 한 통으로 잡혔다. 그리고 납치범 중에 멕시코 경찰 신분증을 가진 자들이 있었다는 사실이 "정보원 이름을 아무 채널에도 올리면 안 되는 이유"가 된다. 발레리아는 멕시코 쪽의 1985년 기억(1990년 알바레스 마차인 납치, 1992년 미 대법원 판결)을 꺼낸다
 > - 전술 태그: [비밀] [공갈] [블러핑] [설득] [유출]
-> - 이번 화의 핵심 표현: port of entry / federal–state standoff / confidential source / burn a source / proof of life / sovereignty / joint search cell / "missing" vs. "desaparecida" / liar's dividend
+> - 이번 화의 핵심 표현: proof of life / the liar's dividend / burn a source / liaison channel / might as well be closed / Let me be very clear / joint search cell / "missing" vs. "desaparecida"
 > - 복선/연결: 2화 '카르텔 공격' 가짜 영상 뒤라 진짜 실종이 믿기지 않는다('거짓말쟁이의 배당') · 콜터의 게시물에 DEA 긴급 보고에만 있던 세부(버려진 페멕스 주유소)가 들어 있다 → 사미라 '누가 서둘렀나?' 페이지 · 마리솔 페냐는 이번 화 끝까지 실종 상태(→ 7화 생존 증거, 9화 구출) · 톰의 정보원 '플로메로'의 경고 "군인을 보내면 그 여자는 죽는다"(→ 7화 멕시코 단독 작전 조건) · 콜터의 시한 월요일(6/17) 정오 · 5화 총기 추적의 씨앗(현장의 탄피)
 
 ---
@@ -97,8 +97,8 @@
 027. CALLAWAY: Then the country will know you tried. Results, Elias. Poetry afterwards.
     캘러웨이: 그럼 자네가 애썼다는 걸 온 나라가 알겠지. 결과야, 일라이어스. 시는 나중에.
 
-028. SAMIRA: He said "you" four times and "we" once.
-    사미라: 장관님이 '자네'를 네 번, '우리'를 한 번 말씀하셨어요.
+028. SAMIRA: He said "you" three times and "we" never.
+    사미라: 장관님이 '자네'는 세 번 말씀하시고 '우리'는 한 번도 안 하셨어요.
 
 029. ELIAS: I counted too. Book the plane. And Tom, don't tell anyone where your people are looking. Not even me, on this phone.
     일라이어스: 나도 셌어. 비행기 잡아. 그리고 톰, 너희 쪽이 어디를 찾고 있는지 아무한테도 말하지 마. 나한테도, 이 전화로는.
@@ -236,7 +236,7 @@
     일라이어스: 주지사님. 카메라 없는 데서 만나 주셔서 감사합니다.
 
 074. COLTER: The cameras are right downstairs, son. So is my statement.
-    콜터: 카메라는 바로 아래층에 있다오. 내 성명도 그렇고.
+    콜터: 카메라는 바로 아래층에 있다오, 젊은이. 내 성명도 그렇고.
 
 075. ELIAS: Then let's make the statement worth reading. Monday at noon, what exactly are you closing?
     일라이어스: 그럼 그 성명을 읽을 만한 걸로 만들어 보죠. 월요일 정오에 정확히 뭘 닫으시겠다는 겁니까?
@@ -389,13 +389,13 @@
     일라이어스: 그럼 그 어머니들께 멕시코가 이 일을 이끈다고 말씀하세요. 사실이 될 거고, 그 말을 한 사람은 장관님이 될 겁니다.
 
 125. VALERIA: We'll consider it. And Señor Grant, the water talks wait until she's found. I can't send water to Texas while Texas threatens my bridges.
-    발레리아: 검토해 보죠. 그리고 그랜트 씨, 물 협상은 그 여자를 찾을 때까지 멈춰요. 텍사스가 내 다리를 위협하는 동안 텍사스에 물을 보낼 순 없어요.
+    발레리아: 검토해 보죠. 그리고 그랜트 씨, 물 협상은 그 여자를 찾을 때까지 멈춰요. 텍사스가 우리 다리를 위협하는 동안 텍사스에 물을 보낼 순 없어요.
 
 126. ELENA: Sit, both of you. Tomás, move the newspapers. Mijo, you're having caldo. Nobody in this house negotiates on an empty stomach.
     엘레나: 둘 다 앉아. 토마스, 신문 치워. 얘야, 넌 칼도 먹어. 이 집에선 아무도 빈속으로 협상 안 해.
 
 127. ELIAS: Thank you, Elena. It smells like my father's kitchen, except with better spices.
-    일라이어스: 고맙습니다, 어머님. 우리 아버지 부엌 냄새가 나네요. 향신료만 더 좋고요.
+    일라이어스: 고맙습니다, 어머님. 저희 아버지 부엌 냄새가 나네요. 향신료만 더 좋고요.
 
 128. ELENA: I taught her, you know. Marisol. Eighth grade, Texas history, 2005. She sat in the second row and corrected a date on my board once.
     엘레나: 내가 그 애를 가르쳤어, 알지? 마리솔. 2005년, 8학년 텍사스 역사. 둘째 줄에 앉았는데, 한번은 칠판에 쓴 내 연도를 고쳐 줬어.
@@ -410,13 +410,13 @@
     프랭크: 일라이어스? 사람 많은 집에 있는 것 같구나.
 
 132. ELIAS: I'm in Tom's mother's kitchen, Dad. She's feeding me before you can ask.
-    일라이어스: 톰 어머니 부엌이야, 아빠. 아빠가 묻기도 전에 밥 먹이고 계셔.
+    일라이어스: 톰 어머니 부엌이에요, 아빠. 아빠가 묻기도 전에 밥을 먹여 주고 계세요.
 
 133. FRANK: Then I like her already. I saw the news about the agent. In 1985 I put Camarena's picture on my classroom wall for a month. The kids kept asking if he'd been found.
     프랭크: 그럼 벌써 그분이 마음에 드는구나. 그 요원 뉴스 봤다. 1985년에 카마레나 사진을 한 달 동안 교실 벽에 붙여 놨었지. 애들이 계속 찾았냐고 묻더라.
 
 134. ELIAS: What did you tell them when he was?
-    일라이어스: 찾았을 때는 뭐라고 했어?
+    일라이어스: 찾았을 때는 뭐라고 하셨어요?
 
 135. FRANK: That the people who loved him would want the truth more than revenge. One boy said that was the saddest thing he'd ever heard. He was probably right.
     프랭크: 그를 사랑한 사람들은 복수보다 진실을 더 원할 거라고. 한 녀석이 그게 자기가 들어 본 것 중에 제일 슬픈 말이래. 아마 그 녀석 말이 맞았을 거다.
@@ -473,12 +473,12 @@
 - **proof of life** — 생존 증거 / 납치 사건에서 피해자가 살아 있다는 증거 (008)
 - **the liar's dividend** — 거짓말쟁이의 배당 / 무엇이든 가짜일 수 있게 되면 진짜도 '가짜'라고 우길 수 있게 되는 효과 (020–021)
 - **burn a source** — 정보원을 노출시켜 쓸 수 없게(위험하게) 만들다 (046)
-- **confidential source / asset** — 비밀 정보원 / 정보기관의 '자산' (035)
+- **asset** — 정보기관의 '자산'(비밀 정보원) / "an Agency asset" (035)
 - **liaison channel** — 연락 채널 / 기관 간 공식 정보 교환 경로 (041)
 - **You're bluffing.** — 허세 부리시네요 / 상대의 블러핑을 짚는 말 (049)
 - **port of entry** — 국경 검문소(입국 심사 지점), 연방 소관 (079)
 - **might as well be closed** — 닫은 거나 다름없다 (079)
-- **federal–state standoff** — 연방과 주의 대치 / 콜터의 '안전 검사' 압박 (076–080, 106)
+- **Perfectly legal.** — 완벽하게 합법 / 콜터의 '안전 검사' 압박, 연방–주 대치 (076–080, 106)
 - **Let me be very clear…** — 분명히 말씀드리죠 / 위협을 돌려 말하는 정중한 경고 (095)
 - **Is that a threat? / It's a question I'll have to ask.** — 협박을 질문으로 바꿔 받는 화법 (096–097)
 - **joint search cell** — 공동 수색 본부 / 멕시코 지휘, 미국 비무장 참여 (101, 118)

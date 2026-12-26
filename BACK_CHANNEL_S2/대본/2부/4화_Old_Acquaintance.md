@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 2013년 오만 비밀 채널 — 칼리드가 '이 방석에 앉은 미국인' 이야기로 꺼내고, 캄란이 "로하니가 당선돼서 열린 문"이라고 하자 칼리드가 "2013년 3월, 아마디네자드 시절, 그리고 그 전해 여름에 이미 열렸다"고 바로잡는다. 일라이어스는 2013년 미국이 동맹에게 몇 달간 숨긴 대가를 들어 인도에 전부 알리겠다고 한다 · 1987년 어니스트 윌(캄란 아버지의 기억)
 > - 전술 태그: [비밀] [블러핑] [거짓말] [유출] [설득]
-> - 이번 화의 핵심 표현: attribution / attribution freeze / reflagging / forensic analysis / freedom of navigation(암시) / readout / Officially, we have never met. Unofficially, you are late. / It is a weather report. / Tehran does not know. vs. Nobody in Tehran knows.
+> - 이번 화의 핵심 표현: attribution / attribution freeze / reflagging / hold both halves / With all due respect… / readout / Officially, we have never met. Unofficially, you are late. / It is a weather report. / Tehran does not know. vs. Nobody in Tehran knows.
 > - 복선/연결: 시즌 3 몬트리올 ICAO 채널·다리우시 석방(무스카트 경유, 2027년 4월)·피에르뤽의 동선 판매·레나의 기사·캄란 딸 학교 앞의 차 · 착륙 18분 전 텔레그램에 착륙 시각 유출 → 사미라의 새 페이지 '일정표'(2부 8화) · F-5 파일이 피격 세 시간 반 전(테헤란 시간 정오) 페르시아어 채널에 "오늘 밤, 해협을 지켜봐라"라는 한 줄과 함께 도착(가짜와 피격이 같은 손이라는 첫 단서 → 5·11화) · 오만이 '양쪽 반쪽'을 맡는 포렌식 비교와 배후 지목 동결(2부 10·12화) · 캄란의 값: 월요일(12/17)까지 국무장관의 카메라 앞 한 문장(5화) · 장관실 피터 보이트가 주소까지 넣은 결과 보고를 요구(6·8화) · 로지의 조기 지원 결과 12/15 19:00
 
 ---
@@ -88,8 +88,8 @@
 024. ELIAS: Lena Voss. She wasn't ours then. She isn't ours now, either. She's hers.
     일라이어스: 레나 보스. 그땐 우리 편이 아니었어. 지금도 아니고. 레나는 레나 편이야.
 
-025. SAMIRA: Washington's position, so we've said it out loud once. No attribution. Reflagging is still on the President's desk. The CENTCOM video is fake, and we've said so.
-    사미라: 워싱턴 입장, 소리 내서 한 번 정리할게요. 배후 지목 없음. 재국적화는 아직 대통령 책상 위에. 중부사령부 영상은 가짜고, 이미 그렇게 발표했고요.
+025. SAMIRA: Washington's position, so we've said it out loud once. No attribution. Reflagging is still on the Secretary's desk. The CENTCOM video is fake, and we've said so.
+    사미라: 워싱턴 입장, 소리 내서 한 번 정리할게요. 배후 지목 없음. 재국적화는 아직 장관 책상 위에. 중부사령부 영상은 가짜고, 이미 그렇게 발표했고요.
 
 026. ELIAS: Meanwhile the Godavari Star is on the evening news in four languages, and the insurance markets are having the best week of their year.
     일라이어스: 그사이 고다바리 스타호는 네 개 언어로 저녁 뉴스에 나오고 있고, 보험 시장은 올해 최고의 한 주를 보내고 있지.
@@ -232,8 +232,8 @@
 072. KAMRAN: That is either very honest or very stupid.
     캄란: 아주 정직하거나 아주 멍청하거나, 둘 중 하나네요.
 
-073. ELIAS: Then let me be honest a little longer. We have a track. Radar, from the night of the third. It doesn't start on the Omani side of the strait.
-    일라이어스: 그럼 조금만 더 정직해 보죠. 우리한테 항적이 있습니다. 3일 밤의 레이더 기록이요. 해협 오만 쪽에서 시작하지 않습니다.
+073. ELIAS: Then let me be honest a little longer. We have a track. Radar, from the afternoon of the third. It doesn't start on the Omani side of the strait.
+    일라이어스: 그럼 조금만 더 정직해 보죠. 우리한테 항적이 있습니다. 3일 오후의 레이더 기록이요. 해협 오만 쪽에서 시작하지 않습니다.
 
 074. KAMRAN: Mr. Grant, if you had a radar track that began in Iranian water, you would not be eating dates in Qurum. You would be in New York, at the Security Council, with slides.
     캄란: 그랜트 씨, 이란 해역에서 시작하는 레이더 항적이 있었으면 당신은 쿠룸에서 대추야자를 먹고 있지 않을 거예요. 뉴욕 안보리에서 슬라이드를 띄우고 있겠죠.
@@ -275,43 +275,43 @@
     프랭크: 일라이어스? 여기 7시 40분이다. 어디 불났냐?
 
 087. ELIAS: Only a ship, Dad. Same one as last week.
-    일라이어스: 배 한 척만요, 아빠. 지난주 그 배.
+    일라이어스: 배 한 척뿐이야, 아빠. 지난주 그 배.
 
 088. FRANK: Did you eat?
-    프랭크: 밥은 먹었냐?
+    프랭크: 밥은 먹었니?
 
 089. ELIAS: Dates, cardamom coffee, and lamb with rice. Khalid kept filling my plate.
-    일라이어스: 대추야자, 카다멈 커피, 양고기 밥이요. 칼리드 박사님이 자꾸 접시를 채워 줬어요.
+    일라이어스: 대추야자, 카다멈 커피, 양고기 밥. 칼리드 박사님이 자꾸 접시를 채워 줬어.
 
 090. FRANK: That counts. A man who feeds you before he says no is a man who wants to say yes later.
     프랭크: 그럼 먹은 거다. 안 된다고 말하기 전에 밥부터 먹이는 사람은 나중에 된다고 말하고 싶은 사람이야.
 
 091. ELIAS: Is that a real saying?
-    일라이어스: 그거 진짜 있는 말이에요?
+    일라이어스: 그거 진짜 있는 말이야?
 
 092. FRANK: It's a Dayton saying. I made it up Tuesday. Rosie called me at eleven last night.
     프랭크: 데이턴 속담이다. 화요일에 내가 지었지. 로지가 어젯밤 열한 시에 전화했더라.
 
 093. ELIAS: Is she okay?
-    일라이어스: 괜찮대요?
+    일라이어스: 괜찮대?
 
 094. FRANK: Results come out tomorrow at seven p.m. She asked me what "deferred" means, and whether it's just a polite word for no.
     프랭크: 결과가 내일 저녁 일곱 시에 나온대. '보류(deferred)'가 무슨 뜻이냐고, 그냥 '안 된다'를 점잖게 하는 말 아니냐고 묻더라.
 
 095. ELIAS: What did you tell her?
-    일라이어스: 뭐라고 하셨어요?
+    일라이어스: 뭐라고 했어?
 
 096. FRANK: I said I taught forty years, and I've seen "deferred" turn into "yes" more often than into anything else. Then I told her to call her father.
     프랭크: 사십 년 가르쳐 보니 '보류'가 다른 무엇보다 '합격'으로 바뀌는 걸 더 많이 봤다고 했지. 그리고 네 아빠한테 전화하라고 했다.
 
 097. ELIAS: I'll call her tonight. Before the results, not after.
-    일라이어스: 오늘 밤에 전화할게요. 결과 나오기 전에. 나온 다음 말고.
+    일라이어스: 오늘 밤에 전화할게. 결과 나오기 전에. 나온 다음 말고.
 
 098. FRANK: Good. And next Thursday I'm doing nineteen seventy-three at the library. The oil embargo, gas lines on Third Street. Want to hear my opening line?
     프랭크: 그래야지. 그리고 다음 주 목요일 도서관 강좌는 1973년이다. 석유 금수, 서드 스트리트 주유소 줄. 첫 문장 들어 볼래?
 
 099. ELIAS: Save it. I have a feeling I'm going to need nineteen seventy-three.
-    일라이어스: 아껴 두세요. 왠지 1973년이 필요할 것 같아요.
+    일라이어스: 아껴 둬. 왠지 1973년이 필요할 것 같아.
 
 100. FRANK: Everybody does, eventually. Go eat the rice.
     프랭크: 결국은 다들 필요하지. 가서 밥 먹어라.
@@ -355,14 +355,14 @@
 113. KAMRAN: And what exactly is "yours"?
     캄란: '우리 것'이란 게 정확히 뭐죠?
 
-114. ELIAS: Everything our ships and satellites saw that night, minus the parts that would tell you how they see. Khalid's people put the two side by side.
-    일라이어스: 그날 밤 우리 함정과 위성이 본 전부요. 어떻게 보는지 드러나는 부분만 빼고요. 칼리드 쪽 사람들이 그 둘을 나란히 놓고 보는 겁니다.
+114. ELIAS: Everything our ships and satellites saw that afternoon, minus the parts that would tell you how they see. Khalid's people put the two side by side.
+    일라이어스: 그날 오후 우리 함정과 위성이 본 전부요. 어떻게 보는지 드러나는 부분만 빼고요. 칼리드 쪽 사람들이 그 둘을 나란히 놓고 보는 겁니다.
 
 115. KAMRAN: And then?
     캄란: 그다음엔요?
 
 116. ELIAS: Then Oman says one sentence, to both capitals, at the same minute. Until that minute, Washington names nobody, and Tehran names nobody.
-    일라이어스: 그다음 오만이 한 문장을 두 수도에 같은 분에 말합니다. 그 순간까지 워싱턴도 아무도 지목하지 않고, 테헤란도 아무도 지목하지 않는 겁니다.
+    일라이어스: 그다음 오만이 두 수도에 같은 시각에 한 문장을 말합니다. 그 순간까지 워싱턴도 아무도 지목하지 않고, 테헤란도 아무도 지목하지 않는 겁니다.
 
 117. KAMRAN: An attribution freeze. My hardliners will call it surrender. Yours will call it Munich.
     캄란: 배후 지목 동결이라. 우리 강경파는 항복이라고 하겠죠. 당신네는 뮌헨이라고 할 거고요.
@@ -473,14 +473,14 @@
 - **Officially, we have never met. Unofficially, you are late.** — 캄란의 시즌 3 인사. 비밀 채널의 존재를 부인하면서 인정하는 화법 (035)
 - **attribution** — (공격의) 배후 지목 / No attribution. (025)
 - **attribution freeze** — 배후 지목 동결. 양측 모두 증거가 나올 때까지 누구도 지목하지 않기로 하는 합의 (116–117)
-- **reflagging** — 재국적화. 외국 유조선에 자국 국기를 달아 해군 보호 대상으로 만드는 것 / Reflagging is still on the President's desk. (025, 057)
+- **reflagging** — 재국적화. 외국 유조선에 자국 국기를 달아 해군 보호 대상으로 만드는 것 / Reflagging is still on the Secretary's desk. (025, 057)
 - **With all due respect…** — 정중함을 앞세운 반격. 양쪽이 같은 틀로 주고받는다 (047–048)
 - **It is a weather report.** — 협박을 '예보'로 포장하는 완곡어법 (055–056)
 - **Tehran does not know. / Nobody in Tehran knows.** — 같은 말, 다른 뉘앙스. 앞의 것은 정부의 공식 입장, 뒤의 것은 개인들의 앎까지 부정하는 말 (046, 103)
 - **a bluff is like a guest who comes without a gift** — 허세는 다들 알아채지만 아무도 말하지 않는다 (077)
 - **stop decorating** — 꾸밈을 멈추다. 블러핑을 거두고 사실을 말하다 (079)
 - **a sentence state television cannot cut in half** — 편집으로 왜곡할 수 없는 공개 발언 (083)
-- **forensic comparison / hold both halves** — 중재국이 양측 자료를 나란히 놓고 대조하는 방식 (112–116, 141)
+- **put the two side by side / hold both halves** — 중재국이 양측 자료를 나란히 놓고 대조하는 방식 (112–116, 141)
 - **promising something I don't have yet** — 아직 권한이 없는 약속. 일라이어스의 위험한 습관 (122)
 - **Credit is the cheapest thing in Washington.** — 공은 싸게 넘기고 값은 나중에 치른다(캘러웨이 복선) (126)
 - **readout** — 회의 결과 보고 / Peter Voight wants the full readout tonight. (145–146)

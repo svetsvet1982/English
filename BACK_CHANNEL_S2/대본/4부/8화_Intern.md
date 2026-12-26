@@ -59,7 +59,7 @@
     로지: 감사합니다. 화장실 얘긴 들었어요.
 
 015. BRENNAN: Grant. Any relation?
-    브레넌: 그랜트라. 혹시 친척?
+    브레넌: 그랜트라. 혹시 친척이에요?
 
 016. ROSIE: It's a common name.
     로지: 흔한 이름이에요.
@@ -221,7 +221,7 @@
     일라이어스: 지루한 방법으로 알아내겠다는 거야. 홀리한테 돌아가. 홀리가 하라는 대로만 해. 구내식당에서 절대 안 마주칠게.
 
 069. SAMIRA: Phones in the box, sir. The room is clean. Lena's on the landline, and she's got her whole desk on.
-    사미라: 휴대전화 상자에 넣으세요, 부장관님. 방은 깨끗해요. 레나는 유선 전화에 있고, 데스크 전원이 다 붙어 있어요.
+    사미라: 휴대전화 상자에 넣으세요, 부장관님. 방은 깨끗해요. 레나는 유선 전화로 연결돼 있고, 검증 데스크 사람들도 다 붙어 있어요.
 
 070. ELIAS: Before Lena. Samira, check one thing for me. Officially. Has GPA got a clearance hold on a rebuttal to the video?
     일라이어스: 레나 전에. 사미라, 하나만 확인해 줘. 공식적으로. GPA 영상 반박문에 승인 보류가 걸려 있어?
@@ -266,7 +266,7 @@
     레나: 그래서 영리한 거예요. 아무도 믿을 필요가 없어요. 다들 부장관님을 조금만 의심하면 되거든요.
 
 084. SAMIRA: Sir, the Secretary's on the other line. He says it's personal.
-    사미라: 부장관님, 장관님이 다른 회선에 계세요. 개인적인 거래요.
+    사미라: 부장관님, 장관님이 다른 회선에 계세요. 개인적인 일이래요.
 
 085. ELIAS: Lena, stay on. I'll take him in the hall.
     일라이어스: 레나, 끊지 말고 있어요. 장관님은 복도에서 받을게.
@@ -323,7 +323,7 @@
     레나: 2030년에요? 전부죠. 아. 아, 알겠다.
 
 103. ELIAS: I'm not going to tell anyone what I said. I'm not credible on that, and the Department isn't allowed to say it today. But a hundred and forty people were in that room.
-    일라이어스: 내가 뭐라고 했는지 누구한테도 말하지 않을 거예요. 거기엔 내가 신빙성이 없고, 오늘은 부처도 말할 수 없으니까요. 하지만 그 방엔 140명이 있었어요.
+    일라이어스: 내가 뭐라고 했는지 누구한테도 말하지 않을 거예요. 그 문제에선 내 말이 신빙성이 없고, 오늘은 부처도 말할 수 없으니까요. 하지만 그 방엔 140명이 있었어요.
 
 104. SAMIRA: So we ask them to post their own recordings. Unedited.
     사미라: 그러니까 그 사람들한테 자기 녹음을 올려 달라고 하자는 거네요. 편집 없이.
@@ -370,8 +370,8 @@
 118. ELIAS: Okay. That's fair.
     일라이어스: 그래. 그건 인정.
 
-119. ROSIE: Can I tell you something I didn't tell Holly? This morning, for my whole lunch hour, I believed it.
-    로지: 홀리 팀장님한테 안 한 말 해도 돼? 오늘 아침에 그거 보고, 점심시간 내내 믿었어.
+119. ROSIE: Can I tell you something I didn't tell Holly? Today, for my whole lunch hour, I believed it.
+    로지: 홀리 팀장님한테 안 한 말 해도 돼? 오늘 그거 보고, 점심시간 내내 믿었어.
 
 120. ELIAS: That's what it's built for. An hour is a long time on the internet.
     일라이어스: 그러라고 만든 거야. 인터넷에서 한 시간이면 긴 시간이야.
@@ -440,7 +440,7 @@
     로지: 그럼 지금 물을게. 아빠만 할 수 있는 말을 해 봐.
 
 142. ELIAS: When you were nine, you made me a business card. Crayon, on the back of a cereal box. "Elias Grant, Professional Door Finder." You spelled professional with two f's.
-    일라이어스: 네가 아홉 살 때 나한테 명함을 만들어 줬어. 시리얼 상자 뒷면에 크레용으로. "일라이어스 그랜트, 전문 문 찾기 전문가." 'professional'을 f 두 개로 썼지.
+    일라이어스: 네가 아홉 살 때 나한테 명함을 만들어 줬어. 시리얼 상자 뒷면에 크레용으로. "일라이어스 그랜트, 문 찾기 전문가." 'professional'을 f 두 개로 썼지.
 
 143. ROSIE: I did not.
     로지: 안 그랬거든.

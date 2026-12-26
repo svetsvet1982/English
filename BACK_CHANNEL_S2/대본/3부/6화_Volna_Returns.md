@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 6화 · 서사 기능: 새 위협의 등장 · 블러핑 대결 · 배신의 복선
-> - 배경: 국무부 7층 진짜 방(2030년 4월 4일 목요일 07:00) → 국무장관 집무실(09:30) → 뉴욕 워싱턴 스퀘어 공원 체스 테이블(14:00) → 워싱턴행 아셀라 열차, 베데스다·데이턴과 통화(저녁) → 같은 열차, 사미라(밤)
+> - 배경: 국무부 7층 진짜 방(2030년 4월 4일 목요일 07:00) → 국무장관 집무실(09:00) → 뉴욕 워싱턴 스퀘어 공원 체스 테이블(14:00) → 워싱턴행 아셀라 열차, 베데스다·데이턴과 통화(저녁) → 같은 열차, 사미라(밤)
 > - 등장인물: 일라이어스 그랜트, 사미라 하다드, 로버트 캘러웨이 국무장관, 크레이그 던모어(국방부 정책 담당 차관), 드미트리 소콜로프(러시아 외무차관), 로지 그랜트(전화), 프랭크 그랜트(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1993년 모가디슈('블랙호크 다운') — 던모어가 "소말리아는 아프리카가 군대를 삼킨다는 걸 증명했다"며 사헬 불개입을 주장하자, 일라이어스가 바로잡는다: 1992년 12월 '희망 회복 작전'은 기근 구호로 시작해 성과를 냈고, 1993년 6월 파키스탄 평화유지군 24명 피살 뒤 안보리 결의 837호로 임무가 '아이디드 추적'으로 바뀌었으며, 10월 3~4일 교전에서 미군 18명이 숨졌다. 클린턴은 1994년 3월 31일까지 철수를 발표했고, 반년 뒤 르완다에서 미국은 움직이지 않았다. 교훈은 "가지 마라"가 아니라 "말없이 임무를 바꾸지 마라, 빈자리를 남기지 마라". 드미트리는 같은 사건을 비틀어 "미국은 안 오니 누군가는 지켜야 한다"고 볼나를 정당화한다
 > - 전술 태그: [블러핑] [비밀] [설득] [배신의 복선]
-> - 이번 화의 핵심 표현: private military company / guard contract / mission creep / sanctions designation / international monitoring / attribution / "not involved" vs. "not responsible" / on a leash / Did you say that? — Not in this park.
+> - 이번 화의 핵심 표현: security partner / guard contract / tender / designation package / international monitoring / boots / "not involved" vs. "not responsible" / on a leash / Did you say that? — Not in this park.
 > - 복선/연결: 시즌 1의 볼나 시큐리티 그룹(상트페테르부르크·키프로스, 나르바 다리 41명 + 셰퍼드 1마리) 재등장 · 3화 마이가의 경고("첫 신호에 받는 러시아인들") → 4/3 밤 국영 TV 아젤리크노르 경비 계약 발표 · **정보 이동①(아이샤→일라이어스)**: 3/30 벵가지발 전세기, 볼나 선발대 30명 + 셰퍼드 — 발표 닷새 전 도착 · **정보 이동②(드미트리→일라이어스)**: 에스토니아 이후 국방부 '목줄', 계약 서명은 국방부 산하 국영 수출 회사 명의(드미트리 주장) · 일라이어스의 블러핑: 재무부가 볼나 키프로스 계좌 제재 지정 준비(사실 아님) · **배신의 복선**: 캘러웨이가 대사관 전문 도착 전에 계약 금액(연 3,800만 달러)을 앎 → 사미라 '다른 페이지' · 드미트리 "모스크바는 니제르 편지를 쓰지 않았다" · 체스: 수 없음(드미트리 "다음 수 생각 중") → 10화 · 로지는 합격생 주말(4/26~27)에 아빠가 오길 바람
 
 ---
@@ -70,8 +70,8 @@
 018. ELIAS: Good. Don't. But keep the pencil sharp.
     일라이어스: 좋아. 긋지 마. 대신 연필은 깎아 둬.
 
-019. SAMIRA: Three more things. The Secretary wants you at nine-thirty. Dunmore from the Pentagon will be there.
-    사미라: 세 가지 더요. 장관님이 9시 반에 부르세요. 국방부 던모어 차관도 온대요.
+019. SAMIRA: Three more things. The Secretary wants you at nine. Dunmore from the Pentagon will be there.
+    사미라: 세 가지 더요. 장관님이 9시에 부르세요. 국방부 던모어 차관도 온대요.
 
 020. ELIAS: Dunmore. So they've already decided what we're not going to do.
     일라이어스: 던모어라. 그럼 우리가 뭘 안 할지는 벌써 정했겠네.
@@ -163,8 +163,8 @@
 049. ELIAS: Not yet. But three weeks ago nobody thought he'd allow an inquiry.
     일라이어스: 아직은요. 하지만 3주 전엔 아무도 그가 조사를 허락할 거라 생각 안 했죠.
 
-050. CALLAWAY: Let me tell you how this looks from here. A Russian guard on a Nigerien mine isn't my problem. Thirty-eight million dollars a year to keep Africans from stealing their own uranium. Let Moscow pay the headache.
-    캘러웨이: 여기서 어떻게 보이는지 말해 주지. 니제르 광산에 러시아 경비가 서는 건 내 문제가 아니야. 아프리카 사람들이 자기 우라늄을 훔치지 못하게 지키는 데 연 3,800만 달러. 골치는 모스크바가 사라고 해.
+050. CALLAWAY: Let me tell you how this looks from here. A Russian guard on a Nigerien mine isn't my problem. Thirty-eight million dollars a year to keep Africans from stealing their own uranium. Let Moscow have the headache.
+    캘러웨이: 여기서 어떻게 보이는지 말해 주지. 니제르 광산에 러시아 경비가 서는 건 내 문제가 아니야. 아프리카 사람들이 자기 우라늄을 훔치지 못하게 지키는 데 연 3,800만 달러. 골치는 모스크바가 앓으라고 해.
 
 051. ELIAS: Thirty-eight million.
     일라이어스: 3,800만이요.
@@ -272,7 +272,7 @@
     일라이어스: 그 목줄을 설명해 봐.
 
 086. DMITRI: Volna is now licensed by a directorate of our Ministry of Defense. The Niger contract is signed in the name of a state export company. Every man has a file, every rifle has a number.
-    드미트리: 볼나는 이제 우리 국방부 산하 한 국에서 허가를 받아. 니제르 계약은 국영 수출 회사 명의로 서명됐고. 사람마다 파일이 있고, 소총마다 번호가 있어.
+    드미트리: 볼나는 이제 우리 국방부 산하 부서 한 곳에서 허가를 받아. 니제르 계약은 국영 수출 회사 명의로 서명됐고. 사람마다 파일이 있고, 소총마다 번호가 있어.
 
 087. ELIAS: So the Kremlin is responsible.
     일라이어스: 그럼 크렘린이 책임지는 거네.
@@ -439,7 +439,7 @@
 141. ROSIE: That's so State Department of you. Love you. Grandpa's making me do dishes.
     로지: 완전 국무부스럽다. 사랑해. 할아버지가 설거지하래.
 
-142. FRANK: Nobody's making anybody. Goodnight, son.
+142. FRANK: Nobody's making anybody. Good night, son.
     프랭크: 누가 누굴 시켜. 잘 자라, 아들.
 
 143. SAMIRA: Was it worth the train?
@@ -460,8 +460,8 @@
 148. ELIAS: Early March. The same week the forged letter landed.
     일라이어스: 3월 초. 위조 편지가 떨어진 바로 그 주.
 
-149. SAMIRA: And the same week someone bought uranium in Geneva. Do I draw the line now?
-    사미라: 그리고 누가 제네바에서 우라늄을 산 바로 그 주이기도 하죠. 이제 선 그을까요?
+149. SAMIRA: And a week after someone bought uranium in Geneva. Do I draw the line now?
+    사미라: 그리고 누가 제네바에서 우라늄을 사고 일주일 뒤이기도 하죠. 이제 선 그을까요?
 
 150. ELIAS: Not yet. Sharpen the pencil, Samira. Somebody's hand is on the other end of that collar, and it isn't in Moscow.
     일라이어스: 아직. 연필 깎아 둬, 사미라. 그 목걸이 반대쪽 끝을 누가 잡고 있어. 그리고 그 손은 모스크바에 있지 않아.
@@ -471,7 +471,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **private military company / security partner** — 민간 군사 기업 / 정부가 그들을 부르는 완곡어 (003)
-- **guard contract / tender** — 경비 계약 / 입찰 (015, 147)
+- **guard contract / tender** — 경비 계약 / 입찰 (003, 015, 147)
 - **keep the pencil sharp** — 아직 선은 긋지 말되 언제든 그을 준비를 해 두라 (018, 150)
 - **boots (on the ground)** — 지상군 파병을 가리키는 관용어 (032)
 - **mission creep** — 임무가 소리 없이 넓어지는 것; 모가디슈의 진짜 교훈 (041, 045)

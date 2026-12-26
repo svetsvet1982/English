@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1994년 카터 전 대통령의 방북과 제네바 합의 — 일라이어스가 "TV 앞에서 혼자 발표하지 않는다"는 조건의 근거로 꺼내고, 캘러웨이가 "카터가 다 퍼 줬다"고 왜곡하자 일라이어스가 동결이 IAEA 감시 아래 2002년까지 이어졌다고 반박한다. 보조: 김일성의 사망(1994년 7월 8일)
 > - 전술 태그: [설득] [블러핑] [거짓말] [유출] [세 번째 문]
-> - 이번 화의 핵심 표현: private envoy / humanitarian mission / deniability / readout / prior notification / proof of life / "That would be a little difficult." (두 번째 뜻) / on my own authority / a man in a room
+> - 이번 화의 핵심 표현: private envoy / humanitarian mission / deniability / give away the store / proof of life / "That would be a little difficult." (두 번째 뜻) / You don't do a Carter. / a man in a room
 > - 복선/연결: 그레이스 복귀(금요일 이재원 서명 서한) · 캘러웨이 "Andrews에서 그 옆에 서는 건 나야" → 밤에 장관실이 CNN에 '장관의 인도적 임무'로 흘림(공을 챙기는 복선, 12화) · 보이트가 브랜트의 동선과 번호를 요구(2부 해임 복선) · 모리야마의 조건: 10월 22일 도쿄에서 리종화 직접 청취 → 9화
 
 ---
@@ -41,7 +41,7 @@
     일라이어스: 서울 누군가가 창피했던 거죠. 도슨 남매 건은 어디까지 왔어요?
 
 009. SAMIRA: Pyongyang still wants the apology letter. You said no, and you were right, but "no" doesn't bring two tourists home.
-    사미라: 평양은 여전히 사과 서한을 원해요. 부장관님은 거절했고, 그게 옳았지만, '거절'로 관광객 둘을 데려오진 못하죠.
+    사미라: 평양은 여전히 사과 서한을 원해요. 부장관님은 거절하셨고, 그게 옳았지만, '거절'로 관광객 둘을 데려오진 못하죠.
 
 010. ELIAS: No. So we stop sending officials and start sending a person.
     일라이어스: 그렇죠. 그러니까 관리를 보내는 건 그만두고 사람을 보내야죠.
@@ -56,7 +56,7 @@
     그레이스: 1994년의 지미 카터를 말씀하시는 거네요.
 
 014. ELIAS: I'm describing the part of Carter's trip I want, without the part I don't.
-    일라이어스: 카터 방북 중에 내가 원하는 부분만 말하는 거예요. 원하지 않는 부분은 빼고.
+    일라이어스: 카터 방북 중에 제가 원하는 부분만 말하는 거예요. 원하지 않는 부분은 빼고.
 
 015. SAMIRA: Which part don't you want?
     사미라: 원하지 않는 부분이 뭔데요?
@@ -107,7 +107,7 @@
     사미라: 솔직하게 말해도 될까요? 그거 이번 달에 하신 말 중에 제일 똑똑한 말이거나 제일 냉소적인 말이에요.
 
 031. ELIAS: It's honest, which is rarer than both. He really does want his uncle back, Samira. I'm just giving him a reason to go now.
-    일라이어스: 정직한 말이에요. 그게 둘 다보다 드물죠. 그 사람은 정말로 삼촌을 돌려받고 싶어 해요, 사미라. 난 지금 갈 이유를 주는 것뿐이에요.
+    일라이어스: 정직한 말이에요. 그게 둘 다보다 드물죠. 그 사람은 정말로 삼촌을 돌려받고 싶어 해요, 사미라. 전 지금 갈 이유를 주는 것뿐이에요.
 
 032. GRACE: Pyongyang will ask what he's bringing.
     그레이스: 평양은 그분이 뭘 가져오는지 물을 거예요.
@@ -137,7 +137,7 @@
     일라이어스: 그건 제 목소리가 아니었습니다, 의원님.
 
 041. BRANDT: That's what everybody says. I said it myself in 1998, about a quote in the Omaha paper, and that one was mine.
-    브랜트: 다들 그렇게 말하지. 나도 1998년에 오마하 신문에 실린 인용문 두고 그렇게 말했어. 그건 내 말이 맞았지만.
+    브랜트: 다들 그렇게 말하지. 나도 1998년에 오마하 신문에 실린 인용문 두고 그렇게 말했어. 그건 진짜 내 말이었는데도.
 
 042. ELIAS: Then you'll appreciate why I've come to ask for something that can't be faked.
     일라이어스: 그럼 제가 왜 위조할 수 없는 걸 부탁하러 왔는지 이해하시겠네요.
@@ -274,7 +274,7 @@
 086. CALLAWAY: I don't like sending a freelancer. Carter freelanced in ninety-four and gave away the store. Light-water reactors, free fuel oil, and Pyongyang cheated anyway.
     캘러웨이: 프리랜서를 보내는 건 마음에 안 들어. 카터가 94년에 제멋대로 해서 가게를 통째로 퍼 줬잖아. 경수로에 공짜 중유에, 그래도 평양은 결국 속였고.
 
-087. ELIAS: With respect, sir, the reactors were never finished, and what Carter got was a freeze. Yongbyon stopped making plutonium for eight years, with IAEA inspectors watching, until it collapsed in 2002.
+087. ELIAS: With respect, sir, the reactors were never finished, and what Carter got was a freeze. Yongbyon stopped making plutonium for eight years, with IAEA inspectors watching, until the deal collapsed in 2002.
     일라이어스: 송구하지만 장관님, 경수로는 끝내 완공되지 않았고, 카터가 얻어 낸 건 동결이었습니다. 영변은 2002년에 합의가 무너질 때까지 8년 동안 IAEA 사찰관이 지켜보는 가운데 플루토늄 생산을 멈췄어요.
 
 088. CALLAWAY: And then they cheated.
@@ -455,7 +455,7 @@
     사미라: "국무부 소식통에 따르면 캘러웨이 장관이 해럴드 브랜트 전 상원의원이 이끄는 대북 인도적 임무를 직접 승인했다." 자막으로 나가고 있어요. 항공편 번호까지요.
 
 147. ELIAS: The only office I gave that flight number to was his.
-    일라이어스: 내가 그 항공편 번호를 준 사무실은 그 방 하나뿐이에요.
+    일라이어스: 제가 그 항공편 번호를 준 사무실은 장관실 하나뿐이에요.
 
 148. SAMIRA: Brandt's on line two. He doesn't sound like a man who ordered cherry pie.
     사미라: 브랜트 의원이 2번 라인에 계세요. 체리 파이 주문한 사람 목소리는 아니에요.
@@ -480,7 +480,7 @@
 - **give away the store** — 다 퍼 주다, 지나치게 양보하다 (086, 089)
 - **buy time at a decent price** — 적당한 값에 시간을 벌다 (089)
 - **Close enough to those words that I wouldn't test it.** — 블러핑을 얼버무리는 표현 (093)
-- **prior notification** — 사전 통보 / Paragraph three of the paper I gave you (116)
+- **Paragraph three of the paper I gave you** — 도쿄 문서의 사전 통보(prior notification) 조항을 가리킨다 (116)
 - **"That would be a little difficult."** — 같은 말, 다른 뉘앙스: 7화에선 닫힌 문, 이번엔 "복도에서 기다려 달라" (121–125)
 - **What would it take for…?** — 협상 조건 묻기 / what it would take for Japan to come (128)
 - **humanitarian mission** — 인도적 임무 / 장관실이 CNN에 흘린 표현 (146)

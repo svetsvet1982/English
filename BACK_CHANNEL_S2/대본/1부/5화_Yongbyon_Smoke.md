@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 체르노빌 원전 사고 (1986) — 캘러웨이가 "소련은 몇 주 동안 숨겼다"고 과장하자 사미라가 '사흘'과 스웨덴 포르스마르크 경보로 바로잡고, 일라이어스는 '고발하는 나라가 아니라 재는 나라가 되자'는 논리로 탐지 비행과 비공개 원칙을 설득한다
 > - 전술 태그: [비밀] [공갈] [블러핑] [유출]
-> - 이번 화의 핵심 표현: defector / IAEA access / provenance / authentication / deepfake / readout / "We are aware of the reports." / "We'll consider it." / Don't push it.
+> - 이번 화의 핵심 표현: defector / IAEA access / provenance / authentication / deepfake / readout / "aware of the reports" / "We'll consider it." / Don't push it.
 > - 복선/연결: 리종화의 외투 안감 속 '무언가'(10화 선량계 배지) · 아내가 영변군에 있음 → 이름 비공개 · 한서연의 정보 공유 중단 위협 재등장(3화) · 레나 검증 데스크가 찾은 가짜 '영변 화재 영상'(간판의 '노동' 표기) — 가짜로 진짜를 덮는 수법 · 조선중앙통신이 F-1을 진짜처럼 인용 → 6화 서한 요구
 
 ---
@@ -196,8 +196,8 @@
 060. GRACE: That's what he said. It's not all he meant.
     그레이스: 그게 이분이 한 말이에요. 뜻은 그게 다가 아니고요.
 
-061. ELIAS: Mr. Ri, the world will ask how we know you're telling the truth. Last month the world believed a recording of me. Do you have anything that isn't just words?
-    일라이어스: 리 선생님, 세상은 선생님 말이 진실인지 어떻게 아느냐고 물을 겁니다. 지난달엔 세상이 제 가짜 녹음을 믿었어요. 말 말고 다른 게 있습니까?
+061. ELIAS: Mr. Ri, the world will ask how we know you're telling the truth. Two weeks ago the world believed a recording of me. Do you have anything that isn't just words?
+    일라이어스: 리 선생님, 세상은 선생님 말이 진실인지 어떻게 아느냐고 물을 겁니다. 2주 전엔 세상이 제 가짜 녹음을 믿었어요. 말 말고 다른 게 있습니까?
 
 062. RI: I have something. It is sewn inside my coat. I give it only to the doctors' people. Not to soldiers, not to radio.
     리종화: 있습네다. 외투 안에 꿰매 놨습네다. 의사 쪽 사람한테만 줍네다. 군인한테도, 라디오한테도 안 줍네다.
@@ -221,7 +221,7 @@
     일라이어스: 한 실장님. 막 전화드리려던 참이었습니다.
 
 069. HAN: Then let me save you the call. Mr. Ri is a guest of the Republic of Korea. His name, his testimony, and whatever is in his coat stay with us until Seoul decides otherwise.
-    한서연: 그럼 전화 드실 수고를 덜어 드리죠. 리 선생은 대한민국의 손님입니다. 그분 이름, 증언, 외투 안에 든 것까지 서울이 달리 결정할 때까지 저희가 갖고 있습니다.
+    한서연: 그럼 전화하실 수고를 덜어 드리죠. 리 선생은 대한민국의 손님입니다. 그분 이름, 증언, 외투 안에 든 것까지 서울이 달리 결정할 때까지 저희가 갖고 있습니다.
 
 070. ELIAS: People are sick in that county, Director. Every day we hold this, the North gets another day to bury it.
     일라이어스: 그 군에서 사람들이 아픕니다, 실장님. 우리가 이걸 붙들고 있는 하루하루가 북한에겐 묻을 수 있는 하루가 됩니다.
@@ -313,8 +313,8 @@
 099. ELIAS: Samira tells reporters where I am now?
     일라이어스: 사미라가 이제 기자한테 내 위치를 알려 줍니까?
 
-100. LENA: She tells me when you need to hear something. I run the deepfake verification desk now. Four people, two laptops, bad coffee.
-    레나: 들으셔야 할 얘기가 있을 때 알려 주죠. 저 요즘 딥페이크 검증 데스크 맡고 있잖아요. 네 명, 노트북 두 대, 형편없는 커피.
+100. LENA: She tells me when you need to hear something. I run the deepfake verification desk now. Five people, two laptops, bad coffee.
+    레나: 들으셔야 할 얘기가 있을 때 알려 주죠. 저 요즘 딥페이크 검증 데스크 맡고 있잖아요. 다섯 명, 노트북 두 대, 형편없는 커피.
 
 101. ELIAS: What did you hear?
     일라이어스: 뭘 들으셨는데요?
@@ -335,7 +335,7 @@
     레나: 우리 한국어 담당이 잡았어요. 간판에 '노동'이라고 써 있었는데, 남한식 표기예요. 북한에선 '로동', 리을로 써요. 영변에 서울식 표기 간판을 걸 사람은 없죠.
 
 107. ELIAS: So someone made a fake video of a real fire.
-    일라이어스: 그러니까 누가 진짜 화재의 가짜 영상을 만들었다.
+    일라이어스: 그러니까 누가 진짜 화재의 가짜 영상을 만들었다는 거네요.
 
 108. LENA: That's my question. Is the fire real? The satellite smoke is real, I've checked. But if I publish "fake video," half my readers will hear "fake fire."
     레나: 그게 제 질문이에요. 화재는 진짜예요? 위성에 찍힌 연기는 진짜예요. 확인했어요. 그런데 제가 '가짜 영상'이라고 쓰면 독자 절반은 '가짜 화재'로 알아들을 거예요.
@@ -480,7 +480,7 @@
 - **a promise wearing a bluff's coat** — 허세의 외투를 걸친 약속 / 한서연의 응수 (085)
 - **We'll consider it. / Don't push it.** — '검토하겠습니다'는 반쯤 열린 문, 밀지 말 것 (087–089)
 - **탈났다** — '고장 났다'와 '배탈 났다'를 함께 품은 말 / 같은 말, 다른 뉘앙스 (057–060)
-- **We are aware of the reports.** — 아는 것도 모르는 것도 드러내지 않는 공식 발언 (111–113)
+- **aware of the reports** — 아는 것도 모르는 것도 드러내지 않는 공식 발언 (111–113)
 - **deepfake** — 합성 영상 / '노동'과 '로동' 표기로 잡아낸 가짜 화재 영상 (104–106)
 - **Show the work, not the verdict.** — 판정보다 검증 과정을 공개하라 (121–123)
 - **Wheels up** — (항공기) 이륙 / Wheels up from Kadena at six (142)

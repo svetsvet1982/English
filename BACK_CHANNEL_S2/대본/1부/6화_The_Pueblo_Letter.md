@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 푸에블로호 승무원 석방 (1968) — 헤일이 "서명하고 부인하는" 우드워드 방식을 들고 나오며 "83명이 다 돌아왔다"고 과장하자 사미라가 82명(호지스 사망)으로 바로잡는다. 일라이어스는 같은 사례로 "그 방식은 배 한 척에 관한 고백이라 통했다. 가짜 목소리를 진짜로 만드는 문장은 미리 부인할 수 없다"고 거부한다
 > - 전술 태그: [공갈](북한) [설득] [블러핑] [유출]
-> - 이번 화의 핵심 표현: protecting power / verbatim / denial / synthetic audio / authentication / repudiate / proof of life / humanitarian release / 유감·사과·사죄
+> - 이번 화의 핵심 표현: protecting power / verbatim / denial / save face / authenticated statement / repudiate / proof of life / humanitarian release / 유감·사과·사죄
 > - 복선/연결: 북한 서한 초안이 F-1 문장을 그대로 인용(KCNA 영어에 없는 'talks first') → 위조자와 평양 강경파가 연결된 듯 보임(1부 표면의 의뢰인) · 일라이어스의 '진짜 서한'은 거부됐지만 흡입기는 전달됨 · 서한 초안이 F-1을 퍼뜨린 텔레그램 채널에 공개됨 → 8화 뉴욕 채널 침묵, 민간 특사안
 
 ---
@@ -38,7 +38,7 @@
     린드크비스트: 카일 도슨과 메건 도슨이 소파에 앉아 토요일 자 노동신문을 들고 있어요. 남자는 화나 보이고, 여자는 지쳐 보여요. 저쪽 방식의 생존 증거죠.
 
 008. SAMIRA: Detained Friday the twenty-eighth, from a Chinese tour boat on the Yalu. It stopped at a North Korean sandbar for photos.
-    사미라: 28일 금요일에 단둥에서 출발한 압록강 중국 관광선에서 억류됐어요. 사진 찍으라고 북한 쪽 모래톱에 배를 댔대요.
+    사미라: 28일 금요일에 압록강의 중국 관광선에서 억류됐어요. 사진 찍으라고 북한 쪽 모래톱에 배를 댔대요.
 
 009. LINDQVIST: The boat has done that for years. This time, soldiers were waiting. The Chinese passengers went back. The Americans did not.
     린드크비스트: 그 배는 몇 년째 그렇게 해 왔어요. 이번엔 군인들이 기다리고 있었죠. 중국인 승객들은 돌아갔고, 미국인 둘은 못 돌아갔어요.
@@ -65,10 +65,10 @@
     그레이스: 한국어로는 '사죄'예요. '사과'도 '유감'도 아니고요. 그게 중요해요.
 
 017. ELIAS: Explain it for Samira and for me.
-    일라이어스: 사미라랑 나한테 설명해 줘요.
+    일라이어스: 사미라랑 저한테 설명해 줘요.
 
-018. GRACE: "유감" is regret, the polite word governments use. "사과" is an apology. "사죄" is asking forgiveness for a crime. Same English word, three different confessions.
-    그레이스: '유감'은 유감, 정부들이 쓰는 점잖은 말이에요. '사과'는 사과고요. '사죄'는 죄를 용서해 달라고 비는 거예요. 영어로는 다 같은 단어인데, 고백의 무게가 세 가지예요.
+018. GRACE: "유감" is regret, the polite word governments use. "사과" is an apology. "사죄" is asking forgiveness for a crime. In English it all blurs into "sorry." In Korean, it's three different confessions.
+    그레이스: '유감'은 유감, 정부들이 쓰는 점잖은 말이에요. '사과'는 사과고요. '사죄'는 죄를 용서해 달라고 비는 거예요. 영어로는 다 '미안하다'로 뭉뚱그려지지만, 한국어로는 무게가 다른 고백 세 가지예요.
 
 019. ELIAS: And they chose the heaviest.
     일라이어스: 그리고 저쪽은 제일 무거운 걸 골랐고.
@@ -113,7 +113,7 @@
     그레이스: 서울에서 '검토'는 반쯤 열린 문이에요. 평양에선 더 높은 사람이 다시 부탁해 주길 바란다는 뜻이고요.
 
 033. ELIAS: Then they'll be asked again, by me, today. Samira, get an inhaler and a backup on a diplomatic pouch to Beijing tonight.
-    일라이어스: 그럼 오늘 내가 다시 부탁하면 되죠. 사미라, 흡입기랑 예비용 하나를 오늘 밤 베이징행 외교 행낭에 실어.
+    일라이어스: 그럼 오늘 제가 다시 부탁하면 되죠. 사미라, 흡입기랑 예비용 하나를 오늘 밤 베이징행 외교 행낭에 실어.
 
 034. SAMIRA: Already asking the medical unit for the brand. Her mother will know it.
     사미라: 벌써 의무실에 제품명 물어보고 있어요. 어머님이 아실 거예요.
@@ -145,7 +145,7 @@
 043. ELIAS: So Pyongyang wrote the letter, and someone else wrote one paragraph of it.
     일라이어스: 그러니까 서한은 평양이 썼는데, 한 문단은 다른 누가 쓴 거네요.
 
-044. SAMIRA: Or someone in Pyongyang is working with the people who built your voice. Put that on the F-list as a note, not a number.
+044. SAMIRA: Or someone in Pyongyang is working with the people who built your voice. I'll put that on the F-list as a note, not a number.
     사미라: 아니면 평양의 누군가가 부장관님 목소리를 만든 사람들이랑 손잡고 있거나요. F-목록에 번호 말고 메모로 적어 둘게요.
 
 045. ELIAS: Agreed. A note isn't a conclusion.
@@ -331,8 +331,8 @@
 105. CAROL: They'd still be home.
     캐럴: 그래도 집에는 오잖아요.
 
-106. ELIAS: Maybe. In 1968, a signature like that brought eighty-two sailors home. It also taught Pyongyang that Americans are worth more than paper. Every family since then has paid for that lesson.
-    일라이어스: 어쩌면요. 1968년엔 그런 서명으로 수병 82명이 집에 돌아왔습니다. 동시에 평양은 미국인이 종이보다 값이 나간다는 걸 배웠죠. 그 뒤로 모든 가족이 그 교훈의 값을 치렀습니다.
+106. ELIAS: Maybe. In 1968, a signature like that brought eighty-two men home. It also taught Pyongyang that Americans are worth more than paper. Every family since then has paid for that lesson.
+    일라이어스: 어쩌면요. 1968년엔 그런 서명으로 승무원 82명이 집에 돌아왔습니다. 동시에 평양은 미국인이 종이보다 값이 나간다는 걸 배웠죠. 그 뒤로 모든 가족이 그 교훈의 값을 치렀습니다.
 
 107. CAROL: I don't care about every family. I care about mine.
     캐럴: 다른 가족들은 상관없어요. 우리 가족만 중요해요.
@@ -458,7 +458,7 @@
     프랭크: 그럼 제대로 한 거다. 진실은 늘 값을 치르게 하지. 거짓말은 청구서를 나중에 보낼 뿐이고.
 
 148. SAMIRA: Deputy Secretary. Sorry, Frank. The draft letter just went public. Their version, all three paragraphs, Korean and English.
-    사미라: 부장관님. 죄송해요, 프랭크 할아버지. 서한 초안이 방금 공개됐어요. 저쪽 버전이요. 세 문단 전부, 한국어랑 영어로.
+    사미라: 부장관님. 죄송해요, 아버님. 서한 초안이 방금 공개됐어요. 저쪽 버전이요. 세 문단 전부, 한국어랑 영어로.
 
 149. ELIAS: Where?
     일라이어스: 어디서?
@@ -474,7 +474,7 @@
 - **consular access** — 영사 접견권 / I asked for consular access three times. (005)
 - **proof of life** — 생존 증거 / Proof of life, in their style. (007)
 - **verbatim** — 원문 그대로 / Shall I read it verbatim? (013), Verbatim, both directions. (082)
-- **유감 / 사과 / 사죄** — regret / apology / 죄를 비는 사죄 — 영어로는 같은 'apology'라도 무게가 다르다 (016–018, 024)
+- **유감 / 사과 / 사죄** — regret / apology / 죄를 비는 사죄 — 영어로는 다 'sorry'로 뭉뚱그려져도 무게가 다르다 (016–018, 024)
 - **a threat with good manners** — 예의 바른 협박 (029)
 - **sign and repudiate** — 서명하되 내용을 공개 부인하다(푸에블로 방식) (050)
 - **pre-repudiate** — 서명 전에 미리 부인하다 / You can't pre-repudiate that. (056)

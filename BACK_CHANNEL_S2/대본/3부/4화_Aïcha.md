@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1980년대 KGB의 'INFEKTION 작전' — 아이샤가 "진짜와 가짜를 섞으면 사람들은 둘 다 버린다"는 걸 설득하려고 꺼낸다. 1983년 인도의 작은 신문에 '미국 과학자'의 익명 편지로 심은 에이즈 기원설을, 1985년 소련 신문이 '독립된 출처'처럼 인용했고, 1987년쯤 80여 개국에 퍼졌으며, 1992년에야 프리마코프가 KGB의 소행을 인정했다. 교훈은 "거짓말은 그걸 원하는 수도에서 나오지 않고 멀리서 와서 순진해 보인다"는 것(리비아 중개상·파리 주간지와 같은 수법). 프랭크는 1924년 지노비예프 편지와 1999년 영국 정부 조사로 "거짓말 하나 되돌리는 데 75년"을 보탠다
 > - 전술 태그: [비밀] [설득] [공갈] [블러핑] [유출]
-> - 이번 화의 핵심 표현: chain of custody / hash / geolocation / provenance / metadata / forgery / fact-check / open-source verification / "We are reviewing the document." / same page, same hour
+> - 이번 화의 핵심 표현: chain of custody / hash / geolocation / metadata / forgery / national inquiry / a lie on life support / "We are reviewing the document." / same page, same hour
 > - 복선/연결: 1화 위조 문서의 세 가지 오류(레나) + 3화 마이가 쪽이 찾은 네 번째 오류(페잔 오어 트레이딩 1월 등록)를 사헬 베리프가 등기부로 재확인 · 단다코예는 파리에서 아이샤에게 전화 · 영상은 진짜(위치·그림자·기도 알림·불탄 자국 41개·틸라베리 병원 대장 19명·생존자 3명) · 캘러웨이 "공짜로 죽이지는 마라"(의심을 지렛대로, 배신의 복선) · 세 번째 문의 씨앗: '같은 페이지, 같은 시각'에 문서는 위조·영상은 진짜를 함께 발표하고, 니제르가 국가 조사를 발표해 자국 조사관이 원본 휴대전화로 검증(→ 7화 "the investigation continues", 9화 공개 검증 프로토콜) · 일라이어스의 블러핑: "24시간 안에 워싱턴이 위조라고 말한다"(장관 승인 없음) · **정보 이동**: 파리 주간지 편집장이 유출 8일 전에 같은 발신자의 제안을 받고 DGSE의 '부르고뉴만 마시는 남자'에게 보여 줌 → 5화 마르샹 · 마이가의 "모스크바는 경비병 붙여서 지켜 준다" → 6화 볼나 · 로지 결과 발표는 다음 주 목요일 저녁 7시(동부)
 
 ---
@@ -215,7 +215,7 @@
     아이샤: 그리고 서명 주인인 단다코예 씨가 어제 파리에서 저한테 두 번 전화했어요. 2028년에 군정이 밀어낸 분이죠. 살아 있고, 아주 화가 났고, 누구든 고소하고 싶대요. 줄 서시라고 했어요.
 
 067. ELIAS: Wrong letterhead, an official who's left office, dates that don't match. You know what that sounds like.
-    일라이어스: 틀린 레터헤드, 퇴임한 관리, 안 맞는 날짜. 이게 뭐랑 닮았는지 아시죠.
+    일라이어스: 틀린 공문 양식, 퇴임한 관리, 안 맞는 날짜. 이게 뭐랑 닮았는지 아시죠.
 
 068. AICHA: Two thousand two. The famous Niger letters. Signed by a foreign minister who had been out of office since 1989. The IAEA saw through them quickly, with little more than a search engine.
     아이샤: 2002년. 그 유명한 니제르 편지들이요. 1989년에 물러난 외무장관 서명이 들어가 있었죠. 국제원자력기구는 검색 엔진 정도만 갖고도 금방 꿰뚫어 봤어요.
@@ -281,7 +281,7 @@
     아이샤: 아는 분이시네요.
 
 089. ELIAS: I owe him a dinner. He thinks I owe him considerably more. And Paris knew for eight days and told nobody in Washington.
-    일라이어스: 저녁 한 끼 빚졌죠. 그 사람은 그보다 훨씬 더 빚졌다고 생각하고요. 그리고 파리는 8일 동안 알면서 워싱턴엔 아무 말도 안 했네요.
+    일라이어스: 저녁 한 끼 빚졌죠. 그 사람은 제가 그보다 훨씬 더 빚졌다고 생각하고요. 그리고 파리는 8일 동안 알면서 워싱턴엔 아무 말도 안 했네요.
 
 090. AICHA: One more thing. The Ministry of Information called. If I say the video is real, they close this office.
     아이샤: 하나 더요. 정보부에서 전화가 왔어요. 영상이 진짜라고 하면 이 사무실을 닫겠대요.
@@ -382,8 +382,8 @@
 122. MAIGA: Your Secretary approved this?
     마이가: 당신네 장관이 이걸 승인했소?
 
-123. ELIAS: If you agree, Washington calls the document a forgery within twenty-four hours.
-    일라이어스: 동의하시면 24시간 안에 워싱턴이 그 문서를 위조라고 부를 겁니다.
+123. ELIAS: If the junta agrees, Washington calls the document a forgery within twenty-four hours.
+    일라이어스: 군정이 동의하면 24시간 안에 워싱턴이 그 문서를 위조라고 부를 겁니다.
 
 124. MAIGA: "Junta." You say it to my face.
     마이가: '군정'이라. 내 면전에서 그 말을 하는군.
@@ -463,8 +463,8 @@
 149. SAMIRA: "I hear you have been reading Parisian newsletters. Thursday, eight o'clock. Paris is lovely in March, and so is the price. J-L M."
     사미라: '파리 뉴스레터를 읽고 계신다고 들었어요. 목요일 여덟 시. 3월의 파리는 아름답죠. 값도 그렇고요. J-L M.'
 
-150. ELIAS: He knew before I left her office. Book Paris. Find out who told him.
-    일라이어스: 내가 그 사무실을 나서기도 전에 알았네. 파리 예약해. 누가 말했는지 알아내고.
+150. ELIAS: He already knows what she told me. Book Paris. Find out who told him.
+    일라이어스: 아이샤가 나한테 한 말을 벌써 알고 있네. 파리 예약해. 누가 말했는지 알아내고.
 
 ---
 
@@ -475,10 +475,10 @@
 - **kill it for free** — 대가 없이 카드를 버리다 (023)
 - **a lie on life support** — 의심 = 생명 유지 장치에 연결된 거짓말 (029)
 - **metadata / compressed** — 파일 정보 / 재압축된 사본은 증거력이 떨어진다 (044)
-- **geolocation / chronolocation** — 지형지물과 그림자로 장소·시각을 확인하는 공개 출처 검증 기법 (049–051)
+- **geolocation / chronolocation** — 지형지물과 그림자로 장소·시각을 확인하는 공개 출처 검증 기법 (038, 049–051)
 - **chain of custody** — 증거 보관 연속성: 누가 언제 무엇을 만졌는지의 기록 (057–058)
 - **hash** — 파일의 디지털 지문, 한 비트만 바뀌어도 값이 달라진다 (058)
-- **a ghost signature / dates that argue** — 퇴임한 사람의 서명 / 서로 모순되는 날짜 (063)
+- **an official who's left office / dates that don't match** — 퇴임한 관리의 서명 / 서로 맞지 않는 날짜 (067)
 - **un-tell** — 한번 퍼진 말을 되돌리다(구어적 조어) (076, 143)
 - **same page, same hour** — 진짜와 가짜 판정을 한 묶음으로 동시에 발표하는 세 번째 문 (117, 135)
 - **national inquiry** — 국가 조사: 인정하지 않으면서 검증을 받아들이는 체면의 문 (119)

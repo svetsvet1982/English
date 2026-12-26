@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 12화 · 서사 기능: 3부 피날레 · 세 번째 문 완성 · 증거로 가는 길 · 4부 연결
-> - 배경: 니아메 압두 무무니 대학 대강당 무대 뒤(2030년 5월 17일 금요일 08:30) → 같은 강당, 출범식 도중(09:00~10:00) → 호텔 옥상 테라스, 드미트리·캘러웨이와 통화(오후) → 같은 호텔 객실, 워싱턴의 줄리아와 통화(니아메 자정, 워싱턴 저녁 7시) → 니아메 공항 출발 라운지, 데이턴·베데스다·엘패소와 통화(자정 넘어)
+> - 배경: 니아메 압두 무무니 대학 대강당 무대 뒤(2030년 5월 17일 금요일 08:30) → 같은 강당, 출범식 도중(09:00~10:00) → 호텔 옥상 테라스, 드미트리·캘러웨이와 통화(오후) → 같은 호텔 객실, 워싱턴의 줄리아와 통화(니아메 자정, 워싱턴 저녁 7시) → 니아메 공항 출발 라운지, 데이턴(프랭크·로지)·엘패소와 통화(자정 넘어)
 > - 등장인물: 일라이어스 그랜트, 사미라 하다드, 아이샤 수마나(사헬 베리프), 이브라힘(사헬 베리프 위치 분석 담당), 이수푸 마이가 대령(국방장관), 드미트리 소콜로프(전화), 로버트 캘러웨이 국무장관(전화), 줄리아(연방 검사, 전화), 프랭크 그랜트(전화), 로지 그랜트(전화), 톰 레예스(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1949년 랠프 번치의 휴전 중재 — 무대 위 공개 서명을 망설이는 마이가에게 일라이어스가 꺼낸다. 1948년 9월 17일 베르나도테 백작이 예루살렘에서 암살된 뒤 부관이던 번치가 중재를 이어받았고, 로도스섬 호텔에서 몇 주를 버텨 1949년 2월 24일 이집트–이스라엘 휴전협정을 끌어냈다(이어 레바논·요르단·시리아). 서명하면 주려고 로도스 도자기 접시를 미리 준비해 두었다는 일화, 1950년 노벨평화상(아프리카계 최초). 마이가가 "번치가 평화를 만들었다"고 하자 아이샤가 바로잡는다: 그건 휴전이었지 평화조약이 아니었다. 그래서 더 중요한 건 '선을 누가 지키느냐'였다
 > - 전술 태그: [설득] [비밀] [유출] [블러핑] [세 번째 문]
-> - 이번 화의 핵심 표현: open-source verification / chain of custody / hash / independent custodians / commission of inquiry / armistice vs. peace / hearsay / contemporaneous record / You need paper.
+> - 이번 화의 핵심 표현: open source / hash / independent custodians / commission of inquiry / armistice vs. peace / hearsay / proffer / Anything made at the time / You need paper.
 > - 복선/연결: 세 번째 문 완성 — 니제르·프랑스·미국과 사헬 베리프·니제르 대학이 함께하는 **공개 검증 프로토콜** 출범, 아젤리크노르는 국제 감시 아래 **니제르 단독 운영**, 쿠루베리 조사위원회 출범(증거는 독립 보관자) · 출범식 도중 마이가 합성 영상이 나오고 프로토콜로 19분 만에 판정(번호 미기재) · 볼나가 아젤리크노르에서 철수(10화 드미트리의 '드럼') · 캘러웨이가 면회 내용을 떠본다 · 줄리아: "Hearsay from a felon. You need paper." → 일라이어스는 매기의 말 대신 **자기가 직접 겪은 사실**(1화 캘러웨이의 문장 요구)을 날짜와 서명이 있는 기록으로 남긴다 · 로지 국무부 인턴 합격 · 톰: 엘패소의 리오그란데가 말랐다(→ 4부 1화)
 
 ---
@@ -388,8 +388,8 @@
 124. SAMIRA: Where does it go?
     사미라: 이건 어디로 가요?
 
-125. ELIAS: The safe in the Real Room. Next to the referral you told me not to send in April. Two pieces of paper I haven't used yet.
-    일라이어스: 진짜 방 금고. 4월에 보내지 말라고 했던 그 의뢰서 옆에. 아직 안 쓴 종이 두 장.
+125. ELIAS: The safe in the Real Room. Next to the referral we didn't send in April. Two pieces of paper I haven't used yet.
+    일라이어스: 진짜 방 금고. 4월에 안 보낸 그 의뢰서 옆에. 아직 안 쓴 종이 두 장.
 
 126. FRANK: Elias? Rosie told me to call you first, so you could practice acting surprised.
     프랭크: 일라이어스? 로지가 너한테 먼저 전화하래. 놀란 척 연습하라고.
@@ -480,7 +480,7 @@
 - **commission of inquiry** — 조사위원회 (047)
 - **open source** — 같은 말, 다른 뉘앙스: 모스크바에선 '통제를 잃었다', 워싱턴에선 '통제한 적 없는 척' (062–063)
 - **Hearsay from a felon. You need paper.** — 증거법의 기본: 전해 들은 말과 서류 (087)
-- **contemporaneous record** — 당시에 만들어진 기록(대장·배포 명단·날짜 있는 메일) (089)
+- **Anything made at the time** — 당시에 만들어진 기록(contemporaneous record: 대장·배포 명단·날짜 있는 메일) (089)
 - **proffer** — 협조 증인이 검찰에 하는 진술 제안 (095)
 - **Is that a confession or a question?** — 줄리아의 말버릇 (097)
 - **a memory with a date on it** — 날짜가 붙은 기억, 유출이 아닌 기록 (111)

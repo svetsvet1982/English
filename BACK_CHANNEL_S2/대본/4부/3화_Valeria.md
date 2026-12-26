@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1848년 과달루페 이달고 조약 — 발레리아가 회담 첫머리에 꺼낸다. 1847년 9월 미군의 멕시코시티 점령(차풀테펙) 뒤 1848년 2월 2일 서명, 멕시코는 텍사스를 포함해 영토의 약 절반(55%)을 잃었고 미국은 1,500만 달러와 미국 시민 청구권 최대 325만 달러를 떠안았다. 리오그란데가 국경이 되었다. 차 안에서 홀리스가 "엄밀히는 매매였다"고 하자 사미라가 바로잡고, 발레리아는 율리시스 그랜트의 회고록("강한 나라가 약한 나라에 벌인 가장 부당한 전쟁 중 하나")으로 일라이어스를 찌른다
 > - 전술 태그: [설득] [블러핑] [유출] [배신]
-> - 이번 화의 핵심 표현: water treaty / compliance / extraordinary drought declaration / a projection, not a measurement / joint count / Ya veremos / Water doesn't need a passport.
+> - 이번 화의 핵심 표현: I won't argue with the map. / a projection, not a measurement / What would it take for…? / drought declaration / joint count / Ya veremos. / You have my full confidence. / Water doesn't need a passport.
 > - 복선/연결: 1·2화 69만(추정치)과 콜터의 트럭 검사 · 멕시코 측 집계는 61만(→ 7화) · 일라이어스의 블러핑 "검사는 이번 주에 끝난다"(→ 4화 콜터의 확전) · **토요일(6/8) 장관실의 '공손한 여성 목소리'가 멕시코 외교차관에게 전화**(2부 10화 오만 건과 같은 패턴, 사미라 '다른 페이지') · 공동 계측 제안의 씨앗(→ 7화 '매일 아침 공동 숫자 하나') · 발레리아가 엘레나를 만나고 싶어 함(→ 7화) · 차미잘 예고(1864년 강의 이동) · 톰의 후아레스 정보원과 DEA 요원 마리솔 페냐(→ 4화)
 
 ---
@@ -211,8 +211,8 @@
 065. VALERIA: Your Ms. Haddad keeps a list of these, I hear. A long one.
     발레리아: 하다드 씨가 이런 것들 목록을 관리한다고 들었어요. 긴 목록이라고요.
 
-066. SAMIRA: Thirteen entries so far, Minister. The last one had a man shouting "vosotros" in Ciudad Juárez.
-    사미라: 지금까지 열세 건이에요, 장관님. 마지막 건엔 시우다드후아레스에서 'vosotros'라고 소리 지르는 남자가 나왔어요.
+066. SAMIRA: Thirteen entries so far, Minister. The last one had a man shouting "vosotros" at the Ysleta bridge.
+    사미라: 지금까지 열세 건이에요, 장관님. 마지막 건엔 이슬레타 다리에서 'vosotros'라고 소리 지르는 남자가 나왔어요.
 
 067. VALERIA: I laughed at that one. Then I stopped laughing, because for nine minutes my own Interior Minister believed it.
     발레리아: 그건 웃었어요. 그러다 웃음을 멈췄죠. 9분 동안 우리 내무장관이 그걸 믿었거든요.
@@ -391,8 +391,8 @@
 125. ELIAS: And your people? The ones who don't stand on flatbeds?
     일라이어스: 너희 쪽은? 평판 트럭 위에 안 서는 사람들은?
 
-126. TOM: That's the other thing. My guy in Juárez called at six. Since Thursday, people over there are asking who in El Paso talks to Americans. By name.
-    톰: 그게 다른 문제야. 후아레스 내 정보원이 6시에 전화했어. 목요일 이후로 거기 사람들이 엘패소에서 누가 미국 놈들이랑 얘기하는지 묻고 다닌대. 이름을 대면서.
+126. TOM: That's the other thing. My guy in Juárez called at six. Since Thursday, people over there are asking who talks to Americans. By name.
+    톰: 그게 다른 문제야. 후아레스 내 정보원이 6시에 전화했어. 목요일 이후로 거기 사람들이 누가 미국 쪽이랑 얘기하는지 묻고 다닌대. 이름까지 캐면서.
 
 127. ELIAS: Is he safe? Tell me the truth, not the cable version.
     일라이어스: 그 사람 안전해? 전문용 버전 말고 진짜로 말해.
@@ -478,7 +478,7 @@
 - **a projection, not a measurement** — 추정치와 측정치의 구분 (052–054)
 - **What would it take for…?** — 조건을 끌어내는 질문 (056)
 - **Which half is the bluff** — 블러핑을 스스로 밝혀 신뢰를 얻기 (071–073)
-- **extraordinary drought declaration** — 이례적 가뭄 선포 / 부족분을 다음 주기로 넘기는 합법적 수단 (074–076)
+- **drought declaration** — (이례적) 가뭄 선포 / 부족분을 다음 주기로 넘기는 합법적 수단, "declare an extraordinary drought" (074–076, 091)
 - **joint count / one number** — 양국 위원회의 공동 계측과 단일 수치 (080–082)
 - **Ya veremos.** — 같은 말, 다른 뉘앙스: 어머니의 '안 돼', 아버지의 '돼, 하지만 엄마 앞에선 아니고' (083–085, 146–150)
 - **do not necessarily reflect the Secretary's position** — '반드시 장관 입장을 반영하진 않는다': 공식 채널을 무너뜨리는 외교적 이간 (091)

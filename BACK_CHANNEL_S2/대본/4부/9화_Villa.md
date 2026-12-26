@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1916년 퍼싱의 판초 비야 원정(징벌 원정) — 콜터가 "퍼싱이 비야에게 본때를 보여 줘서 다시는 북쪽에 못 왔다"고 하자 일라이어스가 바로잡는다: 1916년 3월 9일 콜럼버스 습격(미국인 약 18명 사망) 뒤 퍼싱이 최대 1만 명을 이끌고 11개월을 쫓았지만 비야를 잡지 못했고, 6월 21일 카리살에서 비야가 아니라 멕시코 정부군과 충돌해 전쟁 직전까지 갔다. 같은 해 여름 윌슨은 10만 명이 넘는 주방위군을 국경에 세웠다. 1917년 1월 독일의 치머만 전보는 멕시코에 텍사스·뉴멕시코·애리조나를 미끼로 내밀었다. 알바라도는 이 이야기를 '국경에서 땀만 흘린 방위군'의 기억으로 받는다. 콜터는 1957년 리틀록을 꺼내 맞서고, 일라이어스는 그것이 아홉 아이를 학교에 들여보내려던 연방화였다고 돌려준다
 > - 전술 태그: [공갈] [블러핑] [설득] [유출] [비밀]
-> - 이번 화의 핵심 표현: National Guard deployment / state active duty / federalize / port of entry / federal–state standoff / punitive expedition / "secure the border" / honor line / Who's in charge here?
+> - 이번 화의 핵심 표현: state active duty / establish a visible presence / ports of entry / above my pay grade / "securing the border" / federalize / honor line / near-misses / Who's in charge here?
 > - 복선/연결: 8화 콜터의 '월요일 명령' → 주방위군이 엘패소 다리 다섯 곳에 선다 · 일라이어스의 '정오 연방화' 블러핑이 백악관 비서실장 쪽에서 콜터에게 새어 나가 깨진다(정보 이동) · 7화 발레리아 채널 + 톰의 정보원 '플로메로' 제보 → 멕시코 해군 해병대가 새벽 치와와 산악지대에서 **마리솔 페냐 생존 구출** · 세 번째 문(체면): 페냐 인계를 막힌 다리 한가운데서 하고, 콜터에게 '환영 사진'을 주는 대신 차선을 연다. 방위군은 남되 아무도 세우지 않는다(→ 10화 남행 여권 사진) · 페냐의 증언: 납치범들 휴대전화의 '다리 영상'과 "후아레스의 그링고" → 플로메로의 '화요일마다 현금으로 약을 사는 미국인'(→ 10화 카버) · 발레리아의 저장분 발표는 치와와의 '항복' 반발로 지연
 
 ---
@@ -35,10 +35,10 @@
     일라이어스: 지휘관이 누구야?
 
 007. TOM: Brigadier General Alvarado. Grew up three streets from my mother.
-    톰: 알바라도 준장. 우리 엄마 집에서 세 블록 떨어진 데서 자랐어. 나 애 봐 주던 사람이야.
+    톰: 알바라도 준장. 우리 엄마 집에서 세 블록 떨어진 데서 자랐어.
 
 008. ALVARADO: Tomás Reyes. You still owe me four dollars from 1999.
-    알바라도: 토마스 레예스. 너 1999년 4달러 아직 안 갚았다.
+    알바라도: 토마스 레예스. 너 1999년에 꾼 4달러 아직 안 갚았다.
 
 009. ELIAS: General. Thank you for seeing me. Can I ask what your orders actually say?
     일라이어스: 장군님. 만나 주셔서 감사합니다. 명령서에 실제로 뭐라고 쓰여 있는지 여쭤봐도 될까요?
@@ -74,7 +74,7 @@
     일라이어스: 같은 말인데, 다리가 두 개네요.
 
 020. ALVARADO: That's above my pay grade, sir. My orders are on paper. My mother isn't.
-    알바라도: 그건 제 급여 수준을 넘는 얘기예요, 부장관님. 제 명령은 종이에 있고, 우리 엄마는 아니니까요.
+    알바라도: 그건 제 직급에서 판단할 얘기가 아닙니다, 부장관님. 제 명령은 종이에 있고, 우리 엄마는 아니니까요.
 
 021. TOM: Boss. A word. Over here, by the fence.
     톰: 대장. 잠깐. 여기, 울타리 쪽으로.
@@ -83,7 +83,7 @@
     일라이어스: 발레리아야?
 
 023. TOM: She called me at four, because she said you'd answer and talk. She said one sentence and hung up. "They go in at first light. Don't call me."
-    톰: 네 시에 나한테 전화했어. 대장한테 걸면 받아서 말을 할 거라고. 한 문장만 하고 끊었어. "새벽 첫 빛에 들어간다. 전화하지 마."
+    톰: 네 시에 나한테 전화했어. 대장한테 걸면 받아서 말을 할 거라고. 한 문장만 하고 끊었어. "동틀 무렵 들어간다. 전화하지 마."
 
 024. ELIAS: The house. They found the house.
     일라이어스: 그 집. 집을 찾았구나.
@@ -98,7 +98,7 @@
     톰: 청장이랑 레이 던바. 다른 사람은 몰라. 발레리아가 부탁한 대로 멕시코 해병대야.
 
 028. ELIAS: First light in the sierra was about twenty minutes ago.
-    일라이어스: 산악지대 첫 빛이면 한 20분 전이었겠네.
+    일라이어스: 산악지대는 한 20분 전에 동이 텄겠네.
 
 029. TOM: So right now she's alive in a helicopter, or she isn't.
     톰: 그러니까 지금 이 순간, 페냐는 살아서 헬기에 있거나, 아니거나야.
@@ -137,7 +137,7 @@
     일라이어스: 주지사님, 그 방에 있던 34명이 녹음을 올렸습니다. 한 명은 절 찍지도 않았어요.
 
 041. COLTER: And I've got a staff that says those thirty-four are your friends. Doubt cuts both ways, son.
-    콜터: 그리고 내 참모들은 그 서른네 명이 당신 친구들이라고 하오. 의심은 양날이야, 젊은이.
+    콜터: 그리고 내 참모들은 그 서른네 명이 당신 친구들이라고 하오. 의심은 양날이오, 젊은이.
 
 042. ELIAS: It does. Which is why I'd rather talk about trucks than videos. Every hour that line sits there costs this city about three million dollars.
     일라이어스: 그렇죠. 그래서 영상 말고 트럭 얘길 하고 싶습니다. 저 줄이 한 시간 서 있을 때마다 이 도시가 약 300만 달러를 잃어요.
@@ -224,7 +224,7 @@
     일라이어스: 그럴까요?
 
 070. COLTER: I talked to the White House chief of staff at seven this morning. Nobody's federalizing anything in Texas in July. He told me himself.
-    콜터: 오늘 아침 일곱 시에 백악관 비서실장이랑 통화했소. 7월에 텍사스에서 아무도 아무것도 연방화 안 한다더군. 본인이 직접 그랬어.
+    콜터: 오늘 아침 일곱 시에 백악관 비서실장이랑 통화했소. 7월에 텍사스에서 아무도 아무것도 연방화 안 한다더군. 본인이 직접 그럽디다.
 
 071. TOM: Boss. Your phone. It's the Secretary.
     톰: 대장. 전화. 장관이야.
@@ -251,7 +251,7 @@
     일라이어스: 주 병력을 치와와로 보내시겠다고요?
 
 079. COLTER: I'd say I was considering it. In Texas, "considering it" polls very well.
-    콜터: 검토 중이라고 말할 거요. 텍사스에선 '검토 중'이 여론조사에서 아주 잘 먹히거든.
+    콜터: 검토 중이라고 말할 거요. 텍사스에선 '검토 중'이 여론조사에서 아주 잘 먹히오.
 
 080. ELIAS: And in Chihuahua, it gets a hostage killed. The men holding her watch your press conferences, Governor. Every one.
     일라이어스: 그리고 치와와에선 인질을 죽게 만들죠. 그 여자를 잡고 있는 자들은 주지사님 기자회견을 봅니다. 한 번도 빼놓지 않고요.
@@ -275,7 +275,7 @@
     발레리아: 탈수, 손목 골절, 몹시 화가 나 있어요. 해병대원 한 명이 다쳤고, 세 명을 체포했어요. 지금 해군 헬기로 후아레스로 가고 있어요.
 
 087. COLTER: Alive? Who? Peña? Give me that phone.
-    콜터: 살아 있다고? 누가? 페냐? 그 전화 이리 줘.
+    콜터: 살아 있다고? 누가? 페냐? 그 전화 이리 주시오.
 
 088. ELIAS: Minister, how do you want to bring her home?
     일라이어스: 장관님, 그녀를 어떻게 집으로 보내고 싶으십니까?
@@ -446,7 +446,7 @@
     사미라: 백악관 비서실장실 말로는 주지사의 아침 일곱 시 전화는 '예의상 전화'였대요. 연방화 얘길 누가 주지사한테 했는지 물었더니 알아보겠대요.
 
 144. ELIAS: Put it on the other page. Under today's date. Just the facts.
-    일라이어스: 그거 그 다른 페이지에 적어. 오늘 날짜 밑에. 사실만.
+    일라이어스: 그거 다른 페이지에 적어. 오늘 날짜 밑에. 사실만.
 
 145. TOM: Boss. Plomero, again. He heard about Peña's "doctor."
     톰: 대장. 플로메로가 또. 페냐가 말한 '독토르' 얘기 들었대.
@@ -474,9 +474,9 @@
 - **establish a visible presence** — 가시적 주둔을 확립하다(실제로 막지 않으면서 압박하는 문구) (010)
 - **port of entry** — 통관항(연방 관할) / The ports are federal. (011)
 - **above my pay grade** — 내 권한 밖이다 (020)
-- **"secure the border"** — 같은 말, 다른 뜻: 막다(주지사) vs 안전하게 건너게 하다(알바라도) (017~019)
+- **"securing the border"** — 같은 말, 다른 뜻: 막다(주지사) vs 안전하게 건너게 하다(알바라도) (017~019)
 - **Doubt cuts both ways.** — 의심은 양날이다 (041)
-- **punitive expedition** — 징벌 원정(1916년 퍼싱 원정의 공식 명칭) (047~054 맥락)
+- **punitive expedition** — 징벌 원정(1916년 퍼싱 원정의 공식 명칭, 대사에는 직접 나오지 않음) (047~054 맥락)
 - **federalize (the Guard)** — 주방위군을 연방 지휘로 전환하다 (064, 블러핑)
 - **I'd rather nobody used me as a sentence.** — 협상 카드로 쓰이고 싶지 않다는 완곡한 거부 (065)
 - **a man whose hand just got read** — 패를 읽힌 사람 (075)

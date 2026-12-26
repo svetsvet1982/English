@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1945년 '페이퍼클립 작전' — 카버가 "미국은 쓸모 있는 악당을 사는 전통이 있다, 트루먼도 다 알고 서명했다"며 면책을 정당화한다. 일라이어스가 바로잡는다: 트루먼의 지시는 '적극적 나치 배제'였고 관리들이 그 지시를 피해 신상 파일을 고쳐 썼다. 그리고 아서 루돌프의 결말(1984년 시민권 포기·출국)로 "페이퍼클립은 용서가 아니라 유예였다"고 받아친다
 > - 전술 태그: [공갈] [블러핑] [배신] [유출] [설득]
-> - 이번 화의 핵심 표현: cooperating witness / proffer agreement / non-prosecution agreement / immunity deal / leadership PAC / insurance (dead man's switch) / water treaty compliance / I'm not in a position to… / It was never personal.
+> - 이번 화의 핵심 표현: out of disguises / proffer agreement / non-prosecution or cooperation agreement / immunity / leadership PAC / insurance / water treaty compliance / I'm not in a position to… / It was never personal.
 > - 복선/연결: 6화 케인 재판에서 증거로 채택된 카버 장부가 그의 가명을 모두 태워 버림 → 본명 여권 사용 → 톰의 정보원(9화 페냐 구출의 그 사람)이 찾아냄 · 시즌 3 '마이애미의 남자'(2026년 12월 도럴)와 재회 · 카버가 의뢰인 이름을 판다: **Forward Republic PAC = 캘러웨이의 상원 시절 리더십 PAC** · 진짜 녹음 하나(2029년 10월 미들버그 만찬) · 금요일(7/26) 엘패소 FBI 지부에서 진술 제안(proffer) · 장관실이 일라이어스의 위치를 처음 물음 · 캘러웨이의 호출: 수요일(7/31) 11시 → 11화
 
 ---
@@ -40,8 +40,8 @@
 008. ELIAS: Noted. I'll buy him a beer someday and say nothing.
     일라이어스: 알았어. 언젠가 맥주 한잔 사고 아무 말 안 할게.
 
-009. TOM: Three weeks ago, an American starts buying blood pressure pills at a pharmacy on Avenida 16 de Septiembre. Every Tuesday, cash, prescription from a local doctor.
-    톰: 3주 전부터 미국인 하나가 16 데 셉티엠브레 대로 약국에서 혈압약을 사기 시작해. 매주 화요일, 현금, 동네 의사 처방전으로.
+009. TOM: Three weeks ago, an American started buying blood-pressure pills at a pharmacy on Avenida 16 de Septiembre. Every Tuesday, cash, prescription from a local doctor.
+    톰: 3주 전부터 미국인 하나가 16 데 셉티엠브레 대로 약국에서 혈압약을 사기 시작했어. 매주 화요일, 현금, 동네 의사 처방전으로.
 
 010. ELIAS: And the prescription has a name on it.
     일라이어스: 그리고 처방전엔 이름이 적혀 있고.
@@ -304,7 +304,7 @@
 096. CARVER: People have learned. That's adorable.
     카버: 사람들이 배웠다. 귀엽네요.
 
-097. TOM: Also, there are two Mexican federal agents downstairs who'd love to know why a gringo with no aliases needs so many blood pressure pills.
+097. TOM: Also, there are two Mexican federal agents downstairs who'd love to know why a gringo with no aliases needs so many blood-pressure pills.
     톰: 그리고 아래층에 멕시코 연방 요원 둘이 있어. 가명도 없는 그링고가 왜 혈압약을 그렇게 많이 먹는지 아주 궁금해하더라.
 
 098. CARVER: Are there?
@@ -320,7 +320,7 @@
     일라이어스: 오세이 검사님, 일라이어스 그랜트입니다. 지금 후아레스에서 오언 카버와 같이 있고, 스피커폰입니다.
 
 102. OSEI: Deputy Secretary. You were told I handle anything that concerns you, and Ms. Park-Grant doesn't. Mr. Carver, are you represented?
-    오세이: 부장관님. 부장관님 관련 사안은 제가 맡고 박그랜트 검사는 안 맡는다고 들으셨죠. 카버 씨, 변호인 있습니까?
+    오세이: 부장관님. 부장관님 관련 사안은 제가 맡고 박-그랜트 검사는 안 맡는다고 들으셨죠. 카버 씨, 변호인 있습니까?
 
 103. CARVER: I have a lawyer in San Antonio who bills by the quarter hour and has never met me.
     카버: 샌안토니오에 15분 단위로 청구하는 변호사가 있어요. 저를 한 번도 본 적은 없고요.
@@ -437,7 +437,7 @@
     엘레나: 의심은 싸. 그래서 애들이 그걸 제일 먼저 사지. 비싼 건 아는 거야. 알고 나서 뭔가 하는 거.
 
 141. TOM: She said that to every eighth-grade class she ever had.
-    톰: 엄마가 맡았던 중학교 2학년 반마다 다 한 소리야.
+    톰: 엄마가 맡았던 8학년 반마다 다 한 소리야.
 
 142. ELENA: And half of them listened. Your phone, Elias. It says "Dad." Put him on the speaker. I want to meet this famous Frank.
     엘레나: 그리고 절반은 들었지. 일라이어스, 전화 왔다. '아빠'라고 뜨네. 스피커로 해 봐. 그 유명한 프랭크 좀 만나 보자.
@@ -458,7 +458,7 @@
     프랭크: 우리 애들은 살사 소스 이름인 줄 알았어요. 일라이어스, 너 누구한테 곧 진실을 말하려는 사람 목소리다.
 
 148. ELIAS: On Wednesday. To the man who taught me to bring results.
-    일라이어스: 수요일에요. 나한테 결과를 가져오라고 가르친 사람한테.
+    일라이어스: 수요일에요. 저한테 결과를 가져오라고 가르친 사람한테요.
 
 149. FRANK: Then bring the results, son. Just don't leave the poetry at home. It was always the better half of you.
     프랭크: 그럼 결과를 가져가라, 아들. 다만 시는 집에 두고 가지 마. 그게 늘 너의 더 나은 반쪽이었어.
@@ -477,7 +477,7 @@
 - **It was never personal. / It was to her.** — 같은 말, 다른 뉘앙스: 파는 쪽에겐 '업무', 당한 쪽에겐 '개인' (049–050)
 - **Let me be very clear… I'm not in a position to offer you immunity.** — 권한 밖의 약속을 공식적으로 거절하는 문형 (054)
 - **useful villains** — 쓸모 있는 악당 / 페이퍼클립을 두고 카버가 쓴 말 (062)
-- **It didn't forgive. It postponed.** — 용서가 아니라 유예 / 아서 루돌프의 결말 (071)
+- **Paperclip didn't forgive anyone. It postponed.** — 용서가 아니라 유예 / 아서 루돌프의 결말 (071)
 - **proffer agreement** — 진술 제안 합의, 한 말을 직접 불리한 증거로 쓰지 않는 제한적 보호 (104–106)
 - **non-prosecution / cooperation agreement** — 불기소 합의·협조 합의, "검토요. 약속이 아니라" (108)
 - **leadership PAC** — 정치인이 만든 정치활동위원회 / 포워드 리퍼블릭 PAC의 정체 (082)

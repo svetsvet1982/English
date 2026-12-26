@@ -23,10 +23,10 @@
     일라이어스: 다른 사람들보다 먼저 방을 보고 싶었어. 기억보다 크네.
 
 003. SAMIRA: Three windows, a table for ten, and the Lincoln Memorial if you lean left.
-    사미라: 창문 셋, 열 명 앉는 테이블, 그리고 왼쪽으로 기울이면 링컨 기념관까지요.
+    사미라: 창문 셋, 열 명 앉는 테이블, 그리고 왼쪽으로 몸을 기울이면 링컨 기념관까지요.
 
 004. ELIAS: I keep leaning right. There's nothing over there but the parking garage.
-    일라이어스: 난 자꾸 오른쪽으로 기울어. 거긴 주차 건물밖에 없는데.
+    일라이어스: 난 자꾸 오른쪽으로 기울이게 돼. 거긴 주차 건물밖에 없는데.
 
 005. SAMIRA: Facilities offered blinds. I said you'd refuse, then close them anyway.
     사미라: 시설팀이 블라인드 달아 준대요. 싫다고 하시고는 결국 닫으실 거라고 했죠.
@@ -209,13 +209,13 @@
     일라이어스: 아무도 뒤에서 약속하고 있지 않다고 믿게 되면 문구는 합의할 겁니다.
 
 065. CALLAWAY: Which brings me to the point. You go to Seoul a week from today, then Tokyo. I want the readout of the Seoul meeting to carry one line.
-    캘러웨이: 그래서 본론이야. 일주일 뒤 오늘 서울에 가고, 그다음 도쿄야. 서울 회의 결과 보고에 문장 하나를 넣었으면 해.
+    캘러웨이: 그래서 본론이야. 다음 주 오늘 서울에 가고, 그다음 도쿄야. 서울 회의 결과 보고에 문장 하나를 넣었으면 해.
 
 066. ELIAS: Which line?
     일라이어스: 어떤 문장이요?
 
-067. CALLAWAY: "The United States remains flexible on sequencing." That's it. Six words. Nobody gets arrested for six words.
-    캘러웨이: "미국은 순서 문제에 있어 유연한 입장을 유지한다." 그게 다야. 여섯 단어. 여섯 단어로 체포되는 사람은 없어.
+067. CALLAWAY: "The United States remains flexible on sequencing." That's it. Seven words. Nobody gets arrested for seven words.
+    캘러웨이: "미국은 순서 문제에 있어 유연한 입장을 유지한다." 그게 다야. 일곱 단어. 일곱 단어로 체포되는 사람은 없어.
 
 068. ELIAS: Flexible on sequencing means we'd consider easing pressure before Pyongyang does anything verifiable. That's how Seoul will read it, and Tokyo will read it worse.
     일라이어스: 순서에 유연하다는 건, 평양이 검증 가능한 조치를 하기 전에 압박을 풀어 줄 수도 있다는 뜻입니다. 서울은 그렇게 읽을 거고, 도쿄는 더 나쁘게 읽을 겁니다.
@@ -244,8 +244,8 @@
 076. ELIAS: Kim Il-sung had been lobbying Stalin for months, and Stalin's decision in the spring of 1950 had several fathers. Most historians would say the speech didn't cause the war, but it certainly didn't deter it.
     일라이어스: 김일성은 몇 달 동안 스탈린을 졸랐고, 1950년 봄 스탈린의 결정엔 원인이 여럿 있었습니다. 대부분의 역사학자는 그 연설이 전쟁을 일으킨 건 아니지만 억지하지 못한 건 분명하다고 할 겁니다.
 
-077. CALLAWAY: Six words of yours start a war?
-    캘러웨이: 네 여섯 단어가 전쟁을 일으킨다고?
+077. CALLAWAY: Seven words of yours start a war?
+    캘러웨이: 네 일곱 단어가 전쟁을 일으킨다고?
 
 078. ELIAS: I think the other side hears the sentence you didn't mean to say louder than the ten you did.
     일라이어스: 상대는 하려던 열 문장보다 하려고 하지 않았던 한 문장을 더 크게 듣는다고 생각합니다.
@@ -283,8 +283,8 @@
 089. CALLAWAY: And if they don't believe it?
     캘러웨이: 안 믿으면?
 
-090. ELIAS: Then six words about sequencing will be the only six words anyone remembers from the whole trip.
-    일라이어스: 그럼 이번 출장 전체에서 사람들이 기억하는 건 순서에 관한 그 여섯 단어뿐일 겁니다.
+090. ELIAS: Then seven words about sequencing will be the only seven words anyone remembers from the whole trip.
+    일라이어스: 그럼 이번 출장 전체에서 사람들이 기억하는 건 순서에 관한 그 일곱 단어뿐일 겁니다.
 
 091. CALLAWAY: Fine. Draft it your way. Show me Friday.
     캘러웨이: 좋아. 네 방식대로 초안 써. 금요일에 보여 줘.
@@ -385,8 +385,8 @@
 123. SAMIRA: And the statement? The press office is going to want a denial within the hour.
     사미라: 성명은요? 공보실은 한 시간 안에 부인 성명을 원할 거예요.
 
-124. ELIAS: Write it short. "I never said that. I have never said it in any room, to anyone."
-    일라이어스: 짧게 써. "저는 그런 말을 한 적이 없습니다. 어떤 방에서도, 누구에게도 한 적이 없습니다."
+124. ELIAS: Write it short. "I never said that. Not in any room, to anyone."
+    일라이어스: 짧게 써. "저는 그런 말을 한 적이 없습니다. 어떤 방에서도, 누구에게도."
 
 125. SAMIRA: Good. Whatever you do, don't let legal soften it to "I don't recall saying that."
     사미라: 좋아요. 무슨 일이 있어도 법무팀이 "그런 말을 한 기억이 없습니다"로 누그러뜨리게 두시면 안 돼요.
@@ -422,12 +422,12 @@
     일라이어스: 서울엔 8시 전에 서면 성명을 받을 거라고, 요약이 아니라 원문 그대로일 거라고 전해 주세요. 도쿄에도 똑같은 내용을, 똑같은 말로, 같은 시각에 전해 주시고요.
 
 136. BELL: Same words to both. Very smart or very naive, sir.
-    벨: 둘에게 같은 말이라. 아주 영리하거나 아주 순진하거나군요, 부장관님.
+    벨: 둘에게 같은 말이라. 아주 영리하시거나 아주 순진하시거나죠, 부장관님.
 
 137. ELIAS: If I tell them different things, they'll compare notes by lunch. Then neither will believe anything I say.
     일라이어스: 다른 말을 하면 점심 전에 서로 맞춰 볼 겁니다. 그럼 둘 다 제 말을 하나도 안 믿겠죠.
 
-138. CALLAWAY: Elias. I just watched your voice on cable news, with a red banner underneath it. Did you say that?
+138. CALLAWAY: Elias. I just heard your voice on cable news, with a red banner underneath it. Did you say that?
     캘러웨이: 일라이어스. 방금 케이블 뉴스에서 네 목소리를 들었어. 밑에 빨간 띠까지 달고. 그 말 했어?
 
 139. ELIAS: No, sir. Not at that dinner, not anywhere.
@@ -479,11 +479,11 @@
 - **ease sanctions** — 제재를 완화하다. 가짜 음성의 핵심 문장 (106)
 - **Did you say that?** — 시즌 2의 새 인사말이자 질문 (108, 138, 148)
 - **I never said that. vs I don't recall saying that.** — 같은 사실, 다른 법적·정치적 무게. 후자는 "했을 수도"로 들린다 (124–128)
-- **authenticate** — 진위를 확인하다 (117)
+- **authentication** — 진위 확인(authenticate: 진위를 확인하다) (117)
 - **on the record** — 공식 발언으로, 인용 가능하게 (114–115)
 - **verbatim** — 원문 그대로 (135)
 - **provenance** — 출처·유래(파일이 어디서 왔는가) (141)
-- **Denial is just the noise people make before they resign.** — 부인만으로는 아무것도 증명하지 못한다는 캘러웨이의 냉소 (140)
+- **Denial is just the noise people make in the forty-eight hours before they resign.** — 부인만으로는 아무것도 증명하지 못한다는 캘러웨이의 냉소 (140)
 
 ## 역사 노트 (낭독하지 않음)
 

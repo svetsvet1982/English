@@ -119,7 +119,7 @@
     일라이어스: 지휘가 아니라 조율입니다. 배마다 자기 국기를 달고요. 조율 본부는 오만이 무스카트에 둡니다.
 
 035. ARJUN: You have already written this.
-    아르준: 벌써 다 써 오셨네.
+    아르준: 벌써 다 써 오셨네요.
 
 036. ELIAS: I've written one page. A page isn't a plan until three capitals have crossed things out.
     일라이어스: 한 장 써 왔어요. 세 나라 수도가 줄을 긋기 전까진 종이 한 장은 계획이 아니죠.
@@ -193,14 +193,14 @@
 059. ELIAS: I'm listening. I still owe you December's half, by the way. The Pentagon never released it.
     일라이어스: 듣고 있습니다. 그런데 12월에 드리기로 한 반쪽은 아직 못 드렸어요. 국방부가 끝내 안 내줬습니다.
 
-060. KHALID: Keep it. Tehran's half stays sealed in my safe. Oman stopped waiting. On the afternoon of the third of December, our Musandam radar saw a slow contact near the Quoin Islands. No transponder. It stopped forty minutes, then moved back west.
+060. KHALID: Keep it. Tehran's half stays sealed in my safe. Oman stopped waiting. On the afternoon of the third of December, our Musandam radar saw a slow contact near the Quoin Islands. No transponder. It stopped for forty minutes, then moved back west.
     칼리드: 그건 가지고 계세요. 테헤란 쪽 반쪽도 제 금고에 봉인된 채 그대로 있어요. 오만은 기다리기를 그만뒀죠. 12월 3일 오후, 무산담에 있는 우리 해안 레이더가 코인 제도 근처에서 느린 물체 하나를 잡았어요. 위치 송신기는 꺼져 있었고요. 40분 동안 멈춰 있다가 다시 서쪽으로 돌아갔죠.
 
 061. ELIAS: Forty minutes. Before the strike?
     일라이어스: 40분이라. 피격 전이었어요?
 
 062. KHALID: Before it. Not long before.
-    칼리드: 전이었죠. 오래 전은 아니고요.
+    칼리드: 전이었죠. 오래전은 아니고요.
 
 063. SAMIRA: A launch platform. A barge, maybe, towed by something small.
     사미라: 발사 플랫폼이네요. 바지선일 수도 있고요. 작은 배가 끌고 온.
@@ -221,7 +221,7 @@
     칼리드: 이란이 소리치면 아무도 안 믿어요. 당신이 소리치면 이란은 미국의 속임수라고 하죠. 그러니까 소리치지 않을지도 모르는 단 한 사람에게 주는 거예요.
 
 069. ELIAS: I won't. Not until there's debris to match. The Indian Navy has fragments.
-    일라이어스: 안 칠 겁니다. 맞춰 볼 파편이 나오기 전까진요. 인도 해군한테 파편이 있어요.
+    일라이어스: 소리치지 않을 겁니다. 맞춰 볼 파편이 나오기 전까진요. 인도 해군한테 파편이 있어요.
 
 070. KHALID: Then match them. Quietly. Now it is my turn to ask, and you may answer or not.
     칼리드: 그럼 맞춰 보세요. 조용히. 이제 제가 물을 차례예요. 대답은 하셔도 되고 안 하셔도 돼요.
@@ -434,37 +434,37 @@
     프랭크: 일라이어스. 어디냐? 수프 깡통 안에서 말하는 것 같다.
 
 140. ELIAS: Somewhere over Turkey, Dad.
-    일라이어스: 터키 상공 어딘가예요, 아버지.
+    일라이어스: 터키 상공 어딘가야, 아빠.
 
 141. FRANK: Did you eat?
     프랭크: 밥은 먹었니?
 
 142. ELIAS: Peanuts. And something the menu called chicken.
-    일라이어스: 땅콩이요. 그리고 메뉴판에 닭고기라고 적힌 뭔가.
+    일라이어스: 땅콩. 그리고 메뉴판에 닭고기라고 적힌 뭔가.
 
 143. FRANK: That's not eating, that's evidence. Listen, my Thursday class did Kissinger's shuttle this week. Thirty-one people. One lady asked if it was true he lied to everybody.
     프랭크: 그건 먹은 게 아니라 증거물이다. 들어 봐라, 이번 주 목요일 강좌에서 키신저 셔틀 외교를 했다. 서른한 명 왔어. 어떤 부인이 그 사람이 모두한테 거짓말한 게 사실이냐고 묻더구나.
 
 144. ELIAS: What did you tell her?
-    일라이어스: 뭐라고 하셨어요?
+    일라이어스: 뭐라고 했어?
 
 145. FRANK: I said he told everyone a little less than the whole truth, and that the agreements lasted because the maps were honest even when he wasn't.
     프랭크: 그 사람이 모두한테 진실을 조금 덜 말했지만, 협정이 오래간 건 그 사람이 정직하지 않을 때도 지도는 정직했기 때문이라고 했지.
 
 146. ELIAS: That's almost exactly what I told an Indian diplomat on Monday.
-    일라이어스: 제가 월요일에 인도 외교관한테 한 말이랑 거의 똑같네요.
+    일라이어스: 내가 월요일에 인도 외교관한테 한 말이랑 거의 똑같네.
 
 147. FRANK: Where do you think you got it? Rosie says she's writing a paper on Hormuz for her government class. She wants to interview you. Fifteen minutes, on the record.
     프랭크: 그게 어디서 왔겠냐? 로지가 정치 수업 과제로 호르무즈 보고서를 쓴다더라. 너를 인터뷰하고 싶대. 15분, 공식 발언으로.
 
 148. ELIAS: Tell her she can have twenty. Off the record, she'd get more.
-    일라이어스: 20분 준다고 전해 주세요. 비공식이면 더 많이 얻을 텐데.
+    일라이어스: 20분 준다고 전해 줘. 비공식이면 더 많이 얻을 텐데.
 
 149. FRANK: She said you'd say that. She said, "That's so State Department of him." Eat something real when you land, son.
     프랭크: 네가 그렇게 말할 거라더라. "완전 국무부스럽다"고. 내리면 진짜 밥 먹어라, 아들.
 
 150. ELIAS: I will. Good night, Dad. Tell her the strait might be in better shape by the time she turns it in.
-    일라이어스: 그럴게요. 안녕히 주무세요, 아버지. 로지한테 과제 낼 때쯤이면 해협이 좀 나아져 있을지도 모른다고 전해 주세요.
+    일라이어스: 그럴게. 잘 자, 아빠. 로지한테 과제 낼 때쯤이면 해협이 좀 나아져 있을지도 모른다고 전해 줘.
 
 ---
 

@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1954년 매카시–육군 청문회 — 프랭크가 꺼낸다. 4월 22일부터 6월 17일까지 36일간 생중계되었고, 6월 9일 육군 측 변호사 조지프 웰치가 젊은 동료의 이름을 공개적으로 들먹인 매카시에게 "Have you no sense of decency, sir, at long last?"라고 말했다. 그해 12월 상원은 매카시를 견책했다. 프랭크(생후 11개월)의 어머니는 다림질을 하며 그 청문회를 봤다. 교훈은 "서류가 못 한 걸 카메라가 했다." 일라이어스는 뒤집는다: 연방 법정엔 카메라가 없다, 이번엔 서류가 해야 한다
 > - 전술 태그: [비밀] [공갈] [설득] [유출(합법 경로)]
-> - 이번 화의 핵심 표현: cooperating witness / exhibit / business records / hearsay objection / overruled / sequestration (rule on witnesses) / plea agreement / "I don't recall" vs. "I remember" / subpoena
+> - 이번 화의 핵심 표현: cooperating witness / Government Exhibit 41 / business record / Objection… Hearsay. / Overruled. / the rule on witnesses / plea agreement / "I don't recall" vs. "I never knew" / subpoena
 > - 복선/연결: 일라이어스는 증인이라 법정에 못 들어가고 증언 내용도 들을 수 없다(5화 줄리아) · 밴스가 '카버'와 그의 장부를 증언(이름은 성만, 이름은 모름) · **검찰 증거물 41호(카버의 '평판 관리' 장부)** 채택 — 피고 측이 오히려 "카버는 케인 말고도 고객이 있었다"며 2029년 이후 줄을 부각한다 → **'FRP-01' 2029년 10월 3일 "strategic comms — retainer"**가 사미라의 동그라미(2부 12화)와 일치 · 사미라는 일라이어스에게 말하지 않고 공개 신고 자료를 서면으로 사건 담당 요원에게 넘긴다(합법 경로) · 피고 측이 국무부에 "누가 또 접근했나" 관련 기록 소환장을 신청, 판사 결정 대기(→ 수령 기록) · 캘러웨이의 떠보기 · 페냐 요원은 여전히 실종(→ 7화)
 
 ---
@@ -71,10 +71,10 @@
     일라이어스: 다들 알았다는 걸 보여서 아무도 유죄가 아니게 하고 싶은 거네.
 
 019. JULIA: They want to show Holloway wasn't the only adult in the building who knew something. And if the judge grants it, the boxes your building owes us under the subpoena get read in open court.
-    줄리아: 그 건물에서 뭔가 안 어른이 홀러웨이 하나만은 아니었다는 걸 보여 주고 싶은 거지. 판사가 받아들이면, 소환장에 따라 너희 건물이 우리한테 내야 하는 상자들이 공개 법정에서 낭독되는 거고.
+    줄리아: 그 건물에서 뭔가 알고 있던 어른이 홀러웨이 하나만은 아니었다는 걸 보여 주고 싶은 거지. 판사가 받아들이면, 소환장에 따라 너희 건물이 우리한테 내야 하는 상자들이 공개 법정에서 낭독되는 거고.
 
 020. ELIAS: Will she?
-    일라이어스: 판사가 서명할까?
+    일라이어스: 판사가 받아들일까?
 
 021. JULIA: She'll rule after she reads the government's response, which I'm writing tonight. Which means I can't discuss it with a witness, even one I was married to. Drink your coffee.
     줄리아: 정부 측 답변서를 읽고 결정할 거야. 그건 내가 오늘 밤 쓰고. 그러니까 증인이랑은 논의 못 한다는 뜻이지. 나랑 결혼했던 증인이라도. 커피나 마셔.
@@ -137,7 +137,7 @@
     줄리아: 그 행위에 대해 유죄를 인정했습니까?
 
 041. VANCE: Yes, ma'am. Last March. I have a plea agreement. I'm hoping for a lower sentence. I know how that sounds.
-    밴스: 네, 검사님. 작년 3월에요. 형량 합의를 했습니다. 감형을 바라고 있고요. 그게 어떻게 들리는지 압니다.
+    밴스: 네, 검사님. 지난 3월에요. 형량 합의를 했습니다. 감형을 바라고 있고요. 그게 어떻게 들리는지 압니다.
 
 042. LENA: He said that before the defense could. That's not an accident.
     레나: 피고 측이 말하기 전에 자기가 먼저 말하네요. 우연이 아니죠.
@@ -368,7 +368,7 @@
     일라이어스: 가정해서 말씀드리면, 장관님, 기록에 아무것도 없다면 왜 맞서야 합니까?
 
 118. CALLAWAY: Because records never show nothing, Elias. They show whatever the other side needs them to show, once a lawyer reads them out loud. You learned that from Margaret, if you learned anything.
-    캘러웨이: 기록은 절대 아무것도 안 보여 주지 않아, 일라이어스. 변호사가 소리 내 읽는 순간 상대가 필요로 하는 건 뭐든 보여 주지. 자네가 마거릿한테 배운 게 있다면 그거야.
+    캘러웨이: 기록이 아무것도 안 보여 주는 일은 절대 없어, 일라이어스. 변호사가 소리 내 읽는 순간 상대가 필요로 하는 건 뭐든 보여 주지. 자네가 마거릿한테 배운 게 있다면 그거야.
 
 119. ELIAS: I learned it from my ex-wife, sir. She's on the other side of that motion.
     일라이어스: 전처한테 배웠습니다, 장관님. 그 신청서 반대편에 있는 사람이죠.
@@ -386,13 +386,13 @@
     프랭크: 하루 종일 대기실에 앉아 있던 사람 목소리네.
 
 124. ELIAS: I have. I'm the only man in Baltimore who doesn't know what happened in that courtroom.
-    일라이어스: 맞아. 그 법정에서 무슨 일 있었는지 모르는 사람이 볼티모어에 나 하나야.
+    일라이어스: 맞아요. 그 법정에서 무슨 일 있었는지 모르는 사람이 볼티모어에 저 하나예요.
 
 125. FRANK: Then let me tell you about 1954. The Army–McCarthy hearings. Thirty-six days, on live television. My mother ironed through every one of them.
     프랭크: 그럼 1954년 얘기 하나 해 주마. 육군–매카시 청문회. 36일 동안 생중계됐지. 우리 어머니는 그 36일 내내 다림질을 하면서 봤다.
 
 126. ELIAS: You were a baby.
-    일라이어스: 아빠는 아기였잖아.
+    일라이어스: 아빠는 아기였잖아요.
 
 127. FRANK: Eleven months old, in a laundry basket next to the ironing board. She always said I slept through history. I suppose I've been making up for it ever since, in front of a blackboard.
     프랭크: 생후 11개월이었지. 다리미판 옆 빨래 바구니에 누워서. 어머니는 늘 내가 역사를 자면서 보냈다고 했어. 그 뒤로 평생 칠판 앞에서 그걸 만회하고 있는 거겠지.
@@ -401,19 +401,19 @@
     프랭크: 6월 9일. 매카시가 카메라 앞에서 젊은 변호사 하나를 이름까지 대며 공격했지. 그러자 육군 측 변호인 조지프 웰치가 말했어. "의원님, 결국 품위라는 건 조금도 없으신 겁니까?"
 
 129. ELIAS: And by December the Senate censured him.
-    일라이어스: 그리고 12월에 상원이 그를 견책했지.
+    일라이어스: 그리고 12월에 상원이 그를 견책했죠.
 
 130. FRANK: Years of documents never stopped that man. One afternoon of television did. People finally saw him with their own eyes.
     프랭크: 몇 년 동안의 서류로는 그 사람을 못 멈췄어. 텔레비전 한나절이 멈췄지. 사람들이 마침내 자기 눈으로 그를 본 거야.
 
 131. ELIAS: There are no cameras in federal court, Dad. This time it's the other way around. The paper has to do it.
-    일라이어스: 연방 법정엔 카메라가 없어, 아빠. 이번엔 반대야. 서류가 해내야 해.
+    일라이어스: 연방 법정엔 카메라가 없어요, 아빠. 이번엔 반대예요. 서류가 해내야 해요.
 
 132. FRANK: Then I hope it's good paper. Did you eat?
     프랭크: 그럼 좋은 서류이길 바라마. 밥은 먹었니?
 
 133. ELIAS: A vending machine sandwich. Samira ordered me to.
-    일라이어스: 자판기 샌드위치. 사미라가 먹으라고 명령했어.
+    일라이어스: 자판기 샌드위치요. 사미라가 먹으라고 명령했어요.
 
 134. FRANK: Good girl. Rosie starts in two weeks. She's practicing walking past you in the cafeteria without waving.
     프랭크: 기특하구나. 로지는 2주 뒤에 시작한다. 구내식당에서 너 지나칠 때 손 안 흔드는 연습을 하고 있어.

@@ -251,7 +251,7 @@
     일라이어스: 제가요, 장관님? 저는 매기한테 중립적인 증인이라고 하긴 어렵습니다.
 
 079. CALLAWAY: That's why. Nobody can say I picked someone who wanted her to drown. Keep it factual. Keep it short. Keep my name out of the adjectives.
-    캘러웨이: 그러니까. 그 사람이 가라앉길 바란 사람을 골랐다는 말은 아무도 못 하지. 사실만 쓰고, 짧게 쓰고, 형용사 근처엔 내 이름 넣지 마.
+    캘러웨이: 그러니까. 내가 매기가 가라앉길 바라는 사람을 골랐다는 말은 아무도 못 하지. 사실만 쓰고, 짧게 쓰고, 형용사 근처엔 내 이름 넣지 마.
 
 080. ELIAS: I'll write what happened. That's all I can promise.
     일라이어스: 일어난 일을 쓰겠습니다. 약속드릴 수 있는 건 그것뿐입니다.
@@ -323,7 +323,7 @@
     일라이어스: 압니다. 그게 뭔지는 아직 모르지만요.
 
 103. KAMRAN: Then be careful who you tell when you do. In my experience, the dangerous people are never on the other side of the strait. They are usually on your own side of it, holding the map.
-    캄란: 그럼 알게 되면 누구한테 말할지 조심하세요. 제 경험상 위험한 사람은 늘 해협 건너편에 있지 않아요. 대개는 당신 쪽에서 지도를 들고 있죠.
+    캄란: 그럼 알게 되면 누구한테 말할지 조심하세요. 제 경험상 위험한 사람은 결코 해협 건너편에 있지 않아요. 대개는 당신 쪽에서 지도를 들고 있죠.
 
 104. ELIAS: Officially, we never had this conversation.
     일라이어스: 공식적으로 우린 이런 대화 한 적 없는 겁니다.
@@ -344,13 +344,13 @@
     프랭크: 그랬지. 그 자세 안다. 어릴 때 크리스마스 연극 맨 뒷줄에서 머리에 수건 쓰고, 아무도 노래 시키지 않길 바라면서 꼭 그렇게 서 있었거든.
 
 110. ELIAS: I was a sheep, Dad. Sheep stand in the back.
-    일라이어스: 전 양이었어요, 아버지. 양은 뒤에 서는 거예요.
+    일라이어스: 난 양이었어, 아빠. 양은 뒤에 서는 거야.
 
 111. FRANK: Sheep don't fix straits. Did you eat?
     프랭크: 양은 해협을 고치지 않는다. 밥은 먹었니?
 
 112. ELIAS: Khalid fed me twice. Dates, lamb, rice, and coffee I'll be feeling until Friday.
-    일라이어스: 칼리드가 두 번이나 먹여 줬어요. 대추야자, 양고기, 밥, 그리고 금요일까지 효과 갈 커피.
+    일라이어스: 칼리드가 두 번이나 먹여 줬어. 대추야자, 양고기, 밥, 그리고 금요일까지 효과 갈 커피.
 
 113. FRANK: Good man. Rosie, tell your father about your paper.
     프랭크: 좋은 사람이구나. 로지, 아빠한테 과제 얘기 해 드려.
@@ -371,7 +371,7 @@
     프랭크: 나한테도 좀 갖다 줘라. 그리고 일라이어스, 거기서 네가 뭘 했든 네 솜씨라는 건 알겠더라. 손가락이 안 두드리고 있었거든.
 
 119. ELIAS: No "Take Five" today, Dad. For once, I didn't have to play anything.
-    일라이어스: 오늘은 "Take Five" 없었어요, 아버지. 웬일로 아무것도 칠 필요가 없었네요.
+    일라이어스: 오늘은 "Take Five" 없었어, 아빠. 웬일로 아무것도 칠 필요가 없었네.
 
 120. SAMIRA: Before you sleep, I need ten minutes. And I need you to put the hotel phone in the bathroom.
     사미라: 주무시기 전에 10분만요. 그리고 호텔 전화기는 욕실에 넣어 주세요.
@@ -398,7 +398,7 @@
     일라이어스: 마흔한 곳 전부?
 
 128. SAMIRA: You were asleep over Iraq. On October third, a Kestrel wire came in with the reference "FRP strategic comms." The same day, one committee reported paying Ridgeline the exact same amount, for "strategic communications."
-    사미라: 이라크 상공에서 주무시고 계셨잖아요. 10월 3일에 '전략 커뮤니케이션 FRP'라는 참조 문구가 붙은 케스트럴 송금이 들어왔어요. 같은 날 한 단체가 리지라인에 정확히 같은 금액을 '전략 커뮤니케이션' 명목으로 지급했다고 신고했고요.
+    사미라: 이라크 상공에서 주무시고 계셨잖아요. 10월 3일에 'FRP strategic comms'라는 참조 문구가 붙은 케스트럴 송금이 들어왔어요. 같은 날 한 단체가 리지라인에 정확히 같은 금액을 '전략 커뮤니케이션' 명목으로 지급했다고 신고했고요.
 
 129. ELIAS: Which committee?
     일라이어스: 어느 단체?
@@ -443,7 +443,7 @@
     사미라: 부장관님하고 저요. 레나도, 외교안보국도, 장관실도 몰라요. 장관님한테 '아직'이라고 두 번 말씀하셨으니까, 답은 여전히 '아직'이겠죠.
 
 143. ELIAS: It is. Kamran said something today. The dangerous people are never on the other side of the strait.
-    일라이어스: 그래. 오늘 캄란이 이런 말을 했어. 위험한 사람은 늘 해협 건너편에 있지 않다고.
+    일라이어스: 그래. 오늘 캄란이 이런 말을 했어. 위험한 사람은 절대 해협 건너편에 있지 않다고.
 
 144. SAMIRA: What does that mean?
     사미라: 무슨 뜻이에요?

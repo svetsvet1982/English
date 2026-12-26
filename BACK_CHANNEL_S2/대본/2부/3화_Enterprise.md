@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1971년 USS 엔터프라이즈의 벵골만 진입 — 아르준이 "58년 전 오늘" 닉슨이 제74기동부대를 벵골만으로 보낸 날짜를 골라 회의를 열고 "엔터프라이즈는 우리를 폭격하러 왔다"고 압박하자, 사미라가 "기밀 해제 기록엔 공격 명령이 없다. 압박(서파키스탄 공세 저지)이 목적이었고, 내세운 이유는 외국인 철수"라고 바로잡는다. 아르준: "겁주러 왔다고 하죠. 하지만 비크란트호의 스물두 살에겐 일주일 동안은 같은 느낌이다." 프랭크: "항모 한 척이 우리 역사에선 각주, 그쪽 역사에선 한 장이다"
 > - 전술 태그: [거짓말](일라이어스의 "그 계획은 죽었다" — 소식지로 즉시 들킴) [공갈](아르준: 성조기가 오르면 인도는 테헤란과 직접 호위 조율 / 파편은 '선반이 비면') [설득](연락반·"독자적" 문구) [유출·정보 이동](걸프 프레이트 인텔리전스, 헤일 사무실 → 장관실, 힌디어 기계 번역 단서, 파편 사진)
-> - 이번 화의 핵심 표현: escort mission / liaison cell / position reports / independent national escort / forensic analysis / We'll see. / We will examine it. vs. We'll look into it. / sequencing
+> - 이번 화의 핵심 표현: liaison cell / position reports / independent national escort / the stated reason / That's a fair hit. / We'll see. / we would examine the request vs. We'll look into it. / sequencing
 > - 복선/연결: 2화 아르준의 메시지 → 선체에서 잘라 낸 파편 11개(뭄바이 해군 실험실, 봉인·장교 2명 서명) → 10화 공동 감식단, 11화 감식 결과 · 2화 소식지 기사가 델리의 협상 카드가 됨(일정표 문제) · 해군 연락반(푸자이라, 6명)과 위치 보고 공유(→ 8화 위치 보고 동결) · 캘러웨이가 "국무부의 걸프 충돌 방지 구상" 문구를 붙이려 함(공 가로채기) · 헤일 사무실이 장관실(보이트)에 전달 · 칼리드: 금요일 무스카트, "추운 도시의 친구"(→ 4화) · 로지 발표 성공, 15일까지 닷새
 
 ---
@@ -275,7 +275,7 @@
     일라이어스: 아직 갖고 계십니까?
 
 087. ARJUN: It's in a drawer in Pune. I read it at fifteen. It says, "If the Americans come, remember that I was not afraid." He was terrified. The handwriting tells you.
-    아르준: 푸네의 서랍에 있어요. 열다섯 살 때 읽었어요. "미국인들이 오면, 내가 두려워하지 않았다는 걸 기억해 주세요"라고 써 있어요. 엄청 무서워하셨죠. 글씨를 보면 알아요.
+    아르준: 푸네의 서랍에 있어요. 열다섯 살 때 읽었어요. "미국인들이 오면, 내가 두려워하지 않았다는 걸 기억해 주세요"라고 쓰여 있어요. 엄청 무서워하셨죠. 글씨를 보면 알아요.
 
 088. ELIAS: My mother kept unsent letters too. My father found a box of them after she died.
     일라이어스: 저희 어머니도 안 부친 편지를 모아 두셨어요. 돌아가신 뒤에 아버지가 상자 하나를 찾으셨죠.
@@ -331,8 +331,8 @@
 105. ARJUN: My navy thinks it doesn't know, which is what yours told me on Monday. For once our navies agree, and our politicians don't.
     아르준: 우리 해군은 모른다고 봐요. 월요일에 당신네 해군이 저한테 한 말이랑 같죠. 이번만은 해군끼리는 의견이 같고, 정치인끼리는 다르네요.
 
-106. ELIAS: Then our navies agree. That's more than our capitals managed this week.
-    일라이어스: 그럼 해군끼리는 의견이 같네요. 이번 주에 두 수도가 해낸 것보다 낫습니다.
+106. ELIAS: I'll take it. That's more than our capitals managed this week.
+    일라이어스: 그거면 됐습니다. 이번 주에 두 수도가 해낸 것보다 낫네요.
 
 107. ARJUN: Don't tell my minister. He thinks agreement is a disease you catch from Americans.
     아르준: 장관님한텐 말하지 마세요. 합의란 미국인한테서 옮는 병이라고 생각하시거든요.
@@ -442,7 +442,7 @@
 142. ELIAS: Open it.
     일라이어스: 열어 봐.
 
-143. SAMIRA: One photograph. A grey piece of metal on a white tray, with a ruler next to it. Twenty-six millimeters. No markings at all.
+143. SAMIRA: One photograph. A gray piece of metal on a white tray, with a ruler next to it. Twenty-six millimeters. No markings at all.
     사미라: 사진 한 장이요. 하얀 쟁반 위의 회색 쇳조각, 옆에 자가 놓여 있어요. 26밀리미터. 표시는 하나도 없고요.
 
 144. ELIAS: Anything on the back?
@@ -480,7 +480,7 @@
 - **It's a forecast.** — 협박을 '예보'로 포장하는 화법 (064–065)
 - **We'll see.** — 같은 말, 다른 뉘앙스: 워싱턴에선 '아니요', 델리에선 '가져오면 안 보는 데서 예' (067–069)
 - **India's independent national escort** — 지휘권 문제를 피해 가는 단어 선택 (070–072)
-- **We will examine it. / We'll look into it.** — 델리식 '아니요'와 '예' (097, 145–146)
+- **We would examine the request. / We'll look into it.** — 델리식 '아니요'와 '예' (097, 145–146)
 - **sequencing** — 순서 정하기 / It isn't blackmail. It's sequencing. (101)
 - **Correct the detail, respect the chapter.** — 상대의 역사 서사를 존중하며 사실을 바로잡는 법 (121–123)
 - **a picture without a caption** — 공을 내세우지 않는 성과 (135–136)

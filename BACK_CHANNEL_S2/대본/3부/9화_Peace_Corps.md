@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1961년 케네디의 평화봉사단 — 무사 박사가 "도와주러 온 미국인은 늘 결정하러 남았다"며 의심하자, 일라이어스는 1960년 10월 14일 새벽 2시 미시간 대학교 연설, 1961년 3월 1일 행정명령, 첫 단원들의 가나 도착(8월), 니제르 파견(1962년~)과 2011년 철수를 들어 '가르치러 와서 배우고 간 사람들'의 모델을 꺼낸다. 마이가가 "평화봉사단은 지도를 들고 간 첩자들"이라는 오래된 의심을 꺼내자, 일라이어스는 창설 때부터 정보기관과 단원을 떼어 놓은 원칙으로 반박하고 "이번엔 미국이 자원봉사자로, 니제르 밑에서 일한다"고 제안한다
 > - 전술 태그: [설득] [블러핑] [비밀] [유출]
-> - 이번 화의 핵심 표현: open-source verification / chain of custody / custodian / hash / forgery / fact-check / in principle / volunteers don't vote / file, not room
+> - 이번 화의 핵심 표현: Downloads aren't belief. / chain of custody / custodian / hash / forgery / in principle / Volunteers don't vote. / France can be in the file.
 > - 복선/연결: 8화 4/17 브리핑 원본·가짜 동시 공개 → 니아메 학생들이 직접 비교한 영상 · 4화 사헬 베리프(플라토 지구 재단사 가게 위층)·이브라힘 · 공개 검증 프로토콜 원칙 7개(칠판), 출범 목표 5/17(무사 박사가 날짜 지정) · 마르샹 "France wants to be in the room." / "France can be in the file." · 마이가: 프랑스인은 파일은 읽되 니제르 땅엔 한 명도 안 됨(→ 10화 조건 ①) · 아젤리크노르 국제 감시 '원칙적' 수락, 값은 나중에(→ 10화) · **정보 이동**: 3월에 마이가에게 "영상은 가짜"라고 보고한 문서는 러시아어로 쓰여 서툰 프랑스어로 번역돼 있었고, 광산 경비 회사 연락관이 가져왔다(→ 6화 볼나, 10·12화)
 
 ---
@@ -163,7 +163,7 @@
 049. HADIZA: You may. I'll tell you if you get it wrong.
     하디자: 그러세요. 틀리면 말씀드릴게요.
 
-050. ELIAS: October nineteen sixty. Kennedy arrives at the University of Michigan at two in the morning, and asks students how many of them would give two years to work in other countries.
+050. ELIAS: October nineteen sixty. Kennedy arrives at the University of Michigan at two in the morning and asks students how many of them would give two years to work in other countries.
     일라이어스: 1960년 10월. 케네디가 새벽 2시에 미시간 대학교에 도착해서, 학생들한테 다른 나라에서 2년을 일할 사람이 몇 명이나 되느냐고 물었죠.
 
 051. HADIZA: A campaign speech.
@@ -299,7 +299,7 @@
     일라이어스: 콴티코에서요. 사본만이고, 결과는 박사님 이름으로 공개하세요. 투표는 안 하시고요.
 
 095. OKAFOR: I've faced forty juries and never once got a vote.
-    오카포: 배심원 마흔 번 앞에 섰는데 투표권은 한 번도 없었어요.
+    오카포: 배심원단 앞에 마흔 번 섰는데 투표권은 한 번도 없었어요.
 
 096. ELIAS: Then you're perfect.
     일라이어스: 그럼 딱 맞으시네요.
@@ -421,8 +421,8 @@
 135. MAIGA: Go back to your embassy, Mr. Grant. And tell Dr. Moussa I'm not taking her keys. Not this year.
     마이가: 대사관으로 돌아가시오, 그랜트 씨. 그리고 무사 박사한테 내가 열쇠를 안 가져간다고 전하시오. 올해는.
 
-136. FRANK: It's lunchtime here and nighttime there. Did you eat?
-    프랭크: 여긴 점심때고 거긴 밤이겠구나. 밥은 먹었니?
+136. FRANK: It's afternoon here and nighttime there. Did you eat?
+    프랭크: 여긴 오후고 거긴 밤이겠구나. 밥은 먹었니?
 
 137. ELIAS: Rice and grilled goat on the roof of the embassy. Samira made me finish it.
     일라이어스: 대사관 옥상에서 밥이랑 염소 구이. 사미라가 다 먹게 했어.
@@ -433,7 +433,7 @@
 139. ELIAS: You never told me that.
     일라이어스: 그 얘기 한 번도 안 했잖아.
 
-140. FRANK: You never went to Niger before. He came back thin and taught us one word. "Fofo." He said it meant hello and thank you at the same time.
+140. FRANK: You'd never been to Niger before. He came back thin and taught us one word. "Fofo." He said it meant hello and thank you at the same time.
     프랭크: 네가 전엔 니제르에 간 적이 없었잖니. 그 선생님은 비쩍 말라서 돌아와서 우리한테 단어 하나를 가르쳐 줬어. '포포.' 안녕이랑 고마워를 한 번에 뜻한다더라.
 
 141. ELIAS: That's Zarma. The students said it to me this morning.

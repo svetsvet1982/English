@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1960년 콩고 독립과 루뭄바 — 마이가가 꺼낸다. 맨해튼 계획의 우라늄은 대부분 콩고 신콜로브웨 광산에서 나왔고, 1960년 6월 30일 독립 연설을 한 파트리스 루뭄바는 이듬해 1월 살해됐다. 마이가는 "미국이 독살했다"고 비틀고, 일라이어스가 바로잡는다: CIA는 실제로 독약까지 보내며 암살을 모의했지만(1975년 처치 위원회) 독은 쓰이지 않았고, 루뭄바는 1961년 1월 17일 카탕가에서 벨기에 장교들이 지켜보는 가운데 카탕가 측 총살대에 처형됐다. 벨기에는 2002년 '도의적 책임'을 인정했다. 마이가의 목적은 경고 — "자원 때문에 온 사람들은 지도자를 바꾼다"
 > - 전술 태그: [공갈] [설득] [블러핑] [비밀]
-> - 이번 화의 핵심 표현: forgery / fact-check / authenticate / provenance / "fake" (= "not ours") vs. "fake" (= fabricated) / We have seen no evidence of… / I don't know yet / You came for uranium. We are not uranium.
+> - 이번 화의 핵심 표현: forgery / fact-check / unverified / communiqué / "fake" (= "not ours") vs. "fake" (= never happened) / We have seen no evidence of… / I don't know yet / You came for uranium. We are not uranium.
 > - 복선/연결: 1화 위조 문서의 오류 3개를 니제르에 비공개 전달 · 마이가의 정보: 페잔 오어 트레이딩은 2030년 1월 미스라타 등록(문서 날짜보다 두 달 늦음), 서명자 단다코예는 파리에 산다(→ 5화) · 학살 영상(쿠루베리 마을, 틸라베리에서 약 60km) — 군정은 '가짜'(→ 4화, 영상은 진짜) · 마이가의 위협 "첫 신호에 전화 받는 러시아인들이 있다"(→ 6화 볼나) · 레나가 아이샤 수마나와 '사헬 베리프'를 알려 준다(→ 4화) · 매기의 조언 "니아메에서, 니아메 사람들과 증명하라"
 
 ---
@@ -256,7 +256,7 @@
 080. MAIGA: Perhaps. Kansas also gave you that senator, by the way. Hargrove. Your people are very strange about states.
     마이가: 어쩌면. 그나저나 그 상원의원도 캔자스 출신이더군. 하그로브. 당신네는 주에 대해 참 이상하오.
 
-081. MOUSSA: Colonel. Forgive me. You need to see this. It is everywhere since eleven o'clock.
+081. MOUSSA: Colonel. Forgive me. You need to see this. It has been everywhere since eleven o'clock.
     무사: 대령님. 죄송합니다. 이걸 보셔야 합니다. 11시부터 사방에 퍼졌습니다.
 
 082. MAIGA: What is it?
@@ -271,8 +271,8 @@
 085. ELIAS: Colonel, I need to ask—
     일라이어스: 대령님, 여쭤봐야 할 게—
 
-086. MAIGA: You need to ask nothing. This is the same factory as your letter. Fake paper on Thursday, fake blood on Wednesday. The week of a hearing in Washington. Do you think I am stupid?
-    마이가: 아무것도 물을 필요 없소. 이건 당신 서한이랑 같은 공장에서 나온 거요. 목요일엔 가짜 종이, 수요일엔 가짜 피. 워싱턴 청문회가 있는 주에. 내가 바보인 줄 아시오?
+086. MAIGA: You need to ask nothing. This is the same factory as your letter. Fake paper on Thursday, fake blood on Wednesday. The week before a hearing in Washington. Do you think I am stupid?
+    마이가: 아무것도 물을 필요 없소. 이건 당신 서한이랑 같은 공장에서 나온 거요. 목요일엔 가짜 종이, 수요일엔 가짜 피. 워싱턴 청문회 바로 전 주에. 내가 바보인 줄 아시오?
 
 087. ELIAS: I don't think you're stupid. I think you're very sure, very fast.
     일라이어스: 바보라고 생각하지 않습니다. 아주 빨리, 아주 확신하신다고 생각할 뿐이죠.
@@ -370,7 +370,7 @@
 118. SAMIRA: Is she any good?
     사미라: 실력은 있어요?
 
-119. LENA: Last year she proved two viral videos were fake, and one real one that nobody wanted to be real. Both sides have threatened her. That's usually how I know someone's honest.
+119. LENA: Last year she proved two viral videos fake, and one real that nobody wanted to be real. Both sides have threatened her. That's usually how I know someone's honest.
     레나: 작년에 퍼진 영상 두 개가 가짜라는 걸 밝혔고, 아무도 진짜이길 원하지 않던 영상 하나가 진짜라는 걸 밝혔어요. 양쪽 다 그 사람을 협박했죠. 보통 그걸로 정직한 사람인지 알아요.
 
 120. ELIAS: Does she talk to Americans?
@@ -400,8 +400,8 @@
 128. ELIAS: Somebody told me last Friday the first time is always easy because you're right. I'm not right yet. I'm just tempted.
     일라이어스: 지난 금요일에 누가 그러더라. 처음 흘릴 땐 옳으니까 늘 쉽다고. 난 아직 옳지도 않아. 그냥 유혹받는 거지.
 
-129. FRANK: Elias. It's morning here and night there, and I'm guessing you haven't eaten either way.
-    프랭크: 일라이어스. 여긴 아침이고 거긴 밤인데, 어느 쪽이든 넌 안 먹었을 것 같구나.
+129. FRANK: Elias. It's afternoon here and night there, and I'm guessing you haven't eaten either way.
+    프랭크: 일라이어스. 여긴 오후고 거긴 밤인데, 어느 쪽이든 넌 안 먹었을 것 같구나.
 
 130. ELIAS: Three glasses of tea, Dad. Very strong. A colonel poured them.
     일라이어스: 차 세 잔요, 아버지. 아주 진한 거. 대령이 따라 줬어요.
@@ -410,7 +410,7 @@
     프랭크: 차는 저녁이 아니다. 지금 어디 앉아 있니?
 
 132. ELIAS: On a terrace over the Niger River. There's a bridge with Kennedy's name on it, and the water's lower than it should be.
-    일라이어스: 니제르강 위 테라스요. 케네디 이름 붙은 다리가 있고, 강물은 있어야 할 만큼보다 낮아요.
+    일라이어스: 니제르강 위 테라스요. 케네디 이름 붙은 다리가 있고, 강물이 원래보다 낮아요.
 
 133. FRANK: Kennedy. In 1960 I was seven, and the Congo was the first country in Africa I ever heard of. On the radio, at dinner. My mother said it like it was a storm coming.
     프랭크: 케네디라. 1960년에 난 일곱 살이었는데, 콩고가 내가 처음 들어 본 아프리카 나라였어. 저녁 먹다가 라디오에서. 우리 엄마가 폭풍이라도 오는 것처럼 말하더라.
@@ -446,7 +446,7 @@
     일라이어스: 질문을 가져가겠다고 전해 주세요. 대위님, 그게 전갈의 전부입니까?
 
 144. MOUSSA: That is all the Colonel sent. I have something of my own. My mother's family is from near Tillabéri.
-    무사: 대령님 전갈은 그게 전부입니다. 제 개인적으로 드릴 말이 하나 있습니다. 제 외가가 틸라베리 근처 출신입니다.
+    무사: 대령님 전갈은 그게 전부입니다. 개인적으로 드릴 말씀이 하나 있습니다. 제 외가가 틸라베리 근처 출신입니다.
 
 145. ELIAS: I'm sorry.
     일라이어스: 유감입니다.
@@ -481,7 +481,7 @@
 - **unverified / I don't know yet** — 미검증, '아직'에 무게를 둔 모름 (093)
 - **communiqué** — 정부의 공식 성명 (089, 101)
 - **We are seeking to establish the facts… independent and open.** — 사실 확인 중임을 밝히고 독립 조사를 촉구하는 표준 문구 (106)
-- **verify / fact-check desk** — 검증, 팩트체크 데스크 (113, 117)
+- **verify / fact-check desk** — 검증, 팩트체크 데스크 (117, 123)
 - **originals, not opinions** — 결론 말고 원본 파일을 달라는 검증자의 원칙 (121, 149)
 - **Correct the facts, keep the shame.** — 사실은 바로잡되 잘못은 인정하라는 프랭크의 말 (137)
 

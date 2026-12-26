@@ -103,8 +103,8 @@
 029. ELIAS: Did it?
     일라이어스: 나아졌어요?
 
-030. ARJUN: It got shorter. Our copy had a flag in it at nine. The new copy at ten doesn't. A sentence that's been removed is a sentence that's waiting.
-    아르준: 짧아졌어요. 9시에 받은 사본엔 성조기가 있었는데, 10시에 온 새 사본엔 없더군요. 지워진 문장은 기다리고 있는 문장이에요.
+030. ARJUN: It got shorter. Our copy had a flag in it at six-thirty. The new copy at seven doesn't. A sentence that's been removed is a sentence that's waiting.
+    아르준: 짧아졌어요. 6시 반에 받은 사본엔 성조기가 있었는데, 7시에 온 새 사본엔 없더군요. 지워진 문장은 기다리고 있는 문장이에요.
 
 031. ELIAS: The President hasn't approved it. That's why it's gone.
     일라이어스: 대통령이 승인하지 않았어요. 그래서 빠진 겁니다.
@@ -145,7 +145,7 @@
 043. MODERATOR: Good afternoon, and welcome to the Kittredge Center. Fifty years ago last Wednesday, President Carter drew a line around the Gulf. Mr. Secretary.
     사회자: 안녕하십니까, 키트리지 센터에 오신 걸 환영합니다. 지난 수요일로 꼭 50년 전, 카터 대통령은 걸프 주위에 선을 그었습니다. 장관님, 모시겠습니다.
 
-044. CALLAWAY: Thank you, Dana. On January twenty-third, nineteen eighty, Jimmy Carter said: "An attempt by any outside force to gain control of the Persian Gulf region will be regarded as an assault on the vital interests of the United States."
+044. CALLAWAY: Thank you, Dana. On January twenty-third, nineteen eighty, Jimmy Carter said: "An attempt by any outside force to gain control of the Persian Gulf region will be regarded as an assault on the vital interests of the United States of America."
     캘러웨이: 고마워요, 데이나. 1980년 1월 23일 지미 카터는 이렇게 말했습니다. "외부 세력이 페르시아만 지역을 장악하려는 어떤 시도도 미국의 사활적 이익에 대한 공격으로 간주될 것이다."
 
 045. CALLAWAY: "And such an assault will be repelled by any means necessary, including military force." Fifty years later, that sentence has kept the Gulf open, the oil moving, and our allies safe.
@@ -161,7 +161,7 @@
     사회자: 감사합니다, 장관님. 그랜트 부장관님, 이 자리에서 해협에 가장 가까이 계셨던 분이시죠. 그 독트린이 지금도 맞습니까?
 
 049. ELIAS: It fits the problem it was written for. Let me explain.
-    일라이어스: 그 독트린이 쓰인 목적의 문제엔 맞습니다. 설명드리죠.
+    일라이어스: 애초에 그 독트린이 겨냥한 문제에는 맞습니다. 설명드리죠.
 
 050. MODERATOR: Please.
     사회자: 말씀하시죠.
@@ -200,7 +200,7 @@
     캘러웨이: 가르쳐 주시죠.
 
 062. ELIAS: The Eisenhower Doctrine was written for "overt armed aggression from any nation controlled by international communism." Lebanon's crisis was mostly Lebanese — a president who wanted a second term and a country that didn't want to give him one.
-    일라이어스: 아이젠하워 독트린은 "국제 공산주의가 통제하는 국가의 공공연한 무력 침략"을 위해 쓰였습니다. 레바논 위기는 대부분 레바논 내부 문제였어요. 재선을 원한 대통령, 그리고 그걸 허락하지 않으려던 나라.
+    일라이어스: 아이젠하워 독트린은 "국제 공산주의가 통제하는 국가의 공공연한 무력 침략"에 맞서려고 쓰였습니다. 레바논 위기는 대부분 레바논 내부 문제였어요. 재선을 원한 대통령, 그리고 그걸 허락하지 않으려던 나라.
 
 063. CALLAWAY: And the Marines settled it.
     캘러웨이: 그리고 해병대가 정리했죠.
@@ -248,7 +248,7 @@
     일라이어스: 아직 모릅니다. 책임 소재는 아직 열려 있어요. 포렌식 분석이 끝나지 않았고, 끝나기 전까진 이 무대의 누구도 표적을 고르면 안 됩니다.
 
 078. CALLAWAY: Nobody's choosing anything, Ms. Voss. The Deputy Secretary and I agree on the goal. We will keep the Strait open.
-    캘러웨이: 아무도 뭘 고르고 있지 않아요, 보스 기자. 부장관과 나는 목표에 동의합니다. 우린 해협을 열어 둘 겁니다.
+    캘러웨이: 아무도 뭘 고르고 있지 않아요, 보스 기자. 부장관과 저는 목표에 동의합니다. 우린 해협을 열어 둘 겁니다.
 
 079. ELIAS: We will keep the Strait open. With the countries that live on it, not over them.
     일라이어스: 우린 해협을 열어 둘 겁니다. 그 해협에 사는 나라들과 함께요. 그 나라들 머리 위로가 아니라.

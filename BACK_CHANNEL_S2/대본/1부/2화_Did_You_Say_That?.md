@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 지노비예프 편지 (1924) — 레나가 "가짜도 선거를 뒤집었다"며 압박용으로 꺼내고, 일라이어스가 "결과가 아니라 격차를 바꿨다, 그리고 외무부의 항의 각서가 가짜를 진짜처럼 보이게 했다"고 바로잡으며 '검증하는 신문'이 되라고 설득한다
 > - 전술 태그: [설득] [블러핑] [유출]
-> - 이번 화의 핵심 표현: Did you say that? / We take note of your denial. / That's what he said. It's not what he meant. / stress / inconclusive / on background / chain of evidence / fake list F-1
+> - 이번 화의 핵심 표현: So did you say it? / We take note of the denial. / That's what she said. It's not what she meant. / stress / inconclusive / on background / chain of evidence / F for fake
 > - 복선/연결: 그레이스의 '틀린 강세'(평양·can) 발견 → 3화 서울 동행 · 대변인 브리핑의 "does not recall"(법무팀 수정, 사미라가 바로잡음 → 4화) · 업로드 경로가 선양의 북한 위장회사 IP 대역(평양 강경파처럼 보이는 1부의 표면) · 드미트리 "네 목소리는 2025년부터 어떤 시장에서 팔렸다"(시즌 1 유출 녹음이 학습 재료라는 복선) · 체스 1...Nf6
 
 ---
@@ -50,10 +50,10 @@
     벨: "부장관의 부인 입장은 잘 알겠습니다. 다만 그런 약속을 한 사람이라도 정확히 이런 말로 부인할 것이라는 점을 덧붙입니다."
 
 012. ELIAS: So the better my denial is, the guiltier it sounds.
-    일라이어스: 그러니까 내 부인이 훌륭할수록 더 유죄처럼 들린다는 거네요.
+    일라이어스: 그러니까 제 부인이 훌륭할수록 더 유죄처럼 들린다는 거네요.
 
-013. BELL: That's how I read it. Every denial sounds like every other denial. People who lie and people who don't use the same nine words.
-    벨: 저도 그렇게 읽었습니다. 부인은 다 똑같이 들려요. 거짓말하는 사람이나 안 하는 사람이나 같은 아홉 단어를 쓰니까요.
+013. BELL: That's how I read it. Every denial sounds like every other denial. People who lie and people who don't use the same ten words.
+    벨: 저도 그렇게 읽었습니다. 부인은 다 똑같이 들려요. 거짓말하는 사람이나 안 하는 사람이나 같은 열 단어를 쓰니까요.
 
 014. ELIAS: And Tokyo?
     일라이어스: 도쿄는요?
@@ -272,7 +272,7 @@
     사미라: 이분 마음에 들어요. 그것도 적어 둘게요. 다른 수첩에요.
 
 086. LOU: Elias. The usual booth is taken by a lobbyist, so you get the one by the register. Pie?
-    루: 일라이어스. 늘 앉던 자리는 로비스트가 차지했으니 계산대 옆 자리로 가. 파이?
+    루: 일라이어스. 늘 앉던 자리는 로비스트가 차지해서 계산대 옆 자리로 드릴게요. 파이?
 
 087. ELIAS: The kind that means we met. And a coffee for the lady who's going to ruin my lunch.
     일라이어스: 우리가 만났다는 뜻의 그거요. 그리고 제 점심을 망칠 이 숙녀분께 커피 한 잔.

@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1944년 미·멕 수자원 조약 — 콜터가 "1944년부터 멕시코가 우리 강을 가져갔다"고 비틀자 일라이어스가 바로잡는다. 엘패소를 지나는 물은 콜로라도·뉴멕시코의 눈 녹은 물(엘리펀트뷰트 저수지)이고 1906년 협약 몫이다. 1944년 조약의 물은 멕시코 지류 여섯 곳(주로 콘초스강)에서 포트퀴트먼 아래로 들어온다. 프랭크는 조약이 전쟁 중 동맹국 사이에서 맺어졌다는 사실(1942년 멕시코 참전, 1944년 2월 3일 서명, 1945년 상원 동의)을 들려준다
 > - 전술 태그: [공갈] [블러핑] [유출] [설득]
-> - 이번 화의 핵심 표현: water treaty / compliance / acre-feet / five-year cycle / extraordinary drought / port of entry / federal–state standoff / Behind isn't in violation.
+> - 이번 화의 핵심 표현: in breach / acre-feet / five-year cycle / extraordinary drought / port of entry / That's a closure with paperwork. / a projection, not a measurement / Behind isn't in violation.
 > - 복선/연결: 3부 12화 톰의 전화(산타페 스트리트 다리, 주지사 가짜 영상, "다리를 닫겠다") → 콜터의 목요일(6/6) '주 안전 검사' 예고 · 콜터가 7층 내부 추정치 69만 에이커피트를 안다(정보 이동, 사미라 '다른 페이지') · 사미라가 3부 번호(F-11·F-12)를 정리하고 콜터의 5월 가짜 영상은 보류 · 볼티모어 검찰이 국무부에 2027년 배포 기록 소환장(매기 변호인 경유) — 캘러웨이가 떠본다 · 톰: "You should come home with me." → 2화 엘레나의 부엌
 
 ---
@@ -34,7 +34,7 @@
 006. ELIAS: And the Governor? Please tell me he's been quiet all weekend.
     일라이어스: 주지사는? 주말 내내 조용했다고 말해 줘.
 
-007. SAMIRA: Saturday, on the steps of the capitol in Austin. I'll read it exactly, because the exact words matter this time.
+007. SAMIRA: Saturday, on the steps of the Capitol in Austin. I'll read it exactly, because the exact words matter this time.
     사미라: 토요일에 오스틴 주의사당 계단에서요. 정확히 읽어 드릴게요. 이번엔 정확한 단어가 중요하니까요.
 
 008. ELIAS: Go ahead.
@@ -100,7 +100,7 @@
 028. ELIAS: Who got the memo? I want the distribution, not the summary.
     일라이어스: 그 메모 누가 받았어? 요약 말고 배포처를 알고 싶어.
 
-029. SAMIRA: Four offices: this one, the Secretary's, Western Hemisphere, and the Legal Adviser. Colter said it on the capitol steps eighteen hours later.
+029. SAMIRA: Four offices: this one, the Secretary's, Western Hemisphere, and the Legal Adviser. Colter said it on the Capitol steps eighteen hours later.
     사미라: 네 곳이요. 여기, 장관실, 서반구국, 법률고문실. 콜터는 열여덟 시간 뒤에 주의사당 계단에서 그걸 말했어요.
 
 030. ELIAS: Could he have done the math himself? Texas has hydrologists too.
@@ -154,7 +154,7 @@
 046. ELIAS: Interesting number to have memorized, sir. It isn't public.
     일라이어스: 외우고 계시기엔 흥미로운 숫자네요, 장관님. 공개된 숫자가 아닌데요.
 
-047. CALLAWAY: It was on the capitol steps in Austin. That's about as public as Texas gets.
+047. CALLAWAY: It was on the Capitol steps in Austin. That's about as public as Texas gets.
     캘러웨이: 오스틴 주의사당 계단에 나왔잖아. 텍사스에서 그보다 더 공개적인 데가 어디 있어.
 
 048. ELIAS: The treaty counts deliveries over five years, not five months. Mexico has until October twenty-fourth. And if there's an extraordinary drought, the treaty itself lets them carry the shortfall into the next cycle.
@@ -247,8 +247,8 @@
 077. SAMIRA: Did you?
     사미라: 보내셨어요?
 
-078. ELIAS: No. Julia told me not to touch it. Her lawyer went through the front door.
-    일라이어스: 아니. 줄리아가 손대지 말라고 했어. 그 사람 변호사는 정문으로 들어간 거야.
+078. ELIAS: No. Julia told me not to touch it. Maggie's lawyer went through the front door.
+    일라이어스: 아니. 줄리아가 손대지 말라고 했어. 매기 변호사는 정문으로 들어간 거야.
 
 079. SAMIRA: Then I'm writing it down: June third, the Secretary asked. You said no. It was true.
     사미라: 그럼 적을게요. 6월 3일, 장관님이 물으셨다. 부장관님은 아니라고 했다. 사실이었다.
@@ -257,7 +257,7 @@
     일라이어스: 사실이었다는 건 안 적어도 돼.
 
 081. SAMIRA: I do this year. Line two: the Governor of Texas. He asked the switchboard for "the man who talks to Mexico."
-    사미라: 올해는 적어야 해요. 2번 회선, 텍사스 주지사요. 교환실에 '멕시코랑 얘기하는 그 사람'을 찾았대요.
+    사미라: 올해는 적어야 해요. 2번 회선, 텍사스 주지사요. 교환실에 '멕시코랑 얘기하는 그 사람'을 바꿔 달라고 했대요.
 
 082. ELIAS: Is he recording?
     일라이어스: 녹음하고 있어?
@@ -278,13 +278,13 @@
     일라이어스: 주지사님, 한 가지는 분명히 말씀드리겠습니다. 출입국 항구는 연방 시설입니다. 세관국경보호국은 오스틴의 지시를 받지 않습니다.
 
 088. COLTER: Son, I'm not going to touch your ports. I wouldn't dream of it.
-    콜터: 이보시오, 난 당신네 항구엔 손 안 대. 꿈도 안 꾸지.
+    콜터: 젊은이, 난 당신네 항구엔 손 안 대. 꿈도 안 꾸지.
 
 089. ELIAS: Then what are you going to touch, Governor? Something tells me it isn't nothing.
     일라이어스: 그럼 무엇에 손을 대실 겁니까, 주지사님? 아무것도 아닐 것 같진 않은데요.
 
 090. COLTER: The road. The road leaving your port is a Texas road. Starting Thursday at six a.m., every commercial truck coming off the Bridge of the Americas or Ysleta gets a full state safety inspection. Every single one.
-    콜터: 도로요. 당신네 항구에서 나오는 도로는 텍사스 도로요. 목요일 오전 6시부터 아메리카스 다리나 이슬레타에서 내려오는 모든 화물 트럭은 주 정부의 전면 안전 검사를 받소. 한 대도 빠짐없이.
+    콜터: 도로요. 당신네 항구에서 나오는 도로는 텍사스 도로요. 목요일 오전 6시부터 브리지 오브 디 아메리카스나 이슬레타에서 내려오는 모든 화물 트럭은 주 정부의 전면 안전 검사를 받소. 한 대도 빠짐없이.
 
 091. ELIAS: That's a closure with paperwork.
     일라이어스: 서류만 붙인 폐쇄군요.
@@ -350,7 +350,7 @@
     일라이어스: 주지사님, 가정해서 말씀드리면, 목요일에 트럭 검사를 시작하시면 금요일에 멕시코시티는 제 전화를 안 받습니다. 그럼 주지사님은 하류 계곡의 물을 날려 버린 주지사가 되는 거죠.
 
 112. COLTER: Or the one who got it. That's the beauty of politics, son. It depends who tells the story.
-    콜터: 아니면 물을 받아 낸 주지사가 되든가. 그게 정치의 묘미요. 누가 이야기를 하느냐에 달렸지.
+    콜터: 아니면 물을 받아 낸 주지사가 되든가. 그게 정치의 묘미요, 젊은이. 누가 이야기를 하느냐에 달렸지.
 
 113. ELIAS: Then we agree on something. It depends who tells the story.
     일라이어스: 그럼 하나는 의견이 같네요. 누가 이야기하느냐에 달렸다는 거.
@@ -359,7 +359,7 @@
     콜터: 날 막고 싶으면 여기 내려와서 그 다리 위에서 우리 사람들한테 말하시오. 모자도 빌려주지. 수요일 자정이오, 부장관.
 
 115. SAMIRA: He hung up. Did he really say "son"? Twice?
-    사미라: 끊었어요. 진짜 '이보시오, 젊은이'라고 했어요? 두 번이나?
+    사미라: 끊었어요. 진짜 '젊은이'라고 했어요? 두 번이나?
 
 116. ELIAS: He said "son" the way some people say "with all due respect." It means the opposite.
     일라이어스: 어떤 사람들이 '외람되지만'이라고 하듯이 '젊은이'라고 한 거야. 뜻은 정반대고.
@@ -422,7 +422,7 @@
     일라이어스: 오늘 주지사가 전화했어. 수요일 자정까지 시간을 주더라.
 
 136. TOM: Yeah, he said that on TV too, an hour ago. Guess where he stood. Right in front of the Chamizal memorial, by the Bridge of the Americas. I don't think he knows what it is.
-    톰: 응, 한 시간 전에 TV에서도 그 말 했어. 어디 서 있었는지 맞혀 봐. 아메리카스 다리 옆 차미잘 기념관 바로 앞. 그게 뭔지도 모르는 것 같던데.
+    톰: 응, 한 시간 전에 TV에서도 그 말 했어. 어디 서 있었는지 맞혀 봐. 브리지 오브 디 아메리카스 옆 차미잘 기념관 바로 앞. 그게 뭔지도 모르는 것 같던데.
 
 137. ELIAS: The one place on that border where two countries settled a river fight without a shot.
     일라이어스: 국경에서 두 나라가 총 한 발 없이 강 싸움을 정리한 바로 그 자리네.
@@ -470,14 +470,14 @@
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **water treaty** — 수자원 조약 / 1944년 미·멕 조약, 5년 주기 인도 의무 (023–024, 048)
+- **the 1944 treaty** — 1944년 미·멕 수자원 조약 / 5년 주기 인도 의무, "in breach of the 1944 treaty" (043, 048)
 - **acre-feet** — 에이커피트(1에이커를 1피트 깊이로 덮는 물의 양, 약 1,233㎥) / "six hundred and ninety thousand acre-feet" (009, 027)
 - **five-year cycle** — 5년 주기 / 이번 주기는 2030년 10월 24일 종료 (023–024)
 - **Behind isn't in violation.** — '밀린 것'과 '위반'은 다르다: 준수(compliance)의 법적 기준 (050)
 - **extraordinary drought** — 조약상 이례적 가뭄 조항, 부족분을 다음 주기로 이월 (048, 054)
 - **port of entry** — 출입국 항구(연방 시설) / "They're federal." (010, 087)
 - **That's a closure with paperwork.** — 이름만 다른 폐쇄 / 공갈을 짧게 되받기 (091)
-- **federal–state standoff** — 연방과 주의 대치 / 항구는 연방, 도로는 주 (087–090)
+- **federal facilities** — 연방 시설 / 항구는 연방, 도로는 주: 연방–주 대치 (087–090)
 - **a projection, not a measurement** — 추정치이지 측정치가 아니다 / 숫자의 성격 바로잡기 (107)
 - **Hypothetically speaking, if…** — 가정으로 포장한 경고 (111)
 - **Of course. / Of course.** — 같은 말, 다른 뉘앙스: 장관의 '물론'은 확인, 일라이어스의 '물론'은 경고 (069–070, 074)

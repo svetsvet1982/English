@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1971년 엘즈버그와 펜타곤 문서 — 일라이어스가 "엘즈버그는 유출했고 대법원은 신문 편을 들었다"며 레나에게 자료를 넘기는 걸 정당화하자, 사미라가 바로잡는다: 엘즈버그는 먼저 풀브라이트 상원의원 등 의회에 가져갔고, 그가 넘긴 건 1945~67년의 '지난 결정'에 관한 연구였지 진행 중인 수사가 아니었으며, 1971년 6월 28일 보스턴 연방법원에 제 발로 걸어 들어갔다. 1973년 5월 기소가 기각된 건 정부의 불법 행위(정신과 의사 사무실 침입 등) 때문이었다. 프랭크는 열일곱 살 때 데이턴 신문으로 그 여름을 기억한다
 > - 전술 태그: [설득] [거짓말(가짜 음성)] [블러핑] [유출의 유혹] [비밀]
-> - 이번 화의 핵심 표현: synthetic audio / provenance / unauthorized disclosure / chain of custody / referral / on the record / That's not my voice. / I never said that. / No.
+> - 이번 화의 핵심 표현: synthetic, "high confidence" / provenance / unauthorized disclosure / chain of custody / referral / on the record / That's not my voice. / I never said that. / No.
 > - 복선/연결: 7화 판정 발표(4/11 08:00)와 유출된 법률고문실 초안 B안의 "acts of" → 가짜 음성에 그대로 등장(초안을 가진 자 = 가짜를 만든 자 쪽) · 2부 7·8화 두바이 미디어 대행사의 유료 홍보 · 2부 12화 사미라의 동그라미(Forward Republic PAC) · 사미라의 첫 "No." · 날짜를 적은 미발송 의뢰서(진짜 방 금고) · 사미라 수첩 "April sixteenth. Nothing leaked." · 9화 공개 검증 프로토콜의 씨앗("답 말고 질문을 공개한다")
 
 ---
@@ -107,7 +107,7 @@
     일라이어스: 파이. 이 동네에선 둘 다지.
 
 031. LOU: Cherry for you, lemon for her. Your tab is getting long, Deputy Secretary.
-    루: 당신은 체리, 저분은 레몬. 외상이 길어지고 있어요, 부장관님.
+    루: 부장관님은 체리, 이분은 레몬. 외상이 길어지고 있어요, 부장관님.
 
 032. ELIAS: Put it on the long list, Lou. Thank you.
     일라이어스: 긴 목록에 올려 줘요, 루. 고마워요.
@@ -235,8 +235,8 @@
 073. ELIAS: Samira, eleven million people heard my voice sell Kourou-Béri for a mine. The people who paid for that are sitting in a database nobody reads. Lena reads.
     일라이어스: 사미라, 천백만 명이 내 목소리가 쿠루베리를 광산이랑 바꾸는 걸 들었어. 그 돈을 낸 놈들은 아무도 안 읽는 데이터베이스 안에 앉아 있고. 레나는 읽어.
 
-074. SAMIRA: What do we actually have? Say it out loud, the way you made Nora say it last week.
-    사미라: 우리가 실제로 가진 게 뭐예요? 지난주에 노라한테 시키셨던 것처럼 소리 내서 말해 보세요.
+074. SAMIRA: What do we actually have? Say it out loud, the way Nora made you say it last week.
+    사미라: 우리가 실제로 가진 게 뭐예요? 지난주에 노라가 부장관님한테 시켰던 것처럼 소리 내서 말해 보세요.
 
 075. ELIAS: A reference line on a wire. "FRP strategic comms." And a committee that paid Ridgeline the same amount on the same day.
     일라이어스: 송금에 붙은 참조 문구 하나. 'FRP 전략 커뮤니케이션.' 그리고 같은 날 같은 금액을 리지라인에 낸 단체 하나.
@@ -343,7 +343,7 @@
 109. ELIAS: You'd quit.
     일라이어스: 그만두겠다는 거야?
 
-110. SAMIRA: I'd be the second person in this office to watch a boss become the thing they were chasing. I'm not sure I'd survive the second time.
+110. SAMIRA: It would be the second time in this office I've watched a boss become the thing they were chasing. I'm not sure I'd survive the second time.
     사미라: 이 사무실에서 상사가 자기가 쫓던 존재가 되는 걸 지켜보는 게 두 번째가 될 거예요. 두 번째도 버틸 수 있을지 모르겠어요.
 
 111. ELIAS: That's the first time you've ever said no to me.
@@ -431,7 +431,7 @@
     레나: 지금까지 누가 가짜랑 싸운 방법 중에 제일 지루하네요.
 
 139. ELIAS: Boring is the goal. You taught me that, or Khalid did. I forget which.
-    일라이어스: 지루한 게 목표예요. 당신이 가르쳐 줬던가, 칼리드였던가. 잊어버렸네요.
+    일라이어스: 지루한 게 목표예요. 당신이 가르쳐 줬던가, 칼리드였던가. 어느 쪽인지 기억이 안 나네요.
 
 140. LENA: And the American end? Am I sitting on Kestrel forever?
     레나: 미국 쪽 끝은요? 케스트럴을 영원히 깔고 앉아 있어야 해요?
@@ -454,8 +454,8 @@
 146. ELIAS: And you? What did you think at seventeen?
     일라이어스: 아빠는? 열일곱 살 때 어떻게 생각했어?
 
-147. FRANK: I thought he was brave because he signed his name. If he'd mailed it from a pay phone, I'd have thought something else. Who said no to you today?
-    프랭크: 자기 이름을 댔으니까 용감하다고 생각했다. 공중전화에서 부쳤으면 다르게 생각했을 거야. 오늘 누가 너한테 안 된다고 했니?
+147. FRANK: I thought he was brave because he signed his name. If he'd hidden behind a pay phone, I'd have thought something else. Who said no to you today?
+    프랭크: 자기 이름을 댔으니까 용감하다고 생각했다. 공중전화 뒤에 숨었으면 다르게 생각했을 거야. 오늘 누가 너한테 안 된다고 했니?
 
 148. ELIAS: Samira. For the first time. I almost did something I'd have written about in someone else's damage statement.
     일라이어스: 사미라. 처음으로. 다른 사람 피해 진술서에나 쓸 짓을 할 뻔했어.

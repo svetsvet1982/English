@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 가쓰라–태프트 밀약 (1905) — 한서연이 "밀약은 늘 우리 머리 위에서 맺어졌다"며 압박용으로 꺼낸다. 일라이어스가 "서명된 조약이 아니라 대화 각서였다"고 바로잡자, 한서연은 "서명은 11월에 일본이 했다"며 을사늑약으로 되받는다
 > - 전술 태그: [설득] [공갈] [유출] [블러핑]
-> - 이번 화의 핵심 표현: We'll consider it. / That would be difficult. / We'll do our best. / Don't push it. / a door half-open / written assurance / suspend data sharing / verbatim readout
+> - 이번 화의 핵심 표현: We'll consider it. / That's difficult. / We'll do our best. / Don't push it. / a door half-open / written assurance / suspend data sharing / verbatim readout
 > - 복선/연결: 한국의 '3국 미사일 경보 정보 공유' 참여 중단 위협은 '연기'로 바뀌었을 뿐 철회되지 않음 · 한서연의 귀띔 — "도쿄가 평양과 무슨 얘기를 해 왔는지 물어보라"(구체 내용은 4화 국정원 이재원의 제보로) · 일라이어스의 "Tokyo will be told before anything is done"(→ 7화 F-2에서 변조될 문장) · 한서연의 '신중'(→ 7화) · 그레이스가 한서연 동의하에 회의를 녹음(언어지원국 정확도 검토용, → 7화) · '평양' 강세가 한국어식이라는 발견과 가짜 대본이 '한국어에서 번역한 것처럼' 읽힌다는 한서연의 지적 · 모리야마의 "1971년을 기억하느냐"(→ 4화)
 
 ---
@@ -154,7 +154,7 @@
 046. ELIAS: With respect, it wasn't a signed treaty. It was a memorandum of a conversation. It stayed secret until a historian found it in 1924.
     일라이어스: 외람되지만, 그건 서명된 조약이 아니었습니다. 대화를 기록한 각서였죠. 1924년에 한 역사학자가 찾아낼 때까지 비밀이었고요.
 
-047. HAN: You're correct. Nobody signed it. Your President only cabled Taft afterwards to say the conversation was "absolutely correct in every respect." And four months later, in November, Japan made Korea a protectorate. Japan did the signing.
+047. HAN: You're correct. Nobody signed it. Your President only cabled Taft afterward to say the conversation was "absolutely correct in every respect." And four months later, in November, Japan made Korea a protectorate. Japan did the signing.
     한서연: 맞아요. 아무도 서명하지 않았죠. 대통령께서 나중에 태프트에게 그 대화가 "모든 면에서 전적으로 옳다"고 전보를 쳤을 뿐이고요. 그리고 넉 달 뒤 11월에 일본이 한국을 보호국으로 만들었어요. 서명은 일본이 했죠.
 
 048. ELIAS: That's fair. The paper was unsigned. The consequences weren't.
@@ -220,7 +220,7 @@
 068. HAN: It's a schedule, Mr. Grant. Threats have no dates.
     한서연: 일정이에요, 그랜트 씨. 위협엔 날짜가 없죠.
 
-069. ELIAS: Then let me give you a schedule of my own. If Seoul suspends data sharing a week after a fake audio, Tokyo won't read it as anger at Washington.
+069. ELIAS: Then let me give you a schedule of my own. If Seoul suspends data sharing a week after a fake recording, Tokyo won't read it as anger at Washington.
     일라이어스: 그럼 저도 일정 하나 말씀드리죠. 가짜 음성이 나오고 일주일 뒤에 서울이 정보 공유를 중단하면, 도쿄는 그걸 워싱턴에 대한 분노로 읽지 않을 겁니다.
 
 070. HAN: How will they read it?
@@ -232,7 +232,7 @@
 072. GRACE: Madam Director, what the Deputy Secretary means is…
     그레이스: 실장님, 부장관님 말씀은…
 
-073. HAN: I understood him, Ms. Yoon. Thank you. That was very elegant, Mr. Grant. You've just told me what Tokyo's cabinet intelligence office thinks, which I assume was classified.
+073. HAN: I understood him, Ms. Yoon. Thank you. That was very elegant, Mr. Grant. You've just told me what Tokyo's Cabinet Intelligence office thinks, which I assume was classified.
     한서연: 알아들었어요, 윤 통역관님. 고마워요. 아주 우아하셨어요, 그랜트 씨. 일본 내각정보조사실 생각을 방금 저한테 말씀하셨네요. 기밀이었을 텐데요.
 
 074. ELIAS: I told you what any frightened capital would conclude. If it matches what Tokyo actually thinks, that's your information, not mine.
@@ -356,7 +356,7 @@
     그레이스: 미시려고 했어요. 어깨가 앞으로 나갔거든요. 미국 사람들은 원하는 게 있으면 몸을 기울여요.
 
 114. ELIAS: My daughter says I lean when I lecture. Apparently I lean a lot.
-    일라이어스: 딸이 그러는데 전 강의할 때 기운대요. 꽤 자주 기우나 봐요.
+    일라이어스: 딸이 그러는데 전 강의할 때 몸이 앞으로 기운대요. 꽤 자주 그러나 봐요.
 
 115. GRACE: You do. Did you notice what she said at the end? "Eat something." That wasn't small talk.
     그레이스: 그러세요. 마지막에 실장님이 하신 말씀 눈치채셨어요? "뭐 좀 드세요." 그건 그냥 인사가 아니었어요.
@@ -377,13 +377,13 @@
     일라이어스: 같은 말, 다른 뜻. 제가 보는 곳마다 그런 걸 찾아내시네요.
 
 121. GRACE: It's my job. Sometimes it's the only part I like. I'm going to go upstairs and type up my notes before I forget the pauses.
-    그레이스: 제 일이니까요. 가끔은 그게 제일 좋은 부분이고요. 위층 올라가서 쉼표 잊어버리기 전에 메모 정리할게요.
+    그레이스: 제 일이니까요. 가끔은 그게 제일 좋은 부분이고요. 위층 올라가서 말이 멈춘 자리를 잊어버리기 전에 메모 정리할게요.
 
 122. ELIAS: The pauses?
-    일라이어스: 쉼표요?
+    일라이어스: 멈춘 자리요?
 
 123. GRACE: I recorded the session, with her consent. Language Services does that for accuracy review. I started in court interpreting in L.A. The words are easy to remember. The pauses are where people tell the truth.
-    그레이스: 실장님 동의를 받고 회의를 녹음했어요. 언어지원국은 정확성 검토를 위해 그렇게 해요. 저는 LA 법정 통역으로 시작했거든요. 말은 기억하기 쉬워요. 사람들이 진실을 말하는 건 쉼표에서예요.
+    그레이스: 실장님 동의를 받고 회의를 녹음했어요. 언어지원국은 정확성 검토를 위해 그렇게 해요. 저는 LA 법정 통역으로 시작했거든요. 말은 기억하기 쉬워요. 사람들이 진실을 말하는 건 말이 멈춘 자리에서예요.
 
 124. ELIAS: Where's the recorder now?
     일라이어스: 지금 녹음기는 어디 있어요?
@@ -451,8 +451,8 @@
 145. ELIAS: It's yours, sir. Every word of it, if it works.
     일라이어스: 장관님 거 하세요. 잘되면 한 단어도 빠짐없이요.
 
-146. CALLAWAY: Everything is mine, Elias, if it works. One more thing. Moriyama called my office tonight. He wants to see you Thursday, alone, before the formal meeting.
-    캘러웨이: 잘되면 전부 내 거야, 일라이어스. 하나 더. 모리야마가 오늘 밤 내 사무실로 전화했어. 목요일 정식 회의 전에 너 혼자 보자더군.
+146. CALLAWAY: Everything is mine, Elias, if it works. One more thing. Moriyama called my office this morning. He wants to see you Thursday, alone, before the formal meeting.
+    캘러웨이: 잘되면 전부 내 거야, 일라이어스. 하나 더. 모리야마가 오늘 아침 내 사무실로 전화했어. 목요일 정식 회의 전에 너 혼자 보자더군.
 
 147. ELIAS: Did he say why?
     일라이어스: 이유는 말하던가요?
@@ -474,7 +474,7 @@
 - **That's difficult. (어렵습니다)** — 사실상의 거절 (024)
 - **We'll do our best. (노력하겠습니다)** — 따뜻하지만 아무것도 약속하지 않는 말 (026)
 - **Don't push it.** — 반쯤 열린 문을 밀지 마라 (030, 104)
-- **suspend data sharing** — 정보 공유를 중단하다. 한국의 압박 카드 (009, 064)
+- **suspend data sharing** — 정보 공유를 중단하다. 한국의 압박 카드 (009, 064, 069)
 - **written assurance** — 서면 보장 (066, 083)
 - **It's a schedule. Threats have no dates.** — 위협을 '일정'으로 포장하는 공갈 화법 (068)
 - **You'd be writing the second half of the fake.** — 상대의 보복이 적을 돕는다는 경고 (071)

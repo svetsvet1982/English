@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1976년 판문점 도끼 사건과 '폴 버니언 작전' — 벨 대사가 '압도적이되 좁은 대응'의 본보기로 꺼내고, 캘러웨이가 "B-52를 띄웠더니 굴복했다"며 무력 과시로 왜곡하자 일라이어스가 "폭탄은 한 발도 떨어지지 않았고, 자른 건 나무 한 그루뿐"이라고 반박한다
 > - 전술 태그: [거짓말] [블러핑] [유출] [배신 의혹] [설득]
-> - 이번 화의 핵심 표현: synthetic audio / provenance / chain of custody / verbatim / That's what he said. It's not what he meant. / I don't recall saying that. vs. I never said that. / administrative leave / room tone
+> - 이번 화의 핵심 표현: room tone / provenance / chain of custody / through channels / That's what he said. It's not what he meant. / I don't recall saying that. vs. I never said that. / administrative leave / Permission to be blunt?
 > - 복선/연결: F-2(서울 회의 녹취 기반 합성 음성) · 그레이스의 녹음기 위치가 증명한 '천장 마이크' · 도청기 설치일(8월 28일)이 회의실 예약일보다 앞섬 → 누군가 미국 대표단의 동선을 먼저 알았다(2부 8화 일정 유출 복선) · 캘러웨이의 "금요일까지 증명해"
 
 ---
@@ -79,8 +79,8 @@
 021. ELIAS: Same voice as the first one?
     일라이어스: 첫 번째랑 같은 목소리예요?
 
-022. SAMIRA: Same voice, different animal. The first fake was thirty seconds of you alone. This one sits inside a real meeting.
-    사미라: 목소리는 같은데 완전히 다른 물건이에요. 첫 번째 가짜는 부장관님 혼자 30초였잖아요. 이건 진짜 회의 한가운데 박혀 있어요.
+022. SAMIRA: Same voice, different animal. The first fake was eleven seconds of you alone. This one sits inside a real meeting.
+    사미라: 목소리는 같은데 완전히 다른 물건이에요. 첫 번째 가짜는 부장관님 혼자 11초였잖아요. 이건 진짜 회의 한가운데 박혀 있어요.
 
 023. ELIAS: Which meeting?
     일라이어스: 어느 회의요?
@@ -89,13 +89,13 @@
     사미라: 서울, 9월 17일, 롯데호텔 회의요. 한 실장 진짜 목소리, 그 방의 진짜 소음, 그리고 그레이스 통역까지요.
 
 025. ELIAS: And me promising to tell Tokyo after it's done.
-    일라이어스: 그리고 내가 도쿄엔 다 끝난 다음에 알리겠다고 약속하는 거고.
+    일라이어스: 그리고 제가 도쿄엔 다 끝난 다음에 알리겠다고 약속하는 거고요.
 
 026. SAMIRA: Followed by, "That's how we did it in seventy-one." In your voice. Then Grace repeats it in Korean, word for word.
     사미라: 그 뒤에 "71년에도 그렇게 했죠."가 붙어요. 부장관님 목소리로요. 그러고 그레이스가 한국어로 한 마디도 안 틀리고 따라 하고요.
 
 027. ELIAS: I said the opposite. I said Tokyo would hear it before anything moved, and three days later I put that promise in writing, on paper, with my signature, in Tokyo.
-    일라이어스: 난 정반대로 말했어요. 뭐가 움직이기 전에 도쿄가 먼저 듣게 하겠다고 했고, 사흘 뒤엔 도쿄에서 그 약속을 종이에, 내 서명까지 넣어서 문서로 줬다고요.
+    일라이어스: 전 정반대로 말했어요. 뭐가 움직이기 전에 도쿄가 먼저 듣게 하겠다고 했고, 사흘 뒤엔 도쿄에서 그 약속을 종이에, 제 서명까지 넣어서 문서로 줬다고요.
 
 028. SAMIRA: I know. Which is why I've opened a new line. F-2.
     사미라: 알아요. 그래서 줄 하나 새로 열었어요. F-2요.
@@ -164,13 +164,13 @@
     사미라: 이게 저한테 어떻게 보이는지 아시잖아요.
 
 050. ELIAS: I know exactly what it looks like to you.
-    일라이어스: 그게 어떻게 보일지 정확히 알죠.
+    일라이어스: 사미라 씨한테 어떻게 보일지 정확히 알아요.
 
-051. SAMIRA: Two years ago it was a file with my name in the metadata and a room full of people who'd already decided. I remember the coffee, too. Nobody brought me any.
-    사미라: 2년 전엔 메타데이터에 제 이름이 박힌 파일이 있었고, 방 안 사람들은 이미 결론을 내린 상태였죠. 커피도 기억나요. 아무도 안 가져다줬거든요.
+051. SAMIRA: A year ago it was a file with my name in the metadata and a room full of people who'd already decided. I remember the coffee, too. Nobody brought me any.
+    사미라: 1년 전엔 메타데이터에 제 이름이 박힌 파일이 있었고, 방 안 사람들은 이미 결론을 내린 상태였죠. 커피도 기억나요. 아무도 안 가져다줬거든요.
 
 052. ELIAS: I didn't move fast enough for you then. I've regretted that more than almost anything I did in that job.
-    일라이어스: 그때 내가 충분히 빨리 움직이지 못했어요. 그 일 하면서 한 것 중에 그게 제일 후회돼요.
+    일라이어스: 그때 제가 충분히 빨리 움직이지 못했어요. 그 자리에서 한 일 중에 그게 거의 제일 후회돼요.
 
 053. SAMIRA: You moved like a diplomat. She needs a lawyer.
     사미라: 외교관처럼 움직이셨죠. 그레이스한텐 변호사 같은 사람이 필요해요.
@@ -184,11 +184,11 @@
 056. ELIAS: What did he say?
     일라이어스: 뭐라고 했대요?
 
-057. SAMIRA: That Japan's attendance at the trilateral vice-ministerial on the twenty-fifth "would be a little difficult." The Secretary's office read it as a maybe.
+057. SAMIRA: That Japan's attendance at the trilateral vice-ministerial meeting on the twenty-fifth "would be a little difficult." The Secretary's office read it as a maybe.
     사미라: 25일 3국 차관급 회의에 일본이 참석하는 건 "조금 어려울 것 같다"고요. 장관실은 그걸 '아마도'로 읽었어요.
 
 058. ELIAS: In Kasumigaseki, "a little difficult" isn't a maybe. It's a door closing very politely, so nobody hears it slam.
-    일라이어스: 가스미가세키에서 "조금 어렵다"는 '아마도'가 아니에요. 아무도 쾅 소리를 못 듣게, 아주 정중하게 문이 닫히는 거지.
+    일라이어스: 가스미가세키에서 "조금 어렵다"는 '아마도'가 아니에요. 아무도 쾅 소리를 못 듣게, 아주 정중하게 문이 닫히는 거죠.
 
 059. SAMIRA: Then we have until the twenty-fifth to reopen it.
     사미라: 그럼 25일까지 그 문을 다시 열어야겠네요.
@@ -247,8 +247,8 @@
 077. GRACE: And listen at twenty-two minutes, here. A soft chime. That's the elevator bank on that floor. You can't hear it on mine at all.
     그레이스: 그리고 22분, 여기 들어 보세요. 작은 '띵' 소리요. 그 층 엘리베이터 소리예요. 제 녹음엔 전혀 안 들려요.
 
-078. ELIAS: Because your recorder was under the noise and theirs was near the vent.
-    일라이어스: 그레이스 씨 녹음기는 소음 아래쪽에 있었고, 저쪽 건 환기구 근처에 있었으니까.
+078. ELIAS: Because your recorder was on the table and theirs was up by the vent.
+    일라이어스: 그레이스 씨 녹음기는 테이블 위에 있었고, 저쪽 건 위쪽 환기구 옆에 있었으니까요.
 
 079. GRACE: That's my guess. I'm an interpreter, not an engineer. But I spend my life listening to where a voice comes from.
     그레이스: 제 추측이 그래요. 전 엔지니어가 아니라 통역사예요. 하지만 평생 목소리가 어디서 나오는지 듣고 살았거든요.
@@ -269,7 +269,7 @@
     일라이어스: 그레이스 씨라면 뭐라고 해요?
 
 085. GRACE: "사후에." After the fact. It's colder, more formal, and it's what every interpreter in the Korean foreign ministry would use in that room. Whoever wrote my line used a machine.
-    그레이스: "사후에"요. 사실이 생긴 뒤에. 더 차갑고 더 격식 있는 말이고, 그 방에서 한국 외교부 통역사라면 누구나 그렇게 말해요. 제 대사를 쓴 사람은 기계를 쓴 거예요.
+    그레이스: "사후에"요. 일이 다 벌어진 뒤에. 더 차갑고 더 격식 있는 말이고, 그 방에서 한국 외교부 통역사라면 누구나 그렇게 말해요. 제 대사를 쓴 사람은 기계를 쓴 거예요.
 
 086. ELIAS: So the fake proves there was a second microphone, and your Korean proves the line was written by someone who doesn't speak it.
     일라이어스: 그러니까 가짜 자체가 두 번째 마이크가 있었다는 걸 증명하고, 그레이스 씨 한국어는 그 문장을 한국어 모르는 사람이 썼다는 걸 증명하는 거네요.
@@ -290,13 +290,13 @@
     그레이스: 왜 이렇게까지 하세요? 국무부에 9년 있었어요. 부장관이 통역사 때문에 복도까지 내려오진 않아요. 저흰 헤드셋 낀 가구거든요.
 
 092. ELIAS: Because someone I trust was once furniture in a room like this, and I sat in the corner taking notes while they decided she was guilty. I'm not doing that twice.
-    일라이어스: 내가 믿는 사람이 예전에 이런 방에서 가구 취급을 받았거든요. 사람들이 그녀를 유죄로 결정하는 동안 난 구석에서 메모나 하고 있었고. 두 번은 안 그래요.
+    일라이어스: 내가 믿는 사람이 예전에 이런 방에서 가구 취급을 받았거든요. 사람들이 그 사람을 유죄로 결정하는 동안 난 구석에서 메모나 하고 있었고. 두 번은 안 그래요.
 
 093. GRACE: Samira.
     그레이스: 사미라 씨죠.
 
 094. ELIAS: Everyone in this building knows that story. Not everyone remembers how long she waited for someone to say "I don't believe it."
-    일라이어스: 이 건물에서 그 얘기 모르는 사람은 없어요. 그런데 누군가 "난 안 믿어"라고 말해 주기를 그녀가 얼마나 오래 기다렸는지 기억하는 사람은 별로 없죠.
+    일라이어스: 이 건물에서 그 얘기 모르는 사람은 없어요. 그런데 누군가 "난 안 믿어"라고 말해 주기를 사미라 씨가 얼마나 오래 기다렸는지 기억하는 사람은 별로 없죠.
 
 095. GRACE: I didn't leak it. Not to anyone. Not ever.
     그레이스: 전 안 흘렸어요. 누구한테도요. 한 번도요.
@@ -320,13 +320,13 @@
     캘러웨이: 외교안보국에 한 시간 달라고 했다며. 벌써 한 시간 20분이야, 일라이어스.
 
 102. ELIAS: I spent the extra twenty minutes listening to a ceiling, Mr. Secretary.
-    일라이어스: 남은 20분은 천장 소리를 듣느라 썼습니다, 장관님.
+    일라이어스: 더 쓴 20분은 천장 소리를 듣느라 썼습니다, 장관님.
 
 103. CALLAWAY: Marcus Bell is on the speaker from Seoul. It's two in the morning there, so let's not be poetic.
     캘러웨이: 서울의 마커스 벨이 스피커로 연결돼 있어. 거긴 새벽 2시니까 시적인 얘긴 빼자고.
 
 104. BELL: Morning, Elias. Or night. I've been up since the Japanese networks started playing your voice on a loop.
-    벨 대사: 안녕하세요, 일라이어스. 아니면 안녕히 주무세요인가. 일본 방송들이 부장관님 목소리를 반복 재생하기 시작한 뒤로 계속 깨어 있었어요.
+    벨 대사: 좋은 아침이에요, 일라이어스. 여긴 밤이지만. 일본 방송들이 부장관님 목소리를 반복 재생하기 시작한 뒤로 계속 깨어 있었어요.
 
 105. ELIAS: It isn't my voice, Marcus. I never said those words, and the audio wrapped around them came from a microphone that none of us put in that room. I'd stake my job on that.
     일라이어스: 그건 제 목소리가 아니에요, 마커스. 전 그런 말을 한 적이 없고, 그 앞뒤를 감싼 음성은 우리 중 누구도 그 방에 설치하지 않은 마이크에서 나온 거예요. 제 자리를 걸고 말할 수 있어요.
@@ -341,7 +341,7 @@
     캘러웨이: 통역관이 한 시간 만에 음성 감식을 했다는 거야?
 
 109. ELIAS: I'm telling you she heard what our labs will confirm in a week. If we suspend her today, we'll be apologizing to her on Friday, and apologizing in public.
-    일라이어스: 우리 연구소가 일주일 걸려 확인할 걸 그 사람이 들었다는 겁니다. 오늘 정직시키면 금요일엔 그 사람한테 사과하게 될 거고, 그것도 공개적으로 사과하게 될 겁니다.
+    일라이어스: 우리 연구소가 일주일 걸려 확인할 걸 그 사람이 들었다는 겁니다. 오늘 직무 정지시키면 금요일엔 그 사람한테 사과하게 될 거고, 그것도 공개적으로 사과하게 될 겁니다.
 
 110. BELL: For what it's worth, I'd rather sweep that hotel than hang an interpreter. Mr. Secretary, you remember August of seventy-six?
     벨 대사: 제 의견을 말씀드리자면, 통역관을 매다는 것보다 그 호텔을 샅샅이 뒤지는 게 낫습니다. 장관님, 76년 8월 기억하십니까?
@@ -407,7 +407,7 @@
     캘러웨이: 결과야, 일라이어스. 금요일까지 증명해. 한국 쪽 서명 붙여서.
 
 131. BELL: Elias, stay on a second after the Secretary drops.
-    벨 대사: 일라이어스, 장관님 끊으신 뒤에 잠깐 남아요.
+    벨 대사: 일라이어스, 장관님 끊으신 뒤에 잠깐 끊지 말고 계세요.
 
 132. ELIAS: I'm here, Marcus.
     일라이어스: 듣고 있어요, 마커스.
@@ -419,7 +419,7 @@
     일라이어스: 그럼 금요일이 날 거짓말쟁이로 만들기 전에, 그 사람 깨워서 롯데호텔로 보내 주면 고맙겠어요.
 
 135. BELL: You just bluffed the Secretary of State on my speakerphone, at two in the morning. In the Army we'd call that brave or stupid, and we'd wait a day to see which.
-    벨 대사: 방금 새벽 2시에 내 스피커폰으로 국무장관한테 허세를 부리셨네. 군대에선 그런 걸 용감하다고도 하고 멍청하다고도 하죠. 어느 쪽인지는 하루 기다려 봐야 알고.
+    벨 대사: 방금 새벽 2시에 제 스피커폰으로 국무장관한테 허세를 부리셨어요. 군대에선 그런 걸 용감하다고도 하고 멍청하다고도 하죠. 어느 쪽인지는 하루 기다려 봐야 알고.
 
 136. FRANK: Did you eat?
     프랭크: 밥은 먹었니?
@@ -452,7 +452,7 @@
     일라이어스: 장치가 있었다고 말해 줘요.
 
 146. SAMIRA: There's a device. Inside the air vent above the conference table, wired to the hotel's own power. Exactly where Grace said the sound came from.
-    사미라: 있었어요. 회의 테이블 위 환기구 안에요. 호텔 전원에 연결돼 있었고요. 그레이스가 소리가 난다고 한 바로 그 자리예요.
+    사미라: 있었어요. 회의 테이블 위 환기구 안에요. 호텔 전원에 연결돼 있었고요. 그레이스가 소리가 났다고 한 바로 그 자리예요.
 
 147. ELIAS: Then I didn't lie to the Secretary. I was just early.
     일라이어스: 그럼 장관님한테 거짓말한 게 아니네요. 좀 일찍 말했을 뿐이지.
@@ -464,14 +464,14 @@
     일라이어스: 우리가 그 방을 예약한 건 9월 4일이었는데요.
 
 150. SAMIRA: I know. Somebody knew where you'd be sitting a week before we did, Deputy Secretary. So this isn't just a fake anymore, and it isn't just a microphone. It's a calendar.
-    사미라: 알아요. 우리보다 일주일 먼저 부장관님이 어디 앉을지 아는 사람이 있었다는 거예요, 부장관님. 그러니까 이건 이제 그냥 가짜도 아니고, 그냥 마이크도 아니에요. 일정표 문제예요.
+    사미라: 알아요. 우리보다 일주일 먼저 부장관님이 어디 앉을지 아는 사람이 있었다는 거예요. 그러니까 이건 이제 그냥 가짜도 아니고, 그냥 마이크도 아니에요. 일정표 문제예요.
 
 ---
 
 ## 핵심 표현 정리 (낭독하지 않음)
 
-- **room tone** — 녹음 공간에 깔린 고유한 배경 잡음 / a lot of room tone to waste (001)
-- **synthetic audio / deepfake** — 합성 음성 / Same voice, different animal (022) — F-2는 진짜 회의 녹음 안에 합성 문장을 박아 넣었다
+- **room tone** — 녹음 공간에 깔린 고유한 배경 잡음 / Ninety-four minutes of beautiful room tone (001)
+- **Same voice, different animal.** — 겉은 같아도 성격이 전혀 다른 것 (022) — F-2는 진짜 회의 녹음 안에 합성 문장을 박아 넣었다
 - **chain of custody** — 증거 관리의 연속성, 누가 언제 파일을 다뤘는지의 기록 / Our chain of custody has a hole in it (040)
 - **administrative leave** — (조사 중) 직무 정지 / placed on administrative leave and her clearance suspended (042)
 - **"a little difficult"** — 일본식 완곡 거절. '아마도'가 아니라 '안 된다' (057–058)
@@ -483,7 +483,8 @@
 - **Overwhelming force, pointed at the narrowest possible target.** — 압도적이되 좁은 대응 (115)
 - **What X actually did was…** — 강조 구문으로 왜곡된 사실 바로잡기 (114)
 - **through channels** — 공식 경로로 / they're not putting it through channels yet (127)
-- **brave or stupid, and we'd wait to see which** — 블러핑을 두고 하는 말 (135)
+- **Permission to be blunt?** — 솔직하게 말해도 될까요? (사미라의 말버릇) (030)
+- **brave or stupid, and we'd wait a day to see which** — 블러핑을 두고 하는 말 (135)
 
 ## 역사 노트 (낭독하지 않음)
 

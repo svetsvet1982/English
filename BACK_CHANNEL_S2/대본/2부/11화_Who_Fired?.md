@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 11화 · 서사 기능: 진실 확인 · 세 번째 문의 근거
-> - 배경: 워싱턴 국무부 7층 '진짜 방'(2030년 2월 13일 수요일 07:30) → 장관실(같은 날 10:00) → 포기 바텀의 다이너 Lou's(13:00) → 주미 오만 대사관 보안실, 테헤란 주재 오만 대사관과 음성 회선(저녁) → 부장관실, 베데스다·데이턴과 통화(밤)
+> - 배경: 워싱턴 국무부 7층 '진짜 방'(2030년 2월 13일 수요일 09:30) → 장관실(같은 날 10:00) → 포기 바텀의 다이너 Lou's(13:00) → 주미 오만 대사관 보안실, 테헤란 주재 오만 대사관과 음성 회선(저녁) → 부장관실, 베데스다·데이턴과 통화(밤)
 > - 등장인물: 일라이어스 그랜트, 사미라 하다드, 루스 오카포 박사(FBI 폭발물 감식관, 공동 감식단 참관인), 로버트 캘러웨이 국무장관, 크레이그 던모어(국방부 정책 담당 차관, 2화), 레나 보스, 칼리드 알하르시 박사(전화), 캄란 테헤라니(전화), 로지 그랜트(전화), 프랭크 그랜트(전화)
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 1964년 통킹만 사건 — 국방부 던모어 차관이 "공격은 두 번 다 없었다, 전부 지어낸 것"이라고 왜곡하자, 일라이어스가 "8월 2일 첫 공격은 진짜, 8월 4일 두 번째는 거의 확실히 없었다(2005년 NSA 역사가)"라고 바로잡고, "결론이 증거보다 빨랐다"는 교훈으로 이란 지목 성명의 문구 수정을 막는다. 사미라가 결의안 표결(하원 416 대 0, 상원 88 대 2)을 덧붙인다. 프랭크는 사촌 레이의 입대로 기억한다
@@ -62,7 +62,7 @@
     일라이어스: 감식단은 얼마나 확신합니까?
 
 016. OKAFOR: On the drone, certain. We have the flight controller. It was cracked, but the memory chip survived weeks of seawater, which tells you something about cheap electronics.
-    오카포: 드론이라는 건 확실해요. 비행 제어기가 있거든요. 금은 갔는데 메모리 칩이 바닷물 속에서 몇 주를 버텼어요. 싸구려 전자 부품이 뭘 말해 주는지 아시겠죠.
+    오카포: 드론이라는 건 확실해요. 비행 제어기가 있거든요. 금은 갔는데 메모리 칩이 바닷물 속에서 몇 주를 버텼어요. 싸구려 전자 부품도 생각보다 질기다는 얘기죠.
 
 017. SAMIRA: And the memory says?
     사미라: 메모리에는 뭐가 있었어요?
@@ -133,7 +133,7 @@
 039. SAMIRA: That isn't softening. That's reversing.
     사미라: 그건 누그러뜨리는 게 아니라 뒤집는 거죠.
 
-040. OKAFOR: That's what I told him. In fewer polite words.
+040. OKAFOR: That's what I told him. With fewer polite words.
     오카포: 저도 그렇게 말했어요. 덜 공손한 말로.
 
 041. ELIAS: Good. Did he say why he wanted it softened?
@@ -142,8 +142,8 @@
 042. OKAFOR: He said the Chairman "had concerns." In my experience, chairmen always have concerns.
     오카포: 합참의장이 '우려하고 있다'더군요. 제 경험상 의장들은 늘 우려하고 있어요.
 
-043. ELIAS: Thank you. You may need to say that again in about an hour, upstairs.
-    일라이어스: 고마워요. 한 시간쯤 뒤에 위층에서 그 말을 다시 하셔야 할지도 몰라요.
+043. ELIAS: Thank you. You may need to say that again within the hour, upstairs.
+    일라이어스: 고마워요. 한 시간 안에 위층에서 그 말을 다시 하셔야 할지도 몰라요.
 
 044. OKAFOR: I've testified in front of juries, Mr. Grant. A Secretary of State doesn't scare me.
     오카포: 그랜트 씨, 전 배심원 앞에서도 증언해 봤어요. 국무장관은 하나도 안 무서워요.
@@ -152,7 +152,7 @@
     사미라: 전 좀 무서운데요.
 
 046. ELIAS: He scares everyone a little. That's his job.
-    일라이어스: 그분은 누구나 조금씩 무섭게 하지. 그게 그분 일이야.
+    일라이어스: 그분은 누구한테나 좀 무서운 사람이야. 그게 그분 일이고.
 
 047. CALLAWAY: Sit down, Elias. You know Craig Dunmore. Craig's been telling me we have a problem with the word "consistent."
     캘러웨이: 앉아, 일라이어스. 크레이그 던모어 알지? 크레이그가 '일치'라는 단어에 문제가 있다고 하더군.
@@ -355,14 +355,14 @@
 113. ELIAS: Before anything else, Dr. Tehrani. The snow in Montreal.
     일라이어스: 다른 얘기 전에요, 테헤라니 박사님. 몬트리올의 눈.
 
-114. KAMRAN: Wet, grey, and sideways. I hated every flake, and I told you so outside a hotel on Sherbrooke Street.
+114. KAMRAN: Wet, gray, and sideways. I hated every flake, and I told you so outside a hotel on Sherbrooke Street.
     캄란: 축축하고, 잿빛이고, 옆으로 날렸죠. 한 송이 한 송이 다 싫었고, 셔브룩 거리의 호텔 앞에서 당신한테 그렇게 말했어요.
 
 115. SAMIRA: That's him. The one from Tuesday night said the snow was "beautiful, like poetry."
     사미라: 진짜예요. 화요일 밤에 나온 건 눈이 '시처럼 아름다웠다'고 했거든요.
 
 116. KAMRAN: Then I have been impersonated by a man with no taste. Tell me, Mr. Grant. You promised me something.
-    캄란: 그럼 취향 없는 놈이 절 흉내 냈군요. 말씀해 보세요, 그랜트 씨. 저한테 약속하신 게 있죠.
+    캄란: 그럼 취향 없는 사람이 절 흉내 냈군요. 말씀해 보세요, 그랜트 씨. 저한테 약속하신 게 있죠.
 
 117. ELIAS: I did. In this voice, on this line, before anyone in Washington says a word. It wasn't Iran. It was a commercial drone, launched from a chartered barge off Musandam.
     일라이어스: 했죠. 이 목소리로, 이 선으로, 워싱턴의 누구보다 먼저. 이란이 아니었습니다. 상업용 드론이었고, 무산담 앞바다에서 빌린 바지선으로 띄웠어요.
@@ -388,7 +388,7 @@
 124. KAMRAN: That is a very American answer. Even your wars are for sale.
     캄란: 아주 미국다운 답이네요. 당신네는 전쟁도 파는군요.
 
-125. ELIAS: Their buyers aren't only American. But if any of them are, I'll find them, and I'll say so in public.
+125. ELIAS: The buyers aren't only American. But if any of them are, I'll find them, and I'll say so in public.
     일라이어스: 구매자가 미국 사람만은 아닙니다. 하지만 그중에 미국 사람이 있으면 제가 찾아내서 공개적으로 말할 겁니다.
 
 126. KAMRAN: You keep making promises in public. In my country, that is how careers end.
@@ -452,13 +452,13 @@
     프랭크: 그래. 내 사촌 레이가 결의안 나오고 그해 가을에 입대했지. 데이턴에선 아무도 두 번째 공격이 진짜였는지 묻지 않았어. 그냥 뉴스만 봤지.
 
 146. ELIAS: You were eleven, Dad.
-    일라이어스: 아버지 열한 살이셨잖아요.
+    일라이어스: 아빠 그때 열한 살이었잖아.
 
 147. FRANK: Eleven-year-olds believe the news. So do most grown men. Did you eat, son?
     프랭크: 열한 살짜리는 뉴스를 믿는다. 어른 대부분도 그렇고. 밥은 먹었니, 아들?
 
 148. ELIAS: Pie. At Lou's. Two bites.
-    일라이어스: 파이요. 루스에서. 두 입.
+    일라이어스: 파이. Lou's에서. 두 입.
 
 149. FRANK: Two bites isn't eating. Rosie, stop recording. This part's off the record.
     프랭크: 두 입은 먹은 게 아니다. 로지, 녹음 꺼라. 여기부턴 비공식이다.

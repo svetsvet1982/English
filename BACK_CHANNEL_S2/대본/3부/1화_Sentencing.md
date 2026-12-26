@@ -112,7 +112,7 @@
 032. ELIAS: Rumors or paper?
     일라이어스: 소문이야, 문서야?
 
-033. SAMIRA: Rumors so far. But in this business, rumors are just paper nobody printed yet.
+033. SAMIRA: Rumors so far. But in this business, rumors are just paper nobody's printed yet.
     사미라: 아직은 소문요. 근데 이 바닥에서 소문은 아직 아무도 인쇄 안 한 문서일 뿐이죠.
 
 034. ELIAS: You know what this room used to be?
@@ -215,7 +215,7 @@
     일라이어스: 실제로 아직 찾고 있습니다, 장관님.
 
 067. CALLAWAY: Are we? I thought that list was closed. Haddad drew a line under it. You told me so yourself, at Lou's, with pie.
-    캘러웨이: 그래? 그 목록은 닫힌 줄 알았는데. 하다드가 밑줄 그었잖아. 자네가 직접 말했어. Lou's에서, 파이 먹으면서.
+    캘러웨이: 그래? 그 목록은 닫힌 줄 알았는데. 하다드가 끝났다고 선을 그었잖아. 자네가 직접 말했어. Lou's에서, 파이 먹으면서.
 
 068. ELIAS: Her list of leaks is closed. The Department's review isn't. Those are two different documents.
     일라이어스: 사미라의 유출 목록은 닫혔습니다. 부처의 검토는 아니고요. 그 둘은 다른 문서입니다.
@@ -277,7 +277,7 @@
 087. ELIAS: French. A letter from Niger's Ministry of Mines. To whom?
     일라이어스: 프랑스어네요. 니제르 광산부 서한. 누구한테 보낸 거예요?
 
-088. LENA: To a broker called Fezzan Ore Trading, registered in Libya. It confirms the sale of a hundred and twenty tonnes of yellowcake. The end buyer is named on page three.
+088. LENA: To a broker called Fezzan Ore Trading, registered in Libya. It confirms the sale of a hundred and twenty tons of yellowcake. The end buyer is named on page three.
     레나: 페잔 오어 트레이딩이라는 중개상한테요. 리비아 등록 회사예요. 옐로케이크 120톤 판매를 확인하는 내용이고, 최종 구매자는 3쪽에 이름이 나와요.
 
 089. ELIAS: North Korea.
@@ -415,8 +415,8 @@
 133. ELIAS: "Mistakes were made." She hated that sentence. She used to say it was a crime with no subject.
     일라이어스: '실수가 있었다.' 그 사람은 그 문장을 싫어했어. 주어 없는 범죄라고 하곤 했지.
 
-134. JULIA: Then she said one more thing. "I made choices" — and she looked at the back row of the gallery when she said it.
-    줄리아: 그리고 하나 더 있었어. "저는 선택을 했습니다"라고 하면서 방청석 맨 뒷줄을 봤어.
+134. JULIA: One more thing. When she said "I made choices," she looked at the back row of the gallery.
+    줄리아: 하나 더. "저는 선택을 했습니다"라고 할 때 방청석 맨 뒷줄을 봤어.
 
 135. ELIAS: Who was in the back row?
     일라이어스: 뒷줄에 누가 있었는데?
@@ -471,7 +471,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **damage statement** — 선고 전 피해 기관이 법원·검찰에 내는 피해 진술서 (005, 011, 047)
-- **sentencing** — 형량 선고 / 금요일 2시 선고 (005, 122)
+- **sentencing** — 형량 선고 / 금요일 2시 선고, "after the sentencing" (005, 121)
 - **plea agreement** — 유죄 인정 합의 / "as good as it gets for a plea agreement like hers" (126)
 - **cooperation credit** — 수사 협조에 따른 형량 감경 (124)
 - **self-surrender date** — 구금 없이 정해진 날 교도소에 스스로 출두하는 날짜 (126)

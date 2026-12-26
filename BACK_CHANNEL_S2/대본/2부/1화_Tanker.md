@@ -20,7 +20,7 @@
     사미라: 상자요. 휴대전화, 시계, 그리고 차고 있는 것도 자꾸 잊으시는 그 운동 기록기까지요.
 
 002. ELIAS: It's December. I've stopped tracking anything except other people's billing records.
-    일라이어스: 12월이야. 남의 청구서 말고는 아무것도 안 세기로 했어.
+    일라이어스: 12월이야. 남의 청구 기록 말고는 아무것도 추적 안 하기로 했어.
 
 003. SAMIRA: Then you'll like this. The Virginia page finally has a second line.
     사미라: 그럼 이거 좋아하시겠네요. 버지니아 페이지에 드디어 두 번째 줄이 생겼어요.
@@ -47,7 +47,7 @@
     일라이어스: 그 사람은 늘 일찍 끝나는 문장을 잘 썼지.
 
 011. SAMIRA: Hold on. That's the Ops Center watch officer at the door. He doesn't come up in person for good news.
-    사미라: 잠깐만요. 문 앞에 상황실 당직관이에요. 좋은 소식이면 직접 올라오는 사람이 아닌데.
+    사미라: 잠깐만요. 문 앞에 상황실 당직관이 왔어요. 좋은 소식이면 직접 올라오는 사람이 아닌데.
 
 012. KOWALSKI: Sir, Fifth Fleet flash: an Indian-flagged tanker was hit in Hormuz forty minutes ago.
     코왈스키: 부장관님, 5함대 긴급 전문입니다. 40분 전에 호르무즈에서 인도 국적 유조선이 피격됐습니다.
@@ -122,7 +122,7 @@
     일라이어스: 그럼 하지 맙시다. 감사합니다, 제독님.
 
 036. SAMIRA: Delhi's on line two. Mr. Mehta says, quote, "Tell him I have eleven minutes and a funeral to arrange."
-    사미라: 2번에 델리요. 메타 씨가 이렇게 전하래요. "11분 있고, 장례를 준비해야 한다고 전해 주세요."
+    사미라: 2번에 델리요. 메타 씨 말 그대로예요. "11분 있고, 장례를 준비해야 한다고 전해 주세요."
 
 037. ELIAS: Mr. Mehta. I'm very sorry about your sailor, and about his family.
     일라이어스: 메타 씨. 선원 일, 그리고 그 가족 일, 정말 유감입니다.
@@ -133,8 +133,8 @@
 039. ELIAS: I won't pretend I'd know either. What can I do?
     일라이어스: 저라고 알 거라고 하진 않겠습니다. 제가 뭘 할 수 있을까요?
 
-040. ARJUN: You can listen, which Americans do less often than they believe. INS Tamraparni enters the strait at first light, and she will escort every Indian-flagged vessel through until we decide otherwise.
-    아르준: 들으시면 돼요. 미국인들은 자기들 생각보다 그걸 덜 하거든요. 탐라파르니함이 동틀 무렵 해협에 들어가요. 우리가 달리 정할 때까지 인도 국적 선박은 전부 그 배가 호위합니다.
+040. ARJUN: You can listen, which Americans do less often than they believe. INS Tamraparni enters the strait tomorrow afternoon, Gulf time, and she will escort every Indian-flagged vessel through until we decide otherwise.
+    아르준: 들으시면 돼요. 미국인들은 자기들 생각보다 그걸 덜 하거든요. 탐라파르니함이 걸프 시각으로 내일 오후에 해협에 들어가요. 우리가 달리 정할 때까지 인도 국적 선박은 전부 그 배가 호위합니다.
 
 041. ELIAS: Is that a request for coordination?
     일라이어스: 협조 요청입니까?
@@ -221,7 +221,7 @@
     일라이어스: 그리고 아니었으면, 아무도 이해 못 한 레이더 궤적 하나로 전쟁을 시작한 장관이 되시는 거죠. 저는 장례식보다는 신중함을 해명하는 쪽이 낫습니다.
 
 069. CALLAWAY: You'd rather. I'm the one who explains things to the President.
-    캘러웨이: 자네가 낫겠지. 대통령한테 해명하는 건 나야.
+    캘러웨이: 자네야 그 편이 낫겠지. 대통령한테 해명하는 건 나야.
 
 070. ELIAS: Then explain this to him. The Indians already have a frigate heading in, and they didn't ask us. If we name Iran tonight, we put an Indian warship in the middle of our accusation.
     일라이어스: 그럼 이걸 해명하시죠. 인도는 벌써 호위함을 들여보내고 있고, 우리한테 묻지도 않았습니다. 오늘 밤 우리가 이란을 지목하면, 우리 비난 한가운데에 인도 군함을 세워 놓는 겁니다.
@@ -275,7 +275,7 @@
     프랭크: 1987년 스타크호. 스타크호 얘기 아니?
 
 087. ELIAS: Samira already corrected somebody about it today, in front of the Secretary.
-    일라이어스: 오늘 사미라가 장관님 앞에서 벌써 누구 하나 그걸로 바로잡았어.
+    일라이어스: 오늘 사미라가 벌써 장관님 앞에서 그 얘기를 틀리게 한 사람을 바로잡았어.
 
 088. FRANK: Good for Samira. Here's the part people forget. In 1987 we were quietly tilting toward Iraq, and an Iraqi pilot was the one who hit us. The missile came from the side we thought was friendly.
     프랭크: 잘했구나. 사람들이 잊는 부분이 있어. 1987년에 우린 조용히 이라크 쪽으로 기울어 있었는데, 우릴 친 게 이라크 조종사였어. 미사일이 우리가 친구라고 생각한 쪽에서 날아온 거지.
@@ -326,7 +326,7 @@
     로지: 이상하게 위로가 되네. 가서 아빠 유조선 고쳐.
 
 104. LENA: Deputy Secretary, it's Lena. A forty-seven-second video went up nine minutes ago, on a Persian-language Telegram channel and two Gulf news sites in the same minute. It shows General Castellano ordering strikes on Iran.
-    레나: 부장관님, 레나예요. 47초짜리 영상이 9분 전에 올라왔어요. 페르시아어 텔레그램 채널 하나하고 걸프 뉴스 사이트 두 곳에, 같은 분에요. 카스텔라노 장군이 이란 공격을 명령하는 영상이에요.
+    레나: 부장관님, 레나예요. 47초짜리 영상이 9분 전에 올라왔어요. 페르시아어 텔레그램 채널 하나하고 걸프 뉴스 사이트 두 곳에, 똑같은 시각에요. 카스텔라노 장군이 이란 공격을 명령하는 영상이에요.
 
 105. ELIAS: Read me the words.
     일라이어스: 그 말 그대로 읽어 주세요.
@@ -473,7 +473,7 @@
 - **flash traffic** — 최우선 긴급 전문 / Sir, Fifth Fleet flash: an Indian-flagged tanker was hit in Hormuz forty minutes ago. (012)
 - **Attribution is a forensic question, not a radar question.** — '누가 했나'는 증거 분석으로 정한다 / 성급한 지목을 막는 군인의 화법 (028)
 - **Delhi informed us. Those are different verbs.** — '통보'와 '요청'의 차이 = 주권의 언어 (032, 042)
-- **It's a notification, not a request.** — 허락을 구하지 않는다는 외교적 선 긋기 (041–042)
+- **It's a notification, Mr. Grant. A courtesy.** — 허락을 구하지 않는다는 외교적 선 긋기 (041–042)
 - **freedom of navigation** — 항행의 자유 / 미국에겐 원칙, 인도에겐 1971년의 '문구' (046–048, 075)
 - **escort / escorting** — 호위(작전) / India has been escorting its own ships in these waters since 2019. (042)
 - **We're not ruling anything out.** — 같은 말, 다른 뉘앙스: 워싱턴에선 '이란', 테헤란에선 '오늘 밤 공격' (063–064)

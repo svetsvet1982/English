@@ -50,7 +50,7 @@
     사미라: 새벽 1시에 워싱턴이 주는 '예'는 그런 것뿐이죠. 테헤란은 공개적으로 뭐래요?
 
 012. ELIAS: You tell me. You read Persian headlines faster than I read English ones.
-    일라이어스: 네가 말해 줘. 넌 내가 영어 제목 읽는 것보다 페르시아어 제목을 더 빨리 읽잖아.
+    일라이어스: 네가 말해 줘. 넌 내가 영어 헤드라인 읽는 것보다 페르시아어 헤드라인을 더 빨리 읽잖아.
 
 013. SAMIRA: Tehran denies involvement and calls it "a provocation to justify foreign fleets." Hardline papers say the CENTCOM video was real and our denial is fake.
     사미라: 테헤란은 관여를 부인하고, 그걸 "외국 함대를 정당화하려는 도발"이라고 불러요. 강경파 신문들은 중부사령부 영상이 진짜고 우리 부인이 가짜래요.
@@ -67,11 +67,11 @@
 017. SAMIRA: And the Pentagon's first damage assessment is in. "Consistent with an Iranian anti-ship missile."
     사미라: 그리고 국방부 첫 피해 평가가 나왔어요. "이란제 대함 미사일과 일치함."
 
-018. ELIAS: "Consistent with" isn't "caused by." Mark that as place number five.
-    일라이어스: '일치한다'는 '때문이다'가 아니야. 그걸 다섯 번째 자리로 표시해.
+018. ELIAS: "Consistent with" isn't "caused by." Underline that.
+    일라이어스: '일치한다'는 '때문이다'가 아니야. 거기 밑줄 쳐 둬.
 
-019. SAMIRA: Then I'll follow it after the meeting. Dunmore's paper came in at six. Twelve pages. He's calling it Operation Steady Passage.
-    사미라: 그럼 회의 끝나고 따라가 볼게요. 던모어 차관 문건이 6시에 들어왔어요. 열두 쪽이고요. 작전명은 '스테디 패시지'래요.
+019. SAMIRA: Done. I'll follow the money after the meeting. Dunmore's paper came in at six. Twelve pages. He's calling it Operation Steady Passage.
+    사미라: 쳐 둘게요. 돈은 회의 끝나고 따라가 볼게요. 던모어 차관 문건이 6시에 들어왔어요. 열두 쪽이고요. 작전명은 '스테디 패시지'래요.
 
 020. ELIAS: Give me the one-page version.
     일라이어스: 한 쪽짜리로 말해 줘.
@@ -89,7 +89,7 @@
     일라이어스: 언제나.
 
 025. SAMIRA: His history section says Earnest Will "deterred Iran and ended the tanker war." I've marked four places where that sentence has to survive contact with the facts.
-    사미라: 역사 부분에 어니스트 윌이 "이란을 억지하고 유조선 전쟁을 끝냈다"고 써 있어요. 그 문장이 사실과 부딪쳐서 살아남아야 하는 곳을 네 군데 표시해 뒀어요.
+    사미라: 역사 부분에 어니스트 윌이 "이란을 억지하고 유조선 전쟁을 끝냈다"고 쓰여 있어요. 그 문장이 사실과 부딪쳐서 살아남아야 하는 곳을 네 군데 표시해 뒀어요.
 
 026. ELIAS: Bring the four places. And bring a pen for Hale. He likes to borrow one and keep it.
     일라이어스: 그 네 군데 가져와. 그리고 헤일한테 줄 펜도 하나. 그 사람은 펜을 빌려 가서 안 돌려줘.
@@ -317,7 +317,7 @@
     레나: 그래서 전화한 거예요. '걸프 프레이트 인텔리전스'라고 들어 보셨어요?
 
 101. ELIAS: A shipping newsletter. Expensive. Read by people who move oil and people who insure it.
-    일라이어스: 해운 소식지죠. 비싸고. 기름 옮기는 사람들하고, 그걸 보험 드는 사람들이 읽는.
+    일라이어스: 해운 소식지죠. 비싸고. 석유를 옮기는 사람들하고, 거기에 보험을 들어 주는 사람들이 읽는.
 
 102. LENA: At eleven fifty-two this morning, it published three sentences. "Pentagon presents reflagging plan at ten a.m. deputies meeting. State Department opposes. Decision expected within two weeks."
     레나: 오늘 오전 11시 52분에 거기서 세 문장을 냈어요. "국방부, 오전 10시 차관급 회의에서 재국적화 계획 제시. 국무부 반대. 2주 안에 결정 전망."
@@ -439,7 +439,7 @@
 141. FRANK: Then go humble. The Indians remember 1971 better than we do.
     프랭크: 그럼 겸손하게 가라. 인도 사람들은 1971년을 우리보다 더 잘 기억해.
 
-142. ELIAS: What did you used to teach about 1971?
+142. ELIAS: What did you use to teach about 1971?
     일라이어스: 1971년은 예전에 어떻게 가르쳤어?
 
 143. FRANK: That Nixon sent a carrier to make a point, and India kept the point.

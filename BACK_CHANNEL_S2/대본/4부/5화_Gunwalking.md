@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 2009~11년 ATF 피닉스 지부의 '분노의 질주(Fast and Furious)' 작전 — 발레리아가 "당신네 정부는 총이 국경을 넘어가게 일부러 내버려 뒀다"며 꺼내고, 일라이어스는 반박 대신 사실을 인정한다(약 2천 정, 대리 구매자 추적 실패, 2010년 12월 애리조나에서 숨진 국경수비대원 브라이언 테리의 현장에서 그 작전의 소총 두 정). 일라이어스는 그 뒤 국경 4개 주 총포상에 소총 복수 판매 보고 의무가 생겼다는 사실까지 덧붙이고, 그 보고가 있어도 아무도 읽지 않으면 소용없다는 데로 협상을 끌고 간다. 콜터는 "그건 연방 정부가 한 짓이지 텍사스가 한 짓이 아니다"라고 받아친다
 > - 전술 태그: [설득] [유출] [공갈] [블러핑]
-> - 이번 화의 핵심 표현: straw purchase / firearms trace / gunwalking / southbound inspections / compliance / water treaty / "We take this seriously." / acknowledgment vs. apology / I'm not in a position to…
+> - 이번 화의 핵심 표현: straw purchase / multiple-sale reports / gunwalking / southbound inspections / "We take this seriously." / acknowledgment vs. apology / reflect his personal assessment / I'm not in a position to…
 > - 복선/연결: 4화 공동 수색 본부는 일요일 밤 멕시코가 발표(비무장 DEA 3명), 콜터는 검사를 '보류'하고 공을 가져감 · 페냐 차 근처 배수로의 소총 추적 결과를 멕시코 검찰이 새벽에 흘린다(오데사 총포상, 대리 구매자) · 일라이어스의 공개 인정 → 발레리아가 금요일(6/21) 국제경계수자원위원회(IBWC)·멕시코 측 CILA 기술 회의 재개를 약속 · 캘러웨이 "네 이름으로 말해" · 줄리아: 다음 주 월요일(6/24) 케인 재판 개정, 일라이어스는 증인 명단에 있다(→ 6화)
 
 ---
@@ -53,7 +53,7 @@
     위틀로: 돌아가는 방식은 그렇죠. 쓰라고 만든 방식은 아니고요. 그쪽 검찰청이 우리 국장님께 보고도 하기 전에 공개해 버렸어요.
 
 013. SAMIRA: It's not an accident. The Minister lands at eight. They wanted the headline waiting.
-    사미라: 우연이 아니에요. 장관이 8시에 내려요. 헤드라인이 기다리고 있게 하고 싶었던 거죠.
+    사미라: 우연이 아니에요. 장관이 8시에 도착해요. 헤드라인이 기다리고 있게 하고 싶었던 거죠.
 
 014. ELIAS: It's a message. Before we talk about water, we'll talk about guns.
     일라이어스: 메시지야. 물 얘기하기 전에 총 얘기부터 하자는.
@@ -79,7 +79,7 @@
 021. ELIAS: Then I'd rather she hear it from me first.
     일라이어스: 그럼 그분이 그걸 나한테서 먼저 듣는 게 낫겠어.
 
-022. WHITLOW: Deputy Secretary, with respect. If you confirm the Odessa trace, a defense lawyer in a future trial says the government poisoned the jury pool.
+022. WHITLOW: Deputy Secretary, with respect. If you confirm the Odessa trace, a defense lawyer in a future trial will say the government poisoned the jury pool.
     위틀로: 부장관님, 외람되지만요. 오데사 추적 결과를 확인해 주시면, 나중에 재판에서 피고 측 변호사가 정부가 배심원 후보들을 오염시켰다고 할 겁니다.
 
 023. ELIAS: I won't confirm it. I'm not in a position to discuss an active case.
@@ -91,8 +91,8 @@
 025. ELIAS: The seventy percent. That's not evidence in anyone's case. That's our own government's arithmetic, published years ago.
     일라이어스: 70퍼센트요. 그건 누구 사건의 증거도 아닙니다. 몇 년 전에 공개된 우리 정부 자신의 산수죠.
 
-026. SAMIRA: The Secretary's office has already sent guidance. "We do not comment on Mexican internal security matters." Eleven words.
-    사미라: 장관실에서 이미 지침을 보냈어요. "우리는 멕시코 국내 치안 문제에 대해 논평하지 않는다." 열한 단어요.
+026. SAMIRA: The Secretary's office has already sent guidance. "The United States does not comment on Mexican internal security matters." Eleven words.
+    사미라: 장관실에서 이미 지침을 보냈어요. "미국은 멕시코 국내 치안 문제에 대해 논평하지 않는다." 열한 단어요.
 
 027. ELIAS: Guns from Odessa aren't a Mexican internal matter. They were ours first.
     일라이어스: 오데사에서 온 총은 멕시코 국내 문제가 아니야. 처음엔 우리 거였어.
@@ -167,7 +167,7 @@
     일라이어스: 나머지 넷은 갖고 계세요. 주지사한테 필요하실 테니까요.
 
 051. VALERIA: You know what Washington usually says to me? "We take this seriously." I've heard it for thirty years.
-    발레리아: 워싱턴이 보통 나한테 뭐라고 하는지 아세요? "이 문제를 심각하게 받아들이고 있습니다." 30년 동안 들었어요.
+    발레리아: 워싱턴이 보통 저한테 뭐라고 하는지 아세요? "이 문제를 심각하게 받아들이고 있습니다." 30년 동안 들었어요.
 
 052. ELIAS: And what does it mean in Mexico City?
     일라이어스: 멕시코시티에선 그게 무슨 뜻입니까?
@@ -220,8 +220,8 @@
 068. ELIAS: I want the technical teams back at the table. Your commission and ours. Before the cycle closes in October, not after.
     일라이어스: 기술팀들이 다시 테이블에 앉길 원합니다. 그쪽 위원회랑 우리 위원회요. 10월에 주기가 끝나기 전에요. 끝난 뒤가 아니라.
 
-069. VALERIA: We're six hundred and ninety thousand acre-feet behind, Señor Grant. You know what the treaty says about extraordinary drought.
-    발레리아: 우린 69만 에이커피트가 모자라요, 그랜트 씨. 조약이 '이례적 가뭄'에 대해 뭐라고 하는지 아시죠.
+069. VALERIA: We're six hundred and ten thousand acre-feet behind, Señor Grant. You know what the treaty says about extraordinary drought.
+    발레리아: 우린 61만 에이커피트가 모자라요, 그랜트 씨. 조약이 '이례적 가뭄'에 대해 뭐라고 하는지 아시죠.
 
 070. ELIAS: That a shortfall can be made up in the next cycle. The Governor says that clause was written for real droughts, not convenient ones.
     일라이어스: 부족분은 다음 주기에 메울 수 있다고요. 주지사는 그 조항이 진짜 가뭄을 위해 쓴 거지 편리한 가뭄을 위해 쓴 게 아니라고 하죠.
@@ -286,8 +286,8 @@
 090. COLTER: Mr. Grant, a little bird tells me you're about to blame Texas for Mexico's cartels on national television.
     콜터: 그랜트 씨, 작은 새가 그러는데 당신이 전국 방송에서 멕시코 카르텔을 텍사스 탓으로 돌리려 한다더군.
 
-091. ELIAS: Your little bird reads drafts fast, Governor. That's the second time this week.
-    일라이어스: 그 작은 새는 초안을 빨리 읽네요, 주지사님. 이번 주에만 두 번째입니다.
+091. ELIAS: Your little bird reads drafts fast, Governor. That's the second time in a week.
+    일라이어스: 그 작은 새는 초안을 빨리 읽네요, 주지사님. 일주일 새 두 번째입니다.
 
 092. COLTER: Fast and Furious was Washington. The federal government let those guns walk, not a gun shop in Odessa.
     콜터: '분노의 질주'는 워싱턴이 한 짓이오. 총이 넘어가게 둔 건 연방 정부지, 오데사 총포상이 아니오.
@@ -302,7 +302,7 @@
     일라이어스: '텍사스 총'이라고는 안 하겠습니다. '미국 총'이라고 하죠. 텍사스도 미국이니까요.
 
 096. COLTER: Don't get cute with me, son.
-    콜터: 나한테 잔재주 부리지 마시오.
+    콜터: 나한테 잔재주 부리지 마시오, 젊은이.
 
 097. ELIAS: And starting this week, federal officers will inspect cars going south at your bridges. Guns and cash. If your troopers want to help, there's a lane for them.
     일라이어스: 그리고 이번 주부터 연방 요원들이 주지사님 다리에서 남쪽으로 가는 차량을 검사합니다. 총이랑 현금이요. 주 경찰이 돕고 싶으시면 차로 하나 비워 두겠습니다.
@@ -374,7 +374,7 @@
     일라이어스: 그거 신기록이야?
 
 120. SAMIRA: In this building? Not in my time. Mexico City's press office already posted the clip, unedited.
-    사미라: 이 건물에서요? 제가 있는 동안엔 처음이요. 멕시코시티 공보실이 벌써 그 클립을 무편집으로 올렸어요.
+    사미라: 이 건물에서요? 제가 있는 동안엔 처음이에요. 멕시코시티 공보실이 벌써 그 클립을 무편집으로 올렸어요.
 
 121. ELIAS: They posted it first. That's how she says thank you.
     일라이어스: 그쪽이 먼저 올렸네. 그게 그분이 고맙다고 하는 방식이야.
@@ -392,7 +392,7 @@
     일라이어스: 읽어 줘.
 
 126. SAMIRA: "The Deputy Secretary's remarks reflect his personal assessment. The Secretary remains committed to the people of Texas."
-    사미라: "부장관의 발언은 그의 개인적 판단을 반영한다. 장관은 텍사스 주민들에 대한 헌신을 변함없이 지킨다."
+    사미라: "부장관의 발언은 그의 개인적 판단을 반영한다. 장관은 텍사스 주민들을 위해 변함없이 헌신하고 있다."
 
 127. ELIAS: "As yourself." He meant it more literally than I thought.
     일라이어스: '자네 이름으로.' 생각보다 더 문자 그대로였네.
@@ -404,7 +404,7 @@
     프랭크: 로지 태블릿으로 너 봤다. "우리가 실수를 했습니다." 커피 떨어뜨릴 뻔했어.
 
 130. ELIAS: Was it that strange?
-    일라이어스: 그렇게 이상했어?
+    일라이어스: 그렇게 이상했어요?
 
 131. FRANK: In forty years of teaching I collected official apologies the way some men collect stamps. Most of them were in the passive voice. Yours had a subject.
     프랭크: 40년 동안 가르치면서 공식 사과를 우표 모으듯 모았지. 대부분 수동태였어. 네 건 주어가 있더구나.
@@ -413,16 +413,16 @@
     프랭크: '분노의 질주'는 2012년에 가르쳤지. 뒷줄 녀석 하나가 정부가 왜 일부러 총을 보내 주냐고 묻더라.
 
 133. ELIAS: What did you tell him?
-    일라이어스: 뭐라고 했어?
+    일라이어스: 뭐라고 하셨어요?
 
 134. FRANK: That somebody wanted to catch a big fish and forgot that the bait has teeth. Did you eat?
     프랭크: 누가 큰 물고기를 잡고 싶었는데 미끼에도 이빨이 있다는 걸 잊었다고. 밥은 먹었니?
 
 135. ELIAS: Half a sandwich at four. The other half is still on the desk.
-    일라이어스: 4시에 샌드위치 반쪽. 나머지 반쪽은 아직 책상 위에 있어.
+    일라이어스: 4시에 샌드위치 반쪽. 나머지 반쪽은 아직 책상 위에 있어요.
 
-136. ROSIE: Dad, it's me. Grandpa's hogging the screen. Two weeks till I start, and you just made my orientation awkward.
-    로지: 아빠, 나야. 할아버지가 화면 독차지하고 계셔. 출근까지 2주 남았는데, 아빠가 방금 내 오리엔테이션을 어색하게 만들었어.
+136. ROSIE: Dad, it's me. Grandpa's hogging the screen. Three weeks till I start, and you just made my orientation awkward.
+    로지: 아빠, 나야. 할아버지가 화면 독차지하고 계셔. 출근까지 3주 남았는데, 아빠가 방금 내 오리엔테이션을 어색하게 만들었어.
 
 137. ELIAS: How did I do that?
     일라이어스: 내가 어떻게?
@@ -445,7 +445,7 @@
 143. TOM: His wife and kids crossed Sunday, on their own papers. He stayed. He says somebody has to keep the pipes working.
     톰: 아내랑 애들은 일요일에 자기들 서류로 건너왔어. 그 친구는 남았고. 누군가는 배관을 돌아가게 해야 한대.
 
-144. ELIAS: Tell him the cars going south get searched on Thursday. Some of his neighbors might want to know.
+144. ELIAS: Tell him the cars going south get searched starting Thursday. Some of his neighbors might want to know.
     일라이어스: 목요일부터 남쪽으로 가는 차들 검사한다고 전해 줘. 그 친구 이웃 중에 알고 싶어 할 사람이 있을지도 몰라.
 
 145. TOM: Some of his neighbors might want to kill him for knowing. I'll tell him carefully.
@@ -471,7 +471,7 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **straw purchase** — 대리 구매 / 총을 살 수 없는 사람을 위해 깨끗한 기록을 가진 사람이 대신 사는 것 (007)
-- **firearms trace** — 총기 추적 / 일련번호로 최초 판매처를 찾는 절차 (011)
+- **trace / tracing** — 총기 추적 / 일련번호로 최초 판매처를 찾는 절차, "That's how tracing works." (008, 011)
 - **multiple-sale report** — 복수 판매 보고 / 단기간 여러 정을 판 총포상의 보고 의무 (006)
 - **I'm not in a position to discuss…** — 논할 위치에 있지 않다 / 진행 중인 사건 앞의 공식 화법 (023, 107)
 - **gunwalking** — 총기 흘리기 / 추적한다며 불법 구매 총기가 흘러가게 내버려 둔 수사 기법 (045)
@@ -481,7 +481,7 @@
 - **extraordinary drought** — 1944년 조약의 '이례적 가뭄' 조항 / 부족분을 다음 주기로 넘기는 근거 (069–070)
 - **Don't get cute with me.** — 잔재주 부리지 마 / 콜터식 경고 (096)
 - **reflect his personal assessment** — '개인적 판단을 반영한다' / 공을 나누지 않고 책임만 떠넘기는 성명 문구 (126)
-- **witness list / sequestration** — 증인 명단 / 증언 전 법정 밖 격리 명령 (148–150)
+- **witness list / order you out of the courtroom** — 증인 명단 / 증언 전 법정 밖 격리(sequestration) 명령 (148–150)
 
 ## 역사 노트 (낭독하지 않음)
 

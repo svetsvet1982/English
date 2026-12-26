@@ -9,7 +9,7 @@
 > - 난이도: B2–C1 · 턴 수: 150
 > - 역사 사례: 닉슨 방중 발표와 일본의 충격 (1971) — 모리야마가 아버지의 사진을 꺼내 '통보받지 못한 동맹'의 기억으로 미국을 압박하고, 일라이어스는 이듬해 다나카의 베이징행(1972)을 '기다리지 않는 동맹'의 선례로 읽어 낸다. 모리야마의 "텔레비전으로 알았다"는 과장을 그레이스가 바로잡는다(로저스 국무장관의 발표 직전 전화). 보조: 2002년 고이즈미 방북, 1905년 가쓰라–태프트 밀약
 > - 전술 태그: [설득] [거짓말] [블러핑] [유출] [세 번째 문]
-> - 이번 화의 핵심 표현: prior notification / readout / verbatim / denial / synthetic audio / joint statement / "That would be a little difficult." / ahead of the facts / Permission to be blunt?
+> - 이번 화의 핵심 표현: prior notification / readout / verbatim / I don't recall / synthetic audio / studies all options / "That would be a little difficult." / ahead of the facts / Permission to be blunt?
 > - 복선/연결: 국정원 이재원이 사미라에게 흘린 울란바토르 채널 → 사실은 일본이 일부러 서울을 통해 흘린 것(모리야마의 반전) · 일라이어스의 거짓말("헤일이 승인했다") → 사후 승인, 캘러웨이가 "장관의 구상"으로 공을 가져감(배신 복선) · 3국 축어 기록 공유 → 11화 '같은 문장'의 씨앗 · 북측의 "집안 문제"로 울란바토르 회동 취소 → 5화 영변의 연기
 
 ---
@@ -70,7 +70,7 @@
 018. ELIAS: Did Lee say why Seoul is telling us?
     일라이어스: 이재원이 서울이 왜 이걸 우리한테 알려 주는지 말했어?
 
-019. SAMIRA: Quote: "Friends should not be surprised." In NIS, that means "Be angry at Tokyo, not Seoul."
+019. SAMIRA: Quote: "Friends should not be surprised." In NIS-speak, that means "Be angry at Tokyo, not Seoul."
     사미라: 그대로 옮기면, "친구끼리 놀라게 하면 안 된다." 국정원 말로는 "서울 말고 도쿄한테 화내세요"라는 뜻이죠.
 
 020. ELIAS: Noted, and declined. I'm not walking into Moriyama's office angry. I'm walking in with paper.
@@ -88,8 +88,8 @@
 024. ELIAS: Then get me Gordon Hale.
     일라이어스: 그럼 고든 헤일 연결해 줘.
 
-025. SAMIRA: It's eight p.m. in Washington. He's at the Kennedy Center with the Japanese ambassador, phone off for the first act.
-    사미라: 워싱턴은 저녁 8시예요. 하필 주미 일본대사랑 케네디 센터에 계시고, 1막 동안 전화를 꺼 두셨대요.
+025. SAMIRA: It's seven p.m. in Washington. He's at the Kennedy Center with the Japanese ambassador, phone off for the first act.
+    사미라: 워싱턴은 저녁 7시예요. 하필 주미 일본대사랑 케네디 센터에 계시고, 1막 동안 전화를 꺼 두셨대요.
 
 026. ELIAS: When does the first act end?
     일라이어스: 1막은 언제 끝나는데?
@@ -471,16 +471,16 @@
 ## 핵심 표현 정리 (낭독하지 않음)
 
 - **off the books** — 비공식으로, 장부에 남기지 않고 / Off the books, from Lee Jae-won (008)
-- **prior notification** — 사전 통보 / A written commitment on prior notification. (073)
+- **prior notification** — 사전 통보 / Prior notification in writing. (073)
 - **synthetic audio** — 합성 음성 / That recording is synthetic audio. (041)
 - **I don't recall vs. I never said that** — '기억이 없다'(빠져나갈 틈)와 '한 적 없다'(전면 부인)의 법적·정치적 무게 차이 (042–044)
-- **denial** — 부인(否認) / 대변인의 부인 문구가 틀렸다고 인정하는 장면 (043)
+- **leave room** — 빠져나갈 틈을 남기다 / "I don't recall" is what lawyers say when they're leaving room. (043)
 - **That would be a little difficult.** — 일본식 우회 화법. 보통은 '불가', 여기선 '오늘은'이 붙어 '내일은 가능'이라는 신호 (104–108)
 - **studies all options** — '모든 선택지를 검토 중' — 이미 움직이고 있다는 경고 (065–068)
-- **verbatim readout** — 요약이 아닌 축어 기록 / a verbatim readout goes to the other two capitals (091)
+- **verbatim readout** — 요약이 아닌 축어 기록 / a verbatim readout to the other two capitals within a day (091)
 - **ahead of the facts** — 사실보다 앞서 나간(아직 사실이 아닌 것을 말한) / That part was ahead of the facts. (116)
 - **backdate** — 날짜를 소급하다 / I'm not backdating anything for anybody. (127)
-- **Results, not poetry.** — 캘러웨이의 말버릇. 공은 '장관의 구상'으로 가져간다 (122, 126)
+- **Results, not poetry.** — 캘러웨이의 말버릇. 공은 '장관의 구상'으로 가져간다 (126; 장관의 구상 122)
 - **put someone in a corner** — 궁지에 몰다 (124)
 - **Hypothetically speaking…** — 가정을 빌려 책임 있는 반론을 펴는 표현 (125)
 - **Permission to be blunt?** — 사미라의 직언 전 말버릇 (029)
