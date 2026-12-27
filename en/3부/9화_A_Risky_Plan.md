@@ -31,8 +31,8 @@
 004. VOSS: "Good evening, Mr. Harcourt."
     보스: "안녕하세요, 하코트 씨."
 
-005. TOM: "Mr. Voss? You're in the phone?"
-    톰: "보스 씨? 전화 안에 계신 겁니까?"
+005. TOM: "Mr. Voss? Is that you on the phone?"
+    톰: "보스 씨? 지금 전화하신 분이 맞습니까?"
 
 006. VOSS: "I'm in Zurich. The phone is my seat."
     보스: "저는 취리히에 있습니다. 전화기가 제 자리죠."

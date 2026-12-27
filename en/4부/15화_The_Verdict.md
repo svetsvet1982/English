@@ -11,7 +11,7 @@
 > - 층 배분: B38 M37 A38 C37 = 150턴 (기초 001–038 · 중간 039–075 · 고급 076–113 · 도전 114–150)
 > - 표기 규칙: 미국식 철자·어휘, 대화 본문은 큰따옴표
 > - 말투: CHIEF 무겁고 절제된 공식 어조, SUSPECT 마지막까지 설득하는 매끄러운 어투, TOM 낮은 목소리
-> - 복선/연결: 홀럼이 제네바의 은행가 줄리안 메로를 언급, 메로가 출근하지 않았다는 소식(→5부 1화 A Sudden Death)
+> - 복선/연결: 홀럼이 제네바의 은행가 줄리안 머로를 언급, 머로가 출근하지 않았다는 소식(→5부 1화 A Sudden Death)
 
 ---
 
@@ -425,10 +425,10 @@
     국장: "그럼 이름을."
 
 134. SUSPECT: "Julian Merrow."
-    홀럼: "줄리안 메로."
+    홀럼: "줄리안 머로."
 
 135. TOM: "Merrow. The banker at Keller and Frey?"
-    톰: "메로. 켈러 앤드 프레이의 은행가요?"
+    톰: "머로. 켈러 앤드 프레이의 은행가요?"
 
 136. SUSPECT: "Yes. He's the one who paid me. He's also the only one who knows who pays him."
     홀럼: "그렇네. 내게 돈을 준 사람이지. 그에게 돈을 주는 사람이 누구인지 아는 유일한 사람이기도 하고."
@@ -470,7 +470,7 @@
     홀럼: "잘 있게, 알리스터. 엘러리를 잘 지켜보게. 아주 좋은 질문을 하는 사람이니."
 
 149. HANDLER: "Sir, Geneva station on the line. They say Mr. Merrow didn't come out of his apartment this morning."
-    닐: "국장님, 제네바 지부와 연결됐습니다. 메로 씨가 오늘 아침 아파트에서 나오지 않았다고 합니다."
+    닐: "국장님, 제네바 지부와 연결됐습니다. 머로 씨가 오늘 아침 아파트에서 나오지 않았다고 합니다."
 
 150. TOM: "Then we're already too late."
     톰: "그럼 우리는 이미 늦었군요."
