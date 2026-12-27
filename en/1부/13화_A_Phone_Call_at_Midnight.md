@@ -150,8 +150,8 @@
 043. TOM: "Marco told her?"
     톰: "마르코가 그녀에게요?"
 
-044. ANALYST: "At the dock, before he vanished. He explained that the payments go through a bank in Geneva."
-    분석관: "선착장에서, 사라지기 전에요. 지급이 제네바의 은행을 거친다고 설명했대요."
+044. ANALYST: "By phone, an hour after he left Padua. He explained that the payments go through a bank in Geneva."
+    분석관: "전화로요, 파도바를 떠나고 한 시간 뒤에. 지급이 제네바의 은행을 거친다고 설명했대요."
 
 045. TOM: "Which bank?"
     톰: "어느 은행입니까?"

@@ -388,7 +388,7 @@
 121. TOM: "That's cynical."
     톰: "냉소적이군요."
 
-122. WHITLOCK: "It's accurate. This service runs on red tape, and most of the tape is used for gagging people."
+122. WHITLOCK: "It's accurate. This place runs on red tape, and most of the tape is used for gagging people."
     휘트록: "정확한 말이죠. 이 조직은 관료적 형식주의로 굴러가는데, 그 테이프 대부분은 사람들 입을 막는 데 쓰여요." 〔관용구: red tape = 지나치게 번거로운 관청식 절차〕
 
 123. TOM: "Is that why you kept a notebook?"

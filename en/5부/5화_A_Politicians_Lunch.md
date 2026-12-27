@@ -124,8 +124,8 @@
 035. TOM: "Which one?"
     톰: "어디요?"
 
-036. WHITCOMBE: "I don't think so. Not today."
-    휘트콤: "그건 안 되겠습니다. 오늘은 아닙니다."
+036. WHITCOMBE: "I'd rather not say. Not today."
+    휘트콤: "말씀드리고 싶지 않군요. 오늘은 아닙니다."
 
 037. TOM: "Not today?"
     톰: "오늘은 안 된다고요?"
@@ -482,7 +482,7 @@
 **기초 (5)**
 - **No, thank you** — 아뇨, 괜찮습니다 (턴 013)
 - **I'd rather keep** — ~하는 쪽이 낫습니다 (턴 015)
-- **I don't think so** — 그렇게 생각하지 않습니다 (턴 036)
+- **I'd rather not say** — 말씀드리고 싶지 않습니다 (턴 036)
 - **Not today** — 오늘은 아닙니다 (턴 036, 037)
 - **Which one** — 어느 것 (턴 035)
 

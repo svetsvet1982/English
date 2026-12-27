@@ -144,7 +144,7 @@
 041. TOM: "I'm fairly sure he hasn't."
     톰: "만난 적 없다고 거의 확신합니다."
 
-042. CHIEF: "Neither are you in any of his files. That's the first reason."
+042. CHIEF: "Nor are you in any of his files. That's the first reason."
     국장: "그의 어떤 자료에도 당신은 없습니다. 그게 첫 번째 이유입니다."
 
 043. TOM: "And the second?"

@@ -150,8 +150,8 @@
 043. TOM: "Fine. Now, about the requisition slips. The archive keeper claimed that some are countersigned in advance."
     톰: "좋습니다. 이제 열람 신청서에 대해서입니다. 보관소 직원은 일부가 사전에 부서되어 있다고 주장했습니다."
 
-044. SUSPECT: "Ms. Whitlock? She's a wonderful woman. She also thinks the building is out to get her."
-    홀럼: "휘트록 씨요? 훌륭한 분입니다. 이 건물이 자기를 해치려 한다고도 생각하시지만요."
+044. SUSPECT: "Ms. Whitlock? She's a wonderful woman. I haven't been down to the archive in six years, so I know her only by memo. She also thinks the building is out to get her."
+    홀럼: "휘트록 씨요? 훌륭한 분입니다. 저는 6년째 기록 보관소에 내려가 본 적이 없어서 메모로만 알지만요. 이 건물이 자기를 해치려 한다고도 생각하시지만요."
 
 045. HANDLER: "Is it true? Do you sign slips in advance?"
     닐: "사실입니까? 신청서에 사전 서명을 하십니까?"

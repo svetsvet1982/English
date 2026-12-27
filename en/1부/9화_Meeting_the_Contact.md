@@ -177,7 +177,7 @@
 052. TOM: "Who's coming?"
     톰: "누가 옵니까?"
 
-053. CONTACT: "A friend. A shipping man called Brandt. I invite him because he always asks questions."
+053. CONTACT: "A friend. A shipping man called Brandt. I'm inviting him because he always asks questions."
     마르코: "친구요. 브란트라는 해운업자예요. 질문이 많아서 초대하는 겁니다."
 
 054. TOM: "Why invite someone who asks questions?"

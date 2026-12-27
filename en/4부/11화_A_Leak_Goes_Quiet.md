@@ -373,8 +373,8 @@
 116. HANDLER: "I'm never wrong about storms. I grew up near the coast."
     닐: "저는 폭풍에 대해선 틀린 적이 없어요. 해안 근처에서 자랐거든요."
 
-117. ANALYST: "Three failed operations, seven if you count Marseille. And I suspect that's the tip of the iceberg."
-    분석관: "실패한 작전이 셋, 마르세유까지 세면 일곱이에요. 그리고 그게 빙산의 일각일 거라고 의심해요." 〔관용구: the tip of the iceberg = 빙산의 일각〕
+117. ANALYST: "Seven failed operations in two years, counting Marseille. And I suspect that's the tip of the iceberg."
+    분석관: "마르세유까지 세면 2년간 실패한 작전이 일곱이에요. 그리고 그게 빙산의 일각일 거라고 의심해요." 〔관용구: the tip of the iceberg = 빙산의 일각〕
 
 118. TOM: "You think there are more?"
     톰: "더 있다고 생각해요?"

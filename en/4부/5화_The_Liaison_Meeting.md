@@ -189,7 +189,7 @@
 056. HANDLER: "What kind of information?"
     닐: "어떤 정보 말씀입니까?"
 
-057. LIAISON: "We've been watching a fixer in Lisbon. A man called Vasco. Your Service's file on him is better than ours."
+057. LIAISON: "We've been watching a fixer in Lisbon. A man called Vasco. Your Agency's file on him is better than ours."
     연락관: "우리는 리스본의 해결사를 지켜보고 있었습니다. 바스쿠라는 남자죠. 당신네 정보부의 그에 대한 파일이 우리 것보다 낫더군요."
 
 058. TOM: "We know Vasco."

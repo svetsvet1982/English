@@ -460,7 +460,7 @@
 145. TOM: "Wen? How do you know about Wen?"
     톰: "웬이요? 웬을 어떻게 아십니까?"
 
-146. LIAISON: "Mr. Dunmore mentioned a Cornish apprentice. who is afraid of a kiln."
+146. LIAISON: "Mr. Dunmore mentioned a Cornish apprentice who is afraid of a kiln."
     연락관: "던모어 씨가 콘월의 견습생을 언급했습니다. 가마를 무서워하는 아이라고요."
 
 147. CHIEF: "I may have mentioned it in passing."

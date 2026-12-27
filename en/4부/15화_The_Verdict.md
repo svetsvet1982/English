@@ -314,8 +314,8 @@
 097. TOM: "Available."
     톰: "가용."
 
-098. SUSPECT: "A man who lectures at a university two days a week, whose wife has opinions. A man everyone likes and no one watches. In my line of work, Mr. Ellery, that is called a gift."
-    홀럼: "일주일에 이틀 대학에서 강의하고, 아내가 의견이 많은 사람. 모두가 좋아하지만 아무도 지켜보지 않는 사람. 내 업계에선, 엘러리 씨, 그걸 선물이라고 부르네."
+098. SUSPECT: "A man who lectures at a university one day a week, whose wife has opinions. A man everyone likes and no one watches. In my line of work, Mr. Ellery, that is called a gift."
+    홀럼: "일주일에 하루 대학에서 강의하고, 아내가 의견이 많은 사람. 모두가 좋아하지만 아무도 지켜보지 않는 사람. 내 업계에선, 엘러리 씨, 그걸 선물이라고 부르네."
 
 099. TOM: "He was my friend."
     톰: "그는 제 친구였습니다."

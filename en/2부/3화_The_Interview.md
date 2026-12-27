@@ -100,8 +100,8 @@
 027. ANALYST: "That sounds true. Did it happen?"
     분석관: "진짜 같네요. 실제로 있었던 일인가요?"
 
-028. TOM: "It happened to me. In Cornwall. In 1998."
-    톰: "저한테 있었던 일입니다. 콘월에서요. 1998년에."
+028. TOM: "It happened to me. In Bath. In 1998."
+    톰: "저한테 있었던 일입니다. 바스에서요. 1998년에."
 
 029. ANALYST: "Don't use real stories for Harcourt. Use mine."
     분석관: "하코트에게 진짜 이야기를 쓰지 마세요. 제 걸 쓰세요."

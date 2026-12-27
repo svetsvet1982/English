@@ -320,11 +320,11 @@
 099. DOYLE: "And, if possible, an independent notary."
     도일: "가능하면 독립된 공증인도요."
 
-100. TOM: "I know one. A Mr. Pryce."
-    톰: "한 명 압니다. 프라이스 씨요."
+100. TOM: "I know one. A Mr. Dacre."
+    톰: "한 명 압니다. 데이커 씨요."
 
-101. DOYLE: "Mr. Pryce of Lambeth? A sound man."
-    도일: "램버스의 프라이스 씨요? 건실한 분이죠."
+101. DOYLE: "Mr. Dacre of Lambeth? A sound man."
+    도일: "램버스의 데이커 씨요? 건실한 분이죠."
 
 102. TOM: "He's had a difficult year."
     톰: "힘든 한 해를 보냈죠."
@@ -332,8 +332,8 @@
 103. DOYLE: "Haven't we all?"
     도일: "우리 모두 그렇지 않습니까?"
 
-104. HANDLER: "Pryce. Good call. He's clean."
-    닐: "프라이스. 좋은 선택이에요. 깨끗해요."
+104. HANDLER: "Dacre. Good call. He's clean."
+    닐: "데이커. 좋은 선택이에요. 깨끗해요."
 
 105. TOM: "May I ask one more question?"
     톰: "질문 하나 더 해도 되겠습니까?"

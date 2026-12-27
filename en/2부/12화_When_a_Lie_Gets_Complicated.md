@@ -204,7 +204,7 @@
 061. TOM: "I won't. I'm still afraid."
     톰: "안 그럴게요. 아직 무서워요."
 
-062. MOY: "Mr. Harcourt? It's Alistair Moy. I'm sorry to call so early."
+062. MOY: "Mr. Harcourt? It's Alec Moy. I'm sorry to call so early."
     모이: "하코트 씨? 앨릭 모이입니다. 이렇게 일찍 전화해서 죄송합니다."
 
 063. TOM: "Not at all, Mr. Moy. I was just having tea."

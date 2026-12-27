@@ -61,14 +61,14 @@
 014. SUSPECT: "A cat! What's his name?"
     브란트: "고양이라니! 이름이 뭡니까?"
 
-015. TOM: "Her name is Kiln."
-    톰: "암컷입니다. 이름은 가마예요."
+015. TOM: "Her name is Ming."
+    톰: "암컷입니다. 이름은 밍이에요."
 
-016. SUSPECT: "Kiln? That's a strange name."
-    브란트: "가마요? 이상한 이름이군요."
+016. SUSPECT: "Ming? Like the dynasty?"
+    브란트: "밍이요? 왕조 이름 같은?"
 
-017. TOM: "She sleeps on it."
-    톰: "그 위에서 잡니다."
+017. TOM: "She thinks she's royalty. She sleeps on the warmest shelf."
+    톰: "자기가 왕족인 줄 알아요. 제일 따뜻한 선반에서 잡니다."
 
 018. SUSPECT: "Perhaps she's wise."
     브란트: "현명한가 보군요."

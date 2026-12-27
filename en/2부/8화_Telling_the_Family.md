@@ -397,8 +397,8 @@
 124. TOM: "I wouldn't dream of it. My lips are sealed."
     톰: "꿈에도 안 하지. 입 꾹 다물게." 〔관용구: my lips are sealed = 비밀을 지키겠다〕
 
-125. SISTER: "And Wen's? Is hers?"
-    여동생: "웬은? 웬도 그래?"
+125. SISTER: "And Wen? Is she discreet?"
+    여동생: "웬은? 웬도 입이 무거워?"
 
 126. TOM: "Wen has no idea. She thinks I'm at a trade fair."
     톰: "웬은 몰라. 박람회에 간 줄 알아."

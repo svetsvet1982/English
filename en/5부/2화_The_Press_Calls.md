@@ -466,8 +466,8 @@
 147. HANDLER: "Go to bed, Tom."
     닐: "자요, 톰."
 
-148. TOM: "Mine is the third bed in this city I've slept in this year."
-    톰: "올해 이 도시에서 자는 세 번째 침대예요."
+148. TOM: "This is the third hotel bed I've slept in this month."
+    톰: "이번 달 들어 자는 세 번째 호텔 침대예요."
 
 149. HANDLER: "Then it's about time."
     닐: "그럼 이제 슬슬 자야죠."

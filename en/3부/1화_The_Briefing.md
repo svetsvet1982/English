@@ -254,8 +254,8 @@
 077. TOM: "Which means that by Friday night, we will have met the man who signs the paperwork."
     톰: "그러니까 금요일 밤까지 우리가 서류에 서명하는 사람을 만나 놓아야 한다는 뜻이군요."
 
-078. ANALYST: "Correct. His name is Lucien Sorel. By the time you arrive, he will have been told that a London dealer wants to charter a vessel."
-    분석관: "맞아요. 이름은 뤼시앵 소렐입니다. 당신이 도착할 때쯤이면 런던의 딜러가 선박을 임대하길 원한다는 말을 그가 전해 들었을 거예요."
+078. ANALYST: "Correct. The name on the paperwork is Lucien Sorel. By the time you arrive, he will have been told that a London dealer wants to charter a vessel."
+    분석관: "맞아요. 서류상 이름은 뤼시앵 소렐입니다. 당신이 도착할 때쯤이면 런던의 딜러가 선박을 임대하길 원한다는 말을 그가 전해 들었을 거예요."
 
 079. CONTACT: "Told by whom?"
     연락책: "누구한테서요?"

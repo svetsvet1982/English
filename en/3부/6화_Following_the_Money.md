@@ -52,7 +52,7 @@
 011. ANALYST: "Yes. One in Jersey, one in Cyprus, one in Geneva."
     분석관: "네. 저지에 하나, 키프로스에 하나, 제네바에 하나요."
 
-012. CONTACT: "Three islands and a lake."
+012. CONTACT: "Two islands and a lake."
     마르셀: "섬 둘과 호수 하나네요."
 
 013. ANALYST: "Geneva isn't an island. It's a lake."

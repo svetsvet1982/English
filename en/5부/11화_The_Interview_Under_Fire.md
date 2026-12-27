@@ -466,11 +466,11 @@
 147. TOM: "At the lunch, he told me Julian visited London. He never mentioned going to Geneva."
     톰: "점심 때는 줄리안이 런던에 왔다고 했어요. 자기가 제네바에 갔다는 말은 없었죠."
 
-148. HANDLER: "That's the day Julian invited you to dinner."
-    닐: "줄리안이 당신을 저녁에 초대한 날이에요."
+148. HANDLER: "That's the week Julian invited you to dinner."
+    닐: "줄리안이 당신을 저녁에 초대한 주예요."
 
-149. TOM: "So he met Julian a week before the dinner."
-    톰: "그러니 저녁 일주일 전에 줄리안을 만난 거죠."
+149. TOM: "So he saw Julian right around our dinner."
+    톰: "그러니 우리 저녁 즈음에 줄리안을 만난 거죠."
 
 150. HANDLER: "And lied about it. Call Rochat."
     닐: "그리고 그걸 숨겼어요. 로샤에게 전화해요."

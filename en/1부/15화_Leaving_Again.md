@@ -275,17 +275,17 @@
 084. HANDLER: "For a witness. A very good one."
     닐: "증인을 위해서요. 아주 훌륭한 증인이죠."
 
-085. TOM: "I'm hardly a witness. I broke the vase."
-    톰: "증인이라고 하기 어렵습니다. 꽃병을 깼으니까요."
+085. TOM: "I'm hardly a witness. I only carried a wine box."
+    톰: "증인이라고 하기 어렵습니다. 포도주 상자를 들고 다녔을 뿐이니까요."
 
-086. HANDLER: "You were planning to break it."
-    닐: "깰 계획이었잖아요."
+086. HANDLER: "You carried it past three watchers."
+    닐: "감시자 셋 앞을 지나서 들고 갔잖아요."
 
-087. TOM: "I was not. It slipped."
-    톰: "아니에요. 미끄러졌습니다."
+087. TOM: "I wasn't trying to. It was heavy."
+    톰: "일부러 그런 게 아니에요. 무거웠을 뿐입니다."
 
-088. HANDLER: "It slipped at the exact moment I walked in."
-    닐: "제가 들어서는 바로 그 순간에 미끄러졌죠."
+088. HANDLER: "You set it down at the exact moment I walked in."
+    닐: "제가 들어서는 바로 그 순간에 내려놓으셨죠."
 
 089. TOM: "I'm a very unlucky man."
     톰: "저는 아주 운이 없는 사람이죠."
@@ -293,8 +293,8 @@
 090. HANDLER: "You're a very careful man who had a bad day."
     닐: "아주 조심스러운 사람이 안 좋은 날을 맞은 거예요."
 
-091. TOM: "Were you surprised by the Lisbon story?"
-    톰: "리스본 이야기에 놀랐습니까?"
+091. TOM: "Were you surprised by what was in the book?"
+    톰: "장부 내용에 놀랐습니까?"
 
 092. HANDLER: "I was astonished. Dr. Nair was beside herself."
     닐: "깜짝 놀랐죠. 나이르 박사는 어쩔 줄 몰라 했어요."

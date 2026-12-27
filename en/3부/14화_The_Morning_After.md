@@ -73,8 +73,8 @@
 018. CONTACT: "It is in the winter."
     마르셀: "겨울엔 집이죠."
 
-019. TOM: "It's August."
-    톰: "8월이에요."
+019. TOM: "It's only November."
+    톰: "아직 11월이에요."
 
 020. CONTACT: "Then I stand corrected."
     마르셀: "그럼 제가 틀렸네요."

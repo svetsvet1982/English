@@ -52,19 +52,19 @@
 011. HANDLER: "Is Wen here?"
     닐: "웬은 있어요?"
 
-012. TOM: "He went to the village. He'll be back soon."
+012. TOM: "She went to the village. She'll be back soon."
     톰: "마을에 갔어요. 곧 올 거예요."
 
-013. HANDLER: "He opened the kiln, I heard."
-    닐: "그가 가마를 열었다고 들었어요."
+013. HANDLER: "She opened the kiln, I heard."
+    닐: "그녀가 가마를 열었다고 들었어요."
 
-014. TOM: "He did. Last Tuesday."
+014. TOM: "She did. Last Tuesday."
     톰: "그랬죠. 지난 화요일에요."
 
 015. HANDLER: "Was he afraid?"
     닐: "무서워했나요?"
 
-016. TOM: "He was. But he did it."
+016. TOM: "She was. But she did it."
     톰: "그랬죠. 하지만 해냈어요."
 
 017. HANDLER: "That's good."
@@ -266,8 +266,8 @@
 081. TOM: "Far from being a failure, then, Marseille was the first thread."
     톰: "그럼 마르세유는 실패는커녕 첫 번째 실마리였군요."
 
-082. HANDLER: "In a sense. The former was the loose end; the latter was the knot."
-    닐: "어떤 의미로는요. 전자는 풀린 끝이고 후자는 매듭이었죠."
+082. HANDLER: "In a sense. Marseille was the loose end; Geneva was the knot."
+    닐: "어떤 의미로는요. 마르세유는 풀린 끝이고 제네바는 매듭이었죠."
 
 083. TOM: "You've been reading Dr. Nair's essays."
     톰: "나이르 박사의 글을 읽었군요."
@@ -460,8 +460,8 @@
 145. HANDLER: "Perfect? Not 'good'?"
     닐: "완벽요? '좋다'가 아니고요?"
 
-146. TOM: "He's a young man. Let him have his word."
-    톰: "젊은이잖아요. 그 단어를 쓰게 둬요."
+146. TOM: "She's a young woman. Let her have her word."
+    톰: "젊은 친구잖아요. 그 단어를 쓰게 둬요."
 
 147. WEN: "Mr. Ellery, I finished the teapot. Would you like to see it?"
     웬: "선생님, 찻주전자를 끝냈어요. 보시겠어요?"
@@ -482,7 +482,7 @@
 **기초 (5)**
 - **Is it all right to come in** — 들어가도 될까요 (턴 001)
 - **It was a pleasant walk** — 즐거운 산책이었다 (턴 005)
-- **He opened the kiln** — 그가 가마를 열었다 (턴 013)
+- **She opened the kiln** — 그녀가 가마를 열었다 (턴 013)
 - **It was a good firing** — 소성이 좋았다 (턴 022)
 - **I came to tell you** — 말해 주려고 왔다 (턴 023)
 

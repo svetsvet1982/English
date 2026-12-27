@@ -150,32 +150,32 @@
 043. TOM: "Is it as big as the Sorel accounts?"
     톰: "소렐 계좌만큼 큰가요?"
 
-044. NAIR: "It's not as big as Sorel. It's about half the size."
-    나이르: "소렐만큼은 아니에요. 절반 정도 크기예요."
+044. NAIR: "It's not as big as Sorel. It's about a tenth of the size."
+    나이르: "소렐만큼은 아니에요. 크기가 10분의 1 정도예요."
 
-045. TOM: "Half is still large."
-    톰: "절반이어도 크죠."
+045. TOM: "A tenth is still large."
+    톰: "10분의 1이어도 크죠."
 
-046. NAIR: "The Albion payments are the same as the Geneva ones. Same day, same amount."
-    나이르: "앨비언 지급은 제네바 지급과 같아요. 같은 날, 같은 금액이에요."
+046. NAIR: "The Albion dates are the same as the Geneva ones."
+    나이르: "앨비언 지급일은 제네바와 같아요."
 
 047. HANDLER: "So every month, the money splits."
     닐: "그러니까 매달 돈이 나뉘는 거군요."
 
-048. NAIR: "Not exactly. It doubles."
-    나이르: "정확히는 아니에요. 두 배가 돼요."
+048. NAIR: "Not exactly. It gets passed along."
+    나이르: "정확히는 아니에요. 전달되는 거예요."
 
-049. TOM: "Doubles?"
-    톰: "두 배요?"
+049. TOM: "Passed along?"
+    톰: "전달된다고요?"
 
 050. NAIR: "Sorel pays the Geneva account. The Geneva account pays Albion."
     나이르: "소렐이 제네바 계좌에 내고, 제네바 계좌가 앨비언에 내요."
 
-051. TOM: "So Albion gets the same as Geneva."
-    톰: "그럼 앨비언이 제네바와 같은 걸 받는군요."
+051. TOM: "So Albion gets a share of what Geneva gets."
+    톰: "그럼 앨비언이 제네바가 받은 몫을 나눠 받는군요."
 
-052. NAIR: "Slightly less. A tenth less."
-    나이르: "조금 적어요. 10분의 1이 적죠."
+052. NAIR: "A small share. About a tenth."
+    나이르: "작은 몫이죠. 10분의 1쯤요."
 
 053. HANDLER: "A commission."
     닐: "수수료군요."

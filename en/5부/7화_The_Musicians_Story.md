@@ -135,8 +135,8 @@
 
 #### 층 M · 중간 (039–075) — 낭독하지 않음
 
-039. KATYA: "When I met him, he was thirty-six. He used to laugh a lot."
-    카티아: "만났을 때 그는 서른여섯이었어요. 웃음이 많았죠."
+039. KATYA: "When I met him, he was thirty-two. He used to laugh a lot."
+    카티아: "만났을 때 그는 서른둘이었어요. 웃음이 많았죠."
 
 040. TOM: "He didn't laugh much at our dinner."
     톰: "우리 저녁 식사 때는 많이 웃지 않았어요."

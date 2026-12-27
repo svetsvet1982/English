@@ -64,7 +64,7 @@
 015. TOM: "In my handwriting?"
     톰: "제 필체로요?"
 
-016. HANDLER: "In a better handwriting."
+016. HANDLER: "In better handwriting."
     닐: "더 나은 필체로요."
 
 017. CHIEF: "Rule three. Never drink more than two glasses."
@@ -192,7 +192,7 @@
 057. TOM: "And if I'm tempted?"
     톰: "유혹을 받으면요?"
 
-058. CHIEF: "Then you ring Ms. Carver, and she'll talk you out of it."
+058. CHIEF: "Then you call Ms. Carver, and she'll talk you out of it."
     국장: "카버 씨에게 전화하세요. 설득해서 말려 줄 겁니다."
 
 059. HANDLER: "I'm very good at that."
