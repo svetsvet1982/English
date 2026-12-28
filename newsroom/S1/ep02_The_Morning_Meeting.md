@@ -129,7 +129,7 @@
 032. MILES: Um, the angle is that it's expensive. And there are a lot of charts.
     마일스: 음, 각도는 비싸다는 거예요. 그래프도 많고요.
 
-033. MARCUS: Stop the presses. Gas costs money. Somebody get this woman a prize.
+033. MARCUS: Stop the presses. Gas costs money. Somebody get this man a prize.
     마커스: 속보입니다. 기름은 돈이 든답니다. 이분께 상 좀 드리세요.
 
 034. FRANK: Charts don't talk. Why should somebody in their kitchen at six-thirty care today?
@@ -337,7 +337,7 @@
 096. BERNIE: I'm asking you to be careful. They pay for a lot of traffic reports.
     버니: 조심해 달라는 거야. 교통 방송 비용을 꽤 많이 대거든.
 
-097. FRANK: She'll be accurate, Bernie. If that's careful enough, wonderful. If not, take it up with me.
+097. FRANK: He'll be accurate, Bernie. If that's careful enough, wonderful. If not, take it up with me.
     프랭크: 마일스는 정확하게 할 거야, 버니. 그걸로 조심이 충분하면 좋고, 아니면 나한테 따져.
 
 098. BERNIE: I always take it up with you. It never goes anywhere.

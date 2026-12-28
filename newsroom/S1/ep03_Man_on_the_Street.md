@@ -69,7 +69,7 @@
 
 ## Scene 2 — 달걀 좌판
 
-014. FARMER: Morning, ladies. Brown eggs, white eggs, and apples that have been in storage since October and don't know it.
+014. FARMER: Morning, folks. Brown eggs, white eggs, and apples that have been in storage since October and don't know it.
     농부: 좋은 아침입니다. 갈색란, 흰 달걀, 그리고 10월부터 창고에 있었는데 자기만 모르는 사과요.
 
 015. MILES: How much are these? The apples.

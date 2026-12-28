@@ -328,8 +328,8 @@
 092. MILES: I want to make sure I have that word for word. "A concerned citizen." What's your concern?
     마일스: 토씨 하나 안 틀리게 받아 적고 싶어서요. "걱정하는 시민." 무엇이 걱정이신가요?
 
-093. CALLER: My concern is a young lady poking at people's jobs.
-    발신자: 내 걱정은 웬 아가씨가 남의 밥줄을 들쑤신다는 거야.
+093. CALLER: My concern is a young man poking at people's jobs.
+    발신자: 내 걱정은 웬 젊은 놈이 남의 밥줄을 들쑤신다는 거야.
 
 094. MILES: If you have information, I'm glad to hear it.
     마일스: 제보하실 게 있으면 기꺼이 듣겠습니다.
@@ -354,7 +354,7 @@
 
 > (수화기를 내려놓은 뒤에야 손이 떨리기 시작한다.)
 
-101. TOMMY: Forty-eight seconds. You sounded like the lady who announces the trains.
+101. TOMMY: Forty-eight seconds. You sounded like the guy who announces the trains.
     토미: 48초. 열차 안내 방송하는 분 같았어요.
 
 102. MILES: My knees didn't get the memo.

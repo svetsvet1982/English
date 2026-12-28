@@ -43,7 +43,7 @@
 005. CAROL ANN: The knee and I have reached a settlement. I use the ramp, and it stops complaining.
     캐럴 앤: 무릎하고는 합의를 봤어. 내가 경사로를 쓰면 무릎은 불평을 그만두기로.
 
-006. SERVER: Morning, ladies. Coffee for both of you, or does somebody need something stronger than that?
+006. SERVER: Morning, folks. Coffee for both of you, or does somebody need something stronger than that?
     종업원: 좋은 아침이에요. 두 분 다 커피 드릴까요, 아니면 더 센 게 필요한 분 계세요?
 
 007. MILES: Just coffee, and an egg sandwich on wheat. Could I get that to go? We might have to run.
@@ -127,7 +127,7 @@
 031. DENISE: It sings. It also praises the defendant in the first line, and the defendant is us. Cut everything before "jury."
     데니즈: 노래는 되네. 첫 줄에서 피고를 칭찬하기도 하고. 그 피고가 우리야. "배심" 앞은 다 잘라.
 
-032. FRANK: And somebody other than Miles writes it. She's a party to the case. She can give a statement like anybody else.
+032. FRANK: And somebody other than Miles writes it. He's a party to the case. He can give a statement like anybody else.
     프랭크: 그리고 원고는 마일스 말고 다른 사람이 써. 마일스는 소송 당사자야. 남들처럼 입장을 말할 수는 있어.
 
 033. MILES: I agree. Though it feels strange to be the one person here who can't cover the biggest thing that's happening to us.
@@ -389,13 +389,13 @@
 111. DENISE: Clean. Source, date, what's pending. I have nothing to mark, and that upsets me a little.
     데니즈: 깔끔해. 출처, 날짜, 남은 것. 표시할 데가 없네. 그게 좀 서운하다.
 
-112. FRANK: Now play me Miles's thirty seconds again. I want to hear whether she claimed anything.
+112. FRANK: Now play me Miles's thirty seconds again. I want to hear whether he claimed anything.
     프랭크: 마일스 30초 다시 틀어 봐. 뭘 더 주장한 게 있는지 듣고 싶어.
 
-113. TOMMY: She claimed she couldn't feel her toes. I cut it, so we don't need a second source.
+113. TOMMY: He claimed he couldn't feel his toes. I cut it, so we don't need a second source.
     토미: 발가락에 감각이 없다고 주장했어요. 그건 잘랐으니까 두 번째 출처는 필요 없고요.
 
-114. FRANK: Then it's the best thing on the station today. Don't tell her I said so.
+114. FRANK: Then it's the best thing on the station today. Don't tell him I said so.
     프랭크: 그럼 오늘 우리 방송에서 제일 낫네. 내가 그랬다고 말하지 마.
 
 115. MARCUS: I didn't get to say "vindication."

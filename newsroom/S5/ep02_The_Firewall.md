@@ -217,7 +217,7 @@
 059. DANIEL: You're telling me the price of a promise is zero.
     대니얼: 약속의 값이 0이라고 말씀하시는 거네요.
 
-060. BERNIE: She's telling you the promise and the robot have different price tags. So am I, apparently.
+060. BERNIE: He's telling you the promise and the robot have different price tags. So am I, apparently.
     버니: 약속하고 로봇은 가격표가 다르다는 거요. 어쩌다 보니 나도 같은 생각이고.
 
 ## Scene 6 — 점심시간의 타협안 (뉴스룸 구석)

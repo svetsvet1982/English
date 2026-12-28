@@ -57,7 +57,7 @@
 010. MILES: He can explain how the price is put together. Then I can check each piece against public numbers.
     마일스: 가격이 어떻게 구성되는지 설명해 줄 수 있어요. 그럼 항목별로 공개 수치와 대조할 수 있고요.
 
-011. FRANK: Fine. Get your terms straight before he opens his mouth. Denise, give her the menu.
+011. FRANK: Fine. Get your terms straight before he opens his mouth. Denise, give him the menu.
     프랭크: 좋아. 그 사람이 입 열기 전에 조건부터 확실히 해. 데니즈, 메뉴판 좀 보여 줘.
 
 ## Scene 2 — 네 가지 조건 (팩트체크 책상)
@@ -125,7 +125,7 @@
 030. MILES: That's really clear. I can use "a distributor says a refinery is down," right?
     마일스: 아주 명쾌하네요. "한 유통업자에 따르면 정유 공장이 멈췄다"는 써도 되죠?
 
-031. LOU HARTWIG: No, ma'am. I said off the record, and you said okay.
+031. LOU HARTWIG: No, sir. I said off the record, and you said okay.
     루 하트윅: 안 되죠. 내가 오프 더 레코드라고 했고, 기자님이 알겠다고 했잖아요.
 
 032. MILES: I did say that.

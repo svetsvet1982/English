@@ -212,7 +212,7 @@
 056. MILES: It could. It's too early to say what it means for your line. When there's an actual bill, we'll read it with you.
     마일스: 그럴 수 있습니다. 선생님 생산 라인에 어떤 의미일지는 아직 이릅니다. 실제 법안이 나오면 함께 읽어 드릴게요.
 
-057. MARCUS: That's a promise, and she keeps them. Miriam, thank you.
+057. MARCUS: That's a promise, and he keeps them. Miriam, thank you.
     마커스: 약속입니다, 이 사람은 약속을 지킵니다. 미리엄, 고맙습니다.
 
 
@@ -423,7 +423,7 @@
 117. WAITER: Anything to drink? Coffee's fresh, and by fresh I mean since eleven.
     종업원: 음료는요? 커피는 신선해요. 11시부터 신선한 거예요.
 
-118. FRANK: Water for her. Coffee for me, since I've already given up on tomorrow.
+118. FRANK: Water for him. Coffee for me, since I've already given up on tomorrow.
     프랭크: 이 친구는 물. 난 커피. 내일은 이미 포기했으니까.
 
 119. MARCUS: I'll say this once, and not on the air. I had "Mayor-elect" in my mouth. It was delicious.

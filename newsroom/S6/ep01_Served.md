@@ -167,7 +167,7 @@
 
 > (마일스가 들어서자 마커스와 자말, 토미가 책상에서 고개를 든다.)
 
-042. MARCUS: You look like a woman with a lead story. Give it to me. How was the weekend first, briefly?
+042. MARCUS: You look like a man with a lead story. Give it to me. How was the weekend first, briefly?
     마커스: 톱기사를 건진 얼굴인데. 내놔 봐. 먼저 주말은 어땠는지, 짧게.
 
 043. MILES: Fine, until this morning. Okay. Paper. A summons. Claim. He says we lied, basically, and that we're reckless, and he's probably after the whole station.
@@ -303,7 +303,7 @@
 083. BERNIE: Daniel's on. I told him somebody sued us, and then the connection froze on his most worried face.
     버니: 대니얼 연결됐어요. 고소당했다고 했는데 제일 걱정스러운 표정에서 화면이 멈췄어요.
 
-084. DANIEL: I'm moving again. I've read the first four pages. I'd like to hear it from Mr. Collins, if she's willing.
+084. DANIEL: I'm moving again. I've read the first four pages. I'd like to hear it from Mr. Collins, if he's willing.
     대니얼: 다시 움직입니다. 처음 네 쪽은 읽었어요. 콜린스 씨가 괜찮다면 직접 듣고 싶습니다.
 
 085. MILES: A complaint arrived this morning. Mr. Vance alleges our water story was false and defamatory. We haven't answered, and we don't know the schedule beyond that.

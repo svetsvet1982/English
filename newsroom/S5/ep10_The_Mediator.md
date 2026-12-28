@@ -392,7 +392,7 @@
 112. TOMMY: Well, you should've said that part first.
     토미: 야, 그 얘길 먼저 했어야지.
 
-113. CAROL ANN: Look at that. She goes to one mediation and comes home with a license.
+113. CAROL ANN: Look at that. He goes to one mediation and comes home with a license.
     캐럴 앤: 저것 좀 봐. 조정 한 번 다녀오더니 면허를 따 왔네.
 
 114. MILES: You'd have gotten there in half the time.

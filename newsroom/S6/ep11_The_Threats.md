@@ -285,7 +285,7 @@
 081. OFFICER PARK: Anyone at your door, anyone following you, anything left for you. Call the emergency number, not me. Here's your case number.
     박 경관: 누가 문 앞에 오거나, 따라오거나, 뭔가를 두고 가면요. 저 말고 긴급 번호로 거세요. 여기 사건 번호입니다.
 
-082. DENISE: Can her employer send you the archive directly, so she doesn't have to keep opening it?
+082. DENISE: Can his employer send you the archive directly, so he doesn't have to keep opening it?
     데니즈: 본인이 계속 열어 보지 않게 회사에서 자료를 바로 보내도 될까요?
 
 083. OFFICER PARK: Yes. One named contact, with dates, and nothing edited. Is that you?

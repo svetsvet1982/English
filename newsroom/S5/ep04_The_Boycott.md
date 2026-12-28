@@ -223,7 +223,7 @@
 
 > (릭 손더스가 직접 찾아왔다. 버니가 마일스를 소개한다.)
 
-060. BERNIE: Rick, you've had lunch with Miles. She'll explain how the piece was made. What she covers isn't on the table.
+060. BERNIE: Rick, you've had lunch with Miles. He'll explain how the piece was made. What he covers isn't on the table.
     버니: 릭, 마일스랑은 점심 먹어 봤지. 기사를 어떻게 만들었는지 설명해 줄 거야. 뭘 취재하느냐는 협상 대상이 아니고.
 
 061. RICK: I thought we were square after lunch. Now my station managers are getting called names, and you did a hit job on the budget.

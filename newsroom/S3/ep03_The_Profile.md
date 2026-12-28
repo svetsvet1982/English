@@ -74,7 +74,7 @@
 014. MILES: It all matches. We're going to City Hall in Port Calder, right?
     마일스: 다 맞네요. 포트 콜더 시청으로 가는 거죠?
 
-015. DRIVER: Yes, ma'am. Take the lakeshore route and we're there in thirty-five minutes.
+015. DRIVER: Yes, sir. Take the lakeshore route and we're there in thirty-five minutes.
     기사: 네. 호숫가 길로 가면 35분 걸려요.
 
 016. MILES: Perfect. Would you mind cracking the window? I've got asthma, and the air freshener's winning.
@@ -340,7 +340,7 @@
 096. MILES: Fifty-three minutes of talking. You owe me seven.
     마일스: 대화 53분이에요. 7분 남았어요.
 
-097. MAYOR MERCER: She's right. Get back in the car. We'll drop you at the light rail and finish on the way.
+097. MAYOR MERCER: He's right. Get back in the car. We'll drop you at the light rail and finish on the way.
     머서 시장: 기자 말이 맞아요. 다시 타요. 가면서 마저 하고 경전철역에 내려 줄게요.
 
 ## Scene 8 — 테이프를 들으며 (Lantern Radio 편집실, 오후)

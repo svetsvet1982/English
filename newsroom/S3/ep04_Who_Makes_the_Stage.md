@@ -171,7 +171,7 @@
 043. MILES: Can you walk me through the return policy?
     마일스: 반품 규정을 차근차근 설명해 주실래요?
 
-044. AGENT: Ma'am, it's the policy.
+044. AGENT: Sir, it's the policy.
     상담원: 고객님, 규정이 그렇습니다.
 
 045. MILES: I believe you. When do you charge the fee, and does it apply if you're the ones who swapped the model?

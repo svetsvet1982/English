@@ -63,7 +63,7 @@
     토미: "진통 중일 때 47분은 긴 시간이에요." 살아남았어요. 고맙다는 말은 됐고요.
 015. FRANK: Marcus thinks a tape on its own feels cold. He wants you in the studio.
     프랭크: 마커스가 테이프만 틀면 차갑다고 하더군. 네가 스튜디오에 들어오길 원해.
-016. MARCUS: Why don't we do a two-way? I ask, she answers, and the listeners meet our new reporter.
+016. MARCUS: Why don't we do a two-way? I ask, he answers, and the listeners meet our new reporter.
     마커스: 대담으로 하면 어때? 내가 묻고 마일스가 답하면 청취자들이 새 기자를 만나는 거지.
 017. MILES: We said two questions, though. You sent them to me Friday.
     마일스: 그래도 질문은 두 개라고 했잖아요. 금요일에 보내 주셨고요.
@@ -210,7 +210,7 @@
     캐럴 앤: "죄송해요, 하려던 말을 놓쳤네요." 한 번만 말하고, 웃고, 3단계로 가. 두 번 사과하지 마.
 077. MILES: Can I write the three steps on a card and keep it by the mic?
     마일스: 세 단계를 카드에 적어서 마이크 옆에 둬도 돼요?
-078. CAROL ANN: Mine's been taped to my purse for twenty years. Jamal, come be a nuisance. She needs practice.
+078. CAROL ANN: Mine's been taped to my purse for twenty years. Jamal, come be a nuisance. He needs practice.
     캐럴 앤: 내 건 20년째 핸드백에 붙어 있어. 자말, 와서 귀찮게 좀 굴어. 연습이 필요해.
 079. JAMAL: Finally, a job I'm qualified for.
     자말: 드디어 제 적성에 맞는 일이네요.
@@ -239,7 +239,7 @@
     자말: 그래도 인력은 줄이는 거죠?
 089. MILES: I wouldn't go that far. We've heard concerns about staffing, and that's something we're still looking into.
     마일스: 그렇게까지 말할 수는 없어요. 인력에 대한 우려는 들었고, 그 부분은 아직 취재 중입니다.
-090. CAROL ANN: There she is. You didn't burn your source, and you didn't make anything up.
+090. CAROL ANN: There he is. You didn't burn your source, and you didn't make anything up.
     캐럴 앤: 바로 그거야. 취재원도 안 태웠고, 지어낸 것도 없어.
 091. JAMAL: Honestly, that was way too smooth. I'm kind of annoyed.
     자말: 솔직히 너무 매끄러웠어요. 살짝 약 오르는데요.
@@ -264,7 +264,7 @@
     주차요원: 무슨 연습이요?
 099. MILES: Being on the radio. It didn't go entirely to plan.
     마일스: 라디오 출연이요. 완전히 계획대로 되진 않았지만요.
-100. ATTENDANT: Hang on. Forty-seven minutes lady? My sister lives out in Ashby County. I heard that.
+100. ATTENDANT: Hang on. Forty-seven minutes guy? My sister lives out in Ashby County. I heard that.
     주차요원: 잠깐만. 47분 그 기자분? 우리 언니가 애슈비 카운티에 살아요. 들었어요.
 101. MILES: That was me. How's your sister doing?
     마일스: 저예요. 언니분은 어떠세요?
@@ -321,7 +321,7 @@
     마커스: 그 날짜는 있습니까?
 121. MILES: We have a month. The board meets in June, and we'll tell you the exact day when we have it.
     마일스: 달은 나와 있습니다. 이사회가 6월에 열리고, 정확한 날짜가 확인되는 대로 알려 드리겠습니다.
-122. JOANNE: Lovely. Ten seconds. Smile, Marcus, she didn't need me.
+122. JOANNE: Lovely. Ten seconds. Smile, Marcus, he didn't need me.
     조앤: 좋아. 10초. 웃어, 마커스, 마일스는 내가 필요 없었어.
 123. MARCUS: Smiling through the pain. Miles, thank you. Traffic is next.
     마커스: 고통 속에서도 웃습니다. 마일스, 고맙습니다. 다음은 교통 정보입니다.
@@ -342,7 +342,7 @@
     자말: 늦었어요. 벌써 잘라서 방송국 피드에 올렸어요.
 130. FRANK: You recorded me?
     프랭크: 날 녹음했다고?
-131. JAMAL: No, her! Her segment! Please put down the stapler.
+131. JAMAL: No, him! His segment! Please put down the stapler.
     자말: 아뇨, 마일스요! 마일스 코너요! 스테이플러 좀 내려놓으세요.
 132. DENISE: While you're all here, the follow-up runs in two weeks. Miles, bring me your numbers first.
     데니즈: 다들 모인 김에, 후속 보도는 2주 뒤에 나가요. 마일스, 수치부터 나한테 가져와요.

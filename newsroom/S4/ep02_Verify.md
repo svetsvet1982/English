@@ -127,8 +127,8 @@
 030. MILES: Okay. And you definitely believe it?
     마일스: 네. 그럼 확실히 믿으시는 거죠?
 
-031. DOREEN KASPER: Young woman, I've said yes three times. I have a roast in the oven.
-    도린 캐스퍼: 아가씨, 그렇다고 세 번 말했어요. 오븐에 고기 들어 있어요.
+031. DOREEN KASPER: Young man, I've said yes three times. I have a roast in the oven.
+    도린 캐스퍼: 총각, 그렇다고 세 번 말했어요. 오븐에 고기 들어 있어요.
 
 > (전화가 끊긴다. 마일스가 수화기를 내려다본다.)
 
@@ -261,7 +261,7 @@
     마일스: 그럴게요. 진짜라는 말을 실제로 알 만한 사람한테 들으신 적 있나요?
 
 072. PHYLLIS: Honey, nobody in my bowling league would know anything. We can barely keep score.
-    필리스: 아가씨, 우리 볼링 동호회에 뭘 알 만한 사람은 없어요. 점수 계산도 겨우 해요.
+    필리스: 총각, 우리 볼링 동호회에 뭘 알 만한 사람은 없어요. 점수 계산도 겨우 해요.
 
 073. DENISE: Nine forty-five from the nephew, a little after ten to the group. That fits. It doesn't tell us where it started.
     데니즈: 9시 45분에 조카한테서, 10시 조금 뒤에 단체방으로. 앞뒤는 맞네. 어디서 시작됐는지는 안 알려 주지만.
@@ -315,7 +315,7 @@
 088. MILES: Just label where each one came from. Somebody's going to ask.
     마일스: 각각 어디서 가져왔는지만 표시해요. 누가 물어볼 거예요.
 
-089. CAROL ANN: Listen to her. One morning of Denise and she wants receipts for everything.
+089. CAROL ANN: Listen to him. One morning of Denise and he wants receipts for everything.
     캐럴 앤: 얘 말하는 것 좀 봐. 데니즈랑 하루 아침 지냈다고 뭐든 증빙을 달래.
 
 ## Scene 8 — 영수증 (Blue Plate 식당)

@@ -307,7 +307,7 @@
 086. MILES: Has the company told you it would do that?
     마일스: 회사에서 그렇게 하겠다고 말한 적이 있나요?
 
-087. WALT BAKER: No, ma'am. That's my hope talking. Please don't put it on the radio as a promise.
+087. WALT BAKER: No, sir. That's my hope talking. Please don't put it on the radio as a promise.
     월트 베이커: 아뇨. 그건 제 바람이에요. 약속인 것처럼 방송에 내지는 말아 주세요.
 
 > (두 번째 통화. 작은 자전거 제작소를 운영하는 론다 키멜.)
@@ -395,7 +395,7 @@
 
 > (6시 정시 뉴스. 조앤이 인컴을 켠다. 마커스 옆에서 마일스가 무역 소식을 전한다.)
 
-113. JOANNE: Miles, you have forty-five seconds. Breathe first, numbers second. Marcus, hand it to her.
+113. JOANNE: Miles, you have forty-five seconds. Breathe first, numbers second. Marcus, hand it to him.
     조앤: 마일스, 45초야. 숨부터 쉬고 숫자는 그다음. 마커스, 넘겨.
 
 114. MARCUS: New tariffs may be on the way. Miles Collins has been following the story. Miles, what do we know?

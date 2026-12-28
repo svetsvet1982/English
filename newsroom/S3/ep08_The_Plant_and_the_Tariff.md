@@ -121,10 +121,10 @@
 029. MILES: How would we know if it's working? Give me a date to come back and count.
     마일스: 효과가 있는지는 어떻게 압니까? 다시 와서 세어 볼 날짜를 주세요.
 
-030. MARCUS: I liked her better with the violin.
+030. MARCUS: I liked him better with the violin.
     마커스: 바이올린 쥐여 줄 때가 더 좋았는데.
 
-031. FRANK: Then she's doing it right. And the fourth card?
+031. FRANK: Then he's doing it right. And the fourth card?
     프랭크: 그럼 제대로 하고 있는 거야. 네 번째 카드는?
 
 032. MILES: What happens if that doesn't pan out?

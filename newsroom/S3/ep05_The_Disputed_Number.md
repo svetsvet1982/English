@@ -26,7 +26,7 @@
 
 ## Scene 1 — 화요일 새벽 (뉴스룸, 10월 13일 5시 40분)
 
-001. CAROL ANN: Good morning, sweetheart. How was your weekend? You look like a woman who's been reading tables.
+001. CAROL ANN: Good morning, sweetheart. How was your weekend? You look like a man who's been reading tables.
     캐럴 앤: 좋은 아침, 얘야. 주말 잘 보냈니? 통계표를 끼고 산 사람 얼굴인데.
 
 002. MILES: Price tables. I also raked leaves for my landlord, which was the fun part.
@@ -214,7 +214,7 @@
 058. MARCUS: Today they were the same thing.
     마커스: 오늘은 그게 그거였지.
 
-059. FRANK: They'd better not be. She did it right. She gave him the part he'd earned and took back the part he hadn't.
+059. FRANK: They'd better not be. He did it right. He gave him the part he'd earned and took back the part he hadn't.
     프랭크: 그게 그거면 곤란해. 마일스는 제대로 했어. 그 사람 몫인 건 주고, 아닌 것만 거둬 왔어.
 
 060. MILES: I almost stopped after "that's not what the data shows." My mouth wanted to do a victory lap.
@@ -224,7 +224,7 @@
     캐럴 앤: 그런데 시장이 뭘 할 수 있느냐고 물었지. 그 부분이 청취자를 위한 거였어.
 
 062. JAMAL: Clip's already moving. Somebody cut it right after "forty percent isn't," so it's just you slapping him.
-    자말: 벌써 클립이 돌아요. 누가 "40퍼센트는 아니고요"에서 딱 잘라서, 누나가 때리는 것만 남았어요.
+    자말: 벌써 클립이 돌아요. 누가 "40퍼센트는 아니고요"에서 딱 잘라서, 형이 때리는 것만 남았어요.
 
 063. FRANK: Post the whole eight minutes. Top of the page, with Denise's table under it.
     프랭크: 8분 전체를 올려. 페이지 맨 위에, 밑에 데니즈의 표를 붙여서.
@@ -311,7 +311,7 @@
     마일스: 청구서 한 장. 경유. 가정도 아니고.
 
 089. JAMAL: He says they'll stop using it for families. He also says you still ambushed them.
-    자말: 가정 얘기에는 더 안 쓰겠대요. 그리고 여전히 누나가 기습했다고 하고요.
+    자말: 가정 얘기에는 더 안 쓰겠대요. 그리고 여전히 형이 기습했다고 하고요.
 
 090. MILES: Did he ask us to report the diesel thing?
     마일스: 경유 얘기를 보도해 달래요?

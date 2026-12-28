@@ -80,7 +80,7 @@
 016. OSTRANDER: You gave your word not to name him. A subpoena drafted by me isn't you naming anybody.
     오스트랜더: 이름을 대지 않겠다고 약속하셨죠. 제가 쓰는 소환장은 마일스 씨가 누군가의 이름을 대는 게 아닙니다.
 
-017. FRANK: It's her source walking into a courthouse with our envelope in his hand, Paul.
+017. FRANK: It's his source walking into a courthouse with our envelope in his hand, Paul.
     프랭크: 우리 봉투를 손에 든 취재원이 법원에 걸어 들어가게 되는 겁니다, 폴.
 
 018. OSTRANDER: And without him, Ms. Whitaker will tell eight people your documents fell out of the sky.

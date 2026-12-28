@@ -144,7 +144,7 @@
 036. CLERK: Wrapping's three dollars, or there's free paper at the end of the counter and you can fight it yourself.
     점원: 포장은 3달러고요, 아니면 계산대 끝에 무료 포장지가 있으니 직접 씨름하셔도 돼요.
 
-037. DANA: We'll fight it. She needs practice with things that won't hold still.
+037. DANA: We'll fight it. He needs practice with things that won't hold still.
     데이나: 씨름할게요. 얘는 가만히 안 있는 걸 다루는 연습이 필요해요.
 
 ## Scene 4 — 캠프 조율 (회의실, 10월 16일 금요일 6시 30분)
@@ -418,13 +418,13 @@
 120. MILES: Because you'll close. You'll get the same thirty seconds.
     마일스: 마지막은 자말 거니까. 똑같이 30초 줄게.
 
-121. DANA: She does this at home now. About the thermostat.
+121. DANA: He does this at home now. About the thermostat.
     데이나: 얘 요즘 집에서도 이래. 온도 조절기 갖고.
 
 122. TOMMY: And who wins the thermostat debate?
     토미: 온도 조절기 토론은 누가 이겨?
 
-123. DANA: Nobody. She insists on a rebuttal, and then we both put on sweaters.
+123. DANA: Nobody. He insists on a rebuttal, and then we both put on sweaters.
     데이나: 아무도. 얘가 꼭 반론을 하겠다고 하고, 결국 둘 다 스웨터를 입어.
 
 124. MILES: It's called balance.

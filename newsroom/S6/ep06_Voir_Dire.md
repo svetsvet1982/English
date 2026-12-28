@@ -238,7 +238,7 @@
 063. CASHIER: Split pea with ham, or tomato. Crackers are free, bread's a dollar.
     계산원: 햄 넣은 완두콩 수프랑 토마토요. 크래커는 공짜, 빵은 1달러.
 
-064. JAMAL: Tomato for me, and a grilled cheese. Can I pay for these together? Hers too.
+064. JAMAL: Tomato for me, and a grilled cheese. Can I pay for these together? His too.
     자말: 저는 토마토 수프에 치즈 토스트요. 이거 같이 계산할 수 있어요? 선배 것도요.
 
 065. CASHIER: One ticket, ten eighty. Water's in the cooler if you'd rather not use the tap.
@@ -308,7 +308,7 @@
 083. JUROR TWO: Got it. Thank you, ma'am.
     2번 배심원: 알겠습니다. 감사합니다.
 
-084. MS. WHITAKER: The evidence will show a reporter with an unhappy source, a gap she knew about, and a story that implied my client cheated.
+084. MS. WHITAKER: The evidence will show a reporter with an unhappy source, a gap he knew about, and a story that implied my client cheated.
     휘태커 변호사: 증거가 보여 드릴 것은, 불만을 품은 취재원, 기자 본인도 알고 있던 빈틈, 그리고 제 의뢰인이 속였다고 암시한 기사입니다.
 
 > (마일스가 메모지에 '우린 그렇게 말 안 했어요'라고 써서 민다. 오스트랜더가 그 밑에 '안다'라고 쓴다.)
@@ -348,7 +348,7 @@
 095. JUDGE IMANI: A little slower with the numbers, counsel. Juror Four is writing.
     이마니 판사: 숫자는 조금 천천히 하시죠. 4번 배심원이 적고 있습니다.
 
-096. OSTRANDER: Was this reporter perfect? No. You'll hear about a mistake she made on a telephone. You'll hear it from her.
+096. OSTRANDER: Was this reporter perfect? No. You'll hear about a mistake he made on a telephone. You'll hear it from him.
     오스트랜더: 이 기자가 완벽했을까요? 아닙니다. 전화에서 저지른 실수를 듣게 될 겁니다. 본인에게서 직접 들으실 겁니다.
 
 097. MILES: He just told them about the phone call. On the first day.

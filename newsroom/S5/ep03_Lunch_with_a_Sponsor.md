@@ -237,7 +237,7 @@
 065. MILES: It gets you a message on air, clearly marked. It doesn't get you the story. That's not my call, and it shouldn't be yours either.
     마일스: 분명히 표시된 방송 광고 문구를 사시는 거예요. 기사는 아니고요. 그건 제가 정할 일이 아니고, 선생님이 정할 일도 아니에요.
 
-066. BERNIE: Let's all remember that she's a young woman with a salad.
+066. BERNIE: Let's all remember that he's a young man with a salad.
     버니: 다들 이 젊은 직원이 샐러드를 들고 있다는 걸 잊지 맙시다.
 
 ## Scene 8 — 실질적인 것 (커피와 디저트)
@@ -298,7 +298,7 @@
 084. MILES: Then it won't hurt either of us. Is the tip included?
     마일스: 그럼 둘 다 아플 일 없겠네요. 팁이 포함돼 있나요?
 
-085. SERVER: No, ma'am. Only for parties of eight or more. Your salad and tax come to sixteen dollars.
+085. SERVER: No, sir. Only for parties of eight or more. Your salad and tax come to sixteen dollars.
     종업원: 아닙니다. 8인 이상일 때만 포함돼요. 샐러드와 세금 합쳐 16달러입니다.
 
 086. MILES: Marcus, what's twenty percent of that? I've used up my math on gasoline.
@@ -339,7 +339,7 @@
 097. MILES: I definitely apologize.
     마일스: 꼭 사과드릴게요.
 
-098. MARCUS: She's learned nothing.
+098. MARCUS: He's learned nothing.
     마커스: 배운 게 하나도 없군.
 
 099. BERNIE: After Monday, this goes to Grant. He'll ask why revenue's soft, and I'll have to say why.

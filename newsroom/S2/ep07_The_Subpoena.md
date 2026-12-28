@@ -51,7 +51,7 @@
 007. MILES: Sorry, a subpoena? What exactly are they asking for?
     마일스: 잠깐만요, 소환장이요? 정확히 뭘 요구하는 건가요?
 
-008. PROCESS SERVER: I just deliver them, ma'am. It's all in there. Sign here to show you received it.
+008. PROCESS SERVER: I just deliver them, sir. It's all in there. Sign here to show you received it.
     송달원: 저는 전달만 합니다. 내용은 다 안에 있어요. 받으셨다는 서명만 여기 해 주세요.
 
 009. FRANK: Signing says you got it, not that you agree. Sign it, Miles, and then don't say another word about it out here.
@@ -173,7 +173,7 @@
     데니즈: 안녕하세요, 마일스! 정말 팬이에요. 우리끼리 얘긴데, 취재원이 수도회사 내부 사람 맞죠?
 
 045. MILES: Oh, thank you! I really can't say. I mean, it's not like it's an executive or anything, so don't go thinking—
-    마일스: 어머, 고마워요! 정말 말할 수 없어요. 뭐, 임원 같은 사람은 아니니까 그렇게 생각하진 마시고…
+    마일스: 아, 고맙습니다! 정말 말할 수 없어요. 뭐, 임원 같은 사람은 아니니까 그렇게 생각하진 마시고…
 
 046. DENISE: So, not an executive. Thank you so much. You've just crossed off the whole top floor.
     데니즈: 임원은 아니군요. 정말 고마워요. 방금 꼭대기 층 전체를 지워 주셨네요.

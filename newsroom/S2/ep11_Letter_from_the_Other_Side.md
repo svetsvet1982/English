@@ -26,7 +26,7 @@
 
 ## Scene 1 — 배달 (뉴스룸, 월요일 아침)
 
-> (답변 기한인 월요일. 오전 9시, 배달원이 두꺼운 봉투를 두고 간다. 수신인은 방송국과 "Ms. Miles Collins".)
+> (답변 기한인 월요일. 오전 9시, 배달원이 두꺼운 봉투를 두고 간다. 수신인은 방송국과 "Mr. Miles Collins".)
 
 001. CAROL ANN: How was your weekend, dear? You look almost rested, which I find suspicious.
     캐럴 앤: 주말 어땠니, 얘야? 거의 쉰 얼굴인데, 그게 수상하구나.
@@ -256,7 +256,7 @@
 070. OSTRANDER: Ms. Whitaker. It arrived this morning. I have Mr. Collins with me, and a reply will follow today.
     오스트랜더: 휘태커 변호사님. 오늘 아침에 도착했습니다. 콜린스 기자가 함께 있고, 답신은 오늘 중에 보내겠습니다.
 
-071. LAUREN WHITAKER: Good, she can tell me directly. Mr. Collins, who gave you internal company records?
+071. LAUREN WHITAKER: Good, he can tell me directly. Mr. Collins, who gave you internal company records?
     로런 휘태커: 잘됐네요, 직접 들으면 되겠어요. 콜린스 기자, 회사 내부 기록은 누구에게 받았습니까?
 
 072. MILES: I'm not in a position to discuss that.
@@ -283,7 +283,7 @@
 079. LAUREN WHITAKER: Noon Wednesday. You've had coaching, Mr. Collins.
     로런 휘태커: 수요일 정오라. 지도를 받으셨군요, 콜린스 기자.
 
-080. OSTRANDER: She has had a morning. Good day, Ms. Whitaker.
+080. OSTRANDER: He has had a morning. Good day, Ms. Whitaker.
     오스트랜더: 오전을 한 번 겪었을 뿐입니다. 좋은 하루 되십시오, 휘태커 변호사님.
 
 > (전화가 끊긴다. 마일스가 그제야 숨을 내쉰다. 책상 밑에서 다리가 떨리고 있었다.)

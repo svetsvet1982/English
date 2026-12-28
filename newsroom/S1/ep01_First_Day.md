@@ -70,12 +70,12 @@
 014. MILES: Too late. I've already told you. Which platform is it for downtown?
     마일스: 늦었네요. 벌써 말해 버렸어요. 다운타운 가는 건 몇 번 승강장이에요?
 
-015. ATTENDANT: Two, up the stairs on your left. Good luck, radio lady.
-    역무원: 2번이요. 왼쪽 계단으로 올라가세요. 행운 빌어요, 라디오 아가씨.
+015. ATTENDANT: Two, up the stairs on your left. Good luck, radio man.
+    역무원: 2번이요. 왼쪽 계단으로 올라가세요. 행운 빌어요, 라디오 총각.
 
 ## Scene 2 — 출입증 (Lantern Radio 로비)
 
-016. GUARD: Good morning, ma'am. Can I help you find somebody?
+016. GUARD: Good morning, sir. Can I help you find somebody?
     경비원: 좋은 아침입니다. 누구를 찾아오셨나요?
 
 017. MILES: I'm Miles Collins. It's my first day. I'm supposed to pick up a badge?
@@ -84,8 +84,8 @@
 018. GUARD: Let's see. I've got a Milo Collins on the list. Is that you?
     경비원: 어디 보자. 명단에 '마일로 콜린스'가 있네요. 본인 맞으세요?
 
-019. MILES: It's Miles, actually. M, A, Y, A. Somebody probably typed it wrong.
-    마일스: 사실 '마일스'예요. M, A, Y, A요. 누가 잘못 입력한 것 같아요.
+019. MILES: It's Miles, actually. M, I, L, E, S. Somebody probably typed it wrong.
+    마일스: 사실 '마일스'예요. M, I, L, E, S요. 누가 잘못 입력한 것 같아요.
 
 020. GUARD: I'll fix it. The printer's slow, though, so take a seat by the window.
     경비원: 고쳐 드릴게요. 그런데 프린터가 느리니 창가에 앉아 계세요.
@@ -167,7 +167,7 @@
 043. MARCUS: And how'd it go? Let me hear it. Big voice, like the city's on fire.
     마커스: 그래서 잘됐어요? 한번 들어 봅시다. 도시에 불난 것처럼 큰 목소리로.
 
-044. JOANNE: Marcus, you're back on in ninety seconds. Please don't set her on fire before lunch.
+044. JOANNE: Marcus, you're back on in ninety seconds. Please don't set him on fire before lunch.
     조앤: 마커스, 90초 뒤에 다시 들어가. 점심 전에 신입한테 불 지르지 말고.
 
 045. MILES: Is he always like that?
@@ -265,7 +265,7 @@
 071. MARCUS: Don't stop now, we hadn't even gotten to kindergarten. I was on the edge of my seat.
     마커스: 지금 멈추면 어떡해요, 아직 유치원 시절도 안 나왔는데. 손에 땀을 쥐었구먼.
 
-072. DENISE: Leave her alone, Marcus. I'm Denise, standards editor. If it goes on air, it goes past me first. Source, date, and who else confirms.
+072. DENISE: Leave him alone, Marcus. I'm Denise, standards editor. If it goes on air, it goes past me first. Source, date, and who else confirms.
     데니즈: 그만 놀려요, 마커스. 난 데니즈, 편집 기준 책임자예요. 방송에 나가는 건 먼저 나를 거쳐요. 출처, 날짜, 그리고 또 누가 확인해 주는지.
 
 073. MILES: And if nobody else confirms it?
@@ -320,14 +320,14 @@
 088. MILES: I'll tip. I can't handle that kind of pressure on my first day.
     마일스: 팁 드릴게요. 첫날부터 그런 압박은 못 견디겠어요.
 
-089. VENDOR: Smart woman. Name for the order?
+089. VENDOR: Smart man. Name for the order?
     푸드트럭 주인: 현명하시네. 주문자 이름은요?
 
-090. MILES: Miles. With a y.
-    마일스: 마일스요. y가 들어가요.
+090. MILES: Miles. With an e.
+    마일스: 마일스요. e가 들어가요.
 
-091. VENDOR: Got it, Miles with a y. Five minutes.
-    푸드트럭 주인: 알겠어요, y 들어가는 마일스 씨. 5분이요.
+091. VENDOR: Got it, Miles with an e. Five minutes.
+    푸드트럭 주인: 알겠어요, e 들어가는 마일스 씨. 5분이요.
 
 092. JAMAL: He's harmless. Mostly. Around here it's pop, by the way. Say soda and they'll think you're from out of town.
     자말: 나쁜 분은 아니에요. 대부분은요. 참, 이 동네에선 '팝'이라고 해요. '소다'라고 하면 외지인인 줄 알아요.
@@ -350,7 +350,7 @@
 098. CAROL ANN: Short is what people remember. If they want more, they'll ask, "What brings you here?" and then you've got a conversation.
     캐럴 앤: 짧아야 기억에 남아. 더 알고 싶으면 "여긴 어떻게 오게 됐어요?" 하고 물을 거고, 그럼 대화가 시작되는 거야.
 
-099. VENDOR: Meanwhile, her sandwich is getting cold. Did you say you cover the county? My sister lives out in Ashby.
+099. VENDOR: Meanwhile, his sandwich is getting cold. Did you say you cover the county? My sister lives out in Ashby.
     푸드트럭 주인: 그러는 동안 샌드위치는 식어 가고요. 카운티 담당이라고요? 우리 누나가 애슈비에 살아요.
 
 ## Scene 9 — 동네 소식 (푸드트럭 옆 벤치)
@@ -373,7 +373,7 @@
 105. MILES: Sure, but it's worth a note. I'll look into it when things calm down.
     마일스: 그렇긴 한데 적어 둘 만해요. 좀 한가해지면 알아볼게요.
 
-106. CAROL ANN: Listen to her. Write it down, date it, and don't repeat it to a soul until you know what it is.
+106. CAROL ANN: Listen to him. Write it down, date it, and don't repeat it to a soul until you know what it is.
     캐럴 앤: 얘 말 들어. 적어 두고 날짜 써 놓고, 정체를 알기 전에는 아무한테도 옮기지 마.
 
 ## Scene 10 — 다시 한 번 (오후, 편집장실)
@@ -415,7 +415,7 @@
 ## Scene 11 — 엄마의 전화 (뉴스룸, 퇴근 직전)
 
 117. MOM: Honey, it's me. Are you allowed to talk? I don't want to get you in trouble on your first day.
-    엄마: 얘야, 엄마일스. 통화해도 되니? 첫날부터 혼나게 하기 싫어서.
+    엄마: 얘야, 엄마야. 통화해도 되니? 첫날부터 혼나게 하기 싫어서.
 
 118. MILES: I've got a couple of minutes, Mom. It's okay.
     마일스: 몇 분은 괜찮아요, 엄마.

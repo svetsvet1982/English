@@ -420,8 +420,8 @@
 122. MILES: I ride a lot more than that. Does that include transfers? I've got a bus to catch on Thursdays.
     마일스: 그보다 훨씬 많이 타요. 환승도 포함되나요? 목요일엔 버스를 타야 해서요.
 
-123. ATTENDANT: Unlimited rides, bus and rail. Hold on. I know that voice. You're the radio lady.
-    역무원: 버스랑 전철 다 무제한이에요. 잠깐만. 그 목소리 아는데. 라디오 아가씨잖아요.
+123. ATTENDANT: Unlimited rides, bus and rail. Hold on. I know that voice. You're the radio man.
+    역무원: 버스랑 전철 다 무제한이에요. 잠깐만. 그 목소리 아는데. 라디오 총각이잖아요.
 
 124. MILES: You remember that? It's been almost two years.
     마일스: 그걸 기억하세요? 거의 2년 됐는데요.
@@ -441,8 +441,8 @@
 129. ATTENDANT: You did. That's why I left it on. What should I call you, anyway? I've only caught your name over the static. Milo?
     역무원: 그러셨죠. 그래서 안 끄고 들었어요. 그런데 뭐라고 불러야 해요? 이름은 지직거리는 소리 너머로만 들어서. 마일로?
 
-130. MILES: It's Miles, actually. M, A, Y, A.
-    마일스: 사실 '마일스'예요. M, A, Y, A요.
+130. MILES: It's Miles, actually. M, I, L, E, S.
+    마일스: 사실 '마일스'예요. M, I, L, E, S요.
 
 131. ATTENDANT: Miles. Your train's coming in two minutes. Platform two, up the stairs on your left.
     역무원: 마일스. 전철은 2분 뒤에 와요. 2번 승강장, 왼쪽 계단으로 올라가세요.
@@ -450,5 +450,5 @@
 132. MILES: I know the way. Are you listening at six thirty?
     마일스: 길은 알아요. 6시 30분에 들으실 거죠?
 
-133. ATTENDANT: I've got it right here by the window. Go on. Good luck, radio lady.
-    역무원: 여기 창구 옆에 켜 놨어요. 어서 가요. 행운 빌어요, 라디오 아가씨.
+133. ATTENDANT: I've got it right here by the window. Go on. Good luck, radio man.
+    역무원: 여기 창구 옆에 켜 놨어요. 어서 가요. 행운 빌어요, 라디오 총각.

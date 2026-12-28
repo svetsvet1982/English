@@ -323,8 +323,8 @@
 
 > (상자가 아직 벽에 쌓여 있다. 데이나가 포장해 온 국수를 덜어 준다.)
 
-125. DANA: You've been smiling at that notebook for ten minutes. Did somebody propose?
-    데이나: 10분째 수첩 보면서 웃고 있네요. 누가 청혼이라도 했어요?
+125. DANA: You've been smiling at that notebook for ten minutes. Did somebody ask you out?
+    데이나: 10분째 수첩 보면서 웃고 있네요. 누가 데이트 신청이라도 했어요?
 126. MILES: Better. A man said one complete sentence.
     마일스: 더 좋은 거요. 어떤 남자가 완전한 문장 하나를 말했어요.
 127. DANA: Wow. Your standards are really something.

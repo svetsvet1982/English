@@ -124,7 +124,7 @@
 030. MILES: Six thirty is great. Would you take forty-five for it?
     마일스: 6시 반 좋아요. 45달러에 주실 수 있어요?
 
-031. RUSS: Ma'am, you haven't even seen it. Look first, then insult me.
+031. RUSS: Sir, you haven't even seen it. Look first, then insult me.
     러스: 손님, 아직 보지도 않으셨잖아요. 일단 보고 나서 깎으세요.
 
 032. MILES: Fair enough. I'll bring my roommate and a tape measure.
@@ -407,7 +407,7 @@
 117. MILES: Fifty-five if you help us get it into the hatchback.
     마일스: 해치백에 싣는 거 도와주시면 55 할게요.
 
-118. RUSS: Lady, do you do this for a living?
+118. RUSS: Buddy, do you do this for a living?
     러스: 손님, 이걸로 먹고사세요?
 
 119. DANA: Since about ten o'clock this morning.

@@ -46,7 +46,7 @@
 006. MARCUS: And the moderator, I assume, is the gentleman with the most recognizable voice on the lakefront?
     마커스: 그리고 사회자는, 당연히, 호숫가에서 목소리가 가장 유명한 신사겠지?
 
-007. FRANK: You're lead moderator. Miles's your co-moderator. She owns the questions.
+007. FRANK: You're lead moderator. Miles is your co-moderator. He owns the questions.
     프랭크: 메인 진행은 자네야. 공동 진행은 마일스. 질문은 마일스 담당이고.
 
 008. MILES: Me? Frank, I've done live radio for six months. Some of it on purpose.
@@ -319,7 +319,7 @@
 091. MILES: No, it has a handle. It's earned its independence.
     마일스: 아뇨, 손잡이가 있잖아요. 독립할 자격이 있죠.
 
-092. CASHIER: That's thirty-six forty. Aren't you the radio lady? My aunt says your debate's rigged for the mayor.
+092. CASHIER: That's thirty-six forty. Aren't you the radio guy? My aunt says your debate's rigged for the mayor.
     계산원: 36달러 40센트입니다. 혹시 라디오 그분 아니세요? 저희 이모는 그 토론이 시장 편으로 짜였대요.
 
 093. MILES: Funny, somebody else told me it's rigged against the mayor. Here's the short version: same clock for all three.

@@ -116,21 +116,21 @@
     오스트랜더: 그중 고친 것이 있습니까?
 038. RYAN: Not a digit.
     라이언: 숫자 하나 안 고쳤습니다.
-039. OSTRANDER: Why did you give them to her?
+039. OSTRANDER: Why did you give them to him?
     오스트랜더: 왜 콜린스 씨에게 줬습니까?
 040. RYAN: I'd raised it inside the company and been told to stick to my own bench. People were still drinking that water.
     라이언: 회사 안에서 문제를 제기했더니 제 일이나 하라고 했습니다. 사람들은 계속 그 물을 마시고 있었고요.
 041. OSTRANDER: Did Mr. Collins pressure you?
     오스트랜더: 콜린스 씨가 압박한 적이 있습니까?
-042. RYAN: No. When I tried to back out, she told me I was allowed to say no.
+042. RYAN: No. When I tried to back out, he told me I was allowed to say no.
     라이언: 아니요. 빠지려고 했을 때, 거절해도 된다고 했습니다.
-043. OSTRANDER: Did she take what you told her at face value?
+043. OSTRANDER: Did he take what you told him at face value?
     오스트랜더: 당신 말을 그대로 믿었습니까?
-044. RYAN: Not for a minute. She wanted forms, dates, and who had handled each bottle. I found it pretty annoying.
+044. RYAN: Not for a minute. He wanted forms, dates, and who had handled each bottle. I found it pretty annoying.
     라이언: 단 1분도요. 서류, 날짜, 누가 병을 하나하나 만졌는지까지 요구했습니다. 꽤 성가셨습니다.
 045. OSTRANDER: Were you angry at the company at the time?
     오스트랜더: 당시 회사에 화가 나 있었습니까?
-046. RYAN: Yes. I'd been passed over for a promotion that April. I told Mr. Collins so when she asked me.
+046. RYAN: Yes. I'd been passed over for a promotion that April. I told Mr. Collins so when he asked me.
     라이언: 네. 그해 4월 승진에서 밀렸습니다. 콜린스 씨가 물었을 때 그렇게 말했습니다.
 047. OSTRANDER: Your witness.
     오스트랜더: 반대신문 하시지요.
@@ -139,9 +139,9 @@
 
 048. MS. WHITAKER: Mr. Castle, two of the high samples. You didn't collect them yourself, did you?
     휘태커 변호사: 캐슬 씨, 높게 나온 시료 중 두 개는 직접 채취하지 않았지요?
-049. RYAN: No. A field tech did. I reviewed them afterward, and at first I didn't make that clear to her.
+049. RYAN: No. A field tech did. I reviewed them afterward, and at first I didn't make that clear to him.
     라이언: 안 했습니다. 현장 기사가 했습니다. 저는 나중에 검토했고, 처음에는 그 점을 분명히 말하지 않았습니다.
-050. MS. WHITAKER: Did you tell her Mr. Vance ordered anyone to drop samples?
+050. MS. WHITAKER: Did you tell him Mr. Vance ordered anyone to drop samples?
     휘태커 변호사: 밴스 씨가 시료를 빼라고 지시했다고 콜린스 씨에게 말했습니까?
 051. RYAN: No. I never said that, and I don't know that.
     라이언: 아니요. 그런 말 한 적 없고, 저도 모릅니다.

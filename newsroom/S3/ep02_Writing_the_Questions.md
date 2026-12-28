@@ -373,7 +373,7 @@
 107. MARCUS: And where do I come in?
     마커스: 그리고 난 언제 들어가지?
 
-108. JOANNE: After she's done. Which you're learning.
+108. JOANNE: After he's done. Which you're learning.
     조앤: 마일스가 끝난 다음에. 지금 배우는 중이잖아.
 
 ## Scene 9 — 마지막 카드 (편집 책상, 저녁)

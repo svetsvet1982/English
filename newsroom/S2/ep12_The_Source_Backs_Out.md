@@ -453,7 +453,7 @@
 129. DOG WALKER: You sound like the radio.
     산책객: 라디오처럼 말씀하시네요.
 
-130. DANA: She gets that a lot, starting yesterday.
+130. DANA: He gets that a lot, starting yesterday.
     데이나: 그런 말 많이 들어요. 어제부터.
 
 131. MILES: One day, Dana. It has been one day.

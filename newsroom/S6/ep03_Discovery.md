@@ -295,7 +295,7 @@
 083. OSTRANDER: I will. You may be asked about it, Ms. Okafor.
     오스트랜더: 그러겠습니다. 당신에게도 물을 수 있습니다, 오카포 씨.
 
-084. DENISE: Good. I'd hate for her to answer for my sentence.
+084. DENISE: Good. I'd hate for him to answer for my sentence.
     데니즈: 좋아요. 제가 한 말을 쟤가 대신 책임지는 건 싫어요.
 
 ## Scene 8 — 부엌 (2B, 저녁)

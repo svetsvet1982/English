@@ -70,8 +70,8 @@
 
 > (열차가 들어온다. 마일스가 창가에 서자 옆자리 승객이 고개를 든다.)
 
-018. RIDER: Aren't you the radio lady? The water one? I recognize the voice.
-    승객: 그 라디오 하는 분 아니에요? 수돗물 그분? 목소리를 알겠는데.
+018. RIDER: Aren't you the radio man? The water one? I recognize the voice.
+    승객: 그 라디오 총각 아니에요? 수돗물 그분? 목소리를 알겠는데.
 019. MILES: I am. I'm afraid I can't talk about it this week, though.
     마일스: 맞아요. 그런데 이번 주에는 그 얘기를 못 해요.
 020. RIDER: No, no. I was only going to say my sister got her pipe replaced in November.
@@ -176,9 +176,9 @@
     이마니 판사: 콜린스 씨. 대리인은 그 말을 했는지 물었습니다. 받은 질문에 답해 주십시오.
 060. MILES: I'm sorry, Your Honor. Yes.
     마일스: 죄송합니다, 재판장님. 네, 했습니다.
-061. MS. WHITAKER: So a reporter who says she checks everything told an anonymous man what she had before she'd finished checking it. Careless, wasn't it?
+061. MS. WHITAKER: So a reporter who says he checks everything told an anonymous man what he had before he'd finished checking it. Careless, wasn't it?
     휘태커 변호사: 그러니까 모든 걸 확인한다는 기자가, 확인이 끝나기도 전에 익명의 남자에게 뭘 갖고 있는지 말한 거군요. 부주의했지요?
-062. MILES: I don't think it's fair to call a person careless when someone's threatening her on the phone and—
+062. MILES: I don't think it's fair to call a person careless when someone's threatening him on the phone and—
     마일스: 전화로 협박당하는 사람한테 부주의하다고 하는 건 공정하지 않다고 생각합니다, 게다가...
 063. OSTRANDER: Objection. Argumentative.
     오스트랜더: 이의 있습니다. 논쟁적인 질문입니다.
@@ -300,7 +300,7 @@
     휘태커 변호사: 배심원단은 아무것도 들은 바 없는 사람을 믿으라는 요청을 받고 있습니다. 그 문서를 누가 줬습니까, 콜린스 씨?
 111. MILES: I respectfully decline to identify my source.
     마일스: 죄송하지만 취재원 공개는 거부합니다.
-112. MS. WHITAKER: Your Honor, she's defending the story with a witness we can't examine. We ask that she be directed to answer.
+112. MS. WHITAKER: Your Honor, he's defending the story with a witness we can't examine. We ask that she be directed to answer.
     휘태커 변호사: 재판장님, 증인은 저희가 신문할 수 없는 사람을 내세워 기사를 방어하고 있습니다. 답하도록 명령해 주십시오.
 113. OSTRANDER: The documents have been examined, produced and tested, Your Honor. The privilege exists for precisely this question.
     오스트랜더: 문서는 검토되고, 제출되고, 검증됐습니다, 재판장님. 취재원 특권은 바로 이런 질문을 위해 있습니다.
@@ -349,7 +349,7 @@
     프랭크: 오전은 엉망이었어. 오후는 좋았고. 사람들 마음에 들려는 걸 그만두더라.
 131. MILES: That question mark is going to follow me around.
     마일스: 그 물음표는 한참 저를 따라다닐 거예요.
-132. FRANK: Maybe. A reporter's allowed to wonder. She's just not allowed to broadcast the wondering.
+132. FRANK: Maybe. A reporter's allowed to wonder. He's just not allowed to broadcast the wondering.
     프랭크: 그럴지도. 기자는 궁금해해도 돼. 그 궁금증을 방송하면 안 될 뿐이지.
 133. MILES: Did Mr. Vance look at you at all?
     마일스: 밴스 씨가 그쪽을 한 번이라도 봤어요?

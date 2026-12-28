@@ -283,7 +283,7 @@
 
 > (ON AIR 램프가 켜진다.)
 
-079. JOANNE: Theme's out in three. Marcus, straight to her. No confetti.
+079. JOANNE: Theme's out in three. Marcus, straight to him. No confetti.
     조앤: 시그널 3초 뒤 끝나. 마커스, 바로 마일스한테. 색종이 금지.
 
 080. MARCUS: Good morning. Our lead story: a decision at Ashby County General. Miles Collins was there. Miles, where does it stand?

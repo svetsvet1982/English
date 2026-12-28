@@ -127,7 +127,7 @@
 031. DESK CLERK: There you are. "Milo Collins."
     프런트 직원: 여기 있네요. "마일로 콜린스".
 
-032. MILES: She and I are very close. That's me.
+032. MILES: He and I are very close. That's me.
     마일스: 저랑 아주 가까운 사이예요. 저 맞아요.
 
 033. DESK CLERK: I'll need a photo ID and a card for incidentals. There's a fifty-dollar hold, released at checkout.
@@ -453,7 +453,7 @@
 129. FRANK: Run it at six thirty. Miriam, anything you'd change?
     프랭크: 6시 30분에 내보내. 미리엄, 고칠 거 있어?
 
-130. MIRIAM: Nothing. She asked a diplomat two temperatures and got a number I'd trust.
+130. MIRIAM: Nothing. He asked a diplomat two temperatures and got a number I'd trust.
     미리엄: 없어요. 외교관한테 온도 두 개를 내밀어서 믿을 만한 눈금을 받아 냈어요.
 
 ## Scene 12 — 저녁 (아파트 2B)

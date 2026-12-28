@@ -124,7 +124,7 @@
 030. ELENA MARSH: Which one of you is keeping order tonight? I leave at seven thirty, and then it's yours.
     엘레나 마시: 오늘 밤 진행은 누가 해요? 난 7시 30분에 가고, 그 뒤는 여러분 몫이에요.
 
-031. TOMMY: I nominated Miles. She's used to the clock.
+031. TOMMY: I nominated Miles. He's used to the clock.
     토미: 마일스를 추천했어요. 시간 보는 데 익숙하니까.
 
 032. MILES: You nominated me while I was in the restroom.
@@ -329,7 +329,7 @@
 095. JOANNE: You do. I've watched hosts nod for twenty years. Look at your list while they talk.
     조앤: 그래. 진행자 끄덕이는 걸 20년 봤어. 남이 말할 땐 명단을 봐.
 
-096. MARCUS: She nodded at Denise like a dashboard ornament.
+096. MARCUS: He nodded at Denise like a dashboard ornament.
     마커스: 데니즈한테는 차 대시보드 인형처럼 끄덕이던데.
 
 097. MILES: Marcus, can I ask you something off the list? Will you stick around if it passes?
@@ -444,7 +444,7 @@
 130. MILES: Then tell me what they need. Not today. Monday, with a list.
     마일스: 그럼 뭐가 필요한지 말해 주세요. 오늘 말고 월요일에, 명단 만들어서요.
 
-131. JAMAL: She's going to make lists for everything now.
+131. JAMAL: He's going to make lists for everything now.
     자말: 이제 뭐든 명단을 만들 거예요.
 
 132. FRANK: Is it safe to come out of my office?

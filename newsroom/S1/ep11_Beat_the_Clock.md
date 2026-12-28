@@ -55,7 +55,7 @@
 
 ## Scene 2 — 긴급 회의 (뉴스룸)
 
-009. MARCUS: There she is! Please tell me we're on this at six-thirty. Channel 9 has had it for nearly an hour.
+009. MARCUS: There he is! Please tell me we're on this at six-thirty. Channel 9 has had it for nearly an hour.
     마커스: 왔네! 6시 30분에 우리도 내보낸다고 말해 줘. 채널 9는 벌써 한 시간 가까이 내고 있어.
 
 010. MILES: We can't just repeat what they said. Their story doesn't name anyone, and it doesn't mention a vote.
@@ -199,7 +199,7 @@
 052. MILES: Hi, Derek. I was charged for something I never signed up for, a protection plan, on my last three bills.
     마일스: 안녕하세요, 데릭. 신청한 적 없는 요금이 청구됐어요. 보호 상품이라고, 지난 석 달 청구서에요.
 
-053. AGENT: I see it. It shows as added when the line was opened in March, ma'am.
+053. AGENT: I see it. It shows as added when the line was opened in March, sir.
     상담원: 확인됩니다. 3월에 회선을 개통할 때 추가된 것으로 나오네요, 고객님.
 
 054. MILES: I declined it at the counter. I'd like a refund, please, for all three months.
@@ -264,11 +264,11 @@
 073. MILES: Which sources? Being first isn't the same as being right, and we already can't be first.
     마일스: 어떤 소식통이요? 먼저가 곧 정확은 아니에요. 게다가 우린 이미 먼저가 될 수도 없고요.
 
-074. MARCUS: Ouch. She's been here three months and she's got slogans.
+074. MARCUS: Ouch. He's been here three months and he's got slogans.
     마커스: 아야. 온 지 석 달 만에 표어까지 생겼네.
 
-075. CAROL ANN: She got that one from the wall in the ladies' room. I wrote it there in nineteen ninety-something.
-    캐럴 앤: 그건 여자 화장실 벽에서 배운 거야. 1990 몇 년인가 내가 거기 써 놨거든.
+075. CAROL ANN: He got that one from the wall in the break room. I wrote it there in nineteen ninety-something.
+    캐럴 앤: 그건 휴게실 벽에서 배운 거야. 1990 몇 년인가 내가 거기 써 놨거든.
 
 ## Scene 8 — 니나의 전화 (뒤쪽 계단, 오전 10시)
 

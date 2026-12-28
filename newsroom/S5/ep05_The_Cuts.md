@@ -137,7 +137,7 @@
 035. MILES: This heater is a piece of junk. I froze all weekend, and honestly, you people shouldn't be selling these.
     마일스: 이 난로 완전 고물이에요. 주말 내내 얼었고요, 솔직히 이런 걸 팔면 안 되는 거 아니에요?
 
-036. CLERK: I'm sorry you were cold, ma'am. Do you have your receipt?
+036. CLERK: I'm sorry you were cold, sir. Do you have your receipt?
     점원: 추우셨다니 죄송합니다, 손님. 영수증 있으세요?
 
 037. MILES: No, and that shouldn't matter. It's obviously yours. It's your brand on the box.

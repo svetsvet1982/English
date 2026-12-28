@@ -24,7 +24,7 @@
 - [C1][제안] Own it first, then explain it. — 먼저 인정하고, 그다음에 설명해.
 ## Scene 1 — 체크인 (피츠버그 공항, 일요일 오후)
 
-> (12월 13일. 마일스는 구겨진 드레스가 든 여행 가방을 저울에 올린다. 노트북 가방은 어깨에 멨다.)
+> (12월 13일. 마일스는 구겨진 정장이 든 여행 가방을 저울에 올린다. 노트북 가방은 어깨에 멨다.)
 
 001. AGENT: Good afternoon. Where are we headed today?
     항공사 직원: 안녕하세요. 오늘 어디로 가시나요?
@@ -146,11 +146,11 @@
 038. BAGGAGE AGENT: Keep your receipts and file them online with this reference number. Reasonable essentials are usually reimbursed.
     수하물 직원: 영수증을 보관했다가 이 접수 번호로 온라인 청구하세요. 합리적인 필수품은 대개 환급됩니다.
 
-039. MILES: A toothbrush and a blouse. My only other blouse has frosting on it.
-    마일스: 칫솔이랑 블라우스요. 남은 블라우스엔 케이크 크림이 묻어서요.
+039. MILES: A toothbrush and a shirt. My only other shirt has frosting on it.
+    마일스: 칫솔이랑 셔츠요. 남은 셔츠엔 케이크 크림이 묻어서요.
 
-040. BAGGAGE AGENT: It's radio. Does the blouse matter?
-    수하물 직원: 라디오인데 블라우스가 중요한가요?
+040. BAGGAGE AGENT: It's radio. Does the shirt matter?
+    수하물 직원: 라디오인데 셔츠가 중요한가요?
 
 041. MILES: Not to anyone but me.
     마일스: 저 말고는 아무한테도요.

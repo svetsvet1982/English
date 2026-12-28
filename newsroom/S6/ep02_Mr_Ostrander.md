@@ -214,8 +214,8 @@
 058. OSTRANDER: The special. Before you go, may I say it back? Two coffees, three lunches, one without mayonnaise.
     오스트랜더: 특선으로. 가시기 전에 제가 되짚어도 될까요? 커피 둘, 점심 셋, 하나는 마요네즈 없이.
 
-059. WAITRESS: One coffee. The other lady didn't order one, and you didn't either. You just looked like you had.
-    종업원: 커피는 하나예요. 다른 분은 안 시켰고 손님도 안 시키셨어요. 시킨 것 같은 얼굴이었을 뿐이지.
+059. WAITRESS: One coffee. The young man didn't order one, and you didn't either. You just looked like you had.
+    종업원: 커피는 하나예요. 젊은 분은 안 시켰고 손님도 안 시키셨어요. 시킨 것 같은 얼굴이었을 뿐이지.
 
 060. OSTRANDER: I stand corrected. Two coffees now, then.
     오스트랜더: 정정을 받아들입니다. 그럼 이제 둘로 하지요.

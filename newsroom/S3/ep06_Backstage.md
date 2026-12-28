@@ -126,7 +126,7 @@
     마일스: "안정된 손"은 살리고 "어둠 속의 도박"만 빼면요?
 
 031. JAMAL: So she still gets to be steady and he gets nothing? Whose side are you on?
-    자말: 그럼 시장은 여전히 안정적이고 그 사람은 아무것도 없어요? 누나는 누구 편이에요?
+    자말: 그럼 시장은 여전히 안정적이고 그 사람은 아무것도 없어요? 형은 누구 편이에요?
 
 032. MILES: Nobody's. I'm trying to get us to five o'clock.
     마일스: 누구 편도 아니야. 5시까지 무사히 가려는 거지.
@@ -360,10 +360,10 @@
 101. FRANK: Miles. If he slides, you take the question. No discussion, no eye-rolling.
     프랭크: 마일스. 저 친구가 기울면 네가 질문을 가져가. 상의 없이, 눈 굴리지 말고.
 
-102. MARCUS: She has my permission.
+102. MARCUS: He has my permission.
     마커스: 내 허락이야.
 
-103. FRANK: She doesn't need it. Get out, both of you. Good work.
+103. FRANK: He doesn't need it. Get out, both of you. Good work.
     프랭크: 허락 필요 없어. 둘 다 나가. 잘했어.
 
 ## Scene 10 — 발언 순서 (로비, 5시 20분)

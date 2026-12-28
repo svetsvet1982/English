@@ -351,7 +351,7 @@
 097. MILES: Hi again. Let's all take it down a notch. We've got a lot of bus left.
     마일스: 또 뵙네요. 다들 목소리를 조금만 낮춰요. 갈 길이 많이 남았어요.
 
-098. MAN IN CAP: There she is. Whose side are you on this afternoon?
+098. MAN IN CAP: There he is. Whose side are you on this afternoon?
     모자 쓴 남자: 오셨네. 오늘 오후엔 누구 편이에요?
 
 099. MILES: I'm not taking sides. You're both worried about something, and you've each got a different answer for it.

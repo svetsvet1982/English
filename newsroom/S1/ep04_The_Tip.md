@@ -156,7 +156,7 @@
 053. MILES: There wasn't one. I was already writing the headline in my head.
     마일스: 없었어요. 머릿속으로 벌써 헤드라인을 쓰고 있었어요.
 054. CAROL ANN: We all do that. Send her a short message. No pushing, no charm. Just own it.
-    캐럴 앤: 다들 그래. 짧게 메시지를 보내. 밀어붙이지도 말고 애교도 부리지 말고. 그냥 네 잘못을 인정해.
+    캐럴 앤: 다들 그래. 짧게 메시지를 보내. 밀어붙이지도 말고 너스레도 떨지 말고. 그냥 네 잘못을 인정해.
 055. MILES: "I'm sorry, I got ahead of myself. How about we start over? You talk, I listen."
     마일스: "죄송해요, 제가 너무 앞서갔어요. 처음부터 다시 하면 어때요? 말씀하시면 제가 들을게요."
 056. CAROL ANN: Good. Now add one thing. Tell her she can hang up whenever she wants.

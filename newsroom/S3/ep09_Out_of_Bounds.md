@@ -26,13 +26,13 @@
 
 ## Scene 1 — 미용실 예약 (뉴스룸, 10월 22일 목요일 아침)
 
-> (마일스가 컴퓨터 화면에 비친 자기 앞머리를 보며 전화를 건다.)
+> (마일스가 컴퓨터 화면에 비친 눈을 덮기 시작한 자기 머리를 보며 전화를 건다.)
 
 001. RECEPTIONIST: Shear Luck, this is Tina.
     접수원: 시어 럭 미용실, 티나예요.
 
-002. MILES: Hi. Do you have anything open this afternoon? My bangs have started covering the news.
-    마일스: 안녕하세요. 오늘 오후에 빈 시간 있어요? 앞머리가 뉴스를 가리기 시작해서요.
+002. MILES: Hi. Do you have anything open this afternoon? My hair has started covering the news.
+    마일스: 안녕하세요. 오늘 오후에 빈 시간 있어요? 머리가 뉴스를 가리기 시작해서요.
 
 003. RECEPTIONIST: Rosa has a four fifteen, or there's five thirty with Devon.
     접수원: 로사 선생님 4시 15분이 있고, 아니면 데번 선생님 5시 30분이요.
@@ -139,8 +139,8 @@
 033. ROSA: So what are we doing today?
     로사: 오늘은 어떻게 해 드릴까?
 
-034. MILES: Just a trim, please. About an inch. And the bangs above the eyebrows.
-    마일스: 다듬기만 해 주세요. 2~3센티 정도요. 앞머리는 눈썹 위로요.
+034. MILES: Just a trim, please. About an inch. And off the ears, please.
+    마일스: 다듬기만 해 주세요. 2~3센티 정도요. 귀는 안 덮이게요.
 
 035. ROSA: An inch for real, or an inch and then you cry?
     로사: 진짜 그만큼이요, 아니면 그만큼 자르고 우는 거요?
@@ -189,7 +189,7 @@
 
 ## Scene 5 — 로비 (Lantern Radio, 10월 23일 금요일 6시 20분)
 
-> (데일 휫컴이 서류 가방을 무릎에 올리고 앉아 있다. 마일스의 앞머리가 짧아졌다.)
+> (데일 휫컴이 서류 가방을 무릎에 올리고 앉아 있다. 마일스의 머리가 짧아졌다.)
 
 050. MILES: Good morning, Mr. Whitcomb. You're on at six forty. Water or coffee?
     마일스: 안녕하세요, 휫컴 후보님. 6시 40분에 들어가십니다. 물 드릴까요, 커피 드릴까요?
@@ -422,7 +422,7 @@
 
 ## Scene 11 — 저녁의 부엌 (아파트 2B)
 
-> (데이나가 마일스의 앞머리를 한참 들여다본다.)
+> (데이나가 마일스의 짧아진 머리를 한참 들여다본다.)
 
 119. DANA: You got a haircut. Very serious. It looks like it enforces rules.
     데이나: 머리 잘랐네. 아주 진지해. 규칙을 집행할 것 같은 머리야.

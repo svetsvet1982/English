@@ -48,7 +48,7 @@
 007. MILES: I think so. The letterhead looks right, and the numbers hang together.
     마일스: 그런 것 같아요. 서식 상단도 맞고, 숫자도 앞뒤가 맞아요.
 
-008. FRANK: "I think so" and a letterhead. My nephew can make a letterhead. Denise, take her through it. Nothing leaves this room until it survives.
+008. FRANK: "I think so" and a letterhead. My nephew can make a letterhead. Denise, take him through it. Nothing leaves this room until it survives.
     프랭크: "그런 것 같아요"랑 서식 상단이라. 내 조카도 서식은 만들어. 데니즈, 같이 훑어 줘. 살아남기 전엔 아무것도 이 방을 못 나가.
 
 009. MILES: How long do we have?
@@ -361,8 +361,8 @@
 103. MILES: The station pays the lab. That doesn't buy us your result. It's addressed to you, and you decide whether to share it.
     마일스: 방송국이 실험실에 내요. 그렇다고 결과가 저희 것이 되는 건 아니에요. 받는 사람은 앤절라 씨고, 공유할지도 직접 정하세요.
 
-104. ANGELA: Look at us. Very official for two women at a sticky table.
-    앤절라: 우리 좀 봐. 끈적한 식탁 앞의 두 여자치고 되게 공식적이네.
+104. ANGELA: Look at us. Very official for two people at a sticky table.
+    앤절라: 우리 좀 봐. 끈적한 식탁 앞의 두 사람치고 되게 공식적이네.
 
 105. MILES: Official is the idea. Keep the pink copy somewhere safe.
     마일스: 공식적인 게 핵심이에요. 분홍색 사본은 안전한 데 보관하세요.

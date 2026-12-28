@@ -301,10 +301,10 @@
 083. MILES: That would be bad, and I'd feel it. I'm still not going to be talked into it by a number on an invoice.
     마일스: 나쁜 일이고 저도 마음에 걸릴 거예요. 그래도 청구서 숫자에 설득당해서 그렇게 하진 않을 거예요.
 
-084. DENISE: And her condition for changing?
+084. DENISE: And his condition for changing?
     데니즈: 바뀔 조건은?
 
-085. MARCUS: Original file, two experts. She's recited it at me like a parking regulation.
+085. MARCUS: Original file, two experts. He's recited it at me like a parking regulation.
     마커스: 원본 파일, 전문가 두 곳. 나한테 주차 규정처럼 읊더라.
 
 086. FRANK: Then that's the newsroom's condition. No audio. We report that it's unverified, and we keep working. Let's call it what it is: a recording, not a remark.
@@ -429,7 +429,7 @@
 121. MILES: Yes, the first thing. The photo doesn't show my building. Can you check where the driver was?
     마일스: 네, 첫 번째 일이요. 사진이 우리 건물이 아니에요. 기사님 위치를 확인해 주실 수 있어요?
 
-122. DISPATCHER: The system says it was delivered, ma'am.
+122. DISPATCHER: The system says it was delivered, sir.
     상담원: 시스템에는 배송됐다고 나옵니다, 고객님.
 
 123. MILES: I believe it was delivered somewhere. Could you open a claim for me and attach that photo?
@@ -467,8 +467,8 @@
 133. MILES: There's no note. It may have blown off. Thank you, truly.
     마일스: 쪽지는 없었어요. 바람에 날아갔나 봐요. 정말 감사합니다.
 
-134. MRS. ODOM: You're the radio girl, aren't you? You wouldn't play that tape.
-    오덤 부인: 라디오 아가씨 맞지? 그 녹음 안 튼 사람.
+134. MRS. ODOM: You're the radio fella, aren't you? You wouldn't play that tape.
+    오덤 부인: 라디오 총각 맞지? 그 녹음 안 튼 사람.
 
 135. MILES: That was us. Were you upset?
     마일스: 저희 맞아요. 언짢으셨어요?

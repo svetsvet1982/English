@@ -73,7 +73,7 @@
 014. MILES: I just got off the forty. Does my transfer still count if I wait for the next train?
     마일스: 방금 40번에서 내렸는데요. 다음 열차를 기다려도 제 환승권 아직 유효한가요?
 
-015. TRANSIT WORKER: Ninety minutes from your first tap, ma'am. You've got plenty. Just don't tap again, or it charges you twice.
+015. TRANSIT WORKER: Ninety minutes from your first tap, sir. You've got plenty. Just don't tap again, or it charges you twice.
     역무원: 처음 찍은 때부터 90분이에요. 충분합니다. 다시 찍지만 마세요, 두 번 결제돼요.
 
 016. MILES: Good to know. How long till the next one?

@@ -196,10 +196,10 @@
 052. MILES: There isn't a next one. This is the last before Tuesday, which is exactly why people will lean on it too hard.
     마일스: 다음 조사는 없어요. 화요일 전 마지막이에요. 바로 그래서 사람들이 여기에 너무 기댈 거고요.
 
-053. JOANNE: Marcus, on air you ask her "Who's ahead?" Ask it plain, the way a listener would.
+053. JOANNE: Marcus, on air you ask him "Who's ahead?" Ask it plain, the way a listener would.
     조앤: 마커스, 방송에서 마일스한테 "누가 앞섭니까?" 하고 물어. 청취자처럼 쉽게.
 
-054. MARCUS: And she says?
+054. MARCUS: And he says?
     마커스: 그럼 마일스는 뭐래?
 
 055. MILES: Too close to say who's ahead. And then I tell them why.
@@ -432,8 +432,8 @@
 123. MILES: Excuse me, is this yours? It's been done a while. Would you mind if I moved your stuff?
     마일스: 저기요, 이거 선생님 거예요? 다 된 지 좀 됐는데, 빨래를 좀 옮겨도 될까요?
 
-124. CUSTOMER: Go ahead, put it in the blue basket. Say, you're the scale lady. From the radio.
-    손님: 그래요, 파란 바구니에 담아 줘요. 가만, 저울 아가씨네. 라디오에 나온.
+124. CUSTOMER: Go ahead, put it in the blue basket. Say, you're the scale guy. From the radio.
+    손님: 그래요, 파란 바구니에 담아 줘요. 가만, 저울 총각이네. 라디오에 나온.
 
 125. MILES: I was hoping to be known for something else, but yes.
     마일스: 다른 걸로 유명해지길 바랐는데, 네, 맞아요.

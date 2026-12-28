@@ -167,7 +167,7 @@
 
 > (숨소리가 쌕쌕거린다. 데이나가 마일스를 끌고 들어온다. 대기실 의자는 거의 찼다.)
 
-045. DANA: She'll tell you she's fine. She's used her inhaler four times since dinner.
+045. DANA: He'll tell you he's fine. He's used his inhaler four times since dinner.
     데이나: 본인은 괜찮다고 할 거예요. 저녁 먹고 흡입기를 네 번이나 썼어요.
 
 046. FRONT DESK: Okay. Photo ID and insurance card, please. What brings you in?

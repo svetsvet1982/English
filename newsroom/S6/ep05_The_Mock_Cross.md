@@ -242,7 +242,7 @@
 063. MILES: Yes.
     마일스: 네.
 
-064. OSTRANDER: A careful reporter wouldn't do that, would she?
+064. OSTRANDER: A careful reporter wouldn't do that, would he?
     오스트랜더: 신중한 기자라면 그러지 않겠지요?
 
 065. MILES: It was a mistake. I was frightened, and I shouldn't have said it.
