@@ -277,7 +277,7 @@
     마일스: 그 남자는 훨씬 더 잃을 게… 거기서 말을 멈출게요.
 
 077. REPORTER: "He," huh?
-    기자: '그 사람'이라, 남자군요?
+    기자: '그 남자'라고요?
 
 078. MILES: I can neither confirm nor deny anything about a source, including that. For the subpoena, I'll have to refer you to Mr. Paul Ostrander.
     마일스: 취재원에 관해서는 그것까지 포함해 확인도 부인도 할 수 없습니다. 소환장 건은 폴 오스트랜더 씨에게 문의하셔야겠습니다.
@@ -291,7 +291,7 @@
 081. REPORTER: Fine. For what it's worth, I'd be saying the same thing in your shoes.
     기자: 알았어요. 참고로, 내가 당신 처지였어도 똑같이 말했을 거예요.
 
-> (Miles, 속으로) '그 사람.' 겨우 한 단어인데, 인구의 절반을 지워 준 셈이다.
+> (Miles, 속으로) '그 남자.' 겨우 한 단어인데, 인구의 절반을 지워 준 셈이다.
 
 ## Scene 7 — 고백 (뉴스룸, 저녁)
 
@@ -299,7 +299,7 @@
     프랭크: 그 표정 나왔군. 무슨 일이야?
 
 083. MILES: I slipped. A Ledger reporter caught me saying "he." I stopped, but it was already out.
-    마일스: 실수했어요. 레저 기자 앞에서 '그 사람'이라고, 남자라고 해 버렸어요. 멈췄지만 이미 나간 뒤였죠.
+    마일스: 실수했어요. 레저 기자 앞에서 '그 남자'라고 해 버렸어요. 멈췄지만 이미 나간 뒤였죠.
 
 084. FRANK: How many men work for that company?
     프랭크: 그 회사에서 일하는 남자가 몇 명이지?

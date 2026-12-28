@@ -58,7 +58,7 @@
 
 ## Scene 2 — 첫 번째 시도 (회의실, 9시)
 
-011. FRANK: Miles's holding the pen. We need rules on recording, unverified audio, corrections and passing things along. Go.
+011. FRANK: Miles is holding the pen. We need rules on recording, unverified audio, corrections and passing things along. Go.
     프랭크: 펜은 마일스가 잡아. 녹음, 미검증 음성, 정정, 퍼 나르기에 관한 규칙이 필요해. 시작.
 
 012. MILES: I drafted something last night. Rule one: Lantern will never air or mention any recording until it's been fully verified. Everybody good? Great.

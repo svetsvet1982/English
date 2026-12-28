@@ -325,8 +325,8 @@
 
 125. DANA: You've been smiling at that notebook for ten minutes. Did somebody ask you out?
     데이나: 10분째 수첩 보면서 웃고 있네요. 누가 데이트 신청이라도 했어요?
-126. MILES: Better. A man said one complete sentence.
-    마일스: 더 좋은 거요. 어떤 남자가 완전한 문장 하나를 말했어요.
+126. MILES: Better. A PR guy said one complete sentence.
+    마일스: 더 좋은 거요. 홍보 담당자가 완전한 문장 하나를 말했어요.
 127. DANA: Wow. Your standards are really something.
     데이나: 와. 눈높이가 정말 대단하시네요.
 128. MILES: It took me two calls and five tries. The first time, I thanked him for dodging.

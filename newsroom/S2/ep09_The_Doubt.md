@@ -127,7 +127,7 @@
 032. MILES: The last one's the hard one.
     마일스: 마지막이 어렵네요.
 
-033. CAROL ANN: It's the only one that works. Go on. I'm your man, I'm nervous, and I've ordered a muffin.
+033. CAROL ANN: It's the only one that works. Go on. I'm your source, I'm nervous, and I've ordered a muffin.
     캐럴 앤: 효과가 있는 건 그것뿐이야. 해 봐. 내가 그 사람이야. 불안하고, 머핀을 시켰어.
 
 034. MILES: And if I hate the silence?

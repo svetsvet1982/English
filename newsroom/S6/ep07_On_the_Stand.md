@@ -300,7 +300,7 @@
     휘태커 변호사: 배심원단은 아무것도 들은 바 없는 사람을 믿으라는 요청을 받고 있습니다. 그 문서를 누가 줬습니까, 콜린스 씨?
 111. MILES: I respectfully decline to identify my source.
     마일스: 죄송하지만 취재원 공개는 거부합니다.
-112. MS. WHITAKER: Your Honor, he's defending the story with a witness we can't examine. We ask that she be directed to answer.
+112. MS. WHITAKER: Your Honor, he's defending the story with a witness we can't examine. We ask that he be directed to answer.
     휘태커 변호사: 재판장님, 증인은 저희가 신문할 수 없는 사람을 내세워 기사를 방어하고 있습니다. 답하도록 명령해 주십시오.
 113. OSTRANDER: The documents have been examined, produced and tested, Your Honor. The privilege exists for precisely this question.
     오스트랜더: 문서는 검토되고, 제출되고, 검증됐습니다, 재판장님. 취재원 특권은 바로 이런 질문을 위해 있습니다.

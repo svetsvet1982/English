@@ -94,19 +94,19 @@
 020. MILES: That the documents check out, Angela's water is at thirty-one, and there's a two-year-old drinking on that street.
     마일스: 문서는 확인됐고, 앤절라네 물은 31이고, 그 거리에 그 물을 먹는 두 살배기가 있다고요.
 
-021. CAROL ANN: All true. And what's he going to hear?
+021. CAROL ANN: All true. And what are they going to hear?
     캐럴 앤: 다 사실이지. 그럼 그 사람 귀엔 뭐라고 들리겠니?
 
-022. MILES: That if he leaves, it's on him.
+022. MILES: That if they leave, it's on them.
     마일스: 빠지면 그 책임이 자기한테 있다고요.
 
-023. CAROL ANN: So don't. Name what he's afraid of. Don't argue with it. Then show him the door, and mean it.
+023. CAROL ANN: So don't. Name what they're afraid of. Don't argue with it. Then show them the door, and mean it.
     캐럴 앤: 그러니 하지 마. 그 사람이 뭘 두려워하는지 말로 짚어 줘. 반박하지 말고. 그다음 문을 보여 주는 거야, 진심으로.
 
-024. MILES: If I mean it, he might walk through it.
+024. MILES: If I mean it, they might walk through it.
     마일스: 진심이면 그 문으로 나가 버릴 수도 있잖아요.
 
-025. CAROL ANN: He might. If you don't mean it, he'll smell it, and then he certainly will.
+025. CAROL ANN: They might. If you don't mean it, they'll smell it, and then they certainly will.
     캐럴 앤: 그럴 수 있지. 진심이 아니면 냄새를 맡을 거고, 그럼 반드시 나간단다.
 
 026. MILES: And what do I do with the silence? I fill silences.
@@ -420,7 +420,7 @@
     마일스: 너무 많았나요?
 
 120. CAROL ANN: Somewhere a woman turned off her kettle. It was exactly enough.
-    캐럴 앤: 어딘가에서 한 사람이 주전자 불을 껐을 거다. 딱 적당했어.
+    캐럴 앤: 어딘가에서 어떤 여자분이 주전자 불을 껐을 거다. 딱 적당했어.
 
 121. FRANK: City hall's on line two, the company's on line three, and my coffee's cold. Good work, Miles.
     프랭크: 2번 선은 시청, 3번 선은 회사, 내 커피는 식었고. 잘했어, 마일스.

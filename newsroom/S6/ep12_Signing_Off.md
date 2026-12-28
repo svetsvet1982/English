@@ -32,7 +32,7 @@
     마커스: 문 닫아. 주말 어땠어? 메이플 스트리트라고는 하지 마.
 
 002. MILES: Laundry and a long nap. Dana and I slept at home all week, so I'm counting that as news.
-    마일스: 빨래하고 긴 낮잠요. 데이나랑 일주일 내내 집에서 잤으니 그걸 뉴스로 칠게요.
+    마일스: 빨래하고 긴 낮잠요. 데이나도 저도 일주일 내내 집에서 잤으니 그걸 뉴스로 칠게요.
 
 003. MARCUS: Good. I've talked to Frank and Joanne. Starting Monday, I want you to take the chair.
     마커스: 잘됐네. 프랭크랑 조앤하고 얘기했어. 월요일부터 그 자리를 네가 맡았으면 해.

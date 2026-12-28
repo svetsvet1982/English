@@ -68,7 +68,7 @@
 014. MARCUS: Leave it to me. I'll drop the hammer.
     마커스: 나한테 맡겨. 내가 망치를 내리치지.
 
-015. FRANK: Miles's got questions this morning. No hammers. We don't own one.
+015. FRANK: Miles has got questions this morning. No hammers. We don't own one.
     프랭크: 오늘 아침 질문은 마일스야. 망치 없어. 우리한텐 망치가 없다고.
 
 ## Scene 2 — 리허설 (빈 스튜디오, 5시 55분)

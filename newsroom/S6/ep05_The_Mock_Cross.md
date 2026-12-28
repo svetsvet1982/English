@@ -283,11 +283,11 @@
 076. OSTRANDER: That was twelve seconds. How did it feel?
     오스트랜더: 12초였습니다. 어땠습니까?
 
-077. MILES: Like standing in the road. But I didn't follow him anywhere.
-    마일스: 도로 한복판에 서 있는 것 같았어요. 그래도 어디로도 끌려가지 않았어요.
+077. MILES: Like standing in the road. But I didn't follow her anywhere.
+    마일스: 도로 한복판에 서 있는 것 같았어요. 그래도 그분한테 끌려가지는 않았어요.
 
-078. OSTRANDER: Her. And no, you didn't.
-    오스트랜더: 그분은 여성입니다. 그리고 네, 끌려가지 않았죠.
+078. OSTRANDER: No, you didn't.
+    오스트랜더: 네, 끌려가지 않았죠.
 
 ## Scene 7 — 숫자와 의도 (세 번째 신문)
 

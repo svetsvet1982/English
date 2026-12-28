@@ -94,7 +94,7 @@
 
 > (빨간 불이 켜진다. 리포트가 막 끝났다. 조앤은 유리 너머 조정실에 있다.)
 
-029. MARCUS: That was Miles Collins in Ashby County, and Miles's right here with me. Welcome to the hot seat!
+029. MARCUS: That was Miles Collins in Ashby County, and Miles is right here with me. Welcome to the hot seat!
     마커스: 애슈비 카운티에서 마일스 콜린스 기자였습니다. 그리고 마일스가 지금 제 옆에 있습니다. 뜨거운 자리에 오신 걸 환영합니다!
 030. MILES: Thanks, Marcus. Happy to be here.
     마일스: 고마워요, 마커스. 나오게 돼서 기뻐요.

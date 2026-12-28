@@ -291,7 +291,7 @@
 111. DANA: You're talking to the toaster. Should I be worried?
     데이나: 토스터한테 말하고 있네요. 걱정해야 하는 거예요?
 112. MILES: I'm trying my script on it. Would you listen instead? You're a real person.
-    마일스: 원고를 시험해 보는 중이에요. 대신 들어 줄래요? 당신은 진짜 사람이니까.
+    마일스: 원고를 시험해 보는 중이에요. 대신 들어 줄래요? 진짜 사람이잖아요.
 113. DANA: Last time I checked. Go.
     데이나: 마지막으로 확인했을 땐 그랬어요. 해 봐요.
 

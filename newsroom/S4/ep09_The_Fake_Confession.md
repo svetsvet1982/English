@@ -68,7 +68,7 @@
 013. FRANK: Good. Nothing about this leaves the building until she says so. That includes your grave voice.
     프랭크: 좋아. 데니즈가 됐다고 하기 전엔 아무것도 건물 밖으로 안 나가. 그 엄숙한 목소리도.
 
-014. CAROL ANN: Three o'clock? Then Miles's free at noon. I have an open house on Birchwood and I need a second pair of knees.
+014. CAROL ANN: Three o'clock? Then Miles is free at noon. I have an open house on Birchwood and I need a second pair of knees.
     캐럴 앤: 3시라고? 그럼 마일스는 정오에 시간이 있구나. 버치우드에 오픈하우스가 있는데 무릎 한 쌍이 더 필요해.
 
 015. MILES: My knees are available.
