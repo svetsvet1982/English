@@ -7,7 +7,7 @@
 @skill 단서 정리 보고 (찾은 것 → 확인 방법 → 한계 → 다음 할 일)
 @daily 새 휴대폰 구입, 보상 판매
 @level B2
-@summary 자말이 가짜 여부를 검증 중인 녹음의 게시 경로를 거슬러 올라간다. 가장 먼저 '찾은' 게시물은 일요일 밤 9시 12분, PCNU 자원봉사자가 운영하는 페이지였다. 하지만 '찾은 것 중 가장 이른 것'은 '최초'가 아니며, 삭제된 게시물은 볼 수 없다는 한계가 남는다. 마야는 망가진 휴대폰을 보상 판매하고 새 전화를 산다.
+@summary 자말이 가짜 여부를 검증 중인 녹음의 게시 경로를 거슬러 올라간다. 가장 먼저 '찾은' 게시물은 일요일 밤 9시 12분, PCNU 자원봉사자가 운영하는 페이지였다. 하지만 '찾은 것 중 가장 이른 것'은 '최초'가 아니며, 삭제된 게시물은 볼 수 없다는 한계가 남는다. 마일스는 망가진 휴대폰을 보상 판매하고 새 전화를 산다.
 @expressions
 - [B2][인터뷰] Walk me through it. — 처음부터 차근차근 설명해 봐.
 - [B2][인터뷰] The earliest copy we've found so far is... — 지금까지 찾은 것 중 가장 이른 사본은 ~입니다.
@@ -26,19 +26,19 @@
 
 ## Scene 1 — 켜지지 않는 화면 (뉴스룸, 11월 19일 목요일 아침)
 
-> (마야가 화면에 금이 간 휴대폰의 전원 버튼을 연달아 누른다. 자말은 모니터 두 대에 게시물 창을 잔뜩 띄워 놓았다.)
+> (마일스가 화면에 금이 간 휴대폰의 전원 버튼을 연달아 누른다. 자말은 모니터 두 대에 게시물 창을 잔뜩 띄워 놓았다.)
 
 001. JAMAL: Morning. Did you get my links? I sent you, like, fourteen between one and two a.m.
     자말: 좋은 아침. 내 링크 받았어요? 새벽 1시에서 2시 사이에 한 열네 개 보냈는데.
 
-002. MAYA: I got three, and then my phone turned into a very expensive coaster.
-    마야: 세 개 받고 나서 내 전화기가 아주 비싼 컵 받침이 됐어.
+002. MILES: I got three, and then my phone turned into a very expensive coaster.
+    마일스: 세 개 받고 나서 내 전화기가 아주 비싼 컵 받침이 됐어.
 
 003. JAMAL: That screen's been cracked since August. It was basically asking to die.
     자말: 그 화면 8월부터 금 갔잖아요. 죽여 달라고 빌던 수준이었어요.
 
-004. MAYA: It can ask all it likes. I have a car loan. How's life in the new place?
-    마야: 빌든 말든. 난 자동차 대출이 있어. 새 집 생활은 어때?
+004. MILES: It can ask all it likes. I have a car loan. How's life in the new place?
+    마일스: 빌든 말든. 난 자동차 대출이 있어. 새 집 생활은 어때?
 
 005. JAMAL: I own one pan and I've burned it twice. Also, the radiator knocks like it wants to come in.
     자말: 냄비 하나 있는데 두 번 태웠어요. 라디에이터는 들여보내 달라는 것처럼 두드리고요.
@@ -77,8 +77,8 @@
 015. DENISE: No. People remember the first thing and repeat the last thing. The limit goes right beside the finding.
     데니즈: 안 돼. 사람들은 처음 것을 기억하고 마지막 것을 따라 해. 한계는 발견 바로 옆에 붙어야 해.
 
-016. MAYA: So nobody can carry off the finding and leave the warning behind.
-    마야: 누가 발견만 들고 가고 경고는 두고 가지 못하게요.
+016. MILES: So nobody can carry off the finding and leave the warning behind.
+    마일스: 누가 발견만 들고 가고 경고는 두고 가지 못하게요.
 
 017. DENISE: Exactly. A finding without its limit is a different claim. Walk me through it. Just the first box.
     데니즈: 바로 그거야. 한계가 빠진 발견은 다른 주장이 돼. 처음부터 차근차근 설명해 봐. 첫 칸만.
@@ -92,8 +92,8 @@
 020. JAMAL: A volunteer with Port Calder Neighbors United. It says so right in the page description.
     자말: 포트 콜더 네이버스 유나이티드 자원봉사자요. 페이지 소개란에 적혀 있어요.
 
-021. MAYA: A volunteer's own page, or an official page of the group?
-    마야: 자원봉사자 개인 페이지야, 단체 공식 페이지야?
+021. MILES: A volunteer's own page, or an official page of the group?
+    마일스: 자원봉사자 개인 페이지야, 단체 공식 페이지야?
 
 022. JAMAL: Personal project. The group's official account shared it Monday at seven.
     자말: 개인 프로젝트요. 단체 공식 계정은 월요일 7시에 공유했어요.
@@ -103,8 +103,8 @@
 
 ## Scene 3 — 확인 방법 (회의실)
 
-024. MAYA: Before we go on, I wrote "volunteer" and "group" in different colors.
-    마야: 넘어가기 전에, '자원봉사자'랑 '단체'를 다른 색으로 썼어요.
+024. MILES: Before we go on, I wrote "volunteer" and "group" in different colors.
+    마일스: 넘어가기 전에, '자원봉사자'랑 '단체'를 다른 색으로 썼어요.
 
 025. DENISE: Good. Second box. How do you know?
     데니즈: 좋아. 둘째 칸. 어떻게 알지?
@@ -112,8 +112,8 @@
 026. JAMAL: I searched by date for the caption, the file length and a few phrases. Then I compared the audio on every hit.
     자말: 캡션, 파일 길이, 몇몇 문구를 날짜별로 검색했어요. 그다음 걸린 것마다 음성을 비교했고요.
 
-027. MAYA: All thirty-eight seconds?
-    마야: 38초 전부?
+027. MILES: All thirty-eight seconds?
+    마일스: 38초 전부?
 
 028. JAMAL: All of them. Some are clipped to twenty. Some have music on top, which should be illegal.
     자말: 전부요. 어떤 건 20초로 잘렸고, 어떤 건 음악을 깔았는데 그건 불법이어야 해요.
@@ -136,8 +136,8 @@
 034. JAMAL: What we can't see is anything that's been deleted. I can't see deleted posts. Private group chats, either.
     자말: 우리가 볼 수 없는 건 삭제된 것들이에요. 전 삭제된 게시물은 못 봐요. 비공개 단체 채팅방도요.
 
-035. MAYA: So nine twelve is the earliest one still standing where you can look.
-    마야: 그러니까 9시 12분은 네가 볼 수 있는 곳에 아직 남아 있는 것 중 가장 이른 거네.
+035. MILES: So nine twelve is the earliest one still standing where you can look.
+    마일스: 그러니까 9시 12분은 네가 볼 수 있는 곳에 아직 남아 있는 것 중 가장 이른 거네.
 
 036. JAMAL: Yeah. That's not the same as saying it started there.
     자말: 네. 그게 거기서 시작됐다는 말은 아니에요.
@@ -152,8 +152,8 @@
 038. MARCUS: I've read your board and I've found the headline. "Fake tape traced to Neighbors United."
     마커스: 칠판 읽었고 헤드라인도 찾았어. "가짜 녹음, 네이버스 유나이티드로 추적."
 
-039. MAYA: I'd push back on that. We don't know it's fake, and we haven't traced it to the group.
-    마야: 그 말엔 이의가 있어요. 가짜인지 아직 모르고, 단체까지 추적한 것도 아니에요.
+039. MILES: I'd push back on that. We don't know it's fake, and we haven't traced it to the group.
+    마일스: 그 말엔 이의가 있어요. 가짜인지 아직 모르고, 단체까지 추적한 것도 아니에요.
 
 040. MARCUS: "Possibly fake tape, possibly traced." Stirring stuff.
     마커스: "어쩌면 가짜인 녹음, 어쩌면 추적." 피가 끓는군.
@@ -167,8 +167,8 @@
 043. JAMAL: They posted that Monday, before anyone had analyzed anything. They offered zero evidence.
     자말: 누가 뭘 분석하기도 전인 월요일에 올렸어요. 증거는 하나도 없이요.
 
-044. MAYA: And the Neighbors United side is sharing it as real, with the same amount of evidence.
-    마야: 네이버스 유나이티드 쪽은 진짜라며 퍼 나르고 있고요. 증거 분량은 똑같아요.
+044. MILES: And the Neighbors United side is sharing it as real, with the same amount of evidence.
+    마일스: 네이버스 유나이티드 쪽은 진짜라며 퍼 나르고 있고요. 증거 분량은 똑같아요.
 
 045. MARCUS: At least they're consistent with each other.
     마커스: 적어도 서로 균형은 맞네.
@@ -179,8 +179,8 @@
 047. JAMAL: I messaged the volunteer. They'll talk at noon, phone only, and they sound spooked.
     자말: 자원봉사자한테 메시지 보냈어요. 정오에 전화로만 얘기하겠대요. 겁먹은 것 같아요.
 
-048. MAYA: I'll make the call. Jamal listens in and takes notes.
-    마야: 전화는 제가 할게요. 자말은 같이 들으면서 받아 적고.
+048. MILES: I'll make the call. Jamal listens in and takes notes.
+    마일스: 전화는 제가 할게요. 자말은 같이 들으면서 받아 적고.
 
 049. DENISE: One rule. We're tracing a file, not digging up someone's home address.
     데니즈: 규칙 하나. 우리가 추적하는 건 파일이지 누군가의 집 주소가 아니야.
@@ -192,38 +192,38 @@
 050. VOLUNTEER: Before anything, are you going to put my name on the radio? I've had forty messages since Monday.
     자원봉사자: 무엇보다 먼저, 제 이름을 라디오에 낼 건가요? 월요일부터 메시지를 마흔 통 받았어요.
 
-051. MAYA: We won't use your name without talking to you first. I'm recording for accuracy. Is that all right?
-    마야: 먼저 말씀드리지 않고는 이름을 쓰지 않겠습니다. 정확성을 위해 녹음하는데, 괜찮으세요?
+051. MILES: We won't use your name without talking to you first. I'm recording for accuracy. Is that all right?
+    마일스: 먼저 말씀드리지 않고는 이름을 쓰지 않겠습니다. 정확성을 위해 녹음하는데, 괜찮으세요?
 
 052. VOLUNTEER: Fine. But I didn't make that thing.
     자원봉사자: 네. 하지만 그거 제가 만든 거 아니에요.
 
-053. MAYA: I'm not suggesting you made it. I'm trying to learn how it reached you.
-    마야: 직접 만드셨다는 뜻은 아닙니다. 어떻게 선생님께 닿았는지 알고 싶어서요.
+053. MILES: I'm not suggesting you made it. I'm trying to learn how it reached you.
+    마일스: 직접 만드셨다는 뜻은 아닙니다. 어떻게 선생님께 닿았는지 알고 싶어서요.
 
 054. VOLUNTEER: Somebody sent it to me. I listened, I got angry, I posted it. That's the whole story.
     자원봉사자: 누가 보내 줬어요. 듣고, 화가 나서, 올렸어요. 그게 다예요.
 
-055. MAYA: Sent it how? A message, an email, a link?
-    마야: 어떻게 보내 줬나요? 메시지, 이메일, 링크?
+055. MILES: Sent it how? A message, an email, a link?
+    마일스: 어떻게 보내 줬나요? 메시지, 이메일, 링크?
 
 056. VOLUNTEER: I'm not dragging other people into this. They've got jobs.
     자원봉사자: 다른 사람을 끌어들이진 않겠어요. 다들 직장이 있어요.
 
-057. MAYA: I understand. Do you still have the file exactly as you received it?
-    마야: 이해합니다. 받으신 그대로의 파일이 아직 있나요?
+057. MILES: I understand. Do you still have the file exactly as you received it?
+    마일스: 이해합니다. 받으신 그대로의 파일이 아직 있나요?
 
 058. VOLUNTEER: I think I saved it on my laptop. I'd have to look.
     자원봉사자: 노트북에 저장한 것 같아요. 찾아봐야 해요.
 
-059. MAYA: Please don't edit it or send it through another app. Would you let our team copy the original?
-    마야: 편집하거나 다른 앱으로 보내지 말아 주세요. 저희 팀이 원본을 복사하게 해 주시겠어요?
+059. MILES: Please don't edit it or send it through another app. Would you let our team copy the original?
+    마일스: 편집하거나 다른 앱으로 보내지 말아 주세요. 저희 팀이 원본을 복사하게 해 주시겠어요?
 
 060. VOLUNTEER: Let me think it over.
     자원봉사자: 생각 좀 해 볼게요.
 
-061. MAYA: Of course. Did you check whether it was real before you posted?
-    마야: 그럼요. 올리기 전에 진짜인지 확인해 보셨나요?
+061. MILES: Of course. Did you check whether it was real before you posted?
+    마일스: 그럼요. 올리기 전에 진짜인지 확인해 보셨나요?
 
 062. VOLUNTEER: It sounded like him. It sounded exactly like what I figured he'd say.
     자원봉사자: 그 사람 목소리였어요. 그 사람이 할 법하다고 생각했던 바로 그런 말이었고요.
@@ -233,8 +233,8 @@
 063. JAMAL: That last line's kind of the whole problem, huh?
     자말: 마지막 말이 문제의 전부 같지 않아요?
 
-064. MAYA: It's how a lot of people hear things. It doesn't tell us who built it.
-    마야: 많은 사람이 그런 식으로 들어. 누가 만들었는지는 알려 주지 않고.
+064. MILES: It's how a lot of people hear things. It doesn't tell us who built it.
+    마일스: 많은 사람이 그런 식으로 들어. 누가 만들었는지는 알려 주지 않고.
 
 ## Scene 6 — 운영자를 어떻게 다룰까 (회의실)
 
@@ -255,14 +255,14 @@
 069. JAMAL: People are already posting the volunteer's photo. I'm not saving it.
     자말: 벌써 운영자 사진이 돌아다녀요. 저는 저장 안 할 거예요.
 
-070. MAYA: Should we warn them? They may not have seen it yet.
-    마야: 알려 줘야 하지 않을까요? 아직 못 봤을 수도 있어요.
+070. MILES: Should we warn them? They may not have seen it yet.
+    마일스: 알려 줘야 하지 않을까요? 아직 못 봤을 수도 있어요.
 
 071. DENISE: Yes. A short message, no commentary. Say what you saw and where they can report it.
     데니즈: 그래. 짧은 메시지로, 논평 없이. 본 것과 신고할 수 있는 곳만.
 
-072. MAYA: And if they ask whether we think they made it?
-    마야: 우리가 자기가 만들었다고 생각하느냐고 물으면요?
+072. MILES: And if they ask whether we think they made it?
+    마일스: 우리가 자기가 만들었다고 생각하느냐고 물으면요?
 
 073. DENISE: Then you tell them the truth. We don't know who made it, and we don't know that anybody did.
     데니즈: 사실대로 말해. 누가 만들었는지 모르고, 애초에 만든 건지도 모른다고.
@@ -273,77 +273,77 @@
 075. FRANK: That's their claim. It goes in with their name on it, and it doesn't settle anything.
     프랭크: 그건 그쪽 주장이야. 그쪽 이름을 붙여서 넣고, 그걸로 끝나는 건 아무것도 없어.
 
-076. MAYA: A denial is one box. It isn't the other three.
-    마야: 부인은 칸 하나예요. 나머지 세 칸은 아니고요.
+076. MILES: A denial is one box. It isn't the other three.
+    마일스: 부인은 칸 하나예요. 나머지 세 칸은 아니고요.
 
 077. CAROL ANN: You've been listening. Now send the kind message before the unkind ones pile up.
     캐럴 앤: 잘 듣고 있었구나. 이제 못된 메시지가 쌓이기 전에 다정한 걸 보내렴.
 
 ## Scene 7 — 새 전화기 (Pixel Point 매장, 오후)
 
-> (마야가 죽은 휴대폰을 카운터에 올려놓는다.)
+> (마일스가 죽은 휴대폰을 카운터에 올려놓는다.)
 
 078. CLERK: Hi there. Oh, wow. That phone has lived a life.
     직원: 어서 오세요. 와. 그 전화기 파란만장했네요.
 
-079. MAYA: It ended one this morning. What can I get for this as a trade-in?
-    마야: 오늘 아침에 그 생을 마쳤어요. 이거 보상 판매하면 얼마 받을 수 있어요?
+079. MILES: It ended one this morning. What can I get for this as a trade-in?
+    마일스: 오늘 아침에 그 생을 마쳤어요. 이거 보상 판매하면 얼마 받을 수 있어요?
 
 080. CLERK: If it powers on, up to ninety dollars. With a cracked screen and no power, more like twenty-five.
     직원: 전원이 켜지면 최대 90달러요. 화면에 금 가고 전원도 안 들어오면 25달러쯤이고요.
 
-081. MAYA: It powers on if it's plugged in and you apologize to it. Is there any wiggle room on that?
-    마야: 충전기 꽂고 사과하면 켜져요. 그 금액 조금 조정할 여지 있나요?
+081. MILES: It powers on if it's plugged in and you apologize to it. Is there any wiggle room on that?
+    마일스: 충전기 꽂고 사과하면 켜져요. 그 금액 조금 조정할 여지 있나요?
 
 082. CLERK: Let's plug it in. Okay, it boots. Battery's shot, but I can do fifty toward a new one.
     직원: 꽂아 볼게요. 오, 부팅되네요. 배터리는 끝났지만 새 기기 값에서 50달러까지 해 드릴 수 있어요.
 
-083. MAYA: Fifty it is. What's the cheapest phone that records decent audio?
-    마야: 50달러로 하죠. 녹음이 괜찮게 되는 가장 싼 전화기가 뭐예요?
+083. MILES: Fifty it is. What's the cheapest phone that records decent audio?
+    마일스: 50달러로 하죠. 녹음이 괜찮게 되는 가장 싼 전화기가 뭐예요?
 
 084. CLERK: This one, two hundred and forty-nine. After your credit, one ninety-nine, or eight thirty a month for two years.
     직원: 이거요, 249달러. 보상액 빼면 199달러고, 아니면 2년간 월 8달러 30센트예요.
 
-085. MAYA: Are there any hidden fees? "Eight thirty a month" usually has friends.
-    마야: 숨은 요금은 없나요? "월 8달러 30센트"는 보통 친구들을 달고 오던데.
+085. MILES: Are there any hidden fees? "Eight thirty a month" usually has friends.
+    마일스: 숨은 요금은 없나요? "월 8달러 30센트"는 보통 친구들을 달고 오던데.
 
 086. CLERK: There's a thirty-five dollar activation fee, plus tax. Insurance is optional, eleven a month.
     직원: 개통비 35달러에 세금이 붙어요. 보험은 선택이고 월 11달러예요.
 
-087. MAYA: No insurance. A case, though. A thick, ugly one. And I'll pay it all today.
-    마야: 보험은 됐어요. 대신 케이스는요. 두껍고 못생긴 걸로. 그리고 오늘 한 번에 낼게요.
+087. MILES: No insurance. A case, though. A thick, ugly one. And I'll pay it all today.
+    마일스: 보험은 됐어요. 대신 케이스는요. 두껍고 못생긴 걸로. 그리고 오늘 한 번에 낼게요.
 
 ## Scene 8 — 옮기기와 지우기 (매장 구석 탁자)
 
 088. CLERK: Payment went through. Anything else before I box up the old one?
     직원: 결제됐어요. 예전 폰을 상자에 넣기 전에 더 필요하신 거 있어요?
 
-089. MAYA: Can you move everything over to the new one? There's interview audio on there.
-    마야: 새 폰으로 전부 옮겨 주실 수 있어요? 인터뷰 녹음이 들어 있어요.
+089. MILES: Can you move everything over to the new one? There's interview audio on there.
+    마일스: 새 폰으로 전부 옮겨 주실 수 있어요? 인터뷰 녹음이 들어 있어요.
 
 090. CLERK: Sure. It takes about twenty minutes. Do you want me to wipe the old one after?
     직원: 그럼요. 20분쯤 걸려요. 끝나고 예전 폰은 초기화해 드릴까요?
 
-091. MAYA: Not until I've opened the recordings on the new one and counted them.
-    마야: 새 폰에서 녹음 파일을 열어 보고 개수를 세기 전에는 안 돼요.
+091. MILES: Not until I've opened the recordings on the new one and counted them.
+    마일스: 새 폰에서 녹음 파일을 열어 보고 개수를 세기 전에는 안 돼요.
 
 092. CLERK: Smart. People say "it's all there," and then a week later they're crying over a toddler video.
     직원: 현명하세요. 다들 "다 있네요" 하고는 일주일 뒤에 아기 영상 때문에 울거든요.
 
-093. MAYA: If something's deleted after the wipe, can you get it back?
-    마야: 초기화한 뒤에 지워진 건 되살릴 수 있어요?
+093. MILES: If something's deleted after the wipe, can you get it back?
+    마일스: 초기화한 뒤에 지워진 건 되살릴 수 있어요?
 
 094. CLERK: From the phone? No. Unless there's a copy somewhere else, it's gone as far as I can see.
     직원: 전화기에서요? 안 돼요. 어딘가 사본이 없으면 제가 보기엔 끝이에요.
 
-095. MAYA: "As far as I can see." You'd do well in our newsroom.
-    마야: "제가 보기엔". 우리 뉴스룸에서 잘하시겠어요.
+095. MILES: "As far as I can see." You'd do well in our newsroom.
+    마일스: "제가 보기엔". 우리 뉴스룸에서 잘하시겠어요.
 
 096. CLERK: Do you people have dental?
     직원: 거기 치과 보험 돼요?
 
-097. MAYA: We have my roommate, who's a hygienist. That's as close as it gets.
-    마야: 치위생사인 제 룸메이트가 있어요. 그게 최선이에요.
+097. MILES: We have my roommate, who's a hygienist. That's as close as it gets.
+    마일스: 치위생사인 제 룸메이트가 있어요. 그게 최선이에요.
 
 098. CLERK: Pass. Also, sign out of your accounts on the old one, or the trade-in gets rejected.
     직원: 사양할게요. 참, 예전 폰에서 계정 로그아웃 안 하면 보상 판매가 반려돼요.
@@ -379,11 +379,11 @@
 107. FRANK: That I can use. Fifty-two seconds, and nobody got convicted.
     프랭크: 그건 쓸 수 있겠어. 52초에 유죄 판결받은 사람도 없고.
 
-108. CAROL ANN: Now let Maya say it the way it would go on the air, dear. That's where things lose their trousers.
-    캐럴 앤: 이제 방송에 나갈 말투로 마야한테 시켜 보렴. 말이 바지를 흘리는 건 늘 거기서거든.
+108. CAROL ANN: Now let Miles say it the way it would go on the air, dear. That's where things lose their trousers.
+    캐럴 앤: 이제 방송에 나갈 말투로 마일스한테 시켜 보렴. 말이 바지를 흘리는 건 늘 거기서거든.
 
-109. MAYA: "The earliest copy Lantern has found so far appeared Sunday night on a volunteer's page. Earlier copies may have been deleted."
-    마야: "랜턴이 지금까지 찾은 가장 이른 사본은 일요일 밤 한 자원봉사자의 페이지에 올라왔습니다. 더 이른 사본이 삭제됐을 수 있습니다."
+109. MILES: "The earliest copy Lantern has found so far appeared Sunday night on a volunteer's page. Earlier copies may have been deleted."
+    마일스: "랜턴이 지금까지 찾은 가장 이른 사본은 일요일 밤 한 자원봉사자의 페이지에 올라왔습니다. 더 이른 사본이 삭제됐을 수 있습니다."
 
 110. DENISE: Both sentences or neither. If a producer needs five seconds, they don't come out of the second one.
     데니즈: 두 문장 다 나가거나 둘 다 안 나가거나야. 프로듀서가 5초를 줄여야 해도 둘째 문장에서 빼면 안 돼.
@@ -396,34 +396,34 @@
 
 ## Scene 10 — 저녁의 답장 (뉴스룸, 오후 5시 30분)
 
-> (마야의 새 전화기에 운영자의 문자가 뜬다. 마야는 데니즈의 책상으로 간다.)
+> (마일스의 새 전화기에 운영자의 문자가 뜬다. 마일스는 데니즈의 책상으로 간다.)
 
-113. MAYA: The volunteer wrote back. They found the laptop file, and they'll bring it in Saturday.
-    마야: 운영자한테 답장 왔어요. 노트북에서 파일을 찾았대요. 토요일에 가져오겠대요.
+113. MILES: The volunteer wrote back. They found the laptop file, and they'll bring it in Saturday.
+    마일스: 운영자한테 답장 왔어요. 노트북에서 파일을 찾았대요. 토요일에 가져오겠대요.
 
 114. DENISE: With conditions?
     데니즈: 조건은?
 
-115. MAYA: No name on the air without a call first. I already promised that much.
-    마야: 먼저 전화하지 않고는 방송에 이름을 내지 말 것. 그건 이미 약속했어요.
+115. MILES: No name on the air without a call first. I already promised that much.
+    마일스: 먼저 전화하지 않고는 방송에 이름을 내지 말 것. 그건 이미 약속했어요.
 
 116. DENISE: Then write it down with the time. A promise you can't find later is a problem.
     데니즈: 그럼 시각과 함께 적어 둬. 나중에 못 찾는 약속은 문제가 돼.
 
-117. MAYA: They also said, "I wish I'd waited an hour."
-    마야: 그리고 이런 말도 했어요. "한 시간만 기다렸으면 좋았을걸."
+117. MILES: They also said, "I wish I'd waited an hour."
+    마일스: 그리고 이런 말도 했어요. "한 시간만 기다렸으면 좋았을걸."
 
 118. DENISE: Is that for broadcast?
     데니즈: 방송용이야?
 
-119. MAYA: No. They said it was just for me.
-    마야: 아니요. 저한테만 하는 말이래요.
+119. MILES: No. They said it was just for me.
+    마일스: 아니요. 저한테만 하는 말이래요.
 
 120. DENISE: Then it stays with you. It's not evidence anyway. Who's copying the file on Saturday?
     데니즈: 그럼 너만 알고 있어. 어차피 증거도 아니고. 토요일에 파일은 누가 복사하지?
 
-121. MAYA: I'll meet them at the door, and Tommy copies it with them watching.
-    마야: 제가 문에서 맞고, 토미가 그분이 보는 앞에서 복사해요.
+121. MILES: I'll meet them at the door, and Tommy copies it with them watching.
+    마일스: 제가 문에서 맞고, 토미가 그분이 보는 앞에서 복사해요.
 
 122. TOMMY: I'll use a clean drive and write down every step. I might even label it correctly.
     토미: 깨끗한 드라이브 쓰고 과정을 전부 적을게요. 라벨도 제대로 붙일지 몰라요.
@@ -433,13 +433,13 @@
 
 ## Scene 11 — 새 전화의 첫 알림 (뉴스룸, 저녁)
 
-> (마야의 새 전화기가 처음으로 울린다. 창밖은 벌써 어둡다.)
+> (마일스의 새 전화기가 처음으로 울린다. 창밖은 벌써 어둡다.)
 
 124. JAMAL: That's me. I sent a test.
     자말: 저예요. 테스트 보냈어요.
 
-125. MAYA: It's a picture of your burned pan.
-    마야: 네 탄 냄비 사진이잖아.
+125. MILES: It's a picture of your burned pan.
+    마일스: 네 탄 냄비 사진이잖아.
 
 126. JAMAL: It's an authentic pan. Original file, metadata intact.
     자말: 진품 냄비예요. 원본 파일, 메타데이터 온전.
@@ -447,8 +447,8 @@
 127. TOMMY: I can hear the smell from here. Also, Channel 9 just called the front desk asking if we have the tape.
     토미: 여기까지 냄새가 들리네. 그리고 방금 채널 9이 안내 데스크에 전화해서 우리한테 녹음 있냐고 물었어.
 
-128. MAYA: What did you tell them?
-    마야: 뭐라고 했어?
+128. MILES: What did you tell them?
+    마일스: 뭐라고 했어?
 
 129. TOMMY: That I fix microphones. Which I do, on a good day.
     토미: 난 마이크 고치는 사람이라고. 운 좋은 날엔 진짜로 고치지.
@@ -456,11 +456,11 @@
 130. FRANK: If they're asking, they're building something. Get some sleep. Tomorrow may be loud.
     프랭크: 그쪽이 묻고 다닌다면 뭔가 만들고 있는 거야. 눈 좀 붙여. 내일은 시끄러울지 몰라.
 
-131. MAYA: Jamal, one thing. That was a good report.
-    마야: 자말, 하나만. 보고 좋았어.
+131. MILES: Jamal, one thing. That was a good report.
+    마일스: 자말, 하나만. 보고 좋았어.
 
 132. JAMAL: The first one or the second one?
     자말: 첫 번째요, 두 번째요?
 
-133. MAYA: Don't push it. Go buy a second pan.
-    마야: 욕심내지 마. 가서 냄비 하나 더 사.
+133. MILES: Don't push it. Go buy a second pan.
+    마일스: 욕심내지 마. 가서 냄비 하나 더 사.

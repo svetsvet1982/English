@@ -7,7 +7,7 @@
 @skill 작별 대화
 @daily 이사 업체 방문 견적 상담, 기부 물품 수거 예약 전화
 @level C1
-@summary (5월 17일 월요일) 캐럴 앤이 퇴직 합의를 받고 5월 28일 은퇴하겠다고 알린다. 마야는 붙잡으려다 실패하고, 구체적인 한 가지와 그것이 바꾼 것을 말하며 문을 열어 두는 작별을 배운다. 프랭크 책상 위의 퇴직 패키지는 아직 서명되지 않은 채다.
+@summary (5월 17일 월요일) 캐럴 앤이 퇴직 합의를 받고 5월 28일 은퇴하겠다고 알린다. 마일스는 붙잡으려다 실패하고, 구체적인 한 가지와 그것이 바꾼 것을 말하며 문을 열어 두는 작별을 배운다. 프랭크 책상 위의 퇴직 패키지는 아직 서명되지 않은 채다.
 @expressions
 - [C1][일상] I've made my peace with it. — 마음의 정리가 끝났어.
 - [C1][반박] Don't talk me out of it. — 날 말려서 돌려세우려 하지 마.
@@ -55,12 +55,12 @@
 009. MARCUS: Well. I haven't made mine. Excuse me, I have a voice to rest.
     마커스: 흠. 난 안 끝났어. 실례, 목을 좀 쉬어야 해서.
 
-010. CAROL ANN: He'll be back for the chocolate one. Maya, you haven't said anything.
-    캐럴 앤: 초콜릿 도넛 가지러 돌아올 거다. 마야, 넌 아무 말이 없구나.
+010. CAROL ANN: He'll be back for the chocolate one. Miles, you haven't said anything.
+    캐럴 앤: 초콜릿 도넛 가지러 돌아올 거다. 마일스, 넌 아무 말이 없구나.
 
 
-011. MAYA: I'm fine. I mean, congratulations. Excuse me a second.
-    마야: 괜찮아요. 그러니까, 축하드려요. 잠깐만요.
+011. MILES: I'm fine. I mean, congratulations. Excuse me a second.
+    마일스: 괜찮아요. 그러니까, 축하드려요. 잠깐만요.
 
 012. JOANNE: Carol Ann. Come here. You could have called me on Friday.
     조앤: 캐럴 앤. 이리 와. 금요일에 전화할 수도 있었잖아.
@@ -75,8 +75,8 @@
     데니즈: 주 의회 출입은 누가 맡아요? 파티에서 안 물으려고 지금 물어요.
 
 
-016. CAROL ANN: Jamal takes Tuesdays and Maya takes the rest. Nobody gets my parking spot. It has a drain.
-    캐럴 앤: 자말이 화요일, 나머지는 마야. 내 주차 자리는 아무도 갖지 마. 배수구가 있어.
+016. CAROL ANN: Jamal takes Tuesdays and Miles takes the rest. Nobody gets my parking spot. It has a drain.
+    캐럴 앤: 자말이 화요일, 나머지는 마일스. 내 주차 자리는 아무도 갖지 마. 배수구가 있어.
 
 017. JOANNE: She's left the building emotionally. Physically, she's getting more coffee.
     조앤: 마음은 벌써 퇴근하셨네. 몸은 커피 가지러 가시고.
@@ -88,32 +88,32 @@
     캐럴 앤: 멀쩡한 도넛을 두고 갔더구나. 너답지 않게.
 
 
-019. MAYA: You can't go now. We don't even have a contract yet. If you wait until fall, things will be calmer.
-    마야: 지금 가시면 안 돼요. 아직 협약도 없잖아요. 가을까지 기다리면 좀 잠잠해질 거예요.
+019. MILES: You can't go now. We don't even have a contract yet. If you wait until fall, things will be calmer.
+    마일스: 지금 가시면 안 돼요. 아직 협약도 없잖아요. 가을까지 기다리면 좀 잠잠해질 거예요.
 
 020. CAROL ANN: Things have been about to get calmer for forty years. I quit waiting for it around year six.
     캐럴 앤: 40년 내내 곧 잠잠해질 참이었어. 6년 차쯤에 기다리길 관뒀지.
 
-021. MAYA: But who's going to read my scripts out loud? Who tells me when I'm hiding behind a number?
-    마야: 그럼 제 원고는 누가 소리 내 읽어 줘요? 제가 숫자 뒤에 숨으면 누가 말해 줘요?
+021. MILES: But who's going to read my scripts out loud? Who tells me when I'm hiding behind a number?
+    마일스: 그럼 제 원고는 누가 소리 내 읽어 줘요? 제가 숫자 뒤에 숨으면 누가 말해 줘요?
 
 022. CAROL ANN: Denise. Joanne. Your own two ears.
     캐럴 앤: 데니즈. 조앤. 네 두 귀.
 
-023. MAYA: It's not the same. And honestly, they're not going to fill your job. Did you think about that?
-    마야: 같지 않아요. 그리고 솔직히 선배 자리는 충원 안 할 거래요. 그건 생각해 보셨어요?
+023. MILES: It's not the same. And honestly, they're not going to fill your job. Did you think about that?
+    마일스: 같지 않아요. 그리고 솔직히 선배 자리는 충원 안 할 거래요. 그건 생각해 보셨어요?
 
 024. CAROL ANN: I thought about it for three weeks, mostly at four in the morning. Don't talk me out of it.
     캐럴 앤: 3주 동안 생각했다. 주로 새벽 4시에. 날 말려서 돌려세우려 하지 마.
 
-025. MAYA: But if you just asked Grant, he might make it part-time. I could bring it up at the table.
-    마야: 그랜트한테 물어보기만 하면 시간제로 해 줄지도 몰라요. 제가 교섭에서 꺼낼 수 있어요.
+025. MILES: But if you just asked Grant, he might make it part-time. I could bring it up at the table.
+    마일스: 그랜트한테 물어보기만 하면 시간제로 해 줄지도 몰라요. 제가 교섭에서 꺼낼 수 있어요.
 
 026. CAROL ANN: I did ask myself about part-time. Part-time me is full-time me with a smaller check.
     캐럴 앤: 시간제는 나한테 물어봤다. 시간제인 나는 급여만 줄어든 전일제인 나야.
 
-027. MAYA: I'm only saying the timing is bad for everybody.
-    마야: 그냥 시점이 모두에게 안 좋다는 말이에요.
+027. MILES: I'm only saying the timing is bad for everybody.
+    마일스: 그냥 시점이 모두에게 안 좋다는 말이에요.
 
 028. CAROL ANN: For everybody. Mm-hm. Come find me when it's about something else, honey.
     캐럴 앤: 모두에게라. 음. 다른 얘기가 하고 싶어지면 찾아오렴, 얘야.
@@ -124,38 +124,38 @@
 029. MIRIAM: You have the face of someone who just argued with a retirement.
     미리엄: 은퇴랑 말싸움하고 온 사람 얼굴이네.
 
-030. MAYA: I told her the timing was bad. I used the union. I used her own job against her.
-    마야: 시점이 안 좋다고 했어요. 조합을 끌어들였어요. 선배 자리까지 들이댔고요.
+030. MILES: I told her the timing was bad. I used the union. I used her own job against her.
+    마일스: 시점이 안 좋다고 했어요. 조합을 끌어들였어요. 선배 자리까지 들이댔고요.
 
 031. MIRIAM: I did that once to a bureau driver who was retiring. I explained to him how inconvenient it was.
     미리엄: 나도 은퇴하는 지국 운전기사한테 그런 적 있어. 그게 얼마나 곤란한 일인지 설명해 줬지.
 
-032. MAYA: What did he say?
-    마야: 뭐라고 하시던가요?
+032. MILES: What did he say?
+    마일스: 뭐라고 하시던가요?
 
 033. MIRIAM: Nothing. He shook my hand and left, and that's how it ended. So now I do three things.
     미리엄: 아무 말도. 악수하고 갔고, 그게 끝이었어. 그래서 이젠 세 가지를 해.
 
-034. MAYA: I'm writing this down.
-    마야: 받아 적을게요.
+034. MILES: I'm writing this down.
+    마일스: 받아 적을게요.
 
 035. MIRIAM: Name one specific thing they did. Say what it changed. Leave a door open, a real one, with a day on it if you can.
     미리엄: 그 사람이 한 구체적인 일 하나를 말해. 그게 뭘 바꿨는지 말해. 문을 열어 둬, 진짜 문으로, 되면 날짜까지 붙여서.
 
-036. MAYA: And if I start crying in the middle?
-    마야: 중간에 울음이 나면요?
+036. MILES: And if I start crying in the middle?
+    마일스: 중간에 울음이 나면요?
 
 037. MIRIAM: Cry. Just don't make them take care of you. It's their leaving, not yours.
     미리엄: 울어. 다만 그 사람이 널 돌보게 만들진 마. 떠나는 건 그 사람이지 네가 아니야.
 
-038. MAYA: And if she says she doesn't want a door left open?
-    마야: 문 열어 두는 게 싫다고 하시면요?
+038. MILES: And if she says she doesn't want a door left open?
+    마일스: 문 열어 두는 게 싫다고 하시면요?
 
 039. MIRIAM: Then you leave it unlocked and don't stand in it.
     미리엄: 그럼 잠그지만 말고 문간에 서 있지는 마.
 
-040. MAYA: She's got a moving company coming at four. She asked if I'd sit in.
-    마야: 4시에 이삿짐 업체가 온대요. 같이 있어 달라고 하셨어요.
+040. MILES: She's got a moving company coming at four. She asked if I'd sit in.
+    마일스: 4시에 이삿짐 업체가 온대요. 같이 있어 달라고 하셨어요.
 
 041. MIRIAM: Then go. People say the important things between the boxes.
     미리엄: 그럼 가. 중요한 말은 상자들 사이에서 나오는 법이야.
@@ -180,20 +180,20 @@
 046. MOVER: With the books, I'm guessing three movers, one truck, most of a day. Roughly eighteen hundred, before packing.
     이삿짐 직원: 책까지 치면 인부 셋, 트럭 한 대, 거의 하루로 봅니다. 포장 전 금액으로 대략 1,800달러요.
 
-047. MAYA: Is that a not-to-exceed estimate? Or can it go up on the day?
-    마야: 그거 상한 보장 견적인가요? 아니면 당일에 올라갈 수도 있나요?
+047. MILES: Is that a not-to-exceed estimate? Or can it go up on the day?
+    마일스: 그거 상한 보장 견적인가요? 아니면 당일에 올라갈 수도 있나요?
 
 048. MOVER: What I just said is a ballpark. The written one is not-to-exceed: if it takes less, you pay less; if it takes longer, you don't pay more.
     이삿짐 직원: 방금 건 대략치고요. 서면 견적은 상한 보장이에요. 덜 걸리면 덜 내시고, 더 걸려도 더 안 내세요.
 
-049. MAYA: Unless what?
-    마야: 예외는요?
+049. MILES: Unless what?
+    마일스: 예외는요?
 
 050. MOVER: Unless you add things. A surprise garage is the classic.
     이삿짐 직원: 짐이 추가되면요. 갑자기 나타나는 차고 짐이 대표적이죠.
 
-051. MAYA: Got it. No surprises.
-    마야: 알겠어요. 깜짝 짐은 없는 걸로.
+051. MILES: Got it. No surprises.
+    마일스: 알겠어요. 깜짝 짐은 없는 걸로.
 
 052. MOVER: And the books. How many boxes of those are we talking about?
     이삿짐 직원: 그리고 책 말인데요. 몇 상자 정도 될까요?
@@ -204,14 +204,14 @@
 054. MOVER: Use small boxes for books. A big one full of hardcovers is how my guys get hurt.
     이삿짐 직원: 책은 작은 상자에 담으세요. 양장본으로 꽉 찬 큰 상자 때문에 저희 직원들이 다쳐요.
 
-055. MAYA: Do you do the packing, or do we?
-    마야: 포장은 그쪽에서 해요, 저희가 해요?
+055. MILES: Do you do the packing, or do we?
+    마일스: 포장은 그쪽에서 해요, 저희가 해요?
 
 056. MOVER: Either. If you pack, we can't cover what breaks inside your box unless the outside's damaged.
     이삿짐 직원: 둘 다 돼요. 직접 포장하시면 겉이 망가지지 않는 한 상자 안에서 깨진 건 보장 못 해요.
 
-057. MAYA: Then we'll pack the books, and you pack anything glass.
-    마야: 그럼 책은 저희가, 유리는 그쪽에서 포장해 주세요.
+057. MILES: Then we'll pack the books, and you pack anything glass.
+    마일스: 그럼 책은 저희가, 유리는 그쪽에서 포장해 주세요.
 
 058. CAROL ANN: I don't have a surprise garage. I have a garage that surprises me. And what's covered if something breaks?
     캐럴 앤: 갑자기 나타나는 차고는 없어요. 날 놀라게 하는 차고는 있지만. 그리고 뭔가 깨지면 뭐가 보장되나요?
@@ -269,39 +269,39 @@
 
 > (상자 위에 낡은 스톱워치가 놓여 있다. 두 사람이 현관 계단에 나란히 앉는다.)
 
-074. MAYA: This morning I made that about me. I'm sorry. Can I tell you one thing you did?
-    마야: 오늘 아침엔 제 얘기로 만들어 버렸어요. 죄송해요. 선배가 해 준 일 하나만 말해도 돼요?
+074. MILES: This morning I made that about me. I'm sorry. Can I tell you one thing you did?
+    마일스: 오늘 아침엔 제 얘기로 만들어 버렸어요. 죄송해요. 선배가 해 준 일 하나만 말해도 돼요?
 
 075. CAROL ANN: One. I'm old, and it's getting chilly.
     캐럴 앤: 하나만. 난 늙었고 날이 쌀쌀해져.
 
-076. MAYA: The night I wanted to hide after the bad script, you made me read it out loud, as if someone were packing a lunch.
-    마야: 원고를 망치고 숨고 싶던 밤에, 선배가 소리 내 읽게 했잖아요. 누가 도시락 싸면서 듣는 것처럼.
+076. MILES: The night I wanted to hide after the bad script, you made me read it out loud, as if someone were packing a lunch.
+    마일스: 원고를 망치고 숨고 싶던 밤에, 선배가 소리 내 읽게 했잖아요. 누가 도시락 싸면서 듣는 것처럼.
 
 077. CAROL ANN: I remember. You read it like a tax form.
     캐럴 앤: 기억한다. 세금 신고서처럼 읽더구나.
 
-078. MAYA: I did. And now I hear that person every time I write. I wouldn't be who I am here without you.
-    마야: 그랬어요. 지금도 쓸 때마다 그 사람 소리가 들려요. 선배 없었으면 여기서의 저는 없었어요.
+078. MILES: I did. And now I hear that person every time I write. I wouldn't be who I am here without you.
+    마일스: 그랬어요. 지금도 쓸 때마다 그 사람 소리가 들려요. 선배 없었으면 여기서의 저는 없었어요.
 
 079. CAROL ANN: Well. That one I'll keep.
     캐럴 앤: 그래. 그건 간직하마.
 
-080. MAYA: And I'd like Saturdays. The first Saturday of the month, lunch, I drive. Let's not make this goodbye the last one.
-    마야: 그리고 토요일을 주세요. 매달 첫 토요일 점심, 운전은 제가 해요. 이번 작별을 마지막으로 만들지 말아요.
+080. MILES: And I'd like Saturdays. The first Saturday of the month, lunch, I drive. Let's not make this goodbye the last one.
+    마일스: 그리고 토요일을 주세요. 매달 첫 토요일 점심, 운전은 제가 해요. 이번 작별을 마지막으로 만들지 말아요.
 
 081. CAROL ANN: In that hatchback? All right. But I'm not reading your scripts over the soup.
     캐럴 앤: 그 해치백으로? 좋아. 하지만 수프 먹으면서 네 원고는 안 읽는다.
 
-082. MAYA: One page.
-    마야: 한 장만요.
+082. MILES: One page.
+    마일스: 한 장만요.
 
 083. CAROL ANN: Half a page. Here, take this. It's run slow since the day I got it, which taught me to finish early.
     캐럴 앤: 반 장. 자, 이거 가져. 받은 날부터 느리게 가는 물건인데, 덕분에 일찍 끝내는 법을 배웠지.
 
 
-084. MAYA: Your stopwatch? What about all those notebooks?
-    마야: 선배 스톱워치요? 저 수첩들은 다 어쩌고요?
+084. MILES: Your stopwatch? What about all those notebooks?
+    마일스: 선배 스톱워치요? 저 수첩들은 다 어쩌고요?
 
 
 085. CAROL ANN: Anything a lawyer might need goes to a lawyer. The rest is promises in bad handwriting, and it gets shredded.
@@ -418,53 +418,53 @@
 
 ## Scene 10 — 아직 서명 전 (국장실, 늦은 밤)
 
-118. MAYA: She looked happy going down the stairs. You've earned the right to sleep in, she said. Was that about you?
-    마야: 계단 내려가는 선배 얼굴이 밝던데요. "늦잠 잘 자격은 충분해"라고 하셨어요. 프랭크 얘기였죠?
+118. MILES: She looked happy going down the stairs. You've earned the right to sleep in, she said. Was that about you?
+    마일스: 계단 내려가는 선배 얼굴이 밝던데요. "늦잠 잘 자격은 충분해"라고 하셨어요. 프랭크 얘기였죠?
 
 119. FRANK: She was advising me. Freely, as usual.
     프랭크: 나한테 조언하더군. 늘 그렇듯 공짜로.
 
-120. MAYA: Is the offer still on your desk?
-    마야: 제안서는 아직 책상에 있어요?
+120. MILES: Is the offer still on your desk?
+    마일스: 제안서는 아직 책상에 있어요?
 
 121. FRANK: Under the coffee. I have until the end of the month. My brother says take it and buy a boat.
     프랭크: 커피 밑에. 이달 말까지 시간이 있어. 내 동생은 받고 배를 사래.
 
-122. MAYA: I'm not going to push you either way. I did that on Monday, and it went badly.
-    마야: 어느 쪽으로도 떠밀지 않을게요. 월요일에 해 봤는데 잘 안됐거든요.
+122. MILES: I'm not going to push you either way. I did that on Monday, and it went badly.
+    마일스: 어느 쪽으로도 떠밀지 않을게요. 월요일에 해 봤는데 잘 안됐거든요.
 
 123. FRANK: So I heard. You're not even going to mention the newsroom?
     프랭크: 들었어. 뉴스룸 얘기는 꺼내지도 않을 거야?
 
-124. MAYA: You know where it is. I'd just like to hear about it from you, whichever it is, before the memo.
-    마야: 어딘지 아시잖아요. 어느 쪽이든 메모가 돌기 전에 프랭크한테 직접 듣고 싶을 뿐이에요.
+124. MILES: You know where it is. I'd just like to hear about it from you, whichever it is, before the memo.
+    마일스: 어딘지 아시잖아요. 어느 쪽이든 메모가 돌기 전에 프랭크한테 직접 듣고 싶을 뿐이에요.
 
 125. FRANK: That's fair. You've earned that much.
     프랭크: 그건 공정하군. 그 정도는 네 몫이지.
 
-126. MAYA: And if it's goodbye, I've got one thing you did. I'm saving it.
-    마야: 그리고 작별이 된다면, 프랭크가 해 주신 일 하나를 골라 뒀어요. 아껴 두는 중이에요.
+126. MILES: And if it's goodbye, I've got one thing you did. I'm saving it.
+    마일스: 그리고 작별이 된다면, 프랭크가 해 주신 일 하나를 골라 뒀어요. 아껴 두는 중이에요.
 
-127. FRANK: Don't. Now I'll have to sit here wondering which one. Go home, Maya.
-    프랭크: 그러지 마. 이제 여기 앉아 뭘지 궁금해해야 하잖아. 집에 가, 마야.
+127. FRANK: Don't. Now I'll have to sit here wondering which one. Go home, Miles.
+    프랭크: 그러지 마. 이제 여기 앉아 뭘지 궁금해해야 하잖아. 집에 가, 마일스.
 
-128. MAYA: Anticipation's good for you. Are you eating anything besides that coffee?
-    마야: 기다림은 몸에 좋아요. 커피 말고 뭐 좀 드셨어요?
+128. MILES: Anticipation's good for you. Are you eating anything besides that coffee?
+    마일스: 기다림은 몸에 좋아요. 커피 말고 뭐 좀 드셨어요?
 
 129. FRANK: Crackers. Don't mediate my dinner.
     프랭크: 크래커. 내 저녁까지 중재하지 마.
 
-130. MAYA: No mediating. There's half a box of donuts left. I'm putting it on your envelope.
-    마야: 중재 안 해요. 도넛이 반 상자 남았어요. 봉투 위에 올려 둘게요.
+130. MILES: No mediating. There's half a box of donuts left. I'm putting it on your envelope.
+    마일스: 중재 안 해요. 도넛이 반 상자 남았어요. 봉투 위에 올려 둘게요.
 
 131. FRANK: Chocolate?
     프랭크: 초콜릿 맛이냐?
 
-132. MAYA: Marcus got to it first.
-    마야: 마커스가 먼저 가져갔어요.
+132. MILES: Marcus got to it first.
+    마일스: 마커스가 먼저 가져갔어요.
 
 133. FRANK: Then there's nothing left for me here.
     프랭크: 그럼 여긴 내게 남은 게 없군.
 
-134. MAYA: There's a plain one. Sleep on it.
-    마야: 플레인이 하나 있어요. 자고 나서 생각하세요.
+134. MILES: There's a plain one. Sleep on it.
+    마일스: 플레인이 하나 있어요. 자고 나서 생각하세요.

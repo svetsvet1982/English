@@ -7,7 +7,7 @@
 @skill 압박 속에서 원칙 지키며 광고주 설득하기
 @daily 가구 매장에서 식탁 사기, 배송 일정 잡고 바꾸기
 @level C1
-@summary (2027년 2월 초) 시 예산안 보도 하나를 두고 LVN 성향 계정들과 PCNU 성향 계정들이 정반대 이유로 랜턴의 광고주 불매를 압박한다. 버니의 첫 설득은 원칙을 슬쩍 내주며 꼬이지만, 마야와 버니는 팔 수 없는 것과 내줄 수 있는 것을 나눠 다시 말한다. 한편 자말은 마침내 식탁을 산다.
+@summary (2027년 2월 초) 시 예산안 보도 하나를 두고 LVN 성향 계정들과 PCNU 성향 계정들이 정반대 이유로 랜턴의 광고주 불매를 압박한다. 버니의 첫 설득은 원칙을 슬쩍 내주며 꼬이지만, 마일스와 버니는 팔 수 없는 것과 내줄 수 있는 것을 나눠 다시 말한다. 한편 자말은 마침내 식탁을 산다.
 @expressions
 - [B2][항의] We're being squeezed from both sides. — 우린 양쪽에서 쥐어짜이고 있어요.
 - [C1][협상] I understand why you're nervous. — 불안해하시는 이유는 이해해요.
@@ -31,8 +31,8 @@
 001. TOMMY: How was your weekend? Please say something boring. I need boring.
     토미: 주말 어땠어요? 제발 지루한 얘기 해 줘요. 지루한 게 필요해.
 
-002. MAYA: Dana and I defrosted the freezer. We found soup from October.
-    마야: 데이나랑 냉동실 성에를 제거했어요. 10월에 만든 수프가 나왔어요.
+002. MILES: Dana and I defrosted the freezer. We found soup from October.
+    마일스: 데이나랑 냉동실 성에를 제거했어요. 10월에 만든 수프가 나왔어요.
 
 003. TOMMY: Beautiful. Thank you. Now turn around and look at Jamal's face.
     토미: 아름답다. 고마워요. 이제 뒤돌아서 자말 얼굴 좀 봐요.
@@ -40,14 +40,14 @@
 004. JAMAL: So, the budget piece from Friday. It's blowing up, and not in the fun way.
     자말: 그, 금요일 예산안 보도요. 터지고 있어요. 재밌는 쪽 말고요.
 
-005. MAYA: My budget piece? Three minutes on the mayor's plan? It had a library schedule in it.
-    마야: 내 예산안 보도? 시장 예산안 3분짜리? 도서관 운영 시간표까지 들어간 건데?
+005. MILES: My budget piece? Three minutes on the mayor's plan? It had a library schedule in it.
+    마일스: 내 예산안 보도? 시장 예산안 3분짜리? 도서관 운영 시간표까지 들어간 건데?
 
 006. JAMAL: Accounts around the Lakefront Voters Network say you trashed the plan. They've posted our sponsor list and told people to stop buying.
     자말: LVN 쪽 계정들은 선배가 예산안을 깎아내렸대요. 우리 후원사 목록을 올리고 불매하라고 했어요.
 
-007. MAYA: And Neighbors United? Don't tell me they're defending us.
-    마야: PCNU 쪽은? 설마 우리를 감싸 주고 있다는 건 아니지?
+007. MILES: And Neighbors United? Don't tell me they're defending us.
+    마일스: PCNU 쪽은? 설마 우리를 감싸 주고 있다는 건 아니지?
 
 008. JAMAL: Their accounts say you sold the plan. Same list, same sponsors, opposite reason.
     자말: 그쪽 계정들은 선배가 예산안을 홍보해 줬대요. 같은 목록, 같은 후원사, 정반대 이유로요.
@@ -61,8 +61,8 @@
 011. JAMAL: Northfield Fuels has had forty messages. Harbor Point Lending, sixty. Somebody photographed their front door.
     자말: 노스필드 퓨얼스에 메시지가 40개, 하버 포인트 렌딩에 60개 갔어요. 누가 거기 출입문 사진까지 찍었고요.
 
-012. MAYA: Did we get anything wrong? Tell me now, before I start feeling noble.
-    마야: 우리가 틀린 게 있어? 내가 의로운 기분 들기 전에 지금 말해 줘.
+012. MILES: Did we get anything wrong? Tell me now, before I start feeling noble.
+    마일스: 우리가 틀린 게 있어? 내가 의로운 기분 들기 전에 지금 말해 줘.
 
 ## Scene 2 — 편집회의 (회의실, 8시)
 
@@ -72,8 +72,8 @@
 014. FRANK: Which sentence?
     프랭크: 어느 문장?
 
-015. MAYA: "The plan freezes the property tax rate and cuts branch library hours by a fifth."
-    마야: "이 예산안은 재산세율을 동결하고 분관 도서관 운영 시간을 5분의 1 줄입니다."
+015. MILES: "The plan freezes the property tax rate and cuts branch library hours by a fifth."
+    마일스: "이 예산안은 재산세율을 동결하고 분관 도서관 운영 시간을 5분의 1 줄입니다."
 
 016. MARCUS: And each side would've liked a different half left out.
     마커스: 그리고 양쪽 다 서로 다른 반쪽이 빠지길 바랐겠지.
@@ -107,39 +107,39 @@
 
 ## Scene 3 — 원칙 네 개 (탕비실)
 
-026. MAYA: Bernie's calling Meg Adler at ten. Frank, what does he even say to her?
-    마야: 버니가 10시에 메그 애들러한테 전화한대요. 프랭크, 도대체 무슨 말을 해야 해요?
+026. MILES: Bernie's calling Meg Adler at ten. Frank, what does he even say to her?
+    마일스: 버니가 10시에 메그 애들러한테 전화한대요. 프랭크, 도대체 무슨 말을 해야 해요?
 
 027. FRANK: Four things, in order. Start with their problem, not our virtue. She's got strangers photographing her door.
     프랭크: 네 가지, 순서대로. 우리의 고결함 말고 상대의 문제부터. 그 사람은 지금 낯선 이들이 문 앞 사진을 찍는 상황이야.
 
-028. MAYA: So, "I understand why you're nervous." And then?
-    마야: 그럼 "불안해하시는 이유는 이해해요." 그다음은요?
+028. MILES: So, "I understand why you're nervous." And then?
+    마일스: 그럼 "불안해하시는 이유는 이해해요." 그다음은요?
 
 029. FRANK: Name what isn't for sale, early and once. What we report, when we report it, who reports it.
     프랭크: 팔 수 없는 걸 일찍, 한 번 분명히 말해. 뭘 보도하는지, 언제 보도하는지, 누가 보도하는지.
 
-030. MAYA: That's three things.
-    마야: 그건 세 개인데요.
+030. MILES: That's three things.
+    마일스: 그건 세 개인데요.
 
 031. FRANK: It's one thing with three doors. Third, show how we work. Let them hear the piece and see the source.
     프랭크: 문이 세 개인 한 가지야. 셋째, 우리가 일하는 방식을 보여 줘. 방송분을 듣고 근거를 보게 해.
 
-032. MAYA: And fourth?
-    마야: 넷째는요?
+032. MILES: And fourth?
+    마일스: 넷째는요?
 
 033. FRANK: Offer something that's actually yours to give. Where their spot runs, how long they pause, a straight answer. Then ask.
     프랭크: 실제로 줄 수 있는 걸 내놔. 광고가 어디에 나갈지, 얼마나 쉴지, 솔직한 답. 그리고 물어.
 
-034. MAYA: Worry, limit, proof, offer. You should put that on a mug.
-    마야: 걱정, 한계선, 증거, 제안. 머그잔에 새기셔야겠어요.
+034. MILES: Worry, limit, proof, offer. You should put that on a mug.
+    마일스: 걱정, 한계선, 증거, 제안. 머그잔에 새기셔야겠어요.
 
 035. FRANK: I did. Somebody stole it in 2019.
     프랭크: 새겼었지. 2019년에 누가 훔쳐 갔어.
 
 ## Scene 4 — 첫 번째 통화 (버니의 사무실, 10시)
 
-> (스피커폰. 마야는 기사 관련 질문에 대비해 구석에 앉아 있다.)
+> (스피커폰. 마일스는 기사 관련 질문에 대비해 구석에 앉아 있다.)
 
 036. BERNIE: Meg! My favorite lender. I hear you've had a lively morning. Don't worry, it's just noise. These things blow over.
     버니: 메그! 내가 제일 좋아하는 대출 담당자. 아침이 활기찼다며. 걱정 마, 그냥 소음이야. 금방 지나가.
@@ -159,26 +159,26 @@
 041. MEG: Send me something by Wednesday, then. If I like it, we stay. If I don't, we're out.
     메그: 그럼 수요일까지 뭔가 보내 줘요. 마음에 들면 남고, 아니면 빠질게요.
 
-> (통화가 끝난다. 버니가 마야를 본다.)
+> (통화가 끝난다. 버니가 마일스를 본다.)
 
 042. BERNIE: That went all right. Didn't it? She didn't hang up.
     버니: 괜찮게 됐지? 안 그래? 끊어 버리진 않았잖아.
 
-043. MAYA: Bernie, you just promised her a story. She's going to read the next one as her receipt.
-    마야: 버니, 방금 기사를 약속하셨어요. 그분은 다음 보도를 영수증으로 읽을 거예요.
+043. MILES: Bernie, you just promised her a story. She's going to read the next one as her receipt.
+    마일스: 버니, 방금 기사를 약속하셨어요. 그분은 다음 보도를 영수증으로 읽을 거예요.
 
 044. BERNIE: I said I'd see what we could do.
     버니: 뭘 할 수 있는지 보겠다고 했지.
 
-045. MAYA: To a sponsor, that sounds like yes. And you called it noise before she'd told you what happened.
-    마야: 후원사 귀엔 '네'로 들려요. 게다가 무슨 일이 있었는지 듣기도 전에 소음이라고 하셨고요.
+045. MILES: To a sponsor, that sounds like yes. And you called it noise before she'd told you what happened.
+    마일스: 후원사 귀엔 '네'로 들려요. 게다가 무슨 일이 있었는지 듣기도 전에 소음이라고 하셨고요.
 
 046. BERNIE: Thirty years of selling airtime, and my hands still want to give away the store.
     버니: 광고 시간 판 지 30년인데, 손은 아직도 가게를 통째로 내주려 드는군.
 
 ## Scene 5 — 점심시간의 식탁 (가구 매장)
 
-> (자말이 마야를 끌고 왔다. 상자 위 식사를 끝낼 때가 됐다.)
+> (자말이 마일스를 끌고 왔다. 상자 위 식사를 끝낼 때가 됐다.)
 
 047. SALESPERSON: Looking for anything in particular today?
     판매원: 오늘 특별히 찾으시는 게 있나요?
@@ -189,8 +189,8 @@
 049. SALESPERSON: The drop-leaf one is one eighty-nine. It folds out on both sides.
     판매원: 저 접이식 식탁이 189달러예요. 양옆이 펼쳐집니다.
 
-050. MAYA: Is it in stock, or is it a special order?
-    마야: 재고가 있나요, 아니면 주문 제작인가요?
+050. MILES: Is it in stock, or is it a special order?
+    마일스: 재고가 있나요, 아니면 주문 제작인가요?
 
 051. SALESPERSON: In stock in oak. Black would be a special order, about five weeks.
     판매원: 참나무색은 재고가 있고요. 검은색은 주문 제작이라 5주 정도 걸려요.
@@ -204,8 +204,8 @@
 054. JAMAL: That's almost half a table. I'll skip the assembly. I have a butter knife and confidence.
     자말: 거의 식탁 반값이네. 조립은 뺄게요. 저한텐 버터나이프와 자신감이 있어요.
 
-055. MAYA: You have one of those. Could you deliver it on Saturday?
-    마야: 둘 중 하나만 있지. 토요일에 배달해 주실 수 있어요?
+055. MILES: You have one of those. Could you deliver it on Saturday?
+    마일스: 둘 중 하나만 있지. 토요일에 배달해 주실 수 있어요?
 
 056. SALESPERSON: Saturday's open. You'll get a text the night before.
     판매원: 토요일 가능합니다. 전날 밤에 문자가 갈 거예요.
@@ -221,42 +221,42 @@
 
 ## Scene 6 — 노스필드 (회의실, 3시)
 
-> (릭 손더스가 직접 찾아왔다. 버니가 마야를 소개한다.)
+> (릭 손더스가 직접 찾아왔다. 버니가 마일스를 소개한다.)
 
-060. BERNIE: Rick, you've had lunch with Maya. She'll explain how the piece was made. What she covers isn't on the table.
-    버니: 릭, 마야랑은 점심 먹어 봤지. 기사를 어떻게 만들었는지 설명해 줄 거야. 뭘 취재하느냐는 협상 대상이 아니고.
+060. BERNIE: Rick, you've had lunch with Miles. She'll explain how the piece was made. What she covers isn't on the table.
+    버니: 릭, 마일스랑은 점심 먹어 봤지. 기사를 어떻게 만들었는지 설명해 줄 거야. 뭘 취재하느냐는 협상 대상이 아니고.
 
 061. RICK: I thought we were square after lunch. Now my station managers are getting called names, and you did a hit job on the budget.
-    릭: 점심 먹고 얘기 끝난 줄 알았는데요. 이젠 우리 지점장들이 욕을 먹고, 마야 씨는 예산안을 작정하고 깠더군요.
+    릭: 점심 먹고 얘기 끝난 줄 알았는데요. 이젠 우리 지점장들이 욕을 먹고, 마일스 씨는 예산안을 작정하고 깠더군요.
 
-062. MAYA: Who told you it was a hit job? Have you actually heard it, or just the clip with my name on it?
-    마야: 작정하고 깠다고 누가 그래요? 실제로 들어는 보셨어요, 아니면 제 이름 붙은 잘린 것만 보셨어요?
+062. MILES: Who told you it was a hit job? Have you actually heard it, or just the clip with my name on it?
+    마일스: 작정하고 깠다고 누가 그래요? 실제로 들어는 보셨어요, 아니면 제 이름 붙은 잘린 것만 보셨어요?
 
 063. RICK: I came here to be called a fool?
     릭: 내가 바보 소리 들으러 온 겁니까?
 
-064. MAYA: No. I shouldn't have put it that way. Can I start again? I understand why you're nervous. Your people are the ones standing there.
-    마야: 아니에요. 그런 식으로 말하지 말았어야 했어요. 다시 해도 될까요? 불안해하시는 이유는 이해해요. 거기 서 있는 건 직원분들이니까요.
+064. MILES: No. I shouldn't have put it that way. Can I start again? I understand why you're nervous. Your people are the ones standing there.
+    마일스: 아니에요. 그런 식으로 말하지 말았어야 했어요. 다시 해도 될까요? 불안해하시는 이유는 이해해요. 거기 서 있는 건 직원분들이니까요.
 
 065. RICK: Darn right they are. Kids making twelve dollars an hour.
     릭: 그렇다마다요. 시급 12달러 받는 애들이에요.
 
-066. MAYA: With respect, that's not what we reported. Why don't you hear the segment before you decide? It's three minutes.
-    마야: 실례지만, 저희가 보도한 건 그게 아니에요. 결정하시기 전에 방송분을 들어 보시면 어때요? 3분이에요.
+066. MILES: With respect, that's not what we reported. Why don't you hear the segment before you decide? It's three minutes.
+    마일스: 실례지만, 저희가 보도한 건 그게 아니에요. 결정하시기 전에 방송분을 들어 보시면 어때요? 3분이에요.
 
-> (마야가 노트북으로 방송분을 튼다. 릭은 팔짱을 낀 채 끝까지 듣는다.)
+> (마일스가 노트북으로 방송분을 튼다. 릭은 팔짱을 낀 채 끝까지 듣는다.)
 
 067. RICK: Huh. The tax freeze is right up top. They cut that out.
     릭: 허. 세금 동결이 맨 앞에 나오네. 그걸 잘라 냈군.
 
-068. MAYA: One side did. The other side cut the library hours. The draft budget's on page four and page seventeen.
-    마야: 한쪽은 그랬죠. 다른 쪽은 도서관 시간을 잘라 냈고요. 예산안 초안 4쪽과 17쪽에 있어요.
+068. MILES: One side did. The other side cut the library hours. The draft budget's on page four and page seventeen.
+    마일스: 한쪽은 그랬죠. 다른 쪽은 도서관 시간을 잘라 냈고요. 예산안 초안 4쪽과 17쪽에 있어요.
 
 069. RICK: All right, it's straight. Straight doesn't stop the phone calls. Couldn't you just skip the hearing?
     릭: 좋아요, 공정하네요. 공정하다고 전화가 멈추진 않아요. 청문회는 그냥 건너뛰면 안 됩니까?
 
-070. MAYA: That's not something we can trade. If we skip it for you, we'd have to skip the next one for whoever calls louder.
-    마야: 그건 거래할 수 있는 게 아닙니다. 사장님을 위해 건너뛰면, 다음번엔 더 크게 전화한 사람을 위해 건너뛰어야 해요.
+070. MILES: That's not something we can trade. If we skip it for you, we'd have to skip the next one for whoever calls louder.
+    마일스: 그건 거래할 수 있는 게 아닙니다. 사장님을 위해 건너뛰면, 다음번엔 더 크게 전화한 사람을 위해 건너뛰어야 해요.
 
 071. RICK: So what do I get?
     릭: 그럼 나는 뭘 얻죠?
@@ -273,16 +273,16 @@
 075. RICK: I can live with that. But if someone gets hurt at one of my stations, we're talking again.
     릭: 그건 받아들일 만하네. 하지만 우리 지점에서 누가 다치면 다시 얘기합시다.
 
-076. MAYA: If anyone threatens your staff, call the police first. Then call us, because that's a story too.
-    마야: 누가 직원분들을 위협하면 경찰에 먼저 전화하세요. 그다음에 저희한테요. 그것도 기사거든요.
+076. MILES: If anyone threatens your staff, call the police first. Then call us, because that's a story too.
+    마일스: 누가 직원분들을 위협하면 경찰에 먼저 전화하세요. 그다음에 저희한테요. 그것도 기사거든요.
 
 077. RICK: Police, then you. I can remember that order.
     릭: 경찰, 그다음 당신들. 그 순서는 외울 수 있겠네.
 
 ## Scene 7 — 두 번째 통화 (버니의 사무실, 4시 30분)
 
-078. MAYA: Are you going to send Meg anything on Wednesday?
-    마야: 수요일에 메그한테 뭔가 보내실 거예요?
+078. MILES: Are you going to send Meg anything on Wednesday?
+    마일스: 수요일에 메그한테 뭔가 보내실 거예요?
 
 079. BERNIE: I'm going to take it back today, before she builds a house on it. Stay there and kick me if I wobble.
     버니: 그 위에 집을 짓기 전에 오늘 거둬들일 거야. 거기 있다가 내가 흔들리면 걷어차.
@@ -327,8 +327,8 @@
 091. BERNIE: Two weeks of lost spots. Grant's going to read that as half a failure.
     버니: 광고 2주 치 손실이야. 그랜트는 절반의 실패로 읽겠지.
 
-092. MAYA: This morning she had a ransom note. Now she has a reason to come back.
-    마야: 아침에 그분 손에 있던 건 조건부 최후통첩이었어요. 지금은 돌아올 이유가 생겼고요.
+092. MILES: This morning she had a ransom note. Now she has a reason to come back.
+    마일스: 아침에 그분 손에 있던 건 조건부 최후통첩이었어요. 지금은 돌아올 이유가 생겼고요.
 
 ## Scene 8 — 배송 문제 (뉴스룸, 금요일 오후)
 
@@ -364,8 +364,8 @@
 102. JAMAL: Next Saturday, then. The box and I can manage one more week.
     자말: 그럼 다음 토요일로요. 상자랑 저는 일주일 더 버틸 수 있어요.
 
-103. MAYA: Listen to you. You asked for something, heard no, and got something else.
-    마야: 너 좀 봐. 요청하고, 거절당하고, 다른 걸 얻어 냈네.
+103. MILES: Listen to you. You asked for something, heard no, and got something else.
+    마일스: 너 좀 봐. 요청하고, 거절당하고, 다른 걸 얻어 냈네.
 
 104. JAMAL: I listened to Bernie through the wall. Don't tell him it's educational.
     자말: 벽 너머로 버니 통화를 들었거든요. 교육적이었다고는 말하지 마세요.
@@ -384,8 +384,8 @@
 108. MARCUS: No strings, then. One violin.
     마커스: 그럼 현악 합주는 빼고 바이올린 한 대.
 
-109. MAYA: What if we don't mention the camps? We say how the budget story was made and where to read the draft.
-    마야: 진영 얘기는 빼면 어때요? 예산 보도를 어떻게 만들었고 초안은 어디서 읽을 수 있는지를 말하는 거예요.
+109. MILES: What if we don't mention the camps? We say how the budget story was made and where to read the draft.
+    마일스: 진영 얘기는 빼면 어때요? 예산 보도를 어떻게 만들었고 초안은 어디서 읽을 수 있는지를 말하는 거예요.
 
 110. FRANK: Add who decides, and that sponsors don't. Thirty seconds. Marcus, no adjectives.
     프랭크: 누가 결정하는지, 후원사는 아니라는 것도 넣어. 30초. 마커스, 형용사 금지.
@@ -419,54 +419,54 @@
 119. GRANT: Daniel reads the second column first. You should know that going into the month.
     그랜트: 대니얼은 두 번째 칸부터 읽어요. 이번 달을 시작하면서 알고 계셔야 합니다.
 
-> (그랜트가 떠난다. 마야가 가방을 멘 채 문가에 있다.)
+> (그랜트가 떠난다. 마일스가 가방을 멘 채 문가에 있다.)
 
-120. MAYA: Did we win?
-    마야: 우리가 이긴 거예요?
+120. MILES: Did we win?
+    마일스: 우리가 이긴 거예요?
 
 121. FRANK: We kept what we couldn't sell and paid for it. Around here that counts.
     프랭크: 팔 수 없는 건 지켰고, 값은 치렀어. 여기선 그 정도면 쳐줘.
 
-122. MAYA: Rick quoted the piece at me for five minutes before he'd heard it. He'd only seen the clip.
-    마야: 릭은 방송을 듣기도 전에 5분 동안 그 기사를 따졌어요. 잘린 것만 본 거였는데.
+122. MILES: Rick quoted the piece at me for five minutes before he'd heard it. He'd only seen the clip.
+    마일스: 릭은 방송을 듣기도 전에 5분 동안 그 기사를 따졌어요. 잘린 것만 본 거였는데.
 
 123. FRANK: Most people who are angry at a story haven't. Most people who love it haven't either.
     프랭크: 기사에 화난 사람 대부분은 안 들었어. 좋아하는 사람 대부분도 마찬가지고.
 
-124. MAYA: That's bleak.
-    마야: 암울한데요.
+124. MILES: That's bleak.
+    마일스: 암울한데요.
 
 125. FRANK: It's an opening. You had three minutes and a laptop. What did you do with the first one?
     프랭크: 그게 틈이야. 너한텐 3분과 노트북이 있었지. 처음 1분은 뭘 했어?
 
-126. MAYA: Picked a fight.
-    마야: 시비를 걸었죠.
+126. MILES: Picked a fight.
+    마일스: 시비를 걸었죠.
 
 127. FRANK: And the second?
     프랭크: 그다음 1분은?
 
-128. MAYA: Took it back.
-    마야: 거둬들였어요.
+128. MILES: Took it back.
+    마일스: 거둬들였어요.
 
 129. FRANK: Good. Next time skip to the second. Go home.
     프랭크: 좋아. 다음엔 두 번째부터 해. 퇴근해.
 
-130. MAYA: Joanne's still in the booth. Grant asked her for the production hours, all of them.
-    마야: 조앤이 아직 부스에 있어요. 그랜트가 제작 업무 시간을 전부 달라고 했대요.
+130. MILES: Joanne's still in the booth. Grant asked her for the production hours, all of them.
+    마일스: 조앤이 아직 부스에 있어요. 그랜트가 제작 업무 시간을 전부 달라고 했대요.
 
 131. FRANK: Did he say why?
     프랭크: 이유는 말했고?
 
-132. MAYA: He said it's routine.
-    마야: 통상적인 거래요.
+132. MILES: He said it's routine.
+    마일스: 통상적인 거래요.
 
 133. FRANK: Then why's she still here at six on a Friday?
     프랭크: 그럼 왜 금요일 6시에 아직 여기 있겠어?
 
 > (유리 너머로 조앤이 지난 큐시트를 한 장씩 넘기며 무언가를 적고 있다.)
 
-134. MAYA: I'll go ask if she wants a coffee.
-    마야: 커피 드시겠냐고 가서 물어볼게요.
+134. MILES: I'll go ask if she wants a coffee.
+    마일스: 커피 드시겠냐고 가서 물어볼게요.
 
 135. FRANK: Ask if she wants company. She'll say coffee.
     프랭크: 같이 있어 줄지 물어. 커피라고 대답할 거야.

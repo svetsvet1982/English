@@ -7,7 +7,7 @@
 @skill 감정과 사실을 구분해 말하기
 @daily 매장 환불, 반품·교환
 @level C1
-@summary (2027년 2월 중순) 조앤의 프로듀서 자리가 감원 검토 대상에 오르고, 원고 도구 DraftDesk가 그 일을 대신할 수 있느냐를 두고 직원과 사측의 주장이 맞선다. 분노를 사실처럼 말했다가 막힌 마야는, 아는 것과 느끼는 것을 나눠 말하는 법을 익혀 조앤과 함께 다시 나선다.
+@summary (2027년 2월 중순) 조앤의 프로듀서 자리가 감원 검토 대상에 오르고, 원고 도구 DraftDesk가 그 일을 대신할 수 있느냐를 두고 직원과 사측의 주장이 맞선다. 분노를 사실처럼 말했다가 막힌 마일스는, 아는 것과 느끼는 것을 나눠 말하는 법을 익혀 조앤과 함께 다시 나선다.
 @expressions
 - [C1][협상] Here's what I know, and here's how I feel about it. — 제가 아는 건 이거고, 그에 대한 제 마음은 이래요.
 - [C1][반박] That's a fear, not a finding. — 그건 두려움이지 확인된 사실이 아니야.
@@ -29,14 +29,14 @@
 001. MARCUS: How was your weekend? Mine was superb. I alphabetized my own awards.
     마커스: 주말 어땠어? 난 끝내줬어. 내 상패를 알파벳순으로 정리했지.
 
-002. MAYA: Cold. My space heater died Saturday night with a little pop.
-    마야: 추웠어요. 토요일 밤에 전기난로가 '펑' 하고 죽었거든요.
+002. MILES: Cold. My space heater died Saturday night with a little pop.
+    마일스: 추웠어요. 토요일 밤에 전기난로가 '펑' 하고 죽었거든요.
 
 003. TOMMY: A pop's never good. Did it smell like anything?
     토미: '펑'은 좋은 징조가 아닌데. 무슨 냄새 났어요?
 
-004. MAYA: Like regret. I'm taking it back at lunch. Where's Joanne? She always beats me in.
-    마야: 후회 냄새요. 점심때 반품하러 갈 거예요. 조앤은요? 늘 저보다 먼저 오시잖아요.
+004. MILES: Like regret. I'm taking it back at lunch. Where's Joanne? She always beats me in.
+    마일스: 후회 냄새요. 점심때 반품하러 갈 거예요. 조앤은요? 늘 저보다 먼저 오시잖아요.
 
 005. TOMMY: She's been in the control room since five. She ran the whole rehearsal without one joke about my headphones.
     토미: 5시부터 조정실에 있었어요. 내 헤드폰 농담 한 번 없이 리허설을 다 돌렸어요.
@@ -44,8 +44,8 @@
 006. JAMAL: Okay, so, I heard Grant's already cut her job. The software does the rundown starting April.
     자말: 있잖아요, 그랜트가 벌써 조앤 자리를 없앴대요. 4월부터 큐시트는 소프트웨어가 짠대요.
 
-007. MAYA: What? Are you serious? She's been doing this for twenty years.
-    마야: 뭐? 진짜야? 20년을 해 온 분인데.
+007. MILES: What? Are you serious? She's been doing this for twenty years.
+    마일스: 뭐? 진짜야? 20년을 해 온 분인데.
 
 008. DENISE: Where did you get that?
     데니즈: 그건 어디서 들었어?
@@ -79,8 +79,8 @@
 017. GRANT: Because they're in the same budget year. I understand how it looks.
     그랜트: 같은 예산 연도라서요. 어떻게 보이는지는 압니다.
 
-018. MAYA: When will the decision be made, and who makes it?
-    마야: 결정은 언제 나고, 누가 내려요?
+018. MILES: When will the decision be made, and who makes it?
+    마일스: 결정은 언제 나고, 누가 내려요?
 
 019. GRANT: Daniel, by the end of March. I'll recommend. He decides.
     그랜트: 3월 말까지 대니얼이요. 제가 권고하고, 결정은 그분이 합니다.
@@ -93,8 +93,8 @@
 
 ## Scene 3 — 두 칸짜리 종이 (조정실)
 
-022. MAYA: Joanne, this is outrageous. They've decided, they're just too polite to say it. We should all walk into his office.
-    마야: 조앤, 이건 말도 안 돼요. 이미 결정해 놓고 예의상 말을 안 하는 거예요. 다 같이 사무실로 쳐들어가야 해요.
+022. MILES: Joanne, this is outrageous. They've decided, they're just too polite to say it. We should all walk into his office.
+    마일스: 조앤, 이건 말도 안 돼요. 이미 결정해 놓고 예의상 말을 안 하는 거예요. 다 같이 사무실로 쳐들어가야 해요.
 
 023. JOANNE: Sit down. I've had that speech in my head since Friday. It's a great speech. It won't survive one question.
     조앤: 앉아. 그 연설은 금요일부터 내 머릿속에 있었어. 훌륭한 연설이지. 질문 하나면 무너질 거고.
@@ -102,14 +102,14 @@
 024. MIRIAM: She's right. In the field I kept two columns. What I saw, and what it did to me.
     미리엄: 조앤 말이 맞아. 현장에서 난 두 칸을 만들었어. 내가 본 것, 그게 내게 한 것.
 
-025. MAYA: And you threw out the second one?
-    마야: 그럼 두 번째 칸은 버렸어요?
+025. MILES: And you threw out the second one?
+    마일스: 그럼 두 번째 칸은 버렸어요?
 
 026. MIRIAM: Never. The second column's true too. You just don't let it wear the first one's clothes.
     미리엄: 절대. 두 번째 칸도 진실이야. 다만 첫 번째 칸 옷을 입게 두지 않는 거지.
 
-027. MAYA: So, "They've already decided." Which column?
-    마야: 그럼 "이미 결정했다"는 어느 칸이에요?
+027. MILES: So, "They've already decided." Which column?
+    마일스: 그럼 "이미 결정했다"는 어느 칸이에요?
 
 028. JOANNE: That's a fear, not a finding. The finding is, on a list, decision by the end of March.
     조앤: 그건 두려움이지 확인된 사실이 아니야. 확인된 건, 목록에 올랐고 3월 말까지 결정한다는 것.
@@ -123,8 +123,8 @@
 031. MIRIAM: Clean. Nobody can argue with either half.
     미리엄: 깔끔해. 어느 쪽 절반도 반박할 수 없어.
 
-032. MAYA: Mine would be, "I know nothing yet, and I'm furious."
-    마야: 저는 "아직 아는 건 없고, 화가 치밀어요"가 되겠네요.
+032. MILES: Mine would be, "I know nothing yet, and I'm furious."
+    마일스: 저는 "아직 아는 건 없고, 화가 치밀어요"가 되겠네요.
 
 033. JOANNE: That's honest. Start there, and then go find something out.
     조앤: 그건 솔직하네. 거기서 시작해서 뭔가 알아내.
@@ -134,83 +134,83 @@
 034. CLERK: Hi there. What can I do for you?
     점원: 안녕하세요. 무엇을 도와드릴까요?
 
-035. MAYA: This heater is a piece of junk. I froze all weekend, and honestly, you people shouldn't be selling these.
-    마야: 이 난로 완전 고물이에요. 주말 내내 얼었고요, 솔직히 이런 걸 팔면 안 되는 거 아니에요?
+035. MILES: This heater is a piece of junk. I froze all weekend, and honestly, you people shouldn't be selling these.
+    마일스: 이 난로 완전 고물이에요. 주말 내내 얼었고요, 솔직히 이런 걸 팔면 안 되는 거 아니에요?
 
 036. CLERK: I'm sorry you were cold, ma'am. Do you have your receipt?
     점원: 추우셨다니 죄송합니다, 손님. 영수증 있으세요?
 
-037. MAYA: No, and that shouldn't matter. It's obviously yours. It's your brand on the box.
-    마야: 없는데, 그게 중요해요? 딱 봐도 여기 거잖아요. 상자에 여기 상표가 있잖아요.
+037. MILES: No, and that shouldn't matter. It's obviously yours. It's your brand on the box.
+    마일스: 없는데, 그게 중요해요? 딱 봐도 여기 거잖아요. 상자에 여기 상표가 있잖아요.
 
 038. CLERK: A lot of stores carry that brand. Without proof of purchase there isn't much I can do.
     점원: 그 상표는 취급하는 매장이 많아요. 구매 증빙이 없으면 해 드릴 게 별로 없어요.
 
-> (마야가 눈을 감고 두 칸짜리 종이를 떠올린다.)
+> (마일스가 눈을 감고 두 칸짜리 종이를 떠올린다.)
 
-039. MAYA: Sorry. Let me try again. I bought it here on January ninth. It stopped working on Saturday, after about five weeks.
-    마야: 죄송해요. 다시 할게요. 1월 9일에 여기서 샀어요. 토요일에 작동을 멈췄고, 5주쯤 쓴 거예요.
+039. MILES: Sorry. Let me try again. I bought it here on January ninth. It stopped working on Saturday, after about five weeks.
+    마일스: 죄송해요. 다시 할게요. 1월 9일에 여기서 샀어요. 토요일에 작동을 멈췄고, 5주쯤 쓴 거예요.
 
 040. CLERK: Okay, that helps.
     점원: 네, 그러면 도움이 되죠.
 
-041. MAYA: I don't have the receipt, but I paid by card. I can show you the charge on my phone.
-    마야: 영수증은 없지만 카드로 결제했어요. 휴대폰으로 결제 내역을 보여 드릴 수 있어요.
+041. MILES: I don't have the receipt, but I paid by card. I can show you the charge on my phone.
+    마일스: 영수증은 없지만 카드로 결제했어요. 휴대폰으로 결제 내역을 보여 드릴 수 있어요.
 
 042. CLERK: Perfect. I can look up the sale with the last four digits. There it is. You're within ninety days.
     점원: 좋아요. 끝 네 자리로 판매 기록을 조회할게요. 있네요. 90일 이내예요.
 
-043. MAYA: Then I'd like a refund, please.
-    마야: 그럼 환불해 주세요.
+043. MILES: Then I'd like a refund, please.
+    마일스: 그럼 환불해 주세요.
 
 044. CLERK: I can do a refund or a swap. The same model's on the shelf.
     점원: 환불이나 교환 둘 다 돼요. 같은 모델이 진열대에 있어요.
 
-045. MAYA: I don't want the same one. Can I exchange it instead? I'd take the oil-filled one and pay the difference.
-    마야: 같은 건 싫어요. 대신 교환할 수 있어요? 오일 라디에이터로 하고 차액은 낼게요.
+045. MILES: I don't want the same one. Can I exchange it instead? I'd take the oil-filled one and pay the difference.
+    마일스: 같은 건 싫어요. 대신 교환할 수 있어요? 오일 라디에이터로 하고 차액은 낼게요.
 
 046. CLERK: Sure. It's eighteen dollars more. Put your card in whenever you're ready.
     점원: 그럼요. 18달러 더 내시면 돼요. 준비되면 카드 넣어 주세요.
 
 ## Scene 5 — 서두른 항의 (그랜트의 사무실, 2시)
 
-047. MAYA: Do you have five minutes? I want to talk about Joanne.
-    마야: 5분만 시간 되세요? 조앤 얘기를 하고 싶어요.
+047. MILES: Do you have five minutes? I want to talk about Joanne.
+    마일스: 5분만 시간 되세요? 조앤 얘기를 하고 싶어요.
 
 048. GRANT: I've got five. Close the door.
     그랜트: 5분 있습니다. 문 닫으세요.
 
-049. MAYA: The group does this everywhere. You buy a station, plug in the software and let the producer go.
-    마야: 그룹은 어디서나 이러잖아요. 방송국을 사고, 소프트웨어를 꽂고, 프로듀서를 내보내고.
+049. MILES: The group does this everywhere. You buy a station, plug in the software and let the producer go.
+    마일스: 그룹은 어디서나 이러잖아요. 방송국을 사고, 소프트웨어를 꽂고, 프로듀서를 내보내고.
 
 050. GRANT: Where did you get that?
     그랜트: 그건 어디서 들었습니까?
 
-051. MAYA: It's what everyone's saying. And the tool can't even spell the names in this county.
-    마야: 다들 그렇게 말해요. 게다가 그 도구는 이 카운티 지명 철자도 못 써요.
+051. MILES: It's what everyone's saying. And the tool can't even spell the names in this county.
+    마일스: 다들 그렇게 말해요. 게다가 그 도구는 이 카운티 지명 철자도 못 써요.
 
 052. GRANT: We own several stations. The ones using DraftDesk all still have producers. Have you seen it try a rundown?
     그랜트: 우리는 방송국이 여러 곳입니다. DraftDesk를 쓰는 곳은 전부 프로듀서가 있어요. 그게 큐시트 짜는 걸 본 적은 있습니까?
 
-053. MAYA: Not yet.
-    마야: 아직요.
+053. MILES: Not yet.
+    마일스: 아직요.
 
 054. GRANT: Then I'm not sure what we're discussing. I'm not the villain here. I've been laid off myself, for what it's worth.
     그랜트: 그럼 지금 뭘 논의하는 건지 모르겠군요. 전 악당이 아닙니다. 참고로 저도 해고당해 본 적 있어요.
 
-055. MAYA: I didn't know that.
-    마야: 그건 몰랐어요.
+055. MILES: I didn't know that.
+    마일스: 그건 몰랐어요.
 
 056. GRANT: You didn't ask. Bring me something I can put in a recommendation. A mood doesn't go in a spreadsheet.
     그랜트: 안 물어봤으니까요. 권고안에 넣을 수 있는 걸 가져오세요. 기분은 엑셀에 안 들어갑니다.
 
-> (마야, 속으로) 맞는 말 하나 하려고 왔는데, 확인 안 한 말만 세 개 하고 가네.
+> (마일스, 속으로) 맞는 말 하나 하려고 왔는데, 확인 안 한 말만 세 개 하고 가네.
 
-057. MAYA: I stated that as fact, and it wasn't. The part about everywhere. I'll come back.
-    마야: 사실처럼 말했는데 아니었어요. 어디서나 그런다는 부분요. 다시 올게요.
+057. MILES: I stated that as fact, and it wasn't. The part about everywhere. I'll come back.
+    마일스: 사실처럼 말했는데 아니었어요. 어디서나 그런다는 부분요. 다시 올게요.
 
-058. GRANT: Do. And Maya, next time, ten minutes. Five wasn't enough for either of us.
-    그랜트: 그러세요. 그리고 마야, 다음엔 10분 잡죠. 5분은 우리 둘 다한테 모자랐네요.
+058. GRANT: Do. And Miles, next time, ten minutes. Five wasn't enough for either of us.
+    그랜트: 그러세요. 그리고 마일스, 다음엔 10분 잡죠. 5분은 우리 둘 다한테 모자랐네요.
 
 ## Scene 6 — 시범 운용 (조정실, 수요일)
 
@@ -235,14 +235,14 @@
 065. JOANNE: I would. That's my point. Somebody has to be there who'd catch it.
     조앤: 고치지. 내 말이 그거야. 그걸 잡을 사람이 거기 있어야 한다고.
 
-066. MAYA: Could we run it side by side for a month? You build your rundown, it builds its own, and we log every difference.
-    마야: 한 달간 나란히 돌려 보면 어떨까요? 조앤이 큐시트를 짜고, 도구도 따로 짜고, 차이를 전부 기록하는 거예요.
+066. MILES: Could we run it side by side for a month? You build your rundown, it builds its own, and we log every difference.
+    마일스: 한 달간 나란히 돌려 보면 어떨까요? 조앤이 큐시트를 짜고, 도구도 따로 짜고, 차이를 전부 기록하는 거예요.
 
 067. JOANNE: And what if the log says it's fine? Are you ready to read that?
     조앤: 기록이 도구로도 괜찮다고 나오면? 그걸 읽을 각오는 돼 있어?
 
-068. MAYA: I don't love it. But then at least we'd be arguing about what happened.
-    마야: 달갑진 않아요. 그래도 적어도 실제 일어난 일을 놓고 다투게 되겠죠.
+068. MILES: I don't love it. But then at least we'd be arguing about what happened.
+    마일스: 달갑진 않아요. 그래도 적어도 실제 일어난 일을 놓고 다투게 되겠죠.
 
 069. JAMAL: Can the log have a column for time saved, too? If we only count its mistakes, Grant'll call it rigged.
     자말: 기록에 절약한 시간 칸도 넣으면 안 돼요? 실수만 세면 그랜트가 짜고 친다고 할 거예요.
@@ -252,7 +252,7 @@
 
 ## Scene 7 — 반품 (옷 가게, 토요일)
 
-> (조앤이 마야를 불러냈다. 쇼핑백에는 면접용으로 산 남색 재킷이 들어 있다.)
+> (조앤이 마일스를 불러냈다. 쇼핑백에는 면접용으로 산 남색 재킷이 들어 있다.)
 
 071. CLERK: Returns are over here. What've you got?
     점원: 반품은 이쪽이에요. 어떤 거죠?
@@ -286,20 +286,20 @@
 
 > (매장 앞 벤치.)
 
-081. MAYA: You never told me you went shopping for interviews.
-    마야: 면접 옷 사러 가셨다는 말씀 안 하셨잖아요.
+081. MILES: You never told me you went shopping for interviews.
+    마일스: 면접 옷 사러 가셨다는 말씀 안 하셨잖아요.
 
 082. JOANNE: I didn't tell my husband either. I'm fifty-two. Who hires a live radio producer at fifty-two?
     조앤: 남편한테도 안 했어. 난 쉰둘이야. 누가 쉰두 살 생방송 프로듀서를 뽑겠어?
 
-083. MAYA: Is that the first column or the second?
-    마야: 그건 첫 번째 칸이에요, 두 번째 칸이에요?
+083. MILES: Is that the first column or the second?
+    마일스: 그건 첫 번째 칸이에요, 두 번째 칸이에요?
 
 084. JOANNE: Second. Very much second. I haven't looked at a single opening.
     조앤: 두 번째. 확실히 두 번째야. 채용 공고는 하나도 안 봤거든.
 
-085. MAYA: Then don't answer it yet. Will you let me help with the first one?
-    마야: 그럼 아직 답 내리지 마세요. 첫 번째 칸은 제가 도와도 될까요?
+085. MILES: Then don't answer it yet. Will you let me help with the first one?
+    마일스: 그럼 아직 답 내리지 마세요. 첫 번째 칸은 제가 도와도 될까요?
 
 086. JOANNE: You can carry the folder. I do the talking about me.
     조앤: 서류철은 네가 들어. 내 얘기는 내가 해.
@@ -332,8 +332,8 @@
 094. DANIEL: Is that in the log?
     대니얼: 그것도 기록에 있습니까?
 
-095. MAYA: Page two, with the air check. There were three saves like that in six days.
-    마야: 2쪽에요, 방송 녹음본이랑 같이. 엿새 동안 그렇게 막아 낸 게 세 번이에요.
+095. MILES: Page two, with the air check. There were three saves like that in six days.
+    마일스: 2쪽에요, 방송 녹음본이랑 같이. 엿새 동안 그렇게 막아 낸 게 세 번이에요.
 
 096. JOANNE: And here's the second column. I've given this station twenty years, and seeing my job in a slide made me feel disposable.
     조앤: 그리고 두 번째 칸입니다. 여기 20년을 바쳤는데, 슬라이드에서 제 자리를 보니 일회용이 된 기분이었어요.
@@ -343,8 +343,8 @@
 097. DANIEL: That shouldn't have reached you on a slide. I'll own that. It doesn't change the deficit.
     대니얼: 그걸 슬라이드로 접하게 해선 안 됐죠. 그건 제 책임입니다. 그렇다고 적자가 달라지진 않아요.
 
-098. MAYA: I'm not saying you don't care. But the review only shows what the role costs. It's upsetting, and it's also incomplete.
-    마야: 신경 안 쓰신다는 말은 아니에요. 하지만 검토안엔 그 자리의 비용만 있어요. 속상한 데다, 빠진 것도 있어요.
+098. MILES: I'm not saying you don't care. But the review only shows what the role costs. It's upsetting, and it's also incomplete.
+    마일스: 신경 안 쓰신다는 말은 아니에요. 하지만 검토안엔 그 자리의 비용만 있어요. 속상한 데다, 빠진 것도 있어요.
 
 099. DANIEL: Fair point. Then let me ask you something. Is it the job you're protecting, or the job as it's drawn now?
     대니얼: 일리 있군요. 그럼 하나 묻죠. 지키려는 게 그 일입니까, 아니면 지금 그려진 대로의 직무입니까?
@@ -352,8 +352,8 @@
 100. JOANNE: That's a better question than the slide had.
     조앤: 슬라이드보다 나은 질문이네요.
 
-101. MAYA: What would have to be true for you to keep this role?
-    마야: 이 자리를 남기시려면 어떤 조건이 맞아야 하나요?
+101. MILES: What would have to be true for you to keep this role?
+    마일스: 이 자리를 남기시려면 어떤 조건이 맞아야 하나요?
 
 102. DANIEL: It'd have to do more than one program's worth of work. I'm not promising anything. Show me the full month.
     대니얼: 프로그램 하나 몫 이상을 해야겠죠. 약속은 못 합니다. 한 달 치를 다 보여 주세요.
@@ -369,8 +369,8 @@
 105. JAMAL: So is she saved? Please say she's saved.
     자말: 그럼 살아남으신 거예요? 제발 그렇다고 해 주세요.
 
-106. MAYA: That's what I want to say. What I know is, he asked for the whole month.
-    마야: 나도 그렇게 말하고 싶어. 내가 아는 건, 한 달 치를 다 달라고 했다는 것.
+106. MILES: That's what I want to say. What I know is, he asked for the whole month.
+    마일스: 나도 그렇게 말하고 싶어. 내가 아는 건, 한 달 치를 다 달라고 했다는 것.
 
 107. JAMAL: You're doing the columns at me now.
     자말: 이제 저한테까지 두 칸 쓰시네요.
@@ -404,8 +404,8 @@
 116. TOMMY: There's a woman at Local 417, Elena Marsh. She organizes for the Broadcast Workers Guild. I kept her number.
     토미: 417지부에 엘레나 마시라는 분이 있어요. 방송노동자조합 조직가예요. 번호를 갖고 있었죠.
 
-117. MAYA: Since when?
-    마야: 언제부터요?
+117. MILES: Since when?
+    마일스: 언제부터요?
 
 118. TOMMY: Since the day the sign went up outside.
     토미: 바깥에 그 간판 붙은 날부터.
@@ -415,20 +415,20 @@
 119. MARCUS: Before you ask, no. I'm not joining anything. I've negotiated my own contract for twenty years.
     마커스: 묻기 전에 말하는데, 안 해. 어디에도 가입 안 해. 20년 동안 내 계약은 내가 협상했어.
 
-120. MAYA: I didn't ask. Who negotiates Joanne's?
-    마야: 안 물어봤어요. 조앤 계약은 누가 협상해요?
+120. MILES: I didn't ask. Who negotiates Joanne's?
+    마일스: 안 물어봤어요. 조앤 계약은 누가 협상해요?
 
 121. MARCUS: That's a cheap shot.
     마커스: 그건 비겁한 일격이야.
 
-122. MAYA: It's a question. You said on the air check that she saved you.
-    마야: 질문이에요. 방송 녹음본 앞에서 조앤이 구해 줬다고 하셨잖아요.
+122. MILES: It's a question. You said on the air check that she saved you.
+    마일스: 질문이에요. 방송 녹음본 앞에서 조앤이 구해 줬다고 하셨잖아요.
 
 123. MARCUS: She did. And I'd say it again to Daniel's face. I did, actually. That isn't the same as dues and a picket sign.
     마커스: 구해 줬지. 대니얼 면전에서도 다시 말할 거야. 실제로 했고. 그게 조합비 내고 피켓 드는 것과 같진 않아.
 
-124. MAYA: I'm not sure where I am either. I was hired here. I'd like to still like it.
-    마야: 저도 제 입장을 모르겠어요. 여기 채용됐고, 계속 여기를 좋아하고 싶어요.
+124. MILES: I'm not sure where I am either. I was hired here. I'd like to still like it.
+    마일스: 저도 제 입장을 모르겠어요. 여기 채용됐고, 계속 여기를 좋아하고 싶어요.
 
 125. MARCUS: Then don't let anybody rush you. Not them, and not the people with the clipboards.
     마커스: 그럼 누구한테도 떠밀리지 마. 사측에도, 서명판 든 사람들한테도.
@@ -442,8 +442,8 @@
 128. JOANNE: Tommy's passing around cards. If enough of us sign, we can ask for a recognition vote.
     조앤: 토미가 서명 카드를 돌리고 있어. 충분히 모이면 조합 인정 투표를 요청할 수 있대.
 
-129. MAYA: Did you sign one?
-    마야: 서명하셨어요?
+129. MILES: Did you sign one?
+    마일스: 서명하셨어요?
 
 130. JOANNE: I haven't decided. That's a fact. I'm carrying it in my purse. That's a feeling.
     조앤: 아직 안 정했어. 그건 사실이고. 카드를 가방에 넣고 다녀. 그건 마음이지.

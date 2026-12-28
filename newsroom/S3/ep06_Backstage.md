@@ -7,7 +7,7 @@
 @skill 의견 충돌 조정
 @daily 헬스장 해지·등록
 @level B2
-@summary 마커스가 녹음한 맞대결 예고 멘트가 한 후보 쪽으로 기울어 있자 프랭크가 방송 전에 막는다. 마커스와 자말이 서로를 편파적이라 몰아붙이는 가운데, Maya는 "둘 다 맞아요"라는 어설픈 중재에 실패한 뒤 각자의 걱정과 공통 목표를 짚고 함께 받아들일 시험 방법을 내놓는 법을 익힌다.
+@summary 마커스가 녹음한 맞대결 예고 멘트가 한 후보 쪽으로 기울어 있자 프랭크가 방송 전에 막는다. 마커스와 자말이 서로를 편파적이라 몰아붙이는 가운데, Miles는 "둘 다 맞아요"라는 어설픈 중재에 실패한 뒤 각자의 걱정과 공통 목표를 짚고 함께 받아들일 시험 방법을 내놓는 법을 익힌다.
 @expressions
 - [B2][반박] That doesn't go on my air. — 그건 우리 방송에 못 나가.
 - [B2][항의] You're taking sides. — 편을 들고 있잖아요.
@@ -27,7 +27,7 @@
 
 ## Scene 1 — 네 번째 재생 (조정실, 10월 15일 목요일 6시)
 
-> (조앤, 토미, 마야, 프랭크가 스피커 앞에 서 있다. 토미가 재생 버튼을 누른다. 녹음된 마커스의 목소리가 흐른다.)
+> (조앤, 토미, 마일스, 프랭크가 스피커 앞에 서 있다. 토미가 재생 버튼을 누른다. 녹음된 마커스의 목소리가 흐른다.)
 
 001. TOMMY: Here it comes. "Friday at seven. The mayor who brought Northpoint to the table meets the contractor with no record."
     토미: 나갑니다. "금요일 7시. 노스포인트를 협상장에 데려온 시장이, 경력 없는 건설업자와 만납니다."
@@ -53,8 +53,8 @@
 008. MARCUS: It's a tease. It's supposed to have a little pepper.
     마커스: 예고 멘트잖아. 후추를 좀 쳐야 하는 거야.
 
-009. FRANK: That isn't pepper. That's a yard sign with a drum. Maya, you too. You're on that stage with him.
-    프랭크: 그건 후추가 아니야. 북 달린 선거 팻말이지. 마야, 너도 와. 그 무대에 같이 서잖아.
+009. FRANK: That isn't pepper. That's a yard sign with a drum. Miles, you too. You're on that stage with him.
+    프랭크: 그건 후추가 아니야. 북 달린 선거 팻말이지. 마일스, 너도 와. 그 무대에 같이 서잖아.
 
 ## Scene 2 — 국장실
 
@@ -116,20 +116,20 @@
 027. MARCUS: You cut our clips, young man. You picked the Donnelly pause or cut it. Don't tell me you're neutral.
     마커스: 클립을 자르는 게 자네야, 젊은이. 도널리가 더듬는 걸 살릴지 자를지 자네가 골랐잖아. 중립이란 소리 말게.
 
-028. MAYA: Okay, okay. You've both got a point. So why don't we meet in the middle?
-    마야: 자, 자. 두 분 다 일리가 있어요. 중간에서 만나면 어때요?
+028. MILES: Okay, okay. You've both got a point. So why don't we meet in the middle?
+    마일스: 자, 자. 두 분 다 일리가 있어요. 중간에서 만나면 어때요?
 
 029. MARCUS: The middle of what? Half a drum?
     마커스: 뭐의 중간? 북을 반만 쳐?
 
-030. MAYA: Keep "steady hands" and drop "shot in the dark"?
-    마야: "안정된 손"은 살리고 "어둠 속의 도박"만 빼면요?
+030. MILES: Keep "steady hands" and drop "shot in the dark"?
+    마일스: "안정된 손"은 살리고 "어둠 속의 도박"만 빼면요?
 
 031. JAMAL: So she still gets to be steady and he gets nothing? Whose side are you on?
     자말: 그럼 시장은 여전히 안정적이고 그 사람은 아무것도 없어요? 누나는 누구 편이에요?
 
-032. MAYA: Nobody's. I'm trying to get us to five o'clock.
-    마야: 누구 편도 아니야. 5시까지 무사히 가려는 거지.
+032. MILES: Nobody's. I'm trying to get us to five o'clock.
+    마일스: 누구 편도 아니야. 5시까지 무사히 가려는 거지.
 
 033. MARCUS: Then you've offended us equally. Congratulations.
     마커스: 그럼 우리 둘 다 공평하게 화나게 했네. 축하해.
@@ -138,66 +138,66 @@
 
 ## Scene 4 — 중재의 순서 (캐럴 앤의 책상)
 
-034. MAYA: I split the difference and got two differences.
-    마야: 차이를 반으로 나눴더니 차이가 두 개가 됐어요.
+034. MILES: I split the difference and got two differences.
+    마일스: 차이를 반으로 나눴더니 차이가 두 개가 됐어요.
 
 035. CAROL ANN: Of course you did, honey. You bargained over words before anybody felt heard. Want the order?
     캐럴 앤: 당연하지, 얘야. 아무도 자기 말이 들렸다고 느끼기 전에 단어부터 흥정했잖니. 순서를 알려 줄까?
 
-036. MAYA: Please.
-    마야: 부탁해요.
+036. MILES: Please.
+    마일스: 부탁해요.
 
 037. CAROL ANN: One, say back what each person's afraid of, until they nod. Two, find the thing they both want.
     캐럴 앤: 하나, 각자 뭘 두려워하는지 고개를 끄덕일 때까지 되말해 줘. 둘, 둘 다 원하는 걸 찾아.
 
-038. MAYA: And three?
-    마야: 셋은요?
+038. MILES: And three?
+    마일스: 셋은요?
 
 039. CAROL ANN: Go after the sentence, never the person. Four, a test they agree to before they know who wins.
     캐럴 앤: 문장을 치고, 사람은 절대 치지 마. 넷, 누가 이길지 알기 전에 둘 다 동의한 시험을 걸어.
 
-040. MAYA: Like the fifteen percent.
-    마야: 15퍼센트처럼요.
+040. MILES: Like the fifteen percent.
+    마일스: 15퍼센트처럼요.
 
 041. CAROL ANN: Exactly like. And honey, you don't have to think they're equally right. You have to hear them equally well.
     캐럴 앤: 딱 그거야. 그리고 얘야, 둘이 똑같이 옳다고 생각할 필요는 없어. 똑같이 잘 들어야 할 뿐이지.
 
-042. MAYA: What if one of them is just wrong?
-    마야: 한쪽이 그냥 틀렸으면요?
+042. MILES: What if one of them is just wrong?
+    마일스: 한쪽이 그냥 틀렸으면요?
 
 043. CAROL ANN: Then the test will tell him, and you won't have to.
     캐럴 앤: 그럼 시험이 말해 줄 거고, 네가 말할 필요가 없지.
 
 ## Scene 5 — 헬스장 (East Side Fitness, 정오)
 
-> (마야가 3월 이후 두 번 간 헬스장의 안내 데스크. 직원 브랜던이 화면을 본다.)
+> (마일스가 3월 이후 두 번 간 헬스장의 안내 데스크. 직원 브랜던이 화면을 본다.)
 
-044. MAYA: Hi. I'd like to cancel my membership. I've been here twice since March, and one time was for the restroom.
-    마야: 안녕하세요. 회원권을 해지하고 싶어요. 3월 이후에 두 번 왔는데, 한 번은 화장실 때문이었어요.
+044. MILES: Hi. I'd like to cancel my membership. I've been here twice since March, and one time was for the restroom.
+    마일스: 안녕하세요. 회원권을 해지하고 싶어요. 3월 이후에 두 번 왔는데, 한 번은 화장실 때문이었어요.
 
 045. BRANDON: No judgment. There's a thirty-day notice, so you'd pay one more month. Thirty-nine dollars.
     브랜던: 뭐라 안 해요. 30일 전 통보라서 한 달 치를 더 내셔야 해요. 39달러요.
 
-046. MAYA: Can I freeze it instead?
-    마야: 대신 일시 정지할 수 있나요?
+046. MILES: Can I freeze it instead?
+    마일스: 대신 일시 정지할 수 있나요?
 
 047. BRANDON: Up to three months, ten dollars a month. After that it starts again on its own.
     브랜던: 최대 3개월, 월 10달러요. 그 뒤엔 자동으로 다시 시작돼요.
 
-048. MAYA: "On its own" is how I got here. Let's cancel. Can I get that in writing?
-    마야: "자동으로" 때문에 이렇게 됐어요. 해지할게요. 그거 서면으로 받을 수 있나요?
+048. MILES: "On its own" is how I got here. Let's cancel. Can I get that in writing?
+    마일스: "자동으로" 때문에 이렇게 됐어요. 해지할게요. 그거 서면으로 받을 수 있나요?
 
 049. BRANDON: I'll email it now. Last charge November first, and nothing after that. Why're you leaving, if I can ask?
     브랜던: 지금 메일로 보낼게요. 마지막 결제는 11월 1일이고 그 뒤엔 없어요. 왜 나가시는지 여쭤도 돼요?
 
-050. MAYA: I start work before you open.
-    마야: 여기 문 열기 전에 일을 시작해요.
+050. MILES: I start work before you open.
+    마일스: 여기 문 열기 전에 일을 시작해요.
 
 051. BRANDON: Huh. The city rec center on Ninth opens at five. Pool, weights, the works.
     브랜던: 아. 9번가 시립 체육센터는 5시에 열어요. 수영장, 웨이트, 다 있고요.
 
-052. MAYA: You're sending me to the competition?
-    마야: 경쟁 업체로 보내 주는 거예요?
+052. MILES: You're sending me to the competition?
+    마일스: 경쟁 업체로 보내 주는 거예요?
 
 053. BRANDON: I swim there. Don't tell my manager.
     브랜던: 저도 거기서 수영해요. 점장한텐 비밀이에요.
@@ -207,73 +207,73 @@
 054. CLERK: Welcome. Resident or nonresident?
     접수원: 어서 오세요. 거주자세요, 비거주자세요?
 
-055. MAYA: Nonresident, but I work in the county. Is there a sign-up fee?
-    마야: 비거주자인데 카운티에서 일해요. 가입비가 있나요?
+055. MILES: Nonresident, but I work in the county. Is there a sign-up fee?
+    마일스: 비거주자인데 카운티에서 일해요. 가입비가 있나요?
 
 056. CLERK: Not in October. Twenty-four a month, month to month. Quit any time before the fifteenth.
     접수원: 10월엔 없어요. 월 24달러, 한 달 단위예요. 15일 전에 말하면 언제든 그만둘 수 있고요.
 
-057. MAYA: Today's the fifteenth.
-    마야: 오늘이 15일인데요.
+057. MILES: Today's the fifteenth.
+    마일스: 오늘이 15일인데요.
 
 058. CLERK: Then you've got till we close to change your mind. Sign here. Towels are a dollar.
     접수원: 그럼 문 닫기 전까지 마음 바꾸시면 돼요. 여기 서명하세요. 수건은 1달러예요.
 
 ## Scene 7 — 런치 카운터 (Rita's, 1시)
 
-> (마커스가 카운터 끝에서 수프를 저으며 앉아 있다. 마야가 옆자리를 가리킨다.)
+> (마커스가 카운터 끝에서 수프를 저으며 앉아 있다. 마일스가 옆자리를 가리킨다.)
 
 059. SERVER: What can I get you, hon? Soup's split pea, and the grilled cheese comes with a pickle.
     종업원: 뭐 드릴까요? 수프는 완두콩이고, 그릴드 치즈엔 피클이 따라와요.
 
-060. MAYA: Grilled cheese and an iced tea, please. Is this seat taken?
-    마야: 그릴드 치즈랑 아이스티 주세요. 이 자리 비었어요?
+060. MILES: Grilled cheese and an iced tea, please. Is this seat taken?
+    마일스: 그릴드 치즈랑 아이스티 주세요. 이 자리 비었어요?
 
 061. MARCUS: If you're here to meet me halfway, this stool's the wrong distance.
     마커스: 중간에서 만나러 온 거라면 이 의자는 거리가 안 맞아.
 
-062. MAYA: No halfway. I did that badly. Can I say back what I'm hearing?
-    마야: 중간은 없어요. 아까는 제가 서툴렀어요. 제가 들은 대로 다시 말해 봐도 될까요?
+062. MILES: No halfway. I did that badly. Can I say back what I'm hearing?
+    마일스: 중간은 없어요. 아까는 제가 서툴렀어요. 제가 들은 대로 다시 말해 봐도 될까요?
 
 063. MARCUS: If it amuses you.
     마커스: 재미있다면.
 
-064. MAYA: You've seen this town lose work. What you're worried about is that voters shrug at the data center until it's gone. Is that fair?
-    마야: 이 동네가 일자리를 잃는 걸 보셨어요. 걱정하시는 건 유권자들이 데이터센터를 대수롭지 않게 보다가 날아가 버리는 거고요. 맞나요?
+064. MILES: You've seen this town lose work. What you're worried about is that voters shrug at the data center until it's gone. Is that fair?
+    마일스: 이 동네가 일자리를 잃는 걸 보셨어요. 걱정하시는 건 유권자들이 데이터센터를 대수롭지 않게 보다가 날아가 버리는 거고요. 맞나요?
 
 065. MARCUS: Fair. And that nobody'll say it, because saying it sounds like a side.
     마커스: 맞아. 그리고 아무도 그 말을 안 할까 봐. 하면 편드는 것처럼 들리니까.
 
-066. MAYA: So you said it in the promo.
-    마야: 그래서 예고 멘트에서 말씀하신 거군요.
+066. MILES: So you said it in the promo.
+    마일스: 그래서 예고 멘트에서 말씀하신 거군요.
 
 067. MARCUS: My father ran a press at Calder Stamping for a while. Long ago. You don't forget the sound of a house going quiet.
     마커스: 아버지가 한동안 캘더 스탬핑에서 프레스를 돌렸어. 오래전에. 집이 조용해지는 소리는 안 잊혀.
 
-068. MAYA: I didn't know that. Would you want that question asked on Friday? To both of them, hard?
-    마야: 몰랐어요. 그 질문을 금요일에 던지면 어때요? 두 사람 모두에게, 세게.
+068. MILES: I didn't know that. Would you want that question asked on Friday? To both of them, hard?
+    마일스: 몰랐어요. 그 질문을 금요일에 던지면 어때요? 두 사람 모두에게, 세게.
 
 069. MARCUS: What, "Where do the jobs come from?" Of course I would.
     마커스: 뭐, "일자리는 어디서 오느냐"? 당연히 좋지.
 
-070. MAYA: Then it doesn't need to be in the promo. It needs to be in the hour.
-    마야: 그럼 그건 예고에 있을 필요가 없어요. 본방 안에 있어야죠.
+070. MILES: Then it doesn't need to be in the promo. It needs to be in the hour.
+    마일스: 그럼 그건 예고에 있을 필요가 없어요. 본방 안에 있어야죠.
 
 071. MARCUS: Hm. Eat your pickle.
     마커스: 흠. 피클이나 먹어.
 
 ## Scene 8 — 다시 셋이 (회의실, 3시)
 
-> (마야가 자말과 마커스를 마주 앉힌다. 데니즈는 끝자리에서 기록한다.)
+> (마일스가 자말과 마커스를 마주 앉힌다. 데니즈는 끝자리에서 기록한다.)
 
-072. MAYA: Before we touch a word, Jamal, what you're worried about is that people who can't make rent get talked down to. Is that fair?
-    마야: 단어에 손대기 전에, 자말, 네 걱정은 월세 못 내는 사람들이 얕잡아 보이는 거야. 맞아?
+072. MILES: Before we touch a word, Jamal, what you're worried about is that people who can't make rent get talked down to. Is that fair?
+    마일스: 단어에 손대기 전에, 자말, 네 걱정은 월세 못 내는 사람들이 얕잡아 보이는 거야. 맞아?
 
 073. JAMAL: Yeah. "No record" sounds like "don't bother." Like anybody new is a joke.
     자말: 네. "경력 없음"은 "볼 것도 없다"처럼 들려요. 새로 나온 사람은 다 우습다는 듯이.
 
-074. MAYA: And Marcus is worried that a real risk to jobs goes unsaid. What do we all want out of this?
-    마야: 그리고 마커스는 일자리에 닥친 진짜 위험이 말해지지 않는 걸 걱정하세요. 우리 모두 여기서 뭘 원하죠?
+074. MILES: And Marcus is worried that a real risk to jobs goes unsaid. What do we all want out of this?
+    마일스: 그리고 마커스는 일자리에 닥친 진짜 위험이 말해지지 않는 걸 걱정하세요. 우리 모두 여기서 뭘 원하죠?
 
 075. JAMAL: People actually listening Friday?
     자말: 금요일에 사람들이 진짜 듣는 거요?
@@ -281,20 +281,20 @@
 076. MARCUS: And believing the referee. Without that, we're a very expensive lawn sign.
     마커스: 그리고 심판을 믿는 것. 그게 없으면 우린 아주 비싼 마당 팻말이야.
 
-077. MAYA: Okay. It's the line I object to, not you. Can we try a test?
-    마야: 좋아요. 제가 반대하는 건 그 문장이지 마커스가 아니에요. 시험을 하나 해 볼까요?
+077. MILES: Okay. It's the line I object to, not you. Can we try a test?
+    마일스: 좋아요. 제가 반대하는 건 그 문장이지 마커스가 아니에요. 시험을 하나 해 볼까요?
 
 078. MARCUS: Go on.
     마커스: 해 봐.
 
-079. MAYA: "The contractor who built half the east side meets the mayor whose water report you can't trust." Would you air that?
-    마야: "동쪽 동네 절반을 지은 건설업자가, 수질 보고를 믿을 수 없는 시장과 만납니다." 이거 방송하시겠어요?
+079. MILES: "The contractor who built half the east side meets the mayor whose water report you can't trust." Would you air that?
+    마일스: "동쪽 동네 절반을 지은 건설업자가, 수질 보고를 믿을 수 없는 시장과 만납니다." 이거 방송하시겠어요?
 
 080. MARCUS: God, no. That's a hit piece.
     마커스: 맙소사, 안 하지. 그건 저격 기사야.
 
-081. MAYA: It's yours with the names swapped.
-    마야: 이름만 바꾼 마커스 멘트예요.
+081. MILES: It's yours with the names swapped.
+    마일스: 이름만 바꾼 마커스 멘트예요.
 
 082. DENISE: And "half the east side" isn't sourced. For the record.
     데니즈: 그리고 "동쪽 절반"은 출처가 없어요. 기록해 두는데.
@@ -304,14 +304,14 @@
 083. MARCUS: That's ugly. I didn't hear it that way when it was mine.
     마커스: 흉하군. 내 것일 땐 그렇게 안 들렸는데.
 
-084. MAYA: So here's the test for every line. Would you accept it if the names were swapped?
-    마야: 그럼 모든 문장에 이 시험을 걸어요. 이름을 바꿔도 받아들이겠어요?
+084. MILES: So here's the test for every line. Would you accept it if the names were swapped?
+    마일스: 그럼 모든 문장에 이 시험을 걸어요. 이름을 바꿔도 받아들이겠어요?
 
 085. JAMAL: Does that go for clips, too?
     자말: 클립에도 적용돼요?
 
-086. MAYA: Especially clips. If we cut one person's stumble, we cut the other's.
-    마야: 클립은 특히. 한 사람 더듬는 걸 자르면 다른 사람 것도 잘라.
+086. MILES: Especially clips. If we cut one person's stumble, we cut the other's.
+    마일스: 클립은 특히. 한 사람 더듬는 걸 자르면 다른 사람 것도 잘라.
 
 087. JAMAL: Then that's on me. I trimmed his pause and left hers in last week's reel. I didn't even think.
     자말: 그럼 그건 제 잘못이에요. 지난주 영상에서 그 사람 멈칫한 건 자르고 시장 건 남겼어요. 생각도 안 하고요.
@@ -331,14 +331,14 @@
 092. DENISE: On the fourth you can tattoo it.
     데니즈: 4일엔 문신으로 새기든지.
 
-093. MAYA: One more thing. Denise writes both intros, same length, and Tommy times every answer. Can you live with that?
-    마야: 하나 더요. 소개 멘트 둘 다 데니즈가 같은 길이로 쓰고, 답변은 전부 토미가 시간을 재요. 그 정도면 받아들일 수 있어요?
+093. MILES: One more thing. Denise writes both intros, same length, and Tommy times every answer. Can you live with that?
+    마일스: 하나 더요. 소개 멘트 둘 다 데니즈가 같은 길이로 쓰고, 답변은 전부 토미가 시간을 재요. 그 정도면 받아들일 수 있어요?
 
 094. MARCUS: The intros, yes. But I ask the jobs question. My words.
     마커스: 소개는 좋아. 대신 일자리 질문은 내가 해. 내 말로.
 
-095. MAYA: Your question, both candidates, same wording, and Denise sees it first.
-    마야: 마커스 질문으로, 두 후보에게 똑같은 문구로, 데니즈가 먼저 보고요.
+095. MILES: Your question, both candidates, same wording, and Denise sees it first.
+    마일스: 마커스 질문으로, 두 후보에게 똑같은 문구로, 데니즈가 먼저 보고요.
 
 096. MARCUS: I can live with that.
     마커스: 그건 받아들이지.
@@ -357,8 +357,8 @@
 100. MARCUS: I'll ask him the follow-up I'd ask her.
     마커스: 시장한테 할 후속 질문을 똑같이 하지.
 
-101. FRANK: Maya. If he slides, you take the question. No discussion, no eye-rolling.
-    프랭크: 마야. 저 친구가 기울면 네가 질문을 가져가. 상의 없이, 눈 굴리지 말고.
+101. FRANK: Miles. If he slides, you take the question. No discussion, no eye-rolling.
+    프랭크: 마일스. 저 친구가 기울면 네가 질문을 가져가. 상의 없이, 눈 굴리지 말고.
 
 102. MARCUS: She has my permission.
     마커스: 내 허락이야.
@@ -376,26 +376,26 @@
 105. ROSS: She opens, she closes, and we get the sandwich. You're taking her side, right?
     로스: 시장이 열고 시장이 닫으면 우린 샌드위치 속이죠. 그쪽 편드는 거예요?
 
-106. MAYA: I'm not. Can I say back what I'm hearing? Alicia, you're worried she'll spend the hour answering attacks she didn't see coming. Is that fair?
-    마야: 아니에요. 들은 대로 말해 볼게요. 앨리샤, 시장님이 예상 못 한 공격에 답하다 시간을 다 쓸까 봐 걱정이시죠. 맞나요?
+106. MILES: I'm not. Can I say back what I'm hearing? Alicia, you're worried she'll spend the hour answering attacks she didn't see coming. Is that fair?
+    마일스: 아니에요. 들은 대로 말해 볼게요. 앨리샤, 시장님이 예상 못 한 공격에 답하다 시간을 다 쓸까 봐 걱정이시죠. 맞나요?
 
 107. ALICIA: That's fair.
     앨리샤: 맞아요.
 
-108. MAYA: And Ross, your worry is that he never gets the last word. You both want a clean start and finish.
-    마야: 그리고 로스, 걱정은 후보가 마지막 말을 한 번도 못 하는 거고요. 두 분 다 깔끔한 시작과 끝을 원하시죠.
+108. MILES: And Ross, your worry is that he never gets the last word. You both want a clean start and finish.
+    마일스: 그리고 로스, 걱정은 후보가 마지막 말을 한 번도 못 하는 거고요. 두 분 다 깔끔한 시작과 끝을 원하시죠.
 
 109. ROSS: Sure. So who goes first?
     로스: 그렇죠. 그래서 누가 먼저예요?
 
-110. MAYA: A coin toss, on camera, before we go live. Whoever opens doesn't close. Would you both accept it before we flip?
-    마야: 생방송 전에 카메라 앞에서 동전을 던져요. 먼저 여는 쪽은 마지막을 안 맡고요. 던지기 전에 두 분 다 받아들이시겠어요?
+110. MILES: A coin toss, on camera, before we go live. Whoever opens doesn't close. Would you both accept it before we flip?
+    마일스: 생방송 전에 카메라 앞에서 동전을 던져요. 먼저 여는 쪽은 마지막을 안 맡고요. 던지기 전에 두 분 다 받아들이시겠어요?
 
 111. ALICIA: Tails, then we talk?
     앨리샤: 뒷면이 나오면 그때 가서 얘기하는 건가요?
 
-112. MAYA: No. We talk now. After the coin, it's done.
-    마야: 아뇨. 얘기는 지금 해요. 동전 다음엔 끝이에요.
+112. MILES: No. We talk now. After the coin, it's done.
+    마일스: 아뇨. 얘기는 지금 해요. 동전 다음엔 끝이에요.
 
 113. ROSS: I can live with that. Do you have a coin?
     로스: 그건 받아들일 수 있어요. 동전 있어요?
@@ -406,8 +406,8 @@
 115. ALICIA: Fine. Put it in the run sheet. And Raman's one-on-one with each of them is still on?
     앨리샤: 좋아요. 진행표에 넣어요. 라만 후보와의 맞대결도 각각 그대로 있는 거죠?
 
-116. MAYA: Separately scheduled. Same length, same rules, same quarter.
-    마야: 따로 잡혀 있어요. 같은 길이, 같은 규칙, 같은 동전이요.
+116. MILES: Separately scheduled. Same length, same rules, same quarter.
+    마일스: 따로 잡혀 있어요. 같은 길이, 같은 규칙, 같은 동전이요.
 
 ## Scene 11 — 다시 녹음 (스튜디오, 6시)
 
@@ -429,34 +429,34 @@
 122. MARCUS: That's shameless flattery, and it's working.
     마커스: 뻔뻔한 아첨인데, 먹히는군.
 
-> (녹음이 끝나고 마커스가 마야 옆에 선다.)
+> (녹음이 끝나고 마커스가 마일스 옆에 선다.)
 
-123. MAYA: That was good. You sounded like you wanted to hear both of them.
-    마야: 좋았어요. 두 사람 다 듣고 싶은 것처럼 들렸어요.
+123. MILES: That was good. You sounded like you wanted to hear both of them.
+    마일스: 좋았어요. 두 사람 다 듣고 싶은 것처럼 들렸어요.
 
 124. MARCUS: The swapped names. Who taught you that, Carol Ann?
     마커스: 이름 바꾸기 말이야. 누가 가르쳤어, 캐럴 앤?
 
-125. MAYA: She gave me the order. The names I got from you. You said "hit piece" before I could.
-    마야: 순서는 캐럴 앤한테 배웠어요. 이름 바꾸기 답은 마커스가 줬죠. 저보다 먼저 "저격 기사"라고 하셨잖아요.
+125. MILES: She gave me the order. The names I got from you. You said "hit piece" before I could.
+    마일스: 순서는 캐럴 앤한테 배웠어요. 이름 바꾸기 답은 마커스가 줬죠. 저보다 먼저 "저격 기사"라고 하셨잖아요.
 
 126. MARCUS: Don't spread that around. I have a reputation for never noticing anything.
     마커스: 소문내지 마. 난 아무것도 눈치 못 채는 걸로 이름났으니까.
 
-127. MAYA: Your secret's safe. Did you eat anything besides soup today?
-    마야: 비밀은 지킬게요. 오늘 수프 말고 뭐 드셨어요?
+127. MILES: Your secret's safe. Did you eat anything besides soup today?
+    마일스: 비밀은 지킬게요. 오늘 수프 말고 뭐 드셨어요?
 
 128. MARCUS: Half your pickle. See you at five. Wear something that doesn't squeak near a microphone.
     마커스: 네 피클 반 개. 5시에 봐. 마이크 옆에서 삐걱거리지 않는 옷 입고.
 
-129. MAYA: I'm going for a swim first. The pool opens at five.
-    마야: 먼저 수영하러 갈 거예요. 수영장이 5시에 열거든요.
+129. MILES: I'm going for a swim first. The pool opens at five.
+    마일스: 먼저 수영하러 갈 거예요. 수영장이 5시에 열거든요.
 
 130. MARCUS: Then you'll be late.
     마커스: 그럼 지각이지.
 
-131. MAYA: Then Saturday.
-    마야: 그럼 토요일에요.
+131. MILES: Then Saturday.
+    마일스: 그럼 토요일에요.
 
 132. TOMMY: Promo's in the system. It airs at the top of the hour. Nobody touch anything.
     토미: 예고 올렸어요. 정시에 나가요. 아무도 아무것도 건드리지 마세요.
